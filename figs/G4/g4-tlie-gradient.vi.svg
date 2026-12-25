@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="183.38pt" viewBox="0 0 357.18 183.38">
 <!-- figure g4-tlie-gradient from figs/G4/g4-tlie-gradient.py, function gradient; fig:tlie-gradient -->
-<metadata id="m3-figure">{"name": "g4-tlie-gradient", "source": "figs/G4/g4-tlie-gradient.py", "function": "gradient", "labels": ["fig:tlie-gradient"], "sha256": "4dbf0aed88d1d3bae09c5be167fb80aff26fca79b938e6ca1dc527f343ea076b", "alt": "Two panels. On the left, a torus standing upright, covered with arrows that point upwards along its surface, with four dots on its vertical axis. On the right, a square with curves that carry arrows; most curves run from one dot at the left middle to one dot at the right middle, and straight lines through the dots on the top and bottom edges split the square."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-gradient", "source": "figs/G4/g4-tlie-gradient.py", "function": "gradient", "labels": ["fig:tlie-gradient"], "sha256": "805ab450bfb02843ab8a779f709a54cfc4d74b979ca29eaaa4da5259f8152f63", "alt": "Two panels. On the left, a torus standing upright, covered with arrows that point upwards along its surface, with four dots on its vertical axis. On the right, a square with curves that carry arrows; most curves run from one dot at the left middle to one dot at the right middle, and two upright straight lines, each through a dot of the middle and a dot on the top edge, split the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

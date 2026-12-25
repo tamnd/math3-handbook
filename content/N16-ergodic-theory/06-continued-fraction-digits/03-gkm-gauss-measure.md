@@ -53,7 +53,7 @@ The density $(1 + xy)^{-2}$ is symmetric in $x$ and $y$. So the digits have the 
 By @fig:gkm-extension $\widehat{G}$ works like the baker's map of @prop:mps-baker, with infinitely many strips.
 
 ::: figure fig:gkm-extension {fig=n16-gkm-extension width=0.95}
-Left: the square with lines on which the density of $\widehat\mu$ is constant, and the strips $a_1(x) = 1, 2, 3$. Right: their images under $\widehat{G}$, which are the strips $a_1(y) = 1, 2, 3$. A strip and its image have the same measure.
+Left: the square with curves on which the density of $\widehat\mu$ is constant, and the strips $a_1(x) = 1, 2, 3$. Right: their images under $\widehat{G}$, which are the strips $a_1(y) = 1, 2, 3$. A strip and its image have the same measure.
 :::
 
 The factors in @eq:gkm-matrix are symmetric. So the transposed product, with the rows $(p_{n-1}, q_{n-1})$ and $(p_n, q_n)$, is the product for the digits in the reverse order. Its second column gives

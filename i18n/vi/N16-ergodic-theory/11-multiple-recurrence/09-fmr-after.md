@@ -1,7 +1,7 @@
 ---
 title: "Những gì đến sau, và tính toán"
 source: content/N16-ergodic-theory/11-multiple-recurrence/09-fmr-after.md
-source_hash: "929511ab"
+source_hash: "7d873de5"
 translator: agent
 reviewed_by: ""
 ---

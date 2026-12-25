@@ -1,0 +1,12 @@
+key: williams2008
+type: article
+authors: [R. Ryan Williams]
+title: "Time-Space Tradeoffs for Counting NP Solutions Modulo Integers"
+venue: "Computational Complexity"
+volume: "17"
+number: "2"
+pages: 179-219
+year: 2008
+doi: 10.1007/s00037-008-0248-y
+open: false
+note: Improves the exponent of the time-space lower bound for satisfiability.

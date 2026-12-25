@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.05pt" height="147.63pt" viewBox="0 0 351.05 147.63">
 <!-- figure n20-lipf-sum from figs/N20/n20-lipf-sum.py, function draw; fig:lipf-sum -->
-<metadata id="m3-figure">{"name": "n20-lipf-sum", "source": "figs/N20/n20-lipf-sum.py", "function": "draw", "labels": ["fig:lipf-sum"], "sha256": "0c8606026b7b8b35c86216756912578c09e499d9acd48221b1a8fc590e4a7a49", "alt": "Two panels. (a) Three graphs over the interval from 0 to 1. The first is a straight line of slope one half. The second has three straight parts over it, and the third is a little higher and nearly equal to the second. (b) The derivative of the last sum, a step function that jumps upward at eleven points. The jumps are large at 0 and 1 and at one half, and small at the others."}</metadata>
+<metadata id="m3-figure">{"name": "n20-lipf-sum", "source": "figs/N20/n20-lipf-sum.py", "function": "draw", "labels": ["fig:lipf-sum"], "sha256": "14d1da1a098390ab3b51060564c2987f1729b2f51facc03954667992b6a591f7", "alt": "Two panels. (a) Three graphs over the interval from 0 to 1. The first is a straight line of slope one half. The second has two straight parts over it, and the third is a little higher and nearly equal to the second. (b) The derivative of the last sum, a step function that jumps upward at eleven points. The jumps are large at 0 and 1 and at one half, and small at the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

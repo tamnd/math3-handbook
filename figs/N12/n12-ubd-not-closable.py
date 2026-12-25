@@ -30,9 +30,10 @@ assert abs(NORM[1] - 0.8165) < 1e-4 and NORM[8] < 0.29
 assert all(abs(1 / NORM[n] - math.sqrt(1.5 * n)) < 1e-12 for n in NS)
 
 ALT = ("Two panels. Left: four tents of height 1 at x = 0, with half-widths 1, 1/2, 1/4 and 1/8, labeled n = 1, 2, "
-       "4, 8. Right: axes labeled ||f||_2 across and the multiple of h up. Four lines through the origin with slopes "
-       "sqrt(3n/2); on each a dot at height 1, at the distances 0.82, 0.58, 0.41 and 0.29 from the vertical axis. A "
-       "hollow dot at (0, 1) marks the limit (0, h), which lies on none of the lines.")
+       "4, 8. Right: the horizontal axis labeled ||f||_2, and the vertical axis, without a label, for the multiple "
+       "of h. Four lines through the origin with slopes sqrt(3n/2); on each a dot at height 1, at the distances "
+       "0.82, 0.58, 0.41 and 0.29 from the vertical axis. A hollow dot at (0, 1) marks the limit (0, h), which lies "
+       "on none of the lines.")
 
 
 @figure("n12-ubd-not-closable", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

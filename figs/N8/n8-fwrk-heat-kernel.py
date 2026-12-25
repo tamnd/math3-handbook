@@ -37,8 +37,11 @@ ALT = ("On the interval from -pi to pi: three bumps centred at 0, the heat kerne
 
 @figure("n8-fwrk-heat-kernel", size=(FULL * 0.8, 2.1), aspect="auto", alt=ALT)
 def heat_kernel(c):
-    c.axes(-PI - 0.1, PI + 0.4, 0, 19, xlabel=r"\theta", ylabel="", xticks=[-PI, PI], xticklabels=[r"-\pi", r"\pi"],
-           yticks=[1, 5.60499, 17.72454], yticklabels=["1", "5.60", "17.72"], over=0.3, zero="")
+    c.axes(-PI - 0.1, PI + 0.4, 0, 19, xlabel=r"\theta", ylabel="", xticks=[-PI, 0, PI],
+           xticklabels=[r"-\pi", "0", r"\pi"], yticks=[1, 5.60499, 17.72454], yticklabels=["1", "5.60", "17.72"], over=0.3,
+           zero="", origin=(-PI - 0.1, 0))
+    for y in (5.60499, 17.72454):               # from the axis to the two high peaks
+        c.path([(-PI - 0.1, y), (0, y)], color="muted", width=0.35)
     for t, col, dash, _, _ in TS:
         c.function(H(t), -PI, PI, n=1200, color=col, width=0.9, dash=dash)
     c.label((0.12, 14), "t = 0.01", pos="right", size="scriptsize", color="series1", gap=3)

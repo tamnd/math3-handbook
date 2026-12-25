@@ -48,7 +48,8 @@ def centre(pts):
 
 ALT = ("Two crosses of rectangles as in Chapter 5. In R^n the row space holds v1 to vr and the null space holds "
        "v_{r+1} to vn. In R^m the column space holds u1 to ur and the left null space holds u_{r+1} to um. An arrow "
-       "marked A v_i = sigma_i u_i goes across, and an arrow from the null space goes to 0.")
+       "marked A v_i = sigma_i u_i goes across from the row space to the column space, an arrow marked A transpose "
+       "u_i = sigma_i v_i goes back, and an arrow from the null space goes to 0.")
 
 
 @figure("a1-svd-subspaces", size=(FULL, 2.9), alt=ALT)

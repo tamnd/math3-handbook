@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/solutions.md
-source_hash: "e3033fbd"
+source_hash: "5a2d2560"
 translator: agent
 reviewed_by: ""
 ---
@@ -226,7 +226,7 @@ Hàm `CubeRootFraction` trong `examples/N16/gauss/gauss.go` tìm các chữ số
 | tỉ lệ | 0.4173 | 0.1676 | 0.0951 | 0.0636 | 0.0420 |
 | $c_k$ | 0.4150 | 0.1699 | 0.0931 | 0.0589 | 0.0406 |
 
-Trung bình nhân là $2.6534$, so với $K_0 = 2.6855$. Giá trị của $\frac1n \log q_n$ là $1.1767$, so với $1.1866$. Chữ số lớn nhất là $12737$, ở vị trí $1990$. Mọi giá trị đều gần các giới hạn. Tính đến vị trí này, các thống kê ấy không cho thấy khác biệt nào so với một số ngẫu nhiên. Điều này không chứng minh gì về các giới hạn.
+Trung bình nhân là $2.6534$, so với $K_0 = 2.6855$. Giá trị của $\frac1n \log q_n$ là $1.1767$, so với $1.1866$. Chữ số lớn nhất là $12737$, ở vị trí $1990$. Mọi giá trị đều gần các giới hạn. Với các chữ số này, các thống kê không cho thấy khác biệt nào so với một số ngẫu nhiên. Điều này không chứng minh gì về các giới hạn.
 :::
 
 ::: solution exr:gkm-lean

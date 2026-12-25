@@ -68,7 +68,7 @@ A map $f \colon X \to Y$ is a **nullhomotopic map** when it is homotopic to a co
 
 Every map into a convex or star-shaped set is nullhomotopic. Each map $f \colon X \to S^n$ that is not onto is nullhomotopic too. If $f$ misses the point $p$, then $f$ maps into $S^n \setminus \{ p \}$. This set is homeomorphic to $\mathbb{R}^n$ by the stereographic projection in the proof of @prop:tcpt-sphere, after a rotation, and in $\mathbb{R}^n$ the straight line gives the homotopy. For maps from a sphere there is a test by extension.
 
-::: proposition prop:htpy-nullhomotopic-extends (Nullhomotopic maps of spheres)
+::: proposition prop:htpy-nullhomotopic-extends (Nullhomotopic maps of spheres) {lean="none: the proof needs the disc as the cone on the sphere, which Mathlib does not have"}
 A map $f \colon S^n \to Y$ is nullhomotopic exactly when it extends to a map $F \colon D^{n+1} \to Y$.
 :::
 

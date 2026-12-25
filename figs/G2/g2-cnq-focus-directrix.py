@@ -28,8 +28,8 @@ def point(e, x):
 
 
 ALT = ("Three panels, each with a vertical line d, a focus F to its right and a curve. A point P on the curve is "
-       "joined to F and to its foot D on l. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open "
-       "curve around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of l.")
+       "joined to F and to its foot D on d. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open curve "
+       "around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of d.")
 
 
 @figure("g2-cnq-focus-directrix", size=(FULL, 1.95), panels=3, share=True, alt=ALT)

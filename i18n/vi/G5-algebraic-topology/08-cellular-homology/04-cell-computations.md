@@ -1,7 +1,7 @@
 ---
 title: "Các phép tính"
 source: content/G5-algebraic-topology/08-cellular-homology/04-cell-computations.md
-source_hash: "0b68e8bf"
+source_hash: "754fa7cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nói bằng lời, một phép đối xứng bậc $1$ sao chép bậc địa ph
 
 Theo @prop:cw-projective, $\mathbb{R}P^n$ có một ô $e_k$ trong mỗi số chiều $0 \le k \le n$, và ánh xạ dán của $e_k$ là ánh xạ thương $\varphi \colon S^{k-1} \to \mathbb{R}P^{k-1}$. Vậy $C^{\mathrm{CW}}_k(\mathbb{R}P^n) = \mathbb{Z}$ với $0 \le k \le n$, và mỗi $d_k$ là phép nhân với một số nguyên.
 
-::: proposition prop:cell-rpn (Các không gian xạ ảnh thực)
+::: proposition prop:cell-rpn (Các không gian xạ ảnh thực) {lean="none: phát biểu dùng phức xích tế bào, mà thư viện này chưa định nghĩa"}
 Biên tế bào $d_k \colon C^{\mathrm{CW}}_k(\mathbb{R}P^n) \to C^{\mathrm{CW}}_{k-1}(\mathbb{R}P^n)$ là phép nhân với $\pm (1 + (-1)^k)$, tức là với $0$ khi $k$ lẻ và với $\pm 2$ khi $k$ chẵn. Do đó
 $$ H_k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ or } k = n \text{ odd}, \\ \mathbb{Z}/2 & k \text{ odd}, \ 0 < k < n, \\ 0 & \text{otherwise}. \end{cases} $$
 :::
@@ -37,7 +37,7 @@ với $d_k = 0$ khi $k$ lẻ. Với $0 < k < n$ lẻ, $\ker d_k = \mathbb{Z}$ v�
 
 Vậy $\mathbb{R}P^5$ có đồng điều $\mathbb{Z}$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}$, và $\mathbb{R}P^4$ có $\mathbb{Z}$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}/2$, $0$. Nhóm trên cùng $H_n(\mathbb{R}P^n)$ là $\mathbb{Z}$ khi $n$ lẻ và $0$ khi $n$ chẵn. Chương 11 đọc điều này như tính định hướng được: $\mathbb{R}P^n$ định hướng được đúng khi $n$ lẻ.
 
-::: proposition prop:cell-cpn (Các không gian xạ ảnh phức)
+::: proposition prop:cell-cpn (Các không gian xạ ảnh phức) {lean="none: phát biểu dùng phức xích tế bào, mà thư viện này chưa định nghĩa"}
 $H_k(\mathbb{C}P^n) \cong \mathbb{Z}$ với $k = 0, 2, \ldots, 2n$, và $H_k(\mathbb{C}P^n) = 0$ với mọi $k$ khác.
 :::
 
@@ -72,7 +72,7 @@ và $H_k(L)$ là $\mathbb{Z}$ khi $k = 0$ và $k = 2n - 1$, là $\mathbb{Z}/m$ k
 
 Cho $w$ là một từ của một đa giác (@def:cw-polygon-word), với $E$ chữ cái, và cho $X_w$ là mặt của nó. Theo @prop:cw-word-surface, $X_w$ là một phức CW với $V$ đỉnh, $E$ cạnh và một ô $2$ chiều. Ta gọi một chữ cái $x$ là *xoắn* trong $w$ nếu nó xuất hiện hai lần với cùng một số mũ, để $w$ định hướng được khi không có chữ cái nào xoắn.
 
-::: proposition prop:cell-surfaces (Các mặt đóng)
+::: proposition prop:cell-surfaces (Các mặt đóng) {lean="none: phát biểu dùng phức xích tế bào, mà thư viện này chưa định nghĩa"}
 Cho $w$ là một từ của một đa giác với $E$ chữ cái, có mặt $X_w$ với $V$ đỉnh, và cho $e$ là ô $2$ chiều.
 
 1. $d_2(e) = \sum \pm 2 x$, tổng lấy trên các chữ cái xoắn $x$ của $w$, với dấu $+$ khi $x$ xuất hiện dưới dạng $x \ldots x$ và dấu $-$ khi nó xuất hiện dưới dạng $x^{-1} \ldots x^{-1}$.

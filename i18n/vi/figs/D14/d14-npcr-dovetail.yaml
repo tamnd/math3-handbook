@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-npcr-dovetail.py in Vietnamese.
+'stage': 'giai đoạn'
+'steps': 'số bước'
+alt:
+  d14-npcr-dovetail: "Bốn đường chấm đi lên qua các giai đoạn từ 2 đến 13, với số bước trên một trục có thang lôgarit từ 1 đến 2048. Đường của A1 bắt đầu ở giai đoạn 2 và kết thúc ở 2048. Các đường của A2, A3 và A4 bắt đầu ở các giai đoạn 4, 6 và 8 và kết thúc ở 512, 128 và 32. Cả bốn đường có cùng độ dốc. Một đường nằm ngang nét đứt ở mức 20 bước, và trên đường của A4 chỉ có chấm cuối cùng, ở giai đoạn 13, nằm phía trên mức này. Chấm này có một vòng tròn bao quanh."

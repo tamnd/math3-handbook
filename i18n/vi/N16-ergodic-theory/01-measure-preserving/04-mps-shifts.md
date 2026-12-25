@@ -1,12 +1,12 @@
 ---
 title: "Phép dịch"
 source: content/N16-ergodic-theory/01-measure-preserving/04-mps-shifts.md
-source_hash: "c71ca82f"
+source_hash: "3ff45a50"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy tung một đồng xu nhiều lần liên tiếp và ghi lại các kết quả. Khi một ngày đã qua, danh sách bắt đầu muộn hơn một vị trí, và phân phối của nó vẫn như cũ. Đây là một ánh xạ bảo toàn độ đo.
+Hãy tung một đồng xu mỗi ngày một lần và ghi lại các kết quả. Khi một ngày đã qua, danh sách bắt đầu muộn hơn một vị trí, và phân phối của nó vẫn như cũ. Đây là một ánh xạ bảo toàn độ đo.
 
 Gọi $\Sigma_k$ là không gian các dãy $x = (x_0, x_1, x_2, \dots)$ với các ký hiệu trong $\{0, \dots, k - 1\}$. Gọi $\Sigma_k^{\pm}$ là không gian các dãy hai phía $(x_i)_{i \in \mathbb{Z}}$. [[shift-map|Phép dịch]] là $(\sigma x)_i = x_{i+1}$ trên cả hai không gian. Với một từ $w = w_0 w_1 \dots w_{n-1}$, [[cylinder-set|tập trụ]] $[w]$ là tập các $x$ thỏa mãn $x_i = w_i$ với mọi $0 \le i < n$. Cả hai không gian là các không gian mêtric compact. Trong $\Sigma_k$ hai tập trụ rời nhau, hoặc tập này chứa tập kia. Vậy các tập trụ và $\emptyset$ tạo thành một π-hệ, và chúng sinh ra các tập Borel.
 

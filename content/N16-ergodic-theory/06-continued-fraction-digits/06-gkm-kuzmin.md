@@ -47,7 +47,7 @@ $$ \lvert m(G^{-n}E) - \mu(E) \rvert \le \theta^n \log 2 \cdot \mu(E) . $$ {#eq:
 The image of $\nu$ under $G^n$ has the density $f_n = P^n f_0$ with respect to $\mu$. So $\int f_n \, d\mu = 1$. The function $f_n$ is continuous, so $f_n(z) = 1$ for some $z$. By @lem:gkm-contraction and the mean value theorem $\lvert f_n(x) - 1 \rvert \le \lVert f_n' \rVert_\infty \le \theta^n \lVert f_0' \rVert_\infty$ for each $x$. Integrate this over $E$ against $\mu$. For $\nu = m$ we have $f_0(x) = (1 + x) \log 2$ and $f_0' = \log 2$.
 :::
 
-The **Gauss-Kuzmin theorem** gives the limit law of the digits. With $E = I(k)$ the probability of $a_{n+1} = k$ differs from $c_k$ by at most $\theta^n c_k \log 2$. The theorem is false for the point mass at $[0; 1, 1, 1, \dots]$, which $G$ keeps.
+The **Gauss-Kuzmin theorem** gives the limit law of the digits. With $E = I(k)$ the probability of $a_{n+1} = k$ differs from $c_k$ by at most $\theta^n c_k \log 2$. The conclusion is false for the point mass at $[0; 1, 1, 1, \dots]$, which $G$ keeps.
 
 The true factor is smaller than $\theta$. Wirsing proved in 1974 that the error behaves like $(-\lambda)^n$ times a fixed function, with $\lambda = 0.3036630028\dots$ [@wirsing1974]. We do not prove this (@fig:gkm-kuzmin).
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.73pt" height="107.58pt" viewBox="0 0 262.73 107.58">
 <!-- figure a1-staircase from figs/A1/a1-staircase.py; fig:echelon-staircase -->
-<metadata id="m3-figure">{"name": "a1-staircase", "source": "figs/A1/a1-staircase.py", "function": "", "labels": ["fig:echelon-staircase"], "sha256": "007429eae8450e36cc45f60f2a48f72301425c9d04bc7a3eddc0a6eb15e4d01a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-staircase", "source": "figs/A1/a1-staircase.py", "function": "", "labels": ["fig:echelon-staircase"], "sha256": "007429eae8450e36cc45f60f2a48f72301425c9d04bc7a3eddc0a6eb15e4d01a", "alt": "Two matrices with 4 rows and 6 columns and a staircase line under the pivots in columns 1, 3 and 4. All entries below the line are 0, and columns 2, 5 and 6 are marked free. (a) The pivots are squares and the other entries above the line are stars. (b) The pivots are 1, the entries above them are 0, and the stars are left only in the free columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

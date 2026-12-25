@@ -1,7 +1,7 @@
 ---
 title: "Hàm riêng"
 source: content/N16-ergodic-theory/04-mixing/05-wmx-eigenfunctions.md
-source_hash: "5ee9770e"
+source_hash: "15040f63"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một phép quay không trộn yếu là do các sóng của nó: $e_1 \circ R_\alpha = e^{2 \pi i \alpha} e_1$. Những hàm như vậy là trở ngại duy nhất đối với tính trộn yếu.
 
 ::: definition def:wmx-eigenfunction (Hàm riêng)
-Một **hàm riêng của hệ** là một hàm $f \in L^2(\mu)$, không bằng $0$ hầu khắp nơi, sao cho $f \circ T = \lambda f$ hầu khắp nơi với một số $\lambda \in \mathbb{C}$ nào đó. Số $\lambda$ là một trị riêng của hệ.
+Một **hàm riêng của hệ** là một hàm $f \in L^2(\mu)$ có $\lVert f \rVert_2 > 0$ sao cho $f \circ T = \lambda f$ hầu khắp nơi với một số $\lambda \in \mathbb{C}$ nào đó. Số $\lambda$ là một trị riêng của hệ.
 :::
 
 Các hằng số là các hàm riêng với $\lambda = 1$. Mỗi trị riêng có $\lvert \lambda \rvert = 1$, vì $\lVert f \circ T \rVert = \lVert f \rVert$. Các hàm riêng $f, g$ của các trị riêng khác nhau $\lambda, \kappa$ trực giao với nhau: $\langle f, g \rangle = \langle Uf, Ug \rangle = \lambda \overline{\kappa} \langle f, g \rangle$, và $\lambda \overline{\kappa} \ne 1$.
@@ -37,7 +37,7 @@ Cho $T$ trộn yếu và $f \circ T = \lambda f$ với $f \ne 0$. Hàm $F(x, y) 
 
 Bây giờ cho $T$ không trộn yếu. Ta tìm một hàm riêng không phải là hằng số, qua bốn bước.
 
-*Một nhân bất biến.* Theo @thm:wmx-forms có một tập $E \subseteq X \times X$ có độ đo nằm thực sự giữa $0$ và $1$ với $(T \times T)^{-1}E = E$. Đặt $F = 1_E$, $k_1(x, y) = F(x, y) + F(y, x)$ và $k_2(x, y) = i ( F(x, y) - F(y, x) )$. Vì $F = \frac12 (k_1 - i k_2)$ không là hằng số hầu khắp nơi, một trong hai hàm này cũng vậy, chẳng hạn $k_0$. Nó thỏa mãn $k_0(y, x) = \overline{k_0(x, y)}$, nên tích phân của nó là số thực. Đặt $k = k_0 - \int k_0 \, d(\mu \times \mu)$. Khi đó $k$ bị chặn và không bằng $0$ hầu khắp nơi, và với mọi $x, y$
+*Một nhân bất biến.* Theo @thm:wmx-forms có một tập $E \subseteq X \times X$ có độ đo nằm thực sự giữa $0$ và $1$ với $(T \times T)^{-1}E = E$. Đặt $F = 1_E$, $k_1(x, y) = F(x, y) + F(y, x)$ và $k_2(x, y) = i ( F(x, y) - F(y, x) )$. Vì $F = \frac12 (k_1 - i k_2)$ không bằng một hằng số nào hầu khắp nơi, một trong hai hàm này cũng vậy, chẳng hạn $k_0$. Nó thỏa mãn $k_0(y, x) = \overline{k_0(x, y)}$, nên tích phân của nó là số thực. Đặt $k = k_0 - \int k_0 \, d(\mu \times \mu)$. Khi đó $k$ bị chặn với $\lVert k \rVert_2 > 0$, và với mọi $x, y$
 $$ k(y, x) = \overline{k(x, y)} , \qquad k(Tx, Ty) = k(x, y) , \qquad \int k \, d(\mu \times \mu) = 0 . $$ {#eq:wmx-kernel}
 
 *Một toán tử compact.* Đặt $Kf(x) = \int k(x, y) f(y) \, d\mu(y)$ với $f \in L^2(\mu)$. Bất đẳng thức Cauchy-Schwarz cho $\lVert Kf \rVert \le \lVert k \rVert \lVert f \rVert$, với chuẩn của $k$ trong $L^2(\mu \times \mu)$. Theo định lý Fubini và @eq:wmx-kernel $K$ tự liên hợp. Theo @lem:wmx-pi-dense có các tổ hợp tuyến tính $k^{(j)}$ của các hàm chỉ thị của các hình chữ nhật với $\lVert k - k^{(j)} \rVert \to 0$. Các toán tử của chúng có hạng hữu hạn và dần tới $K$ theo chuẩn, nên $K$ compact theo @prop:fred-ideal. Nó khác $0$: nếu không, $\int_{A \times B} k \, d(\mu \times \mu) = \langle K 1_B, 1_A \rangle = 0$ với mọi hình chữ nhật, và $k$ sẽ bằng $0$ hầu khắp nơi.

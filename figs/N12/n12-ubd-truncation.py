@@ -58,7 +58,10 @@ def cross(c, p, s):
 @figure("n12-ubd-truncation", size=(FULL * 0.75, 3.4), alt=ALT)
 def truncation(c):
     c.axes(-4, 70, -34, 34, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[16, 32, 48],
-           yticks=[-30, -20, -10, 10, 20, 30], over=2.0, zero="")
+           yticks=[-30, -20, -10, 10, 20, 30], over=2.0, zero="",
+           bare=("x16", "x32"))
+    for x in (16, 32):
+        c.label((x + 0.9, -0.9), f"{x}", pos="below right", size="footnotesize", gap=1)
     for k in KS:
         cross(c, (0, 2 * math.pi * k), 0.9)
     for i, n in enumerate(NS):

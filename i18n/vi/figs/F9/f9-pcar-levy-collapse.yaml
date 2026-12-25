@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-pcar-levy-collapse.py in Vietnamese.
+alt:
+  f9-pcar-levy-collapse: "Hai đường nằm ngang. Đường trên là M, với các điểm omega, omega_1, omega_2, omega_3, các dấu chấm, lambda, các dấu chấm, theta và theta^+. Đường dưới là M[G], với các điểm omega, omega_1, omega_2 và omega_3. Các mũi tên đi thẳng xuống từ omega, omega_1, theta và theta^+. Các điểm omega_2, omega_3 và lambda ở đường trên là điểm rỗng, và các mũi tên nét đứt của chúng đều đi đến omega_1 ở đường dưới. Vậy theta nằm phía trên omega_2 của đường dưới."

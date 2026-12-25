@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.42pt" height="122.74pt" viewBox="0 0 322.42 122.74">
 <!-- figure a1-lines-three-cases from figs/A1/a1-lines-three-cases.py; fig:lines-three-cases -->
-<metadata id="m3-figure">{"name": "a1-lines-three-cases", "source": "figs/A1/a1-lines-three-cases.py", "function": "", "labels": ["fig:lines-three-cases"], "sha256": "5938317de080ab707a0812019f9eef397dc4f5c4cd991e501d4ee0de4cf8b249"}</metadata>
+<metadata id="m3-figure">{"name": "a1-lines-three-cases", "source": "figs/A1/a1-lines-three-cases.py", "function": "", "labels": ["fig:lines-three-cases"], "sha256": "5938317de080ab707a0812019f9eef397dc4f5c4cd991e501d4ee0de4cf8b249", "alt": "Three panels, each with two lines. (a) A falling and a rising line cross at one marked point. (b) Two falling lines are parallel and do not meet. (c) The two lines lie on each other, and the whole line is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

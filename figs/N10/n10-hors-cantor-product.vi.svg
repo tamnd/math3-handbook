@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.48pt" height="194.68pt" viewBox="0 0 197.48 194.68">
 <!-- figure n10-hors-cantor-product from figs/N10/n10-hors-cantor-product.py, function cantor_product; fig:hors-cantor-product -->
-<metadata id="m3-figure">{"name": "n10-hors-cantor-product", "source": "figs/N10/n10-hors-cantor-product.py", "function": "cantor_product", "labels": ["fig:hors-cantor-product"], "sha256": "9fbddb33f58f9e56a83ee4931b2aed6c09a5566ac5416dbebb07dba1d486f343", "alt": "A square containing 256 tiny shaded squares arranged in a pattern that repeats itself at smaller scales: four groups at the corners, each made of four smaller groups, and so on. Along the bottom and the left edge, sixteen short bars mark the fourth stage of the Cantor set. Dots mark two corners, (0, 0) and (3/4, 3/4), a pair of points (0.3, 0.9) and (0.9, 0.3), and six hollow dots of two orbits of period 3."}</metadata>
+<metadata id="m3-figure">{"name": "n10-hors-cantor-product", "source": "figs/N10/n10-hors-cantor-product.py", "function": "cantor_product", "labels": ["fig:hors-cantor-product"], "sha256": "ab9bce45312a27da0e0d64039fba3064cc98eea40501e48bd78f25fbac6185df", "alt": "A square containing 256 tiny shaded squares arranged in a pattern that repeats itself at smaller scales: four groups at the corners, each made of four smaller groups, and so on. Along the bottom and the left edge, sixteen short bars mark the fourth stage of the Cantor set. Dots mark the corner (0, 0) and the point (3/4, 3/4), a pair of points (0.3, 0.9) and (0.9, 0.3), and six hollow dots of two orbits of period 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

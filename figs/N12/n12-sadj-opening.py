@@ -27,8 +27,9 @@ ALT = ("Four parallel lines of slope 1 over the interval of theta from 0 to 2 pi
 @figure("n12-sadj-opening", size=(3.6, 2.6), aspect="auto", alt=ALT)
 def opening(c):
     c.axes(0, 2 * PI, -4 * PI, 4 * PI, xlabel=r"\theta", ylabel=r"\lambda", xticks=[PI, 2 * PI],
-           xticklabels=[r"\pi", r"2\pi"], yticks=[-4 * PI, -2 * PI, 2 * PI, 4 * PI],
+           xticklabels=["", r"2\pi"], yticks=[-4 * PI, -2 * PI, 2 * PI, 4 * PI],
            yticklabels=[r"-4\pi", r"-2\pi", r"2\pi", r"4\pi"], over=0.8, origin=(0, 0))
+    c.label((PI, 0), r"\pi", pos="below right", size="footnotesize")
     c.helper((PI, -4 * PI), (PI, 4 * PI))
     for k in KS:
         c.curve([(0, 2 * PI * k), (2 * PI, 2 * PI * k + 2 * PI)], color="accent")

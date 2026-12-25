@@ -2,10 +2,10 @@
 
 from mhb.figlib import FULL, figure
 
-ALT = ("Three nested rounded rectangles. The inner one, colored, has the name perfect and the examples Z, Z/6 shifted by 1, "
+ALT = ("Three nested rectangles. The inner one, colored, has the name perfect and the examples Z, Z/6 shifted by 1, "
        "and the complex Z to Z with the map 2. The middle one has the name D b of Ab and the examples Q, Q/Z, and an "
-       "infinite direct sum of copies of Z. The outer one has the name D of Ab and the examples: the direct sum of Z/2 "
-       "shifted by n for all n at least 0, and the product of the Q shifted by minus n.")
+       "infinite direct sum of copies of Z. The outer one has the name D of Ab and the examples: the direct sum of "
+       "Z/2 shifted by n for all n at least 0, and the product of the Q shifted by minus n.")
 
 
 @figure("a10-dcat-perfect", size=(FULL, 2.5), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: "Công thức Künneth"
 source: content/G5-algebraic-topology/10-cup-products/04-cup-kunneth.md
-source_hash: "ed4d7b08"
+source_hash: "dc9a93c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này tìm vành của một tích $X \times Y$ từ các vành của $X$ v
 
 Cho $p_1 \colon X \times Y \to X$ và $p_2 \colon X \times Y \to Y$ là các phép chiếu.
 
-::: definition def:cup-cross (Tích chéo)
+::: definition def:cup-cross (Tích chéo) {lean="none: định nghĩa dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Với $a \in H^p(X; R)$ và $b \in H^q(Y; R)$, **tích chéo trong đối đồng điều** là
 $$ a \times b = p_1^* a \smile p_2^* b \in H^{p+q}(X \times Y; R) . $$
 :::
@@ -23,7 +23,7 @@ Tích tensor của hai vành giao hoán phân bậc $A$ và $B$ là một vành 
 $$ (a \otimes b)(c \otimes d) = (-1)^{|b| |c|} \, a c \otimes b d . $$
 Dấu này chính là dấu mà @thm:cup-commutative gắn với việc chuyển $b$ qua $c$.
 
-::: proposition prop:cup-cross-ring (Tích chéo là một đồng cấu vành)
+::: proposition prop:cup-cross-ring (Tích chéo là một đồng cấu vành) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Ánh xạ $\mu$ của @eq:cup-cross là một đồng cấu vành phân bậc. Với các lớp $a$, $c$ của $X$ và $b$, $d$ của $Y$, ta có $(a \times b) \smile (c \times d) = (-1)^{|b| |c|} (a \smile c) \times (b \smile d)$.
 :::
 
@@ -35,7 +35,7 @@ và tính tự nhiên biến vế phải thành $(-1)^{|b| |c|} p_1^*(a c) \, p_
 
 ## Công thức
 
-::: theorem thm:cup-kunneth (Công thức Künneth)
+::: theorem thm:cup-kunneth (Công thức Künneth) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $X$ và $Y$ là các phức CW hữu hạn, và cho $R$ là một vành giao hoán sao cho mỗi $H^k(Y; R)$ là một $R$-môđun tự do có hạng hữu hạn. Khi đó tích chéo @eq:cup-cross là một đẳng cấu vành phân bậc
 $$ H^*(X; R) \otimes_R H^*(Y; R) \cong H^*(X \times Y; R) . $$ {#eq:cup-kunneth}
 :::
@@ -43,7 +43,7 @@ $$ H^*(X; R) \otimes_R H^*(Y; R) \cong H^*(X \times Y; R) . $$ {#eq:cup-kunneth}
 Tên gọi **công thức Künneth** chỉ định lý này cùng các dạng của nó trên $\mathbb{Z}$ có một số hạng xoắn. Giả thiết về $Y$ đúng khi $R$ là một trường, và đúng trên $\mathbb{Z}$ khi đồng điều của $Y$ tự do, theo @prop:coh-free-case. Chứng minh tách các đối xích của $Y$ thành đối đồng điều và các phần không có đối đồng điều. Việc này cần một bổ đề về các phức đối xích gồm các $R$-môđun, mà tích tensor của chúng là $(A \otimes_R B)^n = \bigoplus_{p+q=n} A^p \otimes_R B^q$ với
 $$ \delta (a \otimes b) = \delta a \otimes b + (-1)^{|a|} \, a \otimes \delta b . $$ {#eq:cup-tensor-delta}
 
-::: lemma lem:cup-split (Tách riêng đối đồng điều)
+::: lemma lem:cup-split (Tách riêng đối đồng điều) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A$ và $B$ là các phức đối xích gồm các $R$-môđun tự do hữu hạn sinh, với $B^k = 0$ khi $k < 0$ và $k > N$. Nếu mỗi $H^k(B)$ tự do, thì $[a] \otimes [b] \mapsto [a \otimes b]$ là một đẳng cấu $H(A) \otimes_R H(B) \to H(A \otimes_R B)$.
 :::
 
@@ -73,7 +73,7 @@ với các phức CW hữu hạn $X$ và $Y$ [@hatcher2002, Section 3.B]. Dãy n
 
 Cho $T^n = S^1 \times \cdots \times S^1$, với các phép chiếu $p_i \colon T^n \to S^1$. Cho $u \in H^1(S^1)$ là phần tử sinh đối ngẫu với vòng của đường tròn, và đặt $\alpha_i = p_i^* u$. Với một tập con $S = \{ i_1 < \cdots < i_k \}$ của $\{ 1, \ldots, n \}$, viết $\alpha_S = \alpha_{i_1} \cdots \alpha_{i_k}$, với $\alpha_\emptyset = 1$.
 
-::: proposition prop:cup-tn (Vành của mặt xuyến)
+::: proposition prop:cup-tn (Vành của mặt xuyến) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Các lớp $\alpha_S$ với $|S| = k$ lập thành một cơ sở của $H^k(T^n)$, và
 $$ \alpha_i \alpha_j = - \alpha_j \alpha_i , \qquad \alpha_i^2 = 0 . $$
 Vậy $H^*(T^n)$ là đại số ngoài $\Lambda_{\mathbb{Z}}[\alpha_1, \ldots, \alpha_n]$, và $H^k(T^n) \cong \mathbb{Z}^{\binom{n}{k}}$.

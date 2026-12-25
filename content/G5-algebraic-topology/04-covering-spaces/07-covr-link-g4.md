@@ -8,7 +8,7 @@ G4 finds a loop of rotations that cannot be shrunk, while the same loop run twic
 
 G4 builds a map $\rho \colon S^3 \to SO(3)$ from the unit quaternions, with $\rho(q)(v) = q v \bar{q}$ (@thm:lgp-su2-so3). It is a homomorphism onto $SO(3)$ with kernel $\{ 1, -1 \}$, and it induces a homeomorphism from $S^3 / \{ \pm 1 \} = \mathbb{R}P^3$ onto $SO(3)$.
 
-::: proposition prop:covr-so3 (The fundamental group of the rotation group)
+::: proposition prop:covr-so3 (The fundamental group of the rotation group) {lean="none: the proof needs the cover of the rotation group by the sphere of dimension 3, which Mathlib does not have"}
 The map $\rho$ is a $2$-sheeted covering map, $S^3$ is the universal cover of $SO(3)$, and $\pi_1(SO(3)) \cong \mathbb{Z}/2$. The class that is not trivial is the class of the loop $\gamma$ of the rotations $R(\mathbf{n}, \theta)$, $0 \le \theta \le 2 \pi$, about one axis $\mathbf{n}$.
 :::
 

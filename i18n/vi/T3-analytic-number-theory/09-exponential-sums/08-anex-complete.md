@@ -1,7 +1,7 @@
 ---
 title: "Tổng đầy đủ"
 source: content/T3-analytic-number-theory/09-exponential-sums/08-anex-complete.md
-source_hash: "158312f4"
+source_hash: "4431acf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$ \Big|\sum_{n \in I} g(n) \Big| \le \frac Nq \, |\hat g(0)| + (1 + \log q) \ma
 :::
 
 ::: proof
-Ta có $g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$. Cộng theo $n \in I$. Lớp $h = 0$ cho số hạng thứ nhất. Với $1 \le |h| \le \frac q2$, tổng của $e(-\frac{hn}{q})$ theo $n \in I$ không vượt quá $\frac{q}{2|h|}$ theo @lem:anex-geometric. Vậy các lớp khác cho nhiều nhất $\max |\hat g(h)| \cdot \sum_{1 \le h \le q/2} \frac1h$, và tổng này không vượt quá $1 + \log q$.
+Ta có $g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$. Cộng theo $n \in I$. Lớp $h = 0$ cho số hạng thứ nhất. Với $1 \le |h| \le \frac q2$, tổng của $e(-\frac{hn}{q})$ theo $n \in I$ có giá trị tuyệt đối không vượt quá $\frac{q}{2|h|}$ theo @lem:anex-geometric. Vậy các lớp khác cho nhiều nhất $\max |\hat g(h)| \cdot \sum_{1 \le h \le q/2} \frac1h$, và tổng này không vượt quá $1 + \log q$.
 :::
 
 ::: example ex:anex-inverses (Nghịch đảo của các số nhỏ)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.63pt" height="88.57pt" viewBox="0 0 300.63 88.57">
 <!-- figure a10-tdrf-summands from figs/A10/a10-tdrf-summands.py, function summands; fig:tdrf-summands -->
-<metadata id="m3-figure">{"name": "a10-tdrf-summands", "source": "figs/A10/a10-tdrf-summands.py", "function": "summands", "labels": ["fig:tdrf-summands"], "sha256": "082a447efadf47ac552bfd39a2532fc177f2a9900f856f98a37a3642b0d3e214", "alt": "Three columns with the names P_1, P_3 and S_3, and three levels for the vertices 3, 2 and 1 from above. P_1 has one dot at level 1. P_3 has a dot at each level and arrows down between them, and its two lower dots are in a shaded region P_2. S_3 has one dot at level 3. A colored arrow goes from P_1 to P_3 at level 1, and one goes from P_3 to S_3 at level 3."}</metadata>
+<metadata id="m3-figure">{"name": "a10-tdrf-summands", "source": "figs/A10/a10-tdrf-summands.py", "function": "summands", "labels": ["fig:tdrf-summands"], "sha256": "76b9c938efc1a8258742762f8cb3adb321a9cd7a6900f122ac6d54d79f237f12", "alt": "Three columns with the names P_1, P_3 and S_3, and three levels for the vertices 3, 2 and 1 from above. P_1 has one dot at level 1. P_3 has a dot at each level and arrows down between them, and its two lower dots are in a dashed frame with the name P_2. S_3 has one dot at level 3. A colored arrow goes from P_1 to P_3 at level 1, and one goes from P_3 to S_3 at level 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Borsuk-Ulam"
 source: content/G5-algebraic-topology/10-cup-products/06-cup-borsuk-ulam.md
-source_hash: "f5cc5d4d"
+source_hash: "b4b057be"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Vào mỗi thời điểm, có hai điểm đối nhau trên trái đất có c�
 
 Một ánh xạ $g \colon S^n \to S^m$ là lẻ nếu $g(-x) = -g(x)$ với mọi $x$, tức là nếu nó giao hoán với các ánh xạ xuyên tâm đối.
 
-::: theorem thm:cup-borsuk-ulam (Định lý Borsuk-Ulam)
+::: theorem thm:cup-borsuk-ulam (Định lý Borsuk-Ulam) {lean="none: Mathlib không có định lý Borsuk-Ulam"}
 Cho $n \ge 1$.
 
 1. Không có ánh xạ lẻ nào $S^n \to S^{n-1}$.
@@ -28,7 +28,7 @@ Một ánh xạ $f \colon S^2 \to \mathbb{R}^2$ và một cặp điểm xuyên t
 Với $k \ge 1$, cho $\pi \colon S^k \to \mathbb{R}P^k$ là ánh xạ thương, một phép phủ bậc $2$. Cho $\alpha_k$ sinh ra $H^1(\mathbb{R}P^k; \mathbb{Z}/2) \cong \mathbb{Z}/2$. Theo @prop:coh-h1-hom, nó là một đồng cấu khác không $\pi_1(\mathbb{R}P^k) \to \mathbb{Z}/2$. Theo @prop:covr-injective và @prop:covr-sheets, các vòng có phép nâng lên $S^k$ là đóng lập thành một nhóm con chỉ số $2$. Hàm bằng $0$ trên nhóm con này và bằng $1$ ngoài nó là một đồng cấu khác không, và nó là đồng cấu duy nhất như vậy. Vậy
 $$ \alpha_k (\ell) = \begin{cases} 0 & \text{if the lift of } \ell \text{ to } S^k \text{ is a closed loop,} \\ 1 & \text{if it runs from a point to its antipode.} \end{cases} $$ {#eq:cup-alpha-loop}
 
-::: lemma lem:cup-odd-map (Ánh xạ lẻ bảo toàn lớp bậc một)
+::: lemma lem:cup-odd-map (Ánh xạ lẻ bảo toàn lớp bậc một) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $g \colon S^n \to S^m$ là lẻ, với $n, m \ge 1$. Khi đó $g$ cảm sinh một ánh xạ $\bar{g} \colon \mathbb{R}P^n \to \mathbb{R}P^m$ với $\bar{g} \pi = \pi g$, và $\bar{g}^* \alpha_m = \alpha_n$.
 :::
 
@@ -52,7 +52,7 @@ Với $n = 1$, phần 2 suy ra từ định lý giá trị trung gian áp dụng
 
 Cho $A \subseteq \mathbb{R}^n$ là một tập bị chặn đo được Lebesgue. Một siêu phẳng afin $L$ chia đôi $A$ nếu hai nửa không gian đóng có biên $L$ cắt $A$ theo hai tập có cùng thể tích.
 
-::: corollary cor:cup-ham-sandwich (Định lý bánh mì kẹp thịt)
+::: corollary cor:cup-ham-sandwich (Định lý bánh mì kẹp thịt) {lean="none: chứng minh cần định lý Borsuk-Ulam, mà Mathlib không có"}
 Cho $A_1, \ldots, A_n$ là các tập bị chặn đo được trong $\mathbb{R}^n$. Khi đó có một siêu phẳng afin chia đôi mọi $A_i$.
 :::
 

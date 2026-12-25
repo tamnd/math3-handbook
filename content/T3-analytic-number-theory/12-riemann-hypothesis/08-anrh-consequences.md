@@ -2,7 +2,7 @@
 title: Two consequences, and more
 ---
 
-The hypothesis gives strong bounds in problems that do not mention zeros. We prove one example, and we state the others with their sources.
+The hypothesis gives strong bounds in problems that do not mention zeros. We prove two of its consequences. One is a bound for the first prime at which a character is not $1$, and the other is a bound for the least quadratic nonresidue. We state the others with their sources.
 
 ## The least nonresidue
 

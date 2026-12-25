@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.01pt" height="155.15pt" viewBox="0 0 359.01 155.15">
 <!-- figure n20-mdns-tangent from figs/N20/n20-mdns-tangent.py, function draw; fig:mdns-tangent -->
-<metadata id="m3-figure">{"name": "n20-mdns-tangent", "source": "figs/N20/n20-mdns-tangent.py", "function": "draw", "labels": ["fig:mdns-tangent"], "sha256": "e70571d72c252a0b1e70a54603c73ede6cce800331aab14757cfff9adcc75c2f", "alt": "Two panels. (a) A curve with a corner. Small circles mark a smooth point and the corner, and lines lead to two large circles. The first large circle shows a straight line, the second shows two rays from the center. (b) Three rows of small bars on the axis from 0 to 3: the Cantor set with the factor 1, 2 and 3. The first and the third row agree up to 1."}</metadata>
+<metadata id="m3-figure">{"name": "n20-mdns-tangent", "source": "figs/N20/n20-mdns-tangent.py", "function": "draw", "labels": ["fig:mdns-tangent"], "sha256": "643ee5a9edeb52dc6aef170680315a734500db8cb10b5f39659ab2feebcc90eb", "alt": "Two panels. (a) A curve with a corner. Small circles mark a smooth point and the corner, and lines lead to two large circles. The first large circle shows a straight line, the second shows two rays from the center. (b) Three rows of small bars on the axis from 0 to 3: the Cantor set with the factor 1, 2 and 3. The first and the third row agree up to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,7 +172,7 @@
 <path fill="#962c6a" d="M 343.83 104.46 L 344.42 104.46 L 344.42 94.29 L 343.83 94.29 Z M 343.83 104.46 "/>
 <path fill="#962c6a" d="M 346.17 104.46 L 346.73 104.46 L 346.73 94.29 L 346.17 94.29 Z M 346.17 104.46 "/>
 <path fill="#962c6a" d="M 347.33 104.46 L 347.92 104.46 L 347.92 94.29 L 347.33 94.29 Z M 347.33 104.46 "/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 256.28 -113.47 L 256.28 -14.66 " transform="matrix(0.995, 0, 0, -0.995, -1.357, 2.548)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 256.28 -102.47 L 256.28 -14.66 " transform="matrix(0.995, 0, 0, -0.995, -1.357, 2.548)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 208.83 -29.28 L 351.19 -29.28 " transform="matrix(0.995, 0, 0, -0.995, -1.357, 2.548)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 208.83 -65.88 L 351.19 -65.88 " transform="matrix(0.995, 0, 0, -0.995, -1.357, 2.548)"/>
 <path fill="none" stroke-width="0.598" stroke="#c9ced6" stroke-miterlimit="10" d="M 208.83 -102.47 L 351.19 -102.47 " transform="matrix(0.995, 0, 0, -0.995, -1.357, 2.548)"/>

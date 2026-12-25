@@ -34,10 +34,10 @@ for a in names:
         a = NEXT.get(a, a)
     assert a == "szem"
 
-ALT = ("Ten boxes. The top row has the steps 1 to 5: the trivial σ-algebra, chains, weakly mixing extensions, compact "
-       "extensions, and one of the two always happens. Arrows go from them down to step 6, a maximal SZ σ-algebra. "
-       "This box and the box on ergodic systems lead to Furstenberg's theorem. That theorem and the correspondence "
-       "lead to Szemerédi's theorem. Under each step stand the chapters that it uses.")
+ALT = ("Ten boxes. The top row has the steps 1 to 5: the trivial σ-algebra, chains, weakly mixing extensions, "
+       "compact extensions, and one of the two always happens. Arrows go from them down to step 6, a maximal SZ "
+       "σ-algebra. This box and the box on ergodic systems lead to Furstenberg's theorem. That theorem and the "
+       "correspondence lead to Szemerédi's theorem. Under most of the boxes stand the chapters that they use.")
 
 
 @figure("n16-fmr-proof", size=(FULL * 0.95, 2.5), alt=ALT)

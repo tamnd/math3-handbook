@@ -43,8 +43,8 @@ assert len(GROUP) == 6
 V = [(math.cos(math.pi / 2 + 2 * math.pi * k / 3), math.sin(math.pi / 2 + 2 * math.pi * k / 3)) for k in range(3)]
 ALT = ("Two panels. Left: two fields one above the other, F equal to K of t 1, t 2, t 3 at the top and E equal to K "
        "of e 1, e 2, e 3 at the bottom, joined by an edge labelled 6. Right: a triangle with vertices t 1 at the "
-       "top, t 2 at the lower left and t 3 at the lower right. A curved arrow round the centre shows the rotation "
-       "1 2 3, and a double arrow across the top edge from t 1 to t 2 shows the swap 1 2. The centre is labelled "
+       "top, t 2 at the lower left and t 3 at the lower right. A curved arrow round the centre shows the rotation 1 "
+       "2 3, and a double arrow beside the left edge from t 1 to t 2 shows the swap 1 2. Below the lower edge stands "
        "e 1, e 2, e 3 fixed.")
 
 

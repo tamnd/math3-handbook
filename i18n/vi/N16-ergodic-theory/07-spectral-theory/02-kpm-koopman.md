@@ -1,7 +1,7 @@
 ---
 title: "Toán tử nhớ được những gì"
 source: content/N16-ergodic-theory/07-spectral-theory/02-kpm-koopman.md
-source_hash: "4a3825ba"
+source_hash: "6f2e3cc7"
 translator: agent
 reviewed_by: ""
 ---

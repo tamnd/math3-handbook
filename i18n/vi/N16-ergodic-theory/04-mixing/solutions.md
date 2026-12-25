@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/04-mixing/solutions.md
-source_hash: "15e0931d"
+source_hash: "bee2c0b3"
 translator: agent
 reviewed_by: ""
 ---

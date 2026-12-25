@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.07pt" height="139.95pt" viewBox="0 0 377.07 139.95">
 <!-- figure n12-krel-convergence from figs/N12/n12-krel-convergence.py, function convergence; fig:krel-convergence -->
-<metadata id="m3-figure">{"name": "n12-krel-convergence", "source": "figs/N12/n12-krel-convergence.py", "function": "convergence", "labels": ["fig:krel-convergence"], "sha256": "2bd910df023a97a4fa4779ad37a8d307879cc09e7f0028c51277e838b7f39830", "alt": "Two panels. Left: four rows of dots, for L = 1, 2, 4 and 8, on the axis from -1.5 to 10. Each row has a dot at -1; the other dots start near 0 and grow denser with L, with 2, 4, 8 and 16 dots up to 10. Right: the error on a log scale against L from 1 to 16, falling along a straight line from about 0.7 to about 2e-5."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-convergence", "source": "figs/N12/n12-krel-convergence.py", "function": "convergence", "labels": ["fig:krel-convergence"], "sha256": "80e7484ca61bd41098c02c349fd302f65ecf20afad5f3b616b00ca7f3ab537d0", "alt": "Two panels. Left: four rows of dots, for L = 1, 2, 4 and 8, on the axis from -1.5 to 10. Each row has a dot at -1; the other dots, 2, 4, 8 and 16 of them up to 10, start at about 2.5, 0.6, 0.15 and 0.04 and grow denser with L. Right: the error on a log scale against L from 1 to 16, falling along a straight line from about 0.7 to about 2e-5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

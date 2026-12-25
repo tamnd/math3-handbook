@@ -2,7 +2,7 @@
 title: Minimal and not uniquely ergodic
 ---
 
-If a uniquely ergodic map has an invariant measure that is positive on each nonempty open set, then the map is minimal. For then the averages of a continuous function $f \ge 0$ with $f \ne 0$ tend to $\int f \, d\mu > 0$ at each point, so each orbit visits each open set. Conversely, does a minimal map have only one invariant measure? For rotations of compact groups and for primitive substitutions it does, but not in general.
+If a uniquely ergodic map has an invariant measure that is positive on each nonempty open set, then the map is minimal. For then the averages of a continuous function $f \ge 0$ with $f \ne 0$ tend to $\int f \, d\mu > 0$ at each point, so each orbit visits each nonempty open set. Conversely, does a minimal map have only one invariant measure? For rotations of compact groups and for primitive substitutions it does, but not in general.
 
 | | uniquely ergodic | not uniquely ergodic |
 | --- | --- | --- |

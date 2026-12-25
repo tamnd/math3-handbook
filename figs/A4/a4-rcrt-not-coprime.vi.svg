@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.2pt" height="151.36pt" viewBox="0 0 227.2 151.36">
 <!-- figure a4-rcrt-not-coprime from figs/A4/a4-rcrt-not-coprime.py, function not_coprime; fig:rcrt-not-coprime -->
-<metadata id="m3-figure">{"name": "a4-rcrt-not-coprime", "source": "figs/A4/a4-rcrt-not-coprime.py", "function": "not_coprime", "labels": ["fig:rcrt-not-coprime"], "sha256": "ab82b93f52cead7d902230e7dc931512e744e079f6447b4c78ed8d78f706a31f", "alt": "Left: the four elements of Z/4 in a column, 0 and 2 above 1 and 3. Right: a 2 by 2 grid of the pairs of Z/2 x Z/2. Arrows send 0 and 2 to the cell (0, 0) and 1 and 3 to the cell (1, 1). The cells (0, 1) and (1, 0) get no arrow and are left blank. The arrows from 1 and 3 run below the grid into the cell (1, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "a4-rcrt-not-coprime", "source": "figs/A4/a4-rcrt-not-coprime.py", "function": "not_coprime", "labels": ["fig:rcrt-not-coprime"], "sha256": "e82adb06fc98d28feef4b18c5e8fdfe2a3218c4efa2805924ba1bcea3a5f2f7e", "alt": "Left: the four elements of Z/4 in a column, 0 and 2 above 1 and 3. Right: a 2 by 2 grid of the pairs of Z/2 x Z/2. Arrows send 0 and 2 to the cell (0, 0) and 1 and 3 to the cell (1, 1). The cells (0, 1) and (1, 0) get no arrow and are not shaded. The arrows from 1 and 3 end below the cell (1, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

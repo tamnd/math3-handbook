@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.36pt" height="135.03pt" viewBox="0 0 324.36 135.03">
 <!-- figure a6-hadj-double-dual from figs/A6/a6-hadj-double-dual.py, function double_dual; fig:hadj-double-dual -->
-<metadata id="m3-figure">{"name": "a6-hadj-double-dual", "source": "figs/A6/a6-hadj-double-dual.py", "function": "double_dual", "labels": ["fig:hadj-double-dual"], "sha256": "56227ce3a8f859dd4ba208978b11fd3cf8a4a8a7b9541768f22b1e814cecc68a", "alt": "Two rows of five dots at the top, the elements (k, 0) and (k, 1) of Z plus Z mod 2 for k from minus 2 to 2. Below them, one row of five dots, the integers minus 2 to 2, labelled A double star equals Z. Arrows go from (k, 0) and from (k, 1) to k. The two dots (0, 0) and (0, 1) and their arrows to 0 are in the accent colour and marked kernel equals torsion."}</metadata>
+<metadata id="m3-figure">{"name": "a6-hadj-double-dual", "source": "figs/A6/a6-hadj-double-dual.py", "function": "double_dual", "labels": ["fig:hadj-double-dual"], "sha256": "8c6a39a0cd879fbad68b48be0f988744cb5d85fc311cd04a73181e6f43513f8f", "alt": "Two rows of five dots at the top, the elements (k, 0) and (k, 1) of Z plus Z mod 2 for k from minus 2 to 2. Below them, one row of five dots, the integers minus 2 to 2, labelled A double star equals Z. Arrows go from (k, 0) and from (k, 1) to k. The two dots (0, 0) and (0, 1) and their arrows to 0 are in the accent colour, and a note says that the kernel of ev is (0, 0) and (0, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

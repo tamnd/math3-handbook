@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.87pt" height="149.82pt" viewBox="0 0 375.87 149.82">
 <!-- figure n16-bkh-khinchin from figs/N16/n16-bkh-khinchin.py, function khinchin; fig:bkh-khinchin -->
-<metadata id="m3-figure">{"name": "n16-bkh-khinchin", "source": "figs/N16/n16-bkh-khinchin.py", "function": "khinchin", "labels": ["fig:bkh-khinchin"], "sha256": "000149b5f05afe36f99e245dad6dfd549cad7f0e53b1678b48955836b64a4eef", "alt": "Sixty bars with heights between 0 and 0.3. The highest are at 8, 13, 21, 34 and 55. Many bars have the height 0. A dashed line at 0.09 crosses the bars, and at most two bars in a row end below the line at 0.08."}</metadata>
+<metadata id="m3-figure">{"name": "n16-bkh-khinchin", "source": "figs/N16/n16-bkh-khinchin.py", "function": "khinchin", "labels": ["fig:bkh-khinchin"], "sha256": "7b9bb676fcb0916ad1b66ec133e95a087f9ee1e7023a4e64a657d237e6edd0a4", "alt": "Sixty bars with heights between 0 and 0.3. The highest are at 13, 21, 34 and 55. Many bars have the height 0. A dashed line at 0.09 crosses the bars, and at most two bars in a row are lower than this line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

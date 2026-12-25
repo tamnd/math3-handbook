@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.16pt" viewBox="0 0 378.1 133.16">
 <!-- figure a8-modr-decomposition from figs/A8/a8-modr-decomposition.py, function decomposition_fig; fig:modr-decomposition -->
-<metadata id="m3-figure">{"name": "a8-modr-decomposition", "source": "figs/A8/a8-modr-decomposition.py", "function": "decomposition_fig", "labels": ["fig:modr-decomposition"], "sha256": "b25a35ef89c23c64613f8ea4f451beabff190000dda6d4b198f79151c1afa422", "alt": "Two grids side by side. Left, p = 2: five rows for 1, sgn, chi_2, chi_3, chi_3' and two columns for the simple modules 1 and V_0; filled cells at (1, 1), (sgn, 1), (chi_2, V_0), and both cells of the rows of chi_3 and chi_3'. Right, p = 3: the same rows and four columns 1, sgn, W, W tensor sgn; filled cells on the diagonal for 1, sgn, chi_3, chi_3', and the row of chi_2 filled under 1 and sgn."}</metadata>
+<metadata id="m3-figure">{"name": "a8-modr-decomposition", "source": "figs/A8/a8-modr-decomposition.py", "function": "decomposition_fig", "labels": ["fig:modr-decomposition"], "sha256": "6996f018203b8768d2859e86133e02e6a85a5b2170817120b258add025813e8a", "alt": "Two grids side by side. Left, p = 2: five rows for 1, sgn, chi_2, chi_3, chi_3' and two columns for the simple modules 1 and V_0; filled cells at (1, 1), (sgn, 1), (chi_2, V_0), and both cells of the rows of chi_3 and chi_3'. Right, p = 3: the same rows and four columns 1, sgn, W, W'; filled cells on the diagonal for 1, sgn, chi_3, chi_3', and the row of chi_2 filled under 1 and sgn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

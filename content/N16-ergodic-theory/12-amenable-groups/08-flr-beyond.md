@@ -17,7 +17,7 @@ If $p_S = 0$, then $\varphi_S = 0$ on $X$. If $p_S \ne 0$, then $\varphi_S$ take
 ::: proof
 Each bit $x_u$ is a sum modulo $2$ of finitely many free bits. We find it by repeated use of the rule $x_{i,j} + x_{i+1,j} + x_{i,j+1} = 0$. The values satisfy the same rule, $p_{i,j} + p_{i+1,j} + p_{i,j+1} = 0$. So there is a finite set $W$ of free places with $\varphi_S = \varphi_W$ on $X$ and $p_S = p_W$.
 
-The values of the free places are $a^i$ for $i \in \mathbb{Z}$ and $(1 + a)^j$ for $j < 0$. No sum of finitely many different ones is $0$: if a power $(1 + a)^j$ with $j < 0$ occurs, the sum has a pole at $a = 1$, and if not, it is a sum of different powers of $a$. So $p_W = 0$ exactly if $W$ is empty. In this case $\varphi_W = 0$. If $W$ is not empty, then $\varphi_W$ is a sum modulo $2$ of independent fair bits, so it is a fair bit.
+The values of the free places are $a^i$ for $i \in \mathbb{Z}$ and $(1 + a)^j$ for $j < 0$. No sum of one or more (finitely many) different ones is $0$. If a power $(1 + a)^j$ with $j < 0$ occurs, the sum has a pole at $a = 1$. If not, it is a sum of different powers of $a$. So $p_W = 0$ exactly if $W$ is empty. In this case $\varphi_W = 0$. If $W$ is not empty, then $\varphi_W$ is a sum modulo $2$ of independent fair bits, so it is a fair bit.
 :::
 
 ::: proposition prop:flr-ledrappier (Ledrappier)

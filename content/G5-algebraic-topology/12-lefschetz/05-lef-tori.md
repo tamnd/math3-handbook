@@ -12,7 +12,7 @@ For $n = 1$ this is $z \mapsto z^d$ with $A = (d)$. The map $f_A$ is a homeomorp
 
 The loop $t \mapsto t e_j$, $0 \le t \le 1$, is the $j$-th circle of $T^n$. Its image $t \mapsto t A e_j$ lifts to the path from $0$ to the column $A e_j$, so it is homotopic to the loop of $\sum_i a_{ij} e_i$. Hence $f_*$ is the matrix $A$ on $\pi_1(T^n) \cong \mathbb{Z}^n$, and on $H_1(T^n) \cong \mathbb{Z}^n$ by @thm:shom-hurewicz.
 
-::: theorem thm:lef-torus (Fixed points of linear maps of tori)
+::: theorem thm:lef-torus (Fixed points of linear maps of tori) {lean="none: the proof needs the homology of the torus, which this library has not stated yet"}
 Let $A$ be an $n \times n$ integer matrix.
 
 1. $L(f_A) = \det(I - A)$.
@@ -39,7 +39,7 @@ The map $f_A$ is a homeomorphism of $T^2$. It stretches the unit square along th
 (a) The image of the unit square under $A$, the parallelogram with the corners $0$, $(2, 1)$, $(3, 2)$, $(1, 1)$. (b) The parallelogram cut along the lines of $\mathbb{Z}^2$, and its pieces moved back into the unit square by integer vectors. They fill the square once, since $\det A = 1$.
 :::
 
-::: proposition prop:lef-cat-map (The cat map)
+::: proposition prop:lef-cat-map (The cat map) {lean="none: the proof needs the homology of the torus, which this library has not stated yet"}
 For the matrix $A$ of @eq:lef-cat-matrix, $L(f_A) = -1$, and $0$ is the only fixed point of $f_A$. The map $f_{A^2}$ has the $5$ fixed points $\frac{k}{5}(1, 2)$ for $k = 0, \ldots, 4$, modulo $\mathbb{Z}^2$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.86pt" height="179.57pt" viewBox="0 0 316.86 179.57">
 <!-- figure n16-kse-opening from figs/N16/n16-kse-opening.py, function opening; fig:kse-opening -->
-<metadata id="m3-figure">{"name": "n16-kse-opening", "source": "figs/N16/n16-kse-opening.py", "function": "opening", "labels": ["fig:kse-opening"], "sha256": "a2abbbdbac80658c69556e78022bfcba3a73e0747196b39df70199f511c9dce1", "alt": "Two rising curves against the length n from 0 to 200, on a logarithmic scale. The curve of the fair coin is a straight line up to 2 to the power 200. The curve of the other coin rises to about 2 to the power 117, a little above a dashed line with the slope 0.469."}</metadata>
+<metadata id="m3-figure">{"name": "n16-kse-opening", "source": "figs/N16/n16-kse-opening.py", "function": "opening", "labels": ["fig:kse-opening"], "sha256": "8c13a33ecd0af4c5be517c76be42ba6570a411263175384b90fb5eb5b592d0a9", "alt": "Two rising curves against the length n from 0 to 200, on a logarithmic scale. The curve of the fair coin is a straight line up to 2 to the power 200. The curve of the other coin rises to about 2 to the power 118, above a dashed line with the slope 0.469."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

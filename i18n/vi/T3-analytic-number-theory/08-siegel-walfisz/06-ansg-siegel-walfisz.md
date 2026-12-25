@@ -1,7 +1,7 @@
 ---
 title: "Định lý Siegel và Walfisz"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/06-ansg-siegel-walfisz.md
-source_hash: "9dec7674"
+source_hash: "fa875e2f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,0 +1,13 @@
+key: kelly1974
+type: incollection
+authors: [G. M. Kelly]
+title: Doctrinal adjunction
+booktitle: Category Seminar, Proceedings Sydney 1972/1973
+publisher: Springer
+series: Lecture Notes in Mathematics 420
+year: 1974
+pages: 257-280
+isbn: 978-3-540-06966-9
+doi: 10.1007/BFb0063105
+open: false
+note: Proves that for an adjunction between categories with a structure, the lax structures on the right adjoint correspond to the oplax structures on the left adjoint, with monoidal categories as one case.

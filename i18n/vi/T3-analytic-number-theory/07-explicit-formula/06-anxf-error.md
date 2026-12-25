@@ -1,7 +1,7 @@
 ---
 title: "Định lý số nguyên tố với một số hạng sai số"
 source: content/T3-analytic-number-theory/07-explicit-formula/06-anxf-error.md
-source_hash: "c65963ad"
+source_hash: "746b0b04"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một sóng $\frac{x^\rho}{\rho}$ có độ lớn $\frac{x^{\beta_\rho}}{|\rho|}
 | $10^5$ | $51.6$ | $3360.5$ | $41915$ |
 | $10^6$ | $413.4$ | $24308.7$ | $190868$ |
 
-Hàm trong cột thứ ba nhỏ hơn $\frac{x}{\log^A x}$ với mỗi $A$ và $x$ lớn, nhưng lớn hơn $x^{0.99}$. Ta sẽ chứng minh một sai số có dạng này. Cột cuối ứng với giả thuyết Riemann. Với $x \le 10^6$, nó là cột lớn nhất, và chỉ từ khoảng $2.3 \cdot 10^9$ trở đi nó mới nhỏ hơn cột thứ ba (@fig:anxf-error). Sai số thật nhỏ hơn cả hai rất nhiều.
+Hàm trong cột thứ ba nhỏ hơn $\frac{x}{\log^A x}$ với mỗi $A$ và $x$ lớn, nhưng lớn hơn $x^{0.99}$ với mọi $x$ kể từ một điểm nào đó. Ta sẽ chứng minh một sai số có dạng này. Cột cuối ứng với giả thuyết Riemann. Với $x \le 10^6$, nó là cột lớn nhất, và chỉ từ khoảng $2.3 \cdot 10^9$ trở đi nó mới nhỏ hơn cột thứ ba (@fig:anxf-error). Sai số thật nhỏ hơn cả hai rất nhiều.
 
 ::: figure fig:anxf-error {fig=t3-anxf-error width=0.85}
 Giá trị lớn nhất của $|\psi(y) - y|$ với $10 \le y \le x$ (đường bậc thang), $x e^{-\sqrt{\log x}}$ (nét đứt) và $\sqrt x \log^2 x$ (chấm chấm) trên các trục lôgarit. Ở đây hai cận có hằng số $1$, và ta không chứng minh điều đó.
