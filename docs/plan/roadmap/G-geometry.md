@@ -469,7 +469,7 @@ level: graduate
 prereqs: [G5, C8]
 pages: 450
 msc: [53D, 37J]
-status: planned
+status: writing
 ```
 
 **Why read it.** The phase space of classical mechanics carries a symplectic form, and Hamilton's equations give the flows that keep it. This volume shows you that symplectic maps are more rigid than maps that keep volume: a ball does not fit through a thin cylinder by a symplectic map, even when its volume fits.

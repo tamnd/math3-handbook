@@ -5520,3 +5520,96 @@ Terms that the plan homes, by chapter:
 The registry has ma trận Jacobi for the matrix of partial derivatives. So the matrix of a recurrence is ma trận Jacobi ba đường chéo at its home, and ma trận Jacobi alone is a form of it only inside Chapter 8.
 
 Volumes named in the front and back matter: N9 Phương trình đạo hàm riêng; N12 Lý thuyết phổ; N13 Giải tích điều hòa; N24 Phương trình tích phân; N25 Phương trình vi phân và sai phân trong miền phức; N39 Xấp xỉ hữu tỉ; T3 Lý thuyết số giải tích; C1 Giải tích số; D2 Tổ hợp; P3 Lý thuyết xác suất.
+
+### 5.45 Symplectic geometry (G16)
+
+These words were decided from the plan (docs/plan/83_g16.md) and compared with the registry and with the Vietnamese pages of A2, G2, G4, G5, G8, G9, C4 and C8. They hold for the whole volume. The words of those volumes stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): coisotropic, tamed (complex structure), symplectic cut, symplectic folding, flux, overtwisted disk, front projection, symplectization, bubbling, neck, displacement energy, Gromov width, staircase, linking argument and non-squeezing. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| symplectic (form, manifold, map, basis) | symplectic, never ngẫu đối: dạng symplectic, đa tạp symplectic, ánh xạ symplectic, cơ sở symplectic |
+| canonical one-form; canonical transformation | 1-dạng chính tắc; phép biến đổi chính tắc, as in C8 |
+| Lagrangian (subspace, submanifold) | không gian con Lagrange, đa tạp con Lagrange. "Lagrangian" without a noun is the function $L$ of C8, so a sentence of G16 always has the noun |
+| isotropic; coisotropic | đẳng hướng, as in A2; đối đẳng hướng. The isotropic Riemannian manifold of G8 is another property, and the text says so once |
+| symplectic complement | phần bù symplectic. It can meet the subspace, so it is no phần bù trực tiếp |
+| width; capacity | bề rộng; dung lượng. Dung lượng is also the word of D5, P5 and N13, and S7 has dung tích, so the first use has the adjective symplectic |
+| compatible; tamed | tương thích; bị thuần hóa (tamed) |
+| moment map; momentum map | ánh xạ mômen; ánh xạ động lượng, as Section 5.14 says |
+| action (of a group); action (of a path, of a loop) | tác động; tác dụng, as in C8 |
+| action functional | phiếm hàm tác dụng |
+| orbit; orbit map; stabilizer | quỹ đạo; ánh xạ quỹ đạo; nhóm con ổn định, as in A3 and G4 |
+| free action; proper action; quotient | tác động tự do; tác động riêng; thương |
+| reduction (of a space by a symmetry) | phép rút gọn symplectic. Phép quy dẫn is the reduction of one problem to another |
+| reduced space | không gian rút gọn |
+| blow-up (symplectic); blow-up (of a solution) | phép nổ, as in G7; bùng nổ, as in N9 |
+| cut (symplectic); cut-off function | phép cắt symplectic; hàm cắt |
+| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt đối chiều một; cạnh; đỉnh |
+| weight (of a torus action); lattice | trọng, as in A9; dàn. Trọng số is the weight of an edge or of a sum |
+| flow; isotopy; path of maps | dòng; phép đẳng luân; đường các ánh xạ |
+| Hamiltonian; Hamiltonian vector field; Hamiltonian flow | hàm Hamilton; trường vectơ Hamilton; dòng Hamilton |
+| flux | thông lượng, as in N2 |
+| energy level; hypersurface; characteristic; leaf | mức năng lượng; siêu mặt; đường đặc trưng; lá |
+| closed orbit; closed characteristic; period | quỹ đạo đóng; đường đặc trưng đóng; chu kỳ |
+| contact structure; contact form; contact planes | cấu trúc tiếp xúc; dạng tiếp xúc; các mặt phẳng của cấu trúc tiếp xúc, as in G4. Mặt phẳng tiếp xúc stays the tangent plane |
+| tight; overtwisted | chặt; xoắn quá mức (overtwisted) |
+| front (of a Legendrian knot); cusp; crossing | hình chiếu front; điểm lùi; điểm bắt chéo |
+| knot; writhe; unknot | nút; số vặn; nút tầm thường |
+| holomorphic curve; bubble; neck | đường cong chỉnh hình; bong bóng; cổ |
+| energy (of a map); energy (of a mechanical system) | năng lượng, for both, as in G5 and C8 |
+| ball; sphere; disk; cylinder; shadow | hình cầu, as in N2 and N5; mặt cầu; đĩa, as in the registry; hình trụ; hình chiếu |
+| to squeeze; squeezing; non-squeezing | nén; phép nén; không nén được, as in C8 |
+| packing; full packing; volume bound | phép xếp; phép xếp đầy; cận theo thể tích |
+| rigidity; flexibility; $h$-principle | tính cứng; tính mềm dẻo; nguyên lý $h$, as in G9 |
+| to displace; displaceable; displacement energy | dời khỏi chính nó; dời được; năng lượng dời |
+| generating function | hàm sinh, as in C8. It has no link with the hàm sinh of D2, and the text says so once |
+| fixed point; nondegenerate | điểm bất động; không suy biến |
+| winding number; loop; closed curve | số vòng quấn; vòng, and vòng lặp in G4 Chapter 12; đường cong đóng |
+| stated without proof | được phát biểu mà không chứng minh |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | symplectic complement; isotropic subspace of a symplectic space | phần bù symplectic; không gian con đẳng hướng của không gian symplectic |
+| 1 | coisotropic subspace; Lagrangian subspace; symplectic group | không gian con đối đẳng hướng; không gian con Lagrange; nhóm symplectic |
+| 1 | compatible complex structure; tamed complex structure | cấu trúc phức tương thích; cấu trúc phức bị thuần hóa |
+| 1 | Lagrangian Grassmannian; Maslov index | đa tạp Grassmann Lagrange; chỉ số Maslov |
+| 1 | Williamson normal form; linear symplectic width | dạng chuẩn Williamson; bề rộng symplectic tuyến tính |
+| 2 | symplectomorphism; Moser's method | vi phôi symplectic; phương pháp Moser |
+| 2 | Darboux theorem; Darboux chart | định lý Darboux; bản đồ Darboux |
+| 2 | Kodaira-Thurston manifold; symplectic submanifold; Fubini-Study form | đa tạp Kodaira-Thurston; đa tạp con symplectic; dạng Fubini-Study |
+| 3 | symplectic vector field; flux homomorphism | trường vectơ symplectic; đồng cấu thông lượng |
+| 3 | Hamiltonian diffeomorphism; group of Hamiltonian diffeomorphisms | vi phôi Hamilton; nhóm các vi phôi Hamilton |
+| 3 | characteristic foliation of a hypersurface | phân lá đặc trưng của siêu mặt |
+| 3 | Poisson manifold; Lie-Poisson bracket | đa tạp Poisson; móc Lie-Poisson |
+| 4 | Lagrangian submanifold; isotropic submanifold; coisotropic submanifold | đa tạp con Lagrange; đa tạp con đẳng hướng; đa tạp con đối đẳng hướng |
+| 4 | conormal bundle; Weinstein neighborhood theorem | phân thớ đối pháp; định lý lân cận Weinstein |
+| 4 | exact Lagrangian submanifold; Whitney sphere | đa tạp con Lagrange khớp; mặt cầu Whitney |
+| 4 | Maslov class; Lagrangian product torus | lớp Maslov; xuyến tích Lagrange |
+| 5 | moment map; symplectic action; Hamiltonian group action | ánh xạ mômen; tác động symplectic; tác động Hamilton của nhóm |
+| 5 | coadjoint orbit; Kirillov-Kostant-Souriau form | quỹ đạo đối phụ hợp; dạng Kirillov-Kostant-Souriau |
+| 6 | symplectic reduction; reduced space; polygon space | phép rút gọn symplectic; không gian rút gọn; không gian các đa giác |
+| 6 | symplectic cut; symplectic blow-up; Duistermaat-Heckman theorem | phép cắt symplectic; phép nổ symplectic; định lý Duistermaat-Heckman |
+| 7 | symplectic toric manifold; Delzant polytope; moment polytope | đa tạp symplectic toric; đa diện Delzant; đa diện mômen |
+| 7 | Atiyah-Guillemin-Sternberg convexity theorem; Schur-Horn theorem | định lý lồi Atiyah-Guillemin-Sternberg; định lý Schur-Horn |
+| 7 | Hirzebruch trapezoid | hình thang Hirzebruch |
+| 8 | Reeb vector field; Liouville vector field; symplectization | trường vectơ Reeb; trường vectơ Liouville; phép symplectic hóa |
+| 8 | hypersurface of contact type; contactomorphism | siêu mặt kiểu tiếp xúc; vi phôi tiếp xúc |
+| 8 | Legendrian submanifold; front projection | đa tạp con Legendre; phép chiếu front |
+| 8 | Thurston-Bennequin number; overtwisted disk; Weinstein conjecture | số Thurston-Bennequin; đĩa xoắn quá mức; giả thuyết Weinstein |
+| 9 | almost complex structure; Nijenhuis tensor; Kähler manifold | cấu trúc hầu phức; tensor Nijenhuis; đa tạp Kähler |
+| 9 | pseudoholomorphic curve; bubbling | đường cong giả chỉnh hình; hiện tượng tạo bong bóng |
+| 9 | Gromov compactness theorem for holomorphic curves | định lý compact Gromov cho đường cong chỉnh hình |
+| 10 | non-squeezing theorem; symplectic embedding | định lý không nén được; phép nhúng symplectic |
+| 10 | symplectic ball packing; linking argument | phép xếp hình cầu symplectic; lập luận móc nối |
+| 11 | symplectic capacity; Gromov width; Hofer-Zehnder capacity | dung lượng symplectic; bề rộng Gromov; dung lượng Hofer-Zehnder |
+| 11 | symplectic homeomorphism; Hofer norm; Hofer metric | phép đồng phôi symplectic; chuẩn Hofer; mêtric Hofer |
+| 11 | displacement energy; symplectic folding; symplectic staircase | năng lượng dời; phép gấp symplectic; cầu thang symplectic |
+| 12 | Arnold conjecture; generating function quadratic at infinity | giả thuyết Arnold; hàm sinh toàn phương tại vô cực |
+| 12 | cup length; nondegenerate fixed point; discrete Hamiltonian path | độ dài cup; điểm bất động không suy biến; đường Hamilton rời rạc, which has no link with the đường đi Hamilton of D3 |
+
+Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
