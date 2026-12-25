@@ -22,7 +22,7 @@ The plan of the proof has four steps:
 4. Each $(F, \gamma)$ is isomorphic to $\Lambda(F(I))$.
 
 ::: figure fig:mlch-strictify {fig=f14-mlch-strictify width=0.95}
-The proof as a square of functors. The functor $\Lambda$ on top sends $A$ to the multiplication by $A$ from the left. The vertical arrows take the value at $I$ and the object itself. The square commutes up to the isomorphism $\rho_A \colon A \otimes I \to A$. The right column is the reason why nothing is lost: an object $(F, \gamma)$ is recovered from $F(I)$, and a morphism $\theta$ from $\theta_I$.
+The proof as a square of functors, and the same square for one object $A$. The functor $\Lambda$ on top sends $A$ to the multiplication by $A$ from the left. The arrow on the left is the identity, and the arrow on the right takes the value at $I$. The square commutes up to the isomorphism $\rho_A \colon A \otimes I \to A$. The right column is the reason why nothing is lost: an object $(F, \gamma)$ is recovered from $F(I)$, and a morphism $\theta$ from $\theta_I$.
 :::
 
 ::: proof

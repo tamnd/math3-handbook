@@ -2,10 +2,10 @@
 title: Mac Lane's coherence theorem
 ---
 
-Five factors can be bracketed in 14 ways, and associators lead from one way to another. @fig:mlch-associahedron shows all of them. There are nine routes from the point on the left to the point on the right. Do they all give the same isomorphism?
+Five factors can be bracketed in 14 ways, and associators lead from one way to another. @fig:mlch-associahedron shows all of them. There are nine routes from the word $(((ab)c)d)e$ on the left to the word $a(b(c(de)))$ on the right. Do they all give the same isomorphism?
 
 ::: figure fig:mlch-associahedron {fig=f14-mlch-associahedron width=0.95}
-The 14 bracketings of five factors and the 21 steps between them, drawn flat. Eight faces lie inside, and the ninth is the outer pentagon. The two routes from $(((ab)c)d)e$ to $a(b(c(de)))$ are marked: the solid one has three steps, the dashed one has six. A face with the letter p is a pentagon, and a face with the letter s is a square.
+The 14 bracketings of five factors and the 21 steps between them, drawn flat. Eight faces lie inside, and the ninth is the outer square. Two routes from $(((ab)c)d)e$ to $a(b(c(de)))$ are marked: the solid one has three steps, the dashed one has six. A face with the letter p is a pentagon, and a face with the letter s is a square.
 :::
 
 For four factors there are two routes, and the pentagon axiom says that they agree. No axiom speaks about five factors, or about six. There are more words if some factors are the unit object. Mac Lane's theorem says that the two axioms are enough for all of these cases: two isomorphisms that are built from $\alpha$, $\lambda$ and $\rho$ are equal if they start at the same word and end at the same word. This is why one may write $A \otimes B \otimes C$ without brackets, and the whole volume uses it.
