@@ -72,10 +72,10 @@ HYP = [(sigma(r), r) for r in np.linspace(R0, R1, 200)]
 FRONT = [(long_only(r), r) for r in np.linspace(0.06, 0.14, 241)]
 S0, S1 = 0.1, 0.45
 
-ALT = ("Axes risk sigma from 0.1 to 0.45 and return r from 0.03 to 0.16. A thin curve opens to the right, the left "
-       "branch of a hyperbola with its tip near sigma 0.16 and r 0.08. A thick curve runs from asset 1 at (0.2, 0.06) "
-       "to asset 3 at (0.4, 0.14). Between two dashed horizontal lines, at r 0.0661 and 0.1223, it lies on the thin "
-       "curve; outside them it bends to the right of it. Asset 2 sits at (0.3, 0.10).")
+ALT = ("Axes risk sigma from 0.1 to 0.45 and return r from 0.03 to 0.16. A thin curve opens to the right, the right "
+       "branch of a hyperbola with its tip near sigma 0.16 and r 0.08. A thick curve runs from asset 1 at (0.2, "
+       "0.06) to asset 3 at (0.4, 0.14). Between two dashed horizontal lines, at r 0.0661 and 0.1223, it lies on the "
+       "thin curve; outside them it bends to the right of it. Asset 2 sits at (0.3, 0.10).")
 
 
 @figure("c4-kkt-markowitz", size=(WIDE, 2.9), aspect="auto", alt=ALT)
