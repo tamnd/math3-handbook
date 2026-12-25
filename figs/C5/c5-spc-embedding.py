@@ -26,10 +26,10 @@ assert round(math.degrees(math.acos(min(1, C[SAME].min()))), 2) == 0.61
 assert round(math.degrees(math.acos(np.abs(C[~SAME]).max())), 2) == 89.17
 R = 1.15 * np.abs(U).max()
 
-ALT = ("Two panels. Left: the points of the two circles, mapped by two eigenvectors, lie on two short line "
-       "segments from near the origin, at right angles to each other, one for each circle. Right: after the "
-       "scaling to length 1, all points of a circle fall on one spot of the unit circle, and the two spots are a "
-       "quarter turn apart.")
+ALT = ("Two panels. Left: the points of the two circles, mapped by two eigenvectors, lie on two short line segments "
+       "away from the origin, one for each circle; the lines through them meet at the origin at right angles. Right: "
+       "after the scaling to length 1, all points of a circle fall on one spot of the unit circle, and the two spots "
+       "are a quarter turn apart.")
 
 
 @figure("c5-spc-embedding", size=(FULL, 2.4), panels=2, share=False, alt=ALT)

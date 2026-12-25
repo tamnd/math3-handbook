@@ -26,9 +26,9 @@ for x0 in X0:
             d = (sol(x0, t + 1e-6) - sol(x0, t - 1e-6)) / 2e-6
             assert abs(d - sol(x0, t) ** 2) < 1e-4 * (1 + sol(x0, t) ** 2)
 YMAX = 4.0
-ALT = ("A graph with the time t across and x upward. Seven curves cross the vertical axis at heights from minus 2 "
-       "to 2. The curves above the axis rise steeply and shoot up along dashed vertical lines at t = 1/2, 1 and 2; "
-       "the curves below the axis climb slowly toward zero from the left and level off toward it on the right.")
+ALT = ("A graph with the time t across and x upward. Seven curves cross the vertical axis at heights from minus 2 to "
+       "2. The curves above the axis rise steeply and shoot up along dashed vertical lines at t = 1/2, 1 and 2; the "
+       "curves below the axis come up steeply from far below on the left and level off toward zero on the right.")
 
 
 @figure("g4-vff-escape", size=(FULL * 0.7, 2.4), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: "Điểm dừng"
 source: content/C4-optimization/12-nonconvex/01-ncvx-stationary.md
-source_hash: "60927cfd"
+source_hash: "fdd6b8bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Trong nhiều biến hơn có một loại điểm tới hạn thứ ba, [[saddl
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ khả vi và cho $\varepsilon > 0$. Một điểm $x$ là một **điểm ε-dừng** của $f$ nếu $\lVert \nabla f(x) \rVert \le \varepsilon$.
 :::
 
+::: lean def:ncvx-eps-stationary
+:::
+
 Một điểm ε-dừng không nhất thiết nằm gần một điểm tới hạn. Hàm $f(x) = \arctan x$ bị chặn dưới bởi $-\pi/2$ và có $f'(x) = 1/(1 + x^2) > 0$, nên nó không có điểm tới hạn nào. Thế nhưng mọi $x$ với $\lvert x \rvert \ge \sqrt{1/\varepsilon - 1}$ đều là điểm ε-dừng.
 
 ## Phương pháp hạ gradient tìm được một điểm ε-dừng
@@ -34,6 +37,9 @@ Ta phát biểu lại @thm:gdes-nonconvex-rate cho mọi bước $t \in (0, 2/L)
 Cho $f$ là L-trơn (@def:cvxf-l-smooth) và bị chặn dưới. Cho $x_{k+1} = x_k - t \nabla f(x_k)$ với một bước cố định $0 < t < 2/L$. Khi đó với mỗi $k \ge 1$
 $$ \min_{0 \le j < k} \lVert \nabla f(x_j) \rVert^2 \le \frac{f(x_0) - f_{\inf}}{k \, t (1 - L t/2)} . $$ {#eq:ncvx-gd-stationary}
 Với $t = 1/L$, vế phải là $2L(f(x_0) - f_{\inf})/k$. Khi đó với mỗi $\varepsilon > 0$ có một chỉ số $j \le 2L(f(x_0) - f_{\inf})/\varepsilon^2$ với $\lVert \nabla f(x_j) \rVert \le \varepsilon$.
+:::
+
+::: lean thm:ncvx-gd-stationary
 :::
 
 Kế hoạch của chứng minh giống như của @thm:gdes-nonconvex-rate, và @exr:ncvx-gd-stationary-proof yêu cầu các chi tiết.
@@ -82,6 +88,9 @@ Cho $f$ là L-trơn và bị chặn dưới, và cho $0 < t < 2/L$. Mọi điể
 
 ::: proof
 Cho $x_{k_i} \to \bar x$ theo một dãy con. Vì $\nabla f(x_k) \to 0$ và $\nabla f$ liên tục, $\nabla f(\bar x) = \lim_i \nabla f(x_{k_i}) = 0$.
+:::
+
+::: lean prop:ncvx-limit-points
 :::
 
 Mệnh đề này không nói rằng các điểm lặp hội tụ. Chúng có thể không có điểm giới hạn nào, như trên $\arctan x$. Chúng cũng có thể có nhiều điểm giới hạn. P.-A. Absil, R. Mahony và B. Andrews mô tả một hàm trơn có dạng một chiếc mũ, dương bên trong hình tròn đơn vị và bằng không bên ngoài nó [@absil2005]. Trên hàm đó, các điểm lặp của một phương pháp giảm đi theo đường xoắn ốc về phía đường tròn đơn vị, và mọi điểm của đường tròn đều là một điểm giới hạn. @sec:ncvx-pl đưa ra một điều kiện dưới đó các điểm lặp thực sự hội tụ, và @sec:ncvx-saddles hỏi chúng tìm được những điểm tới hạn nào.

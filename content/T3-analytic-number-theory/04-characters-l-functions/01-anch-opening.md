@@ -22,7 +22,7 @@ $$ \log L(s) = \sum_{p = 4k + 1} \frac{1}{p^s} - \sum_{p = 4k + 3} \frac{1}{p^s}
 Let $s$ decrease to $1$. The series in @eq:anch-l-four has alternating signs and decreasing terms, so $\frac23 = 1 - \frac13 < L(s) < 1$ for all $s > 1$. Hence $\log L(s)$ is bounded, and the difference of the two sums in @eq:anch-log-l-four is bounded too. But the sum of the two sums is $\sum_{p > 2} p^{-s}$. It tends to infinity, because $\sum_p \frac1p$ diverges. So both sums tend to infinity, and each class contains infinitely many primes.
 :::
 
-This is Dirichlet's proof for $q = 4$. Its one fact about $L$ is that near $s = 1$ it is not near $0$.
+This is Dirichlet's proof for $q = 4$. The one fact about $L$ that it uses is that near $s = 1$ the function is not near $0$.
 
 ## The same for another modulus
 

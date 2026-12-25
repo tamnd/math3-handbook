@@ -23,9 +23,9 @@ assert all(w > 0 for w in W) and sum(W) == 1
 assert tuple(sum(w * q[i] for w, q in zip(W, TRI)) for i in range(2)) == P
 assert P not in PTS
 
-ALT = ("Twelve black dots in the plane. The convex hull, a hexagon with six of the dots as corners, is tinted. "
-       "An accent triangle joins three corners, (0, 0), (4, 2) and (1, 3.5), and an accent point p = (2, 2) inside "
-       "it is labelled with its weights 1/4, 5/12 and 1/3.")
+ALT = ("Twelve black dots in the plane. The convex hull, a hexagon with six of the dots as corners, is tinted. An "
+       "accent triangle joins three corners, (0, 0), (4, 2) and (1, 3.5), labelled with the weights 1/4, 5/12 and "
+       "1/3 of the accent point p = (2, 2) inside it.")
 
 
 @figure("c4-cvxs-hull-caratheodory", size=(WIDE, 2.3), alt=ALT)

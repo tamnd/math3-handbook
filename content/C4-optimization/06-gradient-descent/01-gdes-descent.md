@@ -12,12 +12,18 @@ In the whole chapter $f \colon \mathbb{R}^n \to \mathbb{R}$ is differentiable, $
 A vector $d \in \mathbb{R}^n$ is a **descent direction** of $f$ at the point $x$ when $\langle \nabla f(x), d \rangle < 0$.
 :::
 
+::: lean def:gdes-descent-direction
+:::
+
 Along a descent direction $f$ falls for all small steps: $\varphi(t) = f(x + t d)$ has $\varphi'(0) = \langle \nabla f(x), d \rangle < 0$. Among the unit vectors $d$, the Cauchy-Schwarz inequality gives $\langle \nabla f(x), d \rangle \ge - \lVert \nabla f(x) \rVert$, with equality exactly for $d = -\nabla f(x) / \lVert \nabla f(x) \rVert$. So the negative gradient is the direction of steepest descent. For a symmetric positive definite $D$ and $\nabla f(x) \ne 0$, the vector $-D \nabla f(x)$ is also a descent direction; Newton's method in Chapter 8 takes $D$ to be the inverse Hessian.
 
 ::: definition def:gdes-step-size (Step size)
 Gradient descent from a point $x_0$ is the iteration
 $$ x_{k+1} = x_k - t_k \nabla f(x_k) , \qquad k = 0, 1, 2, \dots $$ {#eq:gdes-iteration}
 The number $t_k > 0$ is the **step size** of step $k$.
+:::
+
+::: lean def:gdes-step-size
 :::
 
 In machine learning the step size is called the learning rate. It can be fixed, $t_k = t$; exact, minimizing $t \mapsto f(x_k - t g_k)$ over $t \ge 0$; or found by a line search such as the backtracking of @alg:gradient-descent. @sec:gdes-line-search treats the last two.
@@ -38,6 +44,9 @@ In particular $f(x - t g) < f(x)$ when $0 < t < 2/L$ and $g \ne 0$.
 By @eq:cvxf-descent with $y - x = -t g$,
 $$ f(x - t g) \le f(x) + \langle g, -t g \rangle + \frac{L}{2} \lVert t g \rVert^2 = f(x) - t \lVert g \rVert^2 + \frac{L t^2}{2} \lVert g \rVert^2 , $$
 which is @eq:gdes-one-step. For $0 < t < 2/L$ the factor $t(1 - Lt/2)$ is positive.
+:::
+
+::: lean prop:gdes-one-step
 :::
 
 The factor $t(1 - Lt/2)$ is largest at $t = 1/L$, where it equals $1/(2L)$. This is the sufficient decrease @eq:cvxf-sufficient-decrease, $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert g_k \rVert^2$. In @fig:gdes-descent-lemma the step $1/L$ goes to the lowest point of the parabola @eq:cvxf-descent, which lies above the graph of $f$. @exr:gdes-lean-step checks the algebra in Lean.

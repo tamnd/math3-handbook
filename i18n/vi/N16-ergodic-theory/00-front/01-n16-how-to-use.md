@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "4dd9e687"
+source_hash: "472f60d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Bạn không cần giải tích phức, hình học vi phân hay biến đổi F
 - Từ N3: định lý Baire, và định lý của Stone và Weierstrass.
 - Từ A2: bổ đề Zorn, và định lý của Perron và Frobenius. Từ G1: định lý Tychonoff. Từ A1: xích Markov với hữu hạn trạng thái.
 
-Bao đóng của cuốn sách này còn chứa D1, F1, F3, N1, N2, N4 và P1, cùng các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:n16-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bao đóng của cuốn sách này là tập hợp mọi cuốn mà nó cần đến, một cách trực tiếp hoặc qua các cuốn ở trên. Nó còn chứa D1, F1, F3, N1, N2, N4 và P1, cùng các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:n16-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 

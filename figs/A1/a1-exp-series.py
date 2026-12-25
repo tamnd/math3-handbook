@@ -47,9 +47,9 @@ assert min(t for t in TS if gap(8, t) > 0.05) < 4.0
 R = 1.6
 COLORS = {2: "muted", 4: "muted", 8: "ink", 16: "ink"}
 SPOT = {2: (-0.6, 1.45), 4: (-0.12, -0.6), 8: (-1.05, -1.3), 16: (1.3, -0.3)}
-ALT = ("A unit circle and four curves that start at the point (1, 0) and follow the circle counterclockwise. "
-       "The first curve leaves the circle after a quarter turn; each later curve follows it longer, the last one "
-       "almost all the way round.")
+ALT = ("A unit circle and four curves that start at the point (1, 0) and follow the circle counterclockwise. The "
+       "first curve leaves the circle after about an eighth of a turn; each later curve follows it longer, the last "
+       "one almost all the way round.")
 
 
 @figure("a1-exp-series", size=(3.0, 3.0), alt=ALT)

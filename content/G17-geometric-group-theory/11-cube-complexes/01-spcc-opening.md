@@ -25,5 +25,5 @@ The answers are in Sections 11.4, 11.5 and 11.6. Before that we need cubes of al
 
 ::: check chk:spcc-opening
 1. Is $b\,d\,b^{-1}d^{-1}$ equal to $1$ in $A$?
-2. Find two letters that generate a subgroup $\mathbb{Z}^2$, and two that generate a free group of rank $2$. For the first pair, show that no relation is lost: find a homomorphism $A \to \mathbb{Z}^2$.
+2. Find two letters that generate a subgroup $\mathbb{Z}^2$, and two that generate a free group of rank $2$. For the first pair, show that there is no further relation: find a homomorphism $A \to \mathbb{Z}^2$.
 :::

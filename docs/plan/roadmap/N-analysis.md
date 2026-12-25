@@ -8,27 +8,27 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | --- | --- | --- | --- | --- | --- |
 | N1 | Calculus | undergraduate | 1 | F1 | 550 |
 | N2 | Multivariable Calculus | undergraduate | 1 | N1, A1 | 500 |
-| N3 | Real Analysis | undergraduate | 2 | N1 | 450 |
-| N4 | Ordinary Differential Equations | undergraduate | 2 | N2, N3, A2 | 400 |
+| N3 | Real Analysis | undergraduate | 2 | N1 | 464 |
+| N4 | Ordinary Differential Equations | undergraduate | 2 | N2, N3, A2 | 427 |
 | N5 | Complex Analysis | undergraduate | 2 | N2, N3 | 450 |
 | N6 | Measure | undergraduate | 3 | N2, G1 | 450 |
 | N7 | Functional Analysis | undergraduate | 3 | N6, A2 | 450 |
 | N8 | Fourier Analysis | undergraduate | 4 | N5, N7 | 400 |
 | N9 | Partial Differential Equations | undergraduate | 4 | N4, N8 | 450 |
-| N10 | Dynamical Systems | undergraduate | 3 | N4, G1 | 400 |
+| N10 | Dynamical Systems | undergraduate | 3 | N4, G1 | 429 |
 | N11 | Elliptic Equations | graduate | | N9 | 500 |
-| N12 | Spectral Theory | graduate | | N8 | 400 |
-| N13 | Harmonic Analysis | graduate | | N8 | 450 |
+| N12 | Spectral Theory | graduate | | N8 | 413 |
+| N13 | Harmonic Analysis | graduate | | N8 | 475 |
 | N14 | Operator Algebras | graduate | | N12 | 450 |
 | N15 | Several Complex Variables | graduate | | N5, N7, G4 | 400 |
 | N16 | Ergodic Theory | graduate | | N10, N7, P3 | 400 |
-| N17 | Calculus of Variations | graduate | | N11 | 400 |
+| N17 | Calculus of Variations | graduate | | N11, C8 | 400 |
 | N18 | Nonlinear Dispersive and Wave Equations | research | | N22 | 450 |
 | N19 | Microlocal Analysis | graduate | | N11, N13, G4 | 400 |
-| N20 | Geometric Measure Theory | graduate | | N11, G4 | 400 |
+| N20 | Geometric Measure Theory | graduate | | N11, G4 | 530 |
 | N21 | Optimal Transport | research | | N17, P3, G8 | 400 |
 | N22 | Evolution Equations | graduate | | N11, N13 | 450 |
-| N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 450 |
+| N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 577 |
 | N24 | Integral Equations | graduate | | N8 | 400 |
 | N25 | Differential and Difference Equations in the Complex Domain | graduate | | N23, N24, G5 | 400 |
 | N26 | Abstract Harmonic Analysis | graduate | | N14, G12 | 400 |
@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 21,700 pages; by level: undergraduate 10 volumes, 4,500 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,300 pages; year 3: 3 volumes, 1,300 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,150 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 22,115 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,495 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
@@ -120,7 +120,7 @@ slug: real-analysis
 level: undergraduate
 year: 2
 prereqs: [N1]
-pages: 450
+pages: 464
 msc: [26A, 54E, 46B]
 status: released
 ```
@@ -144,7 +144,7 @@ slug: ordinary-differential-equations
 level: undergraduate
 year: 2
 prereqs: [N2, N3, A2]
-pages: 400
+pages: 427
 msc: [34A, 34B, 34C, 34D]
 status: released
 ```
@@ -218,7 +218,7 @@ year: 3
 prereqs: [N6, A2]
 pages: 450
 msc: [46A, 46B, 46C, 47A]
-status: writing
+status: released
 ```
 
 **Why read it.** A differential or integral equation is a linear map between spaces of functions, so to solve it is to invert a linear map in infinite dimensions. Functional analysis tells you when that is possible. Its tools carry to PDE, quantum mechanics, probability and optimization.
@@ -242,7 +242,7 @@ year: 4
 prereqs: [N5, N7]
 pages: 400
 msc: [42A, 42B, 43A]
-status: writing
+status: released
 ```
 
 **Why read it.** Fourier analysis writes a function as a sum of waves. With it you solve the heat equation, evaluate ζ(2), prove Weyl's equidistribution theorem, understand why a sampled signal can be recovered, and meet the transform that the fast Fourier transform computes.
@@ -266,7 +266,7 @@ year: 4
 prereqs: [N4, N8]
 pages: 450
 msc: [35A, 35J, 35K, 35L, 35F]
-status: writing
+status: released
 ```
 
 **Why read it.** Heat, waves, electrostatics and traffic all obey partial differential equations, and each of the three model equations behaves in its own way: Laplace's equation smooths, the heat equation forgets, the wave equation carries signals at finite speed. This volume teaches the classical methods that solve them and the estimates that prove the solutions are unique.
@@ -288,7 +288,7 @@ slug: dynamical-systems
 level: undergraduate
 year: 3
 prereqs: [N4, G1]
-pages: 400
+pages: 429
 msc: [37B, 37C, 37E, 37G]
 status: released
 ```
@@ -313,9 +313,9 @@ title: Elliptic Equations
 slug: elliptic-equations
 level: graduate
 prereqs: [N9]
-pages: 450
+pages: 500
 msc: [35J, 35B, 46E]
-status: writing
+status: released
 ```
 
 **Why read it.** Elliptic equations describe states of equilibrium, and their theory is the model for all regularity theory: you first find a weak solution in a Sobolev space, and then you prove that it is smooth. The methods of this volume return in geometry, probability and the calculus of variations.
@@ -338,9 +338,9 @@ title: Spectral Theory
 slug: spectral-theory
 level: graduate
 prereqs: [N8]
-pages: 400
+pages: 413
 msc: [47A, 47B, 81Q, 35P]
-status: writing
+status: released
 ```
 
 **Why read it.** The operators of quantum mechanics and of PDE are unbounded, and the spectral theorem of N7 does not apply to them. This volume gives the spectral theorem for unbounded self-adjoint operators, the tests that show an operator is self-adjoint, and the methods that locate its spectrum.
@@ -363,9 +363,9 @@ title: Harmonic Analysis
 slug: harmonic-analysis
 level: graduate
 prereqs: [N8]
-pages: 450
+pages: 475
 msc: [42B, 42A]
-status: writing
+status: released
 ```
 
 **Why read it.** Many estimates in PDE, geometry and number theory reduce to bounds for a few operators: maximal functions, singular integrals and Fourier multipliers. This volume proves those bounds and introduces the restriction and Kakeya problems, where the field is now most active.
@@ -440,7 +440,7 @@ level: graduate
 prereqs: [N10, N7, P3]
 pages: 400
 msc: [37A, 28D]
-status: writing
+status: released
 ```
 
 **Why read it.** Ergodic theory studies the statistics of orbits: how much time a typical orbit spends in a given set. Its theorems give a law of large numbers for dynamics, and its methods prove results in number theory and combinatorics, such as Szemerédi's theorem on arithmetic progressions.
@@ -513,7 +513,7 @@ title: Geometric Measure Theory
 slug: geometric-measure-theory
 level: graduate
 prereqs: [N11, G4]
-pages: 400
+pages: 530
 msc: [28A, 26B, 49Q]
 status: writing
 ```
@@ -563,9 +563,9 @@ title: Special Functions, Asymptotics and Approximation
 slug: special-functions-asymptotics-approximation
 level: graduate
 prereqs: [N4, N8]
-pages: 450
+pages: 577
 msc: [33B, 33C, 40E, 40G, 41A, 44A, 42C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Physics and number theory need concrete functions and concrete numbers: the gamma function, Bessel functions, orthogonal polynomials, the size of a sum or an integral as a parameter grows. This volume gives the classical methods that compute them: summation and Tauberian theorems, asymptotic expansions, integral transforms and best approximation by polynomials.
@@ -1390,6 +1390,7 @@ Classes 39, 40 and 44 are the thinnest. Class 39 has two chapters in N25 (linear
 - **Prerequisites.** N1 takes [F1] (05_year_one.md), so N3 drops F1, which is now redundant, and takes [N1]. N6 takes [N2, G1] in place of [G1], because Lebesgue measure in ℝ^n uses the change of variables of N2. N20 takes [N11, G4] in place of [N17, G4], so that geometric measure theory does not wait for the calculus of variations. The last step of its milestone uses the theorem of De Giorgi, Nash and Moser and the estimates of Schauder, which are in N11. All other old prerequisites stay.
 - **N3.** The chapters change. N1 now holds the Riemann integral, uniform convergence and power series, and N2 holds the inverse and implicit function theorems in ℝ^n, so N3 works in metric and normed spaces and ends with Stone-Weierstrass and Arzelà-Ascoli. Lebesgue's criterion for Riemann integrability has its home in N3, chapter 12, as 05_year_one.md requires.
 - **N5.** The chapters are reordered so that the Riemann mapping theorem is the milestone.
+- **N11.** The budget goes from 450 to 500 pages (2026-12-23, [59_n11.md](../59_n11.md), Section 1.3).
 - **N18.** Retitled from Evolution Equations to Nonlinear Dispersive and Wave Equations, and split. The linear theory, semigroups, Strichartz estimates and the first results on Navier-Stokes go to the new graduate volume N22 Evolution Equations. Fluid equations go to N30 Mathematical Fluid Dynamics and kinetic equations to N31 Kinetic Theory. N18 keeps the code and is now research, with prerequisite [N22].
 - **Moved chapters.** The old N13 chapter on harmonic analysis on groups moves to the new N26 Abstract Harmonic Analysis. The old N17 chapter on the minimal surface equation moves to N20 (chapter 11) and N34; N17 gets a chapter on Hamilton-Jacobi equations and viscosity solutions in its place.
 - **New graduate volumes.** N22 Evolution Equations; N23 Special Functions, Asymptotics and Approximation (classes 33, 40, 41, 44); N24 Integral Equations (45, 47); N25 Differential and Difference Equations in the Complex Domain (34, 39); N26 Abstract Harmonic Analysis (43); N27 Smooth Dynamical Systems; N28 Index Theory (58); N29 Geometric Function Theory (30, 31).
@@ -1397,3 +1398,4 @@ Classes 39, 40 and 44 are the thinnest. Class 39 has two chapters in N25 (linear
 - **Homogeneous dynamics.** X8 Homogeneous Dynamics stays on shelf X. This shelf does not repeat it; N42 treats the smooth side of rigidity and points to X8.
 - **Overlap with shelf G.** N34 Minimal Surfaces and Min-Max Theory overlaps G20 Geometric Analysis, which covers minimal surfaces with mean curvature flow and Ricci flow. N34 is the home of min-max theory and the regularity of minimal hypersurfaces; G20 should point to it. N28 Index Theory and the class 58 split follow the agreed line: this shelf covers elliptic operators and index theory, shelf G the topology and geometry of manifolds.
 - **Dropped.** No old code is dropped.
+- **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: N3 464 (was 450), N4 427 (was 400), N10 429 (was 400), N12 413 (was 400), N13 475 (was 450), N20 530 (was 400).

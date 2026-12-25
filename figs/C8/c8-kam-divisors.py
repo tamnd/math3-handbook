@@ -42,9 +42,9 @@ def stairs(v):
     return pts
 
 
-ALT = ("Two panels with logarithmic scales, the least divisor over m. Left: an accent staircase falls to the right and "
-       "stays just above a dashed straight line. Right: a staircase falls in three steps and at m = 5 drops vertically "
-       "to the bottom of the picture.")
+ALT = ("Two panels with logarithmic scales, the least divisor over m. Left: an accent staircase falls to the right "
+       "and stays just above a dashed straight line. Right: a staircase has one step down at m = 2 and at m = 5 "
+       "drops vertically to the bottom of the picture.")
 
 
 @figure("c8-kam-divisors", size=(FULL, 2.4), panels=2, aspect="auto", alt=ALT)

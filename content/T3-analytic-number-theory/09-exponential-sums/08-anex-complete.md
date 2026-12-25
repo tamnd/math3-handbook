@@ -44,7 +44,7 @@ $$ \Big|\sum_{n \in I} g(n) \Big| \le \frac Nq \, |\hat g(0)| + (1 + \log q) \ma
 :::
 
 ::: proof
-We have $g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$. Add over $n \in I$. The class $h = 0$ gives the first term. For $1 \le |h| \le \frac q2$ the sum of $e(-\frac{hn}{q})$ over $n \in I$ is at most $\frac{q}{2|h|}$ by @lem:anex-geometric. So the other classes give at most $\max |\hat g(h)| \cdot \sum_{1 \le h \le q/2} \frac1h$, and this sum is at most $1 + \log q$.
+We have $g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$. Add over $n \in I$. The class $h = 0$ gives the first term. For $1 \le |h| \le \frac q2$ the sum of $e(-\frac{hn}{q})$ over $n \in I$ is at most $\frac{q}{2|h|}$ in absolute value by @lem:anex-geometric. So the other classes give at most $\max |\hat g(h)| \cdot \sum_{1 \le h \le q/2} \frac1h$, and this sum is at most $1 + \log q$.
 :::
 
 ::: example ex:anex-inverses (Inverses of small numbers)

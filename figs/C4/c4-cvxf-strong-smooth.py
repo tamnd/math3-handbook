@@ -47,9 +47,9 @@ def up(x):
 assert all(low(x) - 1e-12 <= f(x) <= up(x) + 1e-12 for x in GRID)
 YMAX = 6.0
 
-ALT = ("A convex curve, rising from left to right, with two parabolas that touch it at x = 1. The wider parabola lies "
-       "below the curve and the narrower one above it. A dashed straight line, the tangent at x = 1, lies below all "
-       "three.")
+ALT = ("A convex curve with its lowest point near x = -1, and two parabolas that touch it at x = 1. The wider "
+       "parabola lies below the curve and the narrower one above it. A dashed straight line, the tangent at x = 1, "
+       "lies below all three.")
 
 
 @figure("c4-cvxf-strong-smooth", size=(WIDE, 2.5), aspect="auto", alt=ALT)

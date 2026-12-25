@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G9-differential-topology/11-immersions-h-principle/notes.md
-source_hash: "97220d4b"
+source_hash: "f7726115"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Phillips chứng minh định lý về các phép ngập của các đa tạp m�
 
 ## Đi tiếp từ đây
 
-Chỉ số quay của các đường cong phẳng cũng thuộc về G3, nơi nó được nghiên cứu cùng với độ cong. G10 trở lại với các phép nhúng đẳng cự. Trong nhiều tình huống của G10, trường hợp trơn là cứng, còn trường hợp $C^1$ của @thm:hpri-nash-kuiper lại mềm dẻo. G36 xét ranh giới giữa các bài toán mềm dẻo và các bài toán cứng, với các đa tạp symplectic và các đa tạp tiếp xúc là lĩnh vực chính.
+Chỉ số quay của các đường cong phẳng cũng thuộc về G3, nơi nó được nghiên cứu cùng với độ cong. G3 cũng xét các phép nhúng đẳng cự của mặt, trong Chương 12. Trong nhiều tình huống ở đó, trường hợp trơn là cứng, còn trường hợp $C^1$ của @thm:hpri-nash-kuiper lại mềm dẻo. G36 xét ranh giới giữa các bài toán mềm dẻo và các bài toán cứng, với các đa tạp symplectic và các đa tạp tiếp xúc là lĩnh vực chính.
 
 Trong cuốn sách này, chương này là một điểm cuối: các Chương 9 và 10 không dùng nó. Chứng minh nguyên lý h bằng xấp xỉ holonomic trong cuốn sách của Eliashberg và Mishachev là con đường thứ hai đến các định lý của @sec:hpri-flexible.
 

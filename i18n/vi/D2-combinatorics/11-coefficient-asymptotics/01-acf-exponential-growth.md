@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng mũ
 source: content/D2-combinatorics/11-coefficient-asymptotics/01-acf-exponential-growth.md
-source_hash: "bf483ba8"
+source_hash: "99e5c640"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,16 +12,13 @@ với ba phần có độ lớn khác nhau. Thừa số mũ $K^n$ là lớn nh�
 
 ## Tốc độ tăng
 
-::: definition def:acf-growth-rate (Tốc độ tăng mũ)
+::: definition def:acf-growth-rate (Tốc độ tăng mũ) {lean="none: thư viện này chỉ có định nghĩa cho dãy số thực và tốc độ tăng hữu hạn"}
 Một dãy $(a_n)$ các số thực hoặc phức có **tốc độ tăng mũ** $K \ge 0$ khi với mỗi $\varepsilon > 0$:
 
 1. $\lvert a_n \rvert \le (K + \varepsilon)^n$ với mọi $n$ đủ lớn, và
 2. $\lvert a_n \rvert \ge (K - \varepsilon)^n$ với vô hạn $n$.
 
 Nếu các số $\lvert a_n \rvert^{1/n}$ không bị chặn, tốc độ tăng là $\infty$.
-:::
-
-::: lean def:acf-growth-rate
 :::
 
 Mỗi dãy có đúng một tốc độ tăng: đó là giới hạn lớn nhất của một dãy con của $\lvert a_n \rvert^{1/n}$, tức là giới hạn trên của N1. Khi $\lvert a_n \rvert^{1/n}$ có giới hạn, tốc độ tăng là giới hạn này. Một thừa số làm thay đổi tốc độ tăng ít hơn mọi $(1 + \varepsilon)^n$ thì bị mất: $n^3 2^n$ và $2^n / n$ đều có tốc độ tăng 2, vì $n^{3/n} \to 1$. Vậy tốc độ tăng thấy $K$ trong @eq:acf-shape và không thấy gì hơn.

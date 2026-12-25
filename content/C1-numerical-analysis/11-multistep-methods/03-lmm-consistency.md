@@ -10,7 +10,7 @@ We call the method @eq:lmm-method a [[consistent-method|consistent method]] if
 $$ \rho(1) = 0 \qquad \text{and} \qquad \rho'(1) = \sigma(1) . $$ {#eq:lmm-consistent}
 The first condition says that the constant solutions of $y' = 0$ satisfy the method with $f = 0$: put $y_{n + j} = c$ into @eq:lmm-method, and the left side is $c \rho(1)$. The second says that the solution $y = t$ of $y' = 1$ satisfies it too: with $y_{n + j} = t_n + jh$ and $f_{n + j} = 1$, the left side is $t_n \rho(1) + h \rho'(1)$ and the right side is $h \sigma(1)$. For $k = 1$ and $\rho(\zeta) = \zeta - 1$, the condition $\sigma(1) = 1$ says $\beta_0 + \beta_1 = 1$, and the increment function of the one-step method $y_{n + 1} = y_n + h (\beta_0 f_n + \beta_1 f_{n + 1})$ tends to $(\beta_0 + \beta_1) f$. So the two notions agree.
 
-::: proposition prop:lmm-consistency (Consistency)
+::: proposition prop:lmm-consistency (Consistency) {lean="none: this library has only the condition `C_0 = C_1 = 0` for the two polynomials, not the order or the bound of the local error"}
 1. The method @eq:lmm-method is consistent if and only if $C_0 = C_1 = 0$, and if and only if it has order at least 1.
 2. Let the method be consistent, and let the solution $y$ of @eq:osm-ivp be in $C^{1}[t_0, T]$. Let $\omega(\delta)$ be the largest value of $\lvert y'(s) - y'(t) \rvert$ for $s, t \in [t_0, T]$ with $\lvert s - t \rvert \le \delta$. Then
 $$ \lvert \tau_{n + k} \rvert \le c \, h \, \omega(kh) , \qquad c = \sum_{j = 0}^{k} \big( j \lvert \alpha_j \rvert + \lvert \beta_j \rvert \big) , $$ {#eq:lmm-tau-small}
@@ -21,9 +21,6 @@ for all $n$ with $t_{n + k} \le T$, and $\omega(kh) \to 0$ as $h \to 0$.
 By @eq:lmm-constants, $C_0 = \sum_j \alpha_j = \rho(1)$ and $C_1 = \sum_j j \alpha_j - \sum_j \beta_j = \rho'(1) - \sigma(1)$. So part 1 is @thm:lmm-order-conditions with $p = 1$. For part 2, write $t = t_n$ and
 $$ y(t + jh) = y(t) + jh \, y'(t) + \int_0^{jh} \big( y'(t + s) - y'(t) \big) \, ds , \qquad y'(t + jh) = y'(t) + r_j , $$
 where the integral has the size at most $jh \, \omega(kh)$ and $\lvert r_j \rvert \le \omega(kh)$. Put this into @eq:lmm-operator. The terms with $y(t)$ and $h y'(t)$ have the factors $C_0 = 0$ and $C_1 = 0$, and what is left is at most $\sum_j (j \lvert \alpha_j \rvert h + \lvert \beta_j \rvert h) \, \omega(kh)$. Finally $y'$ is continuous on the closed interval, so it is [[uniform-continuity|uniformly continuous]], and $\omega(\delta) \to 0$ as $\delta \to 0$.
-:::
-
-::: lean prop:lmm-consistency
 :::
 
 Part 2 asks only for $y \in C^{1}$, and this holds whenever $f$ is continuous. It is the form we use in the proof of convergence: the local errors are $o(h)$, so their sum over $(T - t_0)/h$ steps tends to 0.

@@ -13,6 +13,9 @@ Let $V$ be an open set of points $(q, t)$ with $t > t_0$. For each $(q, t) \in V
 $$ \mathcal{S}(q, t) = \int_{t_0}^tL\bigl( \gamma_{q, t}(s), \gamma_{q, t}'(s), s \bigr)\,ds . $$ {#eq:hjac-principal}
 :::
 
+::: lean def:hjac-principal-function
+:::
+
 In Chapter 3 the letter $S$ means the action of any curve (@def:varp-action). Here only motions are admitted, and $\mathcal{S}$ is a function on $V$, not on a space of curves.
 
 When does such a family exist? If the derivative of the end $q$ with respect to $p_0$ is invertible at one motion, then @thm:inverse-function gives a family near it. For short times this is the case. Indeed $q = q_0 + (t - t_0)\,\partial H/\partial p(q_0, p_0, t_0) + O((t - t_0)^2)$, and the same holds for the derivatives in $p_0$, uniformly on compact sets of $p_0$. The matrix $\partial^2H/\partial p^2$ is invertible, since $L$ is hyperregular. So the derivative of $q$ is invertible for small $t - t_0 > 0$. At $t = t_0$ itself all motions are at $q_0$, and $\mathcal{S}$ has a singularity there.
@@ -21,6 +24,9 @@ When does such a family exist? If the derivative of the end $q$ with respect to 
 On $V$ the function $\mathcal{S}$ is smooth, and
 $$ d\mathcal{S} = p\,dq - H\,dt , $$ {#eq:hjac-dprincipal}
 where $p$ is the last momentum of $\gamma_{q, t}$, and $H$ is taken at $(q, p, t)$. So $\mathcal{S}$ solves the Hamilton-Jacobi equation @eq:hjac-time.
+:::
+
+::: lean thm:hjac-principal-function
 :::
 
 You prove this in @exr:hjac-principal-function. The formula for $\partial\mathcal{S}/\partial q$ comes from the first variation (@thm:varp-first-variation) with a moving end. For a motion the integral in @eq:varp-first-variation-parts is $0$, and only the end term $L_v \cdot h = p \cdot h$ is left.
@@ -53,6 +59,9 @@ Let $L$ and $H$ not depend on $t$, and let $t_0 = 0$. Then we may ask for the mo
 ::: definition def:hjac-characteristic-function (Hamilton's characteristic function)
 Suppose that $\partial^2\mathcal{S}/\partial t^2 \ne 0$ at a point of $V$. Near it, solve $-\partial\mathcal{S}/\partial t(q, t) = E$ for $t = t(q, E)$. **Hamilton's characteristic function** is
 $$ W(q, E) = \mathcal{S}(q, t(q, E)) + E\,t(q, E) . $$ {#eq:hjac-characteristic}
+:::
+
+::: lean def:hjac-characteristic-function
 :::
 
 The number $E = -\partial\mathcal{S}/\partial t$ is the energy of the motion, by @eq:hjac-dprincipal. So $W$ comes from $-\mathcal{S}$ by the same step that makes $H$ from $L$, now in the pair $(t, E)$. From $dW = d\mathcal{S} + E\,dt + t\,dE$ we get

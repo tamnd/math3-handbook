@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G8-riemannian-geometry/07-second-variation/notes.md
-source_hash: "aaa9a170"
+source_hash: "ccba3d71"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Synge dùng các đường trắc địa đóng trong [@synge1936]. Weinstein t�
 
 ## Đi tiếp từ đây
 
-Chương 9 so sánh các dạng chỉ số cho hai cận của độ cong. Chương đó cũng dùng miền cắt và bổ đề Klingenberg để tìm một cận dưới cho bán kính đơn ánh. Chương 12 trở lại với $\operatorname{Ric} > 0$ và $\operatorname{Ric} \ge 0$ bằng các dạng vi phân. Cuốn G9 đang được lên kế hoạch có lý thuyết Morse. Cuốn G11 đang được lên kế hoạch có tính tuần hoàn Bott, vốn có thể chứng minh bằng chỉ số này. Cuốn G41 đang được lên kế hoạch có định lý của Cheng.
+Chương 9 so sánh các dạng chỉ số cho hai cận của độ cong. Chương đó cũng dùng miền cắt và bổ đề Klingenberg để tìm một cận dưới cho bán kính đơn ánh. Chương 12 trở lại với $\operatorname{Ric} > 0$ và $\operatorname{Ric} \ge 0$ bằng các dạng vi phân. Cuốn G9 có lý thuyết Morse. Cuốn G11 đang được lên kế hoạch có tính tuần hoàn Bott, vốn có thể chứng minh bằng chỉ số này. Cuốn G41 đang được lên kế hoạch có định lý của Cheng.
 
 Trường hợp các mặt nằm trong Chương 12 của G3. Các không gian phủ nằm trong Chương 4 của G5, và danh sách các mặt nằm trong Chương 5 của cuốn đó.
 

@@ -20,6 +20,9 @@ $$ \mathcal{K}(\psi, J) = H_0(I_* + Jz) + \varepsilon c\cos\psi = H_0(I_*) + \tf
 $$ 4\sqrt{\varepsilon\Bigl\lvert\frac ca\Bigr\rvert} + O(\varepsilon) . $$ {#eq:kam-width}
 :::
 
+::: lean prop:kam-resonance-pendulum
+:::
+
 You prove this in @exr:kam-resonance-pendulum. The width is of the order $\sqrt\varepsilon$, although the perturbation has the size $\varepsilon$. So a resonance destroys tori in a layer that is much thicker than one expects from @eq:kam-trivial. The motion in the layer is slow: its period is of the order $1/\sqrt\varepsilon$.
 
 For an analytic $H_1$ the coefficients $c = c_z$ decay exponentially with $\lvert z\rvert$. So the layers of high resonances are thin, and their total size is small. This agrees with claim 2 of @thm:kam-kam.

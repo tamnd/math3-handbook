@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Artin vuông góc"
 source: content/G17-geometric-group-theory/11-cube-complexes/04-spcc-raag.md
-source_hash: "ef0692e2"
+source_hash: "c46803e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,13 +94,13 @@ Nó có một khuyên $v$ cho mỗi $v \in V$, một hình vuông cho mỗi cạ
 :::
 
 ::: figure fig:spcc-salvetti {fig=g17-spcc-salvetti width=0.8}
-Phức liên kết của đỉnh của $S_\Gamma$ với đường đi có các đỉnh $a, b, c, d$. Nó có hai đỉnh cho mỗi chữ cái và bốn cạnh cho mỗi cạnh của $\Gamma$, nên có $8$ đỉnh và $12$ cạnh. Mỗi cạnh của $\Gamma$ cho một vòng gồm bốn cạnh, và không có tam giác nào.
+Phức liên kết của đỉnh của $S_\Gamma$ với đường đi có các đỉnh $a, b, c, d$. Nó có hai đỉnh cho mỗi đỉnh của $\Gamma$ và bốn cạnh cho mỗi cạnh của $\Gamma$, nên có $8$ đỉnh và $12$ cạnh. Mỗi cạnh của $\Gamma$ cho một vòng gồm bốn cạnh, và không có tam giác nào.
 :::
 
 ::: proof
 1\. Các hình vuông được dán theo các từ $[u, v]$ với các cạnh $uv$. Vậy khẳng định này là @prop:cw-presentation, vì các ô có số chiều ít nhất là $3$ không làm thay đổi nhóm (@thm:cw-two-skeleton).
 
-2\. Các cạnh có hướng bắt đầu tại $o$ là $v^+$ (khuyên $v$) và $v^-$ (khuyên ngược của nó) với $v \in V$. Một góc của khối lập phương ứng với $\sigma$ là một cách chọn một dấu $\varepsilon_v$ cho mỗi $v \in \sigma$. Nó cho đơn hình với các đỉnh $v^{\varepsilon_v}$, $v \in \sigma$. Vậy các đỉnh của một đơn hình khác nhau, và chúng xác định $\sigma$ và các dấu. Phức liên kết là một phức đơn hình. Hai đỉnh $u^\varepsilon$ và $v^\delta$ được nối với nhau khi và chỉ khi $u$ và $v$ được nối với nhau trong $\Gamma$. Do đó một tập các đỉnh đôi một được nối với nhau có không quá một dấu cho mỗi chữ cái, và các chữ cái của nó tạo thành một clique. Vậy nó là tập các đỉnh của một đơn hình, và phức liên kết là phức cờ. Bây giờ ta dùng @cor:spcc-cover. Không gian $S_\Gamma$ là compact, nên tác động là hình học theo @cor:qiso-universal-cover.
+2\. Các cạnh có hướng bắt đầu tại $o$ là $v^+$ (khuyên $v$) và $v^-$ (khuyên ngược của nó) với $v \in V$. Một góc của khối lập phương ứng với $\sigma$ là một cách chọn một dấu $\varepsilon_v$ cho mỗi $v \in \sigma$. Nó cho đơn hình với các đỉnh $v^{\varepsilon_v}$, $v \in \sigma$. Vậy các đỉnh của một đơn hình khác nhau, và chúng xác định $\sigma$ và các dấu. Phức liên kết là một phức đơn hình. Hai đỉnh $u^\varepsilon$ và $v^\delta$ được nối với nhau khi và chỉ khi $u$ và $v$ được nối với nhau trong $\Gamma$. Do đó một tập các đỉnh đôi một được nối với nhau có không quá một dấu cho mỗi đỉnh của $\Gamma$, và các đỉnh này của $\Gamma$ tạo thành một clique. Vậy nó là tập các đỉnh của một đơn hình, và phức liên kết là phức cờ. Bây giờ ta dùng @cor:spcc-cover. Không gian $S_\Gamma$ là compact, nên tác động là hình học theo @cor:qiso-universal-cover.
 
 3\. Một clique $\Delta$ với $m$ đỉnh cho $A_\Delta = \mathbb{Z}^m$, theo @cor:spcc-subgroups. Ngược lại, cho $\mathbb{Z}^m \leq A_\Gamma$. Theo @prop:catz-geometric, các phần tử của nó là nửa đơn. Vậy theo @thm:catz-flat-torus, có một phép nhúng đẳng cự của $E^m$ vào $X_\Gamma$. Gọi $F$ là ảnh của nó. Trong các khối lập phương có phần trong gặp $F$, cho $C$ có số chiều lớn nhất $k$, và cho $z \in F$ là một điểm trong phần trong của $C$. Gần $z$, không gian $X_\Gamma$ gồm các điểm trong phần trong của $C$ và của các khối lập phương có $C$ là một mặt. Các khối lập phương loại sau không gặp $F$. Vậy một hình cầu nhỏ của $F$ quanh $z$ nằm trong $C$, và nó là một hình cầu của $E^m$ được nhúng đẳng cự vào $E^k$. Do đó $m \leq k$. Khối lập phương $C$ ứng với một clique có $k$ đỉnh, và $m$ đỉnh trong số đó tạo thành một clique.
 :::

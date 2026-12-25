@@ -8,7 +8,7 @@ For a Gaussian mixture the E step is Bayes' formula @eq:gmm-responsibility, and 
 
 The M step maximizes @eq:gmm-q-mixture for fixed responsibilities $\gamma_{ij}$, with $\gamma_{ij} \ge 0$ and $\sum_j \gamma_{ij} = 1$, and $N_j = \sum_i \gamma_{ij}$, so that $N_1 + \dots + N_k = n$.
 
-::: theorem thm:gmm-m-step (The M step of a Gaussian mixture)
+::: theorem thm:gmm-m-step (The M step of a Gaussian mixture) {lean="none: this library has only the formula for the weights, not for the means and the covariances"}
 Let $N_j > 0$ for all $j$, and put
 $$ \hat\pi_j = \frac{N_j}{n} , \qquad \hat\mu_j = \frac{1}{N_j} \sum_{i=1}^{n} \gamma_{ij} x_i , \qquad \hat\Sigma_j = \frac{1}{N_j} \sum_{i=1}^{n} \gamma_{ij} (x_i - \hat\mu_j)(x_i - \hat\mu_j)^{\mathsf T} . $$ {#eq:gmm-m-step}
 If every $\hat\Sigma_j$ is positive definite, then $\hat\theta$ is the unique maximizer of @eq:gmm-q-mixture.
@@ -30,9 +30,6 @@ $$ Q_j(\hat\mu_j, \Sigma) = -\frac{N_j}{2} \big( g(\Sigma) + p \log(2\pi) \big) 
 We show that $g(\Sigma) > g(S)$ for $\Sigma \ne S$. Let $B = S^{1/2} \Sigma^{-1} S^{1/2}$, a symmetric positive definite matrix with eigenvalues $\lambda_1, \dots, \lambda_p > 0$. Then $\operatorname{tr} B = \operatorname{tr}(\Sigma^{-1} S)$ and $\det B = \det S / \det \Sigma$, so
 $$ g(\Sigma) - g(S) = \operatorname{tr} B - \log\det B - p = \sum_{l=1}^{p} (\lambda_l - \log \lambda_l - 1) \ge 0 . $$
 Equality needs $\lambda_l = 1$ for all $l$, that is $B = I$, that is $\Sigma = S$.
-:::
-
-::: lean thm:gmm-m-step
 :::
 
 When each $\gamma_{ij}$ is 0 or 1, the M step gives the sample mean and the [[sample-covariance|sample covariance]] of each cluster, with the divisor $N_j$.

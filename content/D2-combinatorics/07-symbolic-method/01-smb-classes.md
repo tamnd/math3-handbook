@@ -36,16 +36,13 @@ The copies in the sum matter when the classes share objects. For example $\mathc
 A product of two classes. The class $\mathcal{A}$ has one object of size 1 and two of size 2, coloured in one colour, and $\mathcal{B}$ has one object of size 1 and one of size 3, in another colour. The grid shows all pairs, each with its size $\lvert \alpha \rvert + \lvert \beta \rvert$, and the pairs of size 4 are boxed.
 :::
 
-::: theorem thm:smb-sum-product (Sums and products)
+::: theorem thm:smb-sum-product (Sums and products) {lean="none: this library has the statement only for classes with finitely many objects, not for all classes"}
 Let $\mathcal{A}$ and $\mathcal{B}$ be classes with the generating functions $A(x)$ and $B(x)$. Then $\mathcal{A} + \mathcal{B}$ and $\mathcal{A} \times \mathcal{B}$ are classes, and their generating functions are $A(x) + B(x)$ and $A(x) B(x)$.
 :::
 
 ::: proof
 An object of size $n$ of the sum is an object of size $n$ of one of the two copies, so there are $a_n + b_n$ of them, a finite number. A pair of size $n$ is a pair of objects of the sizes $k$ and $n - k$ for some $0 \le k \le n$, so there are $\sum_{k=0}^{n} a_k b_{n-k}$ of them. This is the coefficient of $x^n$ in $A(x) B(x)$, by the product rule @eq:gf-convolution. In the language of @eq:smb-class-gf,
 $$ \sum_{(\alpha, \beta)} x^{\lvert \alpha \rvert + \lvert \beta \rvert} = \sum_{\alpha} x^{\lvert \alpha \rvert} \sum_{\beta} x^{\lvert \beta \rvert} = A(x) B(x) . $$
-:::
-
-::: lean thm:smb-sum-product
 :::
 
 In the grid of @fig:smb-sum-product, $A(x) = x + 2x^2$ and $B(x) = x + x^3$, so $A(x) B(x) = x^2 + 2x^3 + x^4 + 2x^5$, and the grid has exactly one pair of size 4.

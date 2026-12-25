@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/09-anrh-computing.md
-source_hash: "ed1aae43"
+source_hash: "bf5e4434"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Các dấu đi kèm với một cận cho sai số của công thức Euler-Macl
 
 Khoảng cách trung bình giữa các không điểm ở gần độ cao $t$ xấp xỉ bằng $\frac{2\pi}{\log(t/2\pi)}$. Ta chuẩn hóa:
 $$ \delta_n = (\gamma_{n+1} - \gamma_n) \, \frac{1}{2\pi} \log \frac{\gamma_n}{2\pi} . $$ {#eq:anrh-spacing}
-Với 649 không điểm tới 1 000, trung bình của $\delta_n$ là 0.998. Giá trị nhỏ nhất là 0.236, tại $\gamma_n = 750.656$, và giá trị lớn nhất là 2.201, tại $\gamma_n = 650.669$. Chỉ có 45 trong số 648 giá trị nhỏ hơn $\frac12$. Với các điểm ngẫu nhiên độc lập, số giá trị như vậy được kỳ vọng là khoảng 255. Các không điểm dường như đẩy nhau (@fig:anrh-spacing).
+649 không điểm tới 1 000 cho 648 giá trị của $\delta_n$. Trung bình của chúng là 0.998. Giá trị nhỏ nhất là 0.236, tại $\gamma_n = 750.656$, và giá trị lớn nhất là 2.201, tại $\gamma_n = 650.669$. Chỉ có 45 trong số 648 giá trị nhỏ hơn $\frac12$. Với các điểm ngẫu nhiên độc lập, số giá trị như vậy được kỳ vọng là khoảng 255. Các không điểm dường như đẩy nhau (@fig:anrh-spacing).
 
 ::: figure fig:anrh-spacing {fig=t3-anrh-spacing width=0.9}
 Các khoảng cách chuẩn hóa $\delta_n$ của 1 000 không điểm đầu tiên. Đường cong nét liền: mật độ $\frac{32}{\pi^2} u^2 e^{-4u^2/\pi}$. Đó là công thức của Wigner cho khoảng cách giữa hai trị riêng liền nhau của các ma trận Hermite ngẫu nhiên, một xấp xỉ tốt của phân phối chính xác. Đường cong nét đứt: $e^{-u}$ cho các điểm độc lập.

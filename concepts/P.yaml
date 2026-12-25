@@ -4464,3 +4464,284 @@
     vi: []
   home: P8/12-generic-chaining/08-gnc-measures
   prerequisites: [bernoulli-process]
+- id: shannon-entropy
+  term:
+    en: Shannon entropy
+    vi: entropy Shannon
+  forms:
+    en: [Shannon entropies]
+    vi: []
+  home: P5/01-entropy-chain-rule/03-entr-entropy
+  prerequisites: [discrete-random-variable]
+- id: bit-of-information
+  term:
+    en: bit of information
+    vi: bit thông tin
+  forms:
+    en: [bits of information]
+    vi: []
+  home: P5/01-entropy-chain-rule/03-entr-entropy
+  prerequisites: [shannon-entropy]
+- id: gibbs-inequality-entropy
+  term:
+    en: Gibbs' inequality
+    vi: bất đẳng thức Gibbs
+  forms:
+    en: []
+    vi: []
+  home: P5/01-entropy-chain-rule/03-entr-entropy
+  prerequisites: [shannon-entropy]
+- id: joint-entropy
+  term:
+    en: joint entropy
+    vi: entropy đồng thời
+  forms:
+    en: [joint entropies]
+    vi: []
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
+  prerequisites: [shannon-entropy]
+- id: conditional-entropy-variable
+  term:
+    en: conditional entropy of a random variable
+    vi: entropy có điều kiện của biến ngẫu nhiên
+  forms:
+    en: [conditional entropies of random variables]
+    vi: []
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
+  prerequisites: [shannon-entropy, conditional-probability]
+- id: entropy-chain-rule
+  term:
+    en: chain rule for entropy
+    vi: quy tắc dây chuyền cho entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
+  prerequisites: [joint-entropy, conditional-entropy-variable]
+- id: grouping-rule-entropy
+  term:
+    en: grouping rule for entropy
+    vi: quy tắc nhóm cho entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/01-entropy-chain-rule/06-entr-axioms
+  prerequisites: [shannon-entropy]
+# P5 Information Theory, Chapter 2
+- id: divergence-finite-laws
+  term:
+    en: divergence of two laws
+    vi: độ phân kỳ của hai phân phối
+  forms:
+    en: [divergence, divergences]
+    vi: [độ phân kỳ]
+  home: P5/02-divergence-information/02-mutu-divergence
+  prerequisites: [probability-mass-function]
+- id: log-sum-inequality
+  term:
+    en: log sum inequality
+    vi: bất đẳng thức tổng lôgarit
+  forms:
+    en: []
+    vi: []
+  home: P5/02-divergence-information/02-mutu-divergence
+  prerequisites: [divergence-finite-laws]
+- id: mutual-information
+  term:
+    en: mutual information
+    vi: thông tin tương hỗ
+  forms:
+    en: []
+    vi: []
+  home: P5/02-divergence-information/03-mutu-information
+  prerequisites: [divergence-finite-laws, joint-probability-mass-function, independent-random-variables]
+- id: conditional-mutual-information
+  term:
+    en: conditional mutual information
+    vi: thông tin tương hỗ có điều kiện
+  forms:
+    en: []
+    vi: []
+  home: P5/02-divergence-information/03-mutu-information
+  prerequisites: [mutual-information, conditional-probability-mass-function]
+- id: information-markov-triple
+  term:
+    en: Markov triple of random variables
+    vi: bộ ba Markov của các biến ngẫu nhiên
+  forms:
+    en: [Markov triple, Markov triples]
+    vi: [bộ ba Markov]
+  home: P5/02-divergence-information/05-mutu-data-processing
+  prerequisites: [conditional-mutual-information]
+- id: data-processing-inequality
+  term:
+    en: data processing inequality
+    vi: bất đẳng thức xử lý dữ liệu
+  forms:
+    en: [data processing inequalities]
+    vi: []
+  home: P5/02-divergence-information/05-mutu-data-processing
+  prerequisites: [mutual-information, information-markov-triple]
+- id: strong-data-processing-inequality
+  term:
+    en: strong data processing inequality
+    vi: bất đẳng thức xử lý dữ liệu mạnh
+  forms:
+    en: [strong data processing inequalities]
+    vi: []
+  home: P5/02-divergence-information/06-mutu-contraction
+  prerequisites: [data-processing-inequality]
+- id: stein-lemma-testing
+  term:
+    en: Stein's lemma for tests
+    vi: bổ đề Stein cho kiểm định
+  forms:
+    en: []
+    vi: []
+  home: P5/02-divergence-information/08-mutu-testing
+  prerequisites: [divergence-finite-laws]
+- id: maximum-entropy-law
+  term:
+    en: law of maximum entropy
+    vi: phân phối có entropy cực đại
+  forms:
+    en: [laws of maximum entropy]
+    vi: []
+  home: P5/02-divergence-information/09-mutu-max-entropy
+  prerequisites: [divergence-finite-laws, expectation]
+- id: information-projection
+  term:
+    en: information projection
+    vi: phép chiếu thông tin
+  forms:
+    en: [information projections]
+    vi: []
+  home: P5/02-divergence-information/09-mutu-max-entropy
+  prerequisites: [divergence-finite-laws]
+# P5 Information Theory, Chapter 3
+- id: entropy-submodularity
+  term:
+    en: submodularity of entropy
+    vi: tính dưới môđun của entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/02-shea-submodular
+  prerequisites: [conditional-entropy-variable, entropy-chain-rule]
+- id: han-inequality
+  term:
+    en: Han's inequality
+    vi: bất đẳng thức Han
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/03-shea-han
+  prerequisites: [entropy-submodularity]
+- id: shearer-inequality
+  term:
+    en: Shearer's inequality
+    vi: bất đẳng thức Shearer
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/04-shea-shearer
+  prerequisites: [entropy-chain-rule, conditional-entropy-variable]
+- id: fractional-edge-cover
+  term:
+    en: fractional edge cover
+    vi: phủ cạnh phân số
+  forms:
+    en: [fractional edge covers]
+    vi: []
+  home: P5/03-entropy-inequalities/05-shea-triangles
+  prerequisites: [simple-graph]
+- id: kahn-independent-sets-bound
+  term:
+    en: Kahn's bound for independent sets
+    vi: cận Kahn cho tập độc lập
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/06-shea-kahn
+  prerequisites: [shearer-inequality, independent-set, bipartite-graph, regular-graph]
+- id: bregman-theorem
+  term:
+    en: Brègman's theorem
+    vi: định lý Brègman
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/07-shea-bregman
+  prerequisites: [entropy-chain-rule, perfect-matching]
+- id: entropic-ruzsa-distance
+  term:
+    en: entropic Ruzsa distance
+    vi: khoảng cách Ruzsa theo entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/08-shea-sums
+  prerequisites: [shannon-entropy, abelian-group]
+- id: non-shannon-inequality
+  term:
+    en: non-Shannon inequality
+    vi: bất đẳng thức không thuộc kiểu Shannon
+  forms:
+    en: [non-Shannon inequalities]
+    vi: []
+  home: P5/03-entropy-inequalities/09-shea-beyond
+  prerequisites: [entropy-submodularity, conditional-mutual-information]
+- id: asymptotic-equipartition-property
+  term:
+    en: asymptotic equipartition property
+    vi: tính chất phân hoạch đều tiệm cận
+  forms:
+    en: [equipartition property]
+    vi: []
+  home: P5/04-equipartition/02-aepr-theorem
+  prerequisites: [shannon-entropy]
+- id: varentropy
+  term:
+    en: varentropy
+    vi: phương sai thông tin
+  forms:
+    en: []
+    vi: []
+  home: P5/04-equipartition/02-aepr-theorem
+  prerequisites: [shannon-entropy, variance]
+- id: typical-set
+  term:
+    en: typical set
+    vi: tập điển hình
+  forms:
+    en: [typical sets]
+    vi: []
+  home: P5/04-equipartition/03-aepr-typical
+  prerequisites: [shannon-entropy]
+- id: type-class-word
+  term:
+    en: type class of a word
+    vi: lớp kiểu của một từ
+  forms:
+    en: [type class, type classes]
+    vi: [lớp kiểu]
+  home: P5/04-equipartition/05-aepr-types
+  prerequisites: [probability-mass-function]
+- id: entropy-rate
+  term:
+    en: entropy rate
+    vi: tốc độ entropy
+  forms:
+    en: [entropy rates]
+    vi: []
+  home: P5/04-equipartition/06-aepr-rate
+  prerequisites: [shannon-entropy]
+- id: ergodic-source
+  term:
+    en: ergodic source
+    vi: nguồn ergodic
+  forms:
+    en: [ergodic sources]
+    vi: []
+  home: P5/04-equipartition/08-aepr-ergodic
+  prerequisites: [entropy-rate]

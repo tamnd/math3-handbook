@@ -1,7 +1,7 @@
 ---
 title: "Đường cong chính và đường tiệm cận"
 source: content/G3-curves-and-surfaces/05-gauss-map/05-gmap-lines.md
-source_hash: "ad19ab96"
+source_hash: "1f42ac58"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Bốn loại điểm đi kèm với bốn hình ảnh của dạng cơ bản th�
 ::: lean def:gmap-dupin
 :::
 
-::: proposition prop:gmap-dupin (Hình dạng của chỉ đồ)
+::: proposition prop:gmap-dupin (Hình dạng của chỉ đồ) {lean="none: thư viện này chỉ có điểm phẳng và các khoảng cách trên các tia, chưa có các hình dạng của phần 1 đến phần 3"}
 Viết $\mathbf{w} = \xi\,\mathbf{e}_1 + \eta\,\mathbf{e}_2$ theo các phương chính. Khi đó chỉ đồ là tập $k_1\xi^2 + k_2\eta^2 = \pm 1$, và:
 
 1. tại một điểm eliptic, nó là một đường elip với các bán trục $1/\sqrt{\lvert k_1 \rvert}$ và $1/\sqrt{\lvert k_2 \rvert}$ dọc theo các phương chính;
@@ -104,9 +104,6 @@ Với một vectơ đơn vị $\mathbf{T}$ có $k_n(\mathbf{T}) \ne 0$, chỉ đ
 
 ::: proof
 Theo @thm:gmap-euler, $II(\xi\mathbf{e}_1 + \eta\mathbf{e}_2) = k_1\xi^2 + k_2\eta^2$. Tại một điểm eliptic, $k_1$ và $k_2$ cùng dấu, nên một trong hai phương trình vô nghiệm và phương trình kia là một đường elip. Tại một điểm hyperbolic, hai phương trình cho các đường hypebol với các tiệm cận $k_1\xi^2 + k_2\eta^2 = 0$, tức các phương tiệm cận của @prop:gmap-asymptotic. Tại một điểm parabolic, chẳng hạn $k_2 = 0 \ne k_1$, tập này là $\xi = \pm 1/\sqrt{\lvert k_1 \rvert}$. Tại một điểm dẹt, $II = 0$. Cuối cùng $II(r\mathbf{T}) = r^2 k_n(\mathbf{T})$, bằng $\pm 1$ khi $r = 1/\sqrt{\lvert k_n(\mathbf{T}) \rvert}$.
-:::
-
-::: lean prop:gmap-dupin
 :::
 
 Chỉ đồ có một ý nghĩa trực tiếp. Theo @eq:gmap-height, một mặt phẳng song song với $T_{\mathbf{p}}S$ ở độ cao nhỏ $\varepsilon$ cắt $S$ gần $\mathbf{p}$ theo một đường cong gần với tập $\frac12 II_{\mathbf{p}}(\mathbf{w}) = \varepsilon$. Đây là chỉ đồ được co giãn với hệ số $\sqrt{2\lvert\varepsilon\rvert}$, phần ứng với $+1$ khi $\varepsilon > 0$ và phần ứng với $-1$ khi $\varepsilon < 0$. Vậy chỉ đồ là hình dạng của các lát mỏng của mặt song song với mặt phẳng tiếp xúc của nó, như trong @fig:gmap-dupin.

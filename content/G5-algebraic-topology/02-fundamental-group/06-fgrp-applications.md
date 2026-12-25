@@ -18,7 +18,7 @@ This settles three claims of earlier volumes. G1 states after the Tietze theorem
 
 ## Fixed points
 
-::: theorem thm:fgrp-brouwer (Brouwer fixed point theorem in the plane)
+::: theorem thm:fgrp-brouwer (Brouwer fixed point theorem in the plane) {lean="none: the proof needs the retraction of the disc onto its boundary along rays, and it is long"}
 Each map $g \colon D^2 \to D^2$ has a fixed point, a point $x$ with $g(x) = x$.
 :::
 
@@ -62,7 +62,7 @@ The proof counts how often the image of a large circle winds round $0$. S23 prov
 
 ## Spheres and the dimension of space
 
-::: proposition prop:fgrp-sphere (Spheres are simply connected)
+::: proposition prop:fgrp-sphere (Spheres are simply connected) {lean="none: this library has not stated it yet"}
 For $n \ge 2$ the sphere $S^n$ is simply connected.
 :::
 
@@ -72,7 +72,7 @@ The proof is @exr:fgrp-sphere. A loop that misses a point $N$ of $S^n$ lies in $
 A loop on $S^2$ pushed off a point. (a) A loop at $x_0$ that passes through the point $N$. (b) The loop after each short piece is replaced by an arc of a great circle. The new loop misses $N$, and it shrinks to $x_0$ in $S^2 \setminus \{ N \}$, which is homeomorphic to the plane.
 :::
 
-::: corollary cor:fgrp-plane-not-space (The plane is not space)
+::: corollary cor:fgrp-plane-not-space (The plane is not space) {lean="none: the proof needs that the spheres are simply connected, which this library has not stated yet"}
 For $n \ge 3$ the plane $\mathbb{R}^2$ is not homeomorphic to $\mathbb{R}^n$.
 :::
 
@@ -86,7 +86,7 @@ This keeps the promise of G1 after @prop:tcon-r-r2 and of N3 after @ex:mcon-line
 
 A map $h \colon S^1 \to S^1$ is odd when $h(-z) = -h(z)$ for all $z$.
 
-::: lemma lem:fgrp-odd-degree (Odd maps of the circle)
+::: lemma lem:fgrp-odd-degree (Odd maps of the circle) {lean="none: the statement uses the degree of a map of the circle, which this library has not defined yet"}
 An odd map $h \colon S^1 \to S^1$ has odd degree.
 :::
 
@@ -95,7 +95,7 @@ Let $\tilde{f}$ be a lift of $h \circ \omega_1$. For $s \in [0, \frac12]$ we hav
 $$ \deg h = \bigl( \tilde{f}(1) - \tilde{f}(\tfrac12) \bigr) + \bigl( \tilde{f}(\tfrac12) - \tilde{f}(0) \bigr) = (k + \tfrac12) + (k + \tfrac12) = 2k + 1 . $$
 :::
 
-::: theorem thm:fgrp-borsuk-ulam-two (Borsuk-Ulam theorem for the sphere)
+::: theorem thm:fgrp-borsuk-ulam-two (Borsuk-Ulam theorem for the sphere) {lean="none: the proof needs that an odd map of the circle has odd degree, which this library has not stated yet"}
 For each map $f \colon S^2 \to \mathbb{R}^2$ there is a point $x$ with $f(x) = f(-x)$.
 :::
 

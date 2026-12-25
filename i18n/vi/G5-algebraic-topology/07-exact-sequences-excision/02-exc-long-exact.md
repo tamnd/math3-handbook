@@ -1,7 +1,7 @@
 ---
 title: "Dãy khớp dài"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/02-exc-long-exact.md
-source_hash: "7ad7391c"
+source_hash: "a2ce3d9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,13 +64,13 @@ Nửa đầu của chứng minh chỉ dùng việc $f_1$ là toàn ánh và $f_2
 
 Cho $A$ là một không gian con của $X$. Biên của một xích kỳ dị của $A$ là một xích của $A$, nên $C_\bullet(A)$ là một phức con của $C_\bullet(X)$ (@def:shom-singular).
 
-::: definition def:exc-relative (Đồng điều tương đối)
+::: definition def:exc-relative (Đồng điều tương đối) {lean="none: Mathlib có đồng điều kỳ dị, nhưng không có đồng điều tương đối"}
 Với một không gian con $A \subseteq X$, các nhóm thương $C_n(X, A) = C_n(X) / C_n(A)$, với các ánh xạ biên cảm sinh bởi $\partial$, tạo thành một phức xích. Các nhóm đồng điều $H_n(X, A)$ của nó là các **nhóm đồng điều tương đối** của cặp $(X, A)$.
 :::
 
 Nhóm $C_n(X, A)$ là nhóm abel tự do trên các đơn hình kỳ dị có ảnh không nằm trong $A$. Một lớp của $H_n(X, A)$ được cho bởi một xích $z$ của $X$ có $\partial z$ nằm trong $A$, gọi là một *chu trình tương đối*. Lớp của nó bằng $0$ khi $z = \partial w + a$ với $a$ là một xích của $A$. Một *ánh xạ cặp* $f \colon (X, A) \to (Y, B)$ là một ánh xạ $f \colon X \to Y$ với $f(A) \subseteq B$. Ánh xạ xích $f_\#$ của nó gửi $C_\bullet(A)$ vào $C_\bullet(B)$, nên nó cảm sinh $f_* \colon H_n(X, A) \to H_n(Y, B)$. Nếu $F \colon X \times I \to Y$ là một đồng luân với $F(A \times I) \subseteq B$, thì toán tử lăng trụ của @prop:shom-prism gửi các xích của $A$ tới các xích của $B$. Vậy $F_0$ và $F_1$ cảm sinh các ánh xạ đồng luân xích với nhau trên các phức thương, và chúng cảm sinh cùng một ánh xạ trên $H_n(X, A)$ theo @prop:shom-chain-homotopy.
 
-::: proposition prop:exc-pair-sequence (Các dãy của một cặp và của một bộ ba)
+::: proposition prop:exc-pair-sequence (Các dãy của một cặp và của một bộ ba) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $A \subseteq X$, với phép nhúng $i \colon A \to X$ và ánh xạ xích thương $j$.
 
 1. Dãy $\cdots \to H_n(A) \xrightarrow{i_*} H_n(X) \xrightarrow{j_*} H_n(X, A) \xrightarrow{\partial} H_{n-1}(A) \to \cdots \to H_0(X, A) \to 0$ là khớp, và $\partial [z] = [\partial z]$ với mỗi chu trình tương đối $z$.

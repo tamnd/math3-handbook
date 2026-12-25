@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện bậc hai"
 source: content/C4-optimization/03-optimality-kkt/05-kkt-second-order.md
-source_hash: "ab343136"
+source_hash: "13278130"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ vì mỗi $\lambda^*_i \ge 0$, mỗi $\langle \nabla g_i(x^*), d \rangle \le 0$ 
 ::: definition def:kkt-critical-cone (Nón tới hạn)
 **Nón tới hạn** của một điểm KKT $x^*$ với các nhân tử $(\lambda^*, \nu^*)$ là
 $$ \mathcal{C}(x^*, \lambda^*) = \{ d \in \mathcal{F}(x^*) : \langle \nabla g_i(x^*), d \rangle = 0 \text{ với mọi } i \in \mathcal{A}(x^*) \text{ mà } \lambda^*_i > 0 \} . $$
+:::
+
+::: lean def:kkt-critical-cone
 :::
 
 Theo phép tính ở trên, $\mathcal{C}(x^*, \lambda^*)$ là tập các $d \in \mathcal{F}(x^*)$ với $\langle \nabla f(x^*), d \rangle = 0$. Một ràng buộc tích cực với $\lambda^*_i > 0$ phải vẫn tích cực dọc theo một hướng tới hạn. Một ràng buộc tích cực với $\lambda^*_i = 0$ chỉ cần vẫn được thỏa mãn.

@@ -9,6 +9,9 @@ For the problem of minimizing $f(x)$ subject to $h(x) = 0$, the **augmented Lagr
 $$ L_\rho(x, \nu) = f(x) + \langle \nu, h(x) \rangle + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-augmented}
 :::
 
+::: lean def:ipm-augmented-lagrangian
+:::
+
 It is the Lagrange function @eq:kkt-lagrange-function plus the quadratic penalty. Its gradient in $x$ is $\nabla f(x) + J(x)^{\mathsf T} (\nu + \rho h(x))$. So if $x_+$ minimizes $L_\rho(\cdot, \nu)$, then $x_+$ satisfies the Lagrange condition with the multiplier $\nu + \rho h(x_+)$, and only the constraint $h(x_+) = 0$ can fail. This suggests the update of the multipliers.
 
 ::: algorithm alg:ipm-multipliers (Method of multipliers) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
@@ -54,6 +57,9 @@ So $h(x_\nu)$ is a supergradient of the concave function $d_\rho$ at $\nu$, and 
 
 ::: proof
 Since $L_\rho$ is affine in $\nu$, we get $d_\rho(\nu') \le L_\rho(x_\nu, \nu') = L_\rho(x_\nu, \nu) + \langle h(x_\nu), \nu' - \nu \rangle = d_\rho(\nu) + \langle h(x_\nu), \nu' - \nu \rangle$.
+:::
+
+::: lean prop:ipm-multipliers-dual-ascent
 :::
 
 In the example $d_\rho$ is a concave quadratic with the derivative $h(x_\nu) = -(\nu + 1)/(1 + \rho)$, so its second derivative is $-1/(1 + \rho)$. The step $\rho$ along the gradient leaves the factor $1 - \rho/(1 + \rho) = 1/(1 + \rho)$ of the error. A larger $\rho$ makes $d_\rho$ flatter and the ascent faster, while the subproblems get worse conditioned by @prop:ipm-penalty-conditioning. A moderate $\rho$ gives fast convergence with well-conditioned subproblems. This is the reason for the success of the method in practice.

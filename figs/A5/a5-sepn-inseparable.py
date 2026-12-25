@@ -16,10 +16,10 @@ assert all(abs(z ** 5 - 2) < 1e-12 for z in ROOTS)
 assert len({(round(z.real, 6), round(z.imag, 6)) for z in ROOTS}) == 5
 assert [math.comb(5, k) % 5 for k in range(1, 5)] == [0, 0, 0, 0]
 
-ALT = ("Two panels. Left: the complex plane with five dots evenly spaced on a dashed circle, the five roots of x "
-       "to the fifth minus 2, under the words characteristic 0, five roots. Right: a single large dot beta in a dashed ring, "
-       "above the formula x to the fifth minus t equals (x minus beta) to the fifth, under the words characteristic "
-       "5, one root of multiplicity 5.")
+ALT = ("Two panels. Left: the complex plane with five dots evenly spaced on a dashed circle, the five roots of x to "
+       "the fifth minus 2, above the words characteristic 0, five roots. Right: a single large dot beta in a dashed "
+       "ring, above the formula x to the fifth minus t equals (x minus beta) to the fifth, above the words "
+       "characteristic 5, one root of multiplicity 5.")
 
 
 @figure("a5-sepn-inseparable", size=(5.0, 2.3), panels=2, share=True, alt=ALT)

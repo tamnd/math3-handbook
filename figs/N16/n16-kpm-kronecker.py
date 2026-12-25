@@ -59,4 +59,4 @@ def kronecker(left, right):
     for n in range(1, N + 1):
         right.point((n, 0), color="ink", r=1.5)
     right.label((5, BASE[5].real), r"e^{2\pi i x}", pos="above", size="footnotesize", gap=4)
-    right.label((14.5, -0.04), r"e^{2\pi i y}", pos="below", size="footnotesize", gap=4)
+    right.label((14.5, -0.04), r"e^{2\pi i y}", pos="below", size="scriptsize", gap=3)

@@ -30,9 +30,9 @@ FAIR = [(n, math.log2(words(Fr(1, 2), n))) for n in NS]
 BIASED = [(n, math.log2(words(Fr(1, 10), n))) for n in NS]
 assert all(y > H * n for n, y in BIASED[1:])
 
-ALT = ("Two rising curves against the length n from 0 to 200, on a logarithmic scale. The curve of the fair coin is a "
-       "straight line up to 2 to the power 200. The curve of the other coin rises to about 2 to the power 117, a "
-       "little above a dashed line with the slope 0.469.")
+ALT = ("Two rising curves against the length n from 0 to 200, on a logarithmic scale. The curve of the fair coin is "
+       "a straight line up to 2 to the power 200. The curve of the other coin rises to about 2 to the power 118, "
+       "above a dashed line with the slope 0.469.")
 
 
 @figure("n16-kse-opening", size=(FULL * 0.85, 2.6), aspect="auto", alt=ALT)

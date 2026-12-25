@@ -1,7 +1,7 @@
 ---
 title: Đổi tham số
 source: content/N2-multivariable-calculus/12-line-integrals/03-li-reparametrization.md
-source_hash: "ad094b4a"
+source_hash: "e072af09"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Nhắc lại từ @def:reparametrization rằng một phép tham số hóa lại
 
 Đường cong ngược $-\boldsymbol{\gamma}$ của @sec:li-integrals là phép tham số hóa lại với $\varphi(t) = a + b - t$, phép này đảo chiều. Với một đường cong trơn từng khúc, $\varphi$ biến các điểm phân hoạch của $\boldsymbol{\delta}$ thành các điểm phân hoạch của $\boldsymbol{\gamma}$, và $\boldsymbol{\delta}$ cũng trơn từng khúc.
 
-::: theorem thm:line-integral-reparametrization (Tích phân đường và phép tham số hóa lại)
+::: theorem thm:line-integral-reparametrization (Tích phân đường và phép tham số hóa lại) {lean="none: thư viện này chỉ có phần 1 và 2 cho đường cong trơn và trường vectơ trên cả không gian, chưa có phần 3"}
 Cho $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ trơn từng khúc, cho $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi$ là một phép tham số hóa lại, và cho $\mathbf{F}$ và $f$ liên tục trên một tập mở chứa vết.
 
 1. Nếu $\varphi$ giữ chiều, thì $\int_{\boldsymbol{\delta}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$.
@@ -33,9 +33,6 @@ $$ \int_{\boldsymbol{\delta}} \mathbf{F} \cdot d\mathbf{r} = \int_c^d \mathbf{F}
 Nếu $\varphi$ giữ chiều, các cận là $a$ và $b$, và ta được $\int_a^b g(t) \, dt = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$. Nếu $\varphi$ đảo chiều, các cận là $b$ và $a$, và ta được $\int_b^a g(t) \, dt = -\int_a^b g(t) \, dt$. Điều này chứng minh phần 1 và phần 2.
 
 Với phần 3, hàm dưới dấu tích phân là $f(\boldsymbol{\gamma}(\varphi(u))) \, \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, |\varphi'(u)|$, với giá trị tuyệt đối của $\varphi'$. Nếu $\varphi' > 0$, phép đổi biến cho $\int_a^b f(\boldsymbol{\gamma}(t)) \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$. Nếu $\varphi' < 0$, thì $|\varphi'| = -\varphi'$, và phép đổi biến cho $-\int_b^a$ của cùng hàm đó, cũng chính là $\int_a^b$.
-:::
-
-::: lean thm:line-integral-reparametrization
 :::
 
 Vậy tích phân đường của một trường vectơ phụ thuộc vào vết và vào một chiều, mà ta gọi là một định hướng của đường cong. Còn tích phân đường của một hàm chỉ phụ thuộc vào vết. @fig:li-reversal cho thấy lý do: khi chiều thay đổi, mỗi vectơ vận tốc quay ngược lại và mỗi tích vô hướng $\mathbf{F} \cdot \boldsymbol{\gamma}'$ đổi dấu, nhưng tốc độ $\lVert \boldsymbol{\gamma}' \rVert$ không đổi.

@@ -33,7 +33,7 @@ For fixed $K$ the last function tends to $0$ almost everywhere by the first part
 The averages $A_N f$ of $f = 1_{[0, 1/2)}$ along twenty orbits of the doubling map, with $N$ on a logarithmic scale. All of them approach $\frac12$, each at its own times.
 :::
 
-This system is ergodic, and all orbits have one limit. The next example has two.
+This system is ergodic, and almost all orbits have the same limit. The next example has two.
 
 ::: example ex:bkh-two-parts (Two ergodic parts)
 Let $T$ map each half of $[0, 1)$ to itself by doubling: $Tx = 2x \bmod \frac12$ on $[0, \frac12)$ and $Tx = \frac12 + \big( 2(x - \frac12) \bmod \frac12 \big)$ on $[\frac12, 1)$. Each half carries a copy of the doubling map, scaled by $\frac12$. So $T$ keeps $m$, and an invariant set meets each half in a null set or in almost all of it. Up to null sets $\mathcal{I}$ consists of $\emptyset$, the two halves and $[0, 1)$. The conditional expectation is the mean over the half that contains $x$. For $f(x) = x^2$ this gives

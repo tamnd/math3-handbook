@@ -1,7 +1,7 @@
 ---
 title: "Tốc độ hội tụ cho hàm lồi L-trơn"
 source: content/C4-optimization/06-gradient-descent/02-gdes-convex.md
-source_hash: "0fdb0106"
+source_hash: "02aa3a80"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Hơn nữa $\nabla f(x_k) \to 0$.
 Theo @eq:cvxf-sufficient-decrease, $\frac{1}{2L} \lVert \nabla f(x_j) \rVert^2 \le f(x_j) - f(x_{j+1})$ với mỗi $j$. Cộng các bất đẳng thức này với $j = 0, \dots, k - 1$. Các vế phải rút gọn lại:
 $$ \frac{1}{2L} \sum_{j=0}^{k-1} \lVert \nabla f(x_j) \rVert^2 \le f(x_0) - f(x_k) \le f(x_0) - f_{\inf} . $$
 Giá trị nhỏ nhất của $k$ số nhiều nhất bằng trung bình của chúng, và điều đó cho @eq:gdes-nonconvex-rate. Cận cho các tổng riêng đúng với mọi $k$, nên chuỗi $\sum_j \lVert \nabla f(x_j) \rVert^2$ hội tụ, và các số hạng của nó dần tới $0$.
+:::
+
+::: lean thm:gdes-nonconvex-rate
 :::
 
 Định lý cho một điểm tới hạn xấp xỉ trong $k$ điểm lặp đầu tiên, không phải một điểm gần một cực tiểu. Lấy

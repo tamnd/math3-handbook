@@ -1,7 +1,7 @@
 ---
 title: "Quan hệ và nghiệm hình thức"
 source: content/G9-differential-topology/11-immersions-h-principle/03-hpri-relations.md
-source_hash: "a310036d"
+source_hash: "48f97171"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ trơn ở gần $C$. Với $(x, y, B) \in M \times N \times E$, đặt $r(x, y, 
 :::
 
 ::: check chk:hpri-relations
-1. Hãy viết quan hệ “$f \colon \mathbb{R}^2 \to \mathbb{R}$ tăng theo biến thứ nhất” như một tập các jet. Nó có mở không? Nguyên lý h có đúng không?
+1. Hãy viết quan hệ $\partial f / \partial x_1 > 0$ với $f \colon \mathbb{R}^2 \to \mathbb{R}$ như một tập các jet. Nó có mở không? Nguyên lý h có đúng không?
 2. Hãy cho một nghiệm hình thức của quan hệ của các phép ngập $S^2 \to \mathbb{R}$, hoặc giải thích tại sao không có nghiệm hình thức nào.
 3. Bước nào trong phần 1 của @lem:hpri-smoothing không còn đúng với quan hệ $|L(v)| = |v|$?
 :::

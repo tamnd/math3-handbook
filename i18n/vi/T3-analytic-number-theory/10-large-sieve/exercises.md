@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T3-analytic-number-theory/10-large-sieve/exercises.md
-source_hash: "da17eb8d"
+source_hash: "3bd36795"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $Q \ge 3$. Hãy tìm mọi cặp phân số có mẫu số không vượt qu
 
 ::: exercise exr:anls-lower {level=1}
 1. Hãy chứng tỏ rằng hằng số tốt nhất $\Delta$ trong @eq:anls-ls thỏa mãn $\Delta \ge N$ và $\Delta \ge R$.
-2. Cho $0 < \delta \le \frac12$. Hãy tìm các điểm có khoảng cách $\delta$ và có $\Delta > \frac1\delta - 1$ với mọi $N$.
+2. Cho $0 < \delta \le \frac12$. Hãy tìm các điểm cách nhau ít nhất $\delta$ và có $\Delta > \frac1\delta - 1$ với mọi $N$.
 :::
 
 ::: exercise exr:anls-two-rows {level=1}

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C4-optimization/01-convex-sets/exercises.md
-source_hash: "98e1aad4"
+source_hash: "d1292679"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,6 +105,9 @@ theorem convex_triangle :
     Convex ℝ {p : ℝ × ℝ | 0 ≤ p.1 ∧ 0 ≤ p.2 ∧ p.1 + p.2 ≤ 1} := by
   sorry
 ```
+:::
+
+::: lean exr:cvxs-lean-inter
 :::
 
 ## Cùng trao đổi

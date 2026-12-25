@@ -99,14 +99,11 @@ Fix a monad $T$ on $\mathcal{C}$. Consider all the adjunctions $F \dashv G$, wit
 The Kleisli adjunction, the Eilenberg-Moore adjunction and an adjunction $F \dashv G$ with the same monad $T$, joined by the two comparison functors. The three adjunctions $F_T \dashv G_T$, $F \dashv G$ and $F^T \dashv U^T$ all have the monad $T$ on $\mathcal{C}$. The comparison functor $L$ goes from the Kleisli category $\mathcal{C}_T$ to $\mathcal{D}$, and the comparison functor $K$ goes from $\mathcal{D}$ to the Eilenberg-Moore category $\mathcal{C}^T$. They satisfy $L \circ F_T = F$, $G \circ L = G_T$, $K \circ F = F^T$ and $U^T \circ K = G$. The program checks these four equations for the maybe monad, with $\mathcal{D}$ the category of pointed sets, on all objects and morphisms between sets with at most $3$ points.
 :::
 
-::: theorem thm:mnd-initial-terminal (Kleisli is initial and Eilenberg-Moore is terminal)
+::: theorem thm:mnd-initial-terminal (Kleisli is initial and Eilenberg-Moore is terminal) {lean="none: this library has the comparison functor, but not its uniqueness and not the functor from the Kleisli category"}
 Let $F \dashv G$ be an adjunction with unit $\eta$, counit $\varepsilon$ and monad $T$, where $F \colon \mathcal{C} \to \mathcal{D}$.
 
 1. There is exactly one functor $K \colon \mathcal{D} \to \mathcal{C}^T$ with $U^T \circ K = G$ and $K \circ F = F^T$. It is $K(Y) = (G(Y), G(\varepsilon_Y))$ and $K(h) = G(h)$.
 2. There is exactly one functor $L \colon \mathcal{C}_T \to \mathcal{D}$ with $G \circ L = G_T$ and $L \circ F_T = F$. It is $L(X) = F(X)$ and $L(f) = \varepsilon_{F(Y)} \circ F(f)$ for $f \colon X \to T(Y)$.
-:::
-
-::: lean thm:mnd-initial-terminal
 :::
 
 The functor $K$ is the **comparison functor** of the adjunction.

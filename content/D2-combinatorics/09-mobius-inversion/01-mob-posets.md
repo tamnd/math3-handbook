@@ -62,11 +62,8 @@ The rational numbers with the usual order are not locally finite, since $[0, 1]$
 
 The subsets of $[n]$ split into the levels of the sets of size $k$, and each step of a maximal chain goes up one level. Many posets in this chapter have such levels.
 
-::: definition def:mob-graded (Graded poset)
+::: definition def:mob-graded (Graded poset) {lean="none: this library has only a rank function that goes up by 1 along covers, not the condition on the maximal chains"}
 A finite poset $P$ with a least element $\hat{0}$ is **graded** of rank $n$ if each maximal chain of $P$ has length $n$. Its rank function $\rho$ gives to each $t \in P$ the length of a maximal chain of the interval $[\hat{0}, t]$.
-:::
-
-::: lean def:mob-graded
 :::
 
 The rank function is well defined. Let $t \in P$, and fix a maximal chain $D$ of the elements $u \ge t$. A maximal chain of $[\hat{0}, t]$ followed by $D$ is a maximal chain of $P$, so its length is $n$ minus the length of $D$, the same for each chain of $[\hat{0}, t]$. The same argument gives $\rho(t) = \rho(s) + 1$ whenever $t$ covers $s$, and $\rho(\hat{0}) = 0$. So you read the rank of an element in the Hasse diagram as its number of steps above $\hat{0}$, along any path that goes up.

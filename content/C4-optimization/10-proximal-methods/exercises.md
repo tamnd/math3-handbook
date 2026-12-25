@@ -91,3 +91,6 @@ theorem prox_projIcc_nonexpansive (a b : ℝ) (h : a ≤ b) (x y : ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:prox-lean-projicc
+:::

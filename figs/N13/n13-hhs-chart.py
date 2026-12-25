@@ -15,8 +15,9 @@ def moments(s):
 for k in (1, 2, 3):
     assert all(moments(k + t) == k for t in (0, 0.25, 0.5, 0.99))
 
-ALT = ("An axis for 1/p from 0 to 4. A dot at 0 has the label BMO, the segment from 0 to 1 the label L^p, a dot at 1 the label H^1, "
-       "and the rest the label H^p. Below the segments from 1 to 2, 2 to 3 and 3 to 4 stand the numbers 1, 2 and 3.")
+ALT = ("An axis for 1/p from 0 to 4. A dot at 0 has the label BMO, the segment from 0 to 1 the label L^p, a dot at 1 "
+       "the label H^1, and the rest the label H^p. Below the segments from 1 to 2, 2 to 3 and 3 to 4 stand brackets "
+       "with the words 1 moment, 2 moments and 3 moments.")
 
 
 @figure("n13-hhs-chart", size=(FULL * 0.95, 1.1), aspect="auto", alt=ALT)

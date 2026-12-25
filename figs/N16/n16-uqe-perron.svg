@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.03pt" height="162.03pt" viewBox="0 0 375.03 162.03">
 <!-- figure n16-uqe-perron from figs/N16/n16-uqe-perron.py, function perron; fig:uqe-perron -->
-<metadata id="m3-figure">{"name": "n16-uqe-perron", "source": "figs/N16/n16-uqe-perron.py", "function": "perron", "labels": ["fig:uqe-perron"], "sha256": "f6a561196fa5164e68c58479b8d829900ddc5eb51caba7178d82721d798373f7", "alt": "Left: arrows from the origin to the points (1, 0), (1, 1), (2, 1), (3, 2), (5, 3), (8, 5) and (13, 8), which come close to a dashed line. Right: two zigzag curves for n from 0 to 12 that approach the dashed level 0.618 from both sides."}</metadata>
+<metadata id="m3-figure">{"name": "n16-uqe-perron", "source": "figs/N16/n16-uqe-perron.py", "function": "perron", "labels": ["fig:uqe-perron"], "sha256": "8f0d30a4f02462e555d9e5fb8a780f232dcbe898ea7368331e8b3b13d0e49bbf", "alt": "Left: arrows from the origin to the points (1, 0), (1, 1), (2, 1), (3, 2), (5, 3), (8, 5) and (13, 8), which come close to a dashed line. One more arrow goes from the origin to (0, 1). Right: two zigzag curves for n from 0 to 12 that approach the dashed level 0.618 from both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

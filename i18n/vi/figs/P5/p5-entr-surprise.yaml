@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-entr-surprise.py in Vietnamese.
+alt:
+  p5-entr-surprise: "Đường cong giảm log(1/p) với p từ khoảng 0.09 đến 1, tại 1 đường cong có giá trị 0. Ba hình chữ nhật có một góc tại gốc tọa độ và góc đối diện nằm trên đường cong: một hình cao có bề rộng 1/8 và chiều cao 3, một hình có bề rộng 1/2 và chiều cao 1, và một hình dẹt có bề rộng 0.9."

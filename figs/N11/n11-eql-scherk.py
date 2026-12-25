@@ -24,8 +24,8 @@ for X, Y in ((0.3, 0.2), (0.9, -0.4), (-0.5, 1.1)):
 
 ALT = ("Two pictures. (a) A square with its two diagonals and a dashed circle. Curves run from corner to corner in "
        "each of the four parts between the diagonals and come close to the sides of the square. (b) A wave with two "
-       "maxima and two minima over the angle from 0 to two pi, and a dotted wave of the same shape that is a "
-       "little lower.")
+       "maxima and two minima over the angle from 0 to two pi, and a dotted wave with the same zeros and a smaller "
+       "height, 0.5 in place of about 0.6.")
 
 
 @figure("n11-eql-scherk", size=(FULL * 0.95, 2.6), panels=2, aspect="auto", ratios=(1, 1.35), alt=ALT)

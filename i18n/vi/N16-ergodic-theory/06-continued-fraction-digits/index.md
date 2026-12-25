@@ -1,12 +1,12 @@
 ---
 title: "Liên phân số và phép biến đổi Gauss"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/index.md
-source_hash: "8eefce57"
+source_hash: "fa437258"
 translator: agent
 reviewed_by: ""
 ---
 
-Số $\pi$ bằng $3$ cộng một phân số có tử số $1$. Mẫu số của phân số này là $7$ cộng một phân số như vậy, và mẫu số tiếp theo là $15$ cộng một phân số như vậy. Quá trình này tiếp tục với các số nguyên $1, 292, 1, 1, 1, 2, 1, 3, \dots$ Trong $1000$ số đầu tiên, số $1$ chiếm tỉ lệ $0.413$, và số $2$ chiếm tỉ lệ $0.178$. @fig:gkm-opening so sánh các tỉ lệ này với một luật mà Gauss tìm ra. Luật này từ đâu đến, và những số nào tuân theo nó?
+Số $\pi$ bằng $3$ cộng một phân số có tử số $1$. Mẫu số của phân số này là $7$ cộng một phân số như vậy, và mẫu số tiếp theo là $15$ cộng một phân số như vậy. Quá trình này tiếp tục với các số nguyên $1, 292, 1, 1, 1, 2, 1, 3, \dots$ Trong $1000$ số đầu tiên của cả dãy này, kể từ số $7$, số $1$ chiếm tỉ lệ $0.413$, và số $2$ chiếm tỉ lệ $0.178$. @fig:gkm-opening so sánh các tỉ lệ này với một luật mà Gauss tìm ra. Luật này từ đâu đến, và những số nào tuân theo nó?
 
 ::: figure fig:gkm-opening {fig=n16-gkm-opening width=0.8}
 Các cột: tỉ lệ của các chữ số từ $1$ đến $10$ trong $1000$ chữ số đầu tiên của liên phân số của $\pi$ sau chữ số $3$. Các chấm: luật Gauss.

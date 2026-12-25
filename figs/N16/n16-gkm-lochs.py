@@ -60,4 +60,5 @@ def lochs(c):
     c.segment((0, 0), (N, 0), color="ink", width=0.5)
     c.polyline([(n, y) for n, y in enumerate(F, 1)], color="accent", width=0.7)
     c.polyline([(n, F[n - 1]) for n in range(426, 441)], color="ink", width=1.6)
-    c.label((445, -0.5), "a_{431} = 20776", pos="below", size="scriptsize", gap=3)
+    c.segment((441, 2.6), (445, -1.2), color="muted", width=0.5)
+    c.label((445, -0.9), "a_{431} = 20776", pos="below", size="scriptsize", gap=3)

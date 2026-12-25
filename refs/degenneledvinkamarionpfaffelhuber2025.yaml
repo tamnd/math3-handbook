@@ -1,0 +1,8 @@
+key: degenneledvinkamarionpfaffelhuber2025
+type: preprint
+authors: [Rémy Degenne, David Ledvinka, Etienne Marion, Peter Pfaffelhuber]
+title: Formalization of Brownian motion in Lean
+year: 2025
+arxiv: "2511.20118"
+open: true
+note: A preprint of November 25, 2025, revised on December 1, 2025. Builds Brownian motion in Lean on top of Mathlib, with the extension theorems of Carathéodory and Kolmogorov, Gaussian measures on Banach spaces and the theorem of Kolmogorov and Chentsov for continuous paths. Not refereed when the P6 plan was written.

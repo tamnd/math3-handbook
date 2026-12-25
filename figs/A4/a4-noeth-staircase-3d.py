@@ -17,8 +17,8 @@ assert len(CUBES) == 10 and (1, 1, 1) not in CUBES and (2, 1, 1) not in CUBES
 assert all(member(GENS, (a, b, c)) for a in range(4) for b in range(3) for c in range(3) if (a, b, c) not in CUBES)
 
 ALT = ("Ten unit cubes stacked into the corner of the axes x, y and z: three along x, two along y and two along z, "
-       "with the cubes at (1, 1, 1) and (2, 1, 1) missing, so the stack has a notch at the top back. The cubes are the "
-       "standard monomials of (x^3, y^2, z^2, xyz).")
+       "with the cubes at (1, 1, 1) and (2, 1, 1) missing, so the stack has a notch at the top, in front on the "
+       "right. The cubes are the standard monomials of (x^3, y^2, z^2, xyz).")
 
 E = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
 SHADE = {0: 0.80, 1: 0.68, 2: 0.55}

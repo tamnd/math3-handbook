@@ -30,7 +30,7 @@ def parts(c):
     c.segment((1, 0), (2, 0), color="series1", width=3.0)
     for x in (0.0, 3.0):
         c.segment((x - 0.03, 0), (x + 0.03, 0), color="series1", width=3.0)
-        c.segment((x, -0.12), (x, 0.12), color="series1", width=1.6)
+        c.segment((x, 0), (x, 0.12), color="series1", width=1.6)
     c.label((-2.5, 0.25), "\\sigma_d(A)", pos="above", size="scriptsize", color="series2")
     c.label((1.5, 0.25), "\\sigma_{ess}(A)", pos="above", size="scriptsize", color="series1")
     c.label((-0.25, 0.12), "-\\tfrac1n", pos="above", size="scriptsize", color="series2")

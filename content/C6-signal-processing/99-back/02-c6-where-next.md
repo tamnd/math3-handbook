@@ -14,7 +14,7 @@ A code also recovers a message from linear measurements when few entries are wro
 
 ## N13 Harmonic Analysis
 
-Chapter 7 showed that wavelets form a basis of $L^2(\mathbb{R})$, and Chapter 6 used the Hilbert transform on the same space. N13 is the volume of the series on operators such as the Hilbert transform on the spaces $L^p$. It needs only N8 and its closure. It is not written yet.
+Chapter 7 showed that wavelets form a basis of $L^2(\mathbb{R})$, and Chapter 6 used the Hilbert transform on the same space. N13 is the volume of the series on operators such as the Hilbert transform on the spaces $L^p$. It needs only N8 and its closure, and it is written.
 
 ## N24 Integral Equations
 
@@ -26,7 +26,7 @@ Chapters 1, 4 and 5 took a system as given and shaped its output with a filter. 
 
 ## Choosing a road
 
-If you liked the filters and the rounding errors, go back to C3 and read its chapters on iterative methods again with Toeplitz matrices in mind. If you liked the random matrices of Chapter 10, read C5. If you liked the uniqueness of the sparsest representation, read D5. If you liked the proofs of Chapters 6 and 7, continue with N7 Functional Analysis beyond the chapters that this book used, and later with N13, when it is written.
+If you liked the filters and the rounding errors, go back to C3 and read its chapters on iterative methods again with Toeplitz matrices in mind. If you liked the random matrices of Chapter 10, read C5. If you liked the uniqueness of the sparsest representation, read D5. If you liked the proofs of Chapters 6 and 7, continue with N7 Functional Analysis beyond the chapters that this book used, and then with N13.
 
 ## Books
 

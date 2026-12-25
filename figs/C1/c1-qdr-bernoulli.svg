@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.87pt" height="150.77pt" viewBox="0 0 279.87 150.77">
 <!-- figure c1-qdr-bernoulli from figs/C1/c1-qdr-bernoulli.py, function bern; fig:qdr-bernoulli -->
-<metadata id="m3-figure">{"name": "c1-qdr-bernoulli", "source": "figs/C1/c1-qdr-bernoulli.py", "function": "bern", "labels": ["fig:qdr-bernoulli"], "sha256": "ae0c9d8dbe9636c6881b556405a8e6fb317cd6beb3229f860ebbe660755415fb", "alt": "Four curves over x from 0 to 1. B_1 is the line from -1/2 to 1/2. B_2 is a parabola with value 1/6 at both ends and -1/12 in the middle. B_3 is a small S shape through 0 at 0, 1/2 and 1. B_4 (accent) is a flat W shape with value -1/30 at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "c1-qdr-bernoulli", "source": "figs/C1/c1-qdr-bernoulli.py", "function": "bern", "labels": ["fig:qdr-bernoulli"], "sha256": "eb0d73b87c0a2746995ac70e103ea979e858e5c4a94f7050738ee65ee563846a", "alt": "Four curves over x from 0 to 1. B_1 is the line from -1/2 to 1/2. B_2 is a parabola with value 1/6 at both ends and -1/12 in the middle. B_3 is a small S shape through 0 at 0, 1/2 and 1. B_4 (accent) is a flat hump with value -1/30 at both ends and 7/240 in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

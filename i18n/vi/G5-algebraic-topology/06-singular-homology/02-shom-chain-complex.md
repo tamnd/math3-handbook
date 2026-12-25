@@ -1,7 +1,7 @@
 ---
 title: "Phức xích"
 source: content/G5-algebraic-topology/06-singular-homology/02-shom-chain-complex.md
-source_hash: "78bddde5"
+source_hash: "b87ad68f"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Chẳng hạn, cho $C$ có $C_1 = C_0 = \mathbb{Z}$ với $\partial_1 = 1$. Ánh
 
 Cho $C$ là một phức với $C_n = \mathbb{Z}^{c_n}$, trong đó $c_n = 0$ khi $n < 0$ và khi $n > N$. Khi đó mỗi $\partial_n$ là phép nhân với một ma trận nguyên $D_n$ có $c_{n-1}$ hàng và $c_n$ cột. Hạng $r_n$ của nó là hạng trên $\mathbb{Q}$. Theo @thm:fab-smith, có các ma trận unimodular $U$ và $V$ sao cho $U D_n V$ có dạng Smith, với các phần tử dương $d_1 \mid d_2 \mid \cdots \mid d_{r_n}$ trên đường chéo, và các số không sau chúng. Các $d_i$ này là các nhân tử bất biến của $D_n$, và $U D_n V$ có cùng hạng $r_n$ với $D_n$. A4 chứng minh cùng dạng đó cho các ma trận trên mọi miền iđêan chính (@thm:snf-smith). Đây là lời hứa của A4: dạng chuẩn Smith tính được đồng điều.
 
-::: theorem thm:shom-snf-homology (Đồng điều qua dạng chuẩn Smith)
+::: theorem thm:shom-snf-homology (Đồng điều qua dạng chuẩn Smith) {lean="none: Mathlib có dạng chuẩn Smith, nhưng không có đồng điều của một phức xích các nhóm tự do tính qua dạng này"}
 Cho $C$ là một phức xích với $C_n = \mathbb{Z}^{c_n}$, và cho $\partial_n$ có hạng $r_n$. Cho $d_1, \ldots, d_{r_{n+1}}$ là các nhân tử bất biến dương của $\partial_{n+1}$. Khi đó
 $$ H_n(C) \cong \mathbb{Z}^{c_n - r_n - r_{n+1}} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_{r_{n+1}} . $$ {#eq:shom-snf-homology}
 :::

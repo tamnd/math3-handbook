@@ -132,7 +132,7 @@ The lists have at most $2(B + 1)$ words after a split, and at the end at most $B
 :::
 
 ::: solution exr:npcr-slow-growth
-(a) We have $n^{h(n)} \geq 2^{h(n) \log n} \geq 2^n$. Given a word $w$, find $\varphi$ with $n = |\varphi|$ and the number $e$ of ones, compute $h(n)$, and check that $e = n^{h(n)}$, where the multiplication stops when the result exceeds $e$. If this is true, then $|w| > 2^n$, and there are at most $2^n$ assignments. So we can test all of them in time polynomial in $|w|$. For $n = 1$ use a table.
+(a) We have $n^{h(n)} = 2^{h(n) \log n} \geq 2^n$. Given a word $w$, find $\varphi$ with $n = |\varphi|$ and the number $e$ of ones, compute $h(n)$, and check that $e = n^{h(n)}$, where the multiplication stops when the result exceeds $e$. If this is true, then $|w| > 2^n$, and there are at most $2^n$ assignments. So we can test all of them in time polynomial in $|w|$. For $n = 1$ use a table.
 
 (b) Case 1 uses it. If $S \in \mathrm{P}$, then $H$ is constant from some point on, and so the map from $\varphi$ to the padded word takes polynomial time. With $h(n) = \lceil \log \log n \rceil$ the padded word has about $n^{\log \log n}$ letters. If $S_h \in \mathrm{P}$, we only get that $\mathrm{SAT}$ can be decided in time $n^{O(\log \log n)}$. This does not contradict $\mathrm{P} \neq \mathrm{NP}$, so we cannot show $S_h \notin \mathrm{P}$. Case 2 works for $h$ too, since $h$ goes to infinity.
 
@@ -236,5 +236,5 @@ theorem same_set {A B : Set (List Bool)} {f g : List Bool → List Bool}
   exact ⟨h, hb, fun x => (hR x).1, fun x => (hR x).2⟩
 ```
 
-It does not say that $h$ and $h^{-1}$ can be computed in polynomial time. For this one needs that the inverses of $f$ and $g$ can be computed, and that the chains are short.
+It does not say that $h$ and $h^{-1}$ can be computed in polynomial time. For this one needs that the inverses of $f$ and $g$ can be computed in polynomial time, and that the chains are short.
 :::

@@ -30,7 +30,7 @@ Section 4.8 states the theorem of Shannon, McMillan and Breiman. N16 proves it f
 
 ## Mathematical Statistics
 
-Section 8.7 proves that no estimator can be better than a bound, and the proof is the inequality of Fano. The volume P7 on mathematical statistics has sharper bounds of this kind. Its milestone is the theorem of Hájek and Le Cam for models that look like a normal one when the sample is large. P7 needs P2 Statistics and P3.
+Section 8.7 proves that no estimator can be better than a bound, and the proof is the inequality of Fano. The volume P7 on mathematical statistics has sharper bounds of this kind. Its milestone is the theorem of Hájek and Le Cam for models that look like a normal one when the sample is large. P7 needs P2 Statistics and P8.
 
 ## C9 Cryptography
 

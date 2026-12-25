@@ -1,7 +1,7 @@
 ---
 title: Tham số
 source: content/D2-combinatorics/07-symbolic-method/05-smb-parameters.md
-source_hash: "0a9f1a42"
+source_hash: "c1190629"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,9 @@ Một phép đếm theo kích thước cho biết có bao nhiêu đối tượng
 
 ## Hàm sinh hai biến
 
-::: definition def:smb-bgf (Hàm sinh hai biến)
+::: definition def:smb-bgf (Hàm sinh hai biến) {lean="none: thư viện này chỉ có chuỗi cho lớp có tất cả hữu hạn đối tượng"}
 Cho $\mathcal{A}$ là một lớp và cho $\chi$ là một hàm từ $\mathcal{A}$ vào các số nguyên $k \ge 0$, một tham số. Gọi $a_{n,k}$ là số đối tượng cỡ $n$ có $\chi = k$. **Hàm sinh hai biến** của $\mathcal{A}$ và $\chi$ là
 $$ A(x, u) = \sum_{\alpha \in \mathcal{A}} x^{\lvert \alpha \rvert} u^{\chi(\alpha)} = \sum_{n, k \ge 0} a_{n,k} \, x^n u^k . $$ {#eq:smb-bgf}
-:::
-
-::: lean def:smb-bgf
 :::
 
 Có hữu hạn đối tượng cỡ $n$, nên hệ số của $x^n$ là một đa thức $A_n(u) = \sum_k a_{n,k} u^k$, và $A(x, 1) = A(x)$. Để tìm $A(x, u)$, đánh dấu các phần mà $\chi$ đếm. Mỗi phần như vậy nhận trọng số $u$ bên cạnh $x$ của nó. Khi $\chi$ cộng lại qua các thành phần của một tổng, một tích hay một dãy, các chứng minh của @thm:smb-sum-product và @thm:smb-sequence vẫn đúng khi thay $x^{\lvert \alpha \rvert}$ bởi $x^{\lvert \alpha \rvert} u^{\chi(\alpha)}$.
@@ -64,7 +61,7 @@ Công thức đối xứng dưới $k \mapsto n + 1 - k$, như các hàng $1, 6,
 
 Cố định $n$ với $a_n > 0$, và chọn ngẫu nhiên một đối tượng cỡ $n$, mỗi đối tượng với xác suất $1/a_n$. Đây là một không gian xác suất hữu hạn theo nghĩa của D1, Chương 15, và $\chi$ là một [[random-variable-finite|biến ngẫu nhiên]] trên đó. [[expectation-finite|Kỳ vọng]] và [[variance-finite|phương sai]] của nó đến từ các đạo hàm của $A(x, u)$ theo $u$, lấy từng hệ số một.
 
-::: theorem thm:smb-mean-variance (Trung bình và phương sai từ đạo hàm)
+::: theorem thm:smb-mean-variance (Trung bình và phương sai từ đạo hàm) {lean="none: thư viện này chỉ có kết quả cho lớp có tất cả hữu hạn đối tượng"}
 Gọi $A_u$ và $A_{uu}$ là đạo hàm cấp một và cấp hai của $A(x, u)$ theo $u$. Khi đó
 $$ \mathbb{E} \chi = \frac{[x^n] A_u(x, 1)}{a_n} , \qquad \mathbb{E} \bigl( \chi (\chi - 1) \bigr) = \frac{[x^n] A_{uu}(x, 1)}{a_n} , $$ {#eq:smb-mean}
 và $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb{E} \chi - (\mathbb{E} \chi)^2$.
@@ -72,9 +69,6 @@ và $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb
 
 ::: proof
 Hệ số của $x^n$ trong $A_u$ là $A_n'(u) = \sum_k k \, a_{n,k} u^{k-1}$, bằng $\sum_k k \, a_{n,k}$ tại $u = 1$. Mỗi đối tượng có $\chi = k$ có xác suất $1/a_n$, nên tổng này là $a_n \mathbb{E} \chi$. Tương tự $A_n''(1) = \sum_k k(k - 1) a_{n,k}$. Cuối cùng $\operatorname{Var} \chi = \mathbb{E}(\chi^2) - (\mathbb{E} \chi)^2$ và $\chi^2 = \chi(\chi - 1) + \chi$.
-:::
-
-::: lean thm:smb-mean-variance
 :::
 
 Với số phần của một hợp thành, @eq:smb-composition-bgf cho

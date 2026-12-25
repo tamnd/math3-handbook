@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.76pt" height="124.16pt" viewBox="0 0 375.76 124.16">
 <!-- figure g4-dfm-pullback from figs/G4/g4-dfm-pullback.py, function pullback; fig:dfm-pullback -->
-<metadata id="m3-figure">{"name": "g4-dfm-pullback", "source": "figs/G4/g4-dfm-pullback.py", "function": "pullback", "labels": ["fig:dfm-pullback"], "sha256": "f364a75d03b327a756c55d7bab766b71495c58803fa9157632190bca82b12086", "alt": "Two panels. On the left, a circle with a shaded band outside it, wide at the left and the right of the circle and thin at the top and the bottom. On the right, the graph of a wave between 0 and 1 over two and a half periods, with the part over one period shaded."}</metadata>
+<metadata id="m3-figure">{"name": "g4-dfm-pullback", "source": "figs/G4/g4-dfm-pullback.py", "function": "pullback", "labels": ["fig:dfm-pullback"], "sha256": "d930c9cedbca330a7daf8269da645c64f484033276e0c7732392ac8e7d6f3199", "alt": "Two panels. On the left, a circle with a shaded band outside it, wide at the left and the right of the circle and thin at the top and the bottom. On the right, the graph of a wave between 0 and 1 over three periods, from minus pi over 2 to 5 pi over 2, with the part from 0 to 2 pi, two periods, shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

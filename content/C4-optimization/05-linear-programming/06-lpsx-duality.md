@@ -12,6 +12,9 @@ $$ \text{maximize } \ \langle b, y \rangle \quad \text{subject to} \quad A^{\mat
 The problem @eq:lpsx-standard is then called the primal problem. Its value is $p^*$, and the value of the dual is $d^*$, with $d^* = -\infty$ if the dual is infeasible.
 :::
 
+::: lean def:lpsx-dual
+:::
+
 The dual has one variable for each equation of the primal and one constraint for each variable of the primal. For a problem with inequalities the same pairing holds. The primal and the dual
 $$ \begin{gathered} \text{minimize } \langle c, x \rangle \ \text{ s.t. } \ Ax \ge b , \ x \ge 0 \\ \text{and} \qquad \text{maximize } \langle b, y \rangle \ \text{ s.t. } \ A^{\mathsf T} y \le c , \ y \ge 0 \end{gathered} $$ {#eq:lpsx-dual-inequality}
 are a pair, since the surplus variables of $Ax - s = b$ add the columns $-e_i$ to the matrix, and their constraints $-y_i \le 0$ make $y \ge 0$. In general the rules are these, for a primal problem that minimizes.
@@ -35,6 +38,9 @@ So $d^* \le p^*$.
 
 ::: proof
 Since $Ax = b$, $\langle b, y \rangle = \langle Ax, y \rangle = \langle x, A^{\mathsf T} y \rangle$, which gives the identity. Each term is a product of two numbers $\ge 0$.
+:::
+
+::: lean prop:lpsx-weak-duality
 :::
 
 This is a special case of @thm:ldual-weak, with a one-line proof. The number @eq:lpsx-gap is the duality gap of the pair $x, y$.

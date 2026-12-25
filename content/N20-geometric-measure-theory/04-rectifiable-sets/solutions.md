@@ -43,7 +43,7 @@ title: Answers and solutions
 ::: answer chk:rcfb-continua
 1. One example is the closure $E$ of the graph of $\sin \frac1x$ over $(0, 1]$. It is compact and connected. Any two points in the image of $[0, 1]$ under a continuous map are joined by a path in the image, and no path in $E$ joins the points $(0, 0)$ and $(1, \sin 1)$. It has infinite length by @thm:rcfb-continua.
 2. In @lem:rcfb-growth for the lower bound on the length in small balls. Then in Step 3, where a gap between two missing points would split $E_j$. And @lem:rcfb-blaschke needs it to show that $E$ is connected.
-3. Yes. If the parts are $A_j$ and $B_j$ for all large $j$, then for a subsequence along which $\mathcal{H}^1(E_j)$ tends to its lower limit $A_j \to A$ and $B_j \to B$ by @lem:rcfb-blaschke, with $E = A \cup B$. Then $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$. If $E_j$ is connected for infinitely many $j$ of the subsequence, use the theorem for these $j$.
+3. Yes. Take a subsequence along which $\mathcal{H}^1(E_j)$ tends to its lower limit. If $E_j$ is connected for infinitely many $j$ of the subsequence, use the theorem for these $j$. Otherwise $E_j$ has two parts $A_j$ and $B_j$ for all large $j$ of the subsequence. By @lem:rcfb-blaschke we have $A_j \to A$ and $B_j \to B$ for a further subsequence, with $E = A \cup B$. Then $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$.
 :::
 
 ::: answer chk:rcfb-beta

@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-pcar-product.py in Vietnamese.
+alt:
+  f9-pcar-product: "Một hình thoi gồm bốn mô hình: M ở dưới cùng, M[G] ở bên trái, M[H] ở bên phải, và M[G][H] = M[H][G] ở trên cùng. Mũi tên từ M đến M[G] có nhãn G, và mũi tên từ M[G] lên trên cùng có nhãn H. Mũi tên từ M đến M[H] có nhãn H, và mũi tên từ M[H] lên trên cùng có nhãn G."

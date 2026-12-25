@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn nâng"
 source: content/G5-algebraic-topology/04-covering-spaces/03-covr-criterion.md
-source_hash: "9ebee2fa"
+source_hash: "dfcc009c"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Cho $f \colon S^1 \to S^1$ là một ánh xạ với $f(1) = 1$ và bậc $d$, v
 
 Ứng dụng thứ ba dùng sự kiện $\pi_1(\mathbb{R}P^2)$ có cấp $2$, theo @prop:svk-surfaces.
 
-::: proposition prop:covr-rp2-circle (Các ánh xạ từ mặt phẳng xạ ảnh vào đường tròn)
+::: proposition prop:covr-rp2-circle (Các ánh xạ từ mặt phẳng xạ ảnh vào đường tròn) {lean="none: chứng minh cần nhóm cơ bản của mặt phẳng xạ ảnh, mà thư viện này chưa phát biểu"}
 Mỗi ánh xạ $f \colon \mathbb{R}P^2 \to S^1$ đều đồng luân không.
 :::
 
@@ -64,7 +64,7 @@ Vòng của @fig:covr-sphere-rp2 không đồng luân không. Phép nâng của 
 
 Hai không gian phủ $p_1 \colon \tilde{X}_1 \to X$ và $p_2 \colon \tilde{X}_2 \to X$ là đẳng cấu khi có một phép đồng phôi $\varphi \colon \tilde{X}_1 \to \tilde{X}_2$ với $p_2 \circ \varphi = p_1$. Ánh xạ $z \mapsto z^2$ và ánh xạ $S^1 \to \mathbb{R}P^1$ của @ex:covr-sphere-projective là đẳng cấu, qua một phép đồng phôi $\mathbb{R}P^1 \cong S^1$.
 
-::: proposition prop:covr-isomorphic (Khi nào hai không gian phủ đẳng cấu)
+::: proposition prop:covr-isomorphic (Khi nào hai không gian phủ đẳng cấu) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ liên thông đường và liên thông đường địa phương, và cho $p_1 \colon (\tilde{X}_1, \tilde{x}_1) \to (X, x_0)$ và $p_2 \colon (\tilde{X}_2, \tilde{x}_2) \to (X, x_0)$ là các ánh xạ phủ với $\tilde{X}_1$ và $\tilde{X}_2$ liên thông đường. Có một đẳng cấu $\varphi$ với $\varphi(\tilde{x}_1) = \tilde{x}_2$ khi và chỉ khi
 $$ p_{1*} \pi_1(\tilde{X}_1, \tilde{x}_1) = p_{2*} \pi_1(\tilde{X}_2, \tilde{x}_2) . $$ {#eq:covr-same-subgroup}
 Không kể các điểm gốc, $\tilde{X}_1$ và $\tilde{X}_2$ đẳng cấu khi và chỉ khi hai nhóm con liên hợp với nhau trong $\pi_1(X, x_0)$.

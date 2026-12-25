@@ -1,7 +1,7 @@
 ---
 title: "Giữa các giá trị tới hạn"
 source: content/G9-differential-topology/06-morse-theory/04-mrse-regular.md
-source_hash: "6b1f9e79"
+source_hash: "445e9671"
 translator: agent
 reviewed_by: ""
 ---

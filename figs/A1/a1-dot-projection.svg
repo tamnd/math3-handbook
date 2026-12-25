@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.64pt" height="145.92pt" viewBox="0 0 176.64 145.92">
 <!-- figure a1-dot-projection from figs/A1/a1-dot-projection.py; fig:dot-shadow -->
-<metadata id="m3-figure">{"name": "a1-dot-projection", "source": "figs/A1/a1-dot-projection.py", "function": "", "labels": ["fig:dot-shadow"], "sha256": "e421d8c3153cea2a2a372f2f786e975dd03cecab21b77df81beebc9c1e3fe5db"}</metadata>
+<metadata id="m3-figure">{"name": "a1-dot-projection", "source": "figs/A1/a1-dot-projection.py", "function": "", "labels": ["fig:dot-shadow"], "sha256": "e421d8c3153cea2a2a372f2f786e975dd03cecab21b77df81beebc9c1e3fe5db", "alt": "Arrows u = (4, 2) and v = (1, 3) from O with the angle theta between them. A dashed line drops from the tip of v to u and meets it at a right angle at (2, 1). A thick bar beside u, as long as the piece from O to that point, is labelled with the length of v times cos theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

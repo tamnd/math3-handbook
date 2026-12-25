@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu cho bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/06-lpsx-duality.md
-source_hash: "3df37494"
+source_hash: "85745b5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chương 4 đã viết bài toán đối ngẫu của một bài toán quy hoạ
 Bài toán đối ngẫu của bài toán @eq:lpsx-standard là
 $$ \text{cực đại hóa } \ \langle b, y \rangle \quad \text{với ràng buộc} \quad A^{\mathsf T} y \le c , \qquad y \in \mathbb{R}^m . $$ {#eq:lpsx-dual}
 Khi đó bài toán @eq:lpsx-standard được gọi là bài toán gốc. Giá trị của nó là $p^*$, và giá trị của bài toán đối ngẫu là $d^*$, với $d^* = -\infty$ nếu bài toán đối ngẫu không chấp nhận được.
+:::
+
+::: lean def:lpsx-dual
 :::
 
 Bài toán đối ngẫu có một biến cho mỗi phương trình của bài toán gốc và một ràng buộc cho mỗi biến của bài toán gốc. Với một bài toán có bất đẳng thức, cách ghép cặp này vẫn đúng. Bài toán gốc và bài toán đối ngẫu
@@ -39,6 +42,9 @@ Vậy $d^* \le p^*$.
 
 ::: proof
 Vì $Ax = b$, $\langle b, y \rangle = \langle Ax, y \rangle = \langle x, A^{\mathsf T} y \rangle$, từ đó có đẳng thức. Mỗi số hạng là tích của hai số $\ge 0$.
+:::
+
+::: lean prop:lpsx-weak-duality
 :::
 
 Đây là một trường hợp riêng của @thm:ldual-weak, với chứng minh một dòng. Số @eq:lpsx-gap là khe đối ngẫu của cặp $x, y$.

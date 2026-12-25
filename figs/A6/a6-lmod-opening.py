@@ -36,10 +36,10 @@ assert qmul(I, ONE) == I and qmul(I, I) == (-1, 0, 0, 0)
 assert qmul(I, J) == K and qmul(I, K) == (0, 0, -1, 0)
 
 ALT = ("Four small panels. (a) Twelve dots on a circle numbered 0 to 11, with a curved arrow along the circle from 0 "
-       "to 5 marked 5. (b) Two axes drawn thick, with short arrows along each axis showing that diag(1, 2) keeps "
-       "them, and an arrow from (1, 1) to (1, 2). (c) The vectors e1 and e2 with an arrow from the tip of e2 to "
-       "the tip of e1 and from e1 to the origin, marked E12. (d) Two rows: 1, i, -1 joined by arrows marked i, and "
-       "j, k, -j joined by arrows marked i.")
+       "to 5 marked 5. (b) Two axes drawn thick, with the arrows e1 and 2 e2 along them, since diag(1, 2) keeps each "
+       "axis, and two arrows from the origin, w to (1, 1) and Aw to (1, 2). (c) The vectors e1 and e2 with an arrow "
+       "from the tip of e2 to the tip of e1 and from e1 to the origin, marked E12. (d) Two rows: 1, i, -1 joined by "
+       "arrows marked i, and j, k, -j joined by arrows marked i.")
 
 
 @figure("a6-lmod-opening", size=(FULL, 1.75), panels=4, share=False, ratios=(1, 1, 1, 1.15), alt=ALT)

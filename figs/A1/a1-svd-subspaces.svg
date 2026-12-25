@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.61pt" viewBox="0 0 378.1 191.61">
 <!-- figure a1-svd-subspaces from figs/A1/a1-svd-subspaces.py, function subspaces; fig:svd-subspaces -->
-<metadata id="m3-figure">{"name": "a1-svd-subspaces", "source": "figs/A1/a1-svd-subspaces.py", "function": "subspaces", "labels": ["fig:svd-subspaces"], "sha256": "d2daf6e7b8a9ee3959ba068c781142f2c860d2d2091406ffc894139d6ec4d409", "alt": "Two crosses of rectangles as in Chapter 5. In R^n the row space holds v1 to vr and the null space holds v_{r+1} to vn. In R^m the column space holds u1 to ur and the left null space holds u_{r+1} to um. An arrow marked A v_i = sigma_i u_i goes across, and an arrow from the null space goes to 0."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-subspaces", "source": "figs/A1/a1-svd-subspaces.py", "function": "subspaces", "labels": ["fig:svd-subspaces"], "sha256": "38e132f037ae31d28a00758ab2ece4a9f670dffc225600e89b75ab264a96ee0b", "alt": "Two crosses of rectangles as in Chapter 5. In R^n the row space holds v1 to vr and the null space holds v_{r+1} to vn. In R^m the column space holds u1 to ur and the left null space holds u_{r+1} to um. An arrow marked A v_i = sigma_i u_i goes across from the row space to the column space, an arrow marked A transpose u_i = sigma_i v_i goes back, and an arrow from the null space goes to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

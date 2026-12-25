@@ -1,0 +1,8 @@
+# The labels of figs/N20/n20-scon-variation.py in Vietnamese.
+'$\text{axis}$': '$\text{trục}$'
+'(a)~a normal change': '(a)~một biến đổi theo pháp tuyến'
+'narrow': 'hẹp'
+'wide': 'rộng'
+'(b)~the change of area': '(b)~phần thay đổi của diện tích'
+alt:
+  n20-scon-variation: "Hai hình con. (a) Hai nhánh của biên dạng của một mặt dây xích ở hai bên trục của nó, và gần mỗi nhánh có một đường cong nét đứt được dời theo pháp tuyến ở phần giữa và trùng với nhánh ở gần hai đầu. (b) Hai parabol có đỉnh tại gốc tọa độ. Parabol của bướu hẹp mở lên trên và parabol của bướu rộng mở xuống dưới."

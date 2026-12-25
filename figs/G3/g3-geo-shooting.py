@@ -30,19 +30,19 @@ ALT = ("(a) A torus with dots p and q; grey trial curves, some dashed, leave p, 
        "bold one reaches q. (b) The miss on a log scale with ticks 1, 10 to the minus 4, minus 8 and minus 12, "
        "against step 0 to 7: near 1 for steps 0 to 3, with a bump at step 1, then falling ever faster to about 10 "
        "to the minus 14.")
-VIEW = {"view": (-62, 42), "alt": ALT}
+VIEW = {"view": (-62, 42)}
 
 
-@figure("g3-geo-shooting", size=(FULL, 2.3), panels=2, ratios=(1.2, 1.0), share=False, **VIEW)
+@figure("g3-geo-shooting", size=(FULL, 2.3), panels=2, ratios=(1.2, 1.0), share=False, alt=ALT, **VIEW)
 def shooting(a, b):
     s = Scene(a)
     s.surface(grid(X, 0, 2 * math.pi, -math.pi, math.pi, 36, 16), color="light", edge="muted", width=0.03,
               k=(0.15, 0.7))
     for ys in PATHS[:-1]:
-        s.curve([X(u, v) for u, v in ys[::4, :2]], color="muted", width=0.6, bias=0.06)
-    s.curve([X(u, v) for u, v in PATHS[-1][::4, :2]], color="series1", width=1.2, bias=0.08)
-    s.dot(X(*P), r=0.07, bias=0.3)
-    s.dot(X(*Q), r=0.07, bias=0.3)
+        s.curve([X(u, v) for u, v in ys[::4, :2]], color="muted", width=0.6, bias=0.25)
+    s.curve([X(u, v) for u, v in PATHS[-1][::4, :2]], color="series1", width=1.2, bias=0.28)
+    s.dot(X(*P), r=0.07, bias=0.5)
+    s.dot(X(*Q), r=0.07, bias=0.5)
     s.draw()
     a.label(X(*P), r"\mathbf{p}", pos="below right")
     a.label(X(*Q), r"\mathbf{q}", pos="above")
