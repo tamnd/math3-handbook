@@ -1,0 +1,5 @@
+title: Elliptic curve cryptography
+budget: 32
+concepts: [edwards-curve, montgomery-form-curve, invalid-curve-attack, anomalous-curve, embedding-degree, mov-attack, distortion-map, bilinear-diffie-hellman, identity-based-encryption, pairing-friendly-curve, supersingular-isogeny-graph]
+figures: [c9-eccp-sizes, c9-eccp-running, c9-eccp-invalid, c9-eccp-edwards, c9-eccp-ladder, c9-eccp-lift, c9-eccp-degrees, c9-eccp-distortion, c9-eccp-joux, c9-eccp-isogeny-graph]
+sources: [bonehshoup2023, washington2008, silverman2009, barker2020, sp800186, bernsteinlange2007, smart1999, mov1993, joux2004, bonehfranklin2003, charlesgorenlauter2009, castryckdecru2023]
