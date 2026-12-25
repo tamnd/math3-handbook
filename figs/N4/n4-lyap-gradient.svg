@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.91pt" height="162.07pt" viewBox="0 0 203.91 162.07">
 <!-- figure n4-lyap-gradient from figs/N4/n4-lyap-gradient.py, function gradient; no label -->
-<metadata id="m3-figure">{"name": "n4-lyap-gradient", "source": "figs/N4/n4-lyap-gradient.py", "function": "gradient", "labels": [], "sha256": "28166f52d3aa1d19ecb13575182743cb3ffdc0a22817f9778f1939ded85ce5cf", "alt": "A wide picture of the plane. Level curves of a function: two small ovals about the points (-1, 0) and (1, 0), a figure eight through the origin around them, and two larger closed curves around everything. Curves in the accent colour come in from the edges, cross the level curves at right angles and end at (-1, 0) or (1, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lyap-gradient", "source": "figs/N4/n4-lyap-gradient.py", "function": "gradient", "labels": [], "sha256": "fe3a9a852d04c7fba170b7d64d4f41ce662a5f27f5f9eab6bf80f3bed2c3eeb6", "alt": "A wide picture of the plane. Level curves of a function: two small ovals about each of the points (-1, 0) and (1, 0), a figure eight through the origin around them, and two larger closed curves around everything. Curves in the accent colour come in from the edges, cross the level curves at right angles and end at (-1, 0) or (1, 0)."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.52 80 L 201 80 L 201 81 L 2.52 81 Z M 2.52 80 "/>

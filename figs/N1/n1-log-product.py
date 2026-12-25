@@ -39,7 +39,7 @@ def panel(c, x0, x1, ticks, labels):
     c.function(lambda t: 1 / t, 0.85, 3.3)
 
 
-@figure("n1-log-product", size=(FULL, 1.9), panels=2, aspect="auto", alt="Two copies of the hyperbola y = 1 over t. Left: the region from 1 to 2 with eight lower rectangles. Right: the region from 1.5 to 3 with eight lower rectangles that are wider and lower; the two regions have the same area.")
+@figure("n1-log-product", size=(FULL, 1.9), panels=2, aspect="auto", alt="Two copies of the hyperbola y = 1 over t. Left: the region from 1 to b = 2 with eight lower rectangles. Right: the region from a = 1.5 to ab = 3 with eight lower rectangles that are wider and lower; the two regions have the same area.")
 def log_product(p, q):
     panel(p, 1.0, B, [1, B], [r"$1$", r"$b$"])
     p.caption = r"from $1$ to $b$"

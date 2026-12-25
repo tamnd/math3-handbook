@@ -63,10 +63,10 @@ for p in np.random.default_rng(5).uniform(-2, 2, size=(20, 2)):
     g = np.array([4 * p[0] ** 3 - 4 * p[0], 2 * p[1]])
     assert abs(np.array(field(0, p)) @ np.array([g[1], -g[0]])) < 1e-9
 
-ALT = ("A wide picture of the plane. Level curves of a function: two small ovals about the points (-1, 0) and "
-       "(1, 0), a figure eight through the origin around them, and two larger closed curves around everything. "
-       "Curves in the accent colour come in from the edges, cross the level curves at right angles and end at "
-       "(-1, 0) or (1, 0).")
+ALT = ("A wide picture of the plane. Level curves of a function: two small ovals about each of the points (-1, 0) "
+       "and (1, 0), a figure eight through the origin around them, and two larger closed curves around everything. "
+       "Curves in the accent colour come in from the edges, cross the level curves at right angles and end at (-1, "
+       "0) or (1, 0).")
 H_IN = 2.3
 
 

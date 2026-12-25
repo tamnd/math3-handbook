@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.45pt" height="183.04pt" viewBox="0 0 321.45 183.04">
 <!-- figure n3-sw-proof-cover from figs/N3/n3-sw-proof-cover.py, function proof_cover; fig:sw-proof-cover -->
-<metadata id="m3-figure">{"name": "n3-sw-proof-cover", "source": "figs/N3/n3-sw-proof-cover.py", "function": "proof_cover", "labels": ["fig:sw-proof-cover"], "sha256": "44c31d7bf35ac55011758bdb137d0f66d24b5b4dbb79b43c55aeee09e0f1eee7", "alt": "A wavy function f on [0, 1] inside a shaded band of half-width epsilon, and three straight lines that each meet f at the fixed point x and at one other point y1, y2 or y3. Below the axis, three coloured bars in the colours of the lines mark where each line is above the lower edge of the band; together the bars cover [0, 1]."}</metadata>
+<metadata id="m3-figure">{"name": "n3-sw-proof-cover", "source": "figs/N3/n3-sw-proof-cover.py", "function": "proof_cover", "labels": ["fig:sw-proof-cover"], "sha256": "afef37bfd7904b23e5158b9c764c884301f8cb8b18dac3a146fdea2fe0d07ecc", "alt": "A wavy function f on [0, 1] inside a shaded band of half-width epsilon, and three straight lines that each meet f at the fixed point x and at one other point y1, y2 or y3. Below the axis, three rows of bars in the colours of the lines mark where each line is above the lower edge of the band, two of them with a gap; together the bars cover [0, 1]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

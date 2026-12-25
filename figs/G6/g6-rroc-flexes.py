@@ -70,8 +70,9 @@ TANGENT = [(E3[1], E3[0]), (E3[0], E3[2]), (E3[2], E3[1])]
 NAMES = {0: ("(1 : 0 : 0)", "right", (0.02, 0.03)), 1: ("(0 : 1 : 0)", "above left", (0, 0)),
          2: ("(0 : 0 : 1)", "right", (0.14, -0.15))}
 
-ALT = ("A closed curve like a triangle with round corners, turned against the triangle of the three tangent lines. Six "
-       "dots lie on it. Three of them are the corners of the triangle of the lines, marked with their coordinates.")
+ALT = ("A closed curve with three long rounded lobes and a dent between each two of them, like a propeller. Three "
+       "straight lines, tangent to it, form a triangle in the middle. Six dots lie on it. Three of them are the "
+       "corners of the triangle of the lines, marked with their coordinates.")
 
 
 @figure("g6-rroc-flexes", size=(FULL * 0.6, 2.6), alt=ALT)

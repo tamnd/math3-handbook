@@ -38,8 +38,8 @@ for e, w in zip(E, (4.872e-1, 7.039e-2, 1.772e-3, 1.502e-6, 1.128e-12)):
     assert abs(e - w) < 0.002 * w
 assert np.allclose(newton((2, 1), 2)[1], (2, 0.5))
 
-ALT = ("Left: a circle of radius 2 and the two branches of the hyperbola xy = 1, meeting in four points. Two broken "
-       "lines of Newton steps start at (1, 0) and at (0.2, 1.2) and end after a few steps at two of the meeting "
+ALT = ("Left: a part of the circle of radius 2 and one branch of the hyperbola xy = 1, meeting in two points. Two "
+       "broken lines of Newton steps start at (1, 0) and at (0.2, 1.2) and end after a few steps at the two meeting "
        "points. Right: a plot of the logarithm of the error against the step number; the points fall faster and "
        "faster, from about 0.5 to about 1e-12 in four steps.")
 

@@ -50,9 +50,9 @@ def runs(hy):
 RUNS = [runs(hy) for hy in HS]
 assert [len(r) for r in RUNS] == [2, 1, 2]
 ALT = ("A wavy function f on [0, 1] inside a shaded band of half-width epsilon, and three straight lines that each "
-       "meet f at the fixed point x and at one other point y1, y2 or y3. Below the axis, three coloured bars in the "
-       "colours of the lines mark where each line is above the lower edge of the band; together the bars cover "
-       "[0, 1].")
+       "meet f at the fixed point x and at one other point y1, y2 or y3. Below the axis, three rows of bars in the "
+       "colours of the lines mark where each line is above the lower edge of the band, two of them with a gap; "
+       "together the bars cover [0, 1].")
 
 
 @figure("n3-sw-proof-cover", size=(FULL * 0.85, 2.6), aspect="auto", alt=ALT)

@@ -26,10 +26,10 @@ assert abs(np.linalg.det(S) - 1) < 1e-12
 CIRCLE = [(math.cos(t), math.sin(t)) for t in T[::25]]
 ELLIPSE = [tuple(S @ p) for p in CIRCLE]
 R = 1.85
-ALT = ("Two panels with axes. On the left, the unit circle with a unit vector u at an angle of about 58 degrees, and a shorter grey unit vector w at a right angle to it. On "
-       "the right, the image of the circle under the shear S, a tilted ellipse. The arrow S u is its longest radius, "
-       "of length about 1.618. A second arrow, at a right angle to it, is the shortest radius, of length about "
-       "0.618.")
+ALT = ("Two panels with axes. On the left, the unit circle with a unit vector u at an angle of about 58 degrees, and "
+       "a grey unit vector w at a right angle to it. On the right, the image of the circle under the shear S, a "
+       "tilted ellipse. The arrow S u is its longest radius, of length about 1.618. A second arrow, at a right angle "
+       "to it, is the shortest radius, of length about 0.618.")
 
 
 def frame(c):

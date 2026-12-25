@@ -31,9 +31,9 @@ for t in TIMES:
 assert [round(v[2], 3) for v in VEC] == [1.0, 0.755, 0.325]
 
 ALT = ("Three panels in the plane of y and y'. Each shows two arrows from the origin and the shaded parallelogram "
-       "that they span. At t = 0 the arrows are the unit vectors and the parallelogram is the unit square. At "
-       "t = 1.5 the arrows have turned clockwise and the parallelogram is thinner, of area 0.755. At t = 3 they "
-       "have turned further and the parallelogram is thinner still, of area 0.325.")
+       "that they span. At t = 0 the arrows are the unit vectors and the parallelogram is the unit square. At t = "
+       "1.5 the arrows have turned clockwise and the parallelogram is smaller, of area 0.755. At t = 3 they have "
+       "turned further and the parallelogram is smaller still, of area 0.325.")
 H_IN = 1.9
 B = 1.35
 

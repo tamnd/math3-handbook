@@ -45,7 +45,7 @@ def panel(c, eps):
     c.brace((A - d, 2.3), (A + d, 2.3), r"2\delta", size="footnotesize")
 
 
-@figure("n1-epsilon-delta", size=(FULL, 2.6), panels=2, share=False, aspect="auto", alt="Two copies of a rising curve with a horizontal band of height two epsilon and a vertical band of width two delta; the curve passes through the box where they cross.")
+@figure("n1-epsilon-delta", size=(FULL, 2.6), panels=2, share=False, aspect="auto", alt="Two copies of a rising curve with a horizontal band of height two epsilon and a vertical band of width two delta; the curve passes through the box where they cross. On the left epsilon is 0.5 and delta is about 0.22. On the right epsilon is 0.2 and delta about 0.095, so both bands are thinner.")
 def epsilon_delta(a, b):
     panel(a, 0.5)
     a.caption = r"$\varepsilon = 0.5$, $\delta \approx 0.22$"

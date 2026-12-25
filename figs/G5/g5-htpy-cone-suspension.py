@@ -49,7 +49,7 @@ def plot(a, b):
         b.path([g(u, t) for u in US], color="accent" if t == 0 else "muted", width=1.0 if t == 0 else 0.6)
     for k in range(8):
         u = 2 * math.pi * k / 8
-        b.path([g(u, t) for t in np.linspace(-1, 1, 61)], color="muted", width=0.35)
+        b.path([g(u, math.sin(v)) for v in np.linspace(-math.pi / 2, math.pi / 2, 61)], color="muted", width=0.35)
     b.point(g(0, 1), r=1.6)
     b.point(g(0, -1), r=1.6)
     b.label(g(0, 1), "t = 1", pos="above", size="footnotesize")

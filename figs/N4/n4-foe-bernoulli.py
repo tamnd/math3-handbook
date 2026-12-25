@@ -35,10 +35,10 @@ for _ in range(60):
 assert abs(lo - 0.768) < 0.001, lo
 POLE = {-1.0: 1.0, -2.0: lo}
 
-ALT = ("Two panels. On the left, five curves of the linear equation: all approach the dashed line w = t - 1, "
-       "two of them cross zero. On the right, the five curves y = 1/w of the Bernoulli equation. Three start "
-       "above zero and decay toward zero. Two start below zero and fall to minus infinity at about t = 0.77 "
-       "and t = 1.")
+ALT = ("Two panels. On the left, five curves of the linear equation: the lowest is the line w = t - 1 itself, the "
+       "other four approach it, and two of the five cross zero. On the right, the five curves y = 1/w of the "
+       "Bernoulli equation. Three start above zero and decay toward zero. Two start below zero and fall to minus "
+       "infinity at about t = 0.77 and t = 1.")
 H_IN = 2.2
 
 

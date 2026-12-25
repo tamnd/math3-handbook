@@ -25,7 +25,7 @@ S = {p: partial(p, N) for p in (0.5, 1.0, 2.0)}
 assert 1.62 < S[2.0][-1][1] < math.pi ** 2 / 6 and 4.27 < S[1.0][-1][1] < 4.28 and 11.2 < S[0.5][-1][1] < 11.3
 
 
-@figure("n1-p-series-map", size=(FULL, 2.3), panels=2, share=False, aspect="auto", ratios=(1.25, 1), alt="Partial sums of three p-series, and a line of p split at 1 into divergence and convergence.")
+@figure("n1-p-series-map", size=(FULL, 2.3), panels=2, share=False, aspect="auto", ratios=(1.25, 1), alt="On the left, the partial sums of three p-series: for p = 1/2 they climb fast, for p = 1 they climb slowly, and for p = 2 they level off below 2. On the right, a line of p is split at 1: up to 1 and at 1 the series diverges, to the right of 1 it converges.")
 def p_series_map(a, b):
     a.axes(0, N + 1, 0, 6.2, xlabel="n", ylabel="s_n", xticks=[0, 10, 20, 30, 40], yticks=[0, 2, 4, 6])
     for p, color, dash, name in ((0.5, "ink", "dashed", "p = 1/2"), (1.0, "muted", "solid", "p = 1"),

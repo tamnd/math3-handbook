@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.07pt" height="184.22pt" viewBox="0 0 335.07 184.22">
 <!-- figure n2-path-independence from figs/N2/n2-path-independence.py, function paths; fig:li-path-independence -->
-<metadata id="m3-figure">{"name": "n2-path-independence", "source": "figs/N2/n2-path-independence.py", "function": "paths", "labels": ["fig:li-path-independence"], "sha256": "da57baea8b2e341755ef7ae1579c32413ba2254d4b5be3222ec7ecee52051ced", "alt": "Two panels with grey arrows and the same two paths from the origin to the point (1, 2): a straight segment, and a path that goes right along the x-axis and then straight up. (a) The arrows point up and right, more steeply far from the origin. (b) The arrows go around the origin counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "n2-path-independence", "source": "figs/N2/n2-path-independence.py", "function": "paths", "labels": ["fig:li-path-independence"], "sha256": "36393b6d25b43c358d09aba5844e5d91d324282f18a535458a5c04fe00ca62a1", "alt": "Two panels with grey arrows and the same two paths from the origin to the point (1, 2): a straight segment, and a path that goes right along the x-axis and then straight up. (a) Above the x-axis and right of the y-axis the arrows point up and right, steeply near the x-axis and almost flat near the y-axis. (b) The arrows go around the origin counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

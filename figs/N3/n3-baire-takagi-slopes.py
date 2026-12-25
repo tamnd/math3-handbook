@@ -48,10 +48,10 @@ XS = [0.2 + 0.32 * i / 2000 for i in range(2001)]
 GRAPH = [(x, float(T(F(x).limit_denominator(2 ** 20), 22))) for x in XS]
 CH = [chord(n) for n in (2, 3, 4, 5)]
 COLS = ("series1", "series2", "series3", "series4")
-ALT = ("Two panels. The first shows a jagged curve on the interval from 0.2 to 0.52, with a marked point at x = "
-       "0.3 and four straight chords whose ends lie on both sides of it: a flat one, one of slope 1, one of slope "
-       "2 and one of slope 1 again. The second panel plots the slopes D_n against n from 1 to 24 as dots joined "
-       "by lines; they go up and down between 0 and 2 and never settle.")
+ALT = ("Two panels. The first shows a jagged curve on the interval from 0.2 to 0.52, with a dashed vertical line at "
+       "x = 0.3 and four straight chords whose ends lie on both sides of it: a flat one, one of slope 1, one of "
+       "slope 2 and one of slope 1 again. The second panel plots the slopes D_n against n from 1 to 24 as dots "
+       "joined by lines; they go up and down between 0 and 2 and never settle.")
 
 
 @figure("n3-baire-takagi-slopes", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

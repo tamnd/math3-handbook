@@ -25,8 +25,9 @@ H = {n: n * R2 - round(n * R2) for n in range(1, 30)}
 assert min(abs(h) for h in H.values()) > 0.012
 for n, h in ((5, 0.0711), (12, -0.0294), (29, 0.0122)):
     assert math.isclose(H[n], h, abs_tol=6e-5)
-ALT = ("Two squares. The left one has four parallel segments of slope 2/3. The right one is filled with many parallel "
-       "steep segments. Three points on its left side, near the two lower and upper corners, are marked 5, 29 and 12.")
+ALT = ("Two squares. The left one has four parallel segments of slope 2/3. The right one is filled with many "
+       "parallel steep segments. Three points on its left side are marked: 29 and 5 near the lower corner, and 12 "
+       "near the upper corner.")
 
 
 @figure("g12-gsub-opening", size=(FULL, 2.45), panels=2, alt=ALT)
