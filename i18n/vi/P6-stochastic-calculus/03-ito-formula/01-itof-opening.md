@@ -12,12 +12,12 @@ tức là @eq:itoi-bdb. Số hạng thêm $t$ là biến phân bậc hai của $
 
 Công thức Taylor cho thấy một số hạng như vậy từ đâu mà ra, với mọi $f$ thuộc $C^2$. Lấy một phân hoạch $0 = t_0 < \dots < t_n = t$ và viết $\Delta_k B = B_{t_{k+1}} - B_{t_k}$ và $\Delta_k t = t_{k+1} - t_k$. Khi đó
 $$ f(B_t) - f(B_0) = \sum_k f'(B_{t_k}) \, \Delta_k B + \frac12 \sum_k f''(\xi_k) \, (\Delta_k B)^2 , $$
-với $\xi_k$ nằm giữa $B_{t_k}$ và $B_{t_{k+1}}$. Khi đường kính dần tới $0$, tổng thứ nhất dần tới $\int_0^t f'(B) \, dB$ theo @prop:itoi-riemann. Với một quỹ đạo có biến phân hữu hạn, tổng thứ hai dần tới $0$. Với $B$ thì không: $(\Delta_k B)^2$ có trung bình $\Delta_k t$, các tổng bình phương dần tới $t$, và tổng thứ hai xử sự như $\frac12 \sum_k f''(B_{t_k}) \, \Delta_k t$, vốn dần tới $\frac12 \int_0^t f''(B_s) \, ds$. Kết quả phải là
+với $\xi_k$ nằm giữa $B_{t_k}$ và $B_{t_{k+1}}$. Khi đường kính dần tới $0$, tổng thứ nhất dần tới $\int_0^t f'(B) \, dB$ theo @prop:itoi-riemann. Với một quỹ đạo có biến phân hữu hạn, tổng thứ hai dần tới $0$. Với $B$ thì không: $(\Delta_k B)^2$ có trung bình $\Delta_k t$, các tổng bình phương dần tới $t$, và tổng thứ hai xử sự như $\frac12 \sum_k f''(B_{t_k}) \, \Delta_k t$, vốn dần tới $\frac12 \int_0^t f''(B_s) \, ds$. Vậy ta chờ đợi kết quả là
 $$ f(B_t) = f(B_0) + \int_0^t f'(B_s) \, dB_s + \frac12 \int_0^t f''(B_s) \, ds . $$ {#eq:itof-one}
 Quy tắc dễ nhớ là $(dB)^2 = dt$: trong khai triển của $df(B)$ đến cấp hai, bình phương của $dB$ có cùng độ lớn với $dt$ nên được giữ lại. Mục 3.3 chứng minh @eq:itof-one dưới dạng tổng quát, và @exr:itof-taylor biến chính lập luận Taylor này thành một chứng minh.
 
 ::: example ex:itof-exp (Hàm mũ của một quỹ đạo Brown)
-Lấy $f(x) = e^x$, nên $f' = f'' = f$, và quỹ đạo của @ex:itoi-three-sums trên $[0, 1]$ với $2000$ bước, kết thúc tại $B_1 = -0.0520$. Độ thay đổi là $e^{B_1} - 1 = -0.0507$. Tổng trái của $e^{B} \, dB$ là $-0.7394$, nên quy tắc dây chuyền sai lệch khoảng $0.689$ so với độ thay đổi. Một nửa tổng trái của $e^{B} \, dt$ là $0.7033$, và hai tổng của @eq:itof-one cộng lại cho $-0.0361$. Sai số còn lại, khoảng $-0.015$, do lưới gây ra; trên cứ mười điểm lấy một điểm của cùng quỹ đạo, với $200$ bước, nó là khoảng $-0.077$. @fig:itof-taylor theo dõi ba số hạng theo thời gian.
+Lấy $f(x) = e^x$, nên $f' = f'' = f$, và quỹ đạo của @ex:itoi-three-sums trên $[0, 1]$ với $2000$ bước, kết thúc tại $B_1 = -0.0520$. Độ thay đổi là $e^{B_1} - 1 = -0.0507$. Tổng trái của $e^{B} \, dB$ là $-0.7394$, nên quy tắc dây chuyền sai lệch khoảng $0.689$ so với độ thay đổi. Một nửa tổng trái của $e^{B} \, dt$ là $0.7033$, và hai tổng của @eq:itof-one cộng lại cho $-0.0361$. Sai số còn lại, khoảng $-0.015$, do lưới gây ra; nếu cứ mười điểm của cùng quỹ đạo chỉ giữ lại một điểm, tức là với $200$ bước, thì sai số này khoảng $-0.077$. @fig:itof-taylor theo dõi ba số hạng theo thời gian.
 :::
 
 ::: algorithm alg:itof-terms (Các số hạng của công thức dọc theo một quỹ đạo)

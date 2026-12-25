@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:itof-opening
 1. Quy tắc dây chuyền dự đoán $B_t^3 = B_0^3 + 3 \int_0^t B_s^2 \, dB_s$. Với $f(x) = x^3$ và $f''(x) = 6x$, @eq:itof-one thêm $\frac12 \int_0^t 6 B_s \, ds = 3 \int_0^t B_s \, ds$.
-2. Với $x \in C^1$, tổng $\sum_k f''(\xi_k) (\Delta x_k)^2$, trong đó $\xi_k$ nằm giữa $x_{t_k}$ và $x_{t_{k+1}}$, không vượt quá $\max \lvert f'' \rvert \cdot \max_k \lvert \Delta x_k \rvert \cdot \sum_k \lvert \Delta x_k \rvert$, với giá trị lớn nhất của $\lvert f'' \rvert$ lấy trên miền giá trị của $x$. Tổng cuối không vượt quá $t \max \lvert x' \rvert$, và $\max_k \lvert \Delta x_k \rvert \to 0$ cùng với đường kính.
+2. Với $x \in C^1$, tổng $\sum_k f''(\xi_k) (\Delta x_k)^2$, trong đó $\xi_k$ nằm giữa $x_{t_k}$ và $x_{t_{k+1}}$, không vượt quá $\max \lvert f'' \rvert \cdot \max_k \lvert \Delta x_k \rvert \cdot \sum_k \lvert \Delta x_k \rvert$, với giá trị lớn nhất của $\lvert f'' \rvert$ lấy trên miền giá trị của $x$. Tổng cuối không vượt quá $t \max \lvert x' \rvert$, và $\max_k \lvert \Delta x_k \rvert \to 0$ khi đường kính dần tới không.
 :::
 
 ::: answer chk:itof-product
@@ -60,7 +60,7 @@ Với $f(t, x) = e^{x - t/2}$, $\partial_t f + \frac12 \partial_{xx} f = -\frac1
 :::
 
 ::: solution exr:itof-independent
-Các tọa độ có $\langle B^1, B^2 \rangle = 0$ (@ex:qvs-correlated), nên @eq:itof-product không có số hạng móc. Các tọa độ $B^1_t$ và $B^2_t$ độc lập và có phương sai $t$, nên $\mathbb{E} (B^1_t B^2_t)^2 = \mathbb{E} (B^1_t)^2 \, \mathbb{E} (B^2_t)^2 = t^2$. Với phép đẳng cự, hai tích phân là các martingale trong $\mathbb{H}^2$ trên $[0, t]$; theo @eq:itoi-polarized, trung bình của tích của chúng là $\mathbb{E} \int_0^t B^1_s B^2_s \, d\langle B^2, B^1 \rangle_s = 0$, và do đó
+Các tọa độ có $\langle B^1, B^2 \rangle = 0$ (@ex:qvs-correlated), nên @eq:itof-product không có số hạng móc. Các tọa độ $B^1_t$ và $B^2_t$ độc lập và có phương sai $t$, nên $\mathbb{E} (B^1_t B^2_t)^2 = \mathbb{E} (B^1_t)^2 \, \mathbb{E} (B^2_t)^2 = t^2$. Theo cách dùng phép đẳng cự, hai tích phân là các martingale trong $\mathbb{H}^2$ trên $[0, t]$; theo @eq:itoi-polarized, trung bình của tích của chúng là $\mathbb{E} \int_0^t B^1_s B^2_s \, d\langle B^2, B^1 \rangle_s = 0$, và do đó
 $$ \mathbb{E} (B^1_t B^2_t)^2 = \mathbb{E} \int_0^t (B^1_s)^2 \, ds + \mathbb{E} \int_0^t (B^2_s)^2 \, ds = \frac{t^2}{2} + \frac{t^2}{2} = t^2 . $$
 :::
 
@@ -76,7 +76,7 @@ $$ \mathbb{E} H_4(t, B_t)^2 = \int_0^t \mathbb{E} (4 B_s^3 - 12 s B_s)^2 \, ds =
 :::
 
 ::: solution exr:itof-even-moments
-Các tổng riêng của $e^{\theta B_t} = \sum_n \theta^n B_t^n / n!$ có giá trị tuyệt đối không quá $e^{\lvert \theta \rvert \lvert B_t \rvert} \le e^{\theta B_t} + e^{-\theta B_t}$, có trung bình $2 e^{\theta^2 t/2} < \infty$. Theo định lý hội tụ bị trội (@thm:mct-dominated), $\mathbb{E} e^{\theta B_t} = \sum_n \theta^n m_n(t) / n!$. Ở vế kia, $e^{\theta^2 t/2} = \sum_k \theta^{2k} t^k / (2^k k!)$. Hai chuỗi lũy thừa bằng nhau trên $\mathbb{R}$ có cùng các hệ số, nên $m_{2k + 1}(t) = 0$ và
+Các tổng riêng của $e^{\theta B_t} = \sum_n \theta^n B_t^n / n!$ có giá trị tuyệt đối không quá $e^{\lvert \theta \rvert \lvert B_t \rvert} \le e^{\theta B_t} + e^{-\theta B_t}$, và cận này có trung bình $2 e^{\theta^2 t/2} < \infty$. Theo định lý hội tụ bị trội (@thm:mct-dominated), $\mathbb{E} e^{\theta B_t} = \sum_n \theta^n m_n(t) / n!$. Ở vế kia, $e^{\theta^2 t/2} = \sum_k \theta^{2k} t^k / (2^k k!)$. Hai chuỗi lũy thừa bằng nhau trên $\mathbb{R}$ có cùng các hệ số, nên $m_{2k + 1}(t) = 0$ và
 $$ m_{2k}(t) = \frac{(2k)!}{2^k \, k!} \, t^k = (2k - 1)!! \, t^k , $$
 vì $(2k)! = (2 \cdot 4 \cdots 2k) \cdot (1 \cdot 3 \cdots (2k - 1)) = 2^k k! \, (2k - 1)!!$.
 :::
@@ -89,7 +89,7 @@ Quá trình $\mathcal{E}(2 H \cdot B)$ là một martingale địa phương liê
 :::
 
 ::: solution exr:itof-squared-bessel
-$R$ là một semimartingale liên tục với phần martingale $W$, nên $\langle R \rangle = \langle W \rangle$ và $\langle R \rangle_t = t$. Công thức Itô cho $f(x) = x^2$, hay @eq:itoi-square, cho
+$R$ là một semimartingale liên tục với phần martingale $W$, nên $\langle R \rangle = \langle W \rangle$ và $\langle R \rangle_t = t$. Công thức Itô với $f(x) = x^2$, hay @eq:itoi-square, cho
 $$ dZ = 2R \, dR + d\langle R \rangle = 2R \, dW + (d - 1) \, dt + dt = 2 \sqrt{Z} \, dW + d \, dt , $$
 vì $R = \sqrt Z$ với $R > 0$. Đây là @eq:itof-squared-bessel.
 :::
@@ -129,17 +129,17 @@ Cho $a \ge 1$ và $T_a = \inf \{ t : Z_t = a \}$; với $a = 1$, $T_a = 0$. Quá
 ::: solution exr:itof-taylor
 Cho $0 = t_0 < \dots < t_n = t$ có đường kính $\delta \to 0$, và viết $\Delta_k = B_{t_{k+1}} - B_{t_k}$, $h_k = t_{k+1} - t_k$ và $M = \sup \lvert f'' \rvert$. Công thức Taylor với một giá trị trung gian $\xi_k$ nằm giữa $B_{t_k}$ và $B_{t_{k+1}}$ cho $f(B_t) - f(B_0) = S_1 + \frac12 (S_2 + S_3 + S_4)$ với
 $$ S_1 = \sum_k f'(B_{t_k}) \Delta_k , \quad S_2 = \sum_k f''(B_{t_k}) h_k , \quad S_3 = \sum_k f''(B_{t_k}) (\Delta_k^2 - h_k) , \quad S_4 = \sum_k (f''(\xi_k) - f''(B_{t_k})) \Delta_k^2 . $$
-$S_1 \to \int_0^t f'(B) \, dB$ theo xác suất, nhờ @prop:itoi-riemann, và $S_2 \to \int_0^t f''(B_s) \, ds$ với mọi quỹ đạo, vì là tổng Riemann của một hàm liên tục. Các số hạng $Y_k$ của $S_3$ trực giao: với $j < k$, $\mathbb{E}[Y_j Y_k] = \mathbb{E}[Y_j f''(B_{t_k}) \mathbb{E}[\Delta_k^2 - h_k \mid \mathcal{F}_{t_k}]] = 0$. Và $\mathbb{E} Y_k^2 \le M^2 \mathbb{E} (\Delta_k^2 - h_k)^2 = 2 M^2 h_k^2$. Vậy $\mathbb{E} S_3^2 \le 2 M^2 \sum_k h_k^2 \le 2 M^2 t \delta \to 0$. Với $S_4$, đặt $K = \max_{s \le t} \lvert B_s \rvert$ và $w(r) = \sup \{ \lvert f''(u) - f''(v) \rvert : \lvert u \rvert, \lvert v \rvert \le K, \lvert u - v \rvert \le r \}$. Khi đó $\lvert S_4 \rvert \le w(\max_k \lvert \Delta_k \rvert) \sum_k \Delta_k^2$. Quỹ đạo liên tục đều trên $[0, t]$ và $f''$ liên tục đều trên $[-K, K]$, nên nhân tử thứ nhất dần tới $0$ với mọi quỹ đạo, và $\sum_k \Delta_k^2 \to t$ theo xác suất (@thm:brown-quadratic-variation). Vậy $S_4 \to 0$ theo xác suất, và giới hạn của vế phải là @eq:itof-one. Tính bị chặn của $f''$ chỉ được dùng cho $S_3$; phép địa phương hóa bỏ được nó, như trong Bước 2 của @thm:itof-ito.
+$S_1 \to \int_0^t f'(B) \, dB$ theo xác suất, nhờ @prop:itoi-riemann, và $S_2 \to \int_0^t f''(B_s) \, ds$ với mọi quỹ đạo, vì là tổng Riemann của một hàm liên tục. Các số hạng $Y_k$ của $S_3$ trực giao: với $j < k$, $\mathbb{E}[Y_j Y_k] = \mathbb{E}[Y_j f''(B_{t_k}) \mathbb{E}[\Delta_k^2 - h_k \mid \mathcal{F}_{t_k}]] = 0$. Và $\mathbb{E} Y_k^2 \le M^2 \mathbb{E} (\Delta_k^2 - h_k)^2 = 2 M^2 h_k^2$. Vậy $\mathbb{E} S_3^2 \le 2 M^2 \sum_k h_k^2 \le 2 M^2 t \delta \to 0$. Với $S_4$, đặt $K = \max_{s \le t} \lvert B_s \rvert$ và $w(r) = \sup \{ \lvert f''(u) - f''(v) \rvert : \lvert u \rvert, \lvert v \rvert \le K, \lvert u - v \rvert \le r \}$. Khi đó $\lvert S_4 \rvert \le w(\max_k \lvert \Delta_k \rvert) \sum_k \Delta_k^2$. Quỹ đạo liên tục đều trên $[0, t]$ và $f''$ liên tục đều trên $[-K, K]$, nên nhân tử thứ nhất dần tới $0$ với mọi quỹ đạo, và $\sum_k \Delta_k^2 \to t$ theo xác suất (@thm:brown-quadratic-variation). Vậy $S_4 \to 0$ theo xác suất, và giới hạn của vế phải là @eq:itof-one. Tính bị chặn của $f''$ chỉ được dùng cho $S_3$; phép địa phương hóa giúp bỏ được điều kiện này, như trong Bước 2 của @thm:itof-ito.
 :::
 
 ::: solution exr:itof-c1
-Cho $\rho_n \ge 0$ là các hàm trơn có giá trong $[-1/n, 1/n]$ và tích phân bằng $1$, và $f_n = f * \rho_n$. Khi đó $f_n \in C^\infty$, $f_n \to f$ và $f_n' = f' * \rho_n \to f'$ đều trên các tập compact, vì $f$ và $f'$ liên tục. Vì $f'$ liên tục tuyệt đối, $f_n'' = f'' * \rho_n$, nên $\lvert f_n'' \rvert \le M = \sup \lvert f'' \rvert$. Trên mỗi $[-K, K]$, $f_n'' \to f''$ trong $L^1$: xấp xỉ $f''$ trong $L^1([-K-1, K+1])$ bằng một hàm liên tục $g$ (@thm:lsp-dense), rồi dùng $\lVert (f'' - g) * \rho_n \rVert_{L^1([-K, K])} \le \lVert f'' - g \rVert_{L^1([-K-1, K+1])}$ và $g * \rho_n \to g$ đều. Theo @prop:lsp-riesz-subsequence và một phép chọn đường chéo theo $K = 1, 2, \dots$, có một dãy con, vẫn viết là $f_n''$, hội tụ tới $f''$ ở ngoài một tập $\mathcal{N}$ có độ đo Lebesgue $0$.
+Cho $\rho_n \ge 0$ là các hàm trơn có giá trong $[-1/n, 1/n]$ và tích phân bằng $1$, và $f_n = f * \rho_n$. Khi đó $f_n \in C^\infty$, $f_n \to f$ và $f_n' = f' * \rho_n \to f'$ đều trên các tập compact, vì $f$ và $f'$ liên tục. Vì $f'$ liên tục tuyệt đối, $f_n'' = f'' * \rho_n$, nên $\lvert f_n'' \rvert \le M = \sup \lvert f'' \rvert$. Trên mỗi $[-K, K]$, $f_n'' \to f''$ trong $L^1$: xấp xỉ $f''$ trong $L^1([-K-1, K+1])$ bằng một hàm liên tục $g$ (@thm:lsp-dense), rồi dùng $\lVert (f'' - g) * \rho_n \rVert_{L^1([-K, K])} \le \lVert f'' - g \rVert_{L^1([-K-1, K+1])}$ và $g * \rho_n \to g$ đều. Theo @prop:lsp-riesz-subsequence và một phép chọn đường chéo theo $K = 1, 2, \dots$, có một dãy con, vẫn viết là $f_n''$, hội tụ tới $f''$ ở ngoài một tập $\mathcal{N}$ có độ đo Lebesgue bằng không.
 
-Công thức Itô cho $f_n$ là $f_n(B_t) = f_n(B_0) + \int_0^t f_n'(B) \, dB + \frac12 \int_0^t f_n''(B_s) \, ds$. Vế trái dần tới $f(B_t)$. Các hàm dưới dấu tích phân $f_n'(B_s)$ dần tới $f'(B_s)$ và có giá trị tuyệt đối không quá $\sup \{ \lvert f'(y) \rvert : \lvert y \rvert \le \max_{r \le s} \lvert B_r \rvert + 1 \}$, một quá trình thích nghi liên tục; theo @thm:itoi-dominated, các tích phân ngẫu nhiên hội tụ theo xác suất. Với số hạng cuối, $B_s$ có mật độ với $s > 0$, nên theo định lý Fubini (@thm:fub-fubini) $\mathbb{E} \int_0^t \mathbf{1}_{\mathcal{N}}(B_s) \, ds = \int_0^t \mathbb{P}(B_s \in \mathcal{N}) \, ds = 0$. Vậy hầu chắc chắn $f_n''(B_s) \to f''(B_s)$ với hầu hết mọi $s$, với cận $M$, và định lý hội tụ bị trội (@thm:mct-dominated) cho $\int_0^t f_n''(B_s) \, ds \to \int_0^t f''(B_s) \, ds$. Cũng phép tính đó cho thấy hai phiên bản của $f''$, chỉ khác nhau trên một tập có độ đo $0$, cho cùng một tích phân theo thời gian.
+Công thức Itô cho $f_n$ là $f_n(B_t) = f_n(B_0) + \int_0^t f_n'(B) \, dB + \frac12 \int_0^t f_n''(B_s) \, ds$. Vế trái dần tới $f(B_t)$. Các hàm dưới dấu tích phân $f_n'(B_s)$ dần tới $f'(B_s)$ và có giá trị tuyệt đối không quá $\sup \{ \lvert f'(y) \rvert : \lvert y \rvert \le \max_{r \le s} \lvert B_r \rvert + 1 \}$, một quá trình thích nghi liên tục; theo @thm:itoi-dominated, các tích phân ngẫu nhiên hội tụ theo xác suất. Với số hạng cuối, $B_s$ có mật độ với $s > 0$, nên theo định lý Fubini (@thm:fub-fubini) $\mathbb{E} \int_0^t \mathbf{1}_{\mathcal{N}}(B_s) \, ds = \int_0^t \mathbb{P}(B_s \in \mathcal{N}) \, ds = 0$. Vậy hầu chắc chắn $f_n''(B_s) \to f''(B_s)$ với hầu hết mọi $s$, và các hàm này bị chặn bởi $M$, nên định lý hội tụ bị trội (@thm:mct-dominated) cho $\int_0^t f_n''(B_s) \, ds \to \int_0^t f''(B_s) \, ds$. Cũng phép tính đó cho thấy hai phiên bản của $f''$, chỉ khác nhau trên một tập có độ đo không, cho cùng một tích phân theo thời gian.
 
 Với $f(x) = x \lvert x \rvert / 2$, $f'(x) = \lvert x \rvert$ và $f'' = \operatorname{sgn}$ ở ngoài $0$, nên
 $$ \frac{B_t \lvert B_t \rvert}{2} = \frac{B_0 \lvert B_0 \rvert}{2} + \int_0^t \lvert B_s \rvert \, dB_s + \frac12 \int_0^t \operatorname{sgn}(B_s) \, ds . $$
-Với một semimartingale liên tục tổng quát $X$, bước dùng định lý Fubini không còn đúng, vì $X$ có thể ở trong một tập có độ đo $0$ suốt một lượng thời gian dương; Chương 9 xử lý việc này bằng thời gian địa phương.
+Với một semimartingale liên tục tổng quát $X$, bước dùng định lý Fubini không còn đúng, vì $X$ có thể ở trong một tập có độ đo không suốt một lượng thời gian dương; Chương 9 xử lý việc này bằng thời gian địa phương.
 :::
 
 ::: solution exr:itof-moments-mc
@@ -152,11 +152,11 @@ Phép thử `TestMomentsSizes` của `examples/P6/itoformula` làm việc này, 
 | $10^5$ | $2.9584$ | $0.0301$ | $0.0310$ | $14.5058$ | $0.3069$ | $0.3189$ |
 | $10^6$ | $3.0044$ | $0.0098$ | $0.0098$ | $15.0263$ | $0.1021$ | $0.1008$ |
 
-Các sai số chuẩn giảm một nhân tử gần $\sqrt{10}$ ở mỗi bước, và mọi trung bình cách $3$ hoặc $15$ không quá $1.6$ sai số chuẩn dự đoán. Với $n$ nhỏ, sai số chuẩn mẫu của $B_1^6$ thấp hơn nhiều so với dự đoán, chỉ bằng một nửa tại $n = 10^3$. Phương sai của $Z^6$ chứa $\mathbb{E} Z^{12} = 10395$, và $77$ phần trăm của số này đến từ các lần rút với $\lvert Z \rvert > 3$, có xác suất $0.0027$. Một mẫu gồm $1000$ lần rút có khoảng ba lần như vậy, và nó dễ dàng bỏ lỡ những lần lớn nhất. Vậy với các đại lượng có đuôi nặng, một mẫu nhỏ đánh giá thấp sai số của chính nó, và phương sai chính xác từ @prop:itof-moments là chỉ dẫn an toàn hơn.
+Các sai số chuẩn giảm khoảng $\sqrt{10}$ lần ở mỗi bước, và mọi trung bình cách $3$ hoặc $15$ không quá $1.6$ sai số chuẩn dự đoán. Với $n$ nhỏ, sai số chuẩn mẫu của $B_1^6$ thấp hơn nhiều so với dự đoán, chỉ bằng một nửa tại $n = 10^3$. Phương sai của $Z^6$ chứa $\mathbb{E} Z^{12} = 10395$, và $77$ phần trăm của số này đến từ các lần rút với $\lvert Z \rvert > 3$, có xác suất $0.0027$. Một mẫu gồm $1000$ lần rút có khoảng ba lần như vậy, và nó dễ dàng bỏ lỡ những lần lớn nhất. Vậy với các đại lượng có đuôi nặng, một mẫu nhỏ đánh giá thấp sai số của chính nó, và phương sai chính xác từ @prop:itof-moments là chỉ dẫn an toàn hơn.
 :::
 
 ::: solution exr:itof-discrete-product
-Chứng minh bằng quy nạp theo $n$. Với $n = 0$, cả hai vế bằng $0$. Ở bước quy nạp, tổng có thêm số hạng với $k = n$, và $x_{n+1} y_{n+1} - x_n y_n = x_n \Delta y_n + y_n \Delta x_n + \Delta x_n \Delta y_n$ là đại số. Đây là đẳng thức đứng sau @thm:itof-product: tổng cuối là số hạng trở thành $\langle X, Y \rangle$.
+Chứng minh bằng quy nạp theo $n$. Với $n = 0$, cả hai vế bằng $0$. Ở bước quy nạp, tổng có thêm số hạng với $k = n$, và $x_{n+1} y_{n+1} - x_n y_n = x_n \Delta y_n + y_n \Delta x_n + \Delta x_n \Delta y_n$ chỉ là một phép biến đổi đại số. Đây là đẳng thức đứng sau @thm:itof-product: tổng cuối là số hạng trở thành $\langle X, Y \rangle$.
 
 ```lean
 import Mathlib
