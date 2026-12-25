@@ -18,8 +18,9 @@ def two(x):
 
 assert abs(1e4 * one(1e4) * math.pi - 1) < 1e-3 and abs(1e8 * abs(two(1e4)) * math.pi / 3 - 1) < 1e-3
 
-ALT = ("Left: two curves with peaks at the ends of the intervals [0, 1] and [3, 4]. Right: on logarithmic scales two curves that "
-       "become straight lines. The lower one falls twice as fast.")
+ALT = ("Left: two curves. The dashed one goes to minus infinity at 0 and to plus infinity at 1; the solid one does "
+       "the same and also goes to plus infinity at 3 and to minus infinity at 4. Right: on logarithmic scales two "
+       "curves that become straight lines. The lower one falls twice as fast.")
 TOP = 1.05
 
 

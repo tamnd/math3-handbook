@@ -29,9 +29,9 @@ for p, q in ((ORBITS[1][0], (0.75, 0.75)), (ORBITS[2][0], (0.3, 0.9)), (ORBITS[3
     assert abs(p[0] - q[0]) < 1e-12 and abs(p[1] - q[1]) < 1e-12
 
 ALT = ("A square containing 256 tiny shaded squares arranged in a pattern that repeats itself at smaller scales: "
-       "four groups at the corners, each made of four smaller groups, and so on. Along the bottom and the left "
-       "edge, sixteen short bars mark the fourth stage of the Cantor set. Dots mark two corners, (0, 0) and "
-       "(3/4, 3/4), a pair of points (0.3, 0.9) and (0.9, 0.3), and six hollow dots of two orbits of period 3.")
+       "four groups at the corners, each made of four smaller groups, and so on. Along the bottom and the left edge, "
+       "sixteen short bars mark the fourth stage of the Cantor set. Dots mark the corner (0, 0) and the point (3/4, "
+       "3/4), a pair of points (0.3, 0.9) and (0.9, 0.3), and six hollow dots of two orbits of period 3.")
 
 
 @figure("n10-hors-cantor-product", size=(WIDE, 2.8), alt=ALT)

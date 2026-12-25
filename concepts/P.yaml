@@ -4464,3 +4464,66 @@
     vi: []
   home: P8/12-generic-chaining/08-gnc-measures
   prerequisites: [bernoulli-process]
+- id: shannon-entropy
+  term:
+    en: Shannon entropy
+    vi: entropy Shannon
+  forms:
+    en: [Shannon entropies]
+    vi: []
+  home: P5/01-entropy-chain-rule/03-entr-entropy
+  prerequisites: [discrete-random-variable]
+- id: bit-of-information
+  term:
+    en: bit of information
+    vi: bit thông tin
+  forms:
+    en: [bits of information]
+    vi: []
+  home: P5/01-entropy-chain-rule/03-entr-entropy
+  prerequisites: [shannon-entropy]
+- id: gibbs-inequality-entropy
+  term:
+    en: Gibbs' inequality
+    vi: bất đẳng thức Gibbs
+  forms:
+    en: []
+    vi: []
+  home: P5/01-entropy-chain-rule/03-entr-entropy
+  prerequisites: [shannon-entropy]
+- id: joint-entropy
+  term:
+    en: joint entropy
+    vi: entropy đồng thời
+  forms:
+    en: [joint entropies]
+    vi: []
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
+  prerequisites: [shannon-entropy]
+- id: conditional-entropy-variable
+  term:
+    en: conditional entropy of a random variable
+    vi: entropy có điều kiện của biến ngẫu nhiên
+  forms:
+    en: [conditional entropies of random variables]
+    vi: []
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
+  prerequisites: [shannon-entropy, conditional-probability]
+- id: entropy-chain-rule
+  term:
+    en: chain rule for entropy
+    vi: quy tắc dây chuyền cho entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
+  prerequisites: [joint-entropy, conditional-entropy-variable]
+- id: grouping-rule-entropy
+  term:
+    en: grouping rule for entropy
+    vi: quy tắc nhóm cho entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/01-entropy-chain-rule/06-entr-axioms
+  prerequisites: [shannon-entropy]

@@ -17,9 +17,9 @@ assert sum(W) == 1
 X = float(W[0]) * A + float(W[1]) * B + float(W[2]) * C
 assert np.allclose(X, (0.25 * 0 + 0.25 * 4 + 0.5 * 1.4, 1.5))
 
-ALT = ("A triangle ABC covered by three families of parallel segments, five in each family, which cut it into small "
-       "triangles. A point X sits where three of the segments cross; its barycentric coordinates are one quarter, "
-       "one quarter and one half.")
+ALT = ("A triangle ABC covered by three families of parallel segments, three in each family, which cut it into "
+       "sixteen small triangles. A point X sits where three of the segments cross; its barycentric coordinates are "
+       "one quarter, one quarter and one half.")
 
 COL = {0: "series1", 1: "series2", 2: "series3"}
 

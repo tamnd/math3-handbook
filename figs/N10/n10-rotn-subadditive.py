@@ -55,9 +55,9 @@ def subadditive(a, b):
            origin=(0, 0.15), zero="", over=0.02)
     b.path([(0, RHO), (N2, RHO)], color="muted", width=style.CTRL, dash="dashed")
     for n in range(1, N2 + 1):
-        if 0.15 <= MX[n - 1] <= 0.42:
+        if 0.15 <= MX[n - 1] <= 0.43:
             b.point((n, MX[n - 1]), color="series1", r=1.0)
-        if 0.15 <= MN[n - 1] <= 0.42:
+        if 0.15 <= MN[n - 1] <= 0.43:
             b.point((n, MN[n - 1]), color="series2", r=1.0)
     b.label((N2, RHO), "\\rho", pos="right")
     b.caption = "$M_n/n$ and $m_n/n$"

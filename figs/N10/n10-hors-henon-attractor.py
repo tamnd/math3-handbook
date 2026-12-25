@@ -92,11 +92,12 @@ def attractor(a, b):
     x0, x1, y0, y1 = ZOOM
     a.path([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="ink", width=0.6, closed=True)
     a.label((-1.1, 0.52), "Q", pos="center", size="footnotesize")
-    a.label((-0.75, -0.2), "H(Q)", pos="center", size="footnotesize")
+    a.label((0.45, -0.02), "H(Q)", pos="center", size="footnotesize", color="series2")
     b.view(*ZOOM)
     draw(b, ZOOM, 160, 130, cells(ZOOM, 160, 130, 4000000), "series1")
     b.path([(ZOOM[0], ZOOM[2]), (ZOOM[1], ZOOM[2]), (ZOOM[1], ZOOM[3]), (ZOOM[0], ZOOM[3])], color="ink",
            width=0.6, closed=True)
-    b.point(P, label="p", pos="above left")
+    b.point(P)
+    b.label((P[0], ZOOM[3]), "p", pos="above")
     a.caption = "$Q$, $H(Q)$ and the attractor"
     b.caption = "the small box magnified"

@@ -40,10 +40,9 @@ for th in np.linspace(0, 2 * math.pi, 50):
     assert abs(FUNS["c"][0](math.sqrt(2 / 3) * math.cos(th), math.sqrt(2 / 3) * math.sin(th), C3)) < 1e-12
     assert abs(FUNS["d"][0](0.0, math.cos(th), math.sin(th))) < 1e-15
 
-ALT = ("Four spheres in a row. The first is dark all over. The second is dark above the equator and light below. "
-       "The third is light in a band around the equator and dark in two caps around the poles, bounded by two "
-       "circles of latitude. The fourth is cut by two great circles through the poles into four lunes, dark and "
-       "light in turn.")
+ALT = ("Four spheres in a row. The first is dark all over. The second is dark above the equator and light below. The "
+       "third is dark in a band around the equator and light in two caps around the poles, bounded by two circles of "
+       "latitude. The fourth is cut by two great circles through the poles into four lunes, dark and light in turn.")
 
 CAM = Camera(-55.0, 20.0)
 

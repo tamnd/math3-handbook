@@ -82,8 +82,9 @@ for p in UMB:
     k = np.linalg.eigvalsh(W)
     assert abs(k[0] - k[1]) < 1e-12
 ALT = ("An ellipsoid covered by two families of closed curves that cross at right angles: one family runs around the "
-       "shortest axis, the other around the longest axis. Four marked points, two on the top and two on the bottom, "
-       "are where the curves of both families crowd together and turn around.")
+       "shortest axis, the other around the longest axis. Three marked points, two on the top and one at the lower "
+       "edge, and a fourth one hidden on the far side, are where the curves of both families crowd together and turn "
+       "around.")
 
 
 @figure("g3-gmap-lines-curvature", size=(FULL * 0.62, 2.5), panels=1, view=VIEW, alt=ALT)

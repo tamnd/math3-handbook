@@ -23,10 +23,10 @@ for J, (XJ, RJ) in enumerate(zip(X, R)):
 assert all(math.hypot(*y) > 4 / 5 for y in Y) and len(Y) < 81
 assert all(math.isclose(math.hypot(*Y[i]), 2) for i in FAR)
 
-ALT = ("(a) A shaded disc of radius 1 with five larger discs around it that meet it. The centers of the five discs are "
-       "marked, and none of them lies in another disc or in the shaded disc. (b) The five centers without their discs, "
-       "and a circle of radius 2. Three centers are outside of the circle, and arrows along rays to the middle move "
-       "them to the circle. The angle between two of the rays is marked.")
+ALT = ("(a) A shaded disc of radius 1 with five larger discs around it that meet it. The centers of the five discs "
+       "are marked, and none of them lies in another disc or in the shaded disc. (b) The five centers without their "
+       "discs, and a dashed circle of radius 2 around the shaded disc. Three centers are outside of the circle, and "
+       "arrows along rays to the middle move them to the circle. The angle between two of the rays is marked.")
 
 
 @figure("n20-hcov-besicovitch", size=(FULL * 0.95, 2.5), panels=2, share=False, aspect="equal", alt=ALT)

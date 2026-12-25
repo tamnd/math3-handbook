@@ -7,9 +7,9 @@ with equality for N = 10, 50 and 250.
 
 from mhb.figlib import FULL, figure
 
-ALT = ("Dots for the period of the cat map against N up to 300. The dots lie on several rays through 0 and in a cloud "
-       "near the bottom, all below the line 3N. The points for N = 124, 128 and 150 are marked at the heights 15, 96 "
-       "and 300.")
+ALT = ("Dots for the period of the cat map against N up to 300. The dots lie on several rays through 0 and in a "
+       "cloud near the bottom, all on or below the line 3N. The points for N = 124, 128 and 150 are marked at the "
+       "heights 15, 96 and 300.")
 
 
 def period(n):

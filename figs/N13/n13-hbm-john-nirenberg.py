@@ -49,9 +49,10 @@ for i, j, s in ONE:
 SHARES = [sum(t * t for *_, t in g) / M ** 2 for g in (ONE, TWO)]
 assert SHARES[0] <= 1 / S and SHARES[1] <= SHARES[0] / S and TWO
 
-ALT = ("Two unit squares. Left: gray stopping squares of several sizes, the large ones around two centers, one at the upper "
-       "left and one at the lower right. Right: the outlines of the same squares, and inside the large ones a few small dark "
-       "squares near the two centers.")
+ALT = ("Two unit squares. Left: gray stopping squares of several sizes, the largest ones beside two centers, one at "
+       "the upper left and one at the lower right, and in the upper right corner, with smaller ones in the other two "
+       "left corners. Right: the outlines of the same squares, and inside the large ones a few small dark squares "
+       "near the two centers.")
 
 
 def square(i, j, s):

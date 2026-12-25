@@ -1,0 +1,12 @@
+key: hopcroftpaulvaliant1977
+type: article
+authors: [John Hopcroft, Wolfgang Paul, Leslie Valiant]
+title: "On Time Versus Space"
+venue: "Journal of the ACM"
+volume: "24"
+number: "2"
+pages: 332-337
+year: 1977
+doi: 10.1145/322003.322015
+open: false
+note: Proves that a Turing machine with several tapes that runs in time t can be simulated in space of the order of t / log t.

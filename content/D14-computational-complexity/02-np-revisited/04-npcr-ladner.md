@@ -53,7 +53,7 @@ So for $|\varphi| \geq n_1$ the formula $\psi$ is shorter than $\varphi$. Repeat
 If $\mathrm{P} = \mathrm{NP}$, the set $S$ still exists, but it is in $\mathrm{P}$, and $H$ stops at some value. The proof relativizes, since it only runs machines and tries assignments, or paths of a machine in the place of $\mathrm{SAT}$.
 
 ::: example ex:npcr-ladner (The first jumps of H in a small model)
-The true values are far too large to compute. So we take a model with the palindromes in the place of $\mathrm{SAT}$. The machine $P_i$ accepts the words $v \, 0 \, 1^{|v|}$ for which $v$ is a palindrome with $1 \leq |v| < i$, and no others. We let $\Pi$ take $2^l$ steps to compare the answers for a word of length $l$.
+The true places of the jumps are far too large to compute. So we take a model with the palindromes in the place of $\mathrm{SAT}$. The machine $P_i$ accepts the words $v \, 0 \, 1^{|v|}$ for which $v$ is a palindrome with $1 \leq |v| < i$, and no others. We let $\Pi$ take $2^l$ steps to compare the answers for a word of length $l$.
 
 *Stage 1.* $P_1$ accepts nothing. The first word of $S$ is $001$, since $0$ is a palindrome and $1^{H(1)} = 1$. The words with at most two letters cost $1 + 4 + 16 = 21$ steps, and $000$ and $001$ cost $8$ steps each. So stage $1$ ends after $37$ steps, and $H(37) = 2$.
 

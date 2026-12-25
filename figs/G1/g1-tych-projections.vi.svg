@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.69pt" height="140.47pt" viewBox="0 0 307.69 140.47">
 <!-- figure g1-tych-projections from figs/G1/g1-tych-projections.py, function projections; fig:tych-projections -->
-<metadata id="m3-figure">{"name": "g1-tych-projections", "source": "figs/G1/g1-tych-projections.py", "function": "projections", "labels": ["fig:tych-projections"], "sha256": "78f42e69fe73790b1b681b9d040820ea6f79d8e335a92a92cf560ca1d7247071", "alt": "At the left, a cube drawn in perspective with three nested boxes inside it, each smaller and darker, around a point x. At the right, three horizontal intervals labelled X 1, X 2 and X 3, each with three nested coloured intervals around a point x 1, x 2 or x 3. Arrows labelled p 1, p 2 and p 3 go from the cube to the intervals."}</metadata>
+<metadata id="m3-figure">{"name": "g1-tych-projections", "source": "figs/G1/g1-tych-projections.py", "function": "projections", "labels": ["fig:tych-projections"], "sha256": "428eca28ef6d949661cfcaf1cf76c352e9533b3b6ff0128ded5e657e48063802", "alt": "At the left, a cube drawn in perspective with three nested boxes inside it, each smaller and with a thicker line, around a point x. At the right, three horizontal intervals labelled X 1, X 2 and X 3, each with three nested coloured intervals around a point x 1, x 2 or x 3. Arrows labelled p 1, p 2 and p 3 go from the cube to the intervals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

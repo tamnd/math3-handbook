@@ -38,8 +38,8 @@ for n, want in ((16, 0.0297), (64, 0.0247), (256, 0.0058)):
     assert abs(error(RUNS[n]) - want) < 5e-5 and abs(sum(RUNS[n]) / n - 1) < 1e-9
 
 ALT = ("Three panels with a step curve and a dashed curve with two levels, 1.17 on the left of 0.62 and 0.72 on the "
-       "right. The step curve with 16 cells differs from the dashed one near the jump, with 64 cells it has smaller "
-       "steps, and with 256 cells the two curves are nearly the same.")
+       "right. The step curve with 16 cells differs from the dashed one near the jump and near both ends, with 64 "
+       "cells it has smaller steps, and with 256 cells the two curves are nearly the same.")
 
 
 @figure("n16-mps-ulam", size=(FULL, 2.0), panels=3, share=True, aspect="auto", alt=ALT)

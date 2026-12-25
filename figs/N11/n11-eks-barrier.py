@@ -60,4 +60,4 @@ def draw(c):
         f = CURVES[k]
         c.path([(r, lg(f(r))) for r in (END * i / 1200 for i in range(1200)) if f(r) >= 0.1], color=colour, width=1.4)
         c.label((0.75, lg(f(0.75))), f"a_1/a_0 = {k}", pos="above right" if k == 2 else "below", size="footnotesize",
-                color=colour)
+                color=colour, gap=4 if k == 2 else 7)

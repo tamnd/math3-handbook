@@ -1,0 +1,12 @@
+key: goldreich2025
+type: chapter
+authors: [Oded Goldreich]
+title: On the Cook-Mertz Tree Evaluation Procedure
+booktitle: Computational Complexity and Local Algorithms
+publisher: Springer
+series: Lecture Notes in Computer Science
+year: 2025
+pages: 102-112
+doi: 10.1007/978-3-031-88946-2_6
+open: false
+note: A short exposition of the algorithm of Cook and Mertz for the tree evaluation problem.
