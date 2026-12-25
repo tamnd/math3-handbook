@@ -46,7 +46,7 @@ One vertex $v \in B$ with its $d = 3$ neighbours in $A$. Left: no neighbour is i
 ::: example ex:shea-kahn-numbers (Two graphs)
 The 6-cycle has $d = 2$ and $N = 6$. The bound is $7^{3/2} = 18.52$, and the program counts 18 independent sets. The cube has $d = 3$ and $N = 8$, and the bound is $15^{4/3} = 36.99$ against 35.
 
-Where does the cube lose? If $N(v)$ is empty, the vertex $v$ is free, and so are the subsets of a star with three rays. This gives $2 \cdot (2^3 + 1) = 18$ of the 35 sets. So $q_v = \frac{18}{35} = 0.514$, close to the best value $\frac8{15} = 0.533$. The two steps have $H(I \cap A) = 3.072$ and $H(I \cap B \mid I \cap A) = 2.057$, with the sum $\log 35 = 5.129$. The second step is exactly $4 q_v$, since each free vertex is a fair bit. Shearer's inequality bounds the first step by 3.151, and nearly all the loss is there.
+Where does the cube lose? If $I \cap N(v)$ is empty, the vertex $v$ is free, and the rest of $I$ is any independent set of a star with three rays. There are $2^3 + 1 = 9$ of these. This gives $2 \cdot (2^3 + 1) = 18$ of the 35 sets. So $q_v = \frac{18}{35} = 0.514$, close to the best value $\frac8{15} = 0.533$. The two steps have $H(I \cap A) = 3.072$ and $H(I \cap B \mid I \cap A) = 2.057$, with the sum $\log 35 = 5.129$. The second step is exactly $4 q_v$, since each free vertex is a fair bit. Shearer's inequality bounds the first step by 3.131. The bound with $\log 7$ for a set $I \cap N(v)$ that is not empty raises this to 3.151. So nearly all the loss is in the first step.
 :::
 
 The function `IndependentSets` counts by a choice at one vertex $v$: either $v$ is not in the set, or it is, and then its neighbours are not. The number `free` has a bit for each vertex about which nothing is decided yet.

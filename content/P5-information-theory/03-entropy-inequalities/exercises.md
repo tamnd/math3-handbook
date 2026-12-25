@@ -96,7 +96,7 @@ Let $G$ be a graph with $n$ vertices and $m \ge 1$ edges. A *walk* with $k$ step
 ::: exercise exr:shea-kahn-weights {level=3}
 Let $G$ be as in @thm:shea-kahn, and let $\lambda > 0$. Prove that
 $$ \sum_I \lambda^{|I|} \le \left( 2 (1 + \lambda)^d - 1 \right)^{N/(2d)} , $$
-where the sum runs over all independent sets $I$ of $G$. When does your proof give equality? Choose $I$ with a chance proportional to $\lambda^{|I|}$.
+where the sum runs over all independent sets $I$ of $G$. Show that disjoint copies of $K_{d,d}$ give equality. Choose $I$ with a chance proportional to $\lambda^{|I|}$.
 :::
 
 ::: exercise exr:shea-latin {level=3}
@@ -144,5 +144,5 @@ theorem card_sq_le_projections {α β γ : Type*} [DecidableEq α] [DecidableEq 
 ## Talk about it
 
 - **Teach a classmate.** Show with sugar cubes why a set of cells with the shadows 4, 6 and 9 cannot have 15 cells. Which step needs entropy, and which step can one see?
-- **Discuss.** Three tables with 1000 rows each are joined, as in @ex:shea-tables. The bound is 31,623 rows, but a real result is often much shorter. What do real tables have that the worst case does not have?
-- **Project.** Take a text with many columns, for example the answers of a public survey. Compute $h_1, \ldots, h_n$ for 6 of the questions. What does the fall from $h_1$ to $h_6$ say about the questions?
+- **Discuss.** Three tables with 1000 rows each are joined, as in @ex:shea-tables. The bound is 31,622 rows, but a real result is often much shorter. What do real tables have that the worst case does not have?
+- **Project.** Take a table with many columns, for example the answers of a public survey. Compute $h_1, \ldots, h_6$ for 6 of the questions. What does the fall from $h_1$ to $h_6$ say about the questions?

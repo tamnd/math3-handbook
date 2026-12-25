@@ -6,7 +6,7 @@ The third use of submodularity is about addition. Let $X$ and $Y$ be independent
 
 Two bounds are immediate. The difference is a function of the pair, so $H(X - Y) \le H(X) + H(Y)$. Also, if $Y = y$ is known, then $X - Y$ has the same entropy as $X$, and $X$ is independent of $Y$. So
 $$ H(X - Y) \ge H(X - Y \mid Y) = H(X) , $$ {#eq:shea-sum-below}
-and in the same way $H(X - Y) \ge H(Y)$. Here $H(X \pm Y)$ is near the lower bound only if the values have a structure that addition respects.
+and in the same way $H(X - Y) \ge H(Y)$. Here $H(X \pm Y)$ is near the lower bound only if the values have a structure that addition respects, for example if they form a subgroup or a list of equal steps.
 
 ::: example ex:shea-intervals (Intervals)
 Let $X$ and $Y$ be uniform on $\{0, 1, 2, 3\}$ and independent. The difference has the values $-3, \ldots, 3$ with the chances $\frac1{16}, \frac2{16}, \frac3{16}, \frac4{16}, \frac3{16}, \frac2{16}, \frac1{16}$. So $H(X - Y) = 2.656$, between the bounds 2 and 4. If $X$ and $Y$ are uniform on $\{0, 1, 10, 100\}$, all differences of two different values are different, and $H(X - Y) = 3.5$.
@@ -44,7 +44,7 @@ Let $X$ and $Y$ be variables with finitely many values in an abelian group. Take
 $$ d(X, Y) = H(X' - Y') - \tfrac12 H(X) - \tfrac12 H(Y) . $$ {#eq:shea-ruzsa-distance}
 :::
 
-It depends only on the two laws, and not on a joint law of $X$ and $Y$. For two uniform laws on $\{0, 1, 2, 3\}$ it is $2.656 - 2 = 0.656$. So a law can have a positive distance from itself, and $d$ is not a metric. The other rules of a metric hold.
+It depends only on the two laws, and not on a joint law of $X$ and $Y$. For two uniform laws on $\{0, 1, 2, 3\}$ it is $2.656 - 2 = 0.656$. So a law can have a positive distance from itself. Also, two different laws can have the distance $0$, for example two constants. So $d$ is not a metric. But it is symmetric and never negative, and it satisfies the triangle inequality.
 
 ::: proposition prop:shea-ruzsa-distance (Rules for the distance) {lean="none: not in Mathlib"}
 Let $X, Y, Z$ have finitely many values in an abelian group.

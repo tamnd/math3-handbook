@@ -6,7 +6,7 @@ A finite set $A$ of points in $\mathbb{Z}^3$ stands in a room. Light from above 
 
 In formulas, the shadows are the three sets
 $$ A_{12} = \{(x, y) : (x, y, z) \in A\} , \quad A_{13} = \{(x, z) : (x, y, z) \in A\} , \quad A_{23} = \{(y, z) : (x, y, z) \in A\} . $$
-A point of the floor can have many points of $A$ above it. So one shadow says nothing about the size of $A$, but two shadows do. A point $(x, y, z)$ is known when we know $(x, y)$ and $(x, z)$, so $|A| \le 4 \cdot 6 = 24$. The third shadow must help too, but how?
+A point of the floor can have many points of $A$ above it. So one shadow gives no upper bound for the size of $A$, but two shadows do. A point $(x, y, z)$ is known when we know $(x, y)$ and $(x, z)$, so $|A| \le 4 \cdot 6 = 24$. The third shadow must help too, but how?
 
 ::: example ex:shea-twelve (Twelve points)
 Take the four floor points $(0, 0)$, $(0, 1)$, $(0, 2)$, $(1, 0)$, and put points at the heights 0, 1 and 2 on each of them. These are 12 points. The shadow on the plane of $x$ and $z$ has $2 \cdot 3 = 6$ points, and the shadow on the plane of $y$ and $z$ has $3 \cdot 3 = 9$ points. @fig:shea-shadows shows the set.

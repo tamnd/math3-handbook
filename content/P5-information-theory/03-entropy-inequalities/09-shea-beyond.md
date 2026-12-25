@@ -13,12 +13,12 @@ All results of this chapter come from @thm:shea-submodular. Is there more to kno
 ::: example ex:shea-three-equal (Two of three determine the third)
 Let $a > 0$, let $f$ be $a$ on the three sets with one element, and $2a$ on the pairs and on $\{1, 2, 3\}$. This $f$ satisfies all conditions. For $a = 1$ it belongs to two fair bits and their sum modulo 2. Suppose that $X_1, X_2, X_3$ belong to $f$. Then any two of them are independent, and any two determine the third.
 
-Let $x$, $y$ and $z$ be values of $X_1$, $X_2$ and $X_3$ with positive chances. The pair $(y, z)$ has a positive chance, since $X_2$ and $X_3$ are independent, and it determines a value $x$ of $X_1$. So the events $(X_1, X_2) = (x, y)$, $(X_1, X_3) = (x, z)$ and the triple $(x, y, z)$ have the same chance:
+Let $y$ and $z$ be values of $X_2$ and $X_3$ with positive chances. The pair $(y, z)$ has a positive chance, since $X_2$ and $X_3$ are independent, and it determines the value $x$ of $X_1$. So the events $(X_1, X_2) = (x, y)$, $(X_1, X_3) = (x, z)$ and the triple $(x, y, z)$ have the same chance:
 $$ \mathbb{P}(X_1 = x) \, \mathbb{P}(X_2 = y) = \mathbb{P}(X_1 = x) \, \mathbb{P}(X_3 = z) . $$
 Hence $\mathbb{P}(X_2 = y) = \mathbb{P}(X_3 = z)$ for all values $y$ and $z$. So $X_3$ is uniform, and $a = \log k$ for a whole number $k$. For $a = 0.5$ no variables belong to $f$.
 :::
 
-But $f$ for $a = 0.5$ is still a limit of entropies up to scale. Zhang and Yeung showed that for $n = 3$ every function with the conditions above is a limit of functions $S \mapsto H(X_S)$, and that this is false for $n \ge 4$ [@zhangyeung1998]. The reason is a new inequality.
+But $f$ for $a = 0.5$ is still a limit of functions $S \mapsto H(X_S)$. For $n = 3$ this holds for every function with the conditions above, since three variables have no further linear inequalities [@dougherty2011]. Zhang and Yeung showed that it is false for $n \ge 4$ [@zhangyeung1998]. The reason is a new inequality.
 
 ## Four variables
 
@@ -29,7 +29,7 @@ Let $A, B, C, D$ be variables with values in finite alphabets. Then
 $$ 2 I(C; D) \le I(A; B) + I(A; C, D) + 3 I(C; D \mid A) + I(C; D \mid B) . $$ {#eq:shea-zhang-yeung}
 :::
 
-The proof adds copies of two of the variables, and then uses Shannon's inequalities for all of the variables [@zhangyeung1998; @dougherty2011]. We prove here that no proof can use Shannon's inequalities for the four variables only. Each information in @eq:shea-zhang-yeung is a sum of entropies with signs, for example $I(C; D \mid A) = H(A, C) + H(A, D) - H(A, C, D) - H(A)$. So we can write the inequality for each function $f$ on the subsets of $\{A, B, C, D\}$, with $f(S)$ in place of $H(X_S)$.
+The proof of Zhang and Yeung adds copies of two variables, and then uses Shannon's inequalities for all of the variables [@zhangyeung1998]. One copy is enough [@dougherty2011]. We prove here that no proof can use Shannon's inequalities for the four variables only. Each information in @eq:shea-zhang-yeung is a sum of entropies with signs, for example $I(C; D \mid A) = H(A, C) + H(A, D) - H(A, C, D) - H(A)$. So we can write the inequality for each function $f$ on the subsets of $\{A, B, C, D\}$, with $f(S)$ in place of $H(X_S)$.
 
 ::: proposition prop:shea-not-entropic (A function that is no entropy) {lean="none: not in Mathlib"}
 Let $f(\emptyset) = 0$, let $f$ be 2 on the sets with one element, 4 on $\{A, B\}$, 3 on the five other pairs, and 4 on the sets with three or four elements. Then $f$ does not decrease and is submodular, but it violates @eq:shea-zhang-yeung. So it is not $S \mapsto H(X_S)$ for any four variables, and @eq:shea-zhang-yeung does not follow from Shannon's inequalities.

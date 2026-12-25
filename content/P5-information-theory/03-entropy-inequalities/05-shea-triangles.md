@@ -32,7 +32,7 @@ A *homomorphism* from $F$ to $G$ is a map $\varphi : V(F) \to V(G)$ such that $\
 
 Two vertices of $F$ may have the same image under a homomorphism if they are not adjacent. Each labeled copy has a copy as its image. Each copy is the image of exactly $\operatorname{aut}(F)$ labeled copies, where $\operatorname{aut}(F)$ is the number of isomorphisms from $F$ to itself. Hence
 $$ \operatorname{aut}(F) \cdot (\text{number of copies}) = (\text{number of labeled copies}) \le \hom(F, G) . $$ {#eq:shea-copies}
-For the triangle all vertices are adjacent, so the three counts differ only by the factor 6. For the cycle $C_4$ the factor is 8, and most homomorphisms into a sparse graph are not injective. The path $x, y, x, z$ is one of them.
+For the triangle all vertices are adjacent, so the three counts differ only by the factor 6. For the cycle $C_4$ the factor is 8, and most homomorphisms into a sparse graph are not injective. The closed walk $x, y, x, z, x$ is one of them.
 
 ## Covers with weights
 
@@ -68,7 +68,7 @@ The last claim follows from @eq:shea-copies.
 A homomorphism from $C_5$ to $K_5$ is a coloring of the 5-cycle with 5 colors such that neighbours have different colors. There are $4^5 - 4 = 1020$ of them, and the bound is $20^{5/2} = 1789$. The program finds 1020 by trying all $5^5$ maps. For the 4-cycle the bound is $\hom(C_4, G) \le (2m)^2$.
 :::
 
-Is the exponent $\rho(F)$ the best one for each $F$? Friedgut and Kahn proved that it is [@friedgutkahn1998]. For each $F$ there are $c > 0$ and $m_0$ such that for each $m \ge m_0$ some graph with at most $m$ edges has at least $c \, m^{\rho(F)}$ copies of $F$. A proof is in the lectures of Galvin [@galvin2014, Section 4]. For regular $F$ the complete graphs $K_n$ show it: they have $m \approx \frac{n^2}2$ edges and about $n^k = n^{2 \rho(F)}$ labeled copies, where $k = |V(F)|$. For a star with $r$ rays take one large star: it has $m^r$ homomorphisms that keep the centre.
+Is the exponent $\rho(F)$ the best one for each $F$? Friedgut and Kahn proved that it is [@friedgutkahn1998]. For each $F$ there are $c > 0$ and $m_0$ such that for each $m \ge m_0$ some graph with at most $m$ edges has at least $c \, m^{\rho(F)}$ copies of $F$. A proof is in the lectures of Galvin [@galvin2014, Section 4]. For regular $F$ the complete graphs $K_n$ show it: they have $m \approx \frac{n^2}2$ edges and about $n^k = n^{2 \rho(F)}$ labeled copies, where $k = |V(F)|$. For a star with $r$ rays take one large star: it has about $m^r$ labeled copies.
 
 ::: check chk:shea-triangles
 1. Find $\rho$ and the bound of @thm:shea-friedgut-kahn for a triangle with one more edge at one of its vertices.

@@ -12,7 +12,7 @@ These are questions about counting, and no chance occurs in them. This chapter a
 
 The method is always the same. Choose one of the objects at random, with equal chances. The entropy of the choice is the logarithm of the number that we want. Then split the object into parts, and compare the entropy of the whole with the entropies of the parts. For this comparison we need inequalities between the numbers $H(X_S)$, where $X_S$ is the part with the index set $S$.
 
-All these inequalities come from one property: a new variable adds less entropy to a longer list than to a shorter one. Han's inequality and Shearer's inequality follow in a few lines. For many counting problems they give the exact answer, or an answer with the right exponent. The last section shows that this property does not explain all inequalities for entropy.
+All these inequalities come from one property: a new variable adds no more entropy to a longer list than to a shorter one. Han's inequality and Shearer's inequality follow in a few lines. For many counting problems they give the exact answer, or an answer with the right exponent. @sec:shea-beyond shows that this property does not explain all inequalities for entropy.
 
 ## Goals
 
@@ -27,7 +27,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @lem:entr-gibbs, @thm:entr-bounds, @def:entr-conditional, @thm:entr-chain-rule, @thm:entr-conditioning, @cor:entr-subadditivity, @prop:entr-functions. The last section uses the information $I(X; Y \mid Z)$ of @def:mutu-information and @def:mutu-conditional from Chapter 2.
+Chapter 1: @lem:entr-gibbs, @thm:entr-bounds, @def:entr-conditional, @thm:entr-chain-rule, @thm:entr-conditioning, @cor:entr-subadditivity, @prop:entr-functions. @sec:shea-beyond uses the information $I(X; Y \mid Z)$ of @def:mutu-information and @def:mutu-conditional from Chapter 2.
 
 D1: @def:simple-graph, @def:degree, @def:graph-complete-path-cycle, @def:bipartite-graph, @def:perfect-matching, @def:col-clique-independent, and @thm:derangement-count with @prop:ie-derangement-limit for one exercise. N1: @thm:intermediate-value, and @prop:jensen-finite for one exercise. N3: @thm:cpt-heine-borel and @thm:mcont-extreme-value. A2: abelian groups, subgroups and cosets.
 

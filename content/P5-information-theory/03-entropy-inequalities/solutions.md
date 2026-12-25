@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:shea-triangles
-1. The vertex at the end of the extra edge lies on this edge only, so the edge needs the weight 1. The two other vertices of the triangle need at least the total 1 from the edges of the triangle, because their conditions add to $2 w_{23} + w_{12} + w_{13} \ge 2$, and so $w_{12} + w_{13} + w_{23} \ge 1$. The weight 1 on the edge between them is enough. Hence $\rho = 2$, and the bound is $(2m)^2$.
+1. Let 1 be the vertex of the triangle on the extra edge. The other end of the extra edge lies on this edge only, so the edge needs the weight 1. The vertices 2 and 3 of the triangle need at least the total 1 from the edges of the triangle, because their conditions add to $2 w_{23} + w_{12} + w_{13} \ge 2$, and so $w_{12} + w_{13} + w_{23} \ge 1$. The weight 1 on the edge between them is enough. Hence $\rho = 2$, and the bound is $(2m)^2$.
 2. A vertex on no edge can go to each vertex of $G$. The number of homomorphisms then depends on the number of vertices of $G$, and $m$ does not bound that number. Also, no cover exists.
 3. There are 2. The image of the first vertex can be chosen in 2 ways, and then the others alternate. The bound is $(2 \cdot 1)^2 = 4$.
 :::

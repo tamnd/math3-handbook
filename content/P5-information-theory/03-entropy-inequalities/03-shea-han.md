@@ -41,7 +41,7 @@ Let $1 \le k < n$. We compare the sets of size $k$ with those of size $k + 1$.
 $$ k \sum_{|W| = k+1} H(X_W) \le (n - k) \sum_{|S| = k} H(X_S) . $$
 By @eq:shea-averages the left side is $k (k + 1) \binom n{k+1} h_{k+1}$, and the right side is $(n - k) \, k \binom nk h_k$. The factors $(k + 1) \binom n{k+1}$ and $(n - k) \binom nk$ are equal: both count the pairs of a set $W$ and an element $i \in W$. Hence $h_{k+1} \le h_k$.
 
-*The numbers $g_k$.* Let $W$ have $k + 1$ elements, and let $Z = X_{[n] \setminus W}$. For $i \in W$ the chain rule gives $H(X_{W \setminus \{i\}} \mid X_i, Z) = H(X_W \mid Z) - H(X_i \mid Z)$. Add this over $i \in W$. Subadditivity with a condition, stated after @cor:entr-subadditivity, says $\sum_{i \in W} H(X_i \mid Z) \ge H(X_W \mid Z)$. So
+*The numbers $g_k$.* Let $W$ have $k + 1$ elements, and let $Z = X_{[n] \setminus W}$. For $i \in W$ the chain rule gives $H(X_{W \setminus \{i\}} \mid X_i, Z) = H(X_W \mid Z) - H(X_i \mid Z)$. Add this over $i \in W$. Subadditivity with a condition is stated for two variables after @cor:entr-subadditivity, and induction gives it for more. It says $\sum_{i \in W} H(X_i \mid Z) \ge H(X_W \mid Z)$. So
 $$ \sum_{i \in W} H(X_{W \setminus \{i\}} \mid X_i, Z) \le (k + 1) H(X_W \mid Z) - H(X_W \mid Z) = k H(X_W \mid Z) . $$
 The condition $(X_i, Z)$ is the list of all variables outside $W \setminus \{i\}$. Add over all $W$ and count as before. This gives $(n - k) \, k \binom nk g_k \le k (k + 1) \binom n{k+1} g_{k+1}$, and so $g_k \le g_{k+1}$.
 :::
@@ -49,7 +49,7 @@ The condition $(X_i, Z)$ is the list of all variables outside $W \setminus \{i\}
 ::: example ex:shea-averages (Two tables)
 For @ex:shea-table, $h_1 = \frac13(0.811 + 1 + 0.811) = 0.874$, $h_2 = \frac12 \cdot 1.5 = 0.75$ and $h_3 = \frac23 = 0.667$. From above, the numbers fall to $H(X_1, X_2, X_3)/3$. From below, $g_1 = 2 - 1.5 = 0.5$, and $g_2 = \frac12 \cdot \frac13 (1.189 + 1 + 1.189) = 0.563$, and $g_3 = 0.667$.
 
-@fig:shea-averages shows $h_k$ and $g_k$ for two laws of four bits. In the second one, three bits are fair and independent, and the fourth is their sum modulo 2. Every three of the four bits look like independent fair bits, and only $h_4 = 0.75$ shows that they are not.
+@fig:shea-averages shows $h_k$ and $g_k$ for two laws of four bits. In the second one, three bits are fair and independent, and the fourth is their sum modulo 2. Every three of the four bits look like independent fair bits, and among the numbers $h_k$ only $h_4 = 0.75$ shows that they are not.
 :::
 
 ::: figure fig:shea-averages {fig=p5-shea-averages width=1.0 panels=2}
@@ -58,7 +58,7 @@ The averages $h_k$ (filled dots) and $g_k$ (open dots) for four bits. Left: a un
 
 What do the averages say about a file? Cut a text into blocks, and let $X_i$ be the letter at place $i$ of a random block. If you may keep only $k$ of the $n$ places, chosen at random, you keep at least the part $\frac kn$ of the entropy on average, since $k h_k \ge \frac kn H(X_1, \ldots, X_n)$. If you lose $k$ random places, then what you lose, given what you still have, is $k g_k \le \frac kn H(X_1, \ldots, X_n)$ on average.
 
-The function `Averages` in `examples/P5/shearer` computes $h_k$ from a table of a law. The function `SubsetEntropies` gives `h`, the entropies $H(X_S)$, where the bits of the number `s` mark the elements of $S$.
+The function `Averages` in `examples/P5/shearer` computes $h_k$ from the list `h` of the entropies $H(X_S)$. The function `SubsetEntropies` gives `h` from a table of a law, where the bits of the number `s` mark the elements of $S$.
 
 ```go file=examples/P5/shearer/shearer.go region=averages
 // Averages returns h_1, ..., h_n: the mean of H(X_S) over the sets S with k

@@ -57,7 +57,7 @@ The law of $X_{S_j}$ is not uniform on $A_{S_j}$ in general, and then the bound 
 $$ |A|^{n-1} \le \prod_{i=1}^n |A_{[n] \setminus \{i\}}| . $$ {#eq:shea-loomis-whitney}
 
 ::: example ex:shea-tables (Three tables)
-A shop has three tables. One lists which customer bought which article, one lists which customer pays in which way, and one lists which article may be paid in which way. Each table has 1000 rows. A program joins them: it lists all triples (customer, article, way) whose three pairs stand in the tables. How long can the list be? The triples form a set $A$ whose three projections lie in the tables. So $|A| \le \sqrt{1000^3} = 31{,}623$. Two tables with 1000 rows can have $1000^2$ common rows, if all rows have the same customer. The third table saves at least the factor 31.
+A shop has three tables. One lists which customer bought which article, one lists which customer pays in which way, and one lists which article may be paid in which way. Each table has 1000 rows. A program joins them: it lists all triples (customer, article, way) whose three pairs stand in the tables. How long can the list be? The triples form a set $A$ whose three projections lie in the tables. So $|A| \le \sqrt{1000^3} < 31{,}623$, and the list has at most 31,622 rows. Two tables with 1000 rows can give $1000^2$ joined rows, if all rows have the same customer. The third table saves at least the factor 31.
 :::
 
 ## How good is the bound?
