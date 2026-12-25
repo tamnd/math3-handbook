@@ -1089,6 +1089,8 @@ symbols:
     concept: condition-number
     volume: A1
     local:
+      - scope: P7
+        meaning: 'the kernel of a sufficient statistic, the law of X given T = t, as \kappa(t, B)'
       - scope: N2/03-curves
         meaning: the curvature of a curve at the parameter s
       - scope: D3
@@ -5238,6 +5240,8 @@ symbols:
     concept: eulerian-number
     volume: D2
     local:
+      - scope: P7
+        meaning: 'the log-normalizer of an exponential family in natural form, as A(\eta)'
       - scope: F5/03-primitive-recursion
         meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
       - meaning: the number of integer points of x^2 + 2y^2 + 8z^2 = m, Tunnell's first count, as A(m)
@@ -9310,6 +9314,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: P7/01-models-sufficiency
+        meaning: 'the convex support of the statistic T of an exponential family'
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
       - scope: N7
@@ -15978,3 +15984,15 @@ symbols:
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
     concept: maximum-codegree
     volume: D7
+  # P7 Mathematical Statistics, Chapter 1
+  - latex: 'P^*'
+    meaning: 'a mixture \sum_j 2^{-j} P_{\theta_j} of laws of a dominated model with the null sets of the model'
+    concept: halmos-savage-lemma
+    volume: P7
+  - latex: 'P_\theta^T'
+    meaning: 'the law of the statistic T under P_\theta'
+    volume: P7
+  - latex: '\Xi'
+    meaning: 'the natural parameter space of an exponential family'
+    concept: natural-parameter-space
+    volume: P7

@@ -19,6 +19,6 @@ title: Summary
 | $P^*$ | the mixture $\sum_j 2^{-j} P_{\theta_j}$ | @sec:smod-models |
 | $P_\theta^T$ | the law of $T$ under $P_\theta$ | @sec:smod-sufficiency |
 | $\kappa(t, B)$ | the law of $X$ given $T = t$ | @sec:smod-sufficiency |
-| $\Xi$, $\Xi^\circ$ | the natural parameter space and its interior | @sec:smod-exponential |
+| $\Xi$ | the natural parameter space, with the interior $\Xi^\circ$ | @sec:smod-exponential |
 | $A(\eta)$ | the log-normalizer | @sec:smod-exponential |
 | $K$ | the convex support of $T$ | @sec:smod-computing |
