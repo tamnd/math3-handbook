@@ -2707,6 +2707,8 @@ symbols:
         meaning: 'the integer points of the group H of a quadratic form, as H_Z'
       - scope: N16/07-spectral-theory
         meaning: 'the closed span of the eigenfunctions of a system, as H_d, and its orthogonal complement, as H_c'
+      - scope: P6/03-ito-formula
+        meaning: 'the space-time polynomial H_n(t, x), the coefficient of \theta^n / n! in e^{\theta x - \theta^2 t / 2}'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3113,6 +3115,8 @@ symbols:
         meaning: 'the potential in the formula of Feynman and Kac, as V(x)'
       - scope: P6/05-strong-solutions
         meaning: 'a Lyapunov function in the test of Khasminskii for explosion, as V(x)'
+      - scope: P6/01-quadratic-variation
+        meaning: 'the sum of the absolute increments of x along a partition pi, as V(x, pi)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -5419,6 +5423,9 @@ symbols:
     meaning: the set of the ultrafilters of a Boolean algebra
     concept: ultrafilter
     volume: F2
+    local:
+      - scope: F9/10-measurable-cardinals
+        meaning: 'the ultrapower of the universe by an ultrafilter U, as \operatorname{Ult}(\mathbf{V}, U)'
   # D2 Combinatorics, Chapter 4
   - latex: '[.]_{q}'
     meaning: the q-integer 1 + q + ... + q^(n-1)
@@ -6550,6 +6557,8 @@ symbols:
         meaning: 'the relatively independent joining of a system with itself over \mathcal{Y}'
       - scope: D7/07-sunflowers
         meaning: 'the number 1/\varphi = \varphi - 1, for the golden ratio \varphi'
+      - scope: P6/01-quadratic-variation
+        meaning: 'the rate of a Poisson process'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6637,6 +6646,8 @@ symbols:
         meaning: the form domain of a sesquilinear form q, as Q(q)
       - scope: N20/12-simons-cone-bernstein
         meaning: 'the second variation of area at a minimal hypersurface in the direction \varphi, as Q(\varphi)'
+      - scope: P6/01-quadratic-variation
+        meaning: 'the sum of the squared increments of x along a partition pi, as Q(x, pi), and Q_s(M, pi) the sum stopped at the time s'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -6738,6 +6749,8 @@ symbols:
         scope: P3/07-lindeberg-feller
       - scope: P4/13-donsker
         meaning: 'the number of the last step at which a walk of n steps meets or crosses 0, as L_n'
+      - scope: P6/03-ito-formula
+        meaning: 'the product Landau kernel L_n(z) = Q_n(z_1) ... Q_n(z_m) on \mathbb{R}^m'
   - latex: '\ell_n(.)'
     meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
     concept: log-likelihood
@@ -10090,6 +10103,9 @@ symbols:
     meaning: the j-invariant c_4^3/Delta of a Weierstrass equation
     concept: j-invariant-weierstrass
     volume: T4
+    local:
+      - scope: F9/10-measurable-cardinals
+        meaning: 'an elementary embedding of the universe \mathbf{V} into a transitive class M'
   # T4 Elliptic Curves, Chapter 3
   - latex: '\psi_{.}'
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
@@ -10600,6 +10616,9 @@ symbols:
     meaning: the homotopy class of a map f, or the path homotopy class of a path f
     concept: path-homotopy
     volume: G5
+    local:
+      - scope: F9/10-measurable-cardinals
+        meaning: 'the element of the ultrapower of the universe that the function f represents'
   - latex: 'f_*'
     meaning: the homomorphism induced by a map f
     concept: induced-homomorphism
@@ -10749,6 +10768,8 @@ symbols:
         meaning: "the martingale of Dynkin's formula, or the count of a Poisson process"
       - scope: N9/10-conservation-laws
         meaning: the countable set of points x with more than one minimum point at the time t
+      - scope: P6/01-quadratic-variation
+        meaning: 'a second continuous local martingale, and in the section on jumps a Poisson process of rate lambda'
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -11229,6 +11250,7 @@ symbols:
         meaning: 'the ergodic probability measures of a measurable map T of a standard space X, as \mathcal{E}(X, T)'
       - scope: P6
         meaning: 'the stochastic exponential of a continuous semimartingale X, as \mathcal{E}(X)'
+        concept: stochastic-exponential
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
@@ -12823,6 +12845,9 @@ symbols:
     local:
       - scope: A8/09-young-tableaux
         meaning: the row group of a tableau t
+      - scope: P6/03-ito-formula
+        meaning: 'the Bessel process R = |B| of a Brownian motion B in \mathbb{R}^d, at the time t'
+        concept: bessel-process
   - latex: 'L_t'
     meaning: the length of the gap that covers t
     volume: P4
@@ -16529,15 +16554,19 @@ symbols:
   - latex: '\langle M \rangle_t'
     meaning: 'the quadratic variation of a continuous local martingale M up to the time t'
     volume: P6
+    concept: quadratic-variation-process
   - latex: '\langle M, N \rangle_t'
     meaning: 'the covariation of two continuous local martingales M and N up to the time t'
     volume: P6
+    concept: quadratic-covariation
   - latex: '(H \cdot X)_t'
     meaning: 'the Itô integral of H against a continuous semimartingale X from 0 to t, also written \int_0^t H_s \, dX_s'
     volume: P6
+    concept: ito-integral
   - latex: 'X \circ dY'
     meaning: 'the Stratonovich differential of X against Y, as \int_0^t X_s \circ dY_s'
     volume: P6
+    concept: stratonovich-integral
   - latex: 'L^a_t'
     meaning: 'the local time at the level a up to the time t of a continuous semimartingale'
     volume: P6
@@ -16603,4 +16632,22 @@ symbols:
   - latex: '\mathfrak{d}'
     meaning: 'the dominating number'
     concept: dominating-number
+    volume: F9
+  # F9 Forcing, Chapter 10
+  - latex: 'f <_U g'
+    meaning: 'f(\xi) < g(\xi) for all \xi in a set of the ultrafilter U'
+    volume: F9
+  - latex: '[A]^n'
+    meaning: 'the set of the subsets of A with exactly n elements'
+    volume: F9
+  - latex: '[A]^{<\omega}'
+    meaning: 'the set of the finite subsets of A'
+    volume: F9
+  - latex: '\operatorname{crit}(.)'
+    meaning: 'the critical point of an elementary embedding j, the least ordinal that j moves'
+    concept: critical-point-of-embedding
+    volume: F9
+  - latex: '0^\#'
+    meaning: 'zero sharp, the set of the numbers of the formulas that are true in L for \omega_1, ..., \omega_n'
+    concept: zero-sharp
     volume: F9

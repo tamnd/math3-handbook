@@ -1,0 +1,11 @@
+key: ito1951
+type: article
+authors: [Kiyosi Itô]
+title: On a formula concerning stochastic differentials
+journal: Nagoya Mathematical Journal
+volume: 3
+year: 1951
+pages: 55-65
+doi: 10.1017/S0027763000012216
+open: false
+note: Proves the change of variables formula for stochastic differentials, the formula now named after Itô; a smooth function of a process with a stochastic differential has one too, with a term of second order.
