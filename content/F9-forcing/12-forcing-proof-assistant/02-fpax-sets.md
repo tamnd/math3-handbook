@@ -12,7 +12,7 @@ Two trees for the set $\{0, \{0\}\}$. In the left tree the branches at the root 
 
 ## Trees with an index type
 
-In a type theory a tree is a good start, because the program lets us define a type by a recursion of this kind. The definition is in F3 (@def:stl-pre-set). We repeat it with the universe in view.
+A type theory lets us define a type by a recursion of this kind. The definition is in F3 (@def:stl-pre-set), and we repeat it with the universe in view.
 
 ::: definition def:fpax-pset (Sets as trees)
 Let $\mathcal{U}$ be a universe of types. The view of **sets as trees** has three parts. A *tree* over $\mathcal{U}$ is a type $\alpha$ in $\mathcal{U}$ together with a tree $x_i$ for each $i : \alpha$. We write it $(x_i)_{i : \alpha}$. By recursion on trees, $(x_i)_{i : \alpha}$ and $(y_j)_{j : \beta}$ are *equal as sets* if
@@ -45,29 +45,29 @@ theorem trees_equiv : PSet.Equiv tree₁ tree₂ := by
 theorem same_set : ZFSet.mk tree₁ = ZFSet.mk tree₂ := ZFSet.sound trees_equiv
 ```
 
-In words: for `false` choose $0$, and for `true` choose $1$. In the other direction choose `false` for $0$ and `true` for each other number. The proof is the table of these choices. The last line says that equal trees give *the same* object of the type of sets. From there on, "equal" is the equality of the program, and we can replace one by the other everywhere.
+In words: for `false` choose $0$, and for `true` choose $1$. In the other direction choose `false` for $0$ and `true` for each other number. The proof is the table of these choices. The last line says that equal trees give *the same* object of the type of sets, so we can replace one by the other everywhere.
 :::
 
 ## Which axioms hold?
 
-All of them: @thm:stl-zfset-axioms says that the sets over each universe satisfy ZFC, and its proof gives the tree for each axiom. For example, the power set of $(x_i)_{i : \alpha}$ has one branch for each subset of the type $\alpha$. Foundation holds because a tree has no infinite path downward. The person who builds the model has two worries only: does the new index type stay in $\mathcal{U}$, and does the construction respect the equality?
+All of them: @thm:stl-zfset-axioms says that the sets over each universe satisfy ZFC, and its proof gives the tree for each axiom. For example, the power set of $(x_i)_{i : \alpha}$ has one branch for each subset of the type $\alpha$. Foundation holds because a tree has no infinite path downward. Each time there are two questions: does the new index type stay in $\mathcal{U}$, and does the construction respect the equality?
 
-The second worry is where replacement needs care. Let $f$ be a function from sets to sets, and let $x$ be the set of $(x_i)_{i : \alpha}$. The image of $x$ should be the set of a tree with the same index type $\alpha$, whose branch $i$ is a tree for $f(x_i)$. But $f(x_i)$ is a class of trees. Which tree of the class do we take? For infinitely many $i$ this is a choice.
+For replacement the second question needs care. Let $f$ be a function from sets to sets, and let $x$ be the set of $(x_i)_{i : \alpha}$. The image of $x$ should be the set of a tree with the same index type $\alpha$, whose branch $i$ is a tree for $f(x_i)$. But $f(x_i)$ is a class of trees. Which tree of the class do we take? For infinitely many $i$ this is a choice.
 
 There are two answers.
 
-- *The function is given on trees.* Suppose that $f$ comes from a function $F$ from trees to trees that respects the equality. Then we take $F(x_i)$, and there is nothing to choose. In Mathlib a function $f$ together with such an $F$ is an instance of `ZFSet.Definable₁ f`. The functions of daily work, like $x \mapsto \{x\}$ or $x \mapsto \bigcup x$, are of this kind.
-- *The function is arbitrary.* Then we use the axiom of choice of the type theory. In Mathlib this is `Classical.allZFSetDefinable`: with choice, each function between sets has such an $F$. The exercise with four stars at the end of the chapter looks at the two cases again.
+- *The function is given on trees.* Suppose that $f$ comes from a function $F$ from trees to trees that respects the equality. Then we take $F(x_i)$, and there is nothing to choose. The functions of daily work, like $x \mapsto \{x\}$ or $x \mapsto \bigcup x$, are of this kind. In Mathlib they are instances of `ZFSet.Definable₁ f`.
+- *The function is arbitrary.* Then we use the axiom of choice of the type theory. In Mathlib this is `Classical.allZFSetDefinable`: with choice, each function between sets has such an $F$. In @exr:fpax-replacement you look at the two cases again.
 
 With the second answer the model satisfies more than ZFC asks for. ZFC has replacement only for functions that are given by a formula. The sets over $\mathcal{U}$ satisfy it for *all* functions of the type theory.
 
 ::: pitfall
-The word `Definable` in Mathlib does not say "defined by a formula of set theory". It says that the function can be computed on trees. With choice, every function has the property.
+The word `Definable` in Mathlib does not say "defined by a formula of set theory". It says that the function comes from a function on trees.
 :::
 
 ## Universes and inaccessible cardinals
 
-The type of all trees over $\mathcal{U}$ is not in $\mathcal{U}$. If it were, then we could take it as an index type and make a tree of all trees, a set that contains all sets. In Lean the universes are `Type 0`, `Type 1`, `Type 2` and so on. The type `ZFSet.{0}` is in `Type 1`, and in the next universe it is an index type like the others. So there is a *set* over `Type 1` whose elements are copies of all the sets over `Type 0` (@fig:fpax-universes).
+The type of all trees over $\mathcal{U}$ is not in $\mathcal{U}$. If it were, then we could take it as an index type and make a tree of all trees, a set that contains all sets. In Lean the universes are `Type 0`, `Type 1`, `Type 2` and so on. The type `ZFSet.{0}` is in `Type 1`, and there it is an index type like the others. So there is a *set* over `Type 1` whose elements are copies of all the sets over `Type 0` (@fig:fpax-universes).
 
 ::: figure fig:fpax-universes {fig=f9-fpax-universes width=0.9}
 The sets over two universes. The large cone is `ZFSet.{1}`. The shaded cone in it is a copy of `ZFSet.{0}`, and it is one element of the large cone. Its height is `univ.{0,1}`, the number of types in `Type 0`, and it is an inaccessible cardinal of the large cone.
@@ -80,9 +80,9 @@ open Cardinal in
 example : (univ.{0, 1}).IsInaccessible := IsInaccessible.univ
 ```
 
-It says that the number is uncountable, regular and a strong limit. Two of the reasons are easy to see. The type `Set α` stays in `Type 0` if $\alpha$ is there, so the number is a strong limit. A sum of types in `Type 0`, with an index type in `Type 0`, is in `Type 0` too, so the number is regular.
+It says that the number is uncountable, regular and a strong limit. If $\alpha$ is in `Type 0`, then `Set α` is there too, so the number is a strong limit. A sum of types in `Type 0`, with an index type in `Type 0`, is there too, so the number is regular.
 
-This is the place where the strength of Section 12.1 comes from. In `Type 1` the program has a set model of ZFC, so it can prove that ZFC is consistent. The model does not help with CH. The question whether CH holds in `ZFSet.{0}` is the question whether CH holds for the types of the program, and nobody can answer it there. We need a model that we can change.
+This is where the strength of Section 12.1 comes from. In `Type 1` the program has a set model of ZFC, so it can prove that ZFC is consistent. The model does not help with CH. The question whether CH holds in `ZFSet.{0}` is the question whether CH holds for the types of the program. We need a model that we can change.
 
 ::: check chk:fpax-sets
 1. How many trees with the index type `Bool` have only the empty tree and the tree of $\{0\}$ as branches? How many different sets do they give?

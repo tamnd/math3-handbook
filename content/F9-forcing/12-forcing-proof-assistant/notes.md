@@ -12,8 +12,8 @@ title: Notes
 
 ## Where it goes
 
-No later chapter of this volume uses this one. Volume F4 has more about proof assistants and their type theories. Volume F10 takes sets that vary over a space or over a category as its objects, and there the values form an algebra that need not be Boolean. The milestone of the volume, the independence of CH, is in Section 6.4.
+No later chapter of this volume uses this one. Volume F4 has more about proof assistants and their type theories. Volume F10 is about sets that vary over a space or over a category. The milestone of the volume, the independence of CH, is in Section 6.4.
 
 ## Other books
 
-The book [@bell2005] has all axioms of ZFC with Boolean values, and many independence proofs in this form. The book [@jech2003, Chapter 14] introduces forcing with Boolean values beside generic filters. The guide [@chow2009] explains the idea of the values for readers without set theory, and it fits well to Sections 12.4 to 12.6. For the two projects read the papers [@han2020] and [@gunther2024]: both say much about the decisions of their authors.
+The book [@bell2005] has all axioms of ZFC with Boolean values, and many independence proofs in this form. The book [@jech2003, Chapter 14] introduces forcing with Boolean values beside generic filters. The guide [@chow2009] explains the idea of the values for readers without set theory. For the two projects read the papers [@han2020] and [@gunther2024].

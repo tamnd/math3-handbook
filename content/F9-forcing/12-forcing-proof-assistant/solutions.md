@@ -325,7 +325,34 @@ example {α : Type*} [DecidableEq α] (F : Set (Finset α)) (hF : ¬ F.Countable
   exact ⟨A, hD hA, B, hD hB, C, hD hC, hAB, hAC, hBC, by rw [h A hA B hB hAB, h A hA C hC hAC]⟩
 ```
 
-4. The name $\sigma$ is in $\tau$ if some entry of $\tau$ with its condition in `G` has the same value as $\sigma$.
+4. First the proof that `same` is right. Two names have the same value if each entry that counts on one side has a partner on the other side.
+
+```lean
+theorem Name.same_iff {P : Type} (G : P → Bool) :
+    ∀ σ τ : Name P, σ.same G τ ↔ σ.value G = τ.value G
+  | mk _ s p, mk _ t q => by
+    simp only [same, value, decide_eq_true_eq, same_iff G (s _) (t _)]
+    constructor
+    · rintro ⟨h₁, h₂⟩
+      ext z
+      simp only [ZFSet.mem_range, Subtype.exists]
+      constructor
+      · rintro ⟨i, hi, rfl⟩
+        obtain ⟨j, hj, e⟩ := h₁ i hi
+        exact ⟨j, hj, e.symm⟩
+      · rintro ⟨j, hj, rfl⟩
+        obtain ⟨i, hi, e⟩ := h₂ j hj
+        exact ⟨i, hi, e⟩
+    · intro h
+      simp only [ZFSet.ext_iff, ZFSet.mem_range, Subtype.exists] at h
+      refine ⟨fun i hi => ?_, fun j hj => ?_⟩
+      · obtain ⟨j, hj, e⟩ := (h _).1 ⟨i, hi, fun _ => .rfl⟩
+        exact ⟨j, hj, ZFSet.ext fun z => (e z).symm⟩
+      · obtain ⟨i, hi, e⟩ := (h _).2 ⟨j, hj, fun _ => .rfl⟩
+        exact ⟨i, hi, ZFSet.ext e⟩
+```
+
+The name $\sigma$ is in $\tau$ if some entry of $\tau$ with its condition in `G` has the same value as $\sigma$.
 
 ```lean
 def Name.isIn {P : Type} (G : P → Bool) (σ : Name P) : Name P → Bool

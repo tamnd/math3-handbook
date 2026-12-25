@@ -8,7 +8,7 @@ Take the algebra $\mathbb{B} = \{0, a, b, 1\}$ with two atoms, so $b = \neg a$. 
 The names $\sigma$ and $\tau$ over the algebra $\{0, a, b, 1\}$. The value of each element stands at its edge. Below $\check{1}$ there is one more edge.
 :::
 
-Think of two possible worlds, $a$ and $b$. In the world $a$ both $\sigma$ and $\tau$ are $\{\emptyset\}$, so $\sigma \notin \tau$. In the world $b$ we have $\sigma = \emptyset$ and $\tau = \{\emptyset, 1\}$, so $\sigma \in \tau$. The statement $\sigma \in \tau$ should have the value $b$. This section finds the value by a calculation in $\mathbb{B}$. The calculation also works for an algebra without atoms, where there are no worlds.
+Think of two worlds, $a$ and $b$. In the world $a$ both $\sigma$ and $\tau$ are $\{\emptyset\}$, so $\sigma \notin \tau$. In the world $b$ we have $\sigma = \emptyset$ and $\tau = \{\emptyset, 1\}$, so $\sigma \in \tau$. The statement $\sigma \in \tau$ should have the value $b$. This section finds the value by a calculation in $\mathbb{B}$, which also works for an algebra without atoms, where there are no worlds.
 
 ## The definition
 
@@ -19,9 +19,7 @@ If $z \wedge x \le y$, then $z = (z \wedge x) \vee (z \wedge \neg x) \le y \vee 
 ::: definition def:fpax-boolean-valued-model (Boolean-valued model)
 A *$\mathbb{B}$-name* is a set of pairs $(\pi, a)$, where $\pi$ is a $\mathbb{B}$-name and $a \in \mathbb{B}$. The class of all $\mathbb{B}$-names is $\mathbf{V}^{\mathbb{B}}$. For $\mathbb{B}$-names we define the *values* in $\mathbb{B}$ by
 $$ \lVert \pi \in \tau \rVert = \bigvee_{(\rho, b) \in \tau} b \wedge \lVert \pi = \rho \rVert, \qquad \lVert \sigma \subseteq \tau \rVert = \bigwedge_{(\pi, a) \in \sigma} \bigl( a \Rightarrow \lVert \pi \in \tau \rVert \bigr) , $$ {#eq:fpax-values}
-and $\lVert \sigma = \tau \rVert = \lVert \sigma \subseteq \tau \rVert \wedge \lVert \tau \subseteq \sigma \rVert$. For the logical signs let
-$$ \lVert \bot \rVert = 0, \qquad \lVert \varphi \to \psi \rVert = \lVert \varphi \rVert \Rightarrow \lVert \psi \rVert, \qquad \lVert \forall x\, \varphi(x) \rVert = \bigwedge_{\tau \in \mathbf{V}^{\mathbb{B}}} \lVert \varphi(\tau) \rVert . $$
-The class $\mathbf{V}^{\mathbb{B}}$ with these values is the **Boolean-valued model** over $\mathbb{B}$.
+and $\lVert \sigma = \tau \rVert = \lVert \sigma \subseteq \tau \rVert \wedge \lVert \tau \subseteq \sigma \rVert$. For the logical signs let $\lVert \bot \rVert = 0$, let $\lVert \varphi \to \psi \rVert$ be $\lVert \varphi \rVert \Rightarrow \lVert \psi \rVert$, and let $\lVert \forall x\, \varphi(x) \rVert$ be the meet of the $\lVert \varphi(\tau) \rVert$ over all $\tau \in \mathbf{V}^{\mathbb{B}}$. The class $\mathbf{V}^{\mathbb{B}}$ with these values is the **Boolean-valued model** over $\mathbb{B}$.
 :::
 
 The other signs are abbreviations as in Section 12.3. This gives $\lVert \neg \varphi \rVert = \neg \lVert \varphi \rVert$, $\lVert \varphi \wedge \psi \rVert = \lVert \varphi \rVert \wedge \lVert \psi \rVert$, a join for "or", and $\lVert \exists x\, \varphi(x) \rVert = \bigvee_\tau \lVert \varphi(\tau) \rVert$.
@@ -29,12 +27,10 @@ The other signs are abbreviations as in Section 12.3. This gives $\lVert \neg \v
 *Is this well defined?* The value of $\sigma = \tau$ needs the values of $\pi = \rho$ only for $\pi, \rho \in \operatorname{dom}(\sigma) \cup \operatorname{dom}(\tau)$. The larger of the two levels becomes smaller, as in @eq:fnam-levels, so @thm:absm-recursion applies. The meet over all names is a meet over a class, but the values form a subset of $\mathbb{B}$, and this is a set. The rules for formulas are a recursion outside of ZFC: each formula $\varphi$ gets its own definable function.
 
 ::: example ex:fpax-membership (The value of σ ∈ τ)
-For the names above we need two equations. The empty name has no entries, so $\lVert \emptyset \subseteq \sigma \rVert = 1$, and $\lVert \sigma = \emptyset \rVert = \lVert \sigma \subseteq \emptyset \rVert = (a \Rightarrow 0) = b$. For $\check{1}$ we get $\lVert \sigma \subseteq \check{1} \rVert = (a \Rightarrow 1) = 1$ and $\lVert \check{1} \subseteq \sigma \rVert = (1 \Rightarrow \lVert \emptyset \in \sigma \rVert) = a$. So $\lVert \sigma = \check{1} \rVert = a$. Now
-$$ \lVert \sigma \in \tau \rVert = \bigl(1 \wedge \lVert \sigma = \emptyset \rVert\bigr) \vee \bigl(b \wedge \lVert \sigma = \check{1} \rVert\bigr) = b \vee (b \wedge a) = b . $$
-This is the answer that the two worlds gave.
+For the names above we need two equations. The empty name has no entries, so $\lVert \emptyset \subseteq \sigma \rVert = 1$, and $\lVert \sigma = \emptyset \rVert = \lVert \sigma \subseteq \emptyset \rVert = (a \Rightarrow 0) = b$. For $\check{1}$ we get $\lVert \sigma \subseteq \check{1} \rVert = (a \Rightarrow 1) = 1$ and $\lVert \check{1} \subseteq \sigma \rVert = (1 \Rightarrow \lVert \emptyset \in \sigma \rVert) = a$. So $\lVert \sigma = \check{1} \rVert = a$. Now $\lVert \sigma \in \tau \rVert = (1 \wedge \lVert \sigma = \emptyset \rVert) \vee (b \wedge \lVert \sigma = \check{1} \rVert) = b \vee (b \wedge a) = b$. This is the answer that the two worlds gave.
 :::
 
-In type theory a name is a tree with one more function, which gives the value at each branch. The recursion for the equality is the same, with $\inf$ and $\sup$ for the meet and the join.
+In type theory a name is a tree with one more function, which gives the value at each branch.
 
 ```lean
 universe u
@@ -60,7 +56,7 @@ If $B$ has only the elements $0$ and $1$, then this is the definition of Section
 
 ## The laws of equality
 
-In the calculus of Section 12.3 the laws of equality are rules. Here equality is a function that we have defined, and we must prove its laws.
+In Section 12.3 the laws of equality are rules. Here equality is a function, and we must prove its laws.
 
 ::: proposition prop:fpax-bvm-equality (Laws of equality)
 Let $\sigma, \tau, \rho$ be $\mathbb{B}$-names.
@@ -88,7 +84,7 @@ The second step is the induction hypothesis for $\pi, \upsilon, \xi$. So $c \le 
 
 *Part 6.* We use induction on the formula. Let $e = \lVert \sigma = \tau \rVert$. The formula $\bot$ has the value $0$ on both sides. For $x \in \rho$, $\rho \in x$, $x = \rho$ and $\rho = x$ the claim is one of the parts 2 to 5. In $x \in x$ and $x = x$ we replace one place after the other.
 
-For $\varphi \to \psi$ let $c = e \wedge \lVert \varphi(\sigma) \to \psi(\sigma) \rVert$. The hypothesis for $\varphi$, with $\sigma$ and $\tau$ exchanged, gives $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \varphi(\sigma) \rVert$. So $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \psi(\sigma) \rVert$, and this and $c \le e$ give $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \psi(\tau) \rVert$. By @eq:fpax-implies, $c \le \lVert \varphi(\tau) \to \psi(\tau) \rVert$.
+For $\varphi \to \psi$ let $c = e \wedge \lVert \varphi(\sigma) \to \psi(\sigma) \rVert$. The hypothesis for $\varphi$, with $\sigma$ and $\tau$ exchanged, gives $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \varphi(\sigma) \rVert$. So $c \wedge \lVert \varphi(\tau) \rVert \le \lVert \psi(\sigma) \rVert \wedge e \le \lVert \psi(\tau) \rVert$. Now use @eq:fpax-implies.
 
 For $\forall y\, \varphi(y, x)$ the hypothesis holds for each name $\pi$ in the place of $y$. So $e \wedge \bigwedge_\pi \lVert \varphi(\pi, \sigma) \rVert$ is below each $\lVert \varphi(\pi, \tau) \rVert$, and so below their meet.
 :::
@@ -117,17 +113,17 @@ Let $\mathbb{P}$ be a forcing poset, $\mathbb{B} = \operatorname{RO}(\mathbb{P})
 2. $\lVert \varphi(\sigma^e) \rVert$ is the join of all $e(p)$ with $p \Vdash^* \varphi(\sigma)$.
 :::
 
-The same holds for several names in $\varphi$. The idea is short. The clauses of @def:fnam-star say "dense below $p$" where the values have a join, and "for each $q \le p$" where they have the sign $\Rightarrow$. Part 2 follows from part 1, because each element of $\mathbb{B}$ is the join of the $e(p)$ below it. The full proof is @exr:fpax-supremum. For statements in $M[G]$ we know the result already as part 1 of @prop:fnam-boolean-rules.
+The same holds for several names in $\varphi$. The clauses of @def:fnam-star say "dense below $p$" where the values have a join, and "for each $q \le p$" where they have the sign $\Rightarrow$. Part 2 follows from part 1, because each element of $\mathbb{B}$ is the join of the $e(p)$ below it. The full proof is @exr:fpax-supremum. For statements in $M[G]$ we know the result already as part 1 of @prop:fnam-boolean-rules.
 
 ::: figure fig:fpax-dictionary {fig=f9-fpax-dictionary width=0.9}
 The words of Chapter 5 and the words of this section. The last row has no partner: in the Boolean-valued model nobody chooses a filter.
 :::
 
-The last row of @fig:fpax-dictionary is the main difference. The model $\mathbf{V}^{\mathbb{B}}$ is a class in $\mathbf{V}$. It needs no countable model $M$, and it does not decide between $a$ and $\neg a$.
+The last row of @fig:fpax-dictionary is the main difference. The class $\mathbf{V}^{\mathbb{B}}$ needs no countable model $M$, and it does not decide between $a$ and $\neg a$.
 
 ## A program
 
-Over a finite algebra all values of finite names can be computed. We store an element of the algebra as a set of atoms, in the bits of a number.
+Over a finite algebra we can compute all values of finite names.
 
 ::: algorithm alg:fpax-values (Boolean values over a finite algebra)
 Input: finite $\mathbb{B}$-names $\sigma$ and $\tau$ over a finite Boolean algebra. Output: the values of $\sigma = \tau$ and $\sigma \in \tau$.
@@ -137,7 +133,7 @@ Input: finite $\mathbb{B}$-names $\sigma$ and $\tau$ over a finite Boolean algeb
 3. For $\sigma = \tau$: take the meet of the values of $\sigma \subseteq \tau$ and $\tau \subseteq \sigma$.
 :::
 
-The program is in `examples/F9/boolean`. Its functions `All` and `Some` compute the two sides of @lem:fpax-bounded.
+The program is in `examples/F9/boolean`. It stores an element of the algebra as a set of atoms, in the bits of a number. Its functions `All` and `Some` compute the two values of @lem:fpax-bounded.
 
 ```go file=examples/F9/boolean/boolean.go region=values
 // Eq gives the value of the statement s = t.
@@ -154,7 +150,7 @@ func (B Algebra) In(s, t Name) uint64 {
 }
 ```
 
-The tests check the laws of @prop:fpax-bvm-equality for lists of names. A second test takes the poset with five conditions of Section 5.9, whose completion has three atoms. For each atom, a statement has the atom in its value if and only if the program of Section 5.9 finds it true for the generic filter of this atom.
+The tests check the laws of @prop:fpax-bvm-equality. A second test takes the poset with five conditions of Section 5.9, whose completion has three atoms. An atom is in the value of a statement if and only if the program of Section 5.9 finds the statement true for the generic filter of this atom.
 
 ::: check chk:fpax-boolean
 1. Compute $\lVert \emptyset \in \sigma \rVert$ and $\lVert \tau = \check{1} \rVert$ for the names of @ex:fpax-membership.

@@ -2,9 +2,9 @@
 title: Cohen's theorem in this form
 ---
 
-Take a point $x$ of the space $2^{\omega_2 \times \omega}$. It is a table with $\omega_2$ rows and $\omega$ columns, filled with zeros and ones. Let $U_{\alpha, n}$ be the set of all tables with a $1$ in row $\alpha$ and column $n$. Now read a set of tables as a truth value. The value of "the number $n$ is in the real $\alpha$" is the set $U_{\alpha, n}$. When are the reals $\alpha$ and $\beta$ equal? The value is a set of tables in which the two rows agree everywhere. Such a set contains no nonempty open set, because an open set fixes finitely many places only. So the value is $0$. We have $\omega_2$ names of reals, and any two of them are different with the value $1$.
+Take a point $x$ of the space $2^{\omega_2 \times \omega}$. It is a table with $\omega_2$ rows and $\omega$ columns, filled with zeros and ones. Let $U_{\alpha, n}$ be the set of all tables with a $1$ in row $\alpha$ and column $n$. Now read a set of tables as a truth value. The value of "the number $n$ is in the real $\alpha$" is the set $U_{\alpha, n}$. When are the reals $\alpha$ and $\beta$ equal? The value is an open set of tables in which the two rows agree everywhere. A nonempty open set contains all tables with some finite list of entries, so it cannot do that. The value is $0$. We have $\omega_2$ names of reals, and any two of them are different with the value $1$.
 
-This is the first half of Cohen's proof. The second half is the same as in Section 6.3: the cardinals must stay cardinals.
+This is the first half of Cohen's proof. In the second half the cardinals must stay cardinals, as in Section 6.3.
 
 ## The algebra and its antichains
 
@@ -22,12 +22,10 @@ Let $A \subseteq \mathbb{B}$ be a set of nonempty regular open sets, pairwise wi
 
 ## Cardinals keep the value 1
 
-In Section 6.3 the ccc gave a countable set of possible values for each value of a new function. The same lemma holds for values, and its proof is shorter, since there is no filter.
+The next lemma is @lem:cnch-approximation with values in $\mathbb{B}$. Its proof is shorter, since there is no filter.
 
 ::: lemma lem:fpax-ccc-values (Few possible values)
-Let $\mathbb{B}$ be a complete Boolean algebra with the ccc. Let $A$ and $B$ be sets, let $f$ be a $\mathbb{B}$-name, and let $c \le \lVert f \text{ is a function from } \check{A} \text{ to } \check{B} \rVert$. For $a \in A$ let
-$$ F(a) = \{b \in B : c \wedge \lVert f(\check{a}) = \check{b} \rVert \ne 0\} . $$
-Then $F(a)$ is countable.
+Let $\mathbb{B}$ be a complete Boolean algebra with the ccc. Let $A$ and $B$ be sets, let $f$ be a $\mathbb{B}$-name, and let $c \le \lVert f \text{ is a function from } \check{A} \text{ to } \check{B} \rVert$. Then for each $a \in A$ the set $F(a) = \{b \in B : c \wedge \lVert f(\check{a}) = \check{b} \rVert \ne 0\}$ is countable.
 :::
 
 ::: proof
@@ -39,16 +37,12 @@ Let $\mathbb{B}$ be a complete Boolean algebra with the ccc, and let $\kappa$ be
 :::
 
 ::: proof
-*First claim.* "$x$ is an ordinal" and "$x = \omega$" are $\Delta_0$. So by @lem:fpax-check the claim holds for $\kappa = \omega$, and for $\kappa > \omega$ the name $\check{\kappa}$ is an ordinal with the value $1$. Suppose that $\check{\kappa}$ is not a cardinal with some value $d \ne 0$. Then the value of "a function maps some $\delta \in \check{\kappa}$ onto $\check{\kappa}$" is at least $d$. This value is a join over the $\check{\delta}$ with $\delta < \kappa$ and over all names $g$. So there are a $\delta < \kappa$ and a name $g$ with
-$$ c = \lVert g \text{ is a function from } \check{\delta} \text{ onto } \check{\kappa} \rVert \ne 0 . $$
-Take the countable sets $F(a) \subseteq \kappa$ of @lem:fpax-ccc-values for $a \in \delta$. Their union has at most $|\delta| \cdot \aleph_0 < \kappa$ elements (@thm:crd-union-bound). So there is a $\gamma < \kappa$ in none of them. Since $g$ is onto,
-$$ c \le \lVert \exists x \in \check{\delta}\ g(x) = \check{\gamma} \rVert = \bigvee_{a \in \delta} \lVert g(\check{a}) = \check{\gamma} \rVert . $$
-But $c \wedge \lVert g(\check{a}) = \check{\gamma} \rVert = 0$ for each $a$, since $\gamma \notin F(a)$. By the law for joins, $c = 0$. This is a contradiction.
+*First claim.* "$x$ is an ordinal" and "$x = \omega$" are $\Delta_0$. So by @lem:fpax-check the claim holds for $\kappa = \omega$, and for $\kappa > \omega$ the name $\check{\kappa}$ is an ordinal with the value $1$. Suppose that it is a cardinal with a value less than $1$. Then "a function maps some $\delta \in \check{\kappa}$ onto $\check{\kappa}$" has a value other than $0$. This value is a join over the $\check{\delta}$ with $\delta < \kappa$ and over all names $g$. So there are a $\delta < \kappa$ and a name $g$ such that $c = \lVert g \text{ is a function from } \check{\delta} \text{ onto } \check{\kappa} \rVert$ is not $0$. Take the countable sets $F(a) \subseteq \kappa$ of @lem:fpax-ccc-values for $a \in \delta$. Their union has at most $|\delta| \cdot \aleph_0 < \kappa$ elements (@thm:crd-union-bound). So there is a $\gamma < \kappa$ in none of them. Since $g$ is onto, $c \le \lVert \exists x \in \check{\delta}\ g(x) = \check{\gamma} \rVert = \bigvee_{a \in \delta} \lVert g(\check{a}) = \check{\gamma} \rVert$. But $c \wedge \lVert g(\check{a}) = \check{\gamma} \rVert = 0$ for each $a$, since $\gamma \notin F(a)$. By the law for joins, $c = 0$. This is a contradiction.
 
 *Second claim.* Let $0 < \alpha < \omega_1$. In $\mathbf{V}$ there is a function $h$ from $\omega$ onto $\alpha$. "$h$ is a function from $\omega$ onto $\alpha$" is $\Delta_0$, so $\check{h}$ is a function from $\check{\omega}$ onto $\check{\alpha}$ with the value $1$. Hence, with the value $1$, each ordinal below $\check{\omega}_1$ is countable, and $\check{\omega}_1$ is an uncountable cardinal. In the same way each ordinal $\alpha$ with $0 < \alpha < \omega_2$ is the image of $\omega_1$, so between $\check{\omega}_1$ and $\check{\omega}_2$ there is no cardinal.
 :::
 
-The argument is that of Section 6.3 with one change. There the function $F$ was found in $M$, and $M$ was the place where countable unions are counted. Here everything is in $\mathbf{V}$ from the start, and "in $M[G]$" has become "with the value $c$".
+In Section 6.3 the function $F$ was found in $M$, and the unions were counted there. Here everything is in $\mathbf{V}$, and "in $M[G]$" has become "with the value $c$".
 
 ## CH has the value 0
 
@@ -61,9 +55,7 @@ Let $\mathbb{B} = \operatorname{RO}(2^{\omega_2 \times \omega})$. In $\mathbf{V}
 
 *Different rows.* Let $\alpha \ne \beta$ and $u = \lVert c_\alpha = c_\beta \rVert$. For each $n$, part 5 of @prop:fpax-bvm-equality gives $u \wedge U_{\alpha, n} \le U_{\beta, n}$ and $u \wedge U_{\beta, n} \le U_{\alpha, n}$. So each table $x \in u$ satisfies $x(\alpha, n) = x(\beta, n)$, for all $n$. Suppose that $u \ne \emptyset$. Then $[p] \subseteq u$ for some condition $p$. Since $p$ is finite, there is an $n$ such that $(\alpha, n)$ and $(\beta, n)$ are not in $\operatorname{dom}(p)$. So some $x \in [p]$ has $x(\alpha, n) = 0$ and $x(\beta, n) = 1$, a contradiction. Hence $u = 0$.
 
-*One function.* Let
-$$ C = \{(\operatorname{op}(\check{\alpha}, c_\alpha), 1) : \alpha < \omega_2\} . $$
-As in the proof of the axiom of choice, $C$ is a function on $\check{\omega}_2$ with the value $1$. Its values are subsets of $\check{\omega}$. It is one-to-one with the value $1$, because $\lVert c_\alpha = c_\beta \rVert = 0$ for $\alpha \ne \beta$.
+*One function.* Let $C = \{(\operatorname{op}(\check{\alpha}, c_\alpha), 1) : \alpha < \omega_2\}$. As in the proof of the axiom of choice, $C$ is a function on $\check{\omega}_2$ with the value $1$. Its values are subsets of $\check{\omega}$. It is one-to-one with the value $1$, because $\lVert c_\alpha = c_\beta \rVert = 0$ for $\alpha \ne \beta$.
 
 *The end.* By @prop:fpax-cardinals, $\check{\omega}_2$ is the second uncountable cardinal with the value $1$. So "there is a one-to-one function from the second uncountable cardinal into $\mathcal{P}(\omega)$" has the value $1$. This sentence is $2^{\aleph_0} \ge \aleph_2$, and with the axioms of ZFC it implies $\neg$CH. By @thm:fpax-bvm-zfc and @thm:fpax-boolean-soundness, $\lVert \neg \mathrm{CH} \rVert = 1$. So $\lVert \mathrm{CH} \rVert = 0$.
 :::
@@ -76,15 +68,15 @@ If ZFC is consistent, then ZFC does not prove CH.
 The proof of @thm:fpax-cohen is a proof in ZFC, and $0 \ne 1$ in $\mathbb{B}$. Use @cor:fpax-independence.
 :::
 
-This is the same theorem as one half of @thm:cnch-independence. Which steps have disappeared? There is no $M$, no $G$ and no definability of forcing in $M$. Which steps have stayed? The Δ-system lemma, the counting of possible values and the finite conditions that see only finitely many places. These are the mathematics of Cohen's theorem. The rest is the way to speak about it.
+This is one half of @thm:cnch-independence. Three things have disappeared: $M$, $G$ and the definability of forcing in $M$. Three things have stayed: the Δ-system lemma, the counting of possible values, and conditions that see finitely many places only. These are the mathematics of Cohen's theorem.
 
 ::: figure fig:fpax-cohen-map {fig=f9-fpax-cohen-map width=0.95}
-The lemmas of the proof and the sections where they stand. The left column is the chain for the cardinals. It begins with the Δ-system lemma, as in Chapter 6. The right column is the logic, which is the same for every other sentence.
+The lemmas of the proof and the sections where they stand. The left column is the chain for the cardinals, from the Δ-system lemma on. The boxes "axioms" and "soundness" are the logic, which is the same for every other sentence.
 :::
 
 ## A map of the project in Lean 3
 
-Han and van Doorn [@han2020] formalized this proof in Lean 3. The project has the name Flypitch. We read its public repository [@flypitch2024] on 25 December 2026 at the commit `d72904c`. It has 24 files with 21,722 lines. The table names the files that belong to the steps of this chapter.
+Han and van Doorn [@han2020] formalized this proof in Lean 3. We read the public repository of their project Flypitch [@flypitch2024] on 25 December 2026. It has 24 files with 21,722 lines. The table names the files that belong to the steps of this chapter.
 
 | files | lines | content | where in this volume |
 |---|---|---|---|
@@ -98,9 +90,9 @@ Han and van Doorn [@han2020] formalized this proof in Lean 3. The project has th
 | `collapse`, `forcing_CH` | 1561 | a second algebra, for CH | Section 6.6 |
 | `summary` | 96 | the final statement | @def:fpax-independence-statement |
 
-The file `forcing` with the proof of the theorem is one of the smaller ones. Most of the work is in the model of names: more than 6,000 lines for statements such as "$x$ is a function" or "$x$ is an ordinal", whose values must be computed.
+The file with the theorem is one of the smaller ones. Most of the work is in the model of names: more than 6,000 lines for the values of statements such as "$x$ is a function".
 
-For the other half, "ZFC does not prove $\neg$CH", the project does not use $\mathbf{L}$. It takes a second algebra, for the poset of the countable partial functions from $\omega_1$ to $\mathcal{P}(\omega)$, and shows that CH has the value $1$. There each decreasing sequence of conditions $p_0 \ge p_1 \ge \cdots$ has a lower bound, so no new real appears. Section 6.6 does the same with a model $M[G]$. So a project that has built the names once can use them twice.
+For the other half, "ZFC does not prove $\neg$CH", the project does not use $\mathbf{L}$. It takes a second algebra, for the countable partial functions from $\omega_1$ to $\mathcal{P}(\omega)$, and shows that CH has the value $1$. Section 6.6 does the same with a model $M[G]$.
 
 ::: check chk:fpax-cohen
 1. In the proof of @thm:fpax-cohen, where would the argument stop for the space $2^{\omega_2 \times 5}$, with five columns?

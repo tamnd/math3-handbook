@@ -6,7 +6,7 @@ How many axioms of replacement does Cohen's theorem use? In Section 5.8 we said 
 
 ## Isabelle/ZF
 
-Their program is Isabelle/ZF. Its logic is first-order logic with the axioms of ZF. So its objects are sets from the start, and there is no type of trees to build. A countable transitive model $M$ is a set like any other.
+Their program is Isabelle/ZF. Its logic is first-order logic with the axioms of ZF. So its objects are sets from the start, and a countable transitive model $M$ is a set like any other.
 
 Much was there before them. Paulson [@paulson2003] built the class $\mathbf{L}$ in Isabelle/ZF. He proved that $\mathbf{L}$ satisfies $\mathbf{V} = \mathbf{L}$, and that $\mathbf{V} = \mathbf{L}$ implies the axiom of choice. For the first part he needed absoluteness for a long list of notions, as in Chapters 1 and 2. He says that the program cannot join the two parts: in the first one all quantifiers run over $\mathbf{L}$, and in the second one they run over $\mathbf{V}$. On paper we go from one to the other by a remark about proofs, and for this the program needs formulas and proofs as objects, as in Section 12.3.
 
@@ -16,11 +16,11 @@ The four authors follow the road of Chapters 4 to 6. They define names, their va
 Two roads from one poset to one theorem. The upper road is that of Section 12.6. The last arrow of the lower road is dashed: it needs an argument about proofs in ZFC, and the project in Isabelle does not contain it.
 :::
 
-The dashed arrow is Section 5.8: a proof of CH uses finitely many axioms, and for these there is a countable transitive model. It speaks about derivations, and the authors say that they did not formalize it. The upper road ends with a sentence about derivations in ZFC. In return, the lower road stays in a theory like ZF, and the upper road uses the universes of Lean.
+The dashed arrow is Section 5.8: a proof of CH uses finitely many axioms, and for these there is a countable transitive model. It speaks about derivations, and the authors say that they did not formalize it. The upper road ends with a sentence about derivations in ZFC. But it uses the universes of Lean, and the lower road stays in a theory like ZF.
 
 ## The list
 
-The authors start from Zermelo's axioms with choice, so with separation and without replacement. Then they add each instance of replacement when the program asks for it.
+The authors start from Zermelo's axioms with choice, so with separation and without replacement. Then they add the instances of replacement that the program asks for.
 
 | for what | instances |
 |---|---|
@@ -32,9 +32,9 @@ The authors start from Zermelo's axioms with choice, so with separation and with
 | together, for $\neg$CH | 21 |
 | dependent choice, for CH | 1 |
 
-The third row is the theorem of Section 5.6 seen from close by. For an instance $\varphi$ in $M[G]$ one uses an instance $\psi$ in $M$, and $\psi$ speaks about the forcing of $\varphi$. The forcing theorem itself needs only 7 instances, those of the first and of the fourth row. The number is not a law of nature. Another order of the lemmas can give another list, and the authors say that some instances come from the older library.
+The third row is the theorem of Section 5.6 seen from close by. For an instance $\varphi$ in $M[G]$ one uses an instance $\psi$ in $M$, and $\psi$ speaks about the forcing of $\varphi$. The forcing theorem itself needs only 7 instances, those of the first and of the fourth row. Another order of the lemmas can give another list, and the authors say that some instances come from the older library.
 
-In the paper they also say where the time went. The mathematics of $\neg$CH was complete at the end of November 2020, and the last line nine months later. The time between went into facts such as "this construction belongs to $M$" and "this formula has three free variables".
+In the paper they also say where the time went. The mathematics of $\neg$CH was complete at the end of November 2020, and the last line nine months later. This time went into facts such as "this construction belongs to $M$" and "this formula has three free variables".
 
 ::: example ex:fpax-three-languages (One lemma in three languages)
 Here is @lem:cnch-delta-system in words. Each uncountable family $F$ of finite sets has an uncountable subfamily $D$ and a set $R$ such that $A \cap B = R$ for all different $A, B \in D$. In Isabelle/ZF the lemma is this text, from the archive entry [@gunther2022].

@@ -2,13 +2,11 @@
 title: Formulas and proofs as data
 ---
 
-Write the axiom of pairing without letters for the variables. We number the quantifiers from the outside: the first one binds the variable $0$, the next one the variable $1$. Then
-$$ \forall x\, \forall y\, \exists z\, \forall w\, (w \in z \leftrightarrow w = x \vee w = y) \quad \text{becomes} \quad \forall\, \forall\, \exists\, \forall\, (3 \in 2 \leftrightarrow 3 = 0 \vee 3 = 1) . $$
-Nothing is lost. A formula is now a finite tree with numbers at the leaves, and a program can store it, compare it and count its signs.
+Take the axiom of pairing, $\forall x\, \forall y\, \exists z\, \forall w\, (w \in z \leftrightarrow w = x \vee w = y)$, and write it without letters. We number the quantifiers from the outside: the first one binds the variable $0$, the next one the variable $1$. Then it becomes $\forall\, \forall\, \exists\, \forall\, (3 \in 2 \leftrightarrow 3 = 0 \vee 3 = 1)$. Nothing is lost. A formula is now a finite tree with numbers at the leaves, and a program can store it, compare it and count its signs.
 
 ## A formula is a term
 
-There are two ways to tell Lean about pairing. In the first way we write a statement about the type of sets: for all $x$ and $y$ of the type `ZFSet` there is a $z$ with the property. This is a sentence of the program, with the quantifiers of the program. It can be proved, but the program cannot ask "how many quantifiers does it have?".
+There are two ways to tell Lean about pairing. In the first way we write a sentence of the program: for all $x$ and $y$ of the type `ZFSet` there is a $z$ with the property. It can be proved, but the program cannot ask "how many quantifiers does it have?".
 
 In the second way we define a *type of formulas*, and the axiom of pairing is one term of this type, as $2$ is a term of $\mathbb{N}$. This is a **deep embedding** of the logic. We need it, because "there is no proof of CH" speaks about formulas and proofs as objects.
 
@@ -35,7 +33,7 @@ def pairing : setLang.Sentence :=
 
 The language `setLang` has no function signs and one relation sign, with two places. `F n` is the type of the formulas in which the variables $0, \dots, n-1$ can be free. The signs with a small stroke, like `∀'`, build formulas. They say nothing about truth.
 
-Truth is a definition of its own. `M ⊨ φ` in Mathlib says that the structure `M` satisfies `φ`, by the recursion of @def:fol-satisfaction. With `ZFSet` as the structure and its membership as the relation, a proof of `ZFSet ⊨ pairing` has two parts: unfold the definition of truth, and use the theorem on pairs in `ZFSet`.
+Truth is a definition of its own. `M ⊨ φ` in Mathlib says that the structure `M` satisfies `φ`, by the recursion of @def:fol-satisfaction. To prove `ZFSet ⊨ pairing`, unfold this definition and use the theorem on pairs in `ZFSet`.
 
 ## A proof is a term too
 
@@ -50,7 +48,7 @@ inductive Fml : ℕ → Type
   | all {n} (φ : Fml (n + 1)) : Fml n
 ```
 
-Here we count the variables from the *inside*: behind a quantifier the new variable has the number $0$, and the old ones move up by one. For derivations this is easier, and the Lean 3 project counts in the same way.
+Here we count the variables from the *inside*, as the project in Lean 3 does: behind a quantifier the new variable has the number $0$, and the old ones move up by one.
 
 A derivation from a set $\Gamma$ of formulas uses eight rules. We write $\Gamma \vdash \varphi$, and we write $\Gamma, \varphi$ for $\Gamma \cup \{\varphi\}$.
 
@@ -74,12 +72,10 @@ The language has no terms except variables, so allE puts a variable $y$ into $\v
   | allE {n} {Γ : Set (Fml n)} {φ} (i) : Prf Γ (all φ) → Prf Γ (inst φ i)
 ```
 
-In the line `allI` the set $\Gamma$ is moved up by one number, so the variable $0$ occurs in no formula of it. This is the condition "$x$ is new" of the books, @def:fnd-eigenvariable, written as arithmetic. The calculus of F2 has more rules, since it has more signs. For the abbreviations above, its other rules can be derived from the eight. There is one small difference: without a free variable our rules do not prove that something exists. The axioms of ZFC say it, so for ZFC nothing changes.
+In the line `allI` the set $\Gamma$ is moved up by one number, so the variable $0$ occurs in no formula of it. This is the condition "$x$ is new" of the books, @def:fnd-eigenvariable, written as arithmetic. The calculus of F2 has more rules, since it has more signs. For the abbreviations above they can be derived from the eight. There is one difference: without a free variable our rules do not prove that something exists. The axioms of ZFC say it, so for ZFC nothing changes.
 
 ::: example ex:fpax-derivation (No set contains all sets)
-Suppose that no set is an element of itself. Then no set contains all sets:
-$$ \forall x\, \neg\, x \in x \ \vdash\ \forall x\, \neg \forall y\; y \in x . $$
-@fig:fpax-syntax shows the derivation as a tree. Fix $x$, and suppose $\forall y\; y \in x$. Take $y = x$ in it, and get $x \in x$. The axiom gives $\neg\, x \in x$, a contradiction. In Lean the proof is one term, and it has the shape of the tree.
+Suppose that no set is an element of itself. Then no set contains all sets: $\forall x\, \neg\, x \in x \ \vdash\ \forall x\, \neg \forall y\; y \in x$. @fig:fpax-syntax shows the derivation as a tree. Fix $x$, and suppose $\forall y\; y \in x$. Take $y = x$ in it, and get $x \in x$. The axiom gives $\neg\, x \in x$, a contradiction. In Lean the proof is one term, and it has the shape of the tree.
 
 ```lean
 theorem no_universal_set :
@@ -107,7 +103,7 @@ def Independent (T : Set (Fml 0)) (φ : Fml 0) : Prop :=
 
 The theorem that the proof assistant must show is `Independent ZFC CH`. For a full statement two more definitions are needed: the set `ZFC : Set (Fml 0)` and the sentence `CH : Fml 0`. The set is infinite, but its definition is short. The schema of separation is a *function* that takes a formula and gives a sentence, and the set contains all its values. In Lean 3 the line reads `theorem independence_of_CH : independent ZFC CH_f`, and these two definitions are in the files `zfc.lean` and `zfc_expanded.lean`.
 
-With the parts that Mathlib has, we could state another theorem: CH holds in some models of ZFC and fails in others. By the completeness theorem (@thm:henk-completeness) this says the same. But then a reader must believe one more theorem before the line says what we want.
+With the parts that Mathlib has, we could state another theorem: CH holds in some models of ZFC and fails in others. By the completeness theorem (@thm:henk-completeness) this says the same, but the reader must know this theorem.
 
 How does one prove that there is no derivation? With soundness. If each rule leads from true formulas to true formulas, then a derivation from $T$ gives a formula that is true wherever $T$ is true (@thm:fnd-soundness). So one structure in which $T$ is true and $\varphi$ is false is enough (@cor:fnd-countermodel). Section 12.5 proves soundness again, with values in a Boolean algebra in place of "true" and "false".
 

@@ -4,7 +4,7 @@ title: A small library in Lean 4
 
 You can check a piece of this volume yourself. This section has four short pieces of Lean 4 about posets, finite functions, Δ-systems and names. Together with the listings in the solutions they form one file. Lean 4 with Mathlib, version 4.36.0, accepted it, and `#print axioms` names only the three usual axioms of Lean for its theorems. After each piece there is a question for you, and @chk:fpax-library collects the four questions.
 
-You can read the pieces without Lean. Look at the statements first. The lines after `by` are commands for the program, and one reads them slowly or not at all.
+You can read the pieces without Lean. Look at the statements first. The lines after `by` are commands for the program.
 
 ## Posets and generic filters
 
@@ -46,7 +46,7 @@ theorem exists_generic {ι : Type*} [Countable ι] (p : P) (D : ι → Set P)
 end Posets
 ```
 
-This is @lem:fpos-rasiowa-sikorski. The family of dense sets has a countable index type `ι`, and `p` is in the filter. The countable model of @cor:fpos-generic-exists enters only through this hypothesis. Mathlib has the lemma in the language of ideals, where larger elements know more, so the proof turns the order around with `toDual`.
+This is @lem:fpos-rasiowa-sikorski. The family of dense sets has a countable index type `ι`, and `p` is in the filter. Mathlib has the lemma in the language of ideals, where larger elements know more, so the proof turns the order around with `toDual`.
 
 *Your turn.* Two dense sets need not meet. Prove in Lean that `D ∩ E` is dense if `D` and `E` are dense and `D` is open, that is, closed under stronger conditions.
 
@@ -98,7 +98,7 @@ theorem dense_dom [Nonempty J] (i : I) :
 end Fn
 ```
 
-The definition `add` contains a proof, because a condition does: with one more pair it must still be a function. The four lines with a dot are the four cases, "both pairs new", "one new" twice and "both old". On paper this is the half sentence "since $i \notin \operatorname{dom}(p)$". The last theorem is the density of @prop:fpos-generic-function. If $I$ is countable, then `exists_generic` gives a filter that meets all these sets, so its union is a function from all of $I$ to $J$.
+The definition `add` contains a proof, because with one more pair the condition must still be a function. The four lines with a dot are the four cases. On paper this is the half sentence "since $i \notin \operatorname{dom}(p)$". The last theorem is the density of @prop:fpos-generic-function. If $I$ is countable, then `exists_generic` gives a filter that meets all these sets, so its union is a function from all of $I$ to $J$.
 
 *Your turn.* Let $I$ be infinite, let $J$ have two elements, and let $g: I \to J$ be a function. Prove that the conditions that differ from $g$ at some place are dense.
 
@@ -118,13 +118,13 @@ Here is the start of case 2 in Lean. The hypothesis `h` says that each point is 
           fun s => Set.subset_sUnion_of_mem⟩
 ```
 
-On paper one writes "by Zorn's lemma". Here the union of a chain appears, with its two properties: it is a subfamily of `F`, and its members are pairwise disjoint.
+On paper one writes "by Zorn's lemma". Here one must show that the union of a chain is a subfamily of `F` with pairwise disjoint members.
 
 *Your turn.* Use `delta_system` to show that an uncountable family of finite sets has three different members $A, B, C$ with $A \cap B = A \cap C$.
 
 ## Names and their values
 
-The last piece computes. A name has finitely many entries, and `G` tells which conditions are in the filter.
+A name has finitely many entries here, and `G` tells which conditions are in the filter.
 
 ```lean
 /-- A name with finitely many entries `(name i, cond i)`. -/
@@ -143,30 +143,19 @@ def same (G : P → Bool) : Name P → Name P → Bool
     decide ((∀ i, G (p i) → ∃ j, G (q j) ∧ (s i).same G (t j)) ∧
       ∀ j, G (q j) → ∃ i, G (p i) ∧ (s i).same G (t j))
 
-theorem same_iff (G : P → Bool) : ∀ σ τ : Name P, σ.same G τ ↔ σ.value G = τ.value G
-  | mk _ s p, mk _ t q => by
-    simp only [same, value, decide_eq_true_eq, same_iff G (s _) (t _)]
-    constructor
-    · rintro ⟨h₁, h₂⟩
-      ext z
-      simp only [ZFSet.mem_range, Subtype.exists]
-      constructor
-      · rintro ⟨i, hi, rfl⟩
-        obtain ⟨j, hj, e⟩ := h₁ i hi
-        exact ⟨j, hj, e.symm⟩
-      · rintro ⟨j, hj, rfl⟩
-        obtain ⟨i, hi, e⟩ := h₂ j hj
-        exact ⟨i, hi, e⟩
-    · intro h
-      simp only [ZFSet.ext_iff, ZFSet.mem_range, Subtype.exists] at h
-      refine ⟨fun i hi => ?_, fun j hj => ?_⟩
-      · obtain ⟨j, hj, e⟩ := (h _).1 ⟨i, hi, fun _ => .rfl⟩
-        exact ⟨j, hj, ZFSet.ext fun z => (e z).symm⟩
-      · obtain ⟨i, hi, e⟩ := (h _).2 ⟨j, hj, fun _ => .rfl⟩
-        exact ⟨i, hi, ZFSet.ext e⟩
-
 end Name
+```
 
+The definition `value` is that of @def:fnam-value, and its result is a set of Section 12.2. Such a set cannot be printed. The function `same` gives `true` or `false`, and this theorem says that its answer is right. The proof, by induction on both names, is in the solutions.
+
+```lean
+theorem Name.same_iff {P : Type} (G : P → Bool) :
+    ∀ σ τ : Name P, σ.same G τ ↔ σ.value G = τ.value G
+```
+
+So we can prove an equation between sets by a calculation.
+
+```lean
 inductive Cond
   | one | a | b
 
@@ -182,7 +171,7 @@ example : (ofConds ![.a, .b]).value Ga = (ofConds ![.one]).value Ga :=
   (Name.same_iff _ _ _).1 (by decide)
 ```
 
-The definition `value` is that of @def:fnam-value, and its result is a set of Section 12.2. Such a set cannot be printed. The function `same` gives `true` or `false`, and `same_iff` proves that its answer is right. So the last lines prove an equation between sets by a calculation. The poset is that of Section 5.1, the filter contains the conditions $\mathbb{1}$ and $a$, and the names are $\{(\emptyset, a), (\emptyset, b)\}$ and $\{(\emptyset, \mathbb{1})\}$.
+The poset is that of Section 5.1, the filter contains the conditions $\mathbb{1}$ and $a$, and the names are $\{(\emptyset, a), (\emptyset, b)\}$ and $\{(\emptyset, \mathbb{1})\}$.
 
 *Your turn.* Write a function `isIn` for $\sigma \in \tau$, and prove that it is right.
 
