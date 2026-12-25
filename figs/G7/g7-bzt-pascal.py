@@ -17,8 +17,9 @@ assert abs(np.linalg.det([hom(p) for p in R])) < 1e-12
 assert all((p[0] / A)**2 + (p[1] / B)**2 < 0.95 for p in R)
 assert min(np.hypot(*(R[i] - R[j])) for i in range(3) for j in range(i)) > 0.4
 
-ALT = ("An ellipse with six points q_1 to q_6 that are joined in this order by a closed path of six segments. The path "
-       "crosses itself. The three points r_1, r_2, r_3 where opposite sides cross lie on a dashed line inside the ellipse.")
+ALT = ("An ellipse with six points q_1 to q_6 that are joined in this order by a closed path of six segments. The "
+       "path crosses itself. The three points r_1, r_2, r_3 where opposite sides cross lie inside the ellipse, on a "
+       "dashed line that goes on beyond it.")
 
 
 @figure("g7-bzt-pascal", size=(FULL * 0.68, 2.35), alt=ALT)

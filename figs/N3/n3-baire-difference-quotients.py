@@ -64,10 +64,10 @@ n = len(KS) - 4
 mx, my = sum(KS[4:]) / n, sum(math.log2(q) for q in QW[4:]) / n
 fit = sum((k - mx) * (math.log2(q) - my) for k, q in zip(KS[4:], QW[4:])) / sum((k - mx) ** 2 for k in KS[4:])
 assert 0.34 < fit < 0.39
-ALT = ("Axes with k from 0 to 40 and log2 of the largest difference quotient from 0 to 18. The top row of dots, "
-       "for Weierstrass's function, climbs from about 4 to about 17, close to a dashed line of slope 0.369. A "
-       "middle row, for Takagi's function at 0, rises slowly from 0 to about 5.4 like a logarithm. The bottom row, "
-       "for Takagi's function near 1/3, stays flat below 1.")
+ALT = ("Axes with k from 0 to 40 and log2 of the largest difference quotient from 0 to 18. The top row of dots, for "
+       "Weierstrass's function, climbs from about 1.5 to about 17, close to a dashed line of slope 0.369. A middle "
+       "row, for Takagi's function at 0, rises slowly from 0 to about 5.4 like a logarithm. The bottom row, for "
+       "Takagi's function near 1/3, stays flat below 1.")
 
 
 @figure("n3-baire-difference-quotients", size=(FULL * 0.75, 2.4), aspect="auto", alt=ALT)

@@ -37,7 +37,7 @@ If some $\bar c_s < 0$, then @eq:lpsx-cost-identity says that the cost falls whe
 $$ x'_B = x_B - \theta d , \qquad x'_s = \theta , \qquad \langle c, x' \rangle = \langle c, x \rangle + \theta \, \bar c_s . $$ {#eq:lpsx-edge}
 They stay in $P$ as long as $x_B - \theta d \ge 0$. Geometrically, the points with $\theta \ge 0$ form a ray from $x$ along which all the constraints $x_j = 0$, $j \in N$, $j \ne s$, stay active. These are $n - m - 1$ independent constraints, so the ray follows an edge of $P$ when $x$ is a vertex with exactly $n - m$ zero entries.
 
-::: proposition prop:lpsx-ratio-test (Ratio test)
+::: proposition prop:lpsx-ratio-test (Ratio test) {lean="none: the proof that the new list is a feasible basis needs long matrix algebra that Mathlib does not have"}
 Let $B$ be a feasible basis, let $\bar c_s < 0$, and let $d = A_B^{-1} A_s$ have a positive entry. Let
 $$ \theta^* = \min \Big\{ \frac{x_{B(i)}}{d_i} : d_i > 0 \Big\} , $$ {#eq:lpsx-ratio}
 and let $r$ be an index where the minimum is attained. Then the list $B'$ that has $s$ in place of $B(r)$ is a feasible basis. Its basic solution is the point @eq:lpsx-edge with $\theta = \theta^*$, and its cost is $\langle c, x \rangle + \theta^* \bar c_s$, which is lower than $\langle c, x \rangle$ if $\theta^* > 0$.
@@ -71,7 +71,7 @@ Row $i$ of the top part belongs to the basic variable $x_{B(i)}$, and its last e
 
 The column $j$ of the top part is $A_B^{-1} A_j$, so the column $s$ is the vector $d$ of the ratio test, and the basic columns form an identity matrix. A pivot on the entry $(r, s)$ is one step of Gauss-Jordan elimination. It divides row $r$ by $d_r$ and subtracts multiples of it from the other rows, the bottom row included, to make the other entries of column $s$ zero.
 
-::: proposition prop:lpsx-pivot (A pivot gives the next tableau)
+::: proposition prop:lpsx-pivot (A pivot gives the next tableau) {lean="none: the proof that the pivot gives the new tableau needs long row operation algebra"}
 Let $B'$ be the basis of @prop:lpsx-ratio-test. The pivot on the entry $(r, s)$ turns the tableau of $B$ into the tableau of $B'$.
 :::
 
@@ -81,7 +81,7 @@ The row operations multiply the top part on the left by an invertible matrix $E$
 
 The rule for the choice of $s$ is called a pivot rule. Dantzig's rule takes the column with the most negative reduced cost. It is the rule of steepest descent per unit of $x_s$. Bland's rule of @sec:lpsx-degeneracy takes the first column with a negative reduced cost.
 
-::: algorithm alg:lpsx-tableau (The tableau simplex method)
+::: algorithm alg:lpsx-tableau (The tableau simplex method) {lean="none: Mathlib has no simplex method, and a Lean version with a proof of correctness would be long"}
 Input: the tableau of a feasible basis $B$, and a pivot rule.
 1. if $\bar c_j \ge 0$ for all $j$: stop, $x$ is optimal
 2. choose $s$ with $\bar c_s < 0$ by the pivot rule
@@ -170,7 +170,7 @@ The simplex method on the cut cube, from the origin to the maximum of $x + 2y + 
 
 Each pivot with $\theta^* > 0$ lowers the cost. If $\theta^* = 0$, the basis changes but the point stays. This can only happen when some basic variable is $0$.
 
-::: theorem thm:lpsx-simplex-finite (The simplex method ends)
+::: theorem thm:lpsx-simplex-finite (The simplex method ends) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 Suppose that every basic feasible solution of @eq:lpsx-standard has $x_B > 0$. Then @alg:lpsx-tableau, with any pivot rule, stops after finitely many pivots, either with an optimal basic feasible solution or with a column that proves $p^* = -\infty$.
 :::
 

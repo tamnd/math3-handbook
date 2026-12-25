@@ -32,8 +32,8 @@ xs = np.linspace(-3, 3, 121)
 curve = [(x, phi(x)) for x in xs]
 
 ALT = ("A bell-shaped curve with its top at (0, 1.26) above the x-axis. At the point (1, 1) a tangent line with "
-       "slope minus one half, a small slope triangle under it, and an arrow, the gradient, pointing up and to the "
-       "right, at a right angle to the tangent.")
+       "slope minus one half, a small dashed slope triangle above it, and an arrow, the gradient, pointing up and to "
+       "the right, at a right angle to the tangent.")
 
 
 @figure("n2-implicit-slope", size=(3.6, 2.3), alt=ALT)

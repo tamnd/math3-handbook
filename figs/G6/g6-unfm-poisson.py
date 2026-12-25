@@ -73,10 +73,11 @@ def level(c):
     return pts
 
 
-ALT = ("Two panels. (a) A graph over the real axis. The solid curve is a rounded bowl between -1 and 1, with the value 2 over "
-       "pi at 0, and goes on as the lines of the absolute value outside. The dashed lines of the absolute value reach down "
-       "to 0. (b) The unit circle with level lines. Outside the circle they are vertical. Inside, the lines with small "
-       "values bend to the vertical axis and join there, and the lines with large values bend a little inwards.")
+ALT = ("Two panels. (a) A graph over the real axis. The solid curve is a rounded bowl between -1 and 1, with the "
+       "value 2 over pi at 0, and goes on as the lines of the absolute value outside. The dashed lines of the "
+       "absolute value reach down to 0. (b) The unit circle with level lines. Outside the circle they are vertical. "
+       "Inside, the lines with small values bend to the vertical axis and join there. One pair of lines crosses at "
+       "the centre, and the lines with large values bend a little inwards.")
 
 
 @figure("g6-unfm-poisson", size=(FULL * 0.95, 1.95), panels=2, share=False, alt=ALT)

@@ -22,10 +22,10 @@ ALT = ("(a) Five bars from 0 with lengths 1/2, 3/4, 7/8, 15/16 and 31/32, labell
        "later and going on. Below: mu(An) = infinity, intersection empty.")
 
 
-OPTS = dict(size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", ratios=(1.1, 1.0), alt=ALT)
+OPTS = dict(size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", ratios=(1.1, 1.0))
 
 
-@figure("n6-salg-continuity", **OPTS)
+@figure("n6-salg-continuity", alt=ALT, **OPTS)
 def continuity(a, b):
     for i, r in enumerate(LEFT):
         y = -H * i

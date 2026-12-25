@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.58pt" height="155.15pt" viewBox="0 0 335.58 155.15">
 <!-- figure n7-gelf-disc from figs/N7/n7-gelf-disc.py, function disc; fig:gelf-disc -->
-<metadata id="m3-figure">{"name": "n7-gelf-disc", "source": "figs/N7/n7-gelf-disc.py", "function": "disc", "labels": ["fig:gelf-disc"], "sha256": "3ec951e78f4633b3f5c93f6eb23cc36d1155d258f4269ec0d498c42c8b42835e", "alt": "Two panels in the complex plane. Left: four circles about 0 with the radii 1/4, 1/2, 3/4 and 1, inside the shaded closed disc. Right: their images under w + 0.4 w^2: four nested closed curves about 0, the outer one drawn darker, a bean shape with a dent on the left at -0.6, reaching from about -0.71 to 1.4, with the region inside it shaded. The origin is marked on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "n7-gelf-disc", "source": "figs/N7/n7-gelf-disc.py", "function": "disc", "labels": ["fig:gelf-disc"], "sha256": "1d62027db501f12545977c500e70856988b5aaa4202b0899a738b6d9709e0519", "alt": "Two panels in the complex plane. Left: four circles about 0 with the radii 1/4, 1/2, 3/4 and 1, inside the shaded closed disc. Right: their images under w + 0.4 w^2: four nested closed curves about 0, the outer one drawn thicker and in another colour, a bean shape with a dent on the left at -0.6, reaching from about -0.71 to 1.4, with the region inside it shaded. The origin is marked on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

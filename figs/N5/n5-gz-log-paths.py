@@ -28,8 +28,9 @@ assert abs(continue_log(UP) - 1j * math.pi) < 1e-12
 assert abs(continue_log(DOWN) + 1j * math.pi) < 1e-12
 assert abs(continue_log(UP) - continue_log(DOWN) - 2j * math.pi) < 1e-12
 
-ALT = ("The unit circle split into two halves. The upper half runs from 1 to -1 and is labelled log(-1) = i pi; the "
-       "lower half, dashed, runs from 1 to -1 and is labelled log(-1) = -i pi. The point 0 is a hollow dot.")
+ALT = ("The unit circle split into two halves. The upper half runs from 1 to -1 and is labelled i pi, a value of "
+       "log(-1); the lower half, dashed, runs from 1 to -1 and is labelled -i pi, another value. The point 0 is a "
+       "hollow dot.")
 
 
 @figure("n5-gz-log-paths", size=(FULL * 0.42, 1.75), aspect="equal", alt=ALT)

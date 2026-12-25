@@ -84,9 +84,10 @@ for f, cs in ((Q1, C1), (Q2, C2)):
             for x, y in line:
                 assert abs(f(x, y) - c) < 0.01
 
-ALT = ("Three square panels of level curves around the origin. Left: nested ellipses tilted along the line y = -x. "
-       "Middle: hyperbolas in four families, separated by two crossing lines through the origin. Right: parallel "
-       "straight lines in the direction of y = -x, with the middle one through the origin.")
+ALT = ("Three square panels of level curves around the origin, for the positive definite, the indefinite and the "
+       "semidefinite case. Left: nested ellipses tilted along the line y = -x. Middle: hyperbolas in four families, "
+       "separated by two crossing lines through the origin. Right: parallel straight lines in the direction of y = "
+       "-x, with the middle one through the origin.")
 
 
 def frame(c):

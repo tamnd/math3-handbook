@@ -1,7 +1,7 @@
 ---
 title: "Liên hợp lồi"
 source: content/C4-optimization/02-convex-functions/06-cvxf-conjugate.md
-source_hash: "edb9299f"
+source_hash: "2da6d3dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Cho $f$ lồi và chính thường, và cho $x \in \operatorname{dom} f$. Khi đ
 
 Liên hợp của $f^*$ là *song liên hợp* $f^{**}$. Theo @eq:cvxf-fenchel-young, $\langle x, y \rangle - f^*(y) \le f(x)$ với mọi $y$, nên $f^{**} \le f$. Khi có một hàm afin nào đó nằm dưới $f$, hàm $f^{**}$ là cận trên đúng của mọi hàm afin như vậy. Với hàm giếng đôi của @fig:cvxf-conjugate (b), nó là bao lồi của hàm, tức hàm lồi lớn nhất nằm dưới $f$. Trên $[-1, 1]$ hàm giếng đôi nằm phía trên $0$, và đường nằm ngang $0$ là hàm afin tốt nhất nằm dưới $f$ ở đó. Một hàm là *đóng* khi trên đồ thị của nó là một tập đóng. Định lý Fenchel và Moreau nói rằng tính lồi và tính đóng chính là những gì $f^{**} = f$ cần.
 
-::: theorem thm:cvxf-biconjugate (Fenchel-Moreau)
+::: theorem thm:cvxf-biconjugate (Fenchel-Moreau) {lean="none: Mathlib chỉ viết một hàm lồi đóng thành cận trên đúng của các ánh xạ afin khi miền của nó là đóng, nên dạng tổng quát cần thêm công sức"}
 Cho $f$ chính thường, lồi và đóng. Khi đó $f^{**} = f$.
 :::
 

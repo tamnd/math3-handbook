@@ -28,8 +28,9 @@ for n in (5, 10):
     assert all(abs(D(n, t)) <= 1 / abs(math.sin(t / 2)) + 1e-12 for t in MID)
 
 ALT = ("On the interval from -pi to pi, two Dirichlet kernels. D_10 has a tall peak of height 21 at 0 and D_5 a peak "
-       "of height 11; away from 0 both oscillate above and below the axis. Two dashed curves, plus and minus "
-       "1/sin(t/2), enclose the oscillations and do not shrink.")
+       "of height 11; away from 0 both oscillate above and below the axis. Two thin dashed curves, plus and minus "
+       "1/|sin(t/2)|, enclose the oscillations of both kernels; they fall from large values near 0 to the size 1 at "
+       "the ends.")
 
 
 @figure("n8-fejr-dirichlet", size=(FULL * 0.95, 2.4), aspect="auto", alt=ALT)

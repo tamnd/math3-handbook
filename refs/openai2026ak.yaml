@@ -1,0 +1,11 @@
+key: openai2026ak
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The abc conjecture
+series: Preprint of December 11, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+open: true
+note: Claims an explicit upper bound for c/rad(abc)^(1+ε) for each real ε > 0, and the abc conjecture over every fixed number field. Not refereed.

@@ -14,7 +14,7 @@ When $\mathcal{G}$ is convex, the supporting hyperplane theorem puts a line thro
 
 ## The theorem
 
-::: theorem thm:ldual-strong-duality (Strong duality for convex problems)
+::: theorem thm:ldual-strong-duality (Strong duality for convex problems) {lean="none: Mathlib has no strong duality theorem for convex programs"}
 Let $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ be convex, let the equality constraints be $Ax = b$ for a $p \times n$ matrix $A$, and let some $\bar x$ with $A \bar x = b$ have $g_i(\bar x) < 0$ for all $i$. If $p^*$ is finite, then $d^* = p^*$, and the dual problem has an optimal pair.
 :::
 

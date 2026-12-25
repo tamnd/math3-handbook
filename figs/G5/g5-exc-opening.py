@@ -72,9 +72,14 @@ def split(c, pts, color, width, back_dash="dashed"):
 
 @figure("g5-exc-opening", size=(HALF * 1.25, 2.5), alt=ALT)
 def plot(c):
-    lower = [screen(lat(-C, t)) for t in np.linspace(math.pi, 2 * math.pi, 80)]
-    upper = [screen(lat(C, t)) for t in np.linspace(2 * math.pi, math.pi, 80)]
-    c.path(lower + upper, color=None, fill=tint("accent", 0.82), closed=True)
+    # the visible part of the band: two latitude arcs, joined by the outline from height -C to height C
+    s = math.asin(math.tan(E) * C / math.sqrt(1 - C * C))
+    d = math.asin(C / math.cos(E))
+    lower = [screen(lat(-C, t)) for t in np.linspace(math.pi + s, 2 * math.pi - s, 80)]
+    upper = [screen(lat(C, t)) for t in np.linspace(2 * math.pi + s, math.pi - s, 80)]
+    right = [np.array([math.cos(t), math.sin(t)]) for t in np.linspace(-d, d, 40)]
+    left = [np.array([math.cos(t), math.sin(t)]) for t in np.linspace(math.pi - d, math.pi + d, 40)]
+    c.path(lower + right + upper + left, color=None, fill=tint("accent", 0.82), closed=True)
     c.circle((0, 0), 1.0, color="ink", width=0.9)
     split(c, [lat(C, t) for t in T], "ink", 0.8)
     split(c, [lat(-C, t) for t in T], "ink", 0.8)

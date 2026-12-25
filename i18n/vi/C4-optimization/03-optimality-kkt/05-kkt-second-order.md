@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện bậc hai"
 source: content/C4-optimization/03-optimality-kkt/05-kkt-second-order.md
-source_hash: "abd1f3d1"
+source_hash: "ab343136"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \mathcal{C}(x^*, \lambda^*) = \{ d \in \mathcal{F}(x^*) : \langle \nabla g_i(
 
 Theo phép tính ở trên, $\mathcal{C}(x^*, \lambda^*)$ là tập các $d \in \mathcal{F}(x^*)$ với $\langle \nabla f(x^*), d \rangle = 0$. Một ràng buộc tích cực với $\lambda^*_i > 0$ phải vẫn tích cực dọc theo một hướng tới hạn. Một ràng buộc tích cực với $\lambda^*_i = 0$ chỉ cần vẫn được thỏa mãn.
 
-::: theorem thm:kkt-second-order (Điều kiện bậc hai)
+::: theorem thm:kkt-second-order (Điều kiện bậc hai) {lean="none: Mathlib không có điều kiện cấp hai cho bài toán có ràng buộc"}
 Cho $x^*$ là một điểm KKT với các nhân tử $(\lambda^*, \nu^*)$, và cho $H = \nabla^2_{xx} \mathcal{L}(x^*, \lambda^*, \nu^*)$ là ma trận Hesse theo $x$ của hàm Lagrange.
 
 1. Nếu $x^*$ là một điểm cực tiểu địa phương và LICQ đúng tại $x^*$, thì $d^{\mathsf T} H d \ge 0$ với mọi $d \in \mathcal{C}(x^*, \lambda^*)$.

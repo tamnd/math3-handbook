@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.34pt" height="121.69pt" viewBox="0 0 383.34 121.69">
 <!-- figure g12-mahl-count from figs/G12/g12-mahl-count.py, function picture; fig:mahl-count -->
-<metadata id="m3-figure">{"name": "g12-mahl-count", "source": "figs/G12/g12-mahl-count.py", "function": "picture", "labels": ["fig:mahl-count"], "sha256": "751d0d06066bb968139a0c6bd7cf04ace2c5a8375f3e5f8d873d1a99aec70e6c", "alt": "Three histograms. For the disk around the origin only even numbers occur, most often 2 and 4. For the half disk the numbers from 1 to 8 occur, and for the other disk the numbers from 0 to 8. A dashed line at 3.04 marks the mean in each panel."}</metadata>
+<metadata id="m3-figure">{"name": "g12-mahl-count", "source": "figs/G12/g12-mahl-count.py", "function": "picture", "labels": ["fig:mahl-count"], "sha256": "1462f055990f3c584d996eecf8c121f78f0017624c346ecbfddb507211525a36", "alt": "Three histograms. For the disk around the origin there are bars only at 2, 4 and 6, and the highest is at 2. For the half disk there are bars from 1 to 5, and for the other disk bars from 0 to 6. In both the highest bar is at 4. A dashed line at 3.04 marks the mean in each panel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

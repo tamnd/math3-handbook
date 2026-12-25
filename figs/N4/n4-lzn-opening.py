@@ -52,12 +52,12 @@ UNST_ALL = UNST + [rk4(field, np.array([-math.pi, 0.0]) + s * 1e-4 * VU, 0.0, 40
 STARTS = [(-4.4, 2.0), (-4.4, 1.2), (4.4, -2.0), (4.4, -1.2), (-1.2, 2.6), (1.2, -2.6), (-0.5, 0.0)]
 ORBITS = [rk4(field, np.array(p), 0.0, 30.0, 3000)[1] for p in STARTS]
 
-ALT = ("Three panels. Left, a wide picture of the plane of x1 and x2: curves spiral into the point (0, 0) or into the "
-       "edge points near (plus or minus 2 pi, 0). Through the points (minus pi, 0) and (pi, 0), drawn as open circles, "
-       "run accent curves that come in from the upper left and lower right, and dashed accent curves that leave and "
-       "spiral into the neighbouring rest points. Middle, a small square with curves that spiral into its centre. "
-       "Right, a small square with two straight accent lines through the centre and hyperbola-like curves between "
-       "them.")
+ALT = ("Three panels. Left, a wide picture of the plane of x1 and x2: most curves spiral into the point (0, 0), and "
+       "a few near the left and right edges leave the picture. Through the points (minus pi, 0) and (pi, 0), drawn "
+       "as open circles, run accent curves that come in from the upper left and lower right, and dashed accent "
+       "curves that leave: one branch of each spirals into (0, 0), the other runs out of the picture. Middle, a "
+       "small square with curves that spiral into its centre. Right, a small square with two straight accent lines "
+       "through the centre and hyperbola-like curves between them.")
 H_IN = 2.0
 
 

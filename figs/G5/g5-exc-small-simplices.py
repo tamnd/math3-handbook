@@ -84,12 +84,10 @@ def frame(c):
 @figure("g5-exc-small-simplices", size=(FULL, 2.1), panels=2, alt=ALT)
 def plot(a, b):
     frame(a)
-    a.polygon(image(T0), fill=tint("accent", 0.15), color="accent", width=1.0)
+    a.polygon(image(T0), fill=tint("accent", 0.85), color="accent", width=1.0)
     a.label(tuple(sigma(np.array([0.0, 0.55]))), "\\sigma", pos="center")
-    a.label(((X0 + X1) / 2, Y0 - 0.15), "(a)", pos="below", math=False)
     frame(b)
     for t, s in zip(SD2, SIDES):
-        fill = tint("accent", 0.3) if s == "U" else tint("ink", 0.12)
+        fill = tint("accent", 0.7) if s == "U" else tint("ink", 0.88)
         b.polygon(image(t, 6), fill=fill, color="accent", width=0.4)
     b.polygon(image(T0), color="accent", width=1.0)
-    b.label(((X0 + X1) / 2, Y0 - 0.15), "(b)", pos="below", math=False)

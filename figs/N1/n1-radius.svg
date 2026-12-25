@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.19pt" height="99.78pt" viewBox="0 0 316.19 99.78">
 <!-- figure n1-radius from figs/N1/n1-radius.py, function radius; fig:ps-radius -->
-<metadata id="m3-figure">{"name": "n1-radius", "source": "figs/N1/n1-radius.py", "function": "radius", "labels": ["fig:ps-radius"], "sha256": "c7511b0f65d0521491b4521f6e0923a0bbc0e6c74235f907b2aab0e7b9f50fc0", "alt": "Four horizontal number lines from -2 to 2, one for each series, labelled on the left. On each line the part between -1 and 1 is thick. At -1 and 1 there are small circles: on the first line both are open, on the second the circle at -1 is filled, on the third the circle at 1 is filled, and on the fourth both are filled."}</metadata>
+<metadata id="m3-figure">{"name": "n1-radius", "source": "figs/N1/n1-radius.py", "function": "radius", "labels": ["fig:ps-radius"], "sha256": "586d3198ef7aa2bd4c0ebfcd04a01ef73a52eec9ee0a82d1778cf8d1ed676842", "alt": "Four horizontal number lines from -2 to 2, one for each of the series with the terms x^n, x^n/n, (-1)^(n+1) x^n/n and x^n/n^2, from top to bottom. On each line the part between -1 and 1 is thick. At -1 and 1 there are small circles: on the first line both are open, on the second the circle at -1 is filled, on the third the circle at 1 is filled, and on the fourth both are filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

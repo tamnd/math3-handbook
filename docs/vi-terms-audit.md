@@ -4343,6 +4343,10 @@ Terms that the plan homes, by chapter:
 | 11 | regular homotopy; Whitney-Graustein theorem; Smale-Hirsch theorem | đồng luân chính quy; định lý Whitney-Graustein; định lý Smale-Hirsch |
 | 11 | formal immersion; partial differential relation; h-principle | phép dìm hình thức; quan hệ đạo hàm riêng; nguyên lý h |
 | 11 | ample relation; convex integration; sphere eversion | quan hệ dồi dào; tích phân lồi, as in G3; phép lộn mặt cầu |
+| 11 | formal solution; holonomic; base map; short map, strictly short map | nghiệm hình thức; holonomic; ánh xạ nền; ánh xạ rút ngắn, ánh xạ rút ngắn ngặt |
+| 11 | weak homotopy equivalence; convex hull; density of a loop | tương đương đồng luân yếu; bao lồi; mật độ của vòng |
+| 11 | closed polygon; base point; quadruple point; singular value | đường gấp khúc đóng; điểm gốc; điểm bội bốn; giá trị kỳ dị |
+| 11 | Boy's surface; surface of revolution; stage; unwinding | mặt Boy; mặt tròn xoay; giai đoạn; tháo xoắn |
 
 Words of the running text:
 
@@ -4737,6 +4741,9 @@ Words of the running text:
 | complete embedding; reduction; separative quotient; join; meet | phép nhúng đầy đủ; thu gọn; thương phân tách; cận trên nhỏ nhất; cận dưới lớn nhất |
 | piece (of a set to be built); demand; to collapse a cardinal | mẩu; yêu cầu; làm sụp bản số |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
+| sunflower; petal; root (of a Δ-system) | hoa hướng dương; cánh hoa; lõi |
+| support of a name; thin tree; random real | giá của tên; cây mảnh; số thực ngẫu nhiên |
+| to dominate (a function); meagre set | trội hơn; tập gầy |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
@@ -4895,6 +4902,11 @@ Words that need a choice:
 | circuit of constant depth; polynomial size | mạch có độ sâu hằng số; kích thước đa thức |
 | stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
 | milestone (of the volume); oracle world | cột mốc; thế giới có lời sấm |
+| the clock runs out; description (of a machine) | đồng hồ hết giờ; mô tả |
+| track (of a tape); round; stage; schedule | rãnh; vòng; giai đoạn; thời gian biểu |
+| zone; block; full, empty, free; excess; carry | vùng; khối; đầy, rỗng, còn trống; độ dư; phép nhớ |
+| path (of a nondeterministic run); tree of runs; choice word | nhánh; cây các lần chạy; từ lựa chọn |
+| crossing sequence; border (between two cells) | dãy vượt qua; ranh giới |
 
 Terms that the plan homes, by chapter:
 

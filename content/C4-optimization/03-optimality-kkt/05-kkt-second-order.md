@@ -17,7 +17,7 @@ $$ \mathcal{C}(x^*, \lambda^*) = \{ d \in \mathcal{F}(x^*) : \langle \nabla g_i(
 
 By the computation above, $\mathcal{C}(x^*, \lambda^*)$ is the set of the $d \in \mathcal{F}(x^*)$ with $\langle \nabla f(x^*), d \rangle = 0$. An active constraint with $\lambda^*_i > 0$ must stay active along a critical direction. An active constraint with $\lambda^*_i = 0$ only has to stay satisfied.
 
-::: theorem thm:kkt-second-order (Conditions of the second order)
+::: theorem thm:kkt-second-order (Conditions of the second order) {lean="none: Mathlib has no second order conditions for constrained problems"}
 Let $x^*$ be a KKT point with the multipliers $(\lambda^*, \nu^*)$, and let $H = \nabla^2_{xx} \mathcal{L}(x^*, \lambda^*, \nu^*)$ be the Hessian of the Lagrange function in $x$.
 
 1. If $x^*$ is a local minimizer and LICQ holds at $x^*$, then $d^{\mathsf T} H d \ge 0$ for all $d \in \mathcal{C}(x^*, \lambda^*)$.

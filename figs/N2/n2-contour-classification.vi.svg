@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.97pt" height="129.85pt" viewBox="0 0 375.97 129.85">
 <!-- figure n2-contour-classification from figs/N2/n2-contour-classification.py, function contour_classification; fig:ext-contour-classification -->
-<metadata id="m3-figure">{"name": "n2-contour-classification", "source": "figs/N2/n2-contour-classification.py", "function": "contour_classification", "labels": ["fig:ext-contour-classification"], "sha256": "4206355548c2bddbb1a8c4c8774ee71fe3a71b61d1d54390df1a56365e4de77c", "alt": "Three square panels of level curves around the origin. Left: nested ellipses tilted along the line y = -x. Middle: hyperbolas in four families, separated by two crossing lines through the origin. Right: parallel straight lines in the direction of y = -x, with the middle one through the origin."}</metadata>
+<metadata id="m3-figure">{"name": "n2-contour-classification", "source": "figs/N2/n2-contour-classification.py", "function": "contour_classification", "labels": ["fig:ext-contour-classification"], "sha256": "097d6d80f9b21bfd345b4c598d24913575320b0bab8aded3e23b5dcd3b884fc9", "alt": "Three square panels of level curves around the origin, for the positive definite, the indefinite and the semidefinite case. Left: nested ellipses tilted along the line y = -x. Middle: hyperbolas in four families, separated by two crossing lines through the origin. Right: parallel straight lines in the direction of y = -x, with the middle one through the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Khởi động lại và cái giá của tăng tốc"
 source: content/C4-optimization/07-acceleration/05-nest-restart.md
-source_hash: "c367ff8d"
+source_hash: "bb9e8b1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một động lượng lớn có ích khi ở xa điểm cực tiểu và có h�
 **Khởi động lại thích nghi** theo giá trị hàm là thay đổi sau đây của @alg:nest-agd, do O'Donoghue và Candès đưa ra [@odonoghue2015]. Nếu một bước cho $f(x_{k+1}) > f(x_k)$, phương pháp giữ $x_{k+1}$, đặt $t = 1$ và $y_{k+1} = x_{k+1}$, rồi tiếp tục.
 :::
 
-::: algorithm alg:nest-restart (Phương pháp Nesterov với khởi động lại thích nghi)
+::: algorithm alg:nest-restart (Phương pháp Nesterov với khởi động lại thích nghi) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, hằng số $L$, một điểm xuất phát $x_0$ và một số bước $n$.
 1. đặt $x = y = x_0$ và $t = 1$; ghi lại $f(x)$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -68,7 +68,7 @@ O'Donoghue và Candès cũng khởi động lại khi $\langle \nabla f(y_k), x_
 
 O'Donoghue và Candès phân tích khởi động lại thích nghi trên các hàm bậc hai. Khởi động lại sau những khoảng cố định có một chứng minh ngắn cho tốc độ tuyến tính.
 
-::: proposition prop:nest-restart-linear (Khởi động lại cố định)
+::: proposition prop:nest-restart-linear (Khởi động lại cố định) {lean="none: chứng minh cần tốc độ hội tụ của phương pháp tăng tốc, mà Mathlib không có"}
 Cho $f$ là $\mu$-lồi mạnh và L-trơn với điểm cực tiểu $x^*$, và cho $K \ge 1$ với $K + 1 \ge \sqrt{8 \kappa}$. Chạy @alg:nest-agd trong $K$ bước từ $\hat x_0 = x_0$, và gọi điểm lặp cuối là $\hat x_1$. Khởi động lại từ $\hat x_1$ với $t = 1$ trong $K$ bước nữa, và cứ thế. Khi đó với mỗi $j \ge 0$
 $$ f(\hat x_j) - f^* \le 2^{-j} \big( f(x_0) - f^* \big) . $$ {#eq:nest-restart-linear}
 :::
@@ -91,7 +91,7 @@ Tăng tốc nhạy với sai số trong gradient hơn phương pháp hạ gradie
 
 Khi bước tiến về $0$, phương pháp hạ gradient đi theo dòng gradient $X' = -\nabla f(X)$. Su, Boyd và Candès đã tìm ra giới hạn của phương pháp Nesterov [@su2016].
 
-::: proposition prop:nest-ode (Phương trình vi phân của phương pháp Nesterov)
+::: proposition prop:nest-ode (Phương trình vi phân của phương pháp Nesterov) {lean="none: giới hạn của các bước lặp về nghiệm của một phương trình vi phân không có trong Mathlib"}
 Cho $f$ lồi và L-trơn với một điểm cực tiểu $x^*$. Chạy @alg:nest-agd với bước $s \le 1/L$ thay cho $1/L$. Khi $s \to 0$, các điểm lặp $x_k$ đi theo nghiệm $X(t)$, tại thời điểm $t = k \sqrt{s}$, của
 $$ X'' + \frac{3}{t} X' + \nabla f(X) = 0 , \qquad X(0) = x_0 , \quad X'(0) = 0 . $$ {#eq:nest-ode}
 Với mỗi $t > 0$,

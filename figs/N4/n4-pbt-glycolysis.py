@@ -53,7 +53,8 @@ XS = np.linspace(0.0, 8.3, 400)
 
 ALT = ("A grey pentagon fills most of a square window: its left side is on the vertical axis, its bottom on the "
        "horizontal axis, its top is horizontal, a slanted side goes down to the right, and a short vertical side "
-       "closes it. Two dashed humped curves rise from the lower left. A small accent loop sits near the lower left "
+       "closes it. One dashed curve rises from the origin to a hump and falls again, and another falls from the top "
+       "left corner; both flatten out along the horizontal axis. A small accent loop sits near the lower left "
        "corner; one grey orbit spirals out to it from the equilibrium and another comes in from the middle of the "
        "pentagon.")
 
@@ -70,4 +71,4 @@ def glycolysis(c):
     draw_orbit(c, OUT[::2], BOX, at=0.15, color="muted")
     c.path([tuple(map(float, p)) for p in CYC[::10]], color="accent", width=style.CURVE, closed=True)
     c.point(tuple(PEQ), color="ink", r=1.6)
-    c.label((4.0, 6.4), "K", size="footnotesize", halo=True)
+    c.label((2.6, 3.6), "K", size="footnotesize", halo=True)

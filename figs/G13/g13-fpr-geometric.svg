@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.76pt" height="176.64pt" viewBox="0 0 382.76 176.64">
 <!-- figure g13-fpr-geometric from figs/G13/g13-fpr-geometric.py, function geometric; fig:fpr-geometric -->
-<metadata id="m3-figure">{"name": "g13-fpr-geometric", "source": "figs/G13/g13-fpr-geometric.py", "function": "geometric", "labels": ["fig:fpr-geometric"], "sha256": "ee7ea7592fb4a324d6af637019f5808b9e4da6a3365a5c494d671e600e1f8d98", "alt": "Above, two lines that cross at one point, x + iy = 0 and x - iy = 0. A double arrow with the letter sigma joins a point of one line to a point of the other. Below, one line with one marked point, the origin. Dashed vertical segments join the crossing point to the origin, and the two points that sigma exchanges to one point of the line below."}</metadata>
+<metadata id="m3-figure">{"name": "g13-fpr-geometric", "source": "figs/G13/g13-fpr-geometric.py", "function": "geometric", "labels": ["fig:fpr-geometric"], "sha256": "7f0b89b7aef51582ed8fc7753a54429c7e33c11f4723e98e6769fb678524d327", "alt": "Above, two lines that cross at one point, x + iy = 0 and x - iy = 0. A double arrow with the letter sigma joins a point of one line to a point of the other. Below, one line with two marked points, the origin and one more. Dashed vertical segments join the crossing point to the origin, and the two points that sigma exchanges to one point of the line below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

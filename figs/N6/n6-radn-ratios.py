@@ -32,8 +32,8 @@ def gap(n):
 gaps = [gap(n) for n in (2, 4, 6)]
 assert gaps[0] > gaps[1] > gaps[2] and gaps[2] < 0.16, gaps
 
-ALT = ("Three graphs on [0, 1] of a wave that rises to 1.8 and falls to 0.2. Over it, step functions with 4, 16 and "
-       "64 steps; the steps follow the wave more closely each time.")
+ALT = ("Three graphs on [0, 1] of a wave that rises to 1.8 and falls to 0.2. Over it, step functions on 4, 16 and 64 "
+       "equal cells; the steps follow the wave more closely each time.")
 
 
 @figure("n6-radn-ratios", size=(FULL, 1.8), panels=3, share=False, aspect="auto", alt=ALT)

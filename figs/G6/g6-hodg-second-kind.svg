@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.04pt" height="165.82pt" viewBox="0 0 187.04 165.82">
 <!-- figure g6-hodg-second-kind from figs/G6/g6-hodg-second-kind.py, function plot; fig:hodg-second-kind -->
-<metadata id="m3-figure">{"name": "g6-hodg-second-kind", "source": "figs/G6/g6-hodg-second-kind.py", "function": "plot", "labels": ["fig:hodg-second-kind"], "sha256": "2eb5c1f252bf085a15ecf0c8b6430943ccedecbda9e93eccd2c4fe6b4ed91ea5", "alt": "The unit square with centre p. A dashed vertical line passes through p, and the left and right sides are dashed too. On each side of p closed curves touch the line at p, small ones nearly circles, larger ones flattened by the sides of the square. The right half and the left half are mirror images in two colours."}</metadata>
+<metadata id="m3-figure">{"name": "g6-hodg-second-kind", "source": "figs/G6/g6-hodg-second-kind.py", "function": "plot", "labels": ["fig:hodg-second-kind"], "sha256": "afdf7a459b244eb2cbfedc8d8dee623d37880ed599fddc54479291578892d77e", "alt": "The unit square with centre p. A dashed vertical line passes through p, and the left and right sides are dashed too. On each side of p closed curves touch the line at p, small ones nearly circles, larger ones flattened by the sides of the square. On each side one more curve runs from p to the top and to the bottom of the square, and one runs from the top to the bottom near the outer side. The right half and the left half are mirror images in two colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

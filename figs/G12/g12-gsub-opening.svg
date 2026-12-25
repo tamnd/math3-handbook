@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.32pt" height="173.5pt" viewBox="0 0 354.32 173.5">
 <!-- figure g12-gsub-opening from figs/G12/g12-gsub-opening.py, function opening; fig:gsub-opening -->
-<metadata id="m3-figure">{"name": "g12-gsub-opening", "source": "figs/G12/g12-gsub-opening.py", "function": "opening", "labels": ["fig:gsub-opening"], "sha256": "3c40ed261dd9dac8c62db5b6b3e1ce7d47ee8c1310dcd7263de23baaeedf38be", "alt": "Two squares. The left one has four parallel segments of slope 2/3. The right one is filled with many parallel steep segments. Three points on its left side, near the two lower and upper corners, are marked 5, 29 and 12."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gsub-opening", "source": "figs/G12/g12-gsub-opening.py", "function": "opening", "labels": ["fig:gsub-opening"], "sha256": "32d23f0a9f059fadc6b2df8697bc9eab38511eb9c6f756b934dcb23cc09df9e8", "alt": "Two squares. The left one has four parallel segments of slope 2/3. The right one is filled with many parallel steep segments. Three points on its left side are marked: 29 and 5 near the lower corner, and 12 near the upper corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

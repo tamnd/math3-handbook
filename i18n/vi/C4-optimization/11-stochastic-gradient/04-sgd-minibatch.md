@@ -1,7 +1,7 @@
 ---
 title: "Lô nhỏ và lấy trung bình"
 source: content/C4-optimization/11-stochastic-gradient/04-sgd-minibatch.md
-source_hash: "8f434a28"
+source_hash: "f14624ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ g = \frac1b \sum_{l=1}^b \nabla f_{i_l}(x) . $$ {#eq:sgd-minibatch}
 SGD lô nhỏ là @eq:sgd-step với $g$ thay cho $\nabla f_{i_k}(x_k)$, với một lô nhỏ mới ở mỗi bước.
 :::
 
-::: algorithm alg:sgd-minibatch (SGD lô nhỏ)
+::: algorithm alg:sgd-minibatch (SGD lô nhỏ) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
 Đầu vào: các số hạng $f_1, \dots, f_n$, một điểm xuất phát $x_0$, các bước $\alpha_k$, cỡ lô $b$, một số bước $K$, và lựa chọn lấy mẫu có hay không hoàn lại.
 1. đặt $x = x_0$
 2. với $k = 0, 1, \dots, K - 1$:
@@ -28,7 +28,7 @@ SGD lô nhỏ là @eq:sgd-step với $g$ thay cho $\nabla f_{i_k}(x_k)$, với m
 
 Hàm `Minibatch` trong `examples/C4/stochastic/` rút các chỉ số không hoàn lại bằng $b$ bước đầu tiên của một phép xáo trộn ngẫu nhiên.
 
-::: proposition prop:sgd-minibatch-variance (Phương sai của một lô nhỏ)
+::: proposition prop:sgd-minibatch-variance (Phương sai của một lô nhỏ) {lean="none: các công thức phương sai cần các tổng trên mọi lô nhỏ có hoàn lại và không hoàn lại, điều dài để chứng minh trong Lean"}
 Gradient lô nhỏ @eq:sgd-minibatch thỏa mãn $\mathbb{E}\, g = \nabla f(x)$ trong cả hai trường hợp. Khi lấy mẫu có hoàn lại,
 $$ \mathbb{E} \lVert g - \nabla f(x) \rVert^2 = \frac{\sigma^2(x)}{b} , $$ {#eq:sgd-minibatch-variance}
 và khi lấy mẫu không hoàn lại, với $b \le n$,
@@ -70,7 +70,7 @@ và $\mathbb{E} x_k \to x^*$ với $0 < \alpha < 2/L$. Các điểm lặp di chu
 $$ \bar x_k = \frac1k \sum_{j=1}^k x_j , \qquad \text{computed as} \quad \bar x_k = \bar x_{k-1} + \frac1k (x_k - \bar x_{k-1}) . $$ {#eq:sgd-average}
 :::
 
-::: algorithm alg:sgd-average (SGD với lấy trung bình các bước lặp)
+::: algorithm alg:sgd-average (SGD với lấy trung bình các bước lặp) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
 Đầu vào: như trong @alg:sgd-basic.
 1. đặt $x = x_0$ và $\bar x = 0$
 2. với $k = 1, \dots, K$:

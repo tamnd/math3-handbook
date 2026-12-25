@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.14pt" height="113.9pt" viewBox="0 0 254.14 113.9">
 <!-- figure n2-implicit-slope from figs/N2/n2-implicit-slope.py, function implicit_slope; fig:inv-implicit-slope -->
-<metadata id="m3-figure">{"name": "n2-implicit-slope", "source": "figs/N2/n2-implicit-slope.py", "function": "implicit_slope", "labels": ["fig:inv-implicit-slope"], "sha256": "80bed311f616ee0fb54d28d852f9292b80e1f06c72d946f68b89386db86738a1", "alt": "A bell-shaped curve with its top at (0, 1.26) above the x-axis. At the point (1, 1) a tangent line with slope minus one half, a small slope triangle under it, and an arrow, the gradient, pointing up and to the right, at a right angle to the tangent."}</metadata>
+<metadata id="m3-figure">{"name": "n2-implicit-slope", "source": "figs/N2/n2-implicit-slope.py", "function": "implicit_slope", "labels": ["fig:inv-implicit-slope"], "sha256": "d13ee375d874b9f33404c8fc72d4bf06d790704324a25706ff57e85363d9ec9c", "alt": "A bell-shaped curve with its top at (0, 1.26) above the x-axis. At the point (1, 1) a tangent line with slope minus one half, a small dashed slope triangle above it, and an arrow, the gradient, pointing up and to the right, at a right angle to the tangent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

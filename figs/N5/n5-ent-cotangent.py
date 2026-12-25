@@ -27,8 +27,8 @@ assert abs(s(1000, 0.5) * 1000 - 1) < 1e-3
 assert abs(s(10 ** 5, 0.25) - math.pi) < 1e-5
 ALT = ("A graph over x from 0 to 2 with vertical asymptotes at 0 and 1. The thick curve pi cot pi x falls from plus "
        "infinity to minus infinity on each interval between the asymptotes and crosses zero at 1/2 and 3/2. Two thin "
-       "curves follow it near the poles and lie above it in the middle, the curve for N = 4 closer than the one for "
-       "N = 1.")
+       "curves lie above it and follow it near 0 and 1, the curve for N = 4 closer than the one for N = 1. The curve "
+       "for N = 1 does not fall near 2 but stays positive.")
 
 
 def halo_axes(c, *args, **kw):

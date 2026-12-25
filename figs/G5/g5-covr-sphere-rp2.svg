@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.47pt" height="139.33pt" viewBox="0 0 271.47 139.33">
 <!-- figure g5-covr-sphere-rp2 from figs/G5/g5-covr-sphere-rp2.py, function plot; fig:covr-sphere-rp2 -->
-<metadata id="m3-figure">{"name": "g5-covr-sphere-rp2", "source": "figs/G5/g5-covr-sphere-rp2.py", "function": "plot", "labels": ["fig:covr-sphere-rp2"], "sha256": "c02cc9a9947af029488fefdd52b3809e40b119425ee65d8b113da3d16ceb4d34", "alt": "Two pictures of a sphere. In the first, three pairs of opposite points, each pair joined by a dashed segment through the centre, and a shaded cap V at the top with a fainter shaded cap -V at the bottom, behind. In the second, a thick half circle runs on the front of the sphere from the north pole x to the south pole -x."}</metadata>
+<metadata id="m3-figure">{"name": "g5-covr-sphere-rp2", "source": "figs/G5/g5-covr-sphere-rp2.py", "function": "plot", "labels": ["fig:covr-sphere-rp2"], "sha256": "18e7d40094e23eb90a54d2894ec450dfa4635be6dd869e41d64c6efcb82a6125", "alt": "Two pictures of a sphere. In the first, three pairs of opposite points, each pair joined by a dashed segment through the centre, and a shaded cap V at the top with a fainter shaded cap -V at the bottom, behind. In the second, a thick half circle runs from the north pole x down the front of the sphere to the south pole -x; its last part, near -x, lies behind and is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

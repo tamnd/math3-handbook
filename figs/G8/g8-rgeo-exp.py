@@ -37,8 +37,8 @@ for k in range(M):
 # does its mirror image
 assert RAYS[8][20][1] > 0 > RAYS[8][-1][1]
 ALT = ("On the left a disc with 24 straight rays and four circles. On the right the images of the rays and circles "
-       "seen from above. Away from the bump they look like the left picture. The rays that pass over the sides of the "
-       "bump bend towards each other and cross behind it.")
+       "seen from above. A dashed circle on the right side marks the bump. Away from the bump they look like the "
+       "left picture. The rays that pass over the sides of the bump bend towards each other and cross behind it.")
 
 
 @figure("g8-rgeo-exp", size=(FULL, 2.7), panels=2, ratios=(1.0, 1.0), share=False, alt=ALT)

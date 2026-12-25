@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-cnch-triangles.py in Vietnamese.
+'seven pairs': 'bảy cặp'
+'six pairs': 'sáu cặp'
+alt:
+  f9-cnch-triangles: "Hai hình vẽ gồm các điểm và các cạnh. Hình bên trái: một hình tam giác và một hình vuông không có điểm chung, có tất cả bảy cạnh. Một cạnh của tam giác và hai cạnh đối của hình vuông được vẽ đậm, và ba cạnh này đôi một không có điểm chung. Hình bên phải: hai hình tam giác tách rời, có tất cả sáu cạnh, và không có cạnh nào được vẽ đậm."

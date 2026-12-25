@@ -91,7 +91,9 @@ RIGHT = {v: contour(HALF_X, XS, F[M // 2:, :], v) for v in LEVELS}
 
 ALT = ("The unit square with centre p. A dashed vertical line passes through p, and the left and right sides are "
        "dashed too. On each side of p closed curves touch the line at p, small ones nearly circles, larger ones "
-       "flattened by the sides of the square. The right half and the left half are mirror images in two colours.")
+       "flattened by the sides of the square. On each side one more curve runs from p to the top and to the bottom "
+       "of the square, and one runs from the top to the bottom near the outer side. The right half and the left half "
+       "are mirror images in two colours.")
 
 
 @figure("g6-hodg-second-kind", size=(FULL * 0.55, 2.4), alt=ALT)

@@ -71,4 +71,4 @@ def picture(a, b):
     for ax, pts, names in ((a, (P, X, Y), ("60", "69.60", "68.15")), (b, (R * p0, R * x0, R * y0), ("57.37", "65.07", "65.07"))):
         for q, name, text, pos in zip(pts, "pxy", names, ("below", "above", "left")):
             ax.point(q, r=1.7)
-            ax.label(q, f"{name}\\colon {text}^\\circ", pos=pos, size="footnotesize", gap=4)
+            ax.label(q, f"{name}\\colon {text}^\\circ", pos=pos, size="footnotesize", gap=4, halo=True)

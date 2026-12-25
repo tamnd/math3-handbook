@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.36pt" height="226.87pt" viewBox="0 0 244.36 226.87">
 <!-- figure g8-scc-moduli from figs/G8/g8-scc-moduli.py, function picture; fig:scc-moduli -->
-<metadata id="m3-figure">{"name": "g8-scc-moduli", "source": "figs/G8/g8-scc-moduli.py", "function": "picture", "labels": ["fig:scc-moduli"], "sha256": "bc2935aa15ad0fc5567596870902fcc3f06ef8adeb0a5817d4660efb5b6e6eab", "alt": "A strip that is closed below by an arc of the unit circle and open above. The points i and the two corners are marked. Dashed arcs continue the pattern to the sides and below."}</metadata>
+<metadata id="m3-figure">{"name": "g8-scc-moduli", "source": "figs/G8/g8-scc-moduli.py", "function": "picture", "labels": ["fig:scc-moduli"], "sha256": "3566c53fde8670983522ed13a645630ae8bbe7faa32e57e68b796c8604de07db", "alt": "A strip that is closed below by an arc of the unit circle and open above. The points i and the two corners are marked. One arrow goes from the left side to the right side, and another one runs over the arc from left to right. Dashed arcs continue the pattern to the sides and below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

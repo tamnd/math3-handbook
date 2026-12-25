@@ -15,7 +15,7 @@ $$ x_{k+1} = P_C \big( x_k - t \nabla f(x_k) \big) , \qquad k = 0, 1, 2, \dots $
 
 A. Goldstein proposed the method in 1964 [@goldstein1964], and E. Levitin and B. Polyak studied it in 1966 [@levitin1966]. When $C = \mathbb{R}^n$ it is gradient descent. By @prop:kkt-fixed-point its fixed points are the points that satisfy the condition @eq:kkt-variational, so for a convex $f$ they are the minimizers of $f$ on $C$.
 
-::: algorithm alg:gdes-projected (Projected gradient method)
+::: algorithm alg:gdes-projected (Projected gradient method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the projection $P_C$, a start $x_0$, a step $t > 0$ and a count of steps $n$.
 1. set $x = P_C(x_0)$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -45,7 +45,7 @@ $$ G_t(x) = \frac{1}{t} \Big( x - P_C \big( x - t \nabla f(x) \big) \Big) , \qqu
 
 Then @eq:gdes-projected is $x_{k+1} = x_k - t \, G_t(x_k)$, and $G_t = \nabla f$ when $C = \mathbb{R}^n$. For a convex $f$, $G_t(x) = 0$ exactly when $x$ minimizes $f$ on $C$, and $\lVert G_t(x) \rVert \le \lVert \nabla f(x) \rVert$ by @prop:cvxs-nonexpansive (@exr:gdes-mapping-zero). The next inequality replaces @eq:gdes-basic.
 
-::: proposition prop:gdes-gradient-mapping (One step of the projected gradient method)
+::: proposition prop:gdes-gradient-mapping (One step of the projected gradient method) {lean="none: Mathlib has no results on the gradient mapping, and the proof needs a long chain of bounds"}
 Let $f$ be convex and L-smooth on $\mathbb{R}^n$, $t = 1/L$, $x \in C$, $G = G_t(x)$ and $x^{+} = x - t G$. Then for all $z \in C$
 $$ f(x^{+}) \le f(z) + \langle G , x - z \rangle - \frac{t}{2} \lVert G \rVert^2 . $$ {#eq:gdes-key}
 :::
@@ -58,7 +58,7 @@ $$ f(x^{+}) \le f(z) + \langle g , x^{+} - z \rangle + \frac{t}{2} \lVert G \rVe
 Now $x^{+} = P_C(x - tg)$ and $(x - tg) - x^{+} = t (G - g)$, so @eq:cvxs-obtuse gives $\langle g , x^{+} - z \rangle \le \langle G , x^{+} - z \rangle$ for $z \in C$. Put this into the last bound and use $\langle G , x^{+} - z \rangle = \langle G , x - z \rangle - t \lVert G \rVert^2$.
 :::
 
-::: theorem thm:gdes-projected-rate (Rate of the projected gradient method)
+::: theorem thm:gdes-projected-rate (Rate of the projected gradient method) {lean="none: Mathlib has no convergence rates for the projected gradient method"}
 Let $f$ be convex and L-smooth on $\mathbb{R}^n$, and let $x^*$ minimize $f$ on $C$, with $f^* = f(x^*)$. Run the projected gradient method with $t = 1/L$ from $x_0 \in C$.
 
 1. The values $f(x_k)$ do not increase, and for $k \ge 1$
@@ -94,7 +94,7 @@ When the projection is expensive, a linear problem over $C$ is often cheap. M. F
 $$ s_k \in \operatorname*{arg\,min}_{s \in C} \, \langle \nabla f(x_k) , s \rangle , \qquad x_{k+1} = x_k + \gamma_k (s_k - x_k) , \qquad \gamma_k = \frac{2}{k + 2} . $$ {#eq:gdes-frank-wolfe}
 The point $x_{k+1}$ stays in $C$. On the standard simplex, $s_k$ is the vertex $e_j$ for the least entry of the gradient.
 
-::: algorithm alg:gdes-frank-wolfe (Frank-Wolfe method on the simplex)
+::: algorithm alg:gdes-frank-wolfe (Frank-Wolfe method on the simplex) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, a start $x_0$ in the standard simplex of $\mathbb{R}^n$ and a count of steps $N$.
 1. set $x = x_0$
 2. for $k = 0, 1, \dots, N - 1$:
@@ -124,7 +124,7 @@ x[j] += gamma
 Here $x^*$ minimizes $f$ on $C$ and $f^* = f(x^*)$. The Frank-Wolfe gap $\langle \nabla f(x_k) , x_k - s_k \rangle$ costs nothing extra and, by convexity and the choice of $s_k$, bounds the error:
 $$ f(x_k) - f^* \le \langle \nabla f(x_k) , x_k - x^* \rangle \le \langle \nabla f(x_k) , x_k - s_k \rangle . $$ {#eq:gdes-fw-gap}
 
-::: proposition prop:gdes-frank-wolfe (Rate of the Frank-Wolfe method)
+::: proposition prop:gdes-frank-wolfe (Rate of the Frank-Wolfe method) {lean="none: Mathlib has no convergence rate for the Frank Wolfe method"}
 Let $C$ be compact and convex with the diameter $D = \max_{x, y \in C} \lVert x - y \rVert$, let $f$ be convex and L-smooth, and let $f^* = \min_C f$. The Frank-Wolfe method @eq:gdes-frank-wolfe satisfies, for $k \ge 1$,
 $$ f(x_k) - f^* \le \frac{2 L D^2}{k + 2} . $$
 :::

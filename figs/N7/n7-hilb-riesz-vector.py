@@ -50,6 +50,7 @@ def line(c, lo, hi):
 
 @figure("n7-hilb-riesz-vector", size=(FULL * 0.95, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def riesz_vector(left, right):
+    left.aspect = "equal"           # the right angle must look right
     left.axes(-2.2, 4.0, -1.6, 4.4, xlabel="x_1", ylabel="x_2", xticks=[], yticks=[], over=0.2, zero="")
     left.path(line(0, -1.6, 2.0), color="ink", width=0.9)
     left.path(line(5, -1.0, 3.2), color="series2", width=0.7, dash="dashed")

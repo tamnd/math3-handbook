@@ -31,7 +31,7 @@ The diet problem @eq:lpsx-diet-standard has $\binom53 = 10$ lists of three colum
 
 These are the four corners of @fig:lpsx-opening. The other six bases give points outside the region. For example $x_1, x_2, s_2$ gives $(\frac65, \frac85)$ with $s_2 = -\frac15$: the first and third demands are met exactly there, and the second is missed by $\frac15$.
 
-::: proposition prop:lpsx-bfs-extreme (Basic feasible solutions are the extreme points)
+::: proposition prop:lpsx-bfs-extreme (Basic feasible solutions are the extreme points) {lean="none: Mathlib has no link between basic feasible solutions and extreme points, and the proof needs long linear algebra"}
 Let $x \in P$, and let $S = \{ j : x_j > 0 \}$ be its support. The following are equivalent.
 
 1. $x$ is a basic feasible solution for some basis.
@@ -53,7 +53,7 @@ A basis determines its basic solution, but a basic feasible solution can belong 
 
 A polytope is a bounded polyhedron (@prop:cvxs-minkowski-weyl-bounded). Feasible sets of linear programs are often unbounded, such as the diet region. For them we need the general form of the theorem, with directions in which the set goes to infinity. For vectors $d_1, \dots, d_l$ let $\operatorname{cone} \{ d_1, \dots, d_l \} = \{ \sum_j \mu_j d_j : \mu \ge 0 \}$, the cone that they generate, with $\operatorname{cone} \emptyset = \{ 0 \}$. A cone of this kind is finitely generated.
 
-::: lemma lem:lpsx-cone-generated (Polyhedral cones are finitely generated)
+::: lemma lem:lpsx-cone-generated (Polyhedral cones are finitely generated) {lean="none: Mathlib has no proof that a polyhedral cone is finitely generated"}
 Let $M$ be a $k \times n$ matrix. The cone $K = \{ z \in \mathbb{R}^n : Mz \le 0 \}$ is finitely generated.
 :::
 
@@ -67,7 +67,7 @@ The proof uses only the first half of @prop:cvxs-minkowski-weyl-bounded, the hal
 
 The lemma gives the **Minkowski-Weyl theorem**: every polyhedron is the sum of a polytope and a finitely generated cone, and every such sum is a polyhedron.
 
-::: theorem thm:lpsx-minkowski-weyl (Minkowski-Weyl theorem)
+::: theorem thm:lpsx-minkowski-weyl (Minkowski-Weyl theorem) {lean="none: Mathlib has no Minkowski Weyl theorem"}
 A nonempty set $Q \subseteq \mathbb{R}^n$ is a polyhedron if and only if there are points $v_1, \dots, v_k$ with $k \ge 1$ and vectors $d_1, \dots, d_l$ with $l \ge 0$ such that
 $$ Q = \operatorname{conv} \{ v_1, \dots, v_k \} + \operatorname{cone} \{ d_1, \dots, d_l \} . $$ {#eq:lpsx-minkowski-weyl}
 :::
@@ -88,7 +88,7 @@ For the diet region one can take the four corners for the $v_i$ and the two dire
 
 ## Some corner is optimal
 
-::: theorem thm:lpsx-fundamental (Fundamental theorem of linear programming)
+::: theorem thm:lpsx-fundamental (Fundamental theorem of linear programming) {lean="none: Mathlib has no fundamental theorem of linear programming"}
 Consider the problem @eq:lpsx-standard with $A$ of rank $m$.
 
 1. If $P$ is not empty, then $P$ has a basic feasible solution.

@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện bậc hai và điểm yên ngựa"
 source: content/C4-optimization/12-nonconvex/03-ncvx-saddles.md
-source_hash: "9b601c50"
+source_hash: "804957f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Hàm
 $$ f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4 $$ {#eq:ncvx-saddle}
 là mô hình của chương này (@fig:ncvx-opening), với ma trận Hesse $\operatorname{diag}(1, 3y^2 - 1)$.
 
-::: proposition prop:ncvx-saddle-example (Phương pháp hạ gradient trên một hàm có điểm yên ngựa)
+::: proposition prop:ncvx-saddle-example (Phương pháp hạ gradient trên một hàm có điểm yên ngựa) {lean="none: các khẳng định về điểm tới hạn và các lần chạy của hạ gradient cần một phân tích dài về hàm này"}
 Với hàm @eq:ncvx-saddle:
 
 1. Các điểm tới hạn là $(0, 0)$, một điểm yên ngựa ngặt, và $(0, \pm 1)$, hai điểm cực tiểu toàn cục, với $f = -\frac14$.

@@ -24,9 +24,10 @@ def plane(r, a):
 
 assert all(abs(surface(r, 0)[0] - surface(-r, math.pi)[0]) < 1e-12 for r in (0.3, 1.0))
 
-ALT = ("Left, a twisted surface like a spiral staircase around a thick vertical curve, the fibre over the origin. Nine horizontal "
-       "lines on the surface cross the curve at different heights. An arrow with the letter beta leads to the right picture, the "
-       "plane as a disc with lines through the origin. The origin has the label dim = 1, and another point has the label dim = 0.")
+ALT = ("Left, a twisted surface like a spiral staircase around a thick vertical curve, the fibre over the origin. "
+       "Eight straight lines on the surface cross the curve at different heights, and the highest and the lowest are "
+       "its edges. An arrow with the letter beta leads to the right picture, the plane as a disc with lines through "
+       "the origin. The origin has the label dim = 1, and another point has the label dim = 0.")
 
 
 @figure("g13-mph-semicontinuity", size=(FULL, 2.5), alt=ALT)

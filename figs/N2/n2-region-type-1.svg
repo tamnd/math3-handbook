@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.91pt" height="155.24pt" viewBox="0 0 173.91 155.24">
 <!-- figure n2-region-type-1 from figs/N2/n2-region-type-1.py, function region; fig:mult-region-type-1 -->
-<metadata id="m3-figure">{"name": "n2-region-type-1", "source": "figs/N2/n2-region-type-1.py", "function": "region", "labels": ["fig:mult-region-type-1"], "sha256": "5fb512010ff0aaa6978b0c8d3d97fb012b33cbd42c31e3e7a09bad08261e1db6", "alt": "A shaded region in the plane bounded on the left by the line x = a, on the right by x = b, below by the rising curve y = g(x) and above by the wavy curve y = h(x). A vertical segment at one x crosses the region from the lower curve to the upper curve."}</metadata>
+<metadata id="m3-figure">{"name": "n2-region-type-1", "source": "figs/N2/n2-region-type-1.py", "function": "region", "labels": ["fig:mult-region-type-1"], "sha256": "002c7c02701d1cfc32d879f7eeb4ad62c7276bbfce019d08b30e801368c3184e", "alt": "A shaded region in the plane bounded on the left by the line x = a, on the right by x = b, below by the rising curve y = g(x) and above by the arched curve y = h(x). A vertical segment at one x crosses the region from the lower curve to the upper curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

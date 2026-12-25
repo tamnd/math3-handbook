@@ -1,0 +1,12 @@
+key: solovay1970
+type: article
+authors: [Robert M. Solovay]
+title: A model of set-theory in which every set of reals is Lebesgue measurable
+journal: Annals of Mathematics
+volume: 92
+number: 1
+year: 1970
+pages: 1-56
+doi: 10.2307/1970696
+open: false
+note: Uses the collapse of all cardinals below an inaccessible cardinal to get a model of ZF with dependent choice in which each set of reals is measurable.
