@@ -15,9 +15,9 @@ for i in range(-2, 3):
             p = (p[0] + MOVE[x][0], p[1] + MOVE[x][1])
         assert p == (i, j)
 
-ALT = ("A square grid of dots for the pairs (i, j) with i from minus 2 to 2 and j from minus 1 to 1. Horizontal arrows "
-       "to the right are labelled a and vertical arrows up are labelled b. The square with corners (0, 0) and (1, 1) "
-       "is shaded, and a circular arrow inside it reads a b a inverse b inverse.")
+ALT = ("A square grid of dots for the pairs (i, j) with i from minus 2 to 2 and j from minus 1 to 1. Horizontal "
+       "arrows to the right are labelled a and vertical arrows up are labelled b. The square with corners (0, 0) and "
+       "(1, 1) is shaded, and a circular arrow inside it runs counterclockwise, for the word a b a inverse b inverse.")
 
 
 @figure("a3-pres-z2-cells", size=(3.6, 2.3), alt=ALT)
