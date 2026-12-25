@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-spcx-configurations.py in Vietnamese.
+alt:
+  d14-spcx-configurations: "Sáu hộp trắng xếp thành một hàng, nối với nhau bằng các mũi tên từ trái sang phải, và năm hộp xám ở hàng thứ hai bên dưới. Mỗi hộp có một trạng thái và một số, và bên dưới là ba ô, trong đó một ô có khung đậm. Các hộp trắng là: trạng thái 0 và số 1 với băng trống; trạng thái 1 và số 2 với ký hiệu #; trạng thái 1 và số 3 với # và một vạch; trạng thái 2 và số 4; trạng thái 2 và số 5; và trạng thái chấp nhận và số 5. Một hộp xám có mũi tên tới hộp trắng thứ ba. Bốn hộp xám còn lại tạo thành một hàng riêng."

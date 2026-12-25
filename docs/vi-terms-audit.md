@@ -4923,6 +4923,10 @@ Words that need a choice:
 | padding function; decoder; marker; chain (of words) | hàm chèn; hàm giải mã; dấu mốc; xích |
 | label (of an assignment); leftmost; pruning | nhãn; ngoài cùng bên trái; phép tỉa |
 | search problem; solver; solution (of a search problem) | bài toán tìm kiếm; bộ giải; nghiệm. Lời giải is the solution of an exercise |
+| visited vertex; token; layer | đỉnh đã tới; quân cờ; tầng |
+| branch (of a machine); path (in a graph); winning strategy | nhánh; đường đi; chiến lược thắng |
+| list of crossings; table of moves (of the heads); interval (of time) | danh sách các lần vượt qua; bảng của các độ dời; khoảng |
+| palindrome; trial division; proper inclusion | xâu đối xứng; phép chia thử; bao hàm thực sự |
 
 Terms that the plan homes, by chapter:
 
