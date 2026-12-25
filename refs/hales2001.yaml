@@ -1,0 +1,12 @@
+key: hales2001
+type: article
+authors: [Thomas C. Hales]
+title: "The honeycomb conjecture"
+journal: Discrete & Computational Geometry
+volume: 25
+number: 1
+year: 2001
+pages: 1-22
+doi: 10.1007/s004540010071
+open: false
+note: Proves that a partition of the plane into regions of equal area has at least the perimeter of the hexagonal tiling. The preprint is arXiv math/9906042.

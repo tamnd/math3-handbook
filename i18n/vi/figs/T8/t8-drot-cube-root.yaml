@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-drot-cube-root.py in Vietnamese.
+alt:
+  t8-drot-cube-root: "Mười cột cho các giá trị 1 đến 9 và từ 10 trở lên, mỗi cột có một điểm. Cột thứ nhất có chiều cao 0.39, và điểm của nó cao hơn một chút, tại 0.415. Các cột và các điểm giảm nhanh về bên phải. Cột cuối, cho 10 trở lên, cao thứ hai với 0.16, và điểm của nó ở 0.138."
