@@ -6,7 +6,7 @@ Two particles move on a line, and forces act on them that may change with time. 
 
 You may choose the forces. Can they bring all these states to a place where the first particle is known better, so that $(q_1, p_1)$ lies in a disc of radius .9? The area of this disc is only about 2.54. The second particle does not matter, and its state may be anywhere. Liouville's theorem says that the motion keeps the volume in $\mathbb{R}^4$. That is no obstacle. Multiply $q_1$ and $p_1$ by .9, and divide $q_2$ and $p_2$ by .9. This map keeps the volume, and it puts the ball where you want it.
 
-In 1985 Mikhail Gromov proved that no motion of mechanics can do this. The states of the ball never fit into the set of all points with $(q_1, p_1)$ in a disc of a smaller radius. It does not help to make the ball very long and thin on the way. You can know $q_1$ as well as you like, if you accept a large error in $p_1$. You cannot have a small disc for the pair.
+In 1985 Mikhail Gromov proved that no motion of mechanics can do this. The states of the ball never fit into the set of all points with $(q_1, p_1)$ in a disc of a smaller radius. It does not help to make the ball long and thin on the way. You can know $q_1$ as well as you like, if you accept a large error in $p_1$. You cannot have a small disc for the pair.
 
 This is the non-squeezing theorem, and it is the milestone of the book. It says that the maps of mechanics keep something finer than volume. They keep the form $\omega = dq_1 \wedge dp_1 + dq_2 \wedge dp_2$, which adds up the areas of two shadows with their signs. Symplectic geometry is the study of the spaces that carry such a form. Near a point all of them look the same, so there is no curvature to measure. The differences appear only in the large. @fig:g16-chapter-graph shows the way through the book.
 
@@ -43,7 +43,7 @@ You do not need Riemannian geometry, partial differential equations or the theor
 
 - From G4 Manifolds: Chapters 1 to 3 on manifolds and level sets, Sections 4.2 and 4.4 on partitions of unity and Sard's theorem, and Chapter 5 on flows. Then Section 6.5 on tubes, and Sections 7.3, 7.5 and 7.6 on metrics and Lie derivatives.
 - Also from G4: Chapters 8 to 10 on forms, Stokes's theorem and de Rham groups. Chapter 11 on plane fields is needed for Chapters 6 and 8, and Chapter 12 on Lie groups is needed from Chapter 5 on.
-- From G5: Sections 4.2 to 4.5 on coverings, Section 5.6 on closed surfaces, Section 8.2 on degree, Section 8.5 on the Euler characteristic, and Chapters 9 to 11 on the cup product and duality.
+- From G5: Sections 4.2 to 4.5 on coverings, and Section 5.6 on closed surfaces. Also Section 8.2 on degree, Section 8.5 on the Euler characteristic, and Chapters 9 to 11 on the cup product and duality.
 - From C8: Sections 7.3 to 7.6 on phase space, and Sections 8.1 to 8.4 on canonical maps and Poisson brackets. Sections 5.4, 9.1 and 10.5 help with the examples.
 - From A2 Advanced Linear Algebra: Sections 9.3, 9.6 and 9.7 on Hermitian matrices, and Section 10.6 on alternating forms.
 - From N2, N3 and N4: the inverse function theorem, compact sets and uniform limits, and the dependence of a flow on its start.
@@ -122,6 +122,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Mechanics: Sections 1.2 to 1.5, 2.2, 2.4, 2.5, 2.7, 3.2, 3.3, 3.5 to 3.8 and 4.2 to 4.4. Then read Sections 5.2 to 5.5, 5.8, 6.2, 6.4, 6.5, 8.2, 8.3 and 8.8.
 - Fixed points: Sections 1.2 to 1.4, 2.2, 2.4, 2.5, 2.7, 3.2 to 3.4 and 4.2 to 4.5. Then read Sections 12.2 to 12.4 and 12.6 to 12.8.
 - Capacities: Sections 1.2 to 1.4, 1.7 to 1.9, 2.2, 2.4, 2.5, 2.8, 3.2, 3.3 and 3.6. Then read Sections 8.2, 8.3, 10.2, 10.4 to 10.8 and 11.2 to 11.9.
-- A course of one semester: Sections 1.2 to 1.4, 1.7, 1.8, 2.2 to 2.8, 3.2 to 3.5, 3.7, 4.2 to 4.4, 5.2 to 5.5 and 5.8. Then read Sections 6.2, 6.4, 6.5, 7.2 to 7.5, 8.2, 8.4, 8.5, 10.2, 10.4 to 10.8 and 11.2.
-- The path to Floer theory: Sections 1.2 to 1.8, 2.2, 2.4, 2.5, 2.8, 3.2 to 3.4, 3.6, 4.2, 4.3, 4.7, 4.8, 8.2 and 8.3. Then read Sections 9.2, 9.4, 9.6 to 9.8, 10.2, 10.4 to 10.8, 11.2, 11.6, 11.7, 12.2 to 12.5, 12.7 and 12.8.
-- The path to complex geometry: Sections 1.2 to 1.5, 2.2 to 2.5, 2.7, 3.2, 3.3, 3.5, 3.7, 4.2 and 4.3. Then read Sections 5.2 to 5.5, 5.8, 6.2, 6.4, 6.5, 6.8, 7.2 to 7.4, 7.6 to 7.8, 9.2 to 9.4 and 9.6.
+- A course of one semester: Sections 1.2 to 1.4, 1.7, 1.8, 2.2 to 2.8, 3.2 to 3.5 and 3.7. Then read Sections 4.2 to 4.4, 5.2 to 5.5, 5.8, 6.2, 6.4 and 6.5. Last come Sections 7.2 to 7.5, 8.2, 8.4, 8.5, 10.2, 10.4 to 10.8 and 11.2.
+- The path to Floer theory: Sections 1.2 to 1.8, 2.2, 2.4, 2.5, 2.8, 3.2 to 3.4 and 3.6. Then read Sections 4.2, 4.3, 4.7, 4.8, 8.2, 8.3, 9.2, 9.4 and 9.6 to 9.8. Last come Sections 10.2, 10.4 to 10.8, 11.2, 11.6, 11.7, 12.2 to 12.5, 12.7 and 12.8.
+- The path to complex geometry: Sections 1.2 to 1.5, 2.2 to 2.5, 2.7, 3.2, 3.3, 3.5 and 3.7. Then read Sections 4.2, 4.3, 5.2 to 5.5, 5.8, 6.2, 6.4, 6.5 and 6.8. Last come Sections 7.2 to 7.4, 7.6 to 7.8, 9.2 to 9.4 and 9.6.

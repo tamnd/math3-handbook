@@ -193,15 +193,15 @@ assert not any(cross(*s, *t) for e in SEGS for f in SEGS if e < f for s in SEGS[
 
 ALT = ("Twelve small boxes, one for each chapter of the book, with its number and a short title, in four labeled "
        "frames for the four parts. The boxes of Chapters 1, 2, 3 and 10, which have sections on the shortest path to "
-       "the milestone, are shaded. Part I, at the top left, has Chapters 1 and 4 in its upper row and Chapters 2 and 3 "
-       "in its lower row. Part II, at the top in the middle, has Chapters 6 and 7 in its upper row and Chapter 5 in "
+       "the milestone, are shaded. Part I, at the top left, has Chapters 1 and 4 in its upper row and Chapters 2 and "
+       "3 in its lower row. Part II, at the top in the middle, has Chapters 6 and 7 in its upper row and Chapter 5 in "
        "its lower row, on the left. Part III, below Part II, is a column with Chapter 8 above Chapter 9. Part IV, on "
        "the right, is a column with Chapters 12, 10 and 11 from top to bottom. An arrow goes down from 1 to 2, one "
-       "goes right from 2 to 3, and one goes up from 3 to 4. Arrows go right from 3 to 5, from 4 to 6 and from 6 to 7, and "
-       "one goes up from 5 to 6. An arrow from 2 runs down and right to 9, and one from 3 runs down and right to 8. "
-       "An arrow from 3 runs between Parts II and III to 10. An arrow from 4 runs above the frames to 12. An arrow "
-       "goes right from 8 to 11, and one goes down from 10 to 11. An arrow from 9 runs below and to the right of Part "
-       "IV up to 10.")
+       "goes right from 2 to 3, and one goes up from 3 to 4. Arrows go right from 3 to 5, from 4 to 6 and from 6 to "
+       "7, and one goes up from 5 to 6. An arrow from 2 runs down and right to 9, and one from 3 runs down and right "
+       "to 8. An arrow from 3 runs between Parts II and III to 10. An arrow from 4 runs above the frames to 12. An "
+       "arrow goes right from 8 to 11, and one goes down from 10 to 11. An arrow from 9 runs below and to the right "
+       "of Part IV up to 10.")
 
 
 @figure("g16-front-chapter-graph", size=(FULL, 2.5), alt=ALT)
