@@ -32,7 +32,7 @@ For $b \to \infty$ the right side converges, so $h(b) w(b)$ has a limit. If the 
 *The risk.* If $E_\theta \lvert g(X) \rvert^2 < \infty$, then $(X_i - \theta_i) g_i(X)$ is a product of two variables with finite second moments, so it is integrable. Expand $\lvert (X - \theta) + g(X) \rvert^2$ and use @eq:dcsn-stein-identity for the middle term.
 :::
 
-Condition 2 cannot be shortened to the integrability of $\partial_i g_i(X)$. For $d = 2$ and $g(x) = (c(x_2), 0)$ the divergence is $0$. If $c(X_2)$ is not integrable, for example $c(x_2) = e^{x_2^2}$, then the left side of @eq:dcsn-stein-identity has no meaning.
+Condition 2 of **Stein's identity** cannot be shortened to the integrability of $\partial_i g_i(X)$. For $d = 2$ and $g(x) = (c(x_2), 0)$ the divergence is $0$. If $c(X_2)$ is not integrable, for example $c(x_2) = e^{x_2^2}$, then the left side of @eq:dcsn-stein-identity has no meaning.
 
 The right side of @eq:dcsn-stein-risk is the mean of $d + 2 \operatorname{div} g(X) + \lvert g(X) \rvert^2$, which does not contain $\theta$. So the data give an unbiased estimate of the risk of the rule.
 
@@ -91,7 +91,7 @@ because $s (e^s - e^{-s}) \ge 0$ for each real $s$. So the difference of the ris
 At $\theta = 0$ the risk falls from $2$ to $1.26$ for $d = 10$ and to $1.60$ for $d = 3$. @fig:dcsn-stein-risk shows both rules. The rule $\delta_+$ is not admissible either (stated, from [@brown1971a]): an admissible rule for this problem is a smooth function of $x$, and $\delta_+$ has a corner at $\lvert x \rvert^2 = d - 2$.
 
 ::: figure fig:dcsn-stein-risk {fig=p7-dcsn-stein-risk width=1.0 panels=2}
-The total squared error of three rules for a normal mean in $\mathbb{R}^d$, as a function of $\lvert \theta \rvert^2$: the observation $X$ (thick line at the height $d$), the James-Stein rule (thin line) and its positive part (dashed). (a) $d = 3$. (b) $d = 10$.
+The risk of three rules for a normal mean in $\mathbb{R}^d$, as a function of $\lvert \theta \rvert^2$: the observation $X$ (the line at the height $d$), the James-Stein rule (solid) and its positive part (dashed). (a) $d = 3$. (b) $d = 10$.
 :::
 
 ## Eighteen batters

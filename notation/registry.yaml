@@ -816,6 +816,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: P7/02-decision-theory
+        meaning: 'the risk of a decision rule delta at a parameter theta, as R(\theta, \delta)'
       - scope: N7
         meaning: the resolvent of a bounded operator T at a point z of its resolvent set, R(z) = (z - T)^(-1)
       - meaning: the entry R(k, j) in row k and column j of the Romberg table
@@ -1122,6 +1124,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: P7/02-decision-theory
+        meaning: 'the risk set of a decision problem with finitely many parameters'
       - scope: D14/02-np-revisited
         meaning: the set in the proof of Ladner's theorem
       - scope: P8/10-chaining
@@ -2300,6 +2304,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: P7/02-decision-theory
+        meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
         meaning: the number of steps in the first r rounds of the simulation, as L(r)
       - scope: T5/10-positive-characteristic
@@ -3595,6 +3601,8 @@ symbols:
     concept: correlation
     volume: P1
     local:
+      - scope: P7/02-decision-theory
+        meaning: 'the posterior loss of an action a given the data x, as \rho(a \mid x)'
       - scope: A2/13-matrix-analysis
         meaning: the spectral radius of a square matrix, the largest size of its eigenvalues
       - scope: C1/08-iterative-methods
@@ -8771,6 +8779,8 @@ symbols:
     concept: preconditioner
     volume: C3
     local:
+      - scope: P7/02-decision-theory
+        meaning: 'the law of the data when the parameter is drawn from the prior'
       - scope: C8/01-newton-two-body
         meaning: the length of the angular momentum vector
       - scope: C8/04-small-oscillations
@@ -10173,6 +10183,8 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P7/02-decision-theory
+        meaning: 'the smallest largest risk of all rules, the minimax value'
       - scope: P4/03-harmonic-drift
         meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
       - scope: C8/05-symmetry-noether
@@ -15978,3 +15990,12 @@ symbols:
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
     concept: maximum-codegree
     volume: D7
+  # P7 Mathematical Statistics, Chapter 2
+  - latex: '\delta_{JS}'
+    meaning: the James-Stein estimator of a normal mean
+    concept: james-stein-estimator
+    volume: P7
+  - latex: '\delta_P'
+    meaning: the Pitman estimator of a location parameter
+    concept: pitman-estimator
+    volume: P7

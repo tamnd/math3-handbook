@@ -4464,3 +4464,157 @@
     vi: []
   home: P8/12-generic-chaining/08-gnc-measures
   prerequisites: [bernoulli-process]
+# P7 Mathematical Statistics, Chapter 2
+- id: decision-problem-statistical
+  term:
+    en: statistical decision problem
+    vi: bài toán quyết định thống kê
+  forms:
+    en: [statistical decision problems]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [statistical-model, loss-function]
+- id: decision-rule
+  term:
+    en: decision rule
+    vi: quy tắc quyết định
+  forms:
+    en: [decision rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-problem-statistical, estimator]
+- id: randomized-decision-rule
+  term:
+    en: randomized decision rule
+    vi: quy tắc quyết định ngẫu nhiên hóa
+  forms:
+    en: [randomized decision rules, randomized rule, randomized rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-rule, probability-kernel, randomized-test]
+- id: risk-function
+  term:
+    en: risk function
+    vi: hàm rủi ro
+  forms:
+    en: [risk functions]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-rule, mean-squared-error]
+- id: admissible-rule
+  term:
+    en: admissible rule
+    vi: quy tắc chấp nhận được
+  forms:
+    en: [admissible rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [risk-function]
+- id: bayes-rule
+  term:
+    en: Bayes rule
+    vi: quy tắc Bayes
+  forms:
+    en: [Bayes rules]
+    vi: []
+  home: P7/02-decision-theory/03-dcsn-bayes
+  prerequisites: [decision-rule, bayes-risk, posterior-distribution, bayes-estimator]
+- id: generalized-bayes-rule
+  term:
+    en: generalized Bayes rule
+    vi: quy tắc Bayes suy rộng
+  forms:
+    en: [generalized Bayes rules]
+    vi: []
+  home: P7/02-decision-theory/03-dcsn-bayes
+  prerequisites: [bayes-rule]
+- id: minimax-rule
+  term:
+    en: minimax rule
+    vi: quy tắc minimax
+  forms:
+    en: [minimax rules]
+    vi: []
+  home: P7/02-decision-theory/04-dcsn-minimax
+  prerequisites: [risk-function]
+- id: least-favorable-prior
+  term:
+    en: least favorable prior
+    vi: tiên nghiệm bất lợi nhất
+  forms:
+    en: [least favorable priors]
+    vi: []
+  home: P7/02-decision-theory/04-dcsn-minimax
+  prerequisites: [bayes-risk, minimax-rule]
+- id: blyth-method
+  term:
+    en: "Blyth's method"
+    vi: phương pháp Blyth
+  forms:
+    en: []
+    vi: []
+  home: P7/02-decision-theory/05-dcsn-admissibility
+  prerequisites: [admissible-rule, bayes-risk]
+- id: stein-identity
+  term:
+    en: "Stein's identity"
+    vi: đồng nhất thức Stein
+  forms:
+    en: []
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [absolutely-continuous-function]
+- id: james-stein-estimator
+  term:
+    en: James-Stein estimator
+    vi: ước lượng James-Stein
+  forms:
+    en: [James-Stein estimators, James-Stein rule]
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [stein-identity, admissible-rule]
+- id: shrinkage-estimator
+  term:
+    en: shrinkage estimator
+    vi: ước lượng co
+  forms:
+    en: [shrinkage estimators, shrinkage rule, shrinkage rules]
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [estimator, risk-function]
+- id: risk-set
+  term:
+    en: risk set
+    vi: tập rủi ro
+  forms:
+    en: [risk sets]
+    vi: []
+  home: P7/02-decision-theory/07-dcsn-finite
+  prerequisites: [risk-function, randomized-decision-rule]
+- id: complete-class
+  term:
+    en: complete class
+    vi: lớp đầy đủ
+  forms:
+    en: [complete classes]
+    vi: []
+  home: P7/02-decision-theory/07-dcsn-finite
+  prerequisites: [admissible-rule]
+- id: equivariant-estimator
+  term:
+    en: equivariant estimator
+    vi: ước lượng đẳng biến
+  forms:
+    en: [equivariant estimators]
+    vi: []
+  home: P7/02-decision-theory/08-dcsn-equivariance
+  prerequisites: [estimator, risk-function]
+- id: pitman-estimator
+  term:
+    en: Pitman estimator
+    vi: ước lượng Pitman
+  forms:
+    en: [Pitman estimators]
+    vi: []
+  home: P7/02-decision-theory/08-dcsn-equivariance
+  prerequisites: [equivariant-estimator, generalized-bayes-rule]
