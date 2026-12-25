@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/T8-diophantine-approximation/00-front/01-t8-how-to-use.md
-source_hash: "748d0e17"
+source_hash: "b0205d8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,10 +46,10 @@ Sách dành cho sinh viên năm thứ nhất của một chương trình sau đ�
 Bạn không cần giải tích hàm, lý thuyết ergodic, đường cong eliptic hay hình học đại số. Bạn cần các phần sau đây của các cuốn sách trước.
 
 - Từ T2: các Chương 1 đến 8 và các Mục 11.1 đến 11.7. Các phép nhúng và chuẩn, các dàn và định lý Minkowski, các phần tử khả nghịch và S-khả nghịch, và các chỗ của một trường số được dùng nhiều nhất.
-- Từ T1: Chương 7 về liên phân số, Chương 8 về phương trình Pell, và các Mục 10.1 đến 10.4 về độ lớn của các số nguyên tố.
-- Từ N6: các Chương 1 đến 6, 10 và 13. Chúng cho các độ đo, độ đo Lebesgue trên đường thẳng, bổ đề Borel-Cantelli, định lý mật độ Lebesgue và số chiều Hausdorff. Chỉ Mục 3.2 và Chương 11 của cuốn sách này dùng chúng.
-- Từ N5: các Chương 1 đến 6 và Mục 11.5. Nguyên lý cực đại, công thức tích phân Cauchy và định lý thặng dư được dùng nhiều nhất.
-- Từ A5: các Mục 1.4, 1.7 và 2.7 và Chương 11. Chúng cho các số đại số và các số siêu việt, các đa thức đối xứng, định lý Liouville và tính độc lập đại số.
+- Từ T1: Chương 7 về liên phân số, Chương 8 về phương trình Pell, các Mục 5.5 và 5.6 về hàm Euler $\varphi$, các Mục 10.1 đến 10.6 về độ lớn của các số nguyên tố, và Mục 12.3 về cây Markov.
+- Từ N6: các Chương 1 đến 7, 10 và 13. Chúng cho các độ đo, độ đo Lebesgue trên đường thẳng, bổ đề Borel-Cantelli, định lý mật độ Lebesgue và số chiều Hausdorff. Chỉ Mục 3.2 và Chương 11 của cuốn sách này dùng chúng.
+- Từ N5: các Chương 1 đến 6 và Mục 11.5. Nguyên lý cực đại và công thức tích phân Cauchy được dùng nhiều nhất.
+- Từ A5: các Mục 1.4, 1.7, 2.7, 3.1 đến 3.3 và 6.1 đến 6.3, và Chương 11. Chúng cho các số đại số và các số siêu việt, các đa thức đối xứng, các số dựng được, các nhóm Galois, định lý Liouville và tính độc lập đại số.
 - Từ N3: định lý Baire trong Chương 9, dùng cho Mục 3.2.
 
 Bao đóng của cuốn sách này còn chứa A1 đến A4, A6, A7, F1, F3, G1, N1 và N2, cùng các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:t8-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
