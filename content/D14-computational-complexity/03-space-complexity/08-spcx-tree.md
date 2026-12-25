@@ -93,7 +93,7 @@ For $m = 1000$ the lemma promises at least $92$ primes up to $2000$, since $1000
 The method works for all trees. A short account of it is in [@goldreich2025].
 
 ::: theorem thm:spcx-cook-mertz (Cook and Mertz) {lean="none: Mathlib has no space classes"}
-Let a machine $F$ compute the data of a tree from an input $x$ in space $\sigma$: the numbers $b$, $h$ and $d \geq 2$ as in @def:spcx-tree-evaluation, from the name of a vertex $u$ the number $d_u$ and the value of a leaf, and from the name and $a_1, \dots, a_{d_u} \in \{0, 1\}^b$ the word $f_u(a_1, \dots, a_{d_u})$. Then a deterministic machine computes the value of the root in space
+Let a machine $F$ compute the data of a tree from an input $x$ in space $\sigma$. It gives the numbers $b$, $h$ and $d \geq 2$ as in @def:spcx-tree-evaluation. From the name of a vertex $u$ it gives the number $d_u$ and the value of a leaf. From the name and $a_1, \dots, a_{d_u} \in \{0, 1\}^b$ it gives the word $f_u(a_1, \dots, a_{d_u})$. Then a deterministic machine computes the value of the root in space
 $$ O(db + h \log(db) + \sigma) . $$
 If the tree is given as an input of length $N$, with a table for each $f_u$, then the space is $O(db + h \log(db) + \log N)$.
 :::
@@ -130,7 +130,7 @@ by @lem:spcx-dirty-sum, because the degree is less than $p - 1$. Since $v \in H^
 
 The machine starts with zeros in both blocks and calls $\operatorname{Add}(\text{root}, 1, 1, V, W)$. Then $W$ holds $e_1(v_{\text{root}})$, and its bits are the answer.
 
-*Step 4, the count.* The two blocks have $2M$ registers with $O(\log p) = O(\log(db))$ bits each. Since $M \leq \frac{db}{a} + 1$ and $a \geq \log(db)$, this is $O(db)$ bits. A stack holds for each open call the number $\lambda$, the number $i$ of the child, and a sign for (b) or (d). This is $O(\log p + \log d) = O(\log(db))$ bits, for at most $h + 1$ open calls. All other data follow from the stack: the numbers $i$ form the name of the present vertex, the number $j$ and the sign $s$ stand one level higher, and the level says which block is the target.
+*Step 4, the count.* The two blocks have $2M$ registers with $O(\log p) = O(\log(db))$ bits each. Since $M \leq \frac{db}{a} + 1$ and $a \geq \log(db)$, this is $O(db)$ bits. A stack holds for each open call the number $\lambda$, the number $i$ of the child, and a sign for (b) or (d). This is $O(\log p + \log d) = O(\log(db))$ bits, for at most $h + 1$ open calls. All other data follow from the stack. The numbers $i$ form the name of the present vertex, the number $j$ and the sign $s$ stand one level higher, and the level says which block is the target.
 
 In (c) the machine goes through all $z \in H^M$, with $Ma = O(db)$ bits for $z$. For each $z$ it calls $F$ with the name of $u$ and the parts of $z$, in space $\sigma$. Products, sums, inverses modulo $p$ and counters need $O(\log(db))$ bits. Together this is $O(db + h \log(db) + \sigma)$. The machine halts, because each loop is finite and the depth is at most $h$.
 

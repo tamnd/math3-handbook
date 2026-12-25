@@ -55,7 +55,7 @@ Conversely let $V$ be given. A nondeterministic machine $N$ simulates $V$. It gu
 
 The condition that the head never goes back is necessary. Suppose that $V$ may move the head on $y$ in both directions. Then the certificates give exactly $\mathrm{NP}$. Such a $V$ still runs in polynomial time, so the sets are in $\mathrm{NP}$. Conversely let $N$ decide $A$ in polynomial time. Let $y$ be the list of the configurations of an accepting path, all written with the same length. A machine with a few counters goes to and fro between neighboring configurations and compares them cell by cell. So it checks the list in logarithmic space.
 
-But a fixed number of passes from left to right adds nothing: $N$ can guess the configurations of $V$ between the passes, run all passes at the same time, and check its guesses at the end.
+But a fixed number of passes from left to right adds nothing. $N$ can guess the configurations of $V$ between the passes, run all passes at the same time, and check its guesses at the end.
 
 ## The path problem
 
@@ -69,7 +69,7 @@ The set $\mathrm{PATH}$ is NL-complete.
 ::: proof
 *It is in $\mathrm{NL}$.* If there is a path from $s$ to $t$, then there is one with fewer than $m$ edges. A nondeterministic machine keeps the number of one vertex $v$ and a counter for the steps. It starts with $v = s$. As long as $v \neq t$, it guesses a vertex $w$, checks in the table that there is an edge from $v$ to $w$, puts $w$ in place of $v$, and adds $1$ to the counter. It rejects if there is no such edge or if the counter reaches $m$. It accepts if $v = t$. The numbers have at most $\ell(m)$ digits, and $m \leq n$.
 
-*Every set in $\mathrm{NL}$ reduces to it.* Let $N$ decide $A$ in space $c \, \ell(n)$. We change $N$ so that it has only one accepting configuration: it keeps a mark in each visited cell, and before it accepts, it erases all these cells and brings all heads back to the start. On an input $x$ of length $n$, we write each configuration as a word of one length $L = O(\log n)$, as in the proof of @thm:spcx-space-time. The graph $G_x$ has a vertex for each of the $2^L$ words of length $L$. An edge goes from $C$ to $D$ if $C$ and $D$ are configurations and one step of $N$ on $x$ leads from $C$ to $D$. Let $s$ be the start configuration and let $t$ be the accepting one. Then $N$ accepts $x$ exactly if $G_x$ has a path from $s$ to $t$.
+*Every set in $\mathrm{NL}$ reduces to it.* Let $N$ decide $A$ in space $c \, \ell(n)$. We change $N$ so that it has only one accepting configuration. It keeps a mark in each visited cell, and before it accepts, it erases all these cells and brings all heads back to the start. On an input $x$ of length $n$, we write each configuration as a word of one length $L = O(\log n)$, as in the proof of @thm:spcx-space-time. The graph $G_x$ has a vertex for each of the $2^L$ words of length $L$. An edge goes from $C$ to $D$ if $C$ and $D$ are configurations and one step of $N$ on $x$ leads from $C$ to $D$. Let $s$ be the start configuration and let $t$ be the accepting one. Then $N$ accepts $x$ exactly if $G_x$ has a path from $s$ to $t$.
 
 A machine writes $\langle G_x, s, t \rangle$ in logarithmic space. First it marks $L$ cells and writes $2^L$ ones with the help of a counter, and a $0$. Then it goes with two counters of $L$ digits through all pairs $(C, D)$. For each pair it reads the position $i$ of the input head in $C$, finds the letter $x_i$ on the input tape, and compares $D$ with the one or two followers of $C$. It writes $1$ or $0$. At the end it writes $s$ and $t$.
 :::

@@ -21,7 +21,7 @@ The proof is from [@williams2025]. We cut the time into intervals and the tapes 
 
 Let $M$ decide $A$ in at most $t = c \, T(n)$ steps, for a constant $c \geq 1$, with $k \geq 1$ work tapes. After it halts, we let its configuration stay the same. Let $b$ be a whole number, which we choose later. We cut the time into $B = \lceil t / b \rceil$ *intervals* of $b$ steps. We cut each work tape into *blocks* of $b$ cells: the block $q$ has the cells $qb, qb + 1, \dots, qb + b - 1$, and every head starts at the cell $0$. The input tape is not cut.
 
-A head can go over the border of a block at any moment, also in the middle of an interval. But in $b$ steps it moves by at most $b$ cells. So if the head of the tape $j$ is in the block $q_j(i)$ at the start of the interval $i$, then during the whole interval it is in one of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$. At the end of the interval its block is $q_j(i + 1) = q_j(i) + g_j(i)$ with $g_j(i) \in \{-1, 0, 1\}$.
+A head can go over the border of a block at any moment, also in the middle of an interval. But in $b$ steps it moves by at most $b$ cells. Suppose that the head of the tape $j$ is in the block $q_j(i)$ at the start of the interval $i$. Then during the whole interval it is in one of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$, as in @fig:spcx-blocks. At the end of the interval its block is $q_j(i + 1) = q_j(i) + g_j(i)$ with $g_j(i) \in \{-1, 0, 1\}$.
 
 ::: figure fig:spcx-blocks {fig=d14-spcx-blocks width=0.95}
 The way of one head over a tape that is cut into blocks of $b = 4$ cells. Time goes downward, with seven intervals of $4$ steps. The shaded blocks are the three blocks around the block in which the head starts the interval. The head never leaves them during the interval.
@@ -32,7 +32,7 @@ Let the *record* of the interval $i$ be the following data at the *end* of the i
 - the state of $M$ and the positions of all heads, also of the head on the input tape;
 - for each work tape $j$ the contents of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$.
 
-A position is a number of absolute value at most $t + n + 1$, so the record is a word of length $O(b + \log t)$.
+A position is a whole number with absolute value at most $t + n + 1$, so the record is a word of length $O(b + \log t)$.
 
 Which data do we need to compute the record of the interval $i$? First the state and the positions at its start. They are in the record of $i - 1$. Then the contents of the three blocks of each tape $j$ at its start. Take one of them, the block $r = q_j(i) + e$ with $e \in \{-1, 0, 1\}$. Let $i' < i$ be the last earlier interval with $|q_j(i') - r| \leq 1$. After $i'$ and before $i$, the head was never in the block $r$. So its content is in the record of $i'$. If there is no such $i'$, then no head has ever visited the block $r$, and all its cells are blank. Last, we need the letters of the input, and these the machine reads on its own input tape. With all this, it simulates $b$ steps of $M$ and writes the new record.
 

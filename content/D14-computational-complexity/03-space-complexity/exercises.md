@@ -65,14 +65,14 @@ Regular expressions over a finite alphabet $\Delta$ are built from letters and $
 :::
 
 ::: exercise exr:spcx-three-registers {level=3}
-Three registers $R_1, R_2, R_3$ hold bits. An instruction has the form $R_i \leftarrow R_i + R_j \cdot c$ modulo $2$, where $i \neq j$ and $c$ is a variable $x_l$ or the constant $1$. A formula is built from variables and the constant $1$ by $\wedge$, $\oplus$ (sum modulo $2$) and $\neg$. Show: for each formula $f$ of depth $d$ and all $i \neq j$ there is a program with at most $4^d$ instructions that adds $R_j \cdot f(x)$ to $R_i$ and does not change the two other registers at the end. How much memory does it take to run the program?
+Three registers $R_1, R_2, R_3$ hold bits. An instruction has the form $R_i \leftarrow R_i + R_j \cdot c$ modulo $2$, where $i \neq j$ and $c$ is a variable $x_l$ or the constant $1$. A formula is built from variables and the constant $1$ by $\wedge$, $\oplus$ (sum modulo $2$) and $\neg$. Take a formula $f$ of depth $d$ and $i \neq j$. Show that some program with at most $4^d$ instructions adds $R_j \cdot f(x)$ to $R_i$ and leaves the two other registers as they were at the start. How much memory does it take to run the program?
 :::
 
 ::: exercise exr:spcx-one-tape-tree {level=3}
 Let $M$ be a machine with one tape, on which the input is written, and let it decide $A$ in time $T(n) \geq n$.
 
 1. Go through the proof of @thm:spcx-williams for $M$. Show that each interval has at most two children.
-2. Show that no choice of $b \geq 2$ makes the bound $b + \frac Tb \log b$ smaller than $\frac12 \sqrt{T \log T}$, for $T \geq 16$. So fewer children alone do not improve the theorem.
+2. Show that no choice of $b \geq 2$ makes the bound $b + \frac Tb \log b$ smaller than $\frac12 \sqrt{T \log T}$, for $T \geq 16$. So fewer children are not enough to improve the theorem.
 :::
 
 ::: exercise exr:spcx-one-tape-root {level=4}

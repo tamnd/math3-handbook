@@ -7,7 +7,7 @@ A machine of @def:tihi-machine reads its input on a tape of its own. So we can c
 ::: definition def:spcx-space (Space) {lean="none: Mathlib does not count the cells of such machines"}
 Let $S \colon \mathbb{N} \to \mathbb{N}$ be a function with $S(n) \geq 1$. A machine, with or without guesses, *uses space* $S$ if for each input of each length $n$ every path halts and visits at most $S(n)$ cells of the work tapes, all tapes together. The cells of the input tape do not count. If the machine has an output tape, its cells do not count either, because the machine cannot read them again.
 
-The [[space-class|**class SPACE**]]$(S)$ is the class of all sets that a deterministic machine decides in space $c \, S$ for a constant $c$. For nondeterministic machines the class is $\mathrm{NSPACE}(S)$.
+The [[space-class|**space class**]] $\mathrm{SPACE}(S)$ is the class of all sets that a deterministic machine decides in space $c \, S$ for a constant $c$. For nondeterministic machines the class is $\mathrm{NSPACE}(S)$.
 :::
 
 A nondeterministic machine accepts if at least one of its paths accepts (@def:tihi-ntime).
@@ -52,7 +52,7 @@ For $S(n) \geq \log n$ the factor $n + 2$ is at most $2^{2 S(n) + 1}$, and then 
 To stop a machine in time, Chapter 1 used a clock. For space, the machine must know how many cells it may use.
 
 ::: definition def:spcx-constructible (Space-constructible function) {lean="none: Mathlib has no such bounds"}
-A function $S \colon \mathbb{N} \to \mathbb{N}$ with $S(n) \geq 1$ is a [[space-constructible-function|**space-constructible function**]] if some deterministic machine, on each input $x$, writes the word $1^{S(|x|)}$ on its first work tape, visits at most $c \, S(|x|)$ cells for a constant $c$, and halts.
+A function $S \colon \mathbb{N} \to \mathbb{N}$ with $S(n) \geq 1$ is a [[space-constructible-function|**space-constructible function**]] if some deterministic machine does the following on each input $x$. It writes the word $1^{S(|x|)}$ on its first work tape, visits at most $c \, S(|x|)$ cells for a constant $c$, and halts.
 :::
 
 It is enough to compute $\operatorname{bin}(S(n))$ in space $O(S(n))$. Then the machine subtracts $1$ from this numeral until it is $0$, and it writes a $1$ each time. For example, a counter finds $\operatorname{bin}(n)$ with $\ell(n)$ digits while the machine reads the input. So $\ell(n)$ is space-constructible. The same holds for $n^k$, for $\ell(n)^k$ and for $\lceil \sqrt n \, \rceil$, with $1$ in place of $0$, since short computations with $\operatorname{bin}(n)$ give their numerals. We also call $\log n$ space-constructible and mean $\ell(n)$, which has the same order.
@@ -85,7 +85,7 @@ Let $S$ be space-constructible.
 ::: proof
 1. Let $N$ with $k$ work tapes decide $A$ in time $c \, S(n)$. A deterministic machine marks $c \, S(n)$ cells and uses them for a word of choices. It goes through all words $b_1 \dots b_{c S(n)}$ over $\{0, 1\}$, in the order of a binary counter. For each word it runs $N$ from the start with these choices, and then it erases the tapes of $N$. It accepts if one of these runs accepts. In $c \, S(n)$ steps $N$ visits at most $k (c \, S(n) + 1)$ cells, and each run uses the same cells again. So the space is $O(S(n))$.
 
-2. The first inclusion holds because a deterministic machine is a nondeterministic one with two equal transition functions. For the second, let $N$ decide $A$ in space $c_0 \, S(n)$. We write a configuration of $N$ as a word over $\{0, 1\}$ of one fixed length $m = O(S(n))$: the state, the numeral of the position of the input head, and the marked cells of the tapes with the places of the heads. This is possible because $S(n) \geq \log n$. A deterministic machine marks $m$ cells. By @lem:spcx-configurations the machine for this halts after $2^{O(S(n))}$ steps.
+2. The first inclusion holds because a deterministic machine is a nondeterministic one with two equal transition functions. For the second, let $N$ decide $A$ in space $c_0 \, S(n)$. We write a configuration of $N$ as a word over $\{0, 1\}$ of one fixed length $m = O(S(n))$. The word holds the state, the numeral of the position of the input head, and the marked cells of the tapes with the places of the heads. This is possible because $S(n) \geq \log n$. A deterministic machine marks $m$ cells. By @lem:spcx-configurations the machine for this halts after $2^{O(S(n))}$ steps.
 
 Now the machine makes a list of all configurations that $N$ can reach on $x$. The list starts with the start configuration. Each entry has a sign that says if its followers are already in the list. The machine takes the first entry without this sign, reads the letter of $x$ that this configuration sees, and computes the one or two followers. It adds each one that is not yet in the list. When all entries have the sign, it accepts if the list has an accepting configuration.
 
@@ -117,7 +117,7 @@ The inclusion holds because $f(n) = O(g(n))$. We build a machine $D$ that uses s
 
 The two counters need at most $\ell(n + 2) + \ell(n + 2) + g(n) + 1$ cells. So $D$ halts on every input and uses space $O(g(n))$, and $B \in \mathrm{SPACE}(g)$.
 
-*No machine with less space decides $B$.* Suppose that $M$ decides $B$ in space $c_0 \, f(n)$. Let $u$ be its description. For each $j \geq 0$ the word $w = u10^j$ is a code of $M$ of length $n = |u| + 1 + j$. The simulation writes each cell of $M$ with a number of symbols that depends on $u$ only. So it needs at most $c_u \, (f(n) + 1)$ cells, where $c_u$ does not depend on $j$. And by @lem:spcx-configurations $M$ halts on $w$ after fewer than $(n + 2) \, 2^{c c_0 f(n)}$ steps. Since $f(n) = o(g(n))$ and $g(n) \to \infty$, both $c_u (f(n) + 1)$ and $c \, c_0 \, f(n)$ are less than $g(n)$ for some $j$. For this $j$ the cases 2 and 3 do not occur, so $D$ accepts $w$ exactly if $M$ rejects $w$. But $D$ and $M$ decide the same set, a contradiction.
+*No machine with less space decides $B$.* Suppose that $M$ decides $B$ in space $c_0 \, f(n)$. Let $u$ be its description. For each $j \geq 0$ the word $w = u10^j$ is a code of $M$ of length $n = |u| + 1 + j$. The simulation uses for each cell of $M$ the same number of symbols, which depends on $u$ only. So it needs at most $c_u \, (f(n) + 1)$ cells, where $c_u$ does not depend on $j$. And by @lem:spcx-configurations $M$ halts on $w$ after fewer than $(n + 2) \, 2^{c c_0 f(n)}$ steps. Since $f(n) = o(g(n))$ and $g(n) \to \infty$, both $c_u (f(n) + 1)$ and $c \, c_0 \, f(n)$ are less than $g(n)$ for some $j$. For this $j$ the cases 2 and 3 do not occur, so $D$ accepts $w$ exactly if $M$ rejects $w$. But $D$ and $M$ decide the same set, a contradiction.
 :::
 
 ::: corollary cor:spcx-l-pspace (L is not PSPACE) {lean="none: Mathlib has no space classes"}
