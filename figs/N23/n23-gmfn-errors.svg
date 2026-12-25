@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.2pt" height="178.84pt" viewBox="0 0 270.2 178.84">
 <!-- figure n23-gmfn-errors from figs/N23/n23-gmfn-errors.py, function errors; fig:gmfn-errors -->
-<metadata id="m3-figure">{"name": "n23-gmfn-errors", "source": "figs/N23/n23-gmfn-errors.py", "function": "errors", "labels": ["fig:gmfn-errors"], "sha256": "ba5ae13c00b8f5f766d7e6ee5e6330bcae607b6ed6962cb017da46d1d79d724d", "alt": "Three broken lines with dots show the logarithm of the relative error for n from 4 to 40. The line A stays near 0. The line B falls fastest and is close to -15 from n = 32 on. The line C falls on nearly a straight line to about -15 at n = 40. A dashed horizontal line is at -16."}</metadata>
+<metadata id="m3-figure">{"name": "n23-gmfn-errors", "source": "figs/N23/n23-gmfn-errors.py", "function": "errors", "labels": ["fig:gmfn-errors"], "sha256": "ec8868313298c69cac60b02c69be10a401ff8f90dcd384688de5fc5651920557", "alt": "Three broken lines with dots show the logarithm of the relative error for n from 4 to 40. The line A stays near 0. The line B falls fastest and stays close to -14 from n = 32 on. From n = 8 on, the line C falls on nearly a straight line, to about -14.4 at n = 40. A dashed horizontal line is at -16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
