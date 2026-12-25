@@ -53,7 +53,7 @@ func (gr Group) Verify(y *big.Int, msg []byte, R, s *big.Int) bool {
 }
 ```
 
-The message must go into the hash together with $R$. If the challenge were $H(R)$ alone, a signature on one message would be a signature on every message. Many schemes in use also put $y$ into the hash, so that one signature belongs to one key.
+The message must go into the hash together with $R$. If the challenge were only $H(R)$, a signature on one message would be a signature on every message. Many schemes in use also put $y$ into the hash, so that one signature belongs to one key.
 
 ## Two runs that part at one query
 
@@ -107,5 +107,5 @@ The loss is large. A forger with $q_H = 2^{60}$ queries and $\varepsilon = 2^{-2
 ::: check chk:dsig-forking
 1. A signer uses $H(R)$ as the challenge, without the message. Forge a signature on a new message from one signature.
 2. In @lem:dsig-forking, take $Q = 10$, $h = 1019$ and $\mathrm{acc} = 0.5$. What bound on $\mathrm{frk}$ does the lemma give?
-3. Why does the simulated signer in the proof of @thm:dsig-schnorr need to program the oracle, and not just ask it?
+3. Why does the simulated signer in the proof of @thm:dsig-schnorr need to program the oracle, and not only ask it?
 :::

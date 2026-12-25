@@ -21,8 +21,6 @@ Both signatures pass the check. Anybody who sees them notes the equal $r$. Now $
 $$ k \equiv 921 \cdot 177 \equiv 678 , \qquad d \equiv (32 \cdot 678 - 100) \cdot 252^{-1} \equiv 345 \pmod{1021} . $$
 :::
 
-Even a few known bits of each nonce, over many signatures, give the key; Chapter 10 is about attacks of this kind.
-
 ## Nonces from the message and the key
 
 A signer that has no good source of random bits is in danger at every signature. The repair is to compute the nonce from the message and a second secret key. For this we need a pseudorandom function. A keyed function $F$ maps a key $k'$ and an input $m$ to a value $F_{k'}(m)$, and it is computed by an efficient algorithm. A distinguisher $\mathcal{D}$ asks queries $m$ to an oracle. In one world the oracle answers with $F_{k'}(m)$ for a uniform key $k'$ drawn at the start. In the other world it answers with $f(m)$ for a function $f$ drawn uniformly from all functions on the same sets. Let
@@ -46,12 +44,12 @@ The proposition asks for exactly uniform nonces in $\mathcal{K} = \mathbb{Z}/q\m
 
 ## EdDSA
 
-EdDSA is a Schnorr signature on an Edwards curve. Its curve Ed25519 is $-x^2 + y^2 = 1 + d x^2 y^2$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$ and $d = -121665/121666$ [@rfc8032, Section 5.1]. This is not quite the form of @def:eccp-edwards, but $p \equiv 1 \pmod 4$, so $-1 = i^2$ for some $i \in \mathbb{F}_p$. The map $(x, y) \mapsto (i x, y)$ sends the curve to $X^2 + y^2 = 1 - d X^2 y^2$. A program checks that $d$, and so $-d$, is not a square modulo $p$. Hence @thm:eccp-edwards-complete applies with $-d$ in place of $d$. Carried back by the map, @eq:eccp-edwards-add becomes
+EdDSA is a Schnorr signature on an Edwards curve. Its curve Ed25519 is $-x^2 + y^2 = 1 + d x^2 y^2$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$ and $d = -121665/121666$ [@rfc8032, Section 5.1]. This is not exactly the form of @def:eccp-edwards, but $p \equiv 1 \pmod 4$, so $-1 = i^2$ for some $i \in \mathbb{F}_p$. The map $(x, y) \mapsto (i x, y)$ sends the curve to $X^2 + y^2 = 1 - d X^2 y^2$. A program checks that $d$, and so $-d$, is not a square modulo $p$. Hence @thm:eccp-edwards-complete applies with $-d$ in place of $d$. Carried back by the map, @eq:eccp-edwards-add becomes
 $$ (x_1, y_1) + (x_2, y_2) = \left( \frac{x_1 y_2 + y_1 x_2}{1 + t}, \; \frac{y_1 y_2 + x_1 x_2}{1 - t} \right) , \qquad t = d x_1 x_2 y_1 y_2 , $$
 with a plus sign in the second numerator, since $(i x_1)(i x_2) = -x_1 x_2$. One formula adds all pairs of points, so the code has no cases that depend on the key. The base point $B$ has a prime order $L = 2^{252} + 27742317777372353535851937790883648493$, and the group of points has $8L$ elements.
 
 ::: algorithm alg:dsig-eddsa (Ed25519)
-1. key: a uniform string $k$ of 32 bytes; $(a, \mathit{prefix}) := $ the two halves of $\mathrm{SHA512}(k)$
+1. key: a uniform string $k$ of 32 bytes; $a$ and $\mathit{prefix}$ are the two halves of $\mathrm{SHA512}(k)$
 2. $\quad$ in $a$, clear the three lowest bits and the highest bit, and set the second highest bit; read $a$ as an integer $s$ in little-endian order
 3. $\quad$ the public key is the encoding of $A = [s] B$ in 32 bytes: $y$ and the lowest bit of $x$
 4. sign $M$: $r := \mathrm{SHA512}(\mathit{prefix} \,\|\, M) \bmod L$ and $R := [r] B$

@@ -14,7 +14,7 @@ where $\mathit{info}$ holds data such as the period of validity and whether $pk$
 
 The checker must know one key in advance, the root key, and must trust its holder to check names before it signs. Operating systems and browsers carry a list of such root keys. A certificate says only that the authority bound the name to the key. It says nothing about the honesty of the holder. In TLS 1.3 the certificates are in the format X.509 version 3, unless the two sides agree on another format [@rfc8446, Section 4.4.2.2].
 
-The security of a chain is that of its weakest signature. Suppose that the scheme of the authority is unforgeable. Then an adversary who gets a chain accepted for a name and a key that no authority certified has forged a signature under some key of the chain, and if all these keys belong to honest authorities, this is a forgery in the sense of @def:dsig-unforgeable.
+The security of a chain is that of its weakest signature. Suppose that the scheme of the authority is unforgeable. Let an adversary get a chain accepted for a name and a key that no authority certified. Then it has forged a signature under some key of the chain. If all these keys belong to honest authorities, this is a forgery in the sense of @def:dsig-unforgeable.
 
 ## A signed exchange
 
@@ -57,7 +57,7 @@ The signed exchange has this property when the exponents $a$ and $b$ are erased 
 The full handshake of TLS 1.3 with a certificate for the server only. The shares $g^a$ and $g^b$ go in the clear. The messages in braces are encrypted under keys derived from $g^{ab}$. The server signs the hash of the transcript up to its certificate, and each Finished message is a MAC of the transcript.
 :::
 
-The signed content is not just the hash. It is 64 bytes of value 32, then the text "TLS 1.3, server CertificateVerify", a zero byte, and the hash [@rfc8446, Section 4.4.3]. The text separates these signatures from signatures that the same key makes in other places, as in @pit:hmsg-domains. The 64 bytes at the start stop an attack on older versions of TLS, in which an adversary could get a signature on a message that began with 32 bytes of its choice.
+The signed content is more than the hash. It is 64 bytes of value 32, then the text "TLS 1.3, server CertificateVerify", a zero byte, and the hash [@rfc8446, Section 4.4.3]. The text separates these signatures from signatures that the same key makes in other places, as in @pit:hmsg-domains. The 64 bytes at the start stop an attack on older versions of TLS, in which an adversary could get a signature on a message that began with 32 bytes of its choice.
 
 ::: check chk:dsig-certificates
 1. A chain has three certificates. How many signatures does the checker test, and which key must it know in advance?
