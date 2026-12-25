@@ -47,17 +47,15 @@ func Least(limit int) [256]int {
 		for i, f := range known {
 			for _, g := range known[:i] {
 				for o := range Op(16) {
-					h := combine(o, f, g)
-					if tried[h] {
-						continue
+					if h := combine(o, f, g); !tried[h] {
+						tried[h] = true
+						if size[h] < 0 || size[h] > s {
+							size[h] = s
+						}
+						known = append(known, h)
+						extend(s + 1)
+						known = known[:len(known)-1]
 					}
-					tried[h] = true
-					if size[h] < 0 || size[h] > s {
-						size[h] = s
-					}
-					known = append(known, h)
-					extend(s + 1)
-					known = known[:len(known)-1]
 				}
 			}
 		}
