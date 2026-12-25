@@ -1,7 +1,7 @@
 ---
 title: "Tập mức và ống"
 source: content/N20-geometric-measure-theory/03-area-coarea/07-arco-level-sets.md
-source_hash: "26f5cc2e"
+source_hash: "eabf5267"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Với một mặt compact lớp $C^\infty$ trong $\mathbb{R}^3$ và $r$ nhỏ, @
 
 Cho $F = \{0\}$. Khi đó $d(x) = |x|$, và $\{d = r\}$ là mặt cầu bán kính $r$. Phần 1 của @prop:arco-tubes là
 $$ \int_{\mathbb{R}^n} g \, dx = \int_0^\infty \Big( \int_{\{|x| = r\}} g \, d\mathcal{H}^{n-1} \Big) dr = \int_0^\infty \Big( \int_{S^{n-1}} g(r \xi) \, d\mathcal{H}^{n-1}(\xi) \Big) r^{n-1} \, dr , $$ {#eq:arco-polar}
-vì phép vị tự tỉ số $r$ nhân $\mathcal{H}^{n-1}$ với $r^{n-1}$ (@prop:haus-scaling). Cùng với phần 3 của @prop:arco-surfaces, đây là [[polar-integration-formula|công thức tọa độ cực]] của N6. Dạng thứ nhất không cần tham số hóa mặt cầu nào, và nó đúng với mọi tập đóng thay cho $\{0\}$.
+vì phép vị tự tỉ số $r$ nhân $\mathcal{H}^{n-1}$ với $r^{n-1}$ (@prop:haus-scaling). Cùng với phần 3 của @prop:arco-surfaces, đây là [[polar-integration-formula|công thức tọa độ cực]] của N6. Dạng thứ nhất không cần tham số hóa mặt cầu nào, và nó đúng với mọi tập đóng khác rỗng có độ đo $0$ thay cho $\{0\}$.
 
 ::: check chk:arco-level-sets
 1. Cho $u(x) = |x|^2$ trên hình cầu đơn vị của $\mathbb{R}^3$. Tính cả hai vế của @eq:arco-level-sets.

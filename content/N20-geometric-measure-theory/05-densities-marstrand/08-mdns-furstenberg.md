@@ -51,5 +51,5 @@ This is the theorem of Wang and Zahl [@wangzahl2025]. It is a preprint of Februa
 ::: check chk:mdns-furstenberg
 1. For which $u$ is the bound of @thm:mdns-sharp-exceptional equal to Kaufman's bound?
 2. Which of the three terms in @eq:mdns-furstenberg is the smallest for $s = \frac12$ and $t = 1$?
-3. Show that $E = \mathbb{R}^2$ and a single line are extreme cases of @def:mdns-furstenberg, and say for which $s$ and $t$ they qualify.
+3. For which $s$ and $t$ is $E = \mathbb{R}^2$ an $(s, t)$-Furstenberg set (@def:mdns-furstenberg)? Is a single line $E$ such a set for some $s$ and $t$?
 :::

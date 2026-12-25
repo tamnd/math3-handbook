@@ -1,7 +1,7 @@
 ---
 title: "Định lý Graham và Pollak"
 source: content/D7-extremal-combinatorics/08-linear-algebra-method/03-ldim-graham-pollak.md
-source_hash: "04449b7b"
+source_hash: "7ee1631b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một tổng các bình phương của các số thực chỉ bằng 0 khi mọi
 Chứng minh này đếm các phương trình, nên một phương trình cho mỗi biclique là đủ. Nó chỉ dùng phía $X_k$. Bước cuối cần một trường có thứ tự: trên $\mathbb{F}_2$, một vectơ khác không có thể có $\sum x_i^2 = 0$.
 
 ::: pitfall pit:ldim-odd-cover (Cần điều kiện đúng một lần)
-Giả sử mỗi cạnh phải nằm trong một số lẻ biclique, thay vì trong đúng một biclique. Khi đó @eq:ldim-tverberg chỉ đúng modulo 2, và cận $n - 1$ không còn đúng. Tám đỉnh của $K_8$ có thể được phủ theo cách này bằng 4 biclique, như @exr:ldim-odd-cover cho thấy. Nếu mỗi cạnh chỉ cần nằm trong ít nhất một biclique, thì $\lceil \log_2 n \rceil$ biclique là đủ. Hãy viết các đỉnh thành các từ gồm 0 và 1, và cho biclique thứ $k$ nối các từ khác nhau ở vị trí $k$.
+Giả sử mỗi cạnh phải nằm trong một số lẻ biclique, thay vì trong đúng một biclique. Khi đó @eq:ldim-tverberg chỉ đúng modulo 2, và cận $n - 1$ không còn đúng. Các cạnh của $K_8$ có thể được phủ theo cách này bằng 4 biclique, như @exr:ldim-odd-cover cho thấy. Nếu mỗi cạnh chỉ cần nằm trong ít nhất một biclique, thì $\lceil \log_2 n \rceil$ biclique là đủ. Hãy viết các đỉnh thành các từ gồm 0 và 1, và cho biclique thứ $k$ nối các từ khác nhau ở vị trí $k$.
 :::
 
 Phát biểu này chỉ chứa các số nguyên, nhưng các chứng minh ngắn được biết đến nhiều nhất đều dùng đại số tuyến tính. Graham và Pollak đi đến câu hỏi này từ các mạng điện thoại. Hai ông muốn gán cho mỗi đỉnh của một đồ thị một địa chỉ, sao cho khoảng cách của hai đỉnh có thể đọc được từ hai địa chỉ. Với $K_n$, các địa chỉ như vậy có $m$ chữ cái cũng chính là $m$ biclique.
