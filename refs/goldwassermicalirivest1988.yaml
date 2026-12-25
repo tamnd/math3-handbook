@@ -1,0 +1,11 @@
+key: goldwassermicalirivest1988
+type: article
+authors: [Shafi Goldwasser, Silvio Micali, Ronald L. Rivest]
+title: A digital signature scheme secure against adaptive chosen-message attacks
+journal: SIAM Journal on Computing
+volume: 17
+year: 1988
+pages: 281-308
+doi: 10.1137/0217017
+open: false
+note: Defines existential unforgeability under adaptive chosen-message attacks and builds a scheme that meets it from claw-free permutation pairs.
