@@ -68,7 +68,7 @@ year: 4
 prereqs: [T1, A7, N5]
 pages: 450
 msc: [11R]
-status: writing
+status: released
 ```
 
 **Why read it.** In $\mathbb{Z}[\sqrt{-5}]$ factorization into irreducibles is not unique, and Kummer saw that this blocked a proof of Fermat's Last Theorem. Ideals restore unique factorization, and the class group measures what is lost. This volume proves the finiteness of the class group, the structure of the units, and the formula that ties them to the zeta function of the field.
@@ -117,7 +117,7 @@ level: graduate
 prereqs: [T1, N5]
 pages: 450
 msc: [11M, 11N]
-status: writing
+status: released
 ```
 
 **Why read it.** How many primes are there below $x$, and how are they spread among residue classes? Complex analysis answers both through the zeros of the zeta function and of Dirichlet L-functions. This volume proves the prime number theorem, then goes to the large sieve and the Bombieri-Vinogradov theorem, the tools of modern work on primes.
@@ -142,7 +142,7 @@ level: graduate
 prereqs: [T2, G1]
 pages: 510
 msc: [11S, 12J]
-status: writing
+status: released
 ```
 
 **Why read it.** To solve an equation in integers, first solve it modulo every power of every prime. The p-adic numbers collect that information into one field, where analysis works and Hensel's lemma lifts solutions. This volume studies the fields $\mathbb{Q}_p$ and their extensions, and proves the first local-global principle.
@@ -217,7 +217,7 @@ level: graduate
 prereqs: [T2, N6]
 pages: 390
 msc: [11J]
-status: planned
+status: writing
 ```
 
 **Why read it.** How well can an irrational number be approximated by fractions? The answer decides whether $e$ and $\pi$ are transcendental, whether a Thue equation has finitely many solutions, and how large those solutions can be. This volume goes from Dirichlet's pigeonhole argument to Roth's theorem and Schmidt's subspace theorem.

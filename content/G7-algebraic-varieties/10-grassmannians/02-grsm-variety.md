@@ -16,7 +16,7 @@ The six numbers are not independent: $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12}
 
 By @prop:wedge-subspace the point $[p_I(W)]$ determines $W$. For $r = 2$, @thm:wedge-decomposable describes the points that arise by quadratic equations. The next proof finds equations of a higher degree for every $r$.
 
-::: theorem thm:grsm-embedding (Subspaces form a projective variety)
+::: theorem thm:grsm-embedding (Subspaces form a projective variety) {lean="none: this library has only the Plücker relations for r = 2, not the injectivity and the closed image"}
 Let $0 < r < n$ and $N = \binom{n}{r} - 1$. The map
 $$ \mathrm{Gr}(r, n) \to \mathbb{P}^N , \qquad W \mapsto [p_I(W)]_I , $$ {#eq:grsm-embedding}
 is injective, and its image is closed in $\mathbb{P}^N$. For $r = 2$ the image is the zero set of the forms $p_{ab}p_{cd} - p_{ac}p_{bd} + p_{ad}p_{bc}$ with $a < b < c < d$.
@@ -30,9 +30,6 @@ $$ \mu_\omega : V \to \Lambda^{r + 1}V , \qquad v \mapsto v \wedge \omega . $$
 Choose a basis $v_1, \dots, v_n$ of $V$ whose first $m$ vectors are a basis of $\ker \mu_\omega$. Write $\omega = \sum_J c_J v_J$ with wedges $v_J$ of basis vectors. Let $i \le m$. The products $v_i \wedge v_J$ with $i \notin J$ are different basis vectors of $\Lambda^{r + 1}V$, up to sign. So $v_i \wedge \omega = 0$ gives $c_J = 0$ for each $J$ that does not contain $i$. Hence only sets $J$ with $\{ 1, \dots, m \} \subseteq J$ occur in $\omega$. As $\omega \ne 0$, we get $m \le r$. If $m = r$, then $\omega = c \, v_1 \wedge \dots \wedge v_r$, so $\omega$ is decomposable. Conversely, if $\omega = w_1 \wedge \dots \wedge w_r \ne 0$, then the $r$ independent vectors $w_i$ lie in the kernel, so $m = r$.
 
 So $\omega$ is decomposable if and only if $\dim \ker \mu_\omega \ge r$, that is, if and only if the rank of $\mu_\omega$ is at most $n - r$. The entries of the matrix of $\mu_\omega$ are $0$ or the coordinates of $\omega$ up to sign. The condition on the rank says that all minors of size $n - r + 1$ of this matrix are $0$. These minors are forms in the coordinates of $\omega$, so the image is a projective variety.
-:::
-
-::: lean thm:grsm-embedding
 :::
 
 ::: definition def:grsm-variety (Grassmannian variety)

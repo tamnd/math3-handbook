@@ -13,6 +13,9 @@ Let $f$ be differentiable and $t > 0$. The **projected gradient method** starts 
 $$ x_{k+1} = P_C \big( x_k - t \nabla f(x_k) \big) , \qquad k = 0, 1, 2, \dots $$ {#eq:gdes-projected}
 :::
 
+::: lean def:gdes-projected-gradient
+:::
+
 A. Goldstein proposed the method in 1964 [@goldstein1964], and E. Levitin and B. Polyak studied it in 1966 [@levitin1966]. When $C = \mathbb{R}^n$ it is gradient descent. By @prop:kkt-fixed-point its fixed points are the points that satisfy the condition @eq:kkt-variational, so for a convex $f$ they are the minimizers of $f$ on $C$.
 
 ::: algorithm alg:gdes-projected (Projected gradient method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
@@ -41,6 +44,9 @@ At a minimizer on the boundary of $C$ the gradient need not be zero, so $\lVert 
 ::: definition def:gdes-gradient-mapping (Gradient mapping)
 Let $f$ be differentiable and $t > 0$. The **gradient mapping** of $f$ on $C$ is
 $$ G_t(x) = \frac{1}{t} \Big( x - P_C \big( x - t \nabla f(x) \big) \Big) , \qquad x \in C . $$ {#eq:gdes-gradient-mapping}
+:::
+
+::: lean def:gdes-gradient-mapping
 :::
 
 Then @eq:gdes-projected is $x_{k+1} = x_k - t \, G_t(x_k)$, and $G_t = \nabla f$ when $C = \mathbb{R}^n$. For a convex $f$, $G_t(x) = 0$ exactly when $x$ minimizes $f$ on $C$, and $\lVert G_t(x) \rVert \le \lVert \nabla f(x) \rVert$ by @prop:cvxs-nonexpansive (@exr:gdes-mapping-zero). The next inequality replaces @eq:gdes-basic.

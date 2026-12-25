@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/08-newton-quasi-newton/exercises.md
-source_hash: "254ceaab"
+source_hash: "6e3e9401"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,4 +107,7 @@ theorem qnwt_newton_linear (a b x : ℝ) (ha : a ≠ 0) :
     x - (a * x - b) / a = b / a := by
   sorry
 ```
+:::
+
+::: lean exr:qnwt-lean-newton-linear
 :::

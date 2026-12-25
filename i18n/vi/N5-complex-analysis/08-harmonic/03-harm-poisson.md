@@ -1,7 +1,7 @@
 ---
 title: Nhân Poisson
 source: content/N5-complex-analysis/08-harmonic/03-harm-poisson.md
-source_hash: "62ab3468"
+source_hash: "a1b64df0"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \frac{1 + w}{1 - w} = \frac{1 - |w|^2 + w - \bar w}{|1 - w|^2} , \qquad \oper
 Vậy hai dạng trong @eq:harm-kernel trùng nhau. Với $z = re^{i\theta}$ và $\zeta = e^{it}$ điều này trở thành
 $$ P_r(\theta - t) = \operatorname{Re} \frac{\zeta + z}{\zeta - z} = \frac{1 - |z|^2}{|\zeta - z|^2} . $$ {#eq:harm-kernel-complex}
 
-::: proposition prop:harm-kernel-properties (Các tính chất của nhân)
+::: proposition prop:harm-kernel-properties (Các tính chất của nhân) {lean="none: thư viện này chỉ có các cận của nhân, chưa có tích phân và giới hạn của nó"}
 Cho $0 \le r < 1$.
 
 1. $P_r(t) > 0$, $P_r(-t) = P_r(t)$, và $\frac{1 - r}{1 + r} \le P_r(t) \le \frac{1 + r}{1 - r}$, với các cận đạt được tại $t = \pi$ và $t = 0$.
@@ -41,9 +41,6 @@ Cho $0 \le r < 1$.
 2. Chuỗi hội tụ đều theo $t$, nên ta có thể lấy tích phân từng số hạng. Chỉ số hạng $n = 0$ có tích phân khác $0$.
 
 3. Với $\delta \le |t| \le \pi$ ta có $1 - 2r\cos t + r^2 = (1 - r)^2 + 2r(1 - \cos t) \ge 2r(1 - \cos \delta)$. Vậy $P_r(t) \le (1 - r^2)/(2r(1 - \cos \delta))$, và đại lượng này tiến tới $0$.
-:::
-
-::: lean prop:harm-kernel-properties
 :::
 
 @fig:harm-poisson-kernel cho thấy nhân. Khi $r \to 1$ nó giữ trung bình $1$ và dồn khối lượng của nó về gần $t = 0$. Khi đó tích phân với $P_r$ chọn ra giá trị tại $t = 0$, và đây là nội dung của mục tiếp theo.

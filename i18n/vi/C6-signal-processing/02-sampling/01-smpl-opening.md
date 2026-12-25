@@ -1,7 +1,7 @@
 ---
 title: "Âm nghe sai"
 source: content/C6-signal-processing/02-sampling/01-smpl-opening.md
-source_hash: "ff5e3b82"
+source_hash: "cf895033"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,13 @@ Bạn có thể kiểm tra điều này bằng tay. Một mẫu của âm là $\
 
 Trong chương này, $F > 0$ là tốc độ lấy mẫu, tức số mẫu ta lấy trong mỗi giây. Các mẫu của một hàm $f$ theo thời gian $t$ là các số $x[n] = f(\frac nF)$ với $n \in \mathbb{Z}$.
 
-::: proposition prop:smpl-folding (Sự gập của một âm)
+::: proposition prop:smpl-folding (Sự gập của một âm) {lean="none: thư viện này chỉ có phần 1 trong bốn phần, chưa có tần số mà một âm bị gập về"}
 Cho $F > 0$ và cho $\nu$ là một số thực. Đặt $r = \nu - F \lfloor \nu/F \rfloor$, nên $0 \le r < F$. Cho $\nu_0 = r$ và $s = 1$ nếu $r \le \frac F2$, và cho $\nu_0 = F - r$ và $s = -1$ nếu $r > \frac F2$.
 
 1. Với mọi số nguyên $j$ và $n$, $\cos(2\pi \nu \frac nF) = \cos(2\pi |\nu - jF| \frac nF)$.
 2. Có đúng một số trong $[0, \frac F2]$ có dạng $|\nu - jF|$ với $j$ nguyên. Đó là $\nu_0$.
 3. Với mọi số nguyên $n$, $\sin(2\pi \nu \frac nF) = s \sin(2\pi \nu_0 \frac nF)$. Nếu $\nu_0$ là $0$ hoặc $\frac F2$ thì tất cả các số này bằng $0$.
 4. Hai tần số khác nhau trong $[0, \frac F2]$ có các côsin với những mẫu khác nhau.
-:::
-
-::: lean prop:smpl-folding
 :::
 
 Phần 1 chính là phép tính ở trên. Với phần 2, các điểm $jF$ chia đường thẳng thành các đoạn, và mỗi số cách điểm gần nó nhất một khoảng không quá $\frac F2$. @exr:smpl-folding yêu cầu viết ra các chi tiết. Với $\nu = \frac F2$, cả $j = 0$ và $j = 1$ đều cho giá trị $\frac F2$, nhưng giá trị đó vẫn là duy nhất.

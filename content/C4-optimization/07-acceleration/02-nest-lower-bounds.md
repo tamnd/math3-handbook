@@ -14,6 +14,9 @@ $$ x_0 + \operatorname{span} \{ \nabla f(y_0), \dots, \nabla f(y_{k-1}) \} . $$ 
 The coefficients of the combination may depend on everything the method has seen, in any way.
 :::
 
+::: lean def:nest-first-order-model
+:::
+
 Gradient descent with any steps fits the definition, with $y_k = x_k$, and so do the heavy ball of @def:nest-heavy-ball and Nesterov's method. A preconditioned method does not fit, but Nemirovski and Yudin show bounds of the same order for every deterministic method that uses only values and gradients [@nemirovski1983].
 
 For a quadratic with the gradient $A x - b$, the set @eq:nest-krylov is $x_0$ plus the [[krylov-subspace|Krylov subspace]] $\mathcal{K}_k(A, r_0)$ of the residual $r_0 = b - A x_0$ (@def:nla-krylov-subspace). The [[conjugate-gradient|conjugate gradient method]] picks the best point of this set in the A-norm (@thm:nla-cg-optimal).

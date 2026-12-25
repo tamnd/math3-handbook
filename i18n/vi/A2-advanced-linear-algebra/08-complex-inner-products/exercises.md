@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/exercises.md
-source_hash: "3514605b"
+source_hash: "c3cdc789"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,15 +79,12 @@ Chạy @alg:cip-gram-schmidt bằng tay trên $a_1 = (1, 0, i)$, $a_2 = (i, 1, 0
 ::: lean exr:cip-polarization-real
 :::
 
-::: exercise exr:cip-kernel-range {level=3 lean=true}
+::: exercise exr:cip-kernel-range {level=3}
 Cho $T : V \to W$ là một ánh xạ tuyến tính giữa các không gian tích trong phức hữu hạn chiều.
 
 1. Chứng minh $\operatorname{range} T^* = (\ker T)^{\perp}$ từ phương trình thứ nhất của @eq:cip-kernel-range.
 2. Chứng minh rằng $T$ đơn ánh khi và chỉ khi $T^*$ toàn ánh.
 3. Chứng minh rằng $\ker T^*T = \ker T$, rồi suy ra $T^*T$ và $T$ có cùng hạng.
-:::
-
-::: lean exr:cip-kernel-range
 :::
 
 ::: exercise exr:cip-gram-psd {level=3}

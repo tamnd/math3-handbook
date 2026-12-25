@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/06-gradient-descent/exercises.md
-source_hash: "c3f4c93c"
+source_hash: "e1aae940"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,4 +115,7 @@ theorem descent_step (f g L : ℝ) (hL : 0 < L) :
     f - g * (g / L) + L / 2 * (g / L) ^ 2 = f - g ^ 2 / (2 * L) := by
   sorry
 ```
+:::
+
+::: lean exr:gdes-lean-step
 :::

@@ -112,3 +112,6 @@ theorem descent_step (f g L : ℝ) (hL : 0 < L) :
   sorry
 ```
 :::
+
+::: lean exr:gdes-lean-step
+:::

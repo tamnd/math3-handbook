@@ -1,7 +1,7 @@
 ---
 title: 'Một tác động của $\mathbb{R}^n$'
 source: content/C8-classical-mechanics/10-liouville-arnold/03-larn-action.md
-source_hash: "0c4c7a7b"
+source_hash: "a0442b58"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,12 +21,18 @@ $$ g^\tau \circ g^\sigma = (g_1^{\tau_1} \circ g_1^{\sigma_1}) \circ \dots \circ
 Ta có thể đưa bất kỳ nhân tử nào lên đầu. Vậy đạo hàm của $\tau \mapsto g^\tau(x)$ theo hướng $e_i$ là $X_i(g^\tau(x))$, và theo quy tắc hàm hợp $\frac{d}{ds}g^{sa}(x) = \sum_ia_iX_i(g^{sa}(x))$.
 :::
 
+::: lean prop:larn-action
+:::
+
 Cố định một điểm $x_0 \in Y$. Ánh xạ quỹ đạo là
 $$ \Theta \colon \mathbb{R}^n \to Y , \qquad \Theta(\tau) = g^\tau(x_0) , \qquad d\Theta_\tau(e_i) = X_i(\Theta(\tau)) . $$ {#eq:larn-orbit-map}
 Vi phân của nó đưa một cơ sở thành một cơ sở. Theo @thm:inverse-function trong các bản đồ, $\Theta$ là một [[local-diffeomorphism|vi phôi địa phương]].
 
 ::: lemma lem:larn-open-orbit (Một quỹ đạo)
 Tác động này là bắc cầu: $\Theta$ là toàn ánh.
+:::
+
+::: lean lem:larn-open-orbit
 :::
 
 Bạn chứng minh điều này trong @exr:larn-open-orbit. Ý tưởng rất ngắn. Mỗi quỹ đạo là mở, vì ánh xạ quỹ đạo là một vi phôi địa phương. Phần bù của một quỹ đạo là hợp của các quỹ đạo khác, nên nó cũng mở. Một đa tạp liên thông không phải là hợp của hai tập mở khác rỗng rời nhau.

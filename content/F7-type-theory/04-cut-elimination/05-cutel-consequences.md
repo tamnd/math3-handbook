@@ -23,15 +23,12 @@ With @thm:cutel-hauptsatz, a sequent derivable in LJ + Cut has a derivation in w
 
 The sequent $\Rightarrow \bot$ is not derivable in LJ + Cut. By @thm:cutel-hauptsatz it would be derivable in LJ. But no rule of LJ ends in $\Rightarrow \bot$. An axiom and $\mathrm{L}{\bot}$ need a formula on the left, a left rule needs one to act on, and a right rule makes a compound formula on the right. So LJ + Cut is consistent, and by @thm:cutel-translation so is intuitionistic natural deduction.
 
-::: proposition prop:cutel-disjunction (Disjunction property)
+::: proposition prop:cutel-disjunction (Disjunction property) {lean="none: this library has only the case of a derivation without cuts, not the step that removes the cuts"}
 If $\Rightarrow A \vee B$ is derivable in LJ + Cut, then $\Rightarrow A$ or $\Rightarrow B$ is derivable.
 :::
 
 ::: proof
 Take a derivation in LJ, by @thm:cutel-hauptsatz. The left side of its end sequent is empty, so its last rule is not an axiom, $\mathrm{L}{\bot}$ or a left rule. It is a right rule for $\vee$, and its premise is $\Rightarrow A$ or $\Rightarrow B$.
-:::
-
-::: lean prop:cutel-disjunction
 :::
 
 The proof looks at the last rule only. Compare @prop:cuho-disjunction, which needed the shape of all normal terms.

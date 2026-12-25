@@ -1,7 +1,7 @@
 ---
 title: "Trò chơi, vận tải và độ phức tạp"
 source: content/C4-optimization/05-linear-programming/07-lpsx-applications.md
-source_hash: "8010310f"
+source_hash: "e4cf8750"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này áp dụng định lý đối ngẫu cho hai bài toán kinh điển,
 
 ::: definition def:lpsx-matrix-game (Trò chơi ma trận)
 Một ma trận $P$ cỡ $m \times n$ xác định một **trò chơi ma trận**. Người chơi hàng chọn một hàng $i$ và người chơi cột chọn một cột $j$, cùng một lúc, và người chơi cột trả $P_{ij}$ cho người chơi hàng. Một **chiến lược hỗn hợp** của người chơi hàng là một vectơ $y \in \Delta_m$, các xác suất của các hàng, và một chiến lược hỗn hợp của người chơi cột là một $x \in \Delta_n$. Khi cả hai chơi các chiến lược hỗn hợp, một cách độc lập, khoản trả kỳ vọng là $\langle y, Px \rangle$.
+:::
+
+::: lean def:lpsx-matrix-game
 :::
 
 Ở đây $\Delta_m = \{ y \in \mathbb{R}^m : y \ge 0 , \ \sum_i y_i = 1 \}$ là đơn hình các vectơ xác suất, như trong Chương 4. Với $y$ cố định, hàm $x \mapsto \langle y, Px \rangle = \langle P^{\mathsf T} y, x \rangle$ tuyến tính trên $\Delta_n$, nên cực tiểu của nó đạt tại một đỉnh: $\min_{x \in \Delta_n} \langle y, Px \rangle = \min_j (P^{\mathsf T} y)_j$. Cách đáp tốt nhất của người chơi cột trước một $y$ đã biết là một chiến lược thuần túy. Tương tự, $\max_{y \in \Delta_m} \langle y, Px \rangle = \max_i (Px)_i$.
@@ -28,6 +31,9 @@ $$ \begin{aligned} & \text{cực tiểu hóa } s \quad \text{với ràng buộc}
 Theo bảng của @sec:lpsx-duality, bài toán thứ hai là bài toán đối ngẫu của bài toán thứ nhất. $m$ ràng buộc $\ge$ của bài toán thứ nhất nhận các biến đối ngẫu $y_i \ge 0$, và phương trình của nó nhận biến tự do $t$. Cột của $x_j \ge 0$ cho ràng buộc $t - (P^{\mathsf T} y)_j \le 0$, và biến tự do $s$ cho phương trình $\sum_i y_i = 1$. Cả hai bài toán đều chấp nhận được: lấy một $x \in \Delta_n$ bất kỳ với $s = \max_i (Px)_i$, và một $y \in \Delta_m$ bất kỳ với $t = \min_j (P^{\mathsf T} y)_j$. Vậy bài toán thứ nhất có giá trị hữu hạn, bị chặn dưới bởi giá trị của mọi $t$ chấp nhận được. Theo @thm:lpsx-duality, cả hai có nghiệm tối ưu $(x^*, s^*)$ và $(y^*, t^*)$ với $s^* = t^* =: v$, và tại điểm tối ưu $s^* = \max_i (Px^*)_i$ và $t^* = \min_j (P^{\mathsf T} y^*)_j$. Đây là @eq:lpsx-minimax. Khi đó
 $$ \max_y \min_x \langle y, Px \rangle \ge \min_j (P^{\mathsf T} y^*)_j = v = \max_i (P x^*)_i \ge \min_x \max_y \langle y, Px \rangle , $$
 và @prop:ldual-minimax-inequality cho bất đẳng thức còn lại.
+:::
+
+::: lean thm:lpsx-minimax
 :::
 
 **Định lý minimax** là @thm:ldual-von-neumann, giờ được chứng minh bằng quy hoạch tuyến tính, và cặp $(y^*, x^*)$ là một điểm yên ngựa của $\langle y, Px \rangle$ như trong @def:ldual-saddle-point. Số $v$ là giá trị của trò chơi. Người chơi hàng có thể bảo đảm được $v$ bằng cách chơi $y^*$, và người chơi cột có thể giữ khoản trả ở mức $v$ bằng cách chơi $x^*$.

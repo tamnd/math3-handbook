@@ -13,11 +13,17 @@ $\Gamma$ is a closed subgroup of $\mathbb{R}^n$ that does not depend on the poin
 First, $0 \in \Gamma$. For $\tau, \sigma \in \Gamma$ we have $g^{\tau - \sigma}(x_0) = g^{-\sigma}(g^\tau(x_0)) = g^{-\sigma}(x_0) = x_0$. So $\Gamma$ is a subgroup. It is closed as the inverse image of a point under the continuous map $\Theta$. Let $y = g^\sigma(x_0)$ be another point; by @lem:larn-open-orbit every point has this form. If $\tau \in \Gamma$, then $g^\tau(y) = g^\sigma(g^\tau(x_0)) = y$. By symmetry the stabilizers of $x_0$ and $y$ are equal. Finally, $\Theta$ is injective on a ball about $0$, since it is a local diffeomorphism. No $\tau \ne 0$ in this ball has $\Theta(\tau) = \Theta(0) = x_0$.
 :::
 
+::: lean lem:larn-stabilizer-discrete
+:::
+
 ## All discrete subgroups of $\mathbb{R}^n$
 
 ::: proposition prop:larn-discrete-subgroups (Discrete subgroups)
 Let $\Gamma$ be a discrete subgroup of $\mathbb{R}^n$. Then there are linearly independent vectors $v_1, \dots, v_d \in \Gamma$, with $0 \le d \le n$, such that
 $$ \Gamma = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_d . $$ {#eq:larn-lattice}
+:::
+
+::: lean prop:larn-discrete-subgroups
 :::
 
 We call $v_1, \dots, v_d$ a basis of $\Gamma$. For $d = 0$ this means $\Gamma = \{0\}$. If $d = n$, then $\Gamma$ is a lattice in $\mathbb{R}^n$.
@@ -60,6 +66,9 @@ $$ \Psi \circ \rho = \Theta \circ L . $$ {#eq:larn-psi-square}
 Here $\rho$ and $\Theta \circ L$ are local diffeomorphisms, so $\Psi$ is smooth and a local diffeomorphism. It is surjective, since $\Theta$ is. It is injective: if $\Theta(L(z)) = \Theta(L(z'))$, then $L(z - z') \in \Gamma$. So $L(z - z')$ is an integer combination of $v_1, \dots, v_d$, that is $\rho(z) = \rho(z')$. A bijective local diffeomorphism is a diffeomorphism.
 
 By @eq:larn-orbit-map the field $e_i$ on $\mathbb{R}^n$ is $\Theta$-related to $X_i$. The linear map $L^{-1}$ carries $e_i$ to a constant field. If $d < n$, the factor $\mathbb{R}^{n - d}$ is not compact, and so $Y$ is not compact.
+:::
+
+::: lean thm:larn-tori
 :::
 
 For the smoothness of $\Psi$ it is important that $\Theta$ is a local diffeomorphism. A smooth bijection need not have a smooth inverse, as $s \mapsto s^3$ shows.

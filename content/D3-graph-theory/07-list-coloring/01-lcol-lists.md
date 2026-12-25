@@ -33,7 +33,7 @@ The **choice number** $\operatorname{ch}(G)$ of a graph $G$ is the least $k$ for
 
 Some books call $\operatorname{ch}(G)$ the list chromatic number and write $\chi_\ell(G)$. The choice number exists, by the upper bound of the next result. Recall from Chapter 5 that the coloring number $\operatorname{col}(G)$ is the least $k$ for which the vertices have an order in which each vertex has fewer than $k$ neighbours before it.
 
-::: proposition prop:lcol-choice-bounds (Bounds for the choice number)
+::: proposition prop:lcol-choice-bounds (Bounds for the choice number) {lean="none: this library has only the lower bound by the chromatic number, not the two upper bounds"}
 Every graph $G$ satisfies
 $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 . $$
 :::
@@ -42,9 +42,6 @@ $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 
 Let $k = \operatorname{ch}(G)$. The lists $L(v) = \{1, \dots, k\}$ have size $k$, so $G$ has an $L$-coloring. This is a proper coloring with $k$ colors, and $\chi(G) \le k$.
 
 Let $k = \operatorname{col}(G)$, and take an order of the vertices in which each vertex has fewer than $k$ neighbours before it. Let $L$ be lists of size $k$. Color the vertices in this order, and give each vertex a color of its list that no earlier neighbour has. The earlier neighbours use at most $k - 1$ colors, so such a color exists. The result is an $L$-coloring. Last, $\operatorname{col}(G) \le \Delta(G) + 1$ holds for every order.
-:::
-
-::: lean prop:lcol-choice-bounds
 :::
 
 The upper bound is greedy coloring, as in @thm:greedy-bound, with lists in place of the colors $1, \dots, k$. Greedy does not care which colors the lists contain. So every tree is 2-choosable, since its coloring number is 2, and every planar graph is 6-choosable, since every subgraph of a planar graph has a vertex of degree at most 5.

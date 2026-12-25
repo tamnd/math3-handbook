@@ -31,7 +31,7 @@ Show in two ways that $\sigma(S^{4k}) = 0$ for $k \geq 1$: from the definition, 
 :::
 
 ::: exercise exr:cobd-handlebody {level=2}
-Let $V_g$ be the ball $D^3$ with $g$ orientable handles of index $1$. Show that $\partial V_g$ is connected and orientable with $\chi = 2 - 2g$. Conclude that each closed oriented surface bounds such a manifold.
+Let $V_g$ be the ball $D^3$ with $g$ orientable handles of index $1$. Show that $\partial V_g$ is connected and orientable with $\chi = 2 - 2g$. Conclude that each connected closed oriented surface is the boundary of such a manifold.
 :::
 
 ::: exercise exr:cobd-rp-odd {level=2}

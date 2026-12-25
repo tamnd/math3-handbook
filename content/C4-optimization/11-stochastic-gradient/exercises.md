@@ -103,3 +103,6 @@ theorem sgd_mean_sum (n : ℕ) (g : Fin n → ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:sgd-lean-mean
+:::

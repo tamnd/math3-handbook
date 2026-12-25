@@ -1,0 +1,13 @@
+key: kontoyiannisverdu2014
+type: article
+authors: [Ioannis Kontoyiannis, Sergio Verdú]
+title: "Optimal Lossless Data Compression: Non-Asymptotics and Asymptotics"
+journal: IEEE Transactions on Information Theory
+volume: 60
+number: 2
+year: 2014
+pages: 777-795
+doi: 10.1109/tit.2013.2291007
+arxiv: "1212.2668"
+open: true
+note: Studies the best lossless codes for a given length, with a correction of the order of the square root of the length, and proves again an approximation of Strassen.

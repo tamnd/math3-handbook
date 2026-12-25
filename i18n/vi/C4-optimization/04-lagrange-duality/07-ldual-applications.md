@@ -1,7 +1,7 @@
 ---
 title: "Hai bài toán giải qua bài toán đối ngẫu"
 source: content/C4-optimization/04-lagrange-duality/07-ldual-applications.md
-source_hash: "054a4063"
+source_hash: "cf9faffd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các điểm $a_1, \dots, a_N \in \mathbb{R}^n$ có các nhãn $y_k \in \{ -1, +
 **Máy vectơ hỗ trợ** (SVM) với lề cứng cho các điểm có nhãn $(a_k, y_k)$ là bài toán
 $$ \text{cực tiểu hóa } \tfrac12 \lVert w \rVert^2 \quad \text{với ràng buộc} \quad y_k (\langle w, a_k \rangle + \beta) \ge 1 , \quad k = 1, \dots, N , $$ {#eq:ldual-svm}
 với các biến $w \in \mathbb{R}^n$ và $\beta \in \mathbb{R}$. Một điểm mới $a$ nhận nhãn $\operatorname{sign}(\langle w, a \rangle + \beta)$.
+:::
+
+::: lean def:ldual-svm
 :::
 
 Bài toán là một quy hoạch toàn phương lồi với $n + 1$ biến và $N$ ràng buộc. Số điểm $N$ thường lớn hơn $n$ nhiều, và các điểm đi vào bài toán đối ngẫu chỉ qua các tích trong của chúng.

@@ -22,7 +22,7 @@ So the measures $\mathcal{H}^m \llcorner \eta_{x,r}(E)$ converge weak-star to $\
 ::: example ex:rcfb-corner (A corner)
 Let $E \subset \mathbb{R}^2$ consist of two rays from $0$ in different directions, not opposite to each other. Then $\eta_{0,r}(E) = E$ for all $r$, so the limit in @eq:rcfb-tangent is the integral over $E$. No line gives the same integrals. So $E$ has no approximate tangent line at $0$, although the density there is $1$. The converse of the third remark is false at a single point.
 
-For a curve with a corner, two arcs of class $C^1$ that end at $x$ with different tangent rays, the limit is the integral over the two tangent rays. This follows from Step 1 of the next proof, applied to each arc. At every other point of the curve the tangent line exists.
+For a curve with a corner, two arcs of class $C^1$ that end at $x$ with different tangent rays, the limit is the integral over the two tangent rays. This follows from Step 1 of the next proof, applied to each arc. At every other point of the curve that is not an end point the tangent line exists.
 :::
 
 ::: theorem thm:rcfb-tangent (Tangent planes exist almost everywhere)

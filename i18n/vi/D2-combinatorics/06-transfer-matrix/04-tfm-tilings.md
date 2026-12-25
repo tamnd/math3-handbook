@@ -1,7 +1,7 @@
 ---
 title: Lát domino
 source: content/D2-combinatorics/06-transfer-matrix/04-tfm-tilings.md
-source_hash: "d5041ff2"
+source_hash: "275fe6ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,15 +23,12 @@ Một phép lát là một [[perfect-matching|cặp ghép hoàn hảo]] của đ
 
 Cách lát cột $j + 1$ chỉ phụ thuộc vào trạng thái $s$ của nhát cắt trước nó. Các hàng thuộc $s$ đã được phủ từ bên trái. Mỗi ô khác của cột được phủ bởi một quân domino dựng đứng cùng với ô bên dưới nó, hoặc bởi một quân domino nằm ngang vắt sang cột tiếp theo. Dựng một đồ thị trên các trạng thái với một cạnh $s \to t$ cho mỗi cách lấp đầy một cột từ trạng thái $s$ sao cho các quân domino nằm ngang đi ra khỏi cột nằm ở các hàng của $t$. Khi đó các phép lát của bảng là các hành trình độ dài $n$ từ trạng thái 0 đến trạng thái 0.
 
-::: proposition prop:tfm-domino-2n (Lát một dải 2 nhân n)
+::: proposition prop:tfm-domino-2n (Lát một dải 2 nhân n) {lean="none: thư viện này chỉ có các lũy thừa của ma trận chuyển, chưa có số các cách lát"}
 Số phép lát domino của một dải $2 \times n$ là số Fibonacci $F_{n+1}$.
 :::
 
 ::: proof
 Từ trạng thái 0, một cột là một quân domino dựng đứng, quay về trạng thái 0, hoặc hai quân domino nằm ngang, đến trạng thái 3. Từ trạng thái 3 cột đã đầy, và trạng thái tiếp theo là 0. Các trạng thái 1 và 2 không thể đạt tới từ 0. Vậy ma trận chuyển trên các trạng thái 0 và 3 là ma trận Fibonacci của @sec:tfm-walks, và phần tử $(0, 0)$ của lũy thừa bậc $n$ của nó là $F_{n+1}$, theo nghịch đảo ta đã tìm ở đó.
-:::
-
-::: lean prop:tfm-domino-2n
 :::
 
 Đây là số đếm $d_n$ của @exr:rec-domino-strip, giờ được tìm ra dưới dạng các hành trình.

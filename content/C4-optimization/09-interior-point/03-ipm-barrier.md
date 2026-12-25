@@ -12,6 +12,9 @@ $$ \varphi(x) = - \sum_{i=1}^m \log \big( -g_i(x) \big) \quad \text{for } x \in 
 and $\varphi(x) = +\infty$ for other $x$. For a polyhedron $Ax \le b$ with the rows $a_i^{\mathsf T}$ of $A$, it is $\varphi(x) = -\sum_i \log (b_i - a_i^{\mathsf T} x)$.
 :::
 
+::: lean def:ipm-log-barrier
+:::
+
 The number $s_i = b_i - a_i^{\mathsf T} x$ is the slack of the constraint $i$. As $x$ moves to a point of the boundary, some slack goes to $0$, and $\varphi(x) \to +\infty$.
 
 ::: proposition prop:ipm-barrier-convex (The barrier is convex) {lean="none: the Hessian formulas and the test for strict convexity need second derivatives in several variables, which Mathlib does not give in matrix form"}
@@ -32,6 +35,9 @@ The barrier method replaces @eq:ipm-problem by the problem of minimizing $t f + 
 
 ::: definition def:ipm-central-path (Central path)
 For $t > 0$ let $x^*(t)$ be the minimizer of $t f + \varphi$, when it exists and is unique. The curve $t \mapsto x^*(t)$ is the **central path** of @eq:ipm-problem. The minimizer of $\varphi$, when it exists, is the analytic centre of $D^\circ$.
+:::
+
+::: lean def:ipm-central-path
 :::
 
 For "minimize $x$ on $[0, 1]$" the condition $t - 1/x + 1/(1 - x) = 0$ is the equation $t x^2 - (t + 2) x + 1 = 0$, whose root in $(0, 1)$ is
@@ -64,6 +70,9 @@ Each point of the central path comes with a point of the dual problem of Chapter
 Let $f$ and $g_i$ be convex and differentiable, and let $x^*(t)$ minimize $t f + \varphi$. Put $\lambda_i^*(t) = -1/\big(t \, g_i(x^*(t))\big)$. Then $\lambda^*(t) > 0$, its value of the dual function @eq:ldual-dual-function is
 $$ q(\lambda^*(t)) = f(x^*(t)) - \frac{m}{t} , $$
 and $f(x^*(t)) - p^* \le m/t$.
+:::
+
+::: lean thm:ipm-central-path-gap
 :::
 
 The plan of the proof has three steps, and @exr:ipm-central-path-gap-proof asks for the details, with equality constraints added.

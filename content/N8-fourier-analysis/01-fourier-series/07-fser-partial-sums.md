@@ -22,7 +22,7 @@ By @lem:fser-translation the right side tends to $0$ as $\delta \to 0$. Since $f
 
 ## Absolute convergence
 
-::: theorem thm:fser-absolute-convergence (Summable coefficients)
+::: theorem thm:fser-absolute-convergence (Summable coefficients) {lean="none: this library has it only for a continuous function, not for an integrable one"}
 Let $f \in L^1(\mathbb{T})$ with $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$. Then $S_N f$ converges uniformly on $\mathbb{T}$ to a continuous function $g$, and $f = g$ almost everywhere. If $f$ is continuous, then $S_N f \to f$ uniformly.
 :::
 
@@ -30,9 +30,6 @@ Let $f \in L^1(\mathbb{T})$ with $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$.
 The terms $\hat f(n) e^{i n \theta}$ have the bounds $|\hat f(n)|$, with a finite sum. By the M-test (@thm:weierstrass-m-test), applied to the real and the imaginary parts, $S_N f$ converges uniformly to a function $g$. It is continuous by @thm:nsp-uniform-limit. For fixed $m$, $S_N f(\theta) e^{-i m \theta} \to g(\theta) e^{-i m \theta}$ uniformly, so by @thm:uniform-limit-integral and @eq:fser-orthogonality
 $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta) e^{-i m \theta} \, d\theta = \hat f(m) . $$
 By @thm:fser-uniqueness, $f = g$ almost everywhere. If $f$ is continuous, then $f - g$ is continuous and $0$ almost everywhere, so $f = g$ everywhere.
-:::
-
-::: lean thm:fser-absolute-convergence
 :::
 
 ::: corollary cor:fser-c2-convergence (Convergence for a smooth function) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}

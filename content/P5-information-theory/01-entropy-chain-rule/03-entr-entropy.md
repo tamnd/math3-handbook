@@ -112,7 +112,7 @@ $$ H(X) \le \sum_x p(x) \log |\mathcal{X}| = \log |\mathcal{X}| . $$
 The left side is finite, so equality holds exactly if $p = q$.
 :::
 
-The lower bound and its case of equality hold for countable alphabets, by the same proof. There is no upper bound for them.
+The lower bound and its case of equality hold for countable alphabets, by the same proof. There is no upper bound for infinite alphabets.
 
 @fig:entr-simplex shows the laws with three letters. A law $(p_1, p_2, p_3)$ is a point of a triangle, with the three sure laws at the corners. The entropy is 0 at the corners and grows to $\log 3 = 1.585$ at the centre. On an edge, one letter has the chance 0, and the entropy is the binary entropy of the other two.
 

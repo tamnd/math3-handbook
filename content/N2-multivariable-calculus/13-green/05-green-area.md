@@ -4,16 +4,13 @@ title: Area by a line integral
 
 If the scalar curl of a field is 1, Green's theorem turns the double integral into the area of the region. Three fields with this property give three formulas for the area.
 
-::: proposition prop:area-line-integral (Area as a line integral)
+::: proposition prop:area-line-integral (Area as a line integral) {lean="none: this library has only the case of a rectangle, not of a general region"}
 Let $D$ be a region for which Green's theorem holds, as in @thm:green-general. Then
 $$ \operatorname{area}(D) = \int_{\partial D} x \, dy = -\int_{\partial D} y \, dx = \frac{1}{2} \int_{\partial D} x \, dy - y \, dx . $$ {#eq:green-area}
 :::
 
 ::: proof
 The fields $(0, x)$, $(-y, 0)$ and $\tfrac{1}{2}(-y, x)$ are of class $C^1$ on $\mathbb{R}^2$, and each has the scalar curl 1. By Green's theorem each line integral is $\iint_D 1 \, dA = \operatorname{area}(D)$.
-:::
-
-::: lean prop:area-line-integral
 :::
 
 ::: example ex:green-ellipse-area (The area of an ellipse)

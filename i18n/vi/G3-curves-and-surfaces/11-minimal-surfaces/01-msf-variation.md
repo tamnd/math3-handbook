@@ -1,7 +1,7 @@
 ---
 title: "Biến phân thứ nhất của diện tích"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/01-msf-variation.md
-source_hash: "d6d1b8f2"
+source_hash: "ca9e09dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Mặt là một [[regular-surface|mặt chính quy]], và độ cong trung bình
 $$ H = \frac{eG - 2fF + gE}{2(EG - F^2)} , \qquad e = -\langle \mathbf{x}_u, N_u \rangle , \quad f = -\langle \mathbf{x}_u, N_v \rangle = -\langle \mathbf{x}_v, N_u \rangle , \quad g = -\langle \mathbf{x}_v, N_v \rangle . $$ {#eq:msf-mean}
 Các công thức cho $e$, $f$, $g$ là các công thức của @lem:gmap-second-form-coefficients.
 
-::: theorem thm:msf-first-variation (Biến phân thứ nhất của diện tích)
+::: theorem thm:msf-first-variation (Biến phân thứ nhất của diện tích) {lean="none: thư viện này chỉ có đạo hàm của phần tử diện tích tại một điểm, chưa có đạo hàm của diện tích"}
 Cho $\mathbf{x}^t$ là biến phân pháp tuyến của $\mathbf{x}(\overline D)$ theo $\varphi$. Khi đó $A(t)$ xác định với $\lvert t \rvert$ nhỏ, và
 $$ A'(0) = -2 \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv . $$ {#eq:msf-first-variation}
 :::
@@ -55,9 +55,6 @@ với $\lvert t \rvert < \varepsilon$. Nói riêng, $\mathbf{x}^t$ chính quy tr
 **Bước 3: đạo hàm.** Với $\lvert s \rvert \le \frac12$ ta có $\lvert \sqrt{1 + s} - 1 - s/2 \rvert \le s^2/2$, theo @thm:taylor-lagrange. Với $\lVert \mathbf{x}^t_u \times \mathbf{x}^t_v \rVert = \sqrt{E^t G^t - (F^t)^2}$ từ @eq:ffm-gram, điều này cho
 $$ \Big\lvert A(t) - A(0) + 2t \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv \Big\rvert \le C' t^2 $$
 với một hằng số $C'$. Chia cho $t$ và cho $t \to 0$.
-:::
-
-::: lean thm:msf-first-variation
 :::
 
 ::: example ex:msf-sphere-variation (Một mặt cầu lớn dần)

@@ -16,7 +16,7 @@ A regular polyhedron whose faces are regular $p$-gons, with $q$ faces at each ve
 
 A face has at least $3$ sides and a vertex lies on at least $3$ faces, so $p \ge 3$ and $q \ge 3$. The cube is $\{4, 3\}$. Ludwig Schläfli used these symbols for regular figures in each dimension [@schlafli1901].
 
-::: proposition prop:isp-schlafli-inequality (The Schläfli inequality)
+::: proposition prop:isp-schlafli-inequality (The Schläfli inequality) {lean="none: Lean proves the formulas and (p - 2)(q - 2) < 4 only for numbers V, E and F that are assumed to satisfy Euler's formula and the counts qV = 2E and pF = 2E; Lean has no polyhedra"}
 A regular polyhedron $\{p, q\}$ with $V$ vertices, $E$ edges and $F$ faces has
 $$\frac{1}{p} + \frac{1}{q} = \frac{1}{2} + \frac{1}{E}, \qquad V = \frac{2E}{q}, \qquad F = \frac{2E}{p}.$$
 In particular $(p - 2)(q - 2) < 4$.
@@ -26,9 +26,6 @@ In particular $(p - 2)(q - 2) < 4$.
 Count the pairs (face, edge of that face). Each face has $p$ edges and each edge lies on $2$ faces, so $pF = 2E$. Count the pairs (vertex, edge at that vertex) in the same way. Each vertex lies on $q$ edges and each edge has $2$ ends, so $qV = 2E$. Put $V = 2E/q$ and $F = 2E/p$ into Euler's formula $V - E + F = 2$, which @thm:sph-legendre-euler proves for each convex polyhedron. Divide by $2E$:
 $$\frac{1}{q} - \frac{1}{2} + \frac{1}{p} = \frac{1}{E}.$$
 The right side is positive, so $1/p + 1/q > 1/2$. Multiply by $2pq$: $2q + 2p > pq$, which is $(p - 2)(q - 2) < 4$.
-:::
-
-::: lean prop:isp-schlafli-inequality
 :::
 
 The pairs $(p, q)$ with $p, q \ge 3$ and $(p - 2)(q - 2) < 4$ are $(3, 3)$, $(3, 4)$, $(4, 3)$, $(3, 5)$ and $(5, 3)$. For each, the formula gives $E$, and then $V$ and $F$.

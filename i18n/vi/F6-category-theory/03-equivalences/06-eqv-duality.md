@@ -1,7 +1,7 @@
 ---
 title: Các đối ngẫu
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "c77085ff"
+source_hash: "0ad35b57"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Một đại số Boole là một tập $B$ với các phép toán $\wedge$ và 
 
 Một ánh xạ $f \colon X \to Y$ cho nghịch ảnh $f^{-1} \colon \mathcal{P}(Y) \to \mathcal{P}(X)$, và $f^{-1}$ giữ phép giao, phép hợp và phần bù. Đây là hàm tử tập lũy thừa phản biến của Chương 2, nay lấy giá trị trong $\mathsf{FinBool}$.
 
-::: theorem thm:eqv-boolean (Tập hữu hạn và đại số Boole hữu hạn)
+::: theorem thm:eqv-boolean (Tập hữu hạn và đại số Boole hữu hạn) {lean="none: thư viện này có hàm tử, nhưng chưa có chứng minh rằng nó là một tương đương"}
 Hàm tử phản biến $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P}(X)$, $f \mapsto f^{-1}$, là một tương đương đối ngẫu. Vậy $\mathsf{FinSet}^{\mathrm{op}} \simeq \mathsf{FinBool}$.
 :::
 
@@ -54,9 +54,6 @@ Hàm tử phản biến $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}
 *Mỗi đại số Boole hữu hạn là một tập lũy thừa.* Cho $B$ hữu hạn. Một nguyên tử là một phần tử cực tiểu của $B \setminus \{0\}$. Gọi $A$ là tập các nguyên tử và đặt $h(b) = \{a \in A : a \le b\}$. Với một nguyên tử $a$ và một $b$ bất kỳ, phần tử $a \wedge b$ bằng $0$ hoặc $a$, vì $a \wedge b \le a$. Nếu $a \wedge b = 0$ thì $a = a \wedge (b \vee b') = a \wedge b'$. Vậy $a$ nằm dưới $b$ hoặc dưới $b'$, và không nằm dưới cả hai, vì $b \wedge b' = 0$. Do đó $h(b') = A \setminus h(b)$. Ngoài ra $a \le b \wedge c$ khi và chỉ khi $a \le b$ và $a \le c$, nên $h(b \wedge c) = h(b) \cap h(c)$. Theo các luật De Morgan, $h$ cũng giữ $\vee$, và $h(0) = \varnothing$, $h(1) = A$. Vậy $h$ là một đồng cấu $B \to \mathcal{P}(A)$.
 
 Mỗi phần tử $b \ne 0$ có một nguyên tử nằm dưới nó, vì $B$ hữu hạn. Nếu $b \ne c$ thì $b \wedge c' \ne 0$ hoặc $c \wedge b' \ne 0$, vì nếu không thì $b \le c \le b$. Một nguyên tử nằm dưới $b \wedge c'$ thuộc $h(b)$ và không thuộc $h(c)$, nên $h$ là đơn ánh. Với $S \subseteq A$, gọi $s$ là cận trên nhỏ nhất của $S$. Một nguyên tử $a \notin S$ gặp mỗi $t \in S$ tại $0$, vì $a \wedge t$ hoặc bằng $0$, hoặc bằng cả $a$ lẫn $t$. Vậy $a \wedge s = 0$ theo tính phân phối, và $h(s) = S$. Do đó $h$ là một đẳng cấu $B \cong \mathcal{P}(A)$, và $\mathcal{P}$ đạt tới mọi vật sai khác đẳng cấu.
-:::
-
-::: lean thm:eqv-boolean
 :::
 
 Vậy một đại số Boole hữu hạn có $2^n$ phần tử, và một đồng cấu $\mathcal{P}(X) \to \mathcal{P}(Y)$ là nghịch ảnh của đúng một ánh xạ $Y \to X$. Có $|X|^{|Y|}$ đồng cấu như vậy. @fig:eqv-boolean cho thấy một đồng cấu trong số đó.

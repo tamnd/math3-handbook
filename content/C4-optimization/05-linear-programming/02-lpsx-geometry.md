@@ -14,10 +14,16 @@ $$ x_B = A_B^{-1} b , \qquad x_j = 0 \ \text{for } j \in N . $$ {#eq:lpsx-basic}
 The variables $x_j$ with $j$ in $B$ are basic, and the others are nonbasic.
 :::
 
+::: lean def:lpsx-basic-solution
+:::
+
 The basic solution satisfies $Ax = A_B x_B = b$, but it can have negative entries.
 
 ::: definition def:lpsx-basic-feasible (Basic feasible solution)
 A basic solution with $x_B \ge 0$ is a **basic feasible solution**, and then $B$ is a feasible basis.
+:::
+
+::: lean def:lpsx-basic-feasible
 :::
 
 The diet problem @eq:lpsx-diet-standard has $\binom53 = 10$ lists of three columns. All ten give invertible matrices, and four of them give basic feasible solutions:

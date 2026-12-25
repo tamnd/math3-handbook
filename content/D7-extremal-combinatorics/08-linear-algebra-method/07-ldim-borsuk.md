@@ -134,7 +134,7 @@ The equation for $\alpha$ is not a trick. It says that the derivative of $h(2x) 
 The growth is exponential, and it cannot be faster than exponential: $\chi(\mathbb{R}^n) \le (3 + o(1))^n$ as $n \to \infty$ [@larmanrogers1972]. The base 1.2071 can be improved. With vectors that have entries $-1, 0, 1$ Raigorodskii reached the base 1.239 [@raigorodskii2000], see @exr:ldim-raigorodskii.
 
 ::: pitfall pit:ldim-large (A statement for large $n$)
-The theorem does not say that $\chi(\mathbb{R}^n) \ge 1.2^n$ for each $n$. The factor $\frac{1}{n+1}$ and the gap between $\alpha n$ and the next prime are lost in $o(1)$. For a given $n$ use @eq:ldim-chi-prime. For $n = 10$ the prime $p = 2$ gives $\binom{10}{3} / \binom{10}{1} = 12$ colors, more than $1.2071^{10} \approx 6.6$, but other methods do better in small dimensions.
+The theorem does not say that $\chi(\mathbb{R}^n) \ge 1.2^n$ for each $n$. The factor $\frac{1}{n+1}$ and the gap between $\alpha n$ and the largest prime $p \le \alpha n$ are lost in $o(1)$. For a given $n$ use @eq:ldim-chi-prime. For $n = 10$ the prime $p = 2$ gives $\binom{10}{3} / \binom{10}{1} = 12$ colors, more than $1.2071^{10} \approx 6.6$, but other methods do better in small dimensions.
 :::
 
 ::: check chk:ldim-borsuk

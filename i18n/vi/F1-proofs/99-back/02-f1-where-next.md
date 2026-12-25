@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/F1-proofs/99-back/02-f1-where-next.md
-source_hash: "c1b115cb"
+source_hash: "ea54ffcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ D1 đếm. Sách bắt đầu từ các hàm của Chương 5, phép quy nạp v
 
 ## T1 Lý thuyết số sơ cấp
 
-Chương 9 đã kết thúc với đồng dư, các định lý của Fermat và Euler, định lý phần dư Trung Hoa và RSA. T1 hỏi những số nào là số chính phương modulo một số nguyên tố, những số nguyên tố nào là tổng của hai số chính phương, và những phương trình nào có nghiệm nguyên. Cột mốc của T1 là luật thuận nghịch bậc hai, với hai chứng minh, ở Chương 4 của nó. Chương 11 của T1 kiểm tra tính nguyên tố của các số lớn và phân tích chúng thành thừa số, là câu hỏi mà độ an toàn của RSA dựa vào. T1 dùng nhiều nhất Chương 8 và 9, cùng với Chương 3, 6 và 7 và nguyên lý chuồng bồ câu của Mục 10.2. Từ các sách phổ thông, T1 cũng dùng S15 và Chương 10 của S23. T4 Đường cong eliptic bắt đầu từ T1 và đã được viết. T2 Lý thuyết số đại số và T3 Lý thuyết số giải tích sẽ bắt đầu từ T1, và chúng chưa được viết.
+Chương 9 đã kết thúc với đồng dư, các định lý của Fermat và Euler, định lý phần dư Trung Hoa và RSA. T1 hỏi những số nào là số chính phương modulo một số nguyên tố, những số nguyên tố nào là tổng của hai số chính phương, và những phương trình nào có nghiệm nguyên. Cột mốc của T1 là luật thuận nghịch bậc hai, với hai chứng minh, ở Chương 4 của nó. Chương 11 của T1 kiểm tra tính nguyên tố của các số lớn và phân tích chúng thành thừa số, là câu hỏi mà độ an toàn của RSA dựa vào. T1 dùng nhiều nhất Chương 8 và 9, cùng với Chương 3, 6 và 7 và nguyên lý chuồng bồ câu của Mục 10.2. Từ các sách phổ thông, T1 cũng dùng S15 và Chương 10 của S23. T2 Lý thuyết số đại số, T3 Lý thuyết số giải tích và T4 Đường cong eliptic bắt đầu từ T1, và cả ba đều đã được viết.
 
 ## F2 Logic
 

@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P1-probability/99-back/02-p1-where-next.md
-source_hash: "6c79bf26"
+source_hash: "d280d347"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ N6 Độ đo dựng tích phân Lebesgue, và nó đã được viết. Mười 
 
 ## Xa hơn nữa
 
-Một số cuốn sách cần cuốn sách này qua P2 hoặc P3. D4 Phương pháp xác suất đã được viết. Nó chứng minh một đối tượng tồn tại bằng cách chọn ngẫu nhiên một đối tượng. Nó dùng các mômen bậc nhất và bậc hai của Chương 4, các bổ đề của Borel và Cantelli của Mục 2.5 và các cận của Mục 10.3. Nó cần D3 Lý thuyết đồ thị và P3. C5 Phân tích dữ liệu đã được viết, và nó cần P2. P4 Quá trình ngẫu nhiên sẽ tiếp tục Chương 12 sau P3, đến định lý Donsker, nói rằng một bước ngẫu nhiên được co giãn hội tụ theo phân phối tới chuyển động Brown.
+Một số cuốn sách cần cuốn sách này qua P2 hoặc P3. D4 Phương pháp xác suất đã được viết. Nó chứng minh một đối tượng tồn tại bằng cách chọn ngẫu nhiên một đối tượng. Nó dùng các mômen bậc nhất và bậc hai của Chương 4, các bổ đề của Borel và Cantelli của Mục 2.5 và các cận của Mục 10.3. Nó cần D3 Lý thuyết đồ thị và P3. C5 Phân tích dữ liệu đã được viết, và nó cần P2. P4 Quá trình ngẫu nhiên đã được viết. Nó tiếp tục Chương 12 sau P3, đến định lý Donsker, nói rằng một bước ngẫu nhiên được co giãn hội tụ theo phân phối tới chuyển động Brown.
 
 ## Sách
 
