@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:phie-opening
 1. Question 1 is in $\mathrm{NP}$, with "there is a set of $k$ vertices". Question 2 is in $\mathrm{coNP}$, with "for all sets of $k + 1$ vertices". Question 3 uses both quantifiers. It is in $\mathrm{NP}$ or in $\mathrm{coNP}$ only if $\mathrm{NP} = \mathrm{coNP}$, since it is complete for $\mathrm{DP}$ (@prop:phie-exact-independence, @pit:phie-dp).
 2. A proof that no set of $4$ vertices is independent: each of the $\binom{6}{4} = 15$ sets of $4$ vertices contains an edge.
-3. "There is an input $a$ such that $D(a) \neq C(a)$ for each circuit $D$ with fewer gates." If $C$ has at least $3$ gates, then $x_1 \wedge \neg x_1$ and $x_1 \vee \neg x_1$ have fewer gates, and one of them agrees with $C$ at $a$. So the statement is false for these $C$.
+3. It says: there is an input $a$ such that $D(a) \neq C(a)$ for each circuit $D$ with fewer gates. If $C$ has at least $3$ gates, then $x_1 \wedge \neg x_1$ and $x_1 \vee \neg x_1$ have fewer gates, and one of them agrees with $C$ at $a$. So the statement is false for these $C$.
 :::
 
 ::: answer chk:phie-levels
