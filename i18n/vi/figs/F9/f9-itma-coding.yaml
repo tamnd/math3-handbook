@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-itma-coding.py in Vietnamese.
+'never': 'không gặp'
+'once': 'một lần'
+'infinitely often': 'vô hạn lần'
+alt:
+  f9-itma-coding: "Cây nhị phân với gốc ở trên cùng và bốn tầng tiếp theo. Các đỉnh kết thúc bằng 1 là những hình vuông tô đặc, các đỉnh khác là những vòng tròn nhỏ rỗng. Bốn nhánh được vẽ đậm. Nhánh ngoài cùng bên trái, 000..., không có hình vuông nào. Nhánh 0101... có một hình vuông ở mỗi tầng thứ hai. Nhánh 1000... có một hình vuông, ở tầng thứ nhất. Nhánh ngoài cùng bên phải, 111..., có hình vuông ở mọi tầng dưới gốc."
