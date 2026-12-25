@@ -50,9 +50,10 @@ def eigenvalues(*cs):
     cs[0].point(xy(two), r"\mu", pos="above left", color="series2")
     cs[0].point(xy(1 / two), r"\bar\mu", pos="below left", color="series2")
     for x, s, p, col in ((9 / 5, r"\lambda", "above", "series1"), (5 / 9, r"1/\lambda", "above", "series1"),
-                         (-3 / 2, r"\mu", "above", "series2"), (-2 / 3, r"1/\mu", "above right", "series2")):
+                         (-3 / 2, r"\mu", "above", "series2"), (-2 / 3, "", "above", "series2")):
         assert min(abs(VALUES[1] - x)) < 1e-9
         cs[1].point((x, 0), s, pos=p, color=col, size="footnotesize")
+    cs[1].label((-0.53, 0.36), r"1/\mu", pos="center", color="series2", size="footnotesize")
     c = cs[2]
     for w in (LAM, np.conj(LAM)):
         c.helper((0, 0), xy(w))

@@ -42,7 +42,8 @@ def maslov(a, b, c, d):
     deg = math.degrees
     for p in (a, b, c, d):
         p.view(-1.42, 1.5, -1.42, 1.42)
-    for p, lines in ((a, ((0, "0, 4"), (45, "1"), (90, "2"), (135, "3"))), (c, ((0, "0, 2, 4"), (50, "1"), (-50, "3")))):
+    for p, lines in ((a, ((0, "0, 4"), (45, "1"), (90, "2"), (135, "3"))),
+                     (c, ((0, "0, 2, 4"), (50, "1"), (-50, "3")))):
         for x, s in lines:
             e = direction(math.radians(x), 1.05)
             p.segment((-e[0], -e[1]), e, color="accent" if x == 0 else "ink", width=1.2 if x == 0 else 0.8)
@@ -58,7 +59,8 @@ def maslov(a, b, c, d):
     assert abs(top - 100) < 1e-9
     d.arc((0, 0), 1, 6, top - 5, color="accent", width=1.2, arrow="<->")
     d.arc((0, 0), 1, -top + 5, -6, color="accent", width=1.2, arrow="<->")
-    for p, pts in ((b, ((0, "0, 4"), (90, "1"), (180, "2"), (270, "3"))), (d, ((0, "0, 2, 4"), (top, "1"), (-top, "3")))):
+    for p, pts in ((b, ((0, "0, 4"), (90, "1"), (180, "2"), (270, "3"))),
+                   (d, ((0, "0, 2, 4"), (top, "1"), (-top, "3")))):
         for x, s in pts:
             q = direction(math.radians(x))
             p.point(q, r=1.7)

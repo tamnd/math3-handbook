@@ -61,7 +61,7 @@ def polar(a, b):
     a.arrow(p, u + 0.12 * (p - u), color="ink")
     a.point(p, "P", pos="below", halo=False)
     a.point(u, "U", pos="right", color="series1")
-    a.label(torus(math.radians(150), 0.0, 0.0), "U(1)", pos="center", color="series1", halo=True)
+    a.label((0, 0.56), "U(1)", pos="center", color="series1")
     T = np.linspace(0, 2 * math.pi, 181)
     b.view(-1.75, 1.95, -1.3, 1.5)
     b.axes(-1.7, 1.7, -1.2, 1.2, xlabel="q", ylabel="p", xticks=(), yticks=(), over=0.15, zero="")
