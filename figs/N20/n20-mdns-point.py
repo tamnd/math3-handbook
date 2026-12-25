@@ -44,8 +44,9 @@ for x, _, low, high in CURVES:
     for u in np.linspace(-2.9, -1.1, 200):
         assert abs(q(x, u) - q(x, u - 1)) < 3e-3
     DATA[x] = v
-ALT = ("Two curves over the axis log to the base 3 of r, from -3 to 0. The upper curve belongs to the point 1/4. It has a sharp peak "
-       "at 0.7743 in each period and falls to 0.5610. The lower curve belongs to the point 0 and runs between 0.4170 and 0.6458.")
+ALT = ("Two curves over the axis log to the base 3 of r, from -3 to 0. The upper curve belongs to the point 1/4. It "
+       "has a sharp peak at 0.7743 in each period and falls to 0.5610. The lower curve belongs to the point 0 and "
+       "runs between 0.4170 and 0.6458. In the first fifth of each period the two curves are the same line.")
 
 
 @figure("n20-mdns-point", size=(FULL * 0.95, 2.5), aspect="auto", alt=ALT)
@@ -56,6 +57,6 @@ def draw(c):
         for y in (low, high):
             c.segment((-3.12, y), (0, y), color="muted", width=0.45, dash="dashed")
             c.label((0, y), f"{y:.4f}", pos="right", gap=4, color=color, size="footnotesize")
-        c.path(list(zip(us, DATA[x])), color=color, width=1.1)
+        c.path(list(zip(us, DATA[x])), color=color, width=1.9 if x else 0.8)
     c.label((math.log(0.25, 3), 2 ** (S - 1)), r"x = \tfrac14", pos="above", gap=4, color="series1")
     c.label((math.log(2 / 3, 3) - 1, 4 ** -S), "x = 0", pos="below", gap=4, color="series2")

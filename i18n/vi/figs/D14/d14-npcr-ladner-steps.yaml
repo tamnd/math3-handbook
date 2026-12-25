@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-npcr-ladner-steps.py in Vietnamese.
+alt:
+  d14-npcr-ladner-steps: "Một đồ thị có năm bậc nằm ngang. Trục cho n có thang lôgarit và đi từ 1 đến 10 lũy thừa 6. Hàm H bằng 1 lúc đầu và tăng thêm một tại 37, 506, 6991 và 102564, nên H bằng 5 ở đầu bên phải. Các đường thẳng đứng nét chấm nối các bước nhảy với các số của chúng trên trục."

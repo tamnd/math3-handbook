@@ -60,8 +60,8 @@ ALT = ("Two panels. Left: a square box with its two axes drawn, the horizontal a
        "vertical one in grey; a point q_u on the horizontal axis inside a small box, a point q_s on the vertical "
        "axis inside another small box, a dashed loop leaving the right of the square and coming back in at the top "
        "from q_u to q_s, and a tall thin strip D around the vertical axis. Right: D magnified, with two thin "
-       "vertical strips D_0 and D_1 and two horizontal strips across D, one at the bottom and one near the top, "
-       "meeting in four small rectangles.")
+       "vertical strips D_0 and D_1 and two horizontal strips across D, one a little above the bottom and one near "
+       "the top, meeting in four small rectangles.")
 
 
 @figure("n10-hors-homoclinic", size=(FULL, 2.6), panels=2, share=False, ratios=(1.25, 1), alt=ALT)

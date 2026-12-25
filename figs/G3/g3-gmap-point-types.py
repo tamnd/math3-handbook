@@ -39,7 +39,8 @@ for v in np.linspace(-3, 3, 13):
     assert abs(e + math.cos(v) * (A + R * math.cos(v))) < 1e-6 and abs(g + R) < 1e-6
 assert unit_normal(torus, 0.3, 0.0) @ np.array([math.cos(0.3), math.sin(0.3), 0]) > 0.99
 ALT = ("A torus seen from above at an angle. Its outer half, away from the hole, is dark; its inner half, around the "
-       "hole, is light. Two thick circles run around the top and the bottom of the torus where the two halves meet.")
+       "hole, is light. A thick circle runs around the top of the torus where the two halves meet; the matching "
+       "circle at the bottom is hidden.")
 
 
 @figure("g3-gmap-point-types", size=(FULL * 0.7, 2.2), view=(-60, 35), alt=ALT)
@@ -50,5 +51,5 @@ def types(ax):
     s.surface(grid(torus, 0, 2 * math.pi, math.pi / 2, 3 * math.pi / 2, 72, 18), color="accent", edge="accent",
               width=0.03, k=(0.6, 0.95))
     for v in (math.pi / 2, -math.pi / 2):
-        s.curve([torus(u, v) for u in np.linspace(0, 2 * math.pi, 145)], color="ink", width=1.2, bias=0.05)
+        s.curve([torus(u, v) for u in np.linspace(0, 2 * math.pi, 145)], color="ink", width=1.2, bias=0.2)
     s.draw()

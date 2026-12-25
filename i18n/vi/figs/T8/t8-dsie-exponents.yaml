@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsie-exponents.py in Vietnamese.
+alt:
+  t8-dsie-exponents: "Năm dãy điểm với các bậc n = 2 đến 10, được nối bằng các đoạn thẳng. Số mũ n của Liouville tăng nhanh nhất. Số mũ n/2 + 1 của Thue tăng với một nửa độ dốc. Số mũ của Siegel, vẽ nét đứt, bằng số mũ của Thue cho đến n = 6 và nằm dưới nó từ n = 7 trở đi. Số mũ của Dyson, căn bậc hai của 2n, tăng chậm hơn. Số mũ của Roth là hằng số 2. Cả năm dãy đều bắt đầu từ 2 với n = 2."

@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-npcr-between.py in Vietnamese.
+'NP-complete': 'NP-đầy đủ'
+'coNP-complete': 'coNP-đầy đủ'
+'factoring': 'phân tích thừa số'
+'graph isomorphism': 'đẳng cấu đồ thị'
+alt:
+  d14-npcr-between: "Hai hình elip lớn có phần chung. Hình bên trái là NP và hình bên phải là coNP. Một hình elip nhỏ P nằm ở nửa dưới của phần chung, và một chấm cho bài toán phân tích thừa số nằm phía trên P, trong phần chung nhưng ngoài P. Đầu bên trái của NP được tô màu và có nhãn NP-đầy đủ, và đầu bên phải của coNP được tô màu và có nhãn coNP-đầy đủ. Một chấm cho bài toán đẳng cấu đồ thị nằm trong NP, ngoài coNP và ngoài phần tô màu."

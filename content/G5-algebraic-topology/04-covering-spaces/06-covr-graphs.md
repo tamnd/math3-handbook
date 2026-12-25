@@ -10,7 +10,7 @@ Let $S = \{ a_1, \dots, a_k \}$ and let $X_k = \bigvee_S S^1$ be the bouquet of 
 
 Let $H$ be a subgroup of $F_k$. Its Schreier graph $\Sigma_H$ has a vertex for each right coset $H g$ and an arrow labelled $a_i$ from $H g$ to $H g a_i$, as in @sec:pres-nielsen-schreier. We view it as a topological graph (@def:svk-graph), and we let $p \colon \Sigma_H \to X_k$ send each vertex to $x_0$ and each arrow labelled $a_i$ once round the circle $a_i$, in its direction.
 
-::: proposition prop:covr-schreier (Schreier graphs as covering spaces)
+::: proposition prop:covr-schreier (Schreier graphs as covering spaces) {lean="none: Mathlib has no Schreier graph"}
 The map $p \colon \Sigma_H \to X_k$ is a covering map, $\Sigma_H$ is connected, and
 $$ p_* \pi_1(\Sigma_H, H) = H . $$ {#eq:covr-schreier-subgroup}
 Each path-connected covering space of $X_k$ is isomorphic to a Schreier graph $\Sigma_H$, and the number of its sheets is the index of $H$.
@@ -24,7 +24,7 @@ The lift of the loop $\varphi_w$ from the vertex $H$ runs through the arrows tha
 
 Number the vertices of an $n$-sheeted covering graph $1, \dots, n$, with $1$ as the basepoint. For each label $a_i$, the arrows labelled $a_i$ define a permutation $\sigma_i$ that sends the start of each arrow to its end. Conversely, $k$ permutations define a covering graph, by the proof above. It is connected exactly when $\sigma_1, \dots, \sigma_k$ generate a transitive group, and a new numbering conjugates all $\sigma_i$ by one permutation.
 
-::: corollary cor:covr-permutations (Finite coverings of a bouquet)
+::: corollary cor:covr-permutations (Finite coverings of a bouquet) {lean="none: the proof needs the classification of covering spaces, which Mathlib does not have"}
 Consider the $k$-tuples $(\sigma_1, \dots, \sigma_k)$ of permutations of $\{ 1, \dots, n \}$ that generate a transitive group. Up to the conjugation of all $\sigma_i$ by one permutation, they correspond to the connected $n$-sheeted covering spaces of $X_k$, up to isomorphism. The subgroups of index $n$ in $F_k$ correspond to the same $k$-tuples up to the conjugation by the permutations that fix $1$. A covering space is normal exactly when the permutations that commute with all $\sigma_i$ act transitively.
 :::
 
@@ -66,7 +66,7 @@ Input: reduced words $w_1, \dots, w_m$ in $S^{\pm 1}$. Output: a folded labelled
 
 Each step lowers the number of arrows by one, so the algorithm stops after fewer than $|w_1| + \dots + |w_m|$ folds. The function `Fold` in `examples/G5/covers/covers.go` keeps the vertices in a union-find structure and gives the same graph.
 
-::: proposition prop:covr-folding (What the folded graph decides)
+::: proposition prop:covr-folding (What the folded graph decides) {lean="none: Mathlib has no folded graph"}
 Let $\Gamma_H$ be the output of @alg:covr-fold, with $V$ vertices.
 
 1. A reduced word $w$ lies in $H$ if and only if $w$ reads a closed walk from $v_0$ in $\Gamma_H$.
@@ -94,7 +94,7 @@ Stallings folding for $H = \langle a^2, b, a b a^{-1} \rangle$, with arrows labe
 
 Let $s_n$ be the number of subgroups of index $n$ in $F_2$, and let $t_n$ be the number of pairs $(\sigma, \tau)$ of permutations of $\{ 1, \dots, n \}$ that generate a transitive group. Hall computed $s_n$ in 1949 by a recursion [@hall1949].
 
-::: proposition prop:covr-hall-count (Hall's count)
+::: proposition prop:covr-hall-count (Hall's count) {lean="none: the proof needs the classification of covering spaces, which Mathlib does not have"}
 For $n \ge 1$, $t_n = (n - 1)! \, s_n$, and
 $$ s_n = n \cdot n! - \sum_{j = 1}^{n - 1} (n - j)! \, s_j . $$ {#eq:covr-hall}
 So $s_1, \dots, s_5$ are $1$, $3$, $13$, $71$ and $461$.
@@ -132,7 +132,7 @@ Let $n \ge 2$, and let $\mathrm{Conf}_n$ be the set of the $n$-tuples $(z_1, \do
 $$ B_n = \pi_1(\mathrm{UConf}_n) , $$ {#eq:covr-braid-group}
 and the pure braid group is $P_n = \pi_1(\mathrm{Conf}_n)$. A loop in $\mathrm{UConf}_n$ moves $n$ points in the plane and brings the set back to itself. Draw the graph of the motion in $\mathbb{C} \times I$: the $n$ points trace $n$ strands that never meet, as in the braids of A3.
 
-::: proposition prop:covr-braids (Braids and permutations)
+::: proposition prop:covr-braids (Braids and permutations) {lean="none: Mathlib has no braid group"}
 The covering map $q \colon \mathrm{Conf}_n \to \mathrm{UConf}_n$ is normal with $n!$ sheets, and there is a surjective homomorphism $B_n \to S_n$ with kernel $q_* P_n \cong P_n$.
 :::
 

@@ -24,8 +24,8 @@ B = R(30) @ np.diag([6.0, 0.15]) @ R(-50)
 SA, UA, VA = svd_checked(A)
 SB, UB, VB = svd_checked(B)
 assert np.isclose(SA[0] / SA[1], 3) and np.isclose(SB[0] / SB[1], 40)
-ALT = ("Two ellipses that are images of the unit circle. The left one is wide, with axes in ratio 3. The right one "
-       "is a thin needle, with axes in ratio 40.")
+ALT = ("Two ellipses that are images of the unit circle. The left one is broad and stands almost upright, with axes "
+       "in ratio 3. The right one is a thin needle, with axes in ratio 40.")
 
 
 @figure("a1-condition-ellipse", size=(FULL, 2.4), panels=2, alt=ALT)

@@ -16,8 +16,8 @@ from g4kit import Scene, grid, sphere, tangent_frame
 from mhb.figlib import FULL, figure
 
 DATA = []
-for k, (u, lat, a, l, c) in enumerate([(0.2, 0.5, 0.3, 0.45, 0.6), (1.3, -0.2, 2.0, 0.4, 0.8),
-                                        (2.4, 0.9, 4.1, 0.4, 0.7), (3.6, 0.1, 1.0, 0.45, 0.9),
+for k, (u, lat, a, l, c) in enumerate([(0.2, 0.5, 0.3, 0.45, 0.6), (4.2, 0.95, 2.0, 0.4, 0.8),
+                                        (6.0, -0.5, 4.1, 0.4, 0.7), (3.9, 0.1, 1.0, 0.45, 0.9),
                                         (4.7, -0.7, 3.0, 0.4, 0.8), (5.6, 0.3, 5.2, 0.45, 0.5)]):
     p = sphere(u, lat)
     e1, e2 = tangent_frame(p)
@@ -37,8 +37,8 @@ def whitney(a, b):
     s = Scene(a)
     s.surface(S, color="series4", edge="series4", width=0.05, k=(0.4, 0.9))
     for p, v, c, _ in DATA:
-        s.arrow(p * 1.01, p * 1.01 + v, color="series1", width=0.8)
-        s.arrow(p * 1.01, p * (1.01 + c), color="series2", width=0.8)
+        s.arrow(p * 1.01, p * 1.01 + v, color="series1", width=0.8, bias=0.2)
+        s.arrow(p * 1.01, p * (1.01 + c), color="series2", width=0.8, bias=0.2)
     s.draw()
     s = Scene(a)
     for p, *_ in DATA:

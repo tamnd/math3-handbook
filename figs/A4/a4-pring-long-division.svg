@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.78pt" height="202.9pt" viewBox="0 0 209.78 202.9">
 <!-- figure a4-pring-long-division from figs/A4/a4-pring-long-division.py, function long_division; fig:pring-long-division -->
-<metadata id="m3-figure">{"name": "a4-pring-long-division", "source": "figs/A4/a4-pring-long-division.py", "function": "long_division", "labels": ["fig:pring-long-division"], "sha256": "27ed2aadbe91922df7cc6c5197395951b5982ab44b25aa31d34de57276378bab", "alt": "Seven rows of five cells under the powers x^4, x^3, x^2, x and 1. The rows read: f = 1 0 0 3 1; x^2 g = 1 -1 2 0 0; then 1 -2 3 1 from x^3 on; x g = 1 -1 2 from x^3 on; then -1 1 1 from x^2 on; -g = -1 1 -2; and the remainder 3 in the last column. Beside the three multiples of g stand the quotient terms x^2, x and -1, and a line under each multiple marks a subtraction."}</metadata>
+<metadata id="m3-figure">{"name": "a4-pring-long-division", "source": "figs/A4/a4-pring-long-division.py", "function": "long_division", "labels": ["fig:pring-long-division"], "sha256": "2bc2f16f9b5a967868cdcb372eaaa4f9c762351da8eaf4baf1d2da4509eb77a4", "alt": "Seven rows of five cells under the powers x^4, x^3, x^2, x and 1. The rows read: f = 1 0 0 3 1; x^2 g = 1 -1 2 0 0; then 1 -2 3 1 from x^3 on; x g = 1 -1 2 0 from x^3 on; then -1 1 1 from x^2 on; -g = -1 1 -2; and the remainder 3 in the last column. Beside the three multiples of g stand the quotient terms x^2, x and -1, and a line under each multiple marks a subtraction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

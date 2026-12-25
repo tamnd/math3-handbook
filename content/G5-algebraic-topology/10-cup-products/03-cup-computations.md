@@ -14,7 +14,7 @@ So $\partial \sigma = \partial \tau = a + b - c$. For a $2$-simplex the front ed
 The Delta complex of the torus, a square with the opposite sides glued and the diagonal $c$. The cocycle $\alpha = a^* + c^*$ is drawn as the vertical curve $A'$, which crosses $a$ and $c$ once and misses $b$. The cocycle $\beta = b^* + c^*$ is the horizontal curve $B'$. In each triangle a solid arrow marks the front edge, read by the first factor of a cup product, and a dashed arrow marks the back edge, read by the second.
 :::
 
-::: proposition prop:cup-torus (The ring of the torus)
+::: proposition prop:cup-torus (The ring of the torus) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $\alpha, \beta \in H^1(T)$ be the basis dual to the loops $a$ and $b$, and let $\gamma \in H^2(T)$ be the generator with $\gamma [T] = 1$, where $[T] = [\sigma - \tau]$ generates $H_2(T)$. Then
 $$ \alpha \smile \alpha = \beta \smile \beta = 0 , \qquad \alpha \smile \beta = \gamma = - \beta \smile \alpha . $$ {#eq:cup-torus}
 :::
@@ -55,7 +55,7 @@ So in the basis $\alpha$, $\beta$ the cup product $H^1 \times H^1 \to H^2$ has t
 
 Let $x_0 \in X$ and $y_0 \in Y$ be points such that $(X, \{ x_0 \})$ and $(Y, \{ y_0 \})$ are good pairs. Let $i_X \colon X \to X \vee Y$ and $i_Y$ be the inclusions, and let $r_X \colon X \vee Y \to X$ be the map that sends $Y$ to $x_0$, and $r_Y$ the same for $Y$.
 
-::: proposition prop:cup-wedge (The ring of a wedge sum)
+::: proposition prop:cup-wedge (The ring of a wedge sum) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 For $n \ge 1$ the map $(a, b) \mapsto r_X^* a + r_Y^* b$ is an isomorphism $H^n(X; R) \oplus H^n(Y; R) \to H^n(X \vee Y; R)$, with the inverse $(i_X^*, i_Y^*)$. For $a \in H^p(X; R)$ and $b \in H^q(Y; R)$ with $p, q \ge 1$,
 $$ r_X^* a \smile r_Y^* b = 0 . $$
 So in degrees $n \ge 1$ the ring of $X \vee Y$ is the product of the rings of $X$ and $Y$.
@@ -65,7 +65,7 @@ So in degrees $n \ge 1$ the ring of $X \vee Y$ is the product of the rings of $X
 The inclusions give a chain map $C_\bullet(X, x_0) \oplus C_\bullet(Y, y_0) \to C_\bullet(X \vee Y, x_0)$ of free chain complexes. It is an isomorphism on homology by @eq:exc-wedge, so by @cor:coh-quasi-iso it is an isomorphism on cohomology. For $n \ge 1$ the relative groups of a pair $(Z, \text{point})$ equal the absolute ones, by the sequence of the pair. So $(i_X^*, i_Y^*)$ is an isomorphism for $n \ge 1$. Now $r_X i_X$ is the identity, and $r_X i_Y$ is constant, so it induces $0$ in the degrees $n \ge 1$. Hence $(i_X^*, i_Y^*)$ sends $r_X^* a + r_Y^* b$ to $(a, b)$, and it is the inverse map. For the product, $i_X^*(r_X^* a \smile r_Y^* b) = a \smile (r_Y i_X)^* b = 0$, and in the same way $i_Y^*$ of the product is $0$. Since $(i_X^*, i_Y^*)$ is injective in degree $p + q$, the product is $0$.
 :::
 
-::: proposition prop:cup-torus-not-wedge (The torus is not a wedge)
+::: proposition prop:cup-torus-not-wedge (The torus is not a wedge) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 The torus $T^2$ and $W = S^1 \vee S^1 \vee S^2$ have isomorphic cohomology groups but are not homotopy equivalent. With any coefficient ring $R \ne 0$, each product of two classes of degree $1$ is $0$ in $H^*(W; R)$, but not in $H^*(T^2; R)$.
 :::
 
@@ -83,7 +83,7 @@ that is the identity on the loops $a_i$ and $b_i$ (@fig:cup-genus-two).
 The surface $M_2$ of genus $2$. (a) The octagon with the word $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ and the diagonal that cuts it into $P_1$ and $P_2$. (b) Curves on the surface that represent the classes $\alpha_1, \beta_1, \alpha_2, \beta_2$, as $A'$ and $B'$ represent $\alpha$ and $\beta$ in @fig:cup-torus-delta. The curves of $\alpha_i$ and $\beta_i$ meet in one point, and curves of different handles do not meet. So $\alpha_i \beta_i$ is the generator, and the other products of two different curves are $0$.
 :::
 
-::: proposition prop:cup-surfaces (The ring of a surface)
+::: proposition prop:cup-surfaces (The ring of a surface) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $\alpha_1, \beta_1, \ldots, \alpha_g, \beta_g \in H^1(M_g)$ be the basis dual to the loops $a_1, b_1, \ldots, a_g, b_g$, and let $\gamma \in H^2(M_g)$ be the generator with $\gamma [M_g] = 1$. Then
 $$ \alpha_i \beta_i = \gamma = - \beta_i \alpha_i , $$
 and all other products of two basis elements are $0$. So the matrix of the cup product on $H^1(M_g)$ is the block matrix with $g$ blocks $\left( \begin{smallmatrix} 0 & 1 \\ -1 & 0 \end{smallmatrix} \right)$ on the diagonal.

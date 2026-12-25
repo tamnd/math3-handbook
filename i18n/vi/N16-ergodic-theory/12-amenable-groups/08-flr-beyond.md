@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài một ánh xạ"
 source: content/N16-ergodic-theory/12-amenable-groups/08-flr-beyond.md
-source_hash: "daa269a7"
+source_hash: "0f7316a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Nếu $p_S = 0$, thì $\varphi_S = 0$ trên $X$. Nếu $p_S \ne 0$, thì $\varph
 ::: proof
 Mỗi bit $x_u$ là một tổng modulo $2$ của hữu hạn bit tự do. Ta tìm được tổng này bằng cách dùng nhiều lần quy tắc $x_{i,j} + x_{i+1,j} + x_{i,j+1} = 0$. Các giá trị thỏa mãn cùng quy tắc ấy, $p_{i,j} + p_{i+1,j} + p_{i,j+1} = 0$. Vậy có một tập hữu hạn $W$ các vị trí tự do với $\varphi_S = \varphi_W$ trên $X$ và $p_S = p_W$.
 
-Giá trị của các vị trí tự do là $a^i$ với $i \in \mathbb{Z}$ và $(1 + a)^j$ với $j < 0$. Không có tổng nào của hữu hạn giá trị khác nhau trong số này bằng $0$. Nếu có một lũy thừa $(1 + a)^j$ với $j < 0$ xuất hiện, thì tổng có một cực điểm tại $a = 1$. Nếu không, thì nó là một tổng của các lũy thừa khác nhau của $a$. Vậy $p_W = 0$ khi và chỉ khi $W$ rỗng. Trong trường hợp này $\varphi_W = 0$. Nếu $W$ khác rỗng, thì $\varphi_W$ là một tổng modulo $2$ của các bit cân đối độc lập, nên nó là một bit cân đối.
+Giá trị của các vị trí tự do là $a^i$ với $i \in \mathbb{Z}$ và $(1 + a)^j$ với $j < 0$. Không có tổng nào của một hay nhiều (hữu hạn) giá trị khác nhau trong số này bằng $0$. Nếu có một lũy thừa $(1 + a)^j$ với $j < 0$ xuất hiện, thì tổng có một cực điểm tại $a = 1$. Nếu không, thì nó là một tổng của các lũy thừa khác nhau của $a$. Vậy $p_W = 0$ khi và chỉ khi $W$ rỗng. Trong trường hợp này $\varphi_W = 0$. Nếu $W$ khác rỗng, thì $\varphi_W$ là một tổng modulo $2$ của các bit cân đối độc lập, nên nó là một bit cân đối.
 :::
 
 ::: proposition prop:flr-ledrappier (Ledrappier)

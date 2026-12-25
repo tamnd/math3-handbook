@@ -1,0 +1,10 @@
+key: cookmertz2024
+type: inproceedings
+authors: [James Cook, Ian Mertz]
+title: "Tree Evaluation Is in Space O(log n · log log n)"
+venue: "Proceedings of the 56th Annual ACM Symposium on Theory of Computing"
+pages: 1268-1278
+year: 2024
+doi: 10.1145/3618260.3649664
+open: false
+note: Evaluates a tree of functions in little space by adding values to registers that are in use, over a finite field with a polynomial number of elements.

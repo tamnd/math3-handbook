@@ -84,8 +84,9 @@ def cut(order):
 
 
 ALT = ("Two panels. Left: against beta from 0 to 0.5, the exact ground state energy rising from 1 to 1.24, and four "
-       "partial sums that agree with it near 0 and then leave the frame, the higher orders sooner. Right: the "
-       "error on a log scale against the order K; for beta = 0.01 it falls steadily to about 1e-13 at K = 10; "
+       "partial sums that agree with it near 0 and then part from it: the first order runs above it and the second "
+       "below it as far as beta = 0.5, the third leaves upwards near 0.4 and the fourth downwards near 0.32. Right: "
+       "the error on a log scale against the order K; for beta = 0.01 it falls steadily to about 1e-13 at K = 10; "
        "for beta = 0.1 it falls to about 1e-3 at K = 6 and then rises again.")
 
 
@@ -96,8 +97,8 @@ def anharmonic(a, b):
     for order, col in zip(range(1, 5), cols):
         a.curve(cut(order), color=col, width=0.8)
     a.curve(list(zip(BS.tolist(), EB)), color="series1", width=1.4)
-    a.label((0.5, EB[-1]), "E(\\beta)", pos="below left", size="scriptsize", color="series1")
-    b.axes(0, 12, -14, 0, xlabel="K", ylabel="\\log_{10} \\text{error}", xticks=[2, 4, 6, 8, 10, 12],
+    a.label((0.5, EB[-1]), "E(\\beta)", pos="right", size="scriptsize", color="series1")
+    b.axes(0, 12, -14, 1, xlabel="K", ylabel="\\log_{10} \\text{error}", xticks=[2, 4, 6, 8, 10, 12],
            yticks=[-12, -8, -4, 0], origin=(0, -14))
     for errs, col, name, pos in ((ERR01, "series1", "\\beta = 0.01", "right"),
                                  (ERR1, "series2", "\\beta = 0.1", "above left")):

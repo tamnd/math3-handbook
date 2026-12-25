@@ -33,8 +33,9 @@ for k in KS:
     assert abs(-d2 - k * k * math.sin(k * x)) < 1e-5
 
 ALT = ("Two panels. Left: three sine waves starting at 0 at the origin, with frequencies 1/2, 1 and 2, the slowest "
-       "making one arch over the interval and the fastest four full oscillations; none decays. Right: the curve "
-       "x e^(-x^2/2), which rises to about 0.61 at x = 1 and decays, with dots of its sine transform lying on it.")
+       "making one full oscillation, an arch and a trough, over the interval and the fastest four full oscillations; "
+       "none decays. Right: the curve x e^(-x^2/2), which rises to about 0.61 at x = 1 and decays, with dots of its "
+       "sine transform lying on it.")
 
 
 @figure("n12-spub-halfline", size=(FULL, 1.9), panels=2, aspect="auto", share=False, alt=ALT)
@@ -44,8 +45,8 @@ def halfline(a, b):
     for k, col in zip(KS, COLS):
         a.function(lambda x, k=k: np.sin(k * x), 0, XMAX, n=400, color=col, width=1.0)
     a.label((math.pi, 1.0), r"k = \tfrac12", pos="above", size="scriptsize", color="series1")
-    a.label((math.pi / 2, 1.0), "k = 1", pos="above left", size="scriptsize", color="series2")
-    a.label((9 * math.pi / 4, 1.0), "k = 2", pos="above", size="scriptsize", color="series3")
+    a.label((5 * math.pi / 2, 1.0), "k = 1", pos="above", size="scriptsize", color="series2")
+    a.label((13 * math.pi / 4, 1.0), "k = 2", pos="above", size="scriptsize", color="series3")
     b.axes(0, 5, 0, 0.75, xlabel="x, k", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[0.25, 0.5])
     b.function(u, 0, 5, n=300, color="series1")
     for k, s in DOTS:

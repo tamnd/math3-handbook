@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: nhóm quay"
 source: content/G5-algebraic-topology/04-covering-spaces/07-covr-link-g4.md
-source_hash: "0a476fc1"
+source_hash: "ccc9c658"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ G4 tìm thấy một vòng các phép quay không co lại được, trong khi c
 
 G4 dựng một ánh xạ $\rho \colon S^3 \to SO(3)$ từ các quaternion đơn vị, với $\rho(q)(v) = q v \bar{q}$ (@thm:lgp-su2-so3). Nó là một đồng cấu lên $SO(3)$ với hạt nhân $\{ 1, -1 \}$, và nó cảm sinh một phép đồng phôi từ $S^3 / \{ \pm 1 \} = \mathbb{R}P^3$ lên $SO(3)$.
 
-::: proposition prop:covr-so3 (Nhóm cơ bản của nhóm quay)
+::: proposition prop:covr-so3 (Nhóm cơ bản của nhóm quay) {lean="none: chứng minh cần phủ của nhóm quay bởi mặt cầu ba chiều, mà Mathlib không có"}
 Ánh xạ $\rho$ là một ánh xạ phủ $2$ lá, $S^3$ là phủ phổ dụng của $SO(3)$, và $\pi_1(SO(3)) \cong \mathbb{Z}/2$. Lớp không tầm thường là lớp của vòng $\gamma$ gồm các phép quay $R(\mathbf{n}, \theta)$, $0 \le \theta \le 2 \pi$, quanh một trục $\mathbf{n}$.
 :::
 

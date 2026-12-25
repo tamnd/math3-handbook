@@ -79,7 +79,7 @@ assert crossings(0) == [0, 0, 1] and crossings(1) == [0, 1]
 IMAGES = [[apply(p) for p in R1], [apply(p) for p in R2]]
 
 ALT = ("Two panels. Left: a dashed unit square with dots at its corners; a large tilted square standing on the "
-       "origin, labelled R1, and on its upper left side a smaller tilted square, labelled R2, whose top corner is "
+       "origin, labelled R1, and on its upper left side a smaller tilted square, labelled R2, whose right corner is "
        "the point (0, 1). Right: the same two squares and their neighbours in a tiling of the plane by tilted "
        "squares of the two sizes, with two long thin shaded rectangles across them, sloping gently upwards.")
 
@@ -108,7 +108,7 @@ def cat_markov(a, b):
         b.region(img, color="accent", k=0.5 if k == 0 else 0.7, edge="accent", width=style.VECTOR)
         top = max(img, key=lambda p: (round(p[1], 6), p[0]))
         b.label(top, f"A(R_{k + 1})", pos="above right" if k == 0 else "above", size="scriptsize",
-                color="accent")
+                color="accent", halo=k == 1)
     for k, r in enumerate((R1, R2)):
         b.label((sum(p[0] for p in r) / 4, sum(p[1] for p in r) / 4), f"R_{k + 1}", pos="center",
                 size="scriptsize")

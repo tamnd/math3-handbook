@@ -1,7 +1,7 @@
 ---
 title: "Các phép quay của các nhóm compact"
 source: content/N16-ergodic-theory/05-invariant-measures/04-uqe-groups.md
-source_hash: "88b1c3f8"
+source_hash: "f842b763"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bây giờ cho $\mu, \nu \in M(G, R_a)$. Ta lấy tích phân của $f(xy) = f(y
 
 *Từ 2 suy ra 1.* Giả sử bao đóng $H$ của các lũy thừa không phải là $G$, và cho $g \in G \setminus H$. Vì $H$ là một nhóm con, $H$ và $Hg$ rời nhau. Cả hai đều compact, và $R_a$ đưa mỗi tập vào chính nó. Vậy $R_a$ có hai độ đo bất biến, theo @prop:uqe-set.
 
-*Từ 3 suy ra 1.* Cho $m$ là độ đo ở 3. Một tập mở khác rỗng $U$ có $m(U) > 0$, vì $G$ là hợp của hữu hạn tập tịnh tiến $gU$ có cùng độ đo. Theo @thm:uqe-generic có một $x \in G$ là điểm điển hình của $m$. Khi đó các điểm $a^n x$ với $n \ge 0$ gặp mỗi tập $U$ như vậy. Thật vậy, nếu không thì một hàm liên tục $f \ge 0$ bằng $0$ bên ngoài $U$ và không bằng $0$ khắp nơi sẽ có các trung bình bằng $0$, trong khi $\int f \, dm > 0$. Vậy các điểm $a^n x$ trù mật, và các lũy thừa $a^n = (a^n x) x^{-1}$ cũng vậy. Chúng nằm trong $H$, nên $H = G$.
+*Từ 3 suy ra 1.* Cho $m$ là độ đo ở 3. Một tập mở khác rỗng $U$ có $m(U) > 0$, vì $G$ là hợp của hữu hạn tập tịnh tiến $gU$ có cùng độ đo. Theo @thm:uqe-generic có một $x \in G$ là điểm điển hình của $m$. Khi đó các điểm $a^n x$ với $n \ge 0$ gặp mỗi tập $U$ như vậy. Thật vậy, nếu không thì một hàm liên tục $f \ge 0$ bằng $0$ bên ngoài $U$ và không đồng nhất bằng $0$ sẽ có các trung bình bằng $0$, trong khi $\int f \, dm > 0$. Vậy các điểm $a^n x$ trù mật, và các lũy thừa $a^n = (a^n x) x^{-1}$ cũng vậy. Chúng nằm trong $H$, nên $H = G$.
 :::
 
 Trong trường hợp 1 mỗi quỹ đạo của $R_a$ đều trù mật. Vậy với các phép quay của các nhóm compact, ba tính chất sau có cùng nghĩa: [[minimal-set|cực tiểu]], ergodic đối với độ đo Haar, và ergodic duy nhất.

@@ -58,18 +58,18 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 
 ## 4. Edges between shelves (generated)
 
-The graph has 597 direct edges: 362 inside a shelf and 235 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
+The graph has 596 direct edges: 360 inside a shelf and 236 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
 
 | From \ to | S | F | A | N | G | T | D | P | C | X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S | 28 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| F | 0 | 30 | 3 | 1 | 3 | 1 | 2 | 0 | 0 | 2 |
+| F | 0 | 30 | 4 | 1 | 3 | 1 | 2 | 0 | 0 | 2 |
 | A | 0 | 7 | 37 | 3 | 13 | 4 | 5 | 1 | 3 | 6 |
 | N | 0 | 3 | 3 | 73 | 14 | 6 | 2 | 9 | 20 | 3 |
-| G | 0 | 7 | 11 | 13 | 60 | 6 | 2 | 0 | 8 | 12 |
+| G | 0 | 7 | 11 | 13 | 59 | 6 | 2 | 0 | 8 | 12 |
 | T | 0 | 1 | 2 | 0 | 0 | 28 | 0 | 0 | 1 | 5 |
 | D | 0 | 2 | 3 | 0 | 0 | 0 | 33 | 3 | 5 | 2 |
-| P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 23 | 14 | 0 |
+| P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 22 | 14 | 0 |
 | C | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 43 | 3 |
 | X | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
 
@@ -92,10 +92,10 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 
 The largest prerequisite closures, in pages (the honest size of the road to a volume):
 
-- X12 Quantum Topology: 75 volumes, 28,790 pages before it.
-- X14 Arithmetic Quantum Chaos: 72 volumes, 27,390 pages before it.
-- X4 Geometric Langlands: 69 volumes, 26,440 pages before it.
-- X7 Topological Field Theory: 64 volumes, 23,890 pages before it.
-- X3 The Langlands Program: 63 volumes, 23,740 pages before it.
+- X12 Quantum Topology: 75 volumes, 29,128 pages before it.
+- X14 Arithmetic Quantum Chaos: 74 volumes, 28,560 pages before it.
+- X4 Geometric Langlands: 71 volumes, 27,425 pages before it.
+- X3 The Langlands Program: 65 volumes, 24,725 pages before it.
+- X7 Topological Field Theory: 64 volumes, 24,159 pages before it.
 
-The longest chain sets the pace of the writing. A university volume is not released before its university prerequisites, so the 13 university volumes of the chain (F1 to X12) need 13 releases in sequence. The pilot is the one exception: A2 is released before F1 and N1, and its references to them stay open promises (C009) until phase 2. The edges from S24 to A1, F1 and G24 carry no Lean import and do not order the writing ([lean.md](../../lean.md)): the school track and the university track run in parallel (phases.md). The dependents column sets the order inside a phase: F1, A1 and N1 first, as more than 250 volumes stand on each. The closure sizes are the honest promise to a reader who starts from zero: about 27,000 pages lie before the deepest research volumes.
+The longest chain sets the pace of the writing. A university volume is not released before its university prerequisites, so the 13 university volumes of the chain (F1 to X12) need 13 releases in sequence. The pilot is the one exception: A2 is released before F1 and N1, and its references to them stay open promises (C009) until phase 2. The edges from S24 to A1, F1 and G24 carry no Lean import and do not order the writing ([lean.md](../../lean.md)): the school track and the university track run in parallel (phases.md). The dependents column sets the order inside a phase: F1, A1 and N1 first, as more than 250 volumes stand on each. The closure sizes are the honest promise to a reader who starts from zero: more than 28,000 pages lie before the deepest research volumes.

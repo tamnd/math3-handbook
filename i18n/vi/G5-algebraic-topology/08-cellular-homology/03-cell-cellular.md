@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều tế bào"
 source: content/G5-algebraic-topology/08-cellular-homology/03-cell-cellular.md
-source_hash: "846e45b0"
+source_hash: "bf6d1e1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $X$ là một phức CW với các khung $X^0 \subseteq X^1 \subseteq \cdots
 
 Cố định một lần cho tất cả một phần tử sinh $\iota_k$ của $H_k(D^k, S^{k-1})$ với mỗi $k \ge 1$. Nhóm này là cyclic vô hạn, vì dãy của cặp cho $H_k(D^k, S^{k-1}) \cong \tilde{H}_{k-1}(S^{k-1})$, do $D^k$ co rút được. Với $k = 0$, cho $\iota_0$ là lớp của điểm $D^0$.
 
-::: lemma lem:cell-skeleta (Đồng điều của các khung)
+::: lemma lem:cell-skeleta (Đồng điều của các khung) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $X$ là một phức CW.
 
 1. Nhóm $H_k(X^k, X^{k-1})$ là nhóm abel tự do với cơ sở $e_\alpha = \Phi_{\alpha *}(\iota_k)$ với $\alpha \in J_k$, và $H_n(X^k, X^{k-1}) = 0$ với $n \neq k$.
@@ -42,13 +42,13 @@ Khi đó $d_{k-1} d_k = j_{k-2} \, (\partial_{k-1} \, j_{k-1}) \, \partial_k = 0
 Biểu đồ định nghĩa biên tế bào. Hàng ngang là phức xích tế bào, với $d_{n+1} = j_n \partial_{n+1}$ và $d_n = j_{n-1} \partial_n$. Các mảnh chéo là các phần của dãy của các cặp $(X^{n+1}, X^n)$, $(X^n, X^{n-1})$ và $(X^{n-1}, X^{n-2})$. Các nhóm $H_n(X^{n-1})$ và $H_{n-1}(X^{n-2})$ bằng $0$, và $H_n(X^{n+1}) \cong H_n(X)$.
 :::
 
-::: definition def:cell-cellular-complex (Phức xích tế bào)
+::: definition def:cell-cellular-complex (Phức xích tế bào) {lean="none: định nghĩa dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $X$ là một phức CW. Ta gọi **phức xích tế bào** của $X$ là phức xích với các nhóm $C^{\mathrm{CW}}_k(X) = H_k(X^k, X^{k-1})$ và các ánh xạ biên $d_k$ của @eq:cell-dk, với $d_0 = 0$. Đồng điều $H^{\mathrm{CW}}_k(X)$ của nó là **đồng điều tế bào** của $X$.
 :::
 
 Theo @lem:cell-skeleta, $C^{\mathrm{CW}}_k(X)$ là nhóm abel tự do sinh bởi các ô $k$ chiều. Với một phức hữu hạn, nó là $\mathbb{Z}^{c_k}$, với $c_k$ là số ô $k$ chiều. Vậy đồng điều tế bào được tính từ các ma trận nguyên, như ở Chương 6, nhưng với một hàng và một cột cho mỗi ô chứ không phải cho mỗi đơn hình.
 
-::: theorem thm:cell-cellular-singular (Đồng điều tế bào và đồng điều kỳ dị trùng nhau)
+::: theorem thm:cell-cellular-singular (Đồng điều tế bào và đồng điều kỳ dị trùng nhau) {lean="none: phát biểu dùng phức xích tế bào, mà thư viện này chưa định nghĩa"}
 Với mỗi phức CW $X$ và mỗi $n \ge 0$, $H^{\mathrm{CW}}_n(X) \cong H_n(X)$.
 :::
 
@@ -72,7 +72,7 @@ Hai sự kiện suy ra ngay. Nếu $X$ có số chiều $N$ thì $H_n(X) = 0$ v�
 $$ q_\beta \colon X^{k-1} \to X^{k-1} / (X^{k-1} \setminus e_\beta) \cong S^{k-1}_\beta $$
 co mọi thứ bên ngoài ô mở $e_\beta$ về một điểm. Phép đồng phôi đến từ $\Phi_\beta$, như trong chứng minh của @lem:cell-skeleta. Cho $S^{k-1} = \partial D^k$ phần tử sinh $\partial \iota_k$ của $\tilde{H}_{k-1}(S^{k-1})$.
 
-::: theorem thm:cell-boundary-formula (Công thức biên tế bào)
+::: theorem thm:cell-boundary-formula (Công thức biên tế bào) {lean="none: phát biểu dùng phức xích tế bào, mà thư viện này chưa định nghĩa"}
 Cho $X$ là một phức CW, và cho $\alpha \in J_k$.
 
 1. Với $k \ge 2$, $d_k(e_\alpha) = \sum_{\beta \in J_{k-1}} d_{\alpha \beta} \, e_\beta$, trong đó $d_{\alpha \beta}$ là bậc của ánh xạ $q_\beta \circ \varphi_\alpha \colon S^{k-1} \to S^{k-1}_\beta$. Chỉ hữu hạn trong các $d_{\alpha \beta}$ khác không.

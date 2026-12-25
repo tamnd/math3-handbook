@@ -21,8 +21,8 @@ for (A11, A12, A22), W in CASES:
 assert min(80.2, 20.8) < 39.6       # nine points are not enough for the third matrix
 
 ALT = ("Three grids of points. (a) A center with four neighbors, right, left, up and down, each with the weight 1. "
-       "(b) The same with two more neighbors on the diagonal, of weight 2. (c) The four neighbors and two "
-       "points at two steps right and one step up, and the opposite point, of weight 19.8.")
+       "(b) The same with two more neighbors on the diagonal, of weight 2. (c) The four neighbors of weight 1, the "
+       "point two steps right and one step up, and the opposite point, both of weight 19.8.")
 
 
 @figure("n11-eks-stencil", size=(FULL * 0.95, 1.7), panels=3, aspect="equal", alt=ALT)

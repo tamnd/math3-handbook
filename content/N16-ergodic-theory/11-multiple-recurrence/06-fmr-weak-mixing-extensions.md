@@ -38,7 +38,7 @@ $$ \frac1N \sum_{n=0}^{N-1} \Big( \prod_{j=1}^{m} U^{jn} f_j - \prod_{j=1}^{m} U
 :::
 
 ::: proof
-*Part 1, one function without a mean on the fibers.* We consider the following claim for $m \ge 1$: if $\mathbb{E}[f_i \mid \mathcal{Y}] = 0$ for one $i \le m$, then the means of $u_n = \prod_{j \le m} U^{jn} f_j$ tend to $0$ in $L^2(\mu)$. The claim for $m$ implies part 1 for $m$. For the difference in @eq:fmr-replace is a sum of $m$ products of the same form, as in the proof of @lem:fmr-telescope. Each of them has a factor $U^{jn}(f_j - \mathbb{E}[f_j \mid \mathcal{Y}])$. We prove the claim by induction on $m$. We may suppose that $\lvert f_j \rvert \le 1$ for all $j$.
+*Part 1, one function with mean $0$ on the fibers.* We consider the following claim for $m \ge 1$: if $\mathbb{E}[f_i \mid \mathcal{Y}] = 0$ for one $i \le m$, then the means of $u_n = \prod_{j \le m} U^{jn} f_j$ tend to $0$ in $L^2(\mu)$. The claim for $m$ implies part 1 for $m$. For the difference in @eq:fmr-replace is a sum of $m$ products of the same form, as in the proof of @lem:fmr-telescope. Each of them has a factor $U^{jn}(f_j - \mathbb{E}[f_j \mid \mathcal{Y}])$. We prove the claim by induction on $m$. We may suppose that $\lvert f_j \rvert \le 1$ for all $j$.
 
 *One factor.* For $m = 1$ we have $\int f_1 \, d\mu = \int \mathbb{E}[f_1 \mid \mathcal{Y}] \, d\mu = 0$. Since $T$ is ergodic, the means of $U^n f_1$ tend to $0$ by the mean ergodic theorem.
 
@@ -61,5 +61,5 @@ For the trivial $\mathcal{Y}$ part 1 is @thm:wmx-multiple.
 ::: check chk:fmr-weak-mixing-extensions
 1. Is the skew product $F(x, y) = (x + \alpha, y + x)$ a weakly mixing extension of its first coordinate?
 2. Why does part 1 not follow at once from @lem:fmr-fiber-correlations for $m = 2$?
-3. The proof needs $\gamma_h$ along the multiples of $i$. Where does the number $i$ come from?
+3. The proof needs $b_l$ along the multiples of $i$. Where does the number $i$ come from?
 :::

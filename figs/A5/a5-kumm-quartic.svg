@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.92pt" height="205.27pt" viewBox="0 0 274.92 205.27">
 <!-- figure a5-kumm-quartic from figs/A5/a5-kumm-quartic.py, function quartic; fig:kumm-quartic -->
-<metadata id="m3-figure">{"name": "a5-kumm-quartic", "source": "figs/A5/a5-kumm-quartic.py", "function": "quartic", "labels": ["fig:kumm-quartic"], "sha256": "979e1050d4fad70a3578c7d8a59e224403c51d34228a8e06147a1f9926076187", "alt": "Two chains side by side, joined by double arrows. Left, from the bottom: S 4, A 4, V 4, Z mod 2 and 1, with indices 2, 3, 2, 2. Right, from the bottom: K, K of d, K of theta 1, theta 2, theta 3, then the field with s 1, then L. Beside the steps: the square root d of the discriminant of R; the cube root that solves R, after omega; s 1 is the square root of minus theta 1; s 2 is the square root of minus theta 2."}</metadata>
+<metadata id="m3-figure">{"name": "a5-kumm-quartic", "source": "figs/A5/a5-kumm-quartic.py", "function": "quartic", "labels": ["fig:kumm-quartic"], "sha256": "3b08d68ac85eb9f92fa4bed3e2ae2caf8a86d0b3434dbadb21c0960f748d78e0", "alt": "Two chains side by side, joined by double arrows. Left, from the bottom: S 4, A 4, V 4, Z mod 2 and 1, with indices 2, 3, 2, 2. Right, from the bottom: K, the fixed field of A 4, K of theta 1, theta 2, theta 3, then the fixed field of Z mod 2, then L. Beside the steps: the square root of the discriminant of R; the cube root that solves R, after omega; s 1 is the square root of minus theta 1; s 2 is the square root of minus theta 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

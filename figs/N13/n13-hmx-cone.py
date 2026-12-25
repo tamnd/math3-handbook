@@ -42,9 +42,10 @@ for t in (0.01, 0.1, 0.25, 0.7, 1.2):
 assert round(top(0.25), 3) == 0.705 and round(low(0.25), 3) == 0.648
 assert low(1e-4) > 0.999
 
-ALT = ("Two panels. Left: the half-plane above a line with the interval from 0 to 1 marked, a shaded cone with its tip at "
-       "1/2, and three circular arcs through 0 and 1 with the levels 1/4, 1/2 and 3/4. Right: two curves that fall "
-       "from 1 at height 0, the largest value of u in the cone and the smallest one, close to each other.")
+ALT = ("Two panels. Left: the half-plane above a line with the interval from 0 to 1 marked, a shaded cone with its "
+       "tip at 1/2, and three circular arcs through 0 and 1 with the levels 1/4, 1/2 and 3/4. Right: two curves that "
+       "fall from 1 at height 0, the largest value of u in the cone and the smallest one. They are close to each "
+       "other only for small heights. At the height 1 the smallest value is a little more than half of the largest.")
 
 
 @figure("n13-hmx-cone", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(1, 1), alt=ALT)

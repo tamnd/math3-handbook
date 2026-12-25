@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.93pt" height="154.6pt" viewBox="0 0 357.93 154.6">
 <!-- figure g3-rsf-ruled from figs/G3/g3-rsf-ruled.py, function ruled; fig:rsf-ruled -->
-<metadata id="m3-figure">{"name": "g3-rsf-ruled", "source": "figs/G3/g3-rsf-ruled.py", "function": "ruled", "labels": ["fig:rsf-ruled"], "sha256": "27c5e511b7da42f96b8a32d4633906257af273e0939e9a48c79e8cc4a731fa9f", "alt": "Three panels. Left: a helicoid, a spiral ramp made of horizontal lines through a vertical axis. Middle: a waisted hyperboloid with two families of straight lines on it, slanting one way and the other way. Right: a thin tube that winds once around a vertical axis like a spring."}</metadata>
+<metadata id="m3-figure">{"name": "g3-rsf-ruled", "source": "figs/G3/g3-rsf-ruled.py", "function": "ruled", "labels": ["fig:rsf-ruled"], "sha256": "109fb511efc59437abcf0ac3ab23d7f82c4aef07b402cd076f8b4cb3de6ae3f9", "alt": "Three panels. Left: a helicoid, a spiral ramp made of horizontal lines through a vertical axis. Middle: a waisted hyperboloid with two families of straight lines on it, slanting one way and the other way. Right: a thin tube that winds twice around a vertical axis like a spring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

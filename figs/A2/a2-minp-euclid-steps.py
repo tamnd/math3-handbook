@@ -40,9 +40,10 @@ assert D1 == [6, 5, 4, 3, 2, 1, 0] and not R1[-1]           # gcd 1
 assert D2 == [3, 2, 1] and not R2[-1]
 assert [x / R2[-2][-1] for x in R2[-2]] == [-1, 1]          # gcd x - 1
 
-ALT = ("Axes with the step k across and the degree of the remainder r_k up. A legend at the top right names the two pairs. A first broken line falls from 6 to 0 "
-       "in seven steps and then a hollow mark at the bottom for the zero remainder. A second dashed line falls from "
-       "3 to 1 in three steps and then reaches the zero remainder.")
+ALT = ("Axes with the step k across and the degree of the remainder r_k up. A legend at the top right names the two "
+       "pairs. A first line falls from 6 to 0 in six steps, and at step 7 a hollow mark at the bottom stands for the "
+       "zero remainder. A second, dashed line falls from 3 to 1 in two steps and reaches the zero remainder at step "
+       "3.")
 
 
 @figure("a2-minp-euclid-steps", size=(WIDE, 2.4), alt=ALT)

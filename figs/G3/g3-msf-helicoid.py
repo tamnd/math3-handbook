@@ -35,7 +35,7 @@ def helicoid(ax):
               k=(0.2, 0.85))
     for k in range(17):
         u = k * math.pi / 4
-        s.curve([hel(u, -1.2), hel(u, 1.2)], color="ink", width=0.5, bias=0.02)
+        s.curve([hel(u, v) for v in np.linspace(-1.2, 1.2, 25)], color="ink", width=0.5, bias=0.1)
     for v in (0.6, 1.2):
-        s.curve([hel(u, v) for u in np.linspace(0, 4 * math.pi, 241)], color="ink", width=1.0, bias=0.02)
+        s.curve([hel(u, v) for u in np.linspace(0, 4 * math.pi, 241)], color="ink", width=1.0, bias=0.1)
     s.draw()

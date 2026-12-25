@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.37pt" height="148.17pt" viewBox="0 0 311.37 148.17">
 <!-- figure a5-sepn-inseparable from figs/A5/a5-sepn-inseparable.py, function merge; fig:sepn-inseparable -->
-<metadata id="m3-figure">{"name": "a5-sepn-inseparable", "source": "figs/A5/a5-sepn-inseparable.py", "function": "merge", "labels": ["fig:sepn-inseparable"], "sha256": "10c4484ed7a4504d700a5b4e67a9bb612ada94a648b1ac6f4d3a98a7b01ca22d", "alt": "Two panels. Left: the complex plane with five dots evenly spaced on a dashed circle, the five roots of x to the fifth minus 2, under the words characteristic 0, five roots. Right: a single large dot beta in a dashed ring, above the formula x to the fifth minus t equals (x minus beta) to the fifth, under the words characteristic 5, one root of multiplicity 5."}</metadata>
+<metadata id="m3-figure">{"name": "a5-sepn-inseparable", "source": "figs/A5/a5-sepn-inseparable.py", "function": "merge", "labels": ["fig:sepn-inseparable"], "sha256": "e1c4a9f374e712069efb0ef2b397b2c044c95991e9ca70423887d7045a2ab206", "alt": "Two panels. Left: the complex plane with five dots evenly spaced on a dashed circle, the five roots of x to the fifth minus 2, above the words characteristic 0, five roots. Right: a single large dot beta in a dashed ring, above the formula x to the fifth minus t equals (x minus beta) to the fifth, above the words characteristic 5, one root of multiplicity 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

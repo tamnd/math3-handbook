@@ -36,7 +36,7 @@ def three_distance(c):
     lo = math.log10(LOW)
     c.view(-3, 44, lo - 0.25, 0.25)
     js = list(range(1, 10))
-    c.axes(0, 40, lo - 0.1, 0, xlabel="N", ylabel="", xticks=[10, 20, 30, 40],
+    c.axes(0, 40, lo - 0.1, -0.9, xlabel="N", ylabel="", xticks=[10, 20, 30, 40],
            yticks=[math.log10(GOLDEN ** j) for j in js[::2]],
            yticklabels=["\\alpha" if j == 1 else f"\\alpha^{j}" for j in js[::2]],
            origin=(0, lo - 0.1), zero="", over=1)

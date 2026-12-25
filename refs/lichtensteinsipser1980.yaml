@@ -1,0 +1,12 @@
+key: lichtensteinsipser1980
+type: article
+authors: [David Lichtenstein, Michael Sipser]
+title: "GO Is Polynomial-Space Hard"
+venue: "Journal of the ACM"
+volume: "27"
+number: "2"
+pages: 393-401
+year: 1980
+doi: 10.1145/322186.322201
+open: false
+note: Reduces geography on planar graphs to the game of Go on boards of any size.

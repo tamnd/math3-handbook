@@ -1,7 +1,7 @@
 ---
 title: "Các chữ số của hầu mọi số"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/05-gkm-statistics.md
-source_hash: "ffcf0c8e"
+source_hash: "d48559e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ định lý ergodic cho hết luật này đến luật khác. Ta vi�
 $$ c_k = \log_2 \frac{1 + \frac1k}{1 + \frac{1}{k+1}} = \log_2 \Big( 1 + \frac{1}{k(k + 2)} \Big) . $$ {#eq:gkm-law}
 
 ::: corollary cor:gkm-frequencies (Tần suất của các chữ số và các từ)
-Với hầu mọi $x$, điều sau đúng đồng thời cho mỗi từ $w$ có độ dài $r$. Tỉ lệ của các vị trí $j \le n$ với $(a_j, \dots, a_{j+r-1}) = w$ dần tới $\mu(I(w))$ khi $n \to \infty$. Nói riêng, chữ số $k$ có tần suất $c_k$.
+Với hầu mọi $x$, điều sau đúng đồng thời cho mọi từ $w$ có độ dài $r \ge 1$ tùy ý. Tỉ lệ của các vị trí $j \le n$ với $(a_j, \dots, a_{j+r-1}) = w$ dần tới $\mu(I(w))$ khi $n \to \infty$. Nói riêng, chữ số $k$ có tần suất $c_k$.
 :::
 
 ::: proof
@@ -60,7 +60,7 @@ Với $\lvert u - 1 \rvert \le \frac12$ ta có $\lvert \log u \rvert \le 2 \lver
 
 ::: theorem thm:gkm-levy (Hằng số Lévy)
 Với hầu mọi $x$ ta có
-$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.18656\dots \qquad \text{và} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
+$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.186569\dots \qquad \text{và} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
 Giới hạn thứ nhất là **hằng số Lévy**.
 :::
 
@@ -82,7 +82,7 @@ Giả sử bạn biết $n$ chữ số thập phân của $x$. Chúng đặt $x$
 
 ::: theorem thm:gkm-lochs (Định lý Lochs)
 Với hầu mọi $x$ ta có
-$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.9702\dots $$ {#eq:gkm-lochs}
+$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.970270\dots $$ {#eq:gkm-lochs}
 :::
 
 ::: proof

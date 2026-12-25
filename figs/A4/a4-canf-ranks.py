@@ -21,7 +21,8 @@ DROPS = [R[k - 1] - R[k] for k in range(1, 4)]
 assert DROPS == [2, 1, 0]
 
 ALT = ("A bar chart with four bars over k = 0, 1, 2, 3, of heights 4, 2, 1 and 1, the ranks of (A minus 2 I) to the "
-       "k. Between neighbouring bars a bracket marks the drop, 2, 1 and 0.")
+       "k. Between neighbouring bars a number gives the drop, 2, 1 and 0, with a dashed line of that length beside "
+       "the 2 and the 1.")
 
 W, H = 0.5, 0.35
 

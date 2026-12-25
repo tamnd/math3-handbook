@@ -29,8 +29,8 @@ for u, v in zip(SHARE_A, SHARE_B):
 assert max(abs(SHARE_A[12] - 1 / R), abs(SHARE_B[12] - 1 / R)) < 1e-4
 
 ALT = ("Left: arrows from the origin to the points (1, 0), (1, 1), (2, 1), (3, 2), (5, 3), (8, 5) and (13, 8), which "
-       "come close to a dashed line. Right: two zigzag curves for n from 0 to 12 that approach the dashed level 0.618 "
-       "from both sides.")
+       "come close to a dashed line. One more arrow goes from the origin to (0, 1). Right: two zigzag curves for n "
+       "from 0 to 12 that approach the dashed level 0.618 from both sides.")
 
 
 @figure("n16-uqe-perron", size=(FULL, 2.3), panels=2, share=False, ratios=(1.2, 1), aspect="auto", alt=ALT)
