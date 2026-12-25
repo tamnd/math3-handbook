@@ -31,7 +31,7 @@ Suppose that $\delta$ is not regular in $M[G]$, and let $\lambda = \operatorname
 
 *Parts 2 and 3.* Let $\kappa$ be an infinite regular cardinal. In $M$ let $\nu$ be the least cardinal with
 $$ \nu > \kappa, \qquad \operatorname{cf}(\nu) > \kappa, \qquad \nu \ge E(\mu) \text{ for all } \mu \in \operatorname{dom}(E) \text{ with } \mu \le \kappa . $$ {#eq:east-next}
-There are such cardinals, since the successor of a large cardinal is one. If $\kappa \in \operatorname{dom}(E)$, then $\nu = E(\kappa)$: the cardinal $E(\kappa)$ has the three properties, and the third one gives $\nu \ge E(\kappa)$. If $\kappa \notin \operatorname{dom}(E)$, then $\nu$ is the cardinal of part 3. So we have to show $2^\kappa = \nu$ in $M[G]$. By part 1 the properties of $\nu$ mean the same in $M$ and in $M[G]$.
+There are such cardinals, since the successor of a sufficiently large cardinal is one. If $\kappa \in \operatorname{dom}(E)$, then $\nu = E(\kappa)$: the cardinal $E(\kappa)$ has the three properties, and the third one gives $\nu \ge E(\kappa)$. If $\kappa \notin \operatorname{dom}(E)$, then $\nu$ is the cardinal of part 3. So we have to show $2^\kappa = \nu$ in $M[G]$. By part 1 the properties of $\nu$ mean the same in $M$ and in $M[G]$.
 
 *The upper bound.* By @cor:east-low all subsets of $\kappa$ in $M[G]$ are in $M[G^{\le \kappa}]$. We count them there. If $\operatorname{dom}(E)$ has no element $\mu \le \kappa$, then the lower part is trivial, and $M[G^{\le \kappa}] = M$. In this case $\nu = \kappa^+$, and this is $2^\kappa$ in $M$.
 

@@ -99,7 +99,7 @@ For the fourth row one rule at $\aleph_0$ is enough, since part 3 of @thm:east-e
 
 In the model of the second row the program also finds these powers with other bases:
 $$ \aleph_2^{\aleph_0} = \aleph_3, \quad \aleph_4^{\aleph_0} = \aleph_4, \quad \aleph_4^{\aleph_1} = \aleph_5, \quad \aleph_\omega^{\aleph_0} = \aleph_\omega^{\aleph_1} = \aleph_{\omega + 1}, \quad \aleph_{\omega_1}^{\aleph_0} = \aleph_{\omega_1}, \quad \aleph_{\omega_1}^{\aleph_1} = \aleph_{\omega_1 + 1} . $$
-The first and the third value agree with @ex:east-powers.
+The first three values agree with @ex:east-powers.
 :::
 
 The tests of the program check more than these values. For eleven tables and many pairs of indices they check the two laws, $\kappa^{\operatorname{cf}(\kappa)} > \kappa$ and Hausdorff's formula.
