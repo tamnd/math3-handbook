@@ -2,8 +2,6 @@
 title: Hard-core bits
 ---
 
-## Hard-core bits {#sec:owfn-hard-core}
-
 Let $p$ be an odd prime with a primitive root $g$. The function $x \mapsto g^x \bmod p$ is believed to be one-way. Still, the lowest bit of $x$ is public: $x$ is even exactly when $g^x$ is a square, and Euler's criterion decides that. So some bits of $x$ leak. Something about $x$ must stay hidden, or else $x$ could be found. Which bit is it?
 
 ::: definition def:owfn-hard-core (Hard-core bit)
@@ -68,10 +66,10 @@ $$ \frac{m/4}{(m\varepsilon/2)^2} = \frac{1}{m\varepsilon^2} \le \frac{1}{2n} . 
 *Part 2.* An inverter for $g$ inverts $f$ with the same probability: it gets $y$, draws $r$ and asks for a preimage of $(y, r)$. Now let an efficient $\mathcal{A}$ guess $\langle x, r \rangle$ with an advantage that is not negligible. Then for some $c$ the advantage is at least $\lambda^{-c}$ for infinitely many $\lambda$. For infinitely many of these the sign is the same, so $\mathcal{A}$ or its negation satisfies @eq:owfn-gl-oracle with $\varepsilon = \lambda^{-c}$ and $n = \lambda$. Part 1 with these values is an efficient algorithm, and for infinitely many $\lambda$ it inverts $f$ with probability at least $\lambda^{-c}/2$. This contradicts that $f$ is one-way. The last claim holds because $g$ is a bijection when $f$ is one.
 :::
 
-The proof pays for the guess with time and not with probability: a wrong $\sigma$ gives a wrong $z$, and the test $f(z) = y$ removes it. The loss in the advantage is only the factor 2, and the cost is a factor of order $n^2/\varepsilon^2$ in the running time.
+The proof pays for the guess with time and not with probability: a wrong $\sigma$ gives a wrong $z$, and the test $f(z) = y$ removes it. The loss in the advantage is only the factor 2, and the cost is of order $n^2/\varepsilon^2$ runs of $\mathcal{A}$, together with at most $2^\ell$ runs of $f$ and the count of the votes.
 
 ::: example ex:owfn-goldreich-levin (Eight bits and an oracle with 80 percent)
-Let $x = 10110010$ be hidden, and let the oracle be wrong on 51 of the 256 words $r$, spread by a hash function. It is right for a fraction $205/256 = 0.801$. With $\ell = 6$ samples there are 63 votes for each bit. As in @eq:owfn-gl-bit, with $0.301$ in the place of $\varepsilon/2$, one vote fails with probability at most $1/(4 \cdot 63 \cdot 0.301^2) = 0.044$, and one of the eight with probability at most $0.351$. In the run of `examples/C9/prng` the right guess gets between 48 and 54 right votes for each of the eight bits, and the word is found. @fig:owfn-goldreich-levin shows the votes for one of the bits.
+Let $x = 10110010$ be hidden, and let the oracle be wrong on 51 of the 256 words $r$, spread by a hash function. It is right for a fraction $205/256 = 0.801$, which is $\frac12 + 0.301$. With $\ell = 6$ samples there are 63 votes for each bit. As in @eq:owfn-gl-bit, with $0.301$ in the place of $\varepsilon/2$, one vote fails with probability at most $1/(4 \cdot 63 \cdot 0.301^2) = 0.044$, and one of the eight with probability at most $0.351$. In the run of `examples/C9/prng` the right guess gets between 48 and 54 right votes for each of the eight bits, and the word is found. @fig:owfn-goldreich-levin shows the votes for one of the bits.
 :::
 
 ::: figure fig:owfn-goldreich-levin {fig=c9-owfn-goldreich-levin width=0.92}
@@ -117,7 +115,7 @@ func Decode(n int, sample []uint32, oracle func(r uint32) int, check func(x uint
 ```
 
 ::: pitfall pit:owfn-fixed-bit (The public word is part of the statement)
-The theorem does not say that some fixed bit of $x$ is hidden. A one-way function can exist for which each single bit $x_i$ can be guessed with a noticeable advantage (@exr:owfn-first-bit). It says that the xor of a random half of the bits is hidden, even when the adversary knows which bits enter.
+The theorem does not say that some fixed bit of $x$ is hidden. If one-way functions exist, then there is one whose value gives away each single bit $x_i$ of a part $x \in \{0, 1\}^n$ of its input with advantage $1/(2n)$ (@exr:owfn-first-bit). The theorem says that the xor of a random half of the bits is hidden, even when the adversary knows which bits enter.
 :::
 
 ::: check chk:owfn-hard-core

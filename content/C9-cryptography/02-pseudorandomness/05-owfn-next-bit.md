@@ -2,8 +2,6 @@
 title: The next bit
 ---
 
-## The next bit {#sec:owfn-next-bit}
-
 The register of @sec:owfn-opening failed in a special way: after eight bits the adversary knew the ninth. A gambler who sees the first bits of a pad would like to bet on the next one. Is this the only way in which a generator can fail? It looks like one test among many. Yao's theorem says that it is the only one that matters.
 
 ::: definition def:owfn-next-bit (The next-bit test)
@@ -43,7 +41,7 @@ The hybrids for $\ell = 5$. The bits $z_i$ of the generator are shaded, and the 
 
 The predictor names one position at random and does not search for the best one. This is again the step that @pit:secd-common-bound asks for: one adversary for all $\ell(\lambda)$ hybrids.
 
-Blum and Micali defined unpredictable generators before Yao's theorem, and they built the first one as in @fig:owfn-stretch. The state is $x$, the step is $x \mapsto g^x \bmod p$, and the output is the bit that says whether $x$ lies in the upper half of its range (@exr:owfn-discrete-log). Blum, Blum and Shub replaced the power by one multiplication.
+Blum and Micali defined unpredictable generators [@blummicali1984], and they built the first one as in @fig:owfn-stretch. The state is $x$, the step is $x \mapsto g^x \bmod p$, and the output is the bit that says whether $x$ lies in the upper half of its range (@exr:owfn-discrete-log). Blum, Blum and Shub replaced the power by one multiplication.
 
 ::: definition def:owfn-bbs (Blum-Blum-Shub generator)
 Let $N = pq$ with different primes $p \equiv q \equiv 3 \pmod 4$. The **Blum-Blum-Shub generator** modulo $N$ takes as seed a unit $x$ modulo $N$. Its states and output bits are

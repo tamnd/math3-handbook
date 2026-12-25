@@ -2,8 +2,6 @@
 title: Randomness that is good enough
 ---
 
-## Randomness that is good enough {#sec:owfn-opening}
-
 The one-time pad needs a key as long as the message. Can a short random key replace a long one? The idea is old: feed the short key into a program that produces many bits, and use these bits as the pad. The question is which programs are good enough.
 
 A shift register is the cheapest such program. Take the register of $x^4 + x + 1$ of @def:ffld-lfsr. The bits that leave it satisfy $z_{k+4} = z_k + z_{k+1}$ modulo 2. From the start $0001$ it gives

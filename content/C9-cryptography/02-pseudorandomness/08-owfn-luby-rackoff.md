@@ -2,8 +2,6 @@
 title: Three rounds are enough
 ---
 
-## Three rounds are enough {#sec:owfn-luby-rackoff}
-
 How many Feistel rounds hide the structure of the network, if each round function is as good as random? The one-round network fails at once, since it shows $R$ in the clear. Two rounds hide both halves. But look at two blocks with the same right half. In @ex:owfn-feistel the block $(3, 9)$ goes to $(7, 3)$. The block $(5, 9)$ goes to $(1, 5)$. The left halves of the results differ by $7 \oplus 1 = 6$, and $3 \oplus 5 = 6$ too. This is no accident.
 
 ::: proposition prop:owfn-two-rounds (One and two rounds fail)
@@ -61,7 +59,7 @@ If $\mathcal{D}$ is efficient, $q$ is at most a polynomial, and all three terms 
 Three Feistel rounds without the exchanges of the halves: the two halves run on two rails, and each box adds its value to the other rail. The proof fails only if two queries have the same $X$, the input of $f_2$, or the same $Y$, the input of $f_3$.
 :::
 
-The bound counts the bits of half a block. For blocks of 128 bits, $n = 64$, and the middle term is about $2^{-24}$ for $q = 2^{20}$ queries. For $q = 2^{32}$ it is about 1, and the theorem says nothing. The theorem also needs pseudorandom round functions. The cipher DES is a Feistel network with 16 rounds, because its round function is far from pseudorandom.
+The bound counts the bits of half a block. For blocks of 128 bits, $n = 64$, and the middle term is about $2^{-24}$ for $q = 2^{20}$ queries. For $q = 2^{32}$ it is about 1, and the theorem says nothing. The theorem also needs pseudorandom round functions. The cipher DES is a Feistel network with 16 rounds, but its round functions all come from one key of 56 bits and are not independent pseudorandom functions, so the theorem says nothing about DES.
 
 Three rounds do not give the strong form of @def:owfn-prp: with two queries and one inverse query an adversary finds the network (@exr:owfn-three-rounds). A fourth round with an independent key repairs this. Four rounds give a strong pseudorandom permutation, with a bound of the same order $q^2/2^n$. We state this without proof [@lubyrackoff1988].
 
@@ -69,16 +67,16 @@ The map of @fig:owfn-map is now nearly complete, and one arrow is still missing.
 
 | From | To | Where | Price |
 | --- | --- | --- | --- |
-| one-way permutation | one more bit | @thm:owfn-goldreich-levin, @thm:owfn-prg-permutation | advantage $\varepsilon$ gives inversion with probability $\varepsilon/2$, in time of order $n^2/\varepsilon^2$ |
+| one-way permutation | one more bit | @thm:owfn-goldreich-levin, @thm:owfn-prg-permutation | advantage $\varepsilon$ gives inversion with probability $\varepsilon/2$, with of order $n^2/\varepsilon^2$ runs of the adversary |
 | one more bit | $\ell$ more bits | @prop:owfn-stretch | loss $\ell$ |
 | generator | pseudorandom function | @thm:owfn-ggm | loss $qn$ |
-| pseudorandom function | pseudorandom permutation | @thm:owfn-luby-rackoff | loss 3, and about $q^2/2^n$ added |
-| pseudorandom permutation | pseudorandom function | @lem:owfn-switching | at most $q^2/2^{n+1}$ added |
+| pseudorandom function | pseudorandom permutation | @thm:owfn-luby-rackoff | loss 3, and about $q^2/2^n$ added, for blocks of $2n$ bits |
+| pseudorandom permutation | pseudorandom function | @lem:owfn-switching | at most $q^2/2^{n+1}$ added, for blocks of $n$ bits |
 | pseudorandom function | generator | above | loss 1 |
 | generator | one-way function | @exr:owfn-generator-one-way | loss 1, and $2^{-\lambda}$ added |
 | one-way function | generator | @prop:owfn-hill | stated only |
 
-So one-way functions, secure generators, pseudorandom functions and pseudorandom permutations are equivalent as assumptions: if one of them exists, all of them do. They are the base of all the cryptography with a shared key in Chapters 3 and 4. The signatures of Chapter 8 follow from one-way functions too.
+So one-way functions, secure generators, pseudorandom functions and pseudorandom permutations are equivalent as assumptions: if one of them exists, all of them do. They are the base of all the cryptography with a shared key in Chapters 3 and 4. Signatures follow from one-way functions too: Chapter 8 starts with the scheme of Lamport, which needs only a one-way function.
 
 The map is a statement about existence and not about speed. No cipher in use walks down a GGM tree. Practice takes a fast permutation such as AES, *assumes* that it is pseudorandom, and builds the rest with the short arrows. Public keys are not on the map. No construction of public-key encryption from an arbitrary one-way function is known, and Part II starts from special problems of number theory.
 

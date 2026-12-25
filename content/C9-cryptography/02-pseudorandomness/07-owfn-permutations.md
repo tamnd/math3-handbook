@@ -2,8 +2,6 @@
 title: Pseudorandom permutations
 ---
 
-## Pseudorandom permutations {#sec:owfn-permutations}
-
 A cipher must be undone, and a pseudorandom function cannot be undone: two inputs may have the same value. For a cipher on blocks of 128 bits we want a keyed function that is a [[permutation|permutation]] of the blocks, and that nobody tells from a random permutation.
 
 ::: definition def:owfn-prp (Pseudorandom permutation)

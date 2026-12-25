@@ -2,8 +2,6 @@
 title: One-way functions
 ---
 
-## One-way functions {#sec:owfn-one-way}
-
 Multiply $1019$ by $1031$ with a pencil: it takes a minute and gives $1050589$. Now find the two factors of $1050589$ with the same pencil. For two random primes of 512 bits the first task takes a computer about $2^{18}$ bit operations. Nobody has done the second in public. Many tasks have this shape. We name it, with an adversary and a law on the inputs.
 
 ::: definition def:owfn-one-way (One-way function)

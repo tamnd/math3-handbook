@@ -2,8 +2,6 @@
 title: Pseudorandom functions
 ---
 
-## Pseudorandom functions {#sec:owfn-functions}
-
 A long pad has an order: to reach bit number $2^{40}$ of @fig:owfn-stretch you must compute all bits before it. Two people who share a key would like a table that both can open at any page. A table with a random word of 128 bits for each $x \in \{0, 1\}^{128}$ has $2^{135}$ bits, so nobody can store it. Can a key of 128 bits stand for such a table?
 
 A first try is $F_k(x) = k \oplus x$. Each single value is uniform. But an adversary who asks for two values computes $F_k(x) \oplus F_k(x') = x \oplus x'$, and the key is gone. So the definition must let the adversary ask.

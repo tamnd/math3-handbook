@@ -151,6 +151,23 @@ func TestBBS(t *testing.T) {
 	same(t, "period modulo 209", StatePeriod(209, 2), 12)
 }
 
+func TestBBSSeeds(t *testing.T) {
+	// The exercise with the seeds from 2 to 1000: 991 seeds give the
+	// period 25908, and the other 8 give 508.
+	const n = 1050589
+	count := map[int]int{}
+	var short []uint64
+	for seed := uint64(2); seed <= 1000; seed++ {
+		p := StatePeriod(n, seed)
+		count[p]++
+		if p != 25908 {
+			short = append(short, seed)
+		}
+	}
+	same(t, "periods", fmt.Sprint(count), "map[508:8 25908:991]")
+	same(t, "short seeds", fmt.Sprint(short), "[264 371 412 513 518 619 660 767]")
+}
+
 func TestGGM(t *testing.T) {
 	// The function on three bits with the toy generator and the key 2a.
 	level := []byte{0x2a}
