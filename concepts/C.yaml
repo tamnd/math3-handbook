@@ -6051,3 +6051,50 @@
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [basis-pursuit]
   mathlib: none
+# C9 Chapter 11 The post-quantum standards
+- id: post-quantum-cryptography
+  term:
+    en: post-quantum cryptography
+    vi: mật mã hậu lượng tử
+  home: C9/11-post-quantum/01-pqcs-opening
+  prerequisites: [security-game]
+- id: number-theoretic-transform
+  term:
+    en: number-theoretic transform
+    vi: biến đổi lý thuyết số
+  forms:
+    en: [number-theoretic transforms]
+  home: C9/11-post-quantum/03-pqcs-ntt
+  prerequisites: [discrete-fourier-transform, quotient-ring, primitive-root-of-unity]
+- id: fujisaki-okamoto-transform
+  term:
+    en: Fujisaki-Okamoto transform
+    vi: phép biến đổi Fujisaki-Okamoto
+  home: C9/11-post-quantum/05-pqcs-fo
+  prerequisites: [security-game, hash-function]
+- id: fiat-shamir-with-aborts
+  term:
+    en: Fiat-Shamir with aborts
+    vi: Fiat-Shamir có hủy
+  home: C9/11-post-quantum/06-pqcs-ml-dsa
+  prerequisites: [rejection-sampler, hash-function]
+- id: few-time-signature
+  term:
+    en: few-time signature
+    vi: chữ ký dùng vài lần
+  forms:
+    en: [few-time signatures]
+  home: C9/11-post-quantum/07-pqcs-slh-dsa
+  prerequisites: [hash-function]
+- id: slh-dsa
+  term:
+    en: SLH-DSA
+    vi: SLH-DSA
+  home: C9/11-post-quantum/07-pqcs-slh-dsa
+  prerequisites: [hash-function, few-time-signature]
+- id: hybrid-key-exchange
+  term:
+    en: hybrid key exchange
+    vi: trao đổi khóa lai
+  home: C9/11-post-quantum/08-pqcs-next
+  prerequisites: [diffie-hellman, post-quantum-cryptography]
