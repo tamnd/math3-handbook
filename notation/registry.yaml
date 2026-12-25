@@ -1941,6 +1941,8 @@ symbols:
     local:
       - meaning: the composite of two morphisms of a category, first the right one and then the left one
         scope: F6
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the composite of two morphisms, or of two profunctors, first the right one and then the left one'
   - latex: '\operatorname{id}_{.}'
     meaning: the identity function of a set
     concept: identity-function
@@ -4207,6 +4209,8 @@ symbols:
     local:
       - meaning: the end of a functor H on the product of the opposite of C and C
         scope: F6/11-kan-extensions
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the end of a functor T on the product of the opposite of C and C, as \int_c T(c, c)'
   - latex: '\iint_{.} .'
     meaning: the double integral of f over a set D of the plane, as \iint_D f \, dA
     concept: multiple-integral
@@ -4439,6 +4443,8 @@ symbols:
     local:
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the tensor product of two modules over a ring, or of two sheaves of modules over the structure sheaf'
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the tensor product of a presheaf W and a functor F on a category \mathcal{C}, as W \otimes_{\mathcal{C}} F, or of two modules over a ring'
   - latex: '\operatorname{vec} .'
     meaning: the column obtained from a matrix by stacking its columns, the first on top
     concept: kronecker-product
@@ -8301,6 +8307,8 @@ symbols:
         meaning: the convolution of functions on R^n, and the convolution T * phi of a tempered distribution T with a Schwartz function phi, the function x -> T(phi(x - .))
       - scope: N8/12-applications-to-differential-equations
         meaning: the convolution of functions on R^n, or of a tempered distribution with a Schwartz function
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the Day convolution F * G of two functors on a monoidal category, and its generators x * y'
   - latex: '\square'
     meaning: the sort of the kinds in a pure type system
     concept: pure-type-system
@@ -9264,6 +9272,8 @@ symbols:
     local:
       - scope: G6/08-algebraic-curves
         meaning: the homomorphism h -> h o F of function fields given by a holomorphic map F
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the profunctor (a, b) -> \mathcal{B}(F(a), b) of a functor F'
   # G4 Manifolds, Chapter 11
   - latex: '\mathcal{D}'
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
@@ -10502,6 +10512,8 @@ symbols:
         meaning: the matrix with all entries 1
       - scope: G9/10-exotic-spheres
         meaning: 'the isomorphism from H^4(W, \partial W) to H^4(W) for a boundary with the homology of a sphere'
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the unit of the Day convolution, the functor \mathcal{A}(I, -)'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -10679,6 +10691,8 @@ symbols:
     local:
       - scope: G7/09-blowing-up
         meaning: the lowest part of f at the origin, the sum of its terms of the smallest degree
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the profunctor (b, a) -> \mathcal{B}(b, F(a)) of a functor F, as F_*'
   - latex: 'p'
     meaning: a covering map; in Chapter 2 the map from the real line onto the circle
     concept: loop-degree
@@ -12496,6 +12510,9 @@ symbols:
   - latex: '\widehat{F}'
     meaning: the Walsh-Hadamard transform of a function F on F_2^m
     volume: D5
+    local:
+      - scope: F14/08-coends-day-convolution
+        meaning: 'the extension of a monoidal functor F on a category to its presheaves that keeps colimits'
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -16837,3 +16854,21 @@ symbols:
     meaning: the Pitman estimator of a location parameter
     concept: pitman-estimator
     volume: P7
+  # F14 Monoidal Categories, Chapter 8
+  - latex: 'S \cdot E'
+    meaning: 'the coproduct of copies of an object E of a category, one for each element of the set S'
+    volume: F14
+  - latex: '\operatorname{Kar}(.)'
+    meaning: 'the Karoubi envelope of a category, with the pairs of an object and an idempotent as objects'
+    concept: karoubi-envelope
+    volume: F14
+  - latex: '\mathcal{C}^{\oplus}'
+    meaning: 'the category of the finite sequences of objects of a linear category \mathcal{C}, with matrices as morphisms'
+    volume: F14
+  - latex: 'H_{\mathcal{A}}'
+    meaning: 'the unit profunctor of a category \mathcal{A}, its hom functor'
+    concept: profunctor
+    volume: F14
+  - latex: '\mathsf{Bij}'
+    meaning: 'the category of the finite sets and the bijections'
+    volume: F14
