@@ -18,7 +18,7 @@ Chapter 11 proves that the prior loses its influence if the model has finitely m
 
 ## P18 Distribution-Free Inference
 
-Chapter 9 needs only that a p-value is not too small under its hypothesis. For the false discovery rate it also needs p-values that are independent or that depend on each other in a positive way. P18 goes further with assumptions as weak as this one. It has prediction sets that are valid for each law of the data, a control of false discoveries with artificial variables, and tests that stay valid if you look at the data after each new observation. The milestone rests on an inequality of Ville and gives a valid test in each model with a likelihood (Wasserman, Ramdas and Balakrishnan, 2020).
+Chapter 9 needs only that a p-value is not too small under its hypothesis. For the false discovery rate it also needs p-values that are independent or that depend on each other in a positive way. P18 goes further with weak assumptions of this kind. It has prediction sets that are valid for each law of the data, and a control of false discoveries with artificial variables. It also has tests that stay valid if you look at the data after each new observation. The milestone rests on an inequality of Ville and gives a valid test in each model with a likelihood (Wasserman, Ramdas and Balakrishnan, 2020).
 
 ## P4 Stochastic Processes
 
