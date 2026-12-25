@@ -14,7 +14,7 @@ Let $u$ be a solution on $\mathbb{R}^m$, let $n = m + 1$, and let
 
 $$ E = \{ (x', x_n) \in \mathbb{R}^m \times \mathbb{R} : x_n < u(x') \} $$
 
-be the region under its graph. By @thm:mnsr-graph-minimizes with $G = \mathbb{R}^m$ the set $E$ is a perimeter minimizer in $\mathbb{R}^n$. We look at it from farther and farther away: $\frac1r E$ is the region under the graph of $\frac1r u(r x')$, see @fig:scon-blowdown. For a sequence $r_j \to \infty$ the limit is a cone $C$ (@thm:mnsr-cones). The cone may be steeper than a graph, but it keeps one property. Let $e = e_n$ be the vertical direction. If we move $E$ down, it stays in $E$, so $C - te \subset C$ for $t > 0$.
+be the region under its graph. By @thm:mnsr-graph-minimizes with $G = \mathbb{R}^m$ the set $E$ is a perimeter minimizer in $\mathbb{R}^n$. We look at it from farther and farther away: $\frac1r E$ is the region under the graph of $\frac1r u(r x')$, see @fig:scon-blowdown. For a suitable sequence $r_j \to \infty$ there is a limit, and it is a cone $C$ (@thm:mnsr-cones). The cone may be steeper than a graph, but it keeps one property. Let $e = e_n$ be the vertical direction. If we move $E$ down, it stays in $E$, so $C - te \subset C$ for $t > 0$.
 
 ::: figure fig:scon-blowdown {fig=n20-scon-blowdown width=0.95}
 Two graphs seen from farther and farther away: $\frac1r u(r x)$ for $r = 1, 3, 10$. (a) $u = \frac{x}{2} + \sin x$ tends to a line. (b) $u = \sqrt{1 + x^2}$ tends to a cone with a corner. The functions show the scaling only and do not solve @eq:scon-mse.
@@ -49,7 +49,7 @@ Let $1 \le m \le 7$, and let $u \in C^2(\mathbb{R}^m)$ solve @eq:scon-mse on $\m
 ::: proof
 For $m = 1$ the equation says that $u' / \sqrt{1 + u'^2}$ is constant. So $u'$ is constant.
 
-Let $2 \le m \le 7$ and $n = m + 1$, so that $3 \le n \le 8$. We may subtract a constant and take $u(0) = 0$. Let $E$ be the region under the graph, and let $C$ be a limit of $\frac{1}{r_j} E$ for a sequence $r_j \to \infty$. By @thm:mnsr-cones $C$ is a perimeter minimizer and a cone with vertex $0$, and $0$ is on its boundary. The inclusion $E - te \subset E$ holds for all $t > 0$, so it holds for $\frac{1}{r_j} E$ and for $C$, up to a null set.
+Let $2 \le m \le 7$ and $n = m + 1$, so that $3 \le n \le 8$. We may subtract a constant and take $u(0) = 0$. Let $E$ be the region under the graph, and let $C$ be a limit of $\frac{1}{r_j} E$ in $L^1_{\mathrm{loc}}(\mathbb{R}^n)$ for a sequence $r_j \to \infty$. By @thm:mnsr-cones there is such a limit, $C$ is a perimeter minimizer and a cone with vertex $0$, and $0$ is on its boundary. The inclusion $E - te \subset E$ holds for all $t > 0$, so it holds for $\frac{1}{r_j} E$ and for $C$, up to a null set.
 
 By @thm:scon-regularity $\operatorname{sing} C$ is empty for $n \le 7$. For $n = 8$ it has no limit point, and it is a cone, so it is contained in $\{0\}$. Now @lem:scon-degiorgi-step says that $C$ is a half-space. By @cor:mnsr-regular-cone $E$ is a half-space, too. It is the region under the graph of a function with finite values, so its boundary hyperplane is not vertical. Hence $u$ is affine.
 :::

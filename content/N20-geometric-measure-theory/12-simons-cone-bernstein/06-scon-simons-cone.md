@@ -59,7 +59,7 @@ Let $k \ge 3$. The set $E = \{ \lvert x \rvert < \lvert y \rvert \}$ is a perime
 :::
 
 ::: proof
-Let $W$ be a bounded open set, and let $F$ be a set of locally finite perimeter that differs from $E$ only in a compact set $K \subset W$. We show $P(E; W) \le P(F; W)$.
+Let $W$ be a bounded open set, and let $F$ be a measurable set that differs from $E$ only in a compact set $K \subset W$. We show $P(E; W) \le P(F; W)$, and we may suppose that $P(F; W)$ is finite. Then $F$ has locally finite perimeter.
 
 *Fluxes.* Let $\eta \in C_c^\infty(W)$ with $0 \le \eta \le 1$ and $\eta = 1$ in a neighborhood of $K$. For small $\varepsilon > 0$ let $\zeta_\varepsilon$ be a smooth function with $0 \le \zeta_\varepsilon \le 1$, $\zeta_\varepsilon = 0$ in $B(0, \varepsilon)$, $\zeta_\varepsilon = 1$ outside $B(0, 2\varepsilon)$ and $\lvert \nabla \zeta_\varepsilon \rvert \le \frac{2}{\varepsilon}$. The field $X = \eta \zeta_\varepsilon \xi$ is of class $C_c^1$. We use @eq:fper-normal for $E$ and for $F$. Outside $K$ the sets agree, and in $K$ we have $\eta = 1$. So
 
