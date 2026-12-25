@@ -118,9 +118,9 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone: Sections 5.2, 5.3, 7.1, 7.3 to 7.7 and 8.1 to 8.7.
 - Transcendence: Sections 2.5 and 2.6, Chapters 3, 4 and 5, and Sections 6.1 to 6.5.
-- Equations: Sections 2.5, 5.2, 5.3, 6.1, 6.2, 6.6, 6.7, 7.1 and 7.3 to 7.7, and Chapter 10.
+- Equations: Sections 5.2, 5.3, 6.1, 6.2, 6.6, 6.7, 7.1 and 7.3 to 7.7, and Chapter 10.
 - Almost all numbers, for readers of N6: Sections 1.1 to 1.3, 2.1, 2.2, 2.6 and 3.1 to 3.3, and Chapter 11.
-- The path to T21 Heights and Unlikely Intersections: Sections 1.1 to 1.6, 2.5, 5.2, 5.3, 6.1, 6.2, 6.6 and 6.7, and Chapters 7 to 10.
+- The path to T21 Heights and Unlikely Intersections: Sections 1.1 to 1.6, 5.2, 5.3, 6.1, 6.2, 6.6 and 6.7, and Chapters 7 to 10.
 - The path to T22 Transcendence and Periods: Sections 2.5 and 2.6, and Chapters 3 to 6.
 - The path to X8 Homogeneous Dynamics: Chapter 1, Sections 2.1 to 2.3, 2.6 and 3.1 to 3.3, and Chapter 11.
 - A course of one semester: Sections 1.1 to 1.7, 2.1, 2.2, 2.5, 2.6 and 3.1 to 3.6. Then read Sections 5.1 to 5.7, 7.1 to 7.7, 8.1 to 8.8 and 11.1 to 11.5.

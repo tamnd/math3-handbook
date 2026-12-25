@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/T8-diophantine-approximation/00-front/01-t8-how-to-use.md
-source_hash: "ac3093cb"
+source_hash: "748d0e17"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,9 +122,9 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Cột mốc: các Mục 5.2, 5.3, 7.1, 7.3 đến 7.7 và 8.1 đến 8.7.
 - Siêu việt: các Mục 2.5 và 2.6, các Chương 3, 4 và 5, và các Mục 6.1 đến 6.5.
-- Phương trình: các Mục 2.5, 5.2, 5.3, 6.1, 6.2, 6.6, 6.7, 7.1 và 7.3 đến 7.7, và Chương 10.
+- Phương trình: các Mục 5.2, 5.3, 6.1, 6.2, 6.6, 6.7, 7.1 và 7.3 đến 7.7, và Chương 10.
 - Hầu mọi số, cho độc giả của N6: các Mục 1.1 đến 1.3, 2.1, 2.2, 2.6 và 3.1 đến 3.3, và Chương 11.
-- Lộ trình tới T21 Độ cao và giao bất thường: các Mục 1.1 đến 1.6, 2.5, 5.2, 5.3, 6.1, 6.2, 6.6 và 6.7, và các Chương 7 đến 10.
+- Lộ trình tới T21 Độ cao và giao bất thường: các Mục 1.1 đến 1.6, 5.2, 5.3, 6.1, 6.2, 6.6 và 6.7, và các Chương 7 đến 10.
 - Lộ trình tới T22 Siêu việt và chu kỳ: các Mục 2.5 và 2.6, và các Chương 3 đến 6.
 - Lộ trình tới X8 Động lực học thuần nhất: Chương 1, các Mục 2.1 đến 2.3, 2.6 và 3.1 đến 3.3, và Chương 11.
 - Một khóa học một học kỳ: các Mục 1.1 đến 1.7, 2.1, 2.2, 2.5, 2.6 và 3.1 đến 3.6. Sau đó đọc các Mục 5.1 đến 5.7, 7.1 đến 7.7, 8.1 đến 8.8 và 11.1 đến 11.5.
