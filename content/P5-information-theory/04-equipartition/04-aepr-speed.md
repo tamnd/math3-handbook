@@ -42,7 +42,7 @@ The next table compares the exact numbers with the two approximations for the co
 The remaining error is $6.2$, $7.0$, $7.4$ and $8.4$ bits for $\delta = 0.01$. It grows, but much more slowly than $\sqrt n$. @fig:aepr-speed shows the same numbers for each letter. The first approximation is the horizontal line at $H$, and the second one follows the exact curve.
 
 ::: figure fig:aepr-speed {fig=p5-aepr-speed width=1.0}
-The number of bits for each letter, $\frac1n \log N_n(0.01)$, for the coin with the chance $0.1$ and $n$ from $50$ to $2000$. Points: exact values. Solid curve: $H + \sqrt{V/n} \, Q^{-1}(0.01)$. Dashed line: the entropy $H = 0.469$.
+The number of bits for each letter, $\frac1n \log N_n(0.01)$, for the coin with the chance $0.1$ and $n$ from $50$ to $2000$. Points: exact values. Solid curve: $H + \sqrt{V/n} \, Q^{-1}(0.01)$. Dashed line: the entropy $H = 0.469$. The vertical axis starts at $0.4$.
 :::
 
 ## What the formula says

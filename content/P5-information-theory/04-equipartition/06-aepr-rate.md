@@ -46,7 +46,7 @@ Let $X_1, X_2, \ldots$ be independent fair bits. Then $\overline H = 1$. Now let
 @fig:aepr-rate shows both sequences of @thm:aepr-rate-exists for a machine that changes from the state $0$ to $1$ with the chance $0.1$ and from $1$ to $0$ with the chance $0.4$. The conditional entropy reaches its limit $0.569$ at the second letter. The mean needs much longer: it is $0.722$ for $n = 1$, $0.600$ for $n = 5$ and $0.577$ for $n = 20$. The next section computes these numbers.
 
 ::: figure fig:aepr-rate {fig=p5-aepr-rate width=1.0}
-A stationary chain with two states. Points: $H(X_n \mid X^{n-1})$. Rings: the mean $\frac1n H(X^n)$. Dashed line: the entropy rate $0.569$. Both sequences fall to the same limit, and the mean is always the larger one.
+A stationary chain with two states. Points: $H(X_n \mid X^{n-1})$. Rings: the mean $\frac1n H(X^n)$. Dashed line: the entropy rate $0.569$. The points reach the limit at $n = 2$, since the source is a Markov chain. The mean is never below the points, and it tends to the limit slowly. The vertical axis starts at $0.5$.
 :::
 
 To find $\overline H$ from data, one can count the words of length $n$ in a long text and compute $H(X^n) - H(X^{n-1}) = H(X_n \mid X^{n-1})$. By @eq:aepr-decrease this estimates the rate from above. For $27$ signs there are already $27^4 = 531{,}441$ words of length $4$, so the text must be long. Section 4.8 shows how Shannon went further with a different idea.
