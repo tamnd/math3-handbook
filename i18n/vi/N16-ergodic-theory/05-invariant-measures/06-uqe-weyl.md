@@ -1,7 +1,7 @@
 ---
 title: "Định lý Weyl về các đa thức"
 source: content/N16-ergodic-theory/05-invariant-measures/06-uqe-weyl.md
-source_hash: "51e5a5f7"
+source_hash: "dbf123e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Vậy trong các số $2^{n^2}$, chữ số $1$ có tỉ lệ giới hạn $\log
 
 ## Các số chính phương đều đến mức nào?
 
-Độ lệch sao $D_N^*$ của $u_1, \dots, u_N$ là cận trên đúng, lấy theo mọi $t$, của độ chênh giữa tỉ lệ các điểm nằm trong $[0, t)$ và độ dài $t$ (@eq:erg-discrepancy). Một dãy phân bố đều khi và chỉ khi $D_N^* \to 0$.
+Độ lệch sao $D_N^*$ của $u_1, \dots, u_N$ là cận trên đúng, lấy theo mọi $t$, của giá trị tuyệt đối của hiệu giữa tỉ lệ các điểm nằm trong $[0, t)$ và độ dài $t$ (@eq:erg-discrepancy). Một dãy phân bố đều khi và chỉ khi $D_N^* \to 0$.
 
 | $N$ | $100$ | $1000$ | $10^4$ | $10^5$ |
 | --- | --- | --- | --- | --- |

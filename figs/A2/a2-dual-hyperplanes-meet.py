@@ -27,8 +27,8 @@ def patch(u, v):
 
 
 ALT = ("Two planes through the origin in space, the kernels of phi 1 = x - z and phi 2 = y - z, each in its own "
-       "colour. They meet in a line through the origin along (1, 1, 1), drawn in black and labelled as the solution "
-       "set of the two equations.")
+       "colour. They meet in a line through the origin along (1, 1, 1), drawn in black and labelled as the "
+       "intersection of the two kernels.")
 
 
 @figure("a2-dual-hyperplanes-meet", size=(WIDE, 2.6), view=(-112, 18), alt=ALT)

@@ -1,0 +1,11 @@
+key: dyson1947
+type: article
+authors: [Freeman J. Dyson]
+title: The approximation to algebraic numbers by rationals
+journal: Acta Mathematica
+volume: 79
+year: 1947
+pages: 225-240
+doi: 10.1007/BF02404697
+open: false
+note: Proves the exponent sqrt(2n) for an algebraic number of degree n, with polynomials in two variables.

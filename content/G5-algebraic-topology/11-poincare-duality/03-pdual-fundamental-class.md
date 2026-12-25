@@ -16,7 +16,7 @@ Each class $\alpha \in H_n(M \mid A; R)$ gives the family $x \mapsto \alpha_x$ o
 
 The induction runs over unions of closed sets. It needs a Mayer-Vietoris sequence for the groups $H_k(M \mid A)$.
 
-::: lemma lem:pdual-relative-mv (Mayer-Vietoris for pairs)
+::: lemma lem:pdual-relative-mv (Mayer-Vietoris for pairs) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $A$ and $B$ be closed subsets of a space $X$. There is a long exact sequence
 $$ \begin{gathered} \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \\ \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots \end{gathered} $$ {#eq:pdual-relative-mv}
 with $\Phi(\alpha) = (\alpha|_A, \alpha|_B)$ and $\Psi(\beta, \gamma) = \beta|_{A \cap B} - \gamma|_{A \cap B}$, the maps being restrictions. The same holds with coefficients in $R$. In cohomology there is a long exact sequence
@@ -34,7 +34,7 @@ All three quotients are free, with the simplices not in $U \cap V$, not in $U$ o
 
 ## Compact sets
 
-::: lemma lem:pdual-compact (Classes over compact sets)
+::: lemma lem:pdual-compact (Classes over compact sets) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $A$ be a compact subset of the $n$-manifold $M$.
 
 1. $H_k(M \mid A; R) = 0$ for $k > n$.
@@ -53,7 +53,7 @@ The proof has four steps.
 
 ## The top homology group
 
-::: theorem thm:pdual-top-homology (The top homology of a closed manifold)
+::: theorem thm:pdual-top-homology (The top homology of a closed manifold) {lean="none: the statement uses local homology, which Mathlib does not have"}
 Let $M$ be a closed connected $n$-manifold.
 
 1. If $M$ is orientable, the map $H_n(M) \to H_n(M \mid x)$ is an isomorphism for each $x$, and $H_n(M) \cong \mathbb{Z}$.
@@ -71,13 +71,13 @@ By @prop:shom-rp2 and part 3 of @prop:cell-surfaces, $H_2 = 0$ for $\mathbb{R}P^
 
 ## The fundamental class
 
-::: definition def:pdual-fundamental-class (Fundamental class)
+::: definition def:pdual-fundamental-class (Fundamental class) {lean="none: the definition uses local homology, which Mathlib does not have"}
 Let $M$ be a closed manifold with an $R$-orientation $\mu$. The **fundamental class** of $M$ is the unique class $[M] \in H_n(M; R)$ with $[M]_x = \mu_x$ for all $x \in M$.
 :::
 
 It exists and is unique by @lem:pdual-compact with $A = M$. More generally, for a compact $A \subseteq M$ in any oriented manifold, we write $\mu_A$ for the unique class in $H_n(M \mid A; R)$ with $(\mu_A)_x = \mu_x$ on $A$. For $A \subseteq B$ the class $\mu_B$ restricts to $\mu_A$.
 
-::: theorem thm:pdual-fundamental-class (Fundamental classes)
+::: theorem thm:pdual-fundamental-class (Fundamental classes) {lean="none: the statement uses the fundamental class, which this library has not defined yet"}
 Let $M$ be a closed manifold.
 
 1. If $M$ is connected and orientable, the fundamental class of each orientation generates $H_n(M) \cong \mathbb{Z}$, and this gives a bijection from the two orientations to the two generators.

@@ -43,7 +43,7 @@ ALT = ("Two panels. On the left, a shaded sphere with a curve gamma through a po
 def differential(a, b):
     s = Scene(a)
     s.surface(S, color="series4", edge="series4", width=0.05, k=(0.3, 0.85))
-    s.curve([gamma(t) for t in TS], color="series1", width=1.0)
+    s.curve([gamma(t) for t in TS], color="series1", width=1.0, bias=0.2)
     s.draw()
     e1, e2 = tangent_frame(P)
     s = Scene(a)

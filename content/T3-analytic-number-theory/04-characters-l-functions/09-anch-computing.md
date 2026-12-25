@@ -55,7 +55,7 @@ For the conductor, test the divisors $d$ of $q$ in increasing order until $\chi(
 
 1. For each $a$ with $1 \le a \le q$ and $\gcd(a, q) = 1$, compute the sum in @eq:anch-hurwitz-em for $\zeta(s, \frac aq)$ and the bound for its error. Use $\frac{x^{1 - s} - 1}{s - 1}$ in place of $\frac{x^{1 - s}}{s - 1}$.
 2. Add these sums with the weights $\chi(a)$, and add the bounds.
-3. Multiply both results by $q^{-s}$ and by $q^{-\sigma}$.
+3. Multiply the first result by $q^{-s}$ and the second by $q^{-\sigma}$.
 
 **Output:** $L(s, \chi)$ and a bound for the error, apart from rounding.
 :::

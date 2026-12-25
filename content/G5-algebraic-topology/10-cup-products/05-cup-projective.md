@@ -4,7 +4,7 @@ title: Projective spaces
 
 This section shows that each class of a projective space is a power of the class of lowest degree.
 
-::: theorem thm:cup-projective (The rings of the projective spaces)
+::: theorem thm:cup-projective (The rings of the projective spaces) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $n \ge 1$.
 
 1. $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[\alpha] / (\alpha^{n+1})$, with $\alpha$ of degree $1$.
@@ -25,7 +25,7 @@ So by induction on $n$ it is enough to prove the following. Let $n \ge 2$ and $1
 
 For pairs $(X, A)$ and $(Y, B)$ with $A$ open in $X$ and $B$ open in $Y$, the relative cross product of $a \in H^p(X, A; R)$ and $b \in H^q(Y, B; R)$ is $a \times b = p_1^* a \smile p_2^* b$. It lies in $H^{p+q}(X \times Y, A \times Y \cup X \times B; R)$, by @eq:cup-relative.
 
-::: lemma lem:cup-local (The local cross product)
+::: lemma lem:cup-local (The local cross product) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $p, q \ge 1$, and let $a$ and $b$ generate $H^p(\mathbb{R}^p, \mathbb{R}^p \setminus 0) \cong \mathbb{Z}$ and $H^q(\mathbb{R}^q, \mathbb{R}^q \setminus 0) \cong \mathbb{Z}$. Then $a \times b$ generates $H^{p+q}(\mathbb{R}^{p+q}, \mathbb{R}^{p+q} \setminus 0) \cong \mathbb{Z}$.
 :::
 

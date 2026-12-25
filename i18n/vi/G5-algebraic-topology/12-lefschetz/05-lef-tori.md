@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ của mặt xuyến"
 source: content/G5-algebraic-topology/12-lefschetz/05-lef-tori.md
-source_hash: "83244de9"
+source_hash: "bedceec2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với $n = 1$, đây là $z \mapsto z^d$ với $A = (d)$. Ánh xạ $f_A$ là m�
 
 Vòng $t \mapsto t e_j$, $0 \le t \le 1$, là đường tròn thứ $j$ của $T^n$. Ảnh của nó $t \mapsto t A e_j$ nâng lên thành đường đi từ $0$ đến cột $A e_j$, nên nó đồng luân với vòng của $\sum_i a_{ij} e_i$. Do đó $f_*$ là ma trận $A$ trên $\pi_1(T^n) \cong \mathbb{Z}^n$, và trên $H_1(T^n) \cong \mathbb{Z}^n$ theo @thm:shom-hurewicz.
 
-::: theorem thm:lef-torus (Điểm bất động của các ánh xạ tuyến tính của mặt xuyến)
+::: theorem thm:lef-torus (Điểm bất động của các ánh xạ tuyến tính của mặt xuyến) {lean="none: chứng minh cần đồng điều của mặt xuyến, mà thư viện này chưa phát biểu"}
 Cho $A$ là một ma trận nguyên cỡ $n \times n$.
 
 1. $L(f_A) = \det(I - A)$.
@@ -43,7 +43,7 @@ $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} , \qquad \det A = 1 , \qquad
 (a) Ảnh của hình vuông đơn vị qua $A$, hình bình hành với các đỉnh $0$, $(2, 1)$, $(3, 2)$, $(1, 1)$. (b) Hình bình hành được cắt dọc theo các đường của $\mathbb{Z}^2$, và các mảnh của nó được dời trở lại hình vuông đơn vị bằng các vectơ nguyên. Chúng lấp đầy hình vuông đúng một lần, vì $\det A = 1$.
 :::
 
-::: proposition prop:lef-cat-map (Ánh xạ con mèo)
+::: proposition prop:lef-cat-map (Ánh xạ con mèo) {lean="none: chứng minh cần đồng điều của mặt xuyến, mà thư viện này chưa phát biểu"}
 Với ma trận $A$ của @eq:lef-cat-matrix, $L(f_A) = -1$, và $0$ là điểm bất động duy nhất của $f_A$. Ánh xạ $f_{A^2}$ có $5$ điểm bất động $\frac{k}{5}(1, 2)$ với $k = 0, \ldots, 4$, theo modulo $\mathbb{Z}^2$.
 :::
 

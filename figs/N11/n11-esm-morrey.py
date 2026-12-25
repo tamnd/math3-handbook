@@ -20,9 +20,9 @@ LENS += [(1 - 2 * math.cos(t), -2 * math.sin(t)) for t in (-A + 2 * A * i / 100 
 assert all(math.dist(p, X) < 2 + 1e-9 and math.dist(p, Y) < 2 + 1e-9 for p in LENS)
 assert max(math.dist(p, q) for p in LENS for q in LENS) < 4 * R
 
-ALT = ("Two circles of the same size overlap. The center x of the left one and the center y of the right one are both in the "
-       "shaded lens where the discs overlap. A dashed circle around the middle of x and y lies in the lens and passes "
-       "through both points of the horizontal axis at the ends of the lens.")
+ALT = ("Two circles of the same size overlap. The center x of the left one and the center y of the right one are "
+       "both in the shaded lens where the discs overlap. A dashed circle around the middle of x and y has half the "
+       "radius of the two circles; it lies inside the lens and does not touch its boundary.")
 
 
 @figure("n11-esm-morrey", size=(WIDE * 0.88, 2.6), alt=ALT)

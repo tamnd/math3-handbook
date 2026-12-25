@@ -29,8 +29,9 @@ for n in range(1, 5):
 assert sorted(len(s) for s in SUBS) == [1, 2, 4] and {(0, 0), (1, 1)} in SUBS
 
 ALT = ("Two panels. Left: four dots at the corners of a square, labelled 0, 1, g and 1 plus g. A double arrow joins "
-       "1 and g, since multiplication by g swaps them, and 0 and 1 plus g are marked as fixed. Right: a chain of "
-       "three submodules, F 2 of C 2 at the top, L in the accent colour in the middle, and 0 at the bottom.")
+       "1 and g, since multiplication by g swaps them, and a dashed line joins 0 and 1 plus g, the two elements that "
+       "g fixes. Right: a chain of three submodules, F 2 of C 2 at the top, L in the accent colour in the middle, "
+       "and 0 at the bottom.")
 
 NAME = {(0, 0): "0", (1, 0): "1", (0, 1): "g", (1, 1): "1 + g"}
 POS = {(0, 0): "below left", (1, 0): "below right", (0, 1): "above left", (1, 1): "above right"}

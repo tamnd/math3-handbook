@@ -25,7 +25,7 @@ assert abs(R ** 3 - 27 * W) < 1e-9
 ALT = ("The complex plane. Three dots on the real axis mark the roots theta, about 1.53, sigma theta, about 0.35, "
        "and sigma squared theta, about minus 1.88. Three arrows head to tail start at 0: theta along the real axis, "
        "then omega times sigma theta, then omega squared times sigma squared theta. They end at the resolvent, a "
-       "point at distance 3 from 0 at the angle 40 degrees, on a dashed arc of radius 3. A thin arrow goes from 0 "
+       "point at distance 3 from 0 at the angle 40 degrees, on a dashed arc of radius 3. A dashed line goes from 0 "
        "straight to it.")
 
 

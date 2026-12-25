@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsie-curve.py in Vietnamese.
+alt:
+  t8-dsie-curve: "Các trục với x từ -2.5 đến 6.5 và y từ -2 đến 4.6. Đường thẳng nét đứt x = 1.26 y đi qua gốc tọa độ. Đường cong x^3 - 2y^3 = 1 cắt trục x tại x = 1 và càng lúc càng đến gần đường nét đứt theo cả hai hướng. Các điểm đặc (1, 0) và (-1, -1) nằm trên đường cong. Các điểm rỗng (4, 3) và (5, 4) nằm gần nó."

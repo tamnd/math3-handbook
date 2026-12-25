@@ -4,7 +4,7 @@ slug: linear-functions
 level: middle
 grades: [8]
 budget: 300
-prerequisites: [S9, S10, S11, S12, S13]
+prerequisites: [S12, S13]
 lean_lib: S14
 chapters:
   - 01-rules-tables-graphs
@@ -19,6 +19,6 @@ chapters:
   - 10-cheaper-plan
   - 11-half-planes
 source: content/S14-linear-functions/volume.yaml
-source_hash: "9a3bff97"
+source_hash: "e629d671"
 translator: agent
 reviewed_by: ""

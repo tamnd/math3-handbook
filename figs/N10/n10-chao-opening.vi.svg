@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="130.93pt" viewBox="0 0 378.1 130.93">
 <!-- figure n10-chao-opening from figs/N10/n10-chao-opening.py, function opening; fig:chao-opening -->
-<metadata id="m3-figure">{"name": "n10-chao-opening", "source": "figs/N10/n10-chao-opening.py", "function": "opening", "labels": ["fig:chao-opening"], "sha256": "9c64e016ae08be68e01cbfcb002d5d80b1d4cd171692067b4fb8c4df5c3dcd1e", "alt": "Two curves of x against t from 0 to 40, swinging between about minus 18 and 18, now on one side of zero and now on the other. Up to t of about 30 the solid and the dashed curve lie on top of each other; after that they part and swing independently."}</metadata>
+<metadata id="m3-figure">{"name": "n10-chao-opening", "source": "figs/N10/n10-chao-opening.py", "function": "opening", "labels": ["fig:chao-opening"], "sha256": "aa8d684162c83b39ea019e8b1944306c449369a8b245492ac647898bf099e180", "alt": "Two curves of x against t from 0 to 40, swinging between about minus 18 and 18, now on one side of zero and now on the other. Up to a dashed vertical line at t of about 32.5 the solid and the dashed curve lie on top of each other; after that they part and swing independently."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

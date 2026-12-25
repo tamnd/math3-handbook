@@ -1,0 +1,6 @@
+# The labels of figs/D7/d7-hcon-graph-algorithm.py in Vietnamese.
+'$\text{after the question on } 1$': '$\text{sau câu hỏi về } 1$'
+'$\text{after the question on } 4$': '$\text{sau câu hỏi về } 4$'
+'$\text{the container}$': '$\text{container}$'
+alt:
+  d7-hcon-graph-algorithm: "Ba chu trình có tám đỉnh, với đỉnh 1 ở trên cùng và các số theo chiều kim đồng hồ. Hình bên trái: 1 là hình vuông tô đặc, 2 và 8 có dấu chéo, 4 và 7 là các hình vuông rỗng, còn 3, 5 và 6 là các hình tròn rỗng. Hình ở giữa: 1 và 4 là các hình vuông tô đặc, 2, 3, 5 và 8 có dấu chéo, 6 là hình tròn rỗng và 7 là hình vuông rỗng. Hình bên phải: 1, 4, 6 và 7 nằm trên nền xám, còn các đỉnh khác là các chấm nhỏ."

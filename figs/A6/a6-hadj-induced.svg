@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.15pt" height="116.47pt" viewBox="0 0 354.15 116.47">
 <!-- figure a6-hadj-induced from figs/A6/a6-hadj-induced.py, function induced; fig:hadj-induced -->
-<metadata id="m3-figure">{"name": "a6-hadj-induced", "source": "figs/A6/a6-hadj-induced.py", "function": "induced", "labels": ["fig:hadj-induced"], "sha256": "46ac404d2bad30779148dd5b6f26dd277ad3bc10a07ca398f422d178c800c207", "alt": "Three rounded boxes in a row, labelled H tensor V, (1 3) H tensor V and (2 3) H tensor V, the copies of V over the three cosets. A two-headed arrow in the accent colour labelled (1 3) joins the first two boxes. A loop over the third box is labelled (1 3) acts as (1 2) in H. Below: (1 3)(2 3) equals (2 3)(1 2)."}</metadata>
+<metadata id="m3-figure">{"name": "a6-hadj-induced", "source": "figs/A6/a6-hadj-induced.py", "function": "induced", "labels": ["fig:hadj-induced"], "sha256": "b02d4f0fb4009252508bda2094c8ea5b14919aff160b4258e7ef32bae8bf062d", "alt": "Three rounded boxes in a row, labelled e tensor V, (1 3) tensor V and (2 3) tensor V, the copies of V over the three cosets H, (1 3) H and (2 3) H. A two-headed arrow in the accent colour labelled (1 3) joins the first two boxes. A loop over the third box is labelled (1 3) acts as (1 2) in H. Below: (1 3)(2 3) equals (2 3)(1 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

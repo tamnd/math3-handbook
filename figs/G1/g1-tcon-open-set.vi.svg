@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.01pt" height="140.47pt" viewBox="0 0 224.01 140.47">
 <!-- figure g1-tcon-open-set from figs/G1/g1-tcon-open-set.py, function open_set; fig:tcon-open-set -->
-<metadata id="m3-figure">{"name": "g1-tcon-open-set", "source": "figs/G1/g1-tcon-open-set.py", "function": "open_set", "labels": ["fig:tcon-open-set"], "sha256": "5486bd16a515d484723cb089bebd99f5be634c06dfba27688f47c504330ae785", "alt": "Three separate shaded blobs with dashed outlines, labelled C_1 (large, on the left), C_2 and C_3 (small, on the right). Inside C_1 a coloured curve joins two dots."}</metadata>
+<metadata id="m3-figure">{"name": "g1-tcon-open-set", "source": "figs/G1/g1-tcon-open-set.py", "function": "open_set", "labels": ["fig:tcon-open-set"], "sha256": "62b2b6c3781be56d4c20b4db74c3cc58895e0c21cc6d707ac313615482ee9e27", "alt": "Three separate shaded blobs with dashed outlines, labelled C_1 (large, on the left), C_2 and C_3 (small, on the right). Inside C_1 a black curve joins two dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

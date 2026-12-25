@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="125.27pt" viewBox="0 0 359.02 125.27">
 <!-- figure n9-pfo-flow from figs/N9/n9-pfo-flow.py, function flow; fig:pfo-flow -->
-<metadata id="m3-figure">{"name": "n9-pfo-flow", "source": "figs/N9/n9-pfo-flow.py", "function": "flow", "labels": ["fig:pfo-flow"], "sha256": "50b0d6657334daaac9a14d917372742017ac02b652a1b7adc7168ca04bf0bbe8", "alt": "Three panels with faint circles about the origin and thirteen dots joined by a curve. At t = 0 the dots lie on the segment from (0, 0) to (3, 0). At t = 1 the inner dots have turned further than the outer ones and the curve bends to the left. At t = 3 the curve is a spiral with about one turn near the center."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pfo-flow", "source": "figs/N9/n9-pfo-flow.py", "function": "flow", "labels": ["fig:pfo-flow"], "sha256": "ed052479047bd6b656dfd6577ffec35e579a71afac1dccd7834ead91b212e877", "alt": "Three panels with faint circles about the origin and thirteen dots joined by a curve. At t = 0 the dots lie on the segment from (0, 0) to (3, 0). At t = 1 the inner dots have turned further than the outer ones and the curve goes up from the origin and then bends to the right. At t = 3 the curve is a spiral with about one turn near the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

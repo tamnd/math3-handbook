@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.99pt" height="154.83pt" viewBox="0 0 358.99 154.83">
 <!-- figure n13-hcz-cancellation from figs/N13/n13-hcz-cancellation.py, function cancellation; fig:hcz-cancellation -->
-<metadata id="m3-figure">{"name": "n13-hcz-cancellation", "source": "figs/N13/n13-hcz-cancellation.py", "function": "cancellation", "labels": ["fig:hcz-cancellation"], "sha256": "6a0a8365bc62988f5f596f2759e2fd37595d289c5f38fcba6f3d8607defa9a65", "alt": "Two panels. Left: a function that is 1 on the left of 0 and -1 on the right, and its Hilbert transform, which goes to plus infinity at 0 and to minus infinity at -1 and 1 and is close to 0 far away. Right: two falling lines with logarithmic scales. The one for b falls twice as steeply as the one for the block."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hcz-cancellation", "source": "figs/N13/n13-hcz-cancellation.py", "function": "cancellation", "labels": ["fig:hcz-cancellation"], "sha256": "1e4209af2d20dd8ca637f7b4d1577408d08a1a8147e3a613994ea7515f0e7823", "alt": "Two panels. Left: a function that is 1 on (-1, 0), -1 on (0, 1) and 0 outside, and its Hilbert transform, which goes to plus infinity at 0 and to minus infinity at -1 and 1 and is close to 0 far away. Right: two falling lines with logarithmic scales. The one for b falls twice as steeply as the one for the block."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

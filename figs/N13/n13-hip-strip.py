@@ -27,9 +27,9 @@ for i in range(11):
 H = 2.2
 BANDS = 24
 
-ALT = ("A vertical strip between the lines Re z = 0 and Re z = 1. The shading is darkest near the real axis and fades "
-       "upwards and downwards. The point theta on the real axis is marked with the value 1. The left side carries the "
-       "bound M_0 e^(c|y|) and the exponents p_0 to q_0, and the right side M_1 e^(c|y|) and p_1 to q_1.")
+ALT = ("A vertical strip between the lines Re z = 0 and Re z = 1. The shading is darkest near the real axis and "
+       "fades upwards and downwards. The point theta on the real axis is marked with the letter theta. The left side "
+       "carries the bound M_0 e^(c|y|) and the exponents p_0 to q_0, and the right side M_1 e^(c|y|) and p_1 to q_1.")
 
 
 @figure("n13-hip-strip", size=(4.4, 2.7), aspect="auto", alt=ALT)

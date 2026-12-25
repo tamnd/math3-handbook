@@ -13,9 +13,9 @@ assert set(IMG.values()) == {(0, 0), (1, 1)}
 assert max(next(n for n in range(1, 5) if n * k % 4 == 0) for k in range(4)) == 4
 assert all(2 * a % 2 == 0 and 2 * b % 2 == 0 for a in (0, 1) for b in (0, 1))
 
-ALT = ("Left: the four elements of Z/4 in a column, 0 and 2 above 1 and 3. Right: a 2 by 2 grid of the pairs of Z/2 x Z/2. "
-       "Arrows send 0 and 2 to the cell (0, 0) and 1 and 3 to the cell (1, 1). The cells (0, 1) and (1, 0) get no "
-       "arrow and are left blank. The arrows from 1 and 3 run below the grid into the cell (1, 1).")
+ALT = ("Left: the four elements of Z/4 in a column, 0 and 2 above 1 and 3. Right: a 2 by 2 grid of the pairs of Z/2 "
+       "x Z/2. Arrows send 0 and 2 to the cell (0, 0) and 1 and 3 to the cell (1, 1). The cells (0, 1) and (1, 0) "
+       "get no arrow and are not shaded. The arrows from 1 and 3 end below the cell (1, 1).")
 
 S = 0.7
 GX = 2.2           # the left edge of the grid

@@ -40,9 +40,10 @@ assert 3.5 < RUNS[16][0][-1] / RUNS[32][0][-1] < 4.5
 XMAX, YMIN = 2000, -11
 COLORS = {8: "series1", 16: "series2", 32: "series3"}
 ALT = ("A graph with a logarithmic vertical scale from 1 down to 10 to the minus 11, against the number of sweeps up "
-       "to 2000, for three grids. Each solid error curve falls and then stays flat at a level that is lower for finer "
-       "grids, near 4 times 10 to the minus 3, 10 to the minus 3 and 3 times 10 to the minus 4. Each dashed change "
-       "curve keeps falling in a straight line, more slowly for finer grids.")
+       "to 2000, for three grids. Each solid error curve falls and then stays flat at a level that is lower for "
+       "finer grids, near 4 times 10 to the minus 3, 10 to the minus 3 and 3 times 10 to the minus 4. Each dashed "
+       "change curve keeps falling to 10 to the minus 10, first steeply and after a bend more slowly, and all this "
+       "takes more sweeps for finer grids.")
 
 
 @figure("g3-msf-relaxation", size=(FULL * 0.8, 2.4), alt=ALT)

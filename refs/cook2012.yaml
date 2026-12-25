@@ -1,0 +1,12 @@
+key: cook2012
+type: article
+authors: [Stephen Cook, Pierre McKenzie, Dustin Wehr, Mark Braverman, Rahul Santhanam]
+title: "Pebbles and Branching Programs for Tree Evaluation"
+venue: "ACM Transactions on Computation Theory"
+volume: "3"
+number: "2"
+pages: 1-43
+year: 2012
+doi: 10.1145/2077336.2077337
+open: false
+note: Defines the tree evaluation problem and proposes it as a way to separate logarithmic space from polynomial time.

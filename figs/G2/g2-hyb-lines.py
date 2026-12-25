@@ -30,8 +30,8 @@ def point(r, phi):
 
 
 ALT = ("The upper sheet of the hyperboloid, drawn with circles and climbing lines. A tilted plane through the "
-       "origin, shaded, cuts the sheet in a curve drawn in colour: a hyperbolic line. An arrow from the origin "
-       "marks the normal vector m. It points outside the light cone, almost horizontally.")
+       "origin, shaded, cuts the sheet in a curve drawn in colour: a hyperbolic line. An arrow from the origin marks "
+       "the normal vector m. It points outside the light cone, upward at about 28 degrees to the horizontal.")
 
 
 @figure("g2-hyb-lines", size=(3.6, 2.9), view=(-62, 12), alt=ALT)
