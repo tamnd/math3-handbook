@@ -6746,3 +6746,129 @@
     vi: [các đồ thị phẳng tiến]
   home: F14/03-string-diagrams/05-strd-isotopy
   prerequisites: [string-diagram]
+- id: module-over-a-monoid-object
+  term:
+    en: module over a monoid object
+    vi: môđun trên một vật vị nhóm
+  forms:
+    en: [modules over a monoid object]
+    vi: [các môđun trên một vật vị nhóm]
+  home: F14/04-hopf-algebras/02-hpfm-monoids
+  prerequisites: [monoid-object]
+  mathlib: CategoryTheory.ModObj
+- id: comonoid-object
+  term:
+    en: comonoid object
+    vi: vật đối vị nhóm
+  forms:
+    en: [comonoid objects]
+    vi: [các vật đối vị nhóm]
+  home: F14/04-hopf-algebras/03-hpfm-coalgebras
+  prerequisites: [monoid-object]
+  mathlib: CategoryTheory.ComonObj
+- id: coalgebra
+  term:
+    en: coalgebra
+    vi: đối đại số
+  forms:
+    en: [coalgebras]
+    vi: [các đối đại số]
+  home: F14/04-hopf-algebras/03-hpfm-coalgebras
+  prerequisites: [comonoid-object]
+  mathlib: Coalgebra
+- id: sweedler-notation
+  term:
+    en: Sweedler notation
+    vi: ký hiệu Sweedler
+  forms:
+    en: [Sweedler's notation]
+    vi: [các ký hiệu Sweedler]
+  home: F14/04-hopf-algebras/03-hpfm-coalgebras
+  prerequisites: [coalgebra]
+- id: convolution-of-linear-maps
+  term:
+    en: convolution of linear maps
+    vi: tích chập của các ánh xạ tuyến tính
+  forms:
+    en: [convolutions of linear maps]
+    vi: [các tích chập của các ánh xạ tuyến tính]
+  home: F14/04-hopf-algebras/03-hpfm-coalgebras
+  prerequisites: [coalgebra, monoid-object]
+- id: grouplike-element
+  term:
+    en: group-like element
+    vi: phần tử kiểu nhóm
+  forms:
+    en: [group-like elements]
+    vi: [các phần tử kiểu nhóm]
+  home: F14/04-hopf-algebras/03-hpfm-coalgebras
+  prerequisites: [coalgebra]
+  mathlib: IsGroupLikeElem
+- id: bialgebra
+  term:
+    en: bialgebra
+    vi: song đại số
+  forms:
+    en: [bialgebras]
+    vi: [các song đại số]
+  home: F14/04-hopf-algebras/04-hpfm-bialgebras
+  prerequisites: [coalgebra]
+  mathlib: Bialgebra
+- id: primitive-element-of-a-coalgebra
+  term:
+    en: primitive element of a coalgebra
+    vi: phần tử nguyên thủy của đối đại số
+  forms:
+    en: [primitive elements of a coalgebra]
+    vi: [các phần tử nguyên thủy của đối đại số]
+  home: F14/04-hopf-algebras/04-hpfm-bialgebras
+  prerequisites: [coalgebra, grouplike-element]
+  mathlib: Bialgebra.IsPrimitiveElem
+- id: hopf-algebra
+  term:
+    en: Hopf algebra
+    vi: đại số Hopf
+  forms:
+    en: [Hopf algebras]
+    vi: [các đại số Hopf]
+  home: F14/04-hopf-algebras/05-hpfm-antipode
+  prerequisites: [bialgebra, convolution-of-linear-maps]
+  mathlib: HopfAlgebra
+- id: hopf-antipode
+  term:
+    en: antipode of a Hopf algebra
+    vi: ánh xạ đối cực của đại số Hopf
+  forms:
+    en: [antipodes of Hopf algebras]
+    vi: [các ánh xạ đối cực của đại số Hopf]
+  home: F14/04-hopf-algebras/05-hpfm-antipode
+  prerequisites: [bialgebra, convolution-of-linear-maps]
+  mathlib: HopfAlgebra.antipode
+- id: hopf-monoid
+  term:
+    en: Hopf monoid
+    vi: vị nhóm Hopf
+  forms:
+    en: [Hopf monoids]
+    vi: [các vị nhóm Hopf]
+  home: F14/04-hopf-algebras/06-hpfm-hopf-monoids
+  prerequisites: [comonoid-object, hopf-algebra]
+  mathlib: CategoryTheory.HopfObj
+- id: taft-algebra
+  term:
+    en: Taft algebra
+    vi: đại số Taft
+  forms:
+    en: [Taft algebras, Taft's algebra]
+    vi: [các đại số Taft]
+  home: F14/04-hopf-algebras/07-hpfm-taft
+  prerequisites: [hopf-algebra]
+- id: frobenius-algebra
+  term:
+    en: Frobenius algebra
+    vi: đại số Frobenius
+  forms:
+    en: [Frobenius algebras]
+    vi: [các đại số Frobenius]
+  home: F14/04-hopf-algebras/08-hpfm-frobenius
+  prerequisites: [coalgebra, dual-space]
