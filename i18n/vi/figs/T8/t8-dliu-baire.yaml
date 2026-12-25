@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dliu-baire.py in Vietnamese.
+alt:
+  t8-dliu-baire: "Ba dải nằm trên đoạn từ 0 đến 1, ứng với n = 3, 4 và 6. Các phần được tô màu thuộc các khoảng quanh những phân số có mẫu số không quá 30. Dải thứ nhất gần như kín, dải thứ hai kín khoảng một phần ba. Trong dải thứ ba, ngoài các mảng hẹp ở 0, 1/2 và 1, chỉ còn những vạch mảnh, nhưng chúng rải khắp cả dải."

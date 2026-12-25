@@ -6355,3 +6355,76 @@
     vi: [các giá trị Boole]
   home: F9/05-forcing-theorem/08-fnam-metatheory
   prerequisites: [forcing-theorem, boolean-completion]
+# F9 Chapter 6: the independence of the continuum hypothesis
+- id: delta-system
+  term:
+    en: Δ-system
+    vi: hệ Δ
+  forms:
+    en: [Δ-systems]
+    vi: [các hệ Δ]
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [finite-set]
+- id: delta-system-lemma
+  term:
+    en: Δ-system lemma
+    vi: bổ đề hệ Δ
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [delta-system, uncountable-set]
+- id: countable-chain-condition
+  term:
+    en: countable chain condition
+    vi: điều kiện xích đếm được
+  forms:
+    en: [ccc]
+    vi: [ccc]
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: independence-of-ch
+  term:
+    en: independence of the continuum hypothesis
+    vi: tính độc lập của giả thuyết continuum
+  home: F9/06-independence-of-ch/04-cnch-theorem
+  prerequisites: [continuum-hypothesis, forcing-theorem, countable-chain-condition]
+- id: cohen-real
+  term:
+    en: Cohen real
+    vi: số thực Cohen
+  forms:
+    en: [Cohen reals]
+    vi: [các số thực Cohen]
+  home: F9/06-independence-of-ch/07-cnch-cohen-reals
+  prerequisites: [cohen-forcing]
+- id: cohen-forcing
+  term:
+    en: Cohen forcing
+    vi: forcing Cohen
+  home: F9/06-independence-of-ch/07-cnch-cohen-reals
+  prerequisites: [forcing-poset, generic-filter]
+- id: hereditarily-symmetric-name
+  term:
+    en: hereditarily symmetric name
+    vi: tên đối xứng di truyền
+  forms:
+    en: [hereditarily symmetric names]
+    vi: [các tên đối xứng di truyền]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [forcing-name]
+- id: symmetric-submodel
+  term:
+    en: symmetric submodel
+    vi: mô hình con đối xứng
+  forms:
+    en: [symmetric submodels]
+    vi: [các mô hình con đối xứng]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [hereditarily-symmetric-name, generic-extension]
+- id: dedekind-finite-set
+  term:
+    en: Dedekind-finite set
+    vi: tập hữu hạn Dedekind
+  forms:
+    en: [Dedekind-finite sets, Dedekind-finite]
+    vi: [các tập hữu hạn Dedekind]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [countable-choice]

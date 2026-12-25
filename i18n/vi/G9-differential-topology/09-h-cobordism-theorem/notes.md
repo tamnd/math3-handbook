@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G9-differential-topology/09-h-cobordism-theorem/notes.md
-source_hash: "d2725dfe"
+source_hash: "07e7ae27"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1904, Poincaré hỏi liệu một 3-đa tạp đóng đơn liên có phả
 
 Thủ thuật với đĩa có từ năm 1944. Whitney dùng nó để nhúng mỗi $n$-đa tạp vào $\mathbb{R}^{2n}$: ông bỏ đi các cặp điểm kép của một đa tạp được dìm [@whitney1944]. Năm 1960, Smale tìm ra chứng minh cho các số chiều cao. Bài báo thứ nhất xếp thứ tự các điểm tới hạn của một hàm theo chỉ số và chứng minh rằng một mặt cầu đồng luân có số chiều ít nhất là $5$ đồng phôi với mặt cầu [@smale1961]. Bài báo thứ hai có định lý h-cobordism và các hệ quả của nó về các đĩa và về cấu trúc của các đa tạp [@smale1962]. Vào khoảng cùng thời gian đó, Stallings đưa ra một chứng minh khác cho các đa tạp được tam giác hóa có số chiều ít nhất là $7$ [@stallings1960], và Zeeman mở rộng nó đến các số chiều $5$ và $6$ [@zeeman1961]. Trong các chứng minh của họ, một mặt cầu là hợp của hai tập có thể được các quả cầu nuốt trọn.
 
-Hai số chiều còn thiếu cần nhiều thời gian hơn. Năm 1982, Freedman chứng minh giả thuyết Poincaré cho các đa tạp tôpô có số chiều $4$ [@freedman1982]. Vài năm sau, Donaldson chứng tỏ rằng định lý h-cobordism sai với các 4-đa tạp trơn [@donaldson1987]. Perelman chứng minh giả thuyết trong số chiều $3$ bằng dòng Ricci [@perelman2002]. Câu hỏi liệu mỗi mặt cầu đồng luân có số chiều $4$ có vi phôi với $S^4$ hay không vẫn còn mở.
+Hai số chiều còn thiếu cần nhiều thời gian hơn. Năm 1982, Freedman chứng minh giả thuyết Poincaré cho các đa tạp tôpô có số chiều $4$ [@freedman1982]. Vài năm sau, Donaldson chứng tỏ rằng định lý h-cobordism sai với các 4-đa tạp trơn [@donaldson1987]. Perelman chứng minh giả thuyết trong số chiều $3$ bằng dòng Ricci [@perelman2002]. Câu hỏi liệu mỗi mặt cầu đồng luân có số chiều $4$ có vi phôi với $S^4$ hay không vẫn còn mở. Một bản thảo tháng 12 năm 2026, chưa qua bình duyệt, khẳng định rằng có những mặt cầu đồng luân không vi phôi với $S^4$ [@openai2026k].
 
 Trường hợp nhóm cơ bản không tầm thường bắt đầu với ví dụ năm 1961 của Milnor [@milnor1961b]. Barden, Mazur và Stallings tìm ra định lý s-cobordism một cách độc lập với nhau, và bài báo của Kervaire có tên của họ trong nhan đề [@kervaire1965].
 

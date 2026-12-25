@@ -66,7 +66,7 @@ and for $L_{13} = C_5$ the term $60 \cdot 625 = 37\,500$ is added on the left. F
 
 It remains to say how to find the entries. Let $L$ have the vertices $0, \dots, 4$, and let $f = \sum_F a_F F$ be one of the combinations. By @def:flga-average and @eq:flga-product the coefficient of $L$ in $[\![ f^2 ]\!]$ is the following mean. Choose random roots, and split the other vertices into two sets $S_1, S_2$ of equal size at random. If the roots do not span the type, the value is 0. If they do, then $S_1$ and $S_2$ give two flags $F$ and $F'$, and the value is $a_F a_{F'}$.
 
-For the type $1$ there are 5 roots and 3 splits of the other four vertices into two pairs, since the order of the pairs does not change the value. So the entry in the table is 2 times the sum of 15 values. For $E$ and $A$ there are 60 ordered choices of the roots, and one split into two single vertices. The entry is $\frac12$ times the sum of 60 values. The next example does this for the pentagon, and @sec:flga-computing gives a program for all rows.
+For the type $1$ there are 5 choices of the root and 3 splits of the other four vertices into two pairs, since the order of the pairs does not change the value. So the entry in the table is 2 times the sum of 15 values. For $E$ and $A$ there are 60 ordered choices of the roots, and one split into two single vertices. The entry is $\frac12$ times the sum of 60 values. The next example does this for the pentagon, and @sec:flga-computing gives a program for all rows.
 :::
 
 ::: example ex:flga-row-pentagon (The row of the pentagon)

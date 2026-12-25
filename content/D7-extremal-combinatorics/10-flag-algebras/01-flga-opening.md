@@ -10,7 +10,7 @@ Let $\rho$ be the *edge density* of $G$, the number of edges divided by $\binom 
 
 $$ \rho = \frac{d_1 + 2 d_2 + 3 d_3}{3} . $$ {#eq:flga-edge-density}
 
-These relations are linear. They cannot prove Mantel's theorem, because $d_2 = 1$ and $d_0 = d_1 = d_3 = 0$ satisfies both, with $\rho = \frac23$. We need a reason why not every sample can be a path with two edges.
+These relations are linear. They cannot prove Mantel's theorem, because $d_2 = 1$ and $d_0 = d_1 = d_3 = 0$ satisfy both, with $\rho = \frac23$. We need a reason why not every sample can be a path with two edges.
 
 The reason sits at the vertices. Choose a random vertex $v$, and then a random pair of other vertices. The probability that both are neighbors of $v$ is
 

@@ -6191,6 +6191,7 @@
     vi: phương pháp chèn thêm ký hiệu
   home: D14/01-time-hierarchy/08-tihi-padding
   prerequisites: [ntime-class, complexity-class-exp]
+
 # Chapter 2 P, NP and NP-completeness revisited
 - id: tally-set
   term:

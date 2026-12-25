@@ -1,7 +1,7 @@
 ---
 title: "Đáp án bài kiểm tra"
 source: content/G17-geometric-group-theory/99-back/01-g17-answers.md
-source_hash: "8f4c0044"
+source_hash: "a1f145c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,5 +23,5 @@ reviewed_by: ""
 11. Đặc trưng Euler là $2 - 2g$, nên với giống 2 nó bằng $-2$. Một không gian phủ 3 lá có đặc trưng Euler gấp ba, tức là $-6 = 2 - 2g$. Vậy $g = 4$. (G5, các Mục 5.6 và 8.5.)
 12. Tập $V$ là hạt nhân của toán tử bị chặn $U - I$, nên nó là một không gian con đóng. Cho $w$ trực giao với $V$ và $v$ thuộc $V$. Khi đó $v = U^{-1}v$, và $\langle Uw, v \rangle = \langle w, U^{-1}v \rangle = \langle w, v \rangle = 0$. Vậy $Uw$ trực giao với $V$. (N7, các Mục 2.3 và 8.2.)
 13. Toán tử $A$ là một nửa tổng của phép dịch và phép dịch ngược, và phép dịch ngược cũng là toán tử liên hợp của phép dịch. Vậy $A$ tự liên hợp, và $\lVert A \rVert \le 1$. Cho $f$ bằng 1 trên $\{1, \dots, n\}$ và bằng 0 ở những chỗ khác. Khi đó $\langle Af, f \rangle = n - 1$ và $\langle f, f \rangle = n$, nên $\lVert A \rVert \ge 1 - 1/n$ với mỗi $n$. Nếu $Af = f$ thì $f(n + 1) - f(n)$ không phụ thuộc vào $n$. Vậy $f(n) = c + dn$, và hàm này chỉ thuộc $\ell^2(\mathbb{Z})$ khi $f = 0$. (N7, các Mục 3.2, 8.2 và 8.6.)
-14. Theo bất đẳng thức Bessel, $\sum_k |\langle x, e_k \rangle|^2 \le \lVert x \rVert^2$ với mỗi $x$, nên $\langle x, e_k \rangle$ dần tới 0. Với $j \ne k$, khoảng cách giữa $e_j$ và $e_k$ là $\sqrt{2}$, nên không có giới hạn theo chuẩn. Trung bình $(e_1 + \cdots + e_n)/n$ có chuẩn $1/\sqrt{n}$, và chuẩn này dần tới 0. (N7, các Mục 2.5, 7.2 và 7.3.)
+14. Cho $d$ là infimum của các chuẩn trên $C$. Với $v$ và $w$ trong $C$, trung điểm $(v + w)/2$ nằm trong $C$, nên đẳng thức hình bình hành cho $\lVert v - w \rVert^2 = 2\lVert v \rVert^2 + 2\lVert w \rVert^2 - \lVert v + w \rVert^2 \le 2\lVert v \rVert^2 + 2\lVert w \rVert^2 - 4d^2$. Vậy một dãy trong $C$ có chuẩn dần tới $d$ là một dãy Cauchy, và giới hạn của nó nằm trong $C$ và có chuẩn $d$. Cũng bất đẳng thức đó cho thấy chỉ có một điểm $z$ như vậy. Điểm $Uz$ nằm trong $C$ và có cùng chuẩn với $z$, nên $Uz = z$. (N7, các Mục 2.2 và 2.3.)
 15. Toán tử $R$ tự liên hợp với $R^2 = T$. Vậy $\langle Tx, x \rangle = \langle R^2x, x \rangle = \langle Rx, Rx \rangle = \lVert Rx \rVert^2$. Nếu $Rx = 0$ thì $Tx = R(Rx) = 0$. Nếu $Tx = 0$ thì $\lVert Rx \rVert^2 = 0$, nên $Rx = 0$. (N7, Mục 11.6.)
