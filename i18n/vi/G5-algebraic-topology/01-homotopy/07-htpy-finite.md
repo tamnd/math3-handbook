@@ -1,7 +1,7 @@
 ---
 title: Không gian hữu hạn
 source: content/G5-algebraic-topology/01-homotopy/07-htpy-finite.md
-source_hash: "6aa4016d"
+source_hash: "84ca4d48"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $f$ liên tục, và cho $x \le y$. Tập $f^{-1}(U_{f(y)})$ mở và chứa
 
 Với các ánh xạ $f, g \colon X \to Y$ vào một không gian hữu hạn, viết $f \le g$ khi $f(x) \le g(x)$ với mỗi $x$.
 
-::: lemma lem:htpy-finite-order-homotopy (Các ánh xạ so sánh được thì đồng luân)
+::: lemma lem:htpy-finite-order-homotopy (Các ánh xạ so sánh được thì đồng luân) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ là một không gian, $Y$ là một không gian hữu hạn và $f, g \colon X \to Y$ là các ánh xạ với $f \le g$. Khi đó $f \simeq g$ tương đối với tập các điểm mà tại đó $f$ và $g$ trùng nhau.
 :::
 
@@ -40,7 +40,7 @@ $$ H^{-1}(V) = \bigl( f^{-1}(V) \times [0, 1) \bigr) \cup \bigl( g^{-1}(V) \time
 là một tập mở. Vậy $H$ là một đồng luân từ $f$ đến $g$. Một điểm $x$ với $f(x) = g(x)$ có $H(x, t) = f(x)$ với mỗi $t$.
 :::
 
-::: lemma lem:htpy-finite-fence (Đồng luân của các không gian hữu hạn là các hàng rào)
+::: lemma lem:htpy-finite-fence (Đồng luân của các không gian hữu hạn là các hàng rào) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ và $Y$ là các không gian hữu hạn. Các ánh xạ $f, g \colon X \to Y$ là đồng luân khi và chỉ khi có các ánh xạ $f = f_0, f_1, \dots, f_n = g$ sao cho $f_{i-1} \le f_i$ hoặc $f_{i-1} \ge f_i$ với mỗi $i$.
 :::
 
@@ -58,7 +58,7 @@ Một điểm $x$ của một không gian $T_0$ hữu hạn là một **điểm 
 
 Trong biểu đồ Hasse, $x$ là một điểm đập dưới khi đúng một cạnh đi xuống từ $x$, và là một điểm đập trên khi đúng một cạnh đi lên từ $x$.
 
-::: proposition prop:htpy-beat-point-removal (Bỏ một điểm đập)
+::: proposition prop:htpy-beat-point-removal (Bỏ một điểm đập) {lean="none: chứng minh cần sự kiện các ánh xạ so sánh được vào một không gian hữu hạn thì đồng luân, mà thư viện này chưa phát biểu"}
 Cho $x$ là một điểm đập của một không gian $T_0$ hữu hạn $X$. Khi đó $X \setminus \{ x \}$ là một co rút biến dạng của $X$.
 :::
 
@@ -74,7 +74,7 @@ Mỗi không gian $T_0$ hữu hạn có một lõi: bỏ các điểm đập ch�
 
 ## Định lý của Stong
 
-::: lemma lem:htpy-minimal-identity (Các ánh xạ gần ánh xạ đồng nhất)
+::: lemma lem:htpy-minimal-identity (Các ánh xạ gần ánh xạ đồng nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ là một không gian hữu hạn cực tiểu, và cho $f \colon X \to X$ là một ánh xạ với $f \le \mathrm{id}_X$ hoặc $f \ge \mathrm{id}_X$. Khi đó $f = \mathrm{id}_X$.
 :::
 
@@ -82,7 +82,7 @@ Cho $X$ là một không gian hữu hạn cực tiểu, và cho $f \colon X \to 
 Cho $f \le \mathrm{id}_X$. Ta chứng tỏ $f(x) = x$ bằng quy nạp theo số điểm của $U_x$. Giả sử $f(z) = z$ với mỗi $z < x$. Nếu $f(x) \ne x$, thì $f(x) < x$, nên $f(x) \in \hat{U}_x$. Với mỗi $z \in \hat{U}_x$ ta có $z = f(z) \le f(x)$. Vậy $f(x)$ là phần tử lớn nhất của $\hat{U}_x$, và $x$ là một điểm đập dưới. Điều này không thể xảy ra, nên $f(x) = x$. Trường hợp $f \ge \mathrm{id}_X$ cũng vậy, với thứ tự đảo ngược.
 :::
 
-::: theorem thm:htpy-stong (Stong)
+::: theorem thm:htpy-stong (Stong) {lean="none: phát biểu dùng lõi của một không gian hữu hạn, mà thư viện này chưa định nghĩa"}
 Hai không gian hữu hạn cực tiểu có cùng kiểu đồng luân khi và chỉ khi chúng đồng phôi. Vậy hai không gian $T_0$ hữu hạn có cùng kiểu đồng luân khi và chỉ khi các lõi của chúng đồng phôi.
 :::
 
@@ -100,7 +100,7 @@ Bước 2. Ánh xạ $h_{n-1}$ so sánh được với $\mathrm{id}_X$, nên $h_
 Bước 3. Cho $X_c$ và $Y_c$ là các lõi của các không gian $T_0$ hữu hạn $X$ và $Y$. Khi đó $X \simeq X_c$ và $Y \simeq Y_c$. Nếu $X \simeq Y$, thì $X_c \simeq Y_c$, và các lõi đồng phôi theo bước 2. Ngược lại, nếu $X_c \cong Y_c$, thì $X \simeq X_c \simeq Y_c \simeq Y$.
 :::
 
-::: corollary cor:htpy-core-unique (Lõi là duy nhất)
+::: corollary cor:htpy-core-unique (Lõi là duy nhất) {lean="none: phát biểu dùng lõi của một không gian hữu hạn, mà thư viện này chưa định nghĩa"}
 Mọi lõi của một không gian $T_0$ hữu hạn đều đồng phôi với nhau. Một không gian $T_0$ hữu hạn là co rút được khi và chỉ khi lõi của nó là một điểm.
 :::
 

@@ -12,7 +12,7 @@ A space $X$ is **semilocally simply connected** when each point $x \in X$ has a 
 
 The loops need not be nullhomotopic in $U$. A simply connected space, a manifold and a graph are semilocally simply connected.
 
-::: lemma lem:covr-slsc-necessary (A simply connected cover needs the condition)
+::: lemma lem:covr-slsc-necessary (A simply connected cover needs the condition) {lean="none: this library has not stated it yet"}
 Let $X$ be connected. If $X$ has a simply connected covering space, then $X$ is semilocally simply connected.
 :::
 
@@ -20,7 +20,7 @@ Let $X$ be connected. If $X$ has a simply connected covering space, then $X$ is 
 Let $p \colon \tilde{X} \to X$ be a covering map with $\tilde{X}$ simply connected, and let $x \in X$. Let $U$ be an evenly covered neighbourhood of $x$, and let $V$ be a sheet over $U$. The fiber over $x$ is not empty, by @lem:covr-sheets-constant, so $V$ holds a point $\tilde{x}$ over $x$. Let $f$ be a loop in $U$ at $x$. Then $(p|_V)^{-1} \circ f$ is a loop in $\tilde{X}$ at $\tilde{x}$. It is nullhomotopic, by a homotopy $F$ rel $\partial I$ to the constant loop, since $\tilde{X}$ is simply connected. Then $p \circ F$ is a homotopy rel $\partial I$ from $f$ to the constant loop at $x$.
 :::
 
-::: proposition prop:covr-hawaiian (The Hawaiian earring)
+::: proposition prop:covr-hawaiian (The Hawaiian earring) {lean="none: Mathlib has no Hawaiian earring"}
 For $n \ge 1$ let $C_n \subseteq \mathbb{R}^2$ be the circle of radius $1/n$ with centre $(1/n, 0)$, and let $W = \bigcup_{n \ge 1} C_n$, with the topology of a subspace of $\mathbb{R}^2$. Then $W$ is path-connected and locally path-connected, but not semilocally simply connected. So $W$ has no simply connected covering space.
 :::
 
@@ -34,7 +34,7 @@ Each neighbourhood $U$ of $0$ holds a disc round $0$ of some radius $\varepsilon
 
 ## The universal cover
 
-::: theorem thm:covr-universal (The universal cover)
+::: theorem thm:covr-universal (The universal cover) {lean="none: Mathlib has no universal cover"}
 Let $X$ be path-connected, locally path-connected and semilocally simply connected, and let $x_0 \in X$. Then $X$ has a simply connected covering space $p \colon \tilde{X} \to X$. A simply connected covering space of $X$ is unique up to isomorphism, and it covers each path-connected covering space of $X$.
 :::
 
@@ -66,7 +66,7 @@ The covering space of the theorem is the **universal cover** of $X$. For the cir
 
 ## The classification
 
-::: theorem thm:covr-classification (Classification of covering spaces)
+::: theorem thm:covr-classification (Classification of covering spaces) {lean="none: Mathlib has no classification of covering spaces"}
 Let $X$ be path-connected, locally path-connected and semilocally simply connected, and let $x_0 \in X$.
 
 1. For each subgroup $H$ of $\pi_1(X, x_0)$ there is a covering map $p_H \colon (X_H, \tilde{x}_H) \to (X, x_0)$ with $X_H$ path-connected and $p_{H*} \pi_1(X_H, \tilde{x}_H) = H$.

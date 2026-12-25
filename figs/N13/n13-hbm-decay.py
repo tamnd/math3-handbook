@@ -47,8 +47,9 @@ assert abs(largest(logs) - 2 / np.e) < 1e-6
 LOGS = [y for a, y in CURVES[0] if abs(a - 4) < 1e-9]
 assert abs(10 ** LOGS[0] - np.exp(-1 - 8 / np.e)) < 1e-3
 
-ALT = ("Curves on a logarithmic scale from 1 down to 0.001 over alpha from 0 to 12. A straight line, the bound, falls from the "
-       "level 1 at alpha = 5.4 to 0.03 at alpha = 12. Three curves fall much faster, and all are below 0.001 before alpha = 9.")
+ALT = ("Curves on a logarithmic scale from 1 down to 0.001 over alpha from 0 to 12. A straight line, the bound, "
+       "starts at e = 2.72, crosses the level 1 at alpha = 5.4 and ends at 0.3 at alpha = 12. Three curves fall much "
+       "faster, and all are below 0.001 before alpha = 9.")
 
 
 @figure("n13-hbm-decay", size=(FULL * 0.95, 2.3), aspect="auto", alt=ALT)

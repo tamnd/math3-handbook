@@ -20,8 +20,8 @@ ALT = ("A coordinate plane with 1/p on the horizontal axis and k on the vertical
 
 @figure("n11-esm-map", size=(WIDE * 0.94, 2.7), aspect="auto", alt=ALT)
 def draw(c):
-    c.polygon([(0, 0), (1, 3), (1, 3.3), (0, 3.3)], fill="accent!14", color="accent!14", width=0.2)
-    c.polygon([(0, 0), (1, 3), (1, 0)], fill="ink!8", color="ink!8", width=0.2)
+    c.polygon([(0, 0), (1, 3), (1, 3.3), (0, 3.3)], fill="accent!14", color="accent!14", width=0.2, layer=0)
+    c.polygon([(0, 0), (1, 3), (1, 0)], fill="ink!8", color="ink!8", width=0.2, layer=0)
     c.axes(0, 1.05, 0, 3.3, xlabel=r"\frac1p", ylabel="k", xticks=[1 / 6, 1 / 2, 1], yticks=[1, 2, 3],
            xticklabels=[r"\frac16", r"\frac12", "1"], over=0.05)
     c.segment((0, 0), (1, 3), color="ink", width=1.3)

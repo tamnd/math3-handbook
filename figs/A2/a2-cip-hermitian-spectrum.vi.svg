@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="177.05pt" viewBox="0 0 357.18 177.05">
 <!-- figure a2-cip-hermitian-spectrum from figs/A2/a2-cip-hermitian-spectrum.py, function hermitian_spectrum; fig:cip-hermitian-spectrum -->
-<metadata id="m3-figure">{"name": "a2-cip-hermitian-spectrum", "source": "figs/A2/a2-cip-hermitian-spectrum.py", "function": "hermitian_spectrum", "labels": ["fig:cip-hermitian-spectrum"], "sha256": "15333f5d5b3b23a5130608c04c36f0f671f4658a4871d29886c8a84f96c97d9d", "alt": "Two complex planes. Left: six coloured dots on the real axis and six black rings on the imaginary axis. Right: six coloured dots scattered in the plane, off both axes."}</metadata>
+<metadata id="m3-figure">{"name": "a2-cip-hermitian-spectrum", "source": "figs/A2/a2-cip-hermitian-spectrum.py", "function": "hermitian_spectrum", "labels": ["fig:cip-hermitian-spectrum"], "sha256": "cc82c66a0c68ea7b5b18d334b2578de76c4d2a66318c323fa48584f67e5dedd3", "alt": "Two complex planes. Left: six coloured dots on the real axis and six black rings on the imaginary axis. Right: six coloured dots scattered in the plane, five of them below the real axis and one almost on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

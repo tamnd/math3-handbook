@@ -47,7 +47,7 @@ Let $\lVert H \rVert_\infty$ be the norm of $H$ in $L^\infty(\lambda)$.
 The last two results are about a kernel $H$ that is invariant under $T \times T$.
 
 ::: lemma lem:edc-kernel-detects (A kernel finds a function)
-Let $T$ and $S$ be invertible and $T$ ergodic. Let $H$ be bounded with $H \circ (T \times T) = H$ almost everywhere for $\lambda$, and suppose that $H$ is not constant almost everywhere. Then some bounded $g$ has $F = H * g - \mathbb{E}[H * g \mid \mathcal{Y}] \ne 0$. Moreover $F = H' * g$ for a bounded $H'$ with $H' \circ (T \times T) = H'$ almost everywhere.
+Let $T$ and $S$ be invertible and $T$ ergodic. Let $H$ be bounded with $H \circ (T \times T) = H$ almost everywhere for $\lambda$, and suppose that $H$ is not equal almost everywhere to a constant. Then some bounded $g$ has $F = H * g - \mathbb{E}[H * g \mid \mathcal{Y}] \ne 0$. Moreover $F = H' * g$ for a bounded $H'$ with $H' \circ (T \times T) = H'$ almost everywhere.
 :::
 
 ::: proof

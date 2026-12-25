@@ -1,0 +1,5 @@
+# The labels of figs/D7/d7-hcon-sum-free.py in Vietnamese.
+'yes': 'có'
+'no': 'không'
+alt:
+  d7-hcon-sum-free: "Câu hỏi 1 có phải là phần tử hay không nằm phía trên hai dải, mỗi dải có năm ô. Một mũi tên với chữ “có” và một mũi tên với chữ “không” đi từ câu hỏi đến hai dải này. Dải bên trái có các số 1, 3, 4 và 5, và dải bên phải có các số 2, 3, 4 và 5; ô còn lại của mỗi dải có một dấu chéo. Phía dưới dải bên trái có 5 dải nhỏ với các ô tô màu cho các phần tử của các tập, và phía dưới dải bên phải có 11 dải nhỏ như vậy."

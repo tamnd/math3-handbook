@@ -1,7 +1,7 @@
 ---
 title: "Các mặt từ đa giác"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/05-cw-surfaces.md
-source_hash: "36e6d0ec"
+source_hash: "8c41ff28"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Hai từ cho cùng một mặt trong ba trường hợp tầm thường. Một p
 
 Phép dán chia các đỉnh của các đa giác thành các lớp. Mỗi chữ cái dán hai điểm đầu của các cạnh của nó với nhau và hai điểm cuối với nhau. Cho $V$ là số lớp, $E$ là số chữ cái và $F$ là số từ. Số $\chi(w) = V - E + F$ là *đặc trưng Euler* của họ. Hình vuông của mặt xuyến $a b a^{-1} b^{-1}$ có một lớp đỉnh, nên $\chi = 1 - 2 + 1 = 0$. Đĩa $a a$ của $\mathbb{R}P^2$ có $\chi = 1 - 1 + 1 = 1$. Hình vuông $a b a b$ của $\mathbb{R}P^2$ có hai lớp (@sec:svk-surfaces), nên lại có $\chi = 2 - 2 + 1 = 1$.
 
-::: proposition prop:cw-word-surface (Mặt của một từ)
+::: proposition prop:cw-word-surface (Mặt của một từ) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $W$ là một họ các từ. Khi đó $X_W$ là một không gian Hausdorff compact, và nó là một phức CW hữu hạn với $V$ ô $0$ chiều, $E$ ô $1$ chiều và $F$ ô $2$ chiều. Mỗi điểm của $X_W$ có một lân cận mở đồng phôi với một đĩa mở. Vậy $X_W$ là một đa tạp đóng có số chiều $2$, và là một mặt đóng nếu $W$ có một từ.
 :::
 
@@ -56,7 +56,7 @@ Các mặt chuẩn của Chương 3 giờ đã có các từ, được vẽ tron
 
 Mặt của một từ không thay đổi khi ta cắt đa giác của nó dọc theo một đường chéo và dán các mảnh dọc theo một cặp cạnh khác. Hai phép toán này là các công cụ của sự phân loại.
 
-::: lemma lem:cw-cut-paste (Cắt và dán)
+::: lemma lem:cw-cut-paste (Cắt và dán) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $W$ là một họ các từ, và cho $A$, $B$, $X$, $Y$ là các từ con.
 
 1. Dán: nếu $W$ chứa hai từ $u X$ và $u^{-1} Y$ với một chữ cái $u$, thì việc thay chúng bởi một từ $X Y$ cho một họ $W'$ với $X_{W'} \cong X_W$.
@@ -74,7 +74,7 @@ Trong phần 1, chữ cái $u$ phải xuất hiện một lần với mỗi số
 
 Ứng dụng đầu tiên của bổ đề đưa một cặp bị xoắn lại gần nhau.
 
-::: lemma lem:cw-twisted (Đưa một cặp bị xoắn lại gần nhau)
+::: lemma lem:cw-twisted (Đưa một cặp bị xoắn lại gần nhau) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Với một chữ cái $x$ và các từ con $A$ và $B$, cùng một chữ cái mới $y$,
 $$ X_{x A x B} \cong X_{y y A B^{-1}} . $$
 :::
@@ -91,13 +91,13 @@ Bước của @lem:cw-twisted trên lục giác $x a b x b a$, với $A = a b$ v
 
 ## Tổng liên thông
 
-::: definition def:cw-connected-sum (Tổng liên thông)
+::: definition def:cw-connected-sum (Tổng liên thông) {lean="none: Mathlib không có tổng liên thông của các mặt"}
 Cho $S_1$ và $S_2$ là các mặt đóng. Chọn một đĩa đóng $D_i \subseteq S_i$ nằm trong miền của một bản đồ và là một đĩa đóng trong đó. **Tổng liên thông** $S_1 \# S_2$ là hợp của $S_1 \setminus \operatorname{int} D_1$ và $S_2 \setminus \operatorname{int} D_2$, với các đường tròn biên của $D_1$ và $D_2$ được dán bởi một phép đồng phôi.
 :::
 
 Ta phát biểu mà không chứng minh rằng, sai khác một phép đồng phôi, $S_1 \# S_2$ không phụ thuộc vào cách chọn các đĩa hay phép đồng phôi [@massey1991, Chapter 1]. Chứng minh cần sự kiện rằng hai đĩa trong một mặt liên thông có thể được đưa cái này lên cái kia bởi một phép đồng phôi. Phép toán này giao hoán và kết hợp, và $S \# S^2 \cong S$. Thật vậy, $S^2$ bỏ đi một đĩa mở là một đĩa đóng $D$, và phép đồng phôi dán $h \colon \partial D \to \partial D_1$ mở rộng thành phép đồng phôi $t x \mapsto t h(x)$ từ $D$ lên $D_1$, theo tọa độ cực.
 
-::: proposition prop:cw-sum-words (Tổng liên thông của hai từ)
+::: proposition prop:cw-sum-words (Tổng liên thông của hai từ) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $w_1$ và $w_2$ là các từ của đa giác không có chữ cái chung. Khi đó $X_{w_1} \# X_{w_2} \cong X_{w_1 w_2}$.
 :::
 
@@ -113,7 +113,7 @@ Tổng liên thông của hai mặt xuyến. (a) Hai hình vuông $a b a^{-1} b^
 
 ## Hai quan hệ
 
-::: proposition prop:cw-klein-rp2 (Chai Klein từ hai mặt phẳng xạ ảnh)
+::: proposition prop:cw-klein-rp2 (Chai Klein từ hai mặt phẳng xạ ảnh) {lean="none: phát biểu dùng tổng liên thông, mà Mathlib không có"}
 Chai Klein là tổng liên thông của hai mặt phẳng xạ ảnh: $K \cong \mathbb{R}P^2 \# \mathbb{R}P^2$.
 :::
 
@@ -129,7 +129,7 @@ Chai Klein dưới dạng hai dải Möbius. (a) Hình vuông $a b a b^{-1}$ v�
 
 @fig:cw-klein-cut cho thấy vết cắt. Mệnh đề cũng suy ra từ các từ: $\mathbb{R}P^2 \# \mathbb{R}P^2 \cong X_{a a b b}$ theo @prop:cw-sum-words, và $X_{a a b b} \cong K$ theo @lem:cw-twisted. @exr:cw-klein-diagonal cho một chứng minh thứ ba, với một vết cắt theo đường chéo.
 
-::: proposition prop:cw-three-crosscaps (Một quai và một mũ chéo)
+::: proposition prop:cw-three-crosscaps (Một quai và một mũ chéo) {lean="none: phát biểu dùng tổng liên thông, mà Mathlib không có"}
 $T^2 \# \mathbb{R}P^2 \cong \mathbb{R}P^2 \# \mathbb{R}P^2 \# \mathbb{R}P^2$.
 :::
 

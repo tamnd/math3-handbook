@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/05-invariant-measures/solutions.md
-source_hash: "bbaa0786"
+source_hash: "e7163d3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Số lần đổi giữa $0$ và $1$ trong $N$ ký hiệu đầu tiên nhiều n
 :::
 
 ::: solution exr:uqe-odometer-mixing
-Máy đếm cộng một có nhớ là cực tiểu theo @prop:uqe-odometer. Cho $f(x) = (-1)^{x_0}$. Ánh xạ $\tau$ luôn đổi chữ số đầu tiên, nên $f \circ \tau = -f$. Hàm $f$ này là một hàm riêng cho trị riêng $-1$, và nó không phải là hằng số hầu khắp nơi, vì cả hai tập trụ $[0]$ và $[1]$ có độ đo $\frac12$. Theo @thm:wmx-eigenfunctions $\tau$ không trộn yếu.
+Máy đếm cộng một có nhớ là cực tiểu theo @prop:uqe-odometer. Cho $f(x) = (-1)^{x_0}$. Ánh xạ $\tau$ luôn đổi chữ số đầu tiên, nên $f \circ \tau = -f$. Hàm $f$ này là một hàm riêng cho trị riêng $-1$, và nó không bằng một hằng số nào hầu khắp nơi, vì cả hai tập trụ $[0]$ và $[1]$ có độ đo $\frac12$. Theo @thm:wmx-eigenfunctions $\tau$ không trộn yếu.
 
 Với $e^{2\pi i/8}$ lấy $f(x) = e^{2\pi i r_3(x) / 8}$ với $r_3(x) = x_0 + 2x_1 + 4x_2$. Hàm này được xác định tốt, vì $r_3(x)$ là một số modulo $8$, và $r_3(\tau(x)) = r_3(x) + 1$ modulo $8$.
 :::

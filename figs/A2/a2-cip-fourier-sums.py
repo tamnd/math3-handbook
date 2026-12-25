@@ -22,8 +22,8 @@ err = [np.sqrt(np.sum((f(xs) - S(xs, N)) ** 2) * dx / (2 * np.pi)) for N in (1, 
 assert err[0] > err[1] > err[2]
 
 ALT = ("Three graphs over the interval from 0 to 2 pi. Each shows a grey falling straight line, the sawtooth, from "
-       "pi/2 down to -pi/2, and a coloured wavy curve. The curve is one sine arch in the first graph, a wavier curve "
-       "in the second, and in the third a curve close to the line that overshoots near both ends.")
+       "pi/2 down to -pi/2, and a coloured wavy curve. The curve is one full sine wave in the first graph, a wavier "
+       "curve in the second, and in the third a curve close to the line that overshoots near both ends.")
 
 TICKS = [np.pi, 2 * np.pi]
 

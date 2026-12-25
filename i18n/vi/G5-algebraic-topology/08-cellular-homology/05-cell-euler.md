@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng Euler"
 source: content/G5-algebraic-topology/08-cellular-homology/05-cell-euler.md
-source_hash: "de8d90c0"
+source_hash: "7add8c6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \chi(X) = \sum_{k \ge 0} (-1)^k c_k = c_0 - c_1 + c_2 - \cdots . $$
 
 Theo định nghĩa, $\chi(X)$ phụ thuộc vào các ô. Định lý tiếp theo cho thấy nó chỉ phụ thuộc vào đồng điều của $X$, do đó chỉ phụ thuộc vào kiểu đồng luân của nó. Đây là lời hứa của G3, Mục 10.4, nơi số $V - E + F$ của một mặt được tam giác phân đã được chứng tỏ là như nhau với mọi phép tam giác phân nhờ độ cong, và chỉ cho các mặt trơn.
 
-::: theorem thm:cell-euler-invariance (Đặc trưng Euler là một bất biến đồng luân)
+::: theorem thm:cell-euler-invariance (Đặc trưng Euler là một bất biến đồng luân) {lean="none: chứng minh cần đồng điều tế bào, mà Mathlib không có"}
 Cho $X$ là một phức CW hữu hạn. Khi đó
 $$ \chi(X) = \sum_{k \ge 0} (-1)^k b_k(X) , $$ {#eq:cell-euler-betti}
 trong đó $b_k(X)$ là số Betti của @def:shom-betti. Vậy hai phức CW hữu hạn có cùng kiểu đồng luân thì có cùng đặc trưng Euler, bất kể các ô của chúng là gì.
@@ -44,7 +44,7 @@ Các hàm `EulerCells` và `EulerBetti` của gói `cellular` tính $\chi_1$ và
 
 Một khối đa diện lồi $P$ trong $\mathbb{R}^3$ có $V$ đỉnh, $E$ cạnh và $F$ mặt. Chọn một điểm $o$ bên trong $P$. Mỗi tia xuất phát từ $o$ gặp biên $\partial P$ tại đúng một điểm, do tính lồi, và điều này cho một phép đồng phôi từ $\partial P$ lên mặt cầu đơn vị tâm $o$. Các đỉnh, các cạnh mở và các mặt mở là các ô của một cấu trúc CW trên $\partial P$. Mỗi mặt là một đa giác lồi, một đĩa đóng có biên là một chu trình các cạnh.
 
-::: corollary cor:cell-euler-polyhedra (Công thức Euler)
+::: corollary cor:cell-euler-polyhedra (Công thức Euler) {lean="none: chứng minh cần tính bất biến của đặc trưng Euler, mà thư viện này chưa phát biểu"}
 Với một khối đa diện lồi có $V$ đỉnh, $E$ cạnh và $F$ mặt, $V - E + F = 2$.
 :::
 
@@ -66,7 +66,7 @@ Khối lập phương $4$ chiều có $16$ đỉnh, $32$ cạnh, $24$ hình vuô
 
 Một phép phủ $k$ lá của một phức hữu hạn nâng mỗi ô lên $k$ lần. Vậy nó nhân mọi số đếm $c_n$ với $k$.
 
-::: proposition prop:cell-covering-euler (Đặc trưng Euler của một phép phủ)
+::: proposition prop:cell-covering-euler (Đặc trưng Euler của một phép phủ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ là một phức CW hữu hạn liên thông, và cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ $k$ lá, $1 \le k < \infty$. Khi đó $\tilde{X}$ là một phức CW hữu hạn với $k c_n$ ô có số chiều $n$, trong đó $c_n$ là số ô $n$ chiều của $X$. Do đó $\chi(\tilde{X}) = k \, \chi(X)$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.62pt" height="137.21pt" viewBox="0 0 250.62 137.21">
 <!-- figure a3-pres-z2-cells from figs/A3/a3-pres-z2-cells.py, function grid; fig:pres-z2-cells -->
-<metadata id="m3-figure">{"name": "a3-pres-z2-cells", "source": "figs/A3/a3-pres-z2-cells.py", "function": "grid", "labels": ["fig:pres-z2-cells"], "sha256": "d876a4e74736a7115c3c59b34e49d4b710a65d1199ffda62e6aded69088585c8", "alt": "A square grid of dots for the pairs (i, j) with i from minus 2 to 2 and j from minus 1 to 1. Horizontal arrows to the right are labelled a and vertical arrows up are labelled b. The square with corners (0, 0) and (1, 1) is shaded, and a circular arrow inside it reads a b a inverse b inverse."}</metadata>
+<metadata id="m3-figure">{"name": "a3-pres-z2-cells", "source": "figs/A3/a3-pres-z2-cells.py", "function": "grid", "labels": ["fig:pres-z2-cells"], "sha256": "84b9aa7b932747700c16f282c1fc2651c98f22e0a8666c4a5a45a727c9a8c86a", "alt": "A square grid of dots for the pairs (i, j) with i from minus 2 to 2 and j from minus 1 to 1. Horizontal arrows to the right are labelled a and vertical arrows up are labelled b. The square with corners (0, 0) and (1, 1) is shaded, and a circular arrow inside it runs counterclockwise, for the word a b a inverse b inverse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

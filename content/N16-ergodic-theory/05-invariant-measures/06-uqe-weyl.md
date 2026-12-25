@@ -28,7 +28,7 @@ So among the numbers $2^{n^2}$ the digit $1$ has the limit share $\log_{10} 2 = 
 
 ## How even are the squares?
 
-The star discrepancy $D_N^*$ of $u_1, \dots, u_N$ is the least upper bound over all $t$ of the difference between the share of the points in $[0, t)$ and the length $t$ (@eq:erg-discrepancy). A sequence is equidistributed exactly if $D_N^* \to 0$.
+The star discrepancy $D_N^*$ of $u_1, \dots, u_N$ is the least upper bound over all $t$ of the absolute difference between the share of the points in $[0, t)$ and the length $t$ (@eq:erg-discrepancy). A sequence is equidistributed exactly if $D_N^* \to 0$.
 
 | $N$ | $100$ | $1000$ | $10^4$ | $10^5$ |
 | --- | --- | --- | --- | --- |

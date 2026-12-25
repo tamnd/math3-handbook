@@ -26,7 +26,7 @@ T2 proves Dirichlet's theorem in another way. The zeta function of the field of 
 
 ## T6 Class Field Theory
 
-A class modulo $q$ is a symmetry of the field of the $q$-th roots of unity, and Dirichlet's theorem says that each symmetry belongs to infinitely many primes. Chebotarev's theorem says the same for every Galois extension of a number field. T6 needs T5 Local Fields and A10 Homological Algebra.
+A class modulo $q$ that is prime to $q$ is a symmetry of the field of the $q$-th roots of unity, and Dirichlet's theorem says that each symmetry belongs to infinitely many primes. Chebotarev's theorem says the same for every Galois extension of a number field. T6 needs T5 Local Fields and A10 Homological Algebra.
 
 ## N8 Fourier Analysis and N10 Dynamical Systems
 

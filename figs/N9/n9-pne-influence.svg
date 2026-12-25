@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.5pt" height="111.63pt" viewBox="0 0 366.5 111.63">
 <!-- figure n9-pne-influence from figs/N9/n9-pne-influence.py, function influence; fig:pne-influence -->
-<metadata id="m3-figure">{"name": "n9-pne-influence", "source": "figs/N9/n9-pne-influence.py", "function": "influence", "labels": ["fig:pne-influence"], "sha256": "8146cae33dc4d8a4f6964e651f4ef80f5c6157d3fdbd037c780ee3815425d9d7", "alt": "Three panels for t = 0, 0.4 and 0.8. Each has two curves and a shaded strip around x = 0 with the half width 1, 0.6 and 0.2. In the strip the two curves are the same. Right of the strip the second curve has an additional hump, which reaches exactly to the strip."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pne-influence", "source": "figs/N9/n9-pne-influence.py", "function": "influence", "labels": ["fig:pne-influence"], "sha256": "711bd7e6af251fbf6e852fa5ba6b3e2e6dcf360e7b972ae8dc4848cf4529d54b", "alt": "Three panels for t = 0, 0.4 and 0.8. Each has two curves and a shaded strip around x = 0 with the half width 1, 0.6 and 0.2. In the strip the two curves are the same. Right of the strip the second curve has an additional hump, which reaches exactly to the strip; for t = 0.4 and 0.8 it has split into two humps, and the left one reaches to the strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

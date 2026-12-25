@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/08-anpr-uses.md
-source_hash: "e4abc933"
+source_hash: "d1b3e7d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Với một tích các đa thức, hệ quả này sai: $(X^2 + 1)(X^2 - 2)(X^2 
 
 ## Một định lý lớn hơn
 
-Lấy một đa thức $f$ bất kỳ với hệ số nguyên, và hỏi xem với bao nhiêu số nguyên tố $p$ nó phân tích được thành các nhân tử tuyến tính modulo $p$. Ta bỏ qua hữu hạn số nguyên tố. Khi đó, với $X^2 - n$, câu trả lời phụ thuộc vào lớp của $p$ modulo $4n$, nhưng với $X^3 - 2$ thì không môđun nào quyết định được điều đó. Định lý Chebotarev trả lời câu hỏi này với mọi $f$, và với $X^q - 1$ thì đó là các số nguyên tố $p \equiv 1 \pmod q$. Cuốn A5 phát biểu định lý này nhưng không chứng minh.
+Lấy một đa thức $f$ bất kỳ với hệ số nguyên, và hỏi xem với những số nguyên tố $p$ nào nó phân tích được thành các nhân tử tuyến tính modulo $p$. Ta bỏ qua hữu hạn số nguyên tố. Khi đó, với $X^2 - n$, câu trả lời phụ thuộc vào lớp của $p$ modulo $4n$, nhưng với $X^3 - 2$ thì không môđun nào quyết định được điều đó. Định lý Chebotarev trả lời câu hỏi này với mọi $f$, và với $X^q - 1$ thì đó là các số nguyên tố $p \equiv 1 \pmod q$. Cuốn A5 phát biểu định lý này nhưng không chứng minh.
 
 ::: check chk:anpr-uses
 1. Tìm số nguyên tố $p$ nhỏ nhất với $\big( \frac{-1}{p} \big) = 1$, $\big( \frac 2p \big) = -1$ và $\big( \frac 3p \big) = -1$.

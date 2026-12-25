@@ -63,7 +63,7 @@ Over $\mathbb{Z}/2$ a chain is a finite set of simplices, and its boundary is th
 Take the Delta complex of $\mathbb{R}P^2$ from Section 6.3 (@prop:shom-rp2). It has two vertices $v$ and $w$, three edges $a$, $b$, $c$ and two triangles $\sigma$ and $\tau$, with
 $$ \partial \sigma = b - a + c , \quad \partial \tau = a - b + c , \quad \partial a = \partial b = w - v , \quad \partial c = 0 . $$ {#eq:coh-rp2-boundary}
 
-::: proposition prop:coh-rp2 (The projective plane with coefficients in $\mathbb{Z}/2$)
+::: proposition prop:coh-rp2 (The projective plane with coefficients in $\mathbb{Z}/2$) {lean="none: the statement uses simplicial homology with coefficients, which this library has not defined yet"}
 For this Delta complex, $H^\Delta_n(\mathbb{R}P^2; \mathbb{Z}/2) \cong \mathbb{Z}/2$ for $n = 0, 1, 2$, and the groups are $0$ for $n \ge 3$. The class in degree $2$ is the class of $\sigma + \tau$.
 :::
 

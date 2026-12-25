@@ -69,8 +69,9 @@ for c in LEVELS:
 S = grid(torus, -math.pi, math.pi, -math.pi, math.pi, 40, 20)
 ALT = ("Two panels. On the left, a torus standing upright like a ring seen almost face on, with horizontal level "
        "curves drawn on it and four dots on the vertical axis: at the top and the bottom of the ring, and at the top "
-       "and the bottom of the hole. On the right, a square of parameters with the same level curves; two of them "
-       "cross themselves in figure eight shapes at two of the four dots.")
+       "and the bottom of the hole. On the right, a square of parameters with the same level curves; two of them, "
+       "drawn thicker, close up into lens shapes, each with one tip at a dot on the top edge and the other tip on "
+       "the bottom edge.")
 
 
 @figure("g4-sie-torus-height", size=(FULL, 2.6), panels=2, view=(-72, 12), share=False, alt=ALT)

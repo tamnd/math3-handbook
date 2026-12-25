@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.17pt" height="169.61pt" viewBox="0 0 350.17 169.61">
 <!-- figure a1-condition-ellipse from figs/A1/a1-condition-ellipse.py, function condition; fig:condition-ellipse -->
-<metadata id="m3-figure">{"name": "a1-condition-ellipse", "source": "figs/A1/a1-condition-ellipse.py", "function": "condition", "labels": ["fig:condition-ellipse"], "sha256": "75172980a1275bbf15c1364cb3730b773c403dca407ca33a422fb548433bf137", "alt": "Two ellipses that are images of the unit circle. The left one is wide, with axes in ratio 3. The right one is a thin needle, with axes in ratio 40."}</metadata>
+<metadata id="m3-figure">{"name": "a1-condition-ellipse", "source": "figs/A1/a1-condition-ellipse.py", "function": "condition", "labels": ["fig:condition-ellipse"], "sha256": "4e474c49b7872707b5fd49a0965add4436ff10cc2a805ab717a61fa10cd3dbf7", "alt": "Two ellipses that are images of the unit circle. The left one is broad and stands almost upright, with axes in ratio 3. The right one is a thin needle, with axes in ratio 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

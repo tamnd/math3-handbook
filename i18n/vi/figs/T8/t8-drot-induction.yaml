@@ -1,0 +1,9 @@
+# Labels and alt text of figs/T8/t8-drot-induction.py in Vietnamese.
+'$\mathrm{ind}\,P = \theta$': '$\mathrm{ind}\,P = \theta$'
+'split': 'tách'
+'Wronskian': 'định thức Wronski'
+'the lemma for $m - 1$': 'bổ đề cho $m - 1$'
+"Gauss's lemma": 'bổ đề Gauss'
+'large index of P, large index of W': 'chỉ số của P lớn, chỉ số của W lớn'
+alt:
+  t8-drot-induction: "Một hộp ở bên trái chứa P theo các biến x_1 đến x_m và chỉ số theta. Một mũi tên đi đến hộp ở giữa chứa định thức Wronski W, một hằng số nhân với U V. Từ đó có hai mũi tên đi sang phải. Mũi tên trên đến U theo x_1 đến x_(m-1), bổ đề cho m - 1. Mũi tên dưới đến V theo x_m, bổ đề Gauss. Dưới hai hộp đầu có dòng chữ: chỉ số của P lớn, chỉ số của W lớn."

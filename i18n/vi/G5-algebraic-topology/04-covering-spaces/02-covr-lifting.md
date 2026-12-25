@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ phủ và phép nâng"
 source: content/G5-algebraic-topology/04-covering-spaces/02-covr-lifting.md
-source_hash: "56b4610f"
+source_hash: "feab6263"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ. Một tập mở $U \subsete
 Một tập được phủ đều. Không gian đáy $X$ nằm ở dưới cùng, với một tập mở $U$. Phía trên nó, $p^{-1}(U)$ là hợp của ba tập mở rời nhau $V_1$, $V_2$ và $V_3$, và các mũi tên cho thấy $p$ ánh xạ mỗi tập đó lên $U$. Điểm $x$ của $U$ có một nghịch ảnh trong mỗi lá.
 :::
 
-::: lemma lem:covr-sheets-constant (Số lá)
+::: lemma lem:covr-sheets-constant (Số lá) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ. Số điểm của thớ $p^{-1}(x)$ là hằng số địa phương theo $x$. Nếu $X$ liên thông, số đó như nhau với mọi $x \in X$, và nếu thêm nữa $\tilde{X}$ khác rỗng, thì $p$ là toàn ánh.
 :::
 
@@ -102,7 +102,7 @@ Cho $\tilde{f}$ là một vòng tại $\tilde{x}_0$ với $p_* [\tilde{f}] = 1$.
 Nếu phép nâng $\tilde{f}$ của $f$ từ $\tilde{x}_0$ là một vòng, thì $[f] = p_* [\tilde{f}]$ nằm trong $H$. Ngược lại, cho $[f] = p_* [\tilde{g}]$ với một vòng $\tilde{g}$ tại $\tilde{x}_0$. Phép nâng của $p \circ \tilde{g}$ từ $\tilde{x}_0$ là $\tilde{g}$, một vòng. Vì $f \simeq p \circ \tilde{g}$ rel $\partial I$, phép nâng của $f$ từ $\tilde{x}_0$ kết thúc tại cùng điểm $\tilde{x}_0$, theo @cor:covr-path-homotopy.
 :::
 
-::: proposition prop:covr-sheets (Số lá)
+::: proposition prop:covr-sheets (Số lá) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ là một ánh xạ phủ với $\tilde{X}$ và $X$ liên thông đường, và cho $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$. Ánh xạ $H [f] \mapsto \tilde{x}_0 \cdot [f]$ là một song ánh từ tập các lớp kề phải của $H$ trong $\pi_1(X, x_0)$ lên thớ $p^{-1}(x_0)$. Vậy số lá của $p$ là chỉ số $[\pi_1(X, x_0) : H]$.
 :::
 
@@ -120,7 +120,7 @@ Với cây trên hình số tám, $\Gamma$ là cây tối đại của chính n�
 
 Nhóm con $H$ phụ thuộc vào cách chọn $\tilde{x}_0$ trong thớ, nhưng chỉ sai khác một phép liên hợp.
 
-::: lemma lem:covr-conjugate (Đổi điểm của thớ)
+::: lemma lem:covr-conjugate (Đổi điểm của thớ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ, cho $\tilde{x}_0, \tilde{x}_1 \in p^{-1}(x_0)$, và cho $\tilde{x}_1 = \tilde{x}_0 \cdot [g]$. Khi đó
 $$ p_* \pi_1(\tilde{X}, \tilde{x}_1) = [g]^{-1} \, p_* \pi_1(\tilde{X}, \tilde{x}_0) \, [g] . $$ {#eq:covr-conjugate}
 Nếu $\tilde{X}$ liên thông đường, các nhóm con $p_* \pi_1(\tilde{X}, \tilde{x})$ với các điểm $\tilde{x}$ của thớ tạo thành trọn một lớp liên hợp các nhóm con của $\pi_1(X, x_0)$.

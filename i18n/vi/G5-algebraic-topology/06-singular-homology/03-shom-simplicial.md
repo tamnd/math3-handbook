@@ -1,7 +1,7 @@
 ---
 title: "Phức đơn hình và phức Delta"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "603a615a"
+source_hash: "27c51e20"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ là một chu trình, và nó sinh ra các chu trình. Không có đơn hình $3
 
 Mỗi mặt dưới đây là một hình vuông được một đường chéo cắt thành hai tam giác, với các cạnh được dán lại. Các góc của hình vuông là $(0, 0)$, $(1, 0)$, $(1, 1)$ và $(0, 1)$. Đường chéo $c$ chạy từ $(0, 0)$ tới $(1, 1)$. Tam giác dưới $\sigma$ và tam giác trên $\tau$ có các đỉnh được sắp theo một thứ tự khớp với mọi mũi tên. Vậy mỗi mặt là không gian của một phức Delta với hai đơn hình $2$ chiều và ba đơn hình $1$ chiều $a$, $b$, $c$. Trong mỗi trường hợp, họ gồm hai từ của hai tam giác là một họ các từ theo nghĩa của @def:cw-polygon-word, nên @prop:cw-word-surface cho thấy không gian là một mặt đóng.
 
-::: proposition prop:shom-torus (Đồng điều của mặt xuyến)
+::: proposition prop:shom-torus (Đồng điều của mặt xuyến) {lean="none: chứng minh cần đồng điều qua dạng chuẩn Smith, mà thư viện này chưa phát biểu"}
 Mặt xuyến có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}^2$, $H^\Delta_2 \cong \mathbb{Z}$, và $H^\Delta_n = 0$ khi $n \ge 3$, với phức Delta của @fig:shom-torus-delta.
 :::
 
@@ -110,7 +110,7 @@ $$ \partial \sigma = a + b - c , \qquad \partial \tau = a + b - c . $$
 Vì $\partial_1 = 0$ nên ta được $H^\Delta_0 = \mathbb{Z} v$. Các chu trình bậc $1$ là toàn bộ $\mathbb{Z}^3$, và các biên là các bội của $a + b - c$. Các vectơ $a$, $b$, $a + b - c$ tạo thành một cơ sở của $\mathbb{Z}^3$, nên $H^\Delta_1 \cong \mathbb{Z}^2$, với các lớp của $a$ và $b$ làm cơ sở. Một xích $2$ chiều $m \sigma + n \tau$ có biên $(m + n)(a + b - c)$, biên này bằng $0$ đúng khi $n = -m$. Vậy $H^\Delta_2 = \mathbb{Z} (\sigma - \tau) \cong \mathbb{Z}$.
 :::
 
-::: proposition prop:shom-rp2 (Đồng điều của mặt phẳng xạ ảnh)
+::: proposition prop:shom-rp2 (Đồng điều của mặt phẳng xạ ảnh) {lean="none: chứng minh cần đồng điều qua dạng chuẩn Smith, mà thư viện này chưa phát biểu"}
 Mặt phẳng xạ ảnh có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}/2$ và $H^\Delta_n = 0$ khi $n \ge 2$, với phức Delta của @fig:shom-rp2-delta.
 :::
 
@@ -124,7 +124,7 @@ $$ \partial \sigma = b - a + c , \qquad \partial \tau = a - b + c . $$
 Ảnh của $\partial_1$ là $\mathbb{Z} (w - v)$, nên $H^\Delta_0 \cong \mathbb{Z}^2 / \mathbb{Z} (w - v) \cong \mathbb{Z}$. Các chu trình $1$ chiều $x a + y b + z c$ là những xích có $x + y = 0$. Chúng tạo thành một nhóm tự do với cơ sở $a - b$ và $c$. Trong cơ sở này $\partial \sigma = -(a - b) + c$ và $\partial \tau = (a - b) + c$. Ma trận với các cột $(-1, 1)$ và $(1, 1)$ có định thức $-2$, và dạng Smith của nó là $\operatorname{diag}(1, 2)$. Vậy $H^\Delta_1 \cong \mathbb{Z}/2$, sinh bởi lớp của $c$. Cuối cùng, $\partial (m \sigma + n \tau) = (n - m)(a - b) + (m + n) c$ bằng $0$ chỉ khi $m = n = 0$, nên $H^\Delta_2 = 0$.
 :::
 
-::: proposition prop:shom-klein (Đồng điều của chai Klein)
+::: proposition prop:shom-klein (Đồng điều của chai Klein) {lean="none: chứng minh cần đồng điều qua dạng chuẩn Smith, mà thư viện này chưa phát biểu"}
 Chai Klein có $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2$ và $H^\Delta_n = 0$ khi $n \ge 2$, với phức Delta của @fig:shom-klein-delta.
 :::
 

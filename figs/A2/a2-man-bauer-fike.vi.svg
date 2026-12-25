@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.35pt" height="169.34pt" viewBox="0 0 349.35 169.34">
 <!-- figure a2-man-bauer-fike from figs/A2/a2-man-bauer-fike.py, function bauer_fike; fig:man-bauer-fike -->
-<metadata id="m3-figure">{"name": "a2-man-bauer-fike", "source": "figs/A2/a2-man-bauer-fike.py", "function": "bauer_fike", "labels": ["fig:man-bauer-fike"], "sha256": "d448aef9084a6dee9b2027b089b15fbac5c63a70b9d1b88c8c13a4bc8fa6cf2a", "alt": "Two panels at the same scale. Left: eight tight dots at the eighth roots of unity scaled to radius 0.3. Right: many dots scattered in a ring around a dashed circle of radius about 0.32 centred at 0, where the Jordan block has its only eigenvalue."}</metadata>
+<metadata id="m3-figure">{"name": "a2-man-bauer-fike", "source": "figs/A2/a2-man-bauer-fike.py", "function": "bauer_fike", "labels": ["fig:man-bauer-fike"], "sha256": "b6d6f4eb158ec4083f03b7032a931dc29ffefa258537ed7f304c7fcf0f40f0d9", "alt": "Two panels at the same scale. Left: eight tight dots at the eighth roots of unity scaled to radius 0.3. Right: many dots scattered in a ring just inside a dashed circle of radius about 0.32 centred at 0, where the Jordan block has its only eigenvalue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

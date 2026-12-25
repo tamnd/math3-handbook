@@ -31,7 +31,7 @@ return pts
 @fig:orb-cobweb shows two cobwebs of the logistic map near its fixed point $p_\mu = 1 - 1/\mu$. There $f_\mu'(x) = \mu (1 - 2x)$, so $f_\mu'(p_\mu) = 2 - \mu$. For $\mu = 2.8$ the slope is $-0.8$, and the path winds around $p_\mu$ in a square spiral that shrinks. For $\mu = 3.3$ the slope is $-1.3$, and the spiral grows. If the slope at the fixed point lies between $0$ and $1$, the path is a staircase that climbs or descends towards the fixed point, without winding.
 
 ::: figure fig:orb-cobweb {fig=n10-orb-cobweb panels=2 width=1.0}
-Cobweb diagrams of the logistic map with the diagonal (dashed). (a) $\mu = 2.8$, from $x_0 = 0.15$: the fixed point $p = \frac{9}{14}$ has $f'(p) = -0.8$, and the path spirals in. (b) $\mu = 3.3$, from $x_0 = 0.69$: the fixed point $p = \frac{23}{33}$ has $f'(p) = -1.3$, and the path spirals out towards a $2$-cycle.
+Cobweb diagrams of the logistic map with the diagonal (dashed). (a) $\mu = 2.8$, from $x_0 = 0.2$: the fixed point $p = \frac{9}{14}$ has $f'(p) = -0.8$, and the path spirals in. (b) $\mu = 3.3$, from $x_0 = 0.69$: the fixed point $p = \frac{23}{33}$ has $f'(p) = -1.3$, and the path spirals out towards a $2$-cycle.
 :::
 
 ## Attracting and repelling fixed points

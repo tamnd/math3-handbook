@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.17pt" height="161.51pt" viewBox="0 0 233.17 161.51">
 <!-- figure n9-pwv-descent from figs/N9/n9-pwv-descent.py, function draw; fig:pwv-descent -->
-<metadata id="m3-figure">{"name": "n9-pwv-descent", "source": "figs/N9/n9-pwv-descent.py", "function": "draw", "labels": ["fig:pwv-descent"], "sha256": "df9d7da19c105eb31d002341be10268528fad1362f67ef838206eebe2c75e848", "alt": "A flat disc in the plane, seen from the side, with a transparent half sphere above it. A small square on the disc near its edge is shaded, and vertical dashed lines join its corners with a larger curved patch on the sphere. The center x of the disc and the height gamma are marked."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pwv-descent", "source": "figs/N9/n9-pwv-descent.py", "function": "draw", "labels": ["fig:pwv-descent"], "sha256": "e89a898d99108afbf2511615cc29cec7686f963e69dacb665fa12c839ac1d056", "alt": "A flat disc in the plane, seen from the side, with a transparent half sphere above it. A small square on the disc between its center and its edge is shaded, and vertical dashed lines join its corners with a larger curved patch on the sphere. The center x of the disc and the height gamma are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

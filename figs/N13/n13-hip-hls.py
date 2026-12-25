@@ -14,7 +14,8 @@ assert P[1] == P[0] - SHIFT and 1 / P[0] == Fr(6, 5) and 1 / P[1] == 6
 assert P == ((1 + SHIFT) / 2, (1 - SHIFT) / 2)
 
 ALT = ("The unit square with the axes 1/p and 1/q and its dashed diagonal. A solid segment parallel to the diagonal "
-       "joins two empty circles at (2/3, 0) and (1, 1/3). A dot at (5/6, 1/6) is marked L^(6/5) to L^6.")
+       "joins two empty circles at (2/3, 0) and (1, 1/3). A dot at (5/6, 1/6) is marked L^(6/5) to L^6, and the "
+       "circle at (1, 1/3) is marked weak.")
 
 
 @figure("n13-hip-hls", size=(3.1, 2.7), aspect="equal", alt=ALT)

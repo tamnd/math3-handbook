@@ -1,0 +1,4 @@
+# The labels of figs/N20/n20-vrfd-zigzag.py in Vietnamese.
+'(d)~the limit': '(d)~giới hạn'
+alt:
+  n20-vrfd-zigzag: "Bốn hình trên cùng một đoạn thẳng. Ba hình đầu cho thấy một đường răng cưa với 2, 4 và 8 răng. Mọi cạnh của nó đi lên hoặc đi xuống theo góc 45 độ, và các răng nhỏ dần. Trong hình cuối, chính đoạn thẳng được vẽ, và tại bảy điểm của nó có một dấu chéo nhỏ gồm hai nét, một nét đi lên và một nét đi xuống theo góc 45 độ."

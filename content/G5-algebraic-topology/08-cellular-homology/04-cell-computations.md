@@ -10,7 +10,7 @@ In words, a symmetry of degree $1$ copies the local degree, and a symmetry of de
 
 By @prop:cw-projective, $\mathbb{R}P^n$ has one cell $e_k$ in each dimension $0 \le k \le n$, and the attaching map of $e_k$ is the quotient map $\varphi \colon S^{k-1} \to \mathbb{R}P^{k-1}$. So $C^{\mathrm{CW}}_k(\mathbb{R}P^n) = \mathbb{Z}$ for $0 \le k \le n$, and each $d_k$ is multiplication by one integer.
 
-::: proposition prop:cell-rpn (Real projective spaces)
+::: proposition prop:cell-rpn (Real projective spaces) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 The cellular boundary $d_k \colon C^{\mathrm{CW}}_k(\mathbb{R}P^n) \to C^{\mathrm{CW}}_{k-1}(\mathbb{R}P^n)$ is multiplication by $\pm (1 + (-1)^k)$, that is, by $0$ for $k$ odd and by $\pm 2$ for $k$ even. Hence
 $$ H_k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ or } k = n \text{ odd}, \\ \mathbb{Z}/2 & k \text{ odd}, \ 0 < k < n, \\ 0 & \text{otherwise}. \end{cases} $$
 :::
@@ -33,7 +33,7 @@ The attaching map of the $k$-cell of $\mathbb{R}P^n$ seen through two hemisphere
 
 So $\mathbb{R}P^5$ has the homology $\mathbb{Z}$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}$, and $\mathbb{R}P^4$ has $\mathbb{Z}$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}/2$, $0$. The top group $H_n(\mathbb{R}P^n)$ is $\mathbb{Z}$ for $n$ odd and $0$ for $n$ even. Chapter 11 reads this as orientability: $\mathbb{R}P^n$ is orientable exactly when $n$ is odd.
 
-::: proposition prop:cell-cpn (Complex projective spaces)
+::: proposition prop:cell-cpn (Complex projective spaces) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 $H_k(\mathbb{C}P^n) \cong \mathbb{Z}$ for $k = 0, 2, \ldots, 2n$, and $H_k(\mathbb{C}P^n) = 0$ for all other $k$.
 :::
 
@@ -68,7 +68,7 @@ and $H_k(L)$ is $\mathbb{Z}$ for $k = 0$ and $k = 2n - 1$, $\mathbb{Z}/m$ for $k
 
 Let $w$ be a word of a polygon (@def:cw-polygon-word), with $E$ letters, and let $X_w$ be its surface. By @prop:cw-word-surface, $X_w$ is a CW complex with $V$ vertices, the $E$ edges and one $2$-cell. Call a letter $x$ *twisted* in $w$ if it occurs twice with the same exponent, so that $w$ is orientable when no letter is twisted.
 
-::: proposition prop:cell-surfaces (Closed surfaces)
+::: proposition prop:cell-surfaces (Closed surfaces) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 Let $w$ be a word of a polygon with $E$ letters, whose surface $X_w$ has $V$ vertices, and let $e$ be the $2$-cell.
 
 1. $d_2(e) = \sum \pm 2 x$, the sum over the twisted letters $x$ of $w$, with the sign $+$ when $x$ occurs as $x \ldots x$ and $-$ when it occurs as $x^{-1} \ldots x^{-1}$.

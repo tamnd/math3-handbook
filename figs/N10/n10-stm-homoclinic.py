@@ -46,10 +46,11 @@ FX, BX = P(X), Pinv(X)
 assert np.linalg.norm(FX - PR) < 0.06 and np.linalg.norm(BX - PL) < 0.06
 OTHER = max((c[2] for c in CR), key=lambda z: z[0])
 
-ALT = ("The (theta, v) plane from -3.5 to 3.5. An accent curve leaves the saddle at the left, rises in an arch to "
-       "v about 2, and comes down at the right; a grey curve leaves the saddle at the right and arches back to the "
+ALT = ("The (theta, v) plane from -3.5 to 3.5. An accent curve leaves the saddle at the left, rises in an arch to v "
+       "about 2, and comes down at the right; a grey curve leaves the saddle at the right and arches back to the "
        "left a little lower. They cross twice, near theta = -2.4 and theta = 2.2. An open circle marks the left "
-       "crossing x, and dots close to the two saddles mark its image and its preimage.")
+       "crossing x, and a dot close to the right saddle marks its image; its preimage is so close to the left saddle "
+       "that the two dots fall together.")
 
 
 @figure("n10-stm-homoclinic", size=(FULL, 2.3), alt=ALT)
@@ -62,6 +63,7 @@ def homoclinic(c):
         c.point(tuple(p), r=1.8)
     c.point(tuple(OTHER), r=1.3)
     c.point(tuple(X), r=2.0, hollow=True, label="x", pos="above left")
-    c.point(tuple(FX), r=1.3, label="f(x)", pos="above")
-    c.point(tuple(BX), r=1.3, label="f^{-1}(x)", pos="above")
+    c.point(tuple(FX), r=1.3, label="f(x)", pos="above right")
+    c.point(tuple(BX), r=1.3)
+    c.label((-3.1, 0.3), "f^{-1}(x)", pos="left")
     halo_ticks(c)

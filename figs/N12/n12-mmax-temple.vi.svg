@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="140.73pt" viewBox="0 0 373.2 140.73">
 <!-- figure n12-mmax-temple from figs/N12/n12-mmax-temple.py, function temple; fig:mmax-temple -->
-<metadata id="m3-figure">{"name": "n12-mmax-temple", "source": "figs/N12/n12-mmax-temple.py", "function": "temple", "labels": ["fig:mmax-temple"], "sha256": "143d6a9838a1184238508d5c06e8677223c987bbeaa29877938172b8ce32bb70", "alt": "Two panels. Left: against n from 4 to 30, upper bounds falling from 1.071 and lower bounds rising from 0.904, both closing in on a dashed line at 1.0604 by n = 20. Right: the logarithms of the two distances from the eigenvalue against n from 4 to 60; both fall roughly along lines, the upper one faster, to about 1e-11 for the lower bound at n = 60."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-temple", "source": "figs/N12/n12-mmax-temple.py", "function": "temple", "labels": ["fig:mmax-temple"], "sha256": "42edc8275e41a4e44d36afb62dc09b8fc95dae9b8885e2d22b28315611416889", "alt": "Two panels. Left: against n from 4 to 30, upper bounds falling from 1.071 and lower bounds rising from 0.904, with one step back at n = 8, both closing in on a dashed line at 1.0604 by n = 20. Right: the logarithms of the two distances from the eigenvalue against n from 4 to 60; both fall roughly along lines, the upper one faster, to about 1e-11 for the lower bound at n = 60."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

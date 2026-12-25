@@ -1,0 +1,5 @@
+title: "The compactness theorem of Federer and Fleming"
+budget: 40
+concepts: [deformation-theorem, closure-theorem-currents, federer-fleming-compactness, mass-minimizing-current, calibration, calibrated-current, wirtinger-comass-inequality]
+figures: [n20-fefl-opening, n20-fefl-center, n20-fefl-deformation, n20-fefl-isoperimetric, n20-fefl-slices, n20-fefl-annulus, n20-fefl-square, n20-fefl-calibration, n20-fefl-cusp]
+sources: [federerfleming1960, white1989, white1999, ambrosiokirchheim2000a, plateau1873, rado1930, douglas1931, reifenberg1960, federer1965, harveylawson1982, almgren2000, delellisspadaro2014, delellisspadaro2016, delellisspadaro2016a, federer1969, simon1983a, krantzparks2008, morgan2016, mathlib2026]

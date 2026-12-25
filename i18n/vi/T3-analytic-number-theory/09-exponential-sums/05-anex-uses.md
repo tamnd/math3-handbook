@@ -1,7 +1,7 @@
 ---
 title: "Ba ứng dụng"
 source: content/T3-analytic-number-theory/09-exponential-sums/05-anex-uses.md
-source_hash: "fa926384"
+source_hash: "ae0631db"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \Big|\sum_{N < n \le N'} n^{-it} \Big| \le 52 \, N^{1 - 2^{-u - 2}} . $$ {#eq
 :::
 
 ::: proof
-Đặt $k = \lfloor u \rfloor + 2$ và $K = 2^{k - 1}$, nên $k \ge 3$ và $1 < k - u \le 2$. Với $f(x) = -\frac{t}{2\pi} \log x$ trên $[N, 2N]$, ta dùng @thm:anex-kth-derivative với $\lambda = \frac{(k - 1)! \, t}{2\pi (2N)^k}$ và $R = 2^k$. Vì $t = N^u$, ta có $\lambda \le (k - 1)! \, N^{-1}$ và $\frac1\lambda \le 2\pi \, 2^k \, N^2$. Cả $(k - 1)!$ và $2\pi \, 2^k$ đều không vượt quá $4^{K - 1}$ (với $k = 3$, các số này là 2, 50.3 và 64). Vậy căn bậc $2K - 2$ của chúng không vượt quá 2. Hơn nữa $R^{2/K} = 2^{2k/K} \le 2^{3/2} \le 3$. Định lý cho cận $36 N^{1 - \frac{1}{2K - 2}} + 16 N^{1 - \frac 2K + \frac{1}{K - 1}}$. Ở đây $\frac2K - \frac{1}{K - 1} = \frac{K - 2}{K (K - 1)} \ge \frac{1}{2K - 2}$ vì $K \ge 4$. Vậy tổng không vượt quá $52 N^{1 - \frac{1}{2K - 2}}$. Cuối cùng $\frac{1}{2K - 2} \ge \frac{1}{2K} = 2^{-k} \ge 2^{-u - 2}$.
+Đặt $k = \lfloor u \rfloor + 2$ và $K = 2^{k - 1}$, nên $k \ge 3$ và $1 < k - u \le 2$. Với $f(x) = -\frac{t}{2\pi} \log x$ trên $[N, 2N]$, ta dùng @thm:anex-kth-derivative với $\lambda = \frac{(k - 1)! \, t}{2\pi (2N)^k}$ và $R = 2^k$. Vì $t = N^u$, ta có $\lambda \le (k - 1)! \, N^{-1}$ và $\frac1\lambda \le 2\pi \, 2^k \, N^2$. Cả $(k - 1)!$ và $2\pi \, 2^k$ đều không vượt quá $4^{K - 1}$ (với $k = 3$, các số này là 2, 50.3 và 64). Vậy căn bậc $2K - 2$ của chúng không vượt quá 2. Hơn nữa $R^{2/K} = 2^{2k/K} \le 2^{3/2} \le 3$. Định lý cho cận $36 N^{1 - \frac{1}{2K - 2}} + 16 N^{1 - \frac 2K + \frac{1}{K - 1}}$. Ở đây $\frac2K - \frac{1}{K - 1} = \frac{K - 2}{K (K - 1)} \ge \frac{1}{2K - 2}$ vì $K \ge 4$. Vậy tổng có giá trị tuyệt đối không vượt quá $52 N^{1 - \frac{1}{2K - 2}}$. Cuối cùng $\frac{1}{2K - 2} \ge \frac{1}{2K} = 2^{-k} \ge 2^{-u - 2}$.
 :::
 
 ::: theorem thm:anex-littlewood (Littlewood)

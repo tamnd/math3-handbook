@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị và bó đường tròn"
 source: content/G5-algebraic-topology/03-van-kampen/04-svk-graphs.md
-source_hash: "1030526f"
+source_hash: "9c875178"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 1 đã chứng minh rằng một đồ thị hữu hạn liên thông c
 
 ## Đồ thị và cây
 
-::: definition def:svk-graph (Đồ thị)
+::: definition def:svk-graph (Đồ thị) {lean="none: thư viện này chưa có đồ thị xem như các không gian"}
 Một **đồ thị tôpô** $X$ được cho bởi một tập đỉnh $X^0$, một tập cạnh $E$, và với mỗi cạnh $e$ một điểm đầu và một điểm cuối trong $X^0$, có thể trùng nhau. Như một không gian, $X$ là một thương của hợp rời của $X^0$ và của một bản sao $I_e$ của $I$ cho mỗi cạnh. Trong đó, $0 \in I_e$ được dán vào điểm đầu của $e$ và $1 \in I_e$ vào điểm cuối của nó. Ảnh của $I_e$ là cạnh đóng $e$.
 :::
 
@@ -18,13 +18,13 @@ Theo định nghĩa của tôpô thương, một tập $W \subseteq X$ là mở 
 
 Một *cây* là một đồ thị liên thông trong đó không có hành trình đóng nào có độ dài dương chạy qua các cạnh phân biệt, như trong Chương 1. Một cây hữu hạn là co rút được (@lem:htpy-tree). Một cây có vô hạn cạnh cũng co rút được. Phép quy nạp của @lem:htpy-tree không còn kết thúc, và @exr:svk-tree-contractible cho một chứng minh khác, cho mọi cây [@hatcher2002, Section 1.A].
 
-::: definition def:svk-maximal-tree (Cây tối đại)
+::: definition def:svk-maximal-tree (Cây tối đại) {lean="none: Mathlib chỉ có cây bao trùm cho đồ thị đơn"}
 Một **cây tối đại** của một đồ thị $X$ là một đồ thị con là một cây và chứa mọi đỉnh của $X$.
 :::
 
 Một cây $T$ trong $X$ chứa mọi đỉnh thì cực đại trong số các đồ thị con của $X$ là cây. Một cạnh của $X$ nằm ngoài $T$ có cả hai đầu mút trong $T$, nên thêm nó vào $T$ sẽ tạo ra một hành trình đóng qua các cạnh phân biệt. Chiều ngược lại là bổ đề tiếp theo, bổ đề này cũng chứng minh rằng cây tối đại tồn tại.
 
-::: lemma lem:svk-maximal-tree (Cây tối đại tồn tại)
+::: lemma lem:svk-maximal-tree (Cây tối đại tồn tại) {lean="none: Mathlib chỉ có cây bao trùm cho đồ thị đơn"}
 Mỗi đồ thị liên thông $X$ có một cây tối đại.
 :::
 
@@ -42,7 +42,7 @@ Một đồ thị có $5$ đỉnh và $7$ cạnh. Bốn cạnh đậm tạo thà
 
 Cho $X$ là một đồ thị liên thông, $T$ là một cây tối đại và $x_0$ là một đỉnh. Với mỗi cạnh $e$ nằm ngoài $T$, cho $\gamma_e$ là vòng sau đây tại $x_0$. Nó chạy trong $T$ đến điểm đầu của $e$, rồi dọc theo $e$, rồi trong $T$ quay về từ điểm cuối của $e$ đến $x_0$. Các đường trong $T$ là duy nhất sai khác đồng luân giữ cố định các đầu mút. Thật vậy, $T$ co rút được (@exr:svk-tree-contractible), nên nhóm của nó tầm thường (@thm:fgrp-homotopy-invariance). Với hai đường $p$ và $p'$ trong $T$ có cùng các đầu mút, vòng $p \cdot \bar{p}'$ đồng luân không, nên $p \simeq p'$. Do đó lớp $[\gamma_e]$ chỉ phụ thuộc vào $e$.
 
-::: theorem thm:svk-graph-free (Nhóm của một đồ thị là tự do)
+::: theorem thm:svk-graph-free (Nhóm của một đồ thị là tự do) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Cho $X$ là một đồ thị liên thông với một cây tối đại $T$. Khi đó $\pi_1(X, x_0)$ là nhóm tự do với cơ sở $[\gamma_e]$, với các cạnh $e$ của $X$ không nằm trong $T$.
 :::
 
@@ -54,7 +54,7 @@ Với mỗi cạnh $e$ nằm ngoài $T$, đặt $A_e = N(T \cup e) = N(T) \cup e
 
 Đây là chứng minh mà A3 đã hứa trong phần ghi chú của nó: nhóm cơ bản của một đồ thị là tự do.
 
-::: corollary cor:svk-graph-rank (Hạng của một đồ thị)
+::: corollary cor:svk-graph-rank (Hạng của một đồ thị) {lean="none: chứng minh cần nhóm của một đồ thị, mà thư viện này chưa phát biểu"}
 Một đồ thị hữu hạn liên thông có $V$ đỉnh và $E$ cạnh có nhóm $F_{E - V + 1}$. Hai đồ thị hữu hạn liên thông có cùng kiểu đồng luân khi và chỉ khi chúng có cùng số $E - V$.
 :::
 
@@ -64,7 +64,7 @@ Một cây tối đại có $V - 1$ cạnh, nên có $E - V + 1$ cạnh nằm ng
 
 Đồ thị của @fig:svk-maximal-tree có $7 - 5 + 1 = 3$ phần tử sinh tự do. Đồ thị đầy đủ trên $4$ đỉnh có $E = 6$ và $V = 4$, nên nhóm của nó là $F_3$. Đồ thị theta có $E = 3$ và $V = 2$, và nhóm của nó là $F_2$, khớp với @ex:svk-figure-eight.
 
-::: definition def:svk-bouquet (Bó đường tròn)
+::: definition def:svk-bouquet (Bó đường tròn) {lean="none: Mathlib không có bó đường tròn"}
 **Bó đường tròn** chỉ số hóa bởi một tập $J$ là tổng nêm $\bigvee_{j \in J} S^1$. Như một đồ thị, nó có một đỉnh và một cạnh cho mỗi $j \in J$, với cả hai đầu mút tại đỉnh ấy.
 :::
 

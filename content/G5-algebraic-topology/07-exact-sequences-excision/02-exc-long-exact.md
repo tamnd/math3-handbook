@@ -60,13 +60,13 @@ The first half of the proof uses only that $f_1$ is onto and that $f_2$ and $f_4
 
 Let $A$ be a subspace of $X$. The boundary of a singular chain of $A$ is a chain of $A$, so $C_\bullet(A)$ is a subcomplex of $C_\bullet(X)$ (@def:shom-singular).
 
-::: definition def:exc-relative (Relative homology)
+::: definition def:exc-relative (Relative homology) {lean="none: Mathlib has singular homology, but not relative homology"}
 For a subspace $A \subseteq X$, the quotient groups $C_n(X, A) = C_n(X) / C_n(A)$, with the boundary maps induced by $\partial$, form a chain complex. Its homology groups $H_n(X, A)$ are the **relative homology groups** of the pair $(X, A)$.
 :::
 
 The group $C_n(X, A)$ is free abelian on the singular simplices whose image is not inside $A$. A class of $H_n(X, A)$ is given by a chain $z$ of $X$ with $\partial z$ in $A$, a *relative cycle*. Its class is $0$ when $z = \partial w + a$ with $a$ a chain of $A$. A *map of pairs* $f \colon (X, A) \to (Y, B)$ is a map $f \colon X \to Y$ with $f(A) \subseteq B$. Its chain map $f_\#$ sends $C_\bullet(A)$ into $C_\bullet(B)$, so it induces $f_* \colon H_n(X, A) \to H_n(Y, B)$. If $F \colon X \times I \to Y$ is a homotopy with $F(A \times I) \subseteq B$, then the prism operator of @prop:shom-prism sends the chains of $A$ to chains of $B$. So $F_0$ and $F_1$ induce chain homotopic maps of the quotient complexes, and the same map on $H_n(X, A)$ by @prop:shom-chain-homotopy.
 
-::: proposition prop:exc-pair-sequence (The sequences of a pair and of a triple)
+::: proposition prop:exc-pair-sequence (The sequences of a pair and of a triple) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $A \subseteq X$, with inclusion $i \colon A \to X$ and quotient chain map $j$.
 
 1. The sequence $\cdots \to H_n(A) \xrightarrow{i_*} H_n(X) \xrightarrow{j_*} H_n(X, A) \xrightarrow{\partial} H_{n-1}(A) \to \cdots \to H_0(X, A) \to 0$ is exact, and $\partial [z] = [\partial z]$ for a relative cycle $z$.

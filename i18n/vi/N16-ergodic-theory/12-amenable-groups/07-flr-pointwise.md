@@ -1,7 +1,7 @@
 ---
 title: "Định lý từng điểm"
 source: content/N16-ergodic-theory/12-amenable-groups/07-flr-pointwise.md
-source_hash: "87d68ab4"
+source_hash: "0539e9ed"
 translator: agent
 reviewed_by: ""
 ---

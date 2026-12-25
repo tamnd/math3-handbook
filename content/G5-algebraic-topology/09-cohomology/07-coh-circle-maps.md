@@ -6,7 +6,7 @@ This section proves that $H^1(X; \mathbb{Z})$ is the group of homotopy classes o
 
 ## The first cohomology group
 
-::: proposition prop:coh-h1-hom (The first cohomology group)
+::: proposition prop:coh-h1-hom (The first cohomology group) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $X$ be a path-connected space with a base point $x_0$, and let $G$ be an abelian group. Then
 $$ H^1(X; G) \cong \operatorname{Hom}(H_1(X), G) \cong \operatorname{Hom}(\pi_1(X, x_0), G) . $$ {#eq:coh-h1}
 The class of a cocycle $\varphi$ goes to the homomorphism that sends the class of a loop $\gamma$ at $x_0$ to $\varphi(\gamma)$, where $\gamma$ is a singular $1$-simplex.
@@ -26,7 +26,7 @@ Let $\exp \colon \mathbb{R} \to S^1$ be the covering map $t \mapsto e^{2 \pi i t
 $$ \deg (\lambda \mu^{-1}) = \deg \lambda - \deg \mu . $$ {#eq:coh-degree-product}
 Also $f^* u$ depends only on the homotopy class of $f$, by part 1 of @thm:coh-cohomology-axioms.
 
-::: theorem thm:coh-circle-maps (Maps to the circle)
+::: theorem thm:coh-circle-maps (Maps to the circle) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $X$ be a connected CW complex. The map
 $$ \Theta \colon [X, S^1] \to H^1(X; \mathbb{Z}) , \qquad \Theta[f] = f^* u , $$ {#eq:coh-circle-maps}
 is an isomorphism of groups.

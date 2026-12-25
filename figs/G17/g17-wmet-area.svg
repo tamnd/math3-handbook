@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.41pt" height="173.38pt" viewBox="0 0 353.41 173.38">
 <!-- figure g17-wmet-area from figs/G17/g17-wmet-area.py, function area; fig:wmet-area -->
-<metadata id="m3-figure">{"name": "g17-wmet-area", "source": "figs/G17/g17-wmet-area.py", "function": "area", "labels": ["fig:wmet-area"], "sha256": "3ccbf093d6da554ba0de49bca9062648e799e5110a1cea0ac775112b8735afca", "alt": "Two grids of small squares. On the left nine squares, numbered from below to above in each column, with the right column first. A heavy path goes two steps right and two steps up to the corner of square 3. On the right the lower right square is missing, and the heavy loop round the other eight squares goes in at that corner."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-area", "source": "figs/G17/g17-wmet-area.py", "function": "area", "labels": ["fig:wmet-area"], "sha256": "ab483258b9c237ad6bce50f426ac3310788000c85cff19081222e1ca55cdb179", "alt": "Two grids of small squares. On the left nine squares, numbered from below to above in each column, with the right column first. A heavy path goes two steps right and two steps up to the corner of square 3. On the right the square 1 at the lower right is missing, and the heavy loop round the other eight squares goes round this gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

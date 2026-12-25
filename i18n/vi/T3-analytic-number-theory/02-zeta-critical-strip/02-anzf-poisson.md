@@ -1,7 +1,7 @@
 ---
 title: "Công thức Poisson cho hàm theta"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/02-anzf-poisson.md
-source_hash: "a75288a6"
+source_hash: "3ff9f166"
 translator: agent
 reviewed_by: ""
 ---

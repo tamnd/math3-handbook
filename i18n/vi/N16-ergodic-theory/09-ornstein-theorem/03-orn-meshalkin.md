@@ -1,7 +1,7 @@
 ---
 title: "Mã hóa bằng dấu ngoặc"
 source: content/N16-ergodic-theory/09-ornstein-theorem/03-orn-meshalkin.md
-source_hash: "6763215a"
+source_hash: "31f99bd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ u_n = 2^{-n} \binom{n}{\lfloor n/2 \rfloor} . $$ {#eq:orn-open}
 :::
 
 ::: proof
-Cho ngoặc mở ở vị trí $0$. Nó không có ngoặc bạn trong các vị trí $1, \dots, n$ khi và chỉ khi $t_1 + \dots + t_l \ge 0$ với $1 \le l \le n$. Hãy đổi các dấu: bước ngẫu nhiên mới có cực đại $M_n = 0$ theo nghĩa của @thm:brown-walk-reflection. Ở đây $S_n$ là vị trí của bước ngẫu nhiên mới sau $n$ bước. Định lý đó cho $\mathbb{P}(M_n = 0) = \mathbb{P}(S_n = 0) + \mathbb{P}(S_n = 1)$. Chỉ một trong hai số hạng là dương, tùy theo tính chẵn lẻ của $n$. Số hạng đó là $u_n$, vì một bước ngẫu nhiên gồm $n$ bước kết thúc tại $0$ hoặc $1$ có $\lfloor n/2 \rfloor$ bước đi xuống. Các dấu tại các vị trí $1, \dots, n$ độc lập với dấu tại $0$, nên xác suất vẫn như thế khi biết rằng dấu ngoặc tại $0$ là ngoặc mở. Với một ngoặc đóng, hãy đọc dãy theo chiều ngược lại và đổi mọi dấu. Việc này không làm thay đổi phân phối.
+Cho ngoặc mở ở vị trí $0$. Nó không có ngoặc bạn trong các vị trí $1, \dots, n$ khi và chỉ khi $t_1 + \dots + t_l \ge 0$ với $1 \le l \le n$. Hãy đổi các dấu: bước ngẫu nhiên mới $S'_l = -(t_1 + \dots + t_l)$ có cực đại $M_n = 0$ theo nghĩa của @thm:brown-walk-reflection. Định lý đó cho $\mathbb{P}(M_n = 0) = \mathbb{P}(S'_n = 0) + \mathbb{P}(S'_n = 1)$. Chỉ một trong hai số hạng là dương, tùy theo tính chẵn lẻ của $n$. Số hạng đó là $u_n$, vì một bước ngẫu nhiên gồm $n$ bước kết thúc tại $0$ hoặc $1$ có $\lfloor n/2 \rfloor$ bước đi xuống. Các dấu tại các vị trí $1, \dots, n$ độc lập với dấu tại $0$, nên xác suất vẫn như thế khi biết rằng dấu ngoặc tại $0$ là ngoặc mở. Với một ngoặc đóng, hãy đọc dãy theo chiều ngược lại và đổi mọi dấu. Việc này không làm thay đổi phân phối.
 
 Với $n$ chẵn ta có $u_n = \frac{(n-1)(n-3) \cdots 1}{n(n-2) \cdots 2}$. Vì $u_n^2 \le \prod_{i \le n/2} \frac{2i-1}{2i} \cdot \frac{2i}{2i+1} = \frac{1}{n+1}$, số này dần tới $0$, và $u_n$ không bao giờ tăng theo $n$. Vậy một dấu ngoặc cố định hầu chắc chắn có một ngoặc bạn, và chỉ có đếm được vị trí.
 :::

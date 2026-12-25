@@ -2,7 +2,7 @@
 title: Real characters
 ---
 
-A **real character** is a character whose values are $0$, $1$ and $-1$. The Legendre symbol $\big( \frac np \big)$ is one for each odd prime $p$. Real characters are the hard case in Chapters 5 and 8. So we list them all.
+A **real character** is a character whose values are all among $0$, $1$ and $-1$. The Legendre symbol $\big( \frac np \big)$ is one for each odd prime $p$. Real characters are the hard case in Chapters 5 and 8. So we list them all.
 
 ## Building blocks
 

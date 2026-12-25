@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Poincaré"
 source: content/G5-algebraic-topology/11-poincare-duality/05-pdual-duality.md
-source_hash: "59180a52"
+source_hash: "8c538ee8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $I$ là một [[directed-set|tập định hướng]].
 Một **hệ thuận** các nhóm abel trên $I$ là một họ các nhóm $G_i$ và các đồng cấu $f_{ij} \colon G_i \to G_j$ với $i \le j$, sao cho $f_{ii} = \mathrm{id}$ và $f_{jk} f_{ij} = f_{ik}$. Ta gọi $\varinjlim G_i$ là **giới hạn thuận** của hệ đó; nó là thương của $\bigoplus_i G_i$ theo nhóm con sinh bởi các phần tử $a - f_{ij}(a)$. Ta viết $g_i \colon G_i \to \varinjlim G_i$ cho các ánh xạ cảm sinh.
 :::
 
-::: lemma lem:pdual-direct-limit (Giới hạn thuận)
+::: lemma lem:pdual-direct-limit (Giới hạn thuận) {lean="none: thư viện này chưa phát biểu kết quả này"}
 1. Mỗi phần tử của $\varinjlim G_i$ có dạng $g_i(a)$ với một $i$ nào đó và $a \in G_i$, và $g_i(a) = 0$ đúng khi $f_{ij}(a) = 0$ với một $j \ge i$ nào đó.
 2. Giới hạn thuận của các dãy khớp $A_i \to B_i \to C_i$, với các ánh xạ giao hoán với các $f_{ij}$, là khớp. Giới hạn thuận của các đẳng cấu là một đẳng cấu.
 3. Cho $u \colon J \to I$ là một ánh xạ bảo toàn thứ tự giữa các tập định hướng có ảnh đồng cuối: mỗi $i$ nằm dưới một $u(j)$ nào đó. Khi đó ánh xạ cảm sinh $\varinjlim_J G_{u(j)} \to \varinjlim_I G_i$ là một đẳng cấu.
@@ -34,7 +34,7 @@ Một **hệ thuận** các nhóm abel trên $I$ là một họ các nhóm $G_i$
 
 Cho $M$ là một đa tạp $n$ chiều. Các tập con compact của nó, sắp thứ tự theo bao hàm, lập thành một tập định hướng, vì hợp của hai tập compact là compact. Với $K \subseteq L$, phép nhúng $(M, M \setminus L) \to (M, M \setminus K)$ cho các ánh xạ hạn chế $H^k(M \mid K; R) \to H^k(M \mid L; R)$.
 
-::: definition def:pdual-compact-supports (Đối đồng điều với giá compact)
+::: definition def:pdual-compact-supports (Đối đồng điều với giá compact) {lean="none: định nghĩa dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Ta gọi **đối đồng điều với giá compact** của $M$ là
 $$ H^k_c(M; R) = \varinjlim_K H^k(M \mid K; R) , $$
 giới hạn thuận trên các tập compact $K \subseteq M$.
@@ -50,14 +50,14 @@ Với các tập mở $U \subseteq V$ và một tập compact $K \subseteq U$, p
 
 Cho $M$ được $R$-định hướng, với các lớp $\mu_K \in H_n(M \mid K; R)$ của Mục 11.3. Theo @eq:pdual-cap-relative, $a \mapsto a \frown \mu_K$ ánh xạ $H^k(M \mid K; R)$ vào $H_{n-k}(M; R)$. Với $K \subseteq L$, cho $a'$ là hạn chế của $a$ lên $L$. Lớp $\mu_L$ hạn chế thành $\mu_K$, nên $a' \frown \mu_L = a \frown \mu_K$ theo tính tự nhiên (@prop:pdual-cap-cup) cho ánh xạ đồng nhất $(M, M \setminus L) \to (M, M \setminus K)$.
 
-::: definition def:pdual-duality-map (Ánh xạ đối ngẫu)
+::: definition def:pdual-duality-map (Ánh xạ đối ngẫu) {lean="none: định nghĩa dùng đối đồng điều với giá compact, mà Mathlib không có"}
 Ta gọi **ánh xạ đối ngẫu Poincaré** của một đa tạp được $R$-định hướng $n$ chiều $M$ là đồng cấu
 $$ D_M \colon H^k_c(M; R) \to H_{n-k}(M; R) , \qquad D_M(g_K(a)) = a \frown \mu_K . $$ {#eq:pdual-duality-map}
 :::
 
 Với một tập mở $U \subseteq M$ với định hướng hạn chế, lớp $\mu_K$ của $U$ đi tới lớp $\mu_K$ của $M$ qua phép cắt bỏ. Vậy tính tự nhiên chứng tỏ rằng $D_M$ hợp với ánh xạ mở rộng bằng $D_U$ tiếp theo bởi phép nhúng.
 
-::: theorem thm:pdual-duality (Đối ngẫu Poincaré)
+::: theorem thm:pdual-duality (Đối ngẫu Poincaré) {lean="none: phát biểu dùng đối đồng điều với giá compact, mà Mathlib không có"}
 Cho $M$ là một đa tạp được $R$-định hướng $n$ chiều. Khi đó $D_M \colon H^k_c(M; R) \to H_{n-k}(M; R)$ là một đẳng cấu với mỗi $k$.
 :::
 
@@ -72,7 +72,7 @@ Phần tiếp theo chứng minh @lem:pdual-mv, và phần sau đó thực hiện
 
 ## Bước Mayer-Vietoris
 
-::: lemma lem:pdual-mv (Đối ngẫu và Mayer-Vietoris)
+::: lemma lem:pdual-mv (Đối ngẫu và Mayer-Vietoris) {lean="none: phát biểu dùng đối đồng điều với giá compact, mà Mathlib không có"}
 Cho $M = U \cup V$ với $U$ và $V$ mở. Có một dãy khớp
 $$ \cdots \to H^k_c(U \cap V) \to H^k_c(U) \oplus H^k_c(V) \to H^k_c(M) \to H^{k+1}_c(U \cap V) \to \cdots , $$ {#eq:pdual-hc-mv}
 với hệ số trong $R$. Các ánh xạ $D_{U \cap V}$, $(D_U, - D_V)$ và $D_M$ ánh xạ nó vào dãy Mayer-Vietoris của @thm:exc-mayer-vietoris ở các bậc $n - k$, và các hình vuông giao hoán sai khác một dấu. Vậy nếu $D_U$, $D_V$ và $D_{U \cap V}$ là các đẳng cấu ở mọi bậc, thì $D_M$ cũng vậy.
@@ -110,7 +110,7 @@ Bước 2 của chứng minh. Ba tập mở lồi $U_1$, $U_2$, $U_3$ trong mặ
 
 ## Đa tạp đóng
 
-::: theorem thm:pdual-closed (Đối ngẫu Poincaré cho các đa tạp đóng)
+::: theorem thm:pdual-closed (Đối ngẫu Poincaré cho các đa tạp đóng) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng được $R$-định hướng $n$ chiều với lớp cơ bản $[M]$. Khi đó
 $$ D \colon H^k(M; R) \to H_{n-k}(M; R) , \qquad D(a) = a \frown [M] , $$ {#eq:pdual-closed}
 là một đẳng cấu với mỗi $k$. Với $R = \mathbb{Z}/2$, điều này đúng với mọi đa tạp đóng.

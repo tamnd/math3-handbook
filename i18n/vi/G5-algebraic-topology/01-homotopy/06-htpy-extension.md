@@ -1,7 +1,7 @@
 ---
 title: Tính chất mở rộng đồng luân
 source: content/G5-algebraic-topology/01-homotopy/06-htpy-extension.md
-source_hash: "8ee17817"
+source_hash: "1b5e0a78"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $A \subseteq X$. Cặp $(X, A)$ có **tính chất mở rộng đồng luân
 
 Vậy một đồng luân của phần $A$ mở rộng được thành một đồng luân của toàn bộ, nếu điểm xuất phát của nó đã mở rộng được. Khi $A$ đóng, các tập $X \times \{ 0 \}$ và $A \times I$ đóng trong $X \times I$, và $f$ cùng $H$ tạo thành một ánh xạ $h$ trên hợp của chúng, theo bổ đề dán. Khi đó tính chất đòi hỏi một mở rộng của $h$ lên $X \times I$.
 
-::: lemma lem:htpy-hep-retraction (Tính chất qua một phép co rút)
+::: lemma lem:htpy-hep-retraction (Tính chất qua một phép co rút) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A$ đóng trong $X$. Khi đó $(X, A)$ có tính chất mở rộng đồng luân khi và chỉ khi $X \times \{ 0 \} \cup A \times I$ là một co rút của $X \times I$.
 :::
 
@@ -24,7 +24,7 @@ Cho $A$ đóng trong $X$. Khi đó $(X, A)$ có tính chất mở rộng đồng
 Viết $R = X \times \{ 0 \} \cup A \times I$. Nếu $\rho \colon X \times I \to R$ là một phép co rút, thì $F = h \rho$ mở rộng mỗi ánh xạ $h \colon R \to Y$. Ngược lại, áp dụng tính chất với $Y = R$, cho $f(x) = (x, 0)$ và cho $H(a, t) = (a, t)$. Mở rộng $F \colon X \times I \to R$ giữ cố định mỗi điểm của $R$, nên nó là một phép co rút.
 :::
 
-::: theorem thm:htpy-disc-hep (Đĩa và biên của nó)
+::: theorem thm:htpy-disc-hep (Đĩa và biên của nó) {lean="none: chứng minh cần một phép co rút tường minh của hình trụ trên đĩa lên đáy và mặt bên của nó, và chứng minh này dài"}
 Với $n \ge 1$, cặp $(D^n, S^{n-1})$ có tính chất mở rộng đồng luân. Một phép co rút $r$ của $D^n \times I$ lên $D^n \times \{ 0 \} \cup S^{n-1} \times I$ là phép chiếu từ điểm $(0, 2)$ của $\mathbb{R}^n \times \mathbb{R}$:
 $$ r(x, t) = \begin{cases} \Bigl( \dfrac{2x}{2 - t}, 0 \Bigr) & |x| \le 1 - t/2 , \\[2ex] \Bigl( \dfrac{x}{|x|}, 2 - \dfrac{2 - t}{|x|} \Bigr) & |x| \ge 1 - t/2 . \end{cases} $$
 :::
@@ -37,7 +37,7 @@ Với $n = 1$, định lý nói rằng $(I, \{ 0, 1 \})$ có tính chất, sau p
 
 ## Co một không gian con co rút được
 
-::: theorem thm:htpy-collapse (Co một không gian con co rút được)
+::: theorem thm:htpy-collapse (Co một không gian con co rút được) {lean="none: chứng minh cần tính chất mở rộng đồng luân của cặp, và chứng minh này dài"}
 Cho $(X, A)$ có tính chất mở rộng đồng luân, và cho $A$ co rút được. Khi đó ánh xạ thương $q \colon X \to X/A$ là một tương đương đồng luân.
 :::
 
@@ -62,7 +62,7 @@ Bước 4. Ta có $g q = F_1 \simeq F_0 = \mathrm{id}_X$ nhờ $F$. Tiếp theo,
 
 Một đồ thị hữu hạn là một không gian được tạo từ một tập hữu hạn các đỉnh và hữu hạn bản sao của $I$, các cạnh của nó, bằng cách dán mỗi đầu của mỗi cạnh vào một đỉnh. Một đồ thị con là một hợp của các đỉnh và các cạnh cùng các đầu của chúng. Một cây là một đồ thị liên thông trong đó không có hành trình đóng nào có độ dài dương dùng mỗi cạnh của nó một lần, và một cây tối đại của $G$ là một cây chứa mọi đỉnh của $G$. Chương 3 xét đồ thị một cách chi tiết; ở đây ta cần ba sự kiện.
 
-::: lemma lem:htpy-graph-hep (Đồ thị và đồ thị con)
+::: lemma lem:htpy-graph-hep (Đồ thị và đồ thị con) {lean="none: thư viện này chưa có đồ thị xem như các không gian"}
 Cho $G$ là một đồ thị hữu hạn và $T$ là một đồ thị con chứa mọi đỉnh của $G$. Khi đó $(G, T)$ có tính chất mở rộng đồng luân.
 :::
 
@@ -70,7 +70,7 @@ Cho $G$ là một đồ thị hữu hạn và $T$ là một đồ thị con ch�
 Ta dựng một phép co rút $\rho$ của $G \times I$ lên $R = G \times \{ 0 \} \cup T \times I$, từng cạnh một. Trên $e \times I$ với một cạnh $e$ của $T$, và trên $v \times I$ với một đỉnh $v$, cho $\rho$ là ánh xạ đồng nhất. Trên $e \times I$ với một cạnh $e$ không thuộc $T$, cho $\rho$ là phép co rút của @thm:htpy-disc-hep với $n = 1$, với $e$ đóng vai $D^1$ và các đầu của nó đóng vai $S^0$. Các đầu của nó là các đỉnh, nên chúng nằm trong $T$, và $\rho$ ánh xạ $e \times I$ vào $R$. Hai mảnh chỉ gặp nhau trong các tập $v \times I$, nơi cả hai đều là ánh xạ đồng nhất. Không gian $G \times I$ là một thương của hợp rời của các mảnh theo @lem:htpy-quotient-product, nên $\rho$ liên tục theo @thm:spq-quotient-universal. Khi đó @lem:htpy-hep-retraction áp dụng được.
 :::
 
-::: lemma lem:htpy-tree (Cây là co rút được)
+::: lemma lem:htpy-tree (Cây là co rút được) {lean="none: thư viện này chưa có đồ thị xem như các không gian"}
 Một cây hữu hạn là co rút được.
 :::
 
@@ -80,7 +80,7 @@ Quy nạp theo số cạnh. Một cây không có cạnh nào là một đỉnh,
 
 Chứng minh cũng chỉ ra rằng một cây có $V$ đỉnh thì có $V - 1$ cạnh, vì mỗi bước bỏ đi một đỉnh và một cạnh. Một đồ thị hữu hạn liên thông có một cây tối đại: bắt đầu với một đỉnh, và thêm một cạnh từ cây đến một đỉnh mới chừng nào còn có một cạnh như vậy. Tính liên thông làm cho quá trình đi tới mọi đỉnh.
 
-::: proposition prop:htpy-graph-wedge (Một đồ thị là một tổng nêm các đường tròn)
+::: proposition prop:htpy-graph-wedge (Một đồ thị là một tổng nêm các đường tròn) {lean="none: thư viện này chưa có đồ thị xem như các không gian"}
 Cho $G$ là một đồ thị hữu hạn liên thông có $V$ đỉnh và $E$ cạnh. Khi đó $G$ có kiểu đồng luân của một tổng nêm $E - V + 1$ đường tròn.
 :::
 
@@ -94,13 +94,13 @@ Trong đồ thị theta, cạnh $c$ là một đồ thị con chứa mọi đỉ
 
 Các đồ thị là trường hợp đầu tiên của các phức CW của Chương 5, được dán từ các đĩa ở mỗi số chiều dọc theo các mặt cầu biên của chúng. Chương 5 chứng minh rằng một phức CW $X$ và một phức con $A$ tạo thành một cặp $(X, A)$ có tính chất mở rộng đồng luân, nhờ @thm:htpy-disc-hep cho từng ô, như trong @lem:htpy-graph-hep. Hai sự kiện nữa, mà ta phát biểu không kèm chứng minh, giải thích vai trò của tính chất này. Hatcher chứng minh cả hai [@hatcher2002].
 
-::: proposition prop:htpy-hep-retract (Khi nào một phép nhúng là một tương đương đồng luân)
+::: proposition prop:htpy-hep-retract (Khi nào một phép nhúng là một tương đương đồng luân) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $(X, A)$ có tính chất mở rộng đồng luân, và cho phép nhúng $A \to X$ là một tương đương đồng luân. Khi đó $A$ là một co rút biến dạng của $X$.
 :::
 
 Ta cũng phát biểu không kèm chứng minh rằng với mỗi ánh xạ $f \colon X \to Y$, đáy $X \times \{ 0 \}$ của trụ ánh xạ là một bản sao đóng của $X$ trong $M_f$. Cặp $(M_f, X)$ có tính chất mở rộng đồng luân, điều này ta cũng phát biểu không kèm chứng minh [@hatcher2002, Chapter 0]. Nếu $f$ là một tương đương đồng luân, thì ánh xạ $j$ từ $X$ vào $M_f$ cũng vậy, vì $f = r j$ với $r$ là tương đương đồng luân của @thm:htpy-mapping-cylinder. Vậy @prop:htpy-hep-retract làm cho $X$ là một co rút biến dạng của $M_f$, và $Y$ cũng là một co rút biến dạng của $M_f$. Điều này cho chiều đảo của @prop:htpy-common-retract.
 
-::: proposition prop:htpy-retract-converse (Kiểu đồng luân qua các co rút biến dạng)
+::: proposition prop:htpy-retract-converse (Kiểu đồng luân qua các co rút biến dạng) {lean="none: chứng minh cần trụ ánh xạ, mà Mathlib không có"}
 Hai không gian $X$ và $Y$ có cùng kiểu đồng luân khi và chỉ khi có một không gian $Z$ chứa các bản sao của cả hai làm co rút biến dạng.
 :::
 

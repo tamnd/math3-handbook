@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Dirichlet introduced the characters modulo $q$ and the functions $L(s, \chi)$ in his memoir of 1837 on primes in progressions [@dirichlet1837]. He used them for real $s > 1$. The sums $g(\chi_p)$ are older: Gauss has the square of the sum in the Disquisitiones [@gauss1801], and he published the proof of the sign in 1811 [@gauss1811]. The proof of @thm:anch-quadratic-gauss follows a method of Dirichlet, with a Fourier series in place of Gauss's polynomials [@davenport2000, Chapter 2].
+Dirichlet introduced the characters modulo $q$ and the functions $L(s, \chi)$ in his memoir of 1837 on primes in progressions [@dirichlet1837]. He used them for real $s > 1$. The sums $g(\chi_{p^*})$ are older: Gauss has the square of the sum in the Disquisitiones [@gauss1801], and he published the proof of the sign in 1811 [@gauss1811]. The proof of @thm:anch-quadratic-gauss follows a method of Dirichlet, with a Fourier series in place of Gauss's polynomials [@davenport2000, Chapter 2].
 
 Hurwitz continued $L(s, \chi)$ for real characters in 1882 and proved the functional equation, with the functions that now have his name [@hurwitz1882]. Pólya proved the inequality for primitive characters and large $q$ in 1918 [@polya1918]. Vinogradov found it in the same year, independently. Schur's elementary proof, printed directly after Pólya's paper, gives the constant $1$ for every primitive character [@schur1918] (@exr:anch-schur). Davenport and Heilbronn showed in 1936 that a functional equation without an Euler product does not keep zeros away from $\sigma > 1$ [@davenportheilbronn1936]. @exr:anch-off-line has a function of this kind.
 

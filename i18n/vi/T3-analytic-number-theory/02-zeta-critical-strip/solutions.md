@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/solutions.md
-source_hash: "7c4ba20c"
+source_hash: "f4972f24"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,11 +113,11 @@ $$ \theta_2\big( \tfrac1t \big) = \sqrt t \sum_{n \in \mathbb{Z}} (-1)^n e^{-\pi
 :::
 
 ::: solution exr:anzf-no-zero-six
-Theo @eq:anzf-b-sum, $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$, và mọi số hạng đều dương. Cho $\rho = \beta + i\gamma_\rho$ là một không điểm không tầm thường với $|\gamma_\rho| \le 6$. Có ba trường hợp.
+Theo @eq:anzf-b-sum, $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$, và mọi số hạng đều dương. Cho $\rho = \beta_\rho + i\gamma_\rho$ là một không điểm không tầm thường với $|\gamma_\rho| \le 6$. Có ba trường hợp.
 
-- Nếu $\gamma_\rho = 0$, thì $\operatorname{Re} \frac1\rho = \frac1\beta > 1$. Số này quá lớn.
-- Nếu $\gamma_\rho \neq 0$ và $\beta = \frac12$, thì $\rho$ và $\bar\rho$ là hai không điểm. Chúng đóng góp $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$. Số này quá lớn.
-- Nếu $\gamma_\rho \neq 0$ và $\beta \neq \frac12$, thì @prop:anzf-zeros cho bốn không điểm khác nhau. Như trong @prop:anzf-no-low-zero, chúng đóng góp ít nhất là $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$. Số này quá lớn.
+- Nếu $\gamma_\rho = 0$, thì $\operatorname{Re} \frac1\rho = \frac{1}{\beta_\rho} > 1$. Số này quá lớn.
+- Nếu $\gamma_\rho \neq 0$ và $\beta_\rho = \frac12$, thì $\rho$ và $\bar\rho$ là hai không điểm. Chúng đóng góp $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$. Số này quá lớn.
+- Nếu $\gamma_\rho \neq 0$ và $\beta_\rho \neq \frac12$, thì @prop:anzf-zeros cho bốn không điểm khác nhau. Như trong @prop:anzf-no-low-zero, chúng đóng góp ít nhất là $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$. Số này quá lớn.
 
 Vậy không có không điểm nào như thế.
 :::
