@@ -1,0 +1,10 @@
+key: klatzco2026
+type: software
+authors: [Ian Klatzco]
+last_names: [Klatzco]
+title: "flypitch: a port of the Flypitch project to Lean 4"
+commit: ad649f89e9f3107b7e2ea97a58b2eafdfc80b815
+year: 2026
+url: https://github.com/ianklatzco/flypitch
+open: true
+note: The repository says that it is a port of the project of Han and van Doorn from Lean 3 to Lean 4.

@@ -172,6 +172,9 @@ symbols:
       - scope: N20/10-varifolds-allard
         meaning: 'the weight of a varifold V, as \lVert V \rVert, a Radon measure'
         concept: varifold
+      - scope: F9/12-forcing-proof-assistant
+        meaning: 'the value of a formula \varphi in a Boolean-valued model, as \lVert \varphi \rVert'
+        concept: boolean-valued-model
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -1850,6 +1853,8 @@ symbols:
         scope: P3
       - meaning: the convergence of a spectral sequence to its limit
         scope: A10
+      - meaning: 'the element \neg x \vee y of a Boolean algebra, as x \Rightarrow y'
+        scope: F9/12-forcing-proof-assistant
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -16708,4 +16713,21 @@ symbols:
     volume: F9
   - latex: '(.)_{.}'
     meaning: 'the real number i in the sequence of reals that one real a codes, as (a)_i'
+    volume: F9
+  # F9 Forcing, Chapter 12
+  - latex: '\mathcal{U}'
+    meaning: a universe of types, whose members are the index types of trees
+    concept: sets-as-trees
+    volume: F9
+  - latex: '(x_i)_{i : \alpha}'
+    meaning: the tree with the index type \alpha and the branches x_i, which stands for a set
+    concept: sets-as-trees
+    volume: F9
+  - latex: '\mathbf{V}^{\mathbb{B}}'
+    meaning: the class of all \mathbb{B}-names, with values in the complete Boolean algebra \mathbb{B}
+    concept: boolean-valued-model
+    volume: F9
+  - latex: '\sigma^e'
+    meaning: the \mathbb{B}-name of a \mathbb{P}-name \sigma, by the map e from \mathbb{P} to its completion \mathbb{B}
+    concept: boolean-valued-model
     volume: F9

@@ -1,0 +1,10 @@
+key: terraf2020
+type: software
+authors: [Pedro Sánchez Terraf]
+last_names: [Sánchez Terraf]
+title: Cofinality and the Delta System Lemma
+journal: Archive of Formal Proofs
+year: 2020
+url: https://www.isa-afp.org/entries/Delta_System_Lemma.html
+open: true
+note: The Δ-system lemma for uncountable families of finite sets in Isabelle/ZF, in the theory Delta_System.
