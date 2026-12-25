@@ -8,7 +8,7 @@ Diffie and Hellman published the exchange in 1976, in the paper that also propos
 
 ## Where it goes
 
-Chapter 7 puts these ideas on elliptic curves, where no analogue of index calculus is known and the groups can be small. Chapter 8 signs the messages of the exchange, which answers @prop:dlgc-man-in-the-middle, and the Schnorr signature there rests on the discrete logarithm. Chapter 9 builds commitments and proofs of knowledge on the discrete logarithm, with Schnorr's exchange as the model. Part IV of the volume builds schemes for which no quantum attack is known as of 2026.
+Chapter 7 puts these ideas on elliptic curves, where for curves over prime fields no analogue of index calculus is known, and the groups can be small. Chapter 8 signs the messages of the exchange, which answers @prop:dlgc-man-in-the-middle, and the Schnorr signature there rests on the discrete logarithm. Chapter 9 builds commitments and proofs of knowledge on the discrete logarithm, with Schnorr's exchange as the model. Part IV of the volume builds schemes for which no quantum attack is known as of 2026.
 
 ## Other books
 

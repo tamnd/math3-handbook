@@ -138,7 +138,7 @@ For the last claim, a bound of at least $\frac12$ means $(m + 2)^2 \ge q - 2$.
 
 For $q = 1019$ the bound is $0.503$ at $m = 30$ and $0.9946$ at $m = 43$, so no generic algorithm with 43 operations is sure to win. The rho method needs about 40 steps on average, which is close to the bound. For $q$ near $2^{256}$ a generic algorithm needs about $2^{128}$ operations for a fair chance. This is the reason why groups of 256 bits are used for 128 bits of security. A bound of the same form holds for the computational problem (@exr:dlgc-generic-cdh).
 
-The theorem says nothing about algorithms that look at the strings. In $(\mathbb{Z}/p\mathbb{Z})^\times$ an element is a number, and a number can be factored. That is the method of the next section. On the curves that Chapter 7 recommends, no such method is known as of 2026, and the best known algorithms are generic ones. This is a fact about what is known at a date, not a theorem.
+The theorem says nothing about algorithms that look at the strings. In $(\mathbb{Z}/p\mathbb{Z})^\times$ an element is a number, and a number can be factored. That is the method of the next section. On the curves over prime fields that Chapter 7 recommends, no such method is known as of 2026, and the best known algorithms are generic ones. This is a fact about what is known at a date, not a theorem.
 
 ::: check chk:dlgc-generic
 What does @eq:dlgc-generic-bound give for $q = 1019$ and $m = 20$ operations? How large is $\sqrt{\pi q/2}$ for $q = 1048889$, the largest order in @fig:dlgc-generic?

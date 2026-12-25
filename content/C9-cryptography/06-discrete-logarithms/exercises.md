@@ -75,7 +75,7 @@ Follow the three steps of the proof of @thm:dlgc-cramer-shoup, and treat the que
 :::
 
 ::: exercise exr:dlgc-relations {level=4 source=adleman1979}
-Let $\Psi(x, B)$ be the count of $B$-smooth integers in $[1, x]$. Assume that $\Psi(x, x^{1/u}) = x\, u^{-u(1 + o(1))}$ when $u \to \infty$ and $u < (\ln x)^{1/2}$, that a power $r^k \bmod p$ is smooth with the probability that a uniform integer below $p$ is smooth, that about $\pi(B)$ relations reach full rank, and that a sparse system of $n$ equations is solved with $n^{2 + o(1)}$ operations. Put $B = L_p[1/2, c]$. Show that the relations cost $L_p[1/2, c + 1/(2c)]$ and the linear algebra $L_p[1/2, 2c]$, and that the choice $c = 1/\sqrt{2}$ gives the total $L_p[1/2, \sqrt{2}]$.
+Let $\Psi(x, B)$ be the count of $B$-smooth integers in $[1, x]$. Assume that $\Psi(x, x^{1/u}) = x\, u^{-u(1 + o(1))}$ when $u \to \infty$ and $u < (\ln x)^{1/2}$, that a power $r^k \bmod p$ is smooth with the probability that a uniform integer below $p$ is smooth, that about $\pi(B)$ relations reach full rank, that the test whether one integer below $p$ is $B$-smooth costs $L_p[1/2, o(1)]$ operations, and that a sparse system of $n$ equations is solved with $n^{2 + o(1)}$ operations. Put $B = L_p[1/2, c]$. Show that the relations cost $L_p[1/2, c + 1/(2c)]$ and the linear algebra $L_p[1/2, 2c]$, and that the choice $c = 1/\sqrt{2}$ gives the total $L_p[1/2, \sqrt{2}]$. What do the cost of the relations and the total become if each test is plain trial division by the $\pi(B)$ primes up to $B$?
 :::
 
 ::: exercise exr:dlgc-compute {level=2 compute=true}
