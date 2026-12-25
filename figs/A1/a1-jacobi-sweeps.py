@@ -51,7 +51,8 @@ def history(n, seed):
 H10, H50 = history(10, 10), history(50, 50)
 assert len(H10) == 7 and len(H50) == 8 and H10[-1] == 0 == H50[-1] and min(H10[-2], H50[-2]) > 1e-8
 ALT = ("Two falling curves of log10 of the off-diagonal size against the sweep number, for orders 10 and 50. Both "
-       "fall slowly for two or three sweeps and then drop fast to 1e-16 by sweep 7 to 10.")
+       "fall slowly at first and then drop fast: order 10 is near 1e-6 after 5 sweeps and order 50 near 1e-5 after "
+       "6, and dotted arrows show that the next sweep goes below 1e-8.")
 
 
 @figure("a1-jacobi-sweeps", size=(WIDE, 2.4), aspect="auto", alt=ALT)
