@@ -118,7 +118,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Prime numbers, with two proofs of the theorem: Sections 4.2, 4.4, 4.5 and 4.7 to 4.9.
 - Divergent series: Sections 1.3, 2.2, 2.3, 3.2 to 3.9, 5.2 and 5.8.
 - Integrals with a large parameter: Sections 1.3, 1.7, 5.2 to 5.6, 5.8 and 6.2 to 6.6.
-- Special functions: Sections 1.3, 1.7, 2.2, 2.3, 2.5, 5.2, 5.5, 5.6 and 6.5. Then read Chapters 7, 8 and 9.
+- Special functions: Sections 1.3, 1.7, 2.2, 2.3, 2.5, 5.2, 5.5, 5.6, 6.2, 6.3 and 6.5. Then read Chapters 7, 8 and 9.
 - Transforms: Sections 1.3, 1.7, 1.8, 2.2 to 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 and 8.7. Then read Sections 9.2, 9.3, 10.1 to 10.5, 10.8, 10.9 and 11.2 to 11.8.
 - Approximation: Chapters 12 and 13.
 - The path to N25 Differential and Difference Equations in the Complex Domain: Sections 1.3, 1.7, 5.2 to 5.8, 6.5 and 6.6. Then Sections 7.2 to 7.5, 7.7 and 9.2 to 9.4.

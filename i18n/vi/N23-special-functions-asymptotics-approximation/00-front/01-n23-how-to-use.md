@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N23-special-functions-asymptotics-approximation/00-front/01-n23-how-to-use.md
-source_hash: "14910063"
+source_hash: "8fb8ab27"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Số nguyên tố, với hai chứng minh của định lý: Mục 4.2, 4.4, 4.5 và 4.7 đến 4.9.
 - Chuỗi phân kỳ: Mục 1.3, 2.2, 2.3, 3.2 đến 3.9, 5.2 và 5.8.
 - Tích phân có tham số lớn: Mục 1.3, 1.7, 5.2 đến 5.6, 5.8 và 6.2 đến 6.6.
-- Hàm đặc biệt: Mục 1.3, 1.7, 2.2, 2.3, 2.5, 5.2, 5.5, 5.6 và 6.5. Tiếp theo là Chương 7, 8 và 9.
+- Hàm đặc biệt: Mục 1.3, 1.7, 2.2, 2.3, 2.5, 5.2, 5.5, 5.6, 6.2, 6.3 và 6.5. Tiếp theo là Chương 7, 8 và 9.
 - Các phép biến đổi: Mục 1.3, 1.7, 1.8, 2.2 đến 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 và 8.7. Tiếp theo là Mục 9.2, 9.3, 10.1 đến 10.5, 10.8, 10.9 và 11.2 đến 11.8.
 - Xấp xỉ: Chương 12 và 13.
 - Lộ trình tới N25 Phương trình vi phân và sai phân trong miền phức: Mục 1.3, 1.7, 5.2 đến 5.8, 6.5, 6.6, 7.2 đến 7.5, 7.7 và 9.2 đến 9.4.
