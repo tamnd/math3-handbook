@@ -3200,7 +3200,7 @@ symbols:
         meaning: the Kostant partition function, the number of ways to write gamma as a sum of positive roots, as p(gamma)
       - scope: D7/10-flag-algebras
         meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
-      - scope: P5/01-entropy
+      - scope: P5/01-entropy-chain-rule
         meaning: 'the law of a random variable X, as p(x), and the conditional law of Y given X = x, as p(y \mid x)'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
@@ -5693,7 +5693,7 @@ symbols:
       - scope: T8/06-linear-forms-in-logarithms
         meaning: 'the absolute Weil height e^{h(\alpha)} of an algebraic number \alpha, as H(\alpha), and in one exercise the largest absolute value of a coefficient of a polynomial P, as H(P)'
         concept: absolute-weil-height
-      - scope: P5/01-entropy
+      - scope: P5/01-entropy-chain-rule
         meaning: 'the entropy of a random variable or of a law, in bits, as H(X) or H(p); H(X, Y) is the joint entropy, and H(Y \mid X) is the conditional entropy'
         concept: shannon-entropy
   # D11 Olympiad Combinatorics, Chapter 7
@@ -5862,7 +5862,7 @@ symbols:
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
       - scope: D7/07-sunflowers
         meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
-      - scope: P5/01-entropy
+      - scope: P5/01-entropy-chain-rule
         meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa

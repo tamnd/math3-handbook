@@ -4471,7 +4471,7 @@
   forms:
     en: [Shannon entropies]
     vi: []
-  home: P5/01-entropy/03-entr-entropy
+  home: P5/01-entropy-chain-rule/03-entr-entropy
   prerequisites: [discrete-random-variable]
 - id: bit-of-information
   term:
@@ -4480,7 +4480,7 @@
   forms:
     en: [bits of information]
     vi: []
-  home: P5/01-entropy/03-entr-entropy
+  home: P5/01-entropy-chain-rule/03-entr-entropy
   prerequisites: [shannon-entropy]
 - id: gibbs-inequality-entropy
   term:
@@ -4489,7 +4489,7 @@
   forms:
     en: []
     vi: []
-  home: P5/01-entropy/03-entr-entropy
+  home: P5/01-entropy-chain-rule/03-entr-entropy
   prerequisites: [shannon-entropy]
 - id: joint-entropy
   term:
@@ -4498,7 +4498,7 @@
   forms:
     en: [joint entropies]
     vi: []
-  home: P5/01-entropy/04-entr-chain-rule
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
   prerequisites: [shannon-entropy]
 - id: conditional-entropy-variable
   term:
@@ -4507,7 +4507,7 @@
   forms:
     en: [conditional entropies of random variables]
     vi: []
-  home: P5/01-entropy/04-entr-chain-rule
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
   prerequisites: [shannon-entropy, conditional-probability]
 - id: entropy-chain-rule
   term:
@@ -4516,7 +4516,7 @@
   forms:
     en: []
     vi: []
-  home: P5/01-entropy/04-entr-chain-rule
+  home: P5/01-entropy-chain-rule/04-entr-chain-rule
   prerequisites: [joint-entropy, conditional-entropy-variable]
 - id: grouping-rule-entropy
   term:
@@ -4525,5 +4525,5 @@
   forms:
     en: []
     vi: []
-  home: P5/01-entropy/06-entr-axioms
+  home: P5/01-entropy-chain-rule/06-entr-axioms
   prerequisites: [shannon-entropy]
