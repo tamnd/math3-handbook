@@ -102,4 +102,4 @@ The pilot and the first year: **A1 Linear Algebra**, **A2 Advanced Linear Algebr
 | 8. Research | v5.x, then v6.0.0 | The 137 research volumes, with the Frontiers shelf |
 | S. School track | beside phases 4 to 8 | G24, then the 24 school volumes: high school, then middle school, then elementary |
 
-Each major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader. The roadmap has 302 volumes and about 121,500 pages of budget (roadmap/volumes.md); it is reviewed each year.
+Each major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader. The roadmap has 302 volumes and about 122,500 pages of budget (roadmap/volumes.md); it is reviewed each year.

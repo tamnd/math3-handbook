@@ -96,7 +96,7 @@ The school track starts with phase 4 and runs beside the university track to the
 | 1 | G24 Olympiad Geometry | 1 | 350 | G2 of phase 4 needs it, so it is first; it is a high-level volume for strong students in grades 10 to 12 |
 | 2 | High school: S15 to S24 | 10 | 3,260 | Closest to the university volumes and to the readers that the first releases reach; S24 is the prerequisite of A1 and F1 |
 | 3 | Middle school: S9 to S14 | 6 | 1,640 | Written down from S15: the writers know what high school needs from middle school |
-| 4 | Elementary: S1 to S8 | 8 | 1,540 | Last, because a book for a child of six is the hardest craft of the project: it needs the notes for parents and teachers ([content-format.md](../../content-format.md), `note` blocks), the most figures per page, and testing with children |
+| 4 | Elementary: S1 to S8 | 8 | 1,546 | Last, because a book for a child of six is the hardest craft of the project: it needs the notes for parents and teachers ([content-format.md](../../content-format.md), `note` blocks), the most figures per page, and testing with children |
 
 Inside each level the track follows the reading order: S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, then S9 to S14, then S1 to S8. The school track carries the Lean ties of the hidden facts only ([lean.md](../../lean.md)), so it is light on Lean and heavy on figures and exercises. The second reading of a school level runs when its last volume is written, with a reader who teaches that level.
 
