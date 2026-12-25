@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:mnsr-opening
 1. Ta cần $1 - \sin \frac\theta2 = \frac12$, nên $\theta = 60°$.
-2. Bất đẳng thức tam giác $|a - b| < |a| + |b|$. Nó là chặt, vì $0 < \theta < 180°$, nên hai hướng không ngược nhau.
+2. Bất đẳng thức tam giác $|a - b| < |a| + |b|$. Nó là ngặt, vì $0 < \theta < 180°$, nên hai hướng không ngược nhau.
 3. Khi đó cả hai biên có diện tích vô hạn, và ta không thể so sánh chúng. Ta chỉ so sánh các tập khác nhau trong một tập bị chặn.
 :::
 

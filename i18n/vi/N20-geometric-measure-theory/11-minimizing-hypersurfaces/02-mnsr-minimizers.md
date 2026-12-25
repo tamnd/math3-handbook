@@ -126,5 +126,5 @@ Giới hạn của các tập có chu vi hữu hạn có thể mất chu vi, nh�
 ::: check chk:mnsr-minimizers
 1. Một hình tròn trong mặt phẳng có phải là một tập cực tiểu hóa trong $\mathbb{R}^2$ không? Nó có phải là một tập cực tiểu hóa trong một hình tròn nhỏ quanh một điểm biên của nó không?
 2. Cho $E$ là một tập cực tiểu hóa trong $U$ và $V \subset U$ là mở. Tập $E$ có phải là một tập cực tiểu hóa trong $V$ không?
-3. Chứng minh phần 4 của @thm:mnsr-compactness dùng tính cực tiểu ở đâu? Cho các tập $E_j$ có chu vi hữu hạn với $E_j \to \emptyset$ trong $L^1_{\mathrm{loc}}(\mathbb{R}^2)$ và $0 \in \partial E_j$ với mọi $j$.
+3. Chứng minh phần 4 của @thm:mnsr-compactness dùng tính cực tiểu ở đâu? Hãy đưa ra các tập $E_j$ có chu vi hữu hạn với $E_j \to \emptyset$ trong $L^1_{\mathrm{loc}}(\mathbb{R}^2)$ và $0 \in \partial E_j$ với mọi $j$.
 :::
