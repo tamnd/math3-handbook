@@ -1,7 +1,7 @@
 ---
 title: "Đếm các điểm dàn"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/03-dzet-counting.md
-source_hash: "8d500328"
+source_hash: "cca6084d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một tập như vậy có thể tích theo nghĩa của @sec:geon-minkowski. Đ
 
 Với $t > 0$, cho $tD = \{ tx : x \in D \}$.
 
-::: theorem thm:dzet-lattice-count (Các điểm dàn trong một vật thể lớn)
+::: theorem thm:dzet-lattice-count (Các điểm dàn trong một vật thể lớn) {lean="none: Mathlib có giới hạn, nhưng không có số hạng sai số"}
 Cho $D \subset \mathbb{R}^n$ là một tập bị chặn có biên Lipschitz, và cho $\Lambda$ là một dàn trong $\mathbb{R}^n$. Khi đó có một hằng số $C$ sao cho với mọi số thực $t \geq 1$
 $$ \left\lvert \#(\Lambda \cap tD) - \frac{v(D)}{\operatorname{covol}(\Lambda)}\,t^n \right\rvert \leq C\,t^{n-1} . $$
 :::
@@ -44,9 +44,6 @@ $$ tL\,\frac{\sqrt{n-1}}{k} \leq 2L\sqrt{n-1} = \delta . $$
 Trong một tập có đường kính nhiều nhất là $\delta$, mỗi tọa độ nhận các giá trị trong một khoảng có độ dài $\delta$. Các phần nguyên của những giá trị này là nhiều nhất $\delta + 2$ số nguyên khác nhau. Vậy tập đó gặp nhiều nhất $(\delta + 2)^n$ ô. Do đó
 $$ N_2 - N_1 \leq J \cdot k^{n-1} \cdot (\delta + 2)^n \leq J(\delta + 2)^n\,t^{n-1} , $$
 và $C = J(\delta + 2)^n$ không phụ thuộc vào $t$.
-:::
-
-::: lean thm:dzet-lattice-count
 :::
 
 @fig:dzet-count cho thấy chứng minh. Định lý không có điều kiện nào về vị trí của $0$, và $D$ không nhất thiết lồi. Với $t$ nhỏ, cận có thể sai: nếu $0 \in D$ thì $0 \in tD$ với mọi $t$, nhưng với $n \geq 2$ vế phải tiến tới $0$.

@@ -1,7 +1,7 @@
 ---
 title: "Các họ đóng với phép hợp"
 source: content/D7-extremal-combinatorics/07-sunflowers/08-sunf-union-closed.md
-source_hash: "01d7ca0e"
+source_hash: "356b6a5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,7 +124,7 @@ Với các họ vô hạn thì không có tỉ phần, và ta có thể thử t�
 
 Hằng số $\psi$ là giới hạn của chứng minh này. Lý do là chứng minh cũng dùng được cho các họ chỉ gần như đóng với phép hợp, và với chúng $\psi$ là giá trị thật. Z. Chase và S. Lovett làm cho điều này trở nên chính xác [@chaselovett2022]. Có những họ gồm các tập con của $[n]$ mà hầu hết các cặp $A, B$ có $A \cup B$ thuộc họ, và mọi tần số đều gần $\psi$ (@exr:sunf-nearly-closed). Vậy một hằng số tốt hơn cần một lập luận không dùng được cho các họ này.
 
-Các thành viên $A$ và $B$ không nhất thiết phải độc lập. W. Sawin chứng minh rằng một sự phụ thuộc thích hợp cho một hằng số lớn hơn $\psi$ một chút, và L. Yu tính một hằng số như vậy, khoảng $0.38234$ [@yu2023]. Bước từ đó đến $\frac 12$ còn mở.
+Các thành viên $A$ và $B$ không nhất thiết phải độc lập. W. Sawin chứng minh rằng một sự phụ thuộc thích hợp cho một hằng số lớn hơn $\psi$ một chút, và L. Yu tính một hằng số như vậy, khoảng $0.38234$ [@yu2023]. Một bản thảo của S. Costa và A. Sadhu, ngày 1 tháng 10 năm 2026, tuyên bố đạt được hằng số $0.38288$ [@costasadhu2026]. Bản thảo này chưa được bình duyệt, và chương này không dùng kết quả đó. Bước từ đó đến $\frac 12$ còn mở.
 
 ::: check chk:sunf-union-closed
 1. Họ $\mathcal{F}$ có các thành viên $\{1, 2\}$, $\{3, 4\}$ và $\{1, 2, 3, 4\}$. Họ này có đóng với phép hợp không? Tìm mọi tần số.

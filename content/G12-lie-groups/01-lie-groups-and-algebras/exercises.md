@@ -91,3 +91,6 @@ example {n : Type*} [Fintype n] [DecidableEq n] (g : (Matrix n n ℝ)ˣ)
   sorry
 ```
 :::
+
+::: lean exr:gliea-lean
+:::

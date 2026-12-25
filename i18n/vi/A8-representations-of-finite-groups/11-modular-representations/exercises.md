@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/11-modular-representations/exercises.md
-source_hash: "3456e169"
+source_hash: "ef807b55"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,4 +99,7 @@ example (p : ℕ) [Fact p.Prime] (x y : ZMod p) : (x + y) ^ p = x ^ p + y ^ p :=
 example (p : ℕ) : (p : ZMod p) = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:modr-frobenius-lean
 :::

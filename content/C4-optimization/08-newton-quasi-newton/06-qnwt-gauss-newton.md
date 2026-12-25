@@ -19,7 +19,7 @@ The matrix $J_k^{\mathsf T} J_k$ is positive definite (@thm:ata-invertible) even
 
 ## Local convergence
 
-::: theorem thm:qnwt-gauss-newton (Local convergence of Gauss-Newton)
+::: theorem thm:qnwt-gauss-newton (Local convergence of Gauss-Newton) {lean="none: Mathlib has no convergence results for the Gauss Newton method"}
 Let $r$ be continuously differentiable on an open set that contains a closed ball $B$ about $x^*$, and let $J(x^*)^{\mathsf T} r(x^*) = 0$. Suppose that for all $x, y \in B$
 $$ J(x)^{\mathsf T} J(x) \succeq s^2 I , \quad \lVert J(x) - J(y) \rVert \le L \lVert x - y \rVert , \quad \lVert J(x) \rVert \le \beta , \quad \lVert (J(x) - J(x^*))^{\mathsf T} r(x^*) \rVert \le \nu \lVert x - x^* \rVert , $$
 with $s > 0$ and $\nu < s^2$. Then for $x \in B$ the Gauss-Newton point $x_+ = x + d$ satisfies
@@ -54,7 +54,7 @@ Gauss-Newton fits a circle to 14 points with noise. The dashed circle is the sta
 
 Far from $x^*$, or when $J_k$ is close to rank deficient, the Gauss-Newton step can be far too long. Levenberg [@levenberg1944] and Marquardt [@marquardt1963] added a multiple of the identity to $J_k^{\mathsf T} J_k$.
 
-::: proposition prop:qnwt-levenberg-marquardt (The Levenberg-Marquardt step)
+::: proposition prop:qnwt-levenberg-marquardt (The Levenberg-Marquardt step) {lean="none: the properties of the damped step need long matrix algebra that Mathlib does not have"}
 Let $J \in \mathbb{R}^{N \times n}$ and $r \in \mathbb{R}^N$ with $J^{\mathsf T} r \ne 0$. For $\lambda > 0$ put
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
 1. $d(\lambda)$ is the unique minimizer of $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$.
@@ -75,7 +75,7 @@ Each term of the sum decreases in $\lambda$, strictly when $c_i \ne 0$. As $\lam
 
 By (2), $d(\lambda)$ is the trust region step of @sec:qnwt-modified for the model $\frac12 \lVert J d + r \rVert^2$ with the radius $\lVert d(\lambda) \rVert$. The method controls $\lambda$ in place of the radius. By (3), a large $\lambda$ gives a short step close to the gradient step $-\nabla f / \lambda$, and a small $\lambda$ gives the Gauss-Newton step. The **Levenberg-Marquardt method** takes the steps @eq:qnwt-lm. It decreases $\lambda_k$ after a step that lowers $f$, and it increases $\lambda_k$ and tries again after a step that does not.
 
-::: algorithm alg:qnwt-gauss-newton (Levenberg-Marquardt, with Gauss-Newton for $\lambda_0 = 0$)
+::: algorithm alg:qnwt-gauss-newton (Levenberg-Marquardt, with Gauss-Newton for $\lambda_0 = 0$) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $r$ and $J$, a start $x_0$, the parameter $\lambda_0 \ge 0$ and a count of steps $n$.
 1. set $x = x_0$ and $\lambda = \lambda_0$
 2. for $k = 0, 1, \dots, n - 1$:

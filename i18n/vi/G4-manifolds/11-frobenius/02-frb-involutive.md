@@ -1,7 +1,7 @@
 ---
 title: Phân bố đối hợp
 source: content/G4-manifolds/11-frobenius/02-frb-involutive.md
-source_hash: "acb19637"
+source_hash: "3d27a715"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ Các mặt phẳng nằm ngang có khung $\partial/\partial x$, $\partial/\parti
 Cho $\mathcal{D}$ là một phân bố trên $M$. Một **đa tạp tích phân** của $\mathcal{D}$ là một đa tạp con dìm $S \subseteq M$ (@def:sie-immersed-submanifold) với $T_pS = \mathcal{D}_p$ tại mỗi $p \in S$.
 :::
 
+::: lean def:frb-integral-manifold
+:::
+
 Ở đây $T_pS$ là ảnh của không gian tiếp xúc của $S$ qua vi phân của phép bao hàm. Các mặt phẳng $z = c$ là các đa tạp tích phân của $\ker dz$, và các mặt cầu tâm $0$ là các đa tạp tích phân của các mặt phẳng $p^\perp$. Với một trường đường thẳng, ảnh của các đường cong tích phân của một khung địa phương là các đa tạp tích phân.
 
 ::: definition def:frb-integrable (Phân bố khả tích)
 Một phân bố $\mathcal{D}$ trên $M$ là một **phân bố khả tích** khi mỗi điểm của $M$ nằm trên một đa tạp tích phân của $\mathcal{D}$.
 :::
 
+::: lean def:frb-integrable
+:::
+
 ::: definition def:frb-involutive (Phân bố đối hợp)
 Một phân bố $\mathcal{D}$ trên $M$ là **đối hợp** khi với mỗi tập mở $U$ và hai trường bất kỳ $X$, $Y$ nằm trong $\mathcal{D}$ trên $U$, móc $[X, Y]$ nằm trong $\mathcal{D}$ trên $U$.
+:::
+
+::: lean def:frb-involutive
 :::
 
 Chỉ cần kiểm tra một khung địa phương $X_1, \dots, X_k$ gần mỗi điểm. Mỗi trường nằm trong $\mathcal{D}$ có dạng $\sum_i f^i X_i$ gần điểm đó. Theo phần 3 của @thm:vff-bracket-jacobi,

@@ -12,6 +12,9 @@ $$ \delta = \prod_{1 \leq i < j \leq n} (\alpha_i - \alpha_j) . $$
 The **discriminant of a polynomial** $f$ is $\Delta(f) = a^{2n-2}\delta^2$. We write $\Delta$ when $f$ is clear.
 :::
 
+::: lean def:cgal-discriminant
+:::
+
 The discriminant is 0 exactly when two roots coincide, that is, when $f$ is not separable. A permutation of the roots changes at most the sign of $\delta$, so $\delta^2$ is a symmetric polynomial in the roots. By @cor:splf-symmetric-roots it is a polynomial in the coefficients of $f/a$, and so $\Delta(f)$ lies in $K$. The factor $a^{2n-2}$ makes $\Delta(f)$ a polynomial with integer coefficients in the coefficients of $f$. For $n = 2$ it is $b^2 - 4ac$, by the computation above.
 
 ## Computing the discriminant
@@ -31,6 +34,9 @@ $$ \prod_i f'(\alpha_i) = (-1)^{n(n-1)/2} a^n \delta^2 , $$
 and multiplying by $a^{n-2}$ gives the first formula. By @def:splf-resultant, $\operatorname{Res}(f, f') = a^{n-1}\prod_i f'(\alpha_i)$, since $f'$ has degree $n - 1$ in characteristic 0. This gives the second formula.
 
 For $x^3 + px + q$, @thm:kumm-cubic, part 2, computed $\delta^2 = -4p^3 - 27q^2$. For a general cubic, divide by $a$ and substitute $x = y - b/(3a)$. The shift does not change the differences of the roots, and the result is $y^3 + py + q$ with $p = (3ac - b^2)/(3a^2)$ and $q = (2b^3 - 9abc + 27a^2d)/(27a^3)$. Then $\Delta = a^4(-4p^3 - 27q^2)$, and expanding gives the formula.
+:::
+
+::: lean prop:cgal-cubic-formula
 :::
 
 The resultant is the determinant of the Sylvester matrix (@exr:splf-sylvester), so the second formula computes $\Delta$ by exact arithmetic, without the roots. This is how the package `galoisgroup` does it, with the function `Resultant` of the package `symmetric` of Chapter 2.
@@ -90,6 +96,9 @@ Let $K$ have characteristic 0, and let $f \in K[x]$ be separable of degree $n \g
 1. Apply $\sigma$ to the product: $\sigma(\delta) = \prod_{i < j}(\alpha_{\sigma(i)} - \alpha_{\sigma(j)})$. Each unordered pair of roots occurs once in it, in the order of $\delta$ when $\sigma(i) < \sigma(j)$ and in the other order when $\sigma(i) > \sigma(j)$. The second case is an inversion of the list $\sigma(1), \dots, \sigma(n)$, and it costs a factor $-1$. So $\sigma(\delta) = (-1)^{N(\sigma)}\delta$, where $N(\sigma)$ is the number of inversions, and this is $\operatorname{sgn}(\sigma)\,\delta$ by @def:permutation-sign.
 2. The roots are distinct, so $\delta \neq 0$, and $\delta \neq -\delta$ in characteristic 0. By part 1, $\sigma$ fixes $\delta$ exactly when $\sigma$ is even. The fixed field of $G$ is $K$ (@thm:ftgt-galois-equiv), so $\delta \in K$ exactly when $G \subseteq A_n$. Since $a \in K^\times$, $\Delta = a^{2n-2}\delta^2$ is a square in $K$ exactly when $\delta^2$ is, and the square roots of $\delta^2$ in $L$ are $\pm\delta$. So $\Delta$ is a square in $K$ exactly when $\delta \in K$.
 3. By part 1 the subgroup of $G$ that fixes $\delta$ is $G \cap A_n$. By the fundamental theorem (@thm:ftgt-fundamental) its fixed field is the field $K(\delta)$, and $K(\delta) = K(a^{n-1}\delta) = K(\sqrt\Delta)$.
+:::
+
+::: lean thm:cgal-discriminant-square
 :::
 
 So the subgroup $G \cap A_n$ has index 1 or 2 in $G$, and its fixed field is $K$ or the quadratic field $K(\sqrt\Delta)$. For the cubics of @ex:cgal-cubic-discriminants, the group of $x^3 - 3x + 1$ lies in $A_3$, and the group of $x^3 - 2$ does not. @sec:cgal-cubics finishes both.

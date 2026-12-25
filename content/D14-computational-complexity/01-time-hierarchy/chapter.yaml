@@ -1,0 +1,5 @@
+title: Turing machines, time and the hierarchy theorems
+budget: 32
+concepts: [multitape-time-class, linear-speedup-theorem, time-constructible-function, oblivious-turing-machine, time-hierarchy-theorem, complexity-class-exp, ntime-class, gap-theorem-complexity, padding-argument]
+figures: [d14-tihi-palindromes, d14-tihi-speedup, d14-tihi-oblivious, d14-tihi-zones, d14-tihi-zone-times, d14-tihi-diagonal, d14-tihi-lazy, d14-tihi-gap, d14-tihi-classes]
+sources: [arora2009, sipser2013, hartmanis1965, hennie1965, henniestearns1966, blum1967, hartmanis1968, borodin1972, cook1973a, seiferas1978, zak1983, paul1983, fortnowsanthanam2011]

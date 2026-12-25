@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm abel"
 source: content/G12-lie-groups/02-exponential-map/02-gexp-abelian.md
-source_hash: "74984dc6"
+source_hash: "ddaad7a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trước hết giả sử rằng các móc bằng không. Hai sự kiện của Chương 1 được dùng trong cả chương (@thm:gliea-ad, @eq:gliea-ad-exp). Với $g \in G$ và $X \in \mathfrak{g}$, ta có $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$, và
 $$ \operatorname{Ad}(\exp X) = e^{\operatorname{ad} X} , \qquad \operatorname{ad} X(Y) = [X, Y] . $$ {#eq:gexp-ad}
 
-::: lemma lem:gexp-commuting (Các phần tử giao hoán)
+::: lemma lem:gexp-commuting (Các phần tử giao hoán) {lean="none: Mathlib chỉ có ánh xạ mũ cho các ma trận và các đại số định chuẩn, không có cho một nhóm Lie"}
 Cho $X, Y \in \mathfrak{g}$ với $[X, Y] = 0$. Khi đó $\exp X \exp Y = \exp(X + Y) = \exp Y \exp X$.
 :::
 
@@ -33,6 +33,9 @@ Ta dùng quy nạp theo số chiều $n$ của không gian Euclid. Nếu $\Gamma
 *Nhóm $p(\Gamma)$ rời rạc trong $W$.* Cho $\gamma \in \Gamma$ với $p(\gamma) \ne 0$. Trừ khỏi $\gamma$ một bội $m v_1$ với $m \in \mathbb{Z}$, sao cho phần của $\gamma$ dọc theo $v_1$ có độ dài nhiều nhất là $\frac{1}{2} |v_1|$. Điều này không đổi $p(\gamma)$, và $\gamma$ vẫn khác $0$. Vì $v_1$ là một vectơ ngắn nhất, $|v_1|^2 \le |\gamma|^2 \le |p(\gamma)|^2 + \frac{1}{4} |v_1|^2$. Vậy $|p(\gamma)| \ge \frac{\sqrt{3}}{2} |v_1|$.
 
 *Một cơ sở.* Theo quy nạp có $v_2, \dots, v_k \in \Gamma$ sao cho $p(v_2), \dots, p(v_k)$ độc lập và sinh ra $p(\Gamma)$ trên $\mathbb{Z}$. Khi đó $v_1, \dots, v_k$ độc lập. Với $\gamma \in \Gamma$ có các số nguyên $m_i$ với $p(\gamma) = \sum_{i \ge 2} m_i p(v_i)$, nên $\delta = \gamma - \sum_{i \ge 2} m_i v_i$ nằm trong $\Gamma \cap \mathbb{R} v_1$. Trừ đi một bội $m_1 v_1$ của $v_1$, sao cho còn lại một vectơ có độ dài nhiều nhất là $\frac{1}{2} |v_1|$. Nó nằm trong $\Gamma$, nên nó bằng $0$. Vậy $\gamma = \sum_{i \ge 1} m_i v_i$.
+:::
+
+::: lean lem:gexp-discrete
 :::
 
 @fig:gexp-discrete cho thấy bước đi từ $v_1$ đến $v_2$. Bổ đề cần giả thiết $\Gamma$ rời rạc. Nhóm con $\mathbb{Z} + \mathbb{Z}\sqrt{2}$ của $\mathbb{R}$ chứa $(\sqrt{2} - 1)^m$ với mỗi $m \ge 1$, và các phần tử này tiến đến $0$. A4 chứng minh rằng mỗi nhóm con của $\mathbb{Z}^n$ tự do với hạng nhiều nhất là $n$ (@thm:snf-submodule-free). Ở đây $\Gamma$ không được cho bên trong một nhóm $\mathbb{Z}^n$.

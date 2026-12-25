@@ -24,6 +24,9 @@ Let $T$ be the group of the diagonal matrices in $U(n)$. Then $i\mathfrak{t}$ co
 An element $t$ of a torus $T$ is a **topological generator** of $T$ if the set of its powers $t^n$, $n \in \mathbb{Z}$, is dense in $T$.
 :::
 
+::: lean def:mtor-generator
+:::
+
 ::: theorem thm:mtor-kronecker (Kronecker's theorem) {lean="none: Mathlib has no Kronecker theorem for tori"}
 Let $T$ be a torus of dimension $r$, and let $t = \exp(2\pi i\sum_j x_jH_j)$ with $x \in \mathbb{R}^r$.
 
@@ -55,6 +58,9 @@ Let $G$ be a compact Lie group. A torus in $G$ is a closed subgroup of $G$ that 
 
 ::: definition def:mtor-maximal-torus (Maximal torus)
 A **maximal torus of a compact group** $G$ is a torus $T \subseteq G$ such that no torus in $G$ contains $T$ except $T$.
+:::
+
+::: lean def:mtor-maximal-torus
 :::
 
 ::: proposition prop:mtor-maximal (Maximal tori and maximal abelian subalgebras) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}

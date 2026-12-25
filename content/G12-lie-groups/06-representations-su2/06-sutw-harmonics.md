@@ -8,6 +8,9 @@ $SO(3)$ acts on the functions on $\mathbb{R}^3$ and on the unit sphere $S^2$ by 
 A **harmonic polynomial** of degree $l$ is a homogeneous polynomial $p \in \mathcal{P}_l$ with $Lp = 0$. The space of these is $\mathcal{H}_l$.
 :::
 
+::: lean def:sutw-harmonic-polynomial
+:::
+
 The space $\mathcal{H}_l$ is invariant. All constants and all linear functions are harmonic. A quadratic form is harmonic if its matrix has trace $0$, and a basis of $\mathcal{H}_2$ is $xy$, $yz$, $xz$, $x^2 - y^2$, $2z^2 - x^2 - y^2$ (@fig:sutw-harmonics).
 
 ::: figure fig:sutw-harmonics {fig=g12-sutw-harmonics width=1.0}

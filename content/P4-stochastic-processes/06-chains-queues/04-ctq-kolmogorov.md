@@ -85,9 +85,6 @@ $$ \frac{d}{dt} u_t = -\theta u_t + \theta \sum_{n=1}^{\infty} e^{-\theta t} \fr
 Bounded rates exclude explosion by @prop:ctq-nonexplosion. So $u_t = P_t$ by @prop:ctq-uniqueness.
 :::
 
-::: lean prop:ctq-uniformization
-:::
-
 The chain in discrete time with the matrix $K$ is the **uniformized chain**. If $N$ is an independent Poisson process of rate $\theta$, then this chain after $N_t$ steps has the law of $X_t$. The formula is also good for computing: the terms are nonnegative, so nothing cancels. If we stop the sum after $n$ terms, the error in each row is at most the probability of $n$ or more rings.
 
 ::: example ex:ctq-transient (The first hour of the help desk)

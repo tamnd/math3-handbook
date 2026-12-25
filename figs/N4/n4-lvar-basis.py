@@ -56,8 +56,8 @@ assert all(p[1] != q[1] for p, q in zip(ALL, ALL[1:]))
 
 ALT = ("Three curves over t from minus 8 to 2. For negative t the solid curve Ai and the dashed curve Bi oscillate "
        "with small amplitude and zeros that alternate and come closer toward the left. For positive t the solid "
-       "curve decays toward 0 and the dashed curve rises steeply. A dotted curve starts at height 1 at t = 0 and "
-       "also rises.")
+       "curve decays toward 0 and the dashed curve rises steeply. A dotted curve passes through height 1 at t = 0; "
+       "to the right it also rises, to the left it oscillates with a larger amplitude.")
 H_IN = 2.3
 YT = 2.0
 

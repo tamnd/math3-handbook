@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.64pt" height="77.32pt" viewBox="0 0 362.64 77.32">
 <!-- figure f9-cnch-triangles from figs/F9/f9-cnch-triangles.py, function triangles; fig:cnch-triangles -->
-<metadata id="m3-figure">{"name": "f9-cnch-triangles", "source": "figs/F9/f9-cnch-triangles.py", "function": "triangles", "labels": ["fig:cnch-triangles"], "sha256": "74e6c15c3c36e7b433da10810d8df58d6eb50f274424cc7d5e0f40054d6f6721", "alt": "Two drawings of points and edges. Left, a triangle and a square with separate points, seven edges in all. One edge of the triangle and two opposite edges of the square are thick, and these three edges have no common point. Right, two separate triangles, six edges in all, none of them thick."}</metadata>
+<metadata id="m3-figure">{"name": "f9-cnch-triangles", "source": "figs/F9/f9-cnch-triangles.py", "function": "triangles", "labels": ["fig:cnch-triangles"], "sha256": "43ac354f925a2a59bc7d609e8fc22cc121d259f4a98e42ddad43e97396094e59", "alt": "Two drawings of points and edges. Left, a triangle and a square with separate points, seven edges in all. One edge of the triangle and two opposite edges of the square are thick, and no two of these three edges have a common point. Right, two separate triangles, six edges in all, none of them thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

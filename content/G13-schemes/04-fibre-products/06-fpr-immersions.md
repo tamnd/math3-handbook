@@ -16,6 +16,9 @@ Let $i : Z \to X$ be a morphism of schemes.
 A **closed subscheme** of $X$ is a closed immersion $i : Z \to X$. Two closed immersions $i$ and $i'$ give the same closed subscheme if $i' = i \circ u$ for an isomorphism $u$.
 :::
 
+::: lean def:fpr-immersions
+:::
+
 A homomorphism of sheaves is surjective when it is surjective on all stalks. Let $i : Z \to i(Z)$ be a homeomorphism onto a closed set. The stalk of $i_*\mathcal{O}_Z$ at $x = i(z)$ is $\mathcal{O}_{Z, z}$, and at a point outside of $i(Z)$ it is $0$. So the third part of condition 2 says that $\mathcal{O}_{X, i(z)} \to \mathcal{O}_{Z, z}$ is surjective for each $z \in Z$. In particular $z$ and $i(z)$ have the same residue field.
 
 The conditions of an open or closed immersion can be tested on the members of an open cover of $X$. If $X = \bigcup_j U_j$ and each $i^{-1}(U_j) \to U_j$ is a closed immersion, then so is $i$. This is true because "closed", "homeomorphism onto the image" and the condition on the stalks are local on $X$.
@@ -80,6 +83,9 @@ The restriction $i^{-1}(U) \to U$ is a closed immersion, and @thm:fpr-closed-aff
 3. Let $V \to Z$ be an open immersion and $Z \to X$ a closed immersion. Since $Z$ has the topology of a subset of $X$, there is an open set $O \subseteq X$ with $V = Z \cap O$. Then $V \to O$ is the base change of $Z \to X$ to $O$, so it is a closed immersion. It is followed by the open immersion $O \to X$.
 
 *Part 2, composition of immersions.* Let $Y \to V \to Z \to U \to X$ be closed, open, closed and open. By part 3 we can replace $V \to Z \to U$ by $V \to O \to U$, closed and then open. Now $Y \to V \to O$ is a closed immersion and $O \to U \to X$ is an open immersion.
+:::
+
+::: lean prop:fpr-immersions
 :::
 
 The order in the definition of an immersion matters. By part 3 the other order gives immersions too. But not each immersion is an open immersion followed by a closed one. The Stacks project has a counterexample, with a $Z$ that is not reduced in a scheme $X$ that is not Noetherian [@stacksproject2026, Tag 01QW]. In @sec:fpr-reduced we see that the two orders agree when $Z$ is reduced.

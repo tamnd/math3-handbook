@@ -20,6 +20,9 @@ For a commutative ring the Artin-Wedderburn theorem says less, and it is easier 
 3. Let $f = c \, p_1 \cdots p_m$ with distinct $p_i$. The ideals $(p_i)$ are pairwise coprime, since a common factor of $p_i$ and $p_j$ would be a unit. By @thm:rcrt-crt, $k[x]/(f) \cong \prod k[x]/(p_i)$, a product of fields, which is semisimple by @prop:ssm-matrix-ring. If $p^2$ divides $f$ for some $p$ of degree at least $1$, let $g = f/p$. Then $g \notin (f)$ and $g^2 = f \cdot (f/p^2) \in (f)$. So the class of $g$ is a nonzero nilpotent element, and the ideal it generates is nilpotent. By the converse in @thm:artw-no-nilpotent, $k[x]/(f)$ is not semisimple.
 :::
 
+::: lean thm:artw-commutative
+:::
+
 Part 3 gives quick examples. Over $\mathbb{Q}$, $x^3 - x = x(x - 1)(x + 1)$, so $\mathbb{Q}[x]/(x^3 - x) \cong \mathbb{Q}^3$. Over $\mathbb{R}$, $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$, so $\mathbb{R}[x]/(x^4 - 1) \cong \mathbb{R} \times \mathbb{R} \times \mathbb{C}$, which is $\mathbb{R}[C_4]$. Over $\mathbb{F}_2$, $x^3 + 1 = (x + 1)(x^2 + x + 1)$, so $\mathbb{F}_2[x]/(x^3 + 1) \cong \mathbb{F}_2 \times \mathbb{F}_4$. The ring $\mathbb{Z}/12$ is Artinian, and it is not a product of fields, since $6^2 = 36 \equiv 0$. The same proof as in part 3 works over $\mathbb{Z}$: since $2^2$ divides $12$, the class of $12/2 = 6$ is a nonzero nilpotent element.
 
 In characteristic $p$ the polynomial $x^p - 1 = (x - 1)^p$ has a square factor. The ring $\mathbb{F}_p[C_p] \cong \mathbb{F}_p[x]/((x - 1)^p)$ has the nonzero nilpotent element $x - 1$, so it is not semisimple. This is the case $\operatorname{char} k \mid n$ of @thm:ssm-cyclic-group.

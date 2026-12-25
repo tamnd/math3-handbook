@@ -12,6 +12,9 @@ where $S_n(x, y)$ is the value of $S_n$ for $X_i = x_i$ and $Y_i = y_i$, and in 
 The element $w_n(x) = w_n(x_0, \dots, x_n) \in A$ is the $n$-th **ghost component** of $x$. The map $w: W(A) \to A^{\mathbb{N}}$ with $w(x) = (w_0(x), w_1(x), \ldots)$ is the *ghost map*.
 :::
 
+::: lean def:lwit-witt-vector
+:::
+
 The polynomials were made so that
 $$ w_n(x + y) = w_n(x) + w_n(y) , \qquad w_n(xy) = w_n(x)w_n(y) , \qquad w_n(-x) = -w_n(x) $$ {#eq:lwit-ghost-rules}
 for all $x, y \in W(A)$ and all $n$. Also $w_n(0) = 0$ and $w_n(1) = 1$. In $A^{\mathbb{N}}$ we add and multiply in each place separately. So the sum can be formed in two ways, and @fig:lwit-ghost shows both for $A = \mathbb{Z}$.
@@ -40,6 +43,9 @@ The plan is to prove the ring laws first where the ghost map is injective, and t
 *Part 2.* We saw before the theorem that $W(h)$ respects the operations. The two rules for composites follow from the definition of $W(h)$.
 :::
 
+::: lean thm:lwit-ring
+:::
+
 Part 2 says that $W$ is a *functor*: a rule for rings that also has a value for each homomorphism and respects composites. This is more than a formal remark. It is the tool of the proof, and we use it again in each of the next three sections. An identity between Witt vectors whose components are given by universal polynomials holds for all rings if it holds for polynomial rings over $\mathbb{Z}$. There we may compute with ghost components.
 
 ::: remark rem:lwit-one-structure (There is no choice)
@@ -56,6 +62,9 @@ The components with index less than $n$ of $x + y$ and of $xy$ depend only on th
 
 ::: definition def:lwit-truncated (Truncated Witt vectors)
 A **truncated Witt vector** of length $n \geq 1$ over $A$ is an element $(x_0, \dots, x_{n - 1})$ of $A^n$. With the operations given by $S_i, P_i, I_i$ for $i < n$ they form the ring $W_n(A)$.
+:::
+
+::: lean def:lwit-truncated
 :::
 
 The map $W(A) \to W_n(A)$ that forgets the components $x_n, x_{n + 1}, \ldots$ is a surjective ring homomorphism, and this also proves the ring laws in $W_n(A)$. We have $W_1(A) = A$. A Witt vector is the same thing as a sequence of truncated vectors that fit together, so $W(A)$ is the [[inverse-limit|inverse limit]] of the rings $W_n(A)$.

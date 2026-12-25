@@ -12,6 +12,9 @@ Let $L/K$ be an extension. An element $\gamma \in L$ with $L = K(\gamma)$ is a *
 Every finite separable extension $L/K$ has a primitive element. More precisely, let $L = K(\alpha, \beta)$ be finite with $\beta$ separable over $K$, and let $K$ be infinite. Then $L = K(\alpha + c\beta)$ for all but finitely many $c \in K$.
 :::
 
+::: lean thm:sepn-primitive-element
+:::
+
 This is the **primitive element theorem**. Only $\beta$ needs to be separable in the second part; $\alpha$ can be any algebraic element.
 
 ::: proof

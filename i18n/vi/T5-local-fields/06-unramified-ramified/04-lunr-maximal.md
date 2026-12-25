@@ -1,14 +1,14 @@
 ---
 title: "Mở rộng không phân nhánh cực đại"
 source: content/T5-local-fields/06-unramified-ramified/04-lunr-maximal.md
-source_hash: "62e0e026"
+source_hash: "8ae855e0"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta có thể đặt mọi mở rộng không phân nhánh của $K$ vào một trường không? Để làm điều này, ta cần biết rằng trường hợp thành của các mở rộng không phân nhánh là không phân nhánh.
 
-::: proposition prop:lunr-composite (Tháp mở rộng và trường hợp thành)
+::: proposition prop:lunr-composite (Tháp mở rộng và trường hợp thành) {lean="none: thư viện này chưa phát biểu các phần về hợp của hai mở rộng"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc, và giả sử mọi trường dưới đây đều là mở rộng hữu hạn của $K$ trong $\bar K$.
 
 1. Cho $K \subseteq L \subseteq M$. Khi đó $M/K$ không phân nhánh khi và chỉ khi $L/K$ và $M/L$ đều không phân nhánh.

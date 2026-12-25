@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.93pt" height="146.69pt" viewBox="0 0 223.93 146.69">
 <!-- figure n2-torus from figs/N2/n2-torus.py, function torus; fig:surf-torus -->
-<metadata id="m3-figure">{"name": "n2-torus", "source": "figs/N2/n2-torus.py", "function": "torus", "labels": ["fig:surf-torus"], "sha256": "ee6abe7a2db2d1c024b8a324bad4b78e95e0a6b55b8ad4d37434d019e1f431ee", "alt": "A shaded ring, a torus, seen from above at an angle, with the hole in the middle. A horizontal circle in colour runs around the outer edge of the ring. A small circle in colour goes once around the tube on the front left of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "n2-torus", "source": "figs/N2/n2-torus.py", "function": "torus", "labels": ["fig:surf-torus"], "sha256": "c254d9ed9c6763882020f4b8c61618f9413adb2346de7eccf67325eded95fbb6", "alt": "A shaded ring, a torus, seen from above at an angle, with the hole in the middle. A horizontal circle in colour runs around the outer edge of the ring. A small circle in colour goes once around the tube on the front right of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

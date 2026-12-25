@@ -99,6 +99,9 @@ example (A : Type*) [CommRing A] (u : Aˣ) :
 ```
 :::
 
+::: lean exr:fop-lean
+:::
+
 ## Talk about it
 
 1. "A scheme is what it does to rings." What do you gain with this sentence, and what do you see better in the space with its sheaf?

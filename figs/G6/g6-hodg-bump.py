@@ -56,9 +56,9 @@ for w in (0.05 + 0.03j, -0.04 + 0.06j):
 XS = np.linspace(-0.5, 0.5, 241)
 Z = XS + 1j * Y
 
-ALT = ("Three graphs over the same interval. (a) A curve with a low and a high peak on the two sides of p, equal to 0 "
-       "near both ends. (b) A smooth wave of small height. (c) The difference: "
-       "the same two peaks, and then a smooth descent to 0 at the ends.")
+ALT = ("Three graphs over the same interval. (a) A curve with a deep valley on the left of 0 and an equally high "
+       "peak on the right, equal to 0 near both ends. (b) A smooth wave of small height. (c) The difference: almost "
+       "the same valley and peak, and then a smooth return to 0 at the ends.")
 
 
 @figure("g6-hodg-bump", size=(FULL * 0.95, 1.7), panels=3, aspect="auto", alt=ALT)

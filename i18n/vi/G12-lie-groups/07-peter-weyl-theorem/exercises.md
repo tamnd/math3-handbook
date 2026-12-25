@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/07-peter-weyl-theorem/exercises.md
-source_hash: "b0d21239"
+source_hash: "c8020cfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,4 +90,7 @@ Cho mỗi phép xoay có góc $60^\circ$. Tính $12$ nhân tử $r_l$ đầu ti�
 
 ::: exercise exr:pewe-lean {level=1 lean=true}
 Cho $G$ là một nhóm hữu hạn với một biểu diễn $\rho$ trên một không gian phức $V$ mà trong đó chỉ $0$ được mọi $g$ giữ cố định. Chứng minh trong Lean rằng $\sum_g f(\rho(g)v) = 0$ với mỗi dạng tuyến tính $f$ và mỗi $v \in V$.
+:::
+
+::: lean exr:pewe-lean
 :::

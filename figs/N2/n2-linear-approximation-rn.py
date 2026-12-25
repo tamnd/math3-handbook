@@ -33,10 +33,10 @@ ALL = np.linspace(0, 2 * math.pi, 721)
 TOP = [max(err(r, t) for t in ALL) for r in R]
 assert abs(max(err(1e-4, t) for t in ALL) / 1e-4 - 0.5) < 1e-3
 assert all(TOP[i] < TOP[i + 1] for i in range(len(R) - 1))
-ALT = ("A graph with r from 0 to 0.5 on the horizontal axis and the relative error on the vertical axis. Twelve thin "
-       "curves start at 0 at the origin and grow with r, some faster than others. A thick curve above all of them is "
-       "the largest error over all directions; it also starts at 0 and grows about like r/2, up to about 0.3 at "
-       "r = 0.5.")
+ALT = ("A graph with r from 0 to 0.5 on the horizontal axis and the relative error on the vertical axis. Several "
+       "thin curves, one for each direction, start at 0 at the origin and grow with r, some faster than others. A "
+       "thick curve above all of them is the largest error over all directions; it also starts at 0 and grows about "
+       "like r/2, up to about 0.3 at r = 0.5.")
 
 
 @figure("n2-linear-approximation-rn", size=(WIDE, 2.3), aspect="auto", alt=ALT)

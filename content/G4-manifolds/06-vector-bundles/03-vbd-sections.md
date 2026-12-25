@@ -8,10 +8,16 @@ A vector field on $M$ chooses a tangent vector at each point (@def:vff-vector-fi
 Let $\pi \colon E \to M$ be a vector bundle. A **section of a bundle** $E$ is a map $s \colon M \to E$ with $\pi \circ s = \mathrm{id}_M$, so that $s(p) \in E_p$ for each $p$. It is a smooth section when $s$ is smooth. A section over an open set $U$ is a section of the bundle $\pi^{-1}(U) \to U$, a local section. The smooth sections of $E$ form a vector space $\Gamma(E)$, with the operations in each fibre, and we may multiply them by smooth functions: $(fs)(p) = f(p) s(p)$.
 :::
 
+::: lean def:vbd-section
+:::
+
 Each bundle has the zero section $p \mapsto 0_p$, the zero of $E_p$. It is smooth, since in a local trivialization it reads $p \mapsto (p, \mathbf{0})$. In general, a local trivialization $\Phi$ over $U$ turns a section $s$ over $U$ into a map $\sigma \colon U \to \mathbb{R}^k$ with $\Phi(s(p)) = (p, \sigma(p))$, and $s$ is smooth exactly when $\sigma$ is smooth. The sections of $TM$ are the vector fields of Chapter 5, and the sections of $T^*M$ are the covector fields, which Chapter 8 calls $1$-forms.
 
 ::: definition def:vbd-frame (Local frame)
 Let $E$ be a bundle of rank $k$. A **local frame** of $E$ over an open set $U$ is a family of smooth sections $s_1, \dots, s_k$ over $U$ such that $s_1(p), \dots, s_k(p)$ is a basis of $E_p$ for each $p \in U$. It is a global frame when $U = M$.
+:::
+
+::: lean def:vbd-frame
 :::
 
 ::: example ex:vbd-coordinate-frame (Coordinate frames)
@@ -20,6 +26,9 @@ A chart $(U, (x^i))$ gives the local frame $\partial/\partial x^1, \dots, \parti
 
 ::: definition def:vbd-trivial (Trivial bundle)
 A vector bundle $E$ of rank $k$ over $M$ is a **trivial bundle** if it is isomorphic to the product $M \times \mathbb{R}^k$, that is, if it has a global trivialization. We write $\varepsilon^k$ for the product bundle $M \times \mathbb{R}^k$.
+:::
+
+::: lean def:vbd-trivial
 :::
 
 ::: theorem thm:vbd-frame-trivial (Frames and trivializations) {lean="none: this library has not stated it yet"}
@@ -36,6 +45,9 @@ So a line bundle is trivial exactly when it has a smooth section with no zero. T
 
 ::: definition def:vbd-parallelizable (Parallelizable manifold)
 A smooth manifold $M$ is **parallelizable** if its tangent bundle $TM$ is trivial, that is, if $TM$ has a global frame.
+:::
+
+::: lean def:vbd-parallelizable
 :::
 
 Every open set of $\mathbb{R}^n$ is parallelizable, with the frame $\partial/\partial x^1, \dots, \partial/\partial x^n$. The circle is parallelizable with the frame $\partial_\theta$ of @sec:vbd-pictures. On the torus of revolution @eq:smf-torus, the angle fields $\partial/\partial u$ and $\partial/\partial v$ are smooth on all of $T^2$, since two angle charts differ by a translation, and they are a basis of each tangent plane. So the torus is parallelizable (@exr:vbd-tt2). The sphere $S^3$ is the next example. Write a point of $\mathbb{R}^4$ as a quaternion $q = x_1 + x_2 i + x_3 j + x_4 k$, with $i^2 = j^2 = k^2 = ijk = -1$.

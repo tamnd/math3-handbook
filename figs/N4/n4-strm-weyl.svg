@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.41pt" height="149.68pt" viewBox="0 0 375.41 149.68">
 <!-- figure n4-strm-weyl from figs/N4/n4-strm-weyl.py, function weyl; fig:strm-weyl -->
-<metadata id="m3-figure">{"name": "n4-strm-weyl", "source": "figs/N4/n4-strm-weyl.py", "function": "weyl", "labels": ["fig:strm-weyl"], "sha256": "a0d94581735bbe3f87115fcc3e70be2dbf320b8283168400652f44a19c4bd8a7", "alt": "Two panels. Left: dots for the eigenvalues lambda k for k from 1 to 12, rising to about 2000, on a dashed parabola for k pi over ell squared. Right: the deviation ell times the square root of lambda k over pi minus k, which starts near minus 0.32 for k = 1 and settles on the dashed line at minus one half."}</metadata>
+<metadata id="m3-figure">{"name": "n4-strm-weyl", "source": "figs/N4/n4-strm-weyl.py", "function": "weyl", "labels": ["fig:strm-weyl"], "sha256": "948a211c8d4aeeedb8a12fd6cafbf18563b40e48f59d92c2c9df7196a2046b76", "alt": "Two panels. Left: dots for the eigenvalues lambda k for k from 1 to 12, rising to about 1900, a little below a dashed parabola, the square of k pi over ell. Right: the deviation ell times the square root of lambda k over pi minus k, which starts near minus 0.32 for k = 1 and settles on the dashed line at minus one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

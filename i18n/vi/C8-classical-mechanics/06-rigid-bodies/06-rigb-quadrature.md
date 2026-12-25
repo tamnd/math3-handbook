@@ -1,7 +1,7 @@
 ---
 title: "Thời gian giữa hai lần lật"
 source: content/C8-classical-mechanics/06-rigid-bodies/06-rigb-quadrature.md
-source_hash: "c8945ecc"
+source_hash: "e96d0800"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \alpha' = \sigma\sqrt{b^2 - a^2\sin^2\alpha} > 0 $$
 tại mọi thời điểm. Vậy $\alpha$ tăng không bị chặn. Thành phần $\Omega_2$ quay lại ở nơi $\alpha$ là một bội lẻ của $\pi/2$. Giữa hai góc như vậy thời gian là $\int_{-\pi/2}^{\pi/2}d\alpha/\alpha' = \frac{2}{\sigma b}K(a/b)$ với $K$ như trong @eq:nwtn-k. Phép thế $x = a\sin\alpha$ cho tích phân kia. Sau khi $\alpha$ tăng thêm $2\pi$, cả ba thành phần trở về.
 
 Phần 2. Bây giờ $\Omega_2' = \pm\sigma(A^2 - \Omega_2^2)$, và dấu không đổi chừng nào $\Omega_1\Omega_3 \ne 0$. Theo @eq:rigb-eliminate, $\Omega_1\Omega_3 = 0$ nghĩa là $\lvert\Omega_2\rvert = A$ và $\Omega_1 = \Omega_3 = 0$, là một nghiệm hằng. Vậy dấu không bao giờ thay đổi, và các nghiệm của phương trình này có $\lvert\Omega_2\rvert < A$ là các nghiệm đã cho.
+:::
+
+::: lean prop:rigb-quadrature
 :::
 
 Nếu $A = 0$ hoặc $B = 0$, thì nghiệm là một phép quay dừng quanh trục thứ ba hoặc trục thứ nhất. Tích phân eliptic trong công thức thời gian là cùng một hàm như với con lắc trong Chương 1.

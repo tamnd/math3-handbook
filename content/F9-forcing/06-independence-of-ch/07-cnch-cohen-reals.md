@@ -111,7 +111,7 @@ $$ f(n) = 1 + \max \{v(i, n) : i \le n\} . $$ {#eq:cnch-escape}
 Let $m \in \omega$, and let $D$ be the set of the $q \le p$ that force $\dot{h}(\check{n}) < \check{f}(\check{n})$ for some $n \ge m$. We show that $D$ is dense below $p$. A condition below $p$ is $p_i$ for some $i$. Let $n$ be the larger one of $i$ and $m$. Some $q \le p_i$ forces $\dot{h}(\check{n}) = \check{v}$ with $v = v(i, n) < f(n)$, and $q \in D$. So $G$ meets $D$. Hence for each $m$ there is an $n \ge m$ with $h(n) < f(n)$, and $h$ does not dominate $f$.
 :::
 
-The proof of part 2 uses that Cohen forcing is countable. The function $f$ looks at the first $n$ conditions when it chooses $f(n)$. So each condition has almost all places at which it can keep $\dot{h}$ under $f$.
+The proof of part 2 uses that Cohen forcing is countable. The function $f$ looks at the conditions $p_0, \dots, p_n$ when it chooses $f(n)$. So each condition has almost all places at which it can keep $\dot{h}$ under $f$.
 
 ::: pitfall
 "$c$ is a Cohen real" is a relation between $c$ and a model. The same $c$ is not a Cohen real over $M[c]$, since it is an element of $M[c]$. In $\mathbf{V}$ there is no real that avoids *all* nowhere dense closed sets, since $\{x\}$ is one of them.

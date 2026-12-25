@@ -1,7 +1,7 @@
 ---
 title: "Các đa thức Witt"
 source: content/T5-local-fields/09-witt-vectors/02-lwit-polynomials.md
-source_hash: "70a5b637"
+source_hash: "c13d05e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:lwit-witt-polynomial (Đa thức Witt)
 Với $n \geq 0$, **đa thức Witt** thứ $n$ đối với số nguyên tố $p$ là
 $$ w_n(X_0, \dots, X_n) = \sum_{i = 0}^{n} p^iX_i^{p^{n - i}} . $$ {#eq:lwit-witt-polynomial}
+:::
+
+::: lean def:lwit-witt-polynomial
 :::
 
 Các đa thức đầu tiên là $w_0 = X_0$, $w_1 = X_0^p + pX_1$ và $w_2 = X_0^{p^2} + pX_1^p + p^2X_2$. Với $n \geq 1$, ta có
@@ -24,6 +27,9 @@ Cho $R$ là một vành và $J$ là một iđêan của $R$ với $p \in J$. Cho
 Chỉ cần xét $n = 1$. Ta viết $x = y + z$ với $z \in J^m$. Khi đó
 $$ x^p - y^p = \sum_{i = 1}^{p - 1} \binom pi y^{p - i}z^i + z^p . $$
 Trong tổng này, các hệ số nhị thức chia hết cho $p \in J$, và $z^i \in J^m$. Do đó các hạng tử này nằm trong $J^{m + 1}$. Hạng tử cuối cùng nằm trong $J^{pm}$, và $pm \geq m + 1$.
+:::
+
+::: lean lem:lwit-congruence
 :::
 
 Những dãy $u_0, u_1, \ldots$ nào là dãy các giá trị của các đa thức $w_0, w_1, \ldots$ tại cùng một dãy $x_0, x_1, \ldots$? Nếu ta được phép chia cho $p$ thì mọi dãy đều như vậy. Bổ đề sau trả lời câu hỏi này trong một vành mà ở đó ta không được phép chia. Bổ đề này là của Dwork.
@@ -52,6 +58,9 @@ Theo @eq:lwit-dwork-step, vế phải đồng dư với $u_n - \varphi(u_{n - 1}
 Cho $\Phi \in \mathbb{Z}[X, Y]$. Có đúng một dãy đa thức $\Phi_n \in \mathbb{Z}[X_0, \dots, X_n, Y_0, \dots, Y_n]$, $n = 0, 1, 2, \ldots$, sao cho
 $$ w_n(\Phi_0, \dots, \Phi_n) = \Phi\big(w_n(X_0, \dots, X_n), \, w_n(Y_0, \dots, Y_n)\big) \qquad \text{với mọi } n \geq 0 . $$ {#eq:lwit-integral}
 Khẳng định tương tự đúng với $\Phi$ có một ẩn hoặc có nhiều hơn hai ẩn.
+:::
+
+::: lean thm:lwit-integral
 :::
 
 Nếu cho phép các hệ số hữu tỉ thì định lý này là tầm thường: ta giải @eq:lwit-integral để tìm lần lượt từng $\Phi_n$, và chia cho $p^n$. Nội dung của định lý là các phép chia này không có dư.

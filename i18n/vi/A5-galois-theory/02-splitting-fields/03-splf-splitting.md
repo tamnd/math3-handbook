@@ -1,7 +1,7 @@
 ---
 title: Trường phân rã
 source: content/A5-galois-theory/02-splitting-fields/03-splf-splitting.md
-source_hash: "c6df892d"
+source_hash: "9038dc60"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trường của @thm:splf-existence chứa mọi nghiệm của $f$ và không c
 Cho $f \in K[x]$ có bậc $n \geq 1$. Một mở rộng $L/K$ là một **trường phân rã** của $f$ trên $K$ khi $f$ tách được hoàn toàn trên $L$ dưới dạng $c(x - \alpha_1) \cdots (x - \alpha_n)$ và $L = K(\alpha_1, \dots, \alpha_n)$.
 :::
 
+::: lean def:splf-splitting-field
+:::
+
 Vậy @thm:splf-existence nói rằng mọi $f$ đều có một trường phân rã. Khi $f$ đã tách được hoàn toàn trên một trường lớn $M \supseteq K$, các nghiệm $\alpha_1, \dots, \alpha_n$ của nó nằm trong $M$, và $K(\alpha_1, \dots, \alpha_n) \subseteq M$ là một trường phân rã. Với $K = \mathbb{Q}$ ta luôn lấy $M = \mathbb{C}$, nơi mọi đa thức đều tách được hoàn toàn theo định lý cơ bản của đại số. Một trường phân rã $L$ cũng là trường nhỏ nhất trên đó $f$ tách được hoàn toàn: nếu $f$ tách được hoàn toàn trên $E$ với $K \subseteq E \subseteq L$, thì $E$ chứa mọi nghiệm, nên $E = L$.
 
 ::: proposition prop:splf-degree-bound (Bậc của một trường phân rã)
@@ -20,6 +23,9 @@ Cho $L$ là một trường phân rã của $f \in K[x]$ bậc $n$. Khi đó $L/
 
 ::: proof
 Cận trên là phần thứ hai của @thm:splf-existence. Nếu $p$ là một nhân tử bất khả quy bậc $d$, thì $p$ có một nghiệm $\alpha$ trong $L$, vì $p$ tách được hoàn toàn trên $L$ theo @prop:splf-split-factors. Đa thức tối tiểu của $\alpha$ là $p$ chia cho hệ số cao nhất của nó, nên $[K(\alpha) : K] = d$, và $d$ chia hết $[L : K]$ theo @cor:fext-degree-divides.
+:::
+
+::: lean prop:splf-degree-bound
 :::
 
 Một mở rộng $L/K$ là một **mở rộng đại số** khi mọi phần tử của $L$ đều đại số trên $K$. Một mở rộng hữu hạn là đại số (@thm:fext-finite-algebraic). Vậy một trường phân rã là một mở rộng đại số có bậc hữu hạn. Trường $\overline{\mathbb{Q}}$ các số đại số là đại số trên $\mathbb{Q}$ và không hữu hạn.

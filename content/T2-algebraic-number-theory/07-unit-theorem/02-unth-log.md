@@ -4,13 +4,10 @@ title: The logarithmic embedding
 
 As in @def:geon-embedding let $\sigma_1, \dots, \sigma_{r_1}$ be the real embeddings of $K$, and let $\sigma_{r_1+1}, \dots, \sigma_{r_1+r_2}$ be complex embeddings, one from each pair. By @eq:geon-norm the norm of $\alpha$ is, up to sign, the product of the $\lvert\sigma_i(\alpha)\rvert$, where the absolute value of a complex embedding occurs twice. We build this factor $2$ into the definition.
 
-::: definition def:unth-log (Logarithmic embedding)
+::: definition def:unth-log (Logarithmic embedding) {lean="none: Mathlib has the logarithmic map only on units, with one coordinate left out"}
 The **logarithmic embedding** of $K$ is the map $\operatorname{Log}_K \colon K^{\times} \to \mathbb{R}^{r_1+r_2}$ with
 $$ \operatorname{Log}_K(\alpha) = \bigl( e_1\log\lvert\sigma_1(\alpha)\rvert, \dots, e_{r_1+r_2}\log\lvert\sigma_{r_1+r_2}(\alpha)\rvert \bigr) , $$
 where $e_i = 1$ for a real embedding $\sigma_i$ and $e_i = 2$ for a complex one.
-:::
-
-::: lean def:unth-log
 :::
 
 The map turns products into sums: $\operatorname{Log}_K(\alpha\beta) = \operatorname{Log}_K(\alpha) + \operatorname{Log}_K(\beta)$. It does not depend on the choice in each pair, because $\lvert\bar z\rvert = \lvert z\rvert$. The name "embedding" is traditional, but the map is not injective: $\alpha$ and $-\alpha$ have the same image. By @eq:geon-norm the sum of the coordinates of $\operatorname{Log}_K(\alpha)$ is $\log\lvert\operatorname{N}(\alpha)\rvert$. For a unit this is $0$. So the units go into

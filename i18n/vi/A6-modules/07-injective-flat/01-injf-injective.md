@@ -1,7 +1,7 @@
 ---
 title: Môđun nội xạ
 source: content/A6-modules/07-injective-flat/01-injf-injective.md
-source_hash: "9e0e2a74"
+source_hash: "85ed227e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Hãy xem “toàn ánh” có nghĩa gì ở đây. Một ánh xạ $f$ đi ra t
 Cho $R$ là một vành. Một $R$-môđun trái $E$ là một **môđun nội xạ** nếu mỗi ánh xạ $R$-tuyến tính $f: A \to E$ mở rộng được dọc theo mỗi ánh xạ $R$-tuyến tính đơn ánh $i: A \to B$ giữa các $R$-môđun trái. Tức là, có một ánh xạ $R$-tuyến tính $g: B \to E$ với $gi = f$.
 :::
 
+::: lean def:injf-injective
+:::
+
 Ánh xạ $g$ là một phần mở rộng của $f$ từ $A$ lên môđun lớn hơn $B$. Nó không nhất thiết duy nhất. Đây là định nghĩa của môđun xạ ảnh (@def:proj-projective) với các mũi tên đảo chiều: một môđun xạ ảnh nâng các ánh xạ qua các toàn ánh, và một môđun nội xạ mở rộng các ánh xạ dọc theo các đơn ánh. @fig:injf-dual-triangles trong @sec:injf-table đặt hai định nghĩa cạnh nhau.
 
-::: proposition prop:injf-injective-forms (Ba dạng của tính nội xạ)
+::: proposition prop:injf-injective-forms (Ba dạng của tính nội xạ) {lean="none: thư viện này chỉ có một trong các phép kéo theo"}
 Với một $R$-môđun trái $E$, các điều sau là tương đương.
 
 1. $E$ là nội xạ.

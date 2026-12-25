@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/02-long-exact-sequences/exercises.md
-source_hash: "b6046d92"
+source_hash: "bf6e3aff"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,4 +112,7 @@ example {V : Type*} [Category V] [Abelian V] {A B : CochainComplex V ℤ}
     (f : A ⟶ B) (h : (CochainComplex.mappingCone f).Acyclic) : QuasiIso f := by
   sorry
 ```
+:::
+
+::: lean exr:lexh-lean-cone
 :::

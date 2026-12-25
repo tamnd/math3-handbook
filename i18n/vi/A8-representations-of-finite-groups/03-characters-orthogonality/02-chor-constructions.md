@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng của các phép dựng"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/02-chor-constructions.md
-source_hash: "f1d4211a"
+source_hash: "8a7dc6d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $V$ và $W$ là các biểu diễn của $G$ với các đặc trưng $\chi_
 2. Theo @def:rgal-dual, ma trận của $\rho^{*}(g)$ trong cơ sở đối ngẫu là $\rho(g^{-1})^{\mathsf{T}}$. Một ma trận chuyển vị có cùng vết, nên $\chi_{V^{*}}(g) = \chi_V(g^{-1})$, và đây là $\overline{\chi_V(g)}$ theo @prop:chor-basic.
 3. Theo @def:rgal-tensor, ma trận của $g$ là tích Kronecker $A \otimes B$ của $A = \rho(g)$ và $B = \sigma(g)$. Các khối chéo của nó là $a_{ii}B$, nên vết của nó là $\sum_i a_{ii}\operatorname{tr}B = \operatorname{tr}A \cdot \operatorname{tr}B$.
 4. $\operatorname{Hom}(V, W)$ tương đương với $V^{*} \otimes W$ theo @prop:rgal-dual-tensor-hom, và các biểu diễn tương đương có cùng đặc trưng. Bây giờ áp dụng các phần 2 và 3.
+:::
+
+::: lean prop:chor-constructions
 :::
 
 Vậy đặc trưng của các biểu diễn của $G$ đóng đối với phép cộng và phép nhân. Chẳng hạn, biểu diễn dấu của $S_3$ tensor với mặt phẳng có đặc trưng $\operatorname{sgn} \cdot \chi$, lại bằng $2, 0, -1$. Mặt phẳng của $S_3$ tensor với chính nó có đặc trưng $\chi^2 = 4, 0, 1$.
@@ -57,6 +60,9 @@ Các đặc trưng không đổi trên các lớp liên hợp, nên chúng nằm
 
 ::: definition def:chor-class-function (Hàm lớp)
 Một **hàm lớp** trên $G$ là một hàm $\varphi: G \to \mathbb{C}$ với $\varphi(hgh^{-1}) = \varphi(g)$ với mọi $g, h \in G$. Các hàm lớp tạo thành một không gian vectơ phức $\mathcal{C}(G)$.
+:::
+
+::: lean def:chor-class-function
 :::
 
 Một hàm lớp được xác định bởi các giá trị của nó trên các lớp $C_1, \dots, C_r$ của $G$, và các giá trị này là tự do. Vậy các hàm chỉ thị của các lớp tạo thành một cơ sở của $\mathcal{C}(G)$, và $\dim \mathcal{C}(G) = r$, số các lớp. Với $S_3$ số này là $3$, và với $S_4$ nó là $5$. Mọi đặc trưng là một hàm lớp theo @prop:chor-basic, và mọi tổng và hiệu của các đặc trưng cũng vậy. Mục 3.5 chỉ ra rằng các đặc trưng bất khả quy tạo thành một cơ sở của $\mathcal{C}(G)$.

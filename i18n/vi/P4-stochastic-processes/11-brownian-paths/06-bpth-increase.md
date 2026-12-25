@@ -1,7 +1,7 @@
 ---
 title: Các điểm tăng
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "f3a3c4c6"
+source_hash: "c5d1adf6"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Vậy đếm trung bình không chứng minh được gì. Ý tưởng thứ hai
 
 @alg:bpth-increase tìm các điểm tăng của một bước ngẫu nhiên trong một lượt duyệt. Nó lưu các thời điểm mà không giá trị nào trước đó loại trừ, và xóa một thời điểm như vậy khi theo sau có một giá trị nhỏ hơn. Các giá trị tại những thời điểm được lưu không bao giờ giảm, nên giá trị nhỏ hơn chỉ xóa các thời điểm ở cuối danh sách.
 
-::: algorithm alg:bpth-increase (Các điểm tăng của một bước ngẫu nhiên)
+::: algorithm alg:bpth-increase (Các điểm tăng của một bước ngẫu nhiên) {lean="none: thư viện này chỉ có một phần của tính đúng đắn của thuật toán"}
 ```go file=examples/P4/bmpaths/bmpaths.go region=increase
 // PointsOfIncrease returns the times k with b[i] <= b[k] for i <= k and
 // b[k] <= b[j] for j >= k.
@@ -62,9 +62,6 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
-:::
-
-::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (Bước ngẫu nhiên có điểm tăng hiếm đến mức nào?)

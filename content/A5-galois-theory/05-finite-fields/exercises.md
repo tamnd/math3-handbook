@@ -55,6 +55,9 @@ example : (3 : ZMod 7) ^ 6 = 1 ∧ (3 : ZMod 7) ^ 2 ≠ 1 ∧ (3 : ZMod 7) ^ 3 �
 ```
 :::
 
+::: lean exr:ffld-lean-generator
+:::
+
 ::: exercise exr:ffld-wilson {level=3}
 Show that the product of all nonzero elements of $\mathbb{F}_q$ is $-1$. For $q = p$ this is Wilson's theorem. Show also that $\sum_{a \in \mathbb{F}_q} a^k = 0$ for $0 < k < q - 1$.
 :::

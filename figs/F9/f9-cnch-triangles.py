@@ -20,9 +20,9 @@ assert len(PAIRS) == 7 and all(not set(x) & set(y) for x, y in combinations(THIC
 assert len(SIX) == 6 and not any(delta(*t) for t in combinations(SIX, 3))
 assert all(sum(p in s for s in fam) <= 2 for fam in (PAIRS, SIX) for p in "abcdefg")
 
-ALT = ("Two drawings of points and edges. Left, a triangle and a square with separate points, seven edges in all. One "
-       "edge of the triangle and two opposite edges of the square are thick, and these three edges have no common "
-       "point. Right, two separate triangles, six edges in all, none of them thick.")
+ALT = ("Two drawings of points and edges. Left, a triangle and a square with separate points, seven edges in all. "
+       "One edge of the triangle and two opposite edges of the square are thick, and no two of these three edges "
+       "have a common point. Right, two separate triangles, six edges in all, none of them thick.")
 
 
 @figure("f9-cnch-triangles", size=(FULL * 0.95, 1.5), alt=ALT)

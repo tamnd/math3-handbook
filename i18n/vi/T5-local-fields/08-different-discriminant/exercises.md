@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/08-different-discriminant/exercises.md
-source_hash: "6351ed8d"
+source_hash: "4367ba56"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,6 +111,9 @@ example (L : Type*) [Field L] [NumberField L] (x : 𝓞 L)
     (2 : 𝓞 L) ∈ differentIdeal ℤ (𝓞 L) := by
   sorry
 ```
+:::
+
+::: lean exr:ldif-lean-gaussian
 :::
 
 ## Thảo luận

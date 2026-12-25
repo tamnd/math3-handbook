@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ étale và cấu xạ không phân nhánh"
 source: content/G13-schemes/10-smooth-morphisms/08-smo-etale.md
-source_hash: "b3606d3c"
+source_hash: "8601092b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:smo-etale (Étale và không phân nhánh)
 Một cấu xạ $f : X \to S$ là *étale* tại $x$ nếu nó trơn tại $x$ với số chiều tương đối $0$. Nó là *không phân nhánh* tại $x$ nếu nó có kiểu hữu hạn địa phương gần $x$ và $(\Omega_{X/S})_x = 0$. Nó là một **cấu xạ étale** hoặc một **cấu xạ không phân nhánh các lược đồ** nếu nó như vậy tại mỗi điểm.
+:::
+
+::: lean def:smo-etale
 :::
 
 Vậy étale có nghĩa là về mặt địa phương $X$ được cho bởi $n$ phương trình với $n$ ẩn, với một định thức Jacobi khả nghịch. Một cấu xạ étale là không phân nhánh, theo @prop:smo-locally-free. Với từ “không phân nhánh”, Stacks Project đòi hỏi “kiểu hữu hạn địa phương” như ta làm [@stacksproject2026], còn [@grothendieck1967] đòi hỏi “trình bày hữu hạn địa phương”. Trên một lược đồ cơ sở Noether địa phương, hai điều này như nhau.

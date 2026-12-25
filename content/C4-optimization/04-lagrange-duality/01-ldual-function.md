@@ -52,7 +52,7 @@ This is a concave quadratic function of $\nu$, with no constraints.
 $$ q(\lambda) = -\tfrac12 \langle c + A^{\mathsf T} \lambda, Q^{-1} (c + A^{\mathsf T} \lambda) \rangle - \langle b, \lambda \rangle . $$ {#eq:ldual-qp-dual}
 The dual is again a quadratic problem, now with the simple constraints $\lambda \ge 0$ in place of $Ax \le b$. A program can evaluate $q$ by solving one linear system.
 
-::: algorithm alg:ldual-dual-value (The dual function by an inner minimization)
+::: algorithm alg:ldual-dual-value (The dual function by an inner minimization) {lean="none: the routine solves a linear system in floating point, and Mathlib has no specification for its output"}
 Input: $Q$ positive definite, $c$, $A$, $b$, and prices $\lambda \ge 0$.
 1. solve $Q x = -(c + A^{\mathsf T} \lambda)$
 2. $q \leftarrow \frac12 \langle x, Qx \rangle + \langle c, x \rangle + \langle \lambda, Ax - b \rangle$
@@ -83,7 +83,7 @@ $$ \mathcal{L}(x, \nu) = \langle x, Wx \rangle + \sum_i \nu_i (x_i^2 - 1) = \lan
 A quadratic form is bounded below exactly when its matrix is [[positive-semidefinite|positive semidefinite]], and then its infimum is $0$. So
 $$ q(\nu) = \begin{cases} -\sum_i \nu_i & \text{if } W + \operatorname{diag} \nu \text{ is positive semidefinite,} \\ -\infty & \text{otherwise.} \end{cases} $$ {#eq:ldual-partition-dual}
 
-::: proposition prop:ldual-partition-bound (The eigenvalue bound for partitioning)
+::: proposition prop:ldual-partition-bound (The eigenvalue bound for partitioning) {lean="none: the eigenvalue bound on the quadratic form needs spectral theory of symmetric matrices in a form that is long to use"}
 Let $\lambda_{\min}$ be the smallest eigenvalue of $W$. Here $\lambda_{\min}$ and the eigenvalues $\lambda_k$ of $W$ are not multipliers. Then $\langle x, Wx \rangle \ge n \lambda_{\min}$ for all $x \in \{ -1, 1 \}^n$, and $q(\nu) = n \lambda_{\min}$ at $\nu = -\lambda_{\min} (1, \dots, 1)$.
 :::
 

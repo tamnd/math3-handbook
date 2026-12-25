@@ -71,6 +71,9 @@ Let $F \colon \mathcal{C} \to \mathcal{E}$ be a functor. A pair $(T, \eta)$ of a
 A transformation $\alpha \colon F \Rightarrow \Delta S$ is a cocone with the apex $S$ (@def:lim-cone). A transformation $T \Rightarrow S$ of functors $\mathsf{1} \to \mathcal{E}$ is one morphism $\beta \colon T \to S$, and $\beta ! \circ \eta$ has the components $\beta \circ \eta_c$. So @eq:kan-left says that each cocone factors through $\eta$ by exactly one $\beta$, which is the definition of a colimit (@def:lim-limit). The dual argument gives the limits.
 :::
 
+::: lean prop:kan-limits
+:::
+
 With @thm:kan-adjoint, the proposition says that $\operatorname{colim} \dashv \Delta \dashv \lim$ when all colimits and limits of shape $\mathcal{C}$ exist. This is the description of limits by Kan in @exr:lim-kan. Three shapes give three instances.
 
 1. *Two objects.* For the discrete category with two objects, $\operatorname{Lan}_! F$ is the coproduct $F(0) \sqcup F(1)$ and $\operatorname{Ran}_! F$ is the product $F(0) \times F(1)$.

@@ -1,7 +1,7 @@
 ---
 title: "Phép dán"
 source: content/G13-schemes/03-schemes-and-gluing/04-schm-gluing.md
-source_hash: "71259f31"
+source_hash: "bc08e8ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho trước một dữ liệu dán $(X_i, U_{ij}, \varphi_{ij})$ các lược �
 2. Đây là phần 2 của @thm:lrs-glue-spaces, vì các cấu xạ giữa các lược đồ là mọi cấu xạ giữa các không gian vành địa phương.
 3. Lấy $Y = \operatorname{Spec}\mathbb{Z}[t]$ trong phần 2. Theo @thm:aff-adjunction, một cấu xạ $X \to Y$ là một phần tử của $\Gamma(X, \mathcal{O}_X)$, và phép hợp thành với $\psi_i$ là phép kéo lùi các hàm. Điều kiện $f_i = f_j \circ \varphi_{ij}$ trở thành $a_i|_{U_{ij}} = \varphi_{ij}^\flat(a_j|_{U_{ji}})$. Ánh xạ này là một đồng cấu vành, vì mỗi $\psi_i^\flat$ là một đồng cấu vành.
 4. Đây là phần 2 với $Y = \operatorname{Spec} A$.
+:::
+
+::: lean thm:schm-glue
 :::
 
 Theo @thm:aff-adjunction, các $\pi_i$ trong phần 4 là các đồng cấu vành $A \to \Gamma(X_i, \mathcal{O}_{X_i})$. Vậy điều kiện nói rằng các ánh xạ chuyển là $A$-tuyến tính.

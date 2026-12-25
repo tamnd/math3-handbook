@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/05-littlewood-paley/exercises.md
-source_hash: "d9133f8c"
+source_hash: "0c58996f"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Dùng @alg:hlp-pieces và @alg:hlp-exponent để tính số mũ của các hàm
 Gọi $S(u)$ là tổng của $(u \pm a_1 \pm \dots \pm a_N)^4$ trên mọi $2^N$ cách chọn dấu, với một danh sách các số hữu tỉ $a_j$. Chứng minh trong Lean bằng quy nạp theo danh sách rằng
 $$ S(u) = 2^N \Big( u^4 + 6 u^2 \sigma^2 + 3 \sigma^4 - 2 \sum_{j=1}^N a_j^4 \Big) , \qquad \sigma^2 = \sum_{j=1}^N a_j^2 . $$
 Với $u = 0$ đây là @eq:hlp-fourth-moment. Vì sao phép quy nạp cần mọi $u$?
+:::
+
+::: lean exr:hlp-lean
 :::
 
 ## Cùng trao đổi

@@ -1,7 +1,7 @@
 ---
 title: Quá trình dừng
 source: content/P4-stochastic-processes/09-gaussian-processes/03-gpr-stationary.md
-source_hash: "8b1d833d"
+source_hash: "c23d2ad2"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một quá trình thực $(X_t)_{t \in T}$ là một **quá trình dừng yếu*
 
 Hàm $r$ cũng được gọi là hiệp phương sai của $X$. Nó là hàm chẵn, $r(0)$ là phương sai của mỗi $X_t$, và $|r(h)| \le r(0)$ theo bất đẳng thức Cauchy-Schwarz.
 
-::: proposition prop:gpr-stationary (Hai loại tính dừng)
+::: proposition prop:gpr-stationary (Hai loại tính dừng) {lean="none: thư viện này chưa phát biểu phần về các quá trình Gauss"}
 1. Một quá trình dừng với $\mathbb{E}[X_t^2] < \infty$ là dừng yếu.
 2. Một quá trình Gauss dừng yếu là quá trình dừng.
 :::
@@ -32,9 +32,6 @@ Hàm $r$ cũng được gọi là hiệp phương sai của $X$. Nó là hàm ch
 ::: proof
 1. Phân phối của $X_t$ và phân phối của $(X_s, X_t)$ không đổi dưới một phép tịnh tiến chung, nên kỳ vọng là hằng số và hiệp phương sai chỉ phụ thuộc vào $t - s$.
 2. Các vectơ $(X_{t_i + h})_i$ và $(X_{t_i})_i$ là vectơ Gauss. Chúng có cùng vectơ kỳ vọng, và cùng ma trận hiệp phương sai với các phần tử $r(t_j - t_i)$. Vậy chúng có cùng phân phối (@def:lind-gaussian-vector).
-:::
-
-::: lean prop:gpr-stationary
 :::
 
 Phần 2 cần giả thiết Gauss. Cho các biến $X_t$, $t \in \mathbb{Z}$, độc lập, với phân phối $\mathcal{N}(0, 1)$ khi $t$ chẵn, và nhận các giá trị $\pm 1$ với xác suất $\frac12$ mỗi giá trị khi $t$ lẻ. Kỳ vọng bằng $0$ và $r(h) = \mathbf{1}\{h = 0\}$, nhưng $X_0$ và $X_1$ có phân phối khác nhau.

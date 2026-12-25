@@ -34,9 +34,9 @@ for k in range(400):
     w = cmath.sqrt(z * cmath.exp(1j * t))
     assert w.real > 0 and abs(w + 1) >= RHO - 1e-12
     assert abs(RHO / (w + 1)) < 1
-ALT = ("Two panels. On the left, a shaded ring around the origin with a gap on the negative real axis, so that it "
-       "is shaped like the letter C, and the dot 1. On the right, a smaller curved region on the right of the origin, "
-       "its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image.")
+ALT = ("Two panels. On the left, a shaded ring around the origin with a gap on the negative real axis, so that it is "
+       "shaped like a mirrored letter C, and the dot 1. On the right, a smaller curved region on the right of the "
+       "origin, its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image.")
 
 
 def halo_axes(c, *args, **kw):

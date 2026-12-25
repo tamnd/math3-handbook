@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/N12-spectral-theory/00-front/02-n12-are-you-ready.md
-source_hash: "3a72ac1e"
+source_hash: "d6053bba"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ N8 Giải tích Fourier, và từ N6 và N7 trong bao đóng của nó. Bài có 15 câu hỏi. Hãy làm bằng bút chì, không dùng máy tính. Phần lớn mọi người cần khoảng 60 phút. Đáp án ở cuối sách, trong @sec:n12-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
+Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ N8 Giải tích Fourier, và từ N6 và N7 trong bao đóng của cuốn sách. Bài có 15 câu hỏi. Hãy làm bằng bút chì, không dùng máy tính. Phần lớn mọi người cần khoảng 60 phút. Đáp án ở cuối sách, trong @sec:n12-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần kỹ năng đó. Các câu 4, 5, 6 và 13 cần từ Chương 1 trở đi, và câu 2 cần từ Chương 2 trở đi. Các câu 1, 3, 7, 11 và 12 cần cho Chương 3, và câu 14 cần cho Chương 5. Các câu 8 và 9 cần cho Chương 9, câu 15 cần cho Chương 10, và câu 10 cần cho Chương 11.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục được nêu trong đáp án của câu đó, trước khi bạn đến chương cần kỹ năng đó trong cuốn sách này. Các câu 2, 4, 5, 7 và 13 cần từ Chương 1 trở đi, và các câu 6 và 15 cần từ Chương 2 trở đi. Các câu 1, 3, 8, 11 và 12 cần cho Chương 3, và các câu 10 và 14 cần cho Chương 4. Câu 9 cần cho Chương 9, vết trong câu 10 cần cho Chương 11, và cận phân tán trong câu 14 cần cho Chương 12.
 
 ## Độ đo và tích phân
 

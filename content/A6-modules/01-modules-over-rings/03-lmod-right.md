@@ -14,12 +14,18 @@ One matrix $A$, two actions. Left: $A$ acts on a column $v$ from the left, and t
 Let $R$ be a ring. A **right module** over $R$ is an abelian group $M$ with a product $M \times R \to M$, written $(m, r) \mapsto mr$, such that $(m + n)r = mr + nr$, $m(r + s) = mr + ms$, $m(rs) = (mr)s$ and $m1 = m$ for all $r, s \in R$ and $m, n \in M$. We write $M_R$ for a right $R$-module.
 :::
 
+::: lean def:lmod-right-module
+:::
+
 The rows $k^n$ form a right $M_n(k)$-module, and the ring $R$ is a right module over itself by right multiplication; its submodules are its right ideals. In the matrix ring the right ideals are made of rows in the way the left ideals of @sec:lmod-left are made of columns. The set of matrices that are zero outside row $i$ is a right ideal of $M_n(k)$, and a copy of the rows $k^n$.
 
 A right module is a left module over another ring. The only problem is the order of the product, and we fix it by reversing the product of $R$.
 
 ::: definition def:lmod-opposite-ring (Opposite ring)
 The **opposite ring** $R^{\mathrm{op}}$ of a ring $R$ is the abelian group $R$ with the product $r * s = sr$.
+:::
+
+::: lean def:lmod-opposite-ring
 :::
 
 The product $*$ is associative, it distributes over the sum, and $1$ is its identity, so $R^{\mathrm{op}}$ is a ring. If $R$ is commutative, then $R^{\mathrm{op}} = R$.
@@ -30,6 +36,9 @@ Let $M$ be a right $R$-module. Then $M$ is a left $R^{\mathrm{op}}$-module with 
 
 ::: proof
 Only axiom 3 needs a check: $(r * s) \cdot m = m(sr) = (ms)r = r \cdot (s \cdot m)$. The other axioms are the same in both forms. The converse reverses the steps.
+:::
+
+::: lean prop:lmod-right-is-left
 :::
 
 So every theorem about left modules has a twin for right modules, and we prove only one of the two. For some rings the opposite is nothing new.
@@ -52,6 +61,9 @@ Often a group carries a left action of one ring and a right action of another, a
 
 ::: definition def:lmod-bimodule (Bimodule)
 Let $R$ and $S$ be rings. A **bimodule** over $R$ and $S$, or an $(R, S)$-bimodule, is an abelian group $M$ that is a left $R$-module and a right $S$-module, with $(rm)s = r(ms)$ for all $r \in R$, $m \in M$ and $s \in S$. We write ${}_R M_S$.
+:::
+
+::: lean def:lmod-bimodule
 :::
 
 ::: example ex:lmod-bimodules (Bimodules)

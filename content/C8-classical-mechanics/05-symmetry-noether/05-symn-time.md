@@ -53,6 +53,9 @@ $$ \frac{d}{dt}\Bigl( s\,m\mathbf{X} \cdot \mathbf{u} + \tfrac12s^2m\lvert\mathb
 and along each motion $\mathbf{K} \cdot \mathbf{u}$ is constant, where $\mathbf{K} = m\mathbf{X} - t\mathbf{P}$.
 :::
 
+::: lean prop:symn-boost
+:::
+
 The proof is @exr:symn-boost. The formula for $\mathbf{K}$ contains $t$. So $\mathbf{K}$ is a function on $TQ \times \mathbb{R}$, and not a first integral of the field $Z$ on $TQ$.
 
 | Symmetry | Integral | Needs |

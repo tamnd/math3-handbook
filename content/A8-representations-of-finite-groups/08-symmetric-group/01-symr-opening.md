@@ -34,6 +34,9 @@ Let $\sigma \in S_n$ have the cycle type $\lambda$. Then $|C_{S_n}(\sigma)| = z_
 For $\tau \in S_n$, the permutation $\tau\sigma\tau^{-1}$ has the cycle $(\tau a_1\ \tau a_2\ \dots\ \tau a_k)$ for each cycle $(a_1\ a_2\ \dots\ a_k)$ of $\sigma$. So $\tau$ commutes with $\sigma$ exactly when $\tau$ maps each cycle of $\sigma$, with its cyclic order, onto a cycle of $\sigma$ of the same length. To give such a $\tau$, choose for each $k$ a permutation of the $m_k$ cycles of length $k$, and for each of these cycles the image of its first entry in the target cycle. These choices are free, and they fix $\tau$. So there are $\prod_k m_k!\, k^{m_k}$ of them. The size of the class follows from the orbit-stabilizer theorem (A3, @thm:act-orbit-stabilizer).
 :::
 
+::: lean prop:symr-centralizer-order
+:::
+
 This agrees with A3, @prop:alt-class-size. The classes of $S_n$ fill the group, so
 $$ \sum_{\lambda} \frac{1}{z_\lambda} = 1 , $$
 with the sum over the partitions of $n$. For class functions $\varphi$ and $\psi$ on $S_n$, write $\varphi(\lambda)$ for the value at a permutation of cycle type $\lambda$. The inner product of Chapter 3 is then
@@ -62,6 +65,9 @@ For $n = 5$ the class sizes are $24, 30, 20, 20, 15, 10$ and $1$, in the order o
 
 ::: definition def:symr-young-diagram (Young diagram)
 Let $\lambda$ be a partition of $n$ with $k$ parts. The **Young diagram** of $\lambda$ is the set of the boxes $(i, j)$ with $1 \le i \le k$ and $1 \le j \le \lambda_i$. We draw it with $\lambda_i$ boxes in row $i$, the rows from top to bottom, and all rows starting in the same column.
+:::
+
+::: lean def:symr-young-diagram
 :::
 
 Column $j$ of the diagram has $\lambda'_j = |\{i : \lambda_i \ge j\}|$ boxes. These column lengths form the conjugate partition $\lambda'$ of $n$, and the diagram of $\lambda'$ is the reflection of the diagram of $\lambda$ in its diagonal. For example, $(3, 1, 1)' = (3, 1, 1)$ and $(3, 2)' = (2, 2, 1)$. Since reflecting twice gives back the diagram, $\lambda'' = \lambda$. We often identify a partition with its diagram.

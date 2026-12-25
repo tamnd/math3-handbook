@@ -6,7 +6,7 @@ For a $\mu$-strongly convex $f$, gradient descent has the factor $1 - 1/\kappa$ 
 
 ## Constant momentum
 
-::: algorithm alg:nest-agd-strong (Nesterov's method with constant momentum)
+::: algorithm alg:nest-agd-strong (Nesterov's method with constant momentum) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the constants $L$ and $\mu$, a start $x_0$ and a count of steps $n$.
 1. set $\beta = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ with $\kappa = L/\mu$, and $x = y = x_0$; record $f(x)$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -29,7 +29,7 @@ for i := range x {
 
 ## The linear rate
 
-::: theorem thm:nest-strong-rate (Rate of Nesterov's method for strongly convex functions)
+::: theorem thm:nest-strong-rate (Rate of Nesterov's method for strongly convex functions) {lean="none: Mathlib has no convergence rates for accelerated methods"}
 Let $f$ be $\mu$-strongly convex and L-smooth with the minimizer $x^*$, and run @eq:nest-agd-strong from $x_{-1} = x_0$. Then for each $k \ge 0$
 $$ f(x_k) - f^* \le \Big( 1 - \frac{1}{\sqrt{\kappa}} \Big)^k \Big( f(x_0) - f^* + \frac{\mu}{2} \lVert x_0 - x^* \rVert^2 \Big) . $$ {#eq:nest-strong-rate}
 :::

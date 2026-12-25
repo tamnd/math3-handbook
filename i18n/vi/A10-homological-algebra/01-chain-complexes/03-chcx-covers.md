@@ -1,7 +1,7 @@
 ---
 title: "Săn biểu đồ bằng phủ"
 source: content/A10-homological-algebra/01-chain-complexes/03-chcx-covers.md
-source_hash: "c0b1d0d3"
+source_hash: "dfd13b41"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $f$ là toàn cấu và $x\colon X \to B$. Đặt $r = (x, -f)\colon X \oplu
 Ngược lại, lấy $x = 1_B$. Khi đó $fy = p$ là toàn cấu, nên $f$ là toàn cấu.
 :::
 
+::: lean prop:chcx-covers
+:::
+
 Ta gọi $p\colon Y \to X$ là một *phủ* của $X$, và ta nói rằng $x$ nâng được lên $A$ *sau một phủ*. @fig:chcx-cover cho thấy hình vuông của chứng minh và ví dụ.
 
 ::: figure fig:chcx-cover {fig=a10-chcx-cover width=0.95}
@@ -32,6 +35,9 @@ Cho $A \xrightarrow{f} B \xrightarrow{g} C$ thỏa $gf = 0$. Dãy này khớp t�
 
 ::: proof
 Cho $j\colon K \to B$ là một hạt nhân của $g$, và viết $f = je$ với $e\colon A \to K$. Dãy là khớp đúng khi $e$ là toàn cấu. Các cấu xạ $x$ có $gx = 0$ là các $jx'$ với $x'\colon X \to K$, và $fy = xp$ nói cùng một điều với $ey = x'p$, vì $j$ là đơn cấu. Vậy khẳng định này là @prop:chcx-covers cho $e$.
+:::
+
+::: lean prop:chcx-exact-covers
 :::
 
 Một phép săn cũng phải định nghĩa các cấu xạ.
@@ -71,6 +77,9 @@ Với phần 1, cho $x\colon X \to A_3$ thỏa $a_3 x = 0$. Khi đó $a_4 f_3 x 
 Phần 2 là phần 1 trong $\mathcal{A}^{\mathrm{op}}$. Với phần 3, trong một phạm trù abel, một cấu xạ vừa là đơn cấu vừa là toàn cấu là một đẳng cấu.
 :::
 
+::: lean thm:chcx-five
+:::
+
 F6 chứng minh các bổ đề này cho môđun và chuyển chúng sang trường hợp chung nhờ định lý nhúng (@thm:abc-freyd-mitchell), một định lý mà F6 không chứng minh. Chứng minh ở trên không cần phép nhúng nào.
 
 ## Bổ đề con rắn
@@ -100,6 +109,9 @@ là khớp. Nếu $f$ là đơn cấu thì $\ker a \to \ker b$ cũng vậy. Nế
 Nếu $f$ là đơn cấu thì hạn chế của nó lên $\ker a$ cũng vậy, và khẳng định về $g'$ là đối ngẫu.
 
 *Tính tự nhiên.* Cho $\varphi\colon \ker c \to \ker \tilde c$ và $\psi\colon \operatorname{coker} a \to \operatorname{coker} \tilde a$ đến từ một cấu xạ đến một biểu đồ thứ hai, có cấu xạ nối là $\tilde\delta$. Hợp thành $y$ và $w$ của phép dựng với cấu xạ này. Quy tắc cho $\tilde\delta$, với $x = \varphi$, cho $\tilde\delta \varphi p = \psi \pi w = \psi \delta p$, nên $\tilde\delta\varphi = \psi\delta$.
+:::
+
+::: lean thm:chcx-snake
 :::
 
 Quy tắc @eq:chcx-snake-rule là công thức từng bước của A6 (@thm:exsq-snake): nâng lên, áp dụng $b$, kéo về, lấy lớp. Trong đó không có dấu nào.

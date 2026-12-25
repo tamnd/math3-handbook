@@ -20,7 +20,7 @@ Let $A$ be the event that $B$ takes a value above $B_t$ in each interval $(t, t 
 
 The next proposition says that the look into the first instant does not help to predict what follows.
 
-::: proposition prop:bpth-markov (Markov property with the right limit)
+::: proposition prop:bpth-markov (Markov property with the right limit) {lean="none: this library has the law of the shifted path, but not the independence from the past"}
 Let $B$ be a Brownian motion and $s \ge 0$. Then $W_t = B_{s+t} - B_s$, $t \ge 0$, is a Brownian motion, and it is independent of $\mathcal{F}_{s+}$.
 :::
 
@@ -31,9 +31,6 @@ since $W^n$ and $W$ have the same law. Almost surely the path is continuous, so 
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
 Let $F \subseteq \mathbb{R}^m$ be closed and not empty, and let $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. These functions are bounded and continuous, and they decrease to $\mathbf{1}_F$. So @eq:bpth-markov-test holds with $\mathbf{1}_F$ in the place of $f$, again by dominated convergence. The events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ with all finite families of times and all closed sets $F$ form a π-system, and they generate $\sigma(W_t : t \ge 0)$. By @thm:indep-pi-system, $\mathcal{F}_{s+}$ and $\sigma(W_t : t \ge 0)$ are independent.
-:::
-
-::: lean prop:bpth-markov
 :::
 
 The proof uses the right-continuity of the paths in one step: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (@prop:brown-blumenthal).

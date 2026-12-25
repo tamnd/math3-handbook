@@ -50,9 +50,9 @@ assert YB < XA                                   # A' and B' meet inside sigma, 
 
 ALT = ("A square cut by the diagonal c into a lower triangle sigma and an upper triangle tau. The bottom and the top "
        "are the edge a, the two sides the edge b. A vertical coloured line A prime crosses the bottom, the diagonal "
-       "and the top; a horizontal line B prime in a second colour crosses the two sides and the diagonal. In sigma a "
-       "solid arrow runs along the bottom and a dashed arrow along the right side; in tau a solid arrow runs along "
-       "the left side and a dashed arrow along the top.")
+       "and the top; a dashed horizontal line B prime in a second colour crosses the two sides and the diagonal. The "
+       "two lines meet in one dot, in sigma. In sigma a solid arrow runs along the bottom and a dashed arrow along "
+       "the right side; in tau a solid arrow runs along the left side and a dashed arrow along the top.")
 
 
 @figure("g5-cup-torus-delta", size=(FULL * 0.5, 2.3), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: "Các hàm trên mặt cầu"
 source: content/G12-lie-groups/06-representations-su2/06-sutw-harmonics.md
-source_hash: "9a51919f"
+source_hash: "b13ada2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $SO(3)$ tác động lên các hàm trên $\mathbb{R}^3$ và trên mặt cầu �
 
 ::: definition def:sutw-harmonic-polynomial (Đa thức điều hòa)
 Một **đa thức điều hòa** bậc $l$ là một đa thức thuần nhất $p \in \mathcal{P}_l$ với $Lp = 0$. Không gian các đa thức này là $\mathcal{H}_l$.
+:::
+
+::: lean def:sutw-harmonic-polynomial
 :::
 
 Không gian $\mathcal{H}_l$ bất biến. Mọi hằng số và mọi hàm tuyến tính đều điều hòa. Một dạng toàn phương điều hòa nếu ma trận của nó có vết $0$, và một cơ sở của $\mathcal{H}_2$ là $xy$, $yz$, $xz$, $x^2 - y^2$, $2z^2 - x^2 - y^2$ (@fig:sutw-harmonics).

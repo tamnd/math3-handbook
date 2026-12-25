@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.24pt" height="164.31pt" viewBox="0 0 314.24 164.31">
 <!-- figure n3-sw-square-root from figs/N3/n3-sw-square-root.py, function square_root; fig:sw-square-root -->
-<metadata id="m3-figure">{"name": "n3-sw-square-root", "source": "figs/N3/n3-sw-square-root.py", "function": "square_root", "labels": ["fig:sw-square-root"], "sha256": "d83e7835306b4d183a14c0c56eddba02385467f43feaca73735366028d896d59", "alt": "Five error curves over [0, 1], plotted against the square root of t, all starting at 0. The top one rises to 0.5 at t = 1. The other four are humps that rise fast, peak near the left end and fall slowly; each is lower than the one before and peaks closer to 0. Dashed horizontal lines in the same colours mark the bounds 2/(n+1)."}</metadata>
+<metadata id="m3-figure">{"name": "n3-sw-square-root", "source": "figs/N3/n3-sw-square-root.py", "function": "square_root", "labels": ["fig:sw-square-root"], "sha256": "12ec2f077193612e93c8edae4e66e459f2a3a83742afa3a8fe46f513fe71f44b", "alt": "Five error curves over [0, 1], plotted against the square root of t, all starting at 0. The top one rises to 0.5 at t = 1. The other four are humps; each is lower than the one before and peaks closer to 0. Dashed horizontal lines in the colours of the humps mark their bounds 2/(n+1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

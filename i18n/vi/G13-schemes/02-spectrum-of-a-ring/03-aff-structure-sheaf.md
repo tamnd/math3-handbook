@@ -1,7 +1,7 @@
 ---
 title: "Bó cấu trúc"
 source: content/G13-schemes/02-spectrum-of-a-ring/03-aff-structure-sheaf.md
-source_hash: "137196bc"
+source_hash: "6b75ba0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $f, g \in A$. Các điều sau tương đương.
 
 ::: proof
 Sự tương đương của 1 và 2 là @exr:prsp-basic-open. Nếu $f^n = bg$ thì $g \cdot b/f^n = 1$ trong $A_f$. Ngược lại, cho $g \cdot b/f^m = 1$ trong $A_f$. Khi đó $f^r(gb - f^m) = 0$ trong $A$ với một $r \ge 0$ nào đó, nên $f^{r + m} = f^r b \cdot g$. Nhân với $f$ nếu $r + m = 0$. Đây là điều kiện 2.
+:::
+
+::: lean lem:aff-basic-inclusion
 :::
 
 Vậy một hàm có nghịch đảo trên $D(f)$ khi và chỉ khi nó không có không điểm nào ở đó. Điều này gợi ý một định nghĩa hoàn toàn không dùng chữ $f$. Với một tập mở cơ bản $U$, gọi
@@ -93,7 +96,7 @@ Chứng minh này dùng ba lần việc chỉ có hữu hạn $f_i$. Số mũ $N
 
 ## Bó
 
-::: theorem thm:aff-structure-sheaf (Bó cấu trúc của một phổ)
+::: theorem thm:aff-structure-sheaf (Bó cấu trúc của một phổ) {lean="none: thư viện này chưa phát biểu các lát cắt trên các tập mở cơ sở"}
 Cho $A$ là một vành và $X = \operatorname{Spec} A$.
 
 1. Có một bó vành $\mathcal{O}_X$ trên $X$ với $\mathcal{O}_X(D(f)) = A_f$ với mọi $f \in A$, và với các ánh xạ thu hẹp giữa các vành này tương thích với các đồng cấu từ $A$. Bó này là duy nhất sai khác một đẳng cấu duy nhất. Nói riêng, $\Gamma(X, \mathcal{O}_X) = A$.
@@ -118,6 +121,9 @@ Cùng chứng minh đó dùng được cho một môđun. Khi thay $\mathcal{O}(
 Bó $\mathcal{O}_X$ của @thm:aff-structure-sheaf là **bó cấu trúc của một phổ** $X = \operatorname{Spec} A$. Từ đây $\operatorname{Spec} A$ có nghĩa là không gian vành địa phương $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. Một **lược đồ afin** là một không gian vành địa phương đẳng cấu với $\operatorname{Spec} A$ với một vành $A$ nào đó. Một *cấu xạ giữa các lược đồ afin* là một cấu xạ giữa các không gian vành địa phương.
 :::
 
+::: lean def:aff-affine-scheme
+:::
+
 Với vành không, ta được không gian rỗng, và vành các hàm duy nhất của không gian này là vành không. Vậy không gian rỗng với vành này là một lược đồ afin, $\operatorname{Spec} 0 = \varnothing$. Một trường $k$ cho một điểm với vành $k$. Các trường đẳng cấu cho các lược đồ đẳng cấu, nhưng $\operatorname{Spec}\mathbb{Q}$ và $\operatorname{Spec}\mathbb{R}$ khác nhau, dù mỗi không gian chỉ là một điểm.
 
 ::: proposition prop:aff-basic-affine (Các tập mở cơ bản là afin)
@@ -128,6 +134,9 @@ Cho $X = \operatorname{Spec} A$ và $f \in A$. Không gian con mở $(D(f), \mat
 Phép lấy iđêan co theo $A \to A_f$ là một song ánh từ $\operatorname{Spec} A_f$ đến tập các iđêan nguyên tố không chứa $f$ (@thm:lclz-prime-correspondence), tức là $D(f)$. Nó liên tục (@prop:prsp-functorial). Tập mở cơ bản của $a/f^n$ trong $\operatorname{Spec} A_f$ là tập mở cơ bản của $a/1$, vì $f$ là một phần tử khả nghịch. Ảnh của tập này là $D(a) \cap D(f) = D(af)$, một tập mở. Vậy song ánh này là một phép đồng phôi.
 
 Các tập $D(g)$ với $D(g) \subseteq D(f)$ tạo thành một cơ sở của $D(f)$ đóng với các giao. Trên cơ sở này hai bó có các giá trị $\mathcal{O}_X(D(g)) = A_g$ và $(A_f)_g = A_{fg}$. Vì $D(fg) = D(g)$, chúng đẳng cấu chính tắc với nhau theo @lem:aff-canonical, và các đẳng cấu đó tương thích với các thu hẹp. Theo @thm:lrs-basis hai bó đẳng cấu với nhau.
+:::
+
+::: lean prop:aff-basic-affine
 :::
 
 ::: pitfall pit:aff-section-formula (Một hàm trên một tập mở không nhất thiết là một phân thức)

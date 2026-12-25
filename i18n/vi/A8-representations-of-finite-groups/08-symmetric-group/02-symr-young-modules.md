@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con Young và môđun hoán vị"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/02-symr-young-modules.md
-source_hash: "6ed3b8e1"
+source_hash: "6a2056db"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ R_1 = \{1, \dots, \lambda_1\}, \quad R_2 = \{\lambda_1 + 1, \dots, \lambda_1 
 **Nhóm con Young** $S_\lambda$ là nhóm con gồm các hoán vị $\sigma \in S_n$ thỏa $\sigma(R_i) = R_i$ với $i = 1, \dots, k$.
 :::
 
+::: lean def:symr-young-subgroup
+:::
+
 Một hoán vị trong $S_\lambda$ là một danh sách các hoán vị của các khối, mỗi khối một hoán vị. Vậy $S_\lambda \cong S_{\lambda_1} \times \dots \times S_{\lambda_k}$, và $|S_\lambda| = \lambda_1! \cdots \lambda_k!$. Chẳng hạn, $S_{(n)} = S_n$, $S_{(1^n)} = 1$, và $S_{(2, 2)} = \{1, (1\ 2), (3\ 4), (1\ 2)(3\ 4)\}$. Nếu $B_1, \dots, B_k$ là các khối bất kỳ cắt $\{1, \dots, n\}$ với $|B_i| = \lambda_i$, hãy chọn $s \in S_n$ với $s(R_i) = B_i$. Khi đó nhóm con ổn định của mọi $B_i$ là $sS_\lambda s^{-1}$. Vậy thứ tự của các khối và việc chọn phần tử của chúng chỉ thay $S_\lambda$ bằng một liên hợp.
 
 ## Tabloid
@@ -25,6 +28,9 @@ Một cách điền biểu đồ của $\lambda$ đặt các số $1, \dots, n$ 
 
 ::: definition def:symr-tabloid (Tabloid)
 Hai cách điền của $\lambda$ là tương đương hàng nếu mỗi hàng của cách điền này chứa cùng một tập số như hàng tương ứng của cách điền kia. Một **tabloid** có dạng $\lambda$ là một lớp các cách điền tương đương hàng. Ta viết $\{t\}$ cho tabloid của một cách điền $t$.
+:::
+
+::: lean def:symr-tabloid
 :::
 
 Vậy một tabloid là một danh sách $(T_1, \dots, T_k)$ các tập rời nhau với $|T_i| = \lambda_i$ phủ $\{1, \dots, n\}$: đó là các hàng của một cách điền, không có thứ tự bên trong mỗi hàng. Ta vẽ nó như cách điền chỉ có các đường kẻ giữa các hàng. Quy tắc $\sigma\{t\} = \{\sigma t\}$ được định nghĩa tốt, vì $\sigma$ biến các hàng bằng nhau thành các hàng bằng nhau. Số tabloid có dạng $\lambda$ là hệ số đa thức
@@ -39,6 +45,9 @@ Sáu tabloid có dạng $(2, 2)$. Mỗi tabloid là một cách chọn hai số 
 
 ::: definition def:symr-permutation-module (Môđun hoán vị Young)
 **Môđun hoán vị Young** $M^\lambda$ là biểu diễn hoán vị của $S_n$ trên các tabloid có dạng $\lambda$, trên $\mathbb{C}$ (@def:rgal-permutation). Đặc trưng của nó được viết là $\xi^\lambda$.
+:::
+
+::: lean def:symr-permutation-module
 :::
 
 Tác động lên các tabloid là bắc cầu, vì $S_n$ bắc cầu trên các cách điền. Tabloid $\{t_0\}$ có các hàng $R_1, \dots, R_k$ có nhóm con ổn định $S_\lambda$. Theo @prop:indr-induced-perm,

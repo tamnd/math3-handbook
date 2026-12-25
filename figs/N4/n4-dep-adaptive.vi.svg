@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.62pt" viewBox="0 0 378.1 162.62">
 <!-- figure n4-dep-adaptive from figs/N4/n4-dep-adaptive.py, function adaptive_fig; fig:dep-adaptive -->
-<metadata id="m3-figure">{"name": "n4-dep-adaptive", "source": "figs/N4/n4-dep-adaptive.py", "function": "adaptive_fig", "labels": ["fig:dep-adaptive"], "sha256": "0a9889f83e722480220268467edb28df38bcc676643648be4799340c26d77400", "alt": "Two panels. Left: an ellipse with the origin near its right end, and dots on it at the points where the solver stops; the dots are far apart on the left part of the ellipse and crowd together where the curve turns sharply around the origin. Right: the step size against the time on a logarithmic scale; it is about 0.4 at the start and the end and drops to about 0.015 in the middle, at the time pi."}</metadata>
+<metadata id="m3-figure">{"name": "n4-dep-adaptive", "source": "figs/N4/n4-dep-adaptive.py", "function": "adaptive_fig", "labels": ["fig:dep-adaptive"], "sha256": "6f0fcc016eb2e65e9e6f0e305980163cb74ed6a5ae49bb9e04081a8709d25b4a", "alt": "Two panels. Left: an ellipse with the origin near its right end, and dots on it at the points where the solver stops; the dots are far apart on the left part of the ellipse and crowd together where the curve turns sharply around the origin. Right: the step size against the time on a logarithmic scale; after a first step of 0.1 it is almost 0.5, drops to about 0.015 in the middle, at the time pi, and climbs back to almost 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,6 +18,9 @@ Let $n \geq 1$. A $\mathbb{Z}/n$-module is the same thing as an abelian group $A
 If $A$ is a $\mathbb{Z}/n$-module, then it is a $\mathbb{Z}$-module through $\mathbb{Z} \to \mathbb{Z}/n$, so $ka$ is the $k$-th multiple of $a$, and $na = (n + n\mathbb{Z})a = 0 \cdot a = 0$. Conversely, if $na = 0$ for all $a$, then $ka$ depends only on $k + n\mathbb{Z}$, since $(k + nt)a = ka + t(na) = ka$. So the product $(k + n\mathbb{Z})a = ka$ is well defined, and the four axioms of a module hold because they hold for the product of $\mathbb{Z}$.
 :::
 
+::: lean prop:lmod-zn-modules
+:::
+
 So $\mathbb{Z}/4 \oplus \mathbb{Z}/2$ is a module over $\mathbb{Z}/4$ and over $\mathbb{Z}/8$, but not over $\mathbb{Z}/2$, since $2 \cdot (1, 0) \neq 0$. A module over $\mathbb{Z}/p$ for a prime $p$ is a vector space over the field $\mathbb{F}_p$.
 
 ## Modules over k[x]
@@ -38,7 +41,7 @@ The three modules have the same vector space and different rings of endomorphism
 
 The ring $k[x, y]$ of polynomials in two variables gives a new kind of module. Its two variables commute, so their actions must commute.
 
-::: proposition prop:lmod-commuting-pairs (Modules over k[x, y])
+::: proposition prop:lmod-commuting-pairs (Modules over k[x, y]) {lean="none: this library has only one direction, and only for part 1"}
 Let $k$ be a field and $V$ a vector space over $k$.
 
 1. A $k[x, y]$-module structure on $V$ is the same thing as a pair of linear maps $X, Y: V \to V$ with $XY = YX$. The product is $f \cdot v = f(X, Y)v$.

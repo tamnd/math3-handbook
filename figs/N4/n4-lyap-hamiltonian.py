@@ -46,9 +46,9 @@ EIGHT = [(list(zip(U[U >= 0], EIGHT_Y[U >= 0])) + list(zip(U[U >= 0][::-1], -EIG
          (list(zip(U[U <= 0], EIGHT_Y[U <= 0])) + list(zip(U[U <= 0][::-1], -EIGHT_Y[U <= 0][::-1])))]
 assert all(np.max(np.abs(H(np.array(e)))) < 1e-12 for e in EIGHT)
 
-ALT = ("A wide picture of the plane. Closed curves: two small ovals about (-1, 0) and (1, 0), a figure eight "
-       "through the origin in the accent colour, and two larger closed curves around it. Arrows show clockwise "
-       "motion around the points (-1, 0) and (1, 0).")
+ALT = ("A wide picture of the plane. Closed curves: two small ovals about each of the points (-1, 0) and (1, 0), a "
+       "figure eight through the origin in the accent colour, and two larger closed curves around it. Arrows show "
+       "clockwise motion around the points (-1, 0) and (1, 0).")
 H_IN = 2.1
 
 

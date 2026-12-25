@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ"
 source: content/G13-schemes/03-schemes-and-gluing/02-schm-schemes.md
-source_hash: "a9855362"
+source_hash: "7565c3a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Một **lược đồ** là một [[locally-ringed-space|không gian vành địa phương]] $X$ trong đó mọi điểm có một lân cận mở $U$ sao cho $(U, \mathcal{O}_X|_U)$ là một [[affine-scheme|lược đồ afin]]. Một *cấu xạ giữa các lược đồ* là một cấu xạ giữa các không gian vành địa phương.
 
 Một tập mở $U \subseteq X$ là *afin* nếu $(U, \mathcal{O}_X|_U)$ là một lược đồ afin. Một *phủ mở afin* của $X$ là một phủ gồm các tập mở afin.
+:::
+
+::: lean def:schm-scheme
 :::
 
 Vậy một cấu xạ giữa các lược đồ là một ánh xạ liên tục cùng với một phép kéo lùi các hàm gửi không điểm đến không điểm (@prop:lrs-vanish). Với một lược đồ $X$ và một vành $A$, @thm:aff-adjunction cho mọi cấu xạ $X \to \operatorname{Spec} A$: chúng là các đồng cấu vành $A \to \Gamma(X, \mathcal{O}_X)$.
@@ -46,6 +49,9 @@ Cho $X$ là một lược đồ.
 1. Cho $W$ là một tập mở và $x \in W$. Điểm $x$ có một lân cận mở afin $U$. Các tập mở cơ bản của $U$ là một cơ sở của tôpô của $U$, nên một trong số đó chứa $x$ và nằm trong $W \cap U$. Tập ấy là afin.
 2. Theo phần 1, mỗi điểm của $U$ có một lân cận mở afin nằm trong $U$.
 3. Chọn $f \in \mathcal{O}_X(U)$ với $x \in U_f \subseteq U \cap V$, rồi chọn $g \in \mathcal{O}_X(V)$ với $x \in V_g \subseteq U_f$. Đặt $W = V_g$. Thu hẹp của $g$ lên $U_f$ là một phần tử của $\mathcal{O}_X(U)_f$, nên nó là $h/f^n$ với $h \in \mathcal{O}_X(U)$. Tập $W$ gồm các điểm của $U_f$ mà tại đó $g$ khác $0$. Trên $U_f$ hàm $f$ là một phần tử khả nghịch, nên đây là các điểm của $U_f$ mà tại đó $h$ khác $0$. Vậy $W = U_f \cap U_h = U_{fh}$.
+:::
+
+::: lean prop:schm-basis
 :::
 
 Lược đồ $(U, \mathcal{O}_X|_U)$ là một **lược đồ con mở** của $X$. Một cấu xạ $Y \to X$ có ảnh nằm trong $U$ cũng chính là một cấu xạ $Y \to U$, như ta đã thấy trong @sec:lrs-open.

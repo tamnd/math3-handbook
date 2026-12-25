@@ -29,6 +29,9 @@ $$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong 
 by @thm:hadj-adjunction and @prop:hadj-sums-products. Follow $f$ through them. By part 3 of @thm:hadj-adjunction, it goes to $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$, then to $(f(1 \otimes \iota_i))_i$, and last to $fu$. So the composite is $u^*$, and part 2 gives the claim.
 :::
 
+::: lean prop:hadj-left-adjoint
+:::
+
 Parts 3 and 4 are the second half of @thm:tnsm-right-exact and of @prop:tnsm-direct-sums. The first halves follow in the same way from the adjunction for right modules (@exr:hadj-right-adjunction). The proof never used the construction of $M \otimes_R N$. So the same results hold for extension of scalars and for induced modules: $S \otimes_R -$ and $\operatorname{Ind}_H^G$ keep cokernels and direct sums.
 
 ## The other side

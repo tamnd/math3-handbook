@@ -11,6 +11,9 @@ Let $B$ be a subalgebra of an algebra $A$. The **centralizer of a subalgebra** $
 $$ C_A(B) = \{ x \in A : xb = bx \text{ for all } b \in B \} . $$
 :::
 
+::: lean def:csa-centralizer
+:::
+
 The set $C_A(B)$ is a subalgebra of $A$. Also $C_A(A)$ is the center of $A$, $C_A(k) = A$, and $B \subseteq B'$ gives $C_A(B') \subseteq C_A(B)$. Each subalgebra lies in the centralizer of its centralizer: $B \subseteq C_A(C_A(B))$. If $B$ is commutative, then $B \subseteq C_A(B)$.
 
 **The complex numbers in the quaternions.** Let $\mathbb{C} = \mathbb{R} + \mathbb{R}i$ in $\mathbb{H}$. The proof of @prop:csa-quaternion-simple gives $ix - xi = 2x_2\, ij - 2x_3\, j$ for $a = -1$. So $x$ commutes with $i$ exactly when $x_2 = x_3 = 0$, and $C_{\mathbb{H}}(\mathbb{C}) = \mathbb{C}$. Here $\dim \mathbb{C} \cdot \dim C_{\mathbb{H}}(\mathbb{C}) = 2 \cdot 2 = \dim \mathbb{H}$.

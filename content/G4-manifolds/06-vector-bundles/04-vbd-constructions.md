@@ -21,6 +21,9 @@ Let $E$ and $F$ be vector bundles over $M$ of ranks $k$ and $l$. Their **Whitney
 $$ \begin{pmatrix} g_{\alpha\beta} & 0 \\ 0 & h_{\alpha\beta} \end{pmatrix} . $$ {#eq:vbd-sum-transition}
 :::
 
+::: lean def:vbd-whitney-sum
+:::
+
 The block matrices satisfy @eq:vbd-cocycle since each block does, so @thm:vbd-cocycle applies. We can always use one cover for both bundles: take the intersections $U_\alpha \cap V_\beta$ of the two covers. The trivializations $\Phi_\alpha \oplus \Psi_\alpha$ identify $E_p \oplus F_p$ with $\mathbb{R}^k \times \mathbb{R}^l$, and their transition functions are @eq:vbd-sum-transition.
 
 ::: example ex:vbd-sum-tangent-normal (Tangent plus normal)
@@ -65,6 +68,9 @@ A smooth map $f \colon N \to M$ lets us move a bundle over $M$ back to $N$. The 
 Let $\pi \colon E \to M$ be a vector bundle of rank $k$, and $f \colon N \to M$ a smooth map. The **pullback bundle** is
 $$ f^*E = \{ (q, v) \in N \times E : f(q) = \pi(v) \} , \qquad (q, v) \mapsto q , $$ {#eq:vbd-pullback}
 with the fibre $(f^*E)_q = \{ q \} \times E_{f(q)}$. If $E$ has the transition functions $g_{\alpha\beta}$ on the cover $(U_\alpha)$, then $f^*E$ has the transition functions $g_{\alpha\beta} \circ f$ on the cover $(f^{-1}(U_\alpha))$.
+:::
+
+::: lean def:vbd-pullback
 :::
 
 The local trivializations are $(q, v) \mapsto (q, \mathrm{pr}_2 \Phi_\alpha(v))$ over $f^{-1}(U_\alpha)$, and their transition functions are $g_{\alpha\beta}(f(q))$. These form a cocycle, so @thm:vbd-cocycle gives the smooth structure. The map $(q, v) \mapsto v$ is a bundle homomorphism $f^*E \to E$ over $f$ that is an isomorphism on each fibre.

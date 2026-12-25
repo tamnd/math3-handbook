@@ -73,6 +73,9 @@ Input: sizes $n$ and $m$. Output: the bi-invertible maps $\mathrm{Fin}\,n \to \m
 3. Keep $f$ when it has both.
 :::
 
+::: lean alg:idty-equivs
+:::
+
 The example `Example_equivs` prints the four maps $\mathrm{Bool} \to \mathrm{Bool}$, with `false` as 0 and `true` as 1, and then the counts $k/M$ for $n, m \le 3$:
 
 ```text

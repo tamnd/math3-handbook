@@ -10,6 +10,9 @@ The matrix rings $M_n(D)$ are simple and left Artinian. Wedderburn proved in 190
 Let $R$ be a simple ring that is left Artinian. Then $R \cong M_n(D)$ for a division ring $D$ and an integer $n \geq 1$. The integer $n$ is unique, and $D$ is unique up to isomorphism.
 :::
 
+::: lean thm:artw-wedderburn
+:::
+
 The proof has four steps (@fig:artw-wedderburn-plan). The ring $R$ has a minimal left ideal $L$. Then ${}_R R$ is a sum of copies of $L$. The endomorphisms of ${}_R R$ are the ring $R^{\mathrm{op}}$, and the endomorphisms of $L^n$ are matrices.
 
 ::: figure fig:artw-wedderburn-plan {fig=a6-artw-wedderburn-plan width=1.0}

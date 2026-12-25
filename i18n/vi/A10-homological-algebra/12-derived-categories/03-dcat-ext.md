@@ -1,7 +1,7 @@
 ---
 title: "Phạm trù abel ở bên trong"
 source: content/A10-homological-algebra/12-derived-categories/03-dcat-ext.md
-source_hash: "614948af"
+source_hash: "b904b16a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Hàm tử $\mathcal{A} \to \mathsf{D}(\mathcal{A})$ đặt một vật vào bậ
 Hàm tử $H^0$ gửi $Q(f)$ đến $f$ với $f\colon A \to B$ trong $\mathcal{A}$. Vậy hàm tử là trung thành. Với phần còn lại, cho $A \xleftarrow{s} W \xrightarrow{g} B$ là một mái. Vì $H^i(W) \cong H^i(A) = 0$ với $i > 0$, phép nhúng $\tau^{\le 0}W \to W$ là một tựa đẳng cấu, và ta có thể thay $W$ bằng $\tau^{\le 0}W$. Vậy cho $W^i = 0$ với $i > 0$. Một cấu xạ từ $W$ đến một vật ở bậc $0$ là một cấu xạ $W^0 \to B$ bằng $0$ trên ảnh của $d^{-1}$. Vậy nó phân tích qua cấu xạ chính tắc $c\colon W \to W^0/\operatorname{im} d^{-1} = H^0(W)$. Cho $s = \bar{s}c$ và $g = \bar{g}c$. Khi đó $\bar{s} = H^0(s)$ là một đẳng cấu của $\mathcal{A}$, và $c$ là một tựa đẳng cấu. Vậy $Q(g)Q(s)^{-1} = Q(\bar{g}\bar{s}^{-1})$, và hàm tử là đầy.
 
 Nếu $H^i(X) = 0$ với $i \neq 0$, thì $X \leftarrow \tau^{\le 0}X \to H^0(X)$ là các tựa đẳng cấu theo @prop:chcx-truncation.
+:::
+
+::: lean thm:dcat-embedding
 :::
 
 Vậy ta viết $A$ cho một vật và cho phức của nó. Giữa $A$ và một vật đã dịch chuyển $B[n]$ có thể có những cấu xạ mới, và ta đã biết chúng.
@@ -44,6 +47,9 @@ $$ \operatorname{Ext}^n(A, B) \cong \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}
 *Phần 3.* Cho $\varepsilon\colon P \to A$ là một giải thức xạ ảnh, $i\colon B \to E$ là phép nhúng, và cho $\lambda\colon P_0 \to E$ và $k\colon P_1 \to B$ như trong @lem:exto-class, nên $ik = \lambda d_1$ và $c(\xi) = -[k]$. Cặp $(k, \lambda)$ là một cấu xạ $P \to \operatorname{cone}(i)$. Hợp thành của nó với $\varphi\colon \operatorname{cone}(i) \to A$ là $\varepsilon$, và hợp thành của nó với $\pi\colon \operatorname{cone}(i) \to B[1]$ là $k$. Vậy $h = Q(\pi)Q(\varphi)^{-1} = Q(k)Q(\varepsilon)^{-1}$, tức là $[k] = -c(\xi)$.
 
 Bây giờ cho $\mathcal{A}$ chỉ có đủ vật nội xạ. Cho $\eta\colon B \to I$ và $\eta'\colon A \to K$ là các giải thức nội xạ, và cho $p$ là cấu xạ $E \to A$. Theo @thm:resl-horseshoe, $E$ có một giải thức với các số hạng $I^j \oplus K^j$, vi phân $d(x, y) = (dx + \tau y, dy)$ và cấu xạ đầu tiên $e \mapsto (\mu e, \eta'pe)$, trong đó $\mu i = \eta$. Khi đó $d\mu + \tau\eta'p = 0$. Phần tử nâng $(0, \eta')$ của $1_A$ có đối bờ $\tau\eta'$, nên $c(\xi) = \delta(1_A) = -[g]$, trong đó $g\colon A \to I^1$ thỏa mãn $gp = d\mu$. Các ánh xạ $m(b, e) = \mu e$ trên $\operatorname{cone}(i)$ thỏa mãn $dm + md = \eta[1]\pi - g\varphi$, vì $d$ có dấu $-1$ trong $I[1]$. Vậy $Q(\eta[1])h = Q(g)$, và $h$ là $[g] = -c(\xi)$.
+:::
+
+::: lean thm:dcat-ext
 :::
 
 Dấu trong phần 3 đến từ thứ tự của các số hạng trong nón. Nó là $-1$ với mọi mở rộng, nên người ta thường bỏ nó đi. Trong cuốn sách này ta giữ nó, và nó phù hợp với $H^i(h) = -\delta$ cho các phức.

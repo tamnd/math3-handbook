@@ -54,10 +54,10 @@ ORB = [rk4(f, np.array(p), 0.0, 40.0, 8000)[1][::4] for p in STARTS]
 UNST = [u[:8000:2] for u in UNST]
 
 ALT = ("The plane of x and y from -2 to 2 and -1.5 to 1.5. An open circle at the origin and filled dots at (1, 0) "
-       "and (-1, 0). A solid accent curve comes into the origin from upper left and lower right after winding "
-       "between the dots; a dashed accent curve leaves the origin to both sides and spirals into the two dots. Short "
-       "muted dashed lines through the origin touch the two accent curves there. A few black curves spiral into the "
-       "dots.")
+       "and (-1, 0). A solid accent curve comes into the origin from upper left and lower right after passing around "
+       "the outside of the dots; a dashed accent curve leaves the origin to both sides and spirals into the two "
+       "dots. Short muted dashed lines through the origin touch the two accent curves there. A few black curves "
+       "spiral into the dots.")
 H_IN = 2.3
 
 

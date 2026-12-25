@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.02pt" height="169.85pt" viewBox="0 0 357.02 169.85">
 <!-- figure n5-rmt-opening from figs/N5/n5-rmt-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n5-rmt-opening", "source": "figs/N5/n5-rmt-opening.py", "function": "opening", "labels": [], "sha256": "071237b940c4e1e19a8f3dddba56b17f90dc7efdb97c39d0ca354e38f31f9a0d", "alt": "Two panels. On the left, the unit disc with a slit along the negative real radius, filled with a curved grid of closed curves around the point one half and of arcs that leave it; the curves crowd near the slit and near the circle. On the right, the unit disc with four circles about the centre and sixteen radii."}</metadata>
+<metadata id="m3-figure">{"name": "n5-rmt-opening", "source": "figs/N5/n5-rmt-opening.py", "function": "opening", "labels": [], "sha256": "ed6404190c9ae6f5beb29b8f7be4bbc4d4981be1b124e7ea7d7a834b4307d14f", "alt": "Two panels. On the left, the unit disc with a slit along the negative real radius, filled with a curved grid of closed curves around the point one half and of arcs that leave it; the curves crowd near the end of the slit at 0 and near the right side of the circle. On the right, the unit disc with four circles about the centre and sixteen radii."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

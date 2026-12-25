@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.62pt" height="81.79pt" viewBox="0 0 334.62 81.79">
-<!-- figure g5-shom-simplices from figs/G5/g5-shom-simplices.py, function plot; fig:shom-simplices -->
-<metadata id="m3-figure">{"name": "g5-shom-simplices", "source": "figs/G5/g5-shom-simplices.py", "function": "plot", "labels": ["fig:shom-simplices"], "sha256": "eabb572d647b25fccd69a84785fe9625c80ac04be00ccfbc3328b3e18b2078d8", "alt": "Four pictures. A single point e zero. A segment from e zero to e one with an arrow. A triangle with vertices e zero, e one, e two and arrows on its edges from lower to higher index. A tetrahedron with vertices e zero to e three, arrows on its six edges, and the face e one e two e three shaded."}</metadata>
+<!-- figure g5-shom-simplices from figs/G5/g5-shom-simplices.py, function plot; no label -->
+<metadata id="m3-figure">{"name": "g5-shom-simplices", "source": "figs/G5/g5-shom-simplices.py", "function": "plot", "labels": ["fig:shom-simplices"], "sha256": "93913a157a7cd1ce2a1860203d71e7271a6904fc5c62aab5b395fc0f2ec9ef58", "alt": "Four pictures. A single point e zero. A segment from e zero to e one with an arrow. A triangle with vertices e zero, e one, e two and arrows on its edges from lower to higher index. A tetrahedron with vertices e zero to e three, arrows on its six edges, and the face e one e two e three shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,12 +156,12 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="327.255" y="57.047"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 308.71 26.61 L 301.76 26.61 C 301.21 26.61 300.77 27.05 300.77 27.6 L 300.77 33.77 C 300.77 34.32 301.21 34.76 301.76 34.76 L 308.71 34.76 C 309.26 34.76 309.7 34.32 309.7 33.77 L 309.7 27.6 C 309.7 27.05 309.26 26.61 308.71 26.61 Z M 308.71 26.61 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 301.64 27.6 L 294.69 27.6 C 294.14 27.6 293.7 28.04 293.7 28.59 L 293.7 34.75 C 293.7 35.3 294.14 35.75 294.69 35.75 L 301.64 35.75 C 302.19 35.75 302.63 35.3 302.63 34.75 L 302.63 28.59 C 302.63 28.04 302.19 27.6 301.64 27.6 Z M 301.64 27.6 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="302.257" y="31.588"/>
+<use xlink:href="#glyph-0-0" x="295.186" y="32.577"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="304.944" y="33.257"/>
+<use xlink:href="#glyph-1-2" x="297.873" y="34.247"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 307.86 1.99 L 300.91 1.99 C 300.36 1.99 299.92 2.43 299.92 2.98 L 299.92 9.2 C 299.92 9.75 300.36 10.19 300.91 10.19 L 307.86 10.19 C 308.41 10.19 308.86 9.75 308.86 9.2 L 308.86 2.98 C 308.86 2.43 308.41 1.99 307.86 1.99 Z M 307.86 1.99 "/>
 <g fill="#1f2328">

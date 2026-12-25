@@ -1,7 +1,7 @@
 ---
 title: "Định lý hồi quy Poincaré"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/06-hmec-recurrence.md
-source_hash: "289c04f8"
+source_hash: "da1ba0ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $D \subseteq \mathbb{R}^d$ mở và bị chặn. Cho $\Phi \colon D \to D$ �
     Các hình cầu $K_i$ lồng nhau và compact, nên chúng có một điểm chung $y$. Với $i \ge 2$ cả $y$ và $\Phi^{k_i}(y)$ đều nằm trong $K_{i-1}$, nên khoảng cách của chúng không quá $2/(i - 1)$. Do đó $\Phi^{k_i}(y) \to y$. Vì $y \in U$ và $U$ mở, $\Phi^{k_i}(y) \in U$ với mọi $i$ đủ lớn.
 :::
 
+::: lean thm:hmec-poincare-recurrence
+:::
+
 Vì $U$ là một tập mở bất kỳ, các điểm $y$ của phần 2 trù mật trong $D$. Định lý không nói rằng mọi điểm đều quay lại. Poincaré đã nói nhiều hơn: các điểm chỉ quay lại $U$ hữu hạn lần là ngoại lệ [@poincare1890, §8]. Phát biểu đó cần một độ đo của những tập không nhất thiết đo được Jordan, và N6 có nó.
 
 Chứng minh chỉ dùng thể tích, cận $V$, và việc $\Phi$ liên tục và đơn ánh. Vậy nó cũng dùng được trên một xuyến hay một hình trụ, với thể tích của một miền chứa $D$ thay cho hình hộp.
@@ -46,6 +49,9 @@ Cho $H$ là một hàm trơn trên một tập mở $P \subseteq \mathbb{R}^{2n}
 
 ::: proof
 Hàm $H$ không đổi dọc theo mỗi chuyển động, nên một chuyển động xuất phát trong $D$ ở lại trong $D$. Theo @thm:exu-blowup một chuyển động kết thúc tại một thời điểm hữu hạn rời khỏi mọi tập con compact của $P$. Vậy dòng xác định trên $D$ với mọi thời gian, và $\Phi_\tau$ ánh xạ $D$ vào $D$. Nó là đơn ánh, và định thức của nó là $1$ theo @thm:hmec-liouville, vì @eq:hmec-symplectic-matrix cho $(\det X)^2 = 1$, và $\det X$ liên tục theo thời gian và bằng $1$ lúc xuất phát. Bây giờ áp dụng @thm:hmec-poincare-recurrence.
+:::
+
+::: lean cor:hmec-recurrence-energy
 :::
 
 Cả hai giả thiết đều quan trọng. Với điểm tự do $H = \frac12p^2$ trên đường thẳng, các tập $\{H < E\}$ không bị chặn, và một trạng thái có $p > 0$ không bao giờ quay lại. Với con lắc tắt dần, thể tích co lại, và một tập mở nhỏ ở xa các trạng thái nghỉ có thể ra đi vĩnh viễn.

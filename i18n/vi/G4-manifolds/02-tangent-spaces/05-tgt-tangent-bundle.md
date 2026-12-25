@@ -1,7 +1,7 @@
 ---
 title: Phân thớ tiếp xúc
 source: content/G4-manifolds/02-tangent-spaces/05-tgt-tangent-bundle.md
-source_hash: "5ac22154"
+source_hash: "553e1fde"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mỗi điểm của $M$ có không gian tiếp xúc riêng của nó. Một trư
 **Phân thớ tiếp xúc** của một đa tạp trơn $M$ là hợp rời của các không gian tiếp xúc của nó,
 $$ TM = \bigsqcup_{p \in M} T_pM = \{ (p, v) : p \in M , \ v \in T_pM \} , $$
 với phép chiếu $\pi \colon TM \to M$, $\pi(p, v) = p$. Thớ $\pi^{-1}(p)$ là không gian tiếp xúc $T_pM$.
+:::
+
+::: lean def:tgt-tangent-bundle
 :::
 
 Ta thường viết $v$ thay cho $(p, v)$ khi $p$ đã rõ. Một bản đồ cho tọa độ trên phần của $TM$ nằm phía trên nó. Cho $(U, \varphi) = (x^i)$ là một bản đồ trơn của $M$. Mỗi $v \in T_pM$ với $p \in U$ có các thành phần $v^i = v(x^i)$ của @eq:tgt-components. Định nghĩa
@@ -36,6 +39,9 @@ Các phần tử của $D\tau(\mathbf{x})$ trơn theo $\mathbf{x}$, nên ánh x�
 5. Cho $\xi \ne \eta$ trong $TM$. Nếu $\pi(\xi) = \pi(\eta)$ thì có một miền bản đồ chứa cả hai. Nếu không, vì $M$ Hausdorff nên $\pi(\xi)$ và $\pi(\eta)$ nằm trong hai miền bản đồ rời nhau $U$ và $V$, và khi đó $\pi^{-1}(U)$ và $\pi^{-1}(V)$ rời nhau.
 
 Vậy $TM$ là một đa tạp tôpô $2n$ chiều, và các bản đồ tự nhiên tạo thành một tập bản đồ trơn. Trong bản đồ tự nhiên và $\varphi$, biểu diễn địa phương của $\pi$ là $(\mathbf{x}, \mathbf{v}) \mapsto \mathbf{x}$, một ánh xạ trơn.
+:::
+
+::: lean thm:tgt-tangent-bundle
 :::
 
 Ánh xạ chuyển @eq:tgt-bundle-transition tuyến tính trên mỗi thớ. Nó dời điểm gốc theo $\tau$ và dời vectơ theo ma trận $D\tau(\mathbf{x})$. Đây là khuôn mẫu của một phân thớ vectơ, khái niệm mà Chương 6 định nghĩa tổng quát.
@@ -70,6 +76,9 @@ Cho $F \colon M \to N$ trơn. Ánh xạ $dF \colon TM \to TN$, $dF(p, v) = \big(
 Trong các bản đồ tự nhiên, theo @eq:tgt-differential-coordinates, biểu diễn địa phương của $dF$ là
 $$ (\mathbf{x}, \mathbf{v}) \mapsto \big( \hat{F}(\mathbf{x}), \, D\hat{F}(\mathbf{x}) \mathbf{v} \big) , $$
 một ánh xạ trơn, vì các phần tử của $D\hat{F}(\mathbf{x})$ trơn. Quy tắc hợp thành là @thm:tgt-chain-rule tại mỗi điểm.
+:::
+
+::: lean prop:tgt-global-differential
 :::
 
 Chẳng hạn, vi phân của ánh xạ bao hàm $\iota \colon S^2 \to \mathbb{R}^3$ là ánh xạ $TS^2 \to T\mathbb{R}^3 = \mathbb{R}^3 \times \mathbb{R}^3$ biến $(\mathbf{p}, v)$ thành $(\mathbf{p}, d\iota_{\mathbf{p}}(v))$. Ảnh của nó là tập các cặp ở trên, và đây là nghĩa mà theo đó $TS^2$ là một tập của $\mathbb{R}^6$. Vi phân của một phép quay $A$ của $S^2$ là $(\mathbf{p}, \mathbf{v}) \mapsto (A\mathbf{p}, A\mathbf{v})$.

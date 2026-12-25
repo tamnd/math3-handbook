@@ -1,7 +1,7 @@
 ---
 title: "Các cấu xạ trơn"
 source: content/G13-schemes/10-smooth-morphisms/06-smo-smooth.md
-source_hash: "9ab98553"
+source_hash: "507d95eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $f = (f_1, \dots, f_r)$ là $r$ hàm của $n$ biến. Trong giải tích, t
 Một đại số $B$ trên $A$ là *trơn chuẩn* nếu nó đẳng cấu với
 $$ A[x_1, \dots, x_n]/(f_1, \dots, f_r) \quad\text{với}\quad 0 \le r \le n \quad\text{và}\quad \det\Bigl(\frac{\partial f_i}{\partial x_j}\Bigr)_{1 \le i, j \le r} \in B^\times . $$ {#eq:smo-standard}
 Một cấu xạ $f : X \to S$ của các lược đồ là *trơn* tại $x \in X$ nếu có các tập mở afin $U = \operatorname{Spec} B \ni x$ và $V = \operatorname{Spec} A$ với $f(U) \subseteq V$ sao cho $B$ là trơn chuẩn trên $A$. Số $n - r$ là **số chiều tương đối** của $f$ tại $x$. Nó là một **cấu xạ trơn các lược đồ** nếu nó trơn tại mỗi điểm. Nó là *trơn với số chiều tương đối $d$* nếu thêm vào đó $n - r = d$ tại mỗi điểm.
+:::
+
+::: lean def:smo-smooth
 :::
 
 Tập các điểm mà tại đó $f$ trơn là mở. Mệnh đề tiếp theo cho thấy $n - r$ không phụ thuộc vào cách trình bày. Định nghĩa trong [@grothendieck1967] thì khác: $f$ trình bày hữu hạn địa phương và có tính chất nâng của @sec:smo-lifting. Một dạng tương đương ở đó là “phẳng, trình bày hữu hạn địa phương, với các thớ chính quy hình học”. Việc các cấu xạ trơn là phẳng là @thm:flm-smooth trong Chương 11, và ta không dùng điều này trước đó.
@@ -30,6 +33,9 @@ là khớp, và nó chẻ ra trên các tập mở nhỏ.
 2. Câu hỏi có tính địa phương. Vậy theo @def:smo-smooth ta có thể lấy $S = \operatorname{Spec} A$, $Y = \operatorname{Spec} B$ và $X = \operatorname{Spec} C$, với $C = B[x_1, \dots, x_n]/(f_1, \dots, f_r)$ trơn chuẩn trên $B$. Cho $D : B \to M$ là một $A$-phép suy dẫn vào một $C$-môđun. Với $D(x_{r + 1}) = \dots = D(x_n) = 0$, các phần tử $D(x_1), \dots, D(x_r)$ phải là nghiệm của
 $$ f_i^D(x) + \sum_{j = 1}^{r} \frac{\partial f_i}{\partial x_j}\,D(x_j) = 0 \qquad (i = 1, \dots, r), $$
 trong đó $f_i^D$ có các hệ số của $f_i$ sau khi áp dụng $D$. Ma trận khả nghịch trên $C$, nên có một nghiệm, và $D$ mở rộng được lên $C$. Theo @thm:smo-sequences, ánh xạ thứ nhất là đơn ánh và chẻ ra.
+:::
+
+::: lean prop:smo-locally-free
 :::
 
 Chỉ cần một định thức con khác $0$ tại một điểm là đủ, vì ta có thể làm cho nó khả nghịch.
@@ -65,6 +71,9 @@ Cho $B = \mathbb{Z}[x, y]/(y^2 - x^3 + x)$ và $X = \operatorname{Spec} B$. Phé
 ::: proposition prop:smo-permanence (Đổi cơ sở và hợp thành)
 1. Nếu $X \to S$ là trơn với số chiều tương đối $d$ và $S' \to S$ là một cấu xạ bất kỳ thì $X \times_S S' \to S'$ là trơn với số chiều tương đối $d$. Nói riêng, các thớ $X_s$ là trơn trên các trường $\kappa(s)$.
 2. Nếu $f : X \to Y$ trơn tại $x$ và $g : Y \to S$ trơn tại $f(x)$ thì $g \circ f$ trơn tại $x$. Các số chiều tương đối cộng lại với nhau.
+:::
+
+::: lean prop:smo-permanence
 :::
 
 Chứng minh của phần 1 rất ngắn. Một cách trình bày @eq:smo-standard của $B$ trên $A$ là một cách trình bày của $B \otimes_A A'$ trên $A'$, và một đồng cấu vành gửi phần tử khả nghịch đến phần tử khả nghịch. Chứng minh của phần 2 là @exr:smo-composition.

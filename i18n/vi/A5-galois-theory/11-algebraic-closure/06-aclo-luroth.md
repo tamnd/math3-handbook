@@ -1,7 +1,7 @@
 ---
 title: Mở rộng siêu việt thuần túy và định lý Lüroth
 source: content/A5-galois-theory/11-algebraic-closure/06-aclo-luroth.md
-source_hash: "f65f4394"
+source_hash: "5cdce9de"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các mở rộng đơn giản nhất có bậc siêu việt $n$ là các trườ
 
 ::: definition def:aclo-pure (Mở rộng siêu việt thuần túy)
 Một mở rộng $L/K$ là một **mở rộng siêu việt thuần túy** khi $L = K(B)$ với một tập $B$ độc lập đại số trên $K$.
+:::
+
+::: lean def:aclo-pure
 :::
 
 Khi đó $B$ là một cơ sở siêu việt, và $L$ đẳng cấu với trường các hàm hữu tỉ theo các biến $x_b$, $b \in B$. Theo @thm:aclo-degree-invariant, mọi mở rộng $L/K$ là một mở rộng đại số của một mở rộng siêu việt thuần túy, $K \subseteq K(B) \subseteq L$, như trong @fig:aclo-tower.
@@ -30,6 +33,9 @@ $$ [K(t) : K(u)] = \max(\deg f, \deg g) . $$
 Còn phải chỉ ra rằng $F$ bất khả quy trên $K(u)$. Xem $F$ như một phần tử của $K[u][X] = K[X][u]$. Là một đa thức theo $u$ trên $K[X]$, nó bằng $f(X) - g(X)\,u$, có bậc 1, và các hệ số $f$ và $g$ của nó nguyên tố cùng nhau. Một phân tích trong $K[X][u]$ có một nhân tử bậc 0 theo $u$, là một đa thức $h(X)$ chia hết cả $f$ lẫn $g$. Vậy $h$ là một hằng số, và $F$ bất khả quy trong $K[u][X]$. Nó nguyên bản trên $K[u]$, vì một nhân tử chung của các hệ số của nó sẽ là một nhân tử bậc 0 theo $X$. Theo @prop:pring-irreducible-over-fraction-field, $F$ bất khả quy trong $K(u)[X]$.
 :::
 
+::: lean lem:aclo-rational-degree
+:::
+
 Vậy $[\mathbb{Q}(t) : \mathbb{Q}(t^2)] = 2$, với đa thức tối tiểu $X^2 - t^2$. Nói riêng, $K(u) = K(t)$ đúng khi $u = (at + b)/(ct + d)$ với $ad - bc \neq 0$.
 
 ## Định lý Lüroth
@@ -38,6 +44,9 @@ Kết quả tiếp theo là **định lý Lüroth**, được Lüroth chứng mi
 
 ::: theorem thm:aclo-luroth (Định lý Lüroth)
 Cho $t$ siêu việt trên $K$, và cho $M$ là một trường với $K \subsetneq M \subseteq K(t)$. Khi đó $M = K(u)$ với một $u \in M$ nào đó. Vậy $M$ siêu việt thuần túy có bậc siêu việt 1 trên $K$.
+:::
+
+::: lean thm:aclo-luroth
 :::
 
 Chứng minh tìm $u$ trong số các hệ số của đa thức tối tiểu của $t$ trên $M$. Nó gồm năm bước.
@@ -76,6 +85,9 @@ $$ x = \frac{1 - t^2}{1 + t^2} , \qquad y = \frac{2t}{1 + t^2} . $$
 
 ::: proof
 Phần tử $t$ nằm trong $K(x, y)$; lưu ý $1 + x \neq 0$, vì $x$ siêu việt. Từ $y = t(1 + x)$ và $y^2 = 1 - x^2 = (1 - x)(1 + x)$, ta được $t^2(1 + x)^2 = (1 - x)(1 + x)$, và chia cho $1 + x$ thì được $t^2(1 + x) = 1 - x$. Vậy $x(1 + t^2) = 1 - t^2$. Nếu $1 + t^2$ bằng 0 thì vế trái bằng 0 còn vế phải bằng $1 - t^2 = 2 \neq 0$. Vậy $1 + t^2 \neq 0$, và $x = (1 - t^2)/(1 + t^2)$, rồi $y = t(1 + x) = 2t/(1 + t^2)$. Vậy $x, y \in K(t)$, và $K(x, y) = K(t)$. Trường này có bậc siêu việt 1, nên $t$ siêu việt.
+:::
+
+::: lean prop:aclo-circle
 :::
 
 @fig:aclo-circle cho thấy ba đường thẳng như vậy và các điểm hữu tỉ mà chúng cho.

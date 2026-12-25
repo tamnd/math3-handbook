@@ -1,0 +1,13 @@
+key: kalubanowak2018
+type: article
+authors: [Marek Kaluba, Piotr W. Nowak]
+title: Certifying numerical estimates of spectral gaps
+journal: Groups Complexity Cryptology
+volume: 10
+number: 1
+year: 2018
+pages: 33-41
+doi: 10.1515/gcc-2018-0004
+arxiv: "1703.09680"
+open: true
+note: Lower bounds for spectral gaps with a proof, for SL(3, Z) and for the finite groups SL(3, Z/p).

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.72pt" height="155.13pt" viewBox="0 0 350.72 155.13">
 <!-- figure n2-schwarz-counterexample from figs/N2/n2-schwarz-counterexample.py, function schwarz_counterexample; fig:hder-schwarz-counterexample -->
-<metadata id="m3-figure">{"name": "n2-schwarz-counterexample", "source": "figs/N2/n2-schwarz-counterexample.py", "function": "schwarz_counterexample", "labels": ["fig:hder-schwarz-counterexample"], "sha256": "c1a15997baf70060c50b9be3c0ac81d2616310b2a87089a432cc8be524584dd0", "alt": "Left: a gently twisted surface over a square, flat at the centre, rising in two opposite quarters and falling in the other two. Right: axes with two lines through the origin. The line of f_x(0, y) = -y falls with slope -1, and the line of f_y(x, 0) = x rises with slope 1."}</metadata>
+<metadata id="m3-figure">{"name": "n2-schwarz-counterexample", "source": "figs/N2/n2-schwarz-counterexample.py", "function": "schwarz_counterexample", "labels": ["fig:hder-schwarz-counterexample"], "sha256": "32a74bcbae6027d8eed4c33c6c9e7ddd928f81b31eada6cfe6ee11207d2b4b91", "alt": "Left: a gently twisted surface over a square, flat at the centre, with four hills and four valleys that alternate around the centre. Right: axes with two lines through the origin. The line of f_x(0, y) = -y falls with slope -1, and the line of f_y(x, 0) = x rises with slope 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

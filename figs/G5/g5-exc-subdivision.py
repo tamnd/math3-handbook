@@ -67,9 +67,10 @@ WIDTHS = {1: 0.7, 2: 0.5, 3: 0.3}
 
 def draw(c, k):
     c.view(-0.05, 1.05, -0.2, 0.92)
+    c.polygon([tuple(p) for p in T0], fill=tint("accent", 0.92), color=None)
     for t in LEVELS[k]:
         c.polygon([tuple(p) for p in t], color="accent", width=WIDTHS[k])
-    c.polygon([tuple(p) for p in T0], fill=tint("accent", 0.08), color="ink", width=1.0)
+    c.polygon([tuple(p) for p in T0], color="ink", width=1.0)
     c.label((0.5, -0.05), "\\operatorname{Sd}^{%d} \\Delta" % k, pos="below")
 
 

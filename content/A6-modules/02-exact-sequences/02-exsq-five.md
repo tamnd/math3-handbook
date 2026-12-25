@@ -16,6 +16,9 @@ One to one: let $b(y) = 0$. Then $c(g(y)) = g'(b(y)) = 0$, so $g(y) = 0$, since 
 Onto: let $y' \in B'$. Since $c$ and $g$ are onto, $g'(y') = c(g(y))$ for some $y \in B$. Then $g'(y' - b(y)) = g'(y') - c(g(y)) = 0$, so $y' - b(y) = f'(x')$ for some $x' \in A'$, and $x' = a(x)$ since $a$ is onto. So $y' = b(y) + f'(a(x)) = b(y + f(x))$.
 :::
 
+::: lean prop:exsq-short-five
+:::
+
 The lemma needs the map $b$. Two short exact sequences with the same ends can have middle terms that are not isomorphic: $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$ and $0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \oplus \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$ (A4, @ex:modh-split). No $b$ makes a commutative diagram with the identity maps at the ends.
 
 ## The five lemma
@@ -42,6 +45,9 @@ Part 1 is the chase of @fig:exsq-five-chase. Let $x \in A_3$ with $\gamma(x) = 0
 4. $\beta(f_1(w)) = g_1(\alpha(w)) = \beta(y)$, and $\beta$ is one to one, so $y = f_1(w)$. Then $x = f_2(f_1(w)) = 0$, since the top row is exact at $A_2$.
 
 Part 2 is a chase of the same length in the other direction (@exr:exsq-five-onto).
+:::
+
+::: lean thm:exsq-five
 :::
 
 ::: figure fig:exsq-five-chase {fig=a6-exsq-five-chase width=0.95}

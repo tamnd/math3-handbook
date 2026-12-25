@@ -14,15 +14,12 @@ Section 3.3 makes this precise with the forms of G4. The factor $dz/dw$ is holom
 
 Let $\Lambda \subset \mathbb{C}$ be a lattice. The charts of $\mathbb{C}/\Lambda$ are local inverses of the quotient map, and two of them differ by a constant $\lambda \in \Lambda$ on each connected part of the overlap (@ex:rsurf-torus). Since $d(z + \lambda) = dz$, the expression $dz$ is the same in all these charts.
 
-::: proposition prop:sdf-torus-dz (The differential $dz$ on a torus)
+::: proposition prop:sdf-torus-dz (The differential $dz$ on a torus) {lean="none: this library has only the lattice, not the torus as a complex manifold"}
 The differential $dz$ on $\mathbb{C}$ descends to a differential on $\mathbb{C}/\Lambda$ with no zero and no pole. Each differential on $\mathbb{C}/\Lambda$ without poles is $c \, dz$ for a constant $c \in \mathbb{C}$.
 :::
 
 ::: proof
 The first statement is the remark above. Let $\omega$ be a differential without poles. In the charts of the torus $\omega = f \, dz$, and @eq:sdf-substitution with $dz/dw = 1$ says that the functions $f$ agree on overlaps. So $f$ is a holomorphic function on $\mathbb{C}/\Lambda$, and it is constant by @thm:rsurf-compact-constant.
-:::
-
-::: lean prop:sdf-torus-dz
 :::
 
 On the sphere the same expression behaves in another way.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/08-maximal-tori/exercises.md
-source_hash: "ebafb8d4"
+source_hash: "97ecfdd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,4 +93,7 @@ example {G : Type*} [Group G] [Finite G] {p : ℕ} [Fact p.Prime] (P : Sylow p G
     ∃ n ∈ Subgroup.normalizer (P : Set G), t = n * s * n⁻¹ := by
   sorry
 ```
+:::
+
+::: lean exr:mtor-lean
 :::

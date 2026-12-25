@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.53pt" height="172.6pt" viewBox="0 0 379.53 172.6">
 <!-- figure g13-qcoh-twist from figs/G13/g13-qcoh-twist.py, function twist; fig:qcoh-twist -->
-<metadata id="m3-figure">{"name": "g13-qcoh-twist", "source": "figs/G13/g13-qcoh-twist.py", "function": "twist", "labels": ["fig:qcoh-twist"], "sha256": "78ca4d21e462282a956ce851e21ea5954850a38ff24d21967acc88677f45cc30", "alt": "A table of marks with a row for each d from -2 to 3 and a column for each a from -3 to 5. A vertical line stands left of the column a = 0, and a slanted line has the marks with a at most d on its left. The marks between the two lines are filled: none for d = -2 and -1, then 1, 2, 3 and 4. A column at the right has these numbers."}</metadata>
+<metadata id="m3-figure">{"name": "g13-qcoh-twist", "source": "figs/G13/g13-qcoh-twist.py", "function": "twist", "labels": ["fig:qcoh-twist"], "sha256": "7e0a717f92a802a72e6bf04681ee2d8df0b671de7879803fbc5003ab681ad1b7", "alt": "A table of marks with a row for each d from -2 to 3 and a column for each a from -3 to 5. A vertical line stands left of the column a = 0, and a slanted line has the marks with a at most d on its left. The marks between the two lines are filled: none for d = -2 and -1, then 1, 2, 3 and 4. In the row d = -2 the mark at a = -1 is fainter than the others, because it lies on the wrong side of both lines. A column at the right has these numbers of filled marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

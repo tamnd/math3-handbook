@@ -10,6 +10,9 @@ By @prop:chor-basic, $\chi(g^{-1}) = \overline{\chi(g)}$, so a character is real
 An element $g \in G$ is a **real element** if $g$ is conjugate to $g^{-1}$. A conjugacy class is a **real class** if it contains the inverses of its elements.
 :::
 
+::: lean def:fsi-real-class
+:::
+
 By @sec:ctab-columns the column of $g^{-1}$ is the conjugate of the column of $g$, so a class is real exactly when its column is real. In $S_n$ every class is real, since $\sigma$ and $\sigma^{-1}$ have the same cycle type. In $A_4$ the classes of $1$ and $(1\ 2)(3\ 4)$ are real, and those of $(1\ 2\ 3)$ and $(1\ 3\ 2)$ are inverse to each other. In $C_7$ only the class of $1$ is real (@fig:fsi-real-classes).
 
 ::: figure fig:fsi-real-classes {fig=a8-fsi-real-classes width=0.95}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.18pt" height="157.61pt" viewBox="0 0 262.18 157.61">
 <!-- figure n1-product-rule-area from figs/N1/n1-product-rule-area.py, function product_rule_area; fig:der-product-rule-area -->
-<metadata id="m3-figure">{"name": "n1-product-rule-area", "source": "figs/N1/n1-product-rule-area.py", "function": "product_rule_area", "labels": ["fig:der-product-rule-area"], "sha256": "5b377838ad87a8b6c516f2dadd43034f999cf56982c5b7cc3975cab2f5e9bda5", "alt": "A large rectangle with the area f(a) g(a), and next to it a thin strip on the right, a thin strip on top, and a small square in the top right corner, each with its area written in it."}</metadata>
+<metadata id="m3-figure">{"name": "n1-product-rule-area", "source": "figs/N1/n1-product-rule-area.py", "function": "product_rule_area", "labels": ["fig:der-product-rule-area"], "sha256": "735f110d851a90fcc019a8f0d458c4702b94e3340f508e99a7aa0c8d0a7a83c1", "alt": "A large rectangle with the area f(a) g(a), and next to it a thin strip on the right, a thin strip on top, and a small square in the top right corner, with the area of each strip written in it and the area of the small square written beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

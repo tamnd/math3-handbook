@@ -1,7 +1,7 @@
 ---
 title: Kiểu như không gian
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "a1029302"
+source_hash: "ad1ffdf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ Với các kiểu hữu hạn, ta có thể liệt kê các tương đương. G�
 1. Liệt kê $m^n$ ánh xạ $\mathrm{Fin}\,n \to \mathrm{Fin}\,m$ dưới dạng các danh sách giá trị.
 2. Với mỗi ánh xạ $f$, tìm trong $n^m$ ánh xạ $g : \mathrm{Fin}\,m \to \mathrm{Fin}\,n$ một nghịch đảo trái, với $g\,(f\,i) = i$ với mỗi $i$, và một nghịch đảo phải, với $f\,(g\,j) = j$ với mỗi $j$.
 3. Giữ $f$ khi nó có cả hai.
+:::
+
+::: lean alg:idty-equivs
 :::
 
 Ví dụ `Example_equivs` in ra bốn ánh xạ $\mathrm{Bool} \to \mathrm{Bool}$, với `false` là 0 và `true` là 1, rồi in các số đếm $k/M$ với $n, m \le 3$:

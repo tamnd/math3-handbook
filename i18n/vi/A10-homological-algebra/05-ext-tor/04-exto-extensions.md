@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng"
 source: content/A10-homological-algebra/05-ext-tor/04-exto-extensions.md
-source_hash: "b5699fa6"
+source_hash: "ea42a699"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Dãy $\xi$ cho một cấu xạ nối $\delta\colon \operatorname{Hom}(A, A) \to
 
 ::: definition def:exto-class (Lớp của một mở rộng)
 *Lớp* của mở rộng $\xi$ là $c(\xi) = \delta(1_A) \in \operatorname{Ext}^1(A, B)$.
+:::
+
+::: lean def:exto-class
 :::
 
 Lớp là $0$ đúng khi $1_A$ đến từ $\operatorname{Hom}(A, E)$, tức là khi $\xi$ chẻ ra. Vậy $c(\xi)$ là cản trở đối với việc chẻ ra. Bổ đề tiếp theo tính nó.
@@ -72,6 +75,9 @@ Cho $(b, e, a)$ là một cấu xạ từ một mở rộng $\xi$ của $A$ bở
 
 ::: proof
 Cấu xạ của các mở rộng cho một cấu xạ của các dãy khớp dài của $\operatorname{Hom}(A, -)$. Vậy $b_\ast\delta(1_A) = \delta'(a)$ với $\delta'\colon \operatorname{Hom}(A, A') \to \operatorname{Ext}^1(A, B')$. Hợp thành với $a$ là một biến đổi tự nhiên $\operatorname{Hom}(A', -) \to \operatorname{Hom}(A, -)$, và các cấu xạ nối giao hoán với nó. Vậy $\delta'(a) = \delta'(a^\ast 1_{A'}) = a^\ast c(\xi')$. Các khẳng định cuối là các trường hợp $a = 1$ và $b = 1$.
+:::
+
+::: lean prop:exto-morphism
 :::
 
 Trong @sec:exto-opening mở rộng $E$ là tích thớ của $0 \to \mathbb{Z} \xrightarrow{6} \mathbb{Z} \to \mathbb{Z}/6 \to 0$ dọc theo $g$.

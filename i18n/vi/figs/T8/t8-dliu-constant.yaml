@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dliu-constant.py in Vietnamese.
+alt:
+  t8-dliu-constant: "Một hàng gồm 30 ô chứa các chữ số thập phân của hằng số Liouville. Chữ số 1 nằm ở các vị trí 1, 2, 6 và 24, và mọi chữ số khác là 0. Dưới hàng này có bốn thanh, mỗi thanh ứng với một chỗ cắt sau một chữ số 1. Phần dày cho thấy các chữ số của phân số, và phần mảnh cho thấy các chữ số 0 cho đến chữ số 1 tiếp theo. Phần mảnh sau vị trí 24 ra khỏi hình."

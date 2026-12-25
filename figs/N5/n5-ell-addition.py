@@ -40,8 +40,8 @@ def branch(x0, x1, n=400):
 
 
 ALT = ("A curve that opens to the right, crossing the x-axis once on the left. Two points P and Q on its upper half "
-       "lie on a straight line, which meets the curve again at a third point R on the lower half. A dashed vertical "
-       "segment joins R to its mirror image in the x-axis, labelled P + Q.")
+       "lie on a straight line, which meets the curve again at a third point R between them, also on the upper half. "
+       "A dashed vertical segment joins R to its mirror image in the x-axis, labelled P + Q.")
 
 
 @figure("n5-ell-addition", size=(FULL * 0.6, 2.8), alt=ALT)

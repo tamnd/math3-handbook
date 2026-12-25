@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Dirichlet"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/02-dzet-series.md
-source_hash: "4367fd0d"
+source_hash: "01718854"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Vậy @eq:dzet-gauss-coefficients nói rằng $\sum a_mm^{-s}$ là tích của $
 
 ## Từ một phép đếm tới một cực điểm
 
-::: theorem thm:dzet-tauberian-easy (Trung bình của các hệ số là thặng dư)
+::: theorem thm:dzet-tauberian-easy (Trung bình của các hệ số là thặng dư) {lean="none: Mathlib chỉ có giới hạn dọc theo trục thực, nhưng không có thác triển chỉnh hình"}
 Cho $\sum a_mm^{-s}$ là một chuỗi Dirichlet và $A(m) = a_1 + \dots + a_m$. Giả sử có một số phức $c$ và các số thực $C$ và $b$ với $0 \leq b < 1$ và
 $$ \lvert A(m) - cm \rvert \leq Cm^b \qquad \text{với mọi } m \geq 1 . $$
 Khi đó chuỗi hội tụ với $\operatorname{Re} s > 1$ tới một hàm chỉnh hình $f$, và
@@ -50,9 +50,6 @@ thác triển thành một hàm chỉnh hình trên nửa mặt phẳng $\operat
 Ta có $\lvert A(m) \rvert \leq (\lvert c \rvert + C)m$ với $m \geq 1$, vì $m^b \leq m$. Vậy chuỗi hội tụ với $\operatorname{Re} s > 1$ theo phần 1 của @prop:dzet-half-plane. Trong nửa mặt phẳng này, chuỗi của $\zeta(s)$ cũng hội tụ, và
 $$ f(s) = c\,\zeta(s) + \sum_{m=1}^{\infty}\frac{a_m - c}{m^s} . $$ {#eq:dzet-split}
 Tổng của $m$ hệ số đầu tiên của chuỗi cuối là $A(m) - cm$. Theo phần 1 của @prop:dzet-half-plane, chuỗi này hội tụ với $\operatorname{Re} s > b$, và tổng của nó chỉnh hình ở đó. Hàm $\zeta(s) - \frac{1}{s-1}$ thác triển thành một hàm chỉnh hình trên $\operatorname{Re} s > 0$ (N5, @thm:gz-zeta-continuation). Vì $b \geq 0$ nên nó chỉnh hình trên $\operatorname{Re} s > b$. Theo @eq:dzet-split, hàm $f(s) - \frac{c}{s-1}$ là $c$ nhân thác triển này cộng với chuỗi cuối.
-:::
-
-::: lean thm:dzet-tauberian-easy
 :::
 
 Cận phải đúng với một số mũ $b$ nhỏ hơn $1$. Từ $A(m)/m \to c$, ta không được nửa mặt phẳng nào lớn hơn $\operatorname{Re} s > 1$. Con đường ngược lại, từ một cực điểm tới các tổng $A(m)$, khó hơn. Các định lý loại đó được gọi là các định lý *Tauber*.

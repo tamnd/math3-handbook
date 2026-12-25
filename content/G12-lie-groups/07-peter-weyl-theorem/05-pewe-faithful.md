@@ -8,6 +8,9 @@ Is each compact Lie group a group of matrices? For Lie groups that are not compa
 A **faithful representation of a compact group** $G$ is a representation in which only $e$ acts as the identity.
 :::
 
+::: lean def:pewe-faithful
+:::
+
 The kernel of a representation is a closed normal subgroup. If $K_1$ and $K_2$ are the kernels of $V_1$ and $V_2$, then $K_1 \cap K_2$ is the kernel of $V_1 \oplus V_2$. So we add representations until the kernel is as small as we like.
 
 ::: lemma lem:pewe-small-kernel (Small kernels) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}

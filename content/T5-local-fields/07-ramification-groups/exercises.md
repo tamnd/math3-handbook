@@ -107,6 +107,9 @@ example {G R : Type*} [Group G] [CommRing R] [MulSemiringAction G R] (I : Ideal 
 ```
 :::
 
+::: lean exr:lrmg-lean-inertia
+:::
+
 ## Talk about it
 
 - Two extensions can have the same group, the same $e$ and the same $f$, and still different breaks. What does a break tell you about the arithmetic of a field that the group does not?

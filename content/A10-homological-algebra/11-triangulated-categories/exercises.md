@@ -73,3 +73,6 @@ Take random complexes of $\mathbb{F}_2$-vector spaces in the degrees $0$ and $1$
 ::: exercise exr:tria-lean {level=1 lean=true}
 Prove in Lean with Mathlib that the composite of the first two morphisms of a distinguished triangle is $0$. State the claim for `Pretriangulated.distinguishedTriangles`.
 :::
+
+::: lean exr:tria-lean
+:::

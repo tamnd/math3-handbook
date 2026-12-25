@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fnam-comprehension.py in Vietnamese.
+alt:
+  f9-fnam-comprehension: "Ba thanh dài, mỗi thanh cho một trong các tên sigma, rho và pi. Một phần của mỗi thanh được tô màu. Một đường thẳng đứng cho bộ lọc generic G cắt cả ba thanh. Đường này đi qua phần được tô màu của thanh thứ nhất và thanh thứ ba, và đi qua một phần màu trắng của thanh thứ hai. Ở bên phải: sigma_G thuộc B, rho_G không thuộc B, pi_G thuộc B."

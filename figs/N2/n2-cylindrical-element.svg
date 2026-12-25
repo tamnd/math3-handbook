@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.59pt" height="174.05pt" viewBox="0 0 218.59 174.05">
-<!-- figure n2-cylindrical-element from figs/N2/n2-cylindrical-element.py, function cyl_element; fig:cov-cylindrical-element -->
-<metadata id="m3-figure">{"name": "n2-cylindrical-element", "source": "figs/N2/n2-cylindrical-element.py", "function": "cyl_element", "labels": ["fig:cov-cylindrical-element"], "sha256": "3b7e18fa82a7b6de46d7a8d58279ecda434a3b546a632cb415414d1793295c4e", "alt": "Three axes x, y, z. A small solid shaped like a piece of a thick pipe floats above the x, y plane: it lies between two cylinders about the z-axis, between two half planes through the z-axis, and between two horizontal planes. Its three edges at one corner are labelled delta r, r delta theta and delta z. Faint lines drop from it to its shadow in the x, y plane, a polar rectangle."}</metadata>
+<!-- figure n2-cylindrical-element from figs/N2/n2-cylindrical-element.py, function cyl_element; no label -->
+<metadata id="m3-figure">{"name": "n2-cylindrical-element", "source": "figs/N2/n2-cylindrical-element.py", "function": "cyl_element", "labels": ["fig:cov-cylindrical-element"], "sha256": "d00ffb83de8b5dfdbb71bd6b3f1b31e0a0fd97eb96570b9d69495b960775f90e", "alt": "Three axes x, y, z. A small solid shaped like a piece of a thick pipe floats above the x, y plane: it lies between two cylinders about the z-axis, between two half planes through the z-axis, and between two horizontal planes. Three of its edges are labelled delta r, r delta theta and delta z. Faint lines drop from it to its shadow in the x, y plane, a polar rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -171,8 +171,8 @@
 <use xlink:href="#glyph-0-2" x="86.283" y="7.428"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="90.629" y="77.573"/>
-<use xlink:href="#glyph-0-4" x="96.3" y="77.573"/>
+<use xlink:href="#glyph-0-3" x="158.118" y="60.026"/>
+<use xlink:href="#glyph-0-4" x="163.79" y="60.026"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="145.375" y="120.935"/>

@@ -1,7 +1,7 @@
 ---
 title: "Các giới hạn của định lý"
 source: content/G9-differential-topology/09-h-cobordism-theorem/08-hcob-limits.md
-source_hash: "b361550d"
+source_hash: "90f8b41e"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Bây giờ giả sử mọi nhóm đều tầm thường. Với số chiều $n$
 | $1$ | có | $W$ là một đoạn |
 | $2$ | không có $W$ nào như thế | mỗi 1-đa tạp đóng khác rỗng có một đường tròn |
 | $3$ | có | $V \cong S^2$, và giả thuyết Poincaré trong số chiều $3$ [@perelman2002] |
-| $4$ | chưa biết | $V \cong S^3$, và chưa ai biết liệu mỗi mặt cầu đồng luân có số chiều $4$ có vi phôi với $S^4$ hay không |
+| $4$ | còn mở | $V \cong S^3$, và chưa có chứng minh nào đã qua bình duyệt cho biết mỗi mặt cầu đồng luân có số chiều $4$ có vi phôi với $S^4$ hay không (xem phần ghi chú) |
 | $5$ | không | một cặp 4-đa tạp [@donaldson1987] |
 | $\geq 6$ | có | @thm:hcob-h-cobordism |
 

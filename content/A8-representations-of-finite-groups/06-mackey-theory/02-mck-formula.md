@@ -14,6 +14,9 @@ $$ {}^s\sigma(x) = \sigma(s^{-1}xs) \qquad (x \in sHs^{-1}). $$
 We write ${}^sW$ for $W$ with this action. For a class function $\psi$ on $H$, the conjugate ${}^s\psi$ is the class function $x \mapsto \psi(s^{-1}xs)$ on $sHs^{-1}$.
 :::
 
+::: lean def:mck-conjugate
+:::
+
 The map $x \mapsto s^{-1}xs$ is an isomorphism from $sHs^{-1}$ onto $H$, and ${}^s\sigma$ is $\sigma$ composed with it. So ${}^sW$ is irreducible exactly when $W$ is, and ${}^s\psi$ is the character of ${}^sW$. The rule ${}^{st}\psi = {}^s({}^t\psi)$ holds, since $(st)^{-1}x(st) = t^{-1}(s^{-1}xs)t$. For $h \in H$, ${}^h\psi = \psi$, since $\psi$ is a class function. When $H$ is normal, $sHs^{-1} = H$, so ${}^s\psi$ is again a class function on $H$, and $G$ acts on the characters of $H$.
 
 ## The formula

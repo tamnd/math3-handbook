@@ -10,6 +10,9 @@ A *form* of degree $d \geq 1$ is a homogeneous polynomial of this degree. Each f
 Let $r \geq 0$ be a whole number. A field $k$ is a **$C_r$ field** if for each $d \geq 1$ each form of degree $d$ over $k$ in more than $d^r$ variables has a nontrivial zero in $k$.
 :::
 
+::: lean def:lpos-cr
+:::
+
 For $r = 0$ this says that each form in two variables has a nontrivial zero, and this holds exactly for the algebraically closed fields. A field with the property $C_r$ has the property $C_{r + 1}$ too.
 
 ## Finite fields
@@ -28,9 +31,12 @@ For $y \in \mathbb{F}_q$ the power $y^{q - 1}$ is $1$ if $y \neq 0$, and $0$ if 
 The degree of $N(x)$ is at most $(q - 1)(d_1 + \dots + d_m) < (q - 1)n$. So in each monomial $x_1^{a_1} \cdots x_n^{a_n}$ of $N(x)$ some exponent $a_j$ is smaller than $q - 1$. The sum of the monomial over $\mathbb{F}_q^n$ is the product $s_{a_1} \cdots s_{a_n}$, and the factor $s_{a_j}$ is $0$. So the whole sum is $0$.
 :::
 
+::: lean thm:lpos-chevalley-warning
+:::
+
 This is the **Chevalley-Warning theorem**. We use it mostly for forms.
 
-::: corollary cor:lpos-common-zero (Forms over a finite field)
+::: corollary cor:lpos-common-zero (Forms over a finite field) {lean="none: this library has the statement only for one form, not for a system of forms"}
 If $f_1, \dots, f_m$ are forms over $\mathbb{F}_q$ and the sum of their degrees is smaller than the number of variables, then they have a common nontrivial zero. In particular $\mathbb{F}_q$ is a $C_1$ field.
 :::
 

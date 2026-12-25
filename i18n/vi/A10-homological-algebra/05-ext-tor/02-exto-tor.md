@@ -1,7 +1,7 @@
 ---
 title: "Tor"
 source: content/A10-homological-algebra/05-ext-tor/02-exto-tor.md
-source_hash: "f5f0bb5f"
+source_hash: "fd421853"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong chương này $R$ là một vành, và một môđun là một môđun tr�
 Cho $M$ là một $R$-môđun phải và $N$ là một $R$-môđun trái. **Hàm tử Tor** bậc $i$ là hàm tử dẫn xuất trái của $M \otimes_R -$:
 $$ \operatorname{Tor}_i^R(M, N) = L_i(M \otimes_R -)(N) = H_i(M \otimes_R Q) , $$ {#eq:exto-tor}
 trong đó $Q \to N$ là một giải thức xạ ảnh.
+:::
+
+::: lean def:exto-tor
 :::
 
 Vậy $\operatorname{Tor}_0^R(M, N) \cong M \otimes_R N$. Một dãy khớp ngắn $0 \to N' \to N \to N'' \to 0$ cho dãy khớp dài
@@ -51,7 +54,7 @@ Nếu $R$ giao hoán, mọi $\operatorname{Tor}_i^R(M, N)$ là các $R$-môđun,
 
 ## Bài kiểm tra tính phẳng
 
-::: theorem thm:exto-flat (Tính phẳng qua Tor)
+::: theorem thm:exto-flat (Tính phẳng qua Tor) {lean="none: thư viện này chưa phát biểu các điều kiện với Tor"}
 Với một $R$-môđun trái $N$ các khẳng định sau tương đương.
 
 1. $N$ phẳng.

@@ -44,6 +44,9 @@ For $k = 1$ this is the rule @eq:tgt-covector-change for covectors, read from th
 A covariant **tensor field** of order $k$ on $M$ is a section $A$ of $T^kT^*M$: it assigns to each point $p$ a $k$-tensor $A_p$ on $T_pM$. It is smooth when it is smooth as a map $M \to T^kT^*M$, and symmetric when each $A_p$ is symmetric.
 :::
 
+::: lean def:tlie-tensor-field
+:::
+
 In a chart a tensor field is
 $$ A = \sum_{i_1, \dots, i_k} A_{i_1 \dots i_k} \, dx^{i_1} \otimes \dots \otimes dx^{i_k} , \qquad A_{i_1 \dots i_k} = A\Big( \frac{\partial}{\partial x^{i_1}}, \dots, \frac{\partial}{\partial x^{i_k}} \Big) , $$ {#eq:tlie-tensor-components}
 and $A$ is smooth exactly when the component functions are smooth in each chart of an atlas. A $1$-tensor field is a covector field, and a $0$-tensor field is a function.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/12-derived-categories/exercises.md
-source_hash: "39de5e12"
+source_hash: "0a10fdfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,4 +101,7 @@ example {C : Type u} [Category.{v} C] [Abelian C] [HasDerivedCategory.{w} C]
     IsIso (DerivedCategory.Q.map f) := by
   sorry
 ```
+:::
+
+::: lean exr:dcat-lean-localization
 :::

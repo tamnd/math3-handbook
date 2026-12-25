@@ -12,6 +12,9 @@ Recall from A6 that a commutative ring $A$ is a [[local-ring|local ring]] when $
 Let $A$ and $B$ be local rings with the maximal ideals $\mathfrak{m}_A$ and $\mathfrak{m}_B$. A ring homomorphism $\varphi : A \to B$ is a **local homomorphism of local rings** if $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$.
 :::
 
+::: lean def:lrs-local-hom
+:::
+
 ::: lemma lem:lrs-local-hom (Three forms of the condition)
 For a homomorphism $\varphi : A \to B$ of local rings the following are equivalent.
 
@@ -26,12 +29,18 @@ In this case $\varphi$ induces a homomorphism of fields $A/\mathfrak{m}_A \to B/
 Units go to units under every ring homomorphism, so $\varphi^{-1}(\mathfrak{m}_B)$ contains no unit, and $\varphi^{-1}(\mathfrak{m}_B) \subseteq \mathfrak{m}_A$. Condition 1 is the other inclusion, so conditions 1 and 2 are equivalent. This inclusion says that a non-unit $a$ has a non-unit $\varphi(a)$, which is condition 3. The last claim follows from $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$.
 :::
 
+::: lean lem:lrs-local-hom
+:::
+
 The inclusion $\mathbb{Z}_{(p)} \to \mathbb{Q}$ is not local, since $p$ becomes a unit. The reduction $\mathbb{Z}_{(p)} \to \mathbb{F}_p$ is local.
 
 ::: definition def:lrs-locally-ringed (Locally ringed space)
 A **locally ringed space** is a ringed space $(X, \mathcal{O}_X)$ such that the stalk $\mathcal{O}_{X,x}$ is a local ring for each $x \in X$. We write $\mathfrak{m}_x$ for its maximal ideal and $\kappa(x) = \mathcal{O}_{X,x}/\mathfrak{m}_x$ for its residue field. For a function $h \in \mathcal{O}_X(U)$ and $x \in U$, the *value* $h(x) \in \kappa(x)$ is the class of the germ $h_x$.
 
 A *morphism of locally ringed spaces* is a morphism $(f, f^\flat) : X \to Y$ of ringed spaces such that $f^\flat_x : \mathcal{O}_{Y,f(x)} \to \mathcal{O}_{X,x}$ is a local homomorphism for each $x \in X$.
+:::
+
+::: lean def:lrs-locally-ringed
 :::
 
 No stalk of a locally ringed space is the zero ring. So $1 \ne 0$ in $\mathcal{O}_X(U)$ for each nonempty open set $U$. The ring $\mathcal{O}_X(\varnothing)$ is zero, but the empty set has no stalks. So the empty space is a locally ringed space too.

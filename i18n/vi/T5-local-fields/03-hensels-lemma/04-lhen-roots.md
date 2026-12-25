@@ -1,14 +1,14 @@
 ---
 title: "Các nghiệm"
 source: content/T5-local-fields/03-hensels-lemma/04-lhen-roots.md
-source_hash: "2523cbaf"
+source_hash: "72ede4fb"
 translator: agent
 reviewed_by: ""
 ---
 
 Đối với nghiệm, ta có dạng mạnh hơn trong T2, ở đó đạo hàm có thể nằm trong $\mathfrak{m}$. Dạng này đúng trên mọi trường đầy đủ, với cùng một chứng minh.
 
-::: proposition prop:lhen-newton (Phương pháp Newton)
+::: proposition prop:lhen-newton (Phương pháp Newton) {lean="none: Mathlib chỉ có phát biểu cho các số nguyên p-adic"}
 Cho $K$ là trường đầy đủ, $f \in \mathcal{O}[x]$ và $a \in \mathcal{O}$ với
 $$ \lvert f(a) \rvert < \lvert f'(a) \rvert^2 . $$ {#eq:lhen-newton}
 Khi đó $f(x)$ có đúng một nghiệm $\xi \in \mathcal{O}$ với $\lvert \xi - a \rvert < \lvert f'(a) \rvert$. Nghiệm này thỏa mãn $\lvert \xi - a \rvert = \lvert f(a)/f'(a) \rvert$ và $\lvert f'(\xi) \rvert = \lvert f'(a) \rvert$. Đặt $t = \lvert f(a) \rvert/\lvert f'(a) \rvert^2$. Dãy $a_0 = a$, $a_{n + 1} = a_n - f(a_n)/f'(a_n)$ được xác định, và $\lvert \xi - a_n \rvert \leq \lvert f'(a) \rvert\,t^{2^n}$.
@@ -54,7 +54,7 @@ Vậy $\mathbb{Q}_p$ chứa các căn của đơn vị có cấp $p - 1$, và $\
 
 ## Lũy thừa
 
-::: proposition prop:lhen-powers (Các phần tử gần $1$ là lũy thừa)
+::: proposition prop:lhen-powers (Các phần tử gần $1$ là lũy thừa) {lean="none: thư viện này chỉ có phát biểu cho các số nguyên p-adic"}
 Cho $K$ là trường đầy đủ, và cho $m \geq 1$ là một số nguyên khác $0$ trong $K$. Nếu $\lvert u - 1 \rvert < \lvert m \rvert^2$ thì có đúng một $v \in K$ với $v^m = u$ và $\lvert v - 1 \rvert < \lvert m \rvert$. Nó thỏa mãn $\lvert v - 1 \rvert = \lvert u - 1 \rvert/\lvert m \rvert$. Vậy với một giá trị tuyệt đối không tầm thường, nhóm $K^{\times m}$ các lũy thừa bậc $m$ là mở trong $K^\times$.
 :::
 

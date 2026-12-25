@@ -1,7 +1,7 @@
 ---
 title: "Hàm đối ngẫu"
 source: content/C4-optimization/04-lagrange-duality/01-ldual-function.md
-source_hash: "1455c9bc"
+source_hash: "4b08b86b"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ q(\nu) = -\tfrac14 \lVert A^{\mathsf T} \nu \rVert^2 - \langle b, \nu \rangle
 $$ q(\lambda) = -\tfrac12 \langle c + A^{\mathsf T} \lambda, Q^{-1} (c + A^{\mathsf T} \lambda) \rangle - \langle b, \lambda \rangle . $$ {#eq:ldual-qp-dual}
 Bài toán đối ngẫu lại là một bài toán bậc hai, giờ với các ràng buộc đơn giản $\lambda \ge 0$ thay cho $Ax \le b$. Một chương trình có thể tính $q$ bằng cách giải một hệ tuyến tính.
 
-::: algorithm alg:ldual-dual-value (Hàm đối ngẫu qua một bài toán cực tiểu hóa bên trong)
+::: algorithm alg:ldual-dual-value (Hàm đối ngẫu qua một bài toán cực tiểu hóa bên trong) {lean="none: thủ tục giải một hệ tuyến tính với số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $Q$ xác định dương, $c$, $A$, $b$, và các giá $\lambda \ge 0$.
 1. giải $Q x = -(c + A^{\mathsf T} \lambda)$
 2. $q \leftarrow \frac12 \langle x, Qx \rangle + \langle c, x \rangle + \langle \lambda, Ax - b \rangle$
@@ -87,7 +87,7 @@ $$ \mathcal{L}(x, \nu) = \langle x, Wx \rangle + \sum_i \nu_i (x_i^2 - 1) = \lan
 Một dạng toàn phương bị chặn dưới khi và chỉ khi ma trận của nó [[positive-semidefinite|nửa xác định dương]], và khi đó infimum của nó là $0$. Vậy
 $$ q(\nu) = \begin{cases} -\sum_i \nu_i & \text{nếu } W + \operatorname{diag} \nu \text{ nửa xác định dương,} \\ -\infty & \text{trong trường hợp khác.} \end{cases} $$ {#eq:ldual-partition-dual}
 
-::: proposition prop:ldual-partition-bound (Cận trị riêng cho bài toán phân hoạch)
+::: proposition prop:ldual-partition-bound (Cận trị riêng cho bài toán phân hoạch) {lean="none: cận giá trị riêng cho dạng toàn phương cần lý thuyết phổ của ma trận đối xứng ở một dạng dài để dùng"}
 Cho $\lambda_{\min}$ là trị riêng nhỏ nhất của $W$. Ở đây $\lambda_{\min}$ và các trị riêng $\lambda_k$ của $W$ không phải là nhân tử. Khi đó $\langle x, Wx \rangle \ge n \lambda_{\min}$ với mọi $x \in \{ -1, 1 \}^n$, và $q(\nu) = n \lambda_{\min}$ tại $\nu = -\lambda_{\min} (1, \dots, 1)$.
 :::
 

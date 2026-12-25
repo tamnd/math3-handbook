@@ -16,10 +16,16 @@ $$ \langle \rho(h)u, \rho(h)v \rangle_G = \frac{1}{|G|}\sum_{g \in G} \langle \r
 since $gh$ runs over $G$ when $g$ does.
 :::
 
+::: lean thm:msk-invariant-inner-product
+:::
+
 The same proof over $\mathbb{R}$ gives an invariant real inner product.
 
 ::: definition def:msk-unitary (Unitary representation)
 A **unitary representation** of $G$ is a representation $\rho$ on a complex inner product space $V$ such that each $\rho(g)$ is a unitary operator (A2, @def:cip-unitary), so that $\langle \rho(g)u, \rho(g)v \rangle = \langle u, v \rangle$. A matrix representation is unitary when $\rho(g)^*\rho(g) = I$ for every $g$.
+:::
+
+::: lean def:msk-unitary
 :::
 
 By @thm:msk-invariant-inner-product every representation over $\mathbb{C}$ is unitary for $\langle \cdot , \cdot \rangle_G$. In a basis that is orthonormal for $\langle \cdot , \cdot \rangle_G$ the matrices are unitary, by A2, @thm:cip-unitary-equivalent. Gram-Schmidt (A2, @alg:cip-gram-schmidt) finds such a basis. So every matrix representation of a finite group over $\mathbb{C}$ is equivalent to a unitary one.
@@ -30,6 +36,9 @@ Let $V$ be a unitary representation and $W$ a subrepresentation. Then the orthog
 
 ::: proof
 Let $u \in W^{\perp}$, $w \in W$ and $g \in G$. Then $\rho(g)^{-1}w \in W$, so $\langle w, \rho(g)u \rangle = \langle \rho(g)^{-1}w, u \rangle = 0$, using that $\rho(g)^{-1}$ is unitary. So $\rho(g)u \in W^{\perp}$. The sum $V = W \oplus W^{\perp}$ holds in every inner product space.
+:::
+
+::: lean cor:msk-unitary-complement
 :::
 
 ## The triangle made unitary
@@ -54,6 +63,9 @@ Let $\rho$ be a representation of $G$ over $\mathbb{C}$, and let $g \in G$ have 
 
 ::: proof
 Since $\rho(g)^n = \rho(g^n) = I$, the minimal polynomial of $\rho(g)$ divides $x^n - 1$. This polynomial has the $n$ distinct roots $e^{2\pi i j/n}$ in $\mathbb{C}$. So the minimal polynomial splits with distinct roots, and $\rho(g)$ is diagonalizable by A2, @thm:minp-diagonalizable. Each eigenvalue is a root of the minimal polynomial, so it is an $n$-th root of unity.
+:::
+
+::: lean prop:msk-diagonalizable
 :::
 
 @fig:msk-eigen shows the eigenvalues of the $24$ permutation matrices of $S_4$ on $\mathbb{C}^4$, one panel for each cycle type. Each trace is the number of fixed points: for a $3$-cycle, $1 + 1 + \omega + \omega^2 = 1$. The shear $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ is not diagonalizable, so over $\mathbb{C}$ it is not $\rho(g)$ for any finite group.

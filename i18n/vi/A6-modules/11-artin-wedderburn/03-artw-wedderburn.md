@@ -1,7 +1,7 @@
 ---
 title: Định lý Wedderburn
 source: content/A6-modules/11-artin-wedderburn/03-artw-wedderburn.md
-source_hash: "36a66c6f"
+source_hash: "aff4008f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các vành ma trận $M_n(D)$ là đơn và Artin trái. Năm 1908, Wedderburn c
 
 ::: theorem thm:artw-wedderburn (Định lý Wedderburn)
 Cho $R$ là một vành đơn Artin trái. Khi đó $R \cong M_n(D)$ với một vành chia $D$ và một số nguyên $n \geq 1$. Số nguyên $n$ là duy nhất, và $D$ là duy nhất sai khác một đẳng cấu.
+:::
+
+::: lean thm:artw-wedderburn
 :::
 
 Chứng minh gồm bốn bước (@fig:artw-wedderburn-plan). Vành $R$ có một iđêan trái tối tiểu $L$. Khi đó ${}_R R$ là tổng của các bản sao của $L$. Các tự đồng cấu của ${}_R R$ lập thành vành $R^{\mathrm{op}}$, và các tự đồng cấu của $L^n$ là các ma trận.

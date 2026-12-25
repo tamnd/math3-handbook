@@ -1,7 +1,7 @@
 ---
 title: "Phạm trù dẫn xuất"
 source: content/A10-homological-algebra/12-derived-categories/02-dcat-definition.md
-source_hash: "184e57ff"
+source_hash: "3c3f4187"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{A}$ là một phạm trù abel, và cho $\mathcal{N}$ là phạm t
 **Phạm trù dẫn xuất** của $\mathcal{A}$ là thương Verdier
 $$ \mathsf{D}(\mathcal{A}) = \mathsf{K}(\mathcal{A})/\mathcal{N} , \qquad Q\colon \mathsf{K}(\mathcal{A}) \to \mathsf{D}(\mathcal{A}) . $$ {#eq:dcat-quotient}
 Các phạm trù con đầy $\mathsf{D}^+(\mathcal{A})$, $\mathsf{D}^-(\mathcal{A})$ và $\mathsf{D}^b(\mathcal{A})$ gồm các phức có đối đồng điều bị chặn dưới, bị chặn trên, và bị chặn. Với một vành $R$ ta viết $\mathsf{D}(R)$ cho $\mathsf{D}(\mathsf{Mod}_R)$, với các môđun trái.
+:::
+
+::: lean def:dcat-derived-category
 :::
 
 Một cặp $A \xleftarrow{s} W \xrightarrow{f} B$ với một tựa đẳng cấu $s$ là một **mái** từ $A$ đến $B$, và nó đại diện cho cấu xạ $Q(f)Q(s)^{-1}$. Để hợp thành hai mái, ta bổ sung phần ở giữa thành một hình vuông, như trong @fig:dcat-roof.
@@ -36,6 +39,9 @@ Hợp thành của hai mái. Các mũi tên có màu là các tựa đẳng cấ
 *Phần 3.* $H^i$ gửi các tựa đẳng cấu đến các đẳng cấu, nên nó phân tích qua $Q$. Nếu mọi $H^i(Q(f)Q(s)^{-1})$ là đẳng cấu, thì mọi $H^i(f)$ cũng vậy, nên $Q(f)$ là một đẳng cấu. Khẳng định cuối là @prop:tria-verdier-kernel cho phạm trù con dày $\mathcal{N}$.
 :::
 
+::: lean prop:dcat-roofs
+:::
+
 Phần 3 cần một cấu xạ. Hai phức có đối đồng điều đẳng cấu không nhất thiết đẳng cấu, vì có thể không có cấu xạ nào cảm sinh các đẳng cấu đó.
 
 ## Các tam giác
@@ -50,6 +56,9 @@ là một tam giác phân biệt, tự nhiên theo dãy. Trên đối đồng đ
 Câu thứ nhất là @thm:tria-verdier-quotient, với phạm trù tam giác $\mathsf{K}(\mathcal{A})$ của @thm:tria-homotopy-category.
 
 Tam giác $A \xrightarrow{f} B \xrightarrow{\iota} \operatorname{cone}(f) \xrightarrow{\pi} A[1]$ là phân biệt trong $\mathsf{K}(\mathcal{A})$, nên ảnh của nó là phân biệt. Theo @prop:lexh-ses-cone, $\varphi$ là một tựa đẳng cấu, và $\varphi\iota = g$. Vậy $(1, 1, Q(\varphi))$ là một đẳng cấu từ ảnh này đến @eq:dcat-triangle. Một cấu xạ của các dãy khớp ngắn cho một cấu xạ của các nón giao hoán với $\varphi$ và $\pi$, nên $h$ là tự nhiên. Theo @eq:lexh-sign, $H^i(h) = H^i(\pi)H^i(\varphi)^{-1} = -\delta$.
+:::
+
+::: lean thm:dcat-triangulated
 :::
 
 Trong $\mathsf{K}(\mathcal{A})$ một dãy khớp ngắn cho một tam giác nếu nó chẻ ra theo từng bậc, nhưng nói chung thì không. Bây giờ mọi dãy khớp ngắn đều cho một tam giác. Với một phức $X$, @prop:chcx-truncation cho *tam giác cắt cụt*
@@ -78,6 +87,9 @@ là song ánh. Tương tự, nếu $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}
 
 ::: proof
 Cho $s\colon W \to P$ là một tựa đẳng cấu với nón $N$. Ánh xạ $P \to N$ bằng $0$, nên $1_P$ nâng được thành một $u\colon P \to W$ với $su = 1$ trong $\mathsf{K}(\mathcal{A})$ (@prop:tria-long-exact). Khi đó một mái $(s, f)$ từ $P$ đến $X$ là $Q(f)Q(s)^{-1} = Q(f)Q(u) = Q(fu)$, nên $Q$ là toàn ánh. Nếu $Q(f) = 0$, thì $fs = 0$ với một $s$ như vậy, và $f = fsu = 0$. Khẳng định thứ hai là khẳng định thứ nhất cho $\mathcal{A}^{\mathrm{op}}$.
+:::
+
+::: lean prop:dcat-hom
 :::
 
 ::: check chk:dcat-definition

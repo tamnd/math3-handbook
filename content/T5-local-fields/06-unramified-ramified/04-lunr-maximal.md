@@ -4,7 +4,7 @@ title: The maximal unramified extension
 
 Can we put all unramified extensions of $K$ into one field? For this we need that a composite of unramified extensions is unramified.
 
-::: proposition prop:lunr-composite (Towers and composites)
+::: proposition prop:lunr-composite (Towers and composites) {lean="none: this library has not stated the parts on the composite of two extensions yet"}
 Let $K$ be complete with a discrete valuation, and let all fields be finite extensions of $K$ in $\bar K$.
 
 1. Let $K \subseteq L \subseteq M$. Then $M/K$ is unramified if and only if $L/K$ and $M/L$ are unramified.

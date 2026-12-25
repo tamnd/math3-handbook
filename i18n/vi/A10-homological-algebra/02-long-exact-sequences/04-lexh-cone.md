@@ -1,7 +1,7 @@
 ---
 title: "Nón"
 source: content/A10-homological-algebra/02-long-exact-sequences/04-lexh-cone.md
-source_hash: "e980fdf0"
+source_hash: "00f78a37"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f\colon A \to B$ là một cấu xạ phức trong một phạm trù cộng
 $$ \operatorname{cone}(f)^i = A^{i+1} \oplus B^i, \qquad d(a, b) = (-da,\ fa + db) . $$ {#eq:lexh-cone}
 Nó đi kèm với hai cấu xạ phức
 $$ B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1], \qquad \iota(b) = (0, b), \qquad \pi(a, b) = a . $$ {#eq:lexh-iota-pi}
+:::
+
+::: lean def:lexh-cone
 :::
 
 Như trong Chương 1, các chữ $a$ và $b$ là các cấu xạ từ một vật $X$. Ta có $d^2(a, b) = (d^2a,\ -fda + dfa + d^2b) = 0$. Dấu trừ ở thành phần thứ nhất làm cho điều này đúng, và nó cũng là dấu của phép dịch chuyển $A[1]$. Vậy $\iota$ và $\pi$ giao hoán với các vi phân, và $A[1]$ xuất hiện với vi phân của chính nó, như đã hứa trong @sec:chcx-shift. @fig:lexh-cone cho thấy ba mũi tên.
@@ -50,6 +53,9 @@ Một cấu xạ phức $f$ trong một phạm trù abel là một tựa đẳng
 
 ::: proof
 Trong @eq:lexh-cone-long, mọi $H^i(\operatorname{cone}(f))$ là $0$ đúng khi mọi $H^i(f)$ là đẳng cấu.
+:::
+
+::: lean cor:lexh-cone-qis
 :::
 
 Đây lại là @lem:chcx-row-cone, với một chứng minh ngắn hơn.

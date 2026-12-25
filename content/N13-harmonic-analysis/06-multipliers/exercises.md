@@ -88,6 +88,9 @@ Run @alg:hml-lower-bound with $20$ steps for the square and for the disc in the 
 Mathlib has the operator $T_g$ on Schwartz functions as `SchwartzMap.fourierMultiplierCLM`. Prove in Lean that $T_g T_h = T_{gh}$ for two symbols of temperate growth, and that $T_g$ and $T_h$ commute.
 :::
 
+::: lean exr:hml-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why $e^{i\xi^2}$ is worse than a jump, although it is smooth.

@@ -1,7 +1,7 @@
 ---
 title: "Một nhân nhỏ"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "fe3528e5"
+source_hash: "ce17c7ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Bước 5 là chỗ duy nhất mà nhân so sánh các kiểu, trong vùng `cic-
 3. Nếu $h$ là một định nghĩa, mở nó ra bằng một bước δ và quay về bước 1. Trong biến thể không có δ ở đầu, được @alg:cic-defeq dùng, bỏ qua bước này.
 4. Nếu $h$ là $T.\mathrm{rec}$ với đủ đối số, đưa tiền đề chính về dạng chuẩn tắc đầu yếu. Nếu nó là một hàm tạo $c_j$ của $T$ được áp dụng vào tất cả các đối số của nó, thực hiện bước ι của @def:indt-recursor và quay về bước 1.
 5. Ngược lại, trả về $t$.
+:::
+
+::: lean alg:cic-whnf
 :::
 
 ::: algorithm alg:cic-defeq (Phép chuyển đổi với các bước được in ra) {lean="none: chỉ câu trả lời có được chứng minh là đúng; việc câu trả lời không nghĩa là các hạng thức không chuyển đổi được cần tính hợp lưu, mà Lean chưa có"}

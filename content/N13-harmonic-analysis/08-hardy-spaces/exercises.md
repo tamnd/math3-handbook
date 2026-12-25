@@ -76,6 +76,9 @@ Compute $\lVert Hf_N \rVert_1$ for $N = 1, 10, \dots, 10^6$ with @alg:hhs-hilber
 Let $\mu$ be a measure, and let $a_1, \dots, a_m$ be integrable with $\int a_j \, d\mu = 0$ and $\int |a_j| \, d\mu \le 1$. Prove in Lean that $\sum_j c_j a_j$ has the integral $0$ and a norm in $L^1$ of at most $\sum_j |c_j|$. In Mathlib the integral of a function that is not integrable is $0$. Can one leave out the word integrable?
 :::
 
+::: lean exr:hhs-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why $\lVert f_N \rVert_{H^1}$ grows like $\log N$ and not like $N$.
