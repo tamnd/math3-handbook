@@ -25,19 +25,20 @@ ALT = ("Two vertical lines, the client on the left and the server on the right, 
        "to the server. A shaded band marks the encrypted messages.")
 
 
-@figure("c9-dsig-tls", size=(4.6, 3.0), aspect="auto", alt=ALT)
+@figure("c9-dsig-tls", size=(4.6, 2.8), aspect="auto", alt=ALT)
 def tls(c):
     xl, xr = 0.0, 10.0
     n = len(MESSAGES)
     top = 0.9 * n + 0.6
-    c.view(-1.2, 11.2, -0.6, top + 1.0)
-    c.text((xl, top + 0.5), "client", pos="center", size="footnotesize")
-    c.text((xr, top + 0.5), "server", pos="center", size="footnotesize")
-    first_enc = top - 0.9 * 3
-    c.region([(xl + 0.1, first_enc + 0.45), (xr - 0.1, first_enc + 0.45), (xr - 0.1, 0.0), (xl + 0.1, 0.0)],
+    c.view(-1.2, 11.2, 0.1, top + 1.0)
+    c.text((xl, top + 0.45), "client", pos="center", size="footnotesize")
+    c.text((xr, top + 0.45), "server", pos="center", size="footnotesize")
+    band_top = top - 0.9 * 2 + 0.2 - 0.15
+    bottom = top - 0.9 * n + 0.2 - 0.3
+    c.region([(xl + 0.1, band_top), (xr - 0.1, band_top), (xr - 0.1, bottom), (xl + 0.1, bottom)],
              color="accent", k=0.93)
-    c.segment((xl, top), (xl, -0.2), color="muted", width=0.6)
-    c.segment((xr, top), (xr, -0.2), color="muted", width=0.6)
+    c.segment((xl, top), (xl, bottom - 0.1), color="muted", width=0.6)
+    c.segment((xr, top), (xr, bottom - 0.1), color="muted", width=0.6)
     for i, (d, text, enc) in enumerate(MESSAGES):
         y = top - 0.9 * (i + 1) + 0.2
         a, b = ((xl, y), (xr, y)) if d > 0 else ((xr, y), (xl, y))
