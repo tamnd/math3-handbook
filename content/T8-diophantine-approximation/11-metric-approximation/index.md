@@ -2,7 +2,7 @@
 title: Metric Diophantine approximation and the Duffin-Schaeffer theorem
 ---
 
-Choose a real number at random. How well do fractions approximate it? The chapters before this one treated given numbers, such as $e$ or $\sqrt[3]2$, and there the questions are hard. For almost every number the answers are complete: a series decides them. @fig:dmet-union shows two series. The intervals of the first cover more and more of $[0, 1)$, and those of the second stop at about a third.
+Choose a real number at random. How well do fractions approximate it? The chapters before this one treated given numbers, such as $e$ or $\sqrt[3]2$, and there the questions are hard. For almost every number the answers are complete: a series decides them. @fig:dmet-union shows two series. The intervals of the first cover more and more of $[0, 1)$, and those of the second cover only about a third for the denominators up to $1000$.
 
 ::: figure fig:dmet-union {fig=t8-dmet-union width=0.85}
 The measure of the union of the intervals of radius $\frac1{q^2\log q}$ (upper curve) and $\frac1{q^2(\log q)^2}$ (lower curve) round the reduced fractions with denominators from $10$ to $Q$, for $Q \leq 1000$. The dashed curves are the sums of the lengths.

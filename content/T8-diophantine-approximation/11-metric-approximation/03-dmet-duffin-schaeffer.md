@@ -58,7 +58,7 @@ $$ \frac{S_Q^2}{D_Q} \geq \frac{c^2T_Q^2}{8T_Q^2 + 2T_Q} \to \frac{c^2}8 > 0 . $
 By @lem:dmet-quasi-independence $\operatorname{leb}(W(\psi_1)) \geq c^2/8$. So $\operatorname{leb}(W(\psi)) > 0$, and by @thm:dmet-gallagher it is $1$.
 :::
 
-This is the **Duffin-Schaeffer theorem** of 1941 [@duffinschaeffer1941]. The proof shows an equivalent form of the hypothesis: for some $c > 0$ the sum of $\psi(q)$ over the $q$ with $\varphi(q)/q \geq c$ diverges. So the theorem holds for every $\psi$ that is $0$ outside the primes, if the sum diverges.
+This is the **Duffin-Schaeffer theorem** of 1941 [@duffinschaeffer1941]. The proof needs less than @eq:dmet-average: it is enough that for some $c > 0$ the sum of $\psi(q)$ over the $q$ with $\varphi(q)/q \geq c$ diverges. So the theorem holds for every $\psi$ that is $0$ outside the primes, if the sum diverges.
 
 ::: corollary cor:dmet-khinchin (Khinchin) {lean="none: Mathlib has only the convergent half"}
 Let $\psi \geq 0$ not increase. Then $\operatorname{leb}(W(\psi)) = 1$ if $\sum_q\psi(q) = \infty$, and $\operatorname{leb}(W(\psi)) = 0$ if $\sum_q\psi(q) < \infty$.

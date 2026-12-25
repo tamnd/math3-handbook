@@ -2,7 +2,7 @@
 title: "Link: digits and orbits"
 ---
 
-This section is for the readers of N16 Ergodic Theory. The later chapters do not depend on it.
+This section is for the readers of N16 Ergodic Theory. Nothing else in this volume depends on it.
 
 ## Digits and orbits {#sec:dmet-link-digits link=N16}
 
@@ -16,5 +16,5 @@ For systems of forms the orbits lie in the space of lattices. Chapter 1 shows th
 
 ::: check chk:dmet-link-dynamics
 1. Let $\psi(q) = \frac1{q\log q}$. Which size of $a_{k+1}$ gives $\lvert\xi - \frac{p_k}{q_k}\rvert < \frac{\psi(q_k)}{q_k}$ for sure?
-2. Why can the digits not see the function $\psi$ that is $\frac1{100}$ at the primes and $0$ elsewhere, in the simple way of the first answer?
+2. Why can the digits not see the function $\psi$ with $\psi(q) = \frac1{100q}$ at the primes and $0$ elsewhere, in the simple way of the first answer?
 :::
