@@ -1,0 +1,13 @@
+key: hhk2017
+type: inproceedings
+authors: [Dennis Hofheinz, Kathrin Hövelmanns, Eike Kiltz]
+last_names: [Hofheinz, Hövelmanns, Kiltz]
+title: A Modular Analysis of the Fujisaki-Okamoto Transformation
+booktitle: "Theory of Cryptography, TCC 2017, Part I"
+publisher: Springer
+series: Lecture Notes in Computer Science
+pages: 341-371
+year: 2017
+doi: 10.1007/978-3-319-70500-2_12
+open: false
+note: Splits the transform of Fujisaki and Okamoto into two steps, derandomization with re-encryption and the passage to a key encapsulation mechanism, and proves each step with concrete bounds that allow decryption failures, also against quantum queries to the random oracles.
