@@ -33,7 +33,7 @@ The bound does not depend on the time of the adversary. For $\lvert F \rvert = 2
 The proof also says what the code is as a family of functions. Fix the pad. For two different messages the values $P_m(k)$ and $P_{m'}(k)$ agree for at most $l$ points $k$, so a uniform $k$ makes them equal with probability at most $l / \lvert F \rvert$. Carter and Wegman called a family with such a bound on collisions universal [@carter1979]. D12 uses universal families for hash tables, where nobody attacks the function. Here the pad hides the value, and the adversary sees nothing of $k$.
 
 ::: figure fig:hmsg-polynomials {fig=c9-hmsg-polynomials width=0.95}
-Two message polynomials over the field with 1019 elements: $P_m(x)$ for $m = (3, 141)$ as dots, and $P_{m'}(x) + \delta$ for $m' = (500, 27)$ and $\delta = 912$ as crosses, for all 1019 points $x$. Both have degree 3. They agree at the three ringed points $x = 345, 490, 664$, and at no other point.
+Two message polynomials over the field with 1019 elements: $P_m(x)$ for $m = (3, 141)$ as small blue dots, and $P_{m'}(x) + \delta$ for $m' = (500, 27)$ and $\delta = 912$ as larger orange dots, for all 1019 points $x$. Both have degree 3. They agree at the three ringed points $x = 345, 490, 664$, and at no other point.
 :::
 
 ::: example ex:hmsg-poly-code (A polynomial code over F_1019)
