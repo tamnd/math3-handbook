@@ -4464,3 +4464,47 @@
     vi: []
   home: P8/12-generic-chaining/08-gnc-measures
   prerequisites: [bernoulli-process]
+
+# P6 Stochastic Calculus, Chapter 3
+- id: ito-product-rule
+  term:
+    en: Itô product rule
+    vi: quy tắc tích Itô
+  home: P6/03-ito-formula/02-itof-product
+  prerequisites: [quadratic-variation, riemann-stieltjes-integral, brownian-motion]
+- id: ito-formula
+  term:
+    en: Itô's formula
+    vi: công thức Itô
+  forms:
+    en: [Itô formula]
+    vi: []
+  home: P6/03-ito-formula/03-itof-formula
+  prerequisites: [ito-product-rule, chain-rule]
+- id: stochastic-exponential
+  term:
+    en: stochastic exponential
+    vi: hàm mũ ngẫu nhiên
+  forms:
+    en: [stochastic exponentials]
+    vi: []
+  home: P6/03-ito-formula/05-itof-exponential
+  prerequisites: [ito-formula, exponential-function, continuous-time-martingale]
+- id: bessel-process
+  term:
+    en: Bessel process
+    vi: quá trình Bessel
+  forms:
+    en: [Bessel processes]
+    vi: []
+  home: P6/03-ito-formula/06-itof-bessel
+  prerequisites: [ito-formula, brownian-motion, harmonic-function]
+- id: squared-bessel-process
+  term:
+    en: squared Bessel process
+    vi: quá trình Bessel bình phương
+  forms:
+    en: [squared Bessel processes]
+    vi: []
+  home: P6/03-ito-formula/06-itof-bessel
+  prerequisites: [bessel-process]

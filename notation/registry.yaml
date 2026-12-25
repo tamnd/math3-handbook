@@ -11074,6 +11074,7 @@ symbols:
         meaning: 'the ergodic probability measures of a measurable map T of a standard space X, as \mathcal{E}(X, T)'
       - scope: P6
         meaning: 'the stochastic exponential of a continuous semimartingale X, as \mathcal{E}(X)'
+        concept: stochastic-exponential
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
@@ -12653,6 +12654,9 @@ symbols:
     local:
       - scope: A8/09-young-tableaux
         meaning: the row group of a tableau t
+      - scope: P6/03-ito-formula
+        meaning: 'the Bessel process R = |B| of a Brownian motion B in \mathbb{R}^d, at the time t'
+        concept: bessel-process
   - latex: 'L_t'
     meaning: the length of the gap that covers t
     volume: P4
