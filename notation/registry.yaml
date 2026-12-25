@@ -3223,6 +3223,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: T8/07-siegels-lemma
+        meaning: 'the constant in Liouville''s bound for an algebraic number \alpha, as c(\alpha), and the constant in Siegel''s lemma with successive minima, as c(N)'
       - scope: P8/09-vc-dimension
         meaning: 'the number of subsets that half-planes cut out of N points in general position, as c(N)'
       - scope: N12/07-perturbation-theory
@@ -5654,6 +5656,8 @@ symbols:
     local:
       - scope: D14/02-np-revisited
         meaning: the slowly growing function in the proof of Ladner's theorem, as H(n)
+      - scope: T8/08-roth
+        meaning: 'the absolute height of an element x of a number field, the product of max(1, |x|_v) over all places v, as H(x); for a polynomial P with integer coefficients the largest absolute value of a coefficient, as H(P)'
       - scope: G9/08-cobordism
         meaning: 'the Hopf invariant of a map f from the sphere of dimension 2n - 1 to the n-sphere, as H(f)'
       - scope: N12/08-essential-spectrum
@@ -7294,6 +7298,8 @@ symbols:
     concept: cayley-klein-distance
     volume: G2
     local:
+      - scope: T8/07-siegels-lemma
+        meaning: 'the discriminant of the number field K'
       - scope: T4/10-complex-multiplication
         meaning: the discriminant of an imaginary quadratic field K
       - scope: T2/02-norm-trace-discriminant
@@ -8673,6 +8679,8 @@ symbols:
     concept: arnoldi-iteration
     volume: C3
     local:
+      - scope: T8/07-siegels-lemma
+        meaning: 'the volume of the unit ball in R^r, as V_r'
       - scope: C5/01-data-as-matrices
         meaning: the volume V_d of the unit ball in R^d
       - scope: C5/03-pca
@@ -10623,6 +10631,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: T8/07-siegels-lemma
+        meaning: 'the determinant P_0P_1'' - P_0''P_1'
       - scope: N12/11-trace-ideals-weyl-law
         meaning: the function |V|^{1/2} for a potential V <= 0
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
@@ -11160,10 +11170,14 @@ symbols:
     concept: boundary-homomorphism
     volume: G5
     local:
+      - scope: T8/07-siegels-lemma
+        meaning: 'the divided derivative of order (i, j) of a polynomial P, as \partial_{ij}P'
       - scope: G5/07-exact-sequences-excision
         meaning: also the connecting homomorphism H_n(C) -> H_{n-1}(A) of a short exact sequence of chain complexes
       - scope: D7/06-set-systems
         meaning: the smallest size of the shadow of m sets of size k, as partial_k(m)
+      - scope: T8/08-roth
+        meaning: 'the divided derivative of a polynomial P for a multi-index J, the derivative of order J divided by j_1! \cdots j_m!, as \partial_J P'
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -14717,6 +14731,9 @@ symbols:
     meaning: 'the Stiefel manifold of the k-tuples of orthonormal vectors in F^n, as V_k(F^n)'
     concept: stiefel-manifold
     volume: G12
+    local:
+      - scope: T8/07-siegels-lemma
+        meaning: 'the volume of the part of [0, 1]^m where the sum of the coordinates is at most t, as V_m(t)'
   - latex: '\mathfrak{k}'
     meaning: 'the Lie algebra of the maximal compact subgroup K, the skew-Hermitian matrices in the Lie algebra of G'
     volume: G12
@@ -15917,6 +15934,10 @@ symbols:
     meaning: 'the condition p forces that a statement is true in the symmetric submodel N'
     concept: symmetric-submodel
     volume: F9
+  # T8 Diophantine Approximation, Chapter 7
+  - latex: '|x|_2'
+    meaning: 'the Euclidean length of a vector x'
+    volume: T8
   # F9 Forcing, Chapter 7
   - latex: '\lambda^{<\kappa}'
     meaning: the supremum of the powers \lambda^\mu for the cardinals \mu < \kappa
