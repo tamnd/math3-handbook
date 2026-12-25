@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/N2-multivariable-calculus/99-back/02-n2-where-next.md
-source_hash: "02e8042e"
+source_hash: "519f85b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Giờ đây bạn có thể xem đạo hàm của một ánh xạ giữa các kh
 
 Cả hai cuốn sách đều cần N3 Giải tích thực bên cạnh cuốn sách này, và N4 cũng cần A2 Đại số tuyến tính nâng cao.
 
-N4 đọc một hệ phương trình $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ như một trường vectơ, và các nghiệm của nó như các đường dòng của Mục 12.1. Phần IV của N4 nói về mặt phẳng. Nó dùng số vòng quấn của Mục 12.6 để định nghĩa chỉ số của một đường cong, và dùng định lý Green cùng định lý đường cong Jordan của Mục 13.4 để loại trừ các quỹ đạo đóng. Cột mốc của N4 là định lý Poincaré-Bendixson. Từ cuốn sách này, N4 dùng Chương 4 đến 8 và 10 đến 13. N10 Hệ động lực bắt đầu từ N4 và G1 Tôpô, và nó đã được viết. N9 Phương trình đạo hàm riêng, N23 Hàm đặc biệt, tiệm cận và xấp xỉ và C8 Cơ học cổ điển sẽ bắt đầu từ N4, và chúng chưa được viết.
+N4 đọc một hệ phương trình $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ như một trường vectơ, và các nghiệm của nó như các đường dòng của Mục 12.1. Phần IV của N4 nói về mặt phẳng. Nó dùng số vòng quấn của Mục 12.6 để định nghĩa chỉ số của một đường cong, và dùng định lý Green cùng định lý đường cong Jordan của Mục 13.4 để loại trừ các quỹ đạo đóng. Cột mốc của N4 là định lý Poincaré-Bendixson. Từ cuốn sách này, N4 dùng Chương 4 đến 8 và 10 đến 13. N10 Hệ động lực bắt đầu từ N4 và G1 Tôpô, và nó đã được viết. N9 Phương trình đạo hàm riêng và C8 Cơ học cổ điển cũng bắt đầu từ N4, và cả hai đều đã được viết. N23 Hàm đặc biệt, tiệm cận và xấp xỉ sẽ bắt đầu từ N4, và nó chưa được viết.
 
-N5 nghiên cứu các hàm một biến phức có đạo hàm phức. Một hàm như vậy là một ánh xạ của mặt phẳng mà ma trận Jacobi tại mỗi điểm là một phép quay nhân với một số, và phần thực và phần ảo của nó là các hàm điều hòa của Mục 6.6. N5 chứng minh định lý Cauchy từ các tích phân đường của Chương 12 và định lý Green của Mục 13.4. Nó dùng định lý hàm ngược của Mục 8.3 cho các ánh xạ bảo giác. Cột mốc của N5 là định lý ánh xạ Riemann. Từ cuốn sách này, N5 dùng Chương 4, 6, 8, 10, 12 và 13. N8 Giải tích Fourier và T4 Đường cong eliptic dùng N5, và cả hai đều đã được viết. N8 cũng cần N7 Giải tích hàm, và T4 cần T1 Lý thuyết số sơ cấp và A5 Lý thuyết Galois. Bảy cuốn sách khác sẽ bắt đầu từ N5, như T2 Lý thuyết số đại số, T3 Lý thuyết số giải tích và G6 Mặt Riemann, và chúng chưa được viết.
+N5 nghiên cứu các hàm một biến phức có đạo hàm phức. Một hàm như vậy là một ánh xạ của mặt phẳng mà ma trận Jacobi tại mỗi điểm là một phép quay nhân với một số, và phần thực và phần ảo của nó là các hàm điều hòa của Mục 6.6. N5 chứng minh định lý Cauchy từ các tích phân đường của Chương 12 và định lý Green của Mục 13.4. Nó dùng định lý hàm ngược của Mục 8.3 cho các ánh xạ bảo giác. Cột mốc của N5 là định lý ánh xạ Riemann. Từ cuốn sách này, N5 dùng Chương 4, 6, 8, 10, 12 và 13. N8 Giải tích Fourier và T4 Đường cong eliptic dùng N5, và cả hai đều đã được viết. N8 cũng cần N7 Giải tích hàm, và T4 cần T1 Lý thuyết số sơ cấp và A5 Lý thuyết Galois. T2 Lý thuyết số đại số, T3 Lý thuyết số giải tích và G6 Mặt Riemann cũng bắt đầu từ N5, và cả ba đều đã được viết. Những cuốn sách khác sẽ bắt đầu từ N5, như N15 Hàm nhiều biến phức, và chúng chưa được viết.
 
 ## N6 Độ đo
 
@@ -26,7 +26,7 @@ Cả hai cuốn sách đều cần A2 Đại số tuyến tính nâng cao bên c
 
 G3 bắt đầu từ các đường cong của Chương 3, với hệ khung Frenet của Mục 3.5. Nó chứng minh định lý cơ bản của đường cong, mà cuốn sách này đã phát biểu trong một nhận xét, và định lý bốn đỉnh cho các đường cong lồi, mà cuốn sách này để lại cho một bài tập. Các mặt chính quy của G3 dùng định lý hàm ngược và định lý hàm ẩn của Mục 8.3 và 8.5, và định hướng của Mục 14.5. Nó dùng định lý Schwarz của Mục 6.2 trong chứng minh Theorema Egregium của Gauss. Cột mốc của G3 là định lý Gauss-Bonnet, định lý này dùng định lý Green và số vòng quấn. Từ cuốn sách này, G3 dùng Chương 2, 3, 6 đến 9 và 11 đến 14. G8 Hình học Riemann bắt đầu từ G3, G4 Đa tạp và G5 Tôpô đại số, và nó nghiên cứu các mêtric trên đa tạp có số chiều tùy ý.
 
-G4 làm giải tích của cuốn sách này trên các không gian cong. Một đa tạp trông giống một tập mở của $\mathbb{R}^n$ gần mỗi điểm, và định lý hàm ngược của Mục 8.3 cho các đa tạp con của nó. G4 định nghĩa các dạng và phép kéo lùi trên một đa tạp như ở Mục 16.3 đến 16.5. Nó mở rộng định lý Stokes cho các hình lập phương của Mục 16.6 tới mọi đa tạp compact định hướng có biên. Nó chứng minh bổ đề Poincaré của Mục 16.7 với mọi $k$, và tính đối đồng điều de Rham, thứ đo các dạng đóng không khớp. Từ cuốn sách này, G4 dùng Chương 4 đến 6, 8 và 10 đến 16. Mười một cuốn sách sẽ bắt đầu từ G4, như G9 Tôpô vi phân, G12 Nhóm Lie và G16 Hình học symplectic, và chưa cuốn nào trong số đó được viết.
+G4 làm giải tích của cuốn sách này trên các không gian cong. Một đa tạp trông giống một tập mở của $\mathbb{R}^n$ gần mỗi điểm, và định lý hàm ngược của Mục 8.3 cho các đa tạp con của nó. G4 định nghĩa các dạng và phép kéo lùi trên một đa tạp như ở Mục 16.3 đến 16.5. Nó mở rộng định lý Stokes cho các hình lập phương của Mục 16.6 tới mọi đa tạp compact định hướng có biên. Nó chứng minh bổ đề Poincaré của Mục 16.7 với mọi $k$, và tính đối đồng điều de Rham, thứ đo các dạng đóng không khớp. Từ cuốn sách này, G4 dùng Chương 4 đến 6, 8 và 10 đến 16. Năm cuốn sách bắt đầu từ G4 và đã được viết: G6 Mặt Riemann, G8 Hình học Riemann, G9 Tôpô vi phân, G12 Nhóm Lie và C8 Cơ học cổ điển. Những cuốn sách khác sẽ bắt đầu từ G4, như N27 Hệ động lực trơn, và chúng chưa được viết.
 
 ## P2 Thống kê
 

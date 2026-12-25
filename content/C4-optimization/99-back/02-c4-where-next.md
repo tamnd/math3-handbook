@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the books C5, C7, C12, C17, C21, C22, C24 and C3 below, only C3 and part of C5 are written, and this page says what the others will treat.
+You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the books C5, C7, C12, C17, C21, C22, C24 and C3 below, only C3 and C5 are written, and this page says what the others will treat.
 
 ## C5 Data Analysis
 
@@ -14,7 +14,7 @@ Chapter 5 solved linear programs whose variables may take any real value. Many p
 
 ## C12 Mathematics of Machine Learning
 
-The training of a model is a minimum of a loss over a large set of examples, found by the stochastic gradient methods of Chapter 11. C12 will ask why a model that fits its training examples also predicts new ones, a question that this book does not touch. It will prove the fundamental theorem of PAC learning, treat the support vector machine of Chapter 4 as a method with margins, and return to optimization in a chapter on optimization for learning. C12 will start from C5 Data Analysis and from P8 High-Dimensional Probability, which is not yet written either.
+The training of a model is a minimum of a loss over a large set of examples, found by the stochastic gradient methods of Chapter 11. C12 will ask why a model that fits its training examples also predicts new ones, a question that this book does not touch. It will prove the fundamental theorem of PAC learning, treat the support vector machine of Chapter 4 as a method with margins, and return to optimization in a chapter on optimization for learning. C12 will start from C5 Data Analysis and from P8 High-Dimensional Probability, and both are written.
 
 ## C17 Convex Analysis
 

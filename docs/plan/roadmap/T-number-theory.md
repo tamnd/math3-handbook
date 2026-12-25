@@ -217,7 +217,7 @@ level: graduate
 prereqs: [T2, N6]
 pages: 390
 msc: [11J]
-status: planned
+status: writing
 ```
 
 **Why read it.** How well can an irrational number be approximated by fractions? The answer decides whether $e$ and $\pi$ are transcendental, whether a Thue equation has finitely many solutions, and how large those solutions can be. This volume goes from Dirichlet's pigeonhole argument to Roth's theorem and Schmidt's subspace theorem.
