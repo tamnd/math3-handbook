@@ -16452,6 +16452,7 @@ symbols:
   - latex: 'A_N(., .)'
     meaning: 'the form of degree N in a and b that multiplies a^{2N+1} in the identity of Thue between the powers a^{2N+1}, b^{2N+1} and (a+b)^{2N+1}; B_N and C_N multiply the other two powers'
     concept: hypergeometric-method
+    volume: T8
   # T8 Diophantine Approximation, Chapter 11
   - latex: '\mathrm{Bad}'
     meaning: 'the set of the badly approximable real numbers'
