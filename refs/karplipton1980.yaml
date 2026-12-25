@@ -2,8 +2,7 @@ key: karplipton1980
 type: inproceedings
 authors: [Richard M. Karp, Richard J. Lipton]
 title: "Some connections between nonuniform and uniform complexity classes"
-booktitle: "Proceedings of the Twelfth Annual ACM Symposium on Theory of Computing (STOC 1980)"
-publisher: ACM Press
+venue: "Proceedings of the Twelfth Annual ACM Symposium on Theory of Computing (STOC 1980)"
 year: 1980
 pages: 302-309
 doi: 10.1145/800141.804678

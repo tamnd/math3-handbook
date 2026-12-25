@@ -2,9 +2,9 @@ key: lupanov1958
 type: article
 authors: [Oleg B. Lupanov]
 title: "A method of circuit synthesis"
-journal: Izvestiya VUZ, Radiofizika
-volume: 1
-number: 1
+venue: Izvestiya VUZ, Radiofizika
+volume: "1"
+number: "1"
 year: 1958
 pages: 120-140
 url: https://encyclopediaofmath.org/wiki/Boolean_circuit

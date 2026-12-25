@@ -2,9 +2,9 @@ key: ladner1975a
 type: article
 authors: [Richard E. Ladner]
 title: "The circuit value problem is log space complete for P"
-journal: ACM SIGACT News
-volume: 7
-number: 1
+venue: ACM SIGACT News
+volume: "7"
+number: "1"
 year: 1975
 pages: 18-20
 doi: 10.1145/990518.990519

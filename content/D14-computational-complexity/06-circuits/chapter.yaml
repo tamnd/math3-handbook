@@ -1,0 +1,5 @@
+title: Boolean circuits, P/poly and the Karp-Lipton theorem
+budget: 33
+concepts: [boolean-circuit, circuit-size, circuit-depth, p-poly-class, advice-string, circuit-value-problem, p-complete-problem, nisan-wigderson-generator, adleman-theorem, karp-lipton-theorem, nc-class, ac-zero-class, branching-program, barrington-theorem]
+figures: [d14-ckts-majority, d14-ckts-three-variables, d14-ckts-snapshots, d14-ckts-lupanov, d14-ckts-count, d14-ckts-karp-lipton, d14-ckts-squaring, d14-ckts-barrington, d14-ckts-classes]
+sources: [arora2009, shannon1949a, lupanov1958, schnorr1974, ladner1975a, borodin1977, adleman1978, pippengerfischer1979, karplipton1980, kannan1982, ajtai1983, furstsaxesipser1984, razborov1985, hastad1986, barrington1989, nisanwigderson1994, impagliazzowigderson1997, huang2019, liyang2022]

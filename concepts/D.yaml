@@ -6560,3 +6560,103 @@
     en: [time-space tradeoffs for satisfiability]
   home: D14/04-polynomial-hierarchy/07-phie-fortnow
   prerequisites: [cnf-sat, cook-levin-theorem, alternating-turing-machine]
+# Chapter 6 Boolean circuits, P/poly and the Karp-Lipton theorem
+- id: boolean-circuit
+  term:
+    en: Boolean circuit
+    vi: mạch Boole
+  forms:
+    en: [Boolean circuits]
+    vi: [các mạch Boole]
+  home: D14/06-circuits/02-ckts-classes
+  prerequisites: [complexity-class-p]
+- id: circuit-size
+  term:
+    en: size of a circuit
+    vi: cỡ của mạch
+  forms:
+    en: [sizes of circuits]
+  home: D14/06-circuits/02-ckts-classes
+  prerequisites: [boolean-circuit]
+- id: circuit-depth
+  term:
+    en: depth of a circuit
+    vi: độ sâu của mạch
+  forms:
+    en: [depths of circuits]
+  home: D14/06-circuits/02-ckts-classes
+  prerequisites: [boolean-circuit]
+- id: p-poly-class
+  term:
+    en: class P/poly
+    vi: lớp P/poly
+  home: D14/06-circuits/02-ckts-classes
+  prerequisites: [boolean-circuit, circuit-size]
+- id: advice-string
+  term:
+    en: advice
+    vi: lời khuyên
+  home: D14/06-circuits/02-ckts-classes
+  prerequisites: [complexity-class-p]
+- id: circuit-value-problem
+  term:
+    en: circuit value problem
+    vi: bài toán giá trị của mạch
+  home: D14/06-circuits/03-ckts-machines
+  prerequisites: [boolean-circuit]
+- id: p-complete-problem
+  term:
+    en: P-complete
+    vi: P-đầy đủ
+  forms:
+    en: [P-completeness]
+    vi: [tính P-đầy đủ]
+  home: D14/06-circuits/03-ckts-machines
+  prerequisites: [log-space-reduction, complexity-class-p]
+- id: nisan-wigderson-generator
+  term:
+    en: Nisan-Wigderson generator
+    vi: bộ sinh Nisan-Wigderson
+  home: D14/06-circuits/03-ckts-machines
+  prerequisites: [derandomization, circuit-size]
+- id: adleman-theorem
+  term:
+    en: Adleman's theorem
+    vi: định lý Adleman
+  home: D14/06-circuits/05-ckts-karp-lipton
+  prerequisites: [complexity-class-bpp, error-reduction, p-poly-class]
+- id: karp-lipton-theorem
+  term:
+    en: Karp-Lipton theorem
+    vi: định lý Karp-Lipton
+  home: D14/06-circuits/05-ckts-karp-lipton
+  prerequisites: [p-poly-class, polynomial-hierarchy]
+- id: nc-class
+  term:
+    en: class NC
+    vi: lớp NC
+  forms:
+    en: [classes NC]
+  home: D14/06-circuits/07-ckts-depth
+  prerequisites: [circuit-depth, complexity-class-l]
+- id: ac-zero-class
+  term:
+    en: class AC⁰
+    vi: lớp AC⁰
+  home: D14/06-circuits/07-ckts-depth
+  prerequisites: [circuit-depth]
+- id: branching-program
+  term:
+    en: branching program
+    vi: chương trình rẽ nhánh
+  forms:
+    en: [branching programs]
+    vi: [các chương trình rẽ nhánh]
+  home: D14/06-circuits/08-ckts-barrington
+  prerequisites: [boolean-circuit]
+- id: barrington-theorem
+  term:
+    en: Barrington's theorem
+    vi: định lý Barrington
+  home: D14/06-circuits/08-ckts-barrington
+  prerequisites: [branching-program, circuit-depth]

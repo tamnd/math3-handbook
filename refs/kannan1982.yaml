@@ -2,9 +2,9 @@ key: kannan1982
 type: article
 authors: [Ravi Kannan]
 title: "Circuit-size lower bounds and non-reducibility to sparse sets"
-journal: Information and Control
-volume: 55
-number: 1-3
+venue: Information and Control
+volume: "55"
+number: "1-3"
 year: 1982
 pages: 40-56
 doi: 10.1016/S0019-9958(82)90382-5

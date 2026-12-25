@@ -2,9 +2,9 @@ key: furstsaxesipser1984
 type: article
 authors: [Merrick Furst, James B. Saxe, Michael Sipser]
 title: "Parity, circuits, and the polynomial-time hierarchy"
-journal: Mathematical Systems Theory
-volume: 17
-number: 1
+venue: Mathematical Systems Theory
+volume: "17"
+number: "1"
 year: 1984
 pages: 13-27
 doi: 10.1007/BF01744431

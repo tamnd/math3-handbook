@@ -2,8 +2,7 @@ key: hastad1986
 type: inproceedings
 authors: [Johan Håstad]
 title: "Almost optimal lower bounds for small depth circuits"
-booktitle: "Proceedings of the Eighteenth Annual ACM Symposium on Theory of Computing (STOC 1986)"
-publisher: ACM Press
+venue: "Proceedings of the Eighteenth Annual ACM Symposium on Theory of Computing (STOC 1986)"
 year: 1986
 pages: 6-20
 doi: 10.1145/12130.12132
