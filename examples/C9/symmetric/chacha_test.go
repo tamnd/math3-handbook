@@ -3,6 +3,9 @@ package symmetric
 import (
 	"encoding/hex"
 	"fmt"
+	"math"
+	"math/bits"
+	"math/rand"
 	"reflect"
 	"strings"
 	"testing"
@@ -62,4 +65,44 @@ func TestChaCha20(t *testing.T) {
 	same(t, "start", hex.EncodeToString(c[:16]), "6e2e359a2568f98041ba0728dd0d6981")
 	same(t, "end", hex.EncodeToString(c[112:]), "874d")
 	same(t, "back", string(ChaCha20(count32(), 1, nonce, c)), m)
+}
+
+// spread returns the mean number of state bits that change after the given
+// number of rounds when one bit of the nonce changes, over n random states.
+func spread(rounds, n int, rng *rand.Rand) float64 {
+	run := func(s [16]uint32) [16]uint32 {
+		for r := 0; r < rounds; r++ {
+			for j := 0; j < 4; j++ {
+				t := r % 2
+				a, b, c, d := j, 4+(j+t)%4, 8+(j+2*t)%4, 12+(j+3*t)%4
+				s[a], s[b], s[c], s[d] = Quarter(s[a], s[b], s[c], s[d])
+			}
+		}
+		return s
+	}
+	total := 0
+	for i := 0; i < n; i++ {
+		var s [16]uint32
+		for j := range s {
+			s[j] = rng.Uint32()
+		}
+		u := s
+		bit := rng.Intn(96)
+		u[13+bit/32] ^= 1 << (bit % 32)
+		s, u = run(s), run(u)
+		for j := range s {
+			total += bits.OnesCount32(s[j] ^ u[j])
+		}
+	}
+	return float64(total) / float64(n)
+}
+
+func TestSpread(t *testing.T) {
+	rng := rand.New(rand.NewSource(1))
+	for r := 1; r <= 6; r++ {
+		t.Logf("rounds %d: %.1f bits", r, spread(r, 20000, rng))
+	}
+	if s := spread(5, 20000, rng); math.Abs(s-256) > 1 {
+		t.Errorf("after 5 rounds %.2f bits change, not about 256", s)
+	}
 }

@@ -13,7 +13,7 @@ import (
 	"math/bits"
 )
 
-// region chacha
+// region quarter
 // Quarter mixes the four words a, b, c and d.
 func Quarter(a, b, c, d uint32) (uint32, uint32, uint32, uint32) {
 	a += b
@@ -26,6 +26,8 @@ func Quarter(a, b, c, d uint32) (uint32, uint32, uint32, uint32) {
 	b = bits.RotateLeft32(b^c, 7)
 	return a, b, c, d
 }
+
+// endregion
 
 // ChaChaBlock returns 64 bytes of the pad: the block with the number count.
 func ChaChaBlock(key [32]byte, count uint32, nonce [12]byte) [64]byte {
@@ -52,8 +54,6 @@ func ChaChaBlock(key [32]byte, count uint32, nonce [12]byte) [64]byte {
 	}
 	return out
 }
-
-// endregion
 
 // ChaCha20 adds the pad of (key, nonce), from the block count on, to the text
 // m. The same call encrypts and decrypts.
