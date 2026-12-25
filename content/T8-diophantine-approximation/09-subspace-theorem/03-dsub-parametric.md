@@ -49,7 +49,7 @@ $$ \frac1n \leq \lambda_i(Q)\,\mu_{n+1-i}(Q) \leq c(n) , \qquad c(3) = 10.94\ldo
 Let $L_1, \dots, L_n$ be independent forms with real algebraic coefficients, let $c \in \mathbb{R}^n$ with $\sum c_i = 0$, and let $\delta > 0$. There are finitely many proper subspaces of $\mathbb{Q}^n$ that contain every $x \in \mathbb{Z}^n$, $x \neq 0$, with $\lvert x\rvert_{\Pi_c(Q)} \leq Q^{-\delta}$ for some $Q \geq 1$.
 :::
 
-This is the **[[parametric-subspace-theorem|parametric subspace theorem]]**. It follows from @thm:dsub-subspace, since $\lvert x\rvert \leq AQ^{\max c_i}$ for a constant $A$. The proof for $n = 3$ goes the other way.
+This is the **parametric subspace theorem**. It follows from @thm:dsub-subspace, since $\lvert x\rvert \leq AQ^{\max c_i}$ for a constant $A$. The proof for $n = 3$ goes the other way.
 
 ::: proposition prop:dsub-reduction (From the parametric theorem to the theorem) {lean="none: Mathlib has no successive minima of a lattice"}
 Let $L_1, \dots, L_n$ be independent forms with real algebraic coefficients. If @thm:dsub-parametric holds for them, for every $c$ and every $\delta > 0$, then @thm:dsub-subspace holds for them.

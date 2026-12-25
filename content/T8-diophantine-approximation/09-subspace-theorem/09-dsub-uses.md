@@ -12,7 +12,7 @@ The results that rest on the subspace theorem. Solid boxes rest on the case $n =
 
 Let $K = \mathbb{Q}(\alpha, \beta)$ be a number field of degree $d$ with $1, \alpha, \beta$ linearly independent over $\mathbb{Q}$. Let $\sigma_1, \dots, \sigma_d$ be the embeddings of $K$ into $\mathbb{C}$, $L(x) = x_1 + \alpha x_2 + \beta x_3$, and $L^{(j)}(x) = x_1 + \sigma_j(\alpha)x_2 + \sigma_j(\beta)x_3$. The *norm form* is
 $$ N(x) = L^{(1)}(x)\cdots L^{(d)}(x) = N_{K/\mathbb{Q}}(L(x)) , $$
-a form with rational coefficients. A **[[norm-form-equation|norm form equation]]** is $N(x) = m$ with $m \in \mathbb{Q}$, $m \neq 0$, for $x \in \mathbb{Z}^3$. Since $L$ is injective on $\mathbb{Q}^3$, $N(x) \neq 0$ for $x \neq 0$.
+a form with rational coefficients. A **norm form equation** is $N(x) = m$ with $m \in \mathbb{Q}$, $m \neq 0$, for $x \in \mathbb{Z}^3$. Since $L$ is injective on $\mathbb{Q}^3$, $N(x) \neq 0$ for $x \neq 0$.
 
 ::: corollary cor:dsub-norm-form (Norm form equations in three variables) {lean="none: rests on the subspace theorem, which is not in Mathlib"}
 Let $d \geq 4$, and assume that any three of the forms $L^{(j)}$ are linearly independent. Then the solutions of $N(x) = m$ lie in finitely many planes. If $d \geq 5$, they are finitely many. If $d = 4$, all but finitely many of them lie in finitely many planes on each of which $N$ is a constant times the square of a binary quadratic form.
@@ -48,7 +48,7 @@ Let $b \geq 2$ and $0 < \xi < 1$ with the base-$b$ digits $0.a_1a_2a_3\ldots$. L
 If $\xi$ is algebraic and irrational, then $p(n)/n \to \infty$.
 :::
 
-This is the **[[subword-complexity-algebraic|theorem of Adamczewski and Bugeaud]]** [@adamczewskibugeaud2007]. We prove the step that uses @thm:dsub-p-adic. A word $UV^w$, with a real $w > 1$, is $U$ followed by $\lfloor w\rfloor$ copies of $V$ and the first $\lceil(w - \lfloor w\rfloor)\lvert V\rvert\rceil$ letters of $V$. Their combinatorial lemma [@adamczewskibugeaud2007] says the following. Let $\xi$ be irrational and $p(n) \leq \kappa n$ for infinitely many $n$. Then there are $w > 1$ and $C$ such that the digits of $\xi$ begin with $UV^w$ for infinitely many pairs of words, with $\lvert V\rvert \to \infty$ and $\lvert U\rvert \leq C\lvert V\rvert$.
+This is the **theorem of Adamczewski and Bugeaud** [@adamczewskibugeaud2007]. We prove the step that uses @thm:dsub-p-adic. A word $UV^w$, with a real $w > 1$, is $U$ followed by $\lfloor w\rfloor$ copies of $V$ and the first $\lceil(w - \lfloor w\rfloor)\lvert V\rvert\rceil$ letters of $V$. Their combinatorial lemma [@adamczewskibugeaud2007] says the following. Let $\xi$ be irrational and $p(n) \leq \kappa n$ for infinitely many $n$. Then there are $w > 1$ and $C$ such that the digits of $\xi$ begin with $UV^w$ for infinitely many pairs of words, with $\lvert V\rvert \to \infty$ and $\lvert U\rvert \leq C\lvert V\rvert$.
 
 ::: proposition prop:dsub-repetitions (Repeated blocks near the start) {lean="none: rests on the p-adic subspace theorem, which is not in Mathlib"}
 Let $\xi$ be irrational, $w > 1$ and $C \geq 0$. If the digits of $\xi$ begin with $UV^w$ for infinitely many pairs with $\lvert V\rvert \to \infty$ and $\lvert U\rvert \leq C\lvert V\rvert$, then $\xi$ is transcendental.

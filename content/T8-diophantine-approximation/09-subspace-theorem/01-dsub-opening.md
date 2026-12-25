@@ -35,7 +35,7 @@ $$ \lvert L_1(x)\cdots L_n(x)\rvert < \lvert x\rvert^{-\delta} $$ {#eq:dsub-subs
 lie in the union of finitely many proper subspaces of $\mathbb{Q}^n$.
 :::
 
-This is **[[schmidt-subspace-theorem|Schmidt's subspace theorem]]**. Schmidt proved it in 1972 [@schmidt1972]. We prove it for $n = 2$ (@prop:dsub-two) and for $n = 3$ (@thm:dsub-three). For $n \geq 4$ we state it, with the proof in Schmidt's book [@schmidt1980, Chapter VI] and in the book of Bombieri and Gubler [@bombierigubler2006, Chapter 7]. Each later result of this chapter says on which of these cases it rests.
+This is **Schmidt's subspace theorem**. Schmidt proved it in 1972 [@schmidt1972]. We prove it for $n = 2$ (@prop:dsub-two) and for $n = 3$ (@thm:dsub-three). For $n \geq 4$ we state it, with the proof in Schmidt's book [@schmidt1980, Chapter VI] and in the book of Bombieri and Gubler [@bombierigubler2006, Chapter 7]. Each later result of this chapter says on which of these cases it rests.
 
 Three remarks follow.
 

@@ -28,7 +28,7 @@ $$ \prod_{v\in S}\prod_{i=1}^n\lvert L_{iv}(x)\rvert_v < H(x)^{-\delta} $$ {#eq:
 lie in the union of finitely many proper subspaces of $K^n$.
 :::
 
-This is the **[[p-adic-subspace-theorem|p-adic subspace theorem]]**, proved by Schlickewei in 1977 [@schlickewei1977]. We do not prove it [@bombierigubler2006, Chapter 7; @evertsegyory2015, Chapter 3]. For $K = \mathbb{Q}$ and $S = \{\infty\}$ we have $\mathcal{O}_S = \mathbb{Z}$, and since $H(x) \leq \lvert x\rvert$ the theorem contains @thm:dsub-subspace. @sec:dsub-uses uses the case $K = \mathbb{Q}$, and Chapter 10 uses the general case for unit equations.
+This is the **p-adic subspace theorem**, proved by Schlickewei in 1977 [@schlickewei1977]. We do not prove it [@bombierigubler2006, Chapter 7; @evertsegyory2015, Chapter 3]. For $K = \mathbb{Q}$ and $S = \{\infty\}$ we have $\mathcal{O}_S = \mathbb{Z}$, and since $H(x) \leq \lvert x\rvert$ the theorem contains @thm:dsub-subspace. @sec:dsub-uses uses the case $K = \mathbb{Q}$, and Chapter 10 uses the general case for unit equations.
 
 For $n = 2$ the subspaces are lines through the solutions of Roth's inequality. On 2026-12-25, in the refereed literature that we know, for no algebraic number of degree at least $3$ is a computable bound known for every $\varepsilon > 0$ (@rem:drot-ineffective). So in general no known method computes a finite set of subspaces that holds all the solutions. A preprint of December 11, 2026 [@openai2026al], which is not refereed, claims an effective form of Vojta's truncated height conjecture over number fields. For hyperplanes in projective space Vojta's conjecture has the form of the subspace theorem; this remark is ours, not a statement of the abstract. No result of this book rests on it.
 
