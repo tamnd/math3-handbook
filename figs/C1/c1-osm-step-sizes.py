@@ -26,7 +26,7 @@ ALT = (f"A plot of the step size against t from 0 to 17, on a scale of powers of
        f"near t = 1, 6, 11 and 16 where the orbit passes nearest the earth; the lower one, for 10^-10, stays between "
        f"0.014 and 0.05. At both ends, where the orbit is close to the moon, the steps fall steeply, to 10^-3 and "
        f"1.4 x 10^-4. The {len(RUNS[1e-6][3])} hollow dots of rejected steps of the upper run sit mostly just "
-       f"after the shallow dips and on the final steep fall.")
+       f"before the shallow dips and on the final steep fall.")
 
 
 @figure("c1-osm-step-sizes", size=(WIDE, 2.2), aspect="auto", alt=ALT)

@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-entr-questions.py in Vietnamese.
+'yes': 'có'
+'no': 'không'
+'questions': 'số câu hỏi'
+alt:
+  p5-entr-questions: "Một cây phát triển từ trái sang phải. Bốn nút tròn trên một hàng, mỗi nút có một nhánh đi xuống một hộp, với các xác suất 1/2, 1/4, 1/8 và 1/16 sau 1, 2, 3 và 4 câu hỏi. Nút thứ năm chia nhánh thêm hai lần nữa thành bốn hộp có xác suất 1/64 sau 6 câu hỏi."

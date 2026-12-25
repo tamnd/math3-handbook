@@ -4,7 +4,7 @@ title: The degree of a map of spheres
 
 By @thm:exc-spheres, $H_n(S^n) \cong \mathbb{Z}$ for $n \ge 1$. A homomorphism $\mathbb{Z} \to \mathbb{Z}$ is multiplication by an integer, and the integer does not depend on the choice of a generator, since $-1$ times a generator is the only other generator. So each map $S^n \to S^n$ comes with an integer.
 
-::: definition def:cell-degree (Degree)
+::: definition def:cell-degree (Degree) {lean="none: the definition uses the homology of spheres, which Mathlib does not have"}
 1. Let $n \ge 1$, and let $f \colon S^n \to S^n$ be a map. The **degree of a map of spheres** $f$ is the integer $\deg f$ with $f_*(\alpha) = (\deg f) \, \alpha$ for all $\alpha \in H_n(S^n)$.
 2. Let $X$ and $Y$ be spaces with $H_n(X) \cong H_n(Y) \cong \mathbb{Z}$, and choose generators $[X]$ of $H_n(X)$ and $[Y]$ of $H_n(Y)$. The degree of a map $f \colon X \to Y$ is the integer $\deg f$ with $f_*[X] = (\deg f) [Y]$.
 :::
@@ -17,7 +17,7 @@ For $n = 1$ the degree is the degree of a loop of Chapter 2. Let $f(1) = 1$, and
 
 The *suspension* of a map $f \colon S^n \to S^n$ is the map $S f$ of $S(S^n) \cong S^{n+1}$ that sends the point $(x, t)$ to $(f(x), t)$. On the sphere it keeps the last coordinate and applies $f$ to each horizontal slice, rescaled to a unit sphere.
 
-::: theorem thm:cell-degree-properties (Properties of the degree)
+::: theorem thm:cell-degree-properties (Properties of the degree) {lean="none: the statement uses the degree of a map of spheres, which this library has not defined yet"}
 Let $n \ge 1$, and let $f, g \colon S^n \to S^n$ be maps.
 
 1. $\deg \mathrm{id} = 1$ and $\deg (g \circ f) = \deg g \cdot \deg f$.
@@ -44,7 +44,7 @@ The reflection $r$ of $S^2$ in the vertical plane through the centre. A small ci
 
 The antipodal map $a(x) = -x$ is the composite of the $n + 1$ reflections in the coordinate hyperplanes. This gives its degree, and the degree then controls each map without fixed points.
 
-::: proposition prop:cell-antipodal (The antipodal map)
+::: proposition prop:cell-antipodal (The antipodal map) {lean="none: the statement uses the degree of a map of spheres, which this library has not defined yet"}
 Let $n \ge 1$, and let $a \colon S^n \to S^n$ be the antipodal map.
 
 1. $\deg a = (-1)^{n+1}$.
@@ -60,7 +60,7 @@ is a homotopy from $f$ to $a$. Part 3 is the same argument with the segment from
 
 For $n$ even, $a$ has degree $-1$, so $a$ is not homotopic to the identity. For $n$ odd it is: in complex coordinates on $S^{2k-1} \subseteq \mathbb{C}^k$, the maps $x \mapsto e^{i \pi t} x$ for $0 \le t \le 1$ form a homotopy from the identity to $a$. The same coordinates give a tangent field on each sphere of odd dimension.
 
-::: proposition prop:cell-hairy-ball (Tangent fields on spheres)
+::: proposition prop:cell-hairy-ball (Tangent fields on spheres) {lean="none: the proof needs the degree of the antipodal map, which this library has not stated yet"}
 Let $n \ge 1$. The sphere $S^n$ has a continuous tangent vector field with no zero, that is, a map $v \colon S^n \to \mathbb{R}^{n+1}$ with $v(x) \perp x$ and $v(x) \neq 0$ for all $x$, exactly when $n$ is odd.
 :::
 
@@ -86,13 +86,13 @@ For each point $x$ of an open set $U$ of $S^n$ the maps
 $$ H_n(S^n) \xrightarrow{j} H_n(S^n, S^n \setminus x) \xleftarrow{k} H_n(U, U \setminus x) $$ {#eq:cell-local-groups}
 are isomorphisms. The map $j$ is one by the sequence of the pair (@prop:exc-pair-sequence), since $S^n \setminus x \cong \mathbb{R}^n$ is contractible. The map $k$ is one by excision (@thm:exc-excision), with the closed set $S^n \setminus U$ excised from the open set $S^n \setminus x$. So the chosen generator of $H_n(S^n)$ gives a generator of each local group $H_n(U, U \setminus x)$.
 
-::: definition def:cell-local-degree (Local degree)
+::: definition def:cell-local-degree (Local degree) {lean="none: the definition uses relative homology, which Mathlib does not have"}
 In this situation, the **local degree** $\deg f |_{x_i}$ of $f$ at $x_i$ is the integer $d$ with $f_*(\alpha_i) = d \, \beta$, where $\alpha_i$ and $\beta$ are the generators of $H_n(U_i, U_i \setminus x_i)$ and $H_n(V, V \setminus y)$ given by @eq:cell-local-groups.
 :::
 
 Smaller sets $U_i$ and $V$ give the same integer, since the inclusions of the smaller pairs commute with the maps of @eq:cell-local-groups. So the local degree depends only on the behaviour of $f$ near $x_i$. If $f$ agrees near $x_i$ with a homeomorphism $h$ of $S^n$, then $\deg f |_{x_i}$ is the local degree of $h$ at $x_i$. By the next lemma, this is $\deg h = \pm 1$, since $h$ covers each point once.
 
-::: lemma lem:cell-local-sum (The degree is a sum of local degrees)
+::: lemma lem:cell-local-sum (The degree is a sum of local degrees) {lean="none: the statement uses the local degree, which this library has not defined yet"}
 In this situation, $\deg f = \sum_{i=1}^{m} \deg f |_{x_i}$.
 :::
 

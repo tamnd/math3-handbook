@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.35pt" height="169.27pt" viewBox="0 0 301.35 169.27">
 <!-- figure c4-gdes-linear from figs/C4/c4-gdes-linear.py, function linear; fig:gdes-linear -->
-<metadata id="m3-figure">{"name": "c4-gdes-linear", "source": "figs/C4/c4-gdes-linear.py", "function": "linear", "labels": ["fig:gdes-linear"], "sha256": "90b56183d387ce1045c550109a541c1bfbf2bfdfb3e4bae7cac12fbcf23361e4", "alt": "A plot of values on a logarithmic scale, from 10^-8 to 1, against k from 1 to 1000. Three straight falling lines start near 1/2 at the left. The line for kappa = 10 falls steeply and leaves the plot before k = 100; the line for kappa = 100 reaches 10^-8 near k = 900; the line for kappa = 1000 falls slowly and ends near 10^-1."}</metadata>
+<metadata id="m3-figure">{"name": "c4-gdes-linear", "source": "figs/C4/c4-gdes-linear.py", "function": "linear", "labels": ["fig:gdes-linear"], "sha256": "26e5eb90a221253bbdcead36baaed9460a5452e679aeb99fd9c1cb42ca95f0e8", "alt": "A plot of values on a logarithmic scale, from 10^-8 to 1, against k from 0 to 1000. Three straight falling lines start near 1/2 at the left. The line for kappa = 10 falls steeply and leaves the plot before k = 100; the line for kappa = 100 reaches 10^-8 near k = 900; the line for kappa = 1000 falls slowly and ends near 10^-1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

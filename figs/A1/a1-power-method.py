@@ -19,8 +19,9 @@ for _ in range(5):
 assert [tuple(x) for x in XS[:5]] == [(1, 0), (4, 2), (18, 14), (86, 78), (422, 406)]
 ANG = [abs(math.atan2(x[1], x[0]) - math.pi / 4) for x in XS]
 assert all(0.33 < ANG[k + 1] / ANG[k] < 0.41 for k in range(1, 5))
-ALT = ("An arc of the unit circle with five arrows from the centre. They start along the horizontal axis and close "
-       "in on a diagonal line, each step taking a smaller turn. A second, dashed line goes down to the right.")
+ALT = ("An arc of the unit circle with six arrows from the centre, the last two almost on top of each other. They "
+       "start along the horizontal axis and close in on a diagonal line, each step taking a smaller turn. A second, "
+       "dashed line goes down to the right.")
 
 
 @figure("a1-power-method", size=(3.2, 2.9), alt=ALT)

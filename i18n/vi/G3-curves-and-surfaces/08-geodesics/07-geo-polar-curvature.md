@@ -1,7 +1,7 @@
 ---
 title: Độ cong trong tọa độ cực
 source: content/G3-curves-and-surfaces/08-geodesics/07-geo-polar-curvature.md
-source_hash: "8bca906f"
+source_hash: "d19f51b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,16 +32,13 @@ Hàm $g = \rho h$ trơn theo $(\rho, \theta)$ cho đến $\rho = 0$, nên nó c�
 $$ g(\rho, \theta) = \rho - \frac{K(\mathbf{p})}{6}\,\rho^3 + R(\rho, \theta) , \qquad \lvert R(\rho, \theta) \rvert \le M\rho^4 , $$ {#eq:geo-g-taylor}
 với một hằng số $M$ không phụ thuộc vào $\theta$.
 
-::: theorem thm:geo-circumference (Bertrand, Diguet và Puiseux)
+::: theorem thm:geo-circumference (Bertrand, Diguet và Puiseux) {lean="none: thư viện này chỉ có bước từ công thức thứ nhất đến công thức thứ hai, chưa có khai triển độ dài của đường tròn trắc địa"}
 Cho $C(r)$ là độ dài của đường tròn trắc địa bán kính $r$ quanh $\mathbf{p}$. Khi đó
 $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf{p}) = \lim_{r \to 0} \frac{3}{\pi} \cdot \frac{2\pi r - C(r)}{r^3} . $$ {#eq:geo-circumference}
 :::
 
 ::: proof
 Tích phân @eq:geo-g-taylor trên $0 \le \theta \le 2\pi$ với $\rho = r$, và dùng @eq:geo-circle-length.
-:::
-
-::: lean thm:geo-circumference
 :::
 
 Một con bọ trên mặt có thể đo $K(\mathbf{p})$ bằng một sợi dây. Nó đi một quãng $r$ từ $\mathbf{p}$ theo mọi hướng, đánh dấu các điểm, và đo độ dài của đường cong đóng đi qua chúng. Nếu đường cong ngắn hơn $2\pi r$, độ cong dương, và nếu nó dài hơn, độ cong âm. Đây là thêm một chứng minh rằng $K$ là nội tại, và nó không cần bản đồ. Tương tự, diện tích của đĩa trắc địa bán kính $r$ là $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ (@exr:geo-area-proof). @fig:geo-circumference so sánh ba mặt có độ cong không đổi.

@@ -16,10 +16,10 @@ STEPS = {k: len(v) - 1 for k, v in H.items()}
 assert STEPS == {"jacobi": 2825, "gs": 1414, "sor": 94, "cheb": 147}, STEPS
 assert round(optimal_omega(math.cos(math.pi / 32)), 4) == 1.8215
 
-ALT = ("A plot on log scales of the relative residual against the step, from step 1 to 3000 and from 1 down to "
-       "10 to the -6. All four curves start near 1. The curve of SOR with the best omega falls first and reaches "
-       "10 to the -6 at step 94, Chebyshev acceleration at step 147, Gauss-Seidel at step 1414 and Jacobi at step "
-       "2825. The curves of Jacobi and Gauss-Seidel stay near 1 for the first hundred steps.")
+ALT = ("A plot on log scales of the relative residual against the step, from step 1 to 3000 and from 1 down to 10 to "
+       "the -6. All four curves start near 1. The curve of SOR with the best omega falls first and reaches 10 to the "
+       "-6 at step 94, Chebyshev acceleration at step 147, Gauss-Seidel at step 1414 and Jacobi at step 2825. The "
+       "curves of Jacobi and Gauss-Seidel are still at about 0.5 and 0.3 after a hundred steps.")
 
 NAMES = {"jacobi": r"\text{Jacobi}", "gs": r"\text{Gauss-Seidel}", "sor": r"\text{SOR}", "cheb": r"\text{Chebyshev}"}
 COLS = {"jacobi": "series1", "gs": "series2", "sor": "series3", "cheb": "series4"}

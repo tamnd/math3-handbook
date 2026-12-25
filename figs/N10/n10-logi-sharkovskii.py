@@ -28,8 +28,9 @@ DX, DY = 1.25, 0.62
 
 ALT = ("Four rows of numbers joined by small triangles pointing right. First row: 3, 5, 7, 9, 11 and dots. Second "
        "row: 2 times 3, 2 times 5, and so on. Third row: 4 times 3, 4 times 5, and so on. A row of dots stands for "
-       "the rows of 8, 16 and higher powers of 2 times the odd numbers. Last row: dots, then 16, 8, 4, 2, 1. "
-       "Dashed arrows lead from the end of each row to the start of the next.")
+       "the rows of 8, 16 and higher powers of 2 times the odd numbers. Last row: dots, then 16, 8, 4, 2, 1. Dashed "
+       "arrows lead from the end of the first row to the start of the second, from the second to the third and from "
+       "the third to the row of dots.")
 
 
 @figure("n10-logi-sharkovskii", size=(FULL, 1.9), alt=ALT)

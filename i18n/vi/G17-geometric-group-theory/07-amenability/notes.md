@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G17-geometric-group-theory/07-amenability/notes.md
-source_hash: "672a6903"
+source_hash: "0fc6f5ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Hausdorff [@hausdorff1914], rồi Banach và Tarski [@banachtarski1924], cắt một mặt cầu và một hình cầu thành hữu hạn mảnh và dựng từ đó hai bản sao. Trước đó, Banach đã chứng tỏ rằng điều như vậy không thể xảy ra trên đường thẳng và trong mặt phẳng [@banach1923]. Năm 1929, von Neumann thấy rằng lý do nằm ở nhóm các phép dời hình, và ông nghiên cứu các nhóm có một độ đo bất biến [@vonneumann1929c]. Tarski chứng minh rằng nghịch lý là trở ngại duy nhất [@tarski1938]. Bổ đề hôn nhân bắt nguồn từ Hall [@hall1935].
 
-Følner đặc trưng các nhóm này bằng các tập hữu hạn có biên nhỏ [@folner1955]. Day đưa ra từ *amenable* vào khoảng năm 1950, và sau đó đưa ra các nhóm amenable sơ cấp [@day1957]. Kesten chứng minh tiêu chuẩn của ông vào năm 1959, với chuẩn và với các xác suất quay lại [@kesten1959], [@kesten1959b]. Chou chứng tỏ rằng lớp các nhóm sơ cấp nhỏ hơn lớp các nhóm amenable nếu có một nhóm xoắn amenable, hữu hạn sinh và vô hạn [@chou1980]. Grigorchuk tìm ra một nhóm như vậy [@grigorchuk1985]. Các nhóm đầu tiên không amenable và không có nhóm con tự do là của Olshanskii [@olshanskii1980] và Adian [@adian1983].
+Følner đặc trưng các nhóm này bằng các tập hữu hạn có biên nhỏ [@folner1955]. Day đưa ra từ *amenable* vào khoảng năm 1950, và sau đó đưa ra các nhóm amenable sơ cấp [@day1957]. Kesten chứng minh tiêu chuẩn của ông vào năm 1959, với chuẩn và với các xác suất quay lại [@kesten1959], [@kesten1959b]. Chou chứng tỏ rằng lớp các nhóm sơ cấp nhỏ hơn lớp các nhóm amenable nếu có một nhóm xoắn amenable, hữu hạn sinh và vô hạn [@chou1980]. Grigorchuk tìm ra một nhóm như vậy [@grigorchuk1985]. Các nhóm đầu tiên không amenable và không có nhóm con tự do hạng $2$ là của Olshanskii [@olshanskii1980] và Adian [@adian1983].
 
 ## Đi tiếp từ đây
 

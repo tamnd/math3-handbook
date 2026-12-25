@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.97pt" height="119.77pt" viewBox="0 0 262.97 119.77">
 <!-- figure a4-canf-ranks from figs/A4/a4-canf-ranks.py, function ranks; fig:canf-ranks -->
-<metadata id="m3-figure">{"name": "a4-canf-ranks", "source": "figs/A4/a4-canf-ranks.py", "function": "ranks", "labels": ["fig:canf-ranks"], "sha256": "b851bb0a21e9851579e0f40ead581b44d53aa4a7d4068447e83e6ed5e99fe721", "alt": "A bar chart with four bars over k = 0, 1, 2, 3, of heights 4, 2, 1 and 1, the ranks of (A minus 2 I) to the k. Between neighbouring bars a bracket marks the drop, 2, 1 and 0."}</metadata>
+<metadata id="m3-figure">{"name": "a4-canf-ranks", "source": "figs/A4/a4-canf-ranks.py", "function": "ranks", "labels": ["fig:canf-ranks"], "sha256": "4776dcc79d319699f4359e445f6e5927ae2143a77e32b6542b9a6577e50139d7", "alt": "A bar chart with four bars over k = 0, 1, 2, 3, of heights 4, 2, 1 and 1, the ranks of (A minus 2 I) to the k. Between neighbouring bars a number gives the drop, 2, 1 and 0, with a dashed line of that length beside the 2 and the 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

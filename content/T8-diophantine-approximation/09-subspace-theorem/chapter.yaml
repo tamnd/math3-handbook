@@ -1,0 +1,5 @@
+title: Schmidt's subspace theorem
+budget: 33
+concepts: [schmidt-subspace-theorem, parametric-subspace-theorem, p-adic-subspace-theorem, norm-form-equation, subword-complexity-algebraic]
+figures: [t8-dsub-planes, t8-dsub-region, t8-dsub-plan, t8-dsub-body, t8-dsub-minima-graph, t8-dsub-height, t8-dsub-two-coordinates, t8-dsub-davenport, t8-dsub-uses]
+sources: [schmidt1980, bombierigubler2006, evertsegyory2015, schmidt1970, schmidt1972, schlickewei1977, evertseschlickewei2002, corvajazannier2002, adamczewskibugeaud2007, hoeffding1963, mathlib2026, openai2026al]

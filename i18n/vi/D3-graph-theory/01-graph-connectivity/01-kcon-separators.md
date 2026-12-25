@@ -1,7 +1,7 @@
 ---
 title: Tập tách và độ liên thông
 source: content/D3-graph-theory/01-graph-connectivity/01-kcon-separators.md
-source_hash: "1ddcf916"
+source_hash: "5df78cf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Một tập $F$ nhỏ nhất làm $G$ mất liên thông là một lát cắt c�
 
 Gọi $\delta(G)$ là bậc nhỏ nhất. Các cạnh tại một đỉnh có bậc $\delta(G)$ tạo thành một lát cắt cạnh, và bỏ chúng đi thì đỉnh đó bị cô lập. Vậy $\kappa'(G) \le \delta(G)$ khi $G$ có ít nhất hai đỉnh. Một lát cắt đỉnh không lớn hơn một lát cắt cạnh, theo định lý sau đây của Whitney [@whitney1932].
 
-::: theorem thm:kcon-whitney-inequality (Bất đẳng thức Whitney)
+::: theorem thm:kcon-whitney-inequality (Bất đẳng thức Whitney) {lean="none: thư viện này chỉ có cận trên của tính liên thông cạnh bởi bậc nhỏ nhất, chưa có cận trên của tính liên thông bởi tính liên thông cạnh"}
 Mọi đồ thị $G$ có ít nhất hai đỉnh đều thỏa
 $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 :::
@@ -63,9 +63,6 @@ $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 Bất đẳng thức thứ hai đã được chứng minh ở trên. Với bất đẳng thức thứ nhất, gọi $[X, \overline{X}]$ là một lát cắt cạnh có kích thước $k = \kappa'(G)$. Nếu mọi đỉnh của $X$ kề với mọi đỉnh của $\overline{X}$, thì $k = a(n - a)$ với $a = \lvert X \rvert$, và $a(n - a) - (n - 1) = (a - 1)(n - a - 1) \ge 0$. Vậy $k \ge n - 1 \ge \kappa(G)$.
 
 Trong trường hợp còn lại có $x \in X$ và $y \in \overline{X}$ không kề nhau. Dựng một tập $S$ với một đỉnh cho mỗi cạnh của lát cắt. Với một cạnh tại $x$ ta lấy đầu của nó trong $\overline{X}$, và với mọi cạnh khác ta lấy đầu của nó trong $X$. Khi đó $\lvert S \rvert \le k$. Cả $x$ lẫn $y$ đều không thuộc $S$, vì $xy$ không phải là một cạnh. Một đường đi từ $x$ đến $y$ băng qua lát cắt bằng một cạnh $uv$ với $u \in X$, và $u \in S$ nếu $u \ne x$, còn $v \in S$ nếu $u = x$. Vậy $S$ tách $x$ khỏi $y$, và $\kappa(G) \le \lvert S \rvert \le k$.
-:::
-
-::: lean thm:kcon-whitney-inequality
 :::
 
 Cả hai bất đẳng thức đều có thể ngặt. Trong đồ thị của @fig:kcon-whitney-strict, riêng đỉnh $v$ đã là một tập tách, nên $\kappa = 1$. Mọi lát cắt cạnh có ít nhất hai cạnh, nên $\kappa' = 2$, và $\delta = 3$.

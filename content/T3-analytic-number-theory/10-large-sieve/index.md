@@ -8,7 +8,7 @@ Take a sum with 100 terms, $S(\alpha) = \sum_{n \le 100} a_n \, e(n\alpha)$, whe
 The absolute value of $\sum_{n \le 100} \Lambda(n) e(n\alpha)$ for $0 \le \alpha \le 1$. The dots mark the 32 fractions with denominators up to 10. The number at a peak is its fraction.
 :::
 
-At one point a sum with $N$ terms can be as large as the trivial bound permits. This chapter asks how large the sum can be at many points together. The answer is one inequality. The coefficients $a_n$ are arbitrary, and only the distance between the points enters. From it we bound the primes in a short interval and the twin primes. It also controls all characters to all moduli $q \le Q$ at the same time.
+At one point a sum with $N$ terms can be as large as the trivial bound permits. This chapter asks how large the sum can be at many points together. The answer is one inequality. The coefficients $a_n$ are arbitrary, and only the distance between the points enters. From it we bound the primes in a short interval and the twin primes. It also controls all primitive characters to all moduli $q \le Q$ at the same time.
 
 ## Goals
 

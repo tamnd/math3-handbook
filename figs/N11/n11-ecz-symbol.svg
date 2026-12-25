@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.65pt" height="147.63pt" viewBox="0 0 354.65 147.63">
 <!-- figure n11-ecz-symbol from figs/N11/n11-ecz-symbol.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-ecz-symbol", "source": "figs/N11/n11-ecz-symbol.py", "function": "draw", "labels": [], "sha256": "fa2ec43b911fb687437b431937adf1529966504d01555c1db58defa6a8e6e813", "alt": "(a) Two waves over the angle from 0 to 2 pi, one between -1 and 0 and one between -1/2 and 1/2. (b) A logarithmic vertical axis. A dashed line falls slowly from about 1 to 1/100. A solid line falls faster and faster from about 0.2 at N = 8 to below 10^-11 at N = 32, and stays at the level of the rounding errors."}</metadata>
+<metadata id="m3-figure">{"name": "n11-ecz-symbol", "source": "figs/N11/n11-ecz-symbol.py", "function": "draw", "labels": [], "sha256": "d3fb4ae641809f6e5f6ba7f59aeffa10107180d662d857c7b09da4823c9ab4d3", "alt": "(a) Two waves over the angle from 0 to 2 pi, one between -1 and 0 and one between -1/2 and 1/2. (b) A logarithmic vertical axis. A dashed line falls slowly from about 0.6 to about 0.02. A solid line falls faster and faster from about 0.2 at N = 8 to below 10^-11 at N = 32, and on to below 10^-15 at N = 64, the level of the rounding errors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

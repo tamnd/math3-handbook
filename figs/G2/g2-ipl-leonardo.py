@@ -41,7 +41,7 @@ assert all(same_set(PETALS, [V @ refl(a).T for V in PETALS]) for a in MIRRORS)
 
 ALT = ("Two rosettes. (a) Five hooked blades around a centre, each turned 72 degrees from the last, so the pattern "
        "has rotations but no mirror. (b) Five kite shaped petals around a centre, with five dashed mirror lines "
-       "through the centre, one along each petal and one between each pair of petals.")
+       "through the centre; each line runs along one petal and, on the other side of the centre, between two petals.")
 
 
 @figure("g2-ipl-leonardo", size=(FULL * 0.7, 1.9), panels=2, share=True, alt=ALT)

@@ -18,7 +18,7 @@ Let $X$ be a space, let $J$ be a set, and let $\varphi_\alpha \colon S^{n-1} \to
 $$ Y = X \cup_\varphi \bigsqcup_{\alpha \in J} D^n_\alpha $$
 is defined. We say that $Y$ comes from $X$ by attaching the $n$-cells $D^n_\alpha$ along the maps $\varphi_\alpha$. Attaching $0$-cells adds a set of points, since $S^{-1}$ is empty. Attaching a $1$-cell glues the two ends of an interval to two points of $X$, which may be equal. Attaching one $2$-cell is [[cell-attachment|attaching a cell]] in the sense of @sec:svk-cells.
 
-::: lemma lem:cw-attach (The space after attaching cells)
+::: lemma lem:cw-attach (The space after attaching cells) {lean="none: Mathlib has no space made by attaching cells"}
 Let $Y$ come from $X$ by attaching the $n$-cells $D^n_\alpha$, and let $q$ be the quotient map from $X \sqcup \bigsqcup_\alpha D^n_\alpha$ onto $Y$.
 
 1. The restriction of $q$ to $X$ is a homeomorphism onto a closed subset of $Y$.
@@ -32,7 +32,7 @@ Part 3 is the definition of the quotient topology, since a set is closed in a di
 
 From now on we identify $X$ with its image $q(X)$, so that $X$ is a closed subspace of $Y$. The next lemma recognizes an adjunction space inside a known space.
 
-::: lemma lem:cw-recognize (Recognizing an adjunction space)
+::: lemma lem:cw-recognize (Recognizing an adjunction space) {lean="none: Mathlib has no space made by attaching cells"}
 Let $X$ be compact, let $J$ be finite, and let $Z$ be a Hausdorff space. Let $g \colon X \sqcup \bigsqcup_{\alpha \in J} D^n_\alpha \to Z$ be continuous and onto, and suppose that $g(x) = g(y)$ exactly when $x$ and $y$ are glued in $Y = X \cup_\varphi \bigsqcup_\alpha D^n_\alpha$. Then $g$ induces a homeomorphism from $Y$ onto $Z$.
 :::
 

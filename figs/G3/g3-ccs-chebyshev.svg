@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.04pt" height="164.85pt" viewBox="0 0 377.04 164.85">
 <!-- figure g3-ccs-chebyshev from figs/G3/g3-ccs-chebyshev.py, function chebyshev; fig:ccs-chebyshev -->
-<metadata id="m3-figure">{"name": "g3-ccs-chebyshev", "source": "figs/G3/g3-ccs-chebyshev.py", "function": "chebyshev", "labels": ["fig:ccs-chebyshev"], "sha256": "698e2ac0f1aaa9e1cc33e75489863d5b25991e57efad58e9b9f4d1fa1c3f8d54", "alt": "Two panels. Left: a pseudosphere, a horn that narrows upward, covered by two families of curves that wind up it to the left and to the right and cross in small four-sided cells; one cell is shaded. Right: a strip of the half-plane above the line v = 1 with the same two families of curves, which leave the line v = 1 vertically and bend over to the left and to the right; the same cell is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ccs-chebyshev", "source": "figs/G3/g3-ccs-chebyshev.py", "function": "chebyshev", "labels": ["fig:ccs-chebyshev"], "sha256": "f5732307f0481b42b6ddeb50cbaa34e6addd2dcd677c7ea07fb7da95ed3489c4", "alt": "Two panels. Left: a pseudosphere, a horn that narrows upward, covered by two families of curves that wind up it to the left and to the right and cross in small four-sided cells; one cell is shaded. Right: a strip of the half-plane above the line v = 1 with the same two families of curves, which touch the line v = 1 and from there bend upward, one family to the left and the other to the right; the same cell is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

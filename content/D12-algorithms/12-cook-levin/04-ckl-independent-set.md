@@ -21,7 +21,7 @@ The reduction maps $\varphi$ to the pair $(G_\varphi, m)$. @fig:ckl-independent-
 The graph $G_\varphi$ of the running example. Each clause is a triangle, and opposite literals are joined. The three filled vertices, $x_1$ in $C_1$, $x_2$ in $C_2$ and $\neg x_3$ in $C_3$, form an independent set, and they come from the assignment $x_1 = x_2 = 1$, $x_3 = 0$.
 :::
 
-::: proposition prop:ckl-independent-set (Independent set is NP-complete)
+::: proposition prop:ckl-independent-set (Independent set is NP-complete) {lean="none: this library has only the equivalence with satisfiability, not that the problem is NP-complete"}
 $\varphi$ is satisfiable if and only if $G_\varphi$ has an [[independent-set|independent set]] of $m$ vertices. So INDEPENDENT-SET is NP-complete.
 :::
 
@@ -29,9 +29,6 @@ $\varphi$ is satisfiable if and only if $G_\varphi$ has an [[independent-set|ind
 Let an assignment satisfy $\varphi$. Choose in each clause one literal that it makes true, and let $I$ be the set of the $m$ chosen vertices. Two of them are in different triangles. They are not opposite, since both literals are true. So $I$ is independent.
 
 Conversely, let $I$ be an independent set of $m$ vertices. A triangle holds at most one vertex of $I$, so each triangle holds exactly one. The literals of $I$ contain no opposite pair. So the assignment that makes each literal of $I$ true is well defined. Give the other variables any values. It makes a literal of each clause true, so it satisfies $\varphi$. The graph has $3m$ vertices and $O(m^2)$ edges and is built in polynomial time. INDEPENDENT-SET is in NP by Chapter 11, so it is NP-complete by @thm:npc-complete-in-p.
-:::
-
-::: lean prop:ckl-independent-set
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set

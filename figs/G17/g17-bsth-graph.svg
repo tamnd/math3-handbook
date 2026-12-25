@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.19pt" height="114.42pt" viewBox="0 0 284.19 114.42">
 <!-- figure g17-bsth-graph from figs/G17/g17-bsth-graph.py, function graph; fig:bsth-graph -->
-<metadata id="m3-figure">{"name": "g17-bsth-graph", "source": "figs/G17/g17-bsth-graph.py", "function": "graph", "labels": ["fig:bsth-graph"], "sha256": "27b886b55072ef09c40813d5e1d0a25f18f3a9233e7641787effe3bc231ed6a4", "alt": "Three vertices with the groups of order 4, 6 and 3. Thick arrows lead from the first to the second and from the second to the third. A thin arrow leads from the first to the third, and a thin loop starts and ends at the first."}</metadata>
+<metadata id="m3-figure">{"name": "g17-bsth-graph", "source": "figs/G17/g17-bsth-graph.py", "function": "graph", "labels": ["fig:bsth-graph"], "sha256": "a36c6ec691b9d9dde60f520bcf1810b681031351672247cb03eb6cc488f99df4", "alt": "Three vertices with the groups of order 4, 6 and 3. Thick arrows lead from the first to the second and from the second to the third. A thin arrow leads from the first to the third, and a thin loop starts and ends at the first. The edges carry groups too: the first thick arrow and the loop have the order 2, the second thick arrow has the order 3, and the thin arrow has the trivial group 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

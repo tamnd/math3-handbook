@@ -1,0 +1,4 @@
+# The labels of figs/P5/p5-mutu-xor.py in Vietnamese.
+'(a)~$Z = X + Y$ modulo $2$': '(a)~$Z = X + Y$ modulo $2$'
+alt:
+  p5-mutu-xor: "Hai hình, mỗi hình có một chỗ cho I(X; Y) và một chỗ cho I(X; Y | Z). Hình bên trái: chỗ thứ nhất có độ cao 0 và chỗ thứ hai có một cột với độ cao 1. Hình bên phải: chỗ thứ nhất có một cột với độ cao 1 và chỗ thứ hai có độ cao 0."

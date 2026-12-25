@@ -14,6 +14,9 @@ $$ \bar c_j = c_j - \langle y, A_j \rangle = c_j - \langle c_B, A_B^{-1} A_j \ra
 The numbers $y_i$ are the simplex multipliers of $B$.
 :::
 
+::: lean def:lpsx-reduced-cost
+:::
+
 The reduced costs of the basic columns are $0$, since $\langle y, A_{B(i)} \rangle = (A_B^{\mathsf T} y)_i = c_{B(i)}$.
 
 ::: proposition prop:lpsx-cost-identity (The cost in terms of the nonbasic variables)
@@ -25,12 +28,18 @@ $$ \langle c, x' \rangle = \langle c, x \rangle + \sum_{j \in N} \bar c_j x'_j .
 Since $\bar c = c - A^{\mathsf T} y$ and $\bar c_B = 0$, we have $\langle c, x' \rangle - \langle y, Ax' \rangle = \langle \bar c, x' \rangle = \sum_{j \in N} \bar c_j x'_j$. Also $\langle y, Ax' \rangle = \langle y, b \rangle = \langle y, A_B x_B \rangle = \langle A_B^{\mathsf T} y, x_B \rangle = \langle c_B, x_B \rangle = \langle c, x \rangle$.
 :::
 
+::: lean prop:lpsx-cost-identity
+:::
+
 ::: proposition prop:lpsx-optimality-test (Test of optimality)
 If $x$ is the basic feasible solution of $B$ and $\bar c_j \ge 0$ for all $j$, then $x$ is optimal.
 :::
 
 ::: proof
 For $x' \in P$ all $x'_j \ge 0$, so each term of the sum in @eq:lpsx-cost-identity is $\ge 0$, and $\langle c, x' \rangle \ge \langle c, x \rangle$.
+:::
+
+::: lean prop:lpsx-optimality-test
 :::
 
 If some $\bar c_s < 0$, then @eq:lpsx-cost-identity says that the cost falls when $x_s$ grows from $0$ and the other nonbasic variables stay at $0$. Let $d = A_B^{-1} A_s$. The points with $x'_s = \theta$ and $x'_j = 0$ for the other $j \in N$ are
@@ -57,6 +66,9 @@ Let $B$ be a feasible basis, let $\bar c_s < 0$, and let $d = A_B^{-1} A_s \le 0
 For $d \le 0$ and $\theta \ge 0$, $x_B - \theta d \ge x_B \ge 0$, and the cost $\langle c, x \rangle + \theta \bar c_s$ tends to $-\infty$.
 :::
 
+::: lean prop:lpsx-unbounded
+:::
+
 The ray of the proof is a certificate of unboundedness: it is a direction $z$ with $Az = 0$, $z \ge 0$ and $\langle c, z \rangle < 0$.
 
 ## The tableau
@@ -67,6 +79,9 @@ The **simplex method** repeats one step: test the reduced costs, choose an enter
 The **simplex tableau** of a feasible basis $B$ is the $(m + 1) \times (n + 1)$ array
 $$ \begin{array}{c|c} A_B^{-1} A & A_B^{-1} b \\ \hline \bar c^{\mathsf T} & -\langle c_B, x_B \rangle \end{array} $$
 Row $i$ of the top part belongs to the basic variable $x_{B(i)}$, and its last entry is the value of $x_{B(i)}$. The bottom row holds the reduced costs and, in its last place, minus the cost of $x$.
+:::
+
+::: lean def:lpsx-tableau
 :::
 
 The column $j$ of the top part is $A_B^{-1} A_j$, so the column $s$ is the vector $d$ of the ratio test, and the basic columns form an identity matrix. A pivot on the entry $(r, s)$ is one step of Gauss-Jordan elimination. It divides row $r$ by $d_r$ and subtracts multiples of it from the other rows, the bottom row included, to make the other entries of column $s$ zero.

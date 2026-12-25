@@ -1,7 +1,7 @@
 ---
 title: "Định lý luân phiên Weyl"
 source: content/N12-spectral-theory/02-self-adjointness/08-sadj-weyl.md
-source_hash: "b09ed2f7"
+source_hash: "a43d3d1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Chứng minh là @exr:sadj-bounded-below. Với $q = 0$, $-\frac{d^2}{dx^2}$ tr�
 ::: example ex:sadj-quartic (Thế $-x^4$)
 Cho $q(x) = -x^4$. Ta chỉ ra rằng mọi nghiệm thực của $u'' = -x^4 u$, tức là phương trình $\tau u = 0$, là $O(1/x)$, nên mọi nghiệm nằm trong $L^2(0, \infty)$ và $\tau$ ở trường hợp đường tròn giới hạn. Đặt
 $$ H = \frac{u'^2}{x^2} + x^2 u^2 + \frac{2 u u'}{x^3} = \Big( \frac{u'}{x} + \frac{u}{x^2} \Big)^2 + u^2 \Big( x^2 - \frac{1}{x^4} \Big) \qquad (x \ge 1) . $$
-Lấy đạo hàm và dùng $u'' = -x^4 u$, mọi số hạng triệt tiêu trừ $H' = -\frac{6 u u'}{x^4}$. Với $x \ge 2$, dạng thứ hai cho $u^2 \le \frac{2H}{x^2}$. Dạng thứ nhất cho $\big| \frac{u'}{x} + \frac{u}{x^2} \big| \le \sqrt{H}$, nên $\frac{|u'|}{x} \le \sqrt{H} + \frac{|u|}{x^2} \le 2 \sqrt{H}$. Do đó $|H'| \le \frac{12 \sqrt 2 \, H}{x^4} \le \frac{17 H}{x^4}$. Theo lập luận Gronwall, $H(x) \le H(2) e^{17 / 24}$ với $x \ge 2$, nên $u^2 \le \frac{2H}{x^2}$ khả tích. Phần thực và phần ảo của một nghiệm phức là các nghiệm thực.
+Lấy đạo hàm và dùng $u'' = -x^4 u$, mọi số hạng triệt tiêu trừ $H' = -\frac{6 u u'}{x^4}$. Với $x \ge 2$, dạng thứ hai cho $u^2 \le \frac{2H}{x^2}$. Dạng này cũng cho $\big| \frac{u'}{x} + \frac{u}{x^2} \big| \le \sqrt{H}$, nên $\frac{|u'|}{x} \le \sqrt{H} + \frac{|u|}{x^2} \le 2 \sqrt{H}$. Do đó $|H'| \le \frac{12 \sqrt 2 \, H}{x^4} \le \frac{17 H}{x^4}$. Theo lập luận Gronwall, $H(x) \le H(2) e^{17 / 24}$ với $x \ge 2$, nên $u^2 \le \frac{2H}{x^2}$ khả tích. Phần thực và phần ảo của một nghiệm phức là các nghiệm thực.
 :::
 
 Theo cơ học cổ điển, một hạt có năng lượng $E \ge 0$ với hàm Hamilton $p^2 + q(x)$ chuyển động theo $x' = 2 \sqrt{E + x^4}$, nên từ $x = 1$ nó tới $\infty$ trong một thời gian không quá $\int_1^\infty \frac{dx}{2 x^2} = \frac{1}{2}$ (@fig:sadj-escape). Một điều kiện biên tại $\infty$ nói hạt lượng tử quay lại như thế nào.

@@ -1,7 +1,7 @@
 ---
 title: "Hoa hướng dương"
 source: content/D7-extremal-combinatorics/07-sunflowers/index.md
-source_hash: "1f1f6ee2"
+source_hash: "2ddf690d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Không thể có cạnh thứ bảy, dù số điểm là bao nhiêu. Mục ti�
 
 Với các tập có $w$ điểm, câu hỏi này đã cũ và khó. Năm 1960, Erdős và Rado chứng minh rằng một họ lớn gồm các tập $w$ phần tử luôn chứa một hoa hướng dương. Cận của hai ông tăng như $w!$, và hai ông hỏi liệu có một cận dạng $C^w$ hay không. Chương này chứng minh một cận gần với dạng đó, và cho thấy có thể làm gì với các hoa hướng dương.
 
-Phần cuối của chương nói về một câu hỏi cũ khác về các họ tập hợp. Một họ hữu hạn chứa hợp của hai tập bất kỳ của nó. Có phải luôn có một điểm nằm trong một nửa số tập hay không? Câu hỏi này còn mở từ năm 1979. Ta chứng minh một cận yếu hơn, hơn 38 phần trăm, bằng entropy của các tập ngẫu nhiên. Cận đầu tiên thuộc loại này có từ năm 2022.
+Phần cuối của chương nói về một câu hỏi cũ khác về các họ tập hợp. Một họ hữu hạn, có ít nhất một tập khác rỗng, chứa hợp của hai tập bất kỳ của nó. Có phải luôn có một điểm nằm trong một nửa số tập hay không? Câu hỏi này còn mở từ năm 1979. Ta chứng minh một cận yếu hơn, hơn 38 phần trăm, bằng entropy của các tập ngẫu nhiên. Cận đầu tiên thuộc loại này có từ năm 2022.
 
 ## Mục tiêu
 

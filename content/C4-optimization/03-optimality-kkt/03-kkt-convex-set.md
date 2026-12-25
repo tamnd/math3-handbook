@@ -10,6 +10,9 @@ Before the constraints are written as functions, take a feasible set $C$ as a wh
 Let $C \subseteq \mathbb{R}^n$ and $x \in C$. A vector $d$ is a **tangent direction** of $C$ at $x$ if there are points $x_k \in C$ and numbers $t_k > 0$ with $x_k \to x$, $t_k \to 0$ and $(x_k - x)/t_k \to d$. The set $T_C(x)$ of these vectors is the **tangent cone** of $C$ at $x$.
 :::
 
+::: lean def:kkt-tangent-cone
+:::
+
 The vector $0$ is always tangent, with $x_k = x$. If $d$ is tangent, so is $s d$ for $s > 0$: replace $t_k$ by $t_k / s$. So $T_C(x)$ is a cone. It is also closed. Let $d^{(l)} \in T_C(x)$ tend to $d$. For each $l$ choose $k_l$ with $t_{k_l} < \frac1l$ and $\lVert d^{(l)}_{k_l} - d^{(l)} \rVert < \frac1l$, where $t_k$ and $d_k$ belong to $d^{(l)}$. These steps and directions show that $d$ is tangent. At an interior point of $C$ it is all of $\mathbb{R}^n$. At a point of a smooth curve it is the tangent line, and at a point of the boundary of a smooth region it is a half-space. @fig:kkt-tangent-cone shows the first and the third case for the opening region, and a new case at the corner.
 
 ::: figure fig:kkt-tangent-cone {fig=c4-kkt-tangent-cone width=0.75}
@@ -22,6 +25,9 @@ $$ T_C(x) = \overline{ \{ s (y - x) : y \in C , \ s \ge 0 \} } \qquad \text{for 
 ::: definition def:kkt-normal-cone (Normal cone)
 Let $C \subseteq \mathbb{R}^n$ be convex and $x \in C$. The **normal cone** of $C$ at $x$ is
 $$ N_C(x) = \{ g \in \mathbb{R}^n : \langle g, y - x \rangle \le 0 \text{ for all } y \in C \} . $$
+:::
+
+::: lean def:kkt-normal-cone
 :::
 
 This is the set @eq:cvxf-normal-cone of Chapter 2, where it appeared as the subdifferential of the indicator function. A vector $g$ is normal at $x$ when $x$ maximizes the linear function $\langle g, \cdot \rangle$ over $C$. By @eq:kkt-tangent-convex, $g \in N_C(x)$ exactly when $\langle g, d \rangle \le 0$ for all $d \in T_C(x)$. In the words of Chapter 1, $N_C(x) = -T_C(x)^*$, the negative of the dual cone (@def:cvxs-dual-cone). The normal cone is a closed convex cone. It is $\{ 0 \}$ at an interior point, and it grows as the boundary gets sharper, as in @fig:kkt-normal-cone.
@@ -57,6 +63,9 @@ $$ \langle \nabla f(x^*), y - x^* \rangle \ge 0 \quad \text{for all } y \in C , 
 Part 1 is @exr:kkt-variational-proof: write $x_k = x^* + t_k d_k$ with $d_k \to d$, and expand $f(x_k) \ge f(x^*)$ to the first order. Part 2 follows, since $y - x^* \in T_C(x^*)$ for $y \in C$. For part 3, @thm:cvxf-first-order gives $f(y) \ge f(x^*) + \langle \nabla f(x^*), y - x^* \rangle \ge f(x^*)$ for $y \in C$.
 :::
 
+::: lean thm:kkt-variational
+:::
+
 At an interior point $N_C(x^*) = \{ 0 \}$, and the theorem is Fermat's rule. On the boundary, $-\nabla f(x^*)$ points out of $C$, into the normal cone: every direction into $C$ goes uphill. Combined with @prop:kkt-normal-cone-examples, the theorem gives the conditions on the three sets.
 
 - Box: $\partial f / \partial x_i (x^*)$ is $\ge 0$ where $x^*_i = l_i$, $\le 0$ where $x^*_i = u_i$, and $0$ in between.
@@ -76,6 +85,9 @@ $$ x^* = P_C \big( x^* - t \nabla f(x^*) \big) . $$ {#eq:kkt-fixed-point}
 
 ::: proof
 By @thm:cvxs-projection, $x^* = P_C(z)$ exactly when $\langle z - x^*, y - x^* \rangle \le 0$ for all $y \in C$. With $z = x^* - t \nabla f(x^*)$ this reads $-t \langle \nabla f(x^*), y - x^* \rangle \le 0$, which is @eq:kkt-variational since $t > 0$.
+:::
+
+::: lean prop:kkt-fixed-point
 :::
 
 The map $x \mapsto P_C(x - t \nabla f(x))$ takes a step downhill and returns to $C$. Its fixed points are the points that satisfy the condition of the first order. Chapter 6 iterates it as the projected gradient method. The distance $\lVert x - P_C(x - t \nabla f(x)) \rVert$ measures how far $x$ is from such a point, and it is zero exactly at them.

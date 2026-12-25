@@ -33,7 +33,7 @@ and both series converge absolutely. In particular $\sum_n f(n) = \sum_n \hat f(
 :::
 
 ::: proof
-*Step 1: the sum of the shifts.* Let $F(x) = \sum_n f(n + x)$. Let $A \ge 1$ and $|x| \le A$. For $|n| \ge 2A$ we have $|n + x| \ge \frac{|n|}{2}$, so $f(n + x)$, $f'(n + x)$ and $f''(n + x)$ are at most $\frac{4C}{4 + n^2}$. By the M-test the three series $\sum f(n + x)$, $\sum f'(n + x)$ and $\sum f''(n + x)$ converge absolutely and uniformly on $[-A, A]$. So the partial sums of the first two form Cauchy sequences in $C^1[-A, A]$. By @prop:nsp-derivative-limit, used two times, $F$ is of class $C^2$, and its derivatives are the other two sums. Here $A$ is arbitrary, and $F$ has the period $1$.
+*Step 1: the sum of the shifts.* Let $F(x) = \sum_n f(n + x)$. Let $A \ge 1$ and $|x| \le A$. For $|n| \ge 2A$ we have $|n + x| \ge \frac{|n|}{2}$, so $f(n + x)$, $f'(n + x)$ and $f''(n + x)$ are at most $\frac{4C}{4 + n^2}$ in absolute value. By the M-test the three series $\sum f(n + x)$, $\sum f'(n + x)$ and $\sum f''(n + x)$ converge absolutely and uniformly on $[-A, A]$. So the partial sums of the first two form Cauchy sequences in $C^1[-A, A]$. By @prop:nsp-derivative-limit, used two times, $F$ is of class $C^2$, and its derivatives are the other two sums. Here $A$ is arbitrary, and $F$ has the period $1$.
 
 *Step 2: its coefficients.* The series of $F$ converges uniformly on $[0, 1]$, so by @prop:nsp-integral-limit
 $$ \int_0^1 F(x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_0^1 f(n + x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_n^{n + 1} f(u) \, e(-ku) \, du = \hat f(k) . $$

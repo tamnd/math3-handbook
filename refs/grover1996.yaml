@@ -1,0 +1,11 @@
+key: grover1996
+type: inproceedings
+authors: [Lov K. Grover]
+title: A fast quantum mechanical algorithm for database search
+booktitle: 28th Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 1996
+pages: 212-219
+doi: 10.1145/237814.237866
+open: false
+note: A quantum algorithm that finds a marked item among N items with a number of steps of order the square root of N.

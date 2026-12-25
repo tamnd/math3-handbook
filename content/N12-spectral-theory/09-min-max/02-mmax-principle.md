@@ -24,7 +24,7 @@ So $\mu_1(A) \le \mu_2(A) \le \cdots$, $\mu_1(A) = \inf \sigma(A)$, and $\mu_k(A
 :::
 
 ::: proof
-*Two bounds.* Let $t \in \mathbb{R}$. If $\operatorname{ran} E((-\infty, t])$ has dimension at least $k$, take a subspace $L$ of it of dimension $k$. Then $L \subset D(A) \subset Q(A)$ and $q(u) \le t \lVert u \rVert^2$ on $L$, so $\mu_k(A) \le t$. If $\operatorname{ran} E((-\infty, t))$ has dimension less than $k$, let $L \subset Q(A)$ have dimension $k$. The linear map $u \mapsto E((-\infty, t)) u$ from $L$ to this range has a kernel, so some $u \in L$, $u \ne 0$, has $E((-\infty, t)) u = 0$ and $q(u) \ge t \lVert u \rVert^2$. So the supremum over every such $L$ is at least $t$, and $\mu_k(A) \ge t$.
+*Two bounds.* Let $t \in \mathbb{R}$. If $\operatorname{ran} E((-\infty, t])$ has dimension at least $k$, take a subspace $L$ of it of dimension $k$. Then $L \subset D(A) \subset Q(A)$ and $q(u) \le t \lVert u \rVert^2$ on $L$, so $\mu_k(A) \le t$. If $\operatorname{ran} E((-\infty, t))$ has dimension less than $k$, let $L \subset Q(A)$ have dimension $k$. The linear map $u \mapsto E((-\infty, t)) u$ from $L$ to this range has a nonzero kernel, so some $u \in L$, $u \ne 0$, has $E((-\infty, t)) u = 0$ and $q(u) \ge t \lVert u \rVert^2$. So the supremum over every such $L$ is at least $t$, and $\mu_k(A) \ge t$.
 
 *Part 1.* Let $t = \lambda_k$. The rank of $E((-\infty, \lambda_k])$ is at least $k$, and the rank of $E((-\infty, \lambda_k))$ is at most $k - 1$, since only $\lambda_1, \ldots, \lambda_{k-1}$ can lie below $\lambda_k$. The two bounds give $\mu_k(A) = \lambda_k$. On the span $L$ of the eigenvectors, $q(u) = \sum_j \lambda_j |c_j|^2 \le \lambda_k \lVert u \rVert^2$ for $u = \sum_j c_j e_j$, so the supremum over $L$ is $\lambda_k$.
 

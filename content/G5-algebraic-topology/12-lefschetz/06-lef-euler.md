@@ -8,7 +8,7 @@ For a map homotopic to the identity, the Lefschetz number is the Euler character
 
 For a retract $X$ of a finite simplicial complex, put $\chi(X) = \sum_k (-1)^k b_k(X)$. By @eq:cell-euler-betti this is the Euler characteristic of @def:cell-euler when $X$ is a finite CW complex.
 
-::: theorem thm:lef-euler (Maps homotopic to the identity)
+::: theorem thm:lef-euler (Maps homotopic to the identity) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Let $X$ be a retract of a finite simplicial complex, and let $f \colon X \to X$ be homotopic to the identity. If $\chi(X) \neq 0$, then $f$ has a fixed point. In particular, if a closed manifold $M$ has a map homotopic to the identity without fixed points, then $\chi(M) = 0$.
 :::
 
@@ -22,7 +22,7 @@ The torus has $\chi = 0$ and the translations of Section 12.1 move every point. 
 
 A flow on a space $X$ is a map $\varphi \colon X \times \mathbb{R} \to X$, written $\varphi_t(x)$, with $\varphi_0 = \mathrm{id}$ and $\varphi_{s + t} = \varphi_s \circ \varphi_t$. A point $x$ is stationary if $\varphi_t(x) = x$ for all $t$. The solutions of an autonomous differential equation on a compact manifold give a flow, and its stationary points are the zeros of the field.
 
-::: corollary cor:lef-flow (Flows and the Euler characteristic)
+::: corollary cor:lef-flow (Flows and the Euler characteristic) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Let $X$ be a retract of a finite simplicial complex with $\chi(X) \neq 0$. Then each flow on $X$ has a stationary point.
 :::
 
@@ -40,7 +40,7 @@ So a flow on the torus may have no stationary point, as the flow $\varphi_t(x) =
 
 A group $G$ acts freely on $X$ if $g x \neq x$ for all $x$ and all $g \neq 1$. Then each map $x \mapsto g x$ with $g \neq 1$ has no fixed point. If $G$ is finite and $X$ is Hausdorff, the quotient map $X \to X / G$ is a covering map (@lem:covr-finite-free).
 
-::: proposition prop:lef-free-action (Free actions)
+::: proposition prop:lef-free-action (Free actions) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Let a finite group $G$ act freely on a retract $X$ of a finite simplicial complex.
 
 1. For each $g \neq 1$, the map $x \mapsto g x$ has $L(g) = 0$.

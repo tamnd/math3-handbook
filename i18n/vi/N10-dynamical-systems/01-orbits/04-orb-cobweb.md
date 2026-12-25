@@ -1,7 +1,7 @@
 ---
 title: Phân tích bằng đồ thị
 source: content/N10-dynamical-systems/01-orbits/04-orb-cobweb.md
-source_hash: "0e4791e6"
+source_hash: "a2e5f818"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ return pts
 @fig:orb-cobweb cho thấy hai biểu đồ mạng nhện của ánh xạ logistic gần điểm bất động $p_\mu = 1 - 1/\mu$ của nó. Tại đó $f_\mu'(x) = \mu (1 - 2x)$, nên $f_\mu'(p_\mu) = 2 - \mu$. Với $\mu = 2.8$ hệ số góc là $-0.8$, và đường cuộn quanh $p_\mu$ theo một đường xoắn vuông thu nhỏ dần. Với $\mu = 3.3$ hệ số góc là $-1.3$, và đường xoắn lớn dần. Nếu hệ số góc tại điểm bất động nằm giữa $0$ và $1$, đường là một cầu thang đi lên hoặc đi xuống về phía điểm bất động, không cuộn quanh nó.
 
 ::: figure fig:orb-cobweb {fig=n10-orb-cobweb panels=2 width=1.0}
-Biểu đồ mạng nhện của ánh xạ logistic cùng với đường chéo (nét đứt). (a) $\mu = 2.8$, từ $x_0 = 0.15$: điểm bất động $p = \frac{9}{14}$ có $f'(p) = -0.8$, và đường xoắn vào trong. (b) $\mu = 3.3$, từ $x_0 = 0.69$: điểm bất động $p = \frac{23}{33}$ có $f'(p) = -1.3$, và đường xoắn ra ngoài, về phía một chu trình $2$ điểm.
+Biểu đồ mạng nhện của ánh xạ logistic cùng với đường chéo (nét đứt). (a) $\mu = 2.8$, từ $x_0 = 0.2$: điểm bất động $p = \frac{9}{14}$ có $f'(p) = -0.8$, và đường xoắn vào trong. (b) $\mu = 3.3$, từ $x_0 = 0.69$: điểm bất động $p = \frac{23}{33}$ có $f'(p) = -1.3$, và đường xoắn ra ngoài, về phía một chu trình $2$ điểm.
 :::
 
 ## Điểm bất động hút và điểm bất động đẩy

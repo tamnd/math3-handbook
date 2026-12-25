@@ -1,7 +1,7 @@
 ---
 title: "Hàm Lagrange tăng cường"
 source: content/C4-optimization/09-interior-point/02-ipm-augmented.md
-source_hash: "2840beed"
+source_hash: "43d18135"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Phương pháp phạt đưa sai số ràng buộc $h(x_\rho) \approx \nu^* / \rh
 ::: definition def:ipm-augmented-lagrangian (Hàm Lagrange tăng cường)
 Với bài toán cực tiểu hóa $f(x)$ với ràng buộc $h(x) = 0$, **hàm Lagrange tăng cường** với tham số phạt $\rho > 0$ là
 $$ L_\rho(x, \nu) = f(x) + \langle \nu, h(x) \rangle + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-augmented}
+:::
+
+::: lean def:ipm-augmented-lagrangian
 :::
 
 Nó là hàm Lagrange @eq:kkt-lagrange-function cộng với hàm phạt bậc hai. Gradient của nó theo $x$ là $\nabla f(x) + J(x)^{\mathsf T} (\nu + \rho h(x))$. Vậy nếu $x_+$ cực tiểu hóa $L_\rho(\cdot, \nu)$ thì $x_+$ thỏa mãn điều kiện Lagrange với nhân tử $\nu + \rho h(x_+)$, và chỉ có ràng buộc $h(x_+) = 0$ là có thể không thỏa. Điều này gợi ý phép cập nhật các nhân tử.
@@ -58,6 +61,9 @@ Vậy $h(x_\nu)$ là một trên gradient của hàm lõm $d_\rho$ tại $\nu$, 
 
 ::: proof
 Vì $L_\rho$ afin theo $\nu$, ta có $d_\rho(\nu') \le L_\rho(x_\nu, \nu') = L_\rho(x_\nu, \nu) + \langle h(x_\nu), \nu' - \nu \rangle = d_\rho(\nu) + \langle h(x_\nu), \nu' - \nu \rangle$.
+:::
+
+::: lean prop:ipm-multipliers-dual-ascent
 :::
 
 Trong ví dụ, $d_\rho$ là một hàm bậc hai lõm với đạo hàm $h(x_\nu) = -(\nu + 1)/(1 + \rho)$, nên đạo hàm cấp hai của nó là $-1/(1 + \rho)$. Bước $\rho$ theo gradient để lại hệ số $1 - \rho/(1 + \rho) = 1/(1 + \rho)$ của sai số. Một $\rho$ lớn hơn làm $d_\rho$ phẳng hơn và phép leo nhanh hơn, trong khi các bài toán con có điều kiện xấu hơn theo @prop:ipm-penalty-conditioning. Một $\rho$ vừa phải cho hội tụ nhanh với các bài toán con có điều kiện tốt. Đây là lý do phương pháp thành công trong thực hành.

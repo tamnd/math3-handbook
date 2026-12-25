@@ -1,7 +1,7 @@
 ---
 title: "Một không điểm ngoại lệ có thể đến gần đến mức nào"
 source: content/T3-analytic-number-theory/06-zero-free-regions/07-anzr-siegel-zero.md
-source_hash: "f10f8e88"
+source_hash: "b1377be2"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với $q \ge 8$, ta có thể lấy $c_1 = \frac{1}{355}$.
 ::: proof
 *Đạo hàm.* Ta chứng minh rằng, với $q \ge 8$ và mọi đặc trưng $\chi \neq \chi_0$ modulo $q$,
 $$ |L'(\sigma, \chi)| \le 3 \log^2 q \qquad \Big( \sigma \ge 1 - \frac{1}{\log q} \Big) . $$ {#eq:anzr-derivative-l}
-Ta có $-L'(\sigma, \chi) = \sum_n \chi(n) \, n^{-\sigma} \log n$. Với $n \le q$, $n^{-\sigma} \le \frac1n n^{1/\log q} \le \frac en$. Như trong chứng minh của @eq:anzr-pole, tổng của $\frac{\log n}{n}$ theo $n \le q$ không vượt quá $\frac12 \log^2 q + \frac1e$. Với $n > q$, hàm $n^{-\sigma} \log n$ giảm, vì $\sigma \log q \ge \log q - 1 > 1$. Theo @eq:anch-trivial-sum, các tổng của $\chi(n)$ trên các khoảng không vượt quá $q$. Vậy bằng phép lấy tổng từng phần, các số hạng với $n > q$ thêm nhiều nhất $q \cdot q^{-\sigma} \log q \le e \log q$. Tổng cộng, số này không vượt quá $e \big( \frac12 \log^2 q + \frac1e + \log q \big)$. Chia cho $\log^2 q$. Thương lớn nhất khi $q = 8$, và ở đó nó bằng $2.90$.
+Ta có $-L'(\sigma, \chi) = \sum_n \chi(n) \, n^{-\sigma} \log n$. Với $n \le q$, $n^{-\sigma} \le \frac1n n^{1/\log q} \le \frac en$. Như trong chứng minh của @eq:anzr-pole, tổng của $\frac{\log n}{n}$ theo $n \le q$ không vượt quá $\frac12 \log^2 q + \frac1e$. Với $n > q$, hàm $n^{-\sigma} \log n$ giảm, vì $\sigma \log q \ge \log q - 1 > 1$. Theo @eq:anch-trivial-sum, các tổng của $\chi(n)$ trên các khoảng có giá trị tuyệt đối không vượt quá $q$. Vậy bằng phép lấy tổng từng phần, các số hạng với $n > q$ thêm nhiều nhất $q \cdot q^{-\sigma} \log q \le e \log q$. Tổng cộng, số này không vượt quá $e \big( \frac12 \log^2 q + \frac1e + \log q \big)$. Chia cho $\log^2 q$. Thương lớn nhất khi $q = 8$, và ở đó nó bằng $2.90$.
 
 *Định lý giá trị trung bình.* Giả sử $q \ge 8$. Nếu $\beta < 1 - \frac{1}{\log q}$, thì khẳng định đúng. Nếu không, $L(1, \chi) = L(1, \chi) - L(\beta, \chi) = (1 - \beta) L'(\xi, \chi)$ với một $\xi$ nào đó giữa $\beta$ và $1$. Theo @thm:anpr-lower-bound, $L(1, \chi) \ge \frac{1}{16 e^2 \sqrt q \, \log q}$. Chia số này cho $3 \log^2 q$. Vì $48 e^2 < 355$, ta được khẳng định. Chỉ có hữu hạn đặc trưng với $q < 8$, và $L(1, \chi) \neq 0$ với mỗi đặc trưng đó. Vậy một $c_1$ nhỏ hơn dùng được cho mọi $q$.
 :::

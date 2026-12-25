@@ -35,8 +35,8 @@ assert [x for x in product(KS, range(2)) if ev(x) == 0] == [(0, 0), (0, 1)]
 
 ALT = ("Two rows of five dots at the top, the elements (k, 0) and (k, 1) of Z plus Z mod 2 for k from minus 2 to 2. "
        "Below them, one row of five dots, the integers minus 2 to 2, labelled A double star equals Z. Arrows go from "
-       "(k, 0) and from (k, 1) to k. The two dots (0, 0) and (0, 1) and their arrows to 0 are in the accent colour "
-       "and marked kernel equals torsion.")
+       "(k, 0) and from (k, 1) to k. The two dots (0, 0) and (0, 1) and their arrows to 0 are in the accent colour, "
+       "and a note says that the kernel of ev is (0, 0) and (0, 1).")
 
 DX = 0.85
 

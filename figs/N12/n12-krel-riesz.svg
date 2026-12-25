@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="140.73pt" viewBox="0 0 377.47 140.73">
 <!-- figure n12-krel-riesz from figs/N12/n12-krel-riesz.py, function riesz; fig:krel-riesz -->
-<metadata id="m3-figure">{"name": "n12-krel-riesz", "source": "figs/N12/n12-krel-riesz.py", "function": "riesz", "labels": ["fig:krel-riesz"], "sha256": "cf28f8a04b98f2594830b603337ee8315d26c5f875d384d6a0fc21a5af5df0d8", "alt": "Two panels. Left: the complex plane with a dot at -1, a thick segment from 1 to 3 on the real axis, and a circle of radius 1/2 around -1 that meets no other point of the spectrum. Right: six eigenvalue curves against beta from 0 to 1; all rise slowly, the lowest from -1 to about -0.1. A shaded band from -1.5 to -0.5 holds only the lowest curve up to the dashed line beta = 1/2."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-riesz", "source": "figs/N12/n12-krel-riesz.py", "function": "riesz", "labels": ["fig:krel-riesz"], "sha256": "532752a758953505a6d3036536df33f00505d319ae443818b88cc86a40edabb7", "alt": "Two panels. Left: the complex plane with a dot at -1, a thick segment from 1 to 3 on the real axis, and a circle of radius 1/2 around -1 that meets no other point of the spectrum. Right: six eigenvalue curves against beta from 0 to 1; all rise slowly, the lowest from -1 to about -0.87. A shaded band from -1.5 to -0.5 runs over the whole width and holds only the lowest curve; a dashed vertical line marks beta = 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

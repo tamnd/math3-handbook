@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.64pt" height="201.34pt" viewBox="0 0 223.64 201.34">
 <!-- figure c5-clf-lda-qda from figs/C5/c5-clf-lda-qda.py, function lda_qda; fig:clf-lda-qda -->
-<metadata id="m3-figure">{"name": "c5-clf-lda-qda", "source": "figs/C5/c5-clf-lda-qda.py", "function": "lda_qda", "labels": ["fig:clf-lda-qda"], "sha256": "caad711b1c9acb88f12e2555337e54aae8acbaa4c03af0c817b7718523aef860", "alt": "A scatter plot of 200 points: filled dots of class 0 in a round cloud around the origin and hollow dots of class 1 in a long cloud tilted up to the right around (2, 1). A straight line and a curved line both run between the clouds. The curve bends around the round cloud."}</metadata>
+<metadata id="m3-figure">{"name": "c5-clf-lda-qda", "source": "figs/C5/c5-clf-lda-qda.py", "function": "lda_qda", "labels": ["fig:clf-lda-qda"], "sha256": "3fc674814ebe12eb6bc9a58ef887ea1459915b11bda362c55d926d560cc1a455", "alt": "A scatter plot of 200 points: filled dots of class 0 in a round cloud around the origin and hollow dots of class 1 in a long cloud tilted up to the right around (2, 1). A straight line runs between the clouds. A dashed curve has two branches: one opens to the upper right around most of the long cloud, and the other is at the lower left, around its lower end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

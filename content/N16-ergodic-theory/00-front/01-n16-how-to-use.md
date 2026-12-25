@@ -48,7 +48,7 @@ You do not need complex analysis, differential geometry or Fourier transforms on
 - From N3: the theorems of Baire and of Stone and Weierstrass.
 - From A2: Zorn's lemma and the theorem of Perron and Frobenius. From G1: Tychonoff's theorem. From A1: Markov chains with finitely many states.
 
-The closure of this book also holds D1, F1, F3, N1, N2, N4 and P1, and school volumes. Take the test @sec:n16-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
+The closure of this book is the set of all the books that it needs, directly or through the books above. It also holds D1, F1, F3, N1, N2, N4 and P1, and school volumes. Take the test @sec:n16-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 

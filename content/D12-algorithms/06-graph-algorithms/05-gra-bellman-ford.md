@@ -28,7 +28,7 @@ The **relaxation** of the arc $(u, v)$ is the step: if $D(u) + w(u, v) < D(v)$, 
 
 D1 relaxes edges in the same way in Dijkstra's algorithm (@alg:dijkstra, line 5). The algorithms differ only in the order of the relaxations.
 
-::: proposition prop:gra-relaxation (Properties of relaxation)
+::: proposition prop:gra-relaxation (Properties of relaxation) {lean="none: this library has only part 1, not part 2 on relaxing the arcs of a shortest path in order"}
 Start with the estimates above and relax arcs in any order. Then:
 
 1. each finite $D(v)$ is the weight of a walk from $s$ to $v$, so $D(v) \ge \delta(s, v)$ at all times, and once $D(v) = \delta(s, v)$ it does not change;
@@ -39,9 +39,6 @@ Start with the estimates above and relax arcs in any order. Then:
 For the first claim, use induction on the number of relaxations. At the start $D(s) = 0$ is the weight of the walk of length 0. A relaxation sets $D(v) = D(u) + w(u, v)$, the weight of a walk to $u$ followed by the arc $(u, v)$. An estimate only goes down, and it never goes below $\delta(s, v)$, so it stays at $\delta(s, v)$ once it gets there.
 
 For the second claim, no negative cycle is reachable, so $\delta(s, s) = 0 = D(s)$, and $D(s)$ stays 0. After the relaxation of $(v_{i-1}, v_i)$, we have $D(v_i) \le D(v_{i-1}) + w(v_{i-1}, v_i)$. By induction on $i$, $D(v_{i-1}) = \delta(s, v_{i-1})$ at that time, and the part of the path up to $v_i$ is a shortest path. So $D(v_i) \le \delta(s, v_i)$, and the first claim gives equality, which then stays.
-:::
-
-::: lean prop:gra-relaxation
 :::
 
 Dijkstra's algorithm works on directed graphs with $w \ge 0$. The proof of @thm:dijkstra-correct holds word for word with arcs in place of edges. With a negative arc it fails.

@@ -40,11 +40,8 @@ As a matrix, $h = u v^{\mathsf T}$ is a column times a row, as in @fig:imgp-sepa
 The mask of the Gaussian filter of width $1$ is a column times a row. Dark squares are large weights.
 :::
 
-::: proposition prop:imgp-separable (Separable masks have rank 1)
+::: proposition prop:imgp-separable (Separable masks have rank 1) {lean="none: this library has only one direction, from separable to rank 1, not the converse"}
 A mask that is not $0$ is separable if and only if its matrix has rank $1$. If $h = u v^{\mathsf T}$, the filter with the mask $h$ is the filter with the row $v^{\mathsf T}$ followed by the filter with the column $u$.
-:::
-
-::: lean prop:imgp-separable
 :::
 
 The first part is a fact on matrices. For the second part, sum over $l$ first in @eq:imgp-filter:

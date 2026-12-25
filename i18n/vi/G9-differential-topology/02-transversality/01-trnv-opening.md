@@ -1,7 +1,7 @@
 ---
 title: "Một phép đẩy nhẹ"
 source: content/G9-differential-topology/02-transversality/01-trnv-opening.md
-source_hash: "ddffbf20"
+source_hash: "0572f351"
 translator: agent
 reviewed_by: ""
 ---

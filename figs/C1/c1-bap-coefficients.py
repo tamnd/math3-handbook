@@ -32,10 +32,10 @@ assert all(abs(AA[k] - 4 / math.pi / (k * k - 1)) < 1e-5 for k in range(2, 61, 2
 EVEN = [k for k in K if k % 2 == 0]
 
 ALT = ("A plot of the size of the Chebyshev coefficients against k from 0 to 60, on a scale of powers of ten from "
-       "10^-16 to 1. The black dots of e^x fall faster and faster and reach 10^-15 by k = 14; the coefficients "
-       "after that are rounding noise and are not drawn. The accent dots of Runge's function fall along a straight "
-       "dashed line of slope rho^-k with rho = 1.22, to about 10^-6 at k = 60. The hollow dots of |x| fall "
-       "slowly, like 1/k^2, to about 3 times 10^-4.")
+       "10^-16 to 1. The black dots of e^x fall faster and faster and reach about 5 times 10^-17 at k = 15; the "
+       "coefficients after that are rounding noise and are not drawn. The accent dots of Runge's function fall along "
+       "a straight dashed line of slope rho^-k with rho = 1.22, to about 10^-6 at k = 60. The hollow dots of |x| "
+       "fall slowly, like 1/k^2, to about 3 times 10^-4.")
 
 
 @figure("c1-bap-coefficients", size=(FULL, 2.2), aspect="auto", alt=ALT)

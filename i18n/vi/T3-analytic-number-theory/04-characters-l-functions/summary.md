@@ -1,17 +1,17 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/04-characters-l-functions/summary.md
-source_hash: "7878b0b0"
+source_hash: "35e1542e"
 translator: agent
 reviewed_by: ""
 ---
 
 - Có $\varphi(q)$ đặc trưng modulo $q$, và chúng lập thành một nhóm (@thm:anch-count). Các hệ thức trực giao tách ra một lớp thặng dư (@thm:anch-orthogonality).
 - Mỗi đặc trưng được cảm sinh bởi một [[primitive-dirichlet-character|đặc trưng nguyên thủy]] $\chi^*$. Môđun của $\chi^*$ là dẫn tử (@thm:anch-primitive). Một đặc trưng cảm sinh có hàm L của $\chi^*$, bỏ đi các thừa số Euler tại $p \mid q$ (@eq:anch-l-induced).
-- Các đặc trưng thực nguyên thủy là các $\chi_D$, mỗi biệt thức cơ bản $D$ cho một đặc trưng (@thm:anch-real-characters).
+- Các đặc trưng thực nguyên thủy có môđun lớn hơn $1$ là các $\chi_D$, mỗi biệt thức cơ bản $D$ cho một đặc trưng (@thm:anch-real-characters).
 - Với một đặc trưng nguyên thủy, $\sum_n \chi(n) e(\frac{an}{q}) = \bar\chi(a) g(\chi)$ với mọi $a$, và $|g(\chi)| = \sqrt q$ (@thm:anch-gauss-sum). Với $\chi_D$, tổng Gauss là $\sqrt D$ hoặc $i \sqrt{|D|}$ (@cor:anch-real-gauss).
 - Với $\chi \neq \chi_0$, một tổng của $\chi(n)$ trên một khoảng có giá trị tuyệt đối nhỏ hơn $2 \sqrt q \log q$ (@thm:anch-polya-vinogradov).
-- $L(s, \chi)$ là hàm nguyên với $\chi \neq \chi_0$, và nó là một tổng của $\varphi(q)$ hàm zeta Hurwitz (@prop:anch-continuation). Ở gần $\sigma = 1$, $L$ là $O(\mathcal{L})$ và $L'$ là $O(\mathcal{L}^2)$ (@prop:anch-near-one).
+- $L(s, \chi)$ là hàm nguyên với $\chi \neq \chi_0$, và nó là một tổ hợp tuyến tính của $\varphi(q)$ hàm zeta Hurwitz (@prop:anch-continuation). Ở gần $\sigma = 1$, $L$ là $O(\mathcal{L})$ và $L'$ là $O(\mathcal{L}^2)$ (@prop:anch-near-one).
 - Với $\chi$ nguyên thủy, $\xi(s, \chi) = W(\chi) \, \xi(1 - s, \bar\chi)$, trong đó $|W(\chi)| = 1$ (@thm:anch-functional-equation), và $W(\chi_D) = 1$ (@cor:anch-real-root-number). Các không điểm trong dải tới hạn đối xứng qua đường tới hạn (@prop:anch-zeros). Với $q > 1$, $\xi(s, \chi)$ là một tích theo các không điểm này, và $\operatorname{Re} B(\chi) = -\sum_\rho \operatorname{Re} \frac1\rho$ (@thm:anch-product). Vậy phần thực của $\frac{L'}{L}$ không chứa $B(\chi)$ (@cor:anch-log-derivative).
 - Trên đường tới hạn, $L(s, \chi) = O_\varepsilon((q (|t| + 2))^{1/4 + \varepsilon})$ với $\chi$ nguyên thủy (@prop:anch-convexity).
 

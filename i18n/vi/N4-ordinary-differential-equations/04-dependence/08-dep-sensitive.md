@@ -1,7 +1,7 @@
 ---
 title: Sự phụ thuộc nhạy cảm
 source: content/N4-ordinary-differential-equations/04-dependence/08-dep-sensitive.md
-source_hash: d48d64b0
+source_hash: "afae9d00"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ \operatorname{div} \mathbf{f} = -\sigma - 1 - \beta = -\tfrac{41}{3} $$
 
 Thể tích co lại, nhưng không phải mọi nghiệm đều đi tới một điểm cân bằng. Một nghiệm đi vòng quanh $C_+$ vài lần, băng qua để đi vòng quanh $C_-$ vài lần, và cứ thế, theo một kiểu không bao giờ lặp lại. @fig:dep-lorenz cho thấy một nghiệm trong mặt phẳng $(x, z)$. Nó ở lại trong một phần bị chặn của không gian, như mệnh đề tiếp theo chứng minh.
 
-::: proposition prop:dep-lorenz-bounded (Các nghiệm Lorenz bị chặn)
+::: proposition prop:dep-lorenz-bounded (Các nghiệm Lorenz bị chặn) {lean="none: thư viện này chỉ có đạo hàm của `V` dọc theo một nghiệm, chưa có việc các nghiệm bị chặn"}
 Đặt $V(x, y, z) = x^2 + y^2 + (z - \sigma - \rho)^2$. Dọc theo mỗi nghiệm của @eq:dep-lorenz,
 $$ \frac{d}{dt} V = -2 \big( \sigma x^2 + y^2 + \beta z^2 - \beta(\sigma + \rho) z \big) . $$
 Có một số $M$ sao cho $V(\mathbf{x}(t)) \le \max\big(V(\mathbf{x}(0)), M\big)$ với mọi $t \ge 0$. Đặc biệt, mỗi nghiệm tồn tại với mọi $t \ge 0$ và bị chặn.
@@ -34,9 +34,6 @@ $$ 2x \sigma(y - x) + 2y \big( x(\rho - z) - y \big) + 2(z - \sigma - \rho)(xy -
 Các số hạng chứa $xy$ là $2\sigma xy + 2\rho xy - 2(\sigma + \rho) xy = 0$, và các số hạng $-2xyz$ và $2xyz$ triệt tiêu nhau. Phần còn lại là $-2\sigma x^2 - 2y^2 - 2\beta z^2 + 2\beta(\sigma + \rho)z$, chính là công thức trên.
 
 Tập $E$ nơi $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ là một ellipsoid, nên nó compact, và $V$ có một giá trị lớn nhất $M$ trên nó. Ngoài $E$, $\frac{d}{dt}V < 0$. Đặt $c = \max(V(\mathbf{x}(0)), M)$, và giả sử $V(\mathbf{x}(t)) > c$ với một $t > 0$ nào đó trong khoảng cực đại. Gọi $s$ là thời điểm cuối cùng trước $t$ với $V(\mathbf{x}(s)) = c$. Trên $(s, t]$, $V(\mathbf{x}) > c \ge M$, nên $\mathbf{x}$ nằm ngoài $E$, và $V$ giảm ở đó. Khi đó $V(\mathbf{x}(t)) < V(\mathbf{x}(s)) = c$, điều này sai. Vậy nghiệm ở lại trong tập compact $\{V \le c\}$, và theo @thm:exu-blowup nó tồn tại với mọi $t \ge 0$.
-:::
-
-::: lean prop:dep-lorenz-bounded
 :::
 
 ::: figure fig:dep-lorenz {fig=n4-dep-lorenz width=0.55}

@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-npcr-zigzag.py in Vietnamese.
+'length': 'độ dài'
+'left copy': 'bản sao trái'
+'right copy': 'bản sao phải'
+alt:
+  d14-npcr-zigzag: "Hai cột chấm, là bản sao trái và bản sao phải của tập các từ, với độ cao là độ dài của từ. Ba xích mũi tên hình chữ chi đi qua đi lại giữa hai cột, và mỗi mũi tên đều đi lên. Các mũi tên từ trái sang phải là nét liền và là f, các mũi tên từ phải sang trái là nét đứt và là g. Xích thứ nhất bắt đầu bằng một vòng tròn rỗng ở bên trái, và các mũi tên nét liền của nó được vẽ đậm. Hai xích kia bắt đầu bằng một vòng tròn rỗng ở bên phải, và các mũi tên nét đứt của chúng được vẽ đậm."

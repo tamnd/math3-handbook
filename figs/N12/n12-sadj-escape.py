@@ -37,7 +37,7 @@ ALT = ("Two curves of position x against time t, both starting at x = 1. The cur
 
 @figure("n12-sadj-escape", size=(3.6, 2.3), aspect="auto", alt=ALT)
 def escape(c):
-    c.axes(0, 1, 0, X1, xlabel="t", ylabel="x", xticks=[0.5, 1], xticklabels=[r"\tfrac{1}{2}", "1"],
+    c.axes(0, 1, 0, X1 + 0.5, xlabel="t", ylabel="x", xticks=[0.5, 1], xticklabels=[r"\tfrac{1}{2}", "1"],
            yticks=[1, 4, 8], over=0.08)
     c.helper((0.5, 0), (0.5, X1))
     c.function(quartic, 0, TQ)

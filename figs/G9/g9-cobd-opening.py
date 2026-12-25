@@ -85,9 +85,10 @@ def outline(z):
     return sorted(out, key=lambda p: p[0])
 
 
-ALT = ("Two panels. On the left, a surface like a pair of trousers: one circle M at the top, two circles of M prime at the bottom, and "
-       "five thin horizontal curves with the numbers 1 to 5. On the right, the five slices one below the other: a circle, a circle with "
-       "a waist, a figure of eight, two ovals, and two round circles.")
+ALT = ("Two panels. On the left, a surface like a pair of trousers: one circle M at the top, two circles of M prime "
+       "at the bottom, and the numbers 1 to 5 beside it for five levels: the circle at the top, three levels with "
+       "thin horizontal curves, and the two circles at the bottom. On the right, the five slices one below the "
+       "other: a circle, a circle with a waist, a figure of eight, two ovals, and two round circles.")
 
 
 @figure("g9-cobd-opening", size=(FULL, 2.55), panels=2, share=False, ratios=(1.45, 1), alt=ALT)

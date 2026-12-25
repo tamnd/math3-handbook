@@ -76,15 +76,12 @@ Let $T = \begin{pmatrix} 0 & -2 \\ 1 & 0 \end{pmatrix}$, as in @exr:spec-polar-2
 3. Run `polar.Decompose` on $T$ with the tolerance $10^{-12}$. How many steps does it take?
 :::
 
-::: exercise exr:spec-normal-poly {level=3 lean=true}
+::: exercise exr:spec-normal-poly {level=3}
 Let $T$ be a normal operator on a finite-dimensional complex inner product space.
 
 1. Show that $p(T)$ is normal for each polynomial $p$ with complex coefficients.
 2. Show that $T^* = q(T)$ for some polynomial $q$. Hint: use @eq:spec-decomposition and a polynomial with $q(\lambda_j) = \overline{\lambda_j}$ for each eigenvalue.
 3. Conclude that each operator that commutes with $T$ also commutes with $T^*$.
-:::
-
-::: lean exr:spec-normal-poly
 :::
 
 ::: exercise exr:spec-schur-inequality {level=3 lean=true}

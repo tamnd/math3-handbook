@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.03pt" height="164.15pt" viewBox="0 0 299.03 164.15">
 <!-- figure c5-mcp-als from figs/C5/c5-mcp-als.py, function descent; fig:mcp-als -->
-<metadata id="m3-figure">{"name": "c5-mcp-als", "source": "figs/C5/c5-mcp-als.py", "function": "descent", "labels": ["fig:mcp-als"], "sha256": "c0a8738f2cde7612f81c8ccec28bc4cf1d4917cf9465f90beec31f2f2c5ecc6f", "alt": "Sixty falling curves over the step from 1 to 100, twenty for each number of columns, with the gap to the optimal value of the convex problem on a log scale. All start near 10^5. The curves for 12 columns level off together at 363. The curves for 16 columns, the rank of the solution, spread out: most fall below 10^-2, some stay on a plateau longer and end near 1. The curves for 20 columns stay together and end below 10^-2."}</metadata>
+<metadata id="m3-figure">{"name": "c5-mcp-als", "source": "figs/C5/c5-mcp-als.py", "function": "descent", "labels": ["fig:mcp-als"], "sha256": "2f78f03892e43fc48918f4a71a398403663c91623fc5f3316bbdbd849dba6c49", "alt": "Sixty falling curves over the step from 1 to 100, twenty for each number of columns, with the gap to the optimal value of the convex problem on a log scale. All start near 10^5. The curves for 12 columns level off together at 363. The curves for 16 columns, the rank of the solution, spread out: most fall below 10^-2, and two stay on a plateau longer and end near 3 and 0.04. The curves for 20 columns stay together and end below 10^-2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

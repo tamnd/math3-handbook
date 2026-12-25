@@ -27,9 +27,10 @@ for n in (2, 3):
     assert knapp(n, edge(n)) == edge(n)  # the lines meet on the diagonal
 assert edge(2) == F(3, 4) and edge(3) == F(2, 3)
 
-ALT = ("Two squares with 1/p to the right and 1/q upward. In each a line falls to the point (1, 0), a dashed vertical line cuts "
-       "it, and the allowed region lies above the line and to the right of the dashed line. For n = 2 the region is all dark. "
-       "For n = 3 the part to the right of the dot is dark, and a strip on its left is light.")
+ALT = ("Two squares with 1/p to the right and 1/q upward. In each a line falls to the point (1, 0), a dashed "
+       "vertical line cuts it, and the allowed region lies above the line and to the right of the dashed line. A dot "
+       "marks the point of the line at the height 1/2. For n = 2 the region is all dark. For n = 3 the part to the "
+       "right of the dot is dark, and a strip on its left is light.")
 
 
 @figure("n13-hrs-diagram", size=(FULL * 0.95, 2.35), panels=2, share=True, alt=ALT)

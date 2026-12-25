@@ -8,12 +8,9 @@ The examples of this chapter suggest that $D_n$ decreases like $\frac{1}{\sqrt n
 
 ## The Berry-Esseen bound
 
-::: proposition prop:berry-esseen (Berry-Esseen bound)
+::: proposition prop:berry-esseen (Berry-Esseen bound) {lean="none: this library has only the uniform convergence to the normal law, not the bound on its rate"}
 Let $X_1, X_2, \ldots$ be i.i.d. with the mean $\mu$, the variance $\sigma^2 > 0$ and the finite third absolute central moment $\rho = \mathbb{E}\big[|X_1 - \mu|^3\big]$. Let $Z_n = \frac{S_n - n\mu}{\sigma\sqrt n}$. Then for each $n \ge 1$,
 $$ \sup_{x \in \mathbb{R}} \big| \mathbb{P}(Z_n \le x) - \Phi(x) \big| \le \frac{C \rho}{\sigma^3 \sqrt n} \qquad \text{with } C = 0.4748 . $$ {#eq:clt-berry-esseen}
-:::
-
-::: lean prop:berry-esseen
 :::
 
 The proof compares the characteristic functions of $Z_n$ and $Z$, and an inequality of Esseen turns their distance into a bound on the distribution functions. It is in Volume P3. The value of the constant has a long history. Esseen proved the bound with $C = 7.59$, and many authors made the constant smaller. The value $0.4748$ is due to Irina Shevtsova in 2011 [@shevtsova2011]. Esseen also proved that no constant below $0.4097$ works for all laws. The ratio $\frac{\rho}{\sigma^3}$ does not depend on the units, and it is at least 1, by Jensen's inequality (@thm:jensen) applied to $|X_1 - \mu|^2$ and the convex function $y \mapsto y^{3/2}$.

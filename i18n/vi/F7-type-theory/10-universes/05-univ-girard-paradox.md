@@ -1,7 +1,7 @@
 ---
 title: "Nghịch lý Girard"
 source: content/F7-type-theory/10-universes/05-univ-girard-paradox.md
-source_hash: "1331493d"
+source_hash: "35614b72"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Vậy một lớp thuộc $\sigma\,(\tau\,t)$ khi nghịch ảnh của nó qua $
 
 ## Nghịch lý
 
-::: theorem thm:univ-hurkens (Hurkens)
+::: theorem thm:univ-hurkens (Hurkens) {lean="none: thư viện này chỉ có một dạng của lập luận trong chính Lean, chưa có phát biểu về hệ λU⁻"}
 Trong λU⁻, với các định nghĩa của @eq:univ-hurkens-defs, các hạng thức
 $$ \ell_1 = \lambda p{:}\mathcal{P}U.\,\lambda h_1{:}\Pi x{:}U.\,(\sigma\,x\,p \to p\,x).\,h_1\,\Omega\,(\lambda x{:}U.\,h_1\,(\tau\,(\sigma\,x))) $$
 $$ \ell_2 = \lambda h_0.\,h_0\,\Delta\,(\lambda x{:}U.\,\lambda h_2{:}\sigma\,x\,\Delta.\,\lambda h_3.\,h_3\,\Delta\,h_2\,(\lambda p{:}\mathcal{P}U.\,h_3\,p')) \, (\lambda p{:}\mathcal{P}U.\,h_0\,p'), $$
@@ -42,9 +42,6 @@ Vậy $\ell_2\,\ell_1 : \bot$ là một hạng thức đóng của λU⁻.
 Kiểu thứ nhất nói rằng $\Omega$ thuộc mỗi lớp quy nạp. Cho $p$ là một lớp và $h_1$ là một chứng minh rằng nó quy nạp. Khi đó $h_1\,\Omega$ cần một chứng minh của $\sigma\,\Omega\,p$. Theo @eq:univ-sigma-tau, $\sigma\,\Omega\,p$ β-bằng $\Pi x{:}U.\,\sigma\,x\,p' \to p'\,x$, điều này nói rằng $p'$ quy nạp. Vậy ta lấy $x : U$ và một chứng minh $h$ của $\sigma\,x\,p'$, và ta phải chứng minh $p'\,x$, tức là $p\,(\tau\,(\sigma\,x))$. Hạng thức $h_1\,(\tau\,(\sigma\,x))$ chứng minh điều đó từ một chứng minh của $\sigma\,(\tau\,(\sigma\,x))\,p$, mà β-bằng $\sigma\,x\,p'$ theo @eq:univ-sigma-tau với $t = \sigma\,x$. Vậy bản thân $h_1\,(\tau\,(\sigma\,x))$ có kiểu $\sigma\,x\,p' \to p'\,x$, nhờ phép chuyển đổi, và $\ell_1$ định kiểu được.
 
 Với $\ell_2$, cho $h_0$ là một chứng minh rằng $\Omega$ thuộc mỗi lớp quy nạp. Trước hết, $\Delta$ là quy nạp. Cho $x : U$ và $h_2 : \sigma\,x\,\Delta$, và cho $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$; ta suy ra $\bot$, và điều này chứng minh $\Delta\,x$. Hạng thức $h_3\,\Delta\,h_2$ chứng minh $\Delta\,(\tau\,(\sigma\,x))$, một phủ định, nên nó cần một chứng minh rằng $\sigma\,(\tau\,(\sigma\,x))\,p$ kéo theo $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$ với mọi $p$. Theo @eq:univ-sigma-tau, giả thiết là $\sigma\,x\,p'$, và $h_3\,p'$ gửi nó tới $p'\,(\tau\,(\sigma\,x))$, chính là kết luận. Vậy $h_0\,\Delta\,(\dots)$ chứng minh $\Delta\,\Omega$, tức là $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$. Cuối cùng, với mỗi $p$, một chứng minh của $\sigma\,\Omega\,p$ nói rằng $p'$ quy nạp, theo @eq:univ-sigma-tau, và $h_0\,p'$ biến nó thành $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$. Đây là lập luận mà $\Delta\,\Omega$ bác bỏ, và $\ell_2$ định kiểu được. Mỗi bước chỉ dùng các quy tắc của λU⁻ và phép chuyển đổi theo β.
-:::
-
-::: lean thm:univ-hurkens
 :::
 
 Theo cách đọc ở trên, $\Omega$ bị chặn dưới tốt, vì nó thuộc mỗi lớp quy nạp, và chứng minh của $\ell_2$ cho thấy $\tau\,(\sigma\,\Omega)$ là một phần tử đứng trước của $\Omega$, trong khi $\Delta\,\Omega$ nói rằng nó không phải. Đó là thứ tự của mọi thứ tự bị chặn dưới tốt, một thứ tự bị chặn dưới tốt và nhỏ hơn chính nó, như trong nghịch lý Burali-Forti (@thm:wo-burali-forti). @fig:univ-hurkens vẽ chuỗi các hạng thức.

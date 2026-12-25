@@ -46,7 +46,7 @@ By @eq:rgl-kkt, every nonzero coefficient of every minimizer has its index in $E
 
 ## Straight pieces
 
-::: theorem thm:rgl-path-linear (The path is piecewise linear)
+::: theorem thm:rgl-path-linear (The path is piecewise linear) {lean="none: this library has only that the path is zero for large λ, not that it is piecewise linear"}
 Suppose that @eq:rgl-lasso has a unique minimizer $\hat\beta_\lambda$ for every $\lambda > 0$. Then there are finitely many knots $0 < \lambda_K < \dots < \lambda_1 = \lambda_{\max}$ such that $\lambda \mapsto \hat\beta_\lambda$ is affine on each interval between consecutive knots and on $(0, \lambda_K]$, and $\hat\beta_\lambda = 0$ for $\lambda \ge \lambda_{\max}$. The path is continuous.
 :::
 
@@ -58,9 +58,6 @@ on $A$. This is affine in $\lambda$, and so is its residual $r(\lambda) = y - X_
 Every $\lambda > 0$ lies in some $\Lambda(A, s)$. Take for $A$ the support of $\hat\beta_\lambda$ and for $s$ its signs. Suppose that $X_A c = 0$ for some $c \ne 0$ on $A$. For small $\lvert t \rvert$ the vector $\hat\beta_\lambda + tc$ has the same fit and the same signs, and its 1-norm is $\lVert \hat\beta_\lambda \rVert_1 + t s^{\mathsf T} c$. Minimality forces $s^{\mathsf T} c = 0$, and then all these vectors are minimizers, against uniqueness. So $X_A$ has independent columns.
 
 There are at most $3^p$ pairs $(A, s)$, and their intervals cover $(0, \infty)$. Let the knots be their finitely many endpoints. An interval between consecutive knots has no endpoint inside, so any $\Lambda(A, s)$ that meets it contains it, and the path is affine there. At a knot $\kappa$, the interval to its right lies in some closed $\Lambda(A, s)$, which then contains $\kappa$, so the path is continuous from the right. The same holds from the left. The last statement is @prop:rgl-lambda-max.
-:::
-
-::: lean thm:rgl-path-linear
 :::
 
 On a piece with the active set $A$ and the signs $s$, @eq:rgl-piece shows that the coefficients move with the slope $-n (X_A^{\mathsf T} X_A)^{-1} s$ as $\lambda$ grows. A knot comes when a coefficient reaches 0 or when a covariance outside $A$ reaches $\pm\lambda$.

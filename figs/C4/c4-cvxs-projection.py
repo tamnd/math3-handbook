@@ -43,7 +43,7 @@ def f(p):
 
 
 ALT = ("A tinted convex pentagon C and an accent point y outside it, above its upper right edge. A segment joins y "
-       "to the nearest point P(y), the midpoint of that edge, and meets the edge at a right angle. A thin segment "
+       "to the nearest point P(y), the midpoint of that edge, and meets the edge at a right angle. A dashed segment "
        "joins P(y) to the corner z = (0, 0), and an arc marks the angle at P(y) between the two segments, which is "
        "more than a right angle.")
 

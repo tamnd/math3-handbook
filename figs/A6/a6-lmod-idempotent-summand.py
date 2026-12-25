@@ -19,10 +19,10 @@ EM, FM = E @ M, (I2 - E) @ M
 assert (EM == np.array([3, 0])).all() and (FM == np.array([-2, 2])).all() and (EM + FM == M).all()
 assert (E @ FM == 0).all() and ((I2 - E) @ EM == 0).all()   # each part lies on its line
 
-ALT = ("Coordinate axes in the plane. The horizontal axis is drawn as a thick line marked image of e. A second thick "
-       "line through the origin falls from upper left to lower right and is marked kernel of e. An arrow m goes from "
-       "the origin to the point (1, 2). Arrows em, to (3, 0) on the first line, and (1 - e)m, to (-2, 2) on the "
-       "second line, are the sides of a dashed parallelogram whose diagonal is m.")
+ALT = ("A thick horizontal line through the origin of the plane is the image of e, marked e M equals R e 1. A second "
+       "thick line through the origin falls from upper left to lower right and is marked kernel of e. An arrow m "
+       "goes from the origin to the point (1, 2). Arrows em, to (3, 0) on the first line, and (1 - e)m, to (-2, 2) "
+       "on the second line, are the sides of a dashed parallelogram whose diagonal is m.")
 
 
 @figure("a6-lmod-idempotent-summand", size=(3.4, 2.1), alt=ALT)

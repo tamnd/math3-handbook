@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="145.35pt" viewBox="0 0 373.82 145.35">
 <!-- figure c1-flp-cancellation from figs/C1/c1-flp-cancellation.py, function cancellation; fig:flp-cancellation -->
-<metadata id="m3-figure">{"name": "c1-flp-cancellation", "source": "figs/C1/c1-flp-cancellation.py", "function": "cancellation", "labels": ["fig:flp-cancellation"], "sha256": "3854a84c3b07101be926c076efebbd63b1662f51c848f1bd85aa0222fc7ab1df", "alt": "A plot over x from about 10^-8 to 10^-1 on a scale of powers of ten, with heights from 0 to 1. The stable formula gives a flat accent line at 1/2. The direct formula gives dots on the same line for x above about 10^-4; to the left the dots scatter more and more, and below 10^-8 they jump between 0 and values near 1."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-cancellation", "source": "figs/C1/c1-flp-cancellation.py", "function": "cancellation", "labels": ["fig:flp-cancellation"], "sha256": "1d21cea4f99728d7b23a9abbdd80fc0af265a1381ae53427f254d4b9c6bcc8cf", "alt": "A plot over x from about 10^-8 to 10^-1 on a scale of powers of ten, with heights from 0 to 1. The stable formula gives a flat accent line at 1/2. The direct formula gives dots on the same line for x above about 10^-6; to the left the dots scatter more and more, up to about 0.95 just above 10^-8, and below 10^-8 they are at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

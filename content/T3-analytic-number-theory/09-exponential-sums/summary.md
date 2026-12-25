@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A sum of $e(n\alpha)$ is at most $\frac{1}{2 \lVert \alpha \rVert}$ (@lem:anex-geometric), and a fraction $\frac aq$ near $\alpha$ controls a sum of such bounds (@lem:anex-sum-minima). A monotone derivative away from the integers gives a bound without $N$ (@thm:anex-kusmin-landau).
+- A sum of $e(n\alpha)$ is at most $\frac{1}{2 \lVert \alpha \rVert}$ in absolute value (@lem:anex-geometric), and a fraction $\frac aq$ near $\alpha$ controls a sum of such bounds (@lem:anex-sum-minima). A monotone derivative away from the integers gives a bound without $N$ (@thm:anex-kusmin-landau).
 - Weyl squares the sum until the phase is linear (@thm:anex-weyl).
 - Van der Corput uses only short differences (@lem:anex-van-der-corput). This gives the derivative tests (@thm:anex-second-derivative, @thm:anex-kth-derivative).
 - They prove $\zeta(\frac12 + it) = O(t^{1/6} \log t)$ (@thm:anex-zeta-half), a wider region without zeros (@thm:anex-littlewood) and the exponent $\frac13$ in the divisor and circle problems (@thm:anex-divisor).
