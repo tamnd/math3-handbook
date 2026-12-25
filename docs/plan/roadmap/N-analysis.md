@@ -590,7 +590,7 @@ level: graduate
 prereqs: [N8]
 pages: 400
 msc: [45B, 45D, 45E, 47B, 47A, 30E]
-status: planned
+status: writing
 ```
 
 **Why read it.** An integral equation states a problem in the form that a computer can solve well, and boundary value problems become integral equations on the boundary. This volume gives the Fredholm and Volterra theories, the singular integral equations of complex analysis, and the index theory of Toeplitz and Wiener-Hopf operators.

@@ -1,0 +1,23 @@
+---
+title: Answers to the test
+---
+
+## Are you ready?
+
+These are the answers to @sec:n24-are-you-ready at the start of the book. After each answer, the brackets name the section of an earlier book that teaches the skill. If you missed a question, read that section, and then do the question again.
+
+1. The norm is $\max_x \int_0^1 x y \, dy = \frac12$. So $\frac12 K$ has the norm $\frac14 < 1$, and the Neumann series gives a bounded inverse of $I - \frac12 K$. For $g = 1$ write $u = 1 + \frac{c}{2} x$ with $c = \int_0^1 y u(y) \, dy = \frac12 + \frac{c}{6}$. So $c = \frac35$ and $u = 1 + \frac{3x}{10}$. (N7, Sections 3.2 and 3.3.)
+2. Only (b) is compact. On the functions that are 0 for $x < \frac12$, the operator (a) satisfies $\|xu\| \ge \frac12 \|u\|$, and this space has infinite dimension. The operator (c) is $I$ minus a compact operator, and $I$ is not compact. A compact operator turns weak convergence to 0 into convergence to 0 in norm. (N7, Section 9.2.)
+3. It has exactly one solution for each $g$, and the inverse of $I - K$ is bounded. In the example, integrate both sides of the equation. A solution needs $\int_0^1 g = 0$, and then the solutions are $u = g + c$ with any constant $c$. So the number of free constants and the number of conditions are both 1. (N7, Section 9.5.)
+4. The null space has the dimension 1 and holds the multiples of $(1, 0, 0, \ldots)$. The range is all of $\ell^2$. So the index is 1. The index of a product is the sum, so $L^3$ has the index 3, and a compact operator $K$ does not change it. (N7, Section 9.7.)
+5. The kernel is 1 for $y < x$ and 0 for $y > x$, so the square of the norm is $\frac12$. This is also the sum of the squares of the singular values. So $\sum_{n \ge 1} \frac{4}{(2n-1)^2 \pi^2} = \frac12$, that is, $1 + \frac19 + \frac1{25} + \cdots = \frac{\pi^2}{8}$. (N7, Sections 10.4 and 10.5.)
+6. A character is a linear map to $\mathbb{C}$ that is multiplicative and not 0. By Wiener's lemma $\frac1a$ has an absolutely convergent Fourier series too. For $r = \frac12$ the denominator of the formula is $\frac54 - \cos\theta = \frac{a}{2}$. So $\frac1a = \frac23 \sum_k 2^{-|k|} e^{ik\theta}$. (N7, Sections 11.3 and 11.4.)
+7. By Parseval's formula the mean is $\sum_{k \ge 0} 4^{-k} = \frac43$. The numbers $c_k$ are the coefficients of a function in $L^2$ exactly when $\sum |c_k|^2$ is finite. (N8, Section 3.3.)
+8. The integral is $\frac{1}{1 - i\omega} + \frac{1}{1 + i\omega} = \frac{2}{1 + \omega^2}$. For the convolution it is the product, $\frac{4}{(1 + \omega^2)^2}$. For each function in $L^1(\mathbb{R})$ the limit is 0, by the lemma of Riemann and Lebesgue. (N8, Sections 5.2 and 5.3.)
+9. $H^2 = -I$, since $(-i \operatorname{sgn} \xi)^2 = -1$ for $\xi \ne 0$. By Plancherel's theorem $\|Hf\| = \|f\|$. It is not compact, because $H^2 = -I$ is not compact. (N8, Section 6.6.)
+10. For $|z| < 1$ the term $\tau$ gives $z$ by Cauchy's formula. The term $\frac1\tau$ gives $\frac1z - \frac1z = 0$ from the residues at $z$ and at 0, also for $z = 0$. So $F(z) = z$. For $|z| > 1$ the term $\tau$ gives 0, and the residue at 0 gives $F(z) = -\frac1z$. The difference is $z + \frac1z$, the function under the integral. (N5, Sections 4.1 and 6.2.)
+11. By the argument principle the number of turns around $\lambda$ is the number of zeros of $a - \lambda$ in the disc, since $a$ has no pole. For $\lambda = 0$ the zeros are 0 and $-\frac12$, so the answer is 2. For $\lambda = 1$ the zeros are about $.78$ and $-1.28$, so the answer is 1. (N5, Sections 3.6 and 7.2.)
+12. $f$ is a polynomial of degree at most 1, by the estimate of Cauchy for the coefficients. If $f$ tends to 0, it is bounded, so it is constant by Liouville's theorem, and the constant is 0. (N5, Section 4.3.)
+13. $u = 3 + r^2 \cos 2\theta$, the real part of $3 + z^2$. The difference of two solutions is 0 on the circle, so it is 0 in the disc by the maximum principle. The value $u(0) = 3$ is the mean of the boundary values. (N5, Sections 8.2 to 8.4.)
+14. By Green's theorem in the form with the flux, the integral is $\iint_D \Delta u \, dA = 0$. For $\ln |x|$ and a circle of radius $R$ the integral is $\frac1R \cdot 2\pi R = 2\pi$. The function $\ln |x|$ is not harmonic in a neighborhood of the closed disc, since it has no value at 0. (N2, Section 13.6.)
+15. The eigenvalues are 1 and 1, so the sums are 2 and 3. For the proof, choose a unitary matrix $U$ for which $T = U^*AU$ is triangular. The diagonal of $T$ holds the eigenvalues, so $\sum |\mu_j|^2$ is at most the sum of the squares of all entries of $T$. This is the trace of $T^*T$, which is the trace of $A^*A$, and that is $\sum |a_{ij}|^2$. (A2, Section 9.1.)

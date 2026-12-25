@@ -1022,7 +1022,7 @@ volumes:
     budget: 400
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
-    status: planned
+    status: writing
   - code: N25
     title: Differential and Difference Equations in the Complex Domain
     slug: differential-difference-equations-complex-domain
