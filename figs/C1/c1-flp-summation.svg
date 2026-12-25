@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="159.73pt" viewBox="0 0 374.78 159.73">
 <!-- figure c1-flp-summation from figs/C1/c1-flp-summation.py, function summation; fig:flp-summation -->
-<metadata id="m3-figure">{"name": "c1-flp-summation", "source": "figs/C1/c1-flp-summation.py", "function": "summation", "labels": ["fig:flp-summation"], "sha256": "c832a1001199b8a6fcce9a9ec35cdf062856cd5373bf358982ba7d6b6287a8c5", "alt": "A plot of the relative error against n from 18 to 10^6, both on scales of powers of ten. Recursive summation (dots) climbs with much noise from about 10^-8 to about 10^-5, far under a dashed line of slope 1, its bound. Pairwise summation (squares) stays near 10^-7. Kahan's summation (circles) stays at or below the level u, about 6 times 10^-8, for every n."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-summation", "source": "figs/C1/c1-flp-summation.py", "function": "summation", "labels": ["fig:flp-summation"], "sha256": "4037a326d38e866fe036690172f0e803de42cf49d83ebf5d03ee741997bc086a", "alt": "A plot of the relative error against n from 18 to 10^6, both on scales of powers of ten. Recursive summation (dots) climbs with much noise from about 10^-8 to about 10^-5, far under a dashed line of slope 1, its bound. Pairwise summation (squares) stays between about 5 times 10^-9 and 10^-7. Kahan's summation (circles) stays at or below the level u, about 6 times 10^-8, for every n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

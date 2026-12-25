@@ -33,11 +33,11 @@ for j, k0 in START.items():
     assert SH[min(k0 + 3, STEPS)][j] < 1e-12, (j, k0)
 
 ALT = ("Two panels plotting the four subdiagonal entries of the QR iterates on a scale of powers of ten. In panel "
-       "(a), without shifts, over 40 steps, the four entries fall along straight lines of different slopes: the "
-       "last one, governed by the ratio 0.14, below 10^-16 by step 20; the others slowly, with ratios 0.6, 0.71 "
-       "and 0.73, reaching only 10^-8 to 10^-4 at step 40. In panel (b), with the Wilkinson shift, over 9 steps, "
-       "each entry stays between 1 and 0.01 until it becomes the last entry of the active block, and then drops "
-       "below 10^-12 in two or three steps; the entries are dealt with one after another.")
+       "(a), without shifts, over 40 steps, the four entries fall along straight lines of different slopes: the last "
+       "one, governed by the ratio 0.14, below 10^-16 by step 20; the others slowly, with ratios 0.6, 0.71 and 0.73, "
+       "reaching only 10^-8 to 10^-4 at step 40. In panel (b), with the Wilkinson shift, over 9 steps, each entry "
+       "stays between 1 and 0.01 until it becomes the last entry of the active block, and then drops below 10^-12 in "
+       "one to three steps; the entries are dealt with one after another.")
 
 
 def y(v):
