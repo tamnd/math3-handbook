@@ -6912,6 +6912,51 @@
     vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
   home: F14/01-monoidal-categories/07-mnct-cocycle
   prerequisites: [group, monoidal-category]
+- id: co-yoneda-lemma
+  term:
+    en: co-Yoneda lemma
+    vi: bổ đề đối Yoneda
+  home: F14/08-coends-day-convolution/03-cody-co-yoneda
+  prerequisites: [yoneda-lemma, coend]
+- id: tensor-product-of-functors
+  term:
+    en: tensor product of functors
+    vi: tích tensor của các hàm tử
+  forms:
+    en: [tensor products of functors]
+    vi: [các tích tensor của các hàm tử]
+  home: F14/08-coends-day-convolution/04-cody-tensor
+  prerequisites: [coend, presheaf]
+- id: profunctor
+  term:
+    en: profunctor
+    vi: profunctor
+  forms:
+    en: [profunctors]
+    vi: [các profunctor]
+  home: F14/08-coends-day-convolution/05-cody-profunctors
+  prerequisites: [coend, hom-functor]
+  mathlib: CategoryTheory.Profunctor
+- id: karoubi-envelope
+  term:
+    en: Karoubi envelope
+    vi: bao Karoubi
+  forms:
+    en: [Karoubi envelopes]
+    vi: [các bao Karoubi]
+  home: F14/08-coends-day-convolution/06-cody-karoubi
+  prerequisites: [functor-category, idempotent-element]
+  mathlib: CategoryTheory.Idempotents.Karoubi
+- id: day-convolution
+  term:
+    en: Day convolution
+    vi: tích chập Day
+  forms:
+    en: [Day convolutions]
+    vi: [các tích chập Day]
+  home: F14/08-coends-day-convolution/07-cody-day
+  prerequisites: [monoidal-category, coend]
+  mathlib: CategoryTheory.MonoidalCategory.DayConvolution
 - id: free-monoidal-category
   term:
     en: free monoidal category
