@@ -40,7 +40,7 @@ A solution of SIS is a collision of a linear map. That makes SIS the security as
 ::: proposition prop:latw-ajtai-hash (Ajtai's hash function)
 Let $m > n \log_2 q$, and for $A \in \mathbb{Z}_q^{n \times m}$ let $f_A \colon \{0, 1\}^m \to \mathbb{Z}_q^n$ be $f_A(x) = Ax \bmod q$.
 
-(a) $f_A$ compresses: its input has $m$ bits and its output fewer than $m$ bits.
+(a) $f_A$ compresses: it has $2^m$ inputs and only $q^n < 2^m$ outputs, so it is not injective.
 
 (b) A collision $f_A(x) = f_A(x')$ with $x \ne x'$ gives the solution $x - x'$ of $\mathrm{SIS}_{n, q, \sqrt m, m}$.
 

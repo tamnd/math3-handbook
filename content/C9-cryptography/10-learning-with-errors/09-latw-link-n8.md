@@ -8,8 +8,8 @@ This section links the chapter to N8, and the rest of the book does not depend o
 
 N8 writes a lattice as $A\mathbb{Z}^n$, the integer combinations of the columns of a matrix $A$, and its volume as $\operatorname{vol}(L) = \lvert \det A \rvert$. This chapter uses the rows of $B$, so $A = B^{\mathsf T}$ and $\operatorname{vol}(L) = \det L$. The [[dual-lattice|dual lattice]] of @def:psum-lattice-dual is the same set as $L^*$ of @def:latw-dual, and N8's basis $A^{-\mathsf T}$ of it has the columns $d_1, \ldots, d_n$, the rows of $D = (B^{-1})^{\mathsf T}$. N8 uses the Fourier transform $\hat f(\xi) = \int f(x)\, e^{-2\pi i \langle x, \xi \rangle}\, dx$.
 
-::: proof
-(of @prop:latw-poisson) Let $f = \rho_s$, that is, $f(y) = e^{-\pi \delta \lvert y \rvert^2}$ with $\delta = 1/s^2$. By part 2 of @thm:ftr-gaussian,
+::: proof (Proof of @prop:latw-poisson)
+Let $f = \rho_s$, that is, $f(y) = e^{-\pi \delta \lvert y \rvert^2}$ with $\delta = 1/s^2$. By part 2 of @thm:ftr-gaussian,
 $$ \hat f(\xi) = \delta^{-n/2} e^{-\pi \lvert \xi \rvert^2/\delta} = s^n e^{-\pi s^2 \lvert \xi \rvert^2} = s^n \rho_{1/s}(\xi) . $$
 The Gaussian is a Schwartz function, so @thm:psum-lattice applies to it. At the point $x$ it gives
 $$ \rho_s(L + x) = \sum_{v \in L} f(x + v) = \frac{1}{\det L} \sum_{w \in L^*} s^n \rho_{1/s}(w)\, e^{2\pi i \langle w, x \rangle} , $$
