@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Stasheff nghiên cứu các không gian có một tích kết hợp sai khác một đường đi, rồi sai khác các đường đi giữa các đường đi. Năm 1963, ông mô tả các khối đa diện của mọi cách đặt dấu ngoặc [@stasheff1963]. Cùng năm đó, Mac Lane chứng minh định lý nhất quán bằng cách viết lại các từ [@maclane1963natural]. Danh sách tiên đề của ông dài hơn danh sách ngày nay, và Chương 1 kể Kelly đã rút ngắn nó như thế nào.
 
-Epstein chứng minh một định lý nhất quán cho các hàm tử năm 1966 [@epstein1966b]. Chứng minh của @thm:mlch-strictification bằng các tự hàm tử môđun có trong bài báo của Joyal và Street về các phạm trù bện [@joyalstreet1993] và trong cuốn sách của Etingof, Gelaki, Nikshych và Ostrik [@etingof2015, Chương 2]. Trong bốn bước, chúng tôi theo cuốn sách đó.
+Epstein chứng minh một định lý nhất quán cho các hàm tử năm 1966 [@epstein1966b]. Chứng minh của @thm:mlch-strictification bằng các tự hàm tử môđun có trong bài báo của Joyal và Street về các phạm trù bện [@joyalstreet1993] và trong cuốn sách của Etingof, Gelaki, Nikshych và Ostrik [@etingof2015, Chapter 2]. Trong bốn bước, chúng tôi theo cuốn sách đó.
 
 ## Đi tiếp từ đây
 
@@ -26,4 +26,4 @@ Các chiến thuật là `monoidal`, `monoidal_nf` và `monoidal_coherence`. C�
 
 ## Sách khác
 
-[@maclane1998, Chương VII] có chứng minh bằng cách viết lại và ví dụ của Isbell. [@etingof2015, Chương 2] suy ra định lý nhất quán từ phép ngặt hóa bằng hình vẽ một lăng trụ. Cũng chương đó có một phạm trù ngặt, dựng bằng một nhóm lớn hơn, cho các không gian có số chiều $1$ với một bậc và một đối chu trình.
+[@maclane1998, Chapter VII] có chứng minh bằng cách viết lại và ví dụ của Isbell. [@etingof2015, Chapter 2] suy ra định lý nhất quán từ phép ngặt hóa bằng hình vẽ một lăng trụ. Cũng chương đó có một phạm trù ngặt, dựng bằng một nhóm lớn hơn, cho các không gian có số chiều $1$ với một bậc và một đối chu trình.
