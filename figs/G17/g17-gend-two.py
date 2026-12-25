@@ -15,10 +15,10 @@ F = A - GA
 assert {x + STEP for x in K} <= A and GA < A and F == {2, 3, 4}
 TILES = {n: {x + STEP * n for x in F} for n in range(-3, 4)}
 assert all(sum(x in t for t in TILES.values()) == 1 for x in range(LO, HI + 1))
-ALT = ("A ladder that goes on to the left and to the right. Two columns form the set K, and the same two columns three "
-       "steps to the right form gK. The ladder is divided into blocks of three columns with the names g to the minus 2 F, "
-       "g to the minus 1 F, F, gF and g squared F. The block F is coloured. Braces show A, from the start of F to the "
-       "right, and gA, from the end of F to the right.")
+ALT = ("A ladder that goes on to the left and to the right. Two columns form the set K, and the same two columns "
+       "three steps to the right form gK. The ladder is divided into blocks of three columns with the names g to the "
+       "minus 2 F, g to the minus 1 F, F, gF and g squared F. The block F is coloured. Long arrows show A, from the "
+       "start of F to the right, and gA, from the end of F to the right.")
 
 
 @figure("g17-gend-two", size=(FULL, 1.75), alt=ALT)

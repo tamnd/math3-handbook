@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="102.44pt" viewBox="0 0 378.07 102.44">
 <!-- figure g2-cnq-focus-directrix from figs/G2/g2-cnq-focus-directrix.py, function focus_directrix; fig:cnq-focus-directrix -->
-<metadata id="m3-figure">{"name": "g2-cnq-focus-directrix", "source": "figs/G2/g2-cnq-focus-directrix.py", "function": "focus_directrix", "labels": ["fig:cnq-focus-directrix"], "sha256": "dfdc95fd21fcf75cdb09ffab31f6d3059d82dfc576ef6c1a419c8e8043a1fe89", "alt": "Three panels, each with a vertical line d, a focus F to its right and a curve. A point P on the curve is joined to F and to its foot D on l. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open curve around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of l."}</metadata>
+<metadata id="m3-figure">{"name": "g2-cnq-focus-directrix", "source": "figs/G2/g2-cnq-focus-directrix.py", "function": "focus_directrix", "labels": ["fig:cnq-focus-directrix"], "sha256": "99a18490f3401d0a007ca01fcf8433ede3d431ed96ec173376018bc62d9f144a", "alt": "Three panels, each with a vertical line d, a focus F to its right and a curve. A point P on the curve is joined to F and to its foot D on d. Left, ratio 1/2: a closed oval around F. Middle, ratio 1: an open curve around F. Right, ratio 2: a curve with two branches, one around F and one on the other side of d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

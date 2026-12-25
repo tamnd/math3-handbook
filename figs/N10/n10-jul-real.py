@@ -42,10 +42,11 @@ assert len({round(x, 6) for x in real_attractor(-1.76)}) == 3
 LINES = (-0.75, -1.25, -1.4012, -1.75)
 TICKS = [(-2.0, "-2"), (-1.0, "-1"), (-0.75, "-3/4"), (0.0, "0"), (0.25, "1/4")]
 
-ALT = ("Top: a thin strip of the Mandelbrot set along the real axis, the cardioid on the right, a disc, smaller discs "
-       "and a spike to -2. Bottom, on the same horizontal axis: a bifurcation diagram whose single curve from the "
-       "right splits at -3/4, again below the next disc, and turns into dark bands near -2. Light vertical lines join "
-       "the splittings to the touching points of the discs above.")
+ALT = ("Top: a thin strip of the Mandelbrot set along the real axis, the cardioid on the right, a disc, smaller "
+       "discs and a spike to -2. Bottom, on the same horizontal axis: a bifurcation diagram whose single curve from "
+       "the right splits at -3/4, again below the next disc, and turns into dark bands near -2. A dashed curve marks "
+       "the two fixed points. Four light vertical lines join the splittings, the start of the bands and the wide "
+       "white window to the strip above.")
 
 
 @figure("n10-jul-real", size=(FULL, 3.5), aspect="equal", alt=ALT)
@@ -53,6 +54,7 @@ def real(c):
     c.view(MX0, MX1, Y - 2 * S - 0.25, MY)
     for t in LINES:
         c.segment((t, MY), (t, Y - 2 * S), color="light", width=style.AXIS)
+    c.segment((-2, 0), (-1.4, 0), color=tint("ink", 0.5), width=0.7)      # the spike, too thin for the grid
     for s in MSET:
         c.path(s, color=None, closed=True, fill=tint("ink", 0.5))
     draw_cells(c, MARKED, C0, C1, Y - 2 * S, Y + 2 * S, NX, NY, color="ink", k=0.0)
@@ -65,4 +67,5 @@ def real(c):
         c.tick((t, Y - 2 * S), length=3)
         c.label((t, Y - 2 * S), s, pos="below", size="footnotesize")
     c.label((MX0, 0.2), "M", pos="right", size="footnotesize")
-    c.label((MX1, Y), "x", pos="left", size="footnotesize")
+    c.arrow((MX1 - 0.01, Y - 2 * S), (MX1 - 0.01, Y + 2 * S), color="muted", width=style.AXIS)
+    c.label((MX1 - 0.01, Y + 2 * S), "x", pos="left", size="footnotesize")

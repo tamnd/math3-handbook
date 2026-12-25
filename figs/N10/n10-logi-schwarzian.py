@@ -66,11 +66,12 @@ def piece(g, a, b, n=300):
 @figure("n10-logi-schwarzian", size=(FULL, 2.2), panels=2, share=False, alt=ALT)
 def schwarzian(a, b):
     for c, g, cuts, cap in [(a, S, [0.5], r"$Sf_\mu = -6/(1-2x)^2$"), (b, S2, CRIT, r"$S(f_\mu^2)$, $\mu = 3.2$")]:
-        c.view(-0.08, 1.15, SY * YMIN - 0.08, 0.16)
-        c.axes(0, 1, SY * YMIN, 0, xlabel="x", ylabel="", xticks=[0.5, 1], xticklabels=[r"\frac{1}{2}", "1"],
+        c.view(-0.08, 1.15, SY * YMIN - 0.08, 0.24)
+        c.axes(0, 1, SY * YMIN, 0, xlabel="x", ylabel="", xticks=[0.5, 1], xticklabels=["", "1"],
                yticks=[SY * -1, SY * -2, SY * -3, SY * -4], yticklabels=["-10", "-10^2", "-10^3", "-10^4"],
                zero="", over=0.12)
         c.label((0, 0), "-1", pos="left", gap=4)
+        c.label((0.5, 0), r"\frac{1}{2}", pos="above", size="footnotesize", gap=2.6)     # below is the dashed line
         ends = [0.0] + cuts + [1.0]
         for lo, hi in zip(ends, ends[1:]):
             c.curve(piece(g, lo + 1e-4, hi - 1e-4))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.55pt" height="165.17pt" viewBox="0 0 299.55 165.17">
 <!-- figure a4-irrt-count from figs/A4/a4-irrt-count.py, function count; fig:irrt-count -->
-<metadata id="m3-figure">{"name": "a4-irrt-count", "source": "figs/A4/a4-irrt-count.py", "function": "count", "labels": ["fig:irrt-count"], "sha256": "3d932cd9a9bbdc1cecfd01e3f3da7902a44812f6376e5ea44d6bfe1c4b24ce7a", "alt": "A chart with n from 1 to 12 across and a logarithmic scale up, from 1 to 1000. Dots mark N_2(n): 2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335. A curve shows 2^n/n. The dots for n = 1 to 4 lie a little off the curve; from n = 5 on they lie close to it."}</metadata>
+<metadata id="m3-figure">{"name": "a4-irrt-count", "source": "figs/A4/a4-irrt-count.py", "function": "count", "labels": ["fig:irrt-count"], "sha256": "254dac187c42acb1d6ac369612b7358688c56378842d2472c0fe3767de3389f7", "alt": "A chart with n from 1 to 12 across and a logarithmic scale up, from 1 to 1000. Dots mark N_2(n): 2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335. A curve shows 2^n/n. The dots for n = 2, 3 and 4 lie a little below the curve; the others lie on it or close to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

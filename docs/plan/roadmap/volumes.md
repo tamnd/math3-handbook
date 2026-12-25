@@ -200,7 +200,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D16](D-discrete.md#d16-pseudorandomness) | Pseudorandomness | D5, D14 | 400 |
 | [P5](P-probability.md#p5-information-theory) | Information Theory | P1, N3 | 475 |
 | [P6](P-probability.md#p6-stochastic-calculus) | Stochastic Calculus | P4, N7 | 450 |
-| [P7](P-probability.md#p7-mathematical-statistics) | Mathematical Statistics | P2, P3 | 450 |
+| [P7](P-probability.md#p7-mathematical-statistics) | Mathematical Statistics | P2, P8 | 450 |
 | [P8](P-probability.md#p8-high-dimensional-probability) | High-Dimensional Probability | P3, N7 | 400 |
 | [C7](C-computation.md#c7-combinatorial-optimization) | Combinatorial Optimization | C4, D3, D12 | 450 |
 | [C10](C-computation.md#c10-numerical-pde) | Numerical PDE | N11, C3 | 450 |
@@ -317,7 +317,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [P12](P-probability.md#p12-schramm-loewner-evolution-and-liouville-quantum-gravity) | Schramm-Loewner Evolution and Liouville Quantum Gravity | P6, P10 | 400 |
 | [P13](P-probability.md#p13-interacting-particles-and-kpz-universality) | Interacting Particles and KPZ Universality | P4, P9 | 400 |
 | [P14](P-probability.md#p14-mixing-times) | Mixing Times | P4, D3 | 350 |
-| [P15](P-probability.md#p15-high-dimensional-statistics) | High-Dimensional Statistics | P7, P8 | 450 |
+| [P15](P-probability.md#p15-high-dimensional-statistics) | High-Dimensional Statistics | P7 | 450 |
 | [P16](P-probability.md#p16-causal-inference) | Causal Inference | P7 | 400 |
 | [P17](P-probability.md#p17-bayesian-nonparametrics) | Bayesian Nonparametrics | P4, P7 | 400 |
 | [P18](P-probability.md#p18-distribution-free-inference) | Distribution-Free Inference | P7 | 350 |

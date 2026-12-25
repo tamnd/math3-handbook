@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.77pt" height="240.74pt" viewBox="0 0 240.77 240.74">
 <!-- figure a5-rcc-polygons from figs/A5/a5-rcc-polygons.py, function grid; fig:rcc-polygons -->
-<metadata id="m3-figure">{"name": "a5-rcc-polygons", "source": "figs/A5/a5-rcc-polygons.py", "function": "grid", "labels": ["fig:rcc-polygons"], "sha256": "cc46520fbf560cc51833703aa5aca8c7afc455ca7911c6a7d3c007cb48c99a3c", "alt": "A grid of ten rows of ten squares numbered 3 to 100 in reading order, starting with 3 in the top row. The 24 squares with constructible n are shaded: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85 and 96."}</metadata>
+<metadata id="m3-figure">{"name": "a5-rcc-polygons", "source": "figs/A5/a5-rcc-polygons.py", "function": "grid", "labels": ["fig:rcc-polygons"], "sha256": "392e0bb0321824156998ef2d976b3714beb4ad038f713da7597fc4268e212afe", "alt": "A grid of squares numbered 3 to 100 in reading order, in ten rows of ten, of which the top row has only the last eight. The 24 squares with constructible n are shaded: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85 and 96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

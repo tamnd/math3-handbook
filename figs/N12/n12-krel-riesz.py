@@ -26,8 +26,8 @@ assert np.allclose(P, np.diag([1, 0, 0, 0, 0, 0]), atol=1e-12)
 
 ALT = ("Two panels. Left: the complex plane with a dot at -1, a thick segment from 1 to 3 on the real axis, and a "
        "circle of radius 1/2 around -1 that meets no other point of the spectrum. Right: six eigenvalue curves "
-       "against beta from 0 to 1; all rise slowly, the lowest from -1 to about -0.1. A shaded band from -1.5 to "
-       "-0.5 holds only the lowest curve up to the dashed line beta = 1/2.")
+       "against beta from 0 to 1; all rise slowly, the lowest from -1 to about -0.87. A shaded band from -1.5 to "
+       "-0.5 runs over the whole width and holds only the lowest curve; a dashed vertical line marks beta = 1/2.")
 
 
 @figure("n12-krel-riesz", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

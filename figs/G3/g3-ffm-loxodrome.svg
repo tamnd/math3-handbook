@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.62pt" height="176.43pt" viewBox="0 0 356.62 176.43">
 <!-- figure g3-ffm-loxodrome from figs/G3/g3-ffm-loxodrome.py, function loxodrome; fig:ffm-loxodrome -->
-<metadata id="m3-figure">{"name": "g3-ffm-loxodrome", "source": "figs/G3/g3-ffm-loxodrome.py", "function": "loxodrome", "labels": ["fig:ffm-loxodrome"], "sha256": "2308cbc6959c93a55945bbda217d00c1ae75465cfcfe64898e247915e805eb8b", "alt": "Two panels. Left: a sphere with meridians and a curve that spirals around it from the south pole to the north pole, crossing each meridian at the same steep angle and winding ever more tightly near the poles. Right: the northern half seen from above, a spiral that winds inward toward the pole at the centre of a circle."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ffm-loxodrome", "source": "figs/G3/g3-ffm-loxodrome.py", "function": "loxodrome", "labels": ["fig:ffm-loxodrome"], "sha256": "44f973eab2fdb8363b6a710ee295def5c4b21e5ee8f6456634d121422f1f4423", "alt": "Two panels. Left: a sphere with meridians and a curve that spirals around it from the south pole to the north pole, crossing each meridian at the same angle of 75 degrees and winding ever more tightly near the poles. Right: the northern half seen from above, a spiral that winds inward toward the pole at the centre of a circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -50,9 +50,9 @@ def piece(n=30):
 P = grid(lambda u, v: torus(u, v, 2.0, 0.75), 0, 2 * math.pi, 0, 2 * math.pi, 48, 20)
 UC = [(i + 0.5) * 2 * math.pi / 48 for i in range(48)]
 VC = [(j + 0.5) * 2 * math.pi / 20 for j in range(20)]
-ALT = ("Four panels. A disc with a shaded piece at its right edge. An arrow to a half-plane, where the piece becomes "
-       "a shaded rectangle resting on the boundary line. A solid torus with a shaded patch on its surface. A box "
-       "resting on the floor of a half-space, the image of a chart of the solid torus.")
+ALT = ("Four panels. A disc with a shaded piece at its right edge. A half-plane, where the piece becomes a shaded "
+       "rectangle resting on the boundary line. A solid torus with a shaded patch on its surface. A box resting on "
+       "the floor of a half-space, the image of a chart of the solid torus.")
 
 
 @figure("g4-smf-boundary", size=(FULL, 1.6), panels=4, view=(-55, 25), share=False, ratios=(1, 1.1, 1.5, 1.1), alt=ALT)

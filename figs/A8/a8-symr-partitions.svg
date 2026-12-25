@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.08pt" height="141.89pt" viewBox="0 0 372.08 141.89">
 <!-- figure a8-symr-partitions from figs/A8/a8-symr-partitions.py, function plot; fig:symr-partitions -->
-<metadata id="m3-figure">{"name": "a8-symr-partitions", "source": "figs/A8/a8-symr-partitions.py", "function": "plot", "labels": ["fig:symr-partitions"], "sha256": "137053f09843cc382d84275f3b859dcc5fb925dd0fabda0310db98d0ebe87310", "alt": "A plot of log p(n) against n for n from 1 to 30, with the vertical axis marked 1, 10, 100, 1000 and 10000. The points rise from p(1) = 1 along a curve that bends slightly downward, to p(30) = 5604. The points p(10) = 42 and p(30) = 5604 are labeled."}</metadata>
+<metadata id="m3-figure">{"name": "a8-symr-partitions", "source": "figs/A8/a8-symr-partitions.py", "function": "plot", "labels": ["fig:symr-partitions"], "sha256": "6853c6ed44b98fa81b13fef696fb7d410c4075ce7562976774a3126237d19837", "alt": "A plot of p(n) against n for n from 1 to 30, with a logarithmic vertical axis marked 1, 10, 100, 1000 and 10000. The points rise from p(1) = 1 along a curve that bends slightly downward, to p(30) = 5604. The points p(10) = 42 and p(30) = 5604 are labeled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

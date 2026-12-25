@@ -44,11 +44,11 @@ def flat(u, v):
     return np.array([u, v, 0.0])
 
 
-ALT = ("Two panels. Left: a circle, the section of the sphere through the north pole N, above a horizontal line, the "
-       "plane. Lines from N through two points of the circle, one below the centre and one above, meet the plane at "
-       "their images, the first inside the circle and the second outside. Right: a sphere standing on a square piece "
-       "of the plane through its equator. A circle on the sphere through N goes to a straight line in the plane, and "
-       "a circle that misses N goes to a circle in the plane.")
+ALT = ("Two panels. Left: a circle, the section of the sphere through the north pole N, and a horizontal line "
+       "through its centre, the plane. Lines from N through two points of the circle, one below the centre and one "
+       "above, meet the plane at their images, the first inside the circle and the second outside. Right: a sphere "
+       "standing on a square piece of the plane through its equator. A circle on the sphere through N goes to a "
+       "straight line in the plane, and a circle that misses N goes to a circle in the plane.")
 
 
 @figure("g2-sph-stereographic", size=(FULL, 2.4), panels=2, share=False, alt=ALT)

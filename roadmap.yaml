@@ -2185,9 +2185,9 @@ volumes:
     shelf: P
     level: graduate
     budget: 450
-    prerequisites: [P2, P3]
+    prerequisites: [P2, P8]
     msc: ["62F", "62C", "62G", "62E"]
-    status: planned
+    status: writing
   - code: P8
     title: High-Dimensional Probability
     slug: high-dimensional-probability
@@ -2257,7 +2257,7 @@ volumes:
     shelf: P
     level: research
     budget: 450
-    prerequisites: [P7, P8]
+    prerequisites: [P7]
     msc: ["62H", "62J", "62C"]
     status: planned
   - code: P16

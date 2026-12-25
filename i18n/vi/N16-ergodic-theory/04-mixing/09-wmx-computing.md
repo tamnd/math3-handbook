@@ -1,7 +1,7 @@
 ---
 title: "Tính các tương quan"
 source: content/N16-ergodic-theory/04-mixing/09-wmx-computing.md
-source_hash: "860f2167"
+source_hash: "8d5b2f3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Cho $n \ge 1$ và chọn một tháp $k$ với $h_k \ge n$. Cho $x$ nằm trong 
 ::: algorithm alg:wmx-correlation (Các tương quan, chính xác và bằng mẫu)
 Đầu vào: một thời điểm $n \ge 1$. Để lấy mẫu, còn cần một ánh xạ $T$ tính được chính xác trên một tập hữu hạn các điểm, một tập $A$, một số $N$ và các số ngẫu nhiên.
 
-1. Chính xác, cho phép biến đổi Chacon: xây dựng các từ $B_0, B_1, \dots$ và dừng ở từ $B_k$ đầu tiên có độ dài $h_k \ge n$.
+1. Chính xác, cho phép biến đổi Chacon: xây dựng các từ $B_0, B_1, \dots$ và dừng ở từ $B_k$ đầu tiên có độ dài $h_k \ge n$. Đặt $p = 0$.
 2. Với mỗi $i$ có $B_k(i) = 0$ xét chỗ $i + n$. Nếu chỗ này nằm bên trong $B_k$ và có ký hiệu $0$, cộng $2$ vào $p$. Nếu nó nằm bên ngoài, cộng $1$ cho mỗi ký hiệu $0$ ở các chỗ $i + n - h_k$ và $i + n - h_k - 1$ của $B_k$; chỗ $-1$ được tính là một tầng đệm.
 3. Xuất ra phân số $p / 3^{k+1}$.
 4. Lấy mẫu, cho hệ bất kỳ: chọn $N$ điểm ngẫu nhiên $x$ và xuất ra tỉ lệ $\hat p$ của các điểm có $x \in A$ và $T^n x \in A$, cùng với sai số chuẩn $\sqrt{\hat p (1 - \hat p) / N}$.

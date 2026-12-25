@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.46pt" height="182.43pt" viewBox="0 0 271.46 182.43">
 <!-- figure a1-row-op-pencil from figs/A1/a1-row-op-pencil.py; fig:row-op-pencil -->
-<metadata id="m3-figure">{"name": "a1-row-op-pencil", "source": "figs/A1/a1-row-op-pencil.py", "function": "", "labels": ["fig:row-op-pencil"], "sha256": "4f1b947f5fb16c533ff5a064c6a62a99da691ec247f9f16998bd8f543ea6d6d0"}</metadata>
+<metadata id="m3-figure">{"name": "a1-row-op-pencil", "source": "figs/A1/a1-row-op-pencil.py", "function": "", "labels": ["fig:row-op-pencil"], "sha256": "4f1b947f5fb16c533ff5a064c6a62a99da691ec247f9f16998bd8f543ea6d6d0", "alt": "Three lines through the point (3, 1): the rising line R1, x - 2y = 1; the falling dashed line R2, 3x + 2y = 11; and the horizontal line R2 - 3R1, 8y = 8, which replaces R2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

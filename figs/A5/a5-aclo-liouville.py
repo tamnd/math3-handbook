@@ -25,9 +25,9 @@ assert [round(y) for _, y in PTS] == [2, 6, 24, 120]
 GAP = {(n, d): math.factorial(n + 1) - d * math.factorial(n) for n in range(1, 5) for d in (2, 3, 4)}
 assert GAP[(3, 2)] == 12 and GAP[(3, 4)] == 0 and GAP[(4, 4)] == 24 and GAP[(4, 2)] == 72
 
-ALT = ("Axes with log10 q from 0 to 26 across and minus log10 of the error from 0 to 125 up. Three lines through the "
-       "origin with slopes 2, 3 and 4 are drawn in grey. Four points mark the partial sums: (1, 2), (2, 6), (6, 24) "
-       "and (24, 120). The last point lies far above all three lines, which reach only 48, 72 and 96 at 24.")
+ALT = ("Axes with log10 q from 0 to 26 across and minus log10 of the error from 0 to 125 up. Three dashed lines "
+       "through the origin have slopes 2, 3 and 4. Four points mark the partial sums: (1, 2), (2, 6), (6, 24) and "
+       "(24, 120). The last point lies far above all three lines, which reach only 48, 72 and 96 at 24.")
 
 
 @figure("a5-aclo-liouville", size=(4.6, 2.7), aspect="auto", alt=ALT)

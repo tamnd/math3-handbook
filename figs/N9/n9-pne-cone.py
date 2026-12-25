@@ -46,8 +46,8 @@ assert all(slices(j / 50) <= fixed(j / 50) + 1e-12 for j in range(51))
 
 ALT = ("Two panels. Left: a shaded triangle with the base from -1 to 1 and the tip at (0, 1), with three horizontal "
        "slices and arrows that point outward through the two sloping sides. Right: two curves that start at 1. The "
-       "energy in the slices falls to one half near t = 0.5 and to 0 at t = 1. The energy in the fixed interval "
-       "stays near 1 longer and ends at one half.")
+       "energy in the slices falls to one half near t = 0.5 and is almost 0 from t = 0.8 on. The energy in the fixed "
+       "interval stays near 1 longer and ends at one half.")
 
 
 @figure("n9-pne-cone", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

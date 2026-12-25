@@ -38,7 +38,7 @@ ALT = ("Three rows of dots rising from left to right over n from 1 to 16, on a l
 
 @figure("n10-symb-growth", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def growth(c):
-    c.view(-1.5, 19.5, -0.45, 5.3)
+    c.view(-1.5, 19.5, -0.45, 5.75)
     c.axes(0, 17, 0, 5, xlabel="n", ylabel="W_n", xticks=[4, 8, 12, 16], yticks=[1, 2, 3, 4, 5],
            yticklabels=["10", "10^2", "10^3", "10^4", "10^5"], zero="1", over=0.5)
     for a, col, name in CASES:

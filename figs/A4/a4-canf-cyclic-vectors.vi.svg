@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.15pt" height="190.89pt" viewBox="0 0 347.15 190.89">
 <!-- figure a4-canf-cyclic-vectors from figs/A4/a4-canf-cyclic-vectors.py, function cyclic_vectors; fig:canf-cyclic-vectors -->
-<metadata id="m3-figure">{"name": "a4-canf-cyclic-vectors", "source": "figs/A4/a4-canf-cyclic-vectors.py", "function": "cyclic_vectors", "labels": ["fig:canf-cyclic-vectors"], "sha256": "43c15e03dd41118f799040538e2262b023aea5d8491d65432f592d2c6d5864a8", "alt": "Two panels in perspective. Left: a light plane through the origin, the plane y = z, with three arrows u, A u and A squared u from the origin, all in the plane. Right: three arrows v, A v and A squared v from the origin, with dashed lines from their tips down to a light horizontal plane; they point in three independent directions."}</metadata>
+<metadata id="m3-figure">{"name": "a4-canf-cyclic-vectors", "source": "figs/A4/a4-canf-cyclic-vectors.py", "function": "cyclic_vectors", "labels": ["fig:canf-cyclic-vectors"], "sha256": "a85150468c7ab6ed1cacc19c37c8cd5b6bd274bf2e6d8eb1d983fb87013c94b2", "alt": "Two panels in perspective. Left: a light plane through the origin, the plane y = z, with three arrows u, A u and A squared u from the origin, all in the plane. Right: three arrows v, A v and A squared v from the origin, with dashed lines from the tips of A v and A squared v to a light horizontal plane; they point in three independent directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

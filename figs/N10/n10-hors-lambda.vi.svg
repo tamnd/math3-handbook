@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="112.56pt" viewBox="0 0 302.5 112.56">
 <!-- figure n10-hors-lambda from figs/N10/n10-hors-lambda.py, function lam; fig:hors-lambda -->
-<metadata id="m3-figure">{"name": "n10-hors-lambda", "source": "figs/N10/n10-hors-lambda.py", "function": "lam", "labels": ["fig:hors-lambda"], "sha256": "986d28d94ad66050e0cac22e2604e8d416c3113eb5b5db81d0fc3918890c32ea", "alt": "A horizontal axis in ink and a vertical axis in grey crossing at a saddle point. A short segment Delta falls steeply across the vertical axis at height one; its images under the map, labelled f(Delta), f^2(Delta) and so on, are longer and flatter, cross the vertical axis at heights one half, one quarter, one eighth, and lie closer and closer to the horizontal axis."}</metadata>
+<metadata id="m3-figure">{"name": "n10-hors-lambda", "source": "figs/N10/n10-hors-lambda.py", "function": "lam", "labels": ["fig:hors-lambda"], "sha256": "375da42d323103a206beff9516dcaab5530d948ca47052a6a934c8b3da41d955", "alt": "A horizontal axis in ink and a vertical axis in grey crossing at a saddle point. A short segment Delta falls steeply across the vertical axis at height one; its images under the map, labelled f(Delta), f^2(Delta) and so on, are longer and flatter, cross the vertical axis at heights one half, one quarter, one eighth, and lie closer and closer to the horizontal axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -71,14 +71,14 @@
 <use xlink:href="#glyph-0-1" x="176.028" y="69.859"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="204.236" y="83.319"/>
+<use xlink:href="#glyph-0-2" x="203.615" y="76.236"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="208.905" y="83.319"/>
+<use xlink:href="#glyph-0-3" x="208.283" y="76.236"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="211.739" y="83.319"/>
-<use xlink:href="#glyph-0-4" x="216.788" y="83.319"/>
+<use xlink:href="#glyph-0-1" x="211.118" y="76.236"/>
+<use xlink:href="#glyph-0-4" x="216.167" y="76.236"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="260.652" y="90.785"/>

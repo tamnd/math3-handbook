@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="132.79pt" viewBox="0 0 377.62 132.79">
 <!-- figure a9-ssla-hom-trick from figs/A9/a9-ssla-hom-trick.py, function hom_trick; fig:ssla-hom-trick -->
-<metadata id="m3-figure">{"name": "a9-ssla-hom-trick", "source": "figs/A9/a9-ssla-hom-trick.py", "function": "hom_trick", "labels": ["fig:ssla-hom-trick"], "sha256": "70a717c15bad264b47ad420f1a059c12471b756361989b102626044b9cc52e26", "alt": "On the left two horizontal levels inside a frame named script V. The lower level, a = 0, is shaded and named script W. The upper level is a = 1. An oblique line C psi through 0 meets the upper level at the point psi. An arrow leads to the right picture: a box V split into W and ker psi, with psi equal to the identity on W and 0 on ker psi."}</metadata>
+<metadata id="m3-figure">{"name": "a9-ssla-hom-trick", "source": "figs/A9/a9-ssla-hom-trick.py", "function": "hom_trick", "labels": ["fig:ssla-hom-trick"], "sha256": "d3e37837e7f759df801affff044c64800d0d25c3f6557657be32f3c1952ae980", "alt": "On the left two horizontal levels inside a frame named script V. The lower level, a = 0, is a thick colored line named script W. The upper level is a = 1. An oblique line C psi through 0 meets the upper level at the point psi. An arrow leads to the right picture: a box V split into W and ker psi, with psi equal to the identity on W and 0 on ker psi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.4pt" height="169.27pt" viewBox="0 0 254.4 169.27">
 <!-- figure n10-jul-circle from figs/N10/n10-jul-circle.py, function circle; no label -->
-<metadata id="m3-figure">{"name": "n10-jul-circle", "source": "figs/N10/n10-jul-circle.py", "function": "circle", "labels": [], "sha256": "0c671ebab44fcef479b34e912da54623c3f26080fe5fcf4ec6816024c64c68cd", "alt": "The unit circle in accent. A dotted path starts just inside the circle and winds into the origin in shrinking triangles; another starts just outside on the right and runs off upwards. An accent triangle joins three points of the circle."}</metadata>
+<metadata id="m3-figure">{"name": "n10-jul-circle", "source": "figs/N10/n10-jul-circle.py", "function": "circle", "labels": [], "sha256": "fbe35ef6818b5abd44c29bd328ae2336ff0c90ca8b4675dee736954d86090f7c", "alt": "The unit circle in accent. A path of dots joined by straight lines starts just inside the circle on the left and jumps in ever shorter distances from the origin until it ends there; another starts just outside on the right and runs off upwards. An accent triangle joins three points of the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,11 +77,11 @@
 <use xlink:href="#glyph-0-2" x="73.204" y="26.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="24.28" y="111.706"/>
-<use xlink:href="#glyph-0-1" x="27.971" y="111.706"/>
-<use xlink:href="#glyph-0-2" x="32.137" y="111.706"/>
+<use xlink:href="#glyph-0-4" x="24.28" y="125.599"/>
+<use xlink:href="#glyph-0-1" x="27.971" y="125.599"/>
+<use xlink:href="#glyph-0-2" x="32.137" y="125.599"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="85.445" y="99.772"/>
+<use xlink:href="#glyph-1-0" x="97.598" y="86.235"/>
 </g>
 </svg>
