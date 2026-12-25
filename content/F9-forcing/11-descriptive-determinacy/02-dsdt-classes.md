@@ -77,7 +77,7 @@ In many books an analytic set is a continuous image of a Polish space. This is t
 
 ## Codes that a machine can write
 
-For questions about models of set theory we must know which *parameter* a definition uses. A **tree** on a set $Z$ is a set of finite sequences of elements of $Z$ that contains each initial segment of each of its members. A *branch* of a tree $T$ is an infinite sequence $z$ with $z \restriction n \in T$ for all $n$, and $[T]$ is the set of the branches. We write a finite sequence of pairs as a pair $(s, t)$ of sequences of the same length. So for a tree $T$ on $\omega \times \omega$
+For questions about models of set theory we must know which *parameter* a definition uses. A *tree* on a set $Z$ is a set of finite sequences of elements of $Z$ that contains each initial segment of each of its members. A *branch* of a tree $T$ is an infinite sequence $z$ with $z \restriction n \in T$ for all $n$, and $[T]$ is the set of the branches. We write a finite sequence of pairs as a pair $(s, t)$ of sequences of the same length. So for a tree $T$ on $\omega \times \omega$
 
 $$ [T] = \{(x, y) \in \mathcal{N}^2 : (x \restriction n, y \restriction n) \in T \text{ for all } n\} . $$ {#eq:dsdt-branches}
 

@@ -10,7 +10,7 @@ Stanisław Mazur invented the game of Section 11.8 before the Second World War, 
 
 ## Where it goes
 
-The volume F11 studies the Borel and the projective sets, and the volume F16 studies the large cardinals of Section 11.9. The absoluteness of Section 11.5 is a tool in each part of set theory that uses forcing.
+The volume F17 studies the definable sets of reals, and the volume F16 studies the large cardinals of Section 11.9. The absoluteness of Section 11.5 is a tool in each part of set theory that uses forcing.
 
 ## Other books
 
