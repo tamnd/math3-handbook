@@ -34,8 +34,10 @@ def strip(c):
     half = [(math.cos(math.radians(t)), math.sin(math.radians(t))) for t in range(-90, 91, 3)]
     c.region(half, color="series2", k=0.75)
     c.path(half, color="series2", width=1.0)
-    c.axes(-2.4, 3.3, -H, H, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z", xticks=[1, 2],
+    c.axes(-2.4, 3.3, -H, H, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z", xticks=[],
            yticks=[], over=0.2, zero="")
+    for a in (1, 2):
+        c.label((a, 0), str(a), pos="below right", size="footnotesize", gap=3)
     c.points([(0, 0), (-1, 0), (-2, 0)], color="ink", r=2.0)
     for a in (0, -1, -2):
         c.label((a, 0), str(a), pos="below left", size="footnotesize", gap=3)

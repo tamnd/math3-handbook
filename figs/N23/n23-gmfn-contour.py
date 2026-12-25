@@ -56,7 +56,7 @@ def contour(c):
     for u in (-0.95, 0.85):
         c.path(xy([parabola(u), parabola(u + 0.1)]), color="series2", width=1.0, arrow="->")
     c.segment((0, 0), (math.cos(0.9), math.sin(0.9)), color="muted", width=0.7)
-    c.label((0.45 * math.cos(0.9), 0.45 * math.sin(0.9)), "r", pos="above left", size="scriptsize", gap=1.5)
+    c.label((0.45 * math.cos(0.9), 0.45 * math.sin(0.9)), "r", pos="below right", size="scriptsize", gap=1.5)
     c.arc((0, 0), 2.1, math.degrees(A), 180, color="muted", width=0.7)
     c.label((-2.1 * math.cos(DELTA / 2), 2.1 * math.sin(DELTA / 2)), r"\delta", pos="left", size="scriptsize", gap=2)
     c.label(xy([cmath.rect(3.0, -A)])[0], r"H_{r,\delta}", pos="below", size="footnotesize", color="series1", gap=4)

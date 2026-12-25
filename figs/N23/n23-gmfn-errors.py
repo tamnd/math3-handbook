@@ -28,7 +28,8 @@ def tail(k, c):
     """The sum of j^(-k) over j >= c: a direct sum and the first terms of the formula of Euler and Maclaurin."""
     j = c + 60
     s = math.fsum(i ** -k for i in range(c, j))
-    return s + j ** (1.0 - k) / (k - 1) + 0.5 * j ** -k + k / 12 * j ** (-k - 1.0)
+    s += j ** (1.0 - k) / (k - 1) + 0.5 * j ** -k + k / 12 * j ** (-k - 1.0)
+    return s - k * (k + 1) * (k + 2) / 720 * j ** (-k - 3.0)
 
 
 def shift(n):

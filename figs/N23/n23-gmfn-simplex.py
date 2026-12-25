@@ -39,4 +39,4 @@ def simplex(c):
     c.label(E3, "1", pos="above right", size="footnotesize", gap=3)
     c.label(O, "0", pos="below", size="footnotesize", gap=3)
     c.label((0, 0, Y), "y", pos="above left", size="footnotesize", gap=3)
-    c.label(((1 - Y) / 2, 0, Y), "1 - y", pos="below left", size="scriptsize", color="series2", gap=2)
+    c.label((0, (1 - Y) * 0.45, Y), "1 - y", pos="above", size="scriptsize", color="series2", gap=3)

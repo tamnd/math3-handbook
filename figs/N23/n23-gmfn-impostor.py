@@ -54,7 +54,7 @@ def impostor(left, right):
     left.label((3.55, math.gamma(3.55)), r"\Gamma", pos="above left", size="scriptsize", color="series1", gap=4)
     left.label((4.25, g(4.25)), "G", pos="above left", size="scriptsize", color="series2", gap=4)
     left.caption = r"$\Gamma(x)$ and $G(x)$"
-    right.axes(0, 5.1, -0.6, 3.3, ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[1, 2, 3], over=0.25, zero="")
+    right.axes(0, 5.3, -0.6, 3.3, ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[1, 2, 3], over=0.35, zero="")
     right.function(math.lgamma, 0.2, 5, n=300, color="series1", width=1.2)
     right.function(lng, 0.2, 5, n=300, color="series2", width=1.0, dash="dashed")
     right.label((4.2, math.lgamma(4.2)), r"\ln \Gamma", pos="below right", size="scriptsize", color="series1", gap=4)
