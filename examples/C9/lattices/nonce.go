@@ -97,6 +97,8 @@ func (c Curve) NonceLattice(sigs []Signature, K int64) (basis [][]int64, M int64
 	return append(basis, rowT, rowU), M
 }
 
+// endregion
+
 // NonceAttack reduces the lattice with LLL and looks for a row that ends
 // with M or -M. Its second last entry, plus c, is a candidate for the
 // secret d, which the public key Q = dG confirms. It returns 0 on failure.
@@ -119,8 +121,6 @@ func (c Curve) NonceAttack(sigs []Signature, K int64, Q Point) int64 {
 	}
 	return 0
 }
-
-// endregion
 
 // NonceTrial draws a secret d and m signatures with nonces 1 <= k < K, runs
 // the attack and reports whether it finds d.
