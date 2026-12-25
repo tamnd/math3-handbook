@@ -2,7 +2,7 @@
 title: An explicit family
 ---
 
-Most regular graphs of a fixed degree $d \geq 3$ are expanders, but a proof of this kind names no graph. An algorithm needs a graph whose neighbours it can compute. G. A. Margulis gave the first explicit family in 1973 [@margulis1973]. O. Gabber and Z. Galil gave graphs of this kind with an explicit constant [@gabbergalil1981].
+An algorithm needs a graph whose neighbours it can compute. G. A. Margulis gave the first explicit family in 1973 [@margulis1973]. O. Gabber and Z. Galil gave graphs of this kind with an explicit constant [@gabbergalil1981].
 
 ::: definition def:bppr-gabber-galil (The Gabber-Galil graph) {lean="none: Mathlib has no explicit family of expanders"}
 Let $n \geq 1$. The [[gabber-galil-expander|**Gabber-Galil graph**]] $G_n$ has the $n^2$ pairs $(x, y)$ of integers modulo $n$ as vertices. The eight edges at $(x, y)$ go to
@@ -116,8 +116,6 @@ The derivative of the right side is $- \bigl( \sqrt 2 + \frac45 \bigr) \sin \alp
 All these numbers are less than $\frac{5}{\sqrt 2} = 3.5355\ldots$.
 :::
 
-The proof has no condition on $n$. It covers even $n$, where $|a| = \frac n2$ can occur, and small $n$, where neighbours coincide.
-
 ## The true values
 
 The bound is not sharp for small $n$. The program multiplies a random vector with the sum $0$ again and again by the matrix. The part of the eigenvector with the largest $|\mu|$ wins. The table and @fig:bppr-eigenvalues show the results.
@@ -164,9 +162,7 @@ func OtherEigenvalue(n, steps int, rng *rand.Rand) float64 {
 The number $\lambda(G_n)$ for $n = 2, \dots, 40$. The upper line is the degree $8$, the dashed line is the bound $5 \sqrt 2$ of the theorem, and the dotted line is $2 \sqrt 7$, a lower limit for large $8$-regular graphs.
 :::
 
-The values grow slowly with $n$. For a fixed degree they cannot come near $0$: $\lambda(G) \geq 2 \sqrt{d - 1} \, (1 - o(1))$ as the number of vertices grows (@exr:bppr-lower-bound). For $d = 8$ this is $5.29$. Graphs with $\lambda(G) \leq 2 \sqrt{d - 1}$ for all eigenvalues other than $\pm d$ are called Ramanujan graphs. A. Lubotzky, R. Phillips and P. Sarnak built such families for some degrees [@lubotzky1988].
-
-A smaller ratio $\lambda / d$ is easy to get at the price of a larger degree. Let $G^k$ have the matrix $A^k$, so that its edges are the walks of length $k$ in $G$. Then $G^k$ is $d^k$-regular, and its spectral expansion is $(\lambda / d)^k$.
+The values grow slowly with $n$. For a fixed degree they cannot come near $0$: $\lambda(G) \geq 2 \sqrt{d - 1} \, (1 - o(1))$ as the number of vertices grows (@exr:bppr-lower-bound). For $d = 8$ this is $5.29$. Graphs in which $|\mu| \leq 2 \sqrt{d - 1}$ for each eigenvalue $\mu$ other than $\pm d$ are called Ramanujan graphs. A. Lubotzky, R. Phillips and P. Sarnak built such families for some degrees [@lubotzky1988].
 
 ::: check chk:bppr-gabber-galil
 1. Which are the eight neighbours of $(1, 1)$ in $G_3$?

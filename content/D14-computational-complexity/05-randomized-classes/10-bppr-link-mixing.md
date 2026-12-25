@@ -20,7 +20,7 @@ As in the proof of @lem:bppr-converge, the law after $t$ steps from $u$ is $\fra
 
 For the row of $30$ rooms we have $d = 4$ and $\sigma = \frac12 \bigl( 1 + \cos \frac{\pi}{30} \bigr) = 0.99726$. With $\varepsilon = \frac14$ the first bound is $8618$ steps. The second bound, with the true gap, is $874$ steps. The powers of the matrix give the true value $341$.
 
-In an expander graph with $n$ vertices the mixing time is $O(\log n)$. P4 compares both sides: there $t_{\mathrm{mix}}$ also has a lower bound by the gap (@thm:mixt-spectral-bounds).
+In an expander graph with $n$ vertices the mixing time is $O(\log n)$. For a lower bound by the gap see @thm:mixt-spectral-bounds.
 
 ::: check chk:bppr-link-mixing
 1. The graph $G$ has two vertices, one edge between them, and one loop at each. What is $t_{\mathrm{mix}}(\frac14)$?

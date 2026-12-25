@@ -2,7 +2,7 @@
 title: A random walk in little memory
 ---
 
-Is there a way from $s$ to $t$ in a graph? For directed graphs this problem is $\mathrm{NL}$-complete (@thm:spcx-path-nl-complete), and no machine is known that solves it with $O(\log n)$ cells. In an undirected graph each step can be taken back, and no walk gets stuck. Then a walk that chooses its steps with coins comes to every vertex that it can reach. The question is how long it takes.
+Is there a way from $s$ to $t$ in a graph? For directed graphs this problem is $\mathrm{NL}$-complete (@thm:spcx-path-nl-complete), and on 25 December 2026 no machine was known that solves it with $O(\log n)$ cells. In an undirected graph each step can be taken back, and no walk gets stuck. Then a walk that chooses its steps with coins comes to every vertex that it can reach. The question is how long it takes.
 
 ## The walk and its matrix
 
@@ -49,7 +49,7 @@ Together, $|\mu| \leq d - \frac{1}{n^2}$ for each eigenvalue other than the firs
 :::
 
 ::: example ex:bppr-cycles (Cycles)
-For the cycle with $n$ vertices the walk has $d = 2$, and the second largest eigenvalue is $\lambda_2 = 2 \cos \frac{2 \pi}{n}$. The numbers $2 - \lambda_2$ for $n = 16$, $64$ and $1024$ are $0.1522$, $0.00963$ and $0.0000376$. When $n$ grows by the factor $16$, the gap falls by the factor $256$. So the exponent $2$ of $n$ in the lemma is right, and a walk on a long cycle needs a time of the order $n^2$.
+For the cycle with $n$ vertices the walk has $d = 2$, and the second largest eigenvalue is $\lambda_2 = 2 \cos \frac{2 \pi}{n}$. The numbers $2 - \lambda_2$ for $n = 16$, $64$ and $1024$ are $0.1522$, $0.00963$ and $0.0000376$. When $n$ grows by the factor $16$, the gap falls by the factor $256$. With one loop at each vertex the degree is $3$, the lemma applies, and the difference $3 - \lambda_2$ is the same number. The other eigenvalues are at least $-1$. So the exponent $2$ of $n$ in the lemma is right, and a walk on a long cycle needs a time of the order $n^2$.
 :::
 
 ## The undirected path problem
@@ -69,7 +69,7 @@ $\mathrm{UPATH} \in \mathrm{RL}$.
 The idea: loops make the graph regular, and then the lemmas apply to the part of the graph that the walk can reach. The authors of [@aleliunas1979] bound the time of the walk in another way; our proof uses the gap.
 
 ::: proof
-*The walk.* Let $G$ have the vertices $0, \dots, n - 1$, with $n \geq 2$. Let $D = 2^\tau$ be the power of two with $2n \leq D < 4n$. One step of the walk at $v$ is: choose $j \in \{ 0, \dots, D - 1 \}$ with $\tau$ coins. If $j < n$ and $j$ is a neighbour of $v$, go to $j$. In all other cases stay at $v$.
+*The walk.* Let $G$ have the vertices $0, \dots, n - 1$. For $n = 1$ the machine accepts, since $s = t$. Let $n \geq 2$, and let $D = 2^\tau$ be the power of two with $2n \leq D < 4n$. One step of the walk at $v$ is: choose $j \in \{ 0, \dots, D - 1 \}$ with $\tau$ coins. If $j < n$ and $j$ is a neighbour of $v$, go to $j$. In all other cases stay at $v$.
 
 *The machine.* It first checks that the matrix is symmetric and has zeros on the diagonal. It starts at $v = s$ and does $2n \cdot k$ steps of the walk, where $k = D n^2 \tau$. If it is at $t$ after some step or at the start, it accepts. If this never happens, it rejects.
 
@@ -80,15 +80,13 @@ $$ \frac1m - \Bigl( 1 - \frac{1}{D n^2} \Bigr)^k \geq \frac1n - e^{-\tau} \geq \
 Cut the $2nk$ steps into $2n$ blocks of $k$ steps. In each block, from whatever vertex it starts, the walk misses $t$ at the end with probability at most $1 - \frac{1}{2n}$. It misses $t$ at the end of all blocks with probability at most $\bigl( 1 - \frac{1}{2n} \bigr)^{2n} \leq \frac1e < \frac12$.
 :::
 
-For the row of $30$ rooms of the chapter opening the walk needs about $1000$ steps to spread out, and the machine keeps only two numbers below $30$ and a counter.
-
 Can the coins be removed? For this problem they can.
 
 ::: theorem thm:bppr-reingold (Reingold) {lean="none: stated only; the proof is long"}
 $\mathrm{UPATH} \in \mathrm{L}$.
 :::
 
-We do not prove this. O. Reingold's algorithm [@reingold2008] changes the graph in $O(\log n)$ rounds. Each round makes the gap larger and keeps the degree constant. At the end each component is a graph as in @sec:bppr-expanders. In such a graph all vertices are within a distance of $O(\log n)$, and a machine can try all short paths. The hard part is that all rounds together fit into $O(\log n)$ cells.
+We do not prove this. O. Reingold's algorithm [@reingold2008] changes the graph in $O(\log n)$ rounds until each component is a graph of constant degree as in @sec:bppr-expanders. There all vertices are within a distance of $O(\log n)$, and a machine can try all short paths.
 
 For general machines, let $\mathrm{BPL}$ be the class like $\mathrm{RL}$ with the error of $\mathrm{BPP}$. In a manuscript of 23 September 2026, OpenAI claims that $\mathrm{L} = \mathrm{RL} = \mathrm{BPL}$ [@openai2026am]; on 25 December 2026 this claim had not been refereed. In this book we do not use it.
 

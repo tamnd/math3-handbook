@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.07pt" height="204.84pt" viewBox="0 0 302.07 204.84">
 <!-- figure d14-bppr-classes from figs/D14/d14-bppr-classes.py, function classes; fig:bppr-classes -->
-<metadata id="m3-figure">{"name": "d14-bppr-classes", "source": "figs/D14/d14-bppr-classes.py", "function": "classes", "labels": ["fig:bppr-classes"], "sha256": "ea2678a18cfed70af7af25336ff4aa1d517c68936e0c0e110be77c6dae75830d", "alt": "Ten boxes joined by lines. At the bottom P, above it ZPP. ZPP is joined to RP and coRP, and both of these to BPP. RP is also joined to NP, and coRP to coNP. Each of NP, BPP and coNP is joined to two boxes above, the second level Sigma 2 and Pi 2 at the left and PP at the right. Both are joined to PSPACE at the top. ZPP, RP, coRP, BPP and PP are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d14-bppr-classes", "source": "figs/D14/d14-bppr-classes.py", "function": "classes", "labels": ["fig:bppr-classes"], "sha256": "7780798ff18024d0a5f2f46c76ffbbc58f81885725981d8d4b9fca43eb433709", "alt": "Ten boxes joined by lines. At the bottom P, above it ZPP. ZPP is joined to RP and coRP, and both of these to BPP. RP is also joined to NP, and coRP to coNP. Each of NP, BPP and coNP is joined to two boxes above, the intersection of Sigma 2 and Pi 2 at the left and PP at the right. Both are joined to PSPACE at the top. ZPP, RP, coRP, BPP and PP are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

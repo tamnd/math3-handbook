@@ -24,7 +24,7 @@ Let $m = 4$ and let $S$ have $14$ words, all but $a$ and $b$ (@fig:bppr-shifts).
 A set with only $2$ words covers at most $4 \cdot 2 = 8$ words with four shifts.
 :::
 
-The number of shifts will be $m$, the number of coins. So the error must be smaller than $\frac1m$. The vote of @sec:bppr-amplify makes the error smaller, but it also makes $m$ larger. We need that the error falls faster than $m$ grows. It does: the coins grow by the factor $k$, and the error falls exponentially in $k$.
+There will be $m$ shifts, so the error must be smaller than $\frac1m$. The vote of @sec:bppr-amplify makes $m$ larger by the factor $k$, but the error falls exponentially in $k$.
 
 ::: proof
 *A machine with a small error.* Let $M$ be a machine for $A \in \mathrm{BPP}$ that uses $p = p(n) \geq 1$ coins on inputs of length $n$. Run $M$ for $k = 90p$ times and take the majority. This needs $m = 90 p^2$ coins. As in @thm:bppr-amplification, with the advantage $\frac16$, the error is at most

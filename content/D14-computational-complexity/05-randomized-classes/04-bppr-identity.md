@@ -36,7 +36,7 @@ $\mathrm{PIT} \in \mathrm{coRP}$.
 One round of the test works as follows on a circuit $C$ of size $s$. Choose each variable uniformly from $\{ 0, \dots, 2^{s + 1} - 1 \}$ and an integer $k$ uniformly from $\{ 1, \dots, 2^{2s + 4} \}$. Compute the value of $C$ modulo $k$, and say "not zero" if it is not $0$. If the polynomial of $C$ is not zero, then one round finds this with probability at least $\frac{3}{32 (s + 2)}$, and at least one of $8(s + 2)$ rounds finds it with probability more than $\frac12$.
 :::
 
-The idea: with a good probability the value at the point is not $0$. Then it has at most $s \, 2^s$ prime divisors, but there are more than twice as many primes in the interval of $k$. No test of primality is needed. It is enough that $k$ is often a prime that does not divide the value.
+The idea: with a good probability the value at the point is not $0$. Then it has at most $s \, 2^s$ prime divisors, and $k$ is often a prime that is none of them.
 
 ::: proof
 *The time.* A round has at most $s$ variables, and all numbers have $O(s)$ digits, because we reduce modulo $k$ after each gate. So the $8(s + 2)$ rounds take polynomial time. The sizes of both intervals are powers of two, so coins give the choices exactly.
@@ -102,7 +102,7 @@ func (c Circuit) IsZero(vars int, rng *rand.Rand) bool {
 }
 ```
 
-The theorem is a tool for other problems. If a question can be written as "this polynomial is not zero", and a small circuit computes the polynomial, then a machine with coins answers it. The determinant of a matrix has a circuit of polynomial size, and @exr:bppr-matching uses this for perfect matchings.
+The determinant of a matrix has a circuit of polynomial size, and @exr:bppr-matching uses this for perfect matchings.
 
 Is $\mathrm{PIT}$ in $\mathrm{P}$? This was open on 25 December 2026. A proof would have consequences far from this problem (@sec:bppr-coins).
 

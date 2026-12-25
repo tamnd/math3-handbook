@@ -53,6 +53,8 @@ def mixing(*panels):
                     m = A[v, w]
                     assert m in (1, 2)
                     side = -1 if v[1] == w[1] else 1       # rows bend down, columns bend to the left
+                    if 4 in w and 0 not in w:              # arcs that would cross another arc of their row or column
+                        side = -side
                     bend = 0.0 if long == 1 else 0.05 + 0.12 * long
                     arc(c, v, w, side * bend, color="accent", width=0.8 if m == 1 else 2.2)
         if other is S:

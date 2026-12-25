@@ -118,7 +118,7 @@ because $m + 1 < 2m$. If $x \notin A$, then $N \leq 2^{m - 1}$ and $q' \leq \fra
 :::
 
 ::: solution exr:bppr-promise
-1. *In $\mathrm{prBPP}$.* A machine with coins simulates $M$ on $x$ for at most $t$ steps, as in @cor:tihi-universal, and it takes the coins of $M$ from its own coins. It accepts if $M$ accepts within this time. The probability is the one in the definition of $Y$ and $N$, and the time is polynomial in the length of $\langle M, x, 1^t \rangle$.
+1. *In $\mathrm{prBPP}$.* A machine with coins simulates $M$ on $x$ for at most $t$ steps, and it takes the coins of $M$ from its own coins. It keeps the state, the heads and the visited cells of $M$ as one word. In $t$ steps $M$ visits at most $t$ cells of each tape, so this word has a length polynomial in $|\langle M, x, 1^t \rangle|$. For each step it searches the table of $M$ and writes the word again, in time polynomial in this length. It accepts if $M$ accepts within this time, and it rejects in all other cases. The probability is the one in the definition of $Y$ and $N$, and the time is polynomial in the length of $\langle M, x, 1^t \rangle$.
 
 *A reduction.* Let $(Y', N')$ be in $\mathrm{prBPP}$ with a machine $M$ that halts within $p(n)$ steps. The function $x \mapsto \langle M, x, 1^{p(|x|)} \rangle$ is computable in polynomial time, since $M$ is fixed and $p$ is a polynomial. It maps $Y'$ into $Y$ and $N'$ into $N$.
 2. A machine for the set $Y$ must reject *all* other words with probability at least $\frac23$, also a word $\langle M, x, 1^t \rangle$ for which $M$ accepts with probability $\frac12$ or $0.6$. The simulation accepts such words with probability $\frac12$ or $0.6$.
@@ -187,7 +187,7 @@ Let $k$ be the largest integer with $d^{2k} \leq n$. For $n \geq d^2$ we have $k
 $$ \lambda^{2k} \geq C_k (d - 1)^k - \frac{d^{2k}}{n} \geq C_k (d - 1)^k - 1 \geq \frac12 C_k (d - 1)^k . $$
 The number $\binom{2k}{k}$ is the largest of the $2k + 1$ numbers $\binom{2k}{i}$, whose sum is $4^k$. So $C_k \geq \frac{4^k}{(k + 1)(2k + 1)}$, and
 $$ \lambda \geq 2 \sqrt{d - 1} \; \bigl( 2 (k + 1)(2k + 1) \bigr)^{-1/(2k)} . $$
-When $n$ grows, $k$ grows without bound, and the last factor tends to $1$. It depends only on $n$ and $d$.
+When $n$ grows, $k$ grows without bound, and the last factor tends to $1$. It depends only on $n$ and $d$, and we call it $1 - \varepsilon_n$. For $n < d^2$ put $\varepsilon_n = 1$.
 :::
 
 ::: solution exr:bppr-eigenvalues

@@ -2,13 +2,13 @@
 title: "Randomized classes: BPP, RP and ZPP"
 ---
 
-A walker stands at one end of a row of $30$ rooms. She has no map and no memory of the way she came. In each room she tosses two coins: one of the four results sends her to the left, one to the right, and with the other two she stays. @fig:bppr-walk shows where she can be after $1000$ steps: almost equally likely in each room.
+A walker stands at one end of a row of $30$ rooms. She has no map and no memory of the way she came. In each room she tosses two coins: one of the four results sends her to the left, one to the right, and with the other two she stays. @fig:bppr-walk shows where she can be after $1000$ steps: nearly equally likely, between $0.029$ and $0.038$ in each room.
 
 ::: figure fig:bppr-walk {fig=d14-bppr-walk width=0.95}
-The probability that the walker is in each of the $30$ rooms, after $0$, $10$, $100$ and $1000$ steps. The dashed line is the value $\frac{1}{30}$. At an end of the row, a move out of the row is replaced by a stay.
+The probability that the walker is in each of the $30$ rooms, after $0$, $10$, $100$ and $1000$ steps. The dashed line is the value $\frac{1}{30}$. The vertical scales differ. At an end of the row, a move out of the row is replaced by a stay.
 :::
 
-So a machine with coins and almost no memory finds each room that can be reached. The price is an error: with a small probability it says "there is no way" and is wrong. This chapter asks what machines with coins can do when a small error is allowed, and whether the coins are needed at all.
+So a machine with coins and almost no memory finds each room that can be reached, with a small probability of an error. This chapter asks what such machines can do, and whether the coins are needed at all.
 
 ## Goals
 

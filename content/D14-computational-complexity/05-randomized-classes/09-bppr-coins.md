@@ -19,16 +19,16 @@ So it is enough to use few coins. A machine that needs a long word $r$ can take 
 ::: example ex:bppr-few-coins (Freivalds' test with few coins)
 Let $2^\tau$ be the power of two with $2n \leq 2^\tau < 4n$. Choose one number $a$ from $\{0, \dots, 2^\tau - 1\}$ with $\tau$ coins, and test with $r = (1, a, a^2, \dots, a^{n - 1})$. If $D = AB - C$ has a row that is not $0$, then the entry of $Dr$ for this row is a nonzero polynomial in $a$ of degree at most $n - 1$. It has at most $n - 1$ zeros. So the test misses the error with probability less than $\frac12$.
 
-For $n = 1000$ these are $11$ coins in place of $1000$. All $2048$ seeds together give a deterministic test, but it costs more than the usual product. And the powers of $a$ have many digits.
+For $n = 1000$ these are $11$ coins in place of $1000$. The price is that the powers of $a$ have many digits.
 :::
 
-Here the seed works because we know what the test does with $r$. For all of $\mathrm{BPP}$ we want a function, computable in polynomial time, that stretches seeds of length $O(\log n)$ to long words. *No* machine with a polynomial clock should see the difference to random words. Precisely, if the probability of acceptance changes by at most $\frac{1}{10}$, then an error of $\frac13$ becomes at most $\frac13 + \frac1{10} < \frac12$, and @prop:bppr-log-coins applies. Such a function is called a *pseudorandom generator*. Chapter 6 defines the circuits that must not see the difference, and it shows which hard functions give a generator. The result suggests that $\mathrm{BPP} = \mathrm{P}$.
+Here the seed works because we know what the test does with $r$. For all of $\mathrm{BPP}$ we first fix a polynomial $q$ that bounds the clock of the machine. We want a function that stretches seeds of length $O(\log n)$ to words of length $q(n)$ in polynomial time. *No* machine with the clock $q$ should see the difference to random words. The function may need more time than $q$: a machine with enough time can go through all seeds, and it sees the difference. Suppose that the probability of acceptance changes by at most $\frac{1}{10}$ on each input. Then an error of $\frac13$ becomes at most $\frac13 + \frac1{10} < \frac12$. So the machine with the short seeds still accepts exactly the words of the set with probability more than $\frac12$, and @prop:bppr-log-coins applies in the form for $\mathrm{PP}$. Such a function is called a *pseudorandom generator*. Chapter 6 defines the circuits that must not see the difference, and it shows which hard functions give a generator. The result suggests that $\mathrm{BPP} = \mathrm{P}$.
 
 ## Why a proof is hard
 
-One could hope for a proof that $\mathrm{BPP} = \mathrm{P}$ which needs no hard functions. V. Kabanets and R. Impagliazzo showed that this cannot be [@kabanetsimpagliazzo2004]. Even for the one problem $\mathrm{PIT}$, a fast algorithm gives a lower bound for circuits.
+One could hope for a proof that $\mathrm{BPP} = \mathrm{P}$ which needs no hard functions. V. Kabanets and R. Impagliazzo showed that this cannot be [@kabanetsimpagliazzo2004, Theorem 4.1]. Even for the one problem $\mathrm{PIT}$, a fast algorithm gives a lower bound for circuits.
 
-We state their theorem in words. A set *has circuits of polynomial size* if for each $n$ a circuit with "and", "or" and "not" gates decides it for the inputs of length $n$. The size of this circuit must be polynomial in $n$. Chapter 6 calls the class of these sets $\mathrm{P/poly}$. The *permanent* of an $n \times n$ matrix is the sum $\sum_\pi x_{1 \pi(1)} \cdots x_{n \pi(n)}$ over all permutations $\pi$. It is the determinant without signs, and it returns in Chapter 7. The third condition speaks of $\mathrm{PIT}$ as in @def:bppr-pit, for circuits over the integers without divisions.
+We state their theorem in words. A set *has circuits of polynomial size* if for each $n$ a circuit with "and", "or" and "not" gates decides it for the inputs of length $n$. The size of this circuit must be polynomial in $n$. Chapter 6 calls the class of these sets $\mathrm{P/poly}$. The *permanent* of an $n \times n$ matrix is the sum $\sum_\pi x_{1 \pi(1)} \cdots x_{n \pi(n)}$ over all permutations $\pi$. It is the determinant without signs. The third condition speaks of $\mathrm{PIT}$ as in @def:bppr-pit, for circuits over the integers without divisions.
 
 ::: theorem thm:bppr-kabanets-impagliazzo (Kabanets and Impagliazzo) {lean="none: stated only; Mathlib has neither the classes nor the circuits"}
 At least one of the following three statements is false.
@@ -40,7 +40,7 @@ At least one of the following three statements is false.
 
 We do not prove this. If $\mathrm{BPP} = \mathrm{P}$, then $\mathrm{PIT} \in \mathrm{P}$ by @thm:bppr-pit, so statement 3 is true. Then statement 1 or statement 2 is false. So a proof of $\mathrm{BPP} = \mathrm{P}$ is also a proof that some set in $\mathrm{NEXP}$ has no small circuits, or that the permanent has none. Lower bounds of this kind have been hard to find for decades.
 
-In a manuscript of 24 November 2026, OpenAI claims a lower bound for arithmetic circuits of the permanent that is larger than each polynomial, over each field whose characteristic is not $2$ [@openai2026ap]. On 25 December 2026 this claim had not been refereed. If it is right, then statement 2 is false, and the theorem no longer stands in the way of a proof. It gives no algorithm for $\mathrm{PIT}$.
+In a manuscript of 24 November 2026, OpenAI claims a lower bound for arithmetic circuits of the permanent that is larger than each polynomial, over each field whose characteristic is not $2$ [@openai2026ap]. On 25 December 2026 this claim had not been refereed. If it is right, then statement 2 is false, and the theorem no longer stands in the way of a proof.
 
 ## What is open
 

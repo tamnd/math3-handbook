@@ -64,7 +64,7 @@ A set $A$ is the promise problem $(A, \overline{A})$ in which the promise is emp
 Let $Y$ be the set of the words $\langle M, x, 1^t \rangle$ for which the probabilistic machine $M$ accepts $x$ within $t$ steps with probability at least $\frac23$, and let $N$ be the same with "at most $\frac13$". Then $(Y, N)$ is in $\mathrm{prBPP}$, and each problem in $\mathrm{prBPP}$ has a reduction to it.
 :::
 
-The proof is @exr:bppr-promise. Is there also a *set* that is complete for $\mathrm{BPP}$ under $\leq_p$? If $\mathrm{BPP} = \mathrm{P}$, then yes: each set in $\mathrm{P}$ other than $\emptyset$ and $\{0, 1\}^*$ is complete. Without this hypothesis no such set is known on 25 December 2026. For the same reason there is no known hierarchy theorem for the time of machines with bounded error. The proof of Chapter 1 needs a list of all machines, and here only the machines that keep the promise may be on the list.
+The proof is @exr:bppr-promise. Is there also a *set* that is complete for $\mathrm{BPP}$ under $\leq_p$? If $\mathrm{BPP} = \mathrm{P}$, then yes: each set in $\mathrm{P}$ other than $\emptyset$ and $\{0, 1\}^*$ is complete. Without this hypothesis no such set is known on 25 December 2026. For the same reason there is no known hierarchy theorem for the time of machines with bounded error.
 
 ::: check chk:bppr-amplify
 1. One run is wrong with probability at most $\frac14$. Use Hoeffding's inequality to find how many runs make the error of the vote less than $e^{-10}$.

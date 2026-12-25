@@ -13,10 +13,10 @@ $$ \Pr[M(x) \text{ accepts}] = \frac{\bigl| \{ r \in \{0, 1\}^{p(n)} : M(x, r) \
 
 So all paths toss the same number of coins, and a probability is a count of words. A larger polynomial $p$ gives the same number, since each word $r$ then has the same number of extensions. At a step with $\delta_0 = \delta_1$ the coin has no effect. We say that the machine *tosses a coin* at the other steps.
 
-Three remarks on the model will be used often.
+Three remarks on the model:
 
-- The coins fall during the run. If the machine needs an old result again, it must write it on a work tape. This matters in @sec:bppr-walks, where the memory is small.
-- With $t$ tosses the machine chooses a uniform number from $0$ to $2^t - 1$. It cannot choose one of three numbers with probability exactly $\frac13$ each within a fixed time, since $2^p$ is not a multiple of $3$. So the sizes of our random choices are powers of two.
+- The coins fall during the run. A result that is needed again must be written on a work tape.
+- A choice among three things with probability exactly $\frac13$ each is not possible within a fixed time, since $2^p$ is not a multiple of $3$. So we choose from $2^t$ numbers with $t$ tosses.
 - For fixed $r$ the machine is deterministic. A deterministic machine that has $x$ and $r$ on its tapes can compute $M(x, r)$ in polynomial time.
 
 ## Five classes
@@ -28,7 +28,7 @@ Let $A \subseteq \{0, 1\}^*$. In each case, $M$ is a probabilistic machine that 
 
 1. $A$ is in the [[complexity-class-rp|**class RP**]] if there is an $M$ with $\Pr[M(x) \text{ accepts}] \geq \frac12$ for $x \in A$, and $\Pr[M(x) \text{ accepts}] = 0$ for $x \notin A$. The class $\mathrm{coRP}$ has the complements of the sets in $\mathrm{RP}$.
 2. $A$ is in the [[complexity-class-bpp|**class BPP**]] if there is an $M$ with $\Pr[M(x) \text{ accepts}] \geq \frac23$ for $x \in A$, and $\Pr[M(x) \text{ accepts}] \leq \frac13$ for $x \notin A$.
-3. $A$ is in the [[complexity-class-zpp|**class ZPP**]] if there is an $M$ with a third halting state, the answer "?", such that $M$ never rejects an $x \in A$, never accepts an $x \notin A$, and answers "?" with probability at most $\frac12$.
+3. $A$ is in the [[complexity-class-zpp|**class ZPP**]] if there is an $M$ with a third halting state, the answer "?", and with two properties. It never rejects an $x \in A$ and never accepts an $x \notin A$. It answers "?" with probability at most $\frac12$.
 4. $A$ is in the [[complexity-class-pp|**class PP**]] if there is an $M$ such that $x \in A$ exactly if $\Pr[M(x) \text{ accepts}] > \frac12$.
 :::
 
@@ -76,7 +76,7 @@ $$ \Pr[T(x) > 2 q(|x|)] \leq \frac{\mathbb{E}[T(x)]}{2 q(|x|)} \leq \frac12 . $$
 The machine with the clock halts on all sequences of coins after $O(q(|x|))$ steps.
 :::
 
-The answer "?" on a run that is cut off is important. If the clock said "reject" instead, the machine would be wrong on some $x \in A$, and it would show only $A \in \mathrm{RP}$.
+The answer "?" on a run that is cut off is important. If the clock said "reject" instead, the machine could be wrong on some $x \in A$, and it would show only $A \in \mathrm{RP}$.
 
 ## Between P and PSPACE
 
@@ -98,7 +98,7 @@ For $x \in A$ we have $a \geq 1$ and the probability is greater than $\frac12$. 
 *PP in PSPACE.* Let $M$ be a machine for $A \in \mathrm{PP}$ with $p(n)$ steps. A deterministic machine goes through all words $r$ of length $p(n)$. For each word it runs $M(x, r)$ on the same cells, and it counts the acceptances. The word, the counter and the work of $M$ need $O(p(n))$ cells. At the end it accepts if the counter is greater than $2^{p(n) - 1}$.
 :::
 
-In $\mathrm{PP}$ a tie is a rejection. Is the class still closed under complement? Yes, but a machine for the complement must first remove the ties (@exr:bppr-pp-complement).
+In $\mathrm{PP}$ a tie is a rejection. So a machine for the complement must first remove the ties (@exr:bppr-pp-complement).
 
 The gap between $\frac12$ and $\frac12 + 2^{-p(n)-1}$ is too small to see in polynomially many runs. This is the difference between $\mathrm{PP}$ and $\mathrm{BPP}$, and the next section makes it exact.
 

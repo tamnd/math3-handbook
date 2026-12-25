@@ -15,10 +15,10 @@ assert all(AT[a][1] < AT[b][1] for a, b in LINES)
 MIRROR = {"RP": "coRP", "coRP": "RP", "NP": "coNP", "coNP": "NP"}    # the complements
 assert {(MIRROR.get(a, a), MIRROR.get(b, b)) for a, b in LINES} == set(LINES)
 
-ALT = ("Ten boxes joined by lines. At the bottom P, above it ZPP. ZPP is joined to RP and coRP, and both of "
-       "these to BPP. RP is also joined to NP, and coRP to coNP. Each of NP, BPP and coNP is joined to two boxes"
-       " above, the second level Sigma 2 and Pi 2 at the left and PP at the right. Both are joined to PSPACE at "
-       "the top. ZPP, RP, coRP, BPP and PP are shaded.")
+ALT = ("Ten boxes joined by lines. At the bottom P, above it ZPP. ZPP is joined to RP and coRP, and both of these to "
+       "BPP. RP is also joined to NP, and coRP to coNP. Each of NP, BPP and coNP is joined to two boxes above, the "
+       "intersection of Sigma 2 and Pi 2 at the left and PP at the right. Both are joined to PSPACE at the top. ZPP, "
+       "RP, coRP, BPP and PP are shaded.")
 
 
 @figure("d14-bppr-classes", size=(WIDE, 2.9), aspect="auto", alt=ALT)

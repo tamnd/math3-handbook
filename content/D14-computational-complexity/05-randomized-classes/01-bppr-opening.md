@@ -2,7 +2,7 @@
 title: Checking a product
 ---
 
-A program has multiplied two matrices $A$ and $B$ with $n$ rows and $n$ columns. It says that the product is $C$. How can you check this? You can multiply again. The usual method needs $n^3$ multiplications of numbers, which is $10^9$ for $n = 1000$. The faster methods of D12 are harder to program, and they still need more than $n^2$ multiplications.
+A program has multiplied two matrices $A$ and $B$ with $n$ rows and $n$ columns. It says that the product is $C$. How can you check this? You can multiply again. The usual method needs $n^3$ multiplications of numbers, which is $10^9$ for $n = 1000$.
 
 In 1979 R. Freivalds gave a test with coins [@freivalds1979]. Toss $n$ coins to get a vector $r$ with entries $0$ and $1$. Compute $Br$, then $A(Br)$, and then $Cr$. Say "yes" if $A(Br) = Cr$, and "no" if not. The test never computes $AB$.
 
@@ -67,7 +67,7 @@ func Freivalds(a, b, c Matrix, k int, rng *rand.Rand) bool {
 
 If $C$ is wrong, $k$ independent vectors all miss the error with probability at most $2^{-k}$. For $k = 30$ this is less than $10^{-9}$. For $n = 1000$ these $30$ tests make $90$ million multiplications, still far fewer than $10^9$.
 
-The answer "no" of this test is always right, and "yes" can be wrong. Other tests err on both sides. What does it mean to *decide* a set with a machine that can be wrong? Which errors can be made small by repetition? The next section fixes the model, and with it the classes.
+The answer "no" of this test is always right, and "yes" can be wrong. Other tests err on both sides. The next section fixes the model and the classes.
 
 ::: check chk:bppr-opening
 1. Let $D = AB - C$ have the entry $1$ at each place, with $n = 3$. How many of the eight vectors do not find an error?
