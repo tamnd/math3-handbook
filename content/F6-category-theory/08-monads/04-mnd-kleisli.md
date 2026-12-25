@@ -28,6 +28,9 @@ The Kleisli category of the maybe monad is isomorphic to the category $\mathsf{P
 Each partial function from $X$ to $Y$ comes from exactly one map $X \to Y + 1$, so the functor is a bijection on each hom-set. The identity $\eta_X$ is the inclusion $X \to X + 1$, which is defined everywhere. Let $f \colon X \to Y + 1$ and $g \colon Y \to Z + 1$. The map $T(g)$ is $g$ on $Y$ and sends $\ast$ to the outer new point, and $\mu_Z$ merges the two new points. So $(g \circ_T f)(x)$ is $g(f(x))$ when $f(x) \in Y$, and $\ast$ when $f(x) = \ast$. This is the composite of partial functions: it is defined at $x$ when $f$ is defined at $x$ and $g$ is defined at $f(x)$.
 :::
 
+::: lean prop:mnd-maybe-partial
+:::
+
 @fig:mnd-kleisli computes one composite of partial functions in this way.
 
 ::: figure fig:mnd-kleisli {fig=f6-mnd-kleisli width=0.95}
@@ -46,6 +49,9 @@ The package `monad` composes Kleisli morphisms by @alg:mnd-kleisli.
 2. for each $x \in X$
 3. | let $h(x) = \mu_Z(T(g)(f(x)))$
 4. return $h$
+:::
+
+::: lean alg:mnd-kleisli
 :::
 
 The cost is $O(|X|)$ steps after the tables of step 1, which cost $O(|T(Y)| + |T(T(Z))|)$. Here is the loop.

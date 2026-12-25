@@ -34,6 +34,9 @@ Let $c < 1$ generate $\lvert K^\times \rvert$. For $y \in L^\times$ the power $\
 A **global field** is a number field or a finite extension of the field $\mathbb{F}_q(t)$ for a finite field $\mathbb{F}_q$.
 :::
 
+::: lean def:lcmp-global-field
+:::
+
 ::: proposition prop:lcmp-global (Completions of global fields) {lean="none: the proof needs the finiteness of the residue fields of a global field, which this library has not stated yet"}
 Let $F$ be a global field with a nontrivial nonarchimedean absolute value. Then the completion of $F$ is a local field.
 :::

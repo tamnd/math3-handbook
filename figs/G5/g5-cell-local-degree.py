@@ -29,8 +29,9 @@ assert LOCAL == [1, 1, 1] and sum(LOCAL) == 3
 assert 2 * DELTA < 2 * np.pi / 3                               # the arcs are disjoint
 
 ALT = ("Two circles. On the left circle three points x zero, x one, x two, equally spaced, each inside a short "
-       "highlighted arc with a counterclockwise arrow and the mark plus one. An arrow labelled z cubed leads to the "
-       "right circle, where the point 1 sits inside a longer highlighted arc with a counterclockwise arrow.")
+       "highlighted arc with a counterclockwise arrow and the mark plus one. Inside the left circle stands z maps to "
+       "z cubed. On the right circle the point 1 sits inside a longer highlighted arc with a counterclockwise arrow, "
+       "and inside the circle stands deg f = 3.")
 
 
 def arc(c, r0, d, label=None, lpos=None):

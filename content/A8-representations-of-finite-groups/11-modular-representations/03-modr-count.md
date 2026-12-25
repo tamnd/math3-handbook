@@ -10,6 +10,9 @@ Over $\mathbb{C}$ the number of irreducible representations is the number of cla
 Let $p$ be a prime. An element $g \in G$ is a **p-regular element** if $p$ does not divide its order. A class is $p$-regular if its elements are.
 :::
 
+::: lean def:modr-p-regular
+:::
+
 Each $g$ is a product $g = g_pg_{p'}$ of commuting powers of $g$, where the order of $g_p$ is a power of $p$ and $g_{p'}$ is $p$-regular. Indeed, let $g$ have the order $p^bc$ with $p \nmid c$, and take integers $u, v$ with $up^b + vc = 1$. Put $g_{p'} = g^{up^b}$ and $g_p = g^{vc}$.
 
 The classes of $S_4$ are those of $1$, $(1\,2)$, $(1\,2)(3\,4)$, $(1\,2\,3)$ and $(1\,2\,3\,4)$. For $p = 2$, the $p$-regular classes are those of $1$ and $(1\,2\,3)$. For $p = 3$, all but the class of $(1\,2\,3)$ are $p$-regular (@fig:modr-regular-classes).

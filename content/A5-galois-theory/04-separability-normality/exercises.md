@@ -48,6 +48,9 @@ example : (X ^ 3 - C (2 : ℚ)).Separable := by
 ```
 :::
 
+::: lean exr:sepn-lean-separable
+:::
+
 ::: exercise exr:sepn-higher-multiplicity {level=3}
 Let $K$ have characteristic $p$ and let $\alpha$ be a root of $f$ of multiplicity $m$. Show that $\alpha$ is a root of $f'$ of multiplicity at least $m - 1$, with equality when $p \nmid m$, and at least $m$ when $p \mid m$. Give an example where $\alpha$ is a root of $f'$ of multiplicity larger than $m$.
 :::

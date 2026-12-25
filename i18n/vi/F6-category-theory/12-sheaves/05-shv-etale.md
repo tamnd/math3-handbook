@@ -1,7 +1,7 @@
 ---
 title: Không gian étalé
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "d0c00a06"
+source_hash: "ecc877e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Với một tập $A$, các thớ của tiền bó hằng $P_A$ đều là $A$, 
 
 ::: definition def:shv-constant (Bó hằng và bó hằng địa phương)
 Cho $A$ là một tập. **Bó hằng** $\underline{A}$ trên $X$ có các lát cắt trên $U$ là các hàm hằng địa phương $U \to A$, tức là các ánh xạ liên tục ứng với tôpô rời rạc trên $A$. Một bó $F$ là một **bó hằng địa phương** khi mỗi điểm có một lân cận mở $U$ sao cho thu hẹp của $F$ về các tập con mở của $U$ đẳng cấu với một bó hằng.
+:::
+
+::: lean def:shv-constant
 :::
 
 Với $A$ rời rạc, $\underline{A} = C(-, A)$, nên nó là một bó theo @prop:shv-continuous. Khi $U$ có các [[top-component|thành phần liên thông]] $U_1, \dots, U_n$, mỗi thành phần đều mở, một hàm hằng địa phương là một cách chọn một giá trị trên mỗi thành phần, và $\underline{A}(U) \cong A^n$. @fig:shv-etale vẽ không gian étalé của $\underline{\{0, 1\}}$ trên $\mathbb{R}$.

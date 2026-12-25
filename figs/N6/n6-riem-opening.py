@@ -42,10 +42,10 @@ def where(test):
 ABOVE = [where(lambda v, y=y: v >= y) for y in LEV[1:-1]]
 BAND = where(lambda v: 0.6 <= v < 0.8)
 assert [len(s) for s in ABOVE] == [2, 3, 2, 1] and len(BAND) == 3
-ALT = ("Two panels with the same wavy graph above [0, 1]. Left: ten bars of equal width under the graph. Right: "
-       "dashed horizontal lines at the heights 0.2, 0.4, 0.6 and 0.8; the area under the graph is cut into "
-       "horizontal slabs, and three short intervals on the axis are marked, where the graph lies between 0.6 "
-       "and 0.8.")
+ALT = ("Two panels with the same wavy graph above [0, 1]. Left: ten bars of equal width, each as high as the graph "
+       "at its left end. Right: dashed horizontal lines at the heights 0.2, 0.4, 0.6 and 0.8; the area under the "
+       "graph is cut into horizontal slabs, and three short intervals on the axis are marked, where the graph lies "
+       "between 0.6 and 0.8.")
 
 
 @figure("n6-riem-opening", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

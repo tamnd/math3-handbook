@@ -1,7 +1,7 @@
 ---
 title: "Các vi phân của một đại số"
 source: content/G13-schemes/10-smooth-morphisms/02-smo-kaehler.md
-source_hash: "ddd72b60"
+source_hash: "79445ee9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ d(b + b') = db + db', \qquad d(bb') = b\,db' + b'\,db, \qquad da = 0 $$ {#eq:
 với $b, b' \in B$ và mọi ảnh $a$ của các phần tử của $A$. Ánh xạ $d : B \to \Omega_{B/A}$ là một $A$-phép suy dẫn.
 :::
 
+::: lean def:smo-kaehler
+:::
+
 Một ánh xạ tuyến tính trên $\Omega_{B/A}$ là một cách chọn các giá trị cho các $db$ thỏa mãn các quan hệ. Vậy với mỗi $B$-môđun $M$, ta có một song ánh
 $$ \operatorname{Hom}_B(\Omega_{B/A}, M) \to \operatorname{Der}_A(B, M), \qquad h \mapsto h \circ d . $$ {#eq:smo-universal}
 Mỗi phép suy dẫn phân tích qua $d$ theo đúng một cách (@fig:smo-kaehler). G7 có một định nghĩa khác cho một đường cong với trường hàm $K$: một vi phân là một dạng tuyến tính trên các phép suy dẫn của $K$ (G7, @def:cdiv-differential). Theo @eq:smo-universal với $M = K$, các phép suy dẫn là không gian đối ngẫu của $\Omega_{K/k}$. Không gian này có số chiều hữu hạn, nên nó là song đối ngẫu của chính nó. Do đó hai khái niệm khớp với nhau, và $df$ là như nhau.
@@ -24,7 +27,7 @@ Mỗi phép suy dẫn phân tích qua $d$ theo đúng một cách (@fig:smo-kaeh
 Một phép suy dẫn $D$ từ $B$ đến một môđun $M$ đi qua phép suy dẫn phổ dụng $d$. Ánh xạ tuyến tính $h$ gửi $db$ đến $D(b)$, và nó là ánh xạ duy nhất làm điều này.
 :::
 
-::: proposition prop:smo-jacobian (Vi phân từ các phương trình)
+::: proposition prop:smo-jacobian (Vi phân từ các phương trình) {lean="none: thư viện này chưa phát biểu tiêu chuẩn Jacobi cho thương theo các hệ thức"}
 Cho $P = A[x_i : i \in I]$ là một vành đa thức với một tập biến bất kỳ, và cho $B = P/(f_j : j \in J)$. Khi đó $\Omega_{P/A}$ là tự do với cơ sở $(dx_i)_{i \in I}$. Môđun $\Omega_{B/A}$ trên $B$ được sinh bởi các $dx_i$ với các quan hệ
 $$ \sum_i \frac{\partial f_j}{\partial x_i}\,dx_i = 0 \qquad (j \in J) . $$ {#eq:smo-jacobian}
 Vậy với hữu hạn biến và hữu hạn phương trình, $\Omega_{B/A}$ là đối hạt nhân của *ma trận Jacobi* $(\partial f_j/\partial x_i)$, có một cột cho mỗi phương trình.
@@ -68,6 +71,9 @@ $$ \delta(bb') = (1 \otimes b)\,\delta(b') + (b' \otimes 1)\,\delta(b) $$
 cho thấy $\delta : B \to I/I^2$ là một $A$-phép suy dẫn. Nó cho ánh xạ tuyến tính @eq:smo-diagonal. Nếu $\sum b_i \otimes c_i \in I$ thì $\sum b_ic_i = 0$, nên phần tử này là $\sum (b_i \otimes 1)\,\delta(c_i)$. Do đó ánh xạ là toàn ánh.
 
 Để có nghịch đảo, đặt $\Omega = \Omega_{B/A}$, và cho $B \oplus \Omega$ là vành với tích $(b, \omega)(b', \omega') = (bb', b\omega' + b'\omega)$. Ánh xạ $b \otimes c \mapsto (bc, b\,dc)$ là một đồng cấu vành $B \otimes_A B \to B \oplus \Omega$. Nó gửi $I$ vào $0 \oplus \Omega$, nên nó gửi $I^2$ đến $0$. Ta được một ánh xạ tuyến tính $I/I^2 \to \Omega$ với $\delta(b) \mapsto db$. Ánh xạ này là nghịch đảo của @eq:smo-diagonal, vì các $\delta(b)$ sinh ra $I/I^2$ và các $db$ sinh ra $\Omega$.
+:::
+
+::: lean prop:smo-diagonal
 :::
 
 Vành trong chứng minh này có ích trong trường hợp tổng quát. Với một đồng cấu $B \to C$ và một $C$-môđun $M$, gọi $C \oplus M$ là vành với $(c, m)(c', m') = (cc', cm' + c'm)$. Với $M = C$, đó là $C[\varepsilon]$. Một ánh xạ $b \mapsto (b, D(b))$ từ $B$ đến $C \oplus M$ là một đồng cấu của các $A$-đại số khi và chỉ khi $D$ là một $A$-phép suy dẫn. Vậy một phép suy dẫn là một vectơ tiếp xúc, với các giá trị trong một môđun.

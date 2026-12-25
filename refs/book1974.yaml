@@ -1,0 +1,12 @@
+key: book1974
+type: article
+authors: [Ronald V. Book]
+title: Tally languages and complexity classes
+venue: Information and Control
+volume: "26"
+number: "2"
+pages: 186-193
+year: 1974
+doi: 10.1016/S0019-9958(74)90473-2
+open: false
+note: Connects sets of words over one letter with classes of exponential time. The equality of deterministic and nondeterministic exponential time is the same as the equality of P and NP on these sets.

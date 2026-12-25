@@ -1,7 +1,7 @@
 ---
 title: Nhóm Lie
 source: content/G4-manifolds/12-lie-groups/01-lgp-lie-groups.md
-source_hash: "65f1fbed"
+source_hash: "e7e46638"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lgp-lie-group (Nhóm Lie)
 Một **nhóm Lie** là một nhóm $G$ có cấu trúc của một đa tạp trơn sao cho phép nhân $m \colon G \times G \to G$, $m(g, h) = gh$, và phép lấy nghịch đảo $i \colon G \to G$, $i(g) = g^{-1}$, là các ánh xạ trơn.
+:::
+
+::: lean def:lgp-lie-group
 :::
 
 Một nhóm Lie là một nhóm tôpô theo nghĩa của @def:spq-topological-group, vì các ánh xạ trơn thì liên tục. Ta viết $e$ cho phần tử đơn vị. Hai điều kiện có thể được kiểm tra cùng một lúc. Nếu $(g, h) \mapsto gh^{-1}$ trơn thì $g \mapsto g^{-1}$ trơn, vì đó là thu hẹp của ánh xạ kia lên $\{ e \} \times G$, và $gh = g (h^{-1})^{-1}$ là hợp của các ánh xạ trơn.
@@ -44,6 +47,9 @@ Trong một nhóm Lie, mỗi phần tử dịch chuyển toàn bộ nhóm bằng
 
 ::: definition def:lgp-left-translation (Phép tịnh tiến trái)
 Với $g \in G$, phép tịnh tiến trái bởi $g$ là ánh xạ $L_g \colon G \to G$, $L_g(h) = gh$, còn phép tịnh tiến phải là $R_g(h) = hg$.
+:::
+
+::: lean def:lgp-left-translation
 :::
 
 Ánh xạ $L_g$ trơn, vì nó là hợp của $h \mapsto (g, h)$ và $m$. Nó có nghịch đảo trơn $L_{g^{-1}}$, nên nó là một vi phôi, và $L_g \circ L_h = L_{gh}$. Nó biến $e$ thành $g$, nên vi phân $d(L_g)_e \colon T_eG \to T_gG$ của nó là một đẳng cấu tuyến tính. Các phép tịnh tiến làm cho một nhóm Lie trông như nhau gần mọi điểm của nó.

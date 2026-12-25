@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/05-haar-measure/exercises.md
-source_hash: "b92e1508"
+source_hash: "b9e4d542"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,4 +99,7 @@ example (f : ℝ → ℝ) {c : ℝ} (hc : 0 < c) :
     ∫ x in Ioi 0, f (c * x) * x⁻¹ = ∫ x in Ioi 0, f x * x⁻¹ := by
   sorry
 ```
+:::
+
+::: lean exr:lhaa-lean
 :::

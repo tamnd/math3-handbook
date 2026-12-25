@@ -21,8 +21,9 @@ for y in np.linspace(-0.3, 0.3, 13):
         u, v = y * N + x * D
         assert math.isclose(3 * v - 2 * u, y * math.sqrt(13), abs_tol=1e-9)
 assert 2 * V < GAP and math.isclose(GAP * math.sqrt(13), 1)
-ALT = ("On the left a square with parallel shaded bands. A thick short segment crosses the middle band at the center. On "
-       "the right a circle with a thick arc on its right side, and the points eH and gH on the arc.")
+ALT = ("On the left a square with parallel shaded bands. A solid line runs along the middle of each band, and a "
+       "dashed line runs beside it. A thick short segment crosses the middle band at the center. On the right a "
+       "circle with a thick arc on its right side, and the points eH and gH on the arc.")
 
 
 @figure("g12-gsub-slice", size=(FULL, 2.45), panels=2, share=False, alt=ALT)

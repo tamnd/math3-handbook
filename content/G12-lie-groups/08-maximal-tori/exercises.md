@@ -90,3 +90,6 @@ example {G : Type*} [Group G] [Finite G] {p : ℕ} [Fact p.Prime] (P : Sylow p G
   sorry
 ```
 :::
+
+::: lean exr:mtor-lean
+:::

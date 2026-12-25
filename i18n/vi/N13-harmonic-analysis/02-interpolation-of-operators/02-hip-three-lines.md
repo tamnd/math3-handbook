@@ -1,7 +1,7 @@
 ---
 title: "Định lý ba đường thẳng"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/02-hip-three-lines.md
-source_hash: "b89ede52"
+source_hash: "10438806"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Với $z = x + iy$ ta có $|m_0^{z-1} m_1^{-z}| = m_0^{x-1} m_1^{-x}$. Vậy $G$
 Tiếp theo, $\operatorname{Re}(z^2 - 1) = x^2 - 1 - y^2 \le -y^2$ trên $S$, nên $|G_\varepsilon(z)| \le |G(z)| \, e^{-\varepsilon y^2}$. Chọn $R$ với $K e^{-\varepsilon R^2} \le 1$. Khi đó $|G_\varepsilon| \le 1$ trên bốn cạnh của hình chữ nhật $0 \le x \le 1$, $|y| \le R$, và theo @cor:cif-maximum-boundary cũng ở bên trong nó. Với $|y| \ge R$, cận đó cũng đúng theo cách chọn $R$. Vậy $|G_\varepsilon| \le 1$ trên $S$ với mỗi $\varepsilon > 0$.
 
 Với $z$ cố định, cho $\varepsilon \to 0$. Khi đó $|G(z)| \le 1$, tức là $|F(z)| \le m_0^{1-x} m_1^{x}$. Bây giờ cho $\delta \to 0$.
+:::
+
+::: lean thm:hip-three-lines
 :::
 
 Đây là **định lý ba đường thẳng** của Hadamard. Nó đúng với mỗi dải $a \le \operatorname{Re} z \le b$ sau phép thế $z \mapsto a + (b - a) z$. Vậy $x \mapsto \log M_x$ lồi trên $[0, 1]$, nếu $F$ khác $0$.

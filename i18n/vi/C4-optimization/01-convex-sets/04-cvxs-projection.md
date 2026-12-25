@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu lên một tập lồi đóng
 source: content/C4-optimization/01-convex-sets/04-cvxs-projection.md
-source_hash: "d43e49b2"
+source_hash: "0d8717e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ \Big\langle \frac{d}{\lVert d \rVert}, z - x \Big\rangle = \Big\langle \frac{
 
 Hai trường hợp đầu chỉ là vài dòng mã. Các hàm `ProjectBox` và `ProjectBall` của gói `convex` thực hiện chúng, và phép kiểm thử `TestNonexpansive` kiểm tra @prop:cvxs-nonexpansive trên 500 cặp điểm ngẫu nhiên cho quả cầu, một hộp và đơn hình dưới đây.
 
-::: algorithm alg:cvxs-project-box-ball (Phép chiếu lên một hộp và lên một quả cầu)
+::: algorithm alg:cvxs-project-box-ball (Phép chiếu lên một hộp và lên một quả cầu) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 1. hộp: với $i = 1, \dots, n$: $x_i \leftarrow \min(\max(y_i, l_i), u_i)$
 2. quả cầu: $d \leftarrow y - c$
 3. nếu $\lVert d \rVert \le r$: trả về $y$, ngược lại trả về $c + r d / \lVert d \rVert$
@@ -84,7 +84,7 @@ for i, v := range y {
 
 Đơn hình chuẩn $\Delta_n$ của @eq:cvxs-simplex không có công thức kiểu này, nhưng phép chiếu lên nó gần như rẻ bằng. Nó dời mọi tọa độ xuống cùng một lượng $\tau$ và cắt bỏ các tọa độ âm.
 
-::: proposition prop:cvxs-simplex-projection (Phép chiếu lên đơn hình)
+::: proposition prop:cvxs-simplex-projection (Phép chiếu lên đơn hình) {lean="none: công thức của phép chiếu lên đơn hình cần một lập luận sắp xếp dài mà Mathlib không có"}
 Cho $y \in \mathbb{R}^n$. Có đúng một số $\tau$ với $\sum_{i=1}^n \max(y_i - \tau, 0) = 1$, và
 $$ P_{\Delta_n}(y)_i = \max(y_i - \tau, 0) \qquad (i = 1, \dots, n) . $$ {#eq:cvxs-simplex-projection}
 Cho $u_1 \ge u_2 \ge \dots \ge u_n$ là các tọa độ của $y$ theo thứ tự giảm dần và $S_k = u_1 + \dots + u_k$. Các số $k$ với $u_k > (S_k - 1)/k$ là $1, 2, \dots, k^*$ với một $k^* \ge 1$ nào đó, và $\tau = (S_{k^*} - 1)/k^*$.
@@ -102,7 +102,7 @@ nên $h$ không tăng, và các $k$ với $h(k) > 0$ là $1, \dots, k^*$. Đặt
 
 Với $y = (1, 1, 1)$, $k^* = 3$, $\tau = \frac23$ và $P(y) = (\frac13, \frac13, \frac13)$. Với $y = (0.5, 1.5, -1)$, $k^* = 1$, $\tau = \frac12$ và $P(y) = (0, 1, 0)$. Quy tắc này xuất hiện trong một bài báo của M. Held, P. Wolfe và H. Crowder về các phương pháp dưới gradient [@held1974].
 
-::: algorithm alg:cvxs-project-simplex (Phép chiếu lên đơn hình chuẩn bằng sắp xếp)
+::: algorithm alg:cvxs-project-simplex (Phép chiếu lên đơn hình chuẩn bằng sắp xếp) {lean="none: thủ tục làm việc với các số dấu phẩy động và sắp xếp chúng, và Mathlib không có đặc tả cho kết quả của nó"}
 1. sắp xếp các tọa độ của $y$ thành $u_1 \ge \dots \ge u_n$; $S \leftarrow 0$
 2. với $k = 1, \dots, n$:
 3. | $S \leftarrow S + u_k$, $t \leftarrow (S - 1)/k$

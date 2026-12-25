@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="172.74pt" viewBox="0 0 302.5 172.74">
 <!-- figure n4-foe-exact-levels from figs/N4/n4-foe-exact-levels.py, function exact_levels; fig:foe-exact-levels -->
-<metadata id="m3-figure">{"name": "n4-foe-exact-levels", "source": "figs/N4/n4-foe-exact-levels.py", "function": "exact_levels", "labels": ["fig:foe-exact-levels"], "sha256": "650329f9d109311890831196cdcab389446961f6c4ceece1d8bdeb17faf7689f", "alt": "Seven curves, each the graph of a function over the whole t axis, on a background of short grey segments. The curves are the level curves of F(t, y) = t squared y plus t plus y cubed. Each is high on the left, falls through a dip near t = 0 and flattens out to the right. The level through the point (0, 1) is in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "n4-foe-exact-levels", "source": "figs/N4/n4-foe-exact-levels.py", "function": "exact_levels", "labels": ["fig:foe-exact-levels"], "sha256": "ce887fec20da83f85333c311f7963bd174674081bedb93249307d7eef580131e", "alt": "Seven curves, each the graph of a function over the whole t axis, on a background of short grey segments. The curves are the level curves of F(t, y) = t squared y plus t plus y cubed. The upper ones rise to a hump left of t = 0 and then fall to the t axis. The lower ones fall to a trough right of t = 0 and then climb back toward it. The middle one, through the origin, does both. The level through the point (0, 1) is in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

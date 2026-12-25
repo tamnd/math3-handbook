@@ -40,11 +40,11 @@ ALT = ("A rounded three-lobed region labelled U, shaded, with a dashed edge. Fou
 
 @figure("n3-mtop-opening", size=(FULL, 2.4), alt=ALT)
 def opening(c):
-    c.view(-1.5, 1.8, -1.5, 1.5)
+    c.view(-1.5, 1.8, -1.6, 1.5)
     c.region([tuple(p) for p in EDGE])
     c.path([tuple(p) for p in EDGE], color="accent", width=0.8, dash="dashed", closed=True)
     for p, r in zip(PTS, RAD):
         c.circle(p, r, color="ink", width=0.5)
         c.point(p, color="ink", r=1.4)
     c.label(PTS[0], "x", pos="below right", size="footnotesize")
-    c.label((-0.95, 0.75), "U", pos="center")
+    c.label((-0.45, 1.05), "U", pos="center")

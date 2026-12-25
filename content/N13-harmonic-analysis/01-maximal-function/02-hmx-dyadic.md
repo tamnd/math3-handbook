@@ -19,6 +19,9 @@ The point $x$ lies in $2^{-k}(j + [0, 1)^n)$ exactly if $j_i$ is the integer par
 For part 3, let $Q \in \mathcal{D}_k$ and $Q' \in \mathcal{D}_l$ with $l \le k$. By part 2, $Q$ lies in one cube $Q'' \in \mathcal{D}_l$. By part 1, $Q'' = Q'$ or $Q'' \cap Q' = \emptyset$. For part 4, only finitely many dyadic cubes hold a given $Q \in \mathcal{F}$ and have a side below the bound. The largest of them that is in $\mathcal{F}$ is maximal. Two maximal cubes are disjoint by part 3.
 :::
 
+::: lean prop:hmx-dyadic-cubes
+:::
+
 ## The maximal function
 
 Let $\mu$ be a [[radon-measure|Radon measure]] on $\mathbb{R}^n$. A dyadic cube has compact closure, so its measure is finite. We write $f \in L^1_{\mathrm{loc}}(\mu)$ if $f$ is a Borel function that is integrable for $\mu$ over each bounded set.
@@ -27,6 +30,9 @@ Let $\mu$ be a [[radon-measure|Radon measure]] on $\mathbb{R}^n$. A dyadic cube 
 Let $f \in L^1_{\mathrm{loc}}(\mu)$. The **dyadic maximal function** of $f$ for the measure $\mu$ is
 $$ M_d^\mu f(x) = \sup_{Q \ni x} \frac{1}{\mu(Q)} \int_Q |f| \, d\mu , $$ {#eq:hmx-dyadic-maximal}
 where $Q$ runs through the dyadic cubes with $x \in Q$ and $\mu(Q) > 0$. For Lebesgue measure we write $M_d f$. If there is no such cube, the value is $0$.
+:::
+
+::: lean def:hmx-dyadic-maximal
 :::
 
 For $f = 1_{[0, 1)}$ on the line, let $2^{k-1} \le x < 2^k$ with $k \ge 1$. The smallest dyadic interval that holds $x$ and meets the block is $[0, 2^k)$. So $M_d f(x) = 2^{-k}$ there, a number between $\frac{1}{2x}$ and $\frac1x$. For $x < 0$ no dyadic interval holds $x$ and meets the block, so $M_d f(x) = 0$, while $Mf(x) = \frac{1}{2(1 - x)}$.

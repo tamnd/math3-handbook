@@ -1,7 +1,7 @@
 ---
 title: "Hàm tử dẫn xuất của một giới hạn"
 source: content/A10-homological-algebra/04-derived-functors/05-drvf-lim.md
-source_hash: "e0a69857"
+source_hash: "61091e26"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Một số nguyên chia hết cho mọi $p^n$ là $0$, nên $\lim M_n = 0$ và $
 
 ::: definition def:drvf-mittag-leffler (Điều kiện Mittag-Leffler)
 Một tháp $M$ thỏa **điều kiện Mittag-Leffler** khi với mỗi $n$ có một $m \geq n$ sao cho $M_k \to M_n$ và $M_m \to M_n$ có cùng ảnh với mọi $k \geq m$.
+:::
+
+::: lean def:drvf-mittag-leffler
 :::
 
 Các ảnh của các $M_k$ trong $M_n$ lập thành một dây chuyền giảm, và điều kiện nói rằng mỗi dây chuyền này là hằng từ một vị trí nào đó trở đi. Nó đúng khi mọi ánh xạ chuyển tiếp là toàn ánh, khi mọi $M_n$ hữu hạn, và khi chúng là các không gian vectơ hữu hạn chiều. Nó sai trong @ex:drvf-lim-p, như @fig:drvf-tower cho thấy.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244pt" height="100.34pt" viewBox="0 0 244 100.34">
-<!-- figure g6-brc-lifted-triangulation from figs/G6/g6-brc-lifted-triangulation.py, function plot; fig:brc-lifted-triangulation -->
-<metadata id="m3-figure">{"name": "g6-brc-lifted-triangulation", "source": "figs/G6/g6-brc-lifted-triangulation.py", "function": "plot", "labels": ["fig:brc-lifted-triangulation"], "sha256": "91323f58648e6dc09e7bf8d4cfafc662728ad1c6e50dbff46c5e53cf6ed1555b", "alt": "On the right a regular hexagon cut into six triangles round its centre b, with one triangle shaded. On the left a regular twelve sided polygon cut into twelve triangles round its centre p, with two opposite triangles shaded, the two lifts of the shaded triangle. An arrow labelled f goes from left to right."}</metadata>
+<!-- figure g6-brc-lifted-triangulation from figs/G6/g6-brc-lifted-triangulation.py, function plot; no label -->
+<metadata id="m3-figure">{"name": "g6-brc-lifted-triangulation", "source": "figs/G6/g6-brc-lifted-triangulation.py", "function": "plot", "labels": ["fig:brc-lifted-triangulation"], "sha256": "6da0fe227381ae2e59713c284484fa6a392f02b80a4a8a8544749d8dceb956a0", "alt": "On the right a regular hexagon cut into six triangles round its centre b, with one triangle shaded. On the left a regular twelve sided polygon cut into twelve triangles round its centre p, with two opposite triangles shaded, the two lifts of the shaded triangle. An arrow labelled f goes from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,13 +90,11 @@
 <path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.48 0 " transform="matrix(0.993, 0, 0, -0.993, 127.036, 49.844)"/>
 <path fill="#1f2328" d="M 52.42 49.84 C 52.42 48.86 51.62 48.06 50.64 48.06 C 49.66 48.06 48.86 48.86 48.86 49.84 C 48.86 50.83 49.66 51.62 50.64 51.62 C 51.62 51.62 52.42 50.83 52.42 49.84 Z M 52.42 49.84 "/>
 <path fill="#1f2328" d="M 195.11 49.84 C 195.11 48.86 194.32 48.06 193.33 48.06 C 192.35 48.06 191.55 48.86 191.55 49.84 C 191.55 50.83 192.35 51.62 193.33 51.62 C 194.32 51.62 195.11 50.83 195.11 49.84 Z M 195.11 49.84 "/>
-<path fill="#ffffff" fill-opacity="0.85" d="M 47.28 45.47 L 41.8 45.47 C 41.25 45.47 40.8 45.92 40.8 46.46 L 40.8 53.23 C 40.8 53.77 41.25 54.21 41.8 54.21 L 47.28 54.21 C 47.83 54.21 48.27 53.77 48.27 53.23 L 48.27 46.46 C 48.27 45.92 47.83 45.47 47.28 45.47 Z M 47.28 45.47 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="42.29" y="50.846"/>
+<use xlink:href="#glyph-0-0" x="44.335" y="35.667"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 189.98 45.56 L 185.55 45.56 C 185 45.56 184.56 46 184.56 46.55 L 184.56 53.14 C 184.56 53.69 185 54.13 185.55 54.13 L 189.98 54.13 C 190.52 54.13 190.97 53.69 190.97 53.14 L 190.97 46.55 C 190.97 46 190.52 45.56 189.98 45.56 Z M 189.98 45.56 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="186.046" y="52.568"/>
+<use xlink:href="#glyph-0-1" x="191.615" y="39.726"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="119.668" y="44.108"/>

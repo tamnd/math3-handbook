@@ -40,7 +40,7 @@ The third idea carries this over to $B$. Between two grid times a point of incre
 
 @alg:bpth-increase finds the points of increase of a walk in one pass. It keeps the times that no earlier value forbids, and it removes such a time when a lower value follows. The values at the kept times never decrease, so the lower value removes times only from the end of the list.
 
-::: algorithm alg:bpth-increase (The points of increase of a walk)
+::: algorithm alg:bpth-increase (The points of increase of a walk) {lean="none: this library has only a part of the correctness of the algorithm"}
 ```go file=examples/P4/bmpaths/bmpaths.go region=increase
 // PointsOfIncrease returns the times k with b[i] <= b[k] for i <= k and
 // b[k] <= b[j] for j >= k.
@@ -58,9 +58,6 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
-:::
-
-::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (How rare are walks with a point of increase?)

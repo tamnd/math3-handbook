@@ -12,6 +12,9 @@ The functor $F$ is a **Zariski sheaf** if the following holds for each $S$-schem
 A covariant functor $G$ on $k$-algebras is a *Zariski sheaf* if the following holds for all $a_1, \dots, a_r$ that generate the unit ideal of a $k$-algebra $A$. The map $G(A) \to \prod_i G(A_{a_i})$ is injective. Its image is the set of the families with $\xi_i = \xi_j$ in $G(A_{a_ia_j})$ for all $i, j$.
 :::
 
+::: lean def:fop-sheaf
+:::
+
 So $F$ is a sheaf on each scheme $T$, and these sheaves are compatible. For the empty scheme and the empty cover the condition says that $F(\varnothing)$ has one element. For the zero ring we take $r = 0$.
 
 ::: figure fig:fop-sheaf {fig=g13-fop-sheaf width=0.95}

@@ -1,7 +1,7 @@
 ---
 title: Phân thớ tự nhiên
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "8584381f"
+source_hash: "f2ef30aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một điểm của $\mathbb{R}P^n$ là một đường thẳng qua gốc tọa 
 **Phân thớ tự nhiên** trên $\mathbb{R}P^n$ là
 $$ \gamma^1_n = \{ ([\mathbf{x}], \mathbf{v}) \in \mathbb{R}P^n \times \mathbb{R}^{n+1} : \mathbf{v} \in \mathbb{R}\mathbf{x} \} , \qquad ([\mathbf{x}], \mathbf{v}) \mapsto [\mathbf{x}] . $$ {#eq:vbd-tautological}
 Thớ phía trên $[\mathbf{x}]$ chính là đường thẳng $\mathbb{R}\mathbf{x}$. Tổng quát hơn, phân thớ tự nhiên $\gamma^k(\mathbb{R}^n)$ trên đa tạp Grassmann $\mathrm{Gr}(k, \mathbb{R}^n)$ của @def:smf-grassmannian có thớ $S$ phía trên điểm $S$.
+:::
+
+::: lean def:vbd-tautological
 :::
 
 Phân thớ $\gamma^1_n$ là một phân thớ đường con của tích $\mathbb{R}P^n \times \mathbb{R}^{n+1}$. Trên bản đồ afin $U_i = \{ x^i \ne 0 \}$ của @eq:smf-affine-chart, lát cắt

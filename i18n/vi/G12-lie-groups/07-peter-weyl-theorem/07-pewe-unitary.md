@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn unita"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "e1bd2ab2"
+source_hash: "daf7bba9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $L^2(G)$ là một tổng của các biểu diễn có số chiều hữu hạn.
 
 ::: definition def:pewe-unitary (Biểu diễn unita)
 Một [biểu diễn unita]{.idx} của $G$ trên một không gian Hilbert $H$ là một đồng cấu từ $G$ vào nhóm các toán tử unita của $H$ sao cho $g \mapsto gv$ liên tục với mỗi $v \in H$.
+:::
+
+::: lean def:pewe-unitary
 :::
 
 Đòi hỏi tính liên tục theo chuẩn toán tử là quá nhiều. Trong biểu diễn chính quy của đường tròn, cho $a = e^{i\pi/m}$. Khi đó $R_a$ đưa $e^{imt}$ đến số đối của nó, nên $\lVert R_a - I \rVert = 2$, mặc dù $a \to 1$ khi $m \to \infty$.

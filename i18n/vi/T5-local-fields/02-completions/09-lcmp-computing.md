@@ -1,7 +1,7 @@
 ---
 title: "Tính toán tới một độ chính xác cho trước"
 source: content/T5-local-fields/02-completions/09-lcmp-computing.md
-source_hash: "9a743823"
+source_hash: "d3eca9cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Nếu $uw \equiv 1 \pmod{\pi^n}$ thì $w' = w(2 - uw)$ thỏa mãn $uw' \equiv 1
 
 ::: proof
 Đặt $uw = 1 + h$ với $\lvert h \rvert \leq \lvert \pi \rvert^n$. Khi đó $uw' = (1 + h)(1 - h) = 1 - h^2$, và $\lvert h^2 \rvert \leq \lvert \pi \rvert^{2n}$. Phép rút gọn modulo $\pi^n$ ở bước 3 chỉ làm $uw$ thay đổi một bội của $\pi^n$. Sau $r$ vòng, $n = \min(2^r, N)$.
+:::
+
+::: lean prop:lcmp-inverse
 :::
 
 ```go file=examples/T5/completion/completion.go region=inverse

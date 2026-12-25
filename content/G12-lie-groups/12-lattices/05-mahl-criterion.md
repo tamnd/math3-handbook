@@ -8,6 +8,9 @@ In the last two sections the group was given and we studied the quotient. Now we
 The [[space-of-lattices|**space of unimodular lattices**]] is $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$. The point $g\,SL(n, \mathbb{Z})$ is the lattice $g\mathbb{Z}^n$. For $\Lambda \in X_n$ let $\ell(\Lambda)$ be the length of a shortest nonzero vector of $\Lambda$.
 :::
 
+::: lean def:mahl-space-of-lattices
+:::
+
 The word *unimodular* means here that the covolume is $1$. The topology is that of the quotient: $\Lambda_k \to \Lambda$ if and only if there are bases of $\Lambda_k$ that converge to a basis of $\Lambda$. This follows from the local sections of @thm:gsub-quotient. By @thm:mahl-finite-volume the space $X_n$ has one $SL(n, \mathbb{R})$-invariant probability measure. We write $\lambda_1$ for it. A *random lattice* is a random point of $X_n$ with this law.
 
 The function $\ell$ is continuous. In fact, for $h \in SL(n, \mathbb{R})$ each vector $v$ satisfies $|v|/\lVert h^{-1} \rVert \le |hv| \le \lVert h \rVert |v|$. Therefore

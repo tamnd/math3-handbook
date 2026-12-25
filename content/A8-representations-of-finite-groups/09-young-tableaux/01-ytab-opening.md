@@ -12,10 +12,16 @@ Let $\lambda$ be a partition of $n$, identified with its Young diagram (@def:sym
 A **Young tableau** of shape $\lambda$ is a filling of the diagram of $\lambda$ with the numbers $1, \dots, n$, one number in each box. We write $t(i, j)$ for the number in the box $(i, j)$.
 :::
 
+::: lean def:ytab-tableau
+:::
+
 So a Young tableau is a bijection from the boxes to $\{1, \dots, n\}$, and there are $n!$ of them for each shape. These are the fillings of @def:symr-tabloid. The group $S_n$ acts on them: $\sigma t$ is the tableau with $(\sigma t)(i, j) = \sigma(t(i, j))$. This action is free and transitive, so for two tableaux $t$ and $s$ of the same shape there is exactly one $\sigma$ with $s = \sigma t$.
 
 ::: definition def:ytab-standard (Standard Young tableau)
 A Young tableau is a **standard Young tableau** if its numbers increase from left to right along each row and from top to bottom along each column.
+:::
+
+::: lean def:ytab-standard
 :::
 
 In a standard tableau the number $1$ sits in the box $(1, 1)$, and the number $n$ sits in a box that ends both its row and its column. The standard tableaux of shape $\lambda$ are the fillings that @sec:symr-lattice matched with the paths to $\lambda$ in Young's lattice. So their number is $f^\lambda$. For $(3, 2)$ the five standard tableaux of @fig:ytab-opening have the rows
@@ -28,6 +34,9 @@ A tableau $t$ cuts $\{1, \dots, n\}$ in two ways: into the sets of numbers of it
 
 ::: definition def:ytab-row-column-groups (Row group and column group)
 Let $t$ be a Young tableau. The row group $R_t$ is the group of the permutations $\sigma \in S_n$ that map the set of numbers of each row of $t$ onto itself. The column group $C_t$ is the group of the permutations that map the set of numbers of each column of $t$ onto itself.
+:::
+
+::: lean def:ytab-row-column-groups
 :::
 
 Let $t_0$ be the tableau with the numbers $1, \dots, n$ in order along the rows. Then $R_{t_0}$ is the Young subgroup $S_\lambda$ of @def:symr-young-subgroup. In general $R_t \cong S_{\lambda_1} \times S_{\lambda_2} \times \cdots$ and $C_t \cong S_{\lambda'_1} \times S_{\lambda'_2} \times \cdots$. Three facts are used again and again.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.24pt" height="154.87pt" viewBox="0 0 213.24 154.87">
 <!-- figure n2-box-partition from figs/N2/n2-box-partition.py, function partition; fig:mult-box-partition -->
-<metadata id="m3-figure">{"name": "n2-box-partition", "source": "figs/N2/n2-box-partition.py", "function": "partition", "labels": ["fig:mult-box-partition"], "sha256": "3af1177b590df5057b19b3009a33557b70d61b2237a68ac764afca5fd9193e51", "alt": "A rectangle from 0 to 3 along x and from 0 to 2 along y, cut by three vertical lines and two horizontal lines into twelve smaller rectangles of different sizes. The cut points x_0 to x_4 and y_0 to y_3 are labelled on the axes, and the rectangle R in the second column and the third row is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "n2-box-partition", "source": "figs/N2/n2-box-partition.py", "function": "partition", "labels": ["fig:mult-box-partition"], "sha256": "907740d296e286f511083dbd31a8efb709af549fde0aecf14fd80af237b7c25e", "alt": "A rectangle from 0 to 3 along x and from 0 to 2 along y, cut by three vertical lines and two horizontal lines into twelve smaller rectangles of different sizes. The cut points x_0 to x_4 and y_0 to y_3 are labelled on the axes, and the rectangle R in the second column and the top row is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

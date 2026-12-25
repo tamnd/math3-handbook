@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.99pt" height="171.23pt" viewBox="0 0 299.99 171.23">
 <!-- figure n4-foe-rk-errors from figs/N4/n4-foe-rk-errors.py, function rk_errors; fig:foe-rk-errors -->
-<metadata id="m3-figure">{"name": "n4-foe-rk-errors", "source": "figs/N4/n4-foe-rk-errors.py", "function": "rk_errors", "labels": ["fig:foe-rk-errors"], "sha256": "d4e13853f6d75d55836f087e9ac41f14c1e538e36fd63f46cab1d93e172f6012", "alt": "Three rows of six points on logarithmic axes, error against step. The points of Euler's method lie on a line of slope 1, from about 0.1 down to 0.004. The points of Heun's method lie on a line of slope 2, from 0.004 down to 0.000004. The points of the Runge-Kutta method lie on a line of slope 4, from 0.000002 down to about 10 to the power -11."}</metadata>
+<metadata id="m3-figure">{"name": "n4-foe-rk-errors", "source": "figs/N4/n4-foe-rk-errors.py", "function": "rk_errors", "labels": ["fig:foe-rk-errors"], "sha256": "2ecae7cb427530ba4bd5cb8d21a08906fab300d8bf9390939b25ebede2946d4f", "alt": "Three rows of six points on logarithmic axes, error against step. The points of Euler's method lie on a line of slope 1, from about 0.1 down to 0.004. The points of Heun's method lie on a line of slope 2, from 0.004 down to 0.000004. The points of the Runge-Kutta method lie on a line of slope 4, from 0.000002 down to about 2 times 10 to the power -12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

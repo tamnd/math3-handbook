@@ -14,7 +14,7 @@ $$ v = \nabla f_i(x) - \nabla f_i(\tilde x) + \nabla f(\tilde x) . $$ {#eq:sgd-s
 The method SVRG runs in epochs. Each epoch computes $\nabla f(\tilde x)$, starts at $x_0 = \tilde x$, makes $m$ steps $x_{t+1} = x_t - \eta v_t$ with the gradient @eq:sgd-svrg-gradient at $x_t$ and a new uniform index $i_t$ at each step, and then sets a new snapshot.
 :::
 
-::: algorithm alg:sgd-svrg (SVRG)
+::: algorithm alg:sgd-svrg (SVRG) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: the terms $f_1, \dots, f_n$ with a rule for $\nabla f_i$, a start $\tilde x_0$, a step $\eta$, a count $m$ of inner steps, and a count $S$ of epochs.
 1. set $\tilde x = \tilde x_0$
 2. for $s = 1, \dots, S$:
@@ -40,7 +40,7 @@ for j := range x { // v = ∇f_i(x) − ∇f_i(x̃) + ∇f(x̃)
 
 Line 8 takes the last inner iterate as the new snapshot, as is usual in practice. The proof below uses a variant: the new snapshot is $x_t$ for an index $t$ drawn uniformly from $\{0, \dots, m - 1\}$.
 
-::: proposition prop:sgd-svrg-variance (The SVRG gradient)
+::: proposition prop:sgd-svrg-variance (The SVRG gradient) {lean="none: the variance bound needs the co coercivity of smooth convex functions, which Mathlib does not have"}
 Let each $f_i$ be convex and L-smooth, and let $x^*$ minimize $f$. The SVRG gradient @eq:sgd-svrg-gradient with a uniform index satisfies $\mathbb{E}\, v = \nabla f(x)$ and
 $$ \mathbb{E} \lVert v \rVert^2 \le 4L \big( f(x) - f^* + f(\tilde x) - f^* \big) . $$ {#eq:sgd-svrg-variance}
 :::
@@ -57,7 +57,7 @@ So the mean square of the SVRG gradient vanishes when $x$ and $\tilde x$ tend to
 
 ## The linear rate
 
-::: theorem thm:sgd-svrg-rate (Linear rate of SVRG)
+::: theorem thm:sgd-svrg-rate (Linear rate of SVRG) {lean="none: Mathlib has no convergence rates for variance reduced methods"}
 Let each $f_i$ be convex and L-smooth, and let $f$ be strongly convex with the modulus $\mu$. Run SVRG with a step $\eta < 1/(2L)$, $m$ inner steps, and the new snapshot drawn uniformly from the inner iterates $x_0, \dots, x_{m-1}$. If
 $$ \rho = \frac{1}{\mu \eta (1 - 2L\eta) m} + \frac{2L\eta}{1 - 2L\eta} < 1 , $$ {#eq:sgd-svrg-rho}
 then the snapshots satisfy $\mathbb{E} f(\tilde x_s) - f^* \le \rho^s \big( f(\tilde x_0) - f^* \big)$.
@@ -70,7 +70,7 @@ The plan of the proof (details in @exr:sgd-svrg-rate-proof):
 
 The choice $\eta = 1/(10L)$ and $m = 50L/\mu$ gives $\rho = \frac14 + \frac14 = \frac12$. The ratio $\kappa = L/\mu$ plays the role of a condition number, with the constant $L$ of the terms.
 
-::: corollary cor:sgd-total-cost (Cost of SVRG)
+::: corollary cor:sgd-total-cost (Cost of SVRG) {lean="none: the proof needs the convergence rate of SVRG, which Mathlib does not have"}
 Under the conditions of @thm:sgd-svrg-rate, let $\kappa = L/\mu$, $\eta = 1/(10L)$ and $m \ge 50\kappa$. Then $\mathbb{E} f(\tilde x_s) - f^* \le \varepsilon \big( f(\tilde x_0) - f^* \big)$ after $s = \lceil \log_2(1/\varepsilon) \rceil$ epochs, at the cost of $(n + 2m) s$ gradients of terms. With $m = \lceil 50 \kappa \rceil$, this is $O\big( (n + \kappa) \log(1/\varepsilon) \big)$.
 :::
 

@@ -16,6 +16,9 @@ As modules over $R = \mathbb{Z}/6$, the submodules $3R = \{0, 3\} \cong \mathbb{
 In $R$, $3^2 = 9 = 3$, $4^2 = 16 = 4$, $3 + 4 = 1$ and $3 \cdot 4 = 0$. So $3$ is an idempotent and $4 = 1 - 3$, and @eq:proj-ring-split gives $R = 3R \oplus 4R$, with both summands projective. A free $R$-module of rank $n$ has $6^n$ elements, and $3R$ and $4R$ have $2$ and $3$. So they are not free.
 :::
 
+::: lean prop:proj-crt-summands
+:::
+
 @fig:proj-crt shows the two idempotents. The same holds for every product $R = R_1 \times R_2$ of two nonzero rings: the left ideal $R_1 \times 0$ is projective, and it is not free when $R_1$ and $R_2$ are finite, by counting elements as above.
 
 ::: figure fig:proj-crt {fig=a6-proj-crt width=0.9}
@@ -48,6 +51,9 @@ Let $R$ be a principal ideal domain. Every finitely generated projective $R$-mod
 
 ::: proof
 Let $P$ be finitely generated and projective. By @thm:proj-equivalent, $P$ is a direct summand of some $R^n$, so it is a submodule of $R^n$. A submodule of $R^n$ over a principal ideal domain is free (@thm:snf-submodule-free).
+:::
+
+::: lean thm:proj-pid-free
 :::
 
 So over $\mathbb{Z}$, over $k[x]$ and over a field, the finitely generated projective modules are the free ones, and a module such as $\mathbb{Z}/n$ with $n \geq 2$ is not projective. The theorem holds without the condition "finitely generated", since a submodule of any free module over a principal ideal domain is free, but A4 proved the finite case only. The examples above show that the theorem can fail when $R$ has idempotents other than $0$ and $1$, for instance in a product of rings or in a matrix ring. The next section shows that it also fails for a domain that is not a principal ideal domain.

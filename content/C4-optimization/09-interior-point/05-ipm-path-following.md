@@ -4,7 +4,7 @@ title: Path-following for linear programs
 
 For a linear program the barrier method has a sharper form. Take the standard form @eq:lpsx-standard and its dual @eq:lpsx-dual, with the dual slack $s = c - A^{\mathsf T} y$. Let $A$ have rank $m$. The barrier of $x \ge 0$ is $-\sum_j \log x_j$, and we write the parameter as $\mu = 1/t$, so that the centering problem is "minimize $\langle c, x \rangle - \mu \sum_j \log x_j$ subject to $Ax = b$". Its optimality conditions treat $x$, $y$ and $s$ alike.
 
-::: proposition prop:ipm-relaxed-kkt (The central path of a linear program)
+::: proposition prop:ipm-relaxed-kkt (The central path of a linear program) {lean="none: the proof needs Lagrange multipliers for linear constraints with a long argument on the range of the transpose"}
 Let $\mu > 0$ and $x > 0$ with $Ax = b$. Then $x$ minimizes $\langle c, x \rangle - \mu \sum_j \log x_j$ on $\{ Ax = b \}$ if and only if there are $y$ and $s$ with
 $$ A^{\mathsf T} y + s = c , \qquad x_j s_j = \mu \quad (j = 1, \dots, n) . $$ {#eq:ipm-relaxed-kkt}
 Then $s > 0$, and the gap @eq:lpsx-gap of the pair is $\langle c, x \rangle - \langle b, y \rangle = \langle x, s \rangle = n \mu$.
@@ -32,7 +32,7 @@ The equations of @eq:ipm-relaxed-kkt with the target $\sigma \mu$ in place of $\
 $$ \begin{bmatrix} A & 0 & 0 \\ 0 & A^{\mathsf T} & I \\ S & 0 & X \end{bmatrix} \begin{bmatrix} \Delta x \\ \Delta y \\ \Delta s \end{bmatrix} = \begin{bmatrix} r_p \\ r_d \\ r_c \end{bmatrix} , $$ {#eq:ipm-newton-system}
 with the residuals $r_p = b - Ax$, $r_d = c - A^{\mathsf T} y - s$ and $r_c = \sigma \mu e - XSe$. At a feasible point $r_p = 0$ and $r_d = 0$. The choice $\sigma = 1$ aims at the point of the path with the same $\mu$, and $\sigma = 0$ aims at the solution. The short-step method takes a $\sigma$ close to $1$ and the full step.
 
-::: algorithm alg:ipm-short-step (Short-step path-following)
+::: algorithm alg:ipm-short-step (Short-step path-following) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: a point $(x, y, s) \in \mathcal{N}_2(0.4)$ and a tolerance $\varepsilon > 0$.
 1. set $\sigma = 1 - 0.4/\sqrt n$
 2. while $\mu = \langle x, s \rangle / n \ge \varepsilon$:
@@ -57,7 +57,7 @@ The function `Newton` solves @eq:ipm-newton-system by the normal equations of th
 
 The step changes the products $x_j s_j$ by a linear part, which the system fixes, and by the second-order part $\Delta x_j \Delta s_j$. The analysis bounds the second-order part.
 
-::: proposition prop:ipm-newton-stays-near (The second-order term)
+::: proposition prop:ipm-newton-stays-near (The second-order term) {lean="none: the norm bounds on the Newton step need a long chain of estimates that Mathlib does not have"}
 Let $(x, y, s) \in \mathcal{N}_2(\theta)$, and let $(\Delta x, \Delta y, \Delta s)$ solve @eq:ipm-newton-system with $r_p = 0$, $r_d = 0$ and $r_c = \sigma \mu e - XSe$. Then $\langle \Delta x, \Delta s \rangle = 0$ and
 $$ \lVert \Delta X \Delta S e \rVert \le \frac{\theta^2 + n (1 - \sigma)^2}{2^{3/2} (1 - \theta)} \, \mu . $$
 :::
@@ -68,7 +68,7 @@ The plan of the proof has three steps, and @exr:ipm-newton-stays-near-proof asks
 2. For vectors $u$ and $v$ with $\langle u, v \rangle \ge 0$, the bound $u_j v_j \le \frac14 (u_j + v_j)^2$ gives $\lVert UVe \rVert \le 2^{-3/2} \lVert u + v \rVert^2$, with $U = \operatorname{diag}(u)$ and $V = \operatorname{diag}(v)$. With $D = XS^{-1}$, apply it to $u = D^{-1/2} \Delta x$ and $v = D^{1/2} \Delta s$, for which $u + v = (XS)^{-1/2} r_c$ by the third row.
 3. Since $\sum_j x_j s_j = n \mu$, the vectors $XSe - \mu e$ and $e$ are orthogonal, and $\lVert r_c \rVert^2 = \lVert XSe - \mu e \rVert^2 + n (1 - \sigma)^2 \mu^2 \le (\theta^2 + n(1 - \sigma)^2) \mu^2$. Divide by $\min_j x_j s_j \ge (1 - \theta) \mu$.
 
-::: theorem thm:ipm-short-step (The short-step method)
+::: theorem thm:ipm-short-step (The short-step method) {lean="none: Mathlib has no convergence results for interior point methods"}
 Let @alg:ipm-short-step start at $(x_0, y_0, s_0) \in \mathcal{N}_2(0.4)$ with the duality measure $\mu_0$. Then every iterate lies in $\mathcal{N}_2(0.4)$, the duality measure of the iterate $k$ is $\mu_k = \sigma^k \mu_0$, and $\mu_k < \varepsilon$ for every
 $$ k \ge 2.5 \sqrt n \, \log \frac{\mu_0}{\varepsilon} . $$
 :::

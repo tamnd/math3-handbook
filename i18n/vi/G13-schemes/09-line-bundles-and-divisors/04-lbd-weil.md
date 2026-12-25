@@ -1,7 +1,7 @@
 ---
 title: "Ước Weil"
 source: content/G13-schemes/09-line-bundles-and-divisors/04-lbd-weil.md
-source_hash: "9d8c5146"
+source_hash: "c35c1e28"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong mục này, $X$ là một lược đồ Noether nguyên chuẩn tắc vớ
 
 ::: definition def:lbd-weil (Ước nguyên tố, ước Weil)
 Một **ước nguyên tố trên một lược đồ** $X$ là một lược đồ con đóng nguyên $Y$ có đối chiều $1$. Một **ước Weil** trên $X$ là một phần tử $D = \sum_Y n_Y Y$ của nhóm abel tự do $\operatorname{Div}(X)$ trên các ước nguyên tố: $n_Y \in \mathbb{Z}$, và chỉ có hữu hạn $n_Y$ khác $0$. Ước $D$ là *hữu hiệu*, viết là $D \geq 0$, nếu mọi $n_Y \geq 0$.
+:::
+
+::: lean def:lbd-weil
 :::
 
 Một lược đồ con đóng nguyên được xác định bởi điểm tổng quát của nó. Vậy các ước nguyên tố ứng với các điểm $y$ có $\dim\mathcal{O}_{X, y} = 1$. Một vành địa phương như vậy là Noether và đóng nguyên. Vậy nó là một vành định giá rời rạc (@thm:dede-dvr), với một định giá $v_Y : K^\times \to \mathbb{Z}$. Ta gọi $v_Y(f)$ là *cấp* của $f$ dọc theo $Y$. Nếu nó dương thì $f$ có một không điểm dọc theo $Y$, và nếu nó âm thì hàm có một cực điểm.

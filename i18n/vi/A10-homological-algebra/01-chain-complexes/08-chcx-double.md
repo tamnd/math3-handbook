@@ -1,7 +1,7 @@
 ---
 title: "Phức kép"
 source: content/A10-homological-algebra/01-chain-complexes/08-chcx-double.md
-source_hash: "bf5b546a"
+source_hash: "349b98ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **phức kép** $C$ trong một phạm trù cộng tính là một họ c�
 $$ d_I^2 = 0, \qquad d_{II}^2 = 0, \qquad d_I d_{II} = d_{II} d_I . $$
 Giả sử với mỗi $n$ chỉ có hữu hạn $C^{p,q}$ với $p + q = n$ là khác không. **Phức toàn phần** $\operatorname{Tot}(C)$ có các số hạng và vi phân
 $$ \operatorname{Tot}(C)^n = \bigoplus_{p+q=n} C^{p,q}, \qquad D = d_I + (-1)^p d_{II} \ \text{ trên } C^{p,q} . $$ {#eq:chcx-total}
+:::
+
+::: lean def:chcx-total
 :::
 
 Chỉ số thứ nhất là chỉ số ngang, và các hình vuông giao hoán. Dấu biến chúng thành các hình vuông phản giao hoán, nên $D^2 = 0$: hai đường đi từ $C^{p,q}$ đến $C^{p+1,q+1}$ cho $(-1)^{p+1} d_{II}d_I + (-1)^p d_I d_{II} = 0$. Khi có vô hạn số hạng trên một đường chéo, có hai phức toàn phần, $\operatorname{Tot}^{\oplus}$ với các tổng trực tiếp và $\operatorname{Tot}^{\Pi}$ với các tích, nếu phạm trù có các tổng và các tích đếm được này. Chúng có thể có đối đồng điều khác nhau (@exr:chcx-two-totals). Tích tensor $A \otimes_R B$ là $\operatorname{Tot}^{\oplus}$ của phức kép $A^p \otimes_R B^q$. @fig:chcx-total cho thấy các đường chéo.

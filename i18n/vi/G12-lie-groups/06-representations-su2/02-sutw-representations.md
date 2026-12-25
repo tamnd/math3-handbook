@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn và đặc trưng"
 source: content/G12-lie-groups/06-representations-su2/02-sutw-representations.md
-source_hash: "1cb9c52e"
+source_hash: "3054fb76"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong chương này, $dg$ là độ đo Haar của một nhóm compact $G$ với
 Cho $G$ là một nhóm Lie và $V$ là một không gian vectơ thực hoặc phức có số chiều hữu hạn. Một **biểu diễn liên tục** của $G$ trên $V$ là một đồng cấu liên tục từ $G$ vào $GL(V)$. Ta viết $gv$ cho ảnh của $v \in V$ qua $g \in G$.
 
 Nếu $V$ là một không gian Hilbert có số chiều vô hạn thì mỗi $g$ phải tác động bởi một ánh xạ tuyến tính bị chặn, với $(gh)v = g(hv)$ và $ev = v$. Ánh xạ $g \mapsto gv$ từ $G$ vào $V$ phải liên tục với mỗi $v \in V$.
+:::
+
+::: lean def:sutw-representation
 :::
 
 Trong số chiều hữu hạn, điều kiện với mỗi $v$ giống như điều kiện đầu: áp dụng nó cho các vectơ của một cơ sở. Trong chương này, mỗi biểu diễn có số chiều hữu hạn, trừ các không gian hàm trong các Mục 6.6 và 6.7.
@@ -31,6 +34,9 @@ Cho $V$ và $W$ là các biểu diễn phức bất khả quy của $G$ có số
 Hạt nhân và ảnh của $A$ bất biến. Nếu $A \ne 0$ thì hạt nhân là $0$ và ảnh là $W$. Trong phần 2, cho $c$ là một trị riêng của $A$. Khi đó $A - c \cdot 1$ là một $G$-ánh xạ không phải là song ánh, nên nó bằng $0$ theo phần 1.
 :::
 
+::: lean prop:sutw-schur
+:::
+
 Đây là [[schur-lemma|bổ đề Schur]] cho các nhóm. Nếu $V = V_1 \oplus \dots \oplus V_r$ với các $V_i$ bất khả quy, và $W$ bất khả quy, thì các $G$-ánh xạ $W \to V$ tạo thành một không gian có số chiều bằng số các $V_i$ đẳng cấu với $W$. Vậy số này chỉ phụ thuộc vào $V$. Ta gọi nó là bội của $W$ trong $V$.
 
 ::: lemma lem:sutw-orthogonal (Các phần trực giao) {lean="none: thư viện này chưa phát biểu kết quả này"}
@@ -43,6 +49,9 @@ Phép chiếu trực giao lên $W$ là một $G$-ánh xạ, vì $W$ và $W^\perp
 
 ::: definition def:sutw-character (Đặc trưng)
 Cho $V$ là một biểu diễn liên tục phức của $G$ có số chiều hữu hạn. **Đặc trưng của biểu diễn liên tục** $V$ là hàm $\chi_V \colon G \to \mathbb{C}$ mà $\chi_V(g)$ là vết của $g$ trên $V$.
+:::
+
+::: lean def:sutw-character
 :::
 
 Đặc trưng liên tục, $\chi_V(e) = \dim V$, và $\chi_V(hgh^{-1}) = \chi_V(g)$. Một hàm có tính chất cuối được gọi là một [hàm lớp]{.idx}. Các biểu diễn đẳng cấu có cùng đặc trưng. Từ vết của các ma trận khối ta được

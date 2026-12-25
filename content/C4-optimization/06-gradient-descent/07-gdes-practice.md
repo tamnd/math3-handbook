@@ -45,7 +45,7 @@ with a modest constant $c$. A backward stable solver of $Ax = b$ gives the same 
 $$ f\Bigl( x - \frac{g_i}{A_{ii}} e_i \Bigr) = f(x) - \frac{g_i^2}{2 A_{ii}} . $$ {#eq:gdes-coordinate-decrease}
 The step needs one row of $A$, so $n$ coordinate steps, a sweep, cost about as much as one gradient step.
 
-::: algorithm alg:gdes-coordinate (Coordinate descent on a quadratic)
+::: algorithm alg:gdes-coordinate (Coordinate descent on a quadratic) {lean="none: the routine may draw random coordinates and works with floating point numbers, so its output has no exact value to prove"}
 Input: a symmetric positive definite $n \times n$ matrix $A$, a vector $b$, a start $x_0$, the count $N$ of steps, and an order (cyclic or random).
 1. set $x \leftarrow x_0$ and $k \leftarrow 0$
 2. if $k = N$: stop
@@ -63,7 +63,7 @@ x[i] -= gi / q.A[i][i]               // the minimum of f along the coordinate i
 
 Nesterov proved rates of this kind for the random order [@nesterov2012].
 
-::: proposition prop:gdes-coordinate (Rate of random coordinate descent)
+::: proposition prop:gdes-coordinate (Rate of random coordinate descent) {lean="none: the claim is about expected values for random coordinates, which needs probability that Mathlib does not link to this method"}
 Let $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ with $A$ symmetric positive definite, $\mu = \lambda_{\min}(A)$ and $L_{\max} = \max_i A_{ii}$. Coordinate descent in the random order satisfies
 $$ \mathbb{E} \bigl[ f(x_{k+1}) - f^* \bigm| x_k \bigr] \le \Bigl( 1 - \frac{\mu}{n L_{\max}} \Bigr) \bigl( f(x_k) - f^* \bigr) , $$ {#eq:gdes-coordinate-rate}
 and so $\mathbb{E} \bigl[ f(x_k) - f^* \bigr] \le \bigl( 1 - \mu / (n L_{\max}) \bigr)^k \bigl( f(x_0) - f^* \bigr)$.

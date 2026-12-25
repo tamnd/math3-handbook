@@ -6,7 +6,7 @@ The group $G$ acts on the functions on $G$ from two sides. For $a \in G$ let
 $$ (L_ah)(g) = h(a^{-1}g) , \qquad (R_ah)(g) = h(ga) . $$ {#eq:pewe-translations}
 Then $L_aL_b = L_{ab}$ and $R_aR_b = R_{ab}$, and each $L_a$ commutes with each $R_b$. In $L^2(G)$ these maps are unitary, because $\mu_G$ is invariant from both sides.
 
-::: definition def:pewe-regular (Regular representation)
+::: definition def:pewe-regular (Regular representation) {lean="none: this library has the action only on functions, not on the square integrable classes"}
 The **regular representation on $L^2(G)$** is the action of $G$ by the maps $R_a$. The left regular representation is the action by the maps $L_a$.
 :::
 
@@ -17,6 +17,9 @@ These actions are continuous: for each $h \in L^2(G)$ the map $a \mapsto R_ah$ f
 ::: definition def:pewe-convolution (Convolution)
 For $f, h \in L^2(G)$ the **convolution on a compact group** is
 $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . $$ {#eq:pewe-convolution}
+:::
+
+::: lean def:pewe-convolution
 :::
 
 The second form comes from $x = gy^{-1}$, and this substitution keeps $\mu_G$. If $f, h \ge 0$ are the densities of two independent random elements $g_2$ and $g_1$ of $G$, then $f * h$ is the density of $g_2g_1$.

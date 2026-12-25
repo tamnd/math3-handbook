@@ -38,9 +38,10 @@ FINE, COARSE = lifted(480), lifted(24)
 for ps, th in (FINE, COARSE):
     assert np.isclose(ps[0], 1) and np.isclose(ps[-1], 1) and math.isclose(th[-1], 2 * math.pi)
 assert -0.5 < min(FINE[1]) < -0.2 and np.allclose(FINE[1][::20], COARSE[1])
-ALT = ("On the left the unit disc and a closed curve that runs around it once. The curve has a small loop on the right and "
-       "one on the left, and it touches the disc there. On the right the angle as a function of t from 0 to 1. It first "
-       "falls a little below 0 and then rises to 2 pi. Dots mark 25 times.")
+ALT = ("On the left the unit disc and a closed curve that runs around it once. The curve has a small loop on the "
+       "right and one on the left, and it touches the disc there. On the right the angle as a function of t from 0 "
+       "to 1. It first falls a little below 0, then rises with a small dip at pi, goes a little above 2 pi and ends "
+       "at 2 pi. Dots mark 25 times.")
 
 
 @figure("g12-lcor-winding", size=(FULL, 2.5), panels=2, share=False, alt=ALT)

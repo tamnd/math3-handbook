@@ -8,6 +8,9 @@ Let $\Gamma$ be a discrete subgroup of a Lie group $G$. It is closed. For if ele
 A discrete subgroup $\Gamma$ of a Lie group $G$ is a **lattice in $G$** if $G/\Gamma$ has a $G$-invariant Radon measure $\lambda$ with $0 < \lambda(G/\Gamma) < \infty$. The lattice is *cocompact* if $G/\Gamma$ is compact.
 :::
 
+::: lean def:mahl-lattice
+:::
+
 In words, a [[lattice-in-lie-group|lattice in a Lie group]] is a discrete subgroup with a quotient of finite volume.
 
 ::: proposition prop:mahl-unimodular (A group with a lattice is unimodular) {lean="none: Mathlib has the modular function, but not this result for groups with a lattice"}

@@ -22,11 +22,13 @@ C, R = np.array([0.0, 0.4]), 0.35
 ts = np.linspace(0, 2 * np.pi, 145)
 disc = [C + R * np.array([np.cos(t), np.sin(t)]) for t in ts]
 assert all(f(p)[0] >= 0 for p in disc)
+# the right half of the disc has the same image as the whole disc
+half = [C + R * np.array([np.cos(t), np.sin(t)]) for t in np.linspace(-np.pi / 2, np.pi / 2, 73)]
 
 ALT = ("Left: the plane with a dashed vertical line through the origin and four vertical lines, two on each side, "
        "and a small disc centred on the dashed line. Right: the half-plane to the right of a vertical edge; the two "
-       "lines at the same distance from the dashed line land on one line, and the disc lands on a half-disc that "
-       "touches the edge.")
+       "lines at the same distance from the dashed line land on one line, and the disc lands on a flat cap with its "
+       "straight side on the edge.")
 
 XS = (-1, -0.5, 0.5, 1)
 COL = {0.5: "ink", 1: "accent"}
@@ -50,7 +52,7 @@ def fold_map(a, b):
     b.segment((0, -1.0), (0, 1.2), color="muted", width=1.0, dash="dashed")
     for x in (0.5, 1):
         b.segment((x * x, -1.0), (x * x, 1.2), color=COL[x], width=0.8)
-    b.region([f(p) for p in disc], color="accent", k=0.75, edge="accent")
+    b.region([f(p) for p in half], color="accent", k=0.75, edge="accent")
     b.label((0.25, -1.0), "u = 1/4", pos="below", size="footnotesize")
     b.label((1, -1.0), "u = 1", pos="below", size="footnotesize")
     b.caption = "the image $u \\ge 0$"

@@ -80,6 +80,9 @@ example {k G V : Type*} [CommRing k] [Group G] [AddCommGroup V] [Module k V]
 ```
 :::
 
+::: lean exr:rgal-lean-inverse
+:::
+
 ::: exercise exr:rgal-abelian-closed {level=3}
 Let $k$ be an algebraically closed field of any characteristic.
 

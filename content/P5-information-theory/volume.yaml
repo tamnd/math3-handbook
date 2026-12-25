@@ -1,0 +1,21 @@
+code: P5
+title: Information Theory
+slug: information-theory
+level: graduate
+year: 5
+budget: 475
+prerequisites: [P1, N3]
+lean_lib: P5
+chapters:
+  - 01-entropy
+  - 02-divergence-information
+  - 03-entropy-inequalities
+  - 04-equipartition
+  - 05-source-coding
+  - 06-universal-coding
+  - 07-channel-capacity
+  - 08-fano-converse
+  - 09-channel-coding
+  - 10-gaussian-channel
+  - 11-rate-distortion
+  - 12-multiuser-channels

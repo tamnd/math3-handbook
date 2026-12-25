@@ -32,9 +32,9 @@ assert all(min(abs(x / 1000 - d) for d in DS) < DELTA for x in range(1001))
 assert all(abs(f(d) - g(d)) <= 0.1 for d in DS)
 assert abs(X - D) < DELTA and abs(f(X) - f(D)) < EPS / 3 and abs(g(X) - g(D)) < EPS / 3
 XS = [i / 400 for i in range(401)]
-ALT = ("Axes with x from 0 to 1. Two close wavy curves f and g. Five points d_1 to d_5 on the x-axis, each with a short "
-       "bar of length 2 delta under it, and the bars cover the interval. Dots mark f and g above each d_i. Near d_5 a "
-       "point x is marked, and dashed vertical lines join the values of f and g at x and at d_5.")
+ALT = ("Axes with x from 0 to 1. Two close wavy curves f_n and f_m. Five points d_1 to d_5 on the x-axis, each with "
+       "a short bar of length 2 delta under it, and the bars cover the interval. Dots mark both curves above each "
+       "d_i. Near d_5 a point x is marked, and dashed vertical lines join the two curves at x and at d_5.")
 
 
 @figure("n3-asc-grid-proof", size=(FULL * 0.65, 2.3), aspect="auto", alt=ALT)

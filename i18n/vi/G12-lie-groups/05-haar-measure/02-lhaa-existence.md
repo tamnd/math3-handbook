@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Haar trái"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "d1a7bb4b"
+source_hash: "0dac4e95"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $g \in G$ và $A \subseteq G$, cho $gA = \{ ga : a \in A \}$ và $Ag = \{ 
 
 ::: definition def:lhaa-left-haar (Độ đo Haar trái và phải)
 Một **độ đo Haar trái** trên $G$ là một độ đo Radon $\mu \ne 0$ trên $G$ với $\mu(gA) = \mu(A)$ với mọi $g \in G$ và mọi tập Borel $A$. Một độ đo Haar phải thì thay vào đó có $\mu(Ag) = \mu(A)$.
+:::
+
+::: lean def:lhaa-left-haar
 :::
 
 Đó là [[haar-measure|độ đo Haar]] của N6 cho một nhóm Lie. Với một hàm, điều này nghĩa là $\int_G f(gx) \, d\mu(x) = \int_G f(x) \, d\mu(x)$ với mỗi hàm Borel $f \ge 0$ và mỗi $g \in G$. Trong $\mathbb{R}^n$, nhóm giao hoán, và độ đo Lebesgue là một ví dụ.
@@ -65,6 +68,9 @@ $$ \int_G\!\int_G h\big( (xy)^{-1}x, \, xy \big) \, d\nu(y) \, d\mu(x) = \int_G\
 Ở đây $h(y^{-1}, xy) = f(y^{-1})\varphi(x)/D(y^{-1})$. Ta được
 $$ \int_G f \, d\mu = \int_G \varphi \, d\mu \cdot \int_G \frac{f(y^{-1})}{D(y^{-1})} \, d\nu(y) . $$ {#eq:lhaa-ratio}
 Nhân tử cuối không chứa $\mu$. Cùng công thức đó đúng với $\nu$ thay cho $\mu$. Vì $\int\varphi \, d\mu > 0$ và $\int\varphi \, d\nu > 0$, ta có $\int f \, d\nu = c\int f \, d\mu$ với $c = \int\varphi \, d\nu/\int\varphi \, d\mu$ cho mọi $f$. Vậy $\nu = c\mu$ theo tính duy nhất trong @thm:rmk-riesz.
+:::
+
+::: lean thm:lhaa-haar
 :::
 
 N6 phát biểu cùng định lý này cho mọi nhóm compact địa phương (@thm:rmk-haar). Với các nhóm đó, sự tồn tại cần một cách dựng khác, vì không có các dạng.

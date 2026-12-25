@@ -32,8 +32,8 @@ for r0, r1 in zip(RADII, RADII[1:]):
 
 ALT = ("Two panels in the complex plane. Left: four circles about 0 with the radii 1/4, 1/2, 3/4 and 1, inside the "
        "shaded closed disc. Right: their images under w + 0.4 w^2: four nested closed curves about 0, the outer one "
-       "drawn darker, a bean shape with a dent on the left at -0.6, reaching from about -0.71 to 1.4, with the "
-       "region inside it shaded. The origin is marked on both sides.")
+       "drawn thicker and in another colour, a bean shape with a dent on the left at -0.6, reaching from about -0.71 "
+       "to 1.4, with the region inside it shaded. The origin is marked on both sides.")
 
 
 @figure("n7-gelf-disc", size=(FULL, 2.2), panels=2, share=True, aspect="equal", alt=ALT)

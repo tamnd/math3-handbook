@@ -14,6 +14,9 @@ Let $L/K$ be a finite extension of degree $n$. Then every $\alpha \in L$ is alge
 The $n + 1$ elements $1, \alpha, \dots, \alpha^n$ of the space $L$ of dimension $n$ are linearly dependent over $K$. A dependence $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ with some $c_i \neq 0$ gives a nonzero polynomial with the root $\alpha$. The degree divides $n$ by @cor:fext-degree-divides.
 :::
 
+::: lean thm:fext-finite-algebraic
+:::
+
 The proof is also a method. Write the powers of $\alpha$ in a basis of $L$ and stop at the first power that depends on the earlier ones. The coefficients of that dependence are the minimal polynomial, since no polynomial of smaller degree has the root $\alpha$.
 
 ::: algorithm alg:fext-minpoly (The minimal polynomial by the first linear dependence)
@@ -72,6 +75,9 @@ $$ [L : K] \le \prod_{i=1}^r \deg m_{\alpha_i, K} . $$
 If $L/K$ is finite, a basis $\alpha_1, \dots, \alpha_r$ generates $L$, and its elements are algebraic by @thm:fext-finite-algebraic. Conversely, set $K_0 = K$ and $K_i = K_{i-1}(\alpha_i)$, so that $K_r = L$ by @prop:fext-adjoin-quotients. The element $\alpha_i$ is a root of $m_{\alpha_i, K}$, a polynomial with coefficients in $K \subseteq K_{i-1}$. So its minimal polynomial over $K_{i-1}$ divides $m_{\alpha_i, K}$, and $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ by @thm:fext-degree-minpoly. The tower law multiplies these bounds.
 :::
 
+::: lean prop:fext-finite-generated
+:::
+
 ## The algebraic elements form a field
 
 ::: theorem thm:fext-algebraic-subfield (The algebraic elements form a subfield)
@@ -80,6 +86,9 @@ Let $L/K$ be an extension. The elements of $L$ that are algebraic over $K$ form 
 
 ::: proof
 The field $K(\alpha, \beta)$ is finite over $K$ of degree at most $de$, by @prop:fext-finite-generated. It contains the four elements, and they are algebraic of degree at most $de$ by @thm:fext-finite-algebraic. The elements of $K$ are algebraic, so the set contains $K$, and it is closed under the field operations.
+:::
+
+::: lean thm:fext-algebraic-subfield
 :::
 
 The theorem does not say what the polynomial of $\alpha + \beta$ is. It says only that one exists, of degree at most $de$. To find it, run @alg:fext-minpoly in $K(\alpha, \beta)$, with the basis of products $\alpha^i\beta^j$; that is how `numfield` finds the sextic of $\sqrt 2 + \sqrt[3]{3}$ (@exr:fext-sqrt2-cbrt3-minpoly). The bound $de$ can be strict: $\sqrt 2 + (-\sqrt 2) = 0$ has degree 1.
@@ -104,6 +113,9 @@ Let $K \subseteq E \subseteq L$ be fields. Suppose that every element of $E$ is 
 
 ::: proof
 Let $m_{\alpha, E} = x^n + c_{n-1}x^{n-1} + \dots + c_0$, with the $c_i$ in $E$. They are algebraic over $K$, so $E' = K(c_0, \dots, c_{n-1})$ is finite over $K$ by @prop:fext-finite-generated. The element $\alpha$ is a root of a polynomial with coefficients in $E'$, so $E'(\alpha)$ is finite over $E'$. By the tower law, $E'(\alpha)$ is finite over $K$, and $\alpha$ is algebraic over $K$ by @thm:fext-finite-algebraic.
+:::
+
+::: lean thm:fext-algebraic-tower
 :::
 
 ::: example ex:fext-nested-root (A nested square root)

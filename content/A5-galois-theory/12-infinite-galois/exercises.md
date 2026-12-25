@@ -38,6 +38,9 @@ example {k K : Type*} [Field k] [Field K] [Algebra k K] [IsGalois k K]
 ```
 :::
 
+::: lean exr:igal-lean
+:::
+
 ::: exercise exr:igal-finite-closed {level=2}
 Let $L/K$ be Galois. Show that every finite subgroup $H$ of $\operatorname{Gal}(L/K)$ is closed in the Krull topology. (For $\sigma \notin H$, each $h^{-1}\sigma$ with $h \in H$ moves some element of $L$.) Deduce that $\{1\}$ is closed, and that the closure of $\{\sigma\}$ is $\{\sigma\}$.
 :::

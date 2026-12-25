@@ -1,7 +1,7 @@
 ---
 title: Phép nhúng
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "88b0ce4e"
+source_hash: "44d1b5a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một phép dìm đơn ánh đặt một bản sao của $M$ vào $N$, không c�
 
 ::: definition def:sie-smooth-embedding (Phép nhúng trơn)
 Một **phép nhúng trơn** là một ánh xạ trơn $F \colon M \to N$ vừa là một phép dìm vừa là một [[top-embedding|phép nhúng tôpô]], tức là một phép đồng phôi từ $M$ lên không gian con $F(M)$ của $N$ (@def:tmap-embedding).
+:::
+
+::: lean def:sie-smooth-embedding
 :::
 
 Hai điều kiện này độc lập với nhau. Điểm lùi $t \mapsto (t^2, t^3)$ của @sec:sie-rank là một phép nhúng tôpô từ $\mathbb{R}$ vào $\mathbb{R}^2$, với ánh xạ ngược liên tục $(x, y) \mapsto y^{1/3}$ trên ảnh của nó, nhưng nó không phải là phép dìm tại $0$. Hai ví dụ dưới đây là các phép dìm đơn ánh nhưng không phải là phép nhúng tôpô.
@@ -68,6 +71,9 @@ Cho $F \colon M \to N$ là một phép dìm đơn ánh. Nếu $F$ riêng thì $F
 
 ::: proof
 Một đa tạp là Hausdorff và compact địa phương. Một ánh xạ riêng vào một không gian Hausdorff compact địa phương là ánh xạ đóng, theo @prop:tcpt-proper-closed. Vậy $F$ biến tập đóng thành tập đóng, và $F(M)$ đóng. Ánh xạ $F \colon M \to F(M)$ là một song ánh liên tục, và nó biến các tập đóng của $M$ thành các tập đóng trong $N$, do đó đóng trong $F(M)$. Vậy ánh xạ ngược của nó liên tục, và $F$ là một phép đồng phôi lên $F(M)$. Nếu $M$ compact thì nghịch ảnh của một tập compact $K$ là một tập con đóng của $M$, vì $K$ đóng trong không gian Hausdorff $N$, nên nó compact và $F$ riêng.
+:::
+
+::: lean thm:sie-proper-embedding
 :::
 
 Tính đơn ánh là cần thiết. Ánh xạ $S^1 \to \mathbb{R}^2$, $e^{it} \mapsto (\sin 2t, \sin t)$, là một phép dìm của một đa tạp compact, nhưng nó không đơn ánh, vì $e^{i0}$ và $e^{i\pi}$ đều đi tới gốc tọa độ. Ánh xạ $(e^{iu}, e^{iv}) \mapsto X(u, v)$ từ $S^1 \times S^1$ vào $\mathbb{R}^3$, với $X$ là mặt xuyến của @eq:sie-upright-torus, là đơn ánh, và nó là một phép dìm vì $\partial X/\partial u$ và $\partial X/\partial v$ độc lập tuyến tính. Theo @thm:sie-proper-embedding, nó là một phép nhúng trơn.

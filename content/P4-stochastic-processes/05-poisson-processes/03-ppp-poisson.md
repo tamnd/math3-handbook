@@ -16,15 +16,12 @@ Let $\Lambda$ be a σ-finite measure on the Borel sets of a Polish space $S$. A 
 
 The mean of $\operatorname{Poisson}(m)$ is $m$, so $\Lambda$ is the intensity measure of $N$. On $\mathbb{R}^d$ the process with $\Lambda = \lambda \cdot \text{Lebesgue measure}$ is the homogeneous Poisson process of rate $\lambda$.
 
-::: lemma lem:ppp-poisson-sum (Sums of independent Poisson variables)
+::: lemma lem:ppp-poisson-sum (Sums of independent Poisson variables) {lean="none: this library has only finite sums, not countable sums and infinite means"}
 Let $Z_1, Z_2, \ldots$ be independent with $Z_j \sim \operatorname{Poisson}(m_j)$, $m_j \in [0, \infty]$. Then $\sum_j Z_j \sim \operatorname{Poisson}\big(\sum_j m_j\big)$.
 :::
 
 ::: proof
 If some $m_j = \infty$, both sides are infinite. So let all $m_j$ be finite, and put $T_n = Z_1 + \cdots + Z_n$ and $M_n = m_1 + \cdots + m_n$. By @prop:chf-sum and @prop:chf-table, $T_n$ has the characteristic function $\prod_{j \le n} \exp(m_j(e^{it} - 1)) = \exp(M_n(e^{it} - 1))$. This is the one of $\operatorname{Poisson}(M_n)$, so $T_n \sim \operatorname{Poisson}(M_n)$ by @thm:chf-uniqueness. The events $\{T_n \le k\}$ decrease to $\{\sum_j Z_j \le k\}$, so $\mathbb{P}(\sum_j Z_j \le k) = \lim_n \sum_{i=0}^{k} e^{-M_n} M_n^i / i!$. Let $M = \lim M_n$. If $M < \infty$, the limit is the sum with $M$ in place of $M_n$. If $M = \infty$, it is $0$ for each $k$, so $\sum_j Z_j = \infty$ almost surely.
-:::
-
-::: lean lem:ppp-poisson-sum
 :::
 
 ## Existence and uniqueness

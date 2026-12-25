@@ -23,7 +23,7 @@ for c in (-2, -1, -0.5, 0.5, 1, 2):
 T = [i / 100 for i in range(-200, 201)]
 ALT = ("A square plot with two families of hyperbolas. The curves of the first family open left and right and up and "
        "down, with the diagonals as the level 0. The curves of the second family lie in the quadrants, with the axes "
-       "as the level 0. Every curve of one family crosses the curves of the other at right angles.")
+       "as the level 0. Away from 0, every curve of one family crosses the curves of the other at right angles.")
 
 
 def clip(pts):

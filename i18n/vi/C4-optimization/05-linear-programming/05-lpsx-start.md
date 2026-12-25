@@ -1,7 +1,7 @@
 ---
 title: "Khởi động phương pháp"
 source: content/C4-optimization/05-linear-programming/05-lpsx-start.md
-source_hash: "f74e07d3"
+source_hash: "214ea000"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nhân mỗi hàng của $Ax = b$ có $b_i < 0$ với $-1$. Việc này không đ
 $$ \text{cực tiểu hóa } \ \sum_{i=1}^m a_i \quad \text{với ràng buộc} \quad Ax + a = b , \quad x \ge 0 , \quad a \ge 0 . $$ {#eq:lpsx-phase-one}
 Các cột của $a$ tạo thành ma trận đơn vị, nên các biến giả là một cơ sở, với nghiệm cơ sở chấp nhận được $x = 0$, $a = b$. Bài toán @eq:lpsx-phase-one là bài toán pha một.
 
-::: proposition prop:lpsx-phase-one (Pha một)
+::: proposition prop:lpsx-phase-one (Pha một) {lean="none: khẳng định nói về các lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Cho $b \ge 0$, và giải @eq:lpsx-phase-one bằng @alg:lpsx-tableau với quy tắc Bland, từ cơ sở của các biến giả. Phương pháp dừng với một cơ sở tối ưu, có giá trị $w^* \ge 0$, và với các nhân tử $y$.
 
 1. Nếu $w^* = 0$, phần $x$ của điểm cuối cùng nằm trong $P = \{ x : Ax = b , \ x \ge 0 \}$.
@@ -33,7 +33,7 @@ Phần 2 là hệ thứ hai của bổ đề Farkas (@thm:cvxs-farkas). Vậy ph
 
 ## Phương pháp hai pha
 
-::: algorithm alg:lpsx-two-phase (Phương pháp hai pha)
+::: algorithm alg:lpsx-two-phase (Phương pháp hai pha) {lean="none: Mathlib không có phương pháp đơn hình, và một phiên bản Lean có chứng minh tính đúng đắn sẽ dài"}
 Đầu vào: $A$, $b$ và $c$ của @eq:lpsx-standard, và một quy tắc xoay.
 1. nhân mỗi hàng có $b_i < 0$ với $-1$
 2. pha một: giải @eq:lpsx-phase-one bằng @alg:lpsx-tableau từ cơ sở của các biến giả
@@ -96,7 +96,7 @@ Giờ thêm ngân sách của Chương 1 vào bài toán khẩu phần, dưới 
 $$ u = (-1, -1, 0, 1) , \qquad A^{\mathsf T} u = (0, 0, 1, 1, 0, 1) \ge 0 , \qquad \langle b, u \rangle = -4 - 3 + 6 = -1 . $$
 Đây là các nhân tử của chứng chỉ trong @sec:cvxs-farkas, sai khác dấu của các hàng. Chúng lại nói rằng hai nhu cầu đầu buộc $3x_1 + 2x_2 \ge 7$, trong khi ngân sách chỉ cho phép nhiều nhất $6$. Phép kiểm `TestBudgetInfeasible` kiểm tra chứng chỉ này.
 
-::: corollary cor:lpsx-three-outcomes (Mọi bài toán quy hoạch tuyến tính đều được giải quyết)
+::: corollary cor:lpsx-three-outcomes (Mọi bài toán quy hoạch tuyến tính đều được giải quyết) {lean="none: khẳng định nói về các lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Phương pháp hai pha với quy tắc Bland dừng sau hữu hạn phép xoay trên mọi bài toán @eq:lpsx-standard. Nó kết thúc theo đúng một trong ba cách: với một chứng chỉ rằng $P$ rỗng, với một tia trong $P$ dọc theo đó chi phí dần tới $-\infty$, hoặc với một nghiệm cơ sở chấp nhận được tối ưu.
 :::
 

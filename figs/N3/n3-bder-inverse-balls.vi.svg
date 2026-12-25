@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.58pt" height="155.45pt" viewBox="0 0 299.58 155.45">
 <!-- figure n3-bder-inverse-balls from figs/N3/n3-bder-inverse-balls.py, function balls; fig:bder-inverse-balls -->
-<metadata id="m3-figure">{"name": "n3-bder-inverse-balls", "source": "figs/N3/n3-bder-inverse-balls.py", "function": "balls", "labels": ["fig:bder-inverse-balls"], "sha256": "fd1165bc4b4672eb95b76f8d1fab76ce5502afee6857e60b34b88a84472f4199", "alt": "Two panels. Left: a disk around the point a = (1, 0.5) with a smaller shaded oval inside it, the points that the map sends into the ball V. Right: the image of the disk, a rounded shape around f(a) = (0.75, 1), with a dashed disk V inside it."}</metadata>
+<metadata id="m3-figure">{"name": "n3-bder-inverse-balls", "source": "figs/N3/n3-bder-inverse-balls.py", "function": "balls", "labels": ["fig:bder-inverse-balls"], "sha256": "101dd44ab4197fbd247605e3d9160aedafdb024ff4c421cdaf3fc21fc956a95e", "alt": "Two panels. Left: a disk around the point a = (1, 0.5) with a smaller shaded oval inside it, the points that the map sends into the ball V. Right: the image of the disk, a rounded shape around f(a) = (0.75, 1), with a shaded disk V inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

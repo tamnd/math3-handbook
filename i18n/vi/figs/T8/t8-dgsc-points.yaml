@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dgsc-points.py in Vietnamese.
+alt:
+  t8-dgsc-points: "Bốn hàng ứng với t = 3, 2, 1, 0, mỗi hàng có bốn điểm. Hàng của t bắt đầu tại t nhân căn bậc hai của 2, và các bước bằng 1. Một trục số từ 0 đến 7 ở bên dưới có cả 16 điểm, và không có hai điểm nào trùng nhau."

@@ -1,14 +1,14 @@
 ---
 title: "Phương pháp bám đường cho quy hoạch tuyến tính"
 source: content/C4-optimization/09-interior-point/05-ipm-path-following.md
-source_hash: "fd24edde"
+source_hash: "a0766481"
 translator: agent
 reviewed_by: ""
 ---
 
 Với một quy hoạch tuyến tính, phương pháp hàm chắn có một dạng sắc nét hơn. Lấy dạng chuẩn @eq:lpsx-standard và bài toán đối ngẫu @eq:lpsx-dual của nó, với biến bù đối ngẫu $s = c - A^{\mathsf T} y$. Giả sử $A$ có hạng $m$. Hàm chắn của $x \ge 0$ là $-\sum_j \log x_j$, và ta viết tham số là $\mu = 1/t$, để bài toán định tâm là "cực tiểu hóa $\langle c, x \rangle - \mu \sum_j \log x_j$ với ràng buộc $Ax = b$". Các điều kiện tối ưu của nó đối xử với $x$, $y$ và $s$ như nhau.
 
-::: proposition prop:ipm-relaxed-kkt (Đường trung tâm của một quy hoạch tuyến tính)
+::: proposition prop:ipm-relaxed-kkt (Đường trung tâm của một quy hoạch tuyến tính) {lean="none: chứng minh cần nhân tử Lagrange cho ràng buộc tuyến tính với một lập luận dài về ảnh của ma trận chuyển vị"}
 Cho $\mu > 0$ và $x > 0$ với $Ax = b$. Khi đó $x$ cực tiểu hóa $\langle c, x \rangle - \mu \sum_j \log x_j$ trên $\{ Ax = b \}$ khi và chỉ khi có $y$ và $s$ sao cho
 $$ A^{\mathsf T} y + s = c , \qquad x_j s_j = \mu \quad (j = 1, \dots, n) . $$ {#eq:ipm-relaxed-kkt}
 Khi đó $s > 0$, và khe @eq:lpsx-gap của cặp này là $\langle c, x \rangle - \langle b, y \rangle = \langle x, s \rangle = n \mu$.
@@ -36,7 +36,7 @@ Các phương trình của @eq:ipm-relaxed-kkt với mục tiêu $\sigma \mu$ th
 $$ \begin{bmatrix} A & 0 & 0 \\ 0 & A^{\mathsf T} & I \\ S & 0 & X \end{bmatrix} \begin{bmatrix} \Delta x \\ \Delta y \\ \Delta s \end{bmatrix} = \begin{bmatrix} r_p \\ r_d \\ r_c \end{bmatrix} , $$ {#eq:ipm-newton-system}
 với các phần dư $r_p = b - Ax$, $r_d = c - A^{\mathsf T} y - s$ và $r_c = \sigma \mu e - XSe$. Tại một điểm chấp nhận được, $r_p = 0$ và $r_d = 0$. Lựa chọn $\sigma = 1$ nhắm tới điểm của đường trung tâm có cùng $\mu$, và $\sigma = 0$ nhắm tới nghiệm. Phương pháp bước ngắn lấy một $\sigma$ gần $1$ và đi trọn bước.
 
-::: algorithm alg:ipm-short-step (Phương pháp bám đường bước ngắn)
+::: algorithm alg:ipm-short-step (Phương pháp bám đường bước ngắn) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: một điểm $(x, y, s) \in \mathcal{N}_2(0.4)$ và một dung sai $\varepsilon > 0$.
 1. đặt $\sigma = 1 - 0.4/\sqrt n$
 2. trong khi $\mu = \langle x, s \rangle / n \ge \varepsilon$:
@@ -61,7 +61,7 @@ Hàm `Newton` giải @eq:ipm-newton-system bằng hệ phương trình chuẩn c
 
 Bước này thay đổi các tích $x_j s_j$ bởi một phần tuyến tính, do hệ ấn định, và bởi phần bậc hai $\Delta x_j \Delta s_j$. Phép phân tích chặn phần bậc hai.
 
-::: proposition prop:ipm-newton-stays-near (Số hạng bậc hai)
+::: proposition prop:ipm-newton-stays-near (Số hạng bậc hai) {lean="none: các cận chuẩn của bước Newton cần một chuỗi ước lượng dài mà Mathlib không có"}
 Cho $(x, y, s) \in \mathcal{N}_2(\theta)$, và cho $(\Delta x, \Delta y, \Delta s)$ là nghiệm của @eq:ipm-newton-system với $r_p = 0$, $r_d = 0$ và $r_c = \sigma \mu e - XSe$. Khi đó $\langle \Delta x, \Delta s \rangle = 0$ và
 $$ \lVert \Delta X \Delta S e \rVert \le \frac{\theta^2 + n (1 - \sigma)^2}{2^{3/2} (1 - \theta)} \, \mu . $$
 :::
@@ -72,7 +72,7 @@ Kế hoạch chứng minh gồm ba bước, và @exr:ipm-newton-stays-near-proof
 2. Với các vectơ $u$ và $v$ có $\langle u, v \rangle \ge 0$, cận $u_j v_j \le \frac14 (u_j + v_j)^2$ cho $\lVert UVe \rVert \le 2^{-3/2} \lVert u + v \rVert^2$, với $U = \operatorname{diag}(u)$ và $V = \operatorname{diag}(v)$. Với $D = XS^{-1}$, áp dụng nó cho $u = D^{-1/2} \Delta x$ và $v = D^{1/2} \Delta s$, mà theo hàng thứ ba thì $u + v = (XS)^{-1/2} r_c$.
 3. Vì $\sum_j x_j s_j = n \mu$, các vectơ $XSe - \mu e$ và $e$ trực giao, và $\lVert r_c \rVert^2 = \lVert XSe - \mu e \rVert^2 + n (1 - \sigma)^2 \mu^2 \le (\theta^2 + n(1 - \sigma)^2) \mu^2$. Chia cho $\min_j x_j s_j \ge (1 - \theta) \mu$.
 
-::: theorem thm:ipm-short-step (Phương pháp bước ngắn)
+::: theorem thm:ipm-short-step (Phương pháp bước ngắn) {lean="none: Mathlib không có kết quả hội tụ cho các phương pháp điểm trong"}
 Cho @alg:ipm-short-step bắt đầu tại $(x_0, y_0, s_0) \in \mathcal{N}_2(0.4)$ với độ đo đối ngẫu $\mu_0$. Khi đó mọi điểm lặp nằm trong $\mathcal{N}_2(0.4)$, độ đo đối ngẫu của điểm lặp thứ $k$ là $\mu_k = \sigma^k \mu_0$, và $\mu_k < \varepsilon$ với mọi
 $$ k \ge 2.5 \sqrt n \, \log \frac{\mu_0}{\varepsilon} . $$
 :::

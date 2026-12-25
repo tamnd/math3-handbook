@@ -71,8 +71,8 @@ for i in range(len(HULL)):                                # P is on the inner si
     a, b = np.array(HULL[i]), np.array(HULL[(i + 1) % len(HULL)])
     assert cross(b - a, P - a) >= -1e-12
 
-ALT = ("Two panels. Left: a closed disc with short arrows from points on two circles inside it to their images "
-       "under a map f that turns and shrinks the disc, all pointing towards a marked fixed point near the centre. "
+ALT = ("Two panels. Left: a closed disc with short arrows from points on two circles inside it to their images under "
+       "a map f that turns and shrinks the disc, and the arrows turn around a marked fixed point near the centre. "
        "Right: a shaded ellipse, the set C, with a grid of dots in it, the points x_i of an epsilon-net. A point x "
        "has a dashed circle of radius epsilon around it; the five net points inside the circle span a shaded "
        "polygon, their convex hull, and the point P_eps(x), close to x, lies in that polygon.")

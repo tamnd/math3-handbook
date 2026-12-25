@@ -24,6 +24,9 @@ Let $f(x)$ be the minimal polynomial of $a$, with the constant term $a_0$. By @e
 **The absolute value.** The function @eq:lext-extension is multiplicative, it is $0$ only at $0$, and for $c \in K$ it gives $\lvert c^n \rvert^{1/n} = \lvert c \rvert$. Let $a, b \in L$ with $\lvert a \rvert \leq \lvert b \rvert$ and $b \neq 0$. Then $\lvert a/b \rvert \leq 1$, so $a/b \in B$ by @eq:lext-integral. The set $B$ is a ring, so $1 + a/b \in B$, and $\lvert 1 + a/b \rvert \leq 1$. We multiply by $\lvert b \rvert$ and get $\lvert a + b \rvert \leq \lvert b \rvert = \max(\lvert a \rvert, \lvert b \rvert)$. By @eq:lext-integral again, $\mathcal{O}_L = B$.
 :::
 
+::: lean thm:lext-extension
+:::
+
 The absolute value does not depend on the field $L$ in which we compute it. If $a$ has the minimal polynomial $x^m + \dots + a_0$ over $K$, then
 $$ \lvert a \rvert = \lvert a_0 \rvert^{1/m} , \qquad v(a) = \tfrac1m v(a_0) . $$ {#eq:lext-from-minpoly}
 This also follows from @eq:lext-norm-power. So the absolute value extends to every algebraic extension, finite or not.
@@ -40,6 +43,9 @@ Let $K$ be complete and nonarchimedean, and let $\bar K$ be an [[algebraic-closu
 1. Each two elements of $\bar K$ lie in a finite extension of $K$, so @eq:lext-from-minpoly defines an absolute value on $\bar K$. It is the only one, since it is the only one on each finite extension.
 2. The elements $x$ and $\sigma(x)$ have the same minimal polynomial over $K$.
 3. By @eq:lext-from-minpoly the values are rational. A root of $x^m = \pi$ has the valuation $\frac1m$, so all rational numbers occur.
+:::
+
+::: lean cor:lext-conjugates
 :::
 
 ::: example ex:lext-sizes (Four sizes)

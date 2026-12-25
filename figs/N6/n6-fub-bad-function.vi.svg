@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.38pt" height="147.93pt" viewBox="0 0 346.38 147.93">
 <!-- figure n6-fub-bad-function from figs/N6/n6-fub-bad-function.py, function bad; fig:fub-bad-function -->
-<metadata id="m3-figure">{"name": "n6-fub-bad-function", "source": "figs/N6/n6-fub-bad-function.py", "function": "bad", "labels": ["fig:fub-bad-function"], "sha256": "1bc3879272b52ba9cdd6d9445fa683eb522c1cc1eb048ecd310c3d0a170ed518", "alt": "Two panels. Left: the unit square with its diagonal, and four curves below the diagonal and four above it, mirror images of each other, which wrap tighter and tighter around the corner at the origin. Right: two graphs over [0, 1], one decreasing from 1 to 1/2 with the area under it shaded, the other its mirror image below the axis, rising from -1 to -1/2, with the area above it shaded."}</metadata>
+<metadata id="m3-figure">{"name": "n6-fub-bad-function", "source": "figs/N6/n6-fub-bad-function.py", "function": "bad", "labels": ["fig:fub-bad-function"], "sha256": "8ffb55c873b6cfdd1356acf091559de6c9c1b69c9a0585f466b8b1f428be216f", "alt": "Two panels. Left: the unit square with its diagonal, and four curves below the diagonal and four above it, mirror images of each other, each starting at the origin along the diagonal and bending back to an axis. Right: two graphs over [0, 1], one decreasing from 1 to 1/2 with the area under it shaded, the other its mirror image below the axis, rising from -1 to -1/2, with the area above it shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.53pt" height="162.07pt" viewBox="0 0 244.53 162.07">
 <!-- figure n3-asc-grid-proof from figs/N3/n3-asc-grid-proof.py, function grid; fig:asc-grid-proof -->
-<metadata id="m3-figure">{"name": "n3-asc-grid-proof", "source": "figs/N3/n3-asc-grid-proof.py", "function": "grid", "labels": ["fig:asc-grid-proof"], "sha256": "b058abf5bfd977b52f7959b023c28480884e78ade35e2828d68b12c4e258e779", "alt": "Axes with x from 0 to 1. Two close wavy curves f and g. Five points d_1 to d_5 on the x-axis, each with a short bar of length 2 delta under it, and the bars cover the interval. Dots mark f and g above each d_i. Near d_5 a point x is marked, and dashed vertical lines join the values of f and g at x and at d_5."}</metadata>
+<metadata id="m3-figure">{"name": "n3-asc-grid-proof", "source": "figs/N3/n3-asc-grid-proof.py", "function": "grid", "labels": ["fig:asc-grid-proof"], "sha256": "ec7d2c79b3b8625f16a4ff1a094de58862c8a3bf6300300ded864703b0d7bda7", "alt": "Axes with x from 0 to 1. Two close wavy curves f_n and f_m. Five points d_1 to d_5 on the x-axis, each with a short bar of length 2 delta under it, and the bars cover the interval. Dots mark both curves above each d_i. Near d_5 a point x is marked, and dashed vertical lines join the two curves at x and at d_5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

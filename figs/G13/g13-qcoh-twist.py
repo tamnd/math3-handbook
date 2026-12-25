@@ -7,9 +7,11 @@ KIND = {(a, d): (a >= 0) + (d - a >= 0) for d in DS for a in AS}
 COUNT = {d: sum(KIND[a, d] == 2 for a in AS) for d in DS}
 assert [COUNT[d] for d in DS] == [0, 0, 1, 2, 3, 4]          # d + 1 for d >= -1, and 0 below
 
-ALT = ("A table of marks with a row for each d from -2 to 3 and a column for each a from -3 to 5. A vertical line stands left of the "
-       "column a = 0, and a slanted line has the marks with a at most d on its left. The marks between the two lines are filled: none "
-       "for d = -2 and -1, then 1, 2, 3 and 4. A column at the right has these numbers.")
+ALT = ("A table of marks with a row for each d from -2 to 3 and a column for each a from -3 to 5. A vertical line "
+       "stands left of the column a = 0, and a slanted line has the marks with a at most d on its left. The marks "
+       "between the two lines are filled: none for d = -2 and -1, then 1, 2, 3 and 4. In the row d = -2 the mark at "
+       "a = -1 is fainter than the others, because it lies on the wrong side of both lines. A column at the right "
+       "has these numbers of filled marks.")
 
 
 @figure("g13-qcoh-twist", size=(FULL, 2.5), alt=ALT)

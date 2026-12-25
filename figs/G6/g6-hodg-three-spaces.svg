@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.27pt" height="157.8pt" viewBox="0 0 195.27 157.8">
 <!-- figure g6-hodg-three-spaces from figs/G6/g6-hodg-three-spaces.py, function plot; fig:hodg-three-spaces -->
-<metadata id="m3-figure">{"name": "g6-hodg-three-spaces", "source": "figs/G6/g6-hodg-three-spaces.py", "function": "plot", "labels": ["fig:hodg-three-spaces"], "sha256": "2e18e8dfeefaeee0352585650e57a319bff5e373d8e7556b18520cb65794b99a", "alt": "Three axes from one point 0: E to the right, the space of harmonic forms upwards, and E star towards the lower left. The plane of E and the harmonic forms is shaded and labelled closed. A vector omega ends at the corner of a dashed box whose edges on the axes end at e, e star and h."}</metadata>
+<metadata id="m3-figure">{"name": "g6-hodg-three-spaces", "source": "figs/G6/g6-hodg-three-spaces.py", "function": "plot", "labels": ["fig:hodg-three-spaces"], "sha256": "bafe86a9ed3537c3528bb1770e2f578bb78d6744408b5fb51e19141e001b4d7c", "alt": "Three axes from one point 0: E to the right, the space of harmonic forms upwards, and E star towards the lower left. The plane of E and the harmonic forms is shaded and labelled d omega = 0, the closed forms. A vector omega ends at the corner of a dashed box whose edges on the axes end at e, e star and h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

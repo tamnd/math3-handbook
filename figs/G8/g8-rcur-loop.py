@@ -68,8 +68,8 @@ def loop(a, b):
     s.arrow(1.004 * P0, 1.004 * P0 + L * run[-1][1][-1], color="accent", width=1.6, bias=0.45)
     s.dot(1.004 * P0, r=0.016, bias=0.5)
     s.draw()
-    a.label(1.004 * P0 + L * W, "w", pos="right", size="footnotesize", gap=2)
-    a.label(1.004 * P0 + L * run[-1][1][-1], "Pw", pos="above", size="footnotesize", gap=2, color="accent")
+    a.label(1.004 * P0 + L * W, "w", pos="right", size="footnotesize", gap=2, halo=True)
+    a.label(1.004 * P0 + L * run[-1][1][-1], "Pw", pos="above", size="footnotesize", gap=2, color="accent", halo=True)
     p = Plot(b, (0, 0.75), (0, 0.32), xlabel="h", xticks=[(0.2, "0.2"), (0.4, "0.4"), (0.6, "0.6")],
              yticks=[(0.1, "0.1"), (0.2, "0.2"), (0.3, "0.3")])
     m = math.cos(PHI) / 2

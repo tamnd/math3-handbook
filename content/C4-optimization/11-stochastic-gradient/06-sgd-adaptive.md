@@ -11,7 +11,7 @@ Let $g_0, g_1, \dots$ be the stochastic gradients of a run, with the entries $g_
 $$ x_{k+1,j} = x_{k,j} - \frac{\eta}{\sqrt{G_{k,j}} + \epsilon}\, g_{k,j} , \qquad G_{k,j} = \sum_{s=0}^{k} g_{s,j}^2 . $$ {#eq:sgd-adagrad}
 :::
 
-::: algorithm alg:sgd-adagrad (AdaGrad)
+::: algorithm alg:sgd-adagrad (AdaGrad) {lean="none: the routine uses random gradients and floating point numbers, so its output has no exact value to prove"}
 Input: a rule for stochastic gradients, a start $x_0$, the step $\eta$, the number $\epsilon$, and a count $K$ of steps.
 1. set $G_{-1,j} = 0$ for $j = 1, \dots, d$
 2. for $k = 0, \dots, K - 1$:
@@ -26,7 +26,7 @@ The step of the coordinate $j$ is about $\eta / \sqrt{G_{k,j}}$. A coordinate wi
 
 The bound of [@duchi2011] holds for online learning, where the function can change at each step. We state it for a fixed convex function. The bound uses the projected version of the method. After each step it moves the iterate to the nearest point of a set $X$ in the weighted norm with the square $\sum_j \sqrt{G_{k,j}}\, z_j^2$, not in the Euclidean norm. On a box this is clipping, coordinate by coordinate.
 
-::: theorem thm:sgd-adagrad-rate (Rate of AdaGrad)
+::: theorem thm:sgd-adagrad-rate (Rate of AdaGrad) {lean="none: Mathlib has no convergence rates for adaptive methods"}
 Let $f$ be convex, let $X$ be a closed convex set that contains a minimizer $x^*$, and let $D_\infty$ bound $\lVert x - y \rVert_\infty$ for $x, y \in X$. Run AdaGrad, projected onto $X$ in this weighted norm, with $\eta = D_\infty / \sqrt{2}$ for $T$ steps with unbiased stochastic gradients, and let $\bar x_T$ be the mean of $x_0, \dots, x_{T-1}$. Then
 $$ \mathbb{E} f(\bar x_T) - f^* \le \frac{\sqrt{2}\, D_\infty}{T}\, \mathbb{E} \sum_{j=1}^d \Big( \sum_{k=0}^{T-1} g_{k,j}^2 \Big)^{1/2} . $$ {#eq:sgd-adagrad-rate}
 :::
@@ -45,7 +45,7 @@ $$ x_{k,j} = x_{k-1,j} - \alpha\, \frac{m_{k,j} / (1 - \beta_1^k)}{\sqrt{v_{k,j}
 
 Most programs use the values $\beta_1 = 0.9$, $\beta_2 = 0.999$ and $\epsilon = 10^{-8}$ of [@kingma2015]. The number $m_k$ is a mean of past gradients with exponential weights, so it gives momentum. The number $v_k$ is the mean of squares of RMSProp. The divisors $1 - \beta_1^k$ and $1 - \beta_2^k$ correct the start at zero: if all $g_k$ are equal to $g$, then $m_k = (1 - \beta_1^k) g$, so the corrected mean is $g$.
 
-::: algorithm alg:sgd-adam (Adam)
+::: algorithm alg:sgd-adam (Adam) {lean="none: the routine uses random gradients and floating point numbers, so its output has no exact value to prove"}
 Input: a rule for stochastic gradients, a start $x_0$, the step $\alpha$, the weights $\beta_1$ and $\beta_2$, the number $\epsilon$, and a count $K$ of steps.
 1. set $m = 0$ and $v = 0$
 2. for $k = 1, \dots, K$:

@@ -47,9 +47,9 @@ for (_, eq), parts in zip(EQUATIONS, CURVES):
 VIEWS = [(-1.3, 1.3, -1.15, 1.15), (-0.7, 1.9, -1.15, 1.15), (-0.8, 1.8, -1.15, 1.15),
          (-1.3, 1.3, -1.2, 1.1), (-1.3, 1.3, -1.2, 1.1), (-1.3, 1.3, -0.8, 1.5)]
 
-ALT = ("Six curves with a marked point. First row: a curve that crosses itself in the point, a curve to the right of the "
-       "isolated point, and a curve with a cusp. Second row: two branches that touch in the point, three loops that meet "
-       "in it, and a curve with a flat minimum there.")
+ALT = ("Six curves with a marked point. First row: a curve that crosses itself in the point, a curve to the right of "
+       "the isolated point, and a curve with a cusp. Second row: two branches that touch in the point, three loops "
+       "that meet in it, and a curve like a wide V, slightly rounded, with its lowest point there.")
 
 
 @figure("g7-pcrv-opening", size=(FULL, 3.5), panels=6, cols=3, alt=ALT)

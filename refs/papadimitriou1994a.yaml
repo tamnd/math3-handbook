@@ -1,0 +1,12 @@
+key: papadimitriou1994a
+type: article
+authors: [Christos H. Papadimitriou]
+title: On the complexity of the parity argument and other inefficient proofs of existence
+venue: Journal of Computer and System Sciences
+volume: "48"
+number: "3"
+pages: 498-532
+year: 1994
+doi: 10.1016/S0022-0000(05)80063-7
+open: false
+note: Defines the classes PPA and PPAD of search problems whose solutions exist by a parity argument on a large graph, and finds complete problems for them.

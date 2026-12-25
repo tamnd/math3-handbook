@@ -1,7 +1,7 @@
 ---
 title: Phép tính λ có kiểu đơn giản
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "bafcd737"
+source_hash: "9f6cb212"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ $$ \dfrac{\dfrac{\dfrac{\dfrac{}{\Gamma \vdash f : o \to o}\ \mathrm{var} \qquad
 1. Nếu $M$ là một biến $x$, tìm $x$ trong $\Gamma$. Nếu $x : A$ có trong $\Gamma$, phép suy dẫn là quy tắc var với kết luận $\Gamma \vdash x : A$; nếu không, thất bại tại var.
 2. Nếu $M = \lambda x{:}A.P$, tìm một phép suy dẫn của $\Gamma, x : A \vdash P : B$ bằng thuật toán này, đổi tên $x$ trước nếu nó thuộc $\operatorname{dom}(\Gamma)$. Thêm quy tắc ${\to}\mathrm{I}$ bên dưới nó, với kết luận $\Gamma \vdash M : A \to B$.
 3. Nếu $M = P Q$, tìm các phép suy dẫn của $\Gamma \vdash P : C$ và $\Gamma \vdash Q : A$. Nếu $C$ không phải là một kiểu mũi tên, hoặc $C = A' \to B$ với $A' \ne A$, thất bại tại ${\to}\mathrm{E}$. Nếu không, đặt hai phép suy dẫn bên trên quy tắc ${\to}\mathrm{E}$, với kết luận $\Gamma \vdash P Q : B$.
+:::
+
+::: lean alg:stlc-check
 :::
 
 Hàm `Check` của gói là thuật toán này. Nó giữ ngữ cảnh như một danh sách trong đó một mục sau che một mục trước có cùng tên, điều này có tác dụng của phép đổi tên ở bước 2. Vì thế một ngữ cảnh được in ra có thể lặp lại một tên, và mục sau là mục có hiệu lực. Mỗi lỗi nêu tên quy tắc thất bại và các kiểu không khớp.

@@ -1,7 +1,7 @@
 ---
 title: Đa tạp con nhúng
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "a916e61c"
+source_hash: "b26fde05"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $S \subseteq M$. Một **bản đồ lát cắt** cho $S$, có số chiều 
 $$ \varphi(U \cap S) = \varphi(U) \cap (\mathbb{R}^k \times 0) . $$ {#eq:sie-slice}
 :::
 
+::: lean def:sie-slice-chart
+:::
+
 Trong một bản đồ lát cắt, $S$ là tập mà trên đó $m - k$ tọa độ cuối triệt tiêu. Đường tròn đơn vị $S^1 \subseteq \mathbb{R}^2$ có bản đồ lát cắt $\varphi(x, y) = (\theta, r - 1)$ trên mặt phẳng bỏ đi tia $\{(x, 0) : x \le 0\}$, trong đó $(r, \theta)$ là tọa độ cực với $-\pi < \theta < \pi$. Đường tròn là tập $r - 1 = 0$. @fig:sie-slice vẽ bản đồ này.
 
 ::: figure fig:sie-slice {fig=g4-sie-slice width=1.0}
@@ -25,6 +28,9 @@ Một bản đồ lát cắt cho đường tròn. (a) Lưới tọa độ cực 
 
 ::: definition def:sie-embedded-submanifold (Đa tạp con nhúng)
 Một **đa tạp con nhúng** của $M$ có số chiều $k$ là một tập con $S \subseteq M$, với tôpô con và một cấu trúc trơn có số chiều $k$, sao cho phép bao hàm $\iota \colon S \to M$ là một phép nhúng trơn. Đối chiều của nó là $m - k$.
+:::
+
+::: lean def:sie-embedded-submanifold
 :::
 
 Các sách khác gọi chúng là đa tạp con chính quy. Tôpô con là một phần của định nghĩa, nên phép bao hàm tự động là một phép đồng phôi lên ảnh của nó, và điều kiện còn lại là $\iota$ là một phép dìm.

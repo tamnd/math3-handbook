@@ -1,7 +1,7 @@
 ---
 title: "Đại diện Teichmüller"
 source: content/T5-local-fields/04-complete-dvrs/03-lcdv-teichmuller.md
-source_hash: "baa2fd6b"
+source_hash: "f2a0e13b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $k$ có đặc số $p > 0$, và cho $x, y \in \mathcal{O}_K$ với $x \equi
 
 ::: proof
 Chỉ cần xét $s = 1$. Viết $x = y + \pi^nz$. Trong công thức nhị thức cho $x^p$, các số hạng chứa $(\pi^nz)^i$ với $1 \leq i \leq p - 1$ có hệ số chia hết cho $p$, nên chúng chia hết cho $\pi^{n + 1}$. Số hạng cuối chia hết cho $\pi^{pn}$, và $pn \geq n + 1$.
+:::
+
+::: lean lem:lcdv-congruence
 :::
 
 Nếu hai phần tử nâng của một phần tử $b \in k$ khác nhau thì các lũy thừa bậc $p^n$ của chúng vẫn gần nhau. Như vậy kết quả không còn phụ thuộc vào cách chọn phần tử nâng. Cái giá phải trả là lớp cũng bị nâng lên lũy thừa bậc $p^n$, nên ta phải xuất phát từ một căn bậc $p^n$ trong $k$. Một trường $k$ có đặc số $p$ là [[perfect-field|hoàn chỉnh]] khi và chỉ khi mỗi $a \in k$ có một căn bậc $p$ trong $k$. Căn này là duy nhất, và ta viết $a^{1/p^n}$ cho căn bậc $p^n$. Mọi trường hữu hạn đều hoàn chỉnh.
@@ -38,6 +41,9 @@ Nếu $y_n$ nằm trong lớp của $b^{1/p^n}$ thì $x_ny_n$ nằm trong lớp 
 Cho $s: k \to \mathcal{O}_K$ là một ánh xạ như trong phần 1. Khi đó $s(a) = s(a^{1/p^n})^{p^n}$, và ta có thể chọn $s(a^{1/p^n})$ làm $x_n$. Vậy $s(a) \equiv [a] \pmod{\pi^{n + 1}}$ với mọi $n$, và $s(a) = [a]$.
 
 Đối với phần 3, ta có $[a] = [a^{1/p^n}]^{p^n}$. Ngược lại, giả sử với mỗi $n$ ta có $x = y_n^{p^n}$ với một $y_n \in \mathcal{O}_K$, và gọi $a$ là lớp của $x$. Khi đó $y_n$ nằm trong lớp của $a^{1/p^n}$. Theo phần 2, dãy hằng $x$ có giới hạn $[a]$.
+:::
+
+::: lean thm:lcdv-teichmuller
 :::
 
 Phần tử $[a]$ được gọi là **đại diện Teichmüller** của $a$. Ta có $[0] = 0$ và $[1] = 1$. Vậy các phần tử $[a]$ là một hệ đại diện chứa $0$, và ta áp dụng được @thm:lcmp-expansion: mỗi $x \in \mathcal{O}_K$ là một tổng

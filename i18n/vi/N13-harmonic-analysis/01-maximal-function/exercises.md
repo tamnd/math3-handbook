@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/01-maximal-function/exercises.md
-source_hash: "caab3da2"
+source_hash: "73ee3dc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Với một hàm bậc thang $f$ trên đường thẳng cho $c(f) = \sup_\alpha
 
 ::: exercise exr:hmx-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean rằng hai khoảng nhị phân $[k 2^{-i}, (k+1) 2^{-i})$ và $[l 2^{-j}, (l+1) 2^{-j})$ với các số nguyên $i, j, k, l$ thì lồng nhau hoặc rời nhau.
+:::
+
+::: lean exr:hmx-lean
 :::
 
 ## Cùng trao đổi

@@ -1,7 +1,7 @@
 ---
 title: "Hàm Lagrange tăng cường"
 source: content/C4-optimization/09-interior-point/02-ipm-augmented.md
-source_hash: "1eb51861"
+source_hash: "2840beed"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ L_\rho(x, \nu) = f(x) + \langle \nu, h(x) \rangle + \frac{\rho}{2} \lVert h(x
 
 Nó là hàm Lagrange @eq:kkt-lagrange-function cộng với hàm phạt bậc hai. Gradient của nó theo $x$ là $\nabla f(x) + J(x)^{\mathsf T} (\nu + \rho h(x))$. Vậy nếu $x_+$ cực tiểu hóa $L_\rho(\cdot, \nu)$ thì $x_+$ thỏa mãn điều kiện Lagrange với nhân tử $\nu + \rho h(x_+)$, và chỉ có ràng buộc $h(x_+) = 0$ là có thể không thỏa. Điều này gợi ý phép cập nhật các nhân tử.
 
-::: algorithm alg:ipm-multipliers (Phương pháp nhân tử)
+::: algorithm alg:ipm-multipliers (Phương pháp nhân tử) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và $h$ cùng các đạo hàm của chúng, một điểm xuất phát $x_0$, một nhân tử đầu tiên $\nu_0$, một tham số phạt $\rho > 0$ và một số vòng $N$.
 1. đặt $x = x_0$ và $\nu = \nu_0$
 2. với $k = 0, 1, \dots, N - 1$:

@@ -21,15 +21,12 @@ One riffle shuffle of 8 cards, with the bits $0, 1, 0, 0, 1, 1, 0, 1$. The cards
 
 The inverse of a riffle shuffle is easier to follow. Give each card of the deck a fair bit, move the cards with the bit $0$ to the top, and keep the order inside the two groups. With the same list of bits this undoes the riffle. The inverse shuffle is a different chain, but it mixes at the same speed.
 
-::: lemma lem:mixt-inverse (A shuffle and its inverse)
+::: lemma lem:mixt-inverse (A shuffle and its inverse) {lean="none: this library has not stated the law of the inverse of a product of steps yet"}
 Let $g_1, g_2, \ldots$ be independent random permutations with the same law. Then for each $t$ the products $g_1 g_2 \cdots g_t$ and $g_1^{-1} g_2^{-1} \cdots g_t^{-1}$ have the same total variation distance to the uniform law on the permutations, and the same separation distance.
 :::
 
 ::: proof
 The second product is the inverse of $h = g_t \cdots g_2 g_1$. As the $g_i$ are independent with the same law, $h$ has the law of $g_1 g_2 \cdots g_t$. So the second product has the law of $(g_1 \cdots g_t)^{-1}$. The map $g \mapsto g^{-1}$ is a bijection of the $n!$ permutations. It permutes the terms $|\mu(g) - \frac{1}{n!}|$ of the total variation distance, and the ratios $n! \, \mu(g)$ of the separation. So neither distance changes.
-:::
-
-::: lean lem:mixt-inverse
 :::
 
 A shuffle applies a random permutation of the places to the deck. After $t$ shuffles the deck is the first deck, moved by a product of $t$ independent permutations with the same law. The order in which we multiply does not matter for the law. From another start the products are multiplied by a fixed permutation, and this is again a bijection. So $d(t)$ and $s(t)$ are the distances in the lemma, for the riffle and for its inverse.

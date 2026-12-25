@@ -1,7 +1,7 @@
 ---
 title: Hàm điều hòa của một xích
 source: content/P4-stochastic-processes/03-harmonic-drift/02-drift-harmonic.md
-source_hash: "f9febeef"
+source_hash: "83b56bcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Trên một tập vô hạn, các phương trình thường có nhiều nghiệm
 Cho $A \subseteq S$. Mỗi bước trước thời điểm $\tau_A$ tốn chi phí $c(X_k)$, và việc đến được $A$ tốn chi phí $\varphi(X_{\tau_A})$. Tổng chi phí trung bình là
 $$ u(x) = \mathbb{E}_x\Big[ \sum_{k < \tau_A} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < \infty\}} \Big] \in [0, \infty] . $$ {#eq:drift-cost}
 
-::: theorem thm:drift-minimal-solution (Nghiệm không âm nhỏ nhất)
+::: theorem thm:drift-minimal-solution (Nghiệm không âm nhỏ nhất) {lean="none: thư viện này có nghiệm nhỏ nhất, nhưng chưa có giá trị của nó dưới dạng chi phí trung bình"}
 Cho $A \subseteq S$, và cho $c : S \setminus A \to [0, \infty)$ và $\varphi : A \to [0, \infty)$. Hàm $u$ của @eq:drift-cost thỏa mãn
 $$ u = \varphi \ \text{trên } A , \qquad u = c + Pu \ \text{trên } S \setminus A . $$ {#eq:drift-system}
 Nếu $w : S \to [0, \infty]$ thỏa mãn $w \ge \varphi$ trên $A$ và $w \ge c + Pw$ trên $S \setminus A$ thì $w \ge u$ trên $S$.
@@ -48,9 +48,6 @@ Với $x \in A$ ta có $\tau_A = 0$ và $u(x) = \varphi(x)$. Cho $x \notin A$. D
 Gọi $u_n(x)$ là chi phí trung bình trước thời điểm $n$,
 $$ u_n(x) = \mathbb{E}_x\Big[ \sum_{k < \min(\tau_A, n)} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < n\}} \Big] . $$
 Khi đó $u_0 = 0$. Cũng bước lập luận như trên cho $u_{n+1} = \varphi$ trên $A$ và $u_{n+1} = c + Pu_n$ ngoài $A$. Bây giờ ta có $w \ge 0 = u_0$. Nếu $w \ge u_n$ thì $w \ge \varphi = u_{n+1}$ trên $A$ và $w \ge c + Pw \ge c + Pu_n = u_{n+1}$ ngoài $A$. Vậy $w \ge u_n$ với mỗi $n$, theo quy nạp. Khi $n \to \infty$, các chi phí tăng đến chi phí toàn phần, nên $u_n \uparrow u$ theo định lý hội tụ đơn điệu, và $w \ge u$.
-:::
-
-::: lean thm:drift-minimal-solution
 :::
 
 Vậy $u$ là **nghiệm không âm nhỏ nhất** của hệ @eq:drift-system, trong số mọi nghiệm có giá trị trong $[0, \infty]$. Có hai trường hợp được gặp đi gặp lại. Với $c = 0$ và $\varphi = 1$, hàm $u$ là xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$. Với $c = 1$ và $\varphi = 0$, nó là thời gian chạm trung bình $\mathbb{E}_x[\tau_A]$. P1 đã chứng minh hai trường hợp này cho các nghiệm của hệ (@thm:first-step-analysis). Ta sẽ cần đến câu cuối của định lý, ở đó $w$ chỉ thỏa mãn các bất đẳng thức.

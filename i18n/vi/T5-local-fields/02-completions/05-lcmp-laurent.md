@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Laurent hình thức"
 source: content/T5-local-fields/02-completions/05-lcmp-laurent.md
-source_hash: "81b46bf3"
+source_hash: "6a222974"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $k((t))$ là một trường đầy đủ có định giá rời rạc. Vành c�
 *Nghịch đảo.* Vậy $k[[t]]$ là đầy đủ, và @prop:lcmp-series cùng với công thức @eq:lcmp-geometric đúng trong vành này, vì các chứng minh của chúng chỉ dùng các quy tắc của $\lvert x \rvert$. Lấy $x \neq 0$. Khi đó $x = at^m(1 - h)$ với $a \in k^\times$ và $\lvert h \rvert < 1$, và $x^{-1} = a^{-1}t^{-m}\sum_{n \geq 0} h^n$. Vậy $k((t))$ là một trường. Các khẳng định về $k[[t]]$, $k$ và $t$ suy ra từ định nghĩa của $v$.
 
 *Bổ sung đầy đủ.* Một đa thức $g \neq 0$ trong $k[t]$ có cùng cấp tại 0 khi xem như một đa thức và khi xem như một chuỗi. Vậy phép bao hàm $k[t] \to k((t))$ thác triển thành một phép nhúng của $k(t)$ bảo toàn giá trị tuyệt đối của chỗ $t$. Các tổng $\sum_{m \leq i \leq n} a_it^i$ thuộc $k(t)$ và hội tụ tới $\sum_{i \geq m} a_it^i$. Vậy $k(t)$ trù mật, và @cor:lcmp-recognize cho ta khẳng định cần chứng minh.
+:::
+
+::: lean prop:lcmp-laurent-field
 :::
 
 Ở đây $S = k$ là một hệ đại diện mà bản thân nó là một trường. Khai triển của @thm:lcmp-expansion theo $\pi = t$ chính là chuỗi đó, và các chữ số được cộng và nhân mà không có số nhớ.

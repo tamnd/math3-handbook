@@ -41,6 +41,9 @@ the end of the functor $(c', c) \mapsto \mathcal{D}(F(c'), G(c))$ on $\mathcal{C
 An element of the end is a family $\alpha_c \in \mathcal{D}(F(c), G(c))$. For $f \colon c \to c'$, the map $H(c, f)$ sends $\alpha_c$ to $G(f) \circ \alpha_c$, and $H(f, c')$ sends $\alpha_{c'}$ to $\alpha_{c'} \circ F(f)$. So the condition on the family is $G(f) \circ \alpha_c = \alpha_{c'} \circ F(f)$, which is the naturality of $\alpha$.
 :::
 
+::: lean prop:kan-end-nat
+:::
+
 ## The pointwise formula as a coend
 
 ::: proposition prop:kan-coend-formula (The pointwise formula as a coend) {lean="none: Mathlib has the coend as a colimit but no computation of it for sets and no link to the pointwise left Kan extension, and comparing the two colimits is long"}

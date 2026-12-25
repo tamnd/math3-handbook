@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.79pt" height="147.67pt" viewBox="0 0 208.79 147.67">
 <!-- figure n4-lyap-hamiltonian from figs/N4/n4-lyap-hamiltonian.py, function hamiltonian; fig:lyap-hamiltonian -->
-<metadata id="m3-figure">{"name": "n4-lyap-hamiltonian", "source": "figs/N4/n4-lyap-hamiltonian.py", "function": "hamiltonian", "labels": ["fig:lyap-hamiltonian"], "sha256": "ca1859fc473479d3ab7b3bae7ab2c95b32a15b3d1ff9327d919b86bbfdbc1b2a", "alt": "A wide picture of the plane. Closed curves: two small ovals about (-1, 0) and (1, 0), a figure eight through the origin in the accent colour, and two larger closed curves around it. Arrows show clockwise motion around the points (-1, 0) and (1, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lyap-hamiltonian", "source": "figs/N4/n4-lyap-hamiltonian.py", "function": "hamiltonian", "labels": ["fig:lyap-hamiltonian"], "sha256": "127dbc4c8fdf762c2b32a7feeeebd194ccd05a461fba74e05993888afcf1d5af", "alt": "A wide picture of the plane. Closed curves: two small ovals about each of the points (-1, 0) and (1, 0), a figure eight through the origin in the accent colour, and two larger closed curves around it. Arrows show clockwise motion around the points (-1, 0) and (1, 0)."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.12 73 L 206.46 73 L 206.46 74 L 2.12 74 Z M 2.12 73 "/>

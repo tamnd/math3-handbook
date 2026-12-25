@@ -1,7 +1,7 @@
 ---
 title: Cường độ thay đổi theo thời gian
 source: content/P4-stochastic-processes/05-poisson-processes/06-ppp-nonhomogeneous.md
-source_hash: "eca71cec"
+source_hash: "3ddb7ba6"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Với cường độ hằng $r$, lôgarit là $n \ln r - r (b - a)$, đạt giá
 $$ \ell(c) = n_1 \ln \frac{n_1}{c - a} + n_2 \ln \frac{n_2}{b - c} - n . $$ {#eq:ppp-profile}
 Giữa hai điểm kề nhau, $n_1$ và $n_2$ không đổi, và $\ell$ lồi theo $c$ vì $-\ln$ là hàm lồi. Vậy giá trị lớn nhất của nó nằm ở một đầu mút của khoảng cách. Do đó ta chỉ cần thử các điểm $x_i$, một lần với $x_i$ được tính trước thời điểm thay đổi và một lần sau.
 
-::: algorithm alg:ppp-changepoint (Khớp một cường độ có một lần thay đổi)
+::: algorithm alg:ppp-changepoint (Khớp một cường độ có một lần thay đổi) {lean="none: thư viện này chưa phát biểu vòng lặp qua các thời điểm thay đổi"}
 ```go file=examples/P4/pointproc/pointproc.go region=changepoint
 // TwoLevel is a fitted rate with the value R1 on [a, C) and R2 on [C, b].
 type TwoLevel struct {
@@ -69,9 +69,6 @@ func FitTwoLevel(x []float64, a, b float64) TwoLevel {
     return best
 }
 ```
-:::
-
-::: lean alg:ppp-changepoint
 :::
 
 ::: example ex:ppp-coal (Khi nào các mỏ than trở nên an toàn hơn?)

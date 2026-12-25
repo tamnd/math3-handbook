@@ -17,6 +17,9 @@ Let $L/K$ be a finite extension.
 1 is the tower law. For 2, take $E = K(\alpha)$, whose degree over $K$ is $\deg m_{\alpha, K}$ by @thm:fext-degree-minpoly.
 :::
 
+::: lean cor:fext-degree-divides
+:::
+
 So an element of a field of degree 4 has degree 1, 2 or 4 over $\mathbb{Q}$, never 3. An intermediate field $E$ of $\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q}$ has degree 1, 2 or 4. Degree 1 means $E = \mathbb{Q}$, and degree 4 means $E = \mathbb{Q}(\sqrt 2, \sqrt 3)$ by the tower law, so every other one has degree 2, as @sec:fext-extensions promised. And a field of prime degree has no intermediate fields other than the two ends (@exr:fext-prime-degree).
 
 ## The field Q(∛2, ω)
@@ -64,6 +67,9 @@ In both examples the top field is the smallest field that contains two given fie
 Let $E$ and $F$ be subfields of a field $L$. The **compositum** $EF$ is the smallest subfield of $L$ that contains $E$ and $F$, the intersection of all such subfields.
 :::
 
+::: lean def:fext-compositum
+:::
+
 If $E = K(\alpha_1, \dots, \alpha_r)$ and $F = K(\beta_1, \dots, \beta_s)$, then $EF = K(\alpha_1, \dots, \alpha_r, \beta_1, \dots, \beta_s)$. So $\mathbb{Q}(\sqrt 2)\mathbb{Q}(\sqrt 3) = \mathbb{Q}(\sqrt 2, \sqrt 3)$. The compositum depends on $L$: $E$ and $F$ must lie in one field before we can combine them. To bound its degree we need a lemma about domains.
 
 ::: lemma lem:fext-domain-field (A domain of finite dimension is a field)
@@ -72,6 +78,9 @@ Let $K$ be a field and $R$ an [[integral-domain|integral domain]] that contains 
 
 ::: proof
 Let $r \in R$ be nonzero. The map $\mu_r \colon R \to R$, $x \mapsto rx$, is $K$-linear. It is injective, since $rx = 0$ forces $x = 0$ in a domain. An injective linear map of a space of finite dimension to itself is surjective, so $rx = 1$ for some $x$.
+:::
+
+::: lean lem:fext-domain-field
 :::
 
 ::: proposition prop:fext-compositum-degree (The degree of a compositum)
@@ -84,6 +93,9 @@ Let $E$ and $F$ be intermediate fields of $L/K$, with $E/K$ finite. Then:
 ::: proof
 1. Let $e_1, \dots, e_n$ be a basis of $E$ over $K$, and let $R$ be the set of sums $\sum_i f_ie_i$ with $f_i \in F$. It is closed under products, since each $e_ie_j$ lies in $E$ and is a $K$-combination of the $e_k$. So $R$ is a subring of $L$ that contains $E$ and $F$. It is a domain, as a subring of a field, and it has dimension at most $n$ over $F$. By @lem:fext-domain-field it is a field, so $EF \subseteq R$. The other inclusion holds since $EF$ is a field that contains the $f_i$ and the $e_i$. So $EF = R$ and $[EF : F] \le n$. The tower law over $F$ gives the second bound.
 2. By 1, $[EF : K]$ is finite. By @cor:fext-degree-divides, $[E : K]$ and $[F : K]$ divide $[EF : K]$. They are coprime, so their product divides it, and 1 bounds it by that product.
+:::
+
+::: lean prop:fext-compositum-degree
 :::
 
 Part 2 gives the degree 6 of @ex:fext-sqrt2-cbrt3 again, with $E = \mathbb{Q}(\sqrt 2)$ and $F = \mathbb{Q}(\sqrt[3]{3})$. When the degrees are not coprime, the bound may be strict.

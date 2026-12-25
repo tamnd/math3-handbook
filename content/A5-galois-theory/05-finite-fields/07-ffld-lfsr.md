@@ -11,6 +11,9 @@ Let $f = x^n + c_{n-1}x^{n-1} + \dots + c_1x + c_0 \in \mathbb{F}_2[x]$. The **l
 $$ (c_0s_{n-1},\ s_0 + c_1s_{n-1},\ s_1 + c_2s_{n-1},\ \dots,\ s_{n-2} + c_{n-1}s_{n-1}) . $$
 :::
 
+::: lean def:ffld-lfsr
+:::
+
 Each bit moves up one cell, and the bit leaving the top cell is added into the cells $i$ with $c_i = 1$. In hardware this is a row of flip-flops and a few XOR gates.
 
 The algebra is multiplication by $x$. Read the state as the class $s = s_0 + s_1x + \dots + s_{n-1}x^{n-1}$ in $\mathbb{F}_2[x]/(f)$. Then

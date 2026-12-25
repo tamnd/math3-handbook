@@ -1,7 +1,7 @@
 ---
 title: "Các bó khả nghịch"
 source: content/G13-schemes/09-line-bundles-and-divisors/02-lbd-picard.md
-source_hash: "a2f5193b"
+source_hash: "65812459"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ từ nhóm lớp của A7 (@def:dede-class-group).
 *Đó là một toàn ánh.* Cho $\mathcal{L}$ là một bó khả nghịch, $\mathcal{L} = \widetilde{M}$. Môđun $M$ là hữu hạn sinh (@prop:qcoh-finite-type). Hạt nhân của một toàn ánh $A^n \to M$, xét một cách địa phương, là một hạng tử trực tiếp của $A^n$, nên nó hữu hạn sinh vì cùng lý do. Vậy $M$ có trình bày hữu hạn và tự do địa phương, do đó là xạ ảnh (@prop:flt-projective). Nó không có xoắn, vì điều này đúng tại mỗi iđêan nguyên tố. Vậy $M$ là một môđun con của $M \otimes_A K \cong K$, và như thế nó là một iđêan phân khác không hữu hạn sinh. Một iđêan phân xạ ảnh là khả nghịch, như ta đã thấy trong A7 sau @lem:dede-invertible.
 
 Nếu $A$ là một miền Dedekind thì mỗi iđêan phân khác không đều khả nghịch (@thm:dede-invertible).
+:::
+
+::: lean prop:lbd-dedekind
 :::
 
 Với một miền iđêan chính, cả hai nhóm đều là $0$. Với $A = \mathbb{Z}[\sqrt{-5}]$, nhóm lớp có hai phần tử (@prop:dede-class-z-sqrt-5). Vậy sai khác một đẳng cấu, có hai phân thớ đường trên $\operatorname{Spec}\mathbb{Z}[\sqrt{-5}]$: bó cấu trúc và $\widetilde{P}$.

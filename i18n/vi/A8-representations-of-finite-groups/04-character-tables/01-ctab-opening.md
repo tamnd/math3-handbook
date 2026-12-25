@@ -1,7 +1,7 @@
 ---
 title: "Bảng của S4"
 source: content/A8-representations-of-finite-groups/04-character-tables/01-ctab-opening.md
-source_hash: "530eef18"
+source_hash: "afd0724e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $G$ là một nhóm hữu hạn với các lớp liên hợp $C_1, \dots, C_
 
 ::: definition def:ctab-table (Bảng đặc trưng)
 **Bảng đặc trưng** của $G$ là ma trận $X$ cỡ $r \times r$ với các hệ số $X_{ij} = \chi_i(g_j)$. Các hàng của nó là các đặc trưng bất khả quy và các cột của nó là các lớp. Ta lấy $\chi_1 = 1$ và $C_1 = \{1\}$, nên hàng đầu tiên toàn là $1$ và cột đầu tiên chứa các bậc. Cỡ các lớp được viết phía trên hoặc phía dưới các cột.
+:::
+
+::: lean def:ctab-table
 :::
 
 Bảng phụ thuộc vào thứ tự của các hàng và của các cột, và không phụ thuộc vào gì khác. Mỗi hàng là một hàm trên các lớp, và việc chọn $g_i$ trong $C_i$ không làm thay đổi nó. Hai bảng được xem là như nhau khi một hoán vị các hàng và một hoán vị các cột biến bảng này thành bảng kia, và hoán vị các cột giữ nguyên cỡ các lớp.

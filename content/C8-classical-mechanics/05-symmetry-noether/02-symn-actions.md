@@ -11,6 +11,9 @@ Let $h \colon Q \to Q$ be a smooth map. Its **tangent lift** is the map
 $$ Th \colon TQ \to TQ , \qquad Th(p, v) = \bigl( h(p), dh_p(v) \bigr) . $$ {#eq:symn-tangent-lift}
 :::
 
+::: lean def:symn-tangent-lift
+:::
+
 In a chart, $Th(q, v) = (h(q), Dh(q)v)$ with the Jacobian matrix $Dh$. The definition has a meaning for motions. If $\gamma$ is a curve in $Q$, then by the chain rule (@thm:tgt-chain-rule) the curve $h \circ \gamma$ has the velocity $dh_{\gamma(t)}(\gamma'(t))$. So the lift of $h \circ \gamma$ is $Th$ applied to the lift of $\gamma$. The chain rule also gives $T(h \circ k) = Th \circ Tk$. In @fig:symn-tangent-lift the map bends the grid, and it carries the velocity along with the curve.
 
 ::: figure fig:symn-tangent-lift {fig=c8-symn-tangent-lift width=0.95}
@@ -27,6 +30,9 @@ $$ L\bigl( h(p), dh_p(v) \bigr) = L(p, v) \qquad \text{for all } (p, v) \in TQ .
 If $L$ depends on $t$, this must hold at each time $t$, with the same map $h$.
 :::
 
+::: lean def:symn-symmetry
+:::
+
 The composition of two symmetries is a symmetry, and so is the inverse of a symmetry. So the symmetries form a group.
 
 ::: proposition prop:symn-maps-motions (A symmetry maps motions to motions)
@@ -37,6 +43,9 @@ Let $h$ be a symmetry of $(Q, L)$ and $\gamma$ a motion. Then $h \circ \gamma$ i
 Let $(V, q)$ be a chart that $\gamma$ meets. Then $q \circ h^{-1}$ is a chart on $h(V)$. In these two charts $h$ has the coordinate form $q \mapsto q$, and its tangent lift has the form $(q, v) \mapsto (q, v)$ in the natural charts. By @eq:symn-symmetry, $L$ is the same function $L(q, v, t)$ in both. So the coordinates of $\gamma$ in the first chart and of $h \circ \gamma$ in the second chart are the same curve, and they satisfy the same equations. By @thm:lagm-coordinate-free, the equations then hold for $h \circ \gamma$ in every chart.
 :::
 
+::: lean prop:symn-maps-motions
+:::
+
 For the systems of mechanics the condition splits into two parts that you can check with your eyes.
 
 ::: proposition prop:symn-natural (Symmetries of a natural system)
@@ -45,6 +54,9 @@ Let $L(p, v) = \frac12\lvert v\rvert_g^2 - U(p)$ be a [[natural-mechanical-syste
 
 ::: proof
 If $h$ is an isometry and keeps $U$, it keeps both terms of $L$. Conversely, put $v = 0$ in @eq:symn-symmetry. This gives $U(h(p)) = U(p)$. So $\lvert dh_p(v)\rvert_g = \lvert v\rvert_g$ for all $v$. By the identity $4\langle v, w\rangle = \lvert v + w\rvert^2 - \lvert v - w\rvert^2$, the map $dh_p$ also keeps all inner products.
+:::
+
+::: lean prop:symn-natural
 :::
 
 The masses are a part of the metric $g$. For points in space with $T = \frac12\sum_i m_i\lvert\mathbf{x}_i'\rvert^2$, the map that moves every point by the same shift $\mathbf{b}$ is an isometry. So is the map that turns every point by the same $R \in SO(3)$. If $U$ depends only on the distances between the points, both are symmetries.

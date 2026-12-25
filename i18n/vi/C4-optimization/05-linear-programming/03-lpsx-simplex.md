@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp đơn hình"
 source: content/C4-optimization/05-linear-programming/03-lpsx-simplex.md
-source_hash: "1fc01328"
+source_hash: "6fec4bb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Nếu có $\bar c_s < 0$, thì @eq:lpsx-cost-identity cho thấy chi phí giảm
 $$ x'_B = x_B - \theta d , \qquad x'_s = \theta , \qquad \langle c, x' \rangle = \langle c, x \rangle + \theta \, \bar c_s . $$ {#eq:lpsx-edge}
 Chúng còn nằm trong $P$ chừng nào $x_B - \theta d \ge 0$. Về mặt hình học, các điểm với $\theta \ge 0$ tạo thành một tia xuất phát từ $x$, dọc theo đó mọi ràng buộc $x_j = 0$, $j \in N$, $j \ne s$, vẫn tích cực. Đây là $n - m - 1$ ràng buộc độc lập, nên tia đi theo một cạnh của $P$ khi $x$ là một đỉnh có đúng $n - m$ thành phần bằng không.
 
-::: proposition prop:lpsx-ratio-test (Phép thử tỉ số)
+::: proposition prop:lpsx-ratio-test (Phép thử tỉ số) {lean="none: chứng minh rằng danh sách mới là một cơ sở chấp nhận được cần đại số ma trận dài mà Mathlib không có"}
 Cho $B$ là một cơ sở chấp nhận được, cho $\bar c_s < 0$, và cho $d = A_B^{-1} A_s$ có một thành phần dương. Cho
 $$ \theta^* = \min \Big\{ \frac{x_{B(i)}}{d_i} : d_i > 0 \Big\} , $$ {#eq:lpsx-ratio}
 và cho $r$ là một chỉ số tại đó cực tiểu đạt được. Khi đó danh sách $B'$ có $s$ ở vị trí của $B(r)$ là một cơ sở chấp nhận được. Nghiệm cơ sở của nó là điểm @eq:lpsx-edge với $\theta = \theta^*$, và chi phí của nó là $\langle c, x \rangle + \theta^* \bar c_s$, nhỏ hơn $\langle c, x \rangle$ nếu $\theta^* > 0$.
@@ -75,7 +75,7 @@ Hàng $i$ của phần trên thuộc về biến cơ sở $x_{B(i)}$, và thành
 
 Cột $j$ của phần trên là $A_B^{-1} A_j$, nên cột $s$ là vectơ $d$ của phép thử tỉ số, và các cột cơ sở tạo thành một ma trận đơn vị. Một phép xoay tại phần tử $(r, s)$ là một bước của phép khử Gauss-Jordan. Nó chia hàng $r$ cho $d_r$ và trừ các bội của hàng đó khỏi các hàng khác, kể cả hàng dưới cùng, để làm cho các phần tử khác của cột $s$ bằng không.
 
-::: proposition prop:lpsx-pivot (Một phép xoay cho bảng tiếp theo)
+::: proposition prop:lpsx-pivot (Một phép xoay cho bảng tiếp theo) {lean="none: chứng minh rằng phép xoay cho bảng mới cần đại số dài về các phép biến đổi hàng"}
 Cho $B'$ là cơ sở của @prop:lpsx-ratio-test. Phép xoay tại phần tử $(r, s)$ biến bảng của $B$ thành bảng của $B'$.
 :::
 
@@ -85,7 +85,7 @@ Các phép biến đổi hàng nhân phần trên từ bên trái với một ma
 
 Quy tắc chọn $s$ được gọi là quy tắc xoay. Quy tắc Dantzig lấy cột có chi phí rút gọn âm nhất. Đó là quy tắc giảm dốc nhất tính trên một đơn vị của $x_s$. Quy tắc Bland của @sec:lpsx-degeneracy lấy cột đầu tiên có chi phí rút gọn âm.
 
-::: algorithm alg:lpsx-tableau (Phương pháp đơn hình dạng bảng)
+::: algorithm alg:lpsx-tableau (Phương pháp đơn hình dạng bảng) {lean="none: Mathlib không có phương pháp đơn hình, và một phiên bản Lean có chứng minh tính đúng đắn sẽ dài"}
 Đầu vào: bảng của một cơ sở chấp nhận được $B$, và một quy tắc xoay.
 1. nếu $\bar c_j \ge 0$ với mọi $j$: dừng, $x$ là tối ưu
 2. chọn $s$ với $\bar c_s < 0$ theo quy tắc xoay
@@ -174,7 +174,7 @@ Phương pháp đơn hình trên khối lập phương bị cắt, từ gốc t�
 
 Mỗi phép xoay với $\theta^* > 0$ làm giảm chi phí. Nếu $\theta^* = 0$, cơ sở thay đổi nhưng điểm giữ nguyên. Điều này chỉ có thể xảy ra khi một biến cơ sở nào đó bằng $0$.
 
-::: theorem thm:lpsx-simplex-finite (Phương pháp đơn hình dừng)
+::: theorem thm:lpsx-simplex-finite (Phương pháp đơn hình dừng) {lean="none: khẳng định nói về các lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Giả sử mọi nghiệm cơ sở chấp nhận được của @eq:lpsx-standard có $x_B > 0$. Khi đó @alg:lpsx-tableau, với quy tắc xoay bất kỳ, dừng sau hữu hạn phép xoay, hoặc với một nghiệm cơ sở chấp nhận được tối ưu hoặc với một cột chứng minh $p^* = -\infty$.
 :::
 

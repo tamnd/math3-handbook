@@ -24,7 +24,7 @@ Fix a class of functions, say the convex L-smooth functions with a minimizer at 
 
 The bound comes from a chain: each coordinate is coupled to its two neighbours, and only the first one feels the linear term.
 
-::: proposition prop:nest-worst-function (The worst function)
+::: proposition prop:nest-worst-function (The worst function) {lean="none: the eigenvalue bounds and the formula for the minimizer of this quadratic need long matrix algebra"}
 Let $L > 0$ and $n \ge 1$, and let
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$, where $A_n = \frac{L}{4} T_n$, the matrix $T_n$ is tridiagonal with $2$ on the diagonal and $-1$ beside it, and $b = \frac{L}{4} e_1$.
@@ -42,7 +42,7 @@ $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i
 5. When $x_{k+1} = \dots = x_n = 0$, the square $(x_k - x_{k+1})^2$ is $x_k^2$, the later squares and $x_n^2$ are $0$, and @eq:nest-worst becomes the formula for $f_k$.
 :::
 
-::: algorithm alg:nest-worst (The worst function and its minimizer)
+::: algorithm alg:nest-worst (The worst function and its minimizer) {lean="none: the routine builds the matrix and the minimizer in floating point, and Mathlib has no specification for its output"}
 Input: a dimension $n$ and a constant $L > 0$.
 1. set $A$ to the $n \times n$ zero matrix
 2. for $i = 1, \dots, n$:
@@ -57,7 +57,7 @@ The functions `Worst` and `WorstMin` in `examples/C4/accel/` follow the algorith
 
 ## One coordinate per gradient
 
-::: proposition prop:nest-krylov-zeros (Each gradient reveals one coordinate)
+::: proposition prop:nest-krylov-zeros (Each gradient reveals one coordinate) {lean="none: the proof needs the band structure of the matrix with the span condition, which is long to write in Lean"}
 Let $f = f_n$ be the function @eq:nest-worst, and let a first-order method start at $x_0 = 0$. Then for each $k < n$ the points $y_k$ and $x_k$ have zero entries in the coordinates $k + 1, \dots, n$.
 :::
 
@@ -77,7 +77,7 @@ The entries $x_k(i)$ of Nesterov's method (@sec:nest-method) on the worst functi
 
 ## The bound for convex functions
 
-::: theorem thm:nest-lower-convex (Lower bound for convex functions)
+::: theorem thm:nest-lower-convex (Lower bound for convex functions) {lean="none: Mathlib has no lower complexity bounds for first order methods"}
 Let $L > 0$, let $k \ge 1$ and $n \ge 2k + 1$, and let $x_0 \in \mathbb{R}^n$. There is a convex L-smooth function $f$ on $\mathbb{R}^n$ with a minimizer $x^*$ such that every first-order method that starts at $x_0$ satisfies
 $$ f(x_k) - f^* \ge \frac{3L \lVert x_0 - x^* \rVert^2}{32 (k + 1)^2} . $$ {#eq:nest-lower-convex}
 :::
@@ -102,7 +102,7 @@ The condition $n \ge 2k + 1$ matters: on a quadratic in $\mathbb{R}^n$, conjugat
 
 For strongly convex functions the same chain, shifted by a multiple of the identity, gives the matching bound. Its minimizer has infinitely many nonzero entries, so we work in the space $\ell^2$ of real sequences $x = (x_1, x_2, \dots)$ with $\sum x_i^2 < \infty$.
 
-::: theorem thm:nest-lower-strong (Lower bound for strongly convex functions)
+::: theorem thm:nest-lower-strong (Lower bound for strongly convex functions) {lean="none: Mathlib has no lower complexity bounds for first order methods"}
 Let $0 < \mu < L$, $\kappa = L/\mu$ and $q = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$. There is a strongly convex function $f$ on $\ell^2$ with the modulus $\mu$, L-smooth, with the minimizer $x^*$, such that every first-order method that starts at $x_0 = 0$ satisfies, for all $k \ge 0$,
 $$ \lVert x_k - x^* \rVert^2 \ge q^{2k} \lVert x_0 - x^* \rVert^2 , \qquad f(x_k) - f^* \ge \frac{\mu}{2} q^{2k} \lVert x_0 - x^* \rVert^2 . $$ {#eq:nest-lower-strong}
 :::

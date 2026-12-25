@@ -1,7 +1,7 @@
 ---
 title: Đại số Lie
 source: content/G4-manifolds/12-lie-groups/03-lgp-lie-algebra.md
-source_hash: "ed97c227"
+source_hash: "1ca81017"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Móc Lie của hai trường tịnh tiến lại là một trường tịnh ti�
 Một trường vectơ $X$ trên một nhóm Lie $G$ là một **trường vectơ bất biến trái** nếu $d(L_g)_h X(h) = X(gh)$ với mọi $g, h \in G$. Nói cách khác, $X$ liên hệ $L_g$ với chính nó với mỗi $g$.
 :::
 
+::: lean def:lgp-left-invariant
+:::
+
 Trên $S^1$, các trường bất biến trái là các bội hằng của $\partial_\theta$, vì một phép quay mang $\partial_\theta$ tại một điểm tới $\partial_\theta$ tại một điểm khác. Trên nhóm afin, ma trận Jacobi của $L_{(c, d)}$ là $cI$, nên một trường bất biến trái thỏa mãn $X(ca, cb + d) = c X(a, b)$. Với $(a, b) = (1, 0)$, điều này nói rằng $X(c, d) = c X(1, 0)$, nên các trường bất biến trái là các tổ hợp $u E_1 + v E_2$ với $u$ và $v$ là hằng số. @fig:lgp-left-invariant vẽ một trường trên mỗi nhóm.
 
 ::: figure fig:lgp-left-invariant {fig=g4-lgp-left-invariant width=1.0}
@@ -27,6 +30,9 @@ Với $v \in T_eG$, ta viết $v^L$ cho trường $v^L(g) = d(L_g)_e v$. Đây l
 ::: definition def:lgp-lie-algebra (Đại số Lie)
 Một **đại số Lie** là một không gian vectơ thực $\mathfrak{g}$ cùng với một ánh xạ song tuyến tính $[\cdot, \cdot] \colon \mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}$, gọi là móc, phản đối xứng, $[y, x] = -[x, y]$, và thỏa mãn đồng nhất thức Jacobi
 $$ [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 . $$
+:::
+
+::: lean def:lgp-lie-algebra
 :::
 
 Theo @thm:vff-bracket-jacobi, các trường vectơ trơn $\mathfrak{X}(M)$ trên một đa tạp tạo thành một đại số Lie vô hạn chiều. Không gian $\mathbb{R}^3$ với tích có hướng là một đại số Lie, theo đồng nhất thức Jacobi của tích có hướng trong chứng minh của @prop:vff-rotation-brackets. Mỗi không gian vectơ với móc $0$ là một đại số Lie abel. Không gian $M(n, \mathbb{R})$ với hoán tử $[A, B] = AB - BA$ là một đại số Lie: hãy khai triển mười hai tích của đồng nhất thức Jacobi, chúng triệt tiêu nhau theo sáu cặp.
@@ -45,6 +51,9 @@ $$ d(L_g)_h \, v^L(h) = d(L_g)_h \, d(L_h)_e \, v = d(L_{gh})_e \, v = v^L(gh) ,
 nên $v^L$ bất biến trái. Nếu $X$ bất biến trái thì $X(g) = X(g e) = d(L_g)_e X(e) = X(e)^L(g)$. Ánh xạ $v \mapsto v^L$ tuyến tính, nó là đơn ánh vì $v^L(e) = v$, và theo điều vừa chứng minh, nó là toàn ánh lên các trường bất biến trái.
 2. Cho $X$ và $Y$ bất biến trái. Với mỗi $g$, cả hai đều liên hệ $L_g$ với chính chúng. Theo mục 4 của @thm:vff-bracket-jacobi, $[X, Y]$ liên hệ $L_g$ với chính nó, nên nó bất biến trái.
 3. Theo 1 và 2, $[v^L, w^L] = u^L$ với $u = [v^L, w^L](e) = [v, w]$. Vậy đẳng cấu ở 1 mang móc của $T_eG$ tới móc Lie của các trường. Móc Lie của các trường song tuyến tính, phản đối xứng và thỏa mãn đồng nhất thức Jacobi (@thm:vff-bracket-jacobi), nên móc của $T_eG$ cũng vậy.
+:::
+
+::: lean thm:lgp-lie-algebra
 :::
 
 Không gian $T_eG$ với móc này là **đại số Lie của một nhóm Lie** $G$, ký hiệu $\mathfrak{g}$ hoặc $\operatorname{Lie}(G)$. Số chiều của nó bằng số chiều của $G$. Với nhóm afin, phép tính ở đầu mục cho $[v_1, v_2] = v_2$ với $v_1 = \partial/\partial a$ và $v_2 = \partial/\partial b$ tại $(1, 0)$. Với một nhóm abel như $T^n$, các trường bất biến trái là các tổ hợp hằng của các trường góc, mà móc Lie của chúng triệt tiêu, nên móc của $\mathfrak{t}^n = \mathbb{R}^n$ bằng $0$.
@@ -78,6 +87,9 @@ Với $\mathbf{w} \in \mathbb{R}^3$, gọi $\hat{\mathbf{w}}$ là ma trận ph�
 ::: proof
 Một ma trận phản đối xứng $3 \times 3$ có ba phần tử tự do ở trên đường chéo, chúng là các thành phần của $\mathbf{w}$ sai khác dấu, nên ánh xạ là một đẳng cấu. Với $\mathbf{x} \in \mathbb{R}^3$, đồng nhất thức Jacobi của tích có hướng cho
 $$ [\hat{\mathbf{a}}, \hat{\mathbf{b}}] \mathbf{x} = \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) - \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) = (\mathbf{a} \times \mathbf{b}) \times \mathbf{x} . $$
+:::
+
+::: lean prop:lgp-so3-cross
 :::
 
 Với $A_1 = \hat{\mathbf{e}}_1$, $A_2 = \hat{\mathbf{e}}_2$, $A_3 = \hat{\mathbf{e}}_3$, điều này trở thành

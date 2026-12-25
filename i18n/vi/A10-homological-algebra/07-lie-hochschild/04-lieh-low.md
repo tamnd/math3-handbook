@@ -1,7 +1,7 @@
 ---
 title: "Các bậc thấp"
 source: content/A10-homological-algebra/07-lie-hochschild/04-lieh-low.md
-source_hash: "383d92e6"
+source_hash: "56c841d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ như trong @fig:lieh-extension.
 Một mở rộng dưới dạng một dải trên $\mathfrak{g}$. Lát cắt $s$ chọn một điểm trên mỗi điểm của $\mathfrak{g}$. Móc của $s(x)$ và $s(y)$ nằm trên $[x, y]$, và $f(x, y)$ là khoảng cách từ nó đến $s([x, y])$ theo hướng của $M$.
 :::
 
-::: theorem thm:lieh-extensions (Mở rộng abel và $H^2$)
+::: theorem thm:lieh-extensions (Mở rộng abel và $H^2$) {lean="none: Mathlib không có song ánh giữa các mở rộng của đại số Lie và đối đồng điều bậc hai"}
 Cho $M$ là một $\mathfrak{g}$-môđun. Ánh xạ $\mathfrak{e} \mapsto [f]$ là một song ánh từ các lớp tương đương của các mở rộng của $\mathfrak{g}$ bởi $M$ có tác động @eq:lieh-action bằng tác động cho trước, đến $H^2(\mathfrak{g}, M)$. Một mở rộng chẻ ra đúng khi lớp của nó là $0$.
 :::
 

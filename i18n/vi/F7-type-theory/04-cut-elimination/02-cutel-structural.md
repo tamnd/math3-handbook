@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc cấu trúc
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "91ab2330"
+source_hash: "833f3cf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ Nếu $A = B \vee D$, các tiền đề là $\Gamma, A, B \Rightarrow C$ và $\G
 Nếu $A = B \to D$, các tiền đề là $\Gamma, A, A \Rightarrow B$, vì tiền đề trái của $\mathrm{L}{\to}$ giữ cả hai bản sao, và $\Gamma, A, D \Rightarrow C$. Giả thiết quy nạp biến tiền đề thứ nhất thành $\Gamma, A \Rightarrow B$. Phép nghịch đảo (phần 3) biến tiền đề thứ hai thành $\Gamma, D, D \Rightarrow C$, và giả thiết quy nạp biến nó thành $\Gamma, D \Rightarrow C$. Khi đó $\mathrm{L}{\to}$ cho $\Gamma, A \Rightarrow C$.
 
 Trường hợp $A$ là một nguyên tử hoặc $\bot$ không thể xảy ra ở đây, vì không quy tắc nào tác động lên một nguyên tử hoặc lên $\bot$ ở bên trái. Trong mỗi trường hợp, phép suy dẫn mới có chiều cao nhiều nhất là $h$.
+:::
+
+::: lean thm:cutel-admissible
 :::
 
 Chứng minh là một chương trình. Hàm `Contract` đi theo nó từng trường hợp một.

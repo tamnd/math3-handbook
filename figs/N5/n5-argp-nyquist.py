@@ -30,9 +30,9 @@ def change(c):
 
 assert abs(change(P) - 3 * math.pi) < 0.01 and abs(change(Q) + math.pi) < 0.01
 YS = [-1.6 + 3.2 * k / 400 for k in range(401)]
-ALT = ("Two panels. On the left, a curve that starts in the lower left, passes to the right of the origin through "
-       "1 on the real axis, and leaves in the upper left, going around the origin counterclockwise. On the right, a "
-       "curve that comes from the lower left, makes a small loop near 2 on the real axis and leaves at the upper "
+ALT = ("Two panels. On the left, a curve that starts in the upper left, passes to the right of the origin through 1 "
+       "on the real axis, and leaves in the lower left, going around the origin counterclockwise. On the right, a "
+       "curve that comes from the upper left, makes a small loop near 2 on the real axis and leaves at the lower "
        "left, so that it passes the origin clockwise.")
 
 

@@ -62,7 +62,7 @@ Step 2 is a maximal inequality for the blocks. The variance of a block is of the
 Partial sums of Wiener's series for one simulated sequence $\xi_0, \xi_1, \ldots$, from numpy seed $6$, with the sines up to (a) $k = 4$, (b) $k = 16$ and (c) $k = 256$. The grey path in (a) and (b) is the sum of (c). The first terms fix the large shape, and the later ones add detail.
 :::
 
-::: algorithm alg:bmc-wiener (Partial sums by a fast sine transform)
+::: algorithm alg:bmc-wiener (Partial sums by a fast sine transform) {lean="none: this library has not stated the discrete Fourier transform of the algorithm yet"}
 The sums at the times $j/m$ are the imaginary parts of one discrete Fourier transform of length $2m$, since $\sin(k \pi j / m) = \operatorname{Im} e^{2 \pi i j k / (2m)}$. For a term with $k \ge 2m$ use $k - 2m$, since the two sines agree at all these times. So $n$ terms at $m$ times take of the order of $n + m \log m$ operations and not $n m$. The function `fourier` of the package is the usual recursive transform.
 
 ```go file=examples/P4/brownian/brownian.go region=wiener
@@ -83,9 +83,6 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (The variance that is still missing)

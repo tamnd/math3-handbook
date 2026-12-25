@@ -1,7 +1,7 @@
 ---
 title: "Proj của một vành phân bậc"
 source: content/G13-schemes/07-proj/02-prj-proj.md
-source_hash: "7ed7c1e5"
+source_hash: "d0158d14"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ S_{(f)} = \{ a/f^m : m \ge 0, \ a \in S_{md} \} \subseteq S_f . $$ {#eq:prj-d
 Về mặt tập hợp, $\operatorname{Proj} S_\bullet$ gồm các iđêan nguyên tố thuần nhất $\mathfrak{p}$ của $S_\bullet$ với $S_+ \not\subseteq \mathfrak{p}$. Với một iđêan thuần nhất $I$ và một phần tử thuần nhất $f$, ta đặt
 $$ V_+(I) = \{ \mathfrak{p} : I \subseteq \mathfrak{p} \} , \qquad D_+(f) = \{ \mathfrak{p} : f \notin \mathfrak{p} \} . $$ {#eq:prj-topology}
 Các tập đóng của $\operatorname{Proj} S_\bullet$ là các tập $V_+(I)$.
+:::
+
+::: lean def:prj-proj
 :::
 
 Đây là tôpô của một không gian con của phổ. Một iđêan thuần nhất $\mathfrak{p}$ chứa một iđêan đúng khi nó chứa mọi thành phần thuần nhất của các phần tử của iđêan đó. Vậy $V_+(I)$ là giao của các tập $V_+(f)$ với các phần tử thuần nhất $f \in I$, và các tập $D_+(f)$ là một cơ sở. Chỉ cần những tập với $f$ có bậc *dương* là đủ. Cho $f$ có bậc $0$ và $\mathfrak{p} \in D_+(f)$. Có một phần tử thuần nhất $g$ bậc dương không nằm trong $\mathfrak{p}$, và khi đó $\mathfrak{p} \in D_+(fg) \subseteq D_+(f)$. Theo định nghĩa của iđêan nguyên tố, $D_+(f) \cap D_+(g) = D_+(fg)$.
@@ -59,6 +62,9 @@ Cho $a/f^m \in S_{(f)}$ trở thành $0$ trong $S_{fg}$. Khi đó $f^Ng^Na = 0$ 
 *Phần 3.* Trên $D_+(f)$, gọi $\mathcal{O}_f$ là bó cấu trúc của $\operatorname{Spec} S_{(f)}$, được chuyển sang bằng $\varphi_f$. Theo phần 2, các thu hẹp của $\mathcal{O}_f$ và $\mathcal{O}_g$ lên $D_+(fg)$ đều đẳng cấu với $\mathcal{O}_{fg}$. Trên một tập $D_+(fgh)$, tất cả các đẳng cấu này là các ánh xạ phân thức đến $S_{(fgh)}$. Vậy chúng thỏa mãn điều kiện để dán, và @thm:lrs-glue-sheaves cho $\mathcal{O}$. Các tập $D_+(f)$ phủ $\operatorname{Proj} S_\bullet$, nên nó là một lược đồ. Các ánh xạ $S_0 \to S_{(f)}$ tương thích với các phân thức, và chúng dán thành một cấu xạ đến $\operatorname{Spec} S_0$ (@thm:schm-glue).
 :::
 
+::: lean thm:prj-proj
+:::
+
 Lược đồ $\operatorname{Proj} S_\bullet$ được gọi là **Proj của một vành phân bậc**. Vành địa phương tại $\mathfrak{p}$ gồm các phân thức $a/s$ với $a$ và $s$ thuần nhất cùng bậc và $s \notin \mathfrak{p}$.
 
 ::: pitfall pit:prj-degree-zero (Các phần tử bậc 0)
@@ -93,6 +99,9 @@ Nếu $g^N \in I$ thì mỗi iđêan nguyên tố chứa $I$ đều chứa $g$. 
 ::: proof
 1. Ta dùng phủ gồm các tập $D_+(f)$ và @prop:vlc-cover. Giao $D_+(f) \cap D_+(g) = D_+(fg)$ là afin. Theo @eq:prj-fraction, mỗi phần tử của $S_{(fg)}$ là tích của một phần tử của $S_{(f)}$ và phần tử $(g^d/f^e)^{-m} = f^{me}/g^{md}$ của $S_{(g)}$. Vậy $S_{(f)} \otimes_{S_0} S_{(g)} \to S_{(fg)}$ là toàn ánh.
 2. Nếu $\operatorname{Proj} S_\bullet$ là tựa compact thì hữu hạn tập $D_+(f_i)$ phủ nó. Ngược lại, nếu hữu hạn tập $D_+(f_i)$ phủ nó thì nó là một hợp hữu hạn của các lược đồ afin, nên nó tựa compact. Chúng tạo thành một phủ đúng khi $V_+(f_1, \dots, f_r)$ là rỗng. Theo @lem:prj-radical, đây là điều kiện về các lũy thừa.
+:::
+
+::: lean prop:prj-separated
 :::
 
 Với $k[x_1, x_2, \dots]$ có vô hạn biến bậc $1$, lược đồ $\operatorname{Proj}$ không tựa compact. Hữu hạn phần tử $f_i$ bậc dương chỉ chứa hữu hạn biến, chẳng hạn $x_1, \dots, x_m$, và không có lũy thừa nào của $x_{m + 1}$ nằm trong $(x_1, \dots, x_m)$.

@@ -14,10 +14,16 @@ $$ \varprojlim G_i = \Big\{ (g_i)_{i \in I} \in \prod_{i \in I} G_i : \pi_{ij}(g
 of the product. The map $\pi_i \colon \varprojlim G_i \to G_i$ takes the $i$-th entry.
 :::
 
+::: lean def:igal-inverse-limit
+:::
+
 The condition $\pi_{ij}(g_j) = g_i$ is closed under products and inverses, since each $\pi_{ij}$ is a homomorphism. So the inverse limit is a subgroup. An inverse system of rings, with ring homomorphisms, has an inverse limit that is a ring in the same way.
 
 ::: definition def:igal-profinite-group (Profinite group)
 A **profinite group** is a group of the form $\varprojlim G_i$ for an inverse system of finite groups $G_i$, together with the kernels of the maps $\pi_i$.
+:::
+
+::: lean def:igal-profinite-group
 :::
 
 The kernels matter because they give the group its shape. Two elements are close when they agree in many $G_i$, that is when their quotient lies in a small kernel. @sec:igal-krull turns this into a topology.

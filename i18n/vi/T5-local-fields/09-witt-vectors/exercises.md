@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/09-witt-vectors/exercises.md
-source_hash: "38e58059"
+source_hash: "88b4500b"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,6 +99,9 @@ Hãy tính $S_0, \dots, S_4$ khi $p = 2$. Hãy đếm các hạng tử và tìm 
 
 ::: exercise exr:lwit-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy phát biểu rằng `WittVector p (ZMod p)` và `ℤ_[p]` là hai vành đẳng cấu, và chứng minh điều đó bằng `WittVector.equiv`. Sau đó hãy chứng minh rằng đẳng cấu này biến `verschiebung x` thành `p` lần ảnh của `x`.
+:::
+
+::: lean exr:lwit-lean
 :::
 
 ## Thảo luận

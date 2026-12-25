@@ -1,7 +1,7 @@
 ---
 title: "Tích thớ tồn tại"
 source: content/G13-schemes/04-fibre-products/03-fpr-existence.md
-source_hash: "cc34f4e4"
+source_hash: "255f9be4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $R \to A$ và $R \to B$ là các đồng cấu vành. Khi đó $\operatornam
 
 ::: proof
 Cho $T$ là một lược đồ và $\Gamma = \Gamma(T, \mathcal{O}_T)$. Theo @thm:aff-adjunction, một cặp cấu xạ $T \to \operatorname{Spec} A$ và $T \to \operatorname{Spec} B$ là một cặp đồng cấu $\alpha : A \to \Gamma$ và $\beta : B \to \Gamma$. Các cấu xạ khớp nhau trên $\operatorname{Spec} R$ khi và chỉ khi $\alpha$ và $\beta$ trùng nhau trên $R$. Theo phần 3 của @thm:tnsm-algebra, các cặp như vậy tương ứng với các đồng cấu $\gamma : A \otimes_R B \to \Gamma$ với $\gamma(a \otimes 1) = \alpha(a)$ và $\gamma(1 \otimes b) = \beta(b)$. Lại theo @thm:aff-adjunction, đây là các cấu xạ $T \to \operatorname{Spec}(A \otimes_R B)$ có các hợp thành như mong muốn.
+:::
+
+::: lean lem:fpr-affine
 :::
 
 Ở đây lược đồ thử $T$ là một lược đồ bất kỳ. Vậy lược đồ afin $\operatorname{Spec}(A \otimes_R B)$ có tính chất phổ dụng trong phạm trù tất cả các lược đồ. Bổ đề tiếp theo cắt các tích thớ thành từng mảnh.
@@ -60,6 +63,9 @@ Còn phải chứng tỏ rằng các cấu xạ $\psi_i \circ h_i$ trùng nhau t
 *Bước 4. Trường hợp $S$ là một lược đồ bất kỳ.* Lấy một phủ mở afin $S = \bigcup_i S_i$, và đặt $X_i = f^{-1}(S_i)$ và $Y_i = g^{-1}(S_i)$. Theo Bước 3, tích $X_i \times_{S_i} Y_i$ tồn tại. Nó là một tích thớ của $X_i$ và $Y$ trên $S$. Thật vậy, cho $a : T \to X_i$ và $b : T \to Y$ khớp nhau trên $S$. Khi đó $g(b(T)) = f(a(T)) \subseteq S_i$, nên $b(T) \subseteq Y_i$. Do đó các cặp này là các cặp cấu xạ đến $X_i$ và $Y_i$ khớp nhau trên $S_i$. Các tập $X_i$ phủ $X$, và Bước 1 cho $X \times_S Y$.
 
 *Phần 2.* Theo @lem:fpr-open, lược đồ con mở $p^{-1}(U) \cap q^{-1}(V)$ là $U \times_S V$. Đây là $U \times_W V$, vì hai cấu xạ đến $W$ bằng nhau khi chúng bằng nhau như các cấu xạ đến $S$. Theo @lem:fpr-affine nó là $\operatorname{Spec}(A \otimes_R B)$. Cho $z \in X \times_S Y$. Chọn $W$ chứa $f(p(z)) = g(q(z))$, rồi chọn $U$ trong $f^{-1}(W)$ chứa $p(z)$ và $V$ trong $g^{-1}(W)$ chứa $q(z)$. Khi đó $z \in p^{-1}(U) \cap q^{-1}(V)$.
+:::
+
+::: lean thm:fpr-existence
 :::
 
 Sau Bước 2, phép dựng không còn dùng đến một tích tensor nào nữa (@fig:fpr-gluing). Mọi mảnh trùng nhau trên các phần giao, vì mỗi mảnh là nghiệm của một bài toán phổ dụng, và nghiệm như vậy là duy nhất. Ta không phải chọn ánh xạ chuyển nào.

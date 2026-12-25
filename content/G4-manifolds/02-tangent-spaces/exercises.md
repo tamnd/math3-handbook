@@ -106,3 +106,6 @@ example : mfderiv 𝓘(ℝ, ℝ) 𝓘(ℝ, ℝ) (id : ℝ → ℝ) 0 = Continuou
   sorry
 ```
 :::
+
+::: lean exr:tgt-lean
+:::

@@ -58,7 +58,7 @@ def second(a, b):
     s.arrow(p, p + np.array([0, 0, 1.0]), color="accent", width=1.6, bias=5)
     s.dot(p, r=0.025, bias=6)
     s.draw()
-    a.label(p + II, r"\mathrm{II}(X, X)", pos="left", size="footnotesize", gap=2)
+    a.label(p + II, r"\mathrm{II}(X, X)", pos="left", size="footnotesize", gap=2, halo=True)
     a.label(p + T, r"\nabla_X X", pos="right", size="footnotesize", gap=3)
     a.label(p + np.array([0, 0, 1.0]), r"\bar{\nabla}_X X", pos="above", size="footnotesize", gap=3, color="accent")
 

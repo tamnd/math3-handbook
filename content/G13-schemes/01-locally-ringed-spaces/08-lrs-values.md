@@ -22,6 +22,9 @@ Let $X$ be a locally ringed space and $f \in \Gamma(X, \mathcal{O}_X)$. Put $X_f
 4. By @prop:lrs-vanish, $f(\varphi(y)) \ne 0$ exactly when $\varphi^\flat(f)(y) \ne 0$.
 :::
 
+::: lean prop:lrs-invertible
+:::
+
 So a function without zeros is invertible.
 
 If $f(x) \ne 0$ then $f_x \ne 0$, so $X_f \subseteq \operatorname{supp} f$. The two sets can differ. For the function $\max(0, x)$ on $\mathbb{R}$ the set $X_f$ is the open half-line $x > 0$, and the support is the closed half-line $x \ge 0$. Compare the two functions in @fig:lrs-value.

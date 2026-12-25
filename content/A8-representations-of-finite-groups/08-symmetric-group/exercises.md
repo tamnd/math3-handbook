@@ -53,6 +53,9 @@ example {n : ℕ} (σ : Equiv.Perm (Fin n)) : IsConj σ σ⁻¹ := by
 ```
 :::
 
+::: lean exr:symr-lean-inverse
+:::
+
 ::: exercise exr:symr-s6-table {level=2 compute=true}
 Use @alg:symr-gram-schmidt to compute the table of $S_6$ from the characters $\xi^\lambda$. Check that the rows are orthonormal, that the degrees are $1, 5, 9, 10, 5, 16, 10, 5, 9, 5, 1$, and that only $\chi^{(3, 2, 1)}$ vanishes at all odd permutations.
 :::

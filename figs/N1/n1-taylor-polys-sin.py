@@ -32,7 +32,9 @@ assert abs(sin(pi) - taylor(9)(pi)) < 0.01
 
 @figure("n1-taylor-polys-sin", size=(FULL, 2.3), aspect="auto", alt="A sine wave over two periods, and five odd polynomial curves through the origin; each follows the wave for a while and then leaves the picture upward or downward, the higher degrees later.")
 def polys_sin(a):
-    a.axes(X0 - 0.3, X1 + 0.3, Y0, Y1, xticks=[-6, -3, 3, 6], xticklabels=["-6", "", "", "6"], yticks=[-1, 1])
+    a.axes(X0 - 0.3, X1 + 0.3, Y0, Y1, xticks=[-6, -3, 3, 6], xticklabels=["-6", "", "", ""], yticks=[-1, 1], zero="")
+    a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)
+    a.label((6, 0), "6", pos="above", size="footnotesize", gap=2.6)
     a.label((-3, 0), "-3", pos="above", size="footnotesize", gap=2.6)
     a.label((3, 0), "3", pos="below left", size="footnotesize", gap=2.6)
     a.function(sin, X0, X1, color="ink", width=style.CURVE)

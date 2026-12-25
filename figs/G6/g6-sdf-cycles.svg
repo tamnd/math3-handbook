@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.82pt" height="139.77pt" viewBox="0 0 338.82 139.77">
 <!-- figure g6-sdf-cycles from figs/G6/g6-sdf-cycles.py, function plot; fig:sdf-cycles -->
-<metadata id="m3-figure">{"name": "g6-sdf-cycles", "source": "figs/G6/g6-sdf-cycles.py", "function": "plot", "labels": ["fig:sdf-cycles"], "sha256": "358efdc538fb095af661c5c3a56651cb0b76720891d2e3a790cf43d777dfd186", "alt": "Two panels. (a) A slanted parallelogram. A straight arrow line gamma crosses it from its left to its right side, and above it a wavy line gamma prime does the same; the band between them is shaded. (b) A torus. The two lines are closed loops round the ring, one on the outer side and one on the upper side, and the band between them is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "g6-sdf-cycles", "source": "figs/G6/g6-sdf-cycles.py", "function": "plot", "labels": ["fig:sdf-cycles"], "sha256": "49d0edbce0e456e700cd8cfa7d4ada1b06ebd65a1dad9c45eb7d6ddcc2570d37", "alt": "Two panels. (a) A slanted parallelogram. A straight arrow line gamma crosses it from its left to its right side, and above it a wavy line gamma prime does the same; the band between them is shaded. (b) A torus. The two lines are closed loops round the ring, gamma on the outer side and gamma prime near the hole, and the band between them is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

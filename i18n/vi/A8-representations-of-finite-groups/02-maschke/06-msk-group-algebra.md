@@ -1,7 +1,7 @@
 ---
 title: "Đại số nhóm trên số phức"
 source: content/A8-representations-of-finite-groups/02-maschke/06-msk-group-algebra.md
-source_hash: "8afee056"
+source_hash: "06e3cbb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Ma trận $U$ của cơ sở Fourier của $\mathbb{C}[C_8]$. Chiếc kim ở h�
 
 ::: definition def:msk-fourier (Biến đổi Fourier trên nhóm hữu hạn)
 Cho $f : G \to \mathbb{C}$. **Biến đổi Fourier trên nhóm hữu hạn** $G$ gửi $f$ tới ma trận $\hat{f}(\rho) = \sum_{g \in G} f(g)\rho(g)$ tại mỗi biểu diễn $\rho$ của $G$. Biến đổi Fourier của $f$ là danh sách $\hat{f}(\rho_1), \dots, \hat{f}(\rho_r)$ theo các biểu diễn bất khả quy $\rho_i$ trên $W_i$.
+:::
+
+::: lean def:msk-fourier
 :::
 
 Khi xem $f$ như $a = \sum_g f(g)g$ trong $\mathbb{C}[G]$, ta có $\hat{f}(\rho) = \rho(a)$. Phép nhân trong $\mathbb{C}[G]$ là tích chập $(f * h)(g) = \sum_{xy = g} f(x)h(y)$, nên $\widehat{f * h}(\rho) = \hat{f}(\rho)\hat{h}(\rho)$. Biến đổi Fourier là một đẳng cấu đại số $\mathbb{C}[G] \to \prod_i \operatorname{End}(W_i)$. Nó là đơn ánh: nếu $\rho_i(a) = 0$ với mọi $i$, thì $a$ tác động như $0$ trên $\mathbb{C}[G]$ theo @thm:msk-regular, nên $a = a \cdot 1 = 0$. Cả hai vế đều có số chiều $|G|$. Với $C_N$ và biểu diễn $g \mapsto \omega^{-k}$, $\hat{f}$ bằng $\sqrt{N}X_k$, trong đó $X$ là biến đổi Fourier rời rạc của A2, @def:cip-dft. Mục 3.5 nghịch đảo biến đổi Fourier bằng một công thức.

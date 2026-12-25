@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142.31pt" height="183.11pt" viewBox="0 0 142.31 183.11">
 <!-- figure n4-phpl-lotka-volterra from figs/N4/n4-phpl-lotka-volterra.py, function lotka; fig:phpl-lotka-volterra -->
-<metadata id="m3-figure">{"name": "n4-phpl-lotka-volterra", "source": "figs/N4/n4-phpl-lotka-volterra.py", "function": "lotka", "labels": ["fig:phpl-lotka-volterra"], "sha256": "955093c6fc6b28a00d405179e588baf04c0d55c20ab70ef7b344b428d8ff2d76", "alt": "Five nested closed curves in the quadrant around a dot at (1, 2), the largest reaching from near the y axis to x = 4 and from near the x axis to y = 6. A vertical and a horizontal dashed line through the dot cut the quadrant into four parts. Arrows show counterclockwise motion; the middle curve is in accent."}</metadata>
+<metadata id="m3-figure">{"name": "n4-phpl-lotka-volterra", "source": "figs/N4/n4-phpl-lotka-volterra.py", "function": "lotka", "labels": ["fig:phpl-lotka-volterra"], "sha256": "0a9fc2cbbe18f70ebe80bbb2d68edb8dda05b16c773d8eff80952b071c80943a", "alt": "Five nested closed curves in the quadrant around a dot at (1, 2), the largest reaching from near the y axis to x = 4 and from near the x axis to y about 5.7. A vertical and a horizontal dashed line through the dot cut the quadrant into four parts. Arrows show counterclockwise motion; the middle curve is in accent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

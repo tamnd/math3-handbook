@@ -19,6 +19,9 @@ Let $M$ be a finitely generated left $R$-module, and $J = J(R)$.
 2. The quotient $M/N$ is finitely generated, and $J(M/N) = (JM + N)/N = M/N$. By 1, $M/N = 0$.
 :::
 
+::: lean thm:jrad-nakayama
+:::
+
 This is **Nakayama's lemma**. The proof extends @exr:proj-kaplansky from local commutative rings to any ring.
 
 The lemma needs finite generation. Let $R = \mathbb{Z}_{(p)}$, the fractions $a/b$ with $p \nmid b$. Its radical is $p\mathbb{Z}_{(p)}$, since $R$ is local. The module $M = \mathbb{Q}$ has $pM = M$, since $x = p \cdot (x/p)$, so $J(R)M = M$ and $M \neq 0$. Here $\mathbb{Q}$ is not finitely generated over $\mathbb{Z}_{(p)}$. For finitely many fractions there is an $e$ such that $p^e$ times each of them has no $p$ in its denominator. The same holds for their combinations, and so $1/p^{e+1}$ is not one of them.
@@ -33,6 +36,9 @@ Let $M$ be finitely generated, and let $m_1, \dots, m_n \in M$ have images that 
 Let $N = Rm_1 + \dots + Rm_n$. Each $m \in M$ is $\sum r_i m_i$ modulo $J(R)M$, so $N + J(R)M = M$. By @thm:jrad-nakayama, $N = M$.
 :::
 
+::: lean cor:jrad-lift-generators
+:::
+
 Take $R = \mathbb{Z}/4$, with $J(R) = (2)$, and $M = R^2$ (@fig:jrad-nakayama). Then $JM = 2M$ has $4$ elements, and $M/JM \cong (\mathbb{Z}/2)^2$. The elements $u = (1, 2)$ and $v = (2, 3)$ map to $(1, 0)$ and $(0, 1)$, which generate $(\mathbb{Z}/2)^2$. So $u$ and $v$ generate $M$. Indeed the matrix with columns $u$ and $v$ has determinant $3 - 4 = -1$, a unit of $\mathbb{Z}/4$. The ideal must lie in the radical. For $M = \mathbb{Z}$ the image of $3$ generates $M/5M$, and $3$ does not generate $\mathbb{Z}$. Here $5\mathbb{Z} \not\subseteq J(\mathbb{Z}) = 0$.
 
 ::: figure fig:jrad-nakayama {fig=a6-jrad-nakayama width=0.85}
@@ -43,7 +49,7 @@ Left: the $16$ elements of $M = (\mathbb{Z}/4)^2$, with the $4$ elements of $JM 
 
 A generating set of $M$ is minimal when no proper subset generates $M$. Over $\mathbb{Z}$ the sets $\{1\}$ and $\{2, 3\}$ are both minimal generating sets of $\mathbb{Z}$, of different sizes. Over a local ring this cannot happen.
 
-::: proposition prop:jrad-minimal-generators (Minimal generating sets)
+::: proposition prop:jrad-minimal-generators (Minimal generating sets) {lean="none: this library has not stated the minimal generating sets and the bases yet"}
 Let $R$ be a local ring with $\mathfrak{m} = J(R)$ and $D = R/\mathfrak{m}$, and let $M$ be finitely generated. Then $M/\mathfrak{m}M$ is a vector space over the division ring $D$ of finite dimension $d$. A finite set $m_1, \dots, m_n$ is a minimal generating set of $M$ exactly when the images form a basis of $M/\mathfrak{m}M$. So every minimal generating set has $d$ elements.
 :::
 
@@ -61,6 +67,9 @@ Let $R$ be a local ring. Each finitely generated projective left $R$-module $P$ 
 
 ::: proof
 Let $\mathfrak{m} = J(R)$, $D = R/\mathfrak{m}$, and choose $x_1, \dots, x_n \in P$ whose images form a basis of $P/\mathfrak{m}P$. Let $p : R^n \to P$ send $e_i$ to $x_i$. It is onto by @cor:jrad-lift-generators. Since $P$ is projective, $p$ splits (@thm:proj-equivalent), so $R^n \cong P \oplus K$ with $K = \ker p$. Then $K$ is finitely generated, as an image of $R^n$ under the projection. Reducing modulo $\mathfrak{m}$ gives $D^n \cong P/\mathfrak{m}P \oplus K/\mathfrak{m}K$. The dimensions give $n = n + \dim_D K/\mathfrak{m}K$, so $K = \mathfrak{m}K$. By @thm:jrad-nakayama, $K = 0$, and $p$ is an isomorphism.
+:::
+
+::: lean prop:jrad-local-free
 :::
 
 Without the local condition the proposition fails. In $T_2(k)$, which is not local, the first column $T_2(k) E_{11} = k E_{11}$ is a summand of the ring, so it is projective. It has dimension $1$, and a free module $T_2(k)^n$ has dimension $3n$.

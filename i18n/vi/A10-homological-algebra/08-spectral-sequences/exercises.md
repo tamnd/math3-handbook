@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/08-spectral-sequences/exercises.md
-source_hash: "840ed743"
+source_hash: "ba027361"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,4 +116,7 @@ example {C : Type*} [Category C] [Abelian C]
     (pq pq' : ℤ × ℤ) : (E.page 2).d pq pq' = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:spsq-lean-row
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Hữu hạn, nguyên và tựa hữu hạn"
 source: content/G13-schemes/05-properties-of-morphisms/04-mph-finite.md
-source_hash: "80a1e97d"
+source_hash: "ed05ea90"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $f : X \to Y$ là một cấu xạ giữa các lược đồ.
 3. Ta gọi $f$ là một **cấu xạ tựa hữu hạn** nếu nó có kiểu hữu hạn và mỗi thớ có hữu hạn điểm.
 :::
 
+::: lean def:mph-finite
+:::
+
 Trong G7, một [[finite-morphism|cấu xạ hữu hạn]] là một cấu xạ giữa các đa tạp với cùng điều kiện đó trên các tập mở afin (@def:vdim-finite). Phép tương đương của @thm:schm-varieties chuyển khái niệm này thành khái niệm kia.
 
 ::: pitfall pit:mph-finite-words (Hữu hạn và có kiểu hữu hạn)
@@ -50,6 +53,9 @@ Từ “hữu hạn” nói về các phần tử sinh của một môđun, còn
 3. Đây là @prop:intx-tower cho các đại số: một đại số hữu hạn là nguyên, và một đại số nguyên với hữu hạn phần tử sinh là hữu hạn. Bạn chứng minh điều này trong Lean ở @exr:mph-lean.
 :::
 
+::: lean prop:mph-finite-local
+:::
+
 ::: proposition prop:mph-finite-closed (Các cấu xạ hữu hạn là đóng và có các thớ hữu hạn)
 Cho $f : X \to Y$ là một cấu xạ giữa các lược đồ.
 
@@ -60,6 +66,9 @@ Cho $f : X \to Y$ là một cấu xạ giữa các lược đồ.
 ::: proof
 1. Một tập con của $Y$ là đóng khi giao của nó với mỗi phần tử của một phủ mở là đóng trong phần tử ấy. Vậy cho $Y = \operatorname{Spec} A$, $X = \operatorname{Spec} B$ và $Z = V(J)$. Gọi $I$ là nghịch ảnh của $J$ trong $A$. Khi đó $A/I \to B/J$ là đơn ánh, và $B/J$ là nguyên trên $A/I$. Theo @thm:intx-lying-over, mỗi iđêan nguyên tố của $A$ chứa $I$ là nghịch ảnh của một iđêan nguyên tố của $B$ chứa $J$. Vậy $f(Z) = V(I)$, một tập đóng.
 2. Một đại số hữu hạn có kiểu hữu hạn. Cho $y \in V$ và $B = \mathcal{O}_X(f^{-1}(V))$. Thớ là $\operatorname{Spec} F$ với $F = B \otimes \kappa(y)$, một không gian vectơ trên $\kappa(y)$ có số chiều nhiều nhất $n$. Với một iđêan nguyên tố $\mathfrak{q}$ của $F$, miền nguyên $F/\mathfrak{q}$ là nguyên trên trường $\kappa(y)$, nên nó là một trường theo @prop:intx-field. Vậy mọi iđêan nguyên tố đều tối đại, và mọi điểm đều đóng. Nếu $\mathfrak{q}_1, \dots, \mathfrak{q}_r$ là các iđêan tối đại khác nhau thì $F \to F/\mathfrak{q}_1 \times \dots \times F/\mathfrak{q}_r$ là toàn ánh theo @thm:rcrt-crt. Vế phải có số chiều ít nhất $r$, nên $r \le n$.
+:::
+
+::: lean prop:mph-finite-closed
 :::
 
 Phép đổi cơ sở của một cấu xạ hữu hạn là hữu hạn, nên ảnh của một tập đóng vẫn đóng sau mọi phép đổi cơ sở. Chương 6 đặt tên cho tính chất này và xây dựng khái niệm cấu xạ riêng trên nó.

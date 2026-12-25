@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.28pt" height="154.19pt" viewBox="0 0 213.28 154.19">
 <!-- figure n1-limit-product from figs/N1/n1-limit-product.py, function product; fig:seq-limit-product -->
-<metadata id="m3-figure">{"name": "n1-limit-product", "source": "figs/N1/n1-limit-product.py", "function": "product", "labels": ["fig:seq-limit-product"], "sha256": "ca98256e34abaea3466acfd7475752ece0d2bf2132ba356f3f43b2310efa882f", "alt": "A rectangle of width 2 and height 1.5, shaded grey and labelled ab, inside a larger rectangle of width 2.3 and height 1.7. The extra area is two strips in colour: one along the top, of width 2.3 and height 0.2, labelled a_n times (b_n - b); one along the right side, of width 0.3 and height 1.5, labelled b times (a_n - a)."}</metadata>
+<metadata id="m3-figure">{"name": "n1-limit-product", "source": "figs/N1/n1-limit-product.py", "function": "product", "labels": ["fig:seq-limit-product"], "sha256": "8cbd0208b7d0d5282bf21e4f86fd143c37100c8ab0c2ba5fcf47038e8059421b", "alt": "A rectangle of width a = 2 and height b = 1.5, shaded grey and labelled ab, inside a larger rectangle of width a_n = 2.3 and height b_n = 1.7. The extra area is two strips in colour: one along the top, of width 2.3 and height 0.2, labelled a_n times (b_n - b); one along the right side, of width 0.3 and height 1.5, labelled b times (a_n - a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

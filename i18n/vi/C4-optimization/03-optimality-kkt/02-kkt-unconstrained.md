@@ -1,7 +1,7 @@
 ---
 title: "Bài toán không có ràng buộc"
 source: content/C4-optimization/03-optimality-kkt/02-kkt-unconstrained.md
-source_hash: "a5fbdaa5"
+source_hash: "c0572bb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với $m = p = 0$, tập chấp nhận được là toàn bộ $\mathbb{R}^n$. N
 
 Quy tắc Fermat (@thm:fermat-rn) nói rằng tại một điểm cực tiểu địa phương $x^*$ của một hàm khả vi $f$, gradient bằng không. Khi đó điểm này là một [[critical-point|điểm tới hạn]]. Đạo hàm bậc hai cho nhiều thông tin hơn.
 
-::: proposition prop:kkt-second-order-unconstrained (Điều kiện bậc hai khi không có ràng buộc)
+::: proposition prop:kkt-second-order-unconstrained (Điều kiện bậc hai khi không có ràng buộc) {lean="none: Mathlib không có điều kiện cấp hai cho điểm cực tiểu của hàm nhiều biến"}
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$.
 
 1. Nếu $x^*$ là một điểm cực tiểu địa phương, thì $\nabla f(x^*) = 0$ và $\nabla^2 f(x^*)$ là nửa xác định dương.

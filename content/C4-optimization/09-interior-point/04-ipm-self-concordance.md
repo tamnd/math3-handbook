@@ -12,7 +12,7 @@ for all $s$ with $x + sv \in D$.
 
 Linear and convex quadratic functions are self-concordant, since $\phi''' = 0$. For $\phi(s) = -\log s$ we get $\phi'' = 1/s^2$ and $\phi''' = -2/s^3$, so @eq:ipm-self-concordant holds with equality. The constant $2$ is a choice of scale, made so that $-\log$ satisfies it exactly. The function $e^s$ is not self-concordant, since $\phi'''/\phi''^{3/2} = e^{-s/2}$ is not bounded (@exr:ipm-log-self-concordant).
 
-::: proposition prop:ipm-self-concordant-calculus (Rules for self-concordance)
+::: proposition prop:ipm-self-concordant-calculus (Rules for self-concordance) {lean="none: the three rules need third derivatives of sums and compositions, which are long to handle in Lean"}
 1. If $f$ is self-concordant and $a \ge 1$, then $a f$ is self-concordant.
 2. If $f_1$ and $f_2$ are self-concordant, then $f_1 + f_2$ is self-concordant on the intersection of their domains.
 3. If $f$ is self-concordant, then $x \mapsto f(Bx + d)$ is self-concordant, for every matrix $B$ and vector $d$.
@@ -26,7 +26,7 @@ So $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\mathsf T} x)$ is self-conc
 
 ## Newton's method on a self-concordant function
 
-::: theorem thm:ipm-self-concordant-newton (Damped Newton on a self-concordant function)
+::: theorem thm:ipm-self-concordant-newton (Damped Newton on a self-concordant function) {lean="none: Mathlib has no convergence results for the Newton method on self concordant functions"}
 Let $f$ be strictly convex and self-concordant, with closed sublevel sets and the least value $p^*$. Run @alg:qnwt-damped-newton with $\alpha \in (0, \frac12)$ and $\beta \in (0, 1)$, and put
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
 1. If $\lambda(x_k) > \eta$, then $f(x_{k+1}) \le f(x_k) - \gamma$.

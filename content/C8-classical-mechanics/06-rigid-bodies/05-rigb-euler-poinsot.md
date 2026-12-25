@@ -12,6 +12,9 @@ By @prop:rigb-integrals the vector $\mathbf{M}(t)$ stays on the sphere $\lvert\m
 A **polhode** is the curve in the body frame along which $\mathbf{M}(t)$ moves, for a solution of Euler's equations that is not constant. The curves of $\boldsymbol{\Omega} = \mathbb{I}^{-1}\mathbf{M}$ have the same name.
 :::
 
+::: lean def:rigb-polhode
+:::
+
 Let $I_1 < I_2 < I_3$ and $\mathbf{M} \ne \mathbf{0}$. On the sphere, $2E$ lies between $\lvert\mathbf{M}\rvert^2/I_3$, at $\pm\lvert\mathbf{M}\rvert\mathbf{e}_3$, and $\lvert\mathbf{M}\rvert^2/I_1$, at $\pm\lvert\mathbf{M}\rvert\mathbf{e}_1$. @fig:rigb-polhodes shows the curves. Those with $2E > \lvert\mathbf{M}\rvert^2/I_2$ go around the first axis, and those with $2E < \lvert\mathbf{M}\rvert^2/I_2$ go around the third axis. For $2E = \lvert\mathbf{M}\rvert^2/I_2$, subtract $\lvert\mathbf{M}\rvert^2/I_2$ from $2E$:
 $$ \Bigl(\frac1{I_1} - \frac1{I_2}\Bigr)M_1^2 = \Bigl(\frac1{I_2} - \frac1{I_3}\Bigr)M_3^2 . $$ {#eq:rigb-separatrix}
 These are two planes through the second axis. They cut the sphere in two great circles, which meet at $\pm\lvert\mathbf{M}\rvert\mathbf{e}_2$. The four arcs between the two points are the [[separatrix|separatrices]].
@@ -24,6 +27,9 @@ The polhodes of the body $I = (1, 2, 3)$ on the sphere $\lvert\mathbf{M}\rvert =
 
 ::: proposition prop:rigb-stationary (Rotations about a fixed axis)
 A solution of Euler's equations is constant exactly when $\boldsymbol{\Omega} = \mathbf{0}$ or $\boldsymbol{\Omega}$ lies on a principal axis. Then $R(t) = R(0)e^{t\hat{\boldsymbol{\Omega}}}$: the body turns with a constant rate about an axis that is fixed in space and in the body.
+:::
+
+::: lean prop:rigb-stationary
 :::
 
 The proof is @exr:rigb-stationary. If $I_1 < I_2 < I_3$, there are three axes. If two moments are equal, each nonzero vector in their plane is an eigenvector of $\mathbb{I}$, so each axis in the plane is a principal axis. The polhodes in @fig:rigb-polhodes suggest which axes are stable.
@@ -40,6 +46,9 @@ is constant on solutions, $V \ge 0$ and $V(\mathbf{p}) = 0$. If $V = 0$, then $\
 Second axis, $\mathbf{p} = (0, c, 0)$. Let $c > 0$, and let $V = -\Omega_1\Omega_3$. By @eq:rigb-euler-components,
 $$ V' = \Omega_2\Bigl(\frac{I_3 - I_2}{I_1}\,\Omega_3^2 + \frac{I_2 - I_1}{I_3}\,\Omega_1^2\Bigr) . $$ {#eq:rigb-chetaev}
 Let $B$ be the ball of radius $c/2$ about $\mathbf{p}$ and $G$ the set of its points with $V > 0$. In $G$ we have $\Omega_2 > 0$ and $\Omega_1, \Omega_3 \ne 0$, so $V' > 0$. On the boundary of $G$ in $B$, $V = 0$. Points of $G$ are as near to $\mathbf{p}$ as we like. So $\mathbf{p}$ is unstable by Chetaev's theorem (@thm:lyap-chetaev). For $c < 0$ use $V = \Omega_1\Omega_3$.
+:::
+
+::: lean thm:rigb-stability
 :::
 
 How fast does an error grow? Near $(0, c, 0)$ put $\Omega_2 = c$ in the first and the third equation. The linear equations for $\Omega_1$ and $\Omega_3$ have the solutions $e^{\pm\sigma\lvert c\rvert t}$ with
@@ -74,6 +83,9 @@ The plane is fixed since $\mathbf{M}_s$ and $E$ are constant. The body component
 Let $\mathbf{y}$ be a point of $R\mathcal{E}$ with the body components $\mathbf{v}$. Then
 $$ \mathbf{y} \cdot \mathbf{M}_s = \mathbf{v} \cdot \mathbb{I}\boldsymbol{\Omega} = \sqrt{2E}\;\mathbb{I}\mathbf{v} \cdot \mathbf{w} , \qquad 0 \le \mathbb{I}(\mathbf{v} - \mathbf{w}) \cdot (\mathbf{v} - \mathbf{w}) = 2 - 2\,\mathbb{I}\mathbf{v} \cdot \mathbf{w} . $$
 So $\mathbf{y} \cdot \mathbf{M}_s \le \sqrt{2E}$, with equality only for $\mathbf{v} = \mathbf{w}$. The ellipsoid lies on one side of $\Pi$ and meets it only at $\mathbf{x}$. By @prop:rigb-velocities the body point at $\mathbf{x}$ has the velocity $\boldsymbol{\Omega}_s \times \mathbf{x} = \mathbf{0}$.
+:::
+
+::: lean prop:rigb-poinsot
 :::
 
 The point of contact draws a curve on the ellipsoid. This is the polhode of $\boldsymbol{\Omega}$, divided by $\sqrt{2E}$. On the plane it draws another curve, the herpolhode, as in @fig:rigb-poinsot. Except on a separatrix the polhode is closed. The herpolhode is in general not closed, and then the body does not return to its position.

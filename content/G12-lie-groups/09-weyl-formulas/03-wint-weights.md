@@ -10,10 +10,16 @@ The irreducible representations of a torus $T$ are the $e^\lambda$ with $\lambda
 The **cocharacter lattice** of $T$ is $X_*(T) = \{H \in i\mathfrak{t} : \exp(2\pi iH) = e\}$.
 :::
 
+::: lean def:wint-cocharacter-lattice
+:::
+
 ::: definition def:wint-integral-weights (Integral weights)
 An **analytically integral weight** of $T$ is an element of
 $$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ for all } H \in X_*(T)\} . $$ {#eq:wint-integral}
 It is dominant if $\lambda(\alpha^\vee) \ge 0$ for all $\alpha \in \Phi^+$.
+:::
+
+::: lean def:wint-integral-weights
 :::
 
 These are the lattices of @eq:mtor-lattices, and both have the rank $\dim T$. In A9 a weight is integral if its values on the coroots are integers. We write

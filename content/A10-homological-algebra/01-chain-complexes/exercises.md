@@ -99,3 +99,6 @@ example {V : Type*} [Category V] [Abelian V] {A B : CochainComplex V ℤ}
   sorry
 ```
 :::
+
+::: lean exr:chcx-lean-homotopy
+:::

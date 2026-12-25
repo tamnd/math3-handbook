@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm tác động lên Q"
 source: content/C8-classical-mechanics/05-symmetry-noether/02-symn-actions.md
-source_hash: "85a34405"
+source_hash: "6efed370"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một đối xứng của một hình vuông là một ánh xạ từ hình vuô
 ::: definition def:symn-tangent-lift (Nâng tiếp xúc)
 Cho $h \colon Q \to Q$ là một ánh xạ trơn. Ánh xạ sau là **nâng tiếp xúc** của nó:
 $$ Th \colon TQ \to TQ , \qquad Th(p, v) = \bigl( h(p), dh_p(v) \bigr) . $$ {#eq:symn-tangent-lift}
+:::
+
+::: lean def:symn-tangent-lift
 :::
 
 Trong một bản đồ, $Th(q, v) = (h(q), Dh(q)v)$ với ma trận Jacobi $Dh$. Định nghĩa này có một ý nghĩa đối với các chuyển động. Nếu $\gamma$ là một đường cong trong $Q$, thì theo quy tắc dây chuyền (@thm:tgt-chain-rule) đường cong $h \circ \gamma$ có vận tốc $dh_{\gamma(t)}(\gamma'(t))$. Vậy nâng của $h \circ \gamma$ là $Th$ áp dụng vào nâng của $\gamma$. Quy tắc dây chuyền cũng cho $T(h \circ k) = Th \circ Tk$. Trong @fig:symn-tangent-lift ánh xạ bẻ cong lưới, và nó mang vận tốc đi cùng với đường cong.
@@ -31,6 +34,9 @@ $$ L\bigl( h(p), dh_p(v) \bigr) = L(p, v) \qquad \text{với mọi } (p, v) \in 
 Nếu $L$ phụ thuộc vào $t$, thì điều này phải đúng tại mỗi thời điểm $t$, với cùng một ánh xạ $h$.
 :::
 
+::: lean def:symn-symmetry
+:::
+
 Hợp thành của hai đối xứng là một đối xứng, và nghịch đảo của một đối xứng cũng vậy. Vậy các đối xứng lập thành một nhóm.
 
 ::: proposition prop:symn-maps-motions (Một đối xứng biến chuyển động thành chuyển động)
@@ -41,6 +47,9 @@ Cho $h$ là một đối xứng của $(Q, L)$ và $\gamma$ là một chuyển �
 Cho $(V, q)$ là một bản đồ mà $\gamma$ gặp. Khi đó $q \circ h^{-1}$ là một bản đồ trên $h(V)$. Trong hai bản đồ này $h$ có dạng tọa độ $q \mapsto q$, và nâng tiếp xúc của nó có dạng $(q, v) \mapsto (q, v)$ trong các bản đồ tự nhiên. Theo @eq:symn-symmetry, $L$ là cùng một hàm $L(q, v, t)$ trong cả hai. Vậy các tọa độ của $\gamma$ trong bản đồ thứ nhất và của $h \circ \gamma$ trong bản đồ thứ hai là cùng một đường cong, và chúng thỏa mãn cùng các phương trình. Theo @thm:lagm-coordinate-free, khi đó các phương trình đúng cho $h \circ \gamma$ trong mọi bản đồ.
 :::
 
+::: lean prop:symn-maps-motions
+:::
+
 Với các hệ của cơ học, điều kiện này tách thành hai phần mà bạn có thể kiểm tra bằng mắt.
 
 ::: proposition prop:symn-natural (Các đối xứng của một hệ tự nhiên)
@@ -49,6 +58,9 @@ Cho $L(p, v) = \frac12\lvert v\rvert_g^2 - U(p)$ là một [[natural-mechanical-
 
 ::: proof
 Nếu $h$ là một phép đẳng cự và giữ nguyên $U$, thì nó giữ nguyên cả hai số hạng của $L$. Ngược lại, đặt $v = 0$ trong @eq:symn-symmetry. Điều này cho $U(h(p)) = U(p)$. Vậy $\lvert dh_p(v)\rvert_g = \lvert v\rvert_g$ với mọi $v$. Theo đồng nhất thức $4\langle v, w\rangle = \lvert v + w\rvert^2 - \lvert v - w\rvert^2$, ánh xạ $dh_p$ cũng giữ nguyên mọi tích trong.
+:::
+
+::: lean prop:symn-natural
 :::
 
 Các khối lượng là một phần của mêtric $g$. Với các điểm trong không gian có $T = \frac12\sum_i m_i\lvert\mathbf{x}_i'\rvert^2$, ánh xạ dời mọi điểm theo cùng một vectơ $\mathbf{b}$ là một phép đẳng cự. Ánh xạ quay mọi điểm theo cùng một $R \in SO(3)$ cũng vậy. Nếu $U$ chỉ phụ thuộc vào các khoảng cách giữa các điểm, thì cả hai là các đối xứng.

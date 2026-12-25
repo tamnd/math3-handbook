@@ -51,6 +51,9 @@ Let $G$ be a topological group and $H$ a subgroup.
 The cosets $gH$ are homeomorphic to $H$, by the multiplication with $g$. The complement of $H$ is the union of the other cosets. If $H$ is open, this union is open, so $H$ is closed. If $G$ is compact, the open cover by cosets has only finitely many members. If $H$ is closed with finite index, the complement is a finite union of closed sets, so it is closed.
 :::
 
+::: lean lem:lcmp-open-subgroups
+:::
+
 So an open subgroup $H$ of $K^\times$ contains some $U_K^{(n)}$, and a computation modulo $\pi^n$ decides if a unit is in $H$. For example, the squares in $\mathbb{Q}_2^\times$ have the index 8 and contain $U_K^{(3)}$, the units that are 1 modulo 8 (@prop:padl-squares).
 
 ::: example ex:lcmp-squares-char-two (Squares in characteristic 2)

@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất của trường phân rã
 source: content/A5-galois-theory/02-splitting-fields/05-splf-unique.md
-source_hash: "7c14287e"
+source_hash: "30dcaacb"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,12 +32,18 @@ $$ r \cdot \frac{[L : K]}{d} \le d \cdot \frac{[L : K]}{d} = [L : K] . $$
 Khi các nghiệm của $f^\sigma$ phân biệt, các nghiệm của nhân tử $p^\sigma$ của nó cũng phân biệt. Khi đó $r = d$, mọi phép đếm ở trên đều có dấu bằng, và số đó là $[L : K]$.
 :::
 
+::: lean thm:splf-uniqueness
+:::
+
 ::: corollary cor:splf-unique-over-k (Các trường phân rã trên cùng một trường)
 Hai trường phân rã bất kỳ $L_1$ và $L_2$ của $f \in K[x]$ trên $K$ đẳng cấu với nhau qua một đẳng cấu giữ cố định mọi phần tử của $K$.
 :::
 
 ::: proof
 Áp dụng @thm:splf-uniqueness với $K' = K$ và $\sigma$ là ánh xạ đồng nhất, khi đó $f^\sigma = f$.
+:::
+
+::: lean cor:splf-unique-over-k
 :::
 
 Vậy ta có thể nói về trường phân rã của $f$ trên $K$, miễn là ta nhớ rằng đẳng cấu giữa hai bản sao không duy nhất. Với $f$ trên $\mathbb{Q}$, ta lấy bản sao nằm trong $\mathbb{C}$.

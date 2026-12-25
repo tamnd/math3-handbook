@@ -1,7 +1,7 @@
 ---
 title: Đơn tử siêu lọc
 source: content/F6-category-theory/08-monads/06-mnd-ultrafilter.md
-source_hash: "64bf678b"
+source_hash: "fe846e28"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Trên một tập vô hạn, các tập có phần bù hữu hạn tạo thành 
 3. | với mỗi $A \subseteq X$: loại $\mathcal{F}$ trừ khi có đúng một trong hai tập $A$ và $X \setminus A$ thuộc $\mathcal{F}$
 4. | với mỗi $A, B \subseteq X$: loại $\mathcal{F}$ nếu $A \in \mathcal{F}$, $A \subseteq B$ và $B \notin \mathcal{F}$, hoặc nếu $A, B \in \mathcal{F}$ và $A \cap B \notin \mathcal{F}$
 5. | ghi nhận $\mathcal{F}$
+:::
+
+::: lean alg:mnd-ultrafilter
 :::
 
 Có $2^{2^n}$ họ và mỗi phép kiểm tra tốn $O(4^n)$ bước, nên chương trình dừng ở $n = 4$. Nó tìm được đúng $n$ siêu lọc, tất cả đều là siêu lọc chính. Đây là phép kiểm tra một họ, với các tập con được biểu diễn bằng mặt nạ bit.

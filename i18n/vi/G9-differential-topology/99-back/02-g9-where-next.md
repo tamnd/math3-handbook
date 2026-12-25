@@ -30,7 +30,7 @@ Một hàm Morse có các điểm tới hạn đơn giản nhất. Các jet củ
 
 ## G36 Lý thuyết Floer
 
-Chương 6 đã biến các điểm tới hạn của một hàm thành các bất đẳng thức, và Chương 7 đã dựng một phức xích từ cách các quai gặp nhau. Ánh xạ biên của nó cũng có thể tìm được bằng cách đếm các đường dòng giữa các điểm tới hạn. Floer làm điều tương tự cho một hàm trên một không gian các vòng, có số chiều vô hạn và mọi chỉ số đều vô hạn. Kết quả đếm các quỹ đạo tuần hoàn của một hệ cơ học. Cột mốc của G36 là định lý của Floer về các điểm bất động của các vi phôi Hamilton. Nó cần G16 Hình học symplectic và N11 Phương trình eliptic.
+Chương 6 đã biến các điểm tới hạn của một hàm thành các bất đẳng thức, và Chương 7 đã dựng một phức xích từ cách các quai gặp nhau. Ánh xạ biên của nó cũng có thể tìm được bằng cách đếm các đường dòng giữa các điểm tới hạn. Floer làm điều tương tự cho một hàm trên một không gian các vòng, trong đó không gian có số chiều vô hạn và mỗi chỉ số đều vô hạn. Kết quả đếm các quỹ đạo tuần hoàn của một hệ cơ học. Cột mốc của G36 là định lý của Floer về các điểm bất động của các vi phôi Hamilton. Nó cần G16 Hình học symplectic và N11 Phương trình eliptic.
 
 ## G20 Dòng hình học
 

@@ -100,6 +100,9 @@ Which data of $K$ do you need? Test the rows of $\mathbb{Q}_p$ by a count of the
 In Lean with Mathlib, prove that each nonzero `x : ℤ_[p]` has the form `u * p ^ n` with a unit `u`, and conclude that `ℤ_[p]` is a discrete valuation ring. Use `PadicInt.unitCoeff_spec` and `IsDiscreteValuationRing.ofHasUnitMulPowIrreducibleFactorization`.
 :::
 
+::: lean exr:lcdv-lean-dvr
+:::
+
 ## Talk about it
 
 - Explain to a friend why $\log(-1) = 0$ in $\mathbb{Q}_2$ gives a statement on ordinary fractions. Test it for the first ten partial sums.
