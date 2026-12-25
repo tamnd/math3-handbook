@@ -33,10 +33,10 @@ assert STEPS[2][1] - STEPS[1][1] == {(3, 7)} and len(fill) == 6
 F = {(j, i) for (i, j) in eliminate(G0) - lower(G0)}
 assert fill < F and F - fill == {(5, 7)}
 
-ALT = ("Three copies of the circle of eight numbered vertices. In each copy the removed vertices are light. In "
-       "the first, vertex 1 is removed and the dashed edges 2-5, 2-8 and 5-8 are new. In the second, vertex 2 is "
-       "also removed and 3-5, 3-8 are new. In the third, vertex 3 is also removed and 4-8 is new; the remaining "
-       "graph on 4 to 8 has six dashed fill edges drawn among its edges.")
+ALT = ("Three copies of the circle of eight numbered vertices. In each copy the removed vertices are light. In the "
+       "first, vertex 1 is removed and the dashed edges 2-5, 2-8 and 5-8 are new. In the second, vertex 2 is also "
+       "removed and 3-5, 3-8 are new. In the third, vertex 3 is also removed and 4-8 is new; the remaining graph on "
+       "4 to 8 has the two dashed fill edges 4-8 and 5-8.")
 
 
 @figure("c3-spm-elimination", size=(FULL, 1.75), panels=3, alt=ALT)

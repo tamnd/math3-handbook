@@ -56,9 +56,9 @@ for e in range(8):
     WORST.append((kap, r))
 
 ALT = ("A plot on scales of powers of ten of the ratio of the relative change in x to eps against kappa from 1 to "
-       "about 10^8. A dashed line marks 2 kappa, the largest value the bound can take, and a solid line marks kappa. "
-       "The worst pairs (accent dots) lie on the solid line, where the bound for their right side is kappa + 1. "
-       "The random pairs (grey circles) lie below it, most of them by a factor between 3 and 100.")
+       "10^9. A dashed line marks 2 kappa, the largest value the bound can take, and a solid line marks kappa. The "
+       "worst pairs (accent dots) lie on the solid line, where the bound for their right side is kappa + 1. The "
+       "random pairs (grey circles) lie below it, most of them by a factor between 3 and 100.")
 
 
 @figure("c3-cond-perturbation", size=(WIDE, 2.4), aspect="auto", alt=ALT)
