@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một **cận hữu hiệu** là một cận mà chứng minh cho dưới dạng một số, tính được từ dữ liệu, ở đây là $\alpha$ và $\varepsilon$. Các số $c(\alpha)$, $Q_0$ và $m_0$ là hữu hiệu. Nhưng @prop:dsie-two-solutions chặn các nghiệm khác bằng $q_1^{m_0}$, trong đó $q_1$ là mẫu số của một nghiệm lớn. Chứng minh không nói $q_1$ lớn đến mức nào, hay nó có tồn tại không. Vì vậy, không bước nào tính ra một số lớn hơn mọi mẫu số.
+Một **cận hữu hiệu** là một cận mà chứng minh đưa ra dưới dạng một số tính được từ dữ liệu, ở đây là $\alpha$ và $\varepsilon$. Các số $c(\alpha)$, $Q_0$ và $m_0$ là hữu hiệu. Nhưng @prop:dsie-two-solutions chặn các nghiệm khác bằng $q_1^{m_0}$, trong đó $q_1$ là mẫu số của một nghiệm lớn. Chứng minh không nói $q_1$ lớn đến mức nào, hay nó có tồn tại không. Vì vậy, không bước nào tính ra một số lớn hơn mọi mẫu số.
 
 ## Các phân số tốt nằm xa nhau
 

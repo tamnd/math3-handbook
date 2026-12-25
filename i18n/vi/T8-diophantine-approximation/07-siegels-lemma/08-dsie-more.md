@@ -32,7 +32,7 @@ $$ V_m\bigl(\tfrac m2 - \eta m\bigr) \leq \frac{m/12}{\eta^2m^2} = \frac1{12\eta
 Với mỗi $\eta > 0$ cố định, số này tiến đến $0$. Vậy với $m$ lớn, ta có thể lấy $t = (\frac12 - \eta)m$ dù $n$ là số nào, và @eq:dsie-many đòi hỏi $\tau > 1/(\frac12 - \eta)$. Số này gần $2$ tùy ý. @fig:dsie-slice cho thấy bước đầu tiên từ hình vuông đến hình lập phương.
 
 ::: figure fig:dsie-slice {fig=t8-dsie-slice width=0.9}
-Phần của hình vuông và của hình lập phương mà trung bình của các tọa độ khác $\frac12$ không quá $\frac1{20}$. Trong hình vuông, nó có diện tích $0.19$, và trong hình lập phương, nó có thể tích $0.223$. Với số chiều $20$, thể tích là $0.56$.
+Phần của hình vuông và của hình lập phương mà trung bình của các tọa độ chênh lệch với $\frac12$ không quá $\frac1{20}$. Trong hình vuông, nó có diện tích $0.19$, và trong hình lập phương, nó có thể tích $0.223$. Với số chiều $20$, thể tích là $0.56$.
 :::
 
 Với $n = 3$, phép đếm cho các số mũ $2.449$, $2.357$ và $2.296$ với $m = 2$, $3$ và $4$, và vẫn còn $2.119$ với $m = 20$. Cái giá của nhiều biến là bước 3. Một đa thức $m$ biến có thể triệt tiêu đến cấp cao tại $(p_1/q_1, \dots, p_m/q_m)$, và định thức của @sec:dsie-wronskian không đủ để loại trừ điều đó. Bổ đề Roth trong Chương 8 làm được việc này.

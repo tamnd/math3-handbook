@@ -55,7 +55,7 @@ Ta được gì nếu với $\sqrt[3]{2}$, số $3$ giảm xuống $2.9$? Cho $m
 $$ x^3 - 2y^3 = m . $$ {#eq:dsie-cubic}
 Đặt $\alpha = \sqrt[3]{2}$. Vế trái là $(x - \alpha y)(x^2 + \alpha xy + \alpha^2y^2)$, và nhân tử thứ hai ít nhất bằng $\frac34\alpha^2y^2 > y^2$. Vậy một nghiệm với $y > 0$ có
 $$ \left\lvert\alpha - \frac xy\right\rvert < \frac{\lvert m\rvert}{y^3} . $$ {#eq:dsie-near-asymptote}
-Cận Liouville không loại trừ điều này. Nhưng cho $\tau < 3$. Ngay khi $y^{3 - \tau} \geq \lvert m\rvert$, phân số $x/y$ là một nghiệm của @eq:dsie-tau. Vì vậy, mỗi số mũ nhỏ hơn bậc cho một định lý về phương trình (@exr:dsie-cubic). @fig:dsie-curve cho thấy đường cong ở gần đường tiệm cận của nó.
+Cận Liouville không loại trừ điều này. Nhưng hãy xét một số $\tau < 3$. Ngay khi $y^{3 - \tau} \geq \lvert m\rvert$, phân số $x/y$ là một nghiệm của @eq:dsie-tau. Vì vậy, mỗi số mũ nhỏ hơn bậc cho một định lý về phương trình (@exr:dsie-cubic). @fig:dsie-curve cho thấy đường cong ở gần đường tiệm cận của nó.
 
 ::: figure fig:dsie-curve {fig=t8-dsie-curve width=0.85}
 Đường cong $x^3 - 2y^3 = 1$ và đường tiệm cận $x = \sqrt[3]{2}\,y$ của nó, vẽ bằng nét đứt. Các điểm đặc là $(1, 0)$ và $(-1, -1)$, chúng nằm trên đường cong. Các điểm rỗng $(4, 3)$ và $(5, 4)$ ở gần đường cong, và tại đó $x^3 - 2y^3$ bằng $10$ và $-3$.
@@ -70,7 +70,7 @@ Thue lấy một đa thức hai biến $P(x, y)$ và hai phân số tốt $p_1/q
 1. *Hàm phụ trợ.* Một đa thức $P(x, y) = P_0(x) - yP_1(x)$ với các hệ số nguyên nhỏ, sao cho $P(x, \alpha)$ có không điểm cấp cao tại $\alpha$.
 2. *Nó nhỏ* tại điểm $(p_1/q_1, p_2/q_2)$ gần $(\alpha, \alpha)$.
 3. *Nó khác không*, hoặc một đạo hàm cấp thấp theo $x$ khác không tại đó.
-4. *Cận dưới.* Một phân số khác không với mẫu số đã biết thì không quá nhỏ.
+4. *Cận dưới.* Một phân số khác không với mẫu số đã biết không thể quá nhỏ.
 
 Một đa thức được dựng cho một chứng minh như vậy gọi là một **đa thức phụ trợ**. Bổ đề Siegel chứng minh rằng nó tồn tại, và chặn các hệ số của nó. Cái lợi đến từ biến thứ hai: bậc theo $x$ là khoảng $\frac n2m$ chứ không phải $nm$, vì $P_0$ và $P_1$ cộng lại có số hệ số gấp đôi.
 
