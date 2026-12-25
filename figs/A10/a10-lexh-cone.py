@@ -17,8 +17,8 @@ def square(s):
 assert square(-1) == [0, 0] and any(square(1))
 
 ALT = ("Two rows of three terms. The upper row has A^{i+1}, A^{i+2} and A^{i+3} with arrows named -d. The lower row "
-       "has B^i, B^{i+1} and B^{i+2} with arrows named d. Colored arrows named f go from each term of the upper row "
-       "down to the next term of the lower row.")
+       "has B^i, B^{i+1} and B^{i+2} with arrows named d. Colored arrows named f go from the first two terms of the "
+       "upper row down to the next term of the lower row.")
 DX, DY = 1.8, 1.05
 
 

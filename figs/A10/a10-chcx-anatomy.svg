@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="171.36pt" viewBox="0 0 377.67 171.36">
 <!-- figure a10-chcx-anatomy from figs/A10/a10-chcx-anatomy.py, function anatomy; fig:chcx-anatomy -->
-<metadata id="m3-figure">{"name": "a10-chcx-anatomy", "source": "figs/A10/a10-chcx-anatomy.py", "function": "anatomy", "labels": ["fig:chcx-anatomy"], "sha256": "5acc99733002583a5bb6a325bdeb01a82114f7d98c1569e7ea8c961335a51b65", "alt": "Three tall bars, for the terms of degree i minus 1, i and i plus 1. Each bar has a lower part, the coboundaries, a colored middle part, the cohomology, and an upper part. A brace beside the middle bar shows that the lower and the middle part together are the cocycles. Dashed lines go from the upper part of each bar to the lower part of the next bar, which has the same height, and an arrow d runs between the bars."}</metadata>
+<metadata id="m3-figure">{"name": "a10-chcx-anatomy", "source": "figs/A10/a10-chcx-anatomy.py", "function": "anatomy", "labels": ["fig:chcx-anatomy"], "sha256": "b59f90086c6ec72aea5c7a2bc8a7773f8554b4c88f6b621e656abc7bf1fba027", "alt": "Three tall bars, for the terms of degree i minus 1, i and i plus 1. Each bar has a lower part, the coboundaries, a colored middle part, the cohomology, and an upper part. A thick line beside the middle bar shows that the lower and the middle part together are the cocycles. Dashed lines go from the upper part of each bar to the lower part of the next bar, which has the same height, and an arrow d runs between the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
