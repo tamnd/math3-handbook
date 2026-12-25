@@ -199,10 +199,50 @@ From $n = 500$ to $n = 5000$ the error grows by $1.45$, $1.97$ and $1.66$ bits. 
 :::
 
 ::: solution exr:aepr-lean-choose
-Put $p = \frac kn$, which lies strictly between $0$ and $1$. One term of the binomial sum gives $\binom nk p^k (1 - p)^{n - k} \le 1$. And $e^{n h(p)}$ is the inverse of $p^k (1 - p)^{n - k}$, since $np = k$ and $n(1 - p) = n - k$.
+Put $p = \frac kn$, which lies strictly between $0$ and $1$. One term of the binomial sum gives $\binom nk p^k (1 - p)^{n - k} \le 1$. And $e^{n h(p)}$ is the inverse of $p^k (1 - p)^{n - k}$, since $np = k$ and $n(1 - p) = n - k$. The first theorem below is the step with one term.
 
 ```lean
-LEANPROOF
+import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
+import Mathlib.Data.Nat.Choose.Sum
+import Mathlib.Tactic
+
+/-- One term of the binomial sum is at most the whole sum. -/
+theorem choose_term_le_one {n k : ℕ} (hkn : k ≤ n) {p q : ℝ} (hp : 0 ≤ p) (hq : 0 ≤ q)
+    (hpq : p + q = 1) : p ^ k * q ^ (n - k) * (n.choose k : ℝ) ≤ 1 := by
+  have h := add_pow p q n
+  rw [hpq, one_pow] at h
+  rw [h]
+  have hk : k ∈ Finset.range (n + 1) := Finset.mem_range.mpr (by omega)
+  refine Finset.single_le_sum (f := fun m => p ^ m * q ^ (n - m) * (n.choose m : ℝ)) ?_ hk
+  intro m _
+  exact mul_nonneg (mul_nonneg (pow_nonneg hp _) (pow_nonneg hq _)) (Nat.cast_nonneg _)
+
+theorem choose_le_exp_binEntropy {n k : ℕ} (hk : 0 < k) (hkn : k < n) :
+    (n.choose k : ℝ) ≤ Real.exp (n * Real.binEntropy (k / n)) := by
+  have hn : (0 : ℝ) < n := by exact_mod_cast hk.trans hkn
+  have hk' : (0 : ℝ) < k := by exact_mod_cast hk
+  have hkn' : (k : ℝ) < n := by exact_mod_cast hkn
+  obtain ⟨p, hp⟩ : ∃ p : ℝ, p = k / n := ⟨_, rfl⟩
+  have hp0 : 0 < p := hp ▸ div_pos hk' hn
+  have hp1 : 0 < 1 - p := by
+    rw [hp, sub_pos, div_lt_one hn]
+    exact hkn'
+  have hnp : (k : ℝ) = n * p := by
+    rw [hp]
+    field_simp
+  have term := choose_term_le_one hkn.le hp0.le hp1.le (add_sub_cancel p 1)
+  have e1 : p ^ k = Real.exp (k * Real.log p) := by
+    rw [← Real.log_pow, Real.exp_log (pow_pos hp0 k)]
+  have e2 : (1 - p) ^ (n - k) = Real.exp (((n - k : ℕ) : ℝ) * Real.log (1 - p)) := by
+    rw [← Real.log_pow, Real.exp_log (pow_pos hp1 _)]
+  have weight : p ^ k * (1 - p) ^ (n - k) = Real.exp (-(n * Real.binEntropy p)) := by
+    rw [e1, e2, ← Real.exp_add, Nat.cast_sub hkn.le, Real.binEntropy, Real.log_inv,
+      Real.log_inv, hnp]
+    congr 1
+    ring
+  rw [← hp]
+  rw [weight, Real.exp_neg, inv_mul_le_iff₀ (Real.exp_pos _), mul_one] at term
+  exact term
 ```
 
 For $k = 0$ and $k = n$ both sides are $1$, since Mathlib has $\ln 0 = 0$.

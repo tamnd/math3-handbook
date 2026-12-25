@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.61pt" height="179.61pt" viewBox="0 0 372.61 179.61">
 <!-- figure p5-aepr-ball from figs/P5/p5-aepr-ball.py, function ball; fig:aepr-ball -->
-<metadata id="m3-figure">{"name": "p5-aepr-ball", "source": "figs/P5/p5-aepr-ball.py", "function": "ball", "labels": ["fig:aepr-ball"], "sha256": "ed4ce9d92b29f0d97fd7b6846ad07617a526a256850d52ea8cb12a4079051269", "alt": "A graph with a from 0 to 1 on the horizontal axis and the exponent from 0 to 1 on the vertical one. The upper curve is h(a), which rises from 0 to 1 at a = 0.5 and ends there. A curve for n = 1000 lies just below it, and a curve for n = 100 is a little lower. The steps for n = 20 are the lowest. To the right of 0.5 the curves stay close to the height 1."}</metadata>
+<metadata id="m3-figure">{"name": "p5-aepr-ball", "source": "figs/P5/p5-aepr-ball.py", "function": "ball", "labels": ["fig:aepr-ball"], "sha256": "82a7866ed8f63f936c456b646ed7f5fc504fab6c76fe7c99af24403f32e2dd80", "alt": "A graph with a from 0 to 1 on the horizontal axis and the exponent from 0 to 1 on the vertical one. The upper curve is h(a), which rises from 0 to 1 at a = 0.5 and ends there. A dashed curve for n = 1000 lies just below it, and a curve for n = 100 is a little lower. The steps for n = 20 are the lowest. To the right of 0.5 the curves stay close to the height 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
