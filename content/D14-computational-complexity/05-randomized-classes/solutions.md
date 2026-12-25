@@ -197,7 +197,7 @@ The function `OtherEigenvalue` of `examples/D14/random` gives the values of @fig
 |---|---|---|---|---|---|---|---|---|---|---|
 | $\lambda(G_n)$ | $4$ | $4.828$ | $5.545$ | $5.777$ | $5.623$ | $5.850$ | $5.894$ | $6.054$ | $6.145$ | $6.356$ |
 
-They do not always increase: the value for $n = 8$ is less than that for $n = 7$. The largest value up to $40$ is MAXV, and the bound $5 \sqrt 2$ is $7.071$.
+They do not always increase: the value for $n = 8$ is less than that for $n = 7$. The largest value up to $40$ is $6.358$, for $n = 39$, and the bound $5 \sqrt 2$ is $7.071$.
 :::
 
 ::: solution exr:bppr-lean
