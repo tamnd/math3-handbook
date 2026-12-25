@@ -59,7 +59,7 @@ def hopf_super(a, b, c):
     a.point((0, 0), r=1.6)
     a.point((1, 0), r=1.4, color="muted")
     a.caption = r"$\mu = -0.1$"
-    phase(b, 1.7)
+    phase(b, 2.0)
     b.path(IN[:4000:3], color="muted", width=style.VECTOR)
     b.path(OUT[:2000:3], color="muted", width=style.VECTOR)
     b.path(CYC[::3], color="accent", width=style.CURVE)

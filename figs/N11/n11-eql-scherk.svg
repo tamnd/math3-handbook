@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.71pt" height="178.18pt" viewBox="0 0 358.71 178.18">
 <!-- figure n11-eql-scherk from figs/N11/n11-eql-scherk.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-scherk", "source": "figs/N11/n11-eql-scherk.py", "function": "draw", "labels": [], "sha256": "c7089fbaf0e01ac7ab60898554dbfc1c1a85ee3a3f2fc12e0f1833a588e6b612", "alt": "Two pictures. (a) A square with its two diagonals and a dashed circle. Curves run from corner to corner in each of the four parts between the diagonals and come close to the sides of the square. (b) A wave with two maxima and two minima over the angle from 0 to two pi, and a dotted wave of the same shape that is a little lower."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-scherk", "source": "figs/N11/n11-eql-scherk.py", "function": "draw", "labels": [], "sha256": "2f4c707a9b00c72beaac3197f9f13606a2a253b1937812c28a8a7d0bacbc4f2d", "alt": "Two pictures. (a) A square with its two diagonals and a dashed circle. Curves run from corner to corner in each of the four parts between the diagonals and come close to the sides of the square. (b) A wave with two maxima and two minima over the angle from 0 to two pi, and a dotted wave with the same zeros and a smaller height, 0.5 in place of about 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

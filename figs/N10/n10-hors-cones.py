@@ -95,8 +95,8 @@ def cones(a, b):
     for u in FIX:
         cross(a, (u, u))
         a.point((u, u), r=1.2)
-    a.label((FIX[0], FIX[0]), "p_1", pos="above left", size="scriptsize", halo=True)
-    a.label((FIX[1], FIX[1]), "p_0", pos="below right", size="scriptsize", halo=True)
+    a.label((FIX[0], FIX[0]), "p_1", pos="above left", size="scriptsize", gap=7)
+    a.label((FIX[1], FIX[1]), "p_0", pos="above right", size="scriptsize", gap=7)
     a.label((-M, -R), "-m", pos="below", size="scriptsize")
     a.label((M, -R), "m", pos="below", size="scriptsize")
     b.view(-1.25, 1.25, -1.15, 1.15)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="159.81pt" viewBox="0 0 302.5 159.81">
 <!-- figure n9-pcl-tricomi from figs/N9/n9-pcl-tricomi.py, function tricomi; fig:pcl-tricomi -->
-<metadata id="m3-figure">{"name": "n9-pcl-tricomi", "source": "figs/N9/n9-pcl-tricomi.py", "function": "tricomi", "labels": ["fig:pcl-tricomi"], "sha256": "84ab7f243ef2d2c2bb3a3af7c786d753fdc868ea78d42f795c2ca037f2dcb918", "alt": "The plane with a horizontal line y = 0. The half above is shaded and named elliptic. In the half below, named hyperbolic, two families of curves, solid and dashed, leave the line vertically from equally spaced points, bend to the left and to the right, and cross each other."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pcl-tricomi", "source": "figs/N9/n9-pcl-tricomi.py", "function": "tricomi", "labels": ["fig:pcl-tricomi"], "sha256": "eea928ea37cf503d2504bcb2ad65a81fc22ca10b2b5c6d35c1fb417ce2347ca9", "alt": "The plane with a horizontal line y = 0. The half above is shaded and named elliptic. In the half below, named hyperbolic, two families of curves, solid and dashed, leave the line vertically from equally spaced points, bend to the right and to the left, and cross each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

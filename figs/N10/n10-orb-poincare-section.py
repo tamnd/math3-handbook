@@ -67,5 +67,5 @@ def section(c):
     for k, p in enumerate(pts):
         c.point(p, r=1.6)
     c.label(pts[0], r"\xi", pos="left", halo=True)
-    c.label(pts[1], r"P(\xi)", pos="right", halo=True)
+    c.label(pts[1], r"P(\xi)", pos="right", size="small", gap=4)
     c.text((1.5, 0, 0.85), "section", pos="above", size="footnotesize")

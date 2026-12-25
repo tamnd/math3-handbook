@@ -48,14 +48,14 @@ def strip(c, top):
 
 @figure("n12-essp-opening", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def opening(a, b):
-    a.axes(-5, 5, -2.3, 1.0, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-2, -1], halo=("y-1",), zero="")
+    a.axes(-5, 5, -2.3, 1.0, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-2, -1, 0], origin=(-5, 0))
     strip(a, 1.0)
     a.function(lambda x: -2 * sech(x) ** 2, -5, 5, n=300, color="ink")
     a.segment((-5, -1), (5, -1), color="muted", width=0.5, dash="dashed")
     a.function(lambda x: -1 + 0.8 * sech(x), -5, 5, n=300, color="series2")
     a.label((-4.8, -1), "E = -1", pos="above right", size="scriptsize", color="series2")
-    b.axes(-5, 5, -6.5, 2.5, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-6, -4, -1],
-           halo=("y-4", "y-1"), zero="")
+    b.axes(-5, 5, -6.5, 2.5, xlabel="x", ylabel="", xticks=[-4, 4], yticks=[-6, -4, -1, 0],
+           origin=(-5, 0))
     strip(b, 2.5)
     b.function(lambda x: -6 * sech(x) ** 2, -5, 5, n=300, color="ink")
     for e in (-4, -1):

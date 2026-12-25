@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.4pt" height="155.42pt" viewBox="0 0 349.4 155.42">
 <!-- figure n10-hgr-resonance from figs/N10/n10-hgr-resonance.py, function resonance; fig:hgr-resonance -->
-<metadata id="m3-figure">{"name": "n10-hgr-resonance", "source": "figs/N10/n10-hgr-resonance.py", "function": "resonance", "labels": ["fig:hgr-resonance"], "sha256": "ff0f184694626c75ce6c32e71cac3cc64a430614a63c5481aeefcad788b91296", "alt": "Two panels. Left: the graph of x times |x| through the origin, flat at 0, beside the dashed diagonal. Right: nine curves, the middle one in accent, each nearly a horizontal line with a shallow dip: they dip near x = plus and minus 0.6 and come back to their level at 0 and at plus and minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "n10-hgr-resonance", "source": "figs/N10/n10-hgr-resonance.py", "function": "resonance", "labels": ["fig:hgr-resonance"], "sha256": "37fa8c8333fe0e7b9863647202d2e089ea352e3f7381fbdb932879fe03b0f09c", "alt": "Two panels. Left: the graph of x times |x| through the origin, flat at 0, beside the dashed diagonal. Right: nine curves, the middle one in accent, each nearly a horizontal line with a shallow dip: they dip near x = plus and minus 0.6 come back to their level at 0 and at plus and minus 1, and rise by about a third towards both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

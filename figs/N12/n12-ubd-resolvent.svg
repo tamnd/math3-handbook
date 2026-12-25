@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.6pt" height="149.54pt" viewBox="0 0 319.6 149.54">
 <!-- figure n12-ubd-resolvent from figs/N12/n12-ubd-resolvent.py, function resolvent; fig:ubd-resolvent -->
-<metadata id="m3-figure">{"name": "n12-ubd-resolvent", "source": "figs/N12/n12-ubd-resolvent.py", "function": "resolvent", "labels": ["fig:ubd-resolvent"], "sha256": "54f001ba423c4e4447cd9adc5842ba67ef2ff1d44e95719473fc6ec070965e67", "alt": "A curve on logarithmic vertical scale for a from -4 to 6. It rises slowly from 0.24 at a = -4, through the dot 2/pi = 0.64 at a = 0, and then fast, to about 34 at a = 6. Two dashed curves follow it: 1/|a| on the left and e^a/(2a) on the right, which it approaches as |a| grows."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ubd-resolvent", "source": "figs/N12/n12-ubd-resolvent.py", "function": "resolvent", "labels": ["fig:ubd-resolvent"], "sha256": "289eb81b29b6df93376c3c136e894f783f767f7c6c4280d76a264df9a8e18c74", "alt": "A curve on logarithmic vertical scale for a from -4 to 6. It rises slowly from 0.21 at a = -4, through the dot 2/pi = 0.64 at a = 0, and then fast, to about 34 at a = 6. Two dashed curves follow it: 1/|a| on the left and e^a/(2a) on the right, which it approaches as |a| grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

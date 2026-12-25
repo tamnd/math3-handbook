@@ -38,7 +38,9 @@ ALT = ("Two panels. Left: the parabola 4 pi^2 xi^2 over xi from -1.6 to 1.6. The
 
 @figure("n12-spub-opening", size=(FULL, 1.9), panels=2, aspect="auto", share=False, alt=ALT)
 def opening(a, b):
-    a.axes(-XMAX, XMAX, 0, 105, xlabel=r"\xi", ylabel="", xticks=[-1, 1], yticks=[20, 60, 100])
+    a.axes(-XMAX, XMAX, 0, 105, xlabel=r"\xi", ylabel="", xticks=[-1, 1], yticks=[20, 60, 100], bare=("y20", "y60"))
+    for y in (LO, HI):
+        a.label((0, y), f"{y:g}", pos="above left", size="footnotesize")
     for s in (-1, 1):
         lo, hi = sorted((s * A, s * B))
         a.region([(lo, 0), (hi, 0), (hi, 6), (lo, 6)], color="accent", k=0.6)
