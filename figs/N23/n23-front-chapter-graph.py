@@ -10,7 +10,7 @@ checks the drawing: no arrow runs through a box, and no two arrows cross.
 
 from mhb.figlib import FULL, figure, tint
 
-TITLES = {1: "Gamma", 2: "Euler-Maclaurin", 3: "Summability", 4: "Tauberian", 5: "Expansions", 6: "Steepest descent",
+TITLES = {1: "Gamma", 2: "Euler-Maclaurin", 3: "Summability", 4: "Tauberian", 5: "Expansions", 6: "Saddle points",
           7: "Hypergeometric", 8: "Orthogonal", 9: "Bessel", 10: "Laplace", 11: "Mellin, Hankel", 12: "Alternation",
           13: "Rates"}
 PARTS = {"I": [1, 2, 3, 4], "II": [5, 6], "III": [7, 8, 9], "IV": [10, 11], "V": [12, 13]}
@@ -123,7 +123,7 @@ for name, path in PATHS.items():
 assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are five columns and three rows.
-W, H = 4.0, 1.0
+W, H = 4.14, 1.0
 XS = [2.25, 7.2, 12.15, 17.1, 22.05]
 YS = [0.8, 3.4, 5.3]
 AT = {3: (XS[0], YS[2]), 2: (XS[0], YS[1]), 12: (XS[0], YS[0]), 4: (XS[1], YS[2]), 1: (XS[1], YS[1]),
