@@ -179,7 +179,7 @@ The difference of the two sides, times $4$, is $4n - 8 - (n-3)^2 = (n - 3)(7 - n
 ```lean
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 /-- The cone over a product of spheres fails the stability test for `3 ≤ n ≤ 7`. -/
 theorem scon_test (n : ℝ) (h3 : 3 ≤ n) (h7 : n ≤ 7) : (n - 3) ^ 2 / 4 < n - 2 := by
