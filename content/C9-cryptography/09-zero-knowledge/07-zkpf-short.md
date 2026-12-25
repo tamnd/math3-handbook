@@ -41,7 +41,7 @@ So if the prover sends $L$ and $R$ before it sees $x$, both sides can compute $P
 7. $\mathcal{V}$: accept if $P = g^a h^b u^{ab}$
 :::
 
-The listing runs both sides. It takes each challenge as a hash of $P$, $L$ and $R$, a method of Section 9.6; with a uniform challenge instead it is @alg:zkpf-inner-product.
+The listing runs both sides. It takes each challenge as a hash of $P$, $L$ and $R$, a method of Section 9.6; with a uniform challenge instead it is @alg:zkpf-inner-product. The generators are fixed by the setup, and a full hash input also names them, as Section 9.6 asks.
 
 ```go file=examples/C9/zkproofs/ipa.go region=folding
 // IPAProve folds the vectors a and b, of length a power of two, until one
