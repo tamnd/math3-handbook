@@ -38,7 +38,7 @@ Let now $S$ be the block of the nine vertices with $x, y \in \{0, 1, 2\}$. The m
 :::
 
 ::: figure fig:bppr-mixing {fig=d14-bppr-mixing width=0.95}
-The graph of @sec:bppr-gabber-galil on the $25$ pairs modulo $5$. Left, the edges inside the block of nine vertices. Right, the edges from the block to the other vertices. The two pictures have $e(S, S) = 48$ and $e(S, \overline{S}) = 24$. A loop is a small ring, with the number of loops next to it.
+The graph of @sec:bppr-gabber-galil on the $25$ pairs modulo $5$. Left, the edges inside the block of nine vertices. Right, the edges from the block to the other vertices. The two pictures have $e(S, S) = 48$ and $e(S, \overline{S}) = 24$. A thick line is two parallel edges. A loop is a small ring, with the number of loops next to it.
 :::
 
 ## Large boundaries

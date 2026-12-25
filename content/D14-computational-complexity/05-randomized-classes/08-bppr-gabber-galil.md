@@ -13,7 +13,7 @@ all modulo $n$. Its adjacency matrix has at the place $(z, w)$ the number of the
 The eight maps come in four pairs of inverse maps: $x \mapsto x + 2y$ and $x \mapsto x - 2y$ for fixed $y$, and so on. So the matrix is symmetric, and $G_n$ is $8$-regular in the sense of @sec:bppr-walks. Neighbours can coincide, and a map can have fixed points, which give loops. For example, all four maps with $2y$ and $2x$ fix the vertex $(0, 0)$. To find a neighbour, a machine adds and doubles numbers below $n$ (@fig:bppr-gabber-galil).
 
 ::: figure fig:bppr-gabber-galil {fig=d14-bppr-gabber-galil width=0.6}
-The eight neighbours of the vertex $(3, 2)$ in the graph $G_{13}$. Opposite sides of the square are glued. Four neighbours are in the row of the vertex, and four are in its column.
+The eight neighbours of the vertex $(4, 2)$ in the graph $G_{13}$. Opposite sides of the square are glued. Four neighbours are in the row of the vertex, and four are in its column.
 :::
 
 ::: theorem thm:bppr-gabber-galil (Gabber-Galil, Jimbo-Maruoka) {lean="none: Mathlib has no explicit family of expanders"}

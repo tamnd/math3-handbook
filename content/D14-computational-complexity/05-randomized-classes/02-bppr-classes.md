@@ -35,7 +35,7 @@ Let $A \subseteq \{0, 1\}^*$. In each case, $M$ is a probabilistic machine that 
 The letters stand for *randomized* (R), *bounded error, probabilistic* (BP), *zero error, probabilistic* (ZP) and *polynomial time* (the last P). The classes come from the paper of J. Gill [@gill1977]. @fig:bppr-errors shows the conditions.
 
 ::: figure fig:bppr-errors {fig=d14-bppr-errors width=0.95}
-The fraction of the coin words with the answer "accept", for each class. The upper bar shows the values that are allowed for $x \in A$, the lower bar those for $x \notin A$. For $\mathrm{BPP}$ there is a gap between the two bars. For $\mathrm{PP}$ the bars meet at $\frac12$, and this value belongs to $x \notin A$.
+The fraction of the coin words with the answer "accept", for four classes. The upper bar shows the values that are allowed for $x \in A$, the lower bar those for $x \notin A$. For $\mathrm{BPP}$ there is a gap between the two bars. For $\mathrm{PP}$ the bars meet at $\frac12$, and this value belongs to $x \notin A$.
 :::
 
 ::: example ex:bppr-members (Two sets)
