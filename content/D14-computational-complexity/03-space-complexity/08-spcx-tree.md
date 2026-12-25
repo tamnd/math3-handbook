@@ -10,7 +10,7 @@ $$ v_u = f_u(v_{u_1}, \dots, v_{u_{d_u}}) \in \{0, 1\}^b . $$
 The [[tree-evaluation-problem|**tree evaluation problem**]] asks for the value of the root.
 :::
 
-The *name* of a vertex is the list of the numbers of the children on the way from the root to it. The tree can be given in two ways. It can be a part of the input, with a word for each leaf and a table for each function $f_u$. Then the machine reads these data on the input tape and does not store them. Or a machine computes them: from the name of $u$ it finds $d_u$ and the value of a leaf, and from the name and from words $a_1, \dots, a_{d_u}$ it finds $f_u(a_1, \dots, a_{d_u})$. The first case is a special case of the second.
+The *name* of a vertex is the list of the numbers of the children on the way from the root to it. The tree can be given in two ways. It can be a part of the input, with a word for each leaf and a table for each function $f_u$. Then the machine reads these data on the input tape and does not store them. Or a machine computes them: from the name of $u$ it finds $d_u$ and, if $u$ is a leaf, the value of $u$, and from the name and from words $a_1, \dots, a_{d_u}$ it finds $f_u(a_1, \dots, a_{d_u})$. The first case is a special case of the second.
 
 The usual method goes down to the first child, finds its value and keeps it, then goes to the second child, and so on. At each of the $h$ levels up to $d - 1$ values can wait. So it needs up to $h (d - 1) b$ bits, and a little more for the name of the present vertex. J. Cook and I. Mertz found a method in which the values of all levels share the same memory [@cookmertz2024]. A level then costs only $O(\log(db))$ bits.
 
@@ -40,7 +40,7 @@ Let $p = 5$. The children have the bits $1$ and $0$, and $f(x, y) = x + y - 2xy$
 :::
 
 ::: figure fig:spcx-registers {fig=d14-spcx-registers width=0.95}
-The three registers of @ex:spcx-registers modulo $5$. Each column is one moment, and time goes from left to right. In each round, $X$ and $Y$ change and go back to their old values. Only $Z$ changes from round to round. The shaded cells have changed in the last step.
+The three registers of @ex:spcx-registers modulo $5$. Each column is one moment, and time goes from left to right. In each round, $X$ and $Y$ change and go back to their old values. Only $Z$ changes from round to round. The shaded cells were written in the last step.
 :::
 
 For a larger tree we do not have the values of the children. But we can *add* them to $X$ and $Y$ by the same method, one level lower. Then $X$ is the target, and the other two registers $Y$ and $Z$ are in use and come back unchanged. In Go:
@@ -93,7 +93,7 @@ For $m = 1000$ the lemma promises at least $92$ primes up to $2000$, since $1000
 The method works for all trees.
 
 ::: theorem thm:spcx-cook-mertz (Cook and Mertz) {lean="none: Mathlib has no space classes"}
-Let a machine $F$ compute the data of a tree from an input $x$ in space $\sigma$. It gives the numbers $b$, $h$ and $d \geq 2$ as in @def:spcx-tree-evaluation. From the name of a vertex $u$ it gives the number $d_u$ and the value of a leaf. From the name and $a_1, \dots, a_{d_u} \in \{0, 1\}^b$ it gives the word $f_u(a_1, \dots, a_{d_u})$. Then a deterministic machine computes the value of the root in space
+Let a machine $F$ compute the data of a tree from an input $x$ in space $\sigma$. It gives the numbers $b$, $h$ and $d \geq 2$ as in @def:spcx-tree-evaluation. From the name of a vertex $u$ it gives the number $d_u$ and, if $u$ is a leaf, the value of $u$. From the name and $a_1, \dots, a_{d_u} \in \{0, 1\}^b$ it gives the word $f_u(a_1, \dots, a_{d_u})$. Then a deterministic machine computes the value of the root in space
 $$ O(db + h \log(db) + \sigma) . $$
 If the tree is given as an input of length $N$, with a table for each $f_u$, then the space is $O(db + h \log(db) + \log N)$.
 :::

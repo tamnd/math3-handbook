@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.39pt" height="107.95pt" viewBox="0 0 379.39 107.95">
 <!-- figure d14-spcx-registers from figs/D14/d14-spcx-registers.py, function registers; fig:spcx-registers -->
-<metadata id="m3-figure">{"name": "d14-spcx-registers", "source": "figs/D14/d14-spcx-registers.py", "function": "registers", "labels": ["fig:spcx-registers"], "sha256": "e2bcd49417f6d091bc7c2a824a3a00d1ea5785167a10b0d2473c87380fb098e8", "alt": "A table with the three rows X, Y and Z and 17 columns. The first column is 3, 1, 2. Then there are four rounds for lambda = 1 to 4, each with four columns: times lambda, plus the bits, Z minus f, and back. At the end of each round X is 3 and Y is 1. The row Z has 2, then 0 after the first round, 4 after the second, 1 after the third and 3 after the fourth. The cells that have just changed are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d14-spcx-registers", "source": "figs/D14/d14-spcx-registers.py", "function": "registers", "labels": ["fig:spcx-registers"], "sha256": "2533d3b7db59cca79b433c525d44e06060cc5c6ade8a357320c164c47b971adc", "alt": "A table with the three rows X, Y and Z and 17 columns. The first column is 3, 1, 2. Then there are four rounds for lambda = 1 to 4, each with four columns: times lambda, plus the bits, Z minus f, and back. At the end of each round X is 3 and Y is 1. The row Z has 2, then 0 after the first round, 4 after the second, 1 after the third and 3 after the fourth. The cells that were written in the last step are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 title: Quantified formulas
 ---
 
-SAT asks if a formula has *some* good assignment. In this section the quantifiers can change: for each value of $x$ there is a value of $y$, and so on. The new problem is as hard as each problem in $\mathrm{PSPACE}$.
+SAT asks if a formula has *some* good assignment. In this section the quantifiers can change: for each value of $x$ there is a value of $y$, and so on. The new problem is at least as hard as each problem in $\mathrm{PSPACE}$.
 
 ::: definition def:spcx-tqbf (Quantified Boolean formula) {lean="none: Mathlib has no such formulas"}
 A [[quantified-boolean-formula|**quantified Boolean formula**]] is an expression $Q_1 x_1 \, Q_2 x_2 \dots Q_n x_n \; \varphi$. Here $\varphi$ is a propositional formula with variables among $x_1, \dots, x_n$, and each $Q_i$ is $\forall$ or $\exists$. The variables take the values $0$ (false) and $1$ (true). So $\forall x \, \psi$ is true if $\psi$ is true for $x = 0$ and for $x = 1$, and $\exists x \, \psi$ is true if $\psi$ is true for at least one of them. The set $\mathrm{TQBF}$ contains the true quantified Boolean formulas, written as words.

@@ -82,9 +82,10 @@ WAY = shortest(DOOR)
 MIDDLE = WAY[len(WAY) // 2]
 assert len(DOOR) == 96 and len(MARKS) == 60 and len(WAY) - 1 == 24 and WAY.index(MIDDLE) == 12
 
-ALT = ("The same maze twice, with 12 by 8 square rooms, the room s at the top left and the room t at the bottom right. "
-       "In the left picture a search has marked 60 rooms, with a dot in each. In the right picture a line with 24 steps goes "
-       "from s to t through the open doors, and a ring marks the room after 12 steps.")
+ALT = ("The same maze twice, with 12 by 8 square rooms, the room s at the top left and the room t at the bottom "
+       "right. In the left picture a search has marked 60 rooms, with a dot in each except s and t. In the right "
+       "picture a line with 24 steps goes from s to t through the open doors, and a ring marks the room after 12 "
+       "steps.")
 
 
 @figure("d14-spcx-maze", size=(FULL, 1.95), panels=2, alt=ALT)

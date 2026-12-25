@@ -30,10 +30,10 @@ assert VALUES == [2, 1, 3, 3] and [COLUMNS[4 * i][2] for i in range(5)] == [2, 0
 assert all(COLUMNS[4 * i][:2] == (X0, Y0) for i in range(5)) and COLUMNS[-1][2] == (Z0 + f(*BITS)) % P
 assert len(COLUMNS) == 17
 
-ALT = ("A table with the three rows X, Y and Z and 17 columns. The first column is 3, 1, 2. Then there are four rounds for "
-       "lambda = 1 to 4, each with four columns: times lambda, plus the bits, Z minus f, and back. At the end of each "
-       "round X is 3 and Y is 1. The row Z has 2, then 0 after the first round, 4 after the second, 1 after the third and "
-       "3 after the fourth. The cells that have just changed are shaded.")
+ALT = ("A table with the three rows X, Y and Z and 17 columns. The first column is 3, 1, 2. Then there are four "
+       "rounds for lambda = 1 to 4, each with four columns: times lambda, plus the bits, Z minus f, and back. At the "
+       "end of each round X is 3 and Y is 1. The row Z has 2, then 0 after the first round, 4 after the second, 1 "
+       "after the third and 3 after the fourth. The cells that were written in the last step are shaded.")
 
 
 @figure("d14-spcx-registers", size=(FULL, 1.65), aspect="auto", alt=ALT)
