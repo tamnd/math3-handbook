@@ -16,7 +16,7 @@ This is the pseudorandom permutation of Section 2.7, with two fixed numbers in p
 
 **AES**, the Advanced Encryption Standard, is a block cipher with blocks of 128 bits. Daemen and Rijmen designed it [@daemen2002], and it won an open competition. It has been a standard of the United States since 2001 [@fips197]. Its keys have 128, 192 or 256 bits, and it has 10, 12 or 14 rounds. We describe AES-128.
 
-The 16 bytes of a block fill a square of four rows and four columns, the state, column by column. A byte with the bits $b_7 \ldots b_0$ stands for the polynomial $b_7 x^7 + \cdots + b_1 x + b_0$, an element of the [[finite-field|field]] $\mathbb{F}_{256} = \mathbb{F}_2[x]/(x^8 + x^4 + x^3 + x + 1)$ (@def:ffld-finite-field). We write bytes with two hexadecimal digits, so $\texttt{53} = 01010011$. The sum of two bytes is their xor, and @alg:ffld-arith computes products and inverses. A round has four steps.
+The 16 bytes of a block fill a square of four rows and four columns, the state, column by column. A byte with the bits $b_7 \ldots b_0$ stands for the polynomial $b_7 x^7 + \cdots + b_1 x + b_0$, an element of the [[finite-field|field]] $\mathbb{F}_{256} = \mathbb{F}_2[x]/(x^8 + x^4 + x^3 + x + 1)$ (@def:ffld-finite-field). We write bytes with two hexadecimal digits, so $\texttt{53} = 01010011$. The sum of two bytes is their xor, and @alg:ffld-arith computes products and inverses. A round has four steps (@fig:symc-aes-round).
 
 - SubBytes replaces each byte $a$ by $S(a)$, where $S$ is the S-box below.
 - ShiftRows moves row $i$ by $i$ places to the left, for $i = 0, 1, 2, 3$. Bytes that leave come back on the right.
