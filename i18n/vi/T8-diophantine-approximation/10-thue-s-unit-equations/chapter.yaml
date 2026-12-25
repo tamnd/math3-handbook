@@ -4,6 +4,6 @@ concepts: [thue-equation, thue-mahler-equation, hypergeometric-method, nondegene
 figures: [t8-dsun-pell, t8-dsun-cubic, t8-dsun-units, t8-dsun-pipeline, t8-dsun-pade, t8-dsun-hexagon, t8-dsun-cones, t8-dsun-counts, t8-dsun-abc]
 sources: [baker1964, baker1968b, bennett1997, bennett2001, bennett2001b, beukersschlickewei1996, bombierigubler2006, corvajazannier2002b, deweger1987, evertse1984, evertsegyory2015, evertseschlickeweischmidt2002, feldman1971, gebelpethozimmer1998, gyory1979, mahler1933, mason1984, mathlib2026, mihailescu2004, mochizuki2021, openai2026ak, openai2026al, scholzestix2018, siegel1921a, siegel1929, skolem1934, stothers1981, thomas1990, thue1909, tzanakisdeweger1989]
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/chapter.yaml
-source_hash: ""
+source_hash: "3cb8d560"
 translator: agent
 reviewed_by: ""

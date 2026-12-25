@@ -1,7 +1,7 @@
 ---
 title: "Nhiều số hạng hơn"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/07-dsun-more.md
-source_hash: ""
+source_hash: "db5c4d2f"
 translator: agent
 reviewed_by: ""
 ---

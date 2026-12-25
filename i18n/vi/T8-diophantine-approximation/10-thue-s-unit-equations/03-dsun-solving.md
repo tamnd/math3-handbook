@@ -1,7 +1,7 @@
 ---
 title: "Giải một phương trình bậc ba"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/03-dsun-solving.md
-source_hash: ""
+source_hash: "f4f6bbe1"
 translator: agent
 reviewed_by: ""
 ---

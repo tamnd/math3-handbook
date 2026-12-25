@@ -1,7 +1,7 @@
 ---
 title: "Một đường cong có ít điểm dàn"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/01-dsun-opening.md
-source_hash: ""
+source_hash: "96fac32b"
 translator: agent
 reviewed_by: ""
 ---

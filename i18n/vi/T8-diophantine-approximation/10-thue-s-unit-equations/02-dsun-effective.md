@@ -1,7 +1,7 @@
 ---
 title: "Một cận cho các nghiệm"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/02-dsun-effective.md
-source_hash: ""
+source_hash: "1df55e2b"
 translator: agent
 reviewed_by: ""
 ---

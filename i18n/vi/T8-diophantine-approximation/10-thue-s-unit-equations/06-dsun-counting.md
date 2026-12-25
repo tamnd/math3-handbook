@@ -1,7 +1,7 @@
 ---
 title: "Đếm và tìm"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/06-dsun-counting.md
-source_hash: ""
+source_hash: "99f57570"
 translator: agent
 reviewed_by: ""
 ---

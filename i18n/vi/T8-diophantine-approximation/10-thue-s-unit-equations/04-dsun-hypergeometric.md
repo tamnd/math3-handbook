@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp siêu bội"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/04-dsun-hypergeometric.md
-source_hash: ""
+source_hash: "b265dbc2"
 translator: agent
 reviewed_by: ""
 ---

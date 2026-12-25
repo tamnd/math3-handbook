@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/notes.md
-source_hash: ""
+source_hash: "3b4ccd9d"
 translator: agent
 reviewed_by: ""
 ---

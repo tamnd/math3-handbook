@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Thue và phương trình phần tử S-khả nghịch"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/index.md
-source_hash: ""
+source_hash: "d3ed62bf"
 translator: agent
 reviewed_by: ""
 ---

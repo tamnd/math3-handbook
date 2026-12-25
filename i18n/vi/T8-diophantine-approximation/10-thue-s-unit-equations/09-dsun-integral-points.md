@@ -1,7 +1,7 @@
 ---
 title: "Điểm nguyên trên các đường cong"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/09-dsun-integral-points.md
-source_hash: ""
+source_hash: "870a74a2"
 translator: agent
 reviewed_by: ""
 ---
