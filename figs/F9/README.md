@@ -49,6 +49,15 @@ Written by `mhb figs --index --volume F9`; do not edit. Each picture is drawn fr
 | <img src="f9-fnam-opening.svg" width="220" alt="f9-fnam-opening"><br>f9-fnam-opening | [f9-fnam-opening.py `opening`](f9-fnam-opening.py#L24) | fig:fnam-opening | [F9-forcing/05-forcing-theorem/index.md:7](../../content/F9-forcing/05-forcing-theorem/index.md#L7) |
 | <img src="f9-fnam-star.svg" width="220" alt="f9-fnam-star"><br>f9-fnam-star | [f9-fnam-star.py `star`](f9-fnam-star.py#L11) | fig:fnam-star | [F9-forcing/05-forcing-theorem/04-fnam-star.md:29](../../content/F9-forcing/05-forcing-theorem/04-fnam-star.md#L29) |
 | <img src="f9-fnam-truth.svg" width="220" alt="f9-fnam-truth"><br>f9-fnam-truth | [f9-fnam-truth.py `truth`](f9-fnam-truth.py#L33) | fig:fnam-truth | [F9-forcing/05-forcing-theorem/03-fnam-forcing.md:70](../../content/F9-forcing/05-forcing-theorem/03-fnam-forcing.md#L70) |
+| <img src="f9-fpax-boolean-tree.svg" width="220" alt="f9-fpax-boolean-tree"><br>f9-fpax-boolean-tree | [f9-fpax-boolean-tree.py `tree`](f9-fpax-boolean-tree.py#L37) |  |  |
+| <img src="f9-fpax-cohen-map.svg" width="220" alt="f9-fpax-cohen-map"><br>f9-fpax-cohen-map | [f9-fpax-cohen-map.py `cohen`](f9-fpax-cohen-map.py#L37) |  |  |
+| <img src="f9-fpax-dictionary.svg" width="220" alt="f9-fpax-dictionary"><br>f9-fpax-dictionary | [f9-fpax-dictionary.py `dictionary`](f9-fpax-dictionary.py#L23) |  |  |
+| <img src="f9-fpax-opening.svg" width="220" alt="f9-fpax-opening"><br>f9-fpax-opening | [f9-fpax-opening.py `layers`](f9-fpax-opening.py#L21) |  |  |
+| <img src="f9-fpax-status.svg" width="220" alt="f9-fpax-status"><br>f9-fpax-status | [f9-fpax-status.py `status`](f9-fpax-status.py#L28) |  |  |
+| <img src="f9-fpax-syntax.svg" width="220" alt="f9-fpax-syntax"><br>f9-fpax-syntax | [f9-fpax-syntax.py `derivation`](f9-fpax-syntax.py#L79) |  |  |
+| <img src="f9-fpax-tree-set.svg" width="220" alt="f9-fpax-tree-set"><br>f9-fpax-tree-set | [f9-fpax-tree-set.py `trees`](f9-fpax-tree-set.py#L24) |  |  |
+| <img src="f9-fpax-two-roads.svg" width="220" alt="f9-fpax-two-roads"><br>f9-fpax-two-roads | [f9-fpax-two-roads.py `roads`](f9-fpax-two-roads.py#L18) |  |  |
+| <img src="f9-fpax-universes.svg" width="220" alt="f9-fpax-universes"><br>f9-fpax-universes | [f9-fpax-universes.py `universes`](f9-fpax-universes.py#L17) |  |  |
 | <img src="f9-fpos-baire.svg" width="220" alt="f9-fpos-baire"><br>f9-fpos-baire | [f9-fpos-baire.py `baire`](f9-fpos-baire.py#L25) | fig:fpos-baire | [F9-forcing/04-forcing-posets/05-fpos-baire.md:11](../../content/F9-forcing/04-forcing-posets/05-fpos-baire.md#L11) |
 | <img src="f9-fpos-dense.svg" width="220" alt="f9-fpos-dense"><br>f9-fpos-dense | [f9-fpos-dense.py `dense`](f9-fpos-dense.py#L32) | fig:fpos-dense | [F9-forcing/04-forcing-posets/02-fpos-posets.md:91](../../content/F9-forcing/04-forcing-posets/02-fpos-posets.md#L91) |
 | <img src="f9-fpos-embedding.svg" width="220" alt="f9-fpos-embedding"><br>f9-fpos-embedding | [f9-fpos-embedding.py `embedding`](f9-fpos-embedding.py#L30) | fig:fpos-embedding | [F9-forcing/04-forcing-posets/07-fpos-embeddings.md:11](../../content/F9-forcing/04-forcing-posets/07-fpos-embeddings.md#L11) |
@@ -77,7 +86,7 @@ Written by `mhb figs --index --volume F9`; do not edit. Each picture is drawn fr
 | <img src="f9-itma-opening.svg" width="220" alt="f9-itma-opening"><br>f9-itma-opening | [f9-itma-opening.py `opening`](f9-itma-opening.py#L18) | fig:itma-opening | [F9-forcing/09-martins-axiom/index.md:7](../../content/F9-forcing/09-martins-axiom/index.md#L7) |
 | <img src="f9-itma-support.svg" width="220" alt="f9-itma-support"><br>f9-itma-support | [f9-itma-support.py `support`](f9-itma-support.py#L18) | fig:itma-support | [F9-forcing/09-martins-axiom/06-itma-iteration.md:76](../../content/F9-forcing/09-martins-axiom/06-itma-iteration.md#L76) |
 | <img src="f9-itma-two-step.svg" width="220" alt="f9-itma-two-step"><br>f9-itma-two-step | [f9-itma-two-step.py `two_step`](f9-itma-two-step.py#L16) | fig:itma-two-step | [F9-forcing/09-martins-axiom/05-itma-two-step.md:41](../../content/F9-forcing/09-martins-axiom/05-itma-two-step.md#L41) |
-| <img src="f9-msbl-embedding.svg" width="220" alt="f9-msbl-embedding"><br>f9-msbl-embedding | [f9-msbl-embedding.py `embedding`](f9-msbl-embedding.py#L25) | fig:msbl-embedding | [F9-forcing/10-measurable-cardinals/05-msbl-embedding.md:76](../../content/F9-forcing/10-measurable-cardinals/05-msbl-embedding.md#L76) |
+| <img src="f9-msbl-embedding.svg" width="220" alt="f9-msbl-embedding"><br>f9-msbl-embedding | [f9-msbl-embedding.py `embedding`](f9-msbl-embedding.py#L25) | fig:msbl-embedding | [F9-forcing/10-measurable-cardinals/05-msbl-embedding.md:78](../../content/F9-forcing/10-measurable-cardinals/05-msbl-embedding.md#L78) |
 | <img src="f9-msbl-hierarchy.svg" width="220" alt="f9-msbl-hierarchy"><br>f9-msbl-hierarchy | [f9-msbl-hierarchy.py `hierarchy`](f9-msbl-hierarchy.py#L21) | fig:msbl-hierarchy | [F9-forcing/10-measurable-cardinals/08-msbl-hierarchy.md:80](../../content/F9-forcing/10-measurable-cardinals/08-msbl-hierarchy.md#L80) |
 | <img src="f9-msbl-inaccessible.svg" width="220" alt="f9-msbl-inaccessible"><br>f9-msbl-inaccessible | [f9-msbl-inaccessible.py `tree`](f9-msbl-inaccessible.py#L30) | fig:msbl-inaccessible | [F9-forcing/10-measurable-cardinals/02-msbl-measurable.md:61](../../content/F9-forcing/10-measurable-cardinals/02-msbl-measurable.md#L61) |
 | <img src="f9-msbl-normal.svg" width="220" alt="f9-msbl-normal"><br>f9-msbl-normal | [f9-msbl-normal.py `normal`](f9-msbl-normal.py#L17) | fig:msbl-normal | [F9-forcing/10-measurable-cardinals/03-msbl-normal.md:15](../../content/F9-forcing/10-measurable-cardinals/03-msbl-normal.md#L15) |
@@ -98,4 +107,12 @@ Written by `mhb figs --index --volume F9`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- f9-fpax-boolean-tree
+- f9-fpax-cohen-map
+- f9-fpax-dictionary
+- f9-fpax-opening
+- f9-fpax-status
+- f9-fpax-syntax
+- f9-fpax-tree-set
+- f9-fpax-two-roads
+- f9-fpax-universes

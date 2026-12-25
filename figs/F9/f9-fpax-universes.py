@@ -24,9 +24,9 @@ def universes(c):
     c.segment((-SLOPE * OMEGA, OMEGA), (SLOPE * OMEGA, OMEGA), color="ink", width=0.7, dash="dashed")
     c.label((SLOPE * OMEGA, OMEGA), r"\omega", pos="right", size="footnotesize", gap=5)
     for h, u in ((LOW, 0), (TOP, 1)):
-        c.text((SLOPE * h, h - 0.02), "ZFSet.{" + str(u) + "}", pos="right", size="footnotesize", gap=8,
+        c.text((SLOPE * h, h - 0.02), r"ZFSet.\{" + str(u) + r"\}", pos="right", size="footnotesize", gap=8,
                color="accent" if u == 0 else "ink")
         c.text((SLOPE * h, h - 0.4), f"index types in Type {u}", pos="right", size="scriptsize", gap=8)
     c.segment((-3.0, LOW), (-SLOPE * LOW, LOW), color="light", width=0.7, dash="dashed")
-    c.text((-3.0, LOW + 0.02), "univ.{0,1}", pos="left", size="footnotesize", gap=4)
+    c.text((-3.0, LOW + 0.02), r"univ.\{0,1\}", pos="left", size="footnotesize", gap=4)
     c.text((-3.0, LOW - 0.36), "inaccessible", pos="left", size="scriptsize", gap=4)

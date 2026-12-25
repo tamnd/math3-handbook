@@ -31,8 +31,7 @@ def trees(c):
             p = (x, 1.2)
             c.segment(root, p, color="ink", width=0.8)
             side = "left" if x < root[0] else "right"
-            c.label(((root[0] + 2 * x) / 3, (2.4 + 2 * 1.2) / 3), name, pos=side, size="scriptsize", gap=4,
-                    color="accent", math=name.isdigit())
+            c.label((x, 1.42), name, pos=side, size="scriptsize", gap=8, color="accent", math=name.isdigit())
             for _ in kid:
                 c.segment(p, (x, 0), color="ink", width=0.8)
                 node((x, 0))
