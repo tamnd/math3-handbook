@@ -10,7 +10,7 @@ Synge used closed geodesics in [@synge1936]. Weinstein found the fixed points of
 
 ## Where it goes
 
-Chapter 9 compares index forms for two bounds of the curvature. It also uses the cut domain and the lemma of Klingenberg to bound the injectivity radius from below. Chapter 12 returns to $\operatorname{Ric} > 0$ and $\operatorname{Ric} \ge 0$ with differential forms. The planned volume G9 has Morse theory. The planned volume G11 has Bott periodicity, which can be proved with this index. The planned volume G41 has Cheng's theorem.
+Chapter 9 compares index forms for two bounds of the curvature. It also uses the cut domain and the lemma of Klingenberg to bound the injectivity radius from below. Chapter 12 returns to $\operatorname{Ric} > 0$ and $\operatorname{Ric} \ge 0$ with differential forms. G9 has Morse theory. The planned volume G11 has Bott periodicity, which can be proved with this index. The planned volume G41 has Cheng's theorem.
 
 The case of surfaces is in Chapter 12 of G3. Covering spaces are in Chapter 4 of G5, and the list of surfaces is in Chapter 5.
 
