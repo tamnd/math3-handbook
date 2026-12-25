@@ -1,0 +1,3 @@
+# The alt text of figs/G17/g17-kazh-matrices.py in Vietnamese.
+alt:
+  g17-kazh-matrices: "Ba bảng vuông có ba hàng và ba cột, với j = 1, 2 và 3. Trong mỗi bảng, cột j có hai ô tô đậm với một dấu sao và một số 1 trên đường chéo. Bốn ô nằm ngoài hàng j và cột j được tô nhạt và có một dấu sao. Hai ô còn lại của hàng j có số 0."

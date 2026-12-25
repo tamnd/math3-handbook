@@ -24,7 +24,7 @@ A large momentum helps far from the minimizer and harms near it, and a rise of $
 **Adaptive restart** by function values is the following change of @alg:nest-agd, due to O'Donoghue and Candès [@odonoghue2015]. If a step gives $f(x_{k+1}) > f(x_k)$, the method keeps $x_{k+1}$, sets $t = 1$ and $y_{k+1} = x_{k+1}$, and continues.
 :::
 
-::: algorithm alg:nest-restart (Nesterov's method with adaptive restart)
+::: algorithm alg:nest-restart (Nesterov's method with adaptive restart) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the constant $L$, a start $x_0$ and a count of steps $n$.
 1. set $x = y = x_0$ and $t = 1$; record $f(x)$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -64,7 +64,7 @@ O'Donoghue and Candès also restart when $\langle \nabla f(y_k), x_{k+1} - x_k \
 
 O'Donoghue and Candès analyse adaptive restart on quadratics. A restart at fixed intervals has a short proof of a linear rate.
 
-::: proposition prop:nest-restart-linear (Fixed restart)
+::: proposition prop:nest-restart-linear (Fixed restart) {lean="none: the proof needs the convergence rate of the accelerated method, which Mathlib does not have"}
 Let $f$ be $\mu$-strongly convex and L-smooth with the minimizer $x^*$, and let $K \ge 1$ with $K + 1 \ge \sqrt{8 \kappa}$. Run @alg:nest-agd for $K$ steps from $\hat x_0 = x_0$, and call the last iterate $\hat x_1$. Restart from $\hat x_1$ with $t = 1$ for $K$ more steps, and so on. Then for each $j \ge 0$
 $$ f(\hat x_j) - f^* \le 2^{-j} \big( f(x_0) - f^* \big) . $$ {#eq:nest-restart-linear}
 :::
@@ -87,7 +87,7 @@ Acceleration is more sensitive to errors in the gradient than gradient descent i
 
 As the step goes to $0$, gradient descent follows the gradient flow $X' = -\nabla f(X)$. Su, Boyd and Candès found the limit of Nesterov's method [@su2016].
 
-::: proposition prop:nest-ode (The differential equation of Nesterov's method)
+::: proposition prop:nest-ode (The differential equation of Nesterov's method) {lean="none: the limit of the iterates to the solution of a differential equation is not in Mathlib"}
 Let $f$ be convex and L-smooth with a minimizer $x^*$. Run @alg:nest-agd with the step $s \le 1/L$ in place of $1/L$. As $s \to 0$, the iterates $x_k$ follow the solution $X(t)$, at the time $t = k \sqrt{s}$, of
 $$ X'' + \frac{3}{t} X' + \nabla f(X) = 0 , \qquad X(0) = x_0 , \quad X'(0) = 0 . $$ {#eq:nest-ode}
 For each $t > 0$,

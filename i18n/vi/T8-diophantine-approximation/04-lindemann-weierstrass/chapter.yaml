@@ -1,0 +1,9 @@
+title: "Định lý Lindemann-Weierstrass"
+budget: 26
+concepts: [lindemann-weierstrass-theorem, exponential-sum-algebraic, siegel-e-function, siegel-shidlovskii-theorem, schanuel-conjecture]
+figures: [t8-dlwt-conjugates, t8-dlwt-product, t8-dlwt-order, t8-dlwt-reduction, t8-dlwt-polynomials, t8-dlwt-paths, t8-dlwt-size, t8-dlwt-curve, t8-dlwt-map]
+sources: [lindemann1882, weierstrass1885b, popken1929, siegel1929, niven1956, lang1966, baker1975b, shidlovskii1989, baker1990, nesterenko1996, bugeaud2004, mathlib2026, openai2026j, sutherland2026schanuel]
+source: content/T8-diophantine-approximation/04-lindemann-weierstrass/chapter.yaml
+source_hash: "88648b89"
+translator: agent
+reviewed_by: ""

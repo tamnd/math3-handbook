@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán giải mẫu"
 source: content/C4-optimization/03-optimality-kkt/07-kkt-worked.md
-source_hash: "40ec1b33"
+source_hash: "a109a6d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ nên $\lambda_3 = 2$ và $\lambda_2 = 3$. Cả hai đều dương, nên $(1, 0)$
 
 Với một hàm mục tiêu bậc hai lồi và các ràng buộc tuyến tính, mỗi phỏng đoán cho một hệ tuyến tính. Thuật toán sau lần lượt thử mọi phỏng đoán.
 
-::: algorithm alg:kkt-active-set-qp (Một phương pháp tập tích cực bằng liệt kê)
+::: algorithm alg:kkt-active-set-qp (Một phương pháp tập tích cực bằng liệt kê) {lean="none: thủ tục giải các hệ tuyến tính với số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 1. với mỗi tập con $W$ của các bất đẳng thức, theo thứ tự kích thước:
 2. | giải $Qx + c + \sum_{i \in W} \lambda_i a_i + E^{\mathsf T} \nu = 0$, $a_i^{\mathsf T} x = b_i$ với $i \in W$, $Ex = d$
 3. | nếu hệ suy biến: chuyển sang $W$ tiếp theo
@@ -49,7 +49,7 @@ return false
 
 Một chương trình khẳng định có nghiệm cũng nên đưa ra một chứng chỉ. Bốn phần dư của @eq:kkt-conditions dễ tính tại mọi ứng viên.
 
-::: algorithm alg:kkt-check (Các phần dư KKT)
+::: algorithm alg:kkt-check (Các phần dư KKT) {lean="none: thủ tục so sánh các phần dư dấu phẩy động với một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 1. $r_{\mathrm{st}} \leftarrow \lVert \nabla f(x) + \sum_i \lambda_i \nabla g_i(x) + \sum_j \nu_j \nabla h_j(x) \rVert_\infty$
 2. $r_{\mathrm{fe}} \leftarrow \max ( \max_i g_i(x), \ \max_j \lvert h_j(x) \rvert, \ 0 )$
 3. $r_{\mathrm{si}} \leftarrow \max ( \max_i (-\lambda_i), 0 )$, $\ r_{\mathrm{sl}} \leftarrow \max_i \lvert \lambda_i g_i(x) \rvert$
@@ -81,7 +81,7 @@ Phép kiểm thử `TestCheckDisc` cực tiểu hóa $x + y$ trên hình tròn �
 Trở lại @eq:kkt-markowitz, trước hết không có các ràng buộc dấu $w \ge 0$. Cho $\Sigma$ xác định dương, cho $\mathbf 1 = (1, \dots, 1)$, và cho $\mu$ không là bội của $\mathbf 1$. Đặt
 $$ A = \mathbf 1^{\mathsf T} \Sigma^{-1} \mathbf 1 , \quad B = \mathbf 1^{\mathsf T} \Sigma^{-1} \mu , \quad C = \mu^{\mathsf T} \Sigma^{-1} \mu , \quad D = AC - B^2 . $$
 
-::: proposition prop:kkt-markowitz (Các danh mục có rủi ro nhỏ nhất)
+::: proposition prop:kkt-markowitz (Các danh mục có rủi ro nhỏ nhất) {lean="none: Mathlib không có kết quả về bài toán danh mục đầu tư này, và chứng minh cần đại số ma trận dài"}
 Với mỗi $r$, bài toán "cực tiểu hóa $w^{\mathsf T} \Sigma w$ với ràng buộc $\mu^{\mathsf T} w = r$ và $\mathbf 1^{\mathsf T} w = 1$" có đúng một điểm cực tiểu
 $$ w = \Sigma^{-1} (\alpha \mu + \beta \mathbf 1) , \qquad \alpha = \frac{Ar - B}{D} , \quad \beta = \frac{C - Br}{D} , $$
 và phương sai của nó là $\sigma^2(r) = (A r^2 - 2Br + C)/D$. Phương sai nhỏ nhất trên mọi $r$ là $1/A$, tại $r = B/A$.
@@ -105,7 +105,7 @@ Các danh mục có rủi ro nhỏ nhất của ba tài sản, trong mặt phẳ
 
 Một máy phát truyền qua $n$ kênh với các mức nhiễu $\alpha_i > 0$ và có tổng công suất $P > 0$. Công suất $p_i$ trong kênh $i$ cho tốc độ truyền $\log(1 + p_i/\alpha_i)$. Để tìm cách chia tốt nhất, cực tiểu hóa $-\sum_i \log(\alpha_i + p_i)$ với ràng buộc $p_i \ge 0$ và $\sum_i p_i = P$. Hàm này chỉ sai khác số đối của tổng tốc độ truyền một hằng số.
 
-::: proposition prop:kkt-water-filling (Rót nước)
+::: proposition prop:kkt-water-filling (Rót nước) {lean="none: Mathlib không có kết quả về bài toán phân bổ này, và chứng minh cần một lập luận dài với nhân tử"}
 Có đúng một số $\nu$ với $\sum_i \max(\nu - \alpha_i, 0) = P$, và điểm cực tiểu duy nhất là
 $$ p_i = \max(\nu - \alpha_i, 0) \qquad (i = 1, \dots, n) . $$ {#eq:kkt-water-filling}
 :::
@@ -120,7 +120,7 @@ Hình ảnh cho phương pháp tên gọi của nó, **rót nước**. Vẽ kên
 Rót nước với các đáy $\alpha = (1, 2, 4)$ và tổng công suất $3$. Nước, được tô màu, dừng ở mức $\nu = 3$, với các độ sâu $2$ và $1$ trên hai đáy đầu. Đáy thứ ba nằm cao hơn mức nước và không nhận công suất nào.
 :::
 
-::: algorithm alg:kkt-water-filling (Rót nước bằng phương pháp chia đôi)
+::: algorithm alg:kkt-water-filling (Rót nước bằng phương pháp chia đôi) {lean="none: thủ tục dùng phép chia đôi trên các số dấu phẩy động với một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 1. $\ell \leftarrow \min_i \alpha_i$, $u \leftarrow \max_i \alpha_i + P$
 2. khi $u - \ell >$ dung sai:
 3. | $m \leftarrow (\ell + u)/2$; nếu $\sum_i \max(m - \alpha_i, 0) < P$: $\ell \leftarrow m$, ngược lại $u \leftarrow m$

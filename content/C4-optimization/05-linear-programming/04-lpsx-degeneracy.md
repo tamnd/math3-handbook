@@ -24,7 +24,7 @@ E. Beale found a problem with $7$ variables and $3$ equations on which the rule 
 $$ \begin{aligned} \text{minimize } \ & -\tfrac34 x_4 + 20 x_5 - \tfrac12 x_6 + 6 x_7 \\ \text{subject to } \ & x_1 + \tfrac14 x_4 - 8 x_5 - x_6 + 9 x_7 = 0 , \\ & x_2 + \tfrac12 x_4 - 12 x_5 - \tfrac12 x_6 + 3 x_7 = 0 , \\ & x_3 + x_6 = 1 , \qquad x \ge 0 . \end{aligned} $$ {#eq:lpsx-beale}
 The basis $x_1, x_2, x_3$ has the basic feasible solution $x = (0, 0, 1, 0, 0, 0, 0)$. It is degenerate, since $x_1 = x_2 = 0$.
 
-::: proposition prop:lpsx-beale-cycles (Beale's example cycles)
+::: proposition prop:lpsx-beale-cycles (Beale's example cycles) {lean="none: the claim is about a run of the simplex method, which has no Lean version in Mathlib"}
 Start @alg:lpsx-tableau on @eq:lpsx-beale from the basis $x_1, x_2, x_3$, with Dantzig's rule for the entering variable and the smallest index on a tie in the ratio test. Then the six pivots
 
 | Pivot | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -49,7 +49,7 @@ The cost never moves from $0$, while the optimal value is $-\frac54$, at the poi
 
 The rule is due to R. Bland [@bland1977]. It is the rule of steps 2 and 4 of @alg:lpsx-tableau with the smallest index in both places. On Beale's example it makes the same first three pivots as Dantzig's rule. At the fourth basis it brings in $x_1$, where Dantzig's rule brings in $x_7$, and it ends after six pivots at the optimal point.
 
-::: theorem thm:lpsx-bland (Bland's rule does not cycle)
+::: theorem thm:lpsx-bland (Bland's rule does not cycle) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 With Bland's rule, @alg:lpsx-tableau never visits a basis twice. So it stops after at most $\binom{n}{m}$ pivots, with an optimal basic feasible solution or with a proof that $p^* = -\infty$.
 :::
 

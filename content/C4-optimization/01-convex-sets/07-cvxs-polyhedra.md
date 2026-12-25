@@ -18,7 +18,7 @@ Let $C$ be convex. A point $x \in C$ is an **extreme point** of $C$ when it is n
 
 The extreme points of a polygon are its corners, and the extreme points of a disc are the points of its circle. A half-plane, a line and an open disc have no extreme points. The extreme points of a polyhedron are also called its vertices. To find them, call the constraint $i$ active at $x \in P$ when $a_i^{\mathsf T} x = b_i$, and let $I(x)$ be the set of active constraints.
 
-::: proposition prop:cvxs-extreme-active (Extreme points of a polyhedron)
+::: proposition prop:cvxs-extreme-active (Extreme points of a polyhedron) {lean="none: the rank condition on the active constraints needs linear algebra on polyhedra that Mathlib does not have"}
 Let $P = \{ x \in \mathbb{R}^n : Ax \le b \}$ and $x \in P$. Then $x$ is an extreme point of $P$ if and only if among the rows $a_i$ with $i \in I(x)$ there are $n$ linearly independent ones. In particular $P$ has at most $\binom{m}{n}$ extreme points.
 :::
 
@@ -34,7 +34,7 @@ For the bound: an extreme point is the only solution of the $n$ equations of $n$
 
 So the extreme points of a polyhedron can be found by enumeration. For each set of $n$ rows, solve the $n$ equations. If the rows are linearly independent and the solution satisfies all $m$ inequalities, it is a vertex.
 
-::: algorithm alg:cvxs-vertices (The vertices of a polyhedron by enumeration of active sets)
+::: algorithm alg:cvxs-vertices (The vertices of a polyhedron by enumeration of active sets) {lean="none: the routine enumerates vertices with floating point linear solves, and Mathlib has no specification for its output"}
 1. $V \leftarrow$ the empty list
 2. for each set $J$ of $n$ rows of $A$:
 3. | if the rows $a_i$, $i \in J$, are linearly independent:
@@ -47,7 +47,7 @@ The function `Vertices` of the package `convex` runs the algorithm on integer da
 
 A polyhedron can have no extreme point at all. A half-plane is an example, and the reason is that it contains a line. That is the only obstacle.
 
-::: proposition prop:cvxs-pointed (Polyhedra without lines have extreme points)
+::: proposition prop:cvxs-pointed (Polyhedra without lines have extreme points) {lean="none: the link between lines in a polyhedron and its vertices needs polyhedral theory that Mathlib does not have"}
 Let $P = \{ x : Ax \le b \}$ be nonempty, and assume that $P$ contains no line $\{ x + t d : t \in \mathbb{R} \}$ with $d \ne 0$. Then $P$ has an extreme point.
 :::
 
@@ -59,7 +59,7 @@ If the columns of $A$ are linearly independent, then $Ad = 0$ only for $d = 0$, 
 
 ## Minkowski's theorem
 
-::: theorem thm:cvxs-minkowski (Minkowski's theorem)
+::: theorem thm:cvxs-minkowski (Minkowski's theorem) {lean="none: Mathlib has the Krein Milman theorem only with a closure, and not the exact finite dimensional form"}
 Every compact convex set $K \subseteq \mathbb{R}^n$ is the convex hull of its extreme points.
 :::
 
@@ -73,7 +73,7 @@ Now let $x \in \operatorname{ri} K$. Choose a line through $x$ inside $\operator
 
 The theorem is due to H. Minkowski [@minkowski1896]. Compactness is needed: a closed half-plane has no extreme points, and an open disc has none either. Together with @thm:cvxs-caratheodory the theorem says that each point of a compact convex set in $\mathbb{R}^n$ is a convex combination of at most $n + 1$ extreme points.
 
-::: proposition prop:cvxs-minkowski-weyl-bounded (Minkowski and Weyl for bounded sets)
+::: proposition prop:cvxs-minkowski-weyl-bounded (Minkowski and Weyl for bounded sets) {lean="none: Mathlib has no proof that a bounded polyhedron is the convex hull of finitely many points"}
 A bounded polyhedron is a polytope, and a polytope is a bounded polyhedron.
 :::
 

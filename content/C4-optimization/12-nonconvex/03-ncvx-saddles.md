@@ -27,7 +27,7 @@ The function
 $$ f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4 $$ {#eq:ncvx-saddle}
 is the model of this chapter (@fig:ncvx-opening), with the Hessian $\operatorname{diag}(1, 3y^2 - 1)$.
 
-::: proposition prop:ncvx-saddle-example (Gradient descent on a function with a saddle)
+::: proposition prop:ncvx-saddle-example (Gradient descent on a function with a saddle) {lean="none: the claims on the critical points and the runs of gradient descent need a long analysis of this function"}
 For the function @eq:ncvx-saddle:
 
 1. The critical points are $(0, 0)$, a strict saddle, and $(0, \pm 1)$, the two global minimizers, with $f = -\frac14$.

@@ -58,7 +58,7 @@ A strongly convex function has exactly one minimizer. By @eq:cvxf-strong-lower i
 
 For a matrix inequality, $A \preceq B$ means that $B - A$ is positive semidefinite.
 
-::: proposition prop:cvxf-hessian-bounds (Strong convexity and smoothness by the Hessian)
+::: proposition prop:cvxf-hessian-bounds (Strong convexity and smoothness by the Hessian) {lean="none: Mathlib has no Hessian test for convexity in several variables"}
 Let $f$ be of class $C^2$, and let $0 < \mu \le L$.
 
 1. The function $f$ is strongly convex with the modulus $\mu$ if and only if $\mu I \preceq \nabla^2 f(x)$ for all $x$.
@@ -82,7 +82,7 @@ Least squares is the running example of the later chapters. For $f(x) = \frac12 
 
 For a convex and L-smooth function the gradient has a property stronger than monotonicity. Chapter 6 uses it to prove the rate of gradient descent without strong convexity.
 
-::: proposition prop:cvxf-cocoercive (Co-coercivity of the gradient)
+::: proposition prop:cvxf-cocoercive (Co-coercivity of the gradient) {lean="none: the proof needs a chain of bounds on smooth convex functions that Mathlib does not have"}
 Let $f$ be convex and L-smooth. Then for all $x, y$
 $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge \frac1L \lVert \nabla f(x) - \nabla f(y) \rVert^2 . $$ {#eq:cvxf-cocoercive}
 :::

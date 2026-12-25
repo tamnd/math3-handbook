@@ -25,7 +25,7 @@ $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \bi
 
 With the Newton step $p$, we have $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$. So $\lambda(x)$ is the length of the Newton step in the norm $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ given by the Hessian. It is affine invariant: with $g(y) = f(Ay + b)$, the formulas in the proof of @prop:qnwt-affine-invariance give $\lambda_g(y) = \lambda_f(Ay + b)$ (@exr:qnwt-affine-decrement).
 
-::: proposition prop:qnwt-decrement-bound (The decrement measures the gap)
+::: proposition prop:qnwt-decrement-bound (The decrement measures the gap) {lean="none: the second part needs Hessian bounds for functions of several variables, which Mathlib does not have"}
 Let $\nabla^2 f(x)$ be positive definite.
 
 1. The model @eq:qnwt-model at $x$ has the least value $f(x) - \frac12 \lambda(x)^2$.
@@ -44,7 +44,7 @@ Part 1 says that $\frac12 \lambda(x)^2$ is the decrease that the model predicts.
 
 The Armijo condition @eq:gdes-armijo along the Newton step reads $f(x + tp) \le f(x) - \alpha t \lambda(x)^2$, since $\nabla f(x)^{\mathsf T} p = -\lambda(x)^2$. Backtracking tries $t = 1$ first, so the method takes the full Newton step whenever that step lowers $f$ enough.
 
-::: algorithm alg:qnwt-damped-newton (Damped Newton method)
+::: algorithm alg:qnwt-damped-newton (Damped Newton method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$, its gradient and its Hessian, a start $x_0$, constants $\alpha \in (0, \frac12)$ and $\beta \in (0, 1)$, a tolerance $\varepsilon > 0$ and a count of steps $n$.
 1. set $x = x_0$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -79,7 +79,7 @@ On Rosenbrock's function from $(-1.2, 1)$ with $\alpha = 10^{-4}$ and $\beta = \
 
 The convergence theory of Boyd and Vandenberghe [@boyd2004, Section 9.5.3] splits the run into two phases. While the gradient is large, each step lowers $f$ by at least a fixed amount. Once the gradient is small, the full step is accepted and the convergence is quadratic.
 
-::: theorem thm:qnwt-damped (The two phases of damped Newton)
+::: theorem thm:qnwt-damped (The two phases of damped Newton) {lean="none: Mathlib has no convergence results for the damped Newton method"}
 Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be of class $C^2$, and let $0 < \mu \le M$ and $L > 0$ be constants such that, for all $x, y \in \mathbb{R}^n$,
 $$ \mu I \preceq \nabla^2 f(x) \preceq M I , \qquad \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert . $$
 Run the steps of @alg:qnwt-damped-newton, without the stopping test, with $\alpha \in (0, \frac12)$ and $\beta \in (0, 1)$, and put

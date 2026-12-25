@@ -1,7 +1,7 @@
 ---
 title: "Quả cầu nặng"
 source: content/C4-optimization/07-acceleration/01-nest-heavy-ball.md
-source_hash: "7de5e07f"
+source_hash: "90803980"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Quả cầu nặng trên $f(x) = \frac12 x^2$ với $\alpha = 0.1$ và $\beta = 
 
 Trong @fig:nest-heavy-ball hệ thức truy hồi là $x_{k+1} = 1.6 x_k - 0.7 x_{k-1}$. Đa thức đặc trưng $z^2 - 1.6 z + 0.7$ của nó có hai nghiệm phức với môđun $\sqrt{0.7} \approx 0.837$, nên $x_k$ là một dao động tắt dần.
 
-::: algorithm alg:nest-heavy-ball (Phương pháp quả cầu nặng)
+::: algorithm alg:nest-heavy-ball (Phương pháp quả cầu nặng) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$, một bước $\alpha > 0$, một động lượng $\beta \in [0, 1)$ và một số bước $n$.
 1. đặt $x = x_0$ và $x_{\text{prev}} = x_0$; ghi lại $f(x)$ và $\lVert \nabla f(x) \rVert$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -57,7 +57,7 @@ Vậy các trị riêng của $T$ là các nghiệm của các đa thức đặc
 $$ z^2 - (1 + \beta - \alpha \lambda) z + \beta , \qquad \lambda = \lambda_1, \dots, \lambda_n . $$ {#eq:nest-char}
 Hai nghiệm có tích bằng $\beta$. Khi $(1 + \beta - \alpha \lambda)^2 \le 4\beta$ chúng là hai số phức liên hợp hoặc bằng nhau, và cả hai có môđun $\sqrt{\beta}$.
 
-::: theorem thm:nest-heavy-ball-quadratic (Tốc độ của quả cầu nặng trên một hàm bậc hai)
+::: theorem thm:nest-heavy-ball-quadratic (Tốc độ của quả cầu nặng trên một hàm bậc hai) {lean="none: chứng minh cần phân tích phổ của ma trận lặp, mà Mathlib không có cho phương pháp này"}
 Cho $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ đối xứng và mọi trị riêng của nó nằm trong $[\mu, L]$, trong đó $0 < \mu \le L$, và cho $\kappa = L / \mu$. Chạy phương pháp quả cầu nặng với
 $$ \alpha = \frac{4}{(\sqrt{L} + \sqrt{\mu})^2} , \qquad \beta = \Big( \frac{\sqrt{L} - \sqrt{\mu}}{\sqrt{L} + \sqrt{\mu}} \Big)^2 . $$ {#eq:nest-heavy-ball-parameters}
 Khi đó mọi trị riêng của ma trận $T$ trong @eq:nest-pair có môđun $\sqrt{\beta}$, nên
@@ -83,7 +83,7 @@ Một chữ số thập phân của sai số tốn $\log 10 / \log \frac{11}{9} 
 
 Trên một hàm bậc hai ma trận $T$ như nhau ở mọi bước. Với các hàm khác nó thay đổi, và các trị riêng của từng ma trận không điều khiển được tích của chúng. Lessard, Recht và Packard đã tìm ra một ví dụ một biến [@lessard2016].
 
-::: proposition prop:nest-heavy-ball-fails (Quả cầu nặng có thể đi theo chu trình)
+::: proposition prop:nest-heavy-ball-fails (Quả cầu nặng có thể đi theo chu trình) {lean="none: khẳng định cần một phân tích dài về các bước lặp trên một hàm bậc hai từng khúc"}
 Cho $f : \mathbb{R} \to \mathbb{R}$ là
 $$ f(x) = \begin{cases} \frac{25}{2} x^2 , & x < 1 , \\ \frac12 x^2 + 24 x - 12 , & 1 \le x < 2 , \\ \frac{25}{2} x^2 - 24 x + 36 , & x \ge 2 . \end{cases} $$ {#eq:nest-lrp}
 Khi đó $f$ lồi mạnh với $\mu = 1$, L-trơn với $L = 25$, và $x^* = 0$. Các tham số @eq:nest-heavy-ball-parameters là $\alpha = \frac19$ và $\beta = \frac49$. Với chúng, phương pháp quả cầu nặng có chu trình chu kỳ $3$

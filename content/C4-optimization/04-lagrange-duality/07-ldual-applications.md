@@ -16,7 +16,7 @@ in the variables $w \in \mathbb{R}^n$ and $\beta \in \mathbb{R}$. A new point $a
 
 The problem is a convex quadratic program in $n + 1$ variables with $N$ constraints. The number $N$ of points is often much larger than $n$, and the points enter the dual only through their inner products.
 
-::: proposition prop:ldual-svm-dual (The dual of the SVM)
+::: proposition prop:ldual-svm-dual (The dual of the SVM) {lean="none: the computation of the dual and the existence of optimal points need strong duality, which Mathlib does not have"}
 The dual of @eq:ldual-svm is
 $$ \text{maximize } \sum_k \lambda_k - \frac12 \Big\lVert \sum_k \lambda_k y_k a_k \Big\rVert^2 \quad \text{subject to} \quad \lambda \ge 0 , \quad \sum_k \lambda_k y_k = 0 . $$ {#eq:ldual-svm-dual}
 If both classes are nonempty and some hyperplane separates them strictly, both problems have optimal points, the values agree, and $w^* = \sum_k \lambda^*_k y_k a_k$.
@@ -28,7 +28,7 @@ $$ \tfrac12 \lVert w \rVert^2 + \sum_k \lambda_k \big( 1 - y_k (\langle w, a_k \
 The term in $\beta$ is bounded below only when $\sum_k \lambda_k y_k = 0$. The part in $w$ has its minimum at $w = \sum_k \lambda_k y_k a_k$, where it is $-\frac12 \lVert w \rVert^2$. This gives @eq:ldual-svm-dual. A strict separator, scaled, satisfies the constraints with some $(w, \beta)$, and then $(2w, 2\beta)$ satisfies them strictly, a Slater point. The objective is bounded below by $0$, so @thm:ldual-strong-duality gives the equal values and a dual optimal $\lambda^*$. The primal problem has a minimizer. A point of label $+1$ bounds $\beta$ below by $1 - \langle w, a_k \rangle$, and a point of label $-1$ bounds it above by $-1 - \langle w, a_k \rangle$. So the feasible points with $\lVert w \rVert \le \lVert w_0 \rVert$, for one feasible $(w_0, \beta_0)$, form a compact set, and the objective has a minimum on it. By @prop:ldual-kkt-gap the gradient of the Lagrange function in $w$ is zero at $(w^*, \lambda^*)$, which is the formula for $w^*$.
 :::
 
-::: proposition prop:ldual-support-vectors (Support vectors)
+::: proposition prop:ldual-support-vectors (Support vectors) {lean="none: the proof needs strong duality for this problem, which Mathlib does not have"}
 Let $(w^*, \beta^*)$ solve @eq:ldual-svm and $\lambda^*$ solve @eq:ldual-svm-dual. If $\lambda^*_k > 0$, then $y_k (\langle w^*, a_k \rangle + \beta^*) = 1$, so $a_k$ lies on the edge of the strip, and $\beta^* = y_k - \langle w^*, a_k \rangle$.
 :::
 
@@ -56,7 +56,7 @@ The points of @fig:ldual-svm with two more points in each class, on the wrong si
 
 The dual has one equation and a box, which suggests changing two multipliers at a time. Move $\lambda_i$ by $y_i t$ and $\lambda_j$ by $-y_j t$. This keeps $\sum_k \lambda_k y_k$ fixed, and $w$ moves by $t (a_i - a_j)$. Along this line the dual objective is a concave quadratic function of $t$ with the second derivative $-\lVert a_i - a_j \rVert^2$, so the best $t$ is a formula, cut to the box. This is the method of J. Platt, called *sequential minimal optimization*, here with all pairs taken in turn [@platt1998].
 
-::: algorithm alg:ldual-svm-coordinate (Pairwise coordinate ascent for the SVM dual)
+::: algorithm alg:ldual-svm-coordinate (Pairwise coordinate ascent for the SVM dual) {lean="none: the routine is an iterative method on floating point numbers with a tolerance, and Mathlib has no specification for its output"}
 Input: points $a_k$, labels $y_k$, the bound $C$ (or $+\infty$), a tolerance.
 1. $\lambda \leftarrow 0$, $w \leftarrow 0$
 2. for each pair $i \ne j$ with $a_i \ne a_j$:
@@ -96,7 +96,7 @@ $$ \text{maximize } H(p) \quad \text{subject to} \quad p \in \Delta_N , \quad \s
 The function $-H$ is convex, as a sum of the convex functions $p_k \log p_k$. Put
 $$ Z(\theta) = \sum_k e^{\langle \theta, f_k \rangle} , \qquad p_\theta(k) = \frac{e^{\langle \theta, f_k \rangle}}{Z(\theta)} , \qquad \theta \in \mathbb{R}^d . $$
 
-::: proposition prop:ldual-max-entropy (Maximum entropy through the dual)
+::: proposition prop:ldual-max-entropy (Maximum entropy through the dual) {lean="none: Mathlib has no maximum entropy result for exponential families, and the proof needs long gradient computations"}
 For every distribution $p$ with the means $m$ and every $\theta$,
 $$ H(p) \le \log Z(\theta) - \langle \theta, m \rangle . $$ {#eq:ldual-entropy-bound}
 If $\theta^*$ minimizes the convex function $\phi(\theta) = \log Z(\theta) - \langle \theta, m \rangle$, then $p_{\theta^*}$ has the means $m$, and it is the only solution of @eq:ldual-max-entropy.
@@ -112,7 +112,7 @@ The function $\log Z$ is a log-sum-exp of linear functions of $\theta$, so $\phi
 
 The bound @eq:ldual-entropy-bound is weak duality, and $\phi$ is the negative of the dual function. Take the multiplier $-\theta$ for the means and the best multiplier for $\sum_k p_k = 1$. Then the infimum of the Lagrange function is $\langle \theta, m \rangle - \log Z(\theta)$ (@exr:ldual-die). The primal problem has $N$ unknowns, and the dual has only $d$. The answer has the form of a Gibbs distribution, the exponential of a linear function of the features, which @exr:kkt-entropy found from the KKT conditions. The dual is smooth and convex, and its Hessian is the covariance matrix of the features under $p_\theta$, so Newton's method suits it.
 
-::: algorithm alg:ldual-max-entropy (Maximum entropy by Newton's method on the dual)
+::: algorithm alg:ldual-max-entropy (Maximum entropy by Newton's method on the dual) {lean="none: the routine is an iterative Newton method on floating point numbers, and Mathlib has no specification for its output"}
 Input: features $f_1, \dots, f_N \in \mathbb{R}^d$, means $m$, a tolerance.
 1. $\theta \leftarrow 0$
 2. compute $p_\theta$, the gradient $g = \sum_k p_\theta(k) f_k - m$ and the covariance $H = \sum_k p_\theta(k) (f_k - \bar f)(f_k - \bar f)^{\mathsf T}$, where $\bar f = g + m$

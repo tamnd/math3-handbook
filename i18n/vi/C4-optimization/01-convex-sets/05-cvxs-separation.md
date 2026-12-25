@@ -1,7 +1,7 @@
 ---
 title: Sự tách và siêu phẳng tựa
 source: content/C4-optimization/01-convex-sets/05-cvxs-separation.md
-source_hash: "1222172c"
+source_hash: "4e355309"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ là một điểm của đoạn thẳng từ $c$ đến $w$, khác $w$. Theo @le
 
 Một siêu phẳng tựa có thể chạm tập dọc theo cả một mặt, như một mặt của hình lập phương. Từ định lý siêu phẳng tựa ta có sự tách của hai tập lồi rời nhau bất kỳ, không ngặt và không cần điều kiện đóng nào.
 
-::: proposition prop:cvxs-disjoint-separation (Tách hai tập lồi rời nhau)
+::: proposition prop:cvxs-disjoint-separation (Tách hai tập lồi rời nhau) {lean="none: phát biểu dùng phần trong tương đối, còn Mathlib chỉ tách khi một tập là mở hoặc có điểm trong"}
 Cho $C_1, C_2 \subseteq \mathbb{R}^n$ khác rỗng, lồi và rời nhau. Khi đó có $a \ne 0$ với
 $$ \langle a, x_1 \rangle \le \langle a, x_2 \rangle \qquad \text{với mọi } x_1 \in C_1 , \ x_2 \in C_2 . $$
 Vậy, với $\beta = \sup_{x_1 \in C_1} \langle a, x_1 \rangle$, siêu phẳng $\langle a, x \rangle = \beta$ tách $C_1$ và $C_2$.

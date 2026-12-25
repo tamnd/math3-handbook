@@ -2,7 +2,7 @@ code: G9
 title: Differential Topology
 slug: differential-topology
 level: graduate
-budget: 405
+budget: 507
 prerequisites: [G4, G5]
 lean_lib: G9
 chapters:

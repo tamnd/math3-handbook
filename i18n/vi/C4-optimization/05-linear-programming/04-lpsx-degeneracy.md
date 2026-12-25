@@ -1,7 +1,7 @@
 ---
 title: "Suy biến và hiện tượng xoay vòng"
 source: content/C4-optimization/05-linear-programming/04-lpsx-degeneracy.md
-source_hash: "df5799cd"
+source_hash: "2bf4a70e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ E. Beale đã tìm ra một bài toán với $7$ biến và $3$ phương trình 
 $$ \begin{aligned} \text{cực tiểu hóa } \ & -\tfrac34 x_4 + 20 x_5 - \tfrac12 x_6 + 6 x_7 \\ \text{với ràng buộc } \ & x_1 + \tfrac14 x_4 - 8 x_5 - x_6 + 9 x_7 = 0 , \\ & x_2 + \tfrac12 x_4 - 12 x_5 - \tfrac12 x_6 + 3 x_7 = 0 , \\ & x_3 + x_6 = 1 , \qquad x \ge 0 . \end{aligned} $$ {#eq:lpsx-beale}
 Cơ sở $x_1, x_2, x_3$ có nghiệm cơ sở chấp nhận được $x = (0, 0, 1, 0, 0, 0, 0)$. Nó suy biến, vì $x_1 = x_2 = 0$.
 
-::: proposition prop:lpsx-beale-cycles (Ví dụ của Beale xoay vòng)
+::: proposition prop:lpsx-beale-cycles (Ví dụ của Beale xoay vòng) {lean="none: khẳng định nói về một lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Chạy @alg:lpsx-tableau trên @eq:lpsx-beale từ cơ sở $x_1, x_2, x_3$, với quy tắc Dantzig cho biến vào và chỉ số nhỏ nhất khi có hòa trong phép thử tỉ số. Khi đó sáu phép xoay
 
 | Phép xoay | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -53,7 +53,7 @@ Chi phí không bao giờ rời khỏi $0$, trong khi giá trị tối ưu là $
 
 Quy tắc này là của R. Bland [@bland1977]. Đó là quy tắc của các bước 2 và 4 của @alg:lpsx-tableau với chỉ số nhỏ nhất ở cả hai chỗ. Trên ví dụ của Beale, nó thực hiện ba phép xoay đầu giống quy tắc Dantzig. Tại cơ sở thứ tư, nó đưa $x_1$ vào, trong khi quy tắc Dantzig đưa $x_7$ vào, và nó kết thúc sau sáu phép xoay tại điểm tối ưu.
 
-::: theorem thm:lpsx-bland (Quy tắc Bland không xoay vòng)
+::: theorem thm:lpsx-bland (Quy tắc Bland không xoay vòng) {lean="none: khẳng định nói về các lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Với quy tắc Bland, @alg:lpsx-tableau không bao giờ đi qua một cơ sở hai lần. Vậy nó dừng sau nhiều nhất $\binom{n}{m}$ phép xoay, với một nghiệm cơ sở chấp nhận được tối ưu hoặc với một chứng minh rằng $p^* = -\infty$.
 :::
 

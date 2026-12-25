@@ -30,7 +30,7 @@ This is the set @eq:cvxf-normal-cone of Chapter 2, where it appeared as the subd
 The normal cones of a pentagon, drawn at the points where they sit. At a point inside an edge the cone is the ray along the outer normal of the edge. At a vertex it is the tinted wedge between the normals of the two edges that meet there. The wedges and the strips swept by the rays of the edges cover the plane outside the pentagon, since each outside point $z$ lies in $x + N_C(x)$ for its projection $x = P_C(z)$.
 :::
 
-::: proposition prop:kkt-normal-cone-examples (Three normal cones)
+::: proposition prop:kkt-normal-cone-examples (Three normal cones) {lean="none: the three computations of normal cones are not in Mathlib and need long coordinate arguments"}
 1. For the box $C = \{ x : l \le x \le u \}$ with $l_i < u_i$, a vector $g$ lies in $N_C(x)$ exactly when $g_i \le 0$ where $x_i = l_i$, $g_i \ge 0$ where $x_i = u_i$, and $g_i = 0$ where $l_i < x_i < u_i$.
 2. For the ball $C = \{ x : \lVert x \rVert \le r \}$ and $\lVert x \rVert = r$, $N_C(x) = \{ s x : s \ge 0 \}$.
 3. For the standard simplex $\Delta_n$, a vector $g$ lies in $N_{\Delta_n}(x)$ exactly when there is a number $s$ with $g_i = s$ where $x_i > 0$ and $g_i \le s$ where $x_i = 0$.

@@ -1,7 +1,7 @@
 ---
 title: "Trò chơi, vận tải và độ phức tạp"
 source: content/C4-optimization/05-linear-programming/07-lpsx-applications.md
-source_hash: "2f7514c9"
+source_hash: "8010310f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ và @prop:ldual-minimax-inequality cho bất đẳng thức còn lại.
 
 Để giải một trò chơi bằng phương pháp đơn hình, trước hết cộng một hằng số $k$ vào mọi khoản trả, để $P + k$ có các phần tử $\ge 1$. Việc này cộng $k$ vào giá trị, và giá trị trở thành $\ge 1$. Sau đó thay $u = x / s$: bài toán của người chơi cột trở thành "cực đại hóa $\sum_j u_j$ với ràng buộc $(P + k) u \le \mathbf 1$, $u \ge 0$", với cơ sở các biến bù tại $u = 0$ chấp nhận được. Tại điểm tối ưu $\sum_j u_j = 1 / s^*$, $x^* = s^* u$, và giá trị của $P$ là $s^* - k$. Chiến lược của người chơi hàng đến từ các nhân tử.
 
-::: algorithm alg:lpsx-game (Giải một trò chơi ma trận)
+::: algorithm alg:lpsx-game (Giải một trò chơi ma trận) {lean="none: thủ tục chạy phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Đầu vào: một ma trận số nguyên $P$ cỡ $m \times n$.
 1. chọn $k$ với $P_{ij} + k \ge 1$ với mọi $i, j$
 2. giải "cực tiểu hóa $-\sum_j u_j$ với ràng buộc $(P + k) u + w = \mathbf 1$, $u, w \ge 0$" bằng @alg:lpsx-tableau với quy tắc Bland, từ cơ sở của $w$
@@ -96,7 +96,7 @@ Ma trận này phản đối xứng, $P^{\mathsf T} = -P$, nên $\langle y, Py \
 
 ## Vận tải
 
-::: proposition prop:lpsx-transport-dual (Bài toán đối ngẫu của bài toán vận tải)
+::: proposition prop:lpsx-transport-dual (Bài toán đối ngẫu của bài toán vận tải) {lean="none: phép thử tính tối ưu cần định lý đối ngẫu, mà Mathlib không có"}
 Bài toán đối ngẫu của bài toán vận tải @eq:lpsx-transport là
 $$ \text{cực đại hóa } \ \sum_j d_j v_j - \sum_i s_i w_i \quad \text{với ràng buộc} \quad v_j - w_i \le c_{ij} \ \text{với mọi } i, j . $$ {#eq:lpsx-transport-dual}
 Một phương án $x$ và các giá $(v, w)$, cả hai đều chấp nhận được, là tối ưu khi và chỉ khi $x_{ij} > 0$ chỉ trên các tuyến có $v_j - w_i = c_{ij}$.
@@ -120,7 +120,7 @@ Bài toán vận tải có một tính chất hữu ích: nếu các lượng cu
 $$ \text{cực đại hóa } \sum_{j=1}^n 10^{n-j} x_j \quad \text{với ràng buộc} \quad 2 \sum_{j < i} 10^{i-j} x_j + x_i \le 100^{i-1} \ (i = 1, \dots, n) , \quad x \ge 0 . $$ {#eq:lpsx-klee-minty}
 Mỗi ràng buộc $i$ cho $x_i \le 100^{i-1}$. Vậy tại một điểm có $x_i = 0$, vế trái của ràng buộc $i$ không vượt quá $2 \sum_{j < i} 10^{i-j} \, 100^{j-1} < \frac29 \, 100^{i-1}$, và ràng buộc $i$ và ràng buộc $x_i \ge 0$ không bao giờ cùng tích cực. Một đỉnh có $n$ ràng buộc tích cực, nên nó có đúng một ràng buộc của mỗi cặp. Ngược lại, mỗi cách trong $2^n$ cách chọn một ràng buộc từ mỗi cặp cho một đỉnh, tìm được bằng phép thế tiến. Tập chấp nhận được là một khối lập phương bị bóp méo, **khối lập phương Klee-Minty**. Điểm tối ưu của nó là $x = (0, \dots, 0, 100^{n-1})$, với giá trị $100^{n-1}$.
 
-::: proposition prop:lpsx-klee-minty (Khối lập phương Klee-Minty)
+::: proposition prop:lpsx-klee-minty (Khối lập phương Klee-Minty) {lean="none: khẳng định nói về các lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Trên @eq:lpsx-klee-minty, từ đỉnh $x = 0$, phương pháp đơn hình với quy tắc Dantzig thực hiện $2^n - 1$ phép xoay và đi qua cả $2^n$ đỉnh.
 :::
 

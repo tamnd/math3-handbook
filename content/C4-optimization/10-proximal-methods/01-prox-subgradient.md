@@ -10,7 +10,7 @@ The **subgradient method** starts at $x_0$, and at step $k = 1, 2, \dots$ choose
 $$ x_k = x_{k-1} - \alpha_k g_{k-1} . $$ {#eq:prox-subgradient-step}
 N. Shor proposed it in the 1960s for large problems of planning [@shor1985].
 
-::: algorithm alg:prox-subgradient (Subgradient method)
+::: algorithm alg:prox-subgradient (Subgradient method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and a rule that returns a subgradient at each point, a start $x_0$, the constants $R$ and $G$, and a count of steps $n$.
 1. set $x = x_0$ and $f_{\mathrm{best}} = f(x_0)$
 2. for $k = 1, 2, \dots, n$:
@@ -30,7 +30,7 @@ When $\alpha_k$ is small enough, the middle term wins, and the step moves toward
 
 ## The rate
 
-::: theorem thm:prox-subgradient-rate (Rate of the subgradient method)
+::: theorem thm:prox-subgradient-rate (Rate of the subgradient method) {lean="none: Mathlib has no convergence rates for the subgradient method"}
 Let $f$ be convex on $\mathbb{R}^n$ with a minimizer $x^*$, let $\lVert x_0 - x^* \rVert \le R$, and let $\lVert g_{k-1} \rVert \le G$ for each subgradient that the method uses. Then for each $k \ge 1$
 $$ \min_{0 \le j \le k} f(x_j) - f^* \le \frac{R^2 + G^2 \sum_{j=1}^k \alpha_j^2}{2 \sum_{j=1}^k \alpha_j} . $$ {#eq:prox-subgradient-rate}
 With the fixed step $\alpha_j = R/(G \sqrt{k})$ for $j = 1, \dots, k$, the bound is $RG/\sqrt{k}$. With $\alpha_j = R/(G \sqrt{j})$, it is at most $RG (2 + \ln k)/(2 \sqrt{k})$.

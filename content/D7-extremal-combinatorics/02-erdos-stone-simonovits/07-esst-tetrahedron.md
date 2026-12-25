@@ -81,6 +81,8 @@ Razborov proved $\pi(K_4^{(3)}) \le 0.561666$ with his method of flag algebras [
 
 Both numbers are above $\frac{5}{9} = 0.5555\dots$, so Turán's conjecture stays open.
 
+For larger complete hypergraphs the conjectured value is $\pi(K_s^{(3)}) = 1 - \frac{4}{(s-1)^2}$, which is $\frac59$ for $s = 4$. A preprint of J. Ma and Z. Zhao, dated December 17, 2026, claims that $\pi(K_s^{(3)})$ is larger than this value for every $s \ge 5$ [@mazhao2026]. It is not refereed, and its statement does not cover $K_4^{(3)}$.
+
 Some other Turán densities are known. The Fano plane is the 3-uniform hypergraph of the 7 lines in @fig:fmm-fano. Split the vertices into two halves, and take all triples that meet both halves. This hypergraph has a density that tends to $1 - 2 \cdot \frac{1}{8} = \frac{3}{4}$. It does not contain the Fano plane, since each coloring of the 7 points with two colors has a line of one color (@prop:fmm-m3). De Caen and Füredi proved that this is best: the Fano plane has Turán density $\frac{3}{4}$ [@decaenfuredi2000]. We state this without proof.
 
 ::: check chk:esst-tetrahedron

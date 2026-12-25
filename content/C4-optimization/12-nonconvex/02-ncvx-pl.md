@@ -23,7 +23,7 @@ This is @eq:cvxf-pl. For a fixed $x$, the right side of @eq:cvxf-strong-lower is
 
 ## A function that is not convex
 
-::: proposition prop:ncvx-pl-example (A nonconvex function with the PL inequality)
+::: proposition prop:ncvx-pl-example (A nonconvex function with the PL inequality) {lean="none: the PL bound for this function needs a careful estimate of trigonometric terms that is long in Lean"}
 The function $f(x) = x^2 + 3 \sin^2 x$ on $\mathbb{R}$ is L-smooth with $L = 8$ and is not convex. It satisfies the PL inequality with the constant $\mu = \frac{1}{32}$.
 :::
 
@@ -60,7 +60,7 @@ Step 1 is the proof of @thm:gdes-strong-rate with @eq:cvxf-pl in place of strong
 
 The PL inequality holds for least squares with a matrix of any rank, while strong convexity needs full column rank (@prop:gdes-least-squares-constants).
 
-::: proposition prop:ncvx-least-squares-pl (Least squares satisfies the PL inequality)
+::: proposition prop:ncvx-least-squares-pl (Least squares satisfies the PL inequality) {lean="none: the constants need singular values of matrices, which Mathlib does not link to smoothness or the PL inequality"}
 Let $A$ be a nonzero $m \times n$ matrix of rank $r$ with the singular values $\sigma_1 \ge \dots \ge \sigma_r > 0$, let $b \in \mathbb{R}^m$, and let $f(x) = \frac12 \lVert Ax - b \rVert^2$. Then $f$ is L-smooth with $L = \sigma_1^2$, and it satisfies the PL inequality with the constant $\mu = \sigma_r^2$. Gradient descent with the step $1/\sigma_1^2$ has the rate @eq:ncvx-pl-linear with $\mu/L = (\sigma_r/\sigma_1)^2$.
 :::
 
