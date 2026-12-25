@@ -3,7 +3,8 @@ the products of their increments along 1000 equal pieces.
 
 The paths have 1000 steps and the generator has seed 5. The sum at s = 1 has the mean 0.6 and the standard deviation
 sqrt((1 + 0.6^2)/1000) = 0.037; the program checks that it is within four standard deviations of 0.6, and that the
-sample correlation of the increments is within 0.1 of 0.6.
+sample correlation of the increments is within 0.1 of 0.6. In panel (a) the time axis is drawn at the bottom, so that
+the paths, their labels and the tick labels do not meet.
 """
 
 import math
@@ -37,7 +38,8 @@ ALT = ("Two panels with the time from 0 to 1. Left: two ragged paths, one solid 
 
 @figure("p6-qvs-covariation", size=(FULL, 2.1), panels=2, aspect="auto", share=False, alt=ALT)
 def covariation(a, b):
-    a.axes(0, 1.05, *YP, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=(), over=0.05, zero="", halo=True)
+    a.axes(0, 1.05, *YP, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[0], over=0.05, zero="", halo=True,
+           origin=(0.0, YP[0]))
     a.curve(pts(B1), color="series1", width=0.6)
     a.curve(pts(W), color="series2", width=0.6, dash="dashed")
     a.label((1.0, float(B1[-1])), "B^1", pos="right")

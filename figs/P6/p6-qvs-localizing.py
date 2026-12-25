@@ -1,7 +1,8 @@
 """P6, Chapter 1, fig:qvs-localizing. A Brownian path M on [0, 6], the first times T_1 < T_2 < T_3 at which |M|
 reaches 1, 2 and 3, and the stopped path M^{T_2}.
 
-The path has a step 1/400, and the seed is the first one from 1 for which T_3 < 4.5. The program checks the order of
+The path has a step 1/400, and the seed is the first one from 1 for which T_3 < 4.5 and the path stays inside
+(-1.85, 1.85) before T_2, so that it does not seem to touch the level -2 or 2 before T_2. The program checks the order of
 the three times and that the stopped path is constant after T_2.
 """
 
@@ -24,7 +25,8 @@ SEED = 1
 while True:
     M = walk(np.random.default_rng(SEED), N, H)
     K = [first(M, a) for a in (1, 2, 3)]
-    if K[2] is not None and T[K[2]] < 4.5 and np.abs(M).max() < 3.6:
+    if (K[2] is not None and T[K[2]] < 4.5 and np.abs(M).max() < 3.6
+            and M[:K[1]].min() > -1.85 and M[:K[1]].max() < 1.85):
         break
     SEED += 1
 assert K[0] < K[1] < K[2]

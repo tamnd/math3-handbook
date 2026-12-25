@@ -39,11 +39,11 @@ So for partitions $\pi_n$ of $[0, K]$ with mesh tending to $0$, the martingales 
 
 Put $A_s = M_s^2 - 2Y_s$ for $s \le K$. It is continuous and adapted with $A_0 = 0$, $M^2 - A = 2Y$ is a martingale on $[0, K]$, and by @eq:qvs-square-split $\mathbb{E} \sup_{s \le K} \lvert Q_s(M, \pi_n) - A_s \rvert^2 \to 0$. Take $\pi_n$ with the points $jK 2^{-n}$. If $s < t$ are points of $\pi_m$, they are points of $\pi_n$ for $n \ge m$, and $Q_t(M, \pi_n) - Q_s(M, \pi_n)$ is a sum of squares, so $A_t \ge A_s$ almost surely. This holds for all such $s, t$ at once, and by continuity $A$ is increasing on $[0, K]$ almost surely; on the null set where it fails we set $A = 0$.
 
-If $K < K'$ and $\pi$ is a partition of $[0, K']$ that has $K$ as a point, then $Q_s(M, \pi)$ for $s \le K$ depends only on the points up to $K$, which form a partition of $[0, K]$. So the processes built on $[0, K]$ and on $[0, K']$ agree on $[0, K]$, and they define one continuous increasing adapted process $A$ on $[0, \infty)$ with $M^2 - A$ a martingale. By uniqueness, $A = \langle M \rangle$. A partition of $[0, t]$ with $t \le K$ extends by points between $t$ and $K$ to a partition of $[0, K]$ with no larger mesh, and $Q_s$ for $s \le t$ does not change. This proves part 2 in $L^2$ for this $M$.
+If $K < K'$ and $\pi$ is a partition of $[0, K']$ that has $K$ as a point, then $Q_s(M, \pi)$ for $s \le K$ depends only on the points up to $K$, which form a partition of $[0, K]$. So the processes built on $[0, K]$ and on $[0, K']$ agree on $[0, K]$, and they define one continuous increasing adapted process $A$ on $[0, \infty)$ with $M^2 - A$ a martingale. Call this process $\langle M \rangle$; by part 1 it is the only one with these properties. A partition of $[0, t]$ with $t \le K$ extends by points between $t$ and $K$ to a partition of $[0, K]$ with no larger mesh, and $Q_s$ for $s \le t$ does not change. This proves part 2 in $L^2$ for this $M$.
 
 *Step 2: a continuous local martingale.* Let $N = M - M_0$, and let $T_n$ be the times of @lem:qvs-reduce, so that $N^{T_n}$ is a martingale bounded by $n$ with the start $0$. Let $A^n = \langle N^{T_n} \rangle$ from Step 1. Stopping the martingale $(N^{T_{n+1}})^2 - A^{n+1}$ at $T_n$ gives the martingale $(N^{T_n})^2 - (A^{n+1})^{T_n}$ (@lem:qvs-stopped), so $(A^{n+1})^{T_n} = A^n$ by uniqueness. Hence there is one continuous increasing adapted process $A$ with $A^{T_n} = A^n$ for all $n$, and $N^2 - A$ is a continuous local martingale with the localizing sequence $(T_n)$. Let $S_n = T_n$ on $\{\lvert M_0 \rvert \le n\}$ and $S_n = 0$ on $\{\lvert M_0 \rvert > n\}$. These are stopping times with $S_n \uparrow \infty$, and $(2 M_0 N)^{S_n} = 2 M_0 \mathbf{1}_{\{\lvert M_0 \rvert \le n\}} N^{T_n}$ is a martingale, since the factor is bounded and $\mathcal{F}_0$-measurable. So $2 M_0 N$ is a continuous local martingale, and so is
 $$ M^2 - A = (N^2 - A) + 2 M_0 N + M_0^2 . $$
-This proves part 1. For part 3, if $\lvert M \rvert \le C$ then $T_n = \infty$ for $n \ge 2C$, the three terms are martingales, and $Q(M, \pi) = Q(N, \pi)$, so Step 1 gives the $L^2$ convergence.
+This proves part 1. For part 3, if $\lvert M \rvert \le C$ then $T_n = \infty$ for $n > 2C$, the three terms are martingales, and $Q(M, \pi) = Q(N, \pi)$, so Step 1 gives the $L^2$ convergence.
 
 For part 2, fix $t$, $\varepsilon > 0$ and $\delta > 0$, and choose $n$ with $\mathbb{P}(T_n \le t) < \delta$. On $\{T_n > t\}$ we have $Q_s(M, \pi) = Q_s(N^{T_n}, \pi)$ and $\langle M \rangle_s = A^n_s$ for all $s \le t$. Hence
 $$ \mathbb{P}\Big(\sup_{s \le t} \lvert Q_s(M, \pi_k) - \langle M \rangle_s \rvert > \varepsilon\Big) \le \delta + \mathbb{P}\Big(\sup_{s \le t} \lvert Q_s(N^{T_n}, \pi_k) - A^n_s \rvert > \varepsilon\Big) , $$
@@ -61,7 +61,7 @@ The sums $Q_s(B, \pi_n)$ of @eq:qvs-sums-process on one Brownian path, as functi
 :::
 
 ::: corollary cor:qvs-bracket-zero (A bracket that does not grow)
-Let $M$ be a continuous local martingale and $T$ a stopping time. Then $\langle M \rangle_T = 0$ almost surely if and only if, almost surely, $M_t = M_0$ for all $t \le T$.
+Let $M$ be a continuous local martingale and $T$ a stopping time (on $\{T = \infty\}$, $\langle M \rangle_T = \lim_{t \to \infty} \langle M \rangle_t$, which exists in $[0, \infty]$ since $\langle M \rangle$ is increasing). Then $\langle M \rangle_T = 0$ almost surely if and only if, almost surely, $M_t = M_0$ for all $t \le T$.
 :::
 
 ::: proof

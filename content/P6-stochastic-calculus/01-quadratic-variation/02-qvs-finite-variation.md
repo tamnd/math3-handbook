@@ -27,11 +27,11 @@ path by path. Then:
 
 1. $\lvert (H \cdot A)_t \rvert \le \int_0^t \lvert H_s \rvert \, dV_s$;
 2. every path of $H \cdot A$ is continuous and has bounded variation on each $[0, t]$, with $V_0^t(H \cdot A) \le \int_0^t \lvert H_s \rvert \, dV_s$;
-3. if every path of $H$ is continuous, then $(H \cdot A)_t$ is the limit of the sums $\sum_k H_{t_{k-1}} (A_{t_k} - A_{t_{k-1}})$ along partitions of $[0, t]$ with mesh tending to $0$, so it is the Riemann-Stieltjes integral of @def:bv-rs-integral.
+3. if every path of $H$ is continuous, then $(H \cdot A)_t$ is the limit of the sums $\sum_k H_{\xi_k} (A_{t_k} - A_{t_{k-1}})$, with any $\xi_k \in [t_{k-1}, t_k]$, along partitions of $[0, t]$ with mesh tending to $0$. So it is the Riemann-Stieltjes integral of @def:bv-rs-integral.
 :::
 
 ::: proof
-Fix $\omega$. Part 1 holds because $\lvert \int H \, dA^+ - \int H \, dA^- \rvert \le \int \lvert H \rvert \, d(A^+ + A^-)$ and $A^+ + A^- = V$. For part 2, the measures $dA^\pm$ have no atoms, so $\int_0^s H \, dA^\pm \to \int_0^t H \, dA^\pm$ as $s \to t$ by dominated convergence. Along a partition of $[0, t]$, part 1 on each piece gives $\sum_k \lvert (H \cdot A)_{t_k} - (H \cdot A)_{t_{k-1}} \rvert \le \sum_k \int_{t_{k-1}}^{t_k} \lvert H_s \rvert \, dV_s = \int_0^t \lvert H_s \rvert \, dV_s$. For part 3, the sum along $\pi$ is $\int_0^t H^\pi \, dA$ for the step function $H^\pi_s = H_{t_{k-1}}$ on $(t_{k-1}, t_k]$. The path of $H$ is uniformly continuous on $[0, t]$, so $\sup_s \lvert H^\pi_s - H_s \rvert \to 0$ as $\lvert \pi \rvert \to 0$, and part 1 gives $\lvert \int_0^t (H^\pi - H) \, dA \rvert \le V_t \sup_s \lvert H^\pi_s - H_s \rvert \to 0$.
+Fix $\omega$. Part 1 holds because $\lvert \int H \, dA^+ - \int H \, dA^- \rvert \le \int \lvert H \rvert \, d(A^+ + A^-)$ and $A^+ + A^- = V$. For part 2, the measures $dA^\pm$ have no atoms, so $\int_0^s H \, dA^\pm \to \int_0^t H \, dA^\pm$ as $s \to t$ by dominated convergence. Along a partition of $[0, t]$, part 1 on each piece gives $\sum_k \lvert (H \cdot A)_{t_k} - (H \cdot A)_{t_{k-1}} \rvert \le \sum_k \int_{t_{k-1}}^{t_k} \lvert H_s \rvert \, dV_s = \int_0^t \lvert H_s \rvert \, dV_s$. For part 3, the sum along $\pi$ with the points $\xi_k$ is $\int_0^t H^\pi \, dA$ for the step function $H^\pi_s = H_{\xi_k}$ on $(t_{k-1}, t_k]$. The path of $H$ is uniformly continuous on $[0, t]$, so $\sup_s \lvert H^\pi_s - H_s \rvert \to 0$ as $\lvert \pi \rvert \to 0$, whatever the points $\xi_k$, and part 1 gives $\lvert \int_0^t (H^\pi - H) \, dA \rvert \le V_t \sup_s \lvert H^\pi_s - H_s \rvert \to 0$.
 :::
 
 Is $H \cdot A$ adapted? The answer needs more than adaptedness of $H$, because $(H \cdot A)_t$ depends on all the values $H_s$ with $s \le t$ at once.

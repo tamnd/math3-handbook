@@ -3,7 +3,8 @@
 
 The jump times are partial sums of exponential gaps of mean 1/2 from the generator with seed 6. The program checks
 that there are between 2 and 5 jumps in [0, 1], at least 0.08 apart, so that each one can be seen, and that the path
-stays above -1.2.
+stays above -1.2. The time axis is drawn at the height -1.3, below the curves, so that the first step N_t = 0 of the
+staircase can be seen.
 """
 
 import numpy as np
@@ -31,8 +32,8 @@ ALT = ("Three graphs over the time from 0 to 1. A solid saw-tooth path starts at
 
 @figure("p6-qvs-poisson", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def poisson(c):
-    c.axes(0, 1.06, -1.2, TOP, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1, 2, 3], over=0.05, zero="",
-           halo=True)
+    c.axes(0, 1.06, -1.3, TOP, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 0, 1, 2, 3], over=0.05, zero="",
+           halo=True, origin=(0.0, -1.3))
     c.path([(0, 0), (1, 2)], color="series3", width=0.8, dash="dotted")
     for a, b, k in PIECES:
         c.path([(a, k), (b, k)], color="series2", width=0.8, dash="dashed")

@@ -65,7 +65,7 @@ Let $X_t = B_t^2 + t$.
 :::
 
 ::: exercise exr:qvs-kw-holder {level=3}
-Let $p, q > 1$ with $\frac1p + \frac1q = 1$. Under the assumptions of @thm:qvs-kunita-watanabe show that
+Let $p, q > 1$ with $\frac1p + \frac1q = 1$, and let $H$ and $K$ be measurable processes (jointly measurable in $(s, \omega)$, for example progressive). Under the other assumptions of @thm:qvs-kunita-watanabe show that
 $$ \mathbb{E} \int_0^\infty \lvert H_s K_s \rvert \, \lvert d\langle M, N \rangle_s \rvert \le \Big\lVert \Big( \int_0^\infty H_s^2 \, d\langle M \rangle_s \Big)^{1/2} \Big\rVert_p \, \Big\lVert \Big( \int_0^\infty K_s^2 \, d\langle N \rangle_s \Big)^{1/2} \Big\rVert_q . $$
 Deduce that the variation of $\langle M, N \rangle$ on $[0, \infty)$ has a mean at most $\lVert M \rVert_{\mathbb{H}^2} \lVert N \rVert_{\mathbb{H}^2}$ for $M, N \in \mathbb{H}^2$.
 :::

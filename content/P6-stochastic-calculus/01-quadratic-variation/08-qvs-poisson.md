@@ -2,7 +2,7 @@
 title: A process with jumps
 ---
 
-All processes so far had continuous paths. This section looks at one process with jumps, to see which parts of the theory need continuity. In this section only, $N$ is a [[poisson-process|Poisson process]] of rate $\lambda$ (@def:mkv-poisson-process), and $\mathcal{F}_t = \sigma(N_s : s \le t)$. By @thm:mkv-poisson-increments, $N_t - N_s$ is independent of $\mathcal{F}_s$ for $s < t$, with the Poisson law of mean $\lambda (t - s)$, whose variance is also $\lambda (t - s)$. The compensated process is $M_t = N_t - \lambda t$.
+All processes so far had continuous paths. This section looks at one process with jumps, to see which parts of the theory need continuity. In this section only, $N$ is a [[poisson-process|Poisson process]] of rate $\lambda$ (@def:mkv-poisson-process), and $\mathcal{F}_t = \sigma(N_s : s \le t)$. Let $s < t$. By items 2 and 3 of @def:mkv-poisson-process, $N_t - N_s$ is independent of $(N_{s_1}, \ldots, N_{s_k})$ for all $s_1 < \cdots < s_k \le s$, so it is independent of $\mathcal{F}_s$ by @thm:salg-pi-lambda. It has the Poisson law of mean $\lambda (t - s)$, whose variance is also $\lambda (t - s)$. The compensated process is $M_t = N_t - \lambda t$.
 
 ::: proposition prop:qvs-poisson-brackets (The two brackets of the compensated Poisson process)
 1. $M$ is a martingale, and so is $M_t^2 - \lambda t$.
