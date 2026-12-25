@@ -2,7 +2,7 @@
 title: SLH-DSA
 ---
 
-Chapter 8 built signatures from a hash function only: Lamport's scheme for one message (@def:dsig-lamport), Winternitz chains that make it shorter (@alg:dsig-winternitz), and a Merkle tree of one-time keys for many messages (@thm:dsig-merkle-many). The tree has one weak point. The signer must keep a counter and never use a key twice. FIPS 205 removes the counter [@fips205]. Its scheme picks the key from the hash of the message, among so many keys that a repeat is rare, and it puts at the bottom a scheme that survives a few repeats. NIST states that its security "relies on the presumed difficulty of finding preimages for hash functions as well as several related properties of the same hash functions". A quantum computer gives no attack on these beyond the generic search of @sec:pqcs-opening.
+Chapter 8 built signatures from a hash function only: Lamport's scheme for one message (@def:dsig-lamport), Winternitz chains that make it shorter (@alg:dsig-winternitz), and a Merkle tree of one-time keys for many messages (@thm:dsig-merkle-many). The tree has one weak point. The signer must keep a counter and never use a key twice. FIPS 205 removes the counter [@fips205]. Its scheme picks the key from the hash of the message, among so many keys that a repeat is rare, and it puts at the bottom a scheme that survives a few repeats. NIST states that its security "relies on the presumed difficulty of finding preimages for hash functions as well as several related properties of the same hash functions". The generic quantum search of @sec:pqcs-opening applies to these problems, as to every search.
 
 ## Chains and trees
 
