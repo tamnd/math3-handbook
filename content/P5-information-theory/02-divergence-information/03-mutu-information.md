@@ -69,7 +69,7 @@ For $i = 1$ there is no condition $X^{i-1}$.
 :::
 
 ::: proof
-The second formula with a constant $Z$ is the first one. By @thm:entr-chain-rule, used under each condition $Z = z$ and under each condition $(Y, Z) = (y, z)$ of positive probability,
+The second formula with a constant $Z$ is the first one. Use part 3 of @thm:entr-chain-rule with the condition $Z$ and with the condition $(Y, Z)$:
 $$ H(X^n \mid Z) = \sum_{i=1}^n H(X_i \mid X^{i-1}, Z) , \qquad H(X^n \mid Y, Z) = \sum_{i=1}^n H(X_i \mid X^{i-1}, Y, Z) . $$
 All these numbers are finite. By @eq:mutu-conditional-forms the difference of the left sides is $I(X^n; Y \mid Z)$. The difference of the terms with the index $i$ is $I(X_i; Y \mid X^{i-1}, Z)$.
 :::
