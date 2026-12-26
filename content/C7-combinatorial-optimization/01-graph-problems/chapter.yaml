@@ -1,0 +1,5 @@
+title: Graph problems and what a good algorithm is
+budget: 33
+concepts: [combinatorial-optimization-problem, strongly-polynomial-algorithm, good-characterization, relaxation-of-a-problem, metric-closure-of-a-graph, fully-polynomial-time-approximation-scheme]
+figures: [c7-gopt-opening, c7-gopt-five-answers, c7-gopt-growth, c7-gopt-squaring, c7-gopt-certificates, c7-gopt-self-reduction, c7-gopt-cover, c7-gopt-closure, c7-gopt-knapsack]
+sources: [kortevygen2018, schrijver2003, grotschellovaszschrijver1988, karp1972, garey1979, edmonds1965, edmonds1965b, cobham1965, schrijver2005, farkas1902, bareiss1968, bellman1962, held1962, ibarrakim1975, mathlib2026]
