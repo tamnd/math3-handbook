@@ -1,0 +1,12 @@
+# The labels of figs/F9/f9-dsdt-map.py in Vietnamese.
+'measurable': 'đo được'
+'property of Baire': 'tính chất Baire'
+'perfect set property': 'tập hoàn hảo'
+'determined': 'tính xác định'
+'Borel': 'Borel'
+'projective': 'xạ ảnh'
+'ZFC': 'ZFC'
+'MC': 'MC'
+'WC': 'WC'
+alt:
+  f9-dsdt-map: "Một bảng có sáu hàng và bốn cột. Các cột là: đo được, tính chất Baire, tính chất tập hoàn hảo và tính xác định. Hàng Borel có ZFC bốn lần. Hàng Sigma một 1 có ZFC ba lần rồi đến MC. Hàng Pi một 1 có ZFC, ZFC, MC, MC. Hàng Sigma một 2 có MC ba lần rồi đến WC. Hàng xạ ảnh và hàng L của R có WC bốn lần. Các ô đậm dần từ ZFC đến MC rồi đến WC."

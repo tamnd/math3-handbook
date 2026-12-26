@@ -2560,6 +2560,8 @@ symbols:
         meaning: 'the group of the global sections of a sheaf on a space X'
       - scope: G12/09-weyl-formulas
         meaning: 'the functions on G in the theorem of Borel and Weil, with f(gt) = e^{-\lambda}(t)f(g) and Zf = 0 for the root vectors Z of the negative roots, as \Gamma(\lambda)'
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the upper incomplete gamma function, the integral of e^{-t} t^{a-1} over (x, \infty), as \Gamma(a, x)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -5296,6 +5298,8 @@ symbols:
         meaning: the function \sqrt{2 t \log \log t}, as \psi(t)
       - scope: P4/13-donsker
         meaning: 'the scale of the law of the iterated logarithm, as \psi(n)'
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the digamma function, the quotient \Gamma''(z)/\Gamma(z)'
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -5849,6 +5853,8 @@ symbols:
         meaning: 'the correlation of a sequence at the distance n, as \gamma(n)'
       - scope: D7/03-bipartite-turan
         meaning: 'the direction (1, z, ..., z^{k-1}) in F_p^k, as \gamma(z)'
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the lower incomplete gamma function, the integral of e^{-t} t^{a-1} over (0, x), as \gamma(a, x)'
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -6833,6 +6839,8 @@ symbols:
         meaning: 'the number of the last step at which a walk of n steps meets or crosses 0, as L_n'
       - scope: P6/03-ito-formula
         meaning: 'the product Landau kernel L_n(z) = Q_n(z_1) ... Q_n(z_m) on \mathbb{R}^m'
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the quotient of Gauss, n^x n! divided by x(x + 1)...(x + n)'
   - latex: '\ell_n(.)'
     meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
     concept: log-likelihood
@@ -9537,6 +9545,8 @@ symbols:
         meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
       - scope: T3/04-characters-l-functions
         meaning: the correction term with index k in the Euler-Maclaurin formula for the Hurwitz zeta function, as T_k(s, x)
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the sum of j^{-k} over the integers j >= c, as T_k(c)'
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -13510,6 +13520,9 @@ symbols:
   - latex: 'S_d'
     meaning: the vector space of the forms of degree d in the ring S = k[x_0, ..., x_n]
     volume: G7
+    local:
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the simplex of all x in \mathbb{R}^d with positive coordinates and with the sum below 1'
   - latex: 'V_{\mathrm{aff}}(.)'
     meaning: the zero set in affine (n+1)-space of a homogeneous ideal J, as V_aff(J)
     concept: affine-cone
@@ -16910,6 +16923,10 @@ symbols:
   - latex: '(.)_{.}'
     meaning: 'the real number i in the sequence of reals that one real a codes, as (a)_i'
     volume: F9
+    local:
+      - scope: N23
+        meaning: 'the Pochhammer symbol a(a + 1)...(a + n - 1), as (a)_n'
+        concept: pochhammer-symbol
   # F9 Forcing, Chapter 12
   - latex: '\mathcal{U}'
     meaning: a universe of types, whose members are the index types of trees
@@ -16966,6 +16983,21 @@ symbols:
   - latex: '\mathsf{Bij}'
     meaning: 'the category of the finite sets and the bijections'
     volume: F14
+  - latex: '\operatorname{erfc}'
+    meaning: 'the complementary error function, 1 minus the error function'
+    concept: error-function
+    volume: N23
+  - latex: '\operatorname{Log} \Gamma'
+    meaning: 'the holomorphic logarithm of the gamma function on the slit plane that is real on the positive axis'
+    volume: N23
+  - latex: 'H_{r,\delta}'
+    meaning: 'the Hankel contour with the circle of radius r and two rays at the angle \delta to the negative axis'
+    concept: hankel-contour
+    volume: N23
+  - latex: 'B_p^d'
+    meaning: 'the set of all x in \mathbb{R}^d for which the sum of |x_i|^p is at most 1'
+    concept: dirichlet-simplex-integral
+    volume: N23
   # C9 Cryptography, Chapter 4
   - latex: '\mathrm{Mac}_k(.)'
     meaning: 'the tag of the message m under the key k'
