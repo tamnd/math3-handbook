@@ -18,13 +18,13 @@ $$ \mathcal{B}(b, L) \to [\mathcal{D}, \mathcal{V}] \bigl( \phi, \mathcal{B}(b, 
 The object $L$ with $\gamma$ is a **weighted limit** of $G$ with the *weight* $\phi$, written $\{\phi, G\}$, if @eq:enrc-weighted is an isomorphism of $\mathcal{V}$ for each $b$.
 :::
 
-This family is a transformation of shape $X = \mathcal{B}(b, L)$: in @eq:enrc-equivariant-shape the two sides are $G_{i, j} \cdot \gamma_i \cdot 1_X$ after $\sigma_{X, \mathcal{D}(i, j) \otimes \phi(i)}$ and after $(1 \otimes \sigma_{X, \phi(i)}) \circ (\sigma_{X, \mathcal{D}(i, j)} \otimes 1)$, and these agree by the first hexagon. By @cor:yon-iso, applied to the points of @eq:enrc-weighted, two weighted limits are isomorphic in $\mathcal{B}_0$.
+This family is a transformation of shape $X = \mathcal{B}(b, L)$: in @eq:enrc-equivariant-shape, with $\phi$ in place of $\mathcal{A}(a, -)$, the two sides are $G_{i, j} \cdot \gamma_i \cdot 1_X$ after $\sigma_{X, \mathcal{D}(i, j) \otimes \phi(i)}$ and after $(1 \otimes \sigma_{X, \phi(i)}) \circ (\sigma_{X, \mathcal{D}(i, j)} \otimes 1)$, and these agree by the first hexagon. By @cor:yon-iso, applied to the points of @eq:enrc-weighted, two weighted limits are isomorphic in $\mathcal{B}_0$.
 
 If $\mathcal{D}$ has one object $\ast$ with $\mathcal{D}(\ast, \ast) = I$, then $\phi$ is an object $X$, $G$ is an object $b$, and $\{\phi, G\} = X \pitchfork b$. So cotensors are weighted limits.
 
 ## Conical limits
 
-An ordinary diagram gives another special case. Let $J$ be a small category, $G \colon J \to \mathcal{B}_0$ a functor and $\pi_i \colon I \to \mathcal{B}(L, G(i))$ a cone in $\mathcal{B}_0$. We call $L$ a *conical limit* of $G$ if for each $b$ the morphism with the components $\pi_i \cdot 1$,
+An ordinary diagram has a limit with the constant weight $I$ if $\mathcal{V}$ has small coproducts [@kelly1982, Section 3.8]. We define this limit directly. Let $J$ be a small category, $G \colon J \to \mathcal{B}_0$ a functor and $\pi_i \colon I \to \mathcal{B}(L, G(i))$ a cone in $\mathcal{B}_0$. We call $L$ a *conical limit* of $G$ if for each $b$ the morphism with the components $\pi_i \cdot 1$,
 $$ \mathcal{B}(b, L) \to \lim_{i \in J} \mathcal{B}(b, G(i)) , $$ {#eq:enrc-conical}
 is an isomorphism of $\mathcal{V}$. Conical products and conical equalizers are defined in this way. The points of @eq:enrc-conical give the usual universal property, so a conical limit is a limit in $\mathcal{B}_0$. But we ask for more. For distances the points say when a distance is $0$, and the isomorphism says $d(b, L) = \sup_i d(b, G(i))$ for all $b$.
 
@@ -54,7 +54,7 @@ Let $\phi \colon D \to [0, \infty]$ and $G \colon D \to X$ be non-expanding, wit
 $$ d(x, L) = \sup_i \bigl( d(x, G(i)) - \phi(i) \bigr)^+ \quad \text{for all } x \in X . $$ {#eq:enrc-weighted-metric}
 Think of $\phi(i)$ as an allowance, the part of the trip to $G(i)$ that costs nothing. For $\phi = 0$ we have the conical limit: the distance to $L$ is the largest of the distances to the points $G(i)$.
 
-On the one-way line let $\phi$ be finite. The right side is $(\sup_i (G(i) - \phi(i)) - x)^+$, so $\{\phi, G\} = \sup_i (G(i) - \phi(i))$ if this is finite. Let $D$ have three points with all distances $\infty$, and let $G$ have the heights $2$, $5$, $3$. The conical limit is the largest height $5$. With the weights $1$, $4$, $0$ the limit is $\max(1, 1, 3) = 3$ (@fig:enrc-weights).
+On the one-way line let $\phi$ be finite and $D$ not empty. The right side is $(\sup_i (G(i) - \phi(i)) - x)^+$, so $\{\phi, G\} = \sup_i (G(i) - \phi(i))$ if this is finite. Let $D$ have three points, with the distance $\infty$ between different ones, and let $G$ have the heights $2$, $5$, $3$. The conical limit is the largest height $5$. With the weights $1$, $4$, $0$ the limit is $\max(1, 1, 3) = 3$ (@fig:enrc-weights).
 :::
 
 ::: figure fig:enrc-weights {fig=f14-enrc-weights width=0.95}

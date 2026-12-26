@@ -28,7 +28,7 @@ These are the laws of a category. From @eq:enrc-dot-laws we get back @eq:enrc-ax
 1. $\mathcal{V} = \mathsf{Set}$ with $\times$: a $\mathcal{V}$-category is a category (@def:cat-category) with a set of morphisms between any two objects.
 2. $\mathcal{V} = \mathsf{Ab}$ with $\otimes$: a preadditive category (@def:abc-preadditive).
 3. $\mathcal{V} = \mathsf{Vect}_K$: a $K$-linear category, as in @def:mnct-linear without the product.
-4. $\mathcal{V}$ is the order $0 \le 1$ of truth values, with $\otimes$ the word "and", and $I = 1$. Write $a \le b$ if $\mathcal{A}(a, b) = 1$. The unit says $a \le a$. The composition says that $b \le c$ and $a \le b$ give $a \le c$. So a $\mathcal{V}$-category is a preorder (@def:cat-preorder).
+4. $\mathcal{V}$ is the order $0 \le 1$ of truth values, with $\otimes$ the word "and", and $I = 1$. Write $a \le b$ if $\mathcal{A}(a, b) = 1$. The unit says $a \le a$. The composition says that $b \le c$ and $a \le b$ give $a \le c$. So a small $\mathcal{V}$-category is a preorder (@def:cat-preorder).
 5. $\mathcal{A}$ has one object $\ast$. Then $A = \mathcal{A}(\ast, \ast)$ with $M \colon A \otimes A \to A$ and $j \colon I \to A$ is a monoid object (@def:mcc-monoid-object), and @eq:enrc-axioms are its axioms. For $\mathcal{V} = \mathsf{Vect}_K$ this is an algebra $A$, seen as the $K$-linear category $\mathsf{B}A$ with one object.
 :::
 
@@ -51,7 +51,7 @@ for all objects $a$ and $b$.
 For $\mathcal{V} = \mathsf{Set}$ this is the square $\theta_b \circ F(f) = G(f) \circ \theta_a$ for each $f$. None of the three definitions needs a braiding, since no two hom objects change places.
 
 ::: proposition prop:enrc-two-category (The 2-category of enriched categories)
-Let $\mathcal{V}$ be a monoidal category. The $\mathcal{V}$-functors $\mathcal{A} \to \mathcal{B}$ and the $\mathcal{V}$-natural transformations form a category, with $(\kappa \circ \theta)_a = \kappa_a \cdot \theta_a$ and the identities $j_{F(a)}$. $\mathcal{V}$-functors compose. For $\theta \colon F \Rightarrow G$ from $\mathcal{A}$ to $\mathcal{B}$ and $\theta' \colon F' \Rightarrow G'$ from $\mathcal{B}$ to $\mathcal{C}$, the horizontal composite $(\theta' * \theta)_a = \theta'_{G(a)} \cdot F'(\theta_a)$ is $\mathcal{V}$-natural from $F' \circ F$ to $G' \circ G$, and $(\kappa' \circ \theta') * (\kappa \circ \theta) = (\kappa' * \kappa) \circ (\theta' * \theta)$. So $\mathcal{V}$-categories, $\mathcal{V}$-functors and $\mathcal{V}$-natural transformations form a 2-category, as in @sec:fnt-functor-categories.
+Let $\mathcal{V}$ be a locally small monoidal category. For small $\mathcal{A}$ the $\mathcal{V}$-functors $\mathcal{A} \to \mathcal{B}$ and the $\mathcal{V}$-natural transformations form a category, with $(\kappa \circ \theta)_a = \kappa_a \cdot \theta_a$ and the identities $j_{F(a)}$. $\mathcal{V}$-functors compose. For $\theta \colon F \Rightarrow G$ from $\mathcal{A}$ to $\mathcal{B}$ and $\theta' \colon F' \Rightarrow G'$ from $\mathcal{B}$ to $\mathcal{C}$, the horizontal composite $(\theta' * \theta)_a = \theta'_{G(a)} \cdot F'(\theta_a)$ is $\mathcal{V}$-natural from $F' \circ F$ to $G' \circ G$, and $(\kappa' \circ \theta') * (\kappa \circ \theta) = (\kappa' * \kappa) \circ (\theta' * \theta)$. So small $\mathcal{V}$-categories, $\mathcal{V}$-functors and $\mathcal{V}$-natural transformations form a 2-category, as in @sec:fnt-functor-categories.
 :::
 
 ::: proof
@@ -61,7 +61,7 @@ so $\kappa \circ \theta$ is $\mathcal{V}$-natural. It is associative with the un
 
 We compose @eq:enrc-natural for $\theta'$ with $f = \theta_a$ and get a second form of the horizontal composite,
 $$ \theta'_{G(a)} \cdot F'(\theta_a) = G'(\theta_a) \cdot \theta'_{F(a)} . $$ {#eq:enrc-horizontal}
-The family $\theta'_{G(a)}$ is $\mathcal{V}$-natural by @eq:enrc-natural for $\theta'$ composed with $G_{a, b}$, and the family $F'(\theta_a)$ by $F'$ applied to @eq:enrc-natural. So $\theta' * \theta$ is a composite of two $\mathcal{V}$-natural transformations. The left side of the last rule at $a$ is $\kappa'_{H(a)} \cdot \theta'_{H(a)} \cdot F'(\kappa_a) \cdot F'(\theta_a)$. By @eq:enrc-horizontal the two middle factors are $G'(\kappa_a) \cdot \theta'_{G(a)}$, and this gives the right side. Both ways to compose three horizontally give $\theta''_{G'G(a)} \cdot F''(\theta'_{G(a)}) \cdot F''F'(\theta_a)$.
+The family $\theta'_{G(a)}$ is $\mathcal{V}$-natural by @eq:enrc-natural for $\theta'$ composed with $G_{a, b}$, and the family $F'(\theta_a)$ by $F'$ applied to @eq:enrc-natural. So $\theta' * \theta$ is a composite of two $\mathcal{V}$-natural transformations. The left side of the last rule at $a$ is $\kappa'_{H(a)} \cdot \theta'_{H(a)} \cdot F'(\kappa_a) \cdot F'(\theta_a)$. By @eq:enrc-horizontal the two middle factors are $G'(\kappa_a) \cdot \theta'_{G(a)}$, and this gives the right side. Identities compose to an identity, because $F'(j_{F(a)}) = j_{F'F(a)}$, and the identities of the identity functors change nothing. Both ways to compose three horizontally give $\theta''_{G'G(a)} \cdot F''(\theta'_{G(a)}) \cdot F''F'(\theta_a)$.
 :::
 
 ## Opposites and products
@@ -83,12 +83,12 @@ The second hexagon, the first hexagon for $X$, $Z$, $Y$ and the naturality of $\
 $$ (1 \otimes \sigma_{X, Y}) \circ (\sigma_{X, Z} \otimes 1) \circ (1 \otimes \sigma_{Y, Z}) = \sigma_{X, Z \otimes Y} \circ (1 \otimes \sigma_{Y, Z}) = (\sigma_{Y, Z} \otimes 1) \circ \sigma_{X, Y \otimes Z} . $$
 The first term is $(1 \otimes \sigma_{X, Y}) \circ \sigma_{X \otimes Y, Z}$, so the two composites agree. The units hold because $\sigma_{X, I}$ and $\sigma_{I, X}$ are identities.
 
-*Part 2.* Take three hom objects $A_i$ of $\mathcal{A}$ and three $B_i$ of $\mathcal{B}$. Both triple composites go from $A_3 B_3 A_2 B_2 A_1 B_1$ to $A_3 A_2 A_1 B_3 B_2 B_1$ and then compose in $\mathcal{A}$ and in $\mathcal{B}$. By the hexagons and naturality, one moves $A_2$ past $B_3$, then $A_1$ past $B_2$, then $A_1$ past $B_3$. The other starts with $A_1$ past $B_2$ and then $A_2$ past $B_3$. These two moves act on different factors, so their order does not matter.
+*Part 2.* Take three hom objects $A_i$ of $\mathcal{A}$ and three $B_i$ of $\mathcal{B}$. Both triple composites go from $A_3 B_3 A_2 B_2 A_1 B_1$ to $A_3 A_2 A_1 B_3 B_2 B_1$ and then compose in $\mathcal{A}$ and in $\mathcal{B}$. By the hexagons and naturality, one moves $A_2$ past $B_3$, then $A_1$ past $B_2$, then $A_1$ past $B_3$. The other starts with $A_1$ past $B_2$ and then $A_2$ past $B_3$. These two moves act on different factors, so their order does not matter. The units hold as in part 1.
 
 *Part 3.* The composition of $(\mathcal{A}^{\mathrm{op}})^{\mathrm{op}}$ is $M \circ \sigma \circ \sigma = M$. For $\sigma \colon \mathcal{A} \otimes \mathcal{B} \to \mathcal{B} \otimes \mathcal{A}$, both sides of the condition on a composite are $M \otimes M$ after a morphism $A_2 B_2 A_1 B_1 \to B_2 B_1 A_2 A_1$ made of $\sigma$. By the hexagons each of these exchanges $A_2$ with $B_2$, $A_1$ with $B_1$ and $A_2$ with $B_1$ once. One of them starts with two more moves, $B_2$ past $A_1$ and back, and these cancel by symmetry.
 :::
 
-If the braiding is not a symmetry, the inverse braiding gives a second opposite category, and only one after the other leads back to $\mathcal{A}$.
+If the braiding is not a symmetry, the inverse braiding gives a second opposite category, and in general only the one after the other leads back to $\mathcal{A}$.
 
 ::: check chk:enrc-categories
 1. Let $A$ and $B$ be algebras over $K$. What is a $\mathsf{Vect}_K$-functor $\mathsf{B}A \to \mathsf{B}B$, and what is a transformation between two of them?

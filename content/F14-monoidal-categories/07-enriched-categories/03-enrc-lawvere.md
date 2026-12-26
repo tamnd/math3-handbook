@@ -42,7 +42,7 @@ Left: the six one-way streets with their times in minutes. The two dashed street
 :::
 
 ::: example ex:enrc-numbers (Numbers with a direction)
-On $\mathbb{R}$ put $d(x, y) = (y - x)^+$. To go up costs the height, and to go down is free. The triangle inequality holds because $z - x = (y - x) + (z - y)$. We call this space the *one-way line*. In the same way $[0, \infty]$ becomes a Lawvere metric space with $d(u, v) = [u, v]$, and @thm:enrc-self will explain this.
+On $\mathbb{R}$ put $d(x, y) = (y - x)^+$. To go up costs the height, and to go down is free. The triangle inequality holds because $z - x = (y - x) + (z - y)$ and $(u + v)^+ \le u^+ + v^+$. We call this space the *one-way line*. In the same way $[0, \infty]$ becomes a Lawvere metric space with $d(u, v) = [u, v]$, and @thm:enrc-self will explain this.
 :::
 
 ## The maximum in place of the sum

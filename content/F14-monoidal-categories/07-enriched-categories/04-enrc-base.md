@@ -15,7 +15,7 @@ Change of base. The functor $F$ carries the composition of $\mathcal{A}$ in the 
 :::
 
 ::: theorem thm:enrc-change (Change of base)
-Let $(F, \varphi, \varphi_0) \colon \mathcal{V} \to \mathcal{W}$ be a lax monoidal functor between monoidal categories. Then $F_* \mathcal{A}$ is a $\mathcal{W}$-category for each $\mathcal{V}$-category $\mathcal{A}$. A $\mathcal{V}$-functor $H$ gives the $\mathcal{W}$-functor $F_* H$ with the morphisms $F(H_{a, b})$, and a $\mathcal{V}$-natural transformation $\theta$ gives the $\mathcal{W}$-natural transformation with the components $F(\theta_a) \circ \varphi_0$. All composites and identities of @prop:enrc-two-category are kept, so $F_*$ is a 2-functor from $\mathcal{V}$-categories to $\mathcal{W}$-categories.
+Let $(F, \varphi, \varphi_0) \colon \mathcal{V} \to \mathcal{W}$ be a lax monoidal functor between monoidal categories. Then $F_* \mathcal{A}$ is a $\mathcal{W}$-category for each $\mathcal{V}$-category $\mathcal{A}$. A $\mathcal{V}$-functor $H$ gives the $\mathcal{W}$-functor $F_* H$ with the morphisms $F(H_{a, b})$, and a $\mathcal{V}$-natural transformation $\theta$ gives the $\mathcal{W}$-natural transformation with the components $F(\theta_a) \circ \varphi_0$. All composites and identities of @prop:enrc-two-category are kept, so for locally small $\mathcal{V}$ and $\mathcal{W}$, $F_*$ is a 2-functor from small $\mathcal{V}$-categories to small $\mathcal{W}$-categories.
 :::
 
 ::: proof
@@ -41,7 +41,7 @@ No braiding occurs in the proof, and $\varphi$ need not be invertible. For lax m
 Let $\mathcal{V}$ be locally small. The *underlying category* $\mathcal{A}_0$ of a $\mathcal{V}$-category $\mathcal{A}$ is its change of enrichment along the lax monoidal functor $\operatorname{Hom}(I, -) \colon \mathcal{V} \to \mathsf{Set}$ of @prop:mnct-points. So $\mathcal{A}_0(a, b)$ is the set of morphisms $I \to \mathcal{A}(a, b)$, with the composition $f \cdot g$ and the identities $j_a$.
 :::
 
-By @thm:enrc-change a $\mathcal{V}$-functor $F$ has an underlying functor $F_0$. A $\mathcal{V}$-natural transformation is a natural transformation $F_0 \Rightarrow G_0$ with more conditions, because @eq:enrc-natural speaks of all of $\mathcal{A}(a, b)$.
+By @thm:enrc-change a $\mathcal{V}$-functor $F$ has an underlying functor $F_0$. A $\mathcal{V}$-natural transformation is a natural transformation $F_0 \Rightarrow G_0$, in general with more conditions, because @eq:enrc-natural speaks of all of $\mathcal{A}(a, b)$ and not only of its points. In @exr:enrc-graded the points are only the elements of degree $1$.
 
 For $\mathcal{V} = \mathsf{Vect}_K$ a linear map $K \to \mathcal{A}(a, b)$ is a vector. So $\mathcal{A}_0$ has all vectors as morphisms, but not their sums and scalar multiples. How much is lost?
 
@@ -54,8 +54,6 @@ Since $s$ is a ring homomorphism, $\bullet$ makes each hom set a vector space. C
 
 For the example take $K = \mathbb{Q}(\sqrt 2)$ with $s(\sqrt 2) = - \sqrt 2$, the algebra $A = K[x] / (x^2 - \sqrt 2)$ and $\mathcal{A} = \mathsf{B}A$. In $A^s$ we have $x^2 = \sqrt 2 = (- \sqrt 2) \bullet 1$. An isomorphism $\mathcal{A} \to \mathcal{A}^s$ is an isomorphism of algebras $A \to A^s$. It would send $x$ to an element $y$ with $y^2 = \sqrt 2 \bullet 1 = - \sqrt 2$, computed in $A$. Write $y = p + q x$ with $p, q \in K$. Then $y^2 = p^2 + \sqrt 2 \, q^2 + 2 p q x$, so $p q = 0$. If $p = 0$, then $q^2 = -1$. If $q = 0$, then $p^2 = - \sqrt 2$. Both are impossible, because $K$ lies in $\mathbb{R}$.
 :::
-
-For a metric space almost all is lost: only the points remain.
 
 ::: check chk:enrc-base
 1. Is $u \mapsto \min(u, 1)$ a lax monoidal functor from $[0, \infty]$ to itself? Which distance does it make from $d$?

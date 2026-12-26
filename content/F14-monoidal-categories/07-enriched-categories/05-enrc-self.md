@@ -46,7 +46,7 @@ In terms of morphisms, $Y \to \mathcal{B}(c, X \pitchfork b)$ is the same as $Y 
 
 ::: example ex:enrc-cotensors (Cotensors)
 1. *Sets and spaces.* For $\mathcal{V} = \mathsf{Set}$ and $\mathcal{B} = \mathsf{Vect}_K$ we have $S \pitchfork V = V^S$ and $S \odot V = \bigoplus_{s \in S} V$. For $\mathsf{Vect}_K$ over itself, $U \pitchfork V = [U, V]$ and $U \odot V = U \otimes V$.
-2. *The base.* In the same way $X \pitchfork Y = [X, Y]$ and $X \odot Y = X \otimes Y$ in each $\mathcal{V}$: morphisms $U \to [c, [X, Y]]$ are morphisms $U \otimes c \otimes X \to Y$, and by the symmetry these are the morphisms $U \to [X, [c, Y]]$.
+2. *The base.* In the same way $X \pitchfork Y = [X, Y]$ and $X \odot Y = X \otimes Y$ in each $\mathcal{V}$, with $\varepsilon^\flat = \operatorname{ev} \circ \sigma$ and $\eta^\flat = 1$. For the tensor, the morphisms from $U$ to both sides are the morphisms $U \otimes X \otimes Y \to c$. For the cotensor they are the morphisms $U \otimes c \otimes X \to Y$ and $U \otimes X \otimes c \to Y$, and the symmetry matches them.
 3. *The one-way line.* On $\mathbb{R}$ with $d(x, y) = (y - x)^+$ let $0 \le r < \infty$. Then $r \pitchfork b = b - r$, since $((b - x)^+ - r)^+ = (b - r - x)^+$ is the distance from $x$ to $b - r$. In the same way $r \odot b = b + r$. For $r = \infty$ a cotensor would have distance $0$ from each $x$, and there is no such real number.
 :::
 
@@ -79,7 +79,7 @@ where the last step is the second hexagon. So $\kappa_a \cdot \theta_a$ is a tra
 
 The products run over the objects and the pairs of objects, so we need $\mathcal{A}$ small. Chapter 8 writes this object as an end $\int_a \mathcal{B}(F(a), G(a))$. For Lawvere metric spaces the equalizer is no condition, and the distance of two non-expanding maps $h, k \colon X \to Y$ is
 $$ [X, Y](h, k) = \sup_{x \in X} d(h(x), k(x)) . $$ {#eq:enrc-sup}
-For real functions this is the uniform distance of N3 (@thm:ms-uniform-distance).
+For bounded real functions this is the uniform distance of N3 (@thm:ms-uniform-distance).
 
 ::: check chk:enrc-self
 1. Find the space $[X, Y]$ for $X = \{\ast\}$ and any Lawvere metric space $Y$.

@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A category enriched over a monoidal category $\mathcal{V}$ has hom objects in $\mathcal{V}$ (@def:enrc-category). With functors and transformations these form a 2-category (@prop:enrc-two-category). Opposites and products need a braiding (@prop:enrc-opposite).
+- A category enriched over a monoidal category $\mathcal{V}$ has hom objects in $\mathcal{V}$ (@def:enrc-category). With functors and transformations the small ones form a 2-category (@prop:enrc-two-category). Opposites and products need a braiding (@prop:enrc-opposite).
 - Over $[0, \infty]$ with the sum the small enriched categories are the Lawvere metric spaces, and the enriched functors are the non-expanding maps (@prop:enrc-metric).
 - A lax monoidal functor changes the base, and no braiding is needed (@thm:enrc-change).
 - A closed monoidal category is enriched in itself (@thm:enrc-self). With symmetry and small limits, the transformations between two functors on a small category form an object of $\mathcal{V}$ (@prop:enrc-functor-category).
