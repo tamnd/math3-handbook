@@ -4,7 +4,7 @@ title: Karamata's method
 
 ## From a power series to sums
 
-Hardy and Littlewood proved in 1914 that the condition $n a_n \ge -C$ is enough to go back from the Abel means to convergence. Their proof used derivatives of $f$ of high order. In 1930 Jovan Karamata found a proof in two pages. Its idea is to look at one sum with terms $d_n \ge 0$ and to change the weights $x^n$ into other weights.
+Hardy and Littlewood proved in 1914 that the condition $n a_n \ge -C$ is enough to go back from the Abel means to convergence. Their proof used derivatives of $f$ of high order. In 1930 Jovan Karamata found a proof in two pages [@karamata1930]. Its idea is to look at one sum with terms $d_n \ge 0$ and to change the weights $x^n$ into other weights.
 
 ::: theorem thm:taub-karamata (Karamata's theorem for power series) {lean="none: Mathlib has no Tauberian theorem for power series with nonnegative terms"}
 Let $d_n \ge 0$ for all $n \ge 0$, let $D(x) = \sum_{n \ge 0} d_n x^n$ converge for $0 \le x < 1$, and let $(1 - x) D(x) \to A$ as $x \to 1-$. Then
