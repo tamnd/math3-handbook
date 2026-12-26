@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="163.65pt" viewBox="0 0 376 163.65">
 <!-- figure p6-ssde-flow from figs/P6/p6-ssde-flow.py, function flow; fig:ssde-flow -->
-<metadata id="m3-figure">{"name": "p6-ssde-flow", "source": "figs/P6/p6-ssde-flow.py", "function": "flow", "labels": ["fig:ssde-flow"], "sha256": "29b51ccdcf0a1a78d3c1f74dcc86c2c12460e03dcc8f38def484d24817e1df84", "alt": "Thirteen ragged curves start at the evenly spaced points from -3 to 3 at the time 0. The curves from the positive starts climb and gather in a narrow bundle near the dashed level pi, those from the negative starts gather near the dashed level minus pi, and the curve from 0 drifts away to join one bundle. The curves come close but never cross."}</metadata>
+<metadata id="m3-figure">{"name": "p6-ssde-flow", "source": "figs/P6/p6-ssde-flow.py", "function": "flow", "labels": ["fig:ssde-flow"], "sha256": "304bc0cf3def188426da494fb0efc8d1ab96923df16527dee5aab4c90fd246a1", "alt": "Thirteen ragged curves start at the evenly spaced points from -3 to 3 at the time 0. The curves from the positive starts climb and gather in a narrow bundle near the dashed level pi, those from the negative starts gather near the dashed level minus pi, and the curve from 0 rises slowly and joins the upper bundle. The curves come close but never cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

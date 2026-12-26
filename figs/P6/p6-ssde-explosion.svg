@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.54pt" height="154.83pt" viewBox="0 0 374.54 154.83">
 <!-- figure p6-ssde-explosion from figs/P6/p6-ssde-explosion.py, function explosion; fig:ssde-explosion -->
-<metadata id="m3-figure">{"name": "p6-ssde-explosion", "source": "figs/P6/p6-ssde-explosion.py", "function": "explosion", "labels": ["fig:ssde-explosion"], "sha256": "5c17ba755ed1899890cace49c963b26d99de69682ed17faf4a7cc61afaf28ad4", "alt": "Two panels. The first one shows five ragged paths that start at 1, wander for a while and then shoot up past the top of the picture at 20, at times between about 0.75 and 0.95; a dashed smooth curve, 1 over 1 minus t, shoots up at the time 1. The second one shows five ragged paths that start at 3, drop within a fraction of a time unit and then wander between about -1.9 and 1.9 up to the time 10."}</metadata>
+<metadata id="m3-figure">{"name": "p6-ssde-explosion", "source": "figs/P6/p6-ssde-explosion.py", "function": "explosion", "labels": ["fig:ssde-explosion"], "sha256": "65ea2684c3995d3f95c9de6224d025cfafa3e8d6a1c6e87346ad620adeb4fb19", "alt": "Two panels. The first one shows five ragged paths that start at 1, rise slowly near a dashed smooth curve, 1 over 1 minus t, and then shoot up past the top of the picture at 20, at times between about 0.75 and 0.95, a little before the dashed curve does. The second one shows five ragged paths that start at 3, drop within a fraction of a time unit and then wander between about -1.9 and 1.9 up to the time 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
