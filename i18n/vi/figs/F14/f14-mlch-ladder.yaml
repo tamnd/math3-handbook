@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-mlch-ladder.py in Vietnamese.
+alt:
+  f14-mlch-ladder: "Hai cột, mỗi cột ba vật, với các mũi tên đi xuống. Cả hai bắt đầu bằng N, tích của Lambda a, Lambda b và Lambda c, và một dấu bằng nối hai vật này. Cột trái ghép a và b bằng phi rồi ghép ab với c. Cột phải ghép b và c rồi ghép a với bc. Hàng cuối là Lambda(alpha), từ cột trái tới cột phải."

@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-strd-value.py in Vietnamese.
+alt:
+  f14-strd-value: "Bên trái là một hình: sợi a đến từ phía trên, hộp g không có sợi nào ở trên tạo ra một sợi b, và hộp f nhập a và b thành một sợi c. Một sợi c chạy ở bên phải. Bên phải là một biểu đồ có hai đường đi từ A tensor C xuống C tensor C. Đường đi bên trái qua (A tensor I) tensor C và (A tensor B) tensor C. Đường đi bên phải qua A tensor (I tensor C) và A tensor (B tensor C), và một phép kết hợp nghịch đảo dẫn từ đó tới (A tensor B) tensor C."
