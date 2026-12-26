@@ -18,7 +18,7 @@ The proof for a 3-coloring of Section 9.4 runs on a graph with 15 edges. Find th
 In the proof for graphs that are not isomorphic (@prop:zkpf-non-isomorphism), a verifier $\mathcal{V}^*$ gets a graph $H$ as its advice. It sends $H$ in place of $\pi(G_b)$.
 
 1. What does $\mathcal{V}^*$ learn from the answer of the honest prover when $H$ is isomorphic to $G_0$ or to $G_1$?
-2. Suppose that a simulator for $\mathcal{V}^*$ exists in the sense of @def:zkpf-zero-knowledge. Show that it gives an algorithm with expected polynomial time that, for non-isomorphic $G_0, G_1$ and a graph $H$ isomorphic to one of them, finds which one, except with negligible probability.
+2. Suppose that a simulator for $\mathcal{V}^*$ exists in the perfect or the statistical sense of @def:zkpf-zero-knowledge. Show that it gives an algorithm with expected polynomial time that, for non-isomorphic $G_0, G_1$ and a graph $H$ isomorphic to one of them, finds which one, except with negligible probability.
 :::
 
 ::: exercise exr:zkpf-parallel {level=2}
