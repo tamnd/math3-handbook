@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Euler
 source: content/N1-calculus/17-differential-equations/07-ode-euler.md
-source_hash: "0eb18e95"
+source_hash: "9f8c3a6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ y_{k+1} = y_k + h\, f(x_k, y_k), \qquad k = 0, 1, 2, \dots , $$ {#eq:ode-eule
 chừng nào $(x_k, y_k) \in D$. Giá trị $y_k$ là xấp xỉ của $y(x_k)$, và đường gấp khúc đi qua các điểm $(x_k, y_k)$ là đa giác Euler.
 :::
 
+::: lean def:euler-method
+:::
+
 ::: algorithm alg:euler-method (Phương pháp Euler)
 1. đầu vào: hàm $f$, điểm xuất phát $(x_0, y_0)$, bước $h > 0$ và số bước $n$
 2. với $k = 0, 1, \dots, n - 1$: đặt $x_k = x_0 + kh$ và $y_{k+1} = y_k + h f(x_k, y_k)$
 3. trả về $y_0, y_1, \dots, y_n$
+:::
+
+::: lean alg:euler-method
 :::
 
 Chương trình Go của chương này làm đúng điều đó.
@@ -69,6 +75,9 @@ Phương pháp Euler chỉ dùng hệ số góc tại đầu mút trái của m�
 3. $\quad$ đặt $s_1 = f(x_k, y_k)$ và $s_2 = f(x_k + h, y_k + h s_1)$
 4. $\quad$ đặt $y_{k+1} = y_k + \tfrac12 h (s_1 + s_2)$
 5. trả về $y_0, y_1, \dots, y_n$
+:::
+
+::: lean alg:heun-method
 :::
 
 ```go file=examples/N1/euler/euler.go region=heun

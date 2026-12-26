@@ -9,6 +9,9 @@ Let $f$ be bounded on $[a, b]$. The **lower integral** and the **upper integral*
 $$ \begin{gathered} L(f) = \sup \{ L(f, P) : P \text{ a partition of } [a, b] \} , \\ U(f) = \inf \{ U(f, P) : P \text{ a partition of } [a, b] \} . \end{gathered} $$
 :::
 
+::: lean def:ri-lower-upper-integral
+:::
+
 ::: proposition prop:ri-lower-le-upper (The lower integral is at most the upper integral)
 For each bounded function $f$ on $[a, b]$, and for each partition $P$,
 $$ L(f, P) \le L(f) \le U(f) \le U(f, P) . $$
@@ -27,9 +30,15 @@ The area that we want lies between all lower sums and all upper sums, so it lies
 A bounded function $f$ on $[a, b]$ is **Riemann integrable** on $[a, b]$ when $L(f) = U(f)$. We say also that $f$ is integrable.
 :::
 
+::: lean def:riemann-integrable
+:::
+
 ::: definition def:riemann-integral (Riemann integral)
 If $f$ is integrable on $[a, b]$, the common value $L(f) = U(f)$ is the **Riemann integral** of $f$ over $[a, b]$, or the integral of $f$ from $a$ to $b$. We write it
 $$ \int_a^b f \qquad\text{or}\qquad \int_a^b f(x) \, dx . $$
+:::
+
+::: lean def:riemann-integral
 :::
 
 In the second form, $x$ is a dummy variable, as the index of a sum: $\int_a^b f(x)\,dx$, $\int_a^b f(t)\,dt$ and $\int_a^b f(u)\,du$ are the same number. The symbol $dx$ names the variable, and the sign $\int$ is a long S, for "sum". Leibniz chose both in 1675, as a reminder of a sum of terms $f(x) \cdot \Delta x$.
@@ -66,6 +75,9 @@ $$ 0 \le U(f) - L(f) \le U(f, P) - L(f, P) < \varepsilon . $$
 So the number $U(f) - L(f) \ge 0$ is less than each positive number, and it is 0. Hence $f$ is integrable.
 :::
 
+::: lean thm:riemann-criterion
+:::
+
 The criterion replaces two numbers that are hard to compute, $L(f)$ and $U(f)$, by one partition. To prove that $f$ is integrable, we look for a partition with a small gap. @fig:ri-riemann-criterion shows the gaps for $x^2$: the light strips have the total area $U - L$, and they get thinner as $n$ grows.
 
 ::: figure fig:ri-riemann-criterion {fig=n1-riemann-criterion width=1}
@@ -81,6 +93,9 @@ $$ \int_a^b f = \lim_{n \to \infty} L(f, P_n) = \lim_{n \to \infty} U(f, P_n) . 
 
 ::: proof
 For $\varepsilon > 0$ some $P_n$ has a gap less than $\varepsilon$, so $f$ is integrable by @thm:riemann-criterion. Let $I$ be the integral. Then $L(f, P_n) \le I \le U(f, P_n)$, so $0 \le I - L(f, P_n) \le U(f, P_n) - L(f, P_n) \to 0$, and $L(f, P_n) \to I$ by @thm:squeeze. The upper sums follow in the same way.
+:::
+
+::: lean cor:ri-sequence-of-partitions
 :::
 
 The Go program below computes the two sums of an increasing function for $n$ equal pieces, in exact rational arithmetic with `math/big`. For an increasing function the infimum on a piece is the value at the left end and the supremum is the value at the right end, so no supremum needs to be searched for.

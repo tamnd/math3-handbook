@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.12pt" height="202.7pt" viewBox="0 0 334.12 202.7">
 <!-- figure d5-ldec-roots from figs/D5/d5-ldec-roots.py, function draw; fig:ldec-roots -->
-<metadata id="m3-figure">{"name": "d5-ldec-roots", "source": "figs/D5/d5-ldec-roots.py", "function": "draw", "labels": ["fig:ldec-roots"], "sha256": "2237117dccbfcf99135ffe245132419f71ded48e33565d7abd1bfe65f36028a0", "alt": "A tree with the root on top. The root has the children 1, 4, 5 and 0. The child 0 has no children. The child 1 has the child 2, with the leaves 0 and 3. The child 4 has the child 0 with the leaf 1. The child 5 has the child 0 with the leaf 0. Under the first three leaves are the polynomials 1 + 2x, 1 + 2x + 3x^2 and 4 + x^2, and under the last the word no."}</metadata>
+<metadata id="m3-figure">{"name": "d5-ldec-roots", "source": "figs/D5/d5-ldec-roots.py", "function": "draw", "labels": ["fig:ldec-roots"], "sha256": "c780f7ebcfac4d524532423de82e949b2a3297071d245ff7f996eca58edc24e5", "alt": "A tree with the root on top. The root has the children 1, 4, 5 and 0. The child 0 has no children. The child 1 has the child 2, with the leaves 0 and 3. The child 4 has the child 0 with the leaf 1. The child 5 has the child 0 with the leaf 0. Under the first three leaves are the polynomials 1 + 2x, 1 + 2x + 3x^2 and 4 + x^2, and under the last the words fails the test. Under the child 0 of the root stand the words no root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

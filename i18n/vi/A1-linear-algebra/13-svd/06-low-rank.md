@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất với hạng thấp hơn
 source: content/A1-linear-algebra/13-svd/06-low-rank.md
-source_hash: "c22fbcec"
+source_hash: "820c04b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \sigma_{i+j-1}(X + Y) \le \sigma_i(X) + \sigma_j(Y) . $$
 ::: proof
 Gọi $X_{i-1}$ và $Y_{j-1}$ là các tổng riêng của SVD của $X$ và $Y$, lần lượt với $i - 1$ và $j - 1$ số hạng. Tổng của chúng có hạng không quá $i + j - 2$. Theo phần chuẩn phổ của @thm:eckart-young, áp dụng cho $X + Y$ với $k = i + j - 2$, và theo bất đẳng thức tam giác,
 $$ \sigma_{i+j-1}(X + Y) \le \lVert (X + Y) - (X_{i-1} + Y_{j-1}) \rVert \le \lVert X - X_{i-1} \rVert + \lVert Y - Y_{j-1} \rVert = \sigma_i(X) + \sigma_j(Y) . $$
+:::
+
+::: lean lem:weyl-singular
 :::
 
 Với ví dụ xuyên suốt và $k = 1$, ma trận sai số là mảnh thứ hai $\begin{bmatrix} 1.5 & -1.5 \\ -0.5 & 0.5 \end{bmatrix}$ của @sec:reading-the-svd. Nó có hạng một, nên cả hai chuẩn của nó đều bằng $\sigma_2 = \sqrt5$. Không có ma trận hạng một nào gần $A$ hơn $\sqrt5$ theo chuẩn nào trong hai chuẩn.

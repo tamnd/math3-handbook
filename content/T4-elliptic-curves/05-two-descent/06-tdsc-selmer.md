@@ -75,7 +75,7 @@ The real points of Selmer's cubic $3x^3 + 4y^3 + 5 = 0$ in the plane $z = 1$. Th
 
 The descent bounds the rank from above by $s$, and the search from below by $f$. When $f = s$ the rank is known. When $f < s$, either a point is missing or Ш$[2]$ is nontrivial, and the descent cannot tell which. Finer descents, by 4 or 8, can split Ш$[2]$ further, but each may leave a new gap.
 
-No algorithm is known that computes the rank of every elliptic curve over $\mathbb{Q}$. If Ш is finite for every curve, which is a conjecture, then searching and descending further in turn always ends. The conjecture of Birch and Swinnerton-Dyer in Chapter 12 predicts the rank and the order of Ш from the $L$-function of $E$.
+No algorithm is known that computes the rank of every elliptic curve over $\mathbb{Q}$. If Ш is finite for every curve, which is a conjecture, then searching and descending further in turn always ends. A preprint of OpenAI, dated December 19, 2026, claims that this group is finite for every elliptic curve over a number field [@openai2026dd]. It is not refereed at the time of writing, and this chapter does not use it. The conjecture of Birch and Swinnerton-Dyer in Chapter 12 predicts the rank and the order of Ш from the $L$-function of $E$.
 
 ::: check chk:tdsc-selmer
 1. If $|S^{(2)}(E/\mathbb{Q})| = 32$ and a search finds a point $P$ with $\delta(P)$ outside $\delta(E(\mathbb{Q})_{\mathrm{tors}})$, what are the possible ranks?

@@ -29,6 +29,9 @@ Two candidate limits $L = 1$ and $M = 2$ with the open bands of half-width $\tfr
 A sequence $(a_n)$ is a **bounded sequence** if there is a number $M$ with $\lvert a_n \rvert \le M$ for all $n$. It is bounded above if some $B$ has $a_n \le B$ for all $n$, and bounded below if some $b$ has $a_n \ge b$ for all $n$.
 :::
 
+::: lean def:bounded-sequence
+:::
+
 So $(a_n)$ is bounded exactly when its set of values is a bounded set in the sense of @def:reals-bounded. The sequences $1/n$ and $(-1)^n$ are bounded, with $M = 1$. The sequence $n^2$ is bounded below by 0 but not bounded above.
 
 ::: proposition prop:convergent-bounded (Convergent sequences are bounded)
@@ -41,6 +44,9 @@ $$ \lvert a_n \rvert = \lvert (a_n - L) + L \rvert \le \lvert a_n - L \rvert + \
 Only the finitely many terms $a_1, \dots, a_{N-1}$ remain. Let
 $$ M = \max \bigl( \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \; 1 + \lvert L \rvert \bigr) . $$
 Then $\lvert a_n \rvert \le M$ for all $n$.
+:::
+
+::: lean prop:convergent-bounded
 :::
 
 ::: example ex:seq-bound-numbers (The bound with numbers)

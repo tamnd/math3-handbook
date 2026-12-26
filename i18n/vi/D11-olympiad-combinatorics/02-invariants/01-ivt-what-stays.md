@@ -1,7 +1,7 @@
 ---
 title: "Những gì giữ nguyên"
 source: content/D11-olympiad-combinatorics/02-invariants/01-ivt-what-stays.md
-source_hash: "d132415c"
+source_hash: "d9d479f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,12 +26,18 @@ Một câu đố hay một trò chơi một người chơi có các vị trí v�
 Một quá trình là một tập $S$ các trạng thái cùng với một tập các nước đi: mỗi nước đi đưa một trạng thái $s$ tới một trạng thái $t$. **Đồ thị trạng thái** của quá trình là đồ thị có hướng với tập đỉnh $S$ và một cạnh từ $s$ tới $t$ cho mỗi nước đi từ $s$ tới $t$. Một trạng thái $t$ đạt tới được từ $s$ nếu một dãy hữu hạn các nước đi, có thể rỗng, đưa $s$ tới $t$, tức là nếu đồ thị trạng thái có một [[walk|hành trình]] có hướng từ $s$ tới $t$.
 :::
 
+::: lean def:ivt-state-graph
+:::
+
 Trong trò chơi trên bảng, các trạng thái là các danh sách số có thể nằm trên bảng, theo thứ tự bất kỳ, và một nước đi là một lần xóa. Trong trò chơi mười lăm ô, các trạng thái là các cách sắp xếp các quân và ô trống.
 
 Thường thì mỗi nước đi có thể được hoàn tác bằng một nước đi khác. Trong trò chơi mười lăm ô, ta trượt quân trở lại. Khi đó mỗi cạnh của đồ thị trạng thái có một cạnh ngược, và ta có thể đọc đồ thị như một đồ thị vô hướng. Các trạng thái đạt tới được từ $s$ khi đó là [[connected-component|thành phần liên thông]] của $s$, và quan hệ đạt tới được là một [[equivalence-relation|quan hệ tương đương]]. Trò chơi trên bảng không thể hoàn tác, vì mỗi nước đi làm bảng ngắn đi.
 
 ::: definition def:ivt-invariant (Bất biến của quá trình)
 Một hàm $f$ trên tập các trạng thái của một quá trình là một **bất biến của quá trình** nếu $f(t) = f(s)$ với mọi nước đi từ một trạng thái $s$ tới một trạng thái $t$.
+:::
+
+::: lean def:ivt-invariant
 :::
 
 Các giá trị của $f$ có thể là số, số dư, cặp số dư hay bất cứ thứ gì khác. Định nghĩa chỉ đòi hỏi một điều: không một nước đi đơn lẻ nào làm thay đổi $f$.

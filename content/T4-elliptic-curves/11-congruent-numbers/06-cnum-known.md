@@ -12,7 +12,7 @@ Let $n \equiv 5, 6$ or $7 \pmod 8$. If $n = mk^2$ with $m$ squarefree, then $k$ 
 Conjecture: every integer $n \geq 1$ with $n \equiv 5, 6$ or $7 \pmod 8$ is a congruent number.
 :::
 
-This is a consequence of the conjecture of Birch and Swinnerton-Dyer, by the argument above. It does not need the full conjecture: the parity statement, that the rank and the order of vanishing have the same parity, is enough. Part 3 of @thm:cnum-parity proves the parity of the rank when Ш is finite. So the conjecture also follows from the finiteness of Ш$(E_n)$ for these $n$.
+This is a consequence of the conjecture of Birch and Swinnerton-Dyer, by the argument above. It does not need the full conjecture: the parity statement, that the rank and the order of vanishing have the same parity, is enough. Part 3 of @thm:cnum-parity proves the parity of the rank when Ш is finite. So the conjecture also follows from the finiteness of Ш$(E_n)$ for these $n$. Two preprints of OpenAI, both dated December 19, 2026, make claims about these statements. One claims that rank and analytic rank are equal for every elliptic curve over $\mathbb{Q}$ [@openai2026dc]. The other claims that Ш is finite for every elliptic curve over a number field [@openai2026dd]. Neither is refereed at the time of writing, and this chapter does not use them.
 
 @fig:cnum-table shows the data up to 100. Every number in the rows 5, 6 and 7 is congruent, 36 numbers in all. In the rows 1, 2 and 3 only 41, 65 and 34 are. The rows 0 and 4 hold the numbers $4m$ and $8m$, which are congruent exactly when $m$ or $2m$ is, by the reduction of @sec:cnum-problem.
 

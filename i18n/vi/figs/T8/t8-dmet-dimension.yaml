@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dmet-dimension.py in Vietnamese.
+alt:
+  t8-dmet-dimension: "Số chiều của W(tau) theo tau từ 1 đến 8. Đường cong bằng 1 cho đến tau = 2, sau đó giảm như 2 chia cho tau, đi qua 1/2 tại tau = 4. Một bậc thang nét đứt cho thấy độ đo: 1 cho đến tau = 2 và 0 sau đó."

@@ -54,8 +54,9 @@ for p, q in zip(ARCS, ARCS[1:]):
     assert all(abs(u - v) < 1e-9 for u, v in zip(end(p, 1), end(q, 0)))
 assert (box[2] - box[0], box[3] - box[1]) == (13, 21)
 
-ALT = ("A rectangle of 21 by 13 cut into squares with sides 1, 1, 2, 3, 5, 8 and 13, each labelled with its side. "
-       "A spiral of quarter circles, one in each square, winds out from the smallest squares in the middle.")
+ALT = ("A rectangle of 21 by 13 cut into squares with sides 1, 1, 2, 3, 5, 8 and 13. Each square from side 2 on is "
+       "labelled with its side. A spiral of quarter circles, one in each square, winds out from the smallest squares "
+       "in the middle.")
 
 
 def turn(p):

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi và các tổng riêng của nó
 source: content/N1-calculus/04-series/01-series-partial-sums.md
-source_hash: "d515c005"
+source_hash: "85d4e1f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,13 +21,22 @@ Cho $(a_n)_{n \ge 1}$ là một dãy số thực. **Chuỗi** với các số h�
 $$ \sum_{n=1}^{\infty} a_n \quad\text{hoặc}\quad a_1 + a_2 + a_3 + \cdots . $$
 :::
 
+::: lean def:series
+:::
+
 ::: definition def:partial-sum (Tổng riêng)
 **Tổng riêng** thứ $n$ của chuỗi $\sum_{n=1}^\infty a_n$ là tổng hữu hạn
 $$ s_n = a_1 + a_2 + \dots + a_n = \sum_{k=1}^{n} a_k . $$
 :::
 
+::: lean def:partial-sum
+:::
+
 ::: definition def:series-converges (Chuỗi hội tụ, tổng)
 Chuỗi $\sum_{n=1}^\infty a_n$ là một **chuỗi hội tụ**, hay hội tụ, khi dãy các tổng riêng $(s_n)$ của nó hội tụ. Giới hạn $L = \lim_{n \to \infty} s_n$ là tổng của chuỗi, và ta viết $\sum_{n=1}^\infty a_n = L$. Một chuỗi không hội tụ thì phân kỳ. Nếu $s_n \to \infty$, ta nói chuỗi phân kỳ ra $\infty$ và viết $\sum_{n=1}^\infty a_n = \infty$.
+:::
+
+::: lean def:series-converges
 :::
 
 Vậy một chuỗi là một dãy dưới dạng khác. Các số hạng cho ta các tổng riêng bằng phép cộng, $s_n = s_{n-1} + a_n$, và các tổng riêng cho lại các số hạng bằng phép trừ, $a_n = s_n - s_{n-1}$ (với $s_0 = 0$). Mỗi khẳng định về chuỗi là một khẳng định về dãy $(s_n)$, và @def:sequence-limit cho biết giới hạn của dãy này nghĩa là gì: với mỗi $\varepsilon > 0$ có một $N$ sao cho $|s_n - L| < \varepsilon$ với mọi $n \ge N$.
@@ -87,6 +96,9 @@ $$ \sum_{n=1}^\infty (a_n + b_n) = A + B, \qquad \sum_{n=1}^\infty c\,a_n = cA .
 Các tổng riêng của $\sum (a_n + b_n)$ là $\sum_{k=1}^n (a_k + b_k) = \sum_{k=1}^n a_k + \sum_{k=1}^n b_k$, tức là tổng các tổng riêng của hai chuỗi. Theo @thm:limit-algebra, chúng dần tới $A + B$. Các tổng riêng của $\sum c\,a_n$ bằng $c$ nhân các tổng riêng của $\sum a_n$, nên dần tới $cA$.
 :::
 
+::: lean prop:ser-linear
+:::
+
 Các số hạng đầu của một chuỗi làm thay đổi tổng của nó nhưng không làm thay đổi tính hội tụ. Nhờ đó, trong các tiêu chuẩn ở phần sau, ta có thể nói “các số hạng thỏa điều này với $n \ge N$”.
 
 ::: proposition prop:ser-tail (Một chuỗi và các phần đuôi của nó)
@@ -97,6 +109,9 @@ Nói riêng, các phần đuôi $\sum_{n=N+1}^\infty a_n$ của một chuỗi h�
 
 ::: proof
 Với $n > N$, tổng riêng $t_n = a_{N+1} + \dots + a_n$ của phần đuôi bằng $s_n - s_N$, trong đó $s_N$ là một số cố định. Vậy $(t_n)$ hội tụ khi và chỉ khi $(s_n)$ hội tụ, và $\lim t_n = \lim s_n - s_N$. Nếu tổng là $L$ thì phần đuôi sau $N$ có tổng $L - s_N$, và tổng này dần tới $L - L = 0$.
+:::
+
+::: lean prop:ser-tail
 :::
 
 ::: pitfall pit:ser-sequence-or-series

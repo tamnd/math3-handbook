@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-srcd-register.py in Vietnamese.
+'letter $b$: $A = 6$': 'chữ cái $b$: $A = 6$'
+'doubling: $A = 12$': 'nhân đôi: $A = 12$'
+'doubling: $A = 24$': 'nhân đôi: $A = 24$'
+alt:
+  p5-srcd-register: "Bốn thanh bắt đầu tại 0 trên một thang từ 0 đến 32. Thanh thứ nhất kết thúc tại 23 và có các đoạn a từ 0 đến 14, b từ 14 đến 20 và c từ 20 đến 23, trong đó b được tô màu. Các thanh tiếp theo kết thúc tại 6, 12 và 24. Các dòng chữ ở bên trái là “A = 23”, “chữ cái b: A = 6”, “nhân đôi: A = 12” và “nhân đôi: A = 24”. Một đường nét đứt tại 16 cắt ngang các hàng, và chỉ thanh thứ nhất và thanh cuối cùng chạm tới đường này."

@@ -16,7 +16,7 @@ title: Summary
 | --- | --- | --- |
 | $V(p)$, $V$ | the varentropy of the law $p$ | @sec:aepr-theorem |
 | $T_\varepsilon^n$ | the typical set of words of length $n$ | @sec:aepr-typical |
-| $N_n(\delta)$ | the least number of words with the probability $1 - \delta$ together | @sec:aepr-typical |
+| $N_n(\delta)$ | the least number of words with at least the probability $1 - \delta$ together | @sec:aepr-typical |
 | $Q(t)$, $Q^{-1}(\delta)$ | the chance that a standard normal variable exceeds $t$, and its inverse | @sec:aepr-speed |
 | $T(P)$ | the type class of $P$, the words of length $n$ with the type $P$ | @sec:aepr-types |
 | $\overline H$ | the entropy rate of a stationary source | @sec:aepr-rate |

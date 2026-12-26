@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="170.78pt" viewBox="0 0 376.1 170.78">
 <!-- figure d5-expc-flip from figs/D5/d5-expc-flip.py, function draw; fig:expc-flip -->
-<metadata id="m3-figure">{"name": "d5-expc-flip", "source": "figs/D5/d5-expc-flip.py", "function": "draw", "labels": ["fig:expc-flip"], "sha256": "771f197d1fd0101d17f3b8cc1f3b2e2ce0da54cbe443c296768089665924200d", "alt": "Two falling chains of points over the number of flips. The lower one starts at 87 and ends at 0 after 51 flips. The upper one starts at 180 and ends at 50 after 86 flips."}</metadata>
+<metadata id="m3-figure">{"name": "d5-expc-flip", "source": "figs/D5/d5-expc-flip.py", "function": "draw", "labels": ["fig:expc-flip"], "sha256": "285ef38d5557d5e5c0b8d5b25b16e54a19a5d7168416626be24e32021abeaa38", "alt": "Two falling lines over the number of flips. The lower one starts at 87 and ends at 0 after 51 flips. The upper one starts at 180 and ends at 50 after 86 flips."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

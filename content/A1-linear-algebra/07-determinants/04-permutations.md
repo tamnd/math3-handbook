@@ -16,6 +16,9 @@ $$ \operatorname{sgn} \sigma = (-1)^{N(\sigma)} . $$
 The permutation is [even]{.idx} if its sign is $1$ and [odd]{.idx} if its sign is $-1$.
 :::
 
+::: lean def:permutation-sign
+:::
+
 The identity has no inversion and is even. Draw the permutation as $n$ strings from the numbers $1, \dots, n$ in a top row to the places $\sigma(1), \dots, \sigma(n)$ in a bottom row. Two strings cross exactly when their pair is an inversion. So the sign tells whether the number of crossings is even or odd, as @fig:permutation-sign shows for $n = 3$.
 
 ::: figure fig:permutation-sign {fig=a1-permutation-sign width=1.0}
@@ -30,6 +33,9 @@ If two entries of the list $\sigma(1), \dots, \sigma(n)$ change places, the sign
 First let the two entries stand next to each other, in the places $i$ and $i + 1$. The pair of these two places is an inversion before the exchange exactly when it is not one after. Every other pair of entries keeps its order. So $N(\sigma)$ changes by 1, and the sign changes.
 
 Now let the entries stand in the places $i < j$, and let $k = j - i$. Move the entry from place $i$ to the right, past its neighbours, with $k$ exchanges of neighbours. It lands in place $j$, and the entry from place $j$ is now in place $j - 1$. Move that entry to the left with $k - 1$ exchanges of neighbours, to place $i$. The other entries are back in their places. There were $2k - 1$ exchanges of neighbours, an odd number, so the sign changed an odd number of times.
+:::
+
+::: lean lem:sign-exchange
 :::
 
 So any way to sort the list $\sigma(1), \dots, \sigma(n)$ into $1, \dots, n$ by exchanges takes an even number of exchanges when $\sigma$ is even, and an odd number when $\sigma$ is odd.
@@ -69,6 +75,9 @@ For each square matrix $A$, $\det A^{\mathsf T} = \det A$.
 
 ::: proof
 The term of $\sigma$ in @eq:det-formula for $A^{\mathsf T}$ is $\operatorname{sgn} \sigma \; a_{\sigma(1)1} \cdots a_{\sigma(n)n}$. Put its factors in the order of their rows. The factor from row $i$ is $a_{i\tau(i)}$, where $\tau$ is the [inverse permutation]{.idx}: $\tau(i) = j$ when $\sigma(j) = i$. So the term is $\operatorname{sgn} \sigma \; a_{1\tau(1)} \cdots a_{n\tau(n)}$. A pair of places $j < l$ is an inversion of $\sigma$ exactly when the pair of values $\sigma(l) < \sigma(j)$ is an inversion of $\tau$. So $\sigma$ and $\tau$ have the same number of inversions and the same sign. As $\sigma$ runs over all permutations, so does $\tau$. The sum for $A^{\mathsf T}$ is the sum for $A$.
+:::
+
+::: lean prop:det-transpose
 :::
 
 So each statement about rows holds for columns too. The determinant is linear in each column, and it is 0 when two columns are equal or a column is zero. An exchange of two columns changes its sign, and adding a multiple of one column to another changes nothing. The area of @sec:volume does not care whether the edges are the rows or the columns.

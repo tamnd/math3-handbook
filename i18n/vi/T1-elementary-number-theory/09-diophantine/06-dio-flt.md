@@ -1,7 +1,7 @@
 ---
 title: Định lý lớn Fermat
 source: content/T1-elementary-number-theory/09-diophantine/06-dio-flt.md
-source_hash: "2f53e405"
+source_hash: "73ce9a4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Khoảng năm 1637, Fermat đọc bài toán của Diophantus yêu cầu tách m
 
 ::: definition def:dio-flt (Định lý lớn Fermat)
 **Định lý lớn Fermat** là khẳng định rằng với mọi số nguyên $n \geq 3$, phương trình $x^n + y^n = z^n$ không có nghiệm nguyên dương.
+:::
+
+::: lean def:dio-flt
 :::
 
 Không có chứng minh nào của Fermat cho $n$ tổng quát được biết đến. Chứng minh của ông cho $n = 4$ là phép xuống thang của @thm:dio-fermat-four. Theo @prop:dio-flt4, chỉ cần xét $n = 4$ và các số nguyên tố lẻ $n = p$. Nếu $p \mid n$, một nghiệm với $n$ cho một nghiệm với $p$, gồm $x^{n/p}$, $y^{n/p}$, $z^{n/p}$.
@@ -37,6 +40,14 @@ Nếu vành $\mathbb{Z}[\zeta]$ có tính phân tích duy nhất, một lập lu
 Chứng minh cuối cùng đi qua các đường cong elliptic. Trong thập niên 1980, Frey gợi ý rằng một nghiệm $a^p + b^p = c^p$ sẽ cho đường cong $y^2 = x(x - a^p)(x + b^p)$, một đường cong quá kỳ lạ để có thể là modular. Ribet chứng minh rằng nó không thể là modular. Vậy định lý sẽ suy ra từ giả thuyết của Taniyama và Shimura rằng mọi đường cong elliptic trên $\mathbb{Q}$ đều là modular, áp dụng cho các đường cong nửa ổn định thuộc loại này.
 
 Andrew Wiles công bố một chứng minh cho trường hợp này trong các bài giảng tại Cambridge vào tháng 6 năm 1993. Một lỗ hổng xuất hiện ở một bước. Cùng với Richard Taylor, ông lấp lỗ hổng đó năm 1994, và hai bài báo được công bố năm 1995 [@wiles1995; @taylorwiles1995]. T4 giới thiệu các đường cong elliptic, các dạng modular và đề cương của chứng minh.
+
+## Ba số mũ khác nhau
+
+Điều gì xảy ra khi ba số mũ có thể khác nhau? Đẳng thức $3^3 + 6^3 = 3^5$ là một ví dụ, và ở đó cả ba cơ số đều chia hết cho 3. *Giả thuyết Beal* nói rằng đây không phải là chuyện ngẫu nhiên: nếu $x^i + y^j = z^k$ với các số nguyên dương $x, y, z$ và các số mũ $i, j, k \geq 3$, thì có một số nguyên tố chia hết cả $x$, $y$ và $z$. Điều kiện về các số mũ là cần thiết, như $1 + 2^3 = 3^2$ cho thấy.
+
+Giả thuyết này chứa định lý Fermat với $n \geq 3$. Nếu $x^n + y^n = z^n$ và một số nguyên tố $p$ chia hết cả ba số, thì $x/p$, $y/p$, $z/p$ là một nghiệm nhỏ hơn. Lặp lại việc này cho đến khi không còn ước nguyên tố chung nào, và điều đó mâu thuẫn với giả thuyết.
+
+Tính đến tháng 12 năm 2026, chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 14 tháng 12 năm 2026, tuyên bố một chứng minh [@openai2026db]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 ::: check chk:dio-flt
 1. Chứng tỏ rằng một nghiệm của $x^6 + y^6 = z^6$ cho một nghiệm của $x^3 + y^3 = z^3$.

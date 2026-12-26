@@ -1,7 +1,7 @@
 ---
 title: "Đơn ánh, toàn ánh và tương đương"
 source: content/F4-formal-mathematics/08-sets-functions-quotients/03-sfq-functions.md
-source_hash: "03177d63"
+source_hash: "ed758ed5"
 translator: agent
 reviewed_by: ""
 ---
@@ -139,6 +139,9 @@ Cho `f : α → β` là song ánh. Khi đó có một `e : α ≃ β` với `e a
 
 ::: proof
 Với mỗi `b`, tính toàn ánh cho một chứng minh của `∃ a, f a = b`. Tiên đề chọn, dưới dạng `Classical.choose`, lấy một đầu vào từ chứng minh này. Đặt `invFun b` là đầu vào đó. Khi đó `f (invFun b) = b` theo `Classical.choose_spec`, đó chính là `right_inv`. Với `left_inv`, đầu vào `invFun (f a)` có cùng ảnh với `a`, nên theo tính đơn ánh nó là `a`. ∎
+:::
+
+::: lean thm:sfq-bijective-equiv
 :::
 
 Trong Lean, chứng minh chính là định nghĩa:

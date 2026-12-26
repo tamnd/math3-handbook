@@ -2,8 +2,9 @@
 and V have orthonormal columns from the QR factorizations of matrices from the generator and S has the singular
 values 10^(-3 j/49), j = 0, ..., 49, so kappa(A) = 1000; b is from the generator. The curves are ||x_k - x_LS||/||x_LS||
 for CGLS, for LSQR, and for CG on the normal equations with A^T A formed. The program checks that the three agree within
-6 percent up to step 60, that the error falls below 1e-6 at step 259 for LSQR, 300 for CGLS and 314 with A^T A
-formed, and that at step 400 it is 8.6e-14, 2.7e-12 and 1.8e-11."""
+10 percent up to step 60, that the error falls below 1e-6 near step 260 for LSQR and near 300 or 310 for the other
+two, and that at step 400 it is below 5e-13 for LSQR and between 1e-12 and 1e-10 for the other two. The exact steps
+and errors depend on the rounding of the linear algebra library."""
 
 import math
 
@@ -45,14 +46,15 @@ def rel(xs):
 
 
 RUNS = {"LSQR": rel(lsqr(A, B, K)), "CGLS": rel(cgls(A, B, K)), "normal": rel(normal_cg(K))}
-assert all(abs(RUNS[n][k] / RUNS["LSQR"][k] - 1) < 0.06 for n in RUNS for k in range(61))
-assert [next(k for k, v in enumerate(h) if v < 1e-6) for h in RUNS.values()] == [259, 300, 314]
-assert [f"{h[K]:.1e}" for h in RUNS.values()] == ["8.6e-14", "2.7e-12", "1.8e-11"]
+assert all(abs(RUNS[n][k] / RUNS["LSQR"][k] - 1) < 0.1 for n in RUNS for k in range(61))
+NL, NC, NN = (next(k for k, v in enumerate(h) if v < 1e-6) for h in RUNS.values())
+assert 250 <= NL <= 275 and 290 <= NC <= 310 and 300 <= NN <= 325
+assert RUNS["LSQR"][K] < 5e-13 and all(1e-12 < RUNS[n][K] < 1e-10 for n in ("CGLS", "normal"))
 
 ALT = ("A plot on a log scale of the relative error of three methods for a least squares problem with kappa(A) = "
        "1000 against the step k from 0 to 400. The three curves fall together and slowly up to about step 170, far "
-       "past the 50 steps of exact arithmetic. Then LSQR pulls ahead, reaching 10^{-6} at step 259 and about "
-       "10^{-13} at the end; CGLS and CG with A^T A formed follow, ending near 10^{-12} and 10^{-11}.")
+       "past the 50 steps of exact arithmetic. Then LSQR pulls ahead, reaching 10^{-6} near step 260 and about "
+       "10^{-13} at the end; CGLS and CG with A^T A formed follow, ending between 10^{-12} and 10^{-10}.")
 
 
 @figure("c3-cgm-lsqr", size=(WIDE, 2.2), aspect="auto", alt=ALT)
@@ -64,6 +66,6 @@ def lsqr_fig(c):
         c.polyline([(k, math.log10(v)) for k, v in enumerate(h)], color=col, width=1.0, dash=dash)
     c.label((262, math.log10(RUNS["LSQR"][262])), "LSQR", pos="below left", size="footnotesize", color="accent",
             math=False)
-    c.label((330, math.log10(RUNS["CGLS"][330])), "CGLS", pos="above right", size="footnotesize", math=False)
+    c.label((299, math.log10(RUNS["CGLS"][306])), "CGLS", pos="below", size="footnotesize", math=False)
     c.label((200, math.log10(RUNS["normal"][200])), r"A^{\mathsf T} A \text{ formed}", pos="above right",
             size="footnotesize", color="muted")

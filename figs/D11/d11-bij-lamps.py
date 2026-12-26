@@ -40,7 +40,7 @@ assert TARGET in GOODM and len(PRE) == 4
 ALT = ("Left: a table with four rows, the steps 1 to 4, and four columns, the lamps 1 to 4, with dots in lamp 1 at "
        "steps 1, 2 and 3 and in lamp 2 at step 4. Right: four smaller tables of the same kind. In each, lamp 2 is "
        "switched at step 4, and of the three switches at steps 1 to 3, either none or two are moved from lamp 1 to "
-       "lamp 3. Arrows point from the four right tables to the left one.")
+       "lamp 3. The two columns of the lamps 3 and 4 are gray in every table.")
 S = 0.26
 
 

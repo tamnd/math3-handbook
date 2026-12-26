@@ -9,6 +9,9 @@ A sequence $(a_n)$ is a **Cauchy sequence** if for every $\varepsilon > 0$ there
 $$ \lvert a_m - a_n \rvert < \varepsilon \quad \text{for all } m, n \ge N . $$
 :::
 
+::: lean def:cauchy-sequence
+:::
+
 In words: from some index on, any two terms are closer than $\varepsilon$. The definition does not mention a limit. It speaks only about the terms, so you can check it from the sequence that you have. @fig:cpl-cauchy-tail shows the condition for the partial sums $s_n = 1 - \tfrac12 + \tfrac13 - \dots \pm \tfrac1n$ of the alternating harmonic series.
 
 ::: figure fig:cpl-cauchy-tail {fig=n1-cauchy-tail width=1}
@@ -39,6 +42,9 @@ Every Cauchy sequence is bounded.
 Take $\varepsilon = 1$ in the definition. There is an $N$ with $\lvert a_n - a_N \rvert < 1$ for all $n \ge N$, so $\lvert a_n \rvert < \lvert a_N \rvert + 1$ for these $n$. Then $\lvert a_n \rvert \le \max\{ \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \lvert a_N \rvert + 1 \}$ for all $n$.
 :::
 
+::: lean prop:cpl-cauchy-bounded
+:::
+
 The converse of @prop:cpl-convergent-cauchy is the main result of this section. It needs completeness.
 
 ::: theorem thm:cauchy-criterion (Cauchy criterion)
@@ -50,6 +56,9 @@ One direction is @prop:cpl-convergent-cauchy. For the other, let $(a_n)$ be a Ca
 
 Let $\varepsilon > 0$. Take $N$ with $\lvert a_m - a_n \rvert < \varepsilon/2$ for all $m, n \ge N$, and take $K$ with $\lvert a_{n_k} - x \rvert < \varepsilon/2$ for all $k \ge K$. Choose one $k \ge \max\{K, N\}$; then $n_k \ge k \ge N$ by @eq:cpl-nk-ge-k. For every $n \ge N$,
 $$ \lvert a_n - x \rvert \le \lvert a_n - a_{n_k} \rvert + \lvert a_{n_k} - x \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon . $$
+:::
+
+::: lean thm:cauchy-criterion
 :::
 
 The proof shows a pattern that comes back often: a Cauchy sequence with a convergent subsequence converges, and to the same limit. The terms of the sequence are close to the terms of the subsequence, and these are close to $x$.
@@ -82,6 +91,9 @@ If $C \ge 0$ and $0 \le r < 1$, and $\lvert a_{n+1} - a_n \rvert \le C r^n$ for 
 For $m > n$, the triangle inequality and the sum of a geometric progression give
 $$ \lvert a_m - a_n \rvert \le \sum_{k=n}^{m-1} \lvert a_{k+1} - a_k \rvert \le C (r^n + r^{n+1} + \dots + r^{m-1}) < \frac{C r^n}{1 - r} . $$
 Since $r^n \to 0$ (@prop:geometric-sequence-limit), the right side is less than $\varepsilon$ for all $n \ge N$ with a suitable $N$. Let $m \to \infty$ in $\lvert a_m - a_n \rvert \le C r^n / (1 - r)$ to get the bound for $L$, with @prop:limit-preserves-le.
+:::
+
+::: lean prop:cpl-geometric-steps
 :::
 
 ## The criterion fails in the rationals

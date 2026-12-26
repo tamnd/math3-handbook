@@ -8,6 +8,9 @@ Around 1637 Fermat read the problem of Diophantus that asks to split a square in
 **Fermat's last theorem** is the statement that for every integer $n \geq 3$ the equation $x^n + y^n = z^n$ has no solution in positive integers.
 :::
 
+::: lean def:dio-flt
+:::
+
 No proof by Fermat for general $n$ is known. His proof for $n = 4$ is the descent of @thm:dio-fermat-four. By @prop:dio-flt4 it is enough to treat $n = 4$ and the odd primes $n = p$. If $p \mid n$, a solution for $n$ gives one for $p$, with $x^{n/p}$, $y^{n/p}$, $z^{n/p}$.
 
 @fig:dio-flt-history shows the main steps over the following 358 years.
@@ -33,6 +36,14 @@ If the ring $\mathbb{Z}[\zeta]$ had unique factorization, an argument like that 
 The final proof went through elliptic curves. In the 1980s Frey suggested that a solution $a^p + b^p = c^p$ would give the curve $y^2 = x(x - a^p)(x + b^p)$, a curve too strange to be modular. Ribet proved that it could not be modular. So the theorem would follow from the conjecture of Taniyama and Shimura that every elliptic curve over $\mathbb{Q}$ is modular, for the semistable curves of this kind.
 
 Andrew Wiles announced a proof of this case in lectures at Cambridge in June 1993. A gap appeared in one step. With Richard Taylor he closed it in 1994, and the two papers appeared in 1995 [@wiles1995; @taylorwiles1995]. T4 introduces elliptic curves, modular forms and the outline of the proof.
+
+## Three different exponents
+
+What happens when the three exponents can differ? The equation $3^3 + 6^3 = 3^5$ is an example, and there all three bases are divisible by 3. *Beal's conjecture* says that this is no accident: if $x^i + y^j = z^k$ with positive integers $x, y, z$ and exponents $i, j, k \geq 3$, then some prime divides $x$, $y$ and $z$. The condition on the exponents is needed, as $1 + 2^3 = 3^2$ shows.
+
+The conjecture contains Fermat's theorem for $n \geq 3$. If $x^n + y^n = z^n$ and a prime $p$ divides all three numbers, then $x/p$, $y/p$, $z/p$ is a smaller solution. Repeat this until no common prime is left, against the conjecture.
+
+As of December 2026 no refereed proof is known. A preprint of OpenAI, dated December 14, 2026, claims a proof [@openai2026db]. It is not refereed at the time of writing, and this chapter does not use it.
 
 ::: check chk:dio-flt
 1. Show that a solution of $x^6 + y^6 = z^6$ gives a solution of $x^3 + y^3 = z^3$.

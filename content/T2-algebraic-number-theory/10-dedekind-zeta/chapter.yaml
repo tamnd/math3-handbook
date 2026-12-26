@@ -2,4 +2,4 @@ title: Dedekind zeta functions and the analytic class number formula
 budget: 38
 concepts: [dirichlet-series, lipschitz-boundary-cover, ideal-counting-function, dedekind-zeta-function, analytic-class-number-formula, dirichlet-l-function, dirichlet-density]
 figures: [t2-dzet-opening, t2-dzet-count, t2-dzet-cone, t2-dzet-ideals, t2-dzet-parts, t2-dzet-pole, t2-dzet-progressions, t2-dzet-l-values, t2-dzet-finite-sum, t2-dzet-density]
-sources: [bauer1916, birch1965, brauer1947a, chebotarev1926, dedekind1871, dedekind1877, dirichlet1837, dirichlet1839, hecke1917, landau1903, marcus2018, mathlib2026, neukirch1999, perlis1977, silverman2009, vallee1896, washington1997]
+sources: [bauer1916, birch1965, brauer1947a, chebotarev1926, dedekind1871, dedekind1877, dirichlet1837, dirichlet1839, hecke1917, landau1903, marcus2018, mathlib2026, neukirch1999, openai2026da, openai2026dd, perlis1977, silverman2009, vallee1896, washington1997]

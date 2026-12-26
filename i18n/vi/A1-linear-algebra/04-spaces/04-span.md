@@ -1,7 +1,7 @@
 ---
 title: Bao tuyến tính
 source: content/A1-linear-algebra/04-spaces/04-span.md
-source_hash: "a3ffe5ec"
+source_hash: "3ddda2be"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 1 định nghĩa bao tuyến tính của các vectơ trong $\mathbb{R}^
 Cho $\mathbf{w}_1, \dots, \mathbf{w}_k$ là các vectơ của một không gian vectơ $V$. Một tổ hợp tuyến tính của chúng là một vectơ $c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k$ với các số thực $c_1, \dots, c_k$. Bao tuyến tính của chúng là tập mọi tổ hợp tuyến tính của chúng:
 $$ \operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = \{\, c_1\mathbf{w}_1 + \dots + c_k\mathbf{w}_k : c_1, \dots, c_k \in \mathbb{R} \,\}. $$
 Bao tuyến tính của danh sách rỗng, ứng với $k = 0$, là $\{\mathbf{0}\}$.
+:::
+
+::: lean def:span-subspace
 :::
 
 Quy ước cho danh sách rỗng phù hợp với phần còn lại: một tổng không có số hạng nào bằng $\mathbf{0}$. Nếu $\operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_k) = S$, ta nói các vectơ đó sinh ra $S$, hay $S$ được sinh bởi chúng.

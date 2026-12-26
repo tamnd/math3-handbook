@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn tích phân và các tổng điều hòa
 source: content/N1-calculus/12-techniques/05-tech-integral-test.md
-source_hash: "c1ca6ebd"
+source_hash: "35fe2f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Tổng này là $\pi^2/6 \approx 1.64493$, như Euler đã tìm ra vào những 
 
 ::: corollary cor:euler-constant (Hằng số Euler)
 Với mọi $n \ge 1$, $\ln(n + 1) \le H_n \le 1 + \ln n$. Các số $H_n - \ln n$ giảm, và chúng hội tụ về một giới hạn $\gamma \in [0, 1]$.
+:::
+
+::: lean cor:euler-constant
 :::
 
 Giới hạn $\gamma$ là **hằng số Euler**. Giá trị của nó là $\gamma = 0.5772156649\dots$. Vậy $H_n = \ln n + \gamma + \varepsilon_n$ với $\varepsilon_n \to 0$, và @fig:tech-harmonic-log cho thấy sai số $\varepsilon_n$ dần tới 0 nhanh như thế nào. Không ai biết $\gamma$ có phải là số hữu tỉ hay không.

@@ -1,7 +1,7 @@
 ---
 title: Thuật toán Schreier-Sims
 source: content/A3-groups/06-symmetric-alternating/07-alt-schreier-sims.md
-source_hash: "5aa31a04"
+source_hash: "9320ee4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nhóm khối Rubik của @sec:alt-puzzles được cho bởi sáu phần tử si
 Cho $G$ là một nhóm các hoán vị của một tập hữu hạn $X$. Một [cơ sở]{.idx} của $G$ là một danh sách $b_1, \dots, b_k$ các điểm của $X$ sao cho chỉ có phần tử đơn vị của $G$ giữ cố định tất cả chúng. **Chuỗi ổn định hóa** của cơ sở là
 $$ G = G_0 \geq G_1 \geq \cdots \geq G_k = \{e\} , $$
 trong đó $G_i$ là tập các phần tử của $G$ giữ cố định $b_1, \dots, b_i$. Vậy $G_i$ là nhóm con ổn định của $b_i$ trong $G_{i-1}$. Quỹ đạo của $b_i$ dưới $G_{i-1}$ là [quỹ đạo cơ sở]{.idx} thứ $i$, ký hiệu $O_i$.
+:::
+
+::: lean def:alt-stabilizer-chain
 :::
 
 @fig:alt-stabilizer-chain cho thấy một chuỗi của 24 phép quay của một hình lập phương, tác động lên 8 đỉnh của nó. Điểm cơ sở thứ nhất là đỉnh 1, và quỹ đạo của nó là cả 8 đỉnh. Nhóm con ổn định $G_1$ là nhóm gồm ba phép quay quanh đường chéo đi qua đỉnh 1. Điểm cơ sở thứ hai là đỉnh 2, một đỉnh kề với đỉnh 1, và quỹ đạo của nó dưới $G_1$ là tập $\{2, 4, 5\}$ gồm ba đỉnh kề. Một phép quay giữ cố định các đỉnh 1 và 2 thì giữ cố định hình lập phương, nên $G_2 = \{e\}$, và $24 = 8 \cdot 3$.
@@ -29,6 +32,9 @@ $$ |G| = |O_1| \cdot |O_2| \cdots |O_k| . $$ {#eq:alt-chain-order}
 
 ::: proof
 Theo @thm:act-orbit-stabilizer cho $G_{i-1}$ tác động lên $X$, chỉ số của nhóm con ổn định $G_i$ của $b_i$ trong $G_{i-1}$ là $|O_i|$. Vậy $|G_{i-1}| = |O_i| \cdot |G_i|$ với mỗi $i$. Nhân các đẳng thức này với $i = 1, \dots, k$ và dùng $|G_k| = 1$ ta được @eq:alt-chain-order.
+:::
+
+::: lean prop:alt-chain-order
 :::
 
 Với mỗi mức $i$ và mỗi điểm $y \in O_i$, chọn một phần tử $u^{(i)}_y \in G_{i-1}$ với $u^{(i)}_y(b_i) = y$, và lấy $u^{(i)}_{b_i} = e$. Các phần tử này tạo thành một [hệ đại diện]{.idx} của mức $i$. Vectơ Schreier của @alg:act-orbit cho ta các phần tử này: hàm `Transversal` của Chương 4 lần theo vectơ ngược từ $y$ về $b_i$ và nhân các phần tử sinh trên đường đi.
@@ -78,6 +84,9 @@ Mỗi phần tử sinh Schreier giữ cố định $b$: $u_y$ đưa $b$ tới $y
 Ngược lại, cho $h \in H_b$. Vì $H$ hữu hạn, nghịch đảo của một phần tử sinh là một lũy thừa của nó, nên $h = s_m \cdots s_2 s_1$ với mọi $s_j \in S$. Đặt $y_0 = b$ và $y_j = s_j(y_{j-1})$, khi đó $y_m = h(b) = b$. Ta có
 $$ h = \bigl(u_{y_m}^{-1} s_m u_{y_{m-1}}\bigr) \cdots \bigl(u_{y_2}^{-1} s_2 u_{y_1}\bigr) \bigl(u_{y_1}^{-1} s_1 u_{y_0}\bigr) , $$
 vì các thừa số bên trong $u_{y_j} u_{y_j}^{-1}$ triệt tiêu và các thừa số ở hai đầu là $u_{y_m}^{-1} = u_b^{-1} = e$ và $u_{y_0} = u_b = e$. Mỗi cặp ngoặc là một phần tử sinh Schreier, vì $y_j = s_j(y_{j-1})$.
+:::
+
+::: lean lem:alt-schreier
 :::
 
 Với hình lập phương của @fig:alt-stabilizer-chain và $b = 1$, có 8 điểm $y$ và một vài phần tử sinh $s$, nên bổ đề cho vài chục phần tử sinh Schreier của nhóm $G_1$ cấp 3. Phần lớn trong số đó là $e$, và nhiều phần tử còn lại lặp nhau. Thuật toán Schreier-Sims loại bỏ các phần tử thừa bằng phép sàng.

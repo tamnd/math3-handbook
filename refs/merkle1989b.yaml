@@ -1,0 +1,12 @@
+key: merkle1989b
+type: inproceedings
+authors: [Ralph C. Merkle]
+title: A certified digital signature
+booktitle: Advances in Cryptology, CRYPTO '89
+series: Lecture Notes in Computer Science 435
+publisher: Springer
+year: 1990
+pages: 218-238
+doi: 10.1007/0-387-34805-0_21
+open: false
+note: Signs many messages with one-time signatures whose public keys are the leaves of a binary tree of hash values, so that one root value authenticates all of them.

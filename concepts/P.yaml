@@ -4745,6 +4745,98 @@
     vi: []
   home: P5/04-equipartition/08-aepr-ergodic
   prerequisites: [entropy-rate]
+- id: uniquely-decodable-code
+  term:
+    en: uniquely decodable code
+    vi: mã giải mã được duy nhất
+  forms:
+    en: [uniquely decodable codes, uniquely decodable]
+    vi: [giải mã được duy nhất]
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [prefix-code]
+- id: sardinas-patterson-test
+  term:
+    en: Sardinas-Patterson test
+    vi: phép thử Sardinas-Patterson
+  forms:
+    en: [test of Sardinas and Patterson]
+    vi: []
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [uniquely-decodable-code]
+- id: kraft-mcmillan-inequality
+  term:
+    en: McMillan's inequality
+    vi: bất đẳng thức McMillan
+  forms:
+    en: [inequality of McMillan]
+    vi: []
+  home: P5/05-source-coding/03-srcd-kraft
+  prerequisites: [uniquely-decodable-code, kraft-inequality]
+- id: shannon-code-lengths
+  term:
+    en: Shannon code
+    vi: mã Shannon
+  forms:
+    en: [Shannon codes]
+    vi: []
+  home: P5/05-source-coding/04-srcd-bounds
+  prerequisites: [shannon-entropy, kraft-inequality]
+- id: shannon-fano-elias-code
+  term:
+    en: Shannon-Fano-Elias code
+    vi: mã Shannon-Fano-Elias
+  forms:
+    en: [Shannon-Fano-Elias codes]
+    vi: []
+  home: P5/05-source-coding/06-srcd-elias
+  prerequisites: [prefix-code, distribution-function]
+- id: arithmetic-code
+  term:
+    en: arithmetic code
+    vi: mã số học
+  forms:
+    en: [arithmetic codes, arithmetic coding, arithmetic coder]
+    vi: []
+  home: P5/05-source-coding/07-srcd-arithmetic
+  prerequisites: [shannon-fano-elias-code]
+
+# P5 Information Theory, Chapter 6
+- id: universal-code
+  term:
+    en: universal code
+    vi: mã phổ dụng
+  forms:
+    en: [universal codes]
+    vi: []
+  home: P5/06-universal-coding/02-lziv-redundancy
+  prerequisites: [entropy-rate]
+- id: regret-code
+  term:
+    en: regret of a code
+    vi: độ hối tiếc của một mã
+  forms:
+    en: [regret]
+    vi: [độ hối tiếc]
+  home: P5/06-universal-coding/02-lziv-redundancy
+  prerequisites: [kullback-leibler-divergence]
+- id: krichevsky-trofimov-estimator
+  term:
+    en: Krichevsky-Trofimov estimator
+    vi: ước lượng Krichevsky-Trofimov
+  forms:
+    en: [estimator of Krichevsky and Trofimov]
+    vi: []
+  home: P5/06-universal-coding/03-lziv-kt
+  prerequisites: [regret-code]
+- id: lempel-ziv-parsing
+  term:
+    en: Lempel-Ziv parsing
+    vi: phép tách Lempel-Ziv
+  forms:
+    en: []
+    vi: []
+  home: P5/06-universal-coding/05-lziv-parsing
+  prerequisites: [entropy-rate]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5192,3 +5284,123 @@
     vi: []
   home: P7/02-decision-theory/08-dcsn-equivariance
   prerequisites: [equivariant-estimator, generalized-bayes-rule]
+
+# P6 Stochastic Calculus, Chapter 4
+- id: levy-characterization
+  term:
+    en: Lévy's characterization of Brownian motion
+    vi: đặc trưng Lévy của chuyển động Brown
+  home: P6/04-levy-bdg/02-bdg-levy
+  prerequisites: [brownian-motion, continuous-time-martingale, quadratic-variation, characteristic-function]
+- id: dambis-dubins-schwarz-theorem
+  term:
+    en: Dambis-Dubins-Schwarz theorem
+    vi: định lý Dambis-Dubins-Schwarz
+  home: P6/04-levy-bdg/03-bdg-dds
+  prerequisites: [levy-characterization, stopping-time]
+- id: complex-brownian-motion
+  term:
+    en: complex Brownian motion
+    vi: chuyển động Brown phức
+  forms:
+    en: [complex Brownian motions]
+    vi: []
+  home: P6/04-levy-bdg/04-bdg-conformal
+  prerequisites: [multidimensional-brownian-motion]
+- id: conformal-invariance-brownian-motion
+  term:
+    en: conformal invariance of Brownian motion
+    vi: tính bất biến bảo giác của chuyển động Brown
+  home: P6/04-levy-bdg/04-bdg-conformal
+  prerequisites: [complex-brownian-motion, holomorphic-function, dambis-dubins-schwarz-theorem]
+- id: burkholder-davis-gundy-inequality
+  term:
+    en: Burkholder-Davis-Gundy inequality
+    vi: bất đẳng thức Burkholder-Davis-Gundy
+  forms:
+    en: [Burkholder-Davis-Gundy inequalities]
+    vi: []
+  home: P6/04-levy-bdg/05-bdg-inequalities
+  prerequisites: [doob-lp-inequality, quadratic-variation]
+# P7 Mathematical Statistics, Chapter 3
+- id: unbiased-estimator-of-zero
+  term:
+    en: unbiased estimator of zero
+    vi: ước lượng không chệch của số 0
+  forms:
+    en: [unbiased estimators of zero]
+    vi: []
+  home: P7/03-unbiased-estimation/02-unbi-umvu
+  prerequisites: [unbiased-estimator]
+- id: nuisance-parameter
+  term:
+    en: nuisance parameter
+    vi: tham số phiền nhiễu
+  forms:
+    en: [nuisance parameters]
+    vi: []
+  home: P7/03-unbiased-estimation/05-unbi-cramer-rao
+  prerequisites: [statistical-model]
+- id: efficient-information
+  term:
+    en: efficient information
+    vi: thông tin hiệu quả
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/05-unbi-cramer-rao
+  prerequisites: [fisher-information, nuisance-parameter, orthogonal-projection]
+- id: hammersley-chapman-robbins-bound
+  term:
+    en: Hammersley-Chapman-Robbins bound
+    vi: cận Hammersley-Chapman-Robbins
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/06-unbi-hcr
+  prerequisites: [unbiased-estimator, cramer-rao-bound]
+- id: van-trees-inequality
+  term:
+    en: van Trees inequality
+    vi: bất đẳng thức van Trees
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/07-unbi-van-trees
+  prerequisites: [fisher-information, prior-distribution, cramer-rao-bound]
+- id: u-statistic
+  term:
+    en: U-statistic
+    vi: thống kê U
+  forms:
+    en: [U-statistics]
+    vi: []
+  home: P7/03-unbiased-estimation/08-unbi-u-statistics
+  prerequisites: [unbiased-estimator]
+- id: kernel-of-u-statistic
+  term:
+    en: kernel of a U-statistic
+    vi: hạch của thống kê U
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/08-unbi-u-statistics
+  prerequisites: [u-statistic]
+- id: random-effects-model
+  term:
+    en: random effects model
+    vi: mô hình hiệu ứng ngẫu nhiên
+  forms:
+    en: [random effects models]
+    vi: []
+  home: P7/03-unbiased-estimation/09-unbi-random-effects
+  prerequisites: [statistical-model, mean-square]
+- id: variance-component
+  term:
+    en: variance component
+    vi: thành phần phương sai
+  forms:
+    en: [variance components]
+    vi: []
+  home: P7/03-unbiased-estimation/09-unbi-random-effects
+  prerequisites: [random-effects-model]

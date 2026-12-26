@@ -1,0 +1,11 @@
+key: openai2026aq
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "A cubic lower bound for border determinantal complexity of the permanent"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026.pdf
+open: true
+note: Claims that determinants that approximate the permanent of m x m matrices over the complex numbers have a size of at least a constant times m^3. Not refereed.

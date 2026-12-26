@@ -1,7 +1,7 @@
 ---
 title: Cấp như một công cụ
 source: content/T1-elementary-number-theory/12-olympiad-methods/01-oly-orders.md
-source_hash: "bc289328"
+source_hash: "b7055091"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Nếu $n \geq 1$ và $n \mid 2^n - 1$, thì $n = 1$.
 
 ::: proof
 Giả sử $n > 1$, và cho $p$ là ước nguyên tố nhỏ nhất của $n$. Khi đó $p \mid 2^n - 1$, nên $p$ lẻ. Phần 2 của @prop:oly-order-divides cho $p \mid 2 - 1 = 1$, điều này sai.
+:::
+
+::: lean prop:oly-n-divides-2n
 :::
 
 Cũng chứng minh đó cho thấy rằng nếu $n > 1$ chia hết $a^n - 1$, thì ước nguyên tố nhỏ nhất của $n$ chia hết $a - 1$.

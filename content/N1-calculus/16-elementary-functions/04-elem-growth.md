@@ -39,6 +39,9 @@ $$ \frac{\ln x}{x^a} = \frac{t}{a e^t} , $$
 which tends to 0 by @prop:exp-dominates-polynomials with $n = 1$. For the second limit put $x = 1/y$. Then $x^a \ln x = -(\ln y)/y^a$, and $y \to \infty$ as $x \to 0^+$.
 :::
 
+::: lean prop:elem-log-slow
+:::
+
 So $\ln x$ grows more slowly than $\sqrt x$, and more slowly than $x^{0.01}$. Again the limit comes late. At $x = 10^{100}$ we have $\ln x = 230.3$, while $x^{0.01} = 10$. The two meet near $x = 1.3 \times 10^{281}$, where $\ln x = 647.3$. The limit $x \ln x \to 0$ as $x \to 0^+$ gives a value to $x^x = e^{x \ln x}$ at $0^+$: it tends to $e^0 = 1$.
 
 ## A limit for exp
@@ -54,6 +57,9 @@ $$ \lim_{n \to \infty} \Bigl( 1 + \frac{x}{n} \Bigr)^n = e^x . $$
 For $x = 0$ both sides are 1. Let $x \ne 0$ and $n > |x|$, so that $1 + x/n > 0$. Then
 $$ \Bigl( 1 + \frac{x}{n} \Bigr)^n = \exp\Bigl( n \ln\Bigl(1 + \frac xn\Bigr) \Bigr) , \qquad n \ln\Bigl(1 + \frac xn\Bigr) = x \cdot \frac{\ln(1 + h_n) - \ln 1}{h_n} , $$
 with $h_n = x/n \to 0$ and $h_n \ne 0$. The quotient tends to $\ln' 1 = 1$ by @thm:elem-log-derivative, so the exponent tends to $x$. Since $\exp$ is continuous, @cor:cont-sequential gives the limit $e^x$.
+:::
+
+::: lean prop:elem-exp-limit
 :::
 
 For $x = 1$ this is a new proof of @prop:elem-exp-one, once we know that $\ln$ is differentiable. For $x = -1$ it says $(1 - 1/n)^n \to 1/e = 0.367879$. The convergence is slow: for $n = 100$ the value is $0.366032$.

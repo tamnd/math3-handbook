@@ -1,0 +1,77 @@
+---
+title: Counting approximately
+---
+
+L. J. Stockmeyer showed that an oracle in $\mathrm{NP}$ and random coins are enough for a good approximation of a count [@stockmeyer1983].
+
+The idea is to measure a set with random equations. Each equation removes about half of the set. If the set is empty after about $k$ equations, then it had about $2^k$ elements.
+
+## A test with random equations
+
+Let $T \subseteq \{0, 1\}^M$ be a set, and let $k$ independent random equations for $M$ bits be given, as in @sec:shrp-unique. Let $Z_k$ be the number of the words of $T$ that fulfil all of them.
+
+::: lemma lem:shrp-size-test (Is something left?) {lean="none: a variance of a sum of pairwise independent variables, for a family that Mathlib does not have"}
+1. If $|T| \leq \frac18 \cdot 2^k$, then $Z_k \geq 1$ with probability at most $\frac18$.
+2. If $|T| \geq 8 \cdot 2^k$, then $Z_k \geq 1$ with probability at least $\frac78$.
+:::
+
+::: proof
+By @lem:shrp-survivor each word of $T$ survives with probability $2^{-k}$, and for two different words these events are independent. So $Z_k$ has the mean $\mu = |T| \, 2^{-k}$. By Markov's inequality (@thm:markov-inequality) $Z_k \geq 1$ has probability at most $\mu$. This is Part 1. The variance of $Z_k$ is the sum of the variances (@prop:indep-variance-pairwise), and each of them is at most $2^{-k}$. So $\operatorname{Var}(Z_k) \leq \mu$. By @thm:chebyshev-inequality
+$$ \Pr[Z_k = 0] \leq \Pr[|Z_k - \mu| \geq \mu] \leq \frac{\operatorname{Var}(Z_k)}{\mu^2} \leq \frac{1}{\mu} \leq \frac18 $$
+in Part 2.
+:::
+
+For sizes between $\frac18 \cdot 2^k$ and $8 \cdot 2^k$ the lemma says nothing. So the test finds $|T|$ up to a constant factor. A trick makes the factor small. If $|T|$ is known up to a factor $c$ and $T = S^\ell$ is the set of all lists of $\ell$ elements of $S$, then $|T| = |S|^\ell$, and $|S|$ is known up to the factor $c^{1/\ell}$.
+
+## Stockmeyer's theorem
+
+::: theorem thm:shrp-stockmeyer (Stockmeyer) {lean="none: Mathlib has no class of counting functions and no machines with an oracle in NP"}
+Let $f \in \mathrm{\#P}$, and let $p \geq 1$ be a polynomial. There is a probabilistic machine in polynomial time with an oracle in $\mathrm{NP}$ that computes for each $x$ of length $n$ a rational number $F$ with
+$$ \left( 1 - \frac{1}{p(n)} \right) f(x) \leq F \leq \left( 1 + \frac{1}{p(n)} \right) f(x) $$ {#eq:shrp-stockmeyer}
+with probability at least $1 - 2^{-n}$.
+:::
+
+::: proof
+Let $m = q(n)$ be the length of the certificates. We may assume $m \geq 1$, since we can put the letter $0$ before each certificate. Let $B \in \mathrm{P}$ be the set for $f$, and let $S = \{y \in \{0, 1\}^m : \langle x, y \rangle \in B\}$. So $f(x) = |S|$. Write $p$ for $p(n)$.
+
+*Zero.* The machine asks if $S$ is empty. If it is, the machine answers $F = 0$, and this is exact. From now on $|S| \geq 1$.
+
+*The tests.* Let $\ell = 12 p$, $M = m \ell$ and $T = S^\ell \subseteq \{0, 1\}^M$. For each $k \in \{1, \dots, M + 3\}$ the machine makes $t = 4 (M + 3 + n)$ independent tests. In a test it draws $k$ random equations for $M$ bits, and it asks if some word of $T$ fulfils them. This is a question to a set in $\mathrm{NP}$, since a certificate is the word itself. The question contains $x$, $1^{\ell}$ and the equations, which are $k (M + 1)$ bits.
+
+*The votes.* We call $k$ *low* if $|T| \geq 8 \cdot 2^k$, and *high* if $|T| \leq \frac18 \cdot 2^k$. For a low $k$ a test says "no" with probability at most $\frac18$, and for a high $k$ it says "yes" with probability at most $\frac18$. By @thm:hoeffding at least half of the $t$ tests are wrong with probability at most
+$$ \exp \left( - \frac{2 (\frac38 t)^2}{t} \right) = \exp \left( - \frac{9 t}{32} \right) = \exp \left( - \frac98 (M + 3 + n) \right) . $$
+There are $M + 3$ values of $k$, and $M + 3 \leq \exp(M + 3)$. So with probability at least $1 - 2^{-n}$ the majority is right for all low and all high $k$ at the same time. We assume this from now on.
+
+*The first "no".* Let $k^*$ be the least $k$ without a majority for "yes". It exists: $k = M + 3$ is high, since $|T| \leq 2^M$. The number $k^*$ is not low, so $|T| < 8 \cdot 2^{k^*}$. If $k^* \geq 2$, then $k^* - 1$ is not high, so $|T| > \frac{1}{16} \cdot 2^{k^*}$. For $k^* = 1$ this is true because $|T| \geq 1$.
+
+*The root.* Let $R = 2^{k^* / \ell}$. We take roots of order $\ell$ in the two bounds and get
+$$ 2^{-3/\ell} \, |S| < R < 2^{4/\ell} \, |S| . $$ {#eq:shrp-root}
+Since $2^t \leq 1 + t$ for $0 \leq t \leq 1$, the right factor is at most $1 + \frac{1}{3p}$. And $2^{-3/\ell} = 2^{-1/(4p)} \geq 1 - \frac{1}{4p}$, since $2^{-t} \geq 1 - t$ for $t \geq 0$.
+
+*Rounding.* Let $j$ be the least number with $2^j \geq 2p$, and let $F$ be the least multiple of $2^{-j}$ with $F^\ell \geq 2^{k^*}$. A binary search with integers of polynomial length finds it. Since $R \geq 1$, we have $R \leq F \leq R + \frac{1}{2p} \leq (1 + \frac{1}{2p}) R$. So
+$$ F \leq \left( 1 + \frac{1}{2p} \right) \left( 1 + \frac{1}{3p} \right) |S| \leq \left( 1 + \frac{1}{p} \right) |S| , \qquad F \geq \left( 1 - \frac{1}{4p} \right) |S| . $$
+:::
+
+::: example ex:shrp-stockmeyer (A set with 1000 elements)
+Let $|S| = 1000$. For $\ell = 1$ the values $k \leq 6$ are low, because $8 \cdot 2^6 = 512$, and the values $k \geq 13$ are high, because $\frac18 \cdot 2^{13} = 1024$. So $k^*$ lies between $7$ and $13$, and $R$ between $128$ and $8192$.
+
+For $\ell = 120$ we have $\log |T| \approx 1195.9$. The values $k \leq 1192$ are low and the values $k \geq 1199$ are high. So $1193 \leq k^* \leq 1199$, and $R$ lies between $983$ and $1019$. This is within $2$ percent of $|S|$.
+:::
+
+## The third level
+
+A quantifier can choose the equations in the place of the coins, and a second quantifier can check them. A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$. The proof is @exr:shrp-third-level. So approximate counting belongs to the third level.
+
+@fig:shrp-scale compares the two ways to count, with $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$.
+
+::: figure fig:shrp-scale {fig=d14-shrp-scale width=0.95}
+Classes from left to right, each contained in the next. A machine with the power of $\Delta_3^p$ counts approximately. Exact counts are the oracle of $\mathrm{P}^{\mathrm{\#P}}$, which contains the whole hierarchy.
+:::
+
+The last inclusion in the figure holds since $\mathrm{P}^{\mathrm{\#P}} = \mathrm{P}^{\mathrm{PP}}$ (@exr:shrp-pp-oracle) and $\mathrm{PP} \subseteq \mathrm{PSPACE}$ (@prop:bppr-pp).
+
+::: check chk:shrp-approximate
+1. Why does the machine ask if $S$ is empty before all other steps? Which step of the proof uses $|S| \geq 1$?
+2. Let $p = 1$, $m = 5$ and $n = 10$. What are $\ell$, $M$ and $t$, and for how many values of $k$ does the machine make tests?
+3. Suppose that we know $|T|$ up to the factor $8$ and use $\ell = 1$. Up to which factor do we know $|S|$ then, and up to which factor for $\ell = 3$?
+:::

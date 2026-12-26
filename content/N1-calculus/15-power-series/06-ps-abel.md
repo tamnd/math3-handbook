@@ -68,12 +68,18 @@ With $\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$, eac
 9. if $\lfloor (P - E)/10^g \rfloor = \lfloor (P + E)/10^g \rfloor$, return this integer; otherwise run again with a larger $g$
 :::
 
+::: lean alg:machin
+:::
+
 ::: proposition prop:ps-machin-correct (The digits are correct)
 If @alg:machin returns an integer $D$, then $D = \lfloor 10^n \pi \rfloor$, so $D$ is 3 followed by the first $n$ decimal digits of $\pi$.
 :::
 
 ::: proof
 For integers $u \ge 0$ and $b, c \ge 1$, $\lfloor \lfloor u/b \rfloor / c \rfloor = \lfloor u/(bc) \rfloor$. So in the loop $t = \lfloor S/m^{2k+1} \rfloor$, and the number added in step 5 is $\lfloor S/((2k + 1) m^{2k+1}) \rfloor$, the exact term $S/((2k + 1) m^{2k+1})$ of $S \arctan(1/m)$ rounded down, with an error in $[0, 1)$. The loop stops when $t = 0$, that is when $S/m^{2k+1} < 1$ for $k = K_m$. The terms of the series alternate and decrease, so by @eq:ser-alternating-bound the tail from the term $K_m$ on is less than the term $K_m$ itself, which is less than 1. Together, $|a_m - S \arctan(1/m)| < K_m + 1$. By @eq:ps-machin, $S\pi = 16 S \arctan \frac15 - 4 S \arctan \frac{1}{239}$, so $|P - S\pi| < E$. Divide by $10^g$: the number $10^n \pi$ lies strictly between $(P - E)/10^g$ and $(P + E)/10^g$. So $\lfloor 10^n \pi \rfloor$ lies between the two equal integer parts of step 9.
+:::
+
+::: lean prop:ps-machin-correct
 :::
 
 The Go function `ArctanInv` is the loop of steps 3 to 6 with integers of `math/big`.

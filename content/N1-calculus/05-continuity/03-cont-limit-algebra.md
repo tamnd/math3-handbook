@@ -31,6 +31,9 @@ Let $f$, $g$ and $h$ be functions on $D$ with $f(x) \le g(x) \le h(x)$ for all $
 For a sequence $x_n \to a$ in $D$ with $x_n \ne a$, the terms $x_n$ are near $a$ for large $n$, so $f(x_n) \le g(x_n) \le h(x_n)$ for large $n$. Both outer sequences tend to $L$, and @thm:squeeze gives $g(x_n) \to L$. Then @thm:sequential-criterion gives the limit of $g$.
 :::
 
+::: lean prop:cont-squeeze
+:::
+
 In the same way @prop:limit-preserves-le gives: if $f(x) \le g(x)$ for $x$ near $a$ and both limits exist, then $\lim_{x \to a} f(x) \le \lim_{x \to a} g(x)$.
 
 ::: example ex:cont-limit-algebra (Limits by the rules)

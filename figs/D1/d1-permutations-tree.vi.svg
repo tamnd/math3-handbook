@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.93pt" height="179.04pt" viewBox="0 0 252.93 179.04">
 <!-- figure d1-permutations-tree from figs/D1/d1-permutations-tree.py, function tree; fig:permutations-tree -->
-<metadata id="m3-figure">{"name": "d1-permutations-tree", "source": "figs/D1/d1-permutations-tree.py", "function": "tree", "labels": ["fig:permutations-tree"], "sha256": "949c92260734df93f79223d456df88653e1e0ac44c2f779f3c1c5d49a1ce18c5", "alt": "A tree drawn from left to right. The root has three branches to the first letters a, b, c. Each of these has two branches to the letters that remain, and each of those one branch to the last letter. The six leaves on the right read abc, acb, bac, bca, cab, cba from top to bottom. Under the levels: 3 options, 2 options, 1 option, 6 permutations."}</metadata>
+<metadata id="m3-figure">{"name": "d1-permutations-tree", "source": "figs/D1/d1-permutations-tree.py", "function": "tree", "labels": ["fig:permutations-tree"], "sha256": "939c21edfebde1b5668fceb05a7d55dcf50aebd486a6a7ebe4765f999c1d672d", "alt": "A tree drawn from left to right. The root has three branches to the first letters a, b, c. Each of these has two branches to the letters that remain, and each of those one branch to the last letter. The six leaves on the right read abc, acb, bac, bca, cab, cba from top to bottom. Under the levels: 3 options, 2 options, 1 option, 6 leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

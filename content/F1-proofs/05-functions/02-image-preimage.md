@@ -11,6 +11,9 @@ Let $f \colon A \to B$ and let $S \subseteq A$. The **image** of $S$ under $f$ i
 $$ f(S) = \{f(s) \mid s \in S\} = \{b \in B \mid b = f(s) \text{ for some } s \in S\} . $$
 :::
 
+::: lean def:fun-image
+:::
+
 So the range of @def:fun-range is the image $f(A)$ of the whole domain. In words, $b \in f(S)$ means that some element of $S$ maps to $b$. To prove $b \in f(S)$, you name such an element.
 
 ::: example ex:fun-image-square (Images under squaring)
@@ -28,6 +31,9 @@ Part 2 is the left panel of @fig:image-preimage. The image of an interval need n
 ::: definition def:preimage (Preimage)
 Let $f \colon A \to B$ and let $T \subseteq B$. The **preimage** of $T$ under $f$ is the set
 $$ f^{-1}(T) = \{a \in A \mid f(a) \in T\} . $$
+:::
+
+::: lean def:preimage
 :::
 
 In words, $a \in f^{-1}(T)$ means $f(a) \in T$. This line is all you need to work with preimages. It turns a statement about $a$ and $f^{-1}(T)$ into a statement about $f(a)$ and $T$.
@@ -95,6 +101,9 @@ $$ f(f^{-1}(T)) \subseteq T \qquad\text{and}\qquad S \subseteq f^{-1}(f(S)) . $$
 
 ::: proof
 Let $b \in f(f^{-1}(T))$. Then $b = f(a)$ for some $a \in f^{-1}(T)$. This means $f(a) \in T$, so $b \in T$. For the second inclusion, let $s \in S$. Then $f(s) \in f(S)$, which means $s \in f^{-1}(f(S))$.
+:::
+
+::: lean prop:fun-image-preimage
 :::
 
 Both inclusions can be proper. For $f(x) = x^2$ on $\mathbb{R}$, take $T = [-1, 1]$. Then $f^{-1}(T) = [-1, 1]$, and $f(f^{-1}(T)) = [0, 1] \neq T$: the negative part of $T$ is not in the range. Take $S = [0, 1]$. Then $f(S) = [0, 1]$, and $f^{-1}(f(S)) = [-1, 1] \neq S$: the preimage brings back the negative numbers with the same squares.

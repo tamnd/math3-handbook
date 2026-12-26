@@ -53,7 +53,7 @@ That all four zeros lie on one circle is no accident. Weil proved in 1948 that t
 
 *Stated, not proved here* [@weil1948b]. *Let $g$ be squarefree of degree $n \geq 1$. Each zero $u$ of $L(u, g)$ with $u \neq \pm1$ has $\lvert u \rvert = q^{-1/2}$.*
 
-With $u = q^{-s}$ this says $\operatorname{Re}s = \frac12$. So the Riemann hypothesis is a theorem in the right column. In @fig:lpos-zeta there are the zeros for many $g$. The proof of Weil uses the geometry of the curve $y^2 = g(x)$. For polynomials of degree $3$ @exr:lpos-weil-cubic derives the exact radius from a weaker estimate. The book [@rosen2002] has a proof that needs no geometry of surfaces.
+With $u = q^{-s}$ this says $\operatorname{Re}s = \frac12$. So the Riemann hypothesis is a theorem in the right column. For the left column a preprint of OpenAI, dated December 11, 2026, claims a proof [@openai2026da]. It is not refereed at the time of writing, and this chapter does not use it. In @fig:lpos-zeta there are the zeros for many $g$. The proof of Weil uses the geometry of the curve $y^2 = g(x)$. For polynomials of degree $3$ @exr:lpos-weil-cubic derives the exact radius from a weaker estimate. The book [@rosen2002] has a proof that needs no geometry of surfaces.
 
 ::: figure fig:lpos-zeta {fig=t5-lpos-zeta width=0.95}
 The zeros of $L(u, g)$ for all monic squarefree $g$ over $\mathbb{F}_3$ of degree $3$ (left) and of degree $5$ (right). There are $18$ and $162$ polynomials, and many have the same L-function. All zeros lie on the circle of radius $3^{-1/2}$. The dotted circle has the radius $1$.

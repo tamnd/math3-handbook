@@ -44,7 +44,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers and classic books. Every exercise has a solution or a hint at the end of its chapter.
 
-This book has no boxes with Lean code. Many of its theorems are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean, and Sections 3.9 and 6.8 compare the rules of this book with the rules of Lean.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean, and Sections 3.9 and 6.8 compare the rules of this book with the rules of Lean.
 
 ## How to read
 

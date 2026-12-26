@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.65pt" height="151.92pt" viewBox="0 0 369.65 151.92">
 <!-- figure a10-spsq-extension from figs/A10/a10-spsq-extension.py, function extension; fig:spsq-extension -->
-<metadata id="m3-figure">{"name": "a10-spsq-extension", "source": "figs/A10/a10-spsq-extension.py", "function": "extension", "labels": ["fig:spsq-extension"], "sha256": "162c7ca23a7089b427c6015fa9f08fba9c351dd77bae813a60ff0b12b6621910"}</metadata>
+<metadata id="m3-figure">{"name": "a10-spsq-extension", "source": "figs/A10/a10-spsq-extension.py", "function": "extension", "labels": ["fig:spsq-extension"], "sha256": "162c7ca23a7089b427c6015fa9f08fba9c351dd77bae813a60ff0b12b6621910", "alt": "Left: the elements 0, 1, 2 and 3 of the group Z mod 4 on a circle. The dots 0 and 2 are filled, 1 and 3 are hollow. Four colored arrows lead from 0 to 1, 2, 3 and back to 0. Right: the four elements of the sum of two copies of Z mod 2 at the corners of a square. The dots (0, 0) and (0, 1) are filled, (1, 0) and (1, 1) are hollow. Two colored arrows lead from (0, 0) to (1, 0) and back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,6 +10,9 @@ The hotel of the opening has one room for each natural number. Which sets of gue
 A set $A$ is **countably infinite** if $A \approx \mathbb{N}$. A set is **countable** if it is finite or countably infinite.
 :::
 
+::: lean def:countable
+:::
+
 A bijection $f \colon \mathbb{N} \to A$ is a list $f(0), f(1), f(2), \dots$ of the elements of $A$ in which each element appears exactly once. So a countably infinite set is a set whose elements you can list as a sequence. By @ex:card-even-numbers and @ex:card-integers, the even numbers and the integers are countably infinite. Some books use the word "countable" only for countably infinite sets, and some say "denumerable"; in this book countable sets include the finite ones.
 
 The first fact is that $\mathbb{N}$ has no infinite subsets of a smaller size.
@@ -51,6 +54,9 @@ For a set $A$, the following are equivalent.
 (3) implies (2). If $A$ is empty, the empty function is injective. Otherwise let $g \colon \mathbb{N} \to A$ be surjective. For $a \in A$ the set $g^{-1}(\{a\})$ is a nonempty subset of $\mathbb{N}$, so it has a least element by @thm:well-ordering. Let $f(a)$ be this least element. Then $g(f(a)) = a$ for each $a \in A$. So $g$ is a left inverse of $f$, and $f$ is injective by @prop:left-inverse-injective.
 :::
 
+::: lean prop:countable-iff-injection
+:::
+
 Form (3) is the list form: $g(0), g(1), g(2), \dots$ is a list of the elements of $A$ in which each element appears at least once. The last step of the proof removes the repeats: it keeps each element at its first place in the list. This choice of "first place" is a rule, so the proof needs no axiom of choice.
 
 ::: corollary cor:card-subset-countable (Subsets of countable sets)
@@ -61,12 +67,18 @@ Each subset of a countable set is countable.
 Let $S \subseteq A$ and let $f \colon A \to \mathbb{N}$ be injective. Then $f$ restricted to $S$ is injective, so $S$ is countable by @prop:countable-iff-injection.
 :::
 
+::: lean cor:card-subset-countable
+:::
+
 ::: corollary cor:card-image-countable (Images of countable sets)
 Let $A$ be countable and $f \colon A \to B$ surjective. Then $B$ is countable.
 :::
 
 ::: proof
 If $A$ is empty, so is $B$. Otherwise there is a surjection $g \colon \mathbb{N} \to A$. Then $f \circ g \colon \mathbb{N} \to B$ is surjective by @prop:comp-surjective, so $B$ is countable by @prop:countable-iff-injection.
+:::
+
+::: lean cor:card-image-countable
 :::
 
 ## The pairs of natural numbers
@@ -91,6 +103,9 @@ If $m + n = d$, then $0 \leq n \leq d$, so $\pi(m, n) = T(d) + n$ lies in $B_d$.
 Injective: let $\pi(m, n) = \pi(m', n') = p$. Then $p$ lies in $B_{m + n}$ and in $B_{m' + n'}$, so $m + n = m' + n' = d$. Then $n = p - T(d) = n'$, and $m = d - n = m'$.
 
 Surjective: let $p \in \mathbb{N}$, and let $B_d$ be its block. Put $n = p - T(d)$, which lies in $\{0, \dots, d\}$, and $m = d - n \geq 0$. Then $\pi(m, n) = T(d) + n = p$.
+:::
+
+::: lean prop:card-pairing
 :::
 
 ::: example ex:card-pairing-compute (Pairing by hand)
@@ -136,6 +151,9 @@ The set $\mathbb{Q}$ is countably infinite.
 Let $P = \{1, 2, 3, \dots\}$. The function $q \colon \mathbb{Z} \times P \to \mathbb{Q}$, $q(a, b) = a / b$, is surjective, since each rational number is a fraction of an integer and a positive integer. The set $\mathbb{Z} \times P$ is countably infinite: with the bijection $z \colon \mathbb{N} \to \mathbb{Z}$ of @ex:card-integers, the function $(m, n) \mapsto (z(m), n + 1)$ is a bijection from $\mathbb{N} \times \mathbb{N}$ to $\mathbb{Z} \times P$, and $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ by @prop:card-pairing. So $\mathbb{Q}$ is countable by @cor:card-image-countable. It is infinite by @prop:card-nat-infinite, since $\mathbb{N} \subseteq \mathbb{Q}$. A countable infinite set is countably infinite.
 :::
 
+::: lean thm:rationals-countable
+:::
+
 The proof lists each rational number many times, since $\frac12 = \frac24 = \frac36$, and @prop:countable-iff-injection removes the repeats. @fig:rationals-grid does the same by hand for the positive rationals. It writes $a/b$ in column $a$ and row $b$, walks along the diagonals, and skips each fraction that is not in lowest terms. The list begins
 $$ 1, \ \tfrac12, \ 2, \ 3, \ \tfrac13, \ \tfrac14, \ \tfrac23, \ \tfrac32, \ 4, \ 5, \ \tfrac15, \ \dots $$
 If $r_1, r_2, r_3, \dots$ is this list, then $0, r_1, -r_1, r_2, -r_2, \dots$ lists all of $\mathbb{Q}$, each number once.
@@ -164,6 +182,9 @@ Lowest terms. The root $\frac11$ is in lowest terms. Let $\frac ab$ be in lowest
 Each rational appears. Let $\frac ab$ be in lowest terms, with $a, b \geq 1$. We use strong induction on $a + b$ (@thm:strong-induction). If $a = b$, then $a = b = 1$, and $\frac11$ is the root. If $a < b$, then $\frac{a}{b - a}$ is in lowest terms (a common divisor of $a$ and $b - a$ divides $b$) and has the smaller sum $b$. By the hypothesis it appears in the tree, and its left child is $\frac{a}{a + (b - a)} = \frac ab$. If $a > b$, then $\frac{a - b}{b}$ appears in the same way, and its right child is $\frac ab$.
 
 Each rational appears once. A left child $\frac{a}{a + b}$ is less than 1, a right child $\frac{a + b}{b}$ is more than 1, and the root equals 1. So $\frac11$ appears only at the root, a fraction less than 1 appears only as a left child, and a fraction more than 1 appears only as a right child. Suppose that some fraction appears at two places in the tree, and take one, $\frac ab$, with $a + b$ as small as possible. It is not $\frac11$. Say $a < b$. Then both places are left children, and their parents both hold $\frac{a}{b - a}$. The two parents are different places, since one place has one left child. So $\frac{a}{b - a}$ appears twice, with the smaller sum $b$. This contradicts the choice of $\frac ab$. The case $a > b$ is the same, with right children.
+:::
+
+::: lean prop:card-calkin-wilf
 :::
 
 Read the tree level by level: $\frac11, \frac12, \frac21, \frac13, \frac32, \frac23, \frac31, \frac14, \frac43, \frac35, \dots$ This is a bijection from $\mathbb{N}$ to the positive rationals. To compute it, keep a list. Start with the root, and for each fraction of the list in turn, put its two children at the end.

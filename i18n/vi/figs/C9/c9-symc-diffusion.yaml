@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-symc-diffusion.py in Vietnamese.
+'(a)~start': '(a)~lúc bắt đầu'
+'(b)~after round 1': '(b)~sau vòng 1'
+'(c)~after ShiftRows': '(c)~sau ShiftRows'
+'(d)~after round 2': '(d)~sau vòng 2'
+alt:
+  c9-symc-diffusion: "Bốn hình vuông, mỗi hình gồm bốn nhân bốn byte, cho thấy hiệu của hai trạng thái. Trong hình thứ nhất, hai trạng thái chỉ khác nhau ở byte góc trên bên trái. Trong hình thứ hai, cột thứ nhất được tô màu, gồm bốn byte. Trong hình thứ ba, bốn byte được tô màu nằm trong bốn cột khác nhau. Trong hình cuối, cả mười sáu byte đều được tô màu."

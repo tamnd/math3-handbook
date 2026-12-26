@@ -10,6 +10,9 @@ $$ A = Q\Lambda Q^{\mathsf T} $$
 with $Q$ orthogonal and $\Lambda$ diagonal. The diagonal entries $\lambda_1, \dots, \lambda_n$ of $\Lambda$ are the eigenvalues of $A$, and the columns $\mathbf{q}_1, \dots, \mathbf{q}_n$ of $Q$ are orthonormal eigenvectors: $A\mathbf{q}_k = \lambda_k\mathbf{q}_k$.
 :::
 
+::: lean def:spectral-decomposition
+:::
+
 The last sentence follows from $AQ = Q\Lambda Q^{\mathsf T}Q = Q\Lambda$: column $k$ of $AQ$ is $A\mathbf{q}_k$, and column $k$ of $Q\Lambda$ is $\lambda_k\mathbf{q}_k$. Conversely, $n$ orthonormal eigenvectors put as the columns of $Q$ give $AQ = Q\Lambda$, and so $A = Q\Lambda Q^{\mathsf T}$. A spectral decomposition is a diagonalization $A = S\Lambda S^{-1}$ of Chapter 8 in which the matrix of eigenvectors is orthogonal, so that its inverse is its transpose.
 
 ## The theorem
@@ -61,6 +64,9 @@ Each $P_k = \mathbf{q}_k\mathbf{q}_k^{\mathsf T}$ is symmetric, has rank 1, sati
 
 ::: proof
 The product of an $n \times n$ matrix with columns $\mathbf{c}_k$ and an $n \times n$ matrix with rows $\mathbf{r}_k^{\mathsf T}$ is $\sum_k \mathbf{c}_k\mathbf{r}_k^{\mathsf T}$, by the column times row form of the product of Chapter 3. With $\mathbf{c}_k = \lambda_k\mathbf{q}_k$ and $\mathbf{r}_k = \mathbf{q}_k$ this is the first formula. Apply it to $\mathbf{x}$, with $\mathbf{q}_k^{\mathsf T}\mathbf{x} = \mathbf{q}_k \cdot \mathbf{x}$, for the second. Next, $P_jP_k = \mathbf{q}_j(\mathbf{q}_j^{\mathsf T}\mathbf{q}_k)\mathbf{q}_k^{\mathsf T}$, and $\mathbf{q}_j^{\mathsf T}\mathbf{q}_k$ is 1 for $j = k$ and 0 otherwise. The sum of the $P_k$ is $QIQ^{\mathsf T} = I$.
+:::
+
+::: lean prop:spectral-sum
 :::
 
 The matrix $P_k$ sends $\mathbf{x}$ to $(\mathbf{q}_k \cdot \mathbf{x})\mathbf{q}_k$, the orthogonal projection of $\mathbf{x}$ onto the line of $\mathbf{q}_k$ from Chapter 1. So @eq:spectral-sum says how $A$ acts: split $\mathbf{x}$ into its pieces along the eigenvector lines, stretch each piece by its eigenvalue, and add. @fig:spectral-rank-one does this for the matrix $S$ of @fig:symmetric-opening.

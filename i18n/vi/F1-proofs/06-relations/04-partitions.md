@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch
 source: content/F1-proofs/06-relations/04-partitions.md
-source_hash: "60e0ced9"
+source_hash: "8907bd1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **phân hoạch** của một tập $A$ là một tập $\mathcal{P}$ gồ
 1. mỗi khối khác rỗng;
 2. hai khối khác nhau thì rời nhau: nếu $S, T \in \mathcal{P}$ và $S \neq T$, thì $S \cap T = \varnothing$;
 3. hợp của các khối là $A$: mỗi $a \in A$ nằm trong một khối nào đó.
+:::
+
+::: lean def:partition
 :::
 
 Điều kiện 2 và 3 cùng nhau nói rằng mỗi phần tử của $A$ nằm trong đúng một khối.
@@ -67,6 +70,9 @@ Một tập ba phần tử có đúng năm quan hệ tương đương.
 
 ::: proof
 Theo @thm:equivalence-partition, các quan hệ tương đương trên một tập tương ứng một đối một với các phân hoạch của nó. Một tập ba phần tử có năm phân hoạch, theo @ex:rel-partitions-small.
+:::
+
+::: lean cor:rel-count-equivalences
 :::
 
 Số phân hoạch của một tập $n$ phần tử là số Bell $B_n$. Các giá trị đầu tiên là $B_1 = 1$, $B_2 = 2$, $B_3 = 5$, $B_4 = 15$ và $B_5 = 52$. @exr:rel-five-equivalences yêu cầu bạn kiểm tra $B_4 = 15$.

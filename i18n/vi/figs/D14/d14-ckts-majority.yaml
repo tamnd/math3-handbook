@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-ckts-majority.py in Vietnamese.
+alt:
+  d14-ckts-majority: "Một mạch được vẽ từ trái sang phải. Ở bên trái là các đầu vào a, b, c, đầu vào này ở dưới đầu vào kia. Các mũi tên đi từ a và b tới một cổng có dấu cộng trong vòng tròn, tên là d, và từ b và c tới một cổng thứ hai như vậy, tên là e. Các mũi tên từ d và e đi tới một cổng được tô màu có dấu của phép “và”. Một mũi tên từ cổng này và một đường gấp khúc dài từ b, cắt mũi tên từ c và chạy bên dưới các cổng khác, đi tới một cổng cuối cùng có dấu cộng trong vòng tròn. Một mũi tên từ cổng đó đi tới dòng chữ maj(a, b, c)."

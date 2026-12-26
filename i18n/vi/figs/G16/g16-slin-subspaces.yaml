@@ -1,0 +1,9 @@
+# The labels of figs/G16/g16-slin-subspaces.py in Vietnamese.
+'isotropic,': 'đẳng hướng,'
+'symplectic': 'symplectic'
+'isotropic': 'đẳng hướng'
+'Lagrangian': 'Lagrange'
+'coisotropic': 'đối đẳng hướng'
+'coisotropic,': 'đối đẳng hướng,'
+alt:
+  g16-slin-subspaces: "Sáu hình vuông nhỏ, mỗi hình gồm bốn ô, nằm trong năm cột ứng với các số chiều từ 0 đến 4. Số chiều 2 có hai hình, Lagrange ở trên và symplectic ở dưới, mỗi hình có một mũi tên quay lại chính nó. Các mũi tên hai đầu nối các số chiều 1 và 3, và nối 0 và 4."

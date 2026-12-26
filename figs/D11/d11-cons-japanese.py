@@ -62,7 +62,7 @@ def pos(r, j):
 ALT = ("Two triangles of circles with seven rows, one to seven circles per row. Left: in each row one circle is a "
        "filled dot: places 1; 1; 3; 1; 3; 5; 7 from the left. A heavy path goes down from the top and passes through "
        "three filled dots. Dashed lines cut the rows into groups 1, 2 to 3, and 4 to 7. Right: the same triangle "
-       "with a number in each circle, from 0 to 3; the bottom row is all 3.")
+       "with a number in each circle, from 1 to 3; the bottom row is all 3.")
 
 
 @figure("d11-cons-japanese", size=(FULL, 2.6), panels=2, alt=ALT)

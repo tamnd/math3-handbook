@@ -1,7 +1,7 @@
 ---
 title: Tính liên tục
 source: content/N1-calculus/05-continuity/04-cont-continuity.md
-source_hash: "20967959"
+source_hash: "79745aa8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ |f(x) - f(a)| < \varepsilon \quad\text{với mọi } x \in D \text{ mà } |x 
 Nếu $f$ không liên tục tại $a$ thì $f$ gián đoạn tại $a$, và $a$ là một điểm gián đoạn của $f$.
 :::
 
+::: lean def:continuous-at
+:::
+
 Định nghĩa này khác @def:function-limit ở hai chỗ: $a$ phải thuộc $D$, và $L$ là $f(a)$. Nếu $a$ là một điểm của $D$ mà có các điểm khác của $D$ gần nó tùy ý, thì hai định nghĩa trùng nhau: $f$ liên tục tại $a$ đúng khi $\lim_{x \to a} f(x) = f(a)$. Đây là dạng ta dùng nhiều nhất. Nếu gần $a$ không có điểm nào khác của $D$, như $a = 1$ trong $D = \{1, 2, 3\}$, thì một $\delta$ nhỏ chỉ để lại $x = a$, và mọi $f$ đều liên tục tại $a$.
 
 ::: definition def:continuous-on (Liên tục trên một tập)
 Cho $f : D \to \mathbb{R}$ và $S \subseteq D$. Hàm $f$ liên tục trên $S$ nếu nó liên tục tại mọi điểm của $S$. Một **hàm liên tục** là một hàm liên tục tại mọi điểm của miền xác định của nó.
+:::
+
+::: lean def:continuous-on
 :::
 
 Nhờ @thm:sequential-criterion, tính liên tục là một khẳng định về dãy, và ta dùng nó theo cách này trong hầu hết các chứng minh.
@@ -45,12 +51,18 @@ Cho $f$ và $g$ liên tục tại $a \in D$. Khi đó $f + g$, $cf$ với mỗi 
 Cho $x_n \to a$ trong $D$. Theo @cor:cont-sequential, $f(x_n) \to f(a)$ và $g(x_n) \to g(a)$. Khi đó @thm:limit-algebra cho $f(x_n) + g(x_n) \to f(a) + g(a)$, và tương tự cho $cf$ và $fg$, nên @cor:cont-sequential cho tính liên tục. Với $f/g$, miền xác định là tập các $x \in D$ mà $g(x) \ne 0$, và với một dãy trong miền này, $g(x_n) \to g(a) \ne 0$, nên $f(x_n)/g(x_n) \to f(a)/g(a)$.
 :::
 
+::: lean thm:continuity-algebra
+:::
+
 ::: proposition prop:polynomials-continuous (Đa thức là hàm liên tục)
 Mỗi đa thức $p(x) = c_0 + c_1 x + \dots + c_k x^k$ liên tục trên $\mathbb{R}$. Mỗi hàm hữu tỉ $p/q$, với $p$ và $q$ là đa thức, liên tục tại mọi $a$ mà $q(a) \ne 0$.
 :::
 
 ::: proof
 Một hàm hằng là liên tục, với $\delta$ bất kỳ. Hàm $x \mapsto x$ liên tục, với $\delta = \varepsilon$. Theo @thm:continuity-algebra và quy nạp theo $j$, mỗi lũy thừa $x^j = x \cdot x^{j - 1}$ liên tục, nên mỗi $c_j x^j$ liên tục, và tổng của chúng cũng vậy. Khẳng định về $p/q$ là phần thương của @thm:continuity-algebra.
+:::
+
+::: lean prop:polynomials-continuous
 :::
 
 Có những hàm không dựng được từ $x$ bằng bốn phép toán. Với chúng, ta trở lại định nghĩa.
@@ -76,6 +88,9 @@ Cho $g : D \to \mathbb{R}$ và $f : E \to \mathbb{R}$ với $g(x) \in E$ với m
 Cho $\varepsilon > 0$. Vì $f$ liên tục tại $b$ nên có một $\eta > 0$ sao cho $|f(y) - f(b)| < \varepsilon$ với mọi $y \in E$ mà $|y - b| < \eta$. Vì $g$ liên tục tại $a$, áp dụng với $\eta$ thay cho $\varepsilon$, nên có một $\delta > 0$ sao cho $|g(x) - b| < \eta$ với mọi $x \in D$ mà $|x - a| < \delta$. Với mỗi $x$ như vậy, đặt $y = g(x)$: khi đó $y \in E$ và $|y - b| < \eta$, nên $|f(g(x)) - f(g(a))| < \varepsilon$.
 :::
 
+::: lean thm:composition-continuous
+:::
+
 Chẳng hạn $\sqrt{1 + x^2}$ liên tục trên $\mathbb{R}$: nó là căn bậc hai của một đa thức có giá trị dương. Tương tự, $|p(x)|$ liên tục với mọi đa thức $p$. Tính liên tục cũng giữ dấu của một giá trị ở gần điểm đang xét, và Chương 6 dùng sự kiện này trong chứng minh định lý giá trị trung gian.
 
 ::: proposition prop:cont-sign (Hàm liên tục giữ dấu gần một điểm)
@@ -84,6 +99,9 @@ Cho $f$ liên tục tại $a$ với $f(a) > 0$. Khi đó có một $\delta > 0$ 
 
 ::: proof
 Áp dụng @def:continuous-at với $\varepsilon = f(a)/2$. Với $|x - a| < \delta$, ta có $f(x) > f(a) - \varepsilon = f(a)/2$.
+:::
+
+::: lean prop:cont-sign
 :::
 
 ::: pitfall pit:cont-limit-of-composition
