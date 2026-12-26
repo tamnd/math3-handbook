@@ -42,11 +42,11 @@ because each term is a product of two numbers that are at least 0. The value $\m
 2. First let $F \in \mathcal{F}$, and let $\chi^F$ be the midpoint of two points $p, q \in P_{\mathcal{F}}$. All points of $P_{\mathcal{F}}$ have coordinates from 0 to 1. A mean of two such numbers is 0 only if both are 0, and it is 1 only if both are 1. So $p = q = \chi^F$, and $\chi^F$ is a corner. Now let $x$ be a corner, and write $x = \sum_F \lambda_F \chi^F$ as a convex combination. Take a set $G$ with $\lambda_G > 0$. If $\lambda_G = 1$, then $x = \chi^G$. If $\lambda_G < 1$, then $x = \lambda_G \chi^G + (1 - \lambda_G) r$ with $r = \sum_{F \ne G} \frac{\lambda_F}{1 - \lambda_G} \chi^F \in P_{\mathcal{F}}$. Since $x$ is a corner, $\chi^G = r = x$.
 :::
 
+@fig:pldy-hull shows the example. Two of the incidence vectors differ in four coordinates by 1, so their distance is $\sqrt{4} = 2$. The polytope lies in a space with six dimensions, but it is a flat triangle.
+
 ::: figure fig:pldy-hull {fig=c7-pldy-hull width=0.9}
 The three perfect matchings of the complete graph with four vertices, as the corners of a triangle with side 2 in $\mathbb{R}^6$. The dashed lines join points with the same cost. The cost 7 is at the left corner, and the cost falls in the direction of the arrow until the last line touches the triangle at the matching $\{13, 24\}$, with the cost 4.
 :::
-
-@fig:pldy-hull shows the example. Two of the incidence vectors differ in four coordinates by 1, so their distance is $\sqrt{4} = 2$. The polytope lies in a space with six dimensions, but it is a flat triangle.
 
 ## The right system of inequalities
 

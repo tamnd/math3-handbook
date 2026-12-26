@@ -51,11 +51,11 @@ for err == nil {
 return rounds, t, err
 ```
 
+In @fig:pldy-cutting the family $\mathcal{A}$ has the four slanted, upper and right facets of the integer hull, and the loop used two of them.
+
 ::: figure fig:pldy-cutting {fig=c7-pldy-cutting width=0.95}
 The loop for $2x_1 + 3x_2$ on the polytope of @fig:pldy-integer-hull. The dashed line has the slope of the objective function and goes through the optimal corner. The dotted line belongs to the violated row. Left: the value is $61/5$, and $x_1 + x_2 \le 4$ is violated. Middle: the value is $31/3$, and $x_2 \le 2$ is violated. Right: the value is 10 at the integer point $(2, 2)$. The other two facets of the integer hull were never needed.
 :::
-
-In @fig:pldy-cutting the family $\mathcal{A}$ has the four slanted, upper and right facets of the integer hull, and the loop used two of them.
 
 ## A family with a million members
 

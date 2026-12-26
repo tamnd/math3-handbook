@@ -14,11 +14,11 @@ For a polytope this says that each corner is an integer point. The empty polyhed
 
 The *integer hull* of a polyhedron $P$ is $P_I = \operatorname{conv}(P \cap \mathbb{Z}^n)$. A polytope is integral exactly when $P = P_I$. For if its corners are integer points, then $P$ is the hull of some points of $P \cap \mathbb{Z}^n$. Conversely, let $P = P_I$. Then $P$ is the hull of a finite set of integer points, and each corner of a hull is one of the points.
 
+The polytope in @fig:pldy-integer-hull has four rows and is not integral. Its integer hull has six facets. The new ones are $-x_1 + x_2 \le 1$, $x_2 \le 2$, $x_1 + x_2 \le 4$ and $x_1 \le 3$, and none of the two old slanted rows is a facet. Chapter 7 shows how to find such rows by a general method.
+
 ::: figure fig:pldy-integer-hull {fig=c7-pldy-integer-hull width=0.8}
 The polytope $x \ge 0$, $-x_1 + 2x_2 \le 3$, $2x_1 + x_2 \le 7$ (light, with a dashed border) and its integer hull (dark, with a solid border). The polytope has the corners $(0, 0)$, $(0, 3/2)$, $(11/5, 13/5)$, $(7/2, 0)$. It contains ten integer points, and their hull has the six corners marked with filled dots. The other four are hollow.
 :::
-
-The polytope in @fig:pldy-integer-hull has four rows and is not integral. Its integer hull has six facets. The new ones are $-x_1 + x_2 \le 1$, $x_2 \le 2$, $x_1 + x_2 \le 4$ and $x_1 \le 3$, and none of the two old slanted rows is a facet. Chapter 7 shows how to find such rows by a general method.
 
 Why do we want an integral polyhedron? By @cor:pldy-optimal-face a finite maximum of $cx$ is attained on a whole minimal face, and there is an integer point in this face. So a linear program over an integral polyhedron solves the integer problem.
 

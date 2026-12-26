@@ -21,7 +21,8 @@ title: Summary
 | $x(F)$ | the sum of the coordinates $x_e$ with $e \in F$ | @sec:pldy-polytope |
 | $P_{\mathcal{F}}$ | the polytope of the problem with the family $\mathcal{F}$ of feasible sets | @sec:pldy-polytope |
 | $\delta(v)$ | the set of the edges at the vertex $v$ | @sec:pldy-polytope |
-| $a_i$, $A_j$ | row $i$ and column $j$ of the matrix $A$ | @sec:pldy-duality |
+| $a_i$ | row $i$ of the matrix $A$ | @sec:pldy-duality |
+| $A_j$ | column $j$ of the matrix $A$ | @sec:pldy-duality |
 | $A_I x \le b_I$ | the rows of the system $Ax \le b$ with numbers in $I$ | @sec:pldy-faces |
 | $P_I$ | the integer hull of the polyhedron $P$ | @sec:pldy-integral |
 | $E(z, M)$ | the ellipsoid with the center $z$ and the matrix $M$ | @sec:pldy-separation |

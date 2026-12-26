@@ -59,6 +59,8 @@ Each term is at least 0. So $cx = \delta$ exactly when $a_i x = b_i$ for each $i
 5. Let $\{v\} = \{x \in P : cx = \delta\}$, and let $v$ be the midpoint of $p, q \in P$. Then $cp \le \delta$ and $cq \le \delta$ have the mean $\delta$, so both are equalities, and $p = q = v$. Conversely, let $v$ be a corner. By @prop:cvxs-extreme-active there are $n$ independent rows $I$ that are tight at $v$. So $\{x \in P : A_I x = b_I\} = \{v\}$ is a face. The last claim follows from parts 3 and 4: a minimal face is a point exactly when $\operatorname{rank} A = n$, and a face with one point is minimal.
 :::
 
+@fig:pldy-faces shows the faces of three polyhedra.
+
 ::: figure fig:pldy-faces {fig=c7-pldy-faces width=0.95}
 Left: a pyramid with a square base. It has 5 corners, 8 edges and 5 sides. Four sides meet at the top. Middle: an unbounded polyhedron in the plane with 2 corners, 3 edges, and itself as the last face. Two of the edges are rays. Right: the strip $0 \le x_1 \le 1$ in the plane has no corner. Its minimal faces are the two dashed lines.
 :::

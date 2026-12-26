@@ -46,7 +46,7 @@ No row is tight at all points of $P$, because $a_i \ne 0$ and $P$ has full dimen
 3. By parts 1 and 2 the rows of such a system correspond to the facets of $P$, one row for each facet. The affine hull of a facet is the hyperplane $\{x : a_i x = b_i\}$. It determines the pair $(a_i, b_i)$ up to a factor that is not 0. Since $a_i x_0 < b_i$, the sign of the factor is determined too.
 :::
 
-If a system has superfluous rows, delete one, and look again. After finitely many steps no row is superfluous. By part 1, *every* system for $P$ has at least one row for each facet. So the facets are the inequalities that no description can do without, and together they are enough. Two rows can be superfluous one at a time and not together: in $x_1 \le 1$, $2x_1 \le 2$ each one can go, but not both. This is why we delete one after the other.
+If a system has superfluous rows, delete one, and look again. After finitely many steps no row is superfluous. By part 1, *every* system for $P$ has at least one row for each facet. So the facets are the inequalities that no description can do without, and together they are enough. Two rows can be superfluous one at a time and not together: in $x_1 \le 1$, $2x_1 \le 2$ each one can go, but not both. This is why we delete one after the other. @fig:pldy-facets shows two superfluous rows.
 
 ::: figure fig:pldy-facets {fig=c7-pldy-facets width=0.7}
 The triangle with the facets $x_1 = 0$, $x_2 = 0$ and $x_1 + x_2 = 2$. The dashed line $x_1 = 2$ belongs to a superfluous row. It touches the triangle in the corner $(2, 0)$, a face with the dimension 0. The dotted line $x_1 + 2x_2 = 5$ belongs to a superfluous row that defines the empty face.

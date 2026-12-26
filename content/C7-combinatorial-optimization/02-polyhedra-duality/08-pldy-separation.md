@@ -20,7 +20,7 @@ The **ellipsoid method** finds a point of $K$ with a routine and nothing else. I
 
 Let $M$ be a symmetric [[positive-definite|positive definite]] matrix. The *ellipsoid* with the center $z$ and the matrix $M$ is
 $$ E(z, M) = \{x \in \mathbb{R}^n : (x - z)^{\mathsf{T}} M^{-1} (x - z) \le 1\} . $$
-We have $M = LL^{\mathsf{T}}$ with an invertible matrix $L$, and then $E(z, M) = \{z + Lu : |u| \le 1\}$. So an ellipsoid is the image of the unit ball under an affine map. The ball with the radius $R$ has $M = R^2 I$.
+We have $M = LL^{\mathsf{T}}$ with an invertible matrix $L$, and then $E(z, M) = \{z + Lu : |u| \le 1\}$. So an ellipsoid is the image of the unit ball under an affine map. The ball with the radius $R$ has $M = R^2 I$. @fig:pldy-ellipsoid shows one step.
 
 ::: figure fig:pldy-ellipsoid {fig=c7-pldy-ellipsoid width=0.95}
 One step in the plane. Left: the unit disk, the half with $u_1 \ge 0$ (light), and the ellipse of the step (thick) with the center $(1/3, 0)$ and the half axes $2/3$ and $2/\sqrt{3}$. It passes through $(1, 0)$ and $(0, \pm 1)$. Right: the same picture after an affine map. The dashed line goes through the old center, and the triangle is the set that we look for.

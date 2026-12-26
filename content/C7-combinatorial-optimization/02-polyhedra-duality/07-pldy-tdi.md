@@ -52,6 +52,8 @@ is the only way to write it. So the system is not TDI. In general $(p, q) = (p -
 Add the row $x_1 + x_2 \le 0$. It is half the sum of the other two, so the polyhedron stays the same. Now each integer vector $(p, q)$ of the cone is a sum with integer multipliers. If $q$ is even, use the formula above. If $q$ is odd, then $1 \le q \le 2p - 1$, and $(p, q) - (1, 1)$ has the even second coordinate $q - 1 \ge 0$ with $q - 1 \le 2(p - 1)$. So it is in the cone, and the first case applies. The new system is TDI.
 :::
 
+@fig:pldy-tdi shows the cone for both systems.
+
 ::: figure fig:pldy-tdi {fig=c7-pldy-tdi width=0.95}
 The cone of the rows $(1, 0)$ and $(1, 2)$ with its integer vectors. Left: the filled dots are the sums of the two rows with nonnegative integer multipliers. The hollow squares, with an odd second coordinate, are not. Right: with the third row $(1, 1)$, the dashed arrow, all integer vectors are sums.
 :::
