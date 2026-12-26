@@ -60,7 +60,7 @@ On the one-way line let $\phi$ be finite. The right side is $(\sup_i (G(i) - \ph
 :::
 
 ::: figure fig:enrc-weights {fig=f14-enrc-weights width=0.95}
-A conical limit and a weighted limit on the one-way line. The thin lines are the costs of a trip from $x$ up to the three points, at the left without and at the right with the allowances $1$, $4$, $0$. The thick line is their maximum, the cost of a trip to the limit.
+A conical limit and a weighted limit on the one-way line. The thin lines are the costs of a trip from $x$ up to the three points, at the left without and at the right with the allowances $1$, $4$, $0$. The thick line is their maximum, the cost of a trip to the limit. At the right two of the thin lines agree.
 :::
 
 Could we get rid of the weights by a larger diagram? For $\mathcal{V} = \mathsf{Set}$ this works, with one copy of $G(i)$ for each element of $\phi(i)$. In general it does not.

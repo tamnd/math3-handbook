@@ -26,7 +26,7 @@ On $\mathbb{Q}$ with $|x - y|$ let $f(x) = g(x) = |x - \sqrt 2|$. The rules @eq:
 :::
 
 ::: figure fig:enrc-cauchy {fig=f14-enrc-cauchy width=0.9}
-The function $f(x) = g(x) = |x - \sqrt 2|$ on the rational numbers. The dots are the points $1$, $1.5$, $1.4$, $1.42$, $1.41$ and some more fractions. The ring marks the gap.
+The function $f(x) = g(x) = |x - \sqrt 2|$ on the rational numbers. The large dots are the points $1$, $1.5$, $1.4$, $1.42$ and $1.41$, the small ones some more fractions. The ring marks the gap. At the right the part near the gap, enlarged.
 :::
 
 In this example $f = g$. This fails without symmetry: on $\mathbb{Q}$ with $d(x, y) = (y - x)^+$ the gap at $\sqrt 2$ has $f(x) = (\sqrt 2 - x)^+$ and $g(x) = (x - \sqrt 2)^+$.

@@ -68,7 +68,7 @@ Part 1 is @eq:enrc-yoneda for $\mathcal{V} = [0, \infty]$ and $F = g$. By @eq:en
 You can also check part 2 by hand. The triangle inequality $d(z, y) \le d(z, x) + d(x, y)$ says that no term is larger than $d(x, y)$, also if some distances are $\infty$.
 
 ::: figure fig:enrc-yoneda {fig=f14-enrc-yoneda width=0.95}
-The points $z = 0, 1, 4, 6$ of the line, each shown by its function $y \mapsto d(z, y) = |y - z|$. The vertical bars at $z = 0$ and at $z = 1$ show the differences $d(z, 6) - d(z, 1)$. Both are $5$, the distance from $1$ to $6$.
+The points $p = 0, 1, 4, 6$ of the line, each shown by its function $z \mapsto d(z, p) = |z - p|$. The vertical bars at $z = 0$ and at $z = 1$ show the differences $d(z, 6) - d(z, 1)$. Both are $5$, the distance from $1$ to $6$.
 :::
 
 ::: example ex:enrc-four-points (The four friends)
