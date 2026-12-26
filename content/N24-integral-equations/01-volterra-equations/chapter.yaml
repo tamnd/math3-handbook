@@ -2,4 +2,4 @@ title: "Volterra equations and resolvent kernels"
 budget: 34
 concepts: [volterra-resolvent-kernel, iterated-kernel, weakly-singular-volterra-kernel, mittag-leffler-function, volterra-comparison-principle, volterra-first-kind, paley-wiener-stability, renewal-density]
 figures: [n24-volt-lamps, n24-volt-triangle, n24-volt-iterated, n24-volt-weak, n24-volt-mittag, n24-volt-comparison, n24-volt-first-kind, n24-volt-half-plane, n24-volt-renewal]
-sources: [gripenberg1990, kress2014, volterra1897, paleywiener1933, paleywiener1934, feller1941, gorenflo2020, mathlib2026]
+sources: [gripenberg1990, kress2014, brunner2017, volterra1897, paleywiener1933, paleywiener1934, gelfand1941, feller1941, blackwell1948, gorenflo2020, gorenflomainardi1997, mathlib2026]

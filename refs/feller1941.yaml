@@ -1,0 +1,12 @@
+key: feller1941
+type: article
+authors: [Willy Feller]
+title: On the Integral Equation of Renewal Theory
+journal: The Annals of Mathematical Statistics
+volume: 12
+issue: 3
+pages: 243-267
+year: 1941
+doi: 10.1214/aoms/1177731708
+open: false
+note: Studies the Volterra equation with a convolution kernel that the rate of replacements in a population satisfies.

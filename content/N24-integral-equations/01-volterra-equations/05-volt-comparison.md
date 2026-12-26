@@ -18,7 +18,7 @@ $$ v = (g - d) + R(g - d) = u - d - Rd . $$
 All iterated kernels are integrals of products of $k$, so $r = \sum k_n \ge 0$, and $Rd \ge 0$. Therefore $v \le u$ almost everywhere. For continuous $g$ and $v$ the function $u$ is continuous, and the inequality holds everywhere.
 :::
 
-This is the **comparison principle** for Volterra equations. It does not need $g \ge 0$. The proof also gives the size of the gap: it is $d + Rd$, so an error at the time $s$ is carried on by the kernel $r(t, s)$. @fig:volt-comparison shows an example.
+This is the **comparison principle for Volterra equations**. It does not need $g \ge 0$. The proof also gives the size of the gap: it is $d + Rd$, so an error at the time $s$ is carried on by the kernel $r(t, s)$. @fig:volt-comparison shows an example.
 
 ::: figure fig:volt-comparison {fig=n24-volt-comparison width=0.72}
 The case $g = 1$ and $k = 1$ with $u = e^t$. The function $v$ satisfies $v \le g + Kv$ (dashed). The dashed function in turn is below $u$, since $v \le u$ and $k \ge 0$.

@@ -14637,3 +14637,84 @@
   home: N23/01-gamma-and-beta/08-gmfn-incomplete
   prerequisites: [improper-integral, incomplete-gamma-function]
   mathlib: none
+# N24 Integral Equations, Chapter 1
+- id: volterra-first-kind
+  term:
+    en: Volterra equation of the first kind
+    vi: phương trình Volterra loại một
+  forms:
+    en: [Volterra equations of the first kind]
+    vi: [các phương trình Volterra loại một]
+  home: N24/01-volterra-equations/02-volt-memory
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: volterra-resolvent-kernel
+  term:
+    en: resolvent kernel
+    vi: nhân giải
+  forms:
+    en: [resolvent kernels]
+    vi: [các nhân giải]
+  home: N24/01-volterra-equations/03-volt-resolvent
+  prerequisites: [iterated-kernel]
+  mathlib: none
+- id: iterated-kernel
+  term:
+    en: iterated kernel
+    vi: nhân lặp
+  forms:
+    en: [iterated kernels]
+    vi: [các nhân lặp]
+  home: N24/01-volterra-equations/03-volt-resolvent
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: weakly-singular-volterra-kernel
+  term:
+    en: Volterra kernel with a weak singularity
+    vi: nhân Volterra kỳ dị yếu
+  forms:
+    en: [Volterra kernels with a weak singularity]
+    vi: [các nhân Volterra kỳ dị yếu]
+  home: N24/01-volterra-equations/04-volt-weak
+  prerequisites: [iterated-kernel, beta-function]
+  mathlib: none
+- id: mittag-leffler-function
+  term:
+    en: Mittag-Leffler function
+    vi: hàm Mittag-Leffler
+  forms:
+    en: [Mittag-Leffler functions, function of Mittag-Leffler]
+    vi: [các hàm Mittag-Leffler]
+  home: N24/01-volterra-equations/04-volt-weak
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: volterra-comparison-principle
+  term:
+    en: comparison principle for Volterra equations
+    vi: nguyên lý so sánh cho phương trình Volterra
+  forms:
+    en: []
+    vi: []
+  home: N24/01-volterra-equations/05-volt-comparison
+  prerequisites: [volterra-resolvent-kernel]
+  mathlib: none
+- id: paley-wiener-stability
+  term:
+    en: theorem of Paley and Wiener on Volterra equations
+    vi: định lý Paley-Wiener về phương trình Volterra
+  forms:
+    en: []
+    vi: []
+  home: N24/01-volterra-equations/08-volt-paley-wiener
+  prerequisites: [volterra-resolvent-kernel, banach-algebra]
+  mathlib: none
+- id: renewal-density
+  term:
+    en: renewal density
+    vi: mật độ đổi mới
+  forms:
+    en: [renewal densities]
+    vi: [các mật độ đổi mới]
+  home: N24/01-volterra-equations/09-volt-renewal
+  prerequisites: [volterra-resolvent-kernel]
+  mathlib: none
