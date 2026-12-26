@@ -4745,6 +4745,60 @@
     vi: []
   home: P5/04-equipartition/08-aepr-ergodic
   prerequisites: [entropy-rate]
+- id: uniquely-decodable-code
+  term:
+    en: uniquely decodable code
+    vi: mã giải mã được duy nhất
+  forms:
+    en: [uniquely decodable codes, uniquely decodable]
+    vi: [giải mã được duy nhất]
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [prefix-code]
+- id: sardinas-patterson-test
+  term:
+    en: Sardinas-Patterson test
+    vi: phép thử Sardinas-Patterson
+  forms:
+    en: [test of Sardinas and Patterson]
+    vi: []
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [uniquely-decodable-code]
+- id: kraft-mcmillan-inequality
+  term:
+    en: McMillan's inequality
+    vi: bất đẳng thức McMillan
+  forms:
+    en: [inequality of McMillan]
+    vi: []
+  home: P5/05-source-coding/03-srcd-kraft
+  prerequisites: [uniquely-decodable-code, kraft-inequality]
+- id: shannon-code-lengths
+  term:
+    en: Shannon code
+    vi: mã Shannon
+  forms:
+    en: [Shannon codes]
+    vi: []
+  home: P5/05-source-coding/04-srcd-bounds
+  prerequisites: [shannon-entropy, kraft-inequality]
+- id: shannon-fano-elias-code
+  term:
+    en: Shannon-Fano-Elias code
+    vi: mã Shannon-Fano-Elias
+  forms:
+    en: [Shannon-Fano-Elias codes]
+    vi: []
+  home: P5/05-source-coding/06-srcd-elias
+  prerequisites: [prefix-code, distribution-function]
+- id: arithmetic-code
+  term:
+    en: arithmetic code
+    vi: mã số học
+  forms:
+    en: [arithmetic codes, arithmetic coding, arithmetic coder]
+    vi: []
+  home: P5/05-source-coding/07-srcd-arithmetic
+  prerequisites: [shannon-fano-elias-code]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -4929,3 +4983,266 @@
     vi: []
   home: P6/03-ito-formula/06-itof-bessel
   prerequisites: [bessel-process]
+# P7 Mathematical Statistics, Chapter 1
+- id: dominated-model
+  term:
+    en: dominated model
+    vi: mô hình bị trội
+  forms:
+    en: [dominated models]
+    vi: []
+  home: P7/01-models-sufficiency/02-smod-models
+  prerequisites: [statistical-model, absolutely-continuous-measure]
+- id: halmos-savage-lemma
+  term:
+    en: Halmos-Savage lemma
+    vi: bổ đề Halmos-Savage
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/02-smod-models
+  prerequisites: [dominated-model]
+- id: minimal-sufficient-statistic
+  term:
+    en: minimal sufficient statistic
+    vi: thống kê đủ cực tiểu
+  forms:
+    en: [minimal sufficient statistics, minimal sufficient]
+    vi: []
+  home: P7/01-models-sufficiency/04-smod-minimal
+  prerequisites: [sufficient-statistic, halmos-savage-lemma]
+- id: natural-parameter-space
+  term:
+    en: natural parameter space
+    vi: không gian tham số tự nhiên
+  forms:
+    en: [natural parameter spaces]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [exponential-family]
+- id: full-rank-exponential-family
+  term:
+    en: exponential family of full rank
+    vi: họ mũ đủ hạng
+  forms:
+    en: [exponential families of full rank]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [exponential-family, natural-parameter-space]
+- id: curved-exponential-family
+  term:
+    en: curved exponential family
+    vi: họ mũ cong
+  forms:
+    en: [curved exponential families]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [exponential-family, natural-parameter-space]
+- id: mean-map
+  term:
+    en: mean map
+    vi: ánh xạ trung bình
+  forms:
+    en: [mean maps]
+    vi: []
+  home: P7/01-models-sufficiency/05-smod-exponential
+  prerequisites: [full-rank-exponential-family]
+- id: boundedly-complete-statistic
+  term:
+    en: boundedly complete statistic
+    vi: thống kê đầy đủ bị chặn
+  forms:
+    en: [boundedly complete statistics, boundedly complete]
+    vi: []
+  home: P7/01-models-sufficiency/06-smod-completeness
+  prerequisites: [complete-statistic]
+- id: bahadur-theorem
+  term:
+    en: Bahadur's theorem
+    vi: định lý Bahadur
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/06-smod-completeness
+  prerequisites: [boundedly-complete-statistic, minimal-sufficient-statistic]
+- id: ancillary-statistic
+  term:
+    en: ancillary statistic
+    vi: thống kê phụ trợ
+  forms:
+    en: [ancillary statistics, ancillary]
+    vi: []
+  home: P7/01-models-sufficiency/07-smod-basu
+  prerequisites: [statistical-model]
+- id: basu-theorem
+  term:
+    en: Basu's theorem
+    vi: định lý Basu
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/07-smod-basu
+  prerequisites: [ancillary-statistic, boundedly-complete-statistic]
+- id: pitman-koopman-darmois-theorem
+  term:
+    en: Pitman-Koopman-Darmois theorem
+    vi: định lý Pitman-Koopman-Darmois
+  forms:
+    en: []
+    vi: []
+  home: P7/01-models-sufficiency/10-smod-link
+  prerequisites: [exponential-family, sufficient-statistic]
+# P7 Mathematical Statistics, Chapter 2
+- id: decision-problem-statistical
+  term:
+    en: statistical decision problem
+    vi: bài toán quyết định thống kê
+  forms:
+    en: [statistical decision problems]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [statistical-model, loss-function]
+- id: decision-rule
+  term:
+    en: decision rule
+    vi: quy tắc quyết định
+  forms:
+    en: [decision rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-problem-statistical, estimator]
+- id: randomized-decision-rule
+  term:
+    en: randomized decision rule
+    vi: quy tắc quyết định ngẫu nhiên hóa
+  forms:
+    en: [randomized decision rules, randomized rule, randomized rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-rule, probability-kernel, randomized-test]
+- id: risk-function
+  term:
+    en: risk function
+    vi: hàm rủi ro
+  forms:
+    en: [risk functions]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [decision-rule, mean-squared-error]
+- id: admissible-rule
+  term:
+    en: admissible rule
+    vi: quy tắc chấp nhận được
+  forms:
+    en: [admissible rules]
+    vi: []
+  home: P7/02-decision-theory/02-dcsn-risk
+  prerequisites: [risk-function]
+- id: bayes-rule
+  term:
+    en: Bayes rule
+    vi: quy tắc Bayes
+  forms:
+    en: [Bayes rules]
+    vi: []
+  home: P7/02-decision-theory/03-dcsn-bayes
+  prerequisites: [decision-rule, bayes-risk, posterior-distribution, bayes-estimator]
+- id: generalized-bayes-rule
+  term:
+    en: generalized Bayes rule
+    vi: quy tắc Bayes suy rộng
+  forms:
+    en: [generalized Bayes rules]
+    vi: []
+  home: P7/02-decision-theory/03-dcsn-bayes
+  prerequisites: [bayes-rule]
+- id: minimax-rule
+  term:
+    en: minimax rule
+    vi: quy tắc minimax
+  forms:
+    en: [minimax rules]
+    vi: []
+  home: P7/02-decision-theory/04-dcsn-minimax
+  prerequisites: [risk-function]
+- id: least-favorable-prior
+  term:
+    en: least favorable prior
+    vi: tiên nghiệm bất lợi nhất
+  forms:
+    en: [least favorable priors]
+    vi: []
+  home: P7/02-decision-theory/04-dcsn-minimax
+  prerequisites: [bayes-risk, minimax-rule]
+- id: blyth-method
+  term:
+    en: "Blyth's method"
+    vi: phương pháp Blyth
+  forms:
+    en: []
+    vi: []
+  home: P7/02-decision-theory/05-dcsn-admissibility
+  prerequisites: [admissible-rule, bayes-risk]
+- id: stein-identity
+  term:
+    en: "Stein's identity"
+    vi: đồng nhất thức Stein
+  forms:
+    en: []
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [absolutely-continuous-function]
+- id: james-stein-estimator
+  term:
+    en: James-Stein estimator
+    vi: ước lượng James-Stein
+  forms:
+    en: [James-Stein estimators, James-Stein rule]
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [stein-identity, admissible-rule]
+- id: shrinkage-estimator
+  term:
+    en: shrinkage estimator
+    vi: ước lượng co
+  forms:
+    en: [shrinkage estimators, shrinkage rule, shrinkage rules]
+    vi: []
+  home: P7/02-decision-theory/06-dcsn-stein
+  prerequisites: [estimator, risk-function]
+- id: risk-set
+  term:
+    en: risk set
+    vi: tập rủi ro
+  forms:
+    en: [risk sets]
+    vi: []
+  home: P7/02-decision-theory/07-dcsn-finite
+  prerequisites: [risk-function, randomized-decision-rule]
+- id: complete-class
+  term:
+    en: complete class
+    vi: lớp đầy đủ
+  forms:
+    en: [complete classes]
+    vi: []
+  home: P7/02-decision-theory/07-dcsn-finite
+  prerequisites: [admissible-rule]
+- id: equivariant-estimator
+  term:
+    en: equivariant estimator
+    vi: ước lượng đẳng biến
+  forms:
+    en: [equivariant estimators]
+    vi: []
+  home: P7/02-decision-theory/08-dcsn-equivariance
+  prerequisites: [estimator, risk-function]
+- id: pitman-estimator
+  term:
+    en: Pitman estimator
+    vi: ước lượng Pitman
+  forms:
+    en: [Pitman estimators]
+    vi: []
+  home: P7/02-decision-theory/08-dcsn-equivariance
+  prerequisites: [equivariant-estimator, generalized-bayes-rule]

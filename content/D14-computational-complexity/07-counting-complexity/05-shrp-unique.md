@@ -8,7 +8,30 @@ A random linear equation modulo $2$ removes about half of the solutions. If the 
 
 ## Random equations
 
-Let $n \geq 1$. For words $a, y \in \{0, 1\}^n$ put $a \cdot y = a_1 y_1 + \dots + a_n y_n$ modulo $2$. A *random equation* is the condition $a \cdot y = b$, where the $n + 1$ bits of $a$ and $b$ are independent fair coins.
+Let $n \geq 1$. For words $a, y \in \{0, 1\}^n$ put $a \cdot y = a_1 y_1 + \dots + a_n y_n$ modulo $2$. A *random equation* is the condition $a \cdot y = b$, where the $n + 1$ bits of $a$ and $b$ are independent fair coins. The program keeps $a$ and $b$ as numbers.
+
+```go file=examples/D14/counting/unique.go region=equations
+// Equations draws k random linear equations modulo 2 for n bits. Each one is a pair of a mask and
+// a bit: the sum of the bits of y under the mask must be equal to the bit.
+func Equations(n, k int, rng *rand.Rand) [][2]uint64 {
+    eq := make([][2]uint64, k)
+    for i := range eq {
+        eq[i] = [2]uint64{rng.Uint64() & (1<<n - 1), rng.Uint64() & 1}
+    }
+    return eq
+}
+
+// Survivors returns the words of the set that fulfil all equations.
+func Survivors(set []uint64, eq [][2]uint64) []uint64 {
+    var left []uint64
+    for _, y := range set {
+        if fulfils(y, eq) {
+            left = append(left, y)
+        }
+    }
+    return left
+}
+```
 
 ::: lemma lem:shrp-survivor (One survivor) {lean="none: a sum over pairs of words; Mathlib has no such statement"}
 Let $k$ independent random equations be given.

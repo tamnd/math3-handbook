@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-msbl-opening.py in Vietnamese.
+'(a)~a cut into five parts': '(a)~một cách cắt thành năm phần'
+'(b)~the large part cut again': '(b)~tập lớn lại được cắt'
+alt:
+  f9-msbl-opening: "Hai hình, mỗi hình có một hình chữ nhật kappa được các đường thẳng đứng cắt thành năm phần. Hình bên trái: phần thứ ba là phần rộng nhất. Phần này được tô màu và có số 1, còn bốn phần kia có số 0. Hình bên phải: phần thứ ba lại được hai đường nằm ngang cắt thành ba phần. Phần ở giữa được tô màu và có số 1, còn mọi phần khác có số 0."

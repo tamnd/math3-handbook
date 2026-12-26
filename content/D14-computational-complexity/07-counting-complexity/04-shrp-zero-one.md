@@ -26,6 +26,36 @@ This replacement does not change the total weight of the cycle covers.
 Look at the covers of the new graph. No cycle lies completely in the new vertices, except the loops, because all other arcs between new vertices lead toward $a_0$. So if a cover does not use an arc from $u$ to a new vertex, all new vertices use their loops. These covers correspond to the old covers without the arc from $u$ to $v$ of weight $w$. Otherwise the cover contains one path from $u$ through some of the new vertices to $v$. The new vertices that are not on the path use their loops. There are $2^i$ ways from $a_i$ to $a_0$, so there are $\sum_i w_i 2^i = w$ paths. These covers together have the same weight as the old covers with the arc.
 :::
 
+The program builds the chain from the end $a_0$ upward.
+
+```go file=examples/D14/counting/valiant.go region=weight
+// weight joins u to v with the weight w by arcs of the weight 1. The vertices a_k, ..., a_0 form a
+// chain with two ways from a_i to a_(i-1), so there are 2^i ways from a_i to a_0.
+func (g *graph) weight(u, v int, w uint64) {
+    if w <= 1 {
+        g.arc(u, v, int64(w))
+        return
+    }
+    a := g.add(1) // a_0
+    g.arc(a, a, 1)
+    g.arc(a, v, 1)
+    for ; w > 0; w >>= 1 {
+        if w&1 == 1 {
+            g.arc(u, a, 1)
+        }
+        if w > 1 {
+            b := g.add(2) // the next vertex of the chain, and one for the second way
+            g.arc(b, b, 1)
+            g.arc(b+1, b+1, 1)
+            g.arc(b, a, 1)
+            g.arc(b, b+1, 1)
+            g.arc(b+1, a, 1)
+            a = b
+        }
+    }
+}
+```
+
 ::: proof {of=thm:shrp-zero-one}
 By @ex:shrp-members the function is in $\mathrm{\#P}$. By @thm:shrp-sharp-sat it is enough to find the number $s$ of satisfying assignments of a formula $\varphi$ with $m \geq 1$ clauses of three literals. If $d$ variables occur in no clause, remove them and multiply the result by $2^d$ at the end. So let each of the $n$ variables occur in a clause, and $n \leq 3m$.
 
@@ -77,7 +107,7 @@ Let $M$ be a probabilistic machine in polynomial time that gets a prime $p$ and 
 :::
 
 ::: proof
-Use @eq:shrp-lipton modulo several primes whose product is more than $n! \geq \operatorname{perm} A$, and put the remainders together. @exr:shrp-average asks for the details: fair coins give only nearly uniform matrices, there must be enough primes between $n + 1$ and $32 n^2$, and all remainders must be right at the same time.
+Use @eq:shrp-lipton modulo several primes whose product is more than $n! \geq \operatorname{perm} A$, and put the remainders together. This is only the idea. The complete proof is @exr:shrp-average. It has three more points: fair coins give only nearly uniform matrices, there must be enough primes between $n + 1$ and $32 n^2$, and all remainders must be right at the same time.
 :::
 
 With @thm:shrp-zero-one this says: if the permanent is easy for most matrices, then each function in $\mathrm{\#P}$ is easy for all inputs, with coins. @exr:shrp-lipton-half shows that much less than most is enough.

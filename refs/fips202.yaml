@@ -1,0 +1,11 @@
+key: fips202
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: "SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions"
+series: Federal Information Processing Standards Publication 202
+publisher: National Institute of Standards and Technology
+year: 2015
+doi: 10.6028/NIST.FIPS.202
+open: true
+note: Specifies the permutation KECCAK-p of 1600 bits with 24 rounds, the sponge construction with the padding pad10*1, the hash functions SHA3-224 to SHA3-512 and the functions SHAKE128 and SHAKE256. Table 4 gives the security strengths.

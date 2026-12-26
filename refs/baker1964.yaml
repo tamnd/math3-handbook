@@ -1,0 +1,12 @@
+key: baker1964
+type: article
+authors: [Alan Baker]
+title: Rational approximations to ∛2 and other algebraic numbers
+journal: The Quarterly Journal of Mathematics
+volume: 15
+number: 1
+year: 1964
+pages: 375-383
+doi: 10.1093/qmath/15.1.375
+open: false
+note: Gives an explicit lower bound for the distance from the cube root of 2 to a fraction p/q, of the form 10^-6 q^-2.955, with hypergeometric functions.

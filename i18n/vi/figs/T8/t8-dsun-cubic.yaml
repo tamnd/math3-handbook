@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsun-cubic.py in Vietnamese.
+alt:
+  t8-dsun-cubic: "Một đường cong có ba nhánh trong hình vuông với |x| và |y| không quá 10. Mỗi nhánh uốn giữa hai trong ba đường thẳng nét đứt đi qua 0 và tiến sát chúng. Chín điểm nguyên (1, 0), (0, -1), (-1, 1), (-1, -1), (2, -1), (-1, 2), (5, 4), (4, -9) và (-9, 5) được đánh dấu."

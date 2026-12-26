@@ -1,7 +1,7 @@
 ---
 title: "Cả mặt phẳng"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/09-dzet-functional-equation.md
-source_hash: "dd7bc939"
+source_hash: "1d985fc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Do đó $\zeta_K(2) = \frac{\pi^2}{6} \cdot \frac{4\pi^2}{25\sqrt5} = \frac{2\pi
 
 ## Các không điểm và độ lớn của $h_KR_K$
 
-Theo tích Euler, $\zeta_K$ không có không điểm nào với $\operatorname{Re} s > 1$. *Giả thuyết Riemann suy rộng* là giả thuyết rằng mọi không điểm $s$ của $\zeta_K$ với $0 < \operatorname{Re} s < 1$ có $\operatorname{Re} s = \frac12$, với mỗi trường số $K$. Nó còn mở ngay cả với $K = \mathbb{Q}$. Các chương trình tính nhóm lớp dùng nó (Chương 6).
+Theo tích Euler, $\zeta_K$ không có không điểm nào với $\operatorname{Re} s > 1$. *Giả thuyết Riemann suy rộng* là giả thuyết rằng mọi không điểm $s$ của $\zeta_K$ với $0 < \operatorname{Re} s < 1$ có $\operatorname{Re} s = \frac12$, với mỗi trường số $K$. Tính đến tháng 12 năm 2026, nó chưa có chứng minh nào đã được bình duyệt, ngay cả với $K = \mathbb{Q}$. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố giả thuyết này cho mọi trường số [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Các chương trình tính nhóm lớp dùng giả thuyết này (Chương 6).
 
 Công thức số lớp so sánh $h_KR_K$ với $\sqrt{\lvert d_K\rvert}$. Thặng dư là thương của chúng, sai khác $w_K$ và các lũy thừa của $2$ và $\pi$, và với điều kiện dưới đây, lôgarit của nó nhỏ so với $\log\sqrt{\lvert d_K\rvert}$ [@brauer1947a].
 

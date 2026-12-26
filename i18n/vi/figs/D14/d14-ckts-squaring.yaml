@@ -1,0 +1,4 @@
+# The labels of figs/D14/d14-ckts-squaring.py in Vietnamese.
+'square': 'mũ hai'
+alt:
+  d14-ckts-squaring: "Bốn bảng hình vuông có tám hàng và tám cột, tên là M 0, M 1, M 2 và M 3. Trong M 0, đường chéo và đường ngay bên phải đường chéo được tô màu. Trong M 1, các ô cách đường chéo không quá hai chỗ về bên phải được tô màu, và trong M 2 là không quá bốn chỗ. Trong M 3, mọi ô nằm trên đường chéo và phía trên đường chéo được tô màu. Phía dưới đường chéo, tất cả đều trống. Các ô được tô màu của hàng đầu tiên đậm hơn: 2, 3, 5 và 8 ô. Các mũi tên giữa các bảng có dòng chữ mũ hai, nghĩa là lấy bình phương."

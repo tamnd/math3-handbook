@@ -60,7 +60,7 @@ For $\ell = 120$ we have $\log |T| \approx 1195.9$. The values $k \leq 1192$ are
 
 ## The third level
 
-A quantifier can choose the equations in the place of the coins, and a second quantifier can check them. A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$ (@exr:shrp-third-level). So approximate counting belongs to the third level.
+A quantifier can choose the equations in the place of the coins, and a second quantifier can check them. A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$. The proof is @exr:shrp-third-level. So approximate counting belongs to the third level.
 
 @fig:shrp-scale compares the two ways to count, with $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$. The exact number decides all sets of all levels.
 

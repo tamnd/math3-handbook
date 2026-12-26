@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-qvs-semimartingale.py in Vietnamese.
+alt:
+  p6-qvs-semimartingale: "Ba đường cong theo thời gian từ 0 đến 2. Đường gồ ghề nét liền X luôn ở trên hoặc bằng 0. Đường gồ ghề nét đứt M nằm thấp hơn nó một khoảng bằng thời gian t và đi xuống dưới 0. Đường thẳng nét chấm A đi lên từ 0 đến 2. Tại mỗi thời điểm, đường nét liền là tổng của hai đường kia."

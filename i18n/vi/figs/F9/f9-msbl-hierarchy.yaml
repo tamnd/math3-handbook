@@ -1,0 +1,12 @@
+# The labels of figs/F9/f9-msbl-hierarchy.py in Vietnamese.
+'one inaccessible cardinal': 'một bản số không đạt tới được'
+'one measurable cardinal': 'một bản số đo được'
+'infinitely many Woodin cardinals': 'vô hạn bản số Woodin'
+'one supercompact cardinal': 'một bản số siêu compact'
+'a model with all projective sets measurable': 'một mô hình với mọi tập xạ ảnh đo được'
+'analytic games are determined': 'các trò chơi giải tích được xác định'
+'projective games are determined': 'các trò chơi xạ ảnh được xác định'
+'all sets of reals in L(R) are measurable': 'mọi tập số thực thuộc L(R) đều đo được'
+'no embedding of V into V': 'không có phép nhúng từ V vào V'
+alt:
+  f9-msbl-hierarchy: "Một cái thang thẳng đứng có bốn bậc. Từ dưới lên trên, các tên ở bên trái là: một bản số không đạt tới được, một bản số đo được, vô hạn bản số Woodin, một bản số siêu compact. Các tên ở bên phải là: một mô hình với mọi tập xạ ảnh đo được, các trò chơi giải tích được xác định, các trò chơi xạ ảnh được xác định, mọi tập số thực thuộc L(R) đều đo được. Phía trên cái thang là một đường đậm với dòng chữ “không có phép nhúng từ V vào V”."

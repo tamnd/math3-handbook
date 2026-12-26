@@ -55,7 +55,43 @@ $$ (x_1 \wedge x_2 \wedge x_3 \wedge x_4) \vee (x_3 \wedge x_4 \wedge x_5 \wedge
 Each term leaves two variables free, so $|S_1| = |S_2| = |S_3| = 4$ and $|U| = 12$. The word $111111$ is in $S_1$ and $S_2$, the word $011111$ is in $S_2$ and $S_3$, and $S_1 \cap S_3$ is empty. So $s = 12 - 2 = 10$. Here $2^L = 16$, and a sample is a hit with probability $\frac{10}{16}$. A random assignment is good with probability $\frac{10}{64}$. For an error of $5$ percent the theorem asks for $8 \cdot 3 \cdot 400 = 9600$ samples.
 :::
 
-The function `KarpLuby` of the package `examples/D14/counting` does this. For ten random formulas with $20$ variables and $12$ terms and $e = 20$ its error was below one percent each time.
+Here is the method as a program. A word of $n$ bits is a number, and a term is stored as two such numbers: the variables that must be $1$, and those that must be $0$. The function `first` finds the first term that an assignment fulfils.
+
+```go file=examples/D14/counting/karpluby.go region=karp-luby
+// KarpLuby estimates the number of assignments of n <= 50 bits that fulfil at least one term. It
+// takes 8 m e^2 samples for m terms, and the error is at most 1/e with probability at least 3/4.
+func KarpLuby(n int, terms []Term, e int, rng *rand.Rand) float64 {
+    var good []Term // the terms without a contradiction
+    var size []uint64
+    var all uint64 // the number of pairs (term, assignment that fulfils it)
+    for _, t := range terms {
+        if t.Pos&t.Neg == 0 {
+            free := n - bits.OnesCount64(t.Pos|t.Neg)
+            good, size = append(good, t), append(size, 1<<free)
+            all += 1 << free
+        }
+    }
+    if len(good) == 0 {
+        return 0
+    }
+    box := uint64(1) << bits.Len64(all-1) // the least power of 2 that is at least all
+    samples, hits := 8*len(good)*e*e, 0
+    for range samples {
+        z := rng.Uint64() & (box - 1)
+        i := 0
+        for i < len(good) && z >= size[i] {
+            z -= size[i]
+            i++
+        }
+        if i < len(good) && first(good, good[i].assignment(z)) == i {
+            hits++
+        }
+    }
+    return float64(box) * float64(hits) / float64(samples)
+}
+```
+
+For ten random formulas with $20$ variables and $12$ terms and $e = 20$ its error was below one percent each time.
 
 ## Samples and counts
 
