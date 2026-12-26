@@ -44,18 +44,16 @@ Let $L(N) = \exp\left(\sqrt{\ln N \, \ln \ln N}\right)$. With the bound $B = L(N
 $$ \exp\left( (c + o(1)) (\ln N)^{1/3} (\ln \ln N)^{2/3} \right) $$ {#eq:rsac-nfs-cost}
 for a constant $c$ below 2 [@boneh1999]. Shoup's book of 2008 gives $c = 1.902$ for a variant due to Coppersmith and calls the number field sieve the asymptotically fastest known method [@shoup2008, Section 15.5]. All the reports of factored numbers of more than 700 bits below used it.
 
-The list gives the RSA challenge numbers that we use as data points. These are the reports known to us at the date of writing, 26 December 2026.
+The list gives the RSA challenge numbers that we use as data points. Each of them has a refereed paper.
 
 - RSA-129, of 426 bits, was factored in April 1994 [@atkins1995].
 - RSA-768, of 768 bits, was factored on 12 December 2009 [@kleinjung2010].
-- RSA-240, of 795 bits, was factored in November 2019, and RSA-250, of 829 bits, in February 2020 [@boudot2020]. RSA-250 is the last of these numbers with a refereed paper.
-- RSA-260, of 862 bits, was reported on 9 September 2026 by Eric Lu (web page, not refereed) [@lu2026rsa]. The page says that a new implementation of the general number field sieve for GPUs was used.
-- RSA-896, of 896 bits, was reported in September 2026 by Stephen Weis (web page, not refereed) [@weis2026rsa]. The page dates the factorization 19 September 2026 and says that the work used the general number field sieve of CADO-NFS, moved to GPUs.
+- RSA-240, of 795 bits, was factored in November 2019, and RSA-250, of 829 bits, in February 2020 [@boudot2020]. The second one was the record in 2020.
 
-For the last two, a program checked for this book that the published factors multiply to the number and pass 30 rounds of the test of Miller and Rabin (@alg:prt-miller-rabin). The numbers came from one public list of the challenge numbers, and no second list was checked. @fig:rsac-records shows the list against the years. Advice on key sizes does not rest on these reports but on the standards: the signature standard FIPS 186-5 asks for RSA moduli of at least 2048 bits [@fips1865].
+@fig:rsac-records shows the list against the years. Advice on key sizes does not rest on such a list but on the standards: the signature standard FIPS 186-5 asks for RSA moduli of at least 2048 bits [@fips1865].
 
 ::: figure fig:rsac-records {fig=c9-rsac-records width=0.9}
-The bit lengths of the RSA challenge numbers in the list above against the year of their factorization. The filled points have a refereed paper. The open points, RSA-260 and RSA-896, are reports on web pages. The dashed line is the smallest modulus that FIPS 186-5 allows, 2048 bits. The program reads a table that names a source for each point.
+The bit lengths of the RSA challenge numbers in the list above against the year of their factorization. The dashed line is the smallest modulus that FIPS 186-5 allows, 2048 bits. The program reads a table that names a source for each point.
 :::
 
 ## Orders give factors

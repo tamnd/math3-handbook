@@ -14,7 +14,7 @@ The quadratic sieve is due to Pomerance [@shoup2008, Section 15.5], and his arti
 
 Chapter 6 answers the opening question in a different way: with the method of Diffie and Hellman, two people agree on a key, and the hard problem is the discrete logarithm. On a quantum computer, Shor's algorithm would solve that problem too [@shor1997]. Chapter 7 takes the discrete logarithm into the group of points of an elliptic curve. Chapter 8 uses the trapdoor permutation of this chapter in the other direction: the owner of $d$ signs, and everyone checks with $e$.
 
-The lattice reduction behind @prop:rsac-coppersmith comes in Chapter 10, where lattices are the base of the schemes and not a tool against them. Chapter 11 builds key encapsulation mechanisms in the sense of @def:rsac-kem whose security does not rest on factoring. The standard ML-KEM of August 2024 is such a mechanism, and its security rests on problems about lattices [@fips203]. The quantum computer of @sec:rsac-factoring is treated in a later volume of the handbook.
+The proof of @prop:rsac-coppersmith uses the reduction of lattices, which this chapter does not treat. Boneh's survey gives a sketch of it [@boneh1999]. Chapter 11 builds key encapsulation mechanisms in the sense of @def:rsac-kem whose security does not rest on factoring. The standard ML-KEM of August 2024 is such a mechanism, and its security rests on problems about lattices [@fips203]. The quantum computer of @sec:rsac-factoring is treated in a later volume of the handbook.
 
 ## Other books
 
