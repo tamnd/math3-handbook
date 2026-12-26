@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.55pt" height="145.96pt" viewBox="0 0 377.55 145.96">
 <!-- figure f14-hpfm-sweedler from figs/F14/f14-hpfm-sweedler.py, function picture; fig:hpfm-sweedler -->
-<metadata id="m3-figure">{"name": "f14-hpfm-sweedler", "source": "figs/F14/f14-hpfm-sweedler.py", "function": "picture", "labels": ["fig:hpfm-sweedler"], "sha256": "f3d2f73706e943f775ca8b0c3b7ed905fb74dfb2ebdee8ffa15fa33bb299b7ba", "alt": "Left: a table with the rows and columns 1, g, x, gx. The rows are 1, g, x, gx; then g, 1, gx, x; then x, -gx, 0, 0; then gx, -x, 0, 0. The four cells with a minus sign or its mirror image without one are coloured. Right: a plane with the arrows x to the right, gx up, -x to the left and -gx down, and four curved arrows S from each arrow to the next one, counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "f14-hpfm-sweedler", "source": "figs/F14/f14-hpfm-sweedler.py", "function": "picture", "labels": ["fig:hpfm-sweedler"], "sha256": "90386c9a308d99fa5c544f561e46a05de53b6a71142bf1c6a7e8cd48e84d1d96", "alt": "Left: a table with the rows and columns 1, g, x, gx. The rows are 1, g, x, gx; then g, 1, gx, x; then x, -gx, 0, 0; then gx, -x, 0, 0. Four cells are coloured: the two with a minus sign and their two mirror images without one. Right: a plane with the arrows x to the right, gx up, -x to the left and -gx down, and four curved arrows S from each arrow to the next one, counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

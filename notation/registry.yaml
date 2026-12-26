@@ -2331,6 +2331,8 @@ symbols:
         meaning: 'the neutral element of a Lie group'
       - scope: D7/10-flag-algebras
         meaning: 'the flag with one root and one more vertex, adjacent to the root'
+      - scope: F14/05-braided-categories
+        meaning: 'the exponent sum of a braid; in the group algebra of a group, the neutral element'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -2558,6 +2560,8 @@ symbols:
         meaning: 'the limit of the rates c(n)^{1/n} for the largest cap sets in \mathbb{F}_3^n'
       - scope: F14/04-hopf-algebras
         meaning: 'the inverse of the shear map \beta'
+      - scope: F14/05-braided-categories
+        meaning: 'a half braiding on an object Z, with the components \gamma_X from Z \otimes X to X \otimes Z'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2719,6 +2723,8 @@ symbols:
         meaning: the value of a character of a locally compact abelian group at a point
       - scope: T3/04-characters-l-functions
         meaning: a character modulo q, as chi(n)
+      - scope: F14/05-braided-categories
+        meaning: 'a bicharacter of an abelian group, the factor of a braiding on graded spaces, as \chi(a, b)'
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -2945,6 +2951,8 @@ symbols:
     local:
       - scope: N6
         meaning: the σ-algebra of Borel sets of a topological space
+      - scope: F14/05-braided-categories
+        meaning: 'the category of the braids with strands coloured by the elements of a set S'
   # N1 Calculus, Chapter 16
   - latex: '\exp .'
     meaning: the exponential function, the sum of the series of x^n/n!
@@ -3016,6 +3024,8 @@ symbols:
         meaning: the collapse of an elementary submodel X onto a transitive set
       - scope: P6/10-stochastic-control
         meaning: 'the fraction of the wealth in the stock'
+      - scope: F14/05-braided-categories
+        meaning: 'the map from the braid group to the symmetric group, the permutation of a braid'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3353,6 +3363,8 @@ symbols:
         meaning: 'the ball of radius n of a group with a list of generators, the products of at most n generators'
       - scope: T8/02-continued-fractions-revisited
         meaning: 'the integral of x^{n+1}(x-1)^n e^x/n! over [0, 1]'
+      - scope: F14/05-braided-categories
+        meaning: 'the braid group with n strands, with the generators s_1, ..., s_{n - 1}'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -12876,6 +12888,8 @@ symbols:
         meaning: the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2
       - scope: N11/12-elliptic-systems
         meaning: the modulus of continuity of the coefficients, a concave function of the square of the distance
+      - scope: F14/05-braided-categories
+        meaning: 'a bicharacter of an abelian group'
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
@@ -12935,6 +12949,8 @@ symbols:
         meaning: 'the gamma of an option, the second derivative of its price in the price of the stock'
       - scope: T8/10-thue-s-unit-equations
         meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
+      - scope: F14/05-braided-categories
+        meaning: 'the group with the generators and the relations of the symmetric group'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -13005,6 +13021,8 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
+      - scope: F14/05-braided-categories
+        meaning: 'the braid category, with the elements of the braid groups as morphisms'
   # C9 Cryptography, Chapter 2
   - latex: 'Q_N'
     macro: 'Q_N'
@@ -17256,3 +17274,24 @@ symbols:
     meaning: 'the variance of the effects of the batches in the random effects model'
     concept: variance-component
     volume: P7
+  # F14 Monoidal Categories, Chapter 5
+  - latex: '\mathcal{Z}(.)'
+    meaning: 'the Drinfeld center of a monoidal category, as \mathcal{Z}(\mathcal{C})'
+    concept: drinfeld-center
+    volume: F14
+  - latex: '\beta_{m, n}'
+    meaning: 'the braid in which m strands on the left cross over n strands on the right, a component of the braiding of the braid category'
+    concept: braid-category
+    volume: F14
+  - latex: '\mathsf{sVect}_K'
+    meaning: 'the symmetric monoidal category of the super vector spaces over a field K'
+    concept: super-vector-space
+    volume: F14
+  - latex: '\operatorname{copy}_X'
+    meaning: 'the copy map from X to X \otimes X of an object X of a Markov category'
+    concept: markov-category
+    volume: F14
+  - latex: '\operatorname{del}_X'
+    meaning: 'the delete map from X to the unit I of an object X of a Markov category'
+    concept: markov-category
+    volume: F14
