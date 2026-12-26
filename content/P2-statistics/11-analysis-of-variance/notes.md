@@ -10,7 +10,7 @@ George Snedecor tabled the ratio of the mean squares itself in 1934 and named it
 
 ## Where it goes
 
-Chapter 12 develops the normal linear model in general: the noncentral laws, Cochran's theorem and the $F$ test of any linear hypothesis, with the one-way $F$ test as a corollary. Random effects and variance components, mixed models and repeated measures extend the analysis of variance in P7 and in the later volumes P15 to P18. In machine learning, the same comparison of nested models chooses between models, and the split of a variance into parts measures how much each input explains.
+Chapter 12 develops the normal linear model in general: the noncentral laws, Cochran's theorem and the $F$ test of any linear hypothesis, with the one-way $F$ test as a corollary. P7 extends the analysis of variance to random effects and variance components, for a balanced one-way layout. Mixed models in general and repeated measures are further extensions, which P7 does not treat. In machine learning, the same comparison of nested models chooses between models, and the split of a variance into parts measures how much each input explains.
 
 ## Further reading
 
