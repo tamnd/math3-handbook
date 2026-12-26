@@ -78,7 +78,7 @@ $$ | t_{n_j} - 1 | \le \Big| \sum_{k=0}^{\infty} a_{n_j k} - 1 \Big| + \Big| \su
 Let $j$ be even. Then $s_k = 0$ on block $j$, and $|t_{n_j}| \le \frac18 + \frac18 = \frac14$. So infinitely many $t_n$ lie in the disc $|t| \le \frac14$, and infinitely many in the disc $|t - 1| \le \frac38$. These discs have a distance of $\frac38$, and $(t_n)$ does not converge.
 :::
 
-A regular method can also not make a bounded sequence jump out of its range, if all weights are $\ge 0$. For the Cesàro means this is clear. For a general matrix the row sums need not be 1, and the statement is about the limits.
+A regular method also cannot make a bounded sequence jump out of its range, if all weights are $\ge 0$. For the Cesàro means this is clear. For a general matrix the row sums need not be 1, and the statement is about the limits.
 
 ::: proposition prop:smby-core (The limits stay between lim inf and lim sup) {lean="none: Mathlib has no summability methods for divergent series"}
 Let $A$ be a regular matrix with $a_{nk} \ge 0$ for all $n, k$. For each bounded real sequence $(s_k)$,

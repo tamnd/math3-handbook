@@ -66,7 +66,7 @@ The methods of $A$ and $B$ are not stable. Without its first term the series is 
 | $(E, r)$ to Borel | @exr:smby-euler-borel |
 
 ::: figure fig:smby-map {fig=n23-smby-map width=0.9}
-Inclusions between the methods, with $0 < k < l$ and $0 < q < r$. Each method in a row sums all series that a method to its left sums, with the same sum. The upper row are the means of Cesàro and Abel, the lower row those of Euler and Borel. There is no arrow between Abel and Borel.
+Inclusions between the methods, with $0 < k < l$ and $0 < q < r$. Each method in a row sums all series that a method to its left sums, with the same sum. The upper row has the methods of Cesàro and Abel, the lower row those of Euler and Borel. There is no arrow between Abel and Borel.
 :::
 
 There is no arrow between the last two, in either direction. The series $\sum (-2)^n$ has the Borel sum $\frac13$, and it has no Abel sum (@ex:smby-borel-powers). The next example goes the other way.
