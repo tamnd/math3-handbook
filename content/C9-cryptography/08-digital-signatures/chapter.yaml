@@ -1,5 +1,5 @@
 title: Digital signatures
-budget: 30
+budget: 42
 concepts: [digital-signature, lamport-signature, winternitz-signature, full-domain-hash, identification-scheme, schnorr-signature, forking-lemma, eddsa, bls-signature, aggregate-signature, public-key-certificate, forward-secrecy]
 figures: [c9-dsig-line, c9-dsig-lamport, c9-dsig-winternitz, c9-dsig-merkle, c9-dsig-fdh, c9-dsig-schnorr, c9-dsig-forking, c9-dsig-aggregate, c9-dsig-tls]
 sources: [katzlindell2020, bonehshoup2023, diffie1976, lamport1979, goldwassermicalirivest1988, merkle1989b, schnorr1991, fiatshamir1987, pointchevalstern2000, bellarerogaway1996, bls2004, fips1865, coron2000, bellareneven2006, rfc8032, rfc6979, rfc8446]
