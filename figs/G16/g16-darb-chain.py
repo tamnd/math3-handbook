@@ -12,7 +12,7 @@ from mhb.figlib import figure, style
 
 P = np.array([(0.0, 0.0), (1.05, 0.5), (2.2, 0.2), (3.15, 0.85), (4.2, 0.55)])
 R = np.array([1.35, 1.4, 1.35, 1.35]) * 0.98
-Y1 = (2.3, 1.85)
+Y1 = (2.1, 1.9)
 s = np.linspace(0, 1, 51)[:, None]
 for j in range(4):
     assert np.max(np.linalg.norm(s * (P[j + 1] - P[j]), axis=1)) < R[j] - 0.1
@@ -29,9 +29,9 @@ def chain(c):
     c.path(np.array([2.0 + 3.75 * np.cos(t), 0.35 + (2.0 + 0.12 * np.cos(3 * t)) * np.sin(t)]).T, color="ink",
            width=style.VECTOR, closed=True)
     for j in range(4):
-        c.region(P[j] + R[j] * np.array([np.cos(t), np.sin(t)]).T, color="accent", k=0.88)
+        c.region(P[j] + R[j] * np.array([np.cos(t), np.sin(t)]).T, color="series3", k=0.88)
     for j in range(4):
-        c.circle(P[j], R[j], color="accent", width=0.7)
+        c.circle(P[j], R[j], color="series3", width=0.7)
         c.arrow(P[j], P[j + 1], color="series2", width=1.3)
     for p, l, pos in zip(P, ("x", None, None, None, "y"), ("left", "auto", "auto", "auto", "right")):
         c.point(p, l, pos=pos)

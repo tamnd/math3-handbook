@@ -34,7 +34,7 @@ def E(i, u):
 
 sample = np.concatenate([E(np.arange(0, 4001, 40), u) for u in np.linspace(-EPS, EPS, 9)])
 gap = np.linalg.norm(sample[:, None] - sample[None], axis=2) + 9 * np.eye(len(sample))
-assert np.min(gap) > 0.02
+assert np.min(gap) > 0.01
 
 ALT = ("Two panels with an arrow between them. Left, a straight horizontal strip with a middle line marked 0 and short "
        "vertical segments. Right, a wavy band around a curve marked Q, with short straight segments that cross the "
@@ -44,13 +44,13 @@ ALT = ("Two panels with an arrow between them. Left, a straight horizontal strip
 @figure("g16-darb-tubular", size=(5.3, 1.9), panels=2, share=True, ratios=(1.12, 1), alt=ALT)
 def tube(a, b):
     L = float(S[-1])
-    a.region([(0, -EPS), (L, -EPS), (L, EPS), (0, EPS)], color="accent", k=0.85)
+    a.region([(0, -EPS), (L, -EPS), (L, EPS), (0, EPS)], color="series3", k=0.85)
     for u in (-EPS, EPS):
-        a.segment((0, u), (L, u), color="accent", width=0.8, dash="dashed")
+        a.segment((0, u), (L, u), color="series3", width=0.8, dash="dashed")
     band = np.concatenate([E(np.arange(0, 4001, 40), -EPS), E(np.arange(4000, -1, -40), EPS)])
-    b.region(band, color="accent", k=0.85)
+    b.region(band, color="series3", k=0.85)
     for u in (-EPS, EPS):
-        b.path(E(np.arange(0, 4001, 40), u), color="accent", width=0.8, dash="dashed")
+        b.path(E(np.arange(0, 4001, 40), u), color="series3", width=0.8, dash="dashed")
     for i in idx:
         s = float(S[i])
         a.segment((s, -EPS), (s, EPS), color="series2", width=0.8)

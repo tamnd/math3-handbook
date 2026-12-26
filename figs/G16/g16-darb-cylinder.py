@@ -74,7 +74,7 @@ def cylinder(a, b):
         if len(run) > 1:
             a.path(run, color="ink", width=style.AXIS)
     a.circle((0, 0), 1, color="ink", width=style.VECTOR)
-    for r, col in ((A, "accent"), (B, "series2")):
+    for r, col in ((A, "series1"), (B, "series2")):
         a.region(flat(space(*border(r))), color=col, k=0.7, edge=col, width=1.1)
         b.region(np.array(border(r)).T, color=col, k=0.7, edge=col, width=1.1)
     b.view(-math.pi - 0.75, math.pi + 0.55, -1.42, 1.35)

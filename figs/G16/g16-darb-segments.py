@@ -46,7 +46,7 @@ def segments(c):
     inner = (R - D) * np.array([np.cos(a[::-1]), np.sin(a[::-1])]).T
     right = np.array([R + D * np.cos(a + math.pi), D * np.sin(a + math.pi)]).T
     c.polygon([(-2.6, -1.15), (2.6, -1.15), (2.6, 2.5), (-2.6, 2.5)], color="muted", width=style.AXIS)
-    c.region(np.concatenate([outer, left, inner, right]), color="accent", k=0.86, edge="accent", width=0.8)
+    c.region(np.concatenate([outer, left, inner, right]), color="series3", k=0.86, edge="series3", width=0.8)
     for j in range(N):
         c.circle(C[j], r, color="muted", width=0.6, dash="dashed")
     c.curve(R * np.array([np.cos(a), np.sin(a)]).T, color="series1", width=1.1)

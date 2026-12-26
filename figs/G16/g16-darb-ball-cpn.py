@@ -50,16 +50,16 @@ ALT = ("Two panels with an arrow from the left to the right one. Left, a disc wi
 def ball(c):
     T = np.linspace(0, 2 * math.pi, 181)
     c.view(-1.3, 3.75, -1.32, 1.12)
-    c.region(math.sqrt(0.5) * np.array([np.cos(T), np.sin(T)]).T, color="accent", k=0.8)
-    for s, col, w in ((0.25, "muted", 0.7), (0.5, "accent", 1.2), (0.75, "muted", 0.7), (1.0, "series2", 1.4)):
+    c.region(math.sqrt(0.5) * np.array([np.cos(T), np.sin(T)]).T, color="series1", k=0.8)
+    for s, col, w in ((0.25, "muted", 0.7), (0.5, "series1", 1.2), (0.75, "muted", 0.7), (1.0, "series2", 1.4)):
         c.circle((0, 0), math.sqrt(s), color=col, width=w)
     c.point((0, 0), "0", pos="below right")
     x0 = 2.9
     lower = np.linspace(math.pi, 2 * math.pi, 91)
     arc = R * np.array([np.cos(lower), np.sin(lower)]).T
     front = np.array([R * np.cos(lower), R * math.sin(EL) * np.sin(lower)]).T
-    c.region(np.concatenate([arc, front[::-1]]) + (x0, 0), color="accent", k=0.8)
-    for s, col, w in ((0.25, "muted", 0.7), (0.5, "accent", 1.2), (0.75, "muted", 0.7)):
+    c.region(np.concatenate([arc, front[::-1]]) + (x0, 0), color="series1", k=0.8)
+    for s, col, w in ((0.25, "muted", 0.7), (0.5, "series1", 1.2), (0.75, "muted", 0.7)):
         r = math.sqrt(s * (1 - s))
         # the circle at the height s: a point is in front when its normal has a positive product with the view
         t = np.linspace(0, 2 * math.pi, 721)

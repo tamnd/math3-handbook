@@ -39,10 +39,10 @@ def chart(a, b):
             Q, P = np.broadcast_arrays(np.asarray(Q, float), np.asarray(P, float))
             return np.array([Q, low(P, Q) if bend else P]).T
 
-        for (i, j), col in (((3, 4), "accent"), ((5, 4), "series2")):
+        for (i, j), col in (((3, 4), "series3"), ((5, 4), "series2")):
             s = np.linspace(G[i], G[i + 1], 31)
             c.region(np.concatenate([m(s, G[j]), m(s[::-1], G[j + 1])]), color=col, k=0.65)
         for v in G:
-            c.path(m(v, np.array([-1.5, 1.5])), color="accent", width=0.8)
+            c.path(m(v, np.array([-1.5, 1.5])), color="series3", width=0.8)
             c.path(m(q, v) if bend else m(np.array([-1.5, 1.5]), v), color="series1", width=0.8)
         c.axes(-1.5, 1.5, -1.5, 1.5, xlabel=names[0], ylabel=names[1], xticks=(), yticks=(), over=0.3, zero="")

@@ -54,10 +54,10 @@ ALT = ("Two squares with vertical and horizontal grid lines. In the left one the
 def flow(a, b):
     for c, grid in ((a, V), (b, W)):
         c.view(-0.1, 1.1, -0.14, 1.06)
-        c.region([(grid[0], 0), (grid[1], 0), (grid[1], 1), (grid[0], 1)], color="accent", k=0.75)
-        c.region([(grid[3], 0), (grid[4], 0), (grid[4], 1), (grid[3], 1)], color="accent", k=0.75)
+        c.region([(grid[0], 0), (grid[1], 0), (grid[1], 1), (grid[0], 1)], color="series1", k=0.75)
+        c.region([(grid[3], 0), (grid[4], 0), (grid[4], 1), (grid[3], 1)], color="series1", k=0.75)
         for v in grid[1:-1]:
-            c.segment((v, 0), (v, 1), color="accent", width=0.9)
+            c.segment((v, 0), (v, 1), color="series1", width=0.9)
         for y in V[1:-1]:
             c.segment((0, y), (1, y), color="light", width=0.7)
         c.polygon([(0, 0), (1, 0), (1, 1), (0, 1)], color="ink", width=style.VECTOR)
