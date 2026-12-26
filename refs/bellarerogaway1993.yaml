@@ -1,0 +1,11 @@
+key: bellarerogaway1993
+type: inproceedings
+authors: [Mihir Bellare, Phillip Rogaway]
+title: "Random oracles are practical: a paradigm for designing efficient protocols"
+booktitle: Proceedings of the 1st ACM Conference on Computer and Communications Security (CCS '93)
+publisher: ACM
+year: 1993
+pages: 62-73
+doi: 10.1145/168588.168596
+open: false
+note: Proposes to prove protocols secure with a public random function that all parties query, and then to replace the function by a hash function, with encryption and signature schemes as examples.

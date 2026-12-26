@@ -1,0 +1,11 @@
+key: rfc2104
+type: report
+authors: [Hugo Krawczyk, Mihir Bellare, Ran Canetti]
+title: "HMAC: Keyed-Hashing for Message Authentication"
+series: Request for Comments 2104
+publisher: Internet Engineering Task Force
+year: 1997
+doi: 10.17487/RFC2104
+url: https://www.rfc-editor.org/rfc/rfc2104
+open: true
+note: Defines HMAC with the inner pad of the byte 0x36 and the outer pad of the byte 0x5C, each repeated B times, keys padded with zeros to B bytes, and longer keys hashed first.

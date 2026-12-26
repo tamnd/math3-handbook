@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-dsdt-perfect.py in Vietnamese.
+'filled: big': 'tô đặc: lớn'
+'hollow: countable piece': 'không tô: mẩu đếm được'
+alt:
+  f9-dsdt-perfect: "Một cây có gốc ở trên cùng. Mỗi đỉnh tô đặc có hai cạnh đi đến hai đỉnh tô đặc ở tầng tiếp theo, qua bốn tầng, và các dấu ba chấm cho thấy cây còn tiếp tục. Tại một số đỉnh tô đặc có một cạnh mảnh dẫn đến một đỉnh nhỏ không tô, và từ đỉnh đó không có gì đi tiếp."
