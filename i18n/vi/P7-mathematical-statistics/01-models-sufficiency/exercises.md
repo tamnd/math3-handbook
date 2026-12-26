@@ -64,7 +64,7 @@ Cho $\mathcal{P}$ là một họ các phân phối có mật độ dương $p_P$
 :::
 
 ::: exercise exr:smod-fit-compute {level=2 compute=true}
-Tạo $100{,}000$ bộ mới gồm mười số đếm với tổng $36$ bằng @alg:smod-resample. Tìm giá trị $p$ của kiểm định độ phù hợp bác bỏ khi phương sai của mười số đếm trong @eq:smod-counts lớn. Bạn kết luận gì?
+Tạo $100{,}000$ bộ mới gồm mười số đếm với tổng $36$ bằng @alg:smod-resample. Tìm giá trị $p$ của kiểm định độ phù hợp mà quy tắc là bác bỏ khi phương sai của mười số đếm trong @eq:smod-counts lớn. Bạn kết luận gì?
 :::
 
 ::: exercise exr:smod-lean {level=2 lean=true}

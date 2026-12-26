@@ -10,7 +10,7 @@ Chứng minh của @thm:dcsn-minimax-finite không tìm ra tiên nghiệm bất 
 
 ## Chơi lặp lại
 
-Cho $\Theta = \{\theta_1, \ldots, \theta_k\}$ với $k \ge 2$, cho $\delta_1, \ldots, \delta_J$ là hữu hạn quy tắc, và cho mọi rủi ro $R(\theta_i, \delta_j)$ thuộc $[0, 1]$. Một người chơi giữ một tiên nghiệm và đặt thêm trọng số vào những tham số có rủi ro lớn trước đó, bằng các thừa số mũ [@arorahazankale2012]. Người chơi kia đáp lại mỗi tiên nghiệm bằng một quy tắc tốt nhất.
+Cho $\Theta = \{\theta_1, \ldots, \theta_k\}$ với $k \ge 2$, cho $\delta_1, \ldots, \delta_J$ là hữu hạn quy tắc, và cho mọi rủi ro $R(\theta_i, \delta_j)$ thuộc $[0, 1]$. Một người chơi giữ một tiên nghiệm và đặt thêm trọng số vào những tham số đã có rủi ro lớn ở các vòng trước, bằng các thừa số mũ [@arorahazankale2012]. Người chơi kia đáp lại mỗi tiên nghiệm bằng một quy tắc tốt nhất.
 
 ::: algorithm alg:dcsn-least-favorable (Một tiên nghiệm bất lợi nhất bằng trọng số nhân)
 Đầu vào: các rủi ro $R(\theta_i, \delta_j)$, số vòng $N$. Đầu ra: một tiên nghiệm $\bar\pi$, một quy tắc ngẫu nhiên hóa $\bar\delta$, và các cận $V_- \le V_+$.
@@ -34,7 +34,7 @@ for range rounds {
 ```
 
 ::: proposition prop:dcsn-play (Khoảng cách sau N vòng) {lean="none: Mathlib có bổ đề Hoeffding, nhưng không có trò chơi lặp lại"}
-Gọi $V$ là rủi ro lớn nhất nhỏ nhất của các hỗn hợp ngẫu nhiên của $\delta_1, \ldots, \delta_J$. Các số trong @alg:dcsn-least-favorable thỏa mãn
+Gọi $V$ là rủi ro lớn nhất nhỏ nhất của các hỗn hợp ngẫu nhiên hóa của $\delta_1, \ldots, \delta_J$. Các số trong @alg:dcsn-least-favorable thỏa mãn
 $$ V_- \le V \le V_+ \le V_- + \sqrt{\frac{\ln k}{2N}} . $$ {#eq:dcsn-gap}
 :::
 

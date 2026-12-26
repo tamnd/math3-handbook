@@ -30,7 +30,7 @@ Vậy $\kappa_\theta$ là một phân phối có điều kiện chính quy của
 :::
 
 ::: example ex:smod-two-poisson (Hai số đếm Poisson)
-Cho $X_1$ và $X_2$ là các số đếm Poisson độc lập với các trung bình $\lambda_1$ và $\lambda_2$. Số mũ là $x_1 \ln \lambda_1 + x_2 \ln \lambda_2 = \theta x_1 + \zeta (x_1 + x_2)$ với $\theta = \ln(\lambda_1/\lambda_2)$ và $\zeta = \ln \lambda_2$. Với $\theta_0 = 0$, phân phối có điều kiện của $X_1$ khi biết tổng $t$ là phân phối nhị thức với $t$ phép thử và xác suất $\frac12$, theo @eq:smod-given-sum với hai ô. Theo @eq:smod-conditional, các trọng số ứng với $\theta$ tỉ lệ với $\binom{t}{u} e^{\theta u}$. Đây là phân phối nhị thức với $t$ phép thử và xác suất $e^\theta/(1 + e^\theta) = \lambda_1/(\lambda_1 + \lambda_2)$.
+Cho $X_1$ và $X_2$ là các số đếm Poisson độc lập với các trung bình $\lambda_1$ và $\lambda_2$. Số mũ là $x_1 \ln \lambda_1 + x_2 \ln \lambda_2 = \theta x_1 + \zeta (x_1 + x_2)$ với $\theta = \ln(\lambda_1/\lambda_2)$ và $\zeta = \ln \lambda_2$. Với $\theta_0 = 0$, phân phối có điều kiện của $X_1$ khi biết tổng $t$ là phân phối nhị thức với $t$ phép thử và xác suất $\frac12$, theo @eq:smod-given-sum với hai hộp. Theo @eq:smod-conditional, các trọng số ứng với $\theta$ tỉ lệ với $\binom{t}{u} e^{\theta u}$. Đây là phân phối nhị thức với $t$ phép thử và xác suất $e^\theta/(1 + e^\theta) = \lambda_1/(\lambda_1 + \lambda_2)$.
 :::
 
 ::: example ex:smod-table (Một bảng bốn ô)
@@ -47,7 +47,7 @@ Phân phối của ô đầu tiên của bảng khi biết các tổng hàng và
 Với một mẫu từ $N(m, \sigma^2)$ có $n \ge 2$, số mũ là $\theta U + \zeta T$ với $U = \sum_i x_i$, $\theta = m/\sigma^2$, $T = \sum_i x_i^2$ và $\zeta = -\frac{1}{2\sigma^2}$. Với $m = 0$, phân phối bất biến dưới các phép quay, nên khi biết $T = t$, mẫu có phân phối đều trên mặt cầu bán kính $\sqrt t$. Khi đó $W = U/\sqrt{nT}$ là một tọa độ của một điểm có phân phối đều trên mặt cầu đơn vị, với mật độ tỉ lệ với $(1 - w^2)^{(n-3)/2}$ trên $(-1, 1)$. Với $\theta$ tổng quát, mật độ có điều kiện của $W$ khi biết $T = t$ tỉ lệ với $e^{\theta \sqrt{nt} \, w} (1 - w^2)^{(n-3)/2}$, không có $\zeta$.
 :::
 
-Với $\theta = 0$, tức là khi hai cường độ bằng nhau, khi cách điều trị không có tác dụng hoặc khi trung bình là $0$, phân phối của $U$ khi biết $T$ được biết hoàn toàn. Chương 4 xây dựng các kiểm định không chệch tốt nhất từ sự kiện này.
+Với $\theta = 0$, tức là khi hai cường độ bằng nhau, khi cách điều trị không có tác dụng hoặc khi trung bình là $0$, phân phối của $U$ khi biết $T$ được biết hoàn toàn. Chương 4 xây dựng các kiểm định không chệch tốt nhất từ điều này.
 
 ::: check chk:smod-conditional
 1. Với hai số đếm Poisson có tổng $6$ và $\theta = \ln 2$, hãy tìm xác suất có điều kiện của $X_1 = 6$.

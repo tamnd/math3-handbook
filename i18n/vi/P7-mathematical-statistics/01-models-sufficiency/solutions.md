@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:smod-opening
-1. Theo @eq:smod-given-sum với hai ô, xác suất là $\frac{6!}{4! \, 2!} \, 2^{-6} = \frac{15}{64}$.
+1. Theo @eq:smod-given-sum với hai hộp, xác suất là $\frac{6!}{4! \, 2!} \, 2^{-6} = \frac{15}{64}$.
 2. Giá trị lớn nhất là $1$ với các cặp $(1, 0)$, $(0, 1)$ và $(1, 1)$, có xác suất $p(1 - p)$, $p(1 - p)$ và $p^2$. Khi biết giá trị đó là $1$, cặp $(1, 1)$ có xác suất $\frac{p^2}{2p(1 - p) + p^2} = \frac{p}{2 - p}$. Số này phụ thuộc vào $p$, nên không ai có thể rút ra cặp đó mà không biết $p$.
 3. Tổng của năm số đếm đầu và tổng của năm số đếm cuối. Khi biết hai tổng này, các hạt của mỗi nửa rơi vào năm giây của nửa đó với các xác suất bằng nhau.
 :::
@@ -94,7 +94,7 @@ Hạch $\kappa'$ không phụ thuộc vào $\theta$, nên $V$ là đủ.
 ::: solution exr:smod-three-normals
 Tổng $s = \sum_i x_i$ là đủ, vì $p_\theta(x) = e^{\theta s - n\theta^2/2} \, p_0(x)$. Ba phân phối có cùng các tập không đáng kể, và $p_1(x)/p_0(x) = e^{s - n/2}$. Vậy $s$ là một hàm của tỉ số này, và nó là đủ cực tiểu theo @cor:smod-ratio-test.
 
-Nó không đầy đủ. Đặt $\varphi = c_1 \mathbf{1}_{[0, 1)} + c_2 \mathbf{1}_{[1, 2)} + c_3 \mathbf{1}_{[2, 3)} + c_4 \mathbf{1}_{[3, 4)}$. Các điều kiện $E_\theta \varphi(S) = 0$ với $\theta = 0, 1, 2$ là ba phương trình tuyến tính cho bốn số. Vậy có một nghiệm khác $0$. Hàm $\varphi$ này bị chặn, và $\varphi(S)$ không bằng $0$ hầu chắc chắn. Vậy tổng thậm chí không đầy đủ bị chặn.
+Nó không đầy đủ. Đặt $\varphi = c_1 \mathbf{1}_{[0, 1)} + c_2 \mathbf{1}_{[1, 2)} + c_3 \mathbf{1}_{[2, 3)} + c_4 \mathbf{1}_{[3, 4)}$. Các điều kiện $E_\theta \varphi(S) = 0$ với $\theta = 0, 1, 2$ là ba phương trình tuyến tính cho bốn số. Vậy có một nghiệm khác $0$. Hàm $\varphi$ này bị chặn, và $\varphi(S)$ không phải là hầu chắc chắn bằng $0$. Vậy tổng thậm chí không đầy đủ bị chặn.
 :::
 
 ::: solution exr:smod-uniform-max
@@ -132,7 +132,7 @@ Mẫu đã sắp xếp là đủ theo @ex:smod-ordered. Mọi phân phối có m
 $$ D(\theta) = \sum_i \lvert x_i - \theta \rvert - \sum_i \lvert x_i \rvert . $$
 Vậy ở ngoài một tập không đáng kể, dãy này xác định $D(\theta)$ với mỗi $\theta$ hữu tỉ. Hàm $D$ tuyến tính từng khúc, và ở bên phải $\theta$ hệ số góc của nó bằng số các $x_i \le \theta$ trừ đi số các $x_i > \theta$. Gọi $r(\theta)$ là số các $x_i \le \theta$. Với $\theta$ hữu tỉ,
 $$ 2 r(\theta) - n = \lim_{m \to \infty} m \Big( D\big( \theta + \tfrac1m \big) - D(\theta) \Big) , $$
-và đây là một hàm đo được của dãy. Với $1 \le j \le n$, giá trị $x_{(j)}$ là cận dưới đúng của mọi $\theta$ hữu tỉ có $r(\theta) \ge j$. Cận dưới đúng trên một tập đếm được là đo được: $x_{(j)} < c$ đúng khi và chỉ khi $r(\theta) \ge j$ với một $\theta < c$ hữu tỉ nào đó. Vậy mẫu đã sắp xếp là một hàm đo được của dãy, và @cor:smod-ratio-test cho thấy nó là đủ cực tiểu.
+và đây là một hàm đo được của dãy. Với $1 \le j \le n$, giá trị $x_{(j)}$ là cận dưới đúng của tập các $\theta$ hữu tỉ có $r(\theta) \ge j$. Cận dưới đúng trên một tập đếm được là đo được: $x_{(j)} < c$ đúng khi và chỉ khi $r(\theta) \ge j$ với một $\theta < c$ hữu tỉ nào đó. Vậy mẫu đã sắp xếp là một hàm đo được của dãy, và @cor:smod-ratio-test cho thấy nó là đủ cực tiểu.
 :::
 
 ::: solution exr:smod-subfamily

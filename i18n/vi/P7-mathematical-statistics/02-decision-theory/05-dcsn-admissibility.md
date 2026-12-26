@@ -16,14 +16,14 @@ Ta dùng @eq:dcsn-bayes-risk cả cho các độ đo hữu hạn $\pi$ với $\p
 Giả sử mỗi quy tắc có hàm rủi ro hữu hạn đều có hàm rủi ro liên tục. Cho $\delta$ là một quy tắc có hàm rủi ro hữu hạn, và cho $\pi_1, \pi_2, \ldots$ là các độ đo hữu hạn trên $\Theta$ với các tính chất sau.
 
 1. Với mọi $j$, $r(\pi_j, \delta) < \infty$.
-2. Với mỗi tập con mở khác rỗng $U$ của $\Theta$, có $c > 0$ và $j_0$ với $\pi_j(U) \ge c$ với mọi $j \ge j_0$.
+2. Với mỗi tập con mở khác rỗng $U$ của $\Theta$, có $c > 0$ và $j_0$ sao cho $\pi_j(U) \ge c$ với mọi $j \ge j_0$.
 3. Hiệu $r(\pi_j, \delta) - r(\pi_j) \to 0$ khi $j \to \infty$.
 
 Khi đó $\delta$ chấp nhận được.
 :::
 
 ::: proof
-Giả sử $\delta'$ tốt hơn hẳn $\delta$. Khi đó $\delta'$ cũng có hàm rủi ro hữu hạn, và cả hai hàm rủi ro đều liên tục. Như trong chứng minh của @prop:dcsn-bayes-admissible, có $\varepsilon > 0$ và một tập mở khác rỗng $U$ với $R(\theta, \delta') \le R(\theta, \delta) - \varepsilon$ với $\theta \in U$. Ở mọi nơi khác, $R(\theta, \delta') \le R(\theta, \delta)$. Lấy tích phân đối với $\pi_j$. Với $j \ge j_0$,
+Giả sử $\delta'$ tốt hơn hẳn $\delta$. Khi đó $\delta'$ cũng có hàm rủi ro hữu hạn, và cả hai hàm rủi ro đều liên tục. Như trong chứng minh của @prop:dcsn-bayes-admissible, có $\varepsilon > 0$ và một tập mở khác rỗng $U$ sao cho $R(\theta, \delta') \le R(\theta, \delta) - \varepsilon$ với $\theta \in U$. Ở mọi nơi khác, $R(\theta, \delta') \le R(\theta, \delta)$. Lấy tích phân đối với $\pi_j$. Với $j \ge j_0$,
 $$ r(\pi_j, \delta) - r(\pi_j) \ge r(\pi_j, \delta) - r(\pi_j, \delta') \ge \varepsilon \, \pi_j(U) \ge \varepsilon c > 0 , $$
 mâu thuẫn với tính chất 3. Các hiệu này có nghĩa nhờ tính chất 1.
 :::
@@ -58,7 +58,7 @@ Quy tắc Bayes đối với $N(0, j)$ là $\frac{j}{1 + j} X$. Nó có rủi ro
 
 ## Hai chiều và nhiều hơn
 
-Với $d = 2$, chính các độ đo này không dùng được. Độ đo bảo toàn mật độ tại $0$ là $j \cdot N(0, j \mathbf{1}_2)$, và hiệu của các rủi ro Bayes là $j \cdot \frac{2}{1 + j} \to 2$. Trung bình vẫn chấp nhận được với $d = 2$. Charles Stein đã chứng minh điều này năm 1956 [@stein1956a]. Một chứng minh bằng phương pháp Blyth cần các tiên nghiệm có mật độ giảm chậm hơn mật độ chuẩn, và @exr:dcsn-plane trình bày đầy đủ chứng minh đó. Với $d \ge 3$, không cách chọn tiên nghiệm nào có thể thành công, vì khẳng định sai.
+Với $d = 2$, các độ đo tương tự không còn dùng được. Độ đo bảo toàn mật độ tại $0$ là $j \cdot N(0, j \mathbf{1}_2)$, và hiệu của các rủi ro Bayes là $j \cdot \frac{2}{1 + j} \to 2$. Trung bình vẫn chấp nhận được với $d = 2$. Charles Stein đã chứng minh điều này năm 1956 [@stein1956a]. Một chứng minh bằng phương pháp Blyth cần các tiên nghiệm có mật độ giảm chậm hơn mật độ chuẩn, và @exr:dcsn-plane trình bày đầy đủ chứng minh đó. Với $d \ge 3$, không cách chọn tiên nghiệm nào có thể thành công, vì khẳng định sai.
 
 ::: pitfall pit:dcsn-admissible-good (Chấp nhận được không có nghĩa là tốt)
 Quy tắc hằng $3$ chấp nhận được và vô dụng. Một quy tắc không chấp nhận được có thể là một lựa chọn hợp lý khi mỗi quy tắc tốt hơn hẳn nó đều khó tính. Để chọn giữa hai quy tắc chấp nhận được, ta cần một tiên nghiệm, rủi ro lớn nhất, hoặc một điều kiện đối xứng như trong @sec:dcsn-equivariance.

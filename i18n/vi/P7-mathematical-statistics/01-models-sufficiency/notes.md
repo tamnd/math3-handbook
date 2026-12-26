@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Ronald Fisher đặt tên cho tính đủ vào năm 1922: không thống kê nào khác từ cùng mẫu cho thêm thông tin về tham số [@fisher1922]. Jerzy Neyman công bố một định lý phân tích nhân tử vào năm 1935 [@neyman1935]. Georges Darmois, Edwin Pitman và Bernard Koopman hỏi những họ nào có một thống kê đủ ngắn với mọi cỡ mẫu [@darmois1935; @pitman1936; @koopman1936]. Paul Halmos và Leonard Savage chứng minh dạng tổng quát bằng lý thuyết độ đo [@halmossavage1949]. Erich Lehmann và Henry Scheffé đưa ra tính đầy đủ [@lehmann1950]. Các định lý mang tên Debabrata Basu và Raghu Raj Bahadur gắn với các bài báo năm 1955 và 1957 [@basu1955; @bahadur1957].
+Ronald Fisher đặt tên cho tính đủ vào năm 1922: không thống kê nào khác từ cùng mẫu cho thêm thông tin về tham số [@fisher1922]. Jerzy Neyman công bố một định lý phân tích nhân tử vào năm 1935 [@neyman1935]. Georges Darmois, Edwin Pitman và Bernard Koopman hỏi những họ nào có một thống kê đủ ngắn với mọi cỡ mẫu [@darmois1935; @pitman1936; @koopman1936]. Paul Halmos và Leonard Savage chứng minh dạng tổng quát bằng lý thuyết độ đo [@halmossavage1949]. Erich Lehmann và Henry Scheffé đưa ra khái niệm đầy đủ [@lehmann1950]. Các định lý mang tên Debabrata Basu và Raghu Raj Bahadur gắn với các bài báo năm 1955 và 1957 [@basu1955; @bahadur1957].
 
 ## Đi tiếp từ đây
 

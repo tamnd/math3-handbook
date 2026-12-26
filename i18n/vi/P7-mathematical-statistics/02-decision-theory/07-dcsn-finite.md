@@ -21,7 +21,7 @@ Với mỗi tiên nghiệm $\pi$ trên $\Theta$, ta có $r(\pi) = \inf_{s \in S}
 :::
 
 ::: proof
-Vế trái là infimum trên nhiều quy tắc hơn, nên nó không vượt quá vế phải. Cho $\delta$ là một quy tắc với $r(\pi, \delta) < \infty$. Với $N \ge 1$, gọi $T_N$ là tập mọi $a \in A$ với $\max_i L(\theta_i, a) \le N$. Cho $\delta_N$ rút $a$ từ $\delta(x, \cdot)$, dùng nó nếu $a \in T_N$, còn nếu không thì rút một hành động mới từ $\delta_0(x, \cdot)$. Khi đó
+Vế trái là cận dưới đúng trên nhiều quy tắc hơn, nên nó không vượt quá vế phải. Cho $\delta$ là một quy tắc với $r(\pi, \delta) < \infty$. Với $N \ge 1$, gọi $T_N$ là tập mọi $a \in A$ với $\max_i L(\theta_i, a) \le N$. Cho $\delta_N$ rút $a$ từ $\delta(x, \cdot)$, dùng nó nếu $a \in T_N$, còn nếu không thì rút một hành động mới từ $\delta_0(x, \cdot)$. Khi đó
 $$ R(\theta_i, \delta_N) = \int \int_{T_N} L(\theta_i, a) \, \delta(x, da) \, P_{\theta_i}(dx) + \int \delta(x, A \setminus T_N) \int L(\theta_i, a) \, \delta_0(x, da) \, P_{\theta_i}(dx) . $$
 Biểu thức này không vượt quá $N + R(\theta_i, \delta_0) < \infty$, nên $\delta_N$ có vectơ rủi ro trong $S$. Cho $N \to \infty$. Mọi tổn thất đều hữu hạn, nên các tập $A \setminus T_N$ giảm về tập rỗng. Số hạng thứ nhất không vượt quá $R(\theta_i, \delta)$, và số hạng thứ hai tiến đến $0$ theo hội tụ bị trội. Cộng theo các $i$ có $\pi_i > 0$: giới hạn trên của $r(\pi, \delta_N)$ không vượt quá $r(\pi, \delta)$.
 :::
@@ -54,7 +54,7 @@ Bây giờ cho hai xác suất là $\frac12$ và $\frac34$. Quy tắc với $m =
 :::
 
 ::: figure fig:dcsn-risk-set {fig=p7-dcsn-risk-set width=1.0 panels=2}
-Tập rủi ro $S$ (tô màu) cho hai đồng xu và ba lần tung. Hình vuông nằm dưới giá trị chạm vào $S$, và một đường thẳng tách hai tập. (a) Các xác suất $\frac13$ và $\frac23$: hai tập chạm nhau tại đỉnh $(\frac{7}{27}, \frac{7}{27})$. (b) Các xác suất $\frac12$ và $\frac34$: hai tập chạm nhau tại điểm $(\frac{23}{68}, \frac{23}{68})$ ở bên trong một cạnh, nên quy tắc minimax là ngẫu nhiên hóa.
+Tập rủi ro $S$ (tô màu) cho hai đồng xu và ba lần tung. Hình vuông ở phía dưới giá trị $V$ chạm vào $S$, và một đường thẳng tách hai tập. (a) Các xác suất $\frac13$ và $\frac23$: hai tập chạm nhau tại đỉnh $(\frac{7}{27}, \frac{7}{27})$. (b) Các xác suất $\frac12$ và $\frac34$: hai tập chạm nhau tại điểm $(\frac{23}{68}, \frac{23}{68})$ ở bên trong một cạnh, nên quy tắc minimax là ngẫu nhiên hóa.
 :::
 
 ## Mọi quy tắc chấp nhận được là một quy tắc Bayes

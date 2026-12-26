@@ -28,7 +28,7 @@ là đẳng biến và có rủi ro nhỏ nhất trong mọi ước lượng đ�
 *Một công thức cho nó.* Ánh xạ tuyến tính $x \mapsto (D(x), x_n)$ có định thức $1$. Vậy dưới $P_0$, cặp $(D, X_n)$ có mật độ $f(y + t \mathbf{1})$ tại $(u, t)$, trong đó $y = (u, 0)$. Ngoài ra $\delta_0(y + t \mathbf{1}) = \delta_0(y) + t$. Rủi ro hữu hạn cho $\int (\delta_0(y) + t)^2 f(y + t \mathbf{1}) \, dt < \infty$ với hầu mọi $u$, và với hầu mọi $u$ theo nghĩa của phân phối của $D$, tích phân của $f(y + t \mathbf{1})$ là dương và hữu hạn. Với những $u$ này, số $v(u) - \delta_0(y)$ là thương của $\int t \, f(y + t \mathbf{1}) \, dt$ và $\int f(y + t \mathbf{1}) \, dt$. Đặt $x = y + x_n \mathbf{1}$ và đổi biến $t = x_n - \theta$. Khi đó $y + t \mathbf{1} = x - \theta \mathbf{1}$, và
 $$ \delta_0(x) - v(D(x)) = x_n - \frac{\int (x_n - \theta) \, f(x - \theta \mathbf{1}) \, d\theta}{\int f(x - \theta \mathbf{1}) \, d\theta} = \delta_P(x) . $$
 
-*Tập $N$.* Tập này không đổi qua các phép tịnh tiến, nên nó được mô tả bằng $D$, và bước trước cho thấy $P_0(N) = 0$. Do đó $P_\theta(N) = P_0(N) = 0$. Theo phép đổi biến $\theta \mapsto \theta + c$, thương trong @eq:dcsn-pitman là đẳng biến bên ngoài $N$, và $x_n$ là đẳng biến. Lập luận tương tự với các phép tịnh tiến đúng cho tập không đáng kể trong phần duy nhất, vì hiệu của hai quy tắc đẳng biến chỉ phụ thuộc vào $D$.
+*Tập $N$.* Tập này không đổi qua các phép tịnh tiến, nên nó được mô tả bằng $D$, và bước trước cho thấy $P_0(N) = 0$. Do đó $P_\theta(N) = P_0(N) = 0$. Theo phép đổi biến $\theta \mapsto \theta + c$, thương trong @eq:dcsn-pitman là đẳng biến bên ngoài $N$, và $x_n$ là đẳng biến. Lập luận tương tự với các phép tịnh tiến đúng cho tập không đáng kể trong khẳng định về tính duy nhất, vì hiệu của hai quy tắc đẳng biến chỉ phụ thuộc vào $D$.
 :::
 
 Quy tắc $\delta_P$ là **ước lượng Pitman** [@pitman1939]. Nó là quy tắc Bayes suy rộng đối với độ đo Lebesgue, một độ đo không đổi qua các phép tịnh tiến (@fig:dcsn-shifts).
@@ -46,7 +46,7 @@ Với các sai số độc lập có phân phối đều trên $(-\frac12, \frac
 ## Quy tắc đẳng biến tốt nhất là minimax
 
 ::: proposition prop:dcsn-pitman-minimax (Sai số có giá bị chặn) {lean="none: Mathlib không có ước lượng đẳng biến"}
-Cho $f = 0$ bên ngoài $[-b, b]^n$ với một $b > 0$ nào đó. Khi đó $\delta_P$ là minimax trong mọi quy tắc.
+Cho $f = 0$ bên ngoài $[-b, b]^n$ với một $b > 0$ nào đó. Khi đó $\delta_P$ là minimax trong số mọi quy tắc.
 :::
 
 ::: proof

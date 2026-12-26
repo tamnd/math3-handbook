@@ -14,7 +14,7 @@ Ta dùng các giả thiết về $\Theta$ và $L$ trong @sec:dcsn-bayes.
 
 Cận dưới tốt nhất đến từ một tiên nghiệm có $r(\pi)$ lớn nhất. Một tiên nghiệm $\pi$ là một **tiên nghiệm bất lợi nhất** nếu $r(\pi') \le r(\pi)$ với mọi tiên nghiệm $\pi'$.
 
-::: theorem thm:dcsn-minimax (Một quy tắc Bayes là minimax) {lean="none: Mathlib có bất đẳng thức ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk, nhưng không có quy tắc minimax"}
+::: theorem thm:dcsn-minimax (Quy tắc Bayes đồng thời là minimax) {lean="none: Mathlib có bất đẳng thức ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk, nhưng không có quy tắc minimax"}
 Cho $\delta_\pi$ là một quy tắc Bayes đối với tiên nghiệm $\pi$, và giả sử $R(\theta, \delta_\pi) \le r(\pi, \delta_\pi)$ với mọi $\theta \in \Theta$.
 
 1. Quy tắc $\delta_\pi$ là minimax, và $\pi$ là bất lợi nhất.

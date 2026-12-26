@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cách thứ hai để chọn một quy tắc là lấy trung bình của rủi ro với các trọng số. Cho $\Theta$ là một tập con Borel của một không gian Euclid, cho tổn thất $L$ đo được trên $\Theta \times A$, và cho $P_\theta(B)$ đo được theo $\theta$ với mỗi tập đo được $B \subseteq \mathcal{X}$. Với một [[prior-distribution|phân phối tiên nghiệm]] $\pi$, tức một độ đo xác suất trên $\Theta$, [[bayes-risk|rủi ro Bayes]] của một quy tắc $\delta$ là
 $$ r(\pi, \delta) = \int_\Theta R(\theta, \delta) \, \pi(d\theta) , \qquad r(\pi) = \inf_\delta r(\pi, \delta) , $$ {#eq:dcsn-bayes-risk}
-trong đó infimum lấy trên mọi quy tắc, ngẫu nhiên hóa hay không. Một **quy tắc Bayes** đối với $\pi$ là một quy tắc $\delta$ với $r(\pi, \delta) = r(\pi) < \infty$.
+trong đó cận dưới đúng lấy trên mọi quy tắc, ngẫu nhiên hóa hay không. Một **quy tắc Bayes** đối với $\pi$ là một quy tắc $\delta$ với $r(\pi, \delta) = r(\pi) < \infty$.
 
 ## Quy tắc làm tổn thất hậu nghiệm nhỏ nhất
 

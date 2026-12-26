@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Phép nghiêng mũ và entropy cực đại {#sec:smod-link-entropy link=P3}
 
-Cho $0 \in \Xi$ và $k = 1$. Khi đó phân phối của $T$ dưới $P_\eta$ là phân phối nghiêng của phân phối của $T$ dưới $P_0$ (@def:ldev-tilted). Ở đây $A(\eta) - A(0)$ là hàm sinh tích lũy của P3. Với một vectơ $T$, một điểm $\eta$ ở trong $\Xi$ và một phân phối $Q$ bất kỳ trên $\mathcal{X}$ có $E_Q T = \nabla A(\eta)$ và có $\int \ln \frac{dQ}{dP_0} \, dQ$ hữu hạn, ta có
+Cho $0 \in \Xi$ và $k = 1$. Khi đó phân phối của $T$ dưới $P_\eta$ là phân phối nghiêng của phân phối của $T$ dưới $P_0$ (@def:ldev-tilted). Ở đây $A(\eta) - A(0)$ là hàm sinh tích lũy của P3. Với một vectơ $T$, một điểm trong $\eta$ của $\Xi$ và một phân phối $Q$ bất kỳ trên $\mathcal{X}$ có $E_Q T = \nabla A(\eta)$ và có $\int \ln \frac{dQ}{dP_0} \, dQ$ hữu hạn, ta có
 $$ \int \ln \frac{dQ}{dP_0} \, dQ = \int \ln \frac{dQ}{dP_\eta} \, dQ + \langle \eta, E_Q T \rangle - A(\eta) + A(0) . $$ {#eq:smod-entropy}
 Số hạng đầu tiên ở vế phải là một entropy tương đối, nên nó ít nhất bằng $0$, và nó chỉ bằng $0$ với $Q = P_\eta$. Trong mọi phân phối có cùng trung bình của $T$, phân phối $P_\eta$ gần $P_0$ nhất theo entropy tương đối.
 

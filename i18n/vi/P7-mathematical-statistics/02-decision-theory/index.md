@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết quyết định: rủi ro, tính chấp nhận được, quy tắc Bayes và quy tắc minimax"
 source: content/P7-mathematical-statistics/02-decision-theory/index.md
-source_hash: "31c5e678"
+source_hash: "f5d2336b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một đồng xu với xác suất ngửa $p$ chưa biết cho $X$ mặt ngửa 
 Sai số bình phương trung bình của hai ước lượng của xác suất ngửa $p$ sau mười lần tung. Đường cong ứng với $X/10$. Giá trị lớn nhất của nó là $0.025$. Đường nằm ngang ở độ cao $0.01443$ ứng với $(X + \frac12 \sqrt{10})/(10 + \sqrt{10})$. Hai sai số bằng nhau tại $p = 0.1749$ và tại $p = 0.8251$ (các chấm).
 :::
 
-Chương này cho từ “tốt nhất” ba nghĩa. Một quy tắc chấp nhận được không thua quy tắc nào ở mọi nơi. Một quy tắc Bayes có sai số trung bình nhỏ nhất với một phân phối tiên nghiệm cho trước của tham số. Một quy tắc minimax có sai số lớn nhất nhỏ nhất có thể.
+Chương này cho từ “tốt nhất” ba nghĩa. Với một quy tắc chấp nhận được, không có quy tắc nào khác tốt ít nhất bằng nó ở mọi nơi và tốt hơn ở một nơi nào đó. Một quy tắc Bayes có sai số trung bình nhỏ nhất với một phân phối tiên nghiệm cho trước của tham số. Một quy tắc minimax có sai số lớn nhất nhỏ nhất có thể.
 
 Chương này cũng có một điều bất ngờ. Với trung bình của ba biến chuẩn trở lên, chính các quan sát không phải là một ước lượng chấp nhận được, nếu ta tính tổng sai số bình phương.
 

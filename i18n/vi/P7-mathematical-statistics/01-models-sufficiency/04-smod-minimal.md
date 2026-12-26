@@ -1,7 +1,7 @@
 ---
 title: "Thống kê đủ cực tiểu"
 source: content/P7-mathematical-statistics/01-models-sufficiency/04-smod-minimal.md
-source_hash: "092d1209"
+source_hash: "c77df2b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,11 +32,11 @@ Cho $\mathcal{X}$ là một tập con Borel của $\mathbb{R}^m$.
 Một họ hữu hạn là trường hợp mà các phần tử của dãy lặp lại.
 
 ::: corollary cor:smod-ratio-test (Một tiêu chuẩn cho tính cực tiểu) {lean="none: Mathlib không có thống kê đủ"}
-Cho $T$ là đủ, nhận giá trị trong $\mathbb{R}^k$, cho một mô hình bị trội trên một tập con Borel của $\mathbb{R}^m$, và cho $\theta_1, \theta_2, \ldots$ là các tham số mà các phân phối của chúng cùng nhau có các tập không đáng kể của mô hình. Đặt $P^* = \sum_j 2^{-j} P_{\theta_j}$. Nếu $T$ là một hàm đo được của dãy $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, sai khác một tập không đáng kể, thì $T$ là đủ cực tiểu. Nếu mọi phân phối của mô hình có cùng các tập không đáng kể, thì chỉ cần $T$ là một hàm đo được của hữu hạn tỉ số $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_k}/p_{\theta_0}$.
+Cho $T$ là đủ, nhận giá trị trong $\mathbb{R}^k$, cho một mô hình bị trội trên một tập con Borel của $\mathbb{R}^m$, và cho $\theta_1, \theta_2, \ldots$ là các tham số mà họ các phân phối tương ứng có cùng các tập không đáng kể với mô hình. Đặt $P^* = \sum_j 2^{-j} P_{\theta_j}$. Nếu $T$ là một hàm đo được của dãy $\big( \frac{dP_{\theta_j}}{dP^*} \big)_j$, sai khác một tập không đáng kể, thì $T$ là đủ cực tiểu. Nếu mọi phân phối của mô hình có cùng các tập không đáng kể, thì chỉ cần $T$ là một hàm đo được của hữu hạn tỉ số $p_{\theta_1}/p_{\theta_0}, \ldots, p_{\theta_J}/p_{\theta_0}$.
 :::
 
 ::: proof
-Gọi $S$ là dãy đó. Với một thống kê đủ $T'$, ta có $S = H(T')$ theo @thm:smod-minimal-ratio, nên $T = G(S) = G(H(T'))$ sai khác các tập không đáng kể. Với phần thứ hai, hãy dùng họ $P_{\theta_0}, \ldots, P_{\theta_k}$. Tỉ số $p_{\theta_j}/p_{\theta_0}$ là thương của các mật độ của $P_{\theta_j}$ và $P_{\theta_0}$ đối với $P^*$, và mật độ thứ hai dương ở ngoài một tập không đáng kể.
+Gọi $S$ là dãy đó. Với một thống kê đủ $T'$, ta có $S = H(T')$ theo @thm:smod-minimal-ratio, nên $T = G(S) = G(H(T'))$ sai khác các tập không đáng kể. Với phần thứ hai, hãy dùng họ $P_{\theta_0}, \ldots, P_{\theta_J}$. Tỉ số $p_{\theta_j}/p_{\theta_0}$ là thương của các mật độ của $P_{\theta_j}$ và $P_{\theta_0}$ đối với $P^*$, và mật độ thứ hai dương ở ngoài một tập không đáng kể.
 :::
 
 ::: example ex:smod-normal-curve (Họ $N(\theta, \theta^2)$)
@@ -101,6 +101,6 @@ Nếu $N$ không đáng kể đối với mọi $P_{\theta_j}$ thì vế phải 
 
 ::: check chk:smod-minimal
 1. Với mười số đếm Poisson có trung bình $\lambda > 0$, hãy dùng các giá trị $\lambda = 1$ và $\lambda = 2$ để chứng minh rằng tổng là đủ cực tiểu.
-2. Tổng $S$ và cặp $(S, X_1)$ là đủ trong mô hình Poisson. $S$ có phải là một hàm của cặp đó không? Cặp đó có phải là một hàm của $S$ không?
+2. Tổng $S$ và cặp $(S, X_1)$ là đủ trong mô hình Poisson. Tổng $S$ có phải là một hàm của cặp đó không? Cặp đó có phải là một hàm của $S$ không?
 3. Bước nào trong chứng minh của @prop:smod-minimal-exists không đúng với mô hình của @ex:smod-not-dominated?
 :::

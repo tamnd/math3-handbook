@@ -14,7 +14,7 @@ $$ \Xi = \Big\{ \eta \in \mathbb{R}^k : \int e^{\langle \eta, T \rangle} h \, d\
 Với $\eta \in \Xi$, gọi $P_\eta$ là phân phối có mật độ $p_\eta(x) = \exp(\langle \eta, T(x) \rangle - A(\eta)) \, h(x)$. Một họ mũ là một mô hình $\{P_\eta : \eta \in \Xi_0\}$ với $\emptyset \ne \Xi_0 \subseteq \Xi$.
 
 1. Nó là một **họ mũ đủ hạng** nếu $\Xi_0$ có một điểm trong và không có $\langle a, T \rangle$ nào với $a \ne 0$ là hằng hầu chắc chắn.
-2. Nó là một **họ mũ cong** nếu $\Xi_0$ là một đường cong hoặc một mặt trơn có số chiều nhỏ hơn $k$ và không nằm trong siêu phẳng afin nào.
+2. Nó là một **họ mũ cong** nếu $\Xi_0$ là một đường cong trơn hoặc một mặt trơn có số chiều nhỏ hơn $k$ và không nằm trong siêu phẳng afin nào.
 :::
 
 Theo @thm:smod-factorization, $T$ là đủ. Mọi $P_\eta$ có cùng các tập không đáng kể: $N$ không đáng kể khi và chỉ khi $\int_N h \, d\mu = 0$. Vậy “hầu chắc chắn” không phụ thuộc vào $\eta$. Với một mẫu cỡ $n$, các mật độ nhân với nhau, và mẫu có mật độ $\exp\big( \langle \eta, \sum_i T(x_i) \rangle - n A(\eta) \big) \prod_i h(x_i)$. Đây lại là một họ mũ, với cùng $\Xi$, thống kê $\sum_i T(x_i)$ và lôgarit hằng số chuẩn hóa $n A$.
@@ -79,13 +79,13 @@ $$ E X = \partial_2 A = -\frac{\eta_1}{\eta_2} = \frac{a}{b} , \quad \operatorna
 :::
 
 ::: example ex:smod-truncated (Poisson không có giá trị 0)
-Một máy dò chỉ ghi lại những giây có ít nhất một hạt cho các số đếm với $P(x) = \frac{1}{e^\lambda - 1} \frac{\lambda^x}{x!}$ với $x \ge 1$. Với $\eta = \ln \lambda$, đây là một họ mũ với $T(x) = x$, $\Xi = \mathbb{R}$ và
+Một máy dò chỉ ghi lại những giây có ít nhất một hạt sẽ cho các số đếm có $P(x) = \frac{1}{e^\lambda - 1} \frac{\lambda^x}{x!}$ với $x \ge 1$. Với $\eta = \ln \lambda$, đây là một họ mũ với $T(x) = x$, $\Xi = \mathbb{R}$ và
 $$ A(\eta) = \ln\big( e^{e^\eta} - 1 \big) , \qquad A'(\eta) = \frac{\lambda}{1 - e^{-\lambda}} , \qquad A''(\eta) = A'(\eta) \, \big( 1 + \lambda - A'(\eta) \big) . $$ {#eq:smod-truncated}
 @fig:smod-mean-map cho thấy $A$ và ánh xạ trung bình. Ảnh của ánh xạ trung bình là $(1, \infty)$.
 :::
 
 ::: figure fig:smod-mean-map {fig=p7-smod-mean-map width=0.9 panels=2}
-Họ Poisson không có giá trị $0$. (a) Hàm $A$ và tiếp tuyến của nó tại $\eta = 0.8027$. Hệ số góc của tiếp tuyến là $2.5$. (b) Ánh xạ trung bình $A'$ tăng từ $1$ đến $\infty$, nên mỗi trung bình lớn hơn $1$ ứng với đúng một $\eta$. Các đường nét đứt đọc ra giá trị của $\eta$ ứng với trung bình $2.5$.
+Họ Poisson không có giá trị $0$. (a) Hàm $A$ và tiếp tuyến của nó tại $\eta = 0.8027$. Hệ số góc của tiếp tuyến là $2.5$. (b) Ánh xạ trung bình $A'$ tăng từ $1$ đến $\infty$, nên mỗi trung bình lớn hơn $1$ ứng với đúng một $\eta$. Các đường nét đứt cho phép đọc ra giá trị của $\eta$ ứng với trung bình $2.5$.
 :::
 
 ::: check chk:smod-exponential

@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dcsn-bayes
-1. Phân phối hậu nghiệm có khối lượng $\frac23$ tại xác suất $\frac23$ và $\frac13$ tại $\frac13$. Với tổn thất bình phương, quy tắc Bayes cho trung bình của nó, $\frac49 + \frac19 = \frac59$. Kiểm định nói xác suất $\frac23$.
+1. Phân phối hậu nghiệm có khối lượng $\frac23$ tại xác suất $\frac23$ và $\frac13$ tại $\frac13$. Với tổn thất bình phương, quy tắc Bayes cho trung bình của nó, $\frac49 + \frac19 = \frac59$. Kiểm định chọn xác suất $\frac23$.
 2. Phân phối hậu nghiệm là khối lượng điểm tại $0$, và tổn thất hậu nghiệm của $a$ là $a^2$. Vậy các quy tắc Bayes là các quy tắc có $\delta(X) = 0$ $P_0$-hầu chắc chắn. Điều này cũng đúng $P_1$-hầu chắc chắn, vì các tập không đáng kể là như nhau. Theo phần 1 của @prop:dcsn-bayes-admissible chúng chấp nhận được, mặc dù chúng vô dụng với $\theta = 1$.
 3. Trung vị của $N(\bar\theta, v)$ là $\bar\theta$. Một hằng số trong tổn thất không làm dời điểm cực tiểu, nên quy tắc thứ hai là trung bình hậu nghiệm.
 :::
@@ -103,7 +103,7 @@ Phân phối hậu nghiệm ứng với độ đo Lebesgue là $N(x, 1)$. Với 
 $$ \rho(a \mid x) = e^{a - x + \frac12} - (a - x) - 1 . $$
 Đạo hàm $e^{a - x + \frac12} - 1$ của nó bằng $0$ tại $a = x - \frac12$ và tăng, nên đây là điểm cực tiểu.
 
-Đặt $Z = X - \theta$, có phân phối $N(0, 1)$. Quy tắc $X - \frac12$ có rủi ro $\mathbb{E} \, e^{Z - \frac12} + \frac12 - 1 = \frac12$. Quy tắc $X$ có rủi ro $\mathbb{E} \, e^Z - 1 = e^{\frac12} - 1 = 0.649$. Cả hai số không phụ thuộc vào $\theta$, nên $X - \frac12$ tốt hơn hẳn, và $X$ không chấp nhận được.
+Đặt $Z = X - \theta$, có phân phối $N(0, 1)$. Quy tắc $X - \frac12$ có rủi ro $\mathbb{E} \, e^{Z - \frac12} + \frac12 - 1 = \frac12$. Quy tắc $X$ có rủi ro $\mathbb{E} \, e^Z - 1 = e^{\frac12} - 1 = 0.649$. Cả hai số đều không phụ thuộc vào $\theta$, nên $X - \frac12$ tốt hơn hẳn, và $X$ không chấp nhận được.
 :::
 
 ::: solution exr:dcsn-affine
@@ -115,13 +115,13 @@ Cho $a < 0$ và $c = \frac{b}{1 - a}$. Khi đó $(a - 1) \theta + b = -(1 - a)(\
 ::: solution exr:dcsn-quantile
 Cho $q$ là một $\alpha$-phân vị của phân phối hậu nghiệm $\Pi$: $\Pi(\theta \le q) \ge \alpha$ và $\Pi(\theta \ge q) \ge 1 - \alpha$. Mọi tổn thất hậu nghiệm đều hữu hạn, vì $\Pi$ có trung bình. Cho $a > q$. Hiệu $L(\theta, a) - L(\theta, q)$ là $(1 - \alpha)(a - q)$ với $\theta \le q$. Với $\theta > q$, nó ít nhất là $-\alpha (a - q)$: khi $q < \theta < a$ nó là $(a - \theta) - \alpha (a - q)$, và khi $\theta \ge a$ nó là $-\alpha(a - q)$. Vậy
 $$ \rho(a) - \rho(q) \ge (a - q) \big( (1 - \alpha) \, \Pi(\theta \le q) - \alpha \, \Pi(\theta > q) \big) = (a - q) \big( \Pi(\theta \le q) - \alpha \big) \ge 0 . $$
-Với $a < q$, cùng các bước đó với hai phía đổi chỗ cho $\rho(a) - \rho(q) \ge (q - a) \big( \Pi(\theta \ge q) - (1 - \alpha) \big) \ge 0$.
+Với $a < q$, lập luận như trên với hai phía đổi chỗ cho nhau, ta được $\rho(a) - \rho(q) \ge (q - a) \big( \Pi(\theta \ge q) - (1 - \alpha) \big) \ge 0$.
 :::
 
 ::: solution exr:dcsn-common-mean
 Cho $O$ là một ma trận trực giao có hàng đầu là $\frac{1}{\sqrt d} (1, \ldots, 1)$, và đặt $U = OX$. Khi đó $U$ có phân phối $N(O \theta, \mathbf{1}_d)$. Tọa độ thứ nhất của $U$ là $U_1 = \sqrt d \, \bar X$, và $O(\bar X \mathbf{1}) = (U_1, 0, \ldots, 0)$. Vậy $OY = (0, U')$ với $U' = (U_2, \ldots, U_d)$, và $\lvert Y \rvert = \lvert U' \rvert$.
 
-Phép quay $O$ bảo toàn tổng sai số bình phương. Nó biến quy tắc thành $U_1$ cho tọa độ thứ nhất và $\big( 1 - \frac{d - 3}{\lvert U' \rvert^2} \big) U'$ cho $d - 1$ tọa độ còn lại. Phần thứ nhất có rủi ro $1$. Phần thứ hai là quy tắc James-Stein trong số chiều $d - 1 \ge 3$, vì $(d - 1) - 2 = d - 3$. Theo @thm:dcsn-james-stein, rủi ro của nó là $(d - 1) - (d - 3)^2 E_\theta \lvert U' \rvert^{-2}$. Tổng là $d - (d - 3)^2 E_\theta \lvert Y \rvert^{-2} < d$.
+Phép quay $O$ bảo toàn tổng sai số bình phương. Nó biến quy tắc thành $U_1$ cho tọa độ thứ nhất và $\big( 1 - \frac{d - 3}{\lvert U' \rvert^2} \big) U'$ cho $d - 1$ tọa độ còn lại. Phần thứ nhất có rủi ro $1$. Phần thứ hai là quy tắc James-Stein với số chiều $d - 1 \ge 3$, vì $(d - 1) - 2 = d - 3$. Theo @thm:dcsn-james-stein, rủi ro của nó là $(d - 1) - (d - 3)^2 E_\theta \lvert U' \rvert^{-2}$. Tổng là $d - (d - 3)^2 E_\theta \lvert Y \rvert^{-2} < d$.
 :::
 
 ::: solution exr:dcsn-exponential
@@ -133,13 +133,13 @@ Dưới $P_\theta$, biến $X_{(1)} - \theta$ là giá trị nhỏ nhất của 
 ::: solution exr:dcsn-not-closed
 Cho $\Theta = \{1, 2\}$, $A = (0, 1]$, $L(1, a) = 1 + a$ và $L(2, a) = 1$, và cho $P_1 = P_2$. Nếu trung bình của hành động của một quy tắc là $s$ thì vectơ rủi ro của nó là $(1 + s, 1)$. Ở đây $s \in (0, 1]$, và mọi $s$ như vậy đều có thể xảy ra. Vậy $S = \{(1 + s, 1) : 0 < s \le 1\}$, và tập này không đóng.
 
-Rủi ro lớn nhất là $1 + s$. Infimum của nó là $V = 1$, và không quy tắc nào đạt được. Quy tắc hằng $\frac{s}{2}$ tốt hơn hẳn một quy tắc có trung bình $s$. Vậy không quy tắc nào chấp nhận được.
+Rủi ro lớn nhất là $1 + s$. Cận dưới đúng của nó là $V = 1$, và không quy tắc nào đạt được. Quy tắc hằng $\frac{s}{2}$ tốt hơn hẳn một quy tắc có trung bình $s$. Vậy không quy tắc nào chấp nhận được.
 :::
 
 ::: solution exr:dcsn-plane
 *Phần 1.* Nếu $h = 0$ thì cả hai vế là $0$. Trong trường hợp còn lại, $m > 0$ ở mọi nơi. Ta được phép lấy đạo hàm dưới dấu tích phân, vì $h$ bị chặn và bằng $0$ bên ngoài một hình tròn. Từ $\nabla_x \varphi(x - \theta) = (\theta - x) \, \varphi(x - \theta)$ ta được
 $$ \nabla m(x) = \int (\theta - x) \, \varphi(x - \theta) \, h(\theta)^2 \, d\theta = m(x) \big( \delta_\pi(x) - x \big) , $$
-trong đó $\delta_\pi$ là trung bình hậu nghiệm. Vậy $\delta_\pi(x) = x + \frac{\nabla m(x)}{m(x)}$. Theo @eq:dcsn-posterior-mean, tổn thất hậu nghiệm của $x$ lớn hơn của $\delta_\pi(x)$ một lượng $\lvert x - \delta_\pi(x) \rvert^2$. Lấy tích phân với mật độ $m$ như trong @eq:dcsn-bayes-exchange:
+trong đó $\delta_\pi$ là trung bình hậu nghiệm. Vậy $\delta_\pi(x) = x + \frac{\nabla m(x)}{m(x)}$. Theo @eq:dcsn-posterior-mean, tổn thất hậu nghiệm của $x$ lớn hơn tổn thất hậu nghiệm của $\delta_\pi(x)$ một lượng $\lvert x - \delta_\pi(x) \rvert^2$. Lấy tích phân với mật độ $m$ như trong @eq:dcsn-bayes-exchange:
 $$ r(\pi, X) - r(\pi) = \int \frac{\lvert \nabla m(x) \rvert^2}{m(x)} \, dx . $$
 
 Hàm $h^2$ là Lipschitz và bằng $0$ bên ngoài một hình tròn. Tích phân từng phần theo mỗi tọa độ chuyển đạo hàm từ $\varphi$ sang $h^2$:
@@ -150,7 +150,7 @@ Theo bất đẳng thức Cauchy-Schwarz, $\lvert \nabla m(x) \rvert^2 \le 4 \, 
 $$ r(\pi_j, X) - r(\pi_j) \le 4 \int_1^j \frac{2 \pi r}{r^2 (\ln j)^2} \, dr = \frac{8 \pi}{\ln j} \to 0 . $$
 Đây là tính chất 3 của @thm:dcsn-blyth. Tính chất 1 đúng, vì rủi ro của $X$ là $2$ và $\pi_j$ có khối lượng hữu hạn. Với $\theta$ cố định, số $h_j(\theta)$ tăng theo $j$ và tiến đến $1$. Cho $U$ mở và khác rỗng. Khi đó $\pi_{j_0}(U) > 0$ với một $j_0$ nào đó, và $\pi_j(U) \ge \pi_{j_0}(U)$ với $j \ge j_0$. Đây là tính chất 2.
 
-Còn phải thấy rằng các hàm rủi ro hữu hạn là liên tục. Chứng minh của @thm:dcsn-mean-admissible lại dùng được. Với $\theta$ trong một hình vuông, hàm lồi $\theta \mapsto e^{\langle \theta, x \rangle}$ không vượt quá tổng các giá trị của nó tại bốn đỉnh. Vậy hàm dưới dấu tích phân của rủi ro tại $\theta$ không vượt quá một hằng số nhân với tổng các hàm dưới dấu tích phân tại các đỉnh, cộng với một hàm khả tích. Hội tụ bị trội cho tính liên tục, và $X$ chấp nhận được.
+Còn phải chứng tỏ rằng các hàm rủi ro hữu hạn là liên tục. Chứng minh của @thm:dcsn-mean-admissible cũng dùng được ở đây. Với $\theta$ trong một hình vuông, hàm lồi $\theta \mapsto e^{\langle \theta, x \rangle}$ không vượt quá tổng các giá trị của nó tại bốn đỉnh. Vậy hàm dưới dấu tích phân của rủi ro tại $\theta$ không vượt quá một hằng số nhân với tổng các hàm dưới dấu tích phân tại các đỉnh, cộng với một hàm khả tích. Hội tụ bị trội cho tính liên tục, và $X$ chấp nhận được.
 :::
 
 ::: solution exr:dcsn-three-points

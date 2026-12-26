@@ -50,7 +50,7 @@ Với các phân phối đều trên $(\theta - \frac12, \theta + \frac12)$ và 
 $$ P_\theta\big( \lvert M - \theta \rvert \le 0.475 (1 - r) \mid R = r \big) = 0.95 , \qquad P_\theta( \lvert M - \theta \rvert > w ) = (1 - 2w)^n . $$ {#eq:smod-range}
 Công thức thứ hai, với $0 \le w \le \frac12$, bỏ qua khoảng biến thiên. Với $n = 5$, nó cho nửa độ rộng $w = 0.225$ của một khoảng ứng với $95$ phần trăm. Khi biết khoảng biến thiên, nửa độ rộng là $0.095$ với $r = 0.8$ và $0.333$ với $r = 0.3$. Kỳ vọng của $R$ là $\frac{n-1}{n+1} = \frac23$, nên nửa độ rộng trung bình là $\frac{0.475}{3} = 0.158$.
 
-Cả hai phương pháp đều đúng trong $95$ phần trăm của mọi mẫu. Nhưng $M \pm 0.225$ đúng trong mọi mẫu có $r = 0.8$, và chỉ đúng trong $64$ phần trăm các mẫu có $r = 0.3$. @fig:smod-range cho thấy hai mẫu như vậy.
+Cả hai phương pháp đều đúng với $95$ phần trăm số mẫu. Nhưng $M \pm 0.225$ đúng trong mọi mẫu có $r = 0.8$, và chỉ đúng trong $64$ phần trăm các mẫu có $r = 0.3$. @fig:smod-range cho thấy hai mẫu như vậy.
 :::
 
 ::: figure fig:smod-range {fig=p7-smod-range width=0.85 panels=2}
@@ -58,7 +58,7 @@ Hàm hợp lý của họ phân phối đều với hai mẫu cỡ $5$ có đi�
 :::
 
 ::: check chk:smod-basu
-1. Dùng định lý Basu để chứng minh rằng $X_{(n)}$ và $X_{(1)}/X_{(n)}$ độc lập với một mẫu từ phân phối đều trên $(0, \theta)$, $\theta > 0$. Hãy dùng việc giá trị lớn nhất là đầy đủ.
+1. Với một mẫu từ phân phối đều trên $(0, \theta)$, $\theta > 0$, hãy dùng định lý Basu để chứng minh rằng $X_{(n)}$ và $X_{(1)}/X_{(n)}$ độc lập. Hãy dùng việc giá trị lớn nhất là đầy đủ.
 2. Một hằng số là phụ trợ. Có thống kê thực nào khác độc lập với mọi thống kê không?
 3. Với $n = 5$ và $r = 0.5$, $M \pm 0.225$ chứa $\theta$ với tần suất bao nhiêu?
 :::

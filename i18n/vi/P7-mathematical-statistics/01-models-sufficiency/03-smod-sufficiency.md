@@ -55,7 +55,7 @@ Do đó mẫu đã sắp xếp là đủ cho mô hình này, một mô hình kh�
 Hạch $\kappa(t, \cdot)$ là một phân phối trên tập $T = t$, như trong @fig:smod-orbits.
 
 ::: figure fig:smod-orbits {fig=p7-smod-orbits width=0.85 panels=2}
-(a) Bốn kết quả của hai lần tung, với $1$ là mặt ngửa. Số lần ngửa chia chúng thành ba tập. Trong tập ở giữa mỗi kết quả có xác suất có điều kiện $\frac12$. (b) Hai giá trị $x_1$ và $x_2$ từ phân phối $N(0, \sigma^2)$. Thống kê $x_1^2 + x_2^2$ không đổi trên mỗi đường tròn. Mật độ ở đó cũng không đổi, nên với mọi $\sigma$, phân phối có điều kiện trên một đường tròn là phân phối đều.
+(a) Bốn kết quả của hai lần tung, với $1$ là mặt ngửa. Số lần ngửa chia chúng thành ba tập. Trong tập ở giữa, mỗi kết quả có xác suất có điều kiện $\frac12$. (b) Hai giá trị $x_1$ và $x_2$ từ phân phối $N(0, \sigma^2)$. Thống kê $x_1^2 + x_2^2$ không đổi trên mỗi đường tròn. Mật độ ở đó cũng không đổi, nên với mọi $\sigma$, phân phối có điều kiện trên một đường tròn là phân phối đều.
 :::
 
 ## Dữ liệu mới từ thống kê
@@ -112,11 +112,11 @@ Vậy $T(x) = (x_{(1)}, x_{(n)})$ là đủ, với $h = 1$.
 :::
 
 ::: pitfall pit:smod-larger-model (Đủ cho mô hình nào?)
-Với một mẫu từ $N(\theta, 1)$, tổng $\sum_i X_i$ là đủ, vì $\sum_i (x_i - \theta)^2 = \sum_i x_i^2 - 2\theta \sum_i x_i + n\theta^2$ và chỉ số hạng ở giữa chứa cả $x$ và $\theta$. Bây giờ cho phương sai cũng chưa biết. Khi biết tổng, phân phối của $\sum_i (X_i - \bar X)^2$ phụ thuộc vào $\sigma$, nên với $n \ge 2$ tổng không đủ trong mô hình lớn hơn.
+Với một mẫu từ $N(\theta, 1)$, tổng $\sum_i X_i$ là đủ, vì $\sum_i (x_i - \theta)^2 = \sum_i x_i^2 - 2\theta \sum_i x_i + n\theta^2$ và chỉ có số hạng ở giữa chứa cả $x$ và $\theta$. Bây giờ cho phương sai cũng chưa biết. Khi biết tổng, phân phối của $\sum_i (X_i - \bar X)^2$ phụ thuộc vào $\sigma$, nên với $n \ge 2$ tổng không đủ trong mô hình lớn hơn.
 :::
 
 ::: check chk:smod-sufficiency
 1. Cho $X_1, \ldots, X_n$ là một mẫu từ $N(m, \sigma^2)$ với cả hai tham số chưa biết. Tìm một thống kê đủ có hai thành phần, và các hàm $g_\theta$ và $h$.
-2. $T(x) = x$ có đủ không? Hạch của nó là gì, và @prop:smod-simulate cho điều gì?
+2. Thống kê $T(x) = x$ có đủ không? Hạch của nó là gì, và @prop:smod-simulate cho điều gì?
 3. Cho mô hình chỉ có một phân phối, $N(0, 1)$, và cho $T$ là hằng. Chứng minh rằng $T$ là đủ. Mật độ nào là một hàm của $T$: mật độ đối với $P^*$ hay mật độ đối với độ đo Lebesgue?
 :::

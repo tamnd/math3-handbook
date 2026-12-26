@@ -16,7 +16,7 @@ vì $p(1 - p) + (\frac12 - p)^2 = \frac14$. Sai số này không phụ thuộc v
 
 ## Ba cách chọn
 
-1. Bỏ các ước lượng thua một ước lượng khác với mọi $p$. Ước lượng $\frac{X + 1}{10}$ là một trong số đó: sai số của nó là sai số của $\frac{X}{10}$ cộng với $0.01$.
+1. Bỏ các ước lượng mà tại mọi $p$ đều thua cùng một ước lượng khác. Ước lượng $\frac{X + 1}{10}$ là một trong số đó: sai số của nó là sai số của $\frac{X}{10}$ cộng với $0.01$.
 2. Lấy trung bình của sai số với các trọng số. Với trọng số đều trên $[0, 1]$, trung bình của $p(1 - p)/10$ là $\frac{1}{60} = 0.0167$, và ước lượng thứ hai có trung bình nhỏ hơn.
 3. Xem sai số lớn nhất. Các sai số lớn nhất là $0.025$ và $0.01443$. Trong @sec:dcsn-minimax ta chứng minh rằng không ước lượng nào có sai số lớn nhất dưới $0.01443$, và không ước lượng nào khác đạt giá trị này.
 

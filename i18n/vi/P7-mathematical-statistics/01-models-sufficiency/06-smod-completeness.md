@@ -14,7 +14,7 @@ $$ E_\theta \, \varphi(T) = 0 \ \text{ với mọi } \theta \quad \text{kéo the
 Nó là một **thống kê đầy đủ bị chặn** nếu @eq:smod-complete đúng với mọi hàm đo được bị chặn $\varphi$.
 :::
 
-Nếu $T$ là đầy đủ, thì hai hàm của $T$ có cùng kỳ vọng với mọi $\theta$ bằng nhau hầu chắc chắn. Chương 3 xây dựng các ước lượng không chệch tốt nhất trên sự kiện này.
+Nếu $T$ là đầy đủ, thì hai hàm của $T$ có cùng kỳ vọng với mọi $\theta$ phải bằng nhau hầu chắc chắn. Chương 3 xây dựng các ước lượng không chệch tốt nhất dựa trên điều này.
 
 ## Những họ có một tập mở các tham số
 
@@ -40,7 +40,7 @@ $$ \int e^{\langle \eta, t \rangle} \, \nu_+(dt) - \int e^{\langle \eta, t \rang
 và cả hai tích phân hữu hạn, vì $E_\eta \lvert \varphi(T) \rvert < \infty$. Vậy $\nu_+ = \nu_-$ theo @lem:smod-laplace. Nhưng $\nu_-$ bằng $0$ trên $\{\varphi > 0\}$ và $\nu_+$ bằng $0$ trên phần bù của nó. Do đó cả hai bằng $0$, và $\varphi(T) = 0$ ở ngoài một tập $N$ với $\int_N h \, d\mu = 0$, một tập không đáng kể đối với mọi $P_\eta$.
 :::
 
-Vậy tổng là đầy đủ cho một mẫu Poisson, một mẫu nhị thức hoặc một mẫu mũ, và $\big( \sum_i X_i, \sum_i X_i^2 \big)$ là đầy đủ cho các phân phối chuẩn với cả hai tham số chưa biết.
+Vậy tổng là đầy đủ cho một mẫu Poisson, một mẫu nhị thức hoặc một mẫu từ phân phối mũ, và $\big( \sum_i X_i, \sum_i X_i^2 \big)$ là đầy đủ cho các phân phối chuẩn với cả hai tham số chưa biết.
 
 ## Đầy đủ kéo theo cực tiểu
 
@@ -64,7 +64,7 @@ $$ V = \frac{\big( \sum_i X_i \big)^2}{\sum_i X_i^2} , \qquad 0 \le V \le n . $$
 Viết $X_i = \theta Z_i$ với $Z_i$ từ $N(1, 1)$. Nhân tử $\theta$ triệt tiêu trong $V$, nên phân phối của $V$ không phụ thuộc vào $\theta$. Hàm $V - E V$ bị chặn, nó có kỳ vọng $0$, và nó không bằng $0$. Vậy cặp này thậm chí không đầy đủ bị chặn.
 :::
 
-## Mọi phân phối có mật độ
+## Họ tất cả các phân phối có mật độ
 
 ::: theorem thm:smod-order-complete (Mẫu đã sắp xếp là đầy đủ) {lean="none: Mathlib không có thống kê đầy đủ"}
 Cho $\mathcal{P}$ là một họ các phân phối trên $\mathbb{R}$ có mật độ đối với độ đo Lebesgue. Giả sử $\mathcal{P}$ chứa mọi phân phối $Q_\eta$, $\eta \in \mathbb{R}^n$, có mật độ tỉ lệ với
@@ -79,13 +79,13 @@ Nó là đủ theo @ex:smod-ordered. Hàm trong @eq:smod-power-family khả tíc
 $$ \frac{P'(z)}{P(z)} = -\sum_{i=1}^n \frac{x_i}{1 - x_i z} = -\sum_{j \ge 1} W_j \, z^{j - 1} . $$
 Nhân với $P(z)$ và so sánh các hệ số của $z^{j-1}$: $c_0 = 1$ và $j c_j = -\sum_{i=1}^{j} W_i \, c_{j-i}$ với $1 \le j \le n$. Vậy $W$ xác định lần lượt $c_1, \ldots, c_n$, do đó nó xác định $P$. Các nghiệm của $P$ là các số $1/x_i$ với $x_i \ne 0$, kể cả bội, và các $x_i$ còn lại bằng $0$. Vậy ánh xạ liên tục từ mẫu đã sắp xếp đến $W$ là đơn ánh trên tập đóng $\{x_1 \le \cdots \le x_n\}$, và theo @lem:smod-inverse, mẫu đã sắp xếp là $G(W)$ với một hàm đo được $G$.
 
-Bây giờ cho $\varphi$ của mẫu đã sắp xếp có kỳ vọng $0$ dưới mọi phân phối trong $\mathcal{P}$. Dưới các phân phối $Q_\eta$ hàm này là $\varphi(G(W))$, và $W$ là đầy đủ. Vậy tập $N \subseteq \mathbb{R}^n$ gồm các mẫu mà $\varphi$ không bằng $0$ là không đáng kể đối với $Q_\eta$. Mật độ đồng thời của một mẫu từ $Q_\eta$ dương trên $\mathbb{R}^n$, nên $N$ có độ đo Lebesgue $0$. Mỗi phân phối trong $\mathcal{P}$ có mật độ, nên $N$ không đáng kể đối với mọi phân phối trong $\mathcal{P}$.
+Bây giờ cho $\varphi$ của mẫu đã sắp xếp có kỳ vọng $0$ dưới mọi phân phối trong $\mathcal{P}$. Dưới các phân phối $Q_\eta$, hàm này là $\varphi(G(W))$, và $W$ là đầy đủ. Vậy tập $N \subseteq \mathbb{R}^n$ gồm các mẫu mà $\varphi$ không bằng $0$ là không đáng kể đối với $Q_\eta$. Mật độ đồng thời của một mẫu từ $Q_\eta$ dương trên $\mathbb{R}^n$, nên $N$ có độ đo Lebesgue $0$. Mỗi phân phối trong $\mathcal{P}$ có mật độ, nên $N$ không đáng kể đối với mọi phân phối trong $\mathcal{P}$.
 :::
 
 Định lý đúng cho họ mọi phân phối có mật độ, và cũng đúng cho họ mọi phân phối có mật độ và có các mômen hữu hạn.
 
 ::: check chk:smod-completeness
-1. Cho $X$ nhận các giá trị $-1, 0, 1$ với các xác suất $\theta, 1 - 2\theta, \theta$, với $0 < \theta < \frac12$. $X$ có đầy đủ không? $\lvert X \rvert$ có đầy đủ không?
+1. Cho $X$ nhận các giá trị $-1, 0, 1$ với các xác suất $\theta, 1 - 2\theta, \theta$, với $0 < \theta < \frac12$. Thống kê $X$ có đầy đủ không? Thống kê $\lvert X \rvert$ có đầy đủ không?
 2. Chứng minh của @thm:smod-bahadur dùng việc $T$ là đủ ở đâu, và dùng việc $U$ là đủ ở đâu?
 3. Với $n = 2$, hãy tìm $x_1 \le x_2$ từ $W_1 = 3$ và $W_2 = 5$ bằng đa thức $P$.
 :::

@@ -20,7 +20,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $R(\theta, \delta)$ | rủi ro của quy tắc $\delta$ tại $\theta$ | @sec:dcsn-risk |
-| $r(\pi, \delta)$, $r(\pi)$ | rủi ro Bayes của $\delta$, và infimum của nó trên mọi quy tắc | @sec:dcsn-bayes |
+| $r(\pi, \delta)$, $r(\pi)$ | rủi ro Bayes của $\delta$, và cận dưới đúng của nó trên mọi quy tắc | @sec:dcsn-bayes |
 | $\rho(a \mid x)$ | tổn thất hậu nghiệm của hành động $a$ | @sec:dcsn-bayes |
 | $\delta_{JS}$, $\delta_+$ | quy tắc James-Stein và phần dương của nó | @sec:dcsn-stein |
 | $S$, $V$ | tập rủi ro và giá trị minimax với $\Theta$ hữu hạn | @sec:dcsn-finite |
