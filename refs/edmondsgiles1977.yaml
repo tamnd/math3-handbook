@@ -1,0 +1,13 @@
+key: edmondsgiles1977
+type: inproceedings
+authors: [Jack Edmonds, Rick Giles]
+title: A min-max relation for submodular functions on graphs
+booktitle: Studies in Integer Programming
+series: Annals of Discrete Mathematics
+volume: 1
+publisher: Elsevier
+year: 1977
+pages: 185-204
+doi: 10.1016/S0167-5060(08)70734-9
+open: false
+note: A min-max equality for certain large linear programs with integer optimal solutions, which contains the matroid intersection theorem and the theorem of Lucchesi and Younger on directed cuts.

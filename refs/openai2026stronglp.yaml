@@ -1,0 +1,11 @@
+key: openai2026stronglp
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Strongly polynomial linear programming
+series: Preprint of November 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf
+open: true
+note: Claims a deterministic strongly polynomial algorithm for linear programming. Not refereed.
