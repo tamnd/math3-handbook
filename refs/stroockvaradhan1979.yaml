@@ -1,0 +1,10 @@
+key: stroockvaradhan1979
+type: book
+authors: [Daniel W. Stroock, S. R. S. Varadhan]
+title: Multidimensional Diffusion Processes
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften 233
+year: 1979
+doi: 10.1007/3-540-28999-2
+open: false
+note: The monograph on the martingale problem; it builds diffusions from their generators, proves existence by tightness and uniqueness by the backward equation, and gives the strong Markov property. The DOI is that of the 2006 reprint in Classics in Mathematics.

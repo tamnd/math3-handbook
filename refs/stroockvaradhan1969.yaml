@@ -1,0 +1,12 @@
+key: stroockvaradhan1969
+type: article
+authors: [Daniel W. Stroock, S. R. S. Varadhan]
+title: Diffusion processes with continuous coefficients, I
+journal: Communications on Pure and Applied Mathematics
+volume: 22
+number: 3
+year: 1969
+pages: 345-400
+doi: 10.1002/cpa.3160220304
+open: false
+note: Poses the martingale problem for a second order operator and proves that it is well posed when the diffusion matrix is continuous and uniformly positive definite and the drift is bounded; part II, in volume 22, number 4, pages 479-530, carries on the study.

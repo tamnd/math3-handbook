@@ -1,0 +1,12 @@
+key: engelbertschmidt1985
+type: article
+authors: [H. J. Engelbert, W. Schmidt]
+title: On solutions of one-dimensional stochastic differential equations without drift
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 68
+number: 3
+year: 1985
+pages: 287-314
+doi: 10.1007/BF00532642
+open: false
+note: Gives the exact condition on the zero set of the coefficient under which the equation dX = sigma(X) dB has a weak solution from every starting point, and the condition for uniqueness in law, through time change of Brownian motion.
