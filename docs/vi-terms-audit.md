@@ -5074,6 +5074,12 @@ Words that need a choice:
 | Haar basis, Haar system; dyadic partition; polygon (through a path) | cơ sở Haar, hệ Haar; phân hoạch nhị phân; đường gấp khúc, never đa giác |
 | Wong-Zakai theorem; correction term; chain rule | định lý Wong-Zakai; số hạng hiệu chỉnh; quy tắc dây chuyền |
 | running mean; standard error; exact sampler | trung bình chạy; sai số chuẩn; bộ lấy mẫu chính xác |
+| backward heat equation; space-time polynomial | phương trình truyền nhiệt ngược; đa thức không-thời gian |
+| polar (point or set); transience; recurrence | tập cực; tính tạm thời; tính hồi quy |
+| annulus; walk on spheres | hình vành khăn; bước đi trên các mặt cầu |
+| completing the square; cutoff (function); modulus of continuity | đưa về bình phương đủ; hàm cắt; môđun liên tục |
+| probabilists' Hermite polynomial; point mass; heavy tail; median | đa thức Hermite của xác suất; khối lượng điểm; đuôi nặng; trung vị |
+| hit (a point or a level); reach | chạm; đạt tới |
 | stochastic exponential; exponential martingale | hàm mũ ngẫu nhiên; martingale mũ, as in P4 Chapter 12 |
 | Bessel process; squared Bessel process | quá trình Bessel; quá trình Bessel bình phương |
 | time change; Lévy's characterization | phép đổi thời gian, as in P4 Chapter 5; đặc trưng Lévy của chuyển động Brown |
@@ -5434,6 +5440,12 @@ Terms that the plan homes, by chapter:
 | 7 | weighted limit; Cauchy complete category | giới hạn có trọng; phạm trù đầy đủ Cauchy |
 | 8 | co-Yoneda lemma; tensor product of functors | bổ đề đối Yoneda; tích tensor của các hàm tử |
 | 8 | profunctor; Karoubi envelope; Day convolution | profunctor; bao Karoubi; tích chập Day |
+| 8 | splitting (of an idempotent); copower; to glue, gluing rule | cách chẻ, and the verb chẻ ra; đối tích của các bản sao; dán, quy tắc dán |
+| 8 | wedge condition; Fubini's theorem (for ends); universal map | điều kiện nêm, điều kiện đối nêm; định lý Fubini; ánh xạ phổ dụng |
+| 8 | bimodule; adjoint pair (of profunctors); matrix units | song môđun; cặp profunctor liên hợp; ma trận đơn vị cơ sở, as in A2 |
+| 8 | species; relabelling; fixed point; permutation with no fixed point | loài, and at the definition loài (species); phép đổi nhãn; điểm bất động; hoán vị không có điểm bất động |
+| 8 | graded monoid; power series; internal hom | vị nhóm phân bậc; chuỗi lũy thừa; hom trong |
+| 8 | rooted tree; forest; block (of a partition) | cây có gốc; rừng; khối. Profunctor and loài have no firm source and wait for a native reader |
 | 9 | comodule; subcoalgebra; fundamental theorem of coalgebras | đối môđun; đối đại số con; định lý cơ bản về đối đại số |
 | 9 | representation ring; Hopf module; integral in a Hopf algebra | vành biểu diễn; môđun Hopf; tích phân trong đại số Hopf |
 | 9 | quasitriangular Hopf algebra; universal R-matrix | đại số Hopf tựa tam giác; R-ma trận phổ dụng |
