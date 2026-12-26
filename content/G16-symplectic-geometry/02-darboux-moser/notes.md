@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Darboux [@darboux1882] found the normal forms of a differential form of degree one in 1882. The local form of a symplectic form follows from them. Moser [@moser1965] joined two volume forms by a path and used a field that depends on the time, in 1965. Weinstein [@weinstein1971] used the method near a submanifold, and Darboux's theorem became the case of a point. In 1976 Thurston [@thurston1976] gave closed symplectic manifolds without a Kähler structure in a paper of two pages. The manifold itself was known before from the work of Kodaira on complex surfaces, and so it has two names [@cannasdasilva2001, Lecture 17].
+Darboux [@darboux1882] found the normal forms of a differential form of degree one in 1882. The local form of a symplectic form follows from them. Moser [@moser1965] joined two volume forms by a path and used a field that depends on the time, in 1965. Weinstein [@weinstein1971] used the method near a submanifold, and Darboux's theorem became the case of a point. In 1976 Thurston [@thurston1976] gave closed symplectic manifolds without a Kähler structure in a paper of two pages. Kodaira had shown before that the manifold of @prop:darb-kodaira-thurston has a complex structure [@cannasdasilva2001, Lecture 17].
 
 ## Where it goes
 
