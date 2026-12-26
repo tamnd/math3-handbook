@@ -1,7 +1,7 @@
 ---
 title: Các phép toán trên giới hạn
 source: content/N1-calculus/05-continuity/03-cont-limit-algebra.md
-source_hash: "10f9991a"
+source_hash: "33edcb37"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $f$, $g$ và $h$ là các hàm trên $D$ với $f(x) \le g(x) \le h(x)$ vớ
 
 ::: proof
 Với một dãy $x_n \to a$ trong $D$ có $x_n \ne a$, các số hạng $x_n$ ở gần $a$ khi $n$ lớn, nên $f(x_n) \le g(x_n) \le h(x_n)$ khi $n$ lớn. Cả hai dãy ở hai bên đều dần tới $L$, và @thm:squeeze cho $g(x_n) \to L$. Sau đó @thm:sequential-criterion cho giới hạn của $g$.
+:::
+
+::: lean prop:cont-squeeze
 :::
 
 Theo cùng cách đó, @prop:limit-preserves-le cho ta: nếu $f(x) \le g(x)$ với $x$ gần $a$ và cả hai giới hạn tồn tại thì $\lim_{x \to a} f(x) \le \lim_{x \to a} g(x)$.

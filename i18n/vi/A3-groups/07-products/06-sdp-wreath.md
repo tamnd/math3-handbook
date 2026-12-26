@@ -1,7 +1,7 @@
 ---
 title: Tích vòng hoa
 source: content/A3-groups/07-products/06-sdp-wreath.md
-source_hash: "26c092f5"
+source_hash: "77bf3564"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Thành phần ở vị trí $i$ chuyển đến vị trí $\sigma(i)$. Ánh xạ
 Cho $G$ là một nhóm và cho $H \leq S_n$. **Tích vòng hoa** của $G$ bởi $H$ là tích nửa trực tiếp
 $$ G \wr H = G^n \rtimes_\varphi H , $$
 với $\varphi$ cho bởi @eq:sdp-shuffle.
+:::
+
+::: lean def:sdp-wreath
 :::
 
 Theo @thm:sdp-semidirect-group, $G \wr H$ là một nhóm cấp $|G|^n \, |H|$, và $G^n$ là một nhóm con chuẩn tắc với phần bù $H$. Phép nhân của nó là

@@ -20,6 +20,9 @@ with $J(1) = 1$.
 By the two paragraphs above, one trip round the circle turns the game with $2n$ people into the game with $n$ people under the renaming $k \mapsto 2k - 1$. It turns the game with $2n + 1$ people into the game with $n$ people under the renaming $k \mapsto 2k + 1$. The survivor of the small game is $J(n)$, so the survivor of the large game is $2J(n) - 1$ or $2J(n) + 1$. With one person, that person survives.
 :::
 
+::: lean lem:atk-josephus-rec
+:::
+
 ::: proposition prop:atk-josephus (The survivor)
 If $n = 2^m + l$ with $m \ge 0$ and $0 \le l < 2^m$, then $J(n) = 2l + 1$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Chứng minh trực tiếp với số nguyên chẵn và lẻ
 source: content/F1-proofs/03-proofs/02-direct-proof.md
-source_hash: "41978d7a"
+source_hash: "d4f22cae"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Các chấm ở @fig:pf-even-odd cho ta ý tưởng. Để biến nó thành m�
 Một số nguyên $n$ là **số chẵn** nếu có một số nguyên $k$ sao cho $n = 2k$.
 :::
 
+::: lean def:even
+:::
+
 ::: definition def:odd (Số nguyên lẻ)
 Một số nguyên $n$ là **số lẻ** nếu có một số nguyên $k$ sao cho $n = 2k + 1$.
+:::
+
+::: lean def:odd
 :::
 
 Mỗi định nghĩa là một mệnh đề có “tồn tại”, như ở @sec:for-all-there-exists. Vì thế, để chỉ ra một số là số chẵn, bạn đưa ra một nhân chứng $k$. Số 14 là số chẵn, với nhân chứng $k = 7$. Số 0 là số chẵn, với $k = 0$, và $-6$ là số chẵn, với $k = -3$. Số 7 là số lẻ, với $k = 3$, vì $7 = 2 \cdot 3 + 1$. Số $-3$ là số lẻ, với $k = -2$, vì $-3 = 2 \cdot (-2) + 1$.
@@ -55,6 +61,9 @@ $$ m + n = 2k + 1 + 2l + 1 = 2k + 2l + 2 = 2(k + l + 1) . $$
 Số $k + l + 1$ là một số nguyên, vì tổng của các số nguyên là số nguyên. Vậy $m + n = 2j$ với số nguyên $j = k + l + 1$, và $m + n$ là số chẵn theo @def:even.
 :::
 
+::: lean prop:sum-of-odds-even
+:::
+
 Hãy so sánh chứng minh với @fig:pf-even-odd. Số “$+1$” trong $2k + 1$ là chấm thừa, và hai số “$+1$” gộp lại thành cặp “$+2$”. Đại số nói cùng một điều với hình vẽ, nhưng nói cho mọi số nguyên lẻ cùng một lúc.
 
 ::: proposition prop:pf-odd-product (Lẻ nhân lẻ)
@@ -65,6 +74,9 @@ Tích của hai số nguyên lẻ là số lẻ.
 Cho $m = 2k + 1$ và $n = 2l + 1$ với các số nguyên $k$ và $l$. Khi đó
 $$ mn = (2k + 1)(2l + 1) = 4kl + 2k + 2l + 1 = 2(2kl + k + l) + 1 . $$
 Ở đây $2kl + k + l$ là một số nguyên, nên $mn$ là số lẻ.
+:::
+
+::: lean prop:pf-odd-product
 :::
 
 Với $m = n$, mệnh đề này nói rằng bình phương của một số nguyên lẻ là số lẻ. Theo cách tương tự, tích của một số nguyên chẵn với một số nguyên bất kỳ là số chẵn: nếu $m = 2k$ thì $mn = 2(kn)$.

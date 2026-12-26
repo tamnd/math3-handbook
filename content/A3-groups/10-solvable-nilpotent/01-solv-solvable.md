@@ -14,6 +14,9 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 whose factors $G_i/G_{i+1}$ are all abelian.
 :::
 
+::: lean def:solv-solvable
+:::
+
 Every abelian group is solvable, with the series $G \supseteq \{e\}$. The group $S_3$ is solvable, with the series $S_3 \supseteq A_3 \supseteq \{e\}$ and the factors $\mathbb{Z}/2$ and $\mathbb{Z}/3$. The dihedral group $D_n$ is solvable for every $n$: the rotations $\langle r \rangle$ form a subgroup of index 2, which is normal (@prop:hom-index-two), and
 $$ D_n \supseteq \langle r \rangle \supseteq \{e\} $$
 has the factors $\mathbb{Z}/2$ and $\langle r \rangle \cong \mathbb{Z}/n$. A group of order $p^n$ with $p$ prime is solvable, since the series of @prop:jh-p-group-series has factors $\mathbb{Z}/p$.
@@ -24,6 +27,9 @@ To test a group for solvability you need not search through all its series. One 
 Let $G$ be a group. Put $G^{(0)} = G$ and $G^{(i+1)} = (G^{(i)})'$, the commutator subgroup of $G^{(i)}$ (@def:hom-commutator-subgroup). The chain
 $$ G = G^{(0)} \supseteq G^{(1)} \supseteq G^{(2)} \supseteq \dots $$
 is the **derived series** of $G$.
+:::
+
+::: lean def:solv-derived-series
 :::
 
 So $G^{(1)} = G'$, and $G^{(2)} = G''$. For $S_4$ the derived series is $S_4 \supseteq A_4 \supseteq V \supseteq \{e\}$, as in @fig:solv-derived-s4. Each term of the derived series is normal in $G$, and not only in the term before it.
@@ -40,6 +46,9 @@ Let $G$ be a group, and let $\varphi$ be an automorphism of $G$. Then $\varphi(G
 A homomorphism maps a commutator to a commutator: $\varphi([a, b]) = \varphi(a)\varphi(b)\varphi(a)^{-1}\varphi(b)^{-1} = [\varphi(a), \varphi(b)]$. We show $\varphi(G^{(i)}) \subseteq G^{(i)}$ by induction on $i$. For $i = 0$ there is nothing to prove. If $\varphi(G^{(i)}) \subseteq G^{(i)}$, then $\varphi$ maps each commutator $[a, b]$ with $a, b \in G^{(i)}$ to a commutator of two elements of $G^{(i)}$. These commutators generate $G^{(i+1)}$, so $\varphi(G^{(i+1)}) \subseteq G^{(i+1)}$. The same holds for $\varphi^{-1}$, which gives $G^{(i)} \subseteq \varphi(G^{(i)})$. For $g \in G$, conjugation $x \mapsto gxg^{-1}$ is an automorphism, so $gG^{(i)}g^{-1} = G^{(i)}$.
 :::
 
+::: lean lem:solv-derived-normal
+:::
+
 ::: proposition prop:solv-derived-criterion (The derived series decides)
 A group $G$ is solvable exactly when $G^{(n)} = \{e\}$ for some $n$. More precisely, if $G = G_0 \supseteq \dots \supseteq G_n = \{e\}$ is a subnormal series with abelian factors, then $G^{(i)} \subseteq G_i$ for every $i$.
 :::
@@ -48,6 +57,9 @@ A group $G$ is solvable exactly when $G^{(n)} = \{e\}$ for some $n$. More precis
 Suppose that $G^{(n)} = \{e\}$. By @prop:hom-abelianization, $G^{(i+1)}$ is normal in $G^{(i)}$ and the quotient $G^{(i)}/G^{(i+1)}$ is abelian. So the derived series is a subnormal series with abelian factors, and $G$ is solvable.
 
 Conversely, let $G_0 \supseteq \dots \supseteq G_n$ be a subnormal series with abelian factors. We show $G^{(i)} \subseteq G_i$ by induction on $i$. For $i = 0$ both sides are $G$. Suppose that $G^{(i)} \subseteq G_i$. Every commutator of two elements of $G^{(i)}$ is then a commutator of two elements of $G_i$, so $G^{(i+1)} \subseteq G_i'$. The quotient $G_i/G_{i+1}$ is abelian, so @prop:hom-abelianization gives $G_i' \subseteq G_{i+1}$. Hence $G^{(i+1)} \subseteq G_{i+1}$. For $i = n$ this gives $G^{(n)} \subseteq \{e\}$.
+:::
+
+::: lean prop:solv-derived-criterion
 :::
 
 The derived series is the fastest way down: no series with abelian factors can reach $\{e\}$ in fewer steps. The number of steps that it takes is the derived length of $G$. The group $S_4$ has derived length 3, an abelian group other than $\{e\}$ has derived length 1, and $S_3$ and $D_n$ have derived length 2 when they are not abelian.
@@ -72,6 +84,9 @@ The symmetric group $S_n$ is solvable exactly when $n \leq 4$. For $n \geq 5$, $
 
 ::: proof
 For $n \leq 4$ we found a series with abelian factors above. Let $n \geq 5$. The quotient $S_n/A_n$ has order 2, so it is abelian, and $S_n' \subseteq A_n$ by @prop:hom-abelianization. The subgroup $S_n'$ is normal in $S_n$, and it is not $\{e\}$, since $S_n$ is not abelian. By @cor:alt-normal-sn, $S_n' = A_n$. Next, $A_n'$ is a normal subgroup of $A_n$, and $A_n$ is simple (@thm:alt-an-simple). So $A_n' = \{e\}$ or $A_n' = A_n$. The first would make $A_n$ abelian, but $(1\ 2\ 3)$ and $(1\ 2\ 4)$ do not commute. So $A_n' = A_n$. Then $S_n^{(i)} = A_n \neq \{e\}$ for all $i \geq 1$, and $S_n$ is not solvable by @prop:solv-derived-criterion.
+:::
+
+::: lean thm:solv-sn
 :::
 
 ::: figure fig:solv-s5-stuck {fig=a3-solv-s5-stuck width=0.85}

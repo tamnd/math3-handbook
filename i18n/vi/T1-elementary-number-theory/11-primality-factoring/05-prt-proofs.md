@@ -1,7 +1,7 @@
 ---
 title: Chứng minh tính nguyên tố
 source: content/T1-elementary-number-theory/11-primality-factoring/05-prt-proofs.md
-source_hash: "0a7fe16d"
+source_hash: "41adc8c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $n \geq 2$ và cho $a$ là một số nguyên với $a^{n-1} \equiv 1 \pmod 
 
 ::: proof
 Đồng dư thức đầu tiên làm $a$ khả nghịch. Theo @prop:ord-divides, cấp của nó chia hết $n - 1$ nhưng không chia hết số nào trong các $(n - 1)/q$, nên nó bằng $n - 1$, như trong @prop:ord-test. Cấp đó cũng chia hết $\varphi(n)$ theo @prop:euler-theorem, nên $n - 1 \leq \varphi(n)$. Khi đó mọi $k$ với $1 \leq k \leq n - 1$ đều nguyên tố cùng nhau với $n$, và $n$ là số nguyên tố.
+:::
+
+::: lean thm:prt-lucas
 :::
 
 Đây là **phép thử Lucas**, mà Lucas đưa ra năm 1876 [@lucas1878]. Nó cần các ước nguyên tố của $n - 1$, và ta biết các ước này với những số được dựng ra để có chúng, chẳng hạn $k \cdot 2^m + 1$. Một phân tích một phần là đủ.
@@ -40,6 +43,9 @@ Cho $n \geq 1$. Khi đó $F_n$ là số nguyên tố khi và chỉ khi $3^{(F_n 
 @sec:rcp-applications đã chứng minh đồng dư thức khi $F_n$ là số nguyên tố. Ngược lại, nếu nó đúng, thì $3^{F_n - 1} \equiv 1$. Ước nguyên tố duy nhất của $F_n - 1 = 2^{2^n}$ là 2, và $3^{(F_n - 1)/2} \equiv -1 \not\equiv 1$. Vậy $F_n$ là số nguyên tố theo @thm:prt-lucas.
 :::
 
+::: lean prop:prt-pepin
+:::
+
 Pépin đưa ra phép thử năm 1877 [@pepin1877]. Nó cần $2^n - 1$ phép bình phương modulo $F_n$. Các **số Fermat** $F_0, \dots, F_4$ là số nguyên tố, và chưa biết số nguyên tố Fermat nào khác.
 
 ## Số Mersenne
@@ -60,6 +66,9 @@ $$
 \omega^{2^{p-2}} = -\bar\omega^{2^{p-2}}, \qquad \text{so} \qquad \omega^{2^{p-1}} = -(\omega \bar\omega)^{2^{p-2}} = -1 .
 $$
 Vậy $\omega$ là một phần tử khả nghịch của $X$ với $\omega^{2^p} = 1$ và $\omega^{2^{p-1}} \neq 1$, và cấp của nó là $2^p$ theo lập luận của @prop:ord-divides. Các lũy thừa $\omega, \omega^2, \dots, \omega^{2^p}$ của nó là các phần tử khả nghịch phân biệt, nên $2^p \leq q^2 - 1 < M = 2^p - 1$, một mâu thuẫn.
+:::
+
+::: lean thm:prt-lucas-lehmer
 :::
 
 ::: algorithm alg:prt-lucas-lehmer (Phép thử Lucas-Lehmer)

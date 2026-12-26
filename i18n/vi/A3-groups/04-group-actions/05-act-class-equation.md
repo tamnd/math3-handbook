@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp và phương trình lớp
 source: content/A3-groups/04-group-actions/05-act-class-equation.md
-source_hash: "f8faead6"
+source_hash: "4d0f98a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $G$ tác động lên chính nó bằng phép liên hợp, $g \cdot x = gxg^
 $$ \operatorname{cl}(x) = \{ gxg^{-1} : g \in G \} . $$
 :::
 
+::: lean def:act-conjugacy-class
+:::
+
 Theo @prop:act-orbits-partition, các lớp liên hợp tạo thành một phân hoạch của $G$. Lớp của $x$ là $\{x\}$ khi và chỉ khi $x$ giao hoán với mọi phần tử, tức là khi $x$ nằm trong tâm $Z(G)$. Trong một nhóm abel, mỗi lớp có một phần tử.
 
 ::: definition def:act-centralizer (Tâm hóa tử và chuẩn hóa tử)
@@ -26,6 +29,9 @@ Cho $G$ là một nhóm.
 
 1. **Tâm hóa tử** của $x \in G$ là tập $C_G(x) = \{ g \in G : gx = xg \}$ gồm các phần tử giao hoán với $x$. Nó là nhóm con ổn định của $x$ đối với phép liên hợp.
 2. **Chuẩn hóa tử** của một nhóm con $H$ là tập $N_G(H) = \{ g \in G : gHg^{-1} = H \}$. Nó là nhóm con ổn định của $H$ khi $G$ tác động bằng phép liên hợp lên tập các nhóm con của nó.
+:::
+
+::: lean def:act-centralizer
 :::
 
 Cả hai đều là nhóm con, vì chúng là nhóm con ổn định (@prop:act-stabilizer-subgroup). Tâm là giao của tất cả các tâm hóa tử. Chuẩn hóa tử của $H$ chứa $H$, và $H$ chuẩn tắc trong $N_G(H)$; $H$ chuẩn tắc trong $G$ khi và chỉ khi $N_G(H) = G$. Giờ đây định lý quỹ đạo-nhóm con ổn định đếm các phần tử liên hợp.
@@ -39,6 +45,9 @@ Cho $G$ là một nhóm hữu hạn.
 
 ::: proof
 Áp dụng @thm:act-orbit-stabilizer cho $G$ tác động bằng phép liên hợp, lên $G$ cho phần 1 và lên tập các nhóm con cho phần 2.
+:::
+
+::: lean prop:act-class-size
 :::
 
 ::: example ex:act-classes (Các lớp liên hợp)
@@ -65,6 +74,9 @@ và mỗi chỉ số $[G : C_G(x_i)]$ lớn hơn 1 và chia hết $|G|$.
 Các lớp phân hoạch $G$. Các lớp có một phần tử là các $\{z\}$ với $z \in Z(G)$, và chúng cho số hạng $|Z(G)|$. Lớp của $x_i$ có $[G : C_G(x_i)]$ phần tử theo @prop:act-class-size, và số này lớn hơn 1 do cách chọn $x_i$.
 :::
 
+::: lean thm:act-class-equation
+:::
+
 @fig:act-class-equation-bars vẽ hai phương trình lớp. Với $S_3$, phương trình là $6 = 1 + 2 + 3$: tâm tầm thường, hai chu trình độ dài 3 tạo thành một lớp, và ba phép chuyển vị tạo thành một lớp. Phương trình này là một điều kiện mạnh lên các cỡ, như các kết quả tiếp theo và @exr:act-order-p-cubed cho thấy.
 
 ::: figure fig:act-class-equation-bars {fig=a3-act-class-equation-bars width=0.85}
@@ -75,6 +87,9 @@ Phương trình lớp của $D_6$ và của $S_4$ dưới dạng thanh. Các ph�
 
 ::: definition def:act-p-group (p-nhóm)
 Cho $p$ là một số nguyên tố. Một **p-nhóm** là một nhóm hữu hạn có cấp là một lũy thừa $p^k$ của $p$, với $k \geq 0$.
+:::
+
+::: lean def:act-p-group
 :::
 
 $D_4$ và $Q_8$ là các 2-nhóm cấp 8, và $\mathbb{Z}/27$ là một 3-nhóm. Khi một $p$-nhóm tác động lên một tập, mỗi quỹ đạo có cỡ chia hết $p^k$, nên mỗi quỹ đạo có nhiều hơn một điểm có cỡ chia hết cho $p$. Điều này cho một đồng dư thức.
@@ -88,6 +103,9 @@ $$ |X| \equiv |X^P| \pmod p . $$
 Các quỹ đạo phân hoạch $X$. Các quỹ đạo có một điểm là các điểm của $X^P$. Mỗi quỹ đạo khác có cỡ $[P : P_x] > 1$, chia hết $|P| = p^k$ (@cor:act-orbit-divides), nên nó là một bội của $p$. Do đó $|X| - |X^P|$ là một bội của $p$.
 :::
 
+::: lean prop:act-fixed-points-mod-p
+:::
+
 ::: proposition prop:act-p-group-center (Tâm của một p-nhóm)
 Một $p$-nhóm $P$ với $|P| > 1$ có tâm với nhiều hơn một phần tử.
 :::
@@ -96,12 +114,18 @@ Một $p$-nhóm $P$ với $|P| > 1$ có tâm với nhiều hơn một phần t�
 Cho $P$ tác động lên chính nó bằng phép liên hợp. Các điểm bất động là các phần tử của $Z(P)$, nên @prop:act-fixed-points-mod-p cho $|Z(P)| \equiv |P| \equiv 0 \pmod p$. Vì $e \in Z(P)$, tâm có ít nhất $p$ phần tử.
 :::
 
+::: lean prop:act-p-group-center
+:::
+
 ::: corollary cor:act-order-p-squared (Các nhóm cấp p bình phương)
 Mọi nhóm cấp $p^2$, với $p$ nguyên tố, đều là abel.
 :::
 
 ::: proof
 Cho $|G| = p^2$. Theo @prop:act-p-group-center, $|Z(G)|$ bằng $p$ hoặc $p^2$. Nếu nó bằng $p$ thì $G/Z(G)$ có cấp $p$, nên nó cyclic (@cor:cos-prime-order). Nhưng nếu $G/Z(G)$ cyclic thì $G$ là abel (@exr:hom-center-cyclic-quotient), và khi đó $Z(G) = G$, mâu thuẫn. Vậy $Z(G) = G$.
+:::
+
+::: lean cor:act-order-p-squared
 :::
 
 Vậy các nhóm cấp 4, 9, 25 và 49 đều là abel. Cấp 8 là lũy thừa nguyên tố đầu tiên có những nhóm không abel, đó là $D_4$ và $Q_8$; tâm của chúng có cấp 2, đúng như mệnh đề đòi hỏi.

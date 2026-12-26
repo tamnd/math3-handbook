@@ -16,10 +16,16 @@ $$
 It is a simple continued fraction if all the $a_i$ are integers.
 :::
 
+::: lean def:cfr-continued-fraction
+:::
+
 The recursion also gives $[a_0; a_1, \dots, a_n] = [a_0; \dots, a_{n-2}, a_{n-1} + 1/a_n]$, by induction on $n$. So $67/29 = [2; 3, 4, 2]$. A continued fraction with integer entries is a rational number. Conversely, each real number has an expansion, found by taking the integer part and turning the rest upside down.
 
 ::: definition def:cfr-partial-quotient (Partial quotients)
 Let $x$ be a real number. Put $x_0 = x$. For $k \geq 0$, let $a_k = \lfloor x_k \rfloor$, and if $x_k \neq a_k$, let $x_{k+1} = 1/(x_k - a_k)$. The integers $a_k$ are the **partial quotients** of $x$, and the numbers $x_k$ are its complete quotients. If some $x_n$ is an integer, the process stops there.
+:::
+
+::: lean def:cfr-partial-quotient
 :::
 
 Since $0 < x_k - a_k < 1$, each $x_{k+1} > 1$, so $a_k \geq 1$ for $k \geq 1$. The definition gives $x_k = a_k + 1/x_{k+1}$, so
@@ -63,6 +69,9 @@ The expansion of a real number $x$ stops if and only if $x$ is rational. A ratio
 If $x = a/b$ is rational, the steps are Euclid's algorithm on $a$ and $b$, and the remainders decrease, so they reach 0. If $x$ is irrational, then each $x_k$ is irrational, since $x_k = a_k + 1/x_{k+1}$. So no $x_k$ is an integer, and the expansion never stops. If it stops at $x_n = a_n$ with $n \geq 1$, then $a_n = x_n > 1$, so $a_n \geq 2$. The identity $a_n = (a_n - 1) + 1/1$ gives the second expansion.
 
 For uniqueness, let $x = [b_0; b_1, \dots, b_m]$ with integers $b_i$, $b_i \geq 1$ for $i \geq 1$, and $b_m \geq 2$ if $m \geq 1$. Then $y = [b_1; \dots, b_m] > 1$, by induction on $m$. So $x = b_0 + 1/y$ with $0 < 1/y < 1$, and $b_0 = \lfloor x \rfloor = a_0$ and $y = x_1$. By induction on $m$, $(b_1, \dots, b_m) = (a_1, \dots, a_n)$. An expansion ending in 1 becomes one ending in an entry $\geq 2$ when we merge its last two entries, so there are no others.
+:::
+
+::: lean prop:cfr-rational-finite
 :::
 
 ::: check chk:cfr-finite

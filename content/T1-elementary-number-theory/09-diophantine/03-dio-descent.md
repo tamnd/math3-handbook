@@ -16,6 +16,9 @@ Let $S$ be a set of solutions of an equation, and let $h$ assign a positive inte
 If $S$ were not empty, the set of values $h(s)$ would have a least element by the [[well-ordering-principle|well-ordering principle]], say $h(s_0)$. The solution $s_0'$ would have a smaller value, a contradiction.
 :::
 
+::: lean prop:dio-descent
+:::
+
 A first example: $\sqrt 2$ is irrational. Suppose $\sqrt 2 = p/q$ with positive integers $p$ and $q$. Since $1 < \sqrt 2 < 2$, we have $q < p < 2q$. A short computation gives
 $$
 \sqrt 2 = \frac{2q - p}{p - q} ,
@@ -44,6 +47,9 @@ $$
 The three factors $r$, $s$ and $r^2 + s^2$ are pairwise coprime, and their product is the square $(y/2)^2$. So each is a square: $r = u^2$, $s = v^2$ and $r^2 + s^2 = w^2$ with positive integers $u, v, w$. This gives $u^4 + v^4 = w^2$, a new solution. Its size is $w \leq w^2 = m \leq m^2 < m^2 + n^2 = z$.
 :::
 
+::: lean thm:dio-fermat-four
+:::
+
 Since $x^4 + y^4 = z^4 = (z^2)^2$ would be a solution of $x^4 + y^4 = Z^2$, we get the case $n = 4$ of Fermat's last theorem (@sec:dio-flt).
 
 ::: proposition prop:dio-flt4 (Fermat's last theorem for $n = 4$)
@@ -52,6 +58,9 @@ The equation $x^4 + y^4 = z^4$ has no solution in positive integers. The same ho
 
 ::: proof
 The first claim follows from @thm:dio-fermat-four with $Z = z^2$. If $n = 4k$, then a solution of $x^n + y^n = z^n$ gives the solution $(x^k, y^k, z^k)$ of the first equation.
+:::
+
+::: lean prop:dio-flt4
 :::
 
 ## Fermat's right triangle theorem

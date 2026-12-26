@@ -6,10 +6,16 @@ title: Pythagorean triples
 A Pythagorean triple is a triple $(a, b, c)$ of positive integers with $a^2 + b^2 = c^2$. By the theorem of Pythagoras these are the right triangles with integer sides.
 :::
 
+::: lean def:dio-pythagorean-triple
+:::
+
 If $(a, b, c)$ is a triple, so is $(ka, kb, kc)$ for each $k \geq 1$. Conversely, if $d$ divides two of $a$, $b$, $c$, then $d^2$ divides the square of the third, so $d$ divides the third. So we can divide by the common factor and reduce to the following case.
 
 ::: definition def:dio-primitive (Primitive triple)
 A Pythagorean triple $(a, b, c)$ is a **primitive Pythagorean triple** if $\gcd(a, b) = 1$. Then also $\gcd(a, c) = \gcd(b, c) = 1$.
+:::
+
+::: lean def:dio-primitive
 :::
 
 In a primitive triple, $a$ and $b$ are not both even. They are not both odd either, since then $a^2 + b^2 \equiv 2 \pmod 4$ would be a square. So exactly one leg is even, and $c$ is odd. We list the odd leg first.
@@ -30,6 +36,9 @@ $$
 Put $u = (c + a)/2$ and $v = (c - a)/2$. A common divisor of $u$ and $v$ divides $u + v = c$ and $u - v = a$, so $\gcd(u, v) = 1$. Two coprime positive integers whose product is a square are squares, by unique factorization. So $u = m^2$ and $v = n^2$ with $m > n > 0$ and $\gcd(m, n) = 1$. Then $c = m^2 + n^2$, $a = m^2 - n^2$ and $b = 2mn$. Since $c$ is odd, $m$ and $n$ have opposite parity.
 
 Conversely, let $m$ and $n$ be as stated. The identity $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ gives a triple, and $a$ is odd. If a prime $p$ divides $a$ and $c$, then $p$ is odd and divides $2m^2 = c + a$ and $2n^2 = c - a$, so $p$ divides $m$ and $n$. This is impossible, so the triple is primitive. Finally $m^2 = (c + a)/2$ and $n^2 = (c - a)/2$ recover $m$ and $n$ from the triple.
+:::
+
+::: lean thm:dio-pythagorean
 :::
 
 The pairs $(2, 1)$, $(3, 2)$, $(4, 1)$, $(4, 3)$, $(5, 2)$ give $(3, 4, 5)$, $(5, 12, 13)$, $(15, 8, 17)$, $(7, 24, 25)$ and $(21, 20, 29)$. The pair $(3, 1)$ is excluded: it gives $(8, 6, 10)$, twice $(4, 3, 5)$.

@@ -1,7 +1,7 @@
 ---
 title: Nhóm giải được
 source: content/A3-groups/10-solvable-nilpotent/01-solv-solvable.md
-source_hash: "0d4a9426"
+source_hash: "48883412"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 mà các nhân tử $G_i/G_{i+1}$ của nó đều abel.
 :::
 
+::: lean def:solv-solvable
+:::
+
 Mọi nhóm abel đều giải được, với dãy $G \supseteq \{e\}$. Nhóm $S_3$ giải được, với dãy $S_3 \supseteq A_3 \supseteq \{e\}$ và các nhân tử $\mathbb{Z}/2$ và $\mathbb{Z}/3$. Nhóm nhị diện $D_n$ giải được với mọi $n$: các phép quay $\langle r \rangle$ tạo thành một nhóm con chỉ số 2, nhóm con này chuẩn tắc (@prop:hom-index-two), và
 $$ D_n \supseteq \langle r \rangle \supseteq \{e\} $$
 có các nhân tử $\mathbb{Z}/2$ và $\langle r \rangle \cong \mathbb{Z}/n$. Một nhóm cấp $p^n$ với $p$ nguyên tố là giải được, vì dãy của @prop:jh-p-group-series có các nhân tử $\mathbb{Z}/p$.
@@ -28,6 +31,9 @@ có các nhân tử $\mathbb{Z}/2$ và $\langle r \rangle \cong \mathbb{Z}/n$. M
 Cho $G$ là một nhóm. Đặt $G^{(0)} = G$ và $G^{(i+1)} = (G^{(i)})'$, nhóm con hoán tử của $G^{(i)}$ (@def:hom-commutator-subgroup). Chuỗi
 $$ G = G^{(0)} \supseteq G^{(1)} \supseteq G^{(2)} \supseteq \dots $$
 là **dãy dẫn xuất** của $G$.
+:::
+
+::: lean def:solv-derived-series
 :::
 
 Vậy $G^{(1)} = G'$, và $G^{(2)} = G''$. Với $S_4$, dãy dẫn xuất là $S_4 \supseteq A_4 \supseteq V \supseteq \{e\}$, như trong @fig:solv-derived-s4. Mỗi số hạng của dãy dẫn xuất chuẩn tắc trong $G$, chứ không chỉ trong số hạng đứng trước nó.
@@ -44,6 +50,9 @@ Cho $G$ là một nhóm, và cho $\varphi$ là một tự đẳng cấu của $G
 Một đồng cấu biến một hoán tử thành một hoán tử: $\varphi([a, b]) = \varphi(a)\varphi(b)\varphi(a)^{-1}\varphi(b)^{-1} = [\varphi(a), \varphi(b)]$. Ta chứng minh $\varphi(G^{(i)}) \subseteq G^{(i)}$ bằng quy nạp theo $i$. Với $i = 0$ không có gì phải chứng minh. Nếu $\varphi(G^{(i)}) \subseteq G^{(i)}$, thì $\varphi$ biến mỗi hoán tử $[a, b]$ với $a, b \in G^{(i)}$ thành một hoán tử của hai phần tử của $G^{(i)}$. Các hoán tử này sinh ra $G^{(i+1)}$, nên $\varphi(G^{(i+1)}) \subseteq G^{(i+1)}$. Điều tương tự đúng cho $\varphi^{-1}$, và điều đó cho $G^{(i)} \subseteq \varphi(G^{(i)})$. Với $g \in G$, phép liên hợp $x \mapsto gxg^{-1}$ là một tự đẳng cấu, nên $gG^{(i)}g^{-1} = G^{(i)}$.
 :::
 
+::: lean lem:solv-derived-normal
+:::
+
 ::: proposition prop:solv-derived-criterion (Dãy dẫn xuất quyết định)
 Một nhóm $G$ giải được khi và chỉ khi $G^{(n)} = \{e\}$ với một $n$ nào đó. Chính xác hơn, nếu $G = G_0 \supseteq \dots \supseteq G_n = \{e\}$ là một dãy á chuẩn tắc có các nhân tử abel, thì $G^{(i)} \subseteq G_i$ với mọi $i$.
 :::
@@ -52,6 +61,9 @@ Một nhóm $G$ giải được khi và chỉ khi $G^{(n)} = \{e\}$ với một 
 Giả sử $G^{(n)} = \{e\}$. Theo @prop:hom-abelianization, $G^{(i+1)}$ chuẩn tắc trong $G^{(i)}$ và nhóm thương $G^{(i)}/G^{(i+1)}$ là abel. Vậy dãy dẫn xuất là một dãy á chuẩn tắc có các nhân tử abel, và $G$ giải được.
 
 Ngược lại, cho $G_0 \supseteq \dots \supseteq G_n$ là một dãy á chuẩn tắc có các nhân tử abel. Ta chứng minh $G^{(i)} \subseteq G_i$ bằng quy nạp theo $i$. Với $i = 0$ cả hai vế đều là $G$. Giả sử $G^{(i)} \subseteq G_i$. Khi đó mọi hoán tử của hai phần tử của $G^{(i)}$ là một hoán tử của hai phần tử của $G_i$, nên $G^{(i+1)} \subseteq G_i'$. Nhóm thương $G_i/G_{i+1}$ là abel, nên @prop:hom-abelianization cho $G_i' \subseteq G_{i+1}$. Do đó $G^{(i+1)} \subseteq G_{i+1}$. Với $i = n$ điều này cho $G^{(n)} \subseteq \{e\}$.
+:::
+
+::: lean prop:solv-derived-criterion
 :::
 
 Dãy dẫn xuất là đường đi xuống nhanh nhất: không có dãy nào có các nhân tử abel đạt tới $\{e\}$ sau ít bước hơn. Số bước mà nó cần là độ dài dẫn xuất của $G$. Nhóm $S_4$ có độ dài dẫn xuất 3, một nhóm abel khác $\{e\}$ có độ dài dẫn xuất 1, và $S_3$ và $D_n$ có độ dài dẫn xuất 2 khi chúng không abel.
@@ -76,6 +88,9 @@ Nhóm đối xứng $S_n$ giải được khi và chỉ khi $n \leq 4$. Với $n
 
 ::: proof
 Với $n \leq 4$ ta đã tìm được ở trên một dãy có các nhân tử abel. Cho $n \geq 5$. Nhóm thương $S_n/A_n$ có cấp 2, nên nó là abel, và $S_n' \subseteq A_n$ theo @prop:hom-abelianization. Nhóm con $S_n'$ chuẩn tắc trong $S_n$, và nó không là $\{e\}$, vì $S_n$ không abel. Theo @cor:alt-normal-sn, $S_n' = A_n$. Tiếp theo, $A_n'$ là một nhóm con chuẩn tắc của $A_n$, và $A_n$ là đơn (@thm:alt-an-simple). Vậy $A_n' = \{e\}$ hoặc $A_n' = A_n$. Trường hợp đầu sẽ làm $A_n$ abel, nhưng $(1\ 2\ 3)$ và $(1\ 2\ 4)$ không giao hoán. Vậy $A_n' = A_n$. Khi đó $S_n^{(i)} = A_n \neq \{e\}$ với mọi $i \geq 1$, và $S_n$ không giải được theo @prop:solv-derived-criterion.
+:::
+
+::: lean thm:solv-sn
 :::
 
 ::: figure fig:solv-s5-stuck {fig=a3-solv-s5-stuck width=0.85}

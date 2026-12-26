@@ -1,7 +1,7 @@
 ---
 title: Định lý phần dư Trung Hoa như một ánh xạ
 source: content/T1-elementary-number-theory/01-integers-mod-n/04-zn-crt.md
-source_hash: "52557b5e"
+source_hash: "827095f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $m, n \geq 2$ với $\gcd(m, n) = 1$. Ánh xạ $\rho$ từ $\mathbb{Z}/mn\m
 Ánh xạ là toàn ánh, vì mỗi cặp $(a, b)$ là $\rho(x)$ với $x$ là một nghiệm của hệ trong @thm:chinese-remainder. Cả hai tập đều có $mn$ phần tử, nên một toàn ánh là một song ánh. Các quy tắc cho tổng và tích đúng vì phép rút gọn modulo $m$ và modulo $n$ giữ nguyên tổng và tích (@prop:pc-congruence-arithmetic).
 
 Với các phần tử khả nghịch, cho $x y \equiv 1 \pmod{mn}$. Khi đó $\rho(x) \rho(y) = \rho(1) = (1, 1)$, nên cả hai thành phần của $\rho(x)$ đều khả nghịch. Ngược lại, cho $\rho(x) = (a, b)$ với $a$ và $b$ khả nghịch. Lấy $y$ với $\rho(y) = (a^{-1}, b^{-1})$, nó tồn tại vì $\rho$ là toàn ánh. Khi đó $\rho(xy) = (1, 1) = \rho(1)$, và $xy = 1$ vì $\rho$ là đơn ánh.
+:::
+
+::: lean thm:zn-crt-map
 :::
 
 @fig:zn-crt-units vẽ ánh xạ này với $15 = 3 \cdot 5$. Các lớp modulo 15 nằm trong một lưới 3 nhân 5, hàng cho bởi lớp modulo 3 và cột cho bởi lớp modulo 5. Các phần tử khả nghịch lấp đầy các hàng của các phần tử khả nghịch modulo 3 và các cột của các phần tử khả nghịch modulo 5, nên có $2 \cdot 4 = 8$ phần tử như vậy.

@@ -20,6 +20,9 @@ The map is onto, since each pair $(a, b)$ is $\rho(x)$ for a solution $x$ of the
 For the units, let $x y \equiv 1 \pmod{mn}$. Then $\rho(x) \rho(y) = \rho(1) = (1, 1)$, so both entries of $\rho(x)$ are units. Conversely, let $\rho(x) = (a, b)$ with units $a$ and $b$. Take $y$ with $\rho(y) = (a^{-1}, b^{-1})$, which exists since $\rho$ is onto. Then $\rho(xy) = (1, 1) = \rho(1)$, and $xy = 1$ because $\rho$ is one to one.
 :::
 
+::: lean thm:zn-crt-map
+:::
+
 @fig:zn-crt-units draws the map for $15 = 3 \cdot 5$. The classes modulo 15 sit in a 3 by 5 grid, the row given by the class modulo 3 and the column by the class modulo 5. The units fill the rows of the units modulo 3 and the columns of the units modulo 5, so there are $2 \cdot 4 = 8$ of them.
 
 ::: figure fig:zn-crt-units {fig=t1-zn-crt-units width=0.55}

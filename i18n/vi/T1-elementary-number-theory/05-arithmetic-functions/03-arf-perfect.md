@@ -1,7 +1,7 @@
 ---
 title: Số hoàn hảo
 source: content/T1-elementary-number-theory/05-arithmetic-functions/03-arf-perfect.md
-source_hash: "2974ea48"
+source_hash: "e1f89b7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Người Hy Lạp gọi một số là hoàn hảo nếu nó bằng tổng các 
 
 ::: definition def:arf-perfect (Số hoàn hảo)
 Một số nguyên dương $n$ là hoàn hảo nếu $\sigma(n) = 2n$. Nó là dồi dào nếu $\sigma(n) > 2n$, và khuyết nếu $\sigma(n) < 2n$.
+:::
+
+::: lean def:arf-perfect
 :::
 
 Một số $n$ như vậy là một **số hoàn hảo**. Mọi số nguyên tố đều khuyết, vì $\sigma(p) = p + 1$, và mọi lũy thừa của một số nguyên tố cũng vậy. @fig:arf-sigma-ratio cho thấy tỉ số $\sigma(n)/n$ với $n \leq 200$. Chỉ có 6 và 28 nằm trên đường của các số hoàn hảo. Phần lớn các số nằm dưới đường đó, và trong khoảng này, các số dồi dào nằm phía trên đều chẵn.
@@ -48,6 +51,9 @@ Nếu $2^k - 1$ là số nguyên tố, thì $k$ là số nguyên tố.
 
 ::: proof
 Cho $k = ab$ với $1 < a < k$. Vì $x - 1$ chia hết $x^b - 1$, số $2^a - 1$ chia hết $(2^a)^b - 1 = 2^k - 1$. Hơn nữa, $1 < 2^a - 1 < 2^k - 1$, nên $2^k - 1$ là hợp số.
+:::
+
+::: lean prop:arf-mersenne-prime-exponent
 :::
 
 Chiều ngược lại sai: $2^{11} - 1 = 2047 = 23 \cdot 89$. Vậy các số hoàn hảo chẵn tương ứng một đối một với các số nguyên tố Mersenne. @fig:arf-perfect-history liệt kê tám số đầu tiên.

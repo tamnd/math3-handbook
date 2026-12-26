@@ -8,6 +8,9 @@ Euler's theorem gives one exponent that sends every unit to 1. For a single unit
 Let $n \geq 2$ and $\gcd(a, n) = 1$. The **multiplicative order** of $a$ modulo $n$ is the least integer $k \geq 1$ with $a^k \equiv 1 \pmod n$. We write it $\operatorname{ord}_n(a)$, and we often say the order of $a$.
 :::
 
+::: lean def:ord-order
+:::
+
 The order exists, since $a^{\varphi(n)} \equiv 1$ by @prop:euler-theorem, so some exponent $k \geq 1$ works. Only units have an order: if $a^k \equiv 1$ with $k \geq 1$, then $a \cdot a^{k-1} \equiv 1$, so $a$ is a unit. The orders modulo 11 are
 
 $$
@@ -22,6 +25,9 @@ Let $\gcd(a, n) = 1$ and $d = \operatorname{ord}_n(a)$. Then $a^m \equiv 1 \pmod
 
 ::: proof
 Divide $m$ by $d$: $m = qd + r$ with $0 \leq r < d$. Then $a^m = (a^d)^q a^r \equiv a^r$. If $a^m \equiv 1$, then $a^r \equiv 1$, and $r = 0$, since $d$ is the least positive exponent that gives 1. So $d \mid m$. Conversely, if $m = qd$, then $a^m = (a^d)^q \equiv 1$. For the second claim, let $i \geq j$ and multiply $a^i \equiv a^j$ by the inverse of $a^j$: it holds exactly when $a^{i-j} \equiv 1$, that is, when $d \mid i - j$. Euler's theorem and the first claim give $d \mid \varphi(n)$.
+:::
+
+::: lean prop:ord-divides
 :::
 
 So the powers $1, a, a^2, \dots, a^{d-1}$ are $d$ different units, and after them the list repeats with period $d$. On a clock of the units, the powers of $a$ form a closed cycle of length $d$, as in @fig:ord-opening. The proposition also makes large powers easy. Modulo 11, $3^{1000} \equiv 1$, since $5 \mid 1000$.
@@ -44,6 +50,9 @@ In particular $a^k$ has order $d$ exactly when $\gcd(k, d) = 1$.
 
 ::: proof
 Let $g = \gcd(k, d)$. By @prop:ord-divides, $(a^k)^m \equiv 1$ exactly when $d \mid km$. Divide by $g$: this holds exactly when $d/g$ divides $(k/g) m$. Since $\gcd(d/g, k/g) = 1$, it holds exactly when $d/g \mid m$, by Euclid's lemma. So the least such $m \geq 1$ is $d/g$.
+:::
+
+::: lean prop:ord-order-of-power
 :::
 
 Modulo 11, 2 has order 10. So $4 = 2^2$ has order $10/2 = 5$, $10 \equiv 2^5$ has order $10/5 = 2$, and $8 = 2^3$ has order 10, as the table shows. Among the powers $a, a^2, \dots, a^d$, exactly $\varphi(d)$ have the full order $d$, one for each $k \leq d$ coprime to $d$.

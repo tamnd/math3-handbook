@@ -15,6 +15,9 @@ A group $G$ is the **internal direct product** of two subgroups $H$ and $K$ when
 3. $HK = G$, that is, every element of $G$ is a product $hk$ with $h \in H$ and $k \in K$.
 :::
 
+::: lean def:sdp-internal-direct
+:::
+
 The direct product $G \times H$ of @def:sdp-direct-product is the internal direct product of its subgroups $G \times \{e\}$ and $\{e\} \times H$. Both are normal, as we saw in @sec:sdp-external, they meet only in $(e, e)$, and $(g, e)(e, h) = (g, h)$. The theorem below gives the converse.
 
 ::: lemma lem:sdp-commute (Normal subgroups that meet only in the identity)
@@ -23,6 +26,9 @@ Let $H$ and $K$ be normal subgroups of $G$ with $H \cap K = \{e\}$. Then $hk = k
 
 ::: proof
 Consider the commutator $c = h k h^{-1} k^{-1}$. Group it as $c = (h k h^{-1}) k^{-1}$. Since $K$ is normal, $h k h^{-1} \in K$, so $c \in K$. Group it as $c = h (k h^{-1} k^{-1})$. Since $H$ is normal, $k h^{-1} k^{-1} \in H$, so $c \in H$. Hence $c \in H \cap K = \{e\}$, and $hk = kh$.
+:::
+
+::: lean lem:sdp-commute
 :::
 
 ::: theorem thm:sdp-internal-direct (Internal and external direct products)
@@ -35,6 +41,9 @@ is an isomorphism. Every element of $G$ is a product $hk$ with $h \in H$ and $k 
 The map $f$ is a homomorphism. By @lem:sdp-commute we may move $k_1$ past $h_2$:
 $$ f(h_1, k_1) f(h_2, k_2) = h_1 k_1 h_2 k_2 = h_1 h_2 k_1 k_2 = f(h_1 h_2, k_1 k_2) . $$
 The map is onto, since $HK = G$. Its kernel is the set of the pairs with $hk = e$, that is, $h = k^{-1}$. Such an element lies in $H \cap K = \{e\}$, so $h = k = e$, and $f$ is injective. A bijective homomorphism is an isomorphism. The uniqueness of the factors is the injectivity of $f$.
+:::
+
+::: lean thm:sdp-internal-direct
 :::
 
 For finite groups we can replace the third condition by a count. If $H$ and $K$ are normal with $H \cap K = \{e\}$, then $|HK| = |H| \cdot |K|$ by the product formula (@prop:cos-product-formula). So $HK = G$ exactly when $|H| \cdot |K| = |G|$.

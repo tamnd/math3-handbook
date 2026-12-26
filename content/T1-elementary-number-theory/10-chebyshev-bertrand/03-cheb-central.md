@@ -15,6 +15,9 @@ $$
 By the binomial theorem (@thm:binomial-theorem), the $2n + 1$ numbers $\binom{2n}{k}$ add up to $(1 + 1)^{2n} = 4^n$. All of them are positive, so $\binom{2n}{n} < 4^n$. For the lower bound, merge the two end terms $\binom{2n}{0} + \binom{2n}{2n} = 2$ into one term. This leaves $2n$ terms with sum $4^n$, and the largest of them is at least their average $4^n/(2n)$. The largest term is $\binom{2n}{n}$, since $\binom{2n}{k + 1}/\binom{2n}{k} = (2n - k)/(k + 1) \geq 1$ for $k < n$. It is also at least 2.
 :::
 
+::: lean prop:cheb-central-bounds
+:::
+
 So $\log \binom{2n}{n}$ lies between $n \log 4 - \log 2n$ and $n \log 4$. For $n = 30$ the bounds are $1.9 \cdot 10^{16}$ and $1.2 \cdot 10^{18}$, and $\binom{60}{30} = 118264581564861424$ lies between them.
 
 ## Its prime factors
@@ -42,6 +45,9 @@ Let $n \geq 1$, let $p$ be a prime and let $N = \binom{2n}{n}$.
 (3) Here $p^2 > 2n$, $\lfloor 2n/p \rfloor = 1$ and $\lfloor n/p \rfloor = 0$, so the sum is $1$.
 
 (4) Here $1 \leq n/p < 3/2$, so $\lfloor n/p \rfloor = 1$ and $\lfloor 2n/p \rfloor = 2$, and the term for $k = 1$ is 0. Also $p > 2n/3 \geq 2$, so $p \geq 3$ and $p^2 \geq 3p > 2n$. So the other terms are 0 too.
+:::
+
+::: lean prop:cheb-central-primes
 :::
 
 @fig:cheb-central shows these facts for $n = 30$. The primes 31 to 59 appear once each. The primes 23 and 29 lie in $(20, 30]$ and do not appear. The primes up to $\sqrt{60} < 8$ can appear with higher powers, but $2^4 = 16$, the largest of these, is still below 60.

@@ -1,7 +1,7 @@
 ---
 title: Các cận Chebyshev
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/04-cheb-bounds.md
-source_hash: "ee3d4990"
+source_hash: "00456c7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$
 M = \binom{2m + 1}{m} = \frac{(2m + 1)!}{m!\,(m + 1)!} .
 $$
 Hai số hạng bằng nhau $\binom{2m + 1}{m}$ và $\binom{2m + 1}{m + 1}$ của hàng $2m + 1$ có tổng nhiều nhất là $2^{2m + 1}$, nên $M \leq 4^m$. Theo giả thiết quy nạp, $(m + 1)\# < 4^{m + 1}$. Vậy $n\# \leq (m + 1)\#\, M < 4^{m + 1} 4^m = 4^n$. Với $x$ thực, áp dụng điều này cho $n = \lfloor x \rfloor$.
+:::
+
+::: lean prop:cheb-primorial
 :::
 
 @fig:cheb-primorial so sánh $\theta(n)$ với cận này. Cận lệch đi một thừa số khoảng $\log 4 = 1.386$. Giá trị lớn nhất của $\theta(n)/n$ với $n \leq 1000$ là $0.970$, tại $n = 887$.

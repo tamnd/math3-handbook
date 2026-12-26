@@ -12,6 +12,9 @@ A [graph]{.idx} is a finite set of points, the [vertices]{.idx}, with some pairs
 Let a graph have the vertices $1, \dots, n$. Its **adjacency matrix** is the $n \times n$ matrix $A$ with $a_{ij} = 1$ if the vertices $i$ and $j$ are joined by an edge, and $a_{ij} = 0$ if not.
 :::
 
+::: lean def:adjacency-matrix
+:::
+
 An edge joins $i$ to $j$ and also $j$ to $i$, so $A$ is symmetric. No vertex is joined to itself, so the diagonal of $A$ is zero. Row $i$ of $A$ has a 1 for each neighbour of $i$, and the sum of row $i$ is the number of edges at $i$, the [degree]{.idx} of $i$.
 
 A [walk]{.idx} of length $k$ from $i$ to $j$ is a list of vertices $i = v_0, v_1, \dots, v_k = j$ in which each two neighbours $v_{t-1}$ and $v_t$ are joined by an edge. A walk may come back to a vertex and may use an edge more than once. For example, $1, 2, 1, 3$ is a walk of length 3 when the edges $1$-$2$ and $1$-$3$ exist.

@@ -1,7 +1,7 @@
 ---
 title: Mọi nghiệm
 source: content/T1-elementary-number-theory/08-pell/04-pell-all.md
-source_hash: "bd43da7b"
+source_hash: "bab1cd17"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các nghiệm dương được sắp theo độ lớn, nên có một nghiệm n
 
 ::: definition def:pell-fundamental (Nghiệm cơ bản)
 **Nghiệm cơ bản** của $x^2 - d y^2 = 1$ là nghiệm dương $(x_1, y_1)$ của nó có $y_1$ nhỏ nhất. Ta cũng gọi số $\varepsilon = x_1 + y_1 \sqrt d$ là nghiệm cơ bản.
+:::
+
+::: lean def:pell-fundamental
 :::
 
 Theo @lem:pell-sizes, $\varepsilon$ là số nhỏ nhất lớn hơn 1 trong $\mathbb{Z}[\sqrt d]$ có chuẩn 1. Theo @thm:pell-from-cf, $(x_1, y_1) = (p_{k-1}, q_{k-1})$ nếu độ dài chu kỳ $k$ chẵn, và $(p_{2k-1}, q_{2k-1})$ nếu $k$ lẻ. Bảng liệt kê một vài nghiệm.
@@ -37,6 +40,9 @@ Mỗi $\pm\varepsilon^n$ có chuẩn $(\pm 1)^2 N(\varepsilon)^n = 1$ theo @prop
 Các số $\pm\varepsilon^n$ đều khác nhau, vì các số dương trong chúng tăng ngặt theo $n$. Theo @lem:pell-sizes, các nghiệm dương là các nghiệm lớn hơn 1, tức là $\varepsilon^n$ với $n \geq 1$.
 :::
 
+::: lean thm:pell-all-solutions
+:::
+
 Vậy nhóm các nghiệm là $\{\pm 1\} \times \{\varepsilon^n\}$, tích của một nhóm cấp 2 và một nhóm cyclic vô hạn. Với $d = 2$, mọi nghiệm đều là $\pm(3 + 2\sqrt 2)^n$, và @fig:pell-composition cho thấy quỹ đạo của 1.
 
 ## Hệ thức truy hồi
@@ -53,6 +59,9 @@ và cả hai dãy đều thỏa mãn $u_{n+1} = 2x_1 u_n - u_{n-1}$.
 
 ::: proof
 Cặp thứ nhất là $\varepsilon^{n+1} = \varepsilon \cdot \varepsilon^n$ sau khi nhân khai triển. Với khẳng định thứ hai, $\varepsilon + \varepsilon' = 2x_1$ và $\varepsilon \varepsilon' = 1$, nên $\varepsilon^2 = 2x_1 \varepsilon - 1$. Nhân với $\varepsilon^{n-1}$ cho $\varepsilon^{n+1} = 2x_1 \varepsilon^n - \varepsilon^{n-1}$, và so sánh phần chứa và phần không chứa $\sqrt d$ cho hệ thức truy hồi của $x_n$ và của $y_n$.
+:::
+
+::: lean prop:pell-recurrence
 :::
 
 Với $d = 2$, hệ thức truy hồi là $u_{n+1} = 6u_n - u_{n-1}$. Nó cho $x_n = 1, 3, 17, 99, 577, \dots$ và $y_n = 0, 2, 12, 70, 408, \dots$. Các số hạng tăng như $\varepsilon^n$, nên các nghiệm thưa: có khoảng $\log N/\log \varepsilon$ nghiệm nhỏ hơn $N$.

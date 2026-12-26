@@ -19,6 +19,9 @@ $$
 Expand the right side. The squares give the 16 products $a^2 w^2, a^2 x^2, \dots, d^2 z^2$ of the left side. Each of the 24 cross terms, such as $2 aw \cdot bx$ in the first square, appears once more with the opposite sign, here as $-2 ax \cdot bw$ in the second. So the cross terms cancel.
 :::
 
+::: lean prop:sqs-euler-identity
+:::
+
 So a product of sums of four squares is one. Since $1 = 1^2 + 0^2 + 0^2 + 0^2$ and $2 = 1^2 + 1^2 + 0^2 + 0^2$, it is enough to treat the odd primes.
 
 ## Lagrange's theorem
@@ -45,6 +48,9 @@ a sum of four squares of integers, which contradicts the choice of $m$.
 If $m$ is odd, then $m \geq 3$. Choose $w \equiv a$, $x \equiv b$, $y \equiv c$, $z \equiv d \pmod m$ with $|w|, |x|, |y|, |z| < m/2$. Then $w^2 + x^2 + y^2 + z^2 \equiv mp \equiv 0 \pmod m$, so it equals $m r$ with $0 \leq r < m$. If $r = 0$, then $w = x = y = z = 0$, so $m$ divides $a, b, c, d$, and $m^2 \mid mp$. Then $m \mid p$, which is impossible for $1 < m < p$. So $0 < r < m$. By Euler's identity, $(mp)(mr) = m^2 r p$ is a sum of the four squares on its right side. Each of the four terms there is divisible by $m$: the first is $\equiv a^2 + b^2 + c^2 + d^2 \equiv 0$, and the second is $\equiv ab - ba + cd - dc = 0$, and so on. Dividing each term by $m$ writes $rp$ as a sum of four squares, with $0 < r < m$. This contradicts the choice of $m$.
 
 So $m = 1$, and $p$ is a sum of four squares. Every $n \geq 2$ is a product of primes, so it is a sum of four squares by Euler's identity, and $0$ and $1$ are clear.
+:::
+
+::: lean thm:sqs-four-squares
 :::
 
 This is the **four-square theorem**. The proof is a descent: from a representation of $mp$ it builds one of $rp$ with $r < m$. Chapter 9 uses descent to show that some equations have no solutions.

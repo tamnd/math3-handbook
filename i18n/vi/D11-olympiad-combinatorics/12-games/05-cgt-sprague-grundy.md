@@ -1,7 +1,7 @@
 ---
 title: Định lý Sprague-Grundy
 source: content/D11-olympiad-combinatorics/12-games/05-cgt-sprague-grundy.md
-source_hash: "f98c1f5b"
+source_hash: "98565498"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,11 +24,17 @@ Kết quả của $x$ và $y$ không quyết định kết quả của $(x, y)$.
 **mex** của một tập hữu hạn $S$ các số tự nhiên là số tự nhiên nhỏ nhất không thuộc $S$. Ta viết nó là $\operatorname{mex} S$.
 :::
 
+::: lean def:cgt-mex
+:::
+
 Tên gọi này là viết tắt của “minimum excluded”, tức là số nhỏ nhất bị loại trừ. Ví dụ, $\operatorname{mex} \{0, 1, 3\} = 2$, $\operatorname{mex} \{1, 2\} = 0$, và $\operatorname{mex} \emptyset = 0$. Mex tồn tại theo [[well-ordering-principle|nguyên lý sắp thứ tự tốt]], vì các số tự nhiên không thuộc $S$ tạo thành một tập khác rỗng.
 
 ::: definition def:cgt-grundy (Giá trị Grundy)
 Cho $x$ là một thế của một trò chơi vô tư hữu hạn. **Giá trị Grundy** của $x$ là
 $$ \mathcal{G}(x) = \operatorname{mex} \{ \mathcal{G}(y) : y \text{ là một lựa chọn của } x \} . $$ {#eq:cgt-grundy}
+:::
+
+::: lean def:cgt-grundy
 :::
 
 Định nghĩa là đệ quy, và nó đúng đắn vì cùng lý do như các nhãn của @thm:cgt-zermelo: mỗi lựa chọn $y$ của $x$ có ván chơi dài nhất ngắn hơn, nên giá trị của nó được định nghĩa trước. Một thế cuối có giá trị $\operatorname{mex} \emptyset = 0$. @fig:cgt-mex cho thấy một trò chơi cho bởi đồ thị của nó, với giá trị tại mỗi đỉnh.

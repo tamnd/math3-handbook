@@ -1,7 +1,7 @@
 ---
 title: Phân số hội tụ
 source: content/T1-elementary-number-theory/07-continued-fractions/02-cfr-convergents.md
-source_hash: "93baff9f"
+source_hash: "fd574725"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cắt ngắn một khai triển cho ta một dãy các phân số tiến dần �
 
 ::: definition def:cfr-convergent (Phân số hội tụ)
 Cho $x = [a_0; a_1, a_2, \dots]$ là một khai triển hữu hạn hoặc vô hạn. Với mỗi $n$ mà $a_n$ tồn tại, số $c_n = [a_0; a_1, \dots, a_n]$ là **phân số hội tụ** thứ $n$ của $x$.
+:::
+
+::: lean def:cfr-convergent
 :::
 
 Với $67/29 = [2; 3, 4, 2]$, các phân số hội tụ là $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ và $\frac{67}{29}$. Tính từng phân số từ trong ra ngoài thì chậm. Một hệ thức truy hồi cho tất cả chúng trong một lượt.
@@ -55,6 +58,9 @@ $$
 
 ::: proof
 Với $n = -1$, $p_{-1} q_{-2} - p_{-2} q_{-1} = 1 = (-1)^{-2}$. Hệ thức truy hồi cho $p_n q_{n-1} - p_{n-1} q_n = (a_n p_{n-1} + p_{n-2}) q_{n-1} - p_{n-1}(a_n q_{n-1} + q_{n-2}) = -(p_{n-1} q_{n-2} - p_{n-2} q_{n-1})$, nên dấu đổi ở mỗi bước. Phép thế tương tự cho $p_n q_{n-2} - p_{n-2} q_n = a_n (p_{n-1} q_{n-2} - p_{n-2} q_{n-1}) = (-1)^n a_n$. Một ước chung của $p_n$ và $q_n$ chia hết $\pm 1$. Chia đẳng thức thứ nhất cho $q_n q_{n-1}$ để được khẳng định cuối.
+:::
+
+::: lean prop:cfr-determinant
 :::
 
 Với $67/29$, đẳng thức tại $n = 3$ là $67 \cdot 13 - 30 \cdot 29 = 1$. Đây là đẳng thức Bézout cho 67 và 29, đọc ra từ bảng mà không cần chạy ngược thuật toán Euclid. Vậy $x = 13$, $y = 30$ là nghiệm của $67x - 29y = 1$. Khi đó $x = 13c$, $y = 30c$ là nghiệm của $67x - 29y = c$. Nếu $(x, y)$ là một nghiệm khác, thì $67(x - 13c) = 29(y - 30c)$, nên $29 \mid x - 13c$ theo bổ đề Euclid. Vậy các nghiệm là $x = 13c + 29t$, $y = 30c + 67t$ với $t \in \mathbb{Z}$.

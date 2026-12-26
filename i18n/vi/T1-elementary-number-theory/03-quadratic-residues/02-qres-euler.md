@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu Legendre và tiêu chuẩn Euler
 source: content/T1-elementary-number-theory/03-quadratic-residues/02-qres-euler.md
-source_hash: "4965eadf"
+source_hash: "9a20bae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $p$ là một số nguyên tố lẻ và $a$ là một số nguyên. **Ký h
 $$
 \left(\frac{a}{p}\right) = \begin{cases} 1 & \text{if } a \text{ is a quadratic residue modulo } p, \\ -1 & \text{if } a \text{ is a quadratic nonresidue modulo } p, \\ 0 & \text{if } p \mid a. \end{cases}
 $$
+:::
+
+::: lean def:qres-legendre
 :::
 
 Ký hiệu này không phải là một phân số, và được đọc là “$a$ trên $p$”. Nó chỉ phụ thuộc vào $a \bmod p$. Với nó, phương trình đồng dư $x^2 \equiv a \pmod p$ có đúng $1 + \left(\frac{a}{p}\right)$ nghiệm modulo $p$, theo @prop:qres-half: hai nghiệm với một thặng dư, không nghiệm nào với một phi thặng dư, và một nghiệm, $x \equiv 0$, khi $p \mid a$.
@@ -28,6 +31,9 @@ $$
 
 ::: proof
 Nếu $p \mid a$, cả hai vế đều $\equiv 0$. Cho $p \nmid a$ và $b = a^{(p-1)/2}$. Khi đó $b^2 = a^{p-1} \equiv 1$ theo định lý Fermat nhỏ, nên $b \equiv 1$ hoặc $b \equiv -1$ theo @prop:qres-half. Nếu $a \equiv x^2$ là một thặng dư, thì $b \equiv x^{p-1} \equiv 1$. Vậy $(p - 1)/2$ thặng dư là nghiệm của $x^{(p-1)/2} - 1$. Theo @thm:zn-lagrange, đa thức này có nhiều nhất $(p - 1)/2$ nghiệm modulo $p$, nên không phi thặng dư nào là nghiệm. Do đó, với một phi thặng dư $a$, $b \not\equiv 1$, và $b \equiv -1$.
+:::
+
+::: lean thm:qres-euler-criterion
 :::
 
 Chứng minh không dùng căn nguyên thủy. Với một căn nguyên thủy $g$, tiêu chuẩn cũng rõ ràng: $g^{(p-1)/2} \equiv -1$, vì bình phương của nó là 1 và nó khác 1, nên $(g^k)^{(p-1)/2} \equiv (-1)^k$. Giá trị này là $1$ với $k$ chẵn và $-1$ với $k$ lẻ, như @prop:qres-even-index nói. @fig:qres-euler minh họa tiêu chuẩn modulo 11.
@@ -52,6 +58,9 @@ và $\left(\frac{a}{p}\right) = \left(\frac{b}{p}\right)$ khi $a \equiv b \pmod 
 
 ::: proof
 Theo tiêu chuẩn Euler, cả hai vế của công thức đều $\equiv (ab)^{(p-1)/2} = a^{(p-1)/2} b^{(p-1)/2}$ modulo $p$. Cả hai đều thuộc $0, 1, -1$, và hai số trong đó đồng dư modulo $p \geq 3$ thì bằng nhau. Khẳng định thứ hai đúng vì ký hiệu phụ thuộc vào lớp của $a$. Tổng có $(p - 1)/2$ số hạng bằng 1 và $(p - 1)/2$ số hạng bằng $-1$, theo @prop:qres-half.
+:::
+
+::: lean prop:qres-multiplicative
 :::
 
 Vậy ký hiệu của một tích là tích các ký hiệu, và chỉ cần biết $\left(\frac{q}{p}\right)$ với $q = -1$ và các số nguyên tố $q$. Chẳng hạn, $\left(\frac{12}{13}\right) = \left(\frac{4}{13}\right) \left(\frac{3}{13}\right) = \left(\frac{3}{13}\right)$, vì $\left(\frac{b^2}{p}\right) = 1$ với $p \nmid b$. Và $\left(\frac{3}{13}\right) = 1$, vì $3^6 = 729 = 56 \cdot 13 + 1$. Chương 4 tính $\left(\frac{q}{p}\right)$ với các số nguyên tố $q$ bằng luật thuận nghịch bậc hai. Theo ngôn ngữ [[unit-mod-n|phần tử khả nghịch]], mệnh đề nói rằng $a \mapsto \left(\frac{a}{p}\right)$ ánh xạ các phần tử khả nghịch modulo $p$ lên $\{1, -1\}$ và bảo toàn tích.

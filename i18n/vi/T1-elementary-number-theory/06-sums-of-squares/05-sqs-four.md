@@ -1,7 +1,7 @@
 ---
 title: Bốn bình phương
 source: content/T1-elementary-number-theory/06-sums-of-squares/05-sqs-four.md
-source_hash: "3d868fe6"
+source_hash: "133d6099"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$
 
 ::: proof
 Khai triển vế phải. Các bình phương cho 16 tích $a^2 w^2, a^2 x^2, \dots, d^2 z^2$ của vế trái. Mỗi số hạng trong 24 số hạng chéo, chẳng hạn $2 aw \cdot bx$ trong bình phương thứ nhất, xuất hiện thêm một lần nữa với dấu ngược lại, ở đây là $-2 ax \cdot bw$ trong bình phương thứ hai. Vậy các số hạng chéo triệt tiêu nhau.
+:::
+
+::: lean prop:sqs-euler-identity
 :::
 
 Vậy tích của các tổng bốn bình phương là một tổng bốn bình phương. Vì $1 = 1^2 + 0^2 + 0^2 + 0^2$ và $2 = 1^2 + 1^2 + 0^2 + 0^2$, ta chỉ cần xét các số nguyên tố lẻ.
@@ -49,6 +52,9 @@ là một tổng của bốn bình phương của các số nguyên, mâu thuẫ
 Nếu $m$ lẻ, thì $m \geq 3$. Chọn $w \equiv a$, $x \equiv b$, $y \equiv c$, $z \equiv d \pmod m$ với $|w|, |x|, |y|, |z| < m/2$. Khi đó $w^2 + x^2 + y^2 + z^2 \equiv mp \equiv 0 \pmod m$, nên nó bằng $m r$ với $0 \leq r < m$. Nếu $r = 0$, thì $w = x = y = z = 0$, nên $m$ chia hết $a, b, c, d$, và $m^2 \mid mp$. Khi đó $m \mid p$, điều không thể xảy ra với $1 < m < p$. Vậy $0 < r < m$. Theo đẳng thức Euler, $(mp)(mr) = m^2 r p$ là tổng của bốn bình phương ở vế phải. Mỗi số hạng trong bốn số hạng đó chia hết cho $m$: số hạng thứ nhất $\equiv a^2 + b^2 + c^2 + d^2 \equiv 0$, số hạng thứ hai $\equiv ab - ba + cd - dc = 0$, và cứ thế. Chia mỗi số hạng cho $m$ thì viết được $rp$ dưới dạng tổng của bốn bình phương, với $0 < r < m$. Điều này mâu thuẫn với cách chọn $m$.
 
 Vậy $m = 1$, và $p$ là tổng của bốn bình phương. Mọi $n \geq 2$ là tích của các số nguyên tố, nên nó là tổng của bốn bình phương theo đẳng thức Euler, còn với $0$ và $1$ thì điều này hiển nhiên.
+:::
+
+::: lean thm:sqs-four-squares
 :::
 
 Đây là **định lý bốn bình phương**. Chứng minh là một phép xuống thang: từ một biểu diễn của $mp$, nó dựng một biểu diễn của $rp$ với $r < m$. Chương 9 dùng phương pháp xuống thang để chứng minh một số phương trình không có nghiệm.

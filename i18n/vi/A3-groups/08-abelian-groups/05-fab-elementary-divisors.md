@@ -1,7 +1,7 @@
 ---
 title: Các ước sơ cấp
 source: content/A3-groups/08-abelian-groups/05-fab-elementary-divisors.md
-source_hash: "84907000"
+source_hash: "c382eb51"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ trong đó các số nguyên tố $p_i$ không nhất thiết phân biệt. Danh
 
 ::: proof
 Tách mỗi thừa số $\mathbb{Z}/d_j$ của @thm:fab-structure như trên. Tính duy nhất là @thm:fab-uniqueness ở dưới.
+:::
+
+::: lean cor:fab-elementary
 :::
 
 ::: definition def:fab-elementary-divisors (Các ước sơ cấp)

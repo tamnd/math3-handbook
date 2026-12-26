@@ -14,6 +14,9 @@ $$ [a, \infty) = \{ x : x \ge a \}, \quad (a, \infty) = \{ x : x > a \}, \quad (
 and $(-\infty, \infty) = \mathbb{R}$.
 :::
 
+::: lean def:reals-interval
+:::
+
 The symbol $\infty$ is not a real number. In $[a, \infty)$ it only says that the set has no right end. A square bracket says that the end belongs to the set, and a round bracket says that it does not. By @eq:reals-abs-interval, the open interval $(c - r, c + r)$ is the set of $x$ with $\lvert x - c \rvert < r$, and the closed interval $[c - r, c + r]$ is the set with $\lvert x - c \rvert \le r$.
 
 The supremum of $[a, b)$ is $b$, and $b$ is not in the set; the supremum of $[a, b]$ is $b$, and it is the maximum. The interval $(a, a) = \varnothing$ is empty, and $[a, a] = \{a\}$ is one point.

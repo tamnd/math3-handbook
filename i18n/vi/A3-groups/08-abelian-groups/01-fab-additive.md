@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel viết theo lối cộng
 source: content/A3-groups/08-abelian-groups/01-fab-additive.md
-source_hash: "f1baca9c"
+source_hash: "3acb305c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tập ở vế phải chứa mỗi $g_i$, và nó đóng với phép cộng và 
 
 ::: definition def:fab-finitely-generated (Nhóm abel hữu hạn sinh)
 Một nhóm abel $G$ là **hữu hạn sinh** khi có hữu hạn phần tử $g_1, \dots, g_n$ của $G$ với $G = \langle g_1, \dots, g_n \rangle$. Khi đó các phần tử $g_i$ là các *phần tử sinh* của $G$.
+:::
+
+::: lean def:fab-finitely-generated
 :::
 
 ::: example ex:fab-fg (Nhóm hữu hạn sinh)
@@ -42,6 +45,9 @@ Một nhóm abel $G$ được sinh bởi $n$ phần tử khi và chỉ khi $G \c
 Nếu $G$ được sinh bởi $g_1, \dots, g_n$, ánh xạ $\varphi$ ở trên cho $\mathbb{Z}^n / K \cong G$. Ngược lại, $\mathbb{Z}^n / K$ được sinh bởi $n$ lớp kề $e_i + K$, và một đẳng cấu biến phần tử sinh thành phần tử sinh.
 :::
 
+::: lean prop:fab-quotient-of-zn
+:::
+
 Vậy việc nghiên cứu các nhóm abel hữu hạn sinh là việc nghiên cứu các nhóm con $K$ của $\mathbb{Z}^n$. Chẳng hạn, $\mathbb{Z}/2 \times \mathbb{Z}/3$ với các phần tử sinh $(1, 0)$ và $(0, 1)$ có các quan hệ $(2, 0)$ và $(0, 3)$ cùng mọi tổ hợp của chúng, nên $K = 2\mathbb{Z} \times 3\mathbb{Z}$.
 
 Ta vẽ $\mathbb{Z}^n$ như tập các điểm có tọa độ nguyên trong $\mathbb{R}^n$. Một nhóm con của $\mathbb{Z}^2$ được căng bởi hai vectơ không song song là một lưới điểm nằm trong lưới $\mathbb{Z}^2$; ta gọi nó là một *dàn con*. Trong @fig:fab-opening của phần mở đầu, dàn con $L$ được căng bởi $(3, 1)$ và $(1, 2)$. Ánh xạ $(x, y) \mapsto x + 2y \bmod 5$ là một đồng cấu từ $\mathbb{Z}^2$ lên $\mathbb{Z}/5$ biến cả hai vectơ thành $0$, và hạt nhân của nó là $L$, như @sec:fab-structure chứng tỏ. Vậy $\mathbb{Z}^2 / L \cong \mathbb{Z}/5$. Các nhãn trong hình là các lớp kề của $L$.
@@ -54,6 +60,9 @@ Trong $\mathbb{Z} \times \mathbb{Z}/4$, phần tử $(0, 1)$ có cấp 4, còn $
 Một phần tử của nhóm abel $G$ là một *phần tử xoắn* khi nó có cấp hữu hạn. **Nhóm con xoắn** của $G$ là tập
 $$ T(G) = \{ g \in G : ng = 0 \text{ for some integer } n \geq 1 \} $$
 các phần tử xoắn. Nhóm $G$ là *không xoắn* khi $T(G) = \{0\}$.
+:::
+
+::: lean def:fab-torsion
 :::
 
 Tập $T(G)$ là một nhóm con. Nó chứa $0$. Nếu $mg = 0$ và $nh = 0$ với $m, n \geq 1$, thì
@@ -73,6 +82,9 @@ Với mọi nhóm abel $G$, nhóm thương $G / T(G)$ là không xoắn.
 
 ::: proof
 Cho $g + T(G)$ có cấp hữu hạn $n$ trong $G / T(G)$. Khi đó $ng \in T(G)$, nên $m(ng) = 0$ với một $m \geq 1$ nào đó. Vậy $(mn) g = 0$, và $g \in T(G)$. Do đó $g + T(G)$ là phần tử đơn vị của nhóm thương.
+:::
+
+::: lean prop:fab-torsion-quotient
 :::
 
 Định lý cấu trúc ở @sec:fab-structure chứng tỏ rằng một nhóm abel hữu hạn sinh là tích của nhóm con xoắn của nó, một nhóm hữu hạn, và một nhóm $\mathbb{Z}^s$. Nhóm con xoắn là phần ta có thể đếm, và $\mathbb{Z}^s$ là phần ta có thể vẽ.

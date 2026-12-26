@@ -1,7 +1,7 @@
 ---
 title: Các loại điểm gián đoạn
 source: content/N1-calculus/05-continuity/05-cont-discontinuities.md
-source_hash: "7a9eb159"
+source_hash: "a46a7720"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một bãi đỗ xe thu 2 euro cho mỗi giờ đã bắt đầu. Đỗ $t$ gi�
 Cho $f$ xác định trên một khoảng quanh $a$. Nếu cả hai giới hạn một phía $f(a^-) = \lim_{x \to a^-} f(x)$ và $f(a^+) = \lim_{x \to a^+} f(x)$ tồn tại và khác nhau thì $f$ có một **gián đoạn bước nhảy** tại $a$, và số $f(a^+) - f(a^-)$ là bước nhảy của $f$ tại $a$.
 :::
 
+::: lean def:jump-discontinuity
+:::
+
 ::: definition def:cont-removable (Gián đoạn bỏ được)
 Nếu $\lim_{x \to a} f(x) = L$ tồn tại nhưng $f(a) \ne L$ thì $f$ có một **gián đoạn bỏ được** tại $a$.
+:::
+
+::: lean def:cont-removable
 :::
 
 Cái tên nói lên điều ta làm được: đổi giá trị duy nhất $f(a)$ thành $L$, và hàm mới liên tục tại $a$. Tương tự, một hàm không xác định tại $a$ nhưng có giới hạn tại đó có thể được mở rộng thành một hàm liên tục tại $a$. Hàm $(x^2 - 1)/(x - 1)$ trở thành $x + 1$, với giá trị 2 tại 1. Không thể bỏ một bước nhảy theo cách này: không có giá trị nào tại $a$ gần cả $f(a^-)$ lẫn $f(a^+)$.
@@ -52,6 +58,9 @@ Một hàm đơn điệu trên một khoảng mở $I$ có nhiều nhất đếm
 Cho $f$ tăng; với $f$ giảm, dùng $-f$. Theo @prop:cont-monotone-one-sided, mỗi điểm gián đoạn $a$ là một bước nhảy, nên khoảng mở $J_a = (f(a^-), f(a^+))$ khác rỗng. Theo @thm:reals-rationals-dense, ta chọn được một số hữu tỉ $r(a)$ trong $J_a$. Với hai điểm gián đoạn $a < b$, lấy một điểm $c$ với $a < c < b$; khi đó
 $$ f(a^+) \le f(c) \le f(b^-) , $$
 nên mọi điểm của $J_a$ đều nhỏ hơn mọi điểm của $J_b$. Các khoảng này rời nhau, và do đó $r(a) \ne r(b)$. Ánh xạ $a \mapsto r(a)$ là một đơn ánh từ tập các điểm gián đoạn vào $\mathbb{Q}$. Tập các số hữu tỉ đếm được (Chương 10 của F1), và do đó tập các điểm gián đoạn đếm được.
+:::
+
+::: lean prop:monotone-discontinuities-countable
 :::
 
 Chứng minh không liệt kê các điểm gián đoạn, mà chỉ cho một đơn ánh vào $\mathbb{Q}$. @exr:cont-monotone-jumps cho một chứng minh thứ hai bằng cách đếm các bước nhảy lớn.

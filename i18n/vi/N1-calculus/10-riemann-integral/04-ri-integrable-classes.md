@@ -1,7 +1,7 @@
 ---
 title: Hàm đơn điệu và hàm liên tục thì khả tích
 source: content/N1-calculus/10-riemann-integral/04-ri-integrable-classes.md
-source_hash: "ad76db4f"
+source_hash: "017f6b14"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ |f(x) - f(y)| < \frac{\varepsilon}{b - a} \qquad\text{với mọi } x, y \in 
 Chọn $n$ sao cho $h = (b - a)/n < \delta$. Trên đoạn con $[x_{k-1}, x_k]$, hàm liên tục, nên theo @thm:extreme-value nó đạt cận trên đúng và cận dưới đúng: $M_k = f(s_k)$ và $m_k = f(t_k)$ với các điểm $s_k, t_k$ nào đó của đoạn con. Khi đó $|s_k - t_k| \le h < \delta$, nên $M_k - m_k < \varepsilon/(b - a)$. Do đó
 $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} (M_k - m_k) \, h < \frac{\varepsilon}{b - a} \sum_{k=1}^{n} h = \varepsilon , $$
 và @thm:riemann-criterion cho kết quả.
+:::
+
+::: lean thm:continuous-integrable
 :::
 
 @fig:ri-continuous-integrable minh họa chứng minh. Mỗi hộp trên một đoạn con chứa phần đồ thị trên đoạn con đó, và chiều cao $M_k - m_k$ của hộp nhỏ hơn cận đã cho. Các hộp có tổng độ rộng $b - a$, nên tổng diện tích của chúng nhỏ hơn cận đó nhân với $b - a$.

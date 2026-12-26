@@ -1,7 +1,7 @@
 ---
 title: Lớp kề
 source: content/A3-groups/02-subgroups-cosets/04-cos-cosets.md
-source_hash: "64c9c8aa"
+source_hash: "055f45e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các lớp kề trái của $\langle s \rangle$ và của $\langle r^2 \rangle$ 
 
 ::: definition def:cos-left-coset (Lớp kề)
 Cho $H$ là một nhóm con của một nhóm $G$ và $g$ là một phần tử của $G$. **Lớp kề trái** của $H$ theo $g$ là tập $gH = \{gh : h \in H\}$, và **lớp kề phải** là $Hg = \{hg : h \in H\}$. Trong một nhóm viết với $+$, các lớp kề là $a + H = \{a + h : h \in H\}$.
+:::
+
+::: lean def:cos-left-coset
 :::
 
 Trong một nhóm abel $gH = Hg$, và ta chỉ nói lớp kề. Lớp kề $eH$ chính là $H$. Trong đồ thị Cayley, $gH$ là tập các điểm cuối của các đường đi từ $g$ chỉ dùng các mũi tên mang nhãn là phần tử của $H$. Vậy các lớp kề trái của $\langle s \rangle$ trong $D_4$ là các cặp $\{r^k, r^k s\}$ được nối bởi các đoạn thẳng cho $s$.
@@ -43,12 +46,18 @@ Quan hệ này có tính phản xạ, vì $a^{-1}a = e \in H$. Nó có tính đ�
 Các lớp của một quan hệ tương đương tạo thành một phân hoạch của tập (@thm:equivalence-partition), nên mỗi phần tử nằm trong đúng một lớp, và hai lớp hoặc bằng nhau hoặc rời nhau (@prop:class-equal-or-disjoint). Hai lớp bằng nhau khi và chỉ khi các phần tử của chúng có quan hệ với nhau, đó là khẳng định thứ ba.
 :::
 
+::: lean prop:cos-cosets-partition
+:::
+
 ::: proposition prop:cos-coset-size (Mọi lớp kề có cùng kích thước với nhóm con)
 Với mỗi $g$ thuộc $G$, ánh xạ $h \mapsto gh$ là một song ánh từ $H$ tới $gH$. Vậy mỗi lớp kề trái của một nhóm con hữu hạn $H$ có $|H|$ phần tử.
 :::
 
 ::: proof
 Ánh xạ là toàn ánh lên $gH$ theo định nghĩa của $gH$. Nó là đơn ánh nhờ luật giản ước: $gh = gh'$ cho $h = h'$.
+:::
+
+::: lean prop:cos-coset-size
 :::
 
 Các chứng minh tương tự đúng với lớp kề phải, với quan hệ $ab^{-1} \in H$. Để liệt kê các lớp kề trái của $H$, lấy một phần tử $g_1$ và viết ra $g_1 H$, rồi lấy một phần tử $g_2$ chưa được liệt kê và viết ra $g_2 H$, và cứ thế. Các phần tử $g_1, g_2, \dots$ là các [đại diện lớp kề]{.idx}, mỗi lớp kề một đại diện.
@@ -68,6 +77,9 @@ Hai phân hoạch vẫn có cùng số phần, ở đây là ba. Ánh xạ ngh�
 
 ::: definition def:cos-index (Chỉ số)
 **Chỉ số** của một nhóm con $H$ trong $G$, ký hiệu $[G : H]$, là số các lớp kề trái của $H$ trong $G$. Nó có thể vô hạn.
+:::
+
+::: lean def:cos-index
 :::
 
 Theo lập luận trên, $[G : H]$ cũng là số các lớp kề phải. Chẳng hạn $[\mathbb{Z} : 4\mathbb{Z}] = 4$, $[D_n : \langle r \rangle] = 2$, $[S_3 : \langle (1\ 2) \rangle] = 3$ và $[G : \{e\}] = |G|$. Một đường thẳng $L$ qua gốc tọa độ có chỉ số vô hạn trong $\mathbb{R}^2$, và $\mathbb{Z}$ trong $\mathbb{R}$ cũng vậy.

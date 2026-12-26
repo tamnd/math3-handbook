@@ -62,6 +62,9 @@ No zero divisors: by part 1 of @prop:int-from-pairs, each integer is $[(m, 0)]$ 
 The image of a product: $[(m, 0)] \cdot [(n, 0)] = [(mn + 0, m \cdot 0 + 0 \cdot n)] = [(mn, 0)]$.
 :::
 
+::: lean prop:nq-int-rules
+:::
+
 A set with an addition and a multiplication that obey parts 1 and 2 is a commutative ring. Part 3 makes $\mathbb{Z}$ an integral domain, and A1 studies such structures. From now on we identify the natural number $m$ with the integer $[(m, 0)]$, as part 5 allows. We write the integers as $\dots, -2, -1, 0, 1, 2, \dots$ and forget the pairs.
 
 ::: check chk:nq-int

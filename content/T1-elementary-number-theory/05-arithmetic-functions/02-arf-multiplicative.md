@@ -12,6 +12,9 @@ $$
 It is completely multiplicative if $f(1) = 1$ and $f(mn) = f(m) f(n)$ for all $m$ and $n$.
 :::
 
+::: lean def:arf-multiplicative
+:::
+
 Such an $f$ is a **multiplicative function**, or a **completely multiplicative function** in the second case. The condition $f(1) = 1$ only excludes the zero function: if $f(mn) = f(m) f(n)$ for coprime $m, n$ and $f(n) \neq 0$ for some $n$, then $f(n) = f(n \cdot 1) = f(n) f(1)$ forces $f(1) = 1$.
 
 Let $f$ be multiplicative and $n = p_1^{a_1} \cdots p_r^{a_r}$ with distinct primes $p_i$. The prime powers $p_i^{a_i}$ are coprime in pairs, so
@@ -56,6 +59,9 @@ F(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) = \Big( \sum_{d_1 \mid
 $$
 :::
 
+::: lean thm:arf-multiplicative-sum
+:::
+
 With $f = \mathbf{1}$ the theorem shows that $\tau$ is multiplicative, and with $f(n) = n^k$ it shows the same for $\sigma_k$. The values at prime powers are easy to find: the divisors of $p^a$ are $1, p, \dots, p^a$.
 
 ::: proposition prop:arf-tau-sigma-formulas (Formulas for tau and sigma)
@@ -67,6 +73,9 @@ $$
 
 ::: proof
 By @thm:arf-multiplicative-sum each function is multiplicative, so it is enough to take $n = p^a$. Its divisors are $p^j$ for $0 \leq j \leq a$. There are $a + 1$ of them, and the sum of their $k$-th powers is the geometric sum $1 + p^k + \dots + p^{ka} = (p^{k(a+1)} - 1)/(p^k - 1)$.
+:::
+
+::: lean prop:arf-tau-sigma-formulas
 :::
 
 @fig:arf-divisor-lattice shows why the sum factors. The divisors of $72 = 2^3 \cdot 3^2$ form a grid, a row for each power of 3. Each row is a power of 3 times the row $1, 2, 4, 8$, so the rows add up to $15$, $45$ and $135$, and $\sigma(72) = 15 \cdot (1 + 3 + 9) = 195$.

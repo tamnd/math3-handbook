@@ -8,6 +8,9 @@ In 1845 Joseph Bertrand needed, for a question about permutations, a prime $p$ w
 For every integer $n \geq 1$ there is a prime $p$ with $n < p \leq 2n$.
 :::
 
+::: lean thm:cheb-bertrand
+:::
+
 The statement is still called **Bertrand's postulate**, although it is a theorem. The proof has two parts. Small $n$ are checked with a chain of primes, and large $n$ by the central binomial coefficient.
 
 ::: proof

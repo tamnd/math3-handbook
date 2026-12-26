@@ -43,6 +43,9 @@ Existence. Choose generators and a relation matrix $A$, so that $G \cong \mathbb
 Uniqueness. In the product, the torsion subgroup is $\{0\} \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$, since an element has finite order exactly when its coordinate in $\mathbb{Z}^s$ is $0$. An isomorphism maps torsion elements to torsion elements. So $T(G)$ is determined by $G$, up to isomorphism, and so is $G / T(G) \cong \mathbb{Z}^s$. By @thm:fab-rank-invariant, $s$ is determined. The finite group $T(G) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ determines the $d_i$ by @thm:fab-uniqueness of the next section.
 :::
 
+::: lean thm:fab-structure
+:::
+
 ::: definition def:fab-invariant-factors (Invariant factors)
 The numbers $d_1, \dots, d_t$ of @thm:fab-structure are the **invariant factors** of $G$, and $s$ is the *rank* of $G$.
 :::
@@ -59,6 +62,9 @@ Let $G$ be a finitely generated abelian group of rank $s$.
 
 ::: proof
 Write $G \cong \mathbb{Z}^s \times H$ with $H = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$, as in @thm:fab-structure. The proof of uniqueness shows that $T(G) \cong H$, which is finite, and this gives part 1. If $G$ is torsion-free, then $H$ is trivial, and $G \cong \mathbb{Z}^s$. If $G$ is finite, then $\mathbb{Z}^s$ is finite, so $s = 0$, and $|G| = |H| = d_1 \cdots d_t$.
+:::
+
+::: lean cor:fab-torsion-free
 :::
 
 The second part fails for groups that are not finitely generated: $\mathbb{Q}$ is torsion-free but not free (@exr:fab-q-not-free).
@@ -89,6 +95,9 @@ Let $A$ be an $n \times n$ matrix of integers. If $\det A \neq 0$, then $\mathbb
 
 ::: proof
 Let $D = PAQ$ be the Smith form. Then $\det D = \det P \det A \det Q = \pm \det A$. If $\det A \neq 0$, all $d_i$ are positive, and by @eq:fab-quotient the quotient has $d_1 \cdots d_n = |\det A|$ elements. If $\det A = 0$, then $d_n = 0$, and the quotient has a factor $\mathbb{Z}$.
+:::
+
+::: lean prop:fab-index-det
 :::
 
 The proposition has a picture. The rows of $A$ span a parallelogram, or a parallelepiped in higher dimensions, whose volume is $|\det A|$ by @thm:det-volume. Take the points $s_1 a_1 + \dots + s_n a_n$ with $0 \leq s_i < 1$, where $a_1, \dots, a_n$ are the rows. Every coset of $R(A)$ meets this box in exactly one point: subtract from $v$ the integer parts of its coordinates $s_i$. So the box holds $|\det A|$ points of $\mathbb{Z}^n$, one for each element of $\mathbb{Z}^n / R(A)$. In @fig:fab-opening the box holds 5 points, and in @fig:fab-torus it holds 12.

@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu Jacobi
 source: content/T1-elementary-number-theory/04-reciprocity/06-rcp-jacobi.md
-source_hash: "e9a30906"
+source_hash: "b6ecd50e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 \left(\frac{a}{n}\right) = \left(\frac{a}{p_1}\right) \left(\frac{a}{p_2}\right) \cdots \left(\frac{a}{p_r}\right),
 $$
 một tích các ký hiệu Legendre, với $\left(\frac{a}{1}\right) = 1$.
+:::
+
+::: lean def:rcp-jacobi
 :::
 
 Với $n$ nguyên tố, nó là ký hiệu Legendre. Ví dụ, $\left(\frac{2}{15}\right) = \left(\frac{2}{3}\right)\left(\frac{2}{5}\right) = (-1)(-1) = 1$.
@@ -42,6 +45,9 @@ Cho $m$ và $n$ là các số nguyên dương lẻ, và $a$, $b$ là các số n
 Phần 1 và 2 suy ra từ các quy tắc tương ứng cho mỗi ký hiệu Legendre và từ định nghĩa. Với phần 3, $\left(\frac{-1}{n}\right) = \prod_i (-1)^{(p_i-1)/2} = (-1)^{\sum_i (p_i - 1)/2} = (-1)^{(n-1)/2}$, theo @thm:qres-supplements và sự kiện thứ nhất. Sự kiện thứ hai cho công thức với 2 theo cùng cách.
 :::
 
+::: lean prop:rcp-jacobi-rules
+:::
+
 ::: theorem thm:rcp-jacobi-reciprocity (Luật thuận nghịch cho ký hiệu Jacobi)
 Cho $m$ và $n$ là các số nguyên dương lẻ với $\gcd(m, n) = 1$. Khi đó
 $$
@@ -55,6 +61,9 @@ $$
 \left(\frac{m}{n}\right) \left(\frac{n}{m}\right) = \prod_{i,j} \left(\frac{p_i}{q_j}\right)\left(\frac{q_j}{p_i}\right) = (-1)^{E}, \qquad E = \sum_{i,j} \frac{p_i - 1}{2} \cdot \frac{q_j - 1}{2} = \Bigl(\sum_i \frac{p_i - 1}{2}\Bigr) \Bigl(\sum_j \frac{q_j - 1}{2}\Bigr).
 $$
 Theo sự kiện thứ nhất, $E \equiv \frac{m-1}{2} \cdot \frac{n-1}{2} \pmod 2$.
+:::
+
+::: lean thm:rcp-jacobi-reciprocity
 :::
 
 ## Thuật toán

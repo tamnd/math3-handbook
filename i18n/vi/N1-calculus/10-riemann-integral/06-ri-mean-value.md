@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị trung bình của tích phân
 source: content/N1-calculus/10-riemann-integral/06-ri-mean-value.md
-source_hash: "b6462bd4"
+source_hash: "39bdec3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ f(s) \int_a^b g \le \int_a^b fg \le f(t) \int_a^b g . $$
 Nếu $\int_a^b g = 0$, hai vế ngoài bằng 0, nên $\int fg = 0$, và mọi $c$ đều dùng được. Nếu không, $\int g > 0$, và thương $\int fg / \int g$ nằm trong $[f(s), f(t)]$. Theo @thm:intermediate-value, thương này bằng $f(c)$ với một $c$ nào đó nằm giữa $s$ và $t$.
 :::
 
+::: lean prop:ri-weighted-mean-value
+:::
+
 Với $g = 1$, đây chính là @prop:mean-value-integral. Nếu bỏ điều kiện về dấu của $g$, kết quả không còn đúng: trên $[-1, 1]$ với $f(x) = g(x) = x$, ta có $\int fg = \tfrac23$ theo @exr:ri-integral-x, nhưng $\int g = 0$.
 
 Chứng minh của sự kiện tiếp theo dùng tính liên tục theo một cách khác. Nó nói rằng một hàm liên tục dương tại một điểm có tích phân dương.
@@ -65,6 +68,9 @@ Cho $f$ liên tục trên $[a, b]$ với $f(x) \ge 0$ với mọi $x$, và $f(x_
 
 ::: proof
 Theo @prop:cont-sign, có một $\delta > 0$ với $f(x) > f(x_0)/2$ với mọi $x \in [a, b]$ thỏa mãn $|x - x_0| < \delta$. Gọi $[p, q]$ là giao của $[a, b]$ với $[x_0 - \delta/2, x_0 + \delta/2]$; khi đó $p < q$, và $f(x) > f(x_0)/2$ trên $[p, q]$. Đặt $h = f(x_0)/2$ trên $[p, q]$ và $h = 0$ tại các điểm khác của $[a, b]$. Khi đó $f \ge h$. Theo tính cộng tính, $\int_a^b h = 0 + h \cdot (q - p) + 0 > 0$, trong đó @exr:ri-change-one-point xử lý các giá trị tại $p$ và $q$. Quy tắc thứ tự cho $\int f \ge \int h > 0$.
+:::
+
+::: lean prop:ri-positive-integral
 :::
 
 Vậy một hàm liên tục $f \ge 0$ với $\int_a^b f = 0$ là hàm không. @exr:ri-positive chỉ ra rằng tính liên tục là cần thiết cho điều này.

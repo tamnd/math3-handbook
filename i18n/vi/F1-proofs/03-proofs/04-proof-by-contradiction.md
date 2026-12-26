@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng phản chứng
 source: content/F1-proofs/03-proofs/04-proof-by-contradiction.md
-source_hash: "eb3de628"
+source_hash: "b7bfdeb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Bạn đã biết phân số từ trường phổ thông. Sau đây là định 
 
 ::: definition def:pf-rational (Số hữu tỉ và số vô tỉ)
 Một số thực $x$ là một **số hữu tỉ** nếu có các số nguyên $p$ và $q$ với $q \ne 0$ sao cho $x = \frac{p}{q}$. Một số thực không hữu tỉ là một **số vô tỉ**. Ta viết $\mathbb{Q}$ cho tập các số hữu tỉ.
+:::
+
+::: lean def:pf-rational
 :::
 
 Vậy $\frac34$, $-5 = \frac{-5}{1}$ và $0.125 = \frac18$ là các số hữu tỉ. Một số hữu tỉ có nhiều dạng viết: $\frac34 = \frac68 = \frac{-9}{-12}$. Nếu $p$ và $q$ đều chẵn, ta có thể giản ước một thừa số 2 ở cả hai số. Mẫu số mới bằng một nửa mẫu số cũ, nên sau một số bước việc giản ước dừng lại. Khi đó $p$ và $q$ không cùng chẵn. Vậy mỗi số hữu tỉ viết được dưới dạng $\frac{p}{q}$ với các số nguyên $p$ và $q$ không cùng chẵn.

@@ -36,6 +36,9 @@ Let $A$ be $m \times n$, and let $[R \mid \mathbf{c}] = \operatorname{rref}([A \
 If the last column is a pivot column, its pivot is the leading entry of a row $(0, \dots, 0 \mid 1)$, the system $R\mathbf{x} = \mathbf{c}$ contains the equation $0 = 1$ and has no solution, and $\operatorname{rank} [A \mid \mathbf{b}] = \operatorname{rank} A + 1$. If it is not, the two ranks are equal. Then $R$ has pivots in rows $1$ to $r$ and columns $p_1, \dots, p_r$. Also $c_{r+1}, \dots, c_m$ are zero, since a nonzero one would be a pivot in the last column. Set every free variable to 0 and $x_{p_i} = c_i$ for $i = 1, \dots, r$. Row $i \le r$ of $R\mathbf{x}$ is then $x_{p_i} = c_i$, and the other rows read $0 = 0$, so $\mathbf{x}$ solves $R\mathbf{x} = \mathbf{c}$. In both cases @thm:row-operations-preserve carries the answer back to $A\mathbf{x} = \mathbf{b}$.
 :::
 
+::: lean cor:consistency
+:::
+
 The column picture says the same thing in another voice. $A\mathbf{x}$ is a combination of the columns of $A$, so the system has a solution exactly when $\mathbf{b}$ is a combination of the columns. Take $A = \left[\begin{smallmatrix} 1 & 2 \\ 2 & 4 \end{smallmatrix}\right]$. Its columns $\mathbf{a}_1 = (1, 2)$ and $\mathbf{a}_2 = (2, 4)$ lie on one line through the origin, and every combination of them stays on that line, as @fig:consistency-column shows. The right side $\mathbf{b} = (3, 6)$ is on the line, and $[A \mid \mathbf{b}]$ reduces to $\left[\begin{smallmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \end{smallmatrix}\right]$, of rank 1, the rank of $A$. The right side $\mathbf{b}' = (4, 3)$ is off the line, and $R_2 \to R_2 - 2R_1$ turns $[A \mid \mathbf{b}']$ into $\left[\begin{smallmatrix} 1 & 2 & 4 \\ 0 & 0 & -5 \end{smallmatrix}\right]$, of rank 2.
 
 ::: figure fig:consistency-column {fig=a1-consistency-column width=0.5}
@@ -80,6 +83,9 @@ Over the real numbers, a linear system has no solution, exactly one solution, or
 
 ::: proof
 Let the system be $A\mathbf{x} = \mathbf{b}$ with $n$ unknowns, and suppose it has a solution $\mathbf{x}_p$. If $A$ has rank $n$, there are no free variables and no special solutions, so by @thm:rank-nullity the only solution of $A\mathbf{x} = \mathbf{0}$ is $\mathbf{0}$, and by @thm:solution-structure the only solution of $A\mathbf{x} = \mathbf{b}$ is $\mathbf{x}_p$. If the rank is less than $n$, there is a special solution $\mathbf{s}$, and $\mathbf{x}_p + c\mathbf{s}$ is a solution for every real number $c$. Two different numbers $c$ give different vectors, because $\mathbf{s}$ has an entry 1 and so $c\mathbf{s} \ne c'\mathbf{s}$ when $c \ne c'$. There are infinitely many real numbers, so there are infinitely many solutions.
+:::
+
+::: lean cor:three-cases
 :::
 
 The proof also says which case we are in. For a system with $n$ unknowns there is no solution when $\operatorname{rank}[A \mid \mathbf{b}] > \operatorname{rank} A$; there is one when both ranks equal $n$; and there are infinitely many when both ranks are equal and less than $n$. A square system whose matrix has rank $n$ therefore has exactly one solution for every right side $\mathbf{b}$, which is the situation of @sec:elimination.

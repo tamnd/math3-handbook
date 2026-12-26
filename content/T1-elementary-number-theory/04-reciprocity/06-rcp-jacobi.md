@@ -12,6 +12,9 @@ $$
 a product of Legendre symbols, with $\left(\frac{a}{1}\right) = 1$.
 :::
 
+::: lean def:rcp-jacobi
+:::
+
 For a prime $n$ it is the Legendre symbol. For example, $\left(\frac{2}{15}\right) = \left(\frac{2}{3}\right)\left(\frac{2}{5}\right) = (-1)(-1) = 1$.
 
 ::: pitfall pit:rcp-jacobi-not-square (A Jacobi symbol 1 does not give a square)
@@ -38,6 +41,9 @@ Let $m$ and $n$ be odd positive integers, and $a$, $b$ integers.
 Parts 1 and 2 follow from the same rules for each Legendre symbol and from the definition. For part 3, $\left(\frac{-1}{n}\right) = \prod_i (-1)^{(p_i-1)/2} = (-1)^{\sum_i (p_i - 1)/2} = (-1)^{(n-1)/2}$, by @thm:qres-supplements and the first fact. The second fact gives the formula for 2 in the same way.
 :::
 
+::: lean prop:rcp-jacobi-rules
+:::
+
 ::: theorem thm:rcp-jacobi-reciprocity (Reciprocity for the Jacobi symbol)
 Let $m$ and $n$ be odd positive integers with $\gcd(m, n) = 1$. Then
 $$
@@ -51,6 +57,9 @@ $$
 \left(\frac{m}{n}\right) \left(\frac{n}{m}\right) = \prod_{i,j} \left(\frac{p_i}{q_j}\right)\left(\frac{q_j}{p_i}\right) = (-1)^{E}, \qquad E = \sum_{i,j} \frac{p_i - 1}{2} \cdot \frac{q_j - 1}{2} = \Bigl(\sum_i \frac{p_i - 1}{2}\Bigr) \Bigl(\sum_j \frac{q_j - 1}{2}\Bigr).
 $$
 By the first fact, $E \equiv \frac{m-1}{2} \cdot \frac{n-1}{2} \pmod 2$.
+:::
+
+::: lean thm:rcp-jacobi-reciprocity
 :::
 
 ## The algorithm

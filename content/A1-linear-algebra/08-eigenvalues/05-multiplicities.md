@@ -16,8 +16,14 @@ Arrows from points $\mathbf{x}$ on the unit circle along the image vectors, draw
 Let $\lambda$ be an eigenvalue of the $n \times n$ matrix $A$. The **algebraic multiplicity** of $\lambda$ is the largest $m$ such that $(t - \lambda)^m$ divides $p_A(t)$. It is the number of times $\lambda$ occurs as a root of the characteristic polynomial.
 :::
 
+::: lean def:algebraic-multiplicity
+:::
+
 ::: definition def:geometric-multiplicity (Geometric multiplicity)
 The **geometric multiplicity** of an eigenvalue $\lambda$ of $A$ is the dimension of its eigenspace, $\dim E_\lambda = n - \operatorname{rank}(A - \lambda I)$.
+:::
+
+::: lean def:geometric-multiplicity
 :::
 
 In this section we write $t$ for the variable of $p_A$, so that $\lambda$ can stay a fixed eigenvalue.
@@ -63,6 +69,9 @@ Let $A$ be an $n \times n$ matrix whose characteristic polynomial is a product o
 The degrees give $m_1 + \dots + m_k = n$. By @thm:multiplicity-bound, $\dim E_{\lambda_i} \le m_i$ for each $i$, so
 $$ \sum_i \dim E_{\lambda_i} \le \sum_i m_i = n , $$
 with equality exactly when each $\dim E_{\lambda_i} = m_i$. By @thm:diagonalizable-criterion, equality is the condition for $A$ to be diagonalizable.
+:::
+
+::: lean cor:eig-diagonalizable-multiplicities
 :::
 
 A matrix that is not diagonalizable is called [defective]{.idx}. By the corollary, a defective matrix with real eigenvalues has a repeated eigenvalue whose eigenspace is too small. An eigenvalue of algebraic multiplicity 1 never causes trouble, since then $1 \le \dim E_\lambda \le 1$.

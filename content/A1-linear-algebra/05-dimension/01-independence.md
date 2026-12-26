@@ -22,6 +22,9 @@ $$ \mathbf{v}_i = -\frac{c_1}{c_i}\mathbf{v}_1 - \dots - \frac{c_k}{c_i}\mathbf{
 where the sum leaves out the term with $\mathbf{v}_i$. Conversely, if $\mathbf{v}_i = \sum_{j \neq i} d_j\mathbf{v}_j$, then $\sum_{j \neq i} d_j\mathbf{v}_j - \mathbf{v}_i = \mathbf{0}$ is a dependence, with the weight $-1 \neq 0$ on $\mathbf{v}_i$.
 :::
 
+::: lean prop:independence-criterion
+:::
+
 The proposition does not say that each vector of a dependent list is a combination of the others. In the list $(1, 0)$, $(2, 0)$, $(0, 1)$ of $\mathbb{R}^2$, the first two vectors are multiples of each other, but $(0, 1)$ is not a combination of $(1, 0)$ and $(2, 0)$. @fig:dependent-planar shows three dependent vectors of the plane where each one is a combination of the other two.
 
 ::: figure fig:dependent-planar {fig=a1-dependent-planar width=0.6}
@@ -38,6 +41,9 @@ Let $\mathbf{v}_1, \dots, \mathbf{v}_k$ be linearly independent, and let $\mathb
 Let $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k + d\mathbf{w} = \mathbf{0}$. If $d \neq 0$, then $\mathbf{w} = -(c_1/d)\mathbf{v}_1 - \dots - (c_k/d)\mathbf{v}_k$ lies in the span, which is false. So $d = 0$. Then $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0}$, and the independence of the $\mathbf{v}_i$ gives $c_1 = \dots = c_k = 0$.
 :::
 
+::: lean prop:add-vector
+:::
+
 ## The test by elimination
 
 For vectors of $\mathbb{R}^m$ the definition is a question about a homogeneous system. Put $\mathbf{v}_1, \dots, \mathbf{v}_k$ as the columns of an $m \times k$ matrix $A$. Then $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = A\mathbf{c}$, so a dependence is a nonzero solution of $A\mathbf{c} = \mathbf{0}$.
@@ -48,6 +54,9 @@ The columns of an $m \times k$ matrix $A$ are linearly independent exactly when 
 
 ::: proof
 The first part is the remark before the proposition. By @thm:rank-nullity, $A\mathbf{c} = \mathbf{0}$ has $k - \operatorname{rank} A$ special solutions, and each solution is a combination of them. So $N(A) = \{\mathbf{0}\}$ exactly when there is no special solution, that is, when $\operatorname{rank} A = k$.
+:::
+
+::: lean prop:independence-test
 :::
 
 Two consequences follow at once. More than $m$ vectors of $\mathbb{R}^m$ are always dependent, since then $A$ has more columns than rows, and @cor:more-unknowns gives a nonzero solution. And $n$ vectors of $\mathbb{R}^n$ are independent exactly when the square matrix $A$ is invertible, by @thm:invertible-elementary.

@@ -1,7 +1,7 @@
 ---
 title: Bộ ba Pythagore
 source: content/T1-elementary-number-theory/09-diophantine/02-dio-pythagoras.md
-source_hash: "e3f906ae"
+source_hash: "84c666f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,10 +10,16 @@ reviewed_by: ""
 Một bộ ba Pythagore là một bộ ba $(a, b, c)$ gồm các số nguyên dương với $a^2 + b^2 = c^2$. Theo định lý Pythagore, đây là các tam giác vuông có cạnh nguyên.
 :::
 
+::: lean def:dio-pythagorean-triple
+:::
+
 Nếu $(a, b, c)$ là một bộ ba, thì $(ka, kb, kc)$ cũng vậy với mỗi $k \geq 1$. Ngược lại, nếu $d$ chia hết hai trong ba số $a$, $b$, $c$, thì $d^2$ chia hết bình phương của số thứ ba, nên $d$ chia hết số thứ ba. Vậy ta có thể chia cho ước chung và đưa về trường hợp sau.
 
 ::: definition def:dio-primitive (Bộ ba nguyên thủy)
 Một bộ ba Pythagore $(a, b, c)$ là một **bộ ba Pythagore nguyên thủy** nếu $\gcd(a, b) = 1$. Khi đó cũng có $\gcd(a, c) = \gcd(b, c) = 1$.
+:::
+
+::: lean def:dio-primitive
 :::
 
 Trong một bộ ba nguyên thủy, $a$ và $b$ không cùng chẵn. Chúng cũng không cùng lẻ, vì khi đó $a^2 + b^2 \equiv 2 \pmod 4$ sẽ là một số chính phương. Vậy có đúng một cạnh góc vuông chẵn, và $c$ lẻ. Ta viết cạnh góc vuông lẻ trước.
@@ -34,6 +40,9 @@ $$
 Đặt $u = (c + a)/2$ và $v = (c - a)/2$. Một ước chung của $u$ và $v$ chia hết $u + v = c$ và $u - v = a$, nên $\gcd(u, v) = 1$. Hai số nguyên dương nguyên tố cùng nhau có tích là một số chính phương thì đều là số chính phương, theo tính duy nhất của phân tích. Vậy $u = m^2$ và $v = n^2$ với $m > n > 0$ và $\gcd(m, n) = 1$. Khi đó $c = m^2 + n^2$, $a = m^2 - n^2$ và $b = 2mn$. Vì $c$ lẻ, $m$ và $n$ khác tính chẵn lẻ.
 
 Ngược lại, cho $m$ và $n$ như đã nêu. Đẳng thức $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ cho một bộ ba, và $a$ lẻ. Nếu một số nguyên tố $p$ chia hết $a$ và $c$, thì $p$ lẻ và chia hết $2m^2 = c + a$ và $2n^2 = c - a$, nên $p$ chia hết $m$ và $n$. Điều này không thể xảy ra, nên bộ ba là nguyên thủy. Cuối cùng $m^2 = (c + a)/2$ và $n^2 = (c - a)/2$ khôi phục $m$ và $n$ từ bộ ba.
+:::
+
+::: lean thm:dio-pythagorean
 :::
 
 Các cặp $(2, 1)$, $(3, 2)$, $(4, 1)$, $(4, 3)$, $(5, 2)$ cho $(3, 4, 5)$, $(5, 12, 13)$, $(15, 8, 17)$, $(7, 24, 25)$ và $(21, 20, 29)$. Cặp $(3, 1)$ bị loại: nó cho $(8, 6, 10)$, gấp đôi $(4, 3, 5)$.

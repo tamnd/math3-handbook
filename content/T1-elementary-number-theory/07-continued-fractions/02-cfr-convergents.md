@@ -8,6 +8,9 @@ Cutting an expansion short gives a sequence of fractions that approach the numbe
 Let $x = [a_0; a_1, a_2, \dots]$ be a finite or infinite expansion. For each $n$ for which $a_n$ exists, the number $c_n = [a_0; a_1, \dots, a_n]$ is the $n$-th **convergent** of $x$.
 :::
 
+::: lean def:cfr-convergent
+:::
+
 For $67/29 = [2; 3, 4, 2]$ the convergents are $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ and $\frac{67}{29}$. Computing each one from the inside out is slow. A recurrence gives them all in one pass.
 
 ::: theorem thm:cfr-recurrence (The recurrence for the convergents) {lean="none: this library has the recurrences for the numerators and the denominators of the convergents, but not the formula for the value of the continued fraction with a real last term"}
@@ -51,6 +54,9 @@ $$
 
 ::: proof
 For $n = -1$, $p_{-1} q_{-2} - p_{-2} q_{-1} = 1 = (-1)^{-2}$. The recurrence gives $p_n q_{n-1} - p_{n-1} q_n = (a_n p_{n-1} + p_{n-2}) q_{n-1} - p_{n-1}(a_n q_{n-1} + q_{n-2}) = -(p_{n-1} q_{n-2} - p_{n-2} q_{n-1})$, so the sign flips at each step. The same substitution gives $p_n q_{n-2} - p_{n-2} q_n = a_n (p_{n-1} q_{n-2} - p_{n-2} q_{n-1}) = (-1)^n a_n$. A common divisor of $p_n$ and $q_n$ divides $\pm 1$. Divide the first identity by $q_n q_{n-1}$ for the last claim.
+:::
+
+::: lean prop:cfr-determinant
 :::
 
 For $67/29$ the identity at $n = 3$ reads $67 \cdot 13 - 30 \cdot 29 = 1$. This is Bézout's identity for 67 and 29, read off the table without running Euclid's algorithm backward. So $x = 13$, $y = 30$ solves $67x - 29y = 1$. Then $x = 13c$, $y = 30c$ solves $67x - 29y = c$. If $(x, y)$ is another solution, then $67(x - 13c) = 29(y - 30c)$, so $29 \mid x - 13c$ by Euclid's lemma. So the solutions are $x = 13c + 29t$, $y = 30c + 67t$ with $t \in \mathbb{Z}$.

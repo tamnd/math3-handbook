@@ -1,7 +1,7 @@
 ---
 title: Số nguyên Gauss
 source: content/T1-elementary-number-theory/06-sums-of-squares/04-sqs-gaussian.md
-source_hash: "04959723"
+source_hash: "1c316880"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,16 +12,25 @@ reviewed_by: ""
 Một số nguyên Gauss là một số phức $\alpha = a + bi$ với $a, b \in \mathbb{Z}$. Tập các số này là $\mathbb{Z}[i]$.
 :::
 
+::: lean def:sqs-gaussian-integer
+:::
+
 Mỗi $\alpha \in \mathbb{Z}[i]$ là một **số nguyên Gauss**. Tổng, hiệu và tích của các số nguyên Gauss là số nguyên Gauss. Tính chia hết được định nghĩa như trong $\mathbb{Z}$: $\beta \mid \alpha$ nếu $\alpha = \kappa \beta$ với $\kappa \in \mathbb{Z}[i]$ nào đó.
 
 ::: definition def:sqs-norm (Chuẩn)
 Chuẩn của $\alpha = a + bi$ là $N(\alpha) = \alpha \bar\alpha = a^2 + b^2$, trong đó $\bar\alpha = a - bi$.
 :::
 
+::: lean def:sqs-norm
+:::
+
 Vậy $N(\alpha) = |\alpha|^2$ là **chuẩn của số nguyên Gauss** $\alpha$. Nó là một số nguyên không âm, chỉ bằng 0 khi $\alpha = 0$, và $N(\alpha \beta) = N(\alpha) N(\beta)$, đây lại là @prop:sqs-brahmagupta. Nếu $\beta \mid \alpha$, thì $N(\beta) \mid N(\alpha)$ trong $\mathbb{Z}$. Một đơn vị là một ước của 1. Chuẩn của nó chia hết 1, nên các đơn vị là $\pm 1$ và $\pm i$. Hai số nguyên Gauss là liên kết nếu số này bằng một đơn vị nhân với số kia.
 
 ::: definition def:sqs-gaussian-prime (Số nguyên tố Gauss)
 Một số nguyên Gauss $\pi$ là nguyên tố nếu nó khác 0, không là đơn vị, và mỗi ước của nó là một đơn vị hoặc một liên kết của $\pi$.
+:::
+
+::: lean def:sqs-gaussian-prime
 :::
 
 Một $\pi$ như vậy là một **số nguyên tố Gauss**. Nếu $N(\pi)$ là một số nguyên tố của $\mathbb{Z}$, thì $\pi$ là một số nguyên tố Gauss, vì một ước có chuẩn 1 hoặc $N(\pi)$, và một ước $\beta$ có chuẩn $N(\pi)$ cho $\pi = \kappa \beta$ với $N(\kappa) = 1$. Vậy $1 + i$, $2 + i$ và $3 + 2i$ là các số nguyên tố Gauss, còn $5 = (2 + i)(2 - i)$ thì không.
@@ -37,6 +46,9 @@ Viết số phức $\alpha / \beta = s + ti$ với $s, t$ hữu tỉ. Gọi $m$ 
 $$
 N(\rho) = |\alpha / \beta - \kappa|^2 \, N(\beta) = \bigl( (s - m)^2 + (t - n)^2 \bigr) N(\beta) \leq \tfrac12 N(\beta) .
 $$
+:::
+
+::: lean prop:sqs-gaussian-division
 :::
 
 Thương $\kappa$ là điểm lưới gần $\alpha / \beta$ nhất, như trong @fig:sqs-gaussian-division.

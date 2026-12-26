@@ -1,7 +1,7 @@
 ---
 title: Hàm nhân tính
 source: content/T1-elementary-number-theory/05-arithmetic-functions/02-arf-multiplicative.md
-source_hash: "beb4f552"
+source_hash: "4995befc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 f(mn) = f(m) f(n) \quad \text{whenever } \gcd(m, n) = 1 .
 $$
 Nó là nhân tính hoàn toàn nếu $f(1) = 1$ và $f(mn) = f(m) f(n)$ với mọi $m$ và $n$.
+:::
+
+::: lean def:arf-multiplicative
 :::
 
 Một hàm $f$ như vậy là một **hàm nhân tính**, hay một **hàm nhân tính hoàn toàn** trong trường hợp thứ hai. Điều kiện $f(1) = 1$ chỉ loại trừ hàm không: nếu $f(mn) = f(m) f(n)$ với $m, n$ nguyên tố cùng nhau và $f(n) \neq 0$ với một $n$ nào đó, thì $f(n) = f(n \cdot 1) = f(n) f(1)$ buộc $f(1) = 1$.
@@ -60,6 +63,9 @@ F(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) = \Big( \sum_{d_1 \mid
 $$
 :::
 
+::: lean thm:arf-multiplicative-sum
+:::
+
 Với $f = \mathbf{1}$, định lý cho thấy $\tau$ nhân tính, và với $f(n) = n^k$, nó cho thấy điều tương tự với $\sigma_k$. Các giá trị tại lũy thừa nguyên tố dễ tìm: các ước của $p^a$ là $1, p, \dots, p^a$.
 
 ::: proposition prop:arf-tau-sigma-formulas (Công thức cho tau và sigma)
@@ -71,6 +77,9 @@ $$
 
 ::: proof
 Theo @thm:arf-multiplicative-sum, mỗi hàm đều nhân tính, nên chỉ cần xét $n = p^a$. Các ước của nó là $p^j$ với $0 \leq j \leq a$. Có $a + 1$ ước như vậy, và tổng các lũy thừa bậc $k$ của chúng là tổng cấp số nhân $1 + p^k + \dots + p^{ka} = (p^{k(a+1)} - 1)/(p^k - 1)$.
+:::
+
+::: lean prop:arf-tau-sigma-formulas
 :::
 
 @fig:arf-divisor-lattice cho thấy vì sao tổng phân tích được thành tích. Các ước của $72 = 2^3 \cdot 3^2$ tạo thành một lưới, mỗi hàng ứng với một lũy thừa của 3. Mỗi hàng là một lũy thừa của 3 nhân với hàng $1, 2, 4, 8$, nên tổng các hàng là $15$, $45$ và $135$, và $\sigma(72) = 15 \cdot (1 + 3 + 9) = 195$.

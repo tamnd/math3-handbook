@@ -15,6 +15,9 @@ Let $p$ be a prime and $a$ an integer.
 Here $p \nmid a$. Let $d$ be the order of $a$ modulo $p$. In part 1, $d$ divides $m$ and $n$, so it divides $\gcd(m, n)$, and $a^{\gcd(m, n)} \equiv 1$. In part 2, $d$ divides $n$ and $p - 1$. Every prime factor of $d$ is then smaller than $p$ and divides $n$, and there is no such prime. So $d = 1$.
 :::
 
+::: lean prop:oly-order-divides
+:::
+
 Part 2 with $p$ the least prime factor of $n$ is the form that problems use most. Here is the first example.
 
 ::: proposition prop:oly-n-divides-2n (No $n > 1$ divides $2^n - 1$)
@@ -23,6 +26,9 @@ If $n \geq 1$ and $n \mid 2^n - 1$, then $n = 1$.
 
 ::: proof
 Suppose $n > 1$, and let $p$ be the least prime factor of $n$. Then $p \mid 2^n - 1$, so $p$ is odd. Part 2 of @prop:oly-order-divides gives $p \mid 2 - 1 = 1$, which is false.
+:::
+
+::: lean prop:oly-n-divides-2n
 :::
 
 The same proof shows that if $n > 1$ divides $a^n - 1$, then the least prime factor of $n$ divides $a - 1$.

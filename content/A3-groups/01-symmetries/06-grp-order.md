@@ -24,6 +24,9 @@ The first law with $m = -n$ gives $g^n g^{-n} = g^0 = e$, which is the third law
 If $gh = hg$, the factors of $(gh)(gh) \cdots (gh)$ can be moved past each other, and the product is $g^n h^n$ for $n \geq 0$. For $n < 0$ apply this to $g^{-1}$ and $h^{-1}$, which commute as well.
 :::
 
+::: lean prop:grp-exponent-laws
+:::
+
 ::: pitfall pit:grp-power-of-product
 In a group that is not abelian, $(gh)^2 = ghgh$ need not equal $g^2 h^2 = gghh$. In $D_3$, $(rs)^2 = e$ since $rs$ is a reflection, but $r^2 s^2 = r^2 \neq e$. @exr:grp-square-of-product shows that $(gh)^2 = g^2 h^2$ for all $g$ and $h$ only when the group is abelian.
 :::
@@ -32,6 +35,9 @@ In a group that is not abelian, $(gh)^2 = ghgh$ need not equal $g^2 h^2 = gghh$.
 
 ::: definition def:grp-order-of-element (Order of an element)
 Let $g$ be an element of a group. If $g^n = e$ for some integer $n \geq 1$, the **order** of $g$ is the smallest such $n$, written $\operatorname{ord}(g)$. If there is no such $n$, then $g$ has infinite order.
+:::
+
+::: lean def:grp-order-of-element
 :::
 
 Some books write $|g|$ or $o(g)$ for the order. The identity is the only element of order $1$. In $D_n$, the turn $r$ has order $n$, and each reflection has order $2$. In $\mathbb{Z}$ under addition, every nonzero element has infinite order, since $ng \neq 0$ for $n \geq 1$. In $\mathbb{Z}/12$ the element $8$ has order $3$, since $8 + 8 = 4$ and $8 + 8 + 8 = 0$. In $\mathbb{C}^\times$ the number $i$ has order $4$, and $\zeta = \cos(2\pi/n) + i\sin(2\pi/n)$ has order $n$.
@@ -44,6 +50,9 @@ Let $g$ have order $n$. Then $g^k = e$ exactly when $n$ divides $k$. More genera
 Divide $k$ by $n$ (@thm:division-algorithm): $k = qn + t$ with $0 \leq t < n$. Then $g^k = (g^n)^q g^t = g^t$ by @prop:grp-exponent-laws. If $n \mid k$, then $t = 0$ and $g^k = e$. If $g^k = e$, then $g^t = e$ with $0 \leq t < n$, and since $n$ is the smallest positive exponent with $g^n = e$, we get $t = 0$. For the second claim, $g^a = g^b$ exactly when $g^{a-b} = e$, that is, when $n \mid a - b$.
 :::
 
+::: lean prop:grp-order-divides
+:::
+
 If $g$ has infinite order, the same argument shows that the powers $g^a$ are all distinct: $g^a = g^b$ with $a \neq b$ would give $g^{a-b} = e$, and then $g$ or $g^{-1}$ would have finite order.
 
 ::: proposition prop:grp-finite-order (Elements of finite groups)
@@ -52,6 +61,9 @@ In a finite group every element has finite order, and the order is at most $|G|$
 
 ::: proof
 The $|G| + 1$ powers $g^0, g^1, \dots, g^{|G|}$ lie in $G$, so two of them are equal: $g^a = g^b$ with $0 \leq a < b \leq |G|$. Then $g^{b-a} = e$ with $1 \leq b - a \leq |G|$.
+:::
+
+::: lean prop:grp-finite-order
 :::
 
 Chapter 2 proves much more: the order of an element divides the order of the group.
@@ -66,6 +78,9 @@ In particular $g^k$ has order $n$ exactly when $\gcd(n, k) = 1$.
 
 ::: proof
 Let $d = \gcd(n, k)$, and write $n = d n'$ and $k = d k'$. Then $\gcd(n', k') = 1$. By @prop:grp-order-divides, $(g^k)^m = g^{km} = e$ exactly when $n \mid km$, that is, when $d n' \mid d k' m$, that is, when $n' \mid k' m$. Since $n'$ and $k'$ are coprime, this holds exactly when $n' \mid m$ (@lem:div-coprime-divides). So the smallest $m \geq 1$ with $(g^k)^m = e$ is $n' = n/d$.
+:::
+
+::: lean prop:grp-order-of-power
 :::
 
 In $\mathbb{Z}/12$ the element $1$ has order $12$. So the element $k$, which is $k$ times $1$, has order $12/\gcd(12, k)$:
@@ -86,6 +101,9 @@ Let $\sigma$ be a product of disjoint cycles of the lengths $l_1, \dots, l_m$. T
 
 ::: proof
 Write $\sigma = c_1 c_2 \cdots c_m$. The cycles commute, so $\sigma^k = c_1^k c_2^k \cdots c_m^k$ by @prop:grp-exponent-laws. The power $c_i^k$ moves only numbers of the cycle $c_i$, so $\sigma^k$ agrees with $c_i^k$ on these numbers. Hence $\sigma^k = e$ exactly when $c_i^k = e$ for each $i$, that is, when each $l_i$ divides $k$. The smallest such $k \geq 1$ is the least common multiple (@prop:div-lcm-divides).
+:::
+
+::: lean prop:grp-permutation-order
 :::
 
 ::: algorithm alg:grp-order (The order of a permutation)

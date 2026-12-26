@@ -47,6 +47,9 @@ Let $p < q$ be primes.
 Part 1 is @prop:syl-order-pq-cyclic, and part 2 is @prop:sdp-order-pq.
 :::
 
+::: lean thm:cls-pq
+:::
+
 The case $p = 2$ is @prop:cls-2p, since the element of order 2 in $U(q)$ is $-1$. The element $b$ in part 2 acts on $\mathbb{Z}/q$ by multiplication, and @fig:cls-order-pq draws this action for $q = 7$. Multiplication by $2$ moves the six elements $x \neq 0$ in two cycles of length 3, since $2^3 = 8 = 1$ in $U(7)$. It builds the group of order 21. Multiplication by $-1$ swaps $x$ and $-x$, a reflection of the 7 points, and it builds $D_7$.
 
 ::: figure fig:cls-order-pq {fig=a3-cls-order-pq width=0.9}

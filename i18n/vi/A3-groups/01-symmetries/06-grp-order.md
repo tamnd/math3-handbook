@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa và cấp
 source: content/A3-groups/01-symmetries/06-grp-order.md
-source_hash: "905931f8"
+source_hash: "7ecc420b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Quy tắc thứ nhất với $m = -n$ cho $g^n g^{-n} = g^0 = e$, đó là quy t
 Nếu $gh = hg$ thì các nhân tử của $(gh)(gh) \cdots (gh)$ có thể đổi chỗ cho nhau, và tích bằng $g^n h^n$ với $n \geq 0$. Với $n < 0$, áp dụng điều này cho $g^{-1}$ và $h^{-1}$, hai phần tử này cũng giao hoán với nhau.
 :::
 
+::: lean prop:grp-exponent-laws
+:::
+
 ::: pitfall pit:grp-power-of-product
 Trong một nhóm không abel, $(gh)^2 = ghgh$ không nhất thiết bằng $g^2 h^2 = gghh$. Trong $D_3$, $(rs)^2 = e$ vì $rs$ là một phép phản xạ, nhưng $r^2 s^2 = r^2 \neq e$. @exr:grp-square-of-product chỉ ra rằng $(gh)^2 = g^2 h^2$ với mọi $g$ và $h$ chỉ khi nhóm là abel.
 :::
@@ -36,6 +39,9 @@ Trong một nhóm không abel, $(gh)^2 = ghgh$ không nhất thiết bằng $g^2
 
 ::: definition def:grp-order-of-element (Cấp của phần tử)
 Cho $g$ là một phần tử của một nhóm. Nếu $g^n = e$ với một số nguyên $n \geq 1$ nào đó thì **cấp** của $g$ là số $n$ nhỏ nhất như vậy, ký hiệu $\operatorname{ord}(g)$. Nếu không có số $n$ như vậy thì $g$ có cấp vô hạn.
+:::
+
+::: lean def:grp-order-of-element
 :::
 
 Một số sách viết $|g|$ hay $o(g)$ cho cấp. Phần tử đơn vị là phần tử duy nhất có cấp $1$. Trong $D_n$, phép quay $r$ có cấp $n$, và mỗi phép phản xạ có cấp $2$. Trong $\mathbb{Z}$ với phép cộng, mọi phần tử khác không đều có cấp vô hạn, vì $ng \neq 0$ với $n \geq 1$. Trong $\mathbb{Z}/12$, phần tử $8$ có cấp $3$, vì $8 + 8 = 4$ và $8 + 8 + 8 = 0$. Trong $\mathbb{C}^\times$, số $i$ có cấp $4$, và $\zeta = \cos(2\pi/n) + i\sin(2\pi/n)$ có cấp $n$.
@@ -48,6 +54,9 @@ Cho $g$ có cấp $n$. Khi đó $g^k = e$ khi và chỉ khi $n$ chia hết $k$. 
 Chia $k$ cho $n$ (@thm:division-algorithm): $k = qn + t$ với $0 \leq t < n$. Khi đó $g^k = (g^n)^q g^t = g^t$ theo @prop:grp-exponent-laws. Nếu $n \mid k$ thì $t = 0$ và $g^k = e$. Nếu $g^k = e$ thì $g^t = e$ với $0 \leq t < n$, và vì $n$ là số mũ dương nhỏ nhất với $g^n = e$ nên $t = 0$. Với khẳng định thứ hai, $g^a = g^b$ khi và chỉ khi $g^{a-b} = e$, tức là khi $n \mid a - b$.
 :::
 
+::: lean prop:grp-order-divides
+:::
+
 Nếu $g$ có cấp vô hạn thì cùng lập luận đó chỉ ra rằng các lũy thừa $g^a$ đôi một khác nhau: nếu $g^a = g^b$ với $a \neq b$ thì $g^{a-b} = e$, và khi đó $g$ hoặc $g^{-1}$ có cấp hữu hạn.
 
 ::: proposition prop:grp-finite-order (Các phần tử của nhóm hữu hạn)
@@ -56,6 +65,9 @@ Trong một nhóm hữu hạn, mọi phần tử đều có cấp hữu hạn, v
 
 ::: proof
 $|G| + 1$ lũy thừa $g^0, g^1, \dots, g^{|G|}$ đều nằm trong $G$, nên có hai lũy thừa bằng nhau: $g^a = g^b$ với $0 \leq a < b \leq |G|$. Khi đó $g^{b-a} = e$ với $1 \leq b - a \leq |G|$.
+:::
+
+::: lean prop:grp-finite-order
 :::
 
 Chương 2 chứng minh một điều mạnh hơn nhiều: cấp của một phần tử chia hết cấp của nhóm.
@@ -70,6 +82,9 @@ Nói riêng, $g^k$ có cấp $n$ khi và chỉ khi $\gcd(n, k) = 1$.
 
 ::: proof
 Đặt $d = \gcd(n, k)$, và viết $n = d n'$ và $k = d k'$. Khi đó $\gcd(n', k') = 1$. Theo @prop:grp-order-divides, $(g^k)^m = g^{km} = e$ khi và chỉ khi $n \mid km$, tức là khi $d n' \mid d k' m$, tức là khi $n' \mid k' m$. Vì $n'$ và $k'$ nguyên tố cùng nhau nên điều này đúng khi và chỉ khi $n' \mid m$ (@lem:div-coprime-divides). Vậy số $m \geq 1$ nhỏ nhất với $(g^k)^m = e$ là $n' = n/d$.
+:::
+
+::: lean prop:grp-order-of-power
 :::
 
 Trong $\mathbb{Z}/12$, phần tử $1$ có cấp $12$. Vậy phần tử $k$, bằng $k$ lần $1$, có cấp $12/\gcd(12, k)$:
@@ -90,6 +105,9 @@ Cho $\sigma$ là tích của các chu trình rời nhau có độ dài $l_1, \do
 
 ::: proof
 Viết $\sigma = c_1 c_2 \cdots c_m$. Các chu trình giao hoán với nhau, nên $\sigma^k = c_1^k c_2^k \cdots c_m^k$ theo @prop:grp-exponent-laws. Lũy thừa $c_i^k$ chỉ di chuyển các số của chu trình $c_i$, nên $\sigma^k$ trùng với $c_i^k$ trên các số này. Do đó $\sigma^k = e$ khi và chỉ khi $c_i^k = e$ với mọi $i$, tức là khi mỗi $l_i$ chia hết $k$. Số $k \geq 1$ nhỏ nhất như vậy là bội chung nhỏ nhất (@prop:div-lcm-divides).
+:::
+
+::: lean prop:grp-permutation-order
 :::
 
 ::: algorithm alg:grp-order (Cấp của một hoán vị)

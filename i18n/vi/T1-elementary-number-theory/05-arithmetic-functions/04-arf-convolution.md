@@ -1,7 +1,7 @@
 ---
 title: Tích chập Dirichlet
 source: content/T1-elementary-number-theory/05-arithmetic-functions/04-arf-convolution.md
-source_hash: "d013e712"
+source_hash: "6445058a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 (f * g)(n) = \sum_{d \mid n} f(d) \, g(n/d) = \sum_{de = n} f(d) \, g(e) ,
 $$
 trong đó tổng thứ hai chạy qua các cặp số nguyên dương $(d, e)$ với $de = n$.
+:::
+
+::: lean def:arf-convolution
 :::
 
 Tích $f * g$ này là **tích chập Dirichlet**, hay tích Dirichlet, của $f$ và $g$. Các cặp $(d, e)$ với $de = n$ là các điểm nguyên trên hypebol $xy = n$ trong góc phần tư thứ nhất, như trong @fig:arf-convolution. Có $\tau(n)$ điểm như vậy.
@@ -47,6 +50,9 @@ $$
 tổng trên các bộ ba số nguyên dương có tích bằng $n$. Ở vế trái, nhóm các bộ ba theo $d = ab$; ở vế phải, nhóm chúng theo $e = bc$. Phần 3 nằm trong @ex:arf-convolution-examples, và phần 4 suy ra từ luật phân phối trong mỗi số hạng.
 :::
 
+::: lean prop:arf-convolution-rules
+:::
+
 Vậy các hàm số học với $+$ và $*$ tạo thành một vành giao hoán với phần tử đơn vị $\varepsilon$. Câu hỏi tiếp theo là những hàm nào có nghịch đảo trong vành này.
 
 ::: theorem thm:arf-convolution-group (Nghịch đảo Dirichlet)
@@ -64,6 +70,9 @@ $$
 Với $n = 1$, nó cho $g(1) = 1/f(1)$. Với $n > 1$, tổng chỉ dùng $g$ tại các số $n/d < n$, nên công thức của định lý lần lượt xác định $g(n)$ với $n = 2, 3, \dots$, và đó là cách chọn duy nhất. Do đó $g$ tồn tại và duy nhất.
 :::
 
+::: lean thm:arf-convolution-group
+:::
+
 Ta viết $f^{-1}$ cho nghịch đảo. Cùng với @prop:arf-convolution-rules, định lý nói rằng các hàm với $f(1) \neq 0$ tạo thành một nhóm abel với phép $*$. Các hàm với $f(1) = 1$ tạo thành một nhóm con, và các hàm nhân tính cũng vậy.
 
 ::: proposition prop:arf-convolution-multiplicative (Tích của các hàm nhân tính)
@@ -76,6 +85,9 @@ $$
 h(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) \, g(m/d_1) \, g(n/d_2) = h(m) \, h(n) .
 $$
 Với nghịch đảo, gọi $k$ là hàm nhân tính với $k(p^a) = f^{-1}(p^a)$ tại mỗi lũy thừa nguyên tố. Khi đó $f * k$ nhân tính theo phần đầu. Tại một lũy thừa nguyên tố, giá trị của nó chỉ dùng $f$ và $k$ tại các lũy thừa của cùng số nguyên tố đó, nơi $k$ trùng với $f^{-1}$. Vậy $f * k$ trùng với $\varepsilon$ tại mọi lũy thừa nguyên tố. Cả hai đều nhân tính, nên $f * k = \varepsilon$, và $k = f^{-1}$ theo tính duy nhất.
+:::
+
+::: lean prop:arf-convolution-multiplicative
 :::
 
 Mệnh đề này chứa @thm:arf-multiplicative-sum, trường hợp $g = \mathbf{1}$. Nó cũng cho một cách kiểm tra nhanh các đồng nhất thức: hai hàm nhân tính bằng nhau ngay khi chúng trùng nhau tại các lũy thừa nguyên tố.

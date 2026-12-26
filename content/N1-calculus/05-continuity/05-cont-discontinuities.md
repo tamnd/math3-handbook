@@ -8,8 +8,14 @@ A parking garage charges 2 euros for each started hour. A stay of $t$ hours cost
 Let $f$ be defined on an interval around $a$. If both one-sided limits $f(a^-) = \lim_{x \to a^-} f(x)$ and $f(a^+) = \lim_{x \to a^+} f(x)$ exist and differ, then $f$ has a **jump discontinuity** at $a$, and the number $f(a^+) - f(a^-)$ is the jump of $f$ at $a$.
 :::
 
+::: lean def:jump-discontinuity
+:::
+
 ::: definition def:cont-removable (Removable discontinuity)
 If $\lim_{x \to a} f(x) = L$ exists but $f(a) \ne L$, then $f$ has a **removable discontinuity** at $a$.
+:::
+
+::: lean def:cont-removable
 :::
 
 The name says what we can do: change the one value $f(a)$ to $L$, and the new function is continuous at $a$. In the same way a function that is not defined at $a$, but has a limit there, can be extended to a function continuous at $a$. The function $(x^2 - 1)/(x - 1)$ becomes $x + 1$ with the value 2 at 1. A jump cannot be removed in this way: no value at $a$ is close to both $f(a^-)$ and $f(a^+)$.
@@ -48,6 +54,9 @@ A monotone function on an open interval $I$ has at most countably many points of
 Let $f$ be increasing; for a decreasing $f$ use $-f$. By @prop:cont-monotone-one-sided each discontinuity $a$ is a jump, so the open interval $J_a = (f(a^-), f(a^+))$ is not empty. By @thm:reals-rationals-dense we can choose a rational number $r(a)$ in $J_a$. For two discontinuities $a < b$, take a point $c$ with $a < c < b$; then
 $$ f(a^+) \le f(c) \le f(b^-) , $$
 so every point of $J_a$ is less than every point of $J_b$. The intervals are disjoint, and so $r(a) \ne r(b)$. The map $a \mapsto r(a)$ is an injection from the set of discontinuities into $\mathbb{Q}$. The rationals are countable (F1, Chapter 10), and so the set of discontinuities is countable.
+:::
+
+::: lean prop:monotone-discontinuities-countable
 :::
 
 The proof gives no list of the discontinuities, only an injection into $\mathbb{Q}$. @exr:cont-monotone-jumps gives a second proof that counts the large jumps.

@@ -10,6 +10,9 @@ $$ |f_n(x) - f(x)| < \varepsilon \quad\text{for all } n \ge N . $$ {#eq:fs-point
 Then $f$ is the pointwise limit of $(f_n)$, and we write $f_n \to f$ on $D$.
 :::
 
+::: lean def:pointwise-convergence
+:::
+
 The $N$ in @eq:fs-pointwise may depend on $\varepsilon$ and on $x$. A pointwise limit is unique, because the limit of each sequence of numbers $f_n(x)$ is unique.
 
 ::: example ex:fs-pointwise (Pointwise limits)

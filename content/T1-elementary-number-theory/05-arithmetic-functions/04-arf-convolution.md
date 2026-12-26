@@ -12,6 +12,9 @@ $$
 where the second sum runs over the pairs of positive integers $(d, e)$ with $de = n$.
 :::
 
+::: lean def:arf-convolution
+:::
+
 This product $f * g$ is the **Dirichlet convolution**, or the Dirichlet product, of $f$ and $g$. The pairs $(d, e)$ with $de = n$ are the lattice points on the hyperbola $xy = n$ in the first quadrant, as in @fig:arf-convolution. There are $\tau(n)$ of them.
 
 ::: figure fig:arf-convolution {fig=t1-arf-convolution width=0.5}
@@ -43,6 +46,9 @@ $$
 the sum over the triples of positive integers with product $n$. On the left, group the triples by $d = ab$; on the right, group them by $e = bc$. Part 3 is in @ex:arf-convolution-examples, and part 4 follows from the distributive law in each term.
 :::
 
+::: lean prop:arf-convolution-rules
+:::
+
 So the arithmetic functions with $+$ and $*$ form a commutative ring with the unit $\varepsilon$. The next question is which functions have an inverse in this ring.
 
 ::: theorem thm:arf-convolution-group (Dirichlet inverses)
@@ -60,6 +66,9 @@ $$
 For $n = 1$ it gives $g(1) = 1/f(1)$. For $n > 1$ the sum uses $g$ only at the numbers $n/d < n$, so the formula of the theorem defines $g(n)$ in turn for $n = 2, 3, \dots$, and it is the only choice. Hence $g$ exists and is unique.
 :::
 
+::: lean thm:arf-convolution-group
+:::
+
 We write $f^{-1}$ for the inverse. With @prop:arf-convolution-rules, the theorem says that the functions with $f(1) \neq 0$ form an abelian group under $*$. The functions with $f(1) = 1$ form a subgroup, and so do the multiplicative functions.
 
 ::: proposition prop:arf-convolution-multiplicative (Products of multiplicative functions)
@@ -72,6 +81,9 @@ $$
 h(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) \, g(m/d_1) \, g(n/d_2) = h(m) \, h(n) .
 $$
 For the inverse, let $k$ be the multiplicative function with $k(p^a) = f^{-1}(p^a)$ at each prime power. Then $f * k$ is multiplicative by the first part. At a prime power its value only uses $f$ and $k$ at powers of the same prime, where $k$ agrees with $f^{-1}$. So $f * k$ agrees with $\varepsilon$ at all prime powers. Both are multiplicative, so $f * k = \varepsilon$, and $k = f^{-1}$ by uniqueness.
+:::
+
+::: lean prop:arf-convolution-multiplicative
 :::
 
 This proposition contains @thm:arf-multiplicative-sum, the case $g = \mathbf{1}$. It also gives a fast check of identities: two multiplicative functions are equal as soon as they agree at the prime powers.

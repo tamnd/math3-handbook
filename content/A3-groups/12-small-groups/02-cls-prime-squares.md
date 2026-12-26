@@ -14,6 +14,9 @@ Let $p$ be a prime. Every group of order $p$ is isomorphic to $\mathbb{Z}/p$. It
 Let $|G| = p$. By @cor:cos-prime-order, $G$ is cyclic. Let $g$ generate $G$. The map $\mathbb{Z}/p \to G$, $k \mapsto g^k$, is well defined since $g^p = e$, it is a homomorphism by the laws of exponents, and it is onto. Both sets have $p$ elements, so it is a bijection. Every element except $e$ has order $p$, by Lagrange's theorem.
 :::
 
+::: lean prop:cls-prime
+:::
+
 So the orders 2, 3, 5, 7, 11 and 13 give one group each. A group of prime order has no subgroups except $\{e\}$ and itself, since the order of a subgroup divides $p$.
 
 ## Orders p squared

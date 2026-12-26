@@ -22,6 +22,9 @@ Let $n \geq 3$, and let $P$ be a regular $n$-gon with the centre $O$. Number its
 The **dihedral group** $D_n$ is the group of the symmetries of a regular $n$-gon, with composition as the operation. In it, $r$ is the turn about the centre by $360/n$ degrees counterclockwise, and $s$ is the reflection in the line through the centre and the corner $p_1$.
 :::
 
+::: lean def:grp-dihedral
+:::
+
 The turn $r$ sends each corner $p_k$ to $p_{k+1}$. The reflection $s$ fixes $p_1$ and sends $p_k$ to $p_{2-k}$: it swaps $p_2$ with $p_n$, $p_3$ with $p_{n-1}$, and so on. Some books write $D_{2n}$ for this group, with its order in the index. The name comes from the Greek for "two faces": a regular polygon cut from card has two faces, and the reflections turn it over.
 
 ::: theorem thm:grp-dihedral-elements (The elements of $D_n$)
@@ -38,6 +41,9 @@ In the first case $g$ agrees with $r^k$ at $p_1$ and $p_2$. It also agrees at $p
 So every symmetry is in the list. The $2n$ elements of the list are distinct, since they send the pair $(p_1, p_2)$ to $2n$ different pairs. Each $r^k s$ reverses the order of the corners around the centre, so it is not a turn. The matrices at the end of this section show that it is a reflection.
 :::
 
+::: lean thm:grp-dihedral-elements
+:::
+
 ## Computing in D_n
 
 A product in $D_n$ can be computed from three rules.
@@ -52,6 +58,9 @@ Hence $s r^k = r^{-k} s$ for every integer $k$, and every reflection $r^k s$ is 
 The turn $r^n$ is by $360$ degrees, which is $e$. A reflection done twice is $e$. For the third rule, compare $srs$ and $r^{-1}$ at two neighbouring corners. The map $srs$ sends $p_1$ to $s(r(p_1)) = s(p_2) = p_n$, and $p_2$ to $s(r(p_n)) = s(p_1) = p_1$. The turn $r^{-1}$ sends $p_1$ to $p_n$ and $p_2$ to $p_1$ as well. As in the proof of @thm:grp-dihedral-elements, a symmetry is fixed by the images of two neighbouring corners, so $srs = r^{-1}$.
 
 From $srs = r^{-1}$ and $s = s^{-1}$ we get $sr = r^{-1}s$. Then $sr^k = r^{-1}sr^{k-1} = \dots = r^{-k}s$ for $k \geq 1$, and the case $k < 0$ follows by taking inverses. Finally $(r^k s)(r^k s) = r^k r^{-k} s s = e$.
+:::
+
+::: lean prop:grp-dihedral-relations
 :::
 
 @fig:grp-dihedral-polygon traces the third rule on a pentagon. With the rules, every product reduces to the normal form $r^a$ or $r^a s$. For all integers $a$ and $b$,

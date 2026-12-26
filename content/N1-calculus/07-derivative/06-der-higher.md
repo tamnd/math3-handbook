@@ -27,6 +27,9 @@ A function can be differentiable on an interval while its derivative is not cont
 Let $I$ be an open interval and $k \ge 0$ an integer. A function $f$ on $I$ is of class $C^k$ on $I$ when $f$ is $k$ times differentiable on $I$ and $f^{(k)}$ is continuous on $I$. The class $C^0$ consists of the continuous functions. A function of class $C^1$ is **continuously differentiable**. A function that is of class $C^k$ for each $k$ is of class $C^\infty$, or **smooth**.
 :::
 
+::: lean def:class-ck
+:::
+
 If $f$ is of class $C^{k+1}$, then $f^{(k)}$ is differentiable and hence continuous by @thm:differentiable-continuous, so $f$ is of class $C^k$. By the same theorem each $f^{(j)}$ with $j < k$ is continuous. So the classes form a ladder
 $$ C^\infty \subseteq \dots \subseteq C^2 \subseteq C^1 \subseteq C^0 . $$
 Polynomials are smooth on $\mathbb{R}$, since each derivative is again a polynomial. Rational functions are smooth where the denominator is not 0, by the quotient rule and induction. Chapter 16 shows that $\exp$, $\sin$ and $\cos$ are smooth on $\mathbb{R}$.

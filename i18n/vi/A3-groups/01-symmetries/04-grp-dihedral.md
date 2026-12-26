@@ -1,7 +1,7 @@
 ---
 title: Nhóm nhị diện
 source: content/A3-groups/01-symmetries/04-grp-dihedral.md
-source_hash: "5a66e91f"
+source_hash: "bc36f7aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $n \geq 3$, và cho $P$ là một đa giác đều $n$ cạnh có tâm $O$. 
 **Nhóm nhị diện** $D_n$ là nhóm các phép đối xứng của một đa giác đều $n$ cạnh, với phép hợp là phép toán. Trong nhóm đó, $r$ là phép quay quanh tâm một góc $360/n$ độ ngược chiều kim đồng hồ, và $s$ là phép phản xạ qua đường thẳng đi qua tâm và đỉnh $p_1$.
 :::
 
+::: lean def:grp-dihedral
+:::
+
 Phép quay $r$ gửi mỗi đỉnh $p_k$ tới $p_{k+1}$. Phép phản xạ $s$ giữ cố định $p_1$ và gửi $p_k$ tới $p_{2-k}$: nó đổi chỗ $p_2$ với $p_n$, $p_3$ với $p_{n-1}$, và cứ thế. Một số sách viết $D_{2n}$ cho nhóm này, với cấp của nó ở chỉ số. Tên gọi đến từ tiếng Hy Lạp có nghĩa là “hai mặt”: một đa giác đều cắt từ bìa cứng có hai mặt, và các phép phản xạ lật nó lại.
 
 ::: theorem thm:grp-dihedral-elements (Các phần tử của $D_n$)
@@ -42,6 +45,9 @@ Trong trường hợp thứ nhất $g$ trùng với $r^k$ tại $p_1$ và $p_2$.
 Vậy mọi phép đối xứng đều có trong danh sách. $2n$ phần tử của danh sách là phân biệt, vì chúng gửi cặp $(p_1, p_2)$ tới $2n$ cặp khác nhau. Mỗi $r^k s$ đảo ngược thứ tự các đỉnh quanh tâm, nên nó không phải là một phép quay. Các ma trận ở cuối mục này chỉ ra rằng nó là một phép phản xạ.
 :::
 
+::: lean thm:grp-dihedral-elements
+:::
+
 ## Tính toán trong D_n
 
 Một tích trong $D_n$ có thể được tính từ ba quy tắc.
@@ -56,6 +62,9 @@ Do đó $s r^k = r^{-k} s$ với mọi số nguyên $k$, và mọi phép phản 
 Phép quay $r^n$ là phép quay một góc $360$ độ, tức là $e$. Một phép phản xạ thực hiện hai lần là $e$. Với quy tắc thứ ba, hãy so sánh $srs$ và $r^{-1}$ tại hai đỉnh kề nhau. Ánh xạ $srs$ gửi $p_1$ tới $s(r(p_1)) = s(p_2) = p_n$, và $p_2$ tới $s(r(p_n)) = s(p_1) = p_1$. Phép quay $r^{-1}$ cũng gửi $p_1$ tới $p_n$ và $p_2$ tới $p_1$. Như trong chứng minh của @thm:grp-dihedral-elements, một phép đối xứng được xác định bởi ảnh của hai đỉnh kề nhau, nên $srs = r^{-1}$.
 
 Từ $srs = r^{-1}$ và $s = s^{-1}$ ta có $sr = r^{-1}s$. Khi đó $sr^k = r^{-1}sr^{k-1} = \dots = r^{-k}s$ với $k \geq 1$, và trường hợp $k < 0$ suy ra bằng cách lấy nghịch đảo. Cuối cùng $(r^k s)(r^k s) = r^k r^{-k} s s = e$.
+:::
+
+::: lean prop:grp-dihedral-relations
 :::
 
 @fig:grp-dihedral-polygon theo dõi quy tắc thứ ba trên một ngũ giác. Với các quy tắc này, mọi tích đều rút gọn về dạng chuẩn $r^a$ hoặc $r^a s$. Với mọi số nguyên $a$ và $b$,
