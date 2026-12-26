@@ -12,7 +12,7 @@ Three numbers decide whether there is a problem. Let $x$ be the number of years 
 
 **Post-quantum cryptography** is the study of public-key schemes that run on ordinary computers and that are believed to resist adversaries with quantum computers. The schemes are classical. Only the adversary is quantum. Their security rests on problems for which no efficient quantum algorithm is known: short vectors in lattices, the decoding of random linear codes, and the inversion and collisions of hash functions.
 
-Symmetric schemes need less change. NIST expects its standards for block ciphers and hash functions to keep significant resistance against quantum attacks. The known quantum method for this is Grover's algorithm. It is a generic search: it finds one of $N$ candidates in a number of steps of the order of $\sqrt{N}$, whatever the test of a candidate is. But it needs a long serial computation, and it loses most of its gain when it is split into parallel parts. So NIST measures the strength of the new public-key schemes by the cost of attacks on AES and SHA-2 [@nistpqccriteria2026].
+Symmetric schemes need less change. NIST expects its standards for block ciphers and hash functions to keep significant resistance against quantum attacks. The known quantum method for this is Grover's algorithm. It is a generic search: it finds one of $N$ candidates in about $\sqrt{N}$ steps, whatever the test of a candidate is. But it needs a long serial computation, and it loses most of its gain when it is split into parallel parts. So NIST measures the strength of the new public-key schemes by the cost of attacks on AES and SHA-2 [@nistpqccriteria2026].
 
 ## The competition of NIST
 
