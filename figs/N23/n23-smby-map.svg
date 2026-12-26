@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.48pt" height="90.69pt" viewBox="0 0 339.48 90.69">
 <!-- figure n23-smby-map from figs/N23/n23-smby-map.py, function chart; fig:smby-map -->
-<metadata id="m3-figure">{"name": "n23-smby-map", "source": "figs/N23/n23-smby-map.py", "function": "chart", "labels": ["fig:smby-map"], "sha256": "e41bfc9a74df6d7a86fa5e3ba7b828457b76c21ac8f29e2150bc65c7d6bd85ab", "alt": "Seven boxes with arrows from left to right. The box convergence has one arrow up to the right to (C, k) and one down to the right to (E, q). In the upper row arrows go from (C, k) to (C, l) and on to Abel. In the lower row arrows go from (E, q) to (E, r) and on to Borel."}</metadata>
+<metadata id="m3-figure">{"name": "n23-smby-map", "source": "figs/N23/n23-smby-map.py", "function": "chart", "labels": ["fig:smby-map"], "sha256": "4131b987bf24fc0245c8efee59eef9fae1afe0fa89061c8e173f61de14f5e15a", "alt": "Seven boxes with arrows from left to right. The box convergence has one arrow up to the right to (C, k) and one down to the right to (E, q). In the upper row arrows go from (C, k) to (C, l) and on to Abel. In the lower row arrows go from (E, q) to (E, r) and on to Borel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
