@@ -17,7 +17,7 @@ Nửa hội tụ là @prop:dmet-convergence. Nửa phân kỳ là **định lý 
 1. Như trong mục trước, ta có thể lấy $\psi \leq \frac12$, và theo @thm:dmet-gallagher, chỉ cần một độ đo dương. Xét một miền $X \leq q \leq Y$ mà trong đó tổng của $\operatorname{leb}(A_q)$ nằm giữa $1$ và $2$. Chỉ cần chặn $\sum\sum\operatorname{leb}(A_q \cap A_r)$ trên miền này bởi một hằng số.
 2. Một phép đếm tinh hơn phép đếm trong @lem:dmet-overlap cho các thừa số $\varphi(q)/q$ và $\varphi(r)/r$ với hầu hết các cặp. Một cặp xấu có hai tính chất. Số $\gcd(q, r)$ lớn: số lớn hơn trong hai số $q\psi(r)$ và $r\psi(q)$ không lớn hơn nó nhiều. Và $qr/\gcd(q, r)^2$ có nhiều ước nguyên tố nhỏ.
 3. Nối $q$ và $r$ bằng một cạnh nếu cặp này xấu. Ta phải chứng tỏ rằng đồ thị này có ít cạnh. Giả sử nó có nhiều cạnh. Khi đó nhiều cặp số có một ước chung lớn. Câu hỏi là liệu điều này có phải có một lý do hay không: một số lớn cố định chia hết nhiều $q$ trong đó.
-4. Lần lượt với từng số nguyên tố $p$, chuyển sang một đồ thị nhỏ hơn. Trong đồ thị này, số mũ của $p$ là như nhau với mọi $q$ ở một phía, và như nhau với mọi $r$ ở phía kia. Bước này được làm sao cho một đại lượng không giảm: đại lượng ấy cân nhắc mật độ các cạnh, độ đo của hai phía và cái lợi từ số nguyên tố $p$. Khi đã xong mọi số nguyên tố, ước chung được cố định, và đồ thị trù mật đến mức độ lớn của các số mâu thuẫn với nhiều số nguyên tố nhỏ trong $qr/\gcd(q, r)^2$.
+4. Lần lượt với từng số nguyên tố $p$, chuyển sang một đồ thị nhỏ hơn. Trong đồ thị này, số mũ của $p$ là như nhau với mọi $q$ ở một phía, và như nhau với mọi $r$ ở phía kia. Bước này được làm sao cho một đại lượng không giảm: đại lượng ấy cân nhắc mật độ các cạnh, độ đo của hai phía và cái lợi từ số nguyên tố $p$. Khi đã xong mọi số nguyên tố, ước chung được cố định, và đồ thị dày đến nỗi độ lớn của các số mâu thuẫn với việc có nhiều số nguyên tố nhỏ trong $qr/\gcd(q, r)^2$.
 
 @fig:dmet-gcd-graph cho thấy một đồ thị như vậy trong một miền nhỏ.
 
@@ -25,7 +25,7 @@ Nửa hội tụ là @prop:dmet-convergence. Nửa phân kỳ là **định lý 
 Một đồ thị các phần chồng nhau lớn cho các số từ $2$ đến $60$ và $\psi = \frac18$. Một cạnh nối $q$ và $r$ nếu $\operatorname{leb}(A_q \cap A_r)$ ít nhất gấp đôi tích của các độ đo. Có $34$ cạnh. Sáu cạnh nét đứt nối các số nguyên tố cùng nhau. Các số không có cạnh nào thì không được vẽ.
 :::
 
-Trong $28$ của $34$ cặp, hai số có một ước chung lớn hơn $1$, và không có cạnh nào nối hai số nguyên tố.
+Trong $28$ trên tổng số $34$ cặp, hai số có một ước chung lớn hơn $1$, và không có cạnh nào nối hai số nguyên tố.
 
 ## Nhiều số
 

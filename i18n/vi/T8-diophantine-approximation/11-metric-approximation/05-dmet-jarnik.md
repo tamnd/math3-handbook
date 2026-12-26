@@ -9,7 +9,7 @@ reviewed_by: ""
 Với $\tau > 2$, tập $W(\tau)$ có độ đo $0$, vì $\sum q^{1-\tau}$ hội tụ. Một số thuộc $W(\tau)$ với một $\tau > 2$ nào đó được gọi là **xấp xỉ rất tốt**. Vậy hầu như không có số nào như thế. Nhưng các tập $W(\tau)$ khác nhau, và [[hausdorff-dimension|số chiều Hausdorff]] cho thấy điều đó (@fig:dmet-dimension).
 
 ::: theorem thm:dmet-jarnik-besicovitch (Jarník và Besicovitch) {lean="none: Mathlib has dimH but not this theorem"}
-Với $\tau \geq 2$, tập $W(\tau)$ gồm các $\xi \in [0, 1)$ có $\lvert\xi - \frac aq\rvert < q^{-\tau}$ với vô hạn phân số tối giản có số chiều Hausdorff $\frac2\tau$.
+Với $\tau \geq 2$, tập $W(\tau)$ gồm các $\xi \in [0, 1)$ có $\lvert\xi - \frac aq\rvert < q^{-\tau}$ với vô hạn phân số tối giản, có số chiều Hausdorff $\frac2\tau$.
 :::
 
 **Định lý Jarník-Besicovitch** là từ các năm 1929 [@jarnik1929] và 1934 [@besicovitch1934]. Với $\tau = 2$, tập này chứa mọi số vô tỉ của $[0, 1)$ (T1, @prop:cfr-dirichlet), nên số chiều của nó là $1$. Từ đây trở đi, cho $\tau > 2$.

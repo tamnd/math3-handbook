@@ -16,7 +16,7 @@ Các bộ ba $a + b = c$ gồm các số nguyên dương nguyên tố cùng nhau
 
 Masser và Oesterlé hỏi vào năm 1985 liệu tích các ước nguyên tố này có kiểm soát $c$ hay không. **Giả thuyết abc** nói: với mọi $\varepsilon > 0$ có một số $K_\varepsilon$ sao cho mọi số nguyên dương nguyên tố cùng nhau với $a + b = c$ thỏa mãn
 $$ c < K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon} . $$ {#eq:dsun-abc}
-Ngoài một chứng minh còn bị tranh cãi, giả thuyết này còn mở trong các tài liệu đã qua phản biện mà ta biết (2026-12-25). Phần ghi chú cho biết những gì đã được tuyên bố. Nó sai với $\varepsilon = 0$: $a = 1$, $c = 9^{2^k}$ và $b = c - 1$ có $2^{k+3} \mid b$, nên $\operatorname{rad}(abc) \leq 3b/2^{k+2} < 3c/2^{k+2}$.
+Ngoài một chứng minh còn bị tranh cãi, giả thuyết này còn mở trong các tài liệu đã qua phản biện mà ta biết (2026-12-25). Phần ghi chú cho biết những gì đã được tuyên bố. Giả thuyết sai với $\varepsilon = 0$: $a = 1$, $c = 9^{2^k}$ và $b = c - 1$ có $2^{k+3} \mid b$, nên $\operatorname{rad}(abc) \leq 3b/2^{k+2} < 3c/2^{k+2}$.
 
 ## Định lý cho đa thức
 
