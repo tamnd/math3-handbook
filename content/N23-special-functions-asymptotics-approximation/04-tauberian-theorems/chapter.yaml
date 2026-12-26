@@ -1,0 +1,5 @@
+title: "Tauberian theorems: Hardy-Littlewood and Wiener"
+budget: 46
+concepts: [tauberian-theorem, slowly-decreasing-function, hardy-littlewood-tauberian-theorem, wiener-division-lemma, wiener-tauberian-theorem, pitt-theorem, wiener-ikehara-boundary]
+figures: [n23-taub-primes, n23-taub-two-ways, n23-taub-slowly, n23-taub-karamata, n23-taub-trapezoid, n23-taub-division, n23-taub-abel-kernel, n23-taub-kernel, n23-taub-factor]
+sources: [korevaar2004, hardy1949, ingham1945, tauber1897, hardy1910, littlewood1911, hardylittlewood1914, landau1910, karamata1931, wiener1928, wiener1932, wiener1933, ikehara1931, pitt1938, newman1980, hadamard1896, vallee1896, vinogradov1958, korobov1958, ford2002b, mossinghofftrudgianyang2024, platttrudgian2021, bellottitrudgianyang2026, fiorijaskari2026, openai2026m, openai2026da, mathlib2026]
