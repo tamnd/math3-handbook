@@ -46,7 +46,7 @@ title: Solutions
 :::
 
 ::: answer chk:brcr-center
-1. In the proof that the braiding is a morphism of the center, for the morphism $\gamma'_X \colon Z' \otimes X \to X \otimes Z'$.
+1. In two places. The maps $\delta_X$ are natural in $X$ because $\gamma_X$ and $\gamma'_X$ are. The proof that the braiding is a morphism of the center uses the naturality of $\gamma$ for the morphism $\gamma'_X \colon Z' \otimes X \to X \otimes Z'$.
 2. Condition @eq:brcr-crossed is empty for $g = 1$. So $V$ is a vector space with a linear action of $G$, a representation of $G$.
 3. First $\sigma(v \otimes w) = w \otimes h^{-1} v$. Since $G$ is abelian, $h^{-1} v$ has the degree $g$. So the second step gives $h^{-1} v \otimes g^{-1} w$.
 :::

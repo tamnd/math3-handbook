@@ -52,7 +52,7 @@ Let $G$ be a group. In $\mathsf{Vect}_K(G)$ a space in degree $g$ cannot commute
 $$ h \cdot V_g \subseteq V_{h g h^{-1}} \qquad (g, h \in G) . $$ {#eq:brcr-crossed}
 A morphism is a linear map that keeps degrees and commutes with $G$. The half braiding is $\gamma_X(v \otimes x) = x \otimes h^{-1} v$ for $x \in X_h$.
 2. The tensor product of the center has the action $h \cdot (v \otimes w) = hv \otimes hw$, and the braiding is $\sigma(v \otimes w) = w \otimes g^{-1} v$ for $w$ of degree $g$.
-3. Let $G$ be finite and $K = \mathbb{C}$. The simple objects of finite dimension correspond, up to isomorphism, to the pairs $(C, M)$ of a conjugacy class $C$ of $G$ and an irreducible representation $M$ of the centralizer $C_G(g)$ of an element $g \in C$. The dimension of the object is $\lvert C \rvert \cdot \dim M$.
+3. Let $G$ be finite and $K = \mathbb{C}$. The simple objects of finite dimension correspond, up to isomorphism, to the pairs $(C, M)$ of a conjugacy class $C$ of $G$ and an irreducible representation $M$ of the centralizer $C_G(g)$, where $g$ is one chosen element of $C$. The dimension of the object is $\lvert C \rvert \cdot \dim M$.
 :::
 
 ::: proof
@@ -64,7 +64,7 @@ For $v \in V_g$ the left-hand side has the degree $gh$. So $\tau_h(v)$ has the d
 
 3. Let $V \neq 0$ be an object. For a class $C$ the sum $V_C = \bigoplus_{g \in C} V_g$ is a subobject by @eq:brcr-crossed, and $V$ is the direct sum of the $V_C$. So if $V$ is simple, then $V = V_C$ for one class. Fix $g \in C$. The centralizer $C_G(g)$ acts on $V_g$. For $g' = t g t^{-1}$ we have $V_{g'} = t \cdot V_g$. So a subobject $U$ of $V_C$ is determined by $U_g$. Conversely, let $N \subseteq V_g$ be a subrepresentation of $C_G(g)$. Then the sum of the spaces $t \cdot N$ is a subobject whose part of degree $g$ is $N$, since $t \cdot V_g = V_g$ only for $t \in C_G(g)$. Hence $V_C$ is simple exactly if $V_g$ is irreducible. Its dimension is $\lvert C \rvert \cdot \dim V_g$.
 
-An isomorphism of objects gives an isomorphism of the representations $V_g$. Conversely, let $\varphi \colon V_g \to V'_g$ be an isomorphism of representations of $C_G(g)$. Then $t \cdot v \mapsto t \cdot \varphi(v)$ is well defined, since $t$ is determined by the degree up to a factor in $C_G(g)$ on the right. It is an isomorphism $V_C \to V'_C$. Each irreducible $M$ occurs: choose elements $t_i$ with $C = \{ t_i g t_i^{-1} \}$, one for each element of $C$. Let $V$ be the direct sum of copies $t_i M$ of $M$, with $t_i M$ in degree $t_i g t_i^{-1}$. For $h \in G$ there is exactly one $k$ with $h t_i = t_k z$ and $z \in C_G(g)$, and we put $h \cdot t_i m = t_k (z m)$.
+An isomorphism of objects gives an isomorphism of the representations $V_g$. Conversely, let $\varphi \colon V_g \to V'_g$ be an isomorphism of representations of $C_G(g)$. Then $t \cdot v \mapsto t \cdot \varphi(v)$ is well defined, since $t$ is determined by the degree up to a factor in $C_G(g)$ on the right. It is an isomorphism $V_C \to V'_C$. Each irreducible $M$ occurs: choose elements $t_i$ with $C = \{ t_i g t_i^{-1} \}$, one for each element of $C$. Let $V$ be the direct sum of copies $t_i M$ of $M$, with $t_i M$ in degree $t_i g t_i^{-1}$. For $h \in G$ there is exactly one $k$ with $h t_i = t_k z$ and $z \in C_G(g)$, and we put $h \cdot t_i m = t_k (z m)$. Since $t_k g t_k^{-1} = h t_i g t_i^{-1} h^{-1}$, @eq:brcr-crossed holds. If $h' t_k = t_l z'$, then $h' h t_i = t_l z' z$, so this is an action.
 :::
 
 ::: example ex:brcr-center-s3 (The center for $S_3$)
