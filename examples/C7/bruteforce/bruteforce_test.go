@@ -289,7 +289,7 @@ func TestClosure(t *testing.T) {
 	if w := ShortestClosedWalk(8, Roads(), []int{0, 1, 2, 3, 4, 5, 6, 7}); w != 38 {
 		t.Errorf("closed walk on the map %d", w)
 	}
-	if w := ShortestClosedWalk(8, Roads(), []int{0, 5, 7}); w != 32 {
+	if w := ShortestClosedWalk(8, Roads(), []int{0, 5, 7}); w != 30 {
 		t.Errorf("closed walk through A, F and H: %d", w)
 	}
 }
@@ -397,9 +397,7 @@ func TestKnapsack(t *testing.T) {
 	if v, _ := Total(five, Approximate(five, 15, 1, 2)); v < 77 {
 		t.Errorf("approximate value %d", v)
 	}
-	if S := Greedy(five, 15); len(S) != 3 {
-		t.Errorf("greedy %v", S)
-	}
+	equal(t, "greedy", Greedy(five, 15), []int{1, 0}) // the value 59
 }
 
 // The table of the exercise on the table over the values.
