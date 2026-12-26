@@ -219,8 +219,13 @@ func TestFourPotentials(t *testing.T) {
 		}
 		count[len(r.Finished)]++
 	}
-	want := []string{}
-	if !reflect.DeepEqual(got, want) || fmt.Sprint(count) != "" {
+	want := []string{
+		"[16 15 11 16 15 16 20 11]ABEHCDG",
+		"[7 6 1 6 7 6 7 3]ABEHCDFG",
+		"[18 15 12 7 11 9 3 14]ABHCEFDG",
+		"[1 6 5 7 10 9 3 6]ABEHCFDG",
+	}
+	if !reflect.DeepEqual(got, want) || fmt.Sprint(count) != "[0 0 0 0 24 33 135 364 444]" {
 		t.Errorf("%q %v", got, count)
 	}
 }
@@ -284,17 +289,20 @@ func TestKarp(t *testing.T) {
 }
 
 func TestTree(t *testing.T) {
-	tree := Kruskal(8, Roads())
-	if err := CheckTree(8, Roads(), tree); err != nil {
+	// the roads of 4 km in the order BE, BH, DG, DE, EH, so that the sets form a tree that is not a chain
+	roads := Roads()
+	roads[2], roads[3] = roads[3], roads[2]
+	tree := Kruskal(8, roads)
+	if err := CheckTree(8, roads, tree); err != nil {
 		t.Error(err)
 	}
 	got, cost := "", 0
 	for i, s := range tree.Sets {
-		e := Roads()[tree.Edges[i]]
+		e := roads[tree.Edges[i]]
 		cost += e.Cost
 		got += fmt.Sprintf("%s%s:%s%+d ", Names[e.U:e.U+1], Names[e.V:e.V+1], word(s.Set), s.Times)
 	}
-	if cost != 31 || got != "BE:BE+0 BH:BEH+0 DE:BDEH+0 DG:BDEGH-1 AB:ABDEGH+0 BC:ABCDEGH+0 CF:ABCDEFGH+5 " {
+	if cost != 31 || got != "BE:BE+0 BH:BEH+0 DG:DG+0 DE:BDEGH-1 AB:ABDEGH+0 BC:ABCDEGH+0 CF:ABCDEFGH+5 " {
 		t.Error(cost, got)
 	}
 	// the growth of the components: 31 = 4·7 + 1·3, and half of the sum of the numbers of components is 18
@@ -448,12 +456,12 @@ func TestArborescence(t *testing.T) {
 	if !ok || CheckArborescence(d, 0, b) != nil || cheapestArborescence(d, 0) != 14 {
 		t.Error(b, ok, CheckArborescence(d, 0, b))
 	}
-	if fmt.Sprint(b.Arcs) != "[1 5 6 7]" || fmt.Sprint(b.Cuts) != "[{[1] 3} {[2] 2} {[3] 1} {[4] 4} {[1 2 3] 4}]" {
+	if fmt.Sprint(b.Arcs) != "[1 4 5 6]" || fmt.Sprint(b.Cuts) != "[{[1] 3} {[2] 2} {[3] 1} {[4] 4} {[1 2 3] 4}]" {
 		t.Error(b)
 	}
-	d.Arcs[8].Cost = 5 // the question at the end of Section 3.7
+	d.Arcs[7].Cost = 5 // the question at the end of Section 3.7
 	b, _ = Arborescence(d, 0)
-	if fmt.Sprint(b.Arcs) != "[1 5 6 7]" ||
+	if fmt.Sprint(b.Arcs) != "[1 4 5 6]" ||
 		fmt.Sprint(b.Cuts) != "[{[1] 3} {[2] 2} {[3] 1} {[4] 4} {[1 2 3] 3} {[1 2 3 4] 1}]" {
 		t.Error(b)
 	}

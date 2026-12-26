@@ -10,7 +10,7 @@ func TwoCycles() Digraph {
 // FiveVertices is the digraph of Section 3.7 with the root 0. The cheapest arcs into 1, 2 and 3 form a cycle.
 func FiveVertices() Digraph {
 	return Digraph{5, []Arc{
-		{0, 1, 8}, {0, 2, 6}, {0, 3, 9}, {0, 4, 6}, {1, 2, 2}, {2, 3, 1}, {3, 1, 3}, {3, 4, 4}, {4, 2, 8},
+		{0, 1, 8}, {0, 2, 6}, {0, 4, 6}, {1, 2, 2}, {2, 3, 1}, {3, 1, 3}, {3, 4, 4}, {4, 2, 8},
 	}}
 }
 
