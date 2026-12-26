@@ -33,7 +33,7 @@ def base(a, b):
     d.arr("2", "3", "F(M)", color="accent")
     d.arr("p", "2", "F", dash="dashed", color="muted")
     d.arr("q", "3", "F", dash="dashed", color="muted")
-    a.caption = "a lax functor F"
+    a.caption = "a lax functor"
     e = Diagram(b)
     e.obj("p", (1.75, 1.5), f"{bc} + {ab}")
     e.obj("q", (3.7, 1.5), str(ac))

@@ -23,27 +23,28 @@ ALT = ("Two plots of dots. Left: x from 1 to 1.8. The dots lie on two straight l
        "of the three to the ring.")
 
 
-def draw(c, x0, x1, top, dots, names, ticks):
+def draw(c, x0, x1, dots, names):
+    """The part from x0 to x1, drawn with the width 1."""
     s = x1 - x0
-    c.path([(x0 - 0.04 * s, 0), (x1 + 0.06 * s, 0)], color="ink", width=0.5, arrow="->")
-    for x in ticks:
-        c.tick((float(x), 0), (0, 1))
-        c.label((float(x), 0), f"{float(x):g}", pos="below", size="scriptsize", gap=4)
+    at = lambda x: ((float(x) - x0) / s, abs(float(x) - R) / s)
+    c.path([(-0.04, 0), (1.08, 0)], color="ink", width=0.5, arrow="->")
+    for x in (x0, x1):
+        c.tick(((x - x0) / s, 0), (0, 1))
+        c.label(((x - x0) / s, 0), f"{x:g}", pos="below", size="scriptsize", gap=4)
     for x in dots:
-        c.point((float(x), abs(float(x) - R)), color="muted", r=1.0)
+        c.point(at(x), color="muted", r=1.0)
     for x, pos in names:
-        c.point((float(x), abs(float(x) - R)), color="accent", r=2.2)
+        c.point(at(x), color="accent", r=2.2)
         if pos:
-            c.label((float(x), abs(float(x) - R)), f"{float(x):g}", pos=pos, size="footnotesize", color="accent", gap=5)
-    c.point((R, 0), hollow=True, r=2.6)
-    c.label((R, 0), r"\sqrt 2", pos="below", size="footnotesize", gap=6)
+            c.label(at(x), f"{float(x):g}", pos=pos, size="footnotesize", color="accent", gap=5)
+    c.point(((R - x0) / s, 0), hollow=True, r=2.6)
+    c.label(((R - x0) / s, 0), r"\sqrt 2", pos="below", size="footnotesize", gap=6)
 
 
 @figure("f14-enrc-cauchy", size=(FULL, 1.95), panels=2, alt=ALT)
 def cauchy(a, b):
-    draw(a, 1.0, 1.8, 0.45, MORE, [(Q(1), "right"), (Q(3, 2), "right"), (Q(7, 5), None), (Q(71, 50), None),
-                                   (Q(141, 100), None)], (1, Q(9, 5)))
+    draw(a, 1.0, 1.8, MORE, [(Q(1), "right"), (Q(3, 2), "right"), (Q(7, 5), None), (Q(71, 50), None),
+                             (Q(141, 100), None)])
     a.caption = "the pair at the root of 2"
-    draw(b, 1.4, 1.43, 0.016, NEAR, [(Q(7, 5), "right"), (Q(141, 100), "above"), (Q(71, 50), "right")],
-         (Q(7, 5), Q(143, 100)))
+    draw(b, 1.4, 1.43, NEAR, [(Q(7, 5), "right"), (Q(141, 100), "right"), (Q(71, 50), "right")])
     b.caption = "enlarged"

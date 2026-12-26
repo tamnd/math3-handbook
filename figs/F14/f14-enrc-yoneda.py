@@ -33,4 +33,4 @@ def yoneda(c):
         c.path([(z, lo), (z, hi)], color="ink", width=2.0)
         c.point((z, lo), r=2.0)
         c.point((z, hi), r=2.0)
-        c.label((z, 2.6 if z else 3.0), "5", pos="right" if z else "left", size="small", halo=True, gap=4)
+        c.label((z, 3.9 if z else 3.0), "5", pos="right" if z else "left", size="small", gap=4)

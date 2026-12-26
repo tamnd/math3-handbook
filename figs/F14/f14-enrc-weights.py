@@ -29,8 +29,8 @@ ALT = ("Two plots with x from 0 to 6 and the cost from 0 to 5. Left: three thin 
 def draw(c, phi, name):
     lim = LIMIT[phi]
     c.view(-0.5, 7.0, -0.9, 5.9)
-    c.axes(0, 6.2, 0, 5.4, xlabel="x", ylabel="", xticks=sorted({g - p for g, p in zip(G, phi)}), yticks=(1, 3, 5),
-           over=0.1)
+    ends = sorted({g - p for g, p in zip(G, phi)})
+    c.axes(0, 6.2, 0, 5.4, xlabel="x", ylabel="", xticks=ends, yticks=ends, over=0.1)
     c.path([(0, d(0, lim)), (lim, 0), (6, 0)], color="accent", width=3.2)
     for i, (g, p) in enumerate(zip(G, phi)):
         t = g - p

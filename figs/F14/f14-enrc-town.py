@@ -39,8 +39,8 @@ def town(a, b):
               dash="dashed" if slow else "solid")
     h = 0.62
     for i, x in enumerate(P):
-        b.label((-h, -i * h), x, pos="center", size="small", color="series1")
-        b.label((i * h, h), x, pos="center", size="small", color="series1")
+        b.label((-h, -i * h), x, pos="center", size="small", color="muted")
+        b.label((i * h, h), x, pos="center", size="small", color="muted")
         for j, y in enumerate(P):
             if (x, y) in SLOW:
                 b.region([(j * h + u * h / 2, -i * h + v * h / 2) for u, v in ((-1, -1), (1, -1), (1, 1), (-1, 1))],
