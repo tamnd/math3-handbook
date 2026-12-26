@@ -26,10 +26,10 @@ Phần còn lại của mục này tính hai vế của @eq:bdg-bdg với $M = B
 $$ \mathbb{E} \sup_{s \le 1} B_s = \mathbb{E} \lvert B_1 \rvert = \sqrt{2/\pi} = 0.7979 , \qquad \mathbb{E} \sup_{s \le 4} B_s = 2 \sqrt{2/\pi} = 1.5958 , $$ {#eq:bdg-sup-mean}
 trong đó trung bình thứ hai suy ra từ trung bình thứ nhất nhờ phép co giãn (@thm:brown-invariance).
 
-Cực đại của $\lvert B \rvert$ khó hơn, vì $B$ có thể chạm $1$ trước hoặc chạm $-1$ trước. Thời điểm thoát khỏi $(-1, 1)$ giải quyết bài toán này.
+Cực đại của $\lvert B \rvert$ khó tính hơn, vì $B$ có thể chạm $1$ trước hoặc chạm $-1$ trước. Thời điểm thoát khỏi $(-1, 1)$ giải quyết bài toán này.
 
 ::: proposition prop:bdg-sup-abs (Trung bình của cực đại của |B|)
-Cho $\tau$ là thời điểm $B$, xuất phát từ $0$, thoát khỏi $(-1, 1)$. Khi đó $B^*_1 = \sup_{s \le 1} \lvert B_s \rvert$ có phân phối của $\tau^{-1/2}$, $\mathbb{E} \, e^{-\lambda \tau} = 1/\cosh \sqrt{2 \lambda}$ với $\lambda \ge 0$, và với $p > 0$
+Cho $\tau$ là thời điểm $B$, xuất phát từ $0$, thoát khỏi $(-1, 1)$. Khi đó $B^*_1 = \sup_{s \le 1} \lvert B_s \rvert$ có phân phối của $\tau^{-1/2}$; ta có $\mathbb{E} \, e^{-\lambda \tau} = 1/\cosh \sqrt{2 \lambda}$ với $\lambda \ge 0$, và với $p > 0$,
 $$ \mathbb{E} \, (B^*_1)^p = \frac{2^{1 - p/2}}{\Gamma(p/2)} \int_0^\infty \frac{u^{p-1}}{\cosh u} \, du . $$ {#eq:bdg-sup-moments}
 Nói riêng, $\mathbb{E} \sup_{s \le 1} \lvert B_s \rvert = \sqrt{\pi/2} = 1.2533$.
 :::
@@ -51,10 +51,10 @@ Trung bình $\mathbb{E} (B^*_1)^p$ của @eq:bdg-sup-moments với $p \in (0, 4]
 :::
 
 ::: example ex:bdg-sup-values (Các cực đại bằng mô phỏng)
-Lấy $100000$ quỹ đạo với $100$ bước, và ở mỗi bước rút cực đại của cầu Brown giữa hai giá trị trên lưới bằng @alg:bdg-bridge, để không bỏ sót phần nào của quỹ đạo giữa các thời điểm của lưới. Trung bình mẫu của $\sup_{s \le 1} B_s$ là $0.7967$ với sai số chuẩn $0.0019$, so với $0.7979$. Trung bình của $\sup_{s \le 4} B_s$, từ một tập quỹ đạo thứ hai, là $1.6029$ với sai số chuẩn $0.0038$, so với $1.5958$. Với $\sup_{s \le 1} \lvert B_s \rvert$, mỗi bước lấy số lớn hơn trong hai cực đại cầu của $B$ và của $-B$, và trung bình là $1.2535$ với sai số chuẩn $0.0016$, so với $1.2533$. Hai cực đại cầu của một bước được rút độc lập với nhau. Cách làm này bỏ qua phân phối đồng thời của cực đại và cực tiểu, nhưng một bước có độ dài $0.01$ gần như không bao giờ đi xa cả lên lẫn xuống. Cả ba giá trị đều nằm trong phạm vi $2$ sai số chuẩn. Cực đại chỉ lấy trên các điểm của lưới thì quá nhỏ; @exr:bdg-grid-bias đo độ chệch này.
+Lấy $100000$ quỹ đạo với $100$ bước, và ở mỗi bước rút cực đại của cầu Brown giữa hai giá trị trên lưới bằng @alg:bdg-bridge, để không bỏ sót phần nào của quỹ đạo giữa các thời điểm của lưới. Trung bình mẫu của $\sup_{s \le 1} B_s$ là $0.7967$ với sai số chuẩn $0.0019$, so với $0.7979$. Trung bình của $\sup_{s \le 4} B_s$, từ một tập quỹ đạo thứ hai, là $1.6029$ với sai số chuẩn $0.0038$, so với $1.5958$. Với $\sup_{s \le 1} \lvert B_s \rvert$, ở mỗi bước ta lấy số lớn hơn trong hai cực đại của cầu, một của $B$ và một của $-B$, và trung bình là $1.2535$ với sai số chuẩn $0.0016$, so với $1.2533$. Hai cực đại này của một bước được rút độc lập với nhau. Cách làm này bỏ qua phân phối đồng thời của cực đại và cực tiểu, nhưng một bước có độ dài $0.01$ gần như không bao giờ đi xa cả lên lẫn xuống. Cả ba giá trị đều nằm trong phạm vi $2$ sai số chuẩn. Cực đại chỉ lấy trên các điểm của lưới thì quá nhỏ; @exr:bdg-grid-bias đo độ chệch này.
 :::
 
-::: algorithm alg:bdg-bridge (Cực đại của một cầu)
+::: algorithm alg:bdg-bridge (Cực đại của một cầu Brown)
 Theo @ex:ctm-bridge, tịnh tiến đi $x$ và với điểm cuối $y - x$, một quỹ đạo đi từ $x$ tới $y$ trong thời gian $h$ có cực đại $m \ge a$ với xác suất $e^{-2 (a - x)(a - y)/h}$ khi $a \ge \max(x, y)$. Đặt biểu thức này bằng một biến đều $U$ và giải phương trình bậc hai theo $a$, ta rút được một giá trị của $m$. Hàm `BridgeMax` làm việc này.
 
 ```go file=examples/P6/maxima/maxima.go region=bridge
@@ -66,7 +66,7 @@ return (x + y + math.Sqrt(d*d-2*h*math.Log(s.Uniform()))) / 2
 Bản thân thời điểm thoát cũng mô phỏng được, với cùng bước cầu đó ở cả hai đầu của khoảng.
 
 ::: example ex:bdg-exit-time (Thời điểm thoát bằng mô phỏng)
-Lấy $20000$ quỹ đạo với bước $h = 10^{-4}$, dừng tại bước đầu tiên mà quỹ đạo rời $(-1, 1)$, hoặc mà cầu giữa hai giá trị trên lưới vượt qua $1$ hay $-1$. Trung bình của thời điểm thoát là $0.9950$ với sai số chuẩn $0.0058$, và $\mathbb{E} \tau = 1$ theo @ex:qvs-exit-h2. Các trung bình mẫu của $e^{-\lambda \tau}$ với $\lambda = 0.5$, $1$, $2$ và $4$ là $0.6496$, $0.4609$, $0.2672$ và $0.1184$, so với $1/\cosh \sqrt{2 \lambda} = 0.6481$, $0.4591$, $0.2658$ và $0.1178$ (@fig:bdg-exit-laplace). Trung bình của $\tau^{-1/2}$ là $1.2567$ với sai số chuẩn $0.0036$, một ước lượng thứ hai của $\sqrt{\pi/2}$ theo @prop:bdg-sup-abs. Khai triển $1/\cosh \sqrt{2\lambda} = 1 - \lambda + \frac56 \lambda^2 + O(\lambda^3)$ cho $\mathbb{E} \tau = 1$ và $\mathbb{E} \tau^2 = \frac53$.
+Lấy $20000$ quỹ đạo với bước $h = 10^{-4}$, dừng tại bước đầu tiên mà quỹ đạo rời $(-1, 1)$, hoặc mà cầu giữa hai giá trị trên lưới vượt qua $1$ hay $-1$. Trung bình của thời điểm thoát là $0.9950$ với sai số chuẩn $0.0058$, và $\mathbb{E} \tau = 1$ theo @ex:qvs-exit-h2. Các trung bình mẫu của $e^{-\lambda \tau}$ với $\lambda = 0.5$, $1$, $2$ và $4$ lần lượt là $0.6496$, $0.4609$, $0.2672$ và $0.1184$, so với $1/\cosh \sqrt{2 \lambda} = 0.6481$, $0.4591$, $0.2658$ và $0.1178$ (@fig:bdg-exit-laplace). Trung bình của $\tau^{-1/2}$ là $1.2567$ với sai số chuẩn $0.0036$, một ước lượng thứ hai của $\sqrt{\pi/2}$ theo @prop:bdg-sup-abs. Khai triển $1/\cosh \sqrt{2\lambda} = 1 - \lambda + \frac56 \lambda^2 + O(\lambda^3)$ cho $\mathbb{E} \tau = 1$ và $\mathbb{E} \tau^2 = \frac53$.
 :::
 
 ::: figure fig:bdg-exit-laplace {fig=p6-bdg-exit-laplace width=0.75}

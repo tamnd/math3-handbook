@@ -57,11 +57,11 @@ Chứng minh rằng $\mathbb{E} \sup_{s \le t} \lvert B_s \rvert = \sqrt{\pi t/2
 :::
 
 ::: exercise exr:bdg-poisson {level=2}
-Cho $N$ là một quá trình Poisson có cường độ $1$, và $M_t = N_t - t$. Theo @prop:qvs-poisson-brackets, $M$ và $M_t^2 - t$ là các martingale. Chứng minh theo hai cách rằng $M$ không phải là một chuyển động Brown: bằng các quỹ đạo, và bằng phân phối của $M_1$, mà các giá trị nằm trong $\{-1, 0, 1, 2, \dots\}$. Giả thiết nào của @thm:bdg-levy không được thỏa mãn?
+Cho $N$ là một quá trình Poisson có cường độ $1$, và $M_t = N_t - t$. Theo @prop:qvs-poisson-brackets, $M$ và $M_t^2 - t$ là các martingale. Chứng minh theo hai cách rằng $M$ không phải là một chuyển động Brown: bằng các quỹ đạo, và bằng phân phối của $M_1$, biến chỉ nhận giá trị trong $\{-1, 0, 1, 2, \dots\}$. Giả thiết nào của @thm:bdg-levy không được thỏa mãn?
 :::
 
 ::: exercise exr:bdg-integral-ui {level=2}
-Cho $H$ đo được lũy tiến với $\mathbb{E} (\int_0^\infty H_s^2 \, ds)^{1/2} < \infty$.
+Cho $H$ là một quá trình đo được lũy tiến với $\mathbb{E} (\int_0^\infty H_s^2 \, ds)^{1/2} < \infty$.
 
 1. Chứng minh rằng $M = \int H \, dB$ là một martingale khả tích đều trên $[0, \infty)$.
 2. Cho $\xi \ge 1$ là một biến $\mathcal{F}_0$-đo được với $\mathbb{P}(\xi > x) = x^{-3/4}$ khi $x \ge 1$, và $H_s = \mathbf{1}_{\{s \le \xi\}}$. Chứng minh rằng $M$ khả tích đều, nhưng $\mathbb{E} \langle M \rangle_\infty = \infty$, nên $M$ không thuộc $\mathbb{H}^2$.
@@ -98,7 +98,7 @@ Cho $\tau$ là thời điểm $B$, xuất phát từ $0$, thoát khỏi $(-1, 1)
 :::
 
 ::: exercise exr:bdg-gaussian-lean {level=2 lean=true}
-Chứng minh trong Lean, dùng Mathlib, rằng $\int_{\mathbb{R}} e^{-x^2/(2t)} \, dx = \sqrt{2 \pi t}$ với $t > 0$. Bắt đầu từ định lý `integral_gaussian`, cho $\int e^{-b x^2} \, dx = \sqrt{\pi/b}$.
+Chứng minh trong Lean, dùng Mathlib, rằng $\int_{\mathbb{R}} e^{-x^2/(2t)} \, dx = \sqrt{2 \pi t}$ với $t > 0$. Hãy bắt đầu từ định lý `integral_gaussian`; định lý này cho $\int e^{-b x^2} \, dx = \sqrt{\pi/b}$.
 :::
 
 ## Cùng trao đổi
@@ -106,4 +106,4 @@ Chứng minh trong Lean, dùng Mathlib, rằng $\int_{\mathbb{R}} e^{-x^2/(2t)} 
 - Đặc trưng Lévy nói rằng một martingale liên tục là chuyển động Brown ngay khi móc của nó là $t$. Những tính chất nào của chuyển động Brown, chẳng hạn các số gia độc lập hay phân phối chuẩn, tự có được từ định lý, và giả thiết nào làm nên việc đó?
 - Theo @thm:bdg-dds, mỗi martingale địa phương liên tục là một chuyển động Brown chạy theo đồng hồ riêng của nó. Điều này nói gì về các quỹ đạo của một mô hình giá cổ phiếu $\int \sigma_s \, dB_s$, và điều gì về phân phối của nó tại một thời điểm cố định thì nó không nói?
 - @thm:bdg-bdg đúng với mọi $p > 0$ cho các martingale liên tục, trong khi các bất đẳng thức rời rạc có thể sai khi $p < 1$. Chứng minh của @lem:bdg-good-lambda dùng tính liên tục ở chỗ nào?
-- Dự án: sửa `HalfPlaneExit` của `examples/P6/maxima` để ước lượng phân phối của điểm mà một chuyển động Brown phức xuất phát từ $1 + i$ thoát khỏi góc phần tư $\{x > 0, y > 0\}$. Tìm phân phối chính xác bằng @thm:bdg-conformal và ánh xạ $z \mapsto z^2$, rồi so sánh.
+- Dự án: sửa `HalfPlaneExit` của `examples/P6/maxima` để ước lượng phân phối của điểm mà tại đó một chuyển động Brown phức xuất phát từ $1 + i$ thoát khỏi góc phần tư $\{x > 0, y > 0\}$. Tìm phân phối chính xác bằng @thm:bdg-conformal và ánh xạ $z \mapsto z^2$, rồi so sánh.

@@ -1,3 +1,3 @@
 # The labels of figs/P6/p6-bdg-time-change.py in Vietnamese.
 alt:
-  p6-bdg-time-change: "Hai khung. Khung thứ nhất vẽ một quỹ đạo gồ ghề theo thời gian từ 0 đến 1. Nó nằm ngang trên một dải tô xám từ 0.4 đến 0.6, đạt đỉnh gần 0.9 ngay trước thời điểm 0.95, và kết thúc gần 0.3. Khung thứ hai vẽ cũng các giá trị đó theo móc, chạy từ 0 đến khoảng 1.7. Ở đây đoạn nằm ngang đã biến mất, và quỹ đạo trông như một quỹ đạo Brown bình thường."
+  p6-bdg-time-change: "Hai khung. Khung thứ nhất vẽ một quỹ đạo gồ ghề theo thời gian từ 0 đến 1. Nó nằm ngang trên một dải tô xám từ 0.4 đến 0.6, đạt đỉnh gần 0.9 ngay trước thời điểm 0.95, và kết thúc gần 0.3. Khung thứ hai vẽ cũng các giá trị đó nhưng theo móc, và móc chạy từ 0 đến khoảng 1.7. Ở đây đoạn nằm ngang đã biến mất, và quỹ đạo trông như một quỹ đạo Brown bình thường."
