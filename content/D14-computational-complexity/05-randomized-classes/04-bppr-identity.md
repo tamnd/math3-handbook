@@ -15,7 +15,7 @@ Zero means here that all coefficients are $0$. Over the integers this is the sam
 The natural test is to choose a point with coins and to compute the value there. If the polynomial is not zero, then by @thm:gmx-schwartz-zippel the value is $0$ only for few points of a large box. But how large are the numbers?
 
 ::: example ex:bppr-tower (A hundred squarings)
-Take the gates $1$ and $1 + 1$, and then $100$ gates that square the gate before. The circuit has $102$ gates and no variable. Its values are $2, 2^2, 2^4, 2^8, \dots$, and the last one is $2^{2^{100}}$. This number has about $3.8 \cdot 10^{29}$ decimal digits. No computer can write it.
+Take the gates $1$ and $1 + 1$, and then $100$ gates that square the gate before. The circuit has $102$ gates and no variable. After the first gate its values are $2, 2^2, 2^4, 2^8, \dots$, and the last one is $2^{2^{100}}$. This number has about $3.8 \cdot 10^{29}$ decimal digits. No computer can write it.
 
 Its value modulo $101$ takes $100$ squarings of numbers below $101$. Fermat's little theorem gives the result by hand: $2^{100} \equiv 1 \pmod{101}$. The exponent $2^{100}$ is $76$ modulo $100$. So $2^{2^{100}} \equiv 2^{76} \equiv 81 \pmod{101}$.
 :::

@@ -1,0 +1,5 @@
+title: "Lossless source coding: Kraft's inequality, Huffman and arithmetic codes"
+budget: 34
+concepts: [uniquely-decodable-code, sardinas-patterson-test, kraft-mcmillan-inequality, shannon-code-lengths, shannon-fano-elias-code, arithmetic-code]
+figures: [p5-srcd-trees, p5-srcd-rests, p5-srcd-kraft, p5-srcd-lengths, p5-srcd-blocks, p5-srcd-huffman, p5-srcd-elias, p5-srcd-arithmetic, p5-srcd-register]
+sources: [coverthomas2006, polyanskiywu2025, shannon1948, kraft1949, sardinaspatterson1953, mcmillan1956, huffman1952, gallager1978, verdu1998, rissanen1976, rissanenlangdon1979, wittenneal1987, moffat1998, mathlib2026]

@@ -2,13 +2,13 @@
 title: "Local martingales and semimartingales"
 ---
 
-Brownian motion is not in $\mathbb{H}^2$, and $\int_0^t e^{B_s^2} \, dB_s$ is not in $L^2(M)$ for any stopped $M = B^T$ with $T > 1/4$, since $\mathbb{E} e^{2 B_s^2} = \infty$ for $s \ge 1/4$. Stopping removes both limits. This section extends the integral to continuous local martingales and to continuous semimartingales, and proves that left sums converge to it.
+Brownian motion is not in $\mathbb{H}^2$, and the integrand of $\int_0^t e^{B_s^2} \, dB_s$ is not in $L^2(M)$ for any stopped $M = B^T$ with $T > 1/4$, since $\mathbb{E} e^{2 B_s^2} = \infty$ for $s \ge 1/4$. Stopping removes both limits. This section extends the integral to continuous local martingales and to continuous semimartingales, and proves that left sums converge to it.
 
 Let $M$ be a continuous local martingale with $M_0 = 0$, and let $H$ be progressive with
 $$ \int_0^t H_s^2 \, d\langle M \rangle_s < \infty \quad \text{for all } t, \text{ almost surely}. $$ {#eq:itoi-local-condition}
 Let $T_n = \inf \{ t : |M_t| \ge n \text{ or } \int_0^t H_s^2 \, d\langle M \rangle_s \ge n \}$. These are stopping times, they increase to $\infty$ by @eq:itoi-local-condition, $M^{T_n}$ is a bounded martingale (@prop:qvs-supermartingale), hence in $\mathbb{H}^2$, and $\lVert H \rVert_{L^2(M^{T_n})}^2 \le n$. For $m > n$, @prop:itoi-stopping (3) gives $(H \cdot M^{T_m})^{T_n} = H \cdot M^{T_n}$. So there is one continuous process $H \cdot M$ with
 $$ (H \cdot M)^{T_n} = H \cdot M^{T_n} \quad \text{for all } n . $$ {#eq:itoi-localization}
-It is a continuous local martingale with $\langle H \cdot M, N \rangle = \int H \, d\langle M, N \rangle$ for every continuous local martingale $N$, by @eq:itoi-characterization after stopping $N - N_0$ as well (the covariation does not see $N_0$). It is the only such process with the start $0$, and the rules of @prop:itoi-stopping hold for it, by stopping. For $M \in \mathbb{H}^2$ and $H \in L^2(M)$ it agrees with @thm:itoi-integral. A martingale part $M_0 \neq 0$ does not change the integral: $H \cdot M = H \cdot (M - M_0)$.
+It is a continuous local martingale with $\langle H \cdot M, N \rangle = \int H \, d\langle M, N \rangle$ for every continuous local martingale $N$, by @eq:itoi-characterization after stopping $N - N_0$ as well (the covariation does not see $N_0$). It is the only such process with the start $0$, and the rules of @prop:itoi-stopping hold for it, by stopping. For $M \in \mathbb{H}^2$ and $H \in L^2(M)$ it agrees with @thm:itoi-integral. A start $M_0 \neq 0$ does not change the integral: $H \cdot M = H \cdot (M - M_0)$.
 
 A progressive process $H$ is locally bounded if $\sup_{s \le t} |H_s| < \infty$ for all $t$, almost surely. Continuous adapted processes are locally bounded, and for them @eq:itoi-local-condition holds for every $M$, since $\int_0^t H^2 \, d\langle M \rangle \le \sup_{s \le t} H_s^2 \, \langle M \rangle_t$. Many books ask instead for stopping times $T_n \uparrow \infty$ with $H \mathbf{1}_{(0, T_n]}$ bounded. That condition implies this one, and the proofs below use only @eq:itoi-local-condition, which holds under both.
 

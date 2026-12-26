@@ -12757,3 +12757,102 @@
     vi: [các phép lộn mặt cầu]
   home: G9/11-immersions-h-principle/07-hpri-immersions
   prerequisites: [regular-homotopy, smale-hirsch-theorem]
+- id: symplectic-complement
+  term:
+    en: symplectic complement
+    vi: phần bù symplectic
+  forms:
+    en: [symplectic complements]
+    vi: [các phần bù symplectic]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-basis, alternating-form]
+- id: isotropic-subspace-symplectic
+  term:
+    en: isotropic subspace of a symplectic space
+    vi: không gian con đẳng hướng của không gian symplectic
+  forms:
+    en: [isotropic subspaces of a symplectic space, isotropic subspace, isotropic subspaces]
+    vi: [các không gian con đẳng hướng của không gian symplectic, không gian con đẳng hướng, các không gian con đẳng hướng]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-complement]
+- id: coisotropic-subspace
+  term:
+    en: coisotropic subspace
+    vi: không gian con đối đẳng hướng
+  forms:
+    en: [coisotropic subspaces]
+    vi: [các không gian con đối đẳng hướng]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-complement]
+- id: lagrangian-subspace
+  term:
+    en: Lagrangian subspace
+    vi: không gian con Lagrange
+  forms:
+    en: [Lagrangian subspaces]
+    vi: [các không gian con Lagrange]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [isotropic-subspace-symplectic, coisotropic-subspace]
+- id: real-symplectic-group
+  term:
+    en: symplectic group
+    vi: nhóm symplectic
+  forms:
+    en: [symplectic groups]
+    vi: [các nhóm symplectic]
+  home: G16/01-linear-algebra/03-slin-group
+  prerequisites: [symplectic-basis]
+- id: tame-complex-structure
+  term:
+    en: tamed complex structure
+    vi: cấu trúc phức bị thuần hóa
+  forms:
+    en: [tamed complex structures]
+    vi: [các cấu trúc phức bị thuần hóa]
+  home: G16/01-linear-algebra/04-slin-compatible
+  prerequisites: [real-symplectic-group]
+- id: compatible-complex-structure
+  term:
+    en: compatible complex structure
+    vi: cấu trúc phức tương thích
+  forms:
+    en: [compatible complex structures]
+    vi: [các cấu trúc phức tương thích]
+  home: G16/01-linear-algebra/04-slin-compatible
+  prerequisites: [tame-complex-structure, inner-product]
+- id: maslov-index
+  term:
+    en: Maslov index
+    vi: chỉ số Maslov
+  forms:
+    en: [Maslov indices]
+    vi: [các chỉ số Maslov]
+  home: G16/01-linear-algebra/05-slin-topology
+  prerequisites: [real-symplectic-group, fundamental-group]
+- id: lagrangian-grassmannian
+  term:
+    en: Lagrangian Grassmannian
+    vi: đa tạp Grassmann Lagrange
+  forms:
+    en: [Lagrangian Grassmannians]
+    vi: [các đa tạp Grassmann Lagrange]
+  home: G16/01-linear-algebra/06-slin-lagrangian-grassmannian
+  prerequisites: [lagrangian-subspace]
+- id: williamson-normal-form
+  term:
+    en: Williamson normal form
+    vi: dạng chuẩn Williamson
+  forms:
+    en: [Williamson normal forms]
+    vi: [các dạng chuẩn Williamson]
+  home: G16/01-linear-algebra/07-slin-williamson
+  prerequisites: [real-symplectic-group, quadratic-form]
+- id: linear-symplectic-width
+  term:
+    en: linear symplectic width
+    vi: bề rộng symplectic tuyến tính
+  forms:
+    en: [linear symplectic widths, linear width]
+    vi: [các bề rộng symplectic tuyến tính, bề rộng tuyến tính]
+  home: G16/01-linear-algebra/08-slin-nonsqueezing
+  prerequisites: [real-symplectic-group]

@@ -1,0 +1,12 @@
+key: wittenneal1987
+type: article
+authors: [Ian H. Witten, Radford M. Neal, John G. Cleary]
+title: Arithmetic coding for data compression
+journal: Communications of the ACM
+volume: 30
+number: 6
+year: 1987
+pages: 520-540
+doi: 10.1145/214762.214771
+open: false
+note: Presents arithmetic coding as a method that separates the model of the text from the encoder, and compares it with Huffman coding.

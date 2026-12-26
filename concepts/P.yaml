@@ -4745,6 +4745,60 @@
     vi: []
   home: P5/04-equipartition/08-aepr-ergodic
   prerequisites: [entropy-rate]
+- id: uniquely-decodable-code
+  term:
+    en: uniquely decodable code
+    vi: mã giải mã được duy nhất
+  forms:
+    en: [uniquely decodable codes, uniquely decodable]
+    vi: [giải mã được duy nhất]
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [prefix-code]
+- id: sardinas-patterson-test
+  term:
+    en: Sardinas-Patterson test
+    vi: phép thử Sardinas-Patterson
+  forms:
+    en: [test of Sardinas and Patterson]
+    vi: []
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [uniquely-decodable-code]
+- id: kraft-mcmillan-inequality
+  term:
+    en: McMillan's inequality
+    vi: bất đẳng thức McMillan
+  forms:
+    en: [inequality of McMillan]
+    vi: []
+  home: P5/05-source-coding/03-srcd-kraft
+  prerequisites: [uniquely-decodable-code, kraft-inequality]
+- id: shannon-code-lengths
+  term:
+    en: Shannon code
+    vi: mã Shannon
+  forms:
+    en: [Shannon codes]
+    vi: []
+  home: P5/05-source-coding/04-srcd-bounds
+  prerequisites: [shannon-entropy, kraft-inequality]
+- id: shannon-fano-elias-code
+  term:
+    en: Shannon-Fano-Elias code
+    vi: mã Shannon-Fano-Elias
+  forms:
+    en: [Shannon-Fano-Elias codes]
+    vi: []
+  home: P5/05-source-coding/06-srcd-elias
+  prerequisites: [prefix-code, distribution-function]
+- id: arithmetic-code
+  term:
+    en: arithmetic code
+    vi: mã số học
+  forms:
+    en: [arithmetic codes, arithmetic coding, arithmetic coder]
+    vi: []
+  home: P5/05-source-coding/07-srcd-arithmetic
+  prerequisites: [shannon-fano-elias-code]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5192,6 +5246,44 @@
     vi: []
   home: P7/02-decision-theory/08-dcsn-equivariance
   prerequisites: [equivariant-estimator, generalized-bayes-rule]
+
+# P6 Stochastic Calculus, Chapter 4
+- id: levy-characterization
+  term:
+    en: Lévy's characterization of Brownian motion
+    vi: đặc trưng Lévy của chuyển động Brown
+  home: P6/04-levy-bdg/02-bdg-levy
+  prerequisites: [brownian-motion, continuous-time-martingale, quadratic-variation, characteristic-function]
+- id: dambis-dubins-schwarz-theorem
+  term:
+    en: Dambis-Dubins-Schwarz theorem
+    vi: định lý Dambis-Dubins-Schwarz
+  home: P6/04-levy-bdg/03-bdg-dds
+  prerequisites: [levy-characterization, stopping-time]
+- id: complex-brownian-motion
+  term:
+    en: complex Brownian motion
+    vi: chuyển động Brown phức
+  forms:
+    en: [complex Brownian motions]
+    vi: []
+  home: P6/04-levy-bdg/04-bdg-conformal
+  prerequisites: [multidimensional-brownian-motion]
+- id: conformal-invariance-brownian-motion
+  term:
+    en: conformal invariance of Brownian motion
+    vi: tính bất biến bảo giác của chuyển động Brown
+  home: P6/04-levy-bdg/04-bdg-conformal
+  prerequisites: [complex-brownian-motion, holomorphic-function, dambis-dubins-schwarz-theorem]
+- id: burkholder-davis-gundy-inequality
+  term:
+    en: Burkholder-Davis-Gundy inequality
+    vi: bất đẳng thức Burkholder-Davis-Gundy
+  forms:
+    en: [Burkholder-Davis-Gundy inequalities]
+    vi: []
+  home: P6/04-levy-bdg/05-bdg-inequalities
+  prerequisites: [doob-lp-inequality, quadratic-variation]
 # P7 Mathematical Statistics, Chapter 4
 - id: generalized-neyman-pearson-lemma
   term:

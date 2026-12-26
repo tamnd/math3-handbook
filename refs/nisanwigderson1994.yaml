@@ -1,0 +1,12 @@
+key: nisanwigderson1994
+type: article
+authors: [Noam Nisan, Avi Wigderson]
+title: "Hardness vs randomness"
+venue: Journal of Computer and System Sciences
+volume: "49"
+number: "2"
+year: 1994
+pages: 149-167
+doi: 10.1016/S0022-0000(05)80043-1
+open: false
+note: Builds a pseudorandom generator from a function in exponential time that small circuits cannot compute on much more than half of the inputs.

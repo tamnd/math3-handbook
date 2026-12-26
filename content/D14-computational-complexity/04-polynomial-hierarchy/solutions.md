@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:phie-two-oracles
 1. $n_2 > 6$ and $4n^2 < 2^n$. For $n = 7$, $196 > 128$, and for $n = 8$, $256 = 256$. So $n_2 = 9$, with $324 < 512$.
-2. The run of $P_j$ asks words of lengths up to $p_j(n_j)$. A word added at the length $n_i$ with $n_i \leq p_j(n_j)$ could change one of its answers. For an early $j$ with a polynomial of high degree, $p_j(n_j)$ can be larger than $p_{i-1}(n_{i-1})$.
+2. By the condition of stage $j + 1$, $n_{j+1} > p_j(n_j)$. The lengths increase, so $n_i \geq n_{j+1} > p_j(n_j)$. The run of $P_j$ asks only words of lengths up to $p_j(n_j)$, so a word of the length $n_i$, added in a later stage, changes none of its answers.
 3. The least word of length $3$ not asked, which is $010$.
 :::
 

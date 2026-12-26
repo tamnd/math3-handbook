@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-cody-co-yoneda.py in Vietnamese.
+'at the object 0': 'tại vật 0'
+'at the object 1': 'tại vật 1'
+alt:
+  f14-cody-co-yoneda: "Hai hàng các cặp. Hàng trên, tại vật 0, có các cặp (f, p), (f, q), (f, r). Hàng dưới, tại vật 1, có các cặp (1, s) và (1, t). Các mũi tên đi từ (f, p) và từ (f, q) tới (1, s), và một mũi tên đi từ (f, r) tới (1, t). Hai hộp tô nền là các lớp: hộp bên trái chứa ba cặp, hộp bên phải chứa hai cặp."

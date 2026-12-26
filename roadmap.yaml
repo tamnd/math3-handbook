@@ -1010,7 +1010,7 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 577
+    budget: 590
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
     status: writing
@@ -1022,7 +1022,7 @@ volumes:
     budget: 400
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
-    status: planned
+    status: writing
   - code: N25
     title: Differential and Difference Equations in the Complex Domain
     slug: differential-difference-equations-complex-domain
@@ -1753,7 +1753,7 @@ volumes:
     budget: 390
     prerequisites: [T2, N6]
     msc: ["11J"]
-    status: writing
+    status: released
   - code: T9
     title: Sieve Methods
     slug: sieve-methods
@@ -2354,7 +2354,7 @@ volumes:
     budget: 450
     prerequisites: [C4, D3, D12]
     msc: ["90C", "05C", "52B"]
-    status: planned
+    status: writing
   - code: C8
     title: Classical Mechanics
     slug: classical-mechanics

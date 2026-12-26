@@ -365,7 +365,7 @@ entries:
     group: filler
     reason: A word that adds no meaning.
     use: delete, or give a number
-    allow: [very ample]
+    allow: [very ample, very well approximable]
   - phrase: quite
     group: filler
     reason: A word that adds no meaning.
