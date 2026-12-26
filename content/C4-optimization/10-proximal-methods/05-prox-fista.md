@@ -11,6 +11,9 @@ Let $F = f + g$ be as in @eq:prox-composite, and let $x_0 \in \operatorname{dom}
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) , \qquad t_{k+1} = \frac{1 + \sqrt{1 + 4 t_k^2}}{2} , \qquad y_{k+1} = x_{k+1} + \frac{t_k - 1}{t_{k+1}} \big( x_{k+1} - x_k \big) . $$ {#eq:prox-fista}
 :::
 
+::: lean def:prox-fista
+:::
+
 The name stands for the fast iterative shrinkage-thresholding algorithm. With $g = 0$ it is @eq:nest-agd. For the lasso, the first line is the step @eq:prox-ista taken at $y_k$. So a step of FISTA costs the same products with $A$ and $A^{\mathsf T}$ as a step of ISTA, plus $O(n)$ for the momentum.
 
 ::: theorem thm:prox-fista-rate (Rate of FISTA) {lean="none: Mathlib has no convergence rates for accelerated methods"}

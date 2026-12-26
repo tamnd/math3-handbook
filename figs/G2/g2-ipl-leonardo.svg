@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.37pt" height="133.8pt" viewBox="0 0 261.37 133.8">
 <!-- figure g2-ipl-leonardo from figs/G2/g2-ipl-leonardo.py, function leonardo; fig:ipl-leonardo -->
-<metadata id="m3-figure">{"name": "g2-ipl-leonardo", "source": "figs/G2/g2-ipl-leonardo.py", "function": "leonardo", "labels": ["fig:ipl-leonardo"], "sha256": "c901b64727a29a5d173cf6173bc10d027342bc2d794bab7b2aa0d403a36ab8cf", "alt": "Two rosettes. (a) Five hooked blades around a centre, each turned 72 degrees from the last, so the pattern has rotations but no mirror. (b) Five kite shaped petals around a centre, with five dashed mirror lines through the centre, one along each petal and one between each pair of petals."}</metadata>
+<metadata id="m3-figure">{"name": "g2-ipl-leonardo", "source": "figs/G2/g2-ipl-leonardo.py", "function": "leonardo", "labels": ["fig:ipl-leonardo"], "sha256": "4508c7a25aa55d249615d5efed88eaca1f249e979c57c17594e426c1a2f03387", "alt": "Two rosettes. (a) Five hooked blades around a centre, each turned 72 degrees from the last, so the pattern has rotations but no mirror. (b) Five kite shaped petals around a centre, with five dashed mirror lines through the centre; each line runs along one petal and, on the other side of the centre, between two petals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

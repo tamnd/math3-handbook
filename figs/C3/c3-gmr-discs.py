@@ -30,10 +30,11 @@ for rho in (0.5, 0.9):
     assert all(rho**k / 3 <= RES[rho][k] <= rho**k for k in range(1, min(41, len(h))))
 assert first_below(RES[0.5], 1e-6) == 20 and first_below(RES[0.9], 1e-6) == 124
 
-ALT = ("Two panels. (a) The complex plane with two discs about 1, of radius 0.5 and 0.9, and 100 eigenvalues as "
-       "dots on the boundary of each; the larger disc nearly reaches 0. (b) On a log scale against k from 0 to 60: "
-       "the residual for radius 0.5 falls to 10^{-12} by step 40 and the one for radius 0.9 falls to about 10^{-3} "
-       "by step 60; each stays a little below a dashed line, the rate 0.5^k or 0.9^k.")
+ALT = ("Two panels. (a) The complex plane with two discs about 1, of radius 0.5 and 0.9, and 100 eigenvalues as dots "
+       "on the boundary of each; the larger disc nearly reaches 0. (b) On a log scale against k from 0 to 60: the "
+       "residual for radius 0.5 falls to 10^{-12} by step 40 and the one for radius 0.9 falls to about 10^{-3} by "
+       "step 60; the first lies on the dashed line of the rate 0.5^k, and the second a little below the dashed line "
+       "of the rate 0.9^k.")
 
 
 @figure("c3-gmr-discs", size=(WIDE, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

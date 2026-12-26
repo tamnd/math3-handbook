@@ -25,7 +25,7 @@ The boundary of a region of the first type consists of the two graphs and at mos
 A region of the second type, $D = \{(x, y) : c \le y \le d, \ p(y) \le x \le q(y)\}$. For a fixed $y$, the inner integral runs over the segment from $p(y)$ to $q(y)$.
 :::
 
-::: theorem thm:fubini-region (Fubini's theorem on regions between graphs)
+::: theorem thm:fubini-region (Fubini's theorem on regions between graphs) {lean="none: this library has it only for the first type of region and a function that is continuous on the whole plane"}
 Let $f$ be continuous on a region $D$ of the first type. Then
 $$ \iint_D f \, dA = \int_a^b \Big( \int_{g(x)}^{h(x)} f(x, y) \, dy \Big) dx . $$ {#eq:mult-fubini-type-1}
 If $D$ is of the second type, then $\iint_D f \, dA = \int_c^d \int_{p(y)}^{q(y)} f(x, y) \, dx \, dy$.
@@ -35,9 +35,6 @@ If $D$ is of the second type, then $\iint_D f \, dA = \int_c^d \int_{p(y)}^{q(y)
 Choose $c$ and $d$ with $c \le g$ and $h \le d$ on $[a, b]$; they exist because $g$ and $h$ are bounded. Then $D$ lies in the box $Q = [a, b] \times [c, d]$. The function $f_D$ of @def:integral-over-region is integrable on $Q$. Fix $x$ in $[a, b]$. The function $y \mapsto f_D(x, y)$ is $f(x, y)$ on $[g(x), h(x)]$ and 0 elsewhere on $[c, d]$. It is bounded, and it is continuous except perhaps at the two points $g(x)$ and $h(x)$, so it is integrable by @thm:mult-integrable-content-zero, with
 $$ \int_c^d f_D(x, y) \, dy = \int_{g(x)}^{h(x)} f(x, y) \, dy . $$
 So the hypotheses of @thm:fubini-box hold for $f_D$ with $A = [a, b]$ and $B = [c, d]$, and it gives @eq:mult-fubini-type-1. The second type is the same with the roles of $x$ and $y$ exchanged.
-:::
-
-::: lean thm:fubini-region
 :::
 
 For $f = 1$ the theorem gives the area $v(D) = \int_a^b \big( h(x) - g(x) \big) dx$, the formula of N1 for the area between two graphs.

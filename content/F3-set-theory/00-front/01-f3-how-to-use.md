@@ -73,5 +73,5 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The core path, for one semester: Chapters 1 to 3, Sections 4.1 to 4.4 and 5.1 to 5.5, Chapters 6 and 7, and Sections 8.1 to 8.4.
 - The path to the milestone, $\kappa \cdot \kappa = \kappa$ and König's theorem. Sections 1.1 to 1.6 and 2.4 to 2.6, and Chapter 3. Then Sections 4.1 to 4.4, 6.1 to 6.4, 7.1 to 7.4 and 8.1 to 8.4.
 - The path for analysis and algebra, with the axiom of choice and Zorn's lemma. Section 1.6, Sections 3.1 to 3.4 and 4.1 to 4.3, Chapter 7, and Sections 9.1 to 9.3.
-- The path to F9 Forcing: Chapters 1 to 4, Sections 6.1 to 6.4, Chapter 8, Sections 9.4 to 9.6, and Chapter 10.
+- The path to F9 Forcing: Chapters 1 to 4, Sections 5.1 to 5.5, Chapters 6 to 8, Sections 9.1 to 9.7, and Chapter 10. The Lean chapter of F9 also uses Section 11.5.
 - The Lean path: Sections 1.8, 2.8, 3.8, 5.8, 6.8, 7.7 and 8.7, and Chapter 11, after F1, Chapter 12.

@@ -6,7 +6,7 @@ By @thm:cif-weierstrass, a locally uniform limit of holomorphic functions is hol
 
 ## The theorem
 
-::: theorem thm:argp-hurwitz (Hurwitz's theorem)
+::: theorem thm:argp-hurwitz (Hurwitz's theorem) {lean="none: this library has only the case without zeros, not the count of the zeros"}
 Let $U$ be a region, and let $f_n$ be holomorphic on $U$ with $f_n \to f$ locally uniformly on $U$ (@def:cif-locally-uniform). Suppose that $f$ is not identically $0$.
 
 1. If $\bar D(a, r) \subseteq U$ and $f$ has no zero on $C(a, r)$, then there is $N$ such that for $n \ge N$ the functions $f_n$ and $f$ have the same number of zeros in $D(a, r)$, counted with their orders.
@@ -17,9 +17,6 @@ Let $U$ be a region, and let $f_n$ be holomorphic on $U$ with $f_n \to f$ locall
 Part 1. The limit $f$ is holomorphic by @thm:cif-weierstrass. The circle is compact and $|f|$ is continuous and positive on it, so $\delta = \min_{C(a, r)} |f| > 0$. The convergence is uniform on the circle, so there is $N$ with $|f_n(z) - f(z)| < \delta \le |f(z)|$ for $z \in C(a, r)$ and $n \ge N$. By @thm:argp-rouche, $f_n$ and $f$ have the same number of zeros in $D(a, r)$.
 
 Part 2. Suppose that $f(a) = 0$. Since $f$ is not identically $0$ on the region $U$, its zeros are isolated (@prop:cif-zeros-isolated), so there is $r > 0$ with $\bar D(a, r) \subseteq U$ and no zero of $f$ on $\bar D(a, r)$ except $a$. By part 1, $f_n$ has a zero in $D(a, r)$ for large $n$, a contradiction.
-:::
-
-::: lean thm:argp-hurwitz
 :::
 
 We call @thm:argp-hurwitz **Hurwitz's theorem**. Part 1 with small $r$ says that the zeros of $f_n$ converge to the zeros of $f$, and that each zero of $f$ attracts as many zeros of $f_n$ as its order.

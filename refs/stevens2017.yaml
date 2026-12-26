@@ -1,0 +1,12 @@
+key: stevens2017
+type: inproceedings
+authors: [Marc Stevens, Elie Bursztein, Pierre Karpman, Ange Albertini, Yarik Markov]
+title: The first collision for full SHA-1
+booktitle: Advances in Cryptology, CRYPTO 2017
+series: Lecture Notes in Computer Science 10401
+publisher: Springer
+year: 2017
+pages: 570-596
+doi: 10.1007/978-3-319-63688-7_19
+open: false
+note: Two PDF files with the same SHA-1 value, found with about 2^63.1 calls of the compression function of SHA-1, about 6500 CPU years and 100 GPU years.

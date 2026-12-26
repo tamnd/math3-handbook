@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier trên một nhóm"
 source: content/N8-fourier-analysis/10-pontryagin-duality/04-pont-fourier.md
-source_hash: "cbbe5207"
+source_hash: "48b6d8e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,15 +18,12 @@ Với các tọa độ của @thm:pont-dual-examples đây là cột cuối củ
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
 trong đó $\psi \in \hat G$ và $f^*(x) = \overline{f(-x)}$. Công thức thứ nhất là @eq:pont-multiplicative, và các công thức khác suy ra từ định nghĩa và tính bất biến của độ đo.
 
-::: proposition prop:pont-riemann-lebesgue (Bổ đề Riemann-Lebesgue trên $G$)
+::: proposition prop:pont-riemann-lebesgue (Bổ đề Riemann-Lebesgue trên $G$) {lean="none: thư viện này chỉ có cận trên theo chuẩn của `f`, chưa có việc biến đổi triệt tiêu ở vô cực"}
 Cho $f \in L^1(G)$. Khi đó $\hat f$ liên tục trên $\hat G$ với $|\hat f| \le \lVert f \rVert_1$, và nó triệt tiêu tại vô cùng: với mỗi $\varepsilon > 0$ tập $\{ \chi : |\hat f(\chi)| \ge \varepsilon \}$ là compact.
 :::
 
 ::: proof
 Cận trên đúng vì $|\chi| = 1$, và tính liên tục là phần 2 của @prop:pont-gelfand. Cho $D = \hat G \cup \{0\}$ là tập compact theo tôpô yếu-sao trong chứng minh của phần 3. Trên đó $\varphi \mapsto \varphi(f)$ liên tục, với giá trị $0$ tại $\varphi = 0$. Vậy $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ đóng trong $D$, do đó compact, và nó nằm trong $\hat G$.
-:::
-
-::: lean prop:pont-riemann-lebesgue
 :::
 
 Trên $\mathbb{R}^n$ và trên $\mathbb{T}$ đây là bổ đề của các Chương 5 và 1, được chứng minh ở đây mà không dùng hàm trơn. Trên $\mathbb{Z}$ nó chỉ nói rằng $\hat f$ liên tục, vì $\hat{\mathbb{Z}}$ là compact.

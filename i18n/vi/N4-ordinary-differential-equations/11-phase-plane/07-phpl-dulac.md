@@ -1,7 +1,7 @@
 ---
 title: "Loại trừ các quỹ đạo tuần hoàn"
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: "db712da0"
+source_hash: "d46c6fb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phép thử bằng chỉ số không nói gì khi tổng chỉ số của các �
 
 Cho $V \colon W \to \mathbb{R}$ thuộc lớp $C^2$. Hệ $\mathbf{x}' = -\nabla V(\mathbf{x})$ được gọi là một hệ gradient. Các nghiệm của nó chạy xuống dốc trên đồ thị của $V$, cắt ngang các đường mức và theo hướng mà $V$ giảm nhanh nhất.
 
-::: proposition prop:phpl-gradient-no-cycle (Hệ gradient không có quỹ đạo đóng)
+::: proposition prop:phpl-gradient-no-cycle (Hệ gradient không có quỹ đạo đóng) {lean="none: thư viện này chỉ có việc V không tăng dọc theo nghiệm, chưa có tính giảm ngặt và việc không có quỹ đạo đóng"}
 Cho $V \colon W \to \mathbb{R}$ thuộc lớp $C^2$. Dọc theo mỗi nghiệm của $\mathbf{x}' = -\nabla V(\mathbf{x})$ không phải là điểm cân bằng, $V$ giảm ngặt. Vậy hệ không có quỹ đạo đóng nào.
 :::
 
@@ -20,9 +20,6 @@ Cho $V \colon W \to \mathbb{R}$ thuộc lớp $C^2$. Dọc theo mỗi nghiệm c
 Cho $\mathbf{x}$ là một nghiệm. Theo quy tắc dây chuyền
 $$ \frac{d}{dt} V(\mathbf{x}(t)) = \nabla V(\mathbf{x}(t)) \cdot \mathbf{x}'(t) = - \lVert \mathbf{x}'(t) \rVert^2 . $$
 Nếu $\mathbf{x}'(t_0) = \mathbf{0}$ với một $t_0$ nào đó, thì $\mathbf{x}(t_0)$ là một điểm cân bằng, và theo tính duy nhất $\mathbf{x}$ là hằng. Vậy với một nghiệm không phải là điểm cân bằng, đạo hàm âm tại mọi thời điểm, và $V(\mathbf{x}(t))$ giảm ngặt. Nếu một nghiệm như vậy có một chu kỳ $T > 0$, thì $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$, mâu thuẫn với tính giảm ngặt.
-:::
-
-::: lean prop:phpl-gradient-no-cycle
 :::
 
 Để nhận ra một hệ gradient, hãy nhớ lại từ N2 rằng trên một tập mở hình sao, một trường thuộc lớp $C^1$ là một gradient khi và chỉ khi rot vô hướng của nó bằng $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). Vậy khi $W$ là hình sao, hệ @eq:phpl-system là một hệ gradient khi và chỉ khi $\partial f / \partial y = \partial g / \partial x$ trên $W$.

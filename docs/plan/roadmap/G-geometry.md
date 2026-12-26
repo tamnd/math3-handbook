@@ -6,22 +6,22 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 
 | Code | Title | Level | Year | Prerequisites | Pages |
 | --- | --- | --- | --- | --- | --- |
-| G1 | Topology | undergraduate | 2 | N3 | 400 |
+| G1 | Topology | undergraduate | 2 | N3, F3 | 400 |
 | G2 | Classical Geometry | undergraduate | 2 | A2, A3, G24 | 350 |
-| G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 400 |
+| G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 413 |
 | G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 500 |
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
-| G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 450 |
+| G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 467 |
 | G8 | Riemannian Geometry | graduate | | G3, G4, G5 | 450 |
-| G9 | Differential Topology | graduate | | G4, G5 | 400 |
+| G9 | Differential Topology | graduate | | G4, G5 | 507 |
 | G10 | Homotopy Theory | graduate | | G5, A10 | 450 |
-| G11 | Characteristic Classes | graduate | | G5, G8 | 400 |
+| G11 | Characteristic Classes | graduate | | G8 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
-| G13 | Schemes | graduate | | G7, F6 | 500 |
+| G13 | Schemes | graduate | | G7, F6 | 502 |
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
-| G16 | Symplectic Geometry | graduate | | G4, G5 | 450 |
+| G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
 | G18 | Low-Dimensional Topology | graduate | | G9, G17 | 450 |
 | G19 | Étale Cohomology | graduate | | G14 | 450 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,650 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,000 pages (year 2: 3 volumes, 1,150 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,300 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,789 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,030 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,409 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -144,7 +144,7 @@ slug: curves-and-surfaces
 level: undergraduate
 year: 2
 prereqs: [N2, A2]
-pages: 400
+pages: 413
 msc: [53A]
 status: released
 ```
@@ -220,7 +220,7 @@ year: 4
 prereqs: [N5, G4, G5]
 pages: 400
 msc: [30F, 14H]
-status: writing
+status: released
 ```
 
 **Why read it.** A Riemann surface is where a many-valued function, such as the square root, becomes a single-valued one. This volume shows you that compact Riemann surfaces and smooth projective curves are the same objects, and you will use the Riemann-Roch theorem to count the functions with given poles.
@@ -242,9 +242,9 @@ slug: algebraic-varieties
 level: undergraduate
 year: 4
 prereqs: [A7, G1]
-pages: 450
+pages: 467
 msc: [14A, 14H, 14N]
-status: writing
+status: released
 ```
 
 **Why read it.** The solutions of polynomial equations form shapes with their own geometry. This volume teaches you to work with these varieties: to find their dimension, to see where they are singular and to count their intersections, up to the 27 lines on every smooth cubic surface.
@@ -269,7 +269,7 @@ level: graduate
 prereqs: [G3, G4, G5]
 pages: 450
 msc: [53C]
-status: writing
+status: released
 ```
 
 **Why read it.** Riemannian geometry measures lengths and angles on a manifold, and from them curvature. This volume shows you how curvature controls the shape of a space: positive Ricci curvature forces a complete manifold to close up, and nonpositive sectional curvature makes its universal cover a copy of R^n.
@@ -292,9 +292,9 @@ title: Differential Topology
 slug: differential-topology
 level: graduate
 prereqs: [G4, G5]
-pages: 400
+pages: 507
 msc: [57R, 58E]
-status: writing
+status: released
 ```
 
 **Why read it.** How many smooth structures can a sphere carry? This volume gives you the tools that answer such questions: transversality, Morse functions, handles and cobordism. You will see the h-cobordism theorem prove the Poincaré conjecture in high dimensions, and Milnor's exotic 7-spheres.
@@ -341,7 +341,7 @@ code: G11
 title: Characteristic Classes
 slug: characteristic-classes
 level: graduate
-prereqs: [G5, G8]
+prereqs: [G8]
 pages: 400
 msc: [55R, 57R, 19L]
 status: planned
@@ -369,7 +369,7 @@ level: graduate
 prereqs: [G4, G5, A9, N7]
 pages: 450
 msc: [22E, 22C, 17B]
-status: writing
+status: released
 ```
 
 **Why read it.** The symmetries of space form groups that are also manifolds: rotations, Lorentz transformations, unitary matrices. This volume shows you how the Lie algebra codes a whole Lie group, and how the compact Lie groups are classified and represented.
@@ -392,9 +392,9 @@ title: Schemes
 slug: schemes
 level: graduate
 prereqs: [G7, F6]
-pages: 500
+pages: 502
 msc: [14A]
-status: writing
+status: released
 ```
 
 **Why read it.** Schemes put number theory and geometry in one language: the ring of integers and a plane curve become spaces of the same kind. This volume teaches you that language, so that you can read modern algebraic geometry and arithmetic geometry.
@@ -469,7 +469,7 @@ level: graduate
 prereqs: [G5, C8]
 pages: 450
 msc: [53D, 37J]
-status: planned
+status: writing
 ```
 
 **Why read it.** The phase space of classical mechanics carries a symplectic form, and Hamilton's equations give the flows that keep it. This volume shows you that symplectic maps are more rigid than maps that keep volume: a ball does not fit through a thin cylinder by a symplectic map, even when its volume fits.
@@ -494,7 +494,7 @@ level: graduate
 prereqs: [G3, G5, N7]
 pages: 400
 msc: [20F, 57M]
-status: writing
+status: released
 ```
 
 **Why read it.** A finitely generated group is also a metric space, and its geometry at large scale tells you algebraic facts about it. This volume teaches you to see groups this way, and you will prove that a group of polynomial growth has a nilpotent subgroup of finite index.
@@ -1203,7 +1203,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G3 Curves and Surfaces: old chapters 1 and 2 merge into one chapter that recalls the curvature and Frenet frame of N2 (chapter 3), where they have their home now.
 - G4 Manifolds: N2 is a new prerequisite ([32_g4.md](../32_g4.md)), because the change of variables, the forms on open sets of R^n and Stokes' theorem for cubes, on which G4 builds, have their home in N2. Chapters 3 and 4 swap, since the Whitney embedding theorem needs immersions and Sard's theorem; chapter 7 adds Riemannian metrics.
 - G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone. G5 is a new prerequisite ([62_g8.md](../62_g8.md)), because the fundamental group, covering maps and the universal cover have their home there, and the milestone is about a fundamental group.
-- G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem.
+- G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem. The prerequisites are [G8] in place of [G5, G8]: G5 is redundant since G8 takes it, and it stays in the closure.
 - G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30. G5 and N7 are new prerequisites ([67_g12.md](../67_g12.md)). The fundamental group and the universal cover have their home in G5, and the classification of compact groups rests on them. The Peter-Weyl theorem rests on the spectral theorem for compact operators of N7, which also brings the measures of N6.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.
 - G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes. G3 and N7 are new prerequisites ([71_g17.md](../71_g17.md)). The hyperbolic plane, its trigonometry and its isometries have their home in G3, and the hyperbolic groups and the surface groups rest on them. The mean ergodic theorem, weak convergence and the spectrum of a bounded operator have their home in N7, and property (T) and Kesten's criterion rest on them.
@@ -1238,6 +1238,8 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G44 Minimal Surfaces and Scalar Curvature (research): min-max theory, the Willmore conjecture and positive scalar curvature, with the positive mass theorem from old G20.
 
 No volume of the first roadmap is merged or dropped, and no code changes.
+
+**Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: G3 413 (was 400), G7 467 (was 450), G9 507 (was 400), G13 502 (was 500).
 
 **Edges that other shelves should add (D5).** These concepts now have their home on shelf G, and volumes of other shelves that use them should name the G volume as a prerequisite instead of teaching them again:
 

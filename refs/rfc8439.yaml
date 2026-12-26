@@ -1,0 +1,11 @@
+key: rfc8439
+type: report
+authors: [Yoav Nir, Adam Langley]
+title: "ChaCha20 and Poly1305 for IETF Protocols"
+series: Request for Comments 8439
+publisher: Internet Research Task Force
+year: 2018
+doi: 10.17487/RFC8439
+url: https://www.rfc-editor.org/rfc/rfc8439
+open: true
+note: Describes the stream cipher ChaCha20 with a nonce of 96 bits and the authentication code Poly1305, with test vectors for the quarter round and the block function.

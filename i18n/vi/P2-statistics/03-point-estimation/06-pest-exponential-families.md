@@ -1,7 +1,7 @@
 ---
 title: Họ mũ
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "c73d371d"
+source_hash: "129285bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Phân phối beta là một họ hai tham số với $T(x) = (\ln x, \ln(1 - x))
 
 Một mẫu từ một họ mũ lại là một họ mũ, và định lý phân tích nhân tử đọc ra thống kê đủ của nó.
 
-::: proposition prop:pest-expfam-sufficient (Thống kê đủ của một họ mũ)
+::: proposition prop:pest-expfam-sufficient (Thống kê đủ của một họ mũ) {lean="none: thư viện này chỉ có hàm đồng thời của mẫu, chưa có việc vectơ các tổng là thống kê đủ"}
 Cho $X_1, \dots, X_n$ là một mẫu từ một họ mũ $k$ tham số như trong @def:pest-exponential-family. Khi đó mẫu có hàm đồng thời
 $$ \prod_{i=1}^n f(x_i; \theta) = \Big( \prod_{i=1}^n h(x_i) \Big) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \sum_{i=1}^n T_j(x_i) - n B(\theta) \Big) , $$
 và vectơ các tổng $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ đủ cho $\theta$.
@@ -47,9 +47,6 @@ và vectơ các tổng $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ đ�
 
 ::: proof
 Tích của các hàm mũ là hàm mũ của tổng, điều này cho công thức. Nó có dạng $g(t(x); \theta) \, h_n(x)$ của @thm:pest-factorization, với $t(x)$ là vectơ các tổng, $h_n(x) = \prod_i h(x_i)$ và $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
-:::
-
-::: lean prop:pest-expfam-sufficient
 :::
 
 Vậy với mọi $n$, dữ liệu được làm gọn về $k$ số: $\sum_i X_i$ cho các mô hình Bernoulli, Poisson và mũ, $(\sum_i X_i, \sum_i X_i^2)$ cho mô hình chuẩn, và $(\sum_i \ln X_i, \sum_i X_i)$ cho mô hình gamma.

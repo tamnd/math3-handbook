@@ -8,7 +8,7 @@ Can finitely many exponentials with algebraic exponents and algebraic coefficien
 The exponents $0$, $\sqrt[3]{2}$ and $1 + i$ of a sum $\beta_1 + \beta_2e^{\sqrt[3]{2}} + \beta_3e^{1+i}$ are the filled points. The hollow points are their other conjugates over $\mathbb{Q}$, with $\omega = e^{2\pi i/3}$.
 :::
 
-Chapter 3 proved that $e$ and $\pi$ are transcendental. This chapter proves one theorem that contains both results, and that gives the values of $\exp$, $\sin$, $\cos$, $\tan$ and $\log$ at algebraic points in one step.
+Chapter 3 proved that $e$ and $\pi$ are transcendental. This chapter proves one theorem that contains both results, and that settles in one step which values of $\exp$, $\sin$, $\cos$, $\tan$ and $\log$ at algebraic points are transcendental.
 
 ## Goals
 

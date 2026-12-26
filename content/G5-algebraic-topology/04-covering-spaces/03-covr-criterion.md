@@ -46,7 +46,7 @@ The map $\exp \colon \mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ is a covering 
 
 The third application uses that $\pi_1(\mathbb{R}P^2)$ has order $2$, by @prop:svk-surfaces.
 
-::: proposition prop:covr-rp2-circle (Maps of the projective plane to the circle)
+::: proposition prop:covr-rp2-circle (Maps of the projective plane to the circle) {lean="none: the proof needs the fundamental group of the projective plane, which this library has not stated yet"}
 Each map $f \colon \mathbb{R}P^2 \to S^1$ is nullhomotopic.
 :::
 
@@ -60,7 +60,7 @@ The loop of @fig:covr-sphere-rp2 is not nullhomotopic. Its lift from the north p
 
 Two covering spaces $p_1 \colon \tilde{X}_1 \to X$ and $p_2 \colon \tilde{X}_2 \to X$ are isomorphic when there is a homeomorphism $\varphi \colon \tilde{X}_1 \to \tilde{X}_2$ with $p_2 \circ \varphi = p_1$. The map $z \mapsto z^2$ and the map $S^1 \to \mathbb{R}P^1$ of @ex:covr-sphere-projective are isomorphic, by a homeomorphism $\mathbb{R}P^1 \cong S^1$.
 
-::: proposition prop:covr-isomorphic (When two covering spaces are isomorphic)
+::: proposition prop:covr-isomorphic (When two covering spaces are isomorphic) {lean="none: this library has not stated it yet"}
 Let $X$ be path-connected and locally path-connected, and let $p_1 \colon (\tilde{X}_1, \tilde{x}_1) \to (X, x_0)$ and $p_2 \colon (\tilde{X}_2, \tilde{x}_2) \to (X, x_0)$ be covering maps with $\tilde{X}_1$ and $\tilde{X}_2$ path-connected. There is an isomorphism $\varphi$ with $\varphi(\tilde{x}_1) = \tilde{x}_2$ if and only if
 $$ p_{1*} \pi_1(\tilde{X}_1, \tilde{x}_1) = p_{2*} \pi_1(\tilde{X}_2, \tilde{x}_2) . $$ {#eq:covr-same-subgroup}
 Without the basepoints, $\tilde{X}_1$ and $\tilde{X}_2$ are isomorphic if and only if the two subgroups are conjugate in $\pi_1(X, x_0)$.

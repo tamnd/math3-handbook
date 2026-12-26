@@ -1,0 +1,12 @@
+key: wegman1981
+type: article
+authors: [Mark N. Wegman, J. Lawrence Carter]
+title: New hash functions and their use in authentication and set equality
+venue: Journal of Computer and System Sciences
+volume: "22"
+number: "3"
+pages: 265-279
+year: 1981
+doi: 10.1016/0022-0000(81)90033-7
+open: false
+note: Strongly universal classes of hash functions, and their use for authentication with a key that is used for one message, whose forgery probability does not depend on the time of the adversary.

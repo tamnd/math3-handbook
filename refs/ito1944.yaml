@@ -1,0 +1,11 @@
+key: ito1944
+type: article
+authors: [Kiyosi Itô]
+title: Stochastic integral
+journal: Proceedings of the Imperial Academy
+volume: 20
+year: 1944
+pages: 519-524
+doi: 10.3792/pia/1195572786
+open: true
+note: Defines the integral of a nonanticipating random function against Brownian motion, the start of stochastic calculus.

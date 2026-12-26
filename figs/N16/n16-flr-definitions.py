@@ -26,8 +26,8 @@ for i, a in enumerate(KEYS):
 
 ALT = ("Four boxes at the corners of a rectangle. An arrow from the Følner sequence to the invariant mean has the "
        "label Banach limit. An arrow from the mean to Reiter's condition has the label separation. An arrow from "
-       "there to the finite sets has the label level sets of p. An arrow from the finite sets back to the Følner "
-       "sequence has the label larger and larger K.")
+       "there to the finite sets has the label: the sets where p is larger than t. An arrow from the finite sets "
+       "back to the Følner sequence has the label larger and larger K.")
 
 
 @figure("n16-flr-definitions", size=(FULL * 0.95, 2.1), aspect="auto", alt=ALT)

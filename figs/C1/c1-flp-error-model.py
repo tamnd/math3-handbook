@@ -26,8 +26,8 @@ Y, YH = (6.8, 0.6), (8.0, 1.6)
 assert all(inside(p, *L) for p in (X, XH)) and all(inside(p, *R) for p in (Y, YH))
 
 ALT = ("Two ovals, the data on the left and the results on the right. In the left oval are the points x and x-hat, "
-       "joined by a short brace marked backward error. In the right oval are f(x) and y-hat, joined by a brace marked "
-       "forward error. A solid arrow f goes from x to f(x), a second solid arrow f goes from x-hat to y-hat, and a "
+       "joined by a dotted line marked backward. In the right oval are f(x) and y-hat, joined by a dotted line "
+       "marked forward. A solid arrow f goes from x to f(x), a second solid arrow f goes from x-hat to y-hat, and a "
        "dashed accent arrow, the computed f-hat, goes from x to y-hat.")
 
 

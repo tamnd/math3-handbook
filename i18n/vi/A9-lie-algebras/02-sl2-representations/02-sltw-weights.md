@@ -1,7 +1,7 @@
 ---
 title: "Trọng và vectơ nguyên thủy"
 source: content/A9-lie-algebras/02-sl2-representations/02-sltw-weights.md
-source_hash: "cf85c105"
+source_hash: "8e0e5d5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Trong $\mathbb{C}^2 \otimes \mathbb{C}^2$ viết $x, y$ cho cơ sở của mỗi
 
 ## Chuyển e qua f
 
-::: lemma lem:sltw-commutation (Các quy tắc giao hoán)
+::: lemma lem:sltw-commutation (Các quy tắc giao hoán) {lean="none: thư viện này chỉ có tác động lên một vectơ nguyên thuỷ, chưa có các quy tắc cho toán tử"}
 Trong đại số các toán tử tuyến tính trên một môđun $V$ trên $\mathfrak{sl}_2$, với mọi số nguyên $k \ge 1$,
 $$ [h, f^k] = -2k f^k, \qquad [e, f^k] = k f^{k-1}(h - k + 1) . $$ {#eq:sltw-commutation}
 :::
@@ -75,9 +75,6 @@ Cả hai quy tắc dùng đồng nhất thức $[a, bc] = [a, b]c + b[a, c]$ cho
 Giả sử chúng đúng với $k$. Với quy tắc thứ nhất, $[h, f^{k+1}] = [h, f^k]f + f^k[h, f] = -2kf^{k+1} - 2f^{k+1} = -2(k+1)f^{k+1}$. Với quy tắc thứ hai,
 $$ [e, f^{k+1}] = [e, f^k]f + f^k[e, f] = kf^{k-1}(h - k + 1)f + f^kh . $$
 Vì $hf = fh - 2f = f(h - 2)$, số hạng thứ nhất là $kf^k(h - 2 - k + 1) = kf^k(h - k - 1)$. Tổng là $f^k(kh - k(k + 1) + h) = (k + 1)f^k(h - k)$, tức quy tắc cho $k + 1$.
-:::
-
-::: lean lem:sltw-commutation
 :::
 
 Chứng minh không dùng phép chia, nên bổ đề đúng trên mọi trường. Trên một vectơ nguyên thủy $v$ có trọng $\lambda$ số hạng $f^kev$ bằng $0$, và quy tắc thứ hai trở thành

@@ -8,7 +8,7 @@ One source sends one of four symbols at each time, each with the probability $\f
 The two laws. The width of a bar is the probability of a symbol, and its height is the information in bits. The area is the mean information of one symbol, and it is $2$ bits on both sides.
 :::
 
-In 1959 Meshalkin found such a dictionary for these two sources. In 1970 Ornstein proved that there is one for each two sources of this kind with the same mean information. So the entropy decides when two two-sided Bernoulli shifts are the same system. This chapter gives the first dictionary in full, and proves the second theorem from one lemma that we state with its source.
+In 1959 Meshalkin found such a dictionary for these two sources. In 1970 Ornstein proved that there is one for any two sources of this kind with the same mean information. So the entropy decides when two two-sided Bernoulli shifts are the same system. This chapter gives the first dictionary in full, and proves the second theorem from one lemma that we state with its source.
 
 ## Goals
 
@@ -25,4 +25,4 @@ After this chapter you can:
 
 From this volume you need factors and standard spaces (@def:mps-factor, @def:mps-standard, @lem:mps-inverse), weak mixing (@thm:wmx-forms), the space of the invariant measures (@prop:uqe-set), and entropy (@thm:kse-entropy-rules, @prop:kse-rate, @thm:kse-kolmogorov-sinai). From P3 you need the reflection principle for a walk (@thm:brown-walk-reflection), and from N3 the theorem of Baire (@cor:baire-category).
 
-All shifts in this chapter are two-sided, unless we say so. For a finite set $A$ the shift $\sigma$ acts on $A^{\mathbb{Z}}$, and $p^{\mathbb{Z}}$ is the measure on $A^{\mathbb{Z}}$ that makes the symbols independent with the law $p$. We call the system $(A^{\mathbb{Z}}, p^{\mathbb{Z}}, \sigma)$ the shift of $p$. For $A = \{0, \dots, k - 1\}$ this is the measure $\mu_p$ on $\Sigma_k^{\pm}$ of @def:mps-bernoulli. Laws of symbols have positive probabilities, so no symbol is void. Logarithms are natural, and "bits" means that we divide by $\log 2$. A first reading can take @thm:orn-sinai as a fact.
+All shifts in this chapter are two-sided, unless we say otherwise. For a finite set $A$ the shift $\sigma$ acts on $A^{\mathbb{Z}}$, and $p^{\mathbb{Z}}$ is the measure on $A^{\mathbb{Z}}$ that makes the symbols independent with the law $p$. We call the system $(A^{\mathbb{Z}}, p^{\mathbb{Z}}, \sigma)$ the shift of $p$. For $A = \{0, \dots, k - 1\}$ this is the measure $\mu_p$ on $\Sigma_k^{\pm}$ of @def:mps-bernoulli. Laws of symbols have positive probabilities, so no symbol is void. Logarithms are natural, and "bits" means that we divide by $\log 2$. A first reading can take @thm:orn-sinai as a fact.

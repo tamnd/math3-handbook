@@ -1,0 +1,12 @@
+key: shannon1951
+type: article
+authors: [Claude E. Shannon]
+title: Prediction and entropy of printed English
+journal: Bell System Technical Journal
+volume: 30
+number: 1
+year: 1951
+pages: 50-64
+doi: 10.1002/j.1538-7305.1951.tb01366.x
+open: false
+note: Estimates the entropy of one letter of English text from tables of the frequencies of letters, short blocks and words and from people who guess the next letter, and finds a value of the order of one bit for long contexts.

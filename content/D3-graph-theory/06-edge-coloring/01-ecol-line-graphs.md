@@ -34,15 +34,12 @@ Both conditions say that two edges with a common end get different colors.
 
 So the results of D1 and Chapter 5 on vertex colorings apply to line graphs. The first one is the greedy bound.
 
-::: proposition prop:ecol-greedy-bound (The greedy bound for edges)
+::: proposition prop:ecol-greedy-bound (The greedy bound for edges) {lean="none: this library has only the lower bound, not the greedy upper bound"}
 Every graph $G$ with at least one edge has $\Delta(G) \le \chi'(G) \le 2\Delta(G) - 1$.
 :::
 
 ::: proof
 The $\Delta(G)$ edges at a vertex of largest degree form a clique in $L(G)$, so they need different colors. For the upper bound, each vertex $uv$ of $L(G)$ has degree $d(u) + d(v) - 2 \le 2\Delta(G) - 2$. By @thm:greedy-bound, greedy coloring of $L(G)$ uses at most $\Delta(L(G)) + 1 \le 2\Delta(G) - 1$ colors.
-:::
-
-::: lean prop:ecol-greedy-bound
 :::
 
 The upper bound is far from the truth. A clique of $L(G)$ is a set of edges that pairwise share an end. Such a set lies at one vertex or forms a triangle, as you show in @exr:ecol-line-k4. So $\omega(L(G)) = \Delta(G)$ when $\Delta(G) \ge 3$. Vizing's theorem then says that a line graph $H$ has $\chi(H) \le \omega(H) + 1$. For general graphs, Chapter 5 showed that $\chi$ can be far above $\omega$.

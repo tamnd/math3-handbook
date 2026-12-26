@@ -47,13 +47,14 @@ for a in STARTS:
 assert [len(o) for o in ORBS] == [4, 3]
 
 ALT = ("A parabola through the origin in the accent colour. A straight line of negative slope through the origin, "
-       "drawn light, and four curves drawn darker and darker, each closer to the parabola; the last is hard to tell "
-       "from it. Arrows lead from two points of the straight line to their images on the later curves.")
+       "drawn light, and four curves drawn darker and darker, each closer to the parabola; the third and the fourth "
+       "lie so close that the parabola hides them. Arrows lead from two points of the straight line to their images "
+       "on the later curves.")
 
 
 @figure("n10-stm-graph-transform", size=(3.3, 2.5), aspect="auto", alt=ALT)
 def graph_transform(c):
-    c.view(-2.2, 2.2, -1.2, 4.6)
+    c.view(-2.2, 2.35, -1.2, 4.95)
     c.axes(-2.2, 2.2, -1.2, 4.6, xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4], over=0.1)
     for k, s in enumerate(SIG):
         c.function(s, -2.2, 2.2, n=441, ymax=4.45, color=tint("ink", 0.8 - 0.17 * k), width=style.VECTOR)

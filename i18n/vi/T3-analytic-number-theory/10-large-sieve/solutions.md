@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/10-large-sieve/solutions.md
-source_hash: "8cb440a6"
+source_hash: "25b0a7ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Một phân số $\frac aq$ không phải số nguyên có khoảng cách tới 
 1. Lấy $a_n = e(-n\alpha_1)$. Khi đó $|S(\alpha_1)|^2 = N^2 = N \sum |a_n|^2$, và do đó $\Delta \ge N$. Bây giờ chỉ lấy một hệ số khác 0. Khi đó $|S(\alpha_r)|^2 = \sum |a_n|^2$ với mỗi $r$, và do đó $\Delta \ge R$.
 2. Đặt $R = \lfloor \frac1\delta \rfloor \ge 2$ và $\alpha_r = \frac rR$. Các khoảng cách ít nhất là $\frac1R \ge \delta$. Theo phần 1, $\Delta \ge R > \frac1\delta - 1$.
 
-Vậy một hằng số đúng cho mọi hệ điểm có khoảng cách $\delta$ ít nhất bằng $\max(N, \frac1\delta - 1)$. Số này ít nhất bằng một nửa hằng số $N + \frac1\delta - 1$.
+Vậy một hằng số đúng cho mọi hệ điểm cách nhau ít nhất $\delta$ phải ít nhất bằng $\max(N, \frac1\delta - 1)$. Số này ít nhất bằng một nửa hằng số $N + \frac1\delta - 1$.
 :::
 
 ::: solution exr:anls-two-rows
@@ -145,7 +145,7 @@ Các số hạng với $k \ge 1$ là $\frac1{\sqrt p} (k + \frac ap)^{-1/2}$. T�
 $$ \sum_{\chi \bmod p} \Big| \sum_a \chi(a) w_a \Big|^2 = (p - 1) \sum_{a = 1}^{p - 1} w_a^2 . $$
 Ở đây $\sum_a w_a^2 = \sum_a \frac1a + O\big( p^{-1/2} \sum_a a^{-1/2} \big) + O(1) = \log p + O(1)$. Đặc trưng chính cho $\big( \sum_a w_a \big)^2 = O(\sqrt p)^2 = O(p)$. Ta trừ nó đi và được $p \log p + O(p)$.
 
-Vậy $|L(\frac12, \chi)|$ vào khoảng $\sqrt{\log p}$ theo trung bình bình phương trên các đặc trưng, cũng như $\zeta$ trên đường thẳng.
+Vậy căn bậc hai của trung bình bình phương của $|L(\frac12, \chi)|$ trên các đặc trưng vào khoảng $\sqrt{\log p}$, cũng như với $\zeta$ trên đường thẳng.
 :::
 
 ::: solution exr:anls-one-modulus

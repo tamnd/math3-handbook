@@ -4,7 +4,7 @@ title: "The rules"
 
 A judgement of the calculus has two parts on the left. The context $\Gamma$ holds the local variables, as in Chapter 7. The global environment holds the constants, with their types and, for a definition, its value.
 
-::: definition def:cic-environment (Global environment)
+::: definition def:cic-environment (Global environment) {lean="none: this library has only environments for a fragment with Nat built in, not inductive declarations"}
 A **global environment** $\mathcal{E}$ is a finite list of declarations, each of one of three kinds:
 
 1. an axiom $c : A$;
@@ -14,12 +14,9 @@ A **global environment** $\mathcal{E}$ is a finite list of declarations, each of
 A name is declared at most once, and each declaration uses only the constants declared before it. The environment is well formed when, for each declaration, $A$ is a type and $t : A$ in the environment before it, and each inductive declaration satisfies @def:cic-inductive there.
 :::
 
-::: lean def:cic-environment
-:::
-
 The constants of an environment have closed types, so a constant can be used in each context. A definition $c : A := t$ gives the δ-step $c \to_\delta t$.
 
-::: definition def:cic-judgement (The rules)
+::: definition def:cic-judgement (The rules) {lean="none: this library has only a fragment with simple types, not the sorts and the dependent types of the book"}
 The sorts are $\mathrm{Sort}\,u$ for $u = 0, 1, 2, \dots$, with $\mathrm{Prop} = \mathrm{Sort}\,0$ and $\mathrm{Type}\,u = \mathrm{Sort}\,(u+1)$. Let $\mathrm{imax}(u, 0) = 0$ and $\mathrm{imax}(u, v) = \max(u, v)$ for $v > 0$. The terms are those of @def:dept-pts with constants added:
 $$ t ::= x \mid c \mid \mathrm{Sort}\,u \mid \Pi x{:}t.t \mid \lambda x{:}t.t \mid t\,t. $$
 The judgement $\mathcal{E}; \Gamma \vdash t : A$ is given by the rules
@@ -32,9 +29,6 @@ where $\mathcal{E}$ is well formed, $\Gamma$ is a well-formed context in $\mathc
 2. the δ-steps $c \to_\delta t$ for each definition $c : A := t$ of $\mathcal{E}$;
 3. the ι-steps of the recursors of $\mathcal{E}$, as in @def:indt-recursor;
 4. the η-equations $\lambda x{:}A.f\,x \equiv f$, where $x$ is not free in $f$.
-:::
-
-::: lean def:cic-judgement
 :::
 
 The rules for sorts, Π, λ and application are those of the pure type system with the sorts $\mathrm{Sort}\,u$, the axioms $\mathrm{Sort}\,u : \mathrm{Sort}\,(u+1)$ and the rules $(u, v, \mathrm{imax}(u, v))$. The rule for Π has two cases. If $B$ is a proposition, then $v = 0$ and $\Pi x{:}A.B$ is a proposition, whatever the sort of $A$: this is the impredicativity of `Prop`, the rule $(\square, *)$ of the calculus of constructions. Otherwise the level is the maximum, and the hierarchy above `Prop` is predicative: $\Pi x{:}\mathrm{Type}.\,x$ has the type $\mathrm{Type}\,1$, not $\mathrm{Type}$. The axiom $\mathrm{Sort}\,u : \mathrm{Sort}\,u$ would give the paradox of Girard, which Chapter 10 builds.

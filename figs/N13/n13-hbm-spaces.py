@@ -25,8 +25,9 @@ assert min(VALUES) > 0.25
 for big in (10, 100, 1000):
     assert osc(lambda x, big=big: math.log(big - math.log(x))) < 2 / big
 
-ALT = ("An oval for the space L^p contains an oval for BMO. In BMO there are two ovals that overlap, one for L-infinity and one "
-       "for VMO. The functions 1_{x > 0} log|x|, log|x|, sin log|x| and log log(1/|x|) stand in the four gaps.")
+ALT = ("An oval for the space L^p contains an oval for BMO. In BMO there are two ovals that overlap, one for "
+       "L-infinity and one for VMO. The functions 1_{x > 0} log|x|, log|x|, sin log|x| and log log(1/|x|) stand in "
+       "the four gaps, and C_c^infinity stands in the part that L-infinity and VMO share.")
 
 
 def oval(x, y, a, b):

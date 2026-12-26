@@ -1,0 +1,12 @@
+key: wang2005
+type: inproceedings
+authors: [Xiaoyun Wang, Hongbo Yu]
+title: How to break MD5 and other hash functions
+booktitle: Advances in Cryptology, EUROCRYPT 2005
+series: Lecture Notes in Computer Science 3494
+publisher: Springer
+year: 2005
+pages: 19-35
+doi: 10.1007/11426639_2
+open: false
+note: The differential method behind the collisions of MD5 that Wang and her coauthors first announced in August 2004, with the conditions on the message words that make the differences cancel.

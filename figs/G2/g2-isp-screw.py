@@ -37,7 +37,7 @@ for k in range(N + 1):
 
 ALT = ("A vertical axis labelled l with seven triangles stacked around it. Each triangle is the one below it turned "
        "by a sixth of a full turn about the axis and lifted by the same step, so the seventh lies straight above the "
-       "first, which is shaded darker. A grey helix passes through one vertex of each triangle.")
+       "first, which is orange; the other six are blue. A grey helix passes through one vertex of each triangle.")
 
 
 @figure("g2-isp-screw", size=(2.6, 3.2), view=(-60, 12), alt=ALT)

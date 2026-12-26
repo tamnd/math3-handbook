@@ -21,4 +21,4 @@ Birch and Swinnerton-Dyer compared the counts modulo $p$ with the rank of the gr
 
 On the side of the curve there are two more factors, the length of a period and one integer for each of finitely many primes.
 
-For the number field each line is a theorem. For the curve even the finiteness in the fifth line is open in general.
+For the number field each line is a theorem. For the curve even the finiteness in the fifth line has no refereed proof in general, as of December 2026. A preprint of OpenAI, dated December 19, 2026, claims it for every elliptic curve over a number field [@openai2026dd]. It is not refereed at the time of writing, and this chapter does not use it.

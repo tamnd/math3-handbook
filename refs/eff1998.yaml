@@ -1,0 +1,11 @@
+key: eff1998
+type: web
+authors: [Electronic Frontier Foundation]
+last_names: [EFF]
+title: "Frequently Asked Questions (FAQ) About the Electronic Frontier Foundation's DES Cracker Machine"
+publisher: Electronic Frontier Foundation
+year: 1998
+url: https://w2.eff.org/Privacy/Crypto/Crypto_misc/DESCracker/HTML/19980716_eff_des_faq.html
+accessed: 2026-12-25
+open: true
+note: States the cost of the machine, under 250,000 dollars, and the 56 hours of its search for a key in July 1998.

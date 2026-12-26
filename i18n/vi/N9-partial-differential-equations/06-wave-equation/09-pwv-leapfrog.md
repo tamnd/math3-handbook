@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ nhảy cóc"
 source: content/N9-partial-differential-equations/06-wave-equation/09-pwv-leapfrog.md
-source_hash: "8c9d2c88"
+source_hash: "3e4ce5b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Với một hàng $V = (V_j)_{j \in \mathbb{Z}}$, đặt $\lVert V \rVert = \big
 $$ \lVert U^k \rVert \le Ck \big( \lVert U^0 \rVert + \lVert U^1 \rVert \big) \qquad \text{với mọi } k \ge 1 \text{ và mọi hàng } U^0, U^1 . $$ {#eq:pwv-stable}
 Phải cho phép một thừa số $k$. Lược đồ có nghiệm $U_j^k = k$, giống như $u = t$, và các sóng dài có chuẩn hữu hạn đến gần nghiệm này.
 
-::: proposition prop:pwv-leapfrog (Lược đồ nhảy cóc trên một đường thẳng)
+::: proposition prop:pwv-leapfrog (Lược đồ nhảy cóc trên một đường thẳng) {lean="none: thư viện này chỉ có một nghiệm tăng của lược đồ, chưa có cận cho tính ổn định"}
 Cho $\lambda > 0$. Đặt $q = 1$ nếu $\lambda \le 1$, và $q = \big( \lambda + \sqrt{\lambda^2 - 1} \, \big)^2$ nếu $\lambda > 1$.
 
 1. Cho $\lambda = 1$, cho $g$ và $h$ liên tục, và cho $u$ xác định bởi công thức d'Alembert. Nếu $U_j^0 = g(j\delta)$ và $U_j^1 = u(j\delta, \tau)$ với mọi $j$ thì $U_j^k = u(j\delta, k\tau)$ với mọi $j \in \mathbb{Z}$ và $k \ge 0$.
@@ -69,9 +69,6 @@ $$ 2\lambda^2 - 1 + \sqrt{(2\lambda^2 - 1)^2 - 1} = 2\lambda^2 - 1 + 2\lambda \s
 Khi $\lambda \le 1$ ta có $-1 \le p \le 1$ với mọi $\theta$. Vậy trong mọi trường hợp $|z_1|, |z_2| \le q$. Do đó $|S_k| \le kq^{k-1}$ và $|S_{k-1}| \le kq^{k-1}$, và phần 2 suy ra từ @eq:pwv-leapfrog-solution và đẳng thức Parseval.
 
 *Phần 3.* Tại $\theta = \pi$, nghiệm có giá trị tuyệt đối $q$ là số âm. Vậy $U_j^k = (-1)^j (-q)^k$ là nghiệm của lược đồ, điều mà ta cũng có thể kiểm tra trực tiếp. Chuẩn của nó không hữu hạn. Với khẳng định thứ hai, cho $1 < q' < q$, và gọi $z(\theta)$ là nghiệm có giá trị tuyệt đối lớn hơn. Hàm này liên tục gần $\theta = \pi$. Vậy có một số $\varepsilon > 0$ với $|z(\theta)| \ge q'$ khi $\pi - \varepsilon \le |\theta| \le \pi$. Đặt $\hat U^0 = 1$ tại các $\theta$ này và bằng $0$ ở những chỗ khác, và $\hat U^1 = z\hat U^0$. Các hệ số Fourier của các hàm này là những hàng có chuẩn hữu hạn. Theo hệ thức truy hồi, $\hat U^k = z^k \hat U^0$, và đẳng thức Parseval cho khẳng định.
-:::
-
-::: lean prop:pwv-leapfrog
 :::
 
 ::: example ex:pwv-courant (Một số Courant lớn hơn năm phần trăm)

@@ -8,7 +8,7 @@ Let $Q \ge 3$. Find all pairs of fractions with denominators up to $Q$ that have
 
 ::: exercise exr:anls-lower {level=1}
 1. Show that the best constant $\Delta$ in @eq:anls-ls satisfies $\Delta \ge N$ and $\Delta \ge R$.
-2. Let $0 < \delta \le \frac12$. Find points with the distance $\delta$ and $\Delta > \frac1\delta - 1$ for every $N$.
+2. Let $0 < \delta \le \frac12$. Find points with distances of at least $\delta$ and $\Delta > \frac1\delta - 1$ for every $N$.
 :::
 
 ::: exercise exr:anls-two-rows {level=1}

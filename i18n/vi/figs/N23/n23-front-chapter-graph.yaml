@@ -1,0 +1,21 @@
+# The labels of figs/N23/n23-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'Part V': 'Phần V'
+'1 Gamma': '1 Gamma'
+'2 Euler-Maclaurin': '2 Euler-Maclaurin'
+'3 Summability': '3 Khả tổng'
+'4 Tauberian': '4 Định lý Tauber'
+'5 Expansions': '5 Khai triển'
+'6 Saddle points': '6 Điểm yên ngựa'
+'7 Hypergeometric': '7 Siêu bội'
+'8 Orthogonal': '8 Trực giao'
+'9 Bessel': '9 Bessel'
+'10 Laplace': '10 Laplace'
+'11 Mellin, Hankel': '11 Mellin, Hankel'
+'12 Alternation': '12 Luân phiên'
+'13 Rates': '13 Tốc độ'
+alt:
+  n23-front-chapter-graph: "Mười ba hộp nhỏ, mỗi hộp cho một chương của cuốn sách, ghi số chương và một tên ngắn, nằm trong năm khung có nhãn ứng với năm phần. Hộp của Chương 4, nơi có mọi mục nằm trên đường ngắn nhất đến cột mốc, được tô nền. Phần I ở phía trên bên trái có hai cột: Chương 3 ở trên Chương 2, và Chương 4 ở trên Chương 1. Phần V ở bên dưới là một hàng gồm Chương 12 và 13. Phần II ở giữa có Chương 6 ở trên Chương 5. Phần III ở bên phải Phần II là một cột gồm Chương 9, 8 và 7 từ trên xuống dưới. Phần IV ở ngoài cùng bên phải có Chương 11 ở trên Chương 10. Có các mũi tên đi lên từ 2 đến 3, từ 5 đến 6, từ 7 đến 8 và từ 8 đến 9. Có các mũi tên sang phải từ 1 đến 5, từ 8 đến 10, từ 9 đến 11 và từ 12 đến 13. Hai mũi tên rời 2: một mũi tên chạy phía trên Chương 1 đến 6, và một mũi tên chạy bên dưới Phần I và Phần II đến 7. Một mũi tên từ 5 đi xuống 7, và một mũi tên từ 6 đi xuống 8. Không mũi tên nào chạm Chương 4."

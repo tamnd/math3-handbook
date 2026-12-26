@@ -42,11 +42,8 @@ Show that $\operatorname{PP}(1, b, c) = \binom{b + c}{b}$ in two ways: by the pa
 Prove $\det(C_{i+j+1})_{i,j=0}^{n-1} = 1$ with the sources $A_i = (-2i, 0)$ and the sinks $B_j = (2j + 2, 0)$. Then check $\det(C_{i+j+2})_{i,j=0}^{n-1} = n + 1$ for $n \le 4$ by computer.
 :::
 
-::: exercise exr:lgv-other-involution {level=3 lean=true}
+::: exercise exr:lgv-other-involution {level=3}
 Prove @thm:lgv-lemma with another involution. Fix a topological order. In a family where two paths meet, let $v$ be the first vertex in this order that lies on two or more paths. Let $i < j$ be the two least indices of paths through $v$, and swap the tails of $P_i$ and $P_j$ at $v$. Show that this map is an involution that keeps the weight and reverses the sign.
-:::
-
-::: lean exr:lgv-other-involution
 :::
 
 ::: exercise exr:lgv-macmahon-two {level=3 compute=true}

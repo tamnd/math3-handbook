@@ -11,6 +11,9 @@ Let $f$ be convex and L-smooth, and let $x_0 \in \mathbb{R}^n$. The **accelerate
 $$ x_{k+1} = y_k - \frac1L \nabla f(y_k), \qquad t_{k+1} = \frac{1 + \sqrt{1 + 4 t_k^2}}{2}, \qquad y_{k+1} = x_{k+1} + \frac{t_k - 1}{t_{k+1}} \big( x_{k+1} - x_k \big) . $$ {#eq:nest-agd}
 :::
 
+::: lean def:nest-accelerated
+:::
+
 It is also called Nesterov's method. We use the form of Beck and Teboulle [@beck2009], who use it with a prox step in FISTA (Chapter 10). The point $y_k$ is the extrapolated point. The number $m_k = (t_k - 1)/t_{k+1}$ is the [[momentum-coefficient|momentum]] of step $k$.
 
 The heavy ball @eq:nest-heavy-ball takes the gradient at $x_k$. Nesterov's method first moves with the momentum to $y_k = x_k + m_{k-1}(x_k - x_{k-1})$ and then corrects the move with the gradient there. If the momentum carries the iterate too far up a wall of the valley, the gradient at $y_k$ sees the wall and pushes back.
@@ -32,6 +35,9 @@ $$ \frac{k + 2}{2} \le t_k \le k + 1 . $$ {#eq:nest-t-bounds}
 The number $t_{k+1}$ is the larger root of $s^2 - s - t_k^2 = 0$, since the roots are $(1 \pm \sqrt{1 + 4t_k^2})/2$. This is @eq:nest-t-identity.
 
 For the bounds, use induction. They hold for $t_0 = 1$. Since $\sqrt{1 + 4t^2} \ge 2t$ for $t \ge 0$, we have $t_{k+1} \ge (1 + 2t_k)/2 = t_k + \frac12$. Since $\sqrt{1 + 4t^2} \le 1 + 2t$, we have $t_{k+1} \le t_k + 1$. Add these steps to $t_0 = 1$.
+:::
+
+::: lean prop:nest-t-sequence
 :::
 
 The test `TestTSequence` checks @eq:nest-t-identity for $k \le 1000$, and @exr:nest-lean-t-sequence proves it in Lean. With $t_k \approx (k + 2)/2$, the momentum is

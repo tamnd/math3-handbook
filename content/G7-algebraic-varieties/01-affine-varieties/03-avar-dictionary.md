@@ -26,7 +26,7 @@ We can speak of zero sets and ideals inside $X$, with $k[X]$ in place of the pol
 $$ V(J) = \{ p \in X : f(p) = 0 \text{ for all } f \in J \} , \qquad I_X(Y) = \{ f \in k[X] : f(q) = 0 \text{ for all } q \in Y \} . $$ {#eq:avar-relative}
 For a point $p \in X$ let $\mathfrak{m}_p = I_X(\{p\})$, the kernel of the evaluation $k[X] \to k$, $f \mapsto f(p)$. Since $k[X]/\mathfrak{m}_p \cong k$ is a field, $\mathfrak{m}_p$ is a maximal ideal.
 
-::: theorem thm:avar-dictionary (The dictionary of an affine variety)
+::: theorem thm:avar-dictionary (The dictionary of an affine variety) {lean="none: this library has only the radical and the maximal ideals for the whole affine space, not the dictionary of a general affine variety"}
 Let $X \subseteq \mathbb{A}^n$ be an affine variety.
 
 1. For every ideal $J$ of $k[X]$, $I_X(V(J)) = \operatorname{rad}(J)$. The maps $J \mapsto V(J)$ and $Y \mapsto I_X(Y)$ are inverse bijections between the radical ideals of $k[X]$ and the closed subvarieties of $X$. Both reverse inclusions.
@@ -45,9 +45,6 @@ Let $P = k[x_1, \dots, x_n]$, and let $\pi : P \to k[X]$ be the quotient map. Fo
 3. The preimage under $\pi$ gives a bijection from the maximal ideals of $k[X]$ to the maximal ideals of $P$ that contain $I(X)$. The maximal ideals of $P$ are the ideals $I(\{p\})$ with $p \in \mathbb{A}^n$, one for each point. Such an ideal contains $I(X)$ exactly when $p \in V(I(X)) = X$, and then it is $\pi^{-1}(\mathfrak{m}_p)$.
 
 4. In part 2 the ring $P/I(Y)$ is $k[Y]$, and the inverse of the isomorphism is the restriction of functions.
-:::
-
-::: lean thm:avar-dictionary
 :::
 
 The theorem has a short form:

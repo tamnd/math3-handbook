@@ -1,7 +1,7 @@
 ---
 title: Lưới và bộ lọc là một lý thuyết
 source: content/G1-topology/08-filters-nets/04-fil-nets-filters.md
-source_hash: "3d8cf271"
+source_hash: "6a9d286a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các phần đuôi của dãy $x_n = (1/n) (\cos n, \sin n)$, dãy này xoắn �
 
 *Lưới của một bộ lọc.* Cho $\mathcal{F}$ là một bộ lọc trên $X$. Cho $D_{\mathcal{F}}$ là tập các cặp $(x, A)$ với $A \in \mathcal{F}$ và $x \in A$, và đặt $(x, A) \le (y, B)$ khi $B \subseteq A$. Quan hệ này phản xạ và bắc cầu. Hai cặp $(x, A)$ và $(y, B)$ có một cận trên $(z, A \cap B)$, với $z$ bất kỳ trong tập $A \cap B$, tập này khác rỗng. Vậy $D_{\mathcal{F}}$ là một tập định hướng. *Lưới của* $\mathcal{F}$ là lưới $x_{(x, A)} = x$ có chỉ số trong $D_{\mathcal{F}}$. Chỉ số của nó mang một điểm và một tập lớn chứa điểm đó, và một chỉ số đứng sau có tập lớn nhỏ hơn.
 
-::: theorem thm:fil-nets-filters (Lưới và bộ lọc)
+::: theorem thm:fil-nets-filters (Lưới và bộ lọc) {lean="none: thư viện này chỉ có lọc của một lưới, chưa có lưới của một lọc"}
 1. Một lưới hội tụ tới $x$ khi và chỉ khi bộ lọc các phần đuôi của nó hội tụ tới $x$, và $x$ là một điểm tụ của lưới khi và chỉ khi nó là một điểm tụ của bộ lọc các phần đuôi của lưới.
 2. Bộ lọc các phần đuôi của lưới của một bộ lọc $\mathcal{F}$ là $\mathcal{F}$.
 3. Một bộ lọc hội tụ tới $x$ khi và chỉ khi lưới của nó hội tụ tới $x$, và hai đối tượng này có cùng các điểm tụ.
@@ -31,9 +31,6 @@ Các phần đuôi của dãy $x_n = (1/n) (\cos n, \sin n)$, dãy này xoắn �
 3. Điều này suy ra từ các phần 1 và 2.
 
 4. Đây là @exr:fil-nets-filters-proof.
-:::
-
-::: lean thm:fil-nets-filters
 :::
 
 Vậy hai ngôn ngữ nói cùng những điều, và mỗi định lý trong ngôn ngữ này có một chứng minh trong ngôn ngữ kia. @fig:fil-correspondence vẽ hai ánh xạ giữa chúng. Ánh xạ từ bộ lọc sang lưới rồi quay lại cho cùng bộ lọc, theo phần 2. Ánh xạ từ lưới sang bộ lọc rồi quay lại cho một lưới mới, với các chỉ số mới, có cùng bộ lọc các phần đuôi và do đó cùng các giới hạn.

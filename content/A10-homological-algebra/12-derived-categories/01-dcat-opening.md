@@ -17,7 +17,7 @@ Still, no question of homological algebra should depend on the choice between th
 
 Let $F\colon \mathsf{Ch}(\mathcal{A}) \to \mathcal{D}$ be any functor that sends quasi-isomorphisms to isomorphisms. It cannot tell homotopic morphisms apart.
 
-::: proposition prop:dcat-homotopy (Homotopy is forced)
+::: proposition prop:dcat-homotopy (Homotopy is forced) {lean="none: this library has it only for the functor to the derived category, not for every functor that inverts the quasi-isomorphisms"}
 If $F$ sends every quasi-isomorphism to an isomorphism, then $F(f) = F(g)$ for homotopic morphisms $f, g\colon A \to B$.
 :::
 

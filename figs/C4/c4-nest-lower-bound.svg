@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.3pt" height="162.07pt" viewBox="0 0 302.3 162.07">
 <!-- figure c4-nest-lower-bound from figs/C4/c4-nest-lower-bound.py, function lower_bound; no label -->
-<metadata id="m3-figure">{"name": "c4-nest-lower-bound", "source": "figs/C4/c4-nest-lower-bound.py", "function": "lower_bound", "labels": [], "sha256": "27176870086a3e8572764ceecf84bd3c057cf4dc0b9a40b0723829cc44692ed6", "alt": "A plot of the entries of a vector against the index i from 1 to 20, with values from 0 to 1. The minimizer x* is a straight line of dots falling from 20/21 at i = 1 to 1/21 at i = 20. Three broken lines show x_2, x_5 and x_10. Each starts lower than x* at i = 1, falls to zero by i = 2, 5 and 10 in turn, and stays at zero after that, far below x*."}</metadata>
+<metadata id="m3-figure">{"name": "c4-nest-lower-bound", "source": "figs/C4/c4-nest-lower-bound.py", "function": "lower_bound", "labels": [], "sha256": "dadb3d62973cd9f660b1197685b940a7f5a42c36aff396c46a12ef69018d8e7e", "alt": "A plot of the entries of a vector against the index i from 1 to 20, with values from 0 to 1. The minimizer x* is a straight line of dots falling from 20/21 at i = 1 to 1/21 at i = 20. Three broken lines show x_2, x_5 and x_10. Each starts lower than x* at i = 1, falls to zero by i = 3, 6 and 11 in turn, and stays at zero after that, far below x*."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

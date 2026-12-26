@@ -63,7 +63,7 @@ The step $1$ changes two points of $F_n$, and $\frac{2}{l_n} \to 0$. So $(F_n)$ 
 The average $A_{F_n}f(x)$ is the mean of the symbols $x_u$ with $u \in F_n$. It is $1$ if they are all $1$. This event $E_n$ has the measure $2^{-l_n}$. Since $l_n \le \log_2 n + 1$, we have $2^{-l_n} \ge \frac{1}{2n}$, and the sum of these numbers is infinite. The intervals are disjoint, so the events $E_n$ are independent. By the second lemma of Borel and Cantelli (@thm:borel-cantelli-second) almost every $x$ is in infinitely many $E_n$. The same holds for the events that all symbols are $0$. All averages are in $[0, 1]$, so @eq:flr-bad follows.
 :::
 
-For large $n$ the average is close to $\frac12$ for most $x$, by @thm:flr-mean-ergodic. But almost each $x$ is an exception again and again (@fig:flr-bad).
+For large $n$ the average is close to $\frac12$ for most $x$, by @thm:flr-mean-ergodic. But almost every $x$ is an exception again and again (@fig:flr-bad).
 
 ::: figure fig:flr-bad {fig=n16-flr-bad width=0.95 panels=2}
 Left: the first intervals $F_n$ of @prop:flr-bad-sequence, one row for each $n$. Right: the averages $A_{F_n}f(x)$ for one computed sequence $x$ of $200\,000$ fair coins, for $n \le 15\,454$. The large points show the values $1$ and $0$, for the last time at $n = 4053$ and $n = 14\,717$.

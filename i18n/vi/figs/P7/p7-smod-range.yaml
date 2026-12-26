@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-smod-range.py in Vietnamese.
+'(a)~range 0.3': '(a)~khoảng biến thiên 0.3'
+'(b)~range 0.8': '(b)~khoảng biến thiên 0.8'
+alt:
+  p7-smod-range: "Hai đồ thị của một hàm bằng 1 trên một khoảng quanh 0 và bằng 0 ở ngoài khoảng đó, với năm vạch của mẫu trên trục. (a) Các vạch nằm giữa -0.15 và 0.15, và khoảng đi từ -0.35 đến 0.35. (b) Các vạch nằm giữa -0.4 và 0.4, và khoảng đi từ -0.1 đến 0.1."

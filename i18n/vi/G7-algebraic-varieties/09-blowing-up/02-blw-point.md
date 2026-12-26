@@ -1,7 +1,7 @@
 ---
 title: "Phép nổ tại một điểm của mặt phẳng"
 source: content/G7-algebraic-varieties/09-blowing-up/02-blw-point.md
-source_hash: "ac3c1908"
+source_hash: "b71228e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ (x, y_1) \mapsto (x, xy_1) \qquad \text{và} \qquad (x_1, y) \mapsto (x_1y, y
 Mặt phẳng và hai bản đồ của phép nổ của nó. Đường cong $E$ là đường thẳng đứng nét đậm trong bản đồ thứ nhất và là đường nằm ngang nét đậm trong bản đồ thứ hai. Đường nét đậm còn lại trong mỗi hình là $y = 2x$. Các đường thẳng đi qua gốc tọa độ của mặt phẳng trở thành các đường thẳng song song, chúng cắt $E$ tại các điểm khác nhau. Bản đồ thứ nhất thiếu đường thẳng $x = 0$, và bản đồ thứ hai thiếu đường thẳng $y = 0$.
 :::
 
-::: proposition prop:blw-plane (Phép nổ mặt phẳng)
+::: proposition prop:blw-plane (Phép nổ mặt phẳng) {lean="none: thư viện này chỉ có song ánh trên các điểm ngoài gốc tọa độ, chưa có đẳng cấu, tính trơn và bao đóng"}
 1. Tập $B$ là một mặt trơn bất khả quy.
 2. Ánh xạ $\sigma$ là toàn ánh, và nó thu hẹp thành một đẳng cấu $B \setminus E \to \mathbb{A}^2 \setminus \{ 0 \}$.
 3. Đường cong $E$ đẳng cấu với $\mathbb{P}^1$, và $B$ là bao đóng của $B \setminus E$ trong $\mathbb{A}^2 \times \mathbb{P}^1$.
@@ -35,9 +35,6 @@ Mặt phẳng và hai bản đồ của phép nổ của nó. Đường cong $E$
 
 ::: proof
 Hai bản đồ đẳng cấu với $\mathbb{A}^2$, nên $B$ trơn và có số chiều $2$. Chúng là các tập mở bất khả quy có điểm chung, vì vậy hợp $B$ của chúng bất khả quy. Nếu $(x, y) \ne 0$ thì $[x : y]$ là phần tử $[u : v]$ duy nhất với $xv = yu$. Ánh xạ ngược của $\sigma$ trên $\mathbb{A}^2 \setminus \{ 0 \}$ là cấu xạ $q \mapsto (q, [x(q) : y(q)])$. Điều này cho phần 2, vì $\sigma(E) = \{ 0 \}$. Một tập con mở khác rỗng của không gian bất khả quy $B$ là trù mật trong nó, và $B$ là đóng.
-:::
-
-::: lean prop:blw-plane
 :::
 
 Trên $\mathbb{R}$ ta có thể vẽ $B$. Hãy quay một đường thẳng quanh gốc tọa độ của một mặt phẳng nằm ngang, và đồng thời nâng nó lên. Các đường thẳng quét thành một mặt xoắn (@fig:blw-surface). Sau nửa vòng quay ta gặp lại chính đường thẳng ban đầu, nên cạnh trên và cạnh dưới của hình phải được dán lại với nhau. Gần $E$ ta được một dải Möbius.

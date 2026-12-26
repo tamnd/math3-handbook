@@ -8,7 +8,7 @@ Kummer met the failure of unique factorization before ideals existed, in the rin
 
 Let $K \subseteq L$ be number fields. An ideal $\mathfrak{a}$ of $\mathcal{O}_K$ generates the [[extended-ideal|extended ideal]] $\mathfrak{a}\mathcal{O}_L$ of $\mathcal{O}_L$, the set of finite sums $\sum x_iy_i$ with $x_i \in \mathfrak{a}$ and $y_i \in \mathcal{O}_L$. We use the same words for fractional ideals. The generators show that $(\mathfrak{a}\mathfrak{b})\mathcal{O}_L = \mathfrak{a}\mathcal{O}_L \cdot \mathfrak{b}\mathcal{O}_L$ and $(\alpha\mathcal{O}_K)\mathcal{O}_L = \alpha\mathcal{O}_L$. The next lemma says that nothing is lost.
 
-::: lemma lem:idfn-extension (Extension loses nothing)
+::: lemma lem:idfn-extension (Extension loses nothing) {lean="none: this library has it only for integral ideals, not for fractional ideals"}
 Let $K \subseteq L$ be number fields and $\mathfrak{a}$ a nonzero fractional ideal of $\mathcal{O}_K$. Then $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$. So different ideals of $\mathcal{O}_K$ generate different ideals of $\mathcal{O}_L$.
 :::
 

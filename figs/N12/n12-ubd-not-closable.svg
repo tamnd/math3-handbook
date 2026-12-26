@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.16pt" height="147.63pt" viewBox="0 0 351.16 147.63">
 <!-- figure n12-ubd-not-closable from figs/N12/n12-ubd-not-closable.py, function not_closable; fig:ubd-not-closable -->
-<metadata id="m3-figure">{"name": "n12-ubd-not-closable", "source": "figs/N12/n12-ubd-not-closable.py", "function": "not_closable", "labels": ["fig:ubd-not-closable"], "sha256": "e3dcb7fe1177fe904ba7ef431c5d823b995bd61a2e7164bec50a2d4238dc096b", "alt": "Two panels. Left: four tents of height 1 at x = 0, with half-widths 1, 1/2, 1/4 and 1/8, labeled n = 1, 2, 4, 8. Right: axes labeled ||f||_2 across and the multiple of h up. Four lines through the origin with slopes sqrt(3n/2); on each a dot at height 1, at the distances 0.82, 0.58, 0.41 and 0.29 from the vertical axis. A hollow dot at (0, 1) marks the limit (0, h), which lies on none of the lines."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ubd-not-closable", "source": "figs/N12/n12-ubd-not-closable.py", "function": "not_closable", "labels": ["fig:ubd-not-closable"], "sha256": "15ec2744b4b4aedc2fa7182fec181bcbe0bcd7074238224d8f2eaefdc474be06", "alt": "Two panels. Left: four tents of height 1 at x = 0, with half-widths 1, 1/2, 1/4 and 1/8, labeled n = 1, 2, 4, 8. Right: the horizontal axis labeled ||f||_2, and the vertical axis, without a label, for the multiple of h. Four lines through the origin with slopes sqrt(3n/2); on each a dot at height 1, at the distances 0.82, 0.58, 0.41 and 0.29 from the vertical axis. A hollow dot at (0, 1) marks the limit (0, h), which lies on none of the lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

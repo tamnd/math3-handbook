@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.45pt" height="136.38pt" viewBox="0 0 232.45 136.38">
 <!-- figure g3-gmap-lines-curvature from figs/G3/g3-gmap-lines-curvature.py, function lines; fig:gmap-lines-curvature -->
-<metadata id="m3-figure">{"name": "g3-gmap-lines-curvature", "source": "figs/G3/g3-gmap-lines-curvature.py", "function": "lines", "labels": ["fig:gmap-lines-curvature"], "sha256": "66397804ba774436c526a11aa0d021bcffc8a65a9cdc0c72deff2af422194b08", "alt": "An ellipsoid covered by two families of closed curves that cross at right angles: one family runs around the shortest axis, the other around the longest axis. Four marked points, two on the top and two on the bottom, are where the curves of both families crowd together and turn around."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gmap-lines-curvature", "source": "figs/G3/g3-gmap-lines-curvature.py", "function": "lines", "labels": ["fig:gmap-lines-curvature"], "sha256": "7b379ce51c7c1f09215ba8e4d9d21928a399e8907c76b6e6fb53f706ad320ac7", "alt": "An ellipsoid covered by two families of closed curves that cross at right angles: one family runs around the shortest axis, the other around the longest axis. Three marked points, two on the top and one at the lower edge, and a fourth one hidden on the far side, are where the curves of both families crowd together and turn around."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.25 22 L 24 22 L 24 49 L 0.25 49 Z M 0.25 22 "/>

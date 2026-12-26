@@ -1,0 +1,12 @@
+key: canettigoldreichhalevi2004
+type: article
+authors: [Ran Canetti, Oded Goldreich, Shai Halevi]
+title: The random oracle methodology, revisited
+venue: Journal of the ACM
+volume: "51"
+number: "4"
+pages: 557-594
+year: 2004
+doi: 10.1145/1008731.1008734
+open: false
+note: Constructs signature and encryption schemes that are secure in the random oracle model and insecure for every family of functions that replaces the oracle.

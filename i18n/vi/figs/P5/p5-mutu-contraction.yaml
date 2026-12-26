@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-mutu-contraction.py in Vietnamese.
+alt:
+  p5-mutu-contraction: "Hai đường cong giảm với p từ 0 đến 0.5. Cả hai bắt đầu ở độ cao 1 và kết thúc ở độ cao 0. Đường cong nét liền của hệ số nằm phía trên đường cong nét đứt của thông tin. Tại p = 0.1, một đường thẳng đứng nét đứt gặp hai đường cong ở các độ cao 0.640 và 0.531."

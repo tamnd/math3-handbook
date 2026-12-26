@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cơ bản của một phức CW"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/04-cw-fundamental-group.md
-source_hash: "96ed41cd"
+source_hash: "17d47b16"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 3 đã tìm ra nhóm của một đồ thị (@thm:svk-graph-free), tá
 
 ## Các phức liên thông
 
-::: lemma lem:cw-connected (Các phức liên thông)
+::: lemma lem:cw-connected (Các phức liên thông) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với một phức CW khác rỗng $X$, các điều sau là tương đương.
 
 1. $X$ liên thông.
@@ -28,7 +28,7 @@ Giả sử có 1. Đồ thị $X^1$ là hợp rời của các thành phần c�
 
 ## Khung 2 chiều
 
-::: theorem thm:cw-two-skeleton (Nhóm nằm trên khung 2 chiều)
+::: theorem thm:cw-two-skeleton (Nhóm nằm trên khung 2 chiều) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Cho $X$ là một phức CW liên thông, và cho $x_0$ là một ô $0$ chiều. Phép nhúng $X^2 \to X$ cảm sinh một đẳng cấu $\pi_1(X^2, x_0) \to \pi_1(X, x_0)$.
 :::
 
@@ -44,7 +44,7 @@ Tính compact của các vòng và các phép đồng luân là điểm mấu ch
 
 Cho $X$ là một phức CW liên thông, và cho $T$ là một cây tối đại của đồ thị $X^1$ (@lem:svk-maximal-tree). Cố định một ô $0$ chiều $x_0$. Với một đỉnh $v$, cho $p_v$ là một đường trong $T$ từ $x_0$ tới $v$. Với một cạnh $e$ từ $v$ tới $w$, vòng $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ là vòng của @thm:svk-graph-free. Với một ô $2$ chiều $\beta$, chọn một đường $h_\beta$ trong $X^1$ từ $x_0$ tới $\varphi_\beta(1)$. Lớp của $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$ trong $\pi_1(X^1, x_0)$ là một từ $r_\beta$ theo các lớp $[\gamma_e]$, với các cạnh $e$ nằm ngoài $T$.
 
-::: proposition prop:cw-presentation (Một phép trình bày từ các ô)
+::: proposition prop:cw-presentation (Một phép trình bày từ các ô) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Với các ký hiệu này, $\pi_1(X, x_0)$ có phép trình bày với một phần tử sinh cho mỗi cạnh $e$ nằm ngoài $T$ và một quan hệ $r_\beta$ cho mỗi ô $2$ chiều $\beta$.
 :::
 
@@ -70,7 +70,7 @@ Ba quan hệ đầu cho $h_{01} = 1$, $h_{11} = h_{10}$ và $u_{11} = u_{01}$. V
 
 Một phức CW có số chiều không quá $1$ là một đồ thị. Tính chất mở rộng đồng luân của @thm:cw-hep giờ đây bao gồm cả các đồ thị vô hạn. Mệnh đề tiếp theo cũng dùng @exr:svk-tree-contractible đã được giải của Chương 3: mỗi cây đều co rút được.
 
-::: proposition prop:cw-graph-bouquet (Sai khác đồng luân, một đồ thị là một bó đường tròn)
+::: proposition prop:cw-graph-bouquet (Sai khác đồng luân, một đồ thị là một bó đường tròn) {lean="none: Mathlib không có bó đường tròn"}
 Cho $X$ là một phức CW liên thông có số chiều không quá $1$, và cho $T$ là một cây tối đại. Khi đó $X$ có kiểu đồng luân của bó đường tròn được đánh chỉ số bởi các cạnh nằm ngoài $T$ (@def:svk-bouquet).
 :::
 

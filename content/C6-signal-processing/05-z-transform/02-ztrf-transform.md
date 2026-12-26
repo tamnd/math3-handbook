@@ -62,7 +62,7 @@ If the region contains the unit circle, then $x \in \ell^1$. The converse is fal
 
 ## Rules
 
-::: proposition prop:ztrf-rules (Rules for the z-transform)
+::: proposition prop:ztrf-rules (Rules for the z-transform) {lean="none: this library has only the transforms of parts (a) and (b), not the regions and the other rules"}
 Let $x$ and $y$ have the transforms $X$ and $Y$ with nonempty regions $A_x$ and $A_y$, and let $c \in \mathbb{C} \setminus \{0\}$.
 
 (a) For $k \in \mathbb{Z}$ the shifted signal $S^k x$ has the transform $z^{-k} X(z)$ and the region $A_x$.
@@ -84,9 +84,6 @@ Part (a) is @exr:ztrf-shift. For (b), $\sum_n c^n x[n] z^{-n} = \sum_n x[n] (z/c
 (e) Let $z \in A_x \cap A_y$. All terms being nonnegative, we may sum in any order:
 $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big) \Big( \sum_m |y[m]| |z|^{-m} \Big) < \infty . $$
 So the inner sum is finite for each $n$, and the same change of order without the bars gives $X(z) Y(z)$.
-:::
-
-::: lean prop:ztrf-rules
 :::
 
 Part (e) turns a convolution into a product, as @eq:ltis-product-rule does on the circle, but it also works for signals that grow.

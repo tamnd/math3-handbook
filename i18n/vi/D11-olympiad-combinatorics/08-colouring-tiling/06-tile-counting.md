@@ -1,7 +1,7 @@
 ---
 title: "Đếm các cách lát"
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/06-tile-counting.md
-source_hash: "0d4a0991"
+source_hash: "328e0a37"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mọi cách lát bằng domino của bảng $2 \times n$ với $n = 1$ đến 5.
 
 Bảng $3 \times n$ có $3n$ ô, nên $T(3, n) = 0$ với $n$ lẻ. Với $n$ chẵn, đầu bên trái có nhiều trường hợp hơn, và một trong số đó để lại một bảng không phải hình chữ nhật. Vì vậy ta đếm hai loại bảng cùng lúc. Đặt $f(n) = T(3, n)$, và gọi $g(n)$ là số cách lát bằng domino của bảng $3 \times n$ bớt ô trên cùng bên trái $(0, 2)$.
 
-::: proposition prop:tile-three-by-n (Ba hàng)
+::: proposition prop:tile-three-by-n (Ba hàng) {lean="none: thư viện này chỉ có bước từ hai công thức truy hồi đến công thức cuối và các giá trị, chưa có công thức truy hồi cho số cách lát"}
 Với $n \ge 2$, $f(n) = f(n - 2) + 2 g(n - 1)$, và với $n \ge 3$, $g(n) = f(n - 1) + g(n - 2)$, với $f(0) = 1$, $f(1) = 0$, $g(1) = 1$ và $g(2) = 0$. Vậy
 $$ T(3, n) = 4 \, T(3, n - 2) - T(3, n - 4) \quad (n \ge 4), $$
 và $T(3, 0), T(3, 2), T(3, 4), \dots$ là $1, 3, 11, 41, 153, 571, 2131, \dots$
@@ -34,9 +34,6 @@ Nhìn vào cột 0 của bảng đầy đủ, như ở bên trái của @fig:til
 Bây giờ lấy bảng bớt ô trên cùng bên trái, như ở bên phải của @fig:tile-three-by-n. Cột 0 có hai ô, ở hàng 0 và hàng 1. Hoặc một quân domino dọc phủ chúng, và còn lại một bảng đầy đủ $n - 1$ cột, hoặc hai quân domino ngang phủ chúng và cũng phủ hàng 0 và hàng 1 của cột 1. Khi đó ô $(1, 2)$ chỉ có thể chứa một quân domino ngang cùng với $(2, 2)$, và còn lại một bảng $n - 2$ cột bớt ô trên cùng bên trái. Điều này cho hệ thức truy hồi thứ hai. Các giá trị ban đầu đến từ các bảng nhỏ: bảng $3 \times 1$ bớt một ô là một quân domino dọc, và bảng $3 \times 2$ bớt một ô có 5 ô.
 
 Hệ thức truy hồi thứ nhất cho $2 g(n - 1) = f(n) - f(n - 2)$, và thay $n$ bằng $n - 2$ cũng có $2 g(n - 3) = f(n - 2) - f(n - 4)$. Hệ thức truy hồi thứ hai cho $n - 1$ cho $2 g(n - 1) - 2 g(n - 3) = 2 f(n - 2)$. Thay vào: $f(n) - 2 f(n - 2) + f(n - 4) = 2 f(n - 2)$, chính là hệ thức truy hồi cho $T(3, n)$. Các giá trị suy ra từ $f(0) = 1$ và $f(2) = 3$.
-:::
-
-::: lean prop:tile-three-by-n
 :::
 
 ::: figure fig:tile-three-by-n {fig=d11-tile-three-by-n}

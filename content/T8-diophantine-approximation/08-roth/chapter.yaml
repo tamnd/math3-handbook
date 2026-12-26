@@ -1,0 +1,5 @@
+title: Roth's theorem
+budget: 32
+concepts: [roth-approximation-theorem, roth-lemma, generalized-wronskian, ridout-theorem]
+figures: [t8-drot-convergents, t8-drot-plan, t8-drot-index, t8-drot-counting, t8-drot-degrees, t8-drot-two-bounds, t8-drot-induction, t8-drot-powers, t8-drot-cube-root]
+sources: [roth1955, davenport1960, hoeffding1963, davenportroth1955, ridout1957, mahler1957, lang1960, lang1991, vojta1987, hardy2008, schmidt1980, bombierigubler2006, cassels1957, mathlib2026, openai2026al]

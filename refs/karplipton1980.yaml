@@ -1,0 +1,10 @@
+key: karplipton1980
+type: inproceedings
+authors: [Richard M. Karp, Richard J. Lipton]
+title: "Some connections between nonuniform and uniform complexity classes"
+venue: "Proceedings of the Twelfth Annual ACM Symposium on Theory of Computing (STOC 1980)"
+year: 1980
+pages: 302-309
+doi: 10.1145/800141.804678
+open: false
+note: Defines classes with advice and proves that the polynomial hierarchy collapses if SAT has circuits of polynomial size.

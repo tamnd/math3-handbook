@@ -22,7 +22,7 @@ A **square root** of an operator $T$ is an operator $R$ with $R^2 = T$.
 ::: lean def:spec-square-root
 :::
 
-::: theorem thm:spec-square-root (Positive operators and square roots)
+::: theorem thm:spec-square-root (Positive operators and square roots) {lean="none: this library has only three of the steps, not the existence and uniqueness of the positive square root"}
 Let $T$ be a self-adjoint operator on a finite-dimensional inner product space $V$. The following are equivalent:
 
 1. $T$ is positive;
@@ -37,9 +37,6 @@ A positive operator has exactly one positive square root, written $\sqrt{T}$.
 (1) gives (2): if $Tv = \lambda v$ with $v \neq 0$, then $\lambda\lVert v \rVert^2 = \langle v, Tv \rangle \ge 0$. (2) gives (3): write $T = \sum_k \lambda_kP_k$ as in @eq:spec-decomposition and put $R = \sum_k \sqrt{\lambda_k}\,P_k$. Then $R$ is self-adjoint, $R^2 = \sum_k \lambda_kP_k = T$, and $\langle v, Rv \rangle = \sum_k \sqrt{\lambda_k}\,\lVert P_kv \rVert^2 \ge 0$. (3) gives (4): a positive $R$ with $R^2 = T$ has $R^* = R$, so $T = R^*R$. (4) gives (1): $(R^*R)^* = R^*R$ and $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2 \ge 0$.
 
 For the uniqueness, let $R$ be any positive square root of $T$, with the spectral decomposition $R = \sum_j \mu_jQ_j$, where the $\mu_j \ge 0$ are distinct. Then $T = R^2 = \sum_j \mu_j^2Q_j$. The numbers $\mu_j^2$ are distinct too, so this is the spectral decomposition of $T$. Thus the $Q_j$ are the projections $P_k$ onto the eigenspaces of $T$, and $\mu_j$ is the square root of the matching eigenvalue. So $R = \sum_k \sqrt{\lambda_k}\,P_k$, the operator of the first part.
-:::
-
-::: lean thm:spec-square-root
 :::
 
 The proof gives the method: find the spectral decomposition and take square roots of the eigenvalues. A positive operator $R^*R$ is positive definite exactly when $R$ is injective, because $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2$.

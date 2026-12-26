@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-east-order.py in Vietnamese.
+alt:
+  f9-east-order: "Hai hình, mỗi hình có ba cột chấm ứng với các bản số aleph_0 đến aleph_5 của M, được nối bằng các đường nằm ngang. Ở hình bên trái, các cột là M, M[G_0] và M[G_0][K], và các bước là các poset P_0 và Q. Trong cột cuối cùng, aleph_2 và aleph_3 có một dấu chéo thay cho chấm, và các chấm của aleph_4 và aleph_5 có tên mới là aleph_2 và aleph_3. Ở hình bên phải, các cột là M, M[H] và M[H][G], các bước là P_1 và P_0, và cả sáu chấm giữ nguyên tên của mình trong mỗi cột."

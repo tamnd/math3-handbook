@@ -1,0 +1,6 @@
+# Labels and alt text of figs/T8/t8-drot-two-bounds.py in Vietnamese.
+'$\text{loss } 101.3$': '$\text{phần mất } 101.3$'
+'$\mathrm{ind}\,P \geq m\gamma = 6.59$': '$\mathrm{ind}\,P \geq m\gamma = 6.59$'
+'$\mathrm{ind}\,P \leq \varepsilon/40$': '$\mathrm{ind}\,P \leq \varepsilon/40$'
+alt:
+  t8-drot-two-bounds: "Hai thang nằm ngang. Thang trên đi từ 0 đến m = 259, với điểm giữa m/2 được đánh dấu. Một điểm tại 107.9 là chỉ số tại (alpha, ..., alpha). Một mũi tên có độ dài 101.3 đi lùi từ điểm này đến một điểm tại 6.59. Thang dưới phóng to phần từ 0 đến 8. Trên thang này có cận dưới 6.59 ở bên phải và cận trên 0.025 của bổ đề Roth ở đầu bên trái, gần như tại 0."

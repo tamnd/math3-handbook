@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.88pt" height="163.25pt" viewBox="0 0 358.88 163.25">
 <!-- figure n20-hcov-besicovitch from figs/N20/n20-hcov-besicovitch.py, function draw; fig:hcov-besicovitch -->
-<metadata id="m3-figure">{"name": "n20-hcov-besicovitch", "source": "figs/N20/n20-hcov-besicovitch.py", "function": "draw", "labels": ["fig:hcov-besicovitch"], "sha256": "9c8306687758c98d5d8c5da4a9af4c1d44e02bf4571a1d11df8fbcbdea74737b", "alt": "(a) A shaded disc of radius 1 with five larger discs around it that meet it. The centers of the five discs are marked, and none of them lies in another disc or in the shaded disc. (b) The five centers without their discs, and a circle of radius 2. Three centers are outside of the circle, and arrows along rays to the middle move them to the circle. The angle between two of the rays is marked."}</metadata>
+<metadata id="m3-figure">{"name": "n20-hcov-besicovitch", "source": "figs/N20/n20-hcov-besicovitch.py", "function": "draw", "labels": ["fig:hcov-besicovitch"], "sha256": "d86550322ef400ceff9ac969558c8f58a366111d10941f80724c45752dd31371", "alt": "(a) A shaded disc of radius 1 with five larger discs around it that meet it. The centers of the five discs are marked, and none of them lies in another disc or in the shaded disc. (b) The five centers without their discs, and a dashed circle of radius 2 around the shaded disc. Three centers are outside of the circle, and arrows along rays to the middle move them to the circle. The angle between two of the rays is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

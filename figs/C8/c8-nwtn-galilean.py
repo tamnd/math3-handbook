@@ -27,10 +27,10 @@ for Y in (X, XP):
     assert np.max(np.abs(d2 - np.array([0.0, -1.0]) * H * H)) < 1e-12
 FINE = np.linspace(0, 4, 201)
 
-ALT = ("Two panels. On the left, in the frame K, the dots of a stone at equal times lie on a wide arch from the origin "
-       "to the right. On the right, in the frame K' that moves to the right, the same dots lie on a narrow arch that "
-       "leans to the left. At three of the dots in each panel a short arrow points straight down: the acceleration "
-       "is the same in both frames.")
+ALT = ("Two panels. On the left, in the frame K, the dots of a stone at equal times lie on a wide arch from the "
+       "origin to the right. On the right, in the frame K' that moves to the right, the same dots lie on a narrow "
+       "arch from the origin to the left. At three of the dots in each panel a short arrow points straight down: the "
+       "acceleration is the same in both frames.")
 
 
 def panel(c, path, dots, name):

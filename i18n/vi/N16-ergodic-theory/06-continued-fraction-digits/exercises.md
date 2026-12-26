@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/exercises.md
-source_hash: "605fb79a"
+source_hash: "c9ced4d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cho các chữ số của $x$ lặp lại từ một vị trí nào đó trở �
 :::
 
 ::: exercise exr:gkm-even {level=3}
-Trong các chữ số của hầu mọi số, tỉ lệ các chữ số chẵn là bao nhiêu? Viết nó thành $\log_2$ của một tích, và tìm tích ấy bằng công thức $\Gamma(s + 1) = s \, \Gamma(s)$ và $\frac{\Gamma(n + s)}{\Gamma(n)} n^{-s} \to 1$.
+Trong các chữ số của hầu mọi số, tỉ lệ các chữ số chẵn là bao nhiêu? Viết nó thành $\log_2$ của một tích, và tìm tích ấy bằng các công thức $\Gamma(s + 1) = s \, \Gamma(s)$ và $\frac{\Gamma(n + s)}{\Gamma(n)} n^{-s} \to 1$.
 :::
 
 ::: exercise exr:gkm-bounded {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Kesten"
 source: content/G17-geometric-group-theory/07-amenability/06-amen-kesten.md
-source_hash: "6a44a190"
+source_hash: "853f4931"
 translator: agent
 reviewed_by: ""
 ---

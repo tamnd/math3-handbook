@@ -13,6 +13,9 @@ Write $r_k = r(x_k)$ and $J_k = J(x_k)$, and let $J_k$ have full column rank. Th
 $$ J_k^{\mathsf T} J_k \, d_k = -J_k^{\mathsf T} r_k . $$ {#eq:qnwt-gn}
 :::
 
+::: lean def:qnwt-gauss-newton
+:::
+
 This is the Newton system @eq:qnwt-newton-system without the second term of @eq:qnwt-ls-hessian. By @thm:normal-equations, @eq:qnwt-gn are the normal equations of the linear least squares problem $\min_d \lVert J_k d + r_k \rVert^2$. So $d_k$ minimizes the linearization $r_k + J_k d$ of $r(x_k + d)$; in practice QR solves this problem (@thm:least-squares-qr).
 
 The matrix $J_k^{\mathsf T} J_k$ is positive definite (@thm:ata-invertible) even where $\nabla^2 f$ is not. If $\nabla f(x_k) \ne 0$, then $\nabla f(x_k)^{\mathsf T} d_k = -d_k^{\mathsf T} J_k^{\mathsf T} J_k d_k < 0$, and $d_k$ is a descent direction (@def:gdes-descent-direction).

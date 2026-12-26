@@ -34,7 +34,7 @@ The real and imaginary parts of a holomorphic function meet at right angles. The
 
 ## Existence on simply connected regions
 
-::: theorem thm:harm-conjugate-exists (Existence of a harmonic conjugate)
+::: theorem thm:harm-conjugate-exists (Existence of a harmonic conjugate) {lean="none: this library has the statement only for a disc, not for a simply connected region"}
 Let $U$ be a simply connected region and $u$ harmonic on $U$. Then $u$ has a harmonic conjugate on $U$. So $u = \operatorname{Re} f$ for a holomorphic function $f$ on $U$, and $f$ is unique up to an added imaginary constant.
 :::
 
@@ -42,9 +42,6 @@ Let $U$ be a simply connected region and $u$ harmonic on $U$. Then $u$ has a har
 Put $g = u_x - i u_y$. Its real part $u_x$ and imaginary part $-u_y$ have continuous partial derivatives, and they satisfy the Cauchy-Riemann equations:
 $$ (u_x)_x = u_{xx} = -u_{yy} = (-u_y)_y , \qquad (u_x)_y = u_{xy} = u_{yx} = -(-u_y)_x . $$
 By @thm:hol-cr-sufficient, $g$ is holomorphic on $U$. By @thm:cint-simply-connected, $g$ has a primitive $F = U_1 + iV_1$ on $U$. The Cauchy-Riemann equations for $F$ give $F' = \partial_x U_1 - i \, \partial_y U_1$. From $F' = g$ we get $\nabla U_1 = \nabla u$, so $U_1 - u$ is a constant $c$ on the region $U$. Then $f = F - c$ is holomorphic with $\operatorname{Re} f = u$, and $v = \operatorname{Im} f$ is a harmonic conjugate.
-:::
-
-::: lean thm:harm-conjugate-exists
 :::
 
 The proof is a recipe. The derivative of the wanted $f$ is $u_x - iu_y$, and $f$ is a primitive of it. In @ex:hol-find-conjugate we found the same primitive by integration in $x$ and in $y$.

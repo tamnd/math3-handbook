@@ -37,9 +37,9 @@ for s in (1e-1, 1e-2, 1e-3):
     assert np.linalg.norm(gap(s) - LIMIT) < 1.2 * s
 SS = (0.5, 0.4, 0.3, 0.2, 0.1)
 
-ALT = ("Left: four arrows from a point: to the right, down, back to the left and up. The end lies a little to the right "
-       "of the start. Right: an arrow from the origin to the right and down, and five points that approach its tip from "
-       "above as the time s gets smaller.")
+ALT = ("Left: four arrows from a point: to the right, down, back to the left and up. The end lies to the right of "
+       "the start, a little below the first arrow. Right: an arrow from the origin to the right and down, and five "
+       "points that approach its tip from above as the time s gets smaller.")
 
 
 @figure("c8-cano-commutator", size=(5.2, 2.4), panels=2, share=False, ratios=(1.0, 1.0), alt=ALT)

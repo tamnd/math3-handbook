@@ -48,7 +48,7 @@ $$ \lvert J\rvert \leq nBe^B \cdot l^{np-1}B^{p-1}M^p \leq C^p $$
 for a constant $C$ that depends on $n$, $l$, $B$ and $M$, but not on $p$. For a large prime $p$ we have $C^p < (p-1)!$, a contradiction.
 :::
 
-The new point is that no single $F(\beta_j)$ is an integer. Only the sum over all of them is, because it is symmetric.
+The new point is that a single $F(\beta_j)$ need not be an integer. But the sum over all of them is an integer, because it is symmetric.
 
 ::: example ex:dliu-root-ten (Is $\pi$ equal to the square root of ten?)
 The number $\sqrt{10} = 3.162\ldots$ is close to $\pi$. Let us follow the proof for the assumption $\pi = \sqrt{10}$. The conjugates of $i\sqrt{10}$ are $\pm i\sqrt{10}$, so $d = 2$. The four sums are $0$, $i\sqrt{10}$, $-i\sqrt{10}$ and $0$. Two of them are $0$, so $A = 2$ and $n = 2$, and

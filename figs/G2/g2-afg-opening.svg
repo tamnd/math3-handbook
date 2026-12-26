@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.29pt" height="154.42pt" viewBox="0 0 195.29 154.42">
 <!-- figure g2-afg-opening from figs/G2/g2-afg-opening.py, function opening; fig:afg-opening -->
-<metadata id="m3-figure">{"name": "g2-afg-opening", "source": "figs/G2/g2-afg-opening.py", "function": "opening", "labels": ["fig:afg-opening"], "sha256": "6e58c7ea30c13d9f5f56dce36384d964870fe352dd211a291cd0fe6b2f9c7731", "alt": "A triangle ABC covered by three families of parallel segments, five in each family, which cut it into small triangles. A point X sits where three of the segments cross; its barycentric coordinates are one quarter, one quarter and one half."}</metadata>
+<metadata id="m3-figure">{"name": "g2-afg-opening", "source": "figs/G2/g2-afg-opening.py", "function": "opening", "labels": ["fig:afg-opening"], "sha256": "5ae23a6b147381b355c64fd100f90d7d036cb54993251aca282920bb5cceff36", "alt": "A triangle ABC covered by three families of parallel segments, three in each family, which cut it into sixteen small triangles. A point X sits where three of the segments cross; its barycentric coordinates are one quarter, one quarter and one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

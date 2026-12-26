@@ -1,7 +1,7 @@
 ---
 title: "Đồng nhất thức Vaughan"
 source: content/T3-analytic-number-theory/09-exponential-sums/06-anex-vaughan.md
-source_hash: "4de8105d"
+source_hash: "9b214f01"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Khi thay $e(dm\alpha)$ bằng $\log m \; e(dm\alpha)$, cận này được nhân
 :::
 
 ::: proof
-Theo @lem:anex-geometric, tổng bên trong không vượt quá $\min(\frac Nd, \frac{1}{2 \lVert d\alpha \rVert})$. Dùng @lem:anex-sum-minima (b) với $X = N$ và $M = D$. Với thừa số $\log m$, ta dùng phép lấy tổng từng phần. Nếu $|\sum_{m \le y} z_m| \le Z$ với mọi $y \le Y$, thì $|\sum_{m \le Y} z_m \log m| \le 2 Z \log Y$, vì $\log m$ tăng từ 0 tới nhiều nhất là $\log Y$.
+Theo @lem:anex-geometric, tổng bên trong có giá trị tuyệt đối không vượt quá $\min(\frac Nd, \frac{1}{2 \lVert d\alpha \rVert})$. Dùng @lem:anex-sum-minima (b) với $X = N$ và $M = D$. Với thừa số $\log m$, ta dùng phép lấy tổng từng phần. Nếu $|\sum_{m \le y} z_m| \le Z$ với mọi $y \le Y$, thì $|\sum_{m \le Y} z_m \log m| \le 2 Z \log Y$, vì $\log m$ tăng từ 0 tới nhiều nhất là $\log Y$.
 :::
 
 ::: lemma lem:anex-type-two (Loại II)
@@ -68,7 +68,7 @@ $$ \Big|\sum_{M < m \le 2M} \ \sum_{n \le N/m} a_m b_n \, e(mn\alpha) \Big|^2 \l
 ::: proof
 Theo bất đẳng thức Cauchy-Schwarz đối với $m$, vế trái không vượt quá
 $$ \sum_m |a_m|^2 \sum_{M < m \le 2M} \Big|\sum_{n \le N/m} b_n \, e(mn\alpha) \Big|^2 = \sum_m |a_m|^2 \sum_{n, n'} b_n \overline{b_{n'}} \sum_{m \in I(n, n')} e(m (n - n') \alpha) . $$
-Ở đây $I(n, n')$ là tập các số nguyên thỏa mãn $M < m \le \min(2M, \frac Nn, \frac{N}{n'})$. Đó là một khoảng, và điều kiện $mn \le N$ chỉ có tác dụng như vậy. Theo @lem:anex-geometric, tổng bên trong không vượt quá $\min(M, \frac{1}{2 \lVert (n - n') \alpha \rVert})$. Bây giờ $|b_n b_{n'}| \le \frac12 |b_n|^2 + \frac12 |b_{n'}|^2$, và cận này đối xứng theo $n$ và $n'$. Vậy tổng bội ba không vượt quá
+Ở đây $I(n, n')$ là tập các số nguyên thỏa mãn $M < m \le \min(2M, \frac Nn, \frac{N}{n'})$. Đó là một khoảng, và điều kiện $mn \le N$ chỉ có tác dụng như vậy. Theo @lem:anex-geometric, tổng bên trong có giá trị tuyệt đối không vượt quá $\min(M, \frac{1}{2 \lVert (n - n') \alpha \rVert})$. Bây giờ $|b_n b_{n'}| \le \frac12 |b_n|^2 + \frac12 |b_{n'}|^2$, và cận này đối xứng theo $n$ và $n'$. Vậy tổng bội ba không vượt quá
 $$ \sum_n |b_n|^2 \cdot \max_n \sum_{n' \le N/M} \min\Big( M, \frac{1}{2 \lVert (n - n') \alpha \rVert} \Big) \le \sum_n |b_n|^2 \Big( \frac{N}{Mq} + 1 \Big) (3M + q \log 8q) $$
 theo @lem:anex-sum-minima (a). Khai triển rồi dùng $\log 8q \ge 1$.
 :::

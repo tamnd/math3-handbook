@@ -23,7 +23,7 @@ $$ \frac{1 + w}{1 - w} = \frac{1 - |w|^2 + w - \bar w}{|1 - w|^2} , \qquad \oper
 So the two forms in @eq:harm-kernel agree. For $z = re^{i\theta}$ and $\zeta = e^{it}$ this reads
 $$ P_r(\theta - t) = \operatorname{Re} \frac{\zeta + z}{\zeta - z} = \frac{1 - |z|^2}{|\zeta - z|^2} . $$ {#eq:harm-kernel-complex}
 
-::: proposition prop:harm-kernel-properties (Properties of the kernel)
+::: proposition prop:harm-kernel-properties (Properties of the kernel) {lean="none: this library has only the bounds of the kernel, not its integral and its limit"}
 Let $0 \le r < 1$.
 
 1. $P_r(t) > 0$, $P_r(-t) = P_r(t)$, and $\frac{1 - r}{1 + r} \le P_r(t) \le \frac{1 + r}{1 - r}$, with the bounds taken at $t = \pi$ and $t = 0$.
@@ -37,9 +37,6 @@ Let $0 \le r < 1$.
 2. The series converges uniformly in $t$, so we may integrate term by term. Only the term $n = 0$ has a nonzero integral.
 
 3. For $\delta \le |t| \le \pi$ we have $1 - 2r\cos t + r^2 = (1 - r)^2 + 2r(1 - \cos t) \ge 2r(1 - \cos \delta)$. So $P_r(t) \le (1 - r^2)/(2r(1 - \cos \delta))$, and this tends to $0$.
-:::
-
-::: lean prop:harm-kernel-properties
 :::
 
 @fig:harm-poisson-kernel shows the kernel. As $r \to 1$ it keeps the mean $1$ and gathers its mass near $t = 0$. Integrals against $P_r$ then pick out the value at $t = 0$, and this is the content of the next section.

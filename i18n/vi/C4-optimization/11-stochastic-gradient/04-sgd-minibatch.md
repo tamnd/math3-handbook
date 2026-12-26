@@ -1,7 +1,7 @@
 ---
 title: "Lô nhỏ và lấy trung bình"
 source: content/C4-optimization/11-stochastic-gradient/04-sgd-minibatch.md
-source_hash: "f14624ac"
+source_hash: "6ff420ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mức nền của một cỡ bước hằng tỉ lệ với phương sai của g
 Một **lô nhỏ** cỡ $b$ là một danh sách các chỉ số $i_1, \dots, i_b$ lấy từ $\{1, \dots, n\}$. Khi lấy mẫu có hoàn lại, các chỉ số độc lập và phân phối đều. Khi lấy mẫu không hoàn lại, chúng là $b$ chỉ số phân biệt, và mọi danh sách gồm $b$ chỉ số phân biệt đều có cùng xác suất. Gradient lô nhỏ tại $x$ là
 $$ g = \frac1b \sum_{l=1}^b \nabla f_{i_l}(x) . $$ {#eq:sgd-minibatch}
 SGD lô nhỏ là @eq:sgd-step với $g$ thay cho $\nabla f_{i_k}(x_k)$, với một lô nhỏ mới ở mỗi bước.
+:::
+
+::: lean def:sgd-minibatch
 :::
 
 ::: algorithm alg:sgd-minibatch (SGD lô nhỏ) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
@@ -68,6 +71,9 @@ và $\mathbb{E} x_k \to x^*$ với $0 < \alpha < 2/L$. Các điểm lặp di chu
 ::: definition def:sgd-average (Lấy trung bình các bước lặp)
 **Lấy trung bình các bước lặp** trả về, thay cho điểm lặp cuối $x_k$ của SGD, trung bình
 $$ \bar x_k = \frac1k \sum_{j=1}^k x_j , \qquad \text{computed as} \quad \bar x_k = \bar x_{k-1} + \frac1k (x_k - \bar x_{k-1}) . $$ {#eq:sgd-average}
+:::
+
+::: lean def:sgd-average
 :::
 
 ::: algorithm alg:sgd-average (SGD với lấy trung bình các bước lặp) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}

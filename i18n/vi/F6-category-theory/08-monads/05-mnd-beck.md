@@ -1,7 +1,7 @@
 ---
 title: Định lý đơn tử của Beck
 source: content/F6-category-theory/08-monads/05-mnd-beck.md
-source_hash: "1ce1362f"
+source_hash: "9ff59ac2"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Cùng lập luận đó áp dụng được cho $\mathsf{Ring}$, với liên h�
 
 ## Không gian không có tính đơn tử
 
-::: proposition prop:mnd-top-not-monadic (Không gian không có tính đơn tử)
+::: proposition prop:mnd-top-not-monadic (Không gian không có tính đơn tử) {lean="none: thư viện này chỉ có phụ hợp trái, chưa có khẳng định rằng hàm tử này không monadic"}
 Hàm tử quên $U \colon \mathsf{Top} \to \mathsf{Set}$ có một liên hợp trái, và nó không có tính đơn tử.
 :::
 
@@ -94,9 +94,6 @@ Hàm tử quên $U \colon \mathsf{Top} \to \mathsf{Set}$ có một liên hợp t
 Liên hợp trái là hàm tử không gian rời rạc $D$ (@prop:adj-discrete-indiscrete). Song ánh của phép liên hợp gửi một ánh xạ tới chính nó, nên đơn vị và đối đơn vị là các ánh xạ đồng nhất. Vậy đơn tử $U D$ là đơn tử đồng nhất. Theo ví dụ thứ ba sau @thm:mnd-initial-terminal, $K = U$, và hàm tử này không đầy. Vậy $K$ không là một tương đương.
 
 Theo ngôn ngữ của @thm:mnd-beck, $U$ không phản ánh các bộ đối cân bằng của các cặp $U$-chẻ. Gọi $Y$ là không gian rời rạc trên $\{0, 1\}$ và $Y'$ là không gian thô. Ánh xạ đồng nhất $q \colon Y \to Y'$ đối cân bằng cặp $1_Y, 1_Y$, và $U(q)$ là một bộ đối cân bằng chẻ của $1, 1$ trong $\mathsf{Set}$. Nhưng $1_Y$ không phân tích qua $q$, vì ánh xạ đồng nhất $Y' \to Y$ không liên tục.
-:::
-
-::: lean prop:mnd-top-not-monadic
 :::
 
 Vậy các đại số trên đơn tử của một hàm tử quên chỉ thấy các phép toán và các đẳng thức. Một tôpô không có dạng này. @sec:mnd-ultrafilter cho thấy các không gian Hausdorff compact có dạng này, với siêu lọc thay cho danh sách.

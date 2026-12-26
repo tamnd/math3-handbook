@@ -1,0 +1,11 @@
+key: itowatanabe1965
+type: article
+authors: [Kiyosi Itô, Shinzo Watanabe]
+title: Transformation of Markov processes by multiplicative functionals
+journal: Annales de l'Institut Fourier
+volume: 15
+year: 1965
+pages: 13-30
+doi: 10.5802/aif.192
+open: true
+note: Introduces local martingales, processes that become martingales when stopped along a sequence of stopping times, and uses them to study multiplicative functionals of Markov processes.

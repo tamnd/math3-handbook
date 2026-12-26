@@ -85,7 +85,7 @@ $W$ is orientable exactly if $\Sigma$ is, so exactly for the first family. We ha
 ::: solution exr:cobd-handlebody
 The boundary of $D^3$ is a sphere. A handle of index $1$ takes two open discs out of the boundary surface and puts a tube $D^1 \times S^1$ in. A connected surface without two disjoint discs is connected, and the tube is connected and touches it. So $\partial V_g$ stays connected. $V_g$ is orientable, so its boundary is orientable. For $\chi$ we use @eq:hndl-euler-boundary. The ball has $\chi = 1$, and each handle of index $1$ changes it by $-1$. So $\chi(\partial V_g) = 2\chi(V_g) = 2(1 - g)$.
 
-Let $\Sigma$ be a connected closed oriented surface. By @thm:hndl-surfaces it is determined by its Euler characteristic $2 - 2g$ up to a diffeomorphism. So $\Sigma \cong \partial V_g$. If this diffeomorphism reverses the orientation, use $-V_g$. For a surface with several components take the disjoint union.
+Let $\Sigma$ be a connected closed oriented surface. By @thm:hndl-surfaces it is determined by its Euler characteristic $2 - 2g$ up to a diffeomorphism. So $\Sigma \cong \partial V_g$. If this diffeomorphism reverses the orientation, use $-V_g$. The same holds for a closed oriented surface with several components: take the disjoint union.
 :::
 
 ::: solution exr:cobd-rp-odd

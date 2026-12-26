@@ -1,0 +1,5 @@
+# Labels and alt text of figs/T8/t8-dmet-game.py in Vietnamese.
+'Alice': 'Alice'
+'Bob': 'Bob'
+alt:
+  t8-dmet-game: "Năm hàng từ trên xuống dưới với các khoảng B0, A1, B1, A2 và B2, mỗi khoảng dài bằng một nửa khoảng trước nó. Một dải tối thẳng đứng quanh điểm z cắt qua mọi hàng. Alice lấy nửa bên trái của mỗi khoảng, còn Bob lấy nửa bên phải. Khoảng B1 vẫn chạm vào dải, còn B2 cách dải một khoảng rõ rệt."

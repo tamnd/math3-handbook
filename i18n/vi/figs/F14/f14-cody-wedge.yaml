@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-cody-wedge.py in Vietnamese.
+alt:
+  f14-cody-wedge: "Một hình vuông giao hoán có mút của T ở góc trên bên trái, T(c, c) ở góc trên bên phải, T(c', c') ở góc dưới bên trái và T(c, c') ở góc dưới bên phải. Các ánh xạ đi ra từ mút là w cho c và w cho c'. Hai ánh xạ kia là T(c, f) đi xuống và T(f, c') đi sang phải. Vật e nằm ở ngoài, phía trên và bên trái của mút. Các mũi tên cong v cho c và v cho c' đi từ e tới T(c, c) và tới T(c', c'), và một mũi tên nét đứt u đi từ e tới mút."

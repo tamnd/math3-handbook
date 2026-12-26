@@ -46,7 +46,7 @@ The exponent $\frac14$ on the critical line is called the **convexity bound**, b
 Exponents $a$ with $\zeta(\sigma + it) = O_\varepsilon(|t|^{a + \varepsilon})$. For $\sigma \ge 1$ and $\sigma \le 0$ the exponent is known (solid). Between them the convexity bound is the segment (dashed). The Lindelöf hypothesis gives the lowest possible curve (dotted). The point at $\sigma = \frac12$ is the value $\frac{13}{84}$.
 :::
 
-Three facts are stated here without proof. The exponent $\frac16$ on the critical line is due to Hardy, Littlewood and Weyl [@titchmarsh1986, Chapter 5]. The best exponent known in 2026 is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. The Lindelöf hypothesis says that the exponent is $0$, so that $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ [@lindelof1908]. It is not proved. Chapter 12 shows that it follows from the Riemann hypothesis. The maximum is not bounded, by @exr:anzf-unbounded.
+Three facts are stated here without proof. The exponent $\frac16$ on the critical line is due to Hardy, Littlewood and Weyl [@titchmarsh1986, Chapter 5]. The best exponent known in 2026 is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. The Lindelöf hypothesis says that the exponent is $0$, so that $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ [@lindelof1908]. It has no refereed proof as of December 2026. Chapter 12 shows that it follows from the Riemann hypothesis. A preprint of OpenAI, dated December 11, 2026, claims the Riemann hypothesis [@openai2026da]. It is not refereed at the time of writing, and this chapter does not use it. The maximum of $|\zeta(\frac12 + it)|$ for $1 \le t \le T$ is not bounded as $T$ grows, by @exr:anzf-unbounded.
 
 ## Near the line 1
 

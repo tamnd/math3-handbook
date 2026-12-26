@@ -1,0 +1,11 @@
+key: stratonovich1966
+type: article
+authors: [R. L. Stratonovich]
+title: A new representation for stochastic integrals and equations
+journal: SIAM Journal on Control
+volume: 4
+year: 1966
+pages: 362-371
+doi: 10.1137/0304028
+open: false
+note: Defines the symmetric stochastic integral, for which the rules of ordinary calculus hold, and compares it with the Itô integral.

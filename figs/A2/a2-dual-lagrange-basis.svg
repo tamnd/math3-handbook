@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="161.79pt" viewBox="0 0 301.87 161.79">
 <!-- figure a2-dual-lagrange-basis from figs/A2/a2-dual-lagrange-basis.py, function lagrange; fig:dual-lagrange-basis -->
-<metadata id="m3-figure">{"name": "a2-dual-lagrange-basis", "source": "figs/A2/a2-dual-lagrange-basis.py", "function": "lagrange", "labels": ["fig:dual-lagrange-basis"], "sha256": "3bf08204fb68a7b95921d439a7660edfb1dfe21662a1a01cc75085d4e61f66a6", "alt": "Four cubic curves over the interval from 0 to 3, one in each colour. The curve l i passes through the point (i, 1) and through the points (k, 0) at the three other nodes. The four peaks at height 1 are marked, and the nodes 0, 1, 2, 3 are marked on the x axis."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-lagrange-basis", "source": "figs/A2/a2-dual-lagrange-basis.py", "function": "lagrange", "labels": ["fig:dual-lagrange-basis"], "sha256": "c9565c08b8c45b92e61a38a3b77dda4509c715d874fd78433fb71c9d8584ebfe", "alt": "Four cubic curves over the interval from 0 to 3, one in each colour. The curve l i passes through the point (i, 1) and through the points (k, 0) at the three other nodes. The four points at height 1 are marked, and the nodes 0, 1, 2, 3 are marked on the x axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

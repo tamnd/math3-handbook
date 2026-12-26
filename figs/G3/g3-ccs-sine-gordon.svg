@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="154.78pt" viewBox="0 0 377.5 154.78">
 <!-- figure g3-ccs-sine-gordon from figs/G3/g3-ccs-sine-gordon.py, function sine_gordon; fig:ccs-sine-gordon -->
-<metadata id="m3-figure">{"name": "g3-ccs-sine-gordon", "source": "figs/G3/g3-ccs-sine-gordon.py", "function": "sine_gordon", "labels": ["fig:ccs-sine-gordon"], "sha256": "206ac1525c15d5d22c5fb3753a9c78bb6d19d10f709a16f092cfd9957ee9df4d", "alt": "Three panels. Left: a graph of an S-shaped curve against u that rises from 0 to 2 pi and passes pi at u = 0. Middle: a curved patch of surface shaped like part of a horn, ruled by two families of curves that cross in rhombi. Right: Kuen's surface, a surface with two horn-like spikes, one up and one down, and two folded flaps that wrap around a vertical axis."}</metadata>
+<metadata id="m3-figure">{"name": "g3-ccs-sine-gordon", "source": "figs/G3/g3-ccs-sine-gordon.py", "function": "sine_gordon", "labels": ["fig:ccs-sine-gordon"], "sha256": "51575f1729e76d56b6d435a32fee7eacfe9f7457ff4ffe7a87509829e8eaa283", "alt": "Three panels. Left: a graph of an S-shaped curve against u that rises from 0 to 2 pi and passes pi at u = 0. Middle: a curved patch of surface shaped like part of a horn, ruled by two families of curves that cross in rhombi. Right: Kuen's surface, of which a part is drawn: a wide tube with an open top at the upper left, a narrower middle and an open bottom, and at the right a small round disc that is joined to the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="177.57pt" viewBox="0 0 302.5 177.57">
 <!-- figure n10-rotn-opening from figs/N10/n10-rotn-opening.py, function opening; fig:rotn-opening -->
-<metadata id="m3-figure">{"name": "n10-rotn-opening", "source": "figs/N10/n10-rotn-opening.py", "function": "opening", "labels": ["fig:rotn-opening"], "sha256": "eb19bbad4399261f505e4bf9e079597797d1ecc405bb7a6fa0887db3dba63324", "alt": "A nondecreasing staircase from (0, 0) to (1, 1) below the dashed diagonal on the left half and above it on the right half. Flat steps sit at the heights 0, 1/3, 1/2, 2/3 and 1, the one at 1/2 the widest in the middle, with many smaller steps between them."}</metadata>
+<metadata id="m3-figure">{"name": "n10-rotn-opening", "source": "figs/N10/n10-rotn-opening.py", "function": "opening", "labels": ["fig:rotn-opening"], "sha256": "aea00b242f6ef41acf432bc8543daf71103d81ea2e5513aa4e1b24b8494dbf3f", "alt": "A nondecreasing staircase from (0, 0) to (1, 1) mostly below the dashed diagonal on the left half and mostly above it on the right half; only around the middle step it is the other way round. Flat steps sit at the heights 0, 1/3, 1/2, 2/3 and 1, the one at 1/2 the widest in the middle, with many smaller steps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
