@@ -12,7 +12,7 @@ Recall that a [[polyhedron-convex|polyhedron]] is a set $P = \{x \in \mathbb{R}^
 Let $P$ be a polyhedron in $\mathbb{R}^n$, $c$ a row vector and $\delta$ a number.
 
 1. The inequality $cx \le \delta$ is a **valid inequality** for $P$ if it holds for each $x \in P$.
-2. A **face** of $P$ is a set $\{x \in P : cx = \delta\}$, where $cx \le \delta$ is a valid inequality for $P$. We say that the inequality *defines* this face.
+2. A **face of a polyhedron** $P$ is a set $\{x \in P : cx = \delta\}$, where $cx \le \delta$ is a valid inequality for $P$. We say that the inequality *defines* this face.
 :::
 
 The row $c = 0$ is allowed. The inequality $0x \le 0$ defines the face $P$, and $0x \le 1$ defines the empty face. *So $P$ and $\emptyset$ are faces of $P$ in this volume.* The other faces are the *proper* faces. For a nonempty $P$ the inequality can also be too weak: $x_1 \le 5$ is valid for the cube and defines the empty face.
@@ -77,23 +77,23 @@ With the empty face there are 20 faces. At a corner of the base three rows are t
 
 ```go file=examples/C7/polyhedra/faces.go region=faces
 for set := 0; set < 1<<len(rows); set++ {
-	var f Face
-	var points [][]*big.Rat
-	for k, v := range corners { // the corners on which all rows of the set are tight
-		on := true
-		for i, r := range rows {
-			on = on && (set>>i&1 == 0 || Dot(r.A, v).Cmp(r.B) == 0)
-		}
-		if on {
-			f.Corners, points = append(f.Corners, k), append(points, v)
-		}
-	}
-	if len(points) == 0 || seen[fmt.Sprint(f.Corners)] {
-		continue // the empty face, or a face that another set of rows gave
-	}
-	seen[fmt.Sprint(f.Corners)] = true
-	f.Dim = Dim(points)
-	out = append(out, f)
+    var f Face
+    var points [][]*big.Rat
+    for k, v := range corners { // the corners on which all rows of the set are tight
+        on := true
+        for i, r := range rows {
+            on = on && (set>>i&1 == 0 || Dot(r.A, v).Cmp(r.B) == 0)
+        }
+        if on {
+            f.Corners, points = append(f.Corners, k), append(points, v)
+        }
+    }
+    if len(points) == 0 || seen[fmt.Sprint(f.Corners)] {
+        continue // the empty face, or a face that another set of rows gave
+    }
+    seen[fmt.Sprint(f.Corners)] = true
+    f.Dim = Dim(points)
+    out = append(out, f)
 }
 ```
 

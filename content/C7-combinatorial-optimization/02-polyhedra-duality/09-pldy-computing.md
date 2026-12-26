@@ -38,15 +38,15 @@ Each round makes one call of the routine and solves one linear program. The prop
 t, err := Solve(c, start)
 var rounds []Round
 for err == nil {
-	x := t.X()
-	rounds = append(rounds, Round{X: x, Value: Dot(c, x), Rows: t.M, Pivots: t.Pivots})
-	cut, found := violated(x)
-	if !found {
-		return rounds, t, nil // x satisfies the whole family
-	}
-	rounds[len(rounds)-1].Cut = &cut
-	t.Add(cut)
-	err = t.Dual() // the old tableau still has C ≤ 0
+    x := t.X()
+    rounds = append(rounds, Round{X: x, Value: Dot(c, x), Rows: t.M, Pivots: t.Pivots})
+    cut, found := violated(x)
+    if !found {
+        return rounds, t, nil // x satisfies the whole family
+    }
+    rounds[len(rounds)-1].Cut = &cut
+    t.Add(cut)
+    err = t.Dual() // the old tableau still has C ≤ 0
 }
 return rounds, t, err
 ```

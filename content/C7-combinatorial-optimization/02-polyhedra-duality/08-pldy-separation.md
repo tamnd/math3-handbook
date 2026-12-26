@@ -16,7 +16,7 @@ For a closed convex set such a row exists for each $y \notin K$ by @thm:cvxs-sep
 
 ## One step
 
-The ellipsoid method finds a point of $K$ with a routine and nothing else. It keeps an ellipsoid that contains $K$ and asks the routine about its center $z$. If $z \notin K$, then $K$ lies in the half $\{x : cx \le cz\}$ of the ellipsoid. A new and smaller ellipsoid contains this half.
+The **ellipsoid method** finds a point of $K$ with a routine and nothing else. It keeps an ellipsoid that contains $K$ and asks the routine about its center $z$. If $z \notin K$, then $K$ lies in the half $\{x : cx \le cz\}$ of the ellipsoid. A new and smaller ellipsoid contains this half.
 
 Let $M$ be a symmetric [[positive-definite|positive definite]] matrix. The *ellipsoid* with the center $z$ and the matrix $M$ is
 $$ E(z, M) = \{x \in \mathbb{R}^n : (x - z)^{\mathsf{T}} M^{-1} (x - z) \le 1\} . $$
@@ -95,7 +95,7 @@ The areas fall by the factor 0.7698 each time. The largest disk in the triangle 
 
 ## From a point to the optimum
 
-To find the best point of $K$, go on when the center $z$ is in $K$: note it, and cut with the objective function: the better points $x$ satisfy $cx \ge cz$, so use the row $-c$ for the next step. The volume continues to fall. After enough steps no part of $K$ with a value much larger than the best noted value is left. So we get the optimum up to a small error.
+To find the best point of $K$, go on when the center $z$ is in $K$. Note it, and cut with the objective function. The better points $x$ satisfy $cx \ge cz$, so use the row $-c$ for the next step. The volume continues to fall. After enough steps no part of $K$ with a value much larger than the best noted value is left. So we get the optimum up to a small error.
 
 For rational data we want the exact optimum in polynomial time. This needs three additions. The square roots are rounded, and each ellipsoid is enlarged a little so that it still contains $K$. Polyhedra without interior points, as the perfect matchings of four towns, must be treated. And from a good approximation the exact optimum must be found by rounding to a fraction with a small denominator. The book of Grötschel, Lovász and Schrijver [@grotschellovaszschrijver1988, Chapters 3 and 6] does this work, and we state the result. The *size* of rational data is the number of bits that write them.
 

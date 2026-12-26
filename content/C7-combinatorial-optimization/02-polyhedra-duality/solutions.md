@@ -148,7 +148,14 @@ This is negative for $t < 1/(n+1)$ and positive for $t > 1/(n+1)$. So the volume
 ::: solution exr:pldy-hermite
 The algorithm uses three steps on columns: exchange two columns, change the sign of a column, subtract an integer multiple of a column from another one. Each step multiplies the matrix from the right by an integer matrix with an integer inverse. The product $U$ of these matrices has an integer inverse too.
 
-For $i = 1, \dots, m$ do this. The rows before $i$ have the wanted form, so they are 0 in the columns $i, \dots, n$, except for the diagonal entries of the earlier rows, which stand in earlier columns. As long as two entries of row $i$ in the columns $i, \dots, n$ are not 0, subtract a multiple of the column with the smaller absolute value from the other one, as in the algorithm of Euclid. This stops, because the sum of the absolute values falls. At least one entry in these columns is not 0: otherwise row $i$ is a combination of the rows before it, since these form an invertible triangular matrix in the first $i - 1$ columns, and the rows of $A$ are independent. Bring the last nonzero entry to column $i$ and make it positive. Then subtract multiples of column $i$ from the columns $j < i$, so that $0 \le B_{ij} < B_{ii}$. This changes no earlier row, because column $i$ is 0 there. The later steps never change row $i$ in the first $i$ columns in a way that destroys the form: they use only columns with numbers larger than $i$, and these are 0 in row $i$. After row $m$ the matrix has the form $(B \mid 0)$.
+Work on the rows $i = 1, \dots, m$ one after the other, and use only the columns $i, \dots, n$ for row $i$ until its last step. The earlier rows are 0 in these columns, so they do not change.
+
+- As long as two entries of row $i$ in these columns are not 0, subtract a multiple of the column with the smaller absolute value from the other one, as in the algorithm of Euclid. The sum of the absolute values falls, so this stops.
+- One entry in these columns is then not 0. Otherwise row $i$ is a combination of the earlier rows, because these form an invertible triangular matrix in the first $i - 1$ columns. This is impossible, since the rows of $A$ are independent.
+- Bring this entry to column $i$ and make it positive.
+- Subtract multiples of column $i$ from the columns $j < i$, so that $0 \le B_{ij} < B_{ii}$. The earlier rows are 0 in column $i$, so they do not change.
+
+After row $m$ the matrix has the form $(B \mid 0)$.
 
 For the example the program returns
 $$ \begin{pmatrix} 4 & 6 & 10 \\ 3 & 5 & 9 \end{pmatrix} U = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad U = \begin{pmatrix} 9 & -5 & -2 \\ -9 & 5 & 3 \\ 2 & -1 & -1 \end{pmatrix}, \qquad \det U = -1 . $$

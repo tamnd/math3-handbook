@@ -28,7 +28,7 @@ The right side must be integer. The system with the one row $x_1 \le 1/2$ in $\m
 
 The theorem gives more than integer corners. Let $A$, $b$ and $c$ be integer, let $Ax \le b$ be TDI, and let the maximum be finite. Then
 $$ \max \{cx : Ax \le b, \ x \in \mathbb{Z}^n\} = \min \{yb : y \ge 0, \ yA = c, \ y \in \mathbb{Z}^m\} . $$ {#eq:pldy-integer-min-max}
-Both sides are now problems about integer vectors. *A combinatorial min-max theorem is often the statement that a system is TDI.* The largest flow and the smallest cut, or the largest matching and the smallest vertex cover in a bipartite graph, are such pairs.
+Both sides are now problems about integer vectors. *A combinatorial min-max theorem is often the statement that a system is TDI.* One such pair is the largest flow and the smallest cut. Another one is the largest matching and the smallest vertex cover in a bipartite graph.
 
 ## A property of the system
 

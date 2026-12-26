@@ -69,7 +69,7 @@ Prove that each rational polyhedron $P$ is the solution set of a totally dual in
 An algorithm says for each system of rational linear inequalities if it has a solution, and nothing more. Use it to find an optimal solution of $\max \{cx : Ax \le b\}$ for rational data, or to say that the program is infeasible or unbounded. How many calls do you need for $m$ rows and $n$ unknowns?
 :::
 
-::: exercise exr:pldy-polar {level=4 source="M. Grötschel, L. Lovász and A. Schrijver, Geometric Algorithms and Combinatorial Optimization, 1988, Chapter 6"}
+::: exercise exr:pldy-polar {level=4 source=grotschellovaszschrijver1988}
 Let $P \subseteq \mathbb{R}^n$ be a polytope with $B(0, r) \subseteq P \subseteq B(0, R)$, where $B(0, r)$ is the ball with the center 0 and the radius $r > 0$. Suppose that a routine finds for each row $c$ a point of $P$ with the largest value $cx$. We build an approximate separation routine for $P$, in exact arithmetic.
 
 1. Let $P^\circ$ be the set of the rows $c$ with $cx \le 1$ for all $x \in P$. Show that it is convex and that $B(0, 1/R) \subseteq P^\circ \subseteq B(0, 1/r)$.
@@ -83,7 +83,7 @@ Let $P$ be the polytope of the independent sets of the cycle with 5 vertices. Us
 :::
 
 ::: exercise exr:pldy-lean-hull-min {level=2 lean=true}
-State and prove in Lean: for a nonempty finite set $S$ of points in a real vector space and a linear function $f$ there is a point $s \in S$ with $f(s) \le f(x)$ for each $x$ in the convex hull of $S$.
+Let $S$ be a nonempty finite set of points in a real vector space, and let $f$ be a linear function. State and prove in Lean: there is a point $s \in S$ with $f(s) \le f(x)$ for each $x$ in the convex hull of $S$.
 :::
 
 ## Talk about it
