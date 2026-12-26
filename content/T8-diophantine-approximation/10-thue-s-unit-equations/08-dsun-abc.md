@@ -18,7 +18,7 @@ Apart from one disputed proof, it is open in the refereed literature that we kno
 
 For polynomials the analogue is a theorem, with the degree in place of $\log$. For $f \neq 0$ in $k[t]$ let $\operatorname{rad}(f)$ be the product of its different monic irreducible factors. Over an algebraic closure its degree is the number of different zeros of $f$.
 
-::: theorem thm:dsun-mason-stothers (Mason and Stothers) {lean="Polynomial.abc"}
+::: theorem thm:dsun-mason-stothers (Mason and Stothers) {lean="none: Mathlib has it for a + b + c = 0 as the theorem Polynomial.abc; the tie is not made yet"}
 Let $k$ be a field of characteristic $0$, and let $a, b, c \in k[t]$ be nonzero, coprime and not all constant, with $a + b = c$. Then
 $$ \max(\deg a, \deg b, \deg c) \leq \deg\operatorname{rad}(abc) - 1 . $$
 :::
@@ -31,7 +31,7 @@ If $\pi^e$ with $e \geq 1$ is the exact power of an irreducible $\pi$ in $a$, th
 
 This is the **Mason-Stothers theorem** [@stothers1981; @mason1984]. It is sharp: $t^2 + (1 - t^2) = 1$ has $\operatorname{rad}(abc) = t(t^2 - 1)$ up to a constant, of degree $3 = 2 + 1$. In characteristic $p$ it fails for $t^{p^e} + (1 - t)^{p^e} = 1$, since the derivatives vanish.
 
-::: corollary cor:dsun-fermat-polynomials (Fermat's equation for polynomials) {lean="Polynomial.flt"}
+::: corollary cor:dsun-fermat-polynomials (Fermat's equation for polynomials) {lean="none: Mathlib has it as the theorem Polynomial.flt; the tie is not made yet"}
 Let $k$ be a field of characteristic $0$ and $n \geq 3$. There are no nonzero coprime polynomials $a, b, c \in k[t]$, not all constant, with $a^n + b^n = c^n$.
 :::
 

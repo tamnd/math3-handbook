@@ -42,7 +42,7 @@ The book is for students in the first year of a graduate program who have finish
 You do not need functional analysis, ergodic theory, elliptic curves or algebraic geometry. You need these parts of earlier books.
 
 - From T2: Chapters 1 to 8 and Sections 11.1 to 11.7. Embeddings and norms, lattices and Minkowski's theorem, units and S-units, and the places of a number field are used most.
-- From T1: Chapter 7 on continued fractions, Chapter 8 on Pell's equation, Sections 5.5 and 5.6 on Euler's function $\varphi$, Sections 10.1 to 10.6 on the sizes of primes, and Section 12.3 on the tree of Markov.
+- From T1: Chapter 7 on continued fractions, and Chapter 8 on Pell's equation. Also Sections 5.5 and 5.6 on Euler's function $\varphi$, Sections 10.1 to 10.6 on the sizes of primes, and Section 12.3 on the tree of Markov.
 - From N6: Chapters 1 to 7, 10 and 13. They give measures, Lebesgue measure on the line, the lemma of Borel and Cantelli, the density theorem of Lebesgue and Hausdorff dimension. Only Section 3.2 and Chapter 11 of this book use them.
 - From N5: Chapters 1 to 6 and Section 11.5. The maximum principle and the integral formula of Cauchy are used most.
 - From A5: Sections 1.4, 1.7, 2.7, 3.1 to 3.3 and 6.1 to 6.3, and Chapter 11. They give algebraic and transcendental numbers, symmetric polynomials, numbers that can be constructed, Galois groups, Liouville's theorem and algebraic independence.
