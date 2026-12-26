@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A Thue equation has finitely many solutions (@thm:dsun-thue). A form takes a value infinitely often only if it is a constant times a power of a linear or an indefinite quadratic form (@prop:dsun-thue-condition).
+- A Thue equation has finitely many solutions (@thm:dsun-thue). A form takes a nonzero value infinitely often only if it is a constant times a power of a linear or an indefinite quadratic form (@prop:dsun-thue-condition).
 - Siegel's identity turns a large solution into a tiny linear form in logarithms (@prop:dsun-to-logarithms). So the solutions have a computable bound (@thm:dsun-effective).
 - A first bound, two reductions and a small search solve $s^3 - 9st^2 - 2t^3 = 1$ (@prop:dsun-index-equation).
 - Padé approximants of $(1-z)^{1/3}$ give $\lvert\sqrt[3]2 - p/q\rvert > 10^{-5}q^{-2.95}$ (@thm:dsun-cube-root).

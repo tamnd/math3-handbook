@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-ckts-count.py in Vietnamese.
+alt:
+  d14-ckts-count: "Một đồ thị có trục hoành là số cổng s từ 0 đến 80 và trục tung là lôgarit nhị phân từ 0 đến 1200. Một đường cong nét liền được tô màu, là lôgarit của N(10, s), bắt đầu ở 0 và gần như là một đường thẳng. Một đường nằm ngang nét đứt ở độ cao 1024 là lôgarit của số tất cả các hàm. Một đường thẳng đứng nét chấm ở s bằng 51 gặp đường cong tại một chấm có độ cao 722. Đường cong cắt đường nét đứt ngay trước s bằng 70, nơi có một đường thẳng đứng nét chấm thứ hai."

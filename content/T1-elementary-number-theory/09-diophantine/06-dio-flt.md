@@ -34,6 +34,14 @@ The final proof went through elliptic curves. In the 1980s Frey suggested that a
 
 Andrew Wiles announced a proof of this case in lectures at Cambridge in June 1993. A gap appeared in one step. With Richard Taylor he closed it in 1994, and the two papers appeared in 1995 [@wiles1995; @taylorwiles1995]. T4 introduces elliptic curves, modular forms and the outline of the proof.
 
+## Three different exponents
+
+What happens when the three exponents can differ? The equation $3^3 + 6^3 = 3^5$ is an example, and there all three bases are divisible by 3. *Beal's conjecture* says that this is no accident: if $x^i + y^j = z^k$ with positive integers $x, y, z$ and exponents $i, j, k \geq 3$, then some prime divides $x$, $y$ and $z$. The condition on the exponents is needed, as $1 + 2^3 = 3^2$ shows.
+
+The conjecture contains Fermat's theorem for $n \geq 3$. If $x^n + y^n = z^n$ and a prime $p$ divides all three numbers, then $x/p$, $y/p$, $z/p$ is a smaller solution. Repeat this until no common prime is left, against the conjecture.
+
+As of December 2026 no refereed proof is known. A preprint of OpenAI, dated December 14, 2026, claims a proof [@openai2026db]. It is not refereed at the time of writing, and this chapter does not use it.
+
 ::: check chk:dio-flt
 1. Show that a solution of $x^6 + y^6 = z^6$ gives a solution of $x^3 + y^3 = z^3$.
 2. Factor $x^3 + y^3$ over $\mathbb{Z}[\zeta]$ with $\zeta = (-1 + \sqrt{-3})/2$.

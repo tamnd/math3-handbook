@@ -1,0 +1,11 @@
+key: openai2026dd
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Finiteness of Tate-Shafarevich Groups of Abelian Varieties over Number Fields"
+series: Preprint of December 19, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf
+open: true
+note: Claims that the Tate-Shafarevich group of every abelian variety over a number field is finite. Not refereed.

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T4-elliptic-curves/12-bsd-modularity/summary.md
-source_hash: "dad004d5"
+source_hash: "f52edd05"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - Các chuỗi hội tụ nhanh tính được $L^{(r)}(E, 1)/r!$ (@alg:bsdm-l-value). Với 37a, $L'(E, 1) = \Omega_E\hat{h}(P)$ chính xác đến mười chữ số (@prop:bsdm-37-check).
 - Các dạng modula và các dạng cusp trọng số 2 cho $\Gamma_0(N)$ có các khai triển $q$ (@def:bsdm-modular-form, @def:bsdm-cusp-form). Dạng cusp mức 11 có các hệ số của $y^2 + y = x^3 - x^2$, được kiểm tra với $n < 100$ (@prop:bsdm-level-11).
 - Mọi đường cong eliptic trên $\mathbb{Q}$ đều modula (@thm:bsdm-modularity). Đường cong Frey của một nghiệm của $a^p + b^p = c^p$ là nửa ổn định với biệt thức $16(abc)^{2p}$ (@prop:bsdm-frey-discriminant). Cùng với định lý Ribet, điều này chứng minh định lý lớn Fermat (@thm:bsdm-ribet, @thm:bsdm-flt).
-- Với $r_{\mathrm{an}} \le 1$, dạng yếu đúng và Ш hữu hạn (@thm:bsdm-gross-zagier-kolyvagin). Với $r_{\mathrm{an}} \ge 2$, bài toán còn mở.
+- Với $r_{\mathrm{an}} \le 1$, dạng yếu đúng và Ш hữu hạn (@thm:bsdm-gross-zagier-kolyvagin). Với $r_{\mathrm{an}} \ge 2$, tính đến tháng 12 năm 2026, chưa có chứng minh nào đã được bình duyệt trong trường hợp tổng quát.
 
 ## Ký hiệu
 
