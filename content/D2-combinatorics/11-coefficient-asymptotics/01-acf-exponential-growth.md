@@ -8,16 +8,13 @@ with three parts of different size. The exponential factor $K^n$ is the largest,
 
 ## The growth rate
 
-::: definition def:acf-growth-rate (Exponential growth rate)
+::: definition def:acf-growth-rate (Exponential growth rate) {lean="none: this library has it only for real sequences and a finite growth rate"}
 A sequence $(a_n)$ of real or complex numbers has the **exponential growth rate** $K \ge 0$ when for each $\varepsilon > 0$:
 
 1. $\lvert a_n \rvert \le (K + \varepsilon)^n$ for all large $n$, and
 2. $\lvert a_n \rvert \ge (K - \varepsilon)^n$ for infinitely many $n$.
 
 If the numbers $\lvert a_n \rvert^{1/n}$ are unbounded, the growth rate is $\infty$.
-:::
-
-::: lean def:acf-growth-rate
 :::
 
 Each sequence has exactly one growth rate: it is the largest limit of a subsequence of $\lvert a_n \rvert^{1/n}$, the limit superior of N1. When $\lvert a_n \rvert^{1/n}$ has a limit, the growth rate is this limit. A factor that changes the growth rate by less than any $(1 + \varepsilon)^n$ is lost: $n^3 2^n$ and $2^n / n$ both have the growth rate 2, since $n^{3/n} \to 1$. So the growth rate sees $K$ in @eq:acf-shape and nothing more.

@@ -1,7 +1,7 @@
 ---
 title: Mặt song song
 source: content/G3-curves-and-surfaces/06-gauss-curvature/06-gcv-parallel.md
-source_hash: "38f8a2a7"
+source_hash: "92d57ac1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $S$ là một mặt định hướng với pháp tuyến đơn vị $\mathbf
 ::: lean def:gcv-parallel-surface
 :::
 
-::: proposition prop:gcv-parallel (Các độ cong của một mặt song song)
+::: proposition prop:gcv-parallel (Các độ cong của một mặt song song) {lean="none: thư viện này chỉ có công thức diện tích tại một điểm, chưa có các độ cong của mặt song song"}
 Trong một bản đồ với pháp tuyến bản đồ,
 $$ \mathbf{x}^t_u \times \mathbf{x}^t_v = \big( 1 - 2Ht + Kt^2 \big)\, \mathbf{x}_u \times \mathbf{x}_v . $$ {#eq:gcv-parallel-area}
 Ở nơi $1 - 2Ht + Kt^2 > 0$, ánh xạ $\mathbf{x}^t$ chính quy, pháp tuyến bản đồ của nó tại $\mathbf{x}^t(u, v)$ là $\mathbf{N}(u, v)$, và các độ cong chính của nó là $k_i/(1 - tk_i)$ theo cùng các phương chính. Vậy
@@ -29,9 +29,6 @@ Vì $\mathbf{N}_u = -W\mathbf{x}_u$, ta có $\mathbf{x}^t_u = (I - tW)\,\mathbf{
 
 Ở nơi thừa số này dương, $\mathbf{x}^t_u$ và $\mathbf{x}^t_v$ nằm trong $T_{\mathbf{p}}S$ và tích có hướng của chúng là một bội dương của $\mathbf{N}$. Vậy pháp tuyến bản đồ của $\mathbf{x}^t$ là $\mathbf{N}$, và đạo hàm của nó là $\mathbf{N}_u = -W\mathbf{x}_u = -W(I - tW)^{-1}\mathbf{x}^t_u$, và tương tự với $v$. Vậy toán tử hình dạng của $\mathbf{x}^t$ là $W(I - tW)^{-1}$. Một phương chính $\mathbf{e}_i$ của $W$ là một vectơ riêng của nó với trị riêng $k_i/(1 - tk_i)$. Khi đó $K^t = k_1k_2/((1 - tk_1)(1 - tk_2))$, và
 $$ H^t = \frac{1}{2}\Big( \frac{k_1}{1 - tk_1} + \frac{k_2}{1 - tk_2} \Big) = \frac{k_1 + k_2 - 2tk_1k_2}{2(1 - tk_1)(1 - tk_2)} = \frac{H - Kt}{1 - 2Ht + Kt^2} . $$
-:::
-
-::: lean prop:gcv-parallel
 :::
 
 Với mặt cầu bán kính $r$ và pháp tuyến hướng ra ngoài, $k_i = -1/r$, và mặt song song có $k_i/(1 - tk_i) = -1/(r + t)$. Đó là mặt cầu bán kính $r + t$.

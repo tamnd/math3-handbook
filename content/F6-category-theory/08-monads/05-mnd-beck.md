@@ -82,7 +82,7 @@ The same argument applies to $\mathsf{Ring}$, whose left adjoint (by @thm:aft-ge
 
 ## Spaces are not monadic
 
-::: proposition prop:mnd-top-not-monadic (Spaces are not monadic)
+::: proposition prop:mnd-top-not-monadic (Spaces are not monadic) {lean="none: this library has only the left adjoint, not the claim that the functor is not monadic"}
 The forgetful functor $U \colon \mathsf{Top} \to \mathsf{Set}$ has a left adjoint, and it is not monadic.
 :::
 
@@ -90,9 +90,6 @@ The forgetful functor $U \colon \mathsf{Top} \to \mathsf{Set}$ has a left adjoin
 The left adjoint is the discrete space functor $D$ (@prop:adj-discrete-indiscrete). The bijection of the adjunction sends a map to itself, so the unit and the counit are identity maps. So the monad $U D$ is the identity monad. By the third instance after @thm:mnd-initial-terminal, $K = U$, which is not full. So $K$ is not an equivalence.
 
 In terms of @thm:mnd-beck, $U$ does not reflect coequalizers of $U$-split pairs. Let $Y$ be the discrete space on $\{0, 1\}$ and $Y'$ the indiscrete space. The identity map $q \colon Y \to Y'$ coequalizes the pair $1_Y, 1_Y$, and $U(q)$ is a split coequalizer of $1, 1$ in $\mathsf{Set}$. But $1_Y$ does not factor through $q$, since the identity map $Y' \to Y$ is not continuous.
-:::
-
-::: lean prop:mnd-top-not-monadic
 :::
 
 So the algebras for the monad of a forgetful functor see only the operations and the equations. A topology is not of this form. @sec:mnd-ultrafilter shows that compact Hausdorff spaces are of this form, with ultrafilters in place of lists.

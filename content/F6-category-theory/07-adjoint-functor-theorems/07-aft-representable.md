@@ -4,7 +4,7 @@ title: Representable functors
 
 A functor $H \colon \mathcal{C} \to \mathsf{Set}$ is representable when $H \cong \mathcal{C}(A, -)$ for an object $A$ (@def:yon-representable). Chapter 4 showed that this happens exactly when the category of elements $\operatorname{el}(H)$ has an initial object (@thm:yon-elements). With @thm:aft-initial, this gives a test for representability in the same form as @thm:aft-general.
 
-::: theorem thm:aft-representable (Representability theorem)
+::: theorem thm:aft-representable (Representability theorem) {lean="none: this library has only one direction, not the converse that gives a representable functor"}
 Let $\mathcal{C}$ be a complete category, and let $H \colon \mathcal{C} \to \mathsf{Set}$ be a functor. Then $H$ is representable exactly when $H$ preserves limits and there is a set of pairs $(A_i, x_i)$, $i \in I$, with $x_i \in H(A_i)$, with the following property. For each object $Y$ and each $y \in H(Y)$, there are $i \in I$ and $h \colon A_i \to Y$ with $H(h)(x_i) = y$.
 :::
 
@@ -12,9 +12,6 @@ Let $\mathcal{C}$ be a complete category, and let $H \colon \mathcal{C} \to \mat
 If $H \cong \mathcal{C}(A, -)$, then $H$ preserves limits by @thm:lim-hom-preserves. A universal element $x \in H(A)$ gives the set $\{(A, x)\}$, with the required property by @def:yon-universal-element.
 
 Conversely, let $\mathbf{1} = \{\ast\}$. An element $y \in H(Y)$ is a map $\mathbf{1} \to H(Y)$, so $\operatorname{el}(H)$ is the comma category $(\mathbf{1} \downarrow H)$. Since $H$ preserves limits, this category is complete, by @lem:aft-comma-complete. The pairs $(A_i, x_i)$ form a weakly initial set of it. By @thm:aft-initial, $\operatorname{el}(H)$ has an initial object, and by @thm:yon-elements this is a universal element of $H$. So $H$ is representable.
-:::
-
-::: lean thm:aft-representable
 :::
 
 The theorem uses the solution set at the single object $\mathbf{1}$, where @thm:aft-general would need one at each set $X$. Four instances follow. In the first three the representing object can be built by hand, but the theorem proves that it exists without the construction. The fourth functor is not representable.

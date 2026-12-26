@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="167.43pt" viewBox="0 0 378.1 167.43">
 <!-- figure d14-phie-speedup from figs/D14/d14-phie-speedup.py, function speedup; fig:phie-speedup -->
-<metadata id="m3-figure">{"name": "d14-phie-speedup", "source": "figs/D14/d14-phie-speedup.py", "function": "speedup", "labels": ["fig:phie-speedup"], "sha256": "03349469a83438a313986b65a47d20914622311497e1f7b88d9d6b0b346d948f", "alt": "A long horizontal line for a run, with a brace above it and the text t steps, cut into k parts. Short vertical bars cut it into parts. They are named C start, C 1, C 2, C 3, then dots, C k minus 1 and C accept. The third part, from C 2 to C 3, is shaded. Dashed lines lead from its two ends to a longer line below, where C 2 goes to C 3 by an arrow with the text t over k steps. Beside the lower line is the text: the second player picks one of the parts."}</metadata>
+<metadata id="m3-figure">{"name": "d14-phie-speedup", "source": "figs/D14/d14-phie-speedup.py", "function": "speedup", "labels": ["fig:phie-speedup"], "sha256": "bf169c77b48222103ce364be23f1cac294fd86a427bba848bc6b398d0b6285a6", "alt": "A long horizontal line for a run, with a brace above it and the text t steps, cut into k parts. Short vertical bars cut it into parts. They are named C start, C 1, C 2, C 3, then dots, C k minus 1 and C acc. The third part, from C 2 to C 3, is shaded. Dashed lines lead from its two ends to a longer line below, where C 2 goes to C 3 by an arrow with the text t over k steps. Beside the lower line is the text: the second player picks one of the parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

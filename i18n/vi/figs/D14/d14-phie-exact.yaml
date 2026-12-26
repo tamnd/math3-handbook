@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-phie-exact.py in Vietnamese.
+'Statement 1: some set of 2': 'Phát biểu 1: có một tập gồm 2'
+'vertices is independent': 'đỉnh là độc lập'
+'Statement 2: no set of 3': 'Phát biểu 2: không có tập nào gồm 3'
+alt:
+  d14-phie-exact: "Hai bản sao của một chu trình có năm đỉnh, được đánh số từ 0 đến 4 theo chiều kim đồng hồ bắt đầu từ trên cùng. Trong bản bên trái, các đỉnh 1 và 3 được tô đặc, và không có cạnh nào nối hai đỉnh này. Trong bản bên phải, các đỉnh 1, 3 và 4 được tô đặc, và cạnh từ 3 đến 4 được vẽ đậm. Dưới bản bên trái: Phát biểu 1, có một tập gồm 2 đỉnh là độc lập. Dưới bản bên phải: Phát biểu 2, không có tập nào gồm 3 đỉnh là độc lập."

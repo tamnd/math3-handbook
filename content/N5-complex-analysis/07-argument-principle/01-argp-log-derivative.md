@@ -23,7 +23,7 @@ The constant $c$ has no effect. For a rational function, the zeros of the denomi
 
 ## Residues of the logarithmic derivative
 
-::: proposition prop:argp-log-derivative-residues (Residues of $f'/f$)
+::: proposition prop:argp-log-derivative-residues (Residues of $f'/f$) {lean="none: this library has only the points where f is not zero, not the residues at zeros and poles"}
 Let $f$ be meromorphic on $U$ and not identically $0$ near $a \in U$.
 
 1. If $f$ has a zero of order $m$ at $a$, then $f'/f$ has a simple pole at $a$ with the residue $m$.
@@ -35,9 +35,6 @@ Let $f$ be meromorphic on $U$ and not identically $0$ near $a \in U$.
 In each case $f(z) = (z - a)^k g(z)$ on a disc about $a$, with $k \in \mathbb{Z}$ and $g$ holomorphic with no zero on the disc. For a zero of order $m$ this is @prop:cif-factor with $k = m$. For a pole of order $m$ it is @thm:laur-pole-order with $k = -m$. In the third case $k = 0$ and $g = f$. By @eq:argp-log-rules,
 $$ \frac{f'(z)}{f(z)} = \frac{k}{z - a} + \frac{g'(z)}{g(z)} , $$
 and $g'/g$ is holomorphic on the disc. So $\operatorname{Res}(f'/f, a) = k$ (@def:res-residue).
-:::
-
-::: lean prop:argp-log-derivative-residues
 :::
 
 ::: example ex:argp-log-derivative (Three logarithmic derivatives)

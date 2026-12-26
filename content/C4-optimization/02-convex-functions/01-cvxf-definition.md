@@ -14,10 +14,16 @@ An optimization problem often has constraints: minimize $f(x)$ over the points $
 A function $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is convex when @eq:cvxf-convex holds for all $x, y \in \mathbb{R}^n$. Its domain is the set $\operatorname{dom} f = \{ x : f(x) < \infty \}$. The function is proper when its domain is not empty.
 :::
 
+::: lean def:cvxf-extended
+:::
+
 The domain of a convex function is a convex set: if $f(x)$ and $f(y)$ are finite, then the right side of @eq:cvxf-convex is finite. A convex function $f$ on a convex set $C$ becomes a function on $\mathbb{R}^n$ with the value $+\infty$ outside $C$. The simplest case is the function that is 0 on $C$.
 
 ::: definition def:cvxf-indicator (Indicator function of a set)
 The **indicator function of a set** $C \subseteq \mathbb{R}^n$ is $\iota_C(x) = 0$ for $x \in C$ and $\iota_C(x) = +\infty$ for $x \notin C$.
+:::
+
+::: lean def:cvxf-indicator
 :::
 
 The function $\iota_C$ is convex exactly when $C$ is convex. The problem of minimizing $f$ over $C$ is the problem of minimizing $f + \iota_C$ over $\mathbb{R}^n$, with no constraint. Chapter 10 uses this form.
@@ -29,6 +35,9 @@ The **epigraph** of $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is
 $$ \operatorname{epi} f = \{ (x, s) \in \mathbb{R}^n \times \mathbb{R} : f(x) \le s \} . $$
 :::
 
+::: lean def:cvxf-epigraph
+:::
+
 ::: proposition prop:cvxf-epigraph-convex (A function is convex exactly when its epigraph is)
 A function $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is convex if and only if $\operatorname{epi} f$ is a convex subset of $\mathbb{R}^{n+1}$.
 :::
@@ -37,6 +46,9 @@ A function $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is convex i
 Let $f$ be convex, and let $(x, s)$ and $(y, r)$ be in $\operatorname{epi} f$. For $0 \le t \le 1$,
 $$ f((1 - t) x + t y) \le (1 - t) f(x) + t f(y) \le (1 - t) s + t r , $$
 so $(1 - t)(x, s) + t (y, r)$ is in $\operatorname{epi} f$. Conversely, let $\operatorname{epi} f$ be convex, let $x, y \in \operatorname{dom} f$, and let $0 \le t \le 1$. The points $(x, f(x))$ and $(y, f(y))$ are in $\operatorname{epi} f$, so their combination $((1 - t) x + t y, (1 - t) f(x) + t f(y))$ is in it too. This is @eq:cvxf-convex. If $x$ or $y$ is outside $\operatorname{dom} f$ and $0 < t < 1$, the right side of @eq:cvxf-convex is $+\infty$ and there is nothing to prove; for $t = 0$ or $t = 1$ both sides are equal.
+:::
+
+::: lean prop:cvxf-epigraph-convex
 :::
 
 @fig:cvxf-epigraph shows the epigraph of a convex function and that of a function that is not convex. With the epigraph, each statement about convex sets gives a statement about convex functions. Two of them come at once.
@@ -52,6 +64,9 @@ The second consequence is about the points where $f$ is small.
 
 ::: definition def:cvxf-sublevel-set (Sublevel set)
 The **sublevel set** of $f$ at the level $\alpha \in \mathbb{R}$ is $\{ x : f(x) \le \alpha \}$.
+:::
+
+::: lean def:cvxf-sublevel-set
 :::
 
 If $f$ is convex and $f(x), f(y) \le \alpha$, then $f((1 - t) x + t y) \le (1 - t) \alpha + t \alpha = \alpha$. So each sublevel set of a convex function is convex. The converse fails: $f(x) = x^3$ on $\mathbb{R}$ has the sublevel sets $(-\infty, \alpha^{1/3}]$, which are convex, but $f$ is not convex. @sec:cvxf-quasiconvex studies the functions with convex sublevel sets. The set of the minimizers of a convex function $f$ is the sublevel set at the level $\min f$, so it is convex too.
@@ -76,6 +91,9 @@ This function appears in statistics and in Chapter 9.
 The **log-sum-exp** function is $\operatorname{lse}(x) = \log (e^{x_1} + \dots + e^{x_n})$ for $x \in \mathbb{R}^n$.
 :::
 
+::: lean def:cvxf-log-sum-exp
+:::
+
 Let $m = \max_i x_i$. The sum $e^{x_1} + \dots + e^{x_n}$ lies between $e^m$ and $n e^m$, so
 $$ \max_i x_i \le \operatorname{lse}(x) \le \max_i x_i + \log n . $$ {#eq:cvxf-lse-bounds}
 So log-sum-exp is a smooth function within $\log n$ of the maximum. Programs compute it as $m + \log \sum_i e^{x_i - m}$: each term $e^{x_i - m}$ is at most 1, and the sum cannot overflow.
@@ -88,6 +106,9 @@ Let $p = p(x)$ be the vector with the entries $p_i = e^{x_i} / \sum_j e^{x_j}$. 
 The first formula is the chain rule, and the second follows from $\partial p_i / \partial x_j = p_i \delta_{ij} - p_i p_j$. For $v \in \mathbb{R}^n$,
 $$ v^{\mathsf T} (\operatorname{diag}(p) - p p^{\mathsf T}) v = \sum_i p_i v_i^2 - \Big( \sum_i p_i v_i \Big)^2 \ge 0 , $$
 by Jensen's inequality @eq:cvxf-jensen for the convex function $u \mapsto u^2$ with the weights $p_i > 0$, which add up to 1. By @prop:ext-convex-hessian, $\operatorname{lse}$ is convex.
+:::
+
+::: lean prop:cvxf-log-sum-exp
 :::
 
 The vector $p(x)$ is the softmax of $x$. The quadratic form of the proof is the variance of a random variable that takes the value $v_i$ with probability $p_i$. It is 0 exactly when $v$ is a multiple of $(1, \dots, 1)$: on that line $\operatorname{lse}(x + t \mathbf{1}) = \operatorname{lse}(x) + t$, so lse is convex but not strictly convex.

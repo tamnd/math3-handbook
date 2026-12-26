@@ -19,7 +19,7 @@ A state $i$ is **recurrent** if $f_i = 1$, so that the chain started at $i$ come
 
 A recurrent state is visited again and again. A transient state is visited only finitely often.
 
-::: proposition prop:markov-returns-geometric (The number of returns)
+::: proposition prop:markov-returns-geometric (The number of returns) {lean="none: this library has only the mean number of returns, not its geometric law"}
 Let $R_i$ be the number of times $n \ge 1$ with $X_n = i$. Then $\mathbb{P}_i(R_i \ge k) = f_i^k$ for each $k \ge 0$. So if $i$ is recurrent, $R_i = \infty$ with probability 1. If $i$ is transient, $R_i$ is finite with probability 1, and $\mathbb{P}_i(R_i = k) = f_i^k (1 - f_i)$: the number of returns is geometric with the mean $\frac{f_i}{1 - f_i}$.
 :::
 
@@ -27,9 +27,6 @@ Let $R_i$ be the number of times $n \ge 1$ with $X_n = i$. Then $\mathbb{P}_i(R_
 Induction on $k$; the case $k = 0$ is clear. Let $A_m$ be the event that the $k$-th return to $i$ happens at the time $m$. It depends only on $X_0, \dots, X_m$, and $A_m \subset \{X_m = i\}$. Given $A_m$ with $\mathbb{P}_i(A_m) > 0$, the chain after $m$ is the chain started at $i$, by @prop:markov-restart. So it returns once more with probability $f_i$, and
 $$ \mathbb{P}_i(R_i \ge k + 1) = \sum_m \mathbb{P}_i(A_m) \, f_i = \mathbb{P}_i(R_i \ge k) \, f_i = f_i^{k+1} . $$
 The event $\{R_i = \infty\}$ is the intersection of the events $\{R_i \ge k\}$, which decrease in $k$. By the continuity of probability, $\mathbb{P}_i(R_i = \infty) = \lim f_i^k$, which is 1 for $f_i = 1$ and 0 for $f_i < 1$. The law and the mean of $R_i$ for $f_i < 1$ follow from $\mathbb{P}_i(R_i = k) = f_i^k - f_i^{k+1}$ and the tail formula (@prop:tail-formula): $\mathbb{E}_i[R_i] = \sum_{k \ge 1} f_i^k = \frac{f_i}{1 - f_i}$.
-:::
-
-::: lean prop:markov-returns-geometric
 :::
 
 The return probability $f_i$ is hard to compute directly. The numbers $P^n(i, i)$ are easier, and the next theorem connects the two.
@@ -82,11 +79,8 @@ In the chain of @ex:markov-classes, the states 1 and 2 are transient, and the st
 
 In 1921 Pólya asked whether the simple random walk on the lattice $\mathbb{Z}^d$ comes back to its start [@polya1921]. On $\mathbb{Z}^d$ the walk moves to one of the $2d$ neighbours, each with probability $\frac{1}{2d}$. The answer depends on $d$.
 
-::: theorem thm:polya-recurrence (Pólya's theorem)
+::: theorem thm:polya-recurrence (Pólya's theorem) {lean="none: this library has only the recurrence in dimensions 1 and 2, not the transience in dimension 3"}
 The simple random walk on $\mathbb{Z}^d$ is recurrent for $d = 1$ and $d = 2$, and transient for $d = 3$.
-:::
-
-::: lean thm:polya-recurrence
 :::
 
 The walk is irreducible, so by @prop:markov-recurrence-class it is enough to study the state 0. The walk has period 2, so $P^n(0, 0) = 0$ for odd $n$. We need the sizes of $P^{2n}(0, 0)$.

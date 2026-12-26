@@ -1,0 +1,11 @@
+key: manthe2026
+type: article
+authors: [Sven Manthe]
+last_names: [Manthe]
+title: A formalization of Borel determinacy in Lean
+journal: Annals of Formalized Mathematics
+volume: 2
+year: 2026
+doi: 10.46298/afm.15202
+open: true
+note: Martin's theorem that Borel games are determined, in Lean 4. A free copy is arXiv 2502.03432.

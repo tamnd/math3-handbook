@@ -8,6 +8,9 @@ Every set $S \subseteq \mathbb{R}^n$ lies in a convex set, for example in $\math
 The **convex hull** $\operatorname{conv} S$ of a set $S \subseteq \mathbb{R}^n$ is the intersection of all convex sets that contain $S$.
 :::
 
+::: lean def:cvxs-convex-hull
+:::
+
 ::: proposition prop:cvxs-hull-combinations (The hull is the set of convex combinations)
 For every $S \subseteq \mathbb{R}^n$, $\operatorname{conv} S$ is the set of all convex combinations of finitely many points of $S$.
 :::
@@ -16,6 +19,9 @@ For every $S \subseteq \mathbb{R}^n$, $\operatorname{conv} S$ is the set of all 
 Let $T$ be the set of convex combinations of finitely many points of $S$. Each convex set that contains $S$ contains $T$ by @lem:cvxs-combinations, so $T \subseteq \operatorname{conv} S$. Conversely, $T$ contains $S$, and $T$ is convex: let $x = \sum_i \lambda_i x_i$ and $y = \sum_j \mu_j y_j$ be in $T$ and $0 \le t \le 1$. Then
 $$ (1 - t) x + t y = \sum_i (1 - t) \lambda_i x_i + \sum_j t \mu_j y_j , $$
 and the weights $(1 - t) \lambda_i$ and $t \mu_j$ are nonnegative with the sum $(1 - t) + t = 1$. So $T$ is one of the sets in the intersection, and $\operatorname{conv} S \subseteq T$.
+:::
+
+::: lean prop:cvxs-hull-combinations
 :::
 
 The hull of finitely many points in the plane, not all on one line, is a convex polygon, and each of its corners is one of the points. @fig:cvxs-hull-caratheodory shows twelve points and their hull.
@@ -42,6 +48,9 @@ $$ t = \min \Big\{ \frac{\lambda_i}{\mu_i} : \mu_i > 0 \Big\} > 0 , $$
 reached at $i = j$. Then $\lambda_i - t \mu_i \ge 0$ for every $i$: for $\mu_i \le 0$ because $t > 0$, and for $\mu_i > 0$ by the choice of $t$. Also $\lambda_j - t \mu_j = 0$, $\sum_i (\lambda_i - t \mu_i) = 1$ and $\sum_i (\lambda_i - t \mu_i) x_i = x - t \cdot 0 = x$. So $x$ is a convex combination of the $k - 1$ points $x_i$ with $i \ne j$, against the choice of $k$. Hence $k \le n + 1$.
 :::
 
+::: lean thm:cvxs-caratheodory
+:::
+
 This is **Carathéodory's theorem** [@caratheodory1907]. The bound $n + 1$ is sharp: the barycentre of the $n + 1$ points $0, e_1, \dots, e_n$ needs all of them, since the hull of any $n$ of them lies in a hyperplane that misses the barycentre. The proof is an algorithm too. Each step solves one linear system for $\mu$ and drops one point.
 
 The theorem has a first use at once. The hull of a closed set need not be closed. Let $S$ be the union of the point $(0, 0)$ and the line $y = 1$ in $\mathbb{R}^2$. Then $\operatorname{conv} S$ is the strip $0 < y \le 1$ with the point $(0, 0)$ added, which is not closed: the points $(1, \frac1k)$ are in it, and their limit $(1, 0)$ is not. For a compact set this cannot happen.
@@ -54,6 +63,9 @@ If $K \subseteq \mathbb{R}^n$ is compact, then $\operatorname{conv} K$ is compac
 By @thm:heine-borel it is enough to show that $\operatorname{conv} K$ is bounded and closed. If $\lVert x \rVert \le R$ for all $x \in K$, then $\lVert \sum_i \lambda_i x_i \rVert \le \sum_i \lambda_i R = R$, so the hull is bounded. Let $z_k \in \operatorname{conv} K$ converge to $z$. By @thm:cvxs-caratheodory, $z_k = \sum_{i=1}^{n+1} \lambda_{k,i} x_{k,i}$ with $(\lambda_{k,1}, \dots, \lambda_{k,n+1}) \in \Delta_{n+1}$ and $x_{k,i} \in K$, where we add points with the weight 0 when fewer than $n + 1$ points are needed. The sequence of the points $(\lambda_{k,1}, \dots, \lambda_{k,n+1}, x_{k,1}, \dots, x_{k,n+1})$ is bounded, so by @thm:bolzano-weierstrass-rn a subsequence converges. The limit has its weights in the closed set $\Delta_{n+1}$ and its points in the closed set $K$. Along the subsequence $z_k$ tends to the convex combination of the limit points with the limit weights, so $z$ is that combination and lies in $\operatorname{conv} K$.
 :::
 
+::: lean prop:cvxs-hull-compact
+:::
+
 In particular the hull of finitely many points is compact, so it is closed and bounded.
 
 ## The affine hull and the relative interior
@@ -64,11 +76,17 @@ A segment in $\mathbb{R}^2$ has no interior points: each disc around a point of 
 The **affine hull** $\operatorname{aff} S$ of a set $S \subseteq \mathbb{R}^n$ is the set of all affine combinations of finitely many points of $S$.
 :::
 
+::: lean def:cvxs-affine-hull
+:::
+
 The affine hull of two different points is the line through them, and the affine hull of three points that are not on one line is the plane through them. If $x_0 \in S$, then $\operatorname{aff} S = x_0 + V$, where $V$ is the subspace spanned by the vectors $x - x_0$ with $x \in S$: indeed $\sum_i \lambda_i x_i = x_0 + \sum_i \lambda_i (x_i - x_0)$ when $\sum_i \lambda_i = 1$. So the affine hull is a translate of a subspace, and it is closed. The dimension of a convex set $C$ is the dimension of this subspace $V$.
 
 ::: definition def:cvxs-relative-interior (Relative interior)
 The **relative interior** of a convex set $C \subseteq \mathbb{R}^n$ is
 $$ \operatorname{ri} C = \{ x \in C : B(x, r) \cap \operatorname{aff} C \subseteq C \text{ for some } r > 0 \} . $$
+:::
+
+::: lean def:cvxs-relative-interior
 :::
 
 For the segment from $(0, 0)$ to $(1, 0)$ in $\mathbb{R}^2$ the interior is empty, the affine hull is the $x$-axis, and the relative interior is the segment without its two end points. When $\operatorname{aff} C = \mathbb{R}^n$, the relative interior is the interior.

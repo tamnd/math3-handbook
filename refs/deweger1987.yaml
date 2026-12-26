@@ -1,0 +1,13 @@
+key: deweger1987
+type: article
+authors: [Benne M. M. de Weger]
+last_names: [de Weger]
+title: Solving exponential Diophantine equations using lattice basis reduction algorithms
+journal: Journal of Number Theory
+volume: 26
+number: 3
+year: 1987
+pages: 325-367
+doi: 10.1016/0022-314X(87)90088-6
+open: false
+note: Solves equations in numbers composed of given primes completely, with bounds for linear forms in real and p-adic logarithms and lattice basis reduction.

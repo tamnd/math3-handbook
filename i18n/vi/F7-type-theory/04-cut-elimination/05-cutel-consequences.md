@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của khử cắt
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "6f8b2270"
+source_hash: "72ad1746"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,15 +27,12 @@ Cùng với @thm:cutel-hauptsatz, một dãy suy diễn suy dẫn được trong
 
 Dãy suy diễn $\Rightarrow \bot$ không suy dẫn được trong LJ + Cut. Theo @thm:cutel-hauptsatz, nếu suy dẫn được thì nó sẽ suy dẫn được trong LJ. Nhưng không quy tắc nào của LJ kết thúc bằng $\Rightarrow \bot$. Một tiên đề và $\mathrm{L}{\bot}$ cần một công thức ở bên trái, một quy tắc trái cần một công thức để tác động lên, và một quy tắc phải tạo ra một công thức phức hợp ở bên phải. Vậy LJ + Cut phi mâu thuẫn, và theo @thm:cutel-translation, suy diễn tự nhiên trực giác cũng vậy.
 
-::: proposition prop:cutel-disjunction (Tính chất tuyển)
+::: proposition prop:cutel-disjunction (Tính chất tuyển) {lean="none: thư viện này chỉ có trường hợp dẫn xuất không có lát cắt, chưa có bước khử lát cắt"}
 Nếu $\Rightarrow A \vee B$ suy dẫn được trong LJ + Cut thì $\Rightarrow A$ hoặc $\Rightarrow B$ suy dẫn được.
 :::
 
 ::: proof
 Lấy một phép suy dẫn trong LJ, theo @thm:cutel-hauptsatz. Vế trái của dãy suy diễn cuối của nó rỗng, nên quy tắc cuối cùng của nó không phải là một tiên đề, $\mathrm{L}{\bot}$ hay một quy tắc trái. Nó là một quy tắc phải cho $\vee$, và tiền đề của nó là $\Rightarrow A$ hoặc $\Rightarrow B$.
-:::
-
-::: lean prop:cutel-disjunction
 :::
 
 Chứng minh chỉ nhìn vào quy tắc cuối cùng. Hãy so sánh với @prop:cuho-disjunction, vốn cần đến hình dạng của mọi hạng thức chuẩn tắc.

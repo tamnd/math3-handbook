@@ -1,7 +1,7 @@
 ---
 title: Các khối Platon
 source: content/G2-classical-geometry/03-space-isometries/03-isp-platonic.md
-source_hash: "e8619ec4"
+source_hash: "9879ddb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một đa diện đều có các mặt là các $p$-giác đều, với $q$ mặ
 
 Một mặt có ít nhất $3$ cạnh và một đỉnh nằm trên ít nhất $3$ mặt, nên $p \ge 3$ và $q \ge 3$. Khối lập phương là $\{4, 3\}$. Ludwig Schläfli dùng các ký hiệu này cho các hình đều trong mỗi số chiều [@schlafli1901].
 
-::: proposition prop:isp-schlafli-inequality (Bất đẳng thức Schläfli)
+::: proposition prop:isp-schlafli-inequality (Bất đẳng thức Schläfli) {lean="none: Lean chỉ chứng minh các công thức và (p - 2)(q - 2) < 4 cho các số V, E và F được giả thiết thỏa công thức Euler và các đẳng thức đếm qV = 2E và pF = 2E; Lean không có khối đa diện"}
 Một đa diện đều $\{p, q\}$ với $V$ đỉnh, $E$ cạnh và $F$ mặt thỏa
 $$\frac{1}{p} + \frac{1}{q} = \frac{1}{2} + \frac{1}{E}, \qquad V = \frac{2E}{q}, \qquad F = \frac{2E}{p}.$$
 Nói riêng $(p - 2)(q - 2) < 4$.
@@ -30,9 +30,6 @@ Nói riêng $(p - 2)(q - 2) < 4$.
 Đếm các cặp (mặt, cạnh của mặt đó). Mỗi mặt có $p$ cạnh và mỗi cạnh nằm trên $2$ mặt, nên $pF = 2E$. Đếm các cặp (đỉnh, cạnh tại đỉnh đó) theo cùng cách. Mỗi đỉnh nằm trên $q$ cạnh và mỗi cạnh có $2$ đầu mút, nên $qV = 2E$. Thay $V = 2E/q$ và $F = 2E/p$ vào công thức Euler $V - E + F = 2$, mà @thm:sph-legendre-euler chứng minh cho mỗi đa diện lồi. Chia cho $2E$:
 $$\frac{1}{q} - \frac{1}{2} + \frac{1}{p} = \frac{1}{E}.$$
 Vế phải dương, nên $1/p + 1/q > 1/2$. Nhân với $2pq$: $2q + 2p > pq$, tức là $(p - 2)(q - 2) < 4$.
-:::
-
-::: lean prop:isp-schlafli-inequality
 :::
 
 Các cặp $(p, q)$ với $p, q \ge 3$ và $(p - 2)(q - 2) < 4$ là $(3, 3)$, $(3, 4)$, $(4, 3)$, $(3, 5)$ và $(5, 3)$. Với mỗi cặp, công thức cho $E$, rồi cho $V$ và $F$.

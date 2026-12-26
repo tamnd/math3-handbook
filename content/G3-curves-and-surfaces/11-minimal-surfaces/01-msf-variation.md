@@ -30,7 +30,7 @@ The surface is a [[regular-surface|regular surface]], and its mean curvature $H$
 $$ H = \frac{eG - 2fF + gE}{2(EG - F^2)} , \qquad e = -\langle \mathbf{x}_u, N_u \rangle , \quad f = -\langle \mathbf{x}_u, N_v \rangle = -\langle \mathbf{x}_v, N_u \rangle , \quad g = -\langle \mathbf{x}_v, N_v \rangle . $$ {#eq:msf-mean}
 The formulas for $e$, $f$, $g$ are those of @lem:gmap-second-form-coefficients.
 
-::: theorem thm:msf-first-variation (The first variation of area)
+::: theorem thm:msf-first-variation (The first variation of area) {lean="none: this library has only the derivative of the area element at one point, not the derivative of the area"}
 Let $\mathbf{x}^t$ be the normal variation of $\mathbf{x}(\overline D)$ by $\varphi$. Then $A(t)$ is defined for small $\lvert t \rvert$, and
 $$ A'(0) = -2 \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv . $$ {#eq:msf-first-variation}
 :::
@@ -51,9 +51,6 @@ for $\lvert t \rvert < \varepsilon$. In particular $\mathbf{x}^t$ is regular on 
 **Step 3: the derivative.** For $\lvert s \rvert \le \frac12$ we have $\lvert \sqrt{1 + s} - 1 - s/2 \rvert \le s^2/2$, by @thm:taylor-lagrange. With $\lVert \mathbf{x}^t_u \times \mathbf{x}^t_v \rVert = \sqrt{E^t G^t - (F^t)^2}$ from @eq:ffm-gram this gives
 $$ \Big\lvert A(t) - A(0) + 2t \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv \Big\rvert \le C' t^2 $$
 with a constant $C'$. Divide by $t$ and let $t \to 0$.
-:::
-
-::: lean thm:msf-first-variation
 :::
 
 ::: example ex:msf-sphere-variation (A sphere that grows)

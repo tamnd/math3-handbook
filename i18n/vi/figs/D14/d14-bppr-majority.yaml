@@ -1,0 +1,4 @@
+# The labels of figs/D14/d14-bppr-majority.py in Vietnamese.
+'exact error': 'giá trị chính xác'
+alt:
+  d14-bppr-majority: "Một đồ thị có trục hoành là số lần chạy từ 1 đến 99 và trục tung là xác suất sai từ 1 xuống 0.0001 theo thang lôgarit. Các chấm của giá trị chính xác bắt đầu ở 1/3 và giảm gần như theo một đường thẳng xuống dưới 0.001 ở 99 lần chạy. Đường thẳng của cận bắt đầu ở 1 và giảm xuống khoảng 0.004. Đường thẳng này luôn nằm phía trên các chấm."

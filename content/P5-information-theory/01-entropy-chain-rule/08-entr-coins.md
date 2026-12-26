@@ -68,7 +68,7 @@ $$ \mathbb{E}[N] = 6 \Big( \frac38 + \frac5{32} + \frac7{128} + \cdots \Big) = \
 The entropy is $\log 6 = 2.585$. The saving comes from the two results that the first way throws away: they are still one fair bit.
 :::
 
-Can the number 2 in the theorem be smaller? No. For the law $(2^{-n}, 1 - 2^{-n})$ the digits of $1 - 2^{-n}$ are $n$ times 1, and the best tree has the mean $2 - 2^{1-n}$. For $n = 10$ this is 1.998, but the entropy is only $h(2^{-10}) = 0.011$. For one letter the cost can be far from the entropy. For a long word it cannot. Let $H(X)$ be finite. To make $n$ independent copies of $X$ in one tree, we need less than $n H(X) + 2$ flips (@ex:entr-copies). So the cost of each letter is less than $H(X) + \frac2n$.
+Can the number 2 in the theorem be smaller? No. For the law $(2^{-n}, 1 - 2^{-n})$ the digits of $1 - 2^{-n}$ are $n$ times 1, and the best tree has the mean $2 - 2^{1-n}$. For $n = 10$ this is 1.998, but the entropy is only $h(2^{-10}) = 0.011$. For one letter the cost can be far from the entropy. For a long word it cannot. Let $H(X)$ be finite. To make $n$ independent copies of $X$ in one tree, we need in the mean less than $n H(X) + 2$ flips (@ex:entr-copies). So the cost of each letter is less than $H(X) + \frac2n$.
 
 ## The program
 

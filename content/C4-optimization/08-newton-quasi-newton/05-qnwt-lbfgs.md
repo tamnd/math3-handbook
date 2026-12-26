@@ -10,6 +10,9 @@ $$ \gamma_k = \frac{s_{k-1}^{\mathsf T} y_{k-1}}{y_{k-1}^{\mathsf T} y_{k-1}} . 
 The matrix $H_k$ is never formed.
 :::
 
+::: lean def:qnwt-lbfgs
+:::
+
 The method is due to Nocedal [@nocedal1980]. The number $\gamma_k$ estimates the inverse curvature along the last step [@nocedal2006, eq. (7.20)]. Each $H_k$ starts again from $\gamma_k I$, so the information of the pairs older than $m$ steps is lost.
 
 ## The two-loop recursion

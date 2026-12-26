@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.53pt" height="157.97pt" viewBox="0 0 374.53 157.97">
 <!-- figure p5-mutu-contraction from figs/P5/p5-mutu-contraction.py, function contraction; fig:mutu-contraction -->
-<metadata id="m3-figure">{"name": "p5-mutu-contraction", "source": "figs/P5/p5-mutu-contraction.py", "function": "contraction", "labels": ["fig:mutu-contraction"], "sha256": "37b20cabc881e722ebdca4d8535c7a6ef610ce1c511f498a2e9ec26437cc0170", "alt": "Two decreasing curves for p from 0 to 0.5. Both start at the height 1 and end at the height 0. The curve for the factor is above the curve for the information. At p = 0.1 a dashed vertical line meets the curves at the heights 0.640 and 0.531."}</metadata>
+<metadata id="m3-figure">{"name": "p5-mutu-contraction", "source": "figs/P5/p5-mutu-contraction.py", "function": "contraction", "labels": ["fig:mutu-contraction"], "sha256": "91a58fd792eaf2d5116ee99d3407d8a4be70ff318870695741dc632b7b066c1d", "alt": "Two decreasing curves for p from 0 to 0.5. Both start at the height 1 and end at the height 0. The solid curve for the factor is above the dashed curve for the information. At p = 0.1 a dashed vertical line meets the curves at the heights 0.640 and 0.531."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

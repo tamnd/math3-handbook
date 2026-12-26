@@ -60,7 +60,7 @@ In $\mathbb{C}^2 \otimes \mathbb{C}^2$ write $x, y$ for the basis of each factor
 
 ## Moving e past f
 
-::: lemma lem:sltw-commutation (Commutation rules)
+::: lemma lem:sltw-commutation (Commutation rules) {lean="none: this library has only the action on a primitive vector, not the rules for the operators"}
 In the algebra of linear operators on a module $V$ over $\mathfrak{sl}_2$, for every integer $k \ge 1$,
 $$ [h, f^k] = -2k f^k, \qquad [e, f^k] = k f^{k-1}(h - k + 1) . $$ {#eq:sltw-commutation}
 :::
@@ -71,9 +71,6 @@ Both rules use the identity $[a, bc] = [a, b]c + b[a, c]$ for operators, and ind
 Suppose they hold for $k$. For the first, $[h, f^{k+1}] = [h, f^k]f + f^k[h, f] = -2kf^{k+1} - 2f^{k+1} = -2(k+1)f^{k+1}$. For the second,
 $$ [e, f^{k+1}] = [e, f^k]f + f^k[e, f] = kf^{k-1}(h - k + 1)f + f^kh . $$
 Since $hf = fh - 2f = f(h - 2)$, the first term is $kf^k(h - 2 - k + 1) = kf^k(h - k - 1)$. The sum is $f^k(kh - k(k + 1) + h) = (k + 1)f^k(h - k)$, which is the rule for $k + 1$.
-:::
-
-::: lean lem:sltw-commutation
 :::
 
 The proof uses no division, so the lemma holds over every field. On a primitive vector $v$ of weight $\lambda$ the term $f^kev$ is $0$, and the second rule becomes

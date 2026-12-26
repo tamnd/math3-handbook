@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-qvs-poisson.py in Vietnamese.
+alt:
+  p6-qvs-poisson: "Ba đồ thị theo thời gian từ 0 đến 1. Một quỹ đạo răng cưa nét liền bắt đầu từ 0, giảm với độ dốc 2 và nhảy lên 1 đơn vị tại mỗi thời điểm trong 3 thời điểm ngẫu nhiên. Một đường bậc thang nét đứt bắt đầu từ 0 và tăng 1 đơn vị tại cùng các thời điểm ấy. Một đường thẳng nét chấm đi lên từ 0 đến 2."

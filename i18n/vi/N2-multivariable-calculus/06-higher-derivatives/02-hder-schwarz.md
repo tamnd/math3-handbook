@@ -1,7 +1,7 @@
 ---
 title: Định lý Schwarz
 source: content/N2-multivariable-calculus/06-higher-derivatives/02-hder-schwarz.md
-source_hash: "453363d6"
+source_hash: "0eeb2d7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Sai phân kép $S(h, k)$. Các giá trị của $f$ tại các đỉnh $(a + h, 
 
 Nhóm bốn số hạng theo cột. Với $g(x) = f(x, b + k) - f(x, b)$ ta được $S(h, k) = g(a + h) - g(a)$, một sai phân theo $x$ của một sai phân theo $y$. Nhóm chúng theo hàng. Với $q(y) = f(a + h, y) - f(a, y)$ ta được $S(h, k) = q(b + k) - q(b)$, một sai phân theo $y$ của một sai phân theo $x$. Khi chia cho $hk$, dạng thứ nhất dần tới $f_{xy}$ và dạng thứ hai dần tới $f_{yx}$, nếu các giới hạn hành xử tốt. Định lý cho biết khi nào điều đó xảy ra.
 
-::: theorem thm:schwarz (Định lý Schwarz)
+::: theorem thm:schwarz (Định lý Schwarz) {lean="none: thư viện này chỉ có kết quả cho hàm có đạo hàm khả vi tại điểm đó, là một điều kiện mạnh hơn"}
 Cho $U \subseteq \mathbb{R}^2$ mở, $f \colon U \to \mathbb{R}$, và $(a, b) \in U$. Giả sử $f_x$, $f_y$, $f_{xy}$ và $f_{yx}$ tồn tại trên $U$ và $f_{xy}$ và $f_{yx}$ liên tục tại $(a, b)$. Khi đó
 $$ f_{xy}(a, b) = f_{yx}(a, b) . $$
 :::
@@ -31,9 +31,6 @@ $$ S(h, k) = hk \, f_{xy}(\xi, \eta) . $$
 Cách nhóm thứ hai cho, theo cùng cách đó, một điểm $(\xi', \eta')$ của hình chữ nhật với $S(h, k) = hk \, f_{yx}(\xi', \eta')$. Vậy
 $$ f_{xy}(\xi, \eta) = f_{yx}(\xi', \eta') . $$
 Bây giờ cho $h = k \to 0$. Cả hai điểm dần tới $(a, b)$, vì chúng nằm trong hình chữ nhật có các đỉnh $(a, b)$ và $(a + h, b + k)$. Do tính liên tục của $f_{xy}$ và $f_{yx}$ tại $(a, b)$, vế trái dần tới $f_{xy}(a, b)$ và vế phải dần tới $f_{yx}(a, b)$. Vậy hai giới hạn bằng nhau.
-:::
-
-::: lean thm:schwarz
 :::
 
 Với $n$ biến, hai trong các tọa độ đóng vai trò của $x$ và $y$ và các tọa độ còn lại được giữ cố định. Vậy định lý cho $\partial_j \partial_i f(\mathbf{a}) = \partial_i \partial_j f(\mathbf{a})$ mỗi khi cả hai đạo hàm riêng hỗn hợp liên tục tại $\mathbf{a}$.

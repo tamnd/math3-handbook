@@ -1,7 +1,7 @@
 ---
 title: "Số giao dưới dạng tích phân"
 source: content/G9-differential-topology/04-oriented-intersection/06-oint-duality.md
-source_hash: "945c11c2"
+source_hash: "fcea0b11"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $$ S \cdot T = \int_S \eta_T = \int_M \eta_S \wedge \eta_T . $$ {#eq:oint-inters
 :::
 
 ::: proof
-Phần 2 suy ra từ phần 1 cho phép bao hàm của $S$ và từ @prop:oint-dual-form cho $\omega = \eta_T$. Trong phần 1, cả hai vế chỉ phụ thuộc vào lớp đồng luân của $f$: với vế phải, điều này là do @thm:drc-homotopy-invariance và định lý Stokes. Vậy ta có thể giả sử $f \pitchfork T$ và $f^{-1}(T) = \{x_1, \dots, x_r\}$.
+Phần 2 suy ra từ phần 1 cho phép bao hàm của $S$ và từ @prop:oint-dual-form cho $\omega = \eta_T$. Trong phần 1, cả hai vế chỉ phụ thuộc vào lớp đồng luân của $f$: với vế phải, điều này là do @thm:drc-homotopy-invariance và định lý Stokes. Vậy ta có thể giả sử $f \pitchfork T$ và $f^{-1}(T) = \{x_1, \dots, x_m\}$.
 
 *Ta có thể lấy một ống mỏng.* Với $r \in (0, 1]$, cho $\tau_r$ là kéo lùi của $\tau$ qua $v \mapsto v/r$. Đây là một dạng Thom bằng $0$ với $|v| \geq rc'$. Các ánh xạ $v \mapsto tv$ với $1 \leq t \leq 1/r$ là một đồng luân, và các kéo lùi của $\tau$ qua chúng bằng $0$ với $|v| \geq c'$. Vậy $\tau_r - \tau = d\beta$, trong đó $\beta$ cũng bằng $0$ với $|v| \geq c'$. Do đó lớp của $\eta_T$ và tích phân của $f^*\eta_T$ không phụ thuộc vào $r$.
 
@@ -95,7 +95,7 @@ Nếu $e(E) \neq 0$ thì mọi lát cắt của $E$ đều có không điểm. N
 ::: example ex:oint-clutching (Các phân thớ trên mặt cầu)
 Cho $E_{R_m}$ là phân thớ trên $S^2$ trong @def:vbd-clutching với hàm dán $R_m(\theta)$, phép quay một góc $m\theta$. Các ma trận chuyển của nó có định thức dương, nên hai tầm thường hóa cho nó một định hướng. Cho $S^2$ mang định hướng của biên của quả cầu. Khi đó bản đồ $\varphi_S$, phép chiếu từ cực nam, bảo toàn định hướng, còn $\varphi_N$ đảo ngược định hướng.
 
-Lấy lát cắt hằng $\mathbf{e}_1$ trên đĩa $|\varphi_N| \leq 1$, tức là nửa dưới của mặt cầu. Trên xích đạo, tầm thường hóa kia cho thấy lát cắt này dưới dạng $R_m(\theta)\mathbf{e}_1$, tức là số phức $e^{im\theta}$. Cả hai bản đồ có cùng góc $\theta$ ở đó. Đặt $v = \varphi_S(p)$, xem như một số phức. Với $m \geq 0$, hàm $v^m$ mở rộng lát cắt lên đĩa $|v| \leq 1$, và với $m < 0$, hàm $\bar{v}^{|m|}$ làm điều đó. Không điểm duy nhất là cực bắc, và lát cắt có bậc $m$ trên một đường tròn nhỏ quanh nó. Nếu ta tách không điểm này thành các không điểm không suy biến thì @lem:oint-direction cho
+Lấy lát cắt hằng $\mathbf{e}_1$ trên đĩa $|\varphi_N| \leq 1$, tức là nửa dưới của mặt cầu. Trên xích đạo, tầm thường hóa kia cho thấy lát cắt này dưới dạng $R_m(\theta)\mathbf{e}_1$, tức là số phức $e^{im\theta}$. Cả hai bản đồ có cùng góc $\theta$ ở đó. Đặt $v = \varphi_S(p)$, xem như một số phức. Với $m \geq 0$, hàm $v^m$ mở rộng lát cắt lên đĩa $|v| \leq 1$, và với $m < 0$, hàm $\bar{v}^{|m|}$ làm điều đó. Với $m = 0$ không có không điểm nào, và số Euler bằng $0$. Với $m \neq 0$, không điểm duy nhất là cực bắc, và lát cắt có bậc $m$ trên một đường tròn nhỏ quanh nó. Nếu ta tách không điểm này thành các không điểm không suy biến thì @lem:oint-direction cho
 $$ e(E_{R_m}) = m . $$ {#eq:oint-clutching}
 *Phân thớ tiếp xúc.* Theo @eq:vbd-ts2-clutching, các khung tọa độ của nó được dán bằng một ma trận có định thức $-1$, vì $\varphi_N$ đảo ngược định hướng. Hãy đổi dấu vectơ thứ hai của khung của $\varphi_N$. Khi đó cột thứ hai được nhân với $-1$, và kết quả là $-R_2(\theta)$, phép quay một góc $2\theta + \pi$. Nó có số vòng quấn $2$, nên $e(TS^2) = 2$. Đây là tổng các chỉ số của trường gradient của độ cao.
 :::

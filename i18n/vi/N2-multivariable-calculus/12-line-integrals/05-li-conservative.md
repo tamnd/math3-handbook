@@ -1,7 +1,7 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "eed569bb"
+source_hash: "c9fc3e1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Nếu $s^* < 1$, điều này cho các điểm của $S$ lớn hơn $s^*$, vô l
 
 Một trường $\mathbf{F}$ trên $U$ có tích phân đường độc lập với đường đi nếu $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ với mọi hai đường cong trơn từng khúc $\boldsymbol{\gamma}_1$ và $\boldsymbol{\gamma}_2$ trong $U$ có cùng điểm đầu và cùng điểm cuối.
 
-::: theorem thm:conservative-iff-path-independent (Trường bảo toàn và tính độc lập với đường đi)
+::: theorem thm:conservative-iff-path-independent (Trường bảo toàn và tính độc lập với đường đi) {lean="none: thư viện này chỉ có việc phát biểu 1 kéo theo các phát biểu 2 và 3, cho đường cong lớp C^1, chưa có chiều ngược lại"}
 Cho $U \subseteq \mathbb{R}^n$ mở và liên thông đường, và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ liên tục. Ba mệnh đề sau là tương đương.
 
 1. $\mathbf{F}$ bảo toàn.
@@ -60,9 +60,6 @@ $$ f(\mathbf{x} + h \mathbf{e}_i) - f(\mathbf{x}) = \int_{\boldsymbol{\sigma}} \
 Cho $\varepsilon > 0$. Vì $F_i$ liên tục tại $\mathbf{x}$, có $\delta \in (0, r)$ với $|F_i(\mathbf{y}) - F_i(\mathbf{x})| < \varepsilon$ khi $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$. Với $0 < |h| < \delta$ ta được
 $$ \Big| \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h} - F_i(\mathbf{x}) \Big| = \Big| \int_0^1 \big( F_i(\mathbf{x} + t h \mathbf{e}_i) - F_i(\mathbf{x}) \big) \, dt \Big| \le \varepsilon . $$
 Vậy $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. Các đạo hàm riêng của $f$ liên tục, nên $f$ thuộc lớp $C^1$ (@def:class-c1-rn), và $\nabla f = \mathbf{F}$.
-:::
-
-::: lean thm:conservative-iff-path-independent
 :::
 
 Chứng minh “2 kéo theo 1” là chứng minh của định lý cơ bản thứ nhất (@thm:ftc-first) trong nhiều biến. @fig:li-path-independence so sánh một trường có tích phân đường độc lập với đường đi với một trường không có tính chất đó.

@@ -50,15 +50,12 @@ An abelian group $A$ is a $\mathbb{Z}$-module for exactly one scalar multiplicat
 
 An isomorphism of categories is a bijection on objects. So it counts objects, and it counts the objects in each class of isomorphic objects. Two isomorphic objects $X \ne X'$ go to two isomorphic objects $F(X) \ne F(X')$.
 
-::: proposition prop:eqv-mat-not-iso (Matrices and spaces are not isomorphic)
+::: proposition prop:eqv-mat-not-iso (Matrices and spaces are not isomorphic) {lean="none: this library has only the first two steps of the proof, not the claim that the two categories are not isomorphic"}
 The categories $\mathrm{Mat}_K$ and $\mathsf{FinVect}_K$ are not isomorphic.
 :::
 
 ::: proof
 In $\mathrm{Mat}_K$, two isomorphic objects are equal, since an invertible matrix is square. In $\mathsf{FinVect}_K$, the spaces $K$ and $\{(x, x) : x \in K\} \subseteq K^2$ are different and isomorphic. An isomorphism of categories $F \colon \mathsf{FinVect}_K \to \mathrm{Mat}_K$ would send them to two different objects of $\mathrm{Mat}_K$, which are isomorphic by @prop:fnt-preserves-iso. That is impossible.
-:::
-
-::: lean prop:eqv-mat-not-iso
 :::
 
 The same argument shows that $\mathsf{FinSet}$ is not isomorphic to its full subcategory on the sets $\{0, \dots, n - 1\}$. In both cases the difference is a matter of copies: one category keeps many isomorphic copies of an object, and the other keeps one. The next section gives a notion of sameness that ignores this difference.

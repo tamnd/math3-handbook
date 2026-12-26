@@ -28,7 +28,7 @@ From here on let $P(z) = z^N + c_1 z^{N-1} + \dots + c_N$ be a polynomial with r
 
 Up to the sign, $c_N$ is the product of the roots. If $|c_N| \ge 1$, some root has modulus at least $1$. If $|c_N| < 1$, we know nothing yet, but we can remove one degree. The tool is the reversed polynomial $P^*(z) = z^N\, \overline{P(1/\bar z)} = 1 + \bar c_1 z + \dots + \bar c_N z^N$. For $|z| = 1$ we have $1/\bar z = z$, so $|P^*(z)| = |P(z)|$. Put $\gamma = c_N = P(0)$. Then $P - \gamma P^*$ has the constant term $0$, so we can divide it by $z$.
 
-::: theorem thm:ztrf-schur-cohn (Test of Schur and Cohn)
+::: theorem thm:ztrf-schur-cohn (Test of Schur and Cohn) {lean="none: this library has only part (a), not the step and the test itself"}
 Let $P$ be a monic polynomial of degree $N \ge 1$ with complex coefficients, and let $\gamma = P(0)$.
 
 (a) If $|\gamma| \ge 1$, then $P$ has a root with $|z| \ge 1$.
@@ -52,9 +52,6 @@ By Rouché's theorem (@thm:argp-rouche) $G$ has as many zeros in the open disc a
 Now let all roots of $Q$ lie in the open disc. Then $G$ has $N$ zeros there and no zero on the circle. If $P(z_0) = 0$ for a point of the circle, then $|P^*(z_0)| = |P(z_0)| = 0$ and $G(z_0) = 0$, a contradiction. So $P \ne 0$ on the circle, @eq:ztrf-rouche holds there, and $P$ has $N$ zeros in the open disc by the same theorem.
 
 (c) If the process reaches $P_0 = 1$, which has no roots, then by (b) all roots of $P_1, P_2, \dots, P_N$ lie in the open disc. If the process stops at $P_n$ with $|\gamma_n| \ge 1$, then $P_n$ has a root outside the open disc by (a). By (b) so do $P_{n+1}, \dots, P_N$.
-:::
-
-::: lean thm:ztrf-schur-cohn
 :::
 
 The numbers $\gamma_N, \dots, \gamma_1$ are the test numbers of the **Schur-Cohn test**. For real coefficients they are real. A stop says that a root lies on or outside the unit circle, and no more. For example $z - 1$ and $z - 2$ both stop at once, and $z^2 + \frac52 z + 1$ stops with $\gamma_2 = 1$, although its roots are $-\frac12$ and $-2$.

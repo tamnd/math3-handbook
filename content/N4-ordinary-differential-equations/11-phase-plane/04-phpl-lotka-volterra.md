@@ -20,7 +20,7 @@ $$ H(x, y) = d x - c \log x + b y - a \log y . $$ {#eq:phpl-lv-integral}
 Along a solution in $Q$,
 $$ \frac{d}{dt} H = \Big( d - \frac{c}{x} \Big) x (a - b y) + \Big( b - \frac{a}{y} \Big) y (dx - c) = (dx - c)(a - by) + (by - a)(dx - c) = 0 . $$
 
-::: theorem thm:phpl-lotka-volterra (The cycles of Lotka and Volterra)
+::: theorem thm:phpl-lotka-volterra (The cycles of Lotka and Volterra) {lean="none: this library has only that `H` is constant along a solution, not that the orbits are closed"}
 Every orbit of @eq:phpl-lotka-volterra in $Q$ other than $\mathbf{p}$ is a closed orbit around $\mathbf{p}$, the level curve of $H$ through its points. If $(x, y)$ is a periodic solution with the period $T$, then
 $$ \frac1T \int_0^T x(t) \, dt = \frac{c}{d} , \qquad \frac1T \int_0^T y(t) \, dt = \frac{a}{b} . $$ {#eq:phpl-lv-averages}
 :::
@@ -33,9 +33,6 @@ Let $\mathbf{x}$ be a solution through a point $\mathbf{q} \ne \mathbf{p}$ of $Q
 So the solution comes back to the half-line $\{ y = a/b , \, x > c/d \}$ after it leaves it. On this half-line $H(x, a/b) = \varphi(x) + \psi(a/b)$, and $\varphi$ increases strictly for $x > c/d$, so the level $h$ meets the half-line in one point. The solution therefore returns to the same point, and it is periodic by @exr:exu-periodic. In each region the level set is one arc from one half-line to the next, since there $y$ is a monotone function of $x$ along it, and the solution runs along the whole arc. So the orbit is the whole level curve.
 
 For the averages, divide the first equation by $x$: $(\log x)' = a - b y$. Integration over one period gives $0 = \log x(T) - \log x(0) = aT - b \int_0^T y \, dt$. In the same way $(\log y)' = -c + d x$ gives the average of $x$.
-:::
-
-::: lean thm:phpl-lotka-volterra
 :::
 
 ::: example ex:phpl-lv-numbers (A cycle computed)
