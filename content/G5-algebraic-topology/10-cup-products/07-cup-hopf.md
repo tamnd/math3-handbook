@@ -8,14 +8,14 @@ The homology of $S^3$ and $S^2$ lives in different degrees, so it cannot tell wh
 
 Let $n \ge 2$ and let $f \colon S^{2n-1} \to S^n$ be a map. Attach a $2n$-cell to $S^n$ by $f$, and let $C_f = S^n \cup_f e^{2n}$. It is a CW complex with one cell in each of the dimensions $0$, $n$ and $2n$. Its cellular boundary maps are $0$, since $n \ge 2$, so $H^k(C_f) \cong \mathbb{Z}$ for $k = 0, n, 2n$ and $H^k(C_f) = 0$ otherwise. Let $a$ generate $H^n(C_f)$ and $b$ generate $H^{2n}(C_f)$.
 
-::: definition def:cup-hopf-invariant (Hopf invariant)
+::: definition def:cup-hopf-invariant (Hopf invariant) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 The **Hopf invariant** of $f$ is the integer $H(f)$ with
 $$ a \smile a = H(f) \, b . $$ {#eq:cup-hopf}
 :::
 
 The sign of $b$ changes $H(f)$ to $- H(f)$, so $H(f)$ is defined up to sign. If $f$ and $f'$ are homotopic, then $C_f$ and $C_{f'}$ are homotopy equivalent by a map that is the identity on $S^n$ [@hatcher2002, Proposition 0.18], so $| H(f) | = | H(f') |$.
 
-::: proposition prop:cup-hopf-basic (First properties)
+::: proposition prop:cup-hopf-basic (First properties) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $n \ge 2$ and $f \colon S^{2n-1} \to S^n$.
 
 1. If $n$ is odd, then $H(f) = 0$.
@@ -39,7 +39,7 @@ The fibre of $h$ over a point is the circle $\{ (\lambda z_1, \lambda z_2) : |\l
 Fibres of $h \colon S^3 \to S^2$, drawn in $\mathbb{R}^3$ by the stereographic projection from a point of $S^3$. Each fibre is a circle, one of them through the point at infinity is the vertical axis, and any two fibres are linked once.
 :::
 
-::: theorem thm:cup-hopf-map (The map of Hopf)
+::: theorem thm:cup-hopf-map (The map of Hopf) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 The space $C_h$ is $\mathbb{C}P^2$, and $H(h) = \pm 1$. So $h$ is not nullhomotopic.
 :::
 

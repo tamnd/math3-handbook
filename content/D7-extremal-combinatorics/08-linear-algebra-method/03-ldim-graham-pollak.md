@@ -43,7 +43,7 @@ A sum of squares of real numbers is 0 only if all of them are 0. This contradict
 The proof counts equations, so one equation for each biclique is enough. It uses only the side $X_k$. The last step needs an ordered field: over $\mathbb{F}_2$ a nonzero vector can have $\sum x_i^2 = 0$.
 
 ::: pitfall pit:ldim-odd-cover (Exactly once is needed)
-Suppose that each edge must be in an odd number of bicliques, not in exactly one. Then @eq:ldim-tverberg holds only modulo 2, and the bound $n - 1$ fails. The eight vertices of $K_8$ can be covered in this way by 4 bicliques, as @exr:ldim-odd-cover shows. If each edge must be in at least one biclique, then $\lceil \log_2 n \rceil$ of them are enough. Write the vertices as words of 0 and 1, and let the biclique $k$ join the words that differ at place $k$.
+Suppose that each edge must be in an odd number of bicliques, not in exactly one. Then @eq:ldim-tverberg holds only modulo 2, and the bound $n - 1$ fails. The edges of $K_8$ can be covered in this way by 4 bicliques, as @exr:ldim-odd-cover shows. If each edge must be in at least one biclique, then $\lceil \log_2 n \rceil$ of them are enough. Write the vertices as words of 0 and 1, and let the biclique $k$ join the words that differ at place $k$.
 :::
 
 The statement has only whole numbers in it, but the best-known short proofs use linear algebra. Graham and Pollak came to the question from telephone networks. They wanted to give each vertex of a graph an address, such that the distance of two vertices can be read from the two addresses. For $K_n$ such addresses with $m$ letters are the same thing as $m$ bicliques.

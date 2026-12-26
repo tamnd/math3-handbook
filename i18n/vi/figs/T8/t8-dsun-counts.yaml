@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsun-counts.py in Vietnamese.
+alt:
+  t8-dsun-counts: "Đồ thị theo t = 1, 2, 3, 4 với các lũy thừa của mười trên trục đứng. Các số 3, 21, 99 và 375 tăng chậm. Cận của Evertse tăng từ khoảng 10^5 đến 10^10, và cận của Beukers và Schlickewei tăng từ khoảng 10^7 đến 10^22."

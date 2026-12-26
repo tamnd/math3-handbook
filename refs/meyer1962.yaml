@@ -1,0 +1,11 @@
+key: meyer1962
+type: article
+authors: [Paul-André Meyer]
+title: A decomposition theorem for supermartingales
+journal: Illinois Journal of Mathematics
+volume: 6
+year: 1962
+pages: 193-205
+doi: 10.1215/ijm/1255632318
+open: true
+note: Proves that a right-continuous supermartingale of class D is the difference of a martingale and an increasing process, the continuous-time form of Doob's decomposition.

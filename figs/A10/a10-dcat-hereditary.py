@@ -2,10 +2,11 @@
 
 from mhb.figlib import FULL, figure
 
-ALT = ("Left: four columns for the degrees 0 to 3. Each column has a lower block Z and an upper block L. From each L a "
-       "colored arrow goes to a colored part of the block Z of the next column, the coboundaries. Right: the same blocks "
-       "in four rows. Row i has the block L of degree i minus 1 in the column i minus 1 and the block Z of degree i in the "
-       "column i, with a colored arrow between them. The name of the row is H i.")
+ALT = ("Left: four columns for the degrees 0 to 3. Each column has a lower block Z, and the columns 0, 1 and 2 also "
+       "have an upper block L. From each L a colored arrow goes to a colored part of the block Z of the next column, "
+       "the coboundaries. Right: the same blocks in four rows. Row 0 has the block Z of degree 0. For i from 1 to 3 "
+       "row i has the block L of degree i minus 1 in the column i minus 1 and the block Z of degree i in the column "
+       "i, with a colored arrow between them. The name of the row is H i.")
 S, BW, BH = 1.55, 0.86, 0.62
 OX = 7.6
 

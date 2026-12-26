@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.95pt" height="176.1pt" viewBox="0 0 334.95 176.1">
 <!-- figure c8-larn-opening from figs/C8/c8-larn-opening.py, function opening; fig:larn-opening -->
-<metadata id="m3-figure">{"name": "c8-larn-opening", "source": "figs/C8/c8-larn-opening.py", "function": "opening", "labels": ["fig:larn-opening"], "sha256": "74b343f95dc5f7f4c1ea6984a82ea253bc76bde9731fe73b33dbb31fd32e4e28", "alt": "Two square frames with the axes q1 and q2. Left: one smooth closed curve with a crossing, like a tilted figure eight. Right: a long curve that crosses itself many times and fills the whole square with a net."}</metadata>
+<metadata id="m3-figure">{"name": "c8-larn-opening", "source": "figs/C8/c8-larn-opening.py", "function": "opening", "labels": ["fig:larn-opening"], "sha256": "ef97f6fee3d6ecb5b5570914df94cba2cae545b50d085d11567163851d1d68dd", "alt": "Two square frames with the axes q1 and q2. Left: one smooth closed curve with a crossing, like a figure eight on its side with both loops bent up. Right: a long curve that crosses itself many times and fills the whole square with a net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

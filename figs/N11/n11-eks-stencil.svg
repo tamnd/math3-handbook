@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="88.65pt" viewBox="0 0 359.02 88.65">
 <!-- figure n11-eks-stencil from figs/N11/n11-eks-stencil.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eks-stencil", "source": "figs/N11/n11-eks-stencil.py", "function": "draw", "labels": [], "sha256": "d76445a7198a34bdf7e8b28f2f22798440a12e2299de95967459076093cb0ab4", "alt": "Three grids of points. (a) A center with four neighbors, right, left, up and down, each with the weight 1. (b) The same with two more neighbors on the diagonal, of weight 2. (c) The four neighbors and two points at two steps right and one step up, and the opposite point, of weight 19.8."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eks-stencil", "source": "figs/N11/n11-eks-stencil.py", "function": "draw", "labels": [], "sha256": "2ceda2f2fd7b2c11ed7a8c530c5354fb4a4237e9d30defa7830f730c1f9d079b", "alt": "Three grids of points. (a) A center with four neighbors, right, left, up and down, each with the weight 1. (b) The same with two more neighbors on the diagonal, of weight 2. (c) The four neighbors of weight 1, the point two steps right and one step up, and the opposite point, both of weight 19.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

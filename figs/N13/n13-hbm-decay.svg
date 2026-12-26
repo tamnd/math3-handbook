@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.88pt" height="157.97pt" viewBox="0 0 357.88 157.97">
 <!-- figure n13-hbm-decay from figs/N13/n13-hbm-decay.py, function decay; fig:hbm-decay -->
-<metadata id="m3-figure">{"name": "n13-hbm-decay", "source": "figs/N13/n13-hbm-decay.py", "function": "decay", "labels": ["fig:hbm-decay"], "sha256": "39963947934b3e69b4ac77e7e582b9a400788a83bb47e40e502665abd05c3df9", "alt": "Curves on a logarithmic scale from 1 down to 0.001 over alpha from 0 to 12. A straight line, the bound, falls from the level 1 at alpha = 5.4 to 0.03 at alpha = 12. Three curves fall much faster, and all are below 0.001 before alpha = 9."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hbm-decay", "source": "figs/N13/n13-hbm-decay.py", "function": "decay", "labels": ["fig:hbm-decay"], "sha256": "53f68ea862d81c3c67b74a1c5430e2d66037501907c170f17e0d5ce6af115b19", "alt": "Curves on a logarithmic scale from 1 down to 0.001 over alpha from 0 to 12. A straight line, the bound, starts at e = 2.72, crosses the level 1 at alpha = 5.4 and ends at 0.3 at alpha = 12. Three curves fall much faster, and all are below 0.001 before alpha = 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

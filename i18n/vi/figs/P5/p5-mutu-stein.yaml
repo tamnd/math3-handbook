@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-mutu-stein.py in Vietnamese.
+alt:
+  p5-mutu-stein: "Hai hình, mỗi hình có hai phân phối được vẽ thành đường bậc thang có dạng ngọn đồi. Phân phối dưới q nằm hơi lệch về bên trái số 0, và phân phối dưới p nằm hơi lệch về bên phải. Các đường thẳng đứng nét đứt đánh dấu các trung bình -0.029 và 0.029. Hình bên trái: với n = 20, trục hoành có các vạch tại -0.3 và 0.3, và phần lớn hai ngọn đồi nằm chồng lên nhau. Hình bên phải: với n = 200, các vạch nằm tại -0.1 và 0.1, và chỉ có các sườn của hai ngọn đồi nằm chồng lên nhau."

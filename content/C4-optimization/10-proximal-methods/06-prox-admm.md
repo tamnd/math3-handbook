@@ -17,6 +17,9 @@ The **alternating direction method of multipliers** starts from $z_0$ and $y_0$,
 $$ \begin{aligned} x_{k+1} &= \operatorname*{argmin}_x \mathcal{L}_\rho(x, z_k, y_k) , \\ z_{k+1} &= \operatorname*{argmin}_z \mathcal{L}_\rho(x_{k+1}, z, y_k) , \\ y_{k+1} &= y_k + \rho (A x_{k+1} + B z_{k+1} - c) . \end{aligned} $$ {#eq:prox-admm}
 :::
 
+::: lean def:prox-admm
+:::
+
 ADMM dates from the middle of the 1970s [@glowinski1975; @gabay1976]. The update of $y$ is the update of the method of multipliers. The linear and the quadratic term of @eq:prox-augmented combine into one square.
 
 ::: proposition prop:prox-scaled-admm (Scaled form)
@@ -26,6 +29,9 @@ $$ \begin{aligned} x_{k+1} &= \operatorname*{argmin}_x \Big( f(x) + \frac{\rho}{
 
 ::: proof
 For any vector $r$, $\langle y, r \rangle + \frac{\rho}{2} \lVert r \rVert^2 = \frac{\rho}{2} \lVert r + u \rVert^2 - \frac{\rho}{2} \lVert u \rVert^2$ with $u = y/\rho$. Take $r = Ax + Bz - c$. The last term does not depend on $x$ or $z$, so the two minimizations do not change. Divide the update of $y$ by $\rho$.
+:::
+
+::: lean prop:prox-scaled-admm
 :::
 
 The vector $u_k$ is the running sum of the residuals: $u_k = u_0 + \sum_{j=1}^k r_j$ with $r_j = Ax_j + Bz_j - c$. When $A = I$, $B = -I$ and $c = 0$, the two minimizations are proximal steps: $x_{k+1} = \operatorname{prox}_{f/\rho}(z_k - u_k)$ and $z_{k+1} = \operatorname{prox}_{g/\rho}(x_{k+1} + u_k)$. So ADMM needs the proximal operators of $f$ and $g$, and no gradient.

@@ -23,8 +23,8 @@ assert not np.allclose(to_dual(np.array([[2.0, 1.0], [1.0, 1.0]])), np.eye(2))
 PV, PD, PDD = np.array([0.0, 0.0]), np.array([2.4, 1.3]), np.array([4.8, 0.0])
 
 ALT = ("A triangle of three spaces: V on the left, V star at the top and V double star on the right. A solid arrow "
-       "along the bottom from V to V double star is labelled v maps to evaluation at v, no basis. Two dashed arrows, "
-       "from V to V star and from V star to V double star, are labelled needs a basis.")
+       "along the bottom from V to V double star is labelled v maps to evaluation at v. Two dashed arrows, from V to "
+       "V star and from V star to V double star, are labelled needs a basis.")
 
 
 def arrow(c, p, q, text, pos, col="ink", dash=False):

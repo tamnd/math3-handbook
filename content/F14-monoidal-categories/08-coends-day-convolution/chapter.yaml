@@ -1,0 +1,5 @@
+title: Ends, coends, profunctors and Day convolution
+budget: 28
+concepts: [co-yoneda-lemma, tensor-product-of-functors, profunctor, karoubi-envelope, day-convolution]
+figures: [f14-cody-gluing, f14-cody-wedge, f14-cody-co-yoneda, f14-cody-profunctor, f14-cody-karoubi, f14-cody-day, f14-cody-species]
+sources: [day1970, imkelly1986, joyal1981, loregian2021, maclane1998, riehl2016, mathlib2026]

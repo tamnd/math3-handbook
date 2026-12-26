@@ -30,7 +30,7 @@ The function $\psi$ is differentiable, since it is the integral of $w_1 w_2' - w
 The frame $\mathbf{e}_1$, $\mathbf{e}_2$ (dark arrows) of the chart $\mathbf{x}(u, v) = (u, v, \frac14(u^2 - v^2))$ at four points of a curve, and a unit field $\mathbf{w}$ along the curve (coloured arrows). At each point $\psi$ is the angle from $\mathbf{e}_1$ to $\mathbf{w}$ in the tangent plane.
 :::
 
-::: lemma lem:lgb-frame (The frame lemma)
+::: lemma lem:lgb-frame (The frame lemma) {lean="none: this library has only part 1 at one point, not part 2 with the curvature"}
 Let $\mathbf{x} \colon U \to S$ be a positive chart with the frame @eq:lgb-frame and the functions $a$ and $b$ of @eq:lgb-connection.
 
 1. Let $\boldsymbol{\alpha}(t) = \mathbf{x}(u(t), v(t))$ be a differentiable curve, $\mathbf{w}$ a differentiable unit tangent field along it and $\psi$ an angle of $\mathbf{w}$ against $\mathbf{e}_1$. Then
@@ -51,9 +51,6 @@ $$ b_u - a_v = (\mathbf{e}_1 \cdot \mathbf{N}_v)(\mathbf{e}_2 \cdot \mathbf{N}_u
 The matrix is the matrix of the linear map $(\xi, \eta) \mapsto d\mathbf{N}(\xi\mathbf{x}_u + \eta\mathbf{x}_v)$ in the basis $\mathbf{e}_1$, $\mathbf{e}_2$. It is the product $AB$ of the matrix $A$ of $d\mathbf{N}_{\mathbf{p}}$ in this basis and the matrix $B$ whose columns are $\mathbf{x}_u$ and $\mathbf{x}_v$ in this basis. Now $\det A = \det(-W_{\mathbf{p}}) = K$ by @def:gcv-gauss-curvature, and
 $$ \det B = (\mathbf{x}_u \cdot \mathbf{e}_1)(\mathbf{x}_v \cdot \mathbf{e}_2) - (\mathbf{x}_v \cdot \mathbf{e}_1)(\mathbf{x}_u \cdot \mathbf{e}_2) = (\mathbf{x}_u \times \mathbf{x}_v) \cdot (\mathbf{e}_1 \times \mathbf{e}_2) = \sqrt{EG - F^2} , $$
 since $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{N}$ and the chart is positive.
-:::
-
-::: lean lem:lgb-frame
 :::
 
 By @eq:lgb-ab the left side of @eq:lgb-frame-curvature depends only on $E$, $F$ and $G$. So the lemma gives a second proof that $K$ depends only on the first fundamental form, the Theorema Egregium of Chapter 7. For isothermal coordinates, with $E = G = \lambda^2$ and $F = 0$, @eq:lgb-ab gives $a = -\lambda_v/\lambda$ and $b = \lambda_u/\lambda$, and @eq:lgb-frame-curvature becomes

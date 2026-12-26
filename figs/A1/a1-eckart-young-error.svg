@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.56pt" height="153.78pt" viewBox="0 0 300.56 153.78">
 <!-- figure a1-eckart-young-error from figs/A1/a1-eckart-young-error.py, function error; fig:eckart-young-error -->
-<metadata id="m3-figure">{"name": "a1-eckart-young-error", "source": "figs/A1/a1-eckart-young-error.py", "function": "error", "labels": ["fig:eckart-young-error"], "sha256": "92a1051e1d92bbc98601eb3ceee59588ab6d846351d4dea2d59100494833321b", "alt": "Two falling curves against k from 0 to 66: the Frobenius error starts at 1 and the spectral error starts at 1; after k = 1 both are below 0.3 and they fall toward 0, the Frobenius curve above the spectral one. Points at k = 1, 5, 20, 50 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eckart-young-error", "source": "figs/A1/a1-eckart-young-error.py", "function": "error", "labels": ["fig:eckart-young-error"], "sha256": "b1a93dabe77ffbcf730d4176b925107eba698b5742d947a0ef1293e0748d446f", "alt": "Two falling curves in percent against k from 1 to 66: at k = 1 the Frobenius error is 27 and the spectral error is 16, and both fall to 0, the Frobenius curve above the spectral one. Points at k = 1, 5, 20, 50 are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

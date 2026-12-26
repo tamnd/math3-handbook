@@ -1,7 +1,7 @@
 ---
 title: Định thức Hankel
 source: content/D2-combinatorics/02-lgv/05-lgv-hankel.md
-source_hash: "7f42d6bf"
+source_hash: "993de664"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \det(1) = 1 , \qquad \det \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} = 1 , 
 
 Lấy đồ thị của @def:invol-dyck-path: các điểm $(x, y)$ với $y \ge 0$ và $x + y$ chẵn, và các bước $U = (1, 1)$ và $D = (1, -1)$. Mỗi bước tăng $x$ thêm 1, nên đồ thị không có chu trình. Đặt $A_i = (-2i, 0)$ và $B_j = (2j, 0)$ với $i, j = 0, \dots, n - 1$. Một đường đi từ $A_i$ tới $B_j$ là một đường Dyck nửa độ dài $i + j$, dịch sang trái $2i$. Vậy theo @prop:gf-dyck-count có $C_{i+j}$ đường như vậy, và ma trận đường đi là ma trận Hankel của các số Catalan.
 
-::: theorem thm:lgv-catalan-hankel (Định thức Hankel của các số Catalan)
+::: theorem thm:lgv-catalan-hankel (Định thức Hankel của các số Catalan) {lean="none: thư viện này chỉ có các trường hợp n = 1, 2, 3, chưa có n bất kỳ"}
 Với mọi $n \ge 1$,
 $$ \det(C_{i+j})_{i,j=0}^{n-1} = 1 \qquad \text{và} \qquad \det(C_{i+j+1})_{i,j=0}^{n-1} = 1 . $$
 :::
@@ -35,9 +35,6 @@ Ta chứng minh đẳng thức thứ nhất bằng đồ thị trên và @thm:lg
 Các đường đi không gặp nhau, nên $n$ độ cao $y_0, \dots, y_{n-1}$ là các số chẵn đôi một khác nhau trong $\{0, 2, \dots, 2n - 2\}$. Có $n$ số như vậy, nên mỗi số xuất hiện đúng một lần. Chỉ một đường đi với $\min(i, \sigma(i)) = n - 1$ mới đạt tới được độ cao $2n - 2$, nên $\sigma(n - 1) = n - 1$ và $y_{n-1} = 2n - 2$. Khi đó độ cao $2n - 4$ cần $\min(i, \sigma(i)) \ge n - 2$ với $i \ne n - 1$, nên $\sigma(n - 2) = n - 2$ và $y_{n-2} = 2n - 4$. Đi xuống theo cách này ta được $\sigma = \mathrm{id}$ và $y_i = 2i$ với mọi $i$.
 
 Một đường đi từ $(-2i, 0)$ tới $(0, 2i)$ trong $2i$ bước chỉ có thể dùng các bước $U$, và một đường đi từ $(0, 2i)$ tới $(2i, 0)$ chỉ dùng các bước $D$. Vậy $P_i$ là hình lều $U^{2i} D^{2i}$. Các hình lều không gặp nhau, vì $P_i$ ở độ cao $2i - \lvert x \rvert$ trên đường thẳng $x$. Vậy có đúng một họ không giao nhau, với dấu $+1$ và trọng số 1, và định thức bằng 1.
-:::
-
-::: lean thm:lgv-catalan-hankel
 :::
 
 @fig:lgv-hankel-dyck cho thấy họ các hình lều với $n = 4$. Các bước ở đây không phải là các bước E và N, nên @lem:lgv-crossing không áp dụng được. Phép đếm các độ cao trên đường thẳng $x = 0$ thay thế nó: nó cho $\sigma = \mathrm{id}$ và họ đường đi trong cùng một lập luận.

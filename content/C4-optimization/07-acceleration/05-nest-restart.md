@@ -24,6 +24,9 @@ A large momentum helps far from the minimizer and harms near it, and a rise of $
 **Adaptive restart** by function values is the following change of @alg:nest-agd, due to O'Donoghue and Candès [@odonoghue2015]. If a step gives $f(x_{k+1}) > f(x_k)$, the method keeps $x_{k+1}$, sets $t = 1$ and $y_{k+1} = x_{k+1}$, and continues.
 :::
 
+::: lean def:nest-restart
+:::
+
 ::: algorithm alg:nest-restart (Nesterov's method with adaptive restart) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the constant $L$, a start $x_0$ and a count of steps $n$.
 1. set $x = y = x_0$ and $t = 1$; record $f(x)$

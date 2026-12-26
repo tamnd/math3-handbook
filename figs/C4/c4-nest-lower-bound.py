@@ -57,10 +57,10 @@ assert [round(v, 4) for v in RUNS[2][:3]] == [0.375, 0.0625, 0.0]
 assert round(RUNS[5][0], 3) == 0.615 and round(RUNS[10][0], 3) == 0.780
 assert [round(f(RUNS[k]) - FS, 4) for k in KS] == [0.0556, 0.0304, 0.0154]
 
-ALT = ("A plot of the entries of a vector against the index i from 1 to 20, with values from 0 to 1. The minimizer x* "
-       "is a straight line of dots falling from 20/21 at i = 1 to 1/21 at i = 20. Three broken lines show x_2, x_5 "
-       "and x_10. Each starts lower than x* at i = 1, falls to zero by i = 2, 5 and 10 in turn, and stays at zero "
-       "after that, far below x*.")
+ALT = ("A plot of the entries of a vector against the index i from 1 to 20, with values from 0 to 1. The minimizer "
+       "x* is a straight line of dots falling from 20/21 at i = 1 to 1/21 at i = 20. Three broken lines show x_2, "
+       "x_5 and x_10. Each starts lower than x* at i = 1, falls to zero by i = 3, 6 and 11 in turn, and stays at "
+       "zero after that, far below x*.")
 
 
 @figure("c4-nest-lower-bound", size=(WIDE, 2.3), aspect="auto", alt=ALT)

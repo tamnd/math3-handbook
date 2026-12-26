@@ -36,10 +36,10 @@ LO, HI = averages(orbit(0.45, N), NS), averages(orbit(0.55, N), NS)
 assert abs(LO[9] - 0.2128) < 5e-5 and abs(LO[99] - 0.0213) < 5e-5
 assert all(abs(a + b - 1) < 1e-12 for a, b in zip(LO, HI))
 
-ALT = ("Two panels. Left: the S-shaped graph of the map on the unit square with the dashed diagonal, crossing it "
-       "at 0, 1/2 and 1, and two staircases from 0.45 and 0.55 that run to the corners 0 and 1. Right: two curves "
-       "of averages against n from 1 to 100, one falling from 0.45 towards 0, the other rising from 0.55 "
-       "towards 1.")
+ALT = ("Two panels. Left: the S-shaped graph of the map on the unit square with the dashed diagonal, crossing it at "
+       "0, 1/2 and 1, and two staircases from 0.45 and 0.55 that run towards the corners 0 and 1 and stop near 0.08 "
+       "and 0.92. Right: two curves of averages against n from 1 to 100, one falling from 0.45 towards 0, the other "
+       "rising from 0.55 towards 1.")
 
 
 @figure("n10-erg-two-integrals", size=(FULL, 2.3), panels=2, share=False, alt=ALT)

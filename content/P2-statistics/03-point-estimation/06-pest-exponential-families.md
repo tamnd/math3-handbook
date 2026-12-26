@@ -35,7 +35,7 @@ The beta law is a two-parameter family with $T(x) = (\ln x, \ln(1 - x))$ (@exr:p
 
 A sample from an exponential family is again an exponential family, and the factorization theorem reads off its sufficient statistic.
 
-::: proposition prop:pest-expfam-sufficient (Sufficient statistics of an exponential family)
+::: proposition prop:pest-expfam-sufficient (Sufficient statistics of an exponential family) {lean="none: this library has only the joint function of the sample, not that the vector of sums is sufficient"}
 Let $X_1, \dots, X_n$ be a sample from a $k$-parameter exponential family as in @def:pest-exponential-family. Then the sample has the joint function
 $$ \prod_{i=1}^n f(x_i; \theta) = \Big( \prod_{i=1}^n h(x_i) \Big) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \sum_{i=1}^n T_j(x_i) - n B(\theta) \Big) , $$
 and the vector of sums $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ is sufficient for $\theta$.
@@ -43,9 +43,6 @@ and the vector of sums $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ is 
 
 ::: proof
 The product of the exponentials is the exponential of the sum, which gives the formula. It has the form $g(t(x); \theta) \, h_n(x)$ of @thm:pest-factorization, with $t(x)$ the vector of sums, $h_n(x) = \prod_i h(x_i)$ and $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
-:::
-
-::: lean prop:pest-expfam-sufficient
 :::
 
 So for any $n$ the data reduce to $k$ numbers: $\sum_i X_i$ for the Bernoulli, Poisson and exponential models, $(\sum_i X_i, \sum_i X_i^2)$ for the normal model, and $(\sum_i \ln X_i, \sum_i X_i)$ for the gamma model.

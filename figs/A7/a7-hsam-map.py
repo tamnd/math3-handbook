@@ -15,10 +15,11 @@ assert LENGTHS == [n * n for n in range(12)]
 SECOND = {LENGTHS[n + 2] - 2 * LENGTHS[n + 1] + LENGTHS[n] for n in range(10)}
 assert SECOND == {factorial(2)}
 
-ALT = ("Seven rounded boxes. Top row: graded rings, with an arrow to Hilbert's theorem. Middle row: associated graded ring, "
-       "with an arrow to Hilbert-Samuel polynomial, which also has an arrow from Hilbert's theorem. Bottom row: systems of "
-       "parameters, dimension theorem and multiplicity. From the polynomial an arrow marked degree goes to the dimension "
-       "theorem and one marked leading coefficient goes to multiplicity. The dimension theorem has arrows to systems of parameters and to multiplicity.")
+ALT = ("Seven rounded boxes. Top row: graded rings, with arrows to Hilbert's theorem and to the associated graded "
+       "ring below. Middle row: associated graded ring, with an arrow to Hilbert-Samuel polynomial, which also has "
+       "an arrow from Hilbert's theorem. Bottom row: systems of parameters, dimension theorem and multiplicity. From "
+       "the polynomial an arrow marked degree goes to the dimension theorem and one marked leading coefficient goes "
+       "to multiplicity. The dimension theorem has arrows to systems of parameters and to multiplicity.")
 COL = "accent"
 HH = 0.44
 BOX = {"gr": (0.6, 2.5, 1.7, "graded rings"), "hil": (3.5, 2.5, 1.9, "Hilbert's theorem"),

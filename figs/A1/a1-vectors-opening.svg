@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.83pt" height="142.4pt" viewBox="0 0 329.83 142.4">
 <!-- figure a1-vectors-opening from figs/A1/a1-vectors-opening.py; fig:vectors-opening -->
-<metadata id="m3-figure">{"name": "a1-vectors-opening", "source": "figs/A1/a1-vectors-opening.py", "function": "", "labels": ["fig:vectors-opening"], "sha256": "b995301eb61ab2c26d6f499cd04b17c302a4f27ee65ab17483ef4939551abfea"}</metadata>
+<metadata id="m3-figure">{"name": "a1-vectors-opening", "source": "figs/A1/a1-vectors-opening.py", "function": "", "labels": ["fig:vectors-opening"], "sha256": "b995301eb61ab2c26d6f499cd04b17c302a4f27ee65ab17483ef4939551abfea", "alt": "An arrow v on a grid from O to the point (3, 2), with dashed segments marked 3 along the axis and 2 upward. Three grey arrows of the same length and direction start at other points. At the right stands the column v with the entries 3 and 2, and below it \"3 east, 2 north\"."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

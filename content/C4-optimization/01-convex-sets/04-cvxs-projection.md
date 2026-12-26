@@ -25,10 +25,16 @@ Subtract $\lVert y - x \rVert^2$, divide by $2t$ and let $t \to 0$: this gives @
 $$ \lVert y - z \rVert^2 = \lVert y - x \rVert^2 - 2 \langle y - x, z - x \rangle + \lVert z - x \rVert^2 \ge \lVert y - x \rVert^2 . $$
 :::
 
+::: lean thm:cvxs-projection
+:::
+
 In a [[complete-metric-space|complete]] space with an inner product, such as $L^2$ of N6, Chapter 8, closed bounded sets need not be compact. There the nearest point is the limit of a minimizing sequence, which the parallelogram law shows to be a Cauchy sequence.
 
 ::: definition def:cvxs-projection (Projection onto a closed convex set)
 Let $C \subseteq \mathbb{R}^n$ be nonempty, closed and convex. The map $P_C \colon \mathbb{R}^n \to C$ that sends $y$ to its nearest point in $C$ is the **projection onto a convex set**, here onto $C$. It is also called the metric projection.
+:::
+
+::: lean def:cvxs-projection
 :::
 
 The condition @eq:cvxs-obtuse says that the angle at $P_C(y)$ between the directions to $y$ and to any point of $C$ is at least a right angle. @fig:cvxs-projection shows this obtuse angle. If $y \in C$, then $P_C(y) = y$.
@@ -46,6 +52,9 @@ $$ \lVert P_C(y) - P_C(y') \rVert \le \lVert y - y' \rVert . $$
 Let $x = P_C(y)$ and $x' = P_C(y')$. By @eq:cvxs-obtuse with $z = x'$ and with $z = x$,
 $$ \langle y - x, x' - x \rangle \le 0 , \qquad \langle y' - x', x - x' \rangle \le 0 . $$
 Add the two: $\langle (y - y') - (x - x'), x' - x \rangle \le 0$, that is, $\lVert x - x' \rVert^2 \le \langle y - y', x - x' \rangle$. By the Cauchy-Schwarz inequality the right side is at most $\lVert y - y' \rVert \, \lVert x - x' \rVert$. Divide by $\lVert x - x' \rVert$ when it is not 0.
+:::
+
+::: lean prop:cvxs-nonexpansive
 :::
 
 So $P_C$ is a [[lipschitz-map|Lipschitz map]] with the constant 1, and in particular it is continuous. The gradient methods of Chapter 6 project after each step, and this property keeps their errors from growing.

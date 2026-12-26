@@ -88,10 +88,11 @@ for U, S in ((UUP, SUP), (ULO, SLO)):
 print("NX", NX)
 assert min(NX) > 40
 
-ALT = ("One turn of the cylinder, from the saddle near theta = -pi to the saddle near theta = pi, with v from -2.6 to 2.6. Accent and grey curves leave and enter the saddle "
-       "at the left and right edges above and below the axis. Near the edges they swing out in long thin loops "
-       "that cross each other many times and fold back and forth, filling a band around the separatrices of the "
-       "unforced pendulum.")
+ALT = ("One turn of the cylinder, from the saddle near theta = -pi to the saddle near theta = pi, with v from -2.6 "
+       "to 2.6. Accent and grey curves leave and enter the saddle at the left and right edges above and below the "
+       "axis. On the left they run in narrow bundles; on the right half, between theta = 1 and the right saddle, "
+       "they swing out in long loops that cross each other many times and fold back, filling a band around the "
+       "separatrices of the unforced pendulum.")
 
 
 @figure("n10-stm-tangle", size=(FULL, 3.1), aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.44pt" height="162.68pt" viewBox="0 0 360.44 162.68">
 <!-- figure n10-bif-snic from figs/N10/n10-bif-snic.py, function snic; fig:bif-snic -->
-<metadata id="m3-figure">{"name": "n10-bif-snic", "source": "figs/N10/n10-bif-snic.py", "function": "snic", "labels": ["fig:bif-snic"], "sha256": "0552a761ff46dd6304302b4e647fa9c4d5658bca784b733db7d300924cf3f688", "alt": "Two panels. (a) The unit circle with a solid dot at about 72 degrees and a hollow dot at about 108 degrees, and three solutions, one from near the centre and two from outside, all ending at the solid dot. (b) The period against mu from 1 to 2: a curve falling from above the picture towards 3.6, a dashed asymptote a little above it near mu = 1, and dots on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "n10-bif-snic", "source": "figs/N10/n10-bif-snic.py", "function": "snic", "labels": ["fig:bif-snic"], "sha256": "c4339d4b28b95797ea55889c34875925b986e576ec2e9818a7365b4eab2e6c31", "alt": "Two panels. (a) The unit circle with a solid dot at about 72 degrees and a hollow dot at about 108 degrees, and three solutions, one from near the centre and two from outside, all ending at the solid dot. (b) The period against mu from 1 to 2: a curve falling from above the picture towards 3.6, a dashed asymptote that cannot be told from it near mu = 1 and lies a little above it farther to the right, and dots on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

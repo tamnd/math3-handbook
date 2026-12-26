@@ -1,0 +1,10 @@
+key: gunther2022
+type: software
+authors: [Emmanuel Gunther, Miguel Pagano, Pedro Sánchez Terraf, Matías Steinberg]
+last_names: [Gunther, Pagano, Sánchez Terraf, Steinberg]
+title: The Independence of the Continuum Hypothesis in Isabelle/ZF
+journal: Archive of Formal Proofs
+year: 2022
+url: https://www.isa-afp.org/entries/Independence_CH.html
+open: true
+note: The theory files of the project. The entry Delta_System_Lemma of the same archive, by Sánchez Terraf, has the Δ-system lemma.

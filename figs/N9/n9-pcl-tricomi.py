@@ -26,9 +26,9 @@ for start in STARTS:
             assert abs(yy / slope ** 2 + 1) < 1e-7
 assert -(-0.5) > 0 > -0.5      # b^2 - ac = -y: hyperbolic at y = -1/2, elliptic at y = 1/2
 
-ALT = ("The plane with a horizontal line y = 0. The half above is shaded and named elliptic. In the half below, named "
-       "hyperbolic, two families of curves, solid and dashed, leave the line vertically from equally spaced points, "
-       "bend to the left and to the right, and cross each other.")
+ALT = ("The plane with a horizontal line y = 0. The half above is shaded and named elliptic. In the half below, "
+       "named hyperbolic, two families of curves, solid and dashed, leave the line vertically from equally spaced "
+       "points, bend to the right and to the left, and cross each other.")
 
 
 @figure("n9-pcl-tricomi", size=(WIDE, 2.3), aspect="auto", alt=ALT)

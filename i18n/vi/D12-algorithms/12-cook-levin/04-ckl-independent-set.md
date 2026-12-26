@@ -1,7 +1,7 @@
 ---
 title: "Tập độc lập, clique và phủ đỉnh"
 source: content/D12-algorithms/12-cook-levin/04-ckl-independent-set.md
-source_hash: "0e40b210"
+source_hash: "8682b034"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Phép quy dẫn ánh xạ $\varphi$ thành cặp $(G_\varphi, m)$. @fig:ckl-inde
 Đồ thị $G_\varphi$ của ví dụ xuyên suốt. Mỗi mệnh đề tuyển là một tam giác, và các literal đối nhau được nối với nhau. Ba đỉnh được tô, $x_1$ trong $C_1$, $x_2$ trong $C_2$ và $\neg x_3$ trong $C_3$, tạo thành một tập độc lập, và chúng đến từ phép gán $x_1 = x_2 = 1$, $x_3 = 0$.
 :::
 
-::: proposition prop:ckl-independent-set (Tập độc lập là NP-đầy đủ)
+::: proposition prop:ckl-independent-set (Tập độc lập là NP-đầy đủ) {lean="none: thư viện này chỉ có sự tương đương với tính thoả được, chưa có việc bài toán là NP-đầy đủ"}
 $\varphi$ thỏa được khi và chỉ khi $G_\varphi$ có một [[independent-set|tập độc lập]] gồm $m$ đỉnh. Vậy INDEPENDENT-SET là NP-đầy đủ.
 :::
 
@@ -33,9 +33,6 @@ $\varphi$ thỏa được khi và chỉ khi $G_\varphi$ có một [[independent-
 Cho một phép gán thỏa mãn $\varphi$. Chọn trong mỗi mệnh đề tuyển một literal mà phép gán làm đúng, và cho $I$ là tập $m$ đỉnh được chọn. Hai đỉnh bất kỳ trong số đó nằm trong các tam giác khác nhau. Chúng không đối nhau, vì cả hai literal đều đúng. Vậy $I$ là độc lập.
 
 Ngược lại, cho $I$ là một tập độc lập gồm $m$ đỉnh. Một tam giác chứa nhiều nhất một đỉnh của $I$, nên mỗi tam giác chứa đúng một đỉnh. Các literal của $I$ không chứa cặp đối nhau nào. Vậy phép gán làm mỗi literal của $I$ đúng được xác định tốt. Cho các biến còn lại giá trị bất kỳ. Phép gán làm một literal của mỗi mệnh đề tuyển đúng, nên nó thỏa mãn $\varphi$. Đồ thị có $3m$ đỉnh và $O(m^2)$ cạnh và được dựng trong thời gian đa thức. INDEPENDENT-SET thuộc NP theo Chương 11, nên nó là NP-đầy đủ theo @thm:npc-complete-in-p.
-:::
-
-::: lean prop:ckl-independent-set
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set

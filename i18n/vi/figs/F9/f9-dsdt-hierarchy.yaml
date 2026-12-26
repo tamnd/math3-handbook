@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-dsdt-hierarchy.py in Vietnamese.
+'Borel sets': 'tập Borel'
+'analytic': 'giải tích'
+'coanalytic': 'đối giải tích'
+alt:
+  f9-dsdt-hierarchy: "Hai hàng các lớp, đi từ trái sang phải. Hàng trên có Sigma không 1, 2, 3, dấu ba chấm, Sigma không alpha, và hàng dưới có các lớp Pi. Các đường nối đi từ các lớp ở tầng 1 và tầng 2 đến cả hai lớp trong cột tiếp theo. Một khung được tô màu có tên “tập Borel” chứa các cột này. Hai đường nối đi từ khung này đến Sigma một 1 ở trên và Pi một 1 ở dưới. Từ hai lớp này có các đường nối đến Sigma một 2 và Pi một 2, rồi đến dấu ba chấm."

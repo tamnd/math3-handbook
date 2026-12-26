@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-entr-chain.py in Vietnamese.
+alt:
+  p5-entr-chain: "Một thanh dài với một dấu ngoặc ở phía trên và độ dài 2.366. Nửa trên của thanh được cắt thành H(X) = 1 và H(Y | X) = 1.366. Nửa dưới được cắt thành H(Y) = 1.581 và H(X | Y) = 0.785."

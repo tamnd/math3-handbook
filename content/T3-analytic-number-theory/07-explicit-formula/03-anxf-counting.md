@@ -67,7 +67,7 @@ By the limit from the right we may assume that $T$ is not the height of a zero. 
 
 To bound $m$ consider the function
 $$ g(z) = \tfrac12 \big( \zeta(z + iT) + \zeta(z - iT) \big) . $$ {#eq:anxf-backlund}
-For real $z = \sigma$ the two values are conjugate, so $g(\sigma) = \operatorname{Re} \zeta(\sigma + iT)$. For $T \ge 2$ the poles of $g$ have the distance $\sqrt{1 + T^2} > 2$ from the point $2$. So $g$ is holomorphic for $|z - 2| \le \frac74$. There $|g(z)| \le C T^C$ with an absolute $C$ (@cor:anzf-polynomial-growth, and for small heights the function is bounded away from the pole). At the center $g(2) \ge 1 - (\zeta(2) - 1) > 0.35$.
+For real $z = \sigma$ the two values are conjugate, so $g(\sigma) = \operatorname{Re} \zeta(\sigma + iT)$. For $T \ge 2$ the poles of $g$ have the distance $\sqrt{1 + T^2} > 2$ from the point $2$. So $g$ is holomorphic for $|z - 2| \le \frac74$. There $|g(z)| \le C T^C$ with an absolute $C$ (@cor:anzf-polynomial-growth, and for small heights the function is bounded at a distance from the pole). At the center $g(2) \ge 1 - (\zeta(2) - 1) > 0.35$.
 
 Choose a radius $R$ with $\frac{13}{8} \le R \le \frac74$ such that $g$ has no zero on the circle $|z - 2| = R$. By Jensen's formula (@thm:ent-jensen) the zeros $z_k$ of $g$ in the disc satisfy
 $$ \sum_k \log \frac{R}{|z_k - 2|} \le \log (C T^C) - \log 0.35 . $$
@@ -94,7 +94,7 @@ The factor $(\frac q\pi)^{(s + a)/2}$ gives $T \log \frac q\pi$. The gamma facto
 It remains to show that $\arg L(s, \chi)$ changes by $O(\log qT)$. On $\sigma = 2$ we have $\operatorname{Re} L(s, \chi) > 0$, so this side gives at most $\pi$. For the side at the height $T$ we use $g(z) = \frac12 \big( L(z + iT, \chi) + L(z - iT, \bar\chi) \big)$, which is $\operatorname{Re} L(\sigma + iT, \chi)$ for real $z = \sigma$. For $|z - 2| \le \frac74$ we have $\sigma \ge \frac14$, and @eq:anch-l-tail gives $|g(z)| \le 4q (T + 4)$. Also $g(2) > 0.35$. The rest of the proof of @prop:anxf-s-bound works without change. The side at the height $-T$ is the same with $\bar\chi$.
 :::
 
-For a real character the zeros are symmetric, so there are $\frac12 N(T, \chi)$ zeros with $0 < \gamma_\rho \le T$. This is the reason for the factor $2$ between the two theorems.
+For a real character the zeros are symmetric to the real axis. If $L(s, \chi)$ has no real zero in the strip, then there are $\frac12 N(T, \chi)$ zeros with $0 < \gamma_\rho \le T$. A real zero has the height $0$, so $N(T, \chi)$ counts it and this number does not. The theorem for $L(s, \chi)$ counts the zeros on both sides of the real axis, and this is the reason for the factor $2$ between the two theorems.
 
 | $\chi$ | $T$ | $N(T, \chi)$ | $\frac T\pi \log \frac{qT}{2\pi e}$ |
 | --- | --- | --- | --- |

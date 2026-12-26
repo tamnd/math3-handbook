@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/solutions.md
-source_hash: "7c4ba20c"
+source_hash: "fca85e7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,11 +113,11 @@ $$ \theta_2\big( \tfrac1t \big) = \sqrt t \sum_{n \in \mathbb{Z}} (-1)^n e^{-\pi
 :::
 
 ::: solution exr:anzf-no-zero-six
-Theo @eq:anzf-b-sum, $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$, và mọi số hạng đều dương. Cho $\rho = \beta + i\gamma_\rho$ là một không điểm không tầm thường với $|\gamma_\rho| \le 6$. Có ba trường hợp.
+Theo @eq:anzf-b-sum, $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$, và mọi số hạng đều dương. Cho $\rho = \beta_\rho + i\gamma_\rho$ là một không điểm không tầm thường với $|\gamma_\rho| \le 6$. Có ba trường hợp.
 
-- Nếu $\gamma_\rho = 0$, thì $\operatorname{Re} \frac1\rho = \frac1\beta > 1$. Số này quá lớn.
-- Nếu $\gamma_\rho \neq 0$ và $\beta = \frac12$, thì $\rho$ và $\bar\rho$ là hai không điểm. Chúng đóng góp $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$. Số này quá lớn.
-- Nếu $\gamma_\rho \neq 0$ và $\beta \neq \frac12$, thì @prop:anzf-zeros cho bốn không điểm khác nhau. Như trong @prop:anzf-no-low-zero, chúng đóng góp ít nhất là $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$. Số này quá lớn.
+- Nếu $\gamma_\rho = 0$, thì $\operatorname{Re} \frac1\rho = \frac{1}{\beta_\rho} > 1$. Số này quá lớn.
+- Nếu $\gamma_\rho \neq 0$ và $\beta_\rho = \frac12$, thì $\rho$ và $\bar\rho$ là hai không điểm. Chúng đóng góp $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$. Số này quá lớn.
+- Nếu $\gamma_\rho \neq 0$ và $\beta_\rho \neq \frac12$, thì @prop:anzf-zeros cho bốn không điểm khác nhau. Như trong @prop:anzf-no-low-zero, chúng đóng góp ít nhất là $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$. Số này quá lớn.
 
 Vậy không có không điểm nào như thế.
 :::
@@ -160,7 +160,7 @@ Tích của các thừa số $(1 - p^{-2\sigma})^{-4}$ là $\zeta(2\sigma)^4$, v
 :::
 
 ::: hint exr:anzf-riemann-memoir
-Trước tiên hãy tìm các khẳng định sau: phép thác triển, phương trình hàm với hai chứng minh, và hàm $\xi$ với chuỗi lũy thừa của nó. Sau đó hãy tìm số các không điểm tới độ cao $T$, câu nói về phần thực của chúng, và tích theo các không điểm. Cuối cùng là công thức cho số các số nguyên tố với một tổng theo các không điểm, và phép so sánh $\pi(x)$ với tích phân lôgarit. Hãy xếp chúng vào ba danh sách: được chứng minh trong công trình, được nêu với một lý do ngắn, và được gọi là có khả năng đúng. Với các chứng minh ở ngoài công trình, hãy so sánh phương trình hàm với N5, Mục 12.7, công thức tích với @thm:anzf-product, và phép đếm không điểm cùng công thức cho các số nguyên tố với Chương 7. Câu nói về phần thực là giả thuyết Riemann, và nó vẫn còn mở.
+Trước tiên hãy tìm các khẳng định sau: phép thác triển, phương trình hàm với hai chứng minh, và hàm $\xi$ với chuỗi lũy thừa của nó. Sau đó hãy tìm số các không điểm tới độ cao $T$, câu nói về phần thực của chúng, và tích theo các không điểm. Cuối cùng là công thức cho số các số nguyên tố với một tổng theo các không điểm, và phép so sánh $\pi(x)$ với tích phân lôgarit. Hãy xếp chúng vào ba danh sách: được chứng minh trong công trình, được nêu với một lý do ngắn, và được gọi là có khả năng đúng. Với các chứng minh ở ngoài công trình, hãy so sánh phương trình hàm với N5, Mục 12.7, công thức tích với @thm:anzf-product, và phép đếm không điểm cùng công thức cho các số nguyên tố với Chương 7. Câu nói về phần thực là giả thuyết Riemann, và tính đến tháng 12 năm 2026 nó chưa có chứng minh nào đã được bình duyệt.
 :::
 
 ::: hint exr:anzf-siegel

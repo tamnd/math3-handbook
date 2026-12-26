@@ -1,0 +1,12 @@
+key: diffiehellman1977
+type: article
+authors: [Whitfield Diffie, Martin E. Hellman]
+title: Exhaustive Cryptanalysis of the NBS Data Encryption Standard
+journal: Computer
+volume: 10
+number: 6
+year: 1977
+pages: 74-84
+doi: 10.1109/C-M.1977.217750
+open: false
+note: Estimates the cost of a machine that tries all keys of 56 bits, and gives the meeting in the middle against double encryption.

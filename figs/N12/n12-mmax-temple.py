@@ -53,9 +53,9 @@ EVEN = list(range(4, 61, 2))
 DIST = {n: (B[n][0] - MU1, MU1 - B[n][1]) for n in EVEN}
 
 ALT = ("Two panels. Left: against n from 4 to 30, upper bounds falling from 1.071 and lower bounds rising from "
-       "0.904, both closing in on a dashed line at 1.0604 by n = 20. Right: the logarithms of the two distances "
-       "from the eigenvalue against n from 4 to 60; both fall roughly along lines, the upper one faster, to "
-       "about 1e-11 for the lower bound at n = 60.")
+       "0.904, with one step back at n = 8, both closing in on a dashed line at 1.0604 by n = 20. Right: the "
+       "logarithms of the two distances from the eigenvalue against n from 4 to 60; both fall roughly along lines, "
+       "the upper one faster, to about 1e-11 for the lower bound at n = 60.")
 
 
 @figure("n12-mmax-temple", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

@@ -14,6 +14,9 @@ $$ B_{k+1} s_k = y_k . $$ {#eq:qnwt-secant}
 A **quasi-Newton method** takes the steps $x_{k+1} = x_k + t_k p_k$ with $B_k p_k = -\nabla f(x_k)$, where each $B_{k+1}$ is symmetric positive definite and satisfies @eq:qnwt-secant.
 :::
 
+::: lean def:qnwt-secant-equation
+:::
+
 In one variable it makes $b_{k+1}$ the slope of a secant of $f'$ (@exr:qnwt-secant-one-dim). Since $s_k^{\mathsf T} y_k = s_k^{\mathsf T} B_{k+1} s_k$, a quasi-Newton method needs $s_k^{\mathsf T} y_k > 0$ at every step.
 
 ## The BFGS update
@@ -24,6 +27,9 @@ For $n > 1$ the secant equation does not fix $B_{k+1}$. We choose a correction o
 Let $B_k$ be symmetric positive definite and $s_k^{\mathsf T} y_k > 0$. The BFGS update is
 $$ B_{k+1} = B_k - \frac{B_k s_k s_k^{\mathsf T} B_k}{s_k^{\mathsf T} B_k s_k} + \frac{y_k y_k^{\mathsf T}}{y_k^{\mathsf T} s_k} . $$ {#eq:qnwt-bfgs-b}
 The **BFGS method** is the quasi-Newton method with this update. It is named after Broyden, Fletcher, Goldfarb and Shanno, who found it in 1970 [@broyden1970; @fletcher1970; @goldfarb1970; @shanno1970].
+:::
+
+::: lean def:qnwt-bfgs
 :::
 
 It satisfies the secant equation, since $B_{k+1} s_k = B_k s_k - B_k s_k + y_k$. Among the symmetric matrices that satisfy it, $B_{k+1}^{-1}$ is the closest to $B_k^{-1}$ in a weighted Frobenius norm [@nocedal2006, Section 6.1]. Below we write $s = s_k$, $y = y_k$ and $\sigma_k = 1/(y^{\mathsf T} s)$.
@@ -51,6 +57,9 @@ $$ z^{\mathsf T} H_{k+1} z = w^{\mathsf T} H_k w + \sigma_k (s^{\mathsf T} z)^2 
 Both terms are at least $0$. If the sum is $0$, then $s^{\mathsf T} z = 0$ and $w = 0$. But then $w = z$, so $z = 0$.
 :::
 
+::: lean prop:qnwt-bfgs-positive
+:::
+
 ## The Wolfe conditions
 
 Backtracking (@alg:gdes-backtracking) does not give $s^{\mathsf T} y > 0$. A second condition does. Let $p$ be a [[descent-direction|descent direction]] at $x$, so that $\varphi(t) = f(x + tp)$ has $\varphi'(0) = \nabla f(x)^{\mathsf T} p < 0$.
@@ -60,6 +69,9 @@ Let $0 < c_1 < c_2 < 1$. A step $t > 0$ satisfies the **Wolfe conditions** if
 $$ f(x + tp) \le f(x) + c_1 t \nabla f(x)^{\mathsf T} p , $$ {#eq:qnwt-armijo-w}
 $$ \nabla f(x + tp)^{\mathsf T} p \ge c_2 \nabla f(x)^{\mathsf T} p . $$ {#eq:qnwt-curvature}
 The first is the [[armijo-condition|Armijo condition]] @eq:gdes-armijo, and the second is the **curvature condition**. The strong Wolfe conditions replace @eq:qnwt-curvature by $\lvert \nabla f(x + tp)^{\mathsf T} p \rvert \le c_2 \lvert \nabla f(x)^{\mathsf T} p \rvert$ [@wolfe1969].
+:::
+
+::: lean def:qnwt-wolfe
 :::
 
 The curvature condition rules out steps that are too short, after which $\varphi$ still falls steeply. With $s = tp$ it gives $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$. So by @prop:qnwt-bfgs-positive, BFGS with Wolfe steps keeps every $H_k$ positive definite. The usual constants are $c_1 = 10^{-4}$ and $c_2 = 0.9$ [@nocedal2006, Section 3.1]. @fig:qnwt-wolfe shows the steps that satisfy both conditions.

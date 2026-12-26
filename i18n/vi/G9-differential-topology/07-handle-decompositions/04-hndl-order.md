@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự và đối ngẫu"
 source: content/G9-differential-topology/07-handle-decompositions/04-hndl-order.md
-source_hash: "cd3f1efc"
+source_hash: "0e04a71d"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Vậy một đa tạp đóng liên thông có một phân tích với một 0-qu
 Phép toán của @ex:hndl-ball-pair với một đa tạp tổng quát thay cho quả cầu có một tên gọi. Nếu $W_1$ và $W_2$ là hai $n$-đa tạp liên thông có biên liên thông thì một 1-quai nối $\partial W_1$ với $\partial W_2$ cho *tổng liên thông theo biên* $W_1 \natural W_2$. Với các đa tạp có định hướng, 1-quai được gắn sao cho kết quả có định hướng. Theo @thm:tubn-disc cho $\partial W_1$ và $\partial W_2$, tổng này không phụ thuộc vào chỗ gắn, và $\partial(W_1 \natural W_2) = \partial W_1 \# \partial W_2$ khi $n \geq 3$. Ví dụ trên nói rằng $W \natural D^n \cong W$.
 
 ::: example ex:hndl-solid (Một quả cầu với $g$ cái ống)
-Cho $W$ là một 3-đa tạp compact liên thông có một phân tích gồm một 0-quai và $g$ quai chỉ số $1$, và giả sử $W$ định hướng được. Khi đó $W$ được xác định bởi $g$. Các miền dán là $2g$ đĩa rời nhau trong $S^2$. Cho $\varphi$ và $\varphi'$ là hai bộ ánh xạ dán như thế ứng với hai đa tạp có định hướng. Theo @thm:tubn-disc, ta đưa được đĩa thứ nhất của $\varphi$ đến đĩa thứ nhất của $\varphi'$. Một mặt vẫn liên thông khi ta bỏ đi một đĩa đóng, vì sai khác một vi phôi, đĩa này là một đĩa tròn nhỏ trong một bản đồ (@cor:tubn-disc-complement). Vậy trong phần bù của đĩa thứ nhất, ta đưa được đĩa thứ hai đến chỗ của nó mà không di chuyển đĩa thứ nhất, và cứ tiếp tục như thế. Định lý đĩa cũng có một điều kiện về các định hướng. Theo phần 5 của @lem:hndl-side, một trong hai chân của mỗi 1-quai bảo toàn định hướng, và chân kia đảo ngược định hướng. Một phép phản xạ của $D^2$ ở cả hai chân không làm thay đổi kết quả. Vậy ta có thể giả sử rằng chân thứ nhất của mỗi quai bảo toàn định hướng, cả với $\varphi$ và với $\varphi'$. Khi đó điều kiện này được thỏa mãn. Vậy $W$ là *khối quai* $V_g$, tức là miền trong $\mathbb{R}^3$ có biên là một mặt có giống $g$, và $\partial V_g$ là mặt này. Khi $g = 1$, đó là xuyến đặc $D^2 \times S^1$.
+Cho $W$ là một 3-đa tạp compact liên thông có một phân tích gồm một 0-quai và $g$ quai chỉ số $1$, và giả sử $W$ định hướng được. Khi đó $W$ được xác định bởi $g$. Các miền dán là $2g$ đĩa rời nhau trong $S^2$. Cho $\varphi$ và $\varphi'$ là hai bộ ánh xạ dán như thế ứng với hai đa tạp có định hướng. Theo @thm:tubn-disc, ta đưa được đĩa thứ nhất của $\varphi$ đến đĩa thứ nhất của $\varphi'$. Một mặt vẫn liên thông khi ta bỏ đi một đĩa đóng, vì sai khác một vi phôi, đĩa này là một đĩa tròn nhỏ trong một bản đồ (@cor:tubn-disc-complement). Vậy trong phần bù của đĩa thứ nhất, ta đưa được đĩa thứ hai đến chỗ của nó mà không di chuyển đĩa thứ nhất, và cứ tiếp tục như thế. Định lý đĩa cũng có một điều kiện về các định hướng. Theo phần 5 của @lem:hndl-side, một trong hai chân của mỗi 1-quai bảo toàn định hướng, và chân kia đảo ngược định hướng. Một phép phản xạ của $D^2$ ở cả hai chân không làm thay đổi kết quả. Vậy ta có thể giả sử rằng chân thứ nhất của mỗi quai bảo toàn định hướng, cả với $\varphi$ và với $\varphi'$. Khi đó điều kiện này được thỏa mãn. Vậy $W$ là *khối quai* $V_g$, tức là miền bị chặn trong $\mathbb{R}^3$ có biên là mặt chuẩn, không thắt nút, có giống $g$, và $\partial V_g$ là mặt này. Khi $g = 1$, đó là xuyến đặc $D^2 \times S^1$.
 :::
 
 ::: check chk:hndl-order

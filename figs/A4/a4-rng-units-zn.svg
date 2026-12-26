@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.7pt" height="232.85pt" viewBox="0 0 227.7 232.85">
 <!-- figure a4-rng-units-zn from figs/A4/a4-rng-units-zn.py, function units; fig:rng-units-zn -->
-<metadata id="m3-figure">{"name": "a4-rng-units-zn", "source": "figs/A4/a4-rng-units-zn.py", "function": "units", "labels": ["fig:rng-units-zn"], "sha256": "06558708f13a7b9126edde72e79d3fd7ed99a083e69b12cd2c4d45f5059830d2", "alt": "A staircase of 29 rows of small squares, one row for each n from 2 to 30, with n squares in the row of n. The first square of each row, for 0, is grey. The other squares are light for the units and dark for the zero divisors. The rows of the primes 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29 have no dark square, and the dark squares of the even rows sit in every second place."}</metadata>
+<metadata id="m3-figure">{"name": "a4-rng-units-zn", "source": "figs/A4/a4-rng-units-zn.py", "function": "units", "labels": ["fig:rng-units-zn"], "sha256": "f0af0c3a2b3267c629842987ff0f7334d3b59b19528bb486ba98073887852605", "alt": "A staircase of 29 rows of small squares, one row for each n from 2 to 30, with n squares in the row of n. The first square of each row, for 0, is grey. The other squares are light for the units and dark for the zero divisors. The rows of the primes 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29 have no dark square, and in the even rows the squares of 2, 4, 6 and so on are all dark, some with dark neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

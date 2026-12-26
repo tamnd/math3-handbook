@@ -10,10 +10,10 @@ from fractions import Fraction as F
 
 from mhb.figlib import FULL, figure, tint
 
-ALT = ("Two panels. Left: bars for the return times 1 to 24 to the word 000. The bar at 1 has the height 0.5, the bars "
-       "at 2 and 3 are 0, and the bars from 4 on go down slowly from 0.06. The density of the exponential law starts "
-       "at 0.125. Right: the two tails cross; the tail of the word is 0.5 after one step and lies above the "
-       "exponential from about 8 on.")
+ALT = ("Two panels. Left: bars for the return times 1 to 24 to the word 000. The bar at 1 has the height 0.5, the "
+       "bars at 2 and 3 are 0, and the bars from 4 on go down slowly from 0.06. The density of the exponential law "
+       "starts at 0.125. Right: the two tails cross; the tail of the word is 0.5 after one step and lies above the "
+       "exponential from 12 on.")
 
 mass, law = {"000": F(1)}, [F(0)]
 while len(law) < 500:

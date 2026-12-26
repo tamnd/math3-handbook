@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Liouville và Arnold"
 source: content/C8-classical-mechanics/10-liouville-arnold/05-larn-theorem.md
-source_hash: "d1e56ff7"
+source_hash: "8edd2f12"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ x(t) = u(\nu_1t, \dots, \nu_mt) , \qquad t \in \mathbb{R} , $$ {#eq:larn-quas
 với một ánh xạ liên tục $u$ trên xuyến $T^m$. Một vectơ $\nu \in \mathbb{R}^n$ là không cộng hưởng nếu $\langle z, \nu\rangle \ne 0$ với mọi $z \in \mathbb{Z}^n$ có $z \ne 0$. Trong trường hợp ngược lại nó là cộng hưởng.
 :::
 
+::: lean def:larn-quasi-periodic
+:::
+
 Vậy mọi chuyển động trên một xuyến bất biến đều là tựa tuần hoàn. Trong sách này các chuyển động tuần hoàn là một trường hợp riêng, với $m = 1$.
 
 ::: example ex:larn-two-oscillators (Hai dao động tử với hai tỉ số)
@@ -69,6 +72,9 @@ $$ \lvert A_T(u)\rvert = \left\lvert\frac{e^{iT\langle z, \nu\rangle} - 1}{iT\la
 Cả hai vế đều tuyến tính theo $u$, nên khẳng định đúng cho mọi tổng hữu hạn của các hàm như vậy. Các tổng này tạo thành một đại số phức các hàm liên tục trên xuyến compact. Đại số này chứa $1$, tách các điểm và đóng đối với phép lấy liên hợp. Theo @thm:sw-complex nó trù mật trong $C(T^n, \mathbb{C})$. Cho trước $u$ và $\varepsilon > 0$, chọn một tổng $w$ với $\lvert u - w\rvert \le \varepsilon$ ở mọi nơi. Khi đó $\lvert A_T(u) - A_T(w)\rvert \le \varepsilon$ và $\lvert\bar u - \bar w\rvert \le \varepsilon$. Vậy $\lvert A_T(u) - \bar u\rvert \le 3\varepsilon$ với mọi $T$ đủ lớn, và mọi $\varphi$.
 
 Nếu một quỹ đạo không gặp một tập mở $V \ne \varnothing$, lấy một hàm liên tục $u \ge 0$ bằng $0$ ngoài $V$ và dương ở một nơi nào đó trong tập này. Trung bình theo thời gian của nó là $0$ với mọi $T$, nhưng $\bar u > 0$. Đây là một mâu thuẫn.
+:::
+
+::: lean prop:larn-weyl
 :::
 
 Với các dãy thay cho các dòng, những trung bình như vậy là chủ đề của định lý Weyl về sự phân bố đều [@weyl1916]. Nếu $\langle z, \nu\rangle = 0$ với $z \ne 0$, thì hàm $\langle z, \varphi\rangle$ modulo $2\pi$ không đổi trên mỗi quỹ đạo. Vậy không quỹ đạo nào trù mật, và phát biểu không đúng với $u = e^{i\langle z, \varphi\rangle}$. Chứng minh không cho tốc độ nào chung cho mọi $u$. Cận @eq:larn-weyl-rate rất kém khi một $\lvert\langle z, \nu\rangle\rvert$ nào đó nhỏ. Các mẫu số nhỏ này trở lại trong @sec:kam-small-divisors, ở đó @def:kam-diophantine chặn dưới chúng.

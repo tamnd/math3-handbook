@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.03pt" height="125.25pt" viewBox="0 0 258.03 125.25">
 <!-- figure a7-intx-going-up from figs/A7/a7-intx-going-up.py, function going_up; fig:intx-going-up -->
-<metadata id="m3-figure">{"name": "a7-intx-going-up", "source": "figs/A7/a7-intx-going-up.py", "function": "going_up", "labels": ["fig:intx-going-up"], "sha256": "0af7a9aac895ea49eef62d4960d7ebcff21edcfd6872dc70993da406af03d977", "alt": "Two columns of primes. Left, Z[x]: (0), (x) and (x, 5) from bottom to top, joined by upward lines. Right, Z[i][x]: (0) and (x), then (x, 2 + i) and (x, 2 - i) side by side at the top. Accent arrows go up the right column, numbered 1 and 2, and dashed lines join each prime on the right to the prime on the left below it."}</metadata>
+<metadata id="m3-figure">{"name": "a7-intx-going-up", "source": "figs/A7/a7-intx-going-up.py", "function": "going_up", "labels": ["fig:intx-going-up"], "sha256": "f9028ed4cd80eeabdae0fc270787e279370e5391036975638ad579a8975d926d", "alt": "Two columns of primes. Left, Z[x]: (0), (x) and (x, 5) from bottom to top, joined by upward lines. Right, Z[i][x]: (0) and (x), then (x, 2 + i) and (x, 2 - i) side by side at the top. Accent arrows go up the right column, numbered 1 and 2, and dashed lines join each prime of that column to the prime of Z[x] at the same height. The prime (x, 2 - i) is a hollow dot, and a dotted line joins it to (x)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

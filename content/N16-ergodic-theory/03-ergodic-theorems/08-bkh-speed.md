@@ -4,7 +4,7 @@ title: How fast?
 
 The ergodic theorems say that $A_N f$ has a limit. They do not say how large $N$ must be. In this section the system is ergodic and $\int f \, d\mu = 0$, so $A_N f \to 0$.
 
-By @prop:bkh-coboundary there is a $C$ with $\lVert A_N f \rVert_2 \le \frac CN$ for all $N$ exactly if $f$ is a coboundary in $L^2$. No function does better.
+By @prop:bkh-coboundary there is a $C$ with $\lVert A_N f \rVert_2 \le \frac CN$ for all $N$ exactly if $f$ is a coboundary in $L^2$. No function $f \ne 0$ does better.
 
 ::: proposition prop:bkh-best-rate (Nothing is faster than $\frac1N$)
 If $f \in L^2(\mu)$ and $N \lVert A_N f \rVert_2 \to 0$, then $f = 0$ almost everywhere.
@@ -28,7 +28,7 @@ The first row is a geometric sum, as in @eq:erg-rotation-sum. In the other rows 
 @fig:bkh-speed compares three cases.
 
 ::: figure fig:bkh-speed {fig=n16-bkh-speed width=0.95}
-The error $\lvert A_N f \rvert$ on logarithmic scales, as the largest value for $N \le n < 2N$. Rotation by $\frac{\sqrt5 - 1}{2}$ with an interval of length $\alpha$ (a coboundary) and of length $\frac12$, and fair coin tosses. The dashed lines have the slopes $-1$ and $-\frac12$.
+The largest error $\lvert A_n f \rvert$ for $N \le n < 2N$, on logarithmic scales. Rotation by $\frac{\sqrt5 - 1}{2}$ with an interval of length $\alpha$ (a coboundary) and of length $\frac12$, and fair coin tosses. The dashed lines have the slopes $-1$ and $-\frac12$.
 :::
 
 ## No rate for all functions

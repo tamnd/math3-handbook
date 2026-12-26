@@ -1,7 +1,7 @@
 ---
 title: Tập liên thông đường
 source: content/N3-real-analysis/06-connectedness/05-mcon-paths.md
-source_hash: "1bafec97"
+source_hash: "d6dee96e"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Chứng minh cho thấy nhiều hơn. Các thành phần liên thông đường 
 
 Với các tập mở của $\mathbb{R}^n$, hai khái niệm trùng nhau, và các đường đi có một dạng đơn giản, như trong @fig:mcon-open-path. Một [đường gấp khúc]{.idx} là một đường đi gồm hữu hạn đoạn thẳng nối tiếp nhau.
 
-::: theorem thm:mcon-open-path-connected (Các tập mở liên thông của $\mathbb{R}^n$)
+::: theorem thm:mcon-open-path-connected (Các tập mở liên thông của $\mathbb{R}^n$) {lean="none: thư viện này chỉ có việc U liên thông đường, chưa có đường gấp khúc"}
 Cho $U \subseteq \mathbb{R}^n$ mở và liên thông. Khi đó hai điểm bất kỳ của $U$ được nối bởi một đường gấp khúc trong $U$. Nói riêng, $U$ liên thông đường.
 :::
 
@@ -83,9 +83,6 @@ Giả sử $U$ khác rỗng, và cố định $p \in U$. Cho $W$ là tập các 
 *$U \setminus W$ là mở.* Nếu $q \notin W$ và một $z \in B(q, r)$ nào đó nằm trong $W$, thì một đường gấp khúc từ $p$ tới $z$, nối tiếp bởi đoạn thẳng từ $z$ tới $q$, sẽ đặt $q$ vào $W$. Vậy $B(q, r) \subseteq U \setminus W$.
 
 Vậy $W$ vừa mở vừa đóng trong $U$, và khác rỗng. Vì $U$ liên thông, $W = U$ theo @prop:mcon-two-values.
-:::
-
-::: lean thm:mcon-open-path-connected
 :::
 
 ::: figure fig:mcon-open-path {fig=n3-mcon-open-path width=0.5}

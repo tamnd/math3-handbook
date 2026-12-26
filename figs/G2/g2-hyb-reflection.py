@@ -29,10 +29,10 @@ assert abs(MID[0] * MIRROR[1] - MID[1] * MIRROR[0]) < 1e-12
 RX = X - 2 * form(X, N) / form(N, N) * N
 assert np.allclose(RX, Y, atol=1e-12)
 
-ALT = ("Axes x1 across and x3 up, with the dashed light cone and the upper branch of the hyperbola. Two points x "
-       "and y lie on the branch, x to the right and higher. An arrow goes from y to x. A line through the origin "
-       "and the point m between x and y on the branch is the mirror; it is steeper than the arrow is flat, "
-       "symmetric to it about the dashed line.")
+ALT = ("Axes x1 across and x3 up, with the dashed light cone and the upper branch of the hyperbola. Two points x and "
+       "y lie on the branch, x to the right and higher. An arrow goes from y to x. A line through the origin and the "
+       "point m between x and y on the branch is the mirror; it is as steep as the arrow is flat: the two directions "
+       "are mirror images of each other in the dashed line at 45 degrees.")
 
 
 def halo_axes(c, *args, **kw):

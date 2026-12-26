@@ -1,7 +1,7 @@
 ---
 title: "Các độ đo bất biến"
 source: content/N16-ergodic-theory/12-amenable-groups/05-flr-invariant.md
-source_hash: "64fa2f91"
+source_hash: "0f2c039a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Cho $\Gamma$ là một nhóm đếm được. Nhóm $\Gamma$ là amenable khi v�
 $$ \lvert A_{F_n}(f \circ T_h)(x) - A_{F_n}f(x) \rvert \le \max \lvert f \rvert \cdot \frac{\lvert hF_n \triangle F_n \rvert}{\lvert F_n \rvert} \to 0 . $$ {#eq:flr-almost-invariant}
 Vậy $\int f \circ T_h \, d\mu = \int f \, d\mu$ với mọi $f \in C(X)$ và $h \in \Gamma$. Theo @prop:mps-integral mỗi $T_h$ bảo toàn $\mu$.
 
-*Cho $\Gamma$ không phải là amenable.* Khi đó điều kiện Reiter sai. Cho $K$, $\varphi_s$ và $\delta$ như trong @lem:flr-separation, và cho $M$ là một cận của mọi $\lvert \varphi_s \rvert$. Một điểm $x$ của $Z = \big( [-M, M]^{\Gamma} \big)^K$ là một họ các hàm $x_s : \Gamma \to [-M, M]$. Tích $Z$ có đếm được thừa số, nên nó là một không gian mêtric compact đối với sự hội tụ theo từng tọa độ. Các ánh xạ $(T_hx)_s(k) = x_s(kh)$ liên tục, và $T_gT_h = T_{gh}$ như với phép dịch trong @eq:flr-shift. Đặt $y = (\varphi_s)_{s \in K}$, và gọi $Y$ là bao đóng của quỹ đạo $\{T_hy : h \in \Gamma\}$ của nó. Khi đó $\Gamma$ tác động lên tập compact $Y$.
+*Giả sử $\Gamma$ không phải là amenable.* Khi đó điều kiện Reiter sai. Cho $K$, $\varphi_s$ và $\delta$ như trong @lem:flr-separation, và cho $M$ là một cận của mọi $\lvert \varphi_s \rvert$. Một điểm $x$ của $Z = \big( [-M, M]^{\Gamma} \big)^K$ là một họ các hàm $x_s : \Gamma \to [-M, M]$. Tích $Z$ có đếm được thừa số, nên nó là một không gian mêtric compact đối với sự hội tụ theo từng tọa độ. Các ánh xạ $(T_hx)_s(k) = x_s(kh)$ liên tục, và $T_gT_h = T_{gh}$ như với phép dịch trong @eq:flr-shift. Đặt $y = (\varphi_s)_{s \in K}$, và gọi $Y$ là bao đóng của quỹ đạo $\{T_hy : h \in \Gamma\}$ của nó. Khi đó $\Gamma$ tác động lên tập compact $Y$.
 
 Hàm $\Phi(x) = \sum_{s \in K} \big( x_s(s) - x_s(1) \big)$ liên tục trên $Z$. Trên quỹ đạo, nó là $\Phi(T_hy) = \sum_s (\varphi_s(sh) - \varphi_s(h)) \ge \delta$. Vậy $\Phi \ge \delta$ trên $Y$. Giả sử $\mu$ là một độ đo xác suất bất biến trên $Y$, và đặt $e_s(x) = x_s(1)$. Khi đó $x_s(s) = e_s(T_sx)$, nên $\int \Phi \, d\mu = \sum_s \big( \int e_s \circ T_s \, d\mu - \int e_s \, d\mu \big) = 0$. Điều này mâu thuẫn với $\Phi \ge \delta$.
 :::

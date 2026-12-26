@@ -1,7 +1,7 @@
 ---
 title: "Định lý Ornstein"
 source: content/N16-ergodic-theory/09-ornstein-theorem/07-orn-ornstein.md
-source_hash: "acd6aab3"
+source_hash: "0ccac039"
 translator: agent
 reviewed_by: ""
 ---

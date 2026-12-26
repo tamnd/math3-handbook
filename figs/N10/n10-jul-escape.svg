@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.58pt" height="169.27pt" viewBox="0 0 285.58 169.27">
 <!-- figure n10-jul-escape from figs/N10/n10-jul-escape.py, function escape; no label -->
-<metadata id="m3-figure">{"name": "n10-jul-escape", "source": "figs/N10/n10-jul-escape.py", "function": "escape", "labels": [], "sha256": "29c948d831db6110a37e1738433fe550b368344bb3e0afae03a42a745860fbe1", "alt": "Nested regions inside the disc of radius 2: an oval, then a peanut, then shapes with more and more pinches, the darkest one like a chain of round blobs along the real axis with smaller blobs attached."}</metadata>
+<metadata id="m3-figure">{"name": "n10-jul-escape", "source": "figs/N10/n10-jul-escape.py", "function": "escape", "labels": [], "sha256": "1fb59de53044b4499a69d4522866d9bf4249827817abdcb3b4934dfe41301d8e", "alt": "Nested regions inside the disc of radius 2: an oval, then a flatter shape pointed at the top and the bottom, then shapes that follow the innermost one more and more closely; the darkest one is a single tilted body with a jagged edge, long along the real axis, with deep curled inlets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

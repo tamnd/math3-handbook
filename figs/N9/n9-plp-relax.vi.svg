@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.85pt" height="157.95pt" viewBox="0 0 273.85 157.95">
 <!-- figure n9-plp-relax from figs/N9/n9-plp-relax.py, function relax; fig:plp-relax -->
-<metadata id="m3-figure">{"name": "n9-plp-relax", "source": "figs/N9/n9-plp-relax.py", "function": "relax", "labels": ["fig:plp-relax"], "sha256": "174670ad940441b84e91a00d8a0b595560f92f37ab289b0465903c1d0e4770f8", "alt": "A graph of the largest error on a logarithmic scale from 1 down to 10^-10, against the number of sweeps from 0 to 300. The curve for the factor 1 falls hardly at all. The curve for 1.5 falls along a straight line to about 10^-5. The curve for 1.82 falls steeply and reaches 10^-10 near 150 sweeps."}</metadata>
+<metadata id="m3-figure">{"name": "n9-plp-relax", "source": "figs/N9/n9-plp-relax.py", "function": "relax", "labels": ["fig:plp-relax"], "sha256": "3f0f2168243f252fb44e327e3687c07ac3bad10473ee8d1d41acd1ea79e0aaab", "alt": "A graph of the largest error on a logarithmic scale from 1 down to 10^-10, against the number of sweeps from 0 to 300. The curve for the factor 1 falls slowly, to about 0.03. The curve for 1.5 falls along a straight line to a little below 10^-4. The curve for 1.82 falls steeply and reaches 10^-10 near 150 sweeps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

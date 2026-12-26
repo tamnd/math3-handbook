@@ -2,7 +2,7 @@
 title: The statement and the evidence
 ---
 
-The first zeros in the critical strip have the heights 14.1347, 21.0220 and 25.0109, and all three have the real part $\frac12$. The [[riemann-hypothesis|Riemann hypothesis]] says that every nontrivial zero $\rho = \beta_\rho + i\gamma_\rho$ of $\zeta(s)$ has $\beta_\rho = \frac12$. The [[generalized-riemann-hypothesis|generalized Riemann hypothesis]] says the same for the functions $L(s, \chi)$ of all characters $\chi$ (@def:anzr-grh). Both are open.
+The first zeros in the critical strip have the heights 14.1347, 21.0220 and 25.0109, and all three have the real part $\frac12$. The [[riemann-hypothesis|Riemann hypothesis]] says that every nontrivial zero $\rho = \beta_\rho + i\gamma_\rho$ of $\zeta(s)$ has $\beta_\rho = \frac12$. The [[generalized-riemann-hypothesis|generalized Riemann hypothesis]] says the same for the functions $L(s, \chi)$ of all characters $\chi$ (@def:anzr-grh). Neither has a refereed proof or disproof as of December 2026. A preprint of OpenAI, dated December 11, 2026, claims both, and the same statement for the zeta function of every number field [@openai2026da]. It is not refereed at the time of writing, and this chapter does not use it.
 
 ## Four points or two
 
@@ -22,7 +22,7 @@ The table separates what we prove from what we only state. Each stated result ha
 
 | Result | Status | Section |
 | --- | --- | --- |
-| The hypothesis is the same as $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ | proved | 12.2 |
+| The hypothesis is equivalent to $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ | proved | 12.2 |
 | Forms for $\psi$, $\pi$ and the least common multiple | proved | 12.2 |
 | Criteria of Robin and Lagarias, Mertens' conjecture is false | stated | 12.2 |
 | Infinitely many zeros lie on the line (Hardy) | proved | 12.3 |

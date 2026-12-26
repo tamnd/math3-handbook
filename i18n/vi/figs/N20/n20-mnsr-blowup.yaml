@@ -1,0 +1,6 @@
+# The labels of figs/N20/n20-mnsr-blowup.py in Vietnamese.
+'(a)~factor $1$': '(a)~hệ số $1$'
+'(b)~factor $4$': '(b)~hệ số $4$'
+'(c)~factor $16$': '(c)~hệ số $16$'
+alt:
+  n20-mnsr-blowup: "Ba hình tròn cùng cỡ với một đường cong qua tâm x. Phần ở dưới đường cong được tô màu, và tiếp tuyến tại x là nét đứt. Trong hình thứ nhất, đường cong cong xuống và rời xa tiếp tuyến. Trong hình thứ hai, nó ở gần tiếp tuyến, và trong hình thứ ba, hai đường gần như trùng nhau."

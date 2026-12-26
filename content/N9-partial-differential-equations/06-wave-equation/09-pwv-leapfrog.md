@@ -45,7 +45,7 @@ For a row $V = (V_j)_{j \in \mathbb{Z}}$ let $\lVert V \rVert = \big( \sum_j |V_
 $$ \lVert U^k \rVert \le Ck \big( \lVert U^0 \rVert + \lVert U^1 \rVert \big) \qquad \text{for all } k \ge 1 \text{ and all rows } U^0, U^1 . $$ {#eq:pwv-stable}
 A factor $k$ must be allowed. The scheme has the solution $U_j^k = k$, like $u = t$, and long waves of finite norm come close to it.
 
-::: proposition prop:pwv-leapfrog (The leapfrog scheme on a line)
+::: proposition prop:pwv-leapfrog (The leapfrog scheme on a line) {lean="none: this library has only one growing solution of the scheme, not the bound for its stability"}
 Let $\lambda > 0$. Put $q = 1$ if $\lambda \le 1$, and $q = \big( \lambda + \sqrt{\lambda^2 - 1} \, \big)^2$ if $\lambda > 1$.
 
 1. Let $\lambda = 1$, let $g$ and $h$ be continuous, and let $u$ be given by d'Alembert's formula. If $U_j^0 = g(j\delta)$ and $U_j^1 = u(j\delta, \tau)$ for all $j$, then $U_j^k = u(j\delta, k\tau)$ for all $j \in \mathbb{Z}$ and $k \ge 0$.
@@ -65,9 +65,6 @@ $$ 2\lambda^2 - 1 + \sqrt{(2\lambda^2 - 1)^2 - 1} = 2\lambda^2 - 1 + 2\lambda \s
 For $\lambda \le 1$ we have $-1 \le p \le 1$ for all $\theta$. So $|z_1|, |z_2| \le q$ in all cases. Hence $|S_k| \le kq^{k-1}$ and $|S_{k-1}| \le kq^{k-1}$, and part 2 follows from @eq:pwv-leapfrog-solution and Parseval's identity.
 
 *Part 3.* At $\theta = \pi$ the root of the absolute value $q$ is negative. So $U_j^k = (-1)^j (-q)^k$ solves the scheme, which one also checks directly. Its norm is not finite. For the second claim let $1 < q' < q$, and let $z(\theta)$ be the root of larger absolute value. It is continuous near $\theta = \pi$. So there is an $\varepsilon > 0$ with $|z(\theta)| \ge q'$ for $\pi - \varepsilon \le |\theta| \le \pi$. Let $\hat U^0 = 1$ at these $\theta$ and $0$ elsewhere, and $\hat U^1 = z\hat U^0$. The Fourier coefficients of these functions are rows of finite norm. By the recursion $\hat U^k = z^k \hat U^0$, and Parseval's identity gives the claim.
-:::
-
-::: lean prop:pwv-leapfrog
 :::
 
 ::: example ex:pwv-courant (A Courant number five percent too large)

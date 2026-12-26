@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-symc-sbox.py in Vietnamese.
+'(a)~S-box of AES': '(a)~hộp S của AES'
+'(b)~random permutation': '(b)~hoán vị ngẫu nhiên'
+alt:
+  c9-symc-sbox: "Hai lưới, mỗi lưới gồm 32 nhân 32 ô nhỏ. Trong lưới thứ nhất, của hộp S, khoảng một nửa số ô có màu nhạt, một vài ô có màu đậm hơn, và không có ô nào màu đen. Trong lưới thứ hai, của một hoán vị ngẫu nhiên, một số ô có màu đen, ở những chỗ mà một hiệu xuất hiện từ sáu lần trở lên."

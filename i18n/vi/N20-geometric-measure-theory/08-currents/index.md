@@ -1,12 +1,12 @@
 ---
 title: "Dòng"
 source: content/N20-geometric-measure-theory/08-currents/index.md
-source_hash: "29f28f5b"
+source_hash: "d6a097d0"
 translator: agent
 reviewed_by: ""
 ---
 
-Lấy $k$ đường tròn bán kính $1/k$ và rải chúng trên một hình vuông. Tổng độ dài của chúng là $2\pi$ với mọi $k$. Các đường tròn không hề ngắn đi, và chúng đến gần mọi điểm của hình vuông. Nhưng tích phân của một $1$-dạng trơn cố định trên tất cả các đường tròn đó tiến tới $0$. @fig:curr-opening cho thấy các bước đầu. Giới hạn của các đường cong theo nghĩa tập hợp giữ lại quá nhiều, còn giới hạn theo nghĩa phiếm hàm trên các dạng giữ lại những gì mà một biên cần.
+Lấy $k$ đường tròn bán kính $1/k$ và rải chúng trên một hình vuông. Tổng độ dài của chúng là $2\pi$ với mọi $k$. Tổng độ dài không hề giảm, và các đường tròn đến gần mọi điểm của hình vuông. Nhưng tích phân của một $1$-dạng trơn cố định trên tất cả các đường tròn đó tiến tới $0$. @fig:curr-opening cho thấy các bước đầu. Giới hạn của các đường cong theo nghĩa tập hợp giữ lại quá nhiều, còn giới hạn theo nghĩa phiếm hàm trên các dạng giữ lại những gì mà một biên cần.
 
 ::: figure fig:curr-opening {fig=n20-curr-opening width=0.95}
 Bộ $k$ đường tròn bán kính $1/k$ trong một hình vuông cạnh $2$, với $k = 2, 4, 8$. Tổng độ dài là $2\pi$ trong mỗi hình vuông. Tổng diện tích của $k$ hình tròn là $\pi/k$.

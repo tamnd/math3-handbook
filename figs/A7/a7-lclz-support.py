@@ -15,7 +15,7 @@ assert RIGHT == {(0, y) for y in range(-3, 4)}
 assert RIGHT < LEFT
 
 ALT = ("Two panels. Left: two crossing axes, labeled Supp k[x, y]/(xy) = V(xy). Right: the vertical axis only, "
-       "labeled Supp k[x, y]/(x^2, xy) = V(x), with a ring around the origin.")
+       "labeled V(x^2, xy) = V(x), the support of k[x, y]/(x^2, xy), with a ring around the origin.")
 
 COL = "accent"
 R = 1.2

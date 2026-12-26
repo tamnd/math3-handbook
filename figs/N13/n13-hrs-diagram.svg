@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.71pt" height="165.95pt" viewBox="0 0 333.71 165.95">
 <!-- figure n13-hrs-diagram from figs/N13/n13-hrs-diagram.py, function diagram; no label -->
-<metadata id="m3-figure">{"name": "n13-hrs-diagram", "source": "figs/N13/n13-hrs-diagram.py", "function": "diagram", "labels": [], "sha256": "c19da9f1310025e9ee4774be478fc5299b961c9c238d698f0cf23d092cf7ed82", "alt": "Two squares with 1/p to the right and 1/q upward. In each a line falls to the point (1, 0), a dashed vertical line cuts it, and the allowed region lies above the line and to the right of the dashed line. For n = 2 the region is all dark. For n = 3 the part to the right of the dot is dark, and a strip on its left is light."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hrs-diagram", "source": "figs/N13/n13-hrs-diagram.py", "function": "diagram", "labels": [], "sha256": "10de60de9b279f5482be423e21c0224ccc17ba1a7e806d832c4f552deb537c92", "alt": "Two squares with 1/p to the right and 1/q upward. In each a line falls to the point (1, 0), a dashed vertical line cuts it, and the allowed region lies above the line and to the right of the dashed line. A dot marks the point of the line at the height 1/2. For n = 2 the region is all dark. For n = 3 the part to the right of the dot is dark, and a strip on its left is light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

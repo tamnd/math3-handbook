@@ -44,7 +44,7 @@ A large Schröder path of size $n$ uses the steps $U = (1, 1)$, $D = (1, -1)$ an
 The 22 large Schröder paths of size 3, sorted by the number of flat steps: 5 paths with none, which are the Dyck paths, 10 with one, 6 with two and 1 with three. The flat steps are coloured.
 :::
 
-::: proposition prop:smb-schroeder (Schröder numbers)
+::: proposition prop:smb-schroeder (Schröder numbers) {lean="none: this library has only the equation of the series, not the paths and the trees"}
 1. The series $R(x) = \sum_n r_n x^n$ satisfies $R = 1 + xR + xR^2$, so
 $$ R(x) = \frac{1 - x - \sqrt{1 - 6x + x^2}}{2x} , $$ {#eq:smb-schroeder}
 with the values $1, 2, 6, 22, 90, 394, 1806$.
@@ -59,9 +59,6 @@ $$ S = x + \frac{S^2}{1 - S} , \qquad \text{that is,} \qquad 2S^2 - (1 + x) S + 
 This equation has exactly one solution with the constant term 0, as above. Put $S = x(1 + R)/2$. Then
 $$ 2S^2 - (1 + x) S + x = \frac{x}{2} \bigl( x(1 + R)^2 - (1 + x)(1 + R) + 2 \bigr) = \frac{x}{2} \bigl( xR^2 + xR + 1 - R \bigr) = 0 $$
 by part 1. So $S = x(1 + R)/2$. The coefficient of $x^{n+1}$ gives $s_n = r_n/2$ for $n \ge 1$.
-:::
-
-::: lean prop:smb-schroeder
 :::
 
 The trees of part 2 are the bracketings of a word of $n + 1$ letters, where a bracket may hold any number of terms from two on. For three letters they are $abc$, $(ab)c$ and $a(bc)$, so $s_2 = 3$. E. Schröder counted them in 1870, and the numbers $s_n$ are the [little Schröder numbers]{.idx} $1, 1, 3, 11, 45, 197, 903, 4279, 20793, 103049$. The last one, for ten letters, is in a text of Plutarch, as the notes tell.

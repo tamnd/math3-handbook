@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/10-proximal-methods/exercises.md
-source_hash: "f6b2cefb"
+source_hash: "04acdc9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ theorem prox_projIcc_nonexpansive (a b : ℝ) (h : a ≤ b) (x y : ℝ) :
     |(Set.projIcc a b h x : ℝ) - Set.projIcc a b h y| ≤ |x - y| := by
   sorry
 ```
+:::
+
+::: lean exr:prox-lean-projicc
 :::

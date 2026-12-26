@@ -55,8 +55,9 @@ ERR = {n: errors(n) for n in NS}
 assert ERR[32][0] < 1e-11 and 3.5 < ERR[32][1] / ERR[64][1] < 4.3, ERR
 
 ALT = ("(a) Two waves over the angle from 0 to 2 pi, one between -1 and 0 and one between -1/2 and 1/2. (b) A "
-       "logarithmic vertical axis. A dashed line falls slowly from about 1 to 1/100. A solid line falls faster and "
-       "faster from about 0.2 at N = 8 to below 10^-11 at N = 32, and stays at the level of the rounding errors.")
+       "logarithmic vertical axis. A dashed line falls slowly from about 0.6 to about 0.02. A solid line falls "
+       "faster and faster from about 0.2 at N = 8 to below 10^-11 at N = 32, and on to below 10^-15 at N = 64, the "
+       "level of the rounding errors.")
 
 
 @figure("n11-ecz-symbol", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

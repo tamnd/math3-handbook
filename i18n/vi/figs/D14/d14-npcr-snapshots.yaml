@@ -1,0 +1,10 @@
+# The labels of figs/D14/d14-npcr-snapshots.py in Vietnamese.
+'head': 'đầu đọc'
+'state': 'trạng thái'
+'input': 'đầu vào'
+'work': 'làm việc'
+'choice': 'lựa chọn'
+'guess': 'đoán'
+'blank': 'trống'
+alt:
+  d14-npcr-snapshots: "Ở trên là đồ thị của vị trí đầu đọc qua các bước từ 1 đến 8: 1, 2, 3, 4, 3, 2, 1, 0. Ở dưới là tám hộp xếp thành một hàng, mỗi hộp nằm dưới một bước, với bốn dòng: trạng thái, đầu vào, làm việc và lựa chọn. Trạng thái: bốn lần đoán, rồi 3 với các số nhớ 0, 0, 1 và 0. Đầu vào: 1, 1, 0, trống, 0, 1, 1, trống. Làm việc: bốn lần trống, 0, 1, 0, trống. Lựa chọn: 0, 1, 0, 0, 0, 0, 0, 0. Ba mũi tên cong bên dưới các hộp đi từ hộp 5 tới hộp 3, từ hộp 6 tới hộp 2 và từ hộp 7 tới hộp 1."

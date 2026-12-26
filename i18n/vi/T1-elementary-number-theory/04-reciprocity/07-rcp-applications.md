@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng
 source: content/T1-elementary-number-theory/04-reciprocity/07-rcp-applications.md
-source_hash: "dfcbf27b"
+source_hash: "90bac125"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhiều câu hỏi về số nguyên tố hỏi số nguyên tố nào chia hế
 
 ## Ước nguyên tố của các đa thức bậc hai
 
-::: proposition prop:rcp-primes-n2-plus-1 (Ước nguyên tố của n² + 1, n² − 2 và n² + n + 1)
+::: proposition prop:rcp-primes-n2-plus-1 (Ước nguyên tố của n² + 1, n² − 2 và n² + n + 1) {lean="none: thư viện này chỉ có phần về n² + 1, chưa có hai phần còn lại"}
 Cho $p$ là một số nguyên tố lẻ.
 
 1. $p$ chia hết $n^2 + 1$ với một số nguyên $n$ nào đó khi và chỉ khi $p \equiv 1 \pmod 4$.

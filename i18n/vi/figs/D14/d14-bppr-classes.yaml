@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bppr-classes.py in Vietnamese.
+alt:
+  d14-bppr-classes: "Mười khung được nối bằng các đường thẳng. Dưới cùng là P, phía trên là ZPP. Khung ZPP được nối với RP và coRP, và cả hai khung này được nối với BPP. Khung RP còn được nối với NP, và coRP được nối với coNP. Mỗi khung trong ba khung NP, BPP và coNP được nối với hai khung phía trên, là giao của Sigma 2 và Pi 2 ở bên trái và PP ở bên phải. Cả hai khung này được nối với PSPACE ở trên cùng. Các khung ZPP, RP, coRP, BPP và PP được tô màu."

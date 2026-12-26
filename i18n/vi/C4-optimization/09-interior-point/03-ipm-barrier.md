@@ -1,7 +1,7 @@
 ---
 title: "Hàm chắn và đường trung tâm"
 source: content/C4-optimization/09-interior-point/03-ipm-barrier.md
-source_hash: "62e2757d"
+source_hash: "a6d67711"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ với $f$ và $g_i$ lồi và khả vi hai lần. Giả sử điều kiện Slat
 **Hàm chắn lôgarit** của các ràng buộc của @eq:ipm-problem là
 $$ \varphi(x) = - \sum_{i=1}^m \log \big( -g_i(x) \big) \quad \text{for } x \in D^\circ , $$
 và $\varphi(x) = +\infty$ với các $x$ khác. Với một đa diện $Ax \le b$, trong đó $a_i^{\mathsf T}$ là các hàng của $A$, nó là $\varphi(x) = -\sum_i \log (b_i - a_i^{\mathsf T} x)$.
+:::
+
+::: lean def:ipm-log-barrier
 :::
 
 Số $s_i = b_i - a_i^{\mathsf T} x$ là biến bù của ràng buộc $i$. Khi $x$ dịch chuyển tới một điểm của biên, một biến bù nào đó tiến tới $0$, và $\varphi(x) \to +\infty$.
@@ -36,6 +39,9 @@ Phương pháp hàm chắn thay @eq:ipm-problem bằng bài toán cực tiểu h
 
 ::: definition def:ipm-central-path (Đường trung tâm)
 Với $t > 0$, cho $x^*(t)$ là điểm cực tiểu của $t f + \varphi$, khi nó tồn tại và duy nhất. Đường cong $t \mapsto x^*(t)$ là **đường trung tâm** của @eq:ipm-problem. Điểm cực tiểu của $\varphi$, khi nó tồn tại, là tâm giải tích của $D^\circ$.
+:::
+
+::: lean def:ipm-central-path
 :::
 
 Với bài toán "cực tiểu hóa $x$ trên $[0, 1]$", điều kiện $t - 1/x + 1/(1 - x) = 0$ là phương trình $t x^2 - (t + 2) x + 1 = 0$, có nghiệm trong $(0, 1)$ là
@@ -68,6 +74,9 @@ Mỗi điểm của đường trung tâm đi kèm một điểm của bài toán
 Cho $f$ và $g_i$ lồi và khả vi, và cho $x^*(t)$ cực tiểu hóa $t f + \varphi$. Đặt $\lambda_i^*(t) = -1/\big(t \, g_i(x^*(t))\big)$. Khi đó $\lambda^*(t) > 0$, giá trị của hàm đối ngẫu @eq:ldual-dual-function tại điểm đó là
 $$ q(\lambda^*(t)) = f(x^*(t)) - \frac{m}{t} , $$
 và $f(x^*(t)) - p^* \le m/t$.
+:::
+
+::: lean thm:ipm-central-path-gap
 :::
 
 Kế hoạch chứng minh có ba bước, và @exr:ipm-central-path-gap-proof yêu cầu các chi tiết, với các ràng buộc đẳng thức được thêm vào.

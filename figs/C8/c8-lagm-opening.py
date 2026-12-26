@@ -30,9 +30,9 @@ def visible(p, eye):
     return True
 
 
-ALT = ("A shaded torus seen from above and from the side. A smooth curve starts at a dot, with a sharp turn, and winds "
-       "over the surface with several loops. Its parts behind the torus are dashed. Two arrows show the directions of the angles: theta one runs along the "
-       "ring around the axis, and theta two runs around the tube.")
+ALT = ("A shaded torus seen from above and from the side. A curve starts at a dot, winds over the surface with "
+       "several loops and ends in a small hook. Its parts behind the torus are dashed. Two arrows show the "
+       "directions of the angles: theta one runs along the ring around the axis, and theta two runs around the tube.")
 
 
 @figure("c8-lagm-opening", size=(4.4, 2.9), view=(-60, 42), alt=ALT)

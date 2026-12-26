@@ -1,0 +1,13 @@
+# The labels of figs/F14/f14-mnct-examples.py in Vietnamese.
+'representations': 'biểu diễn'
+'graded spaces': 'không gian phân bậc'
+'matrices': 'ma trận'
+'$K$-spaces': '$K$-không gian'
+'sets': 'tập hợp'
+'relations': 'quan hệ'
+'$(R, R)$-bimodules': '$(R, R)$-song môđun'
+'functors on $R$-modules': 'hàm tử trên $R$-môđun'
+'$\text{free}$': '$\text{tự do}$'
+'$\text{graph}$': '$\text{đồ thị}$'
+alt:
+  f14-mnct-examples: "Một bản đồ của tám phạm trù monoidal. Các mũi tên liền nét đi từ các biểu diễn, từ các không gian phân bậc và từ các ma trận tới các K-không gian, từ các tập hợp tới các K-không gian với tên tự do, từ các tập hợp tới các quan hệ với tên đồ thị, và từ các song môđun tới các hàm tử trên môđun. Một mũi tên đứt nét có tên U đi từ các K-không gian trở lại các tập hợp."

@@ -59,9 +59,9 @@ for j in range(12):
             BEST = (s[0], (x, y, HALF), s[2])
 SHARE, W, MAIN = BEST
 assert SHARE > 0.6
-ALT = ("Two panels. (a) A square with 60 segments of many lengths and directions. They cross each other everywhere, and a small "
-       "square is marked. (b) The small square enlarged. One long segment goes through it, and three short pieces lie "
-       "near it.")
+ALT = ("Two panels. (a) A square with 60 segments of many lengths and directions. Some of them cross each other, and "
+       "a small square is marked. (b) The small square enlarged. One long segment goes through it, and three short "
+       "pieces lie near it.")
 
 
 @figure("n20-rcfb-dense", size=(FULL * 0.9, 2.45), panels=2, share=False, alt=ALT)

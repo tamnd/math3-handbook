@@ -1,0 +1,22 @@
+code: N23
+title: Special Functions, Asymptotics and Approximation
+slug: special-functions-asymptotics-approximation
+level: graduate
+year: 5
+budget: 583
+prerequisites: [N4, N8]
+lean_lib: N23
+chapters:
+  - 01-gamma-and-beta
+  - 02-euler-maclaurin
+  - 03-summability
+  - 04-tauberian-theorems
+  - 05-asymptotic-expansions
+  - 06-steepest-descent
+  - 07-hypergeometric-functions
+  - 08-orthogonal-polynomials
+  - 09-bessel-functions
+  - 10-laplace-transform
+  - 11-mellin-and-hankel
+  - 12-best-approximation
+  - 13-jackson-and-bernstein

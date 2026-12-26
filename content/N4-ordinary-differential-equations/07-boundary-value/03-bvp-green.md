@@ -77,7 +77,7 @@ If $y$ and $z$ both meet the separated condition at $a$, the vectors $(y(a), y'(
 $$ \int_a^b (L y) \, z \, dt = \int_a^b y \, (L z) \, dt $$ {#eq:bvp-green-identity}
 for all $y$, $z$ that meet @eq:bvp-homogeneous-conditions. With the inner product $\langle y, z \rangle = \int_a^b y z \, dt$ this says that $L$ is symmetric on this space of functions, as a [[symmetric-matrix]] or a [[self-adjoint-operator]] is.
 
-::: proposition prop:bvp-green-symmetric (The Green's function is symmetric)
+::: proposition prop:bvp-green-symmetric (The Green's function is symmetric) {lean="none: this library has only the symmetry of the formula, not that the Green's function has this form"}
 Let $L$ be in self-adjoint form @eq:bvp-self-adjoint, with separated conditions @eq:bvp-homogeneous-conditions, and assume that the homogeneous problem has only the solution $y = 0$. With $u$ and $v$ as above, $C = P (u v' - u' v)$ is a nonzero constant, and the solution of $L y = g$ with @eq:bvp-homogeneous-conditions is @eq:bvp-green-integral with
 $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 In particular $G(t, s) = G(s, t)$.
@@ -87,9 +87,6 @@ In particular $G(t, s) = G(s, t)$.
 By @eq:bvp-lagrange with $y = u$ and $z = v$, the function $P (u' v - u v')$ has the derivative $(L u) v - u (L v) = 0$, so $C$ is constant, and $C \ne 0$ since $P \ne 0$ and $W \ne 0$. Divided by $P$, the equation $L y = g$ is $y'' + \frac{P'}{P} y' + \frac{Q}{P} y = \frac{g}{P}$, which has the same $u$, $v$ and $W$. By @thm:bvp-green its solution is
 $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(s)} \, ds , $$
 and $W(s) P(s) = C$.
-:::
-
-::: lean prop:bvp-green-symmetric
 :::
 
 The map $g \mapsto y$ is the integral operator $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ with a continuous kernel. By @thm:asc-integral-operator it is a compact operator on $C[a, b]$, and by the proposition it is symmetric: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. A problem $L y + \lambda y = g$ becomes the [[integral-equation]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ of the kind in @def:cmap-integral-equation.

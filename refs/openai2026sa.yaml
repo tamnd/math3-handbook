@@ -1,0 +1,11 @@
+key: openai2026sa
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Almost-everywhere regularity of stationary integral varifolds
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/Almost-everywhere-regularity-of-stationary-integral-varifolds-September-23-2026
+open: true
+note: Claims that the singular set of a stationary integral varifold of dimension m has the m-dimensional measure zero. Not refereed.

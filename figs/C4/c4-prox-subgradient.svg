@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.81pt" height="169.85pt" viewBox="0 0 369.81 169.85">
 <!-- figure c4-prox-subgradient from figs/C4/c4-prox-subgradient.py, function subgradient; no label -->
-<metadata id="m3-figure">{"name": "c4-prox-subgradient", "source": "figs/C4/c4-prox-subgradient.py", "function": "subgradient", "labels": [], "sha256": "7bb83664ca34daaab12910d04790812e034c90cb2eaa91a54c46ec7e947ab909", "alt": "Two panels. (a) The nested diamonds |x| + 2|y| = 1, 2, 3 and 4 around the origin and a path of 24 iterates from (2, 1). The path jumps to (1, -1), then zigzags across the x axis, back and forth between points above and below the axis, and creeps toward the origin. (b) Against k from 1 to 1000 on logarithmic axes: the values f(x_k) jump up and down between two bands, the best value so far falls from 4 to about 10^-5, and the dashed bound of order 1/sqrt(k) stays above both."}</metadata>
+<metadata id="m3-figure">{"name": "c4-prox-subgradient", "source": "figs/C4/c4-prox-subgradient.py", "function": "subgradient", "labels": [], "sha256": "004f856e8969949e919656acd1f51c2d9520e6882de8711162f345fe28ef13ca", "alt": "Two panels. (a) The nested diamonds |x| + 2|y| = 1, 2, 3 and 4 around the origin and a path of 24 iterates from (2, 1). The path jumps to (1, -1), then zigzags across the x axis, back and forth between points above and below the axis, and creeps toward the origin. (b) Against k from 1 to 1000 on logarithmic axes: the values f(x_k) jump up and down between two bands, the best value so far falls from 3 to about 2 10^-5, and the dashed bound of order 1/sqrt(k) stays above both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

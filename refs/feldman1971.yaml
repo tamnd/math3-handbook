@@ -1,0 +1,12 @@
+key: feldman1971
+type: article
+authors: ["N. I. Fel'dman"]
+title: "An effective refinement of the exponent in Liouville's theorem"
+journal: Mathematics of the USSR-Izvestiya
+volume: 5
+number: 5
+year: 1971
+pages: 985-1002
+doi: 10.1070/IM1971v005n05ABEH001130
+open: false
+note: Gives a computable exponent below the degree for the approximation of an algebraic number of degree at least 3.

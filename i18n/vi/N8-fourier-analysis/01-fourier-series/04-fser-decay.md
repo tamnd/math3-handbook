@@ -1,7 +1,7 @@
 ---
 title: "Độ trơn và sự giảm dần"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "dcd9130e"
+source_hash: "795b5f5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mỗi đạo hàm của $f$ đem lại thêm một lũy thừa của $n$ trong t
 
 Ta gọi một hàm liên tục $f$ trên $\mathbb{T}$ là $C^1$ từng khúc khi có các điểm $-\pi = t_0 < t_1 < \dots < t_m = \pi$ sao cho trên mỗi $[t_{j-1}, t_j]$, hàm $f$ trùng với một hàm $C^1$. Khi đó $f'$ tồn tại trừ tại các điểm $t_j$, và nó bị chặn và khả tích.
 
-::: proposition prop:fser-derivative (Các hệ số của một đạo hàm)
+::: proposition prop:fser-derivative (Các hệ số của một đạo hàm) {lean="none: thư viện này chỉ có kết quả cho hàm có đạo hàm tại mọi điểm, chưa có cho hàm trơn từng khúc"}
 Cho $f$ liên tục trên $\mathbb{T}$ và $C^1$ từng khúc. Khi đó $\widehat{f'}(n) = i n \hat f(n)$ với mọi $n \in \mathbb{Z}$.
 :::
 
@@ -20,9 +20,6 @@ Cho $f$ liên tục trên $\mathbb{T}$ và $C^1$ từng khúc. Khi đó $\wideha
 Trên mỗi khúc, lấy tích phân từng phần (@thm:integration-by-parts):
 $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) e^{-i n \theta} \Big]_{t_{j-1}}^{t_j} + i n \int_{t_{j-1}}^{t_j} f(\theta) e^{-i n \theta} \, d\theta . $$
 Cộng theo $j$. Vì $f$ liên tục, các số hạng biên triệt tiêu dần, chỉ còn $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$. Số này bằng $0$, vì $e^{-i n \pi} = e^{i n \pi}$ và $f(\pi) = f(-\pi)$. Chia cho $2\pi$.
-:::
-
-::: lean prop:fser-derivative
 :::
 
 ::: pitfall

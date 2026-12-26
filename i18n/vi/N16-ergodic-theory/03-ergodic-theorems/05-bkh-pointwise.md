@@ -1,7 +1,7 @@
 ---
 title: "Định lý ergodic từng điểm"
 source: content/N16-ergodic-theory/03-ergodic-theorems/05-bkh-pointwise.md
-source_hash: "1dd580d1"
+source_hash: "5e911c31"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Với $K$ cố định, hàm cuối cùng dần tới $0$ hầu khắp nơi theo
 Các trung bình $A_N f$ của $f = 1_{[0, 1/2)}$ dọc theo hai mươi quỹ đạo của ánh xạ nhân đôi, với $N$ trên thang lôgarit. Tất cả đều tiến gần tới $\frac12$, mỗi quỹ đạo vào những thời điểm riêng của nó.
 :::
 
-Hệ này là ergodic, và mọi quỹ đạo có chung một giới hạn. Ví dụ sau có hai giới hạn.
+Hệ này là ergodic, và hầu mọi quỹ đạo có chung một giới hạn. Ví dụ sau có hai giới hạn.
 
 ::: example ex:bkh-two-parts (Hai phần ergodic)
 Cho $T$ đưa mỗi nửa của $[0, 1)$ vào chính nó bằng phép nhân đôi: $Tx = 2x \bmod \frac12$ trên $[0, \frac12)$ và $Tx = \frac12 + \big( 2(x - \frac12) \bmod \frac12 \big)$ trên $[\frac12, 1)$. Mỗi nửa mang một bản sao của ánh xạ nhân đôi, thu nhỏ theo tỉ lệ $\frac12$. Vậy $T$ bảo toàn $m$, và một tập bất biến gặp mỗi nửa theo một tập không hoặc theo hầu hết nửa ấy. Sai khác các tập không, $\mathcal{I}$ gồm $\emptyset$, hai nửa và $[0, 1)$. Kỳ vọng có điều kiện là trung bình trên nửa chứa $x$. Với $f(x) = x^2$ điều này cho

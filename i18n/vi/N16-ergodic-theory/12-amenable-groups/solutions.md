@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/12-amenable-groups/solutions.md
-source_hash: "f1738a54"
+source_hash: "fcecb7de"
 translator: agent
 reviewed_by: ""
 ---
@@ -166,7 +166,7 @@ Theo cận yếu, vế phải lớn hơn $2\lambda$ trên một tập có độ 
 ::: solution exr:flr-intermediate
 *1.* Ta dùng quy nạp theo độ dài của các từ. Với từ rỗng thì không có gì phải chứng minh. Ta có $b^2(0w) = 0a^2(w)$ và $b^2(1w) = 1c^2(w)$, và tương tự với $c$ và $d$. Vậy cả bốn bình phương là ánh xạ đồng nhất. Tiếp theo, $bc(0w) = 0a^2(w) = 0w = d(0w)$ và $bc(1w) = 1cd(w) = 1b(w) = d(1w)$ theo giả thiết quy nạp cho các từ ngắn hơn. Ta cũng có $cd(0w) = 0a(w) = b(0w)$, $cd(1w) = 1db(w) = 1c(w) = b(1w)$, và $db(0w) = 0a(w) = c(0w)$, $db(1w) = 1bc(w) = 1d(w) = c(1w)$. Các nghịch đảo cho $cb = d$, $dc = b$, $bd = c$.
 
-Một phần tử thuộc $H$ nếu các từ của nó có số chẵn chữ cái $a$. Vậy $H$ được sinh bởi $b, c, d$ và $aba, aca, ada$. Ta tìm được
+Một phần tử thuộc $H$ khi và chỉ khi các từ của nó có số chẵn chữ cái $a$. Vậy $H$ được sinh bởi $b, c, d$ và $aba, aca, ada$. Ta tìm được
 $$ b \mapsto (a, c) , \quad c \mapsto (a, d) , \quad d \mapsto (1, b) , \quad aba \mapsto (c, a) , \quad aca \mapsto (d, a) , \quad ada \mapsto (b, 1) . $$
 Vậy $g_0$ và $g_1$ thuộc $G$. Ánh xạ này là một đồng cấu, vì $gh(0w) = 0g_0(h_0(w))$. Nó là đơn ánh, vì $g_0$ và $g_1$ xác định $g$.
 

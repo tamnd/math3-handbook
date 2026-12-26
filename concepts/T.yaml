@@ -3801,3 +3801,208 @@
     vi: phép rút gọn Baker-Davenport
   home: T8/06-linear-forms-in-logarithms/07-dbak-reduction
   prerequisites: [linear-form-in-logarithms, continued-fraction]
+# T8 Diophantine Approximation, Chapter 7
+- id: auxiliary-polynomial
+  term:
+    en: auxiliary polynomial
+    vi: đa thức phụ trợ
+  home: T8/07-siegels-lemma/01-dsie-opening
+  prerequisites: [auxiliary-function, siegel-lemma]
+- id: bombieri-vaaler-theorem
+  term:
+    en: Bombieri-Vaaler theorem
+    vi: định lý Bombieri-Vaaler
+  home: T8/07-siegels-lemma/02-dsie-siegel
+  prerequisites: [siegel-lemma, successive-minima, minkowski-second-theorem]
+- id: index-of-polynomial
+  term:
+    en: index of a polynomial
+    vi: chỉ số của một đa thức
+  home: T8/07-siegels-lemma/03-dsie-index
+  prerequisites: []
+- id: thue-theorem-approximation
+  term:
+    en: Thue's theorem on approximation
+    vi: định lý Thue về xấp xỉ
+  home: T8/07-siegels-lemma/06-dsie-thue
+  prerequisites: [liouville-inequality, irrationality-exponent, auxiliary-polynomial, siegel-lemma]
+- id: gap-principle
+  term:
+    en: gap principle
+    vi: nguyên lý khoảng trống
+  home: T8/07-siegels-lemma/07-dsie-ineffective
+  prerequisites: [irrationality-exponent]
+- id: effective-bound
+  term:
+    en: effective bound
+    vi: cận hữu hiệu
+  home: T8/07-siegels-lemma/07-dsie-ineffective
+  prerequisites: [thue-theorem-approximation]
+- id: dyson-theorem
+  term:
+    en: Dyson's theorem
+    vi: định lý Dyson
+  home: T8/07-siegels-lemma/08-dsie-more
+  prerequisites: [thue-theorem-approximation, index-of-polynomial]
+- id: roth-approximation-theorem
+  term:
+    en: Roth's theorem on approximation
+    vi: định lý Roth về xấp xỉ
+  home: T8/08-roth/01-drot-opening
+  prerequisites: [irrationality-exponent, siegel-lemma]
+- id: roth-lemma
+  term:
+    en: Roth's lemma
+    vi: bổ đề Roth
+  home: T8/08-roth/06-drot-lemma
+  prerequisites: [generalized-wronskian]
+- id: generalized-wronskian
+  term:
+    en: generalized Wronskian
+    vi: định thức Wronski suy rộng
+  home: T8/08-roth/06-drot-lemma
+  prerequisites: [wronskian]
+- id: ridout-theorem
+  term:
+    en: Ridout's theorem
+    vi: định lý Ridout
+  home: T8/08-roth/08-drot-places
+  prerequisites: [roth-approximation-theorem]
+- id: schmidt-subspace-theorem
+  term:
+    en: Schmidt's subspace theorem
+    vi: định lý không gian con Schmidt
+  home: T8/09-subspace-theorem/01-dsub-opening
+  prerequisites: [roth-approximation-theorem, successive-minima]
+- id: parametric-subspace-theorem
+  term:
+    en: parametric subspace theorem
+    vi: định lý không gian con dạng tham số
+  home: T8/09-subspace-theorem/03-dsub-parametric
+  prerequisites: [schmidt-subspace-theorem, minkowski-second-theorem]
+- id: p-adic-subspace-theorem
+  term:
+    en: p-adic subspace theorem
+    vi: định lý không gian con p-adic
+  home: T8/09-subspace-theorem/08-dsub-general
+  prerequisites: [schmidt-subspace-theorem, place-of-number-field, s-integers]
+- id: norm-form-equation
+  term:
+    en: norm form equation
+    vi: phương trình dạng norm
+  home: T8/09-subspace-theorem/09-dsub-uses
+  prerequisites: [schmidt-subspace-theorem, field-norm]
+- id: subword-complexity-algebraic
+  term:
+    en: theorem of Adamczewski and Bugeaud
+    vi: định lý Adamczewski-Bugeaud
+  home: T8/09-subspace-theorem/09-dsub-uses
+  prerequisites: [p-adic-subspace-theorem, algebraic-number]
+- id: thue-equation
+  term:
+    en: Thue equation
+    vi: phương trình Thue
+  home: T8/10-thue-s-unit-equations/01-dsun-opening
+  prerequisites: [thue-theorem-approximation]
+- id: hypergeometric-method
+  term:
+    en: hypergeometric method
+    vi: phương pháp siêu bội
+  home: T8/10-thue-s-unit-equations/04-dsun-hypergeometric
+  prerequisites: [pade-approximant, thue-equation]
+- id: thue-mahler-equation
+  term:
+    en: Thue-Mahler equation
+    vi: phương trình Thue-Mahler
+  home: T8/10-thue-s-unit-equations/06-dsun-counting
+  prerequisites: [thue-equation]
+- id: nondegenerate-solution
+  term:
+    en: nondegenerate solution
+    vi: nghiệm không suy biến
+  home: T8/10-thue-s-unit-equations/07-dsun-more
+  prerequisites: [s-unit-equation]
+- id: abc-conjecture
+  term:
+    en: abc conjecture
+    vi: giả thuyết abc
+  home: T8/10-thue-s-unit-equations/08-dsun-abc
+  prerequisites: [prime-factorization]
+- id: mason-stothers-theorem
+  term:
+    en: Mason-Stothers theorem
+    vi: định lý Mason-Stothers
+  home: T8/10-thue-s-unit-equations/08-dsun-abc
+  prerequisites: [polynomial-ring, wronskian]
+- id: siegel-integral-points-theorem
+  term:
+    en: Siegel's theorem on integral points
+    vi: định lý Siegel về điểm nguyên
+  home: T8/10-thue-s-unit-equations/09-dsun-integral-points
+  prerequisites: [thue-equation]
+- id: gallagher-zero-one-law
+  term:
+    en: Gallagher's zero-one law
+    vi: luật 0-1 Gallagher
+  home: T8/11-metric-approximation/02-dmet-zero-one
+  prerequisites: [density-point, euler-phi]
+- id: duffin-schaeffer-theorem
+  term:
+    en: Duffin-Schaeffer theorem
+    vi: định lý Duffin-Schaeffer
+  home: T8/11-metric-approximation/03-dmet-duffin-schaeffer
+  prerequisites: [gallagher-zero-one-law]
+- id: duffin-schaeffer-conjecture
+  term:
+    en: Duffin-Schaeffer conjecture
+    vi: giả thuyết Duffin-Schaeffer
+  home: T8/11-metric-approximation/04-dmet-koukoulopoulos-maynard
+  prerequisites: [duffin-schaeffer-theorem]
+- id: koukoulopoulos-maynard-theorem
+  term:
+    en: Koukoulopoulos-Maynard theorem
+    vi: định lý Koukoulopoulos-Maynard
+  home: T8/11-metric-approximation/04-dmet-koukoulopoulos-maynard
+  prerequisites: [duffin-schaeffer-conjecture]
+- id: very-well-approximable
+  term:
+    en: very well approximable
+    vi: xấp xỉ rất tốt
+  home: T8/11-metric-approximation/05-dmet-jarnik
+  prerequisites: [irrationality-exponent]
+- id: jarnik-besicovitch-theorem
+  term:
+    en: Jarník-Besicovitch theorem
+    vi: định lý Jarník-Besicovitch
+  home: T8/11-metric-approximation/05-dmet-jarnik
+  prerequisites: [very-well-approximable, hausdorff-dimension]
+- id: mass-transference-principle
+  term:
+    en: mass transference principle
+    vi: nguyên lý chuyển khối lượng
+  home: T8/11-metric-approximation/05-dmet-jarnik
+  prerequisites: [hausdorff-dimension]
+- id: schmidt-game
+  term:
+    en: Schmidt's game
+    vi: trò chơi Schmidt
+  home: T8/11-metric-approximation/06-dmet-schmidt-game
+  prerequisites: [badly-approximable-vector]
+- id: winning-set
+  term:
+    en: winning set
+    vi: tập thắng
+  home: T8/11-metric-approximation/06-dmet-schmidt-game
+  prerequisites: [schmidt-game]
+- id: khinchin-groshev-theorem
+  term:
+    en: Khinchin-Groshev theorem
+    vi: định lý Khinchin-Groshev
+  home: T8/11-metric-approximation/07-dmet-groshev
+  prerequisites: [duffin-schaeffer-theorem]
+- id: littlewood-conjecture
+  term:
+    en: Littlewood's conjecture
+    vi: giả thuyết Littlewood
+  home: T8/11-metric-approximation/08-dmet-littlewood
+  prerequisites: [badly-approximable-vector]

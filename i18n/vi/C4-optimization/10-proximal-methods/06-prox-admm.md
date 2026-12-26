@@ -1,7 +1,7 @@
 ---
 title: "ADMM"
 source: content/C4-optimization/10-proximal-methods/06-prox-admm.md
-source_hash: "0355377e"
+source_hash: "a2b7aef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Phương pháp nhân tử của Chương 9 cực tiểu hóa $\mathcal{L}_\rho$ 
 $$ \begin{aligned} x_{k+1} &= \operatorname*{argmin}_x \mathcal{L}_\rho(x, z_k, y_k) , \\ z_{k+1} &= \operatorname*{argmin}_z \mathcal{L}_\rho(x_{k+1}, z, y_k) , \\ y_{k+1} &= y_k + \rho (A x_{k+1} + B z_{k+1} - c) . \end{aligned} $$ {#eq:prox-admm}
 :::
 
+::: lean def:prox-admm
+:::
+
 ADMM có từ giữa những năm 1970 [@glowinski1975; @gabay1976]. Cập nhật của $y$ là cập nhật của phương pháp nhân tử. Số hạng tuyến tính và số hạng bậc hai của @eq:prox-augmented gộp lại thành một bình phương.
 
 ::: proposition prop:prox-scaled-admm (Dạng co giãn)
@@ -30,6 +33,9 @@ $$ \begin{aligned} x_{k+1} &= \operatorname*{argmin}_x \Big( f(x) + \frac{\rho}{
 
 ::: proof
 Với mọi vectơ $r$, $\langle y, r \rangle + \frac{\rho}{2} \lVert r \rVert^2 = \frac{\rho}{2} \lVert r + u \rVert^2 - \frac{\rho}{2} \lVert u \rVert^2$ với $u = y/\rho$. Lấy $r = Ax + Bz - c$. Số hạng cuối không phụ thuộc vào $x$ hay $z$, nên hai phép cực tiểu hóa không thay đổi. Chia cập nhật của $y$ cho $\rho$.
+:::
+
+::: lean prop:prox-scaled-admm
 :::
 
 Vectơ $u_k$ là tổng tích lũy của các phần dư: $u_k = u_0 + \sum_{j=1}^k r_j$ với $r_j = Ax_j + Bz_j - c$. Khi $A = I$, $B = -I$ và $c = 0$, hai phép cực tiểu hóa là các bước gần kề: $x_{k+1} = \operatorname{prox}_{f/\rho}(z_k - u_k)$ và $z_{k+1} = \operatorname{prox}_{g/\rho}(x_{k+1} + u_k)$. Vậy ADMM cần các toán tử gần kề của $f$ và $g$, và không cần gradient nào.

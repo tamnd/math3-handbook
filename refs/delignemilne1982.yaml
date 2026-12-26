@@ -1,0 +1,14 @@
+key: delignemilne1982
+type: incollection
+authors: [Pierre Deligne, James S. Milne]
+title: Tannakian Categories
+booktitle: Hodge Cycles, Motives, and Shimura Varieties
+publisher: Springer
+series: Lecture Notes in Mathematics 900
+year: 1982
+pages: 101-228
+doi: 10.1007/978-3-540-38955-2_4
+isbn: 978-3-540-11174-0
+url: https://www.jmilne.org/math/xnotes/tc2018.pdf
+open: true
+note: Theorem 2.11 recovers an affine group scheme over a field from its category of finite-dimensional representations with the tensor product and the forgetful functor. The second author has a corrected version of 2018 on his page.

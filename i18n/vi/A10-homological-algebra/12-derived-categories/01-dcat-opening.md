@@ -1,7 +1,7 @@
 ---
 title: "Một phức, nhiều giải thức"
 source: content/A10-homological-algebra/12-derived-categories/01-dcat-opening.md
-source_hash: "6e0efe7c"
+source_hash: "7fc65647"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Dù vậy, không câu hỏi nào của đại số đồng điều nên phụ t
 
 Cho $F\colon \mathsf{Ch}(\mathcal{A}) \to \mathcal{D}$ là một hàm tử bất kỳ gửi các tựa đẳng cấu đến các đẳng cấu. Nó không phân biệt được các cấu xạ đồng luân.
 
-::: proposition prop:dcat-homotopy (Đồng luân là bắt buộc)
+::: proposition prop:dcat-homotopy (Đồng luân là bắt buộc) {lean="none: thư viện này chỉ có kết quả cho hàm tử đến phạm trù dẫn xuất, chưa có cho mọi hàm tử gửi tựa đẳng cấu đến đẳng cấu"}
 Nếu $F$ gửi mọi tựa đẳng cấu đến một đẳng cấu, thì $F(f) = F(g)$ với mọi cặp cấu xạ đồng luân $f, g\colon A \to B$.
 :::
 

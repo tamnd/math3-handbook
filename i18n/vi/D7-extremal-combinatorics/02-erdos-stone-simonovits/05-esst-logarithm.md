@@ -1,7 +1,7 @@
 ---
 title: "Các phần có kích thước log n"
 source: content/D7-extremal-combinatorics/02-erdos-stone-simonovits/05-esst-logarithm.md
-source_hash: "06258dc5"
+source_hash: "a5cf945d"
 translator: agent
 reviewed_by: ""
 ---

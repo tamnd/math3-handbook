@@ -39,7 +39,7 @@ Now let $q \to \infty$. The right side tends to $h_\mu(T, \xi) \le h_\mu(T)$.
 :::
 
 ::: figure fig:kse-tiling {fig=n16-kse-tiling width=0.85}
-The times $0, \dots, n - 1$ for $n = 23$ and the blocks of length $q = 5$, for each start $i$. The single points are the times that no block covers. Each time $p \le n - q$ is the start of one block in one of the rows.
+The times $0, \dots, n - 1$ for $n = 23$ and the blocks of length $q = 5$, for each start $i$. The remaining points are the times that no block covers. Each time $p \le n - q$ is the start of one block in one of the rows.
 :::
 
 ::: definition def:kse-maximal-entropy (Measure of maximal entropy)

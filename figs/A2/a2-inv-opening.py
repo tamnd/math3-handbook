@@ -22,9 +22,9 @@ assert np.allclose(np.poly(A), [1, -4, 6, -4])              # (x^2 - 2x + 2)(x -
 O = np.zeros(3)
 VIEW = (-55, 22)
 
-ALT = ("A light horizontal plane through the origin. An arrow u in the plane and its image Au, also in the plane. "
-       "A vertical arrow e3 and its image Ae3, which leans away from the vertical line. A dashed line through "
-       "the eigenvector f = (1, 1, 2), which goes to 2f on the same line.")
+ALT = ("A light horizontal plane through the origin. An arrow u in the plane and its image Au, also in the plane. A "
+       "vertical arrow e3 and its image Ae3, which leans away from the vertical line. An arrow for the eigenvector f "
+       "= (1, 1, 2), and a dashed line that goes on from its tip, labelled the line of f.")
 
 
 @figure("a2-inv-opening", size=(WIDE, 2.6), view=VIEW, alt=ALT)

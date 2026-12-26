@@ -1,7 +1,7 @@
 ---
 title: "Mật độ"
 source: content/N16-ergodic-theory/01-measure-preserving/05-mps-density.md
-source_hash: "68a19d45"
+source_hash: "7ba850c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,8 +43,8 @@ Cách thứ hai giải thích công thức. [[tent-map|Ánh xạ lều]] $x \map
 :::
 
 ::: example ex:mps-gauss (Phép biến đổi Gauss)
-Đặt $Gx = \frac1x - \lfloor \frac1x \rfloor$ trên $(0, 1)$, với $Gx = 0$ được thay bởi một giá trị khác bất kỳ. Nhánh trên $(\frac{1}{n+1}, \frac1n)$ cho nghịch ảnh $x = \frac{1}{n + y}$ của $y$ với $n = 1, 2, \dots$, và $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$. Lấy $\rho(x) = \frac{1}{\ln 2} \cdot \frac{1}{1 + x}$. Khi đó
-$$ \mathcal{L} \rho(y) = \frac{1}{\ln 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\ln 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\ln 2} \cdot \frac{1}{1 + y} . $$
+Đặt $Gx = \frac1x - \lfloor \frac1x \rfloor$ trên $(0, 1)$, với $Gx = 0$ được thay bởi một giá trị khác bất kỳ. Nhánh trên $(\frac{1}{n+1}, \frac1n)$ cho nghịch ảnh $x = \frac{1}{n + y}$ của $y$ với $n = 1, 2, \dots$, và $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$. Lấy $\rho(x) = \frac{1}{\log 2} \cdot \frac{1}{1 + x}$. Khi đó
+$$ \mathcal{L} \rho(y) = \frac{1}{\log 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\log 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\log 2} \cdot \frac{1}{1 + y} . $$
 Vậy $\rho$ bất biến, và $\int_0^1 \rho \, dm = 1$. Chương 6 dùng mật độ này để đếm các chữ số của liên phân số.
 :::
 

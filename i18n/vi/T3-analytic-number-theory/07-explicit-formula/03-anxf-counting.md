@@ -1,7 +1,7 @@
 ---
 title: "Đếm các không điểm"
 source: content/T3-analytic-number-theory/07-explicit-formula/03-anxf-counting.md
-source_hash: "aa70d596"
+source_hash: "2ca756cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ Thừa số $(\frac q\pi)^{(s + a)/2}$ cho $T \log \frac q\pi$. Thừa số gamm
 Ta còn phải chứng minh rằng $\arg L(s, \chi)$ thay đổi một lượng $O(\log qT)$. Trên $\sigma = 2$, ta có $\operatorname{Re} L(s, \chi) > 0$, nên cạnh này đóng góp không quá $\pi$. Với cạnh ở độ cao $T$, ta dùng $g(z) = \frac12 \big( L(z + iT, \chi) + L(z - iT, \bar\chi) \big)$, và hàm này bằng $\operatorname{Re} L(\sigma + iT, \chi)$ với $z = \sigma$ thực. Với $|z - 2| \le \frac74$, ta có $\sigma \ge \frac14$, và @eq:anch-l-tail cho $|g(z)| \le 4q (T + 4)$. Ngoài ra, $g(2) > 0.35$. Phần còn lại của chứng minh của @prop:anxf-s-bound được giữ nguyên. Với cạnh ở độ cao $-T$, ta làm tương tự với $\bar\chi$.
 :::
 
-Với một đặc trưng thực, các không điểm đối xứng, nên có $\frac12 N(T, \chi)$ không điểm với $0 < \gamma_\rho \le T$. Đó là lý do hai định lý khác nhau một thừa số $2$.
+Với một đặc trưng thực, các không điểm đối xứng qua trục thực. Nếu $L(s, \chi)$ không có không điểm thực nào trong dải, thì có $\frac12 N(T, \chi)$ không điểm với $0 < \gamma_\rho \le T$. Một không điểm thực có độ cao $0$, nên $N(T, \chi)$ tính nó còn số này thì không. Định lý cho $L(s, \chi)$ đếm các không điểm ở cả hai phía của trục thực, và đó là lý do hai định lý khác nhau một thừa số $2$.
 
 | $\chi$ | $T$ | $N(T, \chi)$ | $\frac T\pi \log \frac{qT}{2\pi e}$ |
 | --- | --- | --- | --- |

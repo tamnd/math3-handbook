@@ -26,8 +26,8 @@ assert GAP[99] < 1e-2 and all(g > 0 for g in GAP)
 lg = math.log10
 
 ALT = ("A falling curve over the step from 1 to 150, with the gap to the optimal value on a log scale from 10^-6 to "
-       "10^5 up. It starts near 10^4, falls slowly for 20 steps, then falls along a straight line on the log scale, "
-       "and passes 10^-2 before step 100.")
+       "10^5 up. It starts near 10^4, falls almost along a straight line on the log scale, passes 10^-2 before step "
+       "100 and is below 10^-6 at step 150.")
 
 
 @figure("c5-mcp-soft-impute", size=(WIDE, 2.2), aspect="auto", alt=ALT)

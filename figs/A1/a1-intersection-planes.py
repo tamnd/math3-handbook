@@ -24,7 +24,7 @@ EYE = Camera(*VIEW).eye
 assert min(abs(n @ EYE) / np.linalg.norm(n) for n in (N1, N2)) > 0.5
 
 ALT = ("Two planes through the origin in space that cross each other. Where they meet there is a line, drawn in "
-       "colour, with the point (1, 1, -2) marked on it.")
+       "colour, with the point 1/2 (1, 1, -2) marked on it.")
 
 
 @figure("a1-intersection-planes", size=(WIDE, 2.5), view=VIEW, alt=ALT)

@@ -57,8 +57,9 @@ ALT = ("Two panels. Left: three oscillating wave packets on the x axis from 0 to
 
 @figure("n12-essp-weyl-sequence", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def weyl_sequence(a, b):
-    a.axes(0, 75, -0.7, 0.7, xlabel="x", ylabel="", xticks=[4, 16, 64], yticks=[-0.5, 0.5],
-           halo=("x4", "x16", "x64"))
+    a.axes(0, 75, -0.7, 0.7, xlabel="x", ylabel="", xticks=[4, 16, 64], yticks=[-0.5, 0, 0.5],
+           origin=(0, -0.7))
+    a.segment((0, 0), (75, 0), color="muted", width=0.4)
     for n, col in ((1, "series1"), (2, "series2"), (3, "series3")):
         L, c = 2.0 ** n, 4.0 ** n
         xs = np.linspace(c - L, c + L, 600)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.14pt" height="119.6pt" viewBox="0 0 378.14 119.6">
 <!-- figure g4-frb-contact from figs/G4/g4-frb-contact.py, function contact; fig:frb-contact -->
-<metadata id="m3-figure">{"name": "g4-frb-contact", "source": "figs/G4/g4-frb-contact.py", "function": "contact", "labels": ["fig:frb-contact"], "sha256": "99c11516e123ff02410344db7d8f8a52de58dc107da1b378906c784f1b8d7759", "alt": "Two panels in space. On the left, five flat horizontal tiles sit on a line running left to right. On the right, five tiles sit on a line running into the page; each contains the line, and they tilt more and more steeply from one end to the other, like the blades of a twisted ribbon."}</metadata>
+<metadata id="m3-figure">{"name": "g4-frb-contact", "source": "figs/G4/g4-frb-contact.py", "function": "contact", "labels": ["fig:frb-contact"], "sha256": "3178842899db9404176ae6b22d9076cd4d2b6f88b9400cb5cf6b63bf2efd0e94", "alt": "Two panels in space. On the left, five flat horizontal tiles sit on a line running left to right. On the right, five tiles sit on a line running into the page; each contains the line, the middle one is flat, and the others tilt more steeply the farther they are from it, one way on one side and the opposite way on the other, like the blades of a twisted ribbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

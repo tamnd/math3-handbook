@@ -81,14 +81,14 @@ If $D(A)$ is dense, then $\ker A^* = (\operatorname{ran} A)^\perp$.
 A vector $y$ lies in $\ker A^*$ if and only if @eq:sadj-adjoint holds with $z = 0$, that is, $\langle y, A x \rangle = 0$ for all $x \in D(A)$.
 :::
 
-This is @prop:sptr-kernel-range for operators with a domain. Since $(\operatorname{ran} A)^{\perp\perp}$ is the closure of $\operatorname{ran} A$, the range of $A$ is dense if and only if $A^*$ is injective. We use it with $A - z$ in place of $A$, together with the first rule below.
+This is @prop:sptr-kernel-range for operators with a domain. Since $(\operatorname{ran} A)^{\perp\perp}$ is the closure of $\operatorname{ran} A$, the range of $A$ is dense if and only if $A^*$ is injective. We use it with $A - z$ in place of $A$, together with part 3 of @prop:sadj-sum-product.
 
 ::: proposition prop:sadj-sum-product (Sums and products)
 Let $A$ and $B$ be operators in $\mathcal{H}$.
 
 1. If $D(A + B) = D(A) \cap D(B)$ is dense, then $A^* + B^* \subset (A + B)^*$.
 2. If $D(A)$, $D(B)$ and $D(B A)$ are dense, then $A^* B^* \subset (B A)^*$.
-3. If $B$ is bounded with $D(B) = \mathcal{H}$, then $(A + B)^* = A^* + B^*$ and $(B A)^* = A^* B^*$. In particular $(A - z)^* = A^* - \bar z$ for $z \in \mathbb{C}$.
+3. If $D(A)$ is dense and $B$ is bounded with $D(B) = \mathcal{H}$, then $(A + B)^* = A^* + B^*$ and $(B A)^* = A^* B^*$. In particular $(A - z)^* = A^* - \bar z$ for $z \in \mathbb{C}$.
 :::
 
 ::: proof

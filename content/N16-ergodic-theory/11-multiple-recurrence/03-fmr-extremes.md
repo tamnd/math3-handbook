@@ -71,7 +71,7 @@ The measure of $A \cap T^{-n}A \cap T^{-2n}A$ for sets of measure $0.1$. Left: t
 
 ## The plan of the proof
 
-A general system is neither compact nor weakly mixing. In the skew product $F(x, y) = (x + \alpha, y + x)$ of @ex:kpm-skew the functions of $x$ have totally bounded orbits, and the wave $e^{2\pi i y}$ is orthogonal to all its images. But over each fixed $x$ the images of $e^{2\pi i y}$ are multiples of one function. So $F$ is compact relative to its first coordinate. Furstenberg's idea is to build each system in steps that are compact or weakly mixing relative to the step before (@fig:fmr-tower).
+A general system is neither compact nor weakly mixing. In the skew product $F(x, y) = (x + \alpha, y + x)$ of @ex:kpm-skew the functions of $x$ have totally bounded orbits, and the wave $e^{2\pi i y}$ is orthogonal to each of its images under $F^n$ with $n \ne 0$. But over each fixed $x$ the images of $e^{2\pi i y}$ are multiples of one function. So $F$ is compact relative to its first coordinate. Furstenberg's idea is to build each system in steps that are compact or weakly mixing relative to the step before (@fig:fmr-tower).
 
 ::: figure fig:fmr-tower {fig=n16-fmr-tower width=0.8}
 The tower. It begins with the factor of one point. As long as the extension from $\mathcal{Y}$ to $\mathcal{B}$ is not weakly mixing, there is a compact extension $\mathcal{Z}$ of $\mathcal{Y}$. At a limit step we take the σ-algebra that the chain generates.

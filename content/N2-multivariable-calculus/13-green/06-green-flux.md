@@ -41,16 +41,13 @@ $$ \operatorname{div} \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partia
 ::: lean def:divergence-plane
 :::
 
-::: proposition prop:green-flux-form (Green's theorem in flux form)
+::: proposition prop:green-flux-form (Green's theorem in flux form) {lean="none: this library has only the case of a rectangle, not of a general region"}
 Let $D$ and $\mathbf{F} = (P, Q)$ be as in @thm:green-general, and let $\mathbf{n}$ be the unit normal of $\partial D$ that points out of $D$. Then
 $$ \int_{\partial D} \mathbf{F} \cdot \mathbf{n} \, ds = \iint_D \operatorname{div} \mathbf{F} \, dA . $$ {#eq:green-flux}
 :::
 
 ::: proof
 Apply Green's theorem to the field $\mathbf{G} = (-Q, P)$, which is $\mathbf{F}$ turned by a quarter turn counterclockwise. Its scalar curl is $\partial P / \partial x - \partial (-Q) / \partial y = \operatorname{div} \mathbf{F}$, and its line integral is $\int_{\partial D} -Q \, dx + P \, dy$, the flux of $\mathbf{F}$ across $\partial D$.
-:::
-
-::: lean prop:green-flux-form
 :::
 
 In @fig:green-flux-boundary the field $\mathbf{F}(x, y) = (x, y)/2$ crosses the boundary of a disc. Its divergence is $1/2 + 1/2 = 1$, so the flux is the area of the disc.

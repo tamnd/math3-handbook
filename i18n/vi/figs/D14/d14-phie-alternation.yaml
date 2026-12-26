@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-phie-alternation.py in Vietnamese.
+'existential': 'tồn tại'
+'universal': 'với mọi'
+'leaves': 'các lá'
+alt:
+  d14-phie-alternation: "Một cây trò chơi cho từ 1011. Trên cùng là khẳng định 1, 5, 0 trong một hộp. Một cạnh với phép đoán r 1 bằng 1 đi xuống một nút tròn có dấu với mọi. Nút này có hai cạnh đi xuống, tới các khẳng định 1, 3, 1 và 3, 5, 2. Từ mỗi khẳng định này lại có một cạnh với phép đoán r 1 bằng 1 đi tới một nút tròn có dấu với mọi, và nút này có hai cạnh đi tới các lá. Bốn lá là các khẳng định 1, 2, 1 và 2, 3, 0 và 3, 4, 1 và 4, 5, 1. Dưới các lá là những chữ cái mà các lá đọc: x 1 là 1, x 2 là 0, x 3 là 1 và x 4 là 1. Bên trái là tên của năm hàng: tồn tại, với mọi, tồn tại, với mọi, các lá."

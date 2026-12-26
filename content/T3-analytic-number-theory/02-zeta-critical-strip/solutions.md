@@ -109,11 +109,11 @@ $$ \theta_2\big( \tfrac1t \big) = \sqrt t \sum_{n \in \mathbb{Z}} (-1)^n e^{-\pi
 :::
 
 ::: solution exr:anzf-no-zero-six
-By @eq:anzf-b-sum, $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$, and all terms are positive. Let $\rho = \beta + i\gamma_\rho$ be a nontrivial zero with $|\gamma_\rho| \le 6$. There are three cases.
+By @eq:anzf-b-sum, $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$, and all terms are positive. Let $\rho = \beta_\rho + i\gamma_\rho$ be a nontrivial zero with $|\gamma_\rho| \le 6$. There are three cases.
 
-- If $\gamma_\rho = 0$, then $\operatorname{Re} \frac1\rho = \frac1\beta > 1$. This is too large.
-- If $\gamma_\rho \neq 0$ and $\beta = \frac12$, then $\rho$ and $\bar\rho$ are two zeros. They add $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$. This is too large.
-- If $\gamma_\rho \neq 0$ and $\beta \neq \frac12$, then @prop:anzf-zeros gives four different zeros. As in @prop:anzf-no-low-zero they add at least $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$. This is too large.
+- If $\gamma_\rho = 0$, then $\operatorname{Re} \frac1\rho = \frac{1}{\beta_\rho} > 1$. This is too large.
+- If $\gamma_\rho \neq 0$ and $\beta_\rho = \frac12$, then $\rho$ and $\bar\rho$ are two zeros. They add $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$. This is too large.
+- If $\gamma_\rho \neq 0$ and $\beta_\rho \neq \frac12$, then @prop:anzf-zeros gives four different zeros. As in @prop:anzf-no-low-zero they add at least $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$. This is too large.
 
 So there is no such zero.
 :::
@@ -125,7 +125,7 @@ Since $\log 2\pi - \frac12 \log \pi = \log 2 + \frac12 \log \pi = \frac12 \log 4
 :::
 
 ::: solution exr:anzf-divergent
-Suppose that $\sum_\rho \frac{1}{|\rho|} = M < \infty$. Then $b = \sum_\rho \frac1\rho$ converges absolutely, and @eq:anzf-product becomes $\xi(s) = \frac12 e^{(B + b) s} \prod_\rho (1 - \frac s\rho)$. Since $|1 - \frac s\rho| \le 1 + \frac{|s|}{|\rho|} \le e^{|s|/|\rho|}$, the product is at most $e^{M|s|}$. So $\log \xi(\sigma) \le (|B + b| + M) \sigma$ for $\sigma \ge 2$. But $\frac{\log \xi(\sigma)}{\sigma} \to \infty$ by @lem:anzf-xi-order. This contradiction shows that the sum diverges.
+Suppose that $\sum_\rho \frac{1}{|\rho|} = M < \infty$. Then $b = \sum_\rho \frac1\rho$ converges absolutely, and @eq:anzf-product becomes $\xi(s) = \frac12 e^{(B + b) s} \prod_\rho (1 - \frac s\rho)$. Since $|1 - \frac s\rho| \le 1 + \frac{|s|}{|\rho|} \le e^{|s|/|\rho|}$, the product is at most $e^{M|s|}$ in absolute value. So $\log \xi(\sigma) \le (|B + b| + M) \sigma$ for $\sigma \ge 2$. But $\frac{\log \xi(\sigma)}{\sigma} \to \infty$ by @lem:anzf-xi-order. This contradiction shows that the sum diverges.
 :::
 
 ::: solution exr:anzf-unbounded
@@ -156,7 +156,7 @@ The product of the factors $(1 - p^{-2\sigma})^{-4}$ is $\zeta(2\sigma)^4$, and 
 :::
 
 ::: hint exr:anzf-riemann-memoir
-Look for these statements first: the continuation, the functional equation with two proofs, and the function $\xi$ with its power series. Then look for the number of zeros up to height $T$, the sentence about their real parts, and the product over the zeros. Last come the formula for the number of primes with a sum over the zeros and the comparison of $\pi(x)$ with the logarithmic integral. Sort them into three lists: proved in the memoir, stated with a short reason, and called probable. For the proofs outside the memoir compare the functional equation with N5, Section 12.7, the product with @thm:anzf-product, and the count of zeros and the formula for the primes with Chapter 7. The sentence about the real parts is the Riemann hypothesis, and it is still open.
+Look for these statements first: the continuation, the functional equation with two proofs, and the function $\xi$ with its power series. Then look for the number of zeros up to height $T$, the sentence about their real parts, and the product over the zeros. Last come the formula for the number of primes with a sum over the zeros and the comparison of $\pi(x)$ with the logarithmic integral. Sort them into three lists: proved in the memoir, stated with a short reason, and called probable. For the proofs outside the memoir compare the functional equation with N5, Section 12.7, the product with @thm:anzf-product, and the count of zeros and the formula for the primes with Chapter 7. The sentence about the real parts is the Riemann hypothesis, and it has no refereed proof as of December 2026.
 :::
 
 ::: hint exr:anzf-siegel

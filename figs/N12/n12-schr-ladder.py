@@ -40,8 +40,8 @@ ALT = ("The parabola y = x^2 from x = -3.3 to 3.3, with horizontal levels at y =
 
 @figure("n12-schr-ladder", size=(FULL, 2.6), panels=1, aspect="auto", alt=ALT)
 def ladder(a):
-    a.axes(-3.6, 3.6, 0, 10.6, xlabel="x", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[1, 3, 5, 7, 9],
-           over=0.3)
+    a.axes(-3.6, 3.6, 0, 10.6, xlabel="x", ylabel="", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[1, 3, 5, 7, 9],
+           over=0.3, origin=(-3.6, 0))
     a.function(lambda x: x * x, -3.3, 3.3, color="muted", width=0.7)
     xs = np.linspace(-3.4, 3.4, 241)
     for n in range(5):

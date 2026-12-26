@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="448.05pt" height="104.64pt" viewBox="0 0 448.05 104.64">
 <!-- figure a1-r4-data-vector from figs/A1/a1-r4-data-vector.py; fig:r4-data-vector -->
-<metadata id="m3-figure">{"name": "a1-r4-data-vector", "source": "figs/A1/a1-r4-data-vector.py", "function": "", "labels": ["fig:r4-data-vector"], "sha256": "002bc30b1aee9567c6b47e82e98474c05878516efc6b9fd277d1783cfc4a51b9"}</metadata>
+<metadata id="m3-figure">{"name": "a1-r4-data-vector", "source": "figs/A1/a1-r4-data-vector.py", "function": "", "labels": ["fig:r4-data-vector"], "sha256": "002bc30b1aee9567c6b47e82e98474c05878516efc6b9fd277d1783cfc4a51b9", "alt": "On the left a table row for Monday: apples 4, bread 1, cheese 2, milk 3. An arrow leads to the column vector q with the entries 4, 1, 2, 3, and a second arrow to a bar chart with four bars of these heights."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
