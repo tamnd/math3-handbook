@@ -14687,3 +14687,93 @@
   home: N23/02-euler-maclaurin/08-eums-abel-plana
   prerequisites: [residue-theorem]
   mathlib: none
+- id: summability-method
+  term:
+    en: summability method
+    vi: phương pháp khả tổng
+  forms:
+    en: [summability methods]
+    vi: [các phương pháp khả tổng]
+  home: N23/03-summability/02-smby-matrix
+  prerequisites: [partial-sum, convergent-series]
+  mathlib: none
+- id: regular-summability-method
+  term:
+    en: regular summability method
+    vi: phương pháp khả tổng chính quy
+  forms:
+    en: [regular summability methods, regular method, regular matrix, regular matrices]
+    vi: [các phương pháp khả tổng chính quy]
+  home: N23/03-summability/02-smby-matrix
+  prerequisites: [summability-method]
+  mathlib: none
+- id: silverman-toeplitz-theorem
+  term:
+    en: Silverman-Toeplitz theorem
+    vi: định lý Silverman-Toeplitz
+  forms:
+    en: []
+    vi: []
+  home: N23/03-summability/02-smby-matrix
+  prerequisites: [regular-summability-method, banach-steinhaus-theorem]
+  mathlib: none
+- id: cesaro-mean-of-order
+  term:
+    en: Cesàro mean of order $k$
+    vi: trung bình Cesàro cấp $k$
+  forms:
+    en: [Cesàro means of order $k$, Cesàro mean of order k, Cesàro means of order k]
+    vi: [các trung bình Cesàro cấp $k$]
+  home: N23/03-summability/03-smby-cesaro-order
+  prerequisites: [cesaro-mean, gamma-function]
+  mathlib: none
+- id: borel-sum
+  term:
+    en: Borel sum
+    vi: tổng Borel
+  forms:
+    en: [Borel sums]
+    vi: [các tổng Borel]
+  home: N23/03-summability/05-smby-borel
+  prerequisites: [summability-method, improper-integral]
+  mathlib: none
+- id: euler-sum
+  term:
+    en: Euler sum
+    vi: tổng Euler
+  forms:
+    en: [Euler sums]
+    vi: [các tổng Euler]
+  home: N23/03-summability/06-smby-euler
+  prerequisites: [summability-method, binomial-coefficient]
+  mathlib: none
+- id: lambert-summability
+  term:
+    en: Lambert summability
+    vi: tính khả tổng Lambert
+  forms:
+    en: []
+    vi: []
+  home: N23/03-summability/07-smby-kernel
+  prerequisites: [summability-method, bounded-variation]
+  mathlib: none
+- id: norlund-mean
+  term:
+    en: Nörlund mean
+    vi: trung bình Nörlund
+  forms:
+    en: [Nörlund means]
+    vi: [các trung bình Nörlund]
+  home: N23/03-summability/08-smby-norlund
+  prerequisites: [regular-summability-method, cauchy-product]
+  mathlib: none
+- id: smooth-cutoff-sum
+  term:
+    en: smooth cutoff sum
+    vi: tổng với hàm cắt trơn
+  forms:
+    en: [smooth cutoff sums]
+    vi: [các tổng với hàm cắt trơn]
+  home: N23/03-summability/09-smby-cutoff
+  prerequisites: [euler-maclaurin-summation]
+  mathlib: none
