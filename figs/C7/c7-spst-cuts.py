@@ -60,7 +60,7 @@ ALT = ("The map of the eight towns with the twelve roads. Five closed curves lie
        "the inside to the outside, A; A, B, H; A, B, C, H; A, B, C, E, H; and all towns except G. They have the labels "
        "5, 1, 3, 2 and 4. The roads AC, CD and DG are thick.")
 POS = {"A": "below left", "B": "right", "C": "below", "D": "below right", "E": "above", "F": "right", "G": "above", "H": "left"}
-AT = {"A": (0.47, -0.2), "ABH": (1.55, 1.0), "ABCH": (3.2, -0.2), "ABCEH": (4.1, 4.9), "ABCDEFH": (8.9, 4.0)}
+AT = {"A": (0.47, -0.2), "ABH": (2.6, 3.3), "ABCH": (3.2, -0.2), "ABCEH": (4.1, 4.9), "ABCDEFH": (8.9, 4.0)}
 
 
 @figure("c7-spst-cuts", size=(WIDE, 3.5), alt=ALT)

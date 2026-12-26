@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.61pt" height="210.07pt" viewBox="0 0 292.61 210.07">
 <!-- figure c7-spst-potential from figs/C7/c7-spst-potential.py, function potential; no label -->
-<metadata id="m3-figure">{"name": "c7-spst-potential", "source": "figs/C7/c7-spst-potential.py", "function": "potential", "labels": [], "sha256": "ced70318c2b26fee3eda07f825c715ffe09fac7411beee4607a463455a6471d2", "alt": "A coordinate system with the length from 0 to 20 to the right and the potential from 0 to 15 upward. Three broken lines start at A = (0, 0). The solid line of the route ACDG goes on the diagonal through C = (6, 6) and D = (11, 11) to G = (15, 15). The dashed line of ABEDG goes through B = (5, 3), E = (9, 7) and D = (13, 11) to G = (17, 15). The dotted line of ABCDG goes through B = (5, 3), C = (10, 6) and D = (15, 11) to G = (19, 15)."}</metadata>
+<metadata id="m3-figure">{"name": "c7-spst-potential", "source": "figs/C7/c7-spst-potential.py", "function": "potential", "labels": [], "sha256": "545d3cba1a4f91a71aa14fe37870d94715e182aad1fbd3a3990a0152bd407121", "alt": "A coordinate system with the length from 0 to 20 to the right and the potential from 0 to 15 upward. Three broken lines start at A = (0, 0). The solid line of the route ACDG goes on the diagonal through C = (6, 6) and D = (11, 11) to G = (15, 15). The dashed line of ABEDG goes through B = (5, 3), E = (9, 7) and D = (13, 11) to G = (17, 15). The dotted line of ABCDG goes through B = (5, 3), C = (10, 6) and D = (15, 11) to G = (19, 15)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,6 +172,6 @@
 <use xlink:href="#glyph-2-6" x="249.113" y="24.607"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="13.98" y="187.756"/>
+<use xlink:href="#glyph-2-9" x="6.767" y="204.945"/>
 </g>
 </svg>
