@@ -33,7 +33,7 @@ ALT = ("Three panels with the same axes. Each has an ellipse with the center 0 t
 def ellipses(a, b, c):
     for p, (shape, _), wide, thin, pts in zip((a, b, c), CASES, WIDE_, THIN, CURVES):
         p.region(pts, k=0.85, edge="accent", width=1.0)
-        p.axes(-7.6, 8.2, -1.9, 1.9, xlabel="", ylabel="z_2", xticks=[-5, 5], yticks=[-1, 1], over=0.25, zero="",
+        p.axes(-7.6, 8.2, -1.9, 1.9, xlabel="", ylabel="z_2", xticks=[-5, 5], yticks=[1], over=0.25, zero="",
                bare=("y1",))
         p.label((8.3, 0), "z_1", pos="above")
         p.label((0, 1), "1", pos="right", size="footnotesize")
