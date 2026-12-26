@@ -1,0 +1,8 @@
+key: buys2026
+type: preprint
+authors: [Pjotr Buys, Sven Polak, Jeroen Zuiddam]
+title: Lean-verified lower bounds for the Shannon capacity of odd cycles
+year: 2026
+arxiv: "2607.29681"
+open: true
+note: Gives the lower bound 3.258805 for the Shannon capacity of the cycle of length 7, with a proof in Lean. Preprint of 31 July 2026.

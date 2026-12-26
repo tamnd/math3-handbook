@@ -72,6 +72,23 @@ The two bounds of @eq:cpty-stop in the first 12 steps. Left: the Z-channel with 
 The step fits into a few lines of Go.
 
 ```go file=examples/P5/capacity/capacity.go region=step
+// Step returns the law after p in the algorithm for the channel with the rows
+// w, and two bounds for the capacity. All weights of p must be positive.
+func Step(w [][]float64, p []float64) (next []float64, low, high float64) {
+    q := Output(w, p)
+    next = make([]float64, len(p))
+    z := 0.0
+    for x, row := range w {
+        d := Divergence(row, q)
+        high = max(high, d)
+        next[x] = p[x] * math.Exp2(d)
+        z += next[x]
+    }
+    for x := range next {
+        next[x] /= z
+    }
+    return next, math.Log2(z), high
+}
 ```
 
 ::: check chk:cpty-blahut

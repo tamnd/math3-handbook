@@ -30,7 +30,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @thm:entr-bounds, @def:entr-conditional, @thm:entr-chain-rule, @cor:entr-subadditivity, and @eq:entr-small once. Chapter 2: @def:mutu-divergence, @thm:mutu-nonnegative, @prop:mutu-forms, @thm:mutu-concave-convex, @prop:mutu-continuous, @thm:mutu-data-processing, @thm:mutu-divergence-processing. P1: @thm:jensen. N3: @thm:cpt-heine-borel, @prop:cpt-rm-sequential, @thm:mcont-extreme-value. The text on zero errors uses a graph and an [[independent-set|independent set]] of its vertices from D1.
+Chapter 1: @thm:entr-bounds, @def:entr-conditional, @thm:entr-chain-rule, @cor:entr-subadditivity, and @eq:entr-small once. Chapter 2: @def:mutu-divergence, @thm:mutu-nonnegative, @prop:mutu-forms, @thm:mutu-concave-convex, @prop:mutu-continuous, @thm:mutu-data-processing, @thm:mutu-divergence-processing. The exercises also use @thm:mutu-contraction and @thm:mutu-pinsker. P1: @thm:jensen. N3: @thm:cpt-heine-borel, @prop:cpt-rm-sequential, @thm:mcont-extreme-value. The text on zero errors uses a graph and an [[independent-set|independent set]] of its vertices from D1.
 
 All alphabets are finite and not empty, $\log$ has the base 2, and $\ln$ is the natural logarithm. As in Chapter 2, a channel $W$ from $\mathcal{X}$ to $\mathcal{Y}$ gives for each input $x$ a law $W_x$ on $\mathcal{Y}$ with $W_x(y) = W(y \mid x)$. An input with the law $p$ has an output with the law $pW$, and $I(p, W)$ is the information between the two. By @eq:mutu-mean-divergence,
 $$ I(p, W) = \sum_{x \in \mathcal{X}} p(x) \, D(W_x \,\Vert\, pW) . $$ {#eq:cpty-mean}

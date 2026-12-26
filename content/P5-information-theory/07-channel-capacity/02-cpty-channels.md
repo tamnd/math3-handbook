@@ -35,7 +35,7 @@ A channel with memory can look the same as one without memory if you test only o
 ::: example ex:cpty-one-noise (One noise for all letters)
 Nature tosses one fair coin $Z$ with the values 0 and 1, and keeps it. Then each bit $x_i$ arrives as $y_i = x_i + Z$ modulo 2. For one letter this is the binary symmetric channel with the noise $\frac12$, and the output says nothing about the input.
 
-For $n$ letters it is very different from $W^n$. The sender sets $x_1 = 0$. Then $y_1 = Z$ tells the reader the noise, and the other $n - 1$ bits arrive without an error.
+For $n$ letters it is far from $W^n$. The sender sets $x_1 = 0$. Then $y_1 = Z$ tells the reader the noise, and the other $n - 1$ bits arrive without an error.
 :::
 
 So the matrix of one use does not say how a channel treats words. In this book the words "$n$ uses of $W$" always mean @eq:cpty-memoryless.

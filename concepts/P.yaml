@@ -4799,6 +4799,70 @@
     vi: []
   home: P5/05-source-coding/07-srcd-arithmetic
   prerequisites: [shannon-fano-elias-code]
+# P5 Information Theory, Chapter 7
+- id: discrete-memoryless-channel
+  term:
+    en: discrete memoryless channel
+    vi: kênh rời rạc không nhớ
+  forms:
+    en: [discrete memoryless channels]
+    vi: []
+  home: P5/07-channel-capacity/02-cpty-channels
+  prerequisites: [conditional-probability-mass-function]
+- id: z-channel
+  term:
+    en: Z-channel
+    vi: kênh Z
+  forms:
+    en: [Z-channels]
+    vi: []
+  home: P5/07-channel-capacity/02-cpty-channels
+  prerequisites: [discrete-memoryless-channel]
+- id: channel-capacity
+  term:
+    en: channel capacity
+    vi: dung lượng của kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/07-channel-capacity/03-cpty-capacity
+  prerequisites: [discrete-memoryless-channel, mutual-information]
+- id: symmetric-channel
+  term:
+    en: symmetric channel
+    vi: kênh đối xứng
+  forms:
+    en: [symmetric channels]
+    vi: []
+  home: P5/07-channel-capacity/05-cpty-examples
+  prerequisites: [channel-capacity]
+- id: blahut-arimoto-algorithm
+  term:
+    en: Blahut-Arimoto algorithm
+    vi: thuật toán Blahut-Arimoto
+  forms:
+    en: []
+    vi: []
+  home: P5/07-channel-capacity/06-cpty-blahut
+  prerequisites: [channel-capacity, divergence-finite-laws]
+- id: zero-error-capacity
+  term:
+    en: zero-error capacity
+    vi: dung lượng với sai số không
+  forms:
+    en: [zero-error capacities]
+    vi: []
+  home: P5/07-channel-capacity/07-cpty-composition
+  prerequisites: [channel-capacity, independent-set]
+- id: redundancy-capacity
+  term:
+    en: redundancy-capacity theorem
+    vi: định lý độ dư thừa và dung lượng
+  forms:
+    en: []
+    vi: []
+  home: P5/07-channel-capacity/08-cpty-redundancy
+  prerequisites: [channel-capacity, divergence-finite-laws]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process

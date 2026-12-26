@@ -1,0 +1,12 @@
+key: arimoto1972
+type: article
+authors: [Suguru Arimoto]
+title: An algorithm for computing the capacity of arbitrary discrete memoryless channels
+journal: IEEE Transactions on Information Theory
+volume: 18
+number: 1
+year: 1972
+pages: 14-20
+doi: 10.1109/TIT.1972.1054753
+open: false
+note: Gives the algorithm for the capacity of a channel with finite alphabets.

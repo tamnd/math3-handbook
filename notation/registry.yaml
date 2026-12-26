@@ -378,6 +378,9 @@ symbols:
     concept: column-space
     volume: A1
     local:
+      - scope: P5/07-channel-capacity
+        meaning: 'the capacity of a channel W, as C(W), in bits for each use'
+        concept: channel-capacity
       - meaning: the component of a point x of a topological space
         scope: G1/04-connected-spaces
       - meaning: the space of the continuous maps from X to Y, with the compact-open topology, as C(X, Y)
@@ -859,6 +862,9 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: P5/07-channel-capacity
+        meaning: 'the price for not knowing which source of a finite family is at work, as R(\Theta)'
+        concept: redundancy-capacity
       - scope: P7/02-decision-theory
         meaning: 'the risk of a decision rule delta at a parameter theta, as R(\theta, \delta)'
       - scope: N7
@@ -5367,6 +5373,9 @@ symbols:
     concept: cantor-set
     volume: N3
     local:
+      - scope: P5/07-channel-capacity
+        meaning: 'the capacity of a channel, in bits for each use'
+        concept: channel-capacity
       - scope: P8
         meaning: a large universal constant, which can change from line to line
       - meaning: the Chernoff information of two laws
@@ -8559,6 +8568,10 @@ symbols:
   - latex: 'C_0(.)'
     meaning: the space of the continuous functions on a space X that vanish at infinity
     volume: N6
+    local:
+      - scope: P5/07-channel-capacity
+        meaning: 'the zero-error capacity of a channel W, as C_0(W)'
+        concept: zero-error-capacity
   # N6 Measure, Chapter 13
   - latex: '\operatorname{dist}(., .)'
     meaning: the distance between two sets A and B of a metric space, the infimum of d(a, b) over a in A and b in B
@@ -8586,6 +8599,9 @@ symbols:
     meaning: the volume pi^(n/2)/Gamma(n/2 + 1) of the unit ball of the Euclidean space R^n
     concept: hausdorff-measure
     volume: N6
+    local:
+      - scope: P5/07-channel-capacity
+        meaning: 'the largest number of words of length n of which no two can be confused'
   - latex: '\kappa_n'
     meaning: the constant with H^n = kappa_n m_n on the Borel sets of the Euclidean space R^n, equal to 2^n/alpha_n
     concept: hausdorff-measure
@@ -13805,6 +13821,9 @@ symbols:
   - latex: 'q^*'
     meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
     volume: T2
+    local:
+      - scope: P5/07-channel-capacity
+        meaning: 'the output law of all best input laws of a channel'
   # T2 Algebraic Number Theory, Chapter 8
   - latex: '\operatorname{Cl}^+(.)'
     meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
@@ -16885,6 +16904,15 @@ symbols:
   # P5 Information Theory, Chapter 4
   - latex: 'Q^{-1}(.)'
     meaning: 'the number that a standard normal variable exceeds with the chance \delta, as Q^{-1}(\delta)'
+    volume: P5
+  # P5 Information Theory, Chapter 7
+  - latex: 'W^n'
+    meaning: 'the channel for words of length n, n uses of the channel W without memory'
+    concept: discrete-memoryless-channel
+    volume: P5
+  - latex: 'Z_t'
+    meaning: 'the sum of the new weights in step t of the Blahut-Arimoto algorithm'
+    concept: blahut-arimoto-algorithm
     volume: P5
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'
