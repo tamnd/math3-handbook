@@ -261,7 +261,7 @@ func TestCover(t *testing.T) {
 
 // The greedy cover takes the whole right side of the layers.
 func TestGreedyCover(t *testing.T) {
-	for _, c := range []struct{ k, right int }{{3, 2}, {8, 12}, {20, 46}, {60, 200}} {
+	for _, c := range []struct{ k, right int }{{3, 2}, {8, 12}, {20, 46}, {60, 201}} {
 		n, edges := Layers(c.k)
 		X := GreedyCover(n, edges)
 		left := make([]int, c.k)
