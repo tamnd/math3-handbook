@@ -122,7 +122,7 @@ So $a_0, \ldots, a_5 = 0, 1, 1, 1, 2, 1$. The recurrence $k_i = a_i k_{i-1} + k_
 
 Since $1259 \cdot 1033 = 1300547$, the attack returns $d = 11$, $p = 1259$ and $q = 1033$, with $\varphi(N) = 1258 \cdot 1032 = 1298256$ and $k = 7$.
 
-3. $N^{1/4} \approx 33.77$, so $N^{1/4}/3 \approx 11.26 > 11$. Without decimals: $d < N^{1/4}/3$ means $81 d^4 < N$, and $81 \cdot 11^4 = 1185921 < 1300547$. The key is just inside the bound of @thm:rsac-wiener. Then $kN - ed = 9103829 - 9087793 = 16036$, and
+3. $N^{1/4} \approx 33.77$, so $N^{1/4}/3 \approx 11.26 > 11$. Without decimals: $d < N^{1/4}/3$ means $81 d^4 < N$, and $81 \cdot 11^4 = 1185921 < 1300547$. The key lies inside the bound of @thm:rsac-wiener, close to its edge. Then $kN - ed = 9103829 - 9087793 = 16036$, and
 $$ \left| \frac{e}{N} - \frac{k}{d} \right| = \frac{kN - ed}{dN} = \frac{16036}{14306017} \approx 0.00112 , $$
 below $1/(2 \cdot 11^2) = 1/242 \approx 0.00413$, as the proof of @thm:rsac-wiener predicts.
 :::
