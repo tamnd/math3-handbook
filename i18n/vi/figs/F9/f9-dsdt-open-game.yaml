@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-dsdt-open-game.py in Vietnamese.
+'circle: I has the move': 'hình tròn: đến lượt I đi'
+'square: II has the move': 'hình vuông: đến lượt II đi'
+alt:
+  f9-dsdt-open-game: "Từ bên trái: một hình tròn có hạng omega cộng 1, rồi một hình vuông có hạng omega. Từ hình vuông có các cạnh đi đến điểm đầu của bốn hàng. Hàng của 0 là một hình tròn có hạng 0. Hàng của 1 là một hình tròn 1 và một hình vuông 0. Hàng của 2 có các hạng 3, 2, 1, 0, và hàng của 3 có các hạng 5, 4, 3, 2, 1, 0, trong đó hình tròn và hình vuông xen kẽ nhau. Các dấu ba chấm ở dưới cho thấy các hàng còn tiếp tục."

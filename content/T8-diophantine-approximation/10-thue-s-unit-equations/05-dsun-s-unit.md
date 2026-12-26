@@ -54,7 +54,7 @@ The proof of part (1) of @prop:dsun-pade-root holds for every real exponent. For
 
 Two substitutions map $T$ to itself. Exchanging $a$ and $b$ exchanges the first two forms. The substitution $(a, b) \mapsto (a + b, -b)$ maps $(a, b, c)$ to $(c, -b, a)$, and as $m$ is odd it exchanges the first and the third form. Each substitution is its own inverse, so it multiplies the elements of $T$ by $\pm1$. A comparison of the coefficients of $a^N$ shows that $B' = B_N$ and $C' = C_N$. This is (1).
 
-(2) We have $\binom{3N+1}{k} \leq 2^{3N+1}$ and $\binom{2N-k}{N} \leq 4^N$. The forms $B_N$ and $A_N$ have the same coefficients, and the substitution in $C_N$ multiplies the bound by at most $2^N$.
+(2) We have $\binom{3N+1}{k} \leq 2^{3N+1}$ and $\binom{2N-k}{N} \leq 4^N$. The forms $B_N$ and $A_N$ have the same coefficients up to sign, and the substitution in $C_N$ multiplies the bound by at most $2^N$.
 
 (3) Call the left side $M$. It is $a^mb^m$ times a form. Since $Bb^m = Cc^m - Aa^m$, it is also $\pm a^mc^m$ times a form, and in the same way $\pm b^mc^m$ times a form. So $M = (abc)^mq$ with a quadratic form $q$. The two substitutions above multiply $M$ and $(abc)^m$ by $\pm1$, so $q(b, a) = \pm q(a, b)$ and $q(a + b, -b) = \pm q(a, b)$. For $q = \alpha a^2 + \beta ab + \gamma b^2$ the second condition with the sign $+$ forces $\beta = \alpha$, and with the sign $-$ it forces $\alpha = 0$ and $\beta = 2\gamma$. With the first condition only the multiples of $a^2 + ab + b^2$ remain. At $b = 0$, $q(1, 0) = -A_{N+1}(1, 0)B_N(1, 0) = k_N$.
 :::

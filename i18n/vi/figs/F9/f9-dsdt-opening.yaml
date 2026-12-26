@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-dsdt-opening.py in Vietnamese.
+'I writes': 'I viết'
+'II writes': 'II viết'
+'ones': 'số bit 1'
+alt:
+  f9-dsdt-opening: "Một cây có gốc ở trên cùng. Một cạnh nét liền có tên 1 dẫn sang bên phải. Tiếp theo là một cạnh nét đứt 0 sang bên trái và một cạnh nét đứt 1 sang bên phải, rồi một cạnh nét liền với bit ngược lại, rồi lại hai cạnh nét đứt, và sau đó là một cạnh nét liền với bit ngược lại. Có bốn điểm cuối, và bên dưới mỗi điểm cuối là số 3."

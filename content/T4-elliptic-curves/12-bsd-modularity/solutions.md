@@ -25,7 +25,7 @@ title: Solutions
 :::
 
 ::: answer chk:bsdm-known
-1. @thm:bsdm-gross-zagier-kolyvagin. The root number is $-1$ and $L'(E, 1) = 0.306 \ne 0$, with the error bound of @prop:bsdm-37-check, so $r_{\mathrm{an}} = 1$. 2. Its analytic rank is even and nonzero, so at least 2. The theorem says nothing about it. 3. The strong form assumes that Ш$(E)$ is finite, which is not known for any curve with $r_{\mathrm{an}} \ge 2$. So $m$ is not known to exist, and the formula only predicts it.
+1. @thm:bsdm-gross-zagier-kolyvagin. The root number is $-1$ and $L'(E, 1) = 0.306 \ne 0$, with the error bound of @prop:bsdm-37-check, so $r_{\mathrm{an}} = 1$. 2. Its analytic rank is even and nonzero, so at least 2. The theorem says nothing about it. 3. The strong form assumes that Ш$(E)$ is finite, which has no refereed proof for any curve with $r_{\mathrm{an}} \ge 2$. So the existence of $m$ is not proved here, and the formula only predicts it.
 :::
 
 ## Exercises

@@ -19,4 +19,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 5 you need [[siegel-lemma|Siegel's lemma]] (@cor:dgsc-siegel-number-field) and [[liouville-inequality|Liouville's inequality]] (@lem:dgsc-liouville). From T2 you need the places of a [[number-field|number field]] (@thm:padl-places) and [[continued-fraction|continued fractions]]. From N5 you need the maximum principle (@thm:cif-maximum-modulus).
+From Chapter 3 you need the transcendence of $\pi$ (@thm:dliu-pi). From Chapter 5 you need [[siegel-lemma|Siegel's lemma]] (@cor:dgsc-siegel-number-field) and [[liouville-inequality|Liouville's inequality]] (@lem:dgsc-liouville). From T2 you need the places of a [[number-field|number field]] (@thm:padl-places), and from T1 [[continued-fraction|continued fractions]]. From N5 you need the maximum principle (@thm:cif-maximum-modulus).

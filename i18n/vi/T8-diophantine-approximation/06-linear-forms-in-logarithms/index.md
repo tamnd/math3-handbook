@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Baker về các dạng tuyến tính của các lôgarit"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/index.md
-source_hash: "ea169671"
+source_hash: "e8cb8d54"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 5, bạn cần [[siegel-lemma|bổ đề Siegel]] (@cor:dgsc-siegel-number-field) và [[liouville-inequality|bất đẳng thức Liouville]] (@lem:dgsc-liouville). Từ T2, bạn cần các chỗ của một [[number-field|trường số]] (@thm:padl-places) và các [[continued-fraction|liên phân số]]. Từ N5, bạn cần nguyên lý môđun cực đại (@thm:cif-maximum-modulus).
+Từ Chương 3, bạn cần tính siêu việt của $\pi$ (@thm:dliu-pi). Từ Chương 5, bạn cần [[siegel-lemma|bổ đề Siegel]] (@cor:dgsc-siegel-number-field) và [[liouville-inequality|bất đẳng thức Liouville]] (@lem:dgsc-liouville). Từ T2, bạn cần các chỗ của một [[number-field|trường số]] (@thm:padl-places), và từ T1, bạn cần các [[continued-fraction|liên phân số]]. Từ N5, bạn cần nguyên lý môđun cực đại (@thm:cif-maximum-modulus).
