@@ -9186,6 +9186,8 @@ symbols:
         meaning: 'the density process of \mathbb{Q} with respect to \mathbb{P} on \mathcal{F}_t, as Z_t'
       - scope: N23/02-euler-maclaurin
         meaning: 'the Euler-Maclaurin approximation of \zeta(s) with m corrections, as Z_m(s)'
+      - scope: P6/04-levy-bdg
+        meaning: 'a complex Brownian motion B^1_t + i B^2_t, as Z_t'
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -17156,3 +17158,6 @@ symbols:
     meaning: 'the linear symplectic width of a set A, as w_L(A), the supremum of \pi r^2 over the balls of radius r that an affine symplectic map puts into A'
     concept: linear-symplectic-width
     volume: G16
+  - latex: 'M^*_t'
+    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
+    volume: P6
