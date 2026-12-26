@@ -5192,3 +5192,103 @@
     vi: []
   home: P7/02-decision-theory/08-dcsn-equivariance
   prerequisites: [equivariant-estimator, generalized-bayes-rule]
+# P7 Mathematical Statistics, Chapter 4
+- id: generalized-neyman-pearson-lemma
+  term:
+    en: generalized Neyman-Pearson lemma
+    vi: bổ đề Neyman-Pearson suy rộng
+  forms:
+    en: []
+    vi: []
+  home: P7/04-optimal-tests/02-umpt-generalized
+  prerequisites: [neyman-pearson-lemma, randomized-test]
+- id: unbiased-test
+  term:
+    en: unbiased test
+    vi: kiểm định không chệch
+  forms:
+    en: [unbiased tests]
+    vi: []
+  home: P7/04-optimal-tests/04-umpt-unbiased
+  prerequisites: [power-function, significance-level]
+- id: umpu-test
+  term:
+    en: uniformly most powerful unbiased test
+    vi: kiểm định không chệch mạnh nhất đều
+  forms:
+    en: [uniformly most powerful unbiased tests, uniformly most powerful unbiased, UMPU, UMPU test, UMPU tests]
+    vi: []
+  home: P7/04-optimal-tests/04-umpt-unbiased
+  prerequisites: [unbiased-test, uniformly-most-powerful-test]
+- id: similar-test
+  term:
+    en: similar test
+    vi: kiểm định đồng dạng
+  forms:
+    en: [similar tests]
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [unbiased-test, exponential-family]
+- id: neyman-structure
+  term:
+    en: Neyman structure
+    vi: cấu trúc Neyman
+  forms:
+    en: []
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [similar-test, boundedly-complete-statistic, sufficient-statistic]
+- id: conditional-test
+  term:
+    en: conditional test
+    vi: kiểm định có điều kiện
+  forms:
+    en: [conditional tests]
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [neyman-structure, regular-conditional-distribution]
+- id: invariant-test
+  term:
+    en: invariant test
+    vi: kiểm định bất biến
+  forms:
+    en: [invariant tests]
+    vi: []
+  home: P7/04-optimal-tests/07-umpt-invariance
+  prerequisites: [randomized-test, group-action]
+- id: maximal-invariant
+  term:
+    en: maximal invariant
+    vi: bất biến cực đại
+  forms:
+    en: [maximal invariants]
+    vi: []
+  home: P7/04-optimal-tests/07-umpt-invariance
+  prerequisites: [group-action, orbit]
+- id: uniformly-most-accurate-confidence-set
+  term:
+    en: uniformly most accurate confidence set
+    vi: tập tin cậy chính xác nhất đều
+  forms:
+    en: [uniformly most accurate confidence sets, uniformly most accurate]
+    vi: []
+  home: P7/04-optimal-tests/08-umpt-confidence
+  prerequisites: [confidence-interval, uniformly-most-powerful-test]
+- id: hellinger-affinity
+  term:
+    en: affinity
+    vi: độ tương hợp
+  forms:
+    en: [affinities]
+    vi: []
+  home: P7/04-optimal-tests/09-umpt-hellinger
+  prerequisites: [density]
+- id: hellinger-distance
+  term:
+    en: Hellinger distance
+    vi: khoảng cách Hellinger
+  forms:
+    en: [Hellinger distances]
+    vi: []
+  home: P7/04-optimal-tests/09-umpt-hellinger
+  prerequisites: [hellinger-affinity, total-variation-distance]

@@ -4,13 +4,9 @@ title: Two machines and their failures
 
 Two machines of the same type run for the same time. The first one fails $10$ times and the second one $22$ times. Is the first machine better, or is this chance?
 
-Let the numbers of failures $X$ and $Y$ be independent [[poisson-distribution|Poisson]] variables with the means $\lambda_1$ and $\lambda_2$. The sum is $X + Y = 32$. By @ex:smod-two-poisson the law of $X$, given the sum $n$, is binomial with $n$ trials and the chance $p = \frac{\lambda_1}{\lambda_1 + \lambda_2}$. If the machines are equally good, then $p = \frac12$, whatever the common mean is. So we can compute, as in @fig:umpt-two-machines,
+Let the numbers of failures $X$ and $Y$ be independent [[poisson-distribution|Poisson]] variables with the means $\lambda_1$ and $\lambda_2$. The sum is $X + Y = 32$. By @ex:smod-two-poisson the law of $X$, given the sum $n$, is binomial with $n$ trials and the chance $p = \frac{\lambda_1}{\lambda_1 + \lambda_2}$. If the machines are equally good, then $p = \frac12$, whatever the common mean is. So we can compute the sum of the filled bars in @fig:umpt-two-machines,
 $$ P(X \le 10 \mid X + Y = 32) = \sum_{j = 0}^{10} \binom{32}{j} 2^{-32} = 0.0251 . $$ {#eq:umpt-opening-tail}
 That is the p-value against the alternative that the first machine is better. Against the alternative that the machines differ, we double it and get $0.0501$.
-
-::: figure fig:umpt-two-machines {fig=p7-umpt-two-machines width=0.8}
-The law of the number of failures of the first machine, given $32$ failures in all, if the machines are equally good. The filled bars are the values that are at most $10$. Their sum is $0.0251$. The tinted bars on the right are the values that are at least $22$.
-:::
 
 This computation leaves four questions open.
 
@@ -19,7 +15,7 @@ This computation leaves four questions open.
 - Against two sides we doubled a tail. Why? By @prop:hyt-no-two-sided-ump no test is best against both sides. Is some test best in a weaker sense?
 - What if the question is not "do they differ", but "are they nearly equal"?
 
-The answer to the first question is that nothing is lost: among all tests of the kind called unbiased, the test with the sum given is the best one, for every pair $(\lambda_1, \lambda_2)$ in the alternative. This is @thm:umpt-umpu-nuisance, the main theorem of the chapter. It also covers the t test and the comparison of two proportions.
+The answer to the first question is that nothing is lost. Among all tests of the kind called unbiased, the test with the sum given is the best one, for every pair $(\lambda_1, \lambda_2)$ in the alternative. This is @thm:umpt-umpu-nuisance, the main theorem of the chapter. It also covers the t test and the comparison of two proportions.
 
 ## What we know
 

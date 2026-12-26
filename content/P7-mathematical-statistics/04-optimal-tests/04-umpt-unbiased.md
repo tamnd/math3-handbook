@@ -46,7 +46,7 @@ By part 1 of @thm:umpt-generalized it has the largest power at $\theta$ among al
 *Part 2.* Let $\psi(T)$ be a test as in @thm:umpt-equivalence with $E_{\theta_1} \psi = E_{\theta_2} \psi = 1 - \alpha$, and let $\phi^* = 1 - \psi(T)$. An unbiased test $\phi$ has $E_{\theta_1} \phi = E_{\theta_2} \phi = \alpha$ by continuity. So $1 - \phi$ has the chance $1 - \alpha$ at both points. By part 3 of that theorem $\psi$ has the smallest mean outside $[\theta_1, \theta_2]$ among such tests, so $\phi^*$ has the largest power there. A comparison with the constant test $\alpha$ gives a power of at least $\alpha$. On $[\theta_1, \theta_2]$ the test $\psi$ has at least the mean $1 - \alpha$ by part 2 of that theorem. So $\phi^*$ has the level $\alpha$.
 :::
 
-If the law of $T$ under $\theta_0$ is symmetric about a point $m$, then a symmetric test with the size $\alpha$ satisfies the second equation without further work: $T - m$ and $-(T - m)$ have the same law, so $E_{\theta_0} (T - m) \phi^* = 0$. For $n$ normal values with a known variance $\sigma^2$, the test that rejects for $\sqrt n \, \lvert \bar X - \theta_0 \rvert > z_{\alpha/2} \, \sigma$ is not UMP. It is UMPU.
+If the law of $T$ under $\theta_0$ is symmetric about a point $m$, then a symmetric test with the size $\alpha$ satisfies the second equation without further work. The variables $T - m$ and $-(T - m)$ have the same law, so $E_{\theta_0} (T - m) \phi^* = 0$. For $n$ normal values with a known variance $\sigma^2$, the test that rejects for $\sqrt n \, \lvert \bar X - \theta_0 \rvert > z_{\alpha/2} \, \sigma$ is not UMP. It is UMPU.
 
 ## Equal tails are not always right
 

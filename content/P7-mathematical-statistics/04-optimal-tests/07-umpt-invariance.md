@@ -6,7 +6,7 @@ The theorem on unbiased tests is about one number $\theta$. The F test of P2 ask
 
 ## Invariant tests
 
-Let a group $G$ act on the sample space $\mathcal{X}$ by measurable maps $x \mapsto g x$. We say that the *testing problem is invariant* if, for each $g$ and each $\theta$, the law of $g X$ under $P_\theta$ is again a law $P_{\bar g \theta}$ of the model, where $\bar g$ maps $\Theta_0$ onto $\Theta_0$ and $\Theta_1$ onto $\Theta_1$. So two people who use different units should reach the same decision.
+Let a group $G$ act on the sample space $\mathcal{X}$ by measurable maps $x \mapsto g x$. We say that the *testing problem is invariant* under two conditions. For each $g$ and each $\theta$, the law of $g X$ under $P_\theta$ is again a law $P_{\bar g \theta}$ of the model. And $\bar g$ maps $\Theta_0$ onto $\Theta_0$ and $\Theta_1$ onto $\Theta_1$. So two people who use different units should reach the same decision.
 
 ::: definition def:umpt-invariant (Invariant tests and maximal invariants)
 A test is an **invariant test** if $\phi(g x) = \phi(x)$ for all $x$ and all $g$. A measurable map $M$ on $\mathcal{X}$ is a **maximal invariant** if $M(x) = M(x')$ holds exactly if $x$ and $x'$ are on the same [[orbit|orbit]] of $G$.
@@ -33,10 +33,10 @@ By part 3 the law of $M$ depends only on the orbit of the parameter. Often this 
 Let $Y$ have the law $N(\mu, \sigma^2 \mathbf{1}_n)$, where $\mu$ is in a linear subspace $V$ of $\mathbb{R}^n$ with the dimension $p$ and $\sigma > 0$ is unknown (@def:nlm-normal-linear-model). The hypothesis says that $\mu \in V_0$, for a linear subspace $V_0 \subset V$ with the dimension $p - q$. Let $q \ge 1$ and $p < n$. Let $Z_1$, $Z_2$ and $Z_3$ be the orthogonal projections of $Y$ to the part of $V$ that is orthogonal to $V_0$, to $V_0$, and to the space orthogonal to $V$. The F statistic of @thm:nlm-f-test is
 $$ F = \frac{\lvert Z_1 \rvert^2 / q}{\lvert Z_3 \rvert^2/(n - p)} . $$ {#eq:umpt-f}
 
-Let $G$ be the group of all maps $y \mapsto c K y + b$ with $c > 0$, $b \in V_0$, and an orthogonal matrix $K$ that maps $V$ onto $V$ and $V_0$ onto $V_0$. It changes $\mu$ to $c K \mu + b$ and $\sigma$ to $c \sigma$, so the problem is invariant.
+Let $G$ be the group of all maps $y \mapsto c K y + b$ with $c > 0$, $b \in V_0$, and an orthogonal matrix $K$ that maps $V$ onto $V$ and $V_0$ onto $V_0$. It changes $\mu$ to $c K \mu + b$ and $\sigma$ to $c \sigma$, so the problem is invariant. @fig:umpt-orbits shows three orbits in the smallest case.
 
 ::: figure fig:umpt-orbits {fig=p7-umpt-orbits width=0.62}
-Orbits for $q = 1$ and $n - p = 1$ in the plane of $(Z_1, Z_3)$. The group rescales the plane and reflects it in both axes. Each orbit is a pair of lines through $0$, without the point $0$. Dashed, dotted and solid lines belong to $F = 0.25$, $1$ and $4$. The test that rejects for $F > 4$ rejects in the tinted region.
+Orbits for $q = 1$ and $n - p = 1$ in the plane of $(Z_1, Z_3)$. The group rescales the plane and reflects it in both axes. Each of the three orbits is a pair of lines through $0$, without the point $0$. Dashed, dotted and solid lines belong to $F = 0.25$, $1$ and $4$. The test that rejects for $F > 4$ rejects in the tinted region.
 :::
 
 ::: lemma lem:umpt-noncentral-mlr (The noncentral F laws have a monotone ratio) {lean="none: Mathlib has no F laws"}
@@ -76,7 +76,7 @@ For $\sigma_A = 0$ the chance of $4.60$ or more is $0.0044$. The cut for the siz
 Do we lose something with invariant tests only? For some groups we do not, if we judge a test by its smallest power. Let the group $G$ be locally compact with a complete separable metric. It is *amenable* if it has compact sets $A_1, A_2, \ldots$ of positive Haar measure such that, for every $g \in G$, the share of $A_k$ that lies in $g A_k$ tends to $1$. The intervals $[-k, k]$ show this for the shifts of $\mathbb{R}$. Compact and commutative groups are amenable, but the group of all invertible $d \times d$ matrices with $d \ge 2$ is not [@perezortiz2024].
 
 ::: theorem thm:umpt-hunt-stein (Hunt and Stein, stated from [@orbanz2024]) {lean="none: stated here without a proof"}
-Let the group $G$ be amenable and act on the data, and let two sets of laws $\{P_\theta : \theta \in \Theta_0\}$ and $\{P_\theta : \theta \in \Theta_1\}$ be mapped onto themselves by $G$. Suppose that all these laws have densities for a σ-finite measure $\mu$ that $G$ does not change. If a test has the largest value of $\inf_{\theta \in \Theta_1} E_\theta \phi$ among all tests with the level $\alpha$, then there is a test $\phi'$ with the same property and with $\phi'(gx) = \phi'(x)$ for $\mu$-almost every $x$, for each $g \in G$.
+Let the group $G$ be amenable and act on the data, and let two sets of laws $\{P_\theta : \theta \in \Theta_0\}$ and $\{P_\theta : \theta \in \Theta_1\}$ be mapped onto themselves by $G$. Suppose that all these laws have densities for a σ-finite measure $\mu$ that $G$ does not change. Let a test have the largest value of $\inf_{\theta \in \Theta_1} E_\theta \phi$ among all tests with the level $\alpha$. Then there is a test $\phi'$ with the same property and with $\phi'(gx) = \phi'(x)$ for $\mu$-almost every $x$, for each $g \in G$.
 :::
 
 @exr:umpt-hunt-stein proves the theorem for the shifts along a line, with means of $\phi(gx)$ over larger and larger sets of $g$. For the F test it leads to this statement: no test with the level $\alpha$ has a larger least power over the alternatives with $\lambda \ge \delta$. We do not prove this. Two more steps are needed: a best test exists, and an almost invariant test agrees almost everywhere with an invariant one.

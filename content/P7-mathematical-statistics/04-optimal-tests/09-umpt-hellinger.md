@@ -46,12 +46,12 @@ This is the second inequality. The first one is $\sqrt{1 - u} \le 1 - \frac u2$ 
 
 For $n$ data and laws $P_n$, $Q_n$ of one observation that may depend on $n$, let $H_n = H(P_n, Q_n)$. The affinity is $(1 - \frac12 H_n^2)^n$. So by @eq:umpt-affinity-bounds the best sum of errors tends to $1$ if $n H_n^2 \to 0$, and to $0$ if $n H_n^2 \to \infty$. So $n$ data begin to separate two laws at the distance $H \approx 1/\sqrt n$.
 
-::: figure fig:umpt-error-sum {fig=p7-umpt-error-sum width=0.8}
-The densities $p$ (solid) and $q$ (dashed) of the mean of $100$ values from $N(0, 1)$ and from $N(0.2, 1)$. The area under both curves (tinted) is the best sum of errors, $0.3173$. The dotted curve is $\sqrt{pq}$. The area under it is the affinity $0.6065$.
-:::
-
 ::: example ex:umpt-two-normal (A shift by 0.2 with 100 data)
 The affinity of $N(0, 1)$ and $N(h, 1)$ is $e^{-h^2/8}$ (@exr:umpt-normal-affinity). For $h = 0.2$ and $n = 100$ the affinity of the samples is $e^{-0.5} = 0.6065$. The mean $\bar X$ is sufficient, and the best test rejects for $\bar X > 0.1$. Its errors are $0.1587$ each, with the sum $0.3173$ (@fig:umpt-error-sum). The bounds of @eq:umpt-affinity-bounds give the values $0.1839$, $0.2049$ and $0.6065$ around it. Here the relative entropy of the samples is $\frac{n h^2}{2} = 2$, and part 3 gives only the lower bound $\frac12 e^{-2} = 0.0677$.
+:::
+
+::: figure fig:umpt-error-sum {fig=p7-umpt-error-sum width=0.8}
+The densities $p$ (solid) and $q$ (dashed) of the mean of $100$ values from $N(0, 1)$ and from $N(0.2, 1)$. The area under both curves (tinted) is the best sum of errors, $0.3173$. The dotted curve is $\sqrt{pq}$. The area under it is the affinity $0.6065$.
 :::
 
 ## Stein's lemma
@@ -80,12 +80,12 @@ The last factor tends to $1 - \alpha > 0$. Hence $\limsup_n -\frac1n \ln \beta_n
 *The remaining case.* Let $P(q = 0) = \varepsilon > 0$. Then $D = \infty$. Accept $P$ if some $x_i$ has $q(x_i) = 0$. This never happens under $Q^n$, and under $P^n$ it fails with the chance $(1 - \varepsilon)^n$. So $\beta_n(\alpha) = 0$ for all large $n$.
 :::
 
-::: figure fig:umpt-stein {fig=p7-umpt-stein width=0.8}
-The number $-\frac1n \ln \beta_n(0.05)$ for $n$ tosses of a coin, with the chance $0.5$ of heads under $P$ and $0.6$ under $Q$. The horizontal line is the limit $0.0204$.
-:::
-
 ::: example ex:umpt-coin (A fair coin against a chance of 0.6)
 With the chance $0.5$ of heads under $P$ and $0.6$ under $Q$ we get $D(P \Vert Q) = 0.5 \ln \frac{0.5}{0.6} + 0.5 \ln \frac{0.5}{0.4} = 0.0204$. In the other direction it is $0.0201$. For the size $0.05$ the exact value of $-\frac1n \ln \beta_n$ is $0.0103$ for $n = 100$, where $\beta_n = 0.359$, and $0.0151$ for $n = 2000$ (@fig:umpt-stein). So $e^{-nD}$ is a poor approximation of the error itself.
+:::
+
+::: figure fig:umpt-stein {fig=p7-umpt-stein width=0.8}
+The number $-\frac1n \ln \beta_n(0.05)$ for $n$ tosses of a coin, with the chance $0.5$ of heads under $P$ and $0.6$ under $Q$. The horizontal line is the limit $0.0204$.
 :::
 
 The two errors have different roles here: only the second one goes to $0$. If both go to $0$ and we want their sum small, the exponent is another number, $-\ln \min_{0 \le s \le 1} \int p^{1 - s} q^s \, d\mu$ (@sec:ldev-uses). Section 2.8 of P5 proves a form of the lemma for information theory.

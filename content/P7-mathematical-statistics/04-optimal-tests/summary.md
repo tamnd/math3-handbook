@@ -14,7 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\phi$, $\phi^*$ | test, best test | @sec:umpt-generalized |
+| $\phi$ | test: the chance of a rejection for given data | @sec:umpt-opening |
+| $\phi^*$ | best test | @sec:umpt-generalized |
 | $\beta(\theta)$ | power function | @sec:umpt-unbiased |
 | $\psi_a$ | window on the scale of probabilities | @sec:umpt-one-sided |
 | $\rho(P, Q)$ | affinity | @sec:umpt-hellinger |

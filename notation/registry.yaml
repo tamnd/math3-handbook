@@ -2631,6 +2631,8 @@ symbols:
     concept: vertex-cover
     volume: D1
     local:
+      - scope: P7/04-optimal-tests
+        meaning: 'the power function of a test, the chance of a rejection at the parameter value \theta, as \beta(\theta)'
       - meaning: the power function of a test, the chance that the test rejects at the parameter value theta, as beta(theta)
         scope: P2/06-hypothesis-tests
       - scope: D4/04-random-graphs
@@ -3226,6 +3228,8 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: P7/04-optimal-tests
+        meaning: a test, the chance phi(x) that a randomized test rejects at the data x
       - scope: C4/09-interior-point
         meaning: the restriction phi(s) = f(x + s v) of a function f to a line
       - meaning: a test function, the chance phi(x) that a randomized test rejects at the data x
@@ -3694,6 +3698,8 @@ symbols:
     concept: correlation
     volume: P1
     local:
+      - scope: P7/04-optimal-tests
+        meaning: 'the affinity of two laws, the integral of \sqrt{pq} for their densities p and q, as \rho(P, Q)'
       - scope: P7/02-decision-theory
         meaning: 'the posterior loss of an action a given the data x, as \rho(a \mid x)'
       - scope: P5/03-entropy-inequalities
@@ -5800,6 +5806,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: P7/04-optimal-tests
+        meaning: 'the Hellinger distance of two laws, the L_2 distance of the roots of their densities, as H(P, Q)'
       - scope: P5/02-divergence-information
         meaning: 'the entropy of a random variable or of a law, in bits, as H(X) or H(p); H(Y \mid X) is the conditional entropy'
       - scope: D14/02-np-revisited
@@ -10142,6 +10150,8 @@ symbols:
     concept: division-polynomial
     volume: T4
     local:
+      - scope: P7/04-optimal-tests
+        meaning: 'the test with a window of the width \alpha that starts at a on the scale of probabilities, as \psi_a'
       - scope: T2/08-quadratic-fields
         meaning: the i-th genus character of the narrow classes of a quadratic field, as \psi_i
       - scope: N11/08-eigenvalue-problems
@@ -16568,6 +16578,9 @@ symbols:
     meaning: 'the least error under q of a set of words of length n whose error under p is at most \varepsilon, as \beta_n(\varepsilon)'
     concept: stein-lemma-testing
     volume: P5
+    local:
+      - scope: P7/04-optimal-tests
+        meaning: 'the least second error of a test between P^n and Q^n with the size at most \alpha, as \beta_n(\alpha)'
   # F9 Forcing, Chapter 8
   - latex: '2^{<\kappa}'
     meaning: the supremum of 2^\mu for the cardinals \mu < \kappa
@@ -16769,4 +16782,8 @@ symbols:
   - latex: '\delta_P'
     meaning: the Pitman estimator of a location parameter
     concept: pitman-estimator
+    volume: P7
+  # P7 Mathematical Statistics, Chapter 4
+  - latex: '\phi^*'
+    meaning: a best test for the problem in question
     volume: P7

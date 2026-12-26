@@ -70,12 +70,12 @@ If $U$ is constant given $T = t$, both sides are $\alpha$.
 *Existence.* For each $t$ use the window of @lem:umpt-constants for the law $\kappa_{\theta_i}(t, \cdot)$, with $i = 1$ in (b) and (c). In (a) it is the last window with the width $\alpha$. In the other problems let $a(t)$ be the least $a$ for which the second equation holds. We show that $a(t)$ is measurable. The distribution function $F(u, t)$ of the law is measurable in $t$ and continuous from the right in $u$, so it is measurable in $(u, t)$. The same holds for $F(u-, t)$, and so $\psi_a(u, t)$ is measurable in $(a, u, t)$. By the lemma the number $G(a, t) = E \, g(U) \psi_a(U, t)$, with the mean for $\kappa_{\theta_i}(t, \cdot)$, is continuous and nondecreasing in $a$. So $a(t) \le s$ holds exactly if $G(s, t)$ is at least the value that we want. This is a measurable set of $t$.
 :::
 
-::: figure fig:umpt-slices {fig=p7-umpt-slices width=0.8}
-The plane of $(U, T)$ for the two machines, where $U$ is the number of failures of the first machine and $T$ is the sum. On each line $T = t$ the best one-sided test with the size $0.05$ rejects at the filled points, and with a draw at the ringed point. The cut depends on $t$. The open square is the observation $(10, 32)$. No point can lie below the dotted line $U = T$.
-:::
-
 ::: example ex:umpt-machines (The answer for the two machines)
 For independent Poisson counts, $\theta = \ln (\lambda_1/\lambda_2)$, $\zeta = \ln \lambda_2$, $U = X$, $T = X + Y$ and $\Omega = \mathbb{R}^2$ (@ex:smod-two-poisson). The conditional law is binomial with the chance $\frac{e^\theta}{1 + e^\theta}$. So the test of @ex:umpt-draw, made for each sum $t$, is UMPU for $\lambda_1 \ge \lambda_2$ against $\lambda_1 < \lambda_2$. No unbiased test, for example one with $X - Y$, has more power at any pair $(\lambda_1, \lambda_2)$ in the alternative (@fig:umpt-slices). The two-sided test rejects for $X \le 9$ and $X \ge 23$, and for $10$ and $22$ with the chance $0.997$.
+:::
+
+::: figure fig:umpt-slices {fig=p7-umpt-slices width=0.8}
+The plane of $(U, T)$ for the two machines, where $U$ is the number of failures of the first machine and $T$ is the sum. On each line $T = t$ the best one-sided test with the size $0.05$ rejects at the filled points, and with a draw at the ringed point. The cut depends on $t$. The open square is the observation $(10, 32)$. No point can lie below the dotted line $U = T$.
 :::
 
 ::: check chk:umpt-nuisance
