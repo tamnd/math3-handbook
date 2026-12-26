@@ -1,0 +1,12 @@
+key: joyalstreet1991b
+type: incollection
+authors: [André Joyal, Ross Street]
+title: An introduction to Tannaka duality and quantum groups
+booktitle: "Category Theory (Como, 1990)"
+publisher: Springer
+series: Lecture Notes in Mathematics 1488
+year: 1991
+pages: 413-492
+doi: 10.1007/BFb0084235
+open: false
+note: Rebuilds a coalgebra or a Hopf algebra from its category of comodules, and treats braided categories.
