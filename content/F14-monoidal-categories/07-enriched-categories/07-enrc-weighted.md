@@ -24,7 +24,7 @@ If $\mathcal{D}$ has one object $\ast$ with $\mathcal{D}(\ast, \ast) = I$, then 
 
 ## Conical limits
 
-An ordinary diagram has a limit with the constant weight $I$ if $\mathcal{V}$ has small coproducts [@kelly1982, Section 3.8]. We define this limit directly. Let $J$ be a small category, $G \colon J \to \mathcal{B}_0$ a functor and $\pi_i \colon I \to \mathcal{B}(L, G(i))$ a cone in $\mathcal{B}_0$. We call $L$ a *conical limit* of $G$ if for each $b$ the morphism with the components $\pi_i \cdot 1$,
+An ordinary diagram gets the constant weight $I$. This is a special case if $\mathcal{V}$ has small coproducts [@kelly1982, Section 3.8]. We define the limit directly. Let $J$ be a small category, $G \colon J \to \mathcal{B}_0$ a functor and $\pi_i \colon I \to \mathcal{B}(L, G(i))$ a cone in $\mathcal{B}_0$. We call $L$ a *conical limit* of $G$ if for each $b$ the morphism with the components $\pi_i \cdot 1$,
 $$ \mathcal{B}(b, L) \to \lim_{i \in J} \mathcal{B}(b, G(i)) , $$ {#eq:enrc-conical}
 is an isomorphism of $\mathcal{V}$. Conical products and conical equalizers are defined in this way. The points of @eq:enrc-conical give the usual universal property, so a conical limit is a limit in $\mathcal{B}_0$. But we ask for more. For distances the points say when a distance is $0$, and the isomorphism says $d(b, L) = \sup_i d(b, G(i))$ for all $b$.
 

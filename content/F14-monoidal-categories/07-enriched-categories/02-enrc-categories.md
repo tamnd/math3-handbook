@@ -88,7 +88,7 @@ The first term is $(1 \otimes \sigma_{X, Y}) \circ \sigma_{X \otimes Y, Z}$, so 
 *Part 3.* The composition of $(\mathcal{A}^{\mathrm{op}})^{\mathrm{op}}$ is $M \circ \sigma \circ \sigma = M$. For $\sigma \colon \mathcal{A} \otimes \mathcal{B} \to \mathcal{B} \otimes \mathcal{A}$, both sides of the condition on a composite are $M \otimes M$ after a morphism $A_2 B_2 A_1 B_1 \to B_2 B_1 A_2 A_1$ made of $\sigma$. By the hexagons each of these exchanges $A_2$ with $B_2$, $A_1$ with $B_1$ and $A_2$ with $B_1$ once. One of them starts with two more moves, $B_2$ past $A_1$ and back, and these cancel by symmetry.
 :::
 
-If the braiding is not a symmetry, the inverse braiding gives a second opposite category, and in general only the one after the other leads back to $\mathcal{A}$.
+If the braiding is not a symmetry, the inverse braiding gives a second opposite category. In general you come back to $\mathcal{A}$ only if you take the two opposites one after the other.
 
 ::: check chk:enrc-categories
 1. Let $A$ and $B$ be algebras over $K$. What is a $\mathsf{Vect}_K$-functor $\mathsf{B}A \to \mathsf{B}B$, and what is a transformation between two of them?
