@@ -1,7 +1,7 @@
 ---
 title: Phân tích giá trị kỳ dị
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/index.md
-source_hash: "20d115bf"
+source_hash: "24d38734"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:svdc-opening cho thấy các giá trị kỳ dị của một ma trận làm mờ cấp 64. Chúng giảm từ 1 xuống dưới $10^{-16}$, và các giá trị cuối cùng là nhiễu.
 
 ::: figure fig:svdc-opening {fig=c3-svdc-opening width=0.9}
-Các giá trị kỳ dị của ma trận làm mờ Gauss cấp 64 của @sec:svdc-opening, tính với độ chính xác kép, trên thang lôgarit (các chấm màu nhấn). Các vòng tròn xám là các giá trị kỳ dị của cùng ma trận đó sau khi mỗi phần tử được nhân với $1 + 2^{-53} r$, với $r$ ngẫu nhiên trong $(-1, 1)$. Hai tập này khớp nhau tới 1% cho đến $\sigma_{60}$; xa hơn, chúng khác nhau từ 2% tới 26%. Đường nét đứt là $64 \varepsilon_{\mathrm{mach}} \sigma_1 \approx 1.4 \cdot 10^{-14}$, có 57 giá trị nằm trên nó.
+Các giá trị kỳ dị của ma trận làm mờ Gauss cấp 64 của @sec:svdc-opening, tính với độ chính xác kép, trên thang lôgarit (các chấm màu nhấn). Các vòng tròn xám là các giá trị kỳ dị của cùng ma trận đó sau khi mỗi phần tử được nhân với $1 + 2^{-53} r$, với $r$ ngẫu nhiên trong $(-1, 1)$. Hai tập này khớp nhau tới 2% cho đến $\sigma_{60}$; xa hơn, một số giá trị khác nhau vài phần trăm hoặc hơn. Đường nét đứt là $64 \varepsilon_{\mathrm{mach}} \sigma_1 \approx 1.4 \cdot 10^{-14}$, có 57 giá trị nằm trên nó.
 :::
 
 A1 đã chứng minh rằng mọi ma trận đều có một phân tích giá trị kỳ dị $A = U \Sigma V^{\mathsf T}$, và từ đó đọc ra hạng, các chuẩn và các xấp xỉ tốt nhất có hạng thấp hơn. A1 tính các nhân tử bằng phương pháp Jacobi một phía. Chương này tính chúng theo cách các thư viện vẫn làm, và hỏi các số tính được có nghĩa là gì.

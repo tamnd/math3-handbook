@@ -1,0 +1,10 @@
+key: toda1991
+type: article
+authors: [Seinosuke Toda]
+title: "PP is as hard as the polynomial-time hierarchy"
+venue: "SIAM Journal on Computing, 20(5)"
+year: 1991
+pages: 865-877
+doi: 10.1137/0220053
+open: false
+note: Proves that a machine with an oracle in PP decides each set of the polynomial hierarchy in polynomial time.

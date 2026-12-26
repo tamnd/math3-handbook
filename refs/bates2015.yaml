@@ -1,0 +1,12 @@
+key: bates2015
+type: article
+authors: [Douglas Bates, Martin Mächler, Ben Bolker, Steve Walker]
+title: Fitting linear mixed-effects models using lme4
+journal: Journal of Statistical Software
+volume: 67
+number: 1
+year: 2015
+pages: 1-48
+doi: 10.18637/jss.v067.i01
+open: true
+note: The paper on the R package lme4, which contains the dyestuff data under the name Dyestuff.

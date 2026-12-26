@@ -1,0 +1,10 @@
+key: stockmeyer1983
+type: inproceedings
+authors: [Larry Stockmeyer]
+title: "The complexity of approximate counting"
+venue: "Proceedings of the Fifteenth Annual ACM Symposium on Theory of Computing (STOC 1983)"
+year: 1983
+pages: 118-126
+doi: 10.1145/800061.808740
+open: false
+note: Places the approximate values of the functions in #P in a low level of the polynomial hierarchy.

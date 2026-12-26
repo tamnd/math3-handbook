@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/P2-statistics/11-analysis-of-variance/notes.md
-source_hash: "ecb8d331"
+source_hash: "8bf8301a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ George Snedecor lập bảng cho chính tỉ số của các bình phương trun
 
 ## Đi tiếp từ đây
 
-Chương 12 phát triển mô hình tuyến tính chuẩn tổng quát: các phân phối không trung tâm, định lý Cochran và kiểm định $F$ cho mọi giả thuyết tuyến tính, với kiểm định $F$ một nhân tố là một hệ quả. Các hiệu ứng ngẫu nhiên và các thành phần phương sai, các mô hình hỗn hợp và các phép đo lặp lại mở rộng phân tích phương sai trong P7 và trong các tập sau P15 đến P18. Trong học máy, cùng phép so sánh các mô hình lồng nhau dùng để chọn giữa các mô hình, và việc tách một phương sai thành các phần đo mức độ mà mỗi đầu vào giải thích được.
+Chương 12 phát triển mô hình tuyến tính chuẩn tổng quát: các phân phối không trung tâm, định lý Cochran và kiểm định $F$ cho mọi giả thuyết tuyến tính, với kiểm định $F$ một nhân tố là một hệ quả. P7 mở rộng phân tích phương sai sang các hiệu ứng ngẫu nhiên và các thành phần phương sai, cho bố trí một nhân tố cân bằng. Các mô hình hỗn hợp tổng quát và các phép đo lặp lại là những mở rộng xa hơn, mà P7 không xét. Trong học máy, cùng phép so sánh các mô hình lồng nhau dùng để chọn giữa các mô hình, và việc tách một phương sai thành các phần đo mức độ mà mỗi đầu vào giải thích được.
 
 ## Đọc thêm
 

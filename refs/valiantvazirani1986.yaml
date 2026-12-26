@@ -1,0 +1,10 @@
+key: valiantvazirani1986
+type: article
+authors: [Leslie G. Valiant, Vijay V. Vazirani]
+title: "NP is as easy as detecting unique solutions"
+venue: "Theoretical Computer Science, 47"
+year: 1986
+pages: 85-93
+doi: 10.1016/0304-3975(86)90135-0
+open: true
+note: Gives a randomized reduction from satisfiability to formulas with at most one satisfying assignment.

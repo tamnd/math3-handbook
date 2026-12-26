@@ -4269,6 +4269,8 @@ symbols:
         meaning: 'the value of a graph L in a certificate, as v(L)'
       - scope: P6/10-stochastic-control
         meaning: 'the value function of a control problem, as v(t, x)'
+      - scope: P7/03-unbiased-estimation
+        meaning: 'the trigamma function, the second derivative of \ln \Gamma'
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -4939,6 +4941,8 @@ symbols:
         meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
       - scope: N16/09-ornstein-theorem
         meaning: 'the set of the joinings of two measures, as J(\mu, \nu)'
+      - scope: P7/03-unbiased-estimation
+        meaning: 'the information of a prior density w, as J(w)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6947,6 +6951,8 @@ symbols:
         meaning: the oriented intersection number of a map f with a submanifold Z, or of two maps f and g, as I(f, Z) and I(f, g)
       - scope: T8/03-liouville-e-pi
         meaning: 'Hermite''s integral of e^(t-u) f(u) over the segment from 0 to t, as I(t)'
+      - scope: P7
+        meaning: 'the information matrix of a model with several parameters, as I(\theta)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -9125,6 +9131,8 @@ symbols:
         meaning: the exponent of the prime p in the discriminant of a number field E, as s_p
       - scope: G12/08-maximal-tori
         meaning: 'the reflection of a root \alpha on i\mathfrak{t}, as s_\alpha'
+      - scope: P7
+        meaning: 'the score of a model at the parameter \theta, as s_\theta'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -11935,6 +11943,8 @@ symbols:
         meaning: 'the kernel of e^\alpha in a maximal torus T, as U_\alpha'
       - scope: T8/03-liouville-e-pi
         meaning: 'the union of the intervals with the radius q^(-n) around the fractions p/q with q from 2 on, without their centers, as U_n'
+      - scope: P7/03-unbiased-estimation
+        meaning: 'the U-statistic of n data, as U_n'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -13509,6 +13519,8 @@ symbols:
         meaning: 'the z-transform of the signal x, as X(z)'
       - scope: T3/02-zeta-critical-strip
         meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
+      - scope: D14/07-counting-complexity
+        meaning: the matrix X without the rows in O and the columns in I, as X(O; I)
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -13885,6 +13897,9 @@ symbols:
     meaning: the root of unity e^{2 pi i/n}, as \zeta_n
     concept: cyclotomic-integer
     volume: T2
+    local:
+      - scope: P7/03-unbiased-estimation
+        meaning: 'the variance of the mean of the kernel of a U-statistic when c arguments are known, as \zeta_c'
   # T2 Algebraic Number Theory, Chapter 11
   - latex: '|x|_\infty'
     meaning: the usual absolute value of a rational number x, beside the p-adic ones
@@ -16761,6 +16776,47 @@ symbols:
   - latex: 'A_5'
     meaning: the group of the 60 even permutations of five points
     volume: D14
+
+  # D14 Computational Complexity, Chapter 7
+  - latex: '\operatorname{perm} .'
+    meaning: the permanent of a square matrix
+    concept: matrix-permanent
+    volume: D14
+  - latex: '\mathrm{\#P}'
+    meaning: the functions that count certificates of polynomial length
+    concept: sharp-p-class
+    volume: D14
+  - latex: '\mathrm{\#SAT}'
+    meaning: the number of satisfying assignments of a CNF
+    concept: sharp-p-complete
+    volume: D14
+  - latex: '\mathrm{\#3SAT}'
+    meaning: the number of satisfying assignments of a 3-CNF
+    concept: sharp-p-complete
+    volume: D14
+  - latex: '\mathrm{P}^{\mathrm{\#P}}'
+    meaning: the sets that a machine decides in polynomial time with an oracle for a function that counts certificates
+    concept: sharp-p-class
+    volume: D14
+  - latex: 'M_\varphi'
+    meaning: "Valiant's matrix for the formula \\varphi"
+    concept: valiant-permanent-theorem
+    volume: D14
+    local:
+      - scope: G9/07-handle-decompositions
+        meaning: the result of a surgery on M
+  - latex: '\mathrm{\oplus P}'
+    meaning: the sets on which a function that counts certificates is odd, and even outside
+    concept: parity-p-class
+    volume: D14
+  - latex: '\mathrm{BPP}^{\mathrm{\oplus P}}'
+    meaning: the sets that a machine with coins decides in polynomial time with an oracle in \mathrm{\oplus P} and an error of at most 1/3
+    concept: parity-p-class
+    volume: D14
+  - latex: 'g^{(i)}'
+    meaning: "Toda's polynomial g(t) = 4t^3 + 3t^4, applied i times"
+    concept: toda-theorem
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -17186,6 +17242,23 @@ symbols:
   - latex: 'M^*_t'
     meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
     volume: P6
+  # P7 Mathematical Statistics, Chapter 3
+  - latex: 'I_T'
+    meaning: 'the information matrix of the law of a statistic T'
+    concept: fisher-information
+    volume: P7
+  - latex: 'I_{11 \cdot 2}'
+    meaning: 'the efficient information I_{11} - I_{12} I_{22}^{-1} I_{21} for the first part of a parameter'
+    concept: efficient-information
+    volume: P7
+  - latex: '\tilde s_{.}'
+    meaning: 'the part of a score that is orthogonal to the scores of the nuisance parameters'
+    concept: efficient-information
+    volume: P7
+  - latex: '\sigma_A^2'
+    meaning: 'the variance of the effects of the batches in the random effects model'
+    concept: variance-component
+    volume: P7
   # G16 Symplectic Geometry, Chapter 2
   - latex: '\omega_{\mathrm{FS}}'
     meaning: 'the Fubini-Study form of \mathbb{C}P^n, for which a complex line has the area \pi'
