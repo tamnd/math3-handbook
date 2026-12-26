@@ -1,7 +1,7 @@
 ---
 title: "Xét tính ổn định mà không cần nghiệm"
 source: content/C6-signal-processing/05-z-transform/04-ztrf-stability.md
-source_hash: "b44912d6"
+source_hash: "6e6e0806"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Từ đây trở đi, cho $P(z) = z^N + c_1 z^{N-1} + \dots + c_N$ là một đa
 
 Sai khác dấu, $c_N$ là tích các nghiệm. Nếu $|c_N| \ge 1$ thì có một nghiệm có môđun ít nhất là $1$. Nếu $|c_N| < 1$ thì ta chưa biết gì, nhưng ta có thể hạ bậc xuống một. Công cụ là đa thức đảo ngược $P^*(z) = z^N\, \overline{P(1/\bar z)} = 1 + \bar c_1 z + \dots + \bar c_N z^N$. Với $|z| = 1$ ta có $1/\bar z = z$, nên $|P^*(z)| = |P(z)|$. Đặt $\gamma = c_N = P(0)$. Khi đó $P - \gamma P^*$ có hệ số tự do $0$, nên ta chia được nó cho $z$.
 
-::: theorem thm:ztrf-schur-cohn (Phép thử của Schur và Cohn)
+::: theorem thm:ztrf-schur-cohn (Phép thử của Schur và Cohn) {lean="none: thư viện này chỉ có phần (a), chưa có bước giảm bậc và chính phép kiểm tra"}
 Cho $P$ là một đa thức monic bậc $N \ge 1$ với hệ số phức, và cho $\gamma = P(0)$.
 
 (a) Nếu $|\gamma| \ge 1$ thì $P$ có một nghiệm với $|z| \ge 1$.
@@ -56,9 +56,6 @@ Theo định lý Rouché (@thm:argp-rouche), trong hình tròn mở $G$ có số
 Bây giờ giả sử mọi nghiệm của $Q$ nằm trong hình tròn mở. Khi đó $G$ có $N$ không điểm ở đó và không có không điểm nào trên đường tròn. Nếu $P(z_0) = 0$ tại một điểm của đường tròn thì $|P^*(z_0)| = |P(z_0)| = 0$ và $G(z_0) = 0$, mâu thuẫn. Vậy $P \ne 0$ trên đường tròn, @eq:ztrf-rouche đúng ở đó, và $P$ có $N$ không điểm trong hình tròn mở theo cùng định lý ấy.
 
 (c) Nếu quá trình đi tới $P_0 = 1$, đa thức không có nghiệm nào, thì theo (b) mọi nghiệm của $P_1, P_2, \dots, P_N$ nằm trong hình tròn mở. Nếu quá trình dừng tại $P_n$ với $|\gamma_n| \ge 1$ thì $P_n$ có một nghiệm ở ngoài hình tròn mở theo (a). Theo (b), $P_{n+1}, \dots, P_N$ cũng vậy.
-:::
-
-::: lean thm:ztrf-schur-cohn
 :::
 
 Các số $\gamma_N, \dots, \gamma_1$ là các số thử của **phép thử Schur-Cohn**. Với hệ số thực thì chúng là số thực. Việc dừng lại cho biết có một nghiệm nằm trên hoặc ngoài đường tròn đơn vị, và không cho biết gì hơn. Chẳng hạn $z - 1$ và $z - 2$ đều dừng ngay, và $z^2 + \frac52 z + 1$ dừng với $\gamma_2 = 1$, dù các nghiệm của nó là $-\frac12$ và $-2$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.96pt" height="180.52pt" viewBox="0 0 368.96 180.52">
 <!-- figure c8-symn-cyclic from figs/C8/c8-symn-cyclic.py, function cyclic; fig:symn-cyclic -->
-<metadata id="m3-figure">{"name": "c8-symn-cyclic", "source": "figs/C8/c8-symn-cyclic.py", "function": "cyclic", "labels": ["fig:symn-cyclic"], "sha256": "a03479823116099b8d782bb860c8e025823497363ec70bba0582a7aa4a937bf8", "alt": "Two panels. The first shows an ellipse around the origin with sixteen dots, which are far apart near the long ends and close together at the flat sides as seen in angle. The second shows the distance to the right and the angle upward: a curve that swings twice between two distances while it rises by one full turn, with the same dots, and a dashed copy of it a little higher."}</metadata>
+<metadata id="m3-figure">{"name": "c8-symn-cyclic", "source": "figs/C8/c8-symn-cyclic.py", "function": "cyclic", "labels": ["fig:symn-cyclic"], "sha256": "6c9a15db151a99f2a837361283cda6ffaa7fcbc40a0aad8eaac66fc26b790dce", "alt": "Two panels. The first shows an ellipse around the origin with sixteen dots, which are close together near the long ends and far apart at the flat sides. The second shows the distance to the right and the angle upward: a curve that swings twice between two distances while it rises by one full turn, with the same dots, and a dashed copy of it a little higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

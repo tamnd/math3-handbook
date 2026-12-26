@@ -1,0 +1,12 @@
+key: hill1999
+type: article
+authors: [Johan Håstad, Russell Impagliazzo, Leonid A. Levin, Michael Luby]
+title: A pseudorandom generator from any one-way function
+journal: SIAM Journal on Computing
+volume: 28
+number: 4
+year: 1999
+pages: 1364-1396
+doi: 10.1137/S0097539793244708
+open: false
+note: Proves that secure pseudorandom generators exist if and only if one-way functions exist.

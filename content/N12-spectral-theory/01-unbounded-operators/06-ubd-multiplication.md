@@ -45,7 +45,7 @@ The position operator $M_x$ on $L^2(\mathbb{R})$ has $\sigma(M_x) = \mathbb{R}$,
 :::
 
 ::: example ex:ubd-step-multiplication
-Let $g(x) = x$ on $[0, 1]$ and $g(x) = 2$ on $(1, 2]$, and let $M_g$ act on $L^2(0, 2)$. Its spectrum is $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$ (@fig:ubd-multiplication). The value $2$ is taken on $(1, 2]$, of length $1$, so it is an eigenvalue, and its eigenspace $L^2(1, 2)$ has infinite dimension. So $2$ is an isolated eigenvalue of infinite multiplicity, which no compact operator can have.
+Let $g(x) = x$ on $[0, 1]$ and $g(x) = 2$ on $(1, 2]$, and let $M_g$ act on $L^2(0, 2)$. Its spectrum is $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$ (@fig:ubd-multiplication). The value $2$ is taken on $(1, 2]$, of length $1$, so it is an eigenvalue, and its eigenspace $L^2(1, 2)$ has infinite dimension. So $2$ is a nonzero isolated eigenvalue of infinite multiplicity, which no compact operator can have.
 :::
 
 ::: figure fig:ubd-multiplication {fig=n12-ubd-multiplication width=0.8}

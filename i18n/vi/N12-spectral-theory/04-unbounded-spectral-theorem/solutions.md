@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/solutions.md
-source_hash: "bdbc22e9"
+source_hash: "c6bfaa9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ và công thức mở rộng cho toàn bộ $L^2(0, \infty)$ theo tính liên t�
 ::: solution exr:spub-abs-momentum-domain
 Theo @eq:spub-unitary-invariance và @ex:spub-multiplication-pvm, $|P| = \mathcal{F}^{-1} M_{2\pi|\xi|} \mathcal{F}$ trên $\{ u : \int |2\pi\xi|^2 |\hat u|^2 < \infty \} = D(P) = H^1(\mathbb{R})$, và $\lVert |P| u \rVert^2 = \int 4\pi^2 \xi^2 |\hat u|^2 = \lVert P u \rVert^2$. Khi đó $|P|^2$ và $P^2$ đều là nhân tử $4\pi^2 \xi^2$ trên $H^2(\mathbb{R})$, tức là $-\frac{d^2}{dx^2}$ theo @prop:spub-laplacian. Nếu $\hat u$ triệt tiêu trên $(0, \infty)$ và $u \ne 0$, thì $|P| u = -P u \ne P u$.
 
-$|P|$ không địa phương. Cho $u \ne 0$ trơn với giá trong $(0, 1)$, và giả sử $|P| u = 0$ bên ngoài $[0, 1]$. Khi đó $u$ và $|P| u$ có giá compact, nên $\hat u$ và $g = 2\pi|\xi| \hat u$ mở rộng thành các hàm nguyên. Trên $(0, \infty)$, $g = 2\pi \xi \hat u$, và hai hàm nguyên trùng nhau trên một nửa đường thẳng thì trùng nhau ở mọi nơi, nên $g(\xi) = 2\pi \xi \hat u(\xi)$ với mọi $\xi$. Tương tự, $g(\xi) = -2\pi \xi \hat u(\xi)$ với mọi $\xi$. Vậy $\xi \hat u = 0$, $\hat u = 0$ và $u = 0$, mâu thuẫn. Thật ra $|P| u = \mathcal{H}(u')$ với phép biến đổi Hilbert $\mathcal{H}$, và với $x \notin [0, 1]$, tích phân từng phần cho $|P| u(x) = -\frac1\pi \int u(y) (x - y)^{-2} \, dy$, và giá trị này âm khi $u \ge 0$.
+$|P|$ không địa phương. Cho $u \ne 0$ trơn với giá trong $(0, 1)$, và giả sử $|P| u = 0$ bên ngoài $[0, 1]$. Khi đó $u$ và $|P| u$ có giá compact, nên $\hat u$ và $g = 2\pi|\xi| \hat u$ mở rộng thành các hàm nguyên. Trên $(0, \infty)$, $g = 2\pi \xi \hat u$, và hai hàm nguyên trùng nhau trên một nửa đường thẳng thì trùng nhau ở mọi nơi, nên $g(\xi) = 2\pi \xi \hat u(\xi)$ với mọi $\xi$. Tương tự, $g(\xi) = -2\pi \xi \hat u(\xi)$ với mọi $\xi$. Vậy $\xi \hat u = 0$, $\hat u = 0$ và $u = 0$, mâu thuẫn. Thật ra $|P| u$ là biến đổi Hilbert của $u'$, và với $x \notin [0, 1]$, tích phân từng phần cho $|P| u(x) = -\frac1\pi \int u(y) (x - y)^{-2} \, dy$, và giá trị này âm khi $u \ge 0$.
 :::
 
 ::: solution exr:spub-zero-projection

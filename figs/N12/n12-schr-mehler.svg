@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="109.68pt" viewBox="0 0 378.1 109.68">
 <!-- figure n12-schr-mehler from figs/N12/n12-schr-mehler.py, function mehler; fig:schr-mehler -->
-<metadata id="m3-figure">{"name": "n12-schr-mehler", "source": "figs/N12/n12-schr-mehler.py", "function": "mehler", "labels": ["fig:schr-mehler"], "sha256": "d8567bf88a7a26886ef352e1abae23347db0510e3273d92b984d79f2ab1e9db2", "alt": "Two surfaces over the square from -3 to 3 in x and y, drawn as white meshes in perspective. Left, t = 0.1: a narrow ridge along the diagonal x = y, highest near the centre and lower towards the corners. Right, t = 1: a low round bump in the middle, about a quarter as high as the ridge."}</metadata>
+<metadata id="m3-figure">{"name": "n12-schr-mehler", "source": "figs/N12/n12-schr-mehler.py", "function": "mehler", "labels": ["fig:schr-mehler"], "sha256": "56b33fb72c515038cdf44fe6e1774a51ba072ad152eff62c44c98a59f12a0ddf", "alt": "Two surfaces over the square from -3 to 3 in x and y, drawn as grey meshes in perspective, shaded blue where they are high. Left, t = 0.1: a narrow ridge along the diagonal x = y, highest near the centre and lower towards the corners. Right, t = 1: a low round bump in the middle, about a quarter as high as the ridge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

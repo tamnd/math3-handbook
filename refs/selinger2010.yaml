@@ -1,0 +1,12 @@
+key: selinger2010
+type: chapter
+authors: [Peter Selinger]
+title: A survey of graphical languages for monoidal categories
+booktitle: New Structures for Physics
+editors: [Bob Coecke]
+publisher: Springer
+year: 2010
+pages: 289-355
+doi: 10.1007/978-3-642-12821-9_4
+open: false
+note: Lists the kinds of string diagrams for many kinds of monoidal categories, with the coherence theorem for each and its status.

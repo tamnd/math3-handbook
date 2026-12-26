@@ -21,10 +21,10 @@ assert all(D[k] % D[k + 1] == 0 and D[k] != D[k + 1] for k in range(3))   # each
 N = 12
 
 ALT = ("Two panels. Left: four rows of the integers 0 to 12, from bottom to top the ideals (12), (6), (3) and (1); "
-       "each row marks the multiples of its generator, and the label on the left says which generator the step "
+       "each row marks the multiples of its generator, and the label on the right says which generator the step "
        "adds: 18, then 15, then 10. The top row marks every integer, and the chain stops. Right: a column of the "
-       "ideals (x_1), (x_1, x_2), (x_1, x_2, x_3), (x_1, ..., x_4) joined by upward arrows marked as strict, with dots "
-       "above to show that it never stops.")
+       "ideals (x_1), (x_1, x_2), (x_1, x_2, x_3), (x_1, ..., x_4) joined by upward arrows marked as strict, with "
+       "dots above to show that it never stops.")
 
 
 def left_panel(c):

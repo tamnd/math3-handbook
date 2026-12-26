@@ -50,7 +50,7 @@ A smallest set $F$ that disconnects $G$ is an edge cut: if $X$ is the vertex set
 
 Let $\delta(G)$ be the smallest degree. The edges at a vertex of degree $\delta(G)$ form an edge cut, and its removal leaves that vertex isolated. So $\kappa'(G) \le \delta(G)$ when $G$ has at least two vertices. A vertex cut is at most as large as an edge cut, by the next theorem of Whitney [@whitney1932].
 
-::: theorem thm:kcon-whitney-inequality (Whitney's inequality)
+::: theorem thm:kcon-whitney-inequality (Whitney's inequality) {lean="none: this library has only the bound of the edge connectivity by the least degree, not the bound of the connectivity by the edge connectivity"}
 Every graph $G$ with at least two vertices satisfies
 $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 :::
@@ -59,9 +59,6 @@ $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 The second inequality was shown above. For the first, let $[X, \overline{X}]$ be an edge cut of size $k = \kappa'(G)$. If every vertex of $X$ is adjacent to every vertex of $\overline{X}$, then $k = a(n - a)$ with $a = \lvert X \rvert$, and $a(n - a) - (n - 1) = (a - 1)(n - a - 1) \ge 0$. So $k \ge n - 1 \ge \kappa(G)$.
 
 Otherwise there are $x \in X$ and $y \in \overline{X}$ that are not adjacent. Build a set $S$ with one vertex for each edge of the cut. For an edge at $x$ take its end in $\overline{X}$, and for any other edge take its end in $X$. Then $\lvert S \rvert \le k$. Neither $x$ nor $y$ is in $S$, since $xy$ is not an edge. A path from $x$ to $y$ crosses the cut by an edge $uv$ with $u \in X$, and $u \in S$ if $u \ne x$, while $v \in S$ if $u = x$. So $S$ separates $x$ from $y$, and $\kappa(G) \le \lvert S \rvert \le k$.
-:::
-
-::: lean thm:kcon-whitney-inequality
 :::
 
 Both inequalities can be strict. In the graph of @fig:kcon-whitney-strict, the vertex $v$ is a separating set by itself, so $\kappa = 1$. Every edge cut has at least two edges, so $\kappa' = 2$, and $\delta = 3$.

@@ -19,7 +19,7 @@ $$ \lim_{T \to \infty} \frac1T \int_1^T |F(t)|^2 \, dt = \sum_{n = 1}^\infty |a_
 :::
 
 ::: proof
-The double series $F(t) \overline{F(t)} = \sum_{m, n} a_m \overline{a_n} (mn)^{-\sigma} \big( \frac nm \big)^{it}$ converges absolutely and uniformly in $t$, so we may integrate it term by term. For $m = n$ the mean of the wave tends to $1$. For $m \neq n$ the integral of $(\frac nm)^{it}$ is at most $\frac{2}{|\log(n/m)|}$, so the mean tends to $0$. All means are at most $1$ in absolute value. By the M-test in the variable $T$ the limit can be taken term by term.
+The double series $F(t) \overline{F(t)} = \sum_{m, n} a_m \overline{a_n} (mn)^{-\sigma} \big( \frac nm \big)^{it}$ converges absolutely and uniformly in $t$, so we may integrate it term by term. For $m = n$ the mean of the wave tends to $1$. For $m \neq n$ the integral of $(\frac nm)^{it}$ is at most $\frac{2}{|\log(n/m)|}$ in absolute value, so the mean tends to $0$. All means are at most $1$ in absolute value. By the M-test in the variable $T$ the limit can be taken term by term.
 :::
 
 This proves the first row, and all $\sigma > 1$. For $\sigma \le 1$ the series does not converge absolutely. We take the finite sum of @lem:anzf-approximation instead and count the terms with $m \neq n$.
@@ -45,7 +45,7 @@ $$ \lim_{T \to \infty} \frac1T \int_1^T |\zeta(\sigma + it)|^2 \, dt = \zeta(2\s
 ::: proof
 Let $\frac12 < \sigma \le 1$. All constants may depend on $\sigma$. We compute the integral over $[T, 2T]$ for $T \ge 2$ and then add such intervals.
 
-*One interval.* For $T \le t \le 2T$ use @lem:anzf-approximation with $x = T$. The term $\frac{T^{1 - s}}{s - 1}$ has the size at most $\frac{T^{1 - \sigma}}{T}$. So $\zeta(\sigma + it) = P(t) + E(t)$ with $P(t) = \sum_{n \le T} n^{-\sigma - it}$ and $E(t) = O(T^{-\sigma})$. Multiply out $|P|^2 = P \overline{P}$ and integrate. The terms with $m = n$ give $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$. The terms with $m \neq n$ give at most $4 D(T)$, since each integral of $(\frac nm)^{it}$ is at most $\frac{2}{\log(n/m)}$ for $m < n$. By @lem:anzf-off-diagonal and $2 - 2\sigma < 1$,
+*One interval.* For $T \le t \le 2T$ use @lem:anzf-approximation with $x = T$. The term $\frac{T^{1 - s}}{s - 1}$ has the size at most $\frac{T^{1 - \sigma}}{T}$. So $\zeta(\sigma + it) = P(t) + E(t)$ with $P(t) = \sum_{n \le T} n^{-\sigma - it}$ and $E(t) = O(T^{-\sigma})$. Multiply out $|P|^2 = P \overline{P}$ and integrate. The terms with $m = n$ give $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$. The terms with $m \neq n$ give at most $4 D(T)$ in absolute value, since each integral of $(\frac nm)^{it}$ is at most $\frac{2}{\log(n/m)}$ in absolute value for $m < n$. By @lem:anzf-off-diagonal and $2 - 2\sigma < 1$,
 $$ \int_T^{2T} |P(t)|^2 \, dt = T \zeta(2\sigma) + O\big( T^{2 - 2\sigma} \log^2 T \big) = T \zeta(2\sigma) + o(T) . $$
 Moreover $\int_T^{2T} |E|^2 = O(T^{1 - 2\sigma})$. By the inequality of Cauchy and Schwarz the mixed terms are at most $2 \big( \int |P|^2 \int |E|^2 \big)^{1/2} = O(T^{1 - \sigma})$. So $\int_T^{2T} |\zeta(\sigma + it)|^2 \, dt = T \zeta(2\sigma) + o(T)$.
 

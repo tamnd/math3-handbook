@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-itma-iteration.py in Vietnamese.
+'a real': 'một số thực'
+alt:
+  f9-itma-iteration: "Một miền cao dần từ trái sang phải, được cắt bởi năm đường thẳng đứng. Các đường này là các mô hình M, M[G_1], M[G_beta], M[G_(beta + 1)] và M[G_kappa], với các bước 0, 1, beta, beta + 1 và kappa ở phía dưới. Một mũi tên có nhãn H_beta đi từ đường thứ ba đến đường thứ tư. Một chấm với dòng chữ “một số thực” nằm trên đường của M[G_beta], cao hơn đầu trên của đường của M[G_1]. Một đường nét đứt nối chấm này với một chấm trên đường cuối cùng."

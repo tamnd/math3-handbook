@@ -22,7 +22,7 @@ title: Solutions
 :::
 
 ::: answer chk:wmx-weak
-1. The powers of $2$ have density $0$, since at most $1 + \log_2 N$ of them are at most $N$. The other set has not. For $N = 2 \cdot 10^m$ it contains all $n$ with $10^m \le n < N$, which is half of the numbers below $N$.
+1. The powers of $2$ have density $0$, since at most $1 + \log_2 N$ of them are at most $N$. The other set does not. For $N = 2 \cdot 10^m$ it contains all $n$ with $10^m \le n < N$, which is half of the numbers below $N$.
 2. Yes. The two exceptional sets have density $0$, and so has their union. Outside the union both sequences converge.
 3. Yes. If $T^{-1}A = A$, then $A \times Y$ is invariant under $T \times S$ and has the measure $\mu(A)$. So this is $0$ or $1$. The same holds for $S$.
 :::
@@ -61,7 +61,7 @@ For $n = 0$ the measure is $\frac12$. For $n \ge 1$ the set $A \cap T^{-n}A$ is 
 :::
 
 ::: solution exr:wmx-rotation-sets
-Take $A = B = [0, \frac14)$. The points $0, \alpha, \dots, j\alpha$ of the circle are different, and two of them have a distance at most $\frac1j$. So there are $n_j \ge 1$ with $\lVert n_j \alpha \rVert_{\mathbb{Z}} \le \frac1j$, and these numbers take infinitely many values because no $n\alpha$ is an integer. If $\lVert n\alpha \rVert_{\mathbb{Z}} \le \frac14$, then $m(A \cap R_\alpha^{-n}A) = \frac14 - \lVert n\alpha \rVert_{\mathbb{Z}}$. Along the $n_j$ this tends to $\frac14$ and not to $\frac{1}{16}$.
+Take $A = B = [0, \frac14)$. The points $0, \alpha, \dots, j\alpha$ of the circle are different, and some two of them have a distance of at most $\frac1j$. So there are $n_j \ge 1$ with $\lVert n_j \alpha \rVert_{\mathbb{Z}} \le \frac1j$, and these numbers take infinitely many values because no $n\alpha$ is an integer. If $\lVert n\alpha \rVert_{\mathbb{Z}} \le \frac14$, then $m(A \cap R_\alpha^{-n}A) = \frac14 - \lVert n\alpha \rVert_{\mathbb{Z}}$. Along the $n_j$ this tends to $\frac14$ and not to $\frac{1}{16}$.
 :::
 
 ::: solution exr:wmx-order-four
@@ -184,7 +184,7 @@ Let $s_1 = 0$. At the time $t_1 + u$ with $h - t_1 \le u \le h - 2$, which is in
 
 A point $x \in b_n^1$ is in $b_n$ at the times $0$, $h_n$ and $2h_n + 1$. Let $G_n$ be the set of the $x \in b_n^1$ for which all three points $x' = x, T^{h_n}x, T^{2h_n + 1}x$ satisfy $e(x') \le \sqrt{\varepsilon_n} \, h_n$. Then
 $$ m(b_n^1 \setminus G_n) \le 6 \sqrt{\varepsilon_n} \, w_n . $$
-For $x \in G_n$ the three windows of $y = Sx$ in Step 2 are all near $C_n$, so two of them differ in at most $2 \sqrt{\varepsilon_n} \, h_n$ places. Hence $Sx \in T^k b_n$ with $\lvert k \rvert \le r_n = 8 \sqrt{\varepsilon_n} \, h_n + 5$. We have $r_n / h_n \to 0$. For large $n$ the number $k = k_n(x)$ is unique, since $2r_n < h_n$.
+For $x \in G_n$ the three windows of $y = Sx$ in Step 2 are all near $C_n$, so any two of them differ in at most $2 \sqrt{\varepsilon_n} \, h_n$ places. Hence $Sx \in T^k b_n$ with $\lvert k \rvert \le r_n = 8 \sqrt{\varepsilon_n} \, h_n + 5$. We have $r_n / h_n \to 0$. For large $n$ the number $k = k_n(x)$ is unique, since $2r_n < h_n$.
 
 *Step 4: the number is the same for all $x \in G_n$.* Let $x, x' \in G_n$ have the numbers $k$ and $k + j$ with $j \ge 1$. At a time $t \in [0, h_n)$ with $0 \le t + k < h_n$ the name of $Sx$ has the symbol $B_n(t + k)$. So $C_n(t) = B_n(t + k)$ for all these $t$ up to $\sqrt{\varepsilon_n} \, h_n$ of them. The same holds for $k + j$. With $u = t + k$ we get $B_n(u) = B_n(u + j)$ for all $u \in [0, h_n - j)$, up to at most $2 \sqrt{\varepsilon_n} \, h_n + r_n$ of them. The levels of these exceptions, the $j \le 2r_n$ top levels and the rest $R_n$ cover $B \mathbin{\triangle} T^{-j}B$. So
 $$ c \le m(B \mathbin{\triangle} T^{-j}B) \le w_n \left( 2 \sqrt{\varepsilon_n} \, h_n + 3 r_n \right) + 3^{-n-1} . $$

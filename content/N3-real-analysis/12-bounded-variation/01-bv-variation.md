@@ -35,7 +35,7 @@ A function of bounded variation is bounded. For $x \in [a, b]$ the partition $\{
 
 For an increasing function the terms of @eq:bv-variation-sum are $f(x_i) - f(x_{i-1})$, and the sum telescopes to $f(b) - f(a)$ for each partition. So an increasing function has $V_a^b(f) = f(b) - f(a)$, and a decreasing function has $V_a^b(f) = f(a) - f(b)$. Smooth functions have bounded variation too.
 
-::: proposition prop:bv-lipschitz (Lipschitz and smooth functions)
+::: proposition prop:bv-lipschitz (Lipschitz and smooth functions) {lean="none: this library has only part 1, the bound for a Lipschitz function, not the integral formula of part 2"}
 1. If $|f(x) - f(y)| \le L |x - y|$ for all $x, y \in [a, b]$, then $V_a^b(f) \le L (b - a)$.
 2. If $f$ has a continuous derivative on $[a, b]$, then
 $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
@@ -44,9 +44,6 @@ $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
 ::: proof
 1. For each partition, $V(f, P) \le \sum L (x_i - x_{i-1}) = L (b - a)$.
 2. By the fundamental theorem of calculus (@thm:ftc-second), $|f(x_i) - f(x_{i-1})| = \big| \int_{x_{i-1}}^{x_i} f' \big| \le \int_{x_{i-1}}^{x_i} |f'|$. We add over $i$ and get $V(f, P) \le \int_a^b |f'|$. For the reverse inequality, the mean value theorem (@thm:mean-value) gives a point $s_i \in (x_{i-1}, x_i)$ with $f(x_i) - f(x_{i-1}) = f'(s_i)(x_i - x_{i-1})$. So $V(f, P) = \sum |f'(s_i)| (x_i - x_{i-1})$ is at least the lower sum of $|f'|$ for $P$. The supremum of the lower sums over $P$ is $\int_a^b |f'|$, so $V_a^b(f) \ge \int_a^b |f'|$.
-:::
-
-::: lean prop:bv-lipschitz
 :::
 
 For example, $V_0^{2\pi}(\sin) = \int_0^{2\pi} |\cos x| \, dx = 4$. The sine rises by $1$, falls by $2$ and rises by $1$. The function $x^2 \sin(1/x)$ with the value $0$ at $0$ has the derivative $2x \sin(1/x) - \cos(1/x)$ for $x \ne 0$ and $0$ at $0$. The derivative is bounded by $3$ on $[0, 1]$, so the mean value theorem makes the function Lipschitz with constant $3$, and it has bounded variation on $[0, 1]$. The factor $x^2$ matters.

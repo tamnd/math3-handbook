@@ -1,7 +1,7 @@
 ---
 title: Tập lồi và tổ hợp lồi
 source: content/C4-optimization/01-convex-sets/01-cvxs-sets.md
-source_hash: "d3c52b27"
+source_hash: "44b64f60"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $x_1, \dots, x_k \in \mathbb{R}^n$. Một **tổ hợp lồi** của $x_1, \
 $$ \lambda_1 x_1 + \dots + \lambda_k x_k \qquad \text{với } \lambda_i \ge 0 \text{ và } \lambda_1 + \dots + \lambda_k = 1 . $$ {#eq:cvxs-convex-combination}
 :::
 
+::: lean def:cvxs-convex-combination
+:::
+
 Các trọng số $\lambda_i$ là tỉ lệ của một hỗn hợp. Với $k = 2$ các tổ hợp lồi tạo thành đoạn thẳng $[x_1, x_2]$. Với ba điểm của mặt phẳng không thẳng hàng, chúng tạo thành tam giác có các đỉnh đó, và các trọng số là tọa độ trọng tâm của điểm. Ví dụ: $(1, 1) = \frac12 (0, 0) + \frac14 (4, 0) + \frac14 (0, 4)$, và điểm này nằm bên trong tam giác có các đỉnh đó.
 
 ::: lemma lem:cvxs-combinations (Tập lồi chứa các tổ hợp lồi của nó)
@@ -27,6 +30,9 @@ Một tập $C$ là lồi khi và chỉ khi nó chứa mọi tổ hợp lồi c�
 
 ::: proof
 Nếu $C$ chứa mọi tổ hợp lồi, nó chứa các tổ hợp lồi của hai điểm, nên nó lồi. Với chiều ngược lại ta quy nạp theo số điểm $k$. Với $k = 1$ tổ hợp là $x_1 \in C$. Cho $k \ge 2$, và cho $x = \sum_{i=1}^k \lambda_i x_i$ là một tổ hợp lồi của các điểm của $C$. Nếu $\lambda_k = 1$, thì $x = x_k \in C$. Nếu không, đặt $s = 1 - \lambda_k > 0$. Các trọng số $\lambda_i / s$ với $i < k$ không âm và có tổng bằng 1, nên $z = \sum_{i < k} (\lambda_i/s) x_i$ thuộc $C$ theo giả thiết quy nạp. Khi đó $x = s z + (1 - s) x_k$ nằm trên đoạn $[z, x_k]$, nên $x \in C$.
+:::
+
+::: lean lem:cvxs-combinations
 :::
 
 ## Các phép toán giữ tính lồi
@@ -42,6 +48,9 @@ Dựng một tập từ các tập lồi đơn giản thường dễ hơn là ki
 
 ::: proof
 Cố định $0 \le t \le 1$. (1) Nếu $x$ và $y$ nằm trong mỗi tập của họ, thì $(1 - t) x + t y$ cũng vậy. (2) Một ánh xạ afin giữ các tổ hợp lồi: $F((1 - t) x + t y) = (1 - t) F(x) + t F(y)$, vì $(1 - t) v + t v = v$. Do đó với $x, y \in C$ điểm $(1 - t) F(x) + t F(y)$ thuộc $F(C)$, và nếu $F(x), F(y) \in D$, nó thuộc $D$. (4) Mỗi khối tọa độ của $(1 - t)(a, b) + t (a', b')$ là một điểm của một đoạn thẳng của $A$ hoặc của $B$. (3) $A + B$ là ảnh của $A \times B$ qua ánh xạ tuyến tính $(a, b) \mapsto a + b$, và $cA$ là ảnh của $A$ qua $x \mapsto cx$. Áp dụng (4) và (2).
+:::
+
+::: lean prop:cvxs-operations
 :::
 
 Hợp của hai tập lồi không nhất thiết lồi (hai hình tròn rời nhau), và phần bù của một tập lồi cũng vậy (phần bù của một hình tròn).
@@ -73,6 +82,9 @@ Cho $C \subseteq \mathbb{R}^n$ lồi, cho $x$ là một điểm trong của $C$,
 Cho $B(x, r) \subseteq C$ là một quả cầu mở, và cho $z = (1 - t) x + t y$ với $0 \le t < 1$. Nếu $t = 0$, thì $z = x$. Cho $t > 0$. Vì $y$ thuộc bao đóng, có $y' \in C$ với $\lVert y - y' \rVert < (1 - t) r / (2t)$. Cho $w$ thuộc quả cầu $B(z, (1 - t) r/2)$, và đặt $x' = (w - t y')/(1 - t)$, để $w = (1 - t) x' + t y'$. Khi đó
 $$ \lVert x' - x \rVert = \frac{\lVert w - z + t (y - y') \rVert}{1 - t} \le \frac{\lVert w - z \rVert + t \lVert y - y' \rVert}{1 - t} < \frac{(1 - t) r/2 + (1 - t) r/2}{1 - t} = r . $$
 Do đó $x' \in B(x, r) \subseteq C$, và $w \in [x', y'] \subseteq C$. Vậy $B(z, (1 - t) r/2) \subseteq C$.
+:::
+
+::: lean lem:cvxs-segment
 :::
 
 Nếu $x, y \in \operatorname{int} C$, bổ đề đặt cả đoạn $[x, y]$ vào $\operatorname{int} C$, nên phần trong là lồi. Nếu $x_k \to x$ và $y_k \to y$ với $x_k, y_k \in C$, thì $(1 - t) x_k + t y_k \in C$ dần đến $(1 - t) x + t y$, nên bao đóng là lồi.

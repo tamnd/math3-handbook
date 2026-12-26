@@ -32,10 +32,10 @@ assert max(abs(v - exact(x, 1.8)) for x, v in zip(XS, GOOD)) < 1e-12
 assert f"{min(BAD):.2f} {max(BAD):.2f}" == "-3.00 3.02"
 assert abs(STEPS * 1.05 * DELTA - 1.89) < 1e-12
 
-ALT = ("Two panels over x from -3 to 3. (a) The dots lie on a curve with two humps of the height 0.5 at x = "
-       "-1.8 and x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point between -3 "
-       "and 3 in the whole middle part, and the exact curve with its two low humps is hardly visible against "
-       "them.")
+ALT = ("Two panels over x from -3 to 3. (a) The dots lie on a curve with two humps of the height 0.5 at x = -1.8 and "
+       "x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point in the whole middle part, "
+       "most strongly near x = -1 and x = 1, where they reach 3 and -3, and less at x = 0. The exact curve with its "
+       "two low humps is a dark line through them, small against them.")
 
 
 @figure("n9-pwv-leapfrog", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

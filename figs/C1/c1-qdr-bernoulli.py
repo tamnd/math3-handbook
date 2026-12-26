@@ -33,8 +33,8 @@ for k in range(1, 5):
     assert np.allclose(VAL[k][::-1], (-1) ** k * VAL[k])
 
 ALT = ("Four curves over x from 0 to 1. B_1 is the line from -1/2 to 1/2. B_2 is a parabola with value 1/6 at both "
-       "ends and -1/12 in the middle. B_3 is a small S shape through 0 at 0, 1/2 and 1. B_4 (accent) is a flat "
-       "W shape with value -1/30 at both ends.")
+       "ends and -1/12 in the middle. B_3 is a small S shape through 0 at 0, 1/2 and 1. B_4 (accent) is a flat hump "
+       "with value -1/30 at both ends and 7/240 in the middle.")
 
 
 @figure("c1-qdr-bernoulli", size=(FULL * 0.75, 2.2), aspect="auto", alt=ALT)

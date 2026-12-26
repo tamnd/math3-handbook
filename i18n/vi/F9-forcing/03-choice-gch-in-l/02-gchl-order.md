@@ -1,7 +1,7 @@
 ---
 title: "Một thứ tự tốt của mọi tập"
 source: content/F9-forcing/03-choice-gch-in-l/02-gchl-order.md
-source_hash: "91bc4486"
+source_hash: "ac55a020"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Ta chứng minh cùng lúc phần 1 và phần 2 bằng quy nạp theo $\alpha$.
 
 *Bước kế tiếp.* Giả sử các khẳng định đúng với $\alpha$. Cặp $(\varphi_x, a_x)$ xác định $x$, vì $x = D(L_\alpha, \varphi_x, a_x)$. Vậy $x \mapsto (\varphi_x, a_x)$ là một đơn ánh từ $L_{\alpha + 1} \setminus L_\alpha$ vào tập các cặp gồm một mã và một dãy hữu hạn. Trường hợp 3 và 4 cho thứ tự từ điển của các cặp, và đây là một thứ tự tốt. Vậy các phần tử mới được sắp thứ tự tốt. Theo trường hợp 1 và 2, các phần tử cũ đứng trước chúng, theo thứ tự $<_\alpha$. Vậy $<_{\alpha + 1}$ gồm một thứ tự tốt và một thứ tự tốt khác tiếp theo sau. Đây là một thứ tự tốt, và $L_\alpha$ là một đoạn đầu của nó. Với $\beta < \alpha$, tập $L_\beta$ là một đoạn đầu của $L_\alpha$, nên cũng là một đoạn đầu của $L_{\alpha + 1}$.
 
-*Bước giới hạn.* Cho $\lambda$ là một số thứ tự giới hạn. Theo phần 2 cho các số thứ tự nhỏ hơn $\lambda$, trong các thứ tự $<_\alpha$ với $\alpha < \lambda$, thứ tự sau luôn mở rộng thứ tự trước. Vậy hợp của chúng là một thứ tự tuyến tính của $L_\lambda$, và mỗi $L_\alpha$ với $\alpha < \lambda$ là một đoạn đầu. Cho $S \subseteq L_\lambda$ khác rỗng. Khi đó $S \cap L_\alpha$ khác rỗng với một $\alpha < \lambda$ nào đó. Phần tử nhỏ nhất của $S \cap L_\alpha$ theo $<_\alpha$ là phần tử nhỏ nhất của $S$, vì mọi phần tử còn lại của $S$ đứng sau $L_\alpha$.
+*Bước giới hạn.* Cho $\lambda$ là một số thứ tự giới hạn. Theo phần 2 cho các số thứ tự nhỏ hơn $\lambda$, trong các thứ tự $<_\alpha$ với $\alpha < \lambda$, thứ tự sau luôn mở rộng thứ tự trước. Vậy hợp của chúng là một thứ tự tuyến tính của $L_\lambda$, và mỗi $L_\alpha$ với $\alpha < \lambda$ là một đoạn đầu. Cho $S \subseteq L_\lambda$ khác rỗng. Khi đó $S \cap L_\alpha$ khác rỗng với một $\alpha < \lambda$ nào đó. Phần tử nhỏ nhất của $S \cap L_\alpha$ theo $<_\alpha$ là phần tử nhỏ nhất của $S$, vì mọi phần tử của $S$ nằm ngoài $L_\alpha$ đứng sau các phần tử nằm trong $L_\alpha$.
 
 *Phần 3.* Lập luận của bước giới hạn cũng dùng được cho hợp trên mọi số thứ tự. Nếu $x \in L_\alpha$ thì mọi $z <_{\mathbf{L}} x$ đều thuộc $L_\alpha$, nên chúng tạo thành một tập theo tiên đề tách.
 :::

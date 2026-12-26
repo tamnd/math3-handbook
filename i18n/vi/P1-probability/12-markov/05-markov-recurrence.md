@@ -1,7 +1,7 @@
 ---
 title: Hồi quy và tạm thời
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "1ebc89da"
+source_hash: "c96dad93"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Một trạng thái $i$ là **hồi quy** nếu $f_i = 1$, tức là xích bắt
 
 Một trạng thái hồi quy được thăm lại lặp đi lặp lại. Một trạng thái tạm thời chỉ được thăm hữu hạn lần.
 
-::: proposition prop:markov-returns-geometric (Số lần quay lại)
+::: proposition prop:markov-returns-geometric (Số lần quay lại) {lean="none: thư viện này chỉ có số lần quay lại trung bình, chưa có luật hình học của nó"}
 Cho $R_i$ là số thời điểm $n \ge 1$ với $X_n = i$. Khi đó $\mathbb{P}_i(R_i \ge k) = f_i^k$ với mọi $k \ge 0$. Vậy nếu $i$ hồi quy thì $R_i = \infty$ với xác suất 1. Nếu $i$ tạm thời thì $R_i$ hữu hạn với xác suất 1, và $\mathbb{P}_i(R_i = k) = f_i^k (1 - f_i)$: số lần quay lại có phân phối hình học với kỳ vọng $\frac{f_i}{1 - f_i}$.
 :::
 
@@ -31,9 +31,6 @@ Cho $R_i$ là số thời điểm $n \ge 1$ với $X_n = i$. Khi đó $\mathbb{P
 Quy nạp theo $k$; trường hợp $k = 0$ là hiển nhiên. Cho $A_m$ là biến cố lần quay lại thứ $k$ về $i$ xảy ra tại thời điểm $m$. Nó chỉ phụ thuộc vào $X_0, \dots, X_m$, và $A_m \subset \{X_m = i\}$. Biết $A_m$ với $\mathbb{P}_i(A_m) > 0$, xích sau $m$ là xích bắt đầu tại $i$, theo @prop:markov-restart. Vậy nó quay lại thêm một lần với xác suất $f_i$, và
 $$ \mathbb{P}_i(R_i \ge k + 1) = \sum_m \mathbb{P}_i(A_m) \, f_i = \mathbb{P}_i(R_i \ge k) \, f_i = f_i^{k+1} . $$
 Biến cố $\{R_i = \infty\}$ là giao của các biến cố $\{R_i \ge k\}$, giảm theo $k$. Theo tính liên tục của xác suất, $\mathbb{P}_i(R_i = \infty) = \lim f_i^k$, bằng 1 khi $f_i = 1$ và bằng 0 khi $f_i < 1$. Phân phối và kỳ vọng của $R_i$ khi $f_i < 1$ suy ra từ $\mathbb{P}_i(R_i = k) = f_i^k - f_i^{k+1}$ và công thức đuôi (@prop:tail-formula): $\mathbb{E}_i[R_i] = \sum_{k \ge 1} f_i^k = \frac{f_i}{1 - f_i}$.
-:::
-
-::: lean prop:markov-returns-geometric
 :::
 
 Xác suất quay lại $f_i$ khó tính trực tiếp. Các số $P^n(i, i)$ dễ tính hơn, và định lý tiếp theo nối hai đại lượng này.
@@ -86,11 +83,8 @@ Trong xích của @ex:markov-classes, các trạng thái 1 và 2 là tạm thờ
 
 Năm 1921 Pólya hỏi liệu bước ngẫu nhiên đơn giản trên lưới $\mathbb{Z}^d$ có quay lại điểm xuất phát không [@polya1921]. Trên $\mathbb{Z}^d$ bước ngẫu nhiên di chuyển đến một trong $2d$ điểm lân cận, mỗi điểm với xác suất $\frac{1}{2d}$. Câu trả lời phụ thuộc vào $d$.
 
-::: theorem thm:polya-recurrence (Định lý Pólya)
+::: theorem thm:polya-recurrence (Định lý Pólya) {lean="none: thư viện này chỉ có tính hồi quy trong các chiều 1 và 2, chưa có tính không hồi quy trong chiều 3"}
 Bước ngẫu nhiên đơn giản trên $\mathbb{Z}^d$ là hồi quy với $d = 1$ và $d = 2$, và tạm thời với $d = 3$.
-:::
-
-::: lean thm:polya-recurrence
 :::
 
 Bước ngẫu nhiên là tối giản, nên theo @prop:markov-recurrence-class chỉ cần nghiên cứu trạng thái 0. Bước ngẫu nhiên có chu kỳ 2, nên $P^n(0, 0) = 0$ với $n$ lẻ. Ta cần độ lớn của $P^{2n}(0, 0)$.

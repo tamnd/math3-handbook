@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-pcar-delta-system.py in Vietnamese.
+alt:
+  f9-pcar-delta-system: "Ba hàng điểm trên các đường nằm ngang kết thúc tại theta. Một cột tô màu ở bên trái, ứng với các số thứ tự nhỏ hơn gamma, có cùng ba điểm trong mỗi hàng, và cột này có tên R. Bên phải gamma, mỗi hàng có một vạch ở vị trí riêng: delta, delta' và delta''. Các điểm khác của một hàng nằm trên vạch của hàng đó hoặc ở bên phải vạch, và ở bên trái vạch của hàng tiếp theo nếu có hàng này. Vậy không có hai hàng nào có chung một điểm ở phần bên phải gamma."

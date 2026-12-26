@@ -14181,3 +14181,459 @@
   home: N12/12-scattering/07-scat-resonances
   prerequisites: [transmission-coefficient, pole, meromorphic-function]
   mathlib: none
+- id: sharp-isoperimetric-inequality
+  term:
+    en: sharp isoperimetric inequality
+    vi: bất đẳng thức đẳng chu với hằng số tốt nhất
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [finite-perimeter-set, isoperimetric-inequality, steiner-symmetrization]
+  mathlib: none
+- id: knothe-map
+  term:
+    en: Knothe map
+    vi: ánh xạ Knothe
+  forms:
+    en: [Knothe maps]
+    vi: []
+  home: N20/07-sharp-isoperimetry/03-isop-inequality
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: brunn-minkowski-inequality
+  term:
+    en: Brunn-Minkowski inequality
+    vi: bất đẳng thức Brunn-Minkowski
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [lebesgue-measure, am-gm-inequality]
+  mathlib: none
+- id: prekopa-leindler-inequality
+  term:
+    en: Prékopa-Leindler inequality
+    vi: bất đẳng thức Prékopa-Leindler
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/04-isop-brunn-minkowski
+  prerequisites: [brunn-minkowski-inequality]
+  mathlib: none
+- id: radial-rearrangement
+  term:
+    en: symmetric decreasing rearrangement
+    vi: bản sắp xếp lại giảm đối xứng
+  forms:
+    en: [symmetric decreasing rearrangements]
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [distribution-function-measurable, decreasing-rearrangement]
+  mathlib: none
+- id: polya-szego-inequality
+  term:
+    en: Pólya-Szegő inequality
+    vi: bất đẳng thức Pólya-Szegő
+  forms:
+    en: []
+    vi: []
+  home: N20/07-sharp-isoperimetry/06-isop-rearrangement
+  prerequisites: [radial-rearrangement, sharp-isoperimetric-inequality]
+  mathlib: none
+- id: wulff-shape
+  term:
+    en: Wulff shape
+    vi: hình Wulff
+  forms:
+    en: [Wulff shapes]
+    vi: []
+  home: N20/07-sharp-isoperimetry/08-isop-neighbors
+  prerequisites: [convex-function, finite-perimeter-set]
+  mathlib: none
+- id: deformation-theorem
+  term:
+    en: deformation theorem
+    vi: định lý biến dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/02-fefl-deformation
+  prerequisites: [normal-current, integral-current, flat-norm]
+  mathlib: none
+- id: closure-theorem-currents
+  term:
+    en: closure theorem
+    vi: định lý đóng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [integral-current, slice-of-current, bv-function-domain]
+  mathlib: none
+- id: federer-fleming-compactness
+  term:
+    en: Federer-Fleming compactness theorem
+    vi: định lý compact Federer-Fleming
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/06-fefl-compactness
+  prerequisites: [closure-theorem-currents, deformation-theorem, flat-norm]
+  mathlib: none
+- id: mass-minimizing-current
+  term:
+    en: mass-minimizing current
+    vi: dòng cực tiểu hóa khối lượng
+  forms:
+    en: [mass-minimizing currents]
+    vi: []
+  home: N20/09-federer-fleming/07-fefl-plateau
+  prerequisites: [integral-current, current-mass]
+  mathlib: none
+- id: calibration
+  term:
+    en: calibration
+    vi: dạng định cỡ
+  forms:
+    en: [calibrations]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, closed-form, mass-minimizing-current]
+  mathlib: none
+- id: calibrated-current
+  term:
+    en: calibrated current
+    vi: dòng được định cỡ
+  forms:
+    en: [calibrated currents]
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [calibration, current-mass]
+  mathlib: none
+- id: wirtinger-comass-inequality
+  term:
+    en: Wirtinger's inequality for forms
+    vi: bất đẳng thức Wirtinger cho dạng
+  forms:
+    en: []
+    vi: []
+  home: N20/09-federer-fleming/08-fefl-calibrations
+  prerequisites: [comass, exterior-power, calibration]
+  mathlib: none
+- id: varifold
+  term:
+    en: varifold
+    vi: varifold
+  forms:
+    en: [varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/02-vrfd-varifolds
+  prerequisites: [radon-measure]
+  mathlib: none
+- id: rectifiable-varifold
+  term:
+    en: rectifiable varifold
+    vi: varifold khả trường
+  forms:
+    en: [rectifiable varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/02-vrfd-varifolds
+  prerequisites: [varifold, rectifiable-set, approximate-tangent-plane]
+  mathlib: none
+- id: varifold-first-variation
+  term:
+    en: first variation of a varifold
+    vi: biến phân bậc nhất của varifold
+  forms:
+    en: [first variations of varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/03-vrfd-first-variation
+  prerequisites: [varifold, lipschitz-jacobian]
+  mathlib: none
+- id: stationary-varifold
+  term:
+    en: stationary varifold
+    vi: varifold dừng
+  forms:
+    en: [stationary varifolds]
+    vi: []
+  home: N20/10-varifolds-allard/03-vrfd-first-variation
+  prerequisites: [varifold-first-variation]
+  mathlib: none
+- id: generalized-mean-curvature
+  term:
+    en: generalized mean curvature
+    vi: độ cong trung bình suy rộng
+  forms:
+    en: []
+    vi: []
+  home: N20/10-varifolds-allard/03-vrfd-first-variation
+  prerequisites: [varifold-first-variation, mean-curvature]
+  mathlib: none
+- id: area-monotonicity-formula
+  term:
+    en: monotonicity formula for area
+    vi: công thức đơn điệu cho diện tích
+  forms:
+    en: [monotonicity formulas for area]
+    vi: []
+  home: N20/10-varifolds-allard/04-vrfd-monotonicity
+  prerequisites: [stationary-varifold, generalized-mean-curvature, measure-density]
+  mathlib: none
+- id: tilt-excess
+  term:
+    en: tilt excess
+    vi: độ dôi nghiêng
+  forms:
+    en: []
+    vi: []
+  home: N20/10-varifolds-allard/06-vrfd-excess
+  prerequisites: [rectifiable-varifold]
+  mathlib: none
+- id: allard-regularity-theorem
+  term:
+    en: Allard's regularity theorem
+    vi: định lý chính quy Allard
+  forms:
+    en: []
+    vi: []
+  home: N20/10-varifolds-allard/07-vrfd-allard
+  prerequisites: [area-monotonicity-formula, tilt-excess, harmonic-function]
+  mathlib: none
+- id: perimeter-minimizer
+  term:
+    en: perimeter minimizer
+    vi: tập cực tiểu hóa chu vi
+  forms:
+    en: [perimeter minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/02-mnsr-minimizers
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: minimizer-singular-set
+  term:
+    en: singular set of a minimizer
+    vi: tập kỳ dị của một tập cực tiểu hóa
+  forms:
+    en: [singular sets of minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/04-mnsr-epsilon
+  prerequisites: [perimeter-minimizer, reduced-boundary]
+  mathlib: none
+- id: epsilon-regularity-theorem
+  term:
+    en: epsilon-regularity theorem
+    vi: định lý chính quy epsilon
+  forms:
+    en: [epsilon-regularity theorems]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/04-mnsr-epsilon
+  prerequisites: [perimeter-minimizer, allard-regularity-theorem]
+  mathlib: none
+- id: minimizing-cone
+  term:
+    en: minimizing cone
+    vi: nón cực tiểu hóa
+  forms:
+    en: [minimizing cones]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/05-mnsr-cones
+  prerequisites: [perimeter-minimizer]
+  mathlib: none
+- id: blow-up-cone
+  term:
+    en: blow-up cone
+    vi: nón phóng to
+  forms:
+    en: [blow-up cones]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/05-mnsr-cones
+  prerequisites: [minimizing-cone, area-monotonicity-formula]
+  mathlib: none
+- id: dimension-reduction
+  term:
+    en: Federer's dimension reduction
+    vi: phép giảm số chiều Federer
+  forms:
+    en: []
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/06-mnsr-dimension-reduction
+  prerequisites: [blow-up-cone, minimizer-singular-set, hausdorff-dimension]
+  mathlib: none
+- id: almost-minimizer
+  term:
+    en: almost minimizer
+    vi: tập gần cực tiểu hóa
+  forms:
+    en: [almost minimizers]
+    vi: []
+  home: N20/11-minimizing-hypersurfaces/08-mnsr-almost
+  prerequisites: [perimeter-minimizer]
+  mathlib: none
+- id: area-second-variation
+  term:
+    en: second variation of area
+    vi: biến phân bậc hai của diện tích
+  forms:
+    en: []
+    vi: []
+  home: N20/12-simons-cone-bernstein/02-scon-second-variation
+  prerequisites: [surface-area]
+  mathlib: none
+- id: stable-minimal-hypersurface
+  term:
+    en: stable minimal hypersurface
+    vi: siêu mặt cực tiểu ổn định
+  forms:
+    en: [stable minimal hypersurfaces]
+    vi: []
+  home: N20/12-simons-cone-bernstein/02-scon-second-variation
+  prerequisites: [area-second-variation]
+  mathlib: none
+- id: simons-identity
+  term:
+    en: Simons' identity
+    vi: đồng nhất thức Simons
+  forms:
+    en: []
+    vi: []
+  home: N20/12-simons-cone-bernstein/03-scon-simons-identity
+  prerequisites: [area-second-variation]
+  mathlib: none
+- id: simons-cone
+  term:
+    en: Simons cone
+    vi: nón Simons
+  forms:
+    en: [Simons cones]
+    vi: []
+  home: N20/12-simons-cone-bernstein/06-scon-simons-cone
+  prerequisites: [stable-minimal-hypersurface]
+  mathlib: none
+- id: sub-calibration
+  term:
+    en: sub-calibration
+    vi: định cỡ dưới
+  forms:
+    en: [sub-calibrations]
+    vi: []
+  home: N20/12-simons-cone-bernstein/06-scon-simons-cone
+  prerequisites: [divergence-theorem]
+  mathlib: none
+- id: entire-minimal-graph
+  term:
+    en: entire minimal graph
+    vi: đồ thị cực tiểu toàn cục
+  forms:
+    en: [entire minimal graphs]
+    vi: []
+  home: N20/12-simons-cone-bernstein/07-scon-bernstein
+  prerequisites: [area-second-variation]
+  mathlib: none
+- id: bernstein-problem
+  term:
+    en: Bernstein problem
+    vi: bài toán Bernstein
+  forms:
+    en: []
+    vi: []
+  home: N20/12-simons-cone-bernstein/07-scon-bernstein
+  prerequisites: [entire-minimal-graph]
+  mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 1
+- id: log-convex-function
+  term:
+    en: log-convex function
+    vi: hàm lồi loga
+  forms:
+    en: [log-convex functions, log-convex]
+    vi: []
+  home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
+  prerequisites: [convex-function, natural-logarithm]
+  mathlib: none
+- id: bohr-mollerup-theorem
+  term:
+    en: Bohr-Mollerup theorem
+    vi: định lý Bohr-Mollerup
+  home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
+  prerequisites: [log-convex-function, gamma-function]
+  mathlib: Real.eq_Gamma_of_log_convex
+- id: digamma-function
+  term:
+    en: digamma function
+    vi: hàm digamma
+  home: N23/01-gamma-and-beta/03-gmfn-digamma
+  prerequisites: [gamma-function, euler-constant]
+  mathlib: Complex.digamma
+- id: polygamma-function
+  term:
+    en: polygamma function
+    vi: hàm polygamma
+  forms:
+    en: [polygamma functions]
+    vi: [các hàm polygamma]
+  home: N23/01-gamma-and-beta/03-gmfn-digamma
+  prerequisites: [digamma-function]
+  mathlib: none
+- id: gauss-multiplication-formula
+  term:
+    en: Gauss multiplication formula
+    vi: công thức nhân Gauss
+  home: N23/01-gamma-and-beta/04-gmfn-multiplication
+  prerequisites: [gamma-function, bohr-mollerup-theorem]
+  mathlib: none
+- id: gauss-digamma-theorem
+  term:
+    en: Gauss's digamma theorem
+    vi: định lý Gauss về hàm digamma
+  home: N23/01-gamma-and-beta/05-gmfn-gauss-digamma
+  prerequisites: [digamma-function]
+  mathlib: none
+- id: dirichlet-simplex-integral
+  term:
+    en: Dirichlet's simplex integral
+    vi: tích phân Dirichlet trên đơn hình
+  home: N23/01-gamma-and-beta/06-gmfn-dirichlet
+  prerequisites: [beta-function]
+  mathlib: none
+- id: hankel-contour
+  term:
+    en: Hankel contour
+    vi: chu tuyến Hankel
+  forms:
+    en: [Hankel contours]
+    vi: [các chu tuyến Hankel]
+  home: N23/01-gamma-and-beta/07-gmfn-hankel
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: incomplete-gamma-function
+  term:
+    en: incomplete gamma function
+    vi: hàm gamma không đầy đủ
+  forms:
+    en: [incomplete gamma functions]
+    vi: [các hàm gamma không đầy đủ]
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [gamma-function, improper-integral]
+  mathlib: none
+- id: pochhammer-symbol
+  term:
+    en: Pochhammer symbol
+    vi: ký hiệu Pochhammer
+  forms:
+    en: [Pochhammer symbols]
+    vi: []
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: error-function
+  term:
+    en: error function
+    vi: hàm sai số
+  forms:
+    en: [error functions]
+    vi: [các hàm sai số]
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [improper-integral, incomplete-gamma-function]
+  mathlib: none

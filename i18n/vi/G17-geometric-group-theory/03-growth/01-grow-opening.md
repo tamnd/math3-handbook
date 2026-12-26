@@ -1,12 +1,12 @@
 ---
 title: "Đếm các hình cầu"
 source: content/G17-geometric-group-theory/03-growth/01-grow-opening.md
-source_hash: "af4cf399"
+source_hash: "35d27b0d"
 translator: agent
 reviewed_by: ""
 ---
 
-Bảng này cho $b(n)$ với năm nhóm. Bốn nhóm đầu có trong @sec:wmet-gallery, với các phần tử sinh thường dùng của chúng. Nhóm $\mathfrak{G}$ là nhóm Grigorchuk với bốn phần tử sinh cấp $2$, và @sec:grow-intermediate định nghĩa nó.
+Bảng này cho $b(n)$ với năm nhóm. Nhóm $\mathfrak{G}$ là nhóm Grigorchuk với bốn phần tử sinh cấp $2$, và @sec:grow-intermediate định nghĩa nó. Các nhóm $\mathbb{Z}^2$, $H(\mathbb{Z})$ và $L_2$ có trong @sec:wmet-gallery, còn $F_2$ có trong @ex:wmet-first-balls, mỗi nhóm với các phần tử sinh thường dùng của nó.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,6 @@ Vậy số mũ là $4$. Lý do là phần tử $z = [x, y]$: với $4n$ bước 
 Một hệ thức ngắn như $yx = xyz^{-1}$ làm cho nhiều từ bằng nhau, và khi đó $b(n)$ vẫn nhỏ. Đây là câu hỏi của chương này. *Những nhóm nào có các hình cầu tăng không nhanh hơn một lũy thừa của $n$?* Nhóm Heisenberg là lũy linh. Ta sẽ thấy rằng đây không phải là sự tình cờ.
 
 ::: check chk:grow-opening
-1. Tính $\log_2 (b(8)/b(4))$ cho $H(\mathbb{Z})$ và cho $F_2$ từ bảng. Số nào trong hai số này tăng nếu bạn lấy $b(2n)/b(n)$ với $n$ lớn hơn?
+1. Tính $\log_2 (b(8)/b(4))$ cho $H(\mathbb{Z})$ và cho $F_2$ từ bảng. Số nào trong hai số này tăng không bị chặn nếu bạn lấy $b(2n)/b(n)$ với $n$ lớn hơn?
 2. Có phải $b(n)$ không quá $1 + 4 + 4 \cdot 3 + \dots + 4 \cdot 3^{n-1}$ với mọi nhóm có các phần tử sinh $x^{\pm 1}, y^{\pm 1}$ không? Vì sao?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Các song ánh giữa các phân hoạch
 source: content/D2-combinatorics/05-partition-identities/02-ptid-bijections.md
-source_hash: "6142749c"
+source_hash: "410e9131"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ thành các phần lẻ. Ánh xạ $S$ gửi $\lambda$ thành $d_1, d_2$ tiếp 
 
 Gọi một dãy liền của một phân hoạch thành các phần phân biệt là một khối tối đại các số nguyên liên tiếp trong các phần của nó. Ảnh $9 + 6 + 4 + 2 + 1$ có bốn dãy liền $9$, $6$, $4$ và $2 + 1$, và phân hoạch $7 + 5 + 5 + 3 + 1 + 1$ có bốn phần khác nhau $7, 5, 3, 1$. Đây không phải là sự trùng hợp.
 
-::: theorem thm:ptid-sylvester (Song ánh của Sylvester)
+::: theorem thm:ptid-sylvester (Song ánh của Sylvester) {lean="none: thư viện này chỉ có sự bằng nhau của hai số đếm, chưa có song ánh của Sylvester"}
 Ánh xạ $S$ là một song ánh từ các phân hoạch của $n$ thành các phần lẻ đến các phân hoạch của $n$ thành các phần phân biệt. Số các phần khác nhau của $\lambda$ bằng số dãy liền của $S(\lambda)$.
 :::
 
@@ -90,9 +90,6 @@ Mỗi ô nằm trong đúng một góc, nên $S(\lambda)$ là một phân hoạc
 Tiếp theo, $S$ là đơn ánh. Nếu $S(\lambda)$ có một phần $d_1$, thì $\lambda = 1 + \dots + 1$ với $d_1$ phần. Nếu không, $(d_3, d_4, \dots) = S(\lambda^-)$ xác định $\lambda^-$, theo quy nạp. Khi đó $m_1 = d_2 - (\ell_3 - 1)$, trong đó $\ell_3 - 1$ là số phần của $\lambda^-$, và $\lambda$ có $d_1 - d_2 - 1 = \ell - \ell_3$ phần bằng 1. Các số này xác định $\lambda$. Theo @thm:odd-equals-distinct, hai lớp là các tập hữu hạn có cùng kích thước, nên đơn ánh $S$ là một song ánh.
 
 Với các dãy liền, chú ý rằng $d_1 - d_2 - 1$ là số phần bằng 1 của $\lambda$, và $d_2 - d_3 - 1 = m_1 - m_2 = (\lambda_1 - \lambda_2)/2$. Vậy có một khoảng trống sau $d_1$ đúng khi 1 là một phần, và một khoảng trống sau $d_2$ đúng khi $\lambda_1 > \lambda_2$. Số dãy liền bằng 1 cộng số khoảng trống. Theo quy nạp, số dãy liền của $S(\lambda^-)$ bằng số phần khác nhau của $\lambda^-$, và các phần khác nhau của $\lambda^-$ là các phần khác nhau của $\lambda_2, \dots, \lambda_{\ell_3}$ trừ đi 2. Thêm hai khoảng trống thì đếm thêm phần 1 và phần $\lambda_1$ khi nó khác $\lambda_2$. Các trường hợp với $\ell_3 \le 1$ có nhiều nhất hai phần trong ảnh và được suy ra theo cùng cách.
-:::
-
-::: lean thm:ptid-sylvester
 :::
 
 Chứng minh tính đơn ánh dùng số đếm của @thm:odd-equals-distinct để có một song ánh. @exr:ptid-sylvester-bijection dựng trực tiếp ánh xạ ngược, nên định lý cho một chứng minh thứ hai của số đếm đó. Hàm `Sylvester` theo đúng mô tả đệ quy:

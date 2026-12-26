@@ -25,10 +25,10 @@ MAX = [float(np.abs(e).max()) for e in ERRS]
 assert np.allclose(LEV, [0.0224, 0.04808, 0.04904], atol=5e-5)
 assert np.allclose(MAX, [0.0798, 0.05407, 0.04907], atol=5e-5) and abs(MX - 0.049059) < 1e-6
 
-ALT = ("Three plots side by side over x from -1 to 1, each of an error curve with six dots and two dashed lines. "
-       "(a) Step 1: the dots lie on the dashed lines at plus and minus 0.022, but the curve swings out to -0.08 near "
-       "x = -1. (b) Step 2: the dashed lines are at 0.048 and the curve passes them only a little. (c) Step 3: the "
-       "curve touches the dashed lines at 0.049 at six points, so it equioscillates to the eye.")
+ALT = ("Three plots side by side over x from -1 to 1, each of an error curve with six dots and two dashed lines. (a) "
+       "Step 1: the dots lie on the dashed lines at plus and minus 0.022, but the curve swings out to 0.08 near x = "
+       "-1. (b) Step 2: the dashed lines are at 0.048 and the curve passes them only a little. (c) Step 3: the curve "
+       "touches the dashed lines at 0.049 at six points, so it equioscillates to the eye.")
 
 
 @figure("c1-bap-remez", size=(FULL, 1.9), panels=3, share=False, aspect="auto", alt=ALT)

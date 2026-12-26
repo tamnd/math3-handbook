@@ -56,10 +56,11 @@ for t in (0.4, 1.0, 2.3, 4.2, 5.9):
     assert np.allclose(stereo(q), (math.cos(t / 2), 0.0, math.sin(t / 2)))
 THETAS = (1.0, 2.3, 4.2)
 SPH = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 24, 12)
-ALT = ("Two panels. On the left, a faint sphere with a circle drawn around it through its top and bottom, and "
-       "three pairs of opposite points on the circle, each pair in its own colour. On the right, two circles with "
-       "one centre: seven points on the outer circle, evenly spaced all the way around, are joined by thin "
-       "spiral arcs to seven points on the inner circle that cover only its upper half.")
+ALT = ("Two panels. On the left, a faint sphere with a circle drawn around it through its top and bottom, and three "
+       "pairs of opposite points on the circle, each pair in its own colour. On the right, two circles with one "
+       "centre: six points on the outer circle, evenly spaced all the way around, are joined by seven thin spiral "
+       "arcs to seven points on the inner circle that cover only its upper half; the rightmost outer point is joined "
+       "to two of them, 1 and -1.")
 
 
 @figure("g4-lgp-su2", size=(FULL, 2.4), panels=2, view=(-30, 20), share=False, alt=ALT)

@@ -18,7 +18,7 @@ everywhere. By @prop:dep-volume each region of initial states loses volume by th
 
 Volume shrinks, but the solutions do not all go to an equilibrium. A solution goes round $C_+$ a few times, crosses to go round $C_-$ a few times, and so on, in a pattern that never repeats. @fig:dep-lorenz shows one solution in the $(x, z)$ plane. It stays in a bounded part of space, as the next proposition proves.
 
-::: proposition prop:dep-lorenz-bounded (The Lorenz solutions are bounded)
+::: proposition prop:dep-lorenz-bounded (The Lorenz solutions are bounded) {lean="none: this library has only the derivative of `V` along a solution, not that the solutions are bounded"}
 Let $V(x, y, z) = x^2 + y^2 + (z - \sigma - \rho)^2$. Along each solution of @eq:dep-lorenz,
 $$ \frac{d}{dt} V = -2 \big( \sigma x^2 + y^2 + \beta z^2 - \beta(\sigma + \rho) z \big) . $$
 There is a number $M$ such that $V(\mathbf{x}(t)) \le \max\big(V(\mathbf{x}(0)), M\big)$ for all $t \ge 0$. In particular, each solution exists for all $t \ge 0$ and stays bounded.
@@ -30,9 +30,6 @@ $$ 2x \sigma(y - x) + 2y \big( x(\rho - z) - y \big) + 2(z - \sigma - \rho)(xy -
 The terms in $xy$ are $2\sigma xy + 2\rho xy - 2(\sigma + \rho) xy = 0$, and the terms $-2xyz$ and $2xyz$ cancel. What remains is $-2\sigma x^2 - 2y^2 - 2\beta z^2 + 2\beta(\sigma + \rho)z$, the formula.
 
 The set $E$ where $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ is an ellipsoid, so it is compact, and $V$ has a maximum $M$ on it. Outside $E$, $\frac{d}{dt}V < 0$. Let $c = \max(V(\mathbf{x}(0)), M)$, and suppose $V(\mathbf{x}(t)) > c$ for some $t > 0$ in the maximal interval. Let $s$ be the last time before $t$ with $V(\mathbf{x}(s)) = c$. On $(s, t]$, $V(\mathbf{x}) > c \ge M$, so $\mathbf{x}$ lies outside $E$, and $V$ decreases there. Then $V(\mathbf{x}(t)) < V(\mathbf{x}(s)) = c$, which is false. So the solution stays in the compact set $\{V \le c\}$, and by @thm:exu-blowup it exists for all $t \ge 0$.
-:::
-
-::: lean prop:dep-lorenz-bounded
 :::
 
 ::: figure fig:dep-lorenz {fig=n4-dep-lorenz width=0.55}

@@ -8,7 +8,7 @@ N2 counts how often a closed curve goes round a point by a line integral, and N5
 
 N2 defines the winding number $w(\boldsymbol{\gamma}, \mathbf{p})$ of a closed piecewise smooth curve $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ round a point $\mathbf{p}$ off its trace as $1/2\pi$ times the line integral of the angle field (@def:winding-number, @eq:li-winding). Let $\hat{\gamma}(s) = \boldsymbol{\gamma}(a + s(b - a)) - \mathbf{p}$, a loop in $\mathbb{R}^2 \setminus \{ 0 \}$.
 
-::: proposition prop:fgrp-winding-degree (Winding number and degree)
+::: proposition prop:fgrp-winding-degree (Winding number and degree) {lean="none: the statement uses the winding number of a loop in the plane around a point, which Mathlib does not have"}
 $w(\boldsymbol{\gamma}, \mathbf{p}) = \deg \hat{\gamma}$, the degree of $\hat{\gamma}$ round $0$.
 :::
 

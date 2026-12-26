@@ -14,14 +14,11 @@ title: Exercises
 3. Draw the unary-binary trees with 4 vertices, and check that there are $M_3$ of them.
 :::
 
-::: exercise exr:smb-parts-one-two {level=1 lean=true}
+::: exercise exr:smb-parts-one-two {level=1}
 Let $a_{n,k}$ be the number of compositions of $n$ with parts in $\{1, 2\}$ and exactly $k$ parts equal to 2.
 
 1. Show that $\sum_{n,k} a_{n,k} x^n u^k = 1/(1 - x - u x^2)$.
 2. Show that $a_{n,k} = \binom{n-k}{k}$, and deduce $F_{n+1} = \sum_{k} \binom{n-k}{k}$.
-:::
-
-::: lean exr:smb-parts-one-two
 :::
 
 ::: exercise exr:smb-odd-parts {level=2 lean=true}

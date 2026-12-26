@@ -47,10 +47,11 @@ assert MASS[-1] < 0.03 and MASS[0] > 0.8
 assert abs(np.sum(PSI[WIN] ** 2) * H - np.tanh(5)) < 1e-2
 SHOW = (X >= -20) & (X <= 30)
 
-ALT = ("Two panels. Left: on x from -20 to 30, the dashed well -2 sech^2 x at a quarter of its depth, a density "
-       "of height 0.38 near the origin at t = 0, and at t = 2 and t = 4 lower, wider densities moving to the right, "
-       "with a small part moving left. Right: against t from 0 to 8, a flat line just below 1 for the bound state, "
-       "and the mass of the scattering state in [-5, 5] falling from 1 to about 0.23 at t = 2 and 0.02 at t = 8.")
+ALT = ("Two panels. Left: on x from -20 to 30, the dashed well -2 sech^2 x at a quarter of its depth, a density with "
+       "two peaks of height 0.38 near the origin at t = 0, and at t = 2 and t = 4 lower, wider densities moving to "
+       "the right, with a small part moving left. Right: against t from 0 to 8, a flat line just below 1 for the "
+       "bound state, and the mass of the scattering state in [-5, 5] falling from 1 to about 0.23 at t = 2 and 0.02 "
+       "at t = 8.")
 
 
 @figure("n12-ston-rage", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
@@ -67,5 +68,6 @@ def rage(a, b):
     b.curve([(0, float(np.tanh(5))), (8, float(np.tanh(5)))], color="series1")
     b.curve(list(zip(MT, MASS)), color="series2")
     b.label((8, float(np.tanh(5))), r"\psi", pos="below left", size="scriptsize", color="series1")
+    b.label((2.0, 0.24), "the packet", pos="above right", size="scriptsize", color="series2", math=False)
     a.caption = r"$|e^{-itH_V} x|^2$ at $t = 0, 2, 4$"
     b.caption = r"the mass in $[-5, 5]$"

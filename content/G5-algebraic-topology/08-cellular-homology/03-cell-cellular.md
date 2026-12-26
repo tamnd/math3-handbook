@@ -6,7 +6,7 @@ Let $X$ be a CW complex with the skeleta $X^0 \subseteq X^1 \subseteq \cdots$, a
 
 Fix once for all a generator $\iota_k$ of $H_k(D^k, S^{k-1})$ for each $k \ge 1$. This group is infinite cyclic, since the sequence of the pair gives $H_k(D^k, S^{k-1}) \cong \tilde{H}_{k-1}(S^{k-1})$, as $D^k$ is contractible. For $k = 0$ let $\iota_0$ be the class of the point $D^0$.
 
-::: lemma lem:cell-skeleta (The homology of the skeleta)
+::: lemma lem:cell-skeleta (The homology of the skeleta) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $X$ be a CW complex.
 
 1. The group $H_k(X^k, X^{k-1})$ is free abelian with the basis $e_\alpha = \Phi_{\alpha *}(\iota_k)$ for $\alpha \in J_k$, and $H_n(X^k, X^{k-1}) = 0$ for $n \neq k$.
@@ -38,13 +38,13 @@ Then $d_{k-1} d_k = j_{k-2} \, (\partial_{k-1} \, j_{k-1}) \, \partial_k = 0$, s
 The diagram that defines the cellular boundary. The horizontal row is the cellular chain complex, with $d_{n+1} = j_n \partial_{n+1}$ and $d_n = j_{n-1} \partial_n$. The diagonal pieces are parts of the sequences of the pairs $(X^{n+1}, X^n)$, $(X^n, X^{n-1})$ and $(X^{n-1}, X^{n-2})$. The groups $H_n(X^{n-1})$ and $H_{n-1}(X^{n-2})$ are $0$, and $H_n(X^{n+1}) \cong H_n(X)$.
 :::
 
-::: definition def:cell-cellular-complex (Cellular chain complex)
+::: definition def:cell-cellular-complex (Cellular chain complex) {lean="none: the definition uses relative homology, which Mathlib does not have"}
 Let $X$ be a CW complex. The **cellular chain complex** of $X$ is the chain complex with the groups $C^{\mathrm{CW}}_k(X) = H_k(X^k, X^{k-1})$ and the boundary maps $d_k$ of @eq:cell-dk, with $d_0 = 0$. Its homology $H^{\mathrm{CW}}_k(X)$ is the **cellular homology** of $X$.
 :::
 
 By @lem:cell-skeleta, $C^{\mathrm{CW}}_k(X)$ is free abelian on the $k$-cells. For a finite complex it is $\mathbb{Z}^{c_k}$, with $c_k$ the number of $k$-cells. So cellular homology is computed from integer matrices, as in Chapter 6, but with one row and one column for each cell and not for each simplex.
 
-::: theorem thm:cell-cellular-singular (Cellular and singular homology agree)
+::: theorem thm:cell-cellular-singular (Cellular and singular homology agree) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 For each CW complex $X$ and each $n \ge 0$, $H^{\mathrm{CW}}_n(X) \cong H_n(X)$.
 :::
 
@@ -68,7 +68,7 @@ The definition of $d_k$ uses homology, and a formula in terms of the attaching m
 $$ q_\beta \colon X^{k-1} \to X^{k-1} / (X^{k-1} \setminus e_\beta) \cong S^{k-1}_\beta $$
 collapse everything outside the open cell $e_\beta$ to one point. The homeomorphism comes from $\Phi_\beta$, as in the proof of @lem:cell-skeleta. Give $S^{k-1} = \partial D^k$ the generator $\partial \iota_k$ of $\tilde{H}_{k-1}(S^{k-1})$.
 
-::: theorem thm:cell-boundary-formula (The cellular boundary formula)
+::: theorem thm:cell-boundary-formula (The cellular boundary formula) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 Let $X$ be a CW complex, and let $\alpha \in J_k$.
 
 1. For $k \ge 2$, $d_k(e_\alpha) = \sum_{\beta \in J_{k-1}} d_{\alpha \beta} \, e_\beta$, where $d_{\alpha \beta}$ is the degree of the map $q_\beta \circ \varphi_\alpha \colon S^{k-1} \to S^{k-1}_\beta$. Only finitely many of the $d_{\alpha \beta}$ are nonzero.

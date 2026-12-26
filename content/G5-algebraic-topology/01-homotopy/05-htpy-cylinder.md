@@ -6,13 +6,13 @@ Three gluings of G1 build new spaces from a space $X$ and the interval. The mapp
 
 ## The mapping cylinder
 
-::: definition def:htpy-mapping-cylinder (Mapping cylinder)
+::: definition def:htpy-mapping-cylinder (Mapping cylinder) {lean="none: Mathlib has no mapping cylinder"}
 Let $f \colon X \to Y$ be a map. The **mapping cylinder** $M_f$ is the adjunction space $(X \times I) \cup_g Y$ of @def:spq-adjunction, with the closed set $X \times \{ 1 \}$ attached to $Y$ by $g(x, 1) = f(x)$.
 :::
 
 So $M_f$ is the cylinder $X \times I$ with its top $X \times \{ 1 \}$ glued to $Y$ along $f$. We write $[x, s]$ for the point of $(x, s)$, so that $[x, 1] = f(x)$. The bottom $X \times \{ 0 \}$ gives a copy of $X$ in $M_f$, by the map $j(x) = [x, 0]$. @fig:htpy-mapping-cylinder shows the mapping cylinder of the map $z \mapsto z^2$ of the circle: each vertical segment over $z$ ends at the point $z^2$ of the top circle. So each point of the top circle is met by two segments.
 
-::: theorem thm:htpy-mapping-cylinder (The mapping cylinder retracts onto its target)
+::: theorem thm:htpy-mapping-cylinder (The mapping cylinder retracts onto its target) {lean="none: the statement uses the mapping cylinder, which Mathlib does not have"}
 Let $f \colon X \to Y$ be a map. Then $Y$ is a deformation retract of $M_f$, by the homotopy
 $$ H([x, s], t) = [x, (1 - t) s + t] , \qquad H(y, t) = y . $$
 So $M_f \simeq Y$.
@@ -32,7 +32,7 @@ A schematic picture of the mapping cylinder of $f(z) = z^2$ on the circle. The b
 
 The **cone on a space** $X$ is $C X = (X \times I) / (X \times \{ 1 \})$, as in G1 after @def:spq-adjunction. The class of $X \times \{ 1 \}$ is its apex. The cone is the mapping cylinder of the map from $X$ to a point (@exr:htpy-cone-cylinder). The map $(p, t) \mapsto (1 - t) p$ gives a continuous bijection $C S^n \to D^{n+1}$ from a compact space to a Hausdorff one, so $C S^n \cong D^{n+1}$ by @thm:tcpt-homeomorphism. For $n = 1$ this is @exr:spq-cone-suspension.
 
-::: proposition prop:htpy-cone-contractible (Cones are contractible)
+::: proposition prop:htpy-cone-contractible (Cones are contractible) {lean="none: Mathlib has no cone on a space"}
 For each space $X$, the cone $C X$ has a deformation retraction onto its apex. So $C X$ is contractible.
 :::
 
@@ -46,7 +46,7 @@ The space $X$ itself need not be contractible: $C S^1$ is contractible and $S^1$
 
 The **suspension of a space** $X$ is the space $S X$ obtained from $X \times [-1, 1]$ by collapsing $X \times \{ 1 \}$ to one point and $X \times \{ -1 \}$ to another. It is two cones on $X$ glued along their bottoms (@fig:htpy-cone-suspension).
 
-::: proposition prop:htpy-suspension-sphere (Suspensions of spheres)
+::: proposition prop:htpy-suspension-sphere (Suspensions of spheres) {lean="none: Mathlib has no suspension of a space"}
 For $n \ge 0$ the suspension $S(S^n)$ is homeomorphic to $S^{n+1}$.
 :::
 

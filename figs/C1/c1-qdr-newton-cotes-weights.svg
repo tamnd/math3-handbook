@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.76pt" height="237.73pt" viewBox="0 0 376.76 237.73">
 <!-- figure c1-qdr-newton-cotes-weights from figs/C1/c1-qdr-newton-cotes-weights.py, function weights; fig:qdr-newton-cotes-weights -->
-<metadata id="m3-figure">{"name": "c1-qdr-newton-cotes-weights", "source": "figs/C1/c1-qdr-newton-cotes-weights.py", "function": "weights", "labels": ["fig:qdr-newton-cotes-weights"], "sha256": "2b330a077f76cc6d8f6c94f8a952a12c85b2f9b7d291210c108d600dca80b853", "alt": "Eleven rows, one for each n from 2 at the top to 12 at the bottom. In each row, n + 1 vertical bars stand at the equally spaced nodes across [0, 1], with heights equal to the weights. For small n all bars point up. From n = 8 on, some bars point down (accent), and the bars for n = 12 are much longer than the others, up and down."}</metadata>
+<metadata id="m3-figure">{"name": "c1-qdr-newton-cotes-weights", "source": "figs/C1/c1-qdr-newton-cotes-weights.py", "function": "weights", "labels": ["fig:qdr-newton-cotes-weights"], "sha256": "7f713c7a5bd8ce029432cde13a7fa4cf1f92cd20d3d035f5c259fa611db5d936", "alt": "Eleven rows, one for each n from 2 at the top to 12 at the bottom. In each row, n + 1 vertical bars stand at the equally spaced nodes across [0, 1], with heights equal to the weights. For small n all bars point up. For n = 8 and from n = 10 on, some bars point down (accent), and the bars for n = 12 are much longer than the others, up and down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

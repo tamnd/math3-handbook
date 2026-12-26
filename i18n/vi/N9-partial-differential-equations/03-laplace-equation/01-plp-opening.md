@@ -1,7 +1,7 @@
 ---
 title: "Trạng thái dừng"
 source: content/N9-partial-differential-equations/03-laplace-equation/01-plp-opening.md
-source_hash: "1bd6ac89"
+source_hash: "6dbde0fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Theo @eq:plp-radial-laplacian, khẳng định này là một khẳng định v�
 
 Toán tử Laplace không phân biệt cách chọn các trục trực giao. Đây là lý do mặt cầu là những tập tự nhiên để lấy trung bình.
 
-::: proposition prop:plp-rotation (Bất biến qua các phép dời hình và phép co giãn)
+::: proposition prop:plp-rotation (Bất biến qua các phép dời hình và phép co giãn) {lean="none: thư viện này chỉ có kết quả cho hàm trên cả không gian, chưa có cho hàm trên một tập mở"}
 Cho $R$ là một ma trận trực giao cấp $n \times n$, $b \in \mathbb{R}^n$, $\lambda > 0$, và cho $u$ lớp $C^2$ trên $U$. Đặt $v(x) = u(\lambda R x + b)$ trên tập mở gồm các điểm $x$ với $\lambda R x + b \in U$. Khi đó
 $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 Đặc biệt, nếu $u$ điều hòa thì $v$ điều hòa.
@@ -56,9 +56,6 @@ $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 
 ::: proof
 Cho $H$ là ma trận các đạo hàm cấp hai của $u$ tại điểm $\lambda R x + b$. Theo quy tắc dây chuyền (@thm:chain-rule-rn), dùng hai lần, ma trận các đạo hàm cấp hai của $v$ tại $x$ là $\lambda^2 R^{\mathsf T} H R$. Vết của nó là $\Delta v(x)$. Vết của $R^{\mathsf T} H R$ bằng vết của $H R R^{\mathsf T} = H$, tức là bằng $(\Delta u)(\lambda R x + b)$.
-:::
-
-::: lean prop:plp-rotation
 :::
 
 Vậy ta có thể dời một điểm về gốc tọa độ và quay một hướng thành trục thứ nhất. Không phải mọi phép đổi biến tuyến tính đều được phép. Với $u = x^2 - y^2$, hàm $u(2x, y) = 4x^2 - y^2$ có toán tử Laplace bằng $6$.

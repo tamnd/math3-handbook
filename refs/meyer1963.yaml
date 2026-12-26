@@ -1,0 +1,11 @@
+key: meyer1963
+type: article
+authors: [Paul-André Meyer]
+title: "Decomposition of supermartingales: the uniqueness theorem"
+journal: Illinois Journal of Mathematics
+volume: 7
+year: 1963
+pages: 1-17
+doi: 10.1215/ijm/1255637477
+open: true
+note: Proves that the increasing process in the decomposition of a supermartingale is unique when it is chosen natural, which gives the bracket of a square-integrable martingale.

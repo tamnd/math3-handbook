@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.97pt" height="186.65pt" viewBox="0 0 254.97 186.65">
 <!-- figure g2-hyb-lines from figs/G2/g2-hyb-lines.py, function lines; fig:hyb-lines -->
-<metadata id="m3-figure">{"name": "g2-hyb-lines", "source": "figs/G2/g2-hyb-lines.py", "function": "lines", "labels": ["fig:hyb-lines"], "sha256": "386ecd5466b6208a2eb6ccab8c20067e723a3af0b2a8a5691ba635cd1ba60d76", "alt": "The upper sheet of the hyperboloid, drawn with circles and climbing lines. A tilted plane through the origin, shaded, cuts the sheet in a curve drawn in colour: a hyperbolic line. An arrow from the origin marks the normal vector m. It points outside the light cone, almost horizontally."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hyb-lines", "source": "figs/G2/g2-hyb-lines.py", "function": "lines", "labels": ["fig:hyb-lines"], "sha256": "cd9eb2994f31dfe8e21b3b7e13b09f590ad9cbe590c93ad643ce85b9efe955a6", "alt": "The upper sheet of the hyperboloid, drawn with circles and climbing lines. A tilted plane through the origin, shaded, cuts the sheet in a curve drawn in colour: a hyperbolic line. An arrow from the origin marks the normal vector m. It points outside the light cone, upward at about 28 degrees to the horizontal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

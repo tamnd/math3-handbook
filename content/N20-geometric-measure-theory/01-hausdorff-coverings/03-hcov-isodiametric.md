@@ -4,7 +4,7 @@ title: The isodiametric inequality
 
 N6 stated the exact constant between Hausdorff measure and volume without a proof. The missing step is a theorem about one set. The proof makes the set rounder step by step.
 
-## A set of diameter d is not in a ball of diameter d
+## A set of diameter d need not lie in a ball of diameter d
 
 ::: pitfall pit:hcov-ball (The wrong proof)
 "A set of diameter $d$ lies in a ball of diameter $d$, so it has at most the volume of this ball." The first half is false. An equilateral triangle with side $1$ has the diameter $1$. The smallest disc that contains it has the radius $\frac{1}{\sqrt3} = 0.577$ and not $\frac12$.

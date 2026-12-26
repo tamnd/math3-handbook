@@ -76,11 +76,12 @@ assert XS.index(min(XS)) == 49 and round(min(XS), 3) == -0.107
 assert min(p[0] for p in RUNS["constant"]) >= 0
 
 KMAX = 150
-ALT = ("A plot of the first coordinate x_k against k from 0 to 150, with values from -0.2 to 1. Three curves start at 1. "
-       "The curve of gradient descent falls slowly and is still above 0.2 at k = 150. The curve of Nesterov's method "
-       "with constant momentum falls fast and smoothly to 0 by k = 50. The curve of Nesterov's method with the "
-       "momentum of t_k falls even faster at first, goes below 0 to about -0.11 near k = 50, comes back above 0 near "
-       "k = 80, and then settles at 0.")
+ALT = ("A plot of the first coordinate x_k against k from 0 to 150, with values from -0.2 to 1. Three curves start "
+       "at 1. The curve of gradient descent falls slowly and is still above 0.2 at k = 150. The curve of Nesterov's "
+       "method with constant momentum falls fast and smoothly and is close to 0 from k = 70 on. The curve of "
+       "Nesterov's method with the momentum of t_k falls a little more slowly at first, crosses the other near k = "
+       "28, goes below 0 to about -0.11 near k = 50, comes back above 0 near k = 70, and then settles at 0 in small "
+       "waves.")
 
 
 @figure("c4-nest-opening", size=(WIDE, 2.3), aspect="auto", alt=ALT)

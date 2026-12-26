@@ -222,7 +222,7 @@ The function `CubeRootFraction` in `examples/N16/gauss/gauss.go` finds the decim
 | share | 0.4173 | 0.1676 | 0.0951 | 0.0636 | 0.0420 |
 | $c_k$ | 0.4150 | 0.1699 | 0.0931 | 0.0589 | 0.0406 |
 
-The geometric mean is $2.6534$, against $K_0 = 2.6855$. The value of $\frac1n \log q_n$ is $1.1767$, against $1.1866$. The largest digit is $12737$, at the place $1990$. All values are near the limits. Up to this place these statistics show no difference from a random number. This proves nothing about the limits.
+The geometric mean is $2.6534$, against $K_0 = 2.6855$. The value of $\frac1n \log q_n$ is $1.1767$, against $1.1866$. The largest digit is $12737$, at the place $1990$. All values are near the limits. For these digits the statistics show no difference from a random number. This proves nothing about the limits.
 :::
 
 ::: solution exr:gkm-lean

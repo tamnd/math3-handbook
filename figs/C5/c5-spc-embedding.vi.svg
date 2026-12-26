@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.98pt" height="169.85pt" viewBox="0 0 349.98 169.85">
 <!-- figure c5-spc-embedding from figs/C5/c5-spc-embedding.py, function embedding; fig:spc-embedding -->
-<metadata id="m3-figure">{"name": "c5-spc-embedding", "source": "figs/C5/c5-spc-embedding.py", "function": "embedding", "labels": ["fig:spc-embedding"], "sha256": "f6b147d156ce4759eaee8778cc4eeb994d30cb3b4df8a821ca4430d4dcd66923", "alt": "Two panels. Left: the points of the two circles, mapped by two eigenvectors, lie on two short line segments from near the origin, at right angles to each other, one for each circle. Right: after the scaling to length 1, all points of a circle fall on one spot of the unit circle, and the two spots are a quarter turn apart."}</metadata>
+<metadata id="m3-figure">{"name": "c5-spc-embedding", "source": "figs/C5/c5-spc-embedding.py", "function": "embedding", "labels": ["fig:spc-embedding"], "sha256": "7345559bf5b0f1438c22f37b93a0dfff63026949f8a2839a959eae544e297b7b", "alt": "Two panels. Left: the points of the two circles, mapped by two eigenvectors, lie on two short line segments away from the origin, one for each circle; the lines through them meet at the origin at right angles. Right: after the scaling to length 1, all points of a circle fall on one spot of the unit circle, and the two spots are a quarter turn apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

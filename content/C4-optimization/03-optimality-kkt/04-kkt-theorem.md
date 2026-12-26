@@ -11,6 +11,9 @@ Let $x \in S$. The constraint $g_i(x) \le 0$ is an **active constraint** at $x$ 
 $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ for } i \in \mathcal{A}(x) , \ \langle \nabla h_j(x), d \rangle = 0 \text{ for all } j \} . $$
 :::
 
+::: lean def:kkt-active
+:::
+
 An inactive constraint has $g_i(x) < 0$, and by continuity it still holds near $x$, so it has no effect on the local shape of $S$. The linearized cone replaces each active constraint by its tangent half-space. It is a polyhedral cone, and unlike $T_S(x)$ it is computed from the gradients only. At the corner $(2, 1)$ of the opening problem both constraints are active, and $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, the cone of @fig:kkt-tangent-cone.
 
 ::: proposition prop:kkt-tangent-linearized (Tangent directions are linearized directions) {lean="none: the equality under LICQ needs the implicit function theorem in a form that Mathlib does not give directly"}
@@ -37,9 +40,15 @@ A **constraint qualification** is a condition on the constraints at a point that
 The **linear independence constraint qualification**, or **LICQ**, holds at $x \in S$ if the gradients $\nabla g_i(x)$ for $i \in \mathcal{A}(x)$ and $\nabla h_j(x)$ for $j = 1, \dots, p$ are linearly independent.
 :::
 
+::: lean def:kkt-licq
+:::
+
 ::: definition def:kkt-mfcq (MFCQ)
 The **Mangasarian-Fromovitz constraint qualification**, or **MFCQ**, holds at $x \in S$ if the gradients $\nabla h_j(x)$ are linearly independent and there is a $d$ with
 $$ \langle \nabla g_i(x), d \rangle < 0 \text{ for } i \in \mathcal{A}(x) , \qquad \langle \nabla h_j(x), d \rangle = 0 \text{ for all } j . $$
+:::
+
+::: lean def:kkt-mfcq
 :::
 
 The direction $d$ of MFCQ points strictly into each active inequality and along the equations. For inequalities only, MFCQ asks that the active gradients have no combination $\sum \lambda_i \nabla g_i(x) = 0$ with $\lambda \ge 0$ and $\lambda \ne 0$, by Gordan's theorem (@cor:cvxs-gordan). At the cusp, $(0, -1) + (0, 1) = 0$, so both conditions fail. At the corner $(2, 1)$ of the opening problem the gradients $(4, 2)$ and $(0, 1)$ are independent, so LICQ holds.
@@ -63,6 +72,9 @@ $$ \nabla f(x^*) = - \textstyle\sum_{i \in \mathcal{A}(x^*)} \lambda_i \nabla g_
 
 ::: definition def:kkt-point (KKT point)
 The conditions @eq:kkt-conditions are the [[karush-kuhn-tucker-conditions|KKT conditions]], and a point $x^*$ for which some $(\lambda, \nu)$ satisfies them is a **KKT point**. The numbers $\lambda_i$ and $\nu_j$ are its multipliers. The last condition, $\lambda_i g_i(x^*) = 0$, is **complementary slackness**: for each $i$ either the constraint is active or its multiplier is zero.
+:::
+
+::: lean def:kkt-point
 :::
 
 With the Lagrange function

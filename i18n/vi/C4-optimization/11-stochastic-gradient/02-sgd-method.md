@@ -1,7 +1,7 @@
 ---
 title: "Hạ gradient ngẫu nhiên"
 source: content/C4-optimization/11-stochastic-gradient/02-sgd-method.md
-source_hash: "de1e98e9"
+source_hash: "6b095293"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Phương pháp hạ gradient bước theo hướng $-\nabla f(x_k)$. Phương ph
 ::: definition def:sgd-method (Hạ gradient ngẫu nhiên)
 Cho $f$ là một tổng hữu hạn @eq:sgd-finite-sum. **Hạ gradient ngẫu nhiên**, hay SGD, bắt đầu tại $x_0$ với các bước $\alpha_0, \alpha_1, \dots > 0$ được cố định trước. Ở mỗi bước $k = 0, 1, 2, \dots$ nó rút một chỉ số $i_k$ ngẫu nhiên đều từ $\{1, \dots, n\}$, độc lập với các chỉ số trước đó, và đặt
 $$ x_{k+1} = x_k - \alpha_k \nabla f_{i_k}(x_k) . $$ {#eq:sgd-step}
+:::
+
+::: lean def:sgd-method
 :::
 
 ::: algorithm alg:sgd-basic (Hạ gradient ngẫu nhiên) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
@@ -85,6 +88,9 @@ Các bước có thể giảm nhanh đến mức nào? Robbins và Monro đã tr
 ::: definition def:sgd-robbins-monro (Điều kiện Robbins-Monro)
 Các bước $\alpha_k > 0$ thỏa mãn **điều kiện Robbins-Monro** nếu
 $$ \sum_{k=0}^\infty \alpha_k = \infty \quad \text{and} \quad \sum_{k=0}^\infty \alpha_k^2 < \infty . $$ {#eq:sgd-robbins-monro}
+:::
+
+::: lean def:sgd-robbins-monro
 :::
 
 Điều kiện thứ nhất cho phép các điểm lặp đi một quãng đường bất kỳ, để điểm xuất phát bị quên: trên ví dụ trung bình, $\prod_k (1 - \alpha_k)^2 \to 0$. Điều kiện thứ hai giữ cho tổng nhiễu hữu hạn: nhiễu cộng thêm $\alpha_k^2 \sigma^2$ vào sai số ở bước $k$. Robbins và Monro đã chứng minh rằng phương pháp của họ hội tụ theo trung bình bình phương dưới @eq:sgd-robbins-monro cùng với các cận đối với hàm. Trên ví dụ trung bình, điều này suy ra từ hệ thức truy hồi trong chứng minh của @prop:sgd-mean-example, và @exr:sgd-robbins-monro-paper yêu cầu chứng minh nó.

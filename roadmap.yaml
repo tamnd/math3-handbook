@@ -85,7 +85,7 @@ volumes:
     shelf: S
     level: elementary
     grades: [3, 4, 5]
-    budget: 220
+    budget: 226
     prerequisites: [S6]
     msc: ["97G"]
     status: released
@@ -265,7 +265,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 1
-    budget: 350
+    budget: 363
     prerequisites: [S24]
     msc: ["03B", "03E"]
     status: released
@@ -295,7 +295,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 2
-    budget: 350
+    budget: 367
     prerequisites: [F1, A1]
     msc: ["03B", "68V"]
     status: released
@@ -325,7 +325,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 3
-    budget: 400
+    budget: 435
     prerequisites: [F2, F4]
     msc: ["03B", "68N"]
     status: released
@@ -343,7 +343,7 @@ volumes:
     slug: forcing
     shelf: F
     level: graduate
-    budget: 400
+    budget: 510
     prerequisites: [F2, G1]
     msc: ["03E"]
     status: writing
@@ -388,10 +388,10 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 400
+    budget: 425
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
-    status: planned
+    status: writing
   - code: F15
     title: History of Modern Mathematics
     slug: history-of-modern-mathematics
@@ -497,7 +497,7 @@ volumes:
     shelf: A
     level: undergraduate
     year: 1
-    budget: 500
+    budget: 560
     prerequisites: [S24]
     msc: ["15A"]
     status: released
@@ -560,7 +560,7 @@ volumes:
     budget: 450
     prerequisites: [A5, A6]
     msc: ["13A", "13B", "13C", "13E", "13H", "13P"]
-    status: writing
+    status: released
   - code: A8
     title: Representations of Finite Groups
     slug: representations-of-finite-groups
@@ -580,7 +580,7 @@ volumes:
     budget: 450
     prerequisites: [A6]
     msc: ["17B"]
-    status: writing
+    status: released
   - code: A10
     title: Homological Algebra
     slug: homological-algebra
@@ -589,14 +589,14 @@ volumes:
     budget: 450
     prerequisites: [A6, F6]
     msc: ["18G", "20J", "13D", "18E"]
-    status: writing
+    status: released
   - code: A11
     title: Algebraic Groups
     slug: algebraic-groups
     shelf: A
     level: graduate
     budget: 450
-    prerequisites: [A9, A10, G7]
+    prerequisites: [A9, A10, G7, F14]
     msc: ["20G", "14L"]
     status: planned
   - code: A12
@@ -823,7 +823,7 @@ volumes:
     shelf: N
     level: undergraduate
     year: 2
-    budget: 450
+    budget: 464
     prerequisites: [N1]
     msc: ["26A", "54E", "46B"]
     status: released
@@ -833,7 +833,7 @@ volumes:
     shelf: N
     level: undergraduate
     year: 2
-    budget: 400
+    budget: 427
     prerequisites: [N2, N3, A2]
     msc: ["34A", "34B", "34C", "34D"]
     status: released
@@ -866,7 +866,7 @@ volumes:
     budget: 450
     prerequisites: [N6, A2]
     msc: ["46A", "46B", "46C", "47A"]
-    status: writing
+    status: released
   - code: N8
     title: Fourier Analysis
     slug: fourier-analysis
@@ -876,7 +876,7 @@ volumes:
     budget: 400
     prerequisites: [N5, N7]
     msc: ["42A", "42B", "43A"]
-    status: writing
+    status: released
   - code: N9
     title: Partial Differential Equations
     slug: partial-differential-equations
@@ -886,14 +886,14 @@ volumes:
     budget: 450
     prerequisites: [N4, N8]
     msc: ["35A", "35J", "35K", "35L", "35F"]
-    status: writing
+    status: released
   - code: N10
     title: Dynamical Systems
     slug: dynamical-systems
     shelf: N
     level: undergraduate
     year: 3
-    budget: 400
+    budget: 429
     prerequisites: [N4, G1]
     msc: ["37B", "37C", "37E", "37G"]
     status: released
@@ -902,28 +902,28 @@ volumes:
     slug: elliptic-equations
     shelf: N
     level: graduate
-    budget: 450
+    budget: 500
     prerequisites: [N9]
     msc: ["35J", "35B", "46E"]
-    status: writing
+    status: released
   - code: N12
     title: Spectral Theory
     slug: spectral-theory
     shelf: N
     level: graduate
-    budget: 400
+    budget: 413
     prerequisites: [N8]
     msc: ["47A", "47B", "81Q", "35P"]
-    status: writing
+    status: released
   - code: N13
     title: Harmonic Analysis
     slug: harmonic-analysis
     shelf: N
     level: graduate
-    budget: 450
+    budget: 475
     prerequisites: [N8]
     msc: ["42B", "42A"]
-    status: writing
+    status: released
   - code: N14
     title: Operator Algebras
     slug: operator-algebras
@@ -950,7 +950,7 @@ volumes:
     budget: 400
     prerequisites: [N10, N7, P3]
     msc: ["37A", "28D"]
-    status: writing
+    status: released
   - code: N17
     title: Calculus of Variations
     slug: calculus-of-variations
@@ -983,7 +983,7 @@ volumes:
     slug: geometric-measure-theory
     shelf: N
     level: graduate
-    budget: 400
+    budget: 530
     prerequisites: [N11, G4]
     msc: ["28A", "26B", "49Q"]
     status: writing
@@ -1010,10 +1010,10 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 450
+    budget: 583
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
-    status: planned
+    status: writing
   - code: N24
     title: Integral Equations
     slug: integral-equations
@@ -1301,7 +1301,7 @@ volumes:
     shelf: G
     level: undergraduate
     year: 2
-    budget: 400
+    budget: 413
     prerequisites: [N2, A2]
     msc: ["53A"]
     status: released
@@ -1334,17 +1334,17 @@ volumes:
     budget: 400
     prerequisites: [N5, G4, G5]
     msc: ["30F", "14H"]
-    status: writing
+    status: released
   - code: G7
     title: Algebraic Varieties
     slug: algebraic-varieties
     shelf: G
     level: undergraduate
     year: 4
-    budget: 450
+    budget: 467
     prerequisites: [A7, G1]
     msc: ["14A", "14H", "14N"]
-    status: writing
+    status: released
   - code: G8
     title: Riemannian Geometry
     slug: riemannian-geometry
@@ -1353,16 +1353,16 @@ volumes:
     budget: 450
     prerequisites: [G3, G4, G5]
     msc: ["53C"]
-    status: writing
+    status: released
   - code: G9
     title: Differential Topology
     slug: differential-topology
     shelf: G
     level: graduate
-    budget: 400
+    budget: 507
     prerequisites: [G4, G5]
     msc: ["57R", "58E"]
-    status: writing
+    status: released
   - code: G10
     title: Homotopy Theory
     slug: homotopy-theory
@@ -1378,7 +1378,7 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G5, G8]
+    prerequisites: [G8]
     msc: ["55R", "57R", "19L"]
     status: planned
   - code: G12
@@ -1389,16 +1389,16 @@ volumes:
     budget: 450
     prerequisites: [G4, G5, A9, N7]
     msc: ["22E", "22C", "17B"]
-    status: writing
+    status: released
   - code: G13
     title: Schemes
     slug: schemes
     shelf: G
     level: graduate
-    budget: 500
+    budget: 502
     prerequisites: [G7, F6]
     msc: ["14A"]
-    status: writing
+    status: released
   - code: G14
     title: Cohomology of Schemes
     slug: cohomology-of-schemes
@@ -1425,7 +1425,7 @@ volumes:
     budget: 450
     prerequisites: [G5, C8]
     msc: ["53D", "37J"]
-    status: planned
+    status: writing
   - code: G17
     title: Geometric Group Theory
     slug: geometric-group-theory
@@ -1434,7 +1434,7 @@ volumes:
     budget: 400
     prerequisites: [G3, G5, N7]
     msc: ["20F", "57M"]
-    status: writing
+    status: released
   - code: G18
     title: Low-Dimensional Topology
     slug: low-dimensional-topology
@@ -1698,7 +1698,7 @@ volumes:
     budget: 450
     prerequisites: [T1, A7, N5]
     msc: ["11R"]
-    status: writing
+    status: released
   - code: T3
     title: Analytic Number Theory
     slug: analytic-number-theory
@@ -1707,7 +1707,7 @@ volumes:
     budget: 450
     prerequisites: [T1, N5]
     msc: ["11M", "11N"]
-    status: writing
+    status: released
   - code: T4
     title: Elliptic Curves
     slug: elliptic-curves
@@ -1723,10 +1723,10 @@ volumes:
     slug: local-fields
     shelf: T
     level: graduate
-    budget: 400
+    budget: 510
     prerequisites: [T2, G1]
     msc: ["11S", "12J"]
-    status: writing
+    status: released
   - code: T6
     title: Class Field Theory
     slug: class-field-theory
@@ -1750,10 +1750,10 @@ volumes:
     slug: diophantine-approximation
     shelf: T
     level: graduate
-    budget: 350
+    budget: 390
     prerequisites: [T2, N6]
     msc: ["11J"]
-    status: planned
+    status: released
   - code: T9
     title: Sieve Methods
     slug: sieve-methods
@@ -1919,7 +1919,7 @@ volumes:
     budget: 400
     prerequisites: [D3, P3]
     msc: ["05D", "05C", "60C"]
-    status: writing
+    status: released
   - code: D5
     title: Coding Theory
     slug: coding-theory
@@ -1929,7 +1929,7 @@ volumes:
     budget: 350
     prerequisites: [D2, A5]
     msc: ["94B", "05B"]
-    status: writing
+    status: released
   - code: D6
     title: Algebraic Combinatorics
     slug: algebraic-combinatorics
@@ -1944,10 +1944,10 @@ volumes:
     slug: extremal-combinatorics
     shelf: D
     level: graduate
-    budget: 400
+    budget: 518
     prerequisites: [D4]
     msc: ["05D", "05C"]
-    status: writing
+    status: released
   - code: D8
     title: Additive Combinatorics
     slug: additive-combinatorics
@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 450
+    budget: 466
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released
@@ -2157,16 +2157,16 @@ volumes:
     shelf: P
     level: undergraduate
     year: 4
-    budget: 450
+    budget: 455
     prerequisites: [P3]
     msc: ["60J", "60G", "60K"]
-    status: writing
+    status: released
   - code: P5
     title: Information Theory
     slug: information-theory
     shelf: P
     level: graduate
-    budget: 400
+    budget: 475
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
     status: writing
@@ -2178,16 +2178,16 @@ volumes:
     budget: 450
     prerequisites: [P4, N7]
     msc: ["60H", "60J"]
-    status: planned
+    status: writing
   - code: P7
     title: Mathematical Statistics
     slug: mathematical-statistics
     shelf: P
     level: graduate
     budget: 450
-    prerequisites: [P2, P3]
+    prerequisites: [P2, P8]
     msc: ["62F", "62C", "62G", "62E"]
-    status: planned
+    status: writing
   - code: P8
     title: High-Dimensional Probability
     slug: high-dimensional-probability
@@ -2196,7 +2196,7 @@ volumes:
     budget: 400
     prerequisites: [P3, N7]
     msc: ["60E", "60B", "60G"]
-    status: writing
+    status: released
   - code: P9
     title: Random Matrices
     slug: random-matrices
@@ -2257,7 +2257,7 @@ volumes:
     shelf: P
     level: research
     budget: 450
-    prerequisites: [P7, P8]
+    prerequisites: [P7]
     msc: ["62H", "62J", "62C"]
     status: planned
   - code: P16
@@ -2345,7 +2345,7 @@ volumes:
     budget: 350
     prerequisites: [N8, C3, P1, C4]
     msc: ["94A", "42C", "65T"]
-    status: writing
+    status: released
   - code: C7
     title: Combinatorial Optimization
     slug: combinatorial-optimization
@@ -2354,7 +2354,7 @@ volumes:
     budget: 450
     prerequisites: [C4, D3, D12]
     msc: ["90C", "05C", "52B"]
-    status: planned
+    status: writing
   - code: C8
     title: Classical Mechanics
     slug: classical-mechanics
@@ -2364,7 +2364,7 @@ volumes:
     budget: 400
     prerequisites: [N4, G4]
     msc: ["70H", "70E", "70F", "37J"]
-    status: writing
+    status: released
   - code: C9
     title: Cryptography
     slug: cryptography

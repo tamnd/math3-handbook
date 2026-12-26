@@ -33,7 +33,7 @@ Let $\beta$ have the matrix $S$ in a basis of $V$ (@def:form-matrix). Then $\bet
 $$ J_n = \begin{bmatrix} 0 & I_n \\ -I_n & 0 \end{bmatrix} $$
 of the standard alternating form of A2 (@thm:form-symplectic-basis), we write $\mathfrak{sp}_{2n}$ for the $2n \times 2n$ matrices with $x^{\mathsf T} J_n + J_n x = 0$.
 
-::: proposition prop:lalg-classical-dimensions (Dimensions of the classical algebras)
+::: proposition prop:lalg-classical-dimensions (Dimensions of the classical algebras) {lean="none: this library has only the dimension of the algebra of all matrices, not of the other classical algebras"}
 Over every field, $\dim \mathfrak{gl}_n = n^2$ and $\dim \mathfrak{sl}_n = n^2 - 1$, and $\mathfrak{sp}(V, \beta)$ has dimension $m(2m + 1)$ when $\dim V = 2m$. If the characteristic of $k$ is not $2$, then $\mathfrak{so}(V, \beta)$ has dimension $n(n - 1)/2$ when $\dim V = n$.
 :::
 
@@ -41,9 +41,6 @@ Over every field, $\dim \mathfrak{gl}_n = n^2$ and $\dim \mathfrak{sl}_n = n^2 -
 The matrix units give $\dim \mathfrak{gl}_n = n^2$. The trace maps $\mathfrak{gl}_n$ onto $k$, so its kernel $\mathfrak{sl}_n$ has dimension $n^2 - 1$.
 
 By the remark before the statement, $\mathfrak{sp}(V, \beta)$ has the dimension $2m(2m + 1)/2 = m(2m + 1)$ of the symmetric $2m \times 2m$ matrices. Outside characteristic $2$, a skew-symmetric matrix has zero diagonal, so $\mathfrak{so}(V, \beta)$ has dimension $n(n - 1)/2$.
-:::
-
-::: lean prop:lalg-classical-dimensions
 :::
 
 For $x$ with rows $(a, b)$ and $(c, d)$, $J_1 x$ has rows $(c, d)$ and $(-a, -b)$, and it is symmetric exactly when $d = -a$. So $\mathfrak{sp}_2 = \mathfrak{sl}_2$.
@@ -79,7 +76,7 @@ The Heisenberg algebra as $\mathfrak{n}_3$, with $x = E_{12}$, $y = E_{23}$ and 
 Over $\mathbb{R}$, the matrices $L_1$, $L_2$, $L_3$ of @eq:lalg-l-matrices form a basis of $\mathfrak{so}_3$. For $\mathbf{v} = (v_1, v_2, v_3)$ put
 $$ \hat{\mathbf{v}} = v_1 L_1 + v_2 L_2 + v_3 L_3 = \begin{bmatrix} 0 & -v_3 & v_2 \\ v_3 & 0 & -v_1 \\ -v_2 & v_1 & 0 \end{bmatrix} . $$ {#eq:lalg-hat}
 
-::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ is the cross product)
+::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ is the cross product) {lean="none: this library has only that the map keeps the bracket, not that it is a bijection onto the skew-symmetric matrices"}
 The map $\mathbf{v} \mapsto \hat{\mathbf{v}}$ is a linear bijection $\mathbb{R}^3 \to \mathfrak{so}_3$. For all $\mathbf{v}, \mathbf{w} \in \mathbb{R}^3$,
 $$ \hat{\mathbf{v}} \mathbf{w} = \mathbf{v} \times \mathbf{w} \qquad \text{and} \qquad \widehat{\mathbf{v} \times \mathbf{w}} = [\hat{\mathbf{v}}, \hat{\mathbf{w}}] . $$
 So $\mathbb{R}^3$ with the cross product is isomorphic to the real Lie algebra $\mathfrak{so}_3$.
@@ -89,9 +86,6 @@ So $\mathbb{R}^3$ with the cross product is isomorphic to the real Lie algebra $
 The map is linear, and it is a bijection since $L_1$, $L_2$, $L_3$ form a basis. The entries of $\hat{\mathbf{v}} \mathbf{w}$ are $v_2 w_3 - v_3 w_2$, $v_3 w_1 - v_1 w_3$ and $v_1 w_2 - v_2 w_1$, the entries of $\mathbf{v} \times \mathbf{w}$ in @def:cross-product.
 
 Both sides of the last rule are bilinear and alternating, so it is enough to check it on the pairs $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$. Since $\hat{\mathbf{e}}_i = L_i$, Section 1.1 and @eq:lalg-cross-basis give $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$, and the other two in the same way.
-:::
-
-::: lean prop:lalg-so3-cross
 :::
 
 @exr:lalg-so3-cross gives a second proof. This explains the opening figure: the bracket of two small rotations is the small rotation about the cross product of their axes.

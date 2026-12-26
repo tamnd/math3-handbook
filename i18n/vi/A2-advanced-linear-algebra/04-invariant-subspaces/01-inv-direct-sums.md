@@ -1,7 +1,7 @@
 ---
 title: Tổng trực tiếp của nhiều không gian con
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/01-inv-direct-sums.md
-source_hash: "af4e5e79"
+source_hash: "3edf7361"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $V_1, \dots, V_k$ là các không gian con của $V$. Tổng $V_1 + \dots + 
 
 Tổng là một không gian con: nó chứa $0 = 0 + \dots + 0$, và tổng và bội của các vectơ có dạng này cũng có cùng dạng. Với $k = 2$, định nghĩa chính là tổng trực tiếp của A1. Định lý tiếp theo cho năm cách thử một tổng. Cách thứ ba là phép thử của A1, áp dụng cho từng không gian con một.
 
-::: theorem thm:inv-direct-sum-many (Các phép thử tổng trực tiếp)
+::: theorem thm:inv-direct-sum-many (Các phép thử tổng trực tiếp) {lean="none: thư viện này có các tiêu chuẩn 1 và 2 cho một họ và tiêu chuẩn số chiều chỉ cho hai không gian con, chưa có tiêu chuẩn thứ ba"}
 Cho $V_1, \dots, V_k$ là các không gian con của $V$, và cho $S = V_1 + \dots + V_k$. Các mệnh đề sau là tương đương:
 
 1. tổng là trực tiếp;
@@ -38,9 +38,6 @@ Khi mỗi $V_j$ hữu hạn chiều, chúng còn tương đương với:
 2 suy ra 5: danh sách nối sinh ra $S$, vì mỗi $v_j$ là một tổ hợp của $\mathcal{B}_j$. Lấy một tổ hợp của danh sách nối bằng $0$, và cho $w_j$ là phần của nó gồm các vectơ của $\mathcal{B}_j$. Khi đó $w_1 + \dots + w_k = 0$ với $w_j$ thuộc $V_j$, nên mỗi $w_j = 0$ theo 2. Danh sách $\mathcal{B}_j$ độc lập, nên các hệ số của $w_j$ bằng $0$. 5 suy ra 2: nếu $v_1 + \dots + v_k = 0$, viết mỗi $v_j$ trong cơ sở $\mathcal{B}_j$. Đây là một tổ hợp của danh sách nối bằng $0$, nên mọi hệ số của nó bằng $0$, và mỗi $v_j = 0$.
 
 5 và 4: danh sách nối sinh ra $S$ và có $\dim V_1 + \dots + \dim V_k$ vectơ. Một danh sách sinh ra $S$ là một cơ sở đúng khi độ dài của nó là $\dim S$ (A1, @thm:basis-exists và @cor:n-vectors-basis). Vậy 5 đúng đúng khi 4 đúng.
-:::
-
-::: lean thm:inv-direct-sum-many
 :::
 
 ::: example ex:inv-three-lines-direct (Ba đường thẳng trong không gian)

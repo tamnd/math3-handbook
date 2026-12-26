@@ -82,10 +82,11 @@ for c in LEVELS:
         assert all(abs(h(x, y) - c) < 1e-6 for x, y in seg)
     for seg in Q_LINES[c]:
         assert all(abs(x * x / 2 - y * y / 2 - c) < 1e-6 for x, y in seg)
-ALT = ("Two panels. Left: a saddle-shaped sheet over a square, with a thick curve on it shaped like a slanted X where "
-       "the sheet crosses its tangent plane at the centre. Right: a square map of level curves, solid for the sheet "
-       "and dashed for its quadratic part: both are families of hyperbolas around a cross of two lines, and the two "
-       "families agree near the centre and drift apart near the edges.")
+ALT = ("Two panels. Left: a saddle-shaped sheet over a square, with a thick curve on it shaped like a slanted X "
+       "where the sheet crosses its tangent plane at the centre. Right: a square map of level curves, solid for the "
+       "sheet and dashed for its quadratic part: the dashed ones are hyperbolas around a cross of two straight "
+       "lines, the solid ones are bent hyperbolas around a cross with curved arms, and the two families agree near "
+       "the centre and drift apart near the edges.")
 
 
 @figure("g3-gcv-graph", size=(FULL, 2.3), panels=2, share=False, view=(-55, 30), alt=ALT)

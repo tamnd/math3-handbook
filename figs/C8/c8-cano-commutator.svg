@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.62pt" height="169.55pt" viewBox="0 0 359.62 169.55">
 <!-- figure c8-cano-commutator from figs/C8/c8-cano-commutator.py, function commutator; fig:cano-commutator -->
-<metadata id="m3-figure">{"name": "c8-cano-commutator", "source": "figs/C8/c8-cano-commutator.py", "function": "commutator", "labels": ["fig:cano-commutator"], "sha256": "e945723c3cf74ebdeba4c8d9183fa1617ae04d28403d59430b547a6e8d9993c4", "alt": "Left: four arrows from a point: to the right, down, back to the left and up. The end lies a little to the right of the start. Right: an arrow from the origin to the right and down, and five points that approach its tip from above as the time s gets smaller."}</metadata>
+<metadata id="m3-figure">{"name": "c8-cano-commutator", "source": "figs/C8/c8-cano-commutator.py", "function": "commutator", "labels": ["fig:cano-commutator"], "sha256": "3e9f2046e160a5ff9ce318fb297104791d2e01880aa855af79ca4934300cb6e4", "alt": "Left: four arrows from a point: to the right, down, back to the left and up. The end lies to the right of the start, a little below the first arrow. Right: an arrow from the origin to the right and down, and five points that approach its tip from above as the time s gets smaller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

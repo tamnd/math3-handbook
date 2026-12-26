@@ -1,7 +1,7 @@
 ---
 title: "Mặt phẳng tiếp xúc xấp xỉ"
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/03-rcfb-tangent.md
-source_hash: "53c3ee0e"
+source_hash: "a2c295a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy các độ đo $\mathcal{H}^m \llcorner \eta_{x,r}(E)$ hội tụ yếu-sa
 ::: example ex:rcfb-corner (Một điểm góc)
 Cho $E \subset \mathbb{R}^2$ gồm hai tia xuất phát từ $0$ theo hai hướng khác nhau và không đối nhau. Khi đó $\eta_{0,r}(E) = E$ với mọi $r$, nên giới hạn trong @eq:rcfb-tangent là tích phân trên $E$. Không đường thẳng nào cho cùng các tích phân đó. Vậy $E$ không có đường thẳng tiếp xúc xấp xỉ tại $0$, mặc dù mật độ ở đó là $1$. Tại một điểm riêng lẻ, chiều ngược lại của nhận xét thứ ba là sai.
 
-Xét một đường cong có một điểm góc, tức là hai cung lớp $C^1$ kết thúc tại $x$ với các tia tiếp tuyến khác nhau. Khi đó giới hạn là tích phân trên hai tia tiếp tuyến. Điều này suy ra từ bước 1 của chứng minh tiếp theo, áp dụng cho mỗi cung. Tại mọi điểm khác của đường cong, tiếp tuyến tồn tại.
+Xét một đường cong có một điểm góc, tức là hai cung lớp $C^1$ kết thúc tại $x$ với các tia tiếp tuyến khác nhau. Khi đó giới hạn là tích phân trên hai tia tiếp tuyến. Điều này suy ra từ bước 1 của chứng minh tiếp theo, áp dụng cho mỗi cung. Tại mọi điểm khác của đường cong mà không phải là đầu mút, tiếp tuyến tồn tại.
 :::
 
 ::: theorem thm:rcfb-tangent (Mặt phẳng tiếp xúc tồn tại hầu khắp nơi)

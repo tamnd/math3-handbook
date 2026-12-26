@@ -14,15 +14,12 @@ $$ C(z) = \frac{z - i}{z + i} , \qquad C^{-1}(w) = i \, \frac{1 + w}{1 - w} . $$
 ::: lean def:conf-cayley
 :::
 
-::: proposition prop:conf-cayley (The half plane onto the disc)
+::: proposition prop:conf-cayley (The half plane onto the disc) {lean="none: this library has only that the half plane goes into the disc, not that the map is onto"}
 The Cayley transform maps $\mathbb{H}$ onto $\mathbb{D}$ and $\mathbb{R} \cup \{\infty\}$ onto the unit circle, with $C(i) = 0$, $C(0) = -1$, $C(1) = -i$ and $C(\infty) = 1$.
 :::
 
 ::: proof
 The number $|C(z)| = \frac{|z - i|}{|z + i|}$ is less than $1$ exactly when $z$ is closer to $i$ than to $-i$, that is, when $\operatorname{Im} z > 0$. It is $1$ exactly when $z$ is real. Since $C$ is a bijection of $\hat{\mathbb{C}}$, and $C^{-1}$ maps $\mathbb{D}$ into $\mathbb{H}$ by the same computation, $C$ maps $\mathbb{H}$ onto $\mathbb{D}$.
-:::
-
-::: lean prop:conf-cayley
 :::
 
 @fig:conf-cayley shows the image of a grid of $\mathbb{H}$. The horizontal lines $\operatorname{Im} z = t$ go to circles in $\mathbb{D}$ that touch the unit circle at $1 = C(\infty)$. The vertical lines go to arcs that meet the unit circle at right angles, since they are parts of lines that meet $\mathbb{R}$ at right angles.
@@ -39,16 +36,13 @@ Its pole $\frac{1}{\bar a}$ lies outside the closed disc, and $\varphi_a(a) = 0$
 $$ 1 - |\varphi_a(z)|^2 = \frac{(1 - |a|^2)(1 - |z|^2)}{|1 - \bar a z|^2} , $$ {#eq:conf-phi-identity}
 since $|1 - \bar a z|^2 - |z - a|^2 = 1 + |a|^2 |z|^2 - |z|^2 - |a|^2 = (1 - |a|^2)(1 - |z|^2)$.
 
-::: proposition prop:conf-phi (The maps $\varphi_a$)
+::: proposition prop:conf-phi (The maps $\varphi_a$) {lean="none: this library has only that the disc goes into itself, not that the map is conformal and onto"}
 Let $a \in \mathbb{D}$. The map $\varphi_a$ is a conformal map of $\mathbb{D}$ onto $\mathbb{D}$ with $\varphi_a(a) = 0$, and $\varphi_a^{-1} = \varphi_{-a}$. It maps the unit circle onto itself, and
 $$ \varphi_a'(0) = 1 - |a|^2 , \qquad \varphi_a'(a) = \frac{1}{1 - |a|^2} . $$ {#eq:conf-phi-derivative}
 :::
 
 ::: proof
 By @eq:conf-phi-identity, $|\varphi_a(z)| < 1$ when $|z| < 1$ and $|\varphi_a(z)| = 1$ when $|z| = 1$. A computation shows $\varphi_{-a}(\varphi_a(z)) = z$, so $\varphi_{-a}$ is the inverse of $\varphi_a$, and it maps $\mathbb{D}$ into $\mathbb{D}$ for the same reason. So $\varphi_a$ is a bijection of $\mathbb{D}$. By @eq:conf-mobius-derivative, $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \bar a z)^2}$, which gives @eq:conf-phi-derivative and is never $0$.
-:::
-
-::: lean prop:conf-phi
 :::
 
 ::: definition def:conf-disc-automorphism (Automorphisms of the disc)
@@ -69,15 +63,12 @@ The next section proves that every automorphism of the disc is $e^{i\theta} \var
 For a Möbius map $T$ with a real matrix, a short computation gives
 $$ \operatorname{Im} T(z) = \frac{(ad - bc) \operatorname{Im} z}{|cz + d|^2} . $$ {#eq:conf-im}
 
-::: proposition prop:conf-half-plane-automorphisms (Automorphisms of the half plane)
+::: proposition prop:conf-half-plane-automorphisms (Automorphisms of the half plane) {lean="none: this library has only that these maps are automorphisms, not that there are no others"}
 Let $a, b, c, d$ be real with $ad - bc = 1$. Then $T(z) = \frac{az + b}{cz + d}$ is an automorphism of $\mathbb{H}$. Every automorphism of $\mathbb{H}$ has this form, and the matrices $M$ and $-M$ give the same map.
 :::
 
 ::: proof
 By @eq:conf-im, $T$ maps $\mathbb{H}$ into $\mathbb{H}$, and so does its inverse, which has the real matrix $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ of determinant $1$. Conversely, let $F$ be an automorphism of $\mathbb{H}$. Then $C \circ F \circ C^{-1}$ is an automorphism of $\mathbb{D}$, so it is a Möbius map by @thm:conf-disc-automorphisms, and $F$ is a Möbius map. It maps $\mathbb{H}$ onto $\mathbb{H}$, so by continuity it maps the boundary $\mathbb{R} \cup \{\infty\}$ onto itself. Then $F$ sends $0, 1, \infty$ to three points of $\mathbb{R} \cup \{\infty\}$, and the matrix of @alg:conf-three-points is real. By @eq:conf-im its determinant $\delta$ is positive, since $F(i) \in \mathbb{H}$, and the matrix divided by $\sqrt\delta$ has determinant $1$. The last claim is part 3 of @thm:conf-mobius-group.
-:::
-
-::: lean prop:conf-half-plane-automorphisms
 :::
 
 So the automorphisms of $\mathbb{H}$ correspond to the real $2 \times 2$ matrices of determinant $1$, with $M$ and $-M$ identified. The map $S(z) = -\frac{1}{z}$, with the matrix $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, and the translation $z \mapsto z + 1$ have integer matrices. The maps with integer matrices of determinant $1$ are the modular transformations of number theory.

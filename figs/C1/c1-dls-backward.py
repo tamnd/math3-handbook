@@ -47,7 +47,8 @@ for e in range(14):
 
 ALT = ("A plot against the condition number kappa from 1 to 10^13, both axes on scales of powers of ten. The "
        "backward errors (black dots) lie in a flat band near 10^-17, below the unit roundoff. The forward errors "
-       "(accent circles) rise from about 10^-16 to about 10^-4 with slope 1, below the dashed line kappa u.")
+       "(accent circles) rise from about 10^-16 to about 10^-4 with slope 1, except at kappa = 1 below the dashed "
+       "line kappa u.")
 
 
 def y(v):

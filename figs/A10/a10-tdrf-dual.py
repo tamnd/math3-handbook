@@ -19,8 +19,9 @@ assert EV[0] * 5 == -5 * EV[-1]
 
 ALT = ("Three columns for the degrees -1, 0 and 1, with a dashed vertical mirror line at 0. In the upper row the "
        "complex P has the terms Z in the degrees -1 and 0 and the map n. In the lower row the dual complex has the "
-       "terms Z in the degrees 0 and 1 and the map -n. Thin gray lines join each term to its mirror image. The term "
-       "Z in degree 0 above and the term Z in degree 1 below have a frame and the label Z/n.")
+       "terms Z in the degrees 0 and 1 and the map -n. A thin gray line joins the term in degree -1 above to its "
+       "mirror image in degree 1 below. The term Z in degree 0 above and the term Z in degree 1 below have a frame "
+       "and the label Z/n.")
 W, H = 2.7, 1.55
 
 

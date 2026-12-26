@@ -11,7 +11,7 @@ Let $X$ be a completely regular space. A **Stone-Čech compactification** of $X$
 ::: lean def:tych-stone-cech
 :::
 
-::: theorem thm:tych-stone-cech (Existence and uniqueness)
+::: theorem thm:tych-stone-cech (Existence and uniqueness) {lean="none: this library has only the existence, not the uniqueness"}
 Each completely regular space $X$ has a Stone-Čech compactification. If $(\beta X, \iota)$ and $(\beta' X, \iota')$ are two of them, then there is a homeomorphism $h \colon \beta X \to \beta' X$ with $h \circ \iota = \iota'$.
 :::
 
@@ -25,9 +25,6 @@ Let $f \colon X \to K$ be continuous, with $K$ compact Hausdorff. The space $K$ 
 The set $e_K(K)$ is compact by @thm:tcpt-image, so it is closed in the cube by @thm:tcpt-compact-closed. It contains $\varphi(e(X))$, and $\varphi$ is continuous, so it contains $\varphi(\beta X)$. Put $\bar{f} = e_K^{-1} \circ \varphi$ on $\beta X$. It is continuous, since $e_K$ is an embedding, and $\bar{f}(e(x)) = f(x)$. By the remark, $\bar{f}$ is unique.
 
 Uniqueness. Apply the property of $\beta X$ to $\iota'$ and the property of $\beta' X$ to $\iota$. This gives continuous maps $h \colon \beta X \to \beta' X$ and $k \colon \beta' X \to \beta X$ with $h \circ \iota = \iota'$ and $k \circ \iota' = \iota$. Then $k \circ h$ and the identity agree on the dense set $\iota(X)$, so $k \circ h$ is the identity by the remark. In the same way $h \circ k$ is the identity, and $h$ is a homeomorphism.
-:::
-
-::: lean thm:tych-stone-cech
 :::
 
 E. Čech built $\beta X$ in 1937 in this way, as a closure in a cube [@cech1937]. In the same year M. H. Stone found it by a different method, which works with the closed sets and Boolean algebras [@stone1937].

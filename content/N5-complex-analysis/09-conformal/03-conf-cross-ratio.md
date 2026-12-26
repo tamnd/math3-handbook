@@ -47,7 +47,7 @@ $$ (z, z_1, z_2, z_3) = \frac{z - z_1}{z - z_3} : \frac{z_2 - z_1}{z_2 - z_3} . 
 
 Books order the four points in different ways. The value of @def:conf-cross-ratio is the image of $z$ under the map that sends $z_1, z_2, z_3$ to $0, 1, \infty$, and every other order gives one of six related values.
 
-::: theorem thm:conf-cross-ratio (Invariance of the cross-ratio)
+::: theorem thm:conf-cross-ratio (Invariance of the cross-ratio) {lean="none: this library has only part 1 for points and images that are not infinity"}
 Let $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ be distinct, and let $z \in \hat{\mathbb{C}}$.
 
 1. For each Möbius map $T$, $(T z, T z_1, T z_2, T z_3) = (z, z_1, z_2, z_3)$.
@@ -57,9 +57,6 @@ Let $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ be distinct, and let $z \in \hat{\mathb
 ::: proof
 1. Let $S$ send $z_1, z_2, z_3$ to $0, 1, \infty$. Then $S \circ T^{-1}$ sends $T z_1, T z_2, T z_3$ to $0, 1, \infty$, so it is the map that defines the cross-ratio of the points $T z_j$, by the uniqueness in @prop:conf-three-points. Its value at $T z$ is $S(z)$.
 2. Three distinct points lie on exactly one circle in $\hat{\mathbb{C}}$, and $S$ maps this circle $C$ onto a circle through $0$, $1$ and $\infty$ (@thm:conf-circles). That circle is $\mathbb{R} \cup \{\infty\}$. Since $S$ is a bijection, $z \in C$ exactly when $S(z) \in \mathbb{R} \cup \{\infty\}$.
-:::
-
-::: lean thm:conf-cross-ratio
 :::
 
 ## Symmetric points

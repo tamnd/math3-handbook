@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi Fourier"
 source: content/N8-fourier-analysis/08-tempered-distributions/04-tdis-fourier.md
-source_hash: "6fc26b9e"
+source_hash: "100b56af"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \hat T(\varphi) = T(\hat \varphi) \qquad \text{với mọi } \varphi \in \mat
 
 Theo @eq:tdis-hat-bound, $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_M(\varphi)$, nên $\hat T$ ôn hòa. Định nghĩa mới không được làm thay đổi các biến đổi cũ.
 
-::: proposition prop:tdis-agreement (Sự trùng khớp với các phép biến đổi trên $L^1$ và $L^2$)
+::: proposition prop:tdis-agreement (Sự trùng khớp với các phép biến đổi trên $L^1$ và $L^2$) {lean="none: thư viện này có sự phù hợp trên `L²`, nhưng chưa có trên `L¹`"}
 1. Cho $f \in L^1(\mathbb{R}^n)$. Biến đổi của phân bố ôn hòa $f$ là hàm $\hat f(\xi) = \int f(x) e^{-2\pi i x \cdot \xi} \, dx$.
 2. Cho $f \in L^2(\mathbb{R}^n)$. Biến đổi của phân bố ôn hòa $f$ là hàm $\mathcal{F} f$ của @def:plch-transform-l2.
 :::
@@ -28,14 +28,11 @@ Theo @eq:tdis-hat-bound, $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_
 Phần 1 là công thức nhân (@thm:ftr-multiplication): $T_f(\hat \varphi) = \int f \hat \varphi = \int \hat f \varphi$. Với phần 2, lấy $f_k \in \mathcal{S}(\mathbb{R}^n)$ với $f_k \to f$ trong $L^2$ (@prop:ftr-schwartz-dense). Khi đó $\int f_k \hat \varphi = \int \hat f_k \varphi$ theo phần 1. Theo định lý Plancherel, $\hat f_k \to \mathcal{F} f$ trong $L^2$. Theo bất đẳng thức Cauchy-Schwarz, cả hai vế hội tụ, và $\int f \hat \varphi = \int (\mathcal{F} f) \varphi$.
 :::
 
-::: lean prop:tdis-agreement
-:::
-
 Theo phần 1 của @prop:tdis-examples, phân bố xác định hàm hầu khắp nơi. Vậy ba phép biến đổi trùng nhau ở bất cứ đâu mà hai trong số chúng xác định, và ta viết $\hat f$ cho tất cả. Chương 6 để lại trường hợp $f \in L^p(\mathbb{R}^n)$ với $p > 2$ cho chương này. Một $f$ như vậy là một phân bố ôn hòa, nên $\hat f$ tồn tại. Nó không nhất thiết là một hàm, như $f = 1$ trong $L^\infty$ cho thấy.
 
 ## Các quy tắc
 
-::: proposition prop:tdis-rules (Các quy tắc)
+::: proposition prop:tdis-rules (Các quy tắc) {lean="none: thư viện này chỉ có quy tắc cho một đạo hàm, chưa có các quy tắc cho phép tịnh tiến và tích chập"}
 Cho $T \in \mathcal{S}'(\mathbb{R}^n)$, cho $\beta$ là một đa chỉ số, $h, \eta \in \mathbb{R}^n$ và $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Khi đó
 
 1. $\widehat{\partial^\beta T} = (2\pi i \xi)^\beta \, \hat T$, và $\widehat{x^\beta T} = \big( \frac{i}{2\pi} \big)^{|\beta|} \partial^\beta \hat T$;
@@ -51,12 +48,9 @@ Ngoài ra $2\pi i \xi_j \hat \varphi$ là biến đổi của $\partial_j \varph
 Phần 3. Cho $\psi \in \mathcal{S}(\mathbb{R}^n)$. Theo @prop:plch-product, biến đổi của $\hat \varphi \psi$ là $\hat{\hat \varphi} * \hat \psi$, và $\hat{\hat \varphi} = \tilde \varphi$ theo phép nghịch đảo. Vậy phần 2 của @prop:tdis-convolution-smooth cho $\widehat{T * \varphi}(\psi) = T(\tilde \varphi * \hat \psi) = T(\widehat{\hat \varphi \psi}) = \hat T(\hat \varphi \psi) = (\hat \varphi \hat T)(\psi)$.
 :::
 
-::: lean prop:tdis-rules
-:::
-
 ## Các delta, các sóng và các đa thức
 
-::: proposition prop:tdis-delta-transform (Các delta, các sóng và các đa thức)
+::: proposition prop:tdis-delta-transform (Các delta, các sóng và các đa thức) {lean="none: thư viện này chỉ có biến đổi của delta tại `0`, chưa có biến đổi của các sóng và đa thức"}
 Cho $a \in \mathbb{R}^n$ và cho $\beta$ là một đa chỉ số.
 
 1. $\hat \delta_a = e^{-2\pi i a \cdot \xi}$. Nói riêng $\hat \delta = 1$, và $\widehat{\partial^\beta \delta} = (2\pi i \xi)^\beta$.
@@ -66,9 +60,6 @@ Cho $a \in \mathbb{R}^n$ và cho $\beta$ là một đa chỉ số.
 
 ::: proof
 Với phần 1, $\hat \delta_a(\varphi) = \hat \varphi(a) = \int e^{-2\pi i a \cdot x} \varphi(x) \, dx$. Với phần 2, phép nghịch đảo cho $\int e^{2\pi i a \cdot x} \hat \varphi(x) \, dx = \varphi(a)$. Phần còn lại suy ra từ @prop:tdis-rules, áp dụng cho $\delta$ và cho $1$.
-:::
-
-::: lean prop:tdis-delta-transform
 :::
 
 Ta kiểm tra dấu trong phần 3 trên hàm Gauss $\varphi(x) = e^{-\pi x^2}$, với $\hat \varphi = \varphi$ và $\varphi''(0) = -2\pi$. Vế trái cho $\int x^2 e^{-\pi x^2} \, dx = \frac{1}{2\pi} = 0.159155$. Vế phải cho $-\frac{1}{4\pi^2} \varphi''(0) = \frac{1}{2\pi}$.

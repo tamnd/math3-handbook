@@ -71,8 +71,8 @@ A bounded Borel $f$ is a uniform limit of simple $s_n$: cut the range of $f$ int
 :::
 
 ::: solution exr:spbd-support
-Part 1. Let $\lambda$ be outside the support, so $E(I) = 0$ for an interval $I = (\lambda - \varepsilon, \lambda + \varepsilon)$. Let $h(t) = (\lambda - t)^{-1}$ off $I$ and $h = 0$ on $I$, so $|h| \le \frac1\varepsilon$. By @prop:spbd-pvm-integral, $(\int h \, dE)(\lambda - A) = \int h(t) (\lambda - t) \, dE = E(\mathbb{R} \setminus I) = I$, and the same on the other side. So $\lambda \notin \sigma(A)$. Conversely, let $\lambda$ be in the support and $I_n = (\lambda - \frac1n, \lambda + \frac1n)$. Then $E(I_n) \ne 0$; pick a unit vector $x_n$ in its range. Then $\mu^E_{x_n}(\mathbb{R} \setminus I_n) = \lVert E(\mathbb{R} \setminus I_n) E(I_n) x_n \rVert^2 = 0$, and by @eq:spbd-pvm-norm
-$$ \lVert (A - \lambda) x_n \rVert^2 = \int_{I_n} |t - \lambda|^2 \, d\mu^E_{x_n} \le \frac{1}{n^2} . $$
+Part 1. Let $\lambda$ be outside the support, so $E(J) = 0$ for an interval $J = (\lambda - \varepsilon, \lambda + \varepsilon)$. Let $h(t) = (\lambda - t)^{-1}$ off $J$ and $h = 0$ on $J$, so $|h| \le \frac1\varepsilon$. By @prop:spbd-pvm-integral, $(\int h \, dE)(\lambda - A) = \int h(t) (\lambda - t) \, dE = E(\mathbb{R} \setminus J) = I$, and the same on the other side. So $\lambda \notin \sigma(A)$. Conversely, let $\lambda$ be in the support and $J_n = (\lambda - \frac1n, \lambda + \frac1n)$. Then $E(J_n) \ne 0$; pick a unit vector $x_n$ in its range. Then $\mu^E_{x_n}(\mathbb{R} \setminus J_n) = \lVert E(\mathbb{R} \setminus J_n) E(J_n) x_n \rVert^2 = 0$, and by @eq:spbd-pvm-norm
+$$ \lVert (A - \lambda) x_n \rVert^2 = \int_{J_n} |t - \lambda|^2 \, d\mu^E_{x_n} \le \frac{1}{n^2} . $$
 So $\lambda$ is an approximate eigenvalue and lies in $\sigma(A)$.
 
 Part 2. $\lVert (A - \lambda) x \rVert^2 = \int |t - \lambda|^2 \, d\mu^E_x$ is $0$ exactly when $\mu^E_x(\mathbb{R} \setminus \{\lambda\}) = 0$, that is, when $E(\{\lambda\}) x = x$. So $\ker(A - \lambda)$ is the range of $E(\{\lambda\})$.

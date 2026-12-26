@@ -87,15 +87,12 @@ We write $N \sim \operatorname{NegBin}(r, p)$.
 
 Why do these numbers add up to 1? The events $\{N_r = n\}$ for $n \ge r$ are disjoint, and their union is the event that at least $r$ successes happen. The successes $H_1, H_2, \ldots$ are independent with $\sum_n \mathbb{P}(H_n) = \infty$. So by the second lemma of Borel and Cantelli (@thm:borel-cantelli-second) infinitely many successes happen with probability 1, and the union has the probability 1. The name comes from a series: the identity $\sum_{n \ge r} \binom{n-1}{r-1} q^{n-r} = (1 - q)^{-r}$ is the binomial series of @thm:binomial-series with the negative exponent $-r$.
 
-::: proposition prop:dl-negative-binomial-sum (The r-th success is a sum of r waits)
+::: proposition prop:dl-negative-binomial-sum (The r-th success is a sum of r waits) {lean="none: this library takes the law Geom(p) of each wait as a hypothesis, and proves only the sum and its mean"}
 Let $G_1 = N_1$ and $G_j = N_j - N_{j-1}$ for $j \ge 2$ be the waits between successive successes. Each $G_j$ has the law $\operatorname{Geom}(p)$. So $N_r = G_1 + \cdots + G_r$ and $\mathbb{E}[N_r] = r / p$.
 :::
 
 ::: proof
 Let $j \ge 2$, $m \ge 1$ and $k \ge 1$. The event $\{N_{j-1} = m\}$ depends on the trials $1, \ldots, m$. Given it, $G_j = k$ means failures at the trials $m + 1, \ldots, m + k - 1$ and a success at trial $m + k$, an event that depends on other trials. By independence, $\mathbb{P}(N_{j-1} = m, \, G_j = k) = \mathbb{P}(N_{j-1} = m) \, q^{k-1} p$, with $q = 1 - p$. Sum over $m$; the events $\{N_{j-1} = m\}$ have the total probability 1, so $\mathbb{P}(G_j = k) = q^{k-1} p$. The sum $N_r = G_1 + \cdots + G_r$ telescopes, and linearity with @prop:dl-geometric-mean-variance gives $\mathbb{E}[N_r] = r/p$.
-:::
-
-::: lean prop:dl-negative-binomial-sum
 :::
 
 The same argument shows that the waits $G_1, \ldots, G_r$ are independent random variables. Chapter 7 makes this precise, and shows that variances of independent variables add. Then $\operatorname{Var}(N_r) = r (1 - p) / p^2$. @fig:dl-negative-binomial shows the law for three values of $r$. As $r$ grows, the sum of $r$ waits spreads out and takes the shape of a bell, as the binomial law did.

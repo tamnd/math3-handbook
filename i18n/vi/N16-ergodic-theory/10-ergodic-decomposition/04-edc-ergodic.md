@@ -1,7 +1,7 @@
 ---
 title: "Phân tích ergodic"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/04-edc-ergodic.md
-source_hash: "af84c144"
+source_hash: "82a4e843"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Ta chỉ cần một tập có độ đo không cho mọi $f \in D$. Vậy $T_* 
 Nếu hệ là ergodic, thì $\mu_x = \mu$ với hầu mọi $x$.
 
 ::: example ex:edc-third (Phép quay theo $\frac13$)
-Cho $T x = x + \frac13$ trên đường tròn. Một tập $A$ là bất biến nếu cùng với $x$ nó chứa $x + \frac13$ và $x + \frac23$. Vậy $\mathbb{E}[f \mid \mathcal{I}](x)$ là trung bình của $f$ trên ba điểm này, và
+Cho $T x = x + \frac13$ trên đường tròn. Một tập $A$ là bất biến khi và chỉ khi cùng với $x$ nó chứa $x + \frac13$ và $x + \frac23$. Vậy $\mathbb{E}[f \mid \mathcal{I}](x)$ là trung bình của $f$ trên ba điểm này, và
 $$ \mu_x = \tfrac13 \big( \delta_x + \delta_{x + 1/3} + \delta_{x + 2/3} \big) . $$
 Trên ba điểm đó $T$ là một chu trình, và chu trình là ergodic. Có một phần cho mỗi $x \in [0, \frac13)$.
 :::
@@ -46,7 +46,7 @@ và mọi phần tử ở các vị trí khác bằng không. Các phân phối 
 :::
 
 ::: pitfall pit:edc-mean (Trung bình trên nhiều lần chạy)
-Hãy cho một hệ có nhiều phần ergodic xuất phát nhiều lần và lấy trung bình của $f$ trên mọi lần chạy. Kết quả gần với $\int f \, d\mu$. Một lần chạy dài cho $\int f \, d\mu_x$ với phần chứa điểm xuất phát của nó. Hai số này chỉ bằng nhau nếu các tích phân trên hầu mọi phần đều bằng nhau.
+Hãy cho một hệ có nhiều phần ergodic xuất phát nhiều lần và lấy trung bình của $f$ trên mọi lần chạy. Kết quả gần với $\int f \, d\mu$. Một lần chạy dài cho $\int f \, d\mu_x$ với phần chứa điểm xuất phát của nó. Hai số này chỉ bằng nhau với hầu mọi điểm xuất phát nếu các tích phân trên hầu mọi phần đều bằng nhau.
 :::
 
 ::: check chk:edc-ergodic

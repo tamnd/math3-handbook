@@ -1,12 +1,12 @@
 ---
 title: "Giả thuyết Riemann cho ta điều gì"
 source: content/T3-analytic-number-theory/07-explicit-formula/08-anxf-riemann.md
-source_hash: "f83b6cc4"
+source_hash: "45662fa8"
 translator: agent
 reviewed_by: ""
 ---
 
-Nếu mọi không điểm đều có $\beta_\rho = \frac12$, thì mỗi sóng có độ lớn $\frac{\sqrt x}{|\rho|}$. [[riemann-hypothesis|Giả thuyết Riemann]] chưa được chứng minh. Nhưng ta có thể chứng minh nó mạnh đến mức nào: giả thuyết này tương đương với một phát biểu về các số nguyên tố.
+Nếu mọi không điểm đều có $\beta_\rho = \frac12$, thì mỗi sóng có độ lớn $\frac{\sqrt x}{|\rho|}$. Tính đến tháng 12 năm 2026, [[riemann-hypothesis|giả thuyết Riemann]] chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố một chứng minh [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Nhưng ta có thể chứng minh nó mạnh đến mức nào: giả thuyết này tương đương với một phát biểu về các số nguyên tố.
 
 ::: theorem thm:anxf-rh-error (Giả thuyết Riemann và số hạng sai số)
 Các phát biểu sau đây tương đương với nhau.

@@ -1,0 +1,9 @@
+title: "Công thức Itô"
+budget: 32
+concepts: [ito-product-rule, ito-formula, stochastic-exponential, bessel-process, squared-bessel-process]
+figures: [p6-itof-taylor, p6-itof-product, p6-itof-table, p6-itof-heat, p6-itof-hermite, p6-itof-exponential, p6-itof-bessel, p6-itof-annulus, p6-itof-moments]
+sources: [ito1951, kunitawatanabe1967, mckean1969, doleansdade1970, karatzasshreve1991, revuzyor1999, legall2016, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]
+source: content/P6-stochastic-calculus/03-ito-formula/chapter.yaml
+source_hash: "d6ee446b"
+translator: agent
+reviewed_by: ""

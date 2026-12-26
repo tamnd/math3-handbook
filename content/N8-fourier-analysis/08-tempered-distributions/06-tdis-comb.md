@@ -17,7 +17,7 @@ For $L = \mathbb{Z}$ it is the comb of the integers.
 
 The comb is tempered. By @eq:tdis-weight, $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$. The sum of $(1 + |v|^2)^{-n}$ over $L$ is finite, because $L = B\mathbb{Z}^n$ with $B$ invertible, and $|Bk| \ge c|k|$ for some $c > 0$. The partial sums over the $v$ with $|v| \le R$ tend to $\delta_L$ in $\mathcal{S}'(\mathbb{R}^n)$.
 
-::: theorem thm:tdis-comb (The transform of the comb)
+::: theorem thm:tdis-comb (The transform of the comb) {lean="none: this library has only the comb of the integers, not that of a lattice in `ℝⁿ`"}
 Let $L$ be a lattice in $\mathbb{R}^n$ with the dual lattice $L^*$ (@def:psum-lattice-dual). Then
 $$ \hat \delta_L = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*} . $$ {#eq:tdis-comb-transform}
 In particular, the comb of $\mathbb{Z}$ is its own transform, and in $\mathcal{S}'(\mathbb{R})$
@@ -28,9 +28,6 @@ $$ \sum_{k \in \mathbb{Z}} e^{2\pi i k x} = \sum_{k \in \mathbb{Z}} \delta_k . $
 Let $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Apply @thm:psum-lattice at $x = 0$ to $f = \hat \varphi$, which lies in $\mathcal{S}(\mathbb{R}^n)$ and has $\hat f(w) = \varphi(-w)$. This gives
 $$ \hat \delta_L(\varphi) = \sum_{v \in L} \hat \varphi(v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \varphi(-w) = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*}(\varphi) , $$
 since $-L^* = L^*$. The lattice $\mathbb{Z}$ has volume $1$ and is its own dual. By part 1 of @prop:tdis-delta-transform the transform of $\sum_{|k| \le N} \delta_k$ is $\sum_{|k| \le N} e^{2\pi i k \xi}$. By part 2 of @thm:tdis-isomorphism these transforms tend to $\hat \delta_{\mathbb{Z}} = \delta_{\mathbb{Z}}$.
-:::
-
-::: lean thm:tdis-comb
 :::
 
 @fig:tdis-comb shows a case with $\operatorname{vol}(L) = 2$.

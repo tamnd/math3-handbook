@@ -1,7 +1,7 @@
 ---
 title: "Phép trượt"
 source: content/G9-differential-topology/07-handle-decompositions/06-hndl-slides.md
-source_hash: "72c19e90"
+source_hash: "d7a65442"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Vậy $\alpha$ và $g$ cảm sinh cùng các ánh xạ trong đồng điều. Á
 $$ \gamma = \{ (t, 0, 0) : 0 \leq t \leq 1 \} , \qquad S_i = \{ t = 0, w = 0 \} , \qquad B_j = \{ t = 1, v = 0 \} . $$ {#eq:hndl-finger-chart}
 Một ống như thế tồn tại: phân thớ pháp của cung là tầm thường, và tại hai đầu của cung ta có thể định trước khung sao cho $v$ thuộc về $S_i$ và $w$ thuộc về $B_j$. Cho $\chi \colon [0, \infty) \to [0, 1]$ là một hàm trơn với $\chi(0) = 1$, $\chi(a) < 1$ khi $a > 0$, và $\chi(a) = 0$ khi $a \geq 1$. Phép đẳng luân
 $$ (0, v, 0) \mapsto (\tfrac32 r \chi(|v|^2), v, 0) , \qquad 0 \leq r \leq 1 , $$ {#eq:hndl-finger}
-của $S_i$ chỉ gặp $B_j$ khi $v = 0$ và $r = \frac23$. Vận tốc tại đó là $\partial/\partial t$, và các hướng $v$ tiếp xúc với mặt cầu đang di chuyển, nên giao điểm này là hoành. Theo @thm:tubn-isotopy-extension, phép đẳng luân này mở rộng được cho $\varphi_i$. Ở cuối phép đẳng luân, mặt cầu không gặp các mặt cầu đai. Như trong chứng minh của @thm:hndl-rearrangement, ta làm cho ánh xạ dán mỏng đi và đẩy nó ra khỏi mọi quai $h_j$ mà không cắt một mặt cầu đai nào. Ta được $\varphi_i'$.
+của $S_i$ chỉ gặp $B_j$ khi $v = 0$ và $r = \frac23$. Vận tốc tại đó là một bội dương của $\partial/\partial t$, và các hướng $v$ tiếp xúc với mặt cầu đang di chuyển, nên giao điểm này là hoành. Theo @thm:tubn-isotopy-extension, phép đẳng luân này mở rộng được cho $\varphi_i$. Ở cuối phép đẳng luân, mặt cầu không gặp các mặt cầu đai. Như trong chứng minh của @thm:hndl-rearrangement, ta làm cho ánh xạ dán mỏng đi và đẩy nó ra khỏi mọi quai $h_j$ mà không cắt một mặt cầu đai nào. Ta được $\varphi_i'$.
 
 Dấu là $+1$ khi và chỉ khi $(\partial/\partial t, v)$ có định hướng của lõi của $h_j$ tại điểm cuối, trong đó $v$ là một khung dương đối với $S_i$ tại điểm đầu. Cho $2 \leq \lambda \leq n - 2$. Khi đó $v$ và $w$ đều có ít nhất một tọa độ. Nếu ta đổi dấu một hướng của $v$ và một hướng của $w$ tại điểm cuối của $\gamma$ thì khung vẫn nằm trong cùng một thành phần của $\mathrm{GL}_{n-2}(\mathbb{R})$. Vậy vẫn nối được khung này với khung tại điểm đầu, và khi đó phép trượt có dấu ngược lại. Trong $N$, các mặt cầu đai có đối chiều $\lambda \geq 2$, và $S_i$ có đối chiều $n - \lambda \geq 2$. Đa tạp $N$ có số chiều $n - 1 \geq 3$. Giả sử $S_i$ và $B_j$ nằm trong cùng một thành phần của $N$. Khi đó có một đường đi từ $S_i$ đến $B_j$ mà hai đầu là các cung nhúng ngắn không tiếp xúc với $S_i$ và $B_j$. Hãy giữ nguyên đường đi này ở gần hai đầu. Như @prop:trnv-discs và nhận xét sau chứng minh của nó nói, một đồng luân nhỏ biến đường đi này thành một cung nhúng $\gamma$ chỉ gặp $S_i$ và các mặt cầu đai tại hai đầu của cung.
 :::

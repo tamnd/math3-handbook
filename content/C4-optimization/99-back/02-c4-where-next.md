@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the books C5, C7, C12, C17, C21, C22, C24 and C3 below, only C3 and part of C5 are written, and this page says what the others will treat.
+You can now prove that a set or a function is convex, write the conditions that a minimum must satisfy, form the dual of a problem and read its multipliers as prices. You can solve a linear program by the simplex method, choose a method by the constants $L$ and $\mu$ of the problem, and say what a method guarantees when the function is not convex. These skills open several roads. Of the books C5, C7, C12, C17, C21, C22, C24 and C3 below, only C3 and C5 are written, and this page says what the others will treat.
 
 ## C5 Data Analysis
 
@@ -14,7 +14,7 @@ Chapter 5 solved linear programs whose variables may take any real value. Many p
 
 ## C12 Mathematics of Machine Learning
 
-The training of a model is a minimum of a loss over a large set of examples, found by the stochastic gradient methods of Chapter 11. C12 will ask why a model that fits its training examples also predicts new ones, a question that this book does not touch. It will prove the fundamental theorem of PAC learning, treat the support vector machine of Chapter 4 as a method with margins, and return to optimization in a chapter on optimization for learning. C12 will start from C5 Data Analysis and from P8 High-Dimensional Probability, which is not yet written either.
+The training of a model is a minimum of a loss over a large set of examples, found by the stochastic gradient methods of Chapter 11. C12 will ask why a model that fits its training examples also predicts new ones, a question that this book does not touch. It will prove the fundamental theorem of PAC learning, treat the support vector machine of Chapter 4 as a method with margins, and return to optimization in a chapter on optimization for learning. C12 will start from C5 Data Analysis and from P8 High-Dimensional Probability, and both are written.
 
 ## C17 Convex Analysis
 
@@ -22,7 +22,7 @@ Chapters 1, 2, 4 and 10 work in $\mathbb{R}^n$. C17 will take convexity to space
 
 ## Games, finance and control
 
-C21 Game Theory will start from the minimax theorem of von Neumann, which Chapter 5 proves by the duality of linear programs. It will go on to the equilibria of games with many players and of whole economies. C22 Mathematical Finance will price contracts by the absence of arbitrage, a theorem of the alternative like Farkas's lemma in Chapter 1. It will build portfolios by duality, as Chapters 3 and 4 do for the portfolio of Markowitz. C24 Control Theory will optimize over curves instead of points. There the linear quadratic regulator will be a quadratic problem, and the maximum principle of Pontryagin will play for curves the part that the KKT conditions play for points. C21 will need P3 Probability Theory, C22 will need P6 Stochastic Calculus, and C24 will need N10 Dynamical Systems and P4 Stochastic Processes, as well as this book. P4 and P6 are not yet written either.
+C21 Game Theory will start from the minimax theorem of von Neumann, which Chapter 5 proves by the duality of linear programs. It will go on to the equilibria of games with many players and of whole economies. C22 Mathematical Finance will price contracts by the absence of arbitrage, a theorem of the alternative like Farkas's lemma in Chapter 1. It will build portfolios by duality, as Chapters 3 and 4 do for the portfolio of Markowitz. C24 Control Theory will optimize over curves instead of points. There the linear quadratic regulator will be a quadratic problem, and the maximum principle of Pontryagin will play for curves the part that the KKT conditions play for points. C21 will need P3 Probability Theory, C22 will need P6 Stochastic Calculus, and C24 will need N10 Dynamical Systems and P4 Stochastic Processes, as well as this book. P6 is not yet written either.
 
 ## Alongside this book
 

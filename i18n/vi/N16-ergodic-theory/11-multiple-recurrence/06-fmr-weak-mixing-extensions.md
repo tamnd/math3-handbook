@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng trộn yếu"
 source: content/N16-ergodic-theory/11-multiple-recurrence/06-fmr-weak-mixing-extensions.md
-source_hash: "22e9fd21"
+source_hash: "cf40c012"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,5 +65,5 @@ Với $\mathcal{Y}$ tầm thường, phần 1 là @thm:wmx-multiple.
 ::: check chk:fmr-weak-mixing-extensions
 1. Tích lệch $F(x, y) = (x + \alpha, y + x)$ có phải là một mở rộng trộn yếu của tọa độ thứ nhất của nó không?
 2. Với $m = 2$, vì sao phần 1 không được suy ra ngay từ @lem:fmr-fiber-correlations?
-3. Chứng minh cần $\gamma_h$ dọc theo các bội của $i$. Số $i$ từ đâu ra?
+3. Chứng minh cần $b_l$ dọc theo các bội của $i$. Số $i$ từ đâu ra?
 :::

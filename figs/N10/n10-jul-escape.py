@@ -28,8 +28,9 @@ while abs(z) <= 2:
     z, step = z * z + C, step + 1
 assert step == 33
 
-ALT = ("Nested regions inside the disc of radius 2: an oval, then a peanut, then shapes with more and more pinches, "
-       "the darkest one like a chain of round blobs along the real axis with smaller blobs attached.")
+ALT = ("Nested regions inside the disc of radius 2: an oval, then a flatter shape pointed at the top and the bottom, "
+       "then shapes that follow the innermost one more and more closely; the darkest one is a single tilted body "
+       "with a jagged edge, long along the real axis, with deep curled inlets.")
 
 
 @figure("n10-jul-escape", size=(FULL, 2.4), aspect="equal", alt=ALT)

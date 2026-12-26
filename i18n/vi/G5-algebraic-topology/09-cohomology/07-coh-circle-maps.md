@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ vào đường tròn"
 source: content/G5-algebraic-topology/09-cohomology/07-coh-circle-maps.md
-source_hash: "ba7f5a83"
+source_hash: "0e3dd45e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này chứng minh rằng $H^1(X; \mathbb{Z})$ là nhóm các lớp đồng
 
 ## Nhóm đối đồng điều thứ nhất
 
-::: proposition prop:coh-h1-hom (Nhóm đối đồng điều thứ nhất)
+::: proposition prop:coh-h1-hom (Nhóm đối đồng điều thứ nhất) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $X$ là một không gian liên thông đường với một điểm gốc $x_0$, và cho $G$ là một nhóm abel. Khi đó
 $$ H^1(X; G) \cong \operatorname{Hom}(H_1(X), G) \cong \operatorname{Hom}(\pi_1(X, x_0), G) . $$ {#eq:coh-h1}
 Lớp của một đối chu trình $\varphi$ được biến thành đồng cấu gửi lớp của một vòng $\gamma$ tại $x_0$ tới $\varphi(\gamma)$, trong đó $\gamma$ là một đơn hình kỳ dị $1$ chiều.
@@ -30,7 +30,7 @@ Cho $\exp \colon \mathbb{R} \to S^1$ là ánh xạ phủ $t \mapsto e^{2 \pi i t
 $$ \deg (\lambda \mu^{-1}) = \deg \lambda - \deg \mu . $$ {#eq:coh-degree-product}
 Ngoài ra $f^* u$ chỉ phụ thuộc vào lớp đồng luân của $f$, theo phần 1 của @thm:coh-cohomology-axioms.
 
-::: theorem thm:coh-circle-maps (Các ánh xạ vào đường tròn)
+::: theorem thm:coh-circle-maps (Các ánh xạ vào đường tròn) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $X$ là một phức CW liên thông. Ánh xạ
 $$ \Theta \colon [X, S^1] \to H^1(X; \mathbb{Z}) , \qquad \Theta[f] = f^* u , $$ {#eq:coh-circle-maps}
 là một đẳng cấu nhóm.

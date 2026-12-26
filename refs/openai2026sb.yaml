@@ -1,0 +1,11 @@
+key: openai2026sb
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A Codimension-One Bound for the Singular Set of a Stationary Integral Varifold
+series: Preprint of October 5, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026
+open: true
+note: Claims that the singular set of a stationary integral varifold of dimension m has at most the dimension m - 1. Not refereed.

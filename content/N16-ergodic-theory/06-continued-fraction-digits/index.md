@@ -2,7 +2,7 @@
 title: "Continued fractions and the Gauss map"
 ---
 
-The number $\pi$ is $3$ plus a fraction with the numerator $1$. Its denominator is $7$ plus such a fraction, and the next one is $15$ plus such a fraction. This goes on with the whole numbers $1, 292, 1, 1, 1, 2, 1, 3, \dots$ Among the first $1000$ of them the number $1$ has the share $0.413$, and the number $2$ has the share $0.178$. @fig:gkm-opening compares the shares with a law that Gauss found. Where does this law come from, and which numbers follow it?
+The number $\pi$ is $3$ plus a fraction with the numerator $1$. Its denominator is $7$ plus such a fraction, and the next one is $15$ plus such a fraction. This goes on with the whole numbers $1, 292, 1, 1, 1, 2, 1, 3, \dots$ Among the first $1000$ of all these numbers, from the $7$ on, the number $1$ has the share $0.413$, and the number $2$ has the share $0.178$. @fig:gkm-opening compares the shares with a law that Gauss found. Where does this law come from, and which numbers follow it?
 
 ::: figure fig:gkm-opening {fig=n16-gkm-opening width=0.8}
 Bars: the shares of the digits $1$ to $10$ among the first $1000$ digits of the continued fraction of $\pi$ after the $3$. Dots: the law of Gauss.

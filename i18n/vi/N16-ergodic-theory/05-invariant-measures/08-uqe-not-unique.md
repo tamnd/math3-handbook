@@ -1,12 +1,12 @@
 ---
 title: "Cực tiểu mà không ergodic duy nhất"
 source: content/N16-ergodic-theory/05-invariant-measures/08-uqe-not-unique.md
-source_hash: "e516d307"
+source_hash: "9fb2ce44"
 translator: agent
 reviewed_by: ""
 ---
 
-Nếu một ánh xạ ergodic duy nhất có một độ đo bất biến dương trên mỗi tập mở khác rỗng, thì ánh xạ ấy là cực tiểu. Thật vậy, khi đó các trung bình của một hàm liên tục $f \ge 0$ với $f \ne 0$ dần tới $\int f \, d\mu > 0$ tại mỗi điểm, nên mỗi quỹ đạo ghé thăm mỗi tập mở. Ngược lại, có phải một ánh xạ cực tiểu chỉ có một độ đo bất biến? Với các phép quay của các nhóm compact và với các phép thế nguyên thủy thì đúng, nhưng nói chung thì không.
+Nếu một ánh xạ ergodic duy nhất có một độ đo bất biến dương trên mỗi tập mở khác rỗng, thì ánh xạ ấy là cực tiểu. Thật vậy, khi đó các trung bình của một hàm liên tục $f \ge 0$ với $f \ne 0$ dần tới $\int f \, d\mu > 0$ tại mỗi điểm, nên mỗi quỹ đạo ghé thăm mỗi tập mở khác rỗng. Ngược lại, có phải một ánh xạ cực tiểu chỉ có một độ đo bất biến? Với các phép quay của các nhóm compact và với các phép thế nguyên thủy thì đúng, nhưng nói chung thì không.
 
 | | ergodic duy nhất | không ergodic duy nhất |
 | --- | --- | --- |

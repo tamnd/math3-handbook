@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.4pt" height="159.72pt" viewBox="0 0 216.4 159.72">
 <!-- figure a4-pring-content from figs/A4/a4-pring-content.py, function content; fig:pring-content -->
-<metadata id="m3-figure">{"name": "a4-pring-content", "source": "figs/A4/a4-pring-content.py", "function": "content", "labels": ["fig:pring-content"], "sha256": "9e64dd844248ea2c159459fbefd8021974d3b7118d3141fcdb0b71df94e929b1", "alt": "Top: three cells holding 12, 18 and 6, the coefficients of 12x^2 + 18x + 6. Under each cell its prime factors: 2 times 3 times 2, 2 times 3 times 3, and 2 times 3, with the common part 2 times 3 shaded in each. Arrows lead down to the bottom row: a shaded cell 6 for the content, then the cells 2, 3 and 1 of the primitive part 2x^2 + 3x + 1."}</metadata>
+<metadata id="m3-figure">{"name": "a4-pring-content", "source": "figs/A4/a4-pring-content.py", "function": "content", "labels": ["fig:pring-content"], "sha256": "e5362dc762cfbf66f47f8a502f860f1b56e2bf7c4675348e395208115c02933a", "alt": "Top: three cells holding 12, 18 and 6, the coefficients of 12x^2 + 18x + 6. Under each cell its factors: 2 times 3 times 2, 2 times 3 times 3, and 2 times 3 times 1, with the common part 2 times 3 shaded in each. Arrows lead down to the bottom row: a shaded cell 6 for the content, then the cells 2, 3 and 1 of the primitive part 2x^2 + 3x + 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

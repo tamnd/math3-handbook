@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.69pt" height="157.19pt" viewBox="0 0 362.69 157.19">
 <!-- figure c1-nle-aitken from figs/C1/c1-nle-aitken.py, function aitken; fig:nle-aitken -->
-<metadata id="m3-figure">{"name": "c1-nle-aitken", "source": "figs/C1/c1-nle-aitken.py", "function": "aitken", "labels": ["fig:nle-aitken"], "sha256": "401d92aa087ce3435e78c2f03efc13c3c95ba5e3dc786b960ffebb0d28a6852e", "alt": "A plot of the error against the number of evaluations of cos, from 0 to 40, on a scale of powers of ten from 10^-17 to 1. Fixed point iteration (solid) falls along a straight line to about 10^-7 at 40. The Aitken values (dashed) fall faster, to about 10^-13 at 40. Steffensen's method (dotted, with dots) drops to 10^-16 within 8 evaluations."}</metadata>
+<metadata id="m3-figure">{"name": "c1-nle-aitken", "source": "figs/C1/c1-nle-aitken.py", "function": "aitken", "labels": ["fig:nle-aitken"], "sha256": "83557c807f8f87768695e2aa97b4e6512a5a347933fc472850b99566ea415e83", "alt": "A plot of the error against the number of evaluations of cos, from 0 to 40, on a scale of powers of ten from 10^-17 to 1. Fixed point iteration (solid) falls along a straight line to about 10^-7 at 40. The Aitken values (dashed) fall faster, to about 10^-15 at 40. Steffensen's method (dotted, with dots) drops to 10^-16 within 8 evaluations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

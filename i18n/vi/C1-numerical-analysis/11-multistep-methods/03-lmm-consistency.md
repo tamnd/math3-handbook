@@ -1,7 +1,7 @@
 ---
 title: Tính nhất quán
 source: content/C1-numerical-analysis/11-multistep-methods/03-lmm-consistency.md
-source_hash: "f47edb6f"
+source_hash: "7aa1a5ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta gọi phương pháp @eq:lmm-method là một [[consistent-method|phương ph
 $$ \rho(1) = 0 \qquad \text{và} \qquad \rho'(1) = \sigma(1) . $$ {#eq:lmm-consistent}
 Điều kiện thứ nhất nói rằng các nghiệm hằng của $y' = 0$ thỏa mãn phương pháp với $f = 0$: đặt $y_{n + j} = c$ vào @eq:lmm-method, và vế trái là $c \rho(1)$. Điều kiện thứ hai nói rằng nghiệm $y = t$ của $y' = 1$ cũng thỏa mãn nó: với $y_{n + j} = t_n + jh$ và $f_{n + j} = 1$, vế trái là $t_n \rho(1) + h \rho'(1)$ và vế phải là $h \sigma(1)$. Với $k = 1$ và $\rho(\zeta) = \zeta - 1$, điều kiện $\sigma(1) = 1$ nói rằng $\beta_0 + \beta_1 = 1$, và hàm số gia của phương pháp một bước $y_{n + 1} = y_n + h (\beta_0 f_n + \beta_1 f_{n + 1})$ tiến về $(\beta_0 + \beta_1) f$. Vậy hai khái niệm khớp nhau.
 
-::: proposition prop:lmm-consistency (Tính nhất quán)
+::: proposition prop:lmm-consistency (Tính nhất quán) {lean="none: thư viện này chỉ có điều kiện `C_0 = C_1 = 0` cho hai đa thức, chưa có cấp của phương pháp hay cận của sai số địa phương"}
 1. Phương pháp @eq:lmm-method là nhất quán khi và chỉ khi $C_0 = C_1 = 0$, và khi và chỉ khi nó có bậc ít nhất là 1.
 2. Cho phương pháp là nhất quán, và cho nghiệm $y$ của @eq:osm-ivp thuộc $C^{1}[t_0, T]$. Gọi $\omega(\delta)$ là giá trị lớn nhất của $\lvert y'(s) - y'(t) \rvert$ với $s, t \in [t_0, T]$ và $\lvert s - t \rvert \le \delta$. Khi đó
 $$ \lvert \tau_{n + k} \rvert \le c \, h \, \omega(kh) , \qquad c = \sum_{j = 0}^{k} \big( j \lvert \alpha_j \rvert + \lvert \beta_j \rvert \big) , $$ {#eq:lmm-tau-small}
@@ -25,9 +25,6 @@ với mọi $n$ mà $t_{n + k} \le T$, và $\omega(kh) \to 0$ khi $h \to 0$.
 Theo @eq:lmm-constants, $C_0 = \sum_j \alpha_j = \rho(1)$ và $C_1 = \sum_j j \alpha_j - \sum_j \beta_j = \rho'(1) - \sigma(1)$. Vậy phần 1 là @thm:lmm-order-conditions với $p = 1$. Với phần 2, viết $t = t_n$ và
 $$ y(t + jh) = y(t) + jh \, y'(t) + \int_0^{jh} \big( y'(t + s) - y'(t) \big) \, ds , \qquad y'(t + jh) = y'(t) + r_j , $$
 trong đó tích phân có độ lớn không quá $jh \, \omega(kh)$ và $\lvert r_j \rvert \le \omega(kh)$. Đặt các biểu thức này vào @eq:lmm-operator. Các số hạng chứa $y(t)$ và $h y'(t)$ có các thừa số $C_0 = 0$ và $C_1 = 0$, và phần còn lại không quá $\sum_j (j \lvert \alpha_j \rvert h + \lvert \beta_j \rvert h) \, \omega(kh)$. Cuối cùng $y'$ liên tục trên khoảng đóng, nên nó [[uniform-continuity|liên tục đều]], và $\omega(\delta) \to 0$ khi $\delta \to 0$.
-:::
-
-::: lean prop:lmm-consistency
 :::
 
 Phần 2 chỉ đòi hỏi $y \in C^{1}$, và điều này đúng mỗi khi $f$ liên tục. Đó là dạng ta dùng trong chứng minh sự hội tụ: các sai số địa phương là $o(h)$, nên tổng của chúng trên $(T - t_0)/h$ bước tiến về 0.

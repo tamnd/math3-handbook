@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/01-lpsx-programs.md
-source_hash: "9daed70a"
+source_hash: "b690523d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một bài toán quy hoạch tuyến tính tìm giá trị tốt nhất của m�
 Một **bài toán quy hoạch tuyến tính** là một bài toán có dạng
 $$ \begin{gathered} \text{cực tiểu hóa (hoặc cực đại hóa) } \langle c, x \rangle \quad \text{với ràng buộc} \\ \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , \end{gathered} $$
 với $x \in \mathbb{R}^n$ và một vectơ chi phí $c \in \mathbb{R}^n$. Hữu hạn ràng buộc được cho bởi các vectơ $a_i \in \mathbb{R}^n$, các số $b_i$ và ba tập chỉ số hữu hạn rời nhau $I$, $J$, $E$. **Quy hoạch tuyến tính** là ngành nghiên cứu các bài toán như vậy và các phương pháp giải chúng.
+:::
+
+::: lean def:lpsx-linear-program
 :::
 
 Tập chấp nhận được của một bài toán quy hoạch tuyến tính là một tập đa diện theo nghĩa của @def:cvxs-polyhedron, vì mỗi phương trình là một cặp bất phương trình. Nó có thể rỗng hoặc không bị chặn. Giá trị tối ưu $p^*$ được định nghĩa như trong Chương 3. Nó bằng $+\infty$ nếu tập chấp nhận được rỗng, và bằng $-\infty$ với một bài toán cực tiểu hóa nếu chi phí không bị chặn dưới trên tập chấp nhận được. Trong hai trường hợp này bài toán lần lượt được gọi là không chấp nhận được và không bị chặn.
@@ -29,6 +32,9 @@ Cho $x_{ij} \ge 0$ là lượng gửi từ nhà máy $i$ đến thị trường 
 ::: definition def:lpsx-transportation (Bài toán vận tải)
 Cho $s_1, \dots, s_p \ge 0$ là các lượng cung và $d_1, \dots, d_q \ge 0$ là các nhu cầu, với $\sum_i s_i = \sum_j d_j$, và cho $c_{ij}$ là các chi phí đơn vị. **Bài toán vận tải** là
 $$ \begin{gathered} \text{cực tiểu hóa } \sum_{i, j} c_{ij} x_{ij} \quad \text{với ràng buộc} \\ \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . \end{gathered} $$ {#eq:lpsx-transport}
+:::
+
+::: lean def:lpsx-transportation
 :::
 
 Ví dụ có $6$ biến và $5$ phương trình. Các phương trình không độc lập: tổng của hai phương trình cung bằng tổng của ba phương trình cầu. @sec:lpsx-applications giải bài toán này. Phương án tốt nhất tốn $350$, và @fig:lpsx-transport cho thấy phương án đó.
@@ -49,6 +55,9 @@ Các thuật toán của chương này chỉ nhận một dạng.
 **Dạng chuẩn của quy hoạch tuyến tính** là bài toán
 $$ \text{cực tiểu hóa } \langle c, x \rangle \quad \text{với ràng buộc} \quad Ax = b , \quad x \ge 0 , $$ {#eq:lpsx-standard}
 với một ma trận $A$ cỡ $m \times n$, $b \in \mathbb{R}^m$ và $c \in \mathbb{R}^n$. Tập chấp nhận được của nó là $P = \{ x \in \mathbb{R}^n : Ax = b , \ x \ge 0 \}$.
+:::
+
+::: lean def:lpsx-standard-form
 :::
 
 Mọi bài toán quy hoạch tuyến tính đều có thể đưa về dạng này bằng bốn phép biến đổi, các phép này không làm thay đổi nghiệm về bản chất.

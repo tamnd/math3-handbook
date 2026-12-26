@@ -1,0 +1,13 @@
+key: gunther2024
+type: article
+authors: [Emmanuel Gunther, Miguel Pagano, Pedro Sánchez Terraf, Matías Steinberg]
+last_names: [Gunther, Pagano, Sánchez Terraf, Steinberg]
+title: The formal verification of the ctm approach to forcing
+journal: Annals of Pure and Applied Logic
+volume: 175
+number: 5
+year: 2024
+pages: "103413"
+doi: 10.1016/j.apal.2024.103413
+open: true
+note: Countable transitive models and their generic extensions in Isabelle/ZF, with the list of the instances of replacement that the proof uses. A free copy is arXiv 2210.15609.

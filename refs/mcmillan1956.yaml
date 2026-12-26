@@ -1,0 +1,12 @@
+key: mcmillan1956
+type: article
+authors: [Brockway McMillan]
+title: Two inequalities implied by unique decipherability
+journal: IRE Transactions on Information Theory
+volume: 2
+number: 4
+year: 1956
+pages: 115-116
+doi: 10.1109/TIT.1956.1056818
+open: false
+note: Proves the inequality of Kraft for all uniquely decodable codes, not only for prefix codes.

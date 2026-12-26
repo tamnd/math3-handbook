@@ -1,7 +1,7 @@
 ---
 title: "Điểm bất động và đặc trưng Euler"
 source: content/G5-algebraic-topology/12-lefschetz/06-lef-euler.md
-source_hash: "efc7990d"
+source_hash: "c7c31e81"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với một ánh xạ đồng luân với ánh xạ đồng nhất, số Lefsche
 
 Với một co rút $X$ của một phức đơn hình hữu hạn, đặt $\chi(X) = \sum_k (-1)^k b_k(X)$. Theo @eq:cell-euler-betti, đây là đặc trưng Euler của @def:cell-euler khi $X$ là một phức CW hữu hạn.
 
-::: theorem thm:lef-euler (Các ánh xạ đồng luân với ánh xạ đồng nhất)
+::: theorem thm:lef-euler (Các ánh xạ đồng luân với ánh xạ đồng nhất) {lean="none: chứng minh cần định lý điểm bất động Lefschetz, mà Mathlib không có"}
 Cho $X$ là một co rút của một phức đơn hình hữu hạn, và cho $f \colon X \to X$ đồng luân với ánh xạ đồng nhất. Nếu $\chi(X) \neq 0$ thì $f$ có một điểm bất động. Đặc biệt, nếu một đa tạp đóng $M$ có một ánh xạ đồng luân với ánh xạ đồng nhất mà không có điểm bất động thì $\chi(M) = 0$.
 :::
 
@@ -26,7 +26,7 @@ Mặt xuyến có $\chi = 0$ và các phép tịnh tiến của Mục 12.1 di ch
 
 Một dòng trên một không gian $X$ là một ánh xạ $\varphi \colon X \times \mathbb{R} \to X$, viết là $\varphi_t(x)$, với $\varphi_0 = \mathrm{id}$ và $\varphi_{s + t} = \varphi_s \circ \varphi_t$. Một điểm $x$ là điểm dừng nếu $\varphi_t(x) = x$ với mọi $t$. Các nghiệm của một phương trình vi phân ôtônôm trên một đa tạp compact cho một dòng, và các điểm dừng của nó là các không điểm của trường.
 
-::: corollary cor:lef-flow (Dòng và đặc trưng Euler)
+::: corollary cor:lef-flow (Dòng và đặc trưng Euler) {lean="none: chứng minh cần định lý điểm bất động Lefschetz, mà Mathlib không có"}
 Cho $X$ là một co rút của một phức đơn hình hữu hạn với $\chi(X) \neq 0$. Khi đó mỗi dòng trên $X$ có một điểm dừng.
 :::
 
@@ -44,7 +44,7 @@ Vậy một dòng trên mặt xuyến có thể không có điểm dừng, như 
 
 Một nhóm $G$ tác động tự do lên $X$ nếu $g x \neq x$ với mọi $x$ và mọi $g \neq 1$. Khi đó mỗi ánh xạ $x \mapsto g x$ với $g \neq 1$ không có điểm bất động. Nếu $G$ hữu hạn và $X$ Hausdorff thì ánh xạ thương $X \to X / G$ là một ánh xạ phủ (@lem:covr-finite-free).
 
-::: proposition prop:lef-free-action (Tác động tự do)
+::: proposition prop:lef-free-action (Tác động tự do) {lean="none: chứng minh cần định lý điểm bất động Lefschetz, mà Mathlib không có"}
 Cho một nhóm hữu hạn $G$ tác động tự do lên một co rút $X$ của một phức đơn hình hữu hạn.
 
 1. Với mỗi $g \neq 1$, ánh xạ $x \mapsto g x$ có $L(g) = 0$.

@@ -29,13 +29,10 @@ so $\Lambda = L(1 + \tfrac12 hL)$. The same count for the four slopes of the Run
 
 Let $\mathbf{x}$ be the exact solution on $[t_0, T]$. The local error measures how well one step of the method follows the exact solution, when it starts on it.
 
-::: definition def:dep-order (Local error and order)
+::: definition def:dep-order (Local error and order) {lean="none: this library has only the bound of the local error along one solution, not the condition for all fields of class `C^p`"}
 The local error of the method at the time $t$ with the step $h$ is
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 The method has the order $p$ if for each $\mathbf{f}$ of class $C^p$ there are numbers $C$ and $h_0 > 0$ with $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ for all $t \in [t_0, T - h]$ and $h \in (0, h_0]$.
-:::
-
-::: lean def:dep-order
 :::
 
 The exponent is $p + 1$ and not $p$. A method makes $N = (T - t_0)/h$ steps, and $N$ local errors of the size $h^{p+1}$ add up to a size $h^p$. The theorem below makes this count precise.

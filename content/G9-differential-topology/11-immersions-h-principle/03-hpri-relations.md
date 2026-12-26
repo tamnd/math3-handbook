@@ -76,7 +76,7 @@ which is smooth near $C$. For $(x, y, B) \in M \times N \times E$ let $r(x, y, B
 :::
 
 ::: check chk:hpri-relations
-1. Write the relation "$f \colon \mathbb{R}^2 \to \mathbb{R}$ is increasing in the first variable" as a set of jets. Is it open? Does the h-principle hold?
+1. Write the relation $\partial f / \partial x_1 > 0$ for $f \colon \mathbb{R}^2 \to \mathbb{R}$ as a set of jets. Is it open? Does the h-principle hold?
 2. Give a formal solution of the relation of submersions $S^2 \to \mathbb{R}$, or explain why there is none.
 3. Which step of part 1 of @lem:hpri-smoothing fails for the relation $|L(v)| = |v|$?
 :::

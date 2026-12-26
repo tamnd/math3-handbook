@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.28pt" height="205.27pt" viewBox="0 0 238.28 205.27">
 <!-- figure n10-jul-mandelbrot from figs/N10/n10-jul-mandelbrot.py, function mandelbrot; no label -->
-<metadata id="m3-figure">{"name": "n10-jul-mandelbrot", "source": "figs/N10/n10-jul-mandelbrot.py", "function": "mandelbrot", "labels": [], "sha256": "ab1e6c512903a8618a5b7cba6432f66530af9861891e3472f20e945bdcf6451b", "alt": "The Mandelbrot set in grey: a heart-shaped body with its cusp at the right on the real axis, a round bulb on its left, and many smaller bulbs, with a spike to the left ending at -2. The heart outline and the circle of the left bulb are traced in accent; five points are marked."}</metadata>
+<metadata id="m3-figure">{"name": "n10-jul-mandelbrot", "source": "figs/N10/n10-jul-mandelbrot.py", "function": "mandelbrot", "labels": [], "sha256": "a7537f515cd9257622fd32c7b539662b2836ed6e38deb3c8f3b4409ab54225ab", "alt": "The Mandelbrot set in grey: a heart-shaped body with its cusp at the right on the real axis, a round bulb on its left, and many smaller bulbs, with a spike to the left ending at -2. The heart outline and the circle of the left bulb are traced in accent; five points are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,10 +87,11 @@
 <path fill="#1f2328" d="M 12.61 102.26 C 12.61 101.32 11.85 100.57 10.92 100.57 C 9.99 100.57 9.23 101.32 9.23 102.26 C 9.23 103.19 9.99 103.95 10.92 103.95 C 11.85 103.95 12.61 103.19 12.61 102.26 Z M 12.61 102.26 "/>
 <path fill="#1f2328" d="M 32.97 102.26 C 32.97 101.32 32.22 100.57 31.29 100.57 C 30.35 100.57 29.6 101.32 29.6 102.26 C 29.6 103.19 30.35 103.95 31.29 103.95 C 32.22 103.95 32.97 103.19 32.97 102.26 Z M 32.97 102.26 "/>
 <path fill="#1f2328" d="M 168.64 40.37 C 168.64 39.44 167.88 38.68 166.95 38.68 C 166.02 38.68 165.27 39.44 165.27 40.37 C 165.27 41.3 166.02 42.06 166.95 42.06 C 167.88 42.06 168.64 41.3 168.64 40.37 Z M 168.64 40.37 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 218.04 96.58 L 204.04 96.58 C 203.5 96.58 203.05 97.02 203.05 97.57 L 203.05 106.94 C 203.05 107.49 203.5 107.94 204.04 107.94 L 218.04 107.94 C 218.59 107.94 219.03 107.49 219.03 106.94 L 219.03 97.57 C 219.03 97.02 218.59 96.58 218.04 96.58 Z M 218.04 96.58 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="202.874" y="104.58"/>
-<use xlink:href="#glyph-0-1" x="207.029" y="104.58"/>
-<use xlink:href="#glyph-0-2" x="211.72" y="104.58"/>
+<use xlink:href="#glyph-0-0" x="204.541" y="104.58"/>
+<use xlink:href="#glyph-0-1" x="208.695" y="104.58"/>
+<use xlink:href="#glyph-0-2" x="213.386" y="104.58"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="118.813" y="112.774"/>

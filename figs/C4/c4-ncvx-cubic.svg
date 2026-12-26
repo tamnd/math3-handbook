@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.04pt" viewBox="0 0 378.1 137.04">
 <!-- figure c4-ncvx-cubic from figs/C4/c4-ncvx-cubic.py, function cubic; fig:ncvx-cubic -->
-<metadata id="m3-figure">{"name": "c4-ncvx-cubic", "source": "figs/C4/c4-ncvx-cubic.py", "function": "cubic", "labels": ["fig:ncvx-cubic"], "sha256": "7b51247d599ae1ffde582eede5a046fa0c536e87ecc4c7d3116dd73be7e81f72", "alt": "Two graphs. Left: y = x^3 for x from -1.2 to 1.2, flat at the origin, where a hollow dot marks a critical point that is not a minimum. Right: y = x^4 - x^2, a W shape with a local maximum at the origin (hollow dot) and two minima at x = -1/sqrt 2 and 1/sqrt 2 with the value -1/4 (filled dots)."}</metadata>
+<metadata id="m3-figure">{"name": "c4-ncvx-cubic", "source": "figs/C4/c4-ncvx-cubic.py", "function": "cubic", "labels": ["fig:ncvx-cubic"], "sha256": "b77d79d86cfacff1bdeaec00151276aef802cc4527ed709e9dd058bfabdcc2f8", "alt": "Two graphs. Left: y = x^3 for x from about -1 to 1, flat at the origin, where a hollow dot marks a critical point that is not a minimum. Right: y = x^4 - x^2, a W shape with a local maximum at the origin (hollow dot) and two minima at x = -1/sqrt 2 and 1/sqrt 2 with the value -1/4 (filled dots)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

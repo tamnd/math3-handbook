@@ -6,7 +6,7 @@ Now the ergodic theorem gives one law after the other. We write $c_k = \mu(I(k))
 $$ c_k = \log_2 \frac{1 + \frac1k}{1 + \frac{1}{k+1}} = \log_2 \Big( 1 + \frac{1}{k(k + 2)} \Big) . $$ {#eq:gkm-law}
 
 ::: corollary cor:gkm-frequencies (Frequencies of digits and words)
-For almost every $x$ and for each word $w$ of length $r$ at the same time, the share of the places $j \le n$ with $(a_j, \dots, a_{j+r-1}) = w$ tends to $\mu(I(w))$ as $n \to \infty$. In particular the digit $k$ has the frequency $c_k$.
+For almost every $x$, and for all words $w$ of all lengths $r \ge 1$ at the same time, the share of the places $j \le n$ with $(a_j, \dots, a_{j+r-1}) = w$ tends to $\mu(I(w))$ as $n \to \infty$. In particular the digit $k$ has the frequency $c_k$.
 :::
 
 ::: proof
@@ -56,7 +56,7 @@ For $\lvert u - 1 \rvert \le \frac12$ we have $\lvert \log u \rvert \le 2 \lvert
 
 ::: theorem thm:gkm-levy (Lévy's constant)
 For almost every $x$
-$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.18656\dots \qquad \text{and} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
+$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.186569\dots \qquad \text{and} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
 The first limit is **Lévy's constant**.
 :::
 
@@ -78,7 +78,7 @@ Suppose that you know $n$ decimals of $x$. They put $x$ into an interval $J_n(x)
 
 ::: theorem thm:gkm-lochs (Lochs's theorem)
 For almost every $x$
-$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.9702\dots $$ {#eq:gkm-lochs}
+$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.970270\dots $$ {#eq:gkm-lochs}
 :::
 
 ::: proof

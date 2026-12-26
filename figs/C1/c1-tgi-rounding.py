@@ -28,9 +28,9 @@ for p in range(2, 17):
 assert all(FFT_E[p] < 0.5 * p for p in FFT_E)
 assert DIR_E[12] / DIR_E[8] > 2.5 and FFT_E[12] / FFT_E[8] < 1.5
 
-ALT = ("A plot of the measured error, in units of u, against N from 4 to 65536, both on scales of powers of ten. "
-       "The accent dots of the FFT rise slowly from about 1 to about 4, like log N. The black dots of the direct sum "
-       "rise from about 1 to 14 at N = 4096, along a line of slope near one half.")
+ALT = ("A plot of the measured error, in units of u, against N from 4 to 65536, both on scales of powers of ten. The "
+       "accent dots of the FFT rise slowly from about 0.3 at N = 4 to about 4, like log N. The black dots of the "
+       "direct sum rise from about 0.6 to 14 at N = 4096, along a line of slope near one half.")
 
 
 @figure("c1-tgi-rounding", size=(FULL, 2.2), aspect="auto", alt=ALT)

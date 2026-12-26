@@ -12,6 +12,9 @@ $$ H = \frac{p^2}2 + K\cos q\sum_{m \in \mathbb{Z}}\delta(t - m) . $$ {#eq:kam-r
 Between the kicks $p$ is constant and $q$ grows at the rate $p$. At each kick $p$ jumps by $K\sin q$.
 :::
 
+::: lean def:kam-kicked-rotor
+:::
+
 Let $(q, p)$ be the state immediately before a kick. Then the state immediately before the next kick is
 $$ p' = p + K\sin q , \qquad q' = q + p' , $$ {#eq:kam-rotor}
 with $q$ modulo $2\pi$. In this section a prime on $q$ or $p$ marks the image and not a derivative. For $K = 0$ each circle $p = \text{const}$ is invariant, and the points on it turn by the angle $p$. So $p$ is the action and also the frequency, and the perturbation has the size $K$.
@@ -49,6 +52,9 @@ return q, p, j, top
 1. The map @eq:kam-rotor has the determinant $1$ at each point.
 2. Let $n = 1$, and let $H(q, p, t)$ have the period $T$ in $t$. The map that sends the state at the time $0$ to the state at the time $T$ preserves $dq \wedge dp$.
 3. Let $H(q, p)$ have two degrees of freedom. On the surface $q^2 = c$, $H = E$, at points with $\partial H/\partial p_2 > 0$, use the coordinates $(q^1, p_1)$. The return map of the flow to this surface preserves $dq^1 \wedge dp_1$, where it is defined.
+:::
+
+::: lean prop:kam-section-area
 :::
 
 You prove this in @exr:kam-section-area. Claim 3 is the reason why Poincaré's surface of section, @def:pbt-poincare-map, is so useful in mechanics. An energy surface of dimension three becomes a map of a plane region, and an invariant torus becomes an invariant curve.

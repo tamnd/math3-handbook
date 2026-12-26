@@ -2,7 +2,7 @@
 title: What the Riemann hypothesis gives
 ---
 
-If all zeros have $\beta_\rho = \frac12$, then every wave has the size $\frac{\sqrt x}{|\rho|}$. The [[riemann-hypothesis|Riemann hypothesis]] is not proved. But we can prove what it is worth: it is the same as a statement about primes.
+If all zeros have $\beta_\rho = \frac12$, then every wave has the size $\frac{\sqrt x}{|\rho|}$. The [[riemann-hypothesis|Riemann hypothesis]] has no refereed proof as of December 2026. A preprint of OpenAI, dated December 11, 2026, claims a proof [@openai2026da]. It is not refereed at the time of writing, and this chapter does not use it. But we can prove what it is worth: it is equivalent to a statement about primes.
 
 ::: theorem thm:anxf-rh-error (The Riemann hypothesis and the error term)
 The following statements are equivalent.
@@ -52,7 +52,7 @@ For $10 \le x \le 10^6$ the quotient in @fig:anxf-oscillation stays between $-0.
 The quotient $\frac{\psi(x) - x}{\sqrt x}$ for $10 \le x \le 10^6$ on a logarithmic axis. The dashed lines are at $\pm \frac{1}{|\rho_1|} = \pm 0.0707$. By the theorem the curve comes back to every neighborhood of these lines, or goes past them, on both sides for ever.
 :::
 
-For the number of primes there is a second effect. The sum $\psi(x)$ also counts the squares of primes, and $\pi(x)$ does not. This lowers $\pi(x)$ by about $\frac{\sqrt x}{\log x}$ against $\operatorname{li}(x)$. The waves, divided by $\log x$, have the same order, but for small $x$ they are smaller. So $\pi(x) < \operatorname{li}(x)$ in all tables from $x = 8$ on. Littlewood's theorem says that $\pi(x) - \operatorname{li}(x)$ is also larger than $c \frac{\sqrt x}{\log x} \log\log\log x$ for arbitrarily large $x$, and smaller than the negative of this for others. So the sign changes infinitely often.
+For the number of primes there is a second effect. The sum $\psi(x)$ also counts the squares of primes, and $\pi(x)$ does not. This lowers $\pi(x)$ by about $\frac{\sqrt x}{\log x}$ against $\operatorname{li}(x)$. The waves, divided by $\log x$, have the same order, but for small $x$ they are smaller. So $\pi(x) < \operatorname{li}(x)$ in all tables from $x = 8$ on. Littlewood's theorem says that $\pi(x) - \operatorname{li}(x)$ is also larger than $c \frac{\sqrt x}{\log x} \log\log\log x$ for arbitrarily large $x$, and smaller than the negative of this for other arbitrarily large $x$. So the sign changes infinitely often.
 
 ## Progressions
 

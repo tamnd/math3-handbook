@@ -10,6 +10,9 @@ $$ \lvert \phi'''(s) \rvert \le 2 \, \phi''(s)^{3/2} $$ {#eq:ipm-self-concordant
 for all $s$ with $x + sv \in D$.
 :::
 
+::: lean def:ipm-self-concordant
+:::
+
 Linear and convex quadratic functions are self-concordant, since $\phi''' = 0$. For $\phi(s) = -\log s$ we get $\phi'' = 1/s^2$ and $\phi''' = -2/s^3$, so @eq:ipm-self-concordant holds with equality. The constant $2$ is a choice of scale, made so that $-\log$ satisfies it exactly. The function $e^s$ is not self-concordant, since $\phi'''/\phi''^{3/2} = e^{-s/2}$ is not bounded (@exr:ipm-log-self-concordant).
 
 ::: proposition prop:ipm-self-concordant-calculus (Rules for self-concordance) {lean="none: the three rules need third derivatives of sums and compositions, which are long to handle in Lean"}

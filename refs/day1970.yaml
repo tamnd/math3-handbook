@@ -1,0 +1,11 @@
+key: day1970
+type: article
+authors: [Brian Day]
+title: On closed categories of functors
+venue: Reports of the Midwest Category Seminar IV, Lecture Notes in Mathematics
+volume: 137
+year: 1970
+pages: 1-38
+doi: 10.1007/bfb0060438
+open: false
+note: Defines the convolution of functors on a small monoidal category by a coend, for categories enriched in a symmetric monoidal closed category, and shows that the functors form a closed category.

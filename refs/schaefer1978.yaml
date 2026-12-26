@@ -1,0 +1,12 @@
+key: schaefer1978
+type: article
+authors: [Thomas J. Schaefer]
+title: "On the complexity of some two-person perfect-information games"
+venue: "Journal of Computer and System Sciences"
+volume: "16"
+number: "2"
+pages: 185-225
+year: 1978
+doi: 10.1016/0022-0000(78)90045-4
+open: false
+note: Proves that it is complete for polynomial space to find the winner in several games on formulas and graphs, among them generalized geography.

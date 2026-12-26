@@ -1,0 +1,19 @@
+# The labels of figs/P7/p7-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Sufficiency': '1 Tính đủ'
+'2 Decisions': '2 Quyết định'
+'3 Unbiased': '3 Không chệch'
+'4 Tests': '4 Kiểm định'
+'5 M-estimators': '5 Ước lượng M'
+'6 Delta method': '6 Phép delta'
+'7 Processes': '7 Quá trình'
+'8 Lower bounds': '8 Cận dưới'
+'9 Many tests': '9 Kiểm định bội'
+'10 Contiguity': '10 Liền kề'
+'11 Posteriors': '11 Hậu nghiệm'
+'12 Convolution': '12 Tích chập'
+alt:
+  p7-front-chapter-graph: "Mười hai ô nhỏ, mỗi ô cho một chương của cuốn sách, có số và tên ngắn của chương, trong bốn khung có nhãn cho bốn phần. Các ô của Chương 10 và 12, nơi có những bước chính dẫn tới cột mốc, được tô nền. Phần I, ở bên trái, là một hình vuông với Chương 2 và 3 ở trên, Chương 1 và 4 ở dưới. Phần II, ở giữa phía trên, có Chương 5 và 6 cạnh nhau và Chương 7 nằm trên Chương 5. Phần III, ở dưới cùng, có Chương 8 và 9 cạnh nhau, dưới Chương 4 và 5. Phần IV, ở bên phải, là một cột với Chương 12, 11 và 10 từ trên xuống dưới. Các mũi tên đi lên từ 1 đến 2, từ 5 đến 7, từ 10 đến 11 và từ 11 đến 12. Các mũi tên đi sang phải từ 1 đến 4, từ 2 đến 3, từ 3 đến 5, từ 5 đến 6 và từ 4 đến 10. Một mũi tên đi xuống từ 4 đến 8. Một mũi tên từ 4 đi sang phải rồi đi xuống tới 9, và một mũi tên từ 6 đi xuống rồi đi sang phải tới 10. Một mũi tên từ 2 đi vòng qua bên trái Phần I xuống tới 8."

@@ -1,12 +1,12 @@
 ---
 title: 'Các số Liouville và tính siêu việt của $e$ và $\pi$'
 source: content/T8-diophantine-approximation/03-liouville-e-pi/index.md
-source_hash: "13bab5ee"
+source_hash: "a36dcc93"
 translator: agent
 reviewed_by: ""
 ---
 
-Làm thế nào để chứng minh rằng một số không phải là nghiệm của đa thức nào với hệ số nguyên? Trong @fig:dliu-constant, các chữ số thập phân của một số cho thấy điều đó: các phân số xấp xỉ nó quá tốt. Với $e$ và $\pi$, không phân số nào đủ tốt. Khi đó chứng minh cần một mẫu số cho nhiều số.
+Làm thế nào để chứng minh rằng một số không phải là nghiệm của đa thức khác không nào với hệ số nguyên? Trong @fig:dliu-constant, các chữ số thập phân của một số cho thấy điều đó: các phân số xấp xỉ nó quá tốt. Với $e$ và $\pi$, không phân số nào đủ tốt. Khi đó chứng minh cần một mẫu số cho nhiều số.
 
 ::: figure fig:dliu-constant {fig=t8-dliu-constant width=0.95}
 Trong hình là $30$ chữ số thập phân đầu tiên của hằng số Liouville, và các phân số có mẫu số $10$, $10^2$, $10^6$ và $10^{24}$. Mỗi dãy chữ số không liên tiếp cho một phân số tốt hơn nhiều so với những gì mẫu số của nó gợi ra.

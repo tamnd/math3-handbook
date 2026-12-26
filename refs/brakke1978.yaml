@@ -1,0 +1,10 @@
+key: brakke1978
+type: book
+authors: [Kenneth A. Brakke]
+title: The Motion of a Surface by Its Mean Curvature
+publisher: Princeton University Press
+series: "Mathematical Notes, 20"
+year: 1978
+doi: 10.1515/9781400867431
+open: false
+note: Defines the flow of a varifold by its mean curvature and proves that its limits are regular at almost every point under a density condition.

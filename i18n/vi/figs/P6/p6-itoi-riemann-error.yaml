@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-itoi-riemann-error.py in Vietnamese.
+alt:
+  p6-itoi-riemann-error: "Một đồ thị trên các trục lôgarit. Mười chấm ứng với 2 đến 1024 bước nằm dọc theo một đường thẳng, nên sai số giảm một nửa mỗi khi số bước tăng gấp đôi, từ khoảng 0.25 xuống khoảng 0.0005; đường thẳng là giá trị chính xác 1 trên 2n."

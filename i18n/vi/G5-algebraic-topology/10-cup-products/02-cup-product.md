@@ -1,7 +1,7 @@
 ---
 title: "Tích cup"
 source: content/G5-algebraic-topology/10-cup-products/02-cup-product.md
-source_hash: "2ac4c5b4"
+source_hash: "325eaecb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $\sigma \colon \Delta^n \to X$ là một đơn hình kỳ dị, và viết $
 $$ \sigma | [v_{i_0}, \ldots, v_{i_k}] = \sigma \circ [e_{i_0}, \ldots, e_{i_k}] , $$
 một đơn hình kỳ dị $k$ chiều, với ánh xạ afin $[e_{i_0}, \ldots, e_{i_k}] \colon \Delta^k \to \Delta^n$ của Mục 6.3. Với $n = p + q$, mặt trước $p$ chiều của $\sigma$ là $\sigma | [v_0, \ldots, v_p]$ và mặt sau $q$ chiều là $\sigma | [v_p, \ldots, v_{p+q}]$. Hai mặt này có chung đỉnh $v_p$ (@fig:cup-front-back).
 
-::: definition def:cup-cup (Tích cup)
+::: definition def:cup-cup (Tích cup) {lean="none: định nghĩa dùng đối xích kỳ dị, mà Mathlib không có"}
 Cho $\varphi \in C^p(X; R)$ và $\psi \in C^q(X; R)$. Ta gọi đối xích $\varphi \smile \psi \in C^{p+q}(X; R)$ là **tích cup** nếu
 $$ (\varphi \smile \psi)(\sigma) = \varphi(\sigma | [v_0, \ldots, v_p]) \, \psi(\sigma | [v_p, \ldots, v_{p+q}]) $$ {#eq:cup-cup}
 với mỗi đơn hình kỳ dị $(p+q)$ chiều $\sigma$, trong đó tích được lấy trong $R$. Với một phức Delta $X$, cùng công thức đó định nghĩa tích cup của các đối xích đơn hình. Khi đó mặt trước của $x \in X_{p+q}$ là $d_{p+1} \cdots d_{p+q} x$, và mặt sau là $d_0^{\, p} x$, tức là mặt $d_0$ áp dụng $p$ lần.
@@ -32,7 +32,7 @@ Nó không giao hoán trên các đối xích: với các đối xích bậc $1$
 
 Đối biên của @eq:coh-coboundary là $\delta \varphi = \varphi \circ \partial$, nên $(\delta \varphi)(\sigma) = \sum_i (-1)^i \varphi(\sigma | [v_0, \ldots, \hat{v}_i, \ldots, v_{n}])$, trong đó dấu mũ nghĩa là $v_i$ bị bỏ đi.
 
-::: proposition prop:cup-leibniz (Công thức Leibniz)
+::: proposition prop:cup-leibniz (Công thức Leibniz) {lean="none: phát biểu dùng đối xích kỳ dị, mà Mathlib không có"}
 Với $\varphi \in C^p(X; R)$ và $\psi \in C^q(X; R)$,
 $$ \delta (\varphi \smile \psi) = \delta \varphi \smile \psi + (-1)^p \, \varphi \smile \delta \psi . $$ {#eq:cup-leibniz}
 Điều tương tự đúng cho các đối xích đơn hình trên một phức Delta.
@@ -53,7 +53,7 @@ là một tích được định nghĩa tốt $H^p(X; R) \times H^q(X; R) \to H^
 
 Một vành phân bậc là một vành $A = \bigoplus_{n \ge 0} A^n$, một tổng trực tiếp các nhóm abel, với $A^p A^q \subseteq A^{p+q}$. Các phần tử của $A^n$ là thuần nhất bậc $n$, và ta viết $|a| = n$.
 
-::: definition def:cup-ring (Vành đối đồng điều)
+::: definition def:cup-ring (Vành đối đồng điều) {lean="none: định nghĩa dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Với một không gian $X$ và hệ số trong $R$, ta gọi vành phân bậc
 $$ H^*(X; R) = \bigoplus_{n \ge 0} H^n(X; R) , $$
 với phép nhân mở rộng tích cup của các lớp theo tính song tuyến tính, là **vành đối đồng điều**. Một vành phân bậc $A$ có phần tử đơn vị được gọi là một **vành giao hoán phân bậc** nếu $a b = (-1)^{p q} \, b a$ với mọi $a \in A^p$ và $b \in A^q$.
@@ -61,7 +61,7 @@ với phép nhân mở rộng tích cup của các lớp theo tính song tuyến
 
 Với một cặp $(X, A)$, vành tương đối $H^*(X, A; R)$ được lập theo cùng cách. Một đồng cấu vành phân bậc bảo toàn bậc, tổng, tích và phần tử đơn vị. Trên $\mathbb{Z}$ ta viết $H^*(X) = H^*(X; \mathbb{Z})$. Đại số ngoài $\Lambda V$ của một không gian vectơ (@def:wedge-exterior-algebra) là giao hoán phân bậc, theo phần 2 của @prop:wedge-product-rules. Một vành đa thức $R[x]$ với $x$ có bậc chẵn là giao hoán phân bậc, và $\mathbb{Z}/2[x]$ với $x$ có bậc bất kỳ cũng vậy.
 
-::: theorem thm:cup-properties (Các tính chất của tích cup)
+::: theorem thm:cup-properties (Các tính chất của tích cup) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $R$ là một vành giao hoán có $1$.
 
 1. *Vành.* $H^*(X; R)$ là một vành kết hợp, với lớp của đối xích $1$ là phần tử đơn vị, và tích song tuyến tính trên $R$.
@@ -85,7 +85,7 @@ Tích của các lớp giao hoán sai khác một dấu. Chứng minh đọc m�
 $$ \varepsilon_n = (-1)^{n(n+1)/2} , \qquad \kappa(\sigma) = \varepsilon_n \, \bar{\sigma} . $$ {#eq:cup-reverse}
 Dấu $\varepsilon_n$ là dấu của hoán vị đảo ngược $n + 1$ chữ cái, vốn là tích của $n(n+1)/2$ phép chuyển vị hai phần tử kề nhau.
 
-::: theorem thm:cup-commutative (Tính giao hoán phân bậc)
+::: theorem thm:cup-commutative (Tính giao hoán phân bậc) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Với $a \in H^p(X; R)$ và $b \in H^q(X; R)$,
 $$ a \smile b = (-1)^{p q} \, b \smile a . $$
 Vậy $H^*(X; R)$ là một vành giao hoán phân bậc. Điều tương tự đúng cho $H^*(X, A; R)$.

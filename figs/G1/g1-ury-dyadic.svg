@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="105.4pt" viewBox="0 0 378.1 105.4">
 <!-- figure g1-ury-dyadic from figs/G1/g1-ury-dyadic.py, function dyadic; fig:ury-dyadic -->
-<metadata id="m3-figure">{"name": "g1-ury-dyadic", "source": "figs/G1/g1-ury-dyadic.py", "function": "dyadic", "labels": ["fig:ury-dyadic"], "sha256": "30f8aab4c77f6910c7290c3883d56ecb61ff5f9849d4943f50d4c91841ac3b67", "alt": "Two panels, each with a disc A on the left and a disc B on the right. Left: a closed curve just round A, a vertical line in the middle, and the edge of B, the edges of three sets. Right: nine nested curves, four round A, the vertical line, and four round B; the curves of the last step are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "g1-ury-dyadic", "source": "figs/G1/g1-ury-dyadic.py", "function": "dyadic", "labels": ["fig:ury-dyadic"], "sha256": "eeb7c70cf11bb4c2fc41622b18cf9a20ac5296598b4f40db3e5ea18f8e78dc2a", "alt": "Two panels, each with a disc A on the left and a disc B on the right. Left: a closed curve just round A, a vertical line in the middle, and the edge of B, the edges of three sets. Right: nine nested curves, four round A, the vertical line, three round B, and the edge of B itself; the curves of the last step are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
