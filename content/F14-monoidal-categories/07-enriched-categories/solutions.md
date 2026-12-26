@@ -126,7 +126,7 @@ By @thm:enrc-cauchy we have $f = g = d(-, p)$ and $f' = g' = d(-, p')$. The tria
 ::: solution exr:enrc-hausdorff
 1. For all $a \in A$ we have $f_A(x) \le d(x, a) \le d(x, y) + d(y, a)$. The infimum over $a$ gives $f_A(x) \le d(x, y) + f_A(y)$.
 2. Let $s = \sup_{a \in A} f_B(a)$. For $a \in A$ we have $f_A(a) = 0$, so the term at $x = a$ is $f_B(a)$, and the distance is at least $s$. By part 1 for $B$, $f_B(x) \le d(x, a) + f_B(a) \le d(x, a) + s$ for all $a \in A$. The infimum over $a$ gives $f_B(x) \le f_A(x) + s$, so $(f_B(x) - f_A(x))^+ \le s$, also for $f_A(x) = \infty$.
-3. From $A$ to $B$ the distance is $f_B(0) = 0$, because $0 \in B$. From $B$ to $A$ it is $\sup_{b \in [0, 1]} |b| = 1$. The larger one of the two directions is symmetric. For compact subsets of a metric space it is the [[hausdorff-distance|Hausdorff distance]]. For other subsets it can be $\infty$, or $0$ although the subsets are different.
+3. From $A$ to $B$ the distance is $f_B(0) = 0$, because $0 \in B$. From $B$ to $A$ it is $\sup_{b \in [0, 1]} |b| = 1$. The larger one of the two directions is symmetric. For nonempty compact subsets of a metric space it is the [[hausdorff-distance|Hausdorff distance]]. For other subsets it can be $\infty$, or $0$ although the subsets are different.
 :::
 
 ::: hint exr:enrc-ultrametric
