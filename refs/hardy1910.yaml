@@ -1,0 +1,12 @@
+key: hardy1910
+type: article
+authors: [G. H. Hardy]
+title: Theorems Relating to the Summability and Convergence of Slowly Oscillating Series
+journal: Proceedings of the London Mathematical Society
+volume: s2-8
+number: 1
+year: 1910
+pages: 301-320
+doi: 10.1112/plms/s2-8.1.301
+open: false
+note: Proves that a series that is summable by means of the order one and has n·a_n bounded converges.

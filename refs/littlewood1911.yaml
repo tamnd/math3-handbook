@@ -1,0 +1,12 @@
+key: littlewood1911
+type: article
+authors: [J. E. Littlewood]
+title: The Converse of Abel's Theorem on Power Series
+journal: Proceedings of the London Mathematical Society
+volume: s2-9
+number: 1
+year: 1911
+pages: 434-448
+doi: 10.1112/plms/s2-9.1.434
+open: false
+note: Proves the converse of Abel's theorem when n·a_n is bounded, and shows that this condition cannot be made weaker in size.

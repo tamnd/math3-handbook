@@ -1,0 +1,12 @@
+key: pitt1938
+type: article
+authors: [H. R. Pitt]
+title: General Tauberian Theorems
+journal: Proceedings of the London Mathematical Society
+volume: s2-44
+number: 1
+year: 1938
+pages: 243-288
+doi: 10.1112/plms/s2-44.4.243
+open: false
+note: Goes from the limit of a mean with a kernel to the limit of the function, when the function is slowly decreasing.
