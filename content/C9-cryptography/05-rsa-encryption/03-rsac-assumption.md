@@ -58,7 +58,7 @@ Suppose that $d$ leaks, or that a user gets a new pair $(e, d)$ for the old modu
 The units modulo $N = 1019 \cdot 1013$ as points of the product of two cycles, with $x \bmod p$ across and $x \bmod q$ up. The opposite edges are glued, so the four corners are close together. The four square roots of 1 are $1 = (1, 1)$, $687826 = (1, -1)$, $344421 = (-1, 1)$ and $1032246 = (-1, -1)$. The arrow shows the last step of @ex:rsac-factor-from-d: $695976 = (-1, 45)$ squares to $687826$.
 :::
 
-The idea of @alg:rsac-factor-from-d is the test of Miller and Rabin (@alg:prt-miller-rabin), run with $ed - 1$ in place of $N - 1$. The number $ed - 1$ is a multiple of $\lambda_C(N)$, so each unit $a$ has $a^{ed - 1} \equiv 1$. Take the odd part $t$ of $ed - 1$, and square $a^t$ until 1 appears. The term just before the first 1 is a square root of 1.
+The idea of @alg:rsac-factor-from-d is the test of Miller and Rabin (@alg:prt-miller-rabin), run with $ed - 1$ in place of $N - 1$. The number $ed - 1$ is a multiple of $\lambda_C(N)$, so each unit $a$ has $a^{ed - 1} \equiv 1$. Take the odd part $t$ of $ed - 1$, and square $a^t$ until 1 appears. The term before the first 1 is a square root of 1.
 
 ::: algorithm alg:rsac-factor-from-d (The factors from $e$ and $d$)
 1. input: $N = pq$ with odd primes $p \ne q$, and $e, d$ with $ed \equiv 1 \pmod{\lambda_C(N)}$
@@ -97,7 +97,7 @@ $$ 2^{t} \bmod N = 695976, \qquad 695976^2 \bmod N = 687826, \qquad 687826^2 \bm
 So $x = 687826$ is a square root of 1 other than $\pm 1$, and $\gcd(687825, N) = 1019$, $\gcd(687827, N) = 1013$. The base $a = 6$ gives $6^t \bmod N = 344421$ and then 1, and $\gcd(344420, N) = 1013$. The base $a = 13$ fails: $13^t \equiv -1$. The base $a = 14$ fails too, with $14^t \equiv 1$. Here $p - 1 = 2 \cdot 509$ and $q - 1 = 2^2 \cdot 253$, so $u_p$ is 0 or 1 with probability $\frac12$ each, and $u_q$ is 0, 1 or 2 with probabilities $\frac14, \frac14, \frac12$. The rounds fail with probability $\frac12 \cdot \frac14 + \frac12 \cdot \frac14 = \frac14$, and a count over all $1030216$ units gives exactly $257554$ failures, a quarter.
 :::
 
-T1 leaves the same fact as an exercise (@exr:prt-order-factor). The proof above also gives the factors from any multiple of $\lambda_C(N)$, such as $\varphi(N)$, and @exr:rsac-phi-factoring finds them from $\varphi(N)$ alone in a faster way. So a user who knows $d$ for a modulus knows the factors. Two users must never share one modulus, even with different exponents. @exr:rsac-common-modulus shows a second danger of a shared modulus, which does not even need $d$.
+T1 leaves the same fact as an exercise (@exr:prt-order-factor). The proof above also gives the factors from any multiple of $\lambda_C(N)$, such as $\varphi(N)$, and @exr:rsac-phi-factoring finds them from $N$ and $\varphi(N)$ in a faster way. So a user who knows $d$ for a modulus knows the factors. Two users must never share one modulus, even with different exponents. @exr:rsac-common-modulus shows a second danger of a shared modulus, which does not even need $d$.
 
 ::: pitfall pit:rsac-key-reuse (A new exponent is not a new key)
 When a secret exponent may have leaked, changing $e$ and $d$ for the same $N$ does not help. By @thm:rsac-factor-from-d the old $d$ gives $p$ and $q$, and then every new $d$. A new key needs new primes.
