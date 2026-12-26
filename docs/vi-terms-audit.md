@@ -5456,6 +5456,9 @@ Terms that the plan homes, by chapter:
 | 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
 | 4 | bialgebra; Hopf algebra; antipode of a Hopf algebra; Hopf monoid | song đại số; đại số Hopf; ánh xạ đối cực của đại số Hopf; vị nhóm Hopf |
 | 4 | Taft algebra; Frobenius algebra | đại số Taft; đại số Frobenius |
+| 4 | coproduct (of a coalgebra); coassociative; cocommutative | phép đối nhân; có tính đối kết hợp (luật đối kết hợp); đối giao hoán |
+| 4 | Sweedler's algebra; Frobenius form; Frobenius monoid | đại số Sweedler; dạng Frobenius; vị nhóm Frobenius |
+| 4 | group object; shear map; divided powers; monoid algebra | vật nhóm; ánh xạ trượt; lũy thừa chia; đại số vị nhóm |
 | 5 | braided monoidal functor; Yang-Baxter equation; bicharacter of an abelian group | hàm tử monoidal bện; phương trình Yang-Baxter; song đặc trưng của nhóm abel |
 | 5 | braid group; braid category; super vector space | nhóm bện; phạm trù các bện; siêu không gian vectơ |
 | 5 | commutative monoid object; Markov category; Drinfeld center | vật vị nhóm giao hoán; phạm trù Markov; tâm Drinfeld |
