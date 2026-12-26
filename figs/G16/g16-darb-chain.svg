@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.16pt" height="184.87pt" viewBox="0 0 356.16 184.87">
 <!-- figure g16-darb-chain from figs/G16/g16-darb-chain.py, function chain; fig:darb-chain -->
-<metadata id="m3-figure">{"name": "g16-darb-chain", "source": "figs/G16/g16-darb-chain.py", "function": "chain", "labels": ["fig:darb-chain"], "sha256": "58200dc1240844e1deb7bde0bf0aaf843e47be7afc970648827a34fcad31795f", "alt": "Four overlapping shaded discs inside a large region with a smooth boundary. Four arrows lead from a point x at the left through three points to a point y at the right. Each arrow starts at the center of a disc and ends inside this disc. A point marked y with index 1 lies above the discs."}</metadata>
+<metadata id="m3-figure">{"name": "g16-darb-chain", "source": "figs/G16/g16-darb-chain.py", "function": "chain", "labels": ["fig:darb-chain"], "sha256": "065f2042dd6e9206b107581a3c43bd052c1453ba108f97e8fe61c2d3141d9740", "alt": "Four overlapping shaded discs inside a large region with a smooth boundary. Four arrows lead from a point x at the left through three points to a point y at the right. Each arrow starts at the center of a disc and ends inside this disc. A point marked y with index 1 lies above the discs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -47,10 +47,10 @@
 <path fill="#1f2328" d="M 275.76 85.8 C 275.76 84.86 275.01 84.11 274.07 84.11 C 273.14 84.11 272.38 84.86 272.38 85.8 C 272.38 86.73 273.14 87.49 274.07 87.49 C 275.01 87.49 275.76 86.73 275.76 85.8 Z M 275.76 85.8 "/>
 <path fill="#1f2328" d="M 183.74 26.66 C 183.74 25.73 182.98 24.97 182.05 24.97 C 181.12 24.97 180.36 25.73 180.36 26.66 C 180.36 27.6 181.12 28.36 182.05 28.36 C 182.98 28.36 183.74 27.6 183.74 26.66 Z M 183.74 26.66 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="80.216" y="111.811"/>
+<use xlink:href="#glyph-0-0" x="87.606" y="104.861"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="279.043" y="86.715"/>
+<use xlink:href="#glyph-0-1" x="271.658" y="94.695"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="169.837" y="27.581"/>
