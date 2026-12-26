@@ -11,7 +11,7 @@ Let $h \colon \mathbb{R}^r \to \mathbb{R}$ be measurable and symmetric in its $r
 $$ U_n = \binom nr^{-1} \sum_{1 \le i_1 < \cdots < i_r \le n} h(X_{i_1}, \ldots, X_{i_r}) . $$ {#eq:unbi-u-statistic}
 :::
 
-If the $X_i$ are independent with the law $P$, and $\psi(P) = E_P h(X_1, \ldots, X_r)$ exists, then $E_P U_n = \psi(P)$. Hoeffding studied these statistics in 1948 [@hoeffding1948].
+If the $X_i$ are independent with the law $P$, and $\psi(P) = E_P h(X_1, \ldots, X_r)$ exists, then $E_P U_n = \psi(P)$. Hoeffding studied them in 1948 [@hoeffding1948].
 
 - The kernel $h(x) = x$ gives the sample mean.
 - The kernel $\frac12 (x - y)^2$ gives the sample variance $S^2$, since $\sum_{i < j} (X_i - X_j)^2 = n \sum_i (X_i - \bar X)^2$.

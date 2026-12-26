@@ -80,7 +80,7 @@ $$ \dot g(\lambda)^{\mathsf T} \, I(g(\lambda)) \, \dot g(\lambda) . $$ {#eq:unb
 *Part 2.* By the chain rule the gradient of $\ln p_{g(\lambda)}(x)$ in $\lambda$ is $\dot g(\lambda)^{\mathsf T} s_{g(\lambda)}(x)$, continuous in $\lambda$. Its square matrix has the mean @eq:unbi-reparametrize, which is continuous.
 :::
 
-The map $g$ need not be one-to-one, and $l$ may differ from $k$. If $\dot g(\lambda) v = 0$ for a vector $v \ne 0$, then the new information matrix is singular.
+The map $g$ need not be one-to-one, and $l$ may differ from $k$.
 
 For a Poisson count the information about $\eta = \ln \lambda$ is the variance $\lambda$. So the information about $\lambda$ is $\lambda \cdot \frac{1}{\lambda^2} = \frac1\lambda$.
 

@@ -48,8 +48,11 @@ func Information(logp LogDensity, theta []float64, draw func() float64, n int, s
 	}
 	// endregion
 	for i := range mean {
-		spread := math.Sqrt((info[i][i] - mean[i]*mean[i]) / size)
-		worst = max(worst, math.Abs(mean[i])/spread)
+		// Rounding can make the variance of a constant score negative.
+		spread := math.Sqrt(max(info[i][i]-mean[i]*mean[i], 0) / size)
+		if mean[i] != 0 {
+			worst = max(worst, math.Abs(mean[i])/spread)
+		}
 	}
 	return mean, info, worst
 }

@@ -20,12 +20,12 @@ The first matrix is positive semidefinite. It is $0$ exactly if its trace $E \lv
 
 This is the theorem of Pythagoras in $L^2(P_\theta)$: $\dot\psi I^{-1} s_\theta$ is the projection of $T - \psi(\theta)$ onto the span of the score (@thm:lsp-projection).
 
-For $n$ independent observations replace $I$ by $nI$. For a real $\theta$ it is the bound of @thm:mle-cramer-rao, but here the derivative of $E_\theta T$ is proved to exist and not assumed. An estimator of a real $\theta$ with the bias $b(\theta)$ has $\psi(\theta) = \theta + b(\theta)$. So a bias with a negative slope makes the bound smaller.
+For $n$ independent observations replace $I$ by $nI$. For a real $\theta$ it is the bound of @thm:mle-cramer-rao, but here the derivative of $E_\theta T$ is proved to exist. An estimator of a real $\theta$ with the bias $b(\theta)$ has $\psi(\theta) = \theta + b(\theta)$. So a bias with a negative slope makes the bound smaller.
 
 ::: example ex:unbi-equality (When the bound is reached)
 In the exponential family of @ex:unbi-expfam-information the statistic $T$ is an unbiased estimator of $\psi(\eta) = \nabla A(\eta)$. Here $\dot\psi = \nabla^2 A = I$ and $s_\eta = T - \psi(\eta)$. So the bound is reached for every $\eta$. Examples are the sample mean for a Poisson rate or a normal mean.
 
-Conversely, if a real $T$ reaches the bound at each point of an interval, the model is an exponential family with the statistic $T$ (@exr:unbi-equality-family).
+Conversely, if a real $T$ that is not constant reaches the bound at each point of an interval, the model is an exponential family with the statistic $T$ (@exr:unbi-equality-family).
 :::
 
 ## The cost of a nuisance parameter

@@ -27,7 +27,7 @@ $$ X_{ij} = \mu + A_i + \varepsilon_{ij} , \qquad i = 1, \ldots, k , \quad j = 1
 all $A_i$ and $\varepsilon_{ij}$ are independent, $A_i$ has the law $N(0, \sigma_A^2)$, and $\varepsilon_{ij}$ has the law $N(0, \sigma^2)$. The parameters are $\mu \in \mathbb{R}$, $\sigma_A^2 \ge 0$ and $\sigma^2 > 0$. The numbers $\sigma_A^2$ and $\sigma^2$ are the **variance components**.
 :::
 
-Two values of the same batch have the covariance $\sigma_A^2$. Let $\bar X_i$ be the mean of batch $i$ and $\bar X$ the mean of all values. As in P2 let
+Let $\bar X_i$ be the mean of batch $i$ and $\bar X$ the mean of all values. As in P2 let
 $$ S_B = m \sum_{i=1}^k (\bar X_i - \bar X)^2 , \qquad S_W = \sum_{i=1}^k \sum_{j=1}^m (X_{ij} - \bar X_i)^2 , $$
 and let $M_B = \frac{S_B}{k - 1}$ and $M_W = \frac{S_W}{k(m - 1)}$ be the mean squares.
 

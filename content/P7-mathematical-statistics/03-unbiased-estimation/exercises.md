@@ -31,7 +31,7 @@ Let $X$ and $Y$ be independent with the laws $N(\alpha, 1)$ and $N(\beta, 1)$. F
 :::
 
 ::: exercise exr:unbi-equality-family {level=2}
-Let $\Theta$ be an open interval and let the model satisfy the information conditions with $I > 0$. Let $T$ be a real statistic with $E_\theta T^2$ bounded near each $\theta$, and let $T$ reach the bound @eq:unbi-cramer-rao at each $\theta \in \Theta$. Show that $p_\theta(x) = e^{a(\theta) T(x) - b(\theta)} p_{\theta_0}(x)$ for $\mu$-almost every $x$.
+Let $\Theta$ be an open interval and let the model satisfy the information conditions with $I > 0$. Let $T$ be a real statistic that is not almost surely constant, with $E_\theta T^2$ bounded near each $\theta$, and let $T$ reach the bound @eq:unbi-cramer-rao at each $\theta \in \Theta$. Show that $p_\theta(x) = e^{a(\theta) T(x) - b(\theta)} p_{\theta_0}(x)$ for $\mu$-almost every $x$.
 :::
 
 ::: exercise exr:unbi-location {level=2}

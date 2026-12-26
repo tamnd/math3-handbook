@@ -30,7 +30,7 @@ Let $E_N g(M) = 0$ for all $N \ge n$. For $N = n$ this says $g(n) = 0$. If $g(n)
 For the mean use $m \binom{m - 1}{n - 1} = n \binom mn$ and @thm:hockey-stick: $E_N M = n \binom{N + 1}{n + 1} / \binom Nn = \frac{n(N + 1)}{n + 1}$. So the estimator is unbiased, and by @thm:unbi-convex-loss it is the best one. In the same way $m(m + 1) \binom{m - 1}{n - 1} = n(n + 1) \binom{m + 1}{n + 1}$ gives $E_N M(M + 1) = \frac{n(N + 1)(N + 2)}{n + 2}$. Hence $\operatorname{Var}_N M = \frac{n(N + 1)(N - n)}{(n + 1)^2 (n + 2)}$. Multiply by $(1 + \frac1n)^2$.
 :::
 
-If the largest of $4$ numbers is $60$, the estimate is $60 \cdot \frac54 - 1 = 74$. For $N = 74$ its standard deviation is $\sqrt{70 \cdot 75/24} = 14.8$ (@fig:unbi-tanks). In the Second World War such estimates were made from the serial numbers on captured equipment [@ruggles1947].
+If the largest of $4$ numbers is $60$, the estimate is $60 \cdot \frac54 - 1 = 74$. For $N = 74$ its standard deviation is $\sqrt{70 \cdot 75/24} = 14.8$ (@fig:unbi-tanks). Such estimates were made from serial numbers in the Second World War [@ruggles1947].
 
 ::: figure fig:unbi-tanks {fig=p7-unbi-tanks width=0.8}
 The law of the largest of four numbers from $1, \ldots, 74$. The value $60$ (dashed line) is the mean of this law, and it gives the estimate $74$.
