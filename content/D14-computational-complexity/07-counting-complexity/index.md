@@ -2,13 +2,13 @@
 title: "Counting: #P, the permanent and Toda's theorem"
 ---
 
-Three people apply for three jobs. Each person can do some of the jobs, and each job needs one person. Is there a way to fill all jobs? An algorithm for matchings answers this in polynomial time. How many ways are there? For three people we count by hand (@fig:shrp-matchings). For a hundred people the same algorithm does not help, and the known formulas have about $2^{100}$ terms.
+Three people apply for three jobs. Each person can do some of the jobs, and each job needs one person. Is there a way to fill all jobs? An algorithm for matchings answers this in polynomial time. How many ways are there? For three people we count by hand (@fig:shrp-matchings). For a hundred people such an algorithm does not help, and the formula in @sec:shrp-opening has about $2^{100}$ terms.
 
 ::: figure fig:shrp-matchings {fig=d14-shrp-matchings width=1}
 A bipartite graph with three people and three jobs, its matrix, and its three perfect matchings. Each matching selects three entries $1$, one in each row and one in each column.
 :::
 
-This chapter studies the question "how many?" for certificates of all kinds. Counting turns out to be hard also where finding is easy. One count, taken once, contains the answers to all questions of the polynomial hierarchy. An approximate count costs much less.
+This chapter studies the question "how many?" for certificates of all kinds. Counting turns out to be hard also where finding is easy. One count, taken once, contains the answers to all questions of the polynomial hierarchy.
 
 ## Goals
 

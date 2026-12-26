@@ -5,7 +5,6 @@ import (
 	"math/rand/v2"
 )
 
-// region equations
 
 // Equations draws k random linear equations modulo 2 for n bits. Each one is a pair of a mask and
 // a bit: the sum of the bits of y under the mask must be equal to the bit.
@@ -28,7 +27,6 @@ func Survivors(set []uint64, eq [][2]uint64) []uint64 {
 	return left
 }
 
-// endregion equations
 
 func fulfils(y uint64, eq [][2]uint64) bool {
 	for _, e := range eq {

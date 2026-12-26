@@ -2,9 +2,9 @@
 title: One survivor
 ---
 
-A search is often easier if there is exactly one solution, because then partial answers cannot belong to different solutions. L. G. Valiant and V. V. Vazirani showed that for $\mathrm{SAT}$ this does not help [@valiantvazirani1986]. With random coins a formula with many satisfying assignments becomes a formula with exactly one.
+Is a search easier if there is at most one solution? L. G. Valiant and V. V. Vazirani showed that for $\mathrm{SAT}$ this does not help [@valiantvazirani1986]. With random coins a formula with many satisfying assignments becomes a formula with exactly one.
 
-The idea is to throw away solutions at random. A random linear equation modulo $2$ removes about half of them. If the number of equations fits the number of solutions, there is a good chance that one solution survives. We do not know the number, so we guess it from a short list.
+A random linear equation modulo $2$ removes about half of the solutions. If the number of equations fits the number of solutions, there is a good chance that one solution survives. We do not know the number, so we guess it from a short list.
 
 ## Random equations
 
@@ -25,10 +25,10 @@ $$ 2^{-k} - \sum_{z \in S, \, z \neq y} 2^{-2k} \geq 2^{-k} \left( 1 - |S| \, 2^
 For different $y$ these events exclude each other. So the probability of one survivor is at least $\alpha (1 - \alpha)$ with $\alpha = |S| \, 2^{-k}$. Here $\frac14 \leq \alpha \leq \frac12$, and $\alpha(1 - \alpha)$ increases on this interval. So it is at least $\frac14 \cdot \frac34$.
 :::
 
-@fig:shrp-survivors shows a set of seven words that shrinks. The words that fulfil a system of equations form an affine subspace of $\mathbb{F}_2^n$, and each new equation cuts it in half, keeps it or makes it empty.
+@fig:shrp-survivors shows a set of seven words that shrinks.
 
 ::: figure fig:shrp-survivors {fig=d14-shrp-survivors width=1}
-The $64$ words of length $6$ as squares, and a set of seven words as dots. From left to right, no, one, two and three equations hold on the shaded squares. One dot remains.
+The $64$ words of length $6$ as squares, and a set of seven words as dots. From left to right, no, one, two and three equations hold on the shaded squares.
 :::
 
 ## The reduction
@@ -65,7 +65,7 @@ Let $n = 6$ and let $S$ contain the first $|S|$ numbers $0, 1, 2, \dots$, writte
 | random $k$ | $0.0820$ | $0.1363$ | $0.2022$ | $0.1648$ | $0.1462$ |
 :::
 
-The machine does not know if it was successful. It must not say "exactly one" for a formula $\psi$. But for the decision problem this is enough.
+The machine does not know if it was successful. For the decision problem this does not matter.
 
 ::: corollary cor:shrp-unique (Unique solutions do not help) {lean="none: a statement about machines in polynomial time"}
 Let $M$ be a deterministic machine in polynomial time that accepts each 3-CNF with exactly one satisfying assignment and rejects each 3-CNF without one. For all other formulas its answer may be anything. If there is such a machine, then $\mathrm{NP} = \mathrm{RP}$.
@@ -75,7 +75,7 @@ Let $M$ be a deterministic machine in polynomial time that accepts each 3-CNF wi
 Apply $M$ to the formula $\psi$ of the theorem. If $\varphi$ is not satisfiable, $M$ always rejects. If it is satisfiable, $M$ accepts with probability at least $\frac{1}{8n}$. After $8n$ independent runs at least one accepts with probability at least $1 - (1 - \frac{1}{8n})^{8n} \geq 1 - e^{-1} > \frac12$. So $\mathrm{3SAT} \in \mathrm{RP}$, and $\mathrm{NP} \subseteq \mathrm{RP}$. The other inclusion is known (@sec:bppr-classes).
 :::
 
-The hypothesis is a promise in the sense of @def:bppr-promise. The formula $\psi$ may break the promise, and then $M$ may accept or reject. Both answers are harmless, because $\psi$ is satisfiable only if $\varphi$ is.
+The hypothesis is a promise in the sense of @def:bppr-promise.
 
 ::: check chk:shrp-unique
 1. Why does the list of the numbers $k$ begin with $2$ and not with $1$?

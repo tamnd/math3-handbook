@@ -2,9 +2,9 @@
 title: Counting approximately
 ---
 
-Often we do not need each digit of a count. L. J. Stockmeyer showed that a good approximation is much easier than the exact number [@stockmeyer1983]. An oracle in $\mathrm{NP}$ and random coins are enough.
+L. J. Stockmeyer showed that an oracle in $\mathrm{NP}$ and random coins are enough for a good approximation of a count [@stockmeyer1983].
 
-The idea is to measure a set with random equations. Each equation removes about half of the set. If the set is empty after about $k$ equations, then it had about $2^k$ elements. An oracle in $\mathrm{NP}$ sees if something is left.
+The idea is to measure a set with random equations. Each equation removes about half of the set. If the set is empty after about $k$ equations, then it had about $2^k$ elements.
 
 ## A test with random equations
 
@@ -60,11 +60,9 @@ For $\ell = 120$ we have $\log |T| \approx 1195.9$. The values $k \leq 1192$ are
 
 ## The third level
 
-Do we need the coins? They choose equations. A quantifier can choose them too, and a second quantifier can check them.
+A quantifier can choose the equations in the place of the coins, and a second quantifier can check them. A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$ (@exr:shrp-third-level). So approximate counting belongs to the third level.
 
-A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$ (@exr:shrp-third-level). So approximate counting belongs to the third level.
-
-@fig:shrp-scale compares the two ways to count. An approximation up to the factor $1 \pm 1/p(n)$ needs a machine for $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$. The exact number decides all sets of all levels.
+@fig:shrp-scale compares the two ways to count, with $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$. The exact number decides all sets of all levels.
 
 ::: figure fig:shrp-scale {fig=d14-shrp-scale width=0.95}
 Classes from left to right, each contained in the next. A machine with the power of $\Delta_3^p$ counts approximately. Exact counts are the oracle of $\mathrm{P}^{\mathrm{\#P}}$, which contains the whole hierarchy.

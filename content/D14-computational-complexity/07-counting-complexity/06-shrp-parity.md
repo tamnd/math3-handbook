@@ -2,7 +2,7 @@
 title: Odd and even
 ---
 
-Take only the last binary digit of a count. The question "is the number of certificates odd?" looks strange, but it has better rules than the question "is there a certificate?".
+Take only the last binary digit of a count. The question "is the number of certificates odd?" has better rules than the question "is there a certificate?".
 
 ::: definition def:shrp-parity (The class ⊕P) {lean="none: Mathlib has no class of counting functions"}
 The [[parity-p-class|**class ⊕P**]] is the set of all $A \subseteq \{0, 1\}^*$ for which there is an $f \in \mathrm{\#P}$ such that $x \in A$ if and only if $f(x)$ is odd. We write $\mathrm{\oplus P}$ in formulas.
@@ -47,7 +47,7 @@ For the counts $2, 6, 4$ the expression @eq:shrp-or is $1 + 3 \cdot 7 \cdot 5 = 
 
 ## One quantifier
 
-A formula $\exists y \, (\dots)$ asks if a set of words $y$ is empty. If the set has two elements, parity sees nothing. But random equations often leave one survivor, and this makes the count odd. If we try many systems of equations, then with high probability one of them does it, and @eq:shrp-or finds it.
+If a set has two elements, parity does not see them. But random equations often leave one survivor, and the count is odd. If we try many systems of equations, then with high probability one of them does it, and @eq:shrp-or finds it.
 
 ::: lemma lem:shrp-quantifier (A quantifier becomes parity) {lean="none: a statement about a class of counting functions and random words"}
 Let $C \in \mathrm{\oplus P}$, and let $p, q, a$ be polynomials with $q \geq 1$. There are a set $D \in \mathrm{\oplus P}$ and a polynomial $r$ such that for each $n$, each $x \in \{0, 1\}^n$ and each $v \in \{0, 1\}^{p(n)}$ the two statements
@@ -71,9 +71,7 @@ It remains to see that $D \in \mathrm{\oplus P}$. The function with the value $f
 ## Level by level
 
 ::: theorem thm:shrp-ph-parity (The hierarchy and parity) {lean="none: Mathlib has no polynomial hierarchy"}
-Let $A \in \mathrm{PH}$, and let $a$ be a polynomial. There are a set $B \in \mathrm{\oplus P}$ and a polynomial $r$ such that for each $x$ the equivalence
-$$ x \in A \iff \langle x, w \rangle \in B $$
-holds for all words $w \in \{0, 1\}^{r(|x|)}$ except a fraction of at most $2^{-a(|x|)}$.
+Let $A \in \mathrm{PH}$, and let $a$ be a polynomial. There are a set $B \in \mathrm{\oplus P}$ and a polynomial $r$ such that for each $x$ the equivalence $x \in A \iff \langle x, w \rangle \in B$ holds for all words $w \in \{0, 1\}^{r(|x|)}$ except a fraction of at most $2^{-a(|x|)}$.
 
 So $\mathrm{PH} \subseteq \mathrm{BPP}^{\mathrm{\oplus P}}$, and one question to the oracle is enough.
 :::
@@ -86,18 +84,15 @@ We show the claim for all sets in $\Sigma_k^p \cup \Pi_k^p$ and all polynomials 
 Let the claim hold for $k$. If it holds for $A$, then it holds for the complement of $A$, with the complement of $B$ (@prop:shrp-parity-rules). So let $A \in \Sigma_{k+1}^p$. We take the first quantifier away. By @def:phie-hierarchy and Part 1 of @prop:phie-rules there are a polynomial $q \geq 1$ and a set $A' \in \Pi_k^p$ such that for all $x$ of length $n$
 $$ x \in A \iff \exists y \in \{0, 1\}^{q(n)} \; \langle x, y \rangle \in A' . $$
 
-*The inner level.* Take a polynomial $a'$ with $a'(m) \geq a(n) + q(n) + 1$ for all $m \geq n$. The hypothesis for $A'$ and $a'$ gives a set $B' \in \mathrm{\oplus P}$. All words $z = \langle x, y \rangle$ have the length $2n + 2 + q(n) \geq n$. So the words $v$ that belong to them have one length $p(n)$. For each $y$ the statements $z \in A'$ and $\langle z, v \rangle \in B'$ disagree for at most the fraction $2^{-a(n) - q(n) - 1}$ of all $v$. There are $2^{q(n)}$ words $y$. By the union bound at most the fraction $2^{-a(n) - 1}$ of the $v$ is wrong for at least one $y$. For each other $v$
-$$ x \in A \iff \exists y \in \{0, 1\}^{q(n)} \; \langle \langle x, y \rangle, v \rangle \in B' . $$
+*The inner level.* Take a polynomial $a'$ with $a'(m) \geq a(n) + q(n) + 1$ for all $m \geq n$. The hypothesis for $A'$ and $a'$ gives a set $B' \in \mathrm{\oplus P}$. All words $z = \langle x, y \rangle$ have the length $2n + 2 + q(n) \geq n$. So the words $v$ that belong to them have one length $p(n)$. For each $y$ the statements $z \in A'$ and $\langle z, v \rangle \in B'$ disagree for at most the fraction $2^{-a(n) - q(n) - 1}$ of all $v$. There are $2^{q(n)}$ words $y$. By the union bound at most the fraction $2^{-a(n) - 1}$ of the $v$ is wrong for at least one $y$. For each other $v$ we have $x \in A$ if and only if there is a $y \in \{0, 1\}^{q(n)}$ with $\langle \langle x, y \rangle, v \rangle \in B'$.
 
 *The outer quantifier.* Let $C$ be the set of all $\langle \langle x, v \rangle, y \rangle$ with $\langle \langle x, y \rangle, v \rangle \in B'$. It is in $\mathrm{\oplus P}$ by @lem:shrp-closure. @lem:shrp-quantifier with $C$ and the polynomial $a + 1$ gives $D \in \mathrm{\oplus P}$ and words $w$ of a length $r(n)$. Let $B$ be the set of all $\langle x, vw \rangle$ with $|v| = p(|x|)$, $|w| = r(|x|)$ and $\langle \langle x, v \rangle, w \rangle \in D$. For a random word $vw$ the first part is wrong with probability at most $2^{-a(n)-1}$, and for each good $v$ the second part is wrong with probability at most $2^{-a(n)-1}$. The sum is at most $2^{-a(n)}$.
 
 *The class.* For $a = 2$ the error is at most $\frac14$. A machine chooses $w$ with its coins and asks if $\langle x, w \rangle \in B$.
 :::
 
-For each fixed $k$ we get polynomials. Their degrees grow with $k$, so the proof does not work for a number of quantifiers that grows with $x$.
-
 ::: pitfall pit:shrp-parity-permanent (The permanent modulo 2 is easy)
-Modulo $2$ there is no difference between $1$ and $-1$. So the permanent modulo $2$ is the determinant modulo $2$, and elimination finds it in polynomial time (@exr:shrp-mod-two). Does this put $\mathrm{\oplus P}$ into $\mathrm{P}$? No: the number $4^{3m} s$ of @thm:shrp-valiant is always even, and the parity of $s$ is lost.
+Modulo $2$ there is no difference between $1$ and $-1$. So the permanent modulo $2$ is the determinant modulo $2$, and elimination finds it in polynomial time (@exr:shrp-mod-two). This does not put $\mathrm{\oplus P}$ into $\mathrm{P}$: the number $4^{3m} s$ of @thm:shrp-valiant is always even, and the parity of $s$ is lost.
 :::
 
 ::: check chk:shrp-parity

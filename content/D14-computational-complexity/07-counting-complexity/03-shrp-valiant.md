@@ -2,7 +2,7 @@
 title: Valiant's theorem
 ---
 
-L. G. Valiant proved in 1979 that the permanent is as hard as each function in $\mathrm{\#P}$ [@valiant1979]. This section proves it for integer entries. @sec:shrp-zero-one then removes all entries except $0$ and $1$.
+L. G. Valiant proved in 1979 that the permanent is as hard as each function in $\mathrm{\#P}$ [@valiant1979]. This section proves it for integer entries, and @sec:shrp-zero-one for the entries $0$ and $1$.
 
 ::: theorem thm:shrp-valiant (Valiant, integer entries) {lean="none: Mathlib has the permanent, but no reductions in polynomial time"}
 Let $\varphi$ be a formula with $n$ variables and $m \geq 1$ clauses of three literals each, and let $s$ be the number of its satisfying assignments. In polynomial time one can compute a square matrix $M_\varphi$ with at most $19m + n$ rows and entries in $\{-1, 0, 1, 2, 3\}$ such that
@@ -12,10 +12,10 @@ So the permanent of integer matrices is #P-hard.
 
 In this theorem a clause may contain a literal twice, or a variable and its negation. So $x \vee y \vee y$ can stand for a clause with two literals. The number $n$ counts all variables, also those that occur in no clause.
 
-By @prop:shrp-covers we need a directed graph whose cycle covers have the total weight $4^{3m} s$. The plan has four steps.
+By @prop:shrp-covers we need a directed graph whose cycle covers have the total weight $4^{3m} s$.
 
-1. For each variable we draw a graph with exactly two cycle covers, "true" and "false".
-2. For each clause we draw a graph with three special arcs, one for each literal. It has a cycle cover for each choice of the special arcs, except for all three.
+1. The graph of a variable has exactly two cycle covers, "true" and "false".
+2. The graph of a clause has three special arcs, one for each literal. It has a cycle cover for each choice of the special arcs, except for all three.
 3. A junction joins a special arc of a clause to an arc of a variable. It permits only covers that use exactly one of the two arcs, and it multiplies their weight by $4$.
 4. So a cover of weight not $0$ is an assignment, and the special arcs that it uses belong to the false literals. No clause may have three false literals.
 
@@ -35,7 +35,7 @@ A variable graph has exactly two cycle covers. One consists of the true cycle an
 The cover contains one arc from the base. Let it be the first arc of the true cycle. Its end is not the base unless the cycle has one arc, so this end does not use its loop, and the cover contains the next arc of the cycle. This goes on until the base is reached. A vertex on the false cycle cannot be reached from the base now. So the first one uses its loop, then the second one, and so on. The same holds with the cycles exchanged.
 :::
 
-The *clause graph* has the vertices $1, 2, 3$ and a centre $4$. Its inner arcs are $1 \to 2$ and $2 \to 1$, and $i \to 4$ and $4 \to i$ for $i = 1, 2, 3$. There are also three outer arcs $e_1$ from $1$ to $2$, $e_2$ from $2$ to $3$, and $e_3$ from $3$ to $1$ (@fig:shrp-clause). So there are two arcs from $1$ to $2$, an inner one and $e_1$.
+The *clause graph* has the vertices $1, 2, 3$ and a centre $4$. Its inner arcs are $1 \to 2$ and $2 \to 1$, and $i \to 4$ and $4 \to i$ for $i = 1, 2, 3$. There are also three outer arcs $e_1$ from $1$ to $2$, $e_2$ from $2$ to $3$, and $e_3$ from $3$ to $1$ (@fig:shrp-clause).
 
 ::: figure fig:shrp-clause {fig=d14-shrp-clause width=0.95}
 Left: the graph of a clause, with inner arcs in black and the three outer arcs in colour. Right: the only cycle cover that contains $e_2$ and no other outer arc.
@@ -83,11 +83,11 @@ Which arcs outside can a cycle cover use? Let $I \subseteq \{1, 4\}$ be the set 
 ::: example ex:shrp-junction (Two of the six conditions)
 For the way of $e$ remove the row $4$ and the column $1$ and expand along the first row:
 $$ \operatorname{perm} \begin{pmatrix} 1 & -1 & -1 \\ -1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix} = 1 \cdot (2 + 1) - 1 \cdot (-2 + 1) - 1 \cdot (-1 + 1) = 3 + 1 - 0 = 4 . $$
-If all four arcs outside are used, the rows and columns $2$ and $3$ remain, and $\operatorname{perm} \begin{pmatrix} -1 & 1 \\ 1 & 1 \end{pmatrix} = -1 + 1 = 0$. The Go test computes all six numbers.
+If all four arcs outside are used, the rows and columns $2$ and $3$ remain, and $\operatorname{perm} \begin{pmatrix} -1 & 1 \\ 1 & 1 \end{pmatrix} = -1 + 1 = 0$.
 :::
 
 ::: pitfall pit:shrp-junction-weight (Bad covers exist)
-The junction does not forbid the bad cases. There are covers that go from $u$ to $v'$, and they have weights that are not $0$. Only the sum of these weights is $0$. So we must add over all covers with the same arcs outside.
+The junction does not forbid the bad cases. Some covers that go from $u$ to $v'$ have weights that are not $0$. Only the sum of these weights is $0$.
 :::
 
 ## All junctions together
@@ -109,10 +109,10 @@ The sets $E$ of the second kind correspond one to one to the covers of $G_0$ tha
 ::: example ex:shrp-valiant-small (One clause and two clauses)
 The formula $x_1 \vee x_2 \vee x_3$ has $m = 1$ and $s = 7$. Each variable has $p = 1$ and $q = 0$, so its graph is one vertex. The matrix has $12 + 4 + 3 = 19$ rows, and its permanent is $4^3 \cdot 7 = 448$.
 
-The formula $(x_1 \vee x_2 \vee x_3) \wedge (\neg x_1 \vee \neg x_2 \vee x_3)$ is false for two of the eight assignments: the first clause for $0, 0, 0$ and the second for $1, 1, 0$. The variable $x_3$ has $p = 2$, so its graph has two vertices. The matrix has $24 + 8 + 4 = 36$ rows, and its permanent is $4^6 \cdot 6 = 24\,576$. A program that expands the permanent row by row confirms both numbers.
+The formula $(x_1 \vee x_2 \vee x_3) \wedge (\neg x_1 \vee \neg x_2 \vee x_3)$ is false for two of the eight assignments: the first clause for $0, 0, 0$ and the second for $1, 1, 0$. The variable $x_3$ has $p = 2$, so its graph has two vertices. The matrix has $24 + 8 + 4 = 36$ rows, and its permanent is $4^6 \cdot 6 = 24\,576$.
 :::
 
-If a formula is not satisfiable, its matrix has the permanent $0$. So already the question "is $\operatorname{perm} M = 0$?" is hard for integer matrices: it is as hard as the complement of $\mathrm{3SAT}$. For matrices without negative entries the question is easy, because it asks for a perfect matching.
+If a formula is not satisfiable, its matrix has the permanent $0$. So for integer matrices already the question "is $\operatorname{perm} M = 0$?" is as hard as the complement of $\mathrm{3SAT}$.
 
 ::: check chk:shrp-valiant
 1. What does the construction give for the formula $x_1 \vee x_1 \vee x_1$ with the one variable $x_1$? Find $p$, $q$, the number of rows and the permanent.

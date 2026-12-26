@@ -16515,6 +16515,46 @@ symbols:
   - latex: 'A_5'
     meaning: the group of the 60 even permutations of five points
     volume: D14
+  # D14 Computational Complexity, Chapter 7
+  - latex: '\operatorname{perm}'
+    meaning: 'the permanent of a square matrix, as \operatorname{perm} M'
+    concept: matrix-permanent
+    volume: D14
+  - latex: '\mathrm{\#P}'
+    meaning: the functions that count certificates of polynomial length
+    concept: sharp-p-class
+    volume: D14
+  - latex: '\mathrm{\#SAT}'
+    meaning: the number of satisfying assignments of a CNF
+    concept: sharp-p-complete
+    volume: D14
+  - latex: '\mathrm{\#3SAT}'
+    meaning: the number of satisfying assignments of a 3-CNF
+    concept: sharp-p-complete
+    volume: D14
+  - latex: '\mathrm{P}^{\mathrm{\#P}}'
+    meaning: the sets that a machine decides in polynomial time with an oracle for a function that counts certificates
+    concept: sharp-p-class
+    volume: D14
+  - latex: 'M_\varphi'
+    meaning: "Valiant's matrix for the formula \\varphi"
+    concept: valiant-permanent-theorem
+    volume: D14
+  - latex: 'X(O; I)'
+    meaning: the matrix X without the rows in O and the columns in I
+    volume: D14
+  - latex: '\mathrm{\oplus P}'
+    meaning: the sets on which a function that counts certificates is odd, and even outside
+    concept: parity-p-class
+    volume: D14
+  - latex: '\mathrm{BPP}^{\mathrm{\oplus P}}'
+    meaning: the sets that a machine with coins decides in polynomial time with an oracle in \mathrm{\oplus P} and an error of at most 1/3
+    concept: parity-p-class
+    volume: D14
+  - latex: 'g^{(i)}'
+    meaning: "Toda's polynomial g(t) = 4t^3 + 3t^4, applied i times"
+    concept: toda-theorem
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'

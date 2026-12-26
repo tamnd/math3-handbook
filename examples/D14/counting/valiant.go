@@ -11,7 +11,6 @@ var ClauseArcs = [8][2]int{{0, 1}, {1, 0}, {0, 3}, {3, 0}, {1, 3}, {3, 1}, {2, 3
 // Clause has three literals: j for the variable j and -j for its negation, with j >= 1.
 type Clause [3]int
 
-// region valiant
 
 // Valiant returns a matrix with the permanent 4^(3m) s, for a formula with n variables, m clauses
 // and s satisfying assignments.
@@ -74,7 +73,6 @@ func (g *graph) cycle(base, first int, list []int) {
 	}
 }
 
-// endregion valiant
 
 // A graph is a square matrix of weights that can grow.
 type graph struct{ m [][]int64 }
@@ -106,7 +104,6 @@ func ZeroOne(m [][]int64, bits int) [][]int64 {
 	return g.m
 }
 
-// region weight
 
 // weight joins u to v with the weight w by arcs of the weight 1. The vertices a_k, ..., a_0 form a
 // chain with two ways from a_i to a_(i-1), so there are 2^i ways from a_i to a_0.
@@ -134,4 +131,3 @@ func (g *graph) weight(u, v int, w uint64) {
 	}
 }
 
-// endregion weight

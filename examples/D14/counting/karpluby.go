@@ -12,7 +12,6 @@ type Term struct{ Pos, Neg uint64 }
 
 func (t Term) holds(a uint64) bool { return a&t.Pos == t.Pos && a&t.Neg == 0 }
 
-// region karp-luby
 
 // KarpLuby estimates the number of assignments of n <= 50 bits that fulfil at least one term. It
 // takes 8 m e^2 samples for m terms, and the error is at most 1/e with probability at least 3/4.
@@ -46,7 +45,6 @@ func KarpLuby(n int, terms []Term, e int, rng *rand.Rand) float64 {
 	return float64(box) * float64(hits) / float64(samples)
 }
 
-// endregion karp-luby
 
 // assignment puts the bits of z on the variables that do not occur in the term.
 func (t Term) assignment(z uint64) uint64 {

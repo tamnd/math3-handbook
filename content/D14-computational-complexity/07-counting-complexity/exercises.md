@@ -45,7 +45,7 @@ Use @exr:shrp-independent-sets to show that the number of satisfying assignments
 :::
 
 ::: exercise exr:shrp-naive {level=2}
-Let $\varphi = (x_1 \wedge \dots \wedge x_{40}) \vee (x_{41} \wedge \dots \wedge x_{80})$. (a) Compute $s$. (b) We draw a million uniform assignments of the $80$ variables. Bound the probability that one of them satisfies $\varphi$. (c) How many samples does @thm:shrp-karp-luby need for an error of $10$ percent?
+Let $\varphi = (x_1 \wedge \dots \wedge x_{40}) \vee (x_{41} \wedge \dots \wedge x_{80})$. (a) Compute the number $s$ of its satisfying assignments. (b) We draw a million uniform assignments of the $80$ variables. Bound the probability that one of them satisfies $\varphi$. (c) How many samples does @thm:shrp-karp-luby need for an error of $10$ percent?
 :::
 
 ::: exercise exr:shrp-boxes {level=2}

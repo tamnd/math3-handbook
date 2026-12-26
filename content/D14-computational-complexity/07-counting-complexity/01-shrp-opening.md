@@ -40,15 +40,13 @@ First let there be at most one arc from $i$ to $j$ for all $i, j$. A cycle cover
 The directed graph of the matrix in @eq:shrp-three, and its three cycle covers.
 :::
 
-So one number counts matchings and cycle covers. The proof of Valiant's theorem in @sec:shrp-valiant uses the covers.
-
 ## How fast can we compute it?
 
 Elimination finds the determinant of a matrix with $100$ rows with fewer than a million multiplications. It uses that a multiple of one row, added to another row, does not change the determinant. This is false for the permanent: subtract the first row of the matrix of ones from the second, and the permanent changes from $n!$ to $0$.
 
 H. J. Ryser found a better formula than @eq:shrp-permanent in 1963 [@ryser1963]:
 $$ \operatorname{perm} M = \sum_{S \subseteq \{1, \dots, n\}} (-1)^{n - |S|} \prod_{i=1}^{n} \sum_{j \in S} m_{ij} \qquad (n \geq 1) . $$ {#eq:shrp-ryser}
-@exr:shrp-ryser asks for a proof. The program goes through the sets $S$ in an order in which only one column changes at each step.
+@exr:shrp-ryser asks for a proof.
 
 ```go file=examples/D14/counting/permanent.go region=ryser
 // Permanent uses Ryser's formula: the sum over the sets S of columns of (-1)^(n-|S|) times the
@@ -81,11 +79,11 @@ func Permanent(m [][]int64) int64 {
 }
 ```
 
-This takes about $2n \cdot 2^n$ additions and multiplications. For $n = 20$ the result comes at once. For $n = 100$ there are $2^{100} \approx 1.27 \cdot 10^{30}$ sets $S$, and a computer that treats $10^{12}$ sets in each second needs $4 \cdot 10^{10}$ years.
+This takes about $2n \cdot 2^n$ additions and multiplications. For $n = 100$ there are $2^{100} \approx 1.27 \cdot 10^{30}$ sets $S$, and a computer that treats $10^{12}$ sets in each second needs $4 \cdot 10^{10}$ years.
 
 ## When signs help
 
-Sometimes a determinant can count after all. Take a board with $2$ rows and $n$ columns. A domino covers two adjacent squares. Let $x_i$ be the white square and $y_i$ the black square of column $i$. Then $x_i$ is adjacent to $y_j$ if and only if $|i - j| \leq 1$. So the number of tilings by dominoes is the permanent of the matrix with $m_{ij} = 1$ for $|i - j| \leq 1$ and $0$ elsewhere. Now change each entry above the diagonal from $1$ to $-1$. Expansion along the last row (@prop:cofactor-expansion) gives for the determinant $d_n$ of the new matrix
+Sometimes a determinant can count. Take a board with $2$ rows and $n$ columns. A domino covers two adjacent squares. Let $x_i$ be the white square and $y_i$ the black square of column $i$. Then $x_i$ is adjacent to $y_j$ if and only if $|i - j| \leq 1$. So the number of tilings by dominoes is the permanent of the matrix with $m_{ij} = 1$ for $|i - j| \leq 1$ and $0$ elsewhere. Now change each entry above the diagonal from $1$ to $-1$. Expansion along the last row (@prop:cofactor-expansion) gives for the determinant $d_n$ of the new matrix
 $$ d_n = d_{n-1} - 1 \cdot (-1) \cdot d_{n-2} = d_{n-1} + d_{n-2} , \qquad d_0 = d_1 = 1 . $$
 The number of tilings has the same recurrence, since the last column has one vertical domino or belongs to two horizontal ones. So the determinant counts the tilings. For $n = 10$ both numbers are $89$.
 

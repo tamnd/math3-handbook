@@ -10,7 +10,7 @@ L. J. Stockmeyer treated approximate counting in 1983 [@stockmeyer1983]. The the
 
 ## Where it goes
 
-In Chapter 8 the class $\mathrm{PP}$ and @sec:shrp-toda give an upper bound for quantum computers. Chapter 10 uses the polynomial of @sec:shrp-zero-one in its interactive proofs, and random equations as in @sec:shrp-approximate to show that a set is large. The volume on Markov chains and mixing (P13) treats chains like the one in the Link.
+In Chapter 8 the class $\mathrm{PP}$ and @sec:shrp-toda give an upper bound for quantum computers. Chapter 10 uses the polynomial of @sec:shrp-zero-one in its interactive proofs, and random equations as in @sec:shrp-approximate to show that a set is large.
 
 ## Other books
 

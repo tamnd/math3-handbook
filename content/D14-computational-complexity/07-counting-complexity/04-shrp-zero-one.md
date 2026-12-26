@@ -2,13 +2,13 @@
 title: Entries 0 and 1
 ---
 
-A matrix with the entries $0$ and $1$ is a bipartite graph. Its permanent counts the perfect matchings, and there is nothing to cancel. The hardness stays.
+For a matrix with the entries $0$ and $1$ nothing cancels in the permanent. The hardness stays.
 
 ::: theorem thm:shrp-zero-one (Valiant) {lean="none: Mathlib has the permanent, but no reductions in polynomial time"}
 The permanent of matrices with entries $0$ and $1$ is #P-complete. So the number of perfect matchings of a bipartite graph is #P-complete.
 :::
 
-This is [[valiant-permanent-theorem|**Valiant's theorem on the permanent**]] [@valiant1979]. The proof changes the matrix $M_\varphi$ in two steps. First we compute modulo a power of $2$ that is larger than the result. Then $-1$ becomes a large positive number. Second, we write large weights in binary and build them from arcs of weight $1$.
+This is [[valiant-permanent-theorem|**Valiant's theorem on the permanent**]] [@valiant1979]. The proof changes the matrix $M_\varphi$ in two steps. Modulo a large power of $2$ the entry $-1$ becomes a large positive number. Then large weights are built from arcs of weight $1$.
 
 ## Weights from single arcs
 
@@ -29,12 +29,9 @@ Look at the covers of the new graph. No cycle lies completely in the new vertice
 ::: proof {of=thm:shrp-zero-one}
 By @ex:shrp-members the function is in $\mathrm{\#P}$. By @thm:shrp-sharp-sat it is enough to find the number $s$ of satisfying assignments of a formula $\varphi$ with $m \geq 1$ clauses of three literals. If $d$ variables occur in no clause, remove them and multiply the result by $2^d$ at the end. So let each of the $n$ variables occur in a clause, and $n \leq 3m$.
 
-*The modulus.* We have $s \leq 2^n \leq 2^{3m}$, so $0 \leq 4^{3m} s \leq 2^{9m}$. Put $N = 9m + 1$. Then $4^{3m} s$ is less than $2^N$. Let $M'$ be the matrix $M_\varphi$ with $2^N - 1$ in the place of each $-1$. A permanent is a sum of products of entries, so
-$$ \operatorname{perm} M' \equiv \operatorname{perm} M_\varphi = 4^{3m} s \pmod{2^N} . $$
+*The modulus.* We have $s \leq 2^n \leq 2^{3m}$, so $0 \leq 4^{3m} s \leq 2^{9m}$. Put $N = 9m + 1$. Then $4^{3m} s$ is less than $2^N$. Let $M'$ be the matrix $M_\varphi$ with $2^N - 1$ in the place of each $-1$. A permanent is a sum of products of entries, so $\operatorname{perm} M' \equiv \operatorname{perm} M_\varphi = 4^{3m} s$ modulo $2^N$.
 
-*The weights.* All entries of $M'$ are at least $0$. Replace each entry $w \geq 2$ with the chain of @lem:shrp-weights. The result is a matrix $M''$ with the entries $0$ and $1$ and $\operatorname{perm} M'' = \operatorname{perm} M'$. An entry $2^N - 1$ needs $2N - 1 = 18m + 1$ new vertices, and an entry $2$ or $3$ needs three. Each of the $3m$ junctions has three entries $-1$, one entry $2$ and one entry $3$. No other entry is more than $1$, since each variable occurs. So $M''$ has at most
-$$ 19m + n + 3m \, (3(18m + 1) + 6) $$
-rows, a polynomial in $m$.
+*The weights.* All entries of $M'$ are at least $0$. Replace each entry $w \geq 2$ with the chain of @lem:shrp-weights. The result is a matrix $M''$ with the entries $0$ and $1$ and $\operatorname{perm} M'' = \operatorname{perm} M'$. An entry $2^N - 1$ needs $2N - 1 = 18m + 1$ new vertices, and an entry $2$ or $3$ needs three. Each of the $3m$ junctions has three entries $-1$, one entry $2$ and one entry $3$. No other entry is more than $1$, since each variable occurs. So $M''$ has at most $19m + n + 3m \, (3(18m + 1) + 6)$ rows, a polynomial in $m$.
 
 *The answer.* Ask for $\operatorname{perm} M''$, take the remainder modulo $2^N$, and divide by $4^{3m}$. The result is $s$.
 :::
@@ -43,11 +40,11 @@ rows, a polynomial in $m$.
 For $x_1 \vee x_2 \vee x_3$ we have $m = 1$ and $N = 10$. An entry $1023$ needs $19$ new vertices, so $M''$ has $19 + 3 \cdot (3 \cdot 19 + 6) = 208$ rows. Its permanent has $58$ binary digits. The last ten are $0111000000$, which is $448 = 64 \cdot 7$.
 :::
 
-This reduction is not parsimonious: the count $s$ stands in the middle of the binary digits of $\operatorname{perm} M''$, and other digits stand before it. If there were a parsimonious reduction from $\mathrm{\#3SAT}$ to the permanent of matrices with entries $0$ and $1$, then $\mathrm{P} = \mathrm{NP}$: a formula would be satisfiable exactly if a bipartite graph has a perfect matching, and this is decided in polynomial time.
+This reduction is not parsimonious, since other digits stand before the count $s$. If there were a parsimonious reduction from $\mathrm{\#3SAT}$ to the permanent of matrices with entries $0$ and $1$, then $\mathrm{P} = \mathrm{NP}$: a formula would be satisfiable exactly if a bipartite graph has a perfect matching, and this is decided in polynomial time.
 
 ## A random line
 
-Hardness means that a few matrices are difficult. R. J. Lipton found that for the permanent modulo a prime an algorithm for most matrices gives one for all [@lipton1991]. Let $\mathbb{F}_p$ be the field with $p$ elements for a prime $p$.
+For the permanent modulo a prime an algorithm for most matrices gives one for all. This is due to R. J. Lipton [@lipton1991]. Let $\mathbb{F}_p$ be the field with $p$ elements for a prime $p$.
 
 ::: theorem thm:shrp-lipton (Lipton) {lean="none: a statement about random matrices; the last step is Lagrange.interpolate in Mathlib"}
 Let $n \geq 1$, let $p > n + 1$ be a prime, and let $\beta$ be a function that agrees with the permanent on all $n \times n$ matrices over $\mathbb{F}_p$ except a fraction $\delta$ of them. Let $A$ be any $n \times n$ matrix over $\mathbb{F}_p$. Choose $R$ uniformly among all these matrices, and put $v_t = \beta(A + tR)$ for $t = 1, \dots, n + 1$. Then
@@ -62,7 +59,7 @@ A line of matrices over $\mathbb{F}_5$ with the permanents of its five points. T
 :::
 
 ::: proof
-For $t \neq 0$ in $\mathbb{F}_p$ the map $R \mapsto A + tR$ is a bijection of the set of all $n \times n$ matrices. So $A + tR$ is uniform. The numbers $1, \dots, n + 1$ are not $0$ in $\mathbb{F}_p$, since $p > n + 1$. So for each $t$ the value $v_t$ is wrong with probability $\delta$. By the union bound all $n + 1$ values are right with probability at least $1 - (n+1)\delta$. The matrices $A + tR$ for different $t$ are not independent, but the union bound does not need this.
+For $t \neq 0$ in $\mathbb{F}_p$ the map $R \mapsto A + tR$ is a bijection of the set of all $n \times n$ matrices. So $A + tR$ is uniform. The numbers $1, \dots, n + 1$ are not $0$ in $\mathbb{F}_p$, since $p > n + 1$. So for each $t$ the value $v_t$ is wrong with probability $\delta$. By the union bound all $n + 1$ values are right with probability at least $1 - (n+1)\delta$.
 
 Let all values be right. The function $h(t) = \operatorname{perm}(A + tR)$ is a sum of products of $n$ factors of the form $a + tr$, so it is a polynomial of degree at most $n$. The difference $h(t+1) - h(t)$ of a polynomial of degree $d \geq 1$ has a degree of at most $d - 1$, and the difference of a constant is $0$. So after $n + 1$ differences we get $0$:
 $$ \sum_{t=0}^{n+1} (-1)^{n+1-t} \binom{n+1}{t} \, h(t) = 0 . $$
@@ -74,8 +71,6 @@ Let $n = 3$ and $p = 5$, so $p > n + 1$. Take
 $$ A = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 0 \end{pmatrix} , \qquad R = \begin{pmatrix} 2 & 0 & 3 \\ 3 & 2 & 4 \\ 2 & 2 & 1 \end{pmatrix} . $$
 The permanents at $t = 1, 2, 3, 4$ are $2, 1, 3, 3$. The formula gives $4 \cdot 2 - 6 \cdot 1 + 4 \cdot 3 - 3 = 11 \equiv 1$. This is $\operatorname{perm} A = 1$.
 :::
-
-The theorem speaks about one prime. Several primes together give the permanent itself.
 
 ::: corollary cor:shrp-average (Hard on most matrices) {lean="none: a statement about machines with coins"}
 Let $M$ be a probabilistic machine in polynomial time that gets a prime $p$ and an $n \times n$ matrix over $\mathbb{F}_p$. Assume that for all $n \geq 1$ and all primes $p$ with $n + 1 < p \leq 32n^2$, it finds the permanent of a uniformly random matrix with probability at least $1 - \frac{1}{4(n+1)}$. Then a probabilistic machine in polynomial time computes the permanent of each matrix with entries $0$ and $1$ with probability at least $\frac23$.
@@ -89,13 +84,11 @@ With @thm:shrp-zero-one this says: if the permanent is easy for most matrices, t
 
 The permanent has a second property of this kind. A function is [[downward-self-reducible|**downward self-reducible**]] if a machine computes it in polynomial time from its own values at shorter words. For the permanent we expand along the first row:
 $$ \operatorname{perm} M = \sum_{j=1}^{n} m_{1j} \operatorname{perm} M_{1j} , $$ {#eq:shrp-expand}
-where $M_{1j}$ is $M$ without the row $1$ and the column $j$. This follows from @eq:shrp-permanent if we sort the permutations by $j = \sigma(1)$. So $n$ questions about matrices with $n - 1$ rows are enough. All $M_{1j}$ have entries of the same kind as $M$. Chapter 10 uses both properties.
+where $M_{1j}$ is $M$ without the row $1$ and the column $j$. This follows from @eq:shrp-permanent if we sort the permutations by $j = \sigma(1)$. So $n$ questions about matrices with $n - 1$ rows are enough. Chapter 10 uses both properties.
 
 ## Permanents as determinants
 
-Can one use elimination after a change of the matrix? For two rows it works:
-$$ \operatorname{perm} \begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad + bc = \det \begin{pmatrix} a & -b \\ c & d \end{pmatrix} . $$
-@ex:shrp-no-signs shows that signs are not enough for three rows. We may take a larger matrix, whose entries are polynomials of degree at most $1$ in the entries $x_{ij}$, and ask for the least number of rows for which its determinant is $\operatorname{perm}(x_{ij})$. If this number were at most a polynomial in $n$, and the matrices were computable in polynomial time, then $\mathrm{P} = \mathrm{NP}$ would follow. We prove no lower bound here.
+For two rows a permanent becomes a determinant if we change one sign, and @ex:shrp-no-signs shows that signs are not enough for three rows. We may take a larger matrix, whose entries are polynomials of degree at most $1$ in the entries $x_{ij}$, and ask for the least number of rows for which its determinant is $\operatorname{perm}(x_{ij})$. If this number were at most a polynomial in $n$, and the matrices were computable in polynomial time, then $\mathrm{P} = \mathrm{NP}$ would follow.
 
 Three preprints of 2026 claim such bounds. None of them is refereed, and nothing in this book rests on them. The first, dated September 24, claims that over the complex numbers a determinant that equals the permanent of an $n \times n$ matrix needs at least a constant times $n^3$ rows, also if it only approximates the permanent [@openai2026aq]. The other two are dated November 24 and speak about circuits with the gates $+$ and $\times$. One claims that Valiant's classes $\mathrm{VP}$ and $\mathrm{VNP}$, which are models of $\mathrm{P}$ and $\mathrm{\#P}$ for polynomials [@valiant1979a], are different over every field [@openai2026as]. The other claims a lower bound for the circuits of the permanent that is larger than each polynomial, over fields of a characteristic other than $2$ [@openai2026ap].
 
