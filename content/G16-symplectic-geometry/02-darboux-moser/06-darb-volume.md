@@ -36,7 +36,27 @@ There is a version for a region with boundary. It asks for a map of a square wit
 
 The computer can follow the flow. The function below makes steps of the classical Runge-Kutta method for a density $f$ on the unit square. The path is $\mu_t = (f + t(1 - f))\,dx \wedge dy$, and $\beta = a\,dy - b\,dx$ is a primitive of $(1 - f)\,dx \wedge dy$. So the field is $-(a, b)/(f + t(1 - f))$, and the flow at the time $1$ has the determinant $f$.
 
-LISTING flow
+```go file=examples/G16/moser/moser.go region=flow
+// Map returns the image of (x, y) under Moser's flow at the time 1,
+// computed with n steps of the classical Runge-Kutta method.
+func Map(f, a, b Func, x, y float64, n int) (float64, float64) {
+    field := func(t, x, y float64) (float64, float64) {
+        m := f(x, y) + t*(1-f(x, y))
+        return -a(x, y) / m, -b(x, y) / m
+    }
+    h := 1 / float64(n)
+    for k := 0; k < n; k++ {
+        t := float64(k) * h
+        u1, v1 := field(t, x, y)
+        u2, v2 := field(t+h/2, x+h/2*u1, y+h/2*v1)
+        u3, v3 := field(t+h/2, x+h/2*u2, y+h/2*v2)
+        u4, v4 := field(t+h, x+h*u3, y+h*v3)
+        x += h / 6 * (u1 + 2*u2 + 2*u3 + u4)
+        y += h / 6 * (v1 + 2*v2 + 2*v3 + v4)
+    }
+    return x, y
+}
+```
 
 ::: check chk:darb-volume
 1. Give a diffeomorphism from the torus $\mathbb{R}^2/\mathbb{Z}^2$ with the form $dx \wedge dy$ to the torus $\mathbb{R}^2/(2\mathbb{Z} \times \frac12\mathbb{Z})$ with the form $dx \wedge dy$ that keeps the forms.

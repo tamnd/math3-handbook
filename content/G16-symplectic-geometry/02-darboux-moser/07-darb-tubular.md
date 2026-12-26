@@ -32,7 +32,7 @@ It remains to make $E$ one to one. Suppose that this fails for every $\varepsilo
 :::
 
 ::: figure fig:darb-tubular {fig=g16-darb-tubular width=0.95}
-The map $E$ for a curve $Q$ in a plane. Left: the bundle $N(\varepsilon)$, drawn as a strip around the zero section. Right: its image, a neighborhood of $Q$. Short vectors that are normal to $Q$ become short pieces of geodesics. In the flat plane these pieces are straight.
+The map $E$ near a piece of a curve $Q$ in a plane. Left: the bundle $N(\varepsilon)$, drawn as a strip around the zero section. Right: its image, a neighborhood of $Q$. Short vectors that are normal to $Q$ become short pieces of geodesics. In the flat plane these pieces are straight.
 :::
 
 G4 proved this for submanifolds of $\mathbb{R}^n$ and the normal spaces (@thm:vbd-tubular). In @fig:darb-tubular the curves of $E$ are straight, as in that case.

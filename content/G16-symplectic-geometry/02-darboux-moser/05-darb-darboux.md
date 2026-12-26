@@ -52,7 +52,7 @@ Moser's method with the primitive $\sigma = \frac13q^3dp$ of $q^2dq \wedge dp$ g
 :::
 
 ::: figure fig:darb-chart {fig=g16-darb-chart width=0.95}
-The second chart of @ex:darb-chart-by-hand. Left: the lines on which $Q$ or $P$ is constant, in the plane of $q$ and $p$. Right: the same lines in the plane of $Q$ and $P$. Each cell on the left has the area $\frac14$ for $\omega$, and so has each square on the right.
+The second chart of @ex:darb-chart-by-hand. Left: the lines on which $Q$ or $P$ is constant, in the plane of $q$ and $p$. Right: the same lines in the plane of $Q$ and $P$. Each cell on the left has the area $\frac14$ for $\omega$, and so has each square on the right. Two cells and their images are shaded.
 :::
 
 @fig:darb-chart shows what a Darboux chart does. All cells have the same area for $\omega$, but their shapes and their usual areas are different.

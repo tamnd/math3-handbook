@@ -53,7 +53,7 @@ The map $\psi = \varphi_1$ with $\psi^*\omega_1 = \omega_0$ is thus the inverse 
 :::
 
 ::: figure fig:darb-moser-flow {fig=g16-darb-moser-flow width=0.95}
-The torus of @ex:darb-torus as a square with $x$ to the right. Left: the field $X_1$ and the standard grid at the time $0$. Its eight strips have equal width. Right: the image of the grid under $\psi$ at the time $1$. Each strip has the area $\frac18$ for $\omega_1$. The strips are thin near $x = 0$, where the density $f_1$ is $\frac32$, and wide near $x = \frac12$, where it is $\frac12$.
+The torus of @ex:darb-torus as a square with $x$ to the right. The first and the fourth strip are shaded. Left: the field $X_1$ and the standard grid at the time $0$. Its eight strips have equal width. Right: the image of the grid under $\psi$ at the time $1$. Each strip has the area $\frac18$ for $\omega_1$. The strips are thin near $x = 0$, where the density $f_1$ is $\frac32$, and wide near $x = \frac12$, where it is $\frac12$.
 :::
 
 In @fig:darb-moser-flow the field points toward the line $x = 0$, where area has to be collected.

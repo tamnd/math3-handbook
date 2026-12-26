@@ -37,5 +37,5 @@ def chain(c):
         c.arrow(P[j], P[j + 1], color="series2", width=1.3)
     for p, l, pos in zip(P, ("x", None, None, None, "y"), ("left", "auto", "auto", "auto", "right")):
         c.point(p, l, pos=pos)
-    c.point(Y1, "y_1", pos="right")
+    c.point(Y1, "y_1", pos="left")
     c.label((5.3, -0.9), "M", pos="center")
