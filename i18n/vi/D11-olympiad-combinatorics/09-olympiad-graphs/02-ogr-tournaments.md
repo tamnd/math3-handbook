@@ -1,7 +1,7 @@
 ---
 title: "Giải đấu và vua"
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/02-ogr-tournaments.md
-source_hash: "5cc9e595"
+source_hash: "394470b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Trong mọi giải đấu, một người chơi có điểm số lớn nhất l�
 
 ::: proof
 Cho $x$ có điểm số lớn nhất, và giả sử có một người chơi $w$ không tới được từ $x$ trong nhiều nhất hai bước. Khi đó $w \to x$, vì nếu không thì $x \to w$. Cho $z$ là một người chơi mà $x$ thắng. Nếu $z \to w$, thì $x \to z \to w$, một lộ trình hai bước. Vậy $w \to z$ với mỗi người trong $s(x)$ người chơi $z$ mà $x$ thắng. Cùng với $w \to x$, điều này cho $s(w) \ge s(x) + 1$. Điều này mâu thuẫn với cách chọn $x$.
+:::
+
+::: lean prop:ogr-king
 :::
 
 H. G. Landau tìm ra sự kiện này năm 1953, trong một nghiên cứu về việc con vật nào lấn át con vật nào trong một bầy [@landau1953]. Chứng minh là [[extremal-principle|nguyên lý cực hạn]] của Chương 4 đang vận hành: ta chọn người chơi có điểm số lớn nhất, và một phản ví dụ sẽ cho một điểm số lớn hơn. @fig:ogr-king cho thấy một vua và chứng minh.

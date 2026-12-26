@@ -1,7 +1,7 @@
 ---
 title: Tính ổn định
 source: content/A1-linear-algebra/09-markov-graphs-odes/06-stability.md
-source_hash: "e3eb867c"
+source_hash: "47960aa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một con lắc treo thẳng xuống sẽ trở lại sau một cú đẩy nhẹ
 
 ::: definition def:stable (Ổn định)
 Hệ $\mathbf{x}' = A\mathbf{x}$ được gọi là **ổn định** nếu mọi nghiệm đều thỏa $\mathbf{x}(t) \to \mathbf{0}$ khi $t \to \infty$. Phép lặp $\mathbf{u}_{k+1} = A\mathbf{u}_k$ được gọi là ổn định nếu mọi nghiệm đều thỏa $\mathbf{u}_k \to \mathbf{0}$ khi $k \to \infty$.
+:::
+
+::: lean def:stable
 :::
 
 Nhiều sách gọi tính chất này là “ổn định tiệm cận”, và dành từ “ổn định” cho tính chất yếu hơn là các nghiệm luôn bị chặn. Với một ma trận chéo hóa được, câu trả lời nằm trong @eq:dyn-solution và @eq:eig-recurrence. Ta cho phép trị riêng và vectơ riêng phức, và dùng hàm mũ phức $e^{(a+bi)t} = e^{at}(\cos bt + i\sin bt)$. Độ lớn của nó là $|e^{(a+bi)t}| = e^{at}$, vì $\cos^2 bt + \sin^2 bt = 1$. Với định nghĩa này, $(e^{\lambda t})' = \lambda e^{\lambda t}$ cũng đúng với $\lambda$ phức, và @prop:dyn-diagonalizable vẫn đúng với số phức.
@@ -43,6 +46,9 @@ Một hệ thực $2 \times 2$ $\mathbf{x}' = A\mathbf{x}$ ổn định khi và 
 
 ::: proof
 Nếu các trị riêng là thực, cả hai đều âm khi và chỉ khi tổng của chúng $\operatorname{tr} A$ âm và tích của chúng $\det A$ dương. Nếu chúng là $a \pm bi$ với $b \ne 0$ thì $\operatorname{tr} A = 2a$ và $\det A = a^2 + b^2 > 0$, và phần thực $a$ âm khi và chỉ khi $\operatorname{tr} A < 0$. Các ma trận có trị riêng kép $\lambda$ mà không chéo hóa được có $\operatorname{tr} A = 2\lambda$ và $\det A = \lambda^2$, và chúng ổn định khi và chỉ khi $\lambda < 0$, theo nhận xét sau @prop:stability.
+:::
+
+::: lean cor:dyn-trace-det
 :::
 
 @fig:trace-det-stability đặt bốn loại chân dung pha của @sec:linear-odes lên mặt phẳng vết-định thức của @fig:trace-det-plane. Bên dưới trục $\det A = 0$ là các điểm yên ngựa. Bên trên trục đó, parabol $\det A = (\operatorname{tr} A)^2/4$ ngăn cách các nút với các tiêu điểm, và nửa trục $\det$ dương chứa các tâm. Các hệ ổn định lấp đầy góc phần tư bên trái phía trên trục.

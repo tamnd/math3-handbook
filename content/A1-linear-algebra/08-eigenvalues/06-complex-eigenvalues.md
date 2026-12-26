@@ -42,6 +42,9 @@ Let $A$ be a real $n \times n$ matrix. If $A\mathbf{v} = \lambda\mathbf{v}$ with
 Take the conjugate of both sides of $A\mathbf{v} = \lambda\mathbf{v}$. The left side gives $\overline{A\mathbf{v}} = A\bar{\mathbf{v}}$ because $A$ is real. The right side gives $\bar{\lambda}\bar{\mathbf{v}}$. And $\bar{\mathbf{v}} \neq \mathbf{0}$.
 :::
 
+::: lean prop:eig-conjugate
+:::
+
 By @thm:fta-conjugate-roots the pairs also have the same algebraic multiplicity. A real $3 \times 3$ matrix has either three real eigenvalues or one real eigenvalue and one conjugate pair. In both cases it has at least one real eigenvalue, so it has a real eigenvector. A real map of space always has an axis that it keeps, and a rotation of space turns about such an axis.
 
 ## Rotation and scaling
@@ -63,6 +66,9 @@ $$ A\mathbf{x} + iA\mathbf{y} = (a - bi)(\mathbf{x} + i\mathbf{y}) = (a\mathbf{x
 Since $A\mathbf{x}$ and $A\mathbf{y}$ are real, $A\mathbf{x} = a\mathbf{x} + b\mathbf{y}$ and $A\mathbf{y} = -b\mathbf{x} + a\mathbf{y}$. The columns of $PC$ are $a\mathbf{x} + b\mathbf{y}$ and $-b\mathbf{x} + a\mathbf{y}$, so $AP = PC$.
 
 It remains to show that $\mathbf{x}$ and $\mathbf{y}$ are independent. Suppose not. Then both are multiples of one real vector $\mathbf{u} \neq \mathbf{0}$, say $\mathbf{x} = s\mathbf{u}$ and $\mathbf{y} = t\mathbf{u}$, and $\mathbf{v} = (s + it)\mathbf{u}$ with $s + it \neq 0$. Divide $A\mathbf{v} = \lambda\mathbf{v}$ by $s + it$ to get $A\mathbf{u} = \lambda\mathbf{u}$. The left side is real. The imaginary part of the right side is $-b\mathbf{u} \neq \mathbf{0}$. This is a contradiction, so $P$ is invertible and $A = PCP^{-1}$.
+:::
+
+::: lean prop:eig-real-form
 :::
 
 ::: example ex:eig-real-form (A spiral)

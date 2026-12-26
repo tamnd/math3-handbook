@@ -1,7 +1,7 @@
 ---
 title: Câu hỏi
 source: content/A3-groups/05-sylow/01-syl-question.md
-source_hash: "d11599d7"
+source_hash: "c5e592af"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ Vậy $p^k$ là lũy thừa lớn nhất của $p$ chia hết $|G|$. Một nhóm
 Cho $|G| = p^k m$ với $p \nmid m$. Một **p-nhóm con Sylow** của $G$ là một nhóm con cấp $p^k$. Ta viết $\operatorname{Syl}_p(G)$ cho tập các $p$-nhóm con Sylow của $G$.
 :::
 
+::: lean def:syl-sylow-subgroup
+:::
+
 ::: definition def:syl-number (Số nhóm con Sylow)
 **Số p-nhóm con Sylow** của $G$ là $n_p = |\operatorname{Syl}_p(G)|$. Khi nhóm không rõ từ ngữ cảnh, ta viết $n_p(G)$.
+:::
+
+::: lean def:syl-number
 :::
 
 Nếu $p$ không chia hết $|G|$ thì $k = 0$, $p$-nhóm con Sylow duy nhất là $\{e\}$ và $n_p = 1$. Các số nguyên tố đáng quan tâm là các số nguyên tố chia hết $|G|$. Mỗi số đó cho một nhóm con Sylow, nên $|G|$ được cắt thành các lũy thừa nguyên tố của nó, với một nhóm con cho mỗi phần (@fig:syl-order-bars).

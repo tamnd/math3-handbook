@@ -27,10 +27,16 @@ when the limit exists in $\mathbb{R}$.
 The integrals $\int_{-\infty}^b f$ and $\int_a^b f$ for a function on $[a, b)$ are defined in the same way, with $a \to -\infty$ and with $c \to b^-$.
 :::
 
+::: lean def:improper-integral
+:::
+
 The limits are limits of functions of $b$ and of $c$, as in @def:limit-at-infinity and @def:one-sided-limit. If $f$ is integrable on $[a, b]$ in the sense of Chapter 10, then @eq:tech-improper-singular gives the same number as the Riemann integral. Indeed $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ for a bound $B$ of $\lvert f \rvert$.
 
 ::: definition def:improper-converges (Convergence of an improper integral)
 An improper integral *converges* when the limit in @def:improper-integral exists in $\mathbb{R}$, and it *diverges* otherwise. If the integral of $\lvert f \rvert$ converges, then the integral of $f$ converges *absolutely*. If $f$ is improper at both ends of an interval $(a, b)$, where $a$ may be $-\infty$ and $b$ may be $\infty$, choose a point $m \in (a, b)$. Then $\int_a^b f$ converges when $\int_a^m f$ and $\int_m^b f$ both converge, and its value is their sum.
+:::
+
+::: lean def:improper-converges
 :::
 
 The value in the last part does not depend on $m$, by the additivity of the integral (@thm:integral-properties). The same rule splits an interval at an inner point where $f$ is unbounded.
@@ -81,6 +87,9 @@ Let $f$ be integrable on $[a, b]$ for each $b > a$. If $\int_a^\infty \lvert f \
 
 ::: proof
 The function $\lvert f \rvert$ is integrable on each $[a, b]$ by @thm:integral-properties, and so is $f + \lvert f \rvert$. We have $0 \le f + \lvert f \rvert \le 2 \lvert f \rvert$. By @prop:improper-comparison, $\int_a^\infty (f + \lvert f \rvert)$ converges. Then $\int_a^b f = \int_a^b (f + \lvert f \rvert) - \int_a^b \lvert f \rvert$ has a limit as $b \to \infty$. The bound follows from $-\lvert f \rvert \le f \le \lvert f \rvert$ and the order property, in the limit.
+:::
+
+::: lean prop:tech-absolute-convergence
 :::
 
 ::: example ex:tech-comparisons (Comparisons)

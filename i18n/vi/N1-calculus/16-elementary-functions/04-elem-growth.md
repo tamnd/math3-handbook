@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng
 source: content/N1-calculus/16-elementary-functions/04-elem-growth.md
-source_hash: "9625c78b"
+source_hash: "89db561a"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \frac{\ln x}{x^a} = \frac{t}{a e^t} , $$
 và biểu thức này dần tới 0 theo @prop:exp-dominates-polynomials với $n = 1$. Với giới hạn thứ hai, đặt $x = 1/y$. Khi đó $x^a \ln x = -(\ln y)/y^a$, và $y \to \infty$ khi $x \to 0^+$.
 :::
 
+::: lean prop:elem-log-slow
+:::
+
 Vậy $\ln x$ tăng chậm hơn $\sqrt x$, và chậm hơn cả $x^{0.01}$. Một lần nữa, giới hạn đến muộn. Tại $x = 10^{100}$, ta có $\ln x = 230.3$, trong khi $x^{0.01} = 10$. Hai hàm gặp nhau gần $x = 1.3 \times 10^{281}$, tại đó $\ln x = 647.3$. Giới hạn $x \ln x \to 0$ khi $x \to 0^+$ cho $x^x = e^{x \ln x}$ một giá trị tại $0^+$: nó dần tới $e^0 = 1$.
 
 ## Một giới hạn cho exp
@@ -58,6 +61,9 @@ $$ \lim_{n \to \infty} \Bigl( 1 + \frac{x}{n} \Bigr)^n = e^x . $$
 Với $x = 0$, cả hai vế đều bằng 1. Cho $x \ne 0$ và $n > |x|$, để $1 + x/n > 0$. Khi đó
 $$ \Bigl( 1 + \frac{x}{n} \Bigr)^n = \exp\Bigl( n \ln\Bigl(1 + \frac xn\Bigr) \Bigr) , \qquad n \ln\Bigl(1 + \frac xn\Bigr) = x \cdot \frac{\ln(1 + h_n) - \ln 1}{h_n} , $$
 với $h_n = x/n \to 0$ và $h_n \ne 0$. Theo @thm:elem-log-derivative, thương dần tới $\ln' 1 = 1$, nên số mũ dần tới $x$. Vì $\exp$ liên tục, @cor:cont-sequential cho giới hạn $e^x$.
+:::
+
+::: lean prop:elem-exp-limit
 :::
 
 Với $x = 1$, đây là một chứng minh mới của @prop:elem-exp-one, khi ta đã biết $\ln$ khả vi. Với $x = -1$, nó nói rằng $(1 - 1/n)^n \to 1/e = 0.367879$. Sự hội tụ này chậm: với $n = 100$, giá trị là $0.366032$.

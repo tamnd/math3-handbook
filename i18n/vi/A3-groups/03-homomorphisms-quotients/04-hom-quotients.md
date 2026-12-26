@@ -1,7 +1,7 @@
 ---
 title: Nhóm thương
 source: content/A3-groups/03-homomorphisms-quotients/04-hom-quotients.md
-source_hash: "f0381b99"
+source_hash: "226555fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,14 @@ Phần tử $b^{-1}nb$ nằm trong $N$ do tính chuẩn tắc, nên $a'b' \in ab
 2. Các tiên đề suy ra từ các tiên đề của $G$: $(aN)\big((bN)(cN)\big) = a(bc)N = (ab)cN = \big((aN)(bN)\big)(cN)$, $(eN)(aN) = aN = (aN)(eN)$, và $(aN)(a^{-1}N) = eN = (a^{-1}N)(aN)$. Cấp là số lớp kề, và định lý Lagrange (@thm:cos-lagrange) cho $|G|/|N|$.
 :::
 
+::: lean prop:hom-quotient-group
+:::
+
 ::: definition def:hom-quotient-group (Nhóm thương)
 Cho $N$ là một nhóm con chuẩn tắc của $G$. Nhóm $G/N$ ở @prop:hom-quotient-group là **nhóm thương** của $G$ theo $N$, đọc là “$G$ modulo $N$”. Ánh xạ $\pi : G \to G/N$, $\pi(a) = aN$, là ánh xạ thương.
+:::
+
+::: lean def:hom-quotient-group
 :::
 
 Ánh xạ thương là một đồng cấu, vì $\pi(ab) = abN = (aN)(bN)$. Nó là toàn ánh, và hạt nhân của nó là tập các $a$ với $aN = N$, tức là $N$. Cùng với @prop:hom-kernel-normal, điều này cho một mô tả thứ hai của các nhóm con chuẩn tắc: chúng chính là các hạt nhân của các đồng cấu.

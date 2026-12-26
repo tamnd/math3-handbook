@@ -22,6 +22,9 @@ You know fractions from school. Here is the definition that we use in proofs.
 A real number $x$ is a **rational number** if there are integers $p$ and $q$ with $q \ne 0$ and $x = \frac{p}{q}$. A real number that is not rational is an **irrational number**. We write $\mathbb{Q}$ for the set of the rational numbers.
 :::
 
+::: lean def:pf-rational
+:::
+
 So $\frac34$, $-5 = \frac{-5}{1}$ and $0.125 = \frac18$ are rational. One rational number has many forms: $\frac34 = \frac68 = \frac{-9}{-12}$. If $p$ and $q$ are both even, then we can cancel a 2 from both of them. The new denominator is half of the old one, so after some steps the cancelling stops. Then $p$ and $q$ are not both even. So each rational number is $\frac{p}{q}$ with integers $p$ and $q$ that are not both even.
 
 Are there real numbers that are not rational? Draw a square with side 1, as in @fig:pf-square-diagonal. By the theorem of Pythagoras its diagonal $d$ has $d^2 = 1^2 + 1^2 = 2$. So $d = \sqrt2$. The second panel shows the same fact without Pythagoras: the square on the diagonal is made of four halves of the unit square.

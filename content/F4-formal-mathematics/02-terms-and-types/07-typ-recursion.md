@@ -64,6 +64,9 @@ theorem F4.nat_rec_unique {α : Type} (z : α) (s : ℕ → α → α)
 ```
 :::
 
+::: lean thm:typ-nat-rec
+:::
+
 The factorial is `Nat.rec 1 (fun n r => (n + 1) * r)`. Lean builds the definition of `F4.fact` from the two cases, by the recursor, with a few steps between. A definition by recursor is short to state, but hard to read; the equations are easy to read. That is why you write the cases, and Lean writes the recursor.
 
 ## Induction is recursion into Prop

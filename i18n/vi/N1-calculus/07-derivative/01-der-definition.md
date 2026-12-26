@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm tại một điểm
 source: content/N1-calculus/07-derivative/01-der-definition.md
-source_hash: "56dbda04"
+source_hash: "9ee93c1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ khi giới hạn này tồn tại.
 
 ::: definition def:differentiable-at (Khả vi tại một điểm)
 Hàm $f$ **khả vi** tại $a$ khi giới hạn trong @eq:der-derivative tồn tại, nghĩa là khi $f$ có đạo hàm tại $a$.
+:::
+
+::: lean def:differentiable-at
 :::
 
 Đặt $x = a + h$, giới hạn trên trở thành
@@ -59,6 +62,9 @@ Cho $f$ khả vi tại $a$. **Tiếp tuyến** của đồ thị $f$ tại $(a, 
 $$ y = f(a) + f'(a)(x - a) . $$
 :::
 
+::: lean def:tangent-line
+:::
+
 Với $f(x) = x^3$ tại $a = 1$, tiếp tuyến là $y = 1 + 3(x - 1) = 3x - 2$. Nó còn cắt đồ thị ở một điểm khác: $x^3 - 3x + 2 = (x - 1)^2 (x + 2)$, nên đường thẳng và đồ thị gặp nhau tại $x = 1$ và tại $x = -2$. Nhân tử kép $(x - 1)^2$ là dấu hiệu đại số của một tiếp tuyến; Chương 9 làm chính xác điều này thành khái niệm cấp tiếp xúc.
 
 ::: pitfall pit:der-tangent-touch
@@ -71,6 +77,9 @@ Một hàm có thể có đạo hàm tại mọi điểm của một khoảng. K
 Cho $f$ xác định trên một khoảng mở $I$. Hàm $f$ **khả vi** trên $I$ khi nó khả vi tại mọi điểm của $I$. Khi đó hàm $f' : I \to \mathbb{R}$ nhận giá trị $f'(x)$ tại $x$ là đạo hàm của $f$ trên $I$. Trên một khoảng đóng $[a, b]$, hàm $f$ khả vi khi nó khả vi trên $(a, b)$ và các giới hạn một phía
 $$ f'_+(a) = \lim_{h \to 0^+} \frac{f(a + h) - f(a)}{h} , \qquad f'_-(b) = \lim_{h \to 0^-} \frac{f(b + h) - f(b)}{h} $$
 tồn tại. Đây là đạo hàm bên phải tại $a$ và đạo hàm bên trái tại $b$.
+:::
+
+::: lean def:differentiable-on
 :::
 
 Vậy $(x^2)' = 2x$ trên $\mathbb{R}$, và $(1/x)' = -1/x^2$ trên mỗi khoảng $(-\infty, 0)$ và $(0, \infty)$. Leibniz viết đạo hàm của $f$ là $\frac{df}{dx}$, và với $y = f(x)$ cũng viết là $\frac{dy}{dx}$. Ký hiệu này gợi lại tỉ sai phân, một thay đổi nhỏ của $f$ chia cho một thay đổi nhỏ của $x$, nhưng nó là một ký hiệu duy nhất chứ không phải một phân số. Theo ký hiệu này, $\frac{d}{dx} x^3 = 3x^2$ và $\frac{d}{dx}\sqrt x = \frac{1}{2\sqrt x}$ với $x > 0$.

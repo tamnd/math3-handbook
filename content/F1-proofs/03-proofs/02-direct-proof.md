@@ -8,8 +8,14 @@ The dots of @fig:pf-even-odd give the idea. To turn it into a proof we need word
 An integer $n$ is an **even integer** if there is an integer $k$ with $n = 2k$.
 :::
 
+::: lean def:even
+:::
+
 ::: definition def:odd (Odd integer)
 An integer $n$ is an **odd integer** if there is an integer $k$ with $n = 2k + 1$.
+:::
+
+::: lean def:odd
 :::
 
 Each definition is a statement with "there exists", as in @sec:for-all-there-exists. So to show that a number is even, you give a witness $k$. The number 14 is even, with the witness $k = 7$. The number 0 is even, with $k = 0$, and $-6$ is even, with $k = -3$. The number 7 is odd, with $k = 3$, since $7 = 2 \cdot 3 + 1$. The number $-3$ is odd, with $k = -2$, since $-3 = 2 \cdot (-2) + 1$.
@@ -51,6 +57,9 @@ $$ m + n = 2k + 1 + 2l + 1 = 2k + 2l + 2 = 2(k + l + 1) . $$
 The number $k + l + 1$ is an integer, because sums of integers are integers. So $m + n = 2j$ with the integer $j = k + l + 1$, and $m + n$ is even by @def:even.
 :::
 
+::: lean prop:sum-of-odds-even
+:::
+
 Compare the proof with @fig:pf-even-odd. The "$+1$" in $2k + 1$ is the spare dot, and the two "$+1$" together make the pair "$+2$". The algebra says the same thing as the picture, but it says it for all odd integers at once.
 
 ::: proposition prop:pf-odd-product (Odd times odd)
@@ -61,6 +70,9 @@ The product of two odd integers is odd.
 Let $m = 2k + 1$ and $n = 2l + 1$ with integers $k$ and $l$. Then
 $$ mn = (2k + 1)(2l + 1) = 4kl + 2k + 2l + 1 = 2(2kl + k + l) + 1 . $$
 Here $2kl + k + l$ is an integer, so $mn$ is odd.
+:::
+
+::: lean prop:pf-odd-product
 :::
 
 With $m = n$ the proposition says that the square of an odd integer is odd. In the same way, the product of an even integer with any integer is even: if $m = 2k$, then $mn = 2(kn)$.

@@ -1,7 +1,7 @@
 ---
 title: Tính liên tục đều
 source: content/N1-calculus/06-intervals/04-int-uniform.md
-source_hash: "26deb301"
+source_hash: "4ee9a98a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Sự khác biệt nằm ở thứ tự của các lượng từ. Tính liên t�
 ::: definition def:uniformly-continuous (Tính liên tục đều)
 Một hàm $f : D \to \mathbb{R}$ là **liên tục đều** trên $D$ khi với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho
 $$ |f(x) - f(y)| < \varepsilon \quad\text{với mọi } x, y \in D \text{ thỏa mãn } |x - y| < \delta . $$
+:::
+
+::: lean def:uniformly-continuous
 :::
 
 Một hàm liên tục đều thì liên tục tại mọi điểm: chỉ cần đặt $y = a$. Những ví dụ đầu tiên đến từ các cận dạng $|f(x) - f(y)| \le K|x - y|$, như trong @exr:cont-lipschitz; khi đó $\delta = \varepsilon/K$ dùng được.
@@ -55,6 +58,9 @@ Cho $f$ liên tục trên $[a, b]$. Khi đó $f$ liên tục đều trên $[a, b
 
 ::: proof
 Giả sử điều ngược lại. Theo @prop:int-not-uniform, có một $\varepsilon > 0$ và hai dãy $(x_n)$, $(y_n)$ trong $[a, b]$ với $x_n - y_n \to 0$ và $|f(x_n) - f(y_n)| \ge \varepsilon$. Theo @thm:bolzano-weierstrass, một dãy con $(x_{n_k})$ có giới hạn $c$, và $c \in [a, b]$ theo @prop:limit-preserves-le. Khi đó $y_{n_k} = x_{n_k} - (x_{n_k} - y_{n_k}) \to c - 0 = c$. Theo @cor:cont-sequential, cả $f(x_{n_k})$ và $f(y_{n_k})$ đều dần tới $f(c)$, nên hiệu của chúng dần tới 0. Điều này mâu thuẫn với $|f(x_{n_k}) - f(y_{n_k})| \ge \varepsilon$.
+:::
+
+::: lean thm:heine-cantor
 :::
 
 Ví dụ, $\sqrt x$ liên tục đều trên $[0, 1]$, mặc dù số $\delta = \varepsilon\sqrt a$ của @ex:cont-sqrt gợi ý điều ngược lại. Số $\delta$ đó chỉ là một cách chọn, không phải là số lớn nhất; gần 0, cách chọn $\delta = \varepsilon^2$ dùng được cho mọi điểm (@exr:int-sqrt-uniform). Định lý không cho công thức tính $\delta$, nhưng nó cho một sự bảo đảm. Nếu $f$ liên tục trên $[a, b]$ và ta có một bảng giá trị trên một lưới có bước $\delta$, thì mỗi giá trị của $f$ cách giá trị tại điểm lưới gần nhất không quá $\varepsilon$. Chương 10 dùng sự bảo đảm này để chứng minh rằng hàm liên tục có tích phân.

@@ -1,7 +1,7 @@
 ---
 title: Hàm số học
 source: content/T1-elementary-number-theory/05-arithmetic-functions/01-arf-functions.md
-source_hash: "28c7a294"
+source_hash: "9e2c91a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $n$ có bao nhiêu ước, tổng của chúng bằng bao nhiêu, có bao nhiêu
 
 ::: definition def:arf-arithmetic-function (Hàm số học)
 Một **hàm số học** là một hàm $f$ từ tập các số nguyên dương vào tập các số phức.
+:::
+
+::: lean def:arf-arithmetic-function
 :::
 
 Phần lớn các hàm của ta nhận giá trị nguyên. Trong chương này, $d \mid n$ dưới một dấu tổng hay dấu tích nghĩa là $d$ chạy qua các ước dương của $n$, và $p$ luôn chỉ một số nguyên tố.
@@ -41,6 +44,9 @@ Với một số nguyên dương $n$, đặt
 $$
 \mu(n) = \begin{cases} 1 & \text{if } n = 1, \\ (-1)^r & \text{if } n = p_1 p_2 \cdots p_r \text{ with distinct primes } p_i, \\ 0 & \text{if } p^2 \mid n \text{ for some prime } p. \end{cases}
 $$
+:::
+
+::: lean def:arf-mobius
 :::
 
 Hàm $\mu$ này là **hàm Möbius**. Nó bằng 0 trên các số có ước chính phương lớn hơn 1, và trên một số $n$ không có ước chính phương, nó bằng $(-1)^{\omega(n)}$. Vậy $\mu(2) = \mu(3) = -1$, $\mu(6) = 1$, $\mu(4) = 0$ và $\mu(30) = -1$. @fig:arf-mobius trong @sec:arf-mobius cho thấy các giá trị của nó đến 100.

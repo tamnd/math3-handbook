@@ -1,7 +1,7 @@
 ---
 title: Tích phân và tiêu chuẩn Riemann
 source: content/N1-calculus/10-riemann-integral/03-ri-definition.md
-source_hash: "8e722dda"
+source_hash: "a39d0f23"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Theo @lem:ri-lower-upper, mỗi tổng trên là một cận trên của tập m
 ::: definition def:ri-lower-upper-integral (Tích phân dưới và tích phân trên)
 Cho $f$ bị chặn trên $[a, b]$. **Tích phân dưới** và **tích phân trên** của $f$ trên $[a, b]$ là
 $$ \begin{gathered} L(f) = \sup \{ L(f, P) : P \text{ là một phân hoạch của } [a, b] \} , \\ U(f) = \inf \{ U(f, P) : P \text{ là một phân hoạch của } [a, b] \} . \end{gathered} $$
+:::
+
+::: lean def:ri-lower-upper-integral
 :::
 
 ::: proposition prop:ri-lower-le-upper (Tích phân dưới không vượt quá tích phân trên)
@@ -31,9 +34,15 @@ Diện tích mà ta muốn tìm nằm giữa mọi tổng dưới và mọi tổ
 Một hàm bị chặn $f$ trên $[a, b]$ là **khả tích Riemann** trên $[a, b]$ khi $L(f) = U(f)$. Ta cũng nói $f$ khả tích.
 :::
 
+::: lean def:riemann-integrable
+:::
+
 ::: definition def:riemann-integral (Tích phân Riemann)
 Nếu $f$ khả tích trên $[a, b]$, giá trị chung $L(f) = U(f)$ là **tích phân Riemann** của $f$ trên $[a, b]$, hay tích phân của $f$ từ $a$ đến $b$. Ta viết nó là
 $$ \int_a^b f \qquad\text{hoặc}\qquad \int_a^b f(x) \, dx . $$
+:::
+
+::: lean def:riemann-integral
 :::
 
 Trong cách viết thứ hai, $x$ là một biến câm, giống như chỉ số của một tổng: $\int_a^b f(x)\,dx$, $\int_a^b f(t)\,dt$ và $\int_a^b f(u)\,du$ là cùng một số. Ký hiệu $dx$ chỉ ra biến, và dấu $\int$ là một chữ S kéo dài, chữ đầu của “sum” (tổng). Leibniz chọn cả hai ký hiệu này vào năm 1675, để gợi nhớ một tổng của các số hạng $f(x) \cdot \Delta x$.
@@ -70,6 +79,9 @@ $$ 0 \le U(f) - L(f) \le U(f, P) - L(f, P) < \varepsilon . $$
 Vậy số $U(f) - L(f) \ge 0$ nhỏ hơn mọi số dương, nên nó bằng 0. Do đó $f$ khả tích.
 :::
 
+::: lean thm:riemann-criterion
+:::
+
 Tiêu chuẩn này thay hai số khó tính, $L(f)$ và $U(f)$, bằng một phân hoạch. Để chứng minh $f$ khả tích, ta tìm một phân hoạch có độ chênh nhỏ. @fig:ri-riemann-criterion vẽ các độ chênh của $x^2$: các dải nhạt có tổng diện tích $U - L$, và chúng mỏng dần khi $n$ tăng.
 
 ::: figure fig:ri-riemann-criterion {fig=n1-riemann-criterion width=1}
@@ -85,6 +97,9 @@ $$ \int_a^b f = \lim_{n \to \infty} L(f, P_n) = \lim_{n \to \infty} U(f, P_n) . 
 
 ::: proof
 Với $\varepsilon > 0$, có một $P_n$ có độ chênh nhỏ hơn $\varepsilon$, nên $f$ khả tích theo @thm:riemann-criterion. Gọi $I$ là tích phân. Khi đó $L(f, P_n) \le I \le U(f, P_n)$, nên $0 \le I - L(f, P_n) \le U(f, P_n) - L(f, P_n) \to 0$, và $L(f, P_n) \to I$ theo @thm:squeeze. Với các tổng trên, lập luận tương tự.
+:::
+
+::: lean cor:ri-sequence-of-partitions
 :::
 
 Chương trình Go dưới đây tính hai tổng của một hàm tăng với $n$ đoạn con bằng nhau, bằng số học hữu tỉ chính xác với `math/big`. Với một hàm tăng, cận dưới đúng trên một đoạn con là giá trị tại đầu mút trái và cận trên đúng là giá trị tại đầu mút phải, nên không cần tìm cận trên đúng nào cả.

@@ -1,7 +1,7 @@
 ---
 title: Ma trận xác định dương
 source: content/A1-linear-algebra/12-symmetric/04-positive-definite.md
-source_hash: "9c9b3879"
+source_hash: "81d3221a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Cái bát trong @fig:quadratic-surfaces đi lên theo mọi hướng từ điể
 Ma trận đối xứng $A$ là **xác định dương** khi $\mathbf{x}^{\mathsf T}A\mathbf{x} > 0$ với mọi vectơ $\mathbf{x} \neq \mathbf{0}$.
 :::
 
+::: lean def:positive-definite
+:::
+
 ::: definition def:positive-semidefinite (Ma trận nửa xác định dương)
 Ma trận đối xứng $A$ là **nửa xác định dương** khi $\mathbf{x}^{\mathsf T}A\mathbf{x} \ge 0$ với mọi vectơ $\mathbf{x}$.
+:::
+
+::: lean def:positive-semidefinite
 :::
 
 Các thuật ngữ xác định âm và nửa xác định âm có nghĩa tương tự với các bất đẳng thức đổi chiều, tức là $-A$ xác định dương hay nửa xác định dương. Một ma trận đối xứng có năng lượng nhận cả hai dấu là [không xác định dấu]{.idx}. Chẳng hạn, $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ xác định dương: $2x^2 + 2xy + 2y^2 = x^2 + y^2 + (x + y)^2$ dương trừ khi $x = y = 0$. Ma trận $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ nửa xác định dương nhưng không xác định dương, vì $(x + y)^2$ bằng 0 tại $(1, -1)$. Ma trận $\begin{bmatrix} 1 & 2 \\ 2 & 1 \end{bmatrix}$ không xác định dấu: năng lượng của nó bằng 6 tại $(1, 1)$ và bằng $-2$ tại $(1, -1)$. Các phần tử dương không làm cho một ma trận xác định dương.

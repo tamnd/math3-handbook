@@ -38,6 +38,9 @@ Let $B \geq 2$ and $L = \operatorname{lcm}(1, 2, \dots, B)$. Let $p$ be a prime 
 Each prime power $q^e$ that exactly divides $p - 1$ is at most $B$, so it divides $L$. Hence $p - 1 \mid L$, and $a^L \equiv 1 \pmod p$ by @thm:fermat-little.
 :::
 
+::: lean prop:prt-pollard-p-1
+:::
+
 ::: algorithm alg:prt-pollard-p-1 (Pollard's p - 1 method)
 1. given $n$ and a bound $B$, let $x = 3$
 2. for each prime $q \leq B$: let $q^e$ be the largest power of $q$ with $q^e \leq B$, and replace $x$ with $x^{q^e} \bmod n$

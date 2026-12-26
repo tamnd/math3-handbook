@@ -37,6 +37,9 @@ A linear map of $\mathcal{P}_3$ to $\mathcal{P}_2$ does not act on columns of nu
 Let $T \colon V \to W$ be linear. The **matrix of a linear map** $T$ in the bases $\mathcal{B}$ and $\mathcal{C}$ is the $m \times n$ matrix $[T]_{\mathcal{C}\mathcal{B}}$ whose column $j$ is the coordinate vector $[T\mathbf{v}_j]_{\mathcal{C}}$ of the image of $\mathbf{v}_j$.
 :::
 
+::: lean def:matrix-of-map
+:::
+
 So entry $(i, j)$ of $[T]_{\mathcal{C}\mathcal{B}}$ is the coefficient $a_{ij}$ in $T\mathbf{v}_j = a_{1j}\mathbf{w}_1 + \dots + a_{mj}\mathbf{w}_m$. The basis of the target is written first and the basis of the domain second, so that the two letters $\mathcal{B}$ stand side by side in the next formula. For an operator on $V$ we use the same basis twice and write $[T]_{\mathcal{B}}$ for $[T]_{\mathcal{B}\mathcal{B}}$. For a map of $\mathbb{R}^n$ to $\mathbb{R}^m$ in the standard bases, the coordinates of a vector are its entries, and $[T]_{\mathcal{C}\mathcal{B}}$ is the standard matrix of @thm:matrix-of-map.
 
 ::: proposition prop:matrix-coordinates (The matrix acts on coordinates)
@@ -46,6 +49,9 @@ $$ [T\mathbf{v}]_{\mathcal{C}} = [T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\ma
 
 ::: proof
 Let $[\mathbf{v}]_{\mathcal{B}} = (c_1, \dots, c_n)$, so $\mathbf{v} = \sum c_j\mathbf{v}_j$. By @eq:linear-combination-map, $T\mathbf{v} = \sum c_j\,T\mathbf{v}_j$. Coordinates respect sums and multiples by @prop:coordinates-linear, so $[T\mathbf{v}]_{\mathcal{C}} = \sum c_j\,[T\mathbf{v}_j]_{\mathcal{C}}$. This is the combination of the columns of $[T]_{\mathcal{C}\mathcal{B}}$ with the weights $c_j$, which is $[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$.
+:::
+
+::: lean prop:matrix-coordinates
 :::
 
 To apply $T$, we can now take coordinates, multiply by the matrix, and read the result in the basis $\mathcal{C}$. The matrix stores the whole map in $mn$ numbers.
@@ -73,6 +79,9 @@ $$ [S \circ T]_{\mathcal{D}\mathcal{B}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\ma
 
 ::: proof
 Column $j$ of the left side is $[S(T\mathbf{v}_j)]_{\mathcal{D}}$. By @eq:matrix-coordinates for $S$ and then for $T$, it is $[S]_{\mathcal{D}\mathcal{C}}\,[T\mathbf{v}_j]_{\mathcal{C}} = [S]_{\mathcal{D}\mathcal{C}}\,[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}_j]_{\mathcal{B}}$. Since $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$, this is column $j$ of the product on the right.
+:::
+
+::: lean thm:composition-matrix
 :::
 
 The inner bases match: $\mathcal{C}$ is the target basis of $T$ and the domain basis of $S$. In @eq:composition-matrix the two letters $\mathcal{C}$ meet in the middle, as the inner sizes $n$ meet in an $m \times n$ times $n \times p$ product.

@@ -9,6 +9,9 @@ Let $f_n, f : D \to \mathbb{R}$. The sequence $(f_n)$ **converges uniformly** to
 $$ |f_n(x) - f(x)| < \varepsilon \quad\text{for all } n \ge N \text{ and all } x \in D . $$ {#eq:fs-uniform}
 :::
 
+::: lean def:uniform-convergence
+:::
+
 Here $N$ depends on $\varepsilon$ only. Uniform convergence gives pointwise convergence to the same $f$: fix $x$ in @eq:fs-uniform. In a picture, the graph of $f_n$ lies inside the band of half-height $\varepsilon$ around the graph of $f$, over the whole of $D$, for all $n \ge N$. @fig:fs-uniform-band shows a sequence that enters each band and a sequence that leaves the band for each $n$.
 
 ::: figure fig:fs-uniform-band {fig=n1-uniform-band width=1}
@@ -21,6 +24,9 @@ The largest error over $D$ decides the matter, so we give it a name.
 Let $g : D \to \mathbb{R}$ be bounded. The **uniform norm** of $g$ on $D$ is
 $$ \lVert g \rVert_D = \sup_{x \in D} |g(x)| . $$
 When $D$ is clear we write $\lVert g \rVert$.
+:::
+
+::: lean def:uniform-norm
 :::
 
 The supremum exists by the completeness axiom (@def:reals-supremum), since $\{|g(x)| : x \in D\}$ is bounded and nonempty. For continuous $g$ on $[a, b]$ the supremum is a maximum by @thm:extreme-value. The norm measures distance between functions: $\lVert f - g \rVert_D$ is the largest vertical gap between the two graphs over $D$, or the supremum of the gaps when no gap is the largest.
@@ -45,6 +51,9 @@ Let $f_n, f : D \to \mathbb{R}$. Then $f_n \to f$ uniformly on $D$ if and only i
 Let $f_n \to f$ uniformly, and let $\varepsilon > 0$. Take $N$ as in @eq:fs-uniform. For $n \ge N$ the number $\varepsilon$ is an upper bound of $|f_n(x) - f(x)|$ over $D$, so $f_n - f$ is bounded and $\lVert f_n - f \rVert_D \le \varepsilon$. Hence $\lVert f_n - f \rVert_D \to 0$. Conversely, let $\lVert f_n - f \rVert_D < \varepsilon$ for $n \ge N$. Then $|f_n(x) - f(x)| \le \lVert f_n - f \rVert_D < \varepsilon$ for all $x \in D$ and $n \ge N$.
 :::
 
+::: lean prop:fs-uniform-norm
+:::
+
 This gives the method for a given sequence. First find the pointwise limit $f$. Then compute or bound $M_n = \lVert f_n - f \rVert_D$. If $M_n \to 0$, the convergence is uniform. If $M_n \not\to 0$, it is not; to show this, it is enough to find points $x_n \in D$ and an $\varepsilon > 0$ with $|f_n(x_n) - f(x_n)| \ge \varepsilon$ for infinitely many $n$.
 
 ::: example ex:fs-uniform (Deciding uniform convergence)
@@ -66,6 +75,9 @@ $$ |f_n(x) - f_m(x)| < \varepsilon \quad\text{for all } m, n \ge N \text{ and al
 Let $f_n \to f$ uniformly, and take $N$ with $|f_n(x) - f(x)| < \varepsilon/2$ for $n \ge N$ and all $x$. For $m, n \ge N$, $|f_n(x) - f_m(x)| \le |f_n(x) - f(x)| + |f(x) - f_m(x)| < \varepsilon$.
 
 Conversely, assume @eq:fs-uniform-cauchy. For each fixed $x \in D$ the sequence $(f_n(x))$ is a Cauchy sequence of numbers, so it has a limit by @thm:cauchy-criterion; call it $f(x)$. Let $\varepsilon > 0$, and take $N$ for $\varepsilon/2$ in @eq:fs-uniform-cauchy. Fix $n \ge N$ and $x \in D$. For all $m \ge N$ we have $|f_n(x) - f_m(x)| < \varepsilon/2$. Let $m \to \infty$: by @prop:limit-preserves-le, $|f_n(x) - f(x)| \le \varepsilon/2 < \varepsilon$. This holds for all $n \ge N$ and all $x \in D$, so $f_n \to f$ uniformly.
+:::
+
+::: lean prop:uniform-cauchy
 :::
 
 ::: pitfall pit:fs-uniform-pieces

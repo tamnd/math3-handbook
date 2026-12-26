@@ -1,7 +1,7 @@
 ---
 title: Tổng và giao
 source: content/A1-linear-algebra/04-spaces/06-subspace-sums.md
-source_hash: "c4dbbf92"
+source_hash: "e8165369"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Từ hai không gian con của một không gian vectơ, ta có thể dựng nh�
 ::: definition def:subspace-sum (Tổng của hai không gian con)
 Cho $U$ và $W$ là các không gian con của một không gian vectơ $V$. Ta gọi **tổng của hai không gian con** $U$ và $W$ là tập
 $$ U + W = \{\, \mathbf{u} + \mathbf{w} : \mathbf{u} \in U, \ \mathbf{w} \in W \,\}. $$
+:::
+
+::: lean def:subspace-sum
 :::
 
 Giao $U \cap W$ là tập các vectơ nằm trong cả $U$ lẫn $W$.
@@ -25,6 +28,9 @@ $$ (\mathbf{u}_1 + \mathbf{w}_1) + (\mathbf{u}_2 + \mathbf{w}_2) = (\mathbf{u}_1
 theo các quy tắc 1, 2 và 7, trong đó $\mathbf{u}_1 + \mathbf{u}_2$ và $c\mathbf{u}_1$ thuộc $U$, còn $\mathbf{w}_1 + \mathbf{w}_2$ và $c\mathbf{w}_1$ thuộc $W$. Vậy $U + W$ là một không gian con. Nó chứa mọi $\mathbf{u} = \mathbf{u} + \mathbf{0}$ của $U$ và mọi $\mathbf{w} = \mathbf{0} + \mathbf{w}$ của $W$. Một không gian con $X$ chứa $U$ và $W$ thì chứa mọi tổng $\mathbf{u} + \mathbf{w}$, theo điều kiện 2 của phép thử, nên $U + W \subseteq X$.
 
 Giao chứa $\mathbf{0}$, vì vectơ này nằm trong cả hai. Nếu $\mathbf{v}_1$ và $\mathbf{v}_2$ nằm trong $U$ và trong $W$ thì $\mathbf{v}_1 + \mathbf{v}_2$ và $c\mathbf{v}_1$ nằm trong $U$, vì $U$ là không gian con, và nằm trong $W$ vì cùng lý do. Vậy $U \cap W$ là một không gian con. Một không gian con nằm trong cả $U$ và $W$ thì nằm trong $U \cap W$ theo định nghĩa của giao.
+:::
+
+::: lean prop:sum-intersection
 :::
 
 Với các bao tuyến tính, tổng rất dễ mô tả. Một vectơ của $\operatorname{span}(\mathbf{u}_1, \dots, \mathbf{u}_k) + \operatorname{span}(\mathbf{w}_1, \dots, \mathbf{w}_l)$ là một tổ hợp của các $\mathbf{u}_i$ cộng một tổ hợp của các $\mathbf{w}_j$, tức là một tổ hợp của danh sách ghép. Vậy
@@ -55,6 +61,9 @@ Mỗi vectơ của $U + W$ là một tổng $\mathbf{u} + \mathbf{w}$, nhưng ha
 
 ::: definition def:direct-sum-two (Tổng trực tiếp của hai không gian con)
 Cho $U$ và $W$ là các không gian con của một không gian vectơ $V$. Tổng $U + W$ được gọi là trực tiếp khi mỗi vectơ của $U + W$ viết được thành $\mathbf{u} + \mathbf{w}$ với $\mathbf{u}$ thuộc $U$ và $\mathbf{w}$ thuộc $W$ theo đúng một cách. Khi đó ta viết $U \oplus W$ cho tổng này. Nếu tổng là trực tiếp và $U + W = V$, ta nói $V$ là **tổng trực tiếp** của $U$ và $W$, và viết $V = U \oplus W$.
+:::
+
+::: lean def:direct-sum-two
 :::
 
 Định lý sau biến tính duy nhất của mọi cách tách thành một phép thử trên một không gian con.

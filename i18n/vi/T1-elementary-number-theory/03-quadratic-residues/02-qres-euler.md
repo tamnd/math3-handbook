@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu Legendre và tiêu chuẩn Euler
 source: content/T1-elementary-number-theory/03-quadratic-residues/02-qres-euler.md
-source_hash: "4965eadf"
+source_hash: "714763fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $p$ là một số nguyên tố lẻ và $a$ là một số nguyên. **Ký h
 $$
 \left(\frac{a}{p}\right) = \begin{cases} 1 & \text{if } a \text{ is a quadratic residue modulo } p, \\ -1 & \text{if } a \text{ is a quadratic nonresidue modulo } p, \\ 0 & \text{if } p \mid a. \end{cases}
 $$
+:::
+
+::: lean def:qres-legendre
 :::
 
 Ký hiệu này không phải là một phân số, và được đọc là “$a$ trên $p$”. Nó chỉ phụ thuộc vào $a \bmod p$. Với nó, phương trình đồng dư $x^2 \equiv a \pmod p$ có đúng $1 + \left(\frac{a}{p}\right)$ nghiệm modulo $p$, theo @prop:qres-half: hai nghiệm với một thặng dư, không nghiệm nào với một phi thặng dư, và một nghiệm, $x \equiv 0$, khi $p \mid a$.
@@ -28,6 +31,9 @@ $$
 
 ::: proof
 Nếu $p \mid a$, cả hai vế đều $\equiv 0$. Cho $p \nmid a$ và $b = a^{(p-1)/2}$. Khi đó $b^2 = a^{p-1} \equiv 1$ theo định lý Fermat nhỏ, nên $b \equiv 1$ hoặc $b \equiv -1$ theo @prop:qres-half. Nếu $a \equiv x^2$ là một thặng dư, thì $b \equiv x^{p-1} \equiv 1$. Vậy $(p - 1)/2$ thặng dư là nghiệm của $x^{(p-1)/2} - 1$. Theo @thm:zn-lagrange, đa thức này có nhiều nhất $(p - 1)/2$ nghiệm modulo $p$, nên không phi thặng dư nào là nghiệm. Do đó, với một phi thặng dư $a$, $b \not\equiv 1$, và $b \equiv -1$.
+:::
+
+::: lean thm:qres-euler-criterion
 :::
 
 Chứng minh không dùng căn nguyên thủy. Với một căn nguyên thủy $g$, tiêu chuẩn cũng rõ ràng: $g^{(p-1)/2} \equiv -1$, vì bình phương của nó là 1 và nó khác 1, nên $(g^k)^{(p-1)/2} \equiv (-1)^k$. Giá trị này là $1$ với $k$ chẵn và $-1$ với $k$ lẻ, như @prop:qres-even-index nói. @fig:qres-euler minh họa tiêu chuẩn modulo 11.

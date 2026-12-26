@@ -23,6 +23,9 @@ If $f$ and $g$ are differentiable on an interval $I$ with $f' = g'$, then $f - g
 Apply @prop:zero-derivative-constant to $f - g$, whose derivative is $f' - g' = 0$.
 :::
 
+::: lean cor:mvt-same-derivative
+:::
+
 So a function on an interval is fixed by its derivative and one value. If $f'(x) = 3x^2$ on $\mathbb{R}$ and $f(1) = 2$, then $f - x^3$ is constant, and the constant is $f(1) - 1 = 1$. So $f(x) = x^3 + 1$. Chapter 11 uses this to compute integrals.
 
 ::: pitfall pit:mvt-interval-needed
@@ -41,6 +44,9 @@ Let $f$ be continuous on an interval $I$ and differentiable at each inner point 
 
 ::: proof
 Let $x < y$ in $I$. By @thm:mean-value, $f(y) - f(x) = f'(c)(y - x)$ for some $c \in (x, y)$, an inner point. If $f'(c) \ge 0$ the difference is $\ge 0$, and if $f'(c) > 0$ it is $> 0$. This proves 1, and 2 is the same with the signs reversed. For 3, if $f$ is increasing, then the quotient $\big(f(x + h) - f(x)\big)/h$ is $\ge 0$ for $h > 0$ and for $h < 0$, since the numerator has the sign of $h$. Its limit $f'(x)$ is then $\ge 0$.
+:::
+
+::: lean prop:derivative-sign-monotone
 :::
 
 @fig:mvt-monotone-sign shows the proposition for a cubic polynomial.
@@ -65,6 +71,9 @@ Let $f$ be continuous on an interval $I$ and differentiable at its inner points,
 
 ::: proof
 For $x \ne y$, @thm:mean-value gives a $c$ between $x$ and $y$ with $|f(x) - f(y)| = |f'(c)|\,|x - y| \le M|x - y|$.
+:::
+
+::: lean prop:mvt-lipschitz
 :::
 
 For example, $|x^3 - y^3| \le 3|x - y|$ for $x, y \in [-1, 1]$, since $|3t^2| \le 3$ there. A function with this property for some $M$ is called Lipschitz. By @exr:cont-lipschitz it is uniformly continuous. Chapter 13 uses this bound to prove that Newton's method converges.

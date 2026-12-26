@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn theo cơ số b
 source: content/F1-proofs/08-integers/06-base-representation.md
-source_hash: "1e54e547"
+source_hash: "7887eb28"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Mỗi chữ số là một trong các số $0, 1, \dots, 9$, và vị trí của
 Cho $b \geq 2$ là một số nguyên, và cho $n \geq 1$. Một **biểu diễn theo cơ số** $b$ của $n$ là một đẳng thức
 $$ n = d_k b^k + d_{k-1} b^{k-1} + \dots + d_1 b + d_0 $$
 với các số nguyên $d_i$, gọi là các chữ số, sao cho $0 \leq d_i < b$ với mỗi $i$ và $d_k \neq 0$. Ta viết $n = (d_k d_{k-1} \dots d_0)_b$.
+:::
+
+::: lean def:base-representation
 :::
 
 Điều kiện $d_k \neq 0$ loại bỏ các chữ số 0 ở đầu, vì chúng sẽ làm cho các chữ số không duy nhất. Trong cơ số 10, ta bỏ chỉ số dưới và viết 2026. Trong cơ số 2, các chữ số là 0 và 1, gọi là các bit. @fig:base-two-blocks biểu diễn 13 trong cơ số 2: với các khối 8, 4, 2 và 1, số 13 dùng khối 8, khối 4 và khối 1, nên $13 = (1101)_2$.
@@ -41,6 +44,9 @@ $$ n = (d_k b^{k-1} + \dots + d_1) \, b + d_0 , \qquad 0 \leq d_0 < b . $$
 3. trong khi $n \neq 0$
 4. | đặt $i = i + 1$ và $d_i = n \bmod b$, và thay $n$ bằng thương của $n$ khi chia cho $b$
 5. trả về các chữ số $d_i, d_{i-1}, \dots, d_0$
+:::
+
+::: lean alg:to-base
 :::
 
 Hàm Go `ToBase` làm theo thuật toán. Nó thu các chữ số từ phải sang và đảo ngược chúng ở cuối.

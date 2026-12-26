@@ -1,7 +1,7 @@
 ---
 title: Khi nào hai nhóm là một
 source: content/A3-groups/01-symmetries/07-grp-isomorphic.md
-source_hash: "5b08de2a"
+source_hash: "35eff82e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{với mọi } a, b \in G . $
 Nếu có một đẳng cấu từ $G$ tới $H$ thì hai nhóm đẳng cấu với nhau, ký hiệu $G \cong H$.
 :::
 
+::: lean def:grp-isomorphism
+:::
+
 Tích $ab$ ở vế trái được lấy trong $G$, và tích ở vế phải được lấy trong $H$. Nếu một nhóm được viết bằng phép $+$ thì quy tắc dùng $+$ ở vế đó: với $\varphi(k) = 2^k$ ở trên, quy tắc là $\varphi(a + b) = \varphi(a)\varphi(b)$. Theo ngôn ngữ bảng, $\varphi$ gửi giá trị ở hàng của $a$ và cột của $b$ tới giá trị ở hàng của $\varphi(a)$ và cột của $\varphi(b)$. Vậy một đẳng cấu là một cách đặt lại tên các phần tử biến [[cayley-table|bảng Cayley]] này thành bảng kia.
 
 Thêm hai ví dụ. Ánh xạ $\mathbb{Z}/2 \to \{1, -1\}$ với $0 \mapsto 1$ và $1 \mapsto -1$ là một đẳng cấu tới nhóm $\{1, -1\}$ với phép nhân: $1 + 1 = 0$ được gửi tới $(-1)(-1) = 1$. Hàm mũ $x \mapsto e^x$ là một song ánh từ $\mathbb{R}$ lên tập các số thực dương, và $e^{a+b} = e^a e^b$. Vậy các số thực với phép cộng và các số thực dương với phép nhân là đẳng cấu với nhau, và hàm lôgarit là đẳng cấu ngược. Trong ba thế kỷ, các bảng lôgarit đã biến tích thành tổng nhờ đẳng cấu này.
@@ -40,6 +43,9 @@ Từ $e_G e_G = e_G$ ta được $\varphi(e_G)\varphi(e_G) = \varphi(e_G)$, và 
 Ánh xạ ngược $\varphi^{-1}$ là một song ánh (@thm:bijective-iff-inverse). Lấy $x$ và $y$ thuộc $H$, và đặt $a = \varphi^{-1}(x)$ và $b = \varphi^{-1}(y)$. Khi đó $\varphi(ab) = xy$, nên $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$.
 :::
 
+::: lean prop:grp-isomorphism-basics
+:::
+
 Đẳng cấu hành xử giống như đẳng thức. Mỗi nhóm đẳng cấu với chính nó qua ánh xạ đồng nhất. Nếu $G \cong H$ thì $H \cong G$ theo mệnh đề trên. Nếu $\varphi \colon G \to H$ và $\psi \colon H \to K$ là các đẳng cấu thì $\psi \circ \varphi$ là một song ánh (@cor:fun-comp-bijective) và $\psi(\varphi(ab)) = \psi(\varphi(a))\,\psi(\varphi(b))$. Vậy $\cong$ có ba tính chất của một [[equivalence-relation|quan hệ tương đương]] trên một tập nhóm bất kỳ.
 
 ::: proposition prop:grp-isomorphism-invariants (Các bất biến của đẳng cấu)
@@ -52,6 +58,9 @@ Cho $G \cong H$. Khi đó:
 
 ::: proof
 Một đẳng cấu $\varphi$ là một song ánh, điều này cho khẳng định thứ nhất. Nếu $G$ là abel, lấy $x = \varphi(a)$ và $y = \varphi(b)$ thuộc $H$. Khi đó $xy = \varphi(ab) = \varphi(ba) = yx$. Lập luận tương tự với $\varphi^{-1}$ cho chiều ngược lại. Với khẳng định thứ ba, $g^k = e_G$ khi và chỉ khi $\varphi(g)^k = \varphi(g^k) = e_H$, vì $\varphi$ là đơn ánh và gửi $e_G$ tới $e_H$. Vậy $g$ và $\varphi(g)$ có cùng cấp, và $\varphi$ gửi các phần tử cấp $n$ của $G$ lên các phần tử cấp $n$ của $H$.
+:::
+
+::: lean prop:grp-isomorphism-invariants
 :::
 
 Các bất biến trả lời câu hỏi “các nhóm này có khác nhau không?” Hai nhóm $\mathbb{Z}/6$ và $S_3$ đều có sáu phần tử, nhưng $\mathbb{Z}/6$ là abel còn $S_3$ thì không, nên chúng không đẳng cấu. Hai nhóm $\mathbb{Z}/4$ và $U(8)$ đều là nhóm abel cấp 4. Nhưng $1$ có cấp 4 trong $\mathbb{Z}/4$, còn mọi phần tử của $U(8)$ khác $1$ đều có cấp 2. Vậy $U(8) \not\cong \mathbb{Z}/4$, và nhóm bốn Klein là một nhóm thứ hai có cấp 4.

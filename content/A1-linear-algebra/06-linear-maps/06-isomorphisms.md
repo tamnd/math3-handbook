@@ -8,6 +8,9 @@ The polynomial $3 - x + 2x^2$ and the vector $(3, -1, 2)$ are different objects.
 An **isomorphism** is a linear map $T \colon V \to W$ that is injective and surjective. Two vector spaces $V$ and $W$ are isomorphic if there is an isomorphism of $V$ to $W$, and then we write $V \cong W$.
 :::
 
+::: lean def:isomorphism
+:::
+
 An isomorphism pairs each vector of $V$ with exactly one vector of $W$, and it respects sums and multiples. So the two spaces have the same structure: each statement about sums and multiples in $V$ becomes a true statement in $W$, with the paired vectors. The word comes from the Greek for "equal shape".
 
 A bijection has an inverse map $T^{-1} \colon W \to V$ that undoes it, with $T^{-1}(T\mathbf{v}) = \mathbf{v}$ and $T(T^{-1}\mathbf{w}) = \mathbf{w}$. For an isomorphism the inverse is again linear, so the match goes both ways.
@@ -18,6 +21,9 @@ If $T \colon V \to W$ is an isomorphism, then its inverse $T^{-1} \colon W \to V
 
 ::: proof
 Let $\mathbf{w}_1$, $\mathbf{w}_2$ be in $W$, and put $\mathbf{v}_i = T^{-1}\mathbf{w}_i$. Then $T(\mathbf{v}_1 + \mathbf{v}_2) = \mathbf{w}_1 + \mathbf{w}_2$ by linearity of $T$. So $\mathbf{v}_1 + \mathbf{v}_2$ is the vector that $T$ sends to $\mathbf{w}_1 + \mathbf{w}_2$, that is, $T^{-1}(\mathbf{w}_1 + \mathbf{w}_2) = T^{-1}\mathbf{w}_1 + T^{-1}\mathbf{w}_2$. In the same way $T(c\mathbf{v}_1) = c\mathbf{w}_1$ gives $T^{-1}(c\mathbf{w}_1) = c\,T^{-1}\mathbf{w}_1$. The inverse of a bijection is a bijection, so $T^{-1}$ is an isomorphism.
+:::
+
+::: lean prop:inverse-linear
 :::
 
 ::: example ex:isomorphisms (Isomorphisms)
@@ -39,6 +45,9 @@ Two vector spaces $V$ and $W$ of finite dimension are isomorphic exactly when $\
 
 ::: proof
 Let $T \colon V \to W$ be an isomorphism. Its kernel is $\{\mathbf{0}\}$ and its image is $W$, so @eq:rank-nullity-maps gives $\dim V = 0 + \dim W$. Conversely, let $\dim V = \dim W = n$, with bases $\mathbf{v}_1, \dots, \mathbf{v}_n$ of $V$ and $\mathbf{w}_1, \dots, \mathbf{w}_n$ of $W$. By @prop:map-from-basis there is a linear map $T$ with $T\mathbf{v}_i = \mathbf{w}_i$. Its image is a subspace that contains all $\mathbf{w}_i$, so it is $W$. So $T$ is surjective, and by @cor:injective-iff-surjective it is also injective.
+:::
+
+::: lean thm:isomorphic-iff-dimension
 :::
 
 So, up to isomorphism, there is one real vector space of each finite dimension $n$, and $\mathbb{R}^n$ is a model of it. The spaces $\mathcal{P}_5$, $\mathbb{R}^{2 \times 3}$ and $\mathbb{R}^6$ are three faces of one space. This is the reason why the matrix computations of Chapters 2 and 3 apply to all spaces of finite dimension.

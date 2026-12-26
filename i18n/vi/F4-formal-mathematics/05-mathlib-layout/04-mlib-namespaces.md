@@ -1,7 +1,7 @@
 ---
 title: Không gian tên và ký hiệu dấu chấm
 source: content/F4-formal-mathematics/05-mathlib-layout/04-mlib-namespaces.md
-source_hash: "125f6eb8"
+source_hash: "0127a732"
 translator: agent
 reviewed_by: ""
 ---
@@ -155,6 +155,9 @@ Cho `a b` là các phần tử của một tiền thứ tự và `h : a < b`. Kh
 
 ::: proof
 Theo @def:mlib-dot-notation, kiểu của `h` là `LT.lt a b`, với đầu là `LT.lt`, nên `h.le` là `LT.lt.le h`. Một bí danh là một tên thứ hai cho cùng một khai báo: `LT.lt.le` mở ra thành `le_of_lt`. Vậy `h.le` mở ra thành `le_of_lt h`.
+:::
+
+::: lean prop:mlib-dot-notation
 :::
 
 ```lean

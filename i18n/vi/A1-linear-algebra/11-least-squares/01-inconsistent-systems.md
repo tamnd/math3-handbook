@@ -1,7 +1,7 @@
 ---
 title: Khi Ax = b không có nghiệm
 source: content/A1-linear-algebra/11-least-squares/01-inconsistent-systems.md
-source_hash: "d74b82fc"
+source_hash: "da358941"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,15 @@ Khi không có nghiệm, ta vẫn có thể tìm một $\mathbf{x}$ làm cho $A\
 Cho $A$ là ma trận cỡ $m \times n$, $\mathbf{b}$ là một vectơ của $\mathbb{R}^m$ và $\mathbf{x}$ là một vectơ của $\mathbb{R}^n$. **Phần dư** của $\mathbf{x}$ là vectơ $\mathbf{r} = \mathbf{b} - A\mathbf{x}$ của $\mathbb{R}^m$.
 :::
 
+::: lean def:residual
+:::
+
 ::: definition def:least-squares-solution (Nghiệm bình phương tối thiểu)
 Một vectơ $\hat{\mathbf{x}}$ của $\mathbb{R}^n$ là một **nghiệm bình phương tối thiểu** của $A\mathbf{x} = \mathbf{b}$ khi phần dư của nó ngắn nhất có thể:
 $$ \lVert \mathbf{b} - A\hat{\mathbf{x}} \rVert \le \lVert \mathbf{b} - A\mathbf{x} \rVert \qquad\text{với mọi } \mathbf{x} \text{ thuộc } \mathbb{R}^n . $$
+:::
+
+::: lean def:least-squares-solution
 :::
 
 Tên gọi đến từ bình phương của độ dài. Thành phần thứ $i$ của phần dư là sai số $r_i = b_i - (A\mathbf{x})_i$ của phương trình thứ $i$, và $\lVert \mathbf{r} \rVert^2 = r_1^2 + \dots + r_m^2$. Vậy một nghiệm bình phương tối thiểu làm cho tổng bình phương các sai số nhỏ nhất. Độ dài và bình phương của nó đạt giá trị nhỏ nhất tại cùng một $\mathbf{x}$.

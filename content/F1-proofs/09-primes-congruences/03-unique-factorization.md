@@ -47,6 +47,9 @@ Let $n = p_1^{a_1} \cdots p_r^{a_r}$. A positive integer $d$ divides $n$ if and 
 If $d$ has this form, then $n = d \cdot p_1^{a_1 - b_1} \cdots p_r^{a_r - b_r}$, so $d \mid n$. Conversely, let $n = de$. Put the prime factorizations of $d$ and $e$ side by side. Together they form a prime factorization of $n$, and by uniqueness it is the factorization of $n$. So each prime of $d$ is one of $p_1, \dots, p_r$, and it occurs in $d$ at most as often as in $n$.
 :::
 
+::: lean prop:pc-divisors
+:::
+
 The proposition turns questions about divisors into questions about exponents. For example $360 = 2^3 \cdot 3^2 \cdot 5$ has $4 \cdot 3 \cdot 2 = 24$ positive divisors, and $60 = 2^2 \cdot 3 \cdot 5$ has 12, the points of @fig:divisor-lattice-60. A common divisor of $a$ and $b$ has, for each prime, an exponent at most the smaller of the two exponents. So the gcd takes the smaller exponent of each prime, and the lcm the larger:
 $$ 360 = 2^3 \cdot 3^2 \cdot 5, \quad 84 = 2^2 \cdot 3 \cdot 7, \quad \gcd = 2^2 \cdot 3 = 12, \quad \operatorname{lcm} = 2^3 \cdot 3^2 \cdot 5 \cdot 7 = 2520 . $$
 Since $\min(x, y) + \max(x, y) = x + y$, this gives a second proof of $\gcd(a, b) \operatorname{lcm}(a, b) = ab$ (@prop:gcd-times-lcm). For large numbers Euclid's algorithm is still the better way: it needs no factorization, and nobody knows a fast way to factor large numbers. @sec:rsa uses this fact.

@@ -8,6 +8,9 @@ For a $2 \times 2$ matrix, Chapter 3 found the inverse with a formula, @eq:inver
 The **adjugate** of an $n \times n$ matrix $A$ is the $n \times n$ matrix $\operatorname{adj} A$ whose entry $(i, j)$ is the cofactor $C_{ji}$. It is the transpose of the matrix of cofactors.
 :::
 
+::: lean def:adjugate
+:::
+
 Mind the order of the indices: the cofactor of the entry $(j, i)$ of $A$ goes to the place $(i, j)$. For $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$ the cofactors are $C_{11} = d$, $C_{12} = -c$, $C_{21} = -b$ and $C_{22} = a$, so
 $$ \operatorname{adj} A = \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} . $$
 
@@ -20,6 +23,9 @@ $$ A^{-1} = \frac{1}{\det A} \operatorname{adj} A . $$ {#eq:inverse-adjugate}
 
 ::: proof
 The entry $(i, k)$ of $A \operatorname{adj} A$ is $a_{i1}C_{k1} + a_{i2}C_{k2} + \dots + a_{in}C_{kn}$. For $k = i$ this is the expansion of $\det A$ along row $i$, by @prop:cofactor-expansion. For $k \neq i$, let $A'$ be the matrix $A$ with row $k$ replaced by row $i$. The cofactors $C_{k1}, \dots, C_{kn}$ do not use row $k$, so they are the same for $A$ and $A'$, and the sum is the expansion of $\det A'$ along row $k$. But $A'$ has two equal rows, so the sum is 0. This proves $A \operatorname{adj} A = (\det A) I$. The same argument with columns and @eq:cofactor-column gives $(\operatorname{adj} A) A = (\det A) I$. If $\det A \neq 0$, divide by $\det A$.
+:::
+
+::: lean prop:adjugate
 :::
 
 The proof shows a useful fact on the way: a row of $A$ times the cofactors of another row gives 0, an [expansion by alien cofactors]{.idx}.

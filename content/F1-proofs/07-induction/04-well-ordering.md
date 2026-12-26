@@ -10,6 +10,9 @@ Take any set of natural numbers that has at least one element, such as the set o
 Let $S$ be a subset of $\mathbb{N}$. An element $m \in S$ is a **least element** of $S$ if $m \leq s$ for each $s \in S$.
 :::
 
+::: lean def:least-element
+:::
+
 A set has at most one least element: if $m$ and $m'$ are both least elements, then $m \leq m'$ and $m' \leq m$, so $m = m'$. We write $\min S$ for the least element when it exists.
 
 ::: example ex:ind-least-elements
@@ -56,6 +59,9 @@ Assume that each nonempty subset of $\mathbb{N}$ has a least element. Let $P(n)$
 
 ::: proof
 Let $C = \{n \in \mathbb{N} : P(n) \text{ is false}\}$, the set of counterexamples. Assume that $C$ is not empty. Then $C$ has a least element $m$. Since $P(0)$ is true, $m \neq 0$, so $m = k + 1$ for some $k \in \mathbb{N}$. Since $k < m$ and $m$ is the least counterexample, $k \notin C$, so $P(k)$ is true. Then $P(k + 1) = P(m)$ is true, so $m \notin C$. This is a contradiction, so $C$ is empty.
+:::
+
+::: lean prop:well-ordering-gives-induction
 :::
 
 ## The least counterexample

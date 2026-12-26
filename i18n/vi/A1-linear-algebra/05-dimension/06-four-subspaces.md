@@ -1,7 +1,7 @@
 ---
 title: Bốn không gian con cơ bản
 source: content/A1-linear-algebra/05-dimension/06-four-subspaces.md
-source_hash: "21e07832"
+source_hash: "eff1bc55"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Chương 4 gắn với mỗi ma trận $A$ cỡ $m \times n$ hai không gian con
 Với một ma trận $A$ cỡ $m \times n$, bao tuyến tính của các hàng của nó được gọi là **không gian hàng** của ma trận đó, một không gian con của $\mathbb{R}^n$. Đó là không gian cột $C(A^{\mathsf T})$ của ma trận chuyển vị.
 :::
 
+::: lean def:row-space
+:::
+
 ::: definition def:left-null-space (Không gian null trái)
 Với một ma trận $A$ cỡ $m \times n$, không gian null $N(A^{\mathsf T})$ của ma trận chuyển vị được gọi là **không gian null trái** của ma trận đó, một không gian con của $\mathbb{R}^m$. Nó gồm các vectơ $\mathbf{y}$ với $A^{\mathsf T}\mathbf{y} = \mathbf{0}$, nghĩa là với $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$.
+:::
+
+::: lean def:left-null-space
 :::
 
 Chữ “trái” đến từ dạng thứ hai: $\mathbf{y}^{\mathsf T}$ nhân với $A$ từ bên trái. Các thành phần của $\mathbf{y}^{\mathsf T}A$ là $\mathbf{y} \cdot \mathbf{a}_j$ với các cột $\mathbf{a}_j$, nên $\mathbf{y}$ thuộc $N(A^{\mathsf T})$ khi và chỉ khi nó trực giao với mọi cột của $A$. Mặt khác, $\mathbf{y}^{\mathsf T}A$ là tổ hợp của các hàng của $A$ với các hệ số $y_1, \dots, y_m$. Vậy một $\mathbf{y}$ khác không trong không gian null trái là một phụ thuộc giữa các hàng của $A$.

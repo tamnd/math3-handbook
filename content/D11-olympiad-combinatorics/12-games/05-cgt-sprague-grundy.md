@@ -20,11 +20,17 @@ The outcomes of $x$ and $y$ do not decide the outcome of $(x, y)$. Two heaps of 
 The **mex** of a finite set $S$ of natural numbers is the least natural number that is not in $S$. We write it $\operatorname{mex} S$.
 :::
 
+::: lean def:cgt-mex
+:::
+
 The name is short for "minimum excluded". For example, $\operatorname{mex} \{0, 1, 3\} = 2$, $\operatorname{mex} \{1, 2\} = 0$, and $\operatorname{mex} \emptyset = 0$. The mex exists by the [[well-ordering-principle|well-ordering principle]], since the natural numbers not in $S$ form a nonempty set.
 
 ::: definition def:cgt-grundy (Grundy value)
 Let $x$ be a position of a finite impartial game. The **Grundy value** of $x$ is
 $$ \mathcal{G}(x) = \operatorname{mex} \{ \mathcal{G}(y) : y \text{ an option of } x \} . $$ {#eq:cgt-grundy}
+:::
+
+::: lean def:cgt-grundy
 :::
 
 The definition is recursive, and it is sound for the same reason as the labels of @thm:cgt-zermelo: each option $y$ of $x$ has a shorter longest play, so its value is defined first. A terminal position has the value $\operatorname{mex} \emptyset = 0$. @fig:cgt-mex shows a game given by its graph, with the value at each vertex.
