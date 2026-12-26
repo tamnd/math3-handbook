@@ -141,7 +141,7 @@ A larger bound $B$ makes smooth numbers more common, but it adds unknowns, so mo
 
 The cost depends on $p$ and not on the order $q$ of the subgroup that the exchange uses. A logarithm in the subgroup is also a logarithm in $(\mathbb{Z}/p\mathbb{Z})^\times$. So there are two sizes to choose. The prime $q$ must resist the generic methods of @sec:dlgc-generic, and the prime $p$ must resist index calculus. For elliptic curves over prime fields no analogue of index calculus is known as of 2026 (@sec:eccr-attacks), so a curve needs only the first size. The table gives the sizes that the guide of NIST matches with each level of security [@barker2020, Table 2].
 
-| Security in bits | Bits of $p$ | Bits of $q$ | Bits of a curve group |
+| Security in bits | Least bits of $p$ | Least bits of $q$ | Least bits of a curve group |
 | --- | --- | --- | --- |
 | 112 | 2048 | 224 | 224 |
 | 128 | 3072 | 256 | 256 |

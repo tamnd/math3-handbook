@@ -53,7 +53,7 @@ def rho_length(p, q, g, h, rng):
     return len(seen)
 
 
-assert round(math.sqrt(math.pi * 1019 / 2), 1) == 40.0
+assert abs(math.sqrt(math.pi * 1019 / 2) - 40.008) < 1e-3
 RNG = random.Random(6)
 QS = [safe_prime_above(2 ** e) for e in range(11, 21)]
 assert QS[0] == 2063 and QS[-1] == 1048889

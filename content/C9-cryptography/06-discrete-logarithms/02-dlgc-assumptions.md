@@ -25,7 +25,7 @@ The decisional problem is a game with two worlds, as in @def:secd-distinguisher:
 ::: proposition prop:dlgc-order (Each problem is at least as easy as the one before)
 Let $\mathrm{Gen}$ be a group generator, and let $n$ be the number of bits of $q$.
 
-1. From an adversary $\mathcal{A}$ for the discrete logarithm problem with time $t$ we get an adversary for the computational problem with time $t + O(n)$ group operations and the same advantage.
+1. From an adversary $\mathcal{A}$ for the discrete logarithm problem with time $t$ we get an adversary for the computational problem with time $t + O(n)$ group operations and at least the same advantage.
 2. From an adversary $\mathcal{A}$ for the computational problem with time $t$ and advantage $\varepsilon$ we get a distinguisher for the decisional problem with time $t$ plus one test of equality and advantage at least $\varepsilon - 1/q$.
 
 So the decisional assumption implies the computational one, and the computational assumption implies that the discrete logarithm problem is hard.

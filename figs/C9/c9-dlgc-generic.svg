@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.23pt" height="178.83pt" viewBox="0 0 304.23 178.83">
 <!-- figure c9-dlgc-generic from figs/C9/c9-dlgc-generic.py, function generic; no label -->
-<metadata id="m3-figure">{"name": "c9-dlgc-generic", "source": "figs/C9/c9-dlgc-generic.py", "function": "generic", "labels": [], "sha256": "a85edbc5495462cba55c26130f255ef28b48c5115ec5916f8b8ccf9cea6292f5", "alt": "A plot on logarithmic scales. The horizontal axis is the base 2 logarithm of the order q, from 11 to 20. The vertical axis is the base 2 logarithm of the number of steps. Ten measured points lie on a solid line, the square root of pi q over 2. A dashed line below it, the square root of q, is where a generic algorithm reaches success probability about one half."}</metadata>
+<metadata id="m3-figure">{"name": "c9-dlgc-generic", "source": "figs/C9/c9-dlgc-generic.py", "function": "generic", "labels": [], "sha256": "09d2bf958c0e4adb6068da2542df12a1b0bf0a807178f9fc7baf74057676d647", "alt": "A plot on logarithmic scales. The horizontal axis is the base 2 logarithm of the order q, from 11 to 20. The vertical axis is the base 2 logarithm of the number of steps. Ten measured points lie on a solid line, the square root of pi q over 2. A dashed line below it, the square root of q, is where a generic algorithm reaches success probability about one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
