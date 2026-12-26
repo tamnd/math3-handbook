@@ -85,7 +85,7 @@ In a bialgebra $\varepsilon \colon M_n(K) \to K$ is a homomorphism of algebras w
 
 ::: solution exr:hpfm-matrix-functions
 1. The algebra $A$ is a polynomial algebra, so $\Delta$ and $\varepsilon$ extend to homomorphisms. The laws of a coalgebra hold on the variables by @ex:hpfm-coalgebras, and all maps in them are homomorphisms, so they hold on $A$.
-2. In matrices over the commutative ring $A \otimes A$, the matrix $(\Delta(x_{ij}))$ is the product of $(x_{ij} \otimes 1)$ and $(1 \otimes x_{ij})$. The determinant respects products, so $\Delta(\det) = (\det \otimes 1)(1 \otimes \det) = \det \otimes \det$. Also $\varepsilon(\det)$ is the determinant of the identity matrix, which is 1. In a Hopf algebra a group-like element is invertible. But the units of a polynomial ring over a field are the constants, and $\det$ is not constant.
+2. In matrices over the commutative ring $A \otimes A$, the matrix $(\Delta(x_{ij}))$ is the product of $(x_{ij} \otimes 1)$ and $(1 \otimes x_{ij})$. The determinant respects products, so $\Delta(\det) = (\det \otimes 1)(1 \otimes \det) = \det \otimes \det$. Also $\varepsilon(\det)$ is the determinant of the identity matrix, which is 1. In a Hopf algebra a group-like element is invertible. But the units of a polynomial ring over a field are the nonzero constants, and $\det$ is not constant.
 :::
 
 ::: solution exr:hpfm-sl2

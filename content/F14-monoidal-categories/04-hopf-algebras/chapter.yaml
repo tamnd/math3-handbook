@@ -1,5 +1,5 @@
 title: Monoids, modules and Hopf algebras in a monoidal category
-budget: 30
+budget: 35
 concepts: [module-over-a-monoid-object, comonoid-object, coalgebra, sweedler-notation, convolution-of-linear-maps, grouplike-element, primitive-element-of-a-coalgebra, bialgebra, hopf-algebra, hopf-antipode, hopf-monoid, taft-algebra, frobenius-algebra]
 figures: [f14-hpfm-two-groups, f14-hpfm-monoid-axioms, f14-hpfm-ordinals, f14-hpfm-bialgebra, f14-hpfm-antipode, f14-hpfm-shear, f14-hpfm-sweedler, f14-hpfm-frobenius]
 sources: [montgomery1993, kassel1995, joyalstreet1991b, hopf1941, milnormoore1965, larsonsweedler1969, taft1971, heunenvicary2019, mathlib2026]
