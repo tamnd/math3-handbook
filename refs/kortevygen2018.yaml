@@ -2,12 +2,8 @@ key: kortevygen2018
 type: book
 authors: [Bernhard Korte, Jens Vygen]
 title: "Combinatorial Optimization: Theory and Algorithms"
-edition: 6
-series: Algorithms and Combinatorics 21
-publisher: Springer
-address: Berlin
+publisher: Springer (Algorithms and Combinatorics 21)
 year: 2018
-isbn: 978-3-662-56038-9
 doi: 10.1007/978-3-662-56039-6
 open: false
-note: A graduate textbook of the whole field with full proofs. Chapters 3 to 5 treat linear programming, the ellipsoid method and integer programming.
+note: A graduate textbook on the subject of this volume. Chapter 1 is an introduction with enumeration, running times and sorting.

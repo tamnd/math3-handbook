@@ -3147,6 +3147,8 @@ symbols:
     concept: graph-edge
     volume: D1
     local:
+      - scope: C7/02-polyhedra-duality
+        meaning: 'the ellipsoid with the center z and the matrix M, as E(z, M)'
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
@@ -3201,6 +3203,8 @@ symbols:
         meaning: the dimension of O'/O for the local ring O of a curve at p and its integral closure O'
       - scope: G17/01-cayley-graphs
         meaning: 'the Dehn function of a finite presentation'
+      - scope: C7
+        meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -11964,6 +11968,9 @@ symbols:
   - latex: '\chi^{.}'
     meaning: the irreducible character of S_n for the partition lambda, as chi^lambda
     volume: A8
+    local:
+      - scope: C7
+        meaning: 'the incidence vector of a set F, with the coordinate 1 for e in F and 0 for the other e, as \chi^F'
   - latex: 'f^{.}'
     meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
     concept: young-diagram
@@ -15575,6 +15582,9 @@ symbols:
     meaning: 'the standard parabolic subgroup for a subset I of the base of the restricted roots'
     concept: real-parabolic-subgroup
     volume: G12
+    local:
+      - scope: C7
+        meaning: 'the integer hull of a polyhedron P, the convex hull of its integer points'
   - latex: 'r_{ij}(.)'
     meaning: 'the rank of the corner of a matrix with the rows i, ..., n and the columns 1, ..., j'
     volume: G12
@@ -16872,3 +16882,7 @@ symbols:
   - latex: '\mathsf{Bij}'
     meaning: 'the category of the finite sets and the bijections'
     volume: F14
+  # C7 Combinatorial Optimization, Chapter 2
+  - latex: 'x(.)'
+    meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
+    volume: C7
