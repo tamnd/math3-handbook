@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need shortest paths, minimum spanning trees and matchings from D1 (@alg:dijkstra, @alg:kruskal, @def:matching). From D12 you need [[polynomial-time|polynomial time]] (@def:npc-class-p), the classes NP and coNP with their [[proof-certificate|certificates]] (@def:npc-verifier, @def:npc-class-np), and the knapsack problem (@def:dyp-knapsack). Determinants and Cramer's rule come from A1 (@cor:cramer), and the lemma of Farkas comes from C4 (@cor:cvxs-farkas-inequalities).
+You need shortest paths, minimum spanning trees and matchings from D1 (@alg:dijkstra, @alg:kruskal, @def:matching). From D12 you need [[polynomial-time|polynomial time]] (@def:npc-class-p), the classes NP and coNP with their certificates (@def:npc-verifier, @def:npc-class-np), and the knapsack problem (@def:dyp-knapsack). Determinants and Cramer's rule come from A1 (@cor:cramer), and the lemma of Farkas comes from C4 (@cor:cvxs-farkas-inequalities).

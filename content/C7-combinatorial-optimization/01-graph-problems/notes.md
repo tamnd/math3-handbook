@@ -12,7 +12,7 @@ The lemma of Farkas is from 1902 [@farkas1902]. Bareiss published his eliminatio
 
 ## Where it goes
 
-Chapter 2 writes the feasible sets as vectors and uses @prop:gopt-lp-certificate for linear programs. The route and the network come back in Chapter 3, the pairs in Chapters 5 and 6, the tour in Chapter 12, and the split in Chapter 11, where a relaxation with matrices gives a good ratio. Chapter 10 uses relaxations for covers with costs. The proof that some ratios are out of reach belongs to D14.
+Chapter 2 writes the feasible sets as vectors and uses @prop:gopt-lp-certificate for linear programs. The route and the network come back in Chapter 3, and the pairs in Chapters 5 and 6. The tour is the subject of Chapter 12. The split comes back in Chapter 11, where a relaxation with matrices gives a good ratio. Chapter 10 uses relaxations for covers with costs. The proof that some ratios are out of reach belongs to D14.
 
 ## Other books
 

@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:gopt-good-algorithm
-1. Yes. It makes $n - 1$ comparisons for $n$ items, and each number in the run is a number of the input.
+1. Yes. It makes $n - 1$ comparisons for $n$ items, and each number in the run comes from the input.
 2. The second condition. The number of the digits doubles in each round, so after $n$ rounds it is about $2^n$ times as long. The input has only the number $x$ and $n$. For the first condition, count $n$ items.
 3. The entry stands in row 3 and column 3 after one pivot. By @eq:gopt-entry it is the determinant of the rows 1, 3 and the columns 1, 3, divided by the first pivot. This is $(2 \cdot 4 - 1 \cdot 1)/2 = \frac72$.
 :::
@@ -165,9 +165,7 @@ So the numbers $D^{(k)}$ have the same start and the same rule as the numbers $a
 
 For the matrix of @ex:gopt-elimination the three stages are
 $$
-\begin{pmatrix} 5 & 3 & -1 \\ 1 & 7 & 1 \\ 1 & -1 & 1 \end{pmatrix}, \qquad
-\begin{pmatrix} 16 & 3 \\ -4 & 3 \end{pmatrix}, \qquad
-\begin{pmatrix} 12 \end{pmatrix} .
+\begin{pmatrix} 5 & 3 & -1 \\ 1 & 7 & 1 \\ 1 & -1 & 1 \end{pmatrix}, \qquad \begin{pmatrix} 16 & 3 \\ -4 & 3 \end{pmatrix}, \qquad \begin{pmatrix} 12 \end{pmatrix} .
 $$
 The second stage divides by 2, for example $(5 \cdot 7 - 1 \cdot 3)/2 = 16$. The last one is $(16 \cdot 3 - (-4) \cdot 3)/5 = 12$, the determinant of $A$.
 :::

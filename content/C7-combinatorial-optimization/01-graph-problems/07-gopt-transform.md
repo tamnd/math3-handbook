@@ -45,7 +45,7 @@ A driver would ask the tour question in another way: what is the shortest [[walk
 Left: five towns with five roads and their lengths. The arrows show the closed walk P, Q, T, Q, R, S, P of length 15, which uses the road QT twice. Right: the metric closure of this network. Each pair of towns has an edge with the length of a shortest way. The thick edges are the tour P, Q, T, R, S, also of length 15.
 :::
 
-Let $G$ be a connected graph with costs $c(e) \ge 0$. The **metric closure of a graph** $G$ is the [[complete-graph|complete graph]] on the vertices of $G$, in which the edge $uv$ has the cost $d(u, v)$, the smallest cost of a path from $u$ to $v$ in $G$.
+Let $G$ be a connected graph with costs $c(e) \ge 0$. The **metric closure of a graph** $G$ is the [[complete-graph|complete graph]] on the vertices of $G$. In it the edge $uv$ has the cost $d(u, v)$, the smallest cost of a path from $u$ to $v$ in $G$.
 
 These costs satisfy the [[triangle-inequality|triangle inequality]] $d(u, w) \le d(u, v) + d(v, w)$, because a path from $u$ to $v$ and one from $v$ to $w$ give a walk from $u$ to $w$. If some costs are 0, two different vertices can have the distance 0. The algorithm of Floyd and Warshall computes all distances with $O(n^3)$ steps.
 

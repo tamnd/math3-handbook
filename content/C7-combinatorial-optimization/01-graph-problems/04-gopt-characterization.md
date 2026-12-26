@@ -27,11 +27,11 @@ Each question in P has a good characterization: the checker ignores the certific
 
 ## Values
 
-An optimal value gives questions of this kind: "Is there a feasible set of cost at most $t$?" A feasible set is the certificate for "yes", if a polynomial algorithm can test the rule of the family. For "no" we need an argument that each feasible set costs more than $t$. In @sec:gopt-opening you saw such arguments for the route, the network and the pairs.
+An optimal value gives questions of this kind. Is there a feasible set of cost at most $t$? A feasible set is the certificate for "yes", if a polynomial algorithm can test the rule of the family. For "no" we need an argument that each feasible set costs more than $t$. In @sec:gopt-opening you saw such arguments for the route, the network and the pairs.
 
 A theorem that equates a maximum with a minimum gives certificates for all instances at once. For example, in a bipartite graph the largest size $\nu(G)$ of a matching equals the smallest size $\beta(G)$ of a vertex cover (@thm:konig). If somebody claims that there is no matching with $t + 1$ edges, a vertex cover with $t$ vertices proves it. The checker tests each edge once.
 
-For the tour no such theorem is known. A tour of 38 km is a certificate for "there is a tour of at most 38 km". For "there is no tour of at most 37 km" nobody knows a kind of short certificate that works for each map. If there were one, then NP and coNP would be equal, because the problem is [[np-complete|NP-complete]]: a certificate for the "no" of the tour would give one for the "no" of each problem in NP, through the reduction. Most experts do not expect this.
+For the tour no such theorem is known. A tour of 38 km is a certificate for "there is a tour of at most 38 km". For "there is no tour of at most 37 km" nobody knows a kind of short certificate that works for each map. If there were one, then NP and coNP would be equal. The reason is that the problem is [[np-complete|NP-complete]]. Through the reduction, a certificate for the "no" of the tour would give one for the "no" of each problem in NP. Most experts do not expect this.
 
 ## Systems of inequalities
 

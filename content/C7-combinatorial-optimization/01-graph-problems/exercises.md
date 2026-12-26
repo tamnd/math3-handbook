@@ -67,7 +67,7 @@ In a maximization problem all costs are nonnegative integers, each instance has 
 :::
 
 ::: exercise exr:gopt-three-families {level=4 source=garey1979}
-In a directed graph $D = (V, A)$ with $n$ vertices let $\mathcal{F}_1$ be the family of the sets of arcs with at most one arc *out of* each vertex, $\mathcal{F}_2$ the family with at most one arc *into* each vertex, and $\mathcal{F}_3$ the family of the sets without a cycle, where the directions do not count.
+In a directed graph $D = (V, A)$ with $n$ vertices consider three families of sets of arcs. A set is in $\mathcal{F}_1$ if it has at most one arc *out of* each vertex. It is in $\mathcal{F}_2$ if it has at most one arc *into* each vertex. It is in $\mathcal{F}_3$ if it has no cycle, where the directions do not count.
 
 1. Show that a test for each of the three families is easy, and that each family contains all subsets of its members.
 2. For one family, find a member with the most arcs by a greedy algorithm.

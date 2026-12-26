@@ -90,11 +90,11 @@ Here $v(S)$ is the sum of the values of the things in $S$, and $v'(S)$ the sum o
 The numbers in the table are sums of weights, so they are short. The numbers $K$ and $v'_i$ are short too. Hence the running time is a polynomial in the size of the input and $1 / \varepsilon$.
 :::
 
+@fig:gopt-knapsack shows the example. The theorem promises at least half of the best value, so at least 39, and both sets that the table can return have more than 98 percent of it. The bound counts a loss of nearly $K$ for each of the five things, and the best sets have only two or three. For $\varepsilon = \frac{1}{100}$ the unit is $K = 0.082$, and the rounded values are larger than the true ones. Then you should use the true values.
+
 ::: figure fig:gopt-knapsack {fig=c7-gopt-knapsack width=0.95}
 Left: the values of the five things (hollow bars) and their rounded values times $K = 4.1$ (filled bars). The difference is less than 4.1 for each thing. Right: the least weight for each rounded value that occurs, from the last row of the table. The dashed line is the limit 15. The largest rounded value on or below the line is 18, marked by a square.
 :::
-
-@fig:gopt-knapsack shows the example. The theorem promises at least half of the best value, so at least 39, and both sets that the table can return have more than 98 percent of it. The bound counts a loss of nearly $K$ for each of the five things, and the best sets have only two or three. For $\varepsilon = \frac{1}{100}$ the unit is $K = 0.082$, and the rounded values are larger than the true ones. Then you should use the true values.
 
 Why do we round the values and not the weights? A rounded weight can turn a set that is too heavy into one that seems to fit. A rounded value can only choose a feasible set that is a little worse.
 

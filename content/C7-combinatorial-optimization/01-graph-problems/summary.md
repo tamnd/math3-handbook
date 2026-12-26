@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - An instance of a combinatorial optimization problem has a finite ground set, a family of feasible sets that a rule gives, and costs (@def:gopt-problem). The family can be empty, and the costs can be negative.
-- A strongly polynomial algorithm has a number of steps that does not depend on the size of the costs, and its numbers stay short (@def:gopt-strongly-polynomial). Elimination is one, because each entry is a quotient of two subdeterminants (@thm:gopt-gauss).
+- In a strongly polynomial algorithm the number of the steps does not depend on the size of the costs, and all numbers stay short (@def:gopt-strongly-polynomial). Elimination is one, because each entry is a quotient of two subdeterminants (@thm:gopt-gauss).
 - A question has a good characterization if "yes" and "no" both have short certificates (@def:gopt-good-characterization). A rational system $Ax \le b$ has either a short solution or a short vector of Farkas (@prop:gopt-lp-certificate).
 - A routine for the optimal value gives an optimal solution with $\lvert E \rvert + 1$ calls: raise one cost after the other by 1, and keep a raise if the value stays (@thm:gopt-self-reduction).
 - A ratio compares the answer with the optimal value on every instance (@def:gopt-ratio). The ends of a maximal matching are a vertex cover with ratio 2 (@thm:gopt-vertex-cover-two).

@@ -79,7 +79,7 @@ The self-reduction for the pairs of the eight towns. Each column is one call, in
 
 ## What the theorem gives
 
-If a problem has a polynomial algorithm for the value, then it has one for a solution: the $\lvert E \rvert + 1$ calls get costs that are at most 1 larger, so their size grows by at most a few bits for each element. In practice a direct algorithm is better, because it needs no 29 runs.
+If a problem has a polynomial algorithm for the value, then it has one for a solution. The $\lvert E \rvert + 1$ calls get costs that are at most 1 larger, and their size grows by at most a few bits for each element. In practice a direct algorithm is better, because it needs no 29 runs.
 
 We can go one step further back. Let a routine answer only the question "Is there a feasible set of cost at most $t$?", and let the costs be integers. Put $C = \sum_{e} \lvert c(e) \rvert$. Each feasible set has a cost between $-C$ and $C$. Ask first with $t = C$. If the answer is "no", the family is empty. Otherwise a binary search finds the value among the $2C + 1$ integers from $-C$ to $C$, with at most $\log_2(2C + 1) + 1$ more calls. This number is at most a polynomial in the size of the input, but it grows with the length of the costs. So the way through "yes" and "no" gives a polynomial algorithm, and not a strongly polynomial one.
 

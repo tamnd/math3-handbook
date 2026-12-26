@@ -4,13 +4,13 @@ title: What a good algorithm is
 
 ## Polynomial against exponential
 
-Suppose that a computer makes $10^9$ steps in a second. For 20 towns there are about $6 \cdot 10^{16}$ tours, and one step for each of them takes almost two years. An algorithm with $n^3$ steps does 20 towns in 8000 steps, and 1000 towns in one second.
+Suppose that a computer makes $10^9$ steps in a second. For 20 towns there are about $6 \cdot 10^{16}$ tours, and one step for each of them takes almost two years. An algorithm with $n^3$ steps does 20 towns in 8000 steps, and 1000 towns in one second. @fig:gopt-growth compares the tours with three polynomials.
 
 ::: figure fig:gopt-growth {fig=c7-gopt-growth width=0.85}
 The number of the tours $(n-1)!/2$ for $n$ towns (solid line with dots) and the polynomials $n^2$ (dotted), $n^3$ (dashed) and $n^5$ (thin solid line), on a logarithmic scale. The tours pass $n^2$ at $n = 6$, $n^3$ at $n = 7$ and $n^5$ at $n = 10$.
 :::
 
-@fig:gopt-growth compares the tours with three polynomials. A larger power moves the crossing point to the right, and it changes nothing else. So D12 calls an algorithm fast if it runs in polynomial time in the size of the input (@def:npc-class-p). An algorithm with $n^{50}$ steps is polynomial and useless in practice, so the word is a coarse filter. But it does not depend on the computer.
+A larger power moves the crossing point to the right, and it changes nothing else. So D12 calls an algorithm fast if it runs in polynomial time in the size of the input (@def:npc-class-p). An algorithm with $n^{50}$ steps is polynomial and useless in practice, so the word is a coarse filter. But it does not depend on the computer.
 
 ## Steps with long numbers
 
@@ -49,9 +49,7 @@ A = \begin{pmatrix} 2 & 1 & 1 & 3 \\ 1 & 3 & 2 & 1 \\ 1 & 1 & 4 & 2 \\ 3 & 2 & 1
 $$
 The first pivot is 2, and the rows below become
 $$
-\begin{pmatrix} 0 & \tfrac{5}{2} & \tfrac{3}{2} & -\tfrac12 \\[2pt] 0 & \tfrac12 & \tfrac72 & \tfrac12 \\[2pt] 0 & \tfrac12 & -\tfrac12 & \tfrac12 \end{pmatrix}, \qquad\text{then}\qquad
-\begin{pmatrix} 0 & 0 & \tfrac{16}{5} & \tfrac35 \\[2pt] 0 & 0 & -\tfrac45 & \tfrac35 \end{pmatrix}, \qquad\text{then}\qquad
-\begin{pmatrix} 0 & 0 & 0 & \tfrac34 \end{pmatrix}.
+\begin{pmatrix} 0 & \tfrac{5}{2} & \tfrac{3}{2} & -\tfrac12 \\[2pt] 0 & \tfrac12 & \tfrac72 & \tfrac12 \\[2pt] 0 & \tfrac12 & -\tfrac12 & \tfrac12 \end{pmatrix}, \qquad\text{then}\qquad \begin{pmatrix} 0 & 0 & \tfrac{16}{5} & \tfrac35 \\[2pt] 0 & 0 & -\tfrac45 & \tfrac35 \end{pmatrix}, \qquad\text{then}\qquad \begin{pmatrix} 0 & 0 & 0 & \tfrac34 \end{pmatrix}.
 $$
 The second stage could have denominators of $2 \cdot 2 \cdot 5 = 20$, and it has only 5. The denominators come from determinants. The determinants of the upper left squares of $A$ with 1, 2, 3 and 4 rows are 2, 5, 16 and 12. The pivots are the quotients $\frac{2}{1}$, $\frac{5}{2}$, $\frac{16}{5}$ and $\frac{12}{16} = \frac34$. The entry $-\frac45$ belongs to the same rule: the rows 1, 2, 4 and the columns 1, 2, 3 have the determinant $-4$.
 :::

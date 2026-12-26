@@ -58,7 +58,7 @@ The proof has a form that comes back in the whole volume. We cannot compute $\be
 Let $P$ be the problem to minimize $f(x)$ over all $x \in X$. A **relaxation** of $P$ is a problem to minimize $g(x)$ over all $x \in Y$, where $X \subseteq Y$ and $g(x) \le f(x)$ for each $x \in X$. For a maximization problem $P$, the relaxation maximizes $g$ over $Y$, with $X \subseteq Y$ and $g(x) \ge f(x)$ for each $x \in X$.
 :::
 
-If $x \in X$ is optimal for $P$, then $x \in Y$, and the smallest value of the relaxation is at most $g(x) \le f(x)$. So a relaxation of a minimization problem gives a lower bound for the optimal value, and a relaxation of a maximization problem gives an upper bound. If $X$ is empty, there is nothing to bound. If a solution $x$ of the relaxation lies in $X$ and $g(x) = f(x)$, then $x$ is optimal for $P$.
+If $x \in X$ is optimal for $P$, then $x \in Y$, and the smallest value of the relaxation is at most $g(x) \le f(x)$. So a relaxation of a minimization problem gives a lower bound for the optimal value, and a relaxation of a maximization problem gives an upper bound. If $X$ is empty, there is nothing to bound. If an optimal solution $x$ of the relaxation lies in $X$ and $g(x) = f(x)$, then $x$ is optimal for $P$.
 
 The word "relaxation" has another meaning in algorithms for shortest paths. There one relaxes an edge ([[edge-relaxation|edge relaxation]] in D12), and this improves a distance. That is another thing.
 
