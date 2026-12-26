@@ -38,7 +38,7 @@ ALT = ("Three square grids with ten rows and ten columns. In the first grid all 
 
 @figure("n23-smby-matrix", size=(FULL, 2.05), alt=ALT, panels=3)
 def matrix(a, b, d):
-    for c, entry, name in ((a, cesaro, "(a)"), (b, binomial, "(b)"), (d, growing, "(c)")):
+    for c, entry in ((a, cesaro), (b, binomial), (d, growing)):
         for n in range(M):
             top = max(abs(entry(n, k)) for k in range(M))
             for k in range(n + 1):
@@ -55,4 +55,3 @@ def matrix(a, b, d):
             c.label((0, -i - 0.5), str(i), pos="left", size="scriptsize")
         c.label((5, 0), "k", pos="above", size="footnotesize")
         c.label((0, -5), "n", pos="left", size="footnotesize")
-        c.text((5, -M), name, pos="below", size="footnotesize", gap=4)

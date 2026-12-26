@@ -29,5 +29,5 @@ def cutoffs(c):
         c.curve([(i / 40, PHI[name](i / 40)) for i in range(281)], color=col, width=1.1)
     c.text((2.9, PHI["lambert"](2.9)), "Lambert", pos="above right", size="scriptsize", color="series2", gap=3)
     c.text((1.35, PHI["riemann"](1.35)), "Riemann", pos="above right", size="scriptsize", color="series3", gap=3)
-    c.text((0.42, 0.6), "Abel", pos="below left", size="scriptsize", color="series1", gap=3)
+    c.text((1.45, PHI["abel"](1.45)), "Abel", pos="below left", size="scriptsize", color="series1", gap=3)
     c.text((1.0, 0.04), "Riesz", pos="left", size="scriptsize", color="ink", gap=5)

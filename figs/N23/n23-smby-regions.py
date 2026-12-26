@@ -30,8 +30,8 @@ def regions(c):
     c.region([(-6.2, -3.4), (1, -3.4), (1, 3.4), (-6.2, 3.4)], color="series3", k=0.92, edge=None, width=0)
     c.region([(-2 + 3 * math.cos(math.radians(t)), 3 * math.sin(math.radians(t))) for t in range(0, 360, 2)],
              color="series1", k=0.72, edge="series1", width=0.9)
-    c.region([(math.cos(math.radians(t)), math.sin(math.radians(t))) for t in range(0, 360, 3)], color="accent", k=0.4,
-             edge="accent", width=0.9)
+    c.region([(math.cos(math.radians(t)), math.sin(math.radians(t))) for t in range(0, 360, 3)], color="series1", k=0.35,
+             edge="series1", width=0.9)
     c.axes(-6.2, 2.4, -3.4, 3.4, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z", xticks=[-5, -2],
            yticks=(), over=0.35, zero="")
     c.segment((1, -3.4), (1, 3.4), color="series3", width=1.1)

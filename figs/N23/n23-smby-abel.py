@@ -19,7 +19,7 @@ def half(x):
 
 CURVES = [(half, 0.5, 0.6048986434, "series1"), (lambda x: x / (1 + x), 0, 0.5, "series2"),
           (lambda x: x / (1 + x) ** 2, -1, 0.25, "series3"),
-          (lambda x: x * (1 - 4 * x + x * x) / (1 + x) ** 4, -3, -0.125, "accent")]
+          (lambda x: x * (1 - 4 * x + x * x) / (1 + x) ** 4, -3, -0.125, "ink")]
 for _f, _s, _end, _ in CURVES:
     assert abs(math.fsum((-1) ** (n - 1) * n ** -_s * 0.7**n for n in range(1, 400)) - _f(0.7)) < 1e-9
     assert abs(_f(1) - _end) < 1e-9

@@ -41,7 +41,7 @@ def grandi(c):
     c.segment((-0.7, 0.5), (20.6, 0.5), color="muted", width=0.5, dash="dashed")
     c.curve([(i / 10, power(i / 10)) for i in range(10 * N + 1)], color="series3", width=1.0)
     for n in range(1, N + 1):
-        c.polygon([(n - 0.17, 0.476), (n + 0.17, 0.476), (n + 0.17, 0.524), (n - 0.17, 0.524)], fill="white",
+        c.polygon([(n - 0.17, 0.476), (n + 0.17, 0.476), (n + 0.17, 0.524), (n - 0.17, 0.524)],
                   color="series2", width=0.7)
     c.points([(n, float(m)) for n, m in enumerate(MEANS)], color="series1", r=1.5)
     c.points([(n, s) for n, s in enumerate(S)], color="ink", hollow=True, r=1.9)

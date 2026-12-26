@@ -40,13 +40,11 @@ def parabola(a, b):
         a.curve([(k / 20, C[i] * (k / 20) ** 2 - 1 / 12) for k in range(121)], color="ink", width=0.7, dash="dashed")
         a.label((6, smooth(i, 6)), rf"\eta_{i}", pos="right", size="scriptsize", color=COLORS[i], gap=3)
     a.point((0, -1 / 12), color="ink", r=2.0)
-    a.text((3, 7.2), "(a)", size="footnotesize")
     diff = {i: [(k / 20, smooth(i, k / 20) - C[i] * (k / 20) ** 2) for k in range(40, 241)] for i in ETA}
     lo, hi = min(y for p in diff.values() for _, y in p), max(y for p in diff.values() for _, y in p)
-    assert -0.145 < lo < hi < -0.02
-    b.axes(1.5, 12, -0.15, 0.0, xlabel="N", ylabel="", xticks=[2, 4, 6, 8, 10, 12], yticks=[-1 / 12, 0],
-           yticklabels=[r"-\tfrac1{12}", "0"], over=0.004, zero="", origin=(1.5, -0.15))
+    assert -0.2 < lo < hi < -0.01
+    b.axes(1.5, 12, -0.21, 0.0, xlabel="N", ylabel="", xticks=[2, 4, 6, 8, 10, 12], yticks=[-1 / 12, 0],
+           yticklabels=[r"-\tfrac1{12}", "0"], over=0.004, zero="", origin=(1.5, -0.21))
     b.segment((1.5, -1 / 12), (12, -1 / 12), color="muted", width=0.9, dash="dashed")
     for i in ETA:
         b.curve(diff[i], color=COLORS[i], width=1.0)
-    b.text((7, 0.0), "(b)", size="footnotesize")
