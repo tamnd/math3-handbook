@@ -1,0 +1,10 @@
+key: valiant1979
+type: article
+authors: [Leslie G. Valiant]
+title: "The complexity of computing the permanent"
+venue: "Theoretical Computer Science, 8(2)"
+year: 1979
+pages: 189-201
+doi: 10.1016/0304-3975(79)90044-6
+open: true
+note: Defines the class #P and proves that the permanent of a matrix with entries 0 and 1 is complete for it.

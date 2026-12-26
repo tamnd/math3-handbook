@@ -1,0 +1,10 @@
+key: caipavansivakumar1999
+type: inproceedings
+authors: [Jin-Yi Cai, A. Pavan, D. Sivakumar]
+title: "On the hardness of permanent"
+venue: "STACS 99, Lecture Notes in Computer Science, 1563"
+year: 1999
+pages: 90-99
+doi: 10.1007/3-540-49116-3_8
+open: false
+note: Shows that the permanent stays hard for programs that are right only on a small part of the matrices.
