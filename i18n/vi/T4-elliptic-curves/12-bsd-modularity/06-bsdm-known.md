@@ -1,12 +1,12 @@
 ---
 title: "Những gì đã được chứng minh"
 source: content/T4-elliptic-curves/12-bsd-modularity/06-bsdm-known.md
-source_hash: "02149837"
+source_hash: "253c83ab"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả thuyết chưa được chứng minh trong trường hợp tổng quát, nhưng một số phần của nó đã là định lý. Chúng cần định lý modula, hoặc với các đường cong có phép nhân phức thì cần lý thuyết cũ hơn về các đặc trưng Hecke. Mục này liệt kê chúng mà không chứng minh. Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố dạng mạnh cho mỗi đường cong mà nhóm Selmer lũy thừa $q$ có đối hạng $0$ hoặc $1$ với một số nguyên tố $q$ nào đó [@openai2026o]. Nếu Ш$(E)$ hữu hạn, đối hạng này bằng hạng của $E(\mathbb{Q})$. Bản thảo không tuyên bố gì khi đối hạng ít nhất là 2. Vào lúc viết sách, nó chưa được bình duyệt, và chương này không dùng đến nó.
+Giả thuyết chưa được chứng minh trong trường hợp tổng quát, nhưng một số phần của nó đã là định lý. Chúng cần định lý modula, hoặc với các đường cong có phép nhân phức thì cần lý thuyết cũ hơn về các đặc trưng Hecke. Mục này liệt kê chúng mà không chứng minh. Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố dạng mạnh cho mỗi đường cong mà nhóm Selmer lũy thừa $q$ có đối hạng $0$ hoặc $1$ với một số nguyên tố $q$ nào đó [@openai2026o]. Nếu Ш$(E)$ hữu hạn, đối hạng này bằng hạng của $E(\mathbb{Q})$. Bản thảo không tuyên bố gì khi đối hạng ít nhất là 2. Hai bản thảo sau đó của OpenAI cùng đề ngày 19 tháng 12 năm 2026. Một bản tuyên bố dạng yếu cho mọi đường cong eliptic trên $\mathbb{Q}$ [@openai2026dc]. Bản kia tuyên bố rằng Ш hữu hạn với mọi đường cong eliptic trên một trường số [@openai2026dd]. Vào lúc viết sách, cả ba bản đều chưa được bình duyệt, và chương này không dùng đến chúng.
 
 ## Hạng giải tích 0 và 1
 
@@ -22,9 +22,9 @@ Vậy dạng yếu đúng khi $r_{\mathrm{an}} \le 1$, như với 11a3 và 37a. 
 
 ## Hạng giải tích 2 trở lên
 
-Ở đây, trong trường hợp tổng quát, ta biết rất ít. Với 389a, phép xuống thang cho hạng 2, và $r_{\mathrm{an}} = 2$ theo Mục 12.3. Với 5077a, phép xuống thang cho hạng 3, và $r_{\mathrm{an}} = 3$ theo Buhler, Gross và Zagier. Vậy dạng yếu đúng cho hai đường cong này. Nhưng chưa ai biết Ш$(E)$ có hữu hạn hay không, dù chỉ cho một đường cong với $r_{\mathrm{an}} \ge 2$. Khi đó dạng mạnh chỉ là một khẳng định bằng số, dự đoán $m = 1$ cho 389a và 5077a.
+Ở đây, trong trường hợp tổng quát, ta biết rất ít. Với 389a, phép xuống thang cho hạng 2, và $r_{\mathrm{an}} = 2$ theo Mục 12.3. Với 5077a, phép xuống thang cho hạng 3, và $r_{\mathrm{an}} = 3$ theo Buhler, Gross và Zagier. Vậy dạng yếu đúng cho hai đường cong này. Nhưng chưa có chứng minh nào đã được bình duyệt rằng Ш$(E)$ hữu hạn, dù chỉ cho một đường cong với $r_{\mathrm{an}} \ge 2$. Khi đó dạng mạnh chỉ là một khẳng định bằng số, dự đoán $m = 1$ cho 389a và 5077a.
 
-Cũng chưa biết trong trường hợp tổng quát rằng $r_{\mathrm{an}} \ge 2$ kéo theo hạng ít nhất bằng 2. Các điểm Heegner có độ cao 0 khi $L'(E/K, 1) = 0$, và chưa có cách dựng điểm tổng quát nào khác. @fig:bsdm-known tóm tắt những gì đã được chứng minh.
+Cũng chưa có chứng minh nào đã được bình duyệt rằng trong trường hợp tổng quát $r_{\mathrm{an}} \ge 2$ kéo theo hạng ít nhất bằng 2. Các điểm Heegner có độ cao 0 khi $L'(E/K, 1) = 0$, và chưa có cách dựng điểm tổng quát nào khác với chứng minh đã được bình duyệt. @fig:bsdm-known tóm tắt những gì đã được chứng minh.
 
 ::: figure fig:bsdm-known {fig=t4-bsdm-known width=0.95}
 Những gì đã được chứng minh về giả thuyết, theo hạng giải tích. Với $r_{\mathrm{an}} = 0$: hạng 0 (Coates-Wiles 1977 cho các đường cong có phép nhân phức) và, trong trường hợp tổng quát, hạng 0 và Ш hữu hạn (Gross-Zagier và Kolyvagin). Với $r_{\mathrm{an}} = 1$: hạng 1 và Ш hữu hạn (Gross-Zagier và Kolyvagin). Với $r_{\mathrm{an}} \ge 2$: dạng yếu được kiểm tra cho từng đường cong như 389a và 5077a; tính hữu hạn của Ш chưa biết cho đường cong nào.
