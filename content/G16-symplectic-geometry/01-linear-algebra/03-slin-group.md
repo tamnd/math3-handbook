@@ -35,7 +35,7 @@ The eigenvalues other than $1$ and $-1$ fall into pairs $\{ \lambda, 1/\lambda \
 So an eigenvalue off the real line and off the unit circle comes in a group of four. A real eigenvalue other than $1$ and $-1$ comes in a pair $\lambda, 1/\lambda$, and one on the unit circle in a pair $\lambda, \bar\lambda$ (@fig:slin-eigenvalues). Let $P$ change continuously. A simple eigenvalue on the circle cannot leave it: off the circle, $\lambda$ and $1/\bar\lambda$ would be two eigenvalues near one point.
 
 ::: figure fig:slin-eigenvalues {fig=g16-slin-eigenvalues width=0.95}
-The groups of eigenvalues of a symplectic matrix and the unit circle. (a) Two pairs on the unit circle. (b) Two pairs on the real line. (c) A group of four $\lambda, \bar\lambda, 1/\lambda, 1/\bar\lambda$. In (c) each dashed line through $0$ joins an eigenvalue and the inverse of its conjugate.
+The groups of eigenvalues of a symplectic matrix and the unit circle. (a) The pairs of $\lambda$ and $\kappa$ on the unit circle. (b) Two pairs on the real line. (c) A group of four $\lambda, \bar\lambda, 1/\lambda, 1/\bar\lambda$. In (c) each dashed line through $0$ joins an eigenvalue and the inverse of its conjugate.
 :::
 
 ## The Lie algebra

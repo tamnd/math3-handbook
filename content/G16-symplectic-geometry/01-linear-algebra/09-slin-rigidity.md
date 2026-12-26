@@ -22,12 +22,12 @@ Let $T$ be a linear map of $\mathbb{R}^{2n}$ with $|\omega_0(Tu, Tv)| = |\omega_
 The functions $f(u, v) = \omega_0(Tu, Tv)$ and $g(u, v) = \omega_0(u, v)$ are polynomials in the $4n$ coordinates of $u$ and $v$, and $(f - g)(f + g) = f^2 - g^2 = 0$ everywhere. If $f - g$ is not $0$ at some point, then it is not $0$ on a neighborhood of this point. There $f + g = 0$, and a polynomial that is zero on an open set is zero everywhere. So $f = g$ or $f = -g$.
 :::
 
-The plan: if the theorem fails, a transposed matrix lowers $\omega_0(u, v)$ from $1$ to $\pm\lambda^2$ with $0 < \lambda < 1$ for some pair. We start one symplectic basis with $u, v$ and a second one with their images, divided by $\lambda$. In these bases the map puts the unit ball into $Z(\lambda)$.
+The plan: if the theorem fails, a transposed matrix lowers $\omega_0(u, v)$ from $1$ to $\pm\lambda^2$ with $0 < \lambda < 1$ for some pair. We start one symplectic basis with $u, v$ and a second one with their images, divided by $\lambda$. In the coordinates given by the inner products with these vectors the map puts the unit ball into $Z(\lambda)$ (@fig:slin-rigidity).
 
 ::: proof (Proof of @thm:slin-rigidity)
 Let $T = P^{\mathsf T}$. If $T^*\omega_0 = \varepsilon\omega_0$ with $\varepsilon = \pm1$, then $PJ_0P^{\mathsf T} = \varepsilon J_0$. The inverse of both sides gives $J_0 = \varepsilon P^{\mathsf T}J_0P$, and so $P^*\omega_0 = \varepsilon\omega_0$. So by @lem:slin-sign it is enough to show that $|\omega_0(Tu, Tv)| = |\omega_0(u, v)|$ for all $u, v$. Suppose that this is false for a pair $u, v$.
 
-*Step 1.* If $|\omega_0(Tu, Tv)| > |\omega_0(u, v)|$, we replace $P$ by $P^{-1}$ and the pair by $Tu, Tv$. The transposed matrix of $P^{-1}$ is $T^{-1}$, and it takes the new pair to $u, v$. The assumption on $P$ is the same for $P$ and $P^{-1}$. So we may assume that $|\omega_0(Tu, Tv)| < |\omega_0(u, v)|$.
+*Step 1.* If $|\omega_0(Tu, Tv)| > |\omega_0(u, v)|$, we replace $P$ by $P^{-1}$ and the pair by $Tu, Tv$. The transposed matrix $T^{-1}$ of $P^{-1}$ takes the new pair to $u, v$, and the assumption is the same for $P$ and $P^{-1}$. So we may assume that $|\omega_0(Tu, Tv)| < |\omega_0(u, v)|$.
 
 *Step 2.* The strict inequality stays true if we change $u$ and $v$ a little. The map $T$ is an isomorphism, so $\omega_0(Tu, Tv)$ is a polynomial in $u$ and $v$ that is not zero everywhere, and so it is not zero on any open set. After a small change of the pair $0 < |\omega_0(Tu, Tv)| < |\omega_0(u, v)|$. Divide $u$ by $\omega_0(u, v)$. Now
 $$ \omega_0(u, v) = 1 , \qquad \omega_0(Tu, Tv) = \varepsilon\lambda^2 , \qquad 0 < \lambda < 1 , \quad \varepsilon = \pm1 . $$ {#eq:slin-rigidity-values}
@@ -40,7 +40,7 @@ The matrices $(A'^{\mathsf T})^{-1}$ and $(A^{\mathsf T})^{-1}$ are symplectic. 
 :::
 
 ::: figure fig:slin-rigidity {fig=g16-slin-rigidity width=1.0}
-The two bases in the proof of @thm:slin-rigidity, for $n = 1$. (a) The vectors $u$ and $v$ span a parallelogram of area $1$. (b) The images $Tu$ and $Tv$ span the small parallelogram of area $\lambda^2$. The vectors $Tu/\lambda$ and $Tv/\lambda$ span the large one of area $1$. (c) In the coordinates of the two bases $P$ maps the unit disc to the disc of radius $\lambda$.
+The proof of @thm:slin-rigidity for $n = 1$. (a) The vectors $u$ and $v$ span a parallelogram of area $1$. (b) The images $Tu$ and $Tv$ span the small parallelogram of area $\lambda^2$. The vectors $Tu/\lambda$ and $Tv/\lambda$ span the large one of area $1$. (c) In the coordinates $\langle x, Tu/\lambda \rangle, \langle x, Tv/\lambda \rangle$ of $x$ and $\langle Px, u \rangle, \langle Px, v \rangle$ of $Px$ the map $P$ takes the unit disc to the disc of radius $\lambda$.
 :::
 
 For $n = 1$ the theorem says that $\det P = \pm1$. For $n \ge 2$ the volume does not give the result, as $\operatorname{diag}(\frac13, \frac13, 3, 3)$ in the order $(q_1, p_1, q_2, p_2)$ shows. Here $\lambda = \frac13$ for the pair of the vectors of $q_1$ and $p_1$.

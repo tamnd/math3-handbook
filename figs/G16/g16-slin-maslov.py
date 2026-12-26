@@ -29,8 +29,8 @@ def index(angle, steps=400):
 assert abs(index(full) - 1) < 1e-9 and abs(index(swing)) < 1e-9
 
 ALT = ("Four panels. In the first a line turns through four positions, and in the second four points run once round "
-       "a circle. In the third a line swings to both sides of the horizontal, and in the fourth two arrows leave the "
-       "point 1 of the circle along an arc, up and down.")
+       "a circle. In the third a line swings to both sides of the horizontal, and in the fourth two double "
+       "arrows on the circle join the point 0, 2, 4 at the right to the points 1 and 3.")
 
 
 def direction(a, r=1.0):

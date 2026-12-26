@@ -13,7 +13,7 @@ The numbers $r_j$ are unique. If $Q(z) = \langle Sz, z \rangle$, then the eigenv
 :::
 
 ::: proof
-Let $S$ be the symmetric matrix of $Q$, and let $B = S^{1/2}J_0S^{1/2}$. This matrix is skew and invertible. A real eigenvalue of a skew matrix is $0$, so $B$ has none. By @cor:spec-real-normal-form there are an orthonormal basis $x_1, \dots, x_n, y_1, \dots, y_n$ and numbers $d_1 \ge \dots \ge d_n > 0$ with $Bx_j = d_jy_j$ and $By_j = -d_jx_j$. Let $R$ be the orthogonal matrix with these columns, and let $D = \operatorname{diag}(d_1, \dots, d_n, d_1, \dots, d_n)$. Then $R^{\mathsf T}BR = DJ_0 = J_0D$. Put
+Let $S$ be the symmetric matrix of $Q$, and let $B = S^{1/2}J_0S^{1/2}$. This matrix is skew and invertible. An eigenvalue of a skew matrix has the real part $0$, so $B$ has no real one. By @cor:spec-real-normal-form there are an orthonormal basis $x_1, \dots, x_n, y_1, \dots, y_n$ and numbers $d_1 \ge \dots \ge d_n > 0$ with $Bx_j = d_jy_j$ and $By_j = -d_jx_j$. Let $R$ be the orthogonal matrix with these columns, and let $D = \operatorname{diag}(d_1, \dots, d_n, d_1, \dots, d_n)$. Then $R^{\mathsf T}BR = DJ_0 = J_0D$. Put
 $$ P = S^{-1/2}RD^{1/2} . $$ {#eq:slin-williamson-map}
 We get $P^{\mathsf T}SP = D^{1/2}R^{\mathsf T}RD^{1/2} = D$, which is @eq:slin-williamson with $r_j^2 = 1/d_j$. Also $B^{-1} = -S^{-1/2}J_0S^{-1/2}$, and so
 $$ P^{\mathsf T}J_0P = -D^{1/2}(R^{\mathsf T}BR)^{-1}D^{1/2} = -D^{1/2}(DJ_0)^{-1}D^{1/2} = J_0 . $$
@@ -27,7 +27,7 @@ $$ E(a_1, \dots, a_n) = \Bigl\{ z \in \mathbb{C}^n : \sum_{j=1}^n \frac{\pi|z_j|
 The number $a_j = \pi r_j^2$ is the area of the disc in which this ellipsoid meets the plane of $z_j$. The flow of $Q$ turns the plane of $z_j$ by $z_j \mapsto e^{-2it/r_j^2}z_j$, which has the period $\pi r_j^2$. So the areas are the periods of the normal modes.
 
 ::: example ex:slin-half-axes (Half axes 1, 2, 3, 4)
-Let $Q = \sum_j (q_j^2/a_j^2 + p_j^2/b_j^2)$, so the ellipsoid has the half axes $a_j$ and $b_j$ along the coordinates. The map $q_j \mapsto \sqrt{a_j/b_j}\,q_j$, $p_j \mapsto \sqrt{b_j/a_j}\,p_j$ is symplectic and gives $Q = \sum_j |z_j|^2/(a_jb_j)$. So $r_j^2 = a_jb_j$. In $\mathbb{R}^4$ take the half axes $1, 2, 3, 4$. If $1$ and $2$ belong to the first pair and $3$ and $4$ to the second, then $r_1^2 = 2$ and $r_2^2 = 12$. With the pairs $(1, 3)$ and $(2, 4)$ they are $3$ and $8$. An orthogonal map takes one of these ellipsoids to the other, but no symplectic linear map does.
+Let $Q = \sum_j (q_j^2/s_j^2 + p_j^2/t_j^2)$, so the ellipsoid has the half axes $s_j$ and $t_j$ along the coordinates. The map $q_j \mapsto \sqrt{s_j/t_j}\,q_j$, $p_j \mapsto \sqrt{t_j/s_j}\,p_j$ is symplectic and gives $Q = \sum_j |z_j|^2/(s_jt_j)$. So $r_j^2 = s_jt_j$. In $\mathbb{R}^4$ take the half axes $1, 2, 3, 4$. If $1$ and $2$ belong to the first pair and $3$ and $4$ to the second, then $r_1^2 = 2$ and $r_2^2 = 12$. With the pairs $(1, 3)$ and $(2, 4)$ they are $3$ and $8$. An orthogonal map takes one of these ellipsoids to the other, but no symplectic linear map does.
 :::
 
 ::: example ex:slin-tilted (A form with a mixed term)
@@ -35,7 +35,7 @@ Let $Q = 2q_1^2 + 2q_1q_2 + 2q_2^2 + p_1^2 + p_2^2$. The matrix $K = \begin{pmat
 :::
 
 ::: figure fig:slin-williamson {fig=g16-slin-williamson width=1.0}
-Sections of the ellipsoid $2q_1^2 + 2q_1q_2 + 2q_2^2 + p_1^2 + p_2^2 < 1$ through its center. (a) The plane of $q_1$ and $q_2$: the axes of the ellipse are not the coordinate axes. (b) The plane of $q_1$ and $p_1$. (c), (d) After a symplectic map to the normal form the sections by the planes of $z_1$ and $z_2$ are discs of the areas $\pi r_1^2 = 1.814$ and $\pi r_2^2 = 3.142$.
+Sections of the ellipsoid $2q_1^2 + 2q_1q_2 + 2q_2^2 + p_1^2 + p_2^2 < 1$ through its center. (a) The plane of $q_1$ and $q_2$: the axes of the ellipse are not the coordinate axes. (b) The plane of $q_1$ and $p_1$. (c), (d) After a symplectic map to the normal form the sections by the planes of $z_1$ and $z_2$ are discs of the areas $\pi r_1^2$ and $\pi r_2^2$.
 :::
 
 The program finds the $r_j$ from the eigenvalues of the symmetric matrix $-B^2 = B^{\mathsf T}B$. These are the numbers $1/r_j^4$, each twice.

@@ -37,8 +37,8 @@ for w in (0.3 + 0.2j, -0.5j, -0.6 + 0.1j, 0.0):
 T = np.linspace(0, 2 * math.pi, 241)
 RADII = (0.25, 0.5, 0.7)
 X0, X1, Y1 = -3.1, 3.1, 4.1
-ALT = ("Two panels. The first is the upper half plane with nested circles round the point i and with arcs through i "
-       "that end on the real line. The second is a disc with concentric circles and four diameters, in the same "
+ALT = ("Two panels. The first is the upper half plane with nested circles round the point i and with three arcs "
+       "and a vertical half line through i that end on the real line. The second is a disc with concentric circles and four diameters, in the same "
        "colors. A dot marks i in the first and 0 in the second.")
 
 

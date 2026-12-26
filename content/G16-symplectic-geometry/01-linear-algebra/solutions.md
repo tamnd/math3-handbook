@@ -77,7 +77,7 @@ For $n = 1$ the value $\omega_0(v, w) = q(v)p(w) - p(v)q(w)$ is the determinant 
 :::
 
 ::: solution exr:slin-small-williamson
-The half axes are $a = 1$ and $b = \frac12$, and $r_1^2 = ab = \frac12$ by @ex:slin-half-axes. The matrix $P = \operatorname{diag}(\sqrt2, 1/\sqrt2)$ gives $Q(Pz) = 2q^2 + 2p^2$. The area of the ellipse is $\pi ab = \pi/2$. This is $\pi r_1^2$, because a symplectic map of the plane keeps areas.
+The half axes are $s = 1$ and $t = \frac12$, and $r_1^2 = st = \frac12$ by @ex:slin-half-axes. The matrix $P = \operatorname{diag}(\sqrt2, 1/\sqrt2)$ gives $Q(Pz) = 2q^2 + 2p^2$. The area of the ellipse is $\pi st = \pi/2$. This is $\pi r_1^2$, because a symplectic map of the plane keeps areas.
 :::
 
 ::: solution exr:slin-mixed-kind
@@ -164,7 +164,7 @@ The line $e^{\pi it}\mathbb{R}$ is the graph of $A(t) = \tan\pi t$. It meets $i\
 :::
 
 ::: solution exr:slin-compact
-*An inner product.* By @thm:lgp-closed-subgroup $K$ is a Lie group. If it is finite, we take sums in place of integrals. In general, take a basis of the cotangent space of $K$ at $1$, move it to all points with the right translations, and let $dk$ be the density of the product of these forms. It does not change under $k \mapsto kh$, and the volume of the compact group is finite. Put
+*An inner product.* By @thm:lgp-closed-subgroup $K$ is a Lie group. If it is finite, we take sums in place of integrals. In general, take a basis of the cotangent space of $K$ at $1$, move it to all points with the right translations, and let $dk$ be the product of these forms. This is a volume form, and it orients $K$. The right translations keep it, so they keep the orientation and the integral. The volume of the compact group is finite. Put
 $$ g(v, w) = \int_K \langle kv, kw \rangle\,dk . $$
 This is bilinear and symmetric, and $g(v, v) > 0$ for $v \ne 0$. For $h \in K$ we get $g(hv, hw) = \int_K \langle khv, khw \rangle\,dk = g(v, w)$.
 

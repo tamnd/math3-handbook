@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The word "symplectic" is due to Weyl. In 1939 he proposed it in *The Classical Groups* [@weyl1939] in place of "complex group", his older name, which referred to line complexes and caused confusion with complex numbers. The new word is the Greek form of the Latin one. We take this from the quotation of his page 165 in the lectures of Cannas da Silva [@cannasdasilva2001]. Williamson [@williamson1936] found the normal forms of quadratic Hamiltonians in 1936, and @thm:slin-williamson is the definite case. Arnold [@arnold1967] described the index of Maslov as a characteristic class in 1967. Gromov [@gromov1985] proved the non-squeezing theorem for all symplectic maps in 1985.
+The word "symplectic" is due to Weyl [@weyl1939]. He put a Greek root in the place of the Latin root of "complex", so that the name of the group does not suggest complex numbers. We take this from the introduction to the lectures of Cannas da Silva [@cannasdasilva2001]. Williamson [@williamson1936] found the normal forms of quadratic Hamiltonians in 1936, and @thm:slin-williamson is the definite case. Arnold [@arnold1967] described the index of Maslov as a characteristic class in 1967. Gromov [@gromov1985] proved the non-squeezing theorem for all symplectic maps in 1985.
 
 ## Where it goes
 

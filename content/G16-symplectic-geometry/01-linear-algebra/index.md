@@ -8,7 +8,7 @@ A linear map of $\mathbb{R}^4$ can turn the unit ball into a long thin ellipsoid
 Shadows on the plane of $q_1$ and $p_1$ of three images of the unit ball of $\mathbb{R}^4$. The dashed circle is the shadow of the ball before the map. (a) The map $\operatorname{diag}(\frac13, 3, \frac13, 3)$ of the coordinates $(q_1, p_1, q_2, p_2)$ keeps the form, and the shadow has the area $\pi$. (b) The map $\operatorname{diag}(\frac13, \frac13, 3, 3)$ keeps the volume but not the form, and the area is $\pi/9$. (c) The map $q_1' = q_1 + p_2$, $q_2' = q_2 + p_1$ keeps the form, and the area is $\pi\sqrt2$.
 :::
 
-Sections 1.2 to 1.6 study the vector spaces with such a form, their subspaces, their maps and the complex structures that fit them. Loops of such maps and of such subspaces carry an integer, the Maslov index. Sections 1.7 to 1.9 come back to the ball. They bring each ellipsoid to a normal form, prove that a symplectic linear map cannot squeeze a ball into a thinner cylinder, and show that this property recovers the form up to its sign. Chapters 10 and 11 prove the same facts for maps that are not linear.
+Sections 1.2 to 1.6 study the vector spaces with such a form, their subspaces, their maps and the complex structures that fit them. Loops of such maps and of such subspaces carry an integer, the Maslov index. Sections 1.7 to 1.9 come back to the ball. They bring each ellipsoid to a normal form, prove that a symplectic linear map cannot squeeze a ball into a thinner cylinder, and show that this property recovers the form up to its sign. Chapters 10 and 11 prove the last two facts for maps that are not linear.
 
 ## Goals
 

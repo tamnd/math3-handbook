@@ -14,7 +14,7 @@ Take the parallelogram that $v$ and $w$ span, and project it to the plane of $q_
 Use the order $(q_1, p_1, q_2, p_2)$ in $\mathbb{R}^4$. The map $\operatorname{diag}(\frac13, 3, \frac13, 3)$ multiplies each of the two signed areas by $\frac13 \cdot 3 = 1$, so it keeps $\omega_0$. The map $\operatorname{diag}(\frac13, \frac13, 3, 3)$ multiplies the first area by $\frac19$ and the second by $9$. It does not keep $\omega_0$, but its determinant is $1$, so it keeps the volume. It puts the unit ball into the cylinder of radius $\frac13$ around the plane $q_1 = p_1 = 0$.
 :::
 
-The shadow of the unit ball under the first map is an ellipse with the half axes $\frac13$ and $3$, so its area is $\pi$. The second map gives a disc of area $\pi/9$. The area is the thing to watch, not the shape.
+The shadow of the unit ball under the first map is an ellipse with the half axes $\frac13$ and $3$, so its area is $\pi$. The second map gives a disc of area $\pi/9$.
 
 ::: example ex:slin-shear (A map that mixes the pairs)
 Let $q_1' = q_1 + p_2$ and $q_2' = q_2 + p_1$, and keep $p_1$ and $p_2$. Then
