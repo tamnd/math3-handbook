@@ -1,7 +1,7 @@
 ---
 title: "Phương trình x + y = 1 trong các phần tử S-khả nghịch"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/05-dsun-s-unit.md
-source_hash: "b5b984ac"
+source_hash: "a3759c8a"
 translator: agent
 reviewed_by: ""
 ---

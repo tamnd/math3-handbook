@@ -1,7 +1,7 @@
 ---
 title: "Ba số và các ước nguyên tố của chúng"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/08-dsun-abc.md
-source_hash: "599e904a"
+source_hash: "666a8713"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Ngoài một chứng minh còn bị tranh cãi, giả thuyết này còn mở tr
 
 Với các đa thức, điều tương tự là một định lý, với bậc thay cho $\log$. Với $f \neq 0$ trong $k[t]$, gọi $\operatorname{rad}(f)$ là tích các nhân tử monic bất khả quy khác nhau của $f$. Trên một bao đóng đại số, bậc của nó là số các nghiệm khác nhau của $f$.
 
-::: theorem thm:dsun-mason-stothers (Mason và Stothers)
+::: theorem thm:dsun-mason-stothers (Mason và Stothers) {lean="none: Mathlib has it for a + b + c = 0 as the theorem Polynomial.abc; the tie is not made yet"}
 Cho $k$ là một trường có đặc số $0$, và cho $a, b, c \in k[t]$ khác không, nguyên tố cùng nhau, không phải tất cả là hằng số, với $a + b = c$. Khi đó
 $$ \max(\deg a, \deg b, \deg c) \leq \deg\operatorname{rad}(abc) - 1 . $$
 :::
@@ -35,7 +35,7 @@ Nếu $\pi^e$ với $e \geq 1$ là lũy thừa đúng của một đa thức b�
 
 Đây là **định lý Mason-Stothers** [@stothers1981; @mason1984]. Định lý này chặt: $t^2 + (1 - t^2) = 1$ có $\operatorname{rad}(abc) = t(t^2 - 1)$ sai khác một hằng số, có bậc $3 = 2 + 1$. Trong đặc số $p$, nó sai với $t^{p^e} + (1 - t)^{p^e} = 1$, vì các đạo hàm triệt tiêu.
 
-::: corollary cor:dsun-fermat-polynomials (Phương trình Fermat cho đa thức)
+::: corollary cor:dsun-fermat-polynomials (Phương trình Fermat cho đa thức) {lean="none: Mathlib has it as the theorem Polynomial.flt; the tie is not made yet"}
 Cho $k$ là một trường có đặc số $0$ và $n \geq 3$. Không có các đa thức $a, b, c \in k[t]$ khác không, nguyên tố cùng nhau, không phải tất cả là hằng số, với $a^n + b^n = c^n$.
 :::
 
