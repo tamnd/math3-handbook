@@ -1,7 +1,7 @@
 ---
 title: Phép trình bày nhóm
 source: content/A3-groups/11-free-groups/03-pres-presentations.md
-source_hash: "33c9a90d"
+source_hash: "6d35fd4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Cho $G$ là một nhóm sinh bởi $T$, và cho $\varphi : F(T) \to G$ là đồ
 Cho $R$ là một tập con của một nhóm $F$. **Bao đóng chuẩn tắc** của $R$ trong $F$ là nhóm con sinh bởi tất cả các liên hợp $g r g^{-1}$ với $g \in F$ và $r \in R$. Ta viết nó là $\langle\langle R \rangle\rangle$.
 :::
 
+::: lean def:pres-normal-closure
+:::
+
 ::: proposition prop:pres-normal-closure (Nhóm con chuẩn tắc nhỏ nhất)
 $\langle\langle R \rangle\rangle$ là một nhóm con chuẩn tắc của $F$ chứa $R$, và nó nằm trong mọi nhóm con chuẩn tắc của $F$ chứa $R$.
 :::
 
 ::: proof
 Một phần tử của $\langle\langle R \rangle\rangle$ là một tích $c_1 \cdots c_m$ của các liên hợp $c_i = g_i r_i^{\pm 1} g_i^{-1}$. Với $h \in F$, liên hợp $h c_1 \cdots c_m h^{-1}$ bằng $(h c_1 h^{-1}) \cdots (h c_m h^{-1})$, và mỗi $h c_i h^{-1} = (h g_i) r_i^{\pm 1} (h g_i)^{-1}$ lại là một liên hợp. Vậy $\langle\langle R \rangle\rangle$ là chuẩn tắc. Nó chứa mỗi $r = e r e^{-1}$. Một nhóm con chuẩn tắc $N$ chứa $R$ thì chứa mọi $g r g^{-1}$, và do đó chứa nhóm con mà chúng sinh ra.
+:::
+
+::: lean prop:pres-normal-closure
 :::
 
 ## Phép trình bày
@@ -36,8 +42,14 @@ $$ \langle S \mid R \rangle = F(S) / \langle\langle R \rangle\rangle . $$
 Một nhóm $G$ có phép trình bày $\langle S \mid R \rangle$ khi $G \cong \langle S \mid R \rangle$. Phép trình bày là hữu hạn khi $S$ và $R$ hữu hạn.
 :::
 
+::: lean def:pres-presentation
+:::
+
 ::: definition def:pres-relator (Từ quan hệ và hệ thức)
 Trong một phép trình bày $\langle S \mid R \rangle$, các phần tử của $R$ là các **từ quan hệ**. Một hệ thức $u = v$ giữa hai từ đại diện cho từ quan hệ $u v^{-1}$. Ta viết phép trình bày bằng các hệ thức hay bằng các từ quan hệ, tùy cách nào ngắn hơn.
+:::
+
+::: lean def:pres-relator
 :::
 
 Như vậy $\langle r, s \mid r^4, s^2, (sr)^2 \rangle$ và $\langle r, s \mid r^4 = s^2 = e, srs = r^{-1} \rangle$ là cùng một phép trình bày, vì $srsr = e$ và $srs = r^{-1}$ nói cùng một điều. Ta viết ảnh của $s \in S$ trong $\langle S \mid R \rangle$ bằng cùng chữ cái. Trong $\langle S \mid R \rangle$, mọi từ quan hệ đều bằng $e$, và một từ bằng $e$ đúng khi nó là một tích các liên hợp của các từ quan hệ và nghịch đảo của chúng trong $F(S)$.
@@ -54,6 +66,9 @@ Cho $P = \langle S \mid R \rangle$, cho $G$ là một nhóm, và cho $f : S \to 
 
 ::: proof
 Hạt nhân của $\varphi$ là một nhóm con chuẩn tắc chứa $R$, nên nó chứa $\langle\langle R \rangle\rangle$ theo @prop:pres-normal-closure. Theo @prop:hom-universal, $\varphi$ phân tích qua một đồng cấu duy nhất $\bar\varphi : P \to G$. Ảnh của $\bar\varphi$ là ảnh của $\varphi$, tức nhóm con sinh bởi $f(S)$.
+:::
+
+::: lean thm:pres-dyck
 :::
 
 Để chứng tỏ rằng một nhóm $G$ có phép trình bày $\langle S \mid R \rangle$, bạn thường làm hai việc. Trước hết, bạn kiểm tra rằng các phần tử sinh của $G$ thỏa các từ quan hệ, để von Dyck cho một toàn ánh $P \to G$ và $|P| \geq |G|$. Sau đó, bạn dùng các từ quan hệ để chứng tỏ rằng mọi phần tử của $P$ có một trong $|G|$ dạng, để $|P| \leq |G|$. Với $G$ hữu hạn, toàn ánh khi đó là một song ánh.
@@ -85,6 +100,9 @@ $\mathbb{Z}^2 \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle$.
 
 ::: proof
 Gọi $P$ là nhóm được trình bày. Vì $(1, 0)$ và $(0, 1)$ giao hoán, von Dyck cho một đồng cấu toàn ánh $\bar\varphi : P \to \mathbb{Z}^2$ với $a \mapsto (1, 0)$ và $b \mapsto (0, 1)$. Trong $P$ các phần tử sinh giao hoán, nên mọi phần tử đều viết được dưới dạng $a^i b^j$ với $i, j \in \mathbb{Z}$. Khi đó $\bar\varphi(a^i b^j) = (i, j)$, và $\bar\varphi$ là đơn ánh.
+:::
+
+::: lean prop:pres-z2
 :::
 
 Thêm các từ quan hệ cho ta các nhóm thương. Nhóm $\langle a, b \mid a^3, b^3, a b a^{-1} b^{-1} \rangle$ là $\mathbb{Z}^2$ với $(3, 0)$ và $(0, 3)$ bị làm thành tầm thường, tức là $\mathbb{Z}/3 \times \mathbb{Z}/3$. Đồ thị Cayley của nó là lưới bị gập lại: đỉnh $(i, j)$ trở thành $(i \bmod 3, j \bmod 3)$, như trong @fig:pres-cayley-quotient. Một đường đi đọc $a^3$ đi đúng một vòng quanh nếp gập.

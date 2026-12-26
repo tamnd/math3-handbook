@@ -1,7 +1,7 @@
 ---
 title: Không gian cột và không gian null
 source: content/A1-linear-algebra/04-spaces/05-column-and-null-space.md
-source_hash: "3a649d7d"
+source_hash: "da78b210"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ C(A) = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_n), $$
 một tập con của $\mathbb{R}^m$.
 :::
 
+::: lean def:column-space
+:::
+
 ::: definition def:null-space (Không gian null)
 Cho $A$ là ma trận cỡ $m \times n$. **Không gian null** của $A$ là tập nghiệm của $A\mathbf{x} = \mathbf{0}$,
 $$ N(A) = \{\, \mathbf{x} \in \mathbb{R}^n : A\mathbf{x} = \mathbf{0} \,\}, $$
 một tập con của $\mathbb{R}^n$.
+:::
+
+::: lean def:null-space
 :::
 
 Theo @eq:matrix-vector, $A\mathbf{x} = x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n$ là tổ hợp tuyến tính của các cột với hệ số là các thành phần của $\mathbf{x}$. Khi $\mathbf{x}$ chạy khắp $\mathbb{R}^n$, các hệ số chạy khắp mọi danh sách $n$ số, nên

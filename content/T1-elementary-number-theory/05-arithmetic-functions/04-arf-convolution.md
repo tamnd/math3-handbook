@@ -12,6 +12,9 @@ $$
 where the second sum runs over the pairs of positive integers $(d, e)$ with $de = n$.
 :::
 
+::: lean def:arf-convolution
+:::
+
 This product $f * g$ is the **Dirichlet convolution**, or the Dirichlet product, of $f$ and $g$. The pairs $(d, e)$ with $de = n$ are the lattice points on the hyperbola $xy = n$ in the first quadrant, as in @fig:arf-convolution. There are $\tau(n)$ of them.
 
 ::: figure fig:arf-convolution {fig=t1-arf-convolution width=0.5}
@@ -41,6 +44,9 @@ $$
 \sum_{abc = n} f(a) \, g(b) \, h(c) ,
 $$
 the sum over the triples of positive integers with product $n$. On the left, group the triples by $d = ab$; on the right, group them by $e = bc$. Part 3 is in @ex:arf-convolution-examples, and part 4 follows from the distributive law in each term.
+:::
+
+::: lean prop:arf-convolution-rules
 :::
 
 So the arithmetic functions with $+$ and $*$ form a commutative ring with the unit $\varepsilon$. The next question is which functions have an inverse in this ring.

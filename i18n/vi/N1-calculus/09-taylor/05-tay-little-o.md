@@ -1,7 +1,7 @@
 ---
 title: O nhỏ và phần dư dạng Peano
 source: content/N1-calculus/09-taylor/05-tay-little-o.md
-source_hash: "85a3c1c3"
+source_hash: "f04fac20"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 Cho $f$ và $g$ xác định trên một tập $D$, và cho $a$ là một điểm sao cho mỗi khoảng $(a - r, a + r)$ với $r > 0$ chứa một điểm của $D$ khác $a$, như trong @def:function-limit. Ta nói $f$ là **o nhỏ** của $g$ khi $x \to a$, và viết $f(x) = o(g(x))$, nếu với mỗi $\varepsilon > 0$ tồn tại $\delta > 0$ sao cho
 $$ |f(x)| \le \varepsilon\, |g(x)| \quad \text{với mọi } x \in D \text{ mà } 0 < |x - a| < \delta . $$
 Ta nói $f$ là **O lớn** của $g$ khi $x \to a$, và viết $f(x) = O(g(x))$, nếu tồn tại $C > 0$ và $\delta > 0$ sao cho $|f(x)| \le C |g(x)|$ với mọi $x \in D$ mà $0 < |x - a| < \delta$.
+:::
+
+::: lean def:little-o-at-point
 :::
 
 Nếu $g(x) \ne 0$ với $x \ne a$ gần $a$, thì $f(x) = o(g(x))$ nghĩa là $f(x)/g(x) \to 0$ khi $x \to a$, và $f(x) = O(g(x))$ nghĩa là $f/g$ bị chặn ở gần $a$. Hàm $o(g(x))$ không phải là một hàm cố định. Dấu $=$ ở đây là cách nói ngắn gọn cho "thuộc loại". Ta viết $f(x) = h(x) + o(g(x))$ khi $f(x) - h(x) = o(g(x))$. Với ký hiệu này, $f$ khả vi tại $a$ khi và chỉ khi $f(x) = f(a) + f'(a)(x - a) + o(x - a)$, theo @prop:linear-approximation.
@@ -54,6 +57,9 @@ $$ |R_n(x)| \le \varepsilon |\xi - a|^{n-1} |x - a| \le \varepsilon |x - a|^n . 
 Vậy $R_n(x) = o\big((x - a)^n\big)$.
 :::
 
+::: lean thm:taylor-peano
+:::
+
 Dạng Peano không cho cận nào với một $x$ cho trước. Nó chỉ cho biết $R_n(x)$ dần tới 0 nhanh đến mức nào khi $x \to a$. Đổi lại, nó cần ít giả thiết hơn: với $n = 2$, hàm $f'$ chỉ cần khả vi tại $a$.
 
 Một đa thức xấp xỉ $f$ tới cấp $o\big((x - a)^n\big)$ chính là đa thức Taylor. Điều này cho phép ta tìm đa thức Taylor mà không cần đạo hàm.
@@ -66,6 +72,9 @@ Cho $p$ và $q$ là các đa thức bậc không quá $n$ với $p(x) - q(x) = o
 Viết $p(x) - q(x) = \sum_{k=0}^{n} c_k (x - a)^k$, và giả sử có một $c_k \ne 0$. Gọi $m$ là $k$ nhỏ nhất với $c_k \ne 0$. Khi đó
 $$ \frac{p(x) - q(x)}{(x - a)^m} = c_m + c_{m+1}(x - a) + \dots + c_n (x - a)^{n-m} \to c_m \ne 0 $$
 khi $x \to a$. Nhưng vế trái bằng $(x - a)^{n-m} \big(p(x) - q(x)\big)/(x - a)^n$, và biểu thức này dần tới 0. Đây là một mâu thuẫn, nên $p = q$. Với khẳng định thứ hai, $p - T_n = (f - T_n) - (f - p) = o\big((x - a)^n\big)$ theo @thm:taylor-peano và @prop:tay-o-rules.
+:::
+
+::: lean prop:taylor-uniqueness
 :::
 
 ::: example ex:tay-uniqueness (Đa thức Taylor không cần đạo hàm)

@@ -78,6 +78,9 @@ In every tournament, a player with the largest score is a king.
 Let $x$ have the largest score, and suppose that some player $w$ is not reached from $x$ in at most two steps. Then $w \to x$, since otherwise $x \to w$. Let $z$ be a player that $x$ beats. If $z \to w$, then $x \to z \to w$, which is a route of two steps. So $w \to z$ for each of the $s(x)$ players $z$ that $x$ beats. Together with $w \to x$, this gives $s(w) \ge s(x) + 1$. This contradicts the choice of $x$.
 :::
 
+::: lean prop:ogr-king
+:::
+
 H. G. Landau found this fact in 1953, in a study of which animals dominate which in a group [@landau1953]. The proof is the [[extremal-principle|extremal principle]] of Chapter 4 at work: we pick the player with the largest score, and a counterexample would give a larger score. @fig:ogr-king shows a king and the proof.
 
 ::: figure fig:ogr-king {fig=d11-ogr-king}

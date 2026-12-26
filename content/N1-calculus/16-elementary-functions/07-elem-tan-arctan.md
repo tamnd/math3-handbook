@@ -8,6 +8,9 @@ The tangent is the slope of the line from the origin to the point $(\cos t, \sin
 The **tangent** is the function $\tan x = \dfrac{\sin x}{\cos x}$, for all real $x$ with $\cos x \ne 0$, that is $x \ne \pi/2 + k\pi$.
 :::
 
+::: lean def:tan
+:::
+
 By @eq:elem-periodic, $\tan(x + \pi) = (-\sin x)/(-\cos x) = \tan x$, so the tangent has the period $\pi$. We study it on one period, $(-\pi/2, \pi/2)$. By the quotient rule and @prop:sin-sq-add-cos-sq,
 $$ \tan' x = \frac{\cos x \cos x - \sin x \cdot (-\sin x)}{\cos^2 x} = \frac{1}{\cos^2 x} = 1 + \tan^2 x . $$ {#eq:elem-tan-derivative}
 So $\tan' > 0$, and the tangent is strictly increasing on $(-\pi/2, \pi/2)$. As $x \to \pi/2$ from the left, $\sin x \to 1$ and $\cos x \to 0$ through positive values, so $\tan x \to \infty$; in the same way $\tan x \to -\infty$ as $x \to -\pi/2$ from the right. By @thm:intermediate-value the image of $(-\pi/2, \pi/2)$ is all of $\mathbb{R}$.
@@ -16,6 +19,9 @@ At $\pi/4$ the sine and the cosine agree: $\sin(\pi/4) = \cos(\pi/4 - \pi/2) = \
 
 ::: definition def:arctan (Arctangent)
 The **arctangent** $\arctan : \mathbb{R} \to (-\pi/2, \pi/2)$ is the inverse of the tangent on $(-\pi/2, \pi/2)$: $\arctan y$ is the unique $x \in (-\pi/2, \pi/2)$ with $\tan x = y$.
+:::
+
+::: lean def:arctan
 :::
 
 By @thm:continuous-inverse the arctangent is continuous and strictly increasing, and by @thm:inverse-derivative and @eq:elem-tan-derivative,

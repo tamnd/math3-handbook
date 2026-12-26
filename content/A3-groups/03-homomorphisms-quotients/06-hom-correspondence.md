@@ -11,6 +11,9 @@ Let $H$ be a subgroup and $N$ a normal subgroup of $G$. Then $HN = \{hn : h \in 
 $$ HN/N \cong H/(H \cap N) . $$
 :::
 
+::: lean thm:hom-second-isomorphism
+:::
+
 The proof is @exr:hom-second-proof. The plan is to apply the first isomorphism theorem to the map $H \to HN/N$, $h \mapsto hN$, which is onto with kernel $H \cap N$. @fig:hom-diamond draws the four subgroups as a diamond. The theorem says that the two thick sides give isomorphic quotients. For finite groups it gives $|HN| = |H|\,|N|/|H \cap N|$, which is @prop:cos-product-formula in the case where $N$ is normal.
 
 ::: figure fig:hom-diamond {fig=a3-hom-diamond width=0.95}
@@ -34,12 +37,18 @@ $$ (G/K)/(N/K) \cong G/N . $$
 The quotient map $\pi_N : G \to G/N$ has kernel $N$, which contains $K$. By @prop:hom-universal there is a homomorphism $\psi : G/K \to G/N$ with $\psi(aK) = aN$. It is onto, since every $aN$ is a value. Its kernel is the set of $aK$ with $a \in N$, which is $N/K$. So $N/K$ is normal in $G/K$ by @prop:hom-kernel-normal, and the first isomorphism theorem gives $(G/K)/(N/K) \cong G/N$.
 :::
 
+::: lean thm:hom-third-isomorphism
+:::
+
 For example, take $G = \mathbb{Z}$, $N = 4\mathbb{Z}$ and $K = 12\mathbb{Z}$. The theorem says that $\mathbb{Z}/12$ modulo the multiples of 4 is $\mathbb{Z}/4$, which we found by hand in @ex:hom-quotients. Dividing by $K$ first and then by the image of $N$ is the same as dividing by $N$ at once.
 
 ## Subgroups of a quotient
 
 ::: theorem thm:hom-correspondence (Correspondence theorem)
 Let $N$ be a normal subgroup of $G$, with quotient map $\pi : G \to G/N$. The map $H \mapsto H/N = \pi(H)$ is a bijection from the subgroups $H$ of $G$ that contain $N$ to the subgroups of $G/N$. Its inverse sends a subgroup $\bar H$ of $G/N$ to $\pi^{-1}(\bar H)$. The bijection keeps inclusion, it keeps the index, $[G : H] = [G/N : H/N]$, and $H$ is normal in $G$ exactly when $H/N$ is normal in $G/N$.
+:::
+
+::: lean thm:hom-correspondence
 :::
 
 The proof is @exr:hom-correspondence-proof. The picture is @fig:hom-correspondence. Above $N = \langle 4 \rangle$ in $\mathbb{Z}/24$ there are three subgroups, $\langle 4 \rangle$, $\langle 2 \rangle$ and $\langle 1 \rangle$, and the quotient $\mathbb{Z}/4$ has exactly three subgroups, in a chain. The rest of the lattice of $\mathbb{Z}/24$ is not seen by the quotient.

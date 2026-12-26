@@ -1,7 +1,7 @@
 ---
 title: Độc lập tuyến tính
 source: content/A1-linear-algebra/05-dimension/01-independence.md
-source_hash: "2e0e1454"
+source_hash: "a03bf9e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \mathbf{v}_i = -\frac{c_1}{c_i}\mathbf{v}_1 - \dots - \frac{c_k}{c_i}\mathbf{
 trong đó tổng bỏ đi số hạng chứa $\mathbf{v}_i$. Ngược lại, nếu $\mathbf{v}_i = \sum_{j \neq i} d_j\mathbf{v}_j$, thì $\sum_{j \neq i} d_j\mathbf{v}_j - \mathbf{v}_i = \mathbf{0}$ là một phụ thuộc, với hệ số $-1 \neq 0$ ở $\mathbf{v}_i$.
 :::
 
+::: lean prop:independence-criterion
+:::
+
 Mệnh đề không nói rằng mỗi vectơ của một danh sách phụ thuộc đều là tổ hợp của các vectơ còn lại. Trong danh sách $(1, 0)$, $(2, 0)$, $(0, 1)$ của $\mathbb{R}^2$, hai vectơ đầu là bội của nhau, nhưng $(0, 1)$ không là tổ hợp của $(1, 0)$ và $(2, 0)$. @fig:dependent-planar vẽ ba vectơ phụ thuộc của mặt phẳng, trong đó mỗi vectơ là tổ hợp của hai vectơ kia.
 
 ::: figure fig:dependent-planar {fig=a1-dependent-planar width=0.6}
@@ -40,6 +43,9 @@ Cho $\mathbf{v}_1, \dots, \mathbf{v}_k$ độc lập tuyến tính, và cho $\ma
 
 ::: proof
 Giả sử $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k + d\mathbf{w} = \mathbf{0}$. Nếu $d \neq 0$, thì $\mathbf{w} = -(c_1/d)\mathbf{v}_1 - \dots - (c_k/d)\mathbf{v}_k$ thuộc bao tuyến tính, vô lý. Vậy $d = 0$. Khi đó $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0}$, và vì các $\mathbf{v}_i$ độc lập nên $c_1 = \dots = c_k = 0$.
+:::
+
+::: lean prop:add-vector
 :::
 
 ## Kiểm tra bằng phép khử

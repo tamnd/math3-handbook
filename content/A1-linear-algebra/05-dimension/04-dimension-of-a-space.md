@@ -12,6 +12,9 @@ Let $\mathbf{u}_1, \dots, \mathbf{u}_m$ and $\mathbf{w}_1, \dots, \mathbf{w}_n$ 
 The $\mathbf{u}_i$ are independent, and they lie in the span of the $\mathbf{w}_j$, which is $V$. So $m \le n$ by @thm:exchange. The same argument with the two bases in the other roles gives $n \le m$.
 :::
 
+::: lean thm:dimension-well-defined
+:::
+
 ::: definition def:dimension (Dimension)
 The **dimension** of a finite-dimensional vector space $V$ is the number of vectors in a basis of $V$. We write it $\dim V$.
 :::
@@ -46,6 +49,9 @@ Let $W$ be a subspace of a finite-dimensional space $V$. Then $W$ is finite-dime
 @sec:bases showed that $W$ is finite-dimensional. A basis of $W$ is an independent list in $V$, so by @thm:basis-exists it extends to a basis of $V$. So $\dim W \le \dim V$. If $\dim W = \dim V$, the extension adds no vector, so the basis of $W$ spans $V$, and $W = V$.
 :::
 
+::: lean prop:subspace-dimension
+:::
+
 @rem:subspaces-of-r3 listed the subspaces of $\mathbb{R}^3$ that we knew: $\{\mathbf{0}\}$, the lines and the planes through $\mathbf{0}$, and $\mathbb{R}^3$. Now we know that there are no others. A subspace of $\mathbb{R}^3$ has dimension 0, 1, 2 or 3. A subspace of dimension 1 is the span of one nonzero vector, a line. A subspace of dimension 2 is the span of two independent vectors, a plane. A subspace of dimension 3 is $\mathbb{R}^3$ by @prop:subspace-dimension. @fig:subspace-lattice shows one chain of the four kinds.
 
 ::: figure fig:subspace-lattice {fig=a1-subspace-lattice width=0.95}
@@ -65,6 +71,9 @@ Let $\dim V = n$, and let $\mathbf{v}_1, \dots, \mathbf{v}_n$ be $n$ vectors of 
 
 ::: proof
 For part 1, extend the list to a basis by @thm:basis-exists. The basis has $n$ vectors by @thm:dimension-well-defined, so the extension adds no vector, and the list is a basis. For part 2, the list contains a basis by @thm:basis-exists. That basis has $n$ vectors, so it is the whole list.
+:::
+
+::: lean cor:n-vectors-basis
 :::
 
 Together with @thm:exchange this gives three rules for a space of dimension $n$. More than $n$ vectors are dependent. Fewer than $n$ vectors do not span. And exactly $n$ vectors are a basis when they are independent, or when they span. For $\mathbb{R}^n$ the third rule repeats a part of @thm:invertible-elementary: when the $n$ columns of a square matrix $A$ are independent, $A$ is invertible, and so $A\mathbf{x} = \mathbf{b}$ has a solution for each $\mathbf{b}$.

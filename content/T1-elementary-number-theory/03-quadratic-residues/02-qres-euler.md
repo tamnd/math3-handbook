@@ -11,6 +11,9 @@ $$
 $$
 :::
 
+::: lean def:qres-legendre
+:::
+
 The symbol is not a fraction, and it is read "$a$ on $p$". It depends only on $a \bmod p$. With it, the congruence $x^2 \equiv a \pmod p$ has exactly $1 + \left(\frac{a}{p}\right)$ solutions modulo $p$, by @prop:qres-half: two for a residue, none for a nonresidue, and one, $x \equiv 0$, when $p \mid a$.
 
 To compute a symbol from the definition, we must search for a square root. Euler found a test with a single power, now called **Euler's criterion**.
@@ -24,6 +27,9 @@ $$
 
 ::: proof
 If $p \mid a$, both sides are $\equiv 0$. Let $p \nmid a$ and $b = a^{(p-1)/2}$. Then $b^2 = a^{p-1} \equiv 1$ by Fermat's little theorem, so $b \equiv 1$ or $b \equiv -1$ by @prop:qres-half. If $a \equiv x^2$ is a residue, then $b \equiv x^{p-1} \equiv 1$. So the $(p - 1)/2$ residues are roots of $x^{(p-1)/2} - 1$. By @thm:zn-lagrange this polynomial has at most $(p - 1)/2$ roots modulo $p$, so no nonresidue is a root. For a nonresidue $a$, then, $b \not\equiv 1$, and $b \equiv -1$.
+:::
+
+::: lean thm:qres-euler-criterion
 :::
 
 The proof used no primitive root. With a primitive root $g$ the criterion is also clear: $g^{(p-1)/2} \equiv -1$, since its square is 1 and it is not 1, so $(g^k)^{(p-1)/2} \equiv (-1)^k$. This is $1$ for even $k$ and $-1$ for odd $k$, as @prop:qres-even-index says. @fig:qres-euler shows the criterion modulo 11.

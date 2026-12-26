@@ -1,7 +1,7 @@
 ---
 title: Hàm nhân tính
 source: content/T1-elementary-number-theory/05-arithmetic-functions/02-arf-multiplicative.md
-source_hash: "beb4f552"
+source_hash: "0174f4c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 f(mn) = f(m) f(n) \quad \text{whenever } \gcd(m, n) = 1 .
 $$
 Nó là nhân tính hoàn toàn nếu $f(1) = 1$ và $f(mn) = f(m) f(n)$ với mọi $m$ và $n$.
+:::
+
+::: lean def:arf-multiplicative
 :::
 
 Một hàm $f$ như vậy là một **hàm nhân tính**, hay một **hàm nhân tính hoàn toàn** trong trường hợp thứ hai. Điều kiện $f(1) = 1$ chỉ loại trừ hàm không: nếu $f(mn) = f(m) f(n)$ với $m, n$ nguyên tố cùng nhau và $f(n) \neq 0$ với một $n$ nào đó, thì $f(n) = f(n \cdot 1) = f(n) f(1)$ buộc $f(1) = 1$.
@@ -58,6 +61,9 @@ Trước hết, $F(1) = f(1) = 1$. Cho $\gcd(m, n) = 1$. Theo @lem:arf-divisor-s
 $$
 F(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) = \Big( \sum_{d_1 \mid m} f(d_1) \Big) \Big( \sum_{d_2 \mid n} f(d_2) \Big) = F(m) F(n) .
 $$
+:::
+
+::: lean thm:arf-multiplicative-sum
 :::
 
 Với $f = \mathbf{1}$, định lý cho thấy $\tau$ nhân tính, và với $f(n) = n^k$, nó cho thấy điều tương tự với $\sigma_k$. Các giá trị tại lũy thừa nguyên tố dễ tìm: các ước của $p^a$ là $1, p, \dots, p^a$.

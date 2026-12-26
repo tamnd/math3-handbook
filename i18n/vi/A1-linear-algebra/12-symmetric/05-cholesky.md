@@ -1,7 +1,7 @@
 ---
 title: Phân tích Cholesky
 source: content/A1-linear-algebra/12-symmetric/05-cholesky.md
-source_hash: "c2815f6d"
+source_hash: "18f8d51e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chứng minh của @thm:positive-definite-tests đã tìm được $A = LDL^{\ma
 
 ::: definition def:cholesky-factorization (Phân tích Cholesky)
 Một **phân tích Cholesky** của ma trận vuông $A$ là một phân tích $A = LL^{\mathsf T}$ trong đó $L$ là ma trận tam giác dưới có các phần tử dương trên đường chéo.
+:::
+
+::: lean def:cholesky-factorization
 :::
 
 ::: theorem thm:cholesky (Phân tích Cholesky)

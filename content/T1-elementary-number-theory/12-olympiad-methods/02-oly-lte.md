@@ -25,6 +25,9 @@ As $p$ is odd, $\frac{p-1}{2}$ is an integer, so the last term is a multiple of 
 So $v_p(a^n - b^n) = v_p(a - b)$ if $p \nmid n$, and $v_p(a^p - b^p) = v_p(a - b) + 1$. In general write $n = p^k m$ with $p \nmid m$. The pair $a^{p^j}, b^{p^j}$ satisfies the hypotheses again, so applying the case $n = p$ for $j = 0, \dots, k - 1$ and then the case $p \nmid m$ adds $k = v_p(n)$ to $v_p(a - b)$.
 :::
 
+::: lean thm:oly-lte
+:::
+
 ::: figure fig:oly-lte {fig=t1-oly-lte width=0.85}
 The bars are $v_3(2^n - (-1)^n)$ for $n = 1, \dots, 40$, computed from the integers. The dots are $1 + v_3(n)$, as the lemma predicts with $a = 2$, $b = -1$ and $v_3(a - b) = 1$. The bar at $n = 27$ reaches 4.
 :::
@@ -36,6 +39,9 @@ Let $a$ and $b$ be odd integers. If $n$ is odd, then $v_2(a^n - b^n) = v_2(a - b
 $$
 v_2(a^n - b^n) = v_2(a - b) + v_2(a + b) + v_2(n) - 1 .
 $$
+:::
+
+::: lean thm:oly-lte-two
 :::
 
 The odd case follows as in the proof above, since $S_n$ is then a sum of $n$ odd terms. @exr:oly-lte-two proves the even case from the factorization $a^{2m} - b^{2m} = (a^m - b^m)(a^m + b^m)$. For example, $v_2(3^n - 1) = 1$ for odd $n$ and $v_2(3^n - 1) = v_2(n) + 2$ for even $n$.

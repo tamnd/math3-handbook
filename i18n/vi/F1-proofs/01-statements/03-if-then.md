@@ -1,7 +1,7 @@
 ---
 title: Nếu thì và khi và chỉ khi
 source: content/F1-proofs/01-statements/03-if-then.md
-source_hash: "3e1bf0d7"
+source_hash: "6f23ead2"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Dạng thứ ba là dạng người đọc hiểu sai nhiều nhất. “Một s
 
 ::: definition def:stmt-biconditional (Phép tương đương)
 Cho $p$ và $q$ là các mệnh đề. **Phép tương đương** $p \Leftrightarrow q$, đọc là “$p$ khi và chỉ khi $q$”, là mệnh đề đúng khi $p$ và $q$ có cùng giá trị chân lý, và sai khi chúng có giá trị chân lý khác nhau.
+:::
+
+::: lean def:stmt-biconditional
 :::
 
 | $p$ | $q$ | $p \Leftrightarrow q$ |

@@ -10,6 +10,9 @@ $$ \sum_{n=0}^\infty c_n (x - a)^n = c_0 + c_1 (x - a) + c_2 (x - a)^2 + \cdots 
 for $x \in \mathbb{R}$, with $(x - a)^0 = 1$ also at $x = a$. Its sum $f(x)$ is defined at each $x$ where the series converges.
 :::
 
+::: lean def:power-series
+:::
+
 A power series converges at its centre, with the sum $c_0$. The substitution $y = x - a$ moves the centre to 0, so we state the theorems for $a = 0$. A polynomial is a power series with finitely many coefficients $\ne 0$.
 
 ::: example ex:ps-series-examples (Power series)
@@ -41,12 +44,18 @@ $$ R = \sup \Bigl\{ |x| : \sum c_n x^n \text{ converges} \Bigr\} , $$
 with $R = \infty$ when this set is not bounded above. The set is never empty, since it contains 0, so $0 \le R \le \infty$.
 :::
 
+::: lean def:radius-of-convergence
+:::
+
 ::: proposition prop:ps-radius (Inside and outside the radius)
 Let $R$ be the radius of convergence of $\sum c_n x^n$. The series converges absolutely for $|x| < R$, and it diverges for $|x| > R$.
 :::
 
 ::: proof
 Let $|x| < R$. By @prop:reals-sup-approx, or because the set is not bounded when $R = \infty$, there is a point $x_0$ of convergence with $|x_0| > |x|$. By @lem:ps-domination the series converges absolutely at $x$. Let $|x| > R$. If the series converged at $x$, then $|x|$ would lie in the set of the definition, and $|x| \le R$. So it diverges.
+:::
+
+::: lean prop:ps-radius
 :::
 
 The proposition says nothing about the two points $x = \pm R$. The set of convergence is therefore one of the intervals $(-R, R)$, $[-R, R)$, $(-R, R]$ and $[-R, R]$ when $0 < R < \infty$. This set is the **interval of convergence**. For $R = 0$ it is $\{0\}$, and for $R = \infty$ it is $\mathbb{R}$. All four cases occur, already with $R = 1$, as @fig:ps-radius shows.
@@ -74,6 +83,9 @@ Let $c_n \ne 0$ for all $n$, and let $|c_{n+1}|/|c_n| \to L$, where $L$ is a num
 For $x \ne 0$ put $a_n = |c_n x^n| > 0$. Then $a_{n+1}/a_n \to L|x|$. If $L|x| < 1$, then $\sum a_n$ converges by @thm:ratio-test. If $L|x| > 1$, then $a_{n+1} > a_n$ from some index on, so the terms do not tend to 0, and the series diverges by @prop:ser-terms-to-zero. So $R = 1/L$.
 :::
 
+::: lean prop:ps-ratio-radius
+:::
+
 The ratio formula fails when infinitely many coefficients are 0, as in $\sum (-1)^n x^{2n}$. The root test with the limit superior of Chapter 3 always works, with $\limsup b_n = \infty$ when $(b_n)$ is not bounded above.
 
 ::: theorem thm:cauchy-hadamard (Cauchy-Hadamard formula)
@@ -89,6 +101,9 @@ Let $\rho |x| < 1$, and pick $q$ with $\rho |x| < q < 1$. By condition 1 of @pro
 Let $\rho |x| > 1$. If $\rho < \infty$, condition 2 of @prop:limsup-characterization with $\varepsilon = \rho |x| - 1$ gives $b_n > 1$ for infinitely many $n$. If $\rho = \infty$, the sequence $(b_n)$ is not bounded above, and again $b_n > 1$ for infinitely many $n$. For these $n$, $|c_n x^n| > 1$, so the terms do not tend to 0, and the series diverges by @prop:ser-terms-to-zero.
 
 So the series converges for $|x| < 1/\rho$ and diverges for $|x| > 1/\rho$. By @def:radius-of-convergence, $R = 1/\rho$.
+:::
+
+::: lean thm:cauchy-hadamard
 :::
 
 When the ratios have a limit $L$ with $0 < L < \infty$, the roots $\sqrt[n]{|c_n|}$ also tend to $L$ (@exr:ser-root-stronger), so the two formulas agree.

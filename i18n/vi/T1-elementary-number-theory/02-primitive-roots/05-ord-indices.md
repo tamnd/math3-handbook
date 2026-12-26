@@ -1,7 +1,7 @@
 ---
 title: Chỉ số
 source: content/T1-elementary-number-theory/02-primitive-roots/05-ord-indices.md
-source_hash: "5feb567e"
+source_hash: "7c50b7fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Khi $g$ là một căn nguyên thủy modulo $n$, mọi phần tử khả nghị
 
 ::: definition def:ord-index (Chỉ số)
 Cho $g$ là một căn nguyên thủy modulo $n$ và $a$ là một phần tử khả nghịch. **Chỉ số** của $a$ theo cơ số $g$ là số $k$ duy nhất với $0 \leq k < \varphi(n)$ và $g^k \equiv a \pmod n$. Ta viết nó là $\operatorname{ind}_g(a)$. Nó còn được gọi là lôgarit rời rạc của $a$.
+:::
+
+::: lean def:ord-index
 :::
 
 ::: proposition prop:ord-index-rules (Các quy tắc cho chỉ số)
@@ -43,6 +46,9 @@ Ví dụ cho thấy một quy luật chung. Một phương trình đồng dư $x
 
 ::: definition def:ord-power-residue (Thặng dư lũy thừa)
 Cho $n \geq 2$ và $k \geq 1$. Một phần tử khả nghịch $a$ là một **thặng dư lũy thừa bậc k** modulo $n$ nếu $x^k \equiv a \pmod n$ có nghiệm, và là một phi thặng dư lũy thừa bậc $k$ trong trường hợp còn lại.
+:::
+
+::: lean def:ord-power-residue
 :::
 
 ::: theorem thm:ord-power-residue (Thặng dư lũy thừa và phép thử)

@@ -49,6 +49,9 @@ Let $b > 0$. Then $b \mid a$ if and only if $a \bmod b = 0$.
 If $a \bmod b = 0$, then $a = qb$, so $b \mid a$. Conversely, if $a = kb$, then $a = kb + 0$ with $0 \leq 0 < b$. By the uniqueness in @thm:division-algorithm, the remainder is 0.
 :::
 
+::: lean cor:div-remainder-zero
+:::
+
 The second consequence sorts the integers by their remainders. For $b = 2$ the remainders are 0 and 1, so each integer is $2k$ or $2k + 1$, that is, even or odd, and not both. Chapter 3 used this fact as @prop:even-or-odd without proof; now it is proved. For $b = 3$, each integer is of exactly one of the forms $3k$, $3k + 1$ and $3k + 2$. A proof by cases over these forms is a common method.
 
 ::: example ex:div-square-mod-three (Squares and 3)

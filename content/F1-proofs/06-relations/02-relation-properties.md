@@ -17,12 +17,21 @@ The relation $R$ is **reflexive** if $a \mathrel{R} a$ for each $a \in A$.
 The relation $R$ is **symmetric** if for all $a, b \in A$, $a \mathrel{R} b$ implies $b \mathrel{R} a$.
 :::
 
+::: lean def:rel-symmetric
+:::
+
 ::: definition def:antisymmetric (Antisymmetric relation)
 The relation $R$ is **antisymmetric** if for all $a, b \in A$, $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.
 :::
 
+::: lean def:antisymmetric
+:::
+
 ::: definition def:transitive (Transitive relation)
 The relation $R$ is **transitive** if for all $a, b, c \in A$, $a \mathrel{R} b$ and $b \mathrel{R} c$ together imply $a \mathrel{R} c$.
+:::
+
+::: lean def:transitive
 :::
 
 Each property has a picture in the directed graph, and @fig:relation-properties shows one relation with each property.

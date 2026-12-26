@@ -10,6 +10,9 @@ $$ F(x) = \int_a^x f(t) \, dt . $$ {#eq:ftc-integral-function}
 In particular $F(a) = 0$.
 :::
 
+::: lean def:integral-function
+:::
+
 The letter $t$ in @eq:ftc-integral-function is a dummy variable, as the index $k$ of a sum $\sum_{k=1}^{n} a_k$. The value $F(x)$ depends on $x$, but not on the name of the variable of integration. Another base point $c$ in $[a, b]$ gives the function $x \mapsto \int_c^x f$, which is $F(x) - F(c)$ by @eq:ri-additivity-any-order. It differs from $F$ by a constant.
 
 ::: example ex:ftc-integral-functions (Two integral functions)

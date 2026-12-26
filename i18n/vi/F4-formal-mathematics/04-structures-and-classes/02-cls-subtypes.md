@@ -1,7 +1,7 @@
 ---
 title: Kiểu con và dữ liệu đóng gói
 source: content/F4-formal-mathematics/04-structures-and-classes/02-cls-subtypes.md
-source_hash: "4ecc848a"
+source_hash: "0ae22318"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với một kiểu `α` và một vị từ `p : α → Prop`, kiểu `{x : α /
 
 ::: definition def:cls-subtype (Kiểu con)
 **Kiểu con** `{x : α // p x}` là cấu trúc `Subtype p`, với hai trường: `val : α` và `property : p val`. Một giá trị được viết là `⟨a, h⟩`, trong đó `h : p a`.
+:::
+
+::: lean def:cls-subtype
 :::
 
 ```lean

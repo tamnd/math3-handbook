@@ -24,6 +24,9 @@ By @prop:lsq-projection, $\hat{\mathbf{x}}$ is a least squares solution exactly 
 For an $m \times n$ matrix $A$ and a vector $\mathbf{b}$ of $\mathbb{R}^m$, the $n \times n$ system $A^{\mathsf T}A\mathbf{x} = A^{\mathsf T}\mathbf{b}$ is the system of **normal equations** of $A\mathbf{x} = \mathbf{b}$.
 :::
 
+::: lean def:normal-equations
+:::
+
 The name says that the residual is normal, that is orthogonal, to the column space. The same equations appeared in @eq:orth-normal-equations as the equations for the coefficients of a projection. To get them from $A\mathbf{x} = \mathbf{b}$, multiply both sides on the left by $A^{\mathsf T}$. The new system is square, and @thm:least-squares-unique below shows that it always has a solution, even when $A\mathbf{x} = \mathbf{b}$ has none.
 
 ::: example ex:lsq-normal-opening (The opening example again)
@@ -54,6 +57,9 @@ $$ 0 = \mathbf{x}^{\mathsf T}A^{\mathsf T}A\mathbf{x} = (A\mathbf{x})^{\mathsf T
 so $A\mathbf{x} = \mathbf{0}$. Thus $N(A^{\mathsf T}A) = N(A)$, as in @prop:orth-gram-invertible. Both matrices have $n$ columns, so by @thm:rank-nullity their ranks are $n$ minus the same nullity. The square matrix $A^{\mathsf T}A$ is invertible exactly when its null space is $\{\mathbf{0}\}$, that is when $N(A) = \{\mathbf{0}\}$, and by @prop:independence-test this says that the columns of $A$ are independent.
 :::
 
+::: lean thm:ata-invertible
+:::
+
 ::: theorem thm:least-squares-unique (The set of least squares solutions)
 Let $A$ be an $m \times n$ matrix and $\mathbf{b}$ a vector of $\mathbb{R}^m$. The normal equations always have a solution. If $\hat{\mathbf{x}}$ is one solution, the set of all least squares solutions is $\hat{\mathbf{x}} + N(A)$. If the columns of $A$ are independent, the least squares solution is unique:
 $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat{\mathbf{x}} = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b} = \mathbf{p} . $$
@@ -61,6 +67,9 @@ $$ \hat{\mathbf{x}} = (A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf{b}, \qquad A\hat
 
 ::: proof
 By @prop:lsq-projection a least squares solution exists, and by @thm:normal-equations it solves the normal equations. Now let $\hat{\mathbf{x}}$ be one solution. A vector $\mathbf{x}$ is another exactly when $A^{\mathsf T}A(\mathbf{x} - \hat{\mathbf{x}}) = \mathbf{0}$, that is when $\mathbf{x} - \hat{\mathbf{x}}$ lies in $N(A^{\mathsf T}A) = N(A)$ by @thm:ata-invertible. If the columns are independent, $N(A) = \{\mathbf{0}\}$ and $A^{\mathsf T}A$ is invertible, which gives the formula. The last equality is @eq:orth-projection-matrix.
+:::
+
+::: lean thm:least-squares-unique
 :::
 
 The matrix $P = A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ is the projection matrix of @prop:orth-projection-matrix. The theorem says that the least squares fit $A\hat{\mathbf{x}}$ is $P\mathbf{b}$, and that the residual is $(I - P)\mathbf{b}$.
@@ -91,6 +100,9 @@ Let $A$ be an $m \times n$ matrix with independent columns $\mathbf{a}_1, \dots,
 Write $A = QR$ as in @thm:qr. The columns of $Q$ are orthonormal, so $Q^{\mathsf T}Q = I$ and
 $$ A^{\mathsf T}A = R^{\mathsf T}Q^{\mathsf T}QR = R^{\mathsf T}R . $$
 By @thm:det-product and @prop:det-transpose, $\det(A^{\mathsf T}A) = (\det R)^2$. The matrix $R$ is upper triangular, so $\det R = r_{11} \cdots r_{nn} > 0$. When $m = n$, $\det(A^{\mathsf T}A) = \det(A^{\mathsf T})\det A = (\det A)^2$.
+:::
+
+::: lean prop:lsq-gram-determinant
 :::
 
 For two vectors the determinant is $\lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 - (\mathbf{a}_1 \cdot \mathbf{a}_2)^2 = \lVert \mathbf{a}_1 \rVert^2 \lVert \mathbf{a}_2 \rVert^2 \sin^2\theta$, the square of the base $\lVert \mathbf{a}_1 \rVert$ times the height $\lVert \mathbf{a}_2 \rVert \sin\theta$.

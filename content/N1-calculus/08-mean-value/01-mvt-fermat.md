@@ -8,8 +8,14 @@ Cut a square of side $x$ from each corner of a square card of side 12 centimetre
 Let $f : D \to \mathbb{R}$ and $c \in D$. The function $f$ has a **local maximum** at $c$ when there is a $\delta > 0$ with $f(x) \le f(c)$ for all $x \in D$ with $|x - c| < \delta$.
 :::
 
+::: lean def:local-maximum
+:::
+
 ::: definition def:local-minimum (Local minimum)
 Let $f : D \to \mathbb{R}$ and $c \in D$. The function $f$ has a **local minimum** at $c$ when there is a $\delta > 0$ with $f(x) \ge f(c)$ for all $x \in D$ with $|x - c| < \delta$.
+:::
+
+::: lean def:local-minimum
 :::
 
 A local extremum is a local maximum or a local minimum. A maximum in the sense of @def:int-extremum is a local maximum with any $\delta$; we also call it a global maximum. A local maximum need not be global, as @fig:mvt-fermat-rule shows.
