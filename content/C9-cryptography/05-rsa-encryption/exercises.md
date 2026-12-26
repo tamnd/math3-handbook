@@ -21,7 +21,7 @@ Find the four square roots of 1 modulo $N = 1032247 = 1019 \cdot 1013$ with the 
 :::
 
 ::: exercise exr:rsac-one-message {level=2}
-Prove @prop:rsac-one-message. Take care of three points: the adversary $\mathcal{A}$ chooses each pair after it has seen the answers to the pairs before; it may send fewer than $t$ pairs; and in the game with chosen ciphertexts each query of $\mathcal{A}$ must be an allowed query of $\mathcal{B}$.
+Prove @prop:rsac-one-message. Take care of three points. The adversary $\mathcal{A}$ chooses each pair after it has seen the answers to the pairs before. It may send fewer than $t$ pairs. In the game with chosen ciphertexts, each query of $\mathcal{A}$ must be an allowed query of $\mathcal{B}$.
 :::
 
 ::: exercise exr:rsac-broadcast-general {level=2}
