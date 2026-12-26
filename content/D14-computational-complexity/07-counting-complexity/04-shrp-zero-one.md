@@ -26,36 +26,6 @@ This replacement does not change the total weight of the cycle covers.
 Look at the covers of the new graph. No cycle lies completely in the new vertices, except the loops, because all other arcs between new vertices lead toward $a_0$. So if a cover does not use an arc from $u$ to a new vertex, all new vertices use their loops. These covers correspond to the old covers without the arc from $u$ to $v$ of weight $w$. Otherwise the cover contains one path from $u$ through some of the new vertices to $v$. The new vertices that are not on the path use their loops. There are $2^i$ ways from $a_i$ to $a_0$, so there are $\sum_i w_i 2^i = w$ paths. These covers together have the same weight as the old covers with the arc.
 :::
 
-The program builds the chain from the end $a_0$ upward.
-
-```go file=examples/D14/counting/valiant.go region=weight
-// weight joins u to v with the weight w by arcs of the weight 1. The vertices a_k, ..., a_0 form a
-// chain with two ways from a_i to a_(i-1), so there are 2^i ways from a_i to a_0.
-func (g *graph) weight(u, v int, w uint64) {
-    if w <= 1 {
-        g.arc(u, v, int64(w))
-        return
-    }
-    a := g.add(1) // a_0
-    g.arc(a, a, 1)
-    g.arc(a, v, 1)
-    for ; w > 0; w >>= 1 {
-        if w&1 == 1 {
-            g.arc(u, a, 1)
-        }
-        if w > 1 {
-            b := g.add(2) // the next vertex of the chain, and one for the second way
-            g.arc(b, b, 1)
-            g.arc(b+1, b+1, 1)
-            g.arc(b, a, 1)
-            g.arc(b, b+1, 1)
-            g.arc(b+1, a, 1)
-            a = b
-        }
-    }
-}
-```
-
 ::: proof {of=thm:shrp-zero-one}
 By @ex:shrp-members the function is in $\mathrm{\#P}$. By @thm:shrp-sharp-sat it is enough to find the number $s$ of satisfying assignments of a formula $\varphi$ with $m \geq 1$ clauses of three literals. If $d$ variables occur in no clause, remove them and multiply the result by $2^d$ at the end. So let each of the $n$ variables occur in a clause, and $n \leq 3m$.
 
@@ -112,11 +82,7 @@ Let $M$ be a probabilistic machine in polynomial time that gets a prime $p$ and 
 :::
 
 ::: proof
-Let $A$ have $n$ rows. *One prime.* If $R$ is uniform and independent of the coins of $M$, then as in the proof above all $n + 1$ values are right with probability at least $\frac34$. A machine with fair coins gets nearly uniform elements of $\mathbb{F}_p$: it reads $L$ coins as a number and takes the remainder modulo $p$. Each remainder then has a probability that differs from $\frac1p$ by less than $2^{-L}$. So the $n^2$ entries of $R$ together change the probability of an event by less than $n^2 p \, 2^{-L}$. With $L = 5 \lceil \log (n+1) \rceil + 9$ this is less than $\frac1{12}$, since $n^2 p \leq 32 n^4$. So @eq:shrp-lipton gives $\operatorname{perm} A$ modulo $p$ with probability at least $\frac23$. Repeat this and take the most frequent answer. By @thm:hoeffding $O(\log n + 1)$ runs make the error at most $\frac{1}{3n}$.
-
-*Enough primes.* Apply @lem:spcx-primes with $16n^2$ in the place of $m$: there are at least $16n^2 / \log (32n^2) = 16n^2 / (5 + 2 \log n)$ primes up to $32n^2$. Since $2 \log n \leq 5(n - 1)$, this is at least $\frac{16}{5} n$. At most $n$ of them are at most $n + 1$. So at least $n$ primes $p_1, \dots, p_n$ are greater than $n + 1$, and we find them by trial division. Their product is more than $n! \geq \operatorname{perm} A$.
-
-The machine finds $\operatorname{perm} A$ modulo each $p_i$, with a total error of at most $n \cdot \frac{1}{3n} = \frac13$. The Chinese remainder theorem (@cor:pc-crt-many) gives $\operatorname{perm} A$.
+Use @eq:shrp-lipton modulo several primes whose product is more than $n! \geq \operatorname{perm} A$, and put the remainders together. @exr:shrp-average asks for the details: fair coins give only nearly uniform matrices, there must be enough primes between $n + 1$ and $32 n^2$, and all remainders must be right at the same time.
 :::
 
 With @thm:shrp-zero-one this says: if the permanent is easy for most matrices, then each function in $\mathrm{\#P}$ is easy for all inputs, with coins. @exr:shrp-lipton-half shows that much less than most is enough.

@@ -19,7 +19,7 @@ If $\mathrm{\#SAT}$ has a fully polynomial randomized approximation scheme, then
 :::
 
 ::: proof
-Run the scheme with $e = 2$. If $\varphi$ is satisfiable, then $F \geq \frac12 \mathrm{\#SAT}(\varphi) > 0$ with probability at least $\frac34$, and otherwise $F = 0$ with probability at least $\frac34$. So $\mathrm{SAT} \in \mathrm{BPP}$, and $\mathrm{NP} \subseteq \mathrm{BPP}$. Then $\mathrm{NP} = \mathrm{RP}$ by @exr:shrp-np-in-bpp.
+Run the scheme with $e = 2$. If $\varphi$ is satisfiable, then $F \geq \frac12 \mathrm{\#SAT}(\varphi) > 0$ with probability at least $\frac34$, and otherwise $F = 0$ with probability at least $\frac34$. So $\mathrm{SAT} \in \mathrm{BPP}$, and $\mathrm{NP} \subseteq \mathrm{BPP}$. Then $\mathrm{NP} = \mathrm{RP}$ by @exr:bppr-np-in-bpp.
 :::
 
 ## Formulas in disjunctive normal form

@@ -62,23 +62,7 @@ For $\ell = 120$ we have $\log |T| \approx 1195.9$. The values $k \leq 1192$ are
 
 Do we need the coins? They choose equations. A quantifier can choose them too, and a second quantifier can check them.
 
-::: theorem thm:shrp-third-level (Approximation without coins) {lean="none: Mathlib has no polynomial hierarchy"}
-Let $f \in \mathrm{\#P}$, and let $p \geq 1$ be a polynomial. A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ computes a number $F$ with @eq:shrp-stockmeyer for each $x$.
-:::
-
-::: proof
-Let $T \subseteq \{0, 1\}^M$ with $M \geq 1$ and $|T| \geq 1$. For a list $h$ of $k$ equations let $h(y)$ be the word of the $k$ bits $a \cdot y + b$. We say that $h$ *isolates* $y \in T$ if $h(z) \neq h(y)$ for all $z \in T$ with $z \neq y$. Let $I(k)$ be the statement: there are lists $h_1, \dots, h_M$ such that each $y \in T$ is isolated by one of them.
-
-*Small sets.* If $|T| \leq 2^{k-1}$, then $I(k)$ is true. For two different words $h(y) = h(z)$ has probability $2^{-k}$. So a random $h$ does not isolate $y$ with probability less than $2^{k-1} \cdot 2^{-k} = \frac12$, and $M$ independent lists all fail for $y$ with probability less than $2^{-M}$. There are at most $2^M$ words in $T$. So with positive probability no word is left without a list.
-
-*Large sets.* If $I(k)$ is true, then $|T| \leq M \cdot 2^k$. The words that $h_i$ isolates have different values $h_i(y)$, so there are at most $2^k$ of them.
-
-*The level.* The statement $I(k)$ says: there are $h_1, \dots, h_M$ such that for all $y, z_1, \dots, z_M$ there is an $i$ for which the following is false: $y, z_i \in T$, $z_i \neq y$ and $h_i(z_i) = h_i(y)$. A machine tries the $M$ numbers $i$. So for $T = S^\ell$ as before these are questions to one set in $\Sigma_2^p$.
-
-*The value.* The machine first asks if $S$ is empty. Then it finds the least $k^* \geq 0$ for which $I(k^*)$ is true. It is at most $M + 1$, and
-$$ \tfrac14 \cdot 2^{k^*} < |T| \leq M \cdot 2^{k^*} . $$
-The left bound holds for $k^* \geq 1$ since $I(k^* - 1)$ is false, and for $k^* = 0$ since $|T| \geq 1$. Take $\ell = 16 m p^2$ and $u = mp$. Then $\frac{1}{\ell} \log M = \frac{4 + 2 \log u}{16 m p^2} \leq \frac{4u}{16 m p^2} = \frac{1}{4p}$, and $\frac{2}{\ell} \leq \frac{1}{8p}$. So $R = 2^{k^*/\ell}$ fulfils $2^{-1/(4p)} |S| \leq R < 2^{1/(8p)} |S|$. The rest is the last step of the proof before.
-:::
+A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$ (@exr:shrp-third-level). So approximate counting belongs to the third level.
 
 @fig:shrp-scale compares the two ways to count. An approximation up to the factor $1 \pm 1/p(n)$ needs a machine for $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$. The exact number decides all sets of all levels.
 
@@ -88,12 +72,8 @@ Classes from left to right, each contained in the next. A machine with the power
 
 The last inclusion in the figure holds since $\mathrm{P}^{\mathrm{\#P}} = \mathrm{P}^{\mathrm{PP}}$ (@exr:shrp-pp-oracle) and $\mathrm{PP} \subseteq \mathrm{PSPACE}$ (@prop:bppr-pp).
 
-::: pitfall pit:shrp-differences (Differences lose the approximation)
-Two good approximations do not give a good approximation of the difference. The number $4^{3m} s$ of @thm:shrp-valiant is a permanent with negative entries, so it is a difference of two counts. For the matrix of a formula with $s = 0$ both counts are equal, and only the exact values show it. So @thm:shrp-stockmeyer says nothing about permanents with negative entries.
-:::
-
 ::: check chk:shrp-approximate
 1. Why does the machine ask if $S$ is empty before all other steps? Which step of the proof uses $|S| \geq 1$?
 2. Let $p = 1$, $m = 5$ and $n = 10$. What are $\ell$, $M$ and $t$, and for how many values of $k$ does the machine make tests?
-3. Let $|T| \leq 2^{k-1}$. A random list $h$ isolates more than half of $T$ on average. Why does the proof of @thm:shrp-third-level take $M$ lists?
+3. Suppose that we know $|T|$ up to the factor $8$ and use $\ell = 1$. Up to which factor do we know $|S|$ then, and up to which factor for $\ell = 3$?
 :::
