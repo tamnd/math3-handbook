@@ -10,6 +10,9 @@ How do you check that a hall has as many chairs as people, without counting? Ask
 Two sets $A$ and $B$ are **equinumerous**, or have the same size, if there is a bijection $f \colon A \to B$. We write $A \approx B$.
 :::
 
+::: lean def:equinumerous
+:::
+
 To prove that $A \approx B$, you find a function $f \colon A \to B$ and prove that it is injective and surjective. Often it is easier to find a function $g \colon B \to A$ and check that $g \circ f = \operatorname{id}_A$ and $f \circ g = \operatorname{id}_B$; then $f$ is a bijection by @thm:bijective-iff-inverse. To prove that $A \not\approx B$, you must show that no function from $A$ to $B$ is a bijection. One function that is not a bijection proves nothing.
 
 ::: example ex:card-small-sets (Finite examples)

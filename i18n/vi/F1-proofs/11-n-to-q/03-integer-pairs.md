@@ -1,7 +1,7 @@
 ---
 title: Số nguyên là một tập thương
 source: content/F1-proofs/11-n-to-q/03-integer-pairs.md
-source_hash: "23936144"
+source_hash: "8bd6633d"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Tính giao hoán của phép nhân: $[(c, d)] \cdot [(a, b)] = [(ca + db, cb + d
 Không có ước của không: theo phần 1 của @prop:int-from-pairs, mỗi số nguyên là $[(m, 0)]$ hoặc $[(0, m)]$ với $m \in \mathbb{N}$. Theo @eq:nq-int-mul, tích của hai lớp như vậy là $[(mn, 0)]$ hoặc $[(0, mn)]$. Nó bằng 0 chỉ khi $mn = 0$, và khi đó $m = 0$ hoặc $n = 0$ theo @prop:nq-mul-rules.
 
 Ảnh của một tích: $[(m, 0)] \cdot [(n, 0)] = [(mn + 0, m \cdot 0 + 0 \cdot n)] = [(mn, 0)]$.
+:::
+
+::: lean prop:nq-int-rules
 :::
 
 Một tập có một phép cộng và một phép nhân tuân theo phần 1 và phần 2 là một vành giao hoán. Phần 3 làm cho $\mathbb{Z}$ là một miền nguyên, và A1 nghiên cứu những cấu trúc như vậy. Từ đây trở đi, ta đồng nhất số tự nhiên $m$ với số nguyên $[(m, 0)]$, như phần 5 cho phép. Ta viết các số nguyên là $\dots, -2, -1, 0, 1, 2, \dots$ và quên các cặp đi.

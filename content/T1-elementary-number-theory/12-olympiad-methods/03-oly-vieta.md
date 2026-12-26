@@ -12,6 +12,9 @@ $$
 is the other root, and $(x', y)$ is again an integer solution. The step from $(x, y)$ to $(x', y)$, or the same step in $y$, is a Vieta jump. A descent (@prop:dio-descent) that uses such jumps is called **Vieta jumping**.
 :::
 
+::: lean def:oly-vieta-jump
+:::
+
 The first form of $x'$ shows that it is an integer. The second form bounds its size and sign. Here is the problem of the opening.
 
 ::: proposition prop:oly-imo1988 (IMO 1988, Problem 6)

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Taylor
 source: content/N1-calculus/15-power-series/04-ps-taylor-series.md
-source_hash: "e691d655"
+source_hash: "7651d358"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ \sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!} (x - a)^n . $$
 Tổng riêng bậc $n$ của nó là đa thức Taylor $T_n(x)$ của $f$ tại $a$.
 :::
 
+::: lean def:taylor-series
+:::
+
 ::: definition def:analytic-at (Hàm giải tích)
 Hàm $f$ là **giải tích** tại $a$ nếu có một $\delta > 0$ và các hệ số $c_n$ sao cho
 $$ f(x) = \sum_{n=0}^\infty c_n (x - a)^n \qquad\text{với mọi } x \text{ thỏa mãn } |x - a| < \delta . $$
 Hàm đó giải tích trên một khoảng mở $I$ nếu nó giải tích tại mọi điểm của $I$.
+:::
+
+::: lean def:analytic-at
 :::
 
 Nếu $f$ giải tích tại $a$ thì theo @cor:ps-smooth, với tâm dời về $a$, chuỗi trong định nghĩa là chuỗi Taylor của $f$ tại $a$. Vậy $f$ giải tích tại $a$ khi và chỉ khi chuỗi Taylor của nó tại $a$ hội tụ về $f$ trên một khoảng nào đó quanh $a$.

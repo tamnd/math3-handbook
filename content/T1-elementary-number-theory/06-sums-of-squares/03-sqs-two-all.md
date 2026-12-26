@@ -16,6 +16,9 @@ So a product of two sums of two squares is again one.
 Both sides equal $a^2 c^2 + a^2 d^2 + b^2 c^2 + b^2 d^2$, since the cross terms $-2abcd$ and $+2abcd$ cancel on the right.
 :::
 
+::: lean prop:sqs-brahmagupta
+:::
+
 This is the **Brahmagupta-Fibonacci identity**. Diophantus used it in his Arithmetica, and Brahmagupta gave a general form for $x^2 - N y^2$ in 628 [@weil1984]. With $c, d$ exchanged it gives a second way, $(ac + bd)^2 + (ad - bc)^2$. For example $5 \cdot 13 = (2^2 + 1^2)(3^2 + 2^2)$ gives $65 = 4^2 + 7^2 = 8^2 + 1^2$.
 
 ## The criterion
@@ -30,6 +33,9 @@ Let $q \equiv 3 \pmod 4$ be prime. If $q \mid x^2 + y^2$, then $q \mid x$ and $q
 Suppose $q \nmid y$, and let $y'$ be an inverse of $y$ modulo $q$. Then $(x y')^2 \equiv -1 \pmod q$, so $-1$ is a square modulo $q$. That is false for $q \equiv 3 \pmod 4$ (@sec:qres-minus-one-two). So $q \mid y$, and then $q \mid x^2$, so $q \mid x$.
 :::
 
+::: lean lem:sqs-divides-both
+:::
+
 ::: theorem thm:sqs-two-squares (Sums of two squares)
 A positive integer $n$ is a sum of two squares if and only if every prime $q \equiv 3 \pmod 4$ divides $n$ to an even power.
 :::
@@ -38,6 +44,9 @@ A positive integer $n$ is a sum of two squares if and only if every prime $q \eq
 Suppose the condition holds. Then $n = m^2 k$, where $k$ is a product of the prime 2 and of primes $p \equiv 1 \pmod 4$, with $k = 1$ allowed. Each of these primes is a sum of two squares (@thm:sqs-two-squares-prime), so $k$ is one by @prop:sqs-brahmagupta, say $k = x^2 + y^2$. Then $n = (mx)^2 + (my)^2$.
 
 Conversely, we use strong induction on $n$. Let $n = x^2 + y^2$. If no prime $q \equiv 3 \pmod 4$ divides $n$, there is nothing to prove. Otherwise let $q \equiv 3 \pmod 4$ be a prime that divides $n$. By @lem:sqs-divides-both, $q \mid x$ and $q \mid y$. So $q^2 \mid n$, and $n / q^2 = (x/q)^2 + (y/q)^2$ is a smaller sum of two squares. By induction, every prime $q' \equiv 3 \pmod 4$ divides $n/q^2$ to an even power. So it divides $n$ to an even power.
+:::
+
+::: lean thm:sqs-two-squares
 :::
 
 For example, $245 = 5 \cdot 7^2 = 7^2 (2^2 + 1^2) = 14^2 + 7^2$, while $21 = 3 \cdot 7$ and $63 = 3^2 \cdot 7$ are not sums of two squares.

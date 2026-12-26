@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi
 source: content/N1-calculus/08-mean-value/07-mvt-convex.md
-source_hash: "d48a4add"
+source_hash: "2c4ad033"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Cho $I$ là một khoảng. Hàm $f : I \to \mathbb{R}$ là **lồi** khi
 $$ f\big(tx + (1 - t)y\big) \le t f(x) + (1 - t) f(y) $$ {#eq:mvt-convex}
 với mọi $x, y \in I$ và mọi $t \in [0, 1]$. Hàm $f$ là **lõm** khi $-f$ lồi. Hàm $f$ là lồi ngặt khi bất đẳng thức là ngặt với $x \ne y$ và $0 < t < 1$.
+:::
+
+::: lean def:convex-function
 :::
 
 Khi $t$ chạy từ 0 đến 1, điểm $tx + (1 - t)y$ chạy trên đoạn thẳng nối $y$ với $x$. Vế phải của @eq:mvt-convex là độ cao của dây cung nối $(x, f(x))$ với $(y, f(y))$ tại điểm đó. Vậy $f$ lồi khi đồ thị nằm phía dưới mỗi dây cung của nó, như trong @fig:mvt-convex-chord. Một đường thẳng $mx + c$ vừa lồi vừa lõm, với dấu bằng trong @eq:mvt-convex.
@@ -49,6 +52,9 @@ Cho $f$ khả vi trên một khoảng mở $I$.
 3. Với $x > c$, chứng minh của phần 1 cho $f'(c) \le s(c, x)$; nhân với $x - c > 0$. Với $x < c$, nó cho $s(x, c) \le f'(c)$; nhân với $x - c < 0$, và bất đẳng thức đổi chiều. Trong cả hai trường hợp, $f(x) - f(c) \ge f'(c)(x - c)$.
 :::
 
+::: lean prop:convex-second-derivative
+:::
+
 Phần 3 nói rằng một đồ thị lồi nằm phía trên các tiếp tuyến của nó, như trong @fig:mvt-convex-tangent.
 
 ::: figure fig:mvt-convex-tangent {fig=n1-convex-tangent width=0.8}
@@ -67,6 +73,9 @@ $$ f\Big(\sum_{i=1}^{n} t_i x_i\Big) \le \sum_{i=1}^{n} t_i f(x_i) . $$
 ::: proof
 Quy nạp theo $n$. Với $n = 1$, cả hai vế đều bằng $f(x_1)$. Cho $n \ge 2$, và giả sử khẳng định đúng với $n - 1$ điểm. Nếu $t_n = 1$, các trọng số còn lại bằng 0 và cả hai vế đều bằng $f(x_n)$. Trong trường hợp ngược lại, $s = 1 - t_n > 0$. Đặt $y = \sum_{i < n} (t_i/s) x_i$, một trung bình có trọng số của $x_1, \dots, x_{n-1}$, nên $y \in I$. Khi đó $\sum_i t_i x_i = s y + t_n x_n$ với $s + t_n = 1$. Theo @def:convex-function, rồi theo khẳng định với $n - 1$ điểm,
 $$ f(s y + t_n x_n) \le s f(y) + t_n f(x_n) \le s \sum_{i < n} \frac{t_i}{s} f(x_i) + t_n f(x_n) = \sum_{i=1}^{n} t_i f(x_i) . $$
+:::
+
+::: lean prop:jensen-finite
 :::
 
 ::: example ex:mvt-jensen (Các giá trị trung bình từ bất đẳng thức Jensen)

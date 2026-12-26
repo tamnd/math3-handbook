@@ -10,6 +10,9 @@ In $\mathbb{Z}$ the equation $2x = 1$ has no solution. The repair follows the pl
 Let $\mathbb{Z}^{*}$ be the set of the integers other than 0. On $\mathbb{Z} \times \mathbb{Z}^{*}$ let $(a, b) \sim (c, d)$ mean $ad = bc$. The rational numbers are the elements of the quotient set $\mathbb{Q} = (\mathbb{Z} \times \mathbb{Z}^{*})/{\sim}$. We write $\frac{a}{b}$, or $a/b$, for the class of $(a, b)$.
 :::
 
+::: lean def:rat-pair
+:::
+
 The relation is reflexive, since $ab = ba$, and symmetric, since $ad = bc$ gives $cb = da$. For transitivity, let $ad = bc$ and $cf = de$. Multiply the first equation by $f$ and use the second:
 $$ adf = bcf = bde . $$
 So $d(af - be) = 0$. Since $d \neq 0$, part 3 of @prop:nq-int-rules gives $af - be = 0$, that is, $(a, b) \sim (e, f)$.
@@ -66,6 +69,9 @@ Each rational number has exactly one pair $(a, b)$ with $b > 0$ and $\gcd(a, b) 
 Let $x = \frac{a}{b}$ with $b > 0$, and let $g = \gcd(a, b)$. Then $a = ga'$ and $b = gb'$ with $b' > 0$ and $\gcd(a', b') = 1$, and $(a, b) \sim (a', b')$, since $ab' = ga'b' = a'b$. For uniqueness, let $\frac{a}{b} = \frac{c}{d}$, both with a positive second entry and gcd 1. Then $ad = bc$. Since $\gcd(a, b) = 1$, Bézout's identity of Chapter 8 gives integers $u, v$ with $ua + vb = 1$. Then $d = uad + vbd = ubc + vbd = b(uc + vd)$, so $b$ divides $d$. In the same way $d$ divides $b$. Both are positive, so $b = d$, and then $a = c$.
 :::
 
+::: lean prop:nq-lowest-terms
+:::
+
 ## Decimal expansions
 
 Long division writes a fraction as a decimal. For $\frac17$, divide 10 by 7: the digit is 1 and the remainder is 3. Divide 30 by 7: the digit is 4 and the remainder is 2. Go on, and the remainders are $1, 3, 2, 6, 4, 5$, and then 1 again. From there the division repeats itself, so
@@ -105,6 +111,9 @@ Let $p, q$ be integers with $0 \leq p < q$. The decimal expansion of $\frac{p}{q
 
 ::: proof
 The remainders $r_0 = p, r_1, r_2, \dots$ of the division lie in $\{0, 1, \dots, q - 1\}$, a set of $q$ elements. By the pigeonhole principle (@cor:card-pigeonhole), two of the $q + 1$ remainders $r_0, \dots, r_q$ are equal, say $r_i = r_j$ with $i < j \leq q$. Each remainder fixes all the later digits and remainders, so from place $i$ on the digits repeat with the block of places $i$ to $j - 1$. If some remainder is 0, all later digits are 0, and the expansion stops. If no remainder is 0, the remainders lie in $\{1, \dots, q - 1\}$, and the same argument with $q - 1$ holes gives a block of at most $q - 1$ digits.
+:::
+
+::: lean prop:nq-decimal-repeats
 :::
 
 The converse also holds: a decimal that repeats is the expansion of a fraction. For example, if $x = 0.\overline{27}$, then $100x - x = 27$, so $x = \frac{27}{99} = \frac{3}{11}$. @exr:nq-decimals-rational asks for the proof in general. What an infinite decimal means as a number is a question about limits, and N1 answers it. Here we treat the expansion as the list of digits that long division writes.

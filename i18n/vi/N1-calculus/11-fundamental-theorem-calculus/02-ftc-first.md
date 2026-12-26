@@ -1,7 +1,7 @@
 ---
 title: Dạng thứ nhất của định lý cơ bản
 source: content/N1-calculus/11-fundamental-theorem-calculus/02-ftc-first.md
-source_hash: "30b600c9"
+source_hash: "6eaa2f83"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cùng với @eq:ftc-quotient, tỉ sai phân sai khác $f(c)$ không quá $\vare
 
 ::: corollary cor:ftc-continuous (Hàm dưới dấu tích phân liên tục)
 Nếu $f$ liên tục trên $[a, b]$, thì hàm tích phân $F$ của nó khả vi trên $[a, b]$, và $F' = f$.
+:::
+
+::: lean cor:ftc-continuous
 :::
 
 Vậy lấy tích phân làm cho hàm trơn hơn một bậc. Một hàm khả tích cho một $F$ liên tục (@prop:integral-function-continuous), và một hàm liên tục cho một $F$ khả vi có đạo hàm liên tục. Trên một khoảng mở, một hàm thuộc lớp $C^k$ có các hàm tích phân thuộc lớp $C^{k+1}$ (@def:class-ck).

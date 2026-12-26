@@ -1,7 +1,7 @@
 ---
 title: Phương trình đồng dư đa thức và định lý Lagrange
 source: content/T1-elementary-number-theory/01-integers-mod-n/05-zn-lagrange.md
-source_hash: "8a57a955"
+source_hash: "5e738d89"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trên các số thực, một đa thức bậc $d$ có nhiều nhất $d$ nghi�
 
 ::: definition def:zn-polynomial-congruence (Phương trình đồng dư đa thức)
 Cho $n \geq 2$ và cho $f(x) = c_d x^d + \dots + c_1 x + c_0$ có hệ số nguyên. Một **phương trình đồng dư đa thức** là một đồng dư thức $f(x) \equiv 0 \pmod n$. Các nghiệm modulo $n$ của nó là các lớp $x$ của $\mathbb{Z}/n\mathbb{Z}$ với $f(x) = 0$. Bậc của $f$ modulo $n$ là số $k$ lớn nhất với $n \nmid c_k$.
+:::
+
+::: lean def:zn-polynomial-congruence
 :::
 
 Bậc modulo $n$ có thể nhỏ hơn bậc: $6x^2 + x + 1$ có bậc 1 modulo 3 và modulo 2. Nếu $f(a) \equiv 0$ và $a \equiv a'$, thì $f(a') \equiv 0$ theo @prop:pc-congruence-arithmetic, nên các nghiệm là các lớp, và ta đếm chúng trong $\mathbb{Z}/n\mathbb{Z}$.
@@ -24,6 +27,9 @@ Cho $p$ là một số nguyên tố và cho $f$ có hệ số nguyên và bậc 
 Bỏ các số hạng có hệ số là bội của $p$. Điều này không đổi giá trị nào của $f$ modulo $p$, nên ta có thể giả sử $p \nmid c_d$. Ta quy nạp theo $d$. Với $d = 0$, $f = c_0$ với $p \nmid c_0$ không có nghiệm. Cho $d \geq 1$, và cho $a$ là một nghiệm; nếu không có nghiệm nào, ta đã xong. Phép chia đa thức cho $x - a$ cho
 $$ f(x) = (x - a) g(x) + f(a) , $$
 trong đó $g$ có hệ số nguyên và hệ số cao nhất $c_d$, nên $g$ có bậc $d - 1$ modulo $p$. Cho $b$ là một nghiệm bất kỳ. Khi đó $(b - a) g(b) \equiv f(b) - f(a) \equiv 0 \pmod p$. Modulo $p$ không có ước của không, nên $b \equiv a$ hoặc $g(b) \equiv 0$. Theo giả thiết quy nạp $g$ có nhiều nhất $d - 1$ nghiệm, và do đó $f$ có nhiều nhất $d$ nghiệm.
+:::
+
+::: lean thm:zn-lagrange
 :::
 
 Đây là **định lý Lagrange về phương trình đồng dư đa thức**. Chứng minh dùng một sự kiện về $p$: tích của hai lớp khác không thì khác 0. Điều đó sai với $n$ là hợp số, và định lý cũng vậy. Modulo 8 phương trình đồng dư $x^2 \equiv 1$ có bốn nghiệm, 1, 3, 5 và 7, vì $(x - 1)(x + 1)$ là tích của hai số chẵn, một trong hai là bội của 4. @fig:zn-squares-mod-8 so sánh điều này với $p = 7$.
@@ -56,6 +62,9 @@ Một số nguyên $n \geq 2$ là số nguyên tố khi và chỉ khi $(n - 1)! 
 Với $n$ nguyên tố, định lý suy ra từ @prop:zn-fermat-factor, như trên. Đây là một chứng minh thứ hai, mà @fig:zn-wilson-pairs minh họa với $p = 13$. Ghép mỗi phần tử khả nghịch modulo $p$ với nghịch đảo của nó. Một phần tử khả nghịch là nghịch đảo của chính nó khi $a^2 \equiv 1$, tức là khi $p \mid (a - 1)(a + 1)$, nên chỉ với $a \equiv 1$ và $a \equiv -1$. Các phần tử khả nghịch còn lại chia thành các cặp có tích bằng 1. Vậy tích của mọi phần tử khả nghịch $1, \dots, p - 1$ là $1 \cdot (-1) = -1$.
 
 Với chiều đảo, cho $n$ là hợp số, $n = ab$ với $1 < a < n$. Khi đó $a \leq n - 1$, nên $a$ chia hết $(n - 1)!$. Nếu $(n - 1)! \equiv -1 \pmod n$, thì $a$ cũng chia hết $(n - 1)! + 1$, và do đó $a \mid 1$. Điều này sai, nên $(n - 1)! \not\equiv -1$.
+:::
+
+::: lean thm:zn-wilson
 :::
 
 ::: figure fig:zn-wilson-pairs {fig=t1-zn-wilson-pairs width=0.45}

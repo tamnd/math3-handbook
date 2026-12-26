@@ -29,6 +29,9 @@ The answer "composite" is always right. The answer "probably prime" can be wrong
 Let $a \geq 2$. A composite number $n$ with $a^{n-1} \equiv 1 \pmod n$ is a **pseudoprime** to the base $a$.
 :::
 
+::: lean def:prt-pseudoprime
+:::
+
 In 1820 Sarrus noticed that $341 = 11 \cdot 31$ is a pseudoprime to the base 2 [@sarrus1820]. Indeed $2^{10} = 1024 = 3 \cdot 341 + 1$, so $2^{340} = (2^{10})^{34} \equiv 1 \pmod{341}$. The base 3 exposes it, since $3^{340} \equiv 56 \pmod{341}$. Pseudoprimes are rare. Below $10^6$ there are 78498 primes but only 245 pseudoprimes to the base 2, as @fig:prt-pseudoprimes shows.
 
 ::: figure fig:prt-pseudoprimes {fig=t1-prt-pseudoprimes width=0.85}
@@ -43,6 +46,9 @@ If $n$ fails the test for one unit $b$, then it fails for at least half of the u
 A **Carmichael number** is a composite $n$ such that $a^{n-1} \equiv 1 \pmod n$ for every $a$ with $\gcd(a, n) = 1$.
 :::
 
+::: lean def:prt-carmichael
+:::
+
 By @def:ord-carmichael, a composite $n$ is a Carmichael number exactly when $\lambda_C(n) \mid n - 1$. Korselt found the following test, **Korselt's criterion**, in 1899, before any example was known [@korselt1899].
 
 ::: theorem thm:prt-korselt (Korselt's criterion)
@@ -55,6 +61,9 @@ By @prop:ord-carmichael-formula, $\lambda_C(n)$ is the least common multiple of 
 Let $n$ be even. A composite even $n$ is divisible by 4 or by an odd prime $p$, and then $\lambda_C(4) = 2$, $\lambda_C(2^e) = 2^{e-2}$ for $e \geq 3$, or $\lambda_C(p^e) = p^{e-1}(p - 1)$ is even. So $\lambda_C(n)$ is even and does not divide the odd $n - 1$, and $n$ is not a Carmichael number. Korselt's condition also fails, since $n$ is not squarefree, or $p - 1$ is even and does not divide $n - 1$.
 
 Let $n$ be odd. Each $\lambda_C(p^e) = p^{e-1}(p - 1)$ divides $n - 1$ exactly when $e = 1$ and $p - 1 \mid n - 1$, since $p \mid n$ cannot divide $n - 1$.
+:::
+
+::: lean thm:prt-korselt
 :::
 
 The number $561 = 3 \cdot 11 \cdot 17$ is squarefree, and $2$, $10$ and $16$ divide $560$. So 561 is a Carmichael number, the least one. Carmichael published it in 1910 [@carmichael1910], and the next are $1105 = 5 \cdot 13 \cdot 17$ and $1729 = 7 \cdot 13 \cdot 19$. Korselt's criterion also shows that a Carmichael number is odd and has at least three prime factors (@exr:prt-carmichael-shape). There are 43 of them below $10^6$. In 1994 Alford, Granville and Pomerance proved that there are infinitely many, and in fact more than $x^{2/7}$ below $x$ for all large $x$ [@alford1994].

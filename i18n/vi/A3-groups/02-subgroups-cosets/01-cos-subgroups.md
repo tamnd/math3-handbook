@@ -1,7 +1,7 @@
 ---
 title: Nhóm con
 source: content/A3-groups/02-subgroups-cosets/01-cos-subgroups.md
-source_hash: "5c3cf8cb"
+source_hash: "238776c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bốn phép quay $e$, $r$, $r^2$, $r^3$ của một hình vuông tự tạo thà
 
 ::: definition def:cos-subgroup (Nhóm con)
 Một tập con $H$ của một nhóm $G$ là một **nhóm con** của $G$ khi nó chứa $e$, chứa tích $ab$ của mọi $a$, $b$ thuộc $H$, và chứa nghịch đảo $a^{-1}$ của mọi $a$ thuộc $H$. Ta viết $H \le G$.
+:::
+
+::: lean def:cos-subgroup
 :::
 
 Một nhóm con là một nhóm với phép toán của $G$ thu hẹp trên $H$. Tích nằm trong $H$, tính kết hợp đúng trong $H$ vì nó đúng trong $G$, và $H$ chứa phần tử đơn vị và các nghịch đảo của $G$. Mọi nhóm $G$ có hai nhóm con $\{e\}$, gọi là [nhóm con tầm thường]{.idx}, và chính $G$. Một nhóm con khác $G$ là một [nhóm con thực sự]{.idx}. Quan hệ $\le$ có tính bắc cầu: nếu $K \le H$ và $H \le G$ thì $K \le G$.
@@ -38,6 +41,9 @@ Một tập con $H$ của một nhóm $G$ là một nhóm con khi và chỉ khi 
 Một nhóm con chứa $e$, nên nó khác rỗng, và khi chứa $a$ và $b$ thì nó chứa $b^{-1}$ rồi chứa $ab^{-1}$. Ngược lại, cho $H$ khác rỗng với $ab^{-1} \in H$ với mọi $a$, $b$ thuộc $H$. Chọn $a$ thuộc $H$. Khi đó $e = aa^{-1} \in H$. Với $b$ thuộc $H$, $b^{-1} = eb^{-1} \in H$. Với $a$, $b$ thuộc $H$, giờ ta biết $b^{-1} \in H$, nên $ab = a(b^{-1})^{-1} \in H$.
 :::
 
+::: lean prop:cos-subgroup-test
+:::
+
 Trong một nhóm viết với $+$, phép kiểm tra có dạng: $H$ khác rỗng và $a - b \in H$ với mọi $a$, $b$ thuộc $H$. Với nó, $n\mathbb{Z}$ là một nhóm con chỉ trong một dòng: $na - nb = n(a - b)$.
 
 Với một tập hữu hạn, các nghịch đảo tự có, như đã xảy ra với tính đóng của các hoán vị ở Chương 1.
@@ -50,6 +56,9 @@ Một tập con hữu hạn khác rỗng $H$ của một nhóm là một nhóm c
 Một nhóm con đóng với phép nhân. Ngược lại, cho $H$ hữu hạn, khác rỗng và đóng với phép nhân, và cho $a \in H$. Các lũy thừa $a, a^2, a^3, \dots$ đều nằm trong $H$, là một tập hữu hạn, nên có hai lũy thừa bằng nhau, $a^i = a^j$ với $i < j$. Khi đó $a^{j-i} = e$, nên $e \in H$, và $a$ có cấp hữu hạn $m$. Nghịch đảo $a^{-1} = a^{m-1}$ của nó là $e$ khi $m = 1$ và là một lũy thừa của $a$ khi $m \ge 2$. Vậy $a^{-1} \in H$.
 :::
 
+::: lean prop:cos-finite-subgroup
+:::
+
 Phép kiểm tra này sai với các tập vô hạn: tập $\{1, 2, 3, \dots\}$ đóng với phép cộng, nhưng nó không phải là một nhóm con của $\mathbb{Z}$. @exr:cos-finite-order-test tìm điều kiện chính xác.
 
 ## Giao
@@ -60,6 +69,9 @@ Giao của một họ khác rỗng bất kỳ các nhóm con của một nhóm $
 
 ::: proof
 Gọi $H$ là giao đó. Mỗi nhóm con của họ chứa $e$, nên $e \in H$. Nếu $a$, $b$ nằm trong $H$ thì chúng nằm trong mọi nhóm con của họ, và $ab^{-1}$ cũng vậy. Vậy $ab^{-1} \in H$, và $H$ là một nhóm con theo @prop:cos-subgroup-test.
+:::
+
+::: lean prop:cos-intersection
 :::
 
 Chẳng hạn, $4\mathbb{Z} \cap 6\mathbb{Z}$ là tập các số nguyên chia hết cho cả 4 và 6, tức là $12\mathbb{Z}$, vì $12$ là bội chung nhỏ nhất. Trong $D_4$, các nhóm con $\{e, r^2, s, r^2 s\}$ và $\{e, r^2, rs, r^3 s\}$ giao nhau tại $\{e, r^2\}$. Hợp của các nhóm con hiếm khi là một nhóm con: $2\mathbb{Z} \cup 3\mathbb{Z}$ chứa $2$ và $3$ nhưng không chứa $2 + 3 = 5$. @exr:cos-union cho thấy hợp của hai nhóm con chỉ là một nhóm con khi một trong hai nhóm chứa nhóm kia.

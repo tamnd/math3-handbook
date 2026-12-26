@@ -1,7 +1,7 @@
 ---
 title: Tính bằng phép khử
 source: content/A1-linear-algebra/07-determinants/03-by-elimination.md
-source_hash: "fc64b9c9"
+source_hash: "44863821"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $A$ là ma trận tam giác trên hoặc tam giác dưới thì $\det A = 
 Cho $A$ là ma trận tam giác trên. Trước hết giả sử không có phần tử nào trên đường chéo bằng 0. Trừ các bội của hàng $n$ khỏi các hàng phía trên để làm triệt tiêu cột $n$ phía trên đường chéo. Sau đó dùng hàng $n - 1$ để làm triệt tiêu cột $n - 1$ phía trên đường chéo, và cứ thế cho đến hàng 2. Các phép biến đổi này không làm thay đổi định thức (@prop:axiom-consequences), và không làm thay đổi đường chéo, vì hàng $k$ chỉ có số 0 ở bên trái $a_{kk}$. Kết quả là ma trận đường chéo với $a_{11}, \dots, a_{nn}$ trên đường chéo. Theo quy tắc 1, đưa thừa số $a_{kk}$ ra khỏi mỗi hàng $k$, phần còn lại là $\det I = 1$.
 
 Bây giờ gọi $k$ là vị trí cuối cùng có $a_{kk} = 0$. Hàng $k$ có các số 0 ở các cột từ $1$ đến $k$. Các hàng bên dưới nó có phần tử đường chéo khác không, và như trên, chúng làm triệt tiêu các phần tử của hàng $k$ ở các cột $k + 1, \dots, n$, mỗi lần một cột từ trái sang, mà không làm thay đổi định thức. Hàng $k$ trở thành hàng không, và $\det A = 0$, chính là tích các phần tử đường chéo. Với ma trận tam giác dưới, lập luận tương tự với các hàng phía trên thay cho các hàng phía dưới.
+:::
+
+::: lean prop:triangular-det
 :::
 
 Vậy $\det \begin{bmatrix} 2 & 7 & -1 \\ 0 & 3 & 5 \\ 0 & 0 & 4 \end{bmatrix} = 2 \cdot 3 \cdot 4 = 24$, và các phần tử phía trên đường chéo không đóng vai trò gì. Nói riêng, $\det$ của một ma trận đường chéo là tích các phần tử trên đường chéo, và các ma trận sơ cấp của Chương 3 có

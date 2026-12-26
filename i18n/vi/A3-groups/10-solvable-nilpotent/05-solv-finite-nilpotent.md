@@ -1,7 +1,7 @@
 ---
 title: Nhóm lũy linh hữu hạn
 source: content/A3-groups/10-solvable-nilpotent/05-solv-finite-nilpotent.md
-source_hash: "695b1611"
+source_hash: "dfce58a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $G$ là một nhóm lũy linh, và cho $H$ là một nhóm con của $G$ v�
 
 ::: proof
 Cho $Z_0 \subseteq Z_1 \subseteq \dots \subseteq Z_c = G$ là dãy tâm trên. Vì $Z_0 = \{e\} \subseteq H$ và $Z_c = G \not\subseteq H$, có một $i < c$ lớn nhất với $Z_i \subseteq H$. Chọn $x \in Z_{i+1}$ với $x \notin H$. Với mọi $h \in H$ ta có $[x, h] \in Z_i \subseteq H$, và do đó $x h x^{-1} = [x, h] \, h \in H$. Vì vậy $x$ chuẩn hóa $H$ (@def:act-centralizer), và $x \in N_G(H)$ nhưng $x \notin H$.
+:::
+
+::: lean prop:solv-normalizers-grow
 :::
 
 ## Các nhóm con Sylow của một nhóm lũy linh
@@ -45,12 +48,18 @@ Cho $G$ là một nhóm hữu hạn, và cho $p_1, \dots, p_k$ là các số ngu
 *4 kéo theo 1.* Mỗi $P_j$ lũy linh theo @prop:solv-p-group-nilpotent. Còn phải chỉ ra rằng một tích trực tiếp $H \times K$ của các nhóm lũy linh là lũy linh. Các hoán tử trong $H \times K$ được tính theo từng tọa độ: $[(h, k), (h', k')] = ([h, h'], [k, k'])$. Bằng quy nạp theo $i$ điều này cho $\gamma_i(H \times K) \subseteq \gamma_i(H) \times \gamma_i(K)$. Nếu $\gamma_{c+1}(H)$ và $\gamma_{c+1}(K)$ tầm thường, thì $\gamma_{c+1}(H \times K)$ cũng vậy.
 :::
 
+::: lean thm:solv-finite-nilpotent
+:::
+
 ::: corollary cor:solv-coprime-commute (Các phần tử có cấp nguyên tố cùng nhau)
 Trong một nhóm lũy linh hữu hạn, hai phần tử có cấp nguyên tố cùng nhau thì giao hoán.
 :::
 
 ::: proof
 Viết $G = P_1 \times \dots \times P_k$ như trong @thm:solv-finite-nilpotent. Cho $x$ có cấp $m$. Tọa độ của $x$ trong $P_j$ có cấp chia hết $m$ và là một lũy thừa của $p_j$, nên nó là $e$ trừ khi $p_j$ chia hết $m$. Nếu $y$ có cấp nguyên tố cùng nhau với $m$, thì các tọa độ mà tại đó $x$ và $y$ khác $e$ nằm trong các thừa số khác nhau. Các phần tử của các thừa số khác nhau giao hoán, nên $xy = yx$.
+:::
+
+::: lean cor:solv-coprime-commute
 :::
 
 Định lý cho một phép thử nhanh. Trong $S_3$ có ba 2-nhóm con Sylow, nên $S_3$ không lũy linh. Trong $D_6$, có cấp 12, các nhóm con $\{e, r^3, r^j s, r^{j+3} s\}$ với $j = 0, 1, 2$ là ba 2-nhóm con Sylow khác nhau, nên $D_6$ không lũy linh, như ta đã thấy trong @ex:solv-dihedral. Trong $A_4$, phần tử $(1\ 2)(3\ 4)$ cấp 2 và phần tử $(1\ 2\ 3)$ cấp 3 không giao hoán, nên $A_4$ cũng không lũy linh. Bốn lớp nhóm gặp trong chương này lồng vào nhau, như @fig:solv-nested-classes cho thấy.

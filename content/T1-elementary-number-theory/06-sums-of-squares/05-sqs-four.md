@@ -47,6 +47,9 @@ If $m$ is odd, then $m \geq 3$. Choose $w \equiv a$, $x \equiv b$, $y \equiv c$,
 So $m = 1$, and $p$ is a sum of four squares. Every $n \geq 2$ is a product of primes, so it is a sum of four squares by Euler's identity, and $0$ and $1$ are clear.
 :::
 
+::: lean thm:sqs-four-squares
+:::
+
 This is the **four-square theorem**. The proof is a descent: from a representation of $mp$ it builds one of $rp$ with $r < m$. Chapter 9 uses descent to show that some equations have no solutions.
 
 For small $n$, a search finds four squares quickly. The function `FourSquares` of the package `squares` tries $a \geq b \geq c \geq d$ from the top, with $d$ from an integer square root. Its test checks all $n \leq 10^4$.

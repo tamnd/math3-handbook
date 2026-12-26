@@ -14,8 +14,14 @@ So $p^k$ is the largest power of $p$ that divides $|G|$. A subgroup of $G$ whose
 Let $|G| = p^k m$ with $p \nmid m$. A **Sylow p-subgroup** of $G$ is a subgroup of order $p^k$. We write $\operatorname{Syl}_p(G)$ for the set of the Sylow $p$-subgroups of $G$.
 :::
 
+::: lean def:syl-sylow-subgroup
+:::
+
 ::: definition def:syl-number (The number of Sylow subgroups)
 The **number of Sylow p-subgroups** of $G$ is $n_p = |\operatorname{Syl}_p(G)|$. When the group is not clear from the context, we write $n_p(G)$.
+:::
+
+::: lean def:syl-number
 :::
 
 If $p$ does not divide $|G|$, then $k = 0$, the only Sylow $p$-subgroup is $\{e\}$ and $n_p = 1$. The interesting primes are the primes that divide $|G|$. Each of them gives a Sylow subgroup, so $|G|$ is cut into its prime powers, with one subgroup for each piece (@fig:syl-order-bars).

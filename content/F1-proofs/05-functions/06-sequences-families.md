@@ -10,6 +10,9 @@ The list $1, \tfrac12, \tfrac13, \tfrac14, \dots$ goes on without end. It has a 
 A **sequence** in a set $A$ is a function $a \colon \mathbb{N} \to A$. We write $a_n$ for the value $a(n)$, the term with index $n$, and we write the sequence as $(a_n)$ or $(a_n)_{n \in \mathbb{N}}$.
 :::
 
+::: lean def:sequence
+:::
+
 In this book $\mathbb{N} = \{0, 1, 2, \dots\}$ starts at 0. Some sequences start at index 1, as $(\tfrac1n)_{n \geq 1}$. Such a sequence is a function on $\{1, 2, 3, \dots\}$, and nothing else changes.
 
 ::: example ex:fun-sequences (Sequences as functions)

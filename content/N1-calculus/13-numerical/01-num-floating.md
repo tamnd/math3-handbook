@@ -10,6 +10,9 @@ A program in Go stores a real number in the type `float64`, which is the format 
 A **floating point number** of `float64` is $0$ or a number $x = \pm m \cdot 2^{e}$ with integers $m$ and $e$, where $2^{52} \le m < 2^{53}$ and $-1074 \le e \le 971$. The integer $m$ has 53 binary digits; they are the significant digits of $x$.
 :::
 
+::: lean def:num-float
+:::
+
 Each power of 2 is a floating point number, and so is $3$. The number $0.1$ is not: its binary expansion $0.000110011001100\ldots$ does not end, and $m \cdot 2^e$ with integers $m$ and $e$ always has a finite one. The largest floating point number is $(2^{53} - 1) \cdot 2^{971} \approx 1.8 \cdot 10^{308}$, and the smallest positive one in the definition is $2^{52} \cdot 2^{-1074} = 2^{-1022}$. The format also has smaller numbers with fewer digits, two infinities and the value NaN ("not a number"), which this chapter does not need.
 
 Between $2^E$ and $2^{E+1}$ the floating point numbers are $2^E + k \cdot 2^{E - 52}$ for $k = 0, 1, \dots, 2^{52}$. They are equally spaced, with the spacing $2^{E - 52}$. Between 1 and 2 the spacing is $2^{-52} \approx 2.22 \cdot 10^{-16}$. Between $2^{53}$ and $2^{54}$ it is 2. So the spacing grows with the number, but the spacing divided by the number stays between $2^{-53}$ and $2^{-52}$. This is the meaning of "53 significant binary digits", about 16 decimal digits.

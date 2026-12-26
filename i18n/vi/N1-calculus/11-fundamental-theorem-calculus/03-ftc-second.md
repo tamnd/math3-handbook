@@ -1,7 +1,7 @@
 ---
 title: Nguyên hàm và dạng thứ hai
 source: content/N1-calculus/11-fundamental-theorem-calculus/03-ftc-second.md
-source_hash: "d2efe4e4"
+source_hash: "7e48adff"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Dạng thứ nhất tạo ra một hàm có đạo hàm cho trước. Những h�
 
 ::: definition def:antiderivative (Nguyên hàm)
 Cho $f$ là một hàm trên một khoảng $I$. Một hàm $G$ trên $I$ là một **nguyên hàm** của $f$ trên $I$ khi $G$ khả vi trên $I$ và $G'(x) = f(x)$ với mọi $x \in I$. Nếu $I$ chứa một đầu mút, đạo hàm tại đó là đạo hàm một phía, như trong @def:differentiable-on.
+:::
+
+::: lean def:antiderivative
 :::
 
 Chẳng hạn, $x^3/3$ và $x^3/3 + 7$ là các nguyên hàm của $x^2$ trên $\mathbb{R}$, theo quy tắc lũy thừa (@prop:power-rule). Dạng thứ nhất cho nguyên hàm của mỗi hàm liên tục.
@@ -43,6 +46,9 @@ $$ D(y) - D(x) = D'(c) (y - x) = 0 . $$
 Vậy $D$ nhận cùng một giá trị $C$ tại mọi điểm của $I$. Đây là @prop:zero-derivative-constant áp dụng cho hàm $D$.
 :::
 
+::: lean prop:antiderivatives-differ-by-constant
+:::
+
 ::: pitfall pit:ftc-not-an-interval
 Mệnh đề cần một khoảng. Hàm $D(x) = 0$ khi $x < 0$ và $D(x) = 1$ khi $x > 0$ có đạo hàm bằng 0 tại mỗi điểm của miền xác định $\mathbb{R} \setminus \{0\}$, nhưng nó không phải hàm hằng. Vậy trên một miền có chỗ hở, hai nguyên hàm có thể sai khác một hằng số ở một phía của chỗ hở và một hằng số khác ở phía bên kia. Với $1/x^2$ trên $\mathbb{R} \setminus \{0\}$, mỗi hàm bằng $-1/x + C_1$ khi $x < 0$ và bằng $-1/x + C_2$ khi $x > 0$ là một nguyên hàm.
 :::
@@ -62,6 +68,9 @@ $$ G(x_k) - G(x_{k-1}) = G'(c_k) \, \Delta x_k . $$
 Giá trị $G'(c_k)$ nằm giữa cận dưới đúng $m_k$ và cận trên đúng $M_k$ của $G'$ trên đoạn con đó. Ta nhân với $\Delta x_k > 0$ và cộng theo $k$. Tổng ở giữa là một tổng rút gọn:
 $$ L(G', P) \le \sum_{k=1}^{n} \big( G(x_k) - G(x_{k-1}) \big) = G(b) - G(a) \le U(G', P) . $$
 Vậy số $G(b) - G(a)$ nằm giữa tổng dưới và tổng trên của $G'$ với mỗi phân hoạch $P$. Vì $G'$ khả tích, tích phân của nó là số duy nhất có tính chất này (@def:riemann-integral). Vậy $\int_a^b G' = G(b) - G(a)$.
+:::
+
+::: lean thm:ftc-second
 :::
 
 Chứng minh không dùng giới hạn nào của các tổng. Với mỗi phân hoạch, định lý giá trị trung bình chọn một điểm đánh dấu trong mỗi đoạn con sao cho tổng Riemann (@def:riemann-sum) bằng đúng $G(b) - G(a)$. Hiệu $G(b) - G(a)$ là tổng của các thay đổi nhỏ, và mỗi thay đổi nhỏ là một hệ số góc nhân với một bề rộng.

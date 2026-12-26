@@ -1,7 +1,7 @@
 ---
 title: Định lý nhị thức
 source: content/F1-proofs/07-induction/06-binomial-theorem.md
-source_hash: "5fd668d2"
+source_hash: "f9a9f50a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các số là $1, 1$, rồi $1, 2, 1$, rồi $1, 3, 3, 1$, rồi $1, 4, 6, 4, 1$
 Các **hệ số nhị thức** $\binom{n}{k}$, với $n, k \in \mathbb{N}$, được định nghĩa bằng đệ quy theo $n$:
 $$ \binom{n}{0} = 1, \qquad \binom{0}{k + 1} = 0, \qquad \binom{n + 1}{k + 1} = \binom{n}{k} + \binom{n}{k + 1} . $$
 Ta đọc $\binom{n}{k}$ là “tổ hợp chập $k$ của $n$”. Đẳng thức thứ ba là quy tắc Pascal.
+:::
+
+::: lean def:binomial-coefficient
 :::
 
 Viết thành các hàng, các hệ số nhị thức tạo thành **tam giác Pascal**, @fig:pascal-triangle: hàng $n$ liệt kê $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, và mỗi phần tử ở bên trong bằng tổng của hai phần tử đứng trên nó.
@@ -44,6 +47,9 @@ Với $0 \leq k \leq n$,
 $$ \binom{n}{k} = \frac{n!}{k! \, (n - k)!} . $$
 :::
 
+::: lean prop:ind-choose-factorial
+:::
+
 Chẳng hạn, $\binom{5}{2} = 120 / (2 \cdot 6) = 10$, như trong tam giác.
 
 ::: proof
@@ -58,6 +64,9 @@ Công thức này tiện để tính một hệ số, và nó cho thấy ngay t�
 
 ::: proposition prop:ind-choose-subsets (Đếm tập con)
 Với $n, k \in \mathbb{N}$, tập $\{1, 2, \dots, n\}$ có $\binom{n}{k}$ tập con gồm $k$ phần tử.
+:::
+
+::: lean prop:ind-choose-subsets
 :::
 
 Chẳng hạn, các tập con gồm 2 phần tử của $\{1, 2, 3, 4\}$ là $\{1, 2\}$, $\{1, 3\}$, $\{1, 4\}$, $\{2, 3\}$, $\{2, 4\}$ và $\{3, 4\}$, và $\binom{4}{2} = 6$. Đây là lý do của cách đọc “tổ hợp chập $k$ của $n$”: $\binom{n}{k}$ đếm số cách chọn $k$ vật từ $n$ vật.
@@ -75,6 +84,9 @@ Chứng minh này dùng số phần tử của một tập hữu hạn như bạ
 ::: theorem thm:binomial-theorem (Định lý nhị thức)
 Cho $a$ và $b$ là các số thực. Với mỗi $n \in \mathbb{N}$,
 $$ (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^k b^{n-k} . $$
+:::
+
+::: lean thm:binomial-theorem
 :::
 
 Với $n = 4$, tổng là $b^4 + 4ab^3 + 6a^2b^2 + 4a^3b + a^4$, đó là khai triển ở đầu mục.
@@ -99,6 +111,9 @@ Với mỗi $n \in \mathbb{N}$, $\sum_{k=0}^{n} \binom{n}{k} = 2^n$, và với m
 
 ::: proof
 Thay $a = b = 1$ vào @thm:binomial-theorem để được tổng thứ nhất, và $a = -1$, $b = 1$ để được tổng thứ hai; với $n \geq 1$, vế trái là $0^n = 0$.
+:::
+
+::: lean cor:ind-row-sums
 :::
 
 Tổng thứ nhất cũng là một phép đếm: theo @prop:ind-choose-subsets, nó là số tất cả các tập con của $\{1, \dots, n\}$, nên một tập có $n$ phần tử có $2^n$ tập con. Đây là @prop:sets-power-set-size của Chương 4, giờ có thêm một chứng minh bằng quy nạp. Tổng thứ hai nói rằng một tập có ít nhất một phần tử có số tập con với số phần tử chẵn bằng số tập con với số phần tử lẻ. Hãy kiểm tra trên hàng 4: $1 + 6 + 1 = 4 + 4$.

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi nhị thức
 source: content/N1-calculus/15-power-series/05-ps-binomial.md
-source_hash: "72c92956"
+source_hash: "f4d5ac81"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tử số có nghĩa với mọi số thực $m$. Với $m = -1$ thương bằng
 Với số thực $\alpha$ và số nguyên $n \ge 0$, hệ số nhị thức là
 $$ \binom{\alpha}{n} = \frac{\alpha(\alpha - 1) \cdots (\alpha - n + 1)}{n!} , \qquad \binom{\alpha}{0} = 1 . $$
 **Chuỗi nhị thức** với số mũ $\alpha$ là chuỗi lũy thừa $\sum_{n=0}^\infty \binom{\alpha}{n} x^n$.
+:::
+
+::: lean def:ps-binomial-series
 :::
 
 Với $\alpha = \frac12$, các hệ số là $1, \frac12, -\frac18, \frac{1}{16}, -\frac{5}{128}, \frac{7}{256}, \dots$, và với $\alpha = -\frac12$ chúng là $\binom{-1/2}{n} = (-1)^n \binom{2n}{n}/4^n$, tức là $1, -\frac12, \frac38, -\frac{5}{16}, \dots$. Với số tự nhiên $\alpha = m$, thừa số $m - m$ làm mọi hệ số với $n > m$ bằng 0, và chuỗi là đa thức của định lý nhị thức.
@@ -50,6 +53,9 @@ $$ u'(x) = B(x)^{q-1} (1 + x)^{-p-1} \bigl( q (1 + x) B'(x) - p B(x) \bigr) = B(
 vì $q\alpha = p$. Theo @prop:zero-derivative-constant, $u$ là hằng số trên $(-1, 1)$, và $u(0) = B(0)^q = 1$. Vậy $B(x)^q = (1 + x)^p$.
 
 Bước 3: $B(x) > 0$. Vì $(1 + x)^p > 0$, Bước 2 cho $B(x) \ne 0$ trên $(-1, 1)$. Hàm $B$ liên tục theo @thm:ps-uniform, và $B(0) = 1 > 0$. Nếu $B(x) < 0$ tại một $x$ nào đó thì @thm:intermediate-value sẽ cho một không điểm của $B$ nằm giữa 0 và $x$. Vậy $B(x) > 0$, và $B(x)$ là căn bậc $q$ dương của $(1 + x)^p$.
+:::
+
+::: lean thm:binomial-series
 :::
 
 Định lý đúng với mọi số thực $\alpha$, với $(1 + x)^\alpha$ là lũy thừa thực của Chương 16, và cùng chứng minh đó dùng được ở đó với $u(x) = B(x)(1 + x)^{-\alpha}$. @fig:ps-binomial vẽ các tổng riêng với $\alpha = \frac12$.

@@ -1,7 +1,7 @@
 ---
 title: Phép đối xứng của một hình
 source: content/A3-groups/01-symmetries/01-grp-symmetries.md
-source_hash: "e4f6728c"
+source_hash: "09508416"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cắt một hình vuông từ giấy và đặt nó vào một lỗ hình vuông
 
 ::: definition def:grp-symmetry (Phép đối xứng của một hình)
 Cho $F$ là một tập điểm trong mặt phẳng. Một **phép đối xứng** của $F$ là một song ánh $g$ từ mặt phẳng lên chính nó, giữ mọi khoảng cách, $|g(P) - g(Q)| = |P - Q|$ với mọi điểm $P$ và $Q$, và ánh xạ $F$ lên $F$.
+:::
+
+::: lean def:grp-symmetry
 :::
 
 Các song ánh của mặt phẳng là các hàm có hàm ngược theo nghĩa của F1 (@thm:bijective-iff-inverse). Một phép đối xứng di chuyển cả mặt phẳng, không chỉ riêng hình. Phép quay hình vuông một góc $90$ độ quanh tâm của nó là một phép đối xứng, và phép phản xạ qua một trong các đường chéo của nó cũng vậy. Một phép tịnh tiến mặt phẳng đẩy hình vuông ra khỏi chính nó, nên nó không phải là một phép đối xứng của hình vuông.

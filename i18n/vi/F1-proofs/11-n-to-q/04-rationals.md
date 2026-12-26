@@ -1,7 +1,7 @@
 ---
 title: Số hữu tỉ là tập thương của các cặp
 source: content/F1-proofs/11-n-to-q/04-rationals.md
-source_hash: "fb9d479f"
+source_hash: "c6885e95"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong $\mathbb{Z}$, phương trình $2x = 1$ không có nghiệm. Cách sửa đ
 
 ::: definition def:rat-pair (Số hữu tỉ là lớp các cặp)
 Gọi $\mathbb{Z}^{*}$ là tập các số nguyên khác 0. Trên $\mathbb{Z} \times \mathbb{Z}^{*}$, cho $(a, b) \sim (c, d)$ nghĩa là $ad = bc$. Các số hữu tỉ là các phần tử của tập thương $\mathbb{Q} = (\mathbb{Z} \times \mathbb{Z}^{*})/{\sim}$. Ta viết $\frac{a}{b}$, hoặc $a/b$, cho lớp của $(a, b)$.
+:::
+
+::: lean def:rat-pair
 :::
 
 Quan hệ này có tính phản xạ, vì $ab = ba$, và tính đối xứng, vì $ad = bc$ cho $cb = da$. Về tính bắc cầu, cho $ad = bc$ và $cf = de$. Nhân phương trình thứ nhất với $f$ và dùng phương trình thứ hai:
@@ -70,6 +73,9 @@ Mỗi số hữu tỉ có đúng một cặp $(a, b)$ với $b > 0$ và $\gcd(a,
 Cho $x = \frac{a}{b}$ với $b > 0$, và đặt $g = \gcd(a, b)$. Khi đó $a = ga'$ và $b = gb'$ với $b' > 0$ và $\gcd(a', b') = 1$, và $(a, b) \sim (a', b')$, vì $ab' = ga'b' = a'b$. Về tính duy nhất, cho $\frac{a}{b} = \frac{c}{d}$, cả hai đều có thành phần thứ hai dương và ước chung lớn nhất bằng 1. Khi đó $ad = bc$. Vì $\gcd(a, b) = 1$ nên đẳng thức Bézout của Chương 8 cho các số nguyên $u, v$ với $ua + vb = 1$. Khi đó $d = uad + vbd = ubc + vbd = b(uc + vd)$, nên $b$ chia hết $d$. Tương tự, $d$ chia hết $b$. Cả hai đều dương, nên $b = d$, và khi đó $a = c$.
 :::
 
+::: lean prop:nq-lowest-terms
+:::
+
 ## Khai triển thập phân
 
 Phép chia dài viết một phân số dưới dạng số thập phân. Với $\frac17$, chia 10 cho 7: chữ số là 1 và số dư là 3. Chia 30 cho 7: chữ số là 4 và số dư là 2. Cứ tiếp tục, các số dư là $1, 3, 2, 6, 4, 5$, rồi lại là 1. Từ đó phép chia lặp lại chính nó, nên
@@ -109,6 +115,9 @@ Cho $p, q$ là các số nguyên với $0 \leq p < q$. Khai triển thập phân
 
 ::: proof
 Các số dư $r_0 = p, r_1, r_2, \dots$ của phép chia nằm trong $\{0, 1, \dots, q - 1\}$, một tập có $q$ phần tử. Theo nguyên lý chuồng bồ câu (@cor:card-pigeonhole), hai trong $q + 1$ số dư $r_0, \dots, r_q$ bằng nhau, chẳng hạn $r_i = r_j$ với $i < j \leq q$. Mỗi số dư xác định mọi chữ số và số dư về sau, nên từ vị trí $i$ trở đi, các chữ số lặp lại với khối gồm các vị trí $i$ đến $j - 1$. Nếu có một số dư bằng 0 thì mọi chữ số về sau đều bằng 0, và khai triển dừng lại. Nếu không có số dư nào bằng 0 thì các số dư nằm trong $\{1, \dots, q - 1\}$, và cùng lập luận với $q - 1$ chuồng cho một khối gồm nhiều nhất $q - 1$ chữ số.
+:::
+
+::: lean prop:nq-decimal-repeats
 :::
 
 Điều ngược lại cũng đúng: một số thập phân lặp lại là khai triển của một phân số. Chẳng hạn, nếu $x = 0.\overline{27}$ thì $100x - x = 27$, nên $x = \frac{27}{99} = \frac{3}{11}$. @exr:nq-decimals-rational yêu cầu chứng minh trong trường hợp tổng quát. Một số thập phân vô hạn có nghĩa là số nào là một câu hỏi về giới hạn, và N1 trả lời câu hỏi đó. Ở đây ta xem khai triển là danh sách các chữ số mà phép chia dài viết ra.

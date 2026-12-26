@@ -28,6 +28,9 @@ If $[G : H] = 2$, then $g^2 \in H$ for every $g$ in $G$.
 If $g \in H$, then $g^2 \in H$. Let $g \notin H$. The two left cosets are $H$ and $gH$, and $gH$ is the set of elements outside $H$. Suppose $g^2 \notin H$. Then $g^2 \in gH$, so $g^2 = gh$ for some $h$ in $H$, and cancelling $g$ gives $g = h \in H$, a contradiction. So $g^2 \in H$.
 :::
 
+::: lean lem:cos-index-two-squares
+:::
+
 ::: proposition prop:cos-a4-no-six ($A_4$ has no subgroup of order 6)
 The group $A_4$ of order 12 has no subgroup of order 6.
 :::
@@ -52,6 +55,9 @@ Let $g_1, \dots, g_m$ represent the left cosets of $H$ in $G$, and $h_1, \dots, 
 Every coset is reached. Let $x \in G$. Then $x \in g_i H$ for some $i$, so $x = g_i h$ with $h \in H$. In turn $h \in h_j K$ for some $j$, so $x \in g_i h_j K$.
 
 No coset is reached twice. Let $g_i h_j K = g_{i'} h_{j'} K$. Then $g_i h_j = g_{i'} h_{j'} k$ for some $k$ in $K$. The right side lies in $g_{i'} H$ and the left side in $g_i H$, since $h_j$ and $h_{j'} k$ lie in $H$. So $g_i H = g_{i'} H$ and $i = i'$. Cancelling $g_i$ gives $h_j = h_{j'} k$, so $h_j K = h_{j'} K$ and $j = j'$.
+:::
+
+::: lean prop:cos-index-tower
 :::
 
 For finite $G$ the law also follows from Lagrange's theorem: $|G|/|K| = (|G|/|H|)(|H|/|K|)$. The proof above needs no finiteness of $G$. For example $[\mathbb{Z} : 12\mathbb{Z}] = [\mathbb{Z} : 4\mathbb{Z}] \cdot [4\mathbb{Z} : 12\mathbb{Z}] = 4 \cdot 3$.
