@@ -102,7 +102,7 @@ With chosen ciphertexts, $\mathcal{B}$ sends each query of $\mathcal{A}$ to its 
 ::: solution exr:rsac-gm-xor
 1. Write $c_i = z^{b_i} x_i^2$. Then $c_1 c_2 = z^{b_1 + b_2} (x_1 x_2)^2$. If $b_1 + b_2 \le 1$, this is $z^{b_1 \oplus b_2} w^2$ with $w = x_1 x_2$. If $b_1 = b_2 = 1$, it is $z^0 w^2$ with $w = z x_1 x_2$. In both cases $w$ is a fixed unit times $x_1$, and $x_1$ is uniform and independent of the rest. So $w$ is a uniform unit, and $c_1 c_2$ has the law of a fresh encryption of $b_1 \oplus b_2$.
 2. Multiply $c$ by $x^2$ for a new uniform unit $x$. This is the product with an encryption of 0, so by part 1 it is a fresh encryption of the same bit. It needs only $N$.
-3. The adversary sends $m_0 = 0$ and $m_1 = 1$ and gets $c^*$. It asks for the decryption of $c' = 4 c^* \bmod N$, the product with $2^2$. Since $c^*$ is a unit and $4 \not\equiv 1 \pmod N$, the query is not $c^*$, so it is allowed. By part 2 the answer is the bit $b$, so the adversary is always right.
+3. The adversary sends $m_0 = 0$ and $m_1 = 1$ and gets $c^*$. It asks for the decryption of $c' = 4 c^* \bmod N$, the product with $2^2$. Since $c^*$ is a unit and $4 \not\equiv 1 \pmod N$, the query is not $c^*$, so it is allowed. If $c^* = z^b x^2$, then $c' = z^b (2x)^2$, and $2x$ is a unit since $N$ is odd. So the answer is the bit $b$, and the adversary is always right.
 4. $1000000 \cdot 967753 \bmod N = 792560$ encrypts $0 \oplus 1 = 1$. Euler's criterion agrees: $792560^{509} \bmod 1019 = 1018 = -1$, so it is no square modulo 1019.
 :::
 
@@ -196,7 +196,7 @@ So two of the three sets give the factor. This agrees with the remark after @alg
 ::: solution exr:rsac-partial-message
 1. Let $f(x) = (m_0 + x)^3 - c$, with its coefficients reduced modulo $N$. It is monic of degree 3, and $f(x_0) \equiv m^3 - c \equiv 0 \pmod N$. @prop:rsac-coppersmith with $\delta = 3$ and $X = N^{1/3 - \epsilon}$ finds all roots below $X$, among them $x_0$, with one run of LLL in dimension $O(\min(1/\epsilon, \log_2 N))$. The adversary tests each root by cubing $m_0 + x$. The time is polynomial in $\log N$ and $1/\epsilon$.
 2. Now $f(x) = (A + 2^j x)^3 - c$ has the leading coefficient $2^{3j}$. Since $N$ is odd, $u = 2^{-3j} \bmod N$ exists, and $g(x) = u f(x)$, reduced modulo $N$, is monic with the same roots modulo $N$. Part 1 applies to $g$.
-3. The RSA assumption is about a uniform unit. Here $m$ lies in a known set of fewer than $N^{1/3}$ elements, a fraction below $N^{-2/3}$ of all units, which is negligible. The assumption says nothing about such a set.
+3. The RSA assumption is about a uniform unit. Here $m$ lies in a known set of fewer than $N^{1/3}$ elements, a fraction below $2N^{-2/3}$ of all units, since $\varphi(N) > N/2$, and this is negligible. The assumption says nothing about such a set.
 4. The bound is $N^{1/65537} < 2^{2048/65537} < 2^{0.04}$, so only $|x_0| \le 1$, less than two bits. The method finds nothing of use for a large $e$.
 :::
 

@@ -12,10 +12,10 @@ Write the exponents of a relation over the primes $p_1, \ldots, p_k$ up to $B$ a
 $$ X^2 = \prod x^2 \equiv \prod Q(x) = Y^2 \pmod N . $$ {#eq:rsac-sieve-square}
 Such a set exists as soon as there are $k + 1$ relations, since $k + 1$ vectors in $\mathbb{F}_2^k$ are linearly dependent, and Gaussian elimination finds it.
 
-Only primes $p$ with $p = 2$ or $(N/p) = 1$ can divide a value $Q(x)$, since $p \mid x^2 - N$ makes $N$ a square modulo $p$. They form the factor base. For such an odd $p$, the congruence $x^2 \equiv N \pmod p$ has two roots, and $p \mid Q(x)$ exactly when $x$ is congruent to one of them. So the multiples of $p$ among the values sit in two arithmetic progressions with difference $p$, and the algorithm visits only those. This is the sieve.
+A prime $p \le B$ that divides $N$ would give a factor at once, so let no such prime exist. Then only primes $p$ with $p = 2$ or $(N/p) = 1$ can divide a value $Q(x)$, since $p \mid x^2 - N$ makes $N$ a square modulo $p$. They form the factor base. For such an odd $p$, the congruence $x^2 \equiv N \pmod p$ has two roots, and $p \mid Q(x)$ exactly when $x$ is congruent to one of them. So the multiples of $p$ among the values sit in two arithmetic progressions with difference $p$, and the algorithm visits only those. This is the sieve.
 
 ::: algorithm alg:rsac-quadratic-sieve (The quadratic sieve)
-1. input: an odd composite $N$ that is not a prime power, a bound $B$ and a length $z$
+1. input: a bound $B$, a length $z$, and an odd composite $N$ that is not a prime power and has no prime factor up to $B$
 2. $s := \lfloor \sqrt N \rfloor$; for $x = s + 1, \ldots, s + z$ put $v[x] := x^2 - N$
 3. factor base: the primes $p \le B$ with $p = 2$ or $(N/p) = 1$
 4. for each $p$ in the factor base and each root $t$ of $x^2 \equiv N \pmod p$:
@@ -26,7 +26,7 @@ Only primes $p$ with $p = 2$ or $(N/p) = 1$ can divide a value $Q(x)$, since $p 
 9. if $X \not\equiv \pm Y \pmod N$: return $\gcd(X - Y, N)$; else try another set $S$, or a larger $z$
 :::
 
-Every return is right, by the fact above. The rest is not proved. No theorem says that the range holds enough relations, or that a set $S$ gives $X \not\equiv \pm Y$. In practice each set gives a factor about half of the time, and the algorithm works as expected [@shoup2008, Section 15.4.2]. The **quadratic sieve** is @alg:rsac-quadratic-sieve: factoring by smooth values of $x^2 - N$ near $\sqrt N$, found with a sieve and combined by linear algebra modulo 2. Pomerance introduced it [@shoup2008, Section 15.5], and his own account of the sieves is [@pomerance1996].
+Every return is right, by the fact above. The rest is not proved. No theorem says that the range holds enough relations, or that a set $S$ gives $X \not\equiv \pm Y$. For random relations Shoup proves that a set gives a factor with probability at least $\frac12$ [@shoup2008, Lemma 15.5]. In practice the sieve works well too [@shoup2008, Section 15.4.2]. The **quadratic sieve** is @alg:rsac-quadratic-sieve: factoring by smooth values of $x^2 - N$ near $\sqrt N$, found with a sieve and combined by linear algebra modulo 2. Pomerance introduced it [@shoup2008, Section 15.5], and his own account of the sieves is [@pomerance1996].
 
 ::: example ex:rsac-sieve (The sieve on 1005799)
 Take $N = 1005799$, $B = 11$ and $s = 1002$. For each of $p = 3, 5, 7, 11$ the symbol $(N/p)$ is 1, so the factor base is $\{2, 3, 5, 7, 11\}$. The values for $x = 1003, \ldots, 1022$ hold three smooth numbers:
@@ -42,7 +42,7 @@ Left: the values $Q(x) = x^2 - 1005799$ for $x = 1003, \ldots, 1022$, on a logar
 
 Let $L(N) = \exp\left(\sqrt{\ln N \, \ln \ln N}\right)$. With the bound $B = L(N)^{1/2}$ and a method for sparse linear algebra, the heuristic running time of the quadratic sieve is $L(N)^{1 + o(1)}$ [@shoup2008, Section 15.4.2]. This grows faster than every power of $\ln N$ and slower than every power of $N$. The number field sieve does the same work in rings of algebraic integers, and its heuristic time is
 $$ \exp\left( (c + o(1)) (\ln N)^{1/3} (\ln \ln N)^{2/3} \right) $$ {#eq:rsac-nfs-cost}
-for a constant $c$ below 2 [@boneh1999]. Shoup's book of 2008 gives $c = 1.902$ for a variant due to Coppersmith and calls the number field sieve the asymptotically fastest known method [@shoup2008, Section 15.5]. All the reports of factored numbers of more than 700 bits below used it.
+for a constant $c$. Shoup's book of 2008 gives $c = 1.902$ for a variant due to Coppersmith and calls the number field sieve the asymptotically fastest known method [@shoup2008, Section 15.5]. All the reports of factored numbers of more than 700 bits below used it.
 
 The list gives the RSA challenge numbers that we use as data points. Each of them has a refereed paper.
 

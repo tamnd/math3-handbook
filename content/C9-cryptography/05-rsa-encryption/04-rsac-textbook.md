@@ -43,7 +43,7 @@ Let $N_1, N_2, N_3$ be pairwise coprime, let $0 \le m < \min_i N_i$, and let $c_
 By the Chinese remainder theorem (@thm:zn-crt-map, applied twice) there is exactly one $X$ with $0 \le X < M$ and $X \equiv c_i \pmod{N_i}$ for $i = 1, 2, 3$, and @alg:zn-crt computes it. The integer $m^3$ satisfies the same three congruences, and $0 \le m^3 < N_1 N_2 N_3 = M$ since $m < N_i$ for each $i$. By uniqueness $X = m^3$ as integers, not only modulo $M$. So $m$ is the integer cube root of $X$. Bisection on the interval $[0, N_1)$ finds it with about $\log_2 N_1$ cubes, each of a number below $N_1$. The steps of @alg:zn-crt are two inverses and a few products of numbers below $M$, so the whole cost is polynomial in $\log M$.
 :::
 
-The proof never uses $p$, $q$ or $d$, and it never breaks the RSA problem. Each single $c_i$ hides $m$ as well as RSA can. Together the three ciphertexts fix $m^3$ in a range where the reduction modulo $M$ does nothing. @exr:rsac-broadcast-general extends the proof to $e$ users with exponent $e$. If the moduli are not pairwise coprime, a gcd of two of them gives a factor, which is even worse.
+The proof never uses $p$, $q$ or $d$, and it never breaks the RSA problem. Each single $c_i$ hides $m$ as well as RSA can. Together the three ciphertexts fix $m^3$ in a range where the reduction modulo $M$ does nothing. @exr:rsac-broadcast-general extends the proof to $e$ users with exponent $e$. If two of the moduli are different but not coprime, their gcd is a common prime, and both keys are broken, which is even worse. Equal moduli are the case of the shared modulus below.
 
 ::: example ex:rsac-broadcast (2024 to three users)
 Let $N_1 = 1032247 = 1013 \cdot 1019$, $N_2 = 1081519 = 1031 \cdot 1049$ and $N_3 = 1157551 = 1061 \cdot 1091$, all with $e = 3$. The message 2024 gives
@@ -57,7 +57,7 @@ The sizes in @ex:rsac-broadcast on a scale of $\log_{10}$: the message $m = 2024
 
 ## Small messages and shared moduli
 
-Two more faults follow from the same algebra.
+Three more faults follow from the same algebra.
 
 - Small messages. If $m^e < N$, then $c = m^e$ as an integer, and the integer $e$-th root of $c$ is $m$. For the running key with $e = 3$ this holds for all $m \le 101$, since $101^3 = 1030301 < N < 102^3$. A key of 128 bits for a symmetric cipher, sent with $e = 3$ under a modulus of 2048 bits, has $m^3 < 2^{384} < N$ and comes out in one root.
 - Few messages. If the message is one of a small known set, such as "yes" and "no", the adversary encrypts each candidate and compares. This is part 1 of @prop:rsac-textbook-fails in daily use.
