@@ -35,7 +35,7 @@ A strongly polynomial algorithm runs in polynomial time. To see this, note that 
 
 Rounding is *not* an arithmetic step here. With the function $\lfloor x \rfloor$ a program can take a long number apart into its bits, and a few steps on long numbers can then do the work of many steps. An algorithm that rounds can still be polynomial, but @def:gopt-strongly-polynomial does not cover it.
 
-- The algorithms of Dijkstra, Kruskal and Floyd and Warshall (@thm:gra-floyd-warshall) are strongly polynomial. They add and compare. Each number in a run is a sum of a bounded number of costs, so it is short.
+- The algorithms of Dijkstra, Kruskal and Floyd and Warshall (@thm:gra-floyd-warshall) are strongly polynomial. They add and compare. If no cycle has a negative cost, each number in a run is a sum of at most $2n$ costs, so it is short.
 - Euclid's algorithm for the greatest common divisor is polynomial. It is not strongly polynomial: the input has 2 numbers, and the number of the steps grows with their length.
 
 ## Elimination keeps its numbers short

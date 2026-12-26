@@ -459,3 +459,63 @@ func TestGrowth(t *testing.T) {
 		}
 	}
 }
+
+// The map without the road DG, from the first check question and from the exercise about your own map.
+func TestClosedRoad(t *testing.T) {
+	roads := slices.DeleteFunc(Roads(), func(e Edge) bool { return Name(e) == "DG" })
+	d := Distances(8, roads)
+	pairs := Complete(d)
+	if v, best, _ := optima(Routes(8, roads, 0, 6), roads); v != 17 || !slices.Equal(best, []string{"CF AC FG"}) {
+		t.Errorf("route: %d %v", v, best)
+	}
+	if v, best, _ := optima(Networks(8, roads), roads); v != 33 || !slices.Contains(best, "BE BH DE AB BC CF FG") {
+		t.Errorf("network: %d %v", v, best)
+	}
+	if v, best, _ := optima(Pairings(8, pairs), pairs); v != 20 || !slices.Contains(best, "AB CD EH FG") {
+		t.Errorf("pairs: %d %v", v, best)
+	}
+	if v, _, _ := optima(Tours(8), pairs); v != 50 || HeldKarp(d) != 50 || d[3][6] != 16 {
+		t.Errorf("tour: %d", v)
+	}
+	c := Costs(roads)
+	for i := range c {
+		c[i] = -c[i]
+	}
+	if _, v, _ := Best(Splits(8, roads), c); v != -44 {
+		t.Errorf("split: %d", -v)
+	}
+}
+
+// The large numbers of Sections 1.1 to 1.3.
+func TestLargeNumbers(t *testing.T) {
+	tours := func(n int64) *big.Int {
+		f := new(big.Int).MulRange(1, n-1)
+		return f.Rsh(f, 1)
+	}
+	limit := new(big.Int).Exp(big.NewInt(10), big.NewInt(29), nil)
+	if tours(30).Cmp(limit.Mul(limit, big.NewInt(44))) <= 0 {
+		t.Error("29!/2 is too small")
+	}
+	years := new(big.Int).Div(tours(30), big.NewInt(1e9*366*24*3600))
+	if years.Cmp(big.NewInt(1e14)) <= 0 {
+		t.Error("the years are too few")
+	}
+	if tours(20).Int64() != 60822550204416000 {
+		t.Error("19!/2", tours(20))
+	}
+	pairings := 1
+	for k := 29; k > 1; k -= 2 {
+		pairings *= k
+	}
+	if pairings != 6190283353629375 {
+		t.Error("pairings", pairings)
+	}
+	for _, x := range []struct{ power, n int64 }{{2, 6}, {3, 7}, {5, 10}} {
+		for n := int64(3); n < 30; n++ {
+			p := new(big.Int).Exp(big.NewInt(n), big.NewInt(x.power), nil)
+			if (tours(n).Cmp(p) > 0) != (n >= x.n) {
+				t.Errorf("n = %d against the power %d", n, x.power)
+			}
+		}
+	}
+}
