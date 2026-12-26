@@ -1,12 +1,12 @@
 key: castryckdecru2023
 type: inproceedings
 authors: [Wouter Castryck, Thomas Decru]
-title: An Efficient Key Recovery Attack on SIDH
-booktitle: "Advances in Cryptology, EUROCRYPT 2023"
+title: "An efficient key recovery attack on SIDH"
+booktitle: Advances in Cryptology, EUROCRYPT 2023
 series: Lecture Notes in Computer Science
 publisher: Springer
-pages: 423-447
 year: 2023
+pages: 423-447
 doi: 10.1007/978-3-031-30589-4_15
-open: false
-note: The classical attack that recovers the secret key of SIDH, the key exchange from isogenies on which the candidate SIKE was built.
+open: true
+note: Recovers the secret key of SIDH from the images of torsion points that the protocol publishes, with isogenies between products of elliptic curves.
