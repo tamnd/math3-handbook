@@ -200,6 +200,8 @@ symbols:
         meaning: 'the digit n of the continued fraction of x, as a_n'
       - scope: G12/12-lattices
         meaning: 'the diagonal entries of a in the factorization g = kan of SL(n, R), as a_i'
+      - scope: C7
+        meaning: 'row i of the matrix A of a linear system, as a_i'
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -16885,4 +16887,7 @@ symbols:
   # C7 Combinatorial Optimization, Chapter 2
   - latex: 'x(.)'
     meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
+    volume: C7
+  - latex: 'A_j'
+    meaning: 'column j of the matrix A of a linear system'
     volume: C7
