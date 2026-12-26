@@ -734,6 +734,8 @@ symbols:
         meaning: the exceptional curve over the point p_i, as E_i
       - scope: G9/10-exotic-spheres
         meaning: 'the vector bundle E_{h,j} of rank 4 over the 4-sphere with the gluing map v \mapsto u^h v u^j'
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the error after m corrections in the Euler-Maclaurin formula'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -3386,6 +3388,8 @@ symbols:
         meaning: the de la Vallee Poussin kernel T_N(t) = 2F_{2N+1}(t) - F_N(t)
       - scope: D7/01-turan-stability
         meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the correction term with index j for \zeta(s), as T_j(s)'
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -3446,6 +3450,8 @@ symbols:
         concept: slice-of-current
       - scope: P6
         meaning: 'a localizing sequence of stopping times, as T_n, or the first time at the level a, as T_a'
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the correction term with index j in the Euler-Maclaurin formula'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3477,6 +3483,8 @@ symbols:
         meaning: 'the translation of functions on a group, (R_a h)(g) = h(ga)'
       - scope: N16/08-entropy
         meaning: 'the return time of the word of the first n symbols of a sequence, as R_n'
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the remainder of the Stirling series with m - 1 terms, as R_m(z)'
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -5155,6 +5163,9 @@ symbols:
         meaning: 'the irrationality exponent of a real number \xi, as \mu(\xi); in Section 11.5, a measure'
       - scope: G9/10-exotic-spheres
         meaning: 'the number of Eells and Kuiper of a homotopy sphere of dimension 7, in \mathbb{Q}/\mathbb{Z}'
+      - scope: N23/02-euler-maclaurin
+        meaning: 'Binet''s function, the difference of \operatorname{Log} \Gamma(z) and the main part of Stirling''s formula'
+        concept: binet-function
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -7050,7 +7061,7 @@ symbols:
         meaning: 'a Brownian motion at the time t, as B_t, with B_0 = 0 unless the text gives a start'
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
-    concept: bernoulli-number
+    concept: bernoulli-polynomial
     volume: C1
     local:
       - scope: G1/12-function-spaces
@@ -9165,6 +9176,8 @@ symbols:
         meaning: 'the fibre of a flat family Z over a point, and over the special point o the flat limit, as Z_o'
       - scope: P6
         meaning: 'the density process of \mathbb{Q} with respect to \mathbb{P} on \mathcal{F}_t, as Z_t'
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the Euler-Maclaurin approximation of \zeta(s) with m corrections, as Z_m(s)'
       - scope: P6/04-levy-bdg
         meaning: 'a complex Brownian motion B^1_t + i B^2_t, as Z_t'
   - latex: '\operatorname{lev}_{.}'

@@ -5777,3 +5777,36 @@ Terms that the plan homes, by chapter:
 | 12 | one-tree; Held-Karp bound; asymmetric travelling salesman problem | 1-cây; cận Held-Karp; bài toán người du lịch không đối xứng |
 
 Volumes named in the front and back matter: C4 Tối ưu hóa; D3 Lý thuyết đồ thị; D1 Toán rời rạc; D12 Thuật toán; A1 Đại số tuyến tính; P1 Xác suất; C32 Quy hoạch nửa xác định và tổng bình phương; C33 Quy hoạch nguyên; C34 Thiết kế cơ chế; D13 Tập sắp thứ tự, dàn và matroid; D14 Độ phức tạp tính toán; D15 Thuật toán ngẫu nhiên hóa; P8 Xác suất nhiều chiều.
+
+### 5.48 Cryptography (C9)
+
+These words come from Chapters 1 and 3 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| encryption; decryption | mã hóa; giải mã |
+| cipher; stream cipher; block cipher | hệ mã; mã dòng; mã khối. Mã alone is a code in D5 |
+| plaintext; ciphertext; message | bản rõ; bản mã; thông điệp |
+| pad; padding | dãy đệm, the bits that are added; phần đệm, the bytes that fill up the last block. The two words are never mixed |
+| oracle; padding oracle | máy tiên tri; máy kiểm tra phần đệm |
+| to order a ciphertext; challenge ciphertext | đặt lấy bản mã; bản mã thách đấu |
+| mode of operation; counter; initial value | chế độ hoạt động; bộ đếm; giá trị khởi đầu |
+| round; round key; key schedule | vòng; khóa vòng; lịch khóa |
+| quarter round; column round; diagonal round | phần tư vòng; vòng cột; vòng chéo |
+| difference; table of differences; trail; active S-box | hiệu; bảng hiệu; vết; hộp S hoạt động. The difference is an xor |
+| malleable; authentication; tag | dễ uốn; xác thực; thẻ xác thực |
+| search for the key; plain search; candidate | tìm khóa; tìm vét cạn; ứng viên |
+| primitive | thành phần cơ sở |
+| codebook (table of pairs) | bảng đối chiếu. The mode electronic codebook keeps its English name |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 3 | stream cipher; nonce; chosen-plaintext security | mã dòng; số dùng một lần; độ an toàn trước tấn công chọn bản rõ |
+| 3 | block cipher; AES; S-box; branch number | mã khối; AES; hộp S; số nhánh |
+| 3 | cipher block chaining; counter mode | chế độ xích các khối mã; chế độ bộ đếm |
+| 3 | chosen-ciphertext security; padding oracle attack | độ an toàn trước tấn công chọn bản mã; tấn công dùng máy kiểm tra phần đệm |
+| 3 | meet-in-the-middle attack; differential cryptanalysis | tấn công gặp nhau ở giữa; thám mã vi sai |
