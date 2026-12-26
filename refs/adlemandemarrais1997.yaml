@@ -1,0 +1,12 @@
+key: adlemandemarrais1997
+type: article
+authors: [Leonard M. Adleman, Jonathan DeMarrais, Ming-Deh A. Huang]
+title: "Quantum computability"
+journal: SIAM Journal on Computing
+volume: 26
+number: 5
+year: 1997
+pages: 1524-1540
+doi: 10.1137/S0097539795293639
+open: false
+note: Rational amplitudes are enough to define BQP, and with algebraic amplitudes BQP is contained in PP.

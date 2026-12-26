@@ -1,0 +1,5 @@
+title: Quantum computation and BQP
+budget: 31
+concepts: [qubit, quantum-state, quantum-measurement, entangled-state, no-cloning-theorem, quantum-gate, quantum-circuit, complexity-class-bqp, simon-problem, quantum-query, bbbv-theorem, forrelation]
+figures: [d14-bqpc-paths, d14-bqpc-measure, d14-bqpc-circle, d14-bqpc-uncompute, d14-bqpc-sum, d14-bqpc-simon, d14-bqpc-simon-lines, d14-bqpc-grover, d14-bqpc-classes]
+sources: [arora2009, nielsenchuang2010, kitaev2002, feynman1982, wootterszurek1982, deutsch1985, grover1996, adlemandemarrais1997, bennett1997a, bernsteinvazirani1997, shor1997, simon1997, fortnowrogers1999, shi2003, aaronson2010, aaronsonambainis2018, raztal2022, openai2026at, openai2026au]

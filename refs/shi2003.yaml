@@ -1,0 +1,12 @@
+key: shi2003
+type: article
+authors: [Yaoyun Shi]
+title: "Both Toffoli and Controlled-NOT need little help to do universal quantum computing"
+journal: Quantum Information and Computation
+volume: 3
+number: 1
+year: 2003
+pages: 84-92
+doi: 10.26421/QIC3.1-7
+open: false
+note: Theorem 1.1 shows that the Toffoli gate and any basis-changing real gate on one qubit are universal for quantum computing.

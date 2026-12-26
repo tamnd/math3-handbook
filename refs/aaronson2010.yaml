@@ -1,0 +1,11 @@
+key: aaronson2010
+type: inproceedings
+authors: [Scott Aaronson]
+title: "BQP and the polynomial hierarchy"
+booktitle: 42nd Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2010
+pages: 141-150
+doi: 10.1145/1806689.1806711
+open: false
+note: Relates the question if BQP lies in the polynomial hierarchy to circuits of constant depth, with the problem Fourier checking.
