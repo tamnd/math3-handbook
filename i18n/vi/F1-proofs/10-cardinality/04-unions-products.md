@@ -1,7 +1,7 @@
 ---
 title: Hợp và tích
 source: content/F1-proofs/10-cardinality/04-unions-products.md
-source_hash: "5eb486b6"
+source_hash: "a5c9f65b"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ h(x) = \begin{cases} 2 f(x) & \text{nếu } x \in A, \\ 2 g(x) + 1 & \text{n�
 Mỗi phần tử của $A \cup B$ nhận đúng một giá trị, vì hai trường hợp không chồng lên nhau. Giả sử $h(x) = h(y)$. Nếu giá trị đó chẵn, thì $x, y \in A$ và $2f(x) = 2f(y)$, nên $x = y$. Nếu nó lẻ, thì $x, y \in B$ và $2g(x) + 1 = 2g(y) + 1$, nên $x = y$. Vậy $h$ là đơn ánh.
 :::
 
+::: lean prop:card-union-two
+:::
+
 Chứng minh này chính là kế hoạch mùa đông cho hai khách sạn. Bằng quy nạp, hợp của hữu hạn tập đếm được là đếm được.
 
 ## Hợp đếm được
@@ -43,6 +46,9 @@ Cho $(A_k)_{k \in \mathbb{N}}$ là một họ các tập đếm được. Khi đ
 
 ::: proof
 Đặt $U = \bigcup_{k} A_k$ và $K = \{k \in \mathbb{N} \mid A_k \neq \varnothing\}$. Nếu $K$ rỗng, thì $U$ rỗng và đếm được. Nếu không, với mỗi $k \in K$, chọn một hàm toàn ánh $g_k \colon \mathbb{N} \to A_k$; hàm như vậy tồn tại theo @prop:countable-iff-injection. Định nghĩa $G \colon K \times \mathbb{N} \to U$ bởi $G(k, n) = g_k(n)$. Mỗi $x \in U$ nằm trong một $A_k$ nào đó, nên $k \in K$, và $x = g_k(n)$ với một $n$ nào đó. Vậy $G$ là toàn ánh. Tập $K \times \mathbb{N}$ là một tập con của $\mathbb{N} \times \mathbb{N}$, nên nó đếm được theo @prop:card-pairing và @cor:card-subset-countable. Do đó $U$ đếm được theo @cor:card-image-countable.
+:::
+
+::: lean prop:card-countable-union
 :::
 
 Với các khách sạn: vị khách thứ $n$ của khách sạn $k$ đi tới phòng $\pi(k, n)$. Mỗi phòng nhận nhiều nhất một khách, và có những phòng vẫn trống khi một số khách sạn chỉ có ít khách.
@@ -61,6 +67,9 @@ Cho $L$ là tập tất cả các danh sách hữu hạn $(a_1, \dots, a_k)$ g�
 Cho $p_1 = 2$, $p_2 = 3$, $p_3 = 5, \dots$ là các số nguyên tố theo thứ tự tăng dần. Gửi danh sách $(a_1, \dots, a_k)$ tới
 $$ c(a_1, \dots, a_k) = p_1^{a_1 + 1} \, p_2^{a_2 + 1} \cdots p_k^{a_k + 1} , $$
 và danh sách rỗng tới $c() = 1$. Giả sử hai danh sách có cùng giá trị $N$. Theo định lý cơ bản của số học (@thm:fundamental-theorem-arithmetic), $N$ chỉ có một cách phân tích ra thừa số nguyên tố. Độ dài của danh sách là số các số nguyên tố chia hết $N$, đó là $p_1, \dots, p_k$, vì mỗi số mũ $a_i + 1$ ít nhất bằng 1. Phần tử $a_i$ nhỏ hơn số mũ của $p_i$ một đơn vị. Vậy hai danh sách bằng nhau, và $c$ là đơn ánh. Do đó $L$ đếm được, và nó vô hạn, vì riêng các danh sách $(n)$ có độ dài 1 đã tạo thành một bản sao của $\mathbb{N}$.
+:::
+
+::: lean prop:card-finite-sequences
 :::
 
 Chẳng hạn $c(2, 0, 1) = 2^3 \cdot 3^1 \cdot 5^2 = 600$, và số $90 = 2 \cdot 3^2 \cdot 5$ là $c(0, 1, 0)$. Số $10 = 2 \cdot 5$ không phải là một giá trị của $c$, vì 3 không chia hết nó, và điều đó được phép: $c$ là đơn ánh, không phải toàn ánh. Các số mũ là $a_i + 1$ chứ không phải $a_i$, để một phần tử bằng 0 vẫn để lại số nguyên tố của nó trong phép phân tích, và các danh sách $(1)$ và $(1, 0)$ nhận các số khác nhau, $4$ và $12$.

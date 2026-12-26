@@ -58,6 +58,9 @@ Let $n_1, \dots, n_k \geq 1$ be pairwise coprime, which means that $\gcd(n_i, n_
 By induction on $k$. The case $k = 1$ is clear. For $k \geq 2$, the induction hypothesis gives a solution $y$ of the first $k - 1$ congruences, unique modulo $N = n_1 \cdots n_{k-1}$. So $x$ solves all $k$ congruences exactly when $x \equiv y \pmod{N}$ and $x \equiv a_k \pmod{n_k}$. Each prime factor of $N$ divides some $n_i$ with $i < k$, so it does not divide $n_k$. Thus $\gcd(N, n_k) = 1$, and @thm:chinese-remainder gives a solution, unique modulo $N n_k$.
 :::
 
+::: lean cor:pc-crt-many
+:::
+
 ::: example ex:pc-sunzi (The problem of Sunzi)
 Sunzi asks for a number with remainder 2 on division by 3, remainder 3 on division by 5, and remainder 2 on division by 7. The first two conditions give $x \equiv 8 \pmod{15}$, as for the eggs. Now try $8, 23, 38, \dots$ modulo 7: $8 \equiv 1$ and $23 \equiv 2$. So $x \equiv 23 \pmod{105}$, and 23 is the answer that Sunzi gives.
 :::
@@ -72,6 +75,9 @@ If $\gcd(m, n) = 1$, then $\varphi(mn) = \varphi(m) \varphi(n)$.
 
 ::: proof
 Send each $x$ with $0 \leq x < mn$ to the pair $(x \bmod m, x \bmod n)$. By @thm:chinese-remainder this is a bijection onto the pairs $(r, s)$ with $0 \leq r < m$ and $0 \leq s < n$. A number $x$ is coprime to $mn$ if and only if it is coprime to $m$ and to $n$, because a prime divides $mn$ exactly when it divides $m$ or $n$ (@thm:euclid-lemma). Also $\gcd(x, m) = \gcd(x \bmod m, m)$ (@lem:gcd-step). So the bijection sends the $x$ coprime to $mn$ exactly onto the pairs with $r$ coprime to $m$ and $s$ coprime to $n$. There are $\varphi(m) \varphi(n)$ such pairs.
+:::
+
+::: lean prop:pc-phi-multiplicative
 :::
 
 For a prime power $p^k$, the numbers from 1 to $p^k$ that are not coprime to $p^k$ are the multiples of $p$, and there are $p^{k-1}$ of them. So $\varphi(p^k) = p^k - p^{k-1}$. With the proposition you can compute $\varphi(n)$ from the factorization of $n$. For example $\varphi(100) = \varphi(4) \varphi(25) = 2 \cdot 20 = 40$. For two different primes $p$ and $q$,

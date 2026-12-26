@@ -1,7 +1,7 @@
 ---
 title: Hàm gamma, tích Wallis và công thức Stirling
 source: content/N1-calculus/12-techniques/07-tech-gamma-stirling.md
-source_hash: "4f9a224e"
+source_hash: "c7b288c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Giai thừa $n! = 1 \cdot 2 \cdots n$ được định nghĩa cho các số nguy
 ::: definition def:gamma-function (Hàm gamma)
 Với số thực $x > 0$, **hàm gamma** là
 $$ \Gamma(x) = \int_0^\infty t^{x-1} e^{-t} \, dt . $$ {#eq:tech-gamma}
+:::
+
+::: lean def:gamma-function
 :::
 
 Tích phân này suy rộng ở cả hai đầu khi $x < 1$, và suy rộng tại $\infty$ với mọi $x$. Nó hội tụ với mọi $x > 0$. Ta tách nó tại 1, như trong @def:improper-converges. Trên $(0, 1]$, $0 < t^{x-1} e^{-t} \le t^{x-1}$, và $\int_0^1 t^{x-1} \, dt$ hội tụ khi $x > 0$ theo phần 2 của @ex:tech-power-integrals với $p = 1 - x < 1$. Trên $[1, \infty)$, lấy một số nguyên $n \ge x + 1$. Khi đó $t^{x+1} \le t^n$ với $t \ge 1$, và $t^n e^{-t} \to 0$ khi $t \to \infty$ theo @prop:exp-dominates-polynomials. Vậy có một $t_0$ sao cho $t^{x+1} e^{-t} \le 1$ với $t \ge t_0$, tức là $t^{x-1} e^{-t} \le t^{-2}$. Tích phân trên $[t_0, \infty)$ hội tụ khi so sánh với $t^{-2}$, và tích phân trên $[1, t_0]$ là tích phân thông thường của một hàm liên tục.
@@ -62,6 +65,9 @@ $$ 1 \le \frac{W_{2n}}{W_{2n+1}} \le \frac{2n + 1}{2n} . $$
 Vậy $W_{2n}/W_{2n+1} \to 1$ theo định lý kẹp. Theo @eq:tech-wallis-integrals, $W_{2n}/W_{2n+1} = \frac\pi2 / P_n$, trong đó $P_n$ là tích trong @eq:tech-wallis-product tới $k = n$. Do đó $P_n \to \pi/2$.
 :::
 
+::: lean thm:wallis-product
+:::
+
 Tích này hội tụ chậm. Chứng minh cho $P_n \le \frac\pi2 \le P_n \frac{2n + 1}{2n}$, nên sai số sau $n$ thừa số không quá $P_n/(2n) < \frac{\pi}{4n}$. Với $n = 10$, $P_{10} \approx 1.5339$ so với $\pi/2 \approx 1.5708$, sai số khoảng $0.037$.
 
 ## Công thức Stirling
@@ -89,6 +95,9 @@ $$ \frac{2^{2n} (n!)^2}{(2n)! \sqrt n} = \frac{2^{2n} s_n^2 \, n^{2n+1} e^{-2n}}
 Mặt khác, tích của @eq:tech-wallis-product là $P_n = \frac{2^{4n} (n!)^4}{((2n)!)^2 (2n + 1)}$. Kiểm tra điều này bằng cách viết $\prod (2k)^2 = (2^n n!)^2$ và $\prod (2k - 1)(2k + 1) = \frac{(2n)! \, (2n + 1)!}{(2^n n!)^2}$. Vậy
 $$ \Big( \frac{2^{2n} (n!)^2}{(2n)! \sqrt n} \Big)^2 = P_n \cdot \frac{2n + 1}{n} \to \frac\pi2 \cdot 2 = \pi . $$
 Do đó $C^2/2 = \pi$, và $C = \sqrt{2\pi}$. Cuối cùng $\frac{n!}{\sqrt{2\pi n} (n/e)^n} = \frac{s_n}{\sqrt{2\pi}}$, giảm về 1.
+:::
+
+::: lean thm:stirling
 :::
 
 ::: figure fig:tech-stirling-ratio {fig=n1-stirling-ratio width=0.9}

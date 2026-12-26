@@ -1,7 +1,7 @@
 ---
 title: Mệnh đề đảo sai
 source: content/A3-groups/02-subgroups-cosets/06-cos-converse.md
-source_hash: "5e190242"
+source_hash: "958aaea6"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Nếu $[G : H] = 2$ thì $g^2 \in H$ với mọi $g$ thuộc $G$.
 Nếu $g \in H$ thì $g^2 \in H$. Cho $g \notin H$. Hai lớp kề trái là $H$ và $gH$, và $gH$ là tập các phần tử nằm ngoài $H$. Giả sử $g^2 \notin H$. Khi đó $g^2 \in gH$, nên $g^2 = gh$ với một $h$ nào đó thuộc $H$, và giản ước $g$ cho $g = h \in H$, mâu thuẫn. Vậy $g^2 \in H$.
 :::
 
+::: lean lem:cos-index-two-squares
+:::
+
 ::: proposition prop:cos-a4-no-six ($A_4$ không có nhóm con cấp 6)
 Nhóm $A_4$ cấp 12 không có nhóm con cấp 6.
 :::
@@ -56,6 +59,9 @@ Cho $g_1, \dots, g_m$ là các đại diện của các lớp kề trái của $
 Mọi lớp kề đều đạt được. Cho $x \in G$. Khi đó $x \in g_i H$ với một $i$ nào đó, nên $x = g_i h$ với $h \in H$. Đến lượt nó, $h \in h_j K$ với một $j$ nào đó, nên $x \in g_i h_j K$.
 
 Không lớp kề nào đạt được hai lần. Cho $g_i h_j K = g_{i'} h_{j'} K$. Khi đó $g_i h_j = g_{i'} h_{j'} k$ với một $k$ nào đó thuộc $K$. Vế phải nằm trong $g_{i'} H$ và vế trái nằm trong $g_i H$, vì $h_j$ và $h_{j'} k$ nằm trong $H$. Vậy $g_i H = g_{i'} H$ và $i = i'$. Giản ước $g_i$ cho $h_j = h_{j'} k$, nên $h_j K = h_{j'} K$ và $j = j'$.
+:::
+
+::: lean prop:cos-index-tower
 :::
 
 Với $G$ hữu hạn, quy tắc này cũng suy ra từ định lý Lagrange: $|G|/|K| = (|G|/|H|)(|H|/|K|)$. Chứng minh ở trên không cần $G$ hữu hạn. Chẳng hạn $[\mathbb{Z} : 12\mathbb{Z}] = [\mathbb{Z} : 4\mathbb{Z}] \cdot [4\mathbb{Z} : 12\mathbb{Z}] = 4 \cdot 3$.

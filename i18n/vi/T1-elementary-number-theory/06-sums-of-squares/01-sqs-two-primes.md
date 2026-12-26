@@ -1,7 +1,7 @@
 ---
 title: Những số nguyên tố nào là tổng của hai bình phương
 source: content/T1-elementary-number-theory/06-sums-of-squares/01-sqs-two-primes.md
-source_hash: "a85eb8bf"
+source_hash: "a18e1fe9"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$
 x^2 + y^2 \equiv x^2 + a^2 x^2 = (1 + a^2) x^2 \equiv 0 \pmod p ,
 $$
 trong khi $0 < x^2 + y^2 < 2p$. Bội duy nhất của $p$ trong khoảng này là $p$, nên $p = x^2 + y^2$.
+:::
+
+::: lean thm:sqs-two-squares-prime
 :::
 
 Kết quả này là **định lý hai bình phương**, hay định lý hai bình phương của Fermat. Với $p = 13$, ta lấy $a = 5$, vì $5^2 = 25 \equiv -1$. Hình hộp của @fig:sqs-thue-box cho $x = 3$, $y = 2$, và quả thật $13 = 3^2 + 2^2$.

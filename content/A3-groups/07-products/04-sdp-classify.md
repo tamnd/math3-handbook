@@ -20,6 +20,9 @@ $$ F(n_1, h_1) F(n_2, h_2) = (\beta(n_1) \, \psi_{\alpha(h_1)}(\beta(n_2)), \ \a
 By @eq:sdp-twist, $\psi_{\alpha(h_1)}(\beta(n_2)) = \beta(\varphi_{h_1}(n_2))$, so the two agree.
 :::
 
+::: lean prop:sdp-isomorphic-twists
+:::
+
 Two cases are used most. With $\beta$ the identity, $\psi = \varphi \circ \alpha^{-1}$: we rename the elements of $H$. With $\alpha$ the identity, each $\psi_h$ is the conjugate of $\varphi_h$ by $\beta$ in $\operatorname{Aut}(N)$: we rename the elements of $N$.
 
 Let $H = \mathbb{Z}/m$. A homomorphism $\varphi \colon \mathbb{Z}/m \to \operatorname{Aut}(N)$ is fixed by the automorphism $a = \varphi_1$, which must satisfy $a^m = \mathrm{id}$, and then $\varphi_h = a^h$. Let $\psi_1 = a^k$ with $\gcd(k, m) = 1$, and let $l$ be an inverse of $k$ modulo $m$. The automorphism $\alpha(h) = lh$ of $\mathbb{Z}/m$ gives $\psi_{\alpha(1)} = a^{kl} = a = \varphi_1$. So @eq:sdp-twist holds with $\beta = \mathrm{id}$. In words: the generators $a$ and $a^k$ of the same cyclic subgroup of $\operatorname{Aut}(N)$ give isomorphic products. For $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$ we have $4 = 2^2$ and $\gcd(2, 3) = 1$, so the units 2 and 4 give the same group.

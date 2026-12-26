@@ -8,6 +8,9 @@ A normal subgroup $N$ of $G$ cuts $G$ into the smaller groups $N$ and $G/N$. Gro
 A group $G \neq \{e\}$ is **simple** if its only normal subgroups are $\{e\}$ and $G$.
 :::
 
+::: lean def:alt-simple-group
+:::
+
 A group of prime order is simple, since by Lagrange's theorem its only subgroups are $\{e\}$ and the whole group. Conversely, in an abelian group every subgroup is normal. So an abelian simple group has no subgroups except $\{e\}$ and itself, and it is cyclic of prime order. The groups $A_2 = \{e\}$, $A_3$ and $A_4$ are not counterexamples to the theorem below: $A_2$ is trivial, $A_3$ is cyclic of order 3 and simple, and $A_4$ has the normal subgroup $V$ of order 4 (@ex:alt-classes-a4).
 
 ## The group $A_5$
@@ -22,6 +25,9 @@ The alternating group $A_5$ of order 60 is simple.
 Let $N$ be a normal subgroup of $A_5$. It is a union of classes of $A_5$, and it contains the class $\{e\}$. By @eq:alt-a5-classes, $|N|$ is 1 plus a sum of some of the numbers $15$, $20$, $12$, $12$. The possible sums are
 $$ 1,\ 13,\ 16,\ 21,\ 25,\ 28,\ 33,\ 36,\ 40,\ 45,\ 48,\ 60 . $$
 By Lagrange's theorem $|N|$ divides 60. The divisors of 60 are $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$. The two lists have only $1$ and $60$ in common (@fig:alt-a5-class-sums). So $N = \{e\}$ or $N = A_5$.
+:::
+
+::: lean thm:alt-a5-simple
 :::
 
 ::: figure fig:alt-a5-class-sums {fig=a3-alt-a5-class-sums width=1.0}
@@ -56,6 +62,9 @@ Let $n \geq 5$. Any two 3-cycles are conjugate in $A_n$.
 Let $\tau$ and $\rho$ be 3-cycles. By @thm:alt-conjugacy there is $\sigma \in S_n$ with $\sigma\tau\sigma^{-1} = \rho$. If $\sigma$ is even, we are done. If $\sigma$ is odd, choose two points $d, e$ outside the support of $\tau$; this is possible because $n \geq 5$. The transposition $(d\ e)$ commutes with $\tau$, so $\sigma' = \sigma(d\ e)$ is even and $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$.
 :::
 
+::: lean lem:alt-three-cycles-conjugate
+:::
+
 ::: theorem thm:alt-an-simple ($A_n$ is simple)
 For $n \geq 5$, the alternating group $A_n$ is simple.
 :::
@@ -73,6 +82,9 @@ We use one tool. If $\sigma \in N$ and $\rho \in A_n$, then $\rho\sigma\rho^{-1}
 In all cases $N$ contains a 3-cycle.
 :::
 
+::: lean thm:alt-an-simple
+:::
+
 The cases 1 and 4 are short computations. In case 1, write $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$, where the other cycles $\tau$ do not meet the points $1, 2, 3, 4$. Then $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ by @eq:alt-relabel, and the product with $\sigma^{-1}$ fixes every point except $1, 2, 4$. @exr:alt-compute asks you to check all four cases by a program.
 
 The theorem also gives the normal subgroups of $S_n$.
@@ -85,6 +97,9 @@ For $n \geq 5$, the only normal subgroups of $S_n$ are $\{e\}$, $A_n$ and $S_n$.
 Let $N$ be normal in $S_n$. Then $N \cap A_n$ is normal in $A_n$, so it is $\{e\}$ or $A_n$. If $N \cap A_n = A_n$, then $A_n \subseteq N$, and as $A_n$ has index 2, $N = A_n$ or $N = S_n$.
 
 If $N \cap A_n = \{e\}$, the sign is one to one on $N$, so $|N| \leq 2$. Suppose $N = \{e, t\}$. Then the class of $t$ is $\{t\}$, so $t$ is in the center of $S_n$. But the center of $S_n$ is trivial for $n \geq 3$. If $\sigma \neq e$, choose $a$ with $b = \sigma(a) \neq a$, and a third point $c \neq a, b$. Then $(b\ c)\sigma(b\ c)^{-1}$ sends $a$ to $c$, by @eq:alt-relabel, so it is not $\sigma$. So $N = \{e\}$.
+:::
+
+::: lean cor:alt-normal-sn
 :::
 
 ::: check chk:alt-simplicity

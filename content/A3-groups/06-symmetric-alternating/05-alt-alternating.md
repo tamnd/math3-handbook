@@ -20,6 +20,9 @@ For $n \geq 3$, the 3-cycles generate $A_n$.
 The 3-cycles lie in $A_n$. Conversely, let $\sigma \in A_n$. By @prop:alt-transpositions-generate and @prop:alt-sign-hom, $\sigma$ is a product of an even number of transpositions. Group them in pairs from the left. A pair with equal factors is $e$, a pair with one common point is a 3-cycle, and a pair of disjoint transpositions is a product of two 3-cycles, by the two rules above. So $\sigma$ is a product of 3-cycles.
 :::
 
+::: lean prop:alt-three-cycles-generate
+:::
+
 @exr:alt-three-cycles-proof shows that fewer 3-cycles suffice: the $n - 2$ cycles $(1\ 2\ k)$ for $k = 3, \dots, n$ generate $A_n$.
 
 ## Classes of the alternating group
@@ -38,6 +41,9 @@ Let $C = C_{S_n}(\sigma)$. The centralizer of $\sigma$ in $A_n$ is $C \cap A_n$,
 
 1. If $C$ contains an odd permutation, the sign maps $C$ onto $\{1, -1\}$ with kernel $C \cap A_n$, so $|C \cap A_n| = |C|/2$. Then the class of $\sigma$ in $A_n$ has $(n!/2)/(|C|/2) = n!/|C| = |K|$ elements. It lies in $K$, so it is $K$.
 2. If $C \subseteq A_n$, the class of $\sigma$ in $A_n$ has $(n!/2)/|C| = |K|/2$ elements. Let $t = (1\ 2)$. Every element of $S_n$ is $a$ or $at$ with $a \in A_n$, so every element of $K$ is $a\sigma a^{-1}$ or $a(t\sigma t^{-1})a^{-1}$. So $K$ is the union of the classes of $\sigma$ and of $t\sigma t^{-1}$ in $A_n$. Both have $|K|/2$ elements, since conjugation by $t$ is an automorphism of $A_n$ that takes one class onto the other. As the class of $\sigma$ is not all of $K$, the two classes are different.
+:::
+
+::: lean prop:alt-class-split
 :::
 
 The centralizer is easy to test with the cycle type. If $\sigma$ has a cycle of even length, this cycle commutes with $\sigma$ and is odd. If $\sigma$ has two cycles of the same odd length $k$, fixed points included, then the product of the $k$ transpositions that exchange them point by point commutes with $\sigma$, and it is odd. In both cases the class does not split. If the cycle lengths are odd and distinct, the formula of @prop:alt-class-size gives $|C_{S_n}(\sigma)| = \prod k$, the product of the lengths. The powers of the cycles of $\sigma$ give that many elements of the centralizer, all of them even. So the class splits exactly when the cycle lengths of $\sigma$ are odd and distinct.

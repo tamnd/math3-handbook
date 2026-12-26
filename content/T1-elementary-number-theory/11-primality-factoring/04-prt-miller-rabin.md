@@ -14,6 +14,9 @@ is the square of the one before. If $n$ is prime, the chain ends in 1 by Fermat'
 Let $n$ be odd and composite, with $n - 1 = 2^s d$ and $d$ odd, and let $1 \leq a \leq n - 1$. Then $n$ is a **strong pseudoprime** to the base $a$, and $a$ is a strong liar for $n$, if $a^d \equiv 1 \pmod n$ or $a^{2^r d} \equiv -1 \pmod n$ for some $r$ with $0 \leq r < s$.
 :::
 
+::: lean def:prt-strong-pseudoprime
+:::
+
 The **Miller-Rabin test** checks this for random bases.
 
 ::: algorithm alg:prt-miller-rabin (The Miller-Rabin test)

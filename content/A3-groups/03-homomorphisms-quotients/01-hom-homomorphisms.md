@@ -16,6 +16,9 @@ $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{for all } a, b \in G . $$
 The product $ab$ on the left is the product of $G$, and the product on the right is the product of $H$.
 :::
 
+::: lean def:hom-homomorphism
+:::
+
 A [[group-isomorphism|group isomorphism]] (@def:grp-isomorphism) is a homomorphism that is a bijection. A homomorphism need not be one to one or onto. In a group written with $+$, the rule reads $\varphi(a + b) = \varphi(a) + \varphi(b)$, and it can mix the two notations, as in $\varphi(a + b) = \varphi(a)\varphi(b)$.
 
 ::: example ex:hom-examples (Homomorphisms)
@@ -45,6 +48,9 @@ Let $\varphi : G \to H$ be a homomorphism. Then:
 4. $\psi(\varphi(ab)) = \psi(\varphi(a)\varphi(b)) = \psi(\varphi(a))\,\psi(\varphi(b))$.
 :::
 
+::: lean prop:hom-basic
+:::
+
 Part 3 rules out many maps at once. A homomorphism from $\mathbb{Z}/3$ to $\mathbb{Z}/4$ sends $1$ to an element whose order divides 3 and 4. So it sends $1$ to $0$, and it is trivial.
 
 ## The kernel and the image
@@ -53,6 +59,9 @@ Part 3 rules out many maps at once. A homomorphism from $\mathbb{Z}/3$ to $\math
 Let $\varphi : G \to H$ be a homomorphism. The **kernel** of $\varphi$ is the set
 $$ \ker \varphi = \{ g \in G : \varphi(g) = e \} , $$
 and the [image]{.idx} of $\varphi$ is the set $\operatorname{im} \varphi = \{ \varphi(g) : g \in G \}$.
+:::
+
+::: lean def:hom-kernel
 :::
 
 These are the [[kernel|kernel]] and the [[image|image]] of a linear map in A1, with the identity $e$ of $H$ in place of the zero vector.
@@ -65,12 +74,18 @@ The kernel of a homomorphism $\varphi : G \to H$ is a subgroup of $G$, and its i
 We use the test of @prop:cos-subgroup-test. Both sets contain $e$, by @prop:hom-basic. If $a$ and $b$ lie in the kernel, then $\varphi(ab^{-1}) = \varphi(a)\varphi(b)^{-1} = e$, so $ab^{-1}$ lies in the kernel. If $\varphi(a)$ and $\varphi(b)$ lie in the image, then $\varphi(a)\varphi(b)^{-1} = \varphi(ab^{-1})$ lies in the image.
 :::
 
+::: lean prop:hom-kernel-image
+:::
+
 ::: proposition prop:hom-injective-kernel (Injective exactly when the kernel is trivial)
 Let $\varphi : G \to H$ be a homomorphism and let $a, b \in G$. Then $\varphi(a) = \varphi(b)$ exactly when $a^{-1}b \in \ker \varphi$. So the fibre of $\varphi$ over $\varphi(a)$ is the left coset $a \ker \varphi$, and $\varphi$ is one to one exactly when $\ker \varphi = \{e\}$.
 :::
 
 ::: proof
 $\varphi(a) = \varphi(b)$ holds exactly when $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$. By @prop:cos-cosets-partition the elements $b$ with $a^{-1}b$ in $K = \ker \varphi$ are the elements of $aK$. If $K = \{e\}$, each fibre $aK = \{a\}$ has one element, so $\varphi$ is one to one. If $\varphi$ is one to one, only $e$ goes to $e$, so $K = \{e\}$.
+:::
+
+::: lean prop:hom-injective-kernel
 :::
 
 So a homomorphism glues together the elements of each coset of its kernel, and no others. For a finite group $G$ each fibre has $|\ker \varphi|$ elements (@prop:cos-coset-size), and there is one fibre for each element of the image. So

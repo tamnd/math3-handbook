@@ -14,10 +14,16 @@ Let $V$ be a real vector space. An **inner product** on $V$ assigns to each pair
 3. $\langle \mathbf{v}, \mathbf{v} \rangle \ge 0$, and $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ only for $\mathbf{v} = \mathbf{0}$ (positivity).
 :::
 
+::: lean def:inner-product
+:::
+
 Rule 2 asks for linearity in the first slot. Symmetry moves it to the second slot: $\langle \mathbf{u}, \mathbf{v} + \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{u}, \mathbf{w} \rangle$ and $\langle \mathbf{u}, c\mathbf{v} \rangle = c \langle \mathbf{u}, \mathbf{v} \rangle$. With $c = 0$, rule 2 gives $\langle \mathbf{0}, \mathbf{v} \rangle = 0$ for every $\mathbf{v}$.
 
 ::: definition def:inner-product-space (Inner product space)
 An **inner product space** is a real vector space $V$ together with an inner product on $V$. The length of a vector $\mathbf{v}$ is $\lVert \mathbf{v} \rVert = \sqrt{\langle \mathbf{v}, \mathbf{v} \rangle}$, the distance from $\mathbf{u}$ to $\mathbf{v}$ is $\lVert \mathbf{u} - \mathbf{v} \rVert$, and $\mathbf{u}$ and $\mathbf{v}$ are [[orthogonal]] when $\langle \mathbf{u}, \mathbf{v} \rangle = 0$.
+:::
+
+::: lean def:inner-product-space
 :::
 
 The length is also called the [norm]{.idx} of $\mathbf{v}$. Positivity makes the square root possible, and it makes $\mathbf{0}$ the only vector of length 0. A vector of length 1 is a [[unit-vector|unit vector]], and for $\mathbf{v} \neq \mathbf{0}$ the vector $\mathbf{v} / \lVert \mathbf{v} \rVert$ is a unit vector, because $\lVert c\mathbf{v} \rVert = \sqrt{c^2 \langle \mathbf{v}, \mathbf{v} \rangle} = |c| \, \lVert \mathbf{v} \rVert$.
@@ -66,6 +72,9 @@ Let $\mathbf{u}$ and $\mathbf{v}$ be vectors of an inner product space. Then $\l
 By linearity in each slot and symmetry,
 $$ \langle \mathbf{u} + \mathbf{v}, \mathbf{u} + \mathbf{v} \rangle = \langle \mathbf{u}, \mathbf{u} \rangle + \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{v}, \mathbf{u} \rangle + \langle \mathbf{v}, \mathbf{v} \rangle = \lVert \mathbf{u} \rVert^2 + 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2 . $$
 If $\langle \mathbf{u}, \mathbf{v} \rangle = 0$, the middle term is 0.
+:::
+
+::: lean prop:orth-pythagoras
 :::
 
 ::: theorem thm:orth-cauchy-schwarz (Cauchy-Schwarz in an inner product space)

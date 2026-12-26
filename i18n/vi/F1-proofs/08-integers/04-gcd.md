@@ -1,7 +1,7 @@
 ---
 title: Ước chung lớn nhất
 source: content/F1-proofs/08-integers/04-gcd.md
-source_hash: "02401591"
+source_hash: "78fd8d65"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bạn muốn lát một nền nhà 30 nhân 12 đơn vị bằng các viên gạ
 
 ::: definition def:gcd (Ước chung lớn nhất)
 Cho $a$ và $b$ là các số nguyên. Một số nguyên $d$ với $d \mid a$ và $d \mid b$ là một **ước chung** của $a$ và $b$. Nếu $a$ và $b$ không đồng thời bằng 0, thì **ước chung lớn nhất** $\gcd(a, b)$ là số lớn nhất trong các ước chung của chúng. Ta cũng đặt $\gcd(0, 0) = 0$.
+:::
+
+::: lean def:gcd
 :::
 
 Ước chung lớn nhất tồn tại. Số 1 là một ước chung, nên tập các ước chung khác rỗng. Chẳng hạn nếu $a \neq 0$, thì mỗi ước chung $d$ thỏa mãn $d \leq \lvert a \rvert$ theo @prop:divides-rules, phần 4, nên tập này hữu hạn, và một tập hữu hạn khác rỗng các số nguyên có một phần tử lớn nhất. Vì 1 là một ước chung, nên $\gcd(a, b) \geq 1$ khi $a$ và $b$ không đồng thời bằng 0. Mọi số nguyên đều chia hết 0, nên $0$ và $0$ không có ước chung lớn nhất; giá trị $\gcd(0, 0) = 0$ là một quy ước giúp các định lý về sau đúng mà không có ngoại lệ.
@@ -52,6 +55,9 @@ Hãy lặp lại bước đó: thay cặp $(a, b)$ bằng cặp $(b, a \bmod b)$
 4. trả về $a$
 :::
 
+::: lean alg:euclid
+:::
+
 @fig:euclid-table cho thấy thuật toán với $a = 252$ và $b = 198$. Nó thực hiện bốn phép chia, và số dư khác 0 cuối cùng, 18, là $\gcd(252, 198)$.
 
 ::: figure fig:euclid-table {fig=f1-euclid-table width=0.5}
@@ -62,6 +68,9 @@ Hãy kiểm tra đáp số: $252 = 18 \cdot 14$ và $198 = 18 \cdot 11$, nên 18
 
 ::: theorem thm:euclid-algorithm (Tính đúng của thuật toán Euclid)
 Cho $a, b \in \mathbb{N}$. @alg:euclid dừng sau nhiều nhất $b$ phép chia, và nó trả về $\gcd(a, b)$.
+:::
+
+::: lean thm:euclid-algorithm
 :::
 
 Một chứng minh rằng một thuật toán đúng có hai phần. Phần thứ nhất chỉ ra rằng thuật toán dừng. Phần thứ hai chỉ ra rằng đáp số đúng khi thuật toán dừng. Với phần thứ hai, ta dùng một bất biến vòng lặp, như ở Chương 7: một mệnh đề đúng trước vòng lặp và vẫn đúng sau mỗi vòng.
@@ -100,6 +109,9 @@ Cho $a \geq b \geq 1$. Khi đó $a \bmod b < a / 2$. Vì vậy, trong @alg:eucli
 
 ::: proof
 Đặt $r = a \bmod b$. Nếu $b \leq a/2$ thì $r < b \leq a/2$. Nếu $b > a/2$ thì $a < 2b$, nên thương bằng 1 và $r = a - b < a - a/2 = a/2$. Với khẳng định thứ hai: sau một vòng, cặp là $(b, r)$, và sau hai vòng, cặp là $(r, s)$, mà $r < a/2$.
+:::
+
+::: lean prop:div-euclid-halving
 :::
 
 Sau $2k$ vòng, số thứ nhất nhỏ hơn $a / 2^k$, và một số tự nhiên nhỏ hơn 1 thì bằng 0. Vậy số phép chia nhiều nhất vào khoảng $2 \log_2 a$. Với $a$ có 50 chữ số, $a < 10^{50} < 2^{167}$, và thuật toán thực hiện nhiều nhất khoảng 334 phép chia. @fig:gcd-steps-cost cho thấy số phép chia thực sự với các số nhỏ.

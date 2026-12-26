@@ -1,7 +1,7 @@
 ---
 title: Cận trên và cận trên nhỏ nhất
 source: content/F1-proofs/06-relations/07-upper-bounds.md
-source_hash: "f394f29c"
+source_hash: "31c7bf7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $S \subseteq A$.
 2. Một phần tử $m \in S$ là một **phần tử tối đại** của $S$ nếu không có $x \in S$ nào thỏa mãn $m \prec x$.
 
 Phần tử nhỏ nhất và các phần tử tối tiểu được định nghĩa theo cùng cách, với thứ tự đảo ngược lại.
+:::
+
+::: lean def:maximal-element
 :::
 
 Hai ý tưởng nghe giống nhau, nhưng chúng khác nhau. Một phần tử lớn nhất nằm trên mọi phần tử của $S$. Một phần tử tối đại không có gì nằm trên nó, nhưng có thể có những phần tử không so sánh được với nó.
@@ -50,6 +53,9 @@ Cho $S \subseteq A$.
 Cho $S \subseteq A$. Một phần tử $u \in A$ là một **cận trên** của $S$ nếu $s \preceq u$ với mọi $s \in S$. Một phần tử $\ell \in A$ là một **cận dưới** của $S$ nếu $\ell \preceq s$ với mọi $s \in S$. Tập $S$ bị chặn trên nếu nó có một cận trên, và bị chặn dưới nếu nó có một cận dưới.
 :::
 
+::: lean def:upper-bound
+:::
+
 Một cận trên không nhất thiết nằm trong $S$. Phần tử lớn nhất của $S$, khi nó tồn tại, là một cận trên nằm trong $S$.
 
 ::: example ex:rel-upper-bounds-reals (Cận trên trong tập số thực)
@@ -77,6 +83,9 @@ Cho $S \subseteq A$. Một phần tử $b \in A$ là một **cận trên nhỏ n
 Nói cách khác, $b$ là phần tử nhỏ nhất của tập các cận trên của $S$. Một **cận dưới lớn nhất** được định nghĩa theo cùng cách: đó là một cận dưới nằm trên mọi cận dưới.
 :::
 
+::: lean def:least-upper-bound
+:::
+
 Cận trên nhỏ nhất còn được gọi là cận trên đúng (supremum), và được viết là $\sup S$. Cận dưới lớn nhất được gọi là cận dưới đúng (infimum), viết là $\inf S$. Mệnh đề sau cho phép ta nói “cận trên nhỏ nhất” như một đối tượng xác định và dùng một ký hiệu cho nó.
 
 ::: proposition prop:lub-unique (Cận trên nhỏ nhất là duy nhất)
@@ -85,6 +94,9 @@ Một tập $S \subseteq A$ có nhiều nhất một cận trên nhỏ nhất.
 
 ::: proof
 Giả sử $b$ và $b'$ là các cận trên nhỏ nhất của $S$. Khi đó $b'$ là một cận trên và $b$ là nhỏ nhất, nên $b \preceq b'$. Tương tự, $b' \preceq b$. Theo tính phản đối xứng, $b = b'$.
+:::
+
+::: lean prop:lub-unique
 :::
 
 Chứng minh này chính là chứng minh phần 1 của @prop:rel-greatest-unique, áp dụng cho tập các cận trên. Nếu $S$ có một phần tử lớn nhất $g$, thì $g$ là cận trên nhỏ nhất của $S$: nó là một cận trên, và mọi cận trên $u$ đều thỏa mãn $g \preceq u$, vì $g \in S$.

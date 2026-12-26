@@ -160,7 +160,7 @@ So for large $n$ the exponent lies between $E - \eta$ and $E + 3 \eta$, for each
 :::
 
 ::: solution exr:aepr-zero-variance
-1. Each word that can occur has the probability $k^{-n}$, so a set has the probability $1 - \delta$ exactly if it has at least $y = (1 - \delta) k^n$ of these words. Hence $N_n(\delta) = \lceil y \rceil$, and $\log y \le \log N_n(\delta) \le \log(y + 1)$. Here $nH(p) = n \log k$, so $\log y = nH(p) + \log(1 - \delta)$. Since $k \ge 2$ we have $y \to \infty$, and $\log(y + 1) - \log y = \log(1 + \frac1y) \to 0$.
+1. Each word that can occur has the probability $k^{-n}$, so a set has at least the probability $1 - \delta$ exactly if it has at least $y = (1 - \delta) k^n$ of these words. Hence $N_n(\delta) = \lceil y \rceil$, and $\log y \le \log N_n(\delta) \le \log(y + 1)$. Here $nH(p) = n \log k$, so $\log y = nH(p) + \log(1 - \delta)$. Since $k \ge 2$ we have $y \to \infty$, and $\log(y + 1) - \log y = \log(1 + \frac1y) \to 0$.
 
 2. Suppose that $V(p) > 0$. By @thm:aepr-second-order the difference divided by $\sqrt n$ tends to $\sqrt V \, Q^{-1}(\delta)$. This is not $0$, because $Q^{-1}(\delta) = 0$ only for $\delta = \frac12$. So the difference is not bounded. Hence $V(p) = 0$, and $p$ is uniform on its support by @rem:aepr-zero-variance.
 

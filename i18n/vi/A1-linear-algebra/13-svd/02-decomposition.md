@@ -1,7 +1,7 @@
 ---
 title: Phân tích
 source: content/A1-linear-algebra/13-svd/02-decomposition.md
-source_hash: "ddaa578b"
+source_hash: "364c5da4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các vectơ của @prop:ellipse tồn tại với mọi ma trận, vuông hay kh
 Cho $A$ là ma trận thực cỡ $m \times n$ và $\sigma > 0$ là một giá trị kỳ dị của nó. Các vectơ đơn vị $\mathbf{v}$ thuộc $\mathbb{R}^n$ và $\mathbf{u}$ thuộc $\mathbb{R}^m$ thỏa mãn
 $$ A\mathbf{v} = \sigma\mathbf{u} \qquad\text{và}\qquad A^{\mathsf T}\mathbf{u} = \sigma\mathbf{v} $$
 được gọi là một **vectơ kỳ dị** phải $\mathbf{v}$ và một **vectơ kỳ dị** trái $\mathbf{u}$ của $A$ ứng với $\sigma$.
+:::
+
+::: lean def:singular-vectors
 :::
 
 Kết hợp hai phương trình, ta được $A^{\mathsf T}A\mathbf{v} = \sigma A^{\mathsf T}\mathbf{u} = \sigma^2\mathbf{v}$ và $AA^{\mathsf T}\mathbf{u} = \sigma^2\mathbf{u}$. Vậy vectơ kỳ dị phải là vectơ riêng của $A^{\mathsf T}A$, còn vectơ kỳ dị trái là vectơ riêng của $AA^{\mathsf T}$, cả hai ứng với trị riêng $\sigma^2$. Trong ví dụ của @sec:circle-to-ellipse, $A^{\mathsf T}\mathbf{u}_1 = (3 + 12, 15)/\sqrt{10} = 15(1, 1)/\sqrt{10} = 3\sqrt5\,\mathbf{v}_1$, đúng như định nghĩa đòi hỏi.
@@ -37,6 +40,9 @@ Còn phải chứng minh $s = r$. Các vectơ $A\mathbf{v}_1, \dots, A\mathbf{v}
 Một phân tích @eq:svd của $A$ được gọi là một **phân tích giá trị kỳ dị** của $A$, và các cột của $U$ và $V$ là các vectơ kỳ dị trái và phải của nó. Chỉ giữ lại $r$ cột đầu của $U$ và của $V$, ta được **phân tích giá trị kỳ dị rút gọn**
 $$ A = U_r\Sigma_rV_r^{\mathsf T} = \sigma_1\mathbf{u}_1\mathbf{v}_1^{\mathsf T} + \sigma_2\mathbf{u}_2\mathbf{v}_2^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T} , $$ {#eq:svd-reduced}
 với $U_r$ cỡ $m \times r$, $\Sigma_r = \operatorname{diag}(\sigma_1, \dots, \sigma_r)$ và $V_r$ cỡ $n \times r$.
+:::
+
+::: lean def:svd
 :::
 
 Phân tích này thường được gọi tắt là SVD. Dạng rút gọn bỏ đi các cột của $U$ và $V$ nhân với các số không của $\Sigma$. Các cột này không làm thay đổi tích, nhưng chúng bổ sung cho đủ các cơ sở, và @sec:reading-the-svd sẽ dùng đến chúng. @fig:svd-factors cho thấy hình dạng của các nhân tử. Các chương trình còn dùng dạng mỏng, với $p = \min(m, n)$ cột trong $U$ và $V$ và $\Sigma$ cấp $p$; dạng này nằm giữa dạng đầy đủ và dạng rút gọn.

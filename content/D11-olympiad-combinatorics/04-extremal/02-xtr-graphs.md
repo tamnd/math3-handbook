@@ -16,6 +16,9 @@ Every neighbour of $v_0$ lies on the path $P$.
 Let $w$ be a neighbour of $v_0$ that is not on $P$. Then $w v_0 v_1 \dots v_m$ is a path with $m + 1$ edges, longer than $P$. This contradicts the choice of $P$.
 :::
 
+::: lean lem:xtr-end
+:::
+
 The lemma turns a condition on degrees into a long path or a long cycle. If every vertex has degree at least $d$, then $v_0$ has at least $d$ neighbours, all among $v_1, \dots, v_m$. So $m \ge d$, and $G$ has a path with at least $d$ edges. The neighbours also close [[graph-cycle|cycles]], as @fig:xtr-longest-path shows.
 
 ::: figure fig:xtr-longest-path {fig=d11-xtr-longest-path}

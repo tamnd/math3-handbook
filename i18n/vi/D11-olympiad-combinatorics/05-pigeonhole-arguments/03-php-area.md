@@ -1,7 +1,7 @@
 ---
 title: "Hình học và diện tích"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/03-php-area.md
-source_hash: "d757aba6"
+source_hash: "331482ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cho $R$ là một miền bị chặn của mặt phẳng có diện tích lớn 
 
 ::: proof
 Các ô đơn vị cắt $R$ thành hữu hạn mảnh, vì $R$ bị chặn. Với mỗi điểm lưới $u$, cho $R_u$ là phần của $R$ trong ô có góc dưới bên trái $u$, và tịnh tiến nó một vectơ $-u$. Mảnh được tịnh tiến $R_u - u$ nằm trong ô đơn vị $[0, 1) \times [0, 1)$, và nó có cùng diện tích với $R_u$. Diện tích các mảnh có tổng bằng diện tích của $R$, lớn hơn 1, diện tích của ô. Vậy có hai mảnh được tịnh tiến chồng lên nhau: có các điểm lưới $u \ne v$ và một điểm $z$ với $z \in R_u - u$ và $z \in R_v - v$. Khi đó $x = z + u$ nằm trong $R_u$ và $y = z + v$ nằm trong $R_v$, cả hai đều trong $R$. Chúng khác nhau, vì $u \ne v$, và $x - y = u - v$ là một điểm lưới.
+:::
+
+::: lean thm:php-blichfeldt
 :::
 
 @fig:php-blichfeldt vẽ chứng minh. Hình elip có diện tích khoảng $1.81$, và lưới cắt nó thành sáu mảnh. Khi được tịnh tiến vào một ô, các mảnh phủ các phần của ô nhiều lần.

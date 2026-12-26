@@ -14,6 +14,9 @@ The order profiles of the five groups of order 12. Each row is a group and each 
 The **dicyclic group** $\mathrm{Dic}_3$ is the semidirect product $\mathbb{Z}/3 \rtimes_\varphi \mathbb{Z}/4$ with $\varphi_1(x) = -x$. In it, $b = (1, 0)$ has order 3, $y = (0, 1)$ has order 4, and $y b y^{-1} = b^{-1}$. Every element is $b^i y^j$ with $0 \leq i < 3$ and $0 \leq j < 4$.
 :::
 
+::: lean def:cls-dicyclic
+:::
+
 The element $y^2$ acts on $\langle b \rangle$ by $\varphi_2 = \varphi_1^2$, which is the identity. So $y^2$ commutes with $b$ and with $y$, and it lies in the center. It is the only element of order 2: an element $b^i y^j$ with $j$ odd has order 4, and one with $j = 2$ and $i \neq 0$ has order 6. So the profile of $\mathrm{Dic}_3$ is $1{:}1 \ 2{:}1 \ 3{:}2 \ 4{:}6 \ 6{:}2$. The center is $\{e, y^2\}$, and the quotient by it is a group of order 6 that is not abelian, so it is $S_3$.
 
 @fig:cls-dicyclic draws the Cayley graph of $\mathrm{Dic}_3$ for the generators $b$ and $y$. The four cosets of $\langle b \rangle$ are triangles. Right multiplication by $b$ turns the triangles of the cosets $\langle b \rangle$ and $\langle b \rangle y^2$ one way and the other two triangles the other way, since $b^i y b = b^{i - 1} y$.
@@ -34,6 +37,9 @@ The only subgroup of order 12 in $S_4$ is $A_4$.
 
 ::: proof
 Let $H \leq S_4$ with $|H| = 12$. It has index 2, so it contains the square of every element of $S_4$ (@lem:cos-index-two-squares). A 3-cycle $c$ has order 3, so $c = c^4 = (c^2)^2$ is a square. The square of $(1\ 2\ 3\ 4)$ is $(1\ 3)(2\ 4)$, and in the same way $(1\ 2)(3\ 4)$ and $(1\ 4)(2\ 3)$ are squares of 4-cycles. So $H$ contains $e$, the eight 3-cycles and the three products of two disjoint transpositions. These are 12 elements, all even, so $H = A_4$.
+:::
+
+::: lean lem:cls-s4-twelve
 :::
 
 ::: theorem thm:cls-order-twelve (Groups of order 12)

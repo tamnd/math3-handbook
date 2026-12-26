@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/P5-information-theory/00-front/01-p5-how-to-use.md
-source_hash: "a1ac8cb6"
+source_hash: "9d910c0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Một số định lý được phát biểu mà không chứng minh, vì chứn
 
 Khi văn bản nói rằng một câu hỏi còn mở, văn bản ghi rõ điều đó đúng đến ngày nào. Năm 2026 có vài bản thảo công bố chứng minh cho những câu hỏi mà cuốn sách này gọi là còn mở. Bản thảo nào chưa qua phản biện thì được nêu tên cùng với ngày của nó, và không chứng minh nào của cuốn sách dùng đến nó.
 
-Có ba mục cho thấy một chương liên hệ với một cuốn sách khác ở chỗ nào. Tiêu đề của chúng có từ “Liên kết”, và chúng nằm ở cuối Chương 3 và Chương 6. Không mục nào về sau dùng các mục này.
+Có ba mục cho thấy một chương liên hệ với một cuốn sách khác ở chỗ nào. Tiêu đề của mỗi mục nêu tên cuốn sách kia, và ba mục này nằm ở cuối Chương 3 và Chương 6. Không mục nào về sau dùng các mục này.
 
 ## Cách đọc
 

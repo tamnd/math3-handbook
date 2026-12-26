@@ -1,7 +1,7 @@
 ---
 title: Khớp đường thẳng và đường cong
 source: content/A1-linear-algebra/11-least-squares/03-fitting.md
-source_hash: "321fcc6a"
+source_hash: "c78a403e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một lò xo giãn ra khi bạn treo vật nặng vào nó. Bạn treo 0, 1, 2 v
 
 ::: definition def:regression-line (Đường hồi quy)
 Cho $(t_1, y_1), \dots, (t_m, y_m)$ là các điểm của mặt phẳng, trong đó không phải mọi $t_i$ đều bằng nhau. **Đường hồi quy** của các điểm này là đường thẳng $y = \hat c + \hat d\,t$, trong đó $(\hat c, \hat d)$ là nghiệm bình phương tối thiểu của hệ $c + d\,t_i = y_i$ với $i = 1, \dots, m$.
+:::
+
+::: lean def:regression-line
 :::
 
 Ma trận của hệ có các cột $\mathbf{1} = (1, \dots, 1)$ và $\mathbf{t} = (t_1, \dots, t_m)$. Hai cột này độc lập tuyến tính vì không phải mọi $t_i$ đều bằng nhau, nên theo @thm:least-squares-unique, đường hồi quy là duy nhất. Hệ số góc và tung độ gốc của nó có công thức ngắn gọn theo các trung bình $\bar t = (t_1 + \dots + t_m)/m$ và $\bar y = (y_1 + \dots + y_m)/m$.
@@ -61,6 +64,9 @@ Nếu có ít nhất $d + 1$ số khác nhau trong các số $t_1, \dots, t_m$ t
 
 ::: proof
 Giả sử $A\mathbf{c} = \mathbf{0}$. Khi đó đa thức $c_0 + c_1 t + \dots + c_d t^d$ nhận giá trị 0 tại mỗi $t_i$, nên nó có ít nhất $d + 1$ nghiệm khác nhau. Một đa thức khác không có bậc không quá $d$ có nhiều nhất $d$ nghiệm, nên mọi $c_j$ đều bằng 0. Do đó $N(A) = \{\mathbf{0}\}$, và @thm:least-squares-unique cho phần còn lại.
+:::
+
+::: lean prop:lsq-vandermonde
 :::
 
 ::: algorithm alg:polyfit (Khớp đa thức)

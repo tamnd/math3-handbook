@@ -1,7 +1,7 @@
 ---
 title: Quá trình Gram-Schmidt
 source: content/A1-linear-algebra/10-orthogonality/05-gram-schmidt.md
-source_hash: "c5e0ae0c"
+source_hash: "eb248d5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Mọi không gian tích trong hữu hạn chiều $V$ đều có một cơ sở 
 Áp dụng quá trình cho một cơ sở của $V$. Theo @thm:gram-schmidt, kết quả là một danh sách trực chuẩn có cùng bao tuyến tính $V$, nên nó là một cơ sở trực chuẩn. Với khẳng định thứ hai, cho $\mathbf{q}_1, \dots, \mathbf{q}_k$ là trực chuẩn. Theo @thm:orthogonal-independent, danh sách này độc lập tuyến tính, và theo @thm:basis-exists, nó bổ sung được thành một cơ sở $\mathbf{q}_1, \dots, \mathbf{q}_k, \mathbf{a}_{k+1}, \dots, \mathbf{a}_n$ của $V$. Áp dụng quá trình. Với $j \le k$, vectơ $\mathbf{q}_j$ trực giao với các vectơ đứng trước nó, nên $\mathbf{v}_j = \mathbf{q}_j$ và quá trình giữ nguyên nó. Kết quả là một cơ sở trực chuẩn bắt đầu bằng $\mathbf{q}_1, \dots, \mathbf{q}_k$.
 :::
 
+::: lean cor:orth-basis-exists
+:::
+
 Giờ đây @thm:complement mở rộng được từ $\mathbb{R}^n$ sang mọi không gian tích trong hữu hạn chiều.
 
 ::: corollary cor:orth-complement-any (Phần bù trong một không gian hữu hạn chiều bất kỳ)
@@ -83,6 +86,9 @@ $$ V = W \oplus W^{\perp}, \qquad \dim W + \dim W^{\perp} = \dim V, \qquad (W^{\
 Theo @prop:subspace-dimension, không gian con $W$ hữu hạn chiều, và tích trong của $V$ là một tích trong trên $W$. Theo @cor:orth-basis-exists, $W$ có một cơ sở trực chuẩn, và @prop:orth-projection-formula cho hình chiếu $\mathbf{p}$ của mỗi $\mathbf{b}$. Khi đó $\mathbf{b} = \mathbf{p} + (\mathbf{b} - \mathbf{p})$ với $\mathbf{p}$ thuộc $W$ và $\mathbf{b} - \mathbf{p}$ thuộc $W^{\perp}$, nên $W + W^{\perp} = V$. Tổng này là tổng trực tiếp theo @thm:direct-sum-criterion, vì $W \cap W^{\perp} = \{\mathbf{0}\}$, và @thm:dimension-of-sum cho $\dim W + \dim W^{\perp} = \dim V$. Khẳng định cuối suy ra từ khẳng định thứ hai như trong chứng minh của @thm:complement.
 :::
 
+::: lean cor:orth-complement-any
+:::
+
 ## Phân tích $A = QR$
 
 Cho các vectơ $\mathbf{a}_j$ là các cột của một ma trận $A$ cỡ $m \times n$, với tích vô hướng. Dòng cuối của chứng minh @thm:gram-schmidt nói rằng cột $j$ của $A$ là một tổ hợp của $j$ cột đầu $\mathbf{q}_i$:
@@ -91,6 +97,9 @@ Dưới dạng ma trận, đây là $A = QR$, trong đó $Q$ có các cột $\ma
 
 ::: definition def:qr-factorization (Phân tích QR)
 Một **phân tích QR** của ma trận $A$ cỡ $m \times n$ là một tích $A = QR$, trong đó ma trận $Q$ cỡ $m \times n$ có các cột trực chuẩn và ma trận $R$ cỡ $n \times n$ là tam giác trên.
+:::
+
+::: lean def:qr-factorization
 :::
 
 ::: figure fig:qr-columns {fig=a1-qr-columns width=0.8}

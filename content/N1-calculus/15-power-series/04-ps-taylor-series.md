@@ -10,10 +10,16 @@ $$ \sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!} (x - a)^n . $$
 Its partial sum of degree $n$ is the Taylor polynomial $T_n(x)$ of $f$ at $a$.
 :::
 
+::: lean def:taylor-series
+:::
+
 ::: definition def:analytic-at (Analytic function)
 A function $f$ is **analytic** at $a$ when there are a $\delta > 0$ and coefficients $c_n$ with
 $$ f(x) = \sum_{n=0}^\infty c_n (x - a)^n \qquad\text{for all } x \text{ with } |x - a| < \delta . $$
 It is analytic on an open interval $I$ when it is analytic at each point of $I$.
+:::
+
+::: lean def:analytic-at
 :::
 
 If $f$ is analytic at $a$, then by @cor:ps-smooth, with the centre moved to $a$, the series in the definition is the Taylor series of $f$ at $a$. So $f$ is analytic at $a$ exactly when its Taylor series at $a$ converges to $f$ on some interval around $a$.

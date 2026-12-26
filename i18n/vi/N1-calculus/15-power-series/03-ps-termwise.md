@@ -1,7 +1,7 @@
 ---
 title: Lấy đạo hàm và tích phân từng số hạng
 source: content/N1-calculus/15-power-series/03-ps-termwise.md
-source_hash: "e7dca7d9"
+source_hash: "406c3272"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ trong đó chuỗi đạo hàm có cùng bán kính $R$.
 Cố định $x_0$ với $|x_0| < R$, và chọn $r$ với $|x_0| < r < R$. Đạo hàm của tổng riêng $s_N(x) = \sum_{n=0}^N c_n x^n$ là tổng riêng $s_N'$ của chuỗi đạo hàm. Chuỗi này có bán kính $R$ theo @lem:ps-derived-radius, nên theo @thm:ps-uniform, các $s_N'$ hội tụ đều trên $[-r, r]$ về tổng $g$ của nó. Ngoài ra $s_N(0) = c_0$ hội tụ. Vậy @thm:uniform-limit-derivative cho thấy $f = \lim s_N$ khả vi trên $[-r, r]$ với $f' = g$. Vì $x_0$ nằm bên trong $(-r, r)$, đây là đạo hàm của $f$ tại $x_0$.
 :::
 
+::: lean thm:power-series-differentiable
+:::
+
 Chuỗi đạo hàm lại là một chuỗi lũy thừa có bán kính $R$, nên định lý lại áp dụng được cho nó.
 
 ::: corollary cor:ps-smooth (Chuỗi lũy thừa là hàm trơn)
@@ -50,12 +53,18 @@ $$ c_k = \frac{f^{(k)}(0)}{k!} \qquad\text{với } k = 0, 1, 2, \dots $$ {#eq:ps
 Quy nạp theo $k$ với @thm:power-series-differentiable. Mỗi $f^{(k)}$ khả vi, nên nó liên tục. Tại $x = 0$, chỉ có số hạng với $n = k$ là khác 0, và nó bằng $k!\, c_k$.
 :::
 
+::: lean cor:ps-smooth
+:::
+
 ::: corollary cor:ps-uniqueness (Tính duy nhất của các hệ số)
 Nếu $\sum a_n x^n$ và $\sum b_n x^n$ hội tụ và có cùng tổng trên một khoảng $(-\delta, \delta)$ với $\delta > 0$ thì $a_n = b_n$ với mọi $n$.
 :::
 
 ::: proof
 Tổng chung $f$ có $a_n = f^{(n)}(0)/n! = b_n$ theo @eq:ps-coefficient. Các đạo hàm tại 0 chỉ dùng các giá trị của $f$ ở gần 0.
+:::
+
+::: lean cor:ps-uniqueness
 :::
 
 Tính duy nhất có nghĩa là mọi cách tìm một chuỗi lũy thừa cho một hàm số đều cho cùng các hệ số. Tích phân từng số hạng suy ra từ đạo hàm từng số hạng.
@@ -67,6 +76,9 @@ $$ \int_0^x f(t) \, dt = \sum_{n=0}^\infty \frac{c_n}{n + 1} x^{n+1} . $$
 
 ::: proof
 Gọi $F$ là tổng của chuỗi tích phân. Nó có bán kính $R$ theo @lem:ps-derived-radius, và chuỗi đạo hàm của nó là $\sum c_n x^n$, nên $F' = f$ trên $(-R, R)$ theo @thm:power-series-differentiable. Hàm $f$ liên tục, và @thm:ftc-second cho $\int_0^x f = F(x) - F(0) = F(x)$.
+:::
+
+::: lean prop:ps-integrate
 :::
 
 @thm:uniform-limit-integral cho một chứng minh thứ hai. Tích phân chuỗi hình học cho hai chuỗi mới.

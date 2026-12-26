@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa với số mũ thực
 source: content/N1-calculus/16-elementary-functions/03-elem-powers.md
-source_hash: "76e2f196"
+source_hash: "68b292f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $2^{\sqrt 2}$ là gì? Ở phổ thông, $2^n$, $2^{-n} = 1/2^n$ và $2^{p/q} = 
 ::: definition def:real-power (Lũy thừa với số mũ thực)
 Cho $a > 0$ và $x \in \mathbb{R}$. **Lũy thừa với số mũ thực** $a^x$ là
 $$ a^x = \exp(x \ln a) . $$ {#eq:elem-real-power}
+:::
+
+::: lean def:real-power
 :::
 
 Vậy $2^{\sqrt 2} = \exp(\sqrt 2 \cdot 0.693147\dots) = 2.665144\dots$. Định nghĩa này trùng với định nghĩa cũ ở những chỗ mà định nghĩa cũ áp dụng được. Với một số nguyên $n$, phần 4 của @prop:elem-exp-positive cho $\exp(n \ln a) = (\exp \ln a)^n = a^n$. Với một số hữu tỉ $p/q$ có $q \ge 1$, $(\exp(\tfrac pq \ln a))^q = \exp(p \ln a) = a^p$, nên $\exp(\tfrac pq \ln a)$ là căn bậc $q$ dương của $a^p$. Với $a = e$, $\ln e = 1$ cho $e^x = \exp x$, như ở Mục 1.
@@ -68,6 +71,9 @@ Phép nhân với $2^k$ là chính xác trong hệ dấu phẩy động nhị ph
 3. tính các số hạng $t_0 = 1$, $t_n = t_{n-1} \cdot r/n$ cho đến khi $|t_n| < 2^{-60}$
 4. cộng các số hạng từ số hạng cuối về số hạng đầu, và gọi tổng là $s$
 5. trả về $2^k s$
+:::
+
+::: lean alg:exp-series
 :::
 
 Tổng các số hạng bị bỏ đi nhỏ hơn $|t_n| < 2^{-60}$, vì mỗi số hạng không vượt quá $\tfrac12$ số hạng đứng trước: thừa số là $|r|/(j + 1) < \tfrac12$. Lượng này nhỏ hơn một đơn vị ở chữ số cuối của $s$, mà $s$ ít nhất là $0.7$. Với $|r| \le 0.3466$, bước 3 dừng sau không quá 16 số hạng. Bước $r = x - k \ln 2$ cần cẩn thận: $\ln 2$ được lưu thành tổng của hai số `float64`, `ln2Hi + ln2Lo`, trong đó `ln2Hi` chỉ có 32 bit có nghĩa, để `k*ln2Hi` là chính xác. Các số hạng được cộng từ nhỏ nhất đến lớn nhất, cách này mất ít độ chính xác do làm tròn hơn thứ tự ngược lại.

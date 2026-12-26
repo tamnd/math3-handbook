@@ -12,14 +12,23 @@ F1, Chapter 6 defines upper bounds and least upper bounds in any ordered set. We
 Let $A$ be a subset of an ordered field $F$. A number $b$ is an upper bound of $A$ if $a \le b$ for each $a \in A$, and a lower bound of $A$ if $a \ge b$ for each $a \in A$. The set $A$ is **bounded above** if it has an upper bound, **bounded below** if it has a lower bound, and a **bounded set** if it has both.
 :::
 
+::: lean def:reals-bounded
+:::
+
 ::: definition def:reals-supremum (Supremum)
 Let $A$ be a subset of an ordered field. A number $s$ is the **supremum** of $A$ if $s$ is an upper bound of $A$, and $s \le b$ for each upper bound $b$ of $A$. We write $s = \sup A$.
+:::
+
+::: lean def:reals-supremum
 :::
 
 So the supremum is the least upper bound. A set has at most one supremum: if $s$ and $s'$ are both suprema, then $s \le s'$ because $s'$ is an upper bound, and $s' \le s$ for the same reason, so $s = s'$. When the supremum lies in $A$, it is the largest element of $A$, its maximum $\max A$.
 
 ::: definition def:reals-infimum (Infimum)
 A number $t$ is the **infimum** of $A$ if $t$ is a lower bound of $A$, and $t \ge b$ for each lower bound $b$ of $A$. We write $t = \inf A$. When $\inf A$ lies in $A$, it is the minimum $\min A$.
+:::
+
+::: lean def:reals-infimum
 :::
 
 ::: example ex:reals-sup-examples (Suprema and infima)
@@ -50,6 +59,9 @@ By @prop:reals-rationals-gap, $\mathbb{Q}$ is not a complete ordered field. We t
 The **real number** system $\mathbb{R}$ is a complete ordered field. Its elements are the real numbers.
 :::
 
+::: lean def:reals-real-numbers
+:::
+
 This definition asks for two facts that we do not prove in this chapter: a complete ordered field exists, and any two complete ordered fields are the same up to a renaming of their elements. @sec:constructions-of-r builds one from $\mathbb{Q}$ and states the second fact as @prop:reals-unique-field. From now on, all we use about $\mathbb{R}$ is the list of axioms A1 to O4 and completeness. Every fact about real numbers in this volume is a theorem that follows from them.
 
 Completeness is stated for upper bounds, but it gives lower bounds for free. Flip the line around 0.
@@ -60,6 +72,9 @@ Each nonempty subset $A$ of $\mathbb{R}$ that is bounded below has an infimum, a
 
 ::: proof
 By part 2 of @prop:reals-order-rules, $b$ is a lower bound of $A$ if and only if $-b$ is an upper bound of $-A$. So $-A$ is nonempty and bounded above, and it has a supremum $s$. Then $-s$ is a lower bound of $A$. If $b$ is any lower bound of $A$, then $-b$ is an upper bound of $-A$, so $s \le -b$, and $-s \ge b$. So $-s$ is the greatest lower bound.
+:::
+
+::: lean prop:reals-inf-exists
 :::
 
 ## Close to the supremum
@@ -74,6 +89,9 @@ Let $A$ be a nonempty subset of $\mathbb{R}$ and let $s$ be an upper bound of $A
 Let $s = \sup A$ and $\varepsilon > 0$. The number $s - \varepsilon$ is less than $s$, so it is not an upper bound of $A$. So some $a \in A$ has $a > s - \varepsilon$.
 
 Conversely, suppose that the condition holds and let $b$ be an upper bound of $A$. If $b < s$, take $\varepsilon = s - b$. Some $a \in A$ has $a > s - \varepsilon = b$, which contradicts the choice of $b$. So $b \ge s$, and $s$ is the least upper bound.
+:::
+
+::: lean prop:reals-sup-approx
 :::
 
 ::: figure fig:reals-sup-approx {fig=n1-sup-approx width=1}

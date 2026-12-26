@@ -10,6 +10,9 @@ A pendulum that hangs down comes back after a small push. A pencil balanced on i
 The system $\mathbf{x}' = A\mathbf{x}$ is **stable** if each solution satisfies $\mathbf{x}(t) \to \mathbf{0}$ as $t \to \infty$. The iteration $\mathbf{u}_{k+1} = A\mathbf{u}_k$ is stable if each solution satisfies $\mathbf{u}_k \to \mathbf{0}$ as $k \to \infty$.
 :::
 
+::: lean def:stable
+:::
+
 Many books say "asymptotically stable" for this, and keep "stable" for the weaker property that the solutions stay bounded. For a diagonalizable matrix the answer is in @eq:dyn-solution and @eq:eig-recurrence. We allow complex eigenvalues and eigenvectors, and use the complex exponential $e^{(a+bi)t} = e^{at}(\cos bt + i\sin bt)$. Its size is $|e^{(a+bi)t}| = e^{at}$, since $\cos^2 bt + \sin^2 bt = 1$. With this definition, $(e^{\lambda t})' = \lambda e^{\lambda t}$ for complex $\lambda$ too, and @prop:dyn-diagonalizable holds with complex numbers.
 
 ::: proposition prop:stability (Stability from the eigenvalues)
@@ -39,6 +42,9 @@ A real $2 \times 2$ system $\mathbf{x}' = A\mathbf{x}$ is stable exactly when $\
 
 ::: proof
 If the eigenvalues are real, both are negative exactly when their sum $\operatorname{tr} A$ is negative and their product $\det A$ is positive. If they are $a \pm bi$ with $b \ne 0$, then $\operatorname{tr} A = 2a$ and $\det A = a^2 + b^2 > 0$, and the real part $a$ is negative exactly when $\operatorname{tr} A < 0$. The matrices with a double eigenvalue $\lambda$ that are not diagonalizable have $\operatorname{tr} A = 2\lambda$ and $\det A = \lambda^2$, and they are stable exactly when $\lambda < 0$, by the remark after @prop:stability.
+:::
+
+::: lean cor:dyn-trace-det
 :::
 
 @fig:trace-det-stability puts the four kinds of portrait of @sec:linear-odes on the trace-determinant plane of @fig:trace-det-plane. Below the axis $\det A = 0$ lie the saddles. Above it, the parabola $\det A = (\operatorname{tr} A)^2/4$ separates the nodes from the spirals, and the positive $\det$ axis holds the centers. The stable systems fill the quarter on the left above the axis.

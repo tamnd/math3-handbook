@@ -1,7 +1,7 @@
 ---
 title: Tính chất Archimedes và tính trù mật của các số hữu tỉ
 source: content/N1-calculus/01-real-numbers/04-archimedean.md
-source_hash: "51115b75"
+source_hash: "0782242a"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Với mỗi $\varepsilon > 0$ có một số tự nhiên $n \ge 1$ với $1/n < 
 @thm:reals-archimedean cho $n$ với $n > 1/\varepsilon$, và $n \ge 1$ vì $1/\varepsilon > 0$. Phần 5 của @prop:reals-order-rules biến $n > 1/\varepsilon$ thành $1/n < \varepsilon$. Với $m \ge n$, ta có $1/m \le 1/n < \varepsilon$.
 :::
 
+::: lean cor:reals-one-over-n
+:::
+
 Với $\varepsilon = 0.003$, ta cần $n > 1/0.003 = 333.3$, nên $n = 334$ thỏa mãn, và mọi $n$ lớn hơn cũng vậy. Hệ quả này hoàn tất mục 2 của @ex:reals-sup-examples: $\sup \{1 - 1/n\} = 1$.
 
 ## Phần nguyên
@@ -42,6 +45,9 @@ Với $\varepsilon = 0.003$, ta cần $n > 1/0.003 = 333.3$, nên $n = 334$ th�
 ::: definition def:reals-integer-part (Phần nguyên)
 **Phần nguyên** của một số thực $x$ là số nguyên $k$ lớn nhất với $k \le x$. Ta ký hiệu nó là $\lfloor x \rfloor$. Đó là số nguyên duy nhất thỏa
 $$ \lfloor x \rfloor \le x < \lfloor x \rfloor + 1 . $$
+:::
+
+::: lean def:reals-integer-part
 :::
 
 Vậy $\lfloor 2.7 \rfloor = 2$, $\lfloor 5 \rfloor = 5$ và $\lfloor -2.7 \rfloor = -3$. Trên trục số, $\lfloor x \rfloor$ là số nguyên ở đầu mút trái của khoảng đơn vị chứa $x$.
@@ -56,6 +62,9 @@ Các số hữu tỉ có lỗ hổng, nhưng chúng có mặt ở khắp nơi tr
 Một tập con $D$ của $\mathbb{R}$ là **trù mật** trong $\mathbb{R}$ nếu với mọi số thực $x < y$ có một $d \in D$ với $x < d < y$.
 :::
 
+::: lean def:reals-dense
+:::
+
 ::: theorem thm:reals-rationals-dense (Tính trù mật của các số hữu tỉ)
 Tập $\mathbb{Q}$ trù mật trong $\mathbb{R}$: với mọi số thực $x < y$ có một số hữu tỉ $q$ với $x < q < y$.
 :::
@@ -64,6 +73,9 @@ Tập $\mathbb{Q}$ trù mật trong $\mathbb{R}$: với mọi số thực $x < y
 Ý tưởng là dùng một lưới bước $1/n$ mịn hơn khoảng cách $y - x$. Theo @cor:reals-one-over-n có $n \ge 1$ với $1/n < y - x$, tức là $nx + 1 < ny$. Đặt $m = \lfloor nx \rfloor + 1$. Khi đó $m - 1 \le nx < m$, nên
 $$ nx < m \le nx + 1 < ny . $$
 Chia cho $n$: $x < m/n < y$. Vậy $q = m/n$ thỏa mãn.
+:::
+
+::: lean thm:reals-rationals-dense
 :::
 
 @fig:reals-rational-between vẽ chứng minh này. Các điểm lưới $m/n$ cách nhau $1/n$, còn khoảng cách từ $x$ đến $y$ dài hơn $1/n$, nên các điểm lưới không thể nhảy qua nó.

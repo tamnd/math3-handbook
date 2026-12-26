@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị lớn nhất nhỏ nhất
 source: content/N1-calculus/06-intervals/03-int-evt.md
-source_hash: "76c42d5f"
+source_hash: "dbf35ed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ba hàm không có giá trị lớn nhất. (a) $1/x$ trên $(0, 1]$ liên tục
 
 ::: definition def:int-extremum (Giá trị lớn nhất và giá trị nhỏ nhất)
 Cho $f : D \to \mathbb{R}$ và $c \in D$. Hàm $f$ đạt **giá trị lớn nhất** tại $c$ khi $f(x) \le f(c)$ với mọi $x \in D$, và đạt **giá trị nhỏ nhất** tại $c$ khi $f(x) \ge f(c)$ với mọi $x \in D$. Khi đó số $f(c)$ là giá trị lớn nhất, hay giá trị nhỏ nhất, của $f$ trên $D$.
+:::
+
+::: lean def:int-extremum
 :::
 
 Giá trị lớn nhất là cận trên đúng của tập các giá trị, khi cận trên đúng này là một giá trị. Định lý dưới đây nói rằng một hàm liên tục trên một khoảng đóng và bị chặn tránh được cả ba thất bại. Chứng minh có hai bước. Bước thứ nhất loại trừ thất bại ở hình (a).
@@ -41,6 +44,9 @@ $$ M - \frac1n < f(x_n) \le M . $$
 Theo @thm:bolzano-weierstrass, một dãy con $(x_{n_k})$ có giới hạn $c$, và $c \in [a, b]$ như trong chứng minh của bổ đề. Theo @cor:cont-sequential, $f(x_{n_k}) \to f(c)$. Các bất đẳng thức $M - 1/n_k < f(x_{n_k}) \le M$ và @prop:limit-preserves-le cho $M \le f(c) \le M$. Vậy $f(c) = M$, và $f$ đạt giá trị lớn nhất tại $c$. Với giá trị nhỏ nhất, áp dụng điều này cho $-f$.
 :::
 
+::: lean thm:extreme-value
+:::
+
 @fig:int-evt vẽ hai điểm của định lý cho một đa thức bậc ba. Định lý bảo đảm các điểm này tồn tại, nhưng không nói chúng nằm ở đâu.
 
 ::: figure fig:int-evt {fig=n1-evt width=0.8}
@@ -61,6 +67,9 @@ Cho $f$ liên tục trên $[a, b]$, với giá trị nhỏ nhất $m$ và giá t
 
 ::: proof
 Các giá trị nằm trong $[m, M]$ theo định nghĩa của $m$ và $M$. Cả $m$ và $M$ đều là giá trị của $f$, và theo @thm:intermediate-value áp dụng trên khoảng giữa hai điểm $d$ và $c$, mỗi số nằm giữa chúng cũng vậy.
+:::
+
+::: lean cor:int-image-closed
 :::
 
 Mỗi giả thiết của @thm:extreme-value đều cần thiết, và @fig:int-evt-failures cho thấy điều gì hỏng khi thiếu nó. Một khoảng không bị chặn cũng không được: $x$ trên $[0, \infty)$ không có giá trị lớn nhất, còn $1/(1 + x^2)$ trên $[0, \infty)$ có giá trị lớn nhất 1 tại 0 nhưng không có giá trị nhỏ nhất, vì các giá trị của nó tiến về 0 mà không bao giờ đạt tới 0.

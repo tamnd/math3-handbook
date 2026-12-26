@@ -1,7 +1,7 @@
 ---
 title: Dãy Cauchy
 source: content/N1-calculus/03-completeness/04-cpl-cauchy.md
-source_hash: "3c458956"
+source_hash: "e943144d"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:cauchy-sequence (Dãy Cauchy)
 Dãy $(a_n)$ là một **dãy Cauchy** nếu với mọi $\varepsilon > 0$ có một $N$ sao cho
 $$ \lvert a_m - a_n \rvert < \varepsilon \quad \text{với mọi } m, n \ge N . $$
+:::
+
+::: lean def:cauchy-sequence
 :::
 
 Nói bằng lời: từ một chỉ số nào đó trở đi, hai số hạng bất kỳ cách nhau ít hơn $\varepsilon$. Định nghĩa không nhắc đến giới hạn. Nó chỉ nói về các số hạng, nên bạn kiểm tra được nó từ chính dãy bạn có. @fig:cpl-cauchy-tail minh họa điều kiện này cho các tổng riêng $s_n = 1 - \tfrac12 + \tfrac13 - \dots \pm \tfrac1n$ của chuỗi điều hòa đan dấu.
@@ -43,6 +46,9 @@ Mọi dãy Cauchy đều bị chặn.
 Lấy $\varepsilon = 1$ trong định nghĩa. Có một $N$ sao cho $\lvert a_n - a_N \rvert < 1$ với mọi $n \ge N$, nên $\lvert a_n \rvert < \lvert a_N \rvert + 1$ với các $n$ này. Khi đó $\lvert a_n \rvert \le \max\{ \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \lvert a_N \rvert + 1 \}$ với mọi $n$.
 :::
 
+::: lean prop:cpl-cauchy-bounded
+:::
+
 Chiều ngược lại của @prop:cpl-convergent-cauchy là kết quả chính của mục này. Nó cần đến tính đầy đủ.
 
 ::: theorem thm:cauchy-criterion (Tiêu chuẩn Cauchy)
@@ -54,6 +60,9 @@ Một chiều là @prop:cpl-convergent-cauchy. Với chiều còn lại, cho $(a
 
 Cho $\varepsilon > 0$. Lấy $N$ sao cho $\lvert a_m - a_n \rvert < \varepsilon/2$ với mọi $m, n \ge N$, và lấy $K$ sao cho $\lvert a_{n_k} - x \rvert < \varepsilon/2$ với mọi $k \ge K$. Chọn một $k \ge \max\{K, N\}$; khi đó $n_k \ge k \ge N$ theo @eq:cpl-nk-ge-k. Với mọi $n \ge N$,
 $$ \lvert a_n - x \rvert \le \lvert a_n - a_{n_k} \rvert + \lvert a_{n_k} - x \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon . $$
+:::
+
+::: lean thm:cauchy-criterion
 :::
 
 Chứng minh này cho thấy một khuôn mẫu sẽ còn gặp lại nhiều lần: một dãy Cauchy có một dãy con hội tụ thì hội tụ, và hội tụ về cùng giới hạn đó. Các số hạng của dãy gần các số hạng của dãy con, và các số hạng này gần $x$.
@@ -86,6 +95,9 @@ Nếu $C \ge 0$, $0 \le r < 1$ và $\lvert a_{n+1} - a_n \rvert \le C r^n$ với
 Với $m > n$, bất đẳng thức tam giác và công thức tổng của cấp số nhân cho
 $$ \lvert a_m - a_n \rvert \le \sum_{k=n}^{m-1} \lvert a_{k+1} - a_k \rvert \le C (r^n + r^{n+1} + \dots + r^{m-1}) < \frac{C r^n}{1 - r} . $$
 Vì $r^n \to 0$ (@prop:geometric-sequence-limit), vế phải nhỏ hơn $\varepsilon$ với mọi $n \ge N$, với một $N$ thích hợp. Cho $m \to \infty$ trong $\lvert a_m - a_n \rvert \le C r^n / (1 - r)$ và dùng @prop:limit-preserves-le, ta được đánh giá cho $L$.
+:::
+
+::: lean prop:cpl-geometric-steps
 :::
 
 ## Tiêu chuẩn không đúng trong tập số hữu tỉ

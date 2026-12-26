@@ -12,6 +12,9 @@ $$
 So $\left(\frac{q}{p}\right) = \left(\frac{p}{q}\right)$ when $p \equiv 1$ or $q \equiv 1 \pmod 4$, and $\left(\frac{q}{p}\right) = -\left(\frac{p}{q}\right)$ when $p \equiv q \equiv 3 \pmod 4$.
 :::
 
+::: lean thm:rcp-reciprocity
+:::
+
 This statement is the **law of quadratic reciprocity**. The exponent $\frac{p-1}{2} \cdot \frac{q-1}{2}$ is odd exactly when both factors are odd, that is, when $p \equiv q \equiv 3 \pmod 4$. This gives the second form. @sec:rcp-lattice and @sec:rcp-gauss-proof prove the law in two ways. Here we use it. @fig:rcp-table shows the symbols $\left(\frac{p}{q}\right)$ for the primes below 50: the table is symmetric, except at the pairs of primes $\equiv 3 \pmod 4$, where it changes sign.
 
 ::: figure fig:rcp-table {fig=t1-rcp-table width=0.75}

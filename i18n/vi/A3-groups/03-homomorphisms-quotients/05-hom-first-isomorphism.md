@@ -1,7 +1,7 @@
 ---
 title: Định lý đẳng cấu thứ nhất
 source: content/A3-groups/03-homomorphisms-quotients/05-hom-first-isomorphism.md
-source_hash: "1fa69c44"
+source_hash: "d58d5a9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $N$ là một nhóm con chuẩn tắc của $G$, và cho $\varphi : G \to H$
 Nếu $aN = bN$ thì $a^{-1}b \in N \subseteq \ker \varphi$, nên $\varphi(a) = \varphi(b)$ theo @prop:hom-injective-kernel. Theo @prop:well-defined-quotient-map, có đúng một hàm $\bar\varphi$ với $\bar\varphi(aN) = \varphi(a)$. Nó là một đồng cấu: $\bar\varphi((aN)(bN)) = \bar\varphi(abN) = \varphi(ab) = \varphi(a)\varphi(b)$. Các giá trị của nó là các giá trị của $\varphi$, và $\bar\varphi(aN) = e$ khi và chỉ khi $a \in \ker \varphi$.
 :::
 
+::: lean prop:hom-universal
+:::
+
 ## Định lý
 
 ::: theorem thm:hom-first-isomorphism (Định lý đẳng cấu thứ nhất)
@@ -28,6 +31,9 @@ qua đẳng cấu $\bar\varphi(a \ker \varphi) = \varphi(a)$.
 
 ::: proof
 Lấy $N = \ker \varphi$, là chuẩn tắc theo @prop:hom-kernel-normal, trong @prop:hom-universal. Ánh xạ $\bar\varphi$ là một đồng cấu lên $\operatorname{im} \varphi$. Hạt nhân của nó là $\{aN : a \in N\} = \{N\}$, chỉ chứa phần tử đơn vị của $G/N$, nên $\bar\varphi$ là đơn ánh theo @prop:hom-injective-kernel.
+:::
+
+::: lean thm:hom-first-isomorphism
 :::
 
 @fig:hom-first-isomorphism vẽ định lý dưới dạng một tam giác. Ánh xạ $\varphi$ là ánh xạ thương $\pi$, ánh xạ dán mỗi lớp kề của hạt nhân thành một điểm, theo sau là đẳng cấu $\bar\varphi$. Với $G$ hữu hạn, định lý chứa @eq:hom-count, vì $|G|/|\ker \varphi| = |\operatorname{im} \varphi|$.

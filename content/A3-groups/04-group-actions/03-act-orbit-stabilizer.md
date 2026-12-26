@@ -23,8 +23,14 @@ $$ g \cdot x = h \cdot x \iff (h^{-1}g) \cdot x = x \iff h^{-1}g \in G_x \iff gG
 Read from right to left, this says that the map is well defined: two names of the same coset give the same point. Read from left to right, it says that the map is one to one. It is onto by the definition of the orbit. So the orbit has as many points as there are left cosets of $G_x$, which is the index $[G : G_x]$ (@def:cos-index). For finite $G$, Lagrange's theorem (@thm:cos-lagrange) gives $|G| = [G : G_x] \cdot |G_x|$.
 :::
 
+::: lean thm:act-orbit-stabilizer
+:::
+
 ::: corollary cor:act-orbit-divides (Orbit sizes divide the order)
 If a finite group $G$ acts on a set, the size of every orbit divides $|G|$.
+:::
+
+::: lean cor:act-orbit-divides
 :::
 
 So $S_4$, of order 24, has no orbit of size 5 on any set. A group of order 15 acting on a set of 7 points has orbits of sizes 1, 3 and 5 only. Since 7 is not a sum of 3s and 5s, the action fixes at least one point.

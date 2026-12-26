@@ -1,7 +1,7 @@
 ---
 title: Phương pháp xuống thang vô hạn
 source: content/T1-elementary-number-theory/09-diophantine/03-dio-descent.md
-source_hash: "cde56ae3"
+source_hash: "232c0039"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $S$ là một tập các nghiệm của một phương trình, và cho $h$ g
 
 ::: proof
 Nếu $S$ khác rỗng, thì tập các giá trị $h(s)$ có một phần tử nhỏ nhất theo [[well-ordering-principle|nguyên lý sắp thứ tự tốt]], chẳng hạn $h(s_0)$. Nghiệm $s_0'$ sẽ có giá trị nhỏ hơn, mâu thuẫn.
+:::
+
+::: lean prop:dio-descent
 :::
 
 Một ví dụ đầu tiên: $\sqrt 2$ là số vô tỉ. Giả sử $\sqrt 2 = p/q$ với các số nguyên dương $p$ và $q$. Vì $1 < \sqrt 2 < 2$, ta có $q < p < 2q$. Một phép tính ngắn cho
@@ -48,6 +51,9 @@ $$
 Ba nhân tử $r$, $s$ và $r^2 + s^2$ đôi một nguyên tố cùng nhau, và tích của chúng là số chính phương $(y/2)^2$. Vậy mỗi nhân tử là một số chính phương: $r = u^2$, $s = v^2$ và $r^2 + s^2 = w^2$ với các số nguyên dương $u, v, w$. Điều này cho $u^4 + v^4 = w^2$, một nghiệm mới. Độ lớn của nó là $w \leq w^2 = m \leq m^2 < m^2 + n^2 = z$.
 :::
 
+::: lean thm:dio-fermat-four
+:::
+
 Vì $x^4 + y^4 = z^4 = (z^2)^2$ sẽ là một nghiệm của $x^4 + y^4 = Z^2$, ta được trường hợp $n = 4$ của định lý lớn Fermat (@sec:dio-flt).
 
 ::: proposition prop:dio-flt4 (Định lý lớn Fermat với $n = 4$)
@@ -56,6 +62,9 @@ Phương trình $x^4 + y^4 = z^4$ không có nghiệm nguyên dương. Điều t
 
 ::: proof
 Khẳng định thứ nhất suy ra từ @thm:dio-fermat-four với $Z = z^2$. Nếu $n = 4k$, thì một nghiệm của $x^n + y^n = z^n$ cho nghiệm $(x^k, y^k, z^k)$ của phương trình thứ nhất.
+:::
+
+::: lean prop:dio-flt4
 :::
 
 ## Định lý tam giác vuông của Fermat

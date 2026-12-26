@@ -1,7 +1,7 @@
 ---
 title: Giới hạn và thứ tự
 source: content/N1-calculus/02-sequences/05-seq-limits-order.md
-source_hash: "72957c4e"
+source_hash: "10dd2412"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Giả sử $a_n \le b_n \le c_n$ với mọi $n$ kể từ một chỉ số $K$ 
 Cho $\varepsilon > 0$. Chọn $N \ge K$ sao cho $L - \varepsilon < a_n$ và $c_n < L + \varepsilon$ với mọi $n \ge N$. Với các $n$ đó,
 $$ L - \varepsilon < a_n \le b_n \le c_n < L + \varepsilon , $$
 nên $\lvert b_n - L \rvert < \varepsilon$.
+:::
+
+::: lean thm:squeeze
 :::
 
 Chú ý rằng định lý chứng minh được $(b_n)$ hội tụ. Nếu chỉ dùng @prop:limit-preserves-le, ta sẽ cần điều đó làm giả thiết. @fig:seq-squeeze minh họa định lý với dãy $(\sin n)/n$.

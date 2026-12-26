@@ -31,6 +31,9 @@ For each $\varepsilon > 0$ there is a natural number $n \ge 1$ with $1/n < \vare
 @thm:reals-archimedean gives $n$ with $n > 1/\varepsilon$, and $n \ge 1$ because $1/\varepsilon > 0$. Part 5 of @prop:reals-order-rules turns $n > 1/\varepsilon$ into $1/n < \varepsilon$. For $m \ge n$ we have $1/m \le 1/n < \varepsilon$.
 :::
 
+::: lean cor:reals-one-over-n
+:::
+
 For $\varepsilon = 0.003$ we need $n > 1/0.003 = 333.3$, so $n = 334$ works, and so does each larger $n$. This corollary finishes item 2 of @ex:reals-sup-examples: $\sup \{1 - 1/n\} = 1$.
 
 ## Integer parts
@@ -38,6 +41,9 @@ For $\varepsilon = 0.003$ we need $n > 1/0.003 = 333.3$, so $n = 334$ works, and
 ::: definition def:reals-integer-part (Integer part)
 The **integer part** of a real number $x$ is the largest integer $k$ with $k \le x$. We write it $\lfloor x \rfloor$. It is the unique integer with
 $$ \lfloor x \rfloor \le x < \lfloor x \rfloor + 1 . $$
+:::
+
+::: lean def:reals-integer-part
 :::
 
 So $\lfloor 2.7 \rfloor = 2$, $\lfloor 5 \rfloor = 5$ and $\lfloor -2.7 \rfloor = -3$. On the number line, $\lfloor x \rfloor$ is the integer at the left end of the unit interval that contains $x$.
@@ -52,6 +58,9 @@ The rationals have gaps, but they are everywhere in $\mathbb{R}$: each interval 
 A subset $D$ of $\mathbb{R}$ is **dense** in $\mathbb{R}$ if for all real $x < y$ there is a $d \in D$ with $x < d < y$.
 :::
 
+::: lean def:reals-dense
+:::
+
 ::: theorem thm:reals-rationals-dense (Density of the rationals)
 The set $\mathbb{Q}$ is dense in $\mathbb{R}$: for all real $x < y$ there is a rational $q$ with $x < q < y$.
 :::
@@ -60,6 +69,9 @@ The set $\mathbb{Q}$ is dense in $\mathbb{R}$: for all real $x < y$ there is a r
 The idea is a grid of step $1/n$ that is finer than the gap $y - x$. By @cor:reals-one-over-n there is an $n \ge 1$ with $1/n < y - x$, that is $nx + 1 < ny$. Let $m = \lfloor nx \rfloor + 1$. Then $m - 1 \le nx < m$, so
 $$ nx < m \le nx + 1 < ny . $$
 Divide by $n$: $x < m/n < y$. So $q = m/n$ works.
+:::
+
+::: lean thm:reals-rationals-dense
 :::
 
 @fig:reals-rational-between draws the proof. The grid points $m/n$ are $1/n$ apart, the gap from $x$ to $y$ is longer than $1/n$, so a grid point cannot jump over it.

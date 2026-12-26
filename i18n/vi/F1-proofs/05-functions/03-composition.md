@@ -1,7 +1,7 @@
 ---
 title: Hàm hợp
 source: content/F1-proofs/05-functions/03-composition.md
-source_hash: "c9ff7e96"
+source_hash: "6129b664"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $f \colon A \to B$ và $g \colon B \to C$. **Hàm hợp** của $g$ và $f$ là hàm
 $$ g \circ f \colon A \to C, \qquad (g \circ f)(a) = g(f(a)) . $$
 Ta đọc $g \circ f$ là “$g$ sau $f$”.
+:::
+
+::: lean def:composition
 :::
 
 Quy tắc $a \mapsto g(f(a))$ là một hàm từ $A$ tới $C$: mỗi $a$ cho một $f(a) \in B$, và phần tử này cho một $g(f(a)) \in C$. Tập đích của $f$ phải là tập xác định của $g$, hoặc ít nhất là một tập con của nó, để $g$ nhận được mọi giá trị của $f$. Thứ tự các chữ cái có thể làm bạn ngạc nhiên lúc đầu. Trong $g \circ f$, hàm $f$ tác động trước, vì nó đứng cạnh đối số trong $g(f(a))$.
@@ -60,6 +63,9 @@ Trên mỗi tập có một hàm không làm gì cả.
 
 ::: definition def:fun-identity (Hàm đồng nhất)
 **Hàm đồng nhất** của một tập $A$ là hàm $\operatorname{id}_A \colon A \to A$ với $\operatorname{id}_A(a) = a$ với mỗi $a \in A$.
+:::
+
+::: lean def:fun-identity
 :::
 
 Hợp với một hàm đồng nhất không làm thay đổi gì. Với $f \colon A \to B$,
