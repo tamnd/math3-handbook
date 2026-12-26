@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.35pt" height="158.46pt" viewBox="0 0 354.35 158.46">
 <!-- figure g16-slin-cayley from figs/G16/g16-slin-cayley.py, function cayley; fig:slin-cayley -->
-<metadata id="m3-figure">{"name": "g16-slin-cayley", "source": "figs/G16/g16-slin-cayley.py", "function": "cayley", "labels": ["fig:slin-cayley"], "sha256": "236e438864af97846b36f15610ef564b8cf0f4a74a029b3523689e87a29a9697", "alt": "Two panels. The first is the upper half plane with nested circles round the point i and with arcs through i that end on the real line. The second is a disc with concentric circles and four diameters, in the same colors. A dot marks i in the first and 0 in the second."}</metadata>
+<metadata id="m3-figure">{"name": "g16-slin-cayley", "source": "figs/G16/g16-slin-cayley.py", "function": "cayley", "labels": ["fig:slin-cayley"], "sha256": "8fcaa70096480bc847ce0d3db9782c1931ec6a3bb9b2b615b73b97ce4e2a4f47", "alt": "Two panels. The first is the upper half plane with nested circles round the point i and with three arcs and a vertical half line through i that end on the real line. The second is a disc with concentric circles and four diameters, in the same colors. A dot marks i in the first and 0 in the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

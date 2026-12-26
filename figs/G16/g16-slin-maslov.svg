@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="96.41pt" viewBox="0 0 375.78 96.41">
 <!-- figure g16-slin-maslov from figs/G16/g16-slin-maslov.py, function maslov; fig:slin-maslov -->
-<metadata id="m3-figure">{"name": "g16-slin-maslov", "source": "figs/G16/g16-slin-maslov.py", "function": "maslov", "labels": ["fig:slin-maslov"], "sha256": "7bf7df5c1a441b31e307484ec0c6296143414d22ba5ad06085fd0d74e476c3e3", "alt": "Four panels. In the first a line turns through four positions, and in the second four points run once round a circle. In the third a line swings to both sides of the horizontal, and in the fourth two arrows leave the point 1 of the circle along an arc, up and down."}</metadata>
+<metadata id="m3-figure">{"name": "g16-slin-maslov", "source": "figs/G16/g16-slin-maslov.py", "function": "maslov", "labels": ["fig:slin-maslov"], "sha256": "bbb0cb2d4c288354c11d7f913d73fafa98b0907f32b114362eef7df9ec297368", "alt": "Four panels. In the first a line turns through four positions, and in the second four points run once round a circle. In the third a line swings to both sides of the horizontal, and in the fourth two double arrows on the circle join the point 0, 2, 4 at the right to the points 1 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
