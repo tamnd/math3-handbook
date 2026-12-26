@@ -53,7 +53,7 @@ Write a program for the simulator of @alg:zkpf-isomorphism with $G_0$ the path $
 :::
 
 ::: exercise exr:zkpf-squares {level=3}
-Let $N$ be a product of two distinct odd primes, and let the statement be a unit $x$ modulo $N$ that is a square, with a witness $w$ such that $w^2 \equiv x$. The prover sends $a = k^2$ for a uniform unit $k$. The verifier sends $c \in \{0, 1\}$, and the prover answers $z = k w^c$. The verifier checks $z^2 \equiv a x^c$.
+Let $N$ be a product of two distinct odd primes, and let the statement be a unit $x$ modulo $N$ that is a square, with a witness $w$ such that $w^2 \equiv x$. The prover sends $a = k^2$ for a uniform unit $k$. The verifier sends $c \in \{0, 1\}$, and the prover answers $z = k w^c$. The verifier checks that $a$ is a unit and that $z^2 \equiv a x^c$.
 
 1. Run the round with $N = 77$, $w = 10$, $k = 4$ and $c = 1$.
 2. Show special soundness and give a simulator as in Section 9.2.

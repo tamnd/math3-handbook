@@ -48,7 +48,7 @@ Later she sends $(5, 77)$, and Victor computes the same product. For each other 
 
 ## A commitment from a generator
 
-A commitment can also rest on a weaker assumption. A [[pseudorandom-generator|pseudorandom generator]] from $n$ bits to $3n$ bits is an efficient deterministic map $G : \{0, 1\}^n \to \{0, 1\}^{3n}$. It is secure if every efficient distinguisher (@def:secd-distinguisher) has negligible advantage in telling $G(s)$, for a uniform seed $s$, from a uniform string of $3n$ bits. Chapter 2 studies such generators. Here we need only this property. Naor's scheme [@naor1991] commits to one bit. Its $\mathrm{Setup}$ draws a uniform $\rho \in \{0, 1\}^{3n}$, and
+A commitment can also rest on a weaker assumption. A [[pseudorandom-generator|pseudorandom generator]] from $n$ bits to $3n$ bits is an efficient deterministic map $G : \{0, 1\}^n \to \{0, 1\}^{3n}$. It is secure if every efficient distinguisher (@def:secd-distinguisher) has negligible advantage in telling $G(s)$, for a uniform seed $s$, from a uniform string of $3n$ bits (@def:owfn-prg). Naor's scheme [@naor1991] commits to one bit. Its $\mathrm{Setup}$ draws a uniform $\rho \in \{0, 1\}^{3n}$, and
 $$ \mathrm{Com}_\rho(0; s) = G(s) , \qquad \mathrm{Com}_\rho(1; s) = G(s) \oplus \rho , \qquad s \in \{0, 1\}^n . $$
 
 ::: proposition prop:zkpf-naor (Naor's commitment)
