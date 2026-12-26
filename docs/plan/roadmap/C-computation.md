@@ -233,7 +233,7 @@ level: graduate
 prereqs: [C4, D3, D12]
 pages: 450
 msc: [90C, 05C, 52B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Paths, flows, matchings, tours and schedules are discrete problems, but the best methods for them come from polyhedra and linear programming. This volume teaches the polyhedral method, the exact algorithms it gives, and the approximation algorithms for the problems that are NP-hard.
