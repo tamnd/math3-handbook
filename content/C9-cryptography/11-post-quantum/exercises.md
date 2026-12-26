@@ -49,7 +49,7 @@ Prove @prop:pqcs-reaction-attack.
 ::: exercise exr:pqcs-fo-tight {level=3}
 Let $\mathrm{PKE}$ be deterministic, so that $\mathrm{Enc}(pk, m)$ uses no coins, and let it never fail. Then $\mathcal{R}$ has one element, and $G$ does nothing.
 
-1. Show that $\mathrm{PKE}$ is not secure under chosen plaintexts when $\lvert \mathcal{M} \rvert \ge 2$. So @eq:pqcs-fo-bound says nothing.
+1. Show that $\mathrm{PKE}$ is not secure under chosen plaintexts when $\lvert \mathcal{M} \rvert \ge 2$. So the theorem does not apply to it.
 2. Go through the proof of @thm:pqcs-fujisaki-okamoto from Step 3 on. Show that there is a one-way adversary $\mathcal{B}_1$, with the running time of $\mathcal{A}$ plus $Q_H$ encryptions, such that
 $$ \mathrm{Adv}^{\mathrm{cca}}(\mathcal{A}) \le \mathrm{Adv}^{\mathrm{ow}}(\mathcal{B}_1) + \frac{Q_{H'}}{\lvert \mathcal{S} \rvert} . $$
 3. Why can $\mathcal{B}_1$ not use the same idea for a scheme with coins?
