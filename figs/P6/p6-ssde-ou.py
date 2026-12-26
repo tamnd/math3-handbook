@@ -48,7 +48,8 @@ def sd(t):
 
 ALT = ("Two panels. The first one shows ten ragged paths that start together at 2 and fall toward 0 within about "
        "two time units, then wander around 0 between about -2 and 2. A smooth solid curve, the mean, falls from 2 to "
-       "almost 0, and two dashed curves around it open into a band of constant width about 1.4 on each side. The "
+       "almost 0. Two dashed curves around it form a band: the upper one rises to about 2.4 and falls to about 1.4, "
+       "and the lower one falls to about -1.4. The "
        "second one shows a bell shaped histogram centred at 0 whose tops follow a smooth normal density with the "
        "height about 0.56.")
 
@@ -66,7 +67,7 @@ def ou(a, b):
     a.curve(curve(lambda t: 2 * math.exp(-t), 0, 6), color="ink", width=1.1)
     a.path(curve(lambda t: 2 * math.exp(-t) + 2 * sd(t), 0, 6), color="ink", width=0.8, dash="dashed")
     a.path(curve(lambda t: 2 * math.exp(-t) - 2 * sd(t), 0, 6), color="ink", width=0.8, dash="dashed")
-    b.axes(-2.5, 2.5, 0, 0.65, xlabel="x", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[0.5], over=0.15,
-           origin=(0, 0))
+    b.axes(-2.5, 2.5, 0, 0.65, xlabel="x", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[0.25, 0.5], over=0.15,
+           origin=(-2.5, 0), zero="")
     bars(b, -2.5, 0.2, [round(float(d), 4) for d in DENS], "series1", 0.35)
     b.curve(curve(lambda x: math.exp(-x * x) / math.sqrt(math.pi), -2.5, 2.5), color="series2", width=0.9)

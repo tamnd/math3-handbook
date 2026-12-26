@@ -37,11 +37,11 @@ The drift is Lipschitz, and $\lvert \sigma \sqrt{\lvert x \rvert} - \sigma \sqrt
 
 Does the solution reach $0$? Look for $s$ on $(0, \infty)$ with $\mathcal{L} s = 0$, that is $\frac12 \sigma^2 x \, s''(x) + \kappa(\theta - x) s'(x) = 0$. With $\nu = 2\kappa\theta/\sigma^2$ its solution is
 $$ s'(x) = x^{-\nu} e^{2\kappa x/\sigma^2} . $$
-By Itô's formula $s(X_t)$ is a local martingale while $X$ stays in $[a, b]$ with $0 < a < x < b$, so $X$ leaves it at $a$ with probability $(s(b) - s(x))/(s(b) - s(a))$. As $a \downarrow 0$ this tends to $0$ if $s(0+) = -\infty$, that is, if $\int_0 x^{-\nu} \, dx = \infty$, which means $\nu \ge 1$, or $2 \kappa \theta \ge \sigma^2$. For $\kappa = \theta = 1$ the value $\sigma = 1$ gives $\nu = 2$, and the solution never reaches $0$. The value $\sigma = 2$ gives $\nu = \frac12$, and the solution touches $0$ again and again (@fig:ssde-cir). @exr:ssde-cir-feller completes the argument.
+By Itô's formula $s(X_t)$ is a local martingale while $X$ stays in $[a, b]$ with $0 < a < x < b$, so $X$ leaves it at $a$ with probability $(s(b) - s(x))/(s(b) - s(a))$. As $a \downarrow 0$ this tends to $0$ if $s(0+) = -\infty$, that is, if $\int_0 x^{-\nu} \, dx = \infty$, which means $\nu \ge 1$, or $2 \kappa \theta \ge \sigma^2$. For $\kappa = \theta = 1$ the value $\sigma = \frac12$ gives $\nu = 8$, and the solution never reaches $0$. The value $\sigma = 2$ gives $\nu = \frac12$, and the solution touches $0$ again and again (@fig:ssde-cir). @exr:ssde-cir-feller completes the argument.
 :::
 
 ::: figure fig:ssde-cir {fig=p6-ssde-cir width=0.95}
-Paths of the equation of Cox, Ingersoll and Ross with $\kappa = \theta = 1$ from $1$ on $[0, 5]$, drawn from the exact transition law. (a) $\sigma = 1$, so $2\kappa\theta \ge \sigma^2$: the paths stay away from $0$. (b) $\sigma = 2$: the paths come down to $0$ and leave it again.
+Paths of the equation of Cox, Ingersoll and Ross with $\kappa = \theta = 1$ from $1$ on $[0, 5]$, drawn from the exact transition law. (a) $\sigma = \frac12$, so $2\kappa\theta \ge \sigma^2$: the paths stay away from $0$. (b) $\sigma = 2$: the paths come down to $0$ and leave it again.
 :::
 
 ::: check chk:ssde-yamada

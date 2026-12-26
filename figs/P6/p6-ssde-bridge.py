@@ -21,15 +21,14 @@ Z = np.random.default_rng(57).standard_normal((8, STEPS))
 P = np.zeros((8, STEPS + 1))
 VAR = [0.0]
 for k in range(STEPS):
-    t = k * H
-    r = max(1 - t - H, 0.0) / (1 - t)
+    r = (STEPS - k - 1) / (STEPS - k)
     P[:, k + 1] = r * P[:, k] + math.sqrt(H * r) * Z[:, k]
     VAR.append(r * r * VAR[-1] + H * r)
 
 assert all(abs(VAR[k] - T[k] * (1 - T[k])) < 1e-9 for k in range(0, STEPS + 1, 50))
-assert np.all(P[:, -1] == 0) and np.abs(P).max() < 1.6
+assert np.all(P[:, -1] == 0) and np.abs(P).max() < 1.3
 
-ALT = ("Eight ragged paths start at 0 at the time 0, spread out to values between about -1 and 1 near the middle, "
+ALT = ("Eight ragged paths start at 0 at the time 0, spread out to values between about -0.7 and 1.1, "
        "and are pulled back to 0 at the time 1. Two dashed arcs, symmetric about 0, reach the heights plus and "
        "minus 1 at the time one half and close at both ends; the paths stay mostly inside them.")
 
@@ -38,8 +37,8 @@ COLORS = ("series1", "series2", "series3", "series4", "series5")
 
 @figure("p6-ssde-bridge", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def bridge(c):
-    c.axes(0, 1, -1.6, 1.6, xlabel="t", ylabel="X_t", xticks=[0.25, 0.5, 0.75, 1], yticks=[-1, 0, 1], over=0.03,
-           origin=(0, -1.6), zero="")
+    c.axes(0, 1, -1.3, 1.3, xlabel="t", ylabel="X_t", xticks=[0.25, 0.5, 0.75, 1], yticks=[-1, 0, 1], over=0.03,
+           origin=(0, -1.3), zero="")
     c.path([(0, 0), (1, 0)], color="muted", width=0.3)
     for i, p in enumerate(P):
         c.curve(thin(T, p, 250), color=COLORS[i % 5], width=0.45)

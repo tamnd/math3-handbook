@@ -30,8 +30,8 @@ assert -5 < X.min() and X.max() < 5
 
 ALT = ("Thirteen ragged curves start at the evenly spaced points from -3 to 3 at the time 0. The curves from the "
        "positive starts climb and gather in a narrow bundle near the dashed level pi, those from the negative starts "
-       "gather near the dashed level minus pi, and the curve from 0 drifts away to join one bundle. The curves come "
-       "close but never cross.")
+       "gather near the dashed level minus pi, and the curve from 0 rises slowly and joins the upper bundle. The "
+       "curves come close but never cross.")
 
 COLORS = ("series1", "series2", "series3", "series4", "series5")
 
