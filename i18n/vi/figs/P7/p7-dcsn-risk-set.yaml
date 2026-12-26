@@ -1,3 +1,5 @@
-# The labels of figs/P7/p7-dcsn-risk-set.py in Vietnamese.
+# Labels and alt text of figs/P7/p7-dcsn-risk-set.py in Vietnamese.
 '(a)~chances 1/3 and 2/3': '(a)~xác suất 1/3 và 2/3'
 '(b)~chances 1/2 and 3/4': '(b)~xác suất 1/2 và 3/4'
+alt:
+  p7-dcsn-risk-set: "Hai hình vuông đơn vị, trong mỗi hình có một tập lồi tô màu với tám đỉnh, nối các điểm (1, 0) và (0, 1). Một hình vuông nhỏ có một đỉnh tại 0 chạm tập tô màu từ phía dưới, và một đường thẳng đi qua giữa hai tập. (a) Chúng chạm nhau tại một đỉnh của tập, ở 0.26 trên đường chéo. (b) Chúng chạm nhau ở bên trong một cạnh, ở 0.34."

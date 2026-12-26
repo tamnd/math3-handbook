@@ -1,7 +1,7 @@
 ---
 title: Định lý Cauchy
 source: content/A3-groups/04-group-actions/07-act-cauchy.md
-source_hash: "547f965a"
+source_hash: "a0d50252"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ |X^{\mathbb{Z}/p}| \equiv |X| = |G|^{p - 1} \equiv 0 \pmod p , $$
 vì $p$ chia hết $|G|$ và $p - 1 \geq 1$. Một bộ được phép xoay giữ cố định khi và chỉ khi $a_1 = a_2 = \dots = a_p$, nên các điểm bất động là các bộ $(a, \dots, a)$ với $a^p = e$. Bộ $(e, \dots, e)$ là một trong số đó. Vì số các bộ này là một bội của $p$, có ít nhất $p - 1 \geq 1$ bộ khác, và mỗi bộ cho một phần tử $a \neq e$ với $a^p = e$. Cấp của nó chia hết $p$ và khác 1, nên bằng $p$.
 :::
 
+::: lean thm:act-cauchy
+:::
+
 ::: example ex:act-cauchy-s3 (Phép đếm trong S3)
 Cho $G = S_3$, có cấp 6.
 
@@ -48,6 +51,9 @@ Một nhóm hữu hạn $G$ là một $p$-nhóm khi và chỉ khi cấp của m�
 
 ::: proof
 Nếu $|G| = p^k$ thì cấp của mọi phần tử chia hết $p^k$ theo @cor:cos-order-divides, nên nó là một lũy thừa của $p$. Ngược lại, nếu một số nguyên tố $q \neq p$ chia hết $|G|$ thì theo @thm:act-cauchy sẽ có một phần tử cấp $q$, mà cấp đó không phải là lũy thừa của $p$.
+:::
+
+::: lean cor:act-p-group-orders
 :::
 
 Định lý Cauchy cho các nhóm con cyclic cấp $p$. Chương 5 đi xa hơn nhiều. Khi $p^k$ là lũy thừa lớn nhất của $p$ chia hết $|G|$, các định lý Sylow cho các nhóm con cấp $p^k$. Chúng đếm các nhóm con này bằng cùng một công cụ, các điểm bất động của một $p$-nhóm modulo $p$.

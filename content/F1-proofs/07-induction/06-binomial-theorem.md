@@ -14,6 +14,9 @@ $$ \binom{n}{0} = 1, \qquad \binom{0}{k + 1} = 0, \qquad \binom{n + 1}{k + 1} = 
 We read $\binom{n}{k}$ as "$n$ choose $k$". The third equation is Pascal's rule.
 :::
 
+::: lean def:binomial-coefficient
+:::
+
 Written in rows, the binomial coefficients make **Pascal's triangle**, @fig:pascal-triangle: row $n$ lists $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, and each inner entry is the sum of the two entries above it.
 
 ::: figure fig:pascal-triangle {fig=f1-pascal-triangle width=0.64}
@@ -40,6 +43,9 @@ For $0 \leq k \leq n$,
 $$ \binom{n}{k} = \frac{n!}{k! \, (n - k)!} . $$
 :::
 
+::: lean prop:ind-choose-factorial
+:::
+
 For example, $\binom{5}{2} = 120 / (2 \cdot 6) = 10$, as in the triangle.
 
 ::: proof
@@ -54,6 +60,9 @@ The formula is good for computing one coefficient, and it shows the symmetry $\b
 
 ::: proposition prop:ind-choose-subsets (Counting subsets)
 For $n, k \in \mathbb{N}$, the set $\{1, 2, \dots, n\}$ has $\binom{n}{k}$ subsets with $k$ elements.
+:::
+
+::: lean prop:ind-choose-subsets
 :::
 
 For example, the subsets of $\{1, 2, 3, 4\}$ with 2 elements are $\{1, 2\}$, $\{1, 3\}$, $\{1, 4\}$, $\{2, 3\}$, $\{2, 4\}$ and $\{3, 4\}$, and $\binom{4}{2} = 6$. This is the reason for the reading "$n$ choose $k$": $\binom{n}{k}$ counts the ways to choose $k$ things from $n$.
@@ -71,6 +80,9 @@ This proof uses the size of a finite set as you know it from counting. Chapter 1
 ::: theorem thm:binomial-theorem (The binomial theorem)
 Let $a$ and $b$ be real numbers. For each $n \in \mathbb{N}$,
 $$ (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^k b^{n-k} . $$
+:::
+
+::: lean thm:binomial-theorem
 :::
 
 For $n = 4$ the sum is $b^4 + 4ab^3 + 6a^2b^2 + 4a^3b + a^4$, which is the expansion at the start of the section.
@@ -95,6 +107,9 @@ For each $n \in \mathbb{N}$, $\sum_{k=0}^{n} \binom{n}{k} = 2^n$, and for each $
 
 ::: proof
 Put $a = b = 1$ in @thm:binomial-theorem for the first sum, and $a = -1$, $b = 1$ for the second; for $n \geq 1$ the left side is $0^n = 0$.
+:::
+
+::: lean cor:ind-row-sums
 :::
 
 The first sum also counts: by @prop:ind-choose-subsets it is the number of all subsets of $\{1, \dots, n\}$, so a set with $n$ elements has $2^n$ subsets. This is @prop:sets-power-set-size of Chapter 4, now with a proof by induction. The second sum says that a set with at least one element has as many subsets of even size as of odd size. Check it on row 4: $1 + 6 + 1 = 4 + 4$.

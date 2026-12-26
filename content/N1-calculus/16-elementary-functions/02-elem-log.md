@@ -9,6 +9,9 @@ The **natural logarithm** $\ln : (0, \infty) \to \mathbb{R}$ is the inverse of $
 $$ \exp(\ln y) = y \quad\text{for } y > 0, \qquad \ln(\exp x) = x \quad\text{for all real } x . $$ {#eq:elem-log-inverse}
 :::
 
+::: lean def:log
+:::
+
 The definition is sound. $\exp$ is strictly increasing (@prop:elem-exp-positive), so it is injective, and its image is $(0, \infty)$ (@prop:elem-exp-image). So each $y > 0$ is $\exp x$ for exactly one $x$. By @thm:continuous-inverse, $\ln$ is continuous and strictly increasing on $(0, \infty)$. Its graph is the mirror image of the graph of $\exp$ in the line $y = x$, as @fig:elem-exp-log shows. Since $\exp 0 = 1$ and $\exp 1 = e$, we get $\ln 1 = 0$ and $\ln e = 1$.
 
 Many books write $\log$ for $\ln$. In this book $\ln$ is the natural logarithm, and a logarithm to another base carries the base, as $\log_{10}$.
@@ -50,6 +53,9 @@ $\exp$ is differentiable and strictly increasing, with $\exp' = \exp > 0$ everyw
 $$ \ln' y = \frac{1}{\exp'(x)} = \frac{1}{\exp x} = \frac{1}{y} . $$
 :::
 
+::: lean thm:elem-log-derivative
+:::
+
 With the chain rule (@thm:chain-rule) we get, for a differentiable $f$ with $f > 0$,
 $$ (\ln f)' = \frac{f'}{f} . $$ {#eq:elem-log-diff}
 For example $(\ln(1 + x^2))' = 2x/(1 + x^2)$. The quotient $f'/f$ is the *relative* rate of change of $f$. For $f = \exp$ it is 1 everywhere: the exponential function grows by the same fraction of itself in each unit of $x$.
@@ -65,6 +71,9 @@ $$ \ln x = \int_1^x \frac{dt}{t} . $$ {#eq:elem-log-integral}
 
 ::: proof
 The function $1/t$ is continuous on $(0, \infty)$. By @thm:ftc-first, $L(x) = \int_1^x dt/t$ is differentiable with $L'(x) = 1/x$. By @thm:elem-log-derivative, $\ln' x = 1/x$ as well. So $(L - \ln)' = 0$ on the interval $(0, \infty)$, and by @prop:zero-derivative-constant, $L - \ln$ is a constant. At $x = 1$ both are 0, so the constant is 0.
+:::
+
+::: lean prop:elem-log-integral
 :::
 
 So $\ln 2$ is the area under the hyperbola $y = 1/t$ between $t = 1$ and $t = 2$, as in @fig:elem-log-area. The rule $\ln 3 = \ln 2 + \ln \tfrac32$ says that the area from 1 to 3 is the area from 1 to 2 plus the area from 2 to 3. That the area from 2 to 3 equals the area from 1 to $\tfrac32$ is a fact about the hyperbola: the substitution $t = 2s$ (@thm:substitution) turns one into the other.

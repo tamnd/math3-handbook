@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.21pt" height="137.08pt" viewBox="0 0 375.21 137.08">
 <!-- figure p7-dcsn-blyth from figs/P7/p7-dcsn-blyth.py, function blyth; fig:dcsn-blyth -->
-<metadata id="m3-figure">{"name": "p7-dcsn-blyth", "source": "figs/P7/p7-dcsn-blyth.py", "function": "blyth", "labels": ["fig:dcsn-blyth"], "sha256": "0cc5cd457547fc596723bba9c73b85526f64998b0b4630b7435f05188e810f4b", "alt": "(a) A thick horizontal line at the height 1 and three parabolas with the lowest points at 0, at the heights 0.25, 0.64 and 0.89. The parabolas cross the line, and the flattest one crosses it farthest from 0. (b) Two curves over j from 0 to 64: the dashed one rises toward the dotted height 2, and the solid one has a top of 1/2 at j = 1 and falls slowly."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dcsn-blyth", "source": "figs/P7/p7-dcsn-blyth.py", "function": "blyth", "labels": ["fig:dcsn-blyth"], "sha256": "0cc5cd457547fc596723bba9c73b85526f64998b0b4630b7435f05188e810f4b", "alt": "(a) Một đường đậm nằm ngang ở độ cao 1 và ba parabol có điểm thấp nhất tại 0, ở các độ cao 0.25, 0.64 và 0.89. Các parabol cắt đường nằm ngang, và parabol thoải nhất cắt nó ở xa 0 nhất. (b) Hai đường cong theo j từ 0 đến 64: đường nét đứt tăng về phía độ cao 2 vẽ bằng nét chấm, còn đường nét liền có đỉnh ở độ cao 1/2 tại j = 1 và giảm chậm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

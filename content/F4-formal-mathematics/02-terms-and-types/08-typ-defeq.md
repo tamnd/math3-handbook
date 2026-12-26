@@ -67,6 +67,9 @@ theorem F4.zero_add' (n : ℕ) : 0 + n = n := by
 ```
 :::
 
+::: lean prop:typ-zero-add
+:::
+
 In the step of the term proof, `congrArg (· + 1) ih` has the type `0 + k + 1 = k + 1`, and the goal is `0 + (k + 1) = k + 1`. The two types differ, but they are definitionally equal, so the kernel accepts the term. Much of the work of a proof assistant goes into such checks.
 
 ## Two kinds of equality

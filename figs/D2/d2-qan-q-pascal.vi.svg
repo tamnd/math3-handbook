@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.33pt" height="102.35pt" viewBox="0 0 374.33 102.35">
 <!-- figure d2-qan-q-pascal from figs/D2/d2-qan-q-pascal.py, function pascal; fig:qan-q-pascal -->
-<metadata id="m3-figure">{"name": "d2-qan-q-pascal", "source": "figs/D2/d2-qan-q-pascal.py", "function": "pascal", "labels": ["fig:qan-q-pascal"], "sha256": "84d76f6b21cf89a69f72baf955c349b3f472abd4e737e9f50764a858c182d7db", "alt": "A triangle of seven rows. Row n holds the Gaussian binomial coefficients for k from 0 to n, each written as its string of coefficients. Row 4 reads 1, 1111, 11211, 1111, 1. Row 6 reads 1, 111111, 112232211, 1123333211, 112232211, 111111, 1. The entries 1111 and 11211 of row 4 and 112221 of row 5 are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "d2-qan-q-pascal", "source": "figs/D2/d2-qan-q-pascal.py", "function": "pascal", "labels": ["fig:qan-q-pascal"], "sha256": "5adccf477640a1779e86eac57583626d34634b455ef104c4e6edc58c9c0fcb86", "alt": "A triangle of seven rows. Row n holds the Gaussian binomial coefficients for k from 0 to n, each written as its string of coefficients. Row 4 reads 1, 1111, 11211, 1111, 1. Row 6 reads 1, 111111, 112232211, 1123333211, 112232211, 111111, 1. The first 1111 and the 11211 of row 4 and the first 1122211 of row 5 are coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

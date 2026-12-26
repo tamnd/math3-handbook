@@ -1,0 +1,8 @@
+# The labels of figs/F9/f9-fpax-syntax.py in Vietnamese.
+'ax': 'ax'
+'allE': 'allE'
+'impE': 'impE'
+'impI': 'impI'
+'allI': 'allI'
+alt:
+  f9-fpax-syntax: "Một phép suy dẫn dưới dạng một cây có bảy hộp. Hai lá ở trên cùng có quy tắc ax: ở bên trái là “với mọi x, x không thuộc x”, và ở bên phải là “với mọi y, y thuộc x”. Dưới mỗi lá là một hộp với quy tắc allE: “x không thuộc x” ở bên trái, và “x thuộc x” ở bên phải. Hai hộp này gặp nhau trong một hộp có ký hiệu của mâu thuẫn và quy tắc impE. Bên dưới là “không phải với mọi y, y thuộc x”, với quy tắc impI. Hộp dưới cùng là “với mọi x, không phải với mọi y, y thuộc x”, với quy tắc allI."

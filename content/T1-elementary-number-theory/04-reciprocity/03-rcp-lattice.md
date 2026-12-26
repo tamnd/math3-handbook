@@ -15,6 +15,9 @@ $$
 Count the $hk$ lattice points $(x, y)$ of the rectangle $1 \leq x \leq h$, $1 \leq y \leq k$. None lies on the diagonal $py = qx$, since $p \mid qx$ would force $p \mid x$, and $0 < x < p$. A point lies below the diagonal when $y < qx/p$. For a fixed $x$, these are the $y$ with $1 \leq y \leq \lfloor qx/p \rfloor$, and all of them are in the rectangle, since $qx/p < q/2$ gives $\lfloor qx/p \rfloor \leq k$. So the first sum counts the points below the diagonal. In the same way, with the roles of $x$ and $y$ exchanged, the second sum counts the points above it.
 :::
 
+::: lean prop:rcp-lattice-count
+:::
+
 @fig:rcp-lattice-counts shows the count for $p = 5$ and $q = 7$: 3 points below, 3 above, and $2 \cdot 3 = 6$ in all.
 
 ::: figure fig:rcp-lattice-counts {fig=t1-rcp-lattice-counts width=0.5}

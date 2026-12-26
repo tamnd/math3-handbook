@@ -26,6 +26,9 @@ If $\mathbf{x}$ and $\mathbf{y}$ solve $A\mathbf{x} = \mathbf{0}$, then so do $\
 By @prop:mulvec-linear, $A(\mathbf{x} + \mathbf{y}) = A\mathbf{x} + A\mathbf{y} = \mathbf{0} + \mathbf{0} = \mathbf{0}$ and $A(c\mathbf{x}) = c(A\mathbf{x}) = c\mathbf{0} = \mathbf{0}$.
 :::
 
+::: lean prop:homogeneous-closed
+:::
+
 So the solutions of a homogeneous system form a set that contains $\mathbf{0}$ and is closed under sums and multiples. Chapter 4 calls such a set a subspace, and this one the null space of $A$. A system with a nonzero right side has no such property. The solutions of $x + 2y = 4$ in @fig:particular-plus-null do not contain $\mathbf{0}$, and the sum of the solutions $(4, 0)$ and $(0, 2)$ is $(4, 2)$, which is not a solution.
 
 ## More unknowns than equations

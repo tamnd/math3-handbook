@@ -14,6 +14,9 @@ Three divergent sequences for $n = 1$ to 20. (a) $(-1)^n$ is bounded and has no 
 A sequence $(a_n)$ **tends to infinity** if for every $M \in \mathbb{R}$ there is an $N$ such that $a_n > M$ for all $n \ge N$. We write $a_n \to \infty$ or $\lim_{n \to \infty} a_n = \infty$. The sequence tends to $-\infty$ if $-a_n \to \infty$.
 :::
 
+::: lean def:tends-to-infinity
+:::
+
 The definition has the same form as @def:sequence-limit. The band $\lvert a_n - L \rvert < \varepsilon$ becomes the half-line $a_n > M$, and the challenger now picks a height $M$ in place of a width $\varepsilon$. A sequence that tends to infinity is unbounded, so it diverges by @prop:convergent-bounded. The notation $\lim a_n = \infty$ does not make $\infty$ a real number; it is a short way to say which kind of divergence occurs.
 
 ::: example ex:seq-infinity-proofs (Proofs with heights)
@@ -55,6 +58,9 @@ Let $a_n \to \infty$.
 1. Let $b_n \ge K$ for all $n$. Given $M$, take $N$ with $a_n > M - K$ for $n \ge N$. Then $a_n + b_n > M$ for $n \ge N$. A convergent sequence is bounded (@prop:convergent-bounded), and a sequence that tends to infinity has only finitely many terms below 0, so in both cases $(b_n)$ is bounded below.
 2. Given $M > 0$, take $N \ge N_0$ with $a_n > M/c$ for $n \ge N$. Then $a_n b_n > (M/c) c = M$. If $b_n \to b > 0$, take $\varepsilon = b/2$; from some $N_0$ on we have $b_n > b/2 = c$.
 3. Given $M$, the $N$ that works for $(a_n)$ also works for $(b_n)$.
+:::
+
+::: lean prop:seq-infinity-rules
 :::
 
 There is no rule for $\infty - \infty$ or for $0 \cdot \infty$. With $a_n = n$ the differences $(n + c) - n = c$, $n^2 - n$ and $n - n^2$ tend to $c$, to $\infty$ and to $-\infty$. The products $(1/n) \cdot n^2$, $(1/n^2) \cdot n$ and $(c/n) \cdot n$ tend to $\infty$, to 0 and to $c$. Such forms are called indeterminate: the limits of the parts do not decide the limit of the result.

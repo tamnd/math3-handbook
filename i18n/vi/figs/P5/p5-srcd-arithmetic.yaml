@@ -1,0 +1,4 @@
+# The labels of figs/P5/p5-srcd-arithmetic.py in Vietnamese.
+'$\text{start}$': '$\text{đầu}$'
+alt:
+  p5-srcd-arithmetic: "Bốn thanh dài bằng nhau, thanh này ở dưới thanh kia. Mỗi thanh được cắt theo tỉ lệ 0.6, 0.3 và 0.1 thành các đoạn cho a, b và c. Các hàng là khoảng từ 0 đến 1, khoảng của a từ 0 đến 0.6, của ab từ 0.36 đến 0.54, và của aba từ 0.36 đến 0.468. Các đoạn được tô màu là a, b, a và c. Các đường mảnh nối các đầu mút của một đoạn được tô màu với các đầu mút của thanh tiếp theo. Dưới thanh cuối cùng, một thanh ngắn và đậm với từ 01110110 nằm dưới đoạn c được tô màu."

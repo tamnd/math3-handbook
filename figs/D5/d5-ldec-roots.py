@@ -52,10 +52,10 @@ assert sorted(LIST) == [(1, 2, 0), (1, 2, 3), (4, 0, 1)]
 POS = {(): (3.6, 0), (1,): (1, -1), (4,): (3.4, -1), (5,): (5.2, -1), (0,): (7, -1), (1, 2): (1, -2), (4, 0): (3.4, -2),
        (5, 0): (5.2, -2), (1, 2, 0): (0.1, -3), (1, 2, 3): (1.9, -3), (4, 0, 1): (3.4, -3), (5, 0, 0): (5.2, -3)}
 assert set(POS) == set(NODES)
-ALT = ("A tree with the root on top. The root has the children 1, 4, 5 and 0. The child 0 has no children. The child 1 has "
-       "the child 2, with the leaves 0 and 3. The child 4 has the child 0 with the leaf 1. The child 5 has the child 0 "
-       "with the leaf 0. Under the first three leaves are the polynomials 1 + 2x, 1 + 2x + 3x^2 and 4 + x^2, and under "
-       "the last the word no.")
+ALT = ("A tree with the root on top. The root has the children 1, 4, 5 and 0. The child 0 has no children. The child "
+       "1 has the child 2, with the leaves 0 and 3. The child 4 has the child 0 with the leaf 1. The child 5 has the "
+       "child 0 with the leaf 0. Under the first three leaves are the polynomials 1 + 2x, 1 + 2x + 3x^2 and 4 + x^2, "
+       "and under the last the words fails the test. Under the child 0 of the root stand the words no root.")
 NAMES = {(1, 2, 0): "1 + 2x", (1, 2, 3): "1 + 2x + 3x^2", (4, 0, 1): "4 + x^2"}
 
 

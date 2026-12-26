@@ -1,0 +1,12 @@
+key: rissanen1984
+type: article
+authors: [Jorma Rissanen]
+title: 'Universal coding, information, prediction, and estimation'
+journal: IEEE Transactions on Information Theory
+volume: 30
+number: 4
+year: 1984
+pages: 629-636
+doi: 10.1109/TIT.1984.1056936
+open: false
+note: Proves a lower bound of half a logarithm for each parameter of a class of models.

@@ -8,6 +8,9 @@ The series $\sum_{k \ge 1} x^k/k^2$ converges at each $x \in [-1, 1]$ by @thm:co
 Let $u_k : D \to \mathbb{R}$ for $k \ge 1$. The **series of functions** $\sum_{k \ge 1} u_k$ is the sequence of its partial sums $s_n = u_1 + \cdots + u_n$. It converges pointwise, or uniformly, on $D$ when $(s_n)$ does, and its sum is the limit $f = \lim s_n$, written $f(x) = \sum_{k=1}^\infty u_k(x)$.
 :::
 
+::: lean def:fs-series-of-functions
+:::
+
 This repeats @def:series-converges at each point, and it adds uniform convergence. The Cauchy criterion of @prop:uniform-cauchy turns into a test that needs only a series of numbers.
 
 ::: theorem thm:weierstrass-m-test (Weierstrass M-test)
@@ -37,6 +40,9 @@ Let $u_k$ be continuous on $[a, b]$, with $|u_k| \le M_k$ on $[a, b]$ and $\sum 
 
 ::: proof
 Each partial sum $s_n$ is continuous by @thm:continuity-algebra, and $s_n \to f$ uniformly by @thm:weierstrass-m-test. Part 1 follows from @thm:uniform-limit-continuous and @thm:uniform-limit-integral, since $\int_a^b s_n = \sum_{k=1}^n \int_a^b u_k$ by the linearity of the integral. For part 2, the series $\sum u_k'$ converges uniformly by the M-test, so $s_n' = \sum_{k \le n} u_k'$ converges uniformly, and $(s_n(a))$ converges. @thm:uniform-limit-derivative gives the rest.
+:::
+
+::: lean cor:fs-termwise
 :::
 
 ::: example ex:fs-m-test (Using the M-test)

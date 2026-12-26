@@ -1,7 +1,7 @@
 ---
 title: Tích trong
 source: content/A1-linear-algebra/10-orthogonality/01-inner-products.md
-source_hash: "e0cfb6b1"
+source_hash: "c51b3c09"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Cho $V$ là một không gian vectơ thực. Một **tích trong** trên $V$ gá
 3. $\langle \mathbf{v}, \mathbf{v} \rangle \ge 0$, và $\langle \mathbf{v}, \mathbf{v} \rangle = 0$ chỉ khi $\mathbf{v} = \mathbf{0}$ (tính dương).
 :::
 
+::: lean def:inner-product
+:::
+
 Quy tắc 2 đòi hỏi tính tuyến tính ở vị trí thứ nhất. Tính đối xứng chuyển nó sang vị trí thứ hai: $\langle \mathbf{u}, \mathbf{v} + \mathbf{w} \rangle = \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{u}, \mathbf{w} \rangle$ và $\langle \mathbf{u}, c\mathbf{v} \rangle = c \langle \mathbf{u}, \mathbf{v} \rangle$. Với $c = 0$, quy tắc 2 cho $\langle \mathbf{0}, \mathbf{v} \rangle = 0$ với mọi $\mathbf{v}$.
 
 ::: definition def:inner-product-space (Không gian tích trong)
 Một **không gian tích trong** là một không gian vectơ thực $V$ cùng với một tích trong trên $V$. Độ dài của một vectơ $\mathbf{v}$ là $\lVert \mathbf{v} \rVert = \sqrt{\langle \mathbf{v}, \mathbf{v} \rangle}$, khoảng cách từ $\mathbf{u}$ đến $\mathbf{v}$ là $\lVert \mathbf{u} - \mathbf{v} \rVert$, và $\mathbf{u}$ và $\mathbf{v}$ là [[orthogonal]] khi $\langle \mathbf{u}, \mathbf{v} \rangle = 0$.
+:::
+
+::: lean def:inner-product-space
 :::
 
 Độ dài còn được gọi là [chuẩn]{.idx} của $\mathbf{v}$. Tính dương bảo đảm căn bậc hai tồn tại, và nó làm cho $\mathbf{0}$ là vectơ duy nhất có độ dài 0. Một vectơ có độ dài 1 là một [[unit-vector|vectơ đơn vị]], và với $\mathbf{v} \neq \mathbf{0}$, vectơ $\mathbf{v} / \lVert \mathbf{v} \rVert$ là một vectơ đơn vị, vì $\lVert c\mathbf{v} \rVert = \sqrt{c^2 \langle \mathbf{v}, \mathbf{v} \rangle} = |c| \, \lVert \mathbf{v} \rVert$.
@@ -70,6 +76,9 @@ Cho $\mathbf{u}$ và $\mathbf{v}$ là các vectơ của một không gian tích 
 Theo tính tuyến tính ở từng vị trí và tính đối xứng,
 $$ \langle \mathbf{u} + \mathbf{v}, \mathbf{u} + \mathbf{v} \rangle = \langle \mathbf{u}, \mathbf{u} \rangle + \langle \mathbf{u}, \mathbf{v} \rangle + \langle \mathbf{v}, \mathbf{u} \rangle + \langle \mathbf{v}, \mathbf{v} \rangle = \lVert \mathbf{u} \rVert^2 + 2\langle \mathbf{u}, \mathbf{v} \rangle + \lVert \mathbf{v} \rVert^2 . $$
 Nếu $\langle \mathbf{u}, \mathbf{v} \rangle = 0$ thì số hạng ở giữa bằng 0.
+:::
+
+::: lean prop:orth-pythagoras
 :::
 
 ::: theorem thm:orth-cauchy-schwarz (Bất đẳng thức Cauchy-Schwarz trong không gian tích trong)

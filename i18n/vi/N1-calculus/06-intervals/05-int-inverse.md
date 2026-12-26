@@ -1,7 +1,7 @@
 ---
 title: Hàm đơn điệu và hàm ngược của chúng
 source: content/N1-calculus/06-intervals/05-int-inverse.md
-source_hash: "ab4c7e3b"
+source_hash: "051cd977"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép lấy căn bậc hai làm ngược lại phép bình phương: với $x \g
 
 ::: definition def:strictly-monotone (Hàm đơn điệu ngặt)
 Cho $f : D \to \mathbb{R}$. Hàm $f$ là **tăng ngặt** trên $D$ khi $x < y$ kéo theo $f(x) < f(y)$ với mọi $x, y \in D$, và là **giảm ngặt** khi $x < y$ kéo theo $f(x) > f(y)$. Hàm $f$ là đơn điệu ngặt khi nó tăng ngặt hoặc giảm ngặt.
+:::
+
+::: lean def:strictly-monotone
 :::
 
 Một hàm đơn điệu ngặt là đơn ánh: $x \ne y$ kéo theo $f(x) \ne f(y)$. Vì vậy nó có hàm ngược $f^{-1}$, xác định trên ảnh $f(D)$ bởi $f^{-1}(v) = x$ khi $f(x) = v$. Trên đồ thị, hàm ngược đổi chỗ hai tọa độ: điểm $(a, f(a))$ trên đồ thị của $f$ là điểm $(f(a), a)$ trên đồ thị của $f^{-1}$. @fig:int-inverse vẽ ảnh đối xứng này qua đường thẳng $y = x$.
@@ -45,6 +48,9 @@ Cho $f$ liên tục và tăng ngặt trên một khoảng $I$, và đặt $J = f
 $J$ là một khoảng theo @cor:int-image-interval. Đặt $g = f^{-1}$. Nếu $u < v$ trong $J$ và $g(u) \ge g(v)$, thì $u = f(g(u)) \ge f(g(v)) = v$, vì $f$ tăng; điều này sai, nên $g$ tăng ngặt.
 
 Cho $v \in J$, $c = g(v)$ và $\varepsilon > 0$. Trước hết giả sử $c$ không phải là một đầu mút của $I$. Chọn $\eta$ với $0 < \eta \le \varepsilon$ và $c \pm \eta \in I$. Khi đó $f(c - \eta) < v < f(c + \eta)$. Gọi $\delta$ là số nhỏ hơn trong hai số $v - f(c - \eta)$ và $f(c + \eta) - v$. Với $u \in J$ thỏa mãn $|u - v| < \delta$, ta có $f(c - \eta) < u < f(c + \eta)$. Vì $g$ tăng nên $c - \eta < g(u) < c + \eta$, do đó $|g(u) - g(v)| < \varepsilon$. Nếu $c$ là đầu mút trái của $I$ thì $v$ là đầu mút trái của $J$; khi đó chỉ dùng $c + \eta$ và $\delta = f(c + \eta) - v$. Với đầu mút phải, lập luận tương tự. Với $f$ giảm, áp dụng điều này cho $-f$.
+:::
+
+::: lean thm:continuous-inverse
 :::
 
 ::: example ex:int-roots-inverse (Căn và lôgarit)

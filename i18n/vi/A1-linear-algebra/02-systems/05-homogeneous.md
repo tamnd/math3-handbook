@@ -1,7 +1,7 @@
 ---
 title: Hệ thuần nhất
 source: content/A1-linear-algebra/02-systems/05-homogeneous.md
-source_hash: "75764458"
+source_hash: "500909d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Nếu $\mathbf{x}$ và $\mathbf{y}$ là nghiệm của $A\mathbf{x} = \mathbf{0}
 
 ::: proof
 Theo @prop:mulvec-linear, $A(\mathbf{x} + \mathbf{y}) = A\mathbf{x} + A\mathbf{y} = \mathbf{0} + \mathbf{0} = \mathbf{0}$ và $A(c\mathbf{x}) = c(A\mathbf{x}) = c\mathbf{0} = \mathbf{0}$.
+:::
+
+::: lean prop:homogeneous-closed
 :::
 
 Vậy tập nghiệm của một hệ thuần nhất chứa $\mathbf{0}$ và đóng với phép cộng và phép nhân với số. Chương 4 gọi một tập như vậy là một không gian con, và gọi tập này là không gian null của $A$. Một hệ có vế phải khác không không có tính chất đó. Tập nghiệm của $x + 2y = 4$ trong @fig:particular-plus-null không chứa $\mathbf{0}$, và tổng của hai nghiệm $(4, 0)$ và $(0, 2)$ là $(4, 2)$, không phải là nghiệm.

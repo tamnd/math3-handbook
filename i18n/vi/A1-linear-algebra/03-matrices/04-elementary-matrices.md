@@ -1,7 +1,7 @@
 ---
 title: Ma trận sơ cấp
 source: content/A1-linear-algebra/03-matrices/04-elementary-matrices.md
-source_hash: "cb8ecdc2"
+source_hash: "14dc6e7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **ma trận sơ cấp** cỡ $n \times n$ là ma trận nhận được t�
 3. $E_{ij}(c)$, nhận từ $I$ bằng $R_i \to R_i + cR_j$ với $i \neq j$.
 :::
 
+::: lean def:elementary-matrix
+:::
+
 Với $n = 3$, ba ví dụ là
 $$ P_{12} = \begin{bmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \qquad D_2(5) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 5 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \qquad E_{31}(-2) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ -2 & 0 & 1 \end{bmatrix}. $$
 
@@ -25,6 +28,9 @@ Cho $A$ là ma trận cỡ $n \times p$, và cho $E$ là ma trận sơ cấp mà
 
 ::: proof
 Theo cách nhìn tích theo hàng, hàng $i$ của $EA$ là hàng $i$ của $E$ nhân với $A$. Đó là tổ hợp của các hàng của $A$ với hệ số là các phần tử của hàng $i$ của $E$. Với một hàng $i$ mà phép biến đổi không thay đổi, hàng $i$ của $E$ là $\mathbf{e}_i$, và hàng $i$ của $EA$ là hàng $i$ của $A$. Với phép đổi chỗ, hàng $i$ của $P_{ij}$ là $\mathbf{e}_j$, nên hàng $i$ của $P_{ij}A$ là hàng $j$ của $A$, và ngược lại. Với $D_i(c)$, hàng $i$ của $D_i(c)$ là $c\mathbf{e}_i$, cho ta $c$ nhân hàng $i$ của $A$. Với $E_{ij}(c)$, hàng $i$ là $\mathbf{e}_i + c\mathbf{e}_j$, cho ta hàng $i$ của $A$ cộng $c$ nhân hàng $j$ của $A$.
+:::
+
+::: lean prop:row-operation-product
 :::
 
 Vậy để thực hiện một phép biến đổi hàng, ta nhân bên trái với ma trận sơ cấp của nó. Phép nhân bên phải thì tác động lên các cột: $AE$ là kết quả của cùng phép biến đổi đó trên các cột của $A$. Với $E_{ij}(c)$, vai trò của $i$ và $j$ được đổi cho nhau.

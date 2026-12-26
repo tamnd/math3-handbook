@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản của số học
 source: content/F1-proofs/09-primes-congruences/03-unique-factorization.md
-source_hash: "5330e7ac"
+source_hash: "97025795"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $n = p_1^{a_1} \cdots p_r^{a_r}$. Một số nguyên dương $d$ chia hết 
 
 ::: proof
 Nếu $d$ có dạng này thì $n = d \cdot p_1^{a_1 - b_1} \cdots p_r^{a_r - b_r}$, nên $d \mid n$. Ngược lại, cho $n = de$. Đặt các phân tích ra thừa số nguyên tố của $d$ và $e$ cạnh nhau. Gộp lại, chúng tạo thành một phân tích ra thừa số nguyên tố của $n$, và theo tính duy nhất, đó chính là phân tích của $n$. Vậy mỗi số nguyên tố của $d$ là một trong các số $p_1, \dots, p_r$, và nó xuất hiện trong $d$ không nhiều lần hơn trong $n$.
+:::
+
+::: lean prop:pc-divisors
 :::
 
 Mệnh đề biến các câu hỏi về ước thành các câu hỏi về số mũ. Chẳng hạn, $360 = 2^3 \cdot 3^2 \cdot 5$ có $4 \cdot 3 \cdot 2 = 24$ ước dương, và $60 = 2^2 \cdot 3 \cdot 5$ có 12 ước, là các điểm của @fig:divisor-lattice-60. Một ước chung của $a$ và $b$ có, với mỗi số nguyên tố, số mũ không lớn hơn số nhỏ hơn trong hai số mũ. Vậy ước chung lớn nhất lấy số mũ nhỏ hơn của mỗi số nguyên tố, còn bội chung nhỏ nhất lấy số mũ lớn hơn:

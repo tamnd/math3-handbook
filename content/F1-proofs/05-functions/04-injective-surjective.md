@@ -12,6 +12,9 @@ $$ f(a) = f(a') \implies a = a' . $$
 An injective function is also called an injection, or a one-to-one function.
 :::
 
+::: lean def:injective
+:::
+
 The definition uses the contrapositive of "if $a \neq a'$ then $f(a) \neq f(a')$". The two forms say the same thing, by Chapter 3, but the form with equations is easier to use. It gives a template for a proof.
 
 - To prove that $f$ is injective: let $a, a' \in A$ with $f(a) = f(a')$, and deduce $a = a'$.
@@ -33,6 +36,9 @@ The second example shows that the domain matters. The same formula gives an inje
 
 ::: definition def:surjective (Surjective function)
 A function $f \colon A \to B$ is **surjective** if each element of $B$ is a value of $f$: for each $b \in B$ there is an $a \in A$ with $f(a) = b$. In other words, the range $f(A)$ is all of $B$. A surjective function is also called a surjection, or a function onto $B$.
+:::
+
+::: lean def:surjective
 :::
 
 The statement has the form "for all $b$ there exists $a$", and Chapter 2 tells you how to prove such a statement.
@@ -57,6 +63,9 @@ Let $f(x) = 3x + 2$ on $\mathbb{R}$ again, and let $y \in \mathbb{R}$. We want $
 A function is **bijective** if it is both injective and surjective. A bijective function is also called a bijection, or a one-to-one correspondence.
 :::
 
+::: lean def:bijective
+:::
+
 A bijection $f \colon A \to B$ pairs the elements of $A$ with the elements of $B$: each element of $B$ receives exactly one arrow. The function $f(x) = 3x + 2$ on $\mathbb{R}$ is a bijection, by @ex:fun-injective-linear and @ex:fun-surjective-linear. @fig:injective-surjective shows the four cases that can occur.
 
 ::: figure fig:injective-surjective {fig=f1-injective-surjective width=1.0}
@@ -79,12 +88,18 @@ If $f \colon A \to B$ and $g \colon B \to C$ are injective, then $g \circ f$ is 
 Let $a, a' \in A$ with $(g \circ f)(a) = (g \circ f)(a')$, that is, $g(f(a)) = g(f(a'))$. Since $g$ is injective, $f(a) = f(a')$. Since $f$ is injective, $a = a'$.
 :::
 
+::: lean prop:comp-injective
+:::
+
 ::: proposition prop:comp-surjective (A composite of surjections is surjective)
 If $f \colon A \to B$ and $g \colon B \to C$ are surjective, then $g \circ f$ is surjective.
 :::
 
 ::: proof
 Let $c \in C$. Since $g$ is surjective, there is a $b \in B$ with $g(b) = c$. Since $f$ is surjective, there is an $a \in A$ with $f(a) = b$. Then $(g \circ f)(a) = g(f(a)) = g(b) = c$.
+:::
+
+::: lean prop:comp-surjective
 :::
 
 The two proofs move in opposite directions. The proof for injections starts at $C$ and moves back to $A$, using $g$ first. The proof for surjections also starts at $C$, and it picks an element of $B$ and then of $A$. Together the two propositions give the result for bijections.

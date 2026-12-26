@@ -11,6 +11,9 @@ For a real $x > 0$, the **gamma function** is
 $$ \Gamma(x) = \int_0^\infty t^{x-1} e^{-t} \, dt . $$ {#eq:tech-gamma}
 :::
 
+::: lean def:gamma-function
+:::
+
 The integral is improper at both ends when $x < 1$, and at $\infty$ for each $x$. It converges for each $x > 0$. We split it at 1, as in @def:improper-converges. On $(0, 1]$, $0 < t^{x-1} e^{-t} \le t^{x-1}$, and $\int_0^1 t^{x-1} \, dt$ converges for $x > 0$ by part 2 of @ex:tech-power-integrals with $p = 1 - x < 1$. On $[1, \infty)$, take an integer $n \ge x + 1$. Then $t^{x+1} \le t^n$ for $t \ge 1$, and $t^n e^{-t} \to 0$ as $t \to \infty$ by @prop:exp-dominates-polynomials. So there is a $t_0$ with $t^{x+1} e^{-t} \le 1$ for $t \ge t_0$, that is $t^{x-1} e^{-t} \le t^{-2}$. The integral over $[t_0, \infty)$ converges by comparison with $t^{-2}$, and the integral over $[1, t_0]$ is an ordinary integral of a continuous function.
 
 ::: proposition prop:gamma-factorial (The gamma function extends the factorial)
@@ -58,6 +61,9 @@ $$ 1 \le \frac{W_{2n}}{W_{2n+1}} \le \frac{2n + 1}{2n} . $$
 So $W_{2n}/W_{2n+1} \to 1$ by the squeeze theorem. By @eq:tech-wallis-integrals, $W_{2n}/W_{2n+1} = \frac\pi2 / P_n$, where $P_n$ is the product in @eq:tech-wallis-product up to $k = n$. Thus $P_n \to \pi/2$.
 :::
 
+::: lean thm:wallis-product
+:::
+
 The product converges slowly. The proof gives $P_n \le \frac\pi2 \le P_n \frac{2n + 1}{2n}$, so the error after $n$ factors is at most $P_n/(2n) < \frac{\pi}{4n}$. With $n = 10$, $P_{10} \approx 1.5339$ against $\pi/2 \approx 1.5708$, an error of about $0.037$.
 
 ## Stirling's formula
@@ -85,6 +91,9 @@ $$ \frac{2^{2n} (n!)^2}{(2n)! \sqrt n} = \frac{2^{2n} s_n^2 \, n^{2n+1} e^{-2n}}
 On the other side, the product of @eq:tech-wallis-product is $P_n = \frac{2^{4n} (n!)^4}{((2n)!)^2 (2n + 1)}$. Check this by writing $\prod (2k)^2 = (2^n n!)^2$ and $\prod (2k - 1)(2k + 1) = \frac{(2n)! \, (2n + 1)!}{(2^n n!)^2}$. So
 $$ \Big( \frac{2^{2n} (n!)^2}{(2n)! \sqrt n} \Big)^2 = P_n \cdot \frac{2n + 1}{n} \to \frac\pi2 \cdot 2 = \pi . $$
 Hence $C^2/2 = \pi$, and $C = \sqrt{2\pi}$. Finally $\frac{n!}{\sqrt{2\pi n} (n/e)^n} = \frac{s_n}{\sqrt{2\pi}}$, which decreases to 1.
+:::
+
+::: lean thm:stirling
 :::
 
 ::: figure fig:tech-stirling-ratio {fig=n1-stirling-ratio width=0.9}

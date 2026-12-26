@@ -23,6 +23,9 @@ $$ |F| = \sum_{x \in X} |G_x| = \sum_{x \in X} \frac{|G|}{|G \cdot x|} . $$
 Split the last sum by orbits. An orbit $O$ has $|O|$ points, each with $|G \cdot x| = |O|$, so it adds $|G|$. Hence $|F| = |G| \cdot |X / G|$. Divide by $|G|$.
 :::
 
+::: lean thm:act-burnside
+:::
+
 Here $X/G$ stands for the set of orbits. The lemma trades a hard count, the orbits, for easy counts, the fixed points of each element. And elements in one conjugacy class have the same number of fixed points, since $X^{hgh^{-1}} = h \cdot X^g$, so you count once for each class.
 
 ::: example ex:act-burnside-grid (The grid)

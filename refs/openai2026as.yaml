@@ -1,0 +1,11 @@
+key: openai2026as
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Paths, trees and grids separate Valiant's hierarchy"
+series: "Preprint of November 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf
+open: true
+note: Claims that Valiant's classes VP and VNP are different over every field. Not refereed.

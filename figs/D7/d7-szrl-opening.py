@@ -19,10 +19,10 @@ V = list(range(60))
 assert edges(G, V, V) == 1700 and [len(g) for g in GROUPS] == [20, 20, 20]
 assert [[edges(G, a, b) for b in GROUPS] for a in GROUPS] == [[344, 207, 43], [207, 50, 326], [43, 326, 154]]
 
-ALT = ("Two square pictures with 60 rows and 60 columns of black and white cells. In the left one the black cells look "
-       "evenly spread, without a pattern. In the right one two lines across and two lines down cut the square into nine "
-       "blocks: the first block on the diagonal is nearly black, two corner blocks are nearly white, and the others "
-       "are gray.")
+ALT = ("Two square pictures with 60 rows and 60 columns of black and white cells. In the left one the black cells "
+       "look evenly spread, without a pattern. In the right one two lines across and two lines down cut the square "
+       "into nine blocks: the first block on the diagonal and the two blocks where the second and the third part "
+       "meet are nearly black, the middle block and two corner blocks are nearly white, and the other three are gray.")
 
 
 @figure("d7-szrl-opening", size=(FULL, 2.8), panels=2, alt=ALT)

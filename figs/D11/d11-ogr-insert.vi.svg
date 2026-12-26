@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.36pt" height="95.79pt" viewBox="0 0 363.36 95.79">
 <!-- figure d11-ogr-insert from figs/D11/d11-ogr-insert.py, function insert; fig:ogr-insert -->
-<metadata id="m3-figure">{"name": "d11-ogr-insert", "source": "figs/D11/d11-ogr-insert.py", "function": "insert", "labels": ["fig:ogr-insert"], "sha256": "29fd3322dd50a7183c6e7ff2c27e0fefa7570a18a8b0f44b43ff7d71df024d87", "alt": "Left: six dots p0 to p5 in a row joined by arrows to the right, and a dot v above them. Each pi has an arrow to or from v; the arrows to p0, p5, p2 and p1 are coloured. p0, p1 and p3 point to v, and v points to the others. Right: seven dots in a row, p0, p1, v, p2, p3, p4, p5, joined by arrows to the right; the arrows from p1 to v and from v to p2 are coloured."}</metadata>
+<metadata id="m3-figure">{"name": "d11-ogr-insert", "source": "figs/D11/d11-ogr-insert.py", "function": "insert", "labels": ["fig:ogr-insert"], "sha256": "3dc3799a8ebcb68f83bb9b115eacd77ec4ea883a4242b5553146cf080d3ce89d", "alt": "Left: six dots p0 to p5 in a row joined by arrows to the right, and a dot v above them. Each pi has an arrow to or from v; the arrows that join v to p0, p1, p2 and p5 are coloured. p0, p1 and p3 point to v, and v points to the others. Right: seven dots in a row, p0, p1, v, p2, p3, p4, p5, joined by arrows to the right; the arrows from p1 to v and from v to p2 are coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

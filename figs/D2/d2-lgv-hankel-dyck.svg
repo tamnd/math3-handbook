@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.62pt" height="109.43pt" viewBox="0 0 185.62 109.43">
 <!-- figure d2-lgv-hankel-dyck from figs/D2/d2-lgv-hankel-dyck.py, function hankel_dyck; fig:lgv-hankel-dyck -->
-<metadata id="m3-figure">{"name": "d2-lgv-hankel-dyck", "source": "figs/D2/d2-lgv-hankel-dyck.py", "function": "hankel_dyck", "labels": ["fig:lgv-hankel-dyck"], "sha256": "6d8841365190982cd9b3736b64efd2a13127718dc9b78eb55a74220466548547", "alt": "Four nested tents drawn on a grid of diagonal steps above a base line: a single point at the origin, and three paths that go straight up and straight down, from the points -2, -4, -6 to the points 2, 4, 6 on the base line. The paths are coloured and do not touch."}</metadata>
+<metadata id="m3-figure">{"name": "d2-lgv-hankel-dyck", "source": "figs/D2/d2-lgv-hankel-dyck.py", "function": "hankel_dyck", "labels": ["fig:lgv-hankel-dyck"], "sha256": "351bd167c762e3f33d74d722c6a1d6fd70a1dbcfa7a3e3c1fad8e6e47474503b", "alt": "Four nested tents above a base line: a single point at the origin, and three paths that go straight up and straight down, from the points -2, -4, -6 to the points 2, 4, 6 on the base line. The paths are coloured and do not touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

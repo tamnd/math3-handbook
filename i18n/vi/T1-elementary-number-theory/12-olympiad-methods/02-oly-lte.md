@@ -1,7 +1,7 @@
 ---
 title: Nâng lũy thừa
 source: content/T1-elementary-number-theory/12-olympiad-methods/02-oly-lte.md
-source_hash: "968349b9"
+source_hash: "1b1c4d2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Vì $p$ lẻ, $\frac{p-1}{2}$ là một số nguyên, nên số hạng cuối l�
 Vậy $v_p(a^n - b^n) = v_p(a - b)$ nếu $p \nmid n$, và $v_p(a^p - b^p) = v_p(a - b) + 1$. Trong trường hợp tổng quát, viết $n = p^k m$ với $p \nmid m$. Cặp $a^{p^j}, b^{p^j}$ lại thỏa các giả thiết, nên áp dụng trường hợp $n = p$ với $j = 0, \dots, k - 1$ rồi trường hợp $p \nmid m$ sẽ cộng thêm $k = v_p(n)$ vào $v_p(a - b)$.
 :::
 
+::: lean thm:oly-lte
+:::
+
 ::: figure fig:oly-lte {fig=t1-oly-lte width=0.85}
 Các cột là $v_3(2^n - (-1)^n)$ với $n = 1, \dots, 40$, được tính từ các số nguyên. Các chấm là $1 + v_3(n)$, như bổ đề dự đoán với $a = 2$, $b = -1$ và $v_3(a - b) = 1$. Cột tại $n = 27$ đạt tới 4.
 :::
@@ -40,6 +43,9 @@ Cho $a$ và $b$ là các số nguyên lẻ. Nếu $n$ lẻ, thì $v_2(a^n - b^n)
 $$
 v_2(a^n - b^n) = v_2(a - b) + v_2(a + b) + v_2(n) - 1 .
 $$
+:::
+
+::: lean thm:oly-lte-two
 :::
 
 Trường hợp lẻ suy ra như trong chứng minh ở trên, vì khi đó $S_n$ là tổng của $n$ số hạng lẻ. @exr:oly-lte-two chứng minh trường hợp chẵn từ phân tích $a^{2m} - b^{2m} = (a^m - b^m)(a^m + b^m)$. Chẳng hạn, $v_2(3^n - 1) = 1$ với $n$ lẻ và $v_2(3^n - 1) = v_2(n) + 2$ với $n$ chẵn.
