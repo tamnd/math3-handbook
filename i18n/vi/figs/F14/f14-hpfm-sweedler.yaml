@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-hpfm-sweedler.py in Vietnamese.
+alt:
+  f14-hpfm-sweedler: "Bên trái: một bảng với các hàng và các cột 1, g, x, gx. Các hàng là 1, g, x, gx; rồi g, 1, gx, x; rồi x, -gx, 0, 0; rồi gx, -x, 0, 0. Bốn ô có dấu trừ, hoặc là ô đối xứng không có dấu trừ của một ô như thế, được tô màu. Bên phải: một mặt phẳng với các mũi tên x sang phải, gx lên trên, -x sang trái và -gx xuống dưới, và bốn mũi tên cong S từ mỗi mũi tên đến mũi tên tiếp theo, ngược chiều kim đồng hồ."
