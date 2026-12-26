@@ -30,7 +30,7 @@ For $k = 0$ the mean is $s_n$, so $(C, 0)$ is convergence. For $k = 1$ it is the
 ::: example ex:smby-orders (Orders 1 and 2 for 1 - 2 + 3 - 4 + ...)
 The partial sums are $1, -1, 2, -2, 3, -3, \dots$ Their sums are $S_n^1 = 1, 0, 2, 0, 3, 0, \dots$ So $S_n^2$ is $1 + 2 + \dots + (m + 1)$ with $m = \lfloor \frac n2 \rfloor$, and
 $$ \sigma_n^2 = \frac{(m + 1)(m + 2)}{2} \cdot \frac{2}{(n + 1)(n + 2)} = \frac{(m + 1)(m + 2)}{(n + 1)(n + 2)} \to \frac14 . $$
-The series is summable $(C, 2)$ to $\frac14$, the number that we found with Abel's means. With 999 terms ($n = 998$) the mean of order 1 is $\frac{500}{999} = 0.5005$, and the mean of order 2 is $\frac{250500}{999000} = 0.25075$. With 1000 terms the two numbers are $0$ and $\frac{250500}{1001000} = 0.25025$.
+The series is summable $(C, 2)$ to $\frac14$, the number that we found with Abel's means. With 999 terms ($n = 998$) the mean of order 1 is $\frac{500}{999} = 0.5005$, and the mean of order 2 is $\frac{250500}{999000} = 0.25075$. With 1000 terms the two numbers are $0$ and $\frac{250500}{1001000} = 0.25025$. @fig:smby-orders shows the means of the orders 0 to 3.
 :::
 
 ::: figure fig:smby-orders {fig=n23-smby-orders width=1}

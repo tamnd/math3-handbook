@@ -133,6 +133,10 @@ The first part tends to $AB$, since the Cesàro means are regular. The second pa
 3. For $n \le x \le n + 1$ we have $|x^{it} - n^{it}| \le \frac{|t|}{n}$. So $\sum_{n \le N} n^{it}$ is $\int_1^N x^{it} \, dx + O(\ln N) = \frac{N^{1+it}}{1 + it} + O(\ln N)$ for $N \ge 2$. Division by $N$ gives the formula. The numbers $N^{it} = e^{it \ln N}$ lie on the unit circle. Their angles $t \ln N$ are unbounded, and their steps tend to 0, so each point of the circle is a limit point. The means have no limit.
 :::
 
+::: hint exr:smby-euler-composition
+Compare the coefficient of $s_j$ on both sides, and use $\binom nk \binom kj = \binom nj \binom{n - j}{k - j}$.
+:::
+
 ::: solution exr:smby-euler-composition
 1. The coefficient of $s_j$ in the $(E, q)$ mean with the index $n$ of the $(E, r)$ means is
 $$ \sum_{k=j}^{n} \frac{1}{(1 + q)^n} \binom nk q^{n-k} \frac{1}{(1 + r)^k} \binom kj r^{k-j} = \frac{\binom nj}{(1 + q)^n (1 + r)^j} \sum_{k=j}^{n} \binom{n-j}{k-j} q^{n-k} \Big( \frac{r}{1 + r} \Big)^{k-j} . $$
@@ -164,6 +168,10 @@ $$ (n + 1) h_n = \sum_{m=0}^{n} \sigma_m = \frac{S_n^2}{n + 1} + \sum_{m=0}^{n-1
 ::: solution exr:smby-tauberian-needed
 1. The values $1$ and $-1$ occur infinitely often. The number $m$ belongs to the $2m + 1$ indices $m^2 \le n < (m + 1)^2$. Let $M = \lfloor \sqrt n \rfloor$. The full blocks before $M^2$ have the sum $\sum_{m < M} (-1)^m (2m + 1) = (-1)^{M-1} M$ (@exr:smby-odd-numbers), and the last block adds at most $2M + 1$ in absolute value. So $|s_0 + \dots + s_n| \le 3M + 1$ and $n + 1 > M^2$. The means tend to 0.
 2. For $n = m^2$ with $m \ge 1$ the sign changes, so $|a_n| = 2$ and $n |a_n| = 2m^2$.
+:::
+
+::: hint exr:smby-mazur-orlicz
+In step 2 the row $n$ sees the jump at $\kappa_j$ in one of three ways. Its weight lies almost completely to the right of $\kappa_j$, or almost completely to the left, or it is spread on both sides. Choose the $\kappa_j$ so far apart that each row is spread for at most one $j$.
 :::
 
 ::: solution exr:smby-mazur-orlicz

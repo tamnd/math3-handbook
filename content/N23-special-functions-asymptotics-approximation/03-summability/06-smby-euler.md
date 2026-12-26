@@ -82,7 +82,7 @@ Take $a_k = \frac{1}{k + 1}$ and $s = \ln 2 = 0.6931471806$. The table compares 
 | 11 | $-0.0434$ | $3.79 \cdot 10^{-5}$ | $4.9 \cdot 10^{-4}$ |
 | 20 | $0.0244$ | $4.35 \cdot 10^{-8}$ | $9.5 \cdot 10^{-7}$ |
 
-The partial sum of eleven terms is $0.7365$. The same eleven numbers give $E_{11} = 0.6931092$. For $\frac\pi4 = 1 - \frac13 + \frac15 - \cdots$ the partial sum of eleven terms has the error $-0.0227$, and the error of $E_{11}$ is $1.22 \cdot 10^{-4}$.
+The partial sum of eleven terms is $0.7365$. The same eleven numbers give $E_{11} = 0.6931092$. For $\frac\pi4 = 1 - \frac13 + \frac15 - \cdots$ the partial sum of eleven terms has the error $-0.0227$, and the error of $E_{11}$ is $1.22 \cdot 10^{-4}$. @fig:smby-euler shows the errors for $\ln 2$ up to 25 terms.
 :::
 
 ::: figure fig:smby-euler {fig=n23-smby-euler width=0.85}

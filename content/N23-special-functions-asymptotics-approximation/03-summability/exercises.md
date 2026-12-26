@@ -92,10 +92,6 @@ Let $q, r > 0$.
 3. For which $q$ is the method $(E, 1)$, applied twice, the method $(E, q)$? Check the answer with the discs of @prop:smby-euler-geometric.
 :::
 
-::: hint
-Compare the coefficient of $s_j$ on both sides, and use $\binom nk \binom kj = \binom nj \binom{n - j}{k - j}$.
-:::
-
 ::: exercise exr:smby-euler-borel {level=3}
 Let $q > 0$, and let $\sum a_n$ be summable $(E, q)$ to $s$, with the partial sums $s_n$ and the $(E, q)$ means $t_n$.
 
@@ -127,10 +123,6 @@ Prove this theorem of Mazur and Orlicz: if a regular matrix $A$ sums a bounded d
 2. Let $\varepsilon > 0$ and $K \ge 0$. Construct numbers $K \le \kappa_1 < \kappa_2 < \dots < \kappa_m$ such that the sequence $v_k = \frac1m \cdot \#\{ j : \kappa_j < k \}$ satisfies $\big| \sum_k a_{nk} v_k x_k \big| \le \varepsilon$ for all $n \ge 0$.
 3. Choose such sequences $v^{(1)}, v^{(2)}, \dots$ with $\varepsilon = 2^{-i}$ and with numbers $K_i \to \infty$. Let $y_k = x_k \sum_{i \ge 1} v_k^{(i)}$. Show that $(y_k)$ is unbounded, and that the $K_i$ can be chosen such that $\sum_k |a_{nk} y_k| < \infty$ for each $n$.
 4. Show that $\sum_k a_{nk} y_k \to 0$ as $n \to \infty$.
-:::
-
-::: hint
-In step 2 the row $n$ sees the jump at $\kappa_j$ in one of three ways. Its weight lies almost completely to the right of $\kappa_j$, or almost completely to the left, or it is spread on both sides. Choose the $\kappa_j$ so far apart that each row is spread for at most one $j$.
 :::
 
 ::: exercise exr:smby-zeta-3 {level=2 compute=true}
