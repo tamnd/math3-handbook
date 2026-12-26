@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-east-support.py in Vietnamese.
+'empty': 'rỗng'
+alt:
+  f9-east-support: "Hai mươi mốt cột đứng cạnh nhau, có độ cao tăng từ trái sang phải. Các cột ứng với các bản số chính quy, và năm cột có tên là aleph_0, aleph_1, aleph_2, theta_0 và theta_1. Trong một số cột, phần dưới được tô đậm. Nhóm thứ nhất kết thúc trước theta_0, và ba cột cuối cùng của nhóm này rỗng. Cột theta_0 lại có một phần tô đậm. Nhóm thứ hai kết thúc trước theta_1 bằng ba cột rỗng, và theta_1 lại có một phần tô đậm. Các dấu ngoặc dưới các cột rỗng có nhãn “rỗng”."

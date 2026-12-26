@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-qvs-localizing.py in Vietnamese.
+alt:
+  p6-qvs-localizing: "Một quỹ đạo gồ ghề bắt đầu từ 0 tại thời điểm 0, với các đường ngang nét chấm ở các độ cao 1, 2, 3 và -1, -2, -3. Các chấm tròn đánh dấu những thời điểm đầu tiên T_1, T_2, T_3 mà quỹ đạo cách 0 một khoảng 1, 2 và 3, được ghi trên trục thời gian. Quỹ đạo là nét liền cho đến T_2 rồi tiếp tục thành một đường ngang nét liền ở giá trị của nó tại T_2, còn phần còn lại của quỹ đạo sau T_2 là nét đứt."

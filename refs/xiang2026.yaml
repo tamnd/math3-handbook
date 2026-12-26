@@ -1,0 +1,10 @@
+key: xiang2026
+type: article
+authors: [Chucheng Xiang]
+last_names: [Xiang]
+title: "A Unified First-Order ZFC, Constructibility, and Forcing Framework in Lean 4: Three Formalized Independence Results from Erdős's Combinatorial Set Theory"
+venue: Zenodo (preprint, version 1.0.0)
+year: 2026
+doi: 10.5281/zenodo.24947274
+open: true
+note: A preprint of 7 December 2026 with a Lean 4 library on countable models, L and forcing. The results are the claims of the author.

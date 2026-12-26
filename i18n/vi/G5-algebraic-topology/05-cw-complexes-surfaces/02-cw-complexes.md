@@ -1,7 +1,7 @@
 ---
 title: Phức CW
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/02-cw-complexes.md
-source_hash: "593644ac"
+source_hash: "03a2d20f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $X$ là một phức CW, và cho $\alpha \in J_n$. **Ánh xạ đặc trưng
 
 Theo @lem:cw-attach, ánh xạ $\Phi_\alpha$ gửi $\operatorname{int} D^n$ đồng phôi lên $e_\alpha$, và $e_\alpha$ mở trong $X^n$. Nhưng $e_\alpha$ không nhất thiết mở trong $X$, vì các ô có số chiều cao hơn được dán vào nó. Chẳng hạn, ô $1$ chiều $a$ của mặt xuyến không mở trong $T^2$, vì mỗi đĩa quanh một điểm của $a$ đều gặp ô $2$ chiều. Ô đóng là ảnh của một tập compact, nên nó compact (@thm:tcpt-image). Theo tính liên tục, nó nằm trong bao đóng của $e_\alpha$.
 
-::: lemma lem:cw-topology (Tôpô của một phức CW)
+::: lemma lem:cw-topology (Tôpô của một phức CW) {lean="none: thư viện này có phần 2 và phần 3 ở một dạng khác, nhưng không có phần 1"}
 Cho $X$ là một phức CW.
 
 1. Mỗi khung $X^n$ là một tập con đóng của $X$, và tôpô của $X^n$ là tôpô con của nó.
@@ -80,7 +80,7 @@ G1 đã định nghĩa không gian xạ ảnh thực $\mathbb{R}P^n$ là không 
 
 **Không gian xạ ảnh phức** $\mathbb{C}P^n$ là không gian các đường thẳng phức qua gốc tọa độ của $\mathbb{C}^{n+1}$. Nó là không gian quỹ đạo của mặt cầu đơn vị $S^{2n+1} \subseteq \mathbb{C}^{n+1}$ dưới tác động của nhóm đường tròn, trong đó $\lambda \in S^1$ tác động bởi $z \mapsto \lambda z$. Ta viết $[z]$ cho lớp của $z$, nên $[z] = [\lambda z]$ với $|\lambda| = 1$. Cùng các lập luận đó cho thấy $\mathbb{C}P^n$ compact và Hausdorff: nếu $z z^* = w w^*$ với chuyển vị liên hợp $w^*$, thì $z = (w^* z) \, w$ với $|w^* z| = 1$. Một lần nữa $\mathbb{C}P^{n-1} \subseteq \mathbb{C}P^n$ qua $[z] \mapsto [z, 0]$. Không gian $\mathbb{C}P^0$ là một điểm.
 
-::: proposition prop:cw-projective (Các không gian xạ ảnh)
+::: proposition prop:cw-projective (Các không gian xạ ảnh) {lean="none: Mathlib không có cấu trúc CW trên các không gian xạ ảnh"}
 1. $\mathbb{R}P^n$ là một phức CW với một ô ở mỗi chiều $0, 1, \ldots, n$. Khung $k$ chiều của nó là $\mathbb{R}P^k$, và ánh xạ dán của ô $k$ chiều là ánh xạ thương $S^{k-1} \to \mathbb{R}P^{k-1}$.
 2. $\mathbb{C}P^n$ là một phức CW với một ô ở mỗi chiều $0, 2, \ldots, 2n$. Khung $2k$ chiều của nó là $\mathbb{C}P^k$, và ánh xạ dán của ô $2k$ chiều là ánh xạ thương $S^{2k-1} \to \mathbb{C}P^{k-1}$.
 :::
@@ -101,7 +101,7 @@ Mặt phẳng xạ ảnh $\mathbb{R}P^2$ như một phức CW. (a) Đĩa $D^2$, 
 
 Các không gian thấu kính của Chương 4 cũng có một ô ở mỗi chiều, nhưng các ánh xạ dán của chúng không phải là ánh xạ thương [@hatcher2002, Example 2.43]. Cho $n \ge 2$, $m \ge 2$, $\zeta = e^{2 \pi i / m}$, và cho $r_1, \ldots, r_n$ là các số nguyên nguyên tố cùng nhau với $m$. Cho $L$ là không gian quỹ đạo của tác động $k \cdot z = (\zeta^{k r_1} z_1, \ldots, \zeta^{k r_n} z_n)$ trên $S^{2n-1} \subseteq \mathbb{C}^n$ của @exr:covr-lens-higher, với ánh xạ quỹ đạo $\pi$. Với $n = 2$, $r_1 = 1$ và $r_2 = r$, đây là không gian thấu kính $L(m, r)$ của @eq:covr-lens-action. Với $m = 2$ nó là $\mathbb{R}P^{2n-1}$. Với $k \le n$, ta xem $S^{2k-1}$ là tập các điểm của $S^{2n-1}$ có $z_j = 0$ với $j > k$.
 
-::: proposition prop:cw-lens (Các ô của một không gian thấu kính)
+::: proposition prop:cw-lens (Các ô của một không gian thấu kính) {lean="none: Mathlib không có không gian thấu kính"}
 Không gian $L$ là một phức CW với một ô ở mỗi chiều $0, 1, \ldots, 2n - 1$. Với $1 \le k \le n$, các điều sau đúng.
 
 1. Khung $(2k-1)$ chiều là $\pi(S^{2k-1})$.

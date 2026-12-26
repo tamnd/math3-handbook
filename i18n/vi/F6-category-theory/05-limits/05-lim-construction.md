@@ -1,7 +1,7 @@
 ---
 title: Giới hạn từ tích và bộ cân bằng
 source: content/F6-category-theory/05-limits/05-lim-construction.md
-source_hash: "8ee6f1f8"
+source_hash: "b3efcbef"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Các phạm trù đại số suy ra từ @thm:lim-products-equalizers và đối
 
 Trong phạm trù của một tập sắp thứ tự bộ phận, giữa hai vật có nhiều nhất một cấu xạ, nên mọi biểu đồ đều giao hoán. Vậy giới hạn và đối giới hạn là các cận. Nhắc lại rằng một tập sắp thứ tự bộ phận là một dàn đầy đủ khi mọi tập con của nó đều có cận trên nhỏ nhất và cận dưới lớn nhất.
 
-::: proposition prop:lim-complete-lattice (Tập sắp thứ tự bộ phận đầy đủ là dàn đầy đủ)
+::: proposition prop:lim-complete-lattice (Tập sắp thứ tự bộ phận đầy đủ là dàn đầy đủ) {lean="none: thư viện này chỉ có một số phép suy ra, chưa có sự tương đương của bốn phát biểu"}
 Cho $P$ là một tập sắp thứ tự bộ phận, xem như một phạm trù. Các điều sau là tương đương.
 
 1. $P$ đầy đủ.
@@ -112,9 +112,6 @@ Cho $P$ là một tập sắp thứ tự bộ phận, xem như một phạm trù
 Một nón trên một biểu đồ $D \colon J \to P$ với đỉnh $t$ tồn tại khi và chỉ khi $t$ là một cận dưới của tập các giá trị $\{D(i)\}$, và khi đó nón là duy nhất. Một cấu xạ nón từ $t$ tới $t'$ tồn tại khi và chỉ khi $t \le t'$. Vậy một giới hạn của $D$ là một cận dưới lớn nhất của tập các giá trị. Mỗi tập con $A \subseteq P$ là tập các giá trị của biểu đồ rời rạc trên $A$. Vậy 1 và 2 tương đương.
 
 Giả sử có 2. Cho $A \subseteq P$, và cho $U$ là tập các cận trên của nó. Cho $b$ là cận dưới lớn nhất của $U$. Mỗi $a \in A$ là một cận dưới của $U$, nên $a \le b$, và $b$ là một cận trên của $A$. Mỗi cận trên $c$ của $A$ nằm trong $U$, nên $b \le c$. Vậy $b$ là cận trên nhỏ nhất của $A$, và 3 đúng. Điều kiện 3 kéo theo 2 theo định nghĩa. Lập luận đối ngẫu cho thấy 3 và 4 tương đương, vì đối giới hạn là các cận trên nhỏ nhất.
-:::
-
-::: lean prop:lim-complete-lattice
 :::
 
 Các tập con của một tập, sắp thứ tự theo quan hệ bao hàm, tạo thành một dàn đầy đủ, với giao và hợp là các cận. Các tập mở của một không gian cũng tạo thành một dàn đầy đủ, nhưng cận dưới lớn nhất trong dàn này là phần trong của giao, không phải giao. Tập sắp thứ tự bộ phận $\mathbb{R}$ không đầy đủ, vì chính $\mathbb{R}$ không có cận dưới lớn nhất. Đường thẳng thực mở rộng $[-\infty, \infty]$ là đầy đủ, theo tính chất [[least-upper-bound|cận trên nhỏ nhất]] của $\mathbb{R}$.

@@ -14,7 +14,7 @@ $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b
 
 The vectors $A^j b$ turn toward the dominant eigenvector, as in the power method, so they are a poor basis. The Arnoldi method [@arnoldi1951] builds an orthonormal basis instead, by Gram-Schmidt: $q_1 = b / \lVert b \rVert_2$, and for $j = 1, 2, \dots$ it sets $w = A q_j$, $h_{ij} = q_i^{\mathsf T} w$ for $i \le j$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ and $q_{j + 1} = w / h_{j + 1, j}$.
 
-::: proposition prop:nla-arnoldi (The Arnoldi relation)
+::: proposition prop:nla-arnoldi (The Arnoldi relation) {lean="none: this library has only the last claim on the eigenvalues, not the Arnoldi relation itself"}
 If the Arnoldi method runs $k$ steps with $h_{j + 1, j} \neq 0$ for $j < k$, then $q_1, \dots, q_k$ is an orthonormal basis of $\mathcal{K}_k(A, b)$. With $Q_k = [q_1 \cdots q_k]$ and the $k \times k$ upper Hessenberg $H_k = (h_{ij})$,
 $$ A Q_k = Q_k H_k + h_{k + 1, k} \, q_{k + 1} e_k^{\mathsf T} , \qquad H_k = Q_k^{\mathsf T} A Q_k . $$ {#eq:nla-arnoldi}
 If $h_{k + 1, k} = 0$, then $\mathcal{K}_k(A, b)$ is invariant under $A$, and every eigenvalue of $H_k$ is an eigenvalue of $A$.
@@ -22,9 +22,6 @@ If $h_{k + 1, k} = 0$, then $\mathcal{K}_k(A, b)$ is invariant under $A$, and ev
 
 ::: proof
 The vectors are orthonormal by the construction of Gram-Schmidt. If $q_j \in \mathcal{K}_j$, then $A q_j \in \mathcal{K}_{j + 1}$, so by induction $q_{j + 1} \in \mathcal{K}_{j + 1}$, and $k$ orthonormal vectors in $\mathcal{K}_k$ span it. Column $j$ of @eq:nla-arnoldi is the line $h_{j + 1, j} q_{j + 1} = A q_j - \sum_{i \le j} h_{ij} q_i$ of the method. Multiply @eq:nla-arnoldi on the left by $Q_k^{\mathsf T}$ and use $Q_k^{\mathsf T} q_{k + 1} = 0$ to get $H_k = Q_k^{\mathsf T} A Q_k$. If $h_{k + 1, k} = 0$, then $A Q_k = Q_k H_k$, so $\mathcal{K}_k$ is invariant, and $H_k y = \theta y$ gives $A (Q_k y) = \theta Q_k y$.
-:::
-
-::: lean prop:nla-arnoldi
 :::
 
 The eigenvalues of $H_k$ are the Ritz values. They approximate eigenvalues of $A$, first the ones at the edges of the spectrum.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.77pt" viewBox="0 0 299.29 150.77">
 <!-- figure c3-gmr-opening from figs/C3/c3-gmr-opening.py, function opening; fig:gmr-opening -->
-<metadata id="m3-figure">{"name": "c3-gmr-opening", "source": "figs/C3/c3-gmr-opening.py", "function": "opening", "labels": ["fig:gmr-opening"], "sha256": "a674a99b6395752c7535f668c9dd8fe3118b11d30c87c26f51aff1f58076f667", "alt": "A plot on a log scale of the GMRES residual against the step k from 0 to 60 for three matrices with the same eigenvalues 1 to 2. For beta = 0 the curve falls in a straight line to 10^{-15} by step 19; for beta = 1 it falls more slowly and reaches 10^{-14} near step 50; for beta = 2 it drops to about 10^{-2} by step 10 and then stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "c3-gmr-opening", "source": "figs/C3/c3-gmr-opening.py", "function": "opening", "labels": ["fig:gmr-opening"], "sha256": "94c892963eb9f290272e57035fbf23267a14deb77788a9fad257d9d65d14d668", "alt": "A plot on a log scale of the GMRES residual against the step k from 0 to 60 for three matrices with the same eigenvalues 1 to 2. For beta = 0 the curve falls in a straight line to about 4 times 10^{-15} at step 19; for beta = 1 it falls more slowly and reaches 10^{-14} near step 53; for beta = 2 it drops to about 10^{-2} by step 10 and then stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

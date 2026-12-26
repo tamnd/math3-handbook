@@ -1,0 +1,9 @@
+# The labels of figs/D14/d14-phie-speedup.py in Vietnamese.
+'$t \text{ steps, cut into } k \text{ parts}$': '$t \text{ bước, cắt thành } k \text{ phần}$'
+'$t/k \text{ steps}$': '$t/k \text{ bước}$'
+'$C_{\mathrm{start}}$': '$C_{\mathrm{start}}$'
+'$C_{\mathrm{acc}}$': '$C_{\mathrm{acc}}$'
+'the second player picks': 'người chơi thứ hai chọn'
+'one of the parts': 'một trong các phần'
+alt:
+  d14-phie-speedup: "Một đường nằm ngang dài biểu diễn một lần chạy, phía trên có một dấu ngoặc nhọn và dòng chữ t bước, cắt thành k phần. Các vạch đứng ngắn cắt đường này thành các phần. Các vạch có tên là C start, C 1, C 2, C 3, rồi đến các dấu chấm, C k trừ 1 và C acc. Phần thứ ba, từ C 2 tới C 3, được tô màu. Các đường nét đứt đi từ hai đầu của phần này tới một đường dài hơn ở bên dưới, trong đó một mũi tên với dòng chữ t chia k bước đi từ C 2 tới C 3. Bên cạnh đường phía dưới là dòng chữ: người chơi thứ hai chọn một trong các phần."

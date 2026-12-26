@@ -1,7 +1,7 @@
 ---
 title: Các tích và công thức phản xạ
 source: content/N5-complex-analysis/12-gamma-zeta/05-gz-gamma-product.md
-source_hash: "1b4c59da"
+source_hash: "0c49346e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tích phân Euler là một cách mô tả $\Gamma$. Mục này đưa ra một c
 
 ## Giới hạn Gauss và tích Weierstrass
 
-::: theorem thm:gz-gamma-product (Giới hạn Gauss và tích Weierstrass)
+::: theorem thm:gz-gamma-product (Giới hạn Gauss và tích Weierstrass) {lean="none: thư viện này có giới hạn của Gauss, nhưng chưa có tích Weierstrass"}
 Với mọi $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$,
 $$ \Gamma(z) = \lim_{n \to \infty} \frac{n! \, n^z}{z (z + 1) \cdots (z + n)} . $$ {#eq:gz-gauss}
 Hàm $\frac{1}{\Gamma}$ thác triển thành một hàm nguyên, và với hằng số Euler $\gamma$,
@@ -26,9 +26,6 @@ Với $0 \le t \le n$, $0 \le e^{-t} - (1 - \frac{t}{n})^n \le \frac{t^2}{n} e^{
 Bây giờ viết $n^{-z} = e^{-z \ln n}$ và $H_n = \sum_{k \le n} \frac1k$. Khi đó
 $$ \frac{1}{G_n(z)} = z \, e^{z (H_n - \ln n)} \prod_{k = 1}^{n} \Big( 1 + \frac{z}{k} \Big) e^{-z/k} . $$
 Cố định $R > 0$. Với $k \ge 2R$ và $|z| \le R$, thừa số $(1 + \frac{z}{k}) e^{-z/k}$ bằng $e^{h_k(z)}$ với lôgarit chính $h_k(z) = \operatorname{Log}(1 + \frac zk) - \frac zk$, và $|h_k(z)| \le \frac{|z|^2}{k^2}$. Theo tiêu chuẩn M (@prop:nsp-m-test), tổng các $h_k$ hội tụ đều trên $|z| \le R$, nên tích các thừa số với $k \ge 2R$ hội tụ đều. Hữu hạn thừa số còn lại là các đa thức nhân với các hàm mũ. Với $H_n - \ln n \to \gamma$ (@cor:euler-constant), $\frac{1}{G_n}$ hội tụ đều địa phương trên $\mathbb{C}$ tới vế phải $E(z)$ của @eq:gz-weierstrass. Theo @thm:cif-weierstrass, $E$ là hàm nguyên. Trên $\operatorname{Re} z > 0$ ta có $E \Gamma = 1$, nên $E \Gamma = 1$ trên toàn miền xác định của $\Gamma$ theo định lý đồng nhất. Điều này cho @eq:gz-weierstrass, và @eq:gz-gauss suy ra với mọi $z$.
-:::
-
-::: lean thm:gz-gamma-product
 :::
 
 ::: corollary cor:gz-gamma-no-zeros (Hàm gamma không có không điểm)

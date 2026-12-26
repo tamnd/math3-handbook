@@ -1,0 +1,11 @@
+key: sipser1983
+type: inproceedings
+authors: [Michael Sipser]
+title: A complexity theoretic approach to randomness
+booktitle: Proceedings of the 15th Annual ACM Symposium on Theory of Computing (STOC 1983)
+publisher: ACM
+year: 1983
+pages: 330-335
+doi: 10.1145/800061.808762
+open: false
+note: Proves that BPP lies in the polynomial hierarchy.

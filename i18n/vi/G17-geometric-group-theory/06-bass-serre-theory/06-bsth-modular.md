@@ -1,7 +1,7 @@
 ---
 title: "Nhóm SL(2, Z)"
 source: content/G17-geometric-group-theory/06-bass-serre-theory/06-bsth-modular.md
-source_hash: "c7180e1b"
+source_hash: "8d070f87"
 translator: agent
 reviewed_by: ""
 ---

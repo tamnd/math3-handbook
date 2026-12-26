@@ -1,7 +1,7 @@
 ---
 title: "Bài toán NP-khó và NP-đầy đủ"
 source: content/D12-algorithms/11-np-reductions/05-npc-complete.md
-source_hash: "6ffa1cd7"
+source_hash: "70823207"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một bài toán quyết định $B$ là **NP-khó** nếu $A \le_p B$ với m�
 
 Một bài toán NP-khó không nhất thiết thuộc NP. Bài toán dừng, tập các máy cùng các đầu vào mà trên đó chúng dừng, là NP-khó và hoàn toàn không quyết định được (@exr:npc-halting). Từ này cũng được dùng cho các bài toán không phải bài toán quyết định: một bài toán tối ưu là NP-khó nếu lời giải của nó quyết định được một bài toán NP-khó với lượng công việc thêm đa thức. Theo nghĩa này, bài toán người du lịch của Chương 8 là NP-khó.
 
-::: theorem thm:npc-complete-in-p (Một bài toán NP-đầy đủ trong P)
+::: theorem thm:npc-complete-in-p (Một bài toán NP-đầy đủ trong P) {lean="none: thư viện này chỉ có phần 3, chưa có khẳng định rằng P bằng NP khi một bài toán NP-đầy đủ thuộc P"}
 Cho $B$ là NP-đầy đủ.
 
 1. Nếu $B \in \mathrm{P}$, thì $\mathrm{P} = \mathrm{NP}$.
@@ -31,9 +31,6 @@ Cho $B$ là NP-đầy đủ.
 1. Cho $A \in \mathrm{NP}$. Khi đó $A \le_p B$, và $B \in \mathrm{P}$, nên $A \in \mathrm{P}$ theo @prop:npc-p-closed. Do đó $\mathrm{NP} \subseteq \mathrm{P}$, và @thm:npc-p-in-np cho bao hàm kia.
 2. Với $A \in \mathrm{NP}$, $A \le_p B$ và $B \le_p C$ cho $A \le_p C$ theo @thm:npc-reduction-transitive. Vậy $C$ là NP-khó, và nó thuộc NP.
 3. Mỗi bài toán trong hai bài toán thuộc NP, và bài toán kia là NP-khó.
-:::
-
-::: lean thm:npc-complete-in-p
 :::
 
 Vậy các bài toán NP-đầy đủ cùng đứng vững hoặc cùng sụp đổ. Nếu một trong số chúng có một thuật toán thời gian đa thức, thì mọi bài toán trong NP đều có. Nếu một trong số chúng không có, thì không bài toán nào trong số chúng có. Sau nhiều thập kỷ nỗ lực, không thuật toán nào như vậy được biết, và đây là ý nghĩa thực tế của một chứng minh NP-đầy đủ: nó là bằng chứng mạnh rằng sẽ không tìm được thuật toán chính xác nhanh nào.

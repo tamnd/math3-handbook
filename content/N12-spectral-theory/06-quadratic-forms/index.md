@@ -2,7 +2,7 @@
 title: "Quadratic forms and the Friedrichs extension"
 ---
 
-The modes of a drum are the eigenfunctions of $-\Delta$ with $u = 0$ on the boundary. On a region with a corner the domain of the operator is not $H^2$, but the energy $\int |\nabla u|^2$ is easy to write down (@fig:qfrm-opening).
+The modes of a drum are the eigenfunctions of $-\Delta$ with $u = 0$ on the boundary. On a region with an inner corner the domain of the operator is not contained in $H^2$, but the energy $\int |\nabla u|^2$ is easy to write down (@fig:qfrm-opening).
 
 ::: figure fig:qfrm-opening {fig=n12-qfrm-opening width=0.95}
 The L-shaped region made of three unit squares, with the level lines of its first Dirichlet eigenfunction. Near the inner corner the eigenfunction grows like $r^{2/3}$. The first eigenvalue is about $9.6397$.

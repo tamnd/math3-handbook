@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Cheeger"
 source: content/C5-data-analysis/09-spectral-clustering/07-spc-cheeger.md
-source_hash: "92b383ca"
+source_hash: "2134df44"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Vậy $\int_0^1 \big( w(S_t, \bar S_t) - \sqrt{2 R(y)} \operatorname{vol} S_t \b
 
 ## Bất đẳng thức
 
-::: theorem thm:spc-cheeger (Bất đẳng thức Cheeger)
+::: theorem thm:spc-cheeger (Bất đẳng thức Cheeger) {lean="none: thư viện này chỉ có cận dưới, chưa có cận trên"}
 Cho $W$ là một đồ thị tương tự có mọi bậc đều dương, và cho $\lambda_2 = \lambda_2(L_{\mathrm{sym}})$. Khi đó
 $$ \frac{\lambda_2}{2} \le \varphi(G) \le \sqrt{2 \lambda_2} . $$
 Hơn nữa, cho $g$ là một vectơ riêng của $L_{\mathrm{rw}}$ ứng với $\lambda_2$ với $g^{\mathsf T} D \mathbf{1} = 0$, và sắp thứ tự các đỉnh sao cho $g_{v_1} \le \dots \le g_{v_n}$. Khi đó một trong các tập $\{v_1, \dots, v_j\}$ với $1 \le j < n$ có độ dẫn không quá $\sqrt{2 \lambda_2}$.
@@ -70,9 +70,6 @@ $$ (z_i - z_j)^2 \ge (z^+_i - z^+_j)^2 + (z^-_i - z^-_j)^2 . $$
 Khi $z_i$ và $z_j$ cùng dấu, một số hạng ở vế phải bằng 0 và số hạng kia bằng vế trái. Khi $z_i > 0 > z_j$, vế trái là $(z_i + \lvert z_j \rvert)^2 \ge z_i^2 + z_j^2$, chính là vế phải. Lấy tổng theo các cạnh được $z^{\mathsf T} L z \ge (z^+)^{\mathsf T} L z^+ + (z^-)^{\mathsf T} L z^-$. Giá của $z^+$ và $z^-$ rời nhau, nên $z^{\mathsf T} D z = (z^+)^{\mathsf T} D z^+ + (z^-)^{\mathsf T} D z^-$. Với $a_1, a_2 \ge 0$ và $b_1, b_2 > 0$, $(a_1 + a_2) / (b_1 + b_2) \ge \min(a_1 / b_1, a_2 / b_2)$. Vậy một trong hai vectơ $z^+$ và $z^-$ khác không và có thương Rayleigh không quá $R(z) \le \lambda_2$. Nếu một trong hai bằng không, vectơ kia bằng $\pm z$.
 
 Gọi vectơ này là $y$. Giá của nó có thể tích không quá $\operatorname{vol} V / 2$, nên @prop:spc-sweep áp dụng được và cho một tập mức $S$ với $\varphi(S) \le \sqrt{2 \lambda_2}$. Với $y = z^+$ các tập mức là $\{ i : g_i > m + \sqrt t \}$, gồm các đỉnh cuối cùng theo thứ tự. Với $y = z^-$ chúng là $\{ i : g_i < m - \sqrt t \}$, gồm các đỉnh đầu tiên. Vì $\varphi(S) = \varphi(\bar S)$, trong cả hai trường hợp có một tập $\{v_1, \dots, v_j\}$ có độ dẫn không quá $\sqrt{2 \lambda_2}$.
-:::
-
-::: lean thm:spc-cheeger
 :::
 
 Cả hai vế của bất đẳng thức đều chặt, sai khác hằng số. Với đồ thị siêu lập phương $Q_d$ vế trái đạt được: $\lambda_2 = 2/d$ và $\varphi = 1/d$. Với chu trình $C_n$ có $n$ chẵn, $\lambda_2 = 1 - \cos(2\pi/n)$ xấp xỉ $2 \pi^2 / n^2$, trong khi $\varphi = 2/n$ xấp xỉ $\sqrt{2 \lambda_2} / \pi$. Vậy không thể bỏ căn bậc hai (@exr:spc-cheeger-tight).

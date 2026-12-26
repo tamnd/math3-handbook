@@ -1,0 +1,11 @@
+key: delpeuchvicary2022
+type: article
+authors: [Antonin Delpeuch, Jamie Vicary]
+title: Normalization for planar string diagrams and a quadratic equivalence algorithm
+journal: Logical Methods in Computer Science
+volume: 18
+number: 1
+year: 2022
+doi: 10.46298/lmcs-18(1:10)2022
+open: true
+note: Shows that exchanges in one direction terminate for connected string diagrams, and gives a linear algorithm for equality of connected diagrams and a quadratic one in general.

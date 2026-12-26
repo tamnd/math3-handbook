@@ -61,7 +61,7 @@ The lower bound in @eq:anrh-turing-digamma with $x = \frac14$ also shows that $\
 ## Turing's method
 
 ::: corollary cor:anrh-turing-method (Upper bound for the number of zeros)
-Let $14 \le x_0 < x_1 < \dots < x_m$, and let $Z$ have opposite signs at each two neighbors $x_{j-1}, x_j$. Then
+Let $14 \le x_0 < x_1 < \dots < x_m$, and let $Z$ have opposite signs at any two neighbors $x_{j-1}, x_j$. Then
 $$ N(x_0) \le \frac{1}{x_m - x_0} \Big( 2 + \tfrac15 \log x_m + \int_{x_0}^{x_m} \Big( 1 + \frac{\vartheta(t)}{\pi} \Big) \, dt - \sum_{j=1}^m (x_m - x_j) \Big) . $$ {#eq:anrh-turing-method}
 :::
 

@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-phie-square.py in Vietnamese.
+'alternating space': 'không gian luân phiên'
+'alternating time': 'thời gian luân phiên'
+'deterministic time': 'thời gian tất định'
+'deterministic space': 'không gian tất định'
+alt:
+  d14-phie-square: "Hai cột với các tiêu đề thời gian tất định và không gian tất định. Cột bên trái có P, với dòng chữ bằng AL, và phía trên là EXP, với dòng chữ bằng APSPACE. Cột bên phải có L ở dưới cùng và phía trên là PSPACE, với dòng chữ bằng AP. Một mũi tên đi lên từ L tới P, một mũi tên từ P tới PSPACE và một mũi tên từ PSPACE tới EXP. Mũi tên thứ nhất và mũi tên thứ ba có dòng chữ không gian luân phiên, và mũi tên thứ hai có dòng chữ thời gian luân phiên."

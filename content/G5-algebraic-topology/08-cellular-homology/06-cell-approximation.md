@@ -14,13 +14,13 @@ A cellular map $f$ sends each pair $(X^n, X^{n-1})$ into $(Y^n, Y^{n-1})$. So it
 
 For instance, let $f \colon S^n \to S^n$ be cellular for the structure with one vertex $v$ and one $n$-cell. Then $f_n \colon \mathbb{Z} \to \mathbb{Z}$ is multiplication by $\deg f$. If $f(x) = v$ for all $x$ near the boundary of the cell, then $f_n$ can be read off with local degrees inside the open cell.
 
-::: theorem thm:cell-approximation (Cellular approximation)
+::: theorem thm:cell-approximation (Cellular approximation) {lean="none: the proof is long and is left to a later pass"}
 Let $f \colon X \to Y$ be a map of CW complexes. Then $f$ is homotopic to a cellular map. If $f$ is already cellular on a subcomplex $A$ of $X$, the homotopy can be chosen to be constant on $A$.
 :::
 
 We call this the **cellular approximation theorem**, and we do not prove it here [@hatcher2002, Theorem 4.8]. The proof goes up the skeleta of $X$. Suppose that $f$ is cellular on $X^{n-1}$, and let $e$ be an $n$-cell of $X$. The image of its closed cell is compact, so it meets finitely many cells of $Y$ (@thm:cw-compact-finite). Take one of the largest dimension $k$, and suppose $k > n$. A ball of dimension $n$ cannot fill a cell of dimension $k$ in a controlled way. After a homotopy of $f$ on the cell, rel the boundary sphere, some point $y$ of $e^k$ is not in the image. The proof of this step uses simplicial approximation, the subject of Chapter 12. Then the radial deformation of $e^k \setminus y$ onto its boundary pushes the image out of $e^k$. After finitely many steps, $f$ maps the closed cell into $Y^n$. The homotopy extension property of CW pairs (@thm:cw-hep) extends each homotopy to all of $X$.
 
-::: corollary cor:cell-spheres-homotopy (Maps of a sphere into a larger sphere)
+::: corollary cor:cell-spheres-homotopy (Maps of a sphere into a larger sphere) {lean="none: the proof needs cellular approximation, which this library has not stated yet"}
 Let $0 \le k < n$. Each map $f \colon S^k \to S^n$ is homotopic to a constant map.
 :::
 

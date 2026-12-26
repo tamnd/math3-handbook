@@ -1,7 +1,7 @@
 ---
 title: "Thêm các phép quy về luồng"
 source: content/D12-algorithms/09-network-flows/07-flw-applications.md
-source_hash: "b4d55d33"
+source_hash: "185bf1e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$f(V, v) - f(v, V) = d(v) \quad \text{với mỗi } v \in V.$$
 
 Một đỉnh có $d(v) > 0$ tiêu thụ $d(v)$ đơn vị, và một đỉnh có $d(v) < 0$ cung cấp $-d(v)$ đơn vị. Cộng điều kiện trên mọi $v$ cho $0 = \sum_v d(v)$, như trong @sec:flw-networks. Vậy tổng lượng cung phải bằng tổng nhu cầu $D = \sum_{d(v) > 0} d(v)$, và từ đây ta giả thiết điều này. Ở đây đồ thị không có đỉnh phát hay đỉnh thu. Hãy thêm chúng vào.
 
-::: proposition prop:flw-circulation (Lưu thông bằng một luồng)
+::: proposition prop:flw-circulation (Lưu thông bằng một luồng) {lean="none: thư viện này chỉ có một chiều, chưa có sự tồn tại của lưu thông từ điều kiện trên các lát cắt"}
 Cho $\sum_v d(v) = 0$. Thêm vào $G$ một đỉnh phát $s^*$ với một cung $(s^*, v)$ có khả năng thông qua $-d(v)$ cho mỗi $v$ có $d(v) < 0$, và một đỉnh thu $t^*$ với một cung $(v, t^*)$ có khả năng thông qua $d(v)$ cho mỗi $v$ có $d(v) > 0$. Khi đó một lưu thông có nhu cầu tồn tại khi và chỉ khi luồng cực đại từ $s^*$ tới $t^*$ có giá trị $D$. Điều này xảy ra khi và chỉ khi
 $$\sum_{v \in A} d(v) \le c(V \setminus A, A) \quad \text{với mỗi tập } A \subseteq V.$$
 Nếu mọi khả năng thông qua và nhu cầu đều là số nguyên và có một lưu thông, thì có một lưu thông nguyên.
@@ -52,9 +52,6 @@ Một lưu thông $f$ cho một luồng có giá trị $D$: đặt $-d(v)$ trên
 Lát cắt của mạng mới với $S = \{s^*\} \cup (V \setminus A)$ có khả năng thông qua
 $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0} d(v) + c(V \setminus A, A).$$
 Nó ít nhất là $D$ khi và chỉ khi $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$. Mỗi lát cắt của mạng mới có dạng này với một $A$ nào đó. Lát cắt với $T = \{t^*\}$ có khả năng thông qua $D$, nên luồng cực đại nhiều nhất là $D$. Theo @thm:flw-max-flow-min-cut, nó bằng $D$ khi và chỉ khi mọi lát cắt có khả năng thông qua ít nhất là $D$. Khẳng định cuối là @thm:flw-integrality.
-:::
-
-::: lean prop:flw-circulation
 :::
 
 Điều kiện nói rằng nhu cầu của mỗi tập $A$ nhiều nhất bằng lượng có thể chảy vào $A$. Với $A = V$ và $A = \emptyset$, nó cho $0 \le 0$. Các cận dưới trên luồng của các cung cũng quy về nhu cầu (@exr:flw-lower-bounds).

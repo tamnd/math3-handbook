@@ -65,6 +65,9 @@ theorem weak_duality (f g : ℝ → ℝ) (lam x : ℝ) (hlam : 0 ≤ lam) (hx : 
 ```
 :::
 
+::: lean exr:ldual-lean-weak
+:::
+
 ::: exercise exr:ldual-saddle-proof {level=3}
 Prove the converse in @thm:ldual-saddle. Let $x^*$ be primal optimal and $(\lambda^*, \nu^*)$ dual optimal with $p^* = d^*$. Show first that $\lambda^*_i g_i(x^*) = 0$ for all $i$, and then the two inequalities of @eq:ldual-saddle.
 :::

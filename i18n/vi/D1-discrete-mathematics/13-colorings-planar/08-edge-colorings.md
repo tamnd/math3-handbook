@@ -1,7 +1,7 @@
 ---
 title: Tô màu cạnh
 source: content/D1-discrete-mathematics/13-colorings-planar/08-edge-colorings.md
-source_hash: "fac9d0fe"
+source_hash: "30c44567"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,11 +21,8 @@ Tại một đỉnh bậc $d$, $d$ cạnh cần $d$ màu khác nhau. Vậy
 $$ \chi'(G) \ge \Delta(G) . $$ {#eq:col-index-lower}
 Một phương pháp tham lam tô mỗi cạnh bằng màu nhỏ nhất chưa được dùng tại hai đầu mút của nó. Một cạnh có chung đầu mút với nhiều nhất $2\Delta(G) - 2$ cạnh khác, nên phương pháp này dùng nhiều nhất $2\Delta(G) - 1$ màu. Giá trị thật gần cận dưới hơn nhiều, như V. G. Vizing đã chứng minh năm 1964.
 
-::: theorem thm:col-vizing (Định lý Vizing)
+::: theorem thm:col-vizing (Định lý Vizing) {lean="none: thư viện này chỉ có cận dưới, chưa có cận trên của định lý"}
 Mỗi đồ thị $G$ có $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
-:::
-
-::: lean thm:col-vizing
 :::
 
 Về chứng minh, xem [@west2001, Section 7.1]. Cả hai giá trị đều xảy ra. Một chu trình chẵn có $\chi' = 2 = \Delta$. Một chu trình lẻ $C_n$ có $\chi' = 3 = \Delta + 1$, vì mỗi lớp màu là một cặp ghép có nhiều nhất $(n - 1)/2$ trong số $n$ cạnh, nên hai lớp không thể chứa hết các cạnh.

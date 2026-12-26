@@ -87,3 +87,6 @@ theorem ipm_neg_log_strictConvex :
   sorry
 ```
 :::
+
+::: lean exr:ipm-lean-neg-log
+:::

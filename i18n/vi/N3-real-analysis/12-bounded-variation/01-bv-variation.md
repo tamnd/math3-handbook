@@ -1,7 +1,7 @@
 ---
 title: Biến phân toàn phần
 source: content/N3-real-analysis/12-bounded-variation/01-bv-variation.md
-source_hash: "c9cfd675"
+source_hash: "2aca8ab9"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Một hàm có biến phân bị chặn thì bị chặn. Với $x \in [a, b]$, 
 
 Với một hàm tăng, các số hạng của @eq:bv-variation-sum là $f(x_i) - f(x_{i-1})$, và với mỗi phân hoạch, tổng rút gọn thành $f(b) - f(a)$. Vậy một hàm tăng có $V_a^b(f) = f(b) - f(a)$, và một hàm giảm có $V_a^b(f) = f(a) - f(b)$. Các hàm trơn cũng có biến phân bị chặn.
 
-::: proposition prop:bv-lipschitz (Hàm Lipschitz và hàm trơn)
+::: proposition prop:bv-lipschitz (Hàm Lipschitz và hàm trơn) {lean="none: thư viện này chỉ có phần 1, cận trên cho hàm Lipschitz, chưa có công thức tích phân của phần 2"}
 1. Nếu $|f(x) - f(y)| \le L |x - y|$ với mọi $x, y \in [a, b]$, thì $V_a^b(f) \le L (b - a)$.
 2. Nếu $f$ có đạo hàm liên tục trên $[a, b]$, thì
 $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
@@ -48,9 +48,6 @@ $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
 ::: proof
 1. Với mỗi phân hoạch, $V(f, P) \le \sum L (x_i - x_{i-1}) = L (b - a)$.
 2. Theo định lý cơ bản của giải tích (@thm:ftc-second), $|f(x_i) - f(x_{i-1})| = \big| \int_{x_{i-1}}^{x_i} f' \big| \le \int_{x_{i-1}}^{x_i} |f'|$. Cộng theo $i$, ta được $V(f, P) \le \int_a^b |f'|$. Với bất đẳng thức ngược lại, định lý giá trị trung bình (@thm:mean-value) cho một điểm $s_i \in (x_{i-1}, x_i)$ với $f(x_i) - f(x_{i-1}) = f'(s_i)(x_i - x_{i-1})$. Vậy $V(f, P) = \sum |f'(s_i)| (x_i - x_{i-1})$ không nhỏ hơn tổng dưới của $|f'|$ ứng với $P$. Cận trên đúng của các tổng dưới theo $P$ là $\int_a^b |f'|$, nên $V_a^b(f) \ge \int_a^b |f'|$.
-:::
-
-::: lean prop:bv-lipschitz
 :::
 
 Chẳng hạn, $V_0^{2\pi}(\sin) = \int_0^{2\pi} |\cos x| \, dx = 4$. Hàm sin tăng thêm $1$, giảm bớt $2$ rồi tăng thêm $1$. Hàm số $x^2 \sin(1/x)$ với giá trị $0$ tại $0$ có đạo hàm $2x \sin(1/x) - \cos(1/x)$ khi $x \ne 0$ và $0$ tại $0$. Đạo hàm bị chặn bởi $3$ trên $[0, 1]$, nên định lý giá trị trung bình làm cho hàm số là Lipschitz với hằng số $3$, và nó có biến phân bị chặn trên $[0, 1]$. Thừa số $x^2$ đóng vai trò quyết định.

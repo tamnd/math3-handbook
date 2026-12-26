@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả của đối ngẫu"
 source: content/G5-algebraic-topology/11-poincare-duality/06-pdual-consequences.md
-source_hash: "8da78fd8"
+source_hash: "c128c103"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $M$ là một đa tạp đóng $n$ chiều. Mỗi đa tạp compact có đ�
 
 Theo phần 2 của @prop:pdual-cap-cup, $\langle a \smile b, [M] \rangle = \langle b, a \frown [M] \rangle$. Vậy phép ghép cặp các tích cup là ánh xạ đối ngẫu tiếp theo bởi phép đánh giá.
 
-::: theorem thm:pdual-pairing (Phép ghép cặp tích cup)
+::: theorem thm:pdual-pairing (Phép ghép cặp tích cup) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng được $R$-định hướng $n$ chiều, và xét
 $$ H^k(M; R) \times H^{n-k}(M; R) \to R , \qquad (a, b) \mapsto \langle a \smile b, [M] \rangle . $$ {#eq:pdual-pairing}
 1. Nếu $R$ là một trường, phép ghép cặp không suy biến. Với mỗi $a \ne 0$ có $b$ với $\langle a \smile b, [M] \rangle \ne 0$, và với mỗi $b \ne 0$ có $a$ với cùng tính chất đó.
@@ -30,7 +30,7 @@ Phần 1 đúng với mọi đa tạp đóng với $F = \mathbb{Z}/2$. Trên $\m
 
 ## Số Betti và đặc trưng Euler
 
-::: corollary cor:pdual-betti-symmetry (Tính đối xứng của các số Betti)
+::: corollary cor:pdual-betti-symmetry (Tính đối xứng của các số Betti) {lean="none: chứng minh cần đối ngẫu Poincaré, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng liên thông định hướng được $n$ chiều. Khi đó $b_k = b_{n-k}$ với mỗi $k$, và các nhóm con xoắn của $H_k(M)$ và $H_{n-k-1}(M)$ đẳng cấu. Với mọi $M$ đóng, $\dim H_k(M; \mathbb{Z}/2) = \dim H_{n-k}(M; \mathbb{Z}/2)$.
 :::
 
@@ -52,7 +52,7 @@ Trong các cơ sở $\alpha_1, \alpha_2, \alpha_3$ và $\alpha_{23}, \alpha_{13}
 
 Tương tự [[euler-characteristic-cw|đặc trưng Euler của một phức CW]], đặc trưng Euler của một đa tạp đóng là $\chi(M) = \sum_k (-1)^k b_k$. Theo @thm:cell-euler-invariance, đây là số của @def:cell-euler khi $M$ là một phức CW hữu hạn.
 
-::: proposition prop:pdual-odd-euler (Số chiều lẻ)
+::: proposition prop:pdual-odd-euler (Số chiều lẻ) {lean="none: chứng minh cần đối ngẫu Poincaré, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng $n$ chiều. Khi đó $\chi(M) = \sum_k (-1)^k \dim H_k(M; \mathbb{Z}/2)$. Nếu $n$ lẻ, thì $\chi(M) = 0$.
 :::
 
@@ -66,7 +66,7 @@ Chứng minh này không cần định hướng. Chẳng hạn $\mathbb{R}P^3$ c
 
 Cho $M$ là một đa tạp đóng đã định hướng có số chiều chẵn $n = 2m$, và cho $\mathcal{T}^m$ là nhóm con xoắn của $H^m(M)$.
 
-::: definition def:pdual-intersection-form (Dạng giao)
+::: definition def:pdual-intersection-form (Dạng giao) {lean="none: định nghĩa dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Ta gọi **dạng giao** của $M$ là dạng song tuyến tính
 $$ Q_M \colon H^m(M) / \mathcal{T}^m \times H^m(M) / \mathcal{T}^m \to \mathbb{Z} , \qquad Q_M(a, b) = \langle a \smile b, [M] \rangle . $$ {#eq:pdual-intersection-form}
 :::
@@ -99,7 +99,7 @@ Các hàm `Pairing` và `Det` của `examples/G5/duality/duality.go` làm theo t
 
 ## Vành của các không gian xạ ảnh
 
-::: proposition prop:pdual-cpn (Vành của các không gian xạ ảnh qua đối ngẫu)
+::: proposition prop:pdual-cpn (Vành của các không gian xạ ảnh qua đối ngẫu) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 1. $H^*(\mathbb{C}P^n) \cong \mathbb{Z}[x] / (x^{n+1})$, với $x$ là một phần tử sinh của $H^2(\mathbb{C}P^n)$.
 2. $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[\alpha] / (\alpha^{n+1})$, với $\alpha$ là phần tử sinh của $H^1(\mathbb{R}P^n; \mathbb{Z}/2)$.
 :::
@@ -114,7 +114,7 @@ Ta chứng minh bằng quy nạp theo $n$ rằng $x^k$ sinh $H^{2k}(\mathbb{C}P^
 
 Chứng minh này chỉ dùng tích cup và đối ngẫu, chứ không dùng hình học của @thm:cup-projective trong Mục 10.5.
 
-::: proposition prop:pdual-wedge (Một tổng nêm không là đa tạp)
+::: proposition prop:pdual-wedge (Một tổng nêm không là đa tạp) {lean="none: chứng minh cần tích cup, mà Mathlib không có"}
 $\mathbb{C}P^2$ không tương đương đồng luân với $S^2 \vee S^4$. Tổng quát hơn, $S^2 \vee S^4$ không tương đương đồng luân với bất kỳ đa tạp đóng $4$ chiều nào.
 :::
 

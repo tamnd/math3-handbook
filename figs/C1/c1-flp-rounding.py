@@ -22,8 +22,8 @@ for _ in range(1200):
     PTS.append((float(x), float(r)))
 assert max(r for _, r in PTS) > 0.9
 
-ALT = ("A cloud of 1,200 dots over x from 1 to 8, with heights between 0 and 1. Over each interval [1, 2), [2, 4) "
-       "and [4, 8) a curve falls from 1 to 1/2; the dots fill the region under it evenly. No dot is above 1.")
+ALT = ("A cloud of 1,200 dots over x from 1 to 8, with heights between 0 and u. Over each interval [1, 2), [2, 4) "
+       "and [4, 8) a curve falls from u to u/2; the dots fill the region under it evenly. No dot is above u.")
 
 
 @figure("c1-flp-rounding", size=(FULL, 2.0), aspect="auto", alt=ALT)

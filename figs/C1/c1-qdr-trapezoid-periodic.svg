@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="150.77pt" viewBox="0 0 374.78 150.77">
 <!-- figure c1-qdr-trapezoid-periodic from figs/C1/c1-qdr-trapezoid-periodic.py, function periodic; fig:qdr-trapezoid-periodic -->
-<metadata id="m3-figure">{"name": "c1-qdr-trapezoid-periodic", "source": "figs/C1/c1-qdr-trapezoid-periodic.py", "function": "periodic", "labels": ["fig:qdr-trapezoid-periodic"], "sha256": "4f0364a8760a5d4de9dc464195b6ba6c3fb92f29df46f7b63ab324b8e5bcb76e", "alt": "A plot of the error against the number of panels n from 0 to 64, on a scale of powers of ten from 10^-16 to 1. The accent dots for the full period fall steeply, reach the rounding level near 10^-15 at n = 16 and stay there. The black dots for the interval [0, pi/2] fall slowly along a gentle curve, from 10^-2 to about 10^-5."}</metadata>
+<metadata id="m3-figure">{"name": "c1-qdr-trapezoid-periodic", "source": "figs/C1/c1-qdr-trapezoid-periodic.py", "function": "periodic", "labels": ["fig:qdr-trapezoid-periodic"], "sha256": "edcfafdba9cb01c1cb4222a772a68c5be24f8103e609cca07d07eb92ad2a355f", "alt": "A plot of the error against the number of panels n from 0 to 64, on a scale of powers of ten from 10^-16 to 1. The accent dots for the full period fall steeply, reach the rounding level near 10^-15 at n = 16 and stay there. The black dots for the interval [0, pi/2] fall slowly along a gentle curve, from 5 times 10^-2 to about 5 times 10^-5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

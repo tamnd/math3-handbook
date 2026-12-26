@@ -27,10 +27,10 @@ POWER = EV[-1] - rq
 assert round(POWER, 3) == 0.142
 
 ALT = ("The Ritz values of Lanczos as dots, with the step k from 1 to 30 across and the value from 0 to 8 up. At "
-       "step k there are k dots. The dots fan out from near 4 at step 1: the top and bottom dots move quickly to "
-       "the ends of the spectrum, 0 and 8, marked by a bar on the right, while the dots in the middle stay "
-       "spread out. A hollow dot at step 30 marks the Rayleigh quotient of 30 power steps, visibly lower than "
-       "the top Ritz value.")
+       "step k there are k dots. The dots fan out from near 4 at step 1: the top and bottom dots move quickly to the "
+       "ends of the spectrum, 0 and 8, marked by a bar on the right, while the dots in the middle stay spread out. A "
+       "hollow dot just right of step 30 marks the Rayleigh quotient of 30 power steps, visibly lower than the top "
+       "Ritz value.")
 
 
 @figure("c3-arn-opening", size=(WIDE, 2.5), aspect="auto", alt=ALT)

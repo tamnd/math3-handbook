@@ -1,0 +1,11 @@
+# The labels of figs/F9/f9-itma-opening.py in Vietnamese.
+'Do sets of this size have measure zero?': 'Tập với lực lượng này có độ đo 0 không?'
+'Do so many null sets have a null union?': 'Hợp của ngần ấy tập độ đo 0 có độ đo 0 không?'
+'Do so many functions have a bound': 'Ngần ấy hàm có một cận trên'
+'at almost all places?': 'tại hầu hết mọi chỗ không?'
+'yes': 'có'
+'no': 'không'
+'not decided in ZFC': 'ZFC không quyết định'
+'yes under MA': 'khi có MA: có'
+alt:
+  f9-itma-opening: "Một đường nằm ngang có một dấu cho aleph_0 ở bên trái, một phần đậm cho aleph_1, aleph_2, v.v. ở giữa, và một dấu cho continuum ở bên phải. Phía dưới là ba hàng, mỗi hàng ứng với một câu hỏi. Trong mỗi hàng, cột bên trái ghi “có”, cột ở giữa ghi “ZFC không quyết định” và “khi có MA: có”, và cột bên phải ghi “không”."

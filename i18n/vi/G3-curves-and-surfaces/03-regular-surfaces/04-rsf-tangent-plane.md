@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng tiếp xúc và vi phân
 source: content/G3-curves-and-surfaces/03-regular-surfaces/04-rsf-tangent-plane.md
-source_hash: "d00b9eac"
+source_hash: "3059423e"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $S$ là một mặt chính quy và $\mathbf{p} \in S$. Một vectơ $\mathbf
 
 Đây là [[tangent-space-level-set|không gian tiếp xúc]] của N2 (@def:tangent-space-level-set), với các đường cong trơn thay cho các đường cong lớp $C^1$. Định lý tiếp theo cho thấy tên gọi "mặt phẳng" là đúng.
 
-::: theorem thm:rsf-tangent-plane (Mặt phẳng tiếp xúc trong một bản đồ)
+::: theorem thm:rsf-tangent-plane (Mặt phẳng tiếp xúc trong một bản đồ) {lean="none: thư viện này chỉ có bao hàm thức từ ảnh của vi phân vào mặt phẳng tiếp xúc, chưa có đẳng thức"}
 Cho $\mathbf{x} \colon U \to S$ là một tham số hóa với $\mathbf{x}(\mathbf{q}) = \mathbf{p}$. Khi đó $T_{\mathbf{p}}S = d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2)$, mặt phẳng qua $\mathbf{0}$ sinh bởi $\mathbf{x}_u(\mathbf{q})$ và $\mathbf{x}_v(\mathbf{q})$. Nó không phụ thuộc vào bản đồ.
 :::
 
@@ -31,9 +31,6 @@ Cho $(a, b) \in \mathbb{R}^2$. Đường cong $\boldsymbol{\alpha}(t) = \mathbf{
 Ngược lại, cho $\boldsymbol{\alpha}$ là một đường cong trên $S$ với $\boldsymbol{\alpha}(0) = \mathbf{p}$. Lấy $W$ và $\mathbf{G}$ của @lem:rsf-smooth-inverse. Với $t$ nhỏ, điểm $\boldsymbol{\alpha}(t)$ nằm trong $W \cap S$, nên $\boldsymbol{\beta}(t) = \mathbf{G}(\boldsymbol{\alpha}(t))$ là một đường cong trơn trong $U$ với $\mathbf{x}(\boldsymbol{\beta}(t)) = \boldsymbol{\alpha}(t)$. Nếu $\boldsymbol{\beta}(t) = (u(t), v(t))$, quy tắc dây chuyền cho
 $$ \boldsymbol{\alpha}'(0) = u'(0)\,\mathbf{x}_u(\mathbf{q}) + v'(0)\,\mathbf{x}_v(\mathbf{q}) \in d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2) . $$ {#eq:rsf-velocity}
 Định nghĩa của $T_{\mathbf{p}}S$ không nhắc đến bản đồ nào, nên mặt phẳng này như nhau với mọi bản đồ.
-:::
-
-::: lean thm:rsf-tangent-plane
 :::
 
 @fig:rsf-tangent-plane cho thấy một đường cong trên một mặt và vận tốc của nó trong mặt phẳng tiếp xúc. Đường cong $\boldsymbol{\beta} = (u(t), v(t))$ trong chứng minh là đường cong $\boldsymbol{\alpha}$ viết trong tọa độ, và @eq:rsf-velocity nói rằng vận tốc của nó có tọa độ $(u'(0), v'(0))$ trong cơ sở $\mathbf{x}_u$, $\mathbf{x}_v$ của $T_{\mathbf{p}}S$. Mặt phẳng afin $\mathbf{p} + T_{\mathbf{p}}S$ là mặt phẳng chạm vào $S$ tại $\mathbf{p}$. Nó là [[tangent-plane|mặt phẳng tiếp xúc]] của một đồ thị trong N2, và là mặt phẳng của @def:surf-tangent-plane với một mảnh mặt.

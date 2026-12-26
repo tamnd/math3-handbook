@@ -1,0 +1,11 @@
+key: imkelly1986
+type: article
+authors: [Geun Bin Im, G. M. Kelly]
+title: A universal property of the convolution monoidal structure
+venue: Journal of Pure and Applied Algebra
+volume: 43
+year: 1986
+pages: 75-88
+doi: 10.1016/0022-4049(86)90005-8
+open: false
+note: Shows that the presheaves with the convolution product are the free cocomplete monoidal category on a small monoidal category, with a product that keeps colimits in each variable.

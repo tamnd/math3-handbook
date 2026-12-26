@@ -1,7 +1,7 @@
 ---
 title: "Mức phân bố"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/08-anbv-level.md
-source_hash: "89243c9c"
+source_hash: "2d633570"
 translator: agent
 reviewed_by: ""
 ---

@@ -6,7 +6,7 @@ Euler's integral is one description of $\Gamma$. This section gives a second one
 
 ## Gauss's limit and the Weierstrass product
 
-::: theorem thm:gz-gamma-product (Gauss's limit and the Weierstrass product)
+::: theorem thm:gz-gamma-product (Gauss's limit and the Weierstrass product) {lean="none: this library has the limit of Gauss, but not the Weierstrass product"}
 For every $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$,
 $$ \Gamma(z) = \lim_{n \to \infty} \frac{n! \, n^z}{z (z + 1) \cdots (z + n)} . $$ {#eq:gz-gauss}
 The function $\frac{1}{\Gamma}$ extends to an entire function, and with Euler's constant $\gamma$,
@@ -22,9 +22,6 @@ For $0 \le t \le n$, $0 \le e^{-t} - (1 - \frac{t}{n})^n \le \frac{t^2}{n} e^{-t
 Now write $n^{-z} = e^{-z \ln n}$ and $H_n = \sum_{k \le n} \frac1k$. Then
 $$ \frac{1}{G_n(z)} = z \, e^{z (H_n - \ln n)} \prod_{k = 1}^{n} \Big( 1 + \frac{z}{k} \Big) e^{-z/k} . $$
 Fix $R > 0$. For $k \ge 2R$ and $|z| \le R$, the factor $(1 + \frac{z}{k}) e^{-z/k}$ is $e^{h_k(z)}$ with the principal logarithm $h_k(z) = \operatorname{Log}(1 + \frac zk) - \frac zk$, and $|h_k(z)| \le \frac{|z|^2}{k^2}$. By the M-test (@prop:nsp-m-test) the sum of the $h_k$ converges uniformly on $|z| \le R$, so the product of the factors with $k \ge 2R$ converges uniformly. The finitely many other factors are polynomials times exponentials. With $H_n - \ln n \to \gamma$ (@cor:euler-constant), $\frac{1}{G_n}$ converges locally uniformly on $\mathbb{C}$ to the right side $E(z)$ of @eq:gz-weierstrass. By @thm:cif-weierstrass, $E$ is entire. On $\operatorname{Re} z > 0$ we have $E \Gamma = 1$, so $E \Gamma = 1$ on the whole domain of $\Gamma$ by the identity theorem. This gives @eq:gz-weierstrass, and @eq:gz-gauss follows for all $z$.
-:::
-
-::: lean thm:gz-gamma-product
 :::
 
 ::: corollary cor:gz-gamma-no-zeros (The gamma function has no zeros)

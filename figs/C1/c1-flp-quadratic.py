@@ -35,8 +35,9 @@ assert ERR[1e4][0] > 1e-9 and ERR[1e8][0] > 0.2
 FLOOR = -17
 
 ALT = ("A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. "
-       "The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of "
-       "slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b.")
+       "The school formula (dots) climbs from about 5 times 10^-15 at b = 10 to 1 near b = 10^8, close to a dashed "
+       "line of slope 2. The stable formula (accent) stays at the bottom of the plot, near or below 10^-16, for "
+       "every b.")
 
 
 @figure("c1-flp-quadratic", size=(FULL, 2.2), aspect="auto", alt=ALT)

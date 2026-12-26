@@ -28,16 +28,13 @@ The function $g = \rho h$ is smooth in $(\rho, \theta)$ up to $\rho = 0$, so it 
 $$ g(\rho, \theta) = \rho - \frac{K(\mathbf{p})}{6}\,\rho^3 + R(\rho, \theta) , \qquad \lvert R(\rho, \theta) \rvert \le M\rho^4 , $$ {#eq:geo-g-taylor}
 with a constant $M$ that does not depend on $\theta$.
 
-::: theorem thm:geo-circumference (Bertrand, Diguet and Puiseux)
+::: theorem thm:geo-circumference (Bertrand, Diguet and Puiseux) {lean="none: this library has only the step from the first formula to the second, not the expansion of the length of the geodesic circle"}
 Let $C(r)$ be the length of the geodesic circle of radius $r$ about $\mathbf{p}$. Then
 $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf{p}) = \lim_{r \to 0} \frac{3}{\pi} \cdot \frac{2\pi r - C(r)}{r^3} . $$ {#eq:geo-circumference}
 :::
 
 ::: proof
 Integrate @eq:geo-g-taylor over $0 \le \theta \le 2\pi$ with $\rho = r$, and use @eq:geo-circle-length.
-:::
-
-::: lean thm:geo-circumference
 :::
 
 A bug on the surface can measure $K(\mathbf{p})$ with a rope. It walks the distance $r$ from $\mathbf{p}$ in all directions, marks the points, and measures the length of the closed curve through them. If the curve is shorter than $2\pi r$, the curvature is positive, and if it is longer, the curvature is negative. This is one more proof that $K$ is intrinsic, and it needs no chart. In the same way the area of the geodesic disc of radius $r$ is $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ (@exr:geo-area-proof). @fig:geo-circumference compares the three surfaces of constant curvature.

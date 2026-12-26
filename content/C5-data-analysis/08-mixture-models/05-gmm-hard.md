@@ -10,7 +10,7 @@ Fix $\sigma > 0$ and take the mixture with the equal weights $\pi_j = 1/k$ and t
 $$ \gamma_{ij} = \frac{\exp\big( -\lVert x_i - \mu_j \rVert^2 / (2\sigma^2) \big)}{\sum_{l=1}^{k} \exp\big( -\lVert x_i - \mu_l \rVert^2 / (2\sigma^2) \big)} . $$ {#eq:gmm-spherical}
 The M step for the means is the middle part of @eq:gmm-m-step. Write $E_\sigma(M)$ for the means after one step of EM from the means $M = (\mu_1, \dots, \mu_k)$. Write $L(M)$ for the means after one round of Lloyd's algorithm (@def:kmc-lloyd): assign each point to its nearest centre in $M$, and move each centre to the mean of its cluster.
 
-::: theorem thm:gmm-hard-limit (Lloyd's algorithm is the limit of EM)
+::: theorem thm:gmm-hard-limit (Lloyd's algorithm is the limit of EM) {lean="none: this library has only the limit of the responsibilities, not the limit of the run of EM"}
 1. Let $x_i$ have a unique nearest centre $\mu_c$ in $M$. Then $\gamma_{ij} \to [j = c]$ as $\sigma \to 0$.
 2. Let $M^0$ be a start, and let $M^{t+1} = L(M^t)$ be the run of Lloyd's algorithm. Assume that for $t < T$, each point has a unique nearest centre in $M^t$ and no cluster is empty. Let $M_\sigma^0 = M^0$ and $M_\sigma^{t+1} = E_\sigma(M_\sigma^t)$. Then $M_\sigma^t \to M^t$ as $\sigma \to 0$, for each $t \le T$.
 :::
@@ -21,9 +21,6 @@ $$ \gamma_{ij} = \frac{\exp\big( -(d_{ij} - d_{ic}) / (2\sigma^2) \big)}{1 + \su
 For $l \ne c$ the difference $d_{il} - d_{ic}$ is positive, so its term tends to 0. This gives part 1.
 
 For part 2 we prove a little more: if $M_\sigma \to M$ as $\sigma \to 0$, and the points have unique nearest centres in $M$ and no empty clusters, then $E_\sigma(M_\sigma) \to L(M)$. Let $\delta > 0$ be the least gap $d_{il} - d_{ic}$ over all $i$ and all $l \ne c$, computed for $M$. The gaps are continuous in the centres, so for $\sigma$ small they are at least $\delta / 2$ for $M_\sigma$, with the same nearest centres. Each term with $l \ne c$ is then at most $\exp(-\delta / (4\sigma^2))$, so the responsibilities for $M_\sigma$ tend to the indicators of the clusters $C_j$ of $M$. So $N_j \to \lvert C_j \rvert > 0$, and $\sum_i \gamma_{ij} x_i \to \sum_{i \in C_j} x_i$. The quotient tends to the mean of $C_j$, which is the $j$th centre of $L(M)$. Part 2 follows by induction on $t$.
-:::
-
-::: lean thm:gmm-hard-limit
 :::
 
 The assumptions matter. With a tie and $M$ fixed, the limit of part 1 splits the point between the nearest centres. In part 2 a tie can make the limit differ from Lloyd's algorithm with its tie-break. @fig:gmm-hard shows the limit on simulated data, from the same start for all $\sigma$.

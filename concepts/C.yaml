@@ -4967,6 +4967,110 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: stream-cipher
+  term:
+    en: stream cipher
+    vi: mã dòng
+  forms:
+    en: [stream ciphers]
+  home: C9/03-symmetric-encryption/01-symc-opening
+  prerequisites: [one-time-pad]
+- id: nonce
+  term:
+    en: nonce
+    vi: số dùng một lần
+  forms:
+    en: [nonces]
+  home: C9/03-symmetric-encryption/01-symc-opening
+  prerequisites: [stream-cipher]
+- id: chosen-plaintext-security
+  term:
+    en: chosen-plaintext security
+    vi: độ an toàn trước tấn công chọn bản rõ
+  forms:
+    en: [CPA security, CPA-secure]
+  home: C9/03-symmetric-encryption/02-symc-cpa
+  prerequisites: [security-game, negligible-function, efficient-adversary]
+- id: block-cipher
+  term:
+    en: block cipher
+    vi: mã khối
+  forms:
+    en: [block ciphers]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [distinguisher]
+- id: aes-cipher
+  term:
+    en: AES
+    vi: AES
+  forms:
+    en: [Advanced Encryption Standard, AES-128]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [block-cipher, finite-field]
+- id: s-box
+  term:
+    en: S-box
+    vi: hộp S
+  forms:
+    en: [S-boxes, substitution box]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [block-cipher, finite-field]
+- id: branch-number
+  term:
+    en: branch number
+    vi: số nhánh
+  forms:
+    en: [branch numbers]
+  home: C9/03-symmetric-encryption/03-symc-aes
+  prerequisites: [aes-cipher]
+- id: cipher-block-chaining
+  term:
+    en: cipher block chaining
+    vi: chế độ xích các khối mã
+  forms:
+    en: [CBC mode, CBC]
+  home: C9/03-symmetric-encryption/04-symc-modes
+  prerequisites: [block-cipher, chosen-plaintext-security]
+- id: counter-mode
+  term:
+    en: counter mode
+    vi: chế độ bộ đếm
+  forms:
+    en: [CTR mode]
+  home: C9/03-symmetric-encryption/04-symc-modes
+  prerequisites: [block-cipher, nonce, chosen-plaintext-security]
+- id: chosen-ciphertext-security
+  term:
+    en: chosen-ciphertext security
+    vi: độ an toàn trước tấn công chọn bản mã
+  forms:
+    en: [CCA security, CCA-secure]
+  home: C9/03-symmetric-encryption/05-symc-cca
+  prerequisites: [chosen-plaintext-security]
+- id: padding-oracle-attack
+  term:
+    en: padding oracle attack
+    vi: tấn công dùng máy kiểm tra phần đệm
+  forms:
+    en: [padding oracle attacks]
+  home: C9/03-symmetric-encryption/05-symc-cca
+  prerequisites: [cipher-block-chaining, chosen-ciphertext-security]
+- id: meet-in-the-middle-attack
+  term:
+    en: meet-in-the-middle attack
+    vi: tấn công gặp nhau ở giữa
+  forms:
+    en: [meet-in-the-middle attacks, meet in the middle]
+  home: C9/03-symmetric-encryption/06-symc-search
+  prerequisites: [block-cipher]
+- id: differential-cryptanalysis
+  term:
+    en: differential cryptanalysis
+    vi: thám mã vi sai
+  forms:
+    en: [differential attack, differential attacks]
+  home: C9/03-symmetric-encryption/07-symc-differential
+  prerequisites: [block-cipher, s-box]
 # Chapter 10
 - id: euclidean-lattice-dual
   term:

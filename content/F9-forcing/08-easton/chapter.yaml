@@ -1,0 +1,5 @@
+title: Easton's theorem on the continuum function
+budget: 36
+concepts: [continuum-function, easton-function, easton-support, easton-theorem, class-forcing, singular-cardinals-hypothesis]
+figures: [f9-east-opening, f9-east-laws, f9-east-order, f9-east-lemma, f9-east-support, f9-east-split, f9-east-singular, f9-east-silver, f9-east-calculator]
+sources: [baumgartnerprikry1976, easton1970, hausdorff1904, holyetal2016, jech2003, kanamori2008, konig1905, kunen2011, magidor1977, magidor1977a, mathlib2026, shelah1994, silver1975, solovay1965]

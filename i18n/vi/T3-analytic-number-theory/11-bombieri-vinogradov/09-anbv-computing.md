@@ -1,7 +1,7 @@
 ---
 title: "Tính các sai số"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/09-anbv-computing.md
-source_hash: "f4ea6458"
+source_hash: "e3ac626c"
 translator: agent
 reviewed_by: ""
 ---

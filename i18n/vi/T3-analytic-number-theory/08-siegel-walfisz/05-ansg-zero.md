@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách của không điểm"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/05-ansg-zero.md
-source_hash: "6e19fcbd"
+source_hash: "0eef1ebb"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,5 +46,5 @@ Hai dạng của định lý Siegel nói cùng một điều. Giả sử ta bi�
 
 ::: check chk:ansg-zero
 1. Giả sử $L(1, \chi) \ge \frac{1}{10 \log q}$ với một $q \ge 8$ nào đó. Từ đó suy ra cận nào cho các không điểm thực?
-2. Vì sao chiều ngược lại cần các không điểm tránh xa $1$ trên cả đoạn $[1 - \eta, 1]$, chứ không chỉ tại điểm $1 - \eta$?
+2. Vì sao chiều ngược lại cần điều kiện không có không điểm nào trên cả đoạn $[1 - \eta, 1]$, chứ không chỉ tại điểm $1 - \eta$?
 :::

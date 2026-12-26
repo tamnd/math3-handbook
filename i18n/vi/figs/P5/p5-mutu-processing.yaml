@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-mutu-processing.py in Vietnamese.
+'$\text{bound } 0.64^k$': '$\text{cận } 0.64^k$'
+'$\text{bars } I(X_0; X_k)$': '$\text{cột } I(X_0; X_k)$'
+alt:
+  p5-mutu-processing: "Mười một cột ứng với k từ 0 đến 10. Độ cao của các cột giảm từ 1 qua 0.531 và 0.320 xuống dưới 0.01. Một đường gấp khúc nét đứt với các chấm cho cận 0.64 lũy thừa k xuất phát từ cùng độ cao 1 và sau đó luôn nằm phía trên các cột một chút."

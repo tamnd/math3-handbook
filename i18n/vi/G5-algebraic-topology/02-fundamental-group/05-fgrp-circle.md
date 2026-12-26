@@ -1,7 +1,7 @@
 ---
 title: Đường tròn
 source: content/G5-algebraic-topology/02-fundamental-group/05-fgrp-circle.md
-source_hash: "5c65108e"
+source_hash: "c912db2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Cho $f$ là một vòng trong $S^1$ và $\tilde{f}$ là một phép nâng của 
 
 Số $\deg f$ là một số nguyên, vì $p(\tilde{f}(1)) = f(1) = f(0) = p(\tilde{f}(0))$. Nó không phụ thuộc vào phép nâng, vì hai phép nâng sai khác nhau một hằng số (@lem:fgrp-unique-lift). Với các vòng của @eq:fgrp-omega, $s \mapsto n s$ là một phép nâng của $\omega_n$, nên $\deg \omega_n = n$. Vòng của @fig:fgrp-helix có bậc $2$.
 
-::: lemma lem:fgrp-degree-homotopy (Đồng luân qua các vòng)
+::: lemma lem:fgrp-degree-homotopy (Đồng luân qua các vòng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon I \times I \to S^1$ là một ánh xạ với $F(0, t) = F(1, t)$ với mọi $t$. Khi đó các vòng $F(\cdot, 0)$ và $F(\cdot, 1)$ có cùng bậc.
 :::
 
@@ -90,7 +90,7 @@ Cho $u(s) = (\cos \pi s, \sin \pi s)$ và $l(s) = (\cos \pi s, -\sin \pi s)$, n�
 Cho $\tau(x, y) = (x, -y)$ là phép đối xứng của $S^1$ qua trục $x$. Nó giữ cố định $(1, 0)$, và $\tau \circ \omega_n = \omega_{-n}$, nên $\tau_*$ là phép nhân với $-1$ trên $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$. Phép quay $\mathrm{rot}_\alpha$ một góc $\alpha$ đồng luân với $\mathrm{id}_{S^1}$ qua đồng luân $(z, t) \mapsto \mathrm{rot}_{t\alpha}(z)$. Vết của $(1, 0)$ là một cung $h$, và phần 1 của @thm:fgrp-homotopy-invariance cho $(\mathrm{rot}_\alpha)_* = \beta_h$. Cho $d$ là độ thay đổi của một phép nâng của đường đi $h$. Một phép nâng của $\bar{h} \cdot f \cdot h$ dịch chuyển một lượng $-d$, rồi $\deg f$, rồi $d$, nên $\beta_h[f]$ có bậc của $[f]$. Vậy mỗi phép quay có bậc $1$, còn $\tau$ có bậc $-1$. Do đó $\tau$ không đồng luân với một phép quay. Ánh xạ xuyên tâm đối $z \mapsto -z$ là phép quay một góc $\pi$, nên trên $S^1$ nó đồng luân với ánh xạ đồng nhất.
 :::
 
-::: proposition prop:fgrp-circle-classes (Các ánh xạ của đường tròn sai khác đồng luân)
+::: proposition prop:fgrp-circle-classes (Các ánh xạ của đường tròn sai khác đồng luân) {lean="none: Mathlib có số vòng quấn của một vòng, nhưng không có bậc của một ánh xạ của đường tròn"}
 Hai ánh xạ $S^1 \to S^1$ đồng luân với nhau đúng khi chúng có cùng bậc. Vậy bậc là một song ánh từ tập $[S^1, S^1]$ các lớp đồng luân lên $\mathbb{Z}$, và lớp có bậc $n$ chứa ánh xạ $z \mapsto z^n$.
 :::
 
@@ -104,7 +104,7 @@ Khi đó $H(0, t) = p(x_0)$ và $H(1, t) = p(x_0 + n) = p(x_0)$, nên mỗi $H(\
 
 ## Xuyến
 
-::: corollary cor:fgrp-torus (Nhóm cơ bản của xuyến)
+::: corollary cor:fgrp-torus (Nhóm cơ bản của xuyến) {lean="none: chứng minh cần nhóm cơ bản của một tích, mà thư viện này chưa phát biểu"}
 Cho $x_0 = ((1, 0), (1, 0))$. Khi đó $\pi_1(T^2, x_0) \cong \mathbb{Z}^2$, và lớp của vòng $(\omega_m, \omega_n)$ ứng với $(m, n)$. Các vòng $a$ và $b$ của @ex:fgrp-torus-loops cho các phần tử sinh $(1, 0)$ và $(0, 1)$.
 :::
 

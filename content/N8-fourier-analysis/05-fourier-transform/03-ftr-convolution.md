@@ -20,7 +20,7 @@ There is no unit for convolution in $L^1(\mathbb{R}^n)$. If $f * u = f$ for all 
 
 Differentiation in $x$ becomes multiplication by $2\pi i \xi_j$, and multiplication by $x_j$ becomes differentiation in $\xi$. We write $\partial_j$ for $\frac{\partial}{\partial x_j}$.
 
-::: proposition prop:ftr-derivative (Derivatives and moments)
+::: proposition prop:ftr-derivative (Derivatives and moments) {lean="none: this library has it only in one variable, not in every dimension"}
 Let $f \in L^1(\mathbb{R}^n)$ and $1 \le j \le n$.
 
 1. If $f$ is $C^1$ and $\partial_j f \in L^1(\mathbb{R}^n)$, then $\widehat{\partial_j f}(\xi) = 2\pi i \xi_j \, \hat f(\xi)$.
@@ -33,9 +33,6 @@ $$ \int_{\mathbb{R}} \partial_1 f(t, x') \, e^{-2\pi i t \xi_1} \, dt = 2\pi i \
 Multiply by $e^{-2\pi i x' \cdot \xi'}$ and integrate over $x'$.
 
 Part 2. The derivative of $f(x) e^{-2\pi i x \cdot \xi}$ in $\xi_j$ is $-2\pi i x_j f(x) e^{-2\pi i x \cdot \xi}$, of modulus $2\pi |x_j f(x)|$, an integrable bound that does not depend on $\xi$. By @thm:mct-parameter-derivative we may differentiate under the integral sign. The derivative is $\hat g$, which is continuous by @thm:ftr-riemann-lebesgue.
-:::
-
-::: lean prop:ftr-derivative
 :::
 
 Repeating the two parts gives the rules for multi-indices. For $\alpha = (\alpha_1, \dots, \alpha_n)$ write $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$ and $|\alpha| = \alpha_1 + \dots + \alpha_n$. If $f$ is $C^k$ and $\partial^\alpha f \in L^1$ for $|\alpha| \le k$, then

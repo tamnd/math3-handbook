@@ -16,6 +16,9 @@ Then for $0 < \varepsilon < \rho/C$ the solution of $x' = \varepsilon f(x, t)$, 
 $$ \lvert x(t) - Y(\varepsilon t)\rvert \le C\varepsilon \qquad \text{for } 0 \le t \le \frac T\varepsilon . $$ {#eq:kam-averaging-bound}
 :::
 
+::: lean thm:kam-averaging
+:::
+
 You prove this in @exr:kam-averaging. The main point is short. Let $y(t) = Y(\varepsilon t)$ and $g = f - \bar f$. The integral $G(x, t) = \int_0^tg(x, s)\,ds$ is periodic in $t$, because $g$ has the mean $0$. So it stays bounded, although the time is long. The point $y(s)$ moves with a speed of at most $\varepsilon B$, and this adds a second bounded term. Hence $\varepsilon\int_0^tg(y(s), s)\,ds$ has the size $\varepsilon$, and Gronwall's inequality does the rest. One must also show that $x$ does not leave $D$ before the time $T/\varepsilon$.
 
 The theorem controls times of order $1/\varepsilon$, and no longer times. The constant grows with $T$ like $Te^{LT}$.
@@ -47,6 +50,9 @@ Consider $\varphi' = \nu(I) + \varepsilon f(\varphi, I)$, $I' = \varepsilon g(\v
 $$ J' = \varepsilon\,\bar g(J) , \qquad \bar g(J) = \frac1{(2\pi)^n}\int_{[0, 2\pi]^n}g(\varphi, J)\,d\varphi_1 \cdots d\varphi_n . $$ {#eq:kam-torus-mean}
 :::
 
+::: lean def:kam-averaging-principle
+:::
+
 This is a principle and not a theorem. For a nonresonant $\nu$, @prop:larn-weyl makes it plausible: time averages are averages over the torus. For $n = 1$ and $\nu(I) \ge \nu_0 > 0$ it is a theorem. One can take the angle as the new time, and then @thm:kam-averaging applies up to terms of the size $\varepsilon^2$ in $dI/d\varphi$. For $n \ge 2$ it can be false.
 
 ::: example ex:kam-averaging-fails (A resonance)
@@ -75,6 +81,9 @@ with $\psi(0) = \phi(0)$ and $\psi'(0) = \phi'(0)$.
 1. There are $C$ and $\Omega_0$ such that $\lvert\phi(t) - \psi(t)\rvert \le C/\Omega$ for $0 \le t \le T$ and $\Omega \ge \Omega_0$.
 2. If $d^2\Omega^2 > 2g\ell$, then $V$ has a strict local minimum at $\psi = 0$, and the nearest maxima are at $\cos\psi = 2g\ell/(d^2\Omega^2)$.
 3. If $d^2\Omega^2 \le 2g\ell$, then $V$ has a strict local maximum at $\psi = 0$.
+:::
+
+::: lean prop:kam-kapitza
 :::
 
 You prove this in @exr:kam-kapitza. The condition is the one of @prop:sosc-kapitza. The new term has a meaning. The fast part of $\phi'$ is $-\frac a\ell\sin\Omega t\sin\phi$, and the mean of half its square is $\frac{a^2}{4\ell^2}\sin^2\phi$. So the averaged potential is the potential energy plus the mean kinetic energy of the fast motion, both divided by $m\ell^2$. This energy is $0$ at $\phi = 0$ and large for a horizontal pendulum. It pushes the pendulum toward the vertical line.

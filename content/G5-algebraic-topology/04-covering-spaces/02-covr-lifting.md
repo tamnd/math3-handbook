@@ -16,7 +16,7 @@ Let $p \colon \tilde{X} \to X$ be a map. An open set $U \subseteq X$ is **evenly
 An evenly covered set. The base $X$ is at the bottom, with an open set $U$. Above it, $p^{-1}(U)$ is a union of three disjoint open sets $V_1$, $V_2$ and $V_3$, and the arrows show that $p$ maps each of them onto $U$. The point $x$ of $U$ has one preimage in each sheet.
 :::
 
-::: lemma lem:covr-sheets-constant (The number of sheets)
+::: lemma lem:covr-sheets-constant (The number of sheets) {lean="none: this library has not stated it yet"}
 Let $p \colon \tilde{X} \to X$ be a covering map. The number of points of the fiber $p^{-1}(x)$ is locally constant in $x$. If $X$ is connected, it is the same for all $x \in X$, and if also $\tilde{X}$ is not empty, then $p$ is onto.
 :::
 
@@ -98,7 +98,7 @@ Let $\tilde{f}$ be a loop at $\tilde{x}_0$ with $p_* [\tilde{f}] = 1$. Then $p \
 If the lift $\tilde{f}$ of $f$ from $\tilde{x}_0$ is a loop, then $[f] = p_* [\tilde{f}]$ lies in $H$. Conversely, let $[f] = p_* [\tilde{g}]$ for a loop $\tilde{g}$ at $\tilde{x}_0$. The lift of $p \circ \tilde{g}$ from $\tilde{x}_0$ is $\tilde{g}$, a loop. Since $f \simeq p \circ \tilde{g}$ rel $\partial I$, the lift of $f$ from $\tilde{x}_0$ ends at the same point $\tilde{x}_0$, by @cor:covr-path-homotopy.
 :::
 
-::: proposition prop:covr-sheets (The number of sheets)
+::: proposition prop:covr-sheets (The number of sheets) {lean="none: this library has not stated it yet"}
 Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be a covering map with $\tilde{X}$ and $X$ path-connected, and let $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$. The map $H [f] \mapsto \tilde{x}_0 \cdot [f]$ is a bijection from the set of the right cosets of $H$ in $\pi_1(X, x_0)$ to the fiber $p^{-1}(x_0)$. So the number of sheets of $p$ is the index $[\pi_1(X, x_0) : H]$.
 :::
 
@@ -116,7 +116,7 @@ For the tree over the figure eight, $\Gamma$ is its own maximal tree, so $\pi_1(
 
 The subgroup $H$ depends on the choice of $\tilde{x}_0$ in the fiber, but only up to conjugacy.
 
-::: lemma lem:covr-conjugate (Changing the point of the fiber)
+::: lemma lem:covr-conjugate (Changing the point of the fiber) {lean="none: this library has not stated it yet"}
 Let $p \colon \tilde{X} \to X$ be a covering map, let $\tilde{x}_0, \tilde{x}_1 \in p^{-1}(x_0)$, and let $\tilde{x}_1 = \tilde{x}_0 \cdot [g]$. Then
 $$ p_* \pi_1(\tilde{X}, \tilde{x}_1) = [g]^{-1} \, p_* \pi_1(\tilde{X}, \tilde{x}_0) \, [g] . $$ {#eq:covr-conjugate}
 If $\tilde{X}$ is path-connected, the subgroups $p_* \pi_1(\tilde{X}, \tilde{x})$ for the points $\tilde{x}$ of the fiber form a full conjugacy class of subgroups of $\pi_1(X, x_0)$.

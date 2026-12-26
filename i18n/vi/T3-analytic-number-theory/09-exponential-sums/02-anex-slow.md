@@ -1,7 +1,7 @@
 ---
 title: "Các tổng có pha biến thiên chậm"
 source: content/T3-analytic-number-theory/09-exponential-sums/02-anex-slow.md
-source_hash: "675e3a92"
+source_hash: "b804cbd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Nếu $\alpha$ là một số nguyên, giá trị nhỏ nhất ở vế phải l
 :::
 
 ::: proof
-Cận $N$ là cận tầm thường. Giả sử $\alpha$ không phải là số nguyên, và cho $a, a + 1, \dots, a + M - 1$ là các số nguyên của $I$. Tổng bằng $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$. Ta có $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ và $|e(M\alpha) - 1| \le 2$. Vậy tổng không vượt quá $\frac{1}{\sin \pi \lVert \alpha \rVert}$. Với $0 \le y \le \frac12$, hàm sin là hàm lõm, nên $\sin \pi y \ge 2y$.
+Cận $N$ là cận tầm thường. Giả sử $\alpha$ không phải là số nguyên, và cho $a, a + 1, \dots, a + M - 1$ là các số nguyên của $I$. Tổng bằng $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$. Ta có $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ và $|e(M\alpha) - 1| \le 2$. Vậy tổng có giá trị tuyệt đối không vượt quá $\frac{1}{\sin \pi \lVert \alpha \rVert}$. Với $0 \le y \le \frac12$, hàm sin là hàm lõm, nên $\sin \pi y \ge 2y$.
 :::
 
 Hầu hết các chứng minh của chương này dẫn tới nhiều tổng tuyến tính với các pha $m\alpha$. Số $m\alpha$ gần một số nguyên thường xuyên đến mức nào? Nếu $\alpha$ gần một phân số $\frac aq$, thì $q$ điểm liên tiếp nằm gần $q$ phân số khác nhau có mẫu số $q$. @fig:anex-minima cho thấy điều này.
@@ -65,7 +65,7 @@ Nếu $a = b$, tổng có độ lớn 1, và $\cot \frac{\pi\lambda}{2} \ge \cot
 *Bước 2: một tổng khử liên tiếp.* Viết $e_n = e(f(n))$ và $g_n = f(n + 1) - f(n)$ với $a \le n < b$. Theo định lý giá trị trung bình, $g_n$ là một giá trị của $f'$ trong $(n, n + 1)$. Vậy $\lambda \le g_a \le g_{a + 1} \le \dots \le g_{b - 1} \le 1 - \lambda$. Vì $e_n - e_{n + 1} = e_n (1 - e(g_n))$, ta có $e_n = (e_n - e_{n + 1}) \, C_n$ với $C_n = \frac{1}{1 - e(g_n)} = \frac12 (1 + i \cot \pi g_n)$. Cộng các đẳng thức này với $a \le n < b$, cộng thêm $e_b$, rồi gom các thừa số của mỗi $e_n$:
 $$ \sum_{n = a}^b e_n = e_a C_a + \sum_{n = a + 1}^{b - 1} e_n (C_n - C_{n - 1}) + e_b (1 - C_{b - 1}) . $$ {#eq:anex-telescoping}
 
-*Bước 3: các độ lớn.* Hàm cotang giảm trên $(0, \pi)$, nên các số $\cot \pi g_n$ giảm dần. Tổng ở giữa không vượt quá $\frac12 (\cot \pi g_a - \cot \pi g_{b - 1})$. Hơn nữa $|C_a| = \frac{1}{2 \sin \pi g_a}$ và $|1 - C_{b - 1}| = \frac{1}{2 \sin \pi g_{b - 1}}$. Các công thức $\frac{1 + \cos y}{\sin y} = \cot \frac y2$ và $\frac{1 - \cos y}{\sin y} = \tan \frac y2$ cho tổng cộng
+*Bước 3: các độ lớn.* Hàm cotang giảm trên $(0, \pi)$, nên các số $\cot \pi g_n$ giảm dần. Tổng ở giữa có giá trị tuyệt đối không vượt quá $\frac12 (\cot \pi g_a - \cot \pi g_{b - 1})$. Hơn nữa $|C_a| = \frac{1}{2 \sin \pi g_a}$ và $|1 - C_{b - 1}| = \frac{1}{2 \sin \pi g_{b - 1}}$. Các công thức $\frac{1 + \cos y}{\sin y} = \cot \frac y2$ và $\frac{1 - \cos y}{\sin y} = \tan \frac y2$ cho tổng cộng
 $$ \Big|\sum_{n = a}^b e_n \Big| \le \frac12 \cot \frac{\pi g_a}{2} + \frac12 \tan \frac{\pi g_{b - 1}}{2} \le \frac12 \cot \frac{\pi\lambda}{2} + \frac12 \tan\Big( \frac\pi2 - \frac{\pi\lambda}{2} \Big) = \cot \frac{\pi\lambda}{2} . $$
 Bất đẳng thức cuối của định lý chính là $\tan y \ge y$ với $0 \le y < \frac\pi2$.
 :::

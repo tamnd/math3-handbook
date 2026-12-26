@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu yếu"
 source: content/C4-optimization/04-lagrange-duality/02-ldual-weak.md
-source_hash: "c37c8dd5"
+source_hash: "cc950a4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi giá trị của hàm đối ngẫu là một cận dưới của $p^*$. C
 **Bài toán đối ngẫu** của bài toán gốc là
 $$ \text{cực đại hóa } q(\lambda, \nu) \quad \text{với ràng buộc} \quad \lambda \ge 0 . $$ {#eq:ldual-dual-problem}
 Một cặp $(\lambda, \nu)$ là chấp nhận được đối ngẫu nếu $\lambda \ge 0$ và $q(\lambda, \nu) > -\infty$. Giá trị tối ưu của bài toán đối ngẫu là $d^* = \sup \{ q(\lambda, \nu) : \lambda \ge 0 \}$, và một cặp đạt giá trị đó là tối ưu đối ngẫu.
+:::
+
+::: lean def:ldual-dual-problem
 :::
 
 Bài toán đối ngẫu là một bài toán lồi theo nghĩa của Chương 3: nó cực đại hóa một hàm lõm trên một tập lồi, tức là cực tiểu hóa hàm lồi $-q$. Điều này đúng dù bài toán gốc có lồi hay không. Bài toán đối ngẫu có $m + p$ biến, mỗi biến cho một ràng buộc, và chỉ có các ràng buộc dấu $\lambda \ge 0$. Điều kiện $q > -\infty$ thường cho thêm ràng buộc, như trong @prop:ldual-lp-dual. Ở đó bài toán đối ngẫu của quy hoạch tuyến tính trở thành "cực đại hóa $-\langle b, \nu \rangle$ với ràng buộc $A^{\mathsf T} \nu + c \ge 0$", vì $\lambda = c + A^{\mathsf T} \nu$ phải $\ge 0$. Với $y = -\nu$, đây là quy hoạch tuyến tính
@@ -28,10 +31,16 @@ $$ q(\lambda, \nu) \le \mathcal{L}(x, \lambda, \nu) = f(x) + \sum_i \lambda_i g_
 Lấy infimum trên các $x$ chấp nhận được và supremum trên $\lambda \ge 0$ và $\nu$.
 :::
 
+::: lean thm:ldual-weak
+:::
+
 Bất đẳng thức này được gọi là **đối ngẫu yếu**. Nó đúng với mọi bài toán, lồi hay không, và không cần giả thiết nào cả. Nếu $p^* = -\infty$, nó cho $d^* = -\infty$, nên bài toán đối ngẫu không có cặp chấp nhận được nào. Nếu bài toán đối ngẫu không bị chặn trên, bài toán gốc không có điểm chấp nhận được.
 
 ::: definition def:ldual-gap (Khe đối ngẫu)
 **Khe đối ngẫu** của bài toán là $p^* - d^*$, khi cả hai hữu hạn. Với một $x$ chấp nhận được và một cặp chấp nhận được đối ngẫu $(\lambda, \nu)$, số $f(x) - q(\lambda, \nu) \ge 0$ là khe của cặp đó.
+:::
+
+::: lean def:ldual-gap
 :::
 
 Khe của một cặp là một số mà chương trình có thể tính, và nó chặn khoảng cách tới giá trị tối ưu từ cả hai phía.
@@ -40,6 +49,9 @@ Khe của một cặp là một số mà chương trình có thể tính, và n�
 Cho $x$ chấp nhận được và $(\lambda, \nu)$ chấp nhận được đối ngẫu. Khi đó
 $$ q(\lambda, \nu) \le d^* \le p^* \le f(x) , $$
 nên giá trị tại $x$ cách giá trị tối ưu không quá $f(x) - q(\lambda, \nu)$. Nếu khe của cặp bằng $0$, thì $x$ là tối ưu gốc, $(\lambda, \nu)$ là tối ưu đối ngẫu, và $p^* = d^*$.
+:::
+
+::: lean cor:ldual-certificate
 :::
 
 Một chương trình khẳng định đã tìm được một điểm cực tiểu xấp xỉ có thể đính kèm một cặp chấp nhận được đối ngẫu làm chứng chỉ. Bất kỳ ai cũng có thể kiểm tra khẳng định đó bằng cách tính hai số. Chương trình của @sec:ldual-function tính các cận dưới $q(\lambda)$ như vậy cho một quy hoạch toàn phương, và các phương pháp của Chương 9 dừng khi khe của một cặp nhỏ hơn một dung sai.

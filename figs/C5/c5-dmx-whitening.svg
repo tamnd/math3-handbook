@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.06pt" height="159.23pt" viewBox="0 0 351.06 159.23">
 <!-- figure c5-dmx-whitening from figs/C5/c5-dmx-whitening.py, function whitening; fig:dmx-whitening -->
-<metadata id="m3-figure">{"name": "c5-dmx-whitening", "source": "figs/C5/c5-dmx-whitening.py", "function": "whitening", "labels": ["fig:dmx-whitening"], "sha256": "005eb920de7739a7abf977050ebf6ab5904f5d69ccb8f901b9045f8c72b6894d", "alt": "Two scatter plots. Left, the eruptions with wait from 43 to 108 minutes across and duration from 0.8 to 5.5 minutes up: short waits come with long durations, and a tilted ellipse surrounds most points. Right, the whitened points form a round cloud around the origin inside a circle of radius 2."}</metadata>
+<metadata id="m3-figure">{"name": "c5-dmx-whitening", "source": "figs/C5/c5-dmx-whitening.py", "function": "whitening", "labels": ["fig:dmx-whitening"], "sha256": "d884bc2227fe34a3ab5ddd3df6c78133c1f4653f4f78ea910bec4958c09c3a6f", "alt": "Two scatter plots. Left, the eruptions with wait from 43 to 108 minutes across and duration from 0.8 to 5.5 minutes up: short waits come with long durations, and a tilted ellipse surrounds most points. Right, the whitened points spread equally in all directions about the origin, in two groups, and most of them lie inside a circle of radius 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

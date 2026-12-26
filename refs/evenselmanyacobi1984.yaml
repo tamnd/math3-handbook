@@ -1,0 +1,12 @@
+key: evenselmanyacobi1984
+type: article
+authors: [Shimon Even, Alan L. Selman, Yacov Yacobi]
+title: The complexity of promise problems with applications to public-key cryptography
+journal: Information and Control
+volume: 61
+number: 2
+year: 1984
+pages: 159-173
+doi: 10.1016/S0019-9958(84)80056-X
+open: false
+note: A study of decision problems in which the input comes with a promise.

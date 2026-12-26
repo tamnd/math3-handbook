@@ -19,7 +19,7 @@ Let $T = \{t_1, \ldots, t_V\}$. Let $G(\varepsilon)$ be the least $j$ with $\rho
 :::
 
 ::: proof
-The first $j = G(\varepsilon)$ centres form a net of radius $\varepsilon$, because $\rho_j < \varepsilon$. For $j \ge 2$ each centre $c_i$ with $i \le j$ had a distance of $\rho_{i-1} \ge \rho_{j-1} \ge \varepsilon$ from the centres before it. So $G(\varepsilon) \le P(T, d, \varepsilon) \le N(T, d, \varepsilon/2)$ by @prop:rmn-packing. The integral of $\sqrt{\log N(T, d, \varepsilon/2)}$ is $2I$. For $\rho_{j+1} < \varepsilon \le \rho_j$ we have $G(\varepsilon) = j + 1$, and this gives the formula for $Q$.
+The first $j = G(\varepsilon)$ centres form a net of radius $\varepsilon$, because $\rho_j < \varepsilon$. For $j \ge 2$ each centre $c_i$ with $2 \le i \le j$ had a distance of $\rho_{i-1} \ge \rho_{j-1} \ge \varepsilon$ from the centres before it. So $G(\varepsilon) \le P(T, d, \varepsilon) \le N(T, d, \varepsilon/2)$ by @prop:rmn-packing. The integral of $\sqrt{\log N(T, d, \varepsilon/2)}$ is $2I$. For $\rho_{j+1} < \varepsilon \le \rho_j$ we have $G(\varepsilon) = j + 1$, and this gives the formula for $Q$.
 :::
 
 For $X_t = \langle g, t \rangle$ it follows that $w(T) \le 4 \sqrt2 \, I \le 4 \sqrt 2 \, Q$. The distances from the set of centres are kept in a list, so the cost is at most about $V^2$ distances.

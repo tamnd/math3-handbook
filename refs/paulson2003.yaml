@@ -1,0 +1,12 @@
+key: paulson2003
+type: article
+authors: [Lawrence C. Paulson]
+last_names: [Paulson]
+title: The Relative Consistency of the Axiom of Choice Mechanized Using Isabelle/ZF
+journal: LMS Journal of Computation and Mathematics
+volume: 6
+year: 2003
+pages: 198-248
+doi: 10.1112/S1461157000000449
+open: true
+note: In Isabelle/ZF, the class L, a proof that L satisfies V = L, and a proof that V = L implies the axiom of choice. A free copy is arXiv 2104.12674.

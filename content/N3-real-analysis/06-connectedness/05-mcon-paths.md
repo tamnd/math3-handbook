@@ -67,7 +67,7 @@ The proof shows more. The path components of $S$ are $G$ and $J$, since each of 
 
 For open sets of $\mathbb{R}^n$ the two notions agree, and the paths have a simple form, as in @fig:mcon-open-path. A [polygonal path]{.idx} is a path made of finitely many segments, one after the other.
 
-::: theorem thm:mcon-open-path-connected (Open connected sets of $\mathbb{R}^n$)
+::: theorem thm:mcon-open-path-connected (Open connected sets of $\mathbb{R}^n$) {lean="none: this library has only that U is path-connected, not the polygonal path"}
 Let $U \subseteq \mathbb{R}^n$ be open and connected. Then any two points of $U$ are joined by a polygonal path in $U$. In particular, $U$ is path-connected.
 :::
 
@@ -79,9 +79,6 @@ Assume that $U$ is not empty, and fix $p \in U$. Let $W$ be the set of points of
 *$U \setminus W$ is open.* If $q \notin W$ and some $z \in B(q, r)$ were in $W$, then a polygonal path from $p$ to $z$ followed by the segment from $z$ to $q$ would put $q$ in $W$. So $B(q, r) \subseteq U \setminus W$.
 
 So $W$ is open and closed in $U$, and not empty. Since $U$ is connected, $W = U$ by @prop:mcon-two-values.
-:::
-
-::: lean thm:mcon-open-path-connected
 :::
 
 ::: figure fig:mcon-open-path {fig=n3-mcon-open-path width=0.5}

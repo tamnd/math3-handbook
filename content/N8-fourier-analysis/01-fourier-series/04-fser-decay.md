@@ -8,7 +8,7 @@ Each derivative of $f$ gains one power of $n$ in the decay of $\hat f(n)$.
 
 We call a continuous function $f$ on $\mathbb{T}$ piecewise $C^1$ when there are points $-\pi = t_0 < t_1 < \dots < t_m = \pi$ such that on each $[t_{j-1}, t_j]$ the function $f$ agrees with a $C^1$ function. Then $f'$ exists except at the points $t_j$, and it is bounded and integrable.
 
-::: proposition prop:fser-derivative (Coefficients of a derivative)
+::: proposition prop:fser-derivative (Coefficients of a derivative) {lean="none: this library has it only for a function with a derivative at every point, not for a piecewise smooth one"}
 Let $f$ be continuous on $\mathbb{T}$ and piecewise $C^1$. Then $\widehat{f'}(n) = i n \hat f(n)$ for all $n \in \mathbb{Z}$.
 :::
 
@@ -16,9 +16,6 @@ Let $f$ be continuous on $\mathbb{T}$ and piecewise $C^1$. Then $\widehat{f'}(n)
 On each piece, integrate by parts (@thm:integration-by-parts):
 $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) e^{-i n \theta} \Big]_{t_{j-1}}^{t_j} + i n \int_{t_{j-1}}^{t_j} f(\theta) e^{-i n \theta} \, d\theta . $$
 Add over $j$. Since $f$ is continuous, the boundary terms telescope to $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$. This is $0$, since $e^{-i n \pi} = e^{i n \pi}$ and $f(\pi) = f(-\pi)$. Divide by $2\pi$.
-:::
-
-::: lean prop:fser-derivative
 :::
 
 ::: pitfall
