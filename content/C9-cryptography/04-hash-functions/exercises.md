@@ -130,9 +130,9 @@ Let $H$ be a Merkle-Damgård function from a compression function $h$ with chain
 :::
 
 ::: exercise exr:hmsg-cgh {level=4 source=canettigoldreichhalevi2004}
-Start from a signature scheme that is secure in the random oracle model, with outputs of $\ell$ bits for the oracle. The new signer first reads the message $m$ as a program $P$ of at most $\lvert m \rvert$ bits. It runs $P$ for a fixed polynomial number of steps on the $t = \lvert m \rvert + \lambda$ inputs $1, 2, \ldots, t$, written as strings. If $P(j) = H(j)$ for all of them, it outputs its secret key. Otherwise it signs as before.
+Start from a signature scheme that is secure in the random oracle model, with outputs of $\ell$ bits for the oracle. The new signer first reads the message $m$ as a program $P$ of at most $\lvert m \rvert$ bits. Programs are plain programs: they cannot query the oracle. It runs $P$ for a fixed polynomial number of steps on the $t = \lvert m \rvert + \lambda$ inputs $1, 2, \ldots, t$, written as strings. If $P(j) = H(j)$ for all of them, it outputs its secret key. Otherwise it signs as before.
 
-1. Fix a program $P$ that makes no queries. Show that $P(j) = H(j)$ for all $j \le t$ with probability $2^{-\ell t}$. Sum over all programs of at most $\lvert m \rvert$ bits, and conclude that the new scheme stays secure in the model.
+1. Fix a program $P$. Show that $P(j) = H(j)$ for all $j \le t$ with probability $2^{-\ell t}$. Sum over all programs of at most $\lvert m \rvert$ bits, and conclude that the new scheme stays secure in the model.
 2. Let $H$ be replaced by a family of functions $H^s$ with a short program. Give an adversary that gets the secret key.
 3. Why is this no attack on the schemes in use?
 :::

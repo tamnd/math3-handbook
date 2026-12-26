@@ -5,7 +5,7 @@ title: Codes from polynomials
 A code that may be used for one message only can be perfectly secure, as the one-time pad is for secrecy. Wegman and Carter built such codes in 1981 from the universal families of their paper of 1979, and their idea is in two codes in wide use today, Poly1305 and the GHASH of GCM. The idea is to read the message as a polynomial and to evaluate it at a secret point.
 
 Let $F$ be a [[finite-field|finite field]]. A message is a list $m = (m_1, \ldots, m_s)$ of blocks in $F$. We add one block that holds the length $s$, read as an element of $F$, and we need $s < \lvert F \rvert$ so that different lengths give different elements. We call
-$$ P_m(x) = m_1 x^{s+1} + m_2 x^{s} + \cdots + m_s x^2 + s\,x . $$ {#eq:hmsg-message-polynomial}
+$$ P_m(x) = m_1 x^{s+1} + m_2 x^{s} + \cdots + m_s x^2 + s\,x $$ {#eq:hmsg-message-polynomial}
 the message polynomial of $m$. It has degree at most $s + 1$, the number of blocks with the length block, and its constant term is zero. Horner's rule computes $P_m(k)$ with $s + 1$ multiplications: start with $a = m_1$, replace $a$ by $a k + m_{i}$ for $i = 2, \ldots, s$, then by $a k + s$, and multiply by $k$ at the end.
 
 Two different messages give different polynomials. If their lengths differ, the coefficients of $x$ differ. If their lengths are equal, some block differs, and so does the coefficient of the same power. So $P_m - P_{m'}$ is a nonzero polynomial with constant term zero, and for each $\delta \in F$ the polynomial $P_m - P_{m'} - \delta$ is nonzero too: for $\delta \ne 0$ its constant term is $-\delta$, and for $\delta = 0$ it is $P_m - P_{m'}$.
@@ -30,7 +30,7 @@ The left side is a nonzero polynomial in $k$ of degree at most $l$, as we saw ab
 
 The bound does not depend on the time of the adversary. For $\lvert F \rvert = 2^{128}$ and messages of up to 1023 blocks, so that $l = 1024$ with the length block, a forgery succeeds with probability at most $2^{10} / 2^{128} = 2^{-118}$. A gigabyte of 16-byte blocks has $l \approx 2^{26}$, and the bound is still $2^{-102}$.
 
-The proof also says what the code is as a family of functions. Fix the pad. For two different messages the values $P_m(k)$ and $P_{m'}(k)$ agree for at most $l$ points $k$, so a uniform $k$ makes them equal with probability at most $l / \lvert F \rvert$. Carter and Wegman called a family with such a bound on collisions universal [@carter1979]. D12 uses universal families for hash tables, where nobody attacks the function. Here the pad hides the value, and the adversary sees nothing of $k$.
+The proof also says what the code is as a family of functions. Fix the pad. For two different messages the values $P_m(k)$ and $P_{m'}(k)$ agree for at most $l$ points $k$, so a uniform $k$ makes them equal with probability at most $l / \lvert F \rvert$. Carter and Wegman called a family of functions universal when this probability is at most one over the number of values, here $1 / \lvert F \rvert$ [@carter1979]. With a larger bound $\varepsilon$ the family is $\varepsilon$-almost universal, and here $\varepsilon = l / \lvert F \rvert$. D12 uses universal families for hash tables, where nobody attacks the function. Here the pad hides the value, and the adversary sees nothing of $k$.
 
 ::: example ex:hmsg-poly-code (A polynomial code over a field of 1019 elements)
 Take $F = \mathbb{F}_{1019}$, the point $k = 345$, the pad $r = 712$ and the message $m = (3, 141)$. Its length block is 2, so $P_m(x) = 3x^3 + 141x^2 + 2x$ and $l = 3$ is enough. Horner's rule gives $a = 3$, then $3 \cdot 345 + 141 = 1176 \equiv 157$, then $157 \cdot 345 + 2 = 54167 \equiv 160$, and at the end $160 \cdot 345 = 55200 \equiv 174$. The tag is $174 + 712 = 886$. In the same way $m' = (500, 27)$ gets the tag $993$.
@@ -60,7 +60,7 @@ since $3 - 500 \equiv 522$, $141 - 27 = 114$ and $993 - 886 = 107$. The linear t
 Two message polynomials over the field with 1019 elements: $P_m(x)$ for $m = (3, 141)$ as small blue dots, and $P_{m'}(x) + \delta$ for $m' = (500, 27)$ and $\delta = 912$ as larger orange dots, for all 1019 points $x$. Both have degree 3. They agree at the three ringed points $x = 345, 490, 664$, and at no other point.
 :::
 
-The attack does not need a weak field. It works the same in the field with $2^{128}$ elements, where two messages of one block give a polynomial of degree 2 and at most two candidates. This is why the standards for GCM and ChaCha20-Poly1305 forbid a second use of a nonce under one key [@dworkin2007; @rfc8439].
+The attack does not need a weak field. It works the same in the field with $2^{128}$ elements, where two messages of one block give the equation $c x^2 = \delta$ with $c \ne 0$. Squaring is a bijection of this field, so the equation has one solution, and the adversary has the point. This is why the standards for GCM and ChaCha20-Poly1305 forbid a second use of a nonce under one key [@dworkin2007; @rfc8439].
 
 ::: pitfall pit:hmsg-one-time (A code for one message)
 @thm:hmsg-carter-wegman speaks of one tag. Two tags with the same pad reveal the point, by @prop:hmsg-nonce-reuse, even when both messages are honest and the adversary chose neither of them.

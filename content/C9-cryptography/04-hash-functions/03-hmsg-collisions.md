@@ -18,7 +18,7 @@ Two weaker properties are also in use. In the second preimage game the adversary
 
 Collision resistance also gives preimage resistance when the function shrinks its input enough, say $n \ge \ell + \lambda$. Run a preimage finder on $y = H^s(x)$. Its answer $x'$ depends on $y$ only, and given $y$, the input $x$ is uniform on the set $H^{-1}(y)$ of the $n$-bit inputs with value $y$. So $x' = x$ with probability at most
 $$ \sum_{y} \Pr[H^s(x) = y] \cdot \frac{1}{\lvert H^{-1}(y) \rvert} = \sum_{y} \frac{\lvert H^{-1}(y) \rvert}{2^n} \cdot \frac{1}{\lvert H^{-1}(y) \rvert} \le \frac{2^{\ell}}{2^{n}} \le 2^{-\lambda} , $$
-where the sum is over the values $y$ that occur. Each success of the finder with $x' \ne x$ gives the collision $(x, x')$. The converse fails: @exr:hmsg-half-input shows that collision resistance says nothing about secrecy of the input.
+where the sum is over the values $y$ that occur. Each success of the finder with $x' \ne x$ gives the collision $(x, x')$. Neither property means that the value hides its input. @exr:hmsg-half-input gives a collision-resistant function whose value shows half of the input.
 
 Each of the three properties falls to a generic attack, which works for every function and uses it as a black box. For a preimage of an $\ell$-bit value, try inputs until one hits $y$; each try succeeds with probability about $2^{-\ell}$, so this takes about $2^{\ell}$ tries. A collision is much cheaper.
 
@@ -56,7 +56,7 @@ A hash value of $\ell$ bits resists collisions only up to about $2^{\ell/2}$ ste
 
 ## Collisions with little memory
 
-The table of the birthday attack holds about $\sqrt{N}$ entries. For $N = 2^{80}$ this is far more memory than the time of $2^{80}$ evaluations would suggest. The rho method of Pollard, which T1 uses to factor numbers (@alg:prt-pollard-rho), finds a collision with two stored values.
+The table of the birthday attack holds about $\sqrt{N}$ entries. For a hash of 160 bits, $N = 2^{160}$, the attack makes about $2^{80}$ evaluations and stores about $2^{80}$ entries. Many machines can share the evaluations, but nobody has so much memory. The rho method of Pollard, which T1 uses to factor numbers (@alg:prt-pollard-rho), finds a collision with two stored values.
 
 Restrict the hash function to inputs of $\ell$ bits, so that it becomes a map $f$ of a finite set to itself, and follow the sequence $x_{i+1} = f(x_i)$ from a start $x_0$. Since the set is finite, some value repeats. Let $x_t$ be the first value that recurs, with $x_{t+c} = x_t$ for the least $c \ge 1$. Then $x_0, \ldots, x_{t-1}$ is a tail and $x_t, \ldots, x_{t+c-1}$ is a cycle, and the picture of the sequence looks like the Greek letter $\rho$ (@fig:hmsg-rho). If $t \ge 1$, the point $x_t$ has two different predecessors: $x_{t-1}$ on the tail and $x_{t+c-1}$ on the cycle. They form a collision, since $f(x_{t-1}) = x_t = x_{t+c} = f(x_{t+c-1})$.
 

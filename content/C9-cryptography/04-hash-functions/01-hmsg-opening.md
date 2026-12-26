@@ -70,12 +70,12 @@ So for the code $\mathrm{Mac}_k = E_k$, the bound @eq:hmsg-prf-mac holds with th
 
 The first idea for long messages copies cipher block chaining (@def:symc-cbc). Let $E$ be a block cipher with blocks of $n$ bits, and let $m = m_1 \| \cdots \| m_s$ be a message of $s$ blocks. Let
 $$ t_0 = 0^n, \qquad t_i = E_k(t_{i-1} \oplus m_i) \quad (i = 1, \ldots, s), \qquad \mathrm{Mac}_k(m) = t_s , $$ {#eq:hmsg-cbc-mac}
-with the usual check. Two things differ from encryption: the start value is the fixed block $0^n$, and only the last block is the tag. Both are needed. With a random start value sent with the tag, an adversary changes $m_1$ and the start value by the same block, and the tag stays valid.
+with the usual check. Two things differ from encryption: the start value is the fixed block $0^n$, and only the last block is the tag. Both are needed. With a random start value sent with the tag, an adversary changes $m_1$ and the start value by the same block, and the tag stays valid. With all blocks $(t_1, t_2)$ of the chain as the tag of a two-block message $(m_1, m_2)$, the pair $(t_2, t_1)$ is a valid tag of the message $(m_2 \oplus t_1, m_1 \oplus t_2)$.
 
 For messages of one fixed number $s$ of blocks, this code is unforgeable when $E$ is a pseudorandom function [@katzlindell2020, Chapter 4]. The proof is longer than that of @thm:hmsg-prf-mac, and we do not give it. If the lengths may vary, the code fails at once.
 
 ::: proposition prop:hmsg-cbc-mac-fails (A forgery when lengths vary)
-Let the code @eq:hmsg-cbc-mac accept messages of one and of two blocks. An adversary asks for the tags $t_1$ of the one-block message $m_1$ and $t_2$ of the one-block message $m_2$. Then the tag of the two-block message $m_1 \| (m_2 \oplus t_1)$ is $t_2$. So the adversary wins the forging game with probability 1 if $m_2 \oplus t_1$ is not one of its queries.
+Let the code @eq:hmsg-cbc-mac accept messages of one and of two blocks. An adversary asks for the tags $t_1$ of the one-block message $m_1$ and $t_2$ of the one-block message $m_2$. Then the tag of the two-block message $m_1 \| (m_2 \oplus t_1)$ is $t_2$. So the adversary wins the forging game with probability 1.
 :::
 
 ::: proof

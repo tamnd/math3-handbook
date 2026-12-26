@@ -2,7 +2,7 @@
 title: Encryption with authentication
 ---
 
-Chapter 3 ended with a receiver that leaks one bit for each changed ciphertext, and with the padding oracle attack that reads the whole message from these bits (@alg:symc-padding-oracle). Its cure is to reject each changed ciphertext before its content is looked at. A code gives this check. This section puts a cipher and a code together, proves that the result has security under chosen ciphertexts (@def:symc-cca), and describes the two schemes that most protocols use today (@fig:hmsg-aead).
+Section 3.5 showed a receiver that leaks one bit for each changed ciphertext, and the padding oracle attack that reads the whole message from these bits (@alg:symc-padding-oracle). Its cure is to reject each changed ciphertext before its content is looked at. A code gives this check. This section puts a cipher and a code together, proves that the result has security under chosen ciphertexts (@def:symc-cca), and describes the two schemes that most protocols use today (@fig:hmsg-aead).
 
 ::: definition def:hmsg-authenticated (Authenticated encryption)
 Let $(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})$ be a cipher whose $\mathrm{Dec}$ may return the sign $\bot$. The game of forged ciphertexts goes as follows.
@@ -53,7 +53,7 @@ The other two orders fail in general. If the code is deterministic, the tag $\ma
 
 The schemes in use add two things. First, $\mathrm{Enc}$ gets a nonce $N$ from the sender, a value that is never used twice under one key, in place of its own random choices. A counter of the records is a good nonce [@rfc8439, Section 2.6], and the receiver knows the next value. Second, many protocols send a header $A$ in clear, such as an address or a record number, which must not be changed either. So the algorithms become $\mathrm{Enc}(k, N, A, m)$ and $\mathrm{Dec}(k, N, A, c)$, and $c$ contains the tag. The games change in the same way: the adversary chooses $N$ and $A$ in its queries, and it may not repeat a nonce in its encryption queries. A forgery is a valid triple $(N, A, c)$ that it did not get as an answer [@bonehshoup2023, Section 9.5].
 
-Encrypt-then-MAC gives such a scheme. Encrypt $m$ in counter mode with the nonce $N$, and compute the tag over $N$, $A$ and $c$. The input of the code must show where $A$ ends and $c$ begins. Otherwise the adversary moves the border and the tag stays valid. Both schemes below put the lengths of $A$ and $c$ into a last block, as the length block of Section 4.2 does. In TLS 1.3 the nonce of each record comes from a sequence number of 64 bits, and the receiver uses it to reject a record that comes twice [@bonehshoup2023, Section 9.8]. This is the cure of @pit:hmsg-replay.
+Encrypt-then-MAC gives such a scheme. Encrypt $m$ in counter mode with the nonce $N$, and compute the tag over $N$, $A$ and $c$. The input of the code must show where $A$ ends and $c$ begins. Otherwise the adversary moves the border and the tag stays valid. Both schemes below put the lengths of $A$ and $c$ into a last block, as the length block of Section 4.2 does. In TLS 1.3 the nonce of each record comes from a sequence number of 64 bits [@bonehshoup2023, Section 9.8]. The number is not sent, since the receiver counts the records itself. A record that comes a second time is checked with the next nonce, and its tag is wrong. This is the cure of @pit:hmsg-replay.
 
 ## GCM
 
@@ -128,7 +128,7 @@ For the empty message, $X$ is one block of zeros, since both lengths are 0. So $
 For the message of one zero block, $c = E_K(J_0 + 1) = \texttt{0388dace60b6a392f328c2b971b2fe78}$. Then $X_1 = c$ and $X_2$ is the length block $0^{64} \,\|\, [128]_{64}$, so $S = c H^2 + X_2 H = \texttt{f38cbb1ad69223dcc3457ae5b6b0f885}$. The tag is $T = E_K(J_0) \oplus S = \texttt{ab6e47d42cec13bdf53a67b21257bddf}$. Change one bit of $c$, and $S$ changes by this bit times $H^2$, which is not zero. The receiver gets another $T$ and returns $\bot$.
 :::
 
-A nonce must never repeat. Two messages with the same nonce share the pad of counter mode, so the xor of the two ciphertexts is the xor of the messages. They also share the pad $E_K(J_0)$ of the tag. Then the sum of the two tags is a known polynomial in $H$, and $H$ is one of its roots, as in @prop:hmsg-nonce-reuse. With $H$ the adversary forges tags for all nonces [@bonehshoup2023, Section 9.7]. The standard therefore requires that the probability of a repeated nonce under one key is at most $2^{-32}$ [@dworkin2007, Section 8].
+A nonce must never repeat. Two messages with the same nonce share the pad of counter mode, so the xor of the two ciphertexts is the xor of the messages. They also share the pad $E_K(J_0)$ of the tag. Then the sum of the two tags is a known polynomial in $H$, and $H$ is one of its roots, as in @prop:hmsg-nonce-reuse. With $H$ the adversary finds the pad of every nonce for which it has seen one valid ciphertext, and it forges tags for these nonces [@bonehshoup2023, Section 9.7]. The standard therefore requires that the probability of a repeated nonce under one key is at most $2^{-32}$ [@dworkin2007, Section 8].
 
 ## ChaCha20-Poly1305
 
