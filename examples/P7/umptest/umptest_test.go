@@ -186,6 +186,7 @@ func TestErrors(t *testing.T) {
 	near(t, "affinity of 100 values", math.Pow(Affinity(0.2), 100), rho, 1e-12)
 	near(t, "lower", 1-math.Sqrt(1-rho*rho), 0.2049, 5e-5)
 	near(t, "half square", rho*rho/2, 0.1839, 5e-5)
+	near(t, "bound from the relative entropy", math.Exp(-2)/2, 0.0677, 5e-5)
 	near(t, "divergence", Divergence(0.5, 0.6), 0.0204, 5e-5)
 	near(t, "divergence back", Divergence(0.6, 0.5), 0.0201, 5e-5)
 	for _, c := range []struct {
