@@ -1,5 +1,5 @@
 # The labels of figs/P7/p7-smod-basu.py in Vietnamese.
-'(a)~exponential law': '(a)~luật mũ'
-'(b)~uniform law': '(b)~luật đều'
+'(a)~exponential law': '(a)~phân phối mũ'
+'(b)~uniform law': '(b)~phân phối đều'
 alt:
   p7-smod-basu: "Hai đám mây điểm với tổng ở trục ngang và tỉ phần từ 0 đến 1 ở trục đứng. (a) Ở mỗi tổng, các tỉ phần rải đều trên toàn bộ chiều cao. (b) Với các tổng không quá 1, các tỉ phần rải trên toàn bộ chiều cao. Với các tổng lớn hơn, đám mây hẹp dần giữa hai đường cong gặp nhau tại tổng 2 và tỉ phần một phần hai."

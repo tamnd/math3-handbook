@@ -58,7 +58,7 @@ Quy tắc Bayes đối với $N(0, j)$ là $\frac{j}{1 + j} X$. Nó có rủi ro
 
 ## Hai chiều và nhiều hơn
 
-Với $d = 2$, chính các độ đo này không dùng được. Độ đo giữ nguyên mật độ tại $0$ là $j \cdot N(0, j \mathbf{1}_2)$, và hiệu của các rủi ro Bayes là $j \cdot \frac{2}{1 + j} \to 2$. Trung bình vẫn chấp nhận được với $d = 2$. Charles Stein đã chứng minh điều này năm 1956 [@stein1956a]. Một chứng minh bằng phương pháp Blyth cần các tiên nghiệm có mật độ giảm chậm hơn mật độ chuẩn, và @exr:dcsn-plane trình bày đầy đủ chứng minh đó. Với $d \ge 3$, không cách chọn tiên nghiệm nào có thể thành công, vì khẳng định sai.
+Với $d = 2$, chính các độ đo này không dùng được. Độ đo bảo toàn mật độ tại $0$ là $j \cdot N(0, j \mathbf{1}_2)$, và hiệu của các rủi ro Bayes là $j \cdot \frac{2}{1 + j} \to 2$. Trung bình vẫn chấp nhận được với $d = 2$. Charles Stein đã chứng minh điều này năm 1956 [@stein1956a]. Một chứng minh bằng phương pháp Blyth cần các tiên nghiệm có mật độ giảm chậm hơn mật độ chuẩn, và @exr:dcsn-plane trình bày đầy đủ chứng minh đó. Với $d \ge 3$, không cách chọn tiên nghiệm nào có thể thành công, vì khẳng định sai.
 
 ::: pitfall pit:dcsn-admissible-good (Chấp nhận được không có nghĩa là tốt)
 Quy tắc hằng $3$ chấp nhận được và vô dụng. Một quy tắc không chấp nhận được có thể là một lựa chọn hợp lý khi mỗi quy tắc tốt hơn hẳn nó đều khó tính. Để chọn giữa hai quy tắc chấp nhận được, ta cần một tiên nghiệm, rủi ro lớn nhất, hoặc một điều kiện đối xứng như trong @sec:dcsn-equivariance.
