@@ -23,7 +23,7 @@ $$ \frac{d}{dt} \varphi_t^*\omega_t = \varphi_t^*\bigl( \omega_t' + L_{X_t}\omeg
 ::: proof
 By the chain rule for a function of two times, the derivative of $\varphi_t^*\omega_t$ is $\varphi_t^*\omega_t'$ plus the derivative of $\varphi_s^*\omega_t$ in $s$ at $s = t$. So we may take a form $\omega$ that does not depend on $t$. We compare two operators on forms:
 $$ P(\omega) = \frac{d}{dt} \varphi_t^*\omega , \quad R(\omega) = \varphi_t^*(L_{X_t}\omega) . $$
-For a function $f$ both give $df(X_t)$ at the point $\varphi_t(x)$. Both commute with $d$: for $P$ because partial derivatives commute, for $R$ by @thm:dfm-cartan. Both satisfy the same product rule $P(\omega \wedge \eta) = P(\omega) \wedge \varphi_t^*\eta + \varphi_t^*\omega \wedge P(\eta)$ by @prop:tlie-product-rule. Near the point $\varphi_t(x)$ each form is a sum of products $f\,dg_1 \wedge \dots \wedge dg_k$ in a chart. So $P = R$.
+For a function $f$ both give $df(X_t)$ at the point $\varphi_t(x)$. Both commute with $d$: for $P$ because partial derivatives commute, for $R$ by @thm:dfm-cartan. Both satisfy the same product rule $P(\omega \wedge \eta) = P(\omega) \wedge \varphi_t^*\eta + \varphi_t^*\omega \wedge P(\eta)$. Here the wedge product is bilinear and pullbacks respect it, so the proof of @prop:tlie-product-rule applies. Near the point $\varphi_t(x)$ each form is a sum of products $f\,dg_1 \wedge \dots \wedge dg_k$ in a chart. So $P = R$.
 :::
 
 If the field does not depend on $t$, this is @lem:tlie-flow-derivative for forms.
@@ -40,7 +40,7 @@ Let $U \subseteq M$ be an open set on which the flow $\varphi_t$ of $X_t$ is def
 By Cartan's formula and $d\omega_t = 0$, we have $L_{X_t}\omega_t = d(i_{X_t}\omega_t) = -d\sigma_t = -\omega_t'$. So the derivative in @eq:darb-time-derivative is $0$, and at $t = 0$ the form is $\omega_0$. For the last sentence, the linear map $v \mapsto i_v\omega_t$ goes from $T_xM$ to the $(k-1)$-forms at $x$. For a symplectic form it is an isomorphism. For a volume form it is one to one, and both spaces have the dimension of $M$. In a chart the inverse matrix is smooth in $(t, x)$.
 :::
 
-This is **Moser's method**: choose a path of forms, find a primitive $\sigma_t$ of its derivative, solve a linear equation at each point, and take the flow. The primitive is the only global step.
+This is **Moser's method**: choose a path of forms, find a primitive $\sigma_t$ of its derivative, solve a linear equation at each point, and take the flow. Two steps are global: the primitive, and the existence of the flow up to the time $1$.
 
 ::: example ex:darb-torus (A path on the torus)
 On $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ let
@@ -55,7 +55,7 @@ The map $\psi = \varphi_1$ with $\psi^*\omega_1 = \omega_0$ is thus the inverse 
 In @fig:darb-moser-flow the field points toward the line $x = 0$, where area has to be collected.
 
 ::: figure fig:darb-moser-flow {fig=g16-darb-moser-flow width=0.95}
-The torus of @ex:darb-torus as a square with $x$ to the right. The first and the fourth strip are shaded. (a) The field $X_1$ and the standard grid at the time $0$. Its eight strips have equal width. (b) The image of the grid under $\psi$ at the time $1$. Each strip has the area $\frac18$ for $\omega_1$. The strips are thin near $x = 0$, where the density $f_1$ is $\frac32$, and wide near $x = \frac12$, where it is $\frac12$.
+The torus of @ex:darb-torus as a square with $x$ to the right. The first and the fourth strip are shaded. (a) The field $X_1$ and the standard grid at the time $0$. Its eight strips have equal width. In the first and the last strip the field is short, and its arrows are left out. (b) The image of the grid under $\psi$ at the time $1$. Each strip has the area $\frac18$ for $\omega_1$. The strips are thin near $x = 0$, where the density $f_1$ is $\frac32$, and wide near $x = \frac12$, where it is $\frac12$.
 :::
 
 ## Stability on a closed manifold

@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:darb-volume
 1. The map $(x, y) \mapsto (2x, \frac12y)$. It takes $\mathbb{Z}^2$ to $2\mathbb{Z} \times \frac12\mathbb{Z}$, and its determinant is $1$.
 2. Yes. The reflection $(x, y, z) \mapsto (x, y, -z)$ takes $\sigma$ to $-\sigma$.
-3. The difference is exact. But a form on the segment between two symplectic forms can be degenerate, and then the equation for $X_t$ has no solution.
+3. The difference is exact. But a form on the segment between two symplectic forms can be degenerate, and then the equation for $X_t$ need not have a solution.
 :::
 
 ::: answer chk:darb-tubular
@@ -82,7 +82,7 @@ For $P = p$ take $Q = e^q$, since $dQ = e^q\,dq$. The image is the half plane $Q
 
 ::: solution exr:darb-cotangent-sphere
 1. The form $-d\lambda$ is exact on $N$. So part 4 of @cor:darb-no-sphere applies.
-2. Let $G = \frac12H^2$. Then $dG = H\,dH$, so $X_G = |\xi|\,X_H$. The function $|\xi|$ is constant along the flow of $X_H$, and the sets on which it is constant are compact. So the flow exists for all times. In coordinates $x' = \partial H/\partial\xi$ is the vector that belongs to $\xi/|\xi|$. So the foot point has the speed $1$, and $\xi(t) = |\xi|\,\langle x'(t), \cdot \rangle$.
+2. The function $|\xi|$ is constant along the flow of $X_H$, and the sets on which it is constant are compact. So the flow exists for all times. In coordinates $x' = \partial H/\partial\xi$ is the vector that belongs to $\xi/|\xi|$. So the foot point has the speed $1$, and $\xi(t) = |\xi|\,\langle x'(t), \cdot \rangle$.
 
    Let $(x, \xi) \in N$, let $u = x'(0)$, and let $E$ be the plane through $0$ that contains $x$ and $u$. The reflection $R$ in $E$ is an isometry of $S^2$. Its lift to $T^*S^2$ is a symplectomorphism that keeps $H$, so it commutes with the flow of $X_H$. It fixes $(x, \xi)$, because $Rx = x$ and $Ru = u$. So it fixes the whole orbit, and $x(t)$ stays in $S^2 \cap E$. This is a great circle of length $2\pi$. The curve $x(t)$ runs through it with the speed $1$ and never turns back, since $x'$ is continuous. So $x(t)$ is again $x$ for the first time at $t = 2\pi$. Then $x'(2\pi) = u$, and $\xi(2\pi) = \xi$ by the formula for $\xi(t)$. So the orbit is a circle with the period $2\pi$.
 3. By continuity an extension $H$ has the value $0$ on the zero section. On the line $s \mapsto s\xi$ in a fiber it is $|s||\xi|$. This has no derivative at $s = 0$, so $H$ is not smooth.

@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-Darboux [@darboux1882] found the normal forms of a differential form of degree one in 1882. The local form of a symplectic form follows from them. Moser [@moser1965] joined two volume forms by a path and used a field that depends on the time, in 1965. Weinstein [@weinstein1971] used the method near a submanifold, and Darboux's theorem became the case of a point. In 1976 Thurston [@thurston1976] gave closed symplectic manifolds without a Kähler structure in a paper of two pages. Kodaira had shown before that the manifold of @prop:darb-kodaira-thurston has a complex structure [@cannasdasilva2001, Lecture 17].
+Darboux [@darboux1882] found the normal forms of a differential form of degree one in 1882. The local form of a symplectic form follows from them. Moser [@moser1965] joined two volume forms by a path and used a field that depends on the time, in 1965. Weinstein [@weinstein1971] used the method near a submanifold. Darboux's theorem is the case of a point. In 1976 Thurston [@thurston1976] gave closed symplectic manifolds without a Kähler structure in a paper of two pages. Kodaira had shown before that the manifold of @prop:darb-kodaira-thurston has a complex structure [@cannasdasilva2001, Lecture 17].
 
 ## Where it goes
 
-Chapter 3 studies the group of the Hamiltonian maps of @sec:darb-transitive, and Chapter 4 the submanifolds on which the form is $0$. Chapter 5 uses @cor:darb-equivariant at the fixed points of a torus action. Chapter 6 divides by circles as in @prop:darb-fubini-study. Chapter 9 says why the first Betti number of the Kodaira-Thurston manifold excludes a Kähler form. G8 has the curvature of a metric, and G9 has isotopies. G15 has Kähler surfaces, and G21 has the theorem of Taubes.
+Chapter 3 studies the group of the Hamiltonian maps of @sec:darb-transitive, and Chapter 4 the submanifolds on which the form is $0$. Chapter 6 divides by circles as in @prop:darb-fubini-study. Chapter 7 uses @cor:darb-equivariant at the fixed points of a torus action. Chapter 9 says why the first Betti number of the Kodaira-Thurston manifold excludes a Kähler form. G8 has the curvature of a metric, and G9 has isotopies. G15 has Kähler surfaces, and G21 has the theorem of Taubes.
 
 ## Other books
 

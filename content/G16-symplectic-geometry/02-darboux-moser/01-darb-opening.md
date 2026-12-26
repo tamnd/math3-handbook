@@ -6,7 +6,7 @@ A map of a part of the earth is a map from a piece of the sphere to the plane. W
 
 ## Distances: no
 
-Take the point $P$ of the unit sphere and the circle of all the points at the distance $r < \pi$ from $P$, measured along the sphere. Its radius in space is $\sin r$, so its length is $2\pi \sin r$. Suppose that a map $f$ from a neighborhood of $P$ to the plane keeps distances. Then $f$ takes the small circle to a circle of radius $r$ in the plane. It keeps the lengths of curves, because the length is the limit of sums of distances. But the circle in the plane has the length $2\pi r$, and $\sin r < r$. So no such map exists, however small the neighborhood is. The number behind this is the curvature, which a later volume of this shelf treats for all metrics. It is a function on the manifold that each distance-preserving map must respect.
+Take the point $P$ of the unit sphere and the circle of all the points at the distance $r < \pi$ from $P$, measured along the sphere. Its radius in space is $\sin r$, so its length is $2\pi \sin r$. Suppose that a map $f$ from a neighborhood of $P$ to the plane keeps distances. Then $f$ takes the small circle into the circle of radius $r$ around $f(P)$ in the plane. A continuous one-to-one map from a circle to a circle is onto, so the image is the whole circle. The map keeps the lengths of curves, because the length is the limit of sums of distances. But the circle in the plane has the length $2\pi r$, and $\sin r < r$. So no such map exists, however small the neighborhood is. The number behind this is the curvature, which a later volume of this shelf treats for all metrics. It is a function on the manifold that each distance-preserving map must respect.
 
 ## Areas: yes
 
