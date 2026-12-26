@@ -285,3 +285,78 @@ func TestExerciseNumbers(t *testing.T) {
 	diff.Sub(diff, b(461920))
 	eq(t, "gcd(m'^3 - c, N)", new(big.Int).GCD(nil, nil, diff.Abs(diff), N), 1019)
 }
+
+func TestExerciseNumbersTwo(t *testing.T) {
+	// Wiener's attack by hand
+	N, e := b(1300547), b(826163)
+	_, cs := Convergents(e, N)
+	want := [][2]int64{{0, 1}, {1, 1}, {1, 2}, {2, 3}, {5, 8}, {7, 11}}
+	for i, w := range want {
+		if cs[i].K.Int64() != w[0] || cs[i].D.Int64() != w[1] {
+			t.Errorf("convergent %d = %v/%v, want %d/%d", i, cs[i].K, cs[i].D, w[0], w[1])
+		}
+	}
+	d, P, Q, ok := Wiener(N, e)
+	if !ok {
+		t.Fatal("Wiener failed on 1300547")
+	}
+	eq(t, "d", d, 11)
+	eq(t, "P", P, 1259)
+	eq(t, "Q", Q, 1033)
+	// Rabin with a repeated block of 10 bits
+	Nr := b(1091 * 1103)
+	c := new(big.Int).Exp(b(717500), b(2), Nr)
+	eq(t, "c", c, 873854)
+	roots := RabinRoots(c, b(1091), b(1103))
+	seen := map[int64]bool{}
+	pattern := 0
+	for _, r := range roots {
+		seen[r.Int64()] = true
+		x := r.Int64()
+		if x < 1<<20 && x>>10 == x&1023 {
+			pattern++
+		}
+	}
+	for _, x := range []int64{416384, 485873, 717500, 786989} {
+		if !seen[x] {
+			t.Errorf("root %d missing", x)
+		}
+	}
+	if pattern != 1 {
+		t.Errorf("%d roots have the pattern, want 1", pattern)
+	}
+	// one step of the quadratic sieve
+	Ns := b(1607329)
+	base, _ := FactorBase(Ns, 13)
+	if len(base) != 5 || base[3] != 11 || base[4] != 13 {
+		t.Fatalf("base = %v, want [2 3 5 11 13]", base)
+	}
+	rels := SieveRelations(Ns, base, 60)
+	at := map[int64]int{}
+	for i, r := range rels {
+		at[r.X.Int64()] = i
+	}
+	for _, s := range []struct {
+		xs   []int64
+		X, Y int64
+		g    int64
+	}{
+		{[]int64{1268, 1279, 1313}, 1283040, 1283040, 1607329},
+		{[]int64{1273, 1279, 1327}, 327433, 1173884, 1031},
+		{[]int64{1268, 1273, 1313, 1327}, 268524, 1390252, 1031},
+		{[]int64{1295}, 1295, 264, 1031},
+	} {
+		var set []int
+		for _, x := range s.xs {
+			i, ok := at[x]
+			if !ok {
+				t.Fatalf("no relation at %d", x)
+			}
+			set = append(set, i)
+		}
+		X, Y := SquarePair(Ns, base, rels, set)
+		eq(t, "X", X, s.X)
+		eq(t, "Y", Y, s.Y)
+		eq(t, "gcd(X - Y, N)", new(big.Int).GCD(nil, nil, new(big.Int).Sub(X, Y), Ns), s.g)
+	}
+}
