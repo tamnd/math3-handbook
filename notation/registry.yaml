@@ -361,6 +361,9 @@ symbols:
     meaning: the vector space of all polynomials with real coefficients
     concept: vector-space
     volume: A1
+    local:
+      - scope: C9/02-pseudorandomness
+        meaning: 'a predictor, the adversary of the next-bit test'
   - latex: '\mathcal{F}(.)'
     meaning: the vector space of the functions from a set S to the real numbers
     concept: vector-space
@@ -915,6 +918,8 @@ symbols:
         meaning: the number 2(v, alpha)/(alpha, alpha) for a vector v and a root alpha, linear in v
       - scope: G6/06-riemann-roch
         meaning: the residue pairing of a family r of germs and a meromorphic differential omega, the sum of the residues of r_p omega
+      - scope: C9/02-pseudorandomness
+        meaning: 'the inner product of two words of n bits modulo 2'
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -3641,6 +3646,8 @@ symbols:
         meaning: the universal function of one argument, Phi_1(e, x)
       - scope: C5/03-pca
         meaning: a symmetric gauge function, a norm on R^nu that is invariant under permutations and changes of sign
+      - scope: T8/11-metric-approximation
+        meaning: the sum of \varphi(n) for the integers 1 <= n <= x
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -4047,6 +4054,8 @@ symbols:
         meaning: 'the translation length of an isometry g'
       - scope: G9/10-exotic-spheres
         meaning: 'Milnor''s invariant modulo 7 of a boundary M of dimension 7, as \ell(M)'
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the vector of the logarithms \log|u|_v of an S-unit u for the places v in M_S, as \ell(u)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4588,6 +4597,8 @@ symbols:
     local:
       - scope: A7/01-prime-spectrum
         meaning: the radical of an ideal I, the elements with a power in I, as \operatorname{rad}(I)
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the product of the different primes that divide an integer n, as \operatorname{rad}(n), or of the different monic irreducible factors of a polynomial'
   - latex: '(n_+, n_-)'
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
@@ -9311,6 +9322,8 @@ symbols:
     local:
       - scope: N13
         meaning: the set of all dyadic cubes
+      - scope: C9
+        meaning: 'a distinguisher, an algorithm that sees a sample and returns one bit'
   # G4 Manifolds, Chapter 12
   - latex: 'SU(.)'
     meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
@@ -11397,6 +11410,8 @@ symbols:
         meaning: 'the Gauss map of continued fractions, x to the fractional part of 1/x'
       - scope: P8/06-random-matrices
         meaning: 'a square matrix of independent N(0, 1) entries'
+      - scope: C9/02-pseudorandomness
+        meaning: 'a pseudorandom generator, which stretches a seed of lambda bits to l(lambda) bits'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -12225,6 +12240,8 @@ symbols:
         meaning: 'the largest degree in y of a monomial of weighted degree at most D'
       - scope: N11
         meaning: a bounded linear functional, the right side of a weak equation
+      - scope: C9/02-pseudorandomness
+        meaning: 'the stretch of a generator, the length of its output for a seed of lambda bits'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -12813,6 +12830,8 @@ symbols:
         meaning: 'the number \alpha_1^{b_1} \cdots \alpha_n^{b_n} - 1 for algebraic numbers \alpha_i and integers b_i'
       - scope: P6/11-black-scholes
         meaning: 'the gamma of an option, the second derivative of its price in the price of the stock'
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -12883,45 +12902,24 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
-  # C9 Cryptography, Chapter 4
-  - latex: '\mathrm{Mac}_k(.)'
-    meaning: 'the tag of the message m under the key k'
-    concept: message-authentication-code
+  # C9 Cryptography, Chapter 2
+  - latex: 'Q_N'
+    macro: 'Q_N'
+    meaning: the set of the squares of the units modulo N
+    concept: quadratic-residue
     volume: C9
-  - latex: '\mathrm{Vrfy}_k(.)'
-    meaning: 'the check of a code: 1 if t is a valid tag of m, else 0'
-    concept: message-authentication-code
+  - latex: 'F_k'
+    macro: 'F_k'
+    meaning: the keyed function F with the key k, a map from words of n bits to words of m bits
+    concept: pseudorandom-function
     volume: C9
-  - latex: '\mathrm{Adv}^{\mathrm{prf}}_F(.)'
-    meaning: 'the advantage of the distinguisher D against the keyed function F'
-    volume: C9
-  - latex: 'H^s'
-    meaning: 'the hash function with the public key s'
-    concept: collision-resistance
-    volume: C9
-  - latex: 'h^s'
-    meaning: 'a compression function with the public key s'
-    concept: merkle-damgard-construction
-    volume: C9
-  - latex: '\mathrm{IV}'
-    meaning: 'the fixed first chain value'
-    concept: merkle-damgard-construction
-    volume: C9
-  - latex: '\mathrm{pad}(.)'
-    meaning: 'the bits that the construction appends to an input of L bits'
-    concept: merkle-damgard-construction
-    volume: C9
-  - latex: '\mathrm{ipad}'
-    meaning: 'the byte 36 repeated to one block, in HMAC'
-    concept: hmac-code
-    volume: C9
-  - latex: '\mathrm{opad}'
-    meaning: 'the byte 5c repeated to one block, in HMAC'
-    concept: hmac-code
-    volume: C9
-  - latex: 'J_0'
-    meaning: 'the first counter block of GCM, made from the nonce'
-    concept: authenticated-encryption
+    local:
+      - scope: C1/05-trigonometric-fft
+        meaning: 'the unscaled discrete Fourier transform sum_j f_j omega^(-jk) of the samples'
+  - latex: '\Phi_f'
+    macro: '\Phi_f'
+    meaning: the Feistel round (L, R) -> (R, L xor f(R)) with the round function f
+    concept: feistel-network
     volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
@@ -15039,6 +15037,9 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+    local:
+      - scope: C9/02-pseudorandomness
+        meaning: 'the set of the units modulo N whose Jacobi symbol is 1'
   # N12 Spectral Theory, Chapter 4
   - latex: 'D_f'
     meaning: the domain of the integral of a Borel function f against a projection-valued measure
@@ -16765,6 +16766,23 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  # T8 Diophantine Approximation, Chapter 10
+  - latex: 'M_S'
+    meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
+    concept: place-of-number-field
+    volume: T8
+  - latex: 'A_N(., .)'
+    meaning: 'the form of degree N in a and b that multiplies a^{2N+1} in the identity of Thue between the powers a^{2N+1}, b^{2N+1} and (a+b)^{2N+1}; B_N and C_N multiply the other two powers'
+    concept: hypergeometric-method
+    volume: T8
+  # T8 Diophantine Approximation, Chapter 11
+  - latex: '\mathrm{Bad}'
+    meaning: 'the set of the badly approximable real numbers'
+    concept: schmidt-game
+    volume: T8
+  - latex: '\mathrm{Bad}(., .)'
+    meaning: 'the set of the badly approximable pairs with the weights i and j, as \mathrm{Bad}(i, j)'
+    volume: T8
   # P5 Information Theory, Chapter 3
   - latex: 'X_S'
     meaning: 'the list of the variables X_i with the index i in the set S'
@@ -16948,3 +16966,43 @@ symbols:
   - latex: '\mathsf{Bij}'
     meaning: 'the category of the finite sets and the bijections'
     volume: F14
+  # C9 Cryptography, Chapter 4
+  - latex: '\mathrm{Mac}_k(.)'
+    meaning: 'the tag of the message m under the key k'
+    concept: message-authentication-code
+    volume: C9
+  - latex: '\mathrm{Vrfy}_k(.)'
+    meaning: 'the check of a code: 1 if t is a valid tag of m, else 0'
+    concept: message-authentication-code
+    volume: C9
+  - latex: '\mathrm{Adv}^{\mathrm{prf}}_F(.)'
+    meaning: 'the advantage of the distinguisher D against the keyed function F'
+    volume: C9
+  - latex: 'H^s'
+    meaning: 'the hash function with the public key s'
+    concept: collision-resistance
+    volume: C9
+  - latex: 'h^s'
+    meaning: 'a compression function with the public key s'
+    concept: merkle-damgard-construction
+    volume: C9
+  - latex: '\mathrm{IV}'
+    meaning: 'the fixed first chain value'
+    concept: merkle-damgard-construction
+    volume: C9
+  - latex: '\mathrm{pad}(.)'
+    meaning: 'the bits that the construction appends to an input of L bits'
+    concept: merkle-damgard-construction
+    volume: C9
+  - latex: '\mathrm{ipad}'
+    meaning: 'the byte 36 repeated to one block, in HMAC'
+    concept: hmac-code
+    volume: C9
+  - latex: '\mathrm{opad}'
+    meaning: 'the byte 5c repeated to one block, in HMAC'
+    concept: hmac-code
+    volume: C9
+  - latex: 'J_0'
+    meaning: 'the first counter block of GCM, made from the nonce'
+    concept: authenticated-encryption
+    volume: C9

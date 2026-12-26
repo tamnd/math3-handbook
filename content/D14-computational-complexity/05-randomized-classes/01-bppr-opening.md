@@ -72,5 +72,5 @@ The answer "no" of this test is always right, and "yes" can be wrong. Other test
 ::: check chk:bppr-opening
 1. Let $D = AB - C$ have the entry $1$ at each place, with $n = 3$. How many of the eight vectors do not find an error?
 2. Why does the proof of part 2 fail if $r$ is a fixed vector and $C$ is chosen later?
-3. Let the entries of $r$ be uniform in $\{0, 1, \dots, 9\}$. Which bound do you get in part 2?
+3. Let the entries of $r$ be independent and uniform in $\{0, 1, \dots, 9\}$. Which bound do you get in part 2?
 :::
