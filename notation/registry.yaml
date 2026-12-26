@@ -3213,6 +3213,8 @@ symbols:
       - scope: N20/10-varifolds-allard
         meaning: 'the tilt excess of a varifold in the ball B(x, r) for the plane T, as E(x, r, T)'
         concept: tilt-excess
+      - scope: G16
+        meaning: 'the open ellipsoid with the areas a_1, ..., a_n, as E(a_1, ..., a_n)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -5026,6 +5028,8 @@ symbols:
         meaning: the zero scheme of a section s of an invertible sheaf
       - scope: N16/07-spectral-theory
         meaning: 'the closed linear span of the images U^n f of a vector f under a unitary operator U, as Z(f)'
+      - scope: G16
+        meaning: 'the open cylinder of radius R over a disc in the plane of q_1 and p_1, as Z(R)'
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -5166,6 +5170,8 @@ symbols:
       - scope: N23/02-euler-maclaurin
         meaning: 'Binet''s function, the difference of \operatorname{Log} \Gamma(z) and the main part of Stirling''s formula'
         concept: binet-function
+      - scope: G16/01-linear-algebra
+        meaning: 'the Maslov index of a loop of symplectic maps or of Lagrangian subspaces, as \mu(L)'
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -5218,6 +5224,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: T4/12-bsd-modularity
         meaning: the completed L-function \Lambda(E, s) = (sqrt(N)/(2 pi))^s Gamma(s) L(E, s)
+      - scope: G16
+        meaning: 'the space of the Lagrangian subspaces of R^{2n}, as \Lambda(n)'
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -10622,6 +10630,8 @@ symbols:
         meaning: 'the isomorphism from H^4(W, \partial W) to H^4(W) for a boundary with the homology of a sphere'
       - scope: F14/08-coends-day-convolution
         meaning: 'the unit of the Day convolution, the functor \mathcal{A}(I, -)'
+      - scope: G16
+        meaning: 'a complex structure on a vector space, a linear map with the square -1, or an almost complex structure on a manifold'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -12459,6 +12469,8 @@ symbols:
     local:
       - scope: G12
         meaning: 'the Lie algebra of the compact symplectic group, as sp(n); with a field, the symplectic Lie algebra of 2n \times 2n matrices, as sp(2n, R)'
+      - scope: G16
+        meaning: 'the Lie algebra of the group of the linear symplectic maps of R^{2n}, as sp(2n)'
   - latex: '\mathfrak{sp}_{2n}'
     meaning: the symplectic Lie algebra of the 2n \times 2n matrices x with x^T J_n + J_n x = 0
     concept: symplectic-lie-algebra
@@ -17100,6 +17112,9 @@ symbols:
     meaning: 'the first counter block of GCM, made from the nonce'
     concept: authenticated-encryption
     volume: C9
+    local:
+      - scope: G16
+        meaning: 'the standard complex structure of R^{2n}, the multiplication by i on z = q + ip'
   # F14 Monoidal Categories, Chapter 4
   - latex: '\mathsf{Ord}'
     meaning: 'the category of the finite ordered sets n = {1, ..., n}, n >= 0, and the maps that preserve the order'
@@ -17117,3 +17132,27 @@ symbols:
     meaning: 'for a linear form \tau on an algebra, the form x \mapsto \tau(xa)'
     concept: frobenius-algebra
     volume: F14
+  # G16 Symplectic Geometry, the letters of the whole volume
+  - latex: 'W^\omega'
+    meaning: 'the symplectic complement of a subspace W, the vectors v with \omega(v, w) = 0 for all w in W'
+    concept: symplectic-complement
+    volume: G16
+  - latex: '\omega_0'
+    meaning: 'the standard symplectic form of R^{2n}, the sum of dq_i \wedge dp_i'
+    volume: G16
+  - latex: '\operatorname{Sp}(.)'
+    meaning: 'the group of the linear symplectic maps of R^{2n}, as \operatorname{Sp}(2n)'
+    concept: real-symplectic-group
+    volume: G16
+  - latex: 'g_J'
+    meaning: 'the inner product \omega(v, Jw) of a compatible complex structure J'
+    concept: compatible-complex-structure
+    volume: G16
+  - latex: 'B^{2n}(.)'
+    meaning: 'the open ball of radius r with its center at 0 in R^{2n}, as B^{2n}(r)'
+    volume: G16
+  # G16 Symplectic Geometry, Chapter 1
+  - latex: 'w_L(.)'
+    meaning: 'the linear symplectic width of a set A, as w_L(A), the supremum of \pi r^2 over the balls of radius r that an affine symplectic map puts into A'
+    concept: linear-symplectic-width
+    volume: G16
