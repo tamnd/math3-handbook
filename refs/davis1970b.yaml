@@ -1,0 +1,12 @@
+key: davis1970b
+type: article
+authors: [Burgess Davis]
+title: On the integrability of the martingale square function
+journal: Israel Journal of Mathematics
+volume: 8
+number: 2
+year: 1970
+pages: 187-190
+doi: 10.1007/BF02771313
+open: false
+note: Proves that the maximal function and the square function of a discrete martingale have comparable means, the case p = 1 of the inequalities of Burkholder, Davis and Gundy.

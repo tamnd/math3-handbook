@@ -3,7 +3,7 @@ title: Hàm đặc biệt, tiệm cận và xấp xỉ
 slug: special-functions-asymptotics-approximation
 level: graduate
 year: 5
-budget: 577
+budget: 590
 prerequisites: [N4, N8]
 lean_lib: N23
 chapters:
