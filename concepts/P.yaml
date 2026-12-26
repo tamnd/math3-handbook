@@ -5255,7 +5255,7 @@
     en: [invariant tests]
     vi: []
   home: P7/04-optimal-tests/07-umpt-invariance
-  prerequisites: [randomized-test, group-action]
+  prerequisites: [randomized-test]
 - id: maximal-invariant
   term:
     en: maximal invariant
@@ -5264,7 +5264,7 @@
     en: [maximal invariants]
     vi: []
   home: P7/04-optimal-tests/07-umpt-invariance
-  prerequisites: [group-action, orbit]
+  prerequisites: [invariant-test]
 - id: uniformly-most-accurate-confidence-set
   term:
     en: uniformly most accurate confidence set

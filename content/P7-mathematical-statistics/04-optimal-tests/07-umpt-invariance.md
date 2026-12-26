@@ -6,10 +6,10 @@ The theorem on unbiased tests is about one number $\theta$. The F test of P2 ask
 
 ## Invariant tests
 
-Let a group $G$ act on the sample space $\mathcal{X}$ by measurable maps $x \mapsto g x$. We say that the *testing problem is invariant* under two conditions. For each $g$ and each $\theta$, the law of $g X$ under $P_\theta$ is again a law $P_{\bar g \theta}$ of the model. And $\bar g$ maps $\Theta_0$ onto $\Theta_0$ and $\Theta_1$ onto $\Theta_1$. So two people who use different units should reach the same decision.
+Let a group $G$ act on the sample space $\mathcal{X}$ by measurable maps $x \mapsto g x$. We say that the *testing problem is invariant* under two conditions. For each $g$ and each $\theta$, the law of $g X$ under $P_\theta$ is again a law $P_{\bar g \theta}$ of the model. And $\bar g$ maps $\Theta_0$ onto $\Theta_0$ and $\Theta_1$ onto $\Theta_1$. So two people who use different units should reach the same decision. The *orbit* of a point $x$ is the set of all points $g x$ with $g \in G$.
 
 ::: definition def:umpt-invariant (Invariant tests and maximal invariants)
-A test is an **invariant test** if $\phi(g x) = \phi(x)$ for all $x$ and all $g$. A measurable map $M$ on $\mathcal{X}$ is a **maximal invariant** if $M(x) = M(x')$ holds exactly if $x$ and $x'$ are on the same [[orbit|orbit]] of $G$.
+A test is an **invariant test** if $\phi(g x) = \phi(x)$ for all $x$ and all $g$. A measurable map $M$ on $\mathcal{X}$ is a **maximal invariant** if $M(x) = M(x')$ holds exactly if $x$ and $x'$ are on the same orbit of $G$.
 :::
 
 ::: proposition prop:umpt-maximal-invariant (Tests from the maximal invariant) {lean="none: Mathlib has group actions and orbits, but no invariant tests"}
