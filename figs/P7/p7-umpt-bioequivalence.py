@@ -48,5 +48,5 @@ def bioequivalence(c):
     for s in (-D, D):
         c.point((s, 0.05))
     c.label((0.085, 0.8), "n = 400", pos="right", color="accent", size="footnotesize")
-    c.label((0.064, 0.6), "n = 200", pos="left", size="footnotesize")
+    c.label((0.096, 0.46), "n = 200", pos="left", size="footnotesize")
     c.label((0, 0.12), "n = 100", pos="right", size="footnotesize")
