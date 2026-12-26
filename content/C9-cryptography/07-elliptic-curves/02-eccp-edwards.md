@@ -86,7 +86,7 @@ The Montgomery form of this curve has $A = 2 \cdot 35/(-33)$ and $B = 4/(-33)$ i
 
 ## The ladder on one coordinate
 
-Part 2 of @prop:eccp-montgomery-form is what makes Montgomery form fast. The ladder of @alg:eccr-ladder keeps two points $R_0 = mP$ and $R_1 = (m + 1)P$, so their difference is always the input $P$. Then @eq:eccp-xadd gives $u(R_0 + R_1)$ from $u(R_0)$, $u(R_1)$ and $u(P)$ alone, and the second formula gives $u(2R_0)$ and $u(2R_1)$. The coordinate $v$ is never needed. To avoid inversions one writes $u = X/Z$ and keeps the pair $(X : Z)$:
+Part 2 of @prop:eccp-montgomery-form is what makes Montgomery form fast. The ladder of @alg:eccr-ladder keeps two points $R_0 = mP$ and $R_1 = (m + 1)P$, so their difference is always the input $P$. Then @eq:eccp-xadd gives $u(R_0 + R_1)$ from $u(R_0)$, $u(R_1)$ and $u(P)$ only, and the second formula gives $u(2R_0)$ and $u(2R_1)$. The coordinate $v$ is never needed. To avoid inversions one writes $u = X/Z$ and keeps the pair $(X : Z)$:
 $$ X_{2} = (X^2 - Z^2)^2, \quad Z_{2} = 4XZ(X^2 + AXZ + Z^2) , $$ {#eq:eccp-xdbl}
 $$ X_{+} = \bigl( (X_0 - Z_0)(X_1 + Z_1) + (X_0 + Z_0)(X_1 - Z_1) \bigr)^2, \quad Z_{+} = u(P) \bigl( (X_0 - Z_0)(X_1 + Z_1) - (X_0 + Z_0)(X_1 - Z_1) \bigr)^2 . $$ {#eq:eccp-xadd-proj}
 The sum and the difference in @eq:eccp-xadd-proj are $2(X_0X_1 - Z_0Z_1)$ and $2(X_0Z_1 - Z_0X_1)$, so $X_+/Z_+$ is @eq:eccp-xadd solved for $u(R_0 + R_1)$. The point $O$ is $(1 : 0)$, and every step of the ladder makes the same field operations, whatever the digit. A point and its inverse have the same $u$, so the ladder computes $u(nP)$, which is all that an exchange needs. @fig:eccp-ladder follows $n = 11$ on the curve of @ex:eccp-edwards-table.
