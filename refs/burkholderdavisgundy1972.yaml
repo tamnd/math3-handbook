@@ -1,0 +1,11 @@
+key: burkholderdavisgundy1972
+type: inproceedings
+authors: [D. L. Burkholder, B. J. Davis, R. F. Gundy]
+title: Integral inequalities for convex functions of operators on martingales
+booktitle: Proceedings of the Sixth Berkeley Symposium on Mathematical Statistics and Probability, Volume 2, Probability Theory
+publisher: University of California Press
+year: 1972
+pages: 223-240
+doi: 10.1525/9780520423671-018
+open: false
+note: Proves that the maximal function and the square function of a martingale have comparable moments of each order, and more generally comparable means of convex functions of moderate growth.
