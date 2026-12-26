@@ -1,7 +1,7 @@
 ---
 title: CG cho bình phương tối thiểu
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/07-cgm-normal.md
-source_hash: "e221d251"
+source_hash: "911db405"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ for k := 0; k < maxIter; k++ {
 }
 ```
 
-Trong dấu phẩy động, các phương pháp này khác nhau. @fig:cgm-lsqr giải một bài toán $100 \times 50$ với $\kappa(A) = 1000$ bằng LSQR, bằng CGLS, và bằng CG trên ma trận $A^{\mathsf T} A$ đã lập. Ba cách khớp nhau trong phạm vi 6 phần trăm cho đến bước 60. Sai số xuống dưới $10^{-6}$ tại bước 259 với LSQR, 300 với CGLS, và 314 khi lập $A^{\mathsf T} A$. Tại bước 400 các sai số là $8.6 \cdot 10^{-14}$, $2.7 \cdot 10^{-12}$ và $1.8 \cdot 10^{-11}$. Việc lập $A^{\mathsf T} A$ gây ra những sai số làm tròn mà bài toán theo $A$ không có, và LSQR, với các bước trực giao của nó, mất ít nhất.
+Trong dấu phẩy động, các phương pháp này khác nhau. @fig:cgm-lsqr giải một bài toán $100 \times 50$ với $\kappa(A) = 1000$ bằng LSQR, bằng CGLS, và bằng CG trên ma trận $A^{\mathsf T} A$ đã lập. Ba cách khớp nhau trong phạm vi 10 phần trăm cho đến bước 60. Sai số xuống dưới $10^{-6}$ ở gần bước 260 với LSQR, 300 với CGLS, và 310 khi lập $A^{\mathsf T} A$. Tại bước 400, sai số vào khoảng $10^{-13}$ với LSQR, và nằm giữa $10^{-12}$ và $10^{-10}$ với hai cách còn lại. Việc lập $A^{\mathsf T} A$ gây ra những sai số làm tròn mà bài toán theo $A$ không có, và LSQR, với các bước trực giao của nó, mất ít nhất.
 
 ::: figure fig:cgm-lsqr {fig=c3-cgm-lsqr width=0.85}
 Sai số tương đối $\lVert x_k - x_{\mathrm{LS}} \rVert / \lVert x_{\mathrm{LS}} \rVert$ của LSQR, CGLS (đứt nét) và CG trên $A^{\mathsf T} A$ đã lập, với một ma trận $100 \times 50$ có các giá trị kỳ dị $10^{-3j/49}$. Các đường cong khớp nhau cho đến bước 60 và tách ra sau đó.

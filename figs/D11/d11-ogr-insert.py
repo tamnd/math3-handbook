@@ -45,9 +45,9 @@ assert all(wins(NEW[i], NEW[i + 1]) for i in range(K))
 
 S, R = 0.62, 0.09
 ALT = ("Left: six dots p0 to p5 in a row joined by arrows to the right, and a dot v above them. Each pi has an arrow "
-       "to or from v; the arrows to p0, p5, p2 and p1 are coloured. p0, p1 and p3 point to v, and v points to the "
-       "others. Right: seven dots in a row, p0, p1, v, p2, p3, p4, p5, joined by arrows to the right; the arrows from "
-       "p1 to v and from v to p2 are coloured.")
+       "to or from v; the arrows that join v to p0, p1, p2 and p5 are coloured. p0, p1 and p3 point to v, and v "
+       "points to the others. Right: seven dots in a row, p0, p1, v, p2, p3, p4, p5, joined by arrows to the right; "
+       "the arrows from p1 to v and from v to p2 are coloured.")
 
 
 def short(p, q, r=R):

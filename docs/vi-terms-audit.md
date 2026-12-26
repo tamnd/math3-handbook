@@ -4792,6 +4792,12 @@ Words of the running text:
 | regularity property (of a set of reals); envelope; symmetric difference | tính chất chính quy; bao; hiệu đối xứng |
 | Kleene-Brouwer order; number (of a coded object); coin measure | thứ tự Kleene-Brouwer; số hiệu; độ đo tung đồng xu |
 | Woodin cardinal; dependent choice; countable choice | bản số Woodin; tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| kernel (of a proof assistant); type checker; calculus (of proofs) | nhân kiểm tra, as in F4; chương trình kiểm tra kiểu; hệ suy dẫn |
+| deep embedding; derivation; schema; term (of a language) | phép nhúng sâu; suy dẫn; sơ đồ; hạng thức |
+| sets as trees; equal as sets; Boolean-valued model | tập hợp như cây; bằng nhau như các tập hợp; mô hình giá trị Boole |
+| abbreviation (in a library); archive; repository | cách viết tắt; kho lưu trữ; kho mã |
+| claim of the authors; constructive; sheaf | lời công bố của tác giả; kiến thiết; bó |
+| axiom of collection; member (of a Δ-system) | tiên đề thu thập; thành viên |
 
 ### 5.37 Diophantine approximation (T8)
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.62pt" height="130.91pt" viewBox="0 0 336.62 130.91">
 <!-- figure d12-npc-reduction from figs/D12/d12-npc-reduction.py, function reduction; fig:npc-reduction -->
-<metadata id="m3-figure">{"name": "d12-npc-reduction", "source": "figs/D12/d12-npc-reduction.py", "function": "reduction", "labels": ["fig:npc-reduction"], "sha256": "b57066ef66edb935f1c7377374a3d031746fe14cb71da492755a7db8bd97fb3f", "alt": "Two ovals. The left oval holds the instances of A, the right oval the instances of B; the upper half of each holds the yes instances, shaded, and the lower half the no instances. Arrows labelled f lead from each instance of A to an instance of B. The yes instances go to yes instances and the no instances to no instances. Two instances of A go to the same instance of B, and two instances of B get no arrow."}</metadata>
+<metadata id="m3-figure">{"name": "d12-npc-reduction", "source": "figs/D12/d12-npc-reduction.py", "function": "reduction", "labels": ["fig:npc-reduction"], "sha256": "430cb1a05a567c36c485d119e4f943517cf9108e6662b21dbc8c840d4446f54c", "alt": "Two columns of two rounded boxes each. The left column holds the instances of A, the right column the instances of B; the upper box of each holds the yes instances, shaded, and the lower box the no instances. Arrows labelled f lead from each instance of A to an instance of B. The yes instances go to yes instances and the no instances to no instances. In each half two instances of A go to the same instance of B, and one instance of B gets no arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

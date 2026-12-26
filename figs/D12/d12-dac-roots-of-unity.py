@@ -22,8 +22,8 @@ assert abs(sum(W8)) < 1e-12
 ALT = ("Two unit circles. On the left, eight dots at equal angles, labelled omega to the power 0 at the point 1, "
        "then omega, omega squared and so on counterclockwise up to omega to the power 7. On the right, four dots at "
        "1, i, -1 and -i, labelled omega to the powers 0, 2, 4 and 6. Each dot on the right is the square of two "
-       "opposite dots on the left; a pair of arrows shows that omega and omega to the power 5 both square to omega "
-       "squared.")
+       "opposite dots on the left; a dashed line joins omega and omega to the power 5, which both square to omega "
+       "squared; the three dots are in the accent colour.")
 
 
 def circle(c):

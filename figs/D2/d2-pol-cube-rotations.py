@@ -41,11 +41,11 @@ assert COUNTS == [1, 6, 3, 8, 6]
 FIXED = [min(sum(1 for v in NORMALS if (m @ v == v).all()) for m in MATS if kind(m) == k) for k in range(5)]
 assert FIXED == [6, 2, 2, 0, 0]
 
-ALT = ("Five cubes in a row, each with a dashed coloured axis. The first, the identity, has all its faces tinted and "
-       "the count 1. The second and third have a vertical axis through the centres of the top and bottom faces, the "
-       "top face tinted, and the counts 6 and 3 for the quarter and half turns. The fourth has the axis along a long "
-       "diagonal and the count 8. The fifth has the axis through the midpoints of two opposite edges and the count "
-       "6. The last two have no tinted faces.")
+ALT = ("Five cubes in a row. All but the first have a dashed coloured axis. The first, the identity, has all its "
+       "faces tinted and the count 1. The second and third have a vertical axis through the centres of the top and "
+       "bottom faces, the top face tinted, and the counts 6 and 3 for the quarter and half turns. The fourth has the "
+       "axis along a long diagonal and the count 8. The fifth has the axis through the midpoints of two opposite "
+       "edges and the count 6. The last two have no tinted faces.")
 
 
 def P(p, x0):

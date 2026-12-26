@@ -55,7 +55,8 @@ assert ROWS[6][3] == [1, 1, 2, 3, 3, 3, 3, 2, 1, 1]
 
 ALT = ("A triangle of seven rows. Row n holds the Gaussian binomial coefficients for k from 0 to n, each written as "
        "its string of coefficients. Row 4 reads 1, 1111, 11211, 1111, 1. Row 6 reads 1, 111111, 112232211, "
-       "1123333211, 112232211, 111111, 1. The entries 1111 and 11211 of row 4 and 112221 of row 5 are shaded.")
+       "1123333211, 112232211, 111111, 1. The first 1111 and the 11211 of row 4 and the first 1122211 of row 5 are "
+       "coloured.")
 
 HOT = {(4, 1), (4, 2), (5, 2)}
 

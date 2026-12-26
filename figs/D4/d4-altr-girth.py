@@ -32,8 +32,8 @@ for t, pts in CURVES.items():
 assert max(p[1] for pts in CURVES.values() for p in pts) < 0.2
 
 ALT = ("A plot against log10 of n, from 1 to 8, of three curves, for theta = 1/8, 1/6 and 1/5. They start at about "
-       "0.10, 0.13 and 0.18 at n = 10 and fall toward 0. The curve for 1/8 is near 0 from n = 10^4 on, and the "
-       "curve for 1/5 falls the slowest.")
+       "0.10, 0.13 and 0.18 at n = 10. The curve for 1/5 first rises a little, and then all three fall toward 0. The "
+       "curve for 1/8 is near 0 from n = 10^4 on, and the curve for 1/5 falls the slowest.")
 
 
 @figure("d4-altr-girth", size=(WIDE, 2.2), aspect="auto", alt=ALT)

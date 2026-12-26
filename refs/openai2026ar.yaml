@@ -1,0 +1,11 @@
+key: openai2026ar
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "A Fully Polynomial Randomized Approximation Scheme for Perfect Matchings in General Graphs"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf
+open: true
+note: Claims an approximation scheme for the number of perfect matchings of each finite simple graph. Not refereed.
