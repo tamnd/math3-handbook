@@ -14,7 +14,7 @@ $$ b = sA + e \bmod q . $$ {#eq:latw-lwe}
 In the search problem of **learning with errors**, $\mathrm{LWE}_{n, q, \chi, m}$, the input is $(A, b)$ and the task is to find $s$. In the decision problem the input is either $(A, b)$ or $(A, u)$ with $u \in \mathbb{Z}_q^m$ uniform, each with probability $\frac12$, and the task is to say which.
 :::
 
-Each column $a_j$ of $A$ and entry $b_j$ of $b$ form one sample $(a_j, b_j)$, an approximate linear equation $\langle s, a_j \rangle \approx b_j$ modulo $q$. In Regev's choice $\chi$ is the discrete Gaussian of width about $\alpha q$, for a small $\alpha$ and $\alpha q > 2\sqrt n$. In our toy instances $\chi$ is uniform on $\{-1, 0, 1\}$. An algorithm for decision LWE is a distinguisher in the sense of @def:secd-distinguisher, and its advantage is $\lvert \Pr[\mathcal{D}(A, b) = 1] - \Pr[\mathcal{D}(A, u) = 1] \rvert$.
+Each column $a_j$ of $A$ and entry $b_j$ of $b$ form one sample $(a_j, b_j)$, an approximate linear equation $\langle s, a_j \rangle \approx b_j$ modulo $q$. In Regev's choice $\chi$ is a normal law of width about $\alpha q$ rounded to the integers (Section 10.8 gives it exactly), for a small $\alpha$ and $\alpha q > 2\sqrt n$. In our toy instances $\chi$ is uniform on $\{-1, 0, 1\}$. An algorithm for decision LWE is a distinguisher in the sense of @def:secd-distinguisher, and its advantage is $\lvert \Pr[\mathcal{D}(A, b) = 1] - \Pr[\mathcal{D}(A, u) = 1] \rvert$.
 
 Without errors, $n$ samples with independent columns give $s$ by Gaussian elimination. With errors, elimination fails. To solve for $s$ it combines the samples with coefficients that are arbitrary elements of $\mathbb{Z}_q$, and the same combination of the errors is then spread over all of $\mathbb{Z}_q$.
 
@@ -39,7 +39,7 @@ A cipher needs the decision problem: a ciphertext must look uniform, not only hi
 We use a source of samples: the search algorithm may ask for fresh samples $(a, \langle s, a \rangle + e)$ with the same secret $s$, as many as it likes. A decision algorithm $\mathcal{D}$ reads $m$ samples, which we write as $(A, b)$.
 
 ::: theorem thm:latw-search-decision (Search reduces to decision)
-Let $q$ be a prime, and let $\mathcal{D}$ distinguish $(A, sA + e)$ from $(A, u)$ with advantage $\varepsilon$, where $s$, $A$, $e$ and $u$ are as in @def:latw-lwe. Let $\delta > 0$. Then there is an algorithm that finds $s$ with probability at least $1 - \delta$, using $(nq + 1) N$ runs of $\mathcal{D}$ and $nqNm$ samples, where $N = \lceil 32 \log(2(nq+1)/\delta) / \varepsilon^2 \rceil$, and further work polynomial in $n$, $q$, $m$ and $N$.
+Let $q$ be a prime, and let $\mathcal{D}$ distinguish $(A, sA + e)$ from $(A, u)$ with advantage $\varepsilon$, where $s$, $A$, $e$ and $u$ are as in @def:latw-lwe. Let $\delta > 0$. Then there is an algorithm that finds $s$ with probability at least $1 - \delta$, using $(nq + 1) N$ runs of $\mathcal{D}$ and $nqNm$ samples, where $N = \lceil 32 \ln(2(nq+1)/\delta) / \varepsilon^2 \rceil$, and further work polynomial in $n$, $q$, $m$ and $N$.
 :::
 
 ::: proof

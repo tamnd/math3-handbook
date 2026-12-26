@@ -135,7 +135,7 @@ The sum $\sum \lvert P - U \rvert$ has $K$ terms, so by the Cauchy-Schwarz inequ
 
 The **leftover hash lemma** applies to the maps $h_{A'}(x) = A' x^{T} \bmod q$ from $X = \{0, 1\}^m$ to $Y = \mathbb{Z}_q^{n+1}$, for a uniform $A'$. The family is universal for every $q$. For $x \ne x'$, the difference $z = x - x'$ has an entry $z_j = \pm 1$, and $A' z^{T}$ is the column $\pm a'_j$ plus a sum that does not depend on $a'_j$. So $A' z^{T}$ is uniform, and it is $0$ with probability $q^{-(n+1)}$. The lemma gives
 $$ \Delta\bigl( (A', A' x^{T}), (A', y) \bigr) \le \delta, \qquad \delta = \frac12 \sqrt{\frac{q^{n+1}}{2^m}} . $$ {#eq:latw-leftover}
-For $n = 4$, $q = 521$ and $m = 80$ this is $\delta = \frac12 \sqrt{521^5 / 2^{80}} = 2.82 \cdot 10^{-6}$. For $n = 4$, $q = 97$ and $m = 20$ the scheme still decrypts correctly, since $20 < 24.25$, but the bound is $45.3$ and says nothing. The lemma asks for $m > (n + 1) \log_2 q$, and much larger for a small $\delta$.
+For $n = 4$, $q = 521$ and $m = 80$ this is $\delta = \frac12 \sqrt{521^5 / 2^{80}} = 2.82 \cdot 10^{-6}$. For $n = 4$, $q = 97$ and $m = 20$ the scheme still decrypts correctly, since $20 < \frac{97}{4} - \frac12 = 23.75$, but the bound is $45.3$ and says nothing. The lemma asks for $m > (n + 1) \log_2 q$, and much larger for a small $\delta$.
 
 ## Security
 

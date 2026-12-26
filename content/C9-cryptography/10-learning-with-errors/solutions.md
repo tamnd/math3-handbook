@@ -178,7 +178,7 @@ so $b' = b_1 A' + b_2 = e_1 A' + e_2$, all modulo $q$.
 
 The law of $A'$. Condition on $A_1$. The matrix $A_2$ is uniform and independent of $A_1$ and of $e$, and $A_2 \mapsto -A_1^{-1} A_2$ is a bijection of $\mathbb{Z}_q^{n \times m}$. So $A'$ is uniform and independent of $e$. Hence $(A', b')$ is an instance of LWE with the secret $e_1$, whose entries have the law $\chi$, and with the errors $e_2$. If $b$ is uniform, then $b_2$ is uniform and independent of $A$ and $b_1$, so $b' = b_1 A' + b_2$ is uniform.
 
-A solver that finds the short secret $e_1$ of $(A', b')$ gives $s = (b_1 - e_1) A_1^{-1}$. The change costs the $n$ samples of $(A_1, b_1)$. If $A_1$ is not invertible, which happens with probability less than $1/(q - 1)$, draw $n$ more samples and try again, so on average fewer than $n(1 + 2/(q-1))$ samples are used up. A decision algorithm for the new instance also decides the old one, by the last sentence of the proposition.
+A solver that finds the short secret $e_1$ of $(A', b')$ gives $s = (b_1 - e_1) A_1^{-1}$. The change costs the $n$ samples of $(A_1, b_1)$. If $A_1$ is not invertible, which happens with probability less than $1/(q - 1)$, draw $n$ more samples and try again. For $q \ge 3$ each try succeeds with probability more than $(q-2)/(q-1)$, so on average fewer than $n(q-1)/(q-2)$ samples are used up. For $q = 2$ a try succeeds with probability $\prod_{i \ge 1} (1 - 2^{-i}) > 0.288$, so fewer than $3.5n$ samples are used up on average. A decision algorithm for the new instance also decides the old one, by the last sentence of the proposition.
 :::
 
 ::: solution exr:latw-subset-sum
@@ -258,7 +258,7 @@ We ran the Go package on server2: `NonceRate(1021, m, runs, K)` on the curve of 
 
 So $K = 128$ needs $4$ signatures and $K = 256$ needs $7$. For $K = 512$ the rate climbs to about $80$ percent by $m = 16$ and then stays there; up to $m = 24$ it never reaches $95$ percent.
 
-3. The count $1020 (K/1021)^m$ of wrong keys that fit is $2.0$, $0.25$, $0.03$ for $K = 128$ and $m = 3, 4, 5$, and for $K = 512$ it is $1.0$ at $m = 10$, $0.26$ at $m = 12$ and $0.07$ at $m = 14$. For $K = 128$ and $K = 256$ the rate reaches $95$ percent about two signatures after the count drops below $1$, as the information count predicts.
+3. The count $1020 (K/1021)^m$ of wrong keys that fit is $2.0$, $0.25$, $0.03$ for $K = 128$ and $m = 3, 4, 5$, and for $K = 512$ it is $1.0$ at $m = 10$, $0.26$ at $m = 12$ and $0.07$ at $m = 14$. For $K = 128$ and $K = 256$ the rate reaches $95$ percent once the count is about $\frac14$ or less, at most one signature after it drops below $1$, as the information count predicts.
 
 For $K = 512$ the count is not the obstacle after $m = 14$. The obstacle is the gap between the hidden vector and the other short vectors. Its first $m$ entries are $W(k_i - \frac K2)$, uniform in $[-M, M]$, so $\lvert z \rvert \approx M \sqrt{m/3}$. The volume of a ball predicts the shortest vector of a lattice of dimension $m + 2$ and determinant $(WN)^m M$ near $\sqrt{(m+2)/(2\pi e)}\, (WN)^{m/(m+2)} M^{1/(m+2)}$. The ratio of the two is about $WN\sqrt 3/(M \sqrt{2\pi e})$ for large $m$, which is $6.7$ for $K = 128$, $3.3$ for $K = 256$ and only $1.7$ for $K = 512$, and it does not grow with $m$. A gap of $1.7$ is too small for LLL to find $z$ reliably, whatever the number of signatures. Attacks on one leaked bit per signature use stronger reduction or other methods.
 :::
