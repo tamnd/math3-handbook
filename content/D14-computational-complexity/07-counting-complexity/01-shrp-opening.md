@@ -6,7 +6,7 @@ title: One sign makes the difference
 
 The determinant of an $n \times n$ matrix is a sum of $n!$ products with signs (@thm:det-formula). Leave out the signs, and a different function appears.
 
-::: definition def:shrp-permanent (Permanent) {lean="Matrix.permanent"}
+::: definition def:shrp-permanent (Permanent) {lean="none: Mathlib has the permanent as Matrix.permanent, but not its link with perfect matchings and cycle covers"}
 The [[matrix-permanent|**permanent of a matrix**]] $M = (m_{ij})$ with $n$ rows and $n$ columns is
 $$ \operatorname{perm} M = \sum_{\sigma} m_{1 \sigma(1)} \, m_{2 \sigma(2)} \cdots m_{n \sigma(n)} , $$ {#eq:shrp-permanent}
 where $\sigma$ runs through all permutations of $\{1, \dots, n\}$. For $n = 0$ the permanent is $1$.
