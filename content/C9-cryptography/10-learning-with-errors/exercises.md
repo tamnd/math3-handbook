@@ -80,7 +80,7 @@ Let $q$ be a prime with $q > 2^{n^2}$, let $s \in \{0, 1\}^n$, and let one sampl
 Let $S \in \mathbb{Z}_q^{\ell \times n}$ be a matrix of secrets and let the public key be $(A, B)$ with $B = SA + E \bmod q$, where $E \in \mathbb{Z}^{\ell \times m}$ has entries from $\chi$. To encrypt $\mu \in \{0, 1\}^\ell$, draw $x \in \{0, 1\}^m$ and send $u = A x^{\mathsf T}$ and $v = B x^{\mathsf T} + \mu^{\mathsf T} \frac{q-1}{2}$.
 
 1. Write the decryption, and prove that it returns $\mu$ when each row of $E$ meets the condition of @prop:latw-regev-correct.
-2. Prove a bound like @thm:latw-regev-secure, with $\ell + 1$ algorithms for decision LWE and the leftover term for $\lvert Y \rvert = q^{n + \ell}$.
+2. Fix two messages $\mu_0 \ne \mu_1$. Prove a bound like @thm:latw-regev-secure for them, with $2\ell$ algorithms for decision LWE, one for each row of $B$ and each message, and the leftover term for $\lvert Y \rvert = q^{n + \ell}$.
 3. Let $n = 4$, $q = 521$ and $\ell = 4$. Find the least $m$ for which the leftover term is at most $2^{-20}$, and check that the scheme still always decrypts with errors in $\{-1, 0, 1\}$.
 4. Compare the length of the key and of a ciphertext with $\ell$ copies of the scheme of @def:latw-regev.
 :::
