@@ -2,7 +2,7 @@
 title: Random effects
 ---
 
-From each of six batches of an intermediate product five samples of dyestuff were made, and their yields in grams were measured (@fig:unbi-batches). The data are from the book of Davies and Goldsmith [@davies1972], and we took them from the package `lme4` of the language R [@bates2015]. How much do the batches differ?
+From each of six batches of an intermediate product five samples of dyestuff were made, with the yields below in grams (@fig:unbi-batches). The data are from the book of Davies and Goldsmith [@davies1972]. We took them from the package `lme4` of the language R [@bates2015].
 
 | batch | yields |
 | --- | --- |
@@ -19,7 +19,7 @@ The yields by batch (dots), with the mean of each batch (bars). The dashed line 
 
 ## The model
 
-The six batches are a sample of all batches of the plant. So we give each batch a random effect.
+The six batches are a sample of all batches, so each batch has a random effect.
 
 ::: definition def:unbi-random-effects (Random effects model)
 Let $k \ge 2$ and $m \ge 2$. In the balanced one-way **random effects model**
@@ -43,7 +43,7 @@ In the model @eq:unbi-random-effects let $\tau^2 = \sigma^2 + m \sigma_A^2$.
 1. Let $\bar\varepsilon_i$ be the mean of the errors in batch $i$. By @thm:sdist-normal-sample, $\bar\varepsilon_i$ is independent of $\sum_j (\varepsilon_{ij} - \bar\varepsilon_i)^2$, and this sum divided by $\sigma^2$ has the law $\chi^2(m - 1)$. The batches and the effects are independent. So $S_W$ is independent of all $\bar X_i = \mu + A_i + \bar\varepsilon_i$, and $\frac{S_W}{\sigma^2}$ has the law $\chi^2(k(m - 1))$. The $\bar X_i$ are independent with the law $N(\mu, \frac{\tau^2}{m})$. Apply the same theorem to them.
 2. In each batch rotate the coordinates so that the first one is $\sqrt m \, \bar X_i$. It has the law $N(\sqrt m \, \mu, \tau^2)$. The other $m - 1$ have the law $N(0, \sigma^2)$, and the sum of their squares is $\sum_j (X_{ij} - \bar X_i)^2$. All are independent. Since $\sum_i m (\bar X_i - \mu)^2 = S_B + km (\bar X - \mu)^2$, the density of the data is a constant times
 $$ \frac{1}{\sigma^{k(m - 1)} \tau^k} \exp \Big( -\frac{S_W}{2 \sigma^2} - \frac{S_B + km (\bar X - \mu)^2}{2 \tau^2} \Big) . $$ {#eq:unbi-random-density}
-So the laws form an exponential family with the statistic $(S_W, \, S_B + km \bar X^2, \, km \bar X)$ and the parameters $\eta = \big( -\frac{1}{2 \sigma^2}, -\frac{1}{2\tau^2}, \frac{\mu}{\tau^2} \big)$. If $\mu$, $\sigma_A^2$ and $\sigma^2$ vary, $\eta$ takes all values with $\eta_1 \le \eta_2 < 0$ and $\eta_3 \in \mathbb{R}$. This set contains the open set $\{\eta_1 < \eta_2 < 0\}$, so the statistic is complete (@thm:smod-full-rank-complete). It is sufficient by @thm:smod-factorization. It is a one-to-one function of $(\bar X, S_B, S_W)$ with a measurable inverse.
+So the laws form an exponential family with the statistic $(S_W, \, S_B + km \bar X^2, \, km \bar X)$ and the parameters $\eta = ( -\frac{1}{2 \sigma^2}, -\frac{1}{2\tau^2}, \frac{\mu}{\tau^2} )$. If $\mu$, $\sigma_A^2$ and $\sigma^2$ vary, $\eta$ takes all values with $\eta_1 \le \eta_2 < 0$ and $\eta_3 \in \mathbb{R}$. This set contains the open set $\{\eta_1 < \eta_2 < 0\}$, so the statistic is complete (@thm:smod-full-rank-complete). It is sufficient by @thm:smod-factorization. It is a one-to-one function of $(\bar X, S_B, S_W)$ with a measurable inverse.
 3. By part 1 the means of the three estimators are $\mu$, $\sigma^2$ and $\frac1m (\tau^2 - \sigma^2) = \sigma_A^2$, and their variances are finite. Apply @thm:unbi-convex-loss.
 :::
 
@@ -59,9 +59,9 @@ For six batches of five values and $\sigma_A^2 = 0.1 \sigma^2$ this chance is $0
 
 *The likelihood of the residuals.* The law of $(S_B, S_W)$ does not depend on $\mu$. Its likelihood in $\sigma^2 \le \tau^2$ is proportional to
 $$ \Big( \frac{1}{\tau^2} \Big)^{(k - 1)/2} e^{-S_B/(2\tau^2)} \cdot \Big( \frac{1}{\sigma^2} \Big)^{k(m - 1)/2} e^{-S_W/(2\sigma^2)} . $$ {#eq:unbi-residual-likelihood}
-The first factor increases up to $\tau^2 = M_B$ and then decreases, and the second does the same with $\sigma^2 = M_W$. If $M_B \ge M_W$, both maxima are allowed, and we get the best unbiased estimates again. If $M_B < M_W$ and $\sigma^2 < \tau^2$, we can move one of the two numbers towards the other and increase the likelihood. So the maximum has $\sigma^2 = \tau^2$, which means $\hat\sigma_A^2 = 0$ and $\hat\sigma^2 = \frac{S_B + S_W}{km - 1}$. This method is the default of the package `lme4` [@bates2015].
+The first factor increases up to $\tau^2 = M_B$ and then decreases, and the second does the same with $\sigma^2 = M_W$. If $M_B \ge M_W$, both maxima are allowed, and we get the best unbiased estimates again. If $M_B < M_W$ and $\sigma^2 < \tau^2$, we can move one of the two numbers towards the other and increase the likelihood. So the maximum has $\sigma^2 = \tau^2$, which means $\hat\sigma_A^2 = 0$ and $\hat\sigma^2 = \frac{S_B + S_W}{km - 1}$. The package `lme4` uses this method.
 
-Section 4.7 tests whether $\sigma_A^2$ is $0$. For the dyestuff the quotient of the mean squares is $4.60$.
+Section 4.7 tests whether $\sigma_A^2$ is $0$.
 
 ::: check chk:unbi-random-effects
 1. Two batches of two values are $1, 3$ and $4, 8$. Compute $M_B$, $M_W$ and the estimates of the variance components.

@@ -2,7 +2,7 @@
 title: The Cramér-Rao bound for several parameters
 ---
 
-Let $E_\theta T = \psi(\theta)$ for all $\theta$. The derivative of this equation says how strongly $T$ must be correlated with the score. A strong correlation needs a large variance.
+Let $E_\theta T = \psi(\theta)$ for all $\theta$. The derivative of this equation is the covariance of $T$ with the score. A large covariance needs a large variance.
 
 ## The bound
 
@@ -18,19 +18,19 @@ $$ \operatorname{Cov} T = E \, W W^{\mathsf T} + \dot\psi \, I^{-1} \dot\psi^{\m
 The first matrix is positive semidefinite. It is $0$ exactly if its trace $E \lvert W \rvert^2$ is $0$, that is, if $W = 0$ almost surely.
 :::
 
-This is the theorem of Pythagoras in $L^2(P_\theta)$. The coordinates of the score span a space of dimension $k$, and $\dot\psi I^{-1} s_\theta$ is the projection of $T - \psi(\theta)$ onto it (@thm:lsp-projection).
+This is the theorem of Pythagoras in $L^2(P_\theta)$: $\dot\psi I^{-1} s_\theta$ is the projection of $T - \psi(\theta)$ onto the span of the score (@thm:lsp-projection).
 
-For $n$ independent observations the matrix is $n I(\theta)$. For $\psi(\theta) = \theta$ the bound is $\frac1n I(\theta)^{-1}$. For a real $\theta$ it is the bound of @thm:mle-cramer-rao, but here the derivative of $E_\theta T$ is proved to exist and not assumed. An estimator of a real $\theta$ with the bias $b(\theta)$ has $\psi(\theta) = \theta + b(\theta)$. So a bias with a negative slope makes the bound smaller.
+For $n$ independent observations replace $I$ by $nI$. For a real $\theta$ it is the bound of @thm:mle-cramer-rao, but here the derivative of $E_\theta T$ is proved to exist and not assumed. An estimator of a real $\theta$ with the bias $b(\theta)$ has $\psi(\theta) = \theta + b(\theta)$. So a bias with a negative slope makes the bound smaller.
 
 ::: example ex:unbi-equality (When the bound is reached)
-In the exponential family of @ex:unbi-expfam-information the statistic $T$ is an unbiased estimator of $\psi(\eta) = \nabla A(\eta)$. Here $\dot\psi = \nabla^2 A = I$ and $s_\eta = T - \psi(\eta)$. So $T = \psi + \dot\psi I^{-1} s_\eta$, and the bound is reached for every $\eta$. Examples are the sample mean for a Poisson rate or a normal mean, and the share for a proportion.
+In the exponential family of @ex:unbi-expfam-information the statistic $T$ is an unbiased estimator of $\psi(\eta) = \nabla A(\eta)$. Here $\dot\psi = \nabla^2 A = I$ and $s_\eta = T - \psi(\eta)$. So the bound is reached for every $\eta$. Examples are the sample mean for a Poisson rate or a normal mean.
 
-On an interval of parameters the converse is true, by @exr:unbi-equality-family: if a real $T$ reaches the bound for each $\theta$, then the model is an exponential family with the statistic $T$.
+Conversely, if a real $T$ reaches the bound at each point of an interval, the model is an exponential family with the statistic $T$ (@exr:unbi-equality-family).
 :::
 
 ## The cost of a nuisance parameter
 
-Often only a part $\theta_1$ of the parameter is of interest, but the rest $\theta_2$ is unknown too. Then $\theta_2$ is called a **nuisance parameter**. How much does it cost?
+Often only a part $\theta_1$ of the parameter is of interest, but the rest $\theta_2$ is unknown too. Then $\theta_2$ is a **nuisance parameter**.
 
 Let $\theta = (\theta_1, \theta_2)$ with $\theta_1 \in \mathbb{R}^{l}$, $1 \le l < k$. Divide the score in the same way into $s_1$ and $s_2$, and let $I_{ij} = E_\theta \, s_i s_j^{\mathsf T}$ be the blocks of $I(\theta)$. Let $I(\theta)$ be invertible. Then it is positive definite, and so are $I_{11}$ and $I_{22}$. The part of $s_1$ that is not explained by $s_2$ is the *efficient score*
 $$ \tilde s_1 = s_1 - I_{12} I_{22}^{-1} s_2 . $$ {#eq:unbi-efficient-score}
@@ -55,7 +55,7 @@ Let $B_0 = I_{12} I_{22}^{-1}$.
 
 If $\theta_2$ is known, the bound for $\theta_1$ is $I_{11}^{-1}$. In linear algebra $I_{11 \cdot 2}$ is the Schur complement of $I_{22}$.
 
-For the normal law $N(\mu, \sigma^2)$ the score in $\mu$ is an odd function of $x - \mu$, and the score in $\sigma$ is an even one. The mean of their product is $0$. So the location and the scale cost each other nothing.
+For $N(\mu, \sigma^2)$ the score in $\mu$ is an odd function of $x - \mu$, and the score in $\sigma$ is an even one. The mean of their product is $0$. So location and scale cost each other nothing.
 
 ::: example ex:unbi-gamma (Shape and scale of a gamma law)
 The gamma law with the shape $a > 0$ and the scale $b > 0$ has the density $\frac{x^{a - 1} e^{-x/b}}{\Gamma(a) \, b^a}$ for $x > 0$. The model is an exponential family in the parameters $a$ and $-\frac1b$, so it satisfies the information conditions (@ex:unbi-expfam-information and @prop:unbi-information-rules). The scores are $s_a = \ln \frac xb - (\ln \Gamma)'(a)$ and $s_b = \frac{x}{b^2} - \frac ab$. With $v = (\ln \Gamma)''$, the trigamma function,
@@ -68,7 +68,7 @@ Here $\operatorname{Var} s_a$ is the second derivative of $A$ in $a$, and $\oper
 | $2$ | $0.6449$ | $0.1449$ | $4.45$ |
 | $5$ | $0.2213$ | $0.0213$ | $10.4$ |
 
-For $a = 5$ and an unknown scale we need about ten times as many values for the same bound. A change of the shape looks almost like a change of the scale (@fig:unbi-score-projection, @fig:unbi-ellipses).
+For $a = 5$ and an unknown scale we need about ten times as many values for the same bound (@fig:unbi-score-projection, @fig:unbi-ellipses).
 :::
 
 ::: figure fig:unbi-score-projection {fig=p7-unbi-score-projection width=0.7}
@@ -76,7 +76,7 @@ The scores of the gamma law with $a = 2$ and $b = 1$ as vectors in $L^2$. Length
 :::
 
 ::: figure fig:unbi-ellipses {fig=p7-unbi-ellipses width=1.0 panels=3}
-The ellipses $\{z : z^{\mathsf T} I(a, b) z \le 1\}$ for the gamma law with $b = 1$ and (a) $a = 1$, (b) $a = 2$, (c) $a = 5$. The dashed lines are at $\pm I_{11 \cdot 2}^{-1/2}$, the smallest standard deviation for $a$ from one value if $b$ is unknown. The thick segment on the horizontal axis has the half-length $I_{11}^{-1/2}$, for a known $b$.
+The ellipses $\{z : z^{\mathsf T} I(a, b) z \le 1\}$ for the gamma law with $b = 1$ and (a) $a = 1$, (b) $a = 2$, (c) $a = 5$. The dashed lines are at $\pm I_{11 \cdot 2}^{-1/2}$, the bound for the standard deviation if $b$ is unknown. The thick segment has the half-length $I_{11}^{-1/2}$, the bound for a known $b$.
 :::
 
 ::: check chk:unbi-cramer-rao

@@ -50,7 +50,7 @@ Let the model satisfy the information conditions, and let $T$ be a statistic wit
 :::
 
 ::: exercise exr:unbi-van-trees-vector {level=3}
-Let $\Theta \subseteq \mathbb{R}^k$, and let $w = u^2$ be a prior density, where $u$ is continuously differentiable on $\mathbb{R}^k$ and $0$ outside a compact subset of $\Theta$. Let $\psi \colon \Theta \to \mathbb{R}$ be continuously differentiable. Let $J = 4 \int \nabla u \nabla u^{\mathsf T} \, d\theta$, $M = \int I w \, d\theta + J$ and $a = \int w \nabla \psi \, d\theta$. Show that $M$ is invertible, and that $\int E_\theta (T - \psi(\theta))^2 w(\theta) \, d\theta \ge a^{\mathsf T} M^{-1} a$ for every real statistic $T$.
+Let the model satisfy the information conditions on $\Theta \subseteq \mathbb{R}^k$. Let $w = u^2$ be a prior density, where $u \ge 0$ is continuously differentiable on $\mathbb{R}^k$ and $0$ outside a compact subset of $\Theta$. Let $\psi \colon \Theta \to \mathbb{R}$ be continuously differentiable. Let $J = 4 \int \nabla u \nabla u^{\mathsf T} \, d\theta$, $M = \int I w \, d\theta + J$ and $a = \int w \nabla \psi \, d\theta$. Show that $M$ is invertible, and that $\int E_\theta (T - \psi(\theta))^2 w(\theta) \, d\theta \ge a^{\mathsf T} M^{-1} a$ for every real statistic $T$.
 :::
 
 ::: exercise exr:unbi-hcr-constant {level=4 source=chapmanrobbins1951}
@@ -58,7 +58,7 @@ Let $B_n = \sup_{0 < u < 1} \frac{u^2}{(1 - u)^{-n} - 1}$. Show that $n^2 B_n \t
 :::
 
 ::: exercise exr:unbi-negative-chance {level=2 compute=true}
-With `NegativeChance` of the package `examples/P7/bounds`, tabulate the chance @eq:unbi-negative for six batches of five values against $\sigma_A^2/\sigma^2$. For which ratio is it below $0.05$? Compare with fifteen batches of two values.
+With `NegativeChance` of `examples/P7/bounds`, tabulate the chance @eq:unbi-negative for six batches of five values against $\sigma_A^2/\sigma^2$. For which ratio is it below $0.05$? Compare with fifteen batches of two values.
 :::
 
 ::: exercise exr:unbi-lean {level=2 lean=true}
@@ -75,5 +75,5 @@ example {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (Z : Submod
 ## Talk about it
 
 - **Teach a classmate.** Explain with @fig:unbi-score-projection why an unknown scale makes the estimate of a shape worse.
-- **Discuss.** A program reports a batch variance of $-12$. What should a report to the plant say?
-- **Project.** Weigh or measure five things of one kind, each four times. Estimate both variance components, and plan the best design for $40$ measurements.
+- **Discuss.** A program reports a batch variance of $-12$. What do you write in the report?
+- **Project.** Measure five things of one kind, each four times. Estimate both variance components.

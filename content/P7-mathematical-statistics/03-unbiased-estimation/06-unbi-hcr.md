@@ -2,7 +2,7 @@
 title: Bounds without derivatives
 ---
 
-The Cramér-Rao bound compares $P_\theta$ with laws very near to it. If we compare $P_\theta$ with one other law $P_{\theta'}$, no derivative is needed.
+The Cramér-Rao bound compares $P_\theta$ with laws very near to it. For one other law $P_{\theta'}$ no derivative is needed.
 
 ## Two laws are enough
 
@@ -16,7 +16,7 @@ Equality holds if and only if $T = \psi(\theta) + c \, (L - 1)$ $P_\theta$-almos
 
 ::: proof
 We have $E_\theta (L - 1) = 0$. Since $T$ and $L$ are square integrable under $P_\theta$, $\psi(\theta') = E_{\theta'} T = E_\theta (T L)$. So
-$$ \psi(\theta') - \psi(\theta) = E_\theta \big( T (L - 1) \big) = E_\theta \big( (T - \psi(\theta))(L - 1) \big) . $$
+$$ \psi(\theta') - \psi(\theta) = E_\theta ( T (L - 1) ) = E_\theta ( (T - \psi(\theta))(L - 1) ) . $$
 The square is at most $\operatorname{Var}_\theta T \cdot \chi^2$ by @thm:cauchy-schwarz-expectation. Equality means that $T - \psi(\theta)$ is a multiple of $L - 1$, because $\chi^2 > 0$.
 :::
 
@@ -41,12 +41,10 @@ For $n = 10$ the largest value is $0.00559 \, \theta^2$, at the distance $u = 0.
 :::
 
 ::: figure fig:unbi-hcr {fig=p7-unbi-hcr width=1.0 panels=2}
-The bound as a function of the distance of the two laws, for $n = 10$. (a) Uniform laws with $\theta = 1$. The bound (curve) has its largest value $0.00559$ at $u = 0.131$ (dot). The best unbiased estimator has the variance $0.00833$ (dashed line). (b) Poisson counts with $\lambda = 3.6$ and the target $e^{-\lambda}$, in units of $10^{-4}$. The bound (curve) starts at the Cramér-Rao bound $2.69$ (open dot). At the distance $0.36$ (dot) it reaches the variance $3.24$ of the best unbiased estimator (dashed line).
+The bound as a function of the distance of the two parameters, for $n = 10$. The dashed line is the variance of the best unbiased estimator. (a) Uniform laws with $\theta = 1$. The bound has its largest value $0.00559$ at $u = 0.131$ (dot). (b) Poisson counts with $\lambda = 3.6$ and the target $e^{-\lambda}$, in units of $10^{-4}$. The curve starts at the Cramér-Rao bound $2.69$ (open dot). At the distance $0.36$ (dot) it reaches the dashed line.
 :::
 
-The variance is of the order $\frac{1}{n^2}$, not $\frac1n$. The supremum in @eq:unbi-uniform-bound times $n^2$ tends to $0.6476$ by @exr:unbi-hcr-constant, and the best variance times $n^2$ tends to $\theta^2$.
-
-The Cramér-Rao formula would give the "bound" $\frac{\theta^2}{n^2}$, from the constant derivative $-\frac n\theta$ of the log-density. The variance @eq:unbi-uniform-variance is below it.
+The variance is of the order $\frac{1}{n^2}$, not $\frac1n$. The supremum in @eq:unbi-uniform-bound times $n^2$ tends to $0.6476$ by @exr:unbi-hcr-constant. The Cramér-Rao formula would give the "bound" $\frac{\theta^2}{n^2}$, from the constant derivative $-\frac n\theta$ of the log-density. The variance @eq:unbi-uniform-variance is below it.
 
 ::: check chk:unbi-hcr
 1. Let $X$ have the law $N(\theta, 1)$. Show that $\chi^2 = e^{h^2} - 1$ for $\theta' = \theta + h$, and find the best bound @eq:unbi-hcr for $\psi(\theta) = \theta$.

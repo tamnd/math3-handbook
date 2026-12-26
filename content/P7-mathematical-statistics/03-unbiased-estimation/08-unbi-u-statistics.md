@@ -2,7 +2,7 @@
 title: U-statistics
 ---
 
-Now nothing is known about the law $P$ of the data, except that it has a density. Some numbers $\psi(P)$ still have a best unbiased estimator.
+Now we know only that the law $P$ of the data has a density. Some numbers $\psi(P)$ still have a best unbiased estimator.
 
 ## A mean over subsets
 
@@ -11,22 +11,22 @@ Let $h \colon \mathbb{R}^r \to \mathbb{R}$ be measurable and symmetric in its $r
 $$ U_n = \binom nr^{-1} \sum_{1 \le i_1 < \cdots < i_r \le n} h(X_{i_1}, \ldots, X_{i_r}) . $$ {#eq:unbi-u-statistic}
 :::
 
-If the $X_i$ are independent with the law $P$, and $\psi(P) = E_P h(X_1, \ldots, X_r)$ exists, then $E_P U_n = \psi(P)$. These statistics were studied by Hoeffding in 1948 [@hoeffding1948].
+If the $X_i$ are independent with the law $P$, and $\psi(P) = E_P h(X_1, \ldots, X_r)$ exists, then $E_P U_n = \psi(P)$. Hoeffding studied these statistics in 1948 [@hoeffding1948].
 
 - The kernel $h(x) = x$ gives the sample mean.
 - The kernel $\frac12 (x - y)^2$ gives the sample variance $S^2$, since $\sum_{i < j} (X_i - X_j)^2 = n \sum_i (X_i - \bar X)^2$.
-- The kernel $\lvert x - y \rvert$ gives the mean difference of Corrado Gini. For the five numbers $2, 3, 5, 8, 12$ it is $\frac{50}{10} = 5$. Their sample variance is $16.5$.
+- The kernel $\lvert x - y \rvert$ gives the mean difference of Corrado Gini. For $2, 3, 5, 8, 12$ it is $\frac{50}{10} = 5$.
 - The kernel $\mathbf{1}\{x + y > 0\}$ estimates $P(X_1 + X_2 > 0)$. Let the law have a density. Then Wilcoxon's [[wilcoxon-signed-rank-test|signed-rank statistic]] $W^+$ is almost surely the number of pairs $i \le j$ with $X_i + X_j > 0$: count each pair at its element with the larger absolute value, which must be positive. So $W^+ = \binom n2 U_n + \lvert \{i : X_i > 0\} \rvert$.
 
 ::: theorem thm:unbi-u-best (U-statistics are best unbiased) {lean="none: Mathlib has no complete statistics"}
-Let $\mathcal{P}$ be a set of laws on $\mathbb{R}$ with densities with respect to Lebesgue measure. Let $\mathcal{P}$ contain all laws $Q_\eta$ of @eq:smod-power-family for the sample size $n$. Let $h$ be a symmetric kernel with $E_P h(X_1, \ldots, X_r)^2 < \infty$ for every $P \in \mathcal{P}$. Then $U_n$ is the best unbiased estimator of $\psi(P) = E_P h$ for a sample of size $n$ from an unknown $P \in \mathcal{P}$. Any other best one agrees with it $P$-almost surely for every $P \in \mathcal{P}$.
+Let $\mathcal{P}$ be a set of laws on $\mathbb{R}$ with densities with respect to Lebesgue measure. Let $\mathcal{P}$ contain all laws $Q_\eta$ of @eq:smod-power-family for the sample size $n$. Let $h$ be a symmetric kernel with $E_P h(X_1, \ldots, X_r)^2 < \infty$ for every $P \in \mathcal{P}$. Then $U_n$ is the best unbiased estimator of $\psi(P) = E_P h$ for a sample of size $n$ from an unknown $P \in \mathcal{P}$.
 :::
 
 ::: proof
 The statistic $U_n$ is a symmetric function of the data, so it is a measurable function of the ordered sample. It is unbiased, and its variance is finite under each $P \in \mathcal{P}$. The ordered sample is sufficient and complete for $\mathcal{P}$ by @thm:smod-order-complete. So @thm:unbi-convex-loss, for the squared loss, gives the claim.
 :::
 
-If $\lvert h(x) \rvert \le C (1 + \lvert x_1 \rvert^q + \cdots + \lvert x_r \rvert^q)$, then all laws $Q_\eta$ meet the condition, since their densities decrease faster than any power. So we may take for $\mathcal{P}$ all laws with a density and a finite moment of order $2q$. For $S^2$ this means four moments. For the kernel $\frac{1}{\lvert x - y \rvert}$ the mean under each $Q_\eta$ is infinite, and the theorem says nothing.
+If $\lvert h(x) \rvert \le C (1 + \lvert x_1 \rvert^q + \cdots + \lvert x_r \rvert^q)$, then all laws $Q_\eta$ meet the condition, since their densities decrease faster than any power. So $\mathcal{P}$ can be the set of all laws with a density and a finite moment of order $2q$. For $S^2$ this means four moments.
 
 ## The variance
 
@@ -54,7 +54,7 @@ For a normal law $\mu_4 = 3 \sigma^4$, and this is $\frac{2 \sigma^4}{n - 1}$. I
 *Wilcoxon's kernel.* Let the law have a density that is symmetric about $0$, with the distribution function $F$. Then $h_1(x) = P(X_2 > -x) = F(x)$. The variable $F(X_1)$ is uniform on $(0, 1)$, so $\zeta_1 = \frac{1}{12}$. The indicator has $\zeta_2 = \frac14$. So $\operatorname{Var} U_n = \frac{2n - 1}{6n(n - 1)}$ for all these laws, and $n \operatorname{Var} U_n \to \frac13$.
 :::
 
-If $\zeta_1 > 0$, the law of $U_n$ is nearly normal for large $n$ (Section 6.4). The case $\zeta_1 = 0$ is called degenerate. Then the limit law is another one.
+If $\zeta_1 > 0$, the law of $U_n$ is nearly normal for large $n$ (Section 6.4). The case $\zeta_1 = 0$ is called degenerate, and the limit law is another one.
 
 ::: check chk:unbi-u-statistics
 1. Write $\binom n2^{-1} \sum_{i < j} X_i X_j$ as a function of $\bar X$ and $S^2$. What does it estimate? When is $\zeta_1 = 0$?

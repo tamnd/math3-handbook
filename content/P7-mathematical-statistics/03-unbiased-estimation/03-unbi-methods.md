@@ -2,7 +2,7 @@
 title: Three ways to find it
 ---
 
-Let $T$ be a complete sufficient statistic. By @thm:unbi-convex-loss we need one function of $T$ with the right mean.
+If $T$ is complete and sufficient, we need one function of $T$ with the right mean (@thm:unbi-convex-loss).
 
 ## Solve the equation
 
@@ -12,14 +12,14 @@ $$ E_p \, \eta(X) = \sum_{x=0}^n \eta(x) \binom{n}{x} p^x (1 - p)^{n - x} $$
 is a polynomial in $p$ of degree at most $n$. Conversely, for $m \le n$ the statistic $\binom{X}{m}/\binom{n}{m}$ has the mean $p^m$, because it is the share of the sets of $m$ tosses with only heads. So $\psi(p)$ has an unbiased estimator exactly if $\psi$ is a polynomial of degree at most $n$.
 
 - For $p(1 - p) = p - p^2$ the best unbiased estimator is $\frac{X}{n} - \frac{X(X - 1)}{n(n - 1)} = \frac{X(n - X)}{n(n - 1)}$. After $7$ heads in $10$ tosses it is $\frac{7 \cdot 3}{90} = 0.2333$.
-- The mean waiting time $\frac1p$ for a head has no unbiased estimator from $n$ tosses, for any $n$: it is unbounded for $p \to 0$, and a polynomial is not.
+- The mean waiting time $\frac1p$ for a head has no unbiased estimator: it is unbounded for $p \to 0$, and a polynomial is not.
 :::
 
 ::: proposition prop:unbi-tanks (The largest serial number) {lean="none: Mathlib has no complete statistics"}
 From the numbers $1, \ldots, N$ a sample of $n$ numbers is drawn without repetition, each set of $n$ numbers with the same chance. Here $n$ is known and $N \in \{n, n + 1, \ldots\}$ is not. Let $M$ be the largest number in the sample.
 
 1. $M$ is sufficient and complete.
-2. $\big( 1 + \frac1n \big) M - 1$ is the best unbiased estimator of $N$, with the variance $\frac{(N - n)(N + 1)}{n(n + 2)}$.
+2. $( 1 + \frac1n ) M - 1$ is the best unbiased estimator of $N$, with the variance $\frac{(N - n)(N + 1)}{n(n + 2)}$.
 :::
 
 ::: proof
@@ -38,17 +38,17 @@ The law of the largest of four numbers from $1, \ldots, 74$. The value $60$ (das
 
 ## Take a conditional mean
 
-Take any unbiased estimator $\delta$ and compute $E(\delta \mid T)$. The first statistic in @sec:unbi-opening is the indicator of $\{X_1 = 0\}$. Given $S = s$, each particle avoids the first second with the chance $1 - \frac1n$. So $P(X_1 = 0 \mid S) = (1 - \frac1n)^S$.
+Take any unbiased estimator $\delta$ and compute $E(\delta \mid T)$. For $n$ Poisson counts take the indicator of $\{X_1 = 0\}$. Given $S = s$, each particle avoids the first second with the chance $1 - \frac1n$. So $P(X_1 = 0 \mid S) = (1 - \frac1n)^S$.
 
 ::: example ex:unbi-normal-chance (A chance under a normal law)
-Let $X_1, \ldots, X_n$ be independent with the law $N(\theta, 1)$, $n \ge 2$, and let $c$ be a fixed number. We want the chance $P_\theta(X_1 \le c) = \Phi(c - \theta)$. The mean $\bar X$ is sufficient and complete. The difference $X_1 - \bar X$ has the law $N(0, 1 - \frac1n)$ and is independent of $\bar X$. So
-$$ P(X_1 \le c \mid \bar X) = P \big( X_1 - \bar X \le c - \bar X \mid \bar X \big) = \Phi \Big( \sqrt{\tfrac{n}{n - 1}} \, (c - \bar X) \Big) $$ {#eq:unbi-normal-chance}
+Let $X_1, \ldots, X_n$ be independent with the law $N(\theta, 1)$, $n \ge 2$. We want the chance $P_\theta(X_1 \le c) = \Phi(c - \theta)$ for a fixed $c$. The mean $\bar X$ is sufficient and complete. The difference $X_1 - \bar X$ has the law $N(0, 1 - \frac1n)$ and is independent of $\bar X$. So
+$$ P(X_1 \le c \mid \bar X) = P ( X_1 - \bar X \le c - \bar X \mid \bar X ) = \Phi \Big( \sqrt{\tfrac{n}{n - 1}} \, (c - \bar X) \Big) $$ {#eq:unbi-normal-chance}
 is the best unbiased estimator. The maximum likelihood estimate is $\Phi(c - \bar X)$, without the factor.
 :::
 
 ## Subtract an estimator of zero
 
-Without a complete statistic we can still make $\delta + aU$ better for a known $U$. By @eq:unbi-parabola the best factor is $a = -E(\delta U)/E \, U^2$. In @ex:unbi-integers it depends on the parameter, but often it does not. Let $X$ and $Y$ be independent measurements of $\theta$ without bias, with the known variances $\sigma^2$ and $\tau^2$. Then $X - Y$ estimates zero. The best factor is $-\frac{\sigma^2}{\sigma^2 + \tau^2}$, and
+Without a complete statistic we can still make $\delta + aU$ better for a known $U$. By @eq:unbi-parabola the best factor is $a = -E(\delta U)/E \, U^2$. Often it does not depend on the parameter. Let $X$ and $Y$ be independent measurements of $\theta$ without bias, with the known variances $\sigma^2$ and $\tau^2$. Then $X - Y$ estimates zero. The best factor is $-\frac{\sigma^2}{\sigma^2 + \tau^2}$, and
 $$ X - \frac{\sigma^2}{\sigma^2 + \tau^2} (X - Y) = \frac{\tau^2 X + \sigma^2 Y}{\sigma^2 + \tau^2} $$
 has weights in proportion to $\sigma^{-2}$ and $\tau^{-2}$.
 
@@ -60,7 +60,7 @@ $$ \eta(X) = (-2)^X $$ {#eq:unbi-useless}
 is the only one, so it is the best one. For the counts $0, 1, 2, 3$ it gives $1, -2, 4, -8$ as estimates of a chance.
 :::
 
-The condition of no bias leaves no choice here. The estimate $e^{-3X}$ has a bias, but its values lie in $(0, 1]$ and decrease with the count.
+The estimate $e^{-3X}$ has a bias, but its values lie in $(0, 1]$ and decrease with the count.
 
 ::: check chk:unbi-methods
 1. Find the best unbiased estimator of $p^2$ from $7$ heads in $10$ tosses. Compare with $0.49$.

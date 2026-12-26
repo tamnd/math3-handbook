@@ -5,25 +5,25 @@ title: "Unbiased estimation and the Cramér-Rao bound"
 A detector counted $36$ particles in ten seconds, and at least one in each second. How large is the chance that the next second has no particle? The share of silent seconds so far is $0$. A Poisson law with the rate $3.6$ gives $e^{-3.6} = 0.0273$. A third estimate, $0.9^{36} = 0.0225$, has no bias. @fig:unbi-silent-second shows how the three estimates vary if the experiment is repeated.
 
 ::: figure fig:unbi-silent-second {fig=p7-unbi-silent-second width=1.0 panels=2}
-The laws of three estimates of the chance $e^{-3.6} = 0.0273$ (dashed line) of a silent second, for ten Poisson counts with the rate $3.6$. (a) The share of silent seconds. It is $0$ with the chance $0.758$. (b) The estimates $e^{-S/10}$ (gray, open dots) and $0.9^S$ (black dots) for the sum $S$ of the counts, each with the chances of the values of $S$.
+The laws of three estimates of the chance $e^{-3.6}$ (dashed line) of a silent second, for ten Poisson counts with the rate $3.6$. (a) The share of silent seconds. It is $0$ with the chance $0.758$. (b) The estimates $e^{-S/10}$ (gray, open dots) and $0.9^S$ (black dots) for the sum $S$ of the counts.
 :::
 
-This chapter finds the best estimates without bias. Then it asks how small a variance can be at all. The answer comes from the score, the derivative of the log-density in the parameter.
+This chapter finds the best estimates without bias, and asks how small a variance can be at all.
 
 ## Goals
 
 After this chapter you can:
 
 - find a best unbiased estimator, or show that there is none;
-- compute the information matrix of a model, and how much of it a statistic keeps;
+- compute the information in a model and in a statistic;
 - prove the Cramér-Rao bound for several parameters, and compute the cost of a nuisance parameter;
-- bound a variance without derivatives, and bound the error of every estimator with a prior law;
+- bound a variance without derivatives, and the error of every estimator with a prior;
 - compute the variance of a U-statistic;
 - estimate the variance between batches.
 
 ## Prerequisites
 
-Chapter 1: @lem:smod-halmos-savage, @thm:smod-factorization, @def:smod-exponential, @thm:smod-cumulants, @def:smod-complete, @thm:smod-full-rank-complete, @thm:smod-order-complete. Chapter 2: @lem:dcsn-jensen, @thm:dcsn-rao-blackwell, @thm:dcsn-minimax. P2: @thm:pest-rao-blackwell, @thm:pest-lehmann-scheffe, @thm:mle-cramer-rao, @thm:mle-information-identity, @thm:sdist-normal-sample, @thm:anova-expected-mean-squares, @thm:boot-jackknife-bias. P1: @thm:cauchy-schwarz-expectation. P3: @thm:cexp-properties, @prop:cexp-best-predictor. N6: @thm:fub-tonelli, @thm:fub-fubini, @thm:mct-dominated, @thm:ldiff-ftc. N1: @cor:ps-uniqueness. D1: @thm:hockey-stick.
+Chapter 1: @thm:smod-factorization, @def:smod-exponential, @thm:smod-cumulants, @thm:smod-full-rank-complete, @thm:smod-order-complete. Chapter 2: @thm:dcsn-rao-blackwell. P2: @thm:pest-lehmann-scheffe, @thm:mle-cramer-rao, @thm:sdist-normal-sample, @thm:boot-jackknife-bias. P1: @thm:cauchy-schwarz-expectation. P3: @thm:cexp-properties. N6: @thm:fub-tonelli, @thm:fub-fubini, @thm:ldiff-ftc, @thm:lsp-projection. N1: @cor:ps-uniqueness. D1: @thm:hockey-stick.
 
 Vectors are columns, and $a^{\mathsf T}$ is the transpose of $a$. For symmetric matrices $A \ge B$ means that $A - B$ is positive semidefinite. The matrix of the partial derivatives of a map $\psi$ is $\dot\psi$, with one row for each component of $\psi$. In this chapter $\pi$ is the number $3.14159\ldots$, and a prior density is $w$.
 
