@@ -1,0 +1,12 @@
+key: knight1971
+type: incollection
+authors: [Frank B. Knight]
+title: A reduction of continuous square-integrable martingales to Brownian motion
+booktitle: Martingales
+publisher: Springer
+series: Lecture Notes in Mathematics
+year: 1971
+pages: 19-31
+doi: 10.1007/BFb0065888
+open: false
+note: Proves that several continuous martingales with zero covariations, each run with its own clock, become independent Brownian motions.
