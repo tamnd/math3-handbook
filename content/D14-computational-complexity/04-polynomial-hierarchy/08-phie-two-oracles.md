@@ -81,6 +81,6 @@ A proof that relativizes also cannot separate $\Sigma_2^p$ from $\Sigma_1^p$ (@e
 
 ::: check chk:phie-two-oracles
 1. In @ex:phie-stages, what is $n_2$ if $p_2(n) = 4n^2$?
-2. Why does @eq:phie-stage need $n_i > p_j(n_j)$ for all $j < i$, and not only for $j = i - 1$?
+2. In @eq:phie-stage it would be enough to ask for $n_i > p_j(n_j)$ with $j = i - 1$. Why does the condition then hold for all $j < i$, and where does the proof need it?
 3. In stage 1 of @ex:phie-stages, which word goes into $B$ if $P_1$ asks both $000$ and $001$ and rejects?
 :::

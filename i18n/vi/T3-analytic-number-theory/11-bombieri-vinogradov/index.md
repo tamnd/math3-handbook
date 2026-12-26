@@ -1,7 +1,7 @@
 ---
 title: "Định lý Bombieri-Vinogradov"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/index.md
-source_hash: "87d38d8c"
+source_hash: "d126efd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Có 78498 số nguyên tố không vượt quá $x = 10^6$. Với một môđun 
 Chấm: sai số lớn nhất $|\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}|$ trên các lớp $a$ nguyên tố cùng nhau với $q$, với $x = 10^6$ và mỗi $q \le 300$. Vạch nhỏ: các mốc $\frac{\sqrt x}{\varphi(q)}$ dưới 180.
 :::
 
-Mọi sai số này đều nhỏ, và giả thuyết Riemann tổng quát nói rằng chúng luôn nhỏ. Giả thuyết này chưa được chứng minh, ngay cả cho một môđun riêng lẻ. Chương này chứng minh rằng các sai số nhỏ khi lấy trung bình theo các môđun. Ta cộng các sai số lớn nhất với mọi $q$ tới gần $\sqrt x$. Tổng này nhỏ hơn $x$ một thừa số là lũy thừa cố định bất kỳ của $\log x$. Trong nhiều ứng dụng, điều này làm được công việc của giả thuyết.
+Mọi sai số này đều nhỏ, và giả thuyết Riemann tổng quát nói rằng chúng luôn nhỏ. Tính đến tháng 12 năm 2026, giả thuyết này chưa có chứng minh nào đã được bình duyệt, ngay cả cho một môđun riêng lẻ. Một bản thảo của OpenAI, đề ngày 11 tháng 12 năm 2026, tuyên bố giả thuyết này cho mọi môđun [@openai2026da]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Chương này chứng minh rằng các sai số nhỏ khi lấy trung bình theo các môđun. Ta cộng các sai số lớn nhất với mọi $q$ tới gần $\sqrt x$. Tổng này nhỏ hơn $x$ một thừa số là lũy thừa cố định bất kỳ của $\log x$. Trong nhiều ứng dụng, điều này làm được công việc của giả thuyết.
 
 ## Mục tiêu
 

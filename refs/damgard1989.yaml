@@ -1,0 +1,12 @@
+key: damgard1989
+type: inproceedings
+authors: [Ivan Bjerre Damgård]
+title: A design principle for hash functions
+booktitle: Advances in Cryptology, CRYPTO '89
+series: Lecture Notes in Computer Science 435
+publisher: Springer
+year: 1990
+pages: 416-427
+doi: 10.1007/0-387-34805-0_39
+open: false
+note: Shows that a collision-free function on inputs of fixed length gives a collision-free function on inputs of any length, by chaining, independently of Merkle's paper in the same volume.

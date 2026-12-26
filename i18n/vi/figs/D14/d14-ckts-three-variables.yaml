@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ckts-three-variables.py in Vietnamese.
+'with the majority': 'có hàm đa số'
+'least number of gates': 'số cổng nhỏ nhất'
+alt:
+  d14-ckts-three-variables: "Một biểu đồ cột. Trục hoành là số cổng nhỏ nhất, từ 0 đến 4. Các cột có chiều cao 5, 33, 114, 80 và 24, được ghi ở phía trên cột. Một dòng chữ ở cột cuối cùng cho biết hàm đa số là một trong các hàm này. Cột cuối cùng đậm hơn các cột khác."

@@ -1,0 +1,5 @@
+title: One-way functions and pseudorandomness
+budget: 32
+concepts: [secure-pseudorandom-generator, one-way-function, one-way-permutation, hard-core-bit, next-bit-test, blum-blum-shub-generator, pseudorandom-function, ggm-tree, pseudorandom-permutation, prp-prf-switching, feistel-network]
+figures: [c9-owfn-map, c9-owfn-lfsr, c9-owfn-one-way, c9-owfn-goldreich-levin, c9-owfn-stretch, c9-owfn-hybrids, c9-owfn-bbs, c9-owfn-ggm, c9-owfn-switching, c9-owfn-feistel]
+sources: [katzlindell2020, bonehshoup2023, goldreich2001, blumblumshub1986, blummicali1984, goldreichgoldwassermicali1986, goldreichlevin1989, hill1999, lubyrackoff1988, yao1982]

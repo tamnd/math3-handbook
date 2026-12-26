@@ -1,0 +1,11 @@
+key: rfc6962
+type: report
+authors: [Ben Laurie, Adam Langley, Emilia Kasper]
+title: Certificate Transparency
+series: Request for Comments 6962
+publisher: Internet Engineering Task Force
+year: 2013
+doi: 10.17487/RFC6962
+url: https://www.rfc-editor.org/rfc/rfc6962
+open: true
+note: Public logs of TLS certificates kept as Merkle trees over SHA-256, with the byte 0x00 before a leaf and 0x01 before two child values for domain separation, and audit paths as proofs of membership.

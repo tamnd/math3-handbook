@@ -1,0 +1,8 @@
+# The labels of figs/C9/c9-owfn-map.py in Vietnamese.
+# Each box has two lines, and Vietnamese has the noun first. So the boxes of this file exchange the two lines.
+'one-way': '\raisebox{-15.9pt}[0pt][0pt]{một chiều}'
+'secure': '\raisebox{-15.9pt}[0pt][0pt]{an toàn}'
+'pseudorandom': '\raisebox{-15.9pt}[0pt][0pt]{giả ngẫu nhiên}'
+'function': '\raisebox{11.5pt}[0pt][0pt]{hàm}'
+'permutation': '\raisebox{11.5pt}[0pt][0pt]{hoán vị}'
+'generator': '\raisebox{11.5pt}[0pt][0pt]{bộ sinh}'

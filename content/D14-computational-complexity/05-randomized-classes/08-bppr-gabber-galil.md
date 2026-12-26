@@ -37,7 +37,7 @@ $$ |\langle A g, g \rangle| \leq \frac{2}{n^2} \sum_{a, b} F(a, b) \Bigl( 2 \Big
 :::
 
 ::: proof
-$\hat g(0, 0)$ is the sum of $g$, which is $0$. A map and its inverse give the same sum $\sum_z g(z) g(\varphi(z))$. So
+$\hat g(0, 0)$ is the sum of $g$, which is $0$. A map $\varphi$ and its inverse give the same sum $\sum_z g(z) g(\varphi(z))$. So
 $$ \langle A g, g \rangle = 2 \sum_{x, y} g(x, y) \, h(x, y) , $$
 where $h(x, y) = g(x + 2y, y) + g(x + 2y + 1, y) + g(x, y + 2x) + g(x, y + 2x + 1)$.
 
@@ -159,7 +159,7 @@ func OtherEigenvalue(n, steps int, rng *rand.Rand) float64 {
 | $\lambda(G_n)$ | $4$ | $4.606$ | $5.325$ | $5.894$ | $6.145$ | $6.356$ |
 
 ::: figure fig:bppr-eigenvalues {fig=d14-bppr-eigenvalues width=0.9}
-The number $\lambda(G_n)$ for $n = 2, \dots, 40$. The upper line is the degree $8$, the dashed line is the bound $5 \sqrt 2$ of the theorem, and the dotted line is $2 \sqrt 7$, a lower limit for large $8$-regular graphs.
+The number $\lambda(G_n)$ for $n = 2, \dots, 40$. The upper line is the degree $8$, the dashed line is the bound $5 \sqrt 2$ of the theorem, and the dotted line is $2 \sqrt 7$, an asymptotic lower bound for large $8$-regular graphs.
 :::
 
 The values grow slowly with $n$. For a fixed degree they cannot come near $0$: $\lambda(G) \geq 2 \sqrt{d - 1} \, (1 - o(1))$ as the number of vertices grows (@exr:bppr-lower-bound). For $d = 8$ this is $5.29$. Graphs in which $|\mu| \leq 2 \sqrt{d - 1}$ for each eigenvalue $\mu$ other than $\pm d$ are called Ramanujan graphs. A. Lubotzky, R. Phillips and P. Sarnak built such families for some degrees [@lubotzky1988].

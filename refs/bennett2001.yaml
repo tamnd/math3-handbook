@@ -1,0 +1,11 @@
+key: bennett2001
+type: article
+authors: [Michael A. Bennett]
+title: "Rational approximation to algebraic numbers of small height: the Diophantine equation |ax^n - by^n| = 1"
+journal: Journal für die reine und angewandte Mathematik
+volume: 535
+year: 2001
+pages: 1-49
+doi: 10.1515/crll.2001.044
+open: false
+note: "Proves that |ax^n - by^n| = 1 has at most one solution in positive integers for n at least 3."

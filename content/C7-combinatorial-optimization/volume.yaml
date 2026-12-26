@@ -1,0 +1,21 @@
+code: C7
+title: Combinatorial Optimization
+slug: combinatorial-optimization
+level: graduate
+year: 5
+budget: 510
+prerequisites: [C4, D3, D12]
+lean_lib: C7
+chapters:
+  - 01-graph-problems
+  - 02-polyhedra-duality
+  - 03-paths-trees
+  - 04-flows-cuts
+  - 05-matchings
+  - 06-matching-polytope
+  - 07-total-unimodularity
+  - 08-matroids
+  - 09-submodular-functions
+  - 10-lp-rounding
+  - 11-semidefinite
+  - 12-travelling-salesman

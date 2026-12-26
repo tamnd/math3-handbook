@@ -1,0 +1,12 @@
+key: thomas1990
+type: article
+authors: [Emery Thomas]
+title: Complete solutions to a family of cubic Diophantine equations
+journal: Journal of Number Theory
+volume: 34
+number: 2
+year: 1990
+pages: 235-250
+doi: 10.1016/0022-314X(90)90154-J
+open: false
+note: Treats the family x^3 - (n-1)x^2y - (n+2)xy^2 - y^3 = 1 with linear forms in logarithms.

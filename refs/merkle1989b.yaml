@@ -9,4 +9,4 @@ year: 1990
 pages: 218-238
 doi: 10.1007/0-387-34805-0_21
 open: false
-note: Authenticates many one-time public keys by a tree of hashes, so that one short public key covers many signatures.
+note: Signs many messages with one-time signatures whose public keys are the leaves of a binary tree of hash values, so that one root value authenticates all of them.

@@ -1,0 +1,6 @@
+# Labels and alt text of figs/T8/t8-dsun-pipeline.py in Vietnamese.
+'Matveev': 'Matveev'
+'reduction': 'rút gọn'
+'search': 'tìm kiếm'
+alt:
+  t8-dsun-pipeline: "Bốn hộp từ trái sang phải, nối với nhau bằng mũi tên. Định lý Matveev cho cận 2 nhân 10^18, phép rút gọn thứ nhất cho 12, phép thứ hai cho 2, và phép tìm chỉ để lại nghiệm (s, t) = (1, 0)."
