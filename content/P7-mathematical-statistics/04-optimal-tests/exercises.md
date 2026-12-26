@@ -54,7 +54,7 @@ Let $X_1, \ldots, X_m$ and $Y_1, \ldots, Y_n$ be independent normal samples, $m,
 :::
 
 ::: exercise exr:umpt-stein-slow {level=3}
-Let $0 < D(P \Vert Q) < \infty$, and let $0 < \alpha_n < 1$ with $\alpha_n \to 0$. Show that $-\frac1n \ln \beta_n(\alpha_n) \to D(P \Vert Q)$ if and only if $\frac1n \ln \alpha_n \to 0$. Hint: for one direction study $\int p^{1 - s} q^s \, d\mu$ near $s = 0$. For the other one use the law with a density in proportion to $p^{1 - s} q^s$.
+Let $0 < D(P \Vert Q) < \infty$, let $\ln \frac pq$ be not $P$-almost surely constant, and let $0 < \alpha_n < 1$ with $\alpha_n \to 0$. Show that $-\frac1n \ln \beta_n(\alpha_n) \to D(P \Vert Q)$ if and only if $\frac1n \ln \alpha_n \to 0$. Hint: for one direction study $\int p^{1 - s} q^s \, d\mu$ near $s = 0$. For the other one use the law with a density in proportion to $p^{1 - s} q^s$.
 :::
 
 ::: exercise exr:umpt-hunt-stein {level=4 source=orbanz2024}

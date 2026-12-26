@@ -20,7 +20,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapters 1 and 2: @def:smod-complete, @thm:smod-cumulants, @thm:smod-full-rank-complete, @thm:smod-basu, @thm:smod-conditional-family, @ex:smod-two-poisson, @ex:smod-normal-given-squares, @thm:dcsn-minimax. P2: @def:hyt-randomized, @thm:hyt-neyman-pearson, @thm:hyt-karlin-rubin, @prop:hyt-no-two-sided-ump, @thm:hyt-duality, @thm:sdist-normal-sample, @def:nlm-normal-linear-model, @def:nlm-noncentral-chi-squared, @prop:nlm-noncentral-mean, @thm:nlm-f-test. P3: @def:ldev-relative-entropy, @eq:pexp-total-variation, @prop:slaw-iid-truncation. N1: @thm:intermediate-value. N6: @thm:fub-tonelli, @prop:lsp-jensen.
+Chapters 1 and 2: @def:smod-complete, @thm:smod-cumulants, @thm:smod-full-rank-complete, @thm:smod-basu, @thm:smod-conditional-family, @ex:smod-two-poisson, @ex:smod-normal-given-squares, @thm:dcsn-minimax. P2: @def:hyt-randomized, @thm:hyt-neyman-pearson, @thm:hyt-karlin-rubin, @prop:hyt-no-two-sided-ump, @thm:hyt-duality, @thm:sdist-normal-sample, @def:nlm-normal-linear-model, @def:nlm-noncentral-chi-squared, @prop:nlm-noncentral-mean, @thm:nlm-f-test. P3: @def:ldev-relative-entropy, @eq:pexp-total-variation, @prop:slaw-iid-truncation. N1: @thm:intermediate-value. N6: @thm:fub-tonelli, @prop:lsp-jensen, @thm:lsp-holder, @thm:lsp-dense. N7: @thm:refl-l1-dual.
 
 In this chapter $\varphi_0$ and $\Phi$ are the density and the distribution function of $N(0, 1)$, and $\phi$ is a test. The matrix $\mathbf{1}_n$ is the identity matrix, and $\mathbf{1}$ is the vector $(1, \ldots, 1)$. The numbers $z_\alpha$, $t_{r, \alpha}$ and $F_{q, r, \alpha}$ have the chance $\alpha$ to their right.
 
