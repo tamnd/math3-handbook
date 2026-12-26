@@ -1,0 +1,12 @@
+key: schmelzertrefethen2007
+type: article
+authors: [Thomas Schmelzer, Lloyd N. Trefethen]
+title: "Computing the Gamma Function Using Contour Integrals and Rational Approximations"
+journal: SIAM Journal on Numerical Analysis
+volume: 45
+number: 2
+year: 2007
+pages: 558-571
+doi: 10.1137/050646342
+open: false
+note: Compares contours for the integral of Hankel with the trapezoidal rule, and best rational approximations of the exponential function.

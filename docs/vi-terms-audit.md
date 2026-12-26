@@ -4784,6 +4784,14 @@ Words of the running text:
 | ultrapower axiom; set-like relation; restriction (of an embedding) | tiên đề siêu lũy thừa; quan hệ giống tập; thu hẹp |
 | seed (of a computation); instance (of a Lean theorem); preprint | giá trị khởi đầu; thể hiện; bản thảo công bố trước |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
+| game; player; move; play (one run of a game); position | trò chơi; người chơi; nước đi; ván; thế |
+| determinacy; analytic, Borel, projective determinacy | tính xác định; tính xác định giải tích, Borel, xạ ảnh |
+| a game is determined | trò chơi là trò chơi xác định; not "được xác định", which reads as "is defined" |
+| open game; auxiliary game; backward induction | trò chơi mở; trò chơi phụ; quy nạp lùi |
+| boldface, lightface; coanalytic set; universal set; section | chữ đậm, chữ mảnh; tập đối giải tích; tập phổ dụng; lát cắt |
+| regularity property (of a set of reals); envelope; symmetric difference | tính chất chính quy; bao; hiệu đối xứng |
+| Kleene-Brouwer order; number (of a coded object); coin measure | thứ tự Kleene-Brouwer; số hiệu; độ đo tung đồng xu |
+| Woodin cardinal; dependent choice; countable choice | bản số Woodin; tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
 
 ### 5.37 Diophantine approximation (T8)
 
