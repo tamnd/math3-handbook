@@ -25,7 +25,7 @@ for r, km in ROAD.items():
         USE[u + w] = k
 assert [USE[a] for a in ("AC", "CD", "DG")] == [6, 5, 4] and USE["FG"] == 4 and USE["ED"] == 2 and USE["BC"] == 1
 
-MARGIN = {"A": 0.45, "ABH": 0.45, "ABCH": 0.72, "ABCEH": 0.99, "ABCDEFH": 1.26}
+MARGIN = {"A": 0.44, "ABH": 0.62, "ABCH": 0.83, "ABCEH": 1.05, "ABCDEFH": 1.28}
 
 
 def hull(points):
@@ -49,8 +49,6 @@ def inside(p, poly):
 CURVE = {}
 for s in SETS:
     m = MARGIN[s]
-    if s == "ABH":
-        m = 0.62
     CURVE[s] = hull([(round(TOWN[v][0] + m * math.cos(math.pi * k / 24), 6), round(TOWN[v][1] + m * math.sin(math.pi * k / 24), 6))
                      for v in s for k in range(48)])
     assert all(inside(TOWN[v], CURVE[s]) == (v in s) for v in TOWN)
@@ -61,8 +59,8 @@ for small, large in zip(order, order[1:]):
 ALT = ("The map of the eight towns with the twelve roads. Five closed curves lie inside each other. They contain, from "
        "the inside to the outside, A; A, B, H; A, B, C, H; A, B, C, E, H; and all towns except G. They have the labels "
        "5, 1, 3, 2 and 4. The roads AC, CD and DG are thick.")
-POS = {"A": "left", "B": "right", "C": "below", "D": "below right", "E": "above", "F": "right", "G": "above", "H": "left"}
-AT = {"A": (0.47, -0.42), "ABH": (1.9, 1.35), "ABCH": (3.2, -0.2), "ABCEH": (4.1, 4.9), "ABCDEFH": (7.8, 4.45)}
+POS = {"A": "below left", "B": "right", "C": "below", "D": "below right", "E": "above", "F": "right", "G": "above", "H": "left"}
+AT = {"A": (0.47, -0.2), "ABH": (1.55, 1.0), "ABCH": (3.2, -0.2), "ABCEH": (4.1, 4.9), "ABCDEFH": (8.9, 4.0)}
 
 
 @figure("c7-spst-cuts", size=(WIDE, 3.5), alt=ALT)

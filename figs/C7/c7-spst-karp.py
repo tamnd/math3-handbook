@@ -37,7 +37,7 @@ ALT = ("Left: a digraph with the vertices s, a, b, c, d and the arcs s to a with
        "infinity, 11, 8, 7, 10. A last row, max, has a dash, 5, 5/3, 3/2 and 5, and 3/2 is shaded.")
 R = 0.22
 POS = {"s": (0, 0), "a": (1.35, 0.95), "b": (2.7, 0.95), "c": (2.0, -0.5), "d": (3.3, -0.95)}
-X0, CW, RH, Y0 = 4.5, 0.62, 0.34, 1.35
+X0, CW, RH, Y0 = 4.75, 0.62, 0.34, 1.35
 
 
 def arrow(c, a, shift=0.0, **kw):

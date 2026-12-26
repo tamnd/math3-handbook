@@ -17,8 +17,8 @@ for s in range(1, 2 ** (N - 1)):
 assert count == 31 and N / 2 == 3 and N - 1 == 5
 P = [(math.cos(math.radians(90 + 60 * i)), math.sin(math.radians(90 + 60 * i))) for i in range(N)]
 
-ALT = ("Two hexagons with six vertices. (a) Each edge has the label 1/2, and a dashed line separates two neighboring "
-       "vertices on the left from the other four and crosses two edges. (b) Five edges are thick with the label 1, and the "
+ALT = ("Two hexagons with six vertices. (a) Each edge has the label 1/2, and a horizontal dashed line separates "
+       "the three upper vertices from the three lower vertices and crosses two edges. (b) Five edges are thick with the label 1, and the "
        "edge at the lower right is thin and dotted with the label 0.")
 
 
@@ -34,7 +34,7 @@ def labels(c, value):
 def gap(a, b):
     for u, v in EDGES:
         a.segment(P[u], P[v], color="accent", width=1.0)
-    a.segment((-0.42, 1.25), (-0.42, -1.25), color="ink", width=0.8, dash="dashed")
+    a.segment((-1.4, 0.3), (1.4, 0.3), color="ink", width=0.8, dash="dashed")
     labels(a, lambda i: "1/2")
     a.caption = "cut relaxation: value 3"
     for i, (u, v) in enumerate(EDGES):

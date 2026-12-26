@@ -34,7 +34,7 @@ ALT = ("Left: the map with the seven roads BE, BH, DG, DE, AB, BC and CF thick, 
        "E, G and H. Right: a tree of sets. At the bottom BE is below BEH, and DG is next to it. BEH and DG are below "
        "BDEGH. Above it, one after the other, are ABDEGH, ABCDEGH and all eight towns. The numbers next to the sets are 0 "
        "for BE, BEH, DG, ABDEGH and ABCDEGH, minus 1 for BDEGH, and 5 for all eight towns.")
-POS = {"A": "below", "B": "below left", "C": "below", "D": "below right", "E": "above", "F": "right", "G": "above", "H": "left"}
+POS = {"A": "below", "B": "right", "C": "below", "D": "below left", "E": "above", "F": "right", "G": "above", "H": "left"}
 AT = {"BE": (2.0, 0), "BEH": (2.0, 1.25), "DG": (6.0, 1.25), "BDEGH": (4.0, 2.5), "ABDEGH": (4.0, 3.75), "ABCDEGH": (4.0, 5.0),
       "ABCDEFGH": (4.0, 6.25)}
 

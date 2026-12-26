@@ -44,7 +44,7 @@ X = {"A": 4, "B": 3, "C": 6, "D": 5.5, "E": 2, "F": 8, "G": 5.5, "H": 1}
 POS = {"A": "above", "B": "right", "C": "right", "D": "left", "E": "left", "F": "right", "G": "below", "H": "left"}
 
 
-def net(c, p):
+def net(c, p, side):
     for y in (0, 5, 10, 15):
         c.segment((-0.6, -y), (9, -y), color="light", width=0.4)
         c.label((-0.8, -y), str(y), pos="left", size="scriptsize", color="muted")
@@ -55,12 +55,12 @@ def net(c, p):
         else:
             c.segment(a, b, color="ink", width=0.5, dash="dashed")
     for v in V:
-        c.point((X[v], -p[v]), v, pos=POS[v], r=2.0, size="footnotesize")
+        c.point((X[v], -p[v]), v, pos=side.get(v, POS[v]), r=2.0, size="footnotesize")
 
 
 @figure("c7-spst-opening", size=(FULL, 3.3), panels=2, alt=ALT)
 def opening(a, b):
-    net(a, LOW)
+    net(a, LOW, {"B": "above right"})
     a.caption = "all knots hang down from A"
-    net(b, HIGH)
+    net(b, HIGH, {})
     b.caption = "A and G pulled apart"

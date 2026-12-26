@@ -39,4 +39,4 @@ def potential(c):
                 continue
             c.point(p, v, pos="above left" if route == "ACDG" else "below right", r=1.8, size="footnotesize")
     c.point((0, 0), r=1.8)
-    c.label((0.1, 0.4), "A", pos="above", size="footnotesize")
+    c.label((0, 0), "A", pos="below left", size="footnotesize")
