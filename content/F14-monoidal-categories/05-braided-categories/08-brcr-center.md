@@ -52,7 +52,7 @@ Let $G$ be a group. In $\mathsf{Vect}_K(G)$ a space in degree $g$ cannot commute
 $$ h \cdot V_g \subseteq V_{h g h^{-1}} \qquad (g, h \in G) . $$ {#eq:brcr-crossed}
 A morphism is a linear map that keeps degrees and commutes with $G$. The half braiding is $\gamma_X(v \otimes x) = x \otimes h^{-1} v$ for $x \in X_h$.
 2. The tensor product of the center has the action $h \cdot (v \otimes w) = hv \otimes hw$, and the braiding is $\sigma(v \otimes w) = w \otimes g^{-1} v$ for $w$ of degree $g$.
-3. Let $G$ be finite and $K = \mathbb{C}$. The simple objects of finite dimension correspond, up to isomorphism, to the pairs $(C, M)$ of a conjugacy class $C$ of $G$ and an irreducible representation $M$ of the centralizer $C_G(g)$, where $g$ is one chosen element of $C$. The dimension of the object is $\lvert C \rvert \cdot \dim M$.
+3. Let $G$ be finite and $K = \mathbb{C}$. The simple objects of finite dimension correspond, up to isomorphism, to the pairs $(C, M)$. Here $C$ is a conjugacy class of $G$ and $M$ is an irreducible representation of the centralizer $C_G(g)$ of one chosen element $g \in C$. The dimension of the object is $\lvert C \rvert \cdot \dim M$.
 :::
 
 ::: proof
