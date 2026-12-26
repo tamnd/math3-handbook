@@ -64,9 +64,9 @@ def flow(a, b):
         for v, s in ((0, "0"), (0.5, r"\frac12"), (1, "1")):
             c.label((v, 0), s, pos="below", size="footnotesize")
     for y in (1 / 16 + np.arange(8) / 8)[1::2]:
-        for u in (np.arange(16) + 0.5) / 16:
+        for u in (np.arange(8) + 0.5) / 8:
             v = float(X(1, u))
-            if abs(v) > 0.02:
-                a.arrow((u - v / 2.6, y), (u + v / 2.6, y), color="series2", width=1.0)
+            if abs(v) > 0.03:
+                a.arrow((u - v / 1.8, y), (u + v / 1.8, y), color="series2", width=1.0)
     a.caption = "the standard grid and the field $X_1$"
     b.caption = r"the image of the grid under $\psi$"

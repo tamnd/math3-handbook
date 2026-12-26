@@ -84,8 +84,8 @@ def cylinder(a, b):
         b.path([(-math.pi, h), (math.pi, h)], color="muted", width=style.GRID)
     b.path([(-math.pi, 0), (math.pi, 0)], color="ink", width=style.AXIS)
     b.polygon([(-math.pi, -1), (math.pi, -1), (math.pi, 1), (-math.pi, 1)], width=style.VECTOR)
-    for th, t in ((-math.pi, r"-\pi"), (0, "0"), (math.pi, r"\pi")):
-        b.label((th, -1), t, pos="below", size="footnotesize")
+    for th, t, pos in ((-math.pi, r"-\pi", "below right"), (0, "0", "below"), (math.pi, r"\pi", "below")):
+        b.label((th, -1), t, pos=pos, size="footnotesize")
     for h in (-1, 0, 1):
         b.label((-math.pi, h), str(h), pos="left", size="footnotesize")
     b.label((math.pi / 2, -1), r"\theta", pos="below")

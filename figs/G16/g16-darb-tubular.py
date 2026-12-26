@@ -25,7 +25,7 @@ S = np.concatenate([[0], np.cumsum((speed[1:] + speed[:-1]) / 2 * np.diff(T))])
 n = np.array([-v[:, 1], v[:, 0]]).T / speed[:, None]
 k = 0.62 * 0.62 * (-np.sin(T)) / speed ** 3
 assert np.allclose(np.sum(n * v, axis=1), 0, atol=1e-12) and np.min(1 - EPS * abs(k)) > 0.2
-idx = np.linspace(0, len(T) - 1, 17).astype(int)
+idx = np.searchsorted(S, np.linspace(0, S[-1], 17) - 1e-9)
 
 
 def E(i, u):
@@ -36,12 +36,12 @@ sample = np.concatenate([E(np.arange(0, 4001, 40), u) for u in np.linspace(-EPS,
 gap = np.linalg.norm(sample[:, None] - sample[None], axis=2) + 9 * np.eye(len(sample))
 assert np.min(gap) > 0.01
 
-ALT = ("Two panels with an arrow between them. Left, a straight horizontal strip with a middle line marked 0 and short "
+ALT = ("Two panels. Left, a straight horizontal strip with a middle line marked 0 and short "
        "vertical segments. Right, a wavy band around a curve marked Q, with short straight segments that cross the "
        "curve at right angles.")
 
 
-@figure("g16-darb-tubular", size=(5.3, 1.9), panels=2, share=True, ratios=(1.12, 1), alt=ALT)
+@figure("g16-darb-tubular", size=(5.3, 1.6), panels=2, share=True, ratios=(1.12, 1), alt=ALT)
 def tube(a, b):
     L = float(S[-1])
     a.region([(0, -EPS), (L, -EPS), (L, EPS), (0, EPS)], color="series3", k=0.85)

@@ -52,7 +52,7 @@ def segments(c):
     c.curve(R * np.array([np.cos(a), np.sin(a)]).T, color="series1", width=1.1)
     for j in range(N):
         c.segment(C[j], C[j + 1], color="series2", width=1.3)
-    names = [(r"\omega_0", "below"), (r"\omega_{t_1}", "right"), (r"\omega_{t_2}", "below"), (r"\omega_{t_3}", "below"),
-             (r"\omega_{t_4}", "left"), (r"\omega_1", "below")]
+    names = [(r"\omega_0", "below"), (r"\omega_{t_1}", "above left"), (r"\omega_{t_2}", "above"), (r"\omega_{t_3}", "above"),
+             (r"\omega_{t_4}", "above right"), (r"\omega_1", "below")]
     for p, (n, pos) in zip(C, names):
-        c.point(p, n, pos=pos, color="series2", lcolor="ink")
+        c.point(p, n, pos=pos, color="series2", lcolor="ink", halo=True)
