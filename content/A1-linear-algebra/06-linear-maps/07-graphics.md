@@ -10,6 +10,9 @@ A program that draws a three-dimensional scene moves each object to its place, t
 The **homogeneous coordinates** of a point $\mathbf{x} = (x_1, \dots, x_n)$ of $\mathbb{R}^n$ are the $n + 1$ numbers $(x_1, \dots, x_n, 1)$. More generally, each vector $(y_1, \dots, y_n, w)$ of $\mathbb{R}^{n+1}$ with $w \neq 0$ gives the point $(y_1/w, \dots, y_n/w)$ of $\mathbb{R}^n$.
 :::
 
+::: lean def:homogeneous-coordinates
+:::
+
 So a point has many homogeneous coordinates: $(1, 2, 1)$, $(2, 4, 2)$ and $(-3, -6, -3)$ all give the point $(1, 2)$ of the plane. We divide by the last entry to find the point. This freedom is what the perspective projection uses below. In the plane we write the extra entry as the third coordinate, and in space as the fourth coordinate $w$.
 
 A translation of the plane by $(a, b)$ now becomes a matrix product:

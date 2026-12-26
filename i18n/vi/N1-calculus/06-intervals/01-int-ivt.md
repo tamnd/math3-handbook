@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị trung gian
 source: content/N1-calculus/06-intervals/01-int-ivt.md
-source_hash: "b3839a40"
+source_hash: "20bc27bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ Cho $f$ liên tục trên một khoảng $I$. Khi đó ảnh $f(I) = \{f(x) : x 
 
 ::: proof
 Cho $u < w < v$ với $u = f(x)$ và $v = f(y)$, trong đó $x, y \in I$. Khoảng đóng giữa $x$ và $y$ nằm trong $I$, và @thm:intermediate-value áp dụng trên khoảng đó cho một điểm $z$ với $f(z) = w$. Vậy $f(I)$ lồi, và một tập lồi khác rỗng là một khoảng.
+:::
+
+::: lean cor:int-image-interval
 :::
 
 Ảnh có thể là một khoảng khác loại với $I$. Với $x^2$ trên $(-1, 1)$, ảnh là $[0, 1)$, và @exr:int-images tìm thêm các trường hợp khác. Cả hai giả thiết của định lý đều cần thiết. Tính liên tục: hàm $H$ với $H(x) = -1$ khi $x < 0$ và $H(x) = 1$ khi $x \ge 0$ có $H(-1) < 0 < H(1)$ nhưng không có nghiệm. Miền là một khoảng: hàm $1/x$ trên $[-1, 0) \cup (0, 1]$ liên tục tại mỗi điểm của miền xác định, với $1/x = -1$ tại $-1$ và $1$ tại $1$, nhưng nó không bao giờ bằng 0. Ví dụ $x^2 - 2$ trên $\mathbb{Q}$ cho thấy miền xác định phải là một khoảng số thực.

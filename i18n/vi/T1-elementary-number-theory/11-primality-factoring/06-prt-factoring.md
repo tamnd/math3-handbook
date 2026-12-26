@@ -1,7 +1,7 @@
 ---
 title: Phân tích thừa số
 source: content/T1-elementary-number-theory/11-primality-factoring/06-prt-factoring.md
-source_hash: "d6e29d46"
+source_hash: "a7ecbf10"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $B \geq 2$ và $L = \operatorname{lcm}(1, 2, \dots, B)$. Cho $p$ là một �
 
 ::: proof
 Mỗi lũy thừa nguyên tố $q^e$ chia hết đúng $p - 1$ đều không vượt quá $B$, nên nó chia hết $L$. Do đó $p - 1 \mid L$, và $a^L \equiv 1 \pmod p$ theo @thm:fermat-little.
+:::
+
+::: lean prop:prt-pollard-p-1
 :::
 
 ::: algorithm alg:prt-pollard-p-1 (Phương pháp p - 1 của Pollard)

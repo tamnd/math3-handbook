@@ -15,6 +15,9 @@ A **field** is a set $F$ with an addition $a + b$ and a multiplication $ab$ of i
 6. each $a \neq 0$ has an inverse $a^{-1}$ in $F$ with $aa^{-1} = 1$.
 :::
 
+::: lean def:field
+:::
+
 In a field we can subtract, $a - b = a + (-b)$, and divide by each nonzero $b$, $a/b = ab^{-1}$. The real numbers $\mathbb{R}$ form a field, and so do the rational numbers $\mathbb{Q}$, the fractions $p/q$ of integers with $q \neq 0$. The complex numbers $\mathbb{C}$ form a field too: the inverse of $a + bi \neq 0$ is $(a - bi)/(a^2 + b^2)$. The integers $\mathbb{Z}$ do not form a field, because $2$ has no inverse among them: $2b = 1$ has no integer solution.
 
 The smallest field has two elements. Let $\mathbb{F}_2 = \{0, 1\}$, with the tables

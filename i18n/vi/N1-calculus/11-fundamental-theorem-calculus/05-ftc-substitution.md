@@ -1,7 +1,7 @@
 ---
 title: Đổi biến
 source: content/N1-calculus/11-fundamental-theorem-calculus/05-ftc-substitution.md
-source_hash: "a8320888"
+source_hash: "caaa8b78"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Nói riêng, $\int_a^b f(x + d) \, dx = \int_{a + d}^{b + d} f(u) \, du$ (một 
 
 ::: proof
 Áp dụng @thm:substitution cho $g(x) = c x + d$, có $g'(x) = c$, và cho hàm $f/c$.
+:::
+
+::: lean cor:ftc-linear-substitution
 :::
 
 ## Dùng quy tắc từ phải sang trái

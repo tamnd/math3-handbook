@@ -1,7 +1,7 @@
 ---
 title: Các trường khác
 source: content/A1-linear-algebra/04-spaces/07-other-fields.md
-source_hash: "b03ec907"
+source_hash: "e6311158"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một **trường** là một tập hợp $F$ cùng với phép cộng $a + b$ v
 4. $a + 0 = a$ và $1a = a$;
 5. mỗi $a$ có một phần tử đối $-a$ trong $F$ với $a + (-a) = 0$;
 6. mỗi $a \neq 0$ có một nghịch đảo $a^{-1}$ trong $F$ với $aa^{-1} = 1$.
+:::
+
+::: lean def:field
 :::
 
 Trong một trường, ta trừ được, $a - b = a + (-b)$, và chia được cho mọi $b$ khác không, $a/b = ab^{-1}$. Các số thực $\mathbb{R}$ lập thành một trường, các số hữu tỉ $\mathbb{Q}$, tức là các phân số $p/q$ của các số nguyên với $q \neq 0$, cũng vậy. Các số phức $\mathbb{C}$ cũng lập thành một trường: nghịch đảo của $a + bi \neq 0$ là $(a - bi)/(a^2 + b^2)$. Các số nguyên $\mathbb{Z}$ không lập thành trường, vì $2$ không có nghịch đảo trong đó: phương trình $2b = 1$ không có nghiệm nguyên.

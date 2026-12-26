@@ -49,6 +49,9 @@ $$ c = (1 + h_n)^n \ge 1 + n h_n , \qquad \text{so} \qquad 0 < h_n \le \frac{c -
 By the squeeze theorem $h_n \to 0$, and so $\sqrt[n]{c} = 1 + h_n \to 1$. If $0 < c < 1$, then $1/c > 1$ and $\sqrt[n]{c} = 1/\sqrt[n]{1/c} \to 1/1 = 1$ by part 4 of @thm:limit-algebra.
 :::
 
+::: lean prop:seq-root-of-constant
+:::
+
 For $c = 1000$ the bound says $\sqrt[n]{1000} \le 1 + 999/n$, which is weak; in fact $\sqrt[10]{1000} \approx 1.995$ and $\sqrt[100]{1000} \approx 1.072$.
 
 ::: proposition prop:seq-nth-root-n (The $n$-th root of $n$)
@@ -59,6 +62,9 @@ $\sqrt[n]{n} \to 1$.
 For $n \ge 2$ we have $\sqrt[n]{n} > 1$, so $\sqrt[n]{n} = 1 + h_n$ with $h_n > 0$. Bernoulli's inequality only gives $h_n \le (n - 1)/n$, which does not tend to 0. We use one more term of the binomial theorem. All terms of the expansion are positive, so
 $$ n = (1 + h_n)^n \ge 1 + n h_n + \binom{n}{2} h_n^2 > \frac{n (n - 1)}{2} h_n^2 . $$
 Divide by $n(n - 1)/2$: $h_n^2 < 2/(n - 1)$, so $0 < h_n < \sqrt{2/(n - 1)}$. The right side tends to 0, as $1/\sqrt{n}$ does, so $h_n \to 0$ by the squeeze theorem.
+:::
+
+::: lean prop:seq-nth-root-n
 :::
 
 The sequence in @fig:seq-nth-root-n falls slowly: $\sqrt[50]{50} \approx 1.081$ and $\sqrt[1000]{1000} \approx 1.0069$. @exr:seq-nth-root-amgm gives a second proof, by the inequality of arithmetic and geometric means.
@@ -81,6 +87,9 @@ $$ r^n = (1 + h)^n \ge \binom{n}{k + 1} h^{k+1} = \frac{n (n - 1) \cdots (n - k)
 For $n \ge 2k$ each of the $k + 1$ factors $n - j$ with $j \le k$ is at least $n/2$, so $r^n \ge (n/2)^{k+1} h^{k+1} / (k + 1)!$. Then
 $$ 0 < \frac{n^k}{r^n} \le \frac{2^{k+1} (k + 1)!}{h^{k+1}} \cdot \frac{1}{n} , $$
 a constant times $1/n$. The squeeze theorem gives $n^k / r^n \to 0$.
+:::
+
+::: lean prop:seq-power-over-exp
 :::
 
 The early terms can mislead. For $n^2 / 2^n$ the terms are $0.5, 1, 1.125, 1, 0.78, \dots$; at $n = 10$ the term is about $0.098$ and at $n = 20$ about $0.00038$. For $n^{10}/1.1^n$ the terms grow for a long time: the largest is near $n = 105$, about $7.3 \times 10^{15}$, before the exponential wins.

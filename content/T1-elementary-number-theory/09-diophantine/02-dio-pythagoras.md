@@ -6,10 +6,16 @@ title: Pythagorean triples
 A Pythagorean triple is a triple $(a, b, c)$ of positive integers with $a^2 + b^2 = c^2$. By the theorem of Pythagoras these are the right triangles with integer sides.
 :::
 
+::: lean def:dio-pythagorean-triple
+:::
+
 If $(a, b, c)$ is a triple, so is $(ka, kb, kc)$ for each $k \geq 1$. Conversely, if $d$ divides two of $a$, $b$, $c$, then $d^2$ divides the square of the third, so $d$ divides the third. So we can divide by the common factor and reduce to the following case.
 
 ::: definition def:dio-primitive (Primitive triple)
 A Pythagorean triple $(a, b, c)$ is a **primitive Pythagorean triple** if $\gcd(a, b) = 1$. Then also $\gcd(a, c) = \gcd(b, c) = 1$.
+:::
+
+::: lean def:dio-primitive
 :::
 
 In a primitive triple, $a$ and $b$ are not both even. They are not both odd either, since then $a^2 + b^2 \equiv 2 \pmod 4$ would be a square. So exactly one leg is even, and $c$ is odd. We list the odd leg first.

@@ -53,6 +53,9 @@ Let $a_n \ge 0$ for all $n$, and let $\sqrt[n]{a_n} \to q$. If $q < 1$, the seri
 If $q < 1$, pick $r$ with $q < r < 1$. For $n \ge N$ we have $\sqrt[n]{a_n} < r$, so $a_n < r^n$, and the series converges by comparison with the geometric series. If $q > 1$, then $\sqrt[n]{a_n} > 1$ and so $a_n > 1$ for $n \ge N$, and the terms do not tend to 0. For $q = 1$ the $p$-series again give both answers: $\sqrt[n]{n} \to 1$ (@exr:ser-nth-root-n), so the roots of $1/n$ and of $1/n^2$ both tend to 1.
 :::
 
+::: lean prop:ser-root-test
+:::
+
 ::: example ex:ser-root ($n$-th powers)
 For $a_n = \bigl(\frac{n}{2n + 1}\bigr)^n$ the root is $\frac{n}{2n + 1} \to \tfrac12$, so the series converges. For $a_n = \bigl(1 - \frac1n\bigr)^{n^2}$ the root is $(1 - \frac1n)^n$, which tends to $1/e$ (Chapter 16), so this series converges too.
 :::

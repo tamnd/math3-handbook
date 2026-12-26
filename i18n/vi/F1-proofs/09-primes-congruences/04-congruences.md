@@ -1,7 +1,7 @@
 ---
 title: Đồng dư
 source: content/F1-proofs/09-primes-congruences/04-congruences.md
-source_hash: "5d10a9de"
+source_hash: "13540287"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hôm nay là thứ Ba. 100 ngày nữa là thứ mấy? Bạn không cần lịc
 
 ::: definition def:congruence (Đồng dư theo môđun n)
 Cho $n \geq 1$. Hai số nguyên $a$ và $b$ **đồng dư** theo môđun $n$ nếu $n \mid a - b$. Ta viết $a \equiv b \pmod{n}$.
+:::
+
+::: lean def:congruence
 :::
 
 Vậy $100 \equiv 2 \pmod{7}$, vì $100 - 2 = 98 = 7 \cdot 14$. Cũng có $-1 \equiv 6 \pmod{7}$, và $10 \equiv 1 \pmod{9}$. Theo môđun 1, mọi số nguyên đều đồng dư với mọi số nguyên khác. Hai số đồng dư theo môđun 2 khi cả hai cùng chẵn hoặc cùng lẻ. Mệnh đề sau nói rằng đồng dư cũng chính là “cùng số dư”, dạng mà bạn đã dùng cho các ngày trong tuần.
@@ -30,6 +33,9 @@ Viết $a = qn + r$ và $b = q'n + r'$ với $0 \leq r, r' < n$ (@thm:division-a
 ::: definition def:residue-class (Lớp đồng dư)
 Cho $n \geq 1$. **Lớp đồng dư** của một số nguyên $a$ theo môđun $n$ là tập
 $$ [a] = \{ b \in \mathbb{Z} : b \equiv a \pmod{n} \} = \{ \dots, a - 2n, a - n, a, a + n, a + 2n, \dots \} . $$
+:::
+
+::: lean def:residue-class
 :::
 
 Các lớp đồng dư là các lớp tương đương của quan hệ đồng dư theo môđun $n$ (@def:equivalence-class). Theo @prop:pc-same-remainder, có đúng $n$ lớp như vậy, $[0], [1], \dots, [n - 1]$, và chúng tạo thành tập $\mathbb{Z}_n$ của @ex:rel-integers-mod-n. Theo môđun 7, lớp $[2]$ là $\{\dots, -12, -5, 2, 9, 16, \dots\}$: tất cả các ngày rơi vào thứ Năm khi ngày 0 là thứ Ba.
@@ -52,6 +58,9 @@ Viết $a - a' = ns$ và $b - b' = nt$.
 1. $(a + b) - (a' + b') = n(s + t)$.
 2. $ab - a'b' = a(b - b') + (a - a')b' = n(at + sb')$.
 3. Quy nạp theo $k$. Với $k = 0$, cả hai vế đều bằng 1. Nếu $a^k \equiv a'^k$, thì phần 2, áp dụng cho đồng dư này và cho $a \equiv a'$, cho $a^{k+1} \equiv a'^{k+1}$.
+:::
+
+::: lean prop:pc-congruence-arithmetic
 :::
 
 Với các quy tắc này, bạn có thể rút gọn ở mỗi bước và giữ cho các số luôn nhỏ.

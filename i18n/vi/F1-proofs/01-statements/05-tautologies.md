@@ -1,7 +1,7 @@
 ---
 title: Hằng đúng và suy luận hợp lệ
 source: content/F1-proofs/01-statements/05-tautologies.md
-source_hash: "7a7b16bc"
+source_hash: "cc766461"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cột cuối cho thấy trường hợp ngược lại: $p \wedge \neg p$, “tr
 
 ::: definition def:tautology (Hằng đúng)
 Một công thức là **hằng đúng** khi nó đúng ở mọi hàng của bảng chân trị của nó. Một công thức là **hằng sai** khi nó sai ở mọi hàng của bảng chân trị của nó.
+:::
+
+::: lean def:tautology
 :::
 
 Vậy $p \vee \neg p$ là một hằng đúng, và $p \wedge \neg p$ là một hằng sai. Phần lớn các công thức không thuộc loại nào: $p \Rightarrow q$ đúng ở ba hàng và sai ở một hàng. Một công thức là hằng đúng khi và chỉ khi phủ định của nó là hằng sai, vì $\neg$ đổi mỗi T ở cột cuối thành F.
@@ -39,6 +42,9 @@ Ta tin suy luận này mà không cần biết $n$. Dạng của nó là “$p \
 
 ::: definition def:stmt-valid-argument (Suy luận hợp lệ)
 Một suy luận với các tiền đề $A_1, \dots, A_n$ và kết luận $B$ là một **suy luận hợp lệ** khi $B$ đúng ở mỗi hàng của bảng chân trị mà ở đó mọi tiền đề $A_1, \dots, A_n$ đều đúng. Nói cách khác, công thức $(A_1 \wedge \dots \wedge A_n) \Rightarrow B$ là một hằng đúng.
+:::
+
+::: lean def:stmt-valid-argument
 :::
 
 Một suy luận hợp lệ không hứa hẹn một kết luận đúng. Nó chỉ hứa hẹn kết luận đúng khi các tiền đề đúng. “Nếu 7 là số chẵn thì 49 là số chẵn; 7 là số chẵn; vậy 49 là số chẵn” là hợp lệ, và kết luận của nó sai, vì tiền đề thứ hai sai. Sự tách bạch này là khung của mọi chứng minh: phần logic phải hợp lệ, và các sự kiện ta xuất phát phải đúng.

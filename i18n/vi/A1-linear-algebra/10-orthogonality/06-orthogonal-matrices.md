@@ -1,7 +1,7 @@
 ---
 title: Ma trận trực giao
 source: content/A1-linear-algebra/10-orthogonality/06-orthogonal-matrices.md
-source_hash: "756c0f43"
+source_hash: "99a4a352"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hãy xoay một tờ giấy trên mặt bàn, hoặc lật nó lại. Mỗi đi�
 
 ::: definition def:orthogonal-matrix (Ma trận trực giao)
 Một **ma trận trực giao** là một ma trận vuông $Q$ cỡ $n \times n$ với $Q^{\mathsf T}Q = I$.
+:::
+
+::: lean def:orthogonal-matrix
 :::
 
 Theo @eq:orth-qtq, điều kiện này nói rằng các cột của $Q$ trực chuẩn, nên chúng lập thành một cơ sở trực chuẩn của $\mathbb{R}^n$. Tên gọi là “trực giao”, dù các cột còn hơn thế: chúng trực chuẩn. Tên gọi này đã có từ lâu và ta giữ nguyên.
@@ -45,6 +48,9 @@ $$ (Q\mathbf{x}) \cdot (Q\mathbf{y}) = \tfrac12\left(\lVert Q(\mathbf{x} + \math
 Điều 4 suy ra điều 1: phần tử $(i, j)$ của $Q^{\mathsf T}Q$ là $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$, bằng 1 khi $i = j$ và bằng 0 trong các trường hợp còn lại.
 :::
 
+::: lean prop:orthogonal-matrix
+:::
+
 Theo điều 4, một ma trận trực giao cũng giữ nguyên góc, vì côsin của một góc là thương của một tích vô hướng cho các độ dài. Theo điều 2, các hàng của một ma trận trực giao cũng trực chuẩn. Điều này không dễ thấy từ các phần tử: với ví dụ $3 \times 3$ ở trên, các hàng lại chính là các cột, nhưng với phép quay một góc $30^\circ$ thì hàng và cột khác nhau, và cả hai đều trực chuẩn.
 
 ::: proposition prop:orth-matrix-group (Tích, nghịch đảo và định thức)
@@ -74,6 +80,9 @@ với một góc $\theta$ nào đó. Dạng thứ nhất là phép quay một g�
 Cột thứ nhất là một vectơ đơn vị, nên nó bằng $(\cos\theta, \sin\theta)$ với một $\theta$ nào đó. Cột thứ hai là một vectơ đơn vị trực giao với cột thứ nhất. Theo @thm:complement, các vectơ trực giao với $(\cos\theta, \sin\theta)$ lập thành một đường thẳng, đường thẳng đi qua $(-\sin\theta, \cos\theta)$, và hai vectơ đơn vị trên đó là $\pm(-\sin\theta, \cos\theta)$. Chúng cho hai ma trận, với các định thức $\cos^2\theta + \sin^2\theta = 1$ và $-\cos^2\theta - \sin^2\theta = -1$.
 
 Với ma trận thứ hai $F$, đặt $\mathbf{u} = (\cos\frac\theta2, \sin\frac\theta2)$ và $\mathbf{u}' = (-\sin\frac\theta2, \cos\frac\theta2)$. Các công thức côsin và sin của $\theta - \frac\theta2$ cho $F\mathbf{u} = \mathbf{u}$ và $F\mathbf{u}' = -\mathbf{u}'$. Vậy $F$ giữ nguyên đường thẳng của $\mathbf{u}$ và lật ngược đường thẳng trực giao với nó, và đó chính là phép đối xứng qua đường thẳng của $\mathbf{u}$.
+:::
+
+::: lean prop:orth-two-by-two
 :::
 
 ::: figure fig:orthogonal-maps {fig=a1-orthogonal-maps width=0.95}

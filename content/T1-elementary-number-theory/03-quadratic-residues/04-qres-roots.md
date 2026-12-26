@@ -16,6 +16,9 @@ Let $p \equiv 3 \pmod 4$ be a prime and $a$ a quadratic residue modulo $p$. Then
 The exponent $(p + 1)/4$ is an integer. By Euler's criterion, $x^2 = a^{(p+1)/2} = a \cdot a^{(p-1)/2} \equiv a \cdot 1$.
 :::
 
+::: lean prop:qres-root-3-mod-4
+:::
+
 Modulo 23, $2$ is a residue, since $23 \equiv 7 \pmod 8$. Then $x = 2^6 = 64 \equiv 18$, and $18^2 = 324 = 14 \cdot 23 + 2$. The other root is $-18 \equiv 5$.
 
 For $p \equiv 1 \pmod 4$ the exponent $(p + 1)/4$ is not an integer, and no single power of $a$ is known to work for all such $p$. The obstacle is the factor 2 in $p - 1$. Write

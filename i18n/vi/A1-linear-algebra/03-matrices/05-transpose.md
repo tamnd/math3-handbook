@@ -1,7 +1,7 @@
 ---
 title: Ma trận chuyển vị và ma trận đối xứng
 source: content/A1-linear-algebra/03-matrices/05-transpose.md
-source_hash: "125f5bf6"
+source_hash: "33b73c6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ (A^{\mathsf T})_{ij} = a_{ji} . $$
 Hàng $i$ của $A^{\mathsf T}$ là cột $i$ của $A$.
 :::
 
+::: lean def:transpose
+:::
+
 Chẳng hạn,
 $$ \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{bmatrix}^{\mathsf T} = \begin{bmatrix} 1 & 4 \\ 2 & 5 \\ 3 & 6 \end{bmatrix}. $$
 Chuyển vị của một vectơ cột $\mathbf{x}$ thuộc $\mathbb{R}^n$ là một ma trận cỡ $1 \times n$, tức là một hàng. Với ký hiệu này, [[dot-product|tích vô hướng]] là một tích ma trận: $\mathbf{x}^{\mathsf T}\mathbf{y} = x_1y_1 + \dots + x_ny_n = \mathbf{x} \cdot \mathbf{y}$, ở đây ta coi ma trận cỡ $1 \times 1$ là một số.
 
 ::: proposition prop:transpose-rules (Các quy tắc của phép chuyển vị)
 Khi các cỡ làm cho mỗi vế được xác định, $(A^{\mathsf T})^{\mathsf T} = A$, $(A + B)^{\mathsf T} = A^{\mathsf T} + B^{\mathsf T}$, $(cA)^{\mathsf T} = cA^{\mathsf T}$, và $I^{\mathsf T} = I$.
+:::
+
+::: lean prop:transpose-rules
 :::
 
 Mỗi quy tắc đúng theo từng phần tử. Quy tắc cho tích đảo ngược thứ tự, giống như quy tắc cho nghịch đảo.
@@ -43,6 +49,9 @@ $$ (A\mathbf{x}) \cdot \mathbf{y} = (A\mathbf{x})^{\mathsf T}\mathbf{y} = \mathb
 
 ::: definition def:symmetric-matrix (Ma trận đối xứng)
 Ma trận vuông $A$ là **đối xứng** khi $A^{\mathsf T} = A$, tức là $a_{ij} = a_{ji}$ với mọi $i$ và $j$. Nó là [phản đối xứng]{.idx} khi $A^{\mathsf T} = -A$.
+:::
+
+::: lean def:symmetric-matrix
 :::
 
 Một ma trận đối xứng là ảnh qua gương của chính nó, với gương là đường chéo:

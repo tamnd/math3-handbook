@@ -1,7 +1,7 @@
 ---
 title: Đếm bằng quỹ đạo
 source: content/A3-groups/04-group-actions/06-act-counting.md
-source_hash: "718fbd98"
+source_hash: "930ca3bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ |X / G| = \frac{1}{|G|} \sum_{g \in G} |X^g| . $$ {#eq:act-burnside}
 Đặt $F = \{ (g, x) \in G \times X : g \cdot x = x \}$. Với $g$ cố định có $|X^g|$ cặp, nên $|F| = \sum_g |X^g|$. Với $x$ cố định có $|G_x|$ cặp, nên
 $$ |F| = \sum_{x \in X} |G_x| = \sum_{x \in X} \frac{|G|}{|G \cdot x|} . $$
 Tách tổng cuối theo các quỹ đạo. Một quỹ đạo $O$ có $|O|$ điểm, mỗi điểm có $|G \cdot x| = |O|$, nên nó đóng góp $|G|$. Do đó $|F| = |G| \cdot |X / G|$. Chia cho $|G|$.
+:::
+
+::: lean thm:act-burnside
 :::
 
 Ở đây $X/G$ ký hiệu tập các quỹ đạo. Bổ đề đổi một phép đếm khó, đếm các quỹ đạo, lấy các phép đếm dễ, đếm các điểm bất động của từng phần tử. Và các phần tử trong cùng một lớp liên hợp có cùng số điểm bất động, vì $X^{hgh^{-1}} = h \cdot X^g$, nên bạn chỉ đếm một lần cho mỗi lớp.

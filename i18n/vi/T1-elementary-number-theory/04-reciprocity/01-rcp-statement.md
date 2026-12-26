@@ -1,7 +1,7 @@
 ---
 title: Luật và cách dùng
 source: content/T1-elementary-number-theory/04-reciprocity/01-rcp-statement.md
-source_hash: "d9073389"
+source_hash: "de0fa32e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 \left(\frac{p}{q}\right) \left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}.
 $$
 Vậy $\left(\frac{q}{p}\right) = \left(\frac{p}{q}\right)$ khi $p \equiv 1$ hoặc $q \equiv 1 \pmod 4$, và $\left(\frac{q}{p}\right) = -\left(\frac{p}{q}\right)$ khi $p \equiv q \equiv 3 \pmod 4$.
+:::
+
+::: lean thm:rcp-reciprocity
 :::
 
 Phát biểu này là **luật thuận nghịch bậc hai**. Số mũ $\frac{p-1}{2} \cdot \frac{q-1}{2}$ lẻ khi và chỉ khi cả hai thừa số đều lẻ, tức là khi $p \equiv q \equiv 3 \pmod 4$. Điều này cho dạng thứ hai. @sec:rcp-lattice và @sec:rcp-gauss-proof chứng minh luật theo hai cách. Ở đây ta sử dụng nó. @fig:rcp-table cho thấy các ký hiệu $\left(\frac{p}{q}\right)$ với các số nguyên tố dưới 50: bảng đối xứng, trừ tại các cặp số nguyên tố $\equiv 3 \pmod 4$, ở đó nó đổi dấu.

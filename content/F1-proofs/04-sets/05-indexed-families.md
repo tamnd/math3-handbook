@@ -10,6 +10,9 @@ $$ \bigcup_{i \in I} A_i = \{x \mid x \in A_i \text{ for some } i \in I\}, \qqua
 For the intersection we require that $I$ is not empty.
 :::
 
+::: lean def:indexed-union
+:::
+
 The union of a family matches the quantifier "there exists", and the intersection matches "for all", from Chapter 2. When $I = \{1, 2\}$, the union of the family is $A_1 \cup A_2$, and the intersection is $A_1 \cap A_2$. So the definition extends the operations of @sec:set-operations. When $I = \{1, 2, 3, \dots\}$ we also write $\bigcup_{n=1}^{\infty} A_n$ and $\bigcap_{n=1}^{\infty} A_n$. The sign $\infty$ on top says only that the index runs through all the positive integers.
 
 Why do we need $I \neq \varnothing$ for the intersection? If $I$ is empty, then the statement "$x \in A_i$ for all $i \in I$" holds vacuously for every object $x$. The intersection would then hold every object, and @sec:russell-paradox shows that such a collection is not a set.

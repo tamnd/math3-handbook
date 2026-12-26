@@ -14,6 +14,9 @@ A regular hexagon with corners 1 to 6. The reflection $s$ has the axis through c
 An **automorphism** of a group $G$ is an isomorphism from $G$ to $G$. The automorphisms of $G$ form a group $\operatorname{Aut}(G)$ under composition.
 :::
 
+::: lean def:hom-automorphism
+:::
+
 The composite of two automorphisms is a bijective homomorphism by @prop:hom-basic, and the inverse map of an automorphism is again a homomorphism. Composition of maps is associative, and the identity map is the identity element. So $\operatorname{Aut}(G)$ is a group.
 
 An automorphism is a relabelling of the elements that keeps the Cayley table. It sends each element to an element of the same order, by part 3 of @prop:hom-basic applied to the automorphism and to its inverse. It is fixed by its values on a set of generators, since it sends a word in the generators to the same word in their images.
@@ -28,12 +31,18 @@ An automorphism is a relabelling of the elements that keeps the Cayley table. It
 The map $k \mapsto \mu_k$ is an isomorphism from the group of units $U(n)$ (@def:grp-units-mod-n) to $\operatorname{Aut}(\mathbb{Z}/n)$.
 :::
 
+::: lean prop:hom-aut-cyclic
+:::
+
 The proof is @exr:hom-aut-cyclic-proof. It uses two facts: an automorphism $\varphi$ is fixed by $k = \varphi(1)$, and $\varphi(1)$ must be a generator, which by @cor:cos-generators means $\gcd(k, n) = 1$. So $\operatorname{Aut}(\mathbb{Z}/n)$ has $\varphi(n)$ elements, where this $\varphi$ is Euler's function.
 
 ## Conjugation
 
 ::: definition def:hom-conjugation (Conjugation)
 Let $g$ be an element of a group $G$. **Conjugation** by $g$ is the map $c_g : G \to G$, $c_g(x) = gxg^{-1}$. Two elements $x$ and $y$ are **conjugate** when $y = gxg^{-1}$ for some $g$ in $G$.
+:::
+
+::: lean def:hom-conjugation
 :::
 
 Conjugation by $g$ is a homomorphism: $c_g(x)c_g(y) = gxg^{-1}gyg^{-1} = gxyg^{-1} = c_g(xy)$. It is a bijection, with inverse $c_{g^{-1}}$. So $c_g$ is an automorphism. Moreover
@@ -56,6 +65,9 @@ For the square, with $r = (1\ 2\ 3\ 4)$ and $s = (2\ 4)$, this is $rsr^{-1} = (1
 
 ::: definition def:hom-center (Center)
 The **center** of a group $G$ is the set $Z(G) = \{ z \in G : zg = gz \text{ for all } g \in G \}$ of the elements that commute with every element.
+:::
+
+::: lean def:hom-center
 :::
 
 An element $z$ lies in the center exactly when $gzg^{-1} = z$ for all $g$, that is, when $c_z$ is the identity map. So $Z(G)$ is the kernel of $g \mapsto c_g$, and it is a subgroup by @prop:hom-kernel-image. A group is abelian exactly when $Z(G) = G$.

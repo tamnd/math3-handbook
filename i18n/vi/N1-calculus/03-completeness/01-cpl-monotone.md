@@ -1,7 +1,7 @@
 ---
 title: Dãy đơn điệu
 source: content/N1-calculus/03-completeness/01-cpl-monotone.md
-source_hash: "2bfd2f05"
+source_hash: "81d09d02"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một dãy chỉ đi theo một hướng thì không thể dao động. Nếu n�
 
 ::: definition def:monotone-sequence (Dãy đơn điệu)
 Dãy $(a_n)$ là **tăng** nếu $a_n \le a_{n+1}$ với mọi $n$, và là **giảm** nếu $a_n \ge a_{n+1}$ với mọi $n$. Dãy là **đơn điệu** nếu nó tăng hoặc giảm. Với các bất đẳng thức ngặt, ta nói dãy tăng ngặt và dãy giảm ngặt.
+:::
+
+::: lean def:monotone-sequence
 :::
 
 Có sách gọi là “không giảm” khi ta nói tăng. Một dãy hằng vừa tăng vừa giảm. Dãy $1/n$ giảm ngặt, dãy $2n/(n + 1)$ tăng ngặt, còn dãy $(-1)^n$ không đơn điệu.
@@ -41,6 +44,9 @@ Một dãy tăng không bị chặn trên thì dần tới $\infty$. Vậy một
 
 ::: proof
 Cho trước $M$. Vì $M$ không phải là cận trên nên có $a_N > M$, và khi đó $a_n \ge a_N > M$ với mọi $n \ge N$. Khẳng định thứ hai suy ra từ @prop:convergent-bounded và kết quả đối xứng của nó cho dãy giảm.
+:::
+
+::: lean cor:cpl-monotone-infinity
 :::
 
 ## Dãy cho bởi hệ thức truy hồi
@@ -78,6 +84,9 @@ $$ x_{n+1} - \sqrt{c} = \frac{(x_n - \sqrt{c})^2}{2 x_n} . $$ {#eq:cpl-heron-err
 Theo quy nạp, mọi số hạng đều dương. Khai triển bình phương:
 $$ x_{n+1}^2 - c = \frac{1}{4} \Bigl( x_n^2 + 2c + \frac{c^2}{x_n^2} \Bigr) - c = \frac{1}{4} \Bigl( x_n - \frac{c}{x_n} \Bigr)^2 \ge 0 . $$
 Vậy $x_n^2 \ge c$ với $n \ge 2$. Khi đó $c/x_n \le x_n$, và trung bình $x_{n+1}$ của hai số này không vượt quá $x_n$. Từ $n = 2$ trở đi, dãy giảm và bị chặn dưới bởi 0, nên theo @thm:monotone-convergence nó có giới hạn $L$. Từ $x_n^2 \ge c$ ta được $L^2 \ge c$, nên $L > 0$. Áp dụng các quy tắc tính giới hạn cho $2 x_n x_{n+1} = x_n^2 + c$ ta được $2L^2 = L^2 + c$, nên $L^2 = c$ và $L = \sqrt{c}$. Với @eq:cpl-heron-error, ta có $2 x_n (x_{n+1} - \sqrt{c}) = x_n^2 + c - 2 x_n \sqrt{c} = (x_n - \sqrt{c})^2$.
+:::
+
+::: lean prop:cpl-heron
 :::
 
 Theo @eq:cpl-heron-error, sau mỗi bước sai số được bình phương, sai khác một hệ số $1/(2x_n) \approx 0.35$. Trong thực tế, số chữ số đúng tăng gấp đôi sau mỗi bước. Với $c = 2$ và $x_1 = 2$:

@@ -12,6 +12,9 @@ An $n \times n$ **elementary matrix** is a matrix that one row operation makes f
 3. $E_{ij}(c)$, from $I$ by $R_i \to R_i + cR_j$ with $i \neq j$.
 :::
 
+::: lean def:elementary-matrix
+:::
+
 For $n = 3$, three examples are
 $$ P_{12} = \begin{bmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \qquad D_2(5) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 5 & 0 \\ 0 & 0 & 1 \end{bmatrix}, \qquad E_{31}(-2) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ -2 & 0 & 1 \end{bmatrix}. $$
 
@@ -21,6 +24,9 @@ Let $A$ be an $n \times p$ matrix, and let $E$ be the elementary matrix that a r
 
 ::: proof
 By the row view of the product, row $i$ of $EA$ is row $i$ of $E$ times $A$. It is the combination of the rows of $A$ with the entries of row $i$ of $E$ as weights. For a row $i$ that the operation does not change, row $i$ of $E$ is $\mathbf{e}_i$, and row $i$ of $EA$ is row $i$ of $A$. For the swap, row $i$ of $P_{ij}$ is $\mathbf{e}_j$, so row $i$ of $P_{ij}A$ is row $j$ of $A$, and the other way round. For $D_i(c)$, row $i$ of $D_i(c)$ is $c\mathbf{e}_i$, which gives $c$ times row $i$ of $A$. For $E_{ij}(c)$, row $i$ is $\mathbf{e}_i + c\mathbf{e}_j$, which gives row $i$ of $A$ plus $c$ times row $j$ of $A$.
+:::
+
+::: lean prop:row-operation-product
 :::
 
 So to do a row operation, multiply on the left by its elementary matrix. Multiplication on the right acts on columns instead: $AE$ is the result of the same operation on the columns of $A$. For $E_{ij}(c)$ the roles of $i$ and $j$ are exchanged.

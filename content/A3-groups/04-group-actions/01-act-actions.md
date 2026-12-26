@@ -15,6 +15,9 @@ Let $G$ be a group and $X$ a set. An **action** of $G$ on $X$ is a map $G \times
 We then say that $G$ acts on $X$.
 :::
 
+::: lean def:act-action
+:::
+
 The second rule says that acting by $h$ and then by $g$ is the same as acting by the product $gh$, read from right to left as in the rest of the book. When the action is clear we write $gx$ for $g \cdot x$.
 
 ::: example ex:act-examples (Actions)
@@ -52,10 +55,16 @@ Conversely, a homomorphism $\rho : G \to S_X$ gives an action $g \cdot x = \rho(
 For the converse, $\rho(e)$ is the identity of $S_X$ by @prop:hom-basic, and $\rho(gh) = \rho(g)\rho(h)$ is the second rule of an action.
 :::
 
+::: lean prop:act-action-hom
+:::
+
 So an action of $G$ on a set of $n$ points is the same as a homomorphism $G \to S_n$, once the points are numbered. The kernel of this homomorphism is the set of elements that fix every point.
 
 ::: definition def:act-faithful (Faithful action)
 The kernel of an action of $G$ on $X$ is the set of $g \in G$ with $g \cdot x = x$ for every $x \in X$. The action is **faithful** when its kernel is $\{e\}$, that is, when different elements of $G$ move $X$ in different ways.
+:::
+
+::: lean def:act-faithful
 :::
 
 The kernel is the kernel of the homomorphism $G \to S_X$, so it is a normal subgroup of $G$ (@prop:hom-kernel-normal). By the first isomorphism theorem (@thm:hom-first-isomorphism), $G$ divided by the kernel is isomorphic to a subgroup of $S_X$. A faithful action makes $G$ itself isomorphic to a group of permutations of $X$.

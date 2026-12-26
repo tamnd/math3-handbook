@@ -1,7 +1,7 @@
 ---
 title: Hàm lôgarit
 source: content/N1-calculus/16-elementary-functions/02-elem-log.md
-source_hash: "305e9a02"
+source_hash: "89053bf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Phương trình $e^x = 2$ có nghiệm: $\exp$ liên tục, $\exp 0 = 1 < 2 < e 
 ::: definition def:log (Lôgarit tự nhiên)
 Hàm **lôgarit tự nhiên** $\ln : (0, \infty) \to \mathbb{R}$ là hàm ngược của $\exp$: với $y > 0$, $\ln y$ là số thực $x$ duy nhất sao cho $\exp x = y$. Vậy
 $$ \exp(\ln y) = y \quad\text{với } y > 0, \qquad \ln(\exp x) = x \quad\text{với mọi số thực } x . $$ {#eq:elem-log-inverse}
+:::
+
+::: lean def:log
 :::
 
 Định nghĩa này hợp lệ. $\exp$ tăng ngặt (@prop:elem-exp-positive), nên nó là đơn ánh, và ảnh của nó là $(0, \infty)$ (@prop:elem-exp-image). Vậy mỗi $y > 0$ bằng $\exp x$ với đúng một $x$. Theo @thm:continuous-inverse, $\ln$ liên tục và tăng ngặt trên $(0, \infty)$. Đồ thị của nó đối xứng với đồ thị của $\exp$ qua đường thẳng $y = x$, như @fig:elem-exp-log cho thấy. Vì $\exp 0 = 1$ và $\exp 1 = e$, ta có $\ln 1 = 0$ và $\ln e = 1$.
@@ -54,6 +57,9 @@ $\exp$ khả vi và tăng ngặt, với $\exp' = \exp > 0$ tại mọi điểm. 
 $$ \ln' y = \frac{1}{\exp'(x)} = \frac{1}{\exp x} = \frac{1}{y} . $$
 :::
 
+::: lean thm:elem-log-derivative
+:::
+
 Cùng với quy tắc dây chuyền (@thm:chain-rule), với một hàm khả vi $f$ có $f > 0$, ta có
 $$ (\ln f)' = \frac{f'}{f} . $$ {#eq:elem-log-diff}
 Chẳng hạn $(\ln(1 + x^2))' = 2x/(1 + x^2)$. Thương $f'/f$ là tốc độ biến thiên *tương đối* của $f$. Với $f = \exp$, nó bằng 1 tại mọi điểm: hàm mũ tăng thêm cùng một tỉ lệ của chính nó trên mỗi đơn vị của $x$.
@@ -69,6 +75,9 @@ $$ \ln x = \int_1^x \frac{dt}{t} . $$ {#eq:elem-log-integral}
 
 ::: proof
 Hàm $1/t$ liên tục trên $(0, \infty)$. Theo @thm:ftc-first, $L(x) = \int_1^x dt/t$ khả vi và $L'(x) = 1/x$. Theo @thm:elem-log-derivative, ta cũng có $\ln' x = 1/x$. Vậy $(L - \ln)' = 0$ trên khoảng $(0, \infty)$, và theo @prop:zero-derivative-constant, $L - \ln$ là một hằng số. Tại $x = 1$, cả hai đều bằng 0, nên hằng số đó bằng 0.
+:::
+
+::: lean prop:elem-log-integral
 :::
 
 Vậy $\ln 2$ là diện tích dưới hypebol $y = 1/t$ giữa $t = 1$ và $t = 2$, như trong @fig:elem-log-area. Quy tắc $\ln 3 = \ln 2 + \ln \tfrac32$ nói rằng diện tích từ 1 đến 3 bằng diện tích từ 1 đến 2 cộng với diện tích từ 2 đến 3. Việc diện tích từ 2 đến 3 bằng diện tích từ 1 đến $\tfrac32$ là một tính chất của hypebol: phép đổi biến $t = 2s$ (@thm:substitution) biến diện tích này thành diện tích kia.

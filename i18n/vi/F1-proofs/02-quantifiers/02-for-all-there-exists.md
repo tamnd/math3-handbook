@@ -1,7 +1,7 @@
 ---
 title: Với mọi và tồn tại
 source: content/F1-proofs/02-quantifiers/02-for-all-there-exists.md
-source_hash: "2e9e768b"
+source_hash: "a2449add"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $P(x)$ là một vị từ trên một miền $D$. Mệnh đề $\forall x \
 
 ::: definition def:existential-quantifier (Lượng từ tồn tại)
 Cho $P(x)$ là một vị từ trên một miền $D$. Mệnh đề $\exists x \, P(x)$, đọc là “tồn tại $x$ sao cho $P(x)$”, đúng khi $P(a)$ đúng với ít nhất một đối tượng $a$ của $D$, và sai trong trường hợp ngược lại. Ký hiệu $\exists$ là **lượng từ tồn tại**.
+:::
+
+::: lean def:existential-quantifier
 :::
 
 Ký hiệu $\forall$ là chữ A lộn ngược, chữ đầu của từ tiếng Anh “all” (tất cả). Ký hiệu $\exists$ là chữ E quay ngược, chữ đầu của từ “exists” (tồn tại). Nói theo tập chân lý: $\forall x \, P(x)$ nói rằng tập chân lý là toàn bộ miền, còn $\exists x \, P(x)$ nói rằng tập chân lý không rỗng.
