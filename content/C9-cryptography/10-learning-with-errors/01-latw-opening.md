@@ -73,7 +73,7 @@ This matrix is symmetric, so $D = B^{-1}$, and $L^*$ has the basis $\frac{1}{11}
 In the plane the dual has a shape that one can see. The vector $(3, -1)$ is $(1, 3)$ turned by a right angle, and $(2, 3)$ is $(3, -2)$ turned. This is no accident. For a lattice in $\mathbb{R}^2$, turn every point by a right angle and divide by $\det L$, and you get $L^*$ (@exr:latw-dual). @fig:latw-dual shows the two lattices together.
 
 ::: figure fig:latw-dual {fig=c9-latw-dual width=0.8}
-The running lattice $L$ (ink dots) and $11 L^*$ (accent rings), the dual scaled by $11$ so that both fit one picture. Each point of $11L^*$ is a point of $L$ turned by a right angle about the origin. The lines $\langle w, v \rangle = 0, 1, 2$ for the dual vector $w = \frac{1}{11}(3, -1)$ cover every point of $L$.
+The running lattice $L$ (ink dots) and $11 L^*$ (accent rings), the dual scaled by $11$ so that both fit one picture. Each point of $11L^*$ is a point of $L$ turned by a right angle about the origin. The grey lines $\langle w, x \rangle = j$ for the dual vector $w = \frac{1}{11}(3, -1)$ (the arrow is $11w$), marked $j = 0, 1, 2$, pass through every point of $L$.
 :::
 
 The lines in the figure show what a dual vector does. For $w \in L^*$ the values $\langle w, v \rangle$, $v \in L$, are integers. So $L$ lies on the parallel lines $\langle w, x \rangle = j$, $j \in \mathbb{Z}$, at the distance $1/\lvert w \rvert$ apart. A short dual vector cuts $L$ into layers that are far apart. This is the picture behind the transference bounds of @sec:latw-minkowski and behind the distinguishers of Section 10.8.

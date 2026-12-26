@@ -106,7 +106,7 @@ The output is $(0, 1, 0)$, $(1, 0, 1)$, $(-1, 0, 2)$, after 2 swaps. Its first v
 :::
 
 ::: figure fig:latw-lll {fig=c9-latw-lll width=0.86}
-The squared Gram-Schmidt lengths $\lvert b_i^* \rvert^2$ on a log scale, before (ink) and after (accent) LLL, for a random basis of rank 10. Before, the lengths fall by many orders of magnitude from $i = 1$ to $i = 10$. After, each is at least half the one before, as @eq:latw-lll-decay says, and the product stays $(\det L)^2$.
+The squared Gram-Schmidt lengths $\lvert b_i^* \rvert^2$ on a log scale, before (ink) and after (accent) LLL, for a bad basis of rank 10: a random basis with entries in $\{-3, \dots, 3\}$, spoiled by 60 random row operations. Before, the lengths fall by many orders of magnitude from $i = 1$ to $i = 10$. After, each is at least half the one before, as @eq:latw-lll-decay says, and the product stays $(\det L)^2$.
 :::
 
 ## What LLL achieves
