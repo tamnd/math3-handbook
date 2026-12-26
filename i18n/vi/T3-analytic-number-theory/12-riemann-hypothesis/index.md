@@ -1,12 +1,12 @@
 ---
 title: "Giả thuyết Riemann: những điều đã biết"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/index.md
-source_hash: "666d37ea"
+source_hash: "8d9de508"
 translator: agent
 reviewed_by: ""
 ---
 
-@fig:anrh-opening cho thấy 30 không điểm đầu tiên của hàm zeta trong dải tới hạn. Tất cả đều nằm trên đường thẳng chính giữa. Năm 1859, Riemann viết rằng điều này có lẽ đúng với mọi không điểm [@riemann1859]. Chưa ai chứng minh được điều đó, và cũng chưa ai tìm thấy một không điểm không nằm trên đường thẳng này.
+@fig:anrh-opening cho thấy 30 không điểm đầu tiên của hàm zeta trong dải tới hạn. Tất cả đều nằm trên đường thẳng chính giữa. Năm 1859, Riemann viết rằng điều này có lẽ đúng với mọi không điểm [@riemann1859]. Tính đến tháng 12 năm 2026, điều đó chưa có chứng minh nào đã được bình duyệt, và cũng chưa ai tìm thấy một không điểm không nằm trên đường thẳng này.
 
 ::: figure fig:anrh-opening {fig=t3-anrh-opening width=0.95}
 Dải $0 < \sigma < 1$, được vẽ với $t$ hướng sang phải. Các chấm: các không điểm $\frac12 \pm i\gamma$ ứng với 30 độ cao đầu tiên $\gamma$, tới $\gamma_{30} = 101.3179$. Các hình vuông: bốn điểm đối xứng làm ví dụ. Một không điểm nằm ngoài đường thẳng sẽ kéo theo ba không điểm khác theo cách này.

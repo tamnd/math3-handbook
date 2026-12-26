@@ -2,7 +2,7 @@
 title: "The Riemann hypothesis: what is known"
 ---
 
-@fig:anrh-opening shows the first 30 zeros of the zeta function in the critical strip. All of them lie on the middle line. Riemann wrote in 1859 that this is probably true for all zeros [@riemann1859]. Nobody has proved it, and nobody has found a zero that is not on the line.
+@fig:anrh-opening shows the first 30 zeros of the zeta function in the critical strip. All of them lie on the middle line. Riemann wrote in 1859 that this is probably true for all zeros [@riemann1859]. It has no refereed proof as of December 2026, and nobody has found a zero that is not on the line.
 
 ::: figure fig:anrh-opening {fig=t3-anrh-opening width=0.95}
 The strip $0 < \sigma < 1$, drawn with $t$ to the right. Dots: the zeros $\frac12 \pm i\gamma$ for the first 30 heights $\gamma$, up to $\gamma_{30} = 101.3179$. Squares: four symmetric points as an example. A zero off the line would come with three others in this way.

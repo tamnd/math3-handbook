@@ -2,8 +2,8 @@ title: Tính hạng bằng phép xuống thang 2
 budget: 30
 concepts: [complete-two-descent, two-covering, locally-soluble, hasse-principle, descent-via-isogeny, selmer-group, tate-shafarevich-group]
 figures: [t4-tdsc-opening, t4-tdsc-map, t4-tdsc-covering, t4-tdsc-grid, t4-tdsc-real-test, t4-tdsc-padic-test, t4-tdsc-isogeny-maps, t4-tdsc-selmer-sequence, t4-tdsc-selmer-cubic]
-sources: [weil1984, selmer1951, cassels1991, birch1963, cremona1997, silverman2009, silvermantate2015, mathlib2026]
+sources: [weil1984, selmer1951, cassels1991, birch1963, cremona1997, silverman2009, silvermantate2015, mathlib2026, openai2026dd]
 source: content/T4-elliptic-curves/05-two-descent/chapter.yaml
-source_hash: "8a0093fa"
+source_hash: "c1433358"
 translator: agent
 reviewed_by: ""

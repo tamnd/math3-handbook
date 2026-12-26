@@ -1,7 +1,7 @@
 ---
 title: "Số đồng dư và định lý Tunnell"
 source: content/T4-elliptic-curves/11-congruent-numbers/index.md
-source_hash: "91c97269"
+source_hash: "1ff4830a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Những số nguyên nào là diện tích của các tam giác vuông có các 
 Các tam giác vuông có các cạnh $3/2$, $20/3$, $41/6$ (diện tích 5), $3$, $4$, $5$ (diện tích 6) và $35/12$, $24/5$, $337/60$ (diện tích 7), vẽ theo cùng một tỉ lệ. Dưới mỗi tam giác có diện tích $n$ là ba số chính phương $(c/2)^2 - n$, $(c/2)^2$, $(c/2)^2 + n$: bình phương của $31/12$, $41/12$, $49/12$; của $1/2$, $5/2$, $7/2$; và của $113/120$, $337/120$, $463/120$.
 :::
 
-Câu hỏi này đã có hơn một nghìn năm, và đến nay vẫn còn mở. Chương này biến nó thành một câu hỏi về một đường cong eliptic, $y^2 = x^3 - n^2x$. Một tam giác có diện tích $n$ chính là một điểm của đường cong này với $y \neq 0$, và $n$ là số đồng dư đúng khi hạng dương. Phần xoắn của đường cong luôn là bốn điểm có cấp không quá 2, nên một tam giác cho vô số tam giác.
+Câu hỏi này đã có hơn một nghìn năm, và tính đến tháng 12 năm 2026 vẫn chưa có câu trả lời đầy đủ nào đã được bình duyệt. Chương này biến nó thành một câu hỏi về một đường cong eliptic, $y^2 = x^3 - n^2x$. Một tam giác có diện tích $n$ chính là một điểm của đường cong này với $y \neq 0$, và $n$ là số đồng dư đúng khi hạng dương. Phần xoắn của đường cong luôn là bốn điểm có cấp không quá 2, nên một tam giác cho vô số tam giác.
 
 Sau đó các công cụ của các chương trước gặp nhau. Việc đếm điểm trên $\mathbb{F}_p$ cho thấy mỗi đường cong là một dạng xoắn của $y^2 = x^3 - x$. Số gốc (root number) dự đoán rằng mọi $n \equiv 5, 6, 7 \pmod 8$ đều là số đồng dư. Định lý Tunnell biến câu hỏi thành việc đếm các điểm nguyên trên hai elipxoit, và nó giải quyết trường hợp $n = 17$, nơi phép xuống thang của Chương 5 thất bại.
 
