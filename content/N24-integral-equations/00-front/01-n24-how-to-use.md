@@ -15,14 +15,14 @@ There is a way to see these three numbers without solving anything. Let $z$ go o
 This is a case of the theorem of Gohberg and Krein, and it is the milestone of the book. It says that an analytic question, how many solutions there are, has an answer that you can read from a picture. The systems above are the discrete form of an integral equation on a half-line. An integral equation has the unknown function under an integral sign, as in $u(x) - \int k(x, y) u(y) \, dy = g(x)$. The book starts with equations whose count is always 0, as for a square matrix. Then it asks what happens if the kernel $k$ has a singularity, or if the interval has no end. @fig:n24-chapter-graph shows the way.
 
 ::: figure fig:n24-chapter-graph {fig=n24-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 8, 10 and 11 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, the milestone needs one section of Chapter 8 and three of Chapter 10.
+The twelve chapters of this book, with short titles, in frames for the five parts. Part V stands to the left of Part IV, so that the arrows stay short. The shaded Chapters 8, 10 and 11 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, the milestone needs one section of Chapter 8 and three of Chapter 10.
 :::
 
 ## Why read it
 
 A differential equation in a region asks for a function at each point of the region. Written as an integral equation, it often asks only for a density on the boundary. In Chapter 5 a harmonic function in an ellipse is found from 64 numbers on its edge, with an error of $2 \cdot 10^{-11}$ at a point inside. This is why engineers solve problems on wings, antennas and cracks with integral equations.
 
-The other reason is the theory itself. Fredholm's paper of 1903 showed that an integral equation behaves like a linear system of finite size, and functional analysis began with it. The equations that do not behave so gave the index, the first example of a number that analysis and topology both compute.
+The other reason is the theory itself. Fredholm's paper of 1903 showed that an integral equation behaves like a linear system of finite size, and functional analysis began with it. The equations that do not behave so gave the index, an early example of a number that analysis and topology both compute.
 
 When you finish the book, you can:
 
@@ -40,14 +40,15 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the first or second year of a graduate program who have finished N7 Functional Analysis and N8 Fourier Analysis. It is also for adults who learn on their own. Engineers who use a boundary element program can read Chapters 5, 7 and 12 to see why it works. Two later volumes build on the book, one on differential equations in the complex domain and one on inverse problems.
+The book is for students in the first or second year of a graduate program who have finished N7 Functional Analysis and N8 Fourier Analysis. It is also for adults who learn on their own. Engineers who use a boundary element program can follow the path "A solver for the Laplace equation" below to see why it works. Two later volumes build on the book, one on differential equations in the complex domain and one on inverse problems.
 
 You do not need to know anything about integral equations. You need these parts of earlier books.
 
-- From N7: Chapter 3 on bounded operators, Sections 9.2 to 9.8 on compact operators and the index. Also Sections 10.2 to 10.7 on the spectral theorem and singular values, and Sections 11.2 to 11.4 on Banach algebras.
+- From N7: Chapters 2 and 3 on Hilbert spaces and bounded operators, Chapter 5 on uniform bounds and bounded inverses, and Chapter 8 on the spectrum. Sections 9.2 to 9.8 are on compact operators and the index. Sections 10.2 to 10.7 are on the spectral theorem and singular values, and Sections 11.2 to 11.4 on Banach algebras.
 - From N8: Sections 1.3 to 1.6, 2.5 and 3.3 on Fourier series, and Sections 5.2, 5.3 and 5.6 on the Fourier transform. Also Sections 6.3 and 6.6 on Plancherel's theorem and the Hilbert transform.
-- From N5: Sections 3.6 and 3.7 on winding numbers, Chapter 4 on Cauchy's formula, and Chapters 5 to 7 on residues and the argument principle. Sections 8.2 to 8.4 are on harmonic functions. Sections 11.5 to 11.7 on entire functions are needed in Chapters 2 and 10.
-- From N2 and N3: Chapter 13 of N2 on Green's theorem, and Chapter 8 of N3 on contractions, where the first integral equation is solved. Lebesgue's integral is used on almost every page, as N7 uses it.
+- From N5: Sections 3.6 and 3.7 on winding numbers, Chapter 4 on Cauchy's formula, and Chapters 5 to 7 on residues and the argument principle. Sections 8.2 to 8.4 are on harmonic functions. Sections 11.5 to 11.7 on entire functions are needed in Chapters 2 and 10, and Section 12.5 on the gamma and beta functions in Chapters 1 and 4.
+- From N2: Section 3.4 on curvature, Section 12.6 on the angle and the winding number, and Chapter 13 on Green's theorem.
+- From N3: Chapter 8 on contractions, where the first integral equation is solved. Also Chapter 10 on the Arzelà-Ascoli theorem and Chapter 14 on approximation by polynomials. Lebesgue's integral is used on almost every page, as N7 uses it.
 - From A2: Section 9.1 on the triangular form of a matrix.
 
 Take the test @sec:n24-are-you-ready first. It takes about 75 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
@@ -59,17 +60,17 @@ Each chapter has the same parts.
 1. A figure and one equation, or one matrix, with numbers. The chapter explains the numbers.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make. The last section has the word "Link" in its heading.
 5. Algorithms. Each chapter has programs in the language Go. Examples are a solver for the Dirichlet problem, a program for Fredholm determinants, and a fast multipole method. The programs are in the folder `examples/N24` of the source of the book, with tests that check the numbers of the text.
 6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has compact operators, the alternative of Fredholm, and Fredholm operators with their index. We found no layer potential in it, no singular integral operator on a curve and no Toeplitz operator. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
-10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
+10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution at the end of its chapter.
 
 Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the theorem of Lidskii on traces, and the theorem of Deift, Its and Krasovsky on symbols with zeros and jumps. The text marks each of them with the word "stated" and names its source. No result with a full proof rests on such a theorem.
 
-When the text says that a question is open, it gives a date. Every chapter ends with a section that has the word "Link" in its heading. It shows where the chapter meets another volume, and no later section uses it.
+When the text says that a question is open, it gives a date. The Link section shows where the chapter meets another volume, and no later section uses it.
 
 ## How to read
 
@@ -97,12 +98,13 @@ Three words have a fixed meaning.
 - A closed curve $\Gamma$ of Chapters 5 to 8 is a Jordan curve with a parametrization of class $C^2$ whose derivative is never 0. A section says so when it needs more, and Section 5.9 says when there are corners.
 - A function $\varphi$ on $\Gamma$ is Hölder of order $\alpha$ if $|\varphi(t) - \varphi(\tau)| \le c\,|t - \tau|^\alpha$, with $0 < \alpha < 1$. For $\alpha = 1$ the word is Lipschitz.
 - A theorem marked "stated" has a source and no proof.
+- The function $\log$ is the natural logarithm, which N2 and N5 also write as $\ln$.
 
 Signs cause more errors in this subject than ideas. The rules of the book are these.
 
 - A closed curve has the region on its left, and the normal $n$ points out of the region.
 - $\Phi^+$ is the limit of a function $\Phi$ from the left side of the curve, so from inside, and $\Phi^-$ is the limit from the right.
-- In Chapter 5 the letter $\Phi$ is the function $\frac{1}{2\pi} \ln \frac{1}{|x|}$, and in Chapters 6 to 8 it is a function that is holomorphic off $\Gamma$.
+- In Chapter 5 the letter $\Phi$ is the function $\frac{1}{2\pi} \log \frac{1}{|x|}$, and in Chapters 6 to 8 it is a function that is holomorphic off $\Gamma$.
 - $S_0$ is the operator of the single layer potential, and $S$ without an index is the singular operator with the kernel $\frac{1}{\pi i (\tau - t)}$.
 - The index of an operator $A$ is $\dim \ker A - \dim \operatorname{coker} A$. The letter $\kappa$ is a winding number, and in Chapter 5 $\kappa(t)$ is a curvature.
 - The Fourier transform of N8 has $e^{-2\pi i x \xi}$. Chapter 9 uses $e^{i \omega x}$, as books on this subject do, and its first box says how to go from one to the other.
@@ -130,7 +132,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Determinants of kernels: Sections 2.2, 2.4 to 2.9 and 12.2 to 12.4.
 - Equations of the first kind and inverse problems: Sections 1.2 to 1.4, 1.6, 3.2 to 3.8 and 4.2 to 4.9.
 - A solver for the Laplace equation: Sections 2.2 to 2.4, 5.2 to 5.9, 6.2 to 6.6, 7.5, 7.6 and 12.2 to 12.9.
-- Jump problems in the plane: Sections 2.3, 6.2 to 6.8, 7.2 to 7.5, 7.7 and 8.2 to 8.9. This is the path to the complex differential equations of N25.
+- Jump problems in the plane: Sections 2.3, 6.2 to 6.8, 7.2 to 7.5, 7.7 and 8.2 to 8.9. This is the path to the planned volume Differential and Difference Equations in the Complex Domain.
 - Equations on the half-line: Sections 1.2, 1.3, 1.7, 1.8, 8.2 and 9.2 to 9.8.
 - Toeplitz determinants: Sections 2.2, 2.4, 2.5, 2.8, 2.9 and 10.2 to 10.9.
 - The index: Sections 1.2, 1.3, 1.7, 1.8, 2.2, 2.4, 2.5, 2.8, 2.9, 6.2 to 6.6, 8.2 to 8.4 and 8.8. Then read Sections 9.2, 10.2 to 10.4 and 11.2 to 11.9.

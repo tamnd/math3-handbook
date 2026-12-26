@@ -22,15 +22,15 @@ The theorem of Gohberg and Krein says that two numbers are equal, one from analy
 
 ## N12 Spectral Theory
 
-This book has mostly compact operators and small changes of them. N12 has self-adjoint operators that need not be bounded, such as those of quantum mechanics. It also proves the theorem of Lidskii that Section 2.7 states, and it has the trace ideals. N12 needs N8, so you can start at once.
+This book has mostly compact operators and small changes of them. N12 has self-adjoint operators that need not be bounded, such as those of quantum mechanics. It also states the theorem of Lidskii in its trace ideals, and proves it for normal operators. N12 needs N8, so you can start at once.
 
 ## N13 Harmonic Analysis
 
-Section 6.6 proves that the operator $S$ is bounded on $L^2$ of a smooth curve. N13 proves the same for a large class of singular integrals on $L^p$, and it has the space of functions whose commutators with $S$ are bounded. N13 needs N8.
+Section 6.6 proves that the operator $S$ is bounded on $L^2$ of a smooth curve. N13 proves the same for a large class of singular integrals on $L^p$, and it has the space of the functions $b$ for which $f \mapsto b\,Sf - S(bf)$ is bounded. N13 needs N8.
 
 ## Special Functions, Asymptotics and Approximation
 
-The gamma function, the Chebyshev polynomials and the exponential integral $E_1$ came up where an equation needed them. The planned volume N23 with this title treats these functions together, with the transforms of Laplace, Mellin and Hankel. It also has Abel's equation from the side of the fractional integrals. N23 needs N4 and N8.
+The gamma function, the Chebyshev polynomials and the exponential integral $E_1$ came up where an equation needed them. The volume N23 with this title treats these functions together, with the transforms of Laplace, Mellin and Hankel. It also has Abel's equation from the side of the fractional integrals. N23 needs N4 and N8.
 
 ## Harmonic Measure and Rectifiability
 
@@ -42,7 +42,7 @@ These volumes solve boundary value problems with other tools: Green's functions,
 
 ## P3 Probability Theory and P4 Stochastic Processes
 
-The renewal theorem of Section 1.9 is about lamps whose life has a density. P4 proves it for each law, with random variables. The factorization of Chapter 9 has a meaning for a random walk: it describes the first time at which the walk is above its start. P3 has random walks, and it needs P1 and N6.
+The renewal theorem of Section 1.9 is about lamps whose life has a density. P4 has the theorem for each law, with random variables, and proves it for lives that are whole multiples of one time. The factorization of Chapter 9 has a meaning for a random walk: it describes the first time at which the walk is above its start. P3 has random walks, and it needs P1 and N6.
 
 ## Random Matrices
 
@@ -58,7 +58,7 @@ A block of a kernel matrix for two sets of points that are far apart has a small
 
 ## Electromagnetic Waves and Photonics
 
-For waves the kernel $\frac{1}{4\pi|x|}$ becomes $\frac{e^{ik|x|}}{4\pi|x|}$, and the outer problem has false resonances, as the Link section of Chapter 5 says. The planned volume C42 with this title treats antennas, wave guides and crystals of light. C42 needs C18 and N19.
+For waves the kernel $\frac{1}{4\pi|x|}$ becomes $\frac{e^{ik|x|}}{4\pi|x|}$, and for some frequencies the integral equation of the outer problem fails, although the problem itself has a solution. The Link section of Chapter 5 says more. The planned volume C42 with this title treats antennas, wave guides and crystals of light. C42 needs C18 and N19.
 
 ## Other books
 

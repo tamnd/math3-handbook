@@ -5083,7 +5083,7 @@ Words that need a choice:
 | jump (of a potential at a curve); jump relation | bước nhảy; hệ thức bước nhảy |
 | inside, outside (of a closed curve); normal | phía trong, phía ngoài; pháp tuyến. The normal points out of the region: pháp tuyến hướng ra ngoài |
 | Dirichlet problem, Neumann problem; outer problem | bài toán Dirichlet, bài toán Neumann; bài toán ngoài |
-| capacity | dung tích lôgarit in the full name, as dung tích in the registry. Dung lượng is the capacity of a channel |
+| capacity | dung lượng lôgarit in the full name, as dung lượng giải tích of N20. Dung tích is the Hausdorff content there, and the capacity of a box in S7. N9 has điện dung for the capacity of a set |
 | corner (of a curve); arc; end of an arc | điểm gãy, as in N5; cung; đầu mút của cung |
 | principal value; finite part | giá trị chính; phần hữu hạn |
 | boundary value (of a function); boundary value problem | giá trị biên; bài toán biên |
@@ -5096,7 +5096,7 @@ Words that need a choice:
 | Hankel operator, Hankel matrix; Toeplitz operator, Toeplitz matrix | toán tử Hankel, ma trận Hankel; toán tử Toeplitz, ma trận Toeplitz. The kind of object is always written |
 | shift; compression to a half | toán tử dịch; phép thu hẹp lên một nửa |
 | modulo compact operators; compact change | modulo các toán tử compact; thay đổi compact |
-| nodes; weights; rule; step | nút; trọng số; công thức cầu phương; bước |
+| nodes; weights; rule; step | nút; trọng số; công thức cầu phương, where N23 has quy tắc; bước |
 | mesh; graded mesh | lưới; lưới phân bậc |
 | condition number; iteration | số điều kiện; phép lặp |
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
@@ -5121,7 +5121,7 @@ Terms that the plan homes, by chapter:
 | 4 | Radon's inversion formula; Cormack's formula | công thức nghịch đảo Radon; công thức Cormack |
 | 4 | support theorem for the Radon transform; moment conditions for the Radon transform | định lý về giá cho biến đổi Radon; điều kiện mômen cho biến đổi Radon |
 | 5 | double layer potential; single layer potential; jump relations | thế vị lớp kép; thế vị lớp đơn; các hệ thức bước nhảy |
-| 5 | boundary integral equation; equilibrium density; logarithmic capacity | phương trình tích phân biên; mật độ cân bằng; dung tích lôgarit |
+| 5 | boundary integral equation; equilibrium density; logarithmic capacity | phương trình tích phân biên; mật độ cân bằng; dung lượng lôgarit |
 | 5 | Neumann-Poincaré operator; Plemelj's symmetrization | toán tử Neumann-Poincaré; phép đối xứng hóa Plemelj |
 | 6 | Cauchy integral of a density; Sokhotski-Plemelj formulas; singular Cauchy operator | tích phân Cauchy của một mật độ; các công thức Sokhotski-Plemelj; toán tử Cauchy kỳ dị |
 | 6 | Privalov's theorem; Poincaré-Bertrand formula; Hilbert kernel | định lý Privalov; công thức Poincaré-Bertrand; nhân Hilbert |

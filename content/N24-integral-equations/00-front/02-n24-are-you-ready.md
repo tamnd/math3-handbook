@@ -30,5 +30,5 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 ## Two dimensions and matrices
 
-14. Let $D$ be a region with a smooth closed boundary curve $\Gamma$ and the outer normal $n$. Let $u$ be harmonic in a neighborhood of the closed region. Show that $\int_\Gamma \partial_n u \, ds = 0$. What is the integral of $\partial_n \ln |x|$ over a circle around 0? Why is this no contradiction?
+14. Let $D$ be a region with a smooth closed boundary curve $\Gamma$ and the outer normal $n$. Let $u$ be harmonic in a neighborhood of the closed region. Show that $\int_\Gamma \partial_n u \, ds = 0$. What is the integral of $\partial_n \log |x|$ over a circle around 0? Why is this no contradiction?
 15. Let $\mu_1, \ldots, \mu_N$ be the eigenvalues of a complex matrix $A = (a_{ij})$, with multiplicity. Compare $\sum |\mu_j|^2$ with $\sum |a_{ij}|^2$ for the matrix with the rows $(1, 1)$ and $(0, 1)$. Prove that the first sum is never larger than the second.
