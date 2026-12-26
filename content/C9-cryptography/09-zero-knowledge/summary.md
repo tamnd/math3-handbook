@@ -31,11 +31,13 @@ title: Summary
 | $\mathcal{S}$ | a simulator | @sec:zkpf-simulator |
 | $\mathrm{Com}_{pk}(m; r)$ | the box of the message $m$ with the random string $r$ | @sec:zkpf-commitments |
 | $G : \{0, 1\}^n \to \{0, 1\}^{3n}$ | a pseudorandom generator | @sec:zkpf-commitments |
-| $\chi$, $\tau$ | a 3-coloring, and a renaming of the three colors | @sec:zkpf-coloring |
+| $\chi$ | a 3-coloring of a graph | @sec:zkpf-coloring |
+| $\tau$ | a renaming of the three colors | @sec:zkpf-coloring |
 | $(a, e, z)$ | a transcript of a Sigma protocol: first message, challenge, answer | @sec:zkpf-sigma |
 | $\mathcal{E}$, $\mathcal{K}$ | the extractor from two transcripts, and the knowledge extractor | @sec:zkpf-sigma |
 | $H(x, a)$ | the hash that replaces the challenge | @sec:zkpf-fiat-shamir |
-| $Q$, $Q_P$ | the numbers of queries to $H$ and of requested proofs | @sec:zkpf-fiat-shamir |
+| $Q$ | the number of queries to $H$ | @sec:zkpf-fiat-shamir |
+| $Q_P$ | the number of requested proofs | @sec:zkpf-fiat-shamir |
 | $\langle \mathbf{a}, \mathbf{b} \rangle$ | the inner product $\sum_i a_i b_i$ of two vectors | @sec:zkpf-short |
 | $\mathbf{g}^{\mathbf{a}}$ | the product $g_1^{a_1} \cdots g_n^{a_n}$ | @sec:zkpf-short |
 | $\hat{e}$ | a pairing with $\hat{e}(aP, bP) = \hat{e}(P, P)^{ab}$ | @sec:zkpf-kzg |
