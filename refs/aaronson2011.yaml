@@ -1,0 +1,10 @@
+key: aaronson2011
+type: article
+authors: [Scott Aaronson]
+title: "A linear-optical proof that the permanent is #P-hard"
+venue: "Proceedings of the Royal Society A, 467(2136)"
+year: 2011
+pages: 3393-3405
+doi: 10.1098/rspa.2011.0232
+open: true
+note: Derives the hardness of the permanent from the power of quantum computers made of photons.

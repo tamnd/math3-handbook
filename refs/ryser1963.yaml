@@ -1,0 +1,10 @@
+key: ryser1963
+type: book
+authors: [Herbert John Ryser]
+title: Combinatorial Mathematics
+publisher: Mathematical Association of America
+series: "Carus Mathematical Monographs, 14"
+year: 1963
+doi: 10.5948/UPO9781614440147
+open: false
+note: A short book on combinatorics. It contains the formula for the permanent with 2^n terms.
