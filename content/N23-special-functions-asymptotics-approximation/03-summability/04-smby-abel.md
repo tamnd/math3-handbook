@@ -75,7 +75,7 @@ The theorem is about alternating signs. Without them the function has its singul
 :::
 
 ::: check chk:smby-abel
-1. Find the Abel sum of $1 - 3 + 5 - 7 + \cdots$ from the values for $s = 0$ and $s = -1$.
+1. Find the Abel sum of $1 - 4 + 7 - 10 + \cdots$ from the values for $s = 0$ and $s = -1$.
 2. Which Abel sum does $1 - 4 + 9 - 16 + \cdots$ have? Check it with $h_2(w) = \frac{w (1 - w)}{(1 + w)^3}$.
 3. Why does the proof use $h_m$ with a large $m$ for $\operatorname{Re} s \le 1$, and not only $h_0$?
 :::

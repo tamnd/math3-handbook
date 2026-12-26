@@ -20,9 +20,11 @@ $$ \Big| \rho_N - \frac{\eta''(0)}{240 \, N^2} \Big| \le \frac{1}{720 \, N^2} \i
 ::: proof
 Let $\eta(x) = 0$ for $x \ge L$, and let $b \ge NL$ be an integer. We use the Euler-Maclaurin formula in the form @eq:eums-even-form with $a = 0$, $m = 2$ and $f(x) = x \, \eta(\frac xN)$. With $u = \frac xN$ the derivatives are
 $$ f'(x) = \eta(u) + u \, \eta'(u) , \qquad f'''(x) = \frac{3 \eta''(u) + u \, \eta'''(u)}{N^2} , \qquad f^{(4)}(x) = \frac{4 \eta'''(u) + u \, \eta^{(4)}(u)}{N^3} . $$
-At $x = b$ the function and its derivatives up to the order 4 are 0. At $x = 0$ we have $f(0) = 0$, $f'(0) = 1$ and $f'''(0) = 3 \eta''(0) / N^2$. So the terms of the formula are
-$$ \int_0^b f(x) \, dx = N^2 \int_0^\infty u \, \eta(u) \, du , \quad T_1 = \frac{B_2}{2!} (0 - 1) = -\frac{1}{12} , \quad T_2 = \frac{B_4}{4!} \Big( 0 - \frac{3 \eta''(0)}{N^2} \Big) = \frac{\eta''(0)}{240 \, N^2} . $$
-Here $B_2 = \frac16$ and $B_4 = -\frac1{30}$. The remainder is $-\frac{1}{4!} \int_0^b \tilde B_4 f^{(4)} \, dx$. By @eq:eums-bernoulli-size, $|\tilde B_4| \le |B_4| = \frac{1}{30}$, so it is at most
+At $x = b$ the function and its derivatives up to the order 4 are 0. At $x = 0$ we have $f(0) = 0$, $f'(0) = 1$ and $f'''(0) = 3 \eta''(0) / N^2$. So the integral is $\int_0^b f(x) \, dx = N^2 \int_0^\infty u \, \eta(u) \, du$. The two corrections are
+$$ T_1 = \frac{B_2}{2!} (0 - 1) = -\frac{1}{12} , \quad T_2 = \frac{B_4}{4!} \Big( 0 - \frac{3 \eta''(0)}{N^2} \Big) = \frac{\eta''(0)}{240 \, N^2} . $$
+Here $B_2 = \frac16$ and $B_4 = -\frac1{30}$.
+
+The remainder is $-\frac{1}{4!} \int_0^b \tilde B_4 f^{(4)} \, dx$. By @eq:eums-bernoulli-size, $|\tilde B_4| \le |B_4| = \frac{1}{30}$, so it is at most
 $$ \frac{1}{720} \int_0^b |f^{(4)}(x)| \, dx = \frac{1}{720 \, N^2} \int_0^\infty |4 \eta'''(u) + u \, \eta^{(4)}(u)| \, du . $$
 The last integral is finite, because $\eta$ has compact support.
 :::
