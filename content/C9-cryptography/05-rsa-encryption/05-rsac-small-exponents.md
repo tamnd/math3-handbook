@@ -66,7 +66,7 @@ Take $N = 1032247 = 1019 \cdot 1013$, so $q < p < 2q$ and $N^{1/4}/3 \approx 10.
 - $1/2$ gives $\varphi' = 1177389$, $s = -145141$ and $D = 21061780893$, not a square. (Also $\varphi' > N$, which no $\varphi(N)$ can be.)
 - $4/7$ gives $\varphi' = (7 \cdot 588695 - 1)/4 = 1030216$, $s = 2032$ and $D = 2032^2 - 4N = 36$. So $r = 6$, $P = 1019$ and $Q = 1013$.
 
-The attack returns $d = 7$ and the factors. As the proof predicts, $kN - ed = 4 \cdot 2031 - 1 = 8123$, and $|e/N - 4/7| = 8123/7225729 \approx 0.00112$, well below $1/(2 \cdot 7^2) \approx 0.0102$.
+The attack returns $d = 7$ and the factors. As the proof predicts, $kN - ed = 4 \cdot 2031 - 1 = 8123$, and $|e/N - 4/7| = 8123/7225729 \approx 0.00112$, well below $1/(2 \cdot 7^2) \approx 0.0102$. @fig:rsac-convergents shows the distances of the first convergents.
 :::
 
 ::: figure fig:rsac-convergents {fig=c9-rsac-convergents width=0.9}
@@ -75,7 +75,7 @@ The first eight convergents $p_i/q_i$ of $e/N = 588695/1032247$, on a logarithmi
 
 The bound of @thm:rsac-wiener is sufficient, not necessary. With $d = 13$, above $10.62$, the same modulus gives $e = 396237$ and $k = 5$. The convergents of $e/N$ are $0/1$, $1/2$, $1/3$, $2/5$, $3/8$, $5/13$, and the test at $5/13$ again gives $s = 2032$ and the factors. With $d = 27$ the modulus gives $e = 763123$ and $k = 20$. Now $|e/N - 20/27| \approx 0.00146$, above $1/(2 \cdot 27^2) \approx 0.00069$. The denominators of the convergents are $1, 1, 3, 4, 23, 280, \ldots$, and 27 is not among them, so the attack fails. A program run checked these three cases.
 
-Boneh and Durfee later raised the bound to $d < N^{0.292}$ with lattice methods, as Boneh's survey reports [@boneh1999]. The lesson is not a safer bound but a full-size $d$. For RSA keys, the signature standard FIPS 186-5 of February 2023 asks for $2^{n/2} < d < \lambda_C(N)$, where $n$ is the bit length of $N$, and asks for new primes in the rare case that the inverse of $e$ is smaller [@fips1865]. On the page of NIST, visited on 25 December 2026, this standard is the final version.
+Boneh and Durfee later raised the bound to $d < N^{0.292}$ with lattice methods, as Boneh's survey reports [@boneh1999]. The lesson is not a safer bound but a full-size $d$. For RSA keys, the signature standard FIPS 186-5 of February 2023 asks for $2^{n/2} < d < \lambda_C(N)$, where $n$ is the bit length of $N$. In the rare case that the inverse of $e$ is smaller, it asks for new primes [@fips1865]. On the page of NIST, visited on 25 December 2026, this standard is the final version.
 
 ## Small roots modulo N
 
