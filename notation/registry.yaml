@@ -326,6 +326,8 @@ symbols:
         meaning: 'the orthogonal projection of R^n onto a linear subspace S, as P_S'
       - scope: P6
         meaning: 'the transition semigroup of a diffusion, P_t f(x) = \mathbb{E}_x f(X_t), as P_t'
+      - scope: N23/03-summability
+        meaning: 'the sum p_0 + ... + p_n of the weights of a Nörlund mean, as P_n'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -648,6 +650,8 @@ symbols:
         meaning: 'the conjugation h \mapsto g h g^{-1} by an element g of a group, as C_g'
       - scope: T8/02-continued-fractions-revisited
         meaning: 'the integral of x^n(x-1)^{n+1} e^x/n! over [0, 1]'
+      - scope: N23/03-summability
+        meaning: 'the integral of x \eta(x) over [0, \infty) for a cutoff function \eta, as C_\eta'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -736,6 +740,8 @@ symbols:
         meaning: 'the vector bundle E_{h,j} of rank 4 over the 4-sphere with the gluing map v \mapsto u^h v u^j'
       - scope: N23/02-euler-maclaurin
         meaning: 'the error after m corrections in the Euler-Maclaurin formula'
+      - scope: N23/03-summability
+        meaning: 'the sum of the first n terms of the Euler transform of a series, as E_n'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -1118,6 +1124,8 @@ symbols:
         meaning: 'the spectral measure of a function f on the circle, as \sigma_f'
       - scope: N12/08-essential-spectrum
         meaning: the discrete and essential spectra, as sigma_d, sigma_ess
+      - scope: N23/03-summability
+        meaning: 'the Cesàro mean of order k of a series with the terms a_0, ..., a_n, as \sigma_n^k = S_n^k/A_n^k'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -4719,6 +4727,8 @@ symbols:
         meaning: the polynomial over Z for the n-th component of a sum of Witt vectors
       - scope: D14/06-circuits
         meaning: 'the largest size of a Boolean function of n variables'
+      - scope: N23/03-summability
+        meaning: 'with the upper index k, the sum of A_{n-j}^k a_j over j <= n for a series with the terms a_j'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -8791,6 +8801,8 @@ symbols:
         meaning: 'a finite or countable partition'
       - scope: F14/04-hopf-algebras
         meaning: 'the unit \eta : I \to M of a monoid object or an algebra'
+      - scope: N23/03-summability
+        meaning: 'a smooth cutoff function on [0, \infty) with compact support and \eta(0) = 1'
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -10350,6 +10362,8 @@ symbols:
         meaning: 'the golden ratio (1 + \sqrt{5})/2'
       - scope: P6
         meaning: 'the standard normal density; in Section 10.8 a test function'
+      - scope: N23/03-summability
+        meaning: 'a cutoff function on [0, \infty) with \varphi(0) = 1, of bounded variation and with the limit 0 at infinity'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -11414,6 +11428,8 @@ symbols:
         meaning: the bilinear form of an elliptic operator, as a(u, v)
       - scope: P6
         meaning: 'the diffusion matrix \sigma\sigma^{\mathsf T} of a stochastic differential equation, as a(x)'
+      - scope: N23/03-summability
+        meaning: 'the entire function \sum a_n t^n/n! of Borel''s method for a series with the terms a_n, as a(t)'
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -17117,3 +17133,7 @@ symbols:
     meaning: 'for a linear form \tau on an algebra, the form x \mapsto \tau(xa)'
     concept: frobenius-algebra
     volume: F14
+  - latex: 'A_n^k'
+    meaning: 'the number (k + 1)_n/n! for a real k > -1, with k as an upper index and not as an exponent'
+    concept: cesaro-mean-of-order
+    volume: N23
