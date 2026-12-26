@@ -558,6 +558,9 @@ symbols:
     meaning: the determinant of a square matrix
     concept: determinant
     volume: A1
+    local:
+      - scope: C9/10-learning-with-errors
+        meaning: 'the determinant |det B| of a lattice of full rank with the basis B, as \det L'
   - latex: '\operatorname{sgn} .'
     meaning: the sign of a permutation, +1 or -1
     concept: permutation-sign
@@ -782,6 +785,8 @@ symbols:
         meaning: 'the matrix with the rows (1, 0) and (1, 1)'
       - scope: T8/03-liouville-e-pi
         meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
+      - scope: C9/10-learning-with-errors
+        meaning: 'a lattice, the integer combinations of the rows of a basis B'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1821,6 +1826,8 @@ symbols:
         meaning: 'the Pinsker algebra of a system, as \mathcal{P}(T)'
       - scope: G17/10-mapping-class-groups
         meaning: 'the unicorn path between two arcs, as \mathcal{P}(a, b)'
+      - scope: C9/10-learning-with-errors
+        meaning: 'the half-open cell of a basis of a lattice, as \mathcal{P}(B)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -5814,6 +5821,8 @@ symbols:
         meaning: 'the conditional measure of a sigma-algebra at the point x, as \mu_x, and of a factor at its point y, as \mu_y'
       - scope: N12/09-min-max
         meaning: the k-th min-max value of A, as mu_k(A)
+      - scope: C9/10-learning-with-errors
+        meaning: 'the Gram-Schmidt coefficients mu_ij of a basis of a lattice'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -7565,6 +7574,8 @@ symbols:
     local:
       - scope: G13/11-flat-morphisms
         meaning: the action of s in the Galois group G on Y_L
+      - scope: C9/10-learning-with-errors
+        meaning: 'the Gaussian function exp(-pi |x|^2/s^2) of width s, and its sum over a set'
   - latex: 'D_{m,n}'
     meaning: the two-sample Kolmogorov-Smirnov statistic, the largest distance between two empirical distribution functions
     concept: kolmogorov-smirnov-test
@@ -7870,6 +7881,8 @@ symbols:
         meaning: 'the constant of a hyperbolic space'
       - scope: D7/12-hypergraph-containers
         meaning: 'the constant 2^{-k(k+1)} of the hypergraph container lemma'
+      - scope: C9/10-learning-with-errors
+        meaning: 'the parameter 3/4 of the Lovasz condition of the LLL algorithm'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -12756,6 +12769,8 @@ symbols:
         meaning: the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2
       - scope: N11/12-elliptic-systems
         meaning: the modulus of continuity of the coefficients, a concave function of the square of the distance
+      - scope: C9/10-learning-with-errors
+        meaning: 'the law of the errors of learning with errors'
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
@@ -12885,6 +12900,74 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
+  # C9 Cryptography, Chapter 10
+  - latex: '\lambda_i(.)'
+    meaning: 'the i-th successive minimum of a lattice, as \lambda_i(L)'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{SVP}_\gamma'
+    macro: '\mathrm{SVP}_\gamma'
+    meaning: 'the shortest vector problem with the approximation factor gamma'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{GapSVP}_\gamma'
+    macro: '\mathrm{GapSVP}_\gamma'
+    meaning: 'the decision form of the shortest vector problem with the gap gamma'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{SIVP}_\gamma'
+    macro: '\mathrm{SIVP}_\gamma'
+    meaning: 'the problem of finding n independent lattice vectors no longer than gamma lambda_n'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{CVP}_\gamma'
+    macro: '\mathrm{CVP}_\gamma'
+    meaning: 'the closest vector problem with the approximation factor gamma'
+    concept: closest-vector-problem
+    volume: C9
+  - latex: '\mathrm{BDD}_d'
+    macro: '\mathrm{BDD}_d'
+    meaning: 'the bounded distance decoding problem with the distance d'
+    concept: bounded-distance-decoding-problem
+    volume: C9
+  - latex: 'b_i^*'
+    meaning: 'the i-th Gram-Schmidt vector of a basis b_1, ..., b_n of a lattice'
+    concept: lll-algorithm
+    volume: C9
+  - latex: '\Lambda_q^{\perp}(.)'
+    meaning: 'the lattice of the integer vectors z with Az = 0 mod q, as \Lambda_q^{\perp}(A)'
+    concept: short-integer-solution
+    volume: C9
+  - latex: '\mathrm{SIS}_{n, q, \beta, m}'
+    meaning: 'the short integer solution problem with the parameters n, q, beta and m'
+    concept: short-integer-solution
+    volume: C9
+  - latex: '\Lambda_q(.)'
+    meaning: 'the lattice of the integer vectors y with y = sA mod q for some s, as \Lambda_q(A)'
+    concept: learning-with-errors
+    volume: C9
+  - latex: '\mathrm{LWE}_{n, q, \chi, m}'
+    meaning: 'learning with errors with the dimension n, the modulus q, the error law chi and m samples'
+    concept: learning-with-errors
+    volume: C9
+  - latex: 'D_{L + c, s}'
+    meaning: 'the discrete Gaussian of width s on the coset L + c of a lattice'
+    concept: discrete-gaussian
+    volume: C9
+  - latex: '\eta_\varepsilon(.)'
+    meaning: 'the smoothing parameter of a lattice for epsilon, as \eta_\varepsilon(L)'
+    concept: smoothing-parameter
+    volume: C9
+  - latex: '\bar\Psi_\alpha'
+    macro: '\bar\Psi_\alpha'
+    meaning: 'the rounded normal law of width alpha q on Z_q, the errors of Regev''s theorem'
+    concept: worst-case-reduction
+    volume: C9
+  - latex: '\mathrm{DGS}_\varphi'
+    macro: '\mathrm{DGS}_\varphi'
+    meaning: 'the problem of sampling the discrete Gaussian D_(L, r) for r above phi(L)'
+    concept: worst-case-reduction
+    volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
