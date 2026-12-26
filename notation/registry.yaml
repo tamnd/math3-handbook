@@ -16987,10 +16987,6 @@ symbols:
     meaning: 'the group of the linear symplectic maps of R^{2n}, as \operatorname{Sp}(2n)'
     concept: real-symplectic-group
     volume: G16
-  - latex: 'J_0'
-    meaning: 'the standard complex structure of R^{2n}, the multiplication by i on z = q + ip'
-    concept: compatible-complex-structure
-    volume: G16
   - latex: 'g_J'
     meaning: 'the inner product \omega(v, Jw) of a compatible complex structure J'
     concept: compatible-complex-structure
