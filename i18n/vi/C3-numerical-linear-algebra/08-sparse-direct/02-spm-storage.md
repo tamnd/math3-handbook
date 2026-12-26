@@ -48,7 +48,7 @@ for i := 0; i < A.N; i++ {
 }
 ```
 
-::: proposition prop:spm-csr-matvec (Chi phí của phép nhân) {lean="none: a count of flops and of stored numbers, and the book has no model of the cost of an algorithm in Lean"}
+::: proposition prop:spm-csr-matvec (Chi phí của phép nhân) {lean="none: một phép đếm flop và số các số được lưu, và cuốn sách không có mô hình chi phí của thuật toán trong Lean"}
 @alg:spm-csr-matvec tính $y = Ax$. Nó đọc mỗi phần tử được lưu một lần và tốn $2 \operatorname{nnz}(A)$ flop. Dạng hàng thưa nén chiếm $\operatorname{nnz}(A)$ số, $\operatorname{nnz}(A)$ chỉ số cột và $n + 1$ con trỏ.
 :::
 

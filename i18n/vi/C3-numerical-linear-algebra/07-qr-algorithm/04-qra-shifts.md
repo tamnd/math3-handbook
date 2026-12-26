@@ -12,7 +12,7 @@ Một bước có dịch chuyển @eq:qra-step làm hàng cuối chạy phép l�
 
 Dịch chuyển Rayleigh là $s = h_{nn} = e_n^{\mathsf T} H e_n$, thương Rayleigh của $e_n$. Khi $h_{n, n - 1}$ nhỏ, $e_n^{\mathsf T}$ gần là một vectơ riêng trái, và $h_{nn}$ gần là trị riêng của nó.
 
-::: theorem thm:qra-rayleigh-quadratic (Dịch chuyển Rayleigh hội tụ bậc hai) {lean="none: the bound needs the smallest singular value of a leading block and the exact form of one QR step by Givens rotations, and Mathlib has neither"}
+::: theorem thm:qra-rayleigh-quadratic (Dịch chuyển Rayleigh hội tụ bậc hai) {lean="none: cận cần giá trị kỳ dị nhỏ nhất của một khối đầu và dạng chính xác của một bước QR bằng các phép quay Givens, và Mathlib không có cả hai"}
 Cho $H$ là ma trận Hessenberg trên cấp $n$, đặt $s = h_{nn}$ và $\varepsilon = \lvert h_{n, n - 1} \rvert$. Gọi $H_{11}$ là ma trận con chính đầu cấp $n - 1$, và giả sử $H_{11} - s I$ có giá trị kỳ dị nhỏ nhất $\delta > 0$. Khi đó bước @eq:qra-step cho
 $$ \lvert h'_{n, n - 1} \rvert \le \frac{\varepsilon^{2} \lVert H(1{:}n{-}1, n) \rVert_2}{\delta^{2}} . $$ {#eq:qra-rayleigh-bound}
 Nếu $H$ là ma trận ba đường chéo đối xứng thì $\lvert h'_{n, n - 1} \rvert \le \varepsilon^{3} / \delta^{2}$.
@@ -56,7 +56,7 @@ C1 đã gặp cùng ma trận này trong @ex:evc-qr-stall. Các trị riêng là
 
 Khi $h_{n, n - 1}$ nhỏ, phép dịch Wilkinson khác $h_{nn}$ một lượng $O(\varepsilon)$, và $O(\varepsilon^{2})$ trong trường hợp đối xứng. Khi đó các tốc độ địa phương của @thm:qra-rayleigh-quadratic cũng đúng cho nó (@exr:qra-rayleigh-quadratic-proof). Thế mạnh của nó mang tính toàn cục.
 
-::: theorem thm:qra-wilkinson-global (Sự hội tụ toàn cục của phép dịch Wilkinson) {lean="none: the convergence is about the whole run of the shifted QR algorithm on every unreduced tridiagonal matrix, and Mathlib has no QR algorithm"}
+::: theorem thm:qra-wilkinson-global (Sự hội tụ toàn cục của phép dịch Wilkinson) {lean="none: sự hội tụ nói về toàn bộ quá trình chạy của thuật toán QR có dịch trên mọi ma trận ba đường chéo không rút gọn, và Mathlib không có thuật toán QR"}
 Cho $T$ là một ma trận ba đường chéo đối xứng thực không rút gọn. Thuật toán QR với phép dịch Wilkinson làm $t_{n, n - 1}$ tiến về không với mọi $T$ như vậy. Sự hội tụ ít nhất là bậc hai, và là bậc ba trong trường hợp tổng quát.
 :::
 

@@ -26,7 +26,7 @@ Chương trình `MinDegree` của gói giữ đồ thị khử với một tập
 
 Ví dụ: lấy đồ thị của @fig:spm-graph. Các đỉnh 1 và 5 có bậc 3, các đỉnh còn lại có bậc 2. Quy tắc lấy 2 và nối 1 với 3, rồi lấy 3 và nối 1 với 4. Khi đó 4 có các đỉnh kề 1 và 5, vốn đã được nối với nhau. Quy tắc tiếp tục với 1, 5, 6, 7, 8. Thứ tự $2, 3, 4, 1, 5, 6, 7, 8$ có 4 cạnh lấp đầy, và $L$ có 21 phần tử khác không, so với 24 theo thứ tự tự nhiên.
 
-::: proposition prop:spm-arrow (Ma trận mũi tên) {lean="none: the counts of fill assume no cancellation, and the statement about minimum degree is about an algorithm in pseudocode"}
+::: proposition prop:spm-arrow (Ma trận mũi tên) {lean="none: các phép đếm lấp đầy giả thiết không có triệt tiêu, và phát biểu về bậc cực tiểu nói về một thuật toán bằng mã giả"}
 Cho $A$ đối xứng xác định dương cấp $n \ge 3$, với các phần tử khác không trên đường chéo và ở một hàng và một cột, và các số không ở chỗ khác. Nếu hàng và cột dày đặc đứng đầu, $L$ đầy, với $(n - 1)(n - 2)/2$ phần tử lấp đầy. Nếu chúng đứng cuối, $L$ có $2n - 1$ phần tử khác không của tam giác dưới của $A$ và không có phần tử lấp đầy. Bậc nhỏ nhất cho một thứ tự không có phần tử lấp đầy.
 :::
 

@@ -22,7 +22,7 @@ Hai vectơ $p$ và $q$ là liên hợp theo A khi $p^{\mathsf T} A q = 0$, nghĩ
 
 Các hướng liên hợp độc lập tuyến tính, như mọi tập trực giao. Chúng biến việc cực tiểu hóa theo chuẩn năng lượng thành một tổng các bài toán một chiều.
 
-::: proposition prop:cgm-conjugate-directions (Cực tiểu hóa dọc các hướng liên hợp) {lean="none: the minimization over x_0 plus the span of the directions needs a projection argument in the A-inner product and the residuals of the recurrence, a long proof that is not done here"}
+::: proposition prop:cgm-conjugate-directions (Cực tiểu hóa dọc các hướng liên hợp) {lean="none: phép cực tiểu hóa trên x_0 cộng bao tuyến tính của các hướng cần một lập luận chiếu trong tích vô hướng A và các phần dư của hệ thức truy hồi, một chứng minh dài chưa được làm ở đây"}
 Cho $p_0, \dots, p_{k - 1}$ là các hướng liên hợp, $x_0$ là một vectơ, và
 $$ x_{j + 1} = x_j + \alpha_j p_j , \qquad \alpha_j = \frac{p_j^{\mathsf T} r_j}{p_j^{\mathsf T} A p_j} , \qquad r_j = b - A x_j . $$
 Khi đó $x_k$ cực tiểu hóa $\lVert x^{*} - x \rVert_A$ trên $x_0 + \operatorname{span} \{ p_0, \dots, p_{k - 1} \}$.
@@ -52,7 +52,7 @@ Giá trị nhỏ nhất của $\lVert x^{*} - x \rVert_A$ trên $x \in \mathcal{
 
 Giải lại $J_k y_k = \lVert b \rVert e_1$ ở mỗi bước sẽ cần toàn bộ $V_k$. Phân tích của $J_k$ tránh được điều này.
 
-::: theorem thm:cgm-lanczos-cg (CG từ Lanczos) {lean="none: the statement compares the Galerkin vectors of the Lanczos process with the iterates of the algorithm of Hestenes and Stiefel, which is pseudocode, and Mathlib has neither process"}
+::: theorem thm:cgm-lanczos-cg (CG từ Lanczos) {lean="none: phát biểu so sánh các vectơ Galerkin của quá trình Lanczos với các bước lặp của thuật toán Hestenes và Stiefel, vốn là mã giả, và Mathlib không có quá trình nào trong hai quá trình đó"}
 Cho $A$ đối xứng xác định dương, $b \ne 0$, và giả sử quá trình Lanczos từ $b / \lVert b \rVert$ chạy $k$ bước mà không dừng. Cho $x_j$ là các vectơ Galerkin của @eq:cgm-galerkin với $j \le k$, và $x_0 = 0$.
 
 1. Các $x_j$ và $r_j = b - A x_j$ chính là các vectơ của @alg:cgm-cg, phương pháp của Hestenes và Stiefel, và $r_j = (-1)^j \lVert r_j \rVert v_{j + 1}$.

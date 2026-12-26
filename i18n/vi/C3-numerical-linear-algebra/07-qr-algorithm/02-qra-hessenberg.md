@@ -20,7 +20,7 @@ Thay vào đó, phép phản xạ tác động lên các hàng $2, \dots, n$ kh�
 
 **Rút gọn về dạng Hessenberg** áp dụng ý tưởng này lần lượt từng cột.
 
-::: theorem thm:qra-hessenberg-reduction (Rút gọn về dạng Hessenberg) {lean="none: the statement is about a sequence of Householder reflections and counts flops and rounding errors, and the book has no model of the cost or of floating point in Lean"}
+::: theorem thm:qra-hessenberg-reduction (Rút gọn về dạng Hessenberg) {lean="none: phát biểu nói về một dãy phép phản xạ Householder và đếm flop cùng sai số làm tròn, và cuốn sách không có mô hình chi phí hay dấu phẩy động trong Lean"}
 Cho $A$ là một ma trận thực $n \times n$. Với $k = 1, \dots, n - 2$, gọi $P_k$ là phép phản xạ Householder theo các tọa độ $k + 1, \dots, n$ khử các phần tử $k + 2, \dots, n$ của cột $k$ của $P_{k - 1} \cdots P_1 A P_1 \cdots P_{k - 1}$. Khi đó
 $$ H = Q^{\mathsf T} A Q , \qquad Q = P_1 P_2 \cdots P_{n - 2} , $$ {#eq:qra-hessenberg}
 là ma trận Hessenberg trên. Phép rút gọn tốn $10 n^{3} / 3 + O(n^{2})$ flop, và việc lập $Q$ tốn thêm $4 n^{3} / 3$. Nếu $A$ đối xứng thì $H$ là ma trận ba đường chéo đối xứng và phép rút gọn tốn $4 n^{3} / 3 + O(n^{2})$ flop. Trong số học dấu phẩy động, $\hat H$ tính được thỏa mãn $\hat H = Q_0^{\mathsf T} (A + E) Q_0$ với một $Q_0$ trực giao chính xác và $\lVert E \rVert_F \le c n^{2} u \lVert A \rVert_F$, với một hằng số $c$ vừa phải.

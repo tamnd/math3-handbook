@@ -8,7 +8,7 @@ reviewed_by: ""
 
 @prop:gmr-finite nói rằng các phần dư của GMRES không tăng. Định lý tiếp theo [@greenbaum1996] nói rằng đây là quy tắc duy nhất đúng với mọi ma trận: các trị riêng không đặt thêm giới hạn nào lên đường cong.
 
-::: theorem thm:gmr-any-curve (Greenbaum, Pták và Strakoš) {lean="none: the proof builds A and b from a companion matrix and a basis chosen for the given residual norms, a long construction that is not done here"}
+::: theorem thm:gmr-any-curve (Greenbaum, Pták và Strakoš) {lean="none: chứng minh dựng A và b từ một ma trận đồng hành và một cơ sở được chọn theo các chuẩn phần dư cho trước, một phép dựng dài chưa được làm ở đây"}
 Cho $f_0 \ge f_1 \ge \dots \ge f_{n - 1} > 0$, và cho $\lambda_1, \dots, \lambda_n$ là các số thực khác không. Tồn tại một ma trận $A$ với các trị riêng $\lambda_1, \dots, \lambda_n$ và một vectơ $b$ sao cho GMRES trên $A x = b$ từ $x_0 = 0$ có $\lVert r_k \rVert = f_k$ với $k = 0, \dots, n - 1$.
 :::
 

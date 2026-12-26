@@ -16,7 +16,7 @@ Một bước QR trên $T$ với phép dịch $\mu$ phân tích $T - \mu I = Q R
 Một bước ẩn trên ma trận cỡ $5 \times 5$ với $d = (5, 4, 3, 2, 1)$ và mọi $f_i = 1$. Mỗi khung cho thấy ma trận sau một phép quay, của hai cột hoặc của hai hàng. Đường chéo chính và đường chéo trên có màu xám, còn bướu là ô màu nhấn đánh dấu $+$. Sau tám phép quay, $B$ lại là ma trận hai đường chéo, và $f_4$ đã giảm từ 1 xuống 0.089.
 :::
 
-::: proposition prop:svdc-implicit-shift (Bước ẩn là một bước QR) {lean="none: the proof rests on the implicit Q theorem, thm:qra-implicit-q, which is also not stated, and on the uniqueness of the QR factorization, which Mathlib does not have"}
+::: proposition prop:svdc-implicit-shift (Bước ẩn là một bước QR) {lean="none: chứng minh dựa trên định lý Q ẩn, thm:qra-implicit-q, cũng chưa được phát biểu, và trên tính duy nhất của phân tích QR, mà Mathlib không có"}
 Cho $B$ là một ma trận hai đường chéo trên cấp $n$ với mọi $d_i$ và $f_i$ khác không, cho $T = B^{\mathsf T} B$, và cho $\mu$ không phải là trị riêng của $T$. Cho $T - \mu I = Q R$ là một phân tích QR. Cho $\bar B = \bar U^{\mathsf T} B \bar V$ là ma trận hai đường chéo trên, với $\bar U$ và $\bar V$ trực giao và $\bar V e_1 = \pm Q e_1$. Khi đó
 $$ \bar B^{\mathsf T} \bar B = D Q^{\mathsf T} T Q D $$ {#eq:svdc-implicit}
 với một ma trận đường chéo $D$ có các phần tử $\pm 1$.
@@ -58,7 +58,7 @@ Theo @thm:svdc-perturbation và tính ổn định của các phép quay, toàn 
 
 Với một ma trận hai đường chéo, điều đúng còn mạnh hơn. Các giá trị kỳ dị của nó được các phần tử của nó xác định với độ chính xác tương đối cao, kể cả các giá trị nhỏ.
 
-::: theorem thm:svdc-demmel-kahan (Demmel và Kahan) {lean="none: the proof uses the minimax characterization of the ordered singular values and a scaling of the entries one at a time, and Mathlib has no ordered singular values"}
+::: theorem thm:svdc-demmel-kahan (Demmel và Kahan) {lean="none: chứng minh dùng đặc trưng minimax của các giá trị kỳ dị được sắp thứ tự và một phép co giãn từng phần tử một, và Mathlib không có giá trị kỳ dị được sắp thứ tự"}
 Cho $B$ là ma trận hai đường chéo trên với các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n$. Cho $\tilde B$ có các phần tử $\alpha_{ij} b_{ij}$ với $\alpha_{ij} \ne 0$, và cho $\alpha = \prod \max(\lvert \alpha_{ij} \rvert, 1/\lvert \alpha_{ij} \rvert)$ lấy trên $2n - 1$ phần tử. Khi đó các giá trị kỳ dị $\tilde \sigma_i$ của $\tilde B$ thỏa $\sigma_i / \alpha \le \tilde \sigma_i \le \alpha \sigma_i$.
 :::
 

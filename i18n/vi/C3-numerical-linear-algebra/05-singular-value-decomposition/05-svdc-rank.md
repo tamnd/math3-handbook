@@ -26,7 +26,7 @@ Viết SVD thành tổng của $n$ ma trận hạng một, và giữ lại $k$ m
 $$ A_k = \sum_{i = 1}^{k} \sigma_i u_i v_i^{\mathsf T} = U_k \Sigma_k V_k^{\mathsf T} . $$ {#eq:svdc-ak}
 Đây là **SVD cắt cụt** hạng $k$. Nó là **xấp xỉ hạng thấp** tiêu chuẩn của $A$. Nó cần $k(m + n + 1)$ số thay cho $mn$, và nó nhân với một vectơ trong $O(k(m + n))$ flop.
 
-::: proposition prop:svdc-truncated-error (Sai số của SVD cắt cụt) {lean="none: the optimality part is the Eckart-Young theorem, which needs the minimax characterization of the singular values, and Mathlib has no SVD of a rectangular matrix"}
+::: proposition prop:svdc-truncated-error (Sai số của SVD cắt cụt) {lean="none: phần tối ưu là định lý Eckart-Young, cần đặc trưng minimax của các giá trị kỳ dị, và Mathlib không có SVD của ma trận chữ nhật"}
 Với $0 \le k < \min(m, n)$,
 $$ \lVert A - A_k \rVert_2 = \sigma_{k + 1} , \qquad \lVert A - A_k \rVert_F = \Bigl( \sum_{j > k} \sigma_j^{2} \Bigr)^{1/2} , $$ {#eq:svdc-ak-error}
 và không ma trận nào có hạng không quá $k$ gần $A$ hơn theo chuẩn nào trong hai chuẩn này.
@@ -57,7 +57,7 @@ Với một ma trận lớn, SVD đầy đủ tốn $O(mn^{2})$ flop, quá nhi�
 
 Các phép nhân với $A$ tốn $O(mn\ell)$ flop cho mỗi lượt. Dòng 3 chạy $q$ bước lũy thừa, thay $A$ bởi $(A A^{\mathsf T})^{q} A$ với các giá trị kỳ dị $\sigma_j^{2q + 1}$. Các cơ sở trực chuẩn lấy ở giữa giữ cho các hướng nhỏ không bị mất vì làm tròn. Kết quả là SVD cắt cụt của $Q Q^{\mathsf T} A$, nên sai số của nó theo chuẩn 2 không quá $\lVert A - Q Q^{\mathsf T} A \rVert_2 + \sigma_{k + 1}(Q Q^{\mathsf T} A) \le \lVert A - Q Q^{\mathsf T} A \rVert_2 + \sigma_{k + 1}$, và số hạng đầu là số hạng mà lựa chọn ngẫu nhiên kiểm soát.
 
-::: proposition prop:svdc-randomized (Halko, Martinsson và Tropp) {lean="none: the mean over a Gaussian random matrix needs the moments of Gaussian matrices and of their pseudoinverses, which Mathlib does not have"}
+::: proposition prop:svdc-randomized (Halko, Martinsson và Tropp) {lean="none: kỳ vọng theo một ma trận ngẫu nhiên Gauss cần các mômen của ma trận Gauss và của giả nghịch đảo của chúng, mà Mathlib không có"}
 Cho $k \ge 2$ và $p \ge 2$ với $k + p \le \min(m, n)$, và cho $Q$ lấy từ các dòng 1 và 2 của @alg:svdc-randomized. Khi đó trung bình theo $\Omega$ thỏa
 $$ \mathbb{E} \, \lVert A - Q Q^{\mathsf T} A \rVert_F \le \Bigl( 1 + \frac{k}{p - 1} \Bigr)^{1/2} \Bigl( \sum_{j > k} \sigma_j^{2} \Bigr)^{1/2} . $$ {#eq:svdc-hmt}
 :::

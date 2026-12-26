@@ -60,7 +60,7 @@ Với $k = 1$, định lý cho lại sự tồn tại của [[cholesky-factoriza
 
 Điều tương tự đúng cho tính chéo trội. C1 đã chứng minh rằng một bước của phép khử giữ tính chéo trội ngặt theo hàng (@thm:dls-diagonal-dominance).
 
-::: proposition prop:luc-dominance-kept (Phần bù Schur của các ma trận chéo trội) {lean="none: C1 ties only the case of one step, thm:dls-diagonal-dominance, and k steps need the quotient property of Schur complements, which Mathlib does not have"}
+::: proposition prop:luc-dominance-kept (Phần bù Schur của các ma trận chéo trội) {lean="none: C1 chỉ gắn trường hợp một bước, thm:dls-diagonal-dominance, còn k bước cần tính chất thương của phần bù Schur, mà Mathlib không có"}
 Nếu $A$ [[strictly-diagonally-dominant|chéo trội ngặt]] theo hàng, thì với mọi $k$, khối $A_{11}$ khả nghịch và phần bù Schur của $A_{11}$ chéo trội ngặt theo hàng. Điều tương tự đúng theo cột.
 :::
 

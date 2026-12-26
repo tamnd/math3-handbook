@@ -35,7 +35,7 @@ Vậy cùng một số $\kappa(A)$ chặn tính điều kiện của tích và c
 
 Ánh xạ $A \mapsto A^{-1}$ không tuyến tính, nhưng nó có cùng số điều kiện.
 
-::: proposition prop:cond-inverse-condition (Tính điều kiện của nghịch đảo) {lean="none: Mathlib has no relative condition number of a map, and the norm of the derivative of inversion needs the rank one maps of the text in every operator norm"}
+::: proposition prop:cond-inverse-condition (Tính điều kiện của nghịch đảo) {lean="none: Mathlib không có số điều kiện tương đối của một ánh xạ, và chuẩn của đạo hàm của phép lấy nghịch đảo cần các ánh xạ hạng một của bài trong mọi chuẩn toán tử"}
 Số điều kiện tương đối của $A \mapsto A^{-1}$, với các thay đổi của $A$ và của $A^{-1}$ được đo bằng chuẩn toán tử, là $\kappa(A)$.
 :::
 

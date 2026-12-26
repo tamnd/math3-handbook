@@ -47,7 +47,7 @@ Cho $k = 2^{p} - 1$. Quy tắc cắt một hình vuông cạnh $m$ thành hai h�
 
 ## Số đếm cho lưới
 
-::: lemma lem:spm-nd-boundary (Phần lấp đầy của một tập tách) {lean="none: the rectangles of the recursion and their boundary sets are defined by the run of the algorithm on the grid, which Mathlib does not model"}
+::: lemma lem:spm-nd-boundary (Phần lấp đầy của một tập tách) {lean="none: các hình chữ nhật của phép đệ quy và các tập biên của chúng được định nghĩa bởi quá trình chạy của thuật toán trên lưới, mà Mathlib không mô hình hóa"}
 Cho $R$ là một hình chữ nhật của phép đệ quy, với tập tách $S$ của nó. Cho $B(R)$ là tập các điểm lưới bên ngoài $R$ có một điểm lân cận trong $R$. Nếu $j \in S$ và $l_{ij} \ne 0$ với $i > j$, thì $i \in S \cup B(R)$.
 :::
 
@@ -55,7 +55,7 @@ Cho $R$ là một hình chữ nhật của phép đệ quy, với tập tách $S
 Các đỉnh của $R$ nhận các số liên tiếp, với các đỉnh của $S$ đứng cuối. Mọi điểm của $B(R)$ nằm trong tập tách của một hình chữ nhật lớn hơn, nên nó đứng sau mọi điểm của $R$. Lấy một đường đi lấp đầy từ $j$ tới $i$. Nếu nó rời khỏi $R$, đỉnh đầu tiên của nó bên ngoài $R$ nằm trong $B(R)$ và lớn hơn $j$, nên đó là $i$. Nếu không, $i \in R$ và $i > j$, nên $i \in S$.
 :::
 
-::: theorem thm:spm-nested-dissection-grid (Chia cắt lồng nhau của lưới) {lean="none: the bounds come from recurrences over the rectangles of the recursion, built on lem:spm-nd-boundary, which is also not stated"}
+::: theorem thm:spm-nested-dissection-grid (Chia cắt lồng nhau của lưới) {lean="none: các cận đến từ các hệ thức truy hồi trên các hình chữ nhật của phép đệ quy, dựa trên lem:spm-nd-boundary, cũng chưa được phát biểu"}
 Cho $k = 2^{p} - 1$, và cho $A$ là ma trận 5 điểm của lưới $k \times k$ theo thứ tự của @alg:spm-nested-dissection. Khi đó
 
 $$\operatorname{nnz}(L) < 8 (k + 1)^{2} \log_2 (k + 1) \quad \text{và} \quad W < 75 (k + 1)^{3}.$$
@@ -101,7 +101,7 @@ Số phần tử khác không của $L$ cho lưới $k \times k$, $k = 3, 7, \do
 
 Về khối lượng công việc, không thứ tự nào khác làm tốt hơn.
 
-::: theorem thm:spm-hmr-lower (Hoffman, Martin và Rose) {lean="none: the proof is a combinatorial argument on the elimination graphs of the grid for every order, which the text only sketches"}
+::: theorem thm:spm-hmr-lower (Hoffman, Martin và Rose) {lean="none: chứng minh là một lập luận tổ hợp trên các đồ thị khử của lưới với mọi cấp, mà bài chỉ phác thảo"}
 Có một hằng số $c > 0$ sao cho với mọi $k$ và mọi thứ tự của lưới $k \times k$, phép phân tích Cholesky của ma trận 5 điểm tốn ít nhất $c k^{3}$ flop.
 :::
 
@@ -133,7 +133,7 @@ Khi $G(A)$ [[connected-graph|liên thông]] (@def:connected), cây khử là m�
 
 Lưới là một [[planar-graph|đồ thị phẳng]] (@def:plane-graph). R. J. Lipton và R. E. Tarjan đã chỉ ra rằng mọi đồ thị phẳng đều có các tập tách gồm khoảng $\sqrt{n}$ đỉnh, như lưới có.
 
-::: proposition prop:spm-planar-separator (Định lý tập tách phẳng) {lean="none: the theorem needs planar graphs and an algorithm in linear time, and Mathlib has no planar graphs"}
+::: proposition prop:spm-planar-separator (Định lý tập tách phẳng) {lean="none: định lý cần đồ thị phẳng và một thuật toán thời gian tuyến tính, và Mathlib không có đồ thị phẳng"}
 Mọi đồ thị phẳng có $n$ đỉnh đều có một tập tách đỉnh $S$ với $\lvert S \rvert \le 2\sqrt{2}\sqrt{n}$ mà hai phần của nó mỗi phần có nhiều nhất $2n/3$ đỉnh. Một tập tách như vậy có thể được tìm trong $O(n)$ phép toán.
 :::
 

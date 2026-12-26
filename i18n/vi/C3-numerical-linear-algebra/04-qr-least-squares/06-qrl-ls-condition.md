@@ -20,7 +20,7 @@ Bài toán bình phương tối thiểu trong $\mathbb{R}^3$ với $n = 2$. Mặ
 
 ## Các thay đổi của A và b
 
-::: theorem thm:qrl-ls-perturbation (Độ nhạy của bài toán bình phương tối thiểu) {lean="none: the first order expansion uses the pseudoinverse and an O(epsilon^2) term, and Mathlib has no pseudoinverse of a real matrix"}
+::: theorem thm:qrl-ls-perturbation (Độ nhạy của bài toán bình phương tối thiểu) {lean="none: khai triển bậc một dùng giả nghịch đảo và một số hạng O(epsilon^2), và Mathlib không có giả nghịch đảo của ma trận thực"}
 Cho $A \in \mathbb{R}^{m \times n}$ có hạng cột đầy đủ, cho $x$ là nghiệm bình phương tối thiểu với $b$, có phần dư $r$ và góc $\theta < \pi/2$, và cho $\kappa = \kappa_2(A)$. Với một ma trận $E$ và một vectơ $f$ thỏa $\lVert E \rVert_2 \le \varepsilon \lVert A \rVert_2$ và $\lVert f \rVert_2 \le \varepsilon \lVert b \rVert_2$, cho $x + \delta x$ là nghiệm bình phương tối thiểu với $A + E$ và $b + f$. Khi đó
 $$ \delta x = A^{+} (f - E x) + (A^{\mathsf T} A)^{-1} E^{\mathsf T} r + O(\varepsilon^{2}) , $$ {#eq:qrl-ls-first-order}
 trong đó $A^{+} = (A^{\mathsf T} A)^{-1} A^{\mathsf T}$, và
@@ -50,7 +50,7 @@ Số hạng $\kappa^{2} \tan \theta$ đến từ $E^{\mathsf T} r$: một thay �
 
 Ma trận $Q$ không bao giờ được tạo ra, và chi phí là $2 m n^{2} - \tfrac23 n^{3}$ flop tới bậc cao nhất. Hệ phương trình chuẩn tốn $m n^{2} + \tfrac13 n^{3}$, khoảng một nửa khi $m \gg n$.
 
-::: theorem thm:qrl-ls-backward-stable (Bình phương tối thiểu bằng QR Householder ổn định ngược) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
+::: theorem thm:qrl-ls-backward-stable (Bình phương tối thiểu bằng QR Householder ổn định ngược) {lean="none: mô hình làm tròn là một giả thiết về phần cứng, như trong A2"}
 Cho $A \in \mathbb{R}^{m \times n}$ có hạng cột đầy đủ, và cho $\hat{x}$ được tính bằng @alg:qrl-lsq theo @eq:bks-model. Khi đó $\hat{x}$ là nghiệm bình phương tối thiểu chính xác của
 $$ \min_{y} \lVert (b + \Delta b) - (A + \Delta A) y \rVert_2 , \qquad \lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2 , \quad \lVert \Delta b \rVert_2 \le \tilde{\gamma}_{mn} \lVert b \rVert_2 . $$ {#eq:qrl-ls-backward}
 :::
@@ -88,7 +88,7 @@ $$ K_\alpha \begin{bmatrix} r / \alpha \\ x \end{bmatrix} = \begin{bmatrix} b \\
 
 Hàng khối thứ nhất là $r + A x = b$, và hàng thứ hai là $A^{\mathsf T} r / \alpha = 0$. Vậy $(r/\alpha, x)$ là nghiệm của @eq:qrl-augmented khi và chỉ khi $x$ là một nghiệm bình phương tối thiểu với phần dư $r$ (@thm:normal-equations).
 
-::: proposition prop:qrl-augmented (Phổ của ma trận mở rộng) {lean="none: the eigenvalues need the singular values of a rectangular matrix with their multiplicities, which Mathlib does not have"}
+::: proposition prop:qrl-augmented (Phổ của ma trận mở rộng) {lean="none: các giá trị riêng cần các giá trị kỳ dị của một ma trận chữ nhật cùng với bội của chúng, mà Mathlib không có"}
 Cho $A \in \mathbb{R}^{m \times n}$ với $m \ge n$ có các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_n$, và cho $\alpha > 0$. Ma trận đối xứng $K_\alpha$ có trị riêng $\alpha$ với bội ít nhất $m - n$, và $2n$ trị riêng
 $$ \lambda_i^{\pm} = \frac{\alpha}{2} \pm \sqrt{\frac{\alpha^{2}}{4} + \sigma_i^{2}} \qquad (i = 1, \dots, n) . $$ {#eq:qrl-augmented-eigenvalues}
 Vậy $K_\alpha$ khả nghịch khi và chỉ khi $A$ có hạng cột đầy đủ, và khi đó nó có $m$ trị riêng dương và $n$ trị riêng âm.

@@ -17,7 +17,7 @@ $$ (D - L)^{-1} = \Bigl( \sum_{k=0}^{n-1} (D^{-1} L)^{k} \Bigr) D^{-1} \ge 0 . $
 
 ## Sự hội tụ của một phép tách chính quy
 
-::: theorem thm:cit-regular-splitting (Varga) {lean="none: the proof uses a nonnegative eigenvector for the spectral radius of a nonnegative matrix, lem:cit-nonnegative, and Mathlib has no Perron-Frobenius theorem"}
+::: theorem thm:cit-regular-splitting (Varga) {lean="none: chứng minh dùng một vectơ riêng không âm ứng với bán kính phổ của một ma trận không âm, lem:cit-nonnegative, và Mathlib không có định lý Perron-Frobenius"}
 Cho $A = M - N$ là một phép tách chính quy và $G = M^{-1} N$. Khi đó $\rho(G) < 1$ khi và chỉ khi $A$ khả nghịch và $A^{-1} \ge 0$. Trong trường hợp này
 $$ \rho(G) = \frac{\tau}{1 + \tau} , \qquad \tau = \rho(A^{-1} N) . $$ {#eq:cit-varga}
 :::
@@ -34,7 +34,7 @@ Với bất đẳng thức kia, @lem:cit-nonnegative cho $v \ge 0$, $v \ne 0$, v
 
 Hàm $t \mapsto t / (1 + t)$ tăng trên $[0, \infty)$. Vậy một $\tau$ nhỏ hơn cho một phép lặp nhanh hơn, và điều đó cho một cách so sánh hai phép tách.
 
-::: proposition prop:cit-comparison (So sánh các phép tách) {lean="none: it follows from the theorem of Varga, thm:cit-regular-splitting, and the monotonicity of the spectral radius in lem:cit-nonnegative, which are also not stated"}
+::: proposition prop:cit-comparison (So sánh các phép tách) {lean="none: kết quả suy ra từ định lý Varga, thm:cit-regular-splitting, và tính đơn điệu của bán kính phổ trong lem:cit-nonnegative, cũng chưa được phát biểu"}
 Cho $A = M_1 - N_1 = M_2 - N_2$ là hai phép tách chính quy với $A^{-1} \ge 0$. Nếu $N_1 \le N_2$ thì $\rho(M_1^{-1} N_1) \le \rho(M_2^{-1} N_2) < 1$.
 :::
 
@@ -46,7 +46,7 @@ Ví dụ: với ma trận 5 điểm, Jacobi có $N = B$ và $A = 4I - B$. Các t
 
 ## Định lý Stein-Rosenberg
 
-::: theorem thm:cit-stein-rosenberg (Stein-Rosenberg) {lean="none: the proof uses the Perron-Frobenius facts of lem:cit-nonnegative, and Mathlib has no Perron-Frobenius theorem"}
+::: theorem thm:cit-stein-rosenberg (Stein-Rosenberg) {lean="none: chứng minh dùng các tính chất Perron-Frobenius của lem:cit-nonnegative, và Mathlib không có định lý Perron-Frobenius"}
 Cho $A = D - L - U$ với $D$ là ma trận đường chéo dương, và $L, U \ge 0$ lần lượt là tam giác dưới ngặt và tam giác trên ngặt. Khi đó $\rho(G_J) < 1$ khi và chỉ khi $\rho(G_{GS}) < 1$. Trong trường hợp này $\rho(G_{GS}) \le \rho(G_J)$.
 :::
 

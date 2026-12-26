@@ -16,7 +16,7 @@ Giá trị Ritz lớn nhất là trị riêng lớn nhất của $T_k$. Theo đ�
 $$ \theta_1 = \max_{y \in \mathcal{K}_k, \, y \ne 0} \frac{y^{\mathsf T} A y}{y^{\mathsf T} y} = \max_{\deg p \le k - 1} \frac{v_1^{\mathsf T} p(A) A \, p(A) v_1}{v_1^{\mathsf T} p(A)^{2} v_1} . $$ {#eq:arn-theta-max}
 Mỗi đa thức $p$ cho một cận dưới của $\theta_1$. Phương pháp lũy thừa dùng $p(t) = t^{k - 1}$. Một đa thức Chebyshev làm tốt hơn nhiều.
 
-::: theorem thm:arn-kaniel-paige (Kaniel và Paige) {lean="none: the proof needs the Courant-Fischer characterization of the largest Ritz value over the Krylov space, and Mathlib has no minimax characterization of the eigenvalues"}
+::: theorem thm:arn-kaniel-paige (Kaniel và Paige) {lean="none: chứng minh cần đặc trưng Courant-Fischer của giá trị Ritz lớn nhất trên không gian Krylov, và Mathlib không có đặc trưng minimax của các giá trị riêng"}
 Cho $\lambda_2 > \lambda_n$. Sau $k$ bước Lanczos không đổ vỡ,
 $$ 0 \le \lambda_1 - \theta_1 \le (\lambda_1 - \lambda_n) \left( \frac{\tan \phi_1}{C_{k - 1}(1 + 2 \gamma)} \right)^{2} , \qquad \gamma = \frac{\lambda_1 - \lambda_2}{\lambda_2 - \lambda_n} , $$ {#eq:arn-kaniel-paige}
 trong đó $C_{k - 1} = T_{k - 1}$ là đa thức Chebyshev bậc $k - 1$ (@def:bap-chebyshev-t), được đổi tên vì $T_k$ là ma trận Lanczos.

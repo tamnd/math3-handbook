@@ -10,7 +10,7 @@ Cho tới giờ $A$ có hạng cột đầy đủ. Trong dữ liệu thực, cá
 
 ## Chọn trụ theo cột
 
-::: definition def:qrl-column-pivoting (Chọn trụ theo cột) {lean="none: a definition of an algorithm in pseudocode, and Mathlib has no Householder QR to add the pivoting to"}
+::: definition def:qrl-column-pivoting (Chọn trụ theo cột) {lean="none: một định nghĩa thuật toán bằng mã giả, và Mathlib không có QR Householder để thêm chọn trụ vào"}
 QR với **chọn trụ theo cột** tính $A \Pi = Q R$ với một ma trận hoán vị $\Pi$. Ở bước $k$, nó chuyển cột có chuẩn lớn nhất trên các hàng $k$ tới $m$ về vị trí $k$, rồi áp dụng phép phản xạ của bước $k$ của @alg:qrl-householder-qr.
 :::
 
@@ -39,7 +39,7 @@ Cho $0 < \theta < \pi/2$, $s = \sin \theta$ và $c = \cos \theta$. **Ma trận K
 $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 & -c & -c & \cdots & -c \\ & 1 & -c & \cdots & -c \\ & & \ddots & \ddots & \vdots \\ & & & 1 & -c \\ & & & & 1 \end{bmatrix} . $$ {#eq:qrl-kahan}
 :::
 
-::: proposition prop:qrl-kahan (Chọn trụ theo cột trên ma trận Kahan) {lean="none: the second part is about the run of QR with column pivoting, and Mathlib has no Householder QR"}
+::: proposition prop:qrl-kahan (Chọn trụ theo cột trên ma trận Kahan) {lean="none: phần thứ hai nói về quá trình chạy của QR với chọn trụ theo cột, và Mathlib không có QR Householder"}
 Cho $K = K_n(\theta)$ với $n \ge 2$.
 1. Mọi cột của $K$ có chuẩn 1.
 2. Trong số học chính xác, nếu khi bằng nhau ta ưu tiên cột đầu tiên, thì chọn trụ theo cột không đổi chỗ cột nào, và $\lvert r_{ii} \rvert = s^{i - 1}$. Nói riêng $\lvert r_{nn} \rvert = s^{n - 1}$.

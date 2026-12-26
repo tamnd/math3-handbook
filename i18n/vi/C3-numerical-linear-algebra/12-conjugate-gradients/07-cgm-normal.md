@@ -10,7 +10,7 @@ Cho $A$ là một ma trận thực cỡ $m \times n$ có hạng cột đầy đ�
 
 ## CGNR và CGNE
 
-::: definition def:cgm-cgnr (CGNR) {lean="none: a definition of an algorithm by a change of the pseudocode of alg:cgm-cg"}
+::: definition def:cgm-cgnr (CGNR) {lean="none: một định nghĩa thuật toán bằng một thay đổi trong mã giả của alg:cgm-cg"}
 **CGNR**, còn gọi là **CGLS**, là @alg:cgm-cg áp dụng cho $A^{\mathsf T} A x = A^{\mathsf T} b$ từ $x_0 = 0$, với mỗi tích $A^{\mathsf T} A p$ được tính như $A^{\mathsf T} (A p)$ và phần dư $r_k = b - A x_k$ được cập nhật thay cho $A^{\mathsf T} r_k$.
 :::
 
@@ -28,7 +28,7 @@ nên CGNR cực tiểu hóa chuẩn phần dư trên không gian đó. CGNE áp 
 
 Cái giá phải trả là số điều kiện.
 
-::: proposition prop:cgm-cgnr-rate (Tốc độ của CGNR) {lean="none: it follows from the Chebyshev bound for CG, cor:cgm-kappa-bound, applied to A^T A, which is also not stated"}
+::: proposition prop:cgm-cgnr-rate (Tốc độ của CGNR) {lean="none: kết quả suy ra từ cận Chebyshev cho CG, cor:cgm-kappa-bound, áp dụng cho A^T A, cũng chưa được phát biểu"}
 Đặt $\kappa = \kappa(A) = \sigma_{\max}(A)/\sigma_{\min}(A)$. Khi đó CGNR thỏa
 $$ \lVert A (x_k - x_{\mathrm{LS}}) \rVert \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{k} \lVert A x_{\mathrm{LS}} \rVert . $$
 :::
@@ -49,13 +49,13 @@ với mỗi $\mu_j, \nu_j > 0$ được chọn để vectơ là vectơ đơn v�
 $$ A V_k = U_{k + 1} B_k , $$ {#eq:cgm-gkl-relation}
 trong đó $B_k$ là ma trận hai đường chéo dưới cỡ $(k + 1) \times k$ với đường chéo $\mu_1, \dots, \mu_k$ và các phần tử $\nu_2, \dots, \nu_{k + 1}$ ở ngay dưới nó (@exr:cgm-lsqr-cgls).
 
-::: definition def:cgm-lsqr (LSQR) {lean="none: a definition of an algorithm by the Golub-Kahan bidiagonalization and Givens rotations, and Mathlib has neither"}
+::: definition def:cgm-lsqr (LSQR) {lean="none: một định nghĩa thuật toán bằng phép song chéo hóa Golub-Kahan và các phép quay Givens, và Mathlib không có cả hai"}
 **LSQR** lấy $x_k = V_k y_k$, trong đó $y_k$ cực tiểu hóa $\lVert \nu_1 e_1 - B_k y \rVert$. Nó giải bài toán nhỏ này bằng các phép quay Givens, được cập nhật ở mỗi bước, như GMRES làm trong Chương 11.
 :::
 
 Theo @eq:cgm-gkl-relation và $b = \nu_1 U_{k + 1} e_1$, ta có $\lVert b - A V_k y \rVert = \lVert \nu_1 e_1 - B_k y \rVert$. Vậy LSQR cực tiểu hóa phần dư trên bao tuyến tính của $V_k$.
 
-::: theorem thm:cgm-lsqr-cgls (LSQR và CGLS trùng nhau) {lean="none: the statement compares LSQR and CGLS, def:cgm-lsqr and def:cgm-cgnr, which are algorithms in pseudocode and are not modelled in Lean"}
+::: theorem thm:cgm-lsqr-cgls (LSQR và CGLS trùng nhau) {lean="none: phát biểu so sánh LSQR và CGLS, def:cgm-lsqr và def:cgm-cgnr, là các thuật toán bằng mã giả và không được mô hình hóa trong Lean"}
 Cho $A$ có hạng cột đầy đủ, và giả sử không quá trình nào dừng trước bước $k$. Trong số học chính xác, các bước lặp thứ $k$ của LSQR và của CGLS bằng nhau: cả hai đều là điểm cực tiểu duy nhất của $\lVert b - A x \rVert$ trên $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$.
 :::
 

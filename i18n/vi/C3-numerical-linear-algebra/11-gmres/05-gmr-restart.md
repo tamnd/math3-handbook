@@ -14,7 +14,7 @@ Bước $k$ của GMRES cần cả $k$ vectơ cơ sở, và $k$ bước tốn kh
 
 Bộ nhớ là $m + 1$ vectơ, và một chu kỳ tốn khoảng $2 n m^2$ phép toán ngoài $m$ phép nhân. Phần dư vẫn không tăng, vì mỗi chu kỳ bắt đầu từ bước lặp cuối. Nhưng mỗi chu kỳ quên không gian Krylov của chu kỳ trước, và phương pháp có thể đình trệ.
 
-::: proposition prop:gmr-stagnation (Đình trệ trên phép dịch vòng) {lean="none: the statement needs the Krylov spaces of the cyclic shift for every k < n and the run of GMRES(m) through its restarts, a long computation on indices that is not done here"}
+::: proposition prop:gmr-stagnation (Đình trệ trên phép dịch vòng) {lean="none: phát biểu cần các không gian Krylov của phép dịch vòng với mọi k < n và quá trình chạy của GMRES(m) qua các lần khởi động lại, một phép tính dài trên chỉ số chưa được làm ở đây"}
 Cho $S$ là phép dịch vòng cấp $n$, với $S e_j = e_{j + 1}$ cho $j < n$ và $S e_n = e_1$, và cho $b = e_1$, $x_0 = 0$. Khi đó GMRES có $r_k = e_1$ với $k < n$ và $r_n = 0$. GMRES($m$) với $m < n$ không bao giờ thay đổi $x_0$.
 :::
 
@@ -56,7 +56,7 @@ Hàm Go `FOM` trả về các chuẩn phần dư $h_{k + 1, k} \lvert e_k^{\math
 
 Phương pháp gradient liên hợp dùng ba số hạng và lưu vài vectơ, vậy mà nó tối ưu. Có một phương pháp như vậy cho mọi ma trận không? Faber và Manteuffel đã trả lời là không [@faber1984]. Cho $d(A)$ là bậc của đa thức tối tiểu của $A$, và cho $A^{\dagger}$ là toán tử liên hợp của $A$ đối với một tích trong $\langle \cdot , \cdot \rangle$ trên $\mathbb{C}^n$.
 
-::: theorem thm:gmr-faber-manteuffel (Faber và Manteuffel) {lean="none: the statement is about recurrences of a given length for every starting vector, which the text defines only informally"}
+::: theorem thm:gmr-faber-manteuffel (Faber và Manteuffel) {lean="none: phát biểu nói về các hệ thức truy hồi có độ dài cho trước với mọi vectơ xuất phát, mà bài chỉ định nghĩa không hình thức"}
 Cho $s \ge 0$. Xét các bước lặp cực tiểu hóa sai số trong chuẩn của $\langle \cdot , \cdot \rangle$ trên $x_0 + \mathcal{K}_k(A, r_0)$. Chúng thỏa mãn một hệ thức truy hồi có $s + 2$ số hạng với mọi $r_0$ khi và chỉ khi $d(A) \le s + 2$ hoặc $A^{\dagger} = q(A)$ với một đa thức $q$ bậc không quá $s$.
 :::
 

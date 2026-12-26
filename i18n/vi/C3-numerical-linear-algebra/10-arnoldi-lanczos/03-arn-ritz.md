@@ -39,7 +39,7 @@ Các chương trình dừng khi phần dư của mỗi cặp Ritz cần tìm nh�
 
 Mọi vectơ của $\mathcal{K}_k(A, v_1)$ có dạng $q(A) v_1$ với $q$ là một đa thức bậc nhỏ hơn $k$. Các giá trị Ritz có một mô tả bằng đa thức, và mô tả đó là cơ sở của mọi kết quả hội tụ trong chương này.
 
-::: theorem thm:arn-minimal (Đa thức đặc trưng của $H_k$ là tối ưu) {lean="none: the proof uses the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
+::: theorem thm:arn-minimal (Đa thức đặc trưng của $H_k$ là tối ưu) {lean="none: chứng minh dùng hệ thức Arnoldi, thm:arn-arnoldi-relation, cũng chưa được phát biểu"}
 Giả sử quá trình Arnoldi chạy $k$ bước mà không dừng, và cho $p_k(t) = \det(t I - H_k)$. Khi đó với mọi đa thức monic $p$ bậc $k$,
 $$ \lVert p_k(A) v_1 \rVert \le \lVert p(A) v_1 \rVert , $$
 và dấu bằng chỉ xảy ra khi $p = p_k$. Hơn nữa $p_k(A) v_1 = (h_{21} h_{32} \cdots h_{k + 1, k}) \, v_{k + 1}$.

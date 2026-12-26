@@ -22,7 +22,7 @@ Các trị riêng 1, 2.2, 3, 4.5, 6 và 7 của một ma trận đối xứng $A
 
 Các độ dịch chuyển không thể cùng lớn bằng $\lVert E \rVert$ trừ khi $E$ lớn theo chuẩn Frobenius.
 
-::: theorem thm:ept-hoffman-wielandt (Hoffman và Wielandt) {lean="none: the proof pairs the eigenvalues in decreasing order through doubly stochastic matrices, and Mathlib has no such bound for the eigenvalues of Hermitian matrices"}
+::: theorem thm:ept-hoffman-wielandt (Hoffman và Wielandt) {lean="none: chứng minh ghép cặp các giá trị riêng theo thứ tự giảm dần qua các ma trận ngẫu nhiên kép, và Mathlib không có cận như vậy cho giá trị riêng của ma trận Hermite"}
 Cho $A$ và $A + E$ Hermite. Khi đó
 $$ \sum_{k = 1}^{n} \bigl( \lambda_k(A + E) - \lambda_k(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:ept-hw}
 :::
@@ -45,7 +45,7 @@ Nó cũng cho trường hợp Frobenius của định lý Mirsky (@thm:svdc-mirs
 
 Trong thực hành, ta biết một cặp riêng xấp xỉ $(\theta, x)$, với $\lVert x \rVert = 1$, và phần dư của nó $r = A x - \theta x$. Giá trị $\theta$ tốt nhất với một $x$ cho trước là [[rayleigh-quotient|thương Rayleigh]] $\theta = x^{*} A x$, giá trị làm $r$ trực giao với $x$.
 
-::: proposition prop:ept-residual (Cận theo phần dư) {lean="none: the proof expands x in a unitary eigenbasis of a normal matrix and uses the 2-norm of the resolvent, and Mathlib has no such residual bound"}
+::: proposition prop:ept-residual (Cận theo phần dư) {lean="none: chứng minh khai triển x trong một cơ sở riêng unita của một ma trận chuẩn tắc và dùng chuẩn 2 của giải thức, và Mathlib không có cận phần dư như vậy"}
 Cho $A$ chuẩn tắc, $\lVert x \rVert = 1$, $\theta \in \mathbb{C}$ và $r = A x - \theta x$. Khi đó $A$ có một trị riêng $\lambda$ với $\lvert \lambda - \theta \rvert \le \lVert r \rVert$.
 :::
 
@@ -55,7 +55,7 @@ $E = -r x^{*}$ có chuẩn $\lVert r \rVert$ và $(A + E) x = \theta x$. Áp d�
 
 Với một ma trận không chuẩn tắc, ma trận gần đó vẫn tồn tại, nhưng trị riêng của nó có thể nằm xa các trị riêng của $A$ (@exr:ept-nonnormal). Với một ma trận Hermite, cận được cải thiện thành $\lVert r \rVert^{2}$ chia cho một khoảng cách.
 
-::: proposition prop:ept-kato-temple (Kato và Temple) {lean="none: the bound needs the expansion of x in an eigenbasis of A together with the only eigenvalue in an interval, and Mathlib has no such residual bound for Hermitian matrices"}
+::: proposition prop:ept-kato-temple (Kato và Temple) {lean="none: cận cần khai triển x trong một cơ sở riêng của A cùng với giá trị riêng duy nhất trong một khoảng, và Mathlib không có cận phần dư như vậy cho ma trận Hermite"}
 Cho $A$ Hermite, $\lVert x \rVert = 1$, $\theta = x^{*} A x$ và $r = A x - \theta x$. Cho $\alpha < \theta < \beta$, và cho $\lambda$ là trị riêng duy nhất của $A$ trong khoảng $(\alpha, \beta)$. Khi đó
 $$ \theta - \frac{\lVert r \rVert^{2}}{\beta - \theta} \le \lambda \le \theta + \frac{\lVert r \rVert^{2}}{\theta - \alpha} . $$ {#eq:ept-kato-temple}
 :::

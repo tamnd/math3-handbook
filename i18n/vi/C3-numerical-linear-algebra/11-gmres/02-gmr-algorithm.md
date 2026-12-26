@@ -22,7 +22,7 @@ $$ \begin{pmatrix} c_j & s_j \\ -s_j & c_j \end{pmatrix} , \qquad c_j^2 + s_j^2 
 Các phép quay ở bước 4. Các phần tử được tô màu là khác không. $G_1, G_2, G_3$ đã được chọn ở các bước trước và tác động lên cột cuối mới. $G_4$ tác động lên các hàng 4 và 5 (nét đứt) và đưa $h_{5, 4}$ về không. Phần tử cuối của vế phải là $\gamma_5$, và $\lvert \gamma_5 \rvert$ là chuẩn của phần dư.
 :::
 
-::: proposition prop:gmr-givens-residual (Phần dư từ các phép quay) {lean="none: the statement is about the Givens rotations of the GMRES algorithm step by step, and Mathlib has no Givens rotations and no Arnoldi process"}
+::: proposition prop:gmr-givens-residual (Phần dư từ các phép quay) {lean="none: phát biểu nói về từng bước các phép quay Givens của thuật toán GMRES, và Mathlib không có phép quay Givens, cũng không có quá trình Arnoldi"}
 Đặt $Q_k = G_k \cdots G_1$. Khi đó $Q_k \tilde{H}_k = \begin{pmatrix} R_k \\ 0 \end{pmatrix}$ với $R_k$ tam giác trên, và $Q_k \beta e_1 = (g_1, \dots, g_k, \gamma_{k + 1})^{\mathsf T}$, trong đó
 $$ g_k = c_k \gamma_k , \qquad \gamma_{k + 1} = -s_k \gamma_k . $$
 Nếu $R_k$ khả nghịch thì vectơ GMRES là $x_k = x_0 + V_k R_k^{-1} (g_1, \dots, g_k)^{\mathsf T}$ và
@@ -49,7 +49,7 @@ Vậy GMRES biết $\lVert r_k \rVert$ sau mỗi bước mà không cần lập 
 
 Hàm Go `GMRES` của `examples/C3/gmres` theo đúng các dòng này. Quá trình Arnoldi dừng khi $h_{k + 1, k} = 0$. Với GMRES đây là một sự kiện tốt.
 
-::: proposition prop:gmr-breakdown (Đổ vỡ cho nghiệm) {lean="none: the proof uses the Arnoldi relation in the case h_(k+1,k) = 0, thm:arn-arnoldi-relation, which is also not stated"}
+::: proposition prop:gmr-breakdown (Đổ vỡ cho nghiệm) {lean="none: chứng minh dùng hệ thức Arnoldi trong trường hợp h_(k+1,k) = 0, thm:arn-arnoldi-relation, cũng chưa được phát biểu"}
 Nếu $h_{k + 1, k} = 0$ thì $x_k$ là nghiệm của $A x = b$.
 :::
 

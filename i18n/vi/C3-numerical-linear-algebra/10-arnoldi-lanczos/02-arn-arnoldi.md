@@ -25,7 +25,7 @@ Cho $A$ là một ma trận thực cỡ $n \times n$ và $v \ne 0$. Mỗi bướ
 
 Hàm Go `Arnoldi` của `examples/C3/krylov` coi $h_{j + 1, j} \le 10^{-12} \lVert A v_j \rVert$ là bằng không. Các số $h_{ij}$ với $i \le j + 1$ lập thành một ma trận Hessenberg trên $\tilde{H}_k$ cỡ $(k + 1) \times k$, và $H_k$ là phần vuông của nó, gồm $k$ hàng đầu. Định lý sau là @prop:nla-arnoldi với $Q_k$ được đổi tên thành $V_k$, và với dạng của hệ thức dùng $\tilde{H}_k$.
 
-::: theorem thm:arn-arnoldi-relation (Hệ thức Arnoldi) {lean="none: the statement is about the whole run of the Arnoldi process with its stopping test, and Mathlib has no Arnoldi process"}
+::: theorem thm:arn-arnoldi-relation (Hệ thức Arnoldi) {lean="none: phát biểu nói về toàn bộ quá trình chạy của quá trình Arnoldi với phép thử dừng, và Mathlib không có quá trình Arnoldi"}
 Giả sử quá trình Arnoldi chạy $k$ bước mà không dừng. Khi đó $v_1, \dots, v_k$ là một cơ sở trực chuẩn của $\mathcal{K}_k(A, v)$, và với $V_k = [v_1 \cdots v_k]$,
 $$ A V_k = V_{k + 1} \tilde{H}_k = V_k H_k + h_{k + 1, k} \, v_{k + 1} e_k^{\mathsf T} , \qquad H_k = V_k^{\mathsf T} A V_k . $$ {#eq:arn-arnoldi}
 :::
@@ -52,7 +52,7 @@ Trong số học chính xác, Gram-Schmidt cổ điển và cải biên cho cùn
 
 Quá trình dừng ở dòng 7 khi $h_{j + 1, j} = 0$. Đây là một sự kiện may mắn.
 
-::: proposition prop:arn-breakdown (Đổ vỡ nghĩa là có một không gian con bất biến) {lean="none: the statement is about the run of the Arnoldi process and the minimal polynomial of a vector, and Mathlib has no Arnoldi process"}
+::: proposition prop:arn-breakdown (Đổ vỡ nghĩa là có một không gian con bất biến) {lean="none: phát biểu nói về quá trình chạy của quá trình Arnoldi và đa thức tối tiểu của một vectơ, và Mathlib không có quá trình Arnoldi"}
 Giả sử quá trình Arnoldi chạy $j - 1$ bước mà không dừng. Khi đó $h_{j + 1, j} = 0$ khi và chỉ khi $\mathcal{K}_j(A, v)$ bất biến dưới $A$. Điều này xảy ra đúng khi $j$ là bậc của đa thức tối tiểu của $v$, tức là đa thức monic $p$ có bậc nhỏ nhất với $p(A) v = 0$. Trong trường hợp này $A V_j = V_j H_j$, mọi trị riêng của $H_j$ là một trị riêng của $A$, và $V_j s$ là một vectơ riêng của $A$ với mọi vectơ riêng $s$ của $H_j$.
 :::
 

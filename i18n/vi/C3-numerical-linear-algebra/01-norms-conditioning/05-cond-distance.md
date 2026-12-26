@@ -14,7 +14,7 @@ Với một ma trận khả nghịch $A$ và một chuẩn toán tử, **khoản
 $$ \operatorname{dist}(A) = \min \{ \lVert \Delta A \rVert : A + \Delta A \text{ suy biến} \} , $$ {#eq:cond-distance}
 và $\operatorname{dist}(A)/\lVert A \rVert$ là khoảng cách tương đối. Giá trị nhỏ nhất tồn tại, vì các ma trận suy biến tạo thành một tập đóng, và các ma trận với $\lVert \Delta A \rVert \le \lVert A \rVert$ tạo thành một tập đóng và bị chặn, tập này chứa $\Delta A = -A$.
 
-::: theorem thm:cond-gastinel-kahan (Gastinel và Kahan) {lean="none: Mathlib has no distance to the singular matrices, and the proof builds a nearest singular matrix from dual vectors in every operator norm"}
+::: theorem thm:cond-gastinel-kahan (Gastinel và Kahan) {lean="none: Mathlib không có khoảng cách tới tập các ma trận suy biến, và chứng minh dựng một ma trận suy biến gần nhất từ các vectơ đối ngẫu trong mọi chuẩn toán tử"}
 Cho $A$ khả nghịch. Với mọi chuẩn toán tử
 $$ \operatorname{dist}(A) = \frac{1}{\lVert A^{-1} \rVert} , \qquad \frac{\operatorname{dist}(A)}{\lVert A \rVert} = \frac{1}{\kappa(A)} . $$ {#eq:cond-gastinel-kahan}
 Một ma trận suy biến gần nhất là $A + \Delta A$ với $\Delta A = -w y^* / \lVert A^{-1} \rVert$, trong đó $\lVert w \rVert = 1$, $\lVert A^{-1} w \rVert = \lVert A^{-1} \rVert$, và $y$ là một vectơ đối ngẫu của $A^{-1} w$.

@@ -30,7 +30,7 @@ Trong cả ba thứ tự, mỗi phần tử nhận các phép trừ $- l_{ik} u_
 
 Một bộ xử lý hiện đại làm số học nhanh hơn nhiều so với việc nó di chuyển dữ liệu từ bộ nhớ chính, và nó giữ dữ liệu mới dùng trong các bộ nhớ đệm, những bộ nhớ nhỏ và nhanh ở gần lõi. Một thuật toán nhanh khi nó làm nhiều flop trên mỗi số mà nó đưa vào một bộ nhớ đệm.
 
-::: definition def:luc-blocked (Thuật toán khối) {lean="none: a definition of a way to arrange the computation for the memory, with no mathematical content to state"}
+::: definition def:luc-blocked (Thuật toán khối) {lean="none: một định nghĩa về cách sắp xếp phép tính cho bộ nhớ, không có nội dung toán học để phát biểu"}
 Một **thuật toán khối** làm việc trên các khối gồm $b$ hàng hoặc cột mỗi lần, với $1 < b \ll n$, sao cho phần lớn các flop của nó là các tích ma trận của các khối. Số $b$ là cỡ khối.
 :::
 
@@ -52,7 +52,7 @@ Dạng khối thay đổi thời điểm mỗi phép trừ xảy ra, chứ khôn
 
 ## BLAS
 
-::: definition def:luc-blas (BLAS) {lean="none: a definition of a software interface, with no mathematical content to state"}
+::: definition def:luc-blas (BLAS) {lean="none: một định nghĩa về một giao diện phần mềm, không có nội dung toán học để phát biểu"}
 **BLAS**, Basic Linear Algebra Subprograms (các chương trình con đại số tuyến tính cơ bản), là một tập chuẩn các phép toán trên vectơ và ma trận, chia thành ba cấp. Cấp 1 gồm các phép toán trên vectơ, như $y \leftarrow \alpha x + y$ và $x^{\mathsf T} y$. Cấp 2 gồm các phép toán của một ma trận với các vectơ, như $y \leftarrow A x + y$, phép cập nhật $A \leftarrow A + x y^{\mathsf T}$ và phép giải $T x = b$ với một $T$ tam giác. Cấp 3 gồm các phép toán của ma trận với ma trận, như $C \leftarrow A B + C$ và phép giải $T X = B$.
 :::
 

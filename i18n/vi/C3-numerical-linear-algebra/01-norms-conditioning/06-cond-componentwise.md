@@ -47,7 +47,7 @@ Các thay đổi @eq:cond-componentwise-change cũng không thấy phép co giã
 
 Hàm $\kappa_\infty(DA)$ phụ thuộc vào $D$, và theo @eq:cond-order và @eq:cond-row-scaling nó không bao giờ nhỏ hơn $\operatorname{cond}(A)$. Bauer đã chứng minh rằng $D$ tốt nhất đạt giá trị này [@bauer1963].
 
-::: theorem thm:cond-bauer-scaling (Định lý Bauer về co giãn hàng) {lean="none: the minimum over all diagonal scalings needs the infinity norm of DA as a maximum of row sums, and Mathlib has no row scaling"}
+::: theorem thm:cond-bauer-scaling (Định lý Bauer về co giãn hàng) {lean="none: cực tiểu trên mọi phép co giãn đường chéo cần chuẩn vô cùng của DA như cực đại của các tổng hàng, và Mathlib không có phép co giãn hàng"}
 Cho $A$ khả nghịch. Với mọi ma trận đường chéo khả nghịch $D$, $\kappa_\infty(DA) \ge \operatorname{cond}(A)$. Đẳng thức xảy ra với $D = \operatorname{diag}(d_1, \dots, d_n)$ trong đó $d_i = 1/(|A| e)_i$, phép co giãn đưa mỗi hàng của $A$ về chuẩn 1 bằng 1. Vậy
 $$ \operatorname{cond}(A) = \min_D \kappa_\infty(DA) . $$ {#eq:cond-bauer}
 :::

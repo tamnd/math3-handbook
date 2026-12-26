@@ -12,7 +12,7 @@ Ma trận 5 điểm có đường chéo dương, các phần tử ngoài đườ
 
 Định lý Perron-Frobenius của A2 (@thm:man-perron-frobenius) dành cho các ma trận bất khả quy. Ta cần ba sự kiện yếu hơn cho mọi ma trận không âm.
 
-::: lemma lem:cit-nonnegative (Ma trận không âm) {lean="none: the three parts are the theorem of Perron and Frobenius for nonnegative matrices and its consequences, and Mathlib has no Perron-Frobenius theorem"}
+::: lemma lem:cit-nonnegative (Ma trận không âm) {lean="none: ba phần là định lý Perron và Frobenius cho ma trận không âm cùng các hệ quả của nó, và Mathlib không có định lý Perron-Frobenius"}
 Cho $B \ge 0$ là một ma trận vuông.
 
 1. $\rho(B)$ là một trị riêng của $B$ với một vectơ riêng $v \ge 0$, $v \ne 0$.
@@ -36,7 +36,7 @@ Một ma trận vuông thực $A$ là một **ma trận Z** nếu $a_{ij} \le 0$
 
 Mọi ma trận M là một ma trận Z. Ma trận 5 điểm là $4I - B$, trong đó $B$ có một số 1 cho mỗi cặp điểm kề nhau, và $\rho(B) = 4 \cos \pi h < 4$ theo @eq:cit-jacobi-eig. Vậy nó là một ma trận M.
 
-::: theorem thm:cit-m-matrix (Ba dạng của một ma trận M) {lean="none: the proof uses the Perron-Frobenius facts of lem:cit-nonnegative, which Mathlib does not have, and they are also not stated here"}
+::: theorem thm:cit-m-matrix (Ba dạng của một ma trận M) {lean="none: chứng minh dùng các tính chất Perron-Frobenius của lem:cit-nonnegative, mà Mathlib không có, và chúng cũng chưa được phát biểu ở đây"}
 Với một ma trận Z $A$, các điều sau tương đương.
 
 1. $A$ là một ma trận M.
@@ -56,7 +56,7 @@ Với một ma trận Z $A$, các điều sau tương đương.
 
 Điều kiện 2 là một nguyên lý cực đại rời rạc: nếu $Au = f$ và $f \ge 0$ thì $u \ge 0$. Với phương trình Poisson, một nguồn không âm cho một nghiệm không âm.
 
-::: proposition prop:cit-five-point-m (Ma trận 5 điểm) {lean="none: the proof needs the M-matrix test of thm:cit-m-matrix and the irreducibility of the 5-point matrix, and neither is stated here"}
+::: proposition prop:cit-five-point-m (Ma trận 5 điểm) {lean="none: chứng minh cần phép thử ma trận M của thm:cit-m-matrix và tính bất khả quy của ma trận năm điểm, và cả hai đều chưa được phát biểu ở đây"}
 Ma trận 5 điểm của lưới $m \times m$ là một ma trận M, và mọi phần tử của nghịch đảo của nó đều dương.
 :::
 

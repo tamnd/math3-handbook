@@ -12,7 +12,7 @@ Mọi thuật toán của tập sách này được xây từ các tích trong. 
 
 A2 đã chứng minh cận cho một tích trong được cộng từ trái sang phải (@prop:nla-dot). Thứ tự của tổng ảnh hưởng tới các hằng số, và chứng minh dưới đây theo dõi từng số hạng.
 
-::: proposition prop:bks-dot-order (Tích trong theo mọi thứ tự) {lean="none: the order of the additions is a binary tree that the text leaves informal, and the rounding model is an assumption about the hardware, as in A2"}
+::: proposition prop:bks-dot-order (Tích trong theo mọi thứ tự) {lean="none: thứ tự các phép cộng là một cây nhị phân mà bài để ở mức không hình thức, và mô hình làm tròn là một giả thiết về phần cứng, như trong A2"}
 Cho $x, y \in \mathbb{R}^n$ chứa các số của $F$ với $nu < 1$, và cho $\hat{s}$ là $s = x^{\mathsf T} y$ được tính theo mô hình chuẩn với các tích được cộng theo một thứ tự bất kỳ. Khi đó
 $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta^{(i)}) , \qquad \lvert \theta^{(i)} \rvert \le \gamma_{1 + a_i} , $$ {#eq:bks-dot-order}
 trong đó $a_i$ là số phép cộng mà số hạng $x_i y_i$ đi qua. Vậy $\lvert \hat{s} - s \rvert \le \gamma_n \lvert x \rvert^{\mathsf T} \lvert y \rvert$ với mọi thứ tự, và $\lvert \hat{s} - s \rvert \le \gamma_{\lceil \log_2 n \rceil + 1} \lvert x \rvert^{\mathsf T} \lvert y \rvert$ khi tổng được cộng theo cặp.

@@ -20,7 +20,7 @@ Chứng minh chỉ cần nhân ra (@exr:svdc-jordan-wielandt). Mệnh đề này
 
 ## Các giá trị kỳ dị có điều kiện tốt
 
-::: theorem thm:svdc-perturbation (Nhiễu của các giá trị kỳ dị) {lean="none: Mathlib has no singular values of a rectangular matrix in decreasing order, and the proof uses the minimax characterization, which Mathlib does not have"}
+::: theorem thm:svdc-perturbation (Nhiễu của các giá trị kỳ dị) {lean="none: Mathlib không có các giá trị kỳ dị của ma trận chữ nhật theo thứ tự giảm dần, và chứng minh dùng đặc trưng minimax, mà Mathlib không có"}
 Cho $A$ và $E$ là các ma trận thực cỡ $m \times n$. Với $i = 1, \dots, \min(m, n)$,
 $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:svdc-weyl}
 :::
@@ -39,7 +39,7 @@ Các giá trị kỳ dị của một ma trận $A$ cỡ $8 \times 6$ với $\si
 
 Với nhiều mục đích, một cận cho mọi thay đổi gộp lại thì tốt hơn. Nhắc lại rằng một chuẩn là [[unitarily-invariant-norm|bất biến unita]] khi $\lVert Q A Z \rVert = \lVert A \rVert$ với mọi ma trận trực giao $Q$ và $Z$.
 
-::: theorem thm:svdc-mirsky (Mirsky) {lean="none: the statement is for every unitarily invariant norm and rests on symmetric gauge functions, and Mathlib has neither these nor ordered singular values"}
+::: theorem thm:svdc-mirsky (Mirsky) {lean="none: phát biểu áp dụng cho mọi chuẩn bất biến unita và dựa trên các hàm cỡ đối xứng, và Mathlib không có các hàm này, cũng không có giá trị kỳ dị được sắp thứ tự"}
 Cho $\Sigma(A)$ là ma trận cỡ $m \times n$ có $\sigma_1(A), \dots, \sigma_p(A)$ trên đường chéo, $p = \min(m, n)$. Với mọi chuẩn bất biến unita, $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$. Với chuẩn Frobenius,
 $$ \sum_{i = 1}^{p} \bigl( \sigma_i(A + E) - \sigma_i(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:svdc-mirsky}
 :::

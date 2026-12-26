@@ -86,7 +86,7 @@ Một chuẩn trên $F^n$ là **tuyệt đối** nếu $\lVert\, |x| \,\rVert = 
 
 Các chuẩn $p$ có cả hai tính chất, và Bauer, Stoer và Witzgall đã chứng minh rằng hai tính chất này là một [@bauerstoerwitzgall1961]. Một dạng thứ ba của tính chất này, về ma trận đường chéo, là dạng mà các chương sau dùng.
 
-::: proposition prop:cond-absolute-monotone (Chuẩn tuyệt đối là đơn điệu) {lean="none: the step from absolute to monotone needs a convexity argument in each coordinate, and Mathlib has no absolute or monotone norms on F^n"}
+::: proposition prop:cond-absolute-monotone (Chuẩn tuyệt đối là đơn điệu) {lean="none: bước từ chuẩn tuyệt đối sang chuẩn đơn điệu cần một lập luận lồi theo từng tọa độ, và Mathlib không có chuẩn tuyệt đối hay chuẩn đơn điệu trên F^n"}
 Với một chuẩn trên $F^n$, các điều sau là tương đương.
 
 1. Chuẩn là đơn điệu.

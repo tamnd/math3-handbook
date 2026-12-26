@@ -46,7 +46,7 @@ Thứ tự tự nhiên theo từng hàng của lưới cũng là thứ tự nh�
 
 ## Hệ thức của Young
 
-::: theorem thm:cit-young (Young) {lean="none: the proof compares the characteristic polynomials of the SOR and Jacobi matrices through the scaling of def:cit-consistently-ordered, a long determinant computation that is not done here"}
+::: theorem thm:cit-young (Young) {lean="none: chứng minh so sánh đa thức đặc trưng của ma trận SOR và ma trận Jacobi qua phép co giãn của def:cit-consistently-ordered, một phép tính định thức dài chưa được làm ở đây"}
 Cho $A$ được sắp thứ tự nhất quán và $\omega \ne 0$. Một số $\lambda \ne 0$ là một trị riêng của $G_\omega$ khi và chỉ khi
 $$ (\lambda + \omega - 1)^{2} = \lambda \, \omega^{2} \mu^{2} $$ {#eq:cit-young}
 với một trị riêng $\mu$ nào đó của $G_J$.
@@ -60,7 +60,7 @@ $$ \det(\lambda I - G_\omega) = \prod_{i=1}^{n} (\lambda + \omega - 1 - \omega s
 Do đó $\lambda$ là một trị riêng của $G_\omega$ khi và chỉ khi $\lambda + \omega - 1 = \omega s \mu$ với một trị riêng $\mu$ của $G_J$. Vì $-\mu$ là một trị riêng mỗi khi $\mu$ là trị riêng, điều này tương đương với @eq:cit-young.
 :::
 
-::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel và Jacobi) {lean="none: it is the case omega = 1 of the theorem of Young, thm:cit-young, which is also not stated"}
+::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel và Jacobi) {lean="none: đây là trường hợp omega = 1 của định lý Young, thm:cit-young, cũng chưa được phát biểu"}
 Nếu $A$ được sắp thứ tự nhất quán thì $\rho(G_{GS}) = \rho(G_J)^{2}$.
 :::
 
@@ -72,7 +72,7 @@ Vậy với một ma trận sắp thứ tự nhất quán, Gauss-Seidel cần m�
 
 ## Tham số tốt nhất
 
-::: theorem thm:cit-best-omega (Tham số SOR tốt nhất) {lean="none: it rests on the theorem of Young, thm:cit-young, which is also not stated, and on a study of the roots of a quadratic for each eigenvalue of the Jacobi matrix"}
+::: theorem thm:cit-best-omega (Tham số SOR tốt nhất) {lean="none: kết quả dựa trên định lý Young, thm:cit-young, cũng chưa được phát biểu, và trên việc khảo sát nghiệm của một phương trình bậc hai cho mỗi giá trị riêng của ma trận Jacobi"}
 Cho $A$ được sắp thứ tự nhất quán, các trị riêng của $G_J$ là số thực, và $\rho_J = \rho(G_J) < 1$. Đặt
 $$ \omega_{\mathrm{opt}} = \frac{2}{1 + \sqrt{1 - \rho_J^{2}}} . $$ {#eq:cit-omega-opt}
 Với $0 < \omega < 2$,

@@ -20,7 +20,7 @@ Lanczos thuần trong dấu phẩy động với $A = \operatorname{diag}(1, \do
 
 Paige đã phân tích các đại lượng được tính. Hằng số $c$ dưới đây tăng chậm theo $n$ và $k$, và ta bỏ qua các số hạng cấp $\varepsilon_{\mathrm{mach}}^{2}$.
 
-::: theorem thm:arn-paige (Paige) {lean="none: a statement about rounding errors in floating point with an unspecified constant c, and the book has no model of floating point in Lean"}
+::: theorem thm:arn-paige (Paige) {lean="none: một phát biểu về sai số làm tròn trong dấu phẩy động với một hằng số c không xác định, và cuốn sách không có mô hình dấu phẩy động trong Lean"}
 Cho quá trình Lanczos của @def:arn-lanczos chạy $k$ bước trong dấu phẩy động, và cho $\alpha_j$, $\beta_j$, $v_j$ và $T_k$ là các số, các vectơ và ma trận được tính. Khi đó
 
 1. $A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} + F_k$ với $\lVert F_k \rVert \le c \, \varepsilon_{\mathrm{mach}} \lVert A \rVert$;

@@ -28,7 +28,7 @@ Với chọn trụ kiểu quân xe, trường hợp xấu nhất nằm giữa ha
 
 ## Sự tăng trưởng trong thực tế
 
-::: proposition prop:luc-growth-order (Sự tăng trưởng của ba chiến lược) {lean="none: the bounds for complete and rook pivoting rest on analyses that the text quotes without proof, and Mathlib has no elimination with pivoting"}
+::: proposition prop:luc-growth-order (Sự tăng trưởng của ba chiến lược) {lean="none: các cận cho chọn trụ toàn phần và chọn trụ kiểu quân xe dựa trên những phân tích mà bài trích dẫn không chứng minh, và Mathlib không có phép khử với chọn trụ"}
 Với mọi ma trận và mọi $k$, các hệ số nhân của cả ba chiến lược thỏa $\lvert l_{ik} \rvert \le 1$, nên khối đang xử lý nhiều nhất nhân đôi phần tử lớn nhất của nó ở mỗi bước và $\rho_n \le 2^{n - 1}$. Chọn trụ toàn phần thỏa @eq:luc-complete-bound, và chọn trụ kiểu quân xe thỏa $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$.
 :::
 

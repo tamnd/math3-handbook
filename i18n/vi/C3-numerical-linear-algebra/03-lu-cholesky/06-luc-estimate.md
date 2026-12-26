@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cận của @thm:dls-wilkinson chỉ trở thành một cận sai số cho $\hat{x}$ thông qua số điều kiện, $\kappa_1(A) = \lVert A \rVert_1 \lVert A^{-1} \rVert_1$. Chuẩn $\lVert A \rVert_1$ là tổng cột lớn nhất của $\lvert A \rvert$ (@sec:cond-matrix-norms) và tốn $n^{2}$ phép toán. Chuẩn của nghịch đảo khó hơn. Tính $A^{-1}$ từ các nhân tử tốn khoảng $\frac{4}{3} n^{3}$ flop, gấp đôi phép phân tích, chỉ để biết một số mà chỉ bậc độ lớn của nó là quan trọng.
 
-::: definition def:luc-condition-estimator (Bộ ước lượng số điều kiện) {lean="none: an informal definition, since within a modest factor in practice is not a mathematical condition"}
+::: definition def:luc-condition-estimator (Bộ ước lượng số điều kiện) {lean="none: một định nghĩa không hình thức, vì nằm trong một hệ số vừa phải trong thực hành không phải là một điều kiện toán học"}
 Một **bộ ước lượng số điều kiện** là một thuật toán tính, từ một phép phân tích của $A$ và $O(n^{2})$ phép toán thêm, một số $\gamma$ với $\gamma \le \lVert A^{-1} \rVert$ mà trong thực tế sai khác $\lVert A^{-1} \rVert$ không quá một thừa số vừa phải. Ước lượng của $\kappa(A)$ khi đó là $\lVert A \rVert \gamma$.
 :::
 
@@ -34,7 +34,7 @@ Phương pháp chỉ cần các tích với $B$ và với $B^{\mathsf T}$, và n
 
 Với $B = A^{-1}$, một tích $B x$ là một phép giải với các nhân tử của $A$ và $B^{\mathsf T} \xi$ là một phép giải với các nhân tử chuyển vị, nên mỗi bước tốn khoảng $4 n^{2}$ flop. Hàm `Hager` của gói `lu` dừng sau nhiều nhất năm bước.
 
-::: theorem thm:luc-hager (Phương pháp của Hager) {lean="none: the statement is about the steps of an algorithm that the text gives in pseudocode, and Mathlib does not model it"}
+::: theorem thm:luc-hager (Phương pháp của Hager) {lean="none: phát biểu nói về các bước của một thuật toán mà bài cho bằng mã giả, và Mathlib không mô hình hóa nó"}
 Trong số học chính xác, @alg:luc-hager có các tính chất sau.
 
 1. Mọi ước lượng đều thỏa $\gamma \le \lVert B \rVert_1$.

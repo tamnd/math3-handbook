@@ -42,7 +42,7 @@ Mọi chuẩn trên một không gian hữu hạn chiều đều tương đươn
 $$ \lVert A \rVert_2 \le \lVert A \rVert_F \le \sqrt r \, \lVert A \rVert_2 . $$ {#eq:cond-two-frobenius}
 Chuẩn 2 cần các giá trị kỳ dị, còn các chuẩn 1 và $\infty$ chỉ tốn một lượt duyệt qua các phần tử. Kết quả tiếp theo chặn chuẩn đắt bằng các chuẩn rẻ.
 
-::: proposition prop:cond-two-norm-bound (Các cận cho chuẩn 2) {lean="none: Mathlib has the infinity and 2 operator norms of matrices only as separate instances, with no 1-norm and no comparison between them"}
+::: proposition prop:cond-two-norm-bound (Các cận cho chuẩn 2) {lean="none: Mathlib chỉ có chuẩn toán tử vô cùng và chuẩn toán tử 2 của ma trận như những instance riêng rẽ, không có chuẩn 1 và không có phép so sánh giữa chúng"}
 Với một ma trận $m \times n$ là $A$,
 $$ \lVert A \rVert_2^2 \le \lVert A \rVert_1 \, \lVert A \rVert_\infty , \qquad \frac{1}{\sqrt n} \lVert A \rVert_\infty \le \lVert A \rVert_2 \le \sqrt m \, \lVert A \rVert_\infty . $$ {#eq:cond-two-norm-bound}
 :::

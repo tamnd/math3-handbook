@@ -70,7 +70,7 @@ Bất đẳng thức $P(y) \le T_k(y)$ với $y \ge 1$ là trường hợp đạ
 
 ## Cận cho CG
 
-::: corollary cor:cgm-kappa-bound (Cận Chebyshev cho CG) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm and an orthonormal eigenbasis, and the CG iteration is not modelled in Lean; the value of the Chebyshev problem is thm:cgm-chebyshev-minmax"}
+::: corollary cor:cgm-kappa-bound (Cận Chebyshev cho CG) {lean="none: cận cần tính tối ưu của CG trên các đa thức trong chuẩn A và một cơ sở riêng trực chuẩn, và phép lặp CG không được mô hình hóa trong Lean; giá trị của bài toán Chebyshev là thm:cgm-chebyshev-minmax"}
 Cho $A$ đối xứng xác định dương với các trị riêng biên $\lambda_1$ và $\lambda_n$, $\kappa = \lambda_n / \lambda_1 > 1$, và $\sigma$ như trong @eq:cgm-sigma. Khi đó
 $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_A \le 2 \sigma^{k} \lVert e_0 \rVert_A . $$ {#eq:cgm-bound}
 :::

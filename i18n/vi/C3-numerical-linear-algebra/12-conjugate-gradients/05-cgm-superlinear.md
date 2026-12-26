@@ -12,7 +12,7 @@ Cận @eq:cgm-bound chỉ thấy hai đầu của phổ. CG thấy toàn bộ ph
 
 Một giá trị ngoại lai lớn tốn nhiều nhất một bước. C1 (@exr:itm-cg-cluster) đã gặp cách đếm này; ở đây ta chứng minh nó.
 
-::: theorem thm:cgm-outlier (Một giá trị ngoại lai lớn) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm, and the CG iteration is not modelled in Lean"}
+::: theorem thm:cgm-outlier (Một giá trị ngoại lai lớn) {lean="none: cận cần tính tối ưu của CG trên các đa thức trong chuẩn A, và phép lặp CG không được mô hình hóa trong Lean"}
 Giả sử các trị riêng của $A$ là $\lambda_n$ và các trị riêng khác nằm trong $[a, b]$, với $0 < a < b < \lambda_n$. Khi đó với $k \ge 1$
 $$ \frac{\lVert e_k \rVert_A}{\lVert e_0 \rVert_A} \le \frac{1}{T_{k - 1}\bigl( (b + a)/(b - a) \bigr)} \le 2 \sigma_{b/a}^{k - 1} , $$
 trong đó $\sigma_{b/a}$ là $\sigma$ của @eq:cgm-sigma với $\kappa = b/a$.
@@ -32,7 +32,7 @@ CG với trực giao hóa lại đầy đủ trên bốn ma trận đường ch�
 
 ## Các cụm
 
-::: proposition prop:cgm-cluster (Các trị riêng tụ thành cụm) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm, and the CG iteration is not modelled in Lean"}
+::: proposition prop:cgm-cluster (Các trị riêng tụ thành cụm) {lean="none: cận cần tính tối ưu của CG trên các đa thức trong chuẩn A, và phép lặp CG không được mô hình hóa trong Lean"}
 Giả sử mỗi trị riêng của $A$ thỏa $\lvert \lambda - c_i \rvert \le \delta c_i$ với một trong các tâm $c_1, \dots, c_m > 0$, trong đó $0 < \delta < 1$. Gọi $C$ là giá trị lớn nhất của $\prod_{j \ne i} \lvert 1 - \lambda / c_j \rvert$ trên các trị riêng $\lambda$ gần $c_i$ và trên mọi $i$. Khi đó $\lVert e_m \rVert_A \le C \delta \lVert e_0 \rVert_A$.
 :::
 

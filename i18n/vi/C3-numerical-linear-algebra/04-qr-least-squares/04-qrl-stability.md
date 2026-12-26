@@ -16,7 +16,7 @@ trong đó $c$ là một hằng số nguyên nhỏ mà ta không nêu giá trị
 
 ## Một phép phản xạ
 
-::: lemma lem:qrl-house-computed (Phép phản xạ được tính) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
+::: lemma lem:qrl-house-computed (Phép phản xạ được tính) {lean="none: mô hình làm tròn là một giả thiết về phần cứng, như trong A2"}
 Cho $\hat{v}$ và $\hat{\beta}$ là vectơ và số được tính cho $x \in \mathbb{R}^m$ theo @eq:bks-model. Khi đó $\hat{v} = v + \Delta v$ với $\lvert \Delta v \rvert \le \tilde{\gamma}_m \lvert v \rvert$ theo từng phần tử, và $\hat{\beta} = \beta (1 + \tilde{\theta}_m)$ với $\lvert \tilde{\theta}_m \rvert \le \tilde{\gamma}_m$.
 :::
 
@@ -26,7 +26,7 @@ Các phần tử $v_i = x_i$ với $i \ge 2$ là chính xác. Chuẩn $\lVert x 
 
 Bổ đề tiếp theo là trọng tâm của chứng minh. Nó so sánh kết quả được tính với phép phản xạ chính xác $P$ cho vectơ $x$, chứ không với $\hat{P}$ được tính, vốn không trực giao.
 
-::: lemma lem:qrl-apply-reflection (Áp dụng một phép phản xạ được tính) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
+::: lemma lem:qrl-apply-reflection (Áp dụng một phép phản xạ được tính) {lean="none: mô hình làm tròn là một giả thiết về phần cứng, như trong A2"}
 Cho $b \in \mathbb{R}^m$, và cho $\hat{y}$ là kết quả của việc tính $b - \hat{\beta} (\hat{v}^{\mathsf T} b) \hat{v}$ theo @eq:bks-model, với $\hat{v}$ và $\hat{\beta}$ như trong @lem:qrl-house-computed. Khi đó
 $$ \hat{y} = P b + f , \qquad \lVert f \rVert_2 \le \tilde{\gamma}_m \lVert b \rVert_2 . $$ {#eq:qrl-apply}
 Điều này cũng đúng khi $b = x$ và chương trình gán phần tử đầu của $\hat{y}$ bằng $\hat{\alpha}$ và các phần tử còn lại bằng 0, thay vì tính chúng.
@@ -57,7 +57,7 @@ Thừa số trực giao trong @eq:qrl-sequence không phụ thuộc vào $b$. Đ
 
 ## Định lý
 
-::: theorem thm:qrl-householder-stable (QR Householder ổn định ngược) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
+::: theorem thm:qrl-householder-stable (QR Householder ổn định ngược) {lean="none: mô hình làm tròn là một giả thiết về phần cứng, như trong A2"}
 Cho $A \in \mathbb{R}^{m \times n}$ với $m \ge n$, và cho $\hat{R}$ là thừa số tam giác trên mà @alg:qrl-householder-qr tính theo @eq:bks-model. Tồn tại một ma trận trực giao $Q \in \mathbb{R}^{m \times m}$ với
 $$ A + \Delta A = Q \begin{bmatrix} \hat{R} \\ 0 \end{bmatrix} , \qquad \lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2 \quad (j = 1, \dots, n) . $$ {#eq:qrl-householder-stable}
 Mỗi cột $\hat{q}_j$ mà chương trình tạo từ các phép phản xạ đã lưu thỏa mãn $\lVert \hat{q}_j - Q e_j \rVert_2 \le \tilde{\gamma}_{mn}$. Vậy ma trận cỡ $m \times n$ là $\hat{Q}$, gồm $n$ cột đầu, khác $n$ cột đầu của $Q$ không quá $\sqrt{n} \, \tilde{\gamma}_{mn}$ theo chuẩn Frobenius.
