@@ -20,7 +20,7 @@ Chương 2 dựng tích phân ngẫu nhiên $\int H \, dM$ trên $\mathbb{H}^2$,
 
 ## Sách khác
 
-Cuốn sách của Ioannis Karatzas và Steven Shreve chứng minh phân tích Doob-Meyer trước rồi nhận được móc từ đó [@karatzasshreve1991, Chương 1]. Cuốn sách của Daniel Revuz và Marc Yor trình bày sâu về các martingale địa phương liên tục và móc của chúng, với nhiều bài tập [@revuzyor1999, Chương IV]. Cuốn sách của Jean-François Le Gall đi theo một con đường gần với con đường ở đây, với móc nhận được từ các tổng bình phương [@legall2016, Chương 4].
+Cuốn sách của Ioannis Karatzas và Steven Shreve chứng minh phân tích Doob-Meyer trước rồi nhận được móc từ đó [@karatzasshreve1991, Chapter 1]. Cuốn sách của Daniel Revuz và Marc Yor trình bày sâu về các martingale địa phương liên tục và móc của chúng, với nhiều bài tập [@revuzyor1999, Chapter IV]. Cuốn sách của Jean-François Le Gall đi theo một con đường gần với con đường ở đây, với móc nhận được từ các tổng bình phương [@legall2016, Chapter 4].
 
 ## Lean
 
