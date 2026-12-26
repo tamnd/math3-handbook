@@ -7901,7 +7901,7 @@ symbols:
       - scope: D7/12-hypergraph-containers
         meaning: 'the constant 2^{-k(k+1)} of the hypergraph container lemma'
       - scope: C9/10-learning-with-errors
-        meaning: 'the parameter 3/4 of the Lovasz condition of the LLL algorithm'
+        meaning: 'the parameter of the Lovász condition, here $\frac34$'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -8527,6 +8527,9 @@ symbols:
     meaning: the distance between two sets A and B of a metric space, the infimum of d(a, b) over a in A and b in B
     concept: metric-outer-measure
     volume: N6
+    local:
+      - scope: C9/10-learning-with-errors
+        meaning: 'the least distance from $t$ to a point of $L$'
   - latex: '\mathcal{H}^{.}'
     meaning: the s-dimensional Hausdorff measure on a metric space
     concept: hausdorff-measure
@@ -12951,6 +12954,9 @@ symbols:
     meaning: 'the i-th successive minimum of a lattice, as \lambda_i(L)'
     concept: shortest-vector-problem
     volume: C9
+    local:
+      - scope: T8/09-subspace-theorem
+        meaning: 'the successive minima of $\Pi_c(Q)$ for $\mathbb{Z}^n$'
   - latex: '\mathrm{SVP}_\gamma'
     macro: '\mathrm{SVP}_\gamma'
     meaning: 'the shortest vector problem with the approximation factor gamma'

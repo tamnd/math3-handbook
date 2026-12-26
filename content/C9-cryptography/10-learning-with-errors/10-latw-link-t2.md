@@ -2,7 +2,7 @@
 title: Lattices in number theory
 ---
 
-## The geometry of numbers in T2 {#sec:latw-link-t2 link=T2}
+## The geometry of numbers in T2 {#sec:latw-link-geometry link=T2}
 
 This section links the chapter to T2, and the rest of the book does not depend on it. Section 10.2 stated Blichfeldt's lemma and Minkowski's theorem in words. T2 proves them and uses them in number theory. Here we compare the two books and run one of T2's uses through the algorithms of Section 10.3.
 

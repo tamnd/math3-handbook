@@ -2,7 +2,7 @@
 title: The Poisson formula
 ---
 
-## The Poisson formula of N8 {#sec:latw-link-n8 link=N8}
+## The Poisson formula of N8 {#sec:latw-link-poisson link=N8}
 
 This section links the chapter to N8, and the rest of the book does not depend on it. Section 10.7 stated @eq:latw-poisson without proof. N8 proves the Poisson summation formula, first on the line and then for a lattice in $\mathbb{R}^n$ (@thm:psum-lattice). Here we derive @eq:latw-poisson from it.
 

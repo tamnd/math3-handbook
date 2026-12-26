@@ -60,7 +60,7 @@ Let $L$ be a lattice of full rank in $\mathbb{R}^n$, let $0 < \varepsilon < 1$, 
 (d) Let $w \in L^*$ have $\lvert w \rvert = \lambda_1(L^*)$, and put $s = \eta_\varepsilon(L)$. The vectors $w$ and $-w$ already give $\varepsilon \ge \rho_{1/s}(L^* \setminus \{0\}) \ge 2 e^{-\pi s^2 \lambda_1(L^*)^2}$. Take logarithms and solve for $s$.
 :::
 
-Part (c) is the form that the reductions use. Take $L' $ to be a lattice $\Lambda$ and $L = q\Lambda$. Then $\Lambda / q\Lambda$ is the group $\mathbb{Z}_q^n$: a point $v = aB$ of $\Lambda$, with the basis $B$, has the class $a \bmod q$. So if $s \ge \eta_\varepsilon(q\Lambda) = q\, \eta_\varepsilon(\Lambda)$, the coefficients modulo $q$ of a sample of $D_{\Lambda, s}$ are within $\varepsilon/(1-\varepsilon)$ of uniform on $\mathbb{Z}_q^n$. This is how a lattice point becomes a column of $A$.
+Part (c) is the form that the reductions use. Take $L'$ to be a lattice $\Lambda$ and $L = q\Lambda$. Then $\Lambda / q\Lambda$ is the group $\mathbb{Z}_q^n$: a point $v = aB$ of $\Lambda$, with the basis $B$, has the class $a \bmod q$. So if $s \ge \eta_\varepsilon(q\Lambda) = q\, \eta_\varepsilon(\Lambda)$, the coefficients modulo $q$ of a sample of $D_{\Lambda, s}$ are within $\varepsilon/(1-\varepsilon)$ of uniform on $\mathbb{Z}_q^n$. This is how a lattice point becomes a column of $A$.
 
 Part (d) gives a lower bound. An upper bound in terms of the successive minima of $L$ itself is also known. Micciancio and Regev proved
 $$ \eta_\varepsilon(L) \le \sqrt{\frac{\ln(2n(1 + 1/\varepsilon))}{\pi}} \; \lambda_n(L) $$ {#eq:latw-smoothing-upper}
