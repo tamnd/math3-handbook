@@ -1,0 +1,11 @@
+key: bock1971
+type: inproceedings
+authors: [Frederick Bock]
+title: An algorithm to construct a minimum directed spanning tree in a directed network
+venue: "Developments in Operations Research, Volume 1, Proceedings of the Third Annual Israel Conference on Operations Research, Tel-Aviv 1969"
+publisher: Gordon and Breach
+year: 1971
+pages: 29-44
+url: https://zbmath.org/3373559
+open: false
+note: An algorithm for a cheapest spanning tree with directions, from a conference of July 1969.

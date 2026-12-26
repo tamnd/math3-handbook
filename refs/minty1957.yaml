@@ -1,0 +1,12 @@
+key: minty1957
+type: article
+authors: [George J. Minty]
+title: Letter to the Editor. A Comment on the Shortest-Route Problem
+journal: Operations Research
+volume: 5
+number: 5
+year: 1957
+pages: "724"
+doi: 10.1287/opre.5.5.724
+open: false
+note: A letter that proposes to build the travel network of strings and to pull two knots apart. Quoted in full in Schrijver's history of combinatorial optimization.

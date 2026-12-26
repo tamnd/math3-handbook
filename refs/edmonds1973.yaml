@@ -1,0 +1,10 @@
+key: edmonds1973
+type: inproceedings
+authors: [Jack Edmonds]
+title: Edge-disjoint branchings
+venue: "Combinatorial Algorithms (editor B. Rustin), New York"
+year: 1973
+pages: 91-96
+url: https://zbmath.org/3427360
+open: false
+note: The theorem on arborescences without a common arc.

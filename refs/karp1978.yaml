@@ -1,0 +1,12 @@
+key: karp1978
+type: article
+authors: [Richard M. Karp]
+title: A characterization of the minimum cycle mean in a digraph
+journal: Discrete Mathematics
+volume: 23
+number: 3
+year: 1978
+pages: 309-311
+doi: 10.1016/0012-365X(78)90011-0
+open: false
+note: A formula for the smallest mean cost of a cycle in a digraph.
