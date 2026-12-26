@@ -14,7 +14,7 @@ Khachiyan showed in 1979 with the ellipsoid method that linear programs with int
 
 Chapter 3 applies the chapter to routes and trees, and Chapter 6 to matchings. Chapter 7 studies the matrices $A$ for which $Ax \le b$ gives an integral polyhedron for *each* integer $b$, and general ways to find new inequalities. Chapters 8 and 9 prove total dual integrality for matroids and submodular functions. The volume C33 Integer Programming treats cutting planes and the integer hull in general.
 
-The number of steps of the ellipsoid method depends on the size of the numbers in the data. A strongly polynomial algorithm, in the sense of Section 1.3, would need a number of arithmetic steps that is bounded by a polynomial in $m$ and $n$ only. No strongly polynomial algorithm for linear programs is known in a refereed paper. A preprint of November 24, 2026 claims one [@openai2026stronglp]. We looked at its page on December 27, 2026. The claim has not been refereed, and nothing in this volume uses it.
+The number of steps of the ellipsoid method depends on the size of the numbers in the data. In a strongly polynomial algorithm, as in Section 1.3, a polynomial in $m$ and $n$ alone bounds the arithmetic steps. No strongly polynomial algorithm for linear programs is known in a refereed paper. A preprint of November 24, 2026 claims one [@openai2026stronglp]. We looked at its page on December 27, 2026. The claim has not been refereed, and nothing in this volume uses it.
 
 ## Other books
 
