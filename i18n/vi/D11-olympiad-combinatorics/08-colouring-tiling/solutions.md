@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/solutions.md
-source_hash: "fab670bb"
+source_hash: "b062d997"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,11 @@ Giả sử $a$ mảnh phủ ba ô tối và $b$ mảnh phủ một ô tối. B�
 :::
 
 ::: solution exr:tile-four-by-n
-Chương trình cho $T(4, n) = 1, 1, 5, 11, 36, 95, 281, 781, 2245, 6336, 18061$ với $n = 0, \dots, 10$. Chẳng hạn $11 + 5 \cdot 5 + 1 - 1 = 36$ và $6336 + 5 \cdot 2245 + 781 - 281 = 18061$. Nó cũng cho $T(5, 10) = 185921$, $T(6, 6) = 6728$ và $T(8, 8) = 12988816$, và tích @eq:tile-kasteleyn, tính bằng số thực dấu phẩy động rồi làm tròn, cho cùng hai số cuối.
+Với $n = 0, \dots, 10$, chương trình cho các giá trị sau của $T(4, n)$:
+
+$$ 1, 1, 5, 11, 36, 95, 281, 781, 2245, 6336, 18061 . $$
+
+Chẳng hạn $11 + 5 \cdot 5 + 1 - 1 = 36$ và $6336 + 5 \cdot 2245 + 781 - 281 = 18061$. Nó cũng cho $T(5, 10) = 185921$, $T(6, 6) = 6728$ và $T(8, 8) = 12988816$, và tích @eq:tile-kasteleyn, tính bằng số thực dấu phẩy động rồi làm tròn, cho cùng hai số cuối.
 :::
 
 ::: solution exr:tile-three-closed

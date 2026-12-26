@@ -9,7 +9,7 @@ with four irreducible factors, and neither of $2$, $3$ is an associate of $1 \pm
 ## Four ideal factors
 
 Let $P = (2, 1 + \sqrt{-5})$, $Q = (3, 1 + \sqrt{-5})$ and $Q' = (3, 1 - \sqrt{-5})$. As sets of numbers (A4, @exr:ufd-3-sqrt-minus-five),
-$$ P = \{a + b\sqrt{-5} : a \equiv b \bmod 2\}, \quad Q = \{a + b\sqrt{-5} : a \equiv b \bmod 3\}, \quad Q' = \{a + b\sqrt{-5} : a \equiv -b \bmod 3\} . $$
+$$ P = \{a + b\sqrt{-5} : a \equiv b \bmod 2\}, \;\; Q = \{a + b\sqrt{-5} : a \equiv b \bmod 3\}, \;\; Q' = \{a + b\sqrt{-5} : a \equiv -b \bmod 3\} . $$
 They have index $2$, $3$ and $3$ in $A$. So the quotients are the fields $\mathbb{F}_2$, $\mathbb{F}_3$ and $\mathbb{F}_3$, and the three ideals are maximal. By A4, @ex:ufd-ideal-factorization,
 $$ (2) = P^2, \qquad (3) = QQ', \qquad (1 + \sqrt{-5}) = PQ, \qquad (1 - \sqrt{-5}) = PQ' . $$ {#eq:dede-four-products}
 Both sides of @eq:dede-six give the same product of ideals, $(6) = P^2QQ'$. They only group it in two ways, as $(P^2)(QQ')$ and as $(PQ)(PQ')$. None of $P$, $Q$, $Q'$ is principal. The norm of a generator of $P$ would divide $N(2) = 4$ and $N(1 + \sqrt{-5}) = 6$. For $Q$ and $Q'$ it would divide $N(3) = 9$ and $6$. It is not $1$, as the ideals are not $A$. So it would be $2$ or $3$, and no element of $A$ has norm $a^2 + 5b^2$ equal to $2$ or $3$. So none of the three can appear in a factorization of numbers.

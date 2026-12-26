@@ -1,7 +1,7 @@
 ---
 title: Máy Turing và máy thanh ghi
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "c603c542"
+source_hash: "fcd56887"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Hàm Go `FromRegm` thực hiện @alg:turm-from-regm. Trên Add, nó dựng mộ
 Ngược lại, một máy thanh ghi có thể giữ băng của một máy Turing. Đánh số bảng chữ cái băng thành $\Gamma = \{ \gamma_0, \gamma_1, \dots, \gamma_{d - 1} \}$ với $\gamma_0 = \sqcup$ và $d \ge 2$, và đọc mỗi ký hiệu như chữ số của chỉ số của nó. Cắt băng tại đầu đọc. Các ô từ đầu đọc sang phải, đọc ra phía ngoài, là các chữ số trong cơ số $d$ của một số $R$, chữ số thấp nhất ở dưới đầu đọc. Các ô bên trái đầu đọc, đọc ra phía ngoài, là các chữ số của một số $L$. Vì mọi ô trừ hữu hạn ô đều trống, $L$ và $R$ là các số tự nhiên.
 
 Đầu đọc đọc chữ số $a = R \bmod d$. Viết chữ số $b$ đổi $R$ thành $R - a + b$. Một bước sang phải đưa chữ số dưới đầu đọc sang nửa bên trái, và một bước sang trái đưa chữ số đầu tiên của nửa bên trái vào dưới đầu đọc:
-$$ \text{sang phải:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \qquad \text{sang trái:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . $$ {#eq:turm-move-numbers}
+$$ \begin{aligned} &\text{sang phải:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \\ &\text{sang trái:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . \end{aligned} $$ {#eq:turm-move-numbers}
 @fig:turm-tape-as-numbers thực hiện một bước sang phải trong cơ số $3$.
 
 ::: figure fig:turm-tape-as-numbers {fig=f5-turm-tape-as-numbers width=1.0}

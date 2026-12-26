@@ -1,7 +1,7 @@
 ---
 title: Thuật toán chứng minh sự tồn tại
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "950839df"
+source_hash: "3e92fef6"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Trái: lộ trình từ một đồng xu trong mỗi hộp đến $A$ đồng xu
 Bắt đầu bằng một thao tác loại 1 trên $B_5$, rồi các thao tác loại 2 trên $B_4$, $B_3$, $B_2$ và $B_1$:
 
 $$
-(1, 1, 1, 1, 1, 1) \to (1, 1, 1, 1, 0, 3) \to (1, 1, 1, 0, 3, 0) \to (1, 1, 0, 3, 0, 0) \to (1, 0, 3, 0, 0, 0) \to (0, 3, 0, 0, 0, 0).
+\begin{aligned} (1, 1, 1, 1, 1, 1) &\to (1, 1, 1, 1, 0, 3) \to (1, 1, 1, 0, 3, 0) \\ &\to (1, 1, 0, 3, 0, 0) \to (1, 0, 3, 0, 0, 0) \to (0, 3, 0, 0, 0, 0). \end{aligned}
 $$
 
 @lem:cons-tower trên $B_2, \dots, B_5$ cho $(0, 0, P_3, 0, 0, 0) = (0, 0, 16, 0, 0, 0)$. @lem:cons-tower trên $B_3, \dots, B_6$ cho $(0, 0, 0, P_{16}, 0, 0)$.

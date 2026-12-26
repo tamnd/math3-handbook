@@ -84,7 +84,7 @@ So the samples, up to one factor, take the place of $a_J$.
 ## Filter banks
 
 The algorithm makes sense for sequences, without any functions. A pair of filters with downsampling, together with a pair for the way back, is a **filter bank**. When does it return every signal exactly? Let the analysis filters be $\tilde h$, $\tilde g$ and the synthesis filters $h$, $g$, all finite, and put
-$$ a[k] = \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \quad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \quad y[n] = \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . $$ {#eq:wvlt-bank}
+$$ \begin{aligned} a[k] &= \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \qquad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \\ y[n] &= \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . \end{aligned} $$ {#eq:wvlt-bank}
 Let $m_0$, $m_1$, $\tilde m_0$, $\tilde m_1$ be the transforms of $h$, $g$, $\tilde h$, $\tilde g$, divided by $\sqrt2$.
 
 ::: proposition prop:wvlt-perfect-reconstruction (Perfect reconstruction) {lean="none: the conditions for perfect reconstruction need the filter bank with up and down sampling as maps of l^2 and their responses on the circle, which the Lean files do not develop"}

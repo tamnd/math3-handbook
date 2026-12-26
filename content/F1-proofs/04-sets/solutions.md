@@ -117,7 +117,7 @@ Conversely, suppose $A \cup B = B$, and let $x \in A$. Then $x \in A \cup B$, an
 
 ::: solution exr:sets-product-laws
 The elements of each side are ordered pairs. For a pair $(x, y)$:
-$$ (x, y) \in A \times (B \cup C) \iff x \in A \text{ and } (y \in B \text{ or } y \in C) \iff (x \in A \text{ and } y \in B) \text{ or } (x \in A \text{ and } y \in C), $$
+$$ \begin{aligned} (x, y) \in A \times (B \cup C) &\iff x \in A \text{ and } (y \in B \text{ or } y \in C) \\ &\iff (x \in A \text{ and } y \in B) \text{ or } (x \in A \text{ and } y \in C), \end{aligned} $$
 and the last statement says $(x, y) \in (A \times B) \cup (A \times C)$. The middle step is the distributive law of "and" over "or". The second law has the same proof with "and" in place of "or". In a grid, $A \times (B \cup C)$ is the set of the rows of the elements of $B \cup C$, and it is the union of the rows of $B$ and the rows of $C$.
 :::
 
