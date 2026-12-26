@@ -1,0 +1,5 @@
+title: Lattices and learning with errors
+budget: 55
+concepts: [euclidean-lattice-dual, shortest-vector-problem, closest-vector-problem, bounded-distance-decoding-problem, lll-algorithm, nearest-plane-algorithm, short-integer-solution, learning-with-errors, leftover-hash-lemma, regev-encryption, discrete-gaussian, smoothing-parameter, worst-case-reduction]
+figures: [c9-latw-bases, c9-latw-dual, c9-latw-blichfeldt, c9-latw-minkowski, c9-latw-lll, c9-latw-babai, c9-latw-lwe, c9-latw-regev, c9-latw-smoothing, c9-latw-iteration]
+sources: [peikert2016, regev2009, miccianciogoldwasser2002, katzlindell2020, bonehshoup2023, lenstralenstralovasz1982, babai1986, howgravegraham2001, ajtai1996, micciancioregev2007, peikert2009, minkowski1896, blichfeldt1914, shor1997, fips203, cassels1997]

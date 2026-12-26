@@ -5242,6 +5242,97 @@
     vi: mã hóa có xác thực
   home: C9/04-hash-functions/08-hmsg-authenticated
   prerequisites: [existential-unforgeability, semantic-security]
+# Chapter 10
+- id: euclidean-lattice-dual
+  term:
+    en: dual of a Euclidean lattice
+    vi: đối ngẫu của một dàn Euclid
+  home: C9/10-learning-with-errors/01-latw-opening
+  prerequisites: [basis, dot-product]
+- id: shortest-vector-problem
+  term:
+    en: shortest vector problem
+    vi: bài toán vectơ ngắn nhất
+  forms:
+    en: [SVP]
+  home: C9/10-learning-with-errors/02-latw-minkowski
+  prerequisites: [basis, dot-product]
+- id: closest-vector-problem
+  term:
+    en: closest vector problem
+    vi: bài toán vectơ gần nhất
+  forms:
+    en: [CVP]
+  home: C9/10-learning-with-errors/02-latw-minkowski
+  prerequisites: [basis, dot-product]
+- id: bounded-distance-decoding-problem
+  term:
+    en: bounded distance decoding problem
+    vi: bài toán giải mã khoảng cách bị chặn
+  home: C9/10-learning-with-errors/02-latw-minkowski
+  prerequisites: [closest-vector-problem]
+- id: lll-algorithm
+  term:
+    en: LLL algorithm
+    vi: thuật toán LLL
+  home: C9/10-learning-with-errors/03-latw-lll
+  prerequisites: [gram-schmidt, shortest-vector-problem]
+- id: nearest-plane-algorithm
+  term:
+    en: nearest plane algorithm
+    vi: thuật toán mặt phẳng gần nhất
+  home: C9/10-learning-with-errors/03-latw-lll
+  prerequisites: [gram-schmidt, closest-vector-problem]
+- id: short-integer-solution
+  term:
+    en: short integer solution problem
+    vi: bài toán nghiệm nguyên ngắn
+  forms:
+    en: [SIS problem]
+  home: C9/10-learning-with-errors/04-latw-sis
+  prerequisites: [matrix, shortest-vector-problem]
+- id: learning-with-errors
+  term:
+    en: learning with errors
+    vi: học với lỗi
+  forms:
+    en: [LWE problem]
+  home: C9/10-learning-with-errors/05-latw-lwe
+  prerequisites: [matrix, distinguisher, gaussian-elimination]
+- id: leftover-hash-lemma
+  term:
+    en: leftover hash lemma
+    vi: bổ đề băm phần dư
+  home: C9/10-learning-with-errors/06-latw-regev
+  prerequisites: [total-variation-distance]
+- id: regev-encryption
+  term:
+    en: Regev's encryption scheme
+    vi: hệ mã hóa Regev
+  home: C9/10-learning-with-errors/06-latw-regev
+  prerequisites: [learning-with-errors, leftover-hash-lemma, public-key]
+- id: discrete-gaussian
+  term:
+    en: discrete Gaussian
+    vi: phân phối Gauss rời rạc
+  forms:
+    en: [discrete Gaussians]
+  home: C9/10-learning-with-errors/07-latw-gaussian
+  prerequisites: [normal-distribution]
+- id: smoothing-parameter
+  term:
+    en: smoothing parameter
+    vi: tham số làm trơn
+  home: C9/10-learning-with-errors/07-latw-gaussian
+  prerequisites: [discrete-gaussian, euclidean-lattice-dual]
+- id: worst-case-reduction
+  term:
+    en: worst-case to average-case reduction
+    vi: phép quy dẫn từ trường hợp xấu nhất về trường hợp trung bình
+  forms:
+    en: [worst-case to average-case reductions]
+  home: C9/10-learning-with-errors/08-latw-worst-case
+  prerequisites: [learning-with-errors, smoothing-parameter, security-reduction]
 - id: averaging-principle
   term:
     en: averaging principle
