@@ -9,6 +9,9 @@ The **exponential function** $\exp : \mathbb{R} \to \mathbb{R}$ is
 $$ \exp x = \sum_{n=0}^\infty \frac{x^n}{n!} = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-exp-series}
 :::
 
+::: lean def:exp
+:::
+
 The series converges absolutely for every $x$. For $x = 0$ it is $1 + 0 + 0 + \cdots = 1$. For $x \ne 0$, the terms $a_n = |x|^n/n!$ have the ratio $a_{n+1}/a_n = |x|/(n + 1) \to 0$, so $\sum a_n$ converges by @thm:ratio-test. So $\exp$ is defined on all of $\mathbb{R}$, and $\exp 0 = 1$.
 
 The partial sums $P_n(x) = \sum_{k=0}^n x^k/k!$ are polynomials. @fig:elem-exp-partial-sums shows how they close in on $\exp$. Near 0 a few terms are enough. Far from 0 we need many, because the terms $|x|^k/k!$ first grow and only start to fall when $k > |x|$.
@@ -51,6 +54,9 @@ Many facts follow from @eq:elem-exp-add and nothing else.
 4. For $n \ge 0$ this is induction on $n$ with @thm:exp-add. For $n < 0$ use part 1.
 :::
 
+::: lean prop:elem-exp-positive
+:::
+
 ## The value at 1 is e
 
 Chapter 3 defined Euler's number as $e = \lim (1 + 1/n)^n$ (@def:euler-number). The series gives the same number, and much faster.
@@ -67,6 +73,9 @@ Each factor $1 - j/n$ lies in $[0, 1]$, so $e_n \le \sum_{k=0}^n 1/k! \le \exp 1
 For the other direction fix $m$. For $n \ge m$, drop the terms with $k > m$ from @eq:elem-en-binomial; they are at least 0. So
 $$ e_n \ge \sum_{k=0}^m \frac{1}{k!} \Bigl(1 - \frac1n\Bigr) \cdots \Bigl(1 - \frac{k - 1}{n}\Bigr) . $$
 The right side is a finite sum, and each factor tends to 1 as $n \to \infty$. By @thm:limit-algebra, and since limits keep non-strict inequalities, $e \ge \sum_{k=0}^m 1/k!$. This holds for every $m$, so $e \ge \exp 1$.
+:::
+
+::: lean prop:elem-exp-one
 :::
 
 The partial sums of $\sum 1/k!$ approach $e$ fast. The sum up to $k = 5$ is $2.716667$, with error $1.6 \times 10^{-3}$; up to $k = 10$ it is $2.7182818011$, with error $2.7 \times 10^{-8}$; up to $k = 14$ the error is $8.2 \times 10^{-13}$. Compare $e_{1000} = 2.71692$, which has only two correct decimals.
@@ -88,6 +97,9 @@ by @prop:elem-exp-one and $e < 3$ from @eq:cpl-e-bounds. Divide by $|h|$: $|(\ex
 $$ \frac{\exp(x + h) - \exp x}{h} = \exp x \cdot \frac{\exp h - 1}{h} \to \exp x . $$
 :::
 
+::: lean thm:exp-derivative
+:::
+
 The same result follows from @thm:power-series-differentiable of Chapter 15, which differentiates a power series term by term: the derivative of $\sum x^n/n!$ is $\sum n x^{n-1}/n! = \sum x^{n-1}/(n-1)!$, the same series. The direct proof above shows the idea in one case. Since a differentiable function is continuous, $\exp$ is continuous.
 
 ::: proposition prop:elem-exp-image (The image of exp)
@@ -96,6 +108,9 @@ $\exp x \to \infty$ as $x \to \infty$, and $\exp x \to 0$ as $x \to -\infty$. Th
 
 ::: proof
 $\exp x \ge 1 + x$ gives the first limit, and $\exp x = 1/\exp(-x)$ gives the second. The image is an interval by @cor:int-image-interval, it lies in $(0, \infty)$, and it contains numbers as large and as close to 0 as we like. So it is $(0, \infty)$.
+:::
+
+::: lean prop:elem-exp-image
 :::
 
 ::: check chk:elem-exp

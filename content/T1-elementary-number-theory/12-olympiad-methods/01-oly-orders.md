@@ -25,6 +25,9 @@ If $n \geq 1$ and $n \mid 2^n - 1$, then $n = 1$.
 Suppose $n > 1$, and let $p$ be the least prime factor of $n$. Then $p \mid 2^n - 1$, so $p$ is odd. Part 2 of @prop:oly-order-divides gives $p \mid 2 - 1 = 1$, which is false.
 :::
 
+::: lean prop:oly-n-divides-2n
+:::
+
 The same proof shows that if $n > 1$ divides $a^n - 1$, then the least prime factor of $n$ divides $a - 1$.
 
 ## Prime factors of $a^n + 1$

@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất
 source: content/N1-calculus/17-differential-equations/06-ode-picard.md
-source_hash: "3337c029"
+source_hash: "96ffaf16"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Vế phải $3y^{2/3}$ liên tục, nhưng gần $y = 0$ nó tăng quá nhanh kh
 ::: definition def:lipschitz (Điều kiện Lipschitz)
 Cho $D \subseteq \mathbb{R}^2$. Một hàm $f : D \to \mathbb{R}$ thỏa mãn một **điều kiện Lipschitz** theo $y$ trên $D$ với hằng số $L \ge 0$ nếu
 $$ |f(x, y) - f(x, z)| \le L\, |y - z| \quad\text{với mọi } (x, y), (x, z) \in D . $$
+:::
+
+::: lean def:lipschitz
 :::
 
 Nếu với mỗi $x$ cố định, hàm $y \mapsto f(x, y)$ khả vi với đạo hàm có độ lớn không quá $L$ thì điều kiện này đúng theo @prop:mvt-lipschitz. Vậy $f(x, y) = y - x$ thỏa mãn nó với $L = 1$ trên $\mathbb{R}^2$, và $f(x, y) = y^2$ thỏa mãn nó với $L = 2b$ trên dải $|y| \le b$, vì $|y^2 - z^2| = |y + z|\,|y - z|$. Hàm $3y^{2/3}$ không thỏa mãn nó trên bất kỳ hình chữ nhật nào chứa một điểm với $y = 0$.
@@ -81,6 +84,9 @@ và tích phân cuối bằng $M L^{n+1} (x - x_0)^{n+2}/(n + 2)!$.
 *Bước 5: không có nghiệm nào khác.* Cho $z$ là một nghiệm trên $J$; theo @def:ode-first-order đồ thị của nó nằm trong $R$. Đặt $u = |y - z|$. Theo @eq:ode-integral-equation cho $y$ và $z$ và điều kiện Lipschitz, $u(x) \le L \int_{x_0}^x u(t)\,dt$ với $x \ge x_0$ trong $J$. Bất đẳng thức Grönwall dưới đây, với $C = 0$, cho $u = 0$ ở đó. Trường hợp $x < x_0$ suy ra theo cùng cách sau phép đổi biến $x \mapsto 2x_0 - x$.
 :::
 
+::: lean thm:picard-lindelof
+:::
+
 ::: theorem thm:gronwall (Bất đẳng thức Grönwall)
 Cho $u$ liên tục và $u \ge 0$ trên $[x_0, x_1]$, và cho $C, L \ge 0$ với
 $$ u(x) \le C + L \int_{x_0}^x u(t)\,dt \quad\text{với mọi } x \in [x_0, x_1] . $$
@@ -91,6 +97,9 @@ Khi đó $u(x) \le Ce^{L(x - x_0)}$ với mọi $x \in [x_0, x_1]$.
 Đặt $U(x) = C + L \int_{x_0}^x u(t)\,dt$. Theo @thm:ftc-first, $U' = Lu \le LU$. Vậy
 $$ \big( e^{-L(x - x_0)} U(x) \big)' = e^{-L(x - x_0)} \big( U'(x) - L U(x) \big) \le 0 , $$
 và hàm $e^{-L(x - x_0)} U(x)$ giảm theo @prop:derivative-sign-monotone. Tại $x_0$ giá trị của nó là $C$. Vậy $u(x) \le U(x) \le Ce^{L(x - x_0)}$.
+:::
+
+::: lean thm:gronwall
 :::
 
 Với $C > 0$, cùng lập luận đó cho thấy nghiệm phụ thuộc liên tục vào giá trị ban đầu: hai nghiệm với $y(x_0) = y_0$ và $z(x_0) = z_0$ thỏa mãn $|y(x) - z(x)| \le |y_0 - z_0|\, e^{L|x - x_0|}$ (@exr:ode-continuous-dependence). Thừa số $e^{L|x - x_0|}$ là sự lớn dần mà @fig:ode-direction-field đã cho thấy.

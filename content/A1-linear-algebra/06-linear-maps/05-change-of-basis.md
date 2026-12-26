@@ -16,6 +16,9 @@ Let $\mathcal{B} = (\mathbf{v}_1, \dots, \mathbf{v}_n)$ and $\mathcal{B}' = (\ma
 The **change of basis matrix** from $\mathcal{B}$ to $\mathcal{B}'$ is the $n \times n$ matrix $P$ whose column $j$ is $[\mathbf{v}'_j]_{\mathcal{B}}$, the coordinates of the new basis vector $\mathbf{v}'_j$ in the old basis.
 :::
 
+::: lean def:change-of-basis-matrix
+:::
+
 The columns of $P$ describe the new basis in the old one. Comparing with @def:matrix-of-map, $P$ is the matrix of the identity map $I \colon V \to V$ with $\mathcal{B}'$ in the domain and $\mathcal{B}$ in the target: $P = [I]_{\mathcal{B}\mathcal{B}'}$. This view gives its properties at once.
 
 ::: proposition prop:change-of-coordinates (Change of coordinates)
@@ -26,6 +29,9 @@ The matrix $P$ is invertible, and $P^{-1}$ is the change of basis matrix from $\
 
 ::: proof
 @eq:matrix-coordinates for the identity map gives $[\mathbf{v}]_{\mathcal{B}} = [I]_{\mathcal{B}\mathcal{B}'}[\mathbf{v}]_{\mathcal{B}'}$, which is @eq:change-of-coordinates. Let $Q = [I]_{\mathcal{B}'\mathcal{B}}$ be the change of basis matrix back. By @thm:composition-matrix, $PQ = [I \circ I]_{\mathcal{B}\mathcal{B}} = [I]_{\mathcal{B}}$. Its column $j$ is $[\mathbf{v}_j]_{\mathcal{B}} = \mathbf{e}_j$, so $PQ$ is the identity matrix. By @thm:one-sided-inverse, $P$ is invertible with $P^{-1} = Q$.
+:::
+
+::: lean prop:change-of-coordinates
 :::
 
 The direction of the formula is easy to get wrong. The matrix $P$ is built from the new vectors written in the old basis, and it turns new coordinates into old ones. To go from old coordinates to new ones, we need $P^{-1}$.
@@ -77,6 +83,9 @@ The matrices of one operator in different bases are tied by @eq:change-of-basis.
 Two $n \times n$ matrices $A$ and $B$ are **similar** if there is an invertible $n \times n$ matrix $P$ with $B = P^{-1}AP$.
 :::
 
+::: lean def:similar
+:::
+
 So the matrices of one operator in two bases are similar. The converse holds too: if $B = P^{-1}AP$, then the columns of $P$ are a basis $\mathcal{B}'$ of $\mathbb{R}^n$ by @thm:invertible-matrix, and $B$ is the matrix of the map of $A$ in that basis. Similar matrices are the matrices of one operator, seen in different bases.
 
 ::: proposition prop:similar-equivalence (Similarity is an equivalence)
@@ -87,6 +96,9 @@ Each square matrix is similar to itself. If $A$ is similar to $B$, then $B$ is s
 First, $A = I^{-1}AI$. Second, if $B = P^{-1}AP$, then $A = PBP^{-1} = (P^{-1})^{-1}B\,P^{-1}$, with the invertible matrix $P^{-1}$. Third, if $B = P^{-1}AP$ and $C = Q^{-1}BQ$, then $C = Q^{-1}P^{-1}APQ = (PQ)^{-1}A(PQ)$, and $PQ$ is invertible.
 :::
 
+::: lean prop:similar-equivalence
+:::
+
 Since a property of the operator does not depend on the basis, it must be shared by all its matrices. The next proposition finds two such numbers. Chapter 7 adds the determinant, by its product rule, and Chapter 8 adds the eigenvalues.
 
 ::: proposition prop:similar-trace (Invariants of similarity)
@@ -95,6 +107,9 @@ Similar matrices have the same trace and the same rank.
 
 ::: proof
 Let $B = P^{-1}AP$. By @exr:trace-ab of Chapter 3, $\operatorname{tr}(XY) = \operatorname{tr}(YX)$ for square matrices $X$ and $Y$. With $X = P^{-1}A$ and $Y = P$ this gives $\operatorname{tr} B = \operatorname{tr}(PP^{-1}A) = \operatorname{tr} A$. For the rank, the map of $P$ is surjective, so the vectors $AP\mathbf{x}$ are all the vectors $A\mathbf{y}$, and $\operatorname{im}(AP) = \operatorname{im} A$. The map of $P^{-1}$ is injective. Restricted to the subspace $\operatorname{im} A$ it has the kernel $\{\mathbf{0}\}$, so by @thm:rank-nullity-maps its image $\operatorname{im} B$ has the same dimension as $\operatorname{im} A$.
+:::
+
+::: lean prop:similar-trace
 :::
 
 So the trace of an operator on a space of finite dimension is well defined: take the trace of its matrix in any basis. The same holds for the rank, which is $\dim \operatorname{im} T$ in any case.

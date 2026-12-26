@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-shea-averages.py in Vietnamese.
+'(a)~five words': '(a)~năm từ'
+'(b)~three bits and their sum': '(b)~ba bit và tổng của chúng'
+alt:
+  p5-shea-averages: "Hai hình với k từ 1 đến 4 trên trục hoành. Hình bên trái: đường phía trên giảm từ 0.846 xuống 0.580, và đường nét đứt phía dưới tăng từ 0.4 lên 0.580. Hình bên phải: đường phía trên bằng 1 với k = 1, 2, 3 rồi giảm xuống 0.75, và đường nét đứt phía dưới tăng từ 0 qua 0.5 và 0.667 lên 0.75."

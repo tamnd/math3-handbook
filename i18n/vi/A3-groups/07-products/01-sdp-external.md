@@ -1,7 +1,7 @@
 ---
 title: Tích trực tiếp
 source: content/A3-groups/07-products/01-sdp-external.md
-source_hash: "9c18784a"
+source_hash: "b5613ba5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cách đơn giản nhất để xây một nhóm mới từ hai nhóm cũ là ch
 Cho $G$ và $H$ là các nhóm. **Tích trực tiếp** $G \times H$ là tập các cặp $(g, h)$ với $g \in G$ và $h \in H$, với phép nhân
 $$ (g_1, h_1)(g_2, h_2) = (g_1 g_2, h_1 h_2) . $$ {#eq:sdp-direct-product}
 Tổng quát hơn, tích trực tiếp $G_1 \times \dots \times G_k$ là tập các bộ $k$ phần tử với phép nhân lấy ở từng vị trí.
+:::
+
+::: lean def:sdp-direct-product
 :::
 
 Các tiên đề đúng ở từng vị trí. Phép nhân có tính kết hợp vì nó có tính kết hợp ở mỗi vị trí. Phần tử đơn vị là $(e, e)$, và nghịch đảo của $(g, h)$ là $(g^{-1}, h^{-1})$. Nếu $G$ và $H$ hữu hạn, thì $|G \times H| = |G| \cdot |H|$. Nhóm $G \times H$ là abel khi và chỉ khi $G$ và $H$ là abel. Khi các nhóm được viết bằng phép cộng, như $\mathbb{Z}/3$ và $\mathbb{Z}/4$, tích của các cặp là một tổng: $(a_1, b_1) + (a_2, b_2) = (a_1 + a_2, b_1 + b_2)$.
@@ -38,6 +41,9 @@ Cho $g \in G$ có cấp $m$ và $h \in H$ có cấp $n$. Khi đó $(g, h)$ có c
 
 ::: proof
 Theo @prop:grp-order-divides, $g^k = e$ khi và chỉ khi $m \mid k$, và $h^k = e$ khi và chỉ khi $n \mid k$. Vậy $(g, h)^k = (e, e)$ khi và chỉ khi $k$ là một bội chung của $m$ và $n$. Số $k \geq 1$ nhỏ nhất như vậy là $\operatorname{lcm}(m, n)$.
+:::
+
+::: lean prop:sdp-order-lcm
 :::
 
 Trong $\mathbb{Z}/3 \times \mathbb{Z}/4$, phần tử $(1, 1)$ có cấp $\operatorname{lcm}(3, 4) = 12$, bằng cấp của nhóm. Vậy $(1, 1)$ sinh ra nhóm, và $\mathbb{Z}/3 \times \mathbb{Z}/4$ là cyclic. Khung bên phải của @fig:sdp-torus-grid ghi bội $k \cdot (1, 1) = (k \bmod 3, k \bmod 4)$ vào ô của nó. Trong $\mathbb{Z}/2 \times \mathbb{Z}/4$ mọi phần tử có cấp 1, 2 hoặc 4, vì lcm của hai ước của 4 chia hết 4. Vậy nhóm cấp 8 này không cyclic. @fig:sdp-crt-diagonal cho thấy hai trường hợp cạnh nhau.

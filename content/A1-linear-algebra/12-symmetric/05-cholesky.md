@@ -8,6 +8,9 @@ The proof of @thm:positive-definite-tests found $A = LDL^{\mathsf T}$ with posit
 A **Cholesky factorization** of a square matrix $A$ is a factorization $A = LL^{\mathsf T}$ in which $L$ is lower triangular with positive entries on its diagonal.
 :::
 
+::: lean def:cholesky-factorization
+:::
+
 ::: theorem thm:cholesky (Cholesky factorization)
 A real symmetric matrix has a Cholesky factorization if and only if it is positive definite, and then the factorization is unique.
 :::

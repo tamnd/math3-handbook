@@ -41,6 +41,9 @@ The block that ends at $2^j$ has $2^{j-1}$ terms, and the smallest of them is $1
 The partial sums increase, since all terms are positive. Given any bound $M$, pick $k$ with $1 + k/2 > M$; then $s_n \ge s_{2^k} > M$ for all $n \ge 2^k$. So $s_n \to \infty$.
 :::
 
+::: lean prop:harmonic-diverges
+:::
+
 The proof gives a lower bound that grows like the number of doublings of $n$. The same grouping from above gives an upper bound: the block that starts at $2^{j-1}$ has $2^{j-1}$ terms, each at most $1/2^{j-1}$, so each such block is at most 1. Together, $s_n$ grows like $\log_2 n$ up to a factor between $\tfrac12$ and 1.
 
 @fig:ser-harmonic-integral gives a sharper comparison. It uses the natural logarithm, which this book defines in Chapter 16; here it serves only as an example.
@@ -66,6 +69,9 @@ $$ |a_{n+1} + a_{n+2} + \dots + a_m| < \varepsilon \quad\text{for all } m > n \g
 
 ::: proof
 The sum in the bars is $s_m - s_n$. So the condition says that $(s_n)$ is a Cauchy sequence (@def:cauchy-sequence), and by @thm:cauchy-criterion this holds exactly when $(s_n)$ converges.
+:::
+
+::: lean prop:ser-cauchy
 :::
 
 The criterion says that a convergent series has small blocks far out, of any length. The harmonic series fails it: the block from $n + 1$ to $2n$ has $n$ terms, each at least $1/(2n)$, so it is at least $\tfrac12$ for every $n$. This is the proof of @prop:harmonic-diverges in one line. With $m = n + 1$ the criterion gives $|a_{n+1}| < \varepsilon$ for $n \ge N$, which is @prop:ser-terms-to-zero again.

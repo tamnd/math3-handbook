@@ -1,13 +1,16 @@
 ---
 title: Các phương pháp
 source: content/T1-elementary-number-theory/09-diophantine/01-dio-methods.md
-source_hash: "998dcbfc"
+source_hash: "dbeb2f2e"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:dio-diophantine (Phương trình Diophantus)
 Một **phương trình Diophantus** là một phương trình $f(x_1, \dots, x_n) = 0$, trong đó $f$ là một đa thức có hệ số nguyên, cùng với yêu cầu rằng các ẩn là số nguyên. Đôi khi các ẩn được yêu cầu là số hữu tỉ, và khi đó văn bản sẽ nói rõ.
+:::
+
+::: lean def:dio-diophantine
 :::
 
 Các câu hỏi luôn như nhau. Có nghiệm không? Có hữu hạn hay vô hạn nghiệm? Ta có thể liệt kê tất cả không? Một phương trình Diophantus trên các số nguyên có thể khó ngay cả với hai ẩn và bậc 3, và nói chung không có thuật toán nào quyết định được nghiệm có tồn tại hay không. Vì vậy ta tập hợp các phương pháp thường có hiệu quả.

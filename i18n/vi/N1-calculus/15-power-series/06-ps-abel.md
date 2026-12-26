@@ -1,7 +1,7 @@
 ---
 title: Định lý Abel
 source: content/N1-calculus/15-power-series/06-ps-abel.md
-source_hash: "d18dfb29"
+source_hash: "b46c2930"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,12 +72,18 @@ Với $\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$, m�
 9. nếu $\lfloor (P - E)/10^g \rfloor = \lfloor (P + E)/10^g \rfloor$ thì trả về số nguyên này; nếu không thì chạy lại với $g$ lớn hơn
 :::
 
+::: lean alg:machin
+:::
+
 ::: proposition prop:ps-machin-correct (Các chữ số là đúng)
 Nếu @alg:machin trả về một số nguyên $D$ thì $D = \lfloor 10^n \pi \rfloor$, nên $D$ là chữ số 3 theo sau là $n$ chữ số thập phân đầu tiên của $\pi$.
 :::
 
 ::: proof
 Với các số nguyên $u \ge 0$ và $b, c \ge 1$, ta có $\lfloor \lfloor u/b \rfloor / c \rfloor = \lfloor u/(bc) \rfloor$. Vậy trong vòng lặp $t = \lfloor S/m^{2k+1} \rfloor$, và số được cộng ở bước 5 là $\lfloor S/((2k + 1) m^{2k+1}) \rfloor$, tức là số hạng chính xác $S/((2k + 1) m^{2k+1})$ của $S \arctan(1/m)$ được làm tròn xuống, với sai số trong $[0, 1)$. Vòng lặp dừng khi $t = 0$, tức là khi $S/m^{2k+1} < 1$ với $k = K_m$. Các số hạng của chuỗi đan dấu và giảm, nên theo @eq:ser-alternating-bound, phần đuôi kể từ số hạng $K_m$ nhỏ hơn chính số hạng $K_m$, mà số hạng này nhỏ hơn 1. Gộp lại, $|a_m - S \arctan(1/m)| < K_m + 1$. Theo @eq:ps-machin, $S\pi = 16 S \arctan \frac15 - 4 S \arctan \frac{1}{239}$, nên $|P - S\pi| < E$. Chia cho $10^g$: số $10^n \pi$ nằm thực sự giữa $(P - E)/10^g$ và $(P + E)/10^g$. Vậy $\lfloor 10^n \pi \rfloor$ nằm giữa hai phần nguyên bằng nhau của bước 9.
+:::
+
+::: lean prop:ps-machin-correct
 :::
 
 Hàm Go `ArctanInv` là vòng lặp của các bước 3 đến 6 với các số nguyên của `math/big`.

@@ -1,7 +1,7 @@
 ---
 title: Nhóm số và nhóm ma trận
 source: content/A3-groups/01-symmetries/03-grp-examples.md
-source_hash: "bc3e1459"
+source_hash: "9dde050a"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ U(n) = \{ [a] \in \mathbb{Z}/n : \gcd(a, n) = 1 \} $$
 với tích $[a][b] = [ab]$. Các phần tử của nó là các [phần tử khả nghịch]{.idx} modulo $n$.
 :::
 
+::: lean def:grp-units-mod-n
+:::
+
 Điều kiện $\gcd(a, n) = 1$ không phụ thuộc vào phần tử đại diện $a$ của lớp. Thật vậy, nếu $a' = a + kn$ thì một ước chung của $a'$ và $n$ chia hết $a$, và điều ngược lại cũng đúng.
 
 ::: proposition prop:grp-units-group (Các phần tử khả nghịch tạo thành một nhóm)
@@ -46,6 +49,9 @@ Với $n \geq 2$, $U(n)$ là một nhóm abel cấp $\varphi(n)$, trong đó $\v
 
 ::: proof
 Theo @prop:inverse-mod-n, $U(n)$ là tập các lớp $[a]$ có nghịch đảo modulo $n$: một lớp $[x]$ với $[a][x] = [1]$. Tính đóng: nếu $[a]$ và $[b]$ có các nghịch đảo $[x]$ và $[y]$ thì $[ab][yx] = [a(by)x] = [ax] = [1]$, nên $[ab]$ có nghịch đảo và nằm trong $U(n)$. Tính kết hợp và tính giao hoán đúng vì chúng đúng cho các phần tử đại diện. Lớp $[1]$ nằm trong $U(n)$ và là phần tử đơn vị. Nghịch đảo $[x]$ của $[a]$ có nghịch đảo $[a]$, nên $[x]$ nằm trong $U(n)$. Cuối cùng, các lớp trong $U(n)$ là các lớp của những số $k$ với $1 \leq k \leq n$ và $\gcd(k, n) = 1$. Vì $n \geq 2$, bản thân số $n$ không nguyên tố cùng nhau với $n$, nên các số $k$ này phân biệt modulo $n$, và có $\varphi(n)$ số như vậy (@def:euler-phi).
+:::
+
+::: lean prop:grp-units-group
 :::
 
 Chẳng hạn $U(10) = \{1, 3, 7, 9\}$, có cấp $\varphi(10) = 4$, và $3 \cdot 7 = 21 = 1$, nên $3$ và $7$ là nghịch đảo của nhau. Với một số nguyên tố $p$, mọi lớp khác không đều khả nghịch, và $U(p)$ có cấp $p - 1$. @fig:grp-units-table cho thấy bảng của $U(15)$, có cấp $\varphi(15) = 8$.
@@ -60,6 +66,9 @@ A1 đã nhân các ma trận và tìm nghịch đảo của chúng. Các ma tr�
 
 ::: definition def:grp-general-linear (Nhóm tuyến tính tổng quát)
 Cho $F$ là một trường và $n \geq 1$. **Nhóm tuyến tính tổng quát** $\mathrm{GL}_n(F)$ là tập các ma trận khả nghịch cỡ $n \times n$ với các phần tử trong $F$, với tích ma trận.
+:::
+
+::: lean def:grp-general-linear
 :::
 
 Tích của hai ma trận khả nghịch là khả nghịch, với $(AB)^{-1} = B^{-1}A^{-1}$ (@prop:inverse-product). Tích ma trận có tính kết hợp (@prop:product-rules). Ma trận đơn vị $I_n$ là phần tử đơn vị của nhóm, và ma trận nghịch đảo $A^{-1}$ là nghịch đảo. Vậy $\mathrm{GL}_n(F)$ là một nhóm. Với $n = 1$ nó là $F^\times$, các phần tử khác không của $F$ với phép nhân. Với $n \geq 2$ nó không abel. Chẳng hạn, trên mọi trường,
@@ -96,6 +105,9 @@ Mỗi phần tử là nghịch đảo của chính nó, và tích của hai ph�
 
 ::: definition def:grp-klein-four (Nhóm bốn Klein)
 **Nhóm bốn Klein** $V_4$ là nhóm $\{e, a, b, c\}$ cấp 4 trong đó $a^2 = b^2 = c^2 = e$ và tích của hai phần tử bất kỳ trong $a$, $b$, $c$ là phần tử thứ ba.
+:::
+
+::: lean def:grp-klein-four
 :::
 
 Bảng ở trên là bảng của $V_4$, với $c = h$. Một bản sao khác là $U(8) = \{1, 3, 5, 7\}$: ở đây $3^2 = 9 = 1$, $5^2 = 25 = 1$, $7^2 = 49 = 1$, và $3 \cdot 5 = 15 = 7$. Một bản sao thứ ba là tập các ma trận đường chéo cỡ $2 \times 2$ với các phần tử $\pm 1$. Nhóm cấp 4 trong đó một phần tử duy nhất sinh ra mọi phần tử khác, như $\mathbb{Z}/4$, có một bảng khác, và @sec:grp-isomorphic làm cho sự khác biệt này trở nên chính xác.

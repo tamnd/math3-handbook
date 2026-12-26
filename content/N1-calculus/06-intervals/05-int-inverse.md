@@ -8,6 +8,9 @@ The square root undoes the square: for $x \ge 0$, $\sqrt{x^2} = x$ and $(\sqrt x
 Let $f : D \to \mathbb{R}$. The function $f$ is **strictly increasing** on $D$ when $x < y$ implies $f(x) < f(y)$ for all $x, y \in D$, and **strictly decreasing** when $x < y$ implies $f(x) > f(y)$. It is strictly monotone when it is strictly increasing or strictly decreasing.
 :::
 
+::: lean def:strictly-monotone
+:::
+
 A strictly monotone function is injective: $x \ne y$ gives $f(x) \ne f(y)$. So it has an inverse $f^{-1}$, defined on the image $f(D)$ by $f^{-1}(v) = x$ when $f(x) = v$. On the graph, the inverse exchanges the two coordinates: the point $(a, f(a))$ of the graph of $f$ is the point $(f(a), a)$ of the graph of $f^{-1}$. @fig:int-inverse shows this mirror image in the line $y = x$.
 
 ::: figure fig:int-inverse {fig=n1-monotone-inverse width=0.6}
@@ -41,6 +44,9 @@ Let $f$ be continuous and strictly increasing on an interval $I$, and let $J = f
 $J$ is an interval by @cor:int-image-interval. Let $g = f^{-1}$. If $u < v$ in $J$ and $g(u) \ge g(v)$, then $u = f(g(u)) \ge f(g(v)) = v$, because $f$ is increasing; this is false, so $g$ is strictly increasing.
 
 Let $v \in J$, $c = g(v)$ and $\varepsilon > 0$. Suppose first that $c$ is not an end of $I$. Choose $\eta$ with $0 < \eta \le \varepsilon$ and $c \pm \eta \in I$. Then $f(c - \eta) < v < f(c + \eta)$. Let $\delta$ be the smaller of $v - f(c - \eta)$ and $f(c + \eta) - v$. For $u \in J$ with $|u - v| < \delta$ we get $f(c - \eta) < u < f(c + \eta)$. Since $g$ is increasing, $c - \eta < g(u) < c + \eta$, so $|g(u) - g(v)| < \varepsilon$. If $c$ is the left end of $I$, then $v$ is the left end of $J$; use only $c + \eta$ and $\delta = f(c + \eta) - v$. The right end is the same. For a decreasing $f$, apply this to $-f$.
+:::
+
+::: lean thm:continuous-inverse
 :::
 
 ::: example ex:int-roots-inverse (Roots and logarithms)

@@ -12,6 +12,9 @@ $$ g \circ f \colon A \to C, \qquad (g \circ f)(a) = g(f(a)) . $$
 We read $g \circ f$ as "$g$ after $f$".
 :::
 
+::: lean def:composition
+:::
+
 The rule $a \mapsto g(f(a))$ is a function from $A$ to $C$: each $a$ gives one $f(a) \in B$, and this element gives one $g(f(a)) \in C$. The codomain of $f$ must be the domain of $g$, or at least a subset of it, so that $g$ can take each value of $f$. The order of the letters can surprise you at first. In $g \circ f$ the function $f$ acts first, because it stands next to the argument in $g(f(a))$.
 
 @fig:composition-chain shows a composite as arrow diagrams. In part (a) you follow an arrow of $f$ and then an arrow of $g$. In part (b) the composite has one arrow for each such path of two steps.
@@ -56,6 +59,9 @@ One function on each set does nothing.
 
 ::: definition def:fun-identity (Identity function)
 The **identity function** of a set $A$ is the function $\operatorname{id}_A \colon A \to A$ with $\operatorname{id}_A(a) = a$ for each $a \in A$.
+:::
+
+::: lean def:fun-identity
 :::
 
 Composing with an identity function changes nothing. For $f \colon A \to B$,

@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-aepr-paths.py in Vietnamese.
+alt:
+  p5-aepr-paths: "Hai mươi đường mảnh trên trục từ n = 10 đến n = 2000. Ở bên trái, các đường nằm rải rác giữa 0.15 và 1.5. Các đường đến gần nhau hơn khi n tăng, và ở bên phải tất cả nằm gần một đường nét đứt nằm ngang tại 0.469."

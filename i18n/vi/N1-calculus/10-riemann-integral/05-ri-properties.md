@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của tích phân
 source: content/N1-calculus/10-riemann-integral/05-ri-properties.md
-source_hash: "c961fa6f"
+source_hash: "a6ff8b5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Cả hai số hạng ở vế phải đều không âm, nên mỗi số hạng n
 3. Hàm $g - f$ khả tích theo phần 1 và không âm, nên mỗi tổng dưới của nó không âm, và $\int (g - f) \ge 0$. Theo phần 1, $\int g - \int f \ge 0$.
 
 4. Với mọi $x$ và $y$, $\big| |f(x)| - |f(y)| \big| \le |f(x) - f(y)|$, theo bất đẳng thức tam giác (@thm:reals-triangle). Theo @lem:ri-oscillation và nhận xét sau nó, $U(|f|, P) - L(|f|, P) \le U(f, P) - L(f, P)$ với mọi $P$. Một phân hoạch có độ chênh nhỏ cho $f$ thì cũng có độ chênh nhỏ cho $|f|$, và @thm:riemann-criterion áp dụng được.
+:::
+
+::: lean thm:integral-properties
 :::
 
 Tích của các hàm khả tích cũng khả tích. Chứng minh dùng @lem:ri-oscillation theo cùng cách đó, và nó là @exr:ri-product. Với phần 4 và phần 3, bạn sẽ chứng minh $\big| \int_a^b f \big| \le \int_a^b |f|$ trong @exr:ri-abs-integral. @fig:ri-integral-additivity minh họa phần 2.

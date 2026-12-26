@@ -24,6 +24,9 @@ $$ \lvert e_{n+1} \rvert \le C \lvert e_n \rvert^q \qquad \text{for all } n \ge 
 where for $q = 1$ we ask $C < 1$. Order 1 is **linear convergence** with the rate $C$, and order 2 is **quadratic convergence**.
 :::
 
+::: lean def:order-of-convergence
+:::
+
 ::: example ex:num-orders (Orders of convergence)
 1. $x_n = 2^{-n}$ tends to $0$ with $e_{n+1} = e_n/2$: linear, with the rate $\tfrac12$. The bounds $B_n$ of bisection behave in the same way.
 2. $x_n = 2^{-2^n}$ tends to 0 with $e_{n+1} = 2^{-2^{n+1}} = e_n^2$: quadratic, with $C = 1$. The number of correct binary digits doubles in each step.
@@ -49,6 +52,9 @@ $$ \lvert m_n - p \rvert \le \frac{b - a}{2^{n+1}} + \frac{\eta}{\mu} . $$ {#eq:
 2. @thm:intermediate-value gives a root $p$. For $x < y$ in $[a, b]$, the mean value theorem (@thm:mean-value) gives a $\xi$ between them with $\lvert f(y) - f(x) \rvert = \lvert f'(\xi) \rvert (y - x) \ge \mu (y - x)$. So $f$ is injective, and $p$ is its only root. With the $c$ of part 1,
 $$ \mu \lvert c - p \rvert \le \lvert f(c) - f(p) \rvert = \lvert f(c) \rvert \le \eta , $$
 so $\lvert c - p \rvert \le \eta/\mu$. Since $c$ and $m_n$ lie in $[a_n, b_n]$, $\lvert m_n - c \rvert \le (b - a)/2^{n+1}$, and the triangle inequality gives the bound.
+:::
+
+::: lean prop:num-bisection-rounding
 :::
 
 So bisection with rounding finds the root up to the error $\eta/\mu$, and not better. For $f(x) = x^3 - x - 1$ on $[1, 2]$ we have $f'(x) = 3x^2 - 1 \ge 2$, so $\mu = 2$. A count of the roundings in the four operations of `x*x*x - x - 1` gives the bound $\eta = 30u < 4 \cdot 10^{-15}$, with the unit roundoff $u = 2^{-53}$ of @prop:num-rounding; a test at many points of $[1, 2]$ found errors up to about $11.5u$. So the midpoints come within $2 \cdot 10^{-15}$ of $p$, and further steps do not improve this bound. Any method that only sees computed values of $f$ has the same limit.

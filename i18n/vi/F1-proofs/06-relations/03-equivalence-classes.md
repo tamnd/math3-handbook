@@ -1,7 +1,7 @@
 ---
 title: Quan hệ tương đương và lớp tương đương
 source: content/F1-proofs/06-relations/03-equivalence-classes.md
-source_hash: "a21c5495"
+source_hash: "8db165fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cửa hàng xếp tất theo màu. Với người mua, hai chiếc tất l
 
 ::: definition def:equivalence-relation (Quan hệ tương đương)
 Một **quan hệ tương đương** trên một tập $A$ là một quan hệ trên $A$ có tính phản xạ, đối xứng và bắc cầu.
+:::
+
+::: lean def:equivalence-relation
 :::
 
 Ta thường viết $a \sim b$ cho một quan hệ tương đương, và đọc là “$a$ tương đương với $b$”. Quan hệ cho biết những phần tử nào là “như nhau đối với mục đích của ta”, và nó bỏ qua các khác biệt còn lại.
@@ -48,6 +51,9 @@ Chương 9 nghiên cứu kỹ về đồng dư. Ở đây ta chỉ cần định
 Cho $\sim$ là một quan hệ tương đương trên một tập $A$, và cho $a \in A$. **Lớp tương đương** của $a$ là tập
 $$ [a] = \{x \in A : x \sim a\} $$
 gồm mọi phần tử tương đương với $a$. Mỗi phần tử của $[a]$ là một đại diện của lớp.
+:::
+
+::: lean def:equivalence-class
 :::
 
 ::: example ex:rel-classes-mod-3 (Các lớp theo môđun 3)

@@ -20,6 +20,9 @@ $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{for all } a, b \in G . $$ {#
 If there is an isomorphism from $G$ to $H$, the groups are isomorphic, written $G \cong H$.
 :::
 
+::: lean def:grp-isomorphism
+:::
+
 The product $ab$ on the left is taken in $G$, and the product on the right in $H$. If a group is written with $+$, the rule reads with $+$ on that side: for $\varphi(k) = 2^k$ above, it reads $\varphi(a + b) = \varphi(a)\varphi(b)$. In terms of tables, $\varphi$ maps the entry in the row of $a$ and the column of $b$ to the entry in the row of $\varphi(a)$ and the column of $\varphi(b)$. So an isomorphism is a renaming of the elements that turns one [[cayley-table|Cayley table]] into the other.
 
 Two more examples. The map $\mathbb{Z}/2 \to \{1, -1\}$ with $0 \mapsto 1$ and $1 \mapsto -1$ is an isomorphism to the group $\{1, -1\}$ under multiplication: $1 + 1 = 0$ goes to $(-1)(-1) = 1$. The exponential function $x \mapsto e^x$ is a bijection from $\mathbb{R}$ onto the positive reals, and $e^{a+b} = e^a e^b$. So the real numbers under addition and the positive reals under multiplication are isomorphic, and the logarithm is the inverse isomorphism. Tables of logarithms turned products into sums by this isomorphism for three centuries.
@@ -36,6 +39,9 @@ From $e_G e_G = e_G$ we get $\varphi(e_G)\varphi(e_G) = \varphi(e_G)$, and cance
 The inverse $\varphi^{-1}$ is a bijection (@thm:bijective-iff-inverse). Take $x$ and $y$ in $H$, and put $a = \varphi^{-1}(x)$ and $b = \varphi^{-1}(y)$. Then $\varphi(ab) = xy$, so $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$.
 :::
 
+::: lean prop:grp-isomorphism-basics
+:::
+
 Isomorphism behaves like equality. Each group is isomorphic to itself by the identity map. If $G \cong H$ then $H \cong G$ by the proposition. If $\varphi \colon G \to H$ and $\psi \colon H \to K$ are isomorphisms, then $\psi \circ \varphi$ is a bijection (@cor:fun-comp-bijective) and $\psi(\varphi(ab)) = \psi(\varphi(a))\,\psi(\varphi(b))$. So $\cong$ has the three properties of an [[equivalence-relation|equivalence relation]] on any set of groups.
 
 ::: proposition prop:grp-isomorphism-invariants (Invariants of isomorphism)
@@ -48,6 +54,9 @@ Let $G \cong H$. Then:
 
 ::: proof
 An isomorphism $\varphi$ is a bijection, which gives the first claim. If $G$ is abelian, take $x = \varphi(a)$ and $y = \varphi(b)$ in $H$. Then $xy = \varphi(ab) = \varphi(ba) = yx$. The same argument with $\varphi^{-1}$ gives the converse. For the third claim, $g^k = e_G$ exactly when $\varphi(g)^k = \varphi(g^k) = e_H$, since $\varphi$ is one to one and maps $e_G$ to $e_H$. So $g$ and $\varphi(g)$ have the same order, and $\varphi$ maps the elements of order $n$ in $G$ onto those of order $n$ in $H$.
+:::
+
+::: lean prop:grp-isomorphism-invariants
 :::
 
 The invariants answer "are these groups different?" The groups $\mathbb{Z}/6$ and $S_3$ both have six elements, but $\mathbb{Z}/6$ is abelian and $S_3$ is not, so they are not isomorphic. The groups $\mathbb{Z}/4$ and $U(8)$ are both abelian of order 4. But $1$ has order 4 in $\mathbb{Z}/4$, and every element of $U(8)$ other than $1$ has order 2. So $U(8) \not\cong \mathbb{Z}/4$, and the Klein four-group is a second group of order 4.

@@ -29,6 +29,9 @@ $$ h(x) = \begin{cases} 2 f(x) & \text{if } x \in A, \\ 2 g(x) + 1 & \text{if } 
 Each element of $A \cup B$ gets exactly one value, since the two cases do not overlap. Let $h(x) = h(y)$. If the value is even, then $x, y \in A$ and $2f(x) = 2f(y)$, so $x = y$. If it is odd, then $x, y \in B$ and $2g(x) + 1 = 2g(y) + 1$, so $x = y$. So $h$ is injective.
 :::
 
+::: lean prop:card-union-two
+:::
+
 The proof is the winter plan for the two hotels. By induction, a union of finitely many countable sets is countable.
 
 ## Countable unions
@@ -39,6 +42,9 @@ Let $(A_k)_{k \in \mathbb{N}}$ be a family of countable sets. Then the union $\b
 
 ::: proof
 Let $U = \bigcup_{k} A_k$ and $K = \{k \in \mathbb{N} \mid A_k \neq \varnothing\}$. If $K$ is empty, then $U$ is empty and countable. Otherwise, for each $k \in K$ choose a surjective function $g_k \colon \mathbb{N} \to A_k$; one exists by @prop:countable-iff-injection. Define $G \colon K \times \mathbb{N} \to U$ by $G(k, n) = g_k(n)$. Each $x \in U$ lies in some $A_k$, so $k \in K$, and $x = g_k(n)$ for some $n$. So $G$ is surjective. The set $K \times \mathbb{N}$ is a subset of $\mathbb{N} \times \mathbb{N}$, so it is countable by @prop:card-pairing and @cor:card-subset-countable. Hence $U$ is countable by @cor:card-image-countable.
+:::
+
+::: lean prop:card-countable-union
 :::
 
 For the hotels: guest $n$ of hotel $k$ goes to the room $\pi(k, n)$. Each room gets at most one guest, and some rooms stay empty when some hotels have only a few guests.
@@ -57,6 +63,9 @@ Let $L$ be the set of all finite lists $(a_1, \dots, a_k)$ of natural numbers, o
 Let $p_1 = 2$, $p_2 = 3$, $p_3 = 5, \dots$ be the primes in increasing order. Send the list $(a_1, \dots, a_k)$ to
 $$ c(a_1, \dots, a_k) = p_1^{a_1 + 1} \, p_2^{a_2 + 1} \cdots p_k^{a_k + 1} , $$
 and the empty list to $c() = 1$. Suppose that two lists have the same value $N$. By the fundamental theorem of arithmetic (@thm:fundamental-theorem-arithmetic), $N$ has only one factorization into primes. The length of the list is the number of primes that divide $N$, which are $p_1, \dots, p_k$, since each exponent $a_i + 1$ is at least 1. The entry $a_i$ is one less than the exponent of $p_i$. So the two lists are equal, and $c$ is injective. Hence $L$ is countable, and it is infinite, since the lists $(n)$ of length 1 already form a copy of $\mathbb{N}$.
+:::
+
+::: lean prop:card-finite-sequences
 :::
 
 For example $c(2, 0, 1) = 2^3 \cdot 3^1 \cdot 5^2 = 600$, and the number $90 = 2 \cdot 3^2 \cdot 5$ is $c(0, 1, 0)$. The number $10 = 2 \cdot 5$ is not a value of $c$, since 3 does not divide it, and that is allowed: $c$ is injective, not surjective. The exponents are $a_i + 1$ and not $a_i$ so that a zero entry still leaves its prime in the factorization, and the lists $(1)$ and $(1, 0)$ get different numbers, $4$ and $12$.
