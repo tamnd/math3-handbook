@@ -1,0 +1,11 @@
+key: fritz2020
+type: article
+authors: [Tobias Fritz]
+title: A synthetic approach to Markov kernels, conditional independence and theorems on sufficient statistics
+journal: Advances in Mathematics
+volume: 370
+year: 2020
+pages: '107239'
+doi: 10.1016/j.aim.2020.107239
+open: true
+note: Defines Markov categories (Definition 2.1) and proves theorems of statistics in them. Free on arXiv as 1908.07021.
