@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Một vật vị nhóm tác động lên các môđun (@def:hpfm-module), và các hàm tử monoidal lỏng giữ các vị nhóm và các môđun (@prop:hpfm-lax-monoid).
-- Mỗi ánh xạ trong $\mathsf{Ord}$ là một tổng của các tích lặp. Vậy một vị nhóm trong một phạm trù monoidal chặt cũng chính là một hàm tử monoidal chặt từ $\mathsf{Ord}$ (@thm:hpfm-universal-monoid).
+- Mỗi ánh xạ trong $\mathsf{Ord}$ là một tổng của các tích lặp. Vậy một vị nhóm trong một phạm trù monoidal ngặt cũng chính là một hàm tử monoidal ngặt từ $\mathsf{Ord}$ (@thm:hpfm-universal-monoid).
 - Một đối vị nhóm là một vị nhóm lật ngược. Trong một phạm trù có các tích hữu hạn, mỗi vật có đúng một cấu trúc đối vị nhóm (@prop:hpfm-set-comonoid). Trong không gian vectơ, đối vị nhóm là đối đại số.
 - Các ánh xạ từ một đối vị nhóm đến một vị nhóm lập thành một vị nhóm với tích chập (@prop:hpfm-convolution). Các phần tử kiểu nhóm khác nhau thì độc lập tuyến tính (@prop:hpfm-grouplike).
 - Trong một song đại số, $\Delta$ và $\varepsilon$ là các đồng cấu đại số, hay cũng thế, $\mu$ và $\eta$ là các cấu xạ đối đại số (@prop:hpfm-bialgebra).
