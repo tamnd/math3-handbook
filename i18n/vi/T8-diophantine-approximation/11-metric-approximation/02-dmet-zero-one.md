@@ -1,7 +1,7 @@
 ---
 title: "Không hoặc một"
 source: content/T8-diophantine-approximation/11-metric-approximation/02-dmet-zero-one.md
-source_hash: "914b090a"
+source_hash: "486affee"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Cho $x$ là một điểm mật độ của $E$, và cho $\varepsilon > 0$. Nế
 Ánh xạ $x \mapsto 3x$ và một khoảng có độ dài $3^{-2}$ mà một tập $E$ (màu đậm) lấp đầy, trừ một khe hở nhỏ. Hai bước của ánh xạ kéo giãn khoảng này ra toàn bộ đường tròn. Khe hở vẫn chiếm cùng một tỉ lệ.
 :::
 
-::: theorem thm:dmet-gallagher (Gallagher) {lean="AddCircle.addWellApproximable_ae_empty_or_univ"}
+::: theorem thm:dmet-gallagher (Gallagher) {lean="none: Mathlib có định lý này trên đường tròn cho các bán kính tiến đến 0, là AddCircle.addWellApproximable_ae_empty_or_univ; chưa có liên kết"}
 Với mọi $\psi \geq 0$, độ đo của $W(\psi)$ là $0$ hoặc $1$.
 :::
 

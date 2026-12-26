@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dmet-duffin-schaeffer
-1. Với $q = r$, hiệu $k = 0$ xuất hiện, ở $\varphi(q)$ cặp có $a = b$. Các giao của chúng có độ đo toàn phần $\frac{2\psi(q)\varphi(q)}q$, và số này không bị chặn bởi một bội của $\psi(q)^2$.
+1. Với $q = r$, hiệu $k = 0$ xuất hiện, ở $\varphi(q)$ cặp có $a = b$. Các giao của chúng có tổng độ đo là $\frac{2\psi(q)\varphi(q)}q$, và số này không bị chặn bởi một bội của $\psi(q)^2$.
 2. $S_Q = \frac Q2$ và $D_Q = \frac{Q^2}2$, nên bổ đề cho $\operatorname{leb}(E) \geq \frac12$. Đây là giá trị chính xác.
 3. Đúng khi và chỉ khi $c \leq \frac12$. Ta có $\frac{\varphi(q)}q = \frac12$ với các lũy thừa $q \geq 2$ của $2$. Nếu tổng của $\psi$ phân kỳ, thì số hạng $q = 1$ không giúp được gì cho một $c$ lớn hơn.
 :::

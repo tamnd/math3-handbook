@@ -39,7 +39,7 @@ Gọi $I(z)$ là tích phân trong @eq:dsun-pade-integral. Đây là một chu�
 
 (3) Vế trái bằng $E_rU_{r+1} - E_{r+1}U_r$. Đây là một đa thức có bậc không quá $2r+1$ và, theo (1), nó bắt đầu từ $z^{2r+1}$. Hệ số của $z^{2r+1}$ trong nó là $e_rU_{r+1}(0) = e_r\binom{2r+2}{r+1}$.
 
-(4) Số $3^kk!\binom{r+1/3}{k} = \prod_{i=0}^{k-1}(3r+1-3i)$ là tích của $k$ số hạng của một cấp số cộng có công sai $-3$. Với một số nguyên tố $p \neq 3$, cứ $p^e$ số hạng liên tiếp thì có một bội của $p^e$, nên tích này có ít nhất nhiều thừa số $p$ như $k!$. Vậy $3^{k+v_3(k!)}\binom{r+1/3}{k}$ là một số nguyên, và tương tự với $3^{j+v_3(j!)}\binom{-1/3}{j}$. Điều này cho khẳng định, vì $v_3(k!) + v_3(j!) \leq v_3((k+j)!)$.
+(4) Số $3^kk!\binom{r+1/3}{k} = \prod_{i=0}^{k-1}(3r+1-3i)$ là tích của $k$ số hạng của một cấp số cộng có công sai $-3$. Với một số nguyên tố $p \neq 3$, cứ $p^e$ số hạng liên tiếp thì có một bội của $p^e$, nên số thừa số $p$ của tích này ít nhất bằng số thừa số $p$ của $k!$. Vậy $3^{k+v_3(k!)}\binom{r+1/3}{k}$ là một số nguyên, và tương tự với $3^{j+v_3(j!)}\binom{-1/3}{j}$. Điều này cho khẳng định, vì $v_3(k!) + v_3(j!) \leq v_3((k+j)!)$.
 :::
 
 ## Cận của Baker cho căn bậc ba của 2

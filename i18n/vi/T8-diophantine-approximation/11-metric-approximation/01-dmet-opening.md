@@ -1,7 +1,7 @@
 ---
 title: "Cá cược về một số ngẫu nhiên"
 source: content/T8-diophantine-approximation/11-metric-approximation/01-dmet-opening.md
-source_hash: "c5a0da64"
+source_hash: "be069ed7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Với $\psi(q) > \frac12$, chúng có thể chồng lên nhau, và khi đó vế
 Các tập $A_q$ với $3 \leq q \leq 12$, mỗi $q$ một hàng. Trái: $\psi(q) = \frac1{q\log q}$. Phải: $\psi(q) = \frac1{q(\log q)^2}$. Một số thắng cược nếu đường thẳng đứng của nó gặp vô hạn hàng tại một khoảng.
 :::
 
-::: proposition prop:dmet-convergence (Nửa hội tụ) {lean="MeasureTheory.measure_limsup_atTop_eq_zero"}
+::: proposition prop:dmet-convergence (Nửa hội tụ) {lean="none: Mathlib có bổ đề Borel-Cantelli thứ nhất, cơ sở của mệnh đề này, là MeasureTheory.measure_limsup_atTop_eq_zero; chưa có liên kết"}
 Nếu $\sum_q \psi(q)\frac{\varphi(q)}q < \infty$ thì $\operatorname{leb}(W(\psi)) = 0$.
 :::
 
