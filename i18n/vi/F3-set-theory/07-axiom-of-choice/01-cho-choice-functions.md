@@ -1,7 +1,7 @@
 ---
 title: Hàm chọn
 source: content/F3-set-theory/07-axiom-of-choice/01-cho-choice-functions.md
-source_hash: "14f9c69c"
+source_hash: "93ccbb46"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Tiên đề chọn (@def:zfc-choice) nói rằng mỗi tập gồm các tập kh
 Một họ năm tập khác rỗng $X_1, \dots, X_5$ và một hàm chọn $f$. Điểm $f(X_i)$, được tô màu, là điểm mà $f$ chọn từ $X_i$.
 :::
 
-::: proposition prop:cho-forms (Các dạng của tiên đề chọn)
+::: proposition prop:cho-forms (Các dạng của tiên đề chọn) {lean="none: Lean luôn có tiên đề chọn, nên một sự tương đương trên ZF không có dạng trong Lean, và mỗi dạng là một định lý của Lean"}
 Trên ZF, các mệnh đề sau tương đương.
 
 1. Mỗi tập gồm các tập khác rỗng có một hàm chọn.
@@ -38,9 +38,6 @@ Trên ZF, các mệnh đề sau tương đương.
 3 kéo theo 4. Đặt $A = \bigcup \mathcal{F}$. Mỗi $x \in A$ nằm trong đúng một $X \in \mathcal{F}$, vì các tập rời nhau. Gọi $f(x)$ là tập $X$ đó. Khi đó $f \colon A \to \mathcal{F}$ là một toàn ánh, vì mỗi $X$ khác rỗng. Cho $g$ là một nghịch đảo phải, và cho $S$ là tập giá trị của $g$. Với $X \in \mathcal{F}$, điểm $g(X)$ thuộc $S \cap X$. Nếu $y = g(Y)$ thuộc $S \cap X$ thì $Y = f(y) = X$, nên $y = g(X)$.
 
 4 kéo theo 1. Cho $\mathcal{F}$ là một tập gồm các tập khác rỗng. Các tập $\{X\} \times X$ với $X \in \mathcal{F}$ khác rỗng và đôi một rời nhau. Cho $S$ gặp mỗi tập đó tại một cặp. Khi đó $S$ là một tập các cặp, và nó là một hàm có tập xác định $\mathcal{F}$ với $S(X) \in X$.
-:::
-
-::: lean prop:cho-forms
 :::
 
 Một tập $S$ như trong phần 4 là một tập đại diện của $\mathcal{F}$. Phần 3 là một bài tập của F1, Chương 5, nơi nó được chứng minh bằng tiên đề chọn (@exr:fun-right-inverse-choice). Chứng minh của 2 kéo theo 3 chính là bài tập đó. Theo ngôn ngữ của Chương 6, phần 2 nói rằng một tích các bản số khác không thì khác không.

@@ -133,3 +133,6 @@ example (R : Type*) [CommRing R] [IsDomain R] [UniqueFactorizationMonoid R] :
   sorry
 ```
 :::
+
+::: lean exr:intx-lean
+:::

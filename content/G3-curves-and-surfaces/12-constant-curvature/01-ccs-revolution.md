@@ -16,7 +16,7 @@ up to its sign and a constant. So a solution of @eq:ccs-profile gives a profile 
 
 A homothety $\mathbf{p} \mapsto c\,\mathbf{p}$ with $c > 0$ multiplies lengths by $c$ and the Gauss curvature by $1/c^2$. So it is enough to find the surfaces with $K = 1$, $0$ and $-1$.
 
-::: theorem thm:ccs-revolution (Surfaces of revolution with constant curvature)
+::: theorem thm:ccs-revolution (Surfaces of revolution with constant curvature) {lean="none: Lean checks only that each listed function solves the equation of the profile, not that the profile of a surface of revolution with constant curvature must be one of these functions"}
 Let $S$ be a surface of revolution whose profile $(\varphi, \psi)$ is parametrized by arc length on an interval, with $\varphi > 0$, and let $K$ be constant on $S$. After a shift of $s$ and, if needed, the change $s \mapsto -s$, the function $\varphi$ is one of the following, and $\psi$ is given by @eq:ccs-height.
 
 1. If $K = 0$, then $\varphi = as + b$ with $\lvert a \rvert \le 1$.
@@ -32,9 +32,6 @@ The solutions of @eq:ccs-profile are $as + b$ for $K = 0$, and $\lvert a \rvert 
 - If $\lvert A \rvert = \lvert B \rvert$, then $\varphi = A e^{\pm s}$ with $A > 0$. The change $s \mapsto -s$ gives $A e^{-s}$, and the shift by $\log A$ gives $e^{-s}$.
 
 The case $A = B = 0$ does not occur, since $\varphi > 0$.
-:::
-
-::: lean thm:ccs-revolution
 :::
 
 ## Curvature 1 and curvature 0

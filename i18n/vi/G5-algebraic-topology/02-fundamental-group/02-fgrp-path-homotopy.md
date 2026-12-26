@@ -1,7 +1,7 @@
 ---
 title: "Đồng luân đường"
 source: content/G5-algebraic-topology/02-fundamental-group/02-fgrp-path-homotopy.md
-source_hash: "f504e6a8"
+source_hash: "59778118"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này định nghĩa các phép biến dạng của đường đi giữ hai
 Cho $f$ và $g$ là các đường đi trong $X$ từ $x_0$ tới $x_1$. Một **đồng luân đường** từ $f$ tới $g$ là một ánh xạ $H \colon I \times I \to X$ với
 $$ H(s, 0) = f(s) , \quad H(s, 1) = g(s) , \quad H(0, t) = x_0 , \quad H(1, t) = x_1 $$
 với mọi $s, t \in I$. Khi có một đồng luân như vậy, $f$ và $g$ đồng luân đường với nhau, và ta viết $f \simeq_p g$.
+:::
+
+::: lean def:fgrp-path-homotopy
 :::
 
 Một đồng luân đường là một đồng luân tương đối với $\{ 0, 1 \}$ theo nghĩa của @def:htpy-rel. Vậy $\simeq_p$ là một quan hệ tương đương trên các đường đi từ $x_0$ tới $x_1$, theo nhận xét sau định nghĩa đó. Lớp của $f$ là lớp đường $[f]$ của nó. @fig:fgrp-path-homotopy vẽ $H$ như một hình vuông: cạnh dưới là $f$, cạnh trên là $g$, và $H$ gửi cạnh trái tới $x_0$ và cạnh phải tới $x_1$. Mỗi đường nằm ngang $t = \text{const}$ là một đường đi từ $x_0$ tới $x_1$.
@@ -38,6 +41,9 @@ Nếu $f \simeq_p f'$ và $g \simeq_p g'$, và $f(1) = g(0)$, thì $f \cdot g \s
 Cho $F$ là một đồng luân đường từ $f$ tới $f'$ và $G$ là một đồng luân đường từ $g$ tới $g'$. Đặt $H(s, t) = F(2s, t)$ với $s \le \tfrac12$ và $H(s, t) = G(2s - 1, t)$ với $s \ge \tfrac12$. Tại $s = \tfrac12$ cả hai đều cho $f(1) = g(0)$, vì $F$ và $G$ giữ cố định hai đầu. Vậy $H$ liên tục theo bổ đề dán, và nó là một đồng luân đường từ $f \cdot g$ tới $f' \cdot g'$. Ánh xạ $(s, t) \mapsto F(1 - s, t)$ là một đồng luân đường từ $\bar{f}$ tới $\bar{f'}$.
 :::
 
+::: lean lem:fgrp-product-classes
+:::
+
 Vậy tích $[f] [g] = [f \cdot g]$ và nghịch đảo $[f]^{-1} = [\bar{f}]$ của các lớp đường được định nghĩa tốt.
 
 ## Các luật nhờ phép tham số hóa lại
@@ -50,6 +56,9 @@ Cho $f$ là một đường đi và cho $\varphi \colon I \to I$ là một ánh 
 
 ::: proof
 Khoảng $I$ lồi, và $\varphi$ trùng với $\mathrm{id}_I$ tại $0$ và $1$. Theo @prop:htpy-convex, ánh xạ $(s, t) \mapsto (1 - t) \varphi(s) + t s$ là một đồng luân từ $\varphi$ tới $\mathrm{id}_I$ tương đối với $\{ 0, 1 \}$. Hợp với $f$, nó là một đồng luân đường từ $f \circ \varphi$ tới $f$.
+:::
+
+::: lean lem:fgrp-reparametrize
 :::
 
 ::: proposition prop:fgrp-path-laws (Các luật cho đường đi)
@@ -66,6 +75,9 @@ Cho $f$ là một đường đi từ $x$ tới $y$, $g$ là một đường đi 
 3. Đặt
 $$ H(s, t) = \begin{cases} f(2s(1 - t)) & 0 \le s \le \tfrac12 , \\ f((2 - 2s)(1 - t)) & \tfrac12 \le s \le 1 . \end{cases} $$
 Tại $s = \tfrac12$ cả hai đều cho $f(1 - t)$, nên $H$ liên tục. Ta có $H(s, 0) = (f \cdot \bar{f})(s)$, $H(s, 1) = x$, và $H(0, t) = H(1, t) = x$. Vậy $H$ là một đồng luân đường từ $f \cdot \bar{f}$ tới $c_x$. Tại thời điểm $t$, đường đi đi dọc $f$ tới $f(1 - t)$ rồi quay lại. Khẳng định thứ hai là khẳng định thứ nhất áp dụng cho $\bar{f}$, vì đường đảo ngược của $\bar{f}$ là $f$.
+:::
+
+::: lean prop:fgrp-path-laws
 :::
 
 @fig:fgrp-associativity vẽ đồng luân của phần 1 trong hình vuông. Cạnh dưới được chia tại $\tfrac14$ và $\tfrac12$, còn cạnh trên được chia tại $\tfrac12$ và $\tfrac34$. Trên các đoạn thẳng nối các điểm chia, đồng luân chạy qua cùng một điểm của $f$, $g$ hoặc $h$, nên hình vuông tách thành ba mảnh, mỗi mảnh cho một đường đi.

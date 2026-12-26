@@ -1,7 +1,7 @@
 ---
 title: Đường tròn
 source: content/G5-algebraic-topology/02-fundamental-group/05-fgrp-circle.md
-source_hash: "c912db2d"
+source_hash: "d327a0f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Cho $Z$ là một không gian liên thông và cho $u, v \colon Z \to \mathbb{R}
 Với mỗi $z$, $p(u(z)) = p(v(z))$, nên $u(z) - v(z)$ là một số nguyên. Cho $n$ là giá trị của nó tại một điểm $z_0$. Tập mà trên đó $u - v = n$ là nghịch ảnh của khoảng mở $(n - \frac12, n + \frac12)$ qua ánh xạ liên tục $u - v$, nên nó mở. Nó cũng là nghịch ảnh của đoạn đóng $[n - \frac12, n + \frac12]$, nên nó đóng. Nó khác rỗng, nên theo @prop:tcon-clopen nó là $Z$.
 :::
 
+::: lean lem:fgrp-unique-lift
+:::
+
 Ta nâng các ánh xạ của hình vuông trước, trên một lưới các hình vuông nhỏ. Các đường đi khi đó là một trường hợp riêng.
 
 ::: proposition prop:fgrp-homotopy-lifting (Nâng đồng luân)
@@ -40,6 +43,9 @@ Các tập $F^{-1}(U_+)$ và $F^{-1}(U_-)$ tạo thành một phủ mở của h
 Cho $A$ là hợp của các hình vuông đã xong, với một phép nâng $\tilde{F}$ trên $A$ liên tục và có $\tilde{F}(0, 0) = \tilde{x}_0$. Cho $S = S_{ij}$ là hình vuông tiếp theo, với $F(S) \subseteq U$, trong đó $U$ là $U_+$ hoặc $U_-$. Tập $S \cap A$ là cạnh dưới của $S$, cạnh trái, hoặc hợp của chúng, nên nó liên thông. Ảnh của nó qua $\tilde{F}$ liên thông và nằm trong $p^{-1}(U)$, nên nó nằm trong một trong các khoảng mở rời nhau, chẳng hạn $J$. Với hình vuông đầu tiên, $A$ rỗng, và $J$ là khoảng chứa $\tilde{x}_0$. Cho $\ell_J \colon U \to J$ là nghịch đảo của $p$ trên $J$, và đặt $\tilde{F} = \ell_J \circ F$ trên $S$. Trên $S \cap A$ các giá trị cũ và mới là các phép nâng của cùng một điểm trong $J$, và $p$ đơn ánh trên $J$, nên chúng trùng nhau. Cả $A$ và $S$ đều đóng, nên theo @thm:tmap-pasting $\tilde{F}$ liên tục trên $A \cup S$. Sau $N^2$ bước $\tilde{F}$ được định nghĩa trên toàn bộ hình vuông.
 :::
 
+::: lean prop:fgrp-homotopy-lifting
+:::
+
 ::: figure fig:fgrp-lifting-square {fig=g5-fgrp-lifting-square width=0.9}
 Nâng đồng luân trên một lưới. (a) Hình vuông $I \times I$ được cắt thành $4 \times 4$ hình vuông nhỏ, đánh số theo thứ tự nâng. Các hình vuông tô bóng đã xong. Hình vuông $7$, tức $S_{21}$, là hình tiếp theo, và các cạnh dưới và trái của nó đã được nâng. (b) $F$ ánh xạ $S_{21}$ vào cung $U_+$. Phía trên $U_+$ đường thẳng tách thành các khoảng rời nhau, và phép nâng của hình vuông đi vào khoảng chứa phép nâng của các cạnh dưới và trái của nó.
 :::
@@ -52,10 +58,16 @@ Cho $f \colon I \to S^1$ là một đường đi và cho $\tilde{x}_0 \in \mathb
 Đặt $F(s, t) = f(s)$, một ánh xạ $I \times I \to S^1$ với $F(0, 0) = p(\tilde{x}_0)$. Theo @prop:fgrp-homotopy-lifting nó có một phép nâng $\tilde{F}$ với $\tilde{F}(0, 0) = \tilde{x}_0$. Khi đó $\tilde{f}(s) = \tilde{F}(s, 0)$ là một phép nâng của $f$ với $\tilde{f}(0) = \tilde{x}_0$. Nó là phép nâng duy nhất, theo @lem:fgrp-unique-lift, vì $I$ liên thông.
 :::
 
+::: lean prop:fgrp-path-lifting
+:::
+
 ## Bậc
 
 ::: definition def:fgrp-loop-degree (Bậc của một vòng trong đường tròn)
 Cho $f$ là một vòng trong $S^1$ và $\tilde{f}$ là một phép nâng của $f$. **Bậc của một vòng** $f$ trong đường tròn là $\deg f = \tilde{f}(1) - \tilde{f}(0)$.
+:::
+
+::: lean def:fgrp-loop-degree
 :::
 
 Số $\deg f$ là một số nguyên, vì $p(\tilde{f}(1)) = f(1) = f(0) = p(\tilde{f}(0))$. Nó không phụ thuộc vào phép nâng, vì hai phép nâng sai khác nhau một hằng số (@lem:fgrp-unique-lift). Với các vòng của @eq:fgrp-omega, $s \mapsto n s$ là một phép nâng của $\omega_n$, nên $\deg \omega_n = n$. Vòng của @fig:fgrp-helix có bậc $2$.
@@ -76,6 +88,9 @@ Quy tắc $[f] \mapsto \deg f$ là một đẳng cấu $\deg \colon \pi_1(S^1, (
 
 ::: proof
 Một đồng luân đường giữa các vòng tại $(1, 0)$ thỏa điều kiện của @lem:fgrp-degree-homotopy. Vậy $\deg$ được định nghĩa tốt trên các lớp. Cho $f$ và $g$ là các vòng tại $(1, 0)$, với các phép nâng $\tilde{f}$ và $\tilde{g}$ bắt đầu tại $0$. Khi đó $\tilde{f}(1) = \deg f$ là một số nguyên, và đường đi bằng $\tilde{f}(2s)$ với $s \le \frac12$ và bằng $\deg f + \tilde{g}(2s - 1)$ với $s \ge \frac12$ liên tục và nâng $f \cdot g$, vì $p(\deg f + x) = p(x)$. Nó kết thúc tại $\deg f + \deg g$, nên $\deg$ là một đồng cấu. Nó toàn ánh, vì $\deg \omega_n = n$. Cho $\deg f = 0$. Khi đó $\tilde{f}$ là một vòng tại $0$ trong $\mathbb{R}$, và $H(s, t) = (1 - t) \tilde{f}(s)$ là một đồng luân đường từ $\tilde{f}$ đến vòng hằng. Vậy $p \circ H$ là một đồng luân đường từ $f$ đến $c_{(1, 0)}$, và hạt nhân tầm thường.
+:::
+
+::: lean thm:fgrp-circle
 :::
 
 Theo @thm:fgrp-basepoint nhóm tại mỗi điểm của đường tròn là $\mathbb{Z}$, nên $S^1$ không đơn liên. Theo @cor:fgrp-contractible nó không co rút được, điều này giải quyết một khẳng định của Chương 1. Vậy các chữ hình tròn của @ex:htpy-letters, như O, không co rút được, và ánh xạ đồng nhất của $S^1$ không đồng luân không. Phép co rút xuyên tâm $x \mapsto x / |x|$ là một tương đương đồng luân từ $\mathbb{R}^2 \setminus \{ 0 \}$ đến $S^1$ (@prop:htpy-punctured-space), nên $\pi_1(\mathbb{R}^2 \setminus \{ 0 \}) \cong \mathbb{Z}$. Với một vòng $\gamma$ trong $\mathbb{R}^2 \setminus \{ 0 \}$ ta gọi $\deg(\gamma / |\gamma|)$ là bậc của $\gamma$ quanh $0$, viết là $\deg \gamma$.

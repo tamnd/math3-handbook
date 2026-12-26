@@ -6,7 +6,7 @@ Let $q = (q^1, \dots, q^n)$ and $p = (p_1, \dots, p_n)$ be natural coordinates o
 
 ## Maps that keep the form
 
-::: definition def:cano-canonical-transformation (Canonical transformation)
+::: definition def:cano-canonical-transformation (Canonical transformation) {lean="none: math3-lean has this definition for symplectic manifolds that are open sets of vector spaces, not yet for all symplectic manifolds"}
 Let $(N, \omega)$ and $(\bar{N}, \bar\omega)$ be symplectic manifolds (@def:dfm-symplectic-form) of the same dimension $2n$. A smooth map $\Phi \colon N \to \bar{N}$ is a **canonical transformation**, or a canonical map, if
 $$ \Phi^*\bar\omega = \omega . $$ {#eq:cano-canonical}
 :::
@@ -15,7 +15,7 @@ This is the meaning of the word in this chapter. Some books also allow $\Phi^*\b
 
 A canonical map is a [[local-diffeomorphism|local diffeomorphism]]. Indeed, if $d\Phi_z(v) = 0$, then $\omega_z(v, w) = \bar\omega(d\Phi_z v, d\Phi_z w) = 0$ for all $w$, and so $v = 0$. But it need not be injective, as @ex:cano-polar will show. Compositions of canonical maps are canonical, and so is the inverse of a canonical diffeomorphism, since $(\Psi \circ \Phi)^* = \Phi^*\Psi^*$.
 
-::: definition def:cano-canonical-coordinates (Canonical coordinates)
+::: definition def:cano-canonical-coordinates (Canonical coordinates) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 **Canonical coordinates** on an open set $U$ of a symplectic manifold of dimension $2n$ are a chart $(q^1, \dots, q^n, p_1, \dots, p_n)$ on $U$ with $\omega = \sum_i dq^i \wedge dp_i$ on $U$.
 :::
 
@@ -58,7 +58,7 @@ The unit square (dashed) and its image under three linear canonical maps of the 
 
 ## The fields go along
 
-::: proposition prop:cano-fields (Canonical maps and Hamiltonian fields)
+::: proposition prop:cano-fields (Canonical maps and Hamiltonian fields) {lean="none: math3-lean proves this for symplectic manifolds that are open sets of vector spaces, not yet for all symplectic manifolds"}
 Let $\Phi \colon N \to \bar{N}$ be a smooth map of symplectic manifolds of the same dimension. Then $\Phi$ is canonical if and only if for every smooth $H$ on $\bar{N}$ the field $X_{H \circ \Phi}$ on $N$ is $\Phi$-related to $X_H$:
 $$ d\Phi_z\bigl( X_{H \circ \Phi}(z) \bigr) = X_H(\Phi(z)) , \qquad z \in N . $$ {#eq:cano-fields}
 :::

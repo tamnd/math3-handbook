@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/10-cup-products/exercises.md
-source_hash: "27129d5e"
+source_hash: "dc69a40f"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ example {M : Type*} [AddCommGroup M] [Module ℤ M] (x y : M) :
       -(ExteriorAlgebra.ι ℤ y * ExteriorAlgebra.ι ℤ x) := by
   sorry
 ```
+:::
+
+::: lean exr:cup-lean-square
 :::
 
 ::: exercise exr:cup-commutative-proof {level=3}

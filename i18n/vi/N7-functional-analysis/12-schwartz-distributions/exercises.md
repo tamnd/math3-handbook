@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N7-functional-analysis/12-schwartz-distributions/exercises.md
-source_hash: "ae157096"
+source_hash: "ec95494b"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ Cho $\psi$ là hàm bướu trên $\mathbb{R}$, $a_n = n \int_0^{1/n} \psi(x) \,
 
 ::: exercise exr:lcvx-lean {level=1 lean=true}
 Trong Lean với Mathlib, cho `p : Seminorm ℝ E` trên một không gian vectơ thực `E`. Chứng minh `p (x + y) ≤ p x + p y` bằng `map_add_le_add p x y`, và chứng minh `p 0 = 0`.
+:::
+
+::: lean exr:lcvx-lean
 :::

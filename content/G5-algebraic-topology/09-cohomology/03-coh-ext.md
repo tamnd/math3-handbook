@@ -12,6 +12,9 @@ $$ 0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0 $$ {#eq:coh-resolution}
 in which $F_0$ and $F_1$ are free abelian groups.
 :::
 
+::: lean def:coh-resolution
+:::
+
 For the cyclic group $\mathbb{Z}/n$ with $n \ge 1$ the sequence $0 \to \mathbb{Z} \xrightarrow{n} \mathbb{Z} \to \mathbb{Z}/n \to 0$ is a free resolution, drawn for $n = 3$ in @fig:coh-resolution.
 
 Each abelian group has a free resolution. Let $F_0$ be free on the elements of $A$, and let $q$ send each basis element to the element it names (@prop:modh-quotient-of-free). Its kernel $F_1$ is free by the next proposition, which extends @thm:fab-subgroup-free to free abelian groups of any rank.
@@ -42,10 +45,16 @@ $$ \operatorname{Ext}(A, G) = \operatorname{coker} \big( r^* \colon \operatornam
 is the **Ext group** of $A$ and $G$.
 :::
 
+::: lean def:coh-ext
+:::
+
 ::: definition def:coh-tor (The group Tor)
 For a free resolution $0 \to F_1 \xrightarrow{r} F_0 \to A \to 0$ and an abelian group $G$, the group
 $$ \operatorname{Tor}(A, G) = \ker \big( r \otimes 1 \colon F_1 \otimes G \to F_0 \otimes G \big) $$ {#eq:coh-tor}
 is the **Tor group** of $A$ and $G$.
+:::
+
+::: lean def:coh-tor
 :::
 
 The sequence $0 \to \operatorname{Hom}(A, G) \to \operatorname{Hom}(F_0, G) \to \operatorname{Hom}(F_1, G)$ is exact: a map on $F_0$ that kills $r(F_1)$ is a map on $A$. The map $r^*$ need not be onto, and $\operatorname{Ext}$ is its failure to be onto. In the same way $F_1 \otimes G \to F_0 \otimes G \to A \otimes G \to 0$ is exact by @lem:coh-right-exact, and $\operatorname{Tor}$ is the failure of $r \otimes 1$ to be injective.

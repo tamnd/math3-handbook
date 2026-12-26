@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/05-lagm-energy.md
-source_hash: "8f299d69"
+source_hash: "53fed447"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 1 đã chứng minh rằng $T + U$ là hằng số khi các lực có m
 
 ## Hàm năng lượng
 
-::: definition def:lagm-energy-function (Hàm năng lượng)
+::: definition def:lagm-energy-function (Hàm năng lượng) {lean="none: math3-lean có định nghĩa này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Hàm năng lượng của một Lagrangian $L$ là hàm $E$ trên $TQ$ (hoặc trên $TQ \times J$) với
 $$ E(q, v, t) = \sum_{i=1}^n v^i\frac{\partial L}{\partial v^i}(q, v, t) - L(q, v, t) $$ {#eq:lagm-energy}
 trong mỗi bản đồ tự nhiên.
@@ -18,7 +18,7 @@ trong mỗi bản đồ tự nhiên.
 
 Tổng là đạo hàm của $s \mapsto L(p, sv, t)$ tại $s = 1$. Trong đó không có tọa độ nào, nên $E$ là cùng một hàm trong mọi bản đồ.
 
-::: theorem thm:lagm-energy (Sự bảo toàn năng lượng)
+::: theorem thm:lagm-energy (Sự bảo toàn năng lượng) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Dọc theo mỗi chuyển động của $(Q, L)$,
 $$ \frac{d}{dt}E(q, q', t) = -\frac{\partial L}{\partial t}(q, q', t) . $$ {#eq:lagm-energy-rate}
 Vậy nếu $L$ không phụ thuộc vào $t$, thì $E$ là hằng số dọc theo mỗi chuyển động. Nếu thêm nữa ma trận $W$ khả nghịch trên $TQ$, thì $E$ là một [[first-integral|tích phân đầu]] của trường $Z$ của @prop:lagm-second-order-field.

@@ -18,6 +18,9 @@ A *polygon* with $k \ge 2$ edges is the closed disc $D^2$ with $k$ marked points
 A **word of a polygon** is a word $w = x_1^{\varepsilon_1} \cdots x_k^{\varepsilon_k}$ with $k \ge 2$ and $\varepsilon_i = \pm 1$, in which each letter occurs exactly twice. More generally, a *family of words* is a finite list of such words, each of length at least $2$, in which each letter occurs exactly twice in all. The *surface* $X_w$ of $w$ is the polygon with $k$ edges labelled by $w$, with the edges of each letter glued so that their arrows match. For a family, take one polygon for each word and glue in the same way.
 :::
 
+::: lean def:cw-polygon-word
+:::
+
 We glue two edges by the map that is linear in the angle. A pair of edges with the same letter has two possible types. The pair is *twisted* if the letter occurs twice with the same exponent, as $x \ldots x$, and *untwisted* if it occurs as $x \ldots x^{-1}$. A word is *orientable* if all its pairs are untwisted. In the square $a b a^{-1} b^{-1}$ of the torus both pairs are untwisted. In the square $a b a b^{-1}$ the pair $a$ is twisted, and in $a b a b$ both pairs are twisted.
 
 Two words give the same surface in three trivial cases. A cyclic shift of $w$ changes only the marked vertex. The inverse word $w^{-1}$ is the same polygon read clockwise, so it is the polygon flipped over. A change of the names of the letters, or the exchange of $x$ and $x^{-1}$ for one letter, changes only the labels.

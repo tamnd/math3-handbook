@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G5-algebraic-topology/01-homotopy/exercises.md
-source_hash: "c4e9dacc"
+source_hash: "9bb61a20"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ import Mathlib.Analysis.InnerProductSpace.PiL2
 example (n : ℕ) : ContractibleSpace (EuclideanSpace ℝ (Fin n)) := by
   sorry
 ```
+:::
+
+::: lean exr:htpy-lean-contractible
 :::
 
 ::: exercise exr:htpy-punctured-explicit {level=2}

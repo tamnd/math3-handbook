@@ -1,7 +1,7 @@
 ---
 title: Phép co rút và phép co rút biến dạng
 source: content/G5-algebraic-topology/01-homotopy/04-htpy-retraction.md
-source_hash: "3459a24f"
+source_hash: "98dff996"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ Trong mỗi ví dụ của @sec:htpy-equivalence, một không gian co lại v�
 Cho $A \subseteq X$. Một **phép co rút lên một không gian con** $A$ là một ánh xạ $r \colon X \to A$ với $r(a) = a$ với mọi $a \in A$. Khi có một phép co rút như vậy, $A$ là một co rút của $X$.
 :::
 
+::: lean def:htpy-retraction
+:::
+
 Với phép bao hàm $i \colon A \to X$, điều kiện nói rằng $r i = \mathrm{id}_A$. Mỗi điểm của $X$ là một co rút của $X$, qua ánh xạ hằng. Mặt cầu $S^{n-1}$ là một co rút của $\mathbb{R}^n \setminus \{ 0 \}$, qua $x \mapsto x / |x|$. Mỗi đoạn đóng $[a, b]$ là một co rút của $\mathbb{R}$, qua ánh xạ gửi $x < a$ thành $a$ và $x > b$ thành $b$. Khoảng $[0, 1)$ không phải là một co rút của $\mathbb{R}$, theo mệnh đề tiếp theo.
 
 ::: proposition prop:htpy-retract-closed (Các co rút là đóng)
 Một co rút của một không gian Hausdorff là đóng.
 :::
 
+::: lean prop:htpy-retract-closed
+:::
+
 Chứng minh là @exr:htpy-retract-closed: co rút $A$ là tập các điểm $x$ với $r(x) = x$. Một câu hỏi khó hơn là $S^1$ có phải là một co rút của đĩa $D^2$ không. Chương 2 chứng tỏ rằng không, và do đó ánh xạ đồng nhất của $S^1$ không mở rộng được lên $D^2$, và nó không đồng luân không (@prop:htpy-nullhomotopic-extends).
 
 ::: definition def:htpy-deformation-retraction (Phép co rút biến dạng)
 Cho $A \subseteq X$. Một **phép co rút biến dạng** của $X$ lên $A$ là một đồng luân $H \colon X \times I \to X$ với $H_0 = \mathrm{id}_X$, $H_1(X) \subseteq A$, và $H(a, t) = a$ với mọi $a \in A$ và mọi $t$. Khi có một phép co rút biến dạng như vậy, $A$ là một co rút biến dạng của $X$.
+:::
+
+::: lean def:htpy-deformation-retraction
 :::
 
 Các điểm của $A$ giữ cố định trong suốt đồng luân, không chỉ ở cuối. Một số sách gọi đây là một phép co rút biến dạng mạnh và dùng tên ngắn hơn cho một đồng luân chỉ giữ $A$ cố định tại $t = 1$.
@@ -34,6 +43,9 @@ Nếu $H$ là một phép co rút biến dạng của $X$ lên $A$, thì $r = H_
 
 ::: proof
 $H_1$ ánh xạ $X$ vào $A$ và giữ cố định mỗi điểm của $A$, nên nó là một phép co rút và $r i = \mathrm{id}_A$. Đồng luân $H$ đi từ $\mathrm{id}_X$ đến $i r$.
+:::
+
+::: lean lem:htpy-deformation-equivalence
 :::
 
 Các chứng minh của @prop:htpy-punctured-space và @ex:htpy-mobius dựng các phép co rút biến dạng: của $\mathbb{R}^n \setminus \{ 0 \}$ lên $S^{n-1}$ và của dải Möbius lên đường tròn lõi của nó. Với không gian cái lược $P$ của @sec:htpy-equivalence, cho $H((x, y), t) = (x, (1 - 2t) y)$ với $t \le \tfrac12$, đẩy mỗi răng xuống đáy, và $H((x, y), t) = ((2 - 2t) x, 0)$ với $t \ge \tfrac12$, di chuyển đáy về $(0, 0)$. Cả hai công thức đều nằm trong $P$, trùng nhau tại $t = \tfrac12$ và giữ cố định $(0, 0)$. Vậy theo bổ đề dán, $H$ là một phép co rút biến dạng của $P$ lên $(0, 0)$, và $P$ co rút được.

@@ -22,6 +22,9 @@ Let $Z$ be a connected space and let $u, v \colon Z \to \mathbb{R}$ be two lifts
 For each $z$, $p(u(z)) = p(v(z))$, so $u(z) - v(z)$ is an integer. Let $n$ be its value at a point $z_0$. The set where $u - v = n$ is the preimage of the open interval $(n - \frac12, n + \frac12)$ under the continuous map $u - v$, so it is open. It is also the preimage of the closed interval $[n - \frac12, n + \frac12]$, so it is closed. It is not empty, so it is $Z$ by @prop:tcon-clopen.
 :::
 
+::: lean lem:fgrp-unique-lift
+:::
+
 We lift maps of the square first, on a grid of small squares. Paths are then a special case.
 
 ::: proposition prop:fgrp-homotopy-lifting (Homotopy lifting)
@@ -36,6 +39,9 @@ The sets $F^{-1}(U_+)$ and $F^{-1}(U_-)$ form an open cover of the compact squar
 Let $A$ be the union of the squares already done, with a lift $\tilde{F}$ on $A$ that is continuous and has $\tilde{F}(0, 0) = \tilde{x}_0$. Let $S = S_{ij}$ be the next square, with $F(S) \subseteq U$, where $U$ is $U_+$ or $U_-$. The set $S \cap A$ is the lower side of $S$, the left side, or their union, so it is connected. Its image under $\tilde{F}$ is connected and lies in $p^{-1}(U)$, so it lies in one of the disjoint open intervals, say $J$. For the first square, $A$ is empty, and $J$ is the interval that contains $\tilde{x}_0$. Let $\ell_J \colon U \to J$ be the inverse of $p$ on $J$, and put $\tilde{F} = \ell_J \circ F$ on $S$. On $S \cap A$ the old and the new values are lifts of the same point in $J$, and $p$ is injective on $J$, so they agree. Both $A$ and $S$ are closed, so $\tilde{F}$ is continuous on $A \cup S$ by @thm:tmap-pasting. After $N^2$ steps $\tilde{F}$ is defined on the whole square.
 :::
 
+::: lean prop:fgrp-homotopy-lifting
+:::
+
 ::: figure fig:fgrp-lifting-square {fig=g5-fgrp-lifting-square width=0.9}
 Homotopy lifting on a grid. (a) The square $I \times I$ cut into $4 \times 4$ small squares, numbered in the order of lifting. The shaded squares are done. The square $7$, which is $S_{21}$, is next, and its lower and left sides are already lifted. (b) $F$ maps $S_{21}$ into the arc $U_+$. Over $U_+$ the line falls into disjoint intervals, and the lift of the square goes into the interval that contains the lift of its lower and left sides.
 :::
@@ -48,10 +54,16 @@ Let $f \colon I \to S^1$ be a path and let $\tilde{x}_0 \in \mathbb{R}$ with $p(
 Put $F(s, t) = f(s)$, a map $I \times I \to S^1$ with $F(0, 0) = p(\tilde{x}_0)$. By @prop:fgrp-homotopy-lifting it has a lift $\tilde{F}$ with $\tilde{F}(0, 0) = \tilde{x}_0$. Then $\tilde{f}(s) = \tilde{F}(s, 0)$ is a lift of $f$ with $\tilde{f}(0) = \tilde{x}_0$. It is the only one, by @lem:fgrp-unique-lift, since $I$ is connected.
 :::
 
+::: lean prop:fgrp-path-lifting
+:::
+
 ## The degree
 
 ::: definition def:fgrp-loop-degree (Degree of a loop in the circle)
 Let $f$ be a loop in $S^1$ and $\tilde{f}$ a lift of $f$. The **degree of a loop** $f$ in the circle is $\deg f = \tilde{f}(1) - \tilde{f}(0)$.
+:::
+
+::: lean def:fgrp-loop-degree
 :::
 
 The number $\deg f$ is an integer, since $p(\tilde{f}(1)) = f(1) = f(0) = p(\tilde{f}(0))$. It does not depend on the lift, since two lifts differ by a constant (@lem:fgrp-unique-lift). For the loops of @eq:fgrp-omega, $s \mapsto n s$ is a lift of $\omega_n$, so $\deg \omega_n = n$. The loop of @fig:fgrp-helix has degree $2$.
@@ -72,6 +84,9 @@ The rule $[f] \mapsto \deg f$ is an isomorphism $\deg \colon \pi_1(S^1, (1, 0)) 
 
 ::: proof
 A path homotopy between loops at $(1, 0)$ satisfies the condition of @lem:fgrp-degree-homotopy. So $\deg$ is well defined on classes. Let $f$ and $g$ be loops at $(1, 0)$, with lifts $\tilde{f}$ and $\tilde{g}$ that start at $0$. Then $\tilde{f}(1) = \deg f$ is an integer, and the path equal to $\tilde{f}(2s)$ for $s \le \frac12$ and to $\deg f + \tilde{g}(2s - 1)$ for $s \ge \frac12$ is continuous and lifts $f \cdot g$, since $p(\deg f + x) = p(x)$. It ends at $\deg f + \deg g$, so $\deg$ is a homomorphism. It is surjective, since $\deg \omega_n = n$. Let $\deg f = 0$. Then $\tilde{f}$ is a loop at $0$ in $\mathbb{R}$, and $H(s, t) = (1 - t) \tilde{f}(s)$ is a path homotopy from $\tilde{f}$ to the constant loop. So $p \circ H$ is a path homotopy from $f$ to $c_{(1, 0)}$, and the kernel is trivial.
+:::
+
+::: lean thm:fgrp-circle
 :::
 
 By @thm:fgrp-basepoint the group at each point of the circle is $\mathbb{Z}$, so $S^1$ is not simply connected. By @cor:fgrp-contractible it is not contractible, which settles a claim of Chapter 1. So the circle letters of @ex:htpy-letters, as O, are not contractible, and the identity of $S^1$ is not nullhomotopic. The radial retraction $x \mapsto x / |x|$ is a homotopy equivalence from $\mathbb{R}^2 \setminus \{ 0 \}$ to $S^1$ (@prop:htpy-punctured-space), so $\pi_1(\mathbb{R}^2 \setminus \{ 0 \}) \cong \mathbb{Z}$. For a loop $\gamma$ in $\mathbb{R}^2 \setminus \{ 0 \}$ we call $\deg(\gamma / |\gamma|)$ the degree of $\gamma$ around $0$, written $\deg \gamma$.

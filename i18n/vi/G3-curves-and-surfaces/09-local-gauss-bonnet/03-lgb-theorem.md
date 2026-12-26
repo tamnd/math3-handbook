@@ -1,7 +1,7 @@
 ---
 title: Định lý Gauss-Bonnet địa phương
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/03-lgb-theorem.md
-source_hash: "b73ebf52"
+source_hash: "99d73f8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Có hai điều trong chứng minh đáng xem lại. Hệ khung $\mathbf{e}_1$, 
 
 ## Bán cầu
 
-::: proposition prop:lgb-hemisphere (Bán cầu)
+::: proposition prop:lgb-hemisphere (Bán cầu) {lean="none: Lean chỉ kiểm tra rằng độ cong trắc địa của xích đạo bằng 0, chứ không chứng minh miền x(D), góc quay của tiếp tuyến, tích phân đường hay tích phân của K trên bán cầu"}
 Cho $R$ là nửa trên $z \ge 0$ của mặt cầu đơn vị $S^2$ với pháp tuyến hướng ra ngoài, và cho $\mathbf{x}(u, v) = (2u, \ 2v, \ 1 - u^2 - v^2)/(1 + u^2 + v^2)$, bản đồ từ cực nam của @prop:rsf-stereographic. Khi đó $R$ là miền đơn $\mathbf{x}(D)$ với $D$ là đĩa đơn vị, và dọc theo biên của nó, xích đạo chạy ngược chiều kim đồng hồ khi nhìn từ trên xuống:
 
 1. góc của tiếp tuyến so với $\mathbf{e}_1$ quay được $2\pi$, và $\oint a\,du + b\,dv = -2\pi$;
@@ -48,9 +48,6 @@ Pháp tuyến bản đồ tại $\mathbf{x}(0, 0) = (0, 0, 1)$ là $(0, 0, 1)$, 
 Theo nhận xét trước @eq:lgb-isothermal, $a\,du + b\,dv = -(\log\lambda)_v\,du + (\log\lambda)_u\,dv$. Trên đường tròn đơn vị, với $u = \cos t$, $v = \sin t$, đây là đạo hàm của $\log\lambda$ theo bán kính hướng ra ngoài nhân $dt$. Vì $\log\lambda = \log 2 - \log(1 + r^2)$, đạo hàm này bằng $-2r/(1 + r^2) = -1$ tại $r = 1$. Vậy $\oint a\,du + b\,dv = -2\pi$.
 
 Theo @eq:lgb-kappa-g tích phân của $\kappa_g$ là $2\pi - 2\pi = 0$. Xích đạo là một đường tròn lớn, nên nó là một đường trắc địa, và thật vậy $\kappa_g = 0$ tại mọi điểm nhờ phép đối xứng qua mặt phẳng $z = 0$, phép biến $R$ thành nửa dưới và giữ nguyên xích đạo. Trên mặt cầu đơn vị $K = 1$, và $\iint_R K\,dA$ là diện tích $2\pi$ của bán cầu.
-:::
-
-::: lean prop:lgb-hemisphere
 :::
 
 Cùng phép tính đó áp dụng cho mọi chỏm cầu $z \ge \sin v_0$. Biên của nó có độ cong trắc địa hằng $\tan v_0$ của @ex:lgb-latitude và độ dài $2\pi\cos v_0$, nên $\oint \kappa_g\,ds = 2\pi\sin v_0$, và chỏm cầu có diện tích $2\pi(1 - \sin v_0)$. Tổng bằng $2\pi$. @exr:lgb-latitude-region yêu cầu các chi tiết. @fig:lgb-opening cho thấy một miền có ba góc, và mục tiếp theo xét những miền như vậy.

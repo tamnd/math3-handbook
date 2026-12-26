@@ -72,6 +72,9 @@ If $A$ and $B$ are both deformation retracts of a space $Z$, then $A$ and $B$ ha
 By @lem:htpy-deformation-equivalence the inclusions of $A$ and of $B$ into $Z$ are homotopy equivalences. So $A \simeq Z$ and $Z \simeq B$, and $A \simeq B$ because $\simeq$ is an equivalence relation on spaces (@sec:htpy-equivalence).
 :::
 
+::: lean prop:htpy-common-retract
+:::
+
 For example, the closed annulus $1 \le |x| \le 2$ has deformation retractions onto its inner circle and onto its outer circle, by the radial motion of @prop:htpy-punctured-space. A less obvious example is the mapping cylinder $M_\varphi$ of the collapse $\varphi \colon \Theta \to S^1 \vee S^1$ of @prop:htpy-theta. It deformation retracts onto $S^1 \vee S^1$ by @thm:htpy-mapping-cylinder, and onto the theta graph by @prop:htpy-hep-retract below. The converse of @prop:htpy-common-retract also holds, and @sec:htpy-extension states it: two spaces of the same homotopy type are deformation retracts of one space.
 
 ::: check chk:htpy-cylinder

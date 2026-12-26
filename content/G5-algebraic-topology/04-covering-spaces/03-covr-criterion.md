@@ -22,6 +22,9 @@ Now assume @eq:covr-criterion, and write $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$
 *Continuity.* Let $y \in Y$, let $U$ be an evenly covered neighbourhood of $f(y)$, and let $V$ be the sheet over $U$ that holds $\tilde{f}(y)$. Since $f$ is continuous and $Y$ is locally path-connected, there is a path-connected open neighbourhood $N$ of $y$ with $f(N) \subseteq U$. Let $y' \in N$, take a path $\gamma$ from $y_0$ to $y$ and a path $\eta$ in $N$ from $y$ to $y'$, and use the path $\gamma \cdot \eta$ to compute $\tilde{f}(y')$. The lift of $f \circ (\gamma \cdot \eta)$ is the lift of $f \circ \gamma$, which ends at $\tilde{f}(y)$, followed by the lift of $f \circ \eta$ from $\tilde{f}(y)$. The path $f \circ \eta$ lies in $U$, so its lift from $\tilde{f}(y)$ is $(p|_V)^{-1} \circ f \circ \eta$. So $\tilde{f}(y') = (p|_V)^{-1}(f(y'))$. Thus $\tilde{f} = (p|_V)^{-1} \circ f$ on $N$, and $\tilde{f}$ is continuous at $y$.
 :::
 
+::: lean thm:covr-lifting-criterion
+:::
+
 The theorem is the **lifting criterion**. Local path-connectedness is used only for the continuity, and @exr:covr-warsaw gives a path-connected space $Y$ with $\pi_1(Y)$ trivial and a map $Y \to S^1$ that has no lift to $\mathbb{R}$.
 
 ::: corollary cor:covr-simply-connected-lift (Maps from a simply connected space)
@@ -30,6 +33,9 @@ Let $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ be a covering map, and let 
 
 ::: proof
 The group $\pi_1(Y, y_0)$ is trivial, so @eq:covr-criterion holds.
+:::
+
+::: lean cor:covr-simply-connected-lift
 :::
 
 For example, let $n \ge 2$. Then $S^n$ is simply connected (@prop:fgrp-sphere), so each map $f \colon S^n \to S^1$ lifts to a map $\tilde{f} \colon S^n \to \mathbb{R}$. The line is contractible, so $\tilde{f}$ and $f = p \circ \tilde{f}$ are nullhomotopic.

@@ -30,6 +30,9 @@ example (x : AddCircle (1 : ℝ)) :
 ```
 :::
 
+::: lean exr:fgrp-lean-circle
+:::
+
 ::: exercise exr:fgrp-basepoint-iso {level=2}
 Let $h$ be a path from $x_0$ to $x_1$ and $k$ a path from $x_1$ to $x_2$. Show that $\beta_{h \cdot k} = \beta_k \circ \beta_h$, and that $\beta_h$ is the identity when $h$ is a loop with $[h] = 1$. Deduce once more that $\beta_h$ is an isomorphism, with the inverse $\beta_{\bar{h}}$. Write out the path homotopies that you use in each step.
 :::

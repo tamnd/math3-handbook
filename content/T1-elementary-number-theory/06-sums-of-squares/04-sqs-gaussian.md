@@ -55,7 +55,7 @@ The result $\gamma$ is a gcd of $\alpha$ and $\beta$: it divides both, and each 
 
 ## The Gaussian primes
 
-::: theorem thm:sqs-gaussian-primes (The Gaussian primes)
+::: theorem thm:sqs-gaussian-primes (The Gaussian primes) {lean="none: this library has the rational primes that stay prime in the Gaussian integers, but not the list of all Gaussian primes up to units"}
 Up to units, the Gaussian primes are:
 
 - $1 + i$, of norm 2;

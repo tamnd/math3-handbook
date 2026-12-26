@@ -10,16 +10,25 @@ In each example of @sec:htpy-equivalence a space shrinks onto a subspace, and th
 Let $A \subseteq X$. A **retraction onto a subspace** $A$ is a map $r \colon X \to A$ with $r(a) = a$ for all $a \in A$. When there is one, $A$ is a retract of $X$.
 :::
 
+::: lean def:htpy-retraction
+:::
+
 With the inclusion $i \colon A \to X$ the condition says $r i = \mathrm{id}_A$. Each point of $X$ is a retract of $X$, by the constant map. The sphere $S^{n-1}$ is a retract of $\mathbb{R}^n \setminus \{ 0 \}$, by $x \mapsto x / |x|$. Each closed interval $[a, b]$ is a retract of $\mathbb{R}$, by the map that sends $x < a$ to $a$ and $x > b$ to $b$. The interval $[0, 1)$ is not a retract of $\mathbb{R}$, by the next proposition.
 
 ::: proposition prop:htpy-retract-closed (Retracts are closed)
 A retract of a Hausdorff space is closed.
 :::
 
+::: lean prop:htpy-retract-closed
+:::
+
 The proof is @exr:htpy-retract-closed: the retract $A$ is the set of the points $x$ with $r(x) = x$. A harder question is whether $S^1$ is a retract of the disc $D^2$. Chapter 2 shows that it is not, and so the identity of $S^1$ does not extend to $D^2$, and it is not nullhomotopic (@prop:htpy-nullhomotopic-extends).
 
 ::: definition def:htpy-deformation-retraction (Deformation retraction)
 Let $A \subseteq X$. A **deformation retraction** of $X$ onto $A$ is a homotopy $H \colon X \times I \to X$ with $H_0 = \mathrm{id}_X$, $H_1(X) \subseteq A$, and $H(a, t) = a$ for all $a \in A$ and all $t$. When there is one, $A$ is a deformation retract of $X$.
+:::
+
+::: lean def:htpy-deformation-retraction
 :::
 
 The points of $A$ stay fixed during the whole homotopy, not only at the end. Some books call this a strong deformation retraction and use the shorter name for a homotopy that fixes $A$ only at $t = 1$.
@@ -30,6 +39,9 @@ If $H$ is a deformation retraction of $X$ onto $A$, then $r = H_1$ is a retracti
 
 ::: proof
 $H_1$ maps $X$ into $A$ and fixes each point of $A$, so it is a retraction and $r i = \mathrm{id}_A$. The homotopy $H$ goes from $\mathrm{id}_X$ to $i r$.
+:::
+
+::: lean lem:htpy-deformation-equivalence
 :::
 
 The proofs of @prop:htpy-punctured-space and @ex:htpy-mobius build deformation retractions: of $\mathbb{R}^n \setminus \{ 0 \}$ onto $S^{n-1}$ and of the Möbius band onto its core circle. For the comb space $P$ of @sec:htpy-equivalence, let $H((x, y), t) = (x, (1 - 2t) y)$ for $t \le \tfrac12$, which pushes each tooth down onto the base, and $H((x, y), t) = ((2 - 2t) x, 0)$ for $t \ge \tfrac12$, which moves the base to $(0, 0)$. Both formulas stay in $P$, agree at $t = \tfrac12$ and fix $(0, 0)$. So by the pasting lemma $H$ is a deformation retraction of $P$ onto $(0, 0)$, and $P$ is contractible.

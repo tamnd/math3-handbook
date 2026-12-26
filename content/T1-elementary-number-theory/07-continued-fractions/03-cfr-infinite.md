@@ -6,7 +6,7 @@ Let $x$ be irrational. By @prop:cfr-rational-finite its expansion never stops, s
 
 ## The error of a convergent
 
-::: theorem thm:cfr-error (The error of a convergent)
+::: theorem thm:cfr-error (The error of a convergent) {lean="none: this library has a non-strict upper bound for the error of a convergent, but not the exact formula for the error or the strict lower and upper bounds"}
 Let $x$ be irrational with convergents $p_n/q_n$. Then for $n \geq 0$
 $$
 x - \frac{p_n}{q_n} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}, \qquad\text{so}\qquad \frac{1}{q_n (q_n + q_{n+1})} < \left| x - \frac{p_n}{q_n} \right| < \frac{1}{q_n q_{n+1}} \leq \frac{1}{q_n^2} .

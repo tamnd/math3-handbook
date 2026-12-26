@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều"
 source: content/G5-algebraic-topology/09-cohomology/04-coh-cohomology.md
-source_hash: "bdd3e688"
+source_hash: "5e70cbdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Mục này đặt các đối xích của Mục 9.1 lên các xích kỳ dị c�
 ::: definition def:coh-cochain (Phức đối xích)
 Một **phức đối xích các nhóm abel** $C$ là một họ các nhóm abel $C^n$, mỗi nhóm cho một $n \in \mathbb{Z}$, cùng các đồng cấu $\delta^n \colon C^n \to C^{n+1}$ sao cho $\delta^{n+1} \circ \delta^n = 0$ với mọi $n$. Các phần tử của $Z^n(C) = \ker \delta^n$ là các đối chu trình bậc $n$, và các phần tử của $B^n(C) = \operatorname{im} \delta^{n-1}$ là các đối biên bậc $n$. Ta gọi **nhóm đối đồng điều** bậc $n$ là thương
 $$ H^n(C) = Z^n(C) / B^n(C) . $$ {#eq:coh-cohomology}
+:::
+
+::: lean def:coh-cochain
 :::
 
 Đây là một phức xích (@def:shom-chain-complex) với các bậc được nâng lên, nên phần đại số của Chương 6 và 7 vẫn đúng. Một *ánh xạ đối xích* $f \colon C \to C'$ là một họ các ánh xạ $f^n \colon C^n \to C'^n$ với $\delta f = f \delta$, và nó cảm sinh các ánh xạ $f^* \colon H^n(C) \to H^n(C')$. Một *đồng luân đối xích* giữa hai ánh xạ đối xích $f$ và $g$ là một họ các ánh xạ $s \colon C^n \to C'^{n-1}$ với $\delta s + s \delta = f - g$. Như với xích (@prop:shom-chain-homotopy), các ánh xạ đối xích đồng luân với nhau cảm sinh cùng các ánh xạ trên đối đồng điều. Một dãy khớp ngắn $0 \to A \to B \to C \to 0$ của các phức đối xích cho một dãy khớp dài

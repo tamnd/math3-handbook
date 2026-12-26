@@ -1,7 +1,7 @@
 ---
 title: Phân số hội tụ
 source: content/T1-elementary-number-theory/07-continued-fractions/02-cfr-convergents.md
-source_hash: "4ccfe201"
+source_hash: "93baff9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $x = [a_0; a_1, a_2, \dots]$ là một khai triển hữu hạn hoặc vô h
 
 Với $67/29 = [2; 3, 4, 2]$, các phân số hội tụ là $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ và $\frac{67}{29}$. Tính từng phân số từ trong ra ngoài thì chậm. Một hệ thức truy hồi cho tất cả chúng trong một lượt.
 
-::: theorem thm:cfr-recurrence (Hệ thức truy hồi cho các phân số hội tụ)
+::: theorem thm:cfr-recurrence (Hệ thức truy hồi cho các phân số hội tụ) {lean="none: thư viện này có các hệ thức truy hồi cho tử số và mẫu số của các phân số hội tụ, nhưng không có công thức cho giá trị của liên phân số có số hạng cuối là một số thực"}
 Cho $a_0, a_1, \dots$ là các số thực với $a_i \geq 1$ khi $i \geq 1$. Đặt $p_{-2} = 0$, $p_{-1} = 1$, $q_{-2} = 1$, $q_{-1} = 0$, và với $n \geq 0$
 $$
 p_n = a_n p_{n-1} + p_{n-2}, \qquad q_n = a_n q_{n-1} + q_{n-2} .

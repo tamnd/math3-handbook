@@ -88,3 +88,6 @@ example (G : AddSubgroup ℝ) (h : ¬ IsAddCyclic G) : Dense (G : Set ℝ) := by
   sorry
 ```
 :::
+
+::: lean exr:larn-lean
+:::

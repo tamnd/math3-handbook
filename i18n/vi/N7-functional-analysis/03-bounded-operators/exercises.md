@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/03-bounded-operators/exercises.md
-source_hash: "9f8e118d"
+source_hash: "9dcdb0b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,4 +109,7 @@ Với gói Go của @alg:bop-power, tính chuẩn của ma trận con góc cỡ 
 
 ::: exercise exr:bop-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `E` và `F` là các không gian định chuẩn thực và `T : E →L[ℝ] F`. Chứng minh `‖T x‖ ≤ ‖T‖ * ‖x‖`, cận định nghĩa của chuẩn toán tử. Sau đó chứng minh cùng cận đó `‖f x‖ ≤ ‖f‖ * ‖x‖` cho một phiếm hàm `f : StrongDual ℝ E` của @def:bop-dual.
+:::
+
+::: lean exr:bop-lean
 :::

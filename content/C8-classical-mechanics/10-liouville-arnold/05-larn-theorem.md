@@ -6,7 +6,7 @@ Now we put the pieces together. The result is the **Liouville-Arnold theorem** [
 
 ## The theorem
 
-::: theorem thm:larn-liouville-arnold (Liouville-Arnold theorem)
+::: theorem thm:larn-liouville-arnold (Liouville-Arnold theorem) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $(N, \omega)$ be a symplectic manifold of dimension $2n$, let $F_1, \dots, F_n$ be integrals in involution of $H$, and let $\mathcal{T}$ be a compact regular component of a level set $M_f$.
 
 1. $\mathcal{T}$ is an embedded submanifold, it is invariant under the flow of $H$, and it is diffeomorphic to the torus $T^n$.

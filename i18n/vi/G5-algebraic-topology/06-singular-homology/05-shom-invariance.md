@@ -1,7 +1,7 @@
 ---
 title: "Tính bất biến đồng luân"
 source: content/G5-algebraic-topology/06-singular-homology/05-shom-invariance.md
-source_hash: "de9b89a3"
+source_hash: "87a0e499"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,12 +50,18 @@ Theo @prop:shom-prism, các ánh xạ xích $f_\sharp$ và $g_\sharp$ đồng lu
 Cho $g \colon Y \to X$ là một nghịch đảo đồng luân của $f$ (@def:htpy-equivalence). Khi đó $g \circ f \simeq \mathrm{id}_X$ và $f \circ g \simeq \mathrm{id}_Y$. Theo phần thứ nhất và @lem:shom-functor, $g_* f_* = (g \circ f)_* = \mathrm{id}$ và $f_* g_* = \mathrm{id}$. Vậy $f_*$ là một đẳng cấu với nghịch đảo $g_*$. Các ánh xạ trên đồng điều rút gọn cũng có tính hàm tử, vì $(g \circ f)_\sharp = g_\sharp f_\sharp$ trên các phức tăng cường. Vậy cùng lập luận đó, cùng với phần thứ nhất cho đồng điều rút gọn, cho đẳng cấu trên $\tilde{H}_n$.
 :::
 
+::: lean thm:shom-homotopy-invariance
+:::
+
 ::: corollary cor:shom-contractible (Không gian co rút được)
 Nếu $X$ co rút được thì $\tilde{H}_n(X) = 0$ với mọi $n$. Vậy $H_0(X) \cong \mathbb{Z}$ và $H_n(X) = 0$ khi $n \ge 1$.
 :::
 
 ::: proof
 Một không gian co rút được thì tương đương đồng luân với một điểm $P$ (@def:htpy-contractible). Theo @thm:shom-homotopy-invariance, đồng điều rút gọn của nó là đồng điều rút gọn của $P$, và đồng điều này bằng $0$ theo @thm:shom-point.
+:::
+
+::: lean cor:shom-contractible
 :::
 
 ## Các ví dụ

@@ -16,6 +16,9 @@ $$ H(x, t) = \begin{cases} F(x, 2t) & 0 \le t \le \tfrac12 , \\ G(x, 2t - 1) & \
 The sets $X \times [0, \tfrac12]$ and $X \times [\tfrac12, 1]$ are closed and cover $X \times I$, and at $t = \tfrac12$ both formulas give $g(x)$. So $H$ is continuous by the pasting lemma (@thm:tmap-pasting), and it goes from $f$ to $h$.
 :::
 
+::: lean thm:htpy-equivalence-relation
+:::
+
 The proof plays the film of $F$ at double speed and then the film of $G$. It needs no condition on $X$, unlike the proof by paths in $C(X, Y)$ of G1.
 
 ::: proposition prop:htpy-composition (Composition respects homotopy)
@@ -26,10 +29,16 @@ Let $f_0 \simeq f_1 \colon X \to Y$ and $g_0 \simeq g_1 \colon Y \to Z$. Then $g
 Let $F$ go from $f_0$ to $f_1$ and $G$ from $g_0$ to $g_1$. Then $K(x, t) = G(F(x, t), t)$ is the composite of the map $(x, t) \mapsto (F(x, t), t)$ from $X \times I$ to $Y \times I$ with $G$, so it is continuous. It goes from $g_0 f_0$ to $g_1 f_1$.
 :::
 
+::: lean prop:htpy-composition
+:::
+
 Often a homotopy must keep some points fixed, such as the end points of a path in Chapter 2.
 
 ::: definition def:htpy-rel (Homotopy relative to a subspace)
 Let $A \subseteq X$ and let $f, g \colon X \to Y$ agree on $A$. A **homotopy relative to a subspace** $A$ from $f$ to $g$ is a homotopy $H$ with $H(a, t) = f(a)$ for all $a \in A$ and $t \in I$. We then write $f \simeq g \ \mathrm{rel}\ A$.
+:::
+
+::: lean def:htpy-rel
 :::
 
 The three homotopies in the proof of @thm:htpy-equivalence-relation keep $A$ fixed if $F$ and $G$ do. So homotopy relative to $A$ is also an equivalence relation.
@@ -52,6 +61,9 @@ $$ H(x, t) = (1 - t) f(x) + t g(x) . $$
 $H$ is continuous as a map into $\mathbb{R}^n$, since addition and multiplication by scalars are continuous. For each $x$ and $t$, $H(x, t)$ lies on the segment from $f(x)$ to $g(x)$, which lies in $C$ because $C$ is convex. So $H$ is a map into $C$. We have $H_0 = f$ and $H_1 = g$, and for $x \in A$ we have $H(x, t) = (1 - t) f(x) + t f(x) = f(x)$ for all $t$.
 :::
 
+::: lean prop:htpy-convex
+:::
+
 For example, the two maps of @exr:fsp-homotopy-plane are homotopic by the straight line. @fig:htpy-straight-line shows two maps of the circle into the disc $D^2$, which is convex, and the straight line homotopy between them.
 
 ::: figure fig:htpy-straight-line {fig=g5-htpy-straight-line width=0.8}
@@ -64,6 +76,9 @@ The proof needs less than convexity. A set $C$ is star-shaped about a point $c$ 
 
 ::: definition def:htpy-nullhomotopic (Nullhomotopic map)
 A map $f \colon X \to Y$ is a **nullhomotopic map** when it is homotopic to a constant map.
+:::
+
+::: lean def:htpy-nullhomotopic
 :::
 
 Every map into a convex or star-shaped set is nullhomotopic. Each map $f \colon X \to S^n$ that is not onto is nullhomotopic too. If $f$ misses the point $p$, then $f$ maps into $S^n \setminus \{ p \}$. This set is homeomorphic to $\mathbb{R}^n$ by the stereographic projection in the proof of @prop:tcpt-sphere, after a rotation, and in $\mathbb{R}^n$ the straight line gives the homotopy. For maps from a sphere there is a test by extension.

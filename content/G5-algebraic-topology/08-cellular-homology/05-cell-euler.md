@@ -9,6 +9,9 @@ Let $X$ be a finite CW complex with $c_k$ cells of dimension $k$. The **Euler ch
 $$ \chi(X) = \sum_{k \ge 0} (-1)^k c_k = c_0 - c_1 + c_2 - \cdots . $$
 :::
 
+::: lean def:cell-euler
+:::
+
 As defined, $\chi(X)$ depends on the cells. The next theorem shows that it depends only on the homology of $X$, hence only on its homotopy type. This is the promise of G3, Section 10.4, where the number $V - E + F$ of a triangulated surface was shown to be the same for all triangulations by curvature, for smooth surfaces only.
 
 ::: theorem thm:cell-euler-invariance (The Euler characteristic is a homotopy invariant) {lean="none: the proof needs cellular homology, which Mathlib does not have"}

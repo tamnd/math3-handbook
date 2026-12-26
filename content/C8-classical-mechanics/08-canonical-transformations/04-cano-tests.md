@@ -6,7 +6,7 @@ We now have three languages for one property: forms, brackets and matrices. This
 
 ## Three tests
 
-::: theorem thm:cano-characterization (Tests for canonical maps)
+::: theorem thm:cano-characterization (Tests for canonical maps) {lean="none: math3-lean proves this for symplectic manifolds that are open sets of vector spaces, not yet for all symplectic manifolds"}
 Let $\Phi \colon N \to \bar{N}$ be a smooth map of symplectic manifolds of the same dimension $2n$. Then $\Phi$ is canonical if and only if it keeps all brackets,
 $$ \{f \circ \Phi, g \circ \Phi\} = \{f, g\} \circ \Phi \qquad \text{for all smooth } f, g \text{ on } \bar{N} . $$ {#eq:cano-keeps-brackets}
 Let $N$ and $\bar{N}$ be covered by canonical coordinates, as cotangent bundles are. Write $D$ for the matrix of partial derivatives of $\Phi$ in such coordinates, and $(Q^1, \dots, Q^n, P_1, \dots, P_n)$ for the components of $\Phi$. Then each of the following, at all points and for the coordinates of a covering, is also equivalent:
@@ -34,14 +34,14 @@ Not every canonical map is a flow map. The map $z \mapsto Pz$ with $P = \operato
 
 A change of the coordinates $q$ changes the momenta too. The covector rule @eq:tgt-covector-change tells how.
 
-::: definition def:cano-cotangent-lift (Cotangent lift)
+::: definition def:cano-cotangent-lift (Cotangent lift) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $h \colon Q \to \bar{Q}$ be a diffeomorphism. Its **cotangent lift** is the map $\hat{h} \colon T^*Q \to T^*\bar{Q}$ with
 $$ \hat{h}(q, p) = \bigl( h(q), \; p \circ (dh_q)^{-1} \bigr) . $$ {#eq:cano-lift}
 :::
 
 In coordinates the new momentum is $\bigl( Dh(q)^{-1} \bigr)^{\mathsf T}p$. The inverse is necessary, since a covector at $q$ must act on vectors at $h(q)$. So $h$ must at least be a local diffeomorphism.
 
-::: proposition prop:cano-cotangent-lift (Lifts are canonical)
+::: proposition prop:cano-cotangent-lift (Lifts are canonical) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 The cotangent lift $\hat{h}$ is a diffeomorphism. It keeps the tautological one-form, $\hat{h}^*\bar\lambda = \lambda$, and so it is canonical. Moreover $\widehat{h_1 \circ h_2} = \hat{h}_1 \circ \hat{h}_2$.
 :::
 
@@ -63,7 +63,7 @@ A kick $(q, p) \mapsto (q, p - U'(q))$ with $U'$ not identically $0$ is canonica
 
 Let a Lie group $G$ act smoothly on $Q$ from the left, and let $\mathfrak{g}$ be its Lie algebra. For $\xi \in \mathfrak{g}$ let $\xi_Q$ be the generator on $Q$ from @eq:lgp-generator. The lifts of the maps $q \mapsto g \cdot q$ form an action of $G$ on $T^*Q$.
 
-::: proposition prop:cano-momentum-map (The momentum map)
+::: proposition prop:cano-momentum-map (The momentum map) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 For $\xi \in \mathfrak{g}$ let
 $$ M_\xi(q, p) = \langle p, \xi_Q(q) \rangle . $$ {#eq:cano-momentum-map}
 Then:

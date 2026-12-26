@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/12-lefschetz/exercises.md
-source_hash: "ff2c938f"
+source_hash: "d2a3b40d"
 translator: agent
 reviewed_by: ""
 ---
@@ -162,4 +162,7 @@ import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 example : Matrix.det ((1 : Matrix (Fin 2) (Fin 2) ℤ) - !![2, 1; 1, 1]) = -1 := by
   sorry
 ```
+:::
+
+::: lean exr:lef-lean-cat
 :::

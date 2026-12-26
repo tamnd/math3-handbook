@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/02-hilbert-spaces/exercises.md
-source_hash: "5ef48e71"
+source_hash: "95eb9376"
 translator: agent
 reviewed_by: ""
 ---
@@ -128,4 +128,7 @@ Dùng gói của @alg:hilb-best và @alg:hilb-gram-schmidt, hoặc mã chính x�
 
 ::: exercise exr:hilb-lean {level=1 lean=true}
 Trong Lean với Mathlib, cho `E` là một không gian tích trong thực. Chứng minh đẳng thức hình bình hành `‖x + y‖ ^ 2 + ‖x - y‖ ^ 2 = 2 * (‖x‖ ^ 2 + ‖y‖ ^ 2)` với `x y : E`.
+:::
+
+::: lean exr:hilb-lean
 :::

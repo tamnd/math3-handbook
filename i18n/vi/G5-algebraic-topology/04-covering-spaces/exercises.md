@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/04-covering-spaces/exercises.md
-source_hash: "1383729d"
+source_hash: "4bb21b32"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ import Mathlib.Topology.Instances.AddCircle.Real
 example : IsCoveringMap ((↑) : ℝ → AddCircle (1 : ℝ)) := by
   sorry
 ```
+:::
+
+::: lean exr:covr-lean-line
 :::
 
 ::: exercise exr:covr-simply-connected-trivial {level=2}

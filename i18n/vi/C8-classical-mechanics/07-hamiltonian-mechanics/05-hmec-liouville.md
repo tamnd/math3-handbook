@@ -1,7 +1,7 @@
 ---
 title: "Thể tích của không gian pha không đổi"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/05-hmec-liouville.md
-source_hash: "823b1b3c"
+source_hash: "948586c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một đĩa gồm các trạng thái của con lắc $H = \frac12p^2 - \cos q$ t
 
 ## Thể tích Liouville
 
-::: definition def:hmec-liouville-volume (Thể tích Liouville)
+::: definition def:hmec-liouville-volume (Thể tích Liouville) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $P$ là một không gian pha có số chiều $2n$. Dạng $\omega^n = \omega \wedge \dots \wedge \omega$ không triệt tiêu tại điểm nào, nên nó cho $P$ một định hướng. Khi đó **thể tích Liouville** của một miền compact $D \subseteq P$ là
 $$ \operatorname{vol}(D) = \frac{1}{n!}\int_D \omega^n , $$ {#eq:hmec-volume}
 với định hướng này, với mỗi $D$ mà tích phân của nó xác định. Trong một bản đồ tự nhiên của $T^*Q$ nó là thể tích $\int_D dq^1 \cdots dq^n\,dp_1 \cdots dp_n$.
@@ -26,7 +26,7 @@ Khẳng định cuối là @eq:dfm-canonical: $\omega^n$ là $\pm n!\,dq^1 \wedg
 
 Nếu $H$ phụ thuộc $t$, thì một chuyển động phụ thuộc vào thời điểm nó xuất phát. Ta viết $\Phi_{t,s}(z)$ cho trạng thái tại thời điểm $t$ của chuyển động ở $z$ tại thời điểm $s$. Nếu $H$ không phụ thuộc $t$, thì $\Phi_{t,s} = \Phi_{t-s}$ là dòng. Các chuyển động có thể rời $P$ trong thời gian hữu hạn, nên $\Phi_{t,s}$ xác định trên một tập mở $P_{t,s} \subseteq P$. Nó là một vi phôi lên tập mở $P_{s,t}$, và $\Phi_{t,s} = \Phi_{t,r} \circ \Phi_{r,s}$ trên $P_{t,s}$ với $r$ nằm giữa $s$ và $t$ (@thm:vff-fundamental-flows cho trường $\partial_t + X_H$ trên $\mathbb{R} \times P$).
 
-::: theorem thm:hmec-liouville (Định lý Liouville)
+::: theorem thm:hmec-liouville (Định lý Liouville) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $H$ là một hàm trơn trên một không gian pha $P$ có số chiều $2n$, có thể phụ thuộc $t$. Khi đó
 
 1. $\Phi_{t,s}^*\,\omega = \omega$ trên $P_{t,s}$;

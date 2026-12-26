@@ -90,3 +90,6 @@ example (R : Type*) [CommRing R] (P : Ideal R) [P.IsPrime] :
   sorry
 ```
 :::
+
+::: lean exr:lclz-lean
+:::

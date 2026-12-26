@@ -1,7 +1,7 @@
 ---
 title: "Mặt tròn xoay có độ cong hằng"
 source: content/G3-curves-and-surfaces/12-constant-curvature/01-ccs-revolution.md
-source_hash: "d22d56b2"
+source_hash: "7572b3dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ sai khác dấu và một hằng số. Vậy một nghiệm của @eq:ccs-profil
 
 Một phép vị tự $\mathbf{p} \mapsto c\,\mathbf{p}$ với $c > 0$ nhân độ dài với $c$ và nhân độ cong Gauss với $1/c^2$. Vậy chỉ cần tìm các mặt có $K = 1$, $0$ và $-1$.
 
-::: theorem thm:ccs-revolution (Mặt tròn xoay có độ cong hằng)
+::: theorem thm:ccs-revolution (Mặt tròn xoay có độ cong hằng) {lean="none: Lean chỉ kiểm tra rằng mỗi hàm trong danh sách là nghiệm của phương trình của đường cong sinh, chứ không chứng minh rằng đường cong sinh của một mặt tròn xoay có độ cong hằng phải là một trong các hàm này"}
 Cho $S$ là một mặt tròn xoay có đường cong sinh $(\varphi, \psi)$ được tham số hóa theo độ dài cung trên một khoảng, với $\varphi > 0$, và cho $K$ là hằng trên $S$. Sau một phép dịch $s$ và, nếu cần, phép đổi $s \mapsto -s$, hàm $\varphi$ là một trong các hàm sau, và $\psi$ được cho bởi @eq:ccs-height.
 
 1. Nếu $K = 0$, thì $\varphi = as + b$ với $\lvert a \rvert \le 1$.
@@ -36,9 +36,6 @@ Các nghiệm của @eq:ccs-profile là $as + b$ với $K = 0$, và $\lvert a \r
 - Nếu $\lvert A \rvert = \lvert B \rvert$, thì $\varphi = A e^{\pm s}$ với $A > 0$. Phép đổi $s \mapsto -s$ cho $A e^{-s}$, và phép dịch một đoạn $\log A$ cho $e^{-s}$.
 
 Trường hợp $A = B = 0$ không xảy ra, vì $\varphi > 0$.
-:::
-
-::: lean thm:ccs-revolution
 :::
 
 ## Độ cong 1 và độ cong 0

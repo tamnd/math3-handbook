@@ -1,7 +1,7 @@
 ---
 title: "Các biến tác dụng-góc"
 source: content/C8-classical-mechanics/10-liouville-arnold/07-larn-angles.md
-source_hash: "e67e38cc"
+source_hash: "a60df4b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Trên mỗi xuyến các góc chỉ bị dời đi các hằng số, nên $(\var
 *Các phương trình.* $H$ không đổi trên mỗi xuyến: $dH = \omega(X_H, \cdot)$ bằng không trên các vectơ tiếp xúc của xuyến theo khẳng định 4 của @prop:larn-commuting và @prop:larn-lagrangian. Vậy $H = E(I)$, và @eq:larn-equations là các phương trình Hamilton trong các tọa độ chính tắc, với $\varphi$ là vị trí và $I$ là động lượng.
 :::
 
-::: definition def:larn-action-angle (Biến tác dụng-góc)
+::: definition def:larn-action-angle (Biến tác dụng-góc) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Các tọa độ $(\varphi, I)$ như trong @thm:larn-action-angle, với các góc $\varphi_j$ modulo $2\pi$, là các **biến tác dụng-góc** gần $\mathcal{T}$. Các $I_j$ là các **biến tác dụng** và các $\varphi_j$ là các **biến góc**.
 :::
 
@@ -51,7 +51,7 @@ Theo @ex:cano-polar và ánh xạ chính tắc $(q, p) \mapsto (q/\sqrt\nu, \sqr
 
 Các sách cổ điển tìm các góc từ một hàm $S$. Đây là phương pháp của Chương 9 (@def:hjac-generating-function và @prop:hjac-separation).
 
-::: proposition prop:larn-generating (Các góc từ $S$)
+::: proposition prop:larn-generating (Các góc từ $S$) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $N = T^*Q$, và cho $x \in W$ là một điểm mà gần nó $(q, I) = (q^1, \dots, q^n, I_1, \dots, I_n)$ là các tọa độ của $N$. Gần $x$ có một hàm trơn $S(q, I)$ với
 $$ p_i = \frac{\partial S}{\partial q^i} , \qquad \varphi_j = \frac{\partial S}{\partial I_j} . $$ {#eq:larn-generating}
 Với $I$ cố định, các hiệu của $S$ là các tích phân $\int p\,dq$ dọc theo các đường cong trên xuyến.
@@ -69,7 +69,7 @@ Một xuyến có các nếp gấp trên $Q$: các điểm mà tại đó phép 
 
 ## Chu kỳ của một bậc tự do
 
-::: corollary cor:larn-period (Chu kỳ và tác dụng)
+::: corollary cor:larn-period (Chu kỳ và tác dụng) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $n = 1$, và giả sử thành phần chính quy của $H = E$ là một đường cong kín với mỗi $E$ trong một khoảng mở, tạo thành một họ trơn. Cho $I(E)$ là tác dụng của nó, với $\gamma$ được định hướng theo chuyển động. Khi đó chu kỳ là
 $$ T(E) = 2\pi\,\frac{dI}{dE}(E) . $$ {#eq:larn-period}
 :::

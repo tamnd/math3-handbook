@@ -106,3 +106,6 @@ example (R : Type*) [CommRing R] [IsNoetherianRing R] (x : R) (p : Ideal R)
   sorry
 ```
 :::
+
+::: lean exr:kpit-lean
+:::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/01-banach-spaces/exercises.md
-source_hash: "5721ea42"
+source_hash: "e4d26e22"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,4 +98,7 @@ Với gói của @alg:bsp-faber, tìm các hệ số Faber-Schauder của $x^2$ 
 
 ::: exercise exr:bsp-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `p : ℝ≥0∞` với `[Fact (1 ≤ p)]`. Chứng minh `CompleteSpace (lp (fun _ : ℕ => ℝ) p)`, trường hợp các dãy thực trong @thm:bsp-ellp-complete.
+:::
+
+::: lean exr:bsp-lean
 :::

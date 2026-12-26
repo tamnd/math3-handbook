@@ -129,3 +129,6 @@ Use @alg:wtop-empirical with $x_0 = 0$.
 ::: exercise exr:wtop-lean {level=2 lean=true}
 In Lean with Mathlib, let `E` be a real normed space. Prove that the closed unit ball of the dual is compact in the weak-star topology, as in @thm:wtop-alaoglu. Use `WeakDual.isCompact_closedBall (𝕜 := ℝ) 0 1`.
 :::
+
+::: lean exr:wtop-lean
+:::

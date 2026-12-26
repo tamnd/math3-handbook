@@ -1,7 +1,7 @@
 ---
 title: "Không gian pha và dạng chính tắc của nó"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/04-hmec-symplectic.md
-source_hash: "8710821e"
+source_hash: "4acae57d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta nhắc lại ba điều. Trước hết, [[tautological-one-form|1-dạng ch�
 $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i . $$ {#eq:hmec-omega}
 Nó là một [[symplectic-form|dạng symplectic]] (@def:dfm-symplectic-form): nó đóng, và $i_X\omega = 0$ chỉ đúng với $X = 0$. Vậy một hàm trơn $H$ có đúng một [[hamiltonian-vector-field|trường vectơ Hamilton]] $X_H$, với $i_{X_H}\omega = dH$ (@def:dfm-hamiltonian-field).
 
-::: definition def:hmec-phase-space (Không gian pha)
+::: definition def:hmec-phase-space (Không gian pha) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho một hệ có không gian cấu hình $Q$. Khi đó **không gian pha** của hệ là phân thớ đối tiếp xúc $T^*Q$ với dạng $\omega = -d\lambda$. Tổng quát hơn, một không gian pha là một đa tạp $P$ với một dạng symplectic $\omega$. Một hàm Hamilton trên nó là một hàm trơn $H$ trên $P$, cũng có thể phụ thuộc $t$. Các chuyển động của nó là các nghiệm của $z' = X_H(z)$, trong đó $X_H$ được lấy tại mỗi thời điểm.
 :::
 
@@ -24,7 +24,7 @@ Với con lắc $Q = S^1$, và $T^*S^1$ là một hình trụ, như trong @fig:h
 Không gian pha $T^*S^1$ của con lắc với các mức của $H = \frac12p^2 - \cos q$. Mỗi đường thẳng đứng là một không gian đối tiếp xúc $T_q^*S^1$. Đường phân lưu $H = 1$ đi hai lần qua trạng thái nghỉ ở đỉnh. Các dao động (phần tô bóng) bên trong nó có diện tích $16$, còn các chuyển động quay đi vòng quanh hình trụ.
 :::
 
-::: proposition prop:hmec-coordinates (Các phương trình Hamilton không dùng tọa độ)
+::: proposition prop:hmec-coordinates (Các phương trình Hamilton không dùng tọa độ) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 1. Trong mỗi bản đồ tự nhiên của $T^*Q$, các nghiệm của $z' = X_H(z)$ là các nghiệm của các phương trình Hamilton @eq:hmec-hamilton. Vậy các phương trình này có cùng một dạng trong mọi bản đồ tự nhiên.
 2. Cho $F \colon P \to P'$ là một vi phôi giữa các không gian pha với $F^*\omega' = \omega$, và cho $H'$ là một hàm trên $P'$. Khi đó $F$ đưa các chuyển động của $H' \circ F$ sang các chuyển động của $H'$.
 :::

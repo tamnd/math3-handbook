@@ -63,7 +63,7 @@ Carry out the derivative $d/dt$ in Lagrange's equations of an $L$ that does not 
 $$ \sum_{j=1}^n \frac{\partial^2 L}{\partial v^i \partial v^j}(q^j)'' = \frac{\partial L}{\partial q^i} - \sum_{j=1}^n \frac{\partial^2 L}{\partial v^i \partial q^j}(q^j)' . $$ {#eq:lagm-expanded}
 We can solve for the accelerations when the matrix $W(q, v) = (\partial^2 L/\partial v^i \partial v^j)$ is invertible.
 
-::: proposition prop:lagm-second-order-field (A vector field on $TQ$)
+::: proposition prop:lagm-second-order-field (A vector field on $TQ$) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $L$ be a Lagrangian on $Q$ that does not depend on $t$, and let $W$ be invertible at every point of $TQ$, in a natural chart at the point. There is exactly one smooth vector field $Z$ on $TQ$ whose integral curves are the lifts of the motions of $(Q, L)$. In a natural chart
 $$ Z = \sum_{i=1}^n v^i\frac{\partial}{\partial q^i} + \sum_{i=1}^n a^i(q, v)\frac{\partial}{\partial v^i} , $$ {#eq:lagm-second-order}
 where $a = (a^i)$ solves $\sum_j W_{ij}a^j = \partial L/\partial q^i - \sum_j (\partial^2 L/\partial v^i\partial q^j)v^j$. For each $(p, v) \in TQ$ there is exactly one maximal motion with $\gamma(0) = p$ and $\gamma'(0) = v$.

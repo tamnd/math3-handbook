@@ -1,7 +1,7 @@
 ---
 title: Định lý Goursat
 source: content/N5-complex-analysis/03-cauchy-theorem/04-cint-goursat.md
-source_hash: "59df169e"
+source_hash: "2222189d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Nếu ba đỉnh nằm trên một đường thẳng, tam giác là một đoạ
 
 Kết quả tiếp theo là **định lý Goursat**. Phần thứ hai của nó cho phép một điểm mà tại đó $f$ chỉ liên tục.
 
-::: theorem thm:cint-goursat (Định lý Goursat)
+::: theorem thm:cint-goursat (Định lý Goursat) {lean="none: Mathlib có tích phân trên biên của một hình chữ nhật, nhưng không có tích phân trên biên của một tam giác"}
 Cho $U$ là một tập mở, và cho $T \subseteq U$ là một tam giác.
 
 1. Nếu $f$ chỉnh hình trên $U$, thì $\oint_{\partial T} f(z) \, dz = 0$.
@@ -43,9 +43,6 @@ Vậy $\eta \le d \, \ell \, \varepsilon_n$ với mỗi $n$. Các tam giác $T_n
 Phần 2. Nếu $p \notin T$, phần 1 áp dụng cho $f$ trên tập mở $U \setminus \{p\}$. Giả sử $p$ là một đỉnh, chẳng hạn $p = z_0$. Với $0 < s < 1$ đặt $q = z_0 + s(z_1 - z_0)$ và $r = z_0 + s(z_2 - z_0)$. Tam giác $T$ là hợp của các tam giác $[z_0, q, r]$, $[q, z_1, z_2]$ và $[q, z_2, r]$, và các cạnh bên trong triệt tiêu nhau như trước. Hai tam giác sau không chứa $p$, nên tích phân của chúng bằng $0$. Tam giác thứ nhất có chu vi $s \ell$. Cho $M$ là giá trị lớn nhất của $|f|$ trên $T$. Khi đó
 $$ \Big| \oint_{\partial T} f(z) \, dz \Big| = \Big| \oint_{[z_0, q, r, z_0]} f(z) \, dz \Big| \le M s \ell , $$
 với mọi $s > 0$, và do đó tích phân bằng $0$. Nếu $p$ nằm trong $T$ nhưng không phải là đỉnh, các đoạn thẳng từ $p$ tới ba đỉnh cắt $T$ thành ba tam giác có đỉnh $p$. Một số trong chúng có thể là đoạn thẳng. Các biên của chúng cộng lại thành $\partial T$, và mỗi biên có tích phân bằng $0$.
-:::
-
-::: lean thm:cint-goursat
 :::
 
 @fig:cint-goursat vẽ các tam giác lồng nhau. Chỉ $f'(z_0)$ tại một điểm $z_0$ tham gia vào ước lượng, nhưng $z_0$ không được biết trước.

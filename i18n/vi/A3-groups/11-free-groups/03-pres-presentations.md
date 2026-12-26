@@ -1,7 +1,7 @@
 ---
 title: Phép trình bày nhóm
 source: content/A3-groups/11-free-groups/03-pres-presentations.md
-source_hash: "33c9a90d"
+source_hash: "ac3abf3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Hạt nhân của $\varphi$ là một nhóm con chuẩn tắc chứa $R$, nên n
 
 Để chứng tỏ rằng một nhóm $G$ có phép trình bày $\langle S \mid R \rangle$, bạn thường làm hai việc. Trước hết, bạn kiểm tra rằng các phần tử sinh của $G$ thỏa các từ quan hệ, để von Dyck cho một toàn ánh $P \to G$ và $|P| \geq |G|$. Sau đó, bạn dùng các từ quan hệ để chứng tỏ rằng mọi phần tử của $P$ có một trong $|G|$ dạng, để $|P| \leq |G|$. Với $G$ hữu hạn, toàn ánh khi đó là một song ánh.
 
-::: proposition prop:pres-dihedral (Một phép trình bày của nhóm nhị diện)
+::: proposition prop:pres-dihedral (Một phép trình bày của nhóm nhị diện) {lean="none: Lean chỉ chứng minh nhóm có biểu diễn này có toàn cấu lên D_n. Chưa chứng minh toàn cấu đó là một đẳng cấu"}
 Với $n \geq 3$,
 $$ D_n \cong \langle r, s \mid r^n, s^2, (sr)^2 \rangle . $$ {#eq:pres-dihedral}
 :::

@@ -10,7 +10,7 @@ Let $L$ be a Lagrangian on $Q$ that may depend on $t$. Describe a curve in $Q$ b
 $$ \hat{L}(q, t, w, u) = L\Bigl(q, \frac wu, t\Bigr)u , \qquad u > 0 . $$ {#eq:symn-extended}
 This is a Lagrangian on $Q \times \mathbb{R}$, defined on the open part $u > 0$ of the tangent bundle. Lagrange's equations and the proof of @thm:symn-noether use only values of the Lagrangian near the lifted curve, so they hold for $\hat{L}$ too.
 
-::: proposition prop:symn-energy (Energy is the integral of the shifts of time)
+::: proposition prop:symn-energy (Energy is the integral of the shifts of time) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 1. The momentum of the coordinate $t$ is $\partial\hat{L}/\partial u = -E(q, w/u, t)$, with the energy function $E$ of $L$.
 2. A curve $q(t)$ is a motion of $(Q, L)$ exactly when, for every parameter $\tau$ with $dt/d\tau > 0$, the curve $(q(\tau), t(\tau))$ satisfies Lagrange's equations of $\hat{L}$.
 3. If $L$ does not depend on $t$, the shifts $h_s(q, t) = (q, t + s)$ keep $\hat{L}$, and their Noether integral is $-E$.
@@ -39,7 +39,7 @@ This is the energy function @eq:lagm-frame-energy of the turning frame. In astro
 
 A uniform motion $\mathbf{x} \mapsto \mathbf{x} + \mathbf{u}t$ maps motions of $N$ points to motions, by Galileo's principle. But it changes the kinetic energy, so it does not keep $L$. It changes $L$ by the time derivative of a function, and such a term does not change the equations (@prop:lagm-gauge). Noether's theorem has a version for this case.
 
-::: proposition prop:symn-up-to-derivative (Symmetry up to a time derivative)
+::: proposition prop:symn-up-to-derivative (Symmetry up to a time derivative) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $X(q, t)$ be a vector field on $Q$ and $f(q, t)$ a function, both smooth. Suppose that for each smooth curve $q(t)$ in a chart
 $$ \sum_i \Bigl( \frac{\partial L}{\partial q^i}X^i + \frac{\partial L}{\partial v^i}\frac{d}{dt}X^i(q, t) \Bigr) = \frac{d}{dt}f(q, t) . $$ {#eq:symn-quasi}
 Then $\sum_i \frac{\partial L}{\partial v^i}X^i - f$ is constant along each motion.

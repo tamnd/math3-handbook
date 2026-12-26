@@ -65,7 +65,7 @@ The powers of $A = \begin{bmatrix} 0.9 & 2 \\ 0 & 0.8 \end{bmatrix}$, with $\rho
 
 For a number $a$ with $|a| < 1$ the geometric series gives $1/(1 - a) = 1 + a + a^2 + \cdots$. The same holds for matrices.
 
-::: proposition prop:man-neumann (Neumann series)
+::: proposition prop:man-neumann (Neumann series) {lean="none: Lean proves the Neumann series only when the operator norm of A is below 1. Mathlib has no version under the weaker hypothesis that the spectral radius is below 1"}
 Let $\rho(A) < 1$. Then $I - A$ is invertible, and
 $$ (I - A)^{-1} = \sum_{k=0}^{\infty} A^k , $$ {#eq:man-neumann}
 where the series converges entry by entry. If $\lVert A \rVert < 1$ in an operator norm, then $\lVert (I - A)^{-1} \rVert \le 1 / (1 - \lVert A \rVert)$.
@@ -73,9 +73,6 @@ where the series converges entry by entry. If $\lVert A \rVert < 1$ in an operat
 
 ::: proof
 Let $S_m = I + A + \dots + A^{m-1}$. Then $(I - A) S_m = I - A^m$. Choose $\varepsilon$ and $\lVert \cdot \rVert_N$ as in the proof of @thm:man-gelfand, with $q = \rho(A) + \varepsilon < 1$. Each entry of a matrix $B$ has size at most $C' \lVert B \rVert_N$ for a constant $C'$, so each entry of $A^k$ has size at most $C' q^k$. By comparison with the geometric series, $S_m$ converges entry by entry to a matrix $S$. Since $A^m \to 0$, the limit of $(I - A) S_m = I - A^m$ is $(I - A) S = I$. For the bound, $\lVert S_m \rVert \le \sum_{k < m} \lVert A \rVert^k \le 1 / (1 - \lVert A \rVert)$, and the norm of the limit obeys the same bound.
-:::
-
-::: lean prop:man-neumann
 :::
 
 The series explains when an iteration converges. To solve $x = Bx + c$, a method starts at any $x_0$ and computes $x_{k+1} = B x_k + c$. The error $e_k = x_k - x$ obeys $e_{k+1} = B e_k$, so $e_k = B^k e_0$. By @thm:man-gelfand the method converges from every start if and only if $\rho(B) < 1$, and then $x = (I - B)^{-1} c = \sum_k B^k c$. @exr:man-iteration applies this to the method of Jacobi.

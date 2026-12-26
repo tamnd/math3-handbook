@@ -8,7 +8,7 @@ At its lowest point a pendulum can rest, and a small push gives a small motion. 
 
 Let $(Q, L)$ be a natural mechanical system with $L = T - U$. The matrix $(g_{ij}(q))$ of the kinetic energy is positive definite, so by @prop:lagm-second-order-field the motions are the integral curves of a smooth vector field $Z$ on $TQ$. A point $p \in Q$ is an equilibrium of the system if the constant curve $\gamma(t) = p$ is a motion. The state of the system is then the point $(p, 0)$ of $TQ$, with the position $p$ and the velocity $0$.
 
-::: proposition prop:sosc-equilibria (Equilibria of a natural system)
+::: proposition prop:sosc-equilibria (Equilibria of a natural system) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 The point $p \in Q$ is an equilibrium of $L = T - U$ exactly when $p$ is a critical point of $U$, that is $dU(p) = 0$. The zeros of the field $Z$ are the points $(p, 0)$ with $dU(p) = 0$.
 :::
 
@@ -18,7 +18,7 @@ You prove this in @exr:sosc-equilibria. The double pendulum of @ex:lagm-double-p
 
 Stability is a property of the state, so it speaks about the position and the velocity. The equilibrium $p$ is stable if $(p, 0)$ is a stable equilibrium of $Z$ (@def:lyap-stable) in a natural chart. That is, a start near $p$ with a small velocity gives a motion that stays near $p$ with small velocities, for all $t \ge 0$. Every chart gives the same answer, since a change of charts is continuous in both directions.
 
-::: theorem thm:sosc-lagrange-dirichlet (Lagrange and Dirichlet)
+::: theorem thm:sosc-lagrange-dirichlet (Lagrange and Dirichlet) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 If the potential energy $U$ of a natural mechanical system has a strict local minimum at $p$, then $p$ is a stable equilibrium.
 :::
 
@@ -34,7 +34,7 @@ The Hessian of $U$ gives a quick test. If the matrix of the second derivatives o
 
 ## A maximum is unstable
 
-::: proposition prop:sosc-maximum-unstable (Instability at a maximum)
+::: proposition prop:sosc-maximum-unstable (Instability at a maximum) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $p$ be a critical point of $U$ whose matrix of second derivatives in a chart is negative definite. Then $p$ is an unstable equilibrium.
 :::
 

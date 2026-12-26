@@ -11,6 +11,9 @@ A **cochain complex of abelian groups** $C$ is a family of abelian groups $C^n$,
 $$ H^n(C) = Z^n(C) / B^n(C) . $$ {#eq:coh-cohomology}
 :::
 
+::: lean def:coh-cochain
+:::
+
 This is a chain complex (@def:shom-chain-complex) with the degrees raised, so the algebra of Chapters 6 and 7 holds. A *cochain map* $f \colon C \to C'$ is a family of maps $f^n \colon C^n \to C'^n$ with $\delta f = f \delta$, and it induces maps $f^* \colon H^n(C) \to H^n(C')$. A *cochain homotopy* between two cochain maps $f$ and $g$ is a family of maps $s \colon C^n \to C'^{n-1}$ with $\delta s + s \delta = f - g$. As for chains (@prop:shom-chain-homotopy), homotopic cochain maps induce the same maps on cohomology. A short exact sequence $0 \to A \to B \to C \to 0$ of cochain complexes gives a long exact sequence
 $$ \cdots \to H^n(A) \to H^n(B) \to H^n(C) \xrightarrow{\delta} H^{n+1}(A) \to H^{n+1}(B) \to \cdots $$ {#eq:coh-long-exact}
 by @thm:exc-long-exact, and it is natural. The connecting map sends the class of a cocycle $c \in C^n$ to the class of the element of $A^{n+1}$ that maps to $\delta b$, where $b \in B^n$ maps to $c$.

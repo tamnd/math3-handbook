@@ -12,6 +12,9 @@ $$ \partial \sigma = \sum_{i=0}^{n} (-1)^i \, \sigma \circ \delta_i , $$ {#eq:sh
 extended to chains by linearity, and $C_n(X) = 0$ for $n < 0$. The **singular homology** of $X$ is $H_n(X) = H_n(C(X))$.
 :::
 
+::: lean def:shom-singular
+:::
+
 Here a map is a continuous function, as in Chapter 1. The singular simplex need not be injective: a constant map $\Delta^n \to X$ is a singular simplex. The sets $X_n$ of singular $n$-simplices, with $d_i \sigma = \sigma \circ \delta_i$, satisfy @eq:shom-delta-identity. Indeed for $i < j$, @eq:shom-face-identity gives
 $$ d_i d_j \sigma = \sigma \circ \delta_j \circ \delta_i = \sigma \circ \delta_i \circ \delta_{j-1} = d_{j-1} d_i \sigma . $$
 So @prop:shom-dd gives $\partial \partial = 0$, and $C(X)$ is a chain complex.
@@ -30,6 +33,9 @@ The map $f_\sharp$ is a chain map. So $f$ induces homomorphisms $f_* \colon H_n(
 For a singular simplex $\sigma$,
 $$ \partial f_\sharp \sigma = \sum_i (-1)^i f \circ \sigma \circ \delta_i = f_\sharp \partial \sigma . $$
 So $f_\sharp$ is a chain map, and @prop:shom-chain-map-homology gives $f_*$. Also $(g \circ f)_\sharp = g_\sharp \circ f_\sharp$ and $(\mathrm{id}_X)_\sharp = \mathrm{id}$ hold on each simplex, hence on chains, and they pass to homology by @prop:shom-chain-map-homology.
+:::
+
+::: lean lem:shom-functor
 :::
 
 So homeomorphic spaces have isomorphic homology groups: if $f$ has the inverse $g$, then $g_* f_* = \mathrm{id}$ and $f_* g_* = \mathrm{id}$. In the language of categories, $H_n$ is a functor from spaces to abelian groups, as $\pi_1$ is a functor from pointed spaces to groups (@def:fgrp-induced).
@@ -59,6 +65,9 @@ $$ c = \sum_x m_x x - \Big( \sum_x m_x \Big) x_0 = \sum_x m_x (x - x_0) = \parti
 So $\ker \varepsilon = B_0(X)$, and $\varepsilon$ induces an isomorphism $H_0(X) \cong \mathbb{Z}$, which sends the class of each point to $1$.
 :::
 
+::: lean thm:shom-h0
+:::
+
 For example, a set of three points with the discrete topology has three path components, so $H_0 \cong \mathbb{Z}^3$. The topologist's sine curve of G1 is connected but has two path components, so $H_0 \cong \mathbb{Z}^2$. Homology sees path components, not components.
 
 ## The homology of a point
@@ -73,6 +82,9 @@ $$ \partial \sigma_n = \sum_{i=0}^{n} (-1)^i \sigma_{n-1} = \begin{cases} \sigma
 The complex is
 $$ \cdots \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \to 0 , $$
 with $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$, and so on. For odd $n$ we get $\ker \partial_n = \mathbb{Z}$ and $\operatorname{im} \partial_{n+1} = \mathbb{Z}$, so $H_n = 0$. For even $n \ge 2$ we get $\ker \partial_n = 0$. In degree $0$, $\ker \partial_0 = \mathbb{Z}$ and $\operatorname{im} \partial_1 = 0$, so $H_0 = \mathbb{Z}$.
+:::
+
+::: lean thm:shom-point
 :::
 
 ## Reduced homology

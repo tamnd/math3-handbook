@@ -1,7 +1,7 @@
 ---
 title: Mặt chính quy
 source: content/G3-curves-and-surfaces/03-regular-surfaces/01-rsf-definition.md
-source_hash: "eafa8aef"
+source_hash: "0aefafa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ \theta = \pi + 2\arctan\frac{y}{x - \rho} , \qquad \rho = \sqrt{x^2 + y^2} . 
 Phép chiếu nổi từ cực bắc $\mathbf{n} = (0, 0, 1)$ đưa một điểm $\mathbf{p} = (x, y, z) \ne \mathbf{n}$ của $S^2$ tới điểm mà đường thẳng qua $\mathbf{n}$ và $\mathbf{p}$ gặp mặt phẳng $z = 0$ (@fig:rsf-stereographic). Đường thẳng là $\mathbf{n} + t(\mathbf{p} - \mathbf{n})$, và tọa độ thứ ba của nó bằng $0$ khi $t = 1/(1 - z)$. Vậy
 $$ \pi_{\mathbf{n}}(x, y, z) = \Big( \frac{x}{1 - z}, \ \frac{y}{1 - z} \Big) . $$ {#eq:rsf-stereo}
 
-::: proposition prop:rsf-stereographic (Bản đồ chiếu nổi)
+::: proposition prop:rsf-stereographic (Bản đồ chiếu nổi) {lean="none: Lean chỉ chứng minh rằng ánh xạ là một song ánh từ mặt phẳng lên mặt cầu bỏ đi cực bắc, với phép chiếu là ánh xạ ngược, chứ không chứng minh rằng nó là một tham số hóa, cũng không chứng minh các công thức của x_u và x_v, hay bản đồ thứ hai và phép phủ"}
 Ánh xạ
 $$ \mathbf{x}(u, v) = \frac{1}{u^2 + v^2 + 1} \big( 2u, \ 2v, \ u^2 + v^2 - 1 \big) , \qquad (u, v) \in \mathbb{R}^2 , $$ {#eq:rsf-stereo-inverse}
 là một tham số hóa của $S^2$ với ảnh $S^2 \setminus \{ \mathbf{n} \}$, và nghịch đảo của nó là $\pi_{\mathbf{n}}$. Với $r^2 = u^2 + v^2$, nó có
@@ -92,9 +92,6 @@ Tổng bình phương của ba tọa độ là $\big( 4r^2 + (r^2 - 1)^2 \big)/(
 Các đạo hàm là
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$
 Tích vô hướng của hai vectơ trong ngoặc là $-2uv(1 - u^2 + v^2) - 2uv(1 + u^2 - v^2) + 4uv = 0$. Bình phương độ dài của vectơ thứ nhất là $(1 - u^2 + v^2)^2 + 4u^2v^2 + 4u^2 = (1 + u^2 + v^2)^2$, và của vectơ thứ hai cũng vậy khi đổi chỗ $u$ và $v$. Điều này cho @eq:rsf-stereo-metric, và hai đạo hàm trực giao và khác $\mathbf{0}$, nên chúng độc lập. Bản đồ thứ hai là ảnh gương của bản đồ thứ nhất qua mặt phẳng $z = 0$.
-:::
-
-::: lean prop:rsf-stereographic
 :::
 
 ::: figure fig:rsf-stereographic {fig=g3-rsf-stereographic width=0.7}

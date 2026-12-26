@@ -1,7 +1,7 @@
 ---
 title: "Tích tensor và hệ số"
 source: content/G5-algebraic-topology/09-cohomology/02-coh-coefficients.md
-source_hash: "224cd29e"
+source_hash: "7f6e5587"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Như trong A2 (@def:tp-bilinear), một ánh xạ $\beta \colon A \times B \to C
 Cho $A$ và $B$ là các nhóm abel. Cho $F$ là nhóm abel tự do với các cặp $(a, b) \in A \times B$ làm cơ sở, và cho $R \subseteq F$ là nhóm con sinh bởi các phần tử
 $$ (a + a', b) - (a, b) - (a', b) , \qquad (a, b + b') - (a, b) - (a, b') . $$
 Tích tensor của $A$ và $B$ là $A \otimes B = F / R$. Lớp của $(a, b)$ được viết là $a \otimes b$.
+:::
+
+::: lean def:coh-tensor
 :::
 
 Đây là **tích tensor của các nhóm abel**. Nó là cách dựng của A2 (@def:tp-tensor-product) với $\mathbb{Z}$ thay cho trường. Ánh xạ $(a, b) \mapsto a \otimes b$ là song tuyến tính, theo cách chọn $R$. Mỗi phần tử của $A \otimes B$ là một tổng hữu hạn $\sum_i a_i \otimes b_i$, và $(n a) \otimes b = n (a \otimes b) = a \otimes (n b)$ với mọi số nguyên $n$. Nói riêng $0 \otimes b = a \otimes 0 = 0$.
@@ -38,6 +41,9 @@ Cho $A$, $A'$ và $B$ là các nhóm abel và $n \ge 1$.
 4. Ánh xạ $(a, b) \mapsto b \otimes a$ là song tuyến tính, và ánh xạ ngược của nó cũng vậy.
 :::
 
+::: lean lem:coh-tensor-rules
+:::
+
 Vậy tích tensor của hai nhóm abel hữu hạn sinh suy ra được từ các nhân tử cyclic của chúng (@thm:fab-structure). Theo quy tắc 3, $\mathbb{Z}/m \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n) / m (\mathbb{Z}/n) \cong \mathbb{Z}/d$ với $d = \gcd(m, n)$. Ngoài ra $\mathbb{Q} \otimes \mathbb{Z}/n = 0$, vì $\mathbb{Q} = n \mathbb{Q}$, và $\mathbb{Z}^m \otimes \mathbb{Z}^k \cong \mathbb{Z}^{m k}$ theo các quy tắc 1 và 2.
 
 Tích tensor không giữ tính đơn ánh. Phép nhân với $2$ trên $\mathbb{Z}$ là đơn ánh, nhưng khi tensor với $\mathbb{Z}/2$ nó trở thành phép nhân với $2$ trên $\mathbb{Z}/2$, tức ánh xạ không. Nó giữ nửa còn lại của tính khớp.
@@ -50,6 +56,9 @@ Cho $A' \xrightarrow{i} A \xrightarrow{j} A'' \to 0$ là khớp, và cho $B$ là
 Ánh xạ $j \otimes 1$ là toàn ánh, vì $a'' \otimes b = j(a) \otimes b$ khi $j(a) = a''$. Ngoài ra $(j \otimes 1)(i \otimes 1) = j i \otimes 1 = 0$. Cho $Q$ là thương của $A \otimes B$ theo ảnh của $i \otimes 1$, để $j \otimes 1$ cảm sinh một ánh xạ $\bar{j} \colon Q \to A'' \otimes B$. Ta dựng một nghịch đảo của $\bar{j}$. Với $a'' \in A''$ và $b \in B$, chọn $a$ với $j(a) = a''$, và gửi $(a'', b)$ tới lớp của $a \otimes b$ trong $Q$. Một cách chọn khác là $a + i(a')$, làm $a \otimes b$ thay đổi một lượng $i(a') \otimes b$, một phần tử của ảnh. Vậy ánh xạ được định nghĩa tốt, và nó song tuyến tính. Đồng cấu mà nó cảm sinh là nghịch đảo của $\bar{j}$ trên các phần tử sinh. Vậy $\bar{j}$ là một đẳng cấu, và hạt nhân của $j \otimes 1$ là ảnh của $i \otimes 1$.
 
 Với một dãy chẻ ra, $A \cong A' \oplus A''$ với $i$ và $j$ là phép nhúng và phép chiếu, và quy tắc 2 của @lem:coh-tensor-rules cho khẳng định.
+:::
+
+::: lean lem:coh-right-exact
 :::
 
 ## Đồng điều với hệ số

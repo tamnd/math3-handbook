@@ -13,6 +13,9 @@ Let $X$ be a space whose rational homology groups $H_k(X; \mathbb{Q})$ have fini
 $$ L(f) = \sum_{k \ge 0} (-1)^k \operatorname{tr} \big( f_* \colon H_k(X; \mathbb{Q}) \to H_k(X; \mathbb{Q}) \big) . $$ {#eq:lef-number}
 :::
 
+::: lean def:lef-number
+:::
+
 Let $F_k = H_k(X) / T_k$ for the torsion subgroup $T_k$, a free group of rank $b_k$. The map $f_*$ sends $T_k$ into $T_k$, so it induces a map of $F_k$, with an integer matrix in a basis of $F_k$. That basis is also a basis of $H_k(X) \otimes \mathbb{Q}$, where $f_*$ has the same matrix. So $L(f)$ is the alternating sum of the traces of $f_*$ on the free parts of $H_k(X)$, and it is an integer.
 
 ::: proposition prop:lef-homotopy-invariance (Rules for the Lefschetz number) {lean="none: this library has not stated it yet"}

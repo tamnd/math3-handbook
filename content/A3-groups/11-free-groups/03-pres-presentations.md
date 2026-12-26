@@ -54,7 +54,7 @@ The kernel of $\varphi$ is a normal subgroup that contains $R$, so it contains $
 
 To show that a group $G$ has the presentation $\langle S \mid R \rangle$, you usually do two things. First you check that the generators of $G$ satisfy the relators, so that von Dyck gives an onto map $P \to G$ and $|P| \geq |G|$. Then you use the relators to show that every element of $P$ has one of $|G|$ forms, so that $|P| \leq |G|$. For finite $G$ the onto map is then a bijection.
 
-::: proposition prop:pres-dihedral (A presentation of the dihedral group)
+::: proposition prop:pres-dihedral (A presentation of the dihedral group) {lean="none: Lean shows only that the group with this presentation maps onto D_n. That this map is an isomorphism is not proved"}
 For $n \geq 3$,
 $$ D_n \cong \langle r, s \mid r^n, s^2, (sr)^2 \rangle . $$ {#eq:pres-dihedral}
 :::

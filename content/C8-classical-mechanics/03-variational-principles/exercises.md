@@ -103,3 +103,6 @@ example {E : Type*} [AddCommGroup E] [Module ℝ E]
   sorry
 ```
 :::
+
+::: lean exr:varp-lean-stationary
+:::

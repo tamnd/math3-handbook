@@ -29,7 +29,7 @@ On each torus the angles are only shifted by constants, so $(\varphi, I)$ is aga
 *The equations.* $H$ is constant on each torus: $dH = \omega(X_H, \cdot)$ vanishes on its tangent vectors by claim 4 of @prop:larn-commuting and @prop:larn-lagrangian. So $H = E(I)$, and @eq:larn-equations are Hamilton's equations in canonical coordinates, with $\varphi$ as position and $I$ as momentum.
 :::
 
-::: definition def:larn-action-angle (Action-angle variables)
+::: definition def:larn-action-angle (Action-angle variables) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Coordinates $(\varphi, I)$ as in @thm:larn-action-angle, with angles $\varphi_j$ modulo $2\pi$, are **action-angle variables** near $\mathcal{T}$. The $I_j$ are the **action variables** and the $\varphi_j$ are the **angle variables**.
 :::
 
@@ -47,7 +47,7 @@ By @ex:cano-polar and the canonical map $(q, p) \mapsto (q/\sqrt\nu, \sqrt\nu\,p
 
 Classical books find the angles from a function $S$. This is the method of Chapter 9 (@def:hjac-generating-function and @prop:hjac-separation).
 
-::: proposition prop:larn-generating (The angles from $S$)
+::: proposition prop:larn-generating (The angles from $S$) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $N = T^*Q$, and let $x \in W$ be a point near which $(q, I) = (q^1, \dots, q^n, I_1, \dots, I_n)$ are coordinates of $N$. Near $x$ there is a smooth function $S(q, I)$ with
 $$ p_i = \frac{\partial S}{\partial q^i} , \qquad \varphi_j = \frac{\partial S}{\partial I_j} . $$ {#eq:larn-generating}
 For fixed $I$, the differences of $S$ are the integrals $\int p\,dq$ along curves on the torus.
@@ -65,7 +65,7 @@ A torus has folds over $Q$: the points where the projection to $Q$ is not a loca
 
 ## The period of one degree of freedom
 
-::: corollary cor:larn-period (Period and action)
+::: corollary cor:larn-period (Period and action) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $n = 1$, and let the regular component of $H = E$ be a closed curve for each $E$ in an open interval, in a smooth family. Let $I(E)$ be its action, with $\gamma$ oriented along the motion. Then the period is
 $$ T(E) = 2\pi\,\frac{dI}{dE}(E) . $$ {#eq:larn-period}
 :::

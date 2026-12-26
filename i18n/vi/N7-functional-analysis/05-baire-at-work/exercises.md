@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/05-baire-at-work/exercises.md
-source_hash: "87e986d6"
+source_hash: "55b4bd73"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Dùng @alg:omap-lebesgue.
 
 ::: exercise exr:omap-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `E` và `F` là các không gian Banach thực, và cho `T : E →L[ℝ] F` là toàn ánh. Chứng minh `IsOpenMap T`, như trong @thm:omap-open-mapping. Sau đó cho `T` thêm là đơn ánh, và dựng `S : F →L[ℝ] E` với `T (S y) = y` với mọi `y`, như trong @thm:omap-bounded-inverse.
+:::
+
+::: lean exr:omap-lean
 :::
 
 ::: exercise exr:omap-open-from-inverse {level=3}

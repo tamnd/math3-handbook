@@ -17,7 +17,7 @@ has a solution $y \ne 0$. Such a $\lambda$ is an eigenvalue of the problem, and 
 
 With $L y = y''$ the problem is $-y'' = \lambda y$. The operator $y \mapsto -y''$ on the functions that meet the conditions plays the role of a matrix, and the definition is that of an [[eigenvalue]] in A1, with functions in place of vectors. By @thm:bvp-alternative, $\lambda$ is an eigenvalue exactly when the problem $L y + \lambda y = g$ with these conditions is in the second case.
 
-::: proposition prop:bvp-dirichlet-eigen (Eigenvalues of $-y'' = \lambda y$)
+::: proposition prop:bvp-dirichlet-eigen (Eigenvalues of $-y'' = \lambda y$) {lean="none: the proof needs the general solution of the equation with each of the three boundary conditions, which this library has not stated yet"}
 On $[0, L]$ the real eigenvalues and the eigenfunctions of $-y'' = \lambda y$ are the following.
 
 1. Dirichlet conditions $y(0) = y(L) = 0$: $\lambda_n = \big( \frac{n\pi}{L} \big)^2$ for $n \ge 1$, with the eigenfunctions $\sin \frac{n\pi t}{L}$.
@@ -35,9 +35,6 @@ The boundary term is $0$ in each case: in the first $y$ vanishes at the ends, in
 Now let $\lambda = \mu^2$ with $\mu > 0$, so $y = c_1 \cos \mu t + c_2 \sin \mu t$ and $y' = \mu (-c_1 \sin \mu t + c_2 \cos \mu t)$. For Dirichlet conditions $y(0) = 0$ gives $c_1 = 0$, and $y(L) = c_2 \sin \mu L = 0$ with $c_2 \ne 0$ needs $\mu L = n\pi$. For Neumann conditions $y'(0) = 0$ gives $c_2 = 0$, and $y'(L) = -c_1 \mu \sin \mu L = 0$ needs $\mu L = n \pi$. For periodic conditions the two equations are
 $$ c_1 (\cos \mu L - 1) + c_2 \sin \mu L = 0 , \qquad -c_1 \sin \mu L + c_2 (\cos \mu L - 1) = 0 . $$
 The determinant of this system is $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \cos \mu L$. It is $0$ exactly when $\mu L = 2n\pi$, and then all four coefficients are $0$, so every pair $(c_1, c_2)$ is a solution.
-:::
-
-::: lean prop:bvp-dirichlet-eigen
 :::
 
 The same integration by parts with the complex conjugate $\bar y$ in place of $y$ shows that there are no other complex eigenvalues. For the Dirichlet problem the eigenfunction $\sin \frac{n\pi t}{L}$ has exactly $n - 1$ zeros inside the interval, as @fig:bvp-eigenfunctions shows for $L = 1$.

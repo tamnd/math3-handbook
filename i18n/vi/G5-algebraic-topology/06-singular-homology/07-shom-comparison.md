@@ -1,7 +1,7 @@
 ---
 title: "So sánh đơn hình và kỳ dị"
 source: content/G5-algebraic-topology/06-singular-homology/07-shom-comparison.md
-source_hash: "2384dbc6"
+source_hash: "2dcd353e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Thêm ba hệ quả nữa suy ra ngay. Thứ nhất, hai phức Delta có không
 
 ::: definition def:shom-betti (Số Betti)
 Cho $X$ là một không gian có các nhóm đồng điều hữu hạn sinh. **Số Betti của một không gian** $X$ ở bậc $n$ là hạng $b_n(X)$ của $H_n(X)$ (@def:fab-rank). Các nhân tử bất biến của nhóm con xoắn của $H_n(X)$ là các hệ số xoắn của nó.
+:::
+
+::: lean def:shom-betti
 :::
 
 Theo @thm:fab-structure, $H_n(X) \cong \mathbb{Z}^{b_n(X)} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_k$, với các hệ số xoắn $d_1 \mid d_2 \mid \cdots \mid d_k$ lớn hơn $1$. Các số này xác định nhóm. Số Betti $b_n$ cũng là số chiều của không gian vectơ $H_n(X) \otimes \mathbb{Q}$, và @thm:shom-snf-homology cho $b_n = c_n - r_n - r_{n+1}$ với một phức hữu hạn.

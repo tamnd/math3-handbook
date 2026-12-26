@@ -13,6 +13,9 @@ The map $\partial_n$ is the **boundary homomorphism** of degree $n$. The element
 $$ H_n(C) = Z_n(C) / B_n(C) . $$
 :::
 
+::: lean def:shom-chain-complex
+:::
+
 The condition @eq:shom-dd-zero says that $B_n(C) \subseteq Z_n(C)$, so the quotient is defined. Two cycles in the same class are homologous: they differ by a boundary. We often drop the index and write $\partial \partial = 0$. In all our examples $C_n = 0$ for $n < 0$, and in the finite examples also for large $n$. We write such a complex as a row of maps from left to right,
 $$ \cdots \to C_2 \xrightarrow{\partial_2} C_1 \xrightarrow{\partial_1} C_0 \to 0 . $$
 
@@ -27,6 +30,9 @@ Let $C$ and $D$ be chain complexes. A **chain map** $f \colon C \to D$ is a fami
 $$ \partial_n \circ f_n = f_{n-1} \circ \partial_n \qquad \text{for each } n . $$
 :::
 
+::: lean def:shom-chain-map
+:::
+
 The square of maps from $C_n$ to $D_{n-1}$ commutes: we can apply $f$ and then the boundary of $D$, or the boundary of $C$ and then $f$. The identity is a chain map, and so is a composite of chain maps.
 
 ::: proposition prop:shom-chain-map-homology (Chain maps act on homology)
@@ -39,6 +45,9 @@ For chain maps $f \colon C \to D$ and $g \colon D \to E$ we have $(g \circ f)_* 
 If $\partial z = 0$, then $\partial f(z) = f(\partial z) = 0$. If $z = \partial c$, then $f(z) = f(\partial c) = \partial f(c)$. So $f_n$ maps $Z_n(C)$ into $Z_n(D)$ and $B_n(C)$ into $B_n(D)$, and it induces a homomorphism of the quotients. Both formulas for composites hold on representatives: $(g \circ f)_*[z] = [g(f(z))] = g_* f_* [z]$.
 :::
 
+::: lean prop:shom-chain-map-homology
+:::
+
 ## Chain homotopies
 
 Two chain maps can induce the same map on homology without being equal. The algebraic reason is a chain homotopy. Section 6.5 builds one from each homotopy of maps between spaces.
@@ -49,6 +58,9 @@ $$ \partial_{n+1} \circ s_n + s_{n-1} \circ \partial_n = g_n - f_n \qquad \text{
 When there is one, $f$ and $g$ are chain homotopic.
 :::
 
+::: lean def:shom-chain-homotopy
+:::
+
 The maps $s_n$ go up one degree, so they are not a chain map. Each of the two terms of @eq:shom-chain-homotopy is a composite $C_n \to D_n$.
 
 ::: proposition prop:shom-chain-homotopy (Chain homotopic maps agree on homology)
@@ -57,6 +69,9 @@ If $f, g \colon C \to D$ are chain homotopic, then $f_* = g_* \colon H_n(C) \to 
 
 ::: proof
 Let $z$ be an $n$-cycle. Then $\partial z = 0$, so @eq:shom-chain-homotopy gives $g(z) - f(z) = \partial s(z) + s(\partial z) = \partial s(z)$. This is a boundary, so $[g(z)] = [f(z)]$.
+:::
+
+::: lean prop:shom-chain-homotopy
 :::
 
 Chain homotopy is an equivalence relation on the chain maps from $C$ to $D$. A chain map $f \colon C \to D$ is a chain homotopy equivalence if there is a chain map $g \colon D \to C$ with two properties. The map $g \circ f$ is chain homotopic to the identity of $C$, and $f \circ g$ is chain homotopic to the identity of $D$. Then $g_* f_*$ and $f_* g_*$ are identities, by @prop:shom-chain-map-homology and @prop:shom-chain-homotopy. So $f_*$ is an isomorphism in each degree.

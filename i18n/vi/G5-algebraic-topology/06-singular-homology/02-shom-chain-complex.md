@@ -1,7 +1,7 @@
 ---
 title: "Phức xích"
 source: content/G5-algebraic-topology/06-singular-homology/02-shom-chain-complex.md
-source_hash: "b87ad68f"
+source_hash: "749b4c0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **phức xích các nhóm abel** $C$ là một họ các nhóm abel $C_n$,
 $$ \partial_{n-1} \circ \partial_n = 0 \qquad \text{for each } n . $$ {#eq:shom-dd-zero}
 Ánh xạ $\partial_n$ là **đồng cấu biên** bậc $n$. Các phần tử của $Z_n(C) = \ker \partial_n$ là các chu trình $n$ chiều, và các phần tử của $B_n(C) = \operatorname{im} \partial_{n+1}$ là các biên $n$ chiều. **Nhóm đồng điều của một phức xích** ở bậc $n$ là thương
 $$ H_n(C) = Z_n(C) / B_n(C) . $$
+:::
+
+::: lean def:shom-chain-complex
 :::
 
 Điều kiện @eq:shom-dd-zero nói rằng $B_n(C) \subseteq Z_n(C)$, nên thương này được xác định. Hai chu trình trong cùng một lớp được gọi là đồng điều với nhau: chúng sai khác nhau một biên. Ta thường bỏ chỉ số và viết $\partial \partial = 0$. Trong mọi ví dụ của ta, $C_n = 0$ khi $n < 0$, và trong các ví dụ hữu hạn thì điều đó cũng đúng khi $n$ lớn. Ta viết một phức như vậy thành một hàng các ánh xạ từ trái sang phải,
@@ -31,6 +34,9 @@ Cho $C$ và $D$ là các phức xích. Một **ánh xạ xích** $f \colon C \to
 $$ \partial_n \circ f_n = f_{n-1} \circ \partial_n \qquad \text{for each } n . $$
 :::
 
+::: lean def:shom-chain-map
+:::
+
 Hình vuông các ánh xạ từ $C_n$ tới $D_{n-1}$ giao hoán: ta có thể áp dụng $f$ rồi lấy biên của $D$, hoặc lấy biên của $C$ rồi áp dụng $f$. Ánh xạ đồng nhất là một ánh xạ xích, và hợp thành của các ánh xạ xích cũng vậy.
 
 ::: proposition prop:shom-chain-map-homology (Ánh xạ xích tác động lên đồng điều)
@@ -43,6 +49,9 @@ Với các ánh xạ xích $f \colon C \to D$ và $g \colon D \to E$, ta có $(g
 Nếu $\partial z = 0$ thì $\partial f(z) = f(\partial z) = 0$. Nếu $z = \partial c$ thì $f(z) = f(\partial c) = \partial f(c)$. Vậy $f_n$ ánh xạ $Z_n(C)$ vào $Z_n(D)$ và $B_n(C)$ vào $B_n(D)$, và nó cảm sinh một đồng cấu giữa các thương. Cả hai công thức cho hợp thành đều đúng trên các đại diện: $(g \circ f)_*[z] = [g(f(z))] = g_* f_* [z]$.
 :::
 
+::: lean prop:shom-chain-map-homology
+:::
+
 ## Đồng luân xích
 
 Hai ánh xạ xích có thể cảm sinh cùng một ánh xạ trên đồng điều mà không bằng nhau. Lý do đại số là một đồng luân xích. Mục 6.5 dựng một đồng luân xích từ mỗi đồng luân giữa các ánh xạ giữa các không gian.
@@ -53,6 +62,9 @@ $$ \partial_{n+1} \circ s_n + s_{n-1} \circ \partial_n = g_n - f_n \qquad \text{
 Khi có một đồng luân xích như vậy, ta nói $f$ và $g$ đồng luân xích với nhau.
 :::
 
+::: lean def:shom-chain-homotopy
+:::
+
 Các ánh xạ $s_n$ tăng bậc lên một, nên chúng không phải là một ánh xạ xích. Mỗi số hạng trong hai số hạng của @eq:shom-chain-homotopy là một hợp thành $C_n \to D_n$.
 
 ::: proposition prop:shom-chain-homotopy (Các ánh xạ đồng luân xích trùng nhau trên đồng điều)
@@ -61,6 +73,9 @@ Nếu $f, g \colon C \to D$ đồng luân xích với nhau thì $f_* = g_* \colo
 
 ::: proof
 Cho $z$ là một chu trình $n$ chiều. Khi đó $\partial z = 0$, nên @eq:shom-chain-homotopy cho $g(z) - f(z) = \partial s(z) + s(\partial z) = \partial s(z)$. Đây là một biên, nên $[g(z)] = [f(z)]$.
+:::
+
+::: lean prop:shom-chain-homotopy
 :::
 
 Đồng luân xích là một quan hệ tương đương trên các ánh xạ xích từ $C$ tới $D$. Một ánh xạ xích $f \colon C \to D$ là một tương đương đồng luân xích nếu có một ánh xạ xích $g \colon D \to C$ với hai tính chất. Ánh xạ $g \circ f$ đồng luân xích với ánh xạ đồng nhất của $C$, và $f \circ g$ đồng luân xích với ánh xạ đồng nhất của $D$. Khi đó $g_* f_*$ và $f_* g_*$ là các ánh xạ đồng nhất, theo @prop:shom-chain-map-homology và @prop:shom-chain-homotopy. Vậy $f_*$ là một đẳng cấu ở mỗi bậc.

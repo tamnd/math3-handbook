@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A7-commutative-algebra/02-localization/exercises.md
-source_hash: "e4a6ccad"
+source_hash: "21f16c34"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,4 +93,7 @@ example (R : Type*) [CommRing R] (P : Ideal R) [P.IsPrime] :
     IsLocalRing (Localization.AtPrime P) := by
   sorry
 ```
+:::
+
+::: lean exr:lclz-lean
 :::

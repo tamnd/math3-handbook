@@ -1,7 +1,7 @@
 ---
 title: Bán kính phổ
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/02-man-spectral-radius.md
-source_hash: "b0ca2eba"
+source_hash: "9d06e8f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Các lũy thừa của $A = \begin{bmatrix} 0.9 & 2 \\ 0 & 0.8 \end{bmatrix}$, v
 
 Với một số $a$ có $|a| < 1$, chuỗi hình học cho $1/(1 - a) = 1 + a + a^2 + \cdots$. Điều tương tự đúng với ma trận.
 
-::: proposition prop:man-neumann (Chuỗi Neumann)
+::: proposition prop:man-neumann (Chuỗi Neumann) {lean="none: Lean chỉ chứng minh chuỗi Neumann khi chuẩn toán tử của A nhỏ hơn 1. Mathlib chưa có phiên bản với giả thiết yếu hơn là bán kính phổ nhỏ hơn 1"}
 Cho $\rho(A) < 1$. Khi đó $I - A$ khả nghịch, và
 $$ (I - A)^{-1} = \sum_{k=0}^{\infty} A^k , $$ {#eq:man-neumann}
 trong đó chuỗi hội tụ theo từng phần tử. Nếu $\lVert A \rVert < 1$ theo một chuẩn toán tử, thì $\lVert (I - A)^{-1} \rVert \le 1 / (1 - \lVert A \rVert)$.
@@ -77,9 +77,6 @@ trong đó chuỗi hội tụ theo từng phần tử. Nếu $\lVert A \rVert < 
 
 ::: proof
 Đặt $S_m = I + A + \dots + A^{m-1}$. Khi đó $(I - A) S_m = I - A^m$. Chọn $\varepsilon$ và $\lVert \cdot \rVert_N$ như trong chứng minh của @thm:man-gelfand, với $q = \rho(A) + \varepsilon < 1$. Mỗi phần tử của một ma trận $B$ có độ lớn không quá $C' \lVert B \rVert_N$ với một hằng số $C'$, nên mỗi phần tử của $A^k$ có độ lớn không quá $C' q^k$. So sánh với chuỗi hình học, $S_m$ hội tụ theo từng phần tử tới một ma trận $S$. Vì $A^m \to 0$, giới hạn của $(I - A) S_m = I - A^m$ là $(I - A) S = I$. Với cận, $\lVert S_m \rVert \le \sum_{k < m} \lVert A \rVert^k \le 1 / (1 - \lVert A \rVert)$, và chuẩn của giới hạn cũng thỏa cùng cận đó.
-:::
-
-::: lean prop:man-neumann
 :::
 
 Chuỗi này giải thích khi nào một phép lặp hội tụ. Để giải $x = Bx + c$, một phương pháp bắt đầu tại một $x_0$ bất kỳ và tính $x_{k+1} = B x_k + c$. Sai số $e_k = x_k - x$ thỏa $e_{k+1} = B e_k$, nên $e_k = B^k e_0$. Theo @thm:man-gelfand, phương pháp hội tụ từ mọi điểm đầu khi và chỉ khi $\rho(B) < 1$, và khi đó $x = (I - B)^{-1} c = \sum_k B^k c$. @exr:man-iteration áp dụng điều này cho phương pháp Jacobi.

@@ -133,3 +133,6 @@ example (R : Type*) [CommRing R] [IsLocalRing R] [IsNoetherianRing R] :
   sorry
 ```
 :::
+
+::: lean exr:rlr-lean
+:::

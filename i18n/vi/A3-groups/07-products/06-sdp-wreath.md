@@ -1,7 +1,7 @@
 ---
 title: Tích vòng hoa
 source: content/A3-groups/07-products/06-sdp-wreath.md
-source_hash: "b96e1045"
+source_hash: "26c092f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một ma trận hoán vị có dấu là một ma trận $n \times n$ có đúng
 Tám ma trận hoán vị có dấu với $n = 2$, mỗi ma trận được vẽ bằng ảnh của $e_1$, nét liền, và của $e_2$, nét đứt. Hàng trên giữ nguyên các trục và đổi dấu; hàng dưới đổi chỗ hai trục. Đó là 8 phép đối xứng của hình vuông.
 :::
 
-::: proposition prop:sdp-hyperoctahedral-order (Các phép đối xứng của hình lập phương)
+::: proposition prop:sdp-hyperoctahedral-order (Các phép đối xứng của hình lập phương) {lean="none: Lean chỉ chứng minh cấp 2^n n! của B_n, một bước của mệnh đề. Các phép đối xứng của hình lập phương và tích bện chưa được hình thức hóa"}
 Cho $C = [-1, 1]^n$ là hình lập phương trong $\mathbb{R}^n$.
 1. Một ma trận trực giao $A$ thỏa mãn $A(C) = C$ khi và chỉ khi $A \in B_n$.
 2. $B_n \cong \mathbb{Z}/2 \wr S_n$, nên $|B_n| = 2^n \, n!$.

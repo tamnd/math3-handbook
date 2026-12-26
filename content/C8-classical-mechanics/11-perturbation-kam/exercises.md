@@ -83,3 +83,6 @@ example (x : ℝ) (N : ℕ) (hN : 0 < N) :
   sorry
 ```
 :::
+
+::: lean exr:kam-lean
+:::

@@ -18,7 +18,7 @@ If the three vertices lie on one line, the triangle is a segment, and its bounda
 
 The next result is **Goursat's theorem**. Its second part allows one point where $f$ is only continuous.
 
-::: theorem thm:cint-goursat (Goursat's theorem)
+::: theorem thm:cint-goursat (Goursat's theorem) {lean="none: Mathlib has the integral over the boundary of a rectangle, but not over the boundary of a triangle"}
 Let $U$ be an open set, and let $T \subseteq U$ be a triangle.
 
 1. If $f$ is holomorphic on $U$, then $\oint_{\partial T} f(z) \, dz = 0$.
@@ -39,9 +39,6 @@ So $\eta \le d \, \ell \, \varepsilon_n$ for each $n$. The triangles $T_n$ shrin
 Part 2. If $p \notin T$, part 1 applies to $f$ on the open set $U \setminus \{p\}$. Suppose that $p$ is a vertex, say $p = z_0$. For $0 < s < 1$ let $q = z_0 + s(z_1 - z_0)$ and $r = z_0 + s(z_2 - z_0)$. The triangle $T$ is the union of the triangles $[z_0, q, r]$, $[q, z_1, z_2]$ and $[q, z_2, r]$, and the inner sides cancel as before. The last two triangles do not contain $p$, so their integrals are $0$. The first one has the perimeter $s \ell$. Let $M$ be the maximum of $|f|$ on $T$. Then
 $$ \Big| \oint_{\partial T} f(z) \, dz \Big| = \Big| \oint_{[z_0, q, r, z_0]} f(z) \, dz \Big| \le M s \ell , $$
 for every $s > 0$, and so the integral is $0$. If $p$ lies in $T$ but is no vertex, the segments from $p$ to the three vertices cut $T$ into three triangles with the vertex $p$. Some of them may be segments. Their boundaries add up to $\partial T$, and each has the integral $0$.
-:::
-
-::: lean thm:cint-goursat
 :::
 
 @fig:cint-goursat shows the nested triangles. Only $f'(z_0)$ at the one point $z_0$ enters the estimate, but $z_0$ is not known in advance.

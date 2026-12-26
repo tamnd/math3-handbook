@@ -96,3 +96,6 @@ example {n : Type*} [Fintype n] (T U : Matrix n n ℝ) (hT : T.PosDef) (hU : U.P
   sorry
 ```
 :::
+
+::: lean exr:sosc-lean
+:::

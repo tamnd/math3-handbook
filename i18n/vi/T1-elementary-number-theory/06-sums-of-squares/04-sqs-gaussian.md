@@ -1,7 +1,7 @@
 ---
 title: Số nguyên Gauss
 source: content/T1-elementary-number-theory/06-sums-of-squares/04-sqs-gaussian.md
-source_hash: "299da5a9"
+source_hash: "04959723"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Kết quả $\gamma$ là một ước chung lớn nhất của $\alpha$ và $\be
 
 ## Các số nguyên tố Gauss
 
-::: theorem thm:sqs-gaussian-primes (Các số nguyên tố Gauss)
+::: theorem thm:sqs-gaussian-primes (Các số nguyên tố Gauss) {lean="none: thư viện này có các số nguyên tố hữu tỉ vẫn là số nguyên tố trong các số nguyên Gauss, nhưng không có danh sách tất cả các số nguyên tố Gauss sai khác một đơn vị"}
 Không kể các đơn vị, các số nguyên tố Gauss là:
 
 - $1 + i$, có chuẩn 2;

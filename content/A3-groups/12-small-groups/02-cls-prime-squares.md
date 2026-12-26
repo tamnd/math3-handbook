@@ -18,7 +18,7 @@ So the orders 2, 3, 5, 7, 11 and 13 give one group each. A group of prime order 
 
 ## Orders p squared
 
-::: proposition prop:cls-p-squared (Groups of order p squared)
+::: proposition prop:cls-p-squared (Groups of order p squared) {lean="none: Lean proves only that a group of order p squared is abelian, and that it is cyclic or every element has g^p = e. The two isomorphism types, the fact that the group is exactly one of them, and the order profiles are not proved"}
 Let $p$ be a prime. Every group of order $p^2$ is isomorphic to exactly one of $\mathbb{Z}/p^2$ and $\mathbb{Z}/p \times \mathbb{Z}/p$. Their order profiles are
 $$ \mathbb{Z}/p^2 : \ 1{:}1 \ \ p{:}(p - 1) \ \ p^2{:}(p^2 - p), \qquad \mathbb{Z}/p \times \mathbb{Z}/p : \ 1{:}1 \ \ p{:}(p^2 - 1). $$ {#eq:cls-p-squared-profiles}
 :::

@@ -88,16 +88,13 @@ return false
 
 Each box of a cereal holds one of $n$ kinds of coupons, each kind with the probability $1/n$, independently. How many boxes must you buy, on average, to collect all $n$ kinds? Let $T$ be this number of boxes. We write $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$ for the $n$-th harmonic number.
 
-::: proposition prop:coupon-collector (The coupon collector)
+::: proposition prop:coupon-collector (The coupon collector) {lean="none: Lean adds only the means of the n waiting times, since the space of infinite runs of boxes and the random variable T are not built"}
 The expected number of boxes is $\mathbb{E}[T] = n H_n$.
 :::
 
 ::: proof
 Split the boxes into stages. Stage $i$, for $i = 0, 1, \dots, n - 1$, starts when you hold $i$ kinds and ends with the box that brings a new kind. Let $T_i$ be the number of boxes in stage $i$, so $T = T_0 + T_1 + \dots + T_{n-1}$. In stage $i$ each box brings a new kind with the probability $(n - i)/n$, independently of the earlier boxes. So $T_i$ is a waiting time for a success with this probability, and its mean is $n/(n - i)$. By linearity,
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
-:::
-
-::: lean prop:coupon-collector
 :::
 
 The last stages are the slow ones: the last kind by itself takes $n$ boxes on average. Chapter 16 shows that $H_n$ lies between $\ln n$ and $\ln n + 1$, so $\mathbb{E}[T]$ is close to $n \ln n$. For $n = 50$ kinds, $\mathbb{E}[T] = 50 H_{50} \approx 225$. @fig:coupon-collector compares the formula with a simulation.

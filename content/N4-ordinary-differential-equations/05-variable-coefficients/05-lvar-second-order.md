@@ -39,7 +39,7 @@ $$ t^2 y'' + a t y' + b y = 0 , \qquad t > 0 , $$ {#eq:lvar-euler-cauchy}
 with real constants $a$ and $b$ is an **Euler-Cauchy equation**. Each term keeps its form under the scaling $t \mapsto ct$, since $t^k \frac{d^k}{dt^k}$ does not change. This suggests a power $y = t^r$. It gives $t^r \big( r(r - 1) + a r + b \big)$, so $t^r$ is a solution exactly when
 $$ r(r - 1) + a r + b = 0 . $$ {#eq:lvar-indicial}
 
-::: proposition prop:lvar-euler-cauchy (Solutions of the Euler-Cauchy equation)
+::: proposition prop:lvar-euler-cauchy (Solutions of the Euler-Cauchy equation) {lean="none: the proof needs the solutions for a double root and for complex roots of the characteristic equation, and their linear independence, which this library has not stated yet"}
 Let $r_1$, $r_2$ be the roots of @eq:lvar-indicial. A fundamental system of @eq:lvar-euler-cauchy on $(0, \infty)$ is
 
 1. $t^{r_1}$, $t^{r_2}$ if $r_1 \ne r_2$ are real;
@@ -51,9 +51,6 @@ Let $r_1$, $r_2$ be the roots of @eq:lvar-indicial. A fundamental system of @eq:
 Put $t = e^s$ and $u(s) = y(e^s)$. Then $u'(s) = t y'(t)$ and $u''(s) = t^2 y''(t) + t y'(t)$, so $t^2 y'' = u'' - u'$ and @eq:lvar-euler-cauchy becomes
 $$ u'' + (a - 1) u' + b u = 0 . $$
 Its characteristic polynomial $\lambda^2 + (a - 1)\lambda + b$ is the polynomial of @eq:lvar-indicial. By @thm:lsys-order-n-basis a fundamental system is $e^{r_1 s}, e^{r_2 s}$, or $e^{rs}, s e^{rs}$, or $e^{\alpha s}\cos \beta s, e^{\alpha s} \sin \beta s$ in the three cases. With $s = \ln t$ these are the functions of the list. The map $u \mapsto y = u \circ \ln$ is a linear bijection between the solution spaces, so independent functions stay independent.
-:::
-
-::: lean prop:lvar-euler-cauchy
 :::
 
 On $(-\infty, 0)$ the same holds with $|t|$ in place of $t$. At $t = 0$ the leading coefficient $t^2$ vanishes, and the solutions show what can happen at such a point. They can be smooth there, as $t$ and $t^2$ for $t^2 y'' - 2ty' + 2y = 0$. They can tend to infinity, as $t^{-1}$. Or they can oscillate infinitely often, as in the third case. Chapter 6 shows that near a regular singular point every equation looks like an Euler-Cauchy equation.

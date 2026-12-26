@@ -17,7 +17,7 @@ Let $A$ be a set, and let $h(A)$ be its Hartogs number, from @thm:crd-hartogs. B
 
 The proof uses Hartogs' theorem, which needs no choice. Hartogs worked in Zermelo's axioms without choice, and his paper gives this proof [@hartogs1915].
 
-::: theorem thm:cho-equivalence (Choice, well-ordering, Zorn and comparability)
+::: theorem thm:cho-equivalence (Choice, well-ordering, Zorn and comparability) {lean="none: Lean always has the axiom of choice, so an equivalence over ZF has no Lean form, and each statement is a theorem of Lean"}
 Over ZF, these statements are equivalent.
 
 1. The axiom of choice.
@@ -38,9 +38,6 @@ Over ZF, these statements are equivalent.
 4 implies 2 is @prop:cho-comparability.
 
 So 1, 2 and 4 are equivalent, and 3 is equivalent to 1. This proves all the arrows of @fig:cho-opening.
-:::
-
-::: lean thm:cho-equivalence
 :::
 
 In the proof that 3 implies 1, the step "pick one $x \in X$" is one choice from one set, and needs no axiom (Section 7.1). Zorn's lemma does the infinitely many choices at once.

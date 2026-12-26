@@ -29,7 +29,7 @@ Two things in the proof are worth a second look. The frame $\mathbf{e}_1$, $\mat
 
 ## The hemisphere
 
-::: proposition prop:lgb-hemisphere (The hemisphere)
+::: proposition prop:lgb-hemisphere (The hemisphere) {lean="none: Lean checks only that the geodesic curvature of the equator is 0, not the region x(D), the turning of the tangent, the line integral or the integral of K over the hemisphere"}
 Let $R$ be the upper half $z \ge 0$ of the unit sphere $S^2$ with the outward normal, and let $\mathbf{x}(u, v) = (2u, \ 2v, \ 1 - u^2 - v^2)/(1 + u^2 + v^2)$, the chart from the south pole of @prop:rsf-stereographic. Then $R$ is the simple region $\mathbf{x}(D)$ for the unit disc $D$, and along its boundary, the equator run counterclockwise seen from above:
 
 1. the angle of the tangent against $\mathbf{e}_1$ turns by $2\pi$, and $\oint a\,du + b\,dv = -2\pi$;
@@ -44,9 +44,6 @@ The chart normal at $\mathbf{x}(0, 0) = (0, 0, 1)$ is $(0, 0, 1)$, the outward n
 By the remark before @eq:lgb-isothermal, $a\,du + b\,dv = -(\log\lambda)_v\,du + (\log\lambda)_u\,dv$. On the unit circle, with $u = \cos t$, $v = \sin t$, this is the derivative of $\log\lambda$ along the outward radius times $dt$. Since $\log\lambda = \log 2 - \log(1 + r^2)$, this derivative is $-2r/(1 + r^2) = -1$ at $r = 1$. So $\oint a\,du + b\,dv = -2\pi$.
 
 By @eq:lgb-kappa-g the integral of $\kappa_g$ is $2\pi - 2\pi = 0$. The equator is a great circle, so it is a geodesic, and indeed $\kappa_g = 0$ at each point by the symmetry in the plane $z = 0$, which maps $R$ to the lower half and keeps the equator. On the unit sphere $K = 1$, and $\iint_R K\,dA$ is the area $2\pi$ of the hemisphere.
-:::
-
-::: lean prop:lgb-hemisphere
 :::
 
 The same computation works for each cap $z \ge \sin v_0$. Its boundary has the constant geodesic curvature $\tan v_0$ of @ex:lgb-latitude and the length $2\pi\cos v_0$, so $\oint \kappa_g\,ds = 2\pi\sin v_0$, and the cap has the area $2\pi(1 - \sin v_0)$. The sum is $2\pi$. @exr:lgb-latitude-region asks for the details. @fig:lgb-opening shows a region with three corners, and the next section treats such regions.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/exercises.md
-source_hash: "c98d5cf2"
+source_hash: "ab0a518f"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,4 +109,7 @@ example (R : Type*) [CommRing R] [IsNoetherianRing R] (x : R) (p : Ideal R)
     (hp : p ∈ (Ideal.span {x}).minimalPrimes) : p.height ≤ 1 := by
   sorry
 ```
+:::
+
+::: lean exr:kpit-lean
 :::

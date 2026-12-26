@@ -1,7 +1,7 @@
 ---
 title: Phép thử, ngày sinh và phiếu thưởng
 source: content/D1-discrete-mathematics/15-probability/06-birthdays-coupons.md
-source_hash: "36eb918b"
+source_hash: "3a1a1252"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,16 +92,13 @@ return false
 
 Mỗi hộp ngũ cốc chứa một trong $n$ loại phiếu, mỗi loại với xác suất $1/n$, một cách độc lập. Trung bình bạn phải mua bao nhiêu hộp để sưu tầm đủ cả $n$ loại? Gọi $T$ là số hộp này. Ta viết $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$ cho số điều hòa thứ $n$.
 
-::: proposition prop:coupon-collector (Người sưu tầm phiếu)
+::: proposition prop:coupon-collector (Người sưu tầm phiếu) {lean="none: Lean chỉ cộng các kỳ vọng của n thời gian chờ, vì không gian các dãy hộp vô hạn và biến ngẫu nhiên T chưa được dựng"}
 Số hộp kỳ vọng là $\mathbb{E}[T] = n H_n$.
 :::
 
 ::: proof
 Chia các hộp thành các giai đoạn. Giai đoạn $i$, với $i = 0, 1, \dots, n - 1$, bắt đầu khi bạn có $i$ loại và kết thúc với hộp mang đến một loại mới. Gọi $T_i$ là số hộp trong giai đoạn $i$, nên $T = T_0 + T_1 + \dots + T_{n-1}$. Trong giai đoạn $i$, mỗi hộp mang đến một loại mới với xác suất $(n - i)/n$, độc lập với các hộp trước đó. Vậy $T_i$ là một thời gian chờ một lần thành công với xác suất này, và trung bình của nó là $n/(n - i)$. Theo tính tuyến tính,
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
-:::
-
-::: lean prop:coupon-collector
 :::
 
 Các giai đoạn cuối là các giai đoạn chậm: riêng loại cuối cùng đã cần trung bình $n$ hộp. Chương 16 chỉ ra rằng $H_n$ nằm giữa $\ln n$ và $\ln n + 1$, nên $\mathbb{E}[T]$ gần với $n \ln n$. Với $n = 50$ loại, $\mathbb{E}[T] = 50 H_{50} \approx 225$. @fig:coupon-collector so sánh công thức với một mô phỏng.

@@ -1,7 +1,7 @@
 ---
 title: "Phủ phổ dụng và sự phân loại"
 source: content/G5-algebraic-topology/04-covering-spaces/05-covr-classification.md
-source_hash: "09e15417"
+source_hash: "bbf49923"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này chỉ ra rằng mọi nhóm con của $\pi_1(X, x_0)$ đều thuộc 
 
 ::: definition def:covr-slsc (Không gian nửa địa phương đơn liên)
 Một không gian $X$ là **nửa địa phương đơn liên** khi mỗi điểm $x \in X$ có một lân cận $U$ sao cho mỗi vòng trong $U$ tại $x$ là đồng luân không trong $X$. Nói cách khác, ánh xạ $\pi_1(U, x) \to \pi_1(X, x)$ cảm sinh bởi phép bao hàm là tầm thường.
+:::
+
+::: lean def:covr-slsc
 :::
 
 Các vòng không cần đồng luân không trong $U$. Một không gian đơn liên, một đa tạp và một đồ thị là nửa địa phương đơn liên.

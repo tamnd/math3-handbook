@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/exercises.md
-source_hash: "51a60719"
+source_hash: "fdf6dfd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ Mang $2000$ điểm của đường tròn quanh $(0, 1.4)$ có bán kính $0.5$ 
 
 ::: exercise exr:hmec-lean {level=2 lean=true}
 Trong Mathlib nhóm `Matrix.symplecticGroup` gồm các ma trận $A$ với $AJA^{\mathsf T} = J$. Chứng minh trong Lean rằng định thức của một ma trận thực như vậy là khả nghịch. Với các ma trận $2 \times 2$ có $A^{\mathsf T}JA = J$, chứng minh rằng định thức bằng $1$.
+:::
+
+::: lean exr:hmec-lean
 :::

@@ -16,12 +16,18 @@ A **CW complex** is a space $X$ with a sequence of subspaces $X^0 \subseteq X^1 
 The space $X^n$ is the **$n$-skeleton** of $X$. If $X = X^n$ for some $n$, the smallest such $n$ is the *dimension* of $X$. The complex is *finite* if it has finitely many cells in all.
 :::
 
+::: lean def:cw-complex
+:::
+
 The topology of condition 3 is the *weak topology* of the skeleta. If $X = X^n$, then condition 3 holds for free, since $F \cap X^n = F$. So the condition matters only when $X$ has cells of every dimension.
 
 To build a CW complex, we choose the sets $J_n$ and the maps $\varphi_\alpha$ one dimension at a time, and then give the union the weak topology. The torus of @sec:cw-examples has $J_0$, $J_1$ and $J_2$ with $1$, $2$ and $1$ elements. The sphere $S^n$ has two structures: one $0$-cell and one $n$-cell, or two cells in each dimension up to $n$. A topological graph (@def:svk-graph) is a CW complex of dimension at most $1$.
 
 ::: definition def:cw-characteristic-map (Characteristic and attaching maps)
 Let $X$ be a CW complex, and let $\alpha \in J_n$. The **characteristic map** $\Phi_\alpha \colon D^n \to X$ of the cell $\alpha$ is the map $D^n_\alpha \to X^n$ of the attachment, followed by the inclusion of $X^n$ in $X$. Its restriction to $S^{n-1}$ is the map $\varphi_\alpha \colon S^{n-1} \to X^{n-1}$, the **attaching map** of the cell. The image $e_\alpha = \Phi_\alpha(\operatorname{int} D^n)$ is the *open cell*, and $\Phi_\alpha(D^n)$ is the *closed cell*. For a $0$-cell $x \in X^0$, the open cell, the closed cell and the image of $\Phi_x \colon D^0 \to X$ are the point $x$.
+:::
+
+::: lean def:cw-characteristic-map
 :::
 
 By @lem:cw-attach, the map $\Phi_\alpha$ sends $\operatorname{int} D^n$ homeomorphically onto $e_\alpha$, and $e_\alpha$ is open in $X^n$. But $e_\alpha$ need not be open in $X$, since cells of higher dimension attach to it. For example, the $1$-cell $a$ of the torus is not open in $T^2$, since each disc around a point of $a$ meets the $2$-cell. The closed cell is the image of a compact set, so it is compact (@thm:tcpt-image). By continuity it lies in the closure of $e_\alpha$.
@@ -56,6 +62,9 @@ A finer structure on the torus, the product of two circles with two $0$-cells an
 A **subcomplex** of a CW complex $X$ is a closed subset $A \subseteq X$ that is a union of open cells of $X$. The pair $(X, A)$ is then a *CW pair*.
 :::
 
+::: lean def:cw-subcomplex
+:::
+
 Each skeleton $X^n$ is a subcomplex, by @lem:cw-topology. In the structure on $S^n$ with two cells in each dimension, each $S^k$ with $k \le n$ is a subcomplex. A vertex together with one open edge of a graph is not a subcomplex, since it is not closed: the other end of the edge lies in its closure.
 
 Let $A$ be a subcomplex and let $e_\alpha \subseteq A$ be an open $n$-cell. The closed cell $\Phi_\alpha(D^n)$ lies in the closure of $e_\alpha$, which lies in $A$ since $A$ is closed. In particular the attaching map $\varphi_\alpha$ takes its values in $A^{n-1} = A \cap X^{n-1}$. So the cells of $A$ are attached to cells of $A$. The next result says that $A$ is a CW complex in its own right.
@@ -68,6 +77,9 @@ Let $A$ be a subcomplex of a CW complex $X$, and let $A^n = A \cap X^n$. Then $A
 The set $A^0$ is discrete as a subset of $X^0$. Let $n \ge 1$, and let $J'_n \subseteq J_n$ be the set of $n$-cells in $A$. The quotient map $q \colon X^{n-1} \sqcup \bigsqcup_{J_n} D^n_\alpha \to X^n$ sends $A^{n-1} \sqcup \bigsqcup_{J'_n} D^n_\alpha$ onto $A^n$, by the last paragraph. On this subset it glues exactly the points that the attachment of the cells $J'_n$ to $A^{n-1}$ glues. It remains to compare the topologies. Let $F \subseteq A^n$ meet $A^{n-1}$ and each $D^n_\alpha$ with $\alpha \in J'_n$ in closed sets. By induction on $n$, the set $A^{n-1}$ carries the subspace topology and is closed in $X^{n-1}$, so $F \cap A^{n-1}$ is closed in $X^{n-1}$. For $\beta \in J_n \setminus J'_n$, the open cell $e_\beta$ misses $A$. So the preimage of $F$ in $D^n_\beta$ lies in $S^{n-1}$, where it is $\varphi_\beta^{-1}(F \cap A^{n-1})$, a closed set. By part 3 of @lem:cw-attach, $F$ is closed in $X^n$. Hence $A^n$ is the adjunction space, with the subspace topology, and it is closed in $X^n$.
 
 For the weak topology, let $F \subseteq A$ meet each $A^n$ in a closed set of $A^n$. Since $A^n$ is closed in $X^n$, the set $F \cap X^n = F \cap A^n$ is closed in $X^n$. So $F$ is closed in $X$.
+:::
+
+::: lean prop:cw-subcomplex-complex
 :::
 
 ## Projective spaces

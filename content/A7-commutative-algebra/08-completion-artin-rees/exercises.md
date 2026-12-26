@@ -116,3 +116,6 @@ example (R : Type*) [CommRing R] [IsNoetherianRing R] [IsLocalRing R]
   sorry
 ```
 :::
+
+::: lean exr:acmp-lean
+:::

@@ -28,7 +28,7 @@ A signed permutation matrix is an $n \times n$ matrix with exactly one entry $\p
 The eight signed permutation matrices for $n = 2$, each drawn by the images of $e_1$, solid, and $e_2$, dashed. The top row keeps the axes and changes signs; the bottom row exchanges the axes. They are the 8 symmetries of the square.
 :::
 
-::: proposition prop:sdp-hyperoctahedral-order (The symmetries of the cube)
+::: proposition prop:sdp-hyperoctahedral-order (The symmetries of the cube) {lean="none: Lean proves only the order 2^n n! of B_n, which is one step of the proposition. The symmetries of the cube and the wreath product are not formalized"}
 Let $C = [-1, 1]^n$ be the cube in $\mathbb{R}^n$.
 1. An orthogonal matrix $A$ satisfies $A(C) = C$ if and only if $A \in B_n$.
 2. $B_n \cong \mathbb{Z}/2 \wr S_n$, so $|B_n| = 2^n \, n!$.

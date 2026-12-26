@@ -117,3 +117,6 @@ example (R : Type*) [CommRing R] {I : Ideal R} (hI : I.IsPrimary) :
   sorry
 ```
 :::
+
+::: lean exr:pdec-lean
+:::

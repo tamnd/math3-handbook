@@ -6,7 +6,7 @@ A first integral is a function that is constant along every solution. The bracke
 
 ## The rate of change
 
-::: proposition prop:cano-first-integral (Rate of change along a flow)
+::: proposition prop:cano-first-integral (Rate of change along a flow) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $H$ and $f$ be smooth functions on $\mathbb{R} \times N$, that is, functions of $(t, z)$. Along each solution $z(t)$ of Hamilton's equations for $H$,
 $$ \frac{d}{dt}f(t, z(t)) = \Bigl( \frac{\partial f}{\partial t} + \{f, H\} \Bigr)(t, z(t)) . $$ {#eq:cano-rate}
 Here the bracket is taken at a fixed time. So $f$ is constant along all solutions if and only if $\partial f/\partial t + \{f, H\} = 0$. If $f$ and $H$ do not depend on $t$, then $f$ is a [[first-integral|first integral]] of $X_H$ if and only if $\{f, H\} = 0$.
@@ -18,7 +18,7 @@ The chain rule gives $\partial f/\partial t + df(X_H)$, and $df(X_H) = \{f, H\}$
 
 The condition $\{f, H\} = 0$ is symmetric. If $f$ is an integral for $H$, then $H$ is an integral for $f$: the flow of $X_f$ keeps the energy. This is another form of the link between symmetries and integrals of @thm:symn-noether.
 
-::: theorem thm:cano-poisson-theorem (Poisson's theorem)
+::: theorem thm:cano-poisson-theorem (Poisson's theorem) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $f$ and $g$ be constant along all solutions for $H$, where $f$, $g$ and $H$ may depend on $t$. Then $\{f, g\}$ is constant along all solutions.
 :::
 

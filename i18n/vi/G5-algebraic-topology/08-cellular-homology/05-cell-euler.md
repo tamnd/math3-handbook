@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng Euler"
 source: content/G5-algebraic-topology/08-cellular-homology/05-cell-euler.md
-source_hash: "7add8c6f"
+source_hash: "174b16a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Khối hai mươi mặt và mặt cầu với hai ô cho cùng một số $2$ tr
 ::: definition def:cell-euler (Đặc trưng Euler của một phức CW)
 Cho $X$ là một phức CW hữu hạn với $c_k$ ô có số chiều $k$. Số nguyên sau đây là **đặc trưng Euler của một phức CW** $X$:
 $$ \chi(X) = \sum_{k \ge 0} (-1)^k c_k = c_0 - c_1 + c_2 - \cdots . $$
+:::
+
+::: lean def:cell-euler
 :::
 
 Theo định nghĩa, $\chi(X)$ phụ thuộc vào các ô. Định lý tiếp theo cho thấy nó chỉ phụ thuộc vào đồng điều của $X$, do đó chỉ phụ thuộc vào kiểu đồng luân của nó. Đây là lời hứa của G3, Mục 10.4, nơi số $V - E + F$ của một mặt được tam giác phân đã được chứng tỏ là như nhau với mọi phép tam giác phân nhờ độ cong, và chỉ cho các mặt trơn.

@@ -85,6 +85,9 @@ Use the package of @alg:refl-modulus.
 In Lean with Mathlib, let `E` be a real normed space. The canonical embedding into the bidual is `NormedSpace.inclusionInDoubleDual ℝ E`. Prove that it keeps the norm of each `x : E`, as in @prop:hahn-bidual-isometry, and that it is one to one.
 :::
 
+::: lean exr:refl-lean
+:::
+
 ::: exercise exr:refl-hexagon {level=2}
 In the plane let $\lVert \cdot \rVert_H$ be the norm whose unit ball is the regular hexagon with the corners $(\pm 1, 0)$ and $(\pm \frac12, \pm \frac{\sqrt3}{2})$.
 

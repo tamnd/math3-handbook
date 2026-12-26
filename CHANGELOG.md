@@ -120,6 +120,9 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - P1 has a `::: lean` box for each label that math3-lean ties, 191 new ones in English and as many in Vietnamese.
 - F6 Chapters 4 to 9 have their `::: lean` boxes, 122 in English and as many in Vietnamese.
 - `EDITION` pins math3-lean v0.2.23 (commit `a6ebe46fe51f241e82dadebced6c72224a66161c`), which adds D12 Chapters 1 to 4 and more ties of D1, D2 and D3, and `lean/book.json` is the `book.json` of that release.
+- `EDITION` pins math3-lean v0.2.31 (commit `6d5de67b89f38aeb87debd826600c589f30f28cc`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 13 in A7, 11 in C8, 105 in G5, 12 in N7, in English and as many in Vietnamese.
+- 73 labels have no Lean tie any more, since their Lean statement does not have the main claim. Each has a reason `lean="none: ..."`, in English and Vietnamese.
 - `EDITION` pins math3-lean v0.2.30 (commit `d51a992db79f2911ba82cb0d125e2df17df8788b`), and `lean/book.json` is the `book.json` of that release.
 - New `::: lean` boxes for the labels that math3-lean ties: 188 in C4, 40 in C8, in English and as many in Vietnamese.
 - 237 labels have no Lean tie any more, since their Lean statement does not have the main claim. Each has a reason `lean="none: ..."`, in English and Vietnamese.

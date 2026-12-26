@@ -12,6 +12,9 @@ In this section $p \colon \tilde{X} \to X$ is a covering map, $X$ is path-connec
 A **deck transformation** of $p$ is a homeomorphism $\varphi \colon \tilde{X} \to \tilde{X}$ with $p \circ \varphi = p$. The deck transformations form a group under composition, the deck group $\operatorname{Deck}(\tilde{X})$.
 :::
 
+::: lean def:covr-deck
+:::
+
 A deck transformation is a lift of $p$ through $p$. So by @prop:covr-unique-lift, a deck transformation is fixed by the image of one point, and only the identity has a fixed point. If $\tilde{f}$ lifts $f$, then so does $\varphi \circ \tilde{f}$, so in terms of the action @eq:covr-fiber-action,
 $$ \varphi(\tilde{x} \cdot [f]) = \varphi(\tilde{x}) \cdot [f] \quad \text{for } \tilde{x} \in p^{-1}(x_0), \ [f] \in \pi_1(X, x_0) . $$ {#eq:covr-deck-commutes}
 
@@ -23,6 +26,9 @@ In each of these examples the deck group acts transitively on each fiber. This d
 
 ::: definition def:covr-normal (Normal covering space)
 The covering space $\tilde{X}$ is a **normal covering space** of $X$ when $\operatorname{Deck}(\tilde{X})$ acts transitively on each fiber of $p$.
+:::
+
+::: lean def:covr-normal
 :::
 
 Some books say regular covering. Since deck transformations map lifts of paths to lifts of paths, it is enough that the deck group acts transitively on one fiber. Recall from A3 the normalizer $N(H) = \{ g : g H g^{-1} = H \}$ of a subgroup $H$ (@def:act-centralizer). It is the largest subgroup of $\pi_1(X, x_0)$ in which $H$ is normal.
@@ -55,6 +61,9 @@ Now we start from a group $G$ that acts on a space $Y$ by homeomorphisms (@def:a
 
 ::: definition def:covr-action (Covering space action)
 Let a group $G$ act on a space $Y$ by homeomorphisms. The action is a **covering space action** when each point $y \in Y$ has an open neighbourhood $V$ such that the sets $g V$, $g \in G$, are pairwise disjoint.
+:::
+
+::: lean def:covr-action
 :::
 
 Since $g V \cap h V = g (V \cap g^{-1} h V)$, it is enough that $V \cap g V$ is empty for each $g \ne 1$. A covering space action is free: $g y = y$ forces $g = 1$. Some books say properly discontinuous action, but this name has other meanings.

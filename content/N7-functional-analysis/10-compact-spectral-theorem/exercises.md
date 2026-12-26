@@ -129,3 +129,6 @@ Discretize $K$ by @alg:cst-kernel with $n = 10$, $100$ and $1000$ intervals.
 ::: exercise exr:cst-lean {level=1 lean=true}
 In Lean with Mathlib, let `T : E →L[ℂ] E` be compact on a complex Hilbert space `E`, with `(T : E →ₗ[ℂ] E).IsSymmetric`. Show that the closure of the sum of the eigenspaces of `T` is the whole space. Use `ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot` and `Submodule.topologicalClosure_eq_top_iff`. Then show that `T = 0` if each eigenvalue of `T` is $0$, with `ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero`. Which part of @thm:cst-spectral do these state?
 :::
+
+::: lean exr:cst-lean
+:::

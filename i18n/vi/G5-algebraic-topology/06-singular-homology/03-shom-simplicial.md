@@ -1,7 +1,7 @@
 ---
 title: "Phức đơn hình và phức Delta"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "27c51e20"
+source_hash: "c914e09f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ reviewed_by: ""
 $$ \Delta^n = \{ (t_0, \ldots, t_n) \in \mathbb{R}^{n+1} : t_i \ge 0 \text{ for all } i, \ t_0 + \cdots + t_n = 1 \} . $$
 Các đỉnh của nó là các vectơ đơn vị $e_0, \ldots, e_n$. Với $0 \le i \le n$, ánh xạ mặt $\delta_i \colon \Delta^{n-1} \to \Delta^n$ đặt một số $0$ vào vị trí $i$:
 $$ \delta_i (t_0, \ldots, t_{n-1}) = (t_0, \ldots, t_{i-1}, 0, t_i, \ldots, t_{n-1}) . $$
+:::
+
+::: lean def:shom-standard-simplex
 :::
 
 Như vậy $\Delta^0$ là một điểm, $\Delta^1$ là một đoạn thẳng, $\Delta^2$ là một tam giác và $\Delta^3$ là một tứ diện (@fig:shom-simplices). Đơn hình $\Delta^n$ lồi và compact. Ánh xạ mặt $\delta_i$ là ánh xạ afin gửi các đỉnh $e_0, \ldots, e_{n-1}$ của $\Delta^{n-1}$ tới các đỉnh của $\Delta^n$ khác $e_i$, giữ nguyên thứ tự của chúng. Ảnh của nó là mặt đối diện với $e_i$.
@@ -34,6 +37,9 @@ Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$.
 Một **phức đơn hình** $\mathcal{K}$ trên một tập $V$ là một tập các tập con hữu hạn khác rỗng của $V$, gọi là các đơn hình. Mỗi tập một điểm $\{ v \}$ phải là một đơn hình, và mỗi tập con khác rỗng của một đơn hình phải là một đơn hình. Một đơn hình có $n + 1$ phần tử có số chiều $n$. Phức được gọi là có thứ tự nếu $V$ có một thứ tự toàn phần.
 :::
 
+::: lean def:shom-simplicial-complex
+:::
+
 Với một tập hữu hạn $V = \{ 0, 1, \ldots, m \}$, không gian của $\mathcal{K}$ là hợp $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ của các bao lồi của các tập $\{ e_v : v \in s \}$ với $s \in \mathcal{K}$. Chẳng hạn, các tập con khác rỗng của $\{ 0, 1, 2, 3 \}$ có nhiều nhất ba phần tử tạo thành một phức đơn hình, và không gian của nó là biên của tứ diện $\Delta^3$, một mặt cầu. $14$ tam giác $\{ i, i+1, i+3 \}$ và $\{ i, i+2, i+3 \}$ theo modulo $7$ của @fig:cw-triangulation, cùng với mọi tập con khác rỗng của chúng, tạo thành một phức đơn hình có không gian là mặt xuyến. Một phức đơn hình có không gian đồng phôi với $X$ là một phép tam giác phân của $X$.
 
 Một phức đơn hình là cứng nhắc. Hai cạnh phân biệt có các cặp đầu mút phân biệt, nên một phức có $V$ đỉnh có nhiều nhất $V(V-1)/2$ cạnh. Trong một phép tam giác phân của mặt xuyến, mỗi cạnh nằm trong hai tam giác, nên $2E = 3F$. Cùng với $V - E + F = 0$ (@prop:shom-euler), điều này cho $E = 3V$, và khi đó $3V \le V(V-1)/2$ cho $V \ge 7$. Khái niệm tiếp theo cho phép dán một đơn hình vào chính nó, và nó cho mặt xuyến với một đỉnh.
@@ -44,6 +50,9 @@ Một phức đơn hình là cứng nhắc. Hai cạnh phân biệt có các c�
 Một **phức Delta** $X$ là một họ các tập $X_0, X_1, X_2, \ldots$ cùng với các ánh xạ $d_i \colon X_n \to X_{n-1}$ với $n \ge 1$ và $0 \le i \le n$, gọi là các ánh xạ mặt, sao cho
 $$ d_i \circ d_j = d_{j-1} \circ d_i \qquad \text{for } i < j . $$ {#eq:shom-delta-identity}
 Các phần tử của $X_n$ là các đơn hình $n$ chiều. Không gian $|X|$ của $X$ là thương của hợp rời của các không gian $X_n \times \Delta^n$, với $X_n$ rời rạc, theo quan hệ $(d_i x, t) \sim (x, \delta_i t)$ với mọi $x \in X_n$ và $t \in \Delta^{n-1}$. Ánh xạ $\sigma_x \colon \Delta^n \to |X|$, $t \mapsto [x, t]$, là ánh xạ đặc trưng của $x$.
+:::
+
+::: lean def:shom-delta-complex
 :::
 
 Một cấu trúc phức Delta trên một không gian $Y$ là một phức Delta $X$ cùng với một phép đồng phôi $|X| \cong Y$. Phức là hữu hạn nếu mọi $X_n$ đều hữu hạn và $X_n$ rỗng khi $n$ lớn. Quan hệ trên dán mặt thứ $i$ của mỗi đơn hình $n$ chiều $x$ vào đơn hình $d_i x$. Đồng nhất thức @eq:shom-delta-identity khớp với @eq:shom-face-identity, nên các phép dán ăn khớp trên các mặt của các mặt: $\sigma_x \circ \delta_j \circ \delta_i = \sigma_x \circ \delta_i \circ \delta_{j-1}$ là ánh xạ đặc trưng của $d_i d_j x = d_{j-1} d_i x$.
@@ -74,10 +83,16 @@ $$ \partial \partial x = \sum_{j=0}^{n} \sum_{i=0}^{n-1} (-1)^{i+j} \, d_i d_j x
 Tách tổng thành các số hạng với $i < j$ và các số hạng với $i \ge j$. Với $i < j$, @eq:shom-delta-identity cho $d_i d_j x = d_{j-1} d_i x$, đó là số hạng với cặp chỉ số $(i', j') = (j - 1, i)$. Cặp này có $i' \ge j'$, và dấu $(-1)^{i + j - 1}$ của nó ngược với $(-1)^{i+j}$. Ánh xạ $(i, j) \mapsto (j - 1, i)$ là một song ánh từ các cặp có $i < j$ lên các cặp có $i' \ge j'$, với ánh xạ ngược $(i', j') \mapsto (j', i' + 1)$. Vậy các số hạng triệt tiêu theo từng cặp, và $\partial \partial x = 0$.
 :::
 
+::: lean prop:shom-dd
+:::
+
 Như vậy các nhóm $C^\Delta_n(X)$ cùng với biên @eq:shom-boundary tạo thành một phức xích theo nghĩa của @def:shom-chain-complex.
 
 ::: definition def:shom-simplicial-homology (Đồng điều đơn hình)
 **Đồng điều đơn hình** của một phức Delta $X$ là đồng điều của phức xích của nó: $H^\Delta_n(X) = H_n(C^\Delta(X))$.
+:::
+
+::: lean def:shom-simplicial-homology
 :::
 
 Nếu $X$ hữu hạn thì $C^\Delta_n(X) \cong \mathbb{Z}^{c_n}$, với $c_n$ là số đơn hình $n$ chiều, và @thm:shom-snf-homology tính được $H^\Delta_n(X)$. Thoạt nhìn, các nhóm này phụ thuộc vào phức Delta, không chỉ vào không gian của nó. Mục 6.7 phát biểu rằng chúng chỉ phụ thuộc vào không gian.

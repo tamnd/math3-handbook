@@ -106,3 +106,6 @@ With the package of @alg:bop-power, compute the norm of the $n$ by $n$ section $
 ::: exercise exr:bop-lean {level=2 lean=true}
 In Lean with Mathlib, let `E` and `F` be real normed spaces and `T : E →L[ℝ] F`. Prove `‖T x‖ ≤ ‖T‖ * ‖x‖`, the defining bound of the operator norm. Then prove the same bound `‖f x‖ ≤ ‖f‖ * ‖x‖` for a functional `f : StrongDual ℝ E` of @def:bop-dual.
 :::
+
+::: lean exr:bop-lean
+:::

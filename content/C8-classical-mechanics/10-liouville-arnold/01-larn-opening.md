@@ -8,14 +8,14 @@ One integral takes away one dimension: the motion stays on a level set. For one 
 
 In this chapter $(N, \omega)$ is a symplectic manifold of dimension $2n$, for example $T^*Q$, and all functions are smooth.
 
-::: definition def:larn-involution (Involution)
+::: definition def:larn-involution (Involution) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Smooth functions $F_1, \dots, F_n$ on $N$ are **integrals in involution** of the Hamiltonian function $H$ if
 $$ \{F_i, H\} = 0 \quad\text{and}\quad \{F_i, F_j\} = 0 \qquad \text{for all } i, j . $$ {#eq:larn-involution}
 :::
 
 The first condition says that each $F_i$ is a [[first-integral|first integral]] (@prop:cano-first-integral). The second one says that each $F_i$ is constant along the flow of each $F_j$. One may take $F_1 = H$, and then the first condition is part of the second.
 
-::: definition def:larn-integrable (Integrable system)
+::: definition def:larn-integrable (Integrable system) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 The system $(N, \omega, H)$ is a **Liouville integrable system** if $H$ has $n$ integrals in involution $F_1, \dots, F_n$, with $2n = \dim N$, such that the set of the points where $dF_1, \dots, dF_n$ are linearly dependent has measure zero.
 :::
 

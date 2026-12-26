@@ -72,6 +72,9 @@ Use the package of @alg:hahn-gauge, @alg:hahn-one-step and @alg:hahn-separate.
 In Lean with Mathlib, let `E` be a real normed space. Prove that each `x : E` with `x ≠ 0` has a functional `g : StrongDual ℝ E` with `‖g‖ = 1` and `g x = ‖x‖`, as in @thm:hahn-norming. Then prove that two different points `x ≠ y` have a functional `g` with `g x ≠ g y`, as in @cor:hahn-separates-points.
 :::
 
+::: lean exr:hahn-lean
+:::
+
 ::: exercise exr:hahn-minimal-sublinear {level=3}
 This exercise gives a second proof of @thm:hahn-dominated, with Zorn's lemma applied to sublinear functionals. Let $p$, $M$ and $f$ be as in the theorem.
 

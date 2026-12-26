@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/06-singular-homology/exercises.md
-source_hash: "cdd3c7c4"
+source_hash: "e9326704"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ def d2 : Matrix (Fin 3) (Fin 1) ℤ := !![1; -1; 1]
 example : d1 * d2 = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:shom-lean-triangle
 :::
 
 ::: exercise exr:shom-wedge {level=2}

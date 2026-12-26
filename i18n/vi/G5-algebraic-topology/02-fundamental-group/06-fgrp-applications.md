@@ -1,7 +1,7 @@
 ---
 title: "Những ứng dụng đầu tiên"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "6b6810b8"
+source_hash: "4c210e86"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Không có phép co rút nào của $D^2$ lên đường tròn biên $S^1$ của
 
 ::: proof
 Cho $i \colon S^1 \to D^2$ là phép nhúng và giả sử $r \colon D^2 \to S^1$ là một phép co rút. Khi đó $r_* i_* = \mathrm{id}$ trên $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$, theo @sec:fgrp-functor. Nhưng $i_*$ đi vào $\pi_1(D^2, (1, 0))$, nhóm này tầm thường theo @ex:fgrp-convex. Vậy $r_* i_*$ tầm thường, trong khi $\mathbb{Z}$ không phải nhóm tầm thường.
+:::
+
+::: lean cor:fgrp-no-retraction
 :::
 
 Điều này giải quyết ba khẳng định của các tập trước. G1 phát biểu sau định lý Tietze (@thm:ury-tietze) rằng ánh xạ đồng nhất của $S^1$ không mở rộng được thành một ánh xạ từ $D^2$ lên $S^1$. F6 phát biểu rằng phép nhúng $S^1 \to D^2$ là một đơn cấu của $\mathsf{Top}$ không chẻ. Chương 1 phát biểu rằng $S^1$ không phải là một co rút của $D^2$. Theo @prop:htpy-nullhomotopic-extends, ánh xạ đồng nhất của $S^1$ không đồng luân không, điều mà @thm:fgrp-circle cũng đã cho.
@@ -60,6 +63,9 @@ Mỗi đa thức $g(z) = z^n + c_{n-1} z^{n-1} + \dots + c_1 z + c_0$ với hệ
 Giả sử $g$ không có nghiệm. Với $\rho \ge 0$ đặt $\gamma_\rho(s) = g(\rho e^{2\pi i s})$, một vòng trong $\mathbb{C} \setminus \{ 0 \}$. Cho $R > 1$ và $R > |c_0| + \dots + |c_{n-1}|$. Ánh xạ $(s, t) \mapsto \gamma_{tR}(s) / |\gamma_{tR}(s)|$ thỏa điều kiện của @lem:fgrp-degree-homotopy, nên $\deg \gamma_R = \deg \gamma_0 = 0$, vì $\gamma_0$ là hằng. Giờ đặt $g_t(z) = z^n + t (c_{n-1} z^{n-1} + \dots + c_0)$ với $t \in I$. Với $|z| = R$,
 $$ |c_{n-1} z^{n-1} + \dots + c_0| \le (|c_{n-1}| + \dots + |c_0|) R^{n-1} < R^n = |z^n| , $$
 nên $g_t$ không có nghiệm trên đường tròn $|z| = R$. Lại theo @lem:fgrp-degree-homotopy, vòng $\gamma_R = g_1(R e^{2\pi i s})$ có cùng bậc với $g_0(R e^{2\pi i s}) = R^n e^{2\pi i n s}$, tức là $\deg \omega_n = n$. Vậy $n = 0$, mâu thuẫn.
+:::
+
+::: lean cor:fgrp-algebra
 :::
 
 Chứng minh này đếm số lần ảnh của một đường tròn bán kính lớn quấn quanh $0$. S23 chứng minh định lý bằng giá trị nhỏ nhất của $|g|$ (@thm:fta-fundamental), và N5 chứng minh nó bằng định lý Liouville.

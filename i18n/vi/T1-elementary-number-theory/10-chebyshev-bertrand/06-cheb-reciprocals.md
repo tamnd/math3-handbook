@@ -1,14 +1,14 @@
 ---
 title: Tổng các nghịch đảo của các số nguyên tố
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/06-cheb-reciprocals.md
-source_hash: "f1fa22c7"
+source_hash: "6b582116"
 translator: agent
 reviewed_by: ""
 ---
 
 Các số chính phương thưa thớt trong các số nguyên, và $\sum 1/n^2$ hội tụ. Các số nguyên tố dày hơn nhiều. Năm 1737, Euler chứng tỏ rằng tổng các $1/p$ trên các số nguyên tố là vô hạn, và viết rằng nó hành xử như lôgarit của $\sum 1/n$ [@euler1737]. Chứng minh dưới đây theo ý tưởng của ông, với một cận tường minh.
 
-::: proposition prop:cheb-reciprocals (Sự phân kỳ của Euler)
+::: proposition prop:cheb-reciprocals (Sự phân kỳ của Euler) {lean="none: thư viện này có sự phân kỳ của tổng các nghịch đảo của các số nguyên tố, nhưng không có cận dưới log log x trừ 1"}
 Với mọi số thực $x \geq 2$,
 $$
 \sum_{p \leq x} \frac{1}{p} > \log \log x - 1 .

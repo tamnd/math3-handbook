@@ -1,7 +1,7 @@
 ---
 title: "Xấp xỉ đơn hình"
 source: content/G5-algebraic-topology/12-lefschetz/03-lef-simplicial-approximation.md
-source_hash: "de0a3551"
+source_hash: "97273462"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{K}$ là một phức đơn hình hữu hạn trên tập đỉnh $
 
 ::: definition def:lef-simplicial-map (Ánh xạ đơn hình)
 Cho $\mathcal{K}$ và $\mathcal{L}$ là các phức đơn hình hữu hạn. Một **ánh xạ đơn hình** $g \colon \mathcal{K} \to \mathcal{L}$ là một ánh xạ giữa các đỉnh sao cho $g(s) = \{ g(v) : v \in s \}$ là một đơn hình của $\mathcal{L}$ với mỗi đơn hình $s$ của $\mathcal{K}$. Nó cảm sinh ánh xạ $|g| \colon |\mathcal{K}| \to |\mathcal{L}|$, $x \mapsto \sum_v x_v \, e_{g(v)}$.
+:::
+
+::: lean def:lef-simplicial-map
 :::
 
 Ánh xạ $|g|$ là thu hẹp của ánh xạ tuyến tính gửi $e_v$ thành $e_{g(v)}$, nên nó liên tục. Nó afin trên mỗi đơn hình đóng và gửi $|s|$ lên $|g(s)|$, một đơn hình có thể có số chiều nhỏ hơn. Ta viết $g$ thay cho $|g|$. Một ánh xạ đơn hình là ánh xạ tế bào đối với các cấu trúc có các ô là các đơn hình mở, vì nó gửi các đơn hình $k$ chiều vào hợp của các đơn hình có số chiều không vượt quá $k$.

@@ -1,7 +1,7 @@
 ---
 title: Không gian sai khác biến dạng
 source: content/G5-algebraic-topology/01-homotopy/01-htpy-examples.md
-source_hash: "974b24d4"
+source_hash: "c65730ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,12 +41,18 @@ Cho $q \colon X \to Y$ là một ánh xạ thương. Khi đó $q \times \mathrm{
 Ánh xạ $p \colon X \times I \to W$ liên tục. Theo phần 1 của @thm:fsp-exponential-law, với $I$ là thừa số thứ hai, ánh xạ $\hat{p} \colon X \to C(I, W)$, $\hat{p}(x)(t) = (q(x), t)$, liên tục. Nó nhận cùng một giá trị tại $x$ và $x'$ khi $q(x) = q(x')$. Vậy theo @thm:spq-quotient-universal có một ánh xạ liên tục $h \colon Y \to C(I, W)$ với $h(y)(t) = (y, t)$. Đoạn $I$ là một không gian Hausdorff compact địa phương, nên phần 2 của @thm:fsp-exponential-law làm cho $(y, t) \mapsto h(y)(t) = (y, t)$ liên tục từ $Y \times I$ vào $W$. Ánh xạ này là $j$.
 :::
 
+::: lean lem:htpy-quotient-product
+:::
+
 ::: corollary cor:htpy-quotient-homotopy (Các đồng luân trên một không gian thương)
 Cho $q \colon X \to Y$ là một ánh xạ thương và cho $J \colon X \times I \to Z$ là một ánh xạ với $J(x, t) = J(x', t)$ mỗi khi $q(x) = q(x')$. Khi đó $H(q(x), t) = J(x, t)$ định nghĩa một ánh xạ $H \colon Y \times I \to Z$.
 :::
 
 ::: proof
 $J$ là hằng trên mỗi tập $(q \times \mathrm{id})^{-1}(y, t)$, nên @thm:spq-quotient-universal và @lem:htpy-quotient-product cho ánh xạ liên tục $H$.
+:::
+
+::: lean cor:htpy-quotient-homotopy
 :::
 
 Vậy để biến dạng xuyến, ta biến dạng hình vuông, bằng một công thức nhận cùng giá trị tại các điểm mà từ dán lại với nhau. Mọi đồng luân của sáu không gian đều được dựng theo cách này.

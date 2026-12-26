@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/08-completion-artin-rees/exercises.md
-source_hash: "f10a0b9b"
+source_hash: "386f21f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,4 +119,7 @@ example (R : Type*) [CommRing R] [IsNoetherianRing R] [IsLocalRing R]
     (I : Ideal R) (h : I ≠ ⊤) : ⨅ n : ℕ, I ^ n = ⊥ := by
   sorry
 ```
+:::
+
+::: lean exr:acmp-lean
 :::

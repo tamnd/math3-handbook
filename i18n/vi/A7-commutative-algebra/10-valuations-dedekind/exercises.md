@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/10-valuations-dedekind/exercises.md
-source_hash: "7cdcf371"
+source_hash: "d9e4e2b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,4 +125,7 @@ example (A : Type*) [CommRing A] [IsDomain A] [IsPrincipalIdealRing A] :
     IsDedekindDomain A := by
   sorry
 ```
+:::
+
+::: lean exr:dede-lean
 :::

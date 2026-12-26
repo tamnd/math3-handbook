@@ -12,6 +12,9 @@ Let $\mathcal{K}$ be a finite simplicial complex on the vertex set $V = \{ 0, \l
 Let $\mathcal{K}$ and $\mathcal{L}$ be finite simplicial complexes. A **simplicial map** $g \colon \mathcal{K} \to \mathcal{L}$ is a map of the vertices such that $g(s) = \{ g(v) : v \in s \}$ is a simplex of $\mathcal{L}$ for each simplex $s$ of $\mathcal{K}$. It induces the map $|g| \colon |\mathcal{K}| \to |\mathcal{L}|$, $x \mapsto \sum_v x_v \, e_{g(v)}$.
 :::
 
+::: lean def:lef-simplicial-map
+:::
+
 The map $|g|$ is the restriction of the linear map that sends $e_v$ to $e_{g(v)}$, so it is continuous. It is affine on each closed simplex and sends $|s|$ onto $|g(s)|$, a simplex that may have a smaller dimension. We write $g$ for $|g|$. A simplicial map is cellular for the structures whose cells are the open simplices, since it sends the $k$-simplices into the union of the simplices of dimension at most $k$.
 
 ::: definition def:lef-star (Open star) {lean="none: the definition uses the space of a simplicial complex, which Mathlib does not have"}

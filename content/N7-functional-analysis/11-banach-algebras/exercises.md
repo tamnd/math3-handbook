@@ -127,3 +127,6 @@ Use @alg:gelf-inverse for $f = a + \cos t$ with $a > 1$.
 ::: exercise exr:gelf-lean {level=2 lean=true}
 In Lean with Mathlib, let `A` be a complex Banach algebra and `a : A`. Prove Gelfand's formula of @prop:gelf-radius in the form that `(‖a ^ n‖₊ : ℝ≥0∞) ^ (1 / n : ℝ)` tends to `spectralRadius ℂ a`. Use `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`. Then prove that `spectralRadius ℂ a` is at most `‖a ^ (n + 1)‖₊ ^ (1 / (n + 1))` when `‖1‖ = 1`.
 :::
+
+::: lean exr:gelf-lean
+:::

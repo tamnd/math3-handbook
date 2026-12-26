@@ -10,7 +10,7 @@ We recall three facts. The [[tautological-one-form|tautological one-form]] $\lam
 $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i . $$ {#eq:hmec-omega}
 It is a [[symplectic-form|symplectic form]] (@def:dfm-symplectic-form): it is closed, and $i_X\omega = 0$ holds only for $X = 0$. So a smooth function $H$ has exactly one [[hamiltonian-vector-field|Hamiltonian vector field]] $X_H$, with $i_{X_H}\omega = dH$ (@def:dfm-hamiltonian-field).
 
-::: definition def:hmec-phase-space (Phase space)
+::: definition def:hmec-phase-space (Phase space) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 The **phase space** of a system with the configuration space $Q$ is the cotangent bundle $T^*Q$ with the form $\omega = -d\lambda$. More generally, a phase space is a manifold $P$ with a symplectic form $\omega$. A Hamiltonian function on it is a smooth function $H$ on $P$, which may also depend on $t$. Its motions are the solutions of $z' = X_H(z)$, where $X_H$ is taken at each time.
 :::
 
@@ -20,7 +20,7 @@ For the pendulum $Q = S^1$, and $T^*S^1$ is a cylinder, as in @fig:hmec-cotangen
 The phase space $T^*S^1$ of the pendulum with levels of $H = \frac12p^2 - \cos q$. Each vertical line is a cotangent space $T_q^*S^1$. The separatrix $H = 1$ passes twice through the state of rest at the top. The shaded swings inside it have the area $16$, and the rotations go around the cylinder.
 :::
 
-::: proposition prop:hmec-coordinates (Hamilton's equations without coordinates)
+::: proposition prop:hmec-coordinates (Hamilton's equations without coordinates) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 1. In each natural chart of $T^*Q$, the solutions of $z' = X_H(z)$ are the solutions of Hamilton's equations @eq:hmec-hamilton. So these equations have the same form in all natural charts.
 2. Let $F \colon P \to P'$ be a diffeomorphism of phase spaces with $F^*\omega' = \omega$, and let $H'$ be a function on $P'$. Then $F$ carries the motions of $H' \circ F$ to the motions of $H'$.
 :::

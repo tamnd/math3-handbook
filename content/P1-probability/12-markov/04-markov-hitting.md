@@ -55,7 +55,7 @@ The equations for 3 and 4 hold for $h_3 = h_4 = c$ with each $c$ in $[0, 1]$. Th
 
 Take the gambler of Section 1: she has $i$ units, wins each game with probability $p$ and loses it with probability $q = 1 - p$, and stops at 0 or at $N$. Let $r_i$ be the probability of ruin, the hitting probability of $\{0\}$ from $i$, and let $k_i$ be the mean length of the game, the mean hitting time of $\{0, N\}$.
 
-::: proposition prop:gamblers-ruin (Gambler's ruin)
+::: proposition prop:gamblers-ruin (Gambler's ruin) {lean="none: Lean shows only that the two formulas satisfy the first step equations, not that they are the ruin probability and the mean length of the game"}
 Let $\rho = q / p$. For $0 \le i \le N$,
 $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \\[2ex] 1 - \dfrac{i}{N} , & p = \frac12 , \end{cases} \qquad k_i = \begin{cases} \dfrac{i}{q - p} - \dfrac{N}{q - p} \cdot \dfrac{1 - \rho^i}{1 - \rho^N} , & p \ne \frac12 , \\[2ex] i (N - i) , & p = \frac12 . \end{cases} $$
 :::
@@ -64,9 +64,6 @@ $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \
 By @thm:first-step-analysis, $r_0 = 1$, $r_N = 0$, and $r_i = p \, r_{i+1} + q \, r_{i-1}$ for $0 < i < N$. This is the [[linear-recurrence|linear recurrence]] $p \, r_{i+1} - r_i + q \, r_{i-1} = 0$ of order 2 (@def:linear-recurrence). Its characteristic polynomial $p x^2 - x + q = (x - 1)(p x - q)$ has the roots 1 and $\rho$. For $p \ne \frac12$ the roots are distinct, and by @thm:distinct-roots-solution, $r_i = a + b \rho^i$. The conditions $a + b = 1$ and $a + b \rho^N = 0$ give $b = \frac{1}{1 - \rho^N}$ and $a = -\frac{\rho^N}{1 - \rho^N}$. For $p = \frac12$ the root 1 is double, and by @thm:repeated-roots-solution, $r_i = a + b i$, so $a = 1$ and $b = -\frac1N$. In both cases the two boundary values fix $a$ and $b$, so the recurrence with the values $r_0 = 1$ and $r_N = 0$ has only one solution. The hitting probabilities are a solution, so they are this one.
 
 For $k_i$, @eq:markov-time-eq with $A = \{0, N\}$ gives $k_0 = k_N = 0$ and $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ for $0 < i < N$. This recurrence is inhomogeneous (@thm:inhomogeneous-solution). For $p \ne \frac12$, the sequence $\frac{i}{q - p}$ is one solution: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. For $p = \frac12$, the sequence $-i^2$ is one solution: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. Add the general solution of the homogeneous recurrence from the first part and fit the values at 0 and $N$; this gives the formulas. They are finite and nonnegative. The true means $k_i$ are the minimal solution, so they are finite, and then they are a finite solution of the recurrence with the same boundary values. That solution is unique, so the $k_i$ are given by the formulas.
-:::
-
-::: lean prop:gamblers-ruin
 :::
 
 The game ends with probability 1, since $k_i < \infty$. So the probability that the gambler reaches $N$ is $1 - r_i$. In a fair game from $i = 5$ with $N = 10$, she is ruined with probability $\frac12$, and the game lasts $5 \cdot 5 = 25$ games on average. @fig:gamblers-ruin shows how a small bias changes this. With $p = 0.45$, which is close to a fair game, the ruin probability from 5 rises to $0.7317$. Each game costs the gambler $q - p = 0.1$ units on average, and over about 23 games this adds up.

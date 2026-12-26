@@ -93,7 +93,7 @@ The Floquet solution of $y'' + (-0.2 - \cos 2t) y = 0$ with $y(0) = 1$ and $y'(0
 
 ## Stability from the multipliers
 
-::: proposition prop:lvar-multiplier-stability (Stability from the multipliers)
+::: proposition prop:lvar-multiplier-stability (Stability from the multipliers) {lean="none: the proof needs the Jordan normal form of the monodromy matrix, which this library has not stated yet"}
 For the $T$-periodic system @eq:lvar-homogeneous:
 
 1. All solutions tend to $\mathbf{0}$ as $t \to \infty$ exactly when all multipliers have $|\rho| < 1$.
@@ -103,9 +103,6 @@ For the $T$-periodic system @eq:lvar-homogeneous:
 
 ::: proof
 By the remark after @def:lvar-monodromy, a solution is bounded on $[0, \infty)$ or tends to $\mathbf{0}$ exactly when the sequence $M^k \boldsymbol{\xi}$ does. So all solutions are bounded, or all tend to $\mathbf{0}$, exactly when the powers $M^k$ are bounded, or tend to $0$. Write $M = S J S^{-1}$ (@cor:jor-complex). By @prop:jor-power the entries of $J_m(\rho)^k$ are $\binom{k}{j} \rho^{k-j}$ for $0 \le j < m$. These tend to $0$ for all $j$ when $|\rho| < 1$, which gives part 1 with part 2 of @cor:jor-stability. When $|\rho| = 1$ they stay bounded for $m = 1$, and the entry $k \rho^{k-1}$ is unbounded for $m \ge 2$. When $|\rho| > 1$ the diagonal entries $\rho^k$ are unbounded. This gives part 2. For part 3 take the solution of @prop:lvar-floquet-solution, which has $\mathbf{x}(kT) = \rho^k \mathbf{x}(0)$.
-:::
-
-::: lean prop:lvar-multiplier-stability
 :::
 
 For a constant matrix $A$ the multipliers are $e^{T\lambda}$ for the eigenvalues $\lambda$ of $A$, and $|e^{T\lambda}| < 1$ exactly when $\operatorname{Re} \lambda < 0$. It is tempting to conclude that a periodic system is stable when each frozen matrix $A(t)$ has eigenvalues with negative real parts. The next example shows that this is false.

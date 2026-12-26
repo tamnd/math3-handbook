@@ -1,7 +1,7 @@
 ---
 title: "Giải thức tự do, Ext và Tor"
 source: content/G5-algebraic-topology/09-cohomology/03-coh-ext.md
-source_hash: "fbfa7a94"
+source_hash: "58390bda"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này dựng các nhóm $\operatorname{Ext}(A, G)$ và $\operatorname{Tor}(
 Một **giải thức tự do của một nhóm abel** $A$ là một dãy khớp
 $$ 0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0 $$ {#eq:coh-resolution}
 trong đó $F_0$ và $F_1$ là các nhóm abel tự do.
+:::
+
+::: lean def:coh-resolution
 :::
 
 Với nhóm cyclic $\mathbb{Z}/n$, $n \ge 1$, dãy $0 \to \mathbb{Z} \xrightarrow{n} \mathbb{Z} \to \mathbb{Z}/n \to 0$ là một giải thức tự do, được vẽ với $n = 3$ trong @fig:coh-resolution.
@@ -46,10 +49,16 @@ $$ \operatorname{Ext}(A, G) = \operatorname{coker} \big( r^* \colon \operatornam
 là **nhóm Ext** của $A$ và $G$.
 :::
 
+::: lean def:coh-ext
+:::
+
 ::: definition def:coh-tor (Nhóm Tor)
 Với một giải thức tự do $0 \to F_1 \xrightarrow{r} F_0 \to A \to 0$ và một nhóm abel $G$, nhóm
 $$ \operatorname{Tor}(A, G) = \ker \big( r \otimes 1 \colon F_1 \otimes G \to F_0 \otimes G \big) $$ {#eq:coh-tor}
 là **nhóm Tor** của $A$ và $G$.
+:::
+
+::: lean def:coh-tor
 :::
 
 Dãy $0 \to \operatorname{Hom}(A, G) \to \operatorname{Hom}(F_0, G) \to \operatorname{Hom}(F_1, G)$ là khớp: một ánh xạ trên $F_0$ triệt tiêu $r(F_1)$ là một ánh xạ trên $A$. Ánh xạ $r^*$ không nhất thiết là toàn ánh, và $\operatorname{Ext}$ đo mức độ nó không là toàn ánh. Tương tự, $F_1 \otimes G \to F_0 \otimes G \to A \otimes G \to 0$ là khớp theo @lem:coh-right-exact, và $\operatorname{Tor}$ đo mức độ $r \otimes 1$ không là đơn ánh.

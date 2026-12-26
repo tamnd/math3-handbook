@@ -28,6 +28,9 @@ example {X : Type*} [TopologicalSpace X] (C : Set X) [CWComplex C] (n : ℕ) (i 
 ```
 :::
 
+::: lean exr:cw-lean-closed-cell
+:::
+
 ::: exercise exr:cw-sphere-word {level=2}
 Take the polygon of the word $a a^{-1}$ as the closed disc $D^2$, with the vertices $1$ and $-1$, so that the gluing identifies $z$ with $\bar{z}$ for $z \in S^1$. For $(x, y) \in D^2$ let $\rho = \sqrt{1 - x^2}$, and let
 $$ f(x, y) = \bigl( x, \ \rho \cos(\pi y / \rho), \ \rho \sin(\pi y / \rho) \bigr) \quad (\rho > 0) , \qquad f(\pm 1, 0) = (\pm 1, 0, 0) . $$

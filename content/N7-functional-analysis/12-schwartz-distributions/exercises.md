@@ -91,3 +91,6 @@ Let $\psi$ be the bump on $\mathbb{R}$, $a_n = n \int_0^{1/n} \psi(x) \, dx$, an
 ::: exercise exr:lcvx-lean {level=1 lean=true}
 In Lean with Mathlib, let `p : Seminorm ℝ E` on a real vector space `E`. Prove `p (x + y) ≤ p x + p y` with `map_add_le_add p x y`, and prove `p 0 = 0`.
 :::
+
+::: lean exr:lcvx-lean
+:::

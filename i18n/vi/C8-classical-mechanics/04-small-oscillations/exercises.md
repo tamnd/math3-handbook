@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/04-small-oscillations/exercises.md
-source_hash: "9c383ac7"
+source_hash: "dbf17fdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,4 +99,7 @@ example {n : Type*} [Fintype n] (T U : Matrix n n ℝ) (hT : T.PosDef) (hU : U.P
     (x : n → ℝ) (hx : x ≠ 0) (c : ℝ) (h : U *ᵥ x = c • (T *ᵥ x)) : 0 < c := by
   sorry
 ```
+:::
+
+::: lean exr:sosc-lean
 :::

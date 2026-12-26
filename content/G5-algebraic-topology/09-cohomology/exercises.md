@@ -26,6 +26,9 @@ example (f : ZMod 2 →+ ℤ) : f = 0 := by
 ```
 :::
 
+::: lean exr:coh-lean-hom
+:::
+
 ::: exercise exr:coh-sphere-wedge {level=1}
 Compute $H^n(S^2 \vee S^4)$ and $H^n(S^1 \times S^1)$ for all $n$ with @prop:coh-free-case. Do these groups tell $S^2 \vee S^4$ from $\mathbb{C}P^2$?
 :::

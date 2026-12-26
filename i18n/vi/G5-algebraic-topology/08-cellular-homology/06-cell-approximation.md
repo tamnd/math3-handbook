@@ -1,7 +1,7 @@
 ---
 title: "Xấp xỉ tế bào"
 source: content/G5-algebraic-topology/08-cellular-homology/06-cell-approximation.md
-source_hash: "57e197b7"
+source_hash: "452cf51f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một ánh xạ giữa các phức CW có thể cắt ngang các ô theo bất k
 
 ::: definition def:cell-cellular-map (Ánh xạ tế bào)
 Cho $X$ và $Y$ là các phức CW. Một ánh xạ $f \colon X \to Y$ là một **ánh xạ tế bào** nếu $f(X^n) \subseteq Y^n$ với mỗi $n \ge 0$.
+:::
+
+::: lean def:cell-cellular-map
 :::
 
 Phép nhúng $\mathbb{R}P^k \to \mathbb{R}P^n$ là ánh xạ tế bào, và ánh xạ thắt $M_g \to M_h$ của @sec:cell-computations cũng vậy. Một ánh xạ hằng nhận giá trị tại một đỉnh là ánh xạ tế bào. Phép quay của $S^1$ một góc khác $0$ không phải là ánh xạ tế bào đối với cấu trúc có một đỉnh, vì nó đẩy đỉnh vào trong ô mở $1$ chiều.

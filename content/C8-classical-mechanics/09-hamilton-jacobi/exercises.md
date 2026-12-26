@@ -49,6 +49,9 @@ example (f : ℝ → ℝ) (hf : Continuous f) (x : ℝ) :
 ```
 :::
 
+::: lean exr:hjac-lean
+:::
+
 ::: exercise exr:hjac-time {level=3}
 Prove @prop:hjac-time. Use $(q, P, t)$ as coordinates, take $d$ of $dS$, and characterize the solutions by the form $\sum_i dq^i \wedge dp_i + dH \wedge dt$.
 :::

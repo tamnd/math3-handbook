@@ -1,7 +1,7 @@
 ---
 title: "Các tích phân đầu giao hoán Poisson"
 source: content/C8-classical-mechanics/10-liouville-arnold/01-larn-opening.md
-source_hash: "e6f37f16"
+source_hash: "6b2a5e38"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ Một tích phân đầu bớt đi một chiều: chuyển động ở lại tr�
 
 Trong chương này $(N, \omega)$ là một đa tạp symplectic có số chiều $2n$, chẳng hạn $T^*Q$, và mọi hàm đều trơn.
 
-::: definition def:larn-involution (Giao hoán Poisson)
+::: definition def:larn-involution (Giao hoán Poisson) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Các hàm trơn $F_1, \dots, F_n$ trên $N$ là **các tích phân đầu giao hoán Poisson** của hàm Hamilton $H$ nếu
 $$ \{F_i, H\} = 0 \quad\text{và}\quad \{F_i, F_j\} = 0 \qquad \text{với mọi } i, j . $$ {#eq:larn-involution}
 :::
 
 Điều kiện thứ nhất nói rằng mỗi $F_i$ là một [[first-integral|tích phân đầu]] (@prop:cano-first-integral). Điều kiện thứ hai nói rằng mỗi $F_i$ không đổi dọc theo dòng của mỗi $F_j$. Ta có thể lấy $F_1 = H$, và khi đó điều kiện thứ nhất là một phần của điều kiện thứ hai.
 
-::: definition def:larn-integrable (Hệ khả tích)
+::: definition def:larn-integrable (Hệ khả tích) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Hệ $(N, \omega, H)$ là một **hệ khả tích Liouville** nếu $H$ có $n$ tích phân đầu giao hoán Poisson $F_1, \dots, F_n$, với $2n = \dim N$, sao cho tập các điểm mà tại đó $dF_1, \dots, dF_n$ phụ thuộc tuyến tính có độ đo không.
 :::
 

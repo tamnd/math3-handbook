@@ -32,6 +32,9 @@ example : Function.Exact (fun n : ℤ => 2 * n) (fun n : ℤ => (n : ZMod 2)) :=
 The lemma `ZMod.intCast_zmod_eq_zero_iff_dvd` turns the reduction mod $2$ into divisibility.
 :::
 
+::: lean exr:exc-lean-exact
+:::
+
 ::: exercise exr:exc-punctured-space {level=2}
 Let $n \ge 2$, and let $X$ be $\mathbb{R}^n$ minus $k \ge 1$ points. Show that $\tilde{H}_{n-1}(X) \cong \mathbb{Z}^k$, and that the other reduced groups are $0$. (Use induction on $k$, with an open half-space that contains one of the points.) What changes for $n = 1$?
 :::

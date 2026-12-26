@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/13-groebner-bases/exercises.md
-source_hash: "368836f9"
+source_hash: "51e84e2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,4 +113,7 @@ example (F σ : Type*) [Field F] (m : MonomialOrder σ) (s : ℕ)
       ∀ c ∈ r.support, ∀ i, ¬ m.degree (b i) ≤ c := by
   sorry
 ```
+:::
+
+::: lean exr:grob-lean
 :::

@@ -132,3 +132,6 @@ example {k : Type*} [Field k] [IsAlgClosed k] {n : ℕ}
   sorry
 ```
 :::
+
+::: lean exr:nlst-lean
+:::

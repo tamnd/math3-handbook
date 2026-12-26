@@ -10,11 +10,11 @@ Every motion that starts in $M_f$ stays in $M_f$.
 
 A level set can have several connected components, and some of them may contain points that are not regular. We work with one component at a time.
 
-::: definition def:larn-regular-component (Regular component)
+::: definition def:larn-regular-component (Regular component) {lean="none: math3-lean has this definition for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 A regular component of $M_f$ is a connected component $\mathcal{T}$ of $M_f$ such that $dF_1, \dots, dF_n$ are independent at each point of $\mathcal{T}$.
 :::
 
-::: lemma lem:larn-regular-component (Regular components are manifolds)
+::: lemma lem:larn-regular-component (Regular components are manifolds) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 A regular component $\mathcal{T}$ of $M_f$ is a connected embedded submanifold of $N$ of dimension $n$. It is open and closed in $M_f$, and $T_x\mathcal{T} = \ker dF_x$.
 :::
 
@@ -34,7 +34,7 @@ The level set $F_1 = \frac14$, $F_2 = \frac14$ of two oscillators, seen in $\mat
 
 ## Commuting fields
 
-::: proposition prop:larn-commuting (The fields of the integrals)
+::: proposition prop:larn-commuting (The fields of the integrals) {lean="none: math3-lean proves this for a phase space that is an open set of a vector space, not yet for every symplectic manifold"}
 Let $\mathcal{T}$ be a regular component of $M_f$.
 
 1. The fields $X_{F_1}, \dots, X_{F_n}$ are tangent to $\mathcal{T}$, and at each point they form a basis of its tangent space.

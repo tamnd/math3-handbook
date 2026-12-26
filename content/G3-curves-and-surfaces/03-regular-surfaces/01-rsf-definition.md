@@ -74,7 +74,7 @@ The point $-(x, y)$ has the angle $\theta - \pi \in (-\pi, \pi)$, and this is th
 The stereographic projection from the north pole $\mathbf{n} = (0, 0, 1)$ sends a point $\mathbf{p} = (x, y, z) \ne \mathbf{n}$ of $S^2$ to the point where the line through $\mathbf{n}$ and $\mathbf{p}$ meets the plane $z = 0$ (@fig:rsf-stereographic). The line is $\mathbf{n} + t(\mathbf{p} - \mathbf{n})$, and its third coordinate is $0$ for $t = 1/(1 - z)$. So
 $$ \pi_{\mathbf{n}}(x, y, z) = \Big( \frac{x}{1 - z}, \ \frac{y}{1 - z} \Big) . $$ {#eq:rsf-stereo}
 
-::: proposition prop:rsf-stereographic (Stereographic charts)
+::: proposition prop:rsf-stereographic (Stereographic charts) {lean="none: Lean shows only that the map is a bijection from the plane onto the sphere without the north pole, with the projection as its inverse, not that it is a parametrization, nor the formulas for x_u and x_v, nor the second chart and the cover"}
 The map
 $$ \mathbf{x}(u, v) = \frac{1}{u^2 + v^2 + 1} \big( 2u, \ 2v, \ u^2 + v^2 - 1 \big) , \qquad (u, v) \in \mathbb{R}^2 , $$ {#eq:rsf-stereo-inverse}
 is a parametrization of $S^2$ with the image $S^2 \setminus \{ \mathbf{n} \}$, and its inverse is $\pi_{\mathbf{n}}$. With $r^2 = u^2 + v^2$ it has
@@ -88,9 +88,6 @@ The sum of the squares of the three coordinates is $\big( 4r^2 + (r^2 - 1)^2 \bi
 The derivatives are
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$
 The dot product of the two vectors in brackets is $-2uv(1 - u^2 + v^2) - 2uv(1 + u^2 - v^2) + 4uv = 0$. The square of the length of the first is $(1 - u^2 + v^2)^2 + 4u^2v^2 + 4u^2 = (1 + u^2 + v^2)^2$, and the second is the same with $u$ and $v$ exchanged. This gives @eq:rsf-stereo-metric, and the two derivatives are orthogonal and not $\mathbf{0}$, so they are independent. The second chart is the mirror image of the first in the plane $z = 0$.
-:::
-
-::: lean prop:rsf-stereographic
 :::
 
 ::: figure fig:rsf-stereographic {fig=g3-rsf-stereographic width=0.7}
