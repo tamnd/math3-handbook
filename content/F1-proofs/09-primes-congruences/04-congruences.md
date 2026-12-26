@@ -10,6 +10,9 @@ Today is Tuesday. What day of the week is it in 100 days? You do not need a cale
 Let $n \geq 1$. Two integers $a$ and $b$ are **congruent** modulo $n$ if $n \mid a - b$. We write $a \equiv b \pmod{n}$.
 :::
 
+::: lean def:congruence
+:::
+
 So $100 \equiv 2 \pmod{7}$, since $100 - 2 = 98 = 7 \cdot 14$. Also $-1 \equiv 6 \pmod{7}$, and $10 \equiv 1 \pmod{9}$. Every integer is congruent to every other modulo 1. Two numbers are congruent modulo 2 when both are even or both are odd. The next proposition says that congruence is the same as "same remainder", which is the form you used for the days of the week.
 
 ::: proposition prop:pc-same-remainder (Congruence means same remainder)
@@ -26,6 +29,9 @@ Write $a = qn + r$ and $b = q'n + r'$ with $0 \leq r, r' < n$ (@thm:division-alg
 ::: definition def:residue-class (Residue classes)
 Let $n \geq 1$. The **residue class** of an integer $a$ modulo $n$ is the set
 $$ [a] = \{ b \in \mathbb{Z} : b \equiv a \pmod{n} \} = \{ \dots, a - 2n, a - n, a, a + n, a + 2n, \dots \} . $$
+:::
+
+::: lean def:residue-class
 :::
 
 The residue classes are the equivalence classes of congruence modulo $n$ (@def:equivalence-class). By @prop:pc-same-remainder there are exactly $n$ of them, $[0], [1], \dots, [n - 1]$, and they form the set $\mathbb{Z}_n$ of @ex:rel-integers-mod-n. Modulo 7 the class $[2]$ is $\{\dots, -12, -5, 2, 9, 16, \dots\}$: all the days that fall on a Thursday when day 0 is a Tuesday.
@@ -48,6 +54,9 @@ Write $a - a' = ns$ and $b - b' = nt$.
 1. $(a + b) - (a' + b') = n(s + t)$.
 2. $ab - a'b' = a(b - b') + (a - a')b' = n(at + sb')$.
 3. By induction on $k$. For $k = 0$ both sides are 1. If $a^k \equiv a'^k$, then part 2, applied to this congruence and to $a \equiv a'$, gives $a^{k+1} \equiv a'^{k+1}$.
+:::
+
+::: lean prop:pc-congruence-arithmetic
 :::
 
 With these rules you can reduce at each step and keep the numbers small.

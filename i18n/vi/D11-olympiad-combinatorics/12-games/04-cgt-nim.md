@@ -1,7 +1,7 @@
 ---
 title: Nim
 source: content/D11-olympiad-combinatorics/12-games/04-cgt-nim.md
-source_hash: "b9240356"
+source_hash: "cf19fb0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong **trò chơi Nim** có nhiều đống sỏi. Một nước đi chọn m�
 
 ::: definition def:cgt-nim-sum (Tổng Nim)
 Cho $a$ và $b$ là các số tự nhiên, viết ở hệ nhị phân. **Tổng Nim** $a \oplus b$ của chúng là số mà chữ số nhị phân ở mỗi vị trí bằng 1 khi đúng một trong hai số $a$ và $b$ có chữ số 1 ở đó, và bằng 0 trong trường hợp còn lại.
+:::
+
+::: lean def:cgt-nim-sum
 :::
 
 Tổng Nim cộng các chữ số ở mỗi vị trí theo modulo 2 và không nhớ. Ví dụ, $7 = 0111$ và $9 = 1001$ ở hệ nhị phân, nên $7 \oplus 9 = 1110 = 14$. Ở mỗi vị trí, chữ số của $a \oplus b$ là tổng của hai chữ số theo modulo 2. Vậy các quy tắc của phép cộng modulo 2 được giữ nguyên, theo từng vị trí:

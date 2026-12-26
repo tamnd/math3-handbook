@@ -1,7 +1,7 @@
 ---
 title: Tích chập Dirichlet
 source: content/T1-elementary-number-theory/05-arithmetic-functions/04-arf-convolution.md
-source_hash: "d013e712"
+source_hash: "353eb419"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 (f * g)(n) = \sum_{d \mid n} f(d) \, g(n/d) = \sum_{de = n} f(d) \, g(e) ,
 $$
 trong đó tổng thứ hai chạy qua các cặp số nguyên dương $(d, e)$ với $de = n$.
+:::
+
+::: lean def:arf-convolution
 :::
 
 Tích $f * g$ này là **tích chập Dirichlet**, hay tích Dirichlet, của $f$ và $g$. Các cặp $(d, e)$ với $de = n$ là các điểm nguyên trên hypebol $xy = n$ trong góc phần tư thứ nhất, như trong @fig:arf-convolution. Có $\tau(n)$ điểm như vậy.
@@ -45,6 +48,9 @@ $$
 \sum_{abc = n} f(a) \, g(b) \, h(c) ,
 $$
 tổng trên các bộ ba số nguyên dương có tích bằng $n$. Ở vế trái, nhóm các bộ ba theo $d = ab$; ở vế phải, nhóm chúng theo $e = bc$. Phần 3 nằm trong @ex:arf-convolution-examples, và phần 4 suy ra từ luật phân phối trong mỗi số hạng.
+:::
+
+::: lean prop:arf-convolution-rules
 :::
 
 Vậy các hàm số học với $+$ và $*$ tạo thành một vành giao hoán với phần tử đơn vị $\varepsilon$. Câu hỏi tiếp theo là những hàm nào có nghịch đảo trong vành này.

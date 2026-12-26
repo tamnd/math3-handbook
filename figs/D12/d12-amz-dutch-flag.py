@@ -28,9 +28,9 @@ assert (lo, mid, hi) == (2, 5, 11) and hi - mid + 1 == n - passes   # the varian
 assert sorted(a[1:]) == sorted(START)
 
 FILL = {"R": tint("series5", 0.75), "W": "white", "B": tint("series1", 0.75)}
-ALT = ("A row of 12 cells, numbered 1 to 12, coloured red, white or blue. Cell 1 is red; cells 2 and 3 are white; "
-       "cells 4 to 9 are grey and hold letters not yet looked at; cells 10 to 12 are blue. Arrows mark lo at cell 2, "
-       "mid at cell 4 and hi at cell 9. Braces under the row name the four regions: red, white, unknown and blue.")
+ALT = ("A row of 12 cells, numbered 1 to 12, coloured red, white or blue. Cell 1 is red; cells 2 to 4 are white; "
+       "cells 5 to 11 are grey and hold letters not yet looked at; cell 12 is blue. Arrows mark lo at cell 2, mid at "
+       "cell 5 and hi at cell 11. Braces under the row name the four regions: red, white, unknown and blue.")
 
 
 @figure("d12-amz-dutch-flag", size=(FULL, 1.6), alt=ALT, aspect="auto")

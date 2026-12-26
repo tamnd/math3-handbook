@@ -43,8 +43,8 @@ FILL = [tint("series1", 0.55), tint("series2", 0.55), tint("series3", 0.55), tin
 ALT = ("Two six by six boards with the colour 0, 1, 2 or 3 written in each square, by x plus y modulo 4. Left: two "
        "bars of four squares, one in a row and one in a column; each covers the colours 0, 1, 2, 3 once. Under the "
        "board: 9, 10, 9 and 8 squares of the colours 0 to 3. Right: the board split into a four by six strip, a two "
-       "by four strip and a two by two corner in the upper right; the strips hold each colour equally often, and "
-       "the corner holds colours 1, 0, 0, 3.")
+       "by four strip and a two by two corner in the upper right; the strips hold each colour equally often, and the "
+       "corner holds the colours 1 and 2 above 0 and 1.")
 
 
 def board(c, hot=()):

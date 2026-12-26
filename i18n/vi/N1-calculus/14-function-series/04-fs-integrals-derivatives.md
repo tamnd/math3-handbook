@@ -1,7 +1,7 @@
 ---
 title: Tích phân và đạo hàm của giới hạn
 source: content/N1-calculus/14-function-series/04-fs-integrals-derivatives.md
-source_hash: "9fe46afb"
+source_hash: "aae02577"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ f(x) = L + \int_c^x g . $$
 Với $x \in [a, b]$, theo cận của @thm:uniform-limit-integral trên khoảng giữa $c$ và $x$,
 $$ |f_n(x) - f(x)| \le |f_n(c) - L| + \left| \int_c^x (f_n' - g) \right| \le |f_n(c) - L| + (b - a)\lVert f_n' - g \rVert_{[a, b]} . $$
 Vế phải không phụ thuộc vào $x$ và dần tới 0, nên $f_n \to f$ đều. Vì $g$ liên tục, @thm:ftc-first cho $f'(x) = g(x)$ với $x \in [a, b]$.
+:::
+
+::: lean thm:uniform-limit-derivative
 :::
 
 ::: example ex:fs-derivative-limit (Một giới hạn có đạo hàm đã biết)

@@ -1,0 +1,10 @@
+key: jerrumvaliantvazirani1986
+type: article
+authors: [Mark R. Jerrum, Leslie G. Valiant, Vijay V. Vazirani]
+title: "Random generation of combinatorial structures from a uniform distribution"
+venue: "Theoretical Computer Science, 43"
+year: 1986
+pages: 169-188
+doi: 10.1016/0304-3975(86)90174-X
+open: true
+note: Compares approximate counting with almost uniform sampling for problems that reduce to themselves.

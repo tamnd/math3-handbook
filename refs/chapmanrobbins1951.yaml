@@ -1,0 +1,12 @@
+key: chapmanrobbins1951
+type: article
+authors: [Douglas G. Chapman, Herbert Robbins]
+title: Minimum variance estimation without regularity assumptions
+journal: The Annals of Mathematical Statistics
+volume: 22
+number: 4
+year: 1951
+pages: 581-586
+doi: 10.1214/aoms/1177729548
+open: true
+note: A lower bound for the variance of an unbiased estimator that needs no derivatives in the parameter.

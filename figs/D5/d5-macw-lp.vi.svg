@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.81pt" height="190.83pt" viewBox="0 0 373.81 190.83">
 <!-- figure d5-macw-lp from figs/D5/d5-macw-lp.py, function lp; fig:macw-lp -->
-<metadata id="m3-figure">{"name": "d5-macw-lp", "source": "figs/D5/d5-macw-lp.py", "function": "lp", "labels": ["fig:macw-lp"], "sha256": "9ff0cf3a81ea64939bc97202f76b0a89ac6bc0b260a254927829440e3e4ebd8e", "alt": "Two plots over the relative distance from 0 to 0.5. Left: curves from (0, 1) to 0, from the top at 0.4 Hamming, the straight line of Plotkin, Elias-Bassalygo, the second bound, and the Gilbert-Varshamov curve below all. Right: the difference to the Elias-Bassalygo bound. The first bound rises to 0.030, is above 0 up to 0.15 and then below 0. The second bound is never above 0, and it joins the first at 0.273. Both have the lowest value -0.071 near 0.37 and go back to 0 at 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "d5-macw-lp", "source": "figs/D5/d5-macw-lp.py", "function": "lp", "labels": ["fig:macw-lp"], "sha256": "50cfa7a39f702d1a9159d81474ed2a7ac932f8c401f813a8a076fc32e0241720", "alt": "Two plots over the relative distance from 0 to 0.5. Left: falling curves from (0, 1), from the top at 0.4 Hamming, the straight line of Plotkin, Elias-Bassalygo, the second bound, and the Gilbert-Varshamov curve below all. The Hamming curve ends at 0.19 and the others end at 0. Right: the difference to the Elias-Bassalygo bound. The first bound rises to 0.030, is above 0 up to 0.15 and then below 0. The second bound is never above 0, and it joins the first at 0.273. Both have the lowest value -0.071 near 0.37 and go back to 0 at 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

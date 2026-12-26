@@ -1,7 +1,7 @@
 ---
 title: Bộ ba Pythagore
 source: content/T1-elementary-number-theory/09-diophantine/02-dio-pythagoras.md
-source_hash: "e3f906ae"
+source_hash: "f3c4599a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,10 +10,16 @@ reviewed_by: ""
 Một bộ ba Pythagore là một bộ ba $(a, b, c)$ gồm các số nguyên dương với $a^2 + b^2 = c^2$. Theo định lý Pythagore, đây là các tam giác vuông có cạnh nguyên.
 :::
 
+::: lean def:dio-pythagorean-triple
+:::
+
 Nếu $(a, b, c)$ là một bộ ba, thì $(ka, kb, kc)$ cũng vậy với mỗi $k \geq 1$. Ngược lại, nếu $d$ chia hết hai trong ba số $a$, $b$, $c$, thì $d^2$ chia hết bình phương của số thứ ba, nên $d$ chia hết số thứ ba. Vậy ta có thể chia cho ước chung và đưa về trường hợp sau.
 
 ::: definition def:dio-primitive (Bộ ba nguyên thủy)
 Một bộ ba Pythagore $(a, b, c)$ là một **bộ ba Pythagore nguyên thủy** nếu $\gcd(a, b) = 1$. Khi đó cũng có $\gcd(a, c) = \gcd(b, c) = 1$.
+:::
+
+::: lean def:dio-primitive
 :::
 
 Trong một bộ ba nguyên thủy, $a$ và $b$ không cùng chẵn. Chúng cũng không cùng lẻ, vì khi đó $a^2 + b^2 \equiv 2 \pmod 4$ sẽ là một số chính phương. Vậy có đúng một cạnh góc vuông chẵn, và $c$ lẻ. Ta viết cạnh góc vuông lẻ trước.

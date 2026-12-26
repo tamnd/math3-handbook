@@ -1,0 +1,10 @@
+key: vantrees1968
+type: book
+authors: [Harry L. Van Trees]
+last_names: [Van Trees]
+title: "Detection, Estimation, and Modulation Theory. Part I"
+publisher: John Wiley and Sons
+year: 1968
+url: https://zbmath.org/0202.18002
+open: false
+note: A text on signals in noise. The lower bound for the mean squared error of a random parameter has its name from this book. Reprinted in 2001 (doi 10.1002/0471221082).

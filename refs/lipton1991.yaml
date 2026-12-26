@@ -1,0 +1,9 @@
+key: lipton1991
+type: inproceedings
+authors: [Richard J. Lipton]
+title: "New directions in testing"
+venue: "Distributed Computing and Cryptography, DIMACS Series in Discrete Mathematics and Theoretical Computer Science, 2"
+year: 1991
+doi: 10.1090/dimacs/002/13
+open: false
+note: Reduces the permanent of each matrix over a finite field to the permanents of random matrices.

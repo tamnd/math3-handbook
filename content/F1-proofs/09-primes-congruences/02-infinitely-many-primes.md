@@ -39,6 +39,9 @@ For each $n \geq 2$, the $n - 1$ consecutive numbers $n! + 2, n! + 3, \dots, n! 
 Let $2 \leq k \leq n$. Then $k \mid n!$ and $k \mid k$, so $k \mid n! + k$. Since $2 \leq k < n! + k$, the number $n! + k$ is composite.
 :::
 
+::: lean prop:pc-prime-gaps
+:::
+
 For $n = 5$ the proposition gives the composite numbers 122, 123, 124 and 125. Shorter runs come much earlier: 24, 25, 26, 27 and 28 are five composite numbers in a row. The proposition gives a run of each length, but not the first one.
 
 How many primes are there up to $x$? Gauss guessed from tables that the number is about $x / \ln x$, and this guess, the prime number theorem, was proved in 1896. For $x = 10000$ the formula gives about 1086, against the true 1229. The proof needs analysis, and it is far beyond this chapter. The notes at the end of the chapter give a reference.

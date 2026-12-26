@@ -10,6 +10,9 @@ $$ AB = I \quad \text{and} \quad BA = I . $$
 If $A$ has an inverse, $A$ is [invertible]{.idx}, and we write the inverse as $A^{-1}$. A square matrix with no inverse is [singular]{.idx}.
 :::
 
+::: lean def:inverse-matrix
+:::
+
 A matrix has at most one inverse. If $B$ and $C$ are both inverses of $A$, then
 $$ B = BI = B(AC) = (BA)C = IC = C , $$
 by @prop:product-rules. So the name $A^{-1}$ is fair. @fig:inverse-undo shows a matrix and its inverse, one after the other.
@@ -62,6 +65,9 @@ $$ (AB)^{-1} = B^{-1} A^{-1} . $$
 
 ::: proof
 By @prop:product-rules, $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AIA^{-1} = AA^{-1} = I$. By @thm:one-sided-inverse this one product is enough.
+:::
+
+::: lean prop:inverse-product
 :::
 
 The order turns around, as for socks and shoes: you put on the socks first and the shoes second, and you take off the shoes first. To undo $B$ then $A$, undo $A$ first and $B$ second.

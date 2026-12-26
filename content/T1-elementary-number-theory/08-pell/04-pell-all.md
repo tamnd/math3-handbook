@@ -8,6 +8,9 @@ The positive solutions are ordered by size, so there is a least one.
 The **fundamental solution** of $x^2 - d y^2 = 1$ is its positive solution $(x_1, y_1)$ with the least $y_1$. We also call the number $\varepsilon = x_1 + y_1 \sqrt d$ the fundamental solution.
 :::
 
+::: lean def:pell-fundamental
+:::
+
 By @lem:pell-sizes, $\varepsilon$ is the least number greater than 1 in $\mathbb{Z}[\sqrt d]$ with norm 1. By @thm:pell-from-cf, $(x_1, y_1) = (p_{k-1}, q_{k-1})$ if the period length $k$ is even, and $(p_{2k-1}, q_{2k-1})$ if $k$ is odd. The table lists a few.
 
 | $d$ | $\sqrt d$ | $k$ | $(x_1, y_1)$ |

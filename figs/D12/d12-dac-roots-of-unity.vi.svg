@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.86pt" height="138.9pt" viewBox="0 0 263.86 138.9">
 <!-- figure d12-dac-roots-of-unity from figs/D12/d12-dac-roots-of-unity.py, function roots; fig:dac-roots-of-unity -->
-<metadata id="m3-figure">{"name": "d12-dac-roots-of-unity", "source": "figs/D12/d12-dac-roots-of-unity.py", "function": "roots", "labels": ["fig:dac-roots-of-unity"], "sha256": "4af548ac12535805e3a3cb1b3df07b29a9edca81d220b41262b4e73e8d3c0fb1", "alt": "Two unit circles. On the left, eight dots at equal angles, labelled omega to the power 0 at the point 1, then omega, omega squared and so on counterclockwise up to omega to the power 7. On the right, four dots at 1, i, -1 and -i, labelled omega to the powers 0, 2, 4 and 6. Each dot on the right is the square of two opposite dots on the left; a pair of arrows shows that omega and omega to the power 5 both square to omega squared."}</metadata>
+<metadata id="m3-figure">{"name": "d12-dac-roots-of-unity", "source": "figs/D12/d12-dac-roots-of-unity.py", "function": "roots", "labels": ["fig:dac-roots-of-unity"], "sha256": "96ef70d1ad5f1867307b3f021b01e395079ff977c63563859eaddca6d17c60cc", "alt": "Two unit circles. On the left, eight dots at equal angles, labelled omega to the power 0 at the point 1, then omega, omega squared and so on counterclockwise up to omega to the power 7. On the right, four dots at 1, i, -1 and -i, labelled omega to the powers 0, 2, 4 and 6. Each dot on the right is the square of two opposite dots on the left; a dashed line joins omega and omega to the power 5, which both square to omega squared; the three dots are in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

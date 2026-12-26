@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính trong đồ họa máy tính
 source: content/A1-linear-algebra/06-linear-maps/07-graphics.md
-source_hash: "5ce6ac1f"
+source_hash: "1b299057"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một chương trình vẽ cảnh ba chiều dời mỗi vật thể đến vị
 
 ::: definition def:homogeneous-coordinates (Tọa độ thuần nhất)
 **Tọa độ thuần nhất** của một điểm $\mathbf{x} = (x_1, \dots, x_n)$ của $\mathbb{R}^n$ là $n + 1$ số $(x_1, \dots, x_n, 1)$. Tổng quát hơn, mỗi vectơ $(y_1, \dots, y_n, w)$ của $\mathbb{R}^{n+1}$ với $w \neq 0$ cho điểm $(y_1/w, \dots, y_n/w)$ của $\mathbb{R}^n$.
+:::
+
+::: lean def:homogeneous-coordinates
 :::
 
 Như vậy một điểm có nhiều bộ tọa độ thuần nhất: $(1, 2, 1)$, $(2, 4, 2)$ và $(-3, -6, -3)$ đều cho điểm $(1, 2)$ của mặt phẳng. Ta chia cho thành phần cuối để tìm điểm. Phép chiếu phối cảnh ở dưới sẽ tận dụng chính sự tự do này. Trong mặt phẳng, ta viết thành phần thêm vào là tọa độ thứ ba, còn trong không gian, là tọa độ thứ tư $w$.

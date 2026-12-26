@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-fpax-tree-set.py in Vietnamese.
+'false': 'false'
+'true': 'true'
+alt:
+  f9-fpax-tree-set: "Hai cây. Cây bên trái có hai nhánh ở gốc, với các nhãn false và true. Nhánh false kết thúc ngay. Nhánh true đi đến một điểm có thêm một nhánh ở dưới. Cây bên phải có vô hạn nhánh ở gốc, với các nhãn 0, 1, 2, 3 và dấu ba chấm. Nhánh 0 kết thúc ngay. Mỗi nhánh khác đi đến một điểm có thêm một nhánh ở dưới. Bên dưới cả hai cây là cùng một tập, {∅, {∅}}."

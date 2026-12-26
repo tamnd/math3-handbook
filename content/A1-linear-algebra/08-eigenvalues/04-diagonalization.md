@@ -19,6 +19,9 @@ $$ A = PDP^{-1} . $$ {#eq:eig-diagonalization}
 To [diagonalize]{.idx} $A$ is to find such $P$ and $D$.
 :::
 
+::: lean def:diagonalizable
+:::
+
 Read @eq:eig-diagonalization from right to left, as three steps applied to a vector $\mathbf{x}$. First $P^{-1}\mathbf{x}$ gives the coordinates of $\mathbf{x}$ in the basis of the columns of $P$. Then $D$ scales each coordinate. Then $P$ turns the coordinates back into a vector. In the words of Chapter 6, $D$ is the matrix of the same map in another basis.
 
 ::: theorem thm:diagonalizable-criterion (When a matrix is diagonalizable)
@@ -52,6 +55,9 @@ An $n \times n$ matrix with $n$ distinct real eigenvalues is diagonalizable.
 
 ::: proof
 Choose one eigenvector for each of the $n$ eigenvalues. By @thm:eigenvectors-independent they are $n$ independent vectors in $\mathbb{R}^n$, so they form a basis. Apply @thm:diagonalizable-criterion.
+:::
+
+::: lean cor:distinct-eigenvalues
 :::
 
 The converse is false. The identity $I$ has only the eigenvalue 1, and it is diagonal already. The matrix $B$ of @ex:eig-eigenspaces-b has the repeated eigenvalue 1, and its eigenspaces have the dimensions 2 and 1, with the sum 3. So $B$ is diagonalizable, with $P$ built from $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ and $D = \operatorname{diag}(1, 1, 4)$.

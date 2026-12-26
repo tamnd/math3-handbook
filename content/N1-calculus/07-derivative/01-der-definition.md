@@ -23,6 +23,9 @@ when this limit exists.
 The function $f$ is **differentiable** at $a$ when the limit of @eq:der-derivative exists, that is, when $f$ has a derivative at $a$.
 :::
 
+::: lean def:differentiable-at
+:::
+
 With $x = a + h$ the same limit is
 $$ f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} , $$
 and we use the two forms side by side. The derivative is a number. It is the slope of the graph at the point $(a, f(a))$, and the rate of change of $f$ at $a$. When $f(t)$ is the position of a body at the time $t$, the derivative $f'(t)$ is its speed.
@@ -55,6 +58,9 @@ Let $f$ be differentiable at $a$. The **tangent line** to the graph of $f$ at $(
 $$ y = f(a) + f'(a)(x - a) . $$
 :::
 
+::: lean def:tangent-line
+:::
+
 For $f(x) = x^3$ at $a = 1$ the tangent line is $y = 1 + 3(x - 1) = 3x - 2$. It meets the graph again: $x^3 - 3x + 2 = (x - 1)^2 (x + 2)$, so the line and the graph meet at $x = 1$ and at $x = -2$. The double factor $(x - 1)^2$ is the algebraic sign of a tangent; Chapter 9 makes this precise as an order of contact.
 
 ::: pitfall pit:der-tangent-touch
@@ -67,6 +73,9 @@ A function can have a derivative at each point of an interval. Then the derivati
 Let $f$ be defined on an open interval $I$. The function $f$ is **differentiable** on $I$ when it is differentiable at each point of $I$. Then the function $f' : I \to \mathbb{R}$ with the value $f'(x)$ at $x$ is the derivative of $f$ on $I$. On a closed interval $[a, b]$, the function $f$ is differentiable when it is differentiable on $(a, b)$ and the one-sided limits
 $$ f'_+(a) = \lim_{h \to 0^+} \frac{f(a + h) - f(a)}{h} , \qquad f'_-(b) = \lim_{h \to 0^-} \frac{f(b + h) - f(b)}{h} $$
 exist. These are the right derivative at $a$ and the left derivative at $b$.
+:::
+
+::: lean def:differentiable-on
 :::
 
 So $(x^2)' = 2x$ on $\mathbb{R}$, and $(1/x)' = -1/x^2$ on each of the intervals $(-\infty, 0)$ and $(0, \infty)$. Leibniz wrote the derivative of $f$ as $\frac{df}{dx}$, and for $y = f(x)$ also as $\frac{dy}{dx}$. The notation recalls the difference quotient, a small change of $f$ divided by a small change of $x$, but it is one symbol and not a fraction. In this notation, $\frac{d}{dx} x^3 = 3x^2$ and $\frac{d}{dx}\sqrt x = \frac{1}{2\sqrt x}$ for $x > 0$.

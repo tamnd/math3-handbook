@@ -1,0 +1,12 @@
+key: burkholder1973
+type: article
+authors: [D. L. Burkholder]
+title: Distribution function inequalities for martingales
+journal: The Annals of Probability
+volume: 1
+number: 1
+year: 1973
+pages: 19-42
+doi: 10.1214/aop/1176997023
+open: true
+note: The Wald lectures of 1971. Introduces the good lambda inequalities between the maximal function and the square function, and proves with them the inequalities of Burkholder, Davis and Gundy.

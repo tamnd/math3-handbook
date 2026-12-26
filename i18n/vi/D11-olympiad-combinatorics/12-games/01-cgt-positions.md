@@ -1,7 +1,7 @@
 ---
 title: Thế và chiến thắng
 source: content/D11-olympiad-combinatorics/12-games/01-cgt-positions.md
-source_hash: "6157f0df"
+source_hash: "25b1c4e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **trò chơi tổ hợp** có một tập các thế và một thế xuấ
 Trò chơi là một **trò chơi vô tư** khi cả hai người chơi có cùng các lựa chọn tại mỗi thế. Nó được chơi theo **luật chơi thông thường** khi người chơi không thể đi, tại một thế cuối, là người thua.
 :::
 
+::: lean def:cgt-impartial
+:::
+
 Một trò chơi theo nghĩa này là một [[state-graph|đồ thị trạng thái]], như trong @def:ivt-state-graph, với một mũi tên từ mỗi thế đến mỗi lựa chọn của nó. Điều kiện không ván chơi nào đi qua một thế hai lần nói rằng các mũi tên không tạo thành chu trình nào. Vậy mọi ván chơi đều kết thúc, và độ dài của nó nhiều nhất bằng số thế.
 
 Đống sỏi của @fig:cgt-opening là một trò chơi vô tư. Các thế của nó là các đống $0, 1, \dots, n$, các lựa chọn của $k$ là $k - 1$ và $k - 2$ khi chúng ít nhất bằng 0, và thế cuối duy nhất là 0. Trong cờ vua và tic-tac-toe, hai người chơi có các quân khác nhau, nên các trò chơi này không vô tư. Chúng là các trò chơi thiên vị. Phần lớn lý thuyết trong chương này nói về các trò chơi vô tư theo luật chơi thông thường, nhưng Mục 2 và Mục 3 cũng xét một số trò chơi thiên vị.
@@ -24,6 +27,9 @@ Vì cả hai người chơi có cùng các nước đi trong một trò chơi v�
 
 ::: definition def:cgt-p-position (Thế P và thế N)
 Cho $x$ là một thế của một trò chơi vô tư theo luật chơi thông thường. Khi đó $x$ là một **thế P** nếu người chơi trước, người vừa đi, có thể ép thắng từ $x$. Nó là một **thế N** nếu người chơi kế tiếp, người phải đi bây giờ, có thể ép thắng từ $x$.
+:::
+
+::: lean def:cgt-p-position
 :::
 
 Ép thắng nghĩa là có một chiến lược: một quy tắc chọn một nước đi ở mỗi lượt, sao cho mọi ván chơi theo quy tắc đó đều kết thúc bằng chiến thắng, bất kể người kia làm gì. Định nghĩa không nói rằng mỗi thế thuộc một trong hai loại. Định lý tiếp theo chứng minh điều này.

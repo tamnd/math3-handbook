@@ -28,7 +28,8 @@ assert HOT in PLANES
 ALT = ("A Hasse diagram in four rows: the zero space at the bottom, the seven lines named 001, 010, 011, 100, 101, "
        "110, 111 above it, the seven planes above those, each named by its three nonzero vectors, and the whole "
        "space at the top. Each line is joined to the three planes that hold it. The plane 001, 010, 011, the three "
-       "lines 001, 010, 011 and the edges between them are coloured.")
+       "lines 001, 010, 011 and the edges that join them to each other, to the zero space and to the whole space are "
+       "coloured.")
 
 W = 0.95
 

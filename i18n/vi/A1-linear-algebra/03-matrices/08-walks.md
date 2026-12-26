@@ -1,7 +1,7 @@
 ---
 title: Đường đi trong đồ thị
 source: content/A1-linear-algebra/03-matrices/08-walks.md
-source_hash: "ddb1346c"
+source_hash: "baa1030d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một [đồ thị]{.idx} là một tập hữu hạn các điểm, gọi là c�
 
 ::: definition def:adjacency-matrix (Ma trận kề)
 Cho một đồ thị có các đỉnh $1, \dots, n$. **Ma trận kề** của nó là ma trận $A$ cỡ $n \times n$ với $a_{ij} = 1$ nếu hai đỉnh $i$ và $j$ được nối bằng một cạnh, và $a_{ij} = 0$ nếu không.
+:::
+
+::: lean def:adjacency-matrix
 :::
 
 Một cạnh nối $i$ với $j$ thì cũng nối $j$ với $i$, nên $A$ đối xứng. Không đỉnh nào được nối với chính nó, nên đường chéo của $A$ bằng không. Hàng $i$ của $A$ có một số 1 cho mỗi đỉnh kề với $i$, và tổng của hàng $i$ là số cạnh tại $i$, gọi là [bậc]{.idx} của $i$.

@@ -14,6 +14,9 @@ $$ p_A(\lambda) = \det(\lambda I - A) . $$ {#eq:eig-charpoly}
 The equation $p_A(\lambda) = 0$ is the [characteristic equation]{.idx} of $A$.
 :::
 
+::: lean def:characteristic-polynomial
+:::
+
 Many books use $\det(A - \lambda I)$ instead. The two differ by the factor $(-1)^n$, since $A - \lambda I = -(\lambda I - A)$ and $\det(-M) = (-1)^n \det M$ for an $n \times n$ matrix $M$. So they have the same roots. We use $\det(\lambda I - A)$ because its first coefficient is 1, as the next proposition shows, and because Lean and Mathlib use it too.
 
 ::: theorem thm:eigenvalue-root (Eigenvalues are roots)
@@ -34,6 +37,9 @@ The **trace** of an $n \times n$ matrix $A$ is the sum of its diagonal entries,
 $$ \operatorname{tr} A = a_{11} + a_{22} + \dots + a_{nn} . $$
 :::
 
+::: lean def:trace
+:::
+
 The trace of $\begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ is 7, and its determinant is 10. These are the numbers in $\lambda^2 - 7\lambda + 10$. The next proposition says that this is no accident, and it says what the other coefficients are for each $n$. A [principal minor]{.idx} of $A$ of size $k$ is the determinant of the $k \times k$ matrix $A_T$ that keeps the rows and the columns with the numbers in a set $T$ of $k$ indices. For a $3 \times 3$ matrix, the principal minors of size 2 are the minors $M_{11}$, $M_{22}$ and $M_{33}$ of Chapter 7, and the principal minors of size 1 are the diagonal entries.
 
 ::: proposition prop:eig-charpoly-coefficients (The coefficients)
@@ -52,10 +58,16 @@ $$ \det(\lambda I - A) = \sum_{k=0}^{n} (-1)^k \Big( \sum_{|T| = k} \det A_T \Bi
 which is the formula. For $k = 1$, the principal minors of size 1 are the diagonal entries, and their sum is $\operatorname{tr} A$. For $k = n$, the only set is $T = \{1, \dots, n\}$, with $\det A_T = \det A$.
 :::
 
+::: lean prop:eig-charpoly-coefficients
+:::
+
 A polynomial of degree $n$ has at most $n$ roots. With @thm:eigenvalue-root this gives the first count.
 
 ::: corollary cor:eig-at-most-n (At most $n$ eigenvalues)
 An $n \times n$ matrix has at most $n$ distinct eigenvalues.
+:::
+
+::: lean cor:eig-at-most-n
 :::
 
 For small matrices the proposition gives the polynomial with a few minors and no expansion of $\det(\lambda I - A)$:
@@ -102,6 +114,9 @@ The eigenvalues of an upper or lower triangular matrix are its diagonal entries.
 If $A$ is triangular, so is $\lambda I - A$, with the diagonal entries $\lambda - a_{ii}$. By @prop:triangular-det, $p_A(\lambda) = (\lambda - a_{11})(\lambda - a_{22}) \cdots (\lambda - a_{nn})$, whose roots are $a_{11}, \dots, a_{nn}$. Apply @thm:eigenvalue-root.
 :::
 
+::: lean prop:eig-triangular
+:::
+
 This is why @pit:eig-row-operations matters. Elimination makes $A$ triangular, and the diagonal of the result is easy to read, but it is the diagonal of another matrix with other eigenvalues.
 
 ## The trace and the determinant of a $2 \times 2$ matrix
@@ -126,6 +141,9 @@ Let $A$ be an $n \times n$ matrix and $P$ an invertible $n \times n$ matrix. The
 Since $P^{-1}(\lambda I)P = \lambda I$, we have $\lambda I - P^{-1}AP = P^{-1}(\lambda I - A)P$. By the product rule @thm:det-product,
 $$ \det(\lambda I - P^{-1}AP) = \det P^{-1} \det(\lambda I - A) \det P = \det(\lambda I - A) , $$
 because $\det P^{-1} \det P = \det I = 1$. The eigenvalues are the roots (@thm:eigenvalue-root), and the trace and the determinant are coefficients (@prop:eig-charpoly-coefficients).
+:::
+
+::: lean prop:similar-charpoly
 :::
 
 The converse fails, as in @pit:similar-invariants. The identity $I$ and the shear $S$ both have the polynomial $(\lambda - 1)^2$, but $P^{-1}IP = I$ for every $P$, so no change of basis turns $I$ into $S$.

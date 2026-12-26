@@ -51,6 +51,9 @@ $$ f(s) \int_a^b g \le \int_a^b fg \le f(t) \int_a^b g . $$
 If $\int_a^b g = 0$, the outer terms are 0, so $\int fg = 0$, and each $c$ works. Otherwise $\int g > 0$, and the quotient $\int fg / \int g$ lies in $[f(s), f(t)]$. By @thm:intermediate-value it is $f(c)$ for some $c$ between $s$ and $t$.
 :::
 
+::: lean prop:ri-weighted-mean-value
+:::
+
 With $g = 1$ this is @prop:mean-value-integral. Without the sign condition on $g$ the result fails: on $[-1, 1]$ with $f(x) = g(x) = x$, $\int fg = \tfrac23$ by @exr:ri-integral-x, but $\int g = 0$.
 
 The proof of the next fact uses continuity in a different way. It says that a continuous function that is positive at one point has a positive integral.
@@ -61,6 +64,9 @@ Let $f$ be continuous on $[a, b]$ with $f(x) \ge 0$ for all $x$, and $f(x_0) > 0
 
 ::: proof
 By @prop:cont-sign there is a $\delta > 0$ with $f(x) > f(x_0)/2$ for all $x \in [a, b]$ with $|x - x_0| < \delta$. Let $[p, q]$ be the intersection of $[a, b]$ with $[x_0 - \delta/2, x_0 + \delta/2]$; then $p < q$, and $f(x) > f(x_0)/2$ on $[p, q]$. Let $h = f(x_0)/2$ on $[p, q]$ and $h = 0$ elsewhere on $[a, b]$. Then $f \ge h$. By additivity, $\int_a^b h = 0 + h \cdot (q - p) + 0 > 0$, where @exr:ri-change-one-point handles the values at $p$ and $q$. The order rule gives $\int f \ge \int h > 0$.
+:::
+
+::: lean prop:ri-positive-integral
 :::
 
 So a continuous function $f \ge 0$ with $\int_a^b f = 0$ is the zero function. @exr:ri-positive shows that continuity is needed for this.

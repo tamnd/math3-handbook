@@ -38,8 +38,8 @@ H, W = 0.155, 0.36
 
 ALT = ("Left: a graph on five dots 0 to 4, a pentagon with the chords 1 3 and 2 4. Right: a table with fifteen rows, "
        "one for each set that contains 0, from {0, 1} to {0, 1, 2, 3, 4}, and four columns for the last vertex 1 to "
-       "4. Dots mark the reachable pairs. In the last row, the dots at 1 and 4 are colored, since 1 and 4 are "
-       "neighbours of 0.")
+       "4. Filled dots mark the reachable pairs and small rings the others. In the last row, the dots at 1 and 4 are "
+       "colored, since 1 and 4 are neighbours of 0.")
 
 
 @figure("d3-ham-held-karp", size=(FULL * 0.75, 2.75), alt=ALT)

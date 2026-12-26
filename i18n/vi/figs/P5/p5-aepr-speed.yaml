@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-aepr-speed.py in Vietnamese.
+alt:
+  p5-aepr-speed: "Một đồ thị trên trục từ n = 50 đến n = 2000. Một đường cong nét liền giảm từ khoảng 0.78 ở bên trái xuống khoảng 0.52 ở bên phải. Mười tám điểm nằm dưới đường cong và đến gần đường cong hơn, từ khoảng 0.67 ở bên trái đến 0.515 ở bên phải. Một đường nét đứt nằm ngang ở dưới các điểm, tại 0.469."
