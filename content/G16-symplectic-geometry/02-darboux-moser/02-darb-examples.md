@@ -80,11 +80,11 @@ is a symplectic embedding for $\omega_{\mathrm{FS}}$. Its image is the complemen
 Let $F(z) = (z, \sqrt{1 - |z|^2})$. This is a smooth map from the open ball to $S^{2n+1}$, and $\Psi = \pi \circ F$. So $\Psi^*\omega_{\mathrm{FS}} = F^*\iota^*\omega_0$. The last coordinate of $F$ is real, so its imaginary part $p_{n+1}$ is $0$ on the image, and the term $dq_{n+1} \wedge dp_{n+1}$ pulls back to $0$. The other terms give $\omega_0$ on the ball. In the affine chart, $\Psi$ is the map $z \mapsto w = z/\sqrt{1 - |z|^2}$. It has the smooth inverse $w \mapsto w/\sqrt{1 + |w|^2}$, defined on all of $\mathbb{C}^n$. So $\Psi$ is a diffeomorphism onto the domain of the affine chart.
 :::
 
+@fig:darb-ball-cpn shows the case $n = 1$. For larger $n$ the map $F$ extends to the closed ball, and so $\Psi$ extends too. On the boundary sphere it is $z \mapsto [z : 0]$, which sends each circle $\{ e^{it}z \}$ to one point of the hyperplane. So $\mathbb{C}P^n$ is a closed ball whose boundary is collapsed along these circles to a copy of $\mathbb{C}P^{n-1}$. In particular the volume of $\mathbb{C}P^n$ is the volume of the unit ball (@exr:darb-volume-cpn).
+
 ::: figure fig:darb-ball-cpn {fig=g16-darb-ball-cpn width=0.95}
 The map $\Psi$ for $n = 1$. The disc of radius $1$ goes to the sphere $\mathbb{C}P^1$, drawn with radius $\frac12$ and so with the area $\pi$. Circles go to circles, and the areas are kept. The boundary circle of the disc shrinks to one point $x_\infty$. The shaded disc $|z|^2 < \frac12$ fills half of the sphere.
 :::
-
-@fig:darb-ball-cpn shows the case $n = 1$. For larger $n$ the map $F$ extends to the closed ball, and so $\Psi$ extends too. On the boundary sphere it is $z \mapsto [z : 0]$, which sends each circle $\{ e^{it}z \}$ to one point of the hyperplane. So $\mathbb{C}P^n$ is a closed ball whose boundary is collapsed along these circles to a copy of $\mathbb{C}P^{n-1}$. In particular the volume of $\mathbb{C}P^n$ is the volume of the unit ball (@exr:darb-volume-cpn).
 
 ## Complex submanifolds
 

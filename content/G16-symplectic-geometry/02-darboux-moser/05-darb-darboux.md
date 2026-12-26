@@ -51,11 +51,11 @@ because $dP = (1 + q^2)\,dp + 2qp\,dq$, and the last term drops out in $dQ \wedg
 Moser's method with the primitive $\sigma = \frac13q^3dp$ of $q^2dq \wedge dp$ gives the first chart. For $\omega_t = (1 + tq^2)\,dq \wedge dp$ the field is $-\frac{q^3}{3(1 + tq^2)}\,\partial_q$, and $q + \frac13tq^3$ is constant along its flow. So $\varphi_1^{-1}(q, p) = (q + \frac13q^3, p)$. Another primitive gives another field and another chart.
 :::
 
-::: figure fig:darb-chart {fig=g16-darb-chart width=0.95}
-The second chart of @ex:darb-chart-by-hand. Left: the lines on which $Q$ or $P$ is constant, in the plane of $q$ and $p$. Right: the same lines in the plane of $Q$ and $P$. Each cell on the left has the area $\frac14$ for $\omega$, and so has each square on the right. Two cells and their images are shaded.
-:::
-
 @fig:darb-chart shows what a Darboux chart does. All cells have the same area for $\omega$, but their shapes and their usual areas are different.
+
+::: figure fig:darb-chart {fig=g16-darb-chart width=0.95}
+The second chart of @ex:darb-chart-by-hand. (a) The lines on which $Q$ or $P$ is constant, in the plane of $q$ and $p$. (b) The same lines in the plane of $Q$ and $P$. Each cell on the left has the area $\frac14$ for $\omega$, and so has each square on the right. Two cells and their images are shaded.
+:::
 
 ## Two comparisons
 

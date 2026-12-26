@@ -20,11 +20,11 @@ Let $(M, \omega)$ be a connected symplectic manifold of dimension $2n \ge 2$. Le
 *The induction.* For $k = 1$ the theorem is proved. For $k > 1$ choose a $\varphi' \in \mathcal{G}(M)$ with $\varphi'(x_i) = y_i$ for $i < k$. Let $x' = \varphi'(x_k)$. This point is different from $y_1, \dots, y_{k-1}$. The manifold $M' = M \setminus \{ y_1, \dots, y_{k-1} \}$ is connected and symplectic, and it contains $x'$ and $y_k$. By the case of one point there is a $\varphi'' \in \mathcal{G}(M')$ with $\varphi''(x') = y_k$. The functions that define $\varphi''$ have compact support in $M'$. Continued by $0$, they are functions on $M$, and their flows fix $y_1, \dots, y_{k-1}$. So $\varphi = \varphi'' \circ \varphi'$ has the values that we want.
 :::
 
+@fig:darb-chain shows the proof: the group moves a point through a finite chain of charts. The number of maps is finite, but it depends on the points and on the size of the charts. Nothing here controls the energy that the motion needs. Chapter 11 measures it.
+
 ::: figure fig:darb-chain {fig=g16-darb-chain width=0.9}
 A chain of Darboux charts from $x$ to $y$. In each chart a Hamiltonian flow with compact support moves the point along a segment. The product of the maps takes $x$ to $y$. It fixes the point $y_1$, which lies outside the supports.
 :::
-
-@fig:darb-chain shows the proof: the group moves a point through a finite chain of charts. The number of maps is finite, but it depends on the points and on the size of the charts. Nothing here controls the energy that the motion needs. Chapter 11 measures it.
 
 The theorem holds for surfaces as well as in higher dimensions. Its proof uses the dimension only when it removes points. A circle without two points is not connected.
 

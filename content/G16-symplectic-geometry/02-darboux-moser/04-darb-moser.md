@@ -52,11 +52,11 @@ Here the flow can be found by hand. Let $\xi_t(x) = x + \frac{t}{4\pi}\sin 2\pi 
 The map $\psi = \varphi_1$ with $\psi^*\omega_1 = \omega_0$ is thus the inverse of an explicit map. To find $\psi(X, y) = (x, y)$ one must solve $x + \frac{1}{4\pi}\sin 2\pi x = X$. With $E = 2\pi x + \pi$ and $\ell = 2\pi X + \pi$ this is $E - \frac12\sin E = \ell$, the equation of Kepler for the eccentricity $\frac12$. For $X = \frac14$ the solution is $x = 0.17835$.
 :::
 
-::: figure fig:darb-moser-flow {fig=g16-darb-moser-flow width=0.95}
-The torus of @ex:darb-torus as a square with $x$ to the right. The first and the fourth strip are shaded. Left: the field $X_1$ and the standard grid at the time $0$. Its eight strips have equal width. Right: the image of the grid under $\psi$ at the time $1$. Each strip has the area $\frac18$ for $\omega_1$. The strips are thin near $x = 0$, where the density $f_1$ is $\frac32$, and wide near $x = \frac12$, where it is $\frac12$.
-:::
-
 In @fig:darb-moser-flow the field points toward the line $x = 0$, where area has to be collected.
+
+::: figure fig:darb-moser-flow {fig=g16-darb-moser-flow width=0.95}
+The torus of @ex:darb-torus as a square with $x$ to the right. The first and the fourth strip are shaded. (a) The field $X_1$ and the standard grid at the time $0$. Its eight strips have equal width. (b) The image of the grid under $\psi$ at the time $1$. Each strip has the area $\frac18$ for $\omega_1$. The strips are thin near $x = 0$, where the density $f_1$ is $\frac32$, and wide near $x = \frac12$, where it is $\frac12$.
+:::
 
 ## Stability on a closed manifold
 
@@ -81,11 +81,11 @@ $$ \psi_t = \varphi^j_{h(Nt - j)} \circ \varphi^{j-1}_1 \circ \dots \circ \varph
 Since $h$ is constant on $(-\infty, 0]$ and on $[1, \infty)$, all derivatives in $t$ vanish from both sides at each $t_j$. So $\psi_t$ is smooth in $(t, x)$ on $[0, 1] \times M$.
 :::
 
+As @fig:darb-segments shows, the proof leaves the path $\omega_t$. So the isotopy satisfies $\psi_t^*\omega_t = \omega_0$ at the times $t = t_j$, and not at the times in between. There is also a version with this equation at all times. It needs primitives that depend smoothly on $t$, and the theory of harmonic forms gives them (stated here, see [@mcduffsalamon2017, Chapter 3]).
+
 ::: figure fig:darb-segments {fig=g16-darb-segments width=0.85}
 The closed forms of one class, drawn as a plane. The shaded set consists of the symplectic forms. The curve is the path $\omega_t$. The discs around its points stay in the shaded set, and the chain of segments from $\omega_{t_j}$ to $\omega_{t_{j+1}}$ stays in the discs.
 :::
-
-As @fig:darb-segments shows, the proof leaves the path $\omega_t$. So the isotopy satisfies $\psi_t^*\omega_t = \omega_0$ at the times $t = t_j$, and not at the times in between. There is also a version with this equation at all times. It needs primitives that depend smoothly on $t$, and the theory of harmonic forms gives them (stated here, see [@mcduffsalamon2017, Chapter 3]).
 
 The hypothesis on the class is necessary. If $\psi_t$ is an isotopy, then $\psi_1$ and the identity are homotopic, so $[\psi_1^*\omega_1] = [\omega_1]$ by @thm:drc-homotopy-invariance. Hence $\psi_1^*\omega_1 = \omega_0$ gives $[\omega_1] = [\omega_0]$. Compactness is necessary too, because without it a flow can leave the manifold before the time $1$. @exr:darb-infinite-area gives two forms on $\mathbb{R}^2$ with the same class $0$ that are joined by a path and are not related by any diffeomorphism.
 

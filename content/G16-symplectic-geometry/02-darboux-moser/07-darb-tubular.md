@@ -31,11 +31,11 @@ The tangent space of $N$ at $(x, 0)$ is $T_xQ \oplus N_x$. On the zero section $
 It remains to make $E$ one to one. Suppose that this fails for every $\varepsilon = \frac1k$. Then there are points $(x_k, v_k) \ne (y_k, w_k)$ in $N(\frac1k)$ with the same image. Since $Q$ is compact, we can pass to a subsequence with $x_k \to x$ and $y_k \to y$. The vectors tend to $0$, so the common images tend to $x$ and to $y$, and $x = y$. So both sequences converge to $(x, 0)$. But $E$ is one to one near $(x, 0)$. This is a contradiction. A local diffeomorphism that is one to one is a diffeomorphism onto an open set. The last statement is fact 4, since $df$ keeps lengths.
 :::
 
-::: figure fig:darb-tubular {fig=g16-darb-tubular width=0.95}
-The map $E$ near a piece of a curve $Q$ in a plane. Left: the bundle $N(\varepsilon)$, drawn as a strip around the zero section. Right: its image, a neighborhood of $Q$. Short vectors that are normal to $Q$ become short pieces of geodesics. In the flat plane these pieces are straight.
-:::
-
 G4 proved this for submanifolds of $\mathbb{R}^n$ and the normal spaces (@thm:vbd-tubular). In @fig:darb-tubular the curves of $E$ are straight, as in that case.
+
+::: figure fig:darb-tubular {fig=g16-darb-tubular width=0.95}
+The map $E$ near a piece of a curve $Q$ in a plane. (a) The bundle $N(\varepsilon)$, drawn as a strip around the zero section. (b) Its image, a neighborhood of $Q$. Short vectors that are normal to $Q$ become short pieces of geodesics. In the flat plane these pieces are straight.
+:::
 
 ## Forms that agree along a submanifold
 
