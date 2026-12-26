@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="153.15pt" viewBox="0 0 376.04 153.15">
 <!-- figure d1-growth-curves from figs/D1/d1-growth-curves.py, function growth; fig:growth-curves -->
-<metadata id="m3-figure">{"name": "d1-growth-curves", "source": "figs/D1/d1-growth-curves.py", "function": "growth", "labels": ["fig:growth-curves"], "sha256": "5a6fcaf892140b2eba4e42583ea2dffce25e8c3c17d08c5a1e077be37f6b2c72", "alt": "Two plots of five functions of n. Left, with linear scales for n from 1 to 8: the curves log2 n, n, n log2 n and n^2 rise more and more steeply, and 2^n starts below n^2 at n = 3 but leaves the top of the picture near n = 6. Right, with a logarithmic vertical scale for n up to 40: 2^n is a straight line that rises to 10^12, far above n^2, which stays below 2000."}</metadata>
+<metadata id="m3-figure">{"name": "d1-growth-curves", "source": "figs/D1/d1-growth-curves.py", "function": "growth", "labels": ["fig:growth-curves"], "sha256": "c92852b9de5ae9a43b11ebb156cd57481b638dc777416c03256b1de37908ff48", "alt": "Two plots of five functions of n. Left, with linear scales for n from 1 to 8: the curves log2 n, n, n log2 n and n^2 rise more and more steeply, and 2^n lies above n^2 at n = 1 and below it at n = 3, and leaves the top of the picture near n = 6. Right, with a logarithmic vertical scale for n up to 40: 2^n is a straight line that rises to 10^12, far above n^2, which stays below 2000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -63,10 +63,10 @@ The companion matrix $C$ of $p(x) = x^{n} + c_{n - 1} x^{n - 1} + \dots + c_0$ h
 
 Edelman and Murakami showed that the computed roots are the exact roots of a polynomial with nearby coefficients [@edelmanmurakami1995]. How far the roots move is then a matter of their condition. Let $\kappa_k = \sum_j \lvert c_j \rvert k^{j} / (k \lvert p'(k) \rvert)$ be the relative condition number of the root $k$ under small relative changes of the coefficients.
 
-@fig:qra-roots applies `Roots` to Wilkinson's polynomial of degree 20. All computed roots are real. Root 1 is correct to below $10^{-12}$, and roots 1 to 4 to $10^{-7}$. The error grows to 0.20 at the root 15 and 0.21 at the root 16, and falls to about $2 \cdot 10^{-3}$ at the root 20. The condition number $\kappa_{15}$ is about $5.0 \cdot 10^{13}$, and every error is at most 16 times the estimate $\kappa_k u k$. The algorithm is as accurate as the problem allows.
+@fig:qra-roots applies `Roots` to Wilkinson's polynomial of degree 20. Root 1 is correct to below $10^{-11}$, and roots 1 to 4 to $10^{-6}$. The error is largest near the root 15, between 0.2 and about 1, and falls below 0.02 at the root 20. The rest depends on the rounding of the machine. On one all computed roots are real; on another some neighbouring roots, such as 15 and 16, come out as a complex pair. The condition number $\kappa_{15}$ is about $5.0 \cdot 10^{13}$, and every error is at most 50 times the estimate $\kappa_k u k$. The algorithm is about as accurate as the problem allows.
 
 ::: figure fig:qra-roots {fig=c3-qra-roots width=0.9}
-The roots of Wilkinson's polynomial $(x - 1)(x - 2) \cdots (x - 20)$ from its rounded coefficients, as eigenvalues of the balanced companion matrix. Dots: the error of the computed root next to $k$. Dashed: the estimate $\kappa_k u k$.
+The roots of Wilkinson's polynomial $(x - 1)(x - 2) \cdots (x - 20)$ from its rounded coefficients, as eigenvalues of the balanced companion matrix. Dots: the distance from $k$ to the $k$-th computed root, in the order of the real parts. Dashed: the estimate $\kappa_k u k$.
 :::
 
 ::: check chk:qra-schur

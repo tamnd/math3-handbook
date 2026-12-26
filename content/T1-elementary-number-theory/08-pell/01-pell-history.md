@@ -6,6 +6,9 @@ title: The equation and its history
 Let $d$ be a positive integer that is not a square. **Pell's equation** is $x^2 - d y^2 = 1$, to be solved in integers $x$ and $y$. A solution is positive if $x > 0$ and $y > 0$.
 :::
 
+::: lean def:pell-equation
+:::
+
 The trivial solutions are $(\pm 1, 0)$. If $d$ were a square $c^2$, then $(x - cy)(x + cy) = 1$ would allow only these. If $d < 0$, then only finitely many pairs make $x^2 + |d| y^2 = 1$. So the interesting case is a positive $d$ that is not a square. Then $x^2 - d y^2 = 1$ says $x/y$ is a fraction close to $\sqrt d$:
 $$
 \frac{x}{y} - \sqrt d = \frac{1}{y(x + y\sqrt d)} .

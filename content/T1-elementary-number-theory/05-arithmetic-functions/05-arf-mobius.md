@@ -16,6 +16,9 @@ In other words, $\mu * \mathbf{1} = \varepsilon$.
 Both sides are multiplicative, the left side by @thm:arf-multiplicative-sum. At a prime power $p^a$ with $a \geq 1$, the left side is $\mu(1) + \mu(p) = 1 - 1 = 0$, since $\mu(p^j) = 0$ for $j \geq 2$. This agrees with $\varepsilon(p^a) = 0$.
 :::
 
+::: lean prop:arf-mobius-sum
+:::
+
 For a direct view, let $n > 1$ have $r \geq 1$ distinct prime factors. The squarefree divisors of $n$ are the products of subsets of these primes, and $\binom{r}{j}$ of them have $j$ factors. So the sum is $\sum_j (-1)^j \binom{r}{j} = (1 - 1)^r = 0$.
 
 ::: theorem thm:arf-mobius-inversion (Möbius inversion)
@@ -27,6 +30,9 @@ $$
 
 ::: proof
 The left statement says $g = f * \mathbf{1}$, and the right one says $f = g * \mu$. If $g = f * \mathbf{1}$, then $g * \mu = f * (\mathbf{1} * \mu) = f * \varepsilon = f$ by @prop:arf-convolution-rules and @prop:arf-mobius-sum. If $f = g * \mu$, then $f * \mathbf{1} = g * (\mu * \mathbf{1}) = g$ in the same way.
+:::
+
+::: lean thm:arf-mobius-inversion
 :::
 
 This equivalence is the **Möbius inversion formula**. Möbius found it in 1832, in a paper on the inversion of series [@mobius1832]. Whenever a quantity $g(n)$ is a sum of a simpler quantity $f(d)$ over the divisors $d$ of $n$, the formula recovers $f$. @fig:arf-mobius shows the values of $\mu$ that it uses.

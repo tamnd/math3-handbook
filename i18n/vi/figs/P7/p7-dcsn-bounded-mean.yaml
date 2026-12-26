@@ -1,3 +1,5 @@
-# The labels of figs/P7/p7-dcsn-bounded-mean.py in Vietnamese.
+# Labels and alt text of figs/P7/p7-dcsn-bounded-mean.py in Vietnamese.
 '(a)~rules': '(a)~các quy tắc'
 '(b)~risks': '(b)~các rủi ro'
+alt:
+  p7-dcsn-bounded-mean: "(a) Ba đường cong tăng đi qua 0, gần như nằm ngang ở các độ cao 0.5, 1 và 1.5 về bên phải và ở các độ cao đối của chúng về bên trái, cùng một đường chéo nét chấm. (b) Ba đường cong. Đường với m = 0.5 ngắn và thấp nhất tại 0. Đường với m = 1 tại 0 thấp hơn một chút so với tại hai đầu. Đường với m = 1.5 có đỉnh cao tại 0, trên độ cao 1, và thấp hơn tại hai đầu."

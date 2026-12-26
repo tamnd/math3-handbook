@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G2-classical-geometry/00-front/01-g2-how-to-use.md
-source_hash: "12af7f53"
+source_hash: "30fcab90"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có khung nào chứa mã Lean. Một số kết quả của nó cũng được chứng minh bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có phép nghịch đảo, các phép phản xạ, không gian afin, không gian xạ ảnh và nửa mặt phẳng trên. Nó chưa có tỉ số kép, các nhóm hình nền hay mô hình hyperboloid, nên một số định lý của cuốn sách này chưa có chứng minh hình thức.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Một số kết quả của sách cũng được chứng minh bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có phép nghịch đảo, các phép phản xạ, không gian afin, không gian xạ ảnh và nửa mặt phẳng trên. Nó chưa có tỉ số kép, các nhóm hình nền hay mô hình hyperboloid, nên một số định lý của cuốn sách này chưa có chứng minh hình thức.
 
 ## Cách đọc
 

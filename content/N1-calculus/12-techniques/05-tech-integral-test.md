@@ -53,6 +53,9 @@ Let $H_n = 1 + \frac12 + \dots + \frac1n$ be the $n$-th harmonic sum. The functi
 For each $n \ge 1$, $\ln(n + 1) \le H_n \le 1 + \ln n$. The numbers $H_n - \ln n$ decrease, and they converge to a limit $\gamma \in [0, 1]$.
 :::
 
+::: lean cor:euler-constant
+:::
+
 The limit $\gamma$ is **Euler's constant**. Its value is $\gamma = 0.5772156649\dots$. So $H_n = \ln n + \gamma + \varepsilon_n$ with $\varepsilon_n \to 0$, and @fig:tech-harmonic-log shows how fast the error $\varepsilon_n$ goes to zero. Nobody knows whether $\gamma$ is rational.
 
 ::: figure fig:tech-harmonic-log {fig=n1-harmonic-log width=1}

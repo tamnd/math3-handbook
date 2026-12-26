@@ -8,8 +8,14 @@ The bowl of @fig:quadratic-surfaces rises in every direction from its lowest poi
 A symmetric matrix $A$ is **positive definite** when $\mathbf{x}^{\mathsf T}A\mathbf{x} > 0$ for every vector $\mathbf{x} \neq \mathbf{0}$.
 :::
 
+::: lean def:positive-definite
+:::
+
 ::: definition def:positive-semidefinite (Positive semidefinite matrix)
 A symmetric matrix $A$ is **positive semidefinite** when $\mathbf{x}^{\mathsf T}A\mathbf{x} \ge 0$ for every vector $\mathbf{x}$.
+:::
+
+::: lean def:positive-semidefinite
 :::
 
 The words negative definite and negative semidefinite mean the same with the inequalities reversed, that is, $-A$ is positive definite or semidefinite. A symmetric matrix whose energy takes both signs is [indefinite]{.idx}. For example, $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ is positive definite: $2x^2 + 2xy + 2y^2 = x^2 + y^2 + (x + y)^2$ is positive unless $x = y = 0$. The matrix $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ is positive semidefinite but not definite, since $(x + y)^2$ is 0 at $(1, -1)$. The matrix $\begin{bmatrix} 1 & 2 \\ 2 & 1 \end{bmatrix}$ is indefinite: its energy is 6 at $(1, 1)$ and $-2$ at $(1, -1)$. Positive entries do not make a matrix positive definite.

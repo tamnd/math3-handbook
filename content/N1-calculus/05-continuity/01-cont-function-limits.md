@@ -23,6 +23,9 @@ Let $D$ be a set of real numbers, let $f : D \to \mathbb{R}$ be a function, and 
 $$ |f(x) - L| < \varepsilon \quad\text{for all } x \in D \text{ with } 0 < |x - a| < \delta . $$ {#eq:cont-limit-def}
 :::
 
+::: lean def:function-limit
+:::
+
 The condition $0 < |x - a|$ removes the point $a$ itself. The condition on $a$ holds for each point of an interval with more than one point, and for each end point of it. So for functions on intervals it is no restriction. With it, a function has at most one limit at $a$.
 
 ::: proposition prop:cont-limit-unique (Limits are unique)
@@ -59,6 +62,9 @@ The function $f(x) = 1 + x^2/2$ for $x < 1$ and $f(x) = x - \tfrac12$ for $x \ge
 Let $f : D \to \mathbb{R}$, and let $a$ be a number such that each interval $(a, a + r)$ with $r > 0$ contains a point of $D$. The number $L$ is the **one-sided limit** of $f$ at $a$ from the right, written $\lim_{x \to a^+} f(x) = L$, when for each $\varepsilon > 0$ there is a $\delta > 0$ such that $|f(x) - L| < \varepsilon$ for all $x \in D$ with $a < x < a + \delta$. The limit from the left, $\lim_{x \to a^-} f(x)$, is the same with $a - \delta < x < a$.
 :::
 
+::: lean def:one-sided-limit
+:::
+
 For $H$ above, $\lim_{x \to 0^-} H(x) = 0$ and $\lim_{x \to 0^+} H(x) = 1$: on each side the function is constant, and each $\delta$ works. At an end point of an interval only one side exists. For example $\lim_{x \to 0^+} \sqrt x = 0$, because $\sqrt x < \varepsilon$ for $0 < x < \varepsilon^2$.
 
 ::: proposition prop:cont-two-sides (A limit is two equal one-sided limits)
@@ -69,6 +75,9 @@ Let $a$ have points of $D$ on both sides in each interval $(a - r, a + r)$. Then
 If $\lim_{x \to a} f(x) = L$, the $\delta$ for an $\varepsilon$ works for each side, because $a < x < a + \delta$ and $a - \delta < x < a$ both imply $0 < |x - a| < \delta$. Conversely, let the two one-sided limits be $L$, and let $\varepsilon > 0$. The two sides give $\delta_1$ and $\delta_2$. With $\delta = \min(\delta_1, \delta_2)$, each $x$ with $0 < |x - a| < \delta$ lies on one of the two sides, so $|f(x) - L| < \varepsilon$.
 :::
 
+::: lean prop:cont-two-sides
+:::
+
 The last kind of limit lets $x$ grow without bound. The function $f(x) = \dfrac{2x + 1}{x + 1}$ has the values $1.5$, $1.833\dots$, $1.990\dots$ at $x = 1, 5, 100$. They approach 2, and @fig:cont-limit-at-infinity shows the graph entering a band around the level 2 and staying in it. Now the question is not "how close to $a$" but "how large".
 
 ::: figure fig:cont-limit-at-infinity {fig=n1-limit-at-infinity width=0.8}
@@ -77,6 +86,9 @@ The graph of $f(x) = (2x + 1)/(x + 1) = 2 - 1/(x + 1)$. For $\varepsilon = 0.2$ 
 
 ::: definition def:limit-at-infinity (Limit at infinity)
 Let $f : D \to \mathbb{R}$, where $D$ is not bounded above. The number $L$ is the **limit at infinity** of $f$, written $\lim_{x \to \infty} f(x) = L$, when for each $\varepsilon > 0$ there is a number $M$ such that $|f(x) - L| < \varepsilon$ for all $x \in D$ with $x > M$. The limit $\lim_{x \to -\infty} f(x)$ is the same with $x < M$, for a set $D$ that is not bounded below.
+:::
+
+::: lean def:limit-at-infinity
 :::
 
 For the example, $|f(x) - 2| = \dfrac{1}{x + 1}$, which is less than $\varepsilon$ when $x > 1/\varepsilon - 1$. So $M = 1/\varepsilon - 1$ works, and $\varepsilon = 0.2$ gives $M = 4$ as in the figure. A sequence $(a_n)$ is a function on the set $D = \{1, 2, 3, \dots\}$, and for it @def:limit-at-infinity is @def:sequence-limit.

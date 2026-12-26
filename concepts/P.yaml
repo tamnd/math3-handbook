@@ -4800,6 +4800,44 @@
   home: P5/05-source-coding/07-srcd-arithmetic
   prerequisites: [shannon-fano-elias-code]
 
+# P5 Information Theory, Chapter 6
+- id: universal-code
+  term:
+    en: universal code
+    vi: mã phổ dụng
+  forms:
+    en: [universal codes]
+    vi: []
+  home: P5/06-universal-coding/02-lziv-redundancy
+  prerequisites: [entropy-rate]
+- id: regret-code
+  term:
+    en: regret of a code
+    vi: độ hối tiếc của một mã
+  forms:
+    en: [regret]
+    vi: [độ hối tiếc]
+  home: P5/06-universal-coding/02-lziv-redundancy
+  prerequisites: [kullback-leibler-divergence]
+- id: krichevsky-trofimov-estimator
+  term:
+    en: Krichevsky-Trofimov estimator
+    vi: ước lượng Krichevsky-Trofimov
+  forms:
+    en: [estimator of Krichevsky and Trofimov]
+    vi: []
+  home: P5/06-universal-coding/03-lziv-kt
+  prerequisites: [regret-code]
+- id: lempel-ziv-parsing
+  term:
+    en: Lempel-Ziv parsing
+    vi: phép tách Lempel-Ziv
+  forms:
+    en: []
+    vi: []
+  home: P5/06-universal-coding/05-lziv-parsing
+  prerequisites: [entropy-rate]
+
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
   term:
@@ -5284,6 +5322,88 @@
     vi: []
   home: P6/04-levy-bdg/05-bdg-inequalities
   prerequisites: [doob-lp-inequality, quadratic-variation]
+# P7 Mathematical Statistics, Chapter 3
+- id: unbiased-estimator-of-zero
+  term:
+    en: unbiased estimator of zero
+    vi: ước lượng không chệch của số 0
+  forms:
+    en: [unbiased estimators of zero]
+    vi: []
+  home: P7/03-unbiased-estimation/02-unbi-umvu
+  prerequisites: [unbiased-estimator]
+- id: nuisance-parameter
+  term:
+    en: nuisance parameter
+    vi: tham số phiền nhiễu
+  forms:
+    en: [nuisance parameters]
+    vi: []
+  home: P7/03-unbiased-estimation/05-unbi-cramer-rao
+  prerequisites: [statistical-model]
+- id: efficient-information
+  term:
+    en: efficient information
+    vi: thông tin hiệu quả
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/05-unbi-cramer-rao
+  prerequisites: [fisher-information, nuisance-parameter, orthogonal-projection]
+- id: hammersley-chapman-robbins-bound
+  term:
+    en: Hammersley-Chapman-Robbins bound
+    vi: cận Hammersley-Chapman-Robbins
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/06-unbi-hcr
+  prerequisites: [unbiased-estimator, cramer-rao-bound]
+- id: van-trees-inequality
+  term:
+    en: van Trees inequality
+    vi: bất đẳng thức van Trees
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/07-unbi-van-trees
+  prerequisites: [fisher-information, prior-distribution, cramer-rao-bound]
+- id: u-statistic
+  term:
+    en: U-statistic
+    vi: thống kê U
+  forms:
+    en: [U-statistics]
+    vi: []
+  home: P7/03-unbiased-estimation/08-unbi-u-statistics
+  prerequisites: [unbiased-estimator]
+- id: kernel-of-u-statistic
+  term:
+    en: kernel of a U-statistic
+    vi: hạch của thống kê U
+  forms:
+    en: []
+    vi: []
+  home: P7/03-unbiased-estimation/08-unbi-u-statistics
+  prerequisites: [u-statistic]
+- id: random-effects-model
+  term:
+    en: random effects model
+    vi: mô hình hiệu ứng ngẫu nhiên
+  forms:
+    en: [random effects models]
+    vi: []
+  home: P7/03-unbiased-estimation/09-unbi-random-effects
+  prerequisites: [statistical-model, mean-square]
+- id: variance-component
+  term:
+    en: variance component
+    vi: thành phần phương sai
+  forms:
+    en: [variance components]
+    vi: []
+  home: P7/03-unbiased-estimation/09-unbi-random-effects
+  prerequisites: [random-effects-model]
 # P7 Mathematical Statistics, Chapter 4
 - id: generalized-neyman-pearson-lemma
   term:

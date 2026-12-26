@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.32pt" height="127.15pt" viewBox="0 0 372.32 127.15">
 <!-- figure d2-pst-worpitzky from figs/D2/d2-pst-worpitzky.py, function worpitzky; fig:pst-worpitzky -->
-<metadata id="m3-figure">{"name": "d2-pst-worpitzky", "source": "figs/D2/d2-pst-worpitzky.py", "function": "worpitzky", "labels": ["fig:pst-worpitzky"], "sha256": "ad2d044959b5e235f40dabc9d354d5a2f75484aa7c98a6df0942c78b06a26855", "alt": "Left: a 4 by 4 grid of points with the diagonal drawn; the points on and above the diagonal are filled dots, the points below it are hollow dots of a second colour. Right: a 3 by 3 by 3 cube of points drawn in a slanted view; ten points are filled dots of the first colour, sixteen are hollow dots of a second colour and one point, the corner (3, 2, 1), is a square-like dot of a third colour."}</metadata>
+<metadata id="m3-figure">{"name": "d2-pst-worpitzky", "source": "figs/D2/d2-pst-worpitzky.py", "function": "worpitzky", "labels": ["fig:pst-worpitzky"], "sha256": "18adb6b6efa47b0256526301f30a4dfa45950f0acbe5ac16541d2c2192b78fb9", "alt": "Left: a 4 by 4 grid of points with the diagonal drawn; the points on and above the diagonal are filled dots, the points below it are hollow dots of a second colour. Right: a 3 by 3 by 3 cube of points drawn in a slanted view; ten points are filled dots of the first colour, sixteen are hollow dots of a second colour and one point, (3, 2, 1) on an edge of the cube, is a larger dot of a third colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

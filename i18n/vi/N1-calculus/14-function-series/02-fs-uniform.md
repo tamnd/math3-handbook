@@ -1,7 +1,7 @@
 ---
 title: Hội tụ đều
 source: content/N1-calculus/14-function-series/02-fs-uniform.md
-source_hash: "94c19e15"
+source_hash: "c7d06264"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Với $f_n(x) = x/n$ trên $[0, 1]$, một cận dùng được cho mọi điể
 ::: definition def:uniform-convergence (Hội tụ đều)
 Cho $f_n, f : D \to \mathbb{R}$. Dãy $(f_n)$ **hội tụ đều** về $f$ trên $D$ nếu với mỗi $\varepsilon > 0$, có một $N$ sao cho
 $$ |f_n(x) - f(x)| < \varepsilon \quad\text{với mọi } n \ge N \text{ và mọi } x \in D . $$ {#eq:fs-uniform}
+:::
+
+::: lean def:uniform-convergence
 :::
 
 Ở đây $N$ chỉ phụ thuộc vào $\varepsilon$. Hội tụ đều kéo theo hội tụ điểm về cùng hàm $f$: chỉ cần cố định $x$ trong @eq:fs-uniform. Về hình ảnh, với mọi $n \ge N$, đồ thị của $f_n$ nằm trong dải có nửa chiều cao $\varepsilon$ quanh đồ thị của $f$, trên toàn bộ $D$. @fig:fs-uniform-band vẽ một dãy đi vào mọi dải và một dãy ra khỏi dải với mỗi $n$.
@@ -25,6 +28,9 @@ Sai số lớn nhất trên $D$ quyết định vấn đề, nên ta đặt tên
 Cho $g : D \to \mathbb{R}$ bị chặn. **Chuẩn đều** của $g$ trên $D$ là
 $$ \lVert g \rVert_D = \sup_{x \in D} |g(x)| . $$
 Khi $D$ đã rõ, ta viết $\lVert g \rVert$.
+:::
+
+::: lean def:uniform-norm
 :::
 
 Cận trên đúng này tồn tại theo tiên đề đầy đủ (@def:reals-supremum), vì $\{|g(x)| : x \in D\}$ bị chặn và khác rỗng. Với $g$ liên tục trên $[a, b]$, cận trên đúng là một giá trị lớn nhất, theo @thm:extreme-value. Chuẩn đo khoảng cách giữa các hàm: $\lVert f - g \rVert_D$ là khoảng cách theo chiều dọc lớn nhất giữa hai đồ thị trên $D$, hoặc là cận trên đúng của các khoảng cách đó khi không có khoảng cách nào lớn nhất.
@@ -49,6 +55,9 @@ Cho $f_n, f : D \to \mathbb{R}$. Khi đó $f_n \to f$ đều trên $D$ khi và c
 Giả sử $f_n \to f$ đều, và cho $\varepsilon > 0$. Lấy $N$ như trong @eq:fs-uniform. Với $n \ge N$, số $\varepsilon$ là một cận trên của $|f_n(x) - f(x)|$ trên $D$, nên $f_n - f$ bị chặn và $\lVert f_n - f \rVert_D \le \varepsilon$. Do đó $\lVert f_n - f \rVert_D \to 0$. Ngược lại, giả sử $\lVert f_n - f \rVert_D < \varepsilon$ với $n \ge N$. Khi đó $|f_n(x) - f(x)| \le \lVert f_n - f \rVert_D < \varepsilon$ với mọi $x \in D$ và $n \ge N$.
 :::
 
+::: lean prop:fs-uniform-norm
+:::
+
 Từ đây ta có phương pháp cho một dãy cụ thể. Trước hết, tìm giới hạn điểm $f$. Sau đó tính hoặc chặn $M_n = \lVert f_n - f \rVert_D$. Nếu $M_n \to 0$, sự hội tụ là đều. Nếu $M_n \not\to 0$, sự hội tụ không đều; để chỉ ra điều này, chỉ cần tìm các điểm $x_n \in D$ và một $\varepsilon > 0$ với $|f_n(x_n) - f(x_n)| \ge \varepsilon$ cho vô số $n$.
 
 ::: example ex:fs-uniform (Xét sự hội tụ đều)
@@ -70,6 +79,9 @@ $$ |f_n(x) - f_m(x)| < \varepsilon \quad\text{với mọi } m, n \ge N \text{ v�
 Giả sử $f_n \to f$ đều, và lấy $N$ sao cho $|f_n(x) - f(x)| < \varepsilon/2$ với $n \ge N$ và mọi $x$. Với $m, n \ge N$, ta có $|f_n(x) - f_m(x)| \le |f_n(x) - f(x)| + |f(x) - f_m(x)| < \varepsilon$.
 
 Ngược lại, giả sử có @eq:fs-uniform-cauchy. Với mỗi $x \in D$ cố định, dãy $(f_n(x))$ là một dãy Cauchy các số, nên nó có giới hạn theo @thm:cauchy-criterion; gọi giới hạn đó là $f(x)$. Cho $\varepsilon > 0$, và lấy $N$ ứng với $\varepsilon/2$ trong @eq:fs-uniform-cauchy. Cố định $n \ge N$ và $x \in D$. Với mọi $m \ge N$, ta có $|f_n(x) - f_m(x)| < \varepsilon/2$. Cho $m \to \infty$: theo @prop:limit-preserves-le, $|f_n(x) - f(x)| \le \varepsilon/2 < \varepsilon$. Điều này đúng với mọi $n \ge N$ và mọi $x \in D$, nên $f_n \to f$ đều.
+:::
+
+::: lean prop:uniform-cauchy
 :::
 
 ::: pitfall pit:fs-uniform-pieces

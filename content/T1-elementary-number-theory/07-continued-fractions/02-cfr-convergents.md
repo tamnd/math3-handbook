@@ -8,6 +8,9 @@ Cutting an expansion short gives a sequence of fractions that approach the numbe
 Let $x = [a_0; a_1, a_2, \dots]$ be a finite or infinite expansion. For each $n$ for which $a_n$ exists, the number $c_n = [a_0; a_1, \dots, a_n]$ is the $n$-th **convergent** of $x$.
 :::
 
+::: lean def:cfr-convergent
+:::
+
 For $67/29 = [2; 3, 4, 2]$ the convergents are $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ and $\frac{67}{29}$. Computing each one from the inside out is slow. A recurrence gives them all in one pass.
 
 ::: theorem thm:cfr-recurrence (The recurrence for the convergents)

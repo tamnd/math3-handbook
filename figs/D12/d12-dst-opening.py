@@ -99,9 +99,9 @@ for seed in range(100):
 assert 20 < sum(finals) / 100 < 23
 
 ALT = ("A plot of the height of a search tree against the number of keys inserted, from 1 to 1000, with the height "
-       "on a logarithmic scale from 1 to 1000. The line of sorted insertions into a plain search tree rises "
-       "straight to 999. The line of random insertions stays low and ends at 19. The steps of an AVL tree with "
-       "sorted insertions end at 9.")
+       "on a logarithmic scale from 1 to 1000. The curve of sorted insertions into a plain search tree rises fast at "
+       "first, then slowly, to 999. The line of random insertions stays low and ends at 19. The steps of an AVL tree "
+       "with sorted insertions end at 9.")
 
 
 def P(i, h):

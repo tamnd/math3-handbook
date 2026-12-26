@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-srcd-kraft.py in Vietnamese.
+alt:
+  p5-srcd-kraft: "Hai thanh dài bằng nhau biểu diễn khoảng đơn vị. Thanh trên, cho hai chữ số, bị cắt tại một phần hai, ba phần tư và bảy phần tám. Các đoạn của thanh này có các từ 0, 10, 110 và 111. Thanh dưới, cho ba chữ số, bị cắt tại một phần ba, hai phần ba, bảy phần chín và tám phần chín. Các đoạn của thanh này có các từ 0, 1, 20, 21 và 22."

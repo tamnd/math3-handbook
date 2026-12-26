@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.07pt" height="176.38pt" viewBox="0 0 352.07 176.38">
 <!-- figure p7-dcsn-risk-set from figs/P7/p7-dcsn-risk-set.py, function risk_set; fig:dcsn-risk-set -->
-<metadata id="m3-figure">{"name": "p7-dcsn-risk-set", "source": "figs/P7/p7-dcsn-risk-set.py", "function": "risk_set", "labels": ["fig:dcsn-risk-set"], "sha256": "529a3880d7569771f53eebabb0f6cdffb89cd00b1408fb0ba681eb81f2dddd1e", "alt": "Two unit squares with a shaded convex set with eight corners that joins the points (1, 0) and (0, 1). A small square with a corner at 0 touches the shaded set from below, and a straight line passes between the two. (a) They touch at a corner of the set, at 0.26 on the diagonal. (b) They touch inside an edge, at 0.34."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dcsn-risk-set", "source": "figs/P7/p7-dcsn-risk-set.py", "function": "risk_set", "labels": ["fig:dcsn-risk-set"], "sha256": "529a3880d7569771f53eebabb0f6cdffb89cd00b1408fb0ba681eb81f2dddd1e", "alt": "Hai hình vuông đơn vị, trong mỗi hình có một tập lồi tô màu với tám đỉnh, nối các điểm (1, 0) và (0, 1). Một hình vuông nhỏ có một đỉnh tại 0 chạm tập tô màu từ phía dưới, và một đường thẳng đi qua giữa hai tập. (a) Chúng chạm nhau tại một đỉnh của tập, ở 0.26 trên đường chéo. (b) Chúng chạm nhau ở bên trong một cạnh, ở 0.34."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,9 +26,9 @@ assert min(q for q in range(3, 40) if every(q) > 2 / 3) == 11
 assert min(q for q in range(3, 60, 3) if groups(q) > 2 / 3) == 27
 assert all(every(q) > groups(q) for q in range(6, 33, 3))
 
-ALT = ("A plot of probability against the number q of vertices from 3 to 30. Filled points rise fast from 0.12 at q = 3 "
-       "and cross the dashed line at two thirds at q = 11. Open points at the multiples of 3 rise slowly and cross the "
-       "line at q = 27.")
+ALT = ("A plot of probability against the number q of vertices from 3 to 30. Filled points rise fast from 0.12 at q "
+       "= 3 and cross the dashed line at two thirds at q = 11. Open points at the multiples of 3 from 6 on rise "
+       "slowly and cross the line at q = 27.")
 
 
 @figure("d7-rmvl-tester", size=(4.5, 2.5), aspect="auto", alt=ALT)

@@ -12,6 +12,9 @@ $$
 a product of Legendre symbols, with $\left(\frac{a}{1}\right) = 1$.
 :::
 
+::: lean def:rcp-jacobi
+:::
+
 For a prime $n$ it is the Legendre symbol. For example, $\left(\frac{2}{15}\right) = \left(\frac{2}{3}\right)\left(\frac{2}{5}\right) = (-1)(-1) = 1$.
 
 ::: pitfall pit:rcp-jacobi-not-square (A Jacobi symbol 1 does not give a square)
@@ -51,6 +54,9 @@ $$
 \left(\frac{m}{n}\right) \left(\frac{n}{m}\right) = \prod_{i,j} \left(\frac{p_i}{q_j}\right)\left(\frac{q_j}{p_i}\right) = (-1)^{E}, \qquad E = \sum_{i,j} \frac{p_i - 1}{2} \cdot \frac{q_j - 1}{2} = \Bigl(\sum_i \frac{p_i - 1}{2}\Bigr) \Bigl(\sum_j \frac{q_j - 1}{2}\Bigr).
 $$
 By the first fact, $E \equiv \frac{m-1}{2} \cdot \frac{n-1}{2} \pmod 2$.
+:::
+
+::: lean thm:rcp-jacobi-reciprocity
 :::
 
 ## The algorithm

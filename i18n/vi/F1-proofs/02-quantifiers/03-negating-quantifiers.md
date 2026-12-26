@@ -1,7 +1,7 @@
 ---
 title: Phủ định các mệnh đề có lượng từ
 source: content/F1-proofs/02-quantifiers/03-negating-quantifiers.md
-source_hash: "141e327c"
+source_hash: "abe50b58"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $P(x)$ là một vị từ trên một miền $D$. Khi đó $\neg \, \exists
 
 ::: proof
 Mệnh đề $\exists x \, P(x)$ sai khi và chỉ khi không có đối tượng $a$ nào của $D$ mà $P(a)$ đúng. Điều đó xảy ra khi và chỉ khi $P(a)$ sai với mỗi $a$, nghĩa là khi $\neg P(a)$ đúng với mỗi $a$. Đó là nghĩa của $\forall x \, \neg P(x)$.
+:::
+
+::: lean prop:negate-exists
 :::
 
 Trên miền 1, 2, 3, hai mệnh đề trên chính là các luật De Morgan của @prop:de-morgan-logic:

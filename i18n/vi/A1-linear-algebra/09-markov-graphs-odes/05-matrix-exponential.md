@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ ma trận
 source: content/A1-linear-algebra/09-markov-graphs-odes/05-matrix-exponential.md
-source_hash: "c0f5f08c"
+source_hash: "32703094"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Ngoài các sự kiện đã liệt kê trong @sec:linear-odes, mục này dùng
 Ta gọi **hàm mũ ma trận** của một ma trận $A$ cỡ $n \times n$ là
 $$ e^{A} = \sum_{k=0}^{\infty} \frac{A^k}{k!} = I + A + \frac{A^2}{2!} + \frac{A^3}{3!} + \cdots , $$ {#eq:dyn-exp}
 trong đó chuỗi hội tụ theo từng phần tử. Với một số thực $t$, ta viết $e^{tA}$ cho hàm mũ của $tA$.
+:::
+
+::: lean def:matrix-exponential
 :::
 
 Chuỗi này hội tụ với mọi $A$. Gọi $m$ là độ lớn lớn nhất của một phần tử của $A$. Quy nạp theo $k$, mỗi phần tử của $A^k$ có độ lớn không quá $n^{k-1}m^k \le (nm)^k$: một phần tử của $A^{k+1} = A^kA$ là tổng của $n$ tích, mỗi tích có độ lớn không quá $(nm)^k \cdot m$. Vậy phần tử $(i, j)$ của số hạng $t^kA^k/k!$ có độ lớn không quá $(|t|nm)^k/k!$, và tổng của các số này là $e^{|t|nm}$. Theo sự kiện thứ hai, mỗi phần tử của @eq:dyn-exp hội tụ.
@@ -73,6 +76,9 @@ $$ \frac{d}{dt}e^{tA} = \sum_{k \ge 1} \frac{kt^{k-1}A^k}{k!} = A\sum_{k \ge 1} 
 Cùng phép tính đó với $A$ đặt bên phải cho $e^{tA}A$, nên $A$ và $e^{tA}$ giao hoán. Khi đó $\mathbf{x}(t) = e^{tA}\mathbf{x}_0$ có $\mathbf{x}' = Ae^{tA}\mathbf{x}_0 = A\mathbf{x}$, và $\mathbf{x}(0) = I\mathbf{x}_0 = \mathbf{x}_0$.
 
 Quy tắc đạo hàm của tích đúng cho tích các hàm ma trận, lấy theo từng phần tử, miễn là ta giữ nguyên thứ tự các thừa số. Trước hết, $W(t) = e^{tA}e^{-tA}$ có $W' = Ae^{tA}e^{-tA} - e^{tA}Ae^{-tA} = 0$, vì $A$ giao hoán với $e^{tA}$. Vậy $W$ là hằng và $W(t) = W(0) = I$. Bây giờ cho $\mathbf{x}$ là một nghiệm bất kỳ, và đặt $\mathbf{z}(t) = e^{-tA}\mathbf{x}(t)$. Khi đó $\mathbf{z}' = -Ae^{-tA}\mathbf{x} + e^{-tA}A\mathbf{x} = \mathbf{0}$, nên $\mathbf{z}(t) = \mathbf{z}(0) = \mathbf{x}_0$. Nhân với $e^{tA}$: $\mathbf{x}(t) = e^{tA}e^{-tA}\mathbf{x}(t) = e^{tA}\mathbf{x}_0$.
+:::
+
+::: lean thm:linear-ode
 :::
 
 Chứng minh cho thấy $e^{-tA}$ là nghịch đảo của $e^{tA}$, nên $e^{tA}$ khả nghịch với mọi $A$ và $t$. Cùng ý tưởng đó cho $e^{(s+t)A} = e^{sA}e^{tA}$: với $s$ cố định, cả hai vế là các hàm ma trận theo $t$ mà các cột là nghiệm của $\mathbf{x}' = A\mathbf{x}$, và có cùng các cột tại $t = 0$. Vậy nghiệm tại thời điểm $s + t$ là nghiệm tại thời điểm $t$ xuất phát từ nghiệm tại thời điểm $s$. Ma trận $e^{hA}$ đẩy mỗi trạng thái tiến lên một khoảng thời gian $h$, và các mẫu $\mathbf{x}(0), \mathbf{x}(h), \mathbf{x}(2h), \dots$ chính là phép lặp $\mathbf{u}_{k+1} = e^{hA}\mathbf{u}_k$. Theo @thm:exp-diagonal, các trị riêng của $e^{hA}$ là các số $e^{h\lambda_i}$.

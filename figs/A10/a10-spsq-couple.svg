@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.03pt" height="130.7pt" viewBox="0 0 368.03 130.7">
 <!-- figure a10-spsq-couple from figs/A10/a10-spsq-couple.py, function couple; fig:spsq-couple -->
-<metadata id="m3-figure">{"name": "a10-spsq-couple", "source": "figs/A10/a10-spsq-couple.py", "function": "couple", "labels": ["fig:spsq-couple"], "sha256": "4f81b883dd56335fb786f1f820703bb674d8795c9e55de28b3c5799ff19c42b9"}</metadata>
+<metadata id="m3-figure">{"name": "a10-spsq-couple", "source": "figs/A10/a10-spsq-couple.py", "function": "couple", "labels": ["fig:spsq-couple"], "sha256": "4f81b883dd56335fb786f1f820703bb674d8795c9e55de28b3c5799ff19c42b9", "alt": "Two triangles. The left one has D at both upper corners and E below. The arrow i goes from the left D to the right D, j from the right D down to E, and k from E up to the left D. A gray arrow leads to the right triangle, with D prime at both upper corners and E prime below, and the arrows i prime, j prime and k prime. The arrow j prime is colored. Beside it is the rule j prime of i x is the class of j x, and beside k prime the rule k prime of the class of e is k e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

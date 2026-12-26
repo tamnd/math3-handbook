@@ -4792,6 +4792,12 @@ Words of the running text:
 | regularity property (of a set of reals); envelope; symmetric difference | tính chất chính quy; bao; hiệu đối xứng |
 | Kleene-Brouwer order; number (of a coded object); coin measure | thứ tự Kleene-Brouwer; số hiệu; độ đo tung đồng xu |
 | Woodin cardinal; dependent choice; countable choice | bản số Woodin; tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| kernel (of a proof assistant); type checker; calculus (of proofs) | nhân kiểm tra, as in F4; chương trình kiểm tra kiểu; hệ suy dẫn |
+| deep embedding; derivation; schema; term (of a language) | phép nhúng sâu; suy dẫn; sơ đồ; hạng thức |
+| sets as trees; equal as sets; Boolean-valued model | tập hợp như cây; bằng nhau như các tập hợp; mô hình giá trị Boole |
+| abbreviation (in a library); archive; repository | cách viết tắt; kho lưu trữ; kho mã |
+| claim of the authors; constructive; sheaf | lời công bố của tác giả; kiến thiết; bó |
+| axiom of collection; member (of a Δ-system) | tiên đề thu thập; thành viên |
 
 ### 5.37 Diophantine approximation (T8)
 
@@ -5211,7 +5217,7 @@ Words that need a choice:
 | universal (code) | phổ dụng. Vạn năng stays for the universal machine of F5 |
 | redundancy; regret | độ dư thừa; độ hối tiếc |
 | parsing; phrase (of a parsing); pointer; window | phép tách từ thành cụm; cụm; con trỏ; cửa sổ |
-| stationary; ergodic; irreducible (chain) | dừng; ergodic; bất khả quy, as in P1, P4 and N16 |
+| stationary; ergodic; irreducible (chain) | dừng; ergodic; tối giản, as in P1 |
 | distortion; reproduction letter; quantizer; cell | độ méo; chữ cái tái tạo; bộ lượng tử hóa, as in C6; ô |
 | capacity region; corner point; pentagon | miền dung lượng; điểm góc; hình ngũ giác |
 | broadcast channel; degraded | kênh quảng bá; suy giảm. Suy biến is degenerate and is not used for it |
@@ -5235,6 +5241,21 @@ Words that need a choice:
 | hash; hash value | hàm băm; giá trị băm, as in D12 |
 | noisy look at a bit; link of a chain | lần nhìn có nhiễu vào một bit; mắt xích |
 | loss of information | sự mất mát thông tin |
+| stack; disjoint union; disjoint copy | chồng; hợp rời; bản sao rời nhau |
+| increment (of a set function); entropy function; family closed under unions | mức tăng; hàm entropy; họ đóng với phép hợp, as in D7 |
+| data file; total weight; ground set | tệp dữ liệu; tổng trọng số; tập nền |
+| regular bipartite graph; walk; end (of an edge); loop | đồ thị đều hai phía; hành trình; đầu mút; khuyên |
+| fibre (of a projection); free face; Latin square of order $n$ | thớ; mặt tự do; hình vuông Latin cấp $n$ |
+| size (of a set, of a class, of a ball) | kích thước, for the number of elements |
+| correction term; exponential speed; least number of words | số hạng hiệu chỉnh; tốc độ mũ; số ít nhất các từ |
+| index number (of a word in a list) | số thứ tự, never số of the word alone |
+| supremum (of a set of numbers); gap (between two rates) | cận trên đúng; khe hở |
+| proper start (of a word); parent and child (in a code tree); empty place | đoạn đầu thực sự; nút cha và nút con; chỗ trống |
+| rest (in the test of Sardinas and Patterson) | phần dư |
+| to join (two letters); piece (of the interval); middle (of a piece) | gộp; đoạn; điểm giữa |
+| shift; carry; register; doubling (of the width) | phép dịch; số nhớ; thanh ghi; lần nhân đôi |
+| dot and dash (of the Morse code); pause | dấu chấm và dấu gạch; khoảng nghỉ |
+| law of the counts; arithmetic coder; test of a package | phân phối của các số đếm; bộ mã hóa số học; phép kiểm thử |
 
 Terms that the plan homes, by chapter:
 
@@ -5328,6 +5349,16 @@ Words that need a choice:
 | bowl-shaped; symmetric convex set | hình bát; tập lồi đối xứng |
 | stated without proof; open; preprint, not refereed | được phát biểu mà không chứng minh; mở; bản thảo, chưa qua phản biện |
 | milestone (of the volume) | cột mốc |
+| law; conditional law; null set | phân phối, never luật; phân phối có điều kiện; tập không đáng kể |
+| unit mass; mixture; support; closed convex support | khối lượng điểm; hỗn hợp; giá; giá lồi đóng |
+| ordered sample; range of a sample; midrange | mẫu đã sắp xếp; khoảng biến thiên; điểm giữa của khoảng biến thiên |
+| odds; odds ratio; row sum, column sum | số chênh; tỉ số chênh; tổng hàng, tổng cột |
+| goodness-of-fit test | kiểm định độ phù hợp |
+| nonrandomized rule; rule with constant risk; inadmissible | quy tắc không ngẫu nhiên hóa; quy tắc có rủi ro hằng; không chấp nhận được |
+| Bayes for the prior π; posterior loss; uniform prior | quy tắc Bayes đối với π; tổn thất hậu nghiệm; tiên nghiệm đều |
+| squared loss; absolute loss; total squared error | tổn thất bình phương; tổn thất tuyệt đối; tổng sai số bình phương |
+| positive part (of the James-Stein rule); shrunken value | phần dương; giá trị đã co lại |
+| location family; repeated play; round | họ vị trí; chơi lặp lại; vòng |
 
 Terms that the plan homes, by chapter:
 

@@ -153,6 +153,9 @@ Let `a b` be elements of a preorder and `h : a < b`. Then `h.le` is the term `le
 By @def:mlib-dot-notation, the type of `h` is `LT.lt a b`, with head `LT.lt`, so `h.le` is `LT.lt.le h`. An alias is a second name for the same declaration: `LT.lt.le` unfolds to `le_of_lt`. So `h.le` unfolds to `le_of_lt h`.
 :::
 
+::: lean prop:mlib-dot-notation
+:::
+
 ```lean
 example {α : Type*} [Preorder α] {a b : α} (h : a < b) : h.le = le_of_lt h := rfl
 ```

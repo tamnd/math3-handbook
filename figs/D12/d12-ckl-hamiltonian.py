@@ -77,12 +77,12 @@ def P(v):
     return (k * DX, -i * DY)
 
 
-ALT = ("Three rows of six nodes, for x1, x2 and x3, with arcs both ways between neighbours. A start node s above "
-       "the first row has arcs to both its ends; the ends of each row have arcs to both ends of the next row, and "
-       "the ends of the last row to an end node t below; a dashed arc goes from t back to s. A clause node c1 on "
-       "the right is joined to the nodes 2 and 3 of each row. A Hamiltonian cycle is drawn in the accent colour: "
-       "it goes right in the rows of x1 and x3 and left in the row of x2, and in the row of x1 it makes the detour "
-       "from node 2 to c1 and back to node 3.")
+ALT = ("Three rows of six nodes, for x1, x2 and x3, with arcs both ways between neighbours. A start node s above the "
+       "first row has arcs to both its ends; the ends of each row have arcs to both ends of the next row, and the "
+       "ends of the last row to an end node t below; a dashed arc goes from t back to s. A clause node c1 on the "
+       "right is joined to the third and the fourth node of each row. A Hamiltonian cycle is drawn in the accent "
+       "colour: it goes right in the rows of x1 and x3 and left in the row of x2, and in the row of x1 it makes the "
+       "detour from the third node to c1 and back to the fourth node.")
 
 
 @figure("d12-ckl-hamiltonian", size=(FULL * 0.95, 3.0), alt=ALT)

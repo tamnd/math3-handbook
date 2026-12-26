@@ -1,7 +1,7 @@
 ---
 title: Số vô tỉ bậc hai
 source: content/T1-elementary-number-theory/07-continued-fractions/05-cfr-periodic.md
-source_hash: "5601600f"
+source_hash: "1ec4ad4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các khai triển của $\varphi$ và $\sqrt 2$ lặp lại. Mục này chứng 
 
 ::: definition def:cfr-quadratic-irrational (Số vô tỉ bậc hai)
 Một **số vô tỉ bậc hai** là một số thực vô tỉ $x$ với $A x^2 + B x + C = 0$ cho các số nguyên $A$, $B$, $C$ nào đó, không đồng thời bằng 0. Một cách tương đương, $x = (P + \sqrt d)/Q$ với các số nguyên $P$ và $Q \neq 0$ và một số nguyên $d > 0$ không chính phương. Số liên hợp của nó là $x' = (P - \sqrt d)/Q$.
+:::
+
+::: lean def:cfr-quadratic-irrational
 :::
 
 Hai dạng trùng nhau theo công thức nghiệm của phương trình bậc hai. Tổng, tích và thương của các số $r + s\sqrt d$ với $r$ và $s$ hữu tỉ có cùng dạng đó, và phép liên hợp bảo toàn các phép toán này. Vậy $(ax + b)/(cx + e)$ là một số vô tỉ bậc hai với mỗi số vô tỉ bậc hai $x$ và các số nguyên có $ae - bc \neq 0$.

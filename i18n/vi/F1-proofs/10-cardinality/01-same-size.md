@@ -1,7 +1,7 @@
 ---
 title: Cùng cỡ
 source: content/F1-proofs/10-cardinality/01-same-size.md
-source_hash: "41094eff"
+source_hash: "e07dff41"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Làm sao kiểm tra một hội trường có số ghế bằng số người m�
 
 ::: definition def:equinumerous (Các tập cùng lực lượng)
 Hai tập $A$ và $B$ là **cùng lực lượng**, hay có cùng cỡ, nếu có một song ánh $f \colon A \to B$. Ta viết $A \approx B$.
+:::
+
+::: lean def:equinumerous
 :::
 
 Để chứng minh $A \approx B$, bạn tìm một hàm $f \colon A \to B$ rồi chứng minh nó là đơn ánh và toàn ánh. Thường thì dễ hơn khi tìm một hàm $g \colon B \to A$ và kiểm tra $g \circ f = \operatorname{id}_A$ và $f \circ g = \operatorname{id}_B$; khi đó $f$ là một song ánh theo @thm:bijective-iff-inverse. Để chứng minh $A \not\approx B$, bạn phải chỉ ra rằng không có hàm nào từ $A$ tới $B$ là song ánh. Một hàm không phải là song ánh thì không chứng minh được gì.

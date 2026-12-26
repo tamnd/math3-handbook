@@ -37,6 +37,9 @@ $$ \sum_i \lVert P(\mathbf{x}_i - \mathbf{c}) \rVert^2 = \sum_i \lVert P(\mathbf
 The middle term is 0 because $\sum_i (\mathbf{x}_i - \mathbf{m}) = \mathbf{0}$. The last term is at least 0, and it is 0 only when $\mathbf{m} - \mathbf{c}$ lies in $V$, that is, when $\mathbf{m}$ lies in $\mathbf{c} + V$.
 :::
 
+::: lean prop:pca-through-mean
+:::
+
 So the best affine subspace of dimension $k$ is $\mathbf{m} + V_k$. For $k = 0$ it is the single point $\mathbf{m}$: the mean is the point nearest to the data in the sum of squares, as @ex:lsq-mean found for numbers.
 
 ## The best line and the regression line

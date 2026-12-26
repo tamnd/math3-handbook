@@ -1,7 +1,7 @@
 ---
 title: Tích ma trận
 source: content/A1-linear-algebra/03-matrices/02-product.md
-source_hash: "768fd2bc"
+source_hash: "f87643a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $B$ là ma trận cỡ $n \times p$ và $A$ là ma trận cỡ $m \times n$.
 Cho $A$ là ma trận cỡ $m \times n$ và $B$ là ma trận cỡ $n \times p$ với các cột $\mathbf{b}_1, \dots, \mathbf{b}_p$. **Tích ma trận** $AB$ là ma trận cỡ $m \times p$ có các cột $A\mathbf{b}_1, \dots, A\mathbf{b}_p$:
 $$ AB = \begin{bmatrix} A\mathbf{b}_1 & A\mathbf{b}_2 & \cdots & A\mathbf{b}_p \end{bmatrix}. $$
 Tích chỉ được xác định khi số cột của $A$ bằng số hàng của $B$.
+:::
+
+::: lean def:matrix-product
 :::
 
 ::: theorem thm:product-composition (Tích là phép hợp)
@@ -87,6 +90,9 @@ Có những cặp giao hoán với nhau. Mọi ma trận đều giao hoán với
 **Ma trận đơn vị** $I$ cỡ $n \times n$, hay $I_n$, có các phần tử bằng 1 trên đường chéo và bằng 0 ở mọi chỗ khác. Các cột của nó là $\mathbf{e}_1, \dots, \mathbf{e}_n$, nên $I\mathbf{x} = \mathbf{x}$ với mọi $\mathbf{x}$ thuộc $\mathbb{R}^n$.
 :::
 
+::: lean def:identity-matrix
+:::
+
 ::: proposition prop:product-rules (Các quy tắc của phép nhân)
 Cho $A$, $B$ và $C$ là các ma trận và $c$ là một số. Khi các cỡ làm cho mỗi vế được xác định,
 
@@ -98,6 +104,9 @@ Cho $A$, $B$ và $C$ là các ma trận và $c$ là một số. Khi các cỡ l�
 
 ::: proof
 Với quy tắc 1, cả hai vế đều là ma trận có ánh xạ là $\mathbf{x} \mapsto A(B(C\mathbf{x}))$, theo @thm:product-composition áp dụng hai lần. Một ma trận được xác định bởi ánh xạ của nó, vì các cột của nó là ảnh của $\mathbf{e}_1, \dots, \mathbf{e}_n$. Vậy hai vế bằng nhau. Các quy tắc 2 và 3 suy ra từ @eq:product-entry, vì $\sum_k a_{ik}(b_{kj} + c_{kj}) = \sum_k a_{ik}b_{kj} + \sum_k a_{ik}c_{kj}$, và tương tự cho các quy tắc còn lại. Với quy tắc 4, cột $j$ của $IA$ là $I\mathbf{a}_j = \mathbf{a}_j$, và cột $j$ của $AI$ là $A\mathbf{e}_j = \mathbf{a}_j$.
+:::
+
+::: lean prop:product-rules
 :::
 
 Quy tắc 1 cho phép ta viết $ABC$ không cần dấu ngoặc, và cho phép định nghĩa lũy thừa của một ma trận vuông: $A^2 = AA$, $A^3 = AAA$, và $A^0 = I$. Phép quay $R$ góc $90^\circ$ có $R^2 = -I$, nửa vòng quay, và $R^4 = I$, một vòng quay trọn vẹn.

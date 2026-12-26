@@ -31,7 +31,7 @@ assert len(KEYS) == 6 != 16 // N
 ALT = ("Six columns, one for each necklace, each in a light box. Each word is a ring of four beads, dark for 1 and "
        "white for 0. Column 1: 0000, size 1. Column 2: the four turns of 0001, size 4. Column 3: the four turns of "
        "0011, size 4. Column 4: 0101 and 1010, size 2. Column 5: the four turns of 0111, size 4. Column 6: 1111, "
-       "size 1. Under the columns: 1 + 4 + 4 + 2 + 4 + 1 = 16 words, 6 necklaces.")
+       "size 1. Under the columns: the sizes, and 1 + 4 + 4 + 2 + 4 + 1 = 16.")
 
 DX = 0.82           # between two columns
 DY = 0.5            # between two rings in a column

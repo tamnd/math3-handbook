@@ -1,7 +1,7 @@
 ---
 title: Thuật toán Euclid dưới dạng liên phân số
 source: content/T1-elementary-number-theory/07-continued-fractions/01-cfr-finite.md
-source_hash: "2b7df4a6"
+source_hash: "47d21020"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$
 Đó là một liên phân số đơn giản nếu mọi $a_i$ đều là số nguyên.
 :::
 
+::: lean def:cfr-continued-fraction
+:::
+
 Phép đệ quy cũng cho $[a_0; a_1, \dots, a_n] = [a_0; \dots, a_{n-2}, a_{n-1} + 1/a_n]$, theo quy nạp trên $n$. Vậy $67/29 = [2; 3, 4, 2]$. Một liên phân số có các phần tử nguyên là một số hữu tỉ. Ngược lại, mỗi số thực có một khai triển, tìm được bằng cách lấy phần nguyên rồi lật ngược phần còn lại.
 
 ::: definition def:cfr-partial-quotient (Thương riêng)
 Cho $x$ là một số thực. Đặt $x_0 = x$. Với $k \geq 0$, đặt $a_k = \lfloor x_k \rfloor$, và nếu $x_k \neq a_k$, đặt $x_{k+1} = 1/(x_k - a_k)$. Các số nguyên $a_k$ là các **thương riêng** của $x$, và các số $x_k$ là các thương đầy đủ của nó. Nếu có $x_n$ là số nguyên, quá trình dừng ở đó.
+:::
+
+::: lean def:cfr-partial-quotient
 :::
 
 Vì $0 < x_k - a_k < 1$, mỗi $x_{k+1} > 1$, nên $a_k \geq 1$ với $k \geq 1$. Định nghĩa cho $x_k = a_k + 1/x_{k+1}$, nên

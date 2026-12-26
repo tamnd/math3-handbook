@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-aepr-mixture.py in Vietnamese.
+alt:
+  p5-aepr-mixture: "Mười sáu đường mảnh trên trục từ n = 10 đến n = 2000. Các đường của một nhóm nằm chồng lên nhau. Các đường này giảm từ 1.1 và sớm chạy dọc theo độ cao 1. Các đường của nhóm kia nằm rải rác giữa 0.15 và 1.05 ở bên trái, và ngày càng đến gần độ cao 0.469. Một đường nét đứt nằm ngang tại 0.734 ở giữa hai nhóm, và ở bên phải không có đường nào gần đường nét đứt này."

@@ -1,7 +1,7 @@
 ---
 title: Tích phân Gauss
 source: content/N1-calculus/12-techniques/06-tech-gaussian.md
-source_hash: "e9274da9"
+source_hash: "d6857178"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$ G(t) + H(t) = G(0) + H(0) = 0 + \int_0^1 \frac{dx}{1 + x^2} = \arctan 1 = \fr
 với $\arctan 1 = \pi/4$ theo Chương 16.
 
 Bây giờ cho $t \to \infty$. Vì $e^{-t^2 (1 + x^2)} \le e^{-t^2}$, ta có $0 \le H(t) \le e^{-t^2} \cdot \frac\pi4$, dần tới 0. Vậy $G(t) \to \frac\pi4$. Tích phân $\int_0^t e^{-x^2} \, dx$ dương khi $t > 0$, và nó bằng $\sqrt{G(t)}$, dần tới $\frac{\sqrt \pi}{2}$ theo tính liên tục của căn bậc hai. Do đó $\int_0^\infty e^{-x^2} \, dx = \frac{\sqrt \pi}{2}$. Theo tính đối xứng, tích phân trên $(-\infty, 0]$ có cùng giá trị, và tổng là $\sqrt \pi$.
+:::
+
+::: lean thm:gaussian-integral
 :::
 
 Tập sách về giải tích nhiều biến đưa ra chứng minh bằng tọa độ cực, trong đó $\big( \int e^{-x^2} \, dx \big)^2$ trở thành tích phân của $e^{-(x^2 + y^2)}$ trên mặt phẳng.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.59pt" height="165.01pt" viewBox="0 0 301.59 165.01">
 <!-- figure d4-jsn-tail from figs/D4/d4-jsn-tail.py, function tail; fig:jsn-tail -->
-<metadata id="m3-figure">{"name": "d4-jsn-tail", "source": "figs/D4/d4-jsn-tail.py", "function": "tail", "labels": ["fig:jsn-tail"], "sha256": "4ed3f16de4ff574c7b1c386b831cb862263ef1a77b6411c5e362dd2bf83329ba", "alt": "Two falling chains of dots joined by lines against k from 5 to 12, for log base 10 of an upper bound on the probability that G(200, 1/2) has no clique of size k. Janson's bound falls from -0.009 at k = 12 to -21.25 at k = 5, and the second moment bound only to -1.99. A dashed line marks k = 8 = k_0 - 3. Two open dots give Harris's lower bound, -4.67 at k = 11 and -0.036 at k = 12."}</metadata>
+<metadata id="m3-figure">{"name": "d4-jsn-tail", "source": "figs/D4/d4-jsn-tail.py", "function": "tail", "labels": ["fig:jsn-tail"], "sha256": "38db37a8177ee0f69d612b65c698c9fea31b6b98d81d9bad35564e2e8652b10b", "alt": "Two rising chains of dots joined by lines against k from 5 to 12, for log base 10 of an upper bound on the probability that G(200, 1/2) has no clique of size k. Janson's bound falls from -0.009 at k = 12 to -21.25 at k = 5, and the second moment bound only to -1.99. A dashed line marks k = 8 = k_0 - 3. Two open dots give Harris's lower bound, -4.67 at k = 11 and -0.036 at k = 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

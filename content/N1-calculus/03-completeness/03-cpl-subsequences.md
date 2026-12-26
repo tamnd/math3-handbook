@@ -8,6 +8,9 @@ The sequence $a_n = (-1)^n (1 + 1/n)$ diverges, but it is made of two parts that
 Let $(a_n)$ be a sequence and let $n_1 < n_2 < n_3 < \dots$ be a strictly increasing sequence of positive integers. The sequence $(b_k)$ with $b_k = a_{n_k}$ is a **subsequence** of $(a_n)$.
 :::
 
+::: lean def:subsequence
+:::
+
 The index of a subsequence is $k$, not $n$. The term $b_k$ is the $k$-th term that we keep, and $n_k$ says where it sits in the original sequence. For the even terms above, $n_k = 2k$ and $b_k = a_{2k} = 1 + 1/(2k)$. Since the $n_k$ are distinct positive integers in increasing order, induction gives
 $$ n_k \ge k \quad \text{for every } k . $$ {#eq:cpl-nk-ge-k}
 The sequence $a_1, a_1, a_2, a_2, \dots$ is not a subsequence of $(a_n)$, since it uses a term twice. The sequence $a_2, a_1, a_3, a_4, \dots$ is not a subsequence either, since it changes the order.
@@ -44,6 +47,9 @@ A bounded sequence need not converge. The next theorem says that it always has a
 Every bounded sequence of real numbers has a convergent subsequence.
 :::
 
+::: lean thm:bolzano-weierstrass
+:::
+
 The first proof halves an interval again and again and then applies the nested interval property (@prop:reals-nested-intervals) of Chapter 1. @fig:cpl-bisection-bw shows the steps for one sequence.
 
 ::: proof
@@ -72,6 +78,9 @@ The second proof finds a monotone subsequence and then applies @thm:monotone-con
 A term $a_m$ is a **peak** of $(a_n)$ if $a_m \ge a_n$ for every $n > m$.
 :::
 
+::: lean def:cpl-peak
+:::
+
 Think of the terms as towers in a row, and of a person on tower $m$ who looks to the right. The term is a peak if no later tower is taller. @fig:cpl-peak-points shows a sequence with infinitely many peaks and one with none.
 
 ::: figure fig:cpl-peak-points {fig=n1-peak-points width=1}
@@ -86,6 +95,9 @@ Every sequence of real numbers has a monotone subsequence.
 Suppose first that $(a_n)$ has infinitely many peaks, at indices $m_1 < m_2 < \dots$. Each $a_{m_k}$ is a peak and $m_{k+1} > m_k$, so $a_{m_k} \ge a_{m_{k+1}}$. The peaks form a decreasing subsequence.
 
 Suppose next that there are only finitely many peaks. Let $n_1$ be an index after the last peak, or $n_1 = 1$ if there is no peak. The term $a_{n_1}$ is not a peak, so there is an $n_2 > n_1$ with $a_{n_2} > a_{n_1}$. The term $a_{n_2}$ is not a peak either, so there is an $n_3 > n_2$ with $a_{n_3} > a_{n_2}$. By induction this gives a strictly increasing subsequence.
+:::
+
+::: lean prop:cpl-monotone-subsequence
 :::
 
 If $(a_n)$ is bounded, the monotone subsequence of @prop:cpl-monotone-subsequence is bounded, and it converges by @thm:monotone-convergence. This proves @thm:bolzano-weierstrass a second time. The first proof used the nested interval property and the second used monotone convergence, and both of these rest on completeness.

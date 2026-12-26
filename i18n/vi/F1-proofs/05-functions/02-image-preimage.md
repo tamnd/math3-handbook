@@ -1,7 +1,7 @@
 ---
 title: Ảnh và nghịch ảnh
 source: content/F1-proofs/05-functions/02-image-preimage.md
-source_hash: "aec5ac56"
+source_hash: "a8a3ccc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một hàm đưa phần tử tới phần tử. Nó cũng đưa tập tới tậ
 ::: definition def:fun-image (Ảnh)
 Cho $f \colon A \to B$ và $S \subseteq A$. **Ảnh** của $S$ qua $f$ là tập
 $$ f(S) = \{f(s) \mid s \in S\} = \{b \in B \mid b = f(s) \text{ với một } s \in S\} . $$
+:::
+
+::: lean def:fun-image
 :::
 
 Như vậy, tập giá trị của @def:fun-range là ảnh $f(A)$ của toàn bộ tập xác định. Nói bằng lời, $b \in f(S)$ nghĩa là có một phần tử của $S$ được biến thành $b$. Để chứng minh $b \in f(S)$, bạn chỉ ra một phần tử như vậy.
@@ -32,6 +35,9 @@ Phần 2 là hình bên trái của @fig:image-preimage. Ảnh của một kho�
 ::: definition def:preimage (Nghịch ảnh)
 Cho $f \colon A \to B$ và $T \subseteq B$. **Nghịch ảnh** của $T$ qua $f$ là tập
 $$ f^{-1}(T) = \{a \in A \mid f(a) \in T\} . $$
+:::
+
+::: lean def:preimage
 :::
 
 Nói bằng lời, $a \in f^{-1}(T)$ nghĩa là $f(a) \in T$. Dòng này là tất cả những gì bạn cần để làm việc với nghịch ảnh. Nó biến một phát biểu về $a$ và $f^{-1}(T)$ thành một phát biểu về $f(a)$ và $T$.
@@ -99,6 +105,9 @@ $$ f(f^{-1}(T)) \subseteq T \qquad\text{và}\qquad S \subseteq f^{-1}(f(S)) . $$
 
 ::: proof
 Lấy $b \in f(f^{-1}(T))$. Khi đó $b = f(a)$ với một $a \in f^{-1}(T)$ nào đó. Điều này nghĩa là $f(a) \in T$, nên $b \in T$. Với bao hàm thức thứ hai, lấy $s \in S$. Khi đó $f(s) \in f(S)$, nghĩa là $s \in f^{-1}(f(S))$.
+:::
+
+::: lean prop:fun-image-preimage
 :::
 
 Cả hai bao hàm thức đều có thể là thực sự. Với $f(x) = x^2$ trên $\mathbb{R}$, lấy $T = [-1, 1]$. Khi đó $f^{-1}(T) = [-1, 1]$, và $f(f^{-1}(T)) = [0, 1] \neq T$: phần âm của $T$ không nằm trong tập giá trị. Lấy $S = [0, 1]$. Khi đó $f(S) = [0, 1]$, và $f^{-1}(f(S)) = [-1, 1] \neq S$: nghịch ảnh mang về cả các số âm có cùng bình phương.

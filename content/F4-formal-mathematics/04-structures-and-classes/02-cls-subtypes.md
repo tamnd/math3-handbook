@@ -12,6 +12,9 @@ For a type `α` and a predicate `p : α → Prop`, the type `{x : α // p x}` ha
 The **subtype** `{x : α // p x}` is the structure `Subtype p`, with two fields: `val : α` and `property : p val`. A value is written `⟨a, h⟩`, where `h : p a`.
 :::
 
+::: lean def:cls-subtype
+:::
+
 ```lean
 #check ({n : ℕ // n.Prime})
 def F4.seven : {n : ℕ // n.Prime} := ⟨7, by norm_num⟩

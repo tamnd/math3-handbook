@@ -12,6 +12,9 @@ The number of balls is no monovariant, since one ball with label 3 can be replac
 Let $a = (a_1, \dots, a_k)$ and $b = (b_1, \dots, b_k)$ be lists of $k$ natural numbers, and let $a \ne b$. Let $i$ be the first place where they differ. Then $a < b$ in the lexicographic order if $a_i < b_i$.
 :::
 
+::: lean def:mono-lex
+:::
+
 This is the order of a dictionary, for words of the same length: the first letter decides, and later letters matter only when the earlier ones agree. So $(2, 9, 9) < (3, 0, 0)$ and $(3, 0, 5) < (3, 1, 0)$. Any two different lists are comparable, and the order is a [[total-order|total order]] on $\mathbb{N}^k$.
 
 In the bag, write $c_j$ for the number of balls with label $j$, and take the list $(c_3, c_2, c_1)$. A move takes out a ball with label $j$, so $c_j$ falls by 1, and it changes only the counts $c_i$ with $i < j$, which come later in the list. The first place where the lists differ is the place of $c_j$, and there the new list is smaller. So the list falls strictly in the lexicographic order at every move.

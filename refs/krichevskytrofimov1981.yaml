@@ -1,0 +1,12 @@
+key: krichevskytrofimov1981
+type: article
+authors: [R. Krichevsky, V. Trofimov]
+title: The performance of universal encoding
+journal: IEEE Transactions on Information Theory
+volume: 27
+number: 2
+year: 1981
+pages: 199-207
+doi: 10.1109/TIT.1981.1056331
+open: false
+note: Studies the estimator with the start value one half and the redundancy of universal codes for independent letters.

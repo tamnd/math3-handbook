@@ -1,0 +1,10 @@
+key: karplubymadras1989
+type: article
+authors: [Richard M. Karp, Michael Luby, Neal Madras]
+title: "Monte-Carlo approximation algorithms for enumeration problems"
+venue: "Journal of Algorithms, 10(3)"
+year: 1989
+pages: 429-448
+doi: 10.1016/0196-6774(89)90038-2
+open: false
+note: Randomized approximation schemes, among them one for the number of assignments that satisfy a formula in disjunctive normal form.

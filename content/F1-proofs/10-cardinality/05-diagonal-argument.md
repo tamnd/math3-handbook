@@ -10,6 +10,9 @@ So far each infinite set of the chapter has been countable. Is every infinite se
 A set is **uncountable** if it is not countable.
 :::
 
+::: lean def:uncountable
+:::
+
 An uncountable set is infinite, since finite sets are countable. By @prop:countable-iff-injection, a set $A$ is uncountable exactly when it is not empty and no function from $\mathbb{N}$ to $A$ is surjective: each list of elements of $A$ misses some element. By @cor:card-subset-countable, a set that contains an uncountable subset is uncountable.
 
 We write $\{0, 1\}^{\mathbb{N}}$ for the set of all sequences $x = (x_0, x_1, x_2, \dots)$ with each $x_k \in \{0, 1\}$, that is, the set of functions from $\mathbb{N}$ to $\{0, 1\}$, as in @sec:sequences-families.
@@ -51,6 +54,9 @@ The function $S \mapsto \chi_S$ is a bijection from $\mathcal{P}(\mathbb{N})$ to
 
 ::: proof
 The inverse function sends a sequence $x$ to the set $\{n \in \mathbb{N} \mid x_n = 1\}$. The set of the places of the 1s of $\chi_S$ is $S$, and the indicator of $\{n \mid x_n = 1\}$ is $x$. So the two functions are inverse to each other, and $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$. If $\mathcal{P}(\mathbb{N})$ were countable, then so would be $\{0, 1\}^{\mathbb{N}}$, which contradicts @thm:cantor-diagonal.
+:::
+
+::: lean cor:card-power-nat-uncountable
 :::
 
 In the language of sets, the diagonal argument reads: for a list $S_0, S_1, S_2, \dots$ of subsets of $\mathbb{N}$, the set $D = \{k \in \mathbb{N} \mid k \notin S_k\}$ differs from each $S_k$ at the element $k$. The next section uses this form for any set in place of $\mathbb{N}$.

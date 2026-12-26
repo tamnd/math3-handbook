@@ -6758,3 +6758,73 @@
     vi: định lý Barrington
   home: D14/06-circuits/08-ckts-barrington
   prerequisites: [branching-program, circuit-depth]
+
+- id: matrix-permanent
+  term:
+    en: permanent of a matrix
+    vi: vĩnh thức của ma trận
+  forms:
+    en: [permanent]
+    vi: [vĩnh thức]
+  home: D14/07-counting-complexity/01-shrp-opening
+  prerequisites: [determinant]
+- id: sharp-p-class
+  term:
+    en: "class #P"
+    vi: "lớp #P"
+  home: D14/07-counting-complexity/02-shrp-class
+  prerequisites: [complexity-class-np]
+- id: parsimonious-reduction
+  term:
+    en: parsimonious reduction
+    vi: phép quy dẫn bảo toàn số lượng
+  forms:
+    en: [parsimonious reductions]
+    vi: [các phép quy dẫn bảo toàn số lượng]
+  home: D14/07-counting-complexity/02-shrp-class
+  prerequisites: [sharp-p-class, polynomial-time-reduction]
+- id: sharp-p-complete
+  term:
+    en: "#P-complete"
+    vi: "#P-đầy đủ"
+  home: D14/07-counting-complexity/02-shrp-class
+  prerequisites: [sharp-p-class, oracle-complexity-class]
+- id: valiant-permanent-theorem
+  term:
+    en: Valiant's theorem on the permanent
+    vi: định lý Valiant về vĩnh thức
+  home: D14/07-counting-complexity/04-shrp-zero-one
+  prerequisites: [matrix-permanent, sharp-p-complete]
+- id: downward-self-reducible
+  term:
+    en: downward self-reducible
+    vi: tự quy dẫn xuống
+  home: D14/07-counting-complexity/04-shrp-zero-one
+  prerequisites: [matrix-permanent, oracle-complexity-class]
+- id: valiant-vazirani-theorem
+  term:
+    en: Valiant-Vazirani theorem
+    vi: định lý Valiant-Vazirani
+  home: D14/07-counting-complexity/05-shrp-unique
+  prerequisites: [parsimonious-reduction, complexity-class-rp]
+- id: parity-p-class
+  term:
+    en: class ⊕P
+    vi: lớp ⊕P
+  home: D14/07-counting-complexity/06-shrp-parity
+  prerequisites: [sharp-p-class]
+- id: toda-theorem
+  term:
+    en: Toda's theorem
+    vi: định lý Toda
+  home: D14/07-counting-complexity/07-shrp-toda
+  prerequisites: [sharp-p-class, polynomial-hierarchy, parity-p-class]
+- id: approximation-scheme-counting
+  term:
+    en: fully polynomial randomized approximation scheme
+    vi: sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ
+  forms:
+    en: [fully polynomial randomized approximation schemes]
+    vi: [các sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ]
+  home: D14/07-counting-complexity/09-shrp-sampling
+  prerequisites: [sharp-p-class, complexity-class-bpp]
