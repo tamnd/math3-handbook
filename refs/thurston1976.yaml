@@ -1,0 +1,12 @@
+key: thurston1976
+type: article
+authors: [William P. Thurston]
+title: Some simple examples of symplectic manifolds
+journal: Proceedings of the American Mathematical Society
+volume: 55
+number: 2
+year: 1976
+pages: 467-468
+doi: 10.1090/S0002-9939-1976-0402764-6
+open: true
+note: Two pages. A closed symplectic manifold of dimension 4 with the first Betti number 3, which therefore has no Kähler form.

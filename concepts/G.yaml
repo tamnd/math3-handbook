@@ -12856,3 +12856,66 @@
     vi: [các bề rộng symplectic tuyến tính, bề rộng tuyến tính]
   home: G16/01-linear-algebra/08-slin-nonsqueezing
   prerequisites: [real-symplectic-group]
+- id: symplectomorphism
+  term:
+    en: symplectomorphism
+    vi: vi phôi symplectic
+  forms:
+    en: [symplectomorphisms]
+    vi: [các vi phôi symplectic]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, canonical-transformation]
+- id: symplectic-submanifold
+  term:
+    en: symplectic submanifold
+    vi: đa tạp con symplectic
+  forms:
+    en: [symplectic submanifolds]
+    vi: [các đa tạp con symplectic]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, embedded-submanifold]
+- id: fubini-study-form
+  term:
+    en: Fubini-Study form
+    vi: dạng Fubini-Study
+  forms:
+    en: [Fubini-Study forms]
+    vi: [các dạng Fubini-Study]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, complex-projective-space]
+- id: kodaira-thurston-manifold
+  term:
+    en: Kodaira-Thurston manifold
+    vi: đa tạp Kodaira-Thurston
+  forms:
+    en: [Kodaira-Thurston manifolds]
+    vi: [các đa tạp Kodaira-Thurston]
+  home: G16/02-darboux-moser/03-darb-topology
+  prerequisites: [symplectic-form, betti-number]
+- id: moser-method
+  term:
+    en: Moser's method
+    vi: phương pháp Moser
+  forms:
+    en: [Moser method]
+    vi: [phương pháp của Moser]
+  home: G16/02-darboux-moser/04-darb-moser
+  prerequisites: [symplectic-form, lie-derivative]
+- id: darboux-theorem-symplectic
+  term:
+    en: Darboux theorem
+    vi: định lý Darboux
+  forms:
+    en: [Darboux's theorem]
+    vi: [định lý của Darboux]
+  home: G16/02-darboux-moser/05-darb-darboux
+  prerequisites: [moser-method]
+- id: darboux-chart
+  term:
+    en: Darboux chart
+    vi: bản đồ Darboux
+  forms:
+    en: [Darboux charts, Darboux coordinates]
+    vi: [các bản đồ Darboux, tọa độ Darboux]
+  home: G16/02-darboux-moser/05-darb-darboux
+  prerequisites: [darboux-theorem-symplectic, canonical-coordinates]
