@@ -44,7 +44,7 @@ Let $f \in \mathrm{\#P}$, and let $i(x)$ be a number that a machine computes fro
 :::
 
 ::: proof
-Write $g(t) = t^3 + t^3 + t^3 + t^3 + t^4 + t^4 + t^4$, and let $t$ be the number of certificates of some kind. Then $g(t)$ is a number of pairs. The first part of a pair is a number from $1$ to $7$ and names a term. The second part is a list of three or four certificates, as the term demands. For $g^{(i)}(f(x))$ we get a tree. It has at most $4^i$ leaves, and each leaf is a certificate for $f(x)$. The tree has polynomial size, and a machine checks each of its parts.
+Write $g(t) = t^3 + t^3 + t^3 + t^3 + t^4 + t^4 + t^4$, and let $t$ be the number of certificates of some kind. Then $g(t)$ counts pairs. The first part of a pair is a number from $1$ to $7$ and names a term. The second part is a list of three or four certificates, as the term demands. For $g^{(i)}(f(x))$ we get a tree. It has at most $4^i$ leaves, and each leaf is a certificate for $f(x)$. The tree has polynomial size, and a machine checks each of its parts.
 :::
 
 The number $i$ must stay small, since the size of the tree is exponential in $i$. The modulus $2^{2^i}$ grows much faster.
