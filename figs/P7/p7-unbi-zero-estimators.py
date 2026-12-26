@@ -30,7 +30,7 @@ def zero(c):
     c.arrow((0, 0), D, color="ink", width=1.0)
     c.arrow(D, F, color="ink", width=0.8)
     c.arrow((0, 0), F, color="accent", width=1.6)
-    c.right_angle(F, (0, 0), (0.4, FOOT))
+    c.right_angle(F, (0, 0), (0.4, FOOT), s=9)
     c.point((0, 0), color="ink")
     c.label((0, 0), "p", pos="below")
     c.label(D, "\\delta", pos="above")

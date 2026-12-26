@@ -13,8 +13,6 @@ Let $X_1, \ldots, X_{10}$ be the counts of @eq:smod-counts, independent with the
 The sum $S$ has the Poisson law of mean $10 \lambda$, so
 $$ E_\lambda \, 0.9^S = \sum_{s=0}^\infty 0.9^s \, e^{-10 \lambda} \frac{(10 \lambda)^s}{s!} = e^{-10 \lambda} e^{9 \lambda} = e^{-\lambda} . $$ {#eq:unbi-silent-mean}
 
-There is also a reason for it. If $36$ particles fall into ten seconds at random, then the first second stays empty with the chance $0.9^{36}$.
-
 The variance of the first estimate is $\frac{1}{10} e^{-\lambda} (1 - e^{-\lambda})$. The variance of $0.9^S$ follows from the mean of $0.81^S$, which is $e^{-1.9 \lambda}$ by the same sum:
 $$ \operatorname{Var}_\lambda 0.9^S = e^{-1.9 \lambda} - e^{-2\lambda} = e^{-2\lambda} ( e^{\lambda/10} - 1 ) . $$ {#eq:unbi-silent-variance}
 

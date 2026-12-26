@@ -24,7 +24,7 @@ ALT = ("(a) Vertical bars over the shares 0, 0.1 and 0.2. The bar at 0 has the h
 
 @figure("p7-unbi-silent-second", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def silent(a, b):
-    a.axes(0, 0.34, 0, 0.88, xlabel="", ylabel="", xticks=[0.1, 0.2, 0.3], yticks=[0.2, 0.4, 0.6, 0.8], over=0.03,
+    a.axes(0, 0.34, 0, 0.88, xlabel="", ylabel="", xticks=[0, 0.1, 0.2, 0.3], yticks=[0.2, 0.4, 0.6, 0.8], over=0.03,
            origin=(-0.04, 0))
     a.segment((GOAL, 0), (GOAL, 0.86), color="ink", width=0.8, dash="dashed")
     for v, q in SHARE[:3]:

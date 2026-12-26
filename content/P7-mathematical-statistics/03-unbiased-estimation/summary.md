@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- An unbiased estimator is best at $\theta_0$ exactly if it is uncorrelated with every estimator of zero (@thm:unbi-zero-covariance). An unbiased function of a complete sufficient statistic is best for every convex loss (@thm:unbi-convex-loss).
+- An unbiased estimator is best at $\theta_0$ exactly if it is uncorrelated with every estimator of zero that has a finite variance there (@thm:unbi-zero-covariance). An unbiased function of a complete sufficient statistic is best for every convex loss (@thm:unbi-convex-loss).
 - It can be useless, as $(-2)^X$ is (@ex:unbi-useless).
 - Under the information conditions (@def:unbi-regular) derivatives go inside the integral (@lem:unbi-interchange). A statistic loses the mean conditional covariance of the score (@thm:unbi-information-loss).
 - The covariance matrix of $T$ is at least $\dot\psi I^{-1} \dot\psi^{\mathsf T}$ (@thm:unbi-cramer-rao). An unknown nuisance parameter reduces the information to $I_{11 \cdot 2}$ (@prop:unbi-nuisance).

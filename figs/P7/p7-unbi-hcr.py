@@ -36,8 +36,8 @@ assert abs(poisson(1.3) - 0.5) < 0.05
 
 @figure("p7-unbi-hcr", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def hcr(a, b):
-    a.axes(0, 0.6, 0, 0.0095, xlabel="u", ylabel="", xticks=[0.2, 0.4], yticks=[0.004, 0.008], over=0.0004)
-    a.segment((0, VAR_U), (0.6, VAR_U), color="ink", width=0.9, dash="dashed")
+    a.axes(0, 0.66, 0, 0.0095, xlabel="u", ylabel="", xticks=[0.2, 0.4], yticks=[0.004, 0.008], over=0.0004)
+    a.segment((0, VAR_U), (0.64, VAR_U), color="ink", width=0.9, dash="dashed")
     a.curve([(0.0, 0.0), *((float(u), uniform(float(u))) for u in US[::8])])
     a.point((float(TOP_U), uniform(float(TOP_U))), color="accent", r=2.2)
     a.label((0.16, 0.0057), "0.00559", pos="right", color="accent", size="footnotesize")

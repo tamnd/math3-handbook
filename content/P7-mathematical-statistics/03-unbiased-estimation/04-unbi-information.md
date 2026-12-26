@@ -41,7 +41,7 @@ $$ \nabla \psi(\theta) = E_\theta ( T s_\theta ) . $$ {#eq:unbi-interchange}
 $$ 4 \int \lvert a \rvert^2 \, d\mu \le 4 \int \lvert a \rvert^2 \, d\mu - \limsup_j \int \lvert a_j - a \rvert^2 \, d\mu . $$
 So the upper limit is $0$.
 
-*Part 2.* Let $h$ be so small that the ball about $\theta$ with the radius $\lvert h \rvert$ lies in $\Theta$. For $x \in \mathcal{X}_0$ the function $t \mapsto r_{\theta + th}(x)$ is continuously differentiable on $[0, 1]$, since $p > 0$ there. So $r_{\theta + h} - r_\theta - h^{\mathsf T} \dot r_\theta = \int_0^1 h^{\mathsf T} (\dot r_{\theta + th} - \dot r_\theta) \, dt$. By the Cauchy-Schwarz inequality for the integral over $t$, and by @thm:fub-tonelli,
+*Part 2.* Let $h$ be so small that the closed ball about $\theta$ with the radius $\lvert h \rvert$ lies in $\Theta$. For $x \in \mathcal{X}_0$ the function $t \mapsto r_{\theta + th}(x)$ is continuously differentiable on $[0, 1]$, since $p > 0$ there. So $r_{\theta + h} - r_\theta - h^{\mathsf T} \dot r_\theta = \int_0^1 h^{\mathsf T} (\dot r_{\theta + th} - \dot r_\theta) \, dt$. By the Cauchy-Schwarz inequality for the integral over $t$, and by @thm:fub-tonelli,
 $$ \lVert r_{\theta + h} - r_\theta - h^{\mathsf T} \dot r_\theta \rVert^2 \le \lvert h \rvert^2 \int_0^1 \lVert \dot r_{\theta + th} - \dot r_\theta \rVert^2 \, dt . $$
 The integral tends to $0$ by part 1.
 
@@ -103,7 +103,7 @@ Let the model satisfy the information conditions, and let $T$ be a statistic. Le
 :::
 
 ::: proof
-1. By Jensen's inequality $E_\theta \lvert v_\theta(T) \rvert^2 \le E_\theta \lvert s_\theta \rvert^2 < \infty$. Let $g$ be bounded. By @lem:unbi-interchange the gradient of $E_\theta \, g(T)$ is $E_\theta(g(T) s_\theta)$, and by @thm:cexp-properties this is $E_\theta(g(T) v_\theta(T))$.
+1. By Jensen's inequality (@lem:dcsn-jensen) $E_\theta \lvert v_\theta(T) \rvert^2 \le E_\theta \lvert s_\theta \rvert^2 < \infty$. Let $g$ be bounded. By @lem:unbi-interchange the gradient of $E_\theta \, g(T)$ is $E_\theta(g(T) s_\theta)$, and by @thm:cexp-properties this is $E_\theta(g(T) v_\theta(T))$.
 2. Let $w = s_\theta - v_\theta(T)$. Its conditional mean given $T$ is $0$, so $E_\theta \, w \, v_\theta(T)^{\mathsf T} = 0$. Hence $I(\theta) = I_T(\theta) + E_\theta \, w w^{\mathsf T}$, and $E_\theta(w w^{\mathsf T} \mid T) = \operatorname{Cov}_\theta(s_\theta \mid T)$.
 3. The trace of the difference is $E_\theta \lvert w \rvert^2$, which is $0$ exactly if $w = 0$ almost surely. Let $T$ be sufficient, and let $f$ be a bounded function on $\mathcal{X}$. Then there is one bounded $\eta$ with $\eta(T) = E_\theta(f \mid T)$ for all $\theta$, so $E_\theta f = E_\theta \, \eta(T)$. Take the gradients of both sides:
 $$ E_\theta(f s_\theta) = E_\theta ( \eta(T) \, v_\theta(T) ) = E_\theta ( f \, v_\theta(T) ) . $$

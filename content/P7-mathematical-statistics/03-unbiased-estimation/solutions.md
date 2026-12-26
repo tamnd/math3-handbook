@@ -75,7 +75,7 @@ The score of one value in $\beta$ is $-\frac1\beta + \frac{x}{\beta^2}$, with th
 
 The mean $\bar X$ is unbiased for $\beta$ with the variance $\frac{\beta^2}{n}$, so it reaches the bound.
 
-An estimator $T$ of $\rho$ that reaches the bound at each $\rho$ satisfies $T = \rho + \frac{\rho^2}{n} ( \frac n\rho - n \bar X ) = 2\rho - \rho^2 \bar X$ almost surely, by @thm:unbi-cramer-rao. For two different rates this gives two different functions of $\bar X$, which would have to agree almost surely. Then $\bar X$ would be constant. So no unbiased estimator of the rate reaches the bound at each $\rho$.
+An estimator $T$ of $\rho$ that reaches the bound at each $\rho$ satisfies $T = \rho + \frac{\rho^2}{n} ( \frac n\rho - n \bar X ) = 2\rho - \rho^2 \bar X$ almost surely, by @thm:unbi-cramer-rao. (Its variance is $\frac{\rho^2}{n}$, so $E_\rho T^2$ is bounded near each $\rho$.) For two different rates this gives two different functions of $\bar X$, which would have to agree almost surely. Then $\bar X$ would be constant. So no unbiased estimator of the rate reaches the bound at each $\rho$.
 :::
 
 ::: solution exr:unbi-normal-information

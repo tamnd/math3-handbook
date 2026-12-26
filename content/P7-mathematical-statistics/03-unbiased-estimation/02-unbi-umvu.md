@@ -37,7 +37,7 @@ Estimators as vectors, for the model of @ex:unbi-integers at $p = \frac12$. The 
 Let $0 < p < 1$ and $q = 1 - p$, and let $X$ have the values $-1, 0, 1, 2, \ldots$ with
 $$ P_p(X = -1) = p , \qquad P_p(X = j) = q^2 p^j \quad (j = 0, 1, 2, \ldots) . $$ {#eq:unbi-integers}
 
-*All estimators of zero.* Let $U$ be an unbiased estimator of zero. Then $\sum_{j \ge 0} U(j) p^j = -U(-1) \, p \, (1 - p)^{-2} = -U(-1) \sum_{j \ge 0} j p^j$ for all $p \in (0, 1)$. Both power series converge absolutely, so their coefficients agree (@cor:ps-uniqueness), and $U(j) = -U(-1) \, j$. So the unbiased estimators of zero are exactly the multiples $aX$. The variance of $X$ is $p + q^2 \sum_j j^2 p^j = \frac{2p}{q}$.
+*All estimators of zero.* Let $U$ be an unbiased estimator of zero. Then $\sum_{j \ge 0} U(j) p^j = -U(-1) \, p \, (1 - p)^{-2} = -U(-1) \sum_{j \ge 0} j p^j$ for all $p \in (0, 1)$. Both power series converge for $\lvert p \rvert < 1$, and their difference is $0$ on $(0, 1)$. Let $p \to 0$: its first coefficient is $0$. Divide by $p$ and repeat. So all coefficients agree, as in @cor:ps-uniqueness, and $U(j) = -U(-1) \, j$. So the unbiased estimators of zero are exactly the multiples $aX$. The variance of $X$ is $p + q^2 \sum_j j^2 p^j = \frac{2p}{q}$.
 
 *The best estimators at each $p$.* Let $\delta$ be best unbiased for some function $\psi(p)$, at every $p$. By @thm:unbi-zero-covariance $E_p(\delta X) = 0$ for all $p$. So $\delta X$ is an unbiased estimator of zero, and $\delta(j) j = aj$ for some $a$. Hence $\delta(j) = a$ for $j \ne 0$, and $\delta(0) = b$ is free. Conversely, each such $\delta$ is bounded, and $\delta X = aX$ has the mean $0$, so $\delta$ is best unbiased. Its mean is $a + (b - a) q^2$. So the functions with a best unbiased estimator are exactly the functions $a + c \, (1 - p)^2$.
 
@@ -52,7 +52,7 @@ If a [[sufficient-statistic|sufficient statistic]] is also [[complete-statistic|
 Let $T$ be a complete sufficient statistic, let $\psi \colon \Theta \to \mathbb{R}^m$, and suppose that $\psi(\theta)$ has an unbiased estimator.
 
 1. There is a measurable $\eta$ such that $\eta(T)$ is an unbiased estimator of $\psi(\theta)$. If $\eta_1(T)$ is another one, then $\eta_1(T) = \eta(T)$ $P_\theta$-almost surely for every $\theta$.
-2. Let $a \mapsto L(\theta, a)$ be a convex loss on $\mathbb{R}^m$ for each $\theta$. Then $R(\theta, \eta(T)) \le R(\theta, \delta)$ for every $\theta$ and every unbiased estimator $\delta$ of $\psi(\theta)$.
+2. Let $a \mapsto L(\theta, a)$ be a convex loss on $\mathbb{R}^m$ for each $\theta$, with the risk $R$ of @def:dcsn-risk. Then $R(\theta, \eta(T)) \le R(\theta, \delta)$ for every $\theta$ and every unbiased estimator $\delta$ of $\psi(\theta)$.
 3. In part 2 let $L(\theta, \cdot)$ be strictly convex at one $\theta$, and let $R(\theta, \eta(T)) < \infty$. If $R(\theta, \delta) = R(\theta, \eta(T))$, then $\delta = \eta(T)$ $P_\theta$-almost surely.
 :::
 

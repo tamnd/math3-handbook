@@ -25,7 +25,7 @@ The number $\chi^2$ is called the chi-squared distance of $P_{\theta'}$ from $P_
 ::: example ex:unbi-hcr-poisson (The chance of a silent second again)
 For $n \ge 2$ Poisson counts with the sum $S$ and two rates $\lambda$ and $\lambda'$
 $$ L = e^{-n(\lambda' - \lambda)} \Big( \frac{\lambda'}{\lambda} \Big)^S , \qquad \chi^2 = E_\lambda L^2 - 1 = e^{n (\lambda' - \lambda)^2/\lambda} - 1 . $$ {#eq:unbi-chi-poisson}
-Take $\psi(\lambda) = e^{-\lambda}$ and $\lambda' = \lambda (1 - \frac1n)$. The numerator of @eq:unbi-hcr is $e^{-2\lambda} (e^{\lambda/n} - 1)^2$ and $\chi^2 = e^{\lambda/n} - 1$. So the bound is exactly the variance @eq:unbi-silent-variance of the best unbiased estimator. The reason is that $L$ is a multiple of $(1 - \frac1n)^S$.
+Take $\psi(\lambda) = e^{-\lambda}$ and $\lambda' = \lambda (1 - \frac1n)$. The numerator of @eq:unbi-hcr is $e^{-2\lambda} (e^{\lambda/n} - 1)^2$ and $\chi^2 = e^{\lambda/n} - 1$. So the bound is exactly the variance of the best unbiased estimator, which is @eq:unbi-silent-variance with $n$ in place of $10$. The reason is that $L$ is a multiple of $(1 - \frac1n)^S$.
 
 For $\lambda' \to \lambda$ the bound tends to $\frac{\lambda}{n} e^{-2\lambda}$, the Cramér-Rao bound (@fig:unbi-hcr (b)).
 :::

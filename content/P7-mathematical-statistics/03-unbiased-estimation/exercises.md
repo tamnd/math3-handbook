@@ -49,11 +49,11 @@ Let the model satisfy the information conditions, and let $T$ be a statistic wit
 2. Find a model with $\Theta = (0, 1) \cup (2, 3)$ and such a $T$ that is not sufficient.
 :::
 
-::: exercise exr:unbi-van-trees-vector {level=3}
+::: exercise exr:unbi-van-trees-vector {level=4 source=gilllevit1995}
 Let the model satisfy the information conditions on $\Theta \subseteq \mathbb{R}^k$. Let $w = u^2$ be a prior density, where $u \ge 0$ is continuously differentiable on $\mathbb{R}^k$ and $0$ outside a compact subset of $\Theta$. Let $\psi \colon \Theta \to \mathbb{R}$ be continuously differentiable. Let $J = 4 \int \nabla u \nabla u^{\mathsf T} \, d\theta$, $M = \int I w \, d\theta + J$ and $a = \int w \nabla \psi \, d\theta$. Show that $M$ is invertible, and that $\int E_\theta (T - \psi(\theta))^2 w(\theta) \, d\theta \ge a^{\mathsf T} M^{-1} a$ for every real statistic $T$.
 :::
 
-::: exercise exr:unbi-hcr-constant {level=4 source=chapmanrobbins1951}
+::: exercise exr:unbi-hcr-constant {level=3}
 Let $B_n = \sup_{0 < u < 1} \frac{u^2}{(1 - u)^{-n} - 1}$. Show that $n^2 B_n \to \max_{x > 0} \frac{x^2}{e^x - 1} = 0.6476\ldots$, and that the maximum is at the positive root of $x = 2(1 - e^{-x})$.
 :::
 

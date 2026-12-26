@@ -11,7 +11,7 @@ Input: a function for $\ln p_\theta(x)$, a point $\theta \in \mathbb{R}^k$, $N$ 
 
 1. For each draw $x$ compute the score by central differences, $s_i = \frac{1}{2\varepsilon} ( \ln p_{\theta + \varepsilon e_i}(x) - \ln p_{\theta - \varepsilon e_i}(x) )$, with the unit vectors $e_i$.
 2. Let $\bar s$ be the mean of the vectors $s$, and let $\hat I$ be the mean of the matrices $s s^{\mathsf T}$.
-3. Let $z = \max_i \lvert \bar s_i \rvert \, ( (\hat I_{ii} - \bar s_i^2)/N )^{-1/2}$. If $z > 4$, report that a condition may fail.
+3. Let $z = \max_i \lvert \bar s_i \rvert \, ( (\hat I_{ii} - \bar s_i^2)/N )^{-1/2}$. A term with $\bar s_i = 0$ counts as $0$, and one with $\bar s_i \ne 0$ and $\hat I_{ii} = \bar s_i^2$ as $\infty$. If $z > 4$, report that a condition may fail.
 :::
 
 ```go file=examples/P7/bounds/bounds.go region=information

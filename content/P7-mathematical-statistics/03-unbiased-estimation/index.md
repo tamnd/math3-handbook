@@ -23,7 +23,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @thm:smod-factorization, @def:smod-exponential, @thm:smod-cumulants, @thm:smod-full-rank-complete, @thm:smod-order-complete. Chapter 2: @thm:dcsn-rao-blackwell. P2: @thm:pest-lehmann-scheffe, @thm:mle-cramer-rao, @thm:sdist-normal-sample, @thm:boot-jackknife-bias. P1: @thm:cauchy-schwarz-expectation. P3: @thm:cexp-properties. N6: @thm:fub-tonelli, @thm:fub-fubini, @thm:ldiff-ftc, @thm:lsp-projection. N1: @cor:ps-uniqueness. D1: @thm:hockey-stick.
+Chapter 1: @eq:smod-counts, @thm:smod-factorization, @def:smod-exponential, @thm:smod-cumulants, @thm:smod-full-rank-complete, @eq:smod-power-family, @thm:smod-order-complete. Chapter 2: @def:dcsn-risk, @lem:dcsn-jensen, @thm:dcsn-rao-blackwell, @sec:dcsn-computing. P2: @thm:pest-lehmann-scheffe, @thm:mle-cramer-rao, @thm:sdist-normal-sample, @thm:boot-jackknife-bias. P1: @thm:cauchy-schwarz-expectation. P3: @thm:cexp-properties. N6: @thm:fub-tonelli, @thm:fub-fubini, @thm:ldiff-ftc, @thm:lsp-projection. N1: @cor:ps-uniqueness. D1: @thm:hockey-stick.
 
 Vectors are columns, and $a^{\mathsf T}$ is the transpose of $a$. For symmetric matrices $A \ge B$ means that $A - B$ is positive semidefinite. The matrix of the partial derivatives of a map $\psi$ is $\dot\psi$, with one row for each component of $\psi$. In this chapter $\pi$ is the number $3.14159\ldots$, and a prior density is $w$.
 

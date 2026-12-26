@@ -2,7 +2,7 @@
 title: A bound for all estimators
 ---
 
-An estimator with a bias can be better than the Cramér-Rao bound at some points, but it pays for this at others. For the mean of the error over a prior law there is a bound for all estimators.
+An estimator with a bias can have a mean squared error below the Cramér-Rao bound for unbiased estimators, even at every point. For $n$ exponential values with the mean $\beta$ the estimator $\frac{n}{n + 1} \bar X$ has the error $\frac{\beta^2}{n + 1}$, and the bound is $\frac{\beta^2}{n}$. For the mean of the error over a prior law there is a bound for all estimators.
 
 ## The inequality of van Trees
 
@@ -16,7 +16,7 @@ $$ \int_\alpha^\beta E_\theta (T - \psi(\theta))^2 \, w(\theta) \, d\theta \ge \
 :::
 
 ::: proof
-The denominator is finite, because $I$ is continuous on $[\alpha, \beta]$. It is positive, because $w$ is not constant and so $J(w) > 0$. Let the left side be finite, since otherwise nothing is to prove.
+The denominator is finite, because $I$ is continuous on $[\alpha, \beta]$. It is positive, since $J(w) > 0$: if $J(w) = 0$, then $w' = 0$ almost everywhere, also on $\{w = 0\}$, where $w$ has a minimum. Then $w$ would be constant. Let the left side be finite, since otherwise nothing is to prove.
 
 *Integrate over $\theta$.* Fix $x \in \mathcal{X}_0$. The function $\theta \mapsto p_\theta(x) w(\theta)$ is absolutely continuous on $[\alpha, \beta]$ and $0$ at both ends. The same is true after multiplication by $T(x) - \psi(\theta)$. So the integral of the derivative of the product is $0$ (@thm:ldiff-ftc):
 $$ \int_\alpha^\beta ( T(x) - \psi(\theta) ) \, \frac{\partial}{\partial\theta} ( p_\theta(x) w(\theta) ) \, d\theta = \int_\alpha^\beta \psi'(\theta) \, p_\theta(x) \, w(\theta) \, d\theta . $$ {#eq:unbi-parts}
@@ -30,7 +30,7 @@ $$ \int D^2 \, dQ = \int_\alpha^\beta \Big( I(\theta) + \frac{w'(\theta)^2}{w(\t
 So $T - \psi$ and $D$ are square integrable under $Q$, and their product is integrable. The function $\psi'$ is bounded on $[\alpha, \beta]$. So we may integrate @eq:unbi-parts over $x$ and change the order (@thm:fub-fubini). The result is $\int (T - \psi) D \, dQ = \int_\alpha^\beta \psi' \, w \, d\theta$. The square is at most $\int (T - \psi)^2 \, dQ \cdot \int D^2 \, dQ$, by the Cauchy-Schwarz inequality.
 :::
 
-This is the **van Trees inequality** [@vantrees1968]. It is like the Cramér-Rao bound, but the information and the slope are averaged, and the prior adds its own information. For $n$ independent observations replace $I$ by $nI$.
+This is the **van Trees inequality** [@vantrees1968, p. 72]. It is like the Cramér-Rao bound, but the information and the slope are averaged, and the prior adds its own information. For $n$ independent observations replace $I$ by $nI$.
 
 ::: example ex:unbi-cosine (The cosine prior)
 For $m > 0$ let $w(\theta) = \frac1m \cos^2 \frac{\pi \theta}{2m}$ on $[-m, m]$. Then $w' = -\frac{\pi}{m^2} \cos \frac{\pi\theta}{2m} \sin \frac{\pi\theta}{2m}$, and

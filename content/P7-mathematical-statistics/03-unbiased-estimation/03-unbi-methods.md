@@ -11,7 +11,7 @@ Let $X$ be the number of heads in $n$ tosses with the chance $p \in (0, 1)$. It 
 $$ E_p \, \eta(X) = \sum_{x=0}^n \eta(x) \binom{n}{x} p^x (1 - p)^{n - x} $$
 is a polynomial in $p$ of degree at most $n$. Conversely, for $m \le n$ the statistic $\binom{X}{m}/\binom{n}{m}$ has the mean $p^m$, because it is the share of the sets of $m$ tosses with only heads. So $\psi(p)$ has an unbiased estimator exactly if $\psi$ is a polynomial of degree at most $n$.
 
-- For $p(1 - p) = p - p^2$ the best unbiased estimator is $\frac{X}{n} - \frac{X(X - 1)}{n(n - 1)} = \frac{X(n - X)}{n(n - 1)}$. After $7$ heads in $10$ tosses it is $\frac{7 \cdot 3}{90} = 0.2333$.
+- For $n \ge 2$ and $p(1 - p) = p - p^2$ the best unbiased estimator is $\frac{X}{n} - \frac{X(X - 1)}{n(n - 1)} = \frac{X(n - X)}{n(n - 1)}$. After $7$ heads in $10$ tosses it is $\frac{7 \cdot 3}{90} = 0.2333$.
 - The mean waiting time $\frac1p$ for a head has no unbiased estimator: it is unbounded for $p \to 0$, and a polynomial is not.
 :::
 
@@ -55,12 +55,10 @@ has weights in proportion to $\sigma^{-2}$ and $\tau^{-2}$.
 ## A best estimator that is useless
 
 ::: example ex:unbi-useless (Three silent seconds)
-One second gives one count $X$ with the Poisson law of mean $\lambda$. We want the chance $e^{-3\lambda}$ that the next three seconds are silent. An unbiased estimator $\eta(X)$ must satisfy $\sum_x \eta(x) \frac{\lambda^x}{x!} = e^{\lambda} e^{-3\lambda} = e^{-2\lambda} = \sum_x (-2)^x \frac{\lambda^x}{x!}$ for all $\lambda > 0$. By @cor:ps-uniqueness
+One second gives one count $X$ with the Poisson law of mean $\lambda$. We want the chance $e^{-3\lambda}$ that the next three seconds are silent. An unbiased estimator $\eta(X)$ must satisfy $\sum_x \eta(x) \frac{\lambda^x}{x!} = e^{\lambda} e^{-3\lambda} = e^{-2\lambda} = \sum_x (-2)^x \frac{\lambda^x}{x!}$ for all $\lambda > 0$. As in @ex:unbi-integers the coefficients of the two power series agree. So
 $$ \eta(X) = (-2)^X $$ {#eq:unbi-useless}
 is the only one, so it is the best one. For the counts $0, 1, 2, 3$ it gives $1, -2, 4, -8$ as estimates of a chance.
 :::
-
-The estimate $e^{-3X}$ has a bias, but its values lie in $(0, 1]$ and decrease with the count.
 
 ::: check chk:unbi-methods
 1. Find the best unbiased estimator of $p^2$ from $7$ heads in $10$ tosses. Compare with $0.49$.
