@@ -4967,6 +4967,88 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: secure-pseudorandom-generator
+  term:
+    en: secure pseudorandom generator
+    vi: bộ sinh giả ngẫu nhiên an toàn
+  forms:
+    en: [secure pseudorandom generators]
+  home: C9/02-pseudorandomness/01-owfn-opening
+  prerequisites: [computational-indistinguishability, distinguisher, pseudorandom-generator]
+- id: one-way-function
+  term:
+    en: one-way function
+    vi: hàm một chiều
+  forms:
+    en: [one-way functions]
+  home: C9/02-pseudorandomness/02-owfn-one-way
+  prerequisites: [security-game, efficient-adversary, negligible-function]
+- id: one-way-permutation
+  term:
+    en: one-way permutation
+    vi: hoán vị một chiều
+  forms:
+    en: [one-way permutations]
+  home: C9/02-pseudorandomness/02-owfn-one-way
+  prerequisites: [one-way-function, permutation]
+- id: hard-core-bit
+  term:
+    en: hard-core bit
+    vi: bit lõi cứng
+  forms:
+    en: [hard-core bits]
+  home: C9/02-pseudorandomness/03-owfn-hard-core
+  prerequisites: [one-way-function, adversary-advantage]
+- id: next-bit-test
+  term:
+    en: next-bit test
+    vi: phép thử bit kế tiếp
+  home: C9/02-pseudorandomness/05-owfn-next-bit
+  prerequisites: [secure-pseudorandom-generator, hybrid-argument]
+- id: blum-blum-shub-generator
+  term:
+    en: Blum-Blum-Shub generator
+    vi: bộ sinh Blum-Blum-Shub
+  home: C9/02-pseudorandomness/05-owfn-next-bit
+  prerequisites: [secure-pseudorandom-generator, quadratic-residue, jacobi-symbol]
+- id: pseudorandom-function
+  term:
+    en: pseudorandom function
+    vi: hàm giả ngẫu nhiên
+  forms:
+    en: [pseudorandom functions]
+  home: C9/02-pseudorandomness/06-owfn-functions
+  prerequisites: [secure-pseudorandom-generator, distinguisher]
+- id: ggm-tree
+  term:
+    en: GGM tree
+    vi: cây GGM
+  home: C9/02-pseudorandomness/06-owfn-functions
+  prerequisites: [secure-pseudorandom-generator, pseudorandom-function]
+- id: pseudorandom-permutation
+  term:
+    en: pseudorandom permutation
+    vi: hoán vị giả ngẫu nhiên
+  forms:
+    en: [pseudorandom permutations, strong pseudorandom permutation]
+  home: C9/02-pseudorandomness/07-owfn-permutations
+  prerequisites: [pseudorandom-function, permutation]
+- id: prp-prf-switching
+  term:
+    en: switching lemma for permutations
+    vi: bổ đề chuyển đổi cho hoán vị
+  forms:
+    en: [switching lemma]
+  home: C9/02-pseudorandomness/07-owfn-permutations
+  prerequisites: [pseudorandom-permutation, pseudorandom-function]
+- id: feistel-network
+  term:
+    en: Feistel network
+    vi: mạng Feistel
+  forms:
+    en: [Feistel networks]
+  home: C9/02-pseudorandomness/07-owfn-permutations
+  prerequisites: [pseudorandom-permutation]
 - id: stream-cipher
   term:
     en: stream cipher
