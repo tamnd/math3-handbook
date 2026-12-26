@@ -12,7 +12,7 @@ NIST called for proposals on 20 December 2016 and received 82 submissions [@nist
 
 ## Where it goes
 
-Section 11.8 lists the work that NIST still does: FN-DSA from Falcon, HQC from codes, and the further signatures of the additional call. Each of them has its own proof of security and its own failure modes, so the method of this chapter applies to them: read the hard problem, the transform, and the sizes. The hybrid exchange of @sec:pqcs-next joins this chapter to the protocols of Chapter 8. The codes of @sec:pqcs-link-d5 lead back to D5.
+@sec:pqcs-next lists the work that NIST still does: FN-DSA from Falcon, HQC from codes, and the further signatures of the additional call. Each of them has its own proof of security and its own failure modes, so the method of this chapter applies to them: read the hard problem, the transform, and the sizes. Its hybrid exchange joins this chapter to the protocols of Chapter 8. The codes of @sec:pqcs-link-d5 lead back to D5.
 
 ## Other books
 

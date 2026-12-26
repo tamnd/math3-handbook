@@ -2,7 +2,7 @@
 title: Why now
 ---
 
-Every public-key scheme of Chapters 5 to 8 rests on one of two problems: to factor a large number, or to find a discrete logarithm in a group. Shor's algorithm solves both problems in polynomial time on a quantum computer of sufficient size [@shor1997]. Section 5.8 proves the classical half of the argument for factoring (@prop:rsac-order-factoring): the order of a random unit gives a factor. The quantum computer finds the order. Nobody knows when a machine of this size will exist, or if it will. Why, then, do keys change now?
+Every public-key scheme of Chapters 5 to 8 rests on one of two problems: to factor a large number, or to find a discrete logarithm in a group. Shor's algorithm solves both problems in polynomial time on a quantum computer of sufficient size [@shor1997]. @sec:rsac-factoring proves the classical half of the argument for factoring (@prop:rsac-order-factoring): the order of a random unit gives a factor. The quantum computer finds the order. Nobody knows when a machine of this size will exist, or if it will. Why, then, do keys change now?
 
 ## Record now, decrypt later
 
@@ -24,7 +24,7 @@ In December 2016 NIST asked the world for public-key schemes of this sort, and b
 | FIPS 204 [@fips204] | ML-DSA | signatures | module lattices | CRYSTALS-Dilithium |
 | FIPS 205 [@fips205] | SLH-DSA | signatures | hash functions | SPHINCS+ |
 
-The table lists the three standards. The names are short for the titles of the standards: the module-lattice-based key-encapsulation mechanism, the module-lattice-based digital signature algorithm, and the stateless hash-based digital signature algorithm. NIST says that they "can and should be put into use now", and that it will remove the quantum-vulnerable algorithms from its standards by 2035 [@nistpqc2026]. Section 11.8 gives the state of the other schemes in December 2026.
+The table lists the three standards. The names are short for the titles of the standards: the module-lattice-based key-encapsulation mechanism, the module-lattice-based digital signature algorithm, and the stateless hash-based digital signature algorithm. NIST says that they "can and should be put into use now", and that it will remove the quantum-vulnerable algorithms from its standards by 2035 [@nistpqc2026]. @sec:pqcs-next gives the state of the other schemes in December 2026.
 
 ## Five levels of strength
 
