@@ -38,7 +38,7 @@ Questions 3 and 4 use distances between any two towns, also when no road joins t
 @fig:gopt-five-answers shows one best answer for each question. The program of Section 1.9 finds them by complete search. The first three have a proof that fits in a few lines.
 
 ::: figure fig:gopt-five-answers {fig=c7-gopt-five-answers width=0.95}
-The five answers on the map. From left to right: the shortest way from A to G has 15 km. A cheapest network has 31 km. A best pairing has 18 km. A shortest tour has 38 km. The best split has the towns C, E, G and H on one side, drawn as squares, and the roads between the sides have 48 km together.
+The five answers on the map. A shortest way from A to G has 15 km. A cheapest network has 31 km. A best pairing has 18 km. A shortest tour has 38 km. The best split has the towns C, E, G and H on one side, drawn as squares, and the roads between the sides have 48 km together.
 :::
 
 *Route.* The way A, C, D, G has $6 + 5 + 4 = 15$ km. To enter G, a way uses the road DG or the road FG. In the first case it also has a way from A to D, and in the second case a way from A to F. Both have at least 11 km by the table, so the total is at least $\min(11 + 4, 11 + 6) = 15$.
