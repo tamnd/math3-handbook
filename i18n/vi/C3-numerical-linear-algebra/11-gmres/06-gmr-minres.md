@@ -1,7 +1,7 @@
 ---
 title: Các hệ đối xứng không xác định
 source: content/C3-numerical-linear-algebra/11-gmres/06-gmr-minres.md
-source_hash: "11136ac5"
+source_hash: "b1b35cc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phương pháp gradient liên hợp cần một ma trận đối xứng xác đ�
 
 Cho $A$ đối xứng. Khi đó $H_k = V_k^{\mathsf T} A V_k$ vừa đối xứng vừa Hessenberg, nên nó là ma trận ba đường chéo $T_k$ của quá trình Lanczos (@def:arn-lanczos). Hệ thức Arnoldi trở thành $A V_k = V_{k + 1} \tilde{T}_k$, trong đó $\tilde{T}_k$ là $T_k$ thêm hàng $\beta_k e_k^{\mathsf T}$. Mỗi cột của $\tilde{T}_k$ có nhiều nhất ba phần tử, nên sau các phép quay, ma trận tam giác $R_k$ chỉ có đường chéo của nó và hai đường chéo phía trên.
 
-::: definition def:gmr-minres (MINRES)
+::: definition def:gmr-minres (MINRES) {lean="none: an informal definition of an algorithm by reference to GMRES, the Lanczos process and an update in pseudocode"}
 **MINRES** là GMRES cho một ma trận đối xứng, được thực hiện với quá trình Lanczos thay cho Arnoldi và với phép cập nhật dưới đây.
 :::
 
@@ -35,7 +35,7 @@ Một bước tốn một phép nhân và khoảng $15 n$ phép toán, và MINRE
 
 Với $A$ đối xứng, @thm:gmr-diagonalizable đúng với $\kappa(X) = 1$, nên bài toán là xấp xỉ bằng đa thức trên các trị riêng. Cho chúng nằm trong $[-b, -a] \cup [a, b]$ với $0 < a < b$, và đặt $\kappa = b / a$. Viết $C_l$ cho đa thức Chebyshev bậc $l$ (@def:bap-chebyshev-t), vì $T_k$ là ma trận Lanczos.
 
-::: proposition prop:gmr-minres-intervals (MINRES trên hai khoảng)
+::: proposition prop:gmr-minres-intervals (MINRES trên hai khoảng) {lean="none: the bound needs the eigenvalue bound, thm:gmr-diagonalizable, and a polynomial of the Chebyshev problem on two intervals, and neither is stated here"}
 Nếu các trị riêng của ma trận đối xứng $A$ nằm trong $[-b, -a] \cup [a, b]$ thì
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{\lfloor k / 2 \rfloor} . $$ {#eq:gmr-two-intervals}
 :::

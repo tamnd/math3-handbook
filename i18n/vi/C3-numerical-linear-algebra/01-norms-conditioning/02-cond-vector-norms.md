@@ -1,7 +1,7 @@
 ---
 title: Chuẩn vectơ
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/02-cond-vector-norms.md
-source_hash: "a55c077c"
+source_hash: "c4f0ce94"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Một chuẩn trên $F^n$ là **tuyệt đối** nếu $\lVert\, |x| \,\rVert = 
 
 Các chuẩn $p$ có cả hai tính chất, và Bauer, Stoer và Witzgall đã chứng minh rằng hai tính chất này là một [@bauerstoerwitzgall1961]. Một dạng thứ ba của tính chất này, về ma trận đường chéo, là dạng mà các chương sau dùng.
 
-::: proposition prop:cond-absolute-monotone (Chuẩn tuyệt đối là đơn điệu)
+::: proposition prop:cond-absolute-monotone (Chuẩn tuyệt đối là đơn điệu) {lean="none: the step from absolute to monotone needs a convexity argument in each coordinate, and Mathlib has no absolute or monotone norms on F^n"}
 Với một chuẩn trên $F^n$, các điều sau là tương đương.
 
 1. Chuẩn là đơn điệu.

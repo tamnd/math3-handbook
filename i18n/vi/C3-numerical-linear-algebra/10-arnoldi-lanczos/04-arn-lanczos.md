@@ -1,7 +1,7 @@
 ---
 title: Quá trình Lanczos
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/04-arn-lanczos.md
-source_hash: "c04d37e7"
+source_hash: "0f101282"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với một ma trận đối xứng, quá trình Arnoldi đơn giản đi rất 
 
 ## Ba số hạng
 
-::: proposition prop:arn-lanczos-recurrence (Hệ thức truy hồi Lanczos)
+::: proposition prop:arn-lanczos-recurrence (Hệ thức truy hồi Lanczos) {lean="none: it follows from the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
 Cho $A$ đối xứng, và giả sử quá trình Arnoldi chạy $k$ bước mà không dừng. Khi đó $H_k$ là một ma trận ba đường chéo đối xứng $T_k$ với đường chéo $\alpha_j = h_{jj}$ và các phần tử $\beta_j = h_{j + 1, j} = h_{j, j + 1} > 0$ bên cạnh nó, và
 $$ \beta_j v_{j + 1} = A v_j - \alpha_j v_j - \beta_{j - 1} v_{j - 1} \qquad (1 \le j \le k) , $$ {#eq:arn-lanczos}
 với $\beta_0 v_0 = 0$.
@@ -60,7 +60,7 @@ Vậy tính trực chuẩn của các vectơ Lanczos nói rằng $\langle \pi_i,
 
 Viết $T_k = S \Theta S^{\mathsf T}$ với $\Theta = \operatorname{diag}(\theta_1, \dots, \theta_k)$ và $S$ trực giao, và cho $s_{1i}$ là phần tử đầu của cột $i$ của $S$. Các giá trị Ritz $\theta_i$ là các nghiệm của $\pi_k$, và đó là các nút của công thức Gauss của C1.
 
-::: theorem thm:arn-gauss-quadrature (Lanczos và cầu phương Gauss)
+::: theorem thm:arn-gauss-quadrature (Lanczos và cầu phương Gauss) {lean="none: the statement needs the spectral measure of A at v_1 and the Gauss rule for it, and Mathlib has no Gauss quadrature"}
 Cho $A$ đối xứng, và giả sử quá trình Lanczos chạy $k$ bước từ vectơ đơn vị $v_1$ với $\beta_1, \dots, \beta_{k - 1} > 0$. Khi đó với mọi đa thức $p$ bậc nhiều nhất $2k - 1$,
 $$ v_1^{\mathsf T} p(A) \, v_1 = e_1^{\mathsf T} p(T_k) \, e_1 = \sum_{i = 1}^{k} s_{1i}^{2} \, p(\theta_i) . $$ {#eq:arn-gauss}
 Vế phải là công thức Gauss với $k$ nút cho độ đo phổ @eq:arn-spectral-measure.
@@ -86,7 +86,7 @@ Cách nhìn này cho các ước lượng $e_1^{\mathsf T} f(T_k) e_1$ của cá
 
 Ma trận $T_k$ là $T_{k + 1}$ bỏ đi hàng và cột cuối. Vậy định lý đan xen Cauchy áp dụng được.
 
-::: proposition prop:arn-ritz-interlace (Các giá trị Ritz đan xen)
+::: proposition prop:arn-ritz-interlace (Các giá trị Ritz đan xen) {lean="none: the proof is the Cauchy interlacing theorem for T_k inside T_(k+1), and Mathlib has no interlacing theorem for the eigenvalues of symmetric matrices"}
 Cho $A$ đối xứng, và cho $\theta_1^{(k)} \ge \dots \ge \theta_k^{(k)}$ là các giá trị Ritz sau $k$ bước Lanczos. Nếu quá trình chạy $k + 1$ bước thì
 $$ \theta_1^{(k + 1)} \ge \theta_1^{(k)} \ge \theta_2^{(k + 1)} \ge \theta_2^{(k)} \ge \dots \ge \theta_k^{(k)} \ge \theta_{k + 1}^{(k + 1)} . $$
 :::

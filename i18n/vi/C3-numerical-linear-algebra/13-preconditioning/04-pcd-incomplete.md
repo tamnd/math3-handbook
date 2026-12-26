@@ -1,7 +1,7 @@
 ---
 title: Các phân tích không đầy đủ
 source: content/C3-numerical-linear-algebra/13-preconditioning/04-pcd-incomplete.md
-source_hash: "c247e37b"
+source_hash: "1f3990cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Với một ma trận đối xứng xác định dương tổng quát, một ph�
 $$ A = \begin{pmatrix} 3 & -2 & 0 & 2 \\ -2 & 3 & -2 & 0 \\ 0 & -2 & 3 & -2 \\ 2 & 0 & -2 & 3 \end{pmatrix} , $$ {#eq:pcd-breakdown}
 có các trị riêng $3 \pm 2 \sqrt{2} > 0$. IC(0) bỏ phần lấp đầy $4/3$ tại các vị trí $(2, 4)$ và $(4, 2)$, và các phần tử trụ của nó là $3$, $5/3$, $3/5$ và $-5$. Vậy $M = L U$ không xác định dương, và phép khai căn của IC(0) thất bại. Meijerink và van der Vorst đã tìm ra lớp ma trận mà ở đó điều này không thể xảy ra [@meijerink1977].
 
-::: theorem thm:pcd-meijerink (Meijerink và van der Vorst)
+::: theorem thm:pcd-meijerink (Meijerink và van der Vorst) {lean="none: the proof is an induction over the steps of incomplete elimination with the M-matrix facts of thm:cit-m-matrix, which are also not stated"}
 Cho $A$ là một ma trận M (@def:cit-m-matrix) và cho $\mathcal{S}$ chứa đường chéo. Khi đó phân tích LU không đầy đủ của $A$ trên $\mathcal{S}$ tồn tại, các phần tử trụ $u_{kk}$ của nó dương, và $L$ và $U$ là các ma trận M. Hơn nữa, $A = L U - R$ với $R \ge 0$ là một phép tách chính quy, nên $\rho((L U)^{-1} R) < 1$. Nếu $A$ đối xứng và $\mathcal{S}$ đối xứng thì IC trên $\mathcal{S}$ tồn tại.
 :::
 
@@ -62,7 +62,7 @@ Ma trận 5 điểm là một ma trận M (@prop:cit-five-point-m), nên IC(0) v
 
 Một cấu trúc thưa lớn hơn cho một $M$ tốt hơn với chi phí cao hơn. Cách cổ điển để mở rộng $\mathcal{S}$ là đếm xem mỗi phần tử lấp đầy gián tiếp đến mức nào.
 
-::: definition def:pcd-ilu-level (Mức lấp đầy)
+::: definition def:pcd-ilu-level (Mức lấp đầy) {lean="none: a definition through the steps of elimination, written as an update rule in pseudocode"}
 **Mức lấp đầy** $\operatorname{lev}_{ij}$ được định nghĩa như sau. Gán cho mỗi phần tử khác không và mỗi phần tử đường chéo của $A$ mức 0 và cho mọi vị trí khác mức $\infty$. Khi phép khử cập nhật $a_{ij}$ bằng $a_{ik} a_{kj}$, đặt $\operatorname{lev}_{ij} \leftarrow \min(\operatorname{lev}_{ij}, \operatorname{lev}_{ik} + \operatorname{lev}_{kj} + 1)$. ILU($p$) giữ các vị trí có mức không lớn hơn $p$.
 :::
 
@@ -93,7 +93,7 @@ Số bước GMRES để đạt $10^{-8}$ theo tỉ số lấp đầy. ILU(0), I
 
 @fig:pcd-kappa-h cho thấy $\kappa(M^{-1} A)$ trên lưới $m \times m$ với $m = 7, 15, 31, 63$. Không có bộ tiền điều kiện, $\kappa$ tăng khoảng 4 lần khi $h$ giảm một nửa, như $h^{-2}$. Với IC(0), các tỉ số là 3.24, 3.76 và 3.94, nên IC(0) làm giảm hằng số và giữ nguyên bậc $h^{-2}$. Với MIC, chúng xấp xỉ 2. Tại $m = 63$, $\kappa$ là 1659.38, 147.53 và 19.58. Gustafsson đã chứng minh bậc $h^{-1}$ với một thay đổi nhỏ của đường chéo.
 
-::: theorem thm:pcd-mic (Gustafsson)
+::: theorem thm:pcd-mic (Gustafsson) {lean="none: the statement has a constant independent of h over a family of grids and cites the proof in the literature, and the general case has a smooth coefficient that the text does not make precise"}
 Cho $A$ là ma trận 5 điểm của bài toán mẫu và $c > 0$ cố định. Cho $M$ là phân tích MIC của $A + c h^{2} \operatorname{diag}(A)$. Khi đó $\kappa(M^{-1} A) \le C h^{-1}$ với $C$ không phụ thuộc vào $h$. Tổng quát hơn, điều này đúng với các rời rạc hóa 5 điểm của $-\nabla \cdot (a \nabla u)$ với $a > 0$ trơn [@gustafsson1978].
 :::
 

@@ -12,7 +12,7 @@ The largest Ritz value is the largest eigenvalue of $T_k$. By the Courant-Fische
 $$ \theta_1 = \max_{y \in \mathcal{K}_k, \, y \ne 0} \frac{y^{\mathsf T} A y}{y^{\mathsf T} y} = \max_{\deg p \le k - 1} \frac{v_1^{\mathsf T} p(A) A \, p(A) v_1}{v_1^{\mathsf T} p(A)^{2} v_1} . $$ {#eq:arn-theta-max}
 Each polynomial $p$ gives a lower bound for $\theta_1$. The power method uses $p(t) = t^{k - 1}$. A Chebyshev polynomial does much better.
 
-::: theorem thm:arn-kaniel-paige (Kaniel and Paige)
+::: theorem thm:arn-kaniel-paige (Kaniel and Paige) {lean="none: the proof needs the Courant-Fischer characterization of the largest Ritz value over the Krylov space, and Mathlib has no minimax characterization of the eigenvalues"}
 Let $\lambda_2 > \lambda_n$. After $k$ Lanczos steps without breakdown,
 $$ 0 \le \lambda_1 - \theta_1 \le (\lambda_1 - \lambda_n) \left( \frac{\tan \phi_1}{C_{k - 1}(1 + 2 \gamma)} \right)^{2} , \qquad \gamma = \frac{\lambda_1 - \lambda_2}{\lambda_2 - \lambda_n} , $$ {#eq:arn-kaniel-paige}
 where $C_{k - 1} = T_{k - 1}$ is the Chebyshev polynomial of degree $k - 1$ (@def:bap-chebyshev-t), renamed because $T_k$ is the Lanczos matrix.

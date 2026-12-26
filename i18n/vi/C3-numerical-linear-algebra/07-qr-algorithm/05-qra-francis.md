@@ -1,7 +1,7 @@
 ---
 title: Dịch chuyển kép Francis
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/05-qra-francis.md
-source_hash: "65ef643d"
+source_hash: "1725d443"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Vậy $Q_1 Q_2$ nhân với $R_2 R_1$ là một phân tích QR của $M$, một 
 
 Việc lập $M$ tốn cỡ $n^{3}$ flop. Định lý Q ẩn tránh được việc đó: ta chỉ cần $Q e_1$, một bội của $M e_1$.
 
-::: definition def:qra-francis-step (Bước dịch chuyển kép Francis)
+::: definition def:qra-francis-step (Bước dịch chuyển kép Francis) {lean="none: a definition of an algorithm by reflections in pseudocode, and Mathlib has no Householder reflections in given coordinates"}
 Cho $H$ là ma trận Hessenberg trên thực không rút gọn, và $s$ và $t$ là số thực. Một bước **dịch chuyển kép Francis** tìm một phép phản xạ $P_1$ trong các tọa độ $1, 2, 3$ biến $M e_1$ của @eq:qra-first-column thành một bội của $e_1$, và lập $P_1 H P_1$. Sau đó nó áp dụng các phép phản xạ $P_2, \dots, P_{n - 2}$, với $P_k$ trong các tọa độ $k, k + 1, k + 2$, và một phép phản xạ $P_{n - 1}$ trong các tọa độ $n - 1, n$. Mỗi $P_k$ khử các phần tử của cột $k - 1$ nằm dưới đường chéo phụ dưới. Kết quả là $H'' = Z^{\mathsf T} H Z$ với $Z = P_1 \cdots P_{n - 1}$.
 :::
 
@@ -50,7 +50,7 @@ Một bước Francis trên một ma trận Hessenberg $6 \times 6$. Sau mỗi p
 
 Khi phép lặp chạy, các phần tử trên đường chéo phụ dưới trở nên không đáng kể, trước hết ở phía dưới. Ta đặt chúng bằng không và tách ma trận.
 
-::: proposition prop:qra-deflation (Phép hạ bậc)
+::: proposition prop:qra-deflation (Phép hạ bậc) {lean="none: the bound needs the 2-norm of a matrix with one nonzero entry and the bound of each entry by the 2-norm, and Mathlib has the matrix 2-norm only as a scoped instance without these facts"}
 Cho $H$ là ma trận Hessenberg trên với
 $$ \lvert h_{k + 1, k} \rvert \le u \bigl( \lvert h_{kk} \rvert + \lvert h_{k + 1, k + 1} \rvert \bigr) . $$ {#eq:qra-deflation-test}
 Gọi $\hat H$ là $H$ với $h_{k + 1, k}$ được thay bằng không. Khi đó $\hat H = H + E$ với $\lVert E \rVert_2 \le 2 u \lVert H \rVert_2$, và các trị riêng của $\hat H$ là các trị riêng của các khối đường chéo cấp $k$ và $n - k$ của nó.

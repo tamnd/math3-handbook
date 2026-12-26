@@ -1,7 +1,7 @@
 ---
 title: Bài toán đặt không chỉnh và chỉnh hóa
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "2110a07f"
+source_hash: "eb9888b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Nhiễu không có hướng ưu tiên, nên các hệ số $u_i^{\mathsf T} e$ c
 
 Với $i$ nhỏ, các hệ số $u_i^{\mathsf T} b$ giảm nhanh hơn $\sigma_i$, và các tỉ số giảm, nhỏ nhất tại $i = 17$. Các giá trị $\sigma_i$ cắt mức nhiễu tại $i = 29$. Từ đó trở đi, $u_i^{\mathsf T} b$ phần lớn là nhiễu, với trung vị $4.0 \cdot 10^{-4}$ trên $i > 30$, và các tỉ số tăng như $1/\sigma_i$. Hansen đặt tên cho tính chất của dữ liệu chính xác làm cho phần đầu hoạt động được [@hansen1990].
 
-::: definition def:svdc-picard (Điều kiện Picard rời rạc)
+::: definition def:svdc-picard (Điều kiện Picard rời rạc) {lean="none: an informal definition, since a decay on average above the noise level is not a mathematical condition"}
 Cho $A = U \Sigma V^{\mathsf T}$, và cho $b_{\mathrm{ex}} = A x_{\mathrm{ex}}$ là vế phải chính xác. Dữ liệu thỏa **điều kiện Picard rời rạc** nếu các hệ số $\lvert u_i^{\mathsf T} b_{\mathrm{ex}} \rvert$ giảm nhanh hơn các giá trị kỳ dị $\sigma_i$, tính trung bình, chừng nào $\sigma_i$ còn nằm trên mức nhiễu.
 :::
 
@@ -52,7 +52,7 @@ Bình phương của chuẩn trong @eq:svdc-stacked là $\lVert A x - b \rVert^{
 
 Vậy QR Householder của ma trận xếp chồng cỡ $(m + n) \times n$ tính được $x_\lambda$ mà không cần lập ra $A^{\mathsf T} A$ (@exr:svdc-stacked).
 
-::: theorem thm:svdc-filter (Tikhonov là một bộ lọc)
+::: theorem thm:svdc-filter (Tikhonov là một bộ lọc) {lean="none: the statement is written in the coefficients of a full SVD with its singular vectors, and Mathlib has no SVD of a rectangular matrix"}
 Cho $A = U \Sigma V^{\mathsf T}$ là một SVD với các giá trị kỳ dị $\sigma_1, \dots, \sigma_n$, $m \ge n$, và $\lambda > 0$. Khi đó $x_\lambda$ là nghiệm được lọc @eq:svdc-filtered với
 $$ \varphi_i = \frac{\sigma_i^{2}}{\sigma_i^{2} + \lambda^{2}} , $$ {#eq:svdc-tik-filter}
 trong đó số hạng bằng 0 khi $\sigma_i = 0$. Với $c_i = u_i^{\mathsf T} b$ và $b_\perp$ là phần của $b$ nằm ngoài không gian sinh bởi $u_1, \dots, u_n$,

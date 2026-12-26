@@ -1,7 +1,7 @@
 ---
 title: Gram-Schmidt trong dấu phẩy động
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/05-qrl-gram-schmidt.md
-source_hash: "e28b5a59"
+source_hash: "8c159f88"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Nó tốn $4 m n^{2}$ flop. Trong số học chính xác, lượt thứ hai tìm
 
 Phân tích Gram-Schmidt cải biên dựa trên một nhận xét của Björck và Paige [@bjorckpaige1992]. Đặt một khối số 0 cỡ $n \times n$ lên trên $A$ và chạy QR Householder trên kết quả.
 
-::: theorem thm:qrl-mgs-householder (Gram-Schmidt cải biên như QR Householder)
+::: theorem thm:qrl-mgs-householder (Gram-Schmidt cải biên như QR Householder) {lean="none: the statement compares the runs of two algorithms in pseudocode step by step, and Mathlib has neither of them"}
 Cho $A \in \mathbb{R}^{m \times n}$ có các cột độc lập, và cho @alg:qrl-mgs cho ra $Q = [q_1 \cdots q_n]$ và $R$. Chạy @alg:qrl-householder-qr, với $\alpha = -\lVert x \rVert_2$ khi $x_1 = 0$, trên
 $$ \tilde{A} = \begin{bmatrix} 0_{n \times n} \\ A \end{bmatrix} \in \mathbb{R}^{(n + m) \times n} . $$ {#eq:qrl-padded}
 Khi đó, trong số học chính xác, bước $k$ dùng $\beta_k = 1$ và vectơ $v_k = \begin{bmatrix} e_k \\ q_k \end{bmatrix}$ có độ dài $n + m$, và thừa số tam giác là $-R$.
@@ -65,7 +65,7 @@ Vậy $\hat{R}$ của Gram-Schmidt cải biên ổn định ngược, theo @thm:
 
 ## Những gì đã biết
 
-::: theorem thm:qrl-mgs-orthogonality (Sự mất tính trực giao của Gram-Schmidt)
+::: theorem thm:qrl-mgs-orthogonality (Sự mất tính trực giao của Gram-Schmidt) {lean="none: the rounding model is an assumption about the hardware, as in A2, and the constants are only quoted from the literature"}
 Cho $A \in \mathbb{R}^{m \times n}$ có hạng cột đầy đủ và $\kappa = \kappa_2(A)$, và cho $c_1$ và $c_2$ là các hằng số chỉ phụ thuộc vào $m$ và $n$. Theo @eq:bks-model:
 1. Nếu $c_1 u \kappa < 1$, Gram-Schmidt cải biên tính được $\hat{Q}$ với $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa / (1 - c_1 u \kappa)$ [@bjorck1967; @bjorckpaige1992].
 2. Nếu $c_1 u \kappa^{2} < 1$, Gram-Schmidt cổ điển tính được $\hat{Q}$ với $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa^{2}$ [@giraud2005].

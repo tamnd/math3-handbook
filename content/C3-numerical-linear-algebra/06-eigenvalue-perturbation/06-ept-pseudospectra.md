@@ -12,7 +12,7 @@ The matrix $(z I - A)^{-1}$ is the resolvent of $A$ at $z$. At the eigenvalues w
 Let $\varepsilon > 0$. The **pseudospectrum** $\Lambda_\varepsilon(A)$, or $\varepsilon$-pseudospectrum, is the set of $z \in \mathbb{C}$ with $\lVert (z I - A)^{-1} \rVert > 1 / \varepsilon$.
 :::
 
-::: theorem thm:ept-pseudospectra (Three equivalent definitions)
+::: theorem thm:ept-pseudospectra (Three equivalent definitions) {lean="none: the second set needs the smallest singular value of zI - A and the third the 2-norm of the perturbation, and Mathlib has no ordered singular values"}
 For $\varepsilon > 0$ the following sets are equal:
 
 1. $\Lambda_\varepsilon(A) = \{ z : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$;
@@ -30,7 +30,7 @@ Conversely, let $\sigma = \sigma_{\min}(z I - A) < \varepsilon$ with $(z I - A) 
 
 The smallest singular triple of $z I - A$ gives the smallest perturbation that makes $z$ an eigenvalue, of rank one. The sets are open, and each component contains an eigenvalue (@exr:ept-pseudospectra-components).
 
-::: proposition prop:ept-normal-pseudospectra (Pseudospectra of normal matrices)
+::: proposition prop:ept-normal-pseudospectra (Pseudospectra of normal matrices) {lean="none: the second and third parts need the 2-norm of the resolvent through an eigenbasis and the condition number of V in the 2-norm, and Mathlib has no such bound"}
 For every $A$, $\Lambda_\varepsilon(A)$ contains the union of the open discs of radius $\varepsilon$ about the eigenvalues. If $A$ is normal, it equals this union. If $A = V \Lambda V^{-1}$, it lies in the union of the discs of radius $\varepsilon \kappa(V)$.
 :::
 

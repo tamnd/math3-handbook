@@ -1,7 +1,7 @@
 ---
 title: Cây khử
 source: content/C3-numerical-linear-algebra/08-sparse-direct/04-spm-etree.md
-source_hash: "6df5c377"
+source_hash: "8b801bd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các cây khử của lưới $3 \times 3$ theo hai thứ tự. (a) Theo thứ t
 
 ## Cấu trúc của các hàng
 
-::: lemma lem:spm-etree-climb (Leo lên cây)
+::: lemma lem:spm-etree-climb (Leo lên cây) {lean="none: the statement is about the structure of L with no cancellation, the assumption of thm:spm-fill-path, which the text leaves informal"}
 Cho $i > j$ với $l_{ij} \ne 0$, và cho $p = \operatorname{parent}(j)$. Khi đó $p \le i$, và nếu $p < i$ thì $l_{ip} \ne 0$.
 :::
 
@@ -34,7 +34,7 @@ Cho $i > j$ với $l_{ij} \ne 0$, và cho $p = \operatorname{parent}(j)$. Khi đ
 $p \le i$ theo định nghĩa của cha. Cho $p < i$. Cả $i$ và $p$ đều là đỉnh kề của $j$ trong $G_{j-1}$, nên bước $j$ nối chúng với nhau. Các bước $j + 1, \dots, p - 1$ không bỏ cạnh nào giữa $i$ và $p$. Vậy $\{i, p\}$ là một cạnh của $G_{p-1}$, nghĩa là $l_{ip} \ne 0$.
 :::
 
-::: corollary cor:spm-etree-ancestor (Các phần tử khác không nằm trên đường đi lên)
+::: corollary cor:spm-etree-ancestor (Các phần tử khác không nằm trên đường đi lên) {lean="none: it follows from lem:spm-etree-climb, which is also not stated"}
 Nếu $l_{ij} \ne 0$ với $i > j$, thì $i$ là một tổ tiên của $j$.
 :::
 
@@ -42,7 +42,7 @@ Nếu $l_{ij} \ne 0$ với $i > j$, thì $i$ là một tổ tiên của $j$.
 Cho $p_0 = j$ và $p_{s+1} = \operatorname{parent}(p_s)$. Theo @lem:spm-etree-climb, chừng nào $p_s < i$ ta có $l_{i p_s} \ne 0$ và $p_{s+1} \le i$. Các số $p_s$ tăng và luôn không lớn hơn $i$, nên chúng tới được $i$.
 :::
 
-::: theorem thm:spm-etree-rows (Các hàng của L là các cây con)
+::: theorem thm:spm-etree-rows (Các hàng của L là các cây con) {lean="none: the proof uses the fill path theorem and the climbing lemma, thm:spm-fill-path and lem:spm-etree-climb, which are also not stated"}
 Cho $i$ là một hàng. Các cột $j \le i$ với $l_{ij} \ne 0$ là $i$ và các đỉnh trên các đường đi trong cây khử từ mỗi $k < i$ với $a_{ik} \ne 0$ lên tới $i$. Chúng tạo thành một cây con có gốc $i$.
 :::
 
@@ -95,7 +95,7 @@ Thời gian là $O(\operatorname{nnz}(A) \log n)$, và trong thực tế nó g�
 
 Một chương trình Cholesky thưa chạy theo hai giai đoạn. **Phân tích ký hiệu** tìm cấu trúc của $L$ từ mẫu của $A$, và cấp phát bộ nhớ. Sau đó phép phân tích số tính các giá trị. Với nhiều hệ có cùng một mẫu, giai đoạn ký hiệu chỉ chạy một lần.
 
-::: proposition prop:spm-symbolic (Các cột từ các con)
+::: proposition prop:spm-symbolic (Các cột từ các con) {lean="none: the structure of L is the symbolic structure with no cancellation, which the text leaves informal, and the count of operations has no model in Lean"}
 Với mỗi cột $j$, cấu trúc của cột $j$ của $L$ bên dưới đường chéo là
 
 $$\{ i > j : a_{ij} \ne 0 \} \cup \bigcup_{c :\, \operatorname{parent}(c) = j} \{ i > j : l_{ic} \ne 0 \}.$$

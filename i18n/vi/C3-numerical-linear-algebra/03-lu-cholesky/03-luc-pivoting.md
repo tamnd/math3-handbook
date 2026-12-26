@@ -1,7 +1,7 @@
 ---
 title: Chọn trụ một phần, kiểu quân xe và toàn phần
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/03-luc-pivoting.md
-source_hash: "209744fc"
+source_hash: "485ea67b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Với chọn trụ kiểu quân xe, trường hợp xấu nhất nằm giữa ha
 
 ## Sự tăng trưởng trong thực tế
 
-::: proposition prop:luc-growth-order (Sự tăng trưởng của ba chiến lược)
+::: proposition prop:luc-growth-order (Sự tăng trưởng của ba chiến lược) {lean="none: the bounds for complete and rook pivoting rest on analyses that the text quotes without proof, and Mathlib has no elimination with pivoting"}
 Với mọi ma trận và mọi $k$, các hệ số nhân của cả ba chiến lược thỏa $\lvert l_{ik} \rvert \le 1$, nên khối đang xử lý nhiều nhất nhân đôi phần tử lớn nhất của nó ở mỗi bước và $\rho_n \le 2^{n - 1}$. Chọn trụ toàn phần thỏa @eq:luc-complete-bound, và chọn trụ kiểu quân xe thỏa $\rho_n \le 1.5 \, n^{\frac{3}{4} \ln n}$.
 :::
 

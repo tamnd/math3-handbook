@@ -8,7 +8,7 @@ Conjugate gradients needs a symmetric positive definite matrix. For a symmetric 
 
 Let $A$ be symmetric. Then $H_k = V_k^{\mathsf T} A V_k$ is symmetric and Hessenberg, so it is the tridiagonal matrix $T_k$ of the Lanczos process (@def:arn-lanczos). The Arnoldi relation becomes $A V_k = V_{k + 1} \tilde{T}_k$, where $\tilde{T}_k$ is $T_k$ with the row $\beta_k e_k^{\mathsf T}$ added. Each column of $\tilde{T}_k$ has at most three entries, so after the rotations the triangular $R_k$ has only its diagonal and two diagonals above it.
 
-::: definition def:gmr-minres (MINRES)
+::: definition def:gmr-minres (MINRES) {lean="none: an informal definition of an algorithm by reference to GMRES, the Lanczos process and an update in pseudocode"}
 **MINRES** is GMRES for a symmetric matrix, carried out with the Lanczos process in place of Arnoldi and with the update below.
 :::
 
@@ -31,7 +31,7 @@ A step costs one product and about $15 n$ operations, and MINRES stores a few ve
 
 For symmetric $A$, @thm:gmr-diagonalizable holds with $\kappa(X) = 1$, so the problem is the polynomial approximation on the eigenvalues. Let them lie in $[-b, -a] \cup [a, b]$ with $0 < a < b$, and let $\kappa = b / a$. Write $C_l$ for the Chebyshev polynomial of degree $l$ (@def:bap-chebyshev-t), since $T_k$ is the Lanczos matrix.
 
-::: proposition prop:gmr-minres-intervals (MINRES on two intervals)
+::: proposition prop:gmr-minres-intervals (MINRES on two intervals) {lean="none: the bound needs the eigenvalue bound, thm:gmr-diagonalizable, and a polynomial of the Chebyshev problem on two intervals, and neither is stated here"}
 If the eigenvalues of the symmetric $A$ lie in $[-b, -a] \cup [a, b]$, then
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{\lfloor k / 2 \rfloor} . $$ {#eq:gmr-two-intervals}
 :::

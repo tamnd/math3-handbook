@@ -22,7 +22,7 @@ The program `MinDegree` of the package keeps the elimination graph with a set of
 
 Example: take the graph of @fig:spm-graph. The vertices 1 and 5 have degree 3, the others degree 2. The rule takes 2 and joins 1 and 3, then takes 3 and joins 1 and 4. Then 4 has the neighbours 1 and 5, which are already joined. The rule continues with 1, 5, 6, 7, 8. The order $2, 3, 4, 1, 5, 6, 7, 8$ has 4 fill edges, and $L$ has 21 nonzeros, against 24 in the natural order.
 
-::: proposition prop:spm-arrow (The arrow matrix)
+::: proposition prop:spm-arrow (The arrow matrix) {lean="none: the counts of fill assume no cancellation, and the statement about minimum degree is about an algorithm in pseudocode"}
 Let $A$ be symmetric positive definite of order $n \ge 3$, with nonzeros on the diagonal and in one row and column, and zeros elsewhere. If the dense row and column come first, $L$ is full, with $(n - 1)(n - 2)/2$ fill entries. If they come last, $L$ has the $2n - 1$ nonzeros of the lower triangle of $A$ and no fill. Minimum degree gives an order without fill.
 :::
 

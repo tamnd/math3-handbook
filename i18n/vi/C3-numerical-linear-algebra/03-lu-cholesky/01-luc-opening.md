@@ -1,7 +1,7 @@
 ---
 title: Một ma trận tăng trưởng
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/01-luc-opening.md
-source_hash: "5d3a4ce0"
+source_hash: "744d3091"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ta gọi nó là ma trận Wilkinson, theo tên tác giả đã dùng nó để 
 
 ## Các nhân tử
 
-::: theorem thm:luc-wilkinson-matrix (Ma trận Wilkinson)
+::: theorem thm:luc-wilkinson-matrix (Ma trận Wilkinson) {lean="none: the statement is about the run of elimination with partial pivoting on a matrix of every order, and Mathlib has no Gaussian elimination with pivoting"}
 Phép khử với chọn trụ một phần trên $W_n$ không đổi chỗ hàng nào. Nó cho $W_n = LU$, trong đó $L$ có 1 trên đường chéo và $-1$ bên dưới, còn $U$ là ma trận đơn vị trừ cột cuối, cột này là $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$. Vậy hệ số tăng trưởng là $\rho_n = 2^{n - 1}$. Nghịch đảo $V = W_n^{-1}$ có các phần tử
 $$ v_{ii} = \tfrac{1}{2} , \quad v_{ij} = -2^{i - j - 1} \ (i < j < n) , \quad v_{in} = -2^{i - n} \ (i < n) , \quad v_{nj} = 2^{-j} \ (j < n) , \quad v_{nn} = 2^{1 - n} , $$
 và 0 ở những chỗ khác. Do đó $\lVert W_n \rVert_\infty = n$, $\lVert W_n^{-1} \rVert_\infty = 1$ và $\kappa_\infty(W_n) = n$.

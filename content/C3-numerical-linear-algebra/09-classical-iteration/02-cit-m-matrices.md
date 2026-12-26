@@ -8,7 +8,7 @@ The 5-point matrix has a positive diagonal, entries $\le 0$ off the diagonal, an
 
 The Perron-Frobenius theorem of A2 (@thm:man-perron-frobenius) is for irreducible matrices. We need three weaker facts for all nonnegative matrices.
 
-::: lemma lem:cit-nonnegative (Nonnegative matrices)
+::: lemma lem:cit-nonnegative (Nonnegative matrices) {lean="none: the three parts are the theorem of Perron and Frobenius for nonnegative matrices and its consequences, and Mathlib has no Perron-Frobenius theorem"}
 Let $B \ge 0$ be a square matrix.
 
 1. $\rho(B)$ is an eigenvalue of $B$ with an eigenvector $v \ge 0$, $v \ne 0$.
@@ -32,7 +32,7 @@ A real square matrix $A$ is a **Z-matrix** if $a_{ij} \le 0$ for all $i \ne j$. 
 
 Every M-matrix is a Z-matrix. The 5-point matrix is $4I - B$, where $B$ has a 1 for each pair of neighbours, and $\rho(B) = 4 \cos \pi h < 4$ by @eq:cit-jacobi-eig. So it is an M-matrix.
 
-::: theorem thm:cit-m-matrix (Three forms of an M-matrix)
+::: theorem thm:cit-m-matrix (Three forms of an M-matrix) {lean="none: the proof uses the Perron-Frobenius facts of lem:cit-nonnegative, which Mathlib does not have, and they are also not stated here"}
 For a Z-matrix $A$, the following are equivalent.
 
 1. $A$ is an M-matrix.
@@ -52,7 +52,7 @@ Condition 3 is the easiest to check. For a Z-matrix with a positive diagonal and
 
 Condition 2 is a discrete maximum principle: if $Au = f$ and $f \ge 0$, then $u \ge 0$. For the Poisson equation, a nonnegative source gives a nonnegative solution.
 
-::: proposition prop:cit-five-point-m (The 5-point matrix)
+::: proposition prop:cit-five-point-m (The 5-point matrix) {lean="none: the proof needs the M-matrix test of thm:cit-m-matrix and the irreducibility of the 5-point matrix, and neither is stated here"}
 The 5-point matrix of the $m \times m$ grid is an M-matrix, and every entry of its inverse is positive.
 :::
 

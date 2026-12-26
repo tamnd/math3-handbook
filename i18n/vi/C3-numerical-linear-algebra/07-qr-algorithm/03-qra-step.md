@@ -1,7 +1,7 @@
 ---
 title: Bước QR trên một ma trận Hessenberg
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/03-qra-step.md
-source_hash: "4e0d0e2d"
+source_hash: "a94780a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phép quay $G_k^{\mathsf T}$ khử phần tử $(k + 1, k)$ dựa vào phần t�
 
 ## Chi phí
 
-::: proposition prop:qra-step-cost (Chi phí của một bước QR)
+::: proposition prop:qra-step-cost (Chi phí của một bước QR) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 Cho $H$ là ma trận Hessenberg trên cấp $n$. Bước @eq:qra-step tốn $6 n^{2} + O(n)$ flop, và việc cập nhật một ma trận $Z \leftarrow Z Q$ có $n$ hàng tốn thêm $6 n^{2}$. Ma trận $H'$ là Hessenberg trên. Nếu $H$ là ma trận ba đường chéo đối xứng thì $H'$ cũng vậy, và bước này tốn $O(n)$ flop.
 :::
 
@@ -42,7 +42,7 @@ Một dịch chuyển chính xác tách ma trận trong một bước. Cho $H$ k
 
 ## Định lý Q ẩn
 
-::: theorem thm:qra-implicit-q (Định lý Q ẩn)
+::: theorem thm:qra-implicit-q (Định lý Q ẩn) {lean="none: the proof builds the columns of Q one at a time from a Krylov sequence, and Mathlib has no Krylov matrices and no uniqueness of the QR factorization"}
 Cho $Q$ và $V$ trực giao, và cho $H = Q^{\mathsf T} A Q$ và $G = V^{\mathsf T} A V$ là Hessenberg trên. Cho $H$ không rút gọn và $Q e_1 = V e_1$. Khi đó $V = Q D$ với một ma trận chéo $D$ có các phần tử $\pm 1$, và $G = D H D$. Nói riêng, $\lvert g_{j + 1, j} \rvert = \lvert h_{j + 1, j} \rvert$ với mọi $j$.
 :::
 

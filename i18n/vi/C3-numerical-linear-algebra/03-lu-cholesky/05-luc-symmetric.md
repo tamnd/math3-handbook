@@ -1,7 +1,7 @@
 ---
 title: Các ma trận đối xứng
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/05-luc-symmetric.md
-source_hash: "f8e8ee5b"
+source_hash: "c84c99b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một **phân tích LDLᵀ** của một ma trận đối xứng $A$ là $P A P^
 
 Khi mọi khối đều có cấp 1 và $P = I$, đây là phép phân tích $A = L D L^{\mathsf T}$ của A1 (@eq:ldlt) với một $D$ đường chéo.
 
-::: proposition prop:luc-ldlt-exists (LDLᵀ không chọn trụ)
+::: proposition prop:luc-ldlt-exists (LDLᵀ không chọn trụ) {lean="none: Mathlib has the LDL decomposition only for positive definite matrices, and the case of invertible leading blocks needs elimination without pivoting"}
 Cho $A$ đối xứng cấp $n$, và cho các khối đầu $A_k$ cấp $k$ của nó khả nghịch với $k = 1, \dots, n - 1$. Khi đó $A = L D L^{\mathsf T}$ với $L$ tam giác dưới đơn vị và $D$ đường chéo, và $d_k = \det A_k / \det A_{k - 1}$, với $\det A_0 = 1$.
 :::
 
@@ -50,7 +50,7 @@ Hàm `BunchKaufman` thực hiện lựa chọn này rồi khử một hoặc hai
 
 Một phần tử trụ cấp 1 với các phần tử $a_{ik}$ bên dưới nó thay khối đang xử lý bằng phần bù Schur của nó, $a_{ij} \leftarrow a_{ij} - a_{ik} a_{kj} / a_{kk}$. Một phần tử trụ $E$ cấp 2 với khối $C$ gồm hai cột bên dưới nó thay khối đang xử lý bằng $A_{22} - C E^{-1} C^{\mathsf T}$, lại là một phần bù Schur. Hệ số tăng trưởng $\rho_n$ là tỉ số giữa phần tử lớn nhất của mọi khối này và phần tử lớn nhất của $A$, như trong C1.
 
-::: theorem thm:luc-bunch-kaufman-growth (Sự tăng trưởng của chọn trụ Bunch-Kaufman)
+::: theorem thm:luc-bunch-kaufman-growth (Sự tăng trưởng của chọn trụ Bunch-Kaufman) {lean="none: the bound is about the whole run of the pivoting algorithm, and Mathlib has no symmetric elimination with pivoting"}
 Cho $A$ đối xứng và khả nghịch. Khi đó mọi phần tử trụ mà chọn trụ Bunch-Kaufman chọn đều khả nghịch, và
 $$ \rho_n \le \Bigl( 1 + \frac{1}{\alpha} \Bigr)^{n - 1} \approx 2.56^{\, n - 1} . $$ {#eq:luc-bk-growth}
 :::

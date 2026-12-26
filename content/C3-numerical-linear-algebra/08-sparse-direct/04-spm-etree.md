@@ -22,7 +22,7 @@ The elimination trees of the $3 \times 3$ grid in two orders. (a) In the natural
 
 ## The structure of the rows
 
-::: lemma lem:spm-etree-climb (Climbing the tree)
+::: lemma lem:spm-etree-climb (Climbing the tree) {lean="none: the statement is about the structure of L with no cancellation, the assumption of thm:spm-fill-path, which the text leaves informal"}
 Let $i > j$ with $l_{ij} \ne 0$, and let $p = \operatorname{parent}(j)$. Then $p \le i$, and if $p < i$ then $l_{ip} \ne 0$.
 :::
 
@@ -30,7 +30,7 @@ Let $i > j$ with $l_{ij} \ne 0$, and let $p = \operatorname{parent}(j)$. Then $p
 $p \le i$ by the definition of the parent. Let $p < i$. Both $i$ and $p$ are neighbours of $j$ in $G_{j-1}$, so step $j$ joins them. The steps $j + 1, \dots, p - 1$ remove no edge between $i$ and $p$. So $\{i, p\}$ is an edge of $G_{p-1}$, which means $l_{ip} \ne 0$.
 :::
 
-::: corollary cor:spm-etree-ancestor (Nonzeros lie on the way up)
+::: corollary cor:spm-etree-ancestor (Nonzeros lie on the way up) {lean="none: it follows from lem:spm-etree-climb, which is also not stated"}
 If $l_{ij} \ne 0$ for $i > j$, then $i$ is an ancestor of $j$.
 :::
 
@@ -38,7 +38,7 @@ If $l_{ij} \ne 0$ for $i > j$, then $i$ is an ancestor of $j$.
 Let $p_0 = j$ and $p_{s+1} = \operatorname{parent}(p_s)$. By @lem:spm-etree-climb, while $p_s < i$ we have $l_{i p_s} \ne 0$ and $p_{s+1} \le i$. The numbers $p_s$ increase and stay at most $i$, so they reach $i$.
 :::
 
-::: theorem thm:spm-etree-rows (The rows of L are subtrees)
+::: theorem thm:spm-etree-rows (The rows of L are subtrees) {lean="none: the proof uses the fill path theorem and the climbing lemma, thm:spm-fill-path and lem:spm-etree-climb, which are also not stated"}
 Let $i$ be a row. The columns $j \le i$ with $l_{ij} \ne 0$ are $i$ and the vertices on the paths in the elimination tree from each $k < i$ with $a_{ik} \ne 0$ up to $i$. They form a subtree with the root $i$.
 :::
 
@@ -91,7 +91,7 @@ The time is $O(\operatorname{nnz}(A) \log n)$, and in practice it is close to $\
 
 A sparse Cholesky program runs in two phases. The **symbolic factorization** finds the structure of $L$ from the pattern of $A$, and allocates the storage. The numeric factorization then computes the values. For many systems with one pattern, the symbolic phase runs once.
 
-::: proposition prop:spm-symbolic (Columns from the children)
+::: proposition prop:spm-symbolic (Columns from the children) {lean="none: the structure of L is the symbolic structure with no cancellation, which the text leaves informal, and the count of operations has no model in Lean"}
 For each column $j$, the structure of column $j$ of $L$ below the diagonal is
 
 $$\{ i > j : a_{ij} \ne 0 \} \cup \bigcup_{c :\, \operatorname{parent}(c) = j} \{ i > j : l_{ic} \ne 0 \}.$$

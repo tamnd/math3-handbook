@@ -16,7 +16,7 @@ The reflection that acts on rows $2, \dots, n$ instead zeroes column 1 below row
 
 The **Hessenberg reduction** applies this idea column by column.
 
-::: theorem thm:qra-hessenberg-reduction (Hessenberg reduction)
+::: theorem thm:qra-hessenberg-reduction (Hessenberg reduction) {lean="none: the statement is about a sequence of Householder reflections and counts flops and rounding errors, and the book has no model of the cost or of floating point in Lean"}
 Let $A$ be a real $n \times n$ matrix. For $k = 1, \dots, n - 2$ let $P_k$ be the Householder reflection in the coordinates $k + 1, \dots, n$ that zeroes the entries $k + 2, \dots, n$ of column $k$ of $P_{k - 1} \cdots P_1 A P_1 \cdots P_{k - 1}$. Then
 $$ H = Q^{\mathsf T} A Q , \qquad Q = P_1 P_2 \cdots P_{n - 2} , $$ {#eq:qra-hessenberg}
 is upper Hessenberg. The reduction costs $10 n^{3} / 3 + O(n^{2})$ flops, and forming $Q$ costs $4 n^{3} / 3$ more. If $A$ is symmetric, $H$ is symmetric tridiagonal and the reduction costs $4 n^{3} / 3 + O(n^{2})$ flops. In floating point arithmetic the computed $\hat H$ satisfies $\hat H = Q_0^{\mathsf T} (A + E) Q_0$ for an exactly orthogonal $Q_0$ and $\lVert E \rVert_F \le c n^{2} u \lVert A \rVert_F$, with a modest constant $c$.

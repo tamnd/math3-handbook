@@ -31,7 +31,7 @@ Non-example: the incomplete factorizations of @sec:pcd-incomplete are not spectr
 
 The cheapest preconditioner is a diagonal $M = D$. For PCG, $D^{-1/2} A D^{-1/2}$ plays the part of $\hat{A}$. When $D = \operatorname{diag}(A)$ this is the Jacobi scaling, and it gives a matrix with unit diagonal. On the model problem it changes nothing, since the diagonal is constant (@pit:itm-jacobi-constant). On a badly scaled matrix it can change everything. Van der Sluis proved that no other diagonal does much better [@vandersluis1969].
 
-::: theorem thm:pcd-van-der-sluis (Van der Sluis)
+::: theorem thm:pcd-van-der-sluis (Van der Sluis) {lean="none: the proof bounds the extreme eigenvalues of the scaled matrix by the number of nonzero entries in a row, and Mathlib has no minimax characterization of the eigenvalues"}
 Let $A$ be symmetric positive definite with at most $q$ nonzero entries in each row, and $D = \operatorname{diag}(A)$. Then
 $$ \kappa ( D^{-1/2} A D^{-1/2} ) \le q \min_{E} \kappa ( E A E ) , $$ {#eq:pcd-van-der-sluis}
 where $E$ runs over the positive diagonal matrices.

@@ -66,7 +66,7 @@ The inequality $P(y) \le T_k(y)$ for $y \ge 1$ is the zeroth derivative case of 
 
 ## The bound for CG
 
-::: corollary cor:cgm-kappa-bound (The Chebyshev bound for CG)
+::: corollary cor:cgm-kappa-bound (The Chebyshev bound for CG) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm and an orthonormal eigenbasis, and the CG iteration is not modelled in Lean; the value of the Chebyshev problem is thm:cgm-chebyshev-minmax"}
 Let $A$ be symmetric positive definite with the extreme eigenvalues $\lambda_1$ and $\lambda_n$, $\kappa = \lambda_n / \lambda_1 > 1$, and $\sigma$ as in @eq:cgm-sigma. Then
 $$ \lVert e_k \rVert_A \le \frac{2}{\sigma^{k} + \sigma^{-k}} \lVert e_0 \rVert_A \le 2 \sigma^{k} \lVert e_0 \rVert_A . $$ {#eq:cgm-bound}
 :::

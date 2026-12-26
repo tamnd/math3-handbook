@@ -30,7 +30,7 @@ The Frobenius norm is unitarily invariant, and $D$ and $N$ have their nonzero en
 $$ \operatorname{dep}(A)^{2} = \lVert A \rVert_F^{2} - \sum_{i = 1}^{n} \lvert \lambda_i \rvert^{2} , $$ {#eq:ept-dep}
 which does not depend on the Schur form. For the rows $(1, c)$ and $(0, 2)$ it gives $\lvert c \rvert$, and for $J_n$ it gives $\sqrt{n - 1}$.
 
-::: theorem thm:ept-henrici (Henrici)
+::: theorem thm:ept-henrici (Henrici) {lean="none: the bound compares the eigenvalues of A + E with those of A through a Schur form and the inverse of a triangular matrix with a nilpotent part, and Mathlib has no such perturbation bound"}
 Let $A = Q (D + N) Q^{*}$ be a Schur form, let $\nu \ge \lVert N \rVert$, for example $\nu = \operatorname{dep}(A)$, and put
 $$ \theta = \lVert E \rVert \sum_{k = 0}^{n - 1} \nu^{k} . $$
 Every eigenvalue $\mu$ of $A + E$ satisfies $\min_i \lvert \mu - \lambda_i \rvert \le \max(\theta, \theta^{1/n})$. If $A$ is normal, $\min_i \lvert \mu - \lambda_i \rvert \le \lVert E \rVert$.

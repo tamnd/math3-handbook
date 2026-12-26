@@ -1,7 +1,7 @@
 ---
 title: Phép đưa về dạng hai đường chéo Golub-Kahan
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/03-svdc-bidiagonal.md
-source_hash: "cd59f2f2"
+source_hash: "8da26748"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Phép rút gọn xen kẽ hai loại [[householder-reflection|phép phản xạ 
 @alg:svdc-bidiagonalize trên một ma trận cỡ $6 \times 4$. Mỗi ô cho thấy ma trận sau thêm một phép phản xạ: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. Các phần tử mà phép phản xạ thay đổi được tô màu (màu nhấn), các số không mà nó tạo ra để trống và đánh dấu 0, các số không tạo ra trước đó để trống, và các phần tử mà nó giữ nguyên có màu xám.
 :::
 
-::: theorem thm:svdc-golub-kahan (Phép đưa về dạng hai đường chéo Golub-Kahan)
+::: theorem thm:svdc-golub-kahan (Phép đưa về dạng hai đường chéo Golub-Kahan) {lean="none: the counts of flops have no model in Lean, and the existence part needs a sequence of Householder reflections, which Mathlib does not have"}
 Cho $A$ là một ma trận thực cỡ $m \times n$ với $m \ge n$. Tồn tại các ma trận trực giao $U$ cấp $m$ và $V$ cấp $n$ sao cho
 $$ U^{\mathsf T} A V = \begin{pmatrix} B \\ 0 \end{pmatrix} , $$ {#eq:svdc-gk}
 trong đó $B$ là ma trận hai đường chéo trên cấp $n$, và $A$ và $B$ có cùng các giá trị kỳ dị. @alg:svdc-bidiagonalize tính $B$ với $4 m n^{2} - \tfrac43 n^{3}$ flop, tính tới bậc dẫn đầu. Lập $n$ cột đầu của $U$ tốn thêm $2 m n^{2} - \tfrac23 n^{3}$, và lập $V$ tốn $\tfrac43 n^{3}$.

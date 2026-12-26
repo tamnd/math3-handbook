@@ -1,7 +1,7 @@
 ---
 title: Bậc nhỏ nhất
 source: content/C3-numerical-linear-algebra/08-sparse-direct/06-spm-min-degree.md
-source_hash: "90ef28e8"
+source_hash: "20e1cda7"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Chương trình `MinDegree` của gói giữ đồ thị khử với một tập
 
 Ví dụ: lấy đồ thị của @fig:spm-graph. Các đỉnh 1 và 5 có bậc 3, các đỉnh còn lại có bậc 2. Quy tắc lấy 2 và nối 1 với 3, rồi lấy 3 và nối 1 với 4. Khi đó 4 có các đỉnh kề 1 và 5, vốn đã được nối với nhau. Quy tắc tiếp tục với 1, 5, 6, 7, 8. Thứ tự $2, 3, 4, 1, 5, 6, 7, 8$ có 4 cạnh lấp đầy, và $L$ có 21 phần tử khác không, so với 24 theo thứ tự tự nhiên.
 
-::: proposition prop:spm-arrow (Ma trận mũi tên)
+::: proposition prop:spm-arrow (Ma trận mũi tên) {lean="none: the counts of fill assume no cancellation, and the statement about minimum degree is about an algorithm in pseudocode"}
 Cho $A$ đối xứng xác định dương cấp $n \ge 3$, với các phần tử khác không trên đường chéo và ở một hàng và một cột, và các số không ở chỗ khác. Nếu hàng và cột dày đặc đứng đầu, $L$ đầy, với $(n - 1)(n - 2)/2$ phần tử lấp đầy. Nếu chúng đứng cuối, $L$ có $2n - 1$ phần tử khác không của tam giác dưới của $A$ và không có phần tử lấp đầy. Bậc nhỏ nhất cho một thứ tự không có phần tử lấp đầy.
 :::
 

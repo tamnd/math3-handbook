@@ -1,7 +1,7 @@
 ---
 title: Ma trận chuẩn tắc và không chuẩn tắc
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/03-ept-normality.md
-source_hash: "b9993df0"
+source_hash: "a842a4dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Chuẩn Frobenius bất biến unita, và $D$ và $N$ có các phần tử khác
 $$ \operatorname{dep}(A)^{2} = \lVert A \rVert_F^{2} - \sum_{i = 1}^{n} \lvert \lambda_i \rvert^{2} , $$ {#eq:ept-dep}
 đại lượng này không phụ thuộc vào dạng Schur. Với các hàng $(1, c)$ và $(0, 2)$, nó cho $\lvert c \rvert$, và với $J_n$ nó cho $\sqrt{n - 1}$.
 
-::: theorem thm:ept-henrici (Henrici)
+::: theorem thm:ept-henrici (Henrici) {lean="none: the bound compares the eigenvalues of A + E with those of A through a Schur form and the inverse of a triangular matrix with a nilpotent part, and Mathlib has no such perturbation bound"}
 Cho $A = Q (D + N) Q^{*}$ là một dạng Schur, cho $\nu \ge \lVert N \rVert$, chẳng hạn $\nu = \operatorname{dep}(A)$, và đặt
 $$ \theta = \lVert E \rVert \sum_{k = 0}^{n - 1} \nu^{k} . $$
 Mọi trị riêng $\mu$ của $A + E$ thỏa mãn $\min_i \lvert \mu - \lambda_i \rvert \le \max(\theta, \theta^{1/n})$. Nếu $A$ chuẩn tắc thì $\min_i \lvert \mu - \lambda_i \rvert \le \lVert E \rVert$.

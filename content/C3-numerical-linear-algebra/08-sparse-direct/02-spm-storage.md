@@ -44,7 +44,7 @@ for i := 0; i < A.N; i++ {
 }
 ```
 
-::: proposition prop:spm-csr-matvec (Cost of the product)
+::: proposition prop:spm-csr-matvec (Cost of the product) {lean="none: a count of flops and of stored numbers, and the book has no model of the cost of an algorithm in Lean"}
 @alg:spm-csr-matvec computes $y = Ax$. It reads each stored entry once and costs $2 \operatorname{nnz}(A)$ flops. The compressed sparse row form takes $\operatorname{nnz}(A)$ numbers, $\operatorname{nnz}(A)$ column indices and $n + 1$ pointers.
 :::
 

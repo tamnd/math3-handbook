@@ -1,7 +1,7 @@
 ---
 title: Ba cách tiền điều kiện
 source: content/C3-numerical-linear-algebra/13-preconditioning/02-pcd-forms.md
-source_hash: "c481911e"
+source_hash: "9ab984c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ C1 đã định nghĩa bộ tiền điều kiện cho một ma trận đối x�
 
 ## PCG như CG trong một tích trong khác
 
-::: proposition prop:pcd-pcg (PCG cực tiểu hóa gì)
+::: proposition prop:pcd-pcg (PCG cực tiểu hóa gì) {lean="none: the statement is about the iterates of the PCG recurrence, and the CG iteration is not modelled in Lean"}
 Cho $A$ và $M$ đối xứng xác định dương, và cho $x_k$, $r_k$, $\alpha_k$ và $\beta_k$ đến từ hệ thức truy hồi PCG @eq:itm-pcg với $x_0 = 0$.
 
 1. $x_k$ cực tiểu hóa $\lVert x^{*} - x \rVert_A$ trên $x \in \mathcal{K}_k(M^{-1} A, M^{-1} b)$.
@@ -78,7 +78,7 @@ Cho $A$ và $M = M_1 M_2$ khả nghịch. **Tiền điều kiện trái** áp d�
 
 Trái và phải là các trường hợp $M_2 = I$ và $M_1 = I$ của dạng tách. PCG là dạng tách với $M_1 = C$ và $M_2 = C^{\mathsf T}$. Đó là dạng giữ một ma trận $A$ đối xứng vẫn đối xứng (@exr:pcd-split-symmetric). Cả ba ma trận $M^{-1} A$, $A M^{-1}$ và $M_1^{-1} A M_2^{-1}$ đều đồng dạng, nên chúng có chung các trị riêng. Tuy vậy GMRES trên chúng vẫn không phải cùng một phương pháp.
 
-::: proposition prop:pcd-left-right-norms (GMRES cực tiểu hóa gì)
+::: proposition prop:pcd-left-right-norms (GMRES cực tiểu hóa gì) {lean="none: the statement compares the iterates of GMRES on the three systems mapped back to x, a change of variables in the Krylov spaces that is not done here"}
 Chạy GMRES từ $u_0 = 0$ trên mỗi dạng của @def:pcd-split, và cho $x_k$ là bước lặp thứ $k$ được ánh xạ trở lại $x$. Trong cả ba dạng, $x_k$ nằm trong $\mathcal{K}_k(M^{-1} A, M^{-1} b)$. Tiền điều kiện trái cực tiểu hóa $\lVert M^{-1} (b - A x) \rVert_2$ trên không gian này. Tiền điều kiện phải cực tiểu hóa $\lVert b - A x \rVert_2$. Tiền điều kiện tách cực tiểu hóa $\lVert M_1^{-1} (b - A x) \rVert_2$.
 :::
 
@@ -94,7 +94,7 @@ Vậy ba dạng tìm kiếm trên cùng một không gian và chỉ khác nhau �
 
 Tiền điều kiện phải còn có một công dụng khác. Trong GMRES với tiền điều kiện phải, quá trình Arnoldi chạy trên $A M^{-1}$, và bước lặp là $x_k = M^{-1} V_k y_k$. Saad nhận thấy rằng ta có thể lưu $z_j = M^{-1} v_j$ thay vào đó và để bộ tiền điều kiện thay đổi theo $j$ [@saad1993].
 
-::: definition def:pcd-flexible-gmres (GMRES linh hoạt)
+::: definition def:pcd-flexible-gmres (GMRES linh hoạt) {lean="none: a definition of an algorithm by a change of the Arnoldi process, and Mathlib has no Arnoldi process"}
 Cho $M_1, M_2, \dots$ khả nghịch. **GMRES linh hoạt** tính $z_j = M_j^{-1} v_j$ và trực giao hóa $A z_j$ với $v_1, \dots, v_j$ như trong quá trình Arnoldi. Điều này cho $A Z_k = V_{k + 1} \tilde{H}_k$ với $Z_k = [z_1, \dots, z_k]$. Nó lấy $x_k = Z_k y_k$, trong đó $y_k$ cực tiểu hóa $\lVert \beta e_1 - \tilde{H}_k y \rVert_2$ và $\beta = \lVert b \rVert_2$.
 :::
 

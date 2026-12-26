@@ -1,7 +1,7 @@
 ---
 title: SVD dưới nhiễu
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "35a43ab8"
+source_hash: "fd2a63d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Chứng minh chỉ cần nhân ra (@exr:svdc-jordan-wielandt). Mệnh đề này
 
 ## Các giá trị kỳ dị có điều kiện tốt
 
-::: theorem thm:svdc-perturbation (Nhiễu của các giá trị kỳ dị)
+::: theorem thm:svdc-perturbation (Nhiễu của các giá trị kỳ dị) {lean="none: Mathlib has no singular values of a rectangular matrix in decreasing order, and the proof uses the minimax characterization, which Mathlib does not have"}
 Cho $A$ và $E$ là các ma trận thực cỡ $m \times n$. Với $i = 1, \dots, \min(m, n)$,
 $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:svdc-weyl}
 :::
@@ -39,7 +39,7 @@ Các giá trị kỳ dị của một ma trận $A$ cỡ $8 \times 6$ với $\si
 
 Với nhiều mục đích, một cận cho mọi thay đổi gộp lại thì tốt hơn. Nhắc lại rằng một chuẩn là [[unitarily-invariant-norm|bất biến unita]] khi $\lVert Q A Z \rVert = \lVert A \rVert$ với mọi ma trận trực giao $Q$ và $Z$.
 
-::: theorem thm:svdc-mirsky (Mirsky)
+::: theorem thm:svdc-mirsky (Mirsky) {lean="none: the statement is for every unitarily invariant norm and rests on symmetric gauge functions, and Mathlib has neither these nor ordered singular values"}
 Cho $\Sigma(A)$ là ma trận cỡ $m \times n$ có $\sigma_1(A), \dots, \sigma_p(A)$ trên đường chéo, $p = \min(m, n)$. Với mọi chuẩn bất biến unita, $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$. Với chuẩn Frobenius,
 $$ \sum_{i = 1}^{p} \bigl( \sigma_i(A + E) - \sigma_i(A) \bigr)^{2} \le \lVert E \rVert_F^{2} . $$ {#eq:svdc-mirsky}
 :::

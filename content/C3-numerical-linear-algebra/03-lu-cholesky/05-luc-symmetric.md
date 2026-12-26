@@ -14,7 +14,7 @@ An **LDLᵀ factorization** of a symmetric matrix $A$ is $P A P^{\mathsf T} = L 
 
 When all the blocks have order 1 and $P = I$, this is the factorization $A = L D L^{\mathsf T}$ of A1 (@eq:ldlt) with a diagonal $D$.
 
-::: proposition prop:luc-ldlt-exists (LDLᵀ without pivoting)
+::: proposition prop:luc-ldlt-exists (LDLᵀ without pivoting) {lean="none: Mathlib has the LDL decomposition only for positive definite matrices, and the case of invertible leading blocks needs elimination without pivoting"}
 Let $A$ be symmetric of order $n$, and let its leading blocks $A_k$ of order $k$ be invertible for $k = 1, \dots, n - 1$. Then $A = L D L^{\mathsf T}$ with $L$ unit lower triangular and $D$ diagonal, and $d_k = \det A_k / \det A_{k - 1}$, with $\det A_0 = 1$.
 :::
 
@@ -46,7 +46,7 @@ The function `BunchKaufman` makes this choice and then eliminates one or two col
 
 A pivot of order 1 with the entries $a_{ik}$ below it replaces the active block by its Schur complement, $a_{ij} \leftarrow a_{ij} - a_{ik} a_{kj} / a_{kk}$. A pivot $E$ of order 2 with the block $C$ of two columns below it replaces the active block by $A_{22} - C E^{-1} C^{\mathsf T}$, again a Schur complement. The growth factor $\rho_n$ is the ratio of the largest entry of all these blocks to the largest entry of $A$, as in C1.
 
-::: theorem thm:luc-bunch-kaufman-growth (Growth of Bunch-Kaufman pivoting)
+::: theorem thm:luc-bunch-kaufman-growth (Growth of Bunch-Kaufman pivoting) {lean="none: the bound is about the whole run of the pivoting algorithm, and Mathlib has no symmetric elimination with pivoting"}
 Let $A$ be symmetric and invertible. Then every pivot that Bunch-Kaufman pivoting chooses is invertible, and
 $$ \rho_n \le \Bigl( 1 + \frac{1}{\alpha} \Bigr)^{n - 1} \approx 2.56^{\, n - 1} . $$ {#eq:luc-bk-growth}
 :::

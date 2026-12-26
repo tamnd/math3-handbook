@@ -1,7 +1,7 @@
 ---
 title: Khởi động lại và các trị riêng bên trong
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/07-arn-restart.md
-source_hash: "796550ba"
+source_hash: "31a028b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với $k$ trị riêng cần tìm, tốt hơn là khởi động lại với m�
 
 Chính các giá trị Ritz cho biết phần không cần nằm ở đâu. Sorensen [@sorensen1992] nhận ra rằng các bước QR có dịch của @thm:nla-qr-step, tức là các bước của thuật toán QR ở Chương 7, áp dụng một bộ lọc như vậy lên cả một phân tích Arnoldi, mà không cần phép nhân mới nào với $A$.
 
-::: definition def:arn-implicit-restart (Khởi động lại ẩn)
+::: definition def:arn-implicit-restart (Khởi động lại ẩn) {lean="none: a definition of an algorithm by a sequence of shifted QR steps, and Mathlib has no QR factorization of a matrix"}
 Cho $A V_m = V_m H_m + f_m e_m^{\mathsf T}$ là một phân tích Arnoldi có độ dài $m = k + p$, với $V_m^{\mathsf T} V_m = I$, $V_m^{\mathsf T} f_m = 0$ và $H_m$ là ma trận Hessenberg trên không rút gọn. Chọn các phép dịch $\mu_1, \dots, \mu_p$. Với $j = 1, \dots, p$, phân tích $H - \mu_j I = Q_j R_j$ và thay $H$ bằng $Q_j^{\mathsf T} H Q_j$, bắt đầu từ $H = H_m$. Cho $Q = Q_1 \cdots Q_p$ và $H^{+} = Q^{\mathsf T} H_m Q$. Phép **khởi động lại ẩn** giữ
 $$ V_k^{+} = V_m Q \begin{bmatrix} I_k \\ 0 \end{bmatrix} , \qquad H_k^{+} = \text{khối } k \times k \text{ đầu của } H^{+} , \qquad f_k^{+} = h^{+}_{k + 1, k} V_m Q e_{k + 1} + q_{mk} f_m , $$
 trong đó $q_{mk}$ là phần tử $(m, k)$ của $Q$. Sau đó nó chạy thêm $p$ bước Arnoldi từ phân tích có độ dài $k$ này.
@@ -22,7 +22,7 @@ trong đó $q_{mk}$ là phần tử $(m, k)$ của $Q$. Sau đó nó chạy thê
 
 Các phép dịch chính xác là $p$ giá trị Ritz không cần, tức là các trị riêng của $H_m$ xa phần phổ cần tìm nhất. Chúng là lựa chọn thông thường.
 
-::: theorem thm:arn-implicit-restart (Khởi động lại ẩn)
+::: theorem thm:arn-implicit-restart (Khởi động lại ẩn) {lean="none: the statement is about the algorithm of def:arn-implicit-restart, which is also not stated, and it needs the QR factorization, which Mathlib does not have"}
 Trong bối cảnh của @def:arn-implicit-restart, cho $\psi(t) = (t - \mu_1) \cdots (t - \mu_p)$. Vì $H_m$ không rút gọn, $v_1, \dots, A^{m - 1} v_1$ độc lập và $\psi(A) v_1 \ne 0$. Khi đó
 
 1. $A V_k^{+} = V_k^{+} H_k^{+} + f_k^{+} e_k^{\mathsf T}$, với $(V_k^{+})^{\mathsf T} V_k^{+} = I$ và $(V_k^{+})^{\mathsf T} f_k^{+} = 0$, nên đây là một phân tích Arnoldi có độ dài $k$;

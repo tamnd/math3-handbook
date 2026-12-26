@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện của một bài toán
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/04-cond-problems.md
-source_hash: "7eb006b5"
+source_hash: "2822ff83"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Vậy cùng một số $\kappa(A)$ chặn tính điều kiện của tích và c
 
 Ánh xạ $A \mapsto A^{-1}$ không tuyến tính, nhưng nó có cùng số điều kiện.
 
-::: proposition prop:cond-inverse-condition (Tính điều kiện của nghịch đảo)
+::: proposition prop:cond-inverse-condition (Tính điều kiện của nghịch đảo) {lean="none: Mathlib has no relative condition number of a map, and the norm of the derivative of inversion needs the rank one maps of the text in every operator norm"}
 Số điều kiện tương đối của $A \mapsto A^{-1}$, với các thay đổi của $A$ và của $A^{-1}$ được đo bằng chuẩn toán tử, là $\kappa(A)$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tăng tốc Chebyshev
 source: content/C3-numerical-linear-algebra/09-classical-iteration/05-cit-chebyshev.md
-source_hash: "c84e0313"
+source_hash: "b48a4e1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $$ x_{k+1} = \omega_{k+1} \bigl( x_k + \gamma r_k - x_{k-1} \bigr) + x_{k-1} , \
 trong đó $r_k = b - A x_k$, $\omega_2 = 1/\bigl( 1 - 1/(2\sigma^{2}) \bigr)$ và $\omega_{k+1} = 1/\bigl( 1 - \omega_k/(4\sigma^{2}) \bigr)$.
 :::
 
-::: theorem thm:cit-chebyshev-semi (Phép bán lặp Chebyshev)
+::: theorem thm:cit-chebyshev-semi (Phép bán lặp Chebyshev) {lean="none: the bound needs the 2-norm of p_k(A) through an orthonormal eigenbasis of A, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 Phép lặp Chebyshev có $e_k = p_k(A) e_0$ với $p_k$ lấy từ @eq:cit-chebyshev-p. Vậy
 $$ \lVert e_k \rVert_2 \le \frac{\lVert e_0 \rVert_2}{T_k(\sigma)} \le 2 \Bigl( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \Bigr)^{k} \lVert e_0 \rVert_2 . $$
 :::

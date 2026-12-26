@@ -16,7 +16,7 @@ Plain Lanczos in floating point for $A = \operatorname{diag}(1, \dots, 100)$ fro
 
 Paige analysed the computed quantities. The constant $c$ below grows slowly with $n$ and $k$, and we ignore terms of order $\varepsilon_{\mathrm{mach}}^{2}$.
 
-::: theorem thm:arn-paige (Paige)
+::: theorem thm:arn-paige (Paige) {lean="none: a statement about rounding errors in floating point with an unspecified constant c, and the book has no model of floating point in Lean"}
 Let the Lanczos process of @def:arn-lanczos run $k$ steps in floating point, and let $\alpha_j$, $\beta_j$, $v_j$ and $T_k$ be the computed numbers, vectors and matrix. Then
 
 1. $A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} + F_k$ with $\lVert F_k \rVert \le c \, \varepsilon_{\mathrm{mach}} \lVert A \rVert$;

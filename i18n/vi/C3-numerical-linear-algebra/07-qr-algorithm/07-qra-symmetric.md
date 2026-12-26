@@ -1,7 +1,7 @@
 ---
 title: Bài toán ba đường chéo đối xứng
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/07-qra-symmetric.md
-source_hash: "9273c657"
+source_hash: "c7e8af13"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Công thức $(D - \lambda_i I)^{-1} z$ mất tính trực giao khi các nghiệ
 $$ z_j^{2} = \frac{\prod_{i} (\lambda_i - d_j)}{\rho \prod_{i \ne j} (d_i - d_j)} . $$ {#eq:qra-gu-eisenstat}
 Họ đưa các nghiệm tính được vào @eq:qra-gu-eisenstat để có một vectơ $\hat z$, mà các nghiệm tính được là các trị riêng chính xác ứng với nó. Khi đó các vectơ $(D - \hat\lambda_i I)^{-1} \hat z$ trực giao với độ chính xác làm việc.
 
-::: proposition prop:qra-cuppen-cost (Chi phí của chia để trị)
+::: proposition prop:qra-cuppen-cost (Chi phí của chia để trị) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 Cho $n = 2^{p}$. Nếu mỗi lần ghép giải các phương trình thế kỷ của nó với $O(n^{2})$ flop và nhân $Q$ với ma trận vectơ riêng của $D + \rho z z^{\mathsf T}$ như các ma trận đặc, thì phương pháp chia để trị tốn
 $$ \sum_{j = 0}^{p - 1} 2^{j} \Bigl( \frac{n}{2^{j}} \Bigr)^{3} + O(n^{2}) = \frac{4}{3} n^{3} \bigl( 1 - 4^{-p} \bigr) + O(n^{2}) \text{ flops.} $$ {#eq:qra-cuppen-cost}
 :::

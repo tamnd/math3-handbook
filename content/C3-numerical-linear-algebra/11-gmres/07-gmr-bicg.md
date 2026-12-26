@@ -75,7 +75,7 @@ The preconditioner matters more than the choice among these methods (C1, @sec:it
 
 With modified Gram-Schmidt the Arnoldi vectors lose their orthogonality, as the Lanczos vectors do (@sec:arn-finite). For GMRES this does no harm. Let $\varepsilon_{\mathrm{mach}}$ be the machine epsilon.
 
-::: theorem thm:gmr-mgs-stable (Paige, Rozložník and Strakoš)
+::: theorem thm:gmr-mgs-stable (Paige, Rozložník and Strakoš) {lean="none: a statement about rounding errors in floating point with an unspecified polynomial pi(n), and the book has no model of floating point in Lean"}
 Let $A$ be nonsingular with $\varepsilon_{\mathrm{mach}} \, \kappa(A) \, n^{c}$ small enough for a modest constant $c$. GMRES with modified Gram-Schmidt in floating point computes, at some step $k \le n$, an $x_k$ with normwise backward error
 $$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \varepsilon_{\mathrm{mach}} , $$
 where $\pi(n)$ is a polynomial of low degree in $n$.

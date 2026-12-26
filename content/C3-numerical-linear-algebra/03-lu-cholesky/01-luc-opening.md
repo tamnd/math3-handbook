@@ -8,7 +8,7 @@ We call it Wilkinson's matrix, after the author who used it to show that the bou
 
 ## The factors
 
-::: theorem thm:luc-wilkinson-matrix (Wilkinson's matrix)
+::: theorem thm:luc-wilkinson-matrix (Wilkinson's matrix) {lean="none: the statement is about the run of elimination with partial pivoting on a matrix of every order, and Mathlib has no Gaussian elimination with pivoting"}
 Elimination with partial pivoting on $W_n$ makes no row exchanges. It gives $W_n = LU$, where $L$ has 1 on the diagonal and $-1$ below it, and $U$ is the identity matrix except in its last column, which is $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$. So the growth factor is $\rho_n = 2^{n - 1}$. The inverse $V = W_n^{-1}$ has the entries
 $$ v_{ii} = \tfrac{1}{2} , \quad v_{ij} = -2^{i - j - 1} \ (i < j < n) , \quad v_{in} = -2^{i - n} \ (i < n) , \quad v_{nj} = 2^{-j} \ (j < n) , \quad v_{nn} = 2^{1 - n} , $$
 and 0 in the other places. Hence $\lVert W_n \rVert_\infty = n$, $\lVert W_n^{-1} \rVert_\infty = 1$ and $\kappa_\infty(W_n) = n$.

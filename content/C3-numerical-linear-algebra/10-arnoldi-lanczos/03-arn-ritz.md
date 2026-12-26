@@ -35,7 +35,7 @@ Programs stop when the residual of each wanted Ritz pair is below a tolerance ti
 
 Every vector of $\mathcal{K}_k(A, v_1)$ has the form $q(A) v_1$ with $q$ a polynomial of degree less than $k$. The Ritz values have a description by polynomials, which is the basis of all the convergence results of this chapter.
 
-::: theorem thm:arn-minimal (The characteristic polynomial of $H_k$ is optimal)
+::: theorem thm:arn-minimal (The characteristic polynomial of $H_k$ is optimal) {lean="none: the proof uses the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
 Suppose the Arnoldi process runs $k$ steps without stopping, and let $p_k(t) = \det(t I - H_k)$. Then for every monic polynomial $p$ of degree $k$,
 $$ \lVert p_k(A) v_1 \rVert \le \lVert p(A) v_1 \rVert , $$
 with equality only for $p = p_k$. Moreover $p_k(A) v_1 = (h_{21} h_{32} \cdots h_{k + 1, k}) \, v_{k + 1}$.

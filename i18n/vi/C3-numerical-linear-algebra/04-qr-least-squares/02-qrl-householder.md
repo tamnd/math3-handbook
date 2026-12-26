@@ -1,7 +1,7 @@
 ---
 title: Các phép phản xạ Householder
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/02-qrl-householder.md
-source_hash: "d77cc4a1"
+source_hash: "bd199837"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Sau vòng lặp, tam giác trên của $A$ chứa $R$, và phần bên dưới �
 QR Householder của một ma trận $6 \times 4$. Mỗi ô cho thấy ma trận sau thêm một phép phản xạ. Các phần tử mà phép phản xạ thay đổi được tô (màu nhấn), các số 0 mà nó tạo ra để rỗng và ghi 0, các số 0 tạo ra trước đó để rỗng, và các phần tử mà nó không chạm tới có màu xám. Phép phản xạ $k$ thay đổi các hàng $k$ tới 6 của các cột $k$ tới 4.
 :::
 
-::: proposition prop:qrl-householder-cost (Chi phí của QR Householder)
+::: proposition prop:qrl-householder-cost (Chi phí của QR Householder) {lean="none: a count of flops to leading order, and the book has no model of the cost of an algorithm in Lean"}
 QR Householder của một ma trận $m \times n$, $m \ge n$, tốn $2 m n^{2} - \tfrac{2}{3} n^{3}$ flop tính tới bậc cao nhất. Lập $n$ cột đầu của $Q$ từ các vectơ đã lưu tốn thêm $2 m n^{2} - \tfrac{2}{3} n^{3}$ flop.
 :::
 

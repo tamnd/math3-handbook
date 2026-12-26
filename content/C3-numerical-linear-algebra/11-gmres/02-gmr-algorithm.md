@@ -18,7 +18,7 @@ At step $k$ the rotations $G_1, \dots, G_{k - 1}$ of the earlier steps act on th
 The rotations at step 4. Shaded entries are nonzero. $G_1, G_2, G_3$ were chosen at earlier steps and act on the new last column. $G_4$ acts on rows 4 and 5 (dashed) and zeroes $h_{5, 4}$. The last entry of the right side is $\gamma_5$, and $\lvert \gamma_5 \rvert$ is the residual norm.
 :::
 
-::: proposition prop:gmr-givens-residual (The residual from the rotations)
+::: proposition prop:gmr-givens-residual (The residual from the rotations) {lean="none: the statement is about the Givens rotations of the GMRES algorithm step by step, and Mathlib has no Givens rotations and no Arnoldi process"}
 Let $Q_k = G_k \cdots G_1$. Then $Q_k \tilde{H}_k = \begin{pmatrix} R_k \\ 0 \end{pmatrix}$ with $R_k$ upper triangular, and $Q_k \beta e_1 = (g_1, \dots, g_k, \gamma_{k + 1})^{\mathsf T}$, where
 $$ g_k = c_k \gamma_k , \qquad \gamma_{k + 1} = -s_k \gamma_k . $$
 If $R_k$ is nonsingular, the GMRES vector is $x_k = x_0 + V_k R_k^{-1} (g_1, \dots, g_k)^{\mathsf T}$ and
@@ -45,7 +45,7 @@ So GMRES knows $\lVert r_k \rVert$ after each step without forming $x_k$, and it
 
 The Go function `GMRES` of `examples/C3/gmres` follows these lines. The Arnoldi process stops when $h_{k + 1, k} = 0$. For GMRES this is a good event.
 
-::: proposition prop:gmr-breakdown (A breakdown gives the solution)
+::: proposition prop:gmr-breakdown (A breakdown gives the solution) {lean="none: the proof uses the Arnoldi relation in the case h_(k+1,k) = 0, thm:arn-arnoldi-relation, which is also not stated"}
 If $h_{k + 1, k} = 0$, then $x_k$ solves $A x = b$.
 :::
 

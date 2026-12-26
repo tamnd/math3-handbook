@@ -21,7 +21,7 @@ Let $A$ be a real $n \times n$ matrix and $v \ne 0$. Each step multiplies the ne
 
 The Go function `Arnoldi` of `examples/C3/krylov` treats $h_{j + 1, j} \le 10^{-12} \lVert A v_j \rVert$ as zero. The numbers $h_{ij}$ with $i \le j + 1$ form a $(k + 1) \times k$ upper Hessenberg matrix $\tilde{H}_k$, and $H_k$ is its square part, the first $k$ rows. The next theorem is @prop:nla-arnoldi with $Q_k$ renamed $V_k$, and with the form of the relation that uses $\tilde{H}_k$.
 
-::: theorem thm:arn-arnoldi-relation (The Arnoldi relation)
+::: theorem thm:arn-arnoldi-relation (The Arnoldi relation) {lean="none: the statement is about the whole run of the Arnoldi process with its stopping test, and Mathlib has no Arnoldi process"}
 Suppose the Arnoldi process runs $k$ steps without stopping. Then $v_1, \dots, v_k$ is an orthonormal basis of $\mathcal{K}_k(A, v)$, and with $V_k = [v_1 \cdots v_k]$,
 $$ A V_k = V_{k + 1} \tilde{H}_k = V_k H_k + h_{k + 1, k} \, v_{k + 1} e_k^{\mathsf T} , \qquad H_k = V_k^{\mathsf T} A V_k . $$ {#eq:arn-arnoldi}
 :::
@@ -48,7 +48,7 @@ In exact arithmetic, classical and modified Gram-Schmidt give the same $h_{ij}$,
 
 The process stops at line 7 when $h_{j + 1, j} = 0$. This is a lucky event.
 
-::: proposition prop:arn-breakdown (Breakdown means an invariant subspace)
+::: proposition prop:arn-breakdown (Breakdown means an invariant subspace) {lean="none: the statement is about the run of the Arnoldi process and the minimal polynomial of a vector, and Mathlib has no Arnoldi process"}
 Suppose that the Arnoldi process runs $j - 1$ steps without stopping. Then $h_{j + 1, j} = 0$ if and only if $\mathcal{K}_j(A, v)$ is invariant under $A$. This happens exactly when $j$ is the degree of the minimal polynomial of $v$, the monic polynomial $p$ of least degree with $p(A) v = 0$. In this case $A V_j = V_j H_j$, every eigenvalue of $H_j$ is an eigenvalue of $A$, and $V_j s$ is an eigenvector of $A$ for every eigenvector $s$ of $H_j$.
 :::
 

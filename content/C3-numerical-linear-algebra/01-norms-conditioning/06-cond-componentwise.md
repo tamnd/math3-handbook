@@ -43,7 +43,7 @@ The changes @eq:cond-componentwise-change do not see the scaling either: if $|\D
 
 The function $\kappa_\infty(DA)$ depends on $D$, and by @eq:cond-order and @eq:cond-row-scaling it is never below $\operatorname{cond}(A)$. Bauer showed that the best $D$ reaches this value [@bauer1963].
 
-::: theorem thm:cond-bauer-scaling (Bauer's theorem on row scaling)
+::: theorem thm:cond-bauer-scaling (Bauer's theorem on row scaling) {lean="none: the minimum over all diagonal scalings needs the infinity norm of DA as a maximum of row sums, and Mathlib has no row scaling"}
 Let $A$ be invertible. For every invertible diagonal matrix $D$, $\kappa_\infty(DA) \ge \operatorname{cond}(A)$. Equality holds for $D = \operatorname{diag}(d_1, \dots, d_n)$ with $d_i = 1/(|A| e)_i$, which scales each row of $A$ to the 1-norm 1. So
 $$ \operatorname{cond}(A) = \min_D \kappa_\infty(DA) . $$ {#eq:cond-bauer}
 :::

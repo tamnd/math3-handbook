@@ -22,7 +22,7 @@ Write the SVD as a sum of $n$ matrices of rank one, and keep the first $k$:
 $$ A_k = \sum_{i = 1}^{k} \sigma_i u_i v_i^{\mathsf T} = U_k \Sigma_k V_k^{\mathsf T} . $$ {#eq:svdc-ak}
 This is the **truncated SVD** of rank $k$. It is the standard **low-rank approximation** of $A$. It needs $k(m + n + 1)$ numbers in place of $mn$, and it multiplies a vector in $O(k(m + n))$ flops.
 
-::: proposition prop:svdc-truncated-error (Error of the truncated SVD)
+::: proposition prop:svdc-truncated-error (Error of the truncated SVD) {lean="none: the optimality part is the Eckart-Young theorem, which needs the minimax characterization of the singular values, and Mathlib has no SVD of a rectangular matrix"}
 For $0 \le k < \min(m, n)$,
 $$ \lVert A - A_k \rVert_2 = \sigma_{k + 1} , \qquad \lVert A - A_k \rVert_F = \Bigl( \sum_{j > k} \sigma_j^{2} \Bigr)^{1/2} , $$ {#eq:svdc-ak-error}
 and no matrix of rank at most $k$ is closer to $A$ in either norm.
@@ -53,7 +53,7 @@ For a large matrix the full SVD costs $O(mn^{2})$ flops, too many when only the 
 
 The products with $A$ cost $O(mn\ell)$ flops for each pass. Line 3 runs $q$ power steps, which replace $A$ by $(A A^{\mathsf T})^{q} A$ with the singular values $\sigma_j^{2q + 1}$. The orthonormal bases taken in between keep the small directions from being lost to rounding. The result is the truncated SVD of $Q Q^{\mathsf T} A$, so its error in the 2-norm is at most $\lVert A - Q Q^{\mathsf T} A \rVert_2 + \sigma_{k + 1}(Q Q^{\mathsf T} A) \le \lVert A - Q Q^{\mathsf T} A \rVert_2 + \sigma_{k + 1}$, and the first term is the one that the random choice controls.
 
-::: proposition prop:svdc-randomized (Halko, Martinsson and Tropp)
+::: proposition prop:svdc-randomized (Halko, Martinsson and Tropp) {lean="none: the mean over a Gaussian random matrix needs the moments of Gaussian matrices and of their pseudoinverses, which Mathlib does not have"}
 Let $k \ge 2$ and $p \ge 2$ with $k + p \le \min(m, n)$, and let $Q$ come from lines 1 and 2 of @alg:svdc-randomized. Then the mean over $\Omega$ satisfies
 $$ \mathbb{E} \, \lVert A - Q Q^{\mathsf T} A \rVert_F \le \Bigl( 1 + \frac{k}{p - 1} \Bigr)^{1/2} \Bigl( \sum_{j > k} \sigma_j^{2} \Bigr)^{1/2} . $$ {#eq:svdc-hmt}
 :::

@@ -12,7 +12,7 @@ where $c$ is a small integer constant whose value we do not state, and which may
 
 ## One reflection
 
-::: lemma lem:qrl-house-computed (The computed reflection)
+::: lemma lem:qrl-house-computed (The computed reflection) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Let $\hat{v}$ and $\hat{\beta}$ be the vector and the number computed for $x \in \mathbb{R}^m$ under @eq:bks-model. Then $\hat{v} = v + \Delta v$ with $\lvert \Delta v \rvert \le \tilde{\gamma}_m \lvert v \rvert$ entry by entry, and $\hat{\beta} = \beta (1 + \tilde{\theta}_m)$ with $\lvert \tilde{\theta}_m \rvert \le \tilde{\gamma}_m$.
 :::
 
@@ -22,7 +22,7 @@ The entries $v_i = x_i$ for $i \ge 2$ are exact. The norm $\lVert x \rVert_2$ is
 
 The next lemma is the heart of the proof. It compares the computed result with the exact reflection $P$ for the vector $x$, not with the computed $\hat{P}$, which is not orthogonal.
 
-::: lemma lem:qrl-apply-reflection (Applying a computed reflection)
+::: lemma lem:qrl-apply-reflection (Applying a computed reflection) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Let $b \in \mathbb{R}^m$, and let $\hat{y}$ be the result of computing $b - \hat{\beta} (\hat{v}^{\mathsf T} b) \hat{v}$ under @eq:bks-model, with $\hat{v}$ and $\hat{\beta}$ as in @lem:qrl-house-computed. Then
 $$ \hat{y} = P b + f , \qquad \lVert f \rVert_2 \le \tilde{\gamma}_m \lVert b \rVert_2 . $$ {#eq:qrl-apply}
 The same holds when $b = x$ and the program sets the first entry of $\hat{y}$ to $\hat{\alpha}$ and the others to zero, instead of computing them.
@@ -53,7 +53,7 @@ The orthogonal factor in @eq:qrl-sequence does not depend on $b$. This is what m
 
 ## The theorem
 
-::: theorem thm:qrl-householder-stable (Householder QR is backward stable)
+::: theorem thm:qrl-householder-stable (Householder QR is backward stable) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Let $A \in \mathbb{R}^{m \times n}$ with $m \ge n$, and let $\hat{R}$ be the upper triangular factor that @alg:qrl-householder-qr computes under @eq:bks-model. There is an orthogonal matrix $Q \in \mathbb{R}^{m \times m}$ with
 $$ A + \Delta A = Q \begin{bmatrix} \hat{R} \\ 0 \end{bmatrix} , \qquad \lVert \Delta a_j \rVert_2 \le \tilde{\gamma}_{mn} \lVert a_j \rVert_2 \quad (j = 1, \dots, n) . $$ {#eq:qrl-householder-stable}
 Each column $\hat{q}_j$ that the program forms from the stored reflections satisfies $\lVert \hat{q}_j - Q e_j \rVert_2 \le \tilde{\gamma}_{mn}$. So the $m \times n$ matrix $\hat{Q}$ of the first $n$ columns differs from the first $n$ columns of $Q$ by at most $\sqrt{n} \, \tilde{\gamma}_{mn}$ in the Frobenius norm.

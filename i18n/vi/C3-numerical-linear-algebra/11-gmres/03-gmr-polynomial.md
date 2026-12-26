@@ -1,7 +1,7 @@
 ---
 title: GMRES như một bài toán xấp xỉ bằng đa thức
 source: content/C3-numerical-linear-algebra/11-gmres/03-gmr-polynomial.md
-source_hash: "c0c946c7"
+source_hash: "ffe15b5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $\mathcal{P}_{k - 1}^0 \subseteq \mathcal{P}_k^0$, nên cực tiểu trong @eq:g
 
 ## Các cận bằng trị riêng
 
-::: theorem thm:gmr-diagonalizable (Cận bằng trị riêng)
+::: theorem thm:gmr-diagonalizable (Cận bằng trị riêng) {lean="none: the bound needs the 2-norm of p(A) = X p(Lambda) X^(-1) through the norms of X and its inverse, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 Cho $A = X \Lambda X^{-1}$ với $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, và đặt $\kappa(X) = \lVert X \rVert \lVert X^{-1} \rVert$. Khi đó
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \kappa(X) \min_{p \in \mathcal{P}_k^0} \max_{i} \lvert p(\lambda_i) \rvert . $$ {#eq:gmr-eigbound}
 :::
@@ -45,7 +45,7 @@ Các đa thức phần dư GMRES $p_2$, $p_4$ và $p_8$ với $A = \operatorname
 
 Một cách chọn $p$ đơn giản cho một tốc độ.
 
-::: proposition prop:gmr-disc (Các trị riêng trong một đĩa)
+::: proposition prop:gmr-disc (Các trị riêng trong một đĩa) {lean="none: it follows from the eigenvalue bound, thm:gmr-diagonalizable, which is also not stated; the bound on the polynomial (1 - z/c)^k in the disc is the Lean exercise of the chapter"}
 Nếu mọi trị riêng của ma trận chéo hóa được $A$ nằm trong đĩa $\lvert z - c \rvert \le \rho$ với $\rho < \lvert c \rvert$ thì $\lVert r_k \rVert / \lVert r_0 \rVert \le \kappa(X) (\rho / \lvert c \rvert)^k$.
 :::
 
@@ -59,7 +59,7 @@ Chứng minh lấy $p(z) = (1 - z / c)^k$ trong @eq:gmr-eigbound (@exr:gmr-disc)
 
 [[field-of-values|Miền giá trị số]] của $A$ là $W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \lVert x \rVert = 1 \}$. Nó là một tập lồi (@thm:ept-toeplitz-hausdorff) chứa các trị riêng. Phần thực của nó được điều khiển bởi phần đối xứng $M = (A + A^{\mathsf T}) / 2$: với $x$ thực, $x^{\mathsf T} A x = x^{\mathsf T} M x$.
 
-::: theorem thm:gmr-elman (Cận của Elman)
+::: theorem thm:gmr-elman (Cận của Elman) {lean="none: the proof bounds one step of the minimal residual method through the symmetric part of A in the 2-norm, and Mathlib has the matrix 2-norm only as a scoped instance without this bound"}
 Nếu $M = (A + A^{\mathsf T}) / 2$ xác định dương với trị riêng nhỏ nhất $\mu$ thì
 $$ \lVert r_k \rVert \le \Bigl( 1 - \frac{\mu^2}{\lVert A \rVert^2} \Bigr)^{k / 2} \lVert r_0 \rVert . $$ {#eq:gmr-elman}
 :::
@@ -82,7 +82,7 @@ Ma trận $A = I + 0.5 G$ cấp 100, trong đó $G$ có các phần tử ngẫu 
 
 Với $\varepsilon > 0$, [[pseudospectrum|$\varepsilon$-giả phổ]] là $\Lambda_\varepsilon(A) = \{ z \in \mathbb{C} : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$, với $\lVert (z I - A)^{-1} \rVert = \infty$ tại các trị riêng. Nó là tập các trị riêng của mọi $A + E$ với $\lVert E \rVert < \varepsilon$ [@trefethen2005].
 
-::: theorem thm:gmr-pseudospectral (Cận bằng giả phổ)
+::: theorem thm:gmr-pseudospectral (Cận bằng giả phổ) {lean="none: the proof writes p(A) as a Cauchy integral of the resolvent over the curves, and Mathlib has no such integral over curves of a given length for matrices"}
 Cho $\Gamma$ là một hợp hữu hạn các đường cong đóng có tổng độ dài $L$, bao quanh $\Lambda_\varepsilon(A)$, và trên đó $\lVert (z I - A)^{-1} \rVert \le 1 / \varepsilon$. Khi đó
 $$ \frac{\lVert r_k \rVert}{\lVert r_0 \rVert} \le \frac{L}{2 \pi \varepsilon} \min_{p \in \mathcal{P}_k^0} \max_{z \in \Gamma} \lvert p(z) \rvert . $$ {#eq:gmr-pseudo}
 :::

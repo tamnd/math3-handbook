@@ -1,7 +1,7 @@
 ---
 title: Các phép quay Givens
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/03-qrl-givens.md
-source_hash: "dbd7a597"
+source_hash: "cfb43f4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Công thức @eq:qrl-givens-cs bình phương $a$ và $b$. Trong độ chính x�
 5. | $t \leftarrow b/a$, $\tau \leftarrow \operatorname{sign}(a) \sqrt{1 + t^{2}}$, $c \leftarrow 1/\tau$, $s \leftarrow t/\tau$, $r \leftarrow a \tau$
 :::
 
-::: proposition prop:qrl-givens-safe (Phép quay là an toàn)
+::: proposition prop:qrl-givens-safe (Phép quay là an toàn) {lean="none: the claim is about the intermediate quantities of an algorithm in pseudocode and about overflow in floating point, which Mathlib does not model"}
 Trong số học chính xác, @alg:qrl-givens trả về $c$, $s$ và $r$ với $c^{2} + s^{2} = 1$ và $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, và $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$. Mọi đại lượng trung gian đều bị chặn về giá trị tuyệt đối bởi 2 hoặc bởi $\lvert r \rvert$. Vậy trong dấu phẩy động, không kết quả trung gian nào bị tràn trên trừ khi $r$ bị tràn trên.
 :::
 

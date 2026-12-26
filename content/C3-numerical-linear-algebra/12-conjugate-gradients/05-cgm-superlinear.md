@@ -8,7 +8,7 @@ The bound @eq:cgm-bound sees only the ends of the spectrum. CG sees all of it, t
 
 A large outlier costs at most one step. C1 (@exr:itm-cg-cluster) met this count; here we prove it.
 
-::: theorem thm:cgm-outlier (One large outlier)
+::: theorem thm:cgm-outlier (One large outlier) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm, and the CG iteration is not modelled in Lean"}
 Let the eigenvalues of $A$ be $\lambda_n$ and others in $[a, b]$, with $0 < a < b < \lambda_n$. Then for $k \ge 1$
 $$ \frac{\lVert e_k \rVert_A}{\lVert e_0 \rVert_A} \le \frac{1}{T_{k - 1}\bigl( (b + a)/(b - a) \bigr)} \le 2 \sigma_{b/a}^{k - 1} , $$
 where $\sigma_{b/a}$ is $\sigma$ of @eq:cgm-sigma for $\kappa = b/a$.
@@ -28,7 +28,7 @@ CG with full reorthogonalization on four diagonal matrices of order 100. The eig
 
 ## Clusters
 
-::: proposition prop:cgm-cluster (Clustered eigenvalues)
+::: proposition prop:cgm-cluster (Clustered eigenvalues) {lean="none: the bound needs the optimality of CG over polynomials in the A-norm, and the CG iteration is not modelled in Lean"}
 Let each eigenvalue of $A$ satisfy $\lvert \lambda - c_i \rvert \le \delta c_i$ for one of the centres $c_1, \dots, c_m > 0$, with $0 < \delta < 1$. Let $C$ be the largest value of $\prod_{j \ne i} \lvert 1 - \lambda / c_j \rvert$ over the eigenvalues $\lambda$ near $c_i$ and all $i$. Then $\lVert e_m \rVert_A \le C \delta \lVert e_0 \rVert_A$.
 :::
 

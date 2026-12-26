@@ -1,7 +1,7 @@
 ---
 title: CG trong dấu phẩy động
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/06-cgm-finite.md
-source_hash: "534afc4f"
+source_hash: "2b623f3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ CG trong dấu phẩy động vẫn hội tụ, nhưng muộn hơn. Mỗi lần 
 
 A. Greenbaum đã tìm ra một mô hình giải thích định lượng sự chậm trễ này.
 
-::: theorem thm:cgm-greenbaum (Greenbaum)
+::: theorem thm:cgm-greenbaum (Greenbaum) {lean="none: a statement about rounding errors in floating point with intervals of unspecified width, and the book has no model of floating point in Lean"}
 Chạy $k$ bước CG trong dấu phẩy động trên $A x = b$. Khi đó có một ma trận đối xứng xác định dương $\hat A$, nói chung có cấp lớn hơn, với các trị riêng nằm trong những khoảng nhỏ quanh các trị riêng của $A$. Cũng có một vế phải $\hat b$ sao cho CG chính xác trên $\hat A \hat x = \hat b$ cho các chuẩn phần dư gần với các chuẩn được tính trong $k$ bước này. Độ rộng của các khoảng tiến tới 0 cùng với đơn vị làm tròn $u$.
 :::
 
@@ -38,7 +38,7 @@ Các trị riêng của $J_{120}$ từ CG trên ma trận Strakoš. (a) Số tr�
 
 Chuẩn phần dư thì rẻ, nhưng nó không phải là chuẩn năng lượng của sai số. Một đồng nhất thức ngắn cho ta một ước lượng.
 
-::: theorem thm:cgm-error-estimate (Sai số từ các hệ số)
+::: theorem thm:cgm-error-estimate (Sai số từ các hệ số) {lean="none: the identity is about the coefficients and residuals of the CG recurrence, and the CG iteration is not modelled in Lean"}
 Trong số học chính xác, với $k \ge 0$ và $d \ge 1$,
 $$ \lVert e_k \rVert_A^{2} - \lVert e_{k + d} \rVert_A^{2} = \sum_{j = k}^{k + d - 1} \alpha_j \lVert r_j \rVert^{2} . $$ {#eq:cgm-estimate}
 :::

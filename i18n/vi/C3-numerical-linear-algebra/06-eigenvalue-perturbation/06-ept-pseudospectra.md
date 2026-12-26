@@ -1,7 +1,7 @@
 ---
 title: Giả phổ
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/06-ept-pseudospectra.md
-source_hash: "7309ec3a"
+source_hash: "04b8bd72"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ma trận $(z I - A)^{-1}$ là giải thức của $A$ tại $z$. Tại các tr�
 Cho $\varepsilon > 0$. **Giả phổ** $\Lambda_\varepsilon(A)$, hay $\varepsilon$-giả phổ, là tập các $z \in \mathbb{C}$ với $\lVert (z I - A)^{-1} \rVert > 1 / \varepsilon$.
 :::
 
-::: theorem thm:ept-pseudospectra (Ba định nghĩa tương đương)
+::: theorem thm:ept-pseudospectra (Ba định nghĩa tương đương) {lean="none: the second set needs the smallest singular value of zI - A and the third the 2-norm of the perturbation, and Mathlib has no ordered singular values"}
 Với $\varepsilon > 0$, các tập sau bằng nhau:
 
 1. $\Lambda_\varepsilon(A) = \{ z : \lVert (z I - A)^{-1} \rVert > 1 / \varepsilon \}$;
@@ -34,7 +34,7 @@ Ngược lại, cho $\sigma = \sigma_{\min}(z I - A) < \varepsilon$ với $(z I 
 
 Bộ ba kỳ dị nhỏ nhất của $z I - A$ cho nhiễu nhỏ nhất làm $z$ thành một trị riêng, và nhiễu đó có hạng một. Các tập này mở, và mỗi thành phần chứa một trị riêng (@exr:ept-pseudospectra-components).
 
-::: proposition prop:ept-normal-pseudospectra (Giả phổ của ma trận chuẩn tắc)
+::: proposition prop:ept-normal-pseudospectra (Giả phổ của ma trận chuẩn tắc) {lean="none: the second and third parts need the 2-norm of the resolvent through an eigenbasis and the condition number of V in the 2-norm, and Mathlib has no such bound"}
 Với mọi $A$, $\Lambda_\varepsilon(A)$ chứa hợp của các đĩa mở bán kính $\varepsilon$ quanh các trị riêng. Nếu $A$ chuẩn tắc, nó bằng hợp này. Nếu $A = V \Lambda V^{-1}$, nó nằm trong hợp của các đĩa bán kính $\varepsilon \kappa(V)$.
 :::
 

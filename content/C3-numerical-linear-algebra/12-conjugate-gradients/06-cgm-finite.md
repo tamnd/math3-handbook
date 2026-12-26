@@ -18,7 +18,7 @@ CG in floating point does converge, but later. Each time a Ritz value converges 
 
 A. Greenbaum found a model that explains the delay quantitatively.
 
-::: theorem thm:cgm-greenbaum (Greenbaum)
+::: theorem thm:cgm-greenbaum (Greenbaum) {lean="none: a statement about rounding errors in floating point with intervals of unspecified width, and the book has no model of floating point in Lean"}
 Run $k$ steps of CG in floating point on $A x = b$. There is a symmetric positive definite matrix $\hat A$, of larger order in general, whose eigenvalues lie in small intervals about the eigenvalues of $A$. There is also a right side $\hat b$ such that exact CG on $\hat A \hat x = \hat b$ produces residual norms close to the computed ones for these $k$ steps. The width of the intervals tends to 0 with the unit roundoff $u$.
 :::
 
@@ -34,7 +34,7 @@ The eigenvalues of $J_{120}$ from CG on the matrix of Strakoš. (a) The number o
 
 The residual norm is cheap, but it is not the energy norm of the error. A short identity gives an estimate.
 
-::: theorem thm:cgm-error-estimate (The error from the coefficients)
+::: theorem thm:cgm-error-estimate (The error from the coefficients) {lean="none: the identity is about the coefficients and residuals of the CG recurrence, and the CG iteration is not modelled in Lean"}
 In exact arithmetic, for $k \ge 0$ and $d \ge 1$,
 $$ \lVert e_k \rVert_A^{2} - \lVert e_{k + d} \rVert_A^{2} = \sum_{j = k}^{k + d - 1} \alpha_j \lVert r_j \rVert^{2} . $$ {#eq:cgm-estimate}
 :::

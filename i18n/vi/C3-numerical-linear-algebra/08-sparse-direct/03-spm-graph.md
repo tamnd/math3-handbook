@@ -1,7 +1,7 @@
 ---
 title: Đồ thị của một ma trận
 source: content/C3-numerical-linear-algebra/08-sparse-direct/03-spm-graph.md
-source_hash: "49f9fabe"
+source_hash: "01774129"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Các đồ thị khử của @fig:spm-graph. (a) Sau khi bỏ đỉnh 1 (rỗng)
 
 Một định lý của Rose, Tarjan và Lueker đọc cấu trúc của $L$ trực tiếp từ đồ thị của $A$ [@rose1976].
 
-::: lemma lem:spm-elimination-path (Các cạnh của các đồ thị khử)
+::: lemma lem:spm-elimination-path (Các cạnh của các đồ thị khử) {lean="none: the elimination graphs G_k are defined in the text by the steps of symbolic elimination, which Mathlib does not model"}
 Cho $0 \le k < u, w$. Khi đó $\{u, w\}$ là một cạnh của $G_k$ khi và chỉ khi $G(A)$ có một đường đi từ $u$ tới $w$ mà mọi đỉnh trong của nó đều không lớn hơn $k$.
 :::
 
@@ -48,7 +48,7 @@ Cho $k \ge 1$, và cho $u, w > k$. Giả sử $\{u, w\}$ là một cạnh của 
 Ngược lại, lấy một đường đi từ $u$ tới $w$ với các đỉnh trong không lớn hơn $k$. Nếu $k$ không nằm trên nó, $\{u, w\}$ là một cạnh của $G_{k-1}$ theo giả thiết quy nạp, và việc bỏ $k$ giữ nguyên cạnh này. Nếu $k$ nằm trên nó, $k$ cắt nó thành hai đường đi với các đỉnh trong không lớn hơn $k - 1$. Vậy $\{u, k\}$ và $\{k, w\}$ là các cạnh của $G_{k-1}$, và bước $k$ nối $u$ với $w$.
 :::
 
-::: theorem thm:spm-fill-path (Định lý đường đi lấp đầy)
+::: theorem thm:spm-fill-path (Định lý đường đi lấp đầy) {lean="none: the statement assumes that no cancellation occurs, a structural assumption that the text leaves informal, and Mathlib has no symbolic Cholesky factorization"}
 Cho $i > j$. Khi đó $l_{ij} \ne 0$ khi và chỉ khi $G(A)$ có một đường đi từ $i$ tới $j$ mà mọi đỉnh trong của nó đều nhỏ hơn $j$.
 :::
 
@@ -70,7 +70,7 @@ $$1 + (c_j - 1) + (c_j - 1)c_j = c_j^{2}$$
 
 flop, và phép phân tích tốn $W = \sum_j c_j^{2}$ flop, khoảng $n^{3}/3$ với một ma trận dày đặc.
 
-::: proposition prop:spm-band-grid (Thứ tự băng của lưới)
+::: proposition prop:spm-band-grid (Thứ tự băng của lưới) {lean="none: the count rests on the fill path theorem, thm:spm-fill-path, which is also not stated, and on a count of paths in the grid"}
 Cho $A$ là ma trận 5 điểm của lưới $k \times k$ theo thứ tự tự nhiên, $k \ge 2$, nên $n = k^{2}$. Với $i > j$, $l_{ij} \ne 0$ khi và chỉ khi $i - j \le k$ và cặp đó không phải là hai điểm của hàng đầu tiên của lưới cách nhau ít nhất 2. Vậy
 
 $$\operatorname{nnz}(L) = k^{3} + k - 1,$$ {#eq:spm-band-count}

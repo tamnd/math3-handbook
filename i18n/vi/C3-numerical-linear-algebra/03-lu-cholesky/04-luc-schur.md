@@ -1,7 +1,7 @@
 ---
 title: Phần bù Schur
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/04-luc-schur.md
-source_hash: "2b4954f1"
+source_hash: "a27c9153"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Với $k = 1$, định lý cho lại sự tồn tại của [[cholesky-factoriza
 
 Điều tương tự đúng cho tính chéo trội. C1 đã chứng minh rằng một bước của phép khử giữ tính chéo trội ngặt theo hàng (@thm:dls-diagonal-dominance).
 
-::: proposition prop:luc-dominance-kept (Phần bù Schur của các ma trận chéo trội)
+::: proposition prop:luc-dominance-kept (Phần bù Schur của các ma trận chéo trội) {lean="none: C1 ties only the case of one step, thm:dls-diagonal-dominance, and k steps need the quotient property of Schur complements, which Mathlib does not have"}
 Nếu $A$ [[strictly-diagonally-dominant|chéo trội ngặt]] theo hàng, thì với mọi $k$, khối $A_{11}$ khả nghịch và phần bù Schur của $A_{11}$ chéo trội ngặt theo hàng. Điều tương tự đúng theo cột.
 :::
 

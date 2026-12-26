@@ -1,7 +1,7 @@
 ---
 title: Miền giá trị số và tăng trưởng tạm thời
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/07-ept-field.md
-source_hash: "cafd1ca0"
+source_hash: "49443457"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Với một vectơ riêng đơn vị $x$ có $A x = \lambda x$, ta được $x^{
 
 Với một ma trận $2 \times 2$, $W(A)$ có một mô tả chính xác.
 
-::: proposition prop:ept-elliptical-range (Định lý miền elip)
+::: proposition prop:ept-elliptical-range (Định lý miền elip) {lean="none: the description of the field of values of a 2 by 2 matrix as an elliptical disc needs a long computation in the plane, and Mathlib has no elliptical discs"}
 Cho $A$ cỡ $2 \times 2$ với các trị riêng $\lambda_1$ và $\lambda_2$. Khi đó $W(A)$ là hình elip đóng có các tiêu điểm $\lambda_1$ và $\lambda_2$ và trục nhỏ có độ dài $\operatorname{dep}(A)$. Nếu $\operatorname{dep}(A) = 0$, nó là đoạn thẳng từ $\lambda_1$ tới $\lambda_2$.
 :::
 
@@ -45,7 +45,7 @@ $W(A) \subseteq \mathcal{E}$: theo bất đẳng thức Cauchy-Schwarz, $u^{2} =
 $\mathcal{E} \subseteq W(A)$: với $s$ cố định, các điểm @eq:ept-2x2-field tạo thành đường tròn tâm $a \cos s$ bán kính $B \sin s$. Một điểm $(u, v)$ nằm trên đường tròn đó khi $h = u^{2} + v^{2} - B^{2} - 2 a u \gamma + R^{2} \gamma^{2}$ bằng không, với $\gamma = \cos s$. Tại $\gamma = \pm 1$, $h = (u \mp a)^{2} + v^{2} \ge 0$. Tại $\gamma = a u / R^{2}$, $h = B^{2} (u^{2} / R^{2} + v^{2} / B^{2} - 1) \le 0$ trên $\mathcal{E}$. Vậy $h$ có một không điểm. Nếu $b = 0$, các điểm lấp đầy đoạn $[-a, a]$.
 :::
 
-::: theorem thm:ept-toeplitz-hausdorff (Toeplitz và Hausdorff)
+::: theorem thm:ept-toeplitz-hausdorff (Toeplitz và Hausdorff) {lean="none: the proof reduces to the elliptical range theorem for compressions of order 2, prop:ept-elliptical-range, which is also not stated"}
 Miền giá trị số của mọi ma trận vuông là lồi.
 :::
 
@@ -85,7 +85,7 @@ Với các lũy thừa, $\lVert A^k \rVert \to 0$ khi [[spectral-radius|bán kí
 $$ K(A) = \sup_{\lvert z \rvert > 1} (\lvert z \rvert - 1) \, \lVert (z I - A)^{-1} \rVert . $$ {#eq:ept-kreiss}
 Theo ngôn ngữ giả phổ, $K(A) > \eta / \varepsilon$ khi $\Lambda_\varepsilon(A)$ chứa một điểm với $\lvert z \rvert > 1 + \eta$.
 
-::: theorem thm:ept-kreiss (Định lý ma trận Kreiss)
+::: theorem thm:ept-kreiss (Định lý ma trận Kreiss) {lean="none: the upper bound needs a contour integral of the resolvent and a bound on the arc length of rational curves, and Mathlib has no such estimate"}
 Với mọi ma trận $A$ cỡ $n \times n$,
 $$ K(A) \le \sup_{k \ge 0} \lVert A^k \rVert \le e \, n \, K(A) . $$
 :::

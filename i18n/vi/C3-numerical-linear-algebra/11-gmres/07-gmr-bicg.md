@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp dùng hai không gian Krylov
 source: content/C3-numerical-linear-algebra/11-gmres/07-gmr-bicg.md
-source_hash: "4037b0ba"
+source_hash: "ca096d5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Bộ tiền điều kiện quan trọng hơn việc chọn giữa các phương 
 
 Với Gram-Schmidt cải biên, các vectơ Arnoldi mất tính trực giao, như các vectơ Lanczos (@sec:arn-finite). Với GMRES điều này không gây hại. Cho $\varepsilon_{\mathrm{mach}}$ là epsilon máy.
 
-::: theorem thm:gmr-mgs-stable (Paige, Rozložník và Strakoš)
+::: theorem thm:gmr-mgs-stable (Paige, Rozložník và Strakoš) {lean="none: a statement about rounding errors in floating point with an unspecified polynomial pi(n), and the book has no model of floating point in Lean"}
 Cho $A$ khả nghịch với $\varepsilon_{\mathrm{mach}} \, \kappa(A) \, n^{c}$ đủ nhỏ với một hằng số $c$ vừa phải. GMRES với Gram-Schmidt cải biên trong dấu phẩy động tính được, ở một bước $k \le n$ nào đó, một $x_k$ có sai số ngược theo chuẩn
 $$ \frac{\lVert b - A x_k \rVert}{\lVert b \rVert + \lVert A \rVert \lVert x_k \rVert} \le \pi(n) \, \varepsilon_{\mathrm{mach}} , $$
 trong đó $\pi(n)$ là một đa thức bậc thấp theo $n$.

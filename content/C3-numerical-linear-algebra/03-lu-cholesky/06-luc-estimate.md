@@ -4,7 +4,7 @@ title: Estimating the condition number
 
 The bound of @thm:dls-wilkinson turns into an error bound for $\hat{x}$ only through the condition number, $\kappa_1(A) = \lVert A \rVert_1 \lVert A^{-1} \rVert_1$. The norm $\lVert A \rVert_1$ is the largest column sum of $\lvert A \rvert$ (@sec:cond-matrix-norms) and costs $n^{2}$ operations. The norm of the inverse is harder. Computing $A^{-1}$ from the factors costs about $\frac{4}{3} n^{3}$ flops, twice the factorization, to learn one number of which only the order of magnitude matters.
 
-::: definition def:luc-condition-estimator (Condition estimator)
+::: definition def:luc-condition-estimator (Condition estimator) {lean="none: an informal definition, since within a modest factor in practice is not a mathematical condition"}
 A **condition estimator** is an algorithm that computes, from a factorization of $A$ and $O(n^{2})$ further operations, a number $\gamma$ with $\gamma \le \lVert A^{-1} \rVert$ that is in practice within a modest factor of $\lVert A^{-1} \rVert$. The estimate of $\kappa(A)$ is then $\lVert A \rVert \gamma$.
 :::
 
@@ -30,7 +30,7 @@ The method needs only products with $B$ and with $B^{\mathsf T}$, and it returns
 
 For $B = A^{-1}$, a product $B x$ is a solve with the factors of $A$ and $B^{\mathsf T} \xi$ is a solve with the transposed factors, so each step costs about $4 n^{2}$ flops. The function `Hager` of the package `lu` stops after at most five steps.
 
-::: theorem thm:luc-hager (Hager's method)
+::: theorem thm:luc-hager (Hager's method) {lean="none: the statement is about the steps of an algorithm that the text gives in pseudocode, and Mathlib does not model it"}
 In exact arithmetic, @alg:luc-hager has these properties.
 
 1. Every estimate satisfies $\gamma \le \lVert B \rVert_1$.

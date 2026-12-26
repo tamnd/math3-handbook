@@ -28,7 +28,7 @@ It is also the distance $\lVert X X^{*} - Y Y^{*} \rVert$ of the orthogonal proj
 
 Let $A$ and $A + E$ be Hermitian, with $(A + E) \hat{X} = \hat{X} \hat{\Lambda}_1$ for an $n \times k$ orthonormal $\hat{X}$ and a diagonal $\hat{\Lambda}_1$ with entries in $[a, b]$. Let $A = [X_1, X_2] \operatorname{diag}(\Lambda_1, \Lambda_2) [X_1, X_2]^{*}$ be a unitary diagonalization, with $X_1$ of size $n \times k$.
 
-::: theorem thm:ept-davis-kahan (Davis and Kahan, the sin theta theorem)
+::: theorem thm:ept-davis-kahan (Davis and Kahan, the sin theta theorem) {lean="none: the statement uses the setting of the text, an exact and an approximate invariant subspace, and the proof solves a Sylvester equation with separated spectra, which Mathlib does not treat"}
 In this setting, let $\delta > 0$ and suppose every eigenvalue in $\Lambda_2$ lies outside the interval $(a - \delta, b + \delta)$. Then
 $$ \lVert \sin \Theta(X_1, \hat{X}) \rVert \le \frac{\lVert E \hat{X} \rVert}{\delta} \le \frac{\lVert E \rVert}{\delta} . $$ {#eq:ept-davis-kahan}
 :::

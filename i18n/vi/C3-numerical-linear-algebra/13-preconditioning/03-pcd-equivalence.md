@@ -1,7 +1,7 @@
 ---
 title: Tương đương phổ và chia tỉ lệ đường chéo
 source: content/C3-numerical-linear-algebra/13-preconditioning/03-pcd-equivalence.md
-source_hash: "782301c3"
+source_hash: "60d4f06b"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Phản ví dụ: các phân tích không đầy đủ của @sec:pcd-incomplete 
 
 Bộ tiền điều kiện rẻ nhất là một ma trận đường chéo $M = D$. Với PCG, $D^{-1/2} A D^{-1/2}$ đóng vai trò của $\hat{A}$. Khi $D = \operatorname{diag}(A)$, đây là phép chia tỉ lệ Jacobi, và nó cho một ma trận có đường chéo bằng 1. Trên bài toán mẫu nó không thay đổi gì, vì đường chéo là hằng (@pit:itm-jacobi-constant). Trên một ma trận bị chia tỉ lệ tồi, nó có thể thay đổi tất cả. Van der Sluis đã chứng minh rằng không có ma trận đường chéo nào khác làm tốt hơn nhiều [@vandersluis1969].
 
-::: theorem thm:pcd-van-der-sluis (Van der Sluis)
+::: theorem thm:pcd-van-der-sluis (Van der Sluis) {lean="none: the proof bounds the extreme eigenvalues of the scaled matrix by the number of nonzero entries in a row, and Mathlib has no minimax characterization of the eigenvalues"}
 Cho $A$ đối xứng xác định dương với nhiều nhất $q$ phần tử khác không trên mỗi hàng, và $D = \operatorname{diag}(A)$. Khi đó
 $$ \kappa ( D^{-1/2} A D^{-1/2} ) \le q \min_{E} \kappa ( E A E ) , $$ {#eq:pcd-van-der-sluis}
 trong đó $E$ chạy qua các ma trận đường chéo dương.

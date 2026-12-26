@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu toàn phần
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/07-svdc-tls.md
-source_hash: "efcd1d48"
+source_hash: "27f4d11f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một vectơ $x$ thỏa ràng buộc với một hiệu chỉnh nhỏ nhất là
 
 Viết $C = [A, \; b]$, cỡ $m \times (n + 1)$, và $\Delta C = [\Delta A, \; \Delta b]$. Ràng buộc nói rằng $(C + \Delta C) z = 0$ với $z = (x, -1)$. Vậy ta tìm ma trận gần $C$ nhất có một vectơ trong hạt nhân với phần tử cuối khác 0. Theo @thm:eckart-young, ma trận gần nhất có hạng $n$ đến từ bộ ba kỳ dị cuối cùng của $C$.
 
-::: theorem thm:svdc-tls (Nghiệm của bình phương tối thiểu toàn phần)
+::: theorem thm:svdc-tls (Nghiệm của bình phương tối thiểu toàn phần) {lean="none: the proof needs the Eckart-Young theorem for the matrix [A, b] and the interlacing of the singular values of A and of [A, b], and Mathlib has neither"}
 Cho $C = [A, \; b]$ có các giá trị kỳ dị $\sigma_1(C) \ge \dots \ge \sigma_{n + 1}(C)$, và cho $v$ là một vectơ kỳ dị phải đơn vị của $C$ ứng với $\sigma_{n + 1}(C)$, có các thành phần $v_1, \dots, v_{n + 1}$. Nếu
 $$ \sigma_n(A) > \sigma_{n + 1}(C) , $$ {#eq:svdc-tls-cond}
 thì $v_{n + 1} \ne 0$, và bài toán @eq:svdc-tls có nghiệm duy nhất

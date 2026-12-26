@@ -8,7 +8,7 @@ A shifted step @eq:qra-step makes the last row run inverse iteration with the sh
 
 The Rayleigh shift is $s = h_{nn} = e_n^{\mathsf T} H e_n$, the Rayleigh quotient of $e_n$. When $h_{n, n - 1}$ is small, $e_n^{\mathsf T}$ is nearly a left eigenvector, and $h_{nn}$ is nearly its eigenvalue.
 
-::: theorem thm:qra-rayleigh-quadratic (The Rayleigh shift converges quadratically)
+::: theorem thm:qra-rayleigh-quadratic (The Rayleigh shift converges quadratically) {lean="none: the bound needs the smallest singular value of a leading block and the exact form of one QR step by Givens rotations, and Mathlib has neither"}
 Let $H$ be upper Hessenberg of order $n$, let $s = h_{nn}$ and $\varepsilon = \lvert h_{n, n - 1} \rvert$. Let $H_{11}$ be the leading principal submatrix of order $n - 1$, and let $H_{11} - s I$ have the smallest singular value $\delta > 0$. Then the step @eq:qra-step gives
 $$ \lvert h'_{n, n - 1} \rvert \le \frac{\varepsilon^{2} \lVert H(1{:}n{-}1, n) \rVert_2}{\delta^{2}} . $$ {#eq:qra-rayleigh-bound}
 If $H$ is symmetric tridiagonal, then $\lvert h'_{n, n - 1} \rvert \le \varepsilon^{3} / \delta^{2}$.
@@ -52,7 +52,7 @@ The [[wilkinson-shift|Wilkinson shift]] is the eigenvalue of the trailing $2 \ti
 
 When $h_{n, n - 1}$ is small, the Wilkinson shift differs from $h_{nn}$ by $O(\varepsilon)$, and by $O(\varepsilon^{2})$ in the symmetric case. The local rates of @thm:qra-rayleigh-quadratic then hold for it too (@exr:qra-rayleigh-quadratic-proof). Its strength is global.
 
-::: theorem thm:qra-wilkinson-global (Global convergence of the Wilkinson shift)
+::: theorem thm:qra-wilkinson-global (Global convergence of the Wilkinson shift) {lean="none: the convergence is about the whole run of the shifted QR algorithm on every unreduced tridiagonal matrix, and Mathlib has no QR algorithm"}
 Let $T$ be a real symmetric unreduced tridiagonal matrix. The QR algorithm with the Wilkinson shift makes $t_{n, n - 1}$ tend to zero for every such $T$. The convergence is at least quadratic, and cubic in the generic case.
 :::
 
