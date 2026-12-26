@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.54pt" height="122.25pt" viewBox="0 0 264.54 122.25">
 <!-- figure d12-srt-median-of-medians from figs/D12/d12-srt-median-of-medians.py, function mom; fig:srt-median-of-medians -->
-<metadata id="m3-figure">{"name": "d12-srt-median-of-medians", "source": "figs/D12/d12-srt-median-of-medians.py", "function": "mom", "labels": ["fig:srt-median-of-medians"], "sha256": "2555d295706b084d8634a63b3ae34bc6d05859c7bb067d5023689de76cbd6bbc", "alt": "Nine columns of five dots, each column sorted upward, and the columns ordered by their middle dots. The middle dot of the middle column is ringed and marked x. A shaded box covers the lower three dots of the five left columns, marked at most x; another shaded box covers the upper three dots of the five right columns, marked at least x. An arrow in each column points upward, to larger keys."}</metadata>
+<metadata id="m3-figure">{"name": "d12-srt-median-of-medians", "source": "figs/D12/d12-srt-median-of-medians.py", "function": "mom", "labels": ["fig:srt-median-of-medians"], "sha256": "8f8c44f5251dbc8d550d0cae7c02f4bcb80ec630a874e02452b728e56cf6c978", "alt": "Nine columns of five dots, each column sorted upward, and the columns ordered by their middle dots. The middle dot of the middle column is ringed and marked x. A shaded box covers the lower three dots of the five left columns, marked at most x; another shaded box covers the upper three dots of the five right columns, marked at least x. One arrow at the right side points upward, to larger keys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

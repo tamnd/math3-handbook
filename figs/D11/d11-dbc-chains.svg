@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.49pt" height="117.85pt" viewBox="0 0 358.49 117.85">
 <!-- figure d11-dbc-chains from figs/D11/d11-dbc-chains.py, function chains; fig:dbc-chains -->
-<metadata id="m3-figure">{"name": "d11-dbc-chains", "source": "figs/D11/d11-dbc-chains.py", "function": "chains", "labels": ["fig:dbc-chains"], "sha256": "e343ad31155233ff924cfdc9900bfd0127f335777adb7e7494d5ed958628047e", "alt": "Sixteen subsets of 1, 2, 3, 4 in five rows by size, from the empty set at the bottom to 1234 at the top, joined by lines where one set is the other plus one element. The set 12 is circled. Four paths from the bottom to the top pass through it, drawn thick: through 1 or 2 below it, and through 123 or 124 above it."}</metadata>
+<metadata id="m3-figure">{"name": "d11-dbc-chains", "source": "figs/D11/d11-dbc-chains.py", "function": "chains", "labels": ["fig:dbc-chains"], "sha256": "390f06a162eb0c54c5805e0fa601563956cae30d94d970574809d555fb32c96f", "alt": "Sixteen subsets of 1, 2, 3, 4 in five rows by size, from the empty set at the bottom to 1234 at the top, joined by lines where one set is the other plus one element. The set 12 is shaded and has a heavy outline. Four paths from the bottom to the top pass through it, drawn thick: through 1 or 2 below it, and through 123 or 124 above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

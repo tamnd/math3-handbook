@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.88pt" height="142.41pt" viewBox="0 0 291.88 142.41">
 <!-- figure d3-lcol-thomassen-no-chord from figs/D3/d3-lcol-thomassen-no-chord.py, function nochord; fig:lcol-thomassen-no-chord -->
-<metadata id="m3-figure">{"name": "d3-lcol-thomassen-no-chord", "source": "figs/D3/d3-lcol-thomassen-no-chord.py", "function": "nochord", "labels": ["fig:lcol-thomassen-no-chord"], "sha256": "a32f073cf64b46b2ef7a9ea3655c6cfd5e35988320df9d63da91ce2a9736f2a5", "alt": "Two panels with a near-triangulation inside a hexagon v1, v2, v3, v4, v(k-1), v(k), with v(k) at the left. (a) The outer cycle is thick; v(k) is joined to v1, to three inner dots u1, u2, u3 and to v(k-1), and these edges are drawn thick. (b) v(k) and its edges are grey, and the new outer cycle v1, v2, v3, v4, v(k-1), u3, u2, u1 is thick; the dots u1, u2, u3 are now on the outer cycle."}</metadata>
+<metadata id="m3-figure">{"name": "d3-lcol-thomassen-no-chord", "source": "figs/D3/d3-lcol-thomassen-no-chord.py", "function": "nochord", "labels": ["fig:lcol-thomassen-no-chord"], "sha256": "95a8a27856618e76b22b262068d231757d2e104714e4bad23a0845d379a88cc5", "alt": "Two panels with a near-triangulation inside a hexagon v1, v2, v3, v4, v(k-1), v(k), with v(k) at the left. (a) The outer cycle is thick; v(k) is joined to v1 and v(k-1) on it, and by three dashed edges to the inner dots u1, u2, u3; one more dot z lies further inside. (b) v(k) and its edges are grey, and the new outer cycle v1, v2, v3, v4, v(k-1), u3, u2, u1 is thick; the dots u1, u2, u3 are now on the outer cycle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

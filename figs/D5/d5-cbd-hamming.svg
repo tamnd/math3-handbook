@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.36pt" height="209.23pt" viewBox="0 0 215.36 209.23">
 <!-- figure d5-cbd-hamming from figs/D5/d5-cbd-hamming.py, function hamming; no label -->
-<metadata id="m3-figure">{"name": "d5-cbd-hamming", "source": "figs/D5/d5-cbd-hamming.py", "function": "hamming", "labels": [], "sha256": "cb903d3411ac1a18f7c8b0aff07db7ce1e8f9236319c769d5829cae68c81c020", "alt": "A square grid of 8 by 8 cells, one for each binary word of length 6. Rows are named by the first three bits and columns by the last three. Eight codewords, one in each row and one in each column, have a thick frame. Each has six more cells of its shade and number, three in its row and three in its column. No cell belongs to two balls, and 8 white cells belong to none."}</metadata>
+<metadata id="m3-figure">{"name": "d5-cbd-hamming", "source": "figs/D5/d5-cbd-hamming.py", "function": "hamming", "labels": [], "sha256": "0d9471ab85a63e1a63f9dafa70d4b735c141f63c118c1780ebe2cfc3e573026d", "alt": "A square grid of 8 by 8 cells, one for each binary word of length 6. Rows are named by the first three bits and columns by the last three. Eight codewords, one in each row and two in each of the columns 000, 011, 101 and 110, have a thick frame. Each has six more cells of its shade and number, three in its row and three in its column. No cell belongs to two balls, and 8 white cells belong to none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

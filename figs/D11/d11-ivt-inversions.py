@@ -32,8 +32,9 @@ assert len(CROSS) == inversions(P) == 8
 assert set(CROSS) == {(min(P[i], P[j]), max(P[i], P[j])) for i, j in combinations(range(N), 2) if P[i] > P[j]}
 
 ALT = ("Two rows of six boxes. The top row holds 1 to 6 in order, the bottom row 3, 6, 1, 5, 2, 4. A straight string "
-       "joins each number in the top row to the same number in the bottom row. The strings cross at eight points, "
-       "marked with dots: one for each pair of numbers that stands in the wrong order.")
+       "joins each number in the top row to the same number in the bottom row. Eight pairs of strings cross, one for "
+       "each pair of numbers that stands in the wrong order. The crossing points are marked with dots; there are six "
+       "dots, since the strings of 4, 5 and 6 all cross at one point.")
 
 S = 0.36
 

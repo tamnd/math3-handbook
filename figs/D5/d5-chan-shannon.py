@@ -34,10 +34,10 @@ YMIN = -7
 assert all(log10(v) > YMIN for _, v in REP + HAM)
 
 ALT = ("A plot of the failure probability, on a logarithmic scale from 10^-7 to 1, against the rate R from 0 to 1. "
-       "Open circles for the repetition codes of length 1, 3, 5 and 7 lie at the left: the lower the rate, the "
-       "smaller the failure, down to about 3 in 10^7 at rate 1/7. Dots for the Hamming codes of length 3 to 127 "
-       "rise from the lower left to the upper right, from 0.0003 at rate 1/3 to 0.36 at rate 0.94. A dashed "
-       "vertical line at R = 0.919 marks the capacity.")
+       "Open circles mark the repetition codes of length 7, 5, 3 and 1 at the rates 1/7, 1/5, 1/3 and 1: the lower "
+       "the rate, the smaller the failure, from 0.01 at rate 1 down to about 3 in 10^7 at rate 1/7. Dots for the "
+       "Hamming codes of length 3 to 127 rise from the lower left to the upper right, from 0.0003 at rate 1/3 to "
+       "0.36 at rate 0.94. A dashed vertical line at R = 0.919 marks the capacity.")
 
 
 @figure("d5-chan-shannon", size=(FULL, 2.6), aspect="auto", alt=ALT)

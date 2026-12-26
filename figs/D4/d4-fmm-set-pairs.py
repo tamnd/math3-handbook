@@ -25,9 +25,9 @@ for order in permutations(G):
     assert len(hold) == 1
     ROWS.append((order, hold[0]))
 
-ALT = ("Six rows, one for each order of 1, 2 and 3. In each row the three numbers stand in that order; the first two "
-       "form the set A_i and are drawn in one color, the last is B_i in another color, and the row is labeled E_i "
-       "with i the last number. Each row has exactly one event.")
+ALT = ("Six boxes in two rows of three, one for each order of 1, 2 and 3. In each box the three numbers stand in "
+       "that order; the first two form the set A_i and are drawn in one color, the last is B_i in another color, and "
+       "the box is labeled E_i with i the last number. Each box has exactly one event.")
 
 
 @figure("d4-fmm-set-pairs", size=(FULL, 1.4), panels=1, share=False, aspect="auto", alt=ALT)
