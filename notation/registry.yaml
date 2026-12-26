@@ -13294,6 +13294,8 @@ symbols:
         meaning: 'the z-transform of the signal x, as X(z)'
       - scope: T3/02-zeta-critical-strip
         meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
+      - scope: D14/07-counting-complexity
+        meaning: the matrix X without the rows in O and the columns in I, as X(O; I)
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -16516,8 +16518,8 @@ symbols:
     meaning: the group of the 60 even permutations of five points
     volume: D14
   # D14 Computational Complexity, Chapter 7
-  - latex: '\operatorname{perm}'
-    meaning: 'the permanent of a square matrix, as \operatorname{perm} M'
+  - latex: '\operatorname{perm} .'
+    meaning: the permanent of a square matrix
     concept: matrix-permanent
     volume: D14
   - latex: '\mathrm{\#P}'
@@ -16540,9 +16542,9 @@ symbols:
     meaning: "Valiant's matrix for the formula \\varphi"
     concept: valiant-permanent-theorem
     volume: D14
-  - latex: 'X(O; I)'
-    meaning: the matrix X without the rows in O and the columns in I
-    volume: D14
+    local:
+      - scope: G9/07-handle-decompositions
+        meaning: the result of a surgery on M
   - latex: '\mathrm{\oplus P}'
     meaning: the sets on which a function that counts certificates is odd, and even outside
     concept: parity-p-class
