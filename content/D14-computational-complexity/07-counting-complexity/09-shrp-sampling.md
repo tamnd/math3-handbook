@@ -24,7 +24,7 @@ Run the scheme with $e = 2$. If $\varphi$ is satisfiable, then $F \geq \frac12 \
 
 A *term* is a conjunction of literals, and a formula in *disjunctive normal form* is a disjunction $t_1 \vee \dots \vee t_m$ of terms. One term without a contradiction makes it satisfiable, but the exact count is hard. If $\varphi$ is a CNF with $n$ variables, then $\neg \varphi$ has a disjunctive normal form with one term for each clause, and it has $2^n - \mathrm{\#SAT}(\varphi)$ satisfying assignments. So this count is $\mathrm{\#P}$-complete.
 
-The naive method draws random assignments and counts the good ones. If only $2^{-n/2}$ of all assignments are good, it sees none in polynomial time (@exr:shrp-naive). R. M. Karp, M. Luby and N. Madras draw from a smaller set [@karplubymadras1989].
+The naive method draws random assignments and counts the good ones. If only $2^{-n/2}$ of all assignments are good, then for large $n$ it sees none in polynomial time, with high probability (@exr:shrp-naive). R. M. Karp, M. Luby and N. Madras draw from a smaller set [@karplubymadras1989].
 
 We put the sets of all terms side by side. An assignment that fulfils five terms then occurs five times, and we count it only once, at the first term that it fulfils.
 
@@ -55,7 +55,7 @@ $$ (x_1 \wedge x_2 \wedge x_3 \wedge x_4) \vee (x_3 \wedge x_4 \wedge x_5 \wedge
 Each term leaves two variables free, so $|S_1| = |S_2| = |S_3| = 4$ and $|U| = 12$. The word $111111$ is in $S_1$ and $S_2$, the word $011111$ is in $S_2$ and $S_3$, and $S_1 \cap S_3$ is empty. So $s = 12 - 2 = 10$. Here $2^L = 16$, and a sample is a hit with probability $\frac{10}{16}$. A random assignment is good with probability $\frac{10}{64}$. For an error of $5$ percent the theorem asks for $8 \cdot 3 \cdot 400 = 9600$ samples.
 :::
 
-Here is the method as a program. A word of $n$ bits is a number, and a term is stored as two such numbers: the variables that must be $1$, and those that must be $0$. The function `first` finds the first term that an assignment fulfils.
+Here is the method as a program. A word of $n$ bits is a number. A value of the type `Term` has two such numbers: `Pos` for the variables that must be $1$, and `Neg` for those that must be $0$. The method `assignment` puts the binary digits of $z$ on the free variables. The function `first` finds the first term that an assignment fulfils.
 
 ```go file=examples/D14/counting/karpluby.go region=karp-luby
 // KarpLuby estimates the number of assignments of n <= 50 bits that fulfil at least one term. It
@@ -95,19 +95,19 @@ For ten random formulas with $20$ variables and $12$ terms and $e = 20$ its erro
 
 ## Samples and counts
 
-Counts give samples. If we can count the satisfying assignments of each formula, then we can draw one uniformly, bit by bit (@exr:shrp-sampling). In the other direction the fraction of the samples with $x_1 = 1$ shows how the count splits into two parts, and we go on with the larger part. M. R. Jerrum, L. G. Valiant and V. V. Vazirani made this exact for all problems whose certificates can be chosen bit by bit, such that the rest is a problem of the same kind [@jerrumvaliantvazirani1986]. For these problems there is a fully polynomial randomized approximation scheme if and only if there is a machine in polynomial time that draws certificates almost uniformly. We state this without proof.
+Counts give samples. If we can count the satisfying assignments of each formula, then we can draw one uniformly, bit by bit (@exr:shrp-sampling). In the other direction the fraction of the samples with $x_1 = 1$ shows how the count splits into two parts, and we go on with the larger part. M. R. Jerrum, L. G. Valiant and V. V. Vazirani made this exact for all problems whose certificates can be chosen bit by bit, such that the rest is a problem of the same kind [@jerrumvaliantvazirani1986]. For these problems there is a fully polynomial randomized approximation scheme if and only if there is a machine that draws certificates almost uniformly. Its law may differ from the uniform one by at most $\varepsilon$, and its time is polynomial in $|x|$ and $\log \frac{1}{\varepsilon}$. We state this without proof.
 
 ::: theorem thm:shrp-permanent-scheme (Jerrum, Sinclair and Vigoda) {lean="none: stated only; a statement about probabilistic machines"}
 The permanent of a square matrix with entries $0$ and $1$ has a fully polynomial randomized approximation scheme. The same holds for matrices with nonnegative integers in binary as entries.
 :::
 
-This theorem is stated and not proved here [@jerrumsinclairvigoda2004]. Its samples come from a Markov chain on the matchings of a bipartite graph.
+We do not prove it [@jerrumsinclairvigoda2004]. The samples come from a Markov chain on the matchings of a bipartite graph.
 
 ::: pitfall pit:shrp-scheme-hardness (Complete, but easy to approximate)
 The permanent of a matrix with entries $0$ and $1$ is $\mathrm{\#P}$-complete and has an approximation scheme. $\mathrm{\#SAT}$ is $\mathrm{\#P}$-complete too, and it has none unless $\mathrm{NP} = \mathrm{RP}$. This is no contradiction. The reduction to the permanent takes a remainder of the answer modulo a large number, and a small relative error destroys this remainder.
 :::
 
-For the perfect matchings of all graphs, bipartite or not, a preprint of September 23, 2026 claims such a scheme [@openai2026ar]. It is not refereed, and nothing in this book rests on it.
+For the perfect matchings of all finite simple graphs, bipartite or not, a preprint of September 23, 2026 claims such a scheme [@openai2026ar]. It is not refereed, and nothing in this book rests on it.
 
 ::: check chk:shrp-sampling
 1. A formula in disjunctive normal form has the two terms $x_1$ and $x_2$, and $n = 2$. What are $|U|$, $s$, $2^L$ and the probability of a hit?

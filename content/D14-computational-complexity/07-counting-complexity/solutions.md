@@ -61,7 +61,7 @@ $$ \operatorname{perm} X = \operatorname{perm} \begin{pmatrix} 1 & -1 & -1 \\ 1 
 
 ::: answer chk:shrp-link-chains
 1. It has $8$ matchings: $5$ without $e_4$, and $3 = 2 + 1$ matchings of the first two edges together with $e_4$. So $\rho_4 = \frac58$.
-2. If we remove $e_i$ from a perfect matching, the rest is not perfect. So $N_{i-1} \geq \frac12 N_i$ is false. The first numbers $N_i$ are $0$ if the graph has vertices, and a ratio can be so small that no sample shows it.
+2. If we remove $e_i$ from a perfect matching, the rest is not perfect. So $N_{i-1} \geq \frac12 N_i$ can be false. The first numbers $N_i$ are $0$ if the graph has vertices, and a ratio can be so small that no sample shows it.
 :::
 
 ## Exercises
@@ -149,7 +149,7 @@ The union can be a tiny part of the large box. The boxes $[0, 1]^d$ and $[1, 2]^
 ::: solution exr:shrp-sampling
 The machine asks for $s = \mathrm{\#SAT}(\varphi) \geq 1$. Let $2^L$ be the least power of $2$ with $2^L \geq s$. The machine tosses $L$ coins and gets a number $z < 2^L$. If $z \geq s$, it tries again, $k$ times in all. Each try has $z < s$ with probability more than $\frac12$. So all $k$ tries fail with probability less than $2^{-k}$. If $z < s$, then $z$ is uniform in $\{0, \dots, s - 1\}$.
 
-Now the machine finds the satisfying assignment number $z$ in the order of the words. For $i = 1, \dots, n$ it puts the chosen values of $x_1, \dots, x_{i-1}$ and $x_i = 0$ into $\varphi$, and asks for the count $c$. If $z < c$, it chooses $x_i = 0$. Otherwise it subtracts $c$ from $z$ and chooses $x_i = 1$. Different $z$ lead to different assignments, and all $s$ of them occur.
+Now the machine finds the satisfying assignment number $z$ in the order of the words. For $i = 1, \dots, n$ it adds to $\varphi$ the clauses with one literal that fix $x_1, \dots, x_{i-1}$ at the chosen values and $x_i$ at $0$. It asks for the count $c$ of the new formula. If $z < c$, it chooses $x_i = 0$. Otherwise it subtracts $c$ from $z$ and chooses $x_i = 1$. Different $z$ lead to different assignments, and all $s$ of them occur.
 :::
 
 ::: solution exr:shrp-independent-sets
@@ -191,7 +191,7 @@ Now let $I(k)$ be true. The words that one list $h$ isolates have different valu
 
 *Part 2.* The statement $I(k)$ says: there are $h_1, \dots, h_M$ such that for all $y, z_1, \dots, z_M$ there is an $i$ for which the following is false: $y, z_i \in T$, $z_i \neq y$ and $h_i(z_i) = h_i(y)$. A machine tries the $M$ numbers $i$. Take $S$, $m$ and $p$ as in the proof of @thm:shrp-stockmeyer and $T = S^\ell$ with $M = m \ell$. Then these are questions to one set in $\Sigma_2^p$.
 
-The machine first asks if $S$ is empty. Then it finds the least $k^* \geq 0$ for which $I(k^*)$ is true. It is at most $M + 1$, and
+The machine first asks if $S$ is empty. This question can go to the same set: a first letter says which of the two questions is asked. Then it finds the least $k^* \geq 0$ for which $I(k^*)$ is true. It is at most $M + 1$, and
 $$ \tfrac14 \cdot 2^{k^*} < |T| \leq M \cdot 2^{k^*} . $$
 The left bound holds for $k^* \geq 1$ since $I(k^* - 1)$ is false, and for $k^* = 0$ since $|T| \geq 1$. Take $\ell = 16 m p^2$ and $u = mp$. Then $\log M = \log (16 u^2) = 4 + 2 \log u \leq 4u$, so $\frac{1}{\ell} \log M \leq \frac{4 m p}{16 m p^2} = \frac{1}{4p}$. Also $\frac{2}{\ell} \leq \frac{1}{8p}$. So $R = 2^{k^*/\ell}$ fulfils $2^{-1/(4p)} |S| \leq R < 2^{1/(8p)} |S|$. These bounds are at least as good as those of @eq:shrp-root, and the rounding at the end of that proof gives $F$.
 :::

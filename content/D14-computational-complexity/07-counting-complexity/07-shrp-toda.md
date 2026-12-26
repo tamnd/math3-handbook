@@ -36,7 +36,7 @@ Each step squares the modulus. We write $g^{(i)}$ for $g$ applied $i$ times, wit
 $$ g^{(i)}(t) \equiv \begin{cases} -1 & \text{for odd } t , \\ 0 & \text{for even } t , \end{cases} \pmod{2^{2^i}} . $$ {#eq:shrp-toda}
 
 ::: example ex:shrp-toda-residues (From 4 to 16 and 256)
-The number $3$ is $-1$ modulo $4$, and $g(3) = 108 + 243 = 351 = 21 \cdot 16 + 15$ is $-1$ modulo $16$. The number $15$ is $-1$ modulo $16$, and $g(15) = 13{,}500 + 151{,}875 = 165{,}375 = 645 \cdot 256 + 255$ is $-1$ modulo $256$.
+The number $3$ is $-1$ modulo $4$, and $g(3) = 108 + 243 = 351 = 21 \cdot 16 + 15$ is $-1$ modulo $16$. The number $15$ is $-1$ modulo $16$, and $g(15) = 13\,500 + 151\,875 = 165\,375 = 645 \cdot 256 + 255$ is $-1$ modulo $256$.
 :::
 
 ::: lemma lem:shrp-iterate (The iterated function is a count) {lean="none: Mathlib has no class of counting functions"}

@@ -8,7 +8,7 @@ A random linear equation modulo $2$ removes about half of the solutions. If the 
 
 ## Random equations
 
-Let $n \geq 1$. For words $a, y \in \{0, 1\}^n$ put $a \cdot y = a_1 y_1 + \dots + a_n y_n$ modulo $2$. A *random equation* is the condition $a \cdot y = b$, where the $n + 1$ bits of $a$ and $b$ are independent fair coins. The program keeps $a$ and $b$ as numbers.
+Let $n \geq 1$. For words $a, y \in \{0, 1\}^n$ put $a \cdot y = a_1 y_1 + \dots + a_n y_n$ modulo $2$. A *random equation* is the condition $a \cdot y = b$, where the $n + 1$ bits of $a$ and $b$ are independent fair coins. The program keeps $a$ and $b$ as numbers. The function `fulfils` checks all equations for one word.
 
 ```go file=examples/D14/counting/unique.go region=equations
 // Equations draws k random linear equations modulo 2 for n bits. Each one is a pair of a mask and

@@ -26,7 +26,7 @@ This replacement does not change the total weight of the cycle covers.
 Look at the covers of the new graph. No cycle lies completely in the new vertices, except the loops, because all other arcs between new vertices lead toward $a_0$. So if a cover does not use an arc from $u$ to a new vertex, all new vertices use their loops. These covers correspond to the old covers without the arc from $u$ to $v$ of weight $w$. Otherwise the cover contains one path from $u$ through some of the new vertices to $v$. The new vertices that are not on the path use their loops. There are $2^i$ ways from $a_i$ to $a_0$, so there are $\sum_i w_i 2^i = w$ paths. These covers together have the same weight as the old covers with the arc.
 :::
 
-The program builds the chain from the end $a_0$ upward.
+The program builds the chain from the end $a_0$ upward. A value of the type `graph` is a square matrix of weights that can grow. The method `add` gives it new vertices and returns the first of them, and `arc` adds a weight to one entry.
 
 ```go file=examples/D14/counting/valiant.go region=weight
 // weight joins u to v with the weight w by arcs of the weight 1. The vertices a_k, ..., a_0 form a
@@ -82,7 +82,7 @@ $$ \operatorname{perm} A = \sum_{t=1}^{n+1} (-1)^{t-1} \binom{n+1}{t} \, v_t \qq
 with probability at least $1 - (n+1)\delta$. For $\delta \leq \frac{1}{3(n+1)}$ this is at least $\frac23$.
 :::
 
-The matrices $A + tR$ lie on a line through $A$ (@fig:shrp-line). Each point of the line except $A$ is a random matrix. On the line the permanent is a polynomial in one variable of small degree, so its values at the other points determine the value at $A$.
+The matrices $A + tR$ lie on a line through $A$ (@fig:shrp-line).
 
 ::: figure fig:shrp-line {fig=d14-shrp-line width=0.95}
 A line of matrices over $\mathbb{F}_5$ with the permanents of its five points. The point $t = 0$ is the given matrix, and the four others are random.
@@ -114,13 +114,13 @@ With @thm:shrp-zero-one this says: if the permanent is easy for most matrices, t
 
 The permanent has a second property of this kind. A function is [[downward-self-reducible|**downward self-reducible**]] if a machine computes it in polynomial time from its own values at shorter words. For the permanent we expand along the first row:
 $$ \operatorname{perm} M = \sum_{j=1}^{n} m_{1j} \operatorname{perm} M_{1j} , $$ {#eq:shrp-expand}
-where $M_{1j}$ is $M$ without the row $1$ and the column $j$. This follows from @eq:shrp-permanent if we sort the permutations by $j = \sigma(1)$. So $n$ questions about matrices with $n - 1$ rows are enough. Chapter 10 uses both properties.
+where $M_{1j}$ is $M$ without the row $1$ and the column $j$. This follows from @eq:shrp-permanent if we sort the permutations by $j = \sigma(1)$. So $n$ questions about matrices with $n - 1$ rows are enough. Chapter 10 uses polynomials on a line in a similar way.
 
 ## Permanents as determinants
 
-For two rows a permanent becomes a determinant if we change one sign, and @ex:shrp-no-signs shows that signs are not enough for three rows. We may take a larger matrix, whose entries are polynomials of degree at most $1$ in the entries $x_{ij}$, and ask for the least number of rows for which its determinant is $\operatorname{perm}(x_{ij})$. If this number were at most a polynomial in $n$, and the matrices were computable in polynomial time, then $\mathrm{P} = \mathrm{NP}$ would follow.
+For two rows a permanent becomes a determinant if we change one sign, and @ex:shrp-no-signs shows that signs are not enough for three rows. We may take a larger matrix, whose entries are polynomials of degree at most $1$ in the $x_{ij}$ with rational coefficients, and ask for the least number of rows for which its determinant is $\operatorname{perm}(x_{ij})$. If this number were at most a polynomial in $n$, and the matrices were computable in polynomial time, then $\mathrm{P} = \mathrm{NP}$ would follow.
 
-Three preprints of 2026 claim such bounds. None of them is refereed, and nothing in this book rests on them. The first, dated September 24, is about determinants over the complex numbers that equal the permanent of an $n \times n$ matrix or only approximate it. It claims that they need at least a constant times $n^3$ rows [@openai2026aq]. The other two are dated November 24 and speak about circuits with the gates $+$ and $\times$. One claims that Valiant's classes $\mathrm{VP}$ and $\mathrm{VNP}$, which are models of $\mathrm{P}$ and $\mathrm{\#P}$ for polynomials [@valiant1979a], are different over every field [@openai2026as]. The other claims a lower bound for the circuits of the permanent that is larger than each polynomial, over fields of a characteristic other than $2$ [@openai2026ap].
+Three preprints of 2026 claim such bounds. None of them is refereed, and nothing in this book rests on them. The first, dated September 24, is about determinants over the complex numbers that equal the permanent of an $n \times n$ matrix or only approximate it. It claims that they need at least a constant times $n^3$ rows [@openai2026aq]. The other two are dated November 24 and speak about circuits with the gates $+$ and $\times$. One claims that Valiant's classes $\mathrm{VP}$ and $\mathrm{VNP}$, which are models of $\mathrm{P}$ and $\mathrm{\#P}$ for polynomials [@valiant1979b], are different over every field [@openai2026as]. The other claims a lower bound for the circuits of the permanent that is larger than each polynomial, over fields of a characteristic other than $2$ [@openai2026ap].
 
 ::: check chk:shrp-zero-one
 1. Draw the chain for the weight $w = 5$. How many new vertices does it have? Count the ways from $u$ to $v$.

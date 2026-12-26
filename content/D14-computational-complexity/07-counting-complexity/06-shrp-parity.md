@@ -50,13 +50,13 @@ For the counts $2, 6, 4$ the expression @eq:shrp-or is $1 + 3 \cdot 7 \cdot 5 = 
 If a set has two elements, parity does not see them. But random equations often leave one survivor, and the count is odd. If we try many systems of equations, then with high probability one of them does it, and @eq:shrp-or finds it.
 
 ::: lemma lem:shrp-quantifier (A quantifier becomes parity) {lean="none: a statement about a class of counting functions and random words"}
-Let $C \in \mathrm{\oplus P}$, and let $p, q, a$ be polynomials with $q \geq 1$. There are a set $D \in \mathrm{\oplus P}$ and a polynomial $r$ such that for each $n$, each $x \in \{0, 1\}^n$ and each $v \in \{0, 1\}^{p(n)}$ the two statements
+Let $C \in \mathrm{\oplus P}$, and let $p, q, a$ be polynomials with $q \geq 1$. There are a set $D \in \mathrm{\oplus P}$ and a polynomial $r$ with the following property. Let $x \in \{0, 1\}^n$ and $v \in \{0, 1\}^{p(n)}$. Then the two statements
 $$ \exists y \in \{0, 1\}^{q(n)} \; \langle \langle x, v \rangle, y \rangle \in C \qquad \text{and} \qquad \langle \langle x, v \rangle, w \rangle \in D $$
 are both true or both false for all $w \in \{0, 1\}^{r(n)}$ except a fraction of at most $2^{-a(n)}$.
 :::
 
 ::: proof
-Write $q = q(n)$, and put $\ell = 8 q \cdot a(n)$. If $a(n) = 0$, the claim is empty, since the fraction may be $1$. The word $w$ contains the coins for $\ell$ independent trials. Trial $i$ draws a number $k \in \{2, \dots, q + 1\}$ and $k$ random equations for $q$ bits, as in the proof of @thm:shrp-valiant-vazirani. The number of coins is a polynomial in $n$.
+Write $q = q(n)$, and put $\ell = 8 q \cdot a(n)$. If $a(n) = 0$, the claim is empty, since the fraction may be $1$. The word $w$ contains the coins for $\ell$ independent trials. Trial $i$ draws a number $k \in \{2, \dots, q + 1\}$ and $k$ random equations for $q$ bits, as in the proof of @thm:shrp-valiant-vazirani. At most $q + 2$ coins give the number $k$, and $(q + 1)^2$ coins are enough for the equations. So let $w$ have $r(n) = \ell \, (q + 2 + (q + 1)^2)$ letters. A trial does not have to use all its coins.
 
 Let $f \in \mathrm{\#P}$ belong to $C$, let $S$ be the set of all $y$ of length $q$ with $\langle \langle x, v \rangle, y \rangle \in C$, and define
 $$ g_i = \sum_{y} f(\langle \langle x, v \rangle, y \rangle) \qquad \text{over all } y \in \{0, 1\}^q \text{ that fulfil the equations of trial } i . $$
@@ -65,7 +65,7 @@ A term is odd exactly for $y \in S$. So $g_i$ has the same parity as the number 
 If $S$ is empty, all $g_i$ are even, for each $w$. If $S$ is not empty, trial $i$ leaves exactly one survivor with probability at least $\frac{1}{8q}$, and then $g_i$ is odd. The trials are independent, so all $g_i$ are even with probability at most
 $$ \left( 1 - \tfrac{1}{8q} \right)^{\ell} \leq \exp \left( - \frac{\ell}{8q} \right) = \exp(-a(n)) \leq 2^{-a(n)} . $$
 
-It remains to see that $D \in \mathrm{\oplus P}$. The function with the value $f(\langle \langle x, v \rangle, y \rangle)$ if $y$ fulfils the equations of trial $i$ of $w$, and $0$ otherwise, is in $\mathrm{\#P}$: a machine checks the equations and the certificate. By @lem:shrp-closure the sum $g_i$ over $y$ is in $\mathrm{\#P}$, as a function of $x$, $v$, $w$ and $1^i$. Part 3 of @prop:shrp-parity-rules gives the disjunction over $i$.
+It remains to see that $D \in \mathrm{\oplus P}$. The function with the value $f(\langle \langle x, v \rangle, y \rangle)$ if $y$ fulfils the equations of trial $i$ of $w$, and $0$ otherwise, is in $\mathrm{\#P}$: a machine checks the equations and the certificate. By @lem:shrp-closure the sum $g_i$ over $y$ is in $\mathrm{\#P}$, as a function of $x$, $v$, $w$ and $1^i$. Part 3 of @prop:shrp-parity-rules gives the disjunction over $i$. The ranges in these rules are polynomials in the length of the whole word. So we let $y$ run through longer words and count only those that are a word of length $q(n)$, filled up with zeros. For $i > \ell$ we put $g_i = 0$.
 :::
 
 ## Level by level
@@ -76,7 +76,7 @@ Let $A \in \mathrm{PH}$, and let $a$ be a polynomial. There are a set $B \in \ma
 So $\mathrm{PH} \subseteq \mathrm{BPP}^{\mathrm{\oplus P}}$, and one question to the oracle is enough.
 :::
 
-The proof removes the quantifiers from the inside to the outside. At each level the coins must be good for all values of the outer variables at the same time. There are $2^q$ such values, so we first make the error smaller than $2^{-q}$.
+The proof removes the quantifiers from the inside to the outside. At each level the coins must be good for all values of the outer variables at the same time.
 
 ::: proof
 We show the claim for all sets in $\Sigma_k^p \cup \Pi_k^p$ and all polynomials $a$ by induction on $k$. For $k = 0$ the set $A$ is in $\mathrm{P}$. Let $B$ be the set of all $\langle x, w \rangle$ with $x \in A$ and $|w| = 1$. There is no error.
@@ -84,7 +84,7 @@ We show the claim for all sets in $\Sigma_k^p \cup \Pi_k^p$ and all polynomials 
 Let the claim hold for $k$. If it holds for $A$, then it holds for the complement of $A$, with the complement of $B$ (@prop:shrp-parity-rules). So let $A \in \Sigma_{k+1}^p$. We take the first quantifier away. By @def:phie-hierarchy and Part 1 of @prop:phie-rules there are a polynomial $q \geq 1$ and a set $A' \in \Pi_k^p$ such that for all $x$ of length $n$
 $$ x \in A \iff \exists y \in \{0, 1\}^{q(n)} \; \langle x, y \rangle \in A' . $$
 
-*The inner level.* Take a polynomial $a'$ with $a'(m) \geq a(n) + q(n) + 1$ for all $m \geq n$. The hypothesis for $A'$ and $a'$ gives a set $B' \in \mathrm{\oplus P}$. All words $z = \langle x, y \rangle$ have the length $2n + 2 + q(n) \geq n$. So the words $v$ that belong to them have one length $p(n)$. For each $y$ the statements $z \in A'$ and $\langle z, v \rangle \in B'$ disagree for at most the fraction $2^{-a(n) - q(n) - 1}$ of all $v$. There are $2^{q(n)}$ words $y$. By the union bound at most the fraction $2^{-a(n) - 1}$ of the $v$ is wrong for at least one $y$. For each other $v$ we have $x \in A$ if and only if there is a $y \in \{0, 1\}^{q(n)}$ with $\langle \langle x, y \rangle, v \rangle \in B'$.
+*The inner level.* Let $a'$ be the polynomial $a + q + 1$ with the absolute values of all coefficients. Then $a'(m) \geq a(n) + q(n) + 1$ for all $m \geq n$. The hypothesis for $A'$ and $a'$ gives a set $B' \in \mathrm{\oplus P}$. All words $z = \langle x, y \rangle$ have the length $2n + 2 + q(n) \geq n$. So the words $v$ that belong to them have one length $p(n)$. For each $y$ the statements $z \in A'$ and $\langle z, v \rangle \in B'$ disagree for at most the fraction $2^{-a(n) - q(n) - 1}$ of all $v$. There are $2^{q(n)}$ words $y$. By the union bound at most the fraction $2^{-a(n) - 1}$ of the $v$ is wrong for at least one $y$. For each other $v$ we have $x \in A$ if and only if there is a $y \in \{0, 1\}^{q(n)}$ with $\langle \langle x, y \rangle, v \rangle \in B'$.
 
 *The outer quantifier.* Let $C$ be the set of all $\langle \langle x, v \rangle, y \rangle$ with $\langle \langle x, y \rangle, v \rangle \in B'$. It is in $\mathrm{\oplus P}$ by @lem:shrp-closure. @lem:shrp-quantifier with $C$ and the polynomial $a + 1$ gives $D \in \mathrm{\oplus P}$ and words $w$ of a length $r(n)$. Let $B$ be the set of all $\langle x, vw \rangle$ with $|v| = p(|x|)$, $|w| = r(|x|)$ and $\langle \langle x, v \rangle, w \rangle \in D$. For a random word $vw$ the first part is wrong with probability at most $2^{-a(n)-1}$, and for each good $v$ the second part is wrong with probability at most $2^{-a(n)-1}$. The sum is at most $2^{-a(n)}$.
 
@@ -97,6 +97,6 @@ Modulo $2$ there is no difference between $1$ and $-1$. So the permanent modulo 
 
 ::: check chk:shrp-parity
 1. A formula has $6$ satisfying assignments. After one random equation $3$ remain. What does the parity say before and after?
-2. Why is $\prod_i f_i$ with $2^n$ factors no problem for parity, but a problem for the class $\mathrm{\#P}$?
+2. A product of $2^n$ factors $f_i$ is odd exactly if all factors are odd. Why does Part 2 of @prop:shrp-parity-rules still allow only polynomially many factors?
 3. In the proof of @thm:shrp-ph-parity, why do we need one $v$ that is good for all $y$? Where would the proof fail with an error of $\frac13$ for each $y$?
 :::

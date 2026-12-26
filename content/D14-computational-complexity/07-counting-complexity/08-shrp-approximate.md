@@ -32,7 +32,7 @@ with probability at least $1 - 2^{-n}$.
 :::
 
 ::: proof
-Let $m = q(n) \geq 1$ be the length of the certificates, let $B \in \mathrm{P}$ be the set for $f$, and let $S = \{y \in \{0, 1\}^m : \langle x, y \rangle \in B\}$. So $f(x) = |S|$. Write $p$ for $p(n)$.
+Let $m = q(n)$ be the length of the certificates. We may assume $m \geq 1$, since we can put the letter $0$ before each certificate. Let $B \in \mathrm{P}$ be the set for $f$, and let $S = \{y \in \{0, 1\}^m : \langle x, y \rangle \in B\}$. So $f(x) = |S|$. Write $p$ for $p(n)$.
 
 *Zero.* The machine asks if $S$ is empty. If it is, the machine answers $F = 0$, and this is exact. From now on $|S| \geq 1$.
 
@@ -62,7 +62,7 @@ For $\ell = 120$ we have $\log |T| \approx 1195.9$. The values $k \leq 1192$ are
 
 A quantifier can choose the equations in the place of the coins, and a second quantifier can check them. A deterministic machine in polynomial time with an oracle in $\Sigma_2^p$ finds a number $F$ with @eq:shrp-stockmeyer for each $x$. The proof is @exr:shrp-third-level. So approximate counting belongs to the third level.
 
-@fig:shrp-scale compares the two ways to count, with $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$. The exact number decides all sets of all levels.
+@fig:shrp-scale compares the two ways to count, with $\Delta_3^p = \mathrm{P}^{\Sigma_2^p}$.
 
 ::: figure fig:shrp-scale {fig=d14-shrp-scale width=0.95}
 Classes from left to right, each contained in the next. A machine with the power of $\Delta_3^p$ counts approximately. Exact counts are the oracle of $\mathrm{P}^{\mathrm{\#P}}$, which contains the whole hierarchy.

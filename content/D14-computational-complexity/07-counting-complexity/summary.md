@@ -5,10 +5,10 @@ title: Summary
 - The permanent of a matrix is the sum of the weights of the cycle covers of its graph (@prop:shrp-covers). For entries $0$ and $1$ it is the number of perfect matchings of a bipartite graph.
 - $\mathrm{\#3SAT}$ and $\mathrm{\#SAT}$ are #P-complete, with parsimonious reductions to $\mathrm{\#3SAT}$ (@thm:shrp-sharp-sat).
 - For a 3-CNF $\varphi$ with $m \geq 1$ clauses and $s$ satisfying assignments one can compute in polynomial time a matrix $M_\varphi$ with $\operatorname{perm} M_\varphi = 4^{3m} s$ (@thm:shrp-valiant). The permanent for entries $0$ and $1$ is #P-complete (@thm:shrp-zero-one).
-- If $\beta$ is the permanent on all but the fraction $\delta$ of the $n \times n$ matrices over $\mathbb{F}_p$, and $p > n + 1$, then $n + 1$ values of $\beta$ give $\operatorname{perm} A$ for each $A$ with probability at least $1 - (n + 1) \delta$ (@thm:shrp-lipton).
-- A probabilistic machine turns each satisfiable 3-CNF with $n$ variables into one with exactly one satisfying assignment, with probability at least $\frac{1}{8n}$ (@thm:shrp-valiant-vazirani).
+- If $\beta$ is the permanent on all but the fraction $\delta$ of the $n \times n$ matrices over $\mathbb{F}_p$, and $p > n + 1$ is a prime, then $n + 1$ values of $\beta$ give $\operatorname{perm} A$ for each $A$ with probability at least $1 - (n + 1) \delta$ (@thm:shrp-lipton).
+- A probabilistic machine turns each satisfiable 3-CNF with $n$ variables into one with exactly one satisfying assignment, with probability at least $\frac{1}{8n}$. It turns each other 3-CNF into one that is not satisfiable (@thm:shrp-valiant-vazirani).
 - $\mathrm{PH} \subseteq \mathrm{BPP}^{\mathrm{\oplus P}}$ (@thm:shrp-ph-parity) and $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{\#P}}$ with one question (@thm:shrp-toda). If $\mathrm{P}^{\mathrm{\#P}} \subseteq \mathrm{PH}$, then $\mathrm{PH} = \Sigma_k^p$ for some $k$ (@cor:shrp-above).
-- With an oracle in $\mathrm{NP}$ a probabilistic machine finds each $f \in \mathrm{\#P}$ up to the factors $1 \pm \frac{1}{p(n)}$ (@thm:shrp-stockmeyer).
+- With an oracle in $\mathrm{NP}$ a probabilistic machine finds each $f \in \mathrm{\#P}$ up to the factors $1 \pm \frac{1}{p(n)}$, with probability at least $1 - 2^{-n}$ (@thm:shrp-stockmeyer).
 - If $\mathrm{\#SAT}$ has a fully polynomial randomized approximation scheme, then $\mathrm{NP} = \mathrm{RP}$ (@prop:shrp-no-scheme). The count for a disjunctive normal form has one (@thm:shrp-karp-luby), and so does the permanent for entries $0$ and $1$ (@thm:shrp-permanent-scheme, stated).
 
 ## Symbols
