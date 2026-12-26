@@ -42,7 +42,7 @@ For $m = 1, 3, 5, 10$ the bound is $0.092$, $0.477$, $0.717$, $0.910$. By @sec:d
 :::
 
 ::: figure fig:unbi-van-trees {fig=p7-unbi-van-trees width=1.0 panels=2}
-(a) The cosine prior for $m = 1$ (accent), $m = 3$ (black) and $m = 5$ (gray). (b) The bound @eq:unbi-bounded-mean against $m$ (black, with dots at $m = 1, 3, 5, 10$), the largest risk of the best rule $cX$ (dashed), and the risk $1$ of $X$ (gray).
+Priors and bounds for a normal mean $\theta$ with $\lvert \theta \rvert \le m$. (a) The cosine prior for $m = 1$ (accent), $m = 3$ (black) and $m = 5$ (gray). (b) The bound @eq:unbi-bounded-mean against $m$ (black, with dots at $m = 1, 3, 5, 10$), the largest risk of the best rule $cX$ (dashed), and the risk $1$ of $X$ (gray).
 :::
 
 ## The bound near one point
