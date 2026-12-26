@@ -21,4 +21,4 @@ def tanks(c):
     for m, q in LAW:
         c.segment((m, 0), (m, q), color="accent", width=1.7)
     c.segment((60, 0), (60, 0.055), color="ink", width=1.0, dash="dashed")
-    c.label((59, 0.05), "\\text{mean } 60", pos="left", size="footnotesize")
+    c.label((59, 0.05), "mean 60", pos="left", math=False, size="footnotesize")
