@@ -1,12 +1,12 @@
 ---
 title: "Phổ Lebesgue"
 source: content/N16-ergodic-theory/07-spectral-theory/08-kpm-lebesgue.md
-source_hash: "2ac7eeb1"
+source_hash: "c76200a5"
 translator: agent
 reviewed_by: ""
 ---
 
-Ở đầu bên kia là các hệ có toán tử đưa các hàm tới các hàm trực giao với chúng. Đặt $L^2_0(\mu) = \{ f \in L^2(\mu) : \int f \, d\mu = 0 \}$.
+Ở đầu bên kia là các hệ có toán tử đưa mỗi hàm của một cơ sở thích hợp tới một hàm trực giao với nó. Đặt $L^2_0(\mu) = \{ f \in L^2(\mu) : \int f \, d\mu = 0 \}$.
 
 ::: definition def:kpm-lebesgue (Phổ Lebesgue đếm được)
 Một hệ khả nghịch có **phổ Lebesgue đếm được** nếu có vô hạn hàm $f_1, f_2, \dots$ trong $L^2_0(\mu)$ sao cho các hàm $U^n f_j$ với $n \in \mathbb{Z}$ và $j \ge 1$ tạo thành một cơ sở trực chuẩn của $L^2_0(\mu)$.

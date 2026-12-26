@@ -1,7 +1,7 @@
 ---
 title: "Con lắc, các trường xuyên tâm và cộng hưởng"
 source: content/C8-classical-mechanics/10-liouville-arnold/08-larn-examples.md
-source_hash: "ea555218"
+source_hash: "3093827f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ và $T(E) = 2\pi\,dI/dE = 4K(\kappa)$. Khi $E \to 1$, $I(E) \to 8/\pi = 2.546479
 Biên độ $A$ có $E = -\cos A$ và $\kappa = \sin(A/2)$. Do tính đối xứng $I = \frac4{2\pi}\int_0^A\sqrt{2(\cos q - \cos A)}\,dq$. Đổi biến $\sin(q/2) = \kappa\sin u$ như trong chứng minh của @prop:nwtn-pendulum-period. Căn trở thành $2\kappa\cos u$, và $dq = 2\kappa\cos u\,du/\sqrt{1 - \kappa^2\sin^2u}$. Điều này cho @eq:larn-pendulum-action. Công thức cho $T$ là @cor:larn-period cùng với @prop:nwtn-pendulum-period.
 
 Hàm dưới dấu tích phân nằm giữa $0$ và $\cos^2u/\sqrt{1 - \sin^2u} = \cos u$ với $0 \le \kappa \le 1$. Vậy nó liên tục theo $(\kappa, u)$ trên $[0, 1] \times [0, \frac\pi2]$, với giá trị $0$ khi $u = \frac\pi2$. Do đó ta có thể đưa giới hạn vào trong tích phân, và giới hạn là $\frac8\pi\int_0^{\pi/2}\cos u\,du = \frac8\pi$. Trong công thức cuối hàm dưới dấu tích phân hội tụ đều đến $\sqrt{2(1 + \cos q)} = 2\cos(q/2)$. Tích phân của nó trên $[-\pi, \pi]$ là $8$.
+:::
+
+::: lean prop:larn-pendulum
 :::
 
 Vậy diện tích bên trong đường phân lưu là $16$, như trong @eq:hmec-sixteen. Tại đường phân lưu tác dụng nhảy từ $8/\pi$ xuống $4/\pi$, vì đường cong tách thành hai đường cong, mỗi đường bao một nửa diện tích, xuống đến $p = 0$. Không có biến tác dụng-góc nào trên một lân cận của đường phân lưu. Chu kỳ tiến đến vô cùng từ cả hai phía (@fig:larn-pendulum-action, @fig:larn-period).
@@ -117,6 +120,9 @@ $$ dI_r = \sqrt m\,k\,(-2E)^{-3/2}\,dE - dM = d\bigl( \sqrt m\,k\,(-2E)^{-1/2} -
 Tập các cặp $(E, M)$ là liên thông, nên $I_r = \sqrt m\,k\,(-2E)^{-1/2} - M + c$ với một hằng số $c$. Cố định $M$ và cho $E \to -mk^2/(2M^2)$. Quỹ đạo tiến đến một đường tròn. Trong @eq:larn-radial-action khoảng lấy tích phân và hàm dưới dấu tích phân tiến đến $0$, nên $I_r \to 0$. Công thức tiến đến $c$. Vậy $c = 0$. Năng lượng chỉ phụ thuộc $I_r + I_\theta$. Vậy hai đạo hàm riêng của nó bằng nhau, và mọi đạo hàm cấp hai của nó cũng bằng nhau.
 :::
 
+::: lean prop:larn-kepler-degenerate
+:::
+
 Với quỹ đạo xuyên suốt $m = k = 1$, $E = -0.28$ và $M = 1.2$. Vậy $I_r + I_\theta = 1/\sqrt{0.56} = 1.336306$ và $I_r = 0.136306$. Tần số là $0.56^{3/2} = 0.419066$, tức là $2\pi/14.993321$.
 
 Trong không gian có tác dụng thứ ba. Với tọa độ cầu các tác dụng là $I_r$, $I_\vartheta = M - \lvert M_3\rvert$ và $I_\varphi = M_3$, và năng lượng chỉ phụ thuộc $I_r + I_\vartheta + \lvert I_\varphi\rvert$ [@goldsteinpoolesafko2002, Chapter 10]. Vậy với $M_3 > 0$ cả ba tần số bằng nhau. Trong các góc khác, phần lớn chúng là $0$. Các biến Delaunay của @def:hjac-delaunay có các tác dụng $\Lambda = I_r + I_\vartheta + \lvert I_\varphi\rvert$, $M$ và $M_3$. Trong chúng năng lượng là $-mk^2/(2\Lambda^2)$, và vectơ tần số là $(2\pi/T, 0, 0)$. Cả hai cách mô tả đều đúng. Chúng khác nhau một ma trận trong $\mathrm{GL}_3(\mathbb{Z})$, như trong khẳng định 3 của @thm:larn-liouville-arnold. Trong mặt phẳng phép đổi là $(\varphi_r, \varphi_\theta) \mapsto (\varphi_r, \varphi_\theta - \varphi_r)$, với các tác dụng $(I_r + I_\theta, I_\theta)$.
@@ -137,12 +143,18 @@ $$ \nu \colon D \to \mathbb{R}^n , \qquad \nu(I) = \frac{\partial E}{\partial I}
 là **ánh xạ tần số**. Hệ không suy biến trên $D$ nếu $\det(\partial\nu_i/\partial I_j) = \det(\partial^2E/\partial I_i\,\partial I_j) \ne 0$ tại mỗi điểm của $D$.
 :::
 
+::: lean def:larn-frequency-map
+:::
+
 ::: proposition prop:larn-resonant-dense (Các xuyến cộng hưởng trong một hệ không suy biến)
 Cho $n \ge 2$, và cho hệ không suy biến trên $D$. Khi đó tập các $I \in D$ có $\nu(I)$ cộng hưởng trù mật trong $D$ và có độ đo không.
 :::
 
 ::: proof
 Theo @thm:inverse-function ánh xạ $\nu$ là một vi phôi địa phương. Vậy $D$ là hợp đếm được của các hình cầu mở $D_k$ mà trên đó $\nu$ là một vi phôi lên một tập mở. Các vectơ cộng hưởng tạo thành hợp của đếm được các siêu phẳng $\langle z, \nu\rangle = 0$. Hợp này có độ đo không, và theo @prop:pou-measure-zero-invariant nghịch ảnh của nó trong $D_k$ cũng có độ đo không. Nó trù mật trong $\mathbb{R}^n$, vì nó chứa mọi vectơ có các thành phần hữu tỉ. Vậy nghịch ảnh của nó trù mật.
+:::
+
+::: lean prop:larn-resonant-dense
 :::
 
 Với $n = 1$ tần số cộng hưởng duy nhất là $0$, và tính trù mật không còn đúng.

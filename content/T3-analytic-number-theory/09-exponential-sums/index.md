@@ -8,7 +8,7 @@ Walk in the plane with steps of length 1. Step number $n$ goes in the direction 
 The partial sums of $e(n\alpha)$, $e(n^2\alpha)$ and $e(p\alpha)$ for the first 1000 integers $n$ and the first 1000 primes $p$. The black dot is the start, and the hollow dot is the end. The scale is not the same: the bar has length 1 on the left and length 10 in the other two.
 :::
 
-The first walk never leaves a circle of radius less than 1. The other two look like walks with random steps: after 1000 steps the second one is 32.8 away from its start, and $\sqrt{1000} = 31.6$. But nothing here is random, and we want to prove that the walk stays near its start.
+The first walk never leaves a disc of radius less than 1. The other two look like walks with random steps: after 1000 steps the second one is 32.8 away from its start, and $\sqrt{1000} = 31.6$. But nothing here is random, and we want to prove that the walk stays near its start.
 
 Many errors in number theory are sums of this kind: the error in Dirichlet's divisor problem, the size of $\zeta(\frac12 + it)$, and the way in which the numbers $p\alpha$ are spread modulo 1. The trivial bound for $N$ terms is $N$, and every improvement of it gives a theorem.
 

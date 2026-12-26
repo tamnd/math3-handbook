@@ -35,9 +35,10 @@ for p in POINTS:
     assert abs(theta(p, e1)) < 1e-12 and abs(theta(p, e2)) < 1e-12
     if p[1] == 0:
         assert np.allclose(e1, (1, 0, 0))
-ALT = ("Two panels of small square tiles at the points of a grid in space. On the left, every tile is "
-       "horizontal, and the tiles at each height lie in a faint horizontal sheet. On the right, the tiles "
-       "tilt about lines parallel to the y-axis, more steeply as y grows, and no sheet fits them.")
+ALT = ("Two panels of small square tiles at the points of a grid in space. On the left, every tile is horizontal, "
+       "and the tiles at each height lie in a faint horizontal sheet. On the right, the tiles are flat in the middle "
+       "row, y = 0, and tilt about lines parallel to the y-axis in the rows on both sides, in opposite directions, "
+       "and no sheet fits them.")
 
 
 def axes(s, o=(-1.6, -1.6, -0.3), L=0.6):

@@ -1,7 +1,7 @@
 ---
 title: Định lý Cantor
 source: content/F1-proofs/10-cardinality/06-cantor-theorem.md
-source_hash: "5626452c"
+source_hash: "930ea2f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Các tập cùng lực lượng có cùng cỡ. Để nói một tập lớn kh�
 Ta viết $A \preceq B$ nếu có một hàm đơn ánh $A \to B$, và ta nói $A$ lớn không quá $B$. Ta viết $A \prec B$ nếu $A \preceq B$ và $A \not\approx B$, và nói $A$ nhỏ hơn $B$.
 :::
 
+::: lean def:card-at-most
+:::
+
 Quan hệ $\preceq$ phản xạ nhờ hàm đồng nhất, và bắc cầu theo @prop:comp-injective. Nếu $A \subseteq B$, thì $A \preceq B$ nhờ ánh xạ bao hàm $a \mapsto a$. Nếu $A \approx B$, thì $A \preceq B$. Theo @prop:countable-iff-injection, một tập $A$ đếm được khi và chỉ khi $A \preceq \mathbb{N}$. Với các tập hữu hạn, $A \preceq B$ nghĩa là $\lvert A \rvert \leq \lvert B \rvert$, theo @cor:card-pigeonhole.
 
 ::: corollary cor:card-power-larger (Mỗi tập nhỏ hơn tập lũy thừa của nó)
@@ -51,6 +54,9 @@ Với mỗi tập $A$, $A \prec \mathcal{P}(A)$.
 
 ::: proof
 Hàm $a \mapsto \{a\}$ từ $A$ tới $\mathcal{P}(A)$ là đơn ánh, vì $\{a\} = \{a'\}$ cho $a = a'$. Vậy $A \preceq \mathcal{P}(A)$. Một song ánh từ $A$ tới $\mathcal{P}(A)$ sẽ là toàn ánh, điều mà @thm:cantor-power-set loại trừ. Vậy $A \not\approx \mathcal{P}(A)$.
+:::
+
+::: lean cor:card-power-larger
 :::
 
 Áp dụng hệ quả này nhiều lần liên tiếp:

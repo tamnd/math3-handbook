@@ -15,6 +15,9 @@ Let $S \subseteq A$.
 The least element and the minimal elements are defined in the same way with the order turned round.
 :::
 
+::: lean def:maximal-element
+:::
+
 The two ideas sound alike, but they differ. A greatest element is above everything in $S$. A maximal element has nothing above it, but there may be elements that are not comparable with it.
 
 ::: example ex:rel-maximal-not-greatest (Maximal but not greatest)
@@ -46,6 +49,9 @@ Let $S \subseteq A$.
 Let $S \subseteq A$. An element $u \in A$ is an **upper bound** of $S$ if $s \preceq u$ for each $s \in S$. An element $\ell \in A$ is a **lower bound** of $S$ if $\ell \preceq s$ for each $s \in S$. The set $S$ is bounded above if it has an upper bound, and bounded below if it has a lower bound.
 :::
 
+::: lean def:upper-bound
+:::
+
 An upper bound need not lie in $S$. The greatest element of $S$, when it exists, is an upper bound that lies in $S$.
 
 ::: example ex:rel-upper-bounds-reals (Upper bounds in the real numbers)
@@ -73,6 +79,9 @@ Let $S \subseteq A$. An element $b \in A$ is a **least upper bound** of $S$ if
 In other words, $b$ is the least element of the set of the upper bounds of $S$. A **greatest lower bound** is defined in the same way: a lower bound that is above each lower bound.
 :::
 
+::: lean def:least-upper-bound
+:::
+
 The least upper bound is also called the supremum, and it is written $\sup S$. The greatest lower bound is called the infimum, written $\inf S$. The notation with "the" and with a symbol is justified by the next proposition.
 
 ::: proposition prop:lub-unique (The least upper bound is unique)
@@ -81,6 +90,9 @@ A set $S \subseteq A$ has at most one least upper bound.
 
 ::: proof
 Let $b$ and $b'$ be least upper bounds of $S$. Then $b'$ is an upper bound and $b$ is least, so $b \preceq b'$. In the same way $b' \preceq b$. By antisymmetry $b = b'$.
+:::
+
+::: lean prop:lub-unique
 :::
 
 The proof is the proof of part 1 of @prop:rel-greatest-unique, applied to the set of the upper bounds. If $S$ has a greatest element $g$, then $g$ is the least upper bound of $S$: it is an upper bound, and each upper bound $u$ satisfies $g \preceq u$, since $g \in S$.

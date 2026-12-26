@@ -1,0 +1,12 @@
+key: arorahazankale2012
+type: article
+authors: [Sanjeev Arora, Elad Hazan, Satyen Kale]
+title: "The multiplicative weights update method: a meta-algorithm and applications"
+journal: Theory of Computing
+volume: 8
+number: 1
+year: 2012
+pages: 121-164
+doi: 10.4086/toc.2012.v008a006
+open: true
+note: A survey of the method of multiplicative weights, with games, linear programs and learning.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.67pt" height="190.64pt" viewBox="0 0 312.67 190.64">
 <!-- figure n13-hip-strip from figs/N13/n13-hip-strip.py, function strip; fig:hip-strip -->
-<metadata id="m3-figure">{"name": "n13-hip-strip", "source": "figs/N13/n13-hip-strip.py", "function": "strip", "labels": ["fig:hip-strip"], "sha256": "d9ab4c980c4e6e4ea1fe20a33530e52a7a3c0f31ff629bacc8deb30aaa4c45e4", "alt": "A vertical strip between the lines Re z = 0 and Re z = 1. The shading is darkest near the real axis and fades upwards and downwards. The point theta on the real axis is marked with the value 1. The left side carries the bound M_0 e^(c|y|) and the exponents p_0 to q_0, and the right side M_1 e^(c|y|) and p_1 to q_1."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hip-strip", "source": "figs/N13/n13-hip-strip.py", "function": "strip", "labels": ["fig:hip-strip"], "sha256": "da8d2c8bc48bf2641b031635bbf759613e8cf3e12bdc05e434f2fe2ed5dead24", "alt": "A vertical strip between the lines Re z = 0 and Re z = 1. The shading is darkest near the real axis and fades upwards and downwards. The point theta on the real axis is marked with the letter theta. The left side carries the bound M_0 e^(c|y|) and the exponents p_0 to q_0, and the right side M_1 e^(c|y|) and p_1 to q_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

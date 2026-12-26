@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="150.68pt" viewBox="0 0 299.29 150.68">
 <!-- figure c3-cgm-lsqr from figs/C3/c3-cgm-lsqr.py, function lsqr_fig; fig:cgm-lsqr -->
-<metadata id="m3-figure">{"name": "c3-cgm-lsqr", "source": "figs/C3/c3-cgm-lsqr.py", "function": "lsqr_fig", "labels": ["fig:cgm-lsqr"], "sha256": "b8b44cb106fed4ab8d633fb8cb49d3b472dba42f946bc03c997765f65b6b68cd", "alt": "A plot on a log scale of the relative error of three methods for a least squares problem with kappa(A) = 1000 against the step k from 0 to 400. The three curves fall together and slowly up to step 60, past the 50 steps of exact arithmetic. Then LSQR pulls ahead, reaching 10^{-6} at step 259 and about 10^{-13} at the end; CGLS and CG with A^T A formed follow, ending near 10^{-12} and 10^{-11}."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cgm-lsqr", "source": "figs/C3/c3-cgm-lsqr.py", "function": "lsqr_fig", "labels": ["fig:cgm-lsqr"], "sha256": "6cda23fb539eb9d5f042d290f343c14b2574117de689d1fc2fbf054c1b3fccce", "alt": "A plot on a log scale of the relative error of three methods for a least squares problem with kappa(A) = 1000 against the step k from 0 to 400. The three curves fall together and slowly up to about step 170, far past the 50 steps of exact arithmetic. Then LSQR pulls ahead, reaching 10^{-6} at step 259 and about 10^{-13} at the end; CGLS and CG with A^T A formed follow, ending near 10^{-12} and 10^{-11}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

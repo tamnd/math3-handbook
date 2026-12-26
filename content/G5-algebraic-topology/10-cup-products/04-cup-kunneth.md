@@ -8,7 +8,7 @@ This section finds the ring of a product $X \times Y$ from the rings of $X$ and 
 
 Let $p_1 \colon X \times Y \to X$ and $p_2 \colon X \times Y \to Y$ be the projections.
 
-::: definition def:cup-cross (Cross product)
+::: definition def:cup-cross (Cross product) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 For $a \in H^p(X; R)$ and $b \in H^q(Y; R)$, the **cross product in cohomology** is
 $$ a \times b = p_1^* a \smile p_2^* b \in H^{p+q}(X \times Y; R) . $$
 :::
@@ -19,7 +19,7 @@ The tensor product of two graded commutative rings $A$ and $B$ is a graded ring,
 $$ (a \otimes b)(c \otimes d) = (-1)^{|b| |c|} \, a c \otimes b d . $$
 The sign is the one that @thm:cup-commutative attaches to moving $b$ past $c$.
 
-::: proposition prop:cup-cross-ring (The cross product is a ring map)
+::: proposition prop:cup-cross-ring (The cross product is a ring map) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 The map $\mu$ of @eq:cup-cross is a homomorphism of graded rings. For classes $a$, $c$ of $X$ and $b$, $d$ of $Y$, $(a \times b) \smile (c \times d) = (-1)^{|b| |c|} (a \smile c) \times (b \smile d)$.
 :::
 
@@ -31,7 +31,7 @@ and naturality turns the right side into $(-1)^{|b| |c|} p_1^*(a c) \, p_2^*(b d
 
 ## The formula
 
-::: theorem thm:cup-kunneth (The Künneth formula)
+::: theorem thm:cup-kunneth (The Künneth formula) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $X$ and $Y$ be finite CW complexes, and let $R$ be a commutative ring such that each $H^k(Y; R)$ is a free $R$-module of finite rank. Then the cross product @eq:cup-cross is an isomorphism of graded rings
 $$ H^*(X; R) \otimes_R H^*(Y; R) \cong H^*(X \times Y; R) . $$ {#eq:cup-kunneth}
 :::
@@ -39,7 +39,7 @@ $$ H^*(X; R) \otimes_R H^*(Y; R) \cong H^*(X \times Y; R) . $$ {#eq:cup-kunneth}
 The name **Künneth formula** covers this theorem and its forms over $\mathbb{Z}$ with a torsion term. The hypothesis on $Y$ holds when $R$ is a field, and over $\mathbb{Z}$ when the homology of $Y$ is free, by @prop:coh-free-case. The proof splits the cochains of $Y$ into the cohomology and pieces with no cohomology. That needs a lemma on cochain complexes of $R$-modules, whose tensor product is $(A \otimes_R B)^n = \bigoplus_{p+q=n} A^p \otimes_R B^q$ with
 $$ \delta (a \otimes b) = \delta a \otimes b + (-1)^{|a|} \, a \otimes \delta b . $$ {#eq:cup-tensor-delta}
 
-::: lemma lem:cup-split (Splitting off the cohomology)
+::: lemma lem:cup-split (Splitting off the cohomology) {lean="none: this library has not stated it yet"}
 Let $A$ and $B$ be cochain complexes of finitely generated free $R$-modules, with $B^k = 0$ for $k < 0$ and $k > N$. If each $H^k(B)$ is free, then $[a] \otimes [b] \mapsto [a \otimes b]$ is an isomorphism $H(A) \otimes_R H(B) \to H(A \otimes_R B)$.
 :::
 
@@ -69,7 +69,7 @@ for finite CW complexes $X$ and $Y$ [@hatcher2002, Section 3.B]. It splits, but 
 
 Let $T^n = S^1 \times \cdots \times S^1$, with the projections $p_i \colon T^n \to S^1$. Let $u \in H^1(S^1)$ be the generator dual to the loop of the circle, and let $\alpha_i = p_i^* u$. For a subset $S = \{ i_1 < \cdots < i_k \}$ of $\{ 1, \ldots, n \}$, write $\alpha_S = \alpha_{i_1} \cdots \alpha_{i_k}$, with $\alpha_\emptyset = 1$.
 
-::: proposition prop:cup-tn (The ring of the torus)
+::: proposition prop:cup-tn (The ring of the torus) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 The classes $\alpha_S$ with $|S| = k$ form a basis of $H^k(T^n)$, and
 $$ \alpha_i \alpha_j = - \alpha_j \alpha_i , \qquad \alpha_i^2 = 0 . $$
 So $H^*(T^n)$ is the exterior algebra $\Lambda_{\mathbb{Z}}[\alpha_1, \ldots, \alpha_n]$, and $H^k(T^n) \cong \mathbb{Z}^{\binom{n}{k}}$.

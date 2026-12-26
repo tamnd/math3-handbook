@@ -10,6 +10,9 @@ The decomposition of @thm:alt-cycle-decomposition gives each permutation a shape
 Let $\sigma \in S_n$. Write the lengths of the cycles of $\sigma$ in decreasing order, with each fixed point as a cycle of length 1. This list of positive integers, with sum $n$, is the **cycle type** of $\sigma$. We write it as a sum, such as $4 + 3 + 2$.
 :::
 
+::: lean def:alt-cycle-type
+:::
+
 The permutation of @fig:alt-cycle-arrows has the cycle type $4 + 3 + 2$, and a transposition in $S_5$ has the cycle type $2 + 1 + 1 + 1$. A list of positive integers in decreasing order with sum $n$ is a partition of the number $n$. Each partition of $n$ is the cycle type of some permutation: cut $1, 2, \dots, n$ into consecutive blocks of the given lengths, and turn each block as a cycle. The number 5 has seven partitions, and they are the seven boxes of @fig:alt-classes-s5. The cycle type gives the order, by @prop:grp-permutation-order: it is the lcm of the parts.
 
 ## Conjugation renames the points
@@ -32,6 +35,9 @@ If $\rho = \sigma\tau\sigma^{-1}$, then by @eq:alt-relabel the cycles of $\rho$ 
 Conversely, let $\tau$ and $\rho$ have the same cycle type. Write the cycles of $\tau$, fixed points included, one after the other in a row, longest first. Write the cycles of $\rho$ below them in the same way, so that each cycle of $\rho$ stands below a cycle of $\tau$ of the same length. Each of the numbers $1, \dots, n$ appears once in each row. Let $\sigma$ be the permutation that sends each number of the top row to the number below it. Then $\sigma$ sends each cycle $(a_1\ \dots\ a_k)$ of $\tau$ to the cycle $(\sigma(a_1)\ \dots\ \sigma(a_k))$ of $\rho$ below it, so $\sigma\tau\sigma^{-1} = \rho$ by @eq:alt-relabel.
 :::
 
+::: lean thm:alt-conjugacy
+:::
+
 For example, let $\tau = (1\ 2\ 3)(4\ 5)$ and $\rho = (2\ 5\ 4)(1\ 3)$ in $S_5$. Write
 $$ \begin{matrix} (1 & 2 & 3) & (4 & 5) \\ (2 & 5 & 4) & (1 & 3) \end{matrix} $$
 and read off $\sigma$: $1 \mapsto 2$, $2 \mapsto 5$, $3 \mapsto 4$, $4 \mapsto 1$, $5 \mapsto 3$. So $\sigma = (1\ 2\ 5\ 3\ 4)$ and $\sigma\tau\sigma^{-1} = \rho$. Other ways to write $\rho$ give other $\sigma$. Starting the 3-cycle at 5, as $(5\ 4\ 2)$, gives a second one. @exr:alt-conjugators counts them all.
@@ -48,6 +54,9 @@ The centralizer of each such permutation has $\prod_k k^{m_k} m_k!$ elements.
 
 ::: proof
 Make a template with $m_k$ empty cycles of length $k$ for each $k$, fixed points included as cycles of length 1. Filling the $n$ places with $1, \dots, n$ in all $n!$ ways gives every permutation of the type. By the uniqueness in @thm:alt-cycle-decomposition, two fillings give the same permutation exactly when they differ by the starting points of some cycles and the order of the cycles of equal length. Each cycle of length $k$ has $k$ starting points, and the $m_k$ cycles of length $k$ can be put in $m_k!$ orders. So each permutation comes from exactly $\prod_k k^{m_k} m_k!$ fillings, which gives @eq:alt-class-size. By @thm:alt-conjugacy the permutations of the type form one conjugacy class, and by @prop:act-class-size its size is $[S_n : C_{S_n}(\sigma)]$. So $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$.
+:::
+
+::: lean prop:alt-class-size
 :::
 
 For $S_5$, the seven partitions give the classes of @fig:alt-classes-s5. Their sizes are

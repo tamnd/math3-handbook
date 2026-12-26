@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-itma-two-step.py in Vietnamese.
+'stronger': 'mạnh hơn'
+alt:
+  f9-itma-two-step: "Ba đường thẳng đứng nằm phía trên ba điều kiện p trên một đường nằm ngang, từ điều kiện yếu nhất ở bên trái đến điều kiện mạnh nhất ở bên phải. Mỗi đường có các chỗ cho a_0, a_1 và a_2. Phía trên điều kiện rỗng có ba vòng tròn rỗng. Phía trên điều kiện thứ hai, a_0 là một chấm tô đặc, a_1 là một vòng tròn rỗng và a_2 là một dấu chéo. Phía trên điều kiện thứ ba, a_0 và a_1 là các chấm tô đặc và a_2 là một dấu chéo."

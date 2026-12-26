@@ -38,15 +38,12 @@ In particular, an inverse equivalence of $F$ is both a left adjoint and a right 
 
 An adjunction whose unit and counit are not isomorphisms still contains an equivalence. The objects on which the unit and the counit are isomorphisms form two equivalent categories.
 
-::: proposition prop:adj-fixed (The fixed objects of an adjunction)
+::: proposition prop:adj-fixed (The fixed objects of an adjunction) {lean="none: this library has only one step of the proof, not the equivalence of the two full subcategories"}
 Let $F \dashv G$ be an adjunction with $F \colon \mathcal{C} \to \mathcal{D}$, the unit $\eta$ and the counit $\varepsilon$. Let $\mathcal{C}_1$ be the full subcategory of $\mathcal{C}$ of the objects $X$ with $\eta_X$ an isomorphism, and let $\mathcal{D}_1$ be the full subcategory of $\mathcal{D}$ of the objects $Y$ with $\varepsilon_Y$ an isomorphism. Then $F$ sends $\mathcal{C}_1$ into $\mathcal{D}_1$, $G$ sends $\mathcal{D}_1$ into $\mathcal{C}_1$, and the restrictions of $F$ and $G$ form an adjoint equivalence $\mathcal{C}_1 \simeq \mathcal{D}_1$.
 :::
 
 ::: proof
 Let $X$ be in $\mathcal{C}_1$. The first triangle identity says $\varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)}$. Since $F(\eta_X)$ is an isomorphism, $\varepsilon_{F(X)} = F(\eta_X)^{-1}$ is an isomorphism too, so $F(X)$ is in $\mathcal{D}_1$. In the same way the second triangle identity gives $\eta_{G(Y)} = G(\varepsilon_Y)^{-1}$ for $Y$ in $\mathcal{D}_1$, so $G(Y)$ is in $\mathcal{C}_1$. The restrictions of $\eta$ and $\varepsilon$ are natural isomorphisms between the restricted functors, and they satisfy the triangle identities, since these hold in $\mathcal{C}$ and $\mathcal{D}$. So they form an adjoint equivalence.
-:::
-
-::: lean prop:adj-fixed
 :::
 
 For a Galois connection, @prop:adj-galois-closure says more: every element $f(x)$ is in $\mathcal{D}_1$ and every $g(y)$ is in $\mathcal{C}_1$. For the images of a map, $\mathcal{C}_1$ is the set of the unions of fibres and $\mathcal{D}_1$ is the set of the subsets of the image, as in @fig:adj-galois. For the zero sets and the vanishing ideals of polynomials over an algebraically closed field, $\mathcal{C}_1$ consists of the zero sets of sets of polynomials. Hilbert's Nullstellensatz says that $\mathcal{D}_1$ consists of the radical ideals. For a reflective subcategory, $\varepsilon$ is an isomorphism everywhere, and $\mathcal{C}_1$ is the full subcategory of the objects isomorphic to objects of $\mathcal{A}$. For the abelianization, $\mathcal{C}_1$ holds the abelian groups.

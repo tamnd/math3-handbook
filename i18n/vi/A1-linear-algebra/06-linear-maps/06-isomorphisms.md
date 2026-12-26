@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu
 source: content/A1-linear-algebra/06-linear-maps/06-isomorphisms.md
-source_hash: "6f2b6a97"
+source_hash: "f531a3b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:isomorphism (Đẳng cấu)
 Một **đẳng cấu** là một ánh xạ tuyến tính $T \colon V \to W$ vừa là đơn ánh vừa là toàn ánh. Hai không gian vectơ $V$ và $W$ là đẳng cấu nếu có một đẳng cấu từ $V$ vào $W$, và khi đó ta viết $V \cong W$.
+:::
+
+::: lean def:isomorphism
 :::
 
 Một đẳng cấu ghép mỗi vectơ của $V$ với đúng một vectơ của $W$, và nó tôn trọng tổng và bội. Vì vậy hai không gian có cùng cấu trúc: mỗi khẳng định về tổng và bội trong $V$ trở thành một khẳng định đúng trong $W$, với các vectơ được ghép tương ứng. Từ này bắt nguồn từ tiếng Hy Lạp, nghĩa là “cùng hình dạng”.
@@ -22,6 +25,9 @@ Nếu $T \colon V \to W$ là một đẳng cấu thì ánh xạ ngược $T^{-1}
 
 ::: proof
 Cho $\mathbf{w}_1$, $\mathbf{w}_2$ thuộc $W$, và đặt $\mathbf{v}_i = T^{-1}\mathbf{w}_i$. Khi đó $T(\mathbf{v}_1 + \mathbf{v}_2) = \mathbf{w}_1 + \mathbf{w}_2$ theo tính tuyến tính của $T$. Vậy $\mathbf{v}_1 + \mathbf{v}_2$ là vectơ mà $T$ biến thành $\mathbf{w}_1 + \mathbf{w}_2$, tức là $T^{-1}(\mathbf{w}_1 + \mathbf{w}_2) = T^{-1}\mathbf{w}_1 + T^{-1}\mathbf{w}_2$. Tương tự, $T(c\mathbf{v}_1) = c\mathbf{w}_1$ cho $T^{-1}(c\mathbf{w}_1) = c\,T^{-1}\mathbf{w}_1$. Ánh xạ ngược của một song ánh là một song ánh, nên $T^{-1}$ là một đẳng cấu.
+:::
+
+::: lean prop:inverse-linear
 :::
 
 ::: example ex:isomorphisms (Các đẳng cấu)
@@ -43,6 +49,9 @@ Hai không gian vectơ hữu hạn chiều $V$ và $W$ đẳng cấu với nhau 
 
 ::: proof
 Cho $T \colon V \to W$ là một đẳng cấu. Hạt nhân của nó là $\{\mathbf{0}\}$ và ảnh của nó là $W$, nên @eq:rank-nullity-maps cho $\dim V = 0 + \dim W$. Ngược lại, cho $\dim V = \dim W = n$, với các cơ sở $\mathbf{v}_1, \dots, \mathbf{v}_n$ của $V$ và $\mathbf{w}_1, \dots, \mathbf{w}_n$ của $W$. Theo @prop:map-from-basis, có một ánh xạ tuyến tính $T$ với $T\mathbf{v}_i = \mathbf{w}_i$. Ảnh của nó là một không gian con chứa mọi $\mathbf{w}_i$, nên bằng $W$. Vậy $T$ là toàn ánh, và theo @cor:injective-iff-surjective, nó cũng là đơn ánh.
+:::
+
+::: lean thm:isomorphic-iff-dimension
 :::
 
 Như vậy, sai khác một đẳng cấu, với mỗi số chiều hữu hạn $n$ chỉ có một không gian vectơ thực, và $\mathbb{R}^n$ là một mô hình của nó. Các không gian $\mathcal{P}_5$, $\mathbb{R}^{2 \times 3}$ và $\mathbb{R}^6$ là ba gương mặt của cùng một không gian. Đó là lý do các phép tính ma trận của Chương 2 và Chương 3 áp dụng được cho mọi không gian hữu hạn chiều.

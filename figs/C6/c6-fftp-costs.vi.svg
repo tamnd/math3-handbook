@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.49pt" height="192.9pt" viewBox="0 0 379.49 192.9">
 <!-- figure c6-fftp-costs from figs/C6/c6-fftp-costs.py, function costs; fig:fftp-costs -->
-<metadata id="m3-figure">{"name": "c6-fftp-costs", "source": "figs/C6/c6-fftp-costs.py", "function": "costs", "labels": ["fig:fftp-costs"], "sha256": "64dff781e5504bc4fd0a1cb5ee9f2dc7f27852eeadb7c5e0d29ccd7321b0f755", "alt": "Counts of products on a logarithmic axis against the length, 2 to 200. A dashed curve for the square of the length rises to 40000. Dots lie on it at the prime lengths and below it at the others from 9 on, down to about 2000 near the length 200. A solid line goes up in steps and stays between 4000 and 6000 from the length 130 on."}</metadata>
+<metadata id="m3-figure">{"name": "c6-fftp-costs", "source": "figs/C6/c6-fftp-costs.py", "function": "costs", "labels": ["fig:fftp-costs"], "sha256": "1e072e2ea217c63b710a335a5b800e32be2af0fcf1a56bbaa630136182d69667", "alt": "Counts of products on a logarithmic axis against the length, 2 to 200. A dashed curve for the square of the length rises to 40000. Dots lie on it at the prime lengths and below it at the others from 9 on, down to about 4000 near the length 200. A solid line goes up in steps and stays between 4000 and 6000 from the length 130 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

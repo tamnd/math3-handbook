@@ -37,9 +37,10 @@ for q in INNER:
 RUNS = [r for r in RUNS if r[1] > r[0]]
 assert len(RUNS) >= 2 and all(second(q[0]) < 1e-9 for q in INNER)
 
-ALT = ("The graph of a function on (0, 1) with several humps, zero at both ends. A dashed concave curve lies above it. "
-       "The two agree on the tops of the humps, drawn thick. Thick segments on the axis mark the same places, and one "
-       "tangent line at a contact point lies above the whole graph.")
+ALT = ("The graph of a function on (0, 1) with several humps, zero at both ends. A dashed concave curve lies above "
+       "it. The two agree on a piece at the left end, on a short piece at the top of the middle hump and on a piece "
+       "at the right end, drawn thick. Thick segments on the axis mark the same places, and one tangent line at a "
+       "contact point lies above the whole graph.")
 
 
 @figure("n11-eks-contact", size=(FULL * 0.9, 2.2), aspect="auto", alt=ALT)

@@ -35,9 +35,9 @@ assert GOOD == [n for n in range(3, 101) if phi(n) & (phi(n) - 1) == 0]
 assert len(GOOD) == 24
 assert GOOD == [3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85, 96]
 
-ALT = ("A grid of ten rows of ten squares numbered 3 to 100 in reading order, starting with 3 in the top row. The 24 "
-       "squares with constructible n are shaded: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, "
-       "60, 64, 68, 80, 85 and 96.")
+ALT = ("A grid of squares numbered 3 to 100 in reading order, in ten rows of ten, of which the top row has only the "
+       "last eight. The 24 squares with constructible n are shaded: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, "
+       "32, 34, 40, 48, 51, 60, 64, 68, 80, 85 and 96.")
 
 
 @figure("a5-rcc-polygons", size=(4.2, 3.4), alt=ALT)

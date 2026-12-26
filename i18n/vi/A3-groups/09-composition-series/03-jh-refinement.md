@@ -1,7 +1,7 @@
 ---
 title: Làm mịn
 source: content/A3-groups/09-composition-series/03-jh-refinement.md
-source_hash: "f2271a2e"
+source_hash: "616a86ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chứng minh của @thm:jh-jordan-holder dùng quy nạp theo $|G|$, nên nó c�
 
 ::: definition def:jh-refinement (Làm mịn)
 Một **làm mịn** của một dãy á chuẩn tắc là một dãy á chuẩn tắc chứa mọi số hạng của dãy thứ nhất, theo cùng thứ tự, và có thể có thêm các số hạng nằm giữa chúng.
+:::
+
+::: lean def:jh-refinement
 :::
 
 Dãy $\mathbb{Z}/12 \supseteq \langle 2 \rangle \supseteq \langle 4 \rangle \supseteq \{0\}$ là một làm mịn của $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$. Một làm mịn có thể lặp lại một số hạng, và khi đó nó có một nhân tử tầm thường. Mọi dãy đều là một làm mịn của chính nó.

@@ -1,7 +1,7 @@
 ---
 title: Tập đếm được
 source: content/F1-proofs/10-cardinality/03-countable-sets.md
-source_hash: "c5761291"
+source_hash: "a315059f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Khách sạn ở phần mở đầu có một phòng cho mỗi số tự nhiên.
 
 ::: definition def:countable (Tập đếm được)
 Một tập $A$ là **vô hạn đếm được** nếu $A \approx \mathbb{N}$. Một tập là **đếm được** nếu nó hữu hạn hoặc vô hạn đếm được.
+:::
+
+::: lean def:countable
 :::
 
 Một song ánh $f \colon \mathbb{N} \to A$ là một danh sách $f(0), f(1), f(2), \dots$ các phần tử của $A$, trong đó mỗi phần tử xuất hiện đúng một lần. Vậy một tập vô hạn đếm được là một tập mà ta có thể liệt kê các phần tử thành một dãy. Theo @ex:card-even-numbers và @ex:card-integers, tập các số chẵn và tập các số nguyên là vô hạn đếm được. Một số sách chỉ dùng từ “đếm được” cho các tập vô hạn đếm được, và một số sách nói “khả số” (tiếng Anh là “denumerable”); trong cuốn sách này, các tập đếm được bao gồm cả các tập hữu hạn.
@@ -55,6 +58,9 @@ Với một tập $A$, các điều sau là tương đương.
 (3) kéo theo (2). Nếu $A$ rỗng, hàm rỗng là đơn ánh. Nếu không, cho $g \colon \mathbb{N} \to A$ là toàn ánh. Với $a \in A$, tập $g^{-1}(\{a\})$ là một tập con khác rỗng của $\mathbb{N}$, nên nó có một phần tử nhỏ nhất theo @thm:well-ordering. Đặt $f(a)$ là phần tử nhỏ nhất này. Khi đó $g(f(a)) = a$ với mỗi $a \in A$. Vậy $g$ là một nghịch đảo trái của $f$, và $f$ là đơn ánh theo @prop:left-inverse-injective.
 :::
 
+::: lean prop:countable-iff-injection
+:::
+
 Dạng (3) là dạng danh sách: $g(0), g(1), g(2), \dots$ là một danh sách các phần tử của $A$, trong đó mỗi phần tử xuất hiện ít nhất một lần. Bước cuối của chứng minh bỏ đi các lần lặp: nó giữ mỗi phần tử ở vị trí đầu tiên của nó trong danh sách. Việc chọn “vị trí đầu tiên” này là một quy tắc, nên chứng minh không cần tiên đề chọn.
 
 ::: corollary cor:card-subset-countable (Tập con của tập đếm được)
@@ -65,12 +71,18 @@ Mỗi tập con của một tập đếm được là đếm được.
 Cho $S \subseteq A$ và cho $f \colon A \to \mathbb{N}$ là đơn ánh. Khi đó thu hẹp của $f$ lên $S$ là đơn ánh, nên $S$ đếm được theo @prop:countable-iff-injection.
 :::
 
+::: lean cor:card-subset-countable
+:::
+
 ::: corollary cor:card-image-countable (Ảnh của tập đếm được)
 Cho $A$ đếm được và $f \colon A \to B$ là toàn ánh. Khi đó $B$ đếm được.
 :::
 
 ::: proof
 Nếu $A$ rỗng thì $B$ cũng rỗng. Nếu không, có một toàn ánh $g \colon \mathbb{N} \to A$. Khi đó $f \circ g \colon \mathbb{N} \to B$ là toàn ánh theo @prop:comp-surjective, nên $B$ đếm được theo @prop:countable-iff-injection.
+:::
+
+::: lean cor:card-image-countable
 :::
 
 ## Các cặp số tự nhiên
@@ -95,6 +107,9 @@ Nếu $m + n = d$, thì $0 \leq n \leq d$, nên $\pi(m, n) = T(d) + n$ nằm tro
 Đơn ánh: cho $\pi(m, n) = \pi(m', n') = p$. Khi đó $p$ nằm trong $B_{m + n}$ và trong $B_{m' + n'}$, nên $m + n = m' + n' = d$. Từ đó $n = p - T(d) = n'$, và $m = d - n = m'$.
 
 Toàn ánh: cho $p \in \mathbb{N}$, và gọi $B_d$ là khối của nó. Đặt $n = p - T(d)$, số này nằm trong $\{0, \dots, d\}$, và $m = d - n \geq 0$. Khi đó $\pi(m, n) = T(d) + n = p$.
+:::
+
+::: lean prop:card-pairing
 :::
 
 ::: example ex:card-pairing-compute (Ghép cặp bằng tay)
@@ -140,6 +155,9 @@ Tập $\mathbb{Q}$ là vô hạn đếm được.
 Đặt $P = \{1, 2, 3, \dots\}$. Hàm $q \colon \mathbb{Z} \times P \to \mathbb{Q}$, $q(a, b) = a / b$, là toàn ánh, vì mỗi số hữu tỉ là một phân số có tử là một số nguyên và mẫu là một số nguyên dương. Tập $\mathbb{Z} \times P$ là vô hạn đếm được: với song ánh $z \colon \mathbb{N} \to \mathbb{Z}$ của @ex:card-integers, hàm $(m, n) \mapsto (z(m), n + 1)$ là một song ánh từ $\mathbb{N} \times \mathbb{N}$ tới $\mathbb{Z} \times P$, và $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ theo @prop:card-pairing. Vậy $\mathbb{Q}$ đếm được theo @cor:card-image-countable. Nó vô hạn theo @prop:card-nat-infinite, vì $\mathbb{N} \subseteq \mathbb{Q}$. Một tập đếm được và vô hạn thì vô hạn đếm được.
 :::
 
+::: lean thm:rationals-countable
+:::
+
 Chứng minh này liệt kê mỗi số hữu tỉ nhiều lần, vì $\frac12 = \frac24 = \frac36$, và @prop:countable-iff-injection bỏ đi các lần lặp. @fig:rationals-grid làm điều tương tự bằng tay cho các số hữu tỉ dương. Hình viết $a/b$ ở cột $a$ và hàng $b$, đi theo các đường chéo, và bỏ qua mỗi phân số chưa tối giản. Danh sách bắt đầu bằng
 $$ 1, \ \tfrac12, \ 2, \ 3, \ \tfrac13, \ \tfrac14, \ \tfrac23, \ \tfrac32, \ 4, \ 5, \ \tfrac15, \ \dots $$
 Nếu $r_1, r_2, r_3, \dots$ là danh sách này, thì $0, r_1, -r_1, r_2, -r_2, \dots$ liệt kê toàn bộ $\mathbb{Q}$, mỗi số một lần.
@@ -168,6 +186,9 @@ Tính tối giản. Gốc $\frac11$ là tối giản. Cho $\frac ab$ tối giả
 Mỗi số hữu tỉ đều xuất hiện. Cho $\frac ab$ tối giản, với $a, b \geq 1$. Ta dùng quy nạp mạnh theo $a + b$ (@thm:strong-induction). Nếu $a = b$, thì $a = b = 1$, và $\frac11$ là gốc. Nếu $a < b$, thì $\frac{a}{b - a}$ tối giản (một ước chung của $a$ và $b - a$ chia hết $b$) và có tổng nhỏ hơn là $b$. Theo giả thiết, nó xuất hiện trong cây, và con trái của nó là $\frac{a}{a + (b - a)} = \frac ab$. Nếu $a > b$, thì $\frac{a - b}{b}$ xuất hiện theo cách tương tự, và con phải của nó là $\frac ab$.
 
 Mỗi số hữu tỉ xuất hiện một lần. Một con trái $\frac{a}{a + b}$ nhỏ hơn 1, một con phải $\frac{a + b}{b}$ lớn hơn 1, và gốc bằng 1. Vậy $\frac11$ chỉ xuất hiện ở gốc, một phân số nhỏ hơn 1 chỉ xuất hiện như một con trái, và một phân số lớn hơn 1 chỉ xuất hiện như một con phải. Giả sử có một phân số xuất hiện ở hai vị trí trong cây, và lấy một phân số như vậy, $\frac ab$, với $a + b$ nhỏ nhất có thể. Nó không phải là $\frac11$. Giả sử $a < b$. Khi đó cả hai vị trí đều là con trái, và cha của chúng đều chứa $\frac{a}{b - a}$. Hai cha là hai vị trí khác nhau, vì một vị trí chỉ có một con trái. Vậy $\frac{a}{b - a}$ xuất hiện hai lần, với tổng nhỏ hơn là $b$. Điều này mâu thuẫn với cách chọn $\frac ab$. Trường hợp $a > b$ cũng vậy, với các con phải.
+:::
+
+::: lean prop:card-calkin-wilf
 :::
 
 Đọc cây theo từng tầng: $\frac11, \frac12, \frac21, \frac13, \frac32, \frac23, \frac31, \frac14, \frac43, \frac35, \dots$ Đây là một song ánh từ $\mathbb{N}$ tới tập các số hữu tỉ dương. Để tính nó, ta giữ một danh sách. Bắt đầu với gốc, và lần lượt với mỗi phân số của danh sách, đặt hai con của nó vào cuối danh sách.

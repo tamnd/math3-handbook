@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="116.73pt" viewBox="0 0 377.1 116.73">
 <!-- figure a6-lmod-opening from figs/A6/a6-lmod-opening.py, function opening; fig:lmod-opening -->
-<metadata id="m3-figure">{"name": "a6-lmod-opening", "source": "figs/A6/a6-lmod-opening.py", "function": "opening", "labels": ["fig:lmod-opening"], "sha256": "d6927c07eeb1bb8d99065318843d7b6e9a36d0f3fb8d2d7461484e980b84cc61", "alt": "Four small panels. (a) Twelve dots on a circle numbered 0 to 11, with a curved arrow along the circle from 0 to 5 marked 5. (b) Two axes drawn thick, with short arrows along each axis showing that diag(1, 2) keeps them, and an arrow from (1, 1) to (1, 2). (c) The vectors e1 and e2 with an arrow from the tip of e2 to the tip of e1 and from e1 to the origin, marked E12. (d) Two rows: 1, i, -1 joined by arrows marked i, and j, k, -j joined by arrows marked i."}</metadata>
+<metadata id="m3-figure">{"name": "a6-lmod-opening", "source": "figs/A6/a6-lmod-opening.py", "function": "opening", "labels": ["fig:lmod-opening"], "sha256": "785cbd852c34fd3585fdb76e5ae28e1948dd530ada226d14fe846d7644d0a078", "alt": "Four small panels. (a) Twelve dots on a circle numbered 0 to 11, with a curved arrow along the circle from 0 to 5 marked 5. (b) Two axes drawn thick, with the arrows e1 and 2 e2 along them, since diag(1, 2) keeps each axis, and two arrows from the origin, w to (1, 1) and Aw to (1, 2). (c) The vectors e1 and e2 with an arrow from the tip of e2 to the tip of e1 and from e1 to the origin, marked E12. (d) Two rows: 1, i, -1 joined by arrows marked i, and j, k, -j joined by arrows marked i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

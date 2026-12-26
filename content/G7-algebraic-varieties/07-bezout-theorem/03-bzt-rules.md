@@ -6,7 +6,7 @@ title: Seven rules
 
 To find a basis of monomials we need some luck. The next theorem replaces luck by rules: they compute every intersection number from the coefficients of the two equations.
 
-::: theorem thm:bzt-rules (Rules for the intersection number)
+::: theorem thm:bzt-rules (Rules for the intersection number) {lean="none: this library has only rules 4 and 7, not the other rules and the uniqueness"}
 Let $f$, $g$, $h$ be nonzero polynomials in $k[x, y]$ and $p \in \mathbb{A}^2$.
 
 1. If $f$ and $g$ have a common factor that vanishes at $p$, then $i_p(f, g) = \infty$. Otherwise $i_p(f, g)$ is an integer $\ge 0$.
@@ -38,9 +38,6 @@ $$ i_p(f, g) = i_p(y, g) + i_p(f_1, g) . $$
 Let $g(x, 0) = x^mq(x)$ with $q(0) \ne 0$. Here $m \ge 1$, since $g$ vanishes at the origin. The difference $g - g(x, 0)$ is a multiple of $y$. So by rules 7, 6, 4, 5 and 2
 $$ i_p(y, g) = i_p(y, x^mq) = m\,i_p(y, x) + i_p(y, q) = m . $$
 The number $i_p(f_1, g) = n - m$ is smaller than $n$, and by induction the rules determine it.
-:::
-
-::: lean thm:bzt-rules
 :::
 
 The proof is an algorithm, and @sec:bzt-computing turns it into a program. In @ex:bzt-cusp-node rule 7 gives $i_0(f, x^2)$ and rule 6 gives $2\,i_0(y^2 - x^3, x) = 2\,i_0(y^2, x) = 4$. For the staircase on the right of @fig:bzt-stairs we get

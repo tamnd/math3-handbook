@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.37pt" height="162.65pt" viewBox="0 0 345.37 162.65">
 <!-- figure n10-erg-two-integrals from figs/N10/n10-erg-two-integrals.py, function two; no label -->
-<metadata id="m3-figure">{"name": "n10-erg-two-integrals", "source": "figs/N10/n10-erg-two-integrals.py", "function": "two", "labels": [], "sha256": "93b7fbe65c1f36efe7fee04dab85b47c0ff6da0f10dff3f847b64e94ed91b361", "alt": "Two panels. Left: the S-shaped graph of the map on the unit square with the dashed diagonal, crossing it at 0, 1/2 and 1, and two staircases from 0.45 and 0.55 that run to the corners 0 and 1. Right: two curves of averages against n from 1 to 100, one falling from 0.45 towards 0, the other rising from 0.55 towards 1."}</metadata>
+<metadata id="m3-figure">{"name": "n10-erg-two-integrals", "source": "figs/N10/n10-erg-two-integrals.py", "function": "two", "labels": [], "sha256": "888cced947545df854f2382ec60a3fc5d295313a22e6288e15176ffa0ba323ee", "alt": "Two panels. Left: the S-shaped graph of the map on the unit square with the dashed diagonal, crossing it at 0, 1/2 and 1, and two staircases from 0.45 and 0.55 that run towards the corners 0 and 1 and stop near 0.08 and 0.92. Right: two curves of averages against n from 1 to 100, one falling from 0.45 towards 0, the other rising from 0.55 towards 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ the quotient of $X \sqcup D^2$ in which each $z \in S^1$ is glued to $\varphi(z)
 Attaching a disc to the figure eight. (a) The boundary circle of the disc is cut into four arcs, labelled $a$, $b$, $a^{-1}$ and $b^{-1}$. (b) The attaching map sends the four arcs once round the loops $a$, $b$, $a$ backward and $b$ backward. (c) The result is the torus. The disc kills the class $[a][b][a]^{-1}[b]^{-1}$.
 :::
 
-::: theorem thm:svk-attach-cell (Attaching a disc)
+::: theorem thm:svk-attach-cell (Attaching a disc) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 The inclusion $X \to Y$ induces an onto homomorphism $\pi_1(X, x_0) \to \pi_1(Y, x_0)$, whose kernel is the normal closure of $[\varphi]$. So $\pi_1(Y, x_0) \cong \pi_1(X, x_0) / \langle\langle [\varphi] \rangle\rangle$.
 :::
 
@@ -34,7 +34,7 @@ The disc in @fig:svk-attach-disc is attached along a word. Let $w = x_1^{\vareps
 
 Label the $k$ edges of a polygon by the letters of $w$ in the order of reading. Gluing gives a space: edges with the same letter are glued so that their arrows match, where the letter $x^{-1}$ marks an arrow against the direction of reading. This is the gluing of G1 for the square (@fig:spq-gluing-words).
 
-::: lemma lem:svk-polygon (A polygon is a bouquet with a disc)
+::: lemma lem:svk-polygon (A polygon is a bouquet with a disc) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Let each letter of $S$ occur in $w$, and suppose that the gluing puts all vertices of the polygon $P$ into one class. Then the glued polygon $P/{\sim}$ is homeomorphic to $\bigvee_S S^1 \cup_{\varphi_w} D^2$.
 :::
 
@@ -50,7 +50,7 @@ which agrees with the product formula of Chapter 2 (@prop:fgrp-product, @prop:pr
 
 ## Cells of higher dimension
 
-::: proposition prop:svk-higher-cells (Cells of dimension 3 and more)
+::: proposition prop:svk-higher-cells (Cells of dimension 3 and more) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Let $n \ge 3$, let $\varphi \colon S^{n-1} \to X$ be a map into a path-connected space, and let $Y = X \cup_\varphi D^n$ and $x_0 = \varphi(1, 0, \dots, 0)$. Then the inclusion induces an isomorphism $\pi_1(X, x_0) \cong \pi_1(Y, x_0)$. The same holds for any family of cells of dimensions at least $3$.
 :::
 
@@ -62,7 +62,7 @@ For $n = 2$ the intersection has the group $\mathbb{Z}$, and that is where the r
 
 ## Every group is a fundamental group
 
-::: theorem thm:svk-every-group (Every group is a fundamental group)
+::: theorem thm:svk-every-group (Every group is a fundamental group) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 For each group $G$ there is a space $X_G$, made from a bouquet of circles by attaching discs, with $\pi_1(X_G) \cong G$. If $G$ has a finite presentation, then $X_G$ has finitely many circles and discs.
 :::
 

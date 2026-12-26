@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F3-set-theory/00-front/01-f3-how-to-use.md
-source_hash: "e34abcd8"
+source_hash: "1c3bbc35"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,5 +77,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình cốt lõi, cho một học kỳ: Chương 1 đến 3, Mục 4.1 đến 4.4 và 5.1 đến 5.5, Chương 6 và 7, và Mục 8.1 đến 8.4.
 - Lộ trình tới cột mốc, $\kappa \cdot \kappa = \kappa$ và định lý König. Mục 1.1 đến 1.6 và 2.4 đến 2.6, và Chương 3. Sau đó Mục 4.1 đến 4.4, 6.1 đến 6.4, 7.1 đến 7.4 và 8.1 đến 8.4.
 - Lộ trình cho giải tích và đại số, với tiên đề chọn và bổ đề Zorn. Mục 1.6, Mục 3.1 đến 3.4 và 4.1 đến 4.3, Chương 7, và Mục 9.1 đến 9.3.
-- Lộ trình tới F9 Phương pháp forcing: Chương 1 đến 4, Mục 6.1 đến 6.4, Chương 8, Mục 9.4 đến 9.6, và Chương 10.
+- Lộ trình tới F9 Phương pháp forcing: Chương 1 đến 4, Mục 5.1 đến 5.5, Chương 6 đến 8, Mục 9.1 đến 9.7, và Chương 10. Chương về Lean của F9 còn dùng Mục 11.5.
 - Lộ trình Lean: Mục 1.8, 2.8, 3.8, 5.8, 6.8, 7.7 và 8.7, và Chương 11, sau F1, Chương 12.

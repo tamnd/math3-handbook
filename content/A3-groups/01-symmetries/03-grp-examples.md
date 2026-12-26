@@ -34,6 +34,9 @@ $$ U(n) = \{ [a] \in \mathbb{Z}/n : \gcd(a, n) = 1 \} $$
 with the product $[a][b] = [ab]$. Its elements are the [units]{.idx} modulo $n$.
 :::
 
+::: lean def:grp-units-mod-n
+:::
+
 The condition $\gcd(a, n) = 1$ does not depend on the representative $a$ of the class. Indeed, if $a' = a + kn$, then a common divisor of $a'$ and $n$ divides $a$, and the converse holds as well.
 
 ::: proposition prop:grp-units-group (The units form a group)
@@ -42,6 +45,9 @@ For $n \geq 2$, $U(n)$ is an abelian group of order $\varphi(n)$, where $\varphi
 
 ::: proof
 By @prop:inverse-mod-n, $U(n)$ is the set of classes $[a]$ that have an inverse modulo $n$: a class $[x]$ with $[a][x] = [1]$. Closure: if $[a]$ and $[b]$ have the inverses $[x]$ and $[y]$, then $[ab][yx] = [a(by)x] = [ax] = [1]$, so $[ab]$ has an inverse and lies in $U(n)$. Associativity and commutativity hold since they hold for the representatives. The class $[1]$ lies in $U(n)$ and is the identity. The inverse $[x]$ of $[a]$ has the inverse $[a]$, so $[x]$ lies in $U(n)$. Finally, the classes in $U(n)$ are the classes of the numbers $k$ with $1 \leq k \leq n$ and $\gcd(k, n) = 1$. Since $n \geq 2$, the number $n$ itself is not prime to $n$, so these $k$ are distinct modulo $n$, and there are $\varphi(n)$ of them (@def:euler-phi).
+:::
+
+::: lean prop:grp-units-group
 :::
 
 For example $U(10) = \{1, 3, 7, 9\}$, of order $\varphi(10) = 4$, and $3 \cdot 7 = 21 = 1$, so $3$ and $7$ are inverses. For a prime $p$, every nonzero class is a unit, and $U(p)$ has order $p - 1$. @fig:grp-units-table shows the table of $U(15)$, of order $\varphi(15) = 8$.
@@ -56,6 +62,9 @@ A1 multiplied matrices and inverted them. The invertible matrices of one size fo
 
 ::: definition def:grp-general-linear (General linear group)
 Let $F$ be a field and $n \geq 1$. The **general linear group** $\mathrm{GL}_n(F)$ is the set of the invertible $n \times n$ matrices with entries in $F$, with the matrix product.
+:::
+
+::: lean def:grp-general-linear
 :::
 
 The product of two invertible matrices is invertible, with $(AB)^{-1} = B^{-1}A^{-1}$ (@prop:inverse-product). The matrix product is associative (@prop:product-rules). The identity matrix $I_n$ is the identity of the group, and the inverse matrix $A^{-1}$ is the inverse. So $\mathrm{GL}_n(F)$ is a group. For $n = 1$ it is $F^\times$, the nonzero elements of $F$ under multiplication. For $n \geq 2$ it is not abelian. For example, over any field,
@@ -92,6 +101,9 @@ Each element is its own inverse, and the product of two different elements other
 
 ::: definition def:grp-klein-four (The Klein four-group)
 The **Klein four-group** $V_4$ is the group $\{e, a, b, c\}$ of order 4 in which $a^2 = b^2 = c^2 = e$ and the product of any two of $a$, $b$, $c$ is the third.
+:::
+
+::: lean def:grp-klein-four
 :::
 
 The table above is the table of $V_4$, with $c = h$. Another copy is $U(8) = \{1, 3, 5, 7\}$: here $3^2 = 9 = 1$, $5^2 = 25 = 1$, $7^2 = 49 = 1$, and $3 \cdot 5 = 15 = 7$. A third copy is the set of the diagonal $2 \times 2$ matrices with entries $\pm 1$. The group of order 4 in which a single element generates all the others, like $\mathbb{Z}/4$, has a different table, and @sec:grp-isomorphic makes this difference precise.

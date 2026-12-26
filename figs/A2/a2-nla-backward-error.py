@@ -24,8 +24,9 @@ assert math.dist(X, XH) < math.dist(Y, YH)                 # a small backward er
 
 ALT = ("Two shaded discs side by side, the inputs on the left and the outputs on the right. In the left disc two "
        "close points x and x-hat; in the right disc two points y and y-hat a little further apart. A solid arrow f "
-       "goes from x to y, a dashed arrow, the algorithm, goes from x to y-hat, and a solid arrow f goes from x-hat to "
-       "y-hat. A brace between x and x-hat is marked backward error, and one between y and y-hat forward error.")
+       "goes from x to y, a coloured arrow, the algorithm, goes from x to y-hat, and a black arrow f goes from x-hat "
+       "to y-hat. A thin line leads from the gap between x and x-hat to the words backward error, and another from "
+       "the gap between y and y-hat to the words forward error.")
 
 
 @figure("a2-nla-backward-error", size=(FULL, 1.75), alt=ALT)

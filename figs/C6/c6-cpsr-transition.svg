@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.3pt" height="154.87pt" viewBox="0 0 263.3 154.87">
 <!-- figure c6-cpsr-transition from figs/C6/c6-cpsr-transition.py, function transition; fig:cpsr-transition -->
-<metadata id="m3-figure">{"name": "c6-cpsr-transition", "source": "figs/C6/c6-cpsr-transition.py", "function": "transition", "labels": ["fig:cpsr-transition"], "sha256": "7cda0f4a156fa0e9ee2ac225f815a93630627631fdf39bd08af6d9132b4df16c", "alt": "A grid of cells with m to the right and k upward. A dark region at the bottom right means that all vectors are found, and an empty region at the top left that none is. A band of gray cells two to four cells high lies between them. A curve rises through the band from the lower left to the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "c6-cpsr-transition", "source": "figs/C6/c6-cpsr-transition.py", "function": "transition", "labels": ["fig:cpsr-transition"], "sha256": "2159476d9f7c5e2b9933cae20768f132352f41360b26fc782a713deaebcdee53", "alt": "A grid of cells with m to the right and k upward. A dark region at the bottom right means that all vectors are found, and an empty region at the top left that none is. A band of gray cells, at most six cells high, lies between them. A curve rises through the band from the lower left to the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

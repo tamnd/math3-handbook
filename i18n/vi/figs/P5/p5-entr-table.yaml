@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-entr-table.py in Vietnamese.
+alt:
+  p5-entr-table: "Ba thanh có cùng chiều cao đứng cạnh nhau, ứng với Y = 1, 2, 3, với các bề rộng 0.35, 0.35 và 0.3. Phần dưới của mỗi thanh là xác suất của a, lần lượt là 6/7, 2/7 và 1/3, và phần trên là xác suất của b. Các số 0.592, 0.863 và 0.918 đứng phía trên các thanh."

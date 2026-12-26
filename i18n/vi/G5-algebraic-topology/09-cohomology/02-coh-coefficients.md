@@ -1,7 +1,7 @@
 ---
 title: "Tích tensor và hệ số"
 source: content/G5-algebraic-topology/09-cohomology/02-coh-coefficients.md
-source_hash: "bf0c77e1"
+source_hash: "224cd29e"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Trên $\mathbb{Z}/2$ một xích là một tập hữu hạn các đơn hình, v
 Lấy phức Delta của $\mathbb{R}P^2$ trong Mục 6.3 (@prop:shom-rp2). Nó có hai đỉnh $v$ và $w$, ba cạnh $a$, $b$, $c$ và hai tam giác $\sigma$ và $\tau$, với
 $$ \partial \sigma = b - a + c , \quad \partial \tau = a - b + c , \quad \partial a = \partial b = w - v , \quad \partial c = 0 . $$ {#eq:coh-rp2-boundary}
 
-::: proposition prop:coh-rp2 (Mặt phẳng xạ ảnh với hệ số trong $\mathbb{Z}/2$)
+::: proposition prop:coh-rp2 (Mặt phẳng xạ ảnh với hệ số trong $\mathbb{Z}/2$) {lean="none: phát biểu dùng đồng điều đơn hình với hệ số, mà thư viện này chưa định nghĩa"}
 Với phức Delta này, $H^\Delta_n(\mathbb{R}P^2; \mathbb{Z}/2) \cong \mathbb{Z}/2$ với $n = 0, 1, 2$, và các nhóm bằng $0$ với $n \ge 3$. Lớp ở bậc $2$ là lớp của $\sigma + \tau$.
 :::
 

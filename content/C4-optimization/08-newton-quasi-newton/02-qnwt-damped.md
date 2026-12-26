@@ -12,6 +12,9 @@ If $\nabla^2 f(x)$ is positive definite and $\nabla f(x) \ne 0$, then the Newton
 The inverse of a positive definite matrix is positive definite. So $\nabla f(x)^{\mathsf T} p = - \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) < 0$.
 :::
 
+::: lean prop:qnwt-descent
+:::
+
 This is the case $D = \nabla^2 f(x)^{-1}$ of the remark after @def:gdes-descent-direction.
 
 ## The Newton decrement
@@ -21,6 +24,9 @@ The number $-\nabla f(x)^{\mathsf T} p$ in the proof measures how far $x$ is fro
 ::: definition def:qnwt-decrement (Newton decrement)
 Let $\nabla^2 f(x)$ be positive definite. The **Newton decrement** of $f$ at $x$ is
 $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \big)^{1/2} . $$ {#eq:qnwt-decrement}
+:::
+
+::: lean def:qnwt-decrement
 :::
 
 With the Newton step $p$, we have $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$. So $\lambda(x)$ is the length of the Newton step in the norm $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ given by the Hessian. It is affine invariant: with $g(y) = f(Ay + b)$, the formulas in the proof of @prop:qnwt-affine-invariance give $\lambda_g(y) = \lambda_f(Ay + b)$ (@exr:qnwt-affine-decrement).

@@ -1,7 +1,7 @@
 ---
 title: "Gần 25 cạnh"
 source: content/D7-extremal-combinatorics/01-turan-stability/01-tstb-opening.md
-source_hash: "d9ba1e86"
+source_hash: "e6c1e66c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $a = 2$, vậy $G$ có 10 đỉnh và 20 cạnh. Bốn cạnh giữa hai t�
 
 Cho $V_1, \dots, V_5$ là các tập này, và viết các đỉnh của $V_i$ là $(i, 0)$ và $(i, 1)$. Với $x, y \in \{0, 1\}$, cho $C_{x,y}$ là chu trình 5 đỉnh đi qua
 $$ (1, x), \quad (2, y), \quad (3, x), \quad (4, y), \quad (5, x + y) , $$
-trong đó $x + y$ được lấy theo modulo 2. Một cạnh giữa hai tập liên tiếp xác định tọa độ thứ hai của hai đầu mút của nó. Mỗi cặp tọa độ như vậy, dưới dạng $(x, y)$ hoặc $(y, x + y)$ hoặc $(x + y, x)$, xác định $x$ và $y$. Vậy bốn chu trình $C_{x,y}$ không có cạnh chung, và $4 \cdot 5 = 20$ cho thấy chúng dùng mọi cạnh của $G$. Một đồ thị hai phía không có chu trình 5 đỉnh, nên ta phải xóa ít nhất một cạnh của mỗi $C_{x,y}$. Vậy phải xóa ít nhất 4 cạnh.
+trong đó $x + y$ được lấy theo modulo 2. Một cạnh giữa hai tập liên tiếp xác định tọa độ thứ hai của hai đầu mút của nó. Mỗi cặp tọa độ như vậy, dưới dạng $(x, y)$, $(y, x)$, $(y, x + y)$ hoặc $(x + y, x)$, xác định $x$ và $y$. Vậy bốn chu trình $C_{x,y}$ không có cạnh chung, và $4 \cdot 5 = 20$ cho thấy chúng dùng mọi cạnh của $G$. Một đồ thị hai phía không có chu trình 5 đỉnh, nên ta phải xóa ít nhất một cạnh của mỗi $C_{x,y}$. Vậy phải xóa ít nhất 4 cạnh.
 :::
 
 Cùng lập luận đó với $x, y$ theo modulo $a$ cho thấy với đồ thị thổi phồng có các phần kích thước $a$, số cạnh phải xóa là đúng $a^2 = n^2/25$.

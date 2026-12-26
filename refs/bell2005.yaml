@@ -1,0 +1,13 @@
+key: bell2005
+type: book
+authors: [John L. Bell]
+last_names: [Bell]
+title: "Set Theory: Boolean-Valued Models and Independence Proofs"
+edition: 3
+series: Oxford Logic Guides
+volume: 47
+publisher: Clarendon Press
+year: 2005
+isbn: 978-0-19-856852-0
+open: false
+note: The standard book on models with values in a complete Boolean algebra. The first edition is from 1977.

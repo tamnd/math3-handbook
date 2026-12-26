@@ -1,7 +1,7 @@
 ---
 title: Lớp tổ hợp
 source: content/D2-combinatorics/07-symbolic-method/01-smb-classes.md
-source_hash: "87553fd8"
+source_hash: "f66c25ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,16 +40,13 @@ Các bản sao trong tổng có ý nghĩa khi các lớp có chung đối tượ
 Một tích của hai lớp. Lớp $\mathcal{A}$ có một đối tượng cỡ 1 và hai đối tượng cỡ 2, tô một màu, và $\mathcal{B}$ có một đối tượng cỡ 1 và một đối tượng cỡ 3, tô một màu khác. Lưới cho thấy mọi cặp, mỗi cặp với kích thước $\lvert \alpha \rvert + \lvert \beta \rvert$ của nó, và các cặp cỡ 4 được đóng khung.
 :::
 
-::: theorem thm:smb-sum-product (Tổng và tích)
+::: theorem thm:smb-sum-product (Tổng và tích) {lean="none: thư viện này chỉ có phát biểu cho các lớp có hữu hạn đối tượng, chưa có cho mọi lớp"}
 Cho $\mathcal{A}$ và $\mathcal{B}$ là các lớp có hàm sinh $A(x)$ và $B(x)$. Khi đó $\mathcal{A} + \mathcal{B}$ và $\mathcal{A} \times \mathcal{B}$ là các lớp, và hàm sinh của chúng là $A(x) + B(x)$ và $A(x) B(x)$.
 :::
 
 ::: proof
 Một đối tượng cỡ $n$ của tổng là một đối tượng cỡ $n$ của một trong hai bản sao, nên có $a_n + b_n$ đối tượng như vậy, một số hữu hạn. Một cặp cỡ $n$ là một cặp đối tượng có các cỡ $k$ và $n - k$ với một $0 \le k \le n$ nào đó, nên có $\sum_{k=0}^{n} a_k b_{n-k}$ cặp như vậy. Đây là hệ số của $x^n$ trong $A(x) B(x)$, theo quy tắc tích @eq:gf-convolution. Trong ngôn ngữ của @eq:smb-class-gf,
 $$ \sum_{(\alpha, \beta)} x^{\lvert \alpha \rvert + \lvert \beta \rvert} = \sum_{\alpha} x^{\lvert \alpha \rvert} \sum_{\beta} x^{\lvert \beta \rvert} = A(x) B(x) . $$
-:::
-
-::: lean thm:smb-sum-product
 :::
 
 Trong lưới của @fig:smb-sum-product, $A(x) = x + 2x^2$ và $B(x) = x + x^3$, nên $A(x) B(x) = x^2 + 2x^3 + x^4 + 2x^5$, và lưới có đúng một cặp cỡ 4.

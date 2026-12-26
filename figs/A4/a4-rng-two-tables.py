@@ -17,9 +17,9 @@ assert all(MUL[a][ADD[b][c]] == ADD[MUL[a][b]][MUL[a][c]] for a in E for b in E 
 assert [a for a in E if 1 in MUL[a]] == [1, 5]
 
 ALT = ("Two six by six tables with headings 0 to 5. The left table is addition modulo 6; the cells that hold 0 are "
-       "shaded and form a diagonal from the top left corner, wrapping round. The right table is multiplication "
-       "modulo 6; the cells that hold 0 are shaded, the first row and column among them, and the cells that hold 1 "
-       "are ringed, in the rows of 1 and 5.")
+       "shaded: the top left corner and the diagonal that rises from the row of 5 to the row of 1. The right table "
+       "is multiplication modulo 6; the cells that hold 0 are shaded, the first row and column among them, and the "
+       "cells that hold 1 are ringed, in the rows of 1 and 5.")
 
 
 def table(c, vals, op):

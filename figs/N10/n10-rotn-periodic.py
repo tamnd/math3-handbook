@@ -59,16 +59,16 @@ assert 0 < mult < 1, mult
 rank = {c: sorted(CYCLE).index(c) for c in CYCLE}
 assert all((rank[CYCLE[(j + 1) % 5]] - rank[CYCLE[j]]) % 5 == 2 for j in range(5))
 
-ALT = ("Two panels. Left: a wavy curve over [0, 1] crossing the horizontal axis ten times; filled dots mark the "
-       "five crossings where it goes down, hollow dots the five where it goes up. Right: a circle with five dots "
+ALT = ("Two panels. Left: a wavy curve over [0, 1] crossing a dashed line at height 0 ten times; filled dots mark "
+       "the five crossings where it goes down, hollow dots the five where it goes up. Right: a circle with five dots "
        "numbered 0 to 4 in the order of the orbit; going around the circle the numbers read 0, 3, 1, 4, 2.")
 
 
 @figure("n10-rotn-periodic", size=(FULL, 2.3), panels=2, share=False, aspect="auto", ratios=(1.4, 1.0), alt=ALT)
 def periodic(a, b):
     ymax = float(np.abs(V).max())
-    a.view(-0.08, 1.12, -ymax * 1.3, ymax * 1.25)
-    a.axes(0, 1, -ymax * 1.1, ymax, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[0], yticklabels=["0"],
+    a.view(-0.08, 1.12, -ymax * 1.3, ymax * 0.7)
+    a.axes(0, 1, -ymax * 1.1, ymax * 0.6 - 0.05, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[0], yticklabels=["0"],
            origin=(0, -ymax * 1.1), zero="", over=0.05)
     a.path([(0, 0), (1, 0)], color="muted", width=style.CTRL, dash="dashed")
     a.path(list(zip(X[::8], V[::8])), color="ink", width=style.CURVE)

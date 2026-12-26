@@ -1,7 +1,7 @@
 ---
 title: "Toán tử liên hợp"
 source: content/N12-spectral-theory/02-self-adjointness/02-sadj-adjoint.md
-source_hash: "be78072e"
+source_hash: "9c755700"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,14 +85,14 @@ Nếu $D(A)$ trù mật, thì $\ker A^* = (\operatorname{ran} A)^\perp$.
 Một vectơ $y$ nằm trong $\ker A^*$ khi và chỉ khi @eq:sadj-adjoint đúng với $z = 0$, tức là $\langle y, A x \rangle = 0$ với mọi $x \in D(A)$.
 :::
 
-Đây là @prop:sptr-kernel-range cho các toán tử có miền xác định. Vì $(\operatorname{ran} A)^{\perp\perp}$ là bao đóng của $\operatorname{ran} A$, ảnh của $A$ trù mật khi và chỉ khi $A^*$ là đơn ánh. Ta dùng điều này với $A - z$ thay cho $A$, cùng với quy tắc đầu tiên dưới đây.
+Đây là @prop:sptr-kernel-range cho các toán tử có miền xác định. Vì $(\operatorname{ran} A)^{\perp\perp}$ là bao đóng của $\operatorname{ran} A$, ảnh của $A$ trù mật khi và chỉ khi $A^*$ là đơn ánh. Ta dùng điều này với $A - z$ thay cho $A$, cùng với phần 3 của @prop:sadj-sum-product.
 
 ::: proposition prop:sadj-sum-product (Tổng và tích)
 Cho $A$ và $B$ là các toán tử trong $\mathcal{H}$.
 
 1. Nếu $D(A + B) = D(A) \cap D(B)$ trù mật, thì $A^* + B^* \subset (A + B)^*$.
 2. Nếu $D(A)$, $D(B)$ và $D(B A)$ trù mật, thì $A^* B^* \subset (B A)^*$.
-3. Nếu $B$ bị chặn với $D(B) = \mathcal{H}$, thì $(A + B)^* = A^* + B^*$ và $(B A)^* = A^* B^*$. Nói riêng, $(A - z)^* = A^* - \bar z$ với $z \in \mathbb{C}$.
+3. Nếu $D(A)$ trù mật và $B$ bị chặn với $D(B) = \mathcal{H}$, thì $(A + B)^* = A^* + B^*$ và $(B A)^* = A^* B^*$. Nói riêng, $(A - z)^* = A^* - \bar z$ với $z \in \mathbb{C}$.
 :::
 
 ::: proof

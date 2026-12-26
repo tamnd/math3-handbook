@@ -11,6 +11,9 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be differentiable and bounded below, 
 $$ \frac12 \lVert \nabla f(x) \rVert^2 \ge \mu \big( f(x) - f_{\inf} \big) \qquad \text{for all } x . $$ {#eq:ncvx-pl}
 :::
 
+::: lean def:ncvx-pl
+:::
+
 We also call it the PL inequality. In particular every critical point is a global minimizer: if $\nabla f(x) = 0$, then $f(x) = f_{\inf}$. The minimizers need not be unique, and $f$ need not be convex.
 
 ::: proposition prop:ncvx-strongly-convex-pl (Strongly convex functions)
@@ -19,6 +22,9 @@ A differentiable function that is $\mu$-strongly convex (@def:cvxf-strongly-conv
 
 ::: proof
 This is @eq:cvxf-pl. For a fixed $x$, the right side of @eq:cvxf-strong-lower is a quadratic function of $y$, least at $y = x - \nabla f(x)/\mu$, with the value $f(x) - \lVert \nabla f(x) \rVert^2/(2\mu)$. So $f(y)$ is at least this value for every $y$, and so is $f_{\inf}$.
+:::
+
+::: lean prop:ncvx-strongly-convex-pl
 :::
 
 ## A function that is not convex
@@ -46,6 +52,9 @@ A function that is not convex and satisfies the PL inequality. (a) The graph of 
 Let $f$ be L-smooth and satisfy the PL inequality with the constant $\mu$. Gradient descent with the step $t = 1/L$ satisfies
 $$ f(x_k) - f_{\inf} \le \Big( 1 - \frac{\mu}{L} \Big)^k \big( f(x_0) - f_{\inf} \big) . $$ {#eq:ncvx-pl-linear}
 The iterates converge to a global minimizer $\bar x$ of $f$, and $\lVert x_k - \bar x \rVert \le C q^k$ with $q = \sqrt{1 - \mu/L}$ and a constant $C$.
+:::
+
+::: lean thm:ncvx-pl-linear
 :::
 
 The plan of the proof follows. @exr:ncvx-pl-linear-proof asks for the details and for the constant $C$.

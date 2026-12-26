@@ -1,7 +1,7 @@
 ---
 title: "Các tổng của hàm mũ tạo thành một vành"
 source: content/T8-diophantine-approximation/04-lindemann-weierstrass/02-dlwt-ring.md
-source_hash: "91dbd14f"
+source_hash: "d6a23c15"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Tích của hai tổng hình thức dưới dạng một bảng. Một hàng và
 :::
 
 ::: pitfall pit:dlwt-value-zero (Một tổng hình thức khác không có thể có giá trị bằng không)
-Tổng hình thức $[i\pi] + [0]$ khác không, vì nó có hệ số $1$ tại hai số mũ. Giá trị của nó là $e^{i\pi} + 1 = 0$. Vậy $\operatorname{ev}$ không đơn ánh trên toàn bộ $\mathcal{E}$. Định lý nói rằng nó đơn ánh nếu các số mũ là số đại số. Từ “giá trị bằng không”, ta không được kết luận “tổng hình thức bằng không”, và làm vậy tức là đã giả sử định lý.
+Tổng hình thức $[i\pi] + [0]$ khác không, vì nó có hệ số $1$ tại hai số mũ. Giá trị của nó là $e^{i\pi} + 1 = 0$. Vậy $\operatorname{ev}$ không đơn ánh trên toàn bộ $\mathcal{E}$. Định lý nói rằng nó đơn ánh nếu các số mũ và các hệ số là số đại số. Từ “giá trị bằng không”, ta không được kết luận “tổng hình thức bằng không”, và làm vậy tức là đã giả sử định lý.
 :::
 
 ## Một thứ tự tương thích với phép cộng

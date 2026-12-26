@@ -1,0 +1,5 @@
+title: "Lévy's characterization and the Burkholder-Davis-Gundy inequalities"
+budget: 28
+concepts: [levy-characterization, dambis-dubins-schwarz-theorem, complex-brownian-motion, conformal-invariance-brownian-motion, burkholder-davis-gundy-inequality]
+figures: [p6-bdg-sgn-integral, p6-bdg-histogram, p6-bdg-time-change, p6-bdg-clock, p6-bdg-conformal, p6-bdg-cauchy, p6-bdg-good-lambda, p6-bdg-ratios, p6-bdg-exit-laplace]
+sources: [levy1948, dambis1965, dubinsschwarz1965, davis1970b, knight1971, burkholderdavisgundy1972, burkholder1973, karatzasshreve1991, revuzyor1999, legall2016, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]

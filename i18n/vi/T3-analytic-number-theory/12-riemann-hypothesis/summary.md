@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/summary.md
-source_hash: "1605714b"
+source_hash: "23dda2cd"
 translator: agent
 reviewed_by: ""
 ---
 
-- Giả thuyết Riemann chưa được chứng minh hay bác bỏ. Nó tương đương với $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ (@thm:anrh-mobius) và với các số hạng sai số mạnh cho $\psi(x)$, $\pi(x)$ và $\log \operatorname{lcm}(1, \dots, n)$ (@cor:anrh-equivalents).
+- Tính đến tháng 12 năm 2026, giả thuyết Riemann chưa có chứng minh hay phản chứng nào đã được bình duyệt. Nó tương đương với $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ (@thm:anrh-mobius) và với các số hạng sai số mạnh cho $\psi(x)$, $\pi(x)$ và $\log \operatorname{lcm}(1, \dots, n)$ (@cor:anrh-equivalents).
 - Có vô hạn không điểm nằm trên đường tới hạn (@thm:anrh-hardy). Với $T$ lớn, hơn $\frac{5}{12}$ số không điểm tới $T$ nằm trên đường này.
 - Bổ đề Littlewood đếm các không điểm kèm theo khoảng cách từ chúng tới một đường thẳng (@lem:anrh-littlewood). Nó cho $N(\sigma, T) = O(T^{4\sigma(1 - \sigma)} \log^6 T)$ (@thm:anrh-density).
 - Một ước lượng mật độ và một miền không chứa không điểm cùng cho ta các số nguyên tố trong $(x, x + x^\theta]$ với $\theta < 1$ (@thm:anrh-hoheisel). Số mũ tốt nhất cho công thức tiệm cận là $\theta > \frac{17}{30}$, và giả thuyết Riemann cho $\theta > \frac12$.

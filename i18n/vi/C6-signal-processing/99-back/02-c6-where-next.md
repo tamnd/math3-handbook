@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C6-signal-processing/99-back/02-c6-where-next.md
-source_hash: "fa0ddafa"
+source_hash: "3ad0bd95"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một mã cũng khôi phục một thông điệp từ các phép đo tuyến t�
 
 ## N13 Giải tích điều hòa
 
-Chương 7 đã chỉ ra rằng các sóng con lập thành một cơ sở của $L^2(\mathbb{R})$, và Chương 6 đã dùng biến đổi Hilbert trên cùng không gian đó. N13 là cuốn sách của bộ sách về các toán tử như biến đổi Hilbert trên các không gian $L^p$. Cuốn đó chỉ cần N8 và bao đóng của nó. Cuốn này chưa được viết.
+Chương 7 đã chỉ ra rằng các sóng con lập thành một cơ sở của $L^2(\mathbb{R})$, và Chương 6 đã dùng biến đổi Hilbert trên cùng không gian đó. N13 là cuốn sách của bộ sách về các toán tử như biến đổi Hilbert trên các không gian $L^p$. Cuốn đó chỉ cần N8 và bao đóng của nó, và nó đã được viết.
 
 ## N24 Phương trình tích phân
 
@@ -30,7 +30,7 @@ Các Chương 1, 4 và 5 coi một hệ là đã cho và định hình đầu ra
 
 ## Chọn một con đường
 
-Nếu bạn thích các bộ lọc và các sai số làm tròn, hãy trở lại C3 và đọc lại các chương về phương pháp lặp với các ma trận Toeplitz trong đầu. Nếu bạn thích các ma trận ngẫu nhiên của Chương 10, hãy đọc C5. Nếu bạn thích tính duy nhất của cách biểu diễn thưa nhất, hãy đọc D5. Nếu bạn thích các chứng minh của các Chương 6 và 7, hãy đọc tiếp N7 Giải tích hàm, ngoài các chương mà cuốn sách này đã dùng, và sau này đọc N13 khi cuốn đó được viết.
+Nếu bạn thích các bộ lọc và các sai số làm tròn, hãy trở lại C3 và đọc lại các chương về phương pháp lặp với các ma trận Toeplitz trong đầu. Nếu bạn thích các ma trận ngẫu nhiên của Chương 10, hãy đọc C5. Nếu bạn thích tính duy nhất của cách biểu diễn thưa nhất, hãy đọc D5. Nếu bạn thích các chứng minh của các Chương 6 và 7, hãy đọc tiếp N7 Giải tích hàm, ngoài các chương mà cuốn sách này đã dùng, rồi đọc N13.
 
 ## Sách
 

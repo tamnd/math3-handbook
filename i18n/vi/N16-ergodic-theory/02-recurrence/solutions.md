@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/02-recurrence/solutions.md
-source_hash: "a8980620"
+source_hash: "af0dcd2e"
 translator: agent
 reviewed_by: ""
 ---

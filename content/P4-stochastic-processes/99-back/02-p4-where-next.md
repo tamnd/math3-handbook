@@ -6,7 +6,7 @@ You can now build a process from its finite-dimensional laws and decide whether 
 
 ## P6 Stochastic Calculus
 
-A Brownian path has no derivative, so the calculus of N1 fails on it. P6 builds the stochastic integral, Itô's formula and stochastic differential equations, whose solutions are the diffusions. It starts from the martingales in continuous time, the strong Markov property and the reflection principle of Chapters 10 to 12. Dynkin's formula of Section 12.7 is its first example of a generator, and the Ornstein-Uhlenbeck process of Chapter 9 is its first diffusion. Its milestone is the formula of Feynman and Kac, which writes the solution of a parabolic equation as a mean over paths. It needs N7 Functional Analysis as well.
+A Brownian path has no derivative, so the calculus of N1 fails on it. P6 builds the stochastic integral against continuous semimartingales, proves Itô's formula, and solves stochastic differential equations, whose solutions are the diffusions. It starts from the martingales in continuous time, the strong Markov property and the reflection principle of Chapters 10 to 12, and its first chapter starts from the quadratic variation of Section 11.8. Dynkin's formula of Section 12.7 is its first example of a generator, and the Ornstein-Uhlenbeck process of Chapter 9 is its first diffusion. It goes on to Girsanov's theorem, local time, stochastic control and the formula of Black and Scholes. Its milestone is the formula of Feynman and Kac, which writes the solution of a parabolic equation as a mean over paths. It needs N7 Functional Analysis as well.
 
 ## P14 Mixing Times
 

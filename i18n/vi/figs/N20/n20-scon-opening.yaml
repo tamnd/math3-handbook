@@ -1,0 +1,4 @@
+# The labels of figs/N20/n20-scon-opening.py in Vietnamese.
+'(c)~$k = 3$: diagonal $0.2020$': '(c)~$k = 3$: đường chéo $0.2020$'
+alt:
+  n20-scon-opening: "Ba góc phần tư, mỗi góc có một đường chéo thẳng đi từ gốc tọa độ. Trong (a), một đường cong bắt đầu tại điểm (0.64, 0) của trục ngang theo góc vuông và kết thúc tại (1, 1) trên đường chéo. Trong (b), một đường cong như vậy bắt đầu tại (0.31, 0), sớm tới gần đường chéo và kết thúc tại (1, 1). Trong (c), một đường cong bắt đầu tại (0.6, 0), cong về phía đường chéo và luôn ở dưới nó."

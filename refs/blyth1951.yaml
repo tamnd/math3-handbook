@@ -1,0 +1,12 @@
+key: blyth1951
+type: article
+authors: [Colin R. Blyth]
+title: On minimax statistical decision procedures and their admissibility
+journal: The Annals of Mathematical Statistics
+volume: 22
+number: 1
+year: 1951
+pages: 22-42
+doi: 10.1214/aoms/1177729690
+open: true
+note: Proves that a rule is admissible by a comparison with the Bayes rules of a sequence of priors.

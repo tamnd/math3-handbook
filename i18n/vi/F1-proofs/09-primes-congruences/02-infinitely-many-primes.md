@@ -1,7 +1,7 @@
 ---
 title: Có vô hạn số nguyên tố
 source: content/F1-proofs/09-primes-congruences/02-infinitely-many-primes.md
-source_hash: "e9980963"
+source_hash: "e23a1d87"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Với mỗi $n \geq 2$, $n - 1$ số liên tiếp $n! + 2, n! + 3, \dots, n! + n
 
 ::: proof
 Cho $2 \leq k \leq n$. Khi đó $k \mid n!$ và $k \mid k$, nên $k \mid n! + k$. Vì $2 \leq k < n! + k$, số $n! + k$ là hợp số.
+:::
+
+::: lean prop:pc-prime-gaps
 :::
 
 Với $n = 5$, mệnh đề cho các hợp số 122, 123, 124 và 125. Những dãy ngắn hơn xuất hiện sớm hơn nhiều: 24, 25, 26, 27 và 28 là năm hợp số liên tiếp. Mệnh đề cho một dãy có độ dài tùy ý, nhưng không cho dãy đầu tiên như vậy.

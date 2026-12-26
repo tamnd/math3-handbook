@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="172.41pt" viewBox="0 0 299.29 172.41">
 <!-- figure c3-arn-orthogonality from figs/C3/c3-arn-orthogonality.py, function orthogonality; fig:arn-orthogonality -->
-<metadata id="m3-figure">{"name": "c3-arn-orthogonality", "source": "figs/C3/c3-arn-orthogonality.py", "function": "orthogonality", "labels": ["fig:arn-orthogonality"], "sha256": "a348bf44501aa8d98e80f8be3dbac88544df3f7a581d02b71679db052c7f7e31", "alt": "A plot on a log scale against k from 10 to 80. The residual of the largest Ritz pair falls from about 2 to below 10^{-14}. The component of the new Lanczos vector along the Ritz vector rises from 10^{-16} to about 0.6, as a mirror image of the residual, and the loss of orthogonality follows it closely. A flat dashed line near 10^{-16} shows the loss with full reorthogonalization."}</metadata>
+<metadata id="m3-figure">{"name": "c3-arn-orthogonality", "source": "figs/C3/c3-arn-orthogonality.py", "function": "orthogonality", "labels": ["fig:arn-orthogonality"], "sha256": "9016e27fbdd1ce6149409039c8179597cbaf359a70219cc70172e63d96ec0c17", "alt": "A plot on a log scale against k from 10 to 80. The residual of the largest Ritz pair falls from about 2 to below 10^{-14}. The component of the new Lanczos vector along the Ritz vector rises from 10^{-16} to about 0.15, as a mirror image of the residual, and the loss of orthogonality follows it closely. A flat dashed line near 10^{-16} shows the loss with full reorthogonalization."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

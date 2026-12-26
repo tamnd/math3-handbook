@@ -46,10 +46,10 @@ def corner(x, y):
     return out
 
 
-ALT = ("Four step curves in the corner of the ROC square with the false positive rate from 0 to 0.4 across and the "
-       "sensitivity from 0.6 to 1 up. All four climb close to the left edge and reach 0.9 before a false positive "
-       "rate of 0.1. A dot on each curve marks the rule with the threshold one half: LDA at the lowest false positive "
-       "rate, the logistic model at the highest.")
+ALT = ("Three step curves and one broken line in the corner of the ROC square with the false positive rate from 0 to "
+       "0.4 across and the sensitivity from 0.6 to 1 up. All four climb close to the left edge and reach 0.9 before "
+       "a false positive rate of 0.1. A dot on each curve marks the rule with the threshold one half: LDA at the "
+       "lowest false positive rate, the logistic model at the highest.")
 
 
 @figure("c5-clf-roc", size=(WIDE, 2.8), aspect="auto", alt=ALT)

@@ -1,0 +1,12 @@
+key: joyalstreet1993
+type: article
+authors: [André Joyal, Ross Street]
+title: Braided tensor categories
+journal: Advances in Mathematics
+volume: 102
+number: 1
+year: 1993
+pages: 20-78
+doi: 10.1006/aima.1993.1055
+open: true
+note: Introduces braided monoidal categories, proves coherence for them with the braid groups, and treats strictification of monoidal categories and functors.

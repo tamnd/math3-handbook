@@ -1,7 +1,7 @@
 ---
 title: "Độ đo của Gauss"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/03-gkm-gauss-measure.md
-source_hash: "10f23d83"
+source_hash: "1e851bff"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Mật độ $(1 + xy)^{-2}$ đối xứng theo $x$ và $y$. Vậy các chữ s�
 Theo @fig:gkm-extension $\widehat{G}$ hoạt động như ánh xạ thợ làm bánh của @prop:mps-baker, với vô hạn dải.
 
 ::: figure fig:gkm-extension {fig=n16-gkm-extension width=0.95}
-Trái: hình vuông với các đường mà trên đó mật độ của $\widehat\mu$ là hằng số, và các dải $a_1(x) = 1, 2, 3$. Phải: ảnh của chúng qua $\widehat{G}$, chính là các dải $a_1(y) = 1, 2, 3$. Một dải và ảnh của nó có cùng độ đo.
+Trái: hình vuông với các đường cong mà trên đó mật độ của $\widehat\mu$ là hằng số, và các dải $a_1(x) = 1, 2, 3$. Phải: ảnh của chúng qua $\widehat{G}$, chính là các dải $a_1(y) = 1, 2, 3$. Một dải và ảnh của nó có cùng độ đo.
 :::
 
 Các nhân tử trong @eq:gkm-matrix là đối xứng. Vậy tích chuyển vị, có các hàng $(p_{n-1}, q_{n-1})$ và $(p_n, q_n)$, là tích ứng với các chữ số theo thứ tự ngược lại. Cột thứ hai của nó cho

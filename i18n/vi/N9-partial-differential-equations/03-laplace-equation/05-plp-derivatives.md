@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm"
 source: content/N9-partial-differential-equations/03-laplace-equation/05-plp-derivatives.md
-source_hash: "e69def89"
+source_hash: "fe0878c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trong một vật không có nguồn nhiệt, mọi nhiệt độ đều nằm g
 
 ## Tính giải tích
 
-::: proposition prop:plp-analytic (Hàm điều hòa là giải tích)
+::: proposition prop:plp-analytic (Hàm điều hòa là giải tích) {lean="none: thư viện này chỉ có trường hợp mặt phẳng, chưa có trường hợp `ℝⁿ`"}
 Cho $u$ điều hòa trên $U$ và cho $\bar B(x_0, r) \subseteq U$. Khi đó với $|h| < \frac{r}{2 e n^{3/2}}$, chuỗi Taylor của $u$ tại $x_0$ hội tụ tuyệt đối, và
 $$ u(x_0 + h) = \sum_\alpha \frac{D^\alpha u(x_0)}{\alpha!} \, h^\alpha . $$ {#eq:plp-taylor}
 :::
@@ -55,14 +55,11 @@ $$ q = \frac{e n^{3/2} |h|}{s} = \frac{2 e n^{3/2} |h|}{r} < 1 . $$
 Với $y = x_0$, điều này cho thấy chuỗi hội tụ tuyệt đối. Theo công thức Taylor (phần 1 của @thm:taylor-higher-order-rn), hiệu giữa $u(x_0 + h)$ và tổng các số hạng với $|\alpha| < k$ là một tổng cùng dạng, với một điểm $y$ nào đó trên đoạn thẳng. Hiệu này không vượt quá $M q^k$, một số dần tới $0$.
 :::
 
-::: lean prop:plp-analytic
-:::
-
 Vậy một hàm điều hòa trên một tập liên thông $U$ mà bằng $0$ trên một hình cầu nhỏ thì bằng $0$ trên toàn bộ $U$. Để thấy điều này, gọi $E$ là tập các điểm của $U$ tại đó mọi $D^\alpha u$ đều bằng $0$. Tập này đóng trong $U$. Theo @eq:plp-taylor nó mở. Nó khác rỗng, nên $E = U$.
 
 ## Định lý Liouville
 
-::: corollary cor:plp-liouville (Định lý Liouville)
+::: corollary cor:plp-liouville (Định lý Liouville) {lean="none: thư viện này chỉ có trường hợp mặt phẳng, chưa có trường hợp `ℝⁿ`"}
 Cho $u$ điều hòa trên toàn bộ $\mathbb{R}^n$.
 
 1. Nếu $u$ bị chặn thì $u$ là hằng.
@@ -71,9 +68,6 @@ Cho $u$ điều hòa trên toàn bộ $\mathbb{R}^n$.
 
 ::: proof
 Cho $|u| \le M$. Theo @prop:plp-gradient, $|\nabla u(x)| \le \frac{nM}{r}$ với mỗi $r > 0$. Cho $r \to \infty$. Khi đó $\nabla u = 0$, và $u$ là hằng theo @prop:zero-derivative-constant-rn. Phần 2 dùng các đạo hàm cấp $k + 1$ theo cùng cách đó, và @exr:plp-polynomial yêu cầu chứng minh phần này.
-:::
-
-::: lean cor:plp-liouville
 :::
 
 Đa thức $x_1^2 - x_2^2$ cho thấy phần 2 là tốt nhất có thể với $k = 2$. Một cận ở một phía là đủ cho phần 1 (@exr:plp-positive).

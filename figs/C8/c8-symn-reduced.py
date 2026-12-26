@@ -25,8 +25,9 @@ for d in np.linspace(5, 175, 341):
         assert (u(d) < 0.5) == (D1 < d < 90)
 DS = [d for d in np.linspace(10, 170, 641) if u(d) <= 3.6]
 
-ALT = ("A curve over the angle from 0 to 180 degrees that is high near both ends and has one valley near 53 degrees. A "
-       "dashed level line at one half cuts it at 38.67 and at 90 degrees, and the band between these angles is shaded.")
+ALT = ("A curve over the angle from 0 to 180 degrees that is high near both ends and has one valley near 58 degrees. "
+       "A dashed level line at one half cuts it at 38.67 and at 90 degrees, and the band between these angles is "
+       "shaded.")
 
 
 @figure("c8-symn-reduced", size=(4.6, 2.5), aspect="auto", alt=ALT)

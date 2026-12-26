@@ -38,9 +38,9 @@ assert abs(XN + 0.450) < 1e-3 and abs(UMIN - 1.270) < 1e-3 and abs(f(XN) - 0.514
 assert abs(u(XN) - UMIN) < 1e-12
 YMAX = 5.0
 
-ALT = ("A convex curve rising from left to right, and a narrower parabola above it that touches it at the point "
-       "x_k = 3 on the right. The lowest point of the parabola lies above the point x_{k+1} = -0.45 of the axis; "
-       "the curve at x_{k+1} is lower still. Dashed vertical lines mark x_k and x_{k+1}.")
+ALT = ("A convex curve with its lowest point near x = -1.2, and a narrower parabola above it that touches it at the "
+       "point x_k = 3 on the right. The lowest point of the parabola lies above the point x_{k+1} = -0.45 of the "
+       "axis; the curve at x_{k+1} is lower still. Dashed vertical lines mark x_k and x_{k+1}.")
 
 
 @figure("c4-gdes-descent-lemma", size=(WIDE, 2.4), aspect="auto", alt=ALT)

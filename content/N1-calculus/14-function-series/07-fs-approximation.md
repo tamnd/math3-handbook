@@ -9,6 +9,9 @@ Let $f : [0, 1] \to \mathbb{R}$ and $n \ge 1$. The **Bernstein polynomial** of d
 $$ B_n f(x) = \sum_{k=0}^n f\!\left(\frac kn\right) b_{n,k}(x) , \qquad b_{n,k}(x) = \binom nk x^k (1 - x)^{n-k} . $$
 :::
 
+::: lean def:bernstein-polynomial
+:::
+
 $B_n f$ uses only the $n + 1$ values $f(0), f(\tfrac1n), \dots, f(1)$, and it is a polynomial of degree at most $n$. For $x \in [0, 1]$ the weights $b_{n,k}(x)$ are at least 0. If you know some probability: $b_{n,k}(x)$ is the probability of exactly $k$ heads in $n$ tosses of a coin that shows heads with probability $x$. The number of heads is then near $nx$, so $k/n$ is near $x$, and $B_n f(x)$ is an average of values $f(k/n)$ at points near $x$. The next lemma makes "near" precise.
 
 ::: lemma lem:fs-bernstein-moments (Three sums)
@@ -55,6 +58,9 @@ and this is below $\varepsilon$ for all $n > M/(\varepsilon\delta^2)$. The bound
 For a general $[a, b]$, put $g(t) = f(a + t(b - a))$ for $t \in [0, 1]$. Then $g$ is continuous, and the first part gives a polynomial $q$ with $\lVert g - q \rVert_{[0, 1]} < \varepsilon$. The function $p(x) = q\big((x - a)/(b - a)\big)$ is a polynomial, and for $x \in [a, b]$ the number $t = (x - a)/(b - a)$ lies in $[0, 1]$, so $|f(x) - p(x)| = |g(t) - q(t)| < \varepsilon$.
 :::
 
+::: lean thm:weierstrass-approximation
+:::
+
 To evaluate $B_n f(x)$ we need not expand the binomial coefficients. Paul de Casteljau, an engineer at the car maker Citroën, found in 1959 a scheme of repeated averages. It is the standard way to draw Bézier curves in computer graphics.
 
 ::: algorithm alg:bernstein (de Casteljau's algorithm for $B_n f(x)$)
@@ -65,6 +71,9 @@ To evaluate $B_n f(x)$ we need not expand the binomial coefficients. Paul de Cas
 5. return $c_0$
 :::
 
+::: lean alg:bernstein
+:::
+
 ::: proposition prop:fs-de-casteljau (de Casteljau's algorithm is correct)
 After round $r$ of @alg:bernstein, $c_k = \sum_{j=0}^r f\big(\tfrac{k+j}n\big) b_{r,j}(x)$ for $k = 0, \dots, n - r$. In particular the algorithm returns $B_n f(x)$.
 :::
@@ -73,6 +82,9 @@ After round $r$ of @alg:bernstein, $c_k = \sum_{j=0}^r f\big(\tfrac{k+j}n\big) b
 For $r = 0$ the formula is $c_k = f(k/n)$, the input. Put $b_{r,j} = 0$ for $j < 0$ and $j > r$. Assume the formula after round $r$. Round $r + 1$ gives
 $$ (1 - x)c_k + x c_{k+1} = \sum_{j=0}^{r+1} f\!\left(\frac{k + j}n\right) \big( (1 - x) b_{r,j}(x) + x\, b_{r,j-1}(x) \big) . $$
 By Pascal's rule $\binom{r+1}{j} = \binom rj + \binom r{j-1}$, the bracket is $\big(\binom rj + \binom r{j-1}\big) x^j (1 - x)^{r+1-j} = b_{r+1,j}(x)$. After round $n$ the formula for $k = 0$ is the definition of $B_n f(x)$.
+:::
+
+::: lean prop:fs-de-casteljau
 :::
 
 The algorithm takes $n(n+1)/2$ steps, each with two multiplications. For $x \in [0, 1]$ each step replaces two numbers by a weighted mean of them, so all intermediate values lie between the smallest and the largest $f(k/n)$, and no large numbers cancel. The Go version follows @alg:bernstein line by line.

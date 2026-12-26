@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="140.47pt" viewBox="0 0 376 140.47">
 <!-- figure n12-ston-generator from figs/N12/n12-ston-generator.py, function generator; fig:ston-generator -->
-<metadata id="m3-figure">{"name": "n12-ston-generator", "source": "figs/N12/n12-ston-generator.py", "function": "generator", "labels": ["fig:ston-generator"], "sha256": "3ad38839d0de2c205dcd6ae381c7180774ad19a50e49549dece0c8a92d229fdc", "alt": "Two panels. Left: three curves of difference quotients of the Gaussian, odd-looking waves with a trough near x = 0.4 and a crest near x = -0.4, approaching the dashed derivative curve as t goes from 0.5 to 0.05. Right: against t from 0 to 1, the norm for the Gaussian rises slowly from about 1.06 at t = 1 to the dashed level 1.49 as t decreases, while the norm for the indicator rises from about 1.4 at t = 1 to almost 6 at t = 0.06."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ston-generator", "source": "figs/N12/n12-ston-generator.py", "function": "generator", "labels": ["fig:ston-generator"], "sha256": "0393b13835cfa11cbc1eb5dba242ea98045a6a2e0d253d2023a6e837aef81214", "alt": "Two panels. Left: three curves of difference quotients of the Gaussian, odd-looking waves with a trough near x = 0.4 and a crest near x = -0.4, approaching the dashed derivative curve as t goes from 0.5 to 0.05. Right: against t from 0 to 1, the norm for the Gaussian rises slowly from about 1.06 at t = 1 to the dashed level 1.49 as t decreases, while the norm for the indicator rises from about 1.4 at t = 1 to almost 6 at t = 0.06."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -170,14 +170,14 @@
 <use xlink:href="#glyph-1-1" x="54.912" y="72.087"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="126.131" y="72.087"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="4.181" y="95.032"/>
 <use xlink:href="#glyph-1-1" x="9.326" y="95.032"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="9.326" y="35.756"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="126.131" y="58.701"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-0" x="35.537" y="33.853"/>

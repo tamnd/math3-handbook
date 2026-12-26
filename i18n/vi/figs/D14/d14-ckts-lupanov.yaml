@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ckts-lupanov.py in Vietnamese.
+'upper strip': 'dải trên'
+'lower strip': 'dải dưới'
+alt:
+  d14-ckts-lupanov: "Một bảng có bốn hàng và bốn cột gồm các số không và số một. Tên của các hàng là x 1 x 2 bằng 00, 01, 10, 11, và các hàng lần lượt là 0011, 0110, 1101, 1010. Tên của các cột là x 3 x 4 bằng 00, 01, 10, 11. Một khoảng trống chia bảng thành một dải trên và một dải dưới, mỗi dải có hai hàng. Trong dải dưới, các cột 01 và 11 được tô màu. Cả hai cột này có 1 ở trên 0. Các dòng chữ dải trên và dải dưới nằm ở bên phải."

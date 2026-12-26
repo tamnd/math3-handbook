@@ -44,10 +44,10 @@ def pts(fs):
     return out
 
 
-ALT = ("A plot of values on a logarithmic scale, from 10^-8 to 1, against k from 1 to 1000. Three straight "
-       "falling lines start near 1/2 at the left. The line for kappa = 10 falls steeply and leaves the plot before "
-       "k = 100; the line for kappa = 100 reaches 10^-8 near k = 900; the line for kappa = 1000 falls slowly and "
-       "ends near 10^-1.")
+ALT = ("A plot of values on a logarithmic scale, from 10^-8 to 1, against k from 0 to 1000. Three straight falling "
+       "lines start near 1/2 at the left. The line for kappa = 10 falls steeply and leaves the plot before k = 100; "
+       "the line for kappa = 100 reaches 10^-8 near k = 900; the line for kappa = 1000 falls slowly and ends near "
+       "10^-1.")
 
 
 @figure("c4-gdes-linear", size=(WIDE, 2.4), aspect="auto", alt=ALT)

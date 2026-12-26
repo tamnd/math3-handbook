@@ -1,0 +1,20 @@
+# Labels and alt text of figs/T8/t8-dsub-plan.py in Vietnamese.
+'heights, dichotomy': 'độ cao, hai khả năng'
+"Roth's lemma": 'bổ đề Roth'
+'auxiliary polynomial': 'đa thức phụ trợ'
+'penultimate minimum': 'cực tiểu áp chót'
+'Davenport, duality': 'Davenport, đối ngẫu'
+'compound bodies': 'vật lồi ghép'
+'$\text{parametric,\ }n = 3$': '$\text{dạng tham số,\ }n = 3$'
+'$\text{theorem,\ }n = 3$': '$\text{định lý,\ }n = 3$'
+'$\text{theorem,\ }n \geq 4$': '$\text{định lý,\ }n \geq 4$'
+'stated': 'chỉ phát biểu'
+'Section 9.3': 'Mục 9.3'
+'Section 9.4': 'Mục 9.4'
+'Section 9.5': 'Mục 9.5'
+'Section 9.6': 'Mục 9.6'
+'Section 9.7': 'Mục 9.7'
+'Section 9.8': 'Mục 9.8'
+'Sections 9.3, 9.7': 'Mục 9.3, 9.7'
+alt:
+  t8-dsub-plan: "Một sơ đồ gồm chín hộp trong bốn cột, nối với nhau bằng các mũi tên. Đa thức phụ trợ, ở đầu cột thứ hai, dẫn xuống cực tiểu áp chót. Độ cao và hai khả năng, cùng với bổ đề Roth, cũng dẫn đến cực tiểu áp chót. Cực tiểu áp chót và bổ đề Davenport với tính đối ngẫu dẫn đến định lý dạng tham số với n = 3, và định lý này dẫn đến định lý với n = 3. Từ cực tiểu áp chót, một đường đi nét đứt qua các vật lồi ghép dẫn đến định lý với n ít nhất là 4, viền nét đứt."

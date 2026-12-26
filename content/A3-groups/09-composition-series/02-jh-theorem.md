@@ -11,6 +11,9 @@ Two subnormal series $G = G_0 \supseteq \dots \supseteq G_m = \{e\}$ and $G = H_
 $$ G_i / G_{i+1} \cong H_{\sigma(i)} / H_{\sigma(i)+1} \qquad \text{for } i = 0, 1, \dots, n - 1 . $$
 :::
 
+::: lean def:jh-equivalent-series
+:::
+
 In words, two series are equivalent when they have the same factors, up to order and isomorphism, each counted as often as it occurs. Equivalence of series is an equivalence relation: take $\sigma$ the identity, then $\sigma^{-1}$, then a composite of two bijections. The three composition series of $\mathbb{Z}/12$ in @fig:jh-z12-paths are equivalent to each other.
 
 ## The theorem
@@ -64,6 +67,9 @@ If $n = p_1 p_2 \cdots p_k = q_1 q_2 \cdots q_l$ with primes $p_i$ and $q_j$, th
 In $\mathbb{Z}/n$ the subgroup $\langle d \rangle$ for a divisor $d$ of $n$ has order $n/d$. So in the chain
 $$ \mathbb{Z}/n \supseteq \langle p_1 \rangle \supseteq \langle p_1 p_2 \rangle \supseteq \dots \supseteq \langle p_1 \cdots p_k \rangle = \{0\} $$
 the factor $\langle p_1 \cdots p_{i-1} \rangle / \langle p_1 \cdots p_i \rangle$ has order $p_i$. A group of prime order is cyclic and simple, so the chain is a composition series with the factors $\mathbb{Z}/p_1, \dots, \mathbb{Z}/p_k$. The $q_j$ give a second composition series, with the factors $\mathbb{Z}/q_1, \dots, \mathbb{Z}/q_l$. By @thm:jh-jordan-holder, $k = l$ and the two lists agree up to order and isomorphism. Since $\mathbb{Z}/p \cong \mathbb{Z}/q$ forces $p = q$, the lists of primes agree up to order.
+:::
+
+::: lean cor:jh-fta
 :::
 
 ::: check chk:jh-theorem

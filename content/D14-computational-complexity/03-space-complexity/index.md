@@ -1,0 +1,27 @@
+---
+title: "Space: Savitch's theorem and the Immerman-Szelepcsényi theorem"
+---
+
+You stand in the maze of @fig:spcx-maze and want to know if there is a way to the exit. The usual method puts a mark in each room that you have seen. It never goes twice through the same part of the maze, but it needs as many marks as there are rooms.
+
+::: figure fig:spcx-maze {fig=d14-spcx-maze width=0.95}
+A maze with $96$ rooms. Left, a search from the room $s$ has marked $60$ rooms when it finds the exit $t$. Right, the shortest way from $s$ to $t$ has $24$ steps. The ring is the room in the middle of the way, after $12$ steps.
+:::
+
+Now suppose that you have no marks, only a small sheet of paper and as much time as you like. Memory is different from time, because it can be used again. This chapter shows how far that goes.
+
+## Goals
+
+After this chapter you can:
+
+- define the classes $\mathrm{SPACE}(S)$ and $\mathrm{NSPACE}(S)$, and compare them with classes of time by the graph of configurations;
+- prove the space hierarchy theorem;
+- compose two functions in logarithmic space;
+- prove Savitch's theorem and the Immerman-Szelepcsényi theorem;
+- prove that a problem is NL-complete or PSPACE-complete;
+- evaluate a tree with registers that are already in use;
+- prove the theorem of Williams, by which time $T$ needs space of the order of $\sqrt{T \log T}$ only.
+
+## Prerequisites
+
+You need the machines, the clocks and the time hierarchy theorem of Chapter 1 (@sec:tihi-machines to @sec:tihi-ntime). From D12 you need NP-completeness (Chapter 11). @sec:spcx-tqbf uses propositional formulas (F2), and @sec:spcx-tree uses the numbers modulo a prime (F1, Chapter 9).

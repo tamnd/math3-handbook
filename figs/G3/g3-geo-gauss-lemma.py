@@ -52,9 +52,9 @@ def gauss_lemma(a):
     s = Scene(a)
     s.surface(grid(X, -1.6, 1.6, -1.6, 1.6, 24, 24), color="light", edge="muted", width=0.03, k=(0.15, 0.7))
     for ys in RAYS:
-        s.curve([X(u, v) for u, v in ys[::10, :2]], color="series1", width=0.8, bias=0.06)
+        s.curve([X(u, v) for u, v in ys[::10, :2]], color="series1", width=0.8, bias=0.15)
     for pts in CIRCLES:
-        s.curve(pts, color="series2", width=1.0, bias=0.06)
-    s.dot(X(0, 0), r=0.04, bias=0.2)
+        s.curve(pts, color="series2", width=1.0, bias=0.15)
+    s.dot(X(0, 0), r=0.04, bias=0.3)
     s.draw()
     a.label(X(0, 0), r"\mathbf{p}", pos="above", halo=True)

@@ -1,7 +1,7 @@
 ---
 title: "Các phép tính"
 source: content/G5-algebraic-topology/09-cohomology/06-coh-computations.md
-source_hash: "12f18cd4"
+source_hash: "e3c0d887"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này tính đối đồng điều của các không gian xạ ảnh, chai 
 
 ## Các không gian xạ ảnh thực
 
-::: proposition prop:coh-rpn (Đối đồng điều của các không gian xạ ảnh thực)
+::: proposition prop:coh-rpn (Đối đồng điều của các không gian xạ ảnh thực) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $n \ge 1$. Với hệ số nguyên,
 $$ H^k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ or } k = n \text{ odd} , \\ \mathbb{Z}/2 & k \text{ even}, \ 0 < k \le n , \\ 0 & \text{otherwise} . \end{cases} $$ {#eq:coh-rpn}
 Với hệ số trong $\mathbb{Z}/2$, $H^k(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2$ với $0 \le k \le n$, và các nhóm bằng $0$ với $k > n$.
@@ -52,7 +52,7 @@ $$ H^0(L(m, r)) \cong \mathbb{Z} , \quad H^1(L(m, r)) = 0 , \quad H^2(L(m, r)) \
 
 ## Khi đồng điều là tự do
 
-::: proposition prop:coh-free-case (Các không gian có đồng điều tự do)
+::: proposition prop:coh-free-case (Các không gian có đồng điều tự do) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $X$ là một không gian sao cho mỗi $H_n(X)$ là tự do với hạng hữu hạn $b_n$. Khi đó với mỗi nhóm abel $G$ và mỗi $n$,
 $$ H^n(X; G) \cong \operatorname{Hom}(H_n(X), G) \cong G^{b_n} . $$
 Nếu $z_1, \dots, z_{b_n}$ là các chu trình có các lớp tạo thành một cơ sở của $H_n(X)$, thì có các đối chu trình $\varphi_1, \dots, \varphi_{b_n}$ với $\varphi_j(z_i) = 1$ khi $i = j$ và bằng $0$ trong trường hợp còn lại. Các lớp của chúng tạo thành một cơ sở của $H^n(X)$.

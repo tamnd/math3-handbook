@@ -1,7 +1,7 @@
 ---
 title: "Phân loại các mặt"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/06-cw-classification.md
-source_hash: "233813a3"
+source_hash: "d374b321"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này chứng minh rằng mỗi mặt đóng là một mặt cầu, một t
 
 ## Các phép tam giác phân
 
-::: theorem thm:cw-rado (Định lý Radó)
+::: theorem thm:cw-rado (Định lý Radó) {lean="none: chứng minh cần định lý Schoenflies, mà Mathlib không có"}
 Mỗi mặt đóng $S$ đồng phôi với mặt $X_W$ của một họ $W$ các từ có độ dài $3$.
 :::
 
@@ -22,7 +22,7 @@ Hình vuông $a b a^{-1} b^{-1}$ cắt dọc theo một đường chéo đã là
 Một phép tam giác phân của mặt xuyến với $7$ đỉnh, $21$ cạnh và $14$ tam giác, vẽ trên hình vuông $a b a^{-1} b^{-1}$. Các đỉnh là $0, 1, \ldots, 6$, và các tam giác là $\{ i, i + 1, i + 3 \}$ và $\{ i, i + 2, i + 3 \}$ với $i$ theo modulo $7$. Mỗi cặp đỉnh được nối bởi một cạnh.
 :::
 
-::: lemma lem:cw-one-polygon (Một đa giác)
+::: lemma lem:cw-one-polygon (Một đa giác) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $W$ là một họ các từ có mặt $X_W$ liên thông. Khi đó phép dán cho một từ $w$ với $X_w \cong X_W$ và $\chi(w) = \chi(W)$.
 :::
 
@@ -50,7 +50,7 @@ Các hàm `Classes`, `Euler`, `Orientable` và `Classify` trong `examples/G5/sur
 
 Chứng minh rút gọn một từ bằng bốn bước biến đổi. @lem:cw-twisted đã cho bước thứ nhất. Ba bước còn lại như sau.
 
-::: lemma lem:cw-moves (Các bước biến đổi trên một từ)
+::: lemma lem:cw-moves (Các bước biến đổi trên một từ) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $A$, $P$, $Q$, $R$, $S$, $U$, $U_1$, $U_2$ là các từ con, và cho $c$ và $d$ là các chữ cái mới.
 
 1. Triệt tiêu: nếu $A$ khác rỗng, thì $X_{x x^{-1} A} \cong X_A$.
@@ -72,7 +72,7 @@ Bước biến đổi đỉnh thay đổi các góc. Cho $v$ là đỉnh nằm g
 
 ## Dạng chuẩn tắc
 
-::: theorem thm:cw-classification (Phân loại các mặt)
+::: theorem thm:cw-classification (Phân loại các mặt) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $w$ là một từ của một đa giác. Khi đó $X_w$ đồng phôi với đúng một trong các mặt $S^2$, $M_g$ với $g \ge 1$, và $N_h$ với $h \ge 1$. Nếu $w$ định hướng được, nó là $S^2$ khi $\chi(w) = 2$ và là $M_g$ khi $\chi(w) = 2 - 2g$. Nếu $w$ không định hướng được, nó là $N_h$ khi $\chi(w) = 2 - h$.
 :::
 
@@ -119,7 +119,7 @@ Mỗi bước làm giảm một độ đo. Các bước biến đổi đỉnh l�
 
 Cùng với định lý Radó, @thm:cw-classification cho **định lý phân loại mặt**, tức @cor:cw-distinct-surfaces dưới đây. Nó biến kiểu và đặc trưng Euler thành các tính chất của mặt, chứ không phải của từ.
 
-::: proposition prop:cw-surface-groups (Các nhóm của các mặt)
+::: proposition prop:cw-surface-groups (Các nhóm của các mặt) {lean="none: phát biểu dùng mặt của một từ, mà thư viện này chưa định nghĩa"}
 Cho $w$ là một từ của một đa giác. Nhóm $\pi_1(X_w)$ có một phép trình bày với $2 - \chi(w)$ phần tử sinh và một quan hệ. Abel hóa của nó là $\mathbb{Z}^{2 - \chi(w)}$ nếu $w$ định hướng được, và là $\mathbb{Z}^{1 - \chi(w)} \oplus \mathbb{Z}/2$ nếu không.
 :::
 
@@ -127,7 +127,7 @@ Cho $w$ là một từ của một đa giác. Nhóm $\pi_1(X_w)$ có một phép
 Theo @prop:cw-word-surface, $X_w$ là một phức CW với $V$ đỉnh, $E$ cạnh và một ô $2$ chiều. Một cây tối đại của khung $1$ chiều có $V - 1$ cạnh. Vậy @prop:cw-presentation cho $E - V + 1 = 2 - \chi(w)$ phần tử sinh và một quan hệ. Với abel hóa, @thm:cw-classification đồng nhất $X_w$ với $S^2$, $M_g$ hoặc $N_h$. Theo @cor:svk-abelianization-distinguishes, các abel hóa là $0$, $\mathbb{Z}^{2g}$ và $\mathbb{Z}^{h-1} \oplus \mathbb{Z}/2$. Với $\chi = 2$, $2 - 2g$ và $2 - h$, đây chính là các nhóm đã phát biểu.
 :::
 
-::: corollary cor:cw-distinct-surfaces (Các mặt đóng được xác định bởi hai bất biến)
+::: corollary cor:cw-distinct-surfaces (Các mặt đóng được xác định bởi hai bất biến) {lean="none: chứng minh cần phân loại các mặt, mà thư viện này chưa phát biểu"}
 Mỗi mặt đóng $S$ đồng phôi với đúng một trong các mặt $S^2$, $M_g$ và $N_h$. Với hai mặt đóng $S$ và $S'$, các điều sau là tương đương.
 
 1. $S$ và $S'$ đồng phôi.

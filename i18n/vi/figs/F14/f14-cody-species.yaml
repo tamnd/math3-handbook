@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-cody-species.py in Vietnamese.
+alt:
+  f14-cody-species: "Năm hàng gồm các hình nhỏ. Mỗi hình có bốn điểm ở các đỉnh của một hình vuông, và các mũi tên cho một hoán vị. Một điểm bất động là một chấm đặc, và một điểm bị di chuyển là một chấm rỗng. Hàng k = 0 có 9 hình và có tên 1 nhân 9. Hàng k = 1 có 8 hình, 4 nhân 2. Hàng k = 2 có 6 hình, 6 nhân 1. Hàng k = 3 rỗng, 4 nhân 0. Hàng k = 4 có một hình với bốn chấm đặc và không có mũi tên, 1 nhân 1."

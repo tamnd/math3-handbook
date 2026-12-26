@@ -1,7 +1,7 @@
 ---
 title: Phân số hội tụ
 source: content/T1-elementary-number-theory/07-continued-fractions/02-cfr-convergents.md
-source_hash: "4ccfe201"
+source_hash: "937a7a68"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cắt ngắn một khai triển cho ta một dãy các phân số tiến dần �
 
 ::: definition def:cfr-convergent (Phân số hội tụ)
 Cho $x = [a_0; a_1, a_2, \dots]$ là một khai triển hữu hạn hoặc vô hạn. Với mỗi $n$ mà $a_n$ tồn tại, số $c_n = [a_0; a_1, \dots, a_n]$ là **phân số hội tụ** thứ $n$ của $x$.
+:::
+
+::: lean def:cfr-convergent
 :::
 
 Với $67/29 = [2; 3, 4, 2]$, các phân số hội tụ là $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ và $\frac{67}{29}$. Tính từng phân số từ trong ra ngoài thì chậm. Một hệ thức truy hồi cho tất cả chúng trong một lượt.

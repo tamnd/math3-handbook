@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:cms-projection
 1. The projection is the identity, so $\lvert Px \rvert = \lvert x \rvert$ always. The theorem gives only a bound for the probability. It is true but weak.
 2. By the factor $\log 10^6/\log 10^3 = 2$.
-3. No. The matrix $A$ has a kernel, because $m < n$. If $x_1 - x_2 \ne 0$ is in the kernel, then $Ax_1 = Ax_2$, and the lower bound fails.
+3. No. The matrix $A$ has a nonzero kernel, because $m < n$. If $x_1 - x_2 \ne 0$ is in the kernel, then $Ax_1 = Ax_2$, and the lower bound fails.
 :::
 
 ::: answer chk:cms-limits

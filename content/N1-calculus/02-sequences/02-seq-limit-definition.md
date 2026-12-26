@@ -27,6 +27,9 @@ The sequence $a_n = (2n + 1)/(n + 1)$ and the band of half-width $\varepsilon$ r
 A sequence **converges**, or is **convergent**, if it has a limit $L \in \mathbb{R}$. A sequence that has no limit **diverges**, or is **divergent**.
 :::
 
+::: lean def:convergent-sequence
+:::
+
 ## The definition as a game
 
 Read @eq:seq-limit-quantifiers as a game between two players. The challenger names a tolerance $\varepsilon > 0$. The prover answers with an index $N$. The challenger then picks any $n \ge N$, and the prover wins the round if $\lvert a_n - L \rvert < \varepsilon$. The statement $a_n \to L$ says that the prover can win every round: whatever $\varepsilon$ comes, some answer $N$ works for all later $n$. A proof of $a_n \to L$ is a rule that computes a winning $N$ from $\varepsilon$. @fig:seq-epsilon-game shows one round won by each player.

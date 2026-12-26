@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.72pt" height="180.91pt" viewBox="0 0 240.72 180.91">
 <!-- figure g2-hyb-reflection from figs/G2/g2-hyb-reflection.py, function reflection; fig:hyb-reflection -->
-<metadata id="m3-figure">{"name": "g2-hyb-reflection", "source": "figs/G2/g2-hyb-reflection.py", "function": "reflection", "labels": ["fig:hyb-reflection"], "sha256": "b4f448e297b2c9433d45be91237e175fba75a794e0d60b5b2ca5b33da68fbb9a", "alt": "Axes x1 across and x3 up, with the dashed light cone and the upper branch of the hyperbola. Two points x and y lie on the branch, x to the right and higher. An arrow goes from y to x. A line through the origin and the point m between x and y on the branch is the mirror; it is steeper than the arrow is flat, symmetric to it about the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "g2-hyb-reflection", "source": "figs/G2/g2-hyb-reflection.py", "function": "reflection", "labels": ["fig:hyb-reflection"], "sha256": "b3e3e86d0b0cdb47b0fc566c95a06a1ec9eb1020ee2a4cb04743f3672f258a77", "alt": "Axes x1 across and x3 up, with the dashed light cone and the upper branch of the hyperbola. Two points x and y lie on the branch, x to the right and higher. An arrow goes from y to x. A line through the origin and the point m between x and y on the branch is the mirror; it is as steep as the arrow is flat: the two directions are mirror images of each other in the dashed line at 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

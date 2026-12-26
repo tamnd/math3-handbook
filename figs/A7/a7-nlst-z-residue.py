@@ -33,10 +33,11 @@ def theta(a, b):
 
 assert theta(1, 0) == (0, 1) and theta(0, 1) == (1, 1) and theta(1, 1) == (1, 0) and theta(0, 0) == (0, 0)
 
-ALT = ("Two pictures. Left: a lower row with the filled points x and x + 1, and an upper row with x^2, x^2 + x and x^2 + 1 "
-       "as hollow points and x^2 + x + 1 as a filled one. Lines join x^2 to x, x^2 + x to both x and x + 1, and "
-       "x^2 + 1 to x + 1. Right: three points 1, theta and theta + 1 on a circle, with arrows from 1 to theta, from "
-       "theta to theta + 1 and from theta + 1 to 1, and the point 0 in the middle without an arrow.")
+ALT = ("Two pictures. Left: a lower row with the filled points x and x + 1, and an upper row with x^2, x^2 + x and "
+       "x^2 + 1 as hollow points and x^2 + x + 1 as a filled one. Lines join x^2 to x, x^2 + x to both x and x + 1, "
+       "and x^2 + 1 to x + 1. Right: three points 1, theta and theta + 1 at the corners of a triangle, with arrows "
+       "from 1 to theta, from theta to theta + 1 and from theta + 1 to 1, and the point 0 in the middle without an "
+       "arrow.")
 
 COL = "accent"
 

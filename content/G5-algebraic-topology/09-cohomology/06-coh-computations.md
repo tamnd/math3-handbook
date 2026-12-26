@@ -6,7 +6,7 @@ This section computes the cohomology of the projective spaces, the Klein bottle,
 
 ## Real projective spaces
 
-::: proposition prop:coh-rpn (The cohomology of the real projective spaces)
+::: proposition prop:coh-rpn (The cohomology of the real projective spaces) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $n \ge 1$. With integer coefficients,
 $$ H^k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ or } k = n \text{ odd} , \\ \mathbb{Z}/2 & k \text{ even}, \ 0 < k \le n , \\ 0 & \text{otherwise} . \end{cases} $$ {#eq:coh-rpn}
 With coefficients in $\mathbb{Z}/2$, $H^k(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2$ for $0 \le k \le n$, and the groups are $0$ for $k > n$.
@@ -48,7 +48,7 @@ The homology is $\mathbb{Z}, \mathbb{Z}/m, 0, \mathbb{Z}$, and @eq:coh-uct-z giv
 
 ## When the homology is free
 
-::: proposition prop:coh-free-case (Spaces with free homology)
+::: proposition prop:coh-free-case (Spaces with free homology) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $X$ be a space such that each $H_n(X)$ is free of finite rank $b_n$. Then for each abelian group $G$ and each $n$,
 $$ H^n(X; G) \cong \operatorname{Hom}(H_n(X), G) \cong G^{b_n} . $$
 If $z_1, \dots, z_{b_n}$ are cycles whose classes form a basis of $H_n(X)$, there are cocycles $\varphi_1, \dots, \varphi_{b_n}$ with $\varphi_j(z_i) = 1$ for $i = j$ and $0$ otherwise. Their classes form a basis of $H^n(X)$.

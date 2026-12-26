@@ -1,0 +1,29 @@
+---
+title: Exactly k
+---
+
+A graph $G$ and a number $k$ give three questions, and each needs a different proof. An *independent set* of $G$ is a set of vertices with no edge between any two of them, and the *independence number* $\alpha(G)$ is the largest size of an independent set.
+
+1. *Is $\alpha(G) \geq k$?* A proof is a set of $k$ vertices with no edge between any two of them. This is the problem INDEPENDENT-SET of D12, which is NP-complete (@prop:ckl-independent-set).
+2. *Is $\alpha(G) \leq k$?* Now the statement is about all sets of $k + 1$ vertices: none of them is independent. This is the complement of a problem in $\mathrm{NP}$, so it is in $\mathrm{coNP}$ (@def:npc-class-conp).
+3. *Is $\alpha(G) = k$?* This is the conjunction of the first two statements.
+
+::: example ex:phie-five-cycle (The 5-cycle)
+Let $C_5$ have the vertices $0, 1, 2, 3, 4$ and the edges $\{i, i + 1\}$, with $i + 1$ taken modulo $5$. The set $\{1, 3\}$ is independent, so $\alpha(C_5) \geq 2$. Each vertex lies on $2$ of the $5$ edges. So $3$ vertices have $6$ ends of edges, and some edge has both ends among them. Thus $\alpha(C_5) = 2$ (@fig:phie-exact).
+:::
+
+Each question uses quantifiers over words of polynomial length, followed by a check in polynomial time. The third uses "there is" and "for all" side by side.
+
+The quantifiers can also come one after the other. A *circuit* computes a Boolean function of its inputs with gates for $\wedge$, $\vee$ and $\neg$ (Chapter 6). A machine evaluates a circuit in polynomial time. Consider the question:
+
+4. *Is the circuit $C$ the smallest for its function?* It says: for each circuit $D$ with fewer gates, there is an input $a$ with $D(a) \neq C(a)$.
+
+Here "for all $D$" comes first, and "there is $a$" depends on $D$. On 25 December 2026 nobody knows how to write this question with one quantifier, or with two quantifiers side by side. The order matters (@sec:spcx-tqbf).
+
+F5 sorts the sets of numbers by the number of alternating quantifiers in front of a decidable relation (@def:ahier-sigma-n), and proves that the levels are different (@thm:ahier-proper). In this chapter the quantified words have polynomial length, and the relation is decided in polynomial time. On 25 December 2026 nobody knows if any two of these levels are different.
+
+::: check chk:phie-opening
+1. Which of the three questions on the independence number are in $\mathrm{NP}$, and which are in $\mathrm{coNP}$? Name the quantifiers of each.
+2. A graph $G$ has $6$ vertices, and the sets $\{0, 2, 4\}$ and $\{1, 3, 5\}$ are independent. What must a proof of $\alpha(G) = 3$ contain besides one of these sets?
+3. Write question 4 with the quantifiers in the order "there is, for all". What does it say then?
+:::

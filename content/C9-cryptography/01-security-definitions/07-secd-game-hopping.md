@@ -16,7 +16,7 @@ $$ \lvert \Pr[A] - \Pr[B] \rvert \le \Pr[F] \le \frac{q(q - 1)}{2^{\lambda + 1}}
 For $\lambda = 128$ and $q = 2^{32}$ words the bound is about $2^{-65}$.
 :::
 
-A proof by games is a list of games $\mathsf{G}_0, \ldots, \mathsf{G}_r$. The first is the game of the definition, and in the last one the advantage can be read off, often as 0. Each step is of one of three sorts. It writes the same law in another way. Or it changes something outside a bad event, and costs $\Pr[F]$. Or it replaces one law by an indistinguishable one, and costs the advantage of a distinguisher. The triangle inequality adds the costs.
+A proof by games is a list of games $\mathsf{G}_0, \ldots, \mathsf{G}_r$. The first is the game of the definition, and in the last one the advantage can be read off, often as 0. Each step is of one of three sorts. It writes the same law in another way. Or it changes something only inside a bad event $F$, and costs at most $\Pr[F]$. Or it replaces one law by an indistinguishable one, and costs the advantage of a distinguisher. The triangle inequality adds the costs.
 
 The second method of this section makes a weak adversary strong. An algorithm answers yes or no, and it is right with probability $0.6$. Ask it many times and take the answer of the majority.
 

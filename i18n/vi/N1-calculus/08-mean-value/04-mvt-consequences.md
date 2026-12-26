@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm cho ta biết gì về hàm số
 source: content/N1-calculus/08-mean-value/04-mvt-consequences.md
-source_hash: "dff7279a"
+source_hash: "e8040b57"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Nếu $f$ và $g$ khả vi trên một khoảng $I$ với $f' = g'$, thì $f - g
 Áp dụng @prop:zero-derivative-constant cho $f - g$, hàm có đạo hàm $f' - g' = 0$.
 :::
 
+::: lean cor:mvt-same-derivative
+:::
+
 Vậy một hàm trên một khoảng được xác định bởi đạo hàm của nó và một giá trị. Nếu $f'(x) = 3x^2$ trên $\mathbb{R}$ và $f(1) = 2$, thì $f - x^3$ là hàm hằng, và hằng số đó là $f(1) - 1 = 1$. Vậy $f(x) = x^3 + 1$. Chương 11 dùng điều này để tính tích phân.
 
 ::: pitfall pit:mvt-interval-needed
@@ -45,6 +48,9 @@ Cho $f$ liên tục trên một khoảng $I$ và khả vi tại mỗi điểm tr
 
 ::: proof
 Cho $x < y$ thuộc $I$. Theo @thm:mean-value, $f(y) - f(x) = f'(c)(y - x)$ với một $c \in (x, y)$ nào đó, là một điểm trong. Nếu $f'(c) \ge 0$ thì hiệu này $\ge 0$, và nếu $f'(c) > 0$ thì nó $> 0$. Điều này chứng minh 1, và 2 được chứng minh tương tự với các dấu đổi ngược. Với 3, nếu $f$ tăng thì thương $\big(f(x + h) - f(x)\big)/h$ là $\ge 0$ với $h > 0$ và với $h < 0$, vì tử số cùng dấu với $h$. Khi đó giới hạn $f'(x)$ của nó cũng $\ge 0$.
+:::
+
+::: lean prop:derivative-sign-monotone
 :::
 
 @fig:mvt-monotone-sign minh họa mệnh đề cho một đa thức bậc ba.
@@ -69,6 +75,9 @@ Cho $f$ liên tục trên một khoảng $I$ và khả vi tại các điểm tro
 
 ::: proof
 Với $x \ne y$, @thm:mean-value cho một $c$ nằm giữa $x$ và $y$ với $|f(x) - f(y)| = |f'(c)|\,|x - y| \le M|x - y|$.
+:::
+
+::: lean prop:mvt-lipschitz
 :::
 
 Chẳng hạn, $|x^3 - y^3| \le 3|x - y|$ với $x, y \in [-1, 1]$, vì $|3t^2| \le 3$ trên đoạn đó. Một hàm có tính chất này với một $M$ nào đó được gọi là hàm Lipschitz. Theo @exr:cont-lipschitz, nó liên tục đều. Chương 13 dùng cận này để chứng minh rằng phương pháp Newton hội tụ.

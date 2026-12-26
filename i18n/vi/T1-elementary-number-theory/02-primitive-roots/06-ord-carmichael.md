@@ -1,7 +1,7 @@
 ---
 title: Hàm Carmichael
 source: content/T1-elementary-number-theory/02-primitive-roots/06-ord-carmichael.md
-source_hash: "9c9428a8"
+source_hash: "489e0102"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Modulo 15 không có căn nguyên thủy, và mọi phần tử khả nghịch �
 
 ::: definition def:ord-carmichael (Hàm Carmichael)
 Cho $n \geq 2$. **Hàm Carmichael** $\lambda_C(n)$ là số $e \geq 1$ nhỏ nhất sao cho $a^e \equiv 1 \pmod n$ với mọi phần tử khả nghịch $a$ modulo $n$.
+:::
+
+::: lean def:ord-carmichael
 :::
 
 Phần lớn các sách viết $\lambda(n)$. Tập này viết $\lambda_C(n)$, vì Chương 5 dùng $\lambda(n)$ cho hàm Liouville. Theo @prop:ord-divides, $a^e \equiv 1$ với mọi phần tử khả nghịch khi và chỉ khi mọi cấp đều chia hết $e$. Vậy $\lambda_C(n)$ là bội chung nhỏ nhất của các cấp của các phần tử khả nghịch, và nó chia hết $\varphi(n)$.

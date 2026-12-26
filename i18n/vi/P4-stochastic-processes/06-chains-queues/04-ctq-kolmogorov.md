@@ -1,7 +1,7 @@
 ---
 title: Phương trình tiến và phương trình lùi
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "46546ba4"
+source_hash: "5caf24fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Với một tập hữu hạn, phương trình lùi là một hệ phương trì
 
 Giả sử mọi tốc độ đều không vượt quá $\theta$. Khi đó ta có thể cho một đồng hồ cường độ $\theta$ reo cho mọi trạng thái, và tại một tiếng reo, xích cũng có thể ở nguyên chỗ cũ.
 
-::: proposition prop:ctq-uniformization (Phép đều hóa)
+::: proposition prop:ctq-uniformization (Phép đều hóa) {lean="none: thư viện này chỉ có kết quả cho không gian trạng thái hữu hạn"}
 Cho $0 < \theta < \infty$ và $q(x) \le \theta$ với mọi $x$. Khi đó $K = I + Q / \theta$ là một ma trận ngẫu nhiên, và
 $$ P_t = \sum_{n=0}^{\infty} e^{-\theta t} \frac{(\theta t)^n}{n!} K^n . $$ {#eq:ctq-uniformization}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tỉ số kép
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "bc5c8c0d"
+source_hash: "f98e2298"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ (z, z_1, z_2, z_3) = \frac{z - z_1}{z - z_3} : \frac{z_2 - z_1}{z_2 - z_3} . 
 
 Các sách sắp thứ tự bốn điểm theo những cách khác nhau. Giá trị của @def:conf-cross-ratio là ảnh của $z$ qua ánh xạ gửi $z_1, z_2, z_3$ tới $0, 1, \infty$, và mỗi thứ tự khác cho một trong sáu giá trị có liên hệ với nhau.
 
-::: theorem thm:conf-cross-ratio (Tính bất biến của tỉ số kép)
+::: theorem thm:conf-cross-ratio (Tính bất biến của tỉ số kép) {lean="none: thư viện này chỉ có phần 1 cho các điểm và ảnh khác vô cùng"}
 Cho $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ phân biệt, và cho $z \in \hat{\mathbb{C}}$.
 
 1. Với mỗi ánh xạ Möbius $T$, $(T z, T z_1, T z_2, T z_3) = (z, z_1, z_2, z_3)$.
@@ -61,9 +61,6 @@ Cho $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ phân biệt, và cho $z \in \hat{\math
 ::: proof
 1. Cho $S$ gửi $z_1, z_2, z_3$ tới $0, 1, \infty$. Khi đó $S \circ T^{-1}$ gửi $T z_1, T z_2, T z_3$ tới $0, 1, \infty$, nên nó là ánh xạ định nghĩa tỉ số kép của các điểm $T z_j$, theo tính duy nhất trong @prop:conf-three-points. Giá trị của nó tại $T z$ là $S(z)$.
 2. Ba điểm phân biệt nằm trên đúng một đường tròn trong $\hat{\mathbb{C}}$, và $S$ ánh xạ đường tròn $C$ này lên một đường tròn qua $0$, $1$ và $\infty$ (@thm:conf-circles). Đường tròn đó là $\mathbb{R} \cup \{\infty\}$. Vì $S$ là một song ánh, $z \in C$ đúng khi $S(z) \in \mathbb{R} \cup \{\infty\}$.
-:::
-
-::: lean thm:conf-cross-ratio
 :::
 
 ## Điểm đối xứng

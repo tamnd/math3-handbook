@@ -1,7 +1,7 @@
 ---
 title: Tháp Hà Nội, đường thẳng và thỏ
 source: content/D1-discrete-mathematics/06-recurrence-relations/01-first-examples.md
-source_hash: "c2c5ccb9"
+source_hash: "b16df41f"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,15 +37,12 @@ Vẽ $n$ đường thẳng trong mặt phẳng. Chúng cắt mặt phẳng thàn
 Một, hai, ba và bốn đường thẳng ở vị trí tổng quát cắt mặt phẳng thành 2, 4, 7 và 11 miền. Mỗi khung chứa mọi giao điểm, nên mỗi miền của mặt phẳng đều có phần nằm trong khung.
 :::
 
-::: proposition prop:lines-regions (Đường thẳng trong mặt phẳng)
+::: proposition prop:lines-regions (Đường thẳng trong mặt phẳng) {lean="none: thư viện này chỉ có dãy số cho bởi hệ thức truy hồi, chưa có các miền của mặt phẳng"}
 Với mỗi $n \ge 1$, $L_n = L_{n-1} + n$. Vậy $L_n = 1 + \frac{n(n+1)}{2}$ với mỗi $n \ge 0$.
 :::
 
 ::: proof
 Lấy $n$ đường thẳng ở vị trí tổng quát, và bỏ đi đường cuối cùng. $n - 1$ đường còn lại ở vị trí tổng quát và tạo ra $L_{n-1}$ miền. Bây giờ vẽ lại đường cuối cùng. Nó cắt mỗi đường còn lại tại một điểm, và $n - 1$ điểm này phân biệt, vì không có ba đường nào đi qua cùng một điểm. Các điểm đó cắt đường cuối cùng thành $n$ mảnh: hai nửa đường thẳng và $n - 2$ đoạn thẳng. Mỗi mảnh chạy qua một miền của $n - 1$ đường thẳng và cắt miền đó làm hai. Vậy đường cuối cùng thêm đúng $n$ miền. Công thức suy ra bằng quy nạp, vì $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
-:::
-
-::: lean prop:lines-regions
 :::
 
 Số đếm không phụ thuộc vào cách chọn các đường thẳng, miễn là chúng ở vị trí tổng quát. Hai đường song song, hoặc ba đường đi qua cùng một điểm, cho ít miền hơn (@chk:rec-first-examples).

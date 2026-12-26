@@ -33,11 +33,11 @@ RES = RES / RES[0]
 assert abs(RES[10] - 7.16e-4) < 1e-6 and abs(RES[20] - 2.558e-7) < 1e-9
 assert all(RES[k] <= RATE**k for k in range(len(RES)))
 
-ALT = ("Two panels. (a) The complex plane with the 100 eigenvalues of A as dots inside a circle of radius 0.52 "
-       "about 1, the boundary of the field of values W(A) as a larger closed curve around them, and a dashed "
-       "vertical line at Re z = 0.31 that touches W(A) on the left. (b) On a log scale against k from 0 to 40: "
-       "the GMRES residual falls from 1 to about 10^{-15} by step 40; Elman's bound is a line that falls only to "
-       "about 0.5 by step 40; the eigenvalue bound starts at 204 and falls parallel to the residual.")
+ALT = ("Two panels. (a) The complex plane with the 100 eigenvalues of A as dots inside a circle of radius 0.52 about "
+       "1, the boundary of the field of values W(A) as a larger closed curve around them, and a dashed vertical line "
+       "at Re z = 0.31 that touches W(A) on the left. (b) On a log scale against k from 0 to 40: the GMRES residual "
+       "falls from 1 to about 5 times 10^{-15} by step 40; Elman's bound is a line that falls only to about 0.5 by "
+       "step 40; the eigenvalue bound starts at 204 and falls more slowly than the residual, to about 10^{-9}.")
 
 
 @figure("c3-gmr-elman", size=(WIDE, 2.4), panels=2, share=False, aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.46pt" height="124.1pt" viewBox="0 0 374.46 124.1">
 <!-- figure n10-bif-flip from figs/N10/n10-bif-flip.py, function flip; fig:bif-flip -->
-<metadata id="m3-figure">{"name": "n10-bif-flip", "source": "figs/N10/n10-bif-flip.py", "function": "flip", "labels": ["fig:bif-flip"], "sha256": "0db517a4b0a80f7f37af0aa700402126a14c9bc5a18b551e61d1dfd389a41d4a", "alt": "Three panels, each with the dashed diagonal and the graph of the second iterate of the logistic map on a window around the fixed point. At mu = 2.9 the graph crosses the diagonal once, at a shallow slope. At mu = 3 it touches the diagonal and crosses it. At mu = 3.2 it crosses the diagonal three times: steeply at the hollow middle point and at two solid points of the 2-cycle on either side."}</metadata>
+<metadata id="m3-figure">{"name": "n10-bif-flip", "source": "figs/N10/n10-bif-flip.py", "function": "flip", "labels": ["fig:bif-flip"], "sha256": "5c0933d6e4d23eb1eb64cd2d66e0e595a3aa5a485dc395cd28c8e864e259f1d4", "alt": "Three panels, each with the dashed diagonal and the graph of the second iterate of the logistic map on a window around the fixed point. At mu = 2.9 the graph crosses the diagonal once, with a slope a little below 1. At mu = 3 it touches the diagonal and crosses it. At mu = 3.2 it crosses the diagonal three times: steeply at the hollow middle point and at two solid points of the 2-cycle on either side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Định lý giá trị trung bình
 source: content/N1-calculus/08-mean-value/03-mvt-mean-value.md
-source_hash: "79ad7208"
+source_hash: "11094fd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(c)}{g'(c)} . $$ {#eq:mvt-cauchy}
 Đặt $h(x) = \big(f(b) - f(a)\big) g(x) - \big(g(b) - g(a)\big) f(x)$. Hàm này liên tục trên $[a, b]$ và khả vi trên $(a, b)$. Khai triển các tích, ta được
 $$ h(a) = f(b) g(a) - f(a) g(b) = h(b) . $$
 Theo @thm:rolle, có một $c \in (a, b)$ với $h'(c) = 0$, và đó là khẳng định thứ nhất. Nếu $g' \ne 0$ trên $(a, b)$, thì $g(b) \ne g(a)$, vì nếu không, @thm:rolle áp dụng cho $g$ sẽ cho một nghiệm của $g'$. Vậy ta có thể chia cho $g'(c)$ và cho $g(b) - g(a)$, và được @eq:mvt-cauchy.
+:::
+
+::: lean thm:cauchy-mean-value
 :::
 
 ::: figure fig:mvt-cauchy-mvt {fig=n1-cauchy-mvt width=0.75}

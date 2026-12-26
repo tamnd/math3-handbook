@@ -63,6 +63,6 @@ def enneper(a, b):
     s.surface(polar(2.4, 24, 96), color="accent", edge="accent", width=0.04, k=(0.2, 0.85))
     vs = np.linspace(-VMAX, VMAX, 41)
     for sg in (1, -1):
-        s.curve([enn(sg * math.sqrt(3 * (1 + v * v)), v) for v in vs], color="ink", width=1.0, bias=0.03)
-        s.curve([enn(v, sg * math.sqrt(3 * (1 + v * v))) for v in vs], color="ink", width=1.0, bias=0.03)
+        s.curve([enn(sg * math.sqrt(3 * (1 + v * v)), v) for v in vs], color="ink", width=1.0, bias=0.3)
+        s.curve([enn(v, sg * math.sqrt(3 * (1 + v * v))) for v in vs], color="ink", width=1.0, bias=0.3)
     s.draw()

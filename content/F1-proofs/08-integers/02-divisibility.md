@@ -10,6 +10,9 @@ A baker puts 12 rolls into bags, the same number in each bag, with no roll left 
 Let $a$ and $b$ be integers. We say that $a$ **divides** $b$, and write $a \mid b$, if there is an integer $k$ with $b = ak$. Then $a$ is a **divisor** of $b$, and $b$ is a **multiple** of $a$. If $a$ does not divide $b$, we write $a \nmid b$.
 :::
 
+::: lean def:divides
+:::
+
 To prove $a \mid b$, you find the integer $k$. To prove $a \nmid b$, you show that no integer $k$ works. Some examples:
 
 - $3 \mid 12$, since $12 = 3 \cdot 4$. Also $-3 \mid 12$, since $12 = (-3)(-4)$, and $3 \mid -12$.

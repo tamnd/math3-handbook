@@ -80,9 +80,9 @@ def in_quad(u, v):
 
 CS = [k * Q for k in range(-12, 21)]
 ALT = ("Two panels. Left: a pseudosphere, a horn that narrows upward, covered by two families of curves that wind up "
-       "it to the left and to the right and cross in small four-sided cells; one cell is shaded. Right: a strip of the "
-       "half-plane above the line v = 1 with the same two families of curves, which leave the line v = 1 vertically "
-       "and bend over to the left and to the right; the same cell is shaded.")
+       "it to the left and to the right and cross in small four-sided cells; one cell is shaded. Right: a strip of "
+       "the half-plane above the line v = 1 with the same two families of curves, which touch the line v = 1 and "
+       "from there bend upward, one family to the left and the other to the right; the same cell is shaded.")
 NU, NV = 80, 40
 
 

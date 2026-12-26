@@ -1,7 +1,7 @@
 ---
 title: Đường tròn và elip
 source: content/A1-linear-algebra/13-svd/01-circle-to-ellipse.md
-source_hash: "5f4117cb"
+source_hash: "b20ce0d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ có các trị riêng $45$ và $5$ với các vectơ riêng đơn vị $\mathbf{
 Cho $A$ là ma trận thực cỡ $m \times n$, đặt $p = \min(m, n)$, và gọi $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_n \ge 0$ là các trị riêng của $A^{\mathsf T}A$. Các **giá trị kỳ dị** của $A$ là $p$ số
 $$ \sigma_i = \sqrt{\lambda_i} , \qquad i = 1, \dots, p , $$
 xếp theo thứ tự $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_p \ge 0$.
+:::
+
+::: lean def:singular-value
 :::
 
 Theo định lý phổ và @exr:sym-ata, các trị riêng là số thực và không âm, nên các căn bậc hai tồn tại. Khi $n > m$, ma trận $A^{\mathsf T}A$ cấp $n$ có hạng không quá $m$, nên $n - m$ trị riêng cuối của nó bằng 0, và định nghĩa bỏ chúng đi. @exr:svd-transpose chỉ ra rằng $A$ và $A^{\mathsf T}$ có cùng các giá trị kỳ dị.
