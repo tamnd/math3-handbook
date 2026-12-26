@@ -38,7 +38,7 @@ Let $x$ be a point of density of $E$, and let $\varepsilon > 0$. If $k$ is large
 The map $x \mapsto 3x$ and an interval of length $3^{-2}$ that a set $E$ (dark) fills up to one small gap. Two steps of the map stretch the interval over the whole circle. The gap keeps its share.
 :::
 
-::: theorem thm:dmet-gallagher (Gallagher) {lean="AddCircle.addWellApproximable_ae_empty_or_univ"}
+::: theorem thm:dmet-gallagher (Gallagher) {lean="none: Mathlib has it on the circle for radii that tend to 0, as AddCircle.addWellApproximable_ae_empty_or_univ; the tie is not made yet"}
 For every $\psi \geq 0$ the measure of $W(\psi)$ is $0$ or $1$.
 :::
 
