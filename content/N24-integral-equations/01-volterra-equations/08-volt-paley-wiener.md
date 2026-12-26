@@ -93,7 +93,7 @@ Let $a(t) = e^{-t}$. Then $1 - \hat a(z) = \frac{z}{1 + z}$, and the only zero i
 
 For many kernels the equation $\hat a(z) = 1$ cannot be solved by hand. A picture helps. Draw the closed curve $\hat a(iy)$ as $y$ goes from $+\infty$ to $-\infty$. It starts and ends at 0. If it does not pass through the point 1, then the number of zeros of $1 - \hat a$ with $\operatorname{Re} z > 0$, with multiplicities, is the winding number of the curve around 1.
 
-This is the argument principle (@thm:amax-argument-principle) for $1 - \hat a$ on a large half-disc whose boundary runs down the imaginary axis and back on an arc. On the arc $1 - \hat a$ is close to 1. We apply the principle to the half-disc moved a little to the right, where $\hat a$ is holomorphic on the boundary, and use the continuity of $\hat a$. So the kernel is stable if and only if the curve neither meets the point 1 nor winds around it.
+This is the argument principle (@thm:argp-argument-principle) for $1 - \hat a$ on a large half-disc whose boundary runs down the imaginary axis and back on an arc. On the arc $1 - \hat a$ is close to 1. We apply the principle to the half-disc moved a little to the right, where $\hat a$ is holomorphic on the boundary, and use the continuity of $\hat a$. So the kernel is stable if and only if the curve neither meets the point 1 nor winds around it.
 
 ::: figure fig:volt-half-plane {fig=n24-volt-half-plane width=1}
 The curves $\hat a(iy)$, $y \in \mathbb{R}$, for the kernels $a(t) = -\frac c2 t^2 e^{-t}$, and the point 1. (a) For $c = 4$ the small loop ends at $\frac12$. The curve does not wind around 1. (b) For $c = 16$ the small loop ends at 2, and the curve winds around 1 twice. The part of the curve near $-16$ is outside the picture.
