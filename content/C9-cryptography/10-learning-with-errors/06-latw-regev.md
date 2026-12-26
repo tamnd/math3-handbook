@@ -16,7 +16,7 @@ The parameters are a dimension $n$, an odd modulus $q$, a number $m$ of samples 
 3. Decryption of $(u, v)$: compute $c = v - \langle s, u \rangle \bmod q$, taken in the range $-\frac{q-1}{2} \le c \le \frac{q-1}{2}$. Output $0$ if $\lvert c \rvert < \frac q4$, and $1$ otherwise.
 :::
 
-The ciphertext is a random subset sum of the samples in the public key: $u$ is the sum of the columns $a_j$ with $x_j = 1$, and $v$ is the sum of the matching $b_j$, plus the message. The decryption works because
+The ciphertext is a random subset sum of the samples in the public key. The vector $u$ is the sum of the columns $a_j$ with $x_j = 1$, and $v$ is the sum of the matching $b_j$, plus the message. The decryption works because
 $$ c \equiv \langle b, x \rangle + \mu \tfrac{q-1}{2} - \langle s, A x^{T} \rangle = \langle e, x \rangle + \mu \tfrac{q-1}{2} \pmod q . $$ {#eq:latw-regev-dec}
 The term $E = \langle e, x \rangle$, a sum of at most $m$ small errors, is the noise. If it is small, $c$ is near $0$ for $\mu = 0$ and near $\pm\frac q2$ for $\mu = 1$.
 

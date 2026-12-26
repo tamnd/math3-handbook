@@ -105,6 +105,8 @@ Take $b_1 = (1, 1, 1)$, $b_2 = (-1, 0, 2)$, $b_3 = (3, 5, 6)$, a basis of a latt
 The output is $(0, 1, 0)$, $(1, 0, 1)$, $(-1, 0, 2)$, after 2 swaps. Its first vector has length $1$, which is $\lambda_1$, since all vectors are integer vectors.
 :::
 
+@fig:latw-lll shows what LLL does to a larger basis, of rank 10. Before LLL the squared Gram-Schmidt lengths fall steeply with $i$, and after LLL they stay within one order of magnitude.
+
 ::: figure fig:latw-lll {fig=c9-latw-lll width=0.86}
 The squared Gram-Schmidt lengths $\lvert b_i^* \rvert^2$ on a log scale, before (ink) and after (accent) LLL, for a bad basis of rank 10: a random basis with entries in $\{-3, \dots, 3\}$, spoiled by 60 random row operations. Before, the lengths fall by many orders of magnitude from $i = 1$ to $i = 10$. After, each is at least half the one before, as @eq:latw-lll-decay says, and the product stays $(\det L)^2$.
 :::
@@ -280,7 +282,7 @@ The table fits a count of information. Each signature leaks about $\log_2(1021/2
 At this size a search over all $1020$ keys is faster than any lattice. The lattice method matters because it scales. For a curve of $256$ bits a search is hopeless. But if each nonce leaks a few bits, a lattice whose dimension is about the number of signatures still finds the key, as Howgrave-Graham and Smart showed for DSA [@howgravegraham2001]. The lesson for the signer is the one of @prop:eccr-nonce-reuse, made stronger: every bit of the nonce must be uniform and secret.
 
 ::: pitfall pit:latw-lll-exact (LLL finds a short vector, not the shortest)
-@thm:latw-lll promises a vector within the factor $2^{(n-1)/2}$ of the shortest. That suffices in the attack above because the hidden vector is unusually short compared with the rest of $L$. It does not suffice to solve $\mathrm{SVP}$ or $\mathrm{SVP}_\gamma$ for a factor $\gamma$ polynomial in $n$, and the schemes of the next sections choose their parameters so that no vector is unusually short in this sense.
+@thm:latw-lll promises a vector within the factor $2^{(n-1)/2}$ of the shortest. That suffices in the attack above because the hidden vector is unusually short compared with the rest of $L$. It does not suffice to solve $\mathrm{SVP}$ or $\mathrm{SVP}_\gamma$ for a factor $\gamma$ polynomial in $n$. The schemes of the next sections choose their parameters so that no vector is unusually short in this sense.
 :::
 
 ::: check chk:latw-lll
