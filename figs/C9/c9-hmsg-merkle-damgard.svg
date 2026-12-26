@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.7pt" height="157.76pt" viewBox="0 0 376.7 157.76">
-<!-- figure c9-hmsg-merkle-damgard from figs/C9/c9-hmsg-merkle-damgard.py, function chain; no label -->
-<metadata id="m3-figure">{"name": "c9-hmsg-merkle-damgard", "source": "figs/C9/c9-hmsg-merkle-damgard.py", "function": "chain", "labels": [], "sha256": "370506be4ee99867e60c8180a4788af5c8a5be503f55047632be24e9145afcea", "alt": "Two chains of boxes labelled h, one above the other, both starting at IV. Blocks x1, x2, x3 enter the upper boxes from above and blocks x'1, x'2, x'3 enter the lower boxes from below. The chain values z1, z2 and z'1, z'2 differ. The third boxes of both chains are coloured: their outputs are the same value z3 = z'3, and from there one common chain takes the length block L and gives H(x) = H(x')."}</metadata>
+<!-- figure c9-hmsg-merkle-damgard from figs/C9/c9-hmsg-merkle-damgard.py, function chain; fig:hmsg-merkle-damgard -->
+<metadata id="m3-figure">{"name": "c9-hmsg-merkle-damgard", "source": "figs/C9/c9-hmsg-merkle-damgard.py", "function": "chain", "labels": ["fig:hmsg-merkle-damgard"], "sha256": "b36ec40f8634ce0a47b4bccfc5b9003fbc012358280a3fde4374e7ca09fc8e36", "alt": "Two chains of boxes labelled h, one above the other, both starting at IV. Blocks x1, x2, x3 enter the upper boxes from above and blocks x'1, x'2, x'3 enter the lower boxes from below. The chain values are z1, z2 above and z'1, z'2 below. The third boxes of both chains are coloured: their outputs are the same value z3 = z'3, and from there one common chain takes the length block L and gives H(x) = H(x')."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

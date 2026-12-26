@@ -29,7 +29,7 @@ assert [LEVELS[j][k].hex()[:8] for j, k in PROOF] == ["2824a7cc", "49dac0ee", "3
 ALT = ("A binary tree with eight leaves at the bottom, over the data a to h, then four nodes, two nodes and the root "
        "at the top. Each node shows the first four hexadecimal digits of its value; the root shows a5da. The path "
        "from the leaf f to the root is drawn in colour. The three shaded nodes are the proof for f: the leaf e with "
-       "2824, the node over g and h with 49da, and the left node of the second level with 3337.")
+       "2824, the node over g and h with 49da, and the left one of the two nodes below the root with 3337.")
 
 DX, DY = 0.72, 0.85
 BW, BH = 0.56, 0.34

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.93pt" height="172.89pt" viewBox="0 0 288.93 172.89">
-<!-- figure c9-hmsg-tree from figs/C9/c9-hmsg-tree.py, function tree; no label -->
-<metadata id="m3-figure">{"name": "c9-hmsg-tree", "source": "figs/C9/c9-hmsg-tree.py", "function": "tree", "labels": [], "sha256": "a8609579a5791531161f51f6f50ec242dbaf1dca5115b260638382f2366a85c7", "alt": "A binary tree with eight leaves at the bottom, over the data a to h, then four nodes, two nodes and the root at the top. Each node shows the first four hexadecimal digits of its value; the root shows a5da. The path from the leaf f to the root is drawn in colour. The three shaded nodes are the proof for f: the leaf e with 2824, the node over g and h with 49da, and the left node of the second level with 3337."}</metadata>
+<!-- figure c9-hmsg-tree from figs/C9/c9-hmsg-tree.py, function tree; fig:hmsg-tree -->
+<metadata id="m3-figure">{"name": "c9-hmsg-tree", "source": "figs/C9/c9-hmsg-tree.py", "function": "tree", "labels": ["fig:hmsg-tree"], "sha256": "3d7182465a94b49a4823309d1ddfcf0f591ed0d4438471f31f97128963e2f028", "alt": "A binary tree with eight leaves at the bottom, over the data a to h, then four nodes, two nodes and the root at the top. Each node shows the first four hexadecimal digits of its value; the root shows a5da. The path from the leaf f to the root is drawn in colour. The three shaded nodes are the proof for f: the leaf e with 2824, the node over g and h with 49da, and the left one of the two nodes below the root with 3337."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

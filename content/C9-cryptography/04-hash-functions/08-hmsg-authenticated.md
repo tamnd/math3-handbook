@@ -69,7 +69,7 @@ Input: a key $K$ of the block cipher, a nonce $N$ of 96 bits, a header $A$ and a
 5. Compute $S = X_1 H^r + X_2 H^{r-1} + \cdots + X_r H$ in $\mathbb{F}_{2^{128}}$, by Horner's rule: $Y_0 = 0^{128}$ and $Y_i = (Y_{i-1} \oplus X_i) \cdot H$, so that $S = Y_r$.
 6. Return $c$ and $T = E_K(J_0) \oplus S$.
 
-$\mathrm{Dec}$ computes $T$ again from $N$, $A$ and $c$. It returns $\bot$ if the result differs from the tag that it got, and only then decrypts $c$ in counter mode.
+$\mathrm{Dec}$ computes $T$ again from $N$, $A$ and $c$. It returns $\bot$ if the result differs from the tag that it got. Otherwise it decrypts $c$ in counter mode.
 :::
 
 The algorithm is Algorithm 4 of the standard for nonces of 96 bits [@dworkin2007, Sections 6.4, 6.5 and 7.1]. The standard also allows tags cut to 120, 112, 104 or 96 bits, and shorter ones for some applications [@dworkin2007, Section 5.2.1.2]. The program below follows the algorithm, and its tests compare it with the GCM of the Go library on 1000 random inputs. They also check that a change of one bit in the header, the ciphertext or the tag is rejected.
@@ -140,7 +140,7 @@ The second scheme uses the stream cipher ChaCha20 of @alg:symc-chacha20, with a 
 
 Poly1305 cuts its input into blocks of 16 bytes, the last one maybe shorter. It reads each block as a number with the least significant byte first, and it adds one bit directly above the highest byte. This gives numbers $n_1, \ldots, n_q$. The tag is
 $$ T = \Bigl( \bigl( n_1 r^q + n_2 r^{q-1} + \cdots + n_q r \bigr) \bmod p \; + \; s \Bigr) \bmod 2^{128} , $$ {#eq:hmsg-poly1305}
-written with 16 bytes. The added bit plays the part of the length block of Section 4.2: a block that ends in zero bytes and a shorter block give different numbers. Here the point $r$ and the pad $s$ are both new for each nonce. So each key of the code serves one message only, as in @thm:hmsg-carter-wegman. GCM keeps its point for the life of the key, and ChaCha20-Poly1305 does not.
+written with 16 bytes. The added bit plays the part of the length block of Section 4.2: a block that ends in zero bytes and a shorter block give different numbers. Here the point $r$ and the pad $s$ are both new for each nonce. So each key of the code serves one message only, and the proof of @thm:hmsg-carter-wegman applies with two changes. The 22 fixed bits leave $2^{106}$ values for $r$. The last sum is modulo $2^{128}$, so a given difference of two tags comes from at most 8 differences modulo $p$. For inputs of at most $l$ blocks, a forgery succeeds with probability at most $8l / 2^{106}$. GCM keeps its point for the life of the key, and ChaCha20-Poly1305 does not.
 
 ::: check chk:hmsg-authenticated
 1. An adversary changes one bit of the amount in a bank order sent with encrypt-then-MAC. What does the receiver return, and what does the adversary learn from it?

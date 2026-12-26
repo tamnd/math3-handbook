@@ -8,9 +8,9 @@ output on, so the inputs of the third boxes are a collision of h.
 from mhb.figlib import figure, style, tint
 
 ALT = ("Two chains of boxes labelled h, one above the other, both starting at IV. Blocks x1, x2, x3 enter the upper "
-       "boxes from above and blocks x'1, x'2, x'3 enter the lower boxes from below. The chain values z1, z2 and z'1, "
-       "z'2 differ. The third boxes of both chains are coloured: their outputs are the same value z3 = z'3, and from "
-       "there one common chain takes the length block L and gives H(x) = H(x').")
+       "boxes from above and blocks x'1, x'2, x'3 enter the lower boxes from below. The chain values are z1, z2 "
+       "above and z'1, z'2 below. The third boxes of both chains are coloured: their outputs are the same value "
+       "z3 = z'3, and from there one common chain takes the length block L and gives H(x) = H(x').")
 
 W, HT = 0.9, 0.6
 XS = (1.5, 3.3, 5.1)

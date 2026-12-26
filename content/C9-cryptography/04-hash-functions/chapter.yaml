@@ -2,4 +2,4 @@ title: Hash functions and message authentication
 budget: 44
 concepts: [message-authentication-code, existential-unforgeability, polynomial-mac, collision-resistance, birthday-attack, merkle-damgard-construction, length-extension-attack, hmac-code, sponge-construction, merkle-tree, random-oracle-model, authenticated-encryption]
 figures: [c9-hmsg-cbc-forgery, c9-hmsg-polynomials, c9-hmsg-birthday, c9-hmsg-rho, c9-hmsg-merkle-damgard, c9-hmsg-length-extension, c9-hmsg-sponge, c9-hmsg-tree, c9-hmsg-aead]
-sources: [katzlindell2020, bonehshoup2023, fips180, fips202, dworkin2007, rfc8439, carter1979, wegman1981, merkle1989, damgard1989, bellarecanettikrawczyk1996, bellarerogaway1993, joux2004b, canettigoldreichhalevi2004, wang2005, stevens2017, flajolet2009, rfc2104, merkle1989b, rfc6962]
+sources: [katzlindell2020, bonehshoup2023, fips180, fips202, dworkin2007, rfc8439, carter1979, wegman1981, merkle1989, damgard1989, bellarecanettikrawczyk1996, bellarerogaway1993, joux2004b, canettigoldreichhalevi2004, wang2005, stevens2017, flajolet2009, rfc2104, merkle1989b, rfc6962, rabin1980fields]

@@ -48,7 +48,7 @@ $$ D(x) = P_m(x) - P_{m'}(x) - (t - t') $$ {#eq:hmsg-nonce-difference}
 of degree at most $l$. An adversary that knows $m$, $m'$, $t$ and $t'$ can forge a tag for any new message with probability at least $1/l$.
 :::
 
-The proof is @exr:hmsg-nonce-reuse. The roots of $D$ can be found in time polynomial in $l$ and $\log \lvert F \rvert$ by the algorithms for factoring polynomials over finite fields. In a small field the adversary tries all points.
+The proof is @exr:hmsg-nonce-reuse. A randomized algorithm finds the roots of $D$ in expected time polynomial in $l$ and $\log \lvert F \rvert$ [@rabin1980fields]. In a small field the adversary tries all points.
 
 ::: example ex:hmsg-nonce-reuse (The point after a repeated nonce)
 In @ex:hmsg-poly-code the two tags used the same pad. The adversary forms $D(x) = P_m(x) - P_{m'}(x) - (886 - 993)$. Modulo 1019 this is
