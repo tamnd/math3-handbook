@@ -2,7 +2,7 @@
 title: How well can two laws be told apart?
 ---
 
-We now fix two laws and ask how small the errors of a test can be, first for a given number of data and then as this number grows.
+How small can the errors of a test between two laws be, for a given number of data and as this number grows?
 
 ## The best sum of the errors
 
@@ -18,7 +18,7 @@ and the test that rejects $P$ for $q > p$ has this sum.
 The sum is $1 + \int \phi \, (p - q) \, d\mu$. It is least for $\phi = 1$ where $p < q$ and $\phi = 0$ where $p > q$. The value is $\int q \, d\mu - \int_{\{p < q\}} (q - p) \, d\mu = \int \min(p, q) \, d\mu$. Since $\min(p, q) = \frac12 (p + q - \lvert p - q \rvert)$, this is $1 - \frac12 \int \lvert p - q \rvert \, d\mu$.
 :::
 
-For $n$ independent data the overlap of the two product densities is hard to compute. The next quantity is easy for products.
+For $n$ independent data the overlap is hard to compute. The next quantity is easy for products.
 
 ::: definition def:umpt-hellinger (Hellinger distance and affinity)
 The **affinity** of $P$ and $Q$ and their **Hellinger distance** $H(P, Q) \ge 0$ are given by
@@ -44,14 +44,14 @@ This is the second inequality. The first one is $\sqrt{1 - u} \le 1 - \frac u2$ 
 *Part 3.* If $D(P \Vert Q) = \infty$, there is nothing to prove. Otherwise $q > 0$ holds $P$-almost surely, and $\rho = E_P \exp \big( -\frac12 \ln \frac pq \big) \ge \exp \big( -\frac12 D(P \Vert Q) \big)$ by Jensen's inequality (@prop:lsp-jensen).
 :::
 
-For $n$ data and laws $P_n$, $Q_n$ of one observation that may depend on $n$, let $H_n = H(P_n, Q_n)$. The affinity is $(1 - \frac12 H_n^2)^n$. So by @eq:umpt-affinity-bounds the best sum of errors tends to $1$ if $n H_n^2 \to 0$, and to $0$ if $n H_n^2 \to \infty$. The distance at which $n$ data begin to separate two laws is $H \approx 1/\sqrt n$.
+For $n$ data and laws $P_n$, $Q_n$ of one observation that may depend on $n$, let $H_n = H(P_n, Q_n)$. The affinity is $(1 - \frac12 H_n^2)^n$. So by @eq:umpt-affinity-bounds the best sum of errors tends to $1$ if $n H_n^2 \to 0$, and to $0$ if $n H_n^2 \to \infty$. So $n$ data begin to separate two laws at the distance $H \approx 1/\sqrt n$.
 
 ::: figure fig:umpt-error-sum {fig=p7-umpt-error-sum width=0.8}
 The densities $p$ (solid) and $q$ (dashed) of the mean of $100$ values from $N(0, 1)$ and from $N(0.2, 1)$. The area under both curves (tinted) is the best sum of errors, $0.3173$. The dotted curve is $\sqrt{pq}$. The area under it is the affinity $0.6065$.
 :::
 
 ::: example ex:umpt-two-normal (A shift by 0.2 with 100 data)
-The affinity of $N(0, 1)$ and $N(h, 1)$ is $e^{-h^2/8}$ (@exr:umpt-normal-affinity). For $h = 0.2$ and $n = 100$ the affinity of the samples is $e^{-0.5} = 0.6065$. The mean $\bar X$ is sufficient, and the best test rejects for $\bar X > 0.1$. Its errors are $0.1587$ each, with the sum $0.3173$ (@fig:umpt-error-sum). The bounds of @eq:umpt-affinity-bounds give the values $0.1839$, $0.2049$ and $0.6065$ around it. Here $D(P \Vert Q) = \frac{n h^2}{2} = 2$, so part 3 is an equality.
+The affinity of $N(0, 1)$ and $N(h, 1)$ is $e^{-h^2/8}$ (@exr:umpt-normal-affinity). For $h = 0.2$ and $n = 100$ the affinity of the samples is $e^{-0.5} = 0.6065$. The mean $\bar X$ is sufficient, and the best test rejects for $\bar X > 0.1$. Its errors are $0.1587$ each, with the sum $0.3173$ (@fig:umpt-error-sum). The bounds of @eq:umpt-affinity-bounds give the values $0.1839$, $0.2049$ and $0.6065$ around it. Here the relative entropy of the samples is $\frac{n h^2}{2} = 2$, and part 3 gives only the lower bound $\frac12 e^{-2} = 0.0677$.
 :::
 
 ## Stein's lemma
@@ -66,7 +66,7 @@ $$ - \frac1n \ln \beta_n(\alpha) \to D(P \Vert Q) , \qquad n \to \infty . $$ {#e
 This is also true if $D(P \Vert Q)$ is $0$ or $\infty$, with $-\ln 0 = \infty$.
 :::
 
-The limit does not depend on $\alpha$. In the proof the mean of $\ln \frac pq$ over the data is near $D$ with a large chance under $P$, and there the density of $Q^n$ is about $e^{-nD}$ times that of $P^n$.
+The limit does not depend on $\alpha$. The idea: under $P$ the mean of $\ln \frac pq$ over the data is near $D$, and there the density of $Q^n$ is about $e^{-nD}$ times that of $P^n$.
 
 ::: proof
 Suppose first that $q > 0$ holds $P$-almost surely. Let $l(x) = \ln \frac{p(x)}{q(x)}$. Under $P$ it is finite, and its negative part is integrable, because $E_P (e^{-l}) \le 1$ and $l^- \le e^{-l}$. So $E_P l = D(P \Vert Q) = D$ exists in $[0, \infty]$. Let $L_n = \frac1n \sum_{i \le n} l(X_i)$.
@@ -81,11 +81,11 @@ The last factor tends to $1 - \alpha > 0$. Hence $\limsup_n -\frac1n \ln \beta_n
 :::
 
 ::: figure fig:umpt-stein {fig=p7-umpt-stein width=0.8}
-The number $-\frac1n \ln \beta_n(0.05)$ for $n$ tosses of a coin, with the chance $0.5$ of heads under $P$ and $0.6$ under $Q$. The horizontal line is the limit $0.0204$. The points come close to it only slowly.
+The number $-\frac1n \ln \beta_n(0.05)$ for $n$ tosses of a coin, with the chance $0.5$ of heads under $P$ and $0.6$ under $Q$. The horizontal line is the limit $0.0204$.
 :::
 
 ::: example ex:umpt-coin (A fair coin against a chance of 0.6)
-For two coins $D(P \Vert Q) = p \ln \frac{p}{q} + (1 - p) \ln \frac{1 - p}{1 - q}$, where $p$ and $q$ are the chances of heads. With $0.5$ under $P$ and $0.6$ under $Q$ this is $0.0204$. In the other direction it is $0.0201$: if the coin with $0.6$ is the hypothesis, the errors fall a little more slowly. For the size $0.05$ the exact value of $-\frac1n \ln \beta_n$ is $0.0103$ for $n = 100$, where $\beta_n = 0.359$, and $0.0151$ for $n = 2000$ (@fig:umpt-stein). So $e^{-nD}$ is a poor approximation of the error itself.
+With the chance $0.5$ of heads under $P$ and $0.6$ under $Q$ we get $D(P \Vert Q) = 0.5 \ln \frac{0.5}{0.6} + 0.5 \ln \frac{0.5}{0.4} = 0.0204$. In the other direction it is $0.0201$. For the size $0.05$ the exact value of $-\frac1n \ln \beta_n$ is $0.0103$ for $n = 100$, where $\beta_n = 0.359$, and $0.0151$ for $n = 2000$ (@fig:umpt-stein). So $e^{-nD}$ is a poor approximation of the error itself.
 :::
 
 The two errors have different roles here: only the second one goes to $0$. If both go to $0$ and we want their sum small, the exponent is another number, $-\ln \min_{0 \le s \le 1} \int p^{1 - s} q^s \, d\mu$ (@sec:ldev-uses). Section 2.8 of P5 proves a form of the lemma for information theory.

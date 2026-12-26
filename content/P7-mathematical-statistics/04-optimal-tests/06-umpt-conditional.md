@@ -2,11 +2,9 @@
 title: The t test and Fisher's exact test
 ---
 
-We now read off the best unbiased tests for normal data, for two counts and for two proportions.
-
 ## Student's t test
 
-For normal data the conditional law depends on $t$, but a change of the variable removes this. Let $X_1, \ldots, X_n$ be independent with the law $N(m, \sigma^2)$, $n \ge 2$, with both parameters unknown. Let $\bar X$ be the mean and $s^2 = \frac{1}{n - 1} \sum_i (X_i - \bar X)^2$.
+Given $T = t$ the law depends on $t$, but for normal data a change of the variable removes this. Let $X_1, \ldots, X_n$ be independent with the law $N(m, \sigma^2)$, $n \ge 2$, with both parameters unknown. Let $\bar X$ be the mean and $s^2 = \frac{1}{n - 1} \sum_i (X_i - \bar X)^2$.
 
 ::: proposition prop:umpt-t (The t tests are best) {lean="none: Mathlib has no Student law"}
 Let $0 < \alpha < 1$ and $t_{obs} = \frac{\sqrt n \, (\bar X - m_0)}{s}$.
@@ -29,7 +27,7 @@ because $(n - 1) s^2 = T - U^2/n$. This is a strictly increasing function of $W 
 *Part 2.* The test that rejects for $\lvert U \rvert > c' \sqrt T$ with $P(\lvert W \rvert > c') = \alpha$ has the form of row (d). Given $T = t$ the law of $U$ is symmetric about $0$ and the test is symmetric. So $E_0(U \phi \mid t) = 0 = \alpha E_0(U \mid t)$, and both conditions hold. By @eq:umpt-t-w it is the two-sided t test.
 :::
 
-The same steps treat the variance. For $\sigma = \sigma_0$ the sum of squares $S = (n - 1) s^2$ is independent of $\bar X$. Let $U = \sum_i X_i^2 = S + n \bar X^2$ with the parameter $-\frac{1}{2 \sigma^2}$, and let the other statistic be $\bar X$. Given $\bar X$, $U$ is $S$ plus a constant, and in the conditions of the table this constant cancels. So the unbiased test of @ex:umpt-variance with $r = n - 1$ is UMPU if the mean is unknown. This includes the one-sided test of $\sigma \ge \sigma_0$.
+The same steps treat the variance. The sum of squares $S = (n - 1) s^2$ is independent of $\bar X$ (@thm:sdist-normal-sample). Let $U = \sum_i X_i^2 = S + n \bar X^2$ and $T = \bar X$. Given $\bar X$, $U$ is $S$ plus a constant, which cancels in the conditions of the table. So the unbiased test of @ex:umpt-variance with $r = n - 1$ is UMPU if the mean is unknown. This includes the one-sided test of $\sigma \ge \sigma_0$.
 
 ## Two counts and two proportions
 
@@ -68,7 +66,7 @@ Let $p_1 = 0.6$, $p_2 = 0.25$ and $\alpha = 0.05$ against $p_1 > p_2$. An exact 
 | UMPU test | $0.456$ | $0.729$ | $0.943$ |
 | Fisher's test without the draw | $0.329$ | $0.610$ | $0.909$ |
 
-For $20$ patients the draw is worth $0.12$. This is no gain in knowledge, since the draw has nothing to do with the patients. It shows how far the size of the usual test is below $\alpha$.
+For $20$ patients the draw is worth $0.12$. It adds no knowledge about the patients. It shows how far the size of the usual test is below $\alpha$.
 
 ::: check chk:umpt-conditional
 1. Why does the proof of @prop:umpt-t need $n \ge 2$?

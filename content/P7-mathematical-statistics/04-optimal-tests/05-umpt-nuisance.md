@@ -2,7 +2,7 @@
 title: Tests in the presence of other parameters
 ---
 
-The two machines have two unknown means, and we ask only about their ratio. This section removes the other parameter with a sufficient statistic, and proves that nothing is lost.
+The two machines have two unknown means, and we ask about their ratio. This section removes the other parameter with a sufficient statistic, and proves that nothing is lost.
 
 ## Similar tests
 
@@ -12,7 +12,7 @@ Let $\omega$ be a set of parameters. In the applications it is the common bounda
 A test $\phi$ is a **similar test** on $\omega$ with the size $\alpha$ if $E_\theta \phi = \alpha$ for all $\theta \in \omega$. Let $T$ be sufficient for $\{P_\theta : \theta \in \omega\}$. The test has **Neyman structure** with respect to $T$ if $E(\phi \mid T) = \alpha$ almost surely under every $P_\theta$, $\theta \in \omega$.
 :::
 
-Because $T$ is sufficient, $E(\phi \mid T)$ is the same function of $T$ for all $\theta \in \omega$. A test with Neyman structure has the size $\alpha$ for each value of $T$, and by taking the mean it is similar. The converse needs completeness (@def:smod-complete).
+Because $T$ is sufficient, $E(\phi \mid T)$ is the same function of $T$ for all $\theta \in \omega$. A test with Neyman structure is similar: take the mean over $T$. The converse needs completeness (@def:smod-complete).
 
 ::: theorem thm:umpt-neyman-structure (Neyman structure and completeness) {lean="none: Mathlib has no sufficient or complete statistics"}
 Let $T$ be sufficient for $\{P_\theta : \theta \in \omega\}$, and let $0 < \alpha < 1$. Every similar test on $\omega$ with the size $\alpha$ has Neyman structure with respect to $T$ if and only if $T$ is boundedly complete for this family.
@@ -28,9 +28,9 @@ Let $T$ be not boundedly complete. Then there is a function $f$ with $\lvert f \
 
 For the rest of the section $\{P_{\theta, \zeta} : (\theta, \zeta) \in \Omega\}$ is an exponential family as in @thm:smod-conditional-family, with the densities
 $$ \exp \big( \theta \, U(x) + \langle \zeta, T(x) \rangle - A(\theta, \zeta) \big) \, h(x) , \qquad U \in \mathbb{R}, \ T \in \mathbb{R}^k , $$ {#eq:umpt-nuisance-model}
-and we suppose that $\Omega \subseteq \mathbb{R} \times \mathbb{R}^k$ is *open*. We ask about $\theta$ only. Let $\Theta_1$ be the set of all $\theta$ that occur in $\Omega$. It is an open subset of $\mathbb{R}$. By @thm:smod-conditional-family there are laws $\kappa_\theta(t, \cdot)$, $\theta \in \Theta_1$, such that $\kappa_\theta(t, \cdot)$ is the conditional law of $U$ given $T = t$ under $P_{\theta, \zeta}$, for every $\zeta$. Outside one null set of $t$ these laws form an exponential family with the statistic $u$ and the parameter $\theta$.
+and we suppose that $\Omega \subseteq \mathbb{R} \times \mathbb{R}^k$ is *open*. We ask about $\theta$ only. Let $I$ be the open set of all $\theta$ that occur in $\Omega$. By @thm:smod-conditional-family there are laws $\kappa_\theta(t, \cdot)$, $\theta \in I$, such that $\kappa_\theta(t, \cdot)$ is the conditional law of $U$ given $T = t$ under $P_{\theta, \zeta}$, for every $\zeta$. Outside one null set of $t$ these laws form an exponential family with the statistic $u$ and the parameter $\theta$.
 
-We call $\phi(U, T)$ a **conditional test** if, for each $t$, the function $u \mapsto \phi(u, t)$ is chosen as a test for the family $\kappa_\theta(t, \cdot)$, with the same level $\alpha$ for each $t$. Let $\theta_0$, or $\theta_1 < \theta_2$, be in $\Theta_1$. The four problems of the last sections have these conditional tests:
+We call $\phi(U, T)$ a **conditional test** if, for each $t$, the function $u \mapsto \phi(u, t)$ is chosen as a test for the family $\kappa_\theta(t, \cdot)$, with the same level $\alpha$ for each $t$. Let $\theta_0$, or $\theta_1 < \theta_2$, be in $I$. The four problems of the last sections have these conditional tests:
 
 | Hypothesis | Rejects for | Conditions for almost every $t$ |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Let $\theta_i$ be one of the points $\theta_0, \theta_1, \theta_2$, and let $(\t
 $$ f(t) = E_{\theta_0}(U \phi \mid t) - \alpha \, E_{\theta_0}(U \mid t) . $$ {#eq:umpt-second-condition}
 This function need not be bounded. But $U$ is integrable for each $P_{\theta_0, \zeta}$ by @thm:smod-cumulants, so $f(T)$ is integrable, and $E_{\theta_0, \zeta} f(T) = E_{\theta_0, \zeta} U \phi - \alpha E_{\theta_0, \zeta} U = 0$ for all $\zeta$. Completeness gives $f(T) = 0$ almost surely. Bounded completeness would not be enough here. All laws of $T$ in the model have the same null sets, so both equations hold outside one null set.
 
-*Step 3.* The pair $(U, T)$ is sufficient. So $E(\phi \mid U, T)$ is a test with the same power function as $\phi$, and we may suppose that $\phi$ is a function of $(U, T)$. Fix $t$ outside the null set. The laws $\kappa_\theta(t, \cdot)$ form a family @eq:umpt-one-parameter on $\mathbb{R}$ with the statistic $u$. Its natural parameter set contains the smallest interval around $\Theta_1$, and $\theta_0, \theta_1, \theta_2$ are inner points of it. If $U$ is not constant given $T = t$, then $\phi^*(\cdot, t)$ is a best test among all tests that satisfy the equations of the table. In (a) this is @thm:umpt-generalized for $\kappa_{\theta_0}(t, \cdot)$ against $\kappa_\theta(t, \cdot)$, in (b) @thm:umpt-equivalence, and in (c) and (d) the proof of @thm:umpt-two-sided. Hence for each $\theta \in \Theta_1$ in the alternative
+*Step 3.* The pair $(U, T)$ is sufficient. So $E(\phi \mid U, T)$ is a test with the same power function as $\phi$, and we may suppose that $\phi$ is a function of $(U, T)$. Fix $t$ outside the null set. The laws $\kappa_\theta(t, \cdot)$ form a family @eq:umpt-one-parameter on $\mathbb{R}$ with the statistic $u$. Its natural parameter set contains the smallest interval around $I$, and $\theta_0, \theta_1, \theta_2$ are inner points of it. If $U$ is not constant given $T = t$, then $\phi^*(\cdot, t)$ is a best test among all tests that satisfy the equations of the table. In (a) this is @thm:umpt-generalized for $\kappa_{\theta_0}(t, \cdot)$ against $\kappa_\theta(t, \cdot)$, in (b) @thm:umpt-equivalence, and in (c) and (d) the proof of @thm:umpt-two-sided. Hence for each $\theta \in I$ in the alternative
 $$ E_\theta(\phi \mid t) \le E_\theta(\phi^* \mid t) . $$ {#eq:umpt-slice}
 If $U$ is constant given $T = t$, both sides are $\alpha$.
 

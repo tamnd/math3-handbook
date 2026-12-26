@@ -22,7 +22,6 @@ $$ \phi^*(x) = 1 \ \text{ if } f_0(x) > \sum_{i = 1}^m k_i f_i(x) , \qquad \phi^
 Let $g = f_0 - \sum_i k_i f_i$, and let $\phi$ be any test. Where $g > 0$ we have $\phi^* = 1 \ge \phi$. Where $g < 0$ we have $\phi^* = 0 \le \phi$. So $(\phi^* - \phi) \, g \ge 0$ almost everywhere. Tests are bounded and the $f_i$ are integrable, so we may integrate and split:
 $$ 0 \le \int (\phi^* - \phi) \, g \, d\mu = \int (\phi^* - \phi) f_0 \, d\mu - \sum_{i = 1}^m k_i \Big( c_i - \int \phi f_i \, d\mu \Big) . $$ {#eq:umpt-gnp-identity}
 If $\phi \in \mathcal{C}$, all terms of the sum are $0$. This is part 1. If $k_i \ge 0$ and $\int \phi f_i \, d\mu \le c_i$, all terms of the sum are at least $0$, and part 2 follows.
-
 :::
 
 For $m = 1$ and two densities this is part 2 of @thm:hyt-neyman-pearson.
@@ -43,11 +42,11 @@ So the usual two-sided test is the best one under the conditions @eq:umpt-two-co
 (a) The ratio $f_0/\varphi_0 = e^{x - 1/2}$ (curve) and the line $k_1 + k_2 x$ of @ex:umpt-chord. The test rejects outside the two points, where the curve is above the line. (b) The density $f_0$ of $N(0, 1)$ (solid) and $k (f_1 + f_2)$ (dashed) with $k = 0.820$, for the densities $f_1$ and $f_2$ of $N(-1, 1)$ and $N(1, 1)$. The solid curve is above the dashed one for $\lvert x \rvert < 0.1033$ (shaded strip).
 :::
 
-The signs of the constants matter. Suppose that a test must have at most the chance $0.05$ under $N(-1, 1)$ and under $N(1, 1)$, and that we want the largest power at the mean $0$. The solution is to reject for $\lvert x \rvert < 0.1033$, with $k_1 = k_2 = 0.820$ (panel (b)). Both constants are positive, so by part 2 this test is best among all tests with *at most* the chance $0.05$ under the two laws. In @ex:umpt-chord the second condition is an equation for a derivative, and part 2 is of no use.
+The signs of the constants matter. Panel (b) shows the test with the chance $0.05$ under $N(-1, 1)$ and under $N(1, 1)$ and the largest power at the mean $0$. It rejects for $\lvert x \rvert < 0.1033$, with $k_1 = k_2 = 0.820$. Both constants are positive, so by part 2 this test is best among all tests with *at most* the chance $0.05$ under the two laws. In @ex:umpt-chord the second condition is an equation for a derivative, and part 2 is of no use.
 
 ## A least favorable mixture
 
-If the hypothesis has many laws, we can mix them to one law and use the lemma of Neyman and Pearson. For a good choice of the mixture, its best test is a test for the whole hypothesis. This is the idea of the least favorable prior in @thm:dcsn-minimax.
+If the hypothesis has many laws, we can mix them to one law and use the lemma of Neyman and Pearson. For a good choice of the mixture, its best test is a test for the whole hypothesis. The least favorable prior in @thm:dcsn-minimax is the same idea.
 
 Let $p_\theta$, $\theta \in \Theta_0$, and $q$ be densities with respect to a σ-finite measure $\mu$. Let $\Theta_0$ be a Borel set in a Euclidean space, and let $(\theta, x) \mapsto p_\theta(x)$ be measurable. For a probability measure $\Pi$ on $\Theta_0$ let $p_\Pi(x) = \int_{\Theta_0} p_\theta(x) \, \Pi(d\theta)$. By Tonelli's theorem (@thm:fub-tonelli) $p_\Pi$ is a probability density.
 
@@ -64,26 +63,22 @@ Let $\phi$ be a test with $E_\theta \phi \le \alpha$ for all $\theta \in \Theta_
 The test $\phi^*$ satisfies $\int \phi^* p_{\Pi'} \, d\mu \le \alpha$ by the same computation. So the best test for $p_{\Pi'}$ is at least as good as $\phi^*$.
 :::
 
-Part 2 explains the name: the mixture $\Pi$ makes the problem of the statistician hardest. For the hypothesis $\theta \le \theta_0$ in a family with a monotone likelihood ratio it has all its mass at $\theta_0$. The next example needs a mixture that is spread out.
-
-::: example ex:umpt-variance-mixture (A larger variance, with an unknown mean)
-Test $\sigma \le \sigma_0$ against one alternative $(m_1, \sigma_1)$ with $\sigma_1 > \sigma_0$, from $n \ge 2$ independent values with the law $N(m, \sigma^2)$. Let $S = \sum_i (X_i - \bar X)^2$. The pair $(\bar X, S)$ is sufficient, $\bar X$ and $S$ are independent, and $S/\sigma^2$ has the law $\chi^2_{n - 1}$ (@thm:sdist-normal-sample). Let $\Pi$ fix $\sigma = \sigma_0$ and give $m$ the law $N \big( m_1, \frac{\sigma_1^2 - \sigma_0^2}{n} \big)$. Then $\bar X$ has the same law $N(m_1, \sigma_1^2/n)$ under $p_\Pi$ and under the alternative, and it is independent of $S$ in both cases. So $q/p_\Pi$ depends only on $S$, and it is increasing in $S$. The test that rejects for $S > c \, \sigma_0^2$, with $P(\chi^2_{n - 1} > c) = \alpha$, has the size $\alpha$ for $\sigma = \sigma_0$ and every $m$, and less for $\sigma < \sigma_0$. By @thm:umpt-least-favorable it is best against $(m_1, \sigma_1)$. Since it does not depend on $(m_1, \sigma_1)$, it is UMP.
-:::
+Part 2 explains the name: the mixture $\Pi$ makes the problem of the statistician hardest. For the hypothesis $\theta \le \theta_0$ in a family with a monotone likelihood ratio it has all its mass at $\theta_0$.
 
 ## Tests on counts need a draw
 
-If the data are counts, a test without a draw can have only a few sizes. Given the sum $32$, the number $X$ of failures of the first machine is binomial. The binomial laws have a monotone likelihood ratio in $X$, so the UMP test of $p \ge \frac12$ against $p < \frac12$ rejects for small $X$, with a draw at the cut.
+If the data are counts, a test without a draw can have only a few sizes. Given the sum $32$, the number $X$ of failures of the first machine is binomial. These laws have a monotone likelihood ratio in $X$, so the UMP test of $p \ge \frac12$ against $p < \frac12$ rejects for small $X$, with a draw at the cut.
 
 ::: example ex:umpt-draw (The two machines with the size 0.05)
 We have $P(X \le 10) = 0.0251$ and $P(X = 11) = 0.0300$ for $p = \frac12$. A test with the size $0.05$ rejects for $X \le 10$, and for $X = 11$ with the chance
 $$ \gamma = \frac{0.05 - P(X \le 10)}{P(X = 11)} = 0.830 . $$
-With $10$ failures it rejects, and no draw is needed. If the second machine fails twice as often as the first one, then $p = \frac13$, and the test has the power $0.605$. Without the draw, so with a rejection for $X \le 10$ only, the power is $0.484$, and the size is not $0.05$ but $0.0251$.
+With $10$ failures it rejects, and no draw is needed. If the second machine fails twice as often as the first one, then $p = \frac13$, and the test has the power $0.605$. Without the draw the size is $0.0251$ and the power $0.484$.
 :::
 
-In practice few people let a random number decide. The randomized test still has a use: the theorems hold for it, and it shows how much power the usual test gives away.
+In practice few people let a random number decide. But the theorems hold for the randomized test, and it shows how much power the usual test gives away.
 
 ::: check chk:umpt-generalized
 1. In @thm:umpt-generalized let $k_2 < 0$ and $k_1 \ge 0$, $m = 2$. Which inequality for $\int \phi f_2 \, d\mu$ may replace the equation?
 2. Which test $\phi$ makes $\int \phi f \, d\mu$ as large as possible, if there are no conditions and $f$ is integrable?
-3. Show in @ex:umpt-variance-mixture that the law of $\bar X$ under $p_\Pi$ is $N(m_1, \sigma_1^2/n)$.
+3. Check the conditions of @thm:umpt-least-favorable for one value from $N(\theta, 1)$, the hypothesis $\theta \le 0$, the alternative $\theta = 1$, and the mixture $\Pi$ with all its mass at $0$.
 :::

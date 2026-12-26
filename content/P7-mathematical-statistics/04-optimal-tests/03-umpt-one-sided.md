@@ -24,7 +24,7 @@ For $\theta < \theta'$ let $g(t) = e^{(\theta' - \theta) t - A(\theta') + A(\the
 
 ## The two cuts
 
-A test that rejects inside an interval has two cuts and perhaps two chances at the cuts. We need cuts that satisfy two equations. The next lemma finds them for every law of $T$, with or without atoms. It moves a window of a fixed width on the scale of probabilities.
+A test that rejects inside an interval has two cuts and perhaps two chances at the cuts. The next lemma finds cuts for two equations and every law of $T$, with or without atoms. It moves a window of a fixed width on the scale of probabilities.
 
 Let $T$ have the distribution function $F$, let $F(t-) = P(T < t)$, and let $Q(v) = \inf \{t : F(t) \ge v\}$ be its quantile function. If $V$ is uniform on $(0, 1)$, then $Q(V)$ has the law of $T$. For $0 < w < 1$ and $0 \le a \le 1 - w$ let $\psi_a(t)$ be the share of the interval $(F(t-), F(t))$ that lies in the window $(a, a + w)$. If $F(t-) = F(t)$, let $\psi_a(t) = 1$ for $F(t) \in (a, a + w)$ and $\psi_a(t) = 0$ otherwise.
 
@@ -71,7 +71,7 @@ is strictly convex. If $C_1 < C_2$, take $l = \frac{e^{-s C_1} - e^{-s C_2}}{e^{
 ::: example ex:umpt-bioequivalence (Two nearly equal tablets)
 Let $\bar X$ be the mean of $n$ independent values with the law $N(\theta, 1)$, and let $H_0$ be $\lvert \theta \rvert \ge 0.2$. By symmetry the test with the level $0.05$ rejects for $\lvert \bar X \rvert < c$, where $c$ solves
 $$ \Phi \big( \sqrt n \, (c - 0.2) \big) - \Phi \big( \sqrt n \, (-c - 0.2) \big) = 0.05 . $$
-For $n = 100$ we get $c = 0.0425$. The power at $\theta = 0$ is $0.329$. So this experiment proves the equality of two equal tablets only one time in three. For $n = 200$ the power is $0.764$, and for $n = 400$ it is $0.981$ (@fig:umpt-bioequivalence).
+For $n = 100$ we get $c = 0.0425$. The power at $\theta = 0$ is $0.329$. So this experiment succeeds for two equal tablets only one time in three. For $n = 200$ the power is $0.764$, and for $n = 400$ it is $0.981$ (@fig:umpt-bioequivalence).
 :::
 
 ::: figure fig:umpt-bioequivalence {fig=p7-umpt-bioequivalence width=0.8}

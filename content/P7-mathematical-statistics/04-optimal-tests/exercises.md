@@ -86,5 +86,5 @@ example {X ι : Type*} [Fintype X] [Fintype ι] (f₀ : X → ℝ) (f : ι → X
 ## Talk about it
 
 - **Teach a classmate.** Explain with @fig:umpt-slices why a test may treat the sum of two counts as fixed.
-- **Discuss.** A company shows that a new drug does not differ significantly from an old one. Is this proof that the two are equal?
-- **Project.** Take a table with four cells from a news report or a paper. Compute the three two-sided p-values and say which one was used.
+- **Discuss.** A new drug does not differ significantly from an old one. Does this show that the two are equal?
+- **Project.** Take a table with four cells from a news report or a paper. Compute the three two-sided p-values. Which one was used?

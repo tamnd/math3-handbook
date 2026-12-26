@@ -46,7 +46,7 @@ By part 1 of @thm:umpt-generalized it has the largest power at $\theta$ among al
 *Part 2.* Let $\psi(T)$ be a test as in @thm:umpt-equivalence with $E_{\theta_1} \psi = E_{\theta_2} \psi = 1 - \alpha$, and let $\phi^* = 1 - \psi(T)$. An unbiased test $\phi$ has $E_{\theta_1} \phi = E_{\theta_2} \phi = \alpha$ by continuity. So $1 - \phi$ has the chance $1 - \alpha$ at both points. By part 3 of that theorem $\psi$ has the smallest mean outside $[\theta_1, \theta_2]$ among such tests, so $\phi^*$ has the largest power there. A comparison with the constant test $\alpha$ gives a power of at least $\alpha$. On $[\theta_1, \theta_2]$ the test $\psi$ has at least the mean $1 - \alpha$ by part 2 of that theorem. So $\phi^*$ has the level $\alpha$.
 :::
 
-If the law of $T$ under $\theta_0$ is symmetric about a point $m$, then a symmetric test with the size $\alpha$ satisfies the second equation without further work: $T - m$ and $-(T - m)$ have the same law, so $E_{\theta_0} (T - m) \phi^* = 0$. For $n$ normal values with a known variance $\sigma^2$, the test that rejects for $\sqrt n \, \lvert \bar X - \theta_0 \rvert > z_{\alpha/2} \, \sigma$ is not UMP. It is UMPU: one test is best among all unbiased tests against all alternatives on both sides.
+If the law of $T$ under $\theta_0$ is symmetric about a point $m$, then a symmetric test with the size $\alpha$ satisfies the second equation without further work: $T - m$ and $-(T - m)$ have the same law, so $E_{\theta_0} (T - m) \phi^* = 0$. For $n$ normal values with a known variance $\sigma^2$, the test that rejects for $\sqrt n \, \lvert \bar X - \theta_0 \rvert > z_{\alpha/2} \, \sigma$ is not UMP. It is UMPU.
 
 ## Equal tails are not always right
 
@@ -55,7 +55,7 @@ If the law of $T$ is not symmetric, the usual rule to put $\frac{\alpha}{2}$ int
 ::: example ex:umpt-variance (A normal variance)
 Let $S/\sigma^2$ have the law $\chi^2_r$, and test $\sigma = \sigma_0$ against $\sigma \ne \sigma_0$. This is an exponential family with $T = S$ and the parameter $-\frac{1}{2 \sigma^2}$. Take $\sigma_0 = 1$, and let $f_r$ be the density of $\chi^2_r$. We have $s f_r(s) = r f_{r + 2}(s)$. So the equations @eq:umpt-two-sided for the cuts $C_1 < C_2$ say
 $$ P(C_1 < \chi^2_r < C_2) = P(C_1 < \chi^2_{r + 2} < C_2) = 1 - \alpha . $$ {#eq:umpt-variance-cuts}
-Since $f_{r + 2}$ has the antiderivative $F_r - 2 f_{r+2}$ with the distribution function $F_r$ of $\chi^2_r$, the first equality is the same as $C_1^{r/2} e^{-C_1/2} = C_2^{r/2} e^{-C_2/2}$. For $r = 9$ and $\alpha = 0.05$ the two methods give:
+The distribution functions satisfy $F_{r + 2} = F_r - 2 f_{r + 2}$, so the first equality is the same as $C_1^{r/2} e^{-C_1/2} = C_2^{r/2} e^{-C_2/2}$. For $r = 9$ and $\alpha = 0.05$ the two methods give:
 
 | Test | $C_1$ | $C_2$ | left tail | right tail |
 | --- | --- | --- | --- | --- |
