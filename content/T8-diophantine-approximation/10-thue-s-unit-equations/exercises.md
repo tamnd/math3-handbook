@@ -15,7 +15,7 @@ Check @thm:dsun-mason-stothers for $(t + 1)^2 - (t - 1)^2 = 4t$, and show that t
 :::
 
 ::: exercise exr:dsun-reducible {level=2}
-Prove the two exceptional cases of @prop:dsun-thue-condition in detail. For $F = cL^k$ with a linear form $L$, and for $F = cQ^k$ with an indefinite quadratic form $Q$ that is irreducible over $\mathbb{Q}$, find an $m \neq 0$ with infinitely many solutions. Give a reducible cubic form that takes some value infinitely often, and show that every such cubic form is a constant times the cube of a linear form.
+Prove the two exceptional cases of @prop:dsun-thue-condition in detail. For $F = cL^k$ with a linear form $L$, and for $F = cQ^k$ with an indefinite quadratic form $Q$ that is irreducible over $\mathbb{Q}$, find an $m \neq 0$ with infinitely many solutions. Give a reducible cubic form that takes some nonzero value infinitely often, and show that every such cubic form is a constant times the cube of a linear form.
 :::
 
 ::: exercise exr:dsun-catalan-small {level=2}

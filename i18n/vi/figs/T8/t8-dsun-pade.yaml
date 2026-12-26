@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsun-pade.py in Vietnamese.
+alt:
+  t8-dsun-pade: "Đồ thị với r từ 0 đến 12 trên trục ngang và các lũy thừa của mười trên trục đứng. Một dãy điểm, là các số a_r, đi lên gần như theo một đường thẳng đến khoảng 10^35. Dãy thứ hai, là các sai số, đi xuống theo một đường thẳng đến khoảng 10^-20."

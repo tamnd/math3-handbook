@@ -5153,6 +5153,95 @@
     en: [differential attack, differential attacks]
   home: C9/03-symmetric-encryption/07-symc-differential
   prerequisites: [block-cipher, s-box]
+# Chapter 4
+- id: message-authentication-code
+  term:
+    en: message authentication code
+    vi: mã xác thực thông điệp
+  forms:
+    en: [message authentication codes, MAC]
+  home: C9/04-hash-functions/01-hmsg-opening
+  prerequisites: [symmetric-cipher, efficient-adversary]
+- id: existential-unforgeability
+  term:
+    en: unforgeability under chosen messages
+    vi: tính không thể giả mạo dưới thông điệp được chọn
+  forms:
+    en: [existentially unforgeable, strongly unforgeable]
+  home: C9/04-hash-functions/01-hmsg-opening
+  prerequisites: [message-authentication-code, security-game, negligible-function]
+- id: polynomial-mac
+  term:
+    en: polynomial authentication code
+    vi: mã xác thực đa thức
+  forms:
+    en: [polynomial authentication codes]
+  home: C9/04-hash-functions/02-hmsg-carter-wegman
+  prerequisites: [finite-field, one-time-pad]
+- id: collision-resistance
+  term:
+    en: collision resistance
+    vi: tính kháng va chạm
+  forms:
+    en: [collision-resistant hash function, collision-resistant hash functions, collision-resistant]
+  home: C9/04-hash-functions/03-hmsg-collisions
+  prerequisites: [security-game, efficient-adversary, negligible-function]
+- id: birthday-attack
+  term:
+    en: birthday attack
+    vi: tấn công ngày sinh
+  forms:
+    en: [birthday attacks]
+  home: C9/04-hash-functions/03-hmsg-collisions
+  prerequisites: [collision-resistance, expectation]
+- id: merkle-damgard-construction
+  term:
+    en: Merkle-Damgård construction
+    vi: cấu trúc Merkle-Damgård
+  home: C9/04-hash-functions/04-hmsg-merkle-damgard
+  prerequisites: [collision-resistance]
+- id: length-extension-attack
+  term:
+    en: length extension attack
+    vi: tấn công mở rộng độ dài
+  forms:
+    en: [length extension attacks, length extension]
+  home: C9/04-hash-functions/04-hmsg-merkle-damgard
+  prerequisites: [merkle-damgard-construction, message-authentication-code]
+- id: hmac-code
+  term:
+    en: HMAC
+    vi: HMAC
+  home: C9/04-hash-functions/05-hmsg-hmac-sponge
+  prerequisites: [merkle-damgard-construction, message-authentication-code]
+- id: sponge-construction
+  term:
+    en: sponge construction
+    vi: cấu trúc bọt biển
+  forms:
+    en: [sponge, sponges]
+  home: C9/04-hash-functions/05-hmsg-hmac-sponge
+  prerequisites: [collision-resistance]
+- id: merkle-tree
+  term:
+    en: Merkle tree
+    vi: cây Merkle
+  forms:
+    en: [Merkle trees]
+  home: C9/04-hash-functions/06-hmsg-merkle-tree
+  prerequisites: [collision-resistance, rooted-tree]
+- id: random-oracle-model
+  term:
+    en: random oracle model
+    vi: mô hình tiên tri ngẫu nhiên
+  home: C9/04-hash-functions/07-hmsg-random-oracle
+  prerequisites: [security-reduction, collision-resistance]
+- id: authenticated-encryption
+  term:
+    en: authenticated encryption
+    vi: mã hóa có xác thực
+  home: C9/04-hash-functions/08-hmsg-authenticated
+  prerequisites: [existential-unforgeability, semantic-security]
 - id: averaging-principle
   term:
     en: averaging principle
