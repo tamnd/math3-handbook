@@ -2,4 +2,4 @@ title: The post-quantum standards
 budget: 28
 concepts: [post-quantum-cryptography, number-theoretic-transform, fujisaki-okamoto-transform, fiat-shamir-with-aborts, slh-dsa, few-time-signature, hybrid-key-exchange]
 figures: [c9-pqcs-timeline, c9-pqcs-ring, c9-pqcs-ntt, c9-pqcs-splitting, c9-pqcs-fo, c9-pqcs-aborts, c9-pqcs-hypertree, c9-pqcs-sizes]
-sources: [fips203, fips204, fips205, peikert2016, katzlindell2020, fujisakiokamoto2013, hhk2017, lyubashevsky2009, lyubashevsky2012, mceliece1978, shor1997, nistpqccriteria2026, nistpqctimeline2026, nistpqc2022, nistpqc2026, nistpqcprocess2026, nistir8413, nistir8545, nistir8610, nisthqc2025, perlner2025, sp800227, sp800230ipd, rfc10024, rfc8032, beullens2022, castryckdecru2023]
+sources: [fips203, fips204, fips205, nistir8240, peikert2016, katzlindell2020, fujisakiokamoto2013, hhk2017, lyubashevsky2009, lyubashevsky2012, mceliece1978, shor1997, nistpqccriteria2026, nistpqctimeline2026, nistpqc2022, nistpqc2026, nistpqcprocess2026, nistir8413, nistir8545, nistir8610, nisthqc2025, perlner2025, sp800227, sp800230ipd, rfc10024, rfc8032, beullens2022, castryckdecru2023]

@@ -8,7 +8,7 @@ McEliece proposed his scheme from Goppa codes in 1978, and his sample code alrea
 
 Lyubashevsky introduced signatures with aborts in 2009, with uniform boxes as in @thm:pqcs-aborts [@lyubashevsky2009]. In 2012 he gave the form with normal laws [@lyubashevsky2012]. FIPS 204 cites both papers as the source of its construction [@fips204].
 
-NIST called for proposals on 20 December 2016 and received 82 submissions [@nistpqctimeline2026]. It chose four schemes on 5 July 2022 [@nistpqc2022] and published FIPS 203, 204 and 205 on 13 August 2024. During the competition, Rainbow lost its key to an attack of a little over two days on a laptop [@nistir8413], and the isogeny scheme SIKE fell to the attack of Castryck and Decru [@castryckdecru2023].
+NIST called for proposals on 20 December 2016 [@nistpqctimeline2026] and received 82 submissions [@nistir8240]. It chose four schemes on 5 July 2022 [@nistpqc2022] and published FIPS 203, 204 and 205 on 13 August 2024. During the competition, Rainbow lost its key to an attack of a little over two days on a laptop [@nistir8413], and the isogeny scheme SIKE fell to the attack of Castryck and Decru [@castryckdecru2023].
 
 ## Where it goes
 

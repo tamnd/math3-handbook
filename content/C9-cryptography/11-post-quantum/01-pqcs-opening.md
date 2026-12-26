@@ -2,7 +2,7 @@
 title: Why now
 ---
 
-Every public-key scheme of Chapters 5 to 8 rests on one of two problems: to factor a large number, or to find a discrete logarithm in a group. Shor's algorithm solves both problems in polynomial time on a quantum computer of sufficient size [@shor1997]. @sec:rsac-factoring proves the classical half of the argument for factoring (@prop:rsac-order-factoring): the order of a random unit gives a factor. The quantum computer finds the order. Nobody knows when a machine of this size will exist, or if it will. Why, then, do keys change now?
+Chapters 5 to 8 built public-key schemes. Apart from the signatures made only from hash functions, each of them rests on one of two problems: to factor a large number, or to find a discrete logarithm in a group. Shor's algorithm solves both problems in polynomial time on a quantum computer of sufficient size [@shor1997]. @sec:rsac-factoring proves the classical half of the argument for factoring (@prop:rsac-order-factoring): the order of a random unit gives a factor. The quantum computer finds the order. Nobody knows when a machine of this size will exist, or if it will. Why, then, do keys change now?
 
 ## Record now, decrypt later
 
@@ -12,11 +12,11 @@ Three numbers decide whether there is a problem. Let $x$ be the number of years 
 
 **Post-quantum cryptography** is the study of public-key schemes that run on ordinary computers and that are believed to resist adversaries with quantum computers. The schemes are classical. Only the adversary is quantum. Their security rests on problems for which no efficient quantum algorithm is known: short vectors in lattices, the decoding of random linear codes, and the inversion and collisions of hash functions.
 
-Symmetric schemes need less change. NIST expects its standards for block ciphers and hash functions to keep significant resistance against quantum attacks. The known quantum method of key search needs a long serial computation, and it loses most of its gain when it is split into parallel parts. So NIST measures the strength of the new public-key schemes by the cost of attacks on AES and SHA-2 [@nistpqccriteria2026].
+Symmetric schemes need less change. NIST expects its standards for block ciphers and hash functions to keep significant resistance against quantum attacks. The known quantum method for this is Grover's algorithm. It is a generic search: it finds one of $N$ candidates in a number of steps of the order of $\sqrt{N}$, whatever the test of a candidate is. But it needs a long serial computation, and it loses most of its gain when it is split into parallel parts. So NIST measures the strength of the new public-key schemes by the cost of attacks on AES and SHA-2 [@nistpqccriteria2026].
 
 ## The competition of NIST
 
-In December 2016 NIST asked the world for public-key schemes of this sort, and by the deadline of 30 November 2017 it had 82 submissions [@nistpqctimeline2026]. Anyone could attack the candidates. @fig:pqcs-timeline in the opening of the chapter shows the rounds. Round 1 accepted 69 schemes in December 2017. Round 2 kept 26 in January 2019. Round 3 kept 7 finalists and 8 alternates in July 2020. On 5 July 2022 NIST chose four schemes: CRYSTALS-Kyber for key encapsulation, and CRYSTALS-Dilithium, Falcon and SPHINCS+ for signatures [@nistpqc2022]. Drafts of three standards followed on 24 August 2023, and the final standards on 13 August 2024.
+In December 2016 NIST asked the world for public-key schemes of this sort, and by the deadline of 30 November 2017 it had 82 submissions [@nistir8240]. Anyone could attack the candidates. @fig:pqcs-timeline in the opening of the chapter shows the rounds. Round 1 accepted 69 schemes in December 2017. Round 2 kept 26 in January 2019. Round 3 kept 7 finalists and 8 alternates in July 2020. On 5 July 2022 NIST chose four schemes: CRYSTALS-Kyber for key encapsulation, and CRYSTALS-Dilithium, Falcon and SPHINCS+ for signatures [@nistpqc2022]. Drafts of three standards followed on 24 August 2023, and the final standards on 13 August 2024.
 
 | Standard | Name | Purpose | Hard problem | From |
 | --- | --- | --- | --- | --- |

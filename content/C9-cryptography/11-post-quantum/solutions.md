@@ -121,7 +121,7 @@ For 128f: $n = 16$ and $\mathrm{len} = 35$, so $(1 + 33 \cdot 7 + 66 + 22 \cdot 
 1. Fix $i$ and the new number $b_i$. Each of the $r$ earlier numbers of tree $i$ differs from $b_i$ with the probability $1 - 1/t$, independently. So $b_i$ was shown with the probability $1 - (1 - 1/t)^r$. All the numbers are independent, so the $k$ trees give the product $p_r$.
 2. By Bernoulli's inequality, $(1 - 1/t)^r \ge 1 - r/t$. So $1 - (1 - 1/t)^r \le r/t$, and $p_r \le (r/t)^k$.
 3. Here $t = 4096$. A program gives $\log_2 p_{175} = -64.11$ and $\log_2 p_{176} = -64.00$, a little above $-64$, so the first answer is $r = 176$. It also gives $\log_2 p_{12410} = -1.00007$ and $\log_2 p_{12411} = -0.9998$, so the second answer is $r = 12411$. The bound of part 2 is close for small $r$, as $\log_2 p_8 = -126.02$ shows.
-4. Each try wins with the probability $p_8$. By the union bound, $2^{64}$ tries win with the probability at most $2^{64} p_8 \le 2^{64} \cdot 2^{-126} = 2^{-62}$. A FORS key of SLH-DSA is used about twice on the mean, far below these numbers of signatures.
+4. Each try wins with the probability $p_8$. By the union bound, $2^{64}$ tries win with the probability at most $2^{64} p_8 \le 2^{64} \cdot 2^{-126} = 2^{-62}$. A FORS key of SLH-DSA is used at most about twice on the mean, far below these numbers of signatures.
 :::
 
 ::: solution exr:pqcs-hybrid-oracle

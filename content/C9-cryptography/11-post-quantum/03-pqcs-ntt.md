@@ -78,7 +78,7 @@ $$ X^{256} + 1 = \prod_{i=0}^{127} \big( X^2 - 17^{2 \, \mathrm{BitRev}_7(i) + 1
 and the 128 factors are distinct and irreducible.
 :::
 
-The proof is @exr:pqcs-kyber-split. It uses the tree of @alg:pqcs-ntt with $\zeta = 17$ in place of $\psi$, which stops at depth 7 because the next exponent would be odd. The repeated squares of 17 modulo 3329 are
+The proof is @exr:pqcs-kyber-split. The factors come from the halving steps of @alg:pqcs-ntt, with the constants $17^{\mathrm{BitRev}_7(k)}$. The tree stops at depth 7, where the factors are $X^2 - 17^e$ with $e$ odd. A square root of $17^e$ would have order 512, and 3329 has no element of this order. The repeated squares of 17 modulo 3329 are
 $$ 17, \ 289, \ 296, \ 1062, \ 2642, \ 2580, \ 1729, \ 3328 , $$
 so $17^{128} = 3328 = -1$ and $17^{256} = 1$. The order of 17 divides 256 and does not divide 128, so it is 256. @thm:cycl-mod-q predicts the number of factors at once. $X^{256} + 1$ is $\Phi_{512}$, $3329 \equiv 257 \pmod{512}$, and $257^2 = 66049 = 129 \cdot 512 + 1$. So 3329 has order 2 modulo 512, and $\Phi_{512}$ is a product of $256/2 = 128$ irreducible factors of degree 2. @fig:pqcs-splitting shows the tree.
 
