@@ -18,9 +18,9 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-Noise enters most models of things that change in time: the price of a stock, the position of a particle in a fluid, the size of a population, the error of a filter, the state of a machine that is steered. A model of this kind is a differential equation with a Brownian motion in it. Its solution has no derivative, so the calculus of N1 does not apply to it. This book gives the calculus that does apply, and it proves when such an equation has a solution and how the solution behaves.
+Noise enters most models of things that change in time. Examples are the price of a stock, the position of a particle in a fluid, the size of a population, the error of a filter and the state of a machine that is steered. A model of this kind is a differential equation with a Brownian motion in it. Its solution has no derivative, so the calculus of N1 does not apply to it. This book gives the calculus that does apply, and it proves when such an equation has a solution and how the solution behaves.
 
-The same calculus connects probability with partial differential equations. A mean over paths of a diffusion solves a parabolic equation, the price of an option solves the equation of Black and Scholes, and the value of a control problem solves the equation of Hamilton, Jacobi and Bellman. A program can compute such a mean by simulation where no formula is known, and the equation can tell the program what to compute.
+The same calculus connects probability with partial differential equations. A mean over paths of a diffusion solves a parabolic equation. The price of an option solves the equation of Black and Scholes, and the value of a control problem solves the equation of Hamilton, Jacobi and Bellman. A program can compute such a mean by simulation where no formula is known, and the equation can tell the program what to compute.
 
 When you finish the book, you can:
 
@@ -40,7 +40,7 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the first year of a graduate program who have finished P4 Stochastic Processes and N7 Functional Analysis. It is also for adults who learn on their own. Five later volumes use it: the planned volume P11 Stochastic PDE, the planned volume P12 Schramm-Loewner Evolution and Liouville Quantum Gravity, the planned volume C22 Mathematical Finance, the planned volume C36 Mathematics of Evolution and the planned volume N35 Mean Field Games.
+The book is for students in the first year of a graduate program who have finished P4 Stochastic Processes and N7 Functional Analysis. It is also for adults who learn on their own. Five later volumes use it. Three of them are the planned volume P11 Stochastic PDE, the planned volume P12 Schramm-Loewner Evolution and Liouville Quantum Gravity and the planned volume C22 Mathematical Finance. The other two are the planned volume C36 Mathematics of Evolution and the planned volume N35 Mean Field Games.
 
 You do not need N4 Ordinary Differential Equations, N9 Partial Differential Equations or any finance: the facts on equations that the proofs use are proved in this book. You need these parts of earlier books.
 
@@ -67,7 +67,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need a book of their own. Five of them are the theorem of Stroock and Varadhan on the martingale problem, the principle of dynamic programming, the comparison principle for viscosity solutions, the theorem of Hille and Yosida, and the theorem of Delbaen and Schachermayer. The text marks each of them with the word "stated" and names its source. No result with a full proof rests on such a theorem. A few results do rest on one, for example the derivation of the equation of Hamilton, Jacobi and Bellman in Section 10.3. Each of these names the stated theorem in its first words.
+Some theorems are stated without proof, because their proofs need a book of their own. Five of them are the theorem of Stroock and Varadhan on the martingale problem, the principle of dynamic programming and the comparison principle for viscosity solutions. The other two are the theorem of Hille and Yosida and the theorem of Delbaen and Schachermayer. The text marks each of them with the word "stated" and names its source. No result with a full proof rests on such a theorem. A few results do rest on one, for example the derivation of the equation of Hamilton, Jacobi and Bellman in Section 10.3. Each of these names the stated theorem in its first words.
 
 Chapters 5, 7, 10, 11 and 12 end with a section whose title starts with "Link". It shows where the chapter meets C1 Numerical Analysis, P2 Statistics, N9 Partial Differential Equations, C4 Optimization and N12 Spectral Theory. No later section of this book uses a Link section.
 
@@ -95,7 +95,7 @@ A Brownian motion is $B$, and $W$ is a second one where two of them meet. A cont
 
 An equation $dX_t = b(X_t)\, dt + \sigma(X_t)\, dB_t$ has the drift $b$, the diffusion coefficient $\sigma$ and the diffusion matrix $a = \sigma\sigma^\top$. In Chapters 5, 6 and 12 the letter $\sigma$ is the coefficient, and stopping times are $\tau$ and $\rho$. The generator is $\mathcal{L}$, the transition semigroup is $P_t$, and $\mathbb{P}_x$ and $\mathbb{E}_x$ are the law and the mean for the start at $x$. A second probability measure is $\mathbb{Q}$. The local time at $a$ is $L^a_t$, and $\operatorname{sgn}(x)$ is $-1$ for $x \le 0$ and $1$ for $x > 0$. A function in $C^{1,2}$ has one continuous derivative in $t$ and two in $x$. The standard normal distribution function is $\Phi$ and its density is $\varphi$, as in P3.
 
-In Chapter 11, $S_t$ is the price of a stock, $r$ the interest rate, $\mu$ the rate of return and $\sigma$ the volatility, and $\Delta$, $\Gamma$, $\nu$ and $\Theta$ are the Greeks; $\Delta$ is never the Laplacian there. A reference such as "P4, Section 12.6" points to a section of P4.
+In Chapter 11, $S_t$ is the price of a stock, $r$ the interest rate, $\mu$ the rate of return and $\sigma$ the volatility. There $\Delta$, $\Gamma$, $\nu$ and $\Theta$ are the Greeks, and $\Delta$ is never the Laplacian. A reference such as "P4, Section 12.6" points to a section of P4.
 
 ## The four parts
 
@@ -112,8 +112,8 @@ Part IV, Chapters 10 to 12, is on control, finance and the milestone. Chapter 10
 You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:p6-chapter-graph checks this section by section. Some sections also state a result from outside the path, or name one to compare. The statement is enough there. The page Where to go next also names sections beyond these paths, and planned volumes with no path here, such as C36; read those sections after the path.
 
 - The milestone: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.4, 5.2, 5.3 and 12.2 to 12.4.
-- A course of one semester: Chapters 1, 2 and 3, and Sections 4.1 to 4.5, 5.1 to 5.6, 7.1 to 7.4, 8.1 to 8.3 and 12.1 to 12.4.
-- The path to the planned volume C22 Mathematical Finance: Sections 1.1 to 1.7, Chapters 2 and 3, Sections 4.1, 4.2, 4.5, 5.1 to 5.6, 7.1 to 7.4, 7.7, 8.1 to 8.3 and 10.1 to 10.7, and Chapter 11.
-- Diffusions and equations, for the planned volume P11 Stochastic PDE and for readers of N9: Sections 1.2 to 1.7 and 2.2 to 2.5, Chapter 3, Sections 4.2, 4.5, 5.2 to 5.5 and 5.9, and Chapters 6 and 12.
-- The path to the planned volume P12 Schramm-Loewner Evolution and Liouville Quantum Gravity: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.6, 4.1 to 4.5, 5.2, 6.2, 6.3 and 6.8, and Chapter 9.
-- The path to the planned volume N35 Mean Field Games: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.5, 5.2, 5.3 and 5.6, Chapter 10, and Sections 12.2 to 12.4.
+- A course of one semester: Chapters 1, 2 and 3, and Sections 4.1 to 4.5 and 5.1 to 5.6. Then Sections 7.1 to 7.4, 8.1 to 8.3 and 12.1 to 12.4.
+- The path to the planned volume C22 Mathematical Finance: Sections 1.1 to 1.7, Chapters 2 and 3, and Sections 4.1, 4.2, 4.5 and 5.1 to 5.6. Then Sections 7.1 to 7.4, 7.7, 8.1 to 8.3 and 10.1 to 10.7, and Chapter 11.
+- Diffusions and equations, for the planned volume P11 Stochastic PDE and for readers of N9: Sections 1.2 to 1.7 and 2.2 to 2.5, and Chapter 3. Then Sections 4.2, 4.5, 5.2 to 5.5 and 5.9, and Chapters 6 and 12.
+- The path to the planned volume P12 Schramm-Loewner Evolution and Liouville Quantum Gravity: Sections 1.2 to 1.7, 2.2 to 2.5 and 3.2 to 3.6. Then Sections 4.1 to 4.5, 5.2, 6.2, 6.3 and 6.8, and Chapter 9.
+- The path to the planned volume N35 Mean Field Games: Sections 1.2 to 1.7, 2.2 to 2.5 and 3.2 to 3.5. Then Sections 5.2, 5.3 and 5.6, Chapter 10, and Sections 12.2 to 12.4.
