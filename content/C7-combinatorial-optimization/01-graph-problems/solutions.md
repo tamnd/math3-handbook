@@ -68,7 +68,7 @@ $$
 :::
 
 ::: solution exr:gopt-independent
-$E$ is the set of the vertices. A set $F$ is feasible if no edge has both ends in $F$. Each cost is 1, and the goal is a maximum. The size of the instance is the size of the graph, which is the list of the $n$ vertices and a list of $m$ pairs of them, plus a constant number of bits for each cost. The family is never empty, since $\emptyset$ is an independent set.
+$E$ is the set of the vertices. A set $F$ is feasible if no edge has both ends in $F$. Each cost is 1, and the goal is a maximum. The graph is the list of the $n$ vertices and a list of $m$ pairs of them. The size of the instance is the size of the graph plus a constant number of bits for each cost. The family is never empty, since $\emptyset$ is an independent set.
 :::
 
 ::: solution exr:gopt-half-matching
