@@ -6,7 +6,7 @@ Four friends live on a long street, at the numbers $0$, $1$, $4$ and $6$. You wa
 
 ## The weak form
 
-In @thm:yon-lemma an element $u \in F(a)$ gives the transformation $\operatorname{Hom}(a, b) \to F(b)$, $f \mapsto F(f)(u)$. In @eq:enrc-action we have written $f \cdot u$ for this in the enriched setting.
+In the covariant Yoneda lemma (@cor:yon-covariant) an element $u \in F(a)$ gives the transformation $\operatorname{Hom}(a, b) \to F(b)$, $f \mapsto F(f)(u)$. In @eq:enrc-action we have written $f \cdot u$ for this in the enriched setting.
 
 ::: theorem thm:enrc-weak-yoneda (Weak Yoneda lemma)
 Let $\mathcal{V}$ be a closed monoidal category, $\mathcal{A}$ a $\mathcal{V}$-category, $a$ an object of $\mathcal{A}$ and $F \colon \mathcal{A} \to \mathcal{V}$ a $\mathcal{V}$-functor. The map $\theta \mapsto \theta_a^\flat \circ j_a$ is a bijection from the $\mathcal{V}$-natural transformations $\mathcal{A}(a, -) \Rightarrow F$ to the morphisms $I \to F(a)$. Its inverse sends $u$ to the transformation with $\theta_b^\flat = 1_{\mathcal{A}(a, b)} \cdot u \colon \mathcal{A}(a, b) \to F(b)$.
@@ -46,7 +46,7 @@ which is @eq:enrc-equivariant-shape. The morphism of this $\theta$ is $(1 \cdot 
 For part 2, @prop:enrc-functor-category says that $v \mapsto (\omega_b \circ v)_b$ is a natural bijection from $\mathcal{V}(X, [\mathcal{A}, \mathcal{V}](\mathcal{A}(a, -), F))$ to the transformations of shape $X$. Together with part 1 the map $v \mapsto \omega_a^\flat \circ (1 \otimes j_a) \circ v$ is a bijection onto $\mathcal{V}(X, F(a))$ for each $X$. By @cor:yon-iso the morphism is an isomorphism.
 :::
 
-For $F = \mathcal{A}(b, -)$ and with $\mathcal{A}^{\mathrm{op}}$ in place of $\mathcal{A}$ (@prop:enrc-opposite) the isomorphism becomes
+For $F = \mathcal{A}(b, -)$ and with $\mathcal{A}^{\mathrm{op}}$ in place of $\mathcal{A}$ (@prop:enrc-opposite) the isomorphism of part 2 becomes
 $$ [\mathcal{A}^{\mathrm{op}}, \mathcal{V}](\mathcal{A}(-, a), \mathcal{A}(-, b)) \cong \mathcal{A}(a, b) . $$ {#eq:enrc-embedding}
 
 ## Distances to all points
@@ -75,7 +75,7 @@ The points $p = 0, 1, 4, 6$ of the line, each shown by its function $z \mapsto d
 Let $X = \{0, 1, 4, 6\}$ with $|x - y|$ and take $x = 1$, $y = 6$. The terms of @eq:enrc-kuratowski for $z = 0, 1, 4, 6$ are $(6 - 1)^+ = 5$, $(5 - 0)^+ = 5$, $(2 - 3)^+ = 0$ and $(0 - 5)^+ = 0$. The supremum $5$ is attained at $z = 0$ and $z = 1$.
 :::
 
-Kuratowski used the functions $d(-, x)$ in 1935 to put a metric space into a space of functions with the uniform distance [@kuratowski1935].
+Kuratowski used the functions $d(-, x)$ in 1935 to put each bounded metric space into a normed space of functions with the uniform distance [@kuratowski1935].
 
 ::: check chk:enrc-yoneda
 1. State @thm:enrc-weak-yoneda for truth values. Which statement about preorders is it?

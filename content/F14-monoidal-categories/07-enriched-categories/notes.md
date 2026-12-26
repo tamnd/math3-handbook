@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Mac Lane spoke for the study of enriched categories in lectures in 1963, which appeared in 1965. Linton, Kelly and Bénabou made first steps, and in 1966 Eilenberg and Kelly published a long article with the basic notions and the change of base [@eilenbergkelly1966]. This is the account that Kelly gives in the introduction of his book [@kelly1982].
+Mac Lane spoke for the study of enriched categories in lectures in 1963, which appeared in 1965. Linton and Kelly made early attempts, Bénabou went further, and in 1966 Eilenberg and Kelly published a long article with the basic notions and the change of base [@eilenbergkelly1966]. This is the account that Kelly gives in the introduction of his book [@kelly1982].
 
 Lawvere wrote in 2002 that he saw the analogy between the triangle inequality and composition in 1967, during a lecture of Swan. His paper of 1973 has the metric spaces as enriched categories and completeness by adjoint pairs [@lawvere1973].
 
