@@ -1,0 +1,11 @@
+# The labels of figs/F9/f9-fpax-opening.py in Vietnamese.
+'type theory': 'lý thuyết kiểu'
+'types, terms, a checker': 'kiểu, hạng thức, chương trình kiểm tra'
+'models': 'các mô hình'
+'trees with an equality, trees with Boolean values': 'cây với một đẳng thức, cây với giá trị Boole'
+'proofs in ZFC': 'chứng minh trong ZFC'
+'formulas, axioms and derivations as data': 'công thức, tiên đề và phép suy dẫn như dữ liệu'
+'builds': 'dựng'
+'soundness': 'tính đúng đắn'
+alt:
+  f9-fpax-opening: "Ba hộp rộng, hộp này ở trên hộp kia. Hộp dưới cùng có chữ “lý thuyết kiểu”, và bên dưới là “kiểu, hạng thức, chương trình kiểm tra”. Hộp ở giữa có chữ “các mô hình”, và bên dưới là “cây với một đẳng thức, cây với giá trị Boole”. Hộp trên cùng có chữ “chứng minh trong ZFC”, và bên dưới là “công thức, tiên đề và phép suy dẫn như dữ liệu”. Một mũi tên đi từ hộp dưới cùng đến hộp ở giữa, với chữ “dựng”. Một mũi tên đi từ hộp trên cùng xuống hộp ở giữa, với chữ “tính đúng đắn”. Ở bên phải, một mũi tên dài đi từ hộp dưới cùng đến hộp trên cùng, cũng với chữ “dựng”."
