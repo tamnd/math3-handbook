@@ -40,7 +40,7 @@ By @ex:shrp-members the function is in $\mathrm{\#P}$. By @thm:shrp-sharp-sat it
 For $x_1 \vee x_2 \vee x_3$ we have $m = 1$ and $N = 10$. An entry $1023$ needs $19$ new vertices, so $M''$ has $19 + 3 \cdot (3 \cdot 19 + 6) = 208$ rows. Its permanent has $58$ binary digits. The last ten are $0111000000$, which is $448 = 64 \cdot 7$.
 :::
 
-This reduction is not parsimonious, since other digits stand before the count $s$. If there were a parsimonious reduction from $\mathrm{\#3SAT}$ to the permanent of matrices with entries $0$ and $1$, then $\mathrm{P} = \mathrm{NP}$: a formula would be satisfiable exactly if a bipartite graph has a perfect matching, and this is decided in polynomial time.
+This reduction is not parsimonious, since other digits stand before the count $s$. Let there be a parsimonious reduction from $\mathrm{\#3SAT}$ to the permanent of matrices with entries $0$ and $1$. Then a formula is satisfiable exactly if a bipartite graph has a perfect matching. This is decided in polynomial time, so $\mathrm{P} = \mathrm{NP}$ would follow.
 
 ## A random line
 
@@ -90,7 +90,7 @@ where $M_{1j}$ is $M$ without the row $1$ and the column $j$. This follows from 
 
 For two rows a permanent becomes a determinant if we change one sign, and @ex:shrp-no-signs shows that signs are not enough for three rows. We may take a larger matrix, whose entries are polynomials of degree at most $1$ in the entries $x_{ij}$, and ask for the least number of rows for which its determinant is $\operatorname{perm}(x_{ij})$. If this number were at most a polynomial in $n$, and the matrices were computable in polynomial time, then $\mathrm{P} = \mathrm{NP}$ would follow.
 
-Three preprints of 2026 claim such bounds. None of them is refereed, and nothing in this book rests on them. The first, dated September 24, claims that over the complex numbers a determinant that equals the permanent of an $n \times n$ matrix needs at least a constant times $n^3$ rows, also if it only approximates the permanent [@openai2026aq]. The other two are dated November 24 and speak about circuits with the gates $+$ and $\times$. One claims that Valiant's classes $\mathrm{VP}$ and $\mathrm{VNP}$, which are models of $\mathrm{P}$ and $\mathrm{\#P}$ for polynomials [@valiant1979a], are different over every field [@openai2026as]. The other claims a lower bound for the circuits of the permanent that is larger than each polynomial, over fields of a characteristic other than $2$ [@openai2026ap].
+Three preprints of 2026 claim such bounds. None of them is refereed, and nothing in this book rests on them. The first, dated September 24, is about determinants over the complex numbers that equal the permanent of an $n \times n$ matrix or only approximate it. It claims that they need at least a constant times $n^3$ rows [@openai2026aq]. The other two are dated November 24 and speak about circuits with the gates $+$ and $\times$. One claims that Valiant's classes $\mathrm{VP}$ and $\mathrm{VNP}$, which are models of $\mathrm{P}$ and $\mathrm{\#P}$ for polynomials [@valiant1979a], are different over every field [@openai2026as]. The other claims a lower bound for the circuits of the permanent that is larger than each polynomial, over fields of a characteristic other than $2$ [@openai2026ap].
 
 ::: check chk:shrp-zero-one
 1. Draw the chain for the weight $w = 5$. How many new vertices does it have? Count the ways from $u$ to $v$.

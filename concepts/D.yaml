@@ -6769,8 +6769,8 @@
   prerequisites: [determinant]
 - id: sharp-p-class
   term:
-    en: class #P
-    vi: lớp #P
+    en: "class #P"
+    vi: "lớp #P"
   home: D14/07-counting-complexity/02-shrp-class
   prerequisites: [complexity-class-np]
 - id: parsimonious-reduction

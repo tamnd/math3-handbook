@@ -67,7 +67,7 @@ $$ \operatorname{perm} X = \operatorname{perm} \begin{pmatrix} 1 & -1 & -1 \\ 1 
 ## Exercises
 
 ::: solution exr:shrp-three-rows
-Expand along the first row: the permanent is $1 \cdot (1 \cdot 1 + 1 \cdot 2) + 2 \cdot (3 \cdot 1 + 1 \cdot 0) = 3 + 6 = 9$, and the determinant is $1 \cdot (1 - 2) - 2 \cdot (3 - 0) = -7$. The covers are: all three loops with the weight $1 \cdot 1 \cdot 1 = 1$; the loop at $1$ and the cycle through $2$ and $3$ with $1 \cdot 1 \cdot 2 = 2$; the loop at $3$ and the cycle through $1$ and $2$ with $1 \cdot 2 \cdot 3 = 6$. The sum is $9$. There is no arc from $1$ to $3$ or from $3$ to $1$, so no cycle goes through all three vertices.
+Expand along the first row: the permanent is $1 \cdot (1 \cdot 1 + 1 \cdot 2) + 2 \cdot (3 \cdot 1 + 1 \cdot 0) = 3 + 6 = 9$, and the determinant is $1 \cdot (1 - 2) - 2 \cdot (3 - 0) = -7$. There are three covers. The three loops have the weight $1$. The loop at $1$ and the cycle through $2$ and $3$ have $1 \cdot 1 \cdot 2 = 2$. The loop at $3$ and the cycle through $1$ and $2$ have $1 \cdot 2 \cdot 3 = 6$. The sum is $9$. There is no arc from $1$ to $3$ or from $3$ to $1$, so no cycle goes through all three vertices.
 :::
 
 ::: solution exr:shrp-board
@@ -141,7 +141,7 @@ The function is in $\mathrm{\#P}$. Let $\Gamma$ be a graph. Take a variable $x_v
 :::
 
 ::: solution exr:shrp-boxes
-The union consists of unit cubes $[c_1, c_1 + 1] \times \dots \times [c_d, c_d + 1]$ with integers $c_j$, and its volume is their number $s$. Let $S_i$ be the set of the unit cubes in the box number $i$. The number $|S_i| = \prod_j (b_j - a_j)$ has polynomially many digits. The pair number $z$ of the set $U$ of the pairs $(i, c)$ with $c \in S_i$ is found as in the proof of @thm:shrp-karp-luby: subtract sizes to find $i$, and then divide by $b_1 - a_1$, $b_2 - a_2$ and so on. The remainders are the numbers $c_j - a_j$. The sample is a hit if no box before $i$ contains the cube. The rest of the proof is the same, with $8 m e^2$ samples.
+The union consists of unit cubes $[c_1, c_1 + 1] \times \dots \times [c_d, c_d + 1]$ with integers $c_j$, and its volume is their number $s$. Let $S_i$ be the set of the unit cubes in the box number $i$. The number $|S_i| = \prod_j (b_j - a_j)$ has polynomially many digits. The pair number $z$ of the set $U$ of the pairs $(i, c)$ with $c \in S_i$ is found as in the proof of @thm:shrp-karp-luby. Subtract sizes to find $i$, and then divide by $b_1 - a_1$, $b_2 - a_2$ and so on. The remainders are the numbers $c_j - a_j$. The sample is a hit if no box before $i$ contains the cube. The rest of the proof is the same, with $8 m e^2$ samples.
 
 The union can be a tiny part of the large box. The boxes $[0, 1]^d$ and $[1, 2]^d$ have together the volume $2$, and the box $[0, 2]^d$ around them has the volume $2^d$.
 :::
@@ -153,7 +153,7 @@ Now the machine finds the satisfying assignment number $z$ in the order of the w
 :::
 
 ::: solution exr:shrp-independent-sets
-*Part 1.* A matching of the new graph consists of a matching of $\Gamma$ with $i$ edges, and of a choice for each of the $n - i$ vertices of the first side that are still free: one of its $k$ new neighbours, or none. So the number is $\sum_{i=0}^{n} m_i (k+1)^{n-i}$.
+*Part 1.* A matching of the new graph consists of a matching of $\Gamma$ with $i$ edges, and of a choice for each of the $n - i$ vertices of the first side that are still free. This choice is one of the $k$ new neighbours, or none. So the number is $\sum_{i=0}^{n} m_i (k+1)^{n-i}$.
 
 *Part 2.* This is a polynomial in $k + 1$ of degree at most $n$ with the coefficients $m_i$. Its values for $k = 0, \dots, n$ determine it. A machine solves the linear equations for the coefficients in polynomial time, and $m_n$ is the number of perfect matchings. By @thm:shrp-zero-one the number of all matchings of a bipartite graph is #P-hard.
 

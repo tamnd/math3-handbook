@@ -7,7 +7,7 @@ For some counting problems random samples replace the oracle of the last section
 ## Approximation schemes
 
 ::: definition def:shrp-fpras (Approximation scheme for a count) {lean="none: Mathlib has no class of counting functions and no probabilistic machines in polynomial time"}
-Let $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$. A [[approximation-scheme-counting|**fully polynomial randomized approximation scheme**]] for $f$ is a probabilistic machine that gets a word $x$ and a word $1^e$ with $e \geq 1$, works in time polynomial in $|x| + e$, and computes a rational number $F$ such that $|F - f(x)| \leq \frac1e \, f(x)$ with probability at least $\frac34$.
+Let $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$. A [[approximation-scheme-counting|**fully polynomial randomized approximation scheme**]] for $f$ is a probabilistic machine that gets a word $x$ and a word $1^e$ with $e \geq 1$. It works in time polynomial in $|x| + e$, and it computes a rational number $F$ such that $|F - f(x)| \leq \frac1e \, f(x)$ with probability at least $\frac34$.
 :::
 
 The number $e$ is written in unary. The probability $\frac34$ becomes $1 - 2^{-k}$ if we take the median of $O(k)$ independent results. For $f(x) = 0$ the scheme must answer $0$ with probability at least $\frac34$. This has a price.
@@ -39,7 +39,7 @@ The number of satisfying assignments of a formula in disjunctive normal form has
 $$ U = \{ (i, a) : 1 \leq i \leq m , \ a \in S_i \} , \qquad V = \{ (i, a) \in U : a \notin S_1 \cup \dots \cup S_{i-1} \} . $$
 Each satisfying assignment $a$ is in exactly one pair of $V$, the pair with its first term. So $|V| = |S_1 \cup \dots \cup S_m| = s$ is the number that we want. Also $|U| = \sum_i |S_i| \leq m s$, because each $S_i$ has at most $s$ elements.
 
-*A sample.* Let $2^L$ be the least power of $2$ with $2^L \geq |U|$. A machine that tosses $L$ fair coins gets a uniform number $z \in \{0, \dots, 2^L - 1\}$. If $z \geq |U|$, the sample is no hit. If $z < |U|$, the machine takes the pair number $z$ of $U$ in the order of the terms: it subtracts $|S_1|, |S_2|, \dots$ from $z$ as long as possible, and the binary digits of the rest are the values of the free variables. The sample is a *hit* if the pair is in $V$. So a hit has the probability $\rho = s \, 2^{-L}$. Since $2^L < 2 |U|$, we have
+*A sample.* Let $2^L$ be the least power of $2$ with $2^L \geq |U|$. A machine that tosses $L$ fair coins gets a uniform number $z \in \{0, \dots, 2^L - 1\}$. If $z \geq |U|$, the sample is no hit. If $z < |U|$, the machine takes the pair number $z$ of $U$ in the order of the terms. It subtracts $|S_1|, |S_2|, \dots$ from $z$ as long as possible, and the binary digits of the rest are the values of the free variables. The sample is a *hit* if the pair is in $V$. So a hit has the probability $\rho = s \, 2^{-L}$. Since $2^L < 2 |U|$, we have
 $$ \rho \geq \frac{s}{2 |U|} \geq \frac{1}{2m} . $$ {#eq:shrp-hits}
 
 *The error.* Take $t = 8 m e^2$ independent samples with $H$ hits, and let $F = 2^L H / t$. The mean of $F$ is $2^L \rho = s$, and

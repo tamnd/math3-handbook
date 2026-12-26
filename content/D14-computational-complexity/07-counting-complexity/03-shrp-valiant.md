@@ -97,7 +97,7 @@ Let $G$ be the graph $G_0$ after all $3m$ replacements. We call an arc of $G$ an
 $$ \prod_{j=1}^{3m} \operatorname{perm} X(O_j; I_j) , $$
 where a factor with $|O_j| \neq |I_j|$ is $0$. By the table this is $0$ if at least one junction is not used in the way of $e$ or of $f$. Otherwise it is $4^{3m}$.
 
-The sets $E$ of the second kind correspond one to one to the covers of $G_0$ that contain exactly one arc of each pair: put $e$ in the place of $u \to 1$ and $4 \to u'$, and $f$ in the place of $v \to 4$ and $1 \to v'$. By @lem:shrp-good-covers there are $s$ of them. So the total weight of all cycle covers of $G$ is $4^{3m} s$. By @prop:shrp-covers this is the permanent of the matrix $M_\varphi$ of $G$.
+The sets $E$ of the second kind correspond one to one to the covers of $G_0$ that contain exactly one arc of each pair. Put $e$ in the place of $u \to 1$ and $4 \to u'$, and $f$ in the place of $v \to 4$ and $1 \to v'$. By @lem:shrp-good-covers there are $s$ of them. So the total weight of all cycle covers of $G$ is $4^{3m} s$. By @prop:shrp-covers this is the permanent of the matrix $M_\varphi$ of $G$.
 
 *Size.* There are $4 \cdot 3m$ vertices in junctions and $4m$ in clause graphs. A variable graph has $1 + \max(p - 1, 0) + \max(q - 1, 0) \leq 1 + p + q$ vertices. The sum of $p + q$ over all variables is $3m$, so $G$ has at most $12m + 4m + 3m + n = 19m + n$ vertices.
 
