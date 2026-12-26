@@ -803,6 +803,8 @@ symbols:
         meaning: 'the group of the eigenvalues of an ergodic system'
       - scope: T8
         meaning: 'a lattice in R^n; in Chapter 6, a linear form in logarithms'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the lattice of the pairs (a, b) with a + b\lambda \equiv 0 \pmod n'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -1263,6 +1265,8 @@ symbols:
         meaning: 'the symmetry of the 27 lines of a cubic surface that exchanges a_1 and c_{23}'
       - scope: N11/04-l2-regularity
         meaning: the corner function r^alpha sin(alpha theta) of a sector
+      - scope: C9/07-elliptic-curves
+        meaning: 'the master key of the authority in identity-based encryption'
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -1352,6 +1356,8 @@ symbols:
         meaning: a repartition, a family (r_p) of rational functions, one for each point of a curve
       - scope: S7/08-around-a-circle
         meaning: the radius of a circle
+      - scope: C9/07-elliptic-curves
+        meaning: 'the prime order of the large subgroup of a curve of the family BLS12'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -3093,6 +3099,8 @@ symbols:
         meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
       - scope: G17/04-hyperbolic-groups
         meaning: 'the group of all x with xg^mx^{-1} = g^n for some integers m, n that are not 0, as E(g)'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the kernel of reduction modulo p of a curve E over \mathbb{Q}'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3157,6 +3165,8 @@ symbols:
         meaning: the scalar potential of an electric field
       - scope: N16/08-entropy
         meaning: 'the function -t log t on [0, 1], with the value 0 at 0'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the endomorphism (x, y) \mapsto (\beta x, y) of y^2 = x^3 + b, and in Section 7.6 the distortion map (x, y) \mapsto (-x, iy) of y^2 = x^3 + x'
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
@@ -3811,6 +3821,8 @@ symbols:
         meaning: the low-pass filter of the scaling function
       - scope: S7/10-volume-of-boxes
         meaning: the height of a box
+      - scope: C9/07-elliptic-curves
+        meaning: 'the cofactor of a curve of the family BLS12'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -6168,6 +6180,8 @@ symbols:
         meaning: the excess of the exponent in the Kolmogorov-Chentsov condition
       - scope: A10/02-long-exact-sequences
         meaning: 'the Bockstein homomorphism'
+      - scope: C9/07-elliptic-curves
+        meaning: 'an element of order 3 in \mathbb{F}_p'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -6986,6 +7000,8 @@ symbols:
     local:
       - scope: C8/11-perturbation-kam
         meaning: the perturbation of an integrable Hamiltonian function
+      - scope: C9/07-elliptic-curves
+        meaning: 'the hash function from strings to points in the scheme of Boneh and Franklin'
   - latex: '\Theta_0'
     meaning: the set of parameter values of a null hypothesis, a subset of the parameter space Theta
     concept: null-hypothesis
@@ -11869,6 +11885,8 @@ symbols:
         meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
       - scope: G9/10-exotic-spheres
         meaning: the odd number h - j for h + j = 1
+      - scope: C9/07-elliptic-curves
+        meaning: 'the embedding degree of a curve with respect to a prime n'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -12379,6 +12397,8 @@ symbols:
         meaning: the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2
       - scope: N11/12-elliptic-systems
         meaning: the modulus of continuity of the coefficients, a concave function of the square of the distance
+      - scope: C9/07-elliptic-curves
+        meaning: 'the parameter of a curve of the family BLS12'
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
@@ -12502,6 +12522,34 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
+  # C9 Cryptography, Chapter 7
+  - latex: 'n \operatorname{mods} 2^w'
+    meaning: 'the residue of n modulo 2^w in the interval (-2^{w-1}, 2^{w-1}), the digit of a window form'
+    volume: C9
+  - latex: '\mathbb{G}'
+    meaning: 'the group of prime order q of a pairing group generator, written additively'
+    concept: bilinear-diffie-hellman
+    volume: C9
+  - latex: '\mathbb{G}_T'
+    meaning: 'the target group of a pairing, of prime order q, written multiplicatively'
+    concept: bilinear-diffie-hellman
+    volume: C9
+  - latex: '\mathrm{Adv}_{\mathrm{BDH}}'
+    meaning: 'the advantage of an algorithm for the bilinear Diffie-Hellman problem'
+    concept: bilinear-diffie-hellman
+    volume: C9
+  - latex: 'd_{id}'
+    meaning: 'the secret key sQ_{id} of an identity id in identity-based encryption'
+    concept: identity-based-encryption
+    volume: C9
+  - latex: 'q_E'
+    meaning: 'the number of key requests of an adversary against identity-based encryption'
+    concept: identity-based-encryption
+    volume: C9
+  - latex: 'q_H'
+    meaning: 'the number of queries of an adversary to a random oracle H_2'
+    concept: identity-based-encryption
+    volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
@@ -12635,6 +12683,8 @@ symbols:
     local:
       - scope: D5/13-list-decoding
         meaning: 'the number of agreements that a list decoder needs, n minus its radius'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the parameter x/y of a point of the kernel of reduction'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -14903,6 +14953,9 @@ symbols:
   - latex: 'j(.)'
     meaning: 'the density of a left Haar measure in coordinates of the first kind, as j(X)'
     volume: G12
+    local:
+      - scope: C9/07-elliptic-curves
+        meaning: 'the j-invariant of a curve, the output of the hash'
   # T5 Local Fields, Chapter 6
   - latex: 'K^{ur}'
     meaning: the maximal unramified extension of K
@@ -15514,6 +15567,9 @@ symbols:
     meaning: 'the number of pairs of points of a finite set P in the plane at distance 1, as u(P), and the largest such number for n points, as u(n)'
     concept: unit-distance-graph
     volume: D7
+    local:
+      - scope: C9/07-elliptic-curves
+        meaning: 'the first coordinate of a point P \ne O of a Montgomery curve'
   - latex: 'A^s'
     meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization

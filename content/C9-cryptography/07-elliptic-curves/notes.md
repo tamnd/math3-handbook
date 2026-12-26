@@ -14,7 +14,7 @@ Charles, Goren and Lauter proposed the hash on the graph of supersingular curves
 
 ## Where it goes
 
-Chapter 8 signs with curves. EdDSA uses the Edwards form of @sec:eccp-edwards, and the short signatures of Boneh, Lynn and Shacham use a pairing of @sec:eccp-pairings. Chapter 9 builds commitments and proofs on groups of prime order, and the groups of this chapter serve there. Chapter 10, Lattices and learning with errors, shows that a few known bits of each nonce of ECDSA give the key, and builds schemes that do not rest on logarithms. Chapter 11, The post-quantum standards, treats the schemes that NIST made standards for a world with large quantum computers, in which the schemes of this chapter, except perhaps those on isogenies, are insecure.
+Chapter 8 signs with curves. EdDSA uses the Edwards form of @sec:eccp-edwards, and the short signatures of Boneh, Lynn and Shacham use a pairing of @sec:eccp-pairings. Chapter 9 builds commitments and proofs on groups of prime order, and the groups of this chapter serve there. Chapter 10 turns to lattices and to schemes that do not rest on logarithms. Chapter 11, The post-quantum standards, treats the schemes that NIST made standards for a world with large quantum computers, in which the schemes of this chapter, except perhaps those on isogenies, are insecure.
 
 ## Other books
 

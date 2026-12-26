@@ -18,24 +18,32 @@ title: Summary
 | $E'$, $b'$ | a curve $y^2 = x^3 + ax + b'$ that differs from $E$ only in $b$ | @sec:eccp-opening |
 | $E_d$ | the Edwards curve $x^2 + y^2 = 1 + dx^2y^2$ | @sec:eccp-edwards |
 | $M_{A,B}$ | the Montgomery curve $Bv^2 = u^3 + Au^2 + u$ | @sec:eccp-edwards |
-| $u(P)$ | the first coordinate of a point $P \ne O$ of $M_{A,B}$ | @sec:eccp-edwards |
+| $u(P)$ | the first coordinate of a point $P \ne O$ of a Montgomery curve | @sec:eccp-edwards |
 | $(X : Z)$ | the projective first coordinate of the ladder | @sec:eccp-edwards |
 | $n \operatorname{mods} 2^w$ | the residue of $n$ modulo $2^w$ in $(-2^{w-1}, 2^{w-1})$ | @sec:eccp-endomorphisms |
-| $\beta$, $\phi$, $\lambda$ | an element of order 3 in $\mathbb{F}_p$, the map $(x, y) \mapsto (\beta x, y)$, and its eigenvalue modulo $n$ | @sec:eccp-endomorphisms |
-| $\Lambda$, $v_1, v_2$ | the lattice of pairs $(a, b)$ with $a + b\lambda \equiv 0 \pmod n$, and a short basis | @sec:eccp-endomorphisms |
+| $\beta$ | an element of order 3 in $\mathbb{F}_p$ | @sec:eccp-endomorphisms |
+| $\phi$ | the endomorphism $(x, y) \mapsto (\beta x, y)$ of $y^2 = x^3 + b$, and in Section 7.6 the distortion map $(x, y) \mapsto (-x, iy)$ of $y^2 = x^3 + x$ | @sec:eccp-endomorphisms |
+| $\Lambda$ | the lattice of the pairs $(a, b)$ with $a + b\lambda \equiv 0 \pmod n$ | @sec:eccp-endomorphisms |
 | $\tilde{E}$, $\tilde{P}$ | a curve over $\mathbb{F}_p$ and a point on it, with lifts $E$ and $P$ over $\mathbb{Q}$ | @sec:eccp-anomalous |
-| $E(p)$, $E(p^2)$ | the kernel of reduction and its subgroup | @sec:eccp-anomalous |
-| $t = x/y$ | the parameter of a point of $E(p)$ | @sec:eccp-anomalous |
+| $E(p)$ | the kernel of reduction modulo $p$ of a curve $E$ over $\mathbb{Q}$ | @sec:eccp-anomalous |
+| $t$ | the parameter $x/y$ of a point of the kernel of reduction | @sec:eccp-anomalous |
 | $\psi_P$ | the value $(t(pP)/p) \bmod p$ that the algorithm computes | @sec:eccp-anomalous |
-| $k$ | the embedding degree of $E$ with respect to $n$ | @sec:eccp-mov |
-| $e_n$, $\mu_n$ | the Weil pairing on $E[n]$, and the group of $n$-th roots of 1 | @sec:eccp-mov |
-| $\phi(x, y) = (-x, iy)$ | the distortion map of $y^2 = x^3 + x$ | @sec:eccp-pairings |
+| $k$ | the embedding degree of a curve with respect to a prime $n$ | @sec:eccp-mov |
+| $e_n$ | the Weil pairing on $E[n]$ | @sec:eccp-mov |
+| $\mu_n$ | the group of $n$-th roots of 1 | @sec:eccp-mov |
 | $\hat{e}$ | the modified pairing $e_n(Q, \phi(R))$ | @sec:eccp-pairings |
-| $\mathbb{G}$, $\mathbb{G}_T$ | the group of points and the target group of a pairing group generator | @sec:eccp-pairings |
-| $\mathrm{Adv}_{\mathrm{BDH}}$ | the advantage for the bilinear Diffie-Hellman problem | @sec:eccp-pairings |
-| $s$, $P_{pub}$ | the master key and the public point $sP$ | @sec:eccp-ibe |
-| $H_1$, $H_2$, $Q_{id}$, $d_{id}$ | the two hash functions, the point $H_1(id)$ and the key $sQ_{id}$ | @sec:eccp-ibe |
-| $q_E$, $q_H$ | the numbers of key requests and of queries to $H_2$ | @sec:eccp-ibe |
-| $\chi$, $r$, $h$ | the parameter, the prime order and the cofactor of a curve of the family BLS12 | @sec:eccp-ibe |
-| $j(E)$ | the $j$-invariant, the output of the hash | @sec:eccp-isogenies |
+| $\mathbb{G}$ | the group of prime order $q$ of a pairing group generator, written additively | @sec:eccp-pairings |
+| $\mathbb{G}_T$ | the target group of a pairing, written multiplicatively | @sec:eccp-pairings |
+| $\mathrm{Adv}_{\mathrm{BDH}}$ | the advantage of an algorithm for the bilinear Diffie-Hellman problem | @sec:eccp-pairings |
+| $s$ | the master key of the authority in identity-based encryption | @sec:eccp-ibe |
+| $P_{pub}$ | the public point $sP$ of the authority | @sec:eccp-ibe |
+| $H_1$ | the hash function from strings to points in the scheme of Boneh and Franklin | @sec:eccp-ibe |
+| $Q_{id}$ | the point $H_1(id)$ of an identity | @sec:eccp-ibe |
+| $d_{id}$ | the secret key $sQ_{id}$ of an identity | @sec:eccp-ibe |
+| $q_E$ | the number of key requests of an adversary | @sec:eccp-ibe |
+| $q_H$ | the number of queries of an adversary to $H_2$ | @sec:eccp-ibe |
+| $\chi$ | the parameter of a curve of the family BLS12 | @sec:eccp-ibe |
+| $r$ | the prime order of the large subgroup of a curve of the family BLS12 | @sec:eccp-ibe |
+| $h$ | the cofactor of a curve of the family BLS12 | @sec:eccp-ibe |
+| $j(E)$ | the $j$-invariant of a curve, the output of the hash | @sec:eccp-isogenies |
 | $\ell_A^{e_A}$, $\ell_B^{e_B}$ | the degrees of the secret isogenies in SIDH | @sec:eccp-isogenies |

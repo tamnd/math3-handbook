@@ -35,7 +35,7 @@ Prove @prop:eccp-joux. For part 2, describe the algorithm for the bilinear probl
 :::
 
 ::: exercise exr:eccp-bf-malleable {level=2}
-(a) Show that the scheme of @eq:eccp-bf is not secure in a game where the adversary may also ask for the decryption of every ciphertext other than $c^*$ under $id^*$. Give an adversary with advantage $\frac12$. (b) In @ex:eccp-ibe, which message does Bob read from $(U, \texttt{5439})$? (c) Show that the authority can decrypt every ciphertext $(U, V)$ for any name with its master key $s$ alone, without computing $d_{id}$ first.
+(a) Show that the scheme of @eq:eccp-bf is not secure in a game where the adversary may also ask for the decryption of every ciphertext other than $c^*$ under $id^*$. Give an adversary with advantage $\frac12$. (b) In @ex:eccp-ibe, which message does Bob read from $(U, \texttt{5439})$? (c) Show that the authority can decrypt every ciphertext $(U, V)$ for any name with only its master key $s$, without computing $d_{id}$ first.
 :::
 
 ::: exercise exr:eccp-square-d {level=3}
