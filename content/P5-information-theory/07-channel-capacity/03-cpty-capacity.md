@@ -38,11 +38,11 @@ A channel with one input letter has $C = 0$ by part 3, as it should be. There is
 
 A best law need not be unique. For the typewriter we found two, the uniform law on all keys and the uniform law on every second key. By part 1 each mixture of the two is a third one. The reason is that the information depends only on the output law there, by @eq:cpty-typewriter, and all these laws give a uniform output.
 
+@fig:cpty-mutual shows the function that we maximize, for three channels. Each curve is concave, so it has no second peak that could deceive a search. For the first two channels the best law is the fair bit. For the Z-channel it is not. The input 1 suffers from the noise, and the best sender uses it less often. The curve has its peak at 0.4, as we compute in @sec:cpty-examples.
+
 ::: figure fig:cpty-mutual {fig=p5-cpty-mutual width=1.0}
 The information $I(p, W)$ for three channels with the inputs 0 and 1, against the chance of the input 1. The binary symmetric channel has the noise 0.1, the erasure channel has $\alpha = 0.6$, and the Z-channel has the error $\frac12$. The dots mark the largest values.
 :::
-
-@fig:cpty-mutual shows the function that we maximize, for three channels. Each curve is concave, so it has no second peak that could deceive a search. For the first two channels the best law is the fair bit. For the Z-channel it is not. The input 1 suffers from the noise, and the best sender uses it less often. The curve has its peak at 0.4, as we compute in @sec:cpty-examples.
 
 ::: example ex:cpty-noiseless (When nothing is lost)
 Suppose no two rows of $W$ are positive in the same column. Then the output determines the input, so $H(X \mid Y) = 0$ and $I(X; Y) = H(X)$. The largest value is $\log |\mathcal{X}|$, and only the uniform law reaches it.

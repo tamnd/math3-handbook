@@ -63,11 +63,11 @@ Here we know the answer, $C = \log \frac54 = 0.321928$ with the chance 0.4 for t
 After 20 steps the two bounds differ by less than $10^{-5}$. Part 2 promises only $\log 2/20 = 0.05$ for the information. Here the algorithm is much faster than the theorem.
 :::
 
+@fig:cpty-blahut shows the bounds for two channels. The lower bound is good after a few steps, and the upper bound needs more time. The weight of a letter converges more slowly than the information, since the information is flat at its peak. If the rows are linearly independent and the best law gives weight to all letters, then the error is at most $c \varrho^t$ with constants $c$ and $\varrho < 1$ (@exr:cpty-fixed-factor).
+
 ::: figure fig:cpty-blahut {fig=p5-cpty-blahut width=1.0 panels=2}
 The two bounds of @eq:cpty-stop in the first 12 steps. Left: the Z-channel with the error $\frac12$. Right: the first channel of @ex:cpty-three-rows, with three inputs. The line is the capacity.
 :::
-
-@fig:cpty-blahut shows the bounds for two channels. The lower bound is good after a few steps, and the upper bound needs more time. The weight of a letter converges more slowly than the information, since the information is flat at its peak. If the rows are linearly independent and the best law gives weight to all letters, then the error is at most $c \varrho^t$ with constants $c$ and $\varrho < 1$ (@exr:cpty-fixed-factor).
 
 The step fits into a few lines of Go.
 

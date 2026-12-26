@@ -60,11 +60,11 @@ $$ C = \log (1.445 + 1) = 1.290 . $$
 The best sender is silent with the probability $\frac1{2.445} = 0.409$. The possible silence more than doubles the capacity.
 :::
 
+@fig:cpty-parallel shows the two ways. If two noisy bits with the noise 0.1 stand side by side, the capacity is 1.062. As a choice they have $\log (2 \cdot 1.445) = 1.531$, because the choice itself is one bit without noise.
+
 ::: figure fig:cpty-parallel {fig=p5-cpty-parallel width=1.0 panels=2}
 Two ways to use a noisy bit and a second channel. Left: side by side, both are used each time, and the capacities add. Right: a choice, one of them is used each time, and the numbers $2^{C}$ add.
 :::
-
-@fig:cpty-parallel shows the two ways. If two noisy bits with the noise 0.1 stand side by side, the capacity is 1.062. As a choice they have $\log (2 \cdot 1.445) = 1.531$, because the choice itself is one bit without noise.
 
 ## No error at all
 
@@ -104,11 +104,11 @@ More than five words are impossible. Among the words that start with $i$ or $i +
 $$ C_0 \ge \tfrac12 \log 5 = 1.161 . $$
 :::
 
+@fig:cpty-pentagon shows the five words. Shannon found five such words in 1956 [@shannon1956]. In 1979 László Lovász proved that longer words do not help: $C_0 = \frac12 \log 5$ [@lovasz1979a]. His bound for graphs needs tools that are not in this volume.
+
 ::: figure fig:cpty-pentagon {fig=p5-cpty-pentagon width=1.0 panels=2}
 Left: the five keys, with an edge between keys that can be confused. Right: the 25 words of length 2. The five marked words are pairwise safe. The shaded square shows the four outputs that are possible for the word (1, 2).
 :::
-
-@fig:cpty-pentagon shows the five words. Shannon found five such words in 1956 [@shannon1956]. In 1979 László Lovász proved that longer words do not help: $C_0 = \frac12 \log 5$ [@lovasz1979a]. His bound for graphs needs tools that are not in this volume.
 
 For 7 keys $C_0$ is unknown on 2026-12-27. The bound of Lovász gives $2^{C_0} \le 3.3177$. A preprint of Pjotr Buys, Sven Polak and Jeroen Zuiddam of July 2026 gives $2^{C_0} \ge 3.2588$, with a proof that is checked in Lean [@buys2026]. A preprint of Ravi Tandon of August 2026 raises this to 3.25883 [@tandon2026]. So the best law of a channel is a short computation, but its capacity without errors can be out of reach for a cycle of length 7.
 

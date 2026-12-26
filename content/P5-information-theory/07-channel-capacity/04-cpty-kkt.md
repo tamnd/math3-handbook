@@ -73,11 +73,11 @@ With more digits, the three divergences $D(W_x \,\Vert\, q)$ all start with 0.32
 Now replace the third row by $(0.4, 0.5, 0.1)$. The best law is $(0.4822, 0.5178, 0)$ with the output law $q = (0.3893, 0.5107, 0.1)$. The divergences are 0.32198, 0.32198 and 0.00037. The third letter is far below the others, so the test allows its weight 0. No use of this letter can help.
 :::
 
+@fig:cpty-radius draws both channels. The points inside the curve have a smaller divergence from $q^*$ than $C$.
+
 ::: figure fig:cpty-radius {fig=p5-cpty-radius width=1.0 panels=2}
 The rows of the two channels of @ex:cpty-three-rows as points in the triangle of all laws on three outputs. The ring is the center $q^*$. The curve contains the laws $r$ with $D(r \,\Vert\, q^*) = C$. Left: all three rows lie on the curve. Right: the third row lies inside, and its input letter has the weight 0.
 :::
-
-@fig:cpty-radius draws both channels. The points inside the curve have a smaller divergence from $q^*$ than $C$.
 
 ::: check chk:cpty-kkt
 1. A channel has the rows $(1, 0)$, $(0, 1)$ and $(\frac12, \frac12)$. Show with the test that the law $(\frac12, \frac12, 0)$ is best.

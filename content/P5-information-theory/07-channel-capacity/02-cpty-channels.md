@@ -22,11 +22,11 @@ $$ \begin{pmatrix} 1 - \varepsilon & \varepsilon \\ \varepsilon & 1 - \varepsilo
 where the columns of the second one belong to the outputs 0, ? and 1.
 :::
 
+@fig:cpty-channels shows the first three channels. A memory cell that can lose its charge but never gains one behaves like the Z-channel. The matrix also gives the output law: $pW$ is the row vector $p$ times the matrix.
+
 ::: figure fig:cpty-channels {fig=p5-cpty-channels width=1.0 panels=3}
 Three channels with two inputs. Inputs are on the left and outputs on the right, and each arrow carries its chance. Left: the binary symmetric channel. Middle: the erasure channel. Right: the Z-channel, whose three arrows form the letter Z.
 :::
-
-@fig:cpty-channels shows the first three channels. A memory cell that can lose its charge but never gains one behaves like the Z-channel. The matrix also gives the output law: $pW$ is the row vector $p$ times the matrix.
 
 ## What the definition excludes
 
