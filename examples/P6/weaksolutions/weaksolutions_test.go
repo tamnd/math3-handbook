@@ -86,10 +86,10 @@ func TestComputeExercise(t *testing.T) {
 	var last float64
 	for k := 2; k <= 8; k++ {
 		steps := 1 << k
-		ends := EulerEnds(s, b, sigma, 0, 1, steps, 100000)
-		m1, m2, below := Moments(ends, 0)
+		ends := EulerEnds(s, b, sigma, 1, 1, steps, 100000)
+		m1, m2, below := Moments(ends, 1)
 		_, se := MeanSE(ends)
-		t.Logf("h = 2^-%d: E X_1 = %.4f (se %.4f), E X_1^2 = %.4f, P(X_1 <= 0) = %.4f", k, m1, se, m2, below)
+		t.Logf("h = 2^-%d: E X_1 = %.4f (se %.4f), E X_1^2 = %.4f, P(X_1 <= 1) = %.4f", k, m1, se, m2, below)
 		if k == 8 {
 			near(t, "E X_1 at h = 2^-8 against 2^-7", m1, last, 0.05)
 		}

@@ -120,8 +120,8 @@ func EulerEnds(s *Source, b, sigma Coefficient, x0, t float64, steps, paths int)
 
 // Generator returns, on the given number of paths of the scheme from x0
 // with the step t/steps, the value at time t of f(X_t) - f(x0) - int_0^t
-// Lf(X_s) ds, where Lf = b f' + (1/2) sigma^2 f'' is given as lf and the
-// integral is the left sum on the grid. The mean is near 0 when the law of
+// Lf(X_s) ds, where Lf = b Df + (1/2) sigma^2 DDf is given as lf (D is the
+// derivative) and the integral is the left sum on the grid. The mean is near 0 when the law of
 // X solves the martingale problem.
 func Generator(s *Source, b, sigma, f, lf Coefficient, x0, t float64, steps, paths int) []float64 {
 	h := t / float64(steps)
