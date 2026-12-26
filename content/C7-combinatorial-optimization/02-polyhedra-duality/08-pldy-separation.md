@@ -12,7 +12,7 @@ This section shows that such a short answer is enough for optimization.
 Let $K \subseteq \mathbb{R}^n$ be a convex set. The **separation problem** for $K$ is: given a point $y \in \mathbb{R}^n$, say that $y \in K$, or find a row $c$ with $cx < cy$ for all $x \in K$. A *separation routine* for $K$ is an algorithm that solves this problem.
 :::
 
-For a closed convex set such a row exists for each $y \notin K$ by @thm:cvxs-separation. For a polyhedron given by a family of inequalities, a violated member $ax \le \beta < ay$ is an answer. The routine is often a combinatorial algorithm. For example, for a point $x \ge 0$ the constraints "$x(\delta(U)) \ge 1$ for each set $U$ that contains $s$ and not $t$" are separated by one computation of a smallest cut between $s$ and $t$, with the capacities $x$.
+For a closed convex set such a row exists for each $y \notin K$ by @thm:cvxs-separation. For a polyhedron given by a family of inequalities, a violated member $ax \le \beta < ay$ is an answer. The routine is often a combinatorial algorithm. For example, take a point $x \ge 0$ and the constraints "$x(\delta(U)) \ge 1$ for each set $U$ that contains $s$ and not $t$". One computation of a smallest cut between $s$ and $t$, with the capacities $x$, separates them.
 
 ## One step
 
