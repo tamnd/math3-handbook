@@ -71,7 +71,7 @@ If $U$ is constant given $T = t$, both sides are $\alpha$.
 :::
 
 ::: figure fig:umpt-slices {fig=p7-umpt-slices width=0.8}
-The plane of $(U, T)$ for the two machines, where $U$ is the number of failures of the first machine and $T$ is the sum. On each line $T = t$ the best one-sided test with the size $0.05$ rejects at the filled points, and with a draw at the ringed point. The cut depends on $t$. The open square is the observation $(10, 32)$.
+The plane of $(U, T)$ for the two machines, where $U$ is the number of failures of the first machine and $T$ is the sum. On each line $T = t$ the best one-sided test with the size $0.05$ rejects at the filled points, and with a draw at the ringed point. The cut depends on $t$. The open square is the observation $(10, 32)$. No point can lie below the dotted line $U = T$.
 :::
 
 ::: example ex:umpt-machines (The answer for the two machines)

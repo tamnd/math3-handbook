@@ -39,10 +39,10 @@ So the usual two-sided test is the best one under the conditions @eq:umpt-two-co
 :::
 
 ::: figure fig:umpt-generalized {fig=p7-umpt-generalized width=1.0 panels=2}
-(a) The ratio $f_0/\varphi_0 = e^{x - 1/2}$ (curve) and the line $k_1 + k_2 x$ of @ex:umpt-chord. The test rejects outside the two points, where the curve is above the line. (b) The density $f_0$ of $N(0, 1)$ (solid) and $k (f_1 + f_2)$ (dashed) with $k = 0.820$, for the densities $f_1$ and $f_2$ of $N(-1, 1)$ and $N(1, 1)$. The solid curve is above the dashed one for $\lvert x \rvert < 0.1033$ (shaded strip).
+(a) The ratio $f_0/\varphi_0 = e^{x - 1/2}$ (curve) and the line $k_1 + k_2 x$ of @ex:umpt-chord. The test rejects outside the points $\pm z$ with $z = 1.960$, where the curve is above the line. (b) The ratio $f_0/(f_1 + f_2)$ near $0$ (curve) and the line at the height $k = 0.820$, for the densities $f_0$ of $N(0, 1)$, $f_1$ of $N(-1, 1)$ and $f_2$ of $N(1, 1)$. The curve is above the line for $\lvert x \rvert < 0.1033$ (tinted strip).
 :::
 
-The signs of the constants matter. Panel (b) shows the test with the chance $0.05$ under $N(-1, 1)$ and under $N(1, 1)$ and the largest power at the mean $0$. It rejects for $\lvert x \rvert < 0.1033$, with $k_1 = k_2 = 0.820$. Both constants are positive, so by part 2 this test is best among all tests with *at most* the chance $0.05$ under the two laws. In @ex:umpt-chord the second condition is an equation for a derivative, and part 2 is of no use.
+The signs of the constants matter. Panel (b) shows the test with the chance $0.05$ under $N(-1, 1)$ and under $N(1, 1)$ and the largest power at the mean $0$. It rejects for $\lvert x \rvert < 0.1033$, with $k_1 = k_2 = 0.820$. Both constants are positive, so by part 2 this test is best among all tests with *at most* the chance $0.05$ under the two laws. In @ex:umpt-chord the second condition must hold as an equation, so there we use part 1.
 
 ## A least favorable mixture
 

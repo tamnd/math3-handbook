@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-umpt-biased-power.py in Vietnamese.
+equal tails: hai đuôi bằng nhau
+unbiased: không chệch
+alt:
+  p7-umpt-biased-power: "Hai đường cong của lực lượng theo tỉ số của hai phương sai từ 0.7 đến 1.35. Đường liền có điểm thấp nhất 0.05 tại 1. Đường đứt có điểm thấp nhất 0.0473 tại 0.929, dưới mức 0.05, và nằm trên đường liền ở bên phải của 1."

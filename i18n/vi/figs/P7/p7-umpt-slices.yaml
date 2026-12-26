@@ -1,0 +1,3 @@
+# The labels of figs/P7/p7-umpt-slices.py in Vietnamese.
+alt:
+  p7-umpt-slices: "Mặt phẳng với số đếm thứ nhất U sang phải và tổng T hướng lên. Trên mỗi hàng T = t, các điểm từ 0 đến một ngưỡng được tô đặc, điểm kế tiếp là một vòng tròn rỗng. Ngưỡng dịch sang phải khi t tăng: từ 0 với t đến 4 cho tới 11 với t = 32. Một hình vuông rỗng đánh dấu điểm U = 10, T = 32, là một điểm tô đặc."

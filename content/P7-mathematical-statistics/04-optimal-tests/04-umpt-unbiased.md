@@ -73,7 +73,7 @@ The test with equal tails is biased. Its power falls to $0.0473$ at $\sigma^2 = 
 :::
 
 ::: figure fig:umpt-biased-power {fig=p7-umpt-biased-power width=0.8}
-The power of two tests of $\sigma^2 = \sigma_0^2$ with $9$ degrees of freedom, near the hypothesis. The test with equal tails (dashed) has its lowest power $0.0473$ at $0.929$ (dot). The unbiased test (solid) has its lowest power $0.05$ at $1$.
+The power of two tests of $\sigma^2 = \sigma_0^2$ with $9$ degrees of freedom, near the hypothesis. The test with equal tails (dashed) has its lowest power $0.0473$ at $0.929$ (dot). The unbiased test (solid) has its lowest power $0.05$ at $1$. The thin line is the level $0.05$.
 :::
 
 Unbiasedness is a condition that we choose. If one direction of the error matters more, a biased test or a one-sided test can be the better choice.
