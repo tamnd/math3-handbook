@@ -1,0 +1,9 @@
+title: Đại số tuyến tính symplectic
+budget: 35
+concepts: [symplectic-complement, isotropic-subspace-symplectic, coisotropic-subspace, lagrangian-subspace, real-symplectic-group, tame-complex-structure, compatible-complex-structure, maslov-index, lagrangian-grassmannian, williamson-normal-form, linear-symplectic-width]
+figures: [g16-slin-shadows, g16-slin-subspaces, g16-slin-eigenvalues, g16-slin-cayley, g16-slin-polar, g16-slin-maslov, g16-slin-williamson, g16-slin-rigidity]
+sources: [williamson1936, weyl1939, arnold1967, gromov1985, hoferzehnder1994, cannasdasilva2001, mcduffsalamon2017]
+source: content/G16-symplectic-geometry/01-linear-algebra/chapter.yaml
+source_hash: "38d52601"
+translator: agent
+reviewed_by: ""
