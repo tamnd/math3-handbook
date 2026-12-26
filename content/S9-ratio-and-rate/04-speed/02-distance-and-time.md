@@ -17,7 +17,7 @@ The bar shows three facts at once. The whole bar is the distance. Each box is th
 ::: proposition prop:spd-three-facts (Distance, speed and time)
 For a trip at a steady speed, with the units of the speed matching the units of the distance and the time:
 
-$$\text{distance} = \text{speed} \times \text{time}, \qquad \text{time} = \text{distance} \div \text{speed}, \qquad \text{speed} = \text{distance} \div \text{time}.$$
+$$ \begin{gathered} \text{distance} = \text{speed} \times \text{time}, \\ \text{time} = \text{distance} \div \text{speed}, \\ \text{speed} = \text{distance} \div \text{time}. \end{gathered} $$
 :::
 
 ::: proof
