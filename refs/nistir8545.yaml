@@ -1,0 +1,10 @@
+key: nistir8545
+type: report
+authors: [Gorjan Alagic, Maxime Bros, Pierre Ciadoux, David Cooper, Quynh Dang, Thinh Dang, John Kelsey, Jacob Lichtinger, Yi-Kai Liu, Carl Miller, Dustin Moody, Rene Peralta, Ray Perlner, Angela Robinson, Hamilton Silberg, Daniel Smith-Tone, Noah Waller]
+title: "Status report on the fourth round of the NIST post-quantum cryptography standardization process"
+series: NIST Interagency Report 8545
+publisher: National Institute of Standards and Technology
+year: 2025
+doi: 10.6028/NIST.IR.8545
+open: true
+note: Section 3.4 reports that in 2022 the secret isogeny of SIKE was recovered from its public key with the images of torsion points, and that SIKE was eliminated from the process.

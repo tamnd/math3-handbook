@@ -1,0 +1,9 @@
+key: defeo2017
+type: notes
+authors: [Luca De Feo]
+title: "Mathematics of isogeny based cryptography"
+year: 2017
+eprint: "1711.04062"
+url: https://arxiv.org/abs/1711.04062
+open: true
+note: Lecture notes from a school in Thiès, Senegal. Theorem 47 gives the number of supersingular j-invariants and says that their graphs of isogenies of prime degree are connected, regular and Ramanujan; Section 13 explains the hash of Charles, Goren and Lauter, and Section 14 the exchange SIDH.
