@@ -44,8 +44,8 @@ def modulus(x, lag):
 W = {m: [modulus(X[m], int(round(d * N))) for d in DELTAS] for m in X}
 
 assert all(abs(W[64][i] - W[1][i]) < 0.15 * W[1][i] for i in range(16))
-assert all(np.diff(W[m]).min() > 0 for m in W) and max(max(w) for w in W.values()) < 4.5
-assert np.abs(X[1][0]).max() < 2.9 and np.abs(X[64][0]).max() < 2.9
+assert all(np.diff(W[m]).min() > 0 for m in W) and max(max(w) for w in W.values()) < 2
+assert np.abs(X[1][0]).max() < 3.95 and np.abs(X[64][0]).max() < 3.95
 
 ALT = ("Two panels. The first one shows three ragged paths on the time interval from 0 to 1, one dotted, one dashed "
        "and one solid, that start at 0 and stay close to each other. The second one shows three increasing curves "
@@ -55,15 +55,15 @@ ALT = ("Two panels. The first one shows three ragged paths on the time interval 
 
 @figure("p6-wsol-modulus", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def modulus_fig(a, b):
-    a.axes(0, 1, -3, 3, xlabel="t", ylabel="X^h_t", xticks=[0.5, 1], yticks=[-2, 2], over=0.06,
-           origin=(0, -3), zero="")
+    a.axes(0, 1, -4, 4, xlabel="t", ylabel="X^h_t", xticks=[0.5, 1], yticks=[-3, 3], over=0.06,
+           origin=(0, -4), zero="")
     a.path([(0, 0), (1, 0)], color="muted", width=0.3)
     for m, dash in ((64, "dotted"), (16, "dashed"), (1, "solid")):
         a.curve([(round(float(t), 4), round(float(y), 3)) for t, y in zip(T, X[m][0])],
                 color="series1" if m == 1 else "series2", width=0.5, dash=dash)
     top = max(max(w) for w in W.values())
-    b.axes(0, 0.25, 0, 4.5, xlabel="\\delta", ylabel="", xticks=[0.125, 0.25], yticks=[1, 2, 3, 4], over=0.01)
+    b.axes(0, 0.25, 0, 2, xlabel="\\delta", ylabel="", xticks=[0.125, 0.25], yticks=[0.5, 1, 1.5], over=0.01)
     for m, dash in ((64, "dotted"), (16, "dashed"), (1, "solid")):
         b.curve([(0.0, 0.0)] + [(round(float(d), 4), round(w, 4)) for d, w in zip(DELTAS, W[m])],
                 color="series1" if m == 1 else "series2", width=0.6, dash=dash)
-    assert top < 4.5
+    assert top < 2

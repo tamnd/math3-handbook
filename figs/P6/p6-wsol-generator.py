@@ -42,4 +42,4 @@ def generator(a, b):
     b.path([(0, 0), (1, 0)], color="muted", width=0.3)
     for i in range(30):
         b.curve([(round(float(t), 4), round(float(y), 3)) for t, y in zip(T, M[i])], color="series1", width=0.25)
-    b.curve([(round(float(t), 4), round(float(y), 4)) for t, y in zip(T, MEAN)], color="accent", width=1.2)
+    b.curve([(round(float(t), 4), round(float(y), 4)) for t, y in zip(T, MEAN)], color="series2", width=1.2)
