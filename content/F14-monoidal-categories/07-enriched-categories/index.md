@@ -8,7 +8,7 @@ You can compose a morphism $x \to y$ with a morphism $y \to z$. You can also add
 Two readings of one triangle. Left: composition of morphisms. With $2$ morphisms $x \to y$ and $3$ morphisms $y \to z$ there are $6$ pairs. Right: the triangle inequality for the distances $2$ and $3$. Their sum $5$ is at least the distance from $x$ to $z$.
 :::
 
-It is not. The rules of a category make sense if the sets $\operatorname{Hom}(x, y)$ are replaced by the objects of any monoidal category $\mathcal{V}$. For vector spaces we get the linear categories, for truth values the preorders, and for numbers with the sum the metric spaces without the rule of symmetry. We define functors and transformations for them, change the base $\mathcal{V}$, and prove the Yoneda lemma. The last section finds the Cauchy sequences of a metric space in a definition that speaks of adjoint pairs.
+It is not. The rules of a category make sense if the sets $\operatorname{Hom}(x, y)$ are replaced by the objects of any monoidal category $\mathcal{V}$. For vector spaces we get the linear categories, for truth values the preorders, and for numbers with the sum the metric spaces without the rule of symmetry. The last section finds the Cauchy sequences of a metric space in a definition that speaks of adjoint pairs.
 
 ## Goals
 

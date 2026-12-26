@@ -19,9 +19,7 @@ Its underlying category is isomorphic to $\mathcal{V}$, by $f \mapsto f^\flat$ f
 ::: proof
 Let $f \colon X \to [Z, W]$ and $g \colon X' \to [Y, Z]$. By @eq:enrc-flat for $M \circ (f \otimes g)$ and the interchange law,
 $$ (f \cdot g)^\flat = \operatorname{ev} \circ (1 \otimes \operatorname{ev}) \circ (f \otimes g \otimes 1_Y) = \operatorname{ev} \circ \bigl( f \otimes g^\flat \bigr) = f^\flat \circ (1_X \otimes g^\flat) . $$ {#eq:enrc-flat-dot}
-Use it twice for $h \colon X'' \to [U, Y]$:
-$$ ((f \cdot g) \cdot h)^\flat = f^\flat \circ (1_X \otimes g^\flat) \circ (1_X \otimes 1_{X'} \otimes h^\flat) = f^\flat \circ (1_X \otimes (g \cdot h)^\flat) = (f \cdot (g \cdot h))^\flat . $$
-Since $\flat$ is a bijection, the dot is associative. With units left out, $j_Y^\flat = 1_Y$, so $(j_Z \cdot g)^\flat = g^\flat$ and $(f \cdot j_Z)^\flat = f^\flat$. These are the laws @eq:enrc-dot-laws. For $X = X' = I$, @eq:enrc-flat-dot says $(f \cdot g)^\flat = f^\flat \circ g^\flat$, so $\flat$ is a functor from the underlying category to $\mathcal{V}$, and it is bijective on objects and morphisms.
+Use it twice for $h \colon X'' \to [U, Y]$. Then $((f \cdot g) \cdot h)^\flat$ and $(f \cdot (g \cdot h))^\flat$ are both $f^\flat \circ (1_X \otimes g^\flat) \circ (1_X \otimes 1_{X'} \otimes h^\flat)$. Since $\flat$ is a bijection, the dot is associative. With units left out, $j_Y^\flat = 1_Y$, so $(j_Z \cdot g)^\flat = g^\flat$ and $(f \cdot j_Z)^\flat = f^\flat$. These are the laws @eq:enrc-dot-laws. For $X = X' = I$, @eq:enrc-flat-dot says $(f \cdot g)^\flat = f^\flat \circ g^\flat$, so $\flat$ is a functor from the underlying category to $\mathcal{V}$, and it is bijective on objects and morphisms.
 :::
 
 The proof needs no braiding. For $\mathcal{V} = [0, \infty]$ the theorem says that $d(u, v) = (v - u)^+$ is a Lawvere metric.
@@ -54,7 +52,7 @@ In terms of morphisms, $Y \to \mathcal{B}(c, X \pitchfork b)$ is the same as $Y 
 
 ## The object of transformations
 
-The natural transformations between two linear functors form a vector space. In general we want an object of $\mathcal{V}$ for them. To find it, we ask what a morphism from $X$ into it should be.
+The natural transformations between two linear functors form a vector space. In general we want an object of $\mathcal{V}$ for them. What should a morphism from $X$ into it be?
 
 ::: definition def:enrc-family (Transformations of shape $X$)
 Let $F, G \colon \mathcal{A} \to \mathcal{B}$ be $\mathcal{V}$-functors and $X$ an object of $\mathcal{V}$. A *transformation of shape* $X$ from $F$ to $G$ is a family $\theta_a \colon X \to \mathcal{B}(F(a), G(a))$ with

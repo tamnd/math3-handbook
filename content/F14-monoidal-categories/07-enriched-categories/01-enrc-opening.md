@@ -20,7 +20,7 @@ The match becomes exact if we see the numbers as a category. Its objects are the
 
 So composition does not need sets of morphisms. It needs a monoidal category $\mathcal{V}$ in which the hom objects live. This gives an *enriched category* over $\mathcal{V}$. Lawvere published this reading of metric spaces in 1973 [@lawvere1973].
 
-A theorem about all enriched categories is a theorem about categories and a theorem about distances. The Yoneda lemma will say that a point of a metric space is known by its distances to all points. And what do Cauchy sequences say about categories? The last section answers this.
+A theorem about all enriched categories is a theorem about categories and a theorem about distances. The Yoneda lemma will say that a point of a metric space is known by its distances to all points.
 
 One warning: the arrows go from large to small. So a product of numbers in this category is a supremum.
 

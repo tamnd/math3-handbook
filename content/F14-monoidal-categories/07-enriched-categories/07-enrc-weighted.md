@@ -8,7 +8,7 @@ On the one-way line the cotensor $r \pitchfork b$ is the point $b - r$ (@ex:enrc
 
 An ordinary cone over $G$ with the vertex $b$ is one morphism $b \to G(i)$ for each $i$. That is a natural transformation from the constant functor $1$ to $\operatorname{Hom}(b, G(-))$. We replace the constant functor by any functor to $\mathcal{V}$.
 
-*In this section $\mathcal{V}$ is closed and symmetric and has all small limits, $\mathcal{D}$ is a small $\mathcal{V}$-category, and $\mathcal{B}$ is any $\mathcal{V}$-category.* For a $\mathcal{V}$-functor $G \colon \mathcal{D} \to \mathcal{B}$ and an object $b$, the morphisms $G_{i, j} \cdot 1 \colon \mathcal{D}(i, j) \otimes \mathcal{B}(b, G(i)) \to \mathcal{B}(b, G(j))$ make $\mathcal{B}(b, G(-))$ a $\mathcal{V}$-functor $\mathcal{D} \to \mathcal{V}$.
+*In this section $\mathcal{V}$ is closed and symmetric and has all small limits.* Let $\mathcal{D}$ be a small and $\mathcal{B}$ any $\mathcal{V}$-category. For a $\mathcal{V}$-functor $G \colon \mathcal{D} \to \mathcal{B}$ and an object $b$, the morphisms $G_{i, j} \cdot 1 \colon \mathcal{D}(i, j) \otimes \mathcal{B}(b, G(i)) \to \mathcal{B}(b, G(j))$ make $\mathcal{B}(b, G(-))$ a $\mathcal{V}$-functor $\mathcal{D} \to \mathcal{V}$.
 
 ::: definition def:enrc-weighted (Weighted limit)
 Let $\phi \colon \mathcal{D} \to \mathcal{V}$ and $G \colon \mathcal{D} \to \mathcal{B}$ be $\mathcal{V}$-functors. A *$\phi$-cone* with the vertex $L$ is a family $\gamma_i \colon \phi(i) \to \mathcal{B}(L, G(i))$ with
@@ -36,9 +36,7 @@ $$ \{\phi, G\} \to \prod_i \phi(i) \pitchfork G(i) \rightrightarrows \prod_{i, j
 ::: proof
 Let $P$ and $Q$ be the two products. The projection of $P$ to $\phi(i) \pitchfork G(i)$ and the morphism $\varepsilon$ of this cotensor give $p_i \colon \phi(i) \to \mathcal{B}(P, G(i))$, and $Q$ has in the same way $q_{i, j} \colon \mathcal{D}(i, j) \otimes \phi(i) \to \mathcal{B}(Q, G(j))$. By @eq:enrc-conical and @eq:enrc-cotensor, for all $b$ and $X$ the map $x \mapsto ((p_i \cdot x) \circ \sigma_{X, \phi(i)})_i$ is a bijection from the morphisms $x \colon X \to \mathcal{B}(b, P)$ to the families of morphisms $X \otimes \phi(i) \to \mathcal{B}(b, G(i))$. The same holds for $Q$ and the $q_{i, j}$. Here we use that the products are conical. A product in $\mathcal{B}_0$ gives the bijection only for $X = I$, and this is not enough below.
 
-For $b = P$ and $X = I$, the statement for $Q$ gives two morphisms $s, t \colon P \to Q$ of $\mathcal{B}_0$ with
-$$ q_{i, j} \cdot s = p_j \circ (1_{\mathcal{D}(i, j)} \cdot 1_{\phi(i)}) , \qquad q_{i, j} \cdot t = G_{i, j} \cdot p_i . $$
-Let $e \colon I \to \mathcal{B}(L, P)$ be their conical equalizer and $\gamma_i = p_i \cdot e$. From $s \cdot e = t \cdot e$ follows @eq:enrc-cone, so $\gamma$ is a $\phi$-cone.
+For $b = P$ and $X = I$, the statement for $Q$ gives two morphisms $s, t \colon P \to Q$ of $\mathcal{B}_0$ with $q_{i, j} \cdot s = p_j \circ (1 \cdot 1)$, as in @eq:enrc-cone, and $q_{i, j} \cdot t = G_{i, j} \cdot p_i$. Let $e \colon I \to \mathcal{B}(L, P)$ be their conical equalizer and $\gamma_i = p_i \cdot e$. From $s \cdot e = t \cdot e$ follows @eq:enrc-cone, so $\gamma$ is a $\phi$-cone.
 
 Let $b$ and $X$ be any objects. By @eq:enrc-conical for the equalizer, $y \mapsto e \cdot y$ is a bijection from the morphisms $X \to \mathcal{B}(b, L)$ to the morphisms $x \colon X \to \mathcal{B}(b, P)$ with $s \cdot x = t \cdot x$. Put $\theta_i^\flat = (p_i \cdot x) \circ \sigma_{X, \phi(i)}$. By the statement for $Q$, the equation $s \cdot x = t \cdot x$ holds exactly if for all $i$ and $j$
 $$ \bigl( p_j \circ (1 \cdot 1) \bigr) \cdot x = G_{i, j} \cdot p_i \cdot x \colon \mathcal{D}(i, j) \otimes \phi(i) \otimes X \to \mathcal{B}(b, G(j)) . $$
@@ -54,7 +52,7 @@ For $\mathcal{V} = \mathsf{Set}$ the cotensor $S \pitchfork b$ is a product of c
 ::: example ex:enrc-weighted-metric (Weights in a Lawvere metric space)
 Let $\phi \colon D \to [0, \infty]$ and $G \colon D \to X$ be non-expanding, with $\phi(j) \le \phi(i) + d(i, j)$. The right side of @eq:enrc-weighted is a supremum by @eq:enrc-sup. So a point $L$ is a weighted limit exactly if
 $$ d(x, L) = \sup_i \bigl( d(x, G(i)) - \phi(i) \bigr)^+ \quad \text{for all } x \in X . $$ {#eq:enrc-weighted-metric}
-Think of $\phi(i)$ as an allowance. It is the part of the trip to $G(i)$ that costs nothing. For $\phi = 0$ we have the conical limit: the distance to $L$ is the largest of the distances to the points $G(i)$.
+Think of $\phi(i)$ as an allowance, the part of the trip to $G(i)$ that costs nothing. For $\phi = 0$ we have the conical limit: the distance to $L$ is the largest of the distances to the points $G(i)$.
 
 On the one-way line let $\phi$ be finite. The right side is $(\sup_i (G(i) - \phi(i)) - x)^+$, so $\{\phi, G\} = \sup_i (G(i) - \phi(i))$ if this is finite. Let $D$ have three points with all distances $\infty$, and let $G$ have the heights $2$, $5$, $3$. The conical limit is the largest height $5$. With the weights $1$, $4$, $0$ the limit is $\max(1, 1, 3) = 3$ (@fig:enrc-weights).
 :::

@@ -65,14 +65,14 @@ and the supremum is attained at $z = x$.
 Part 1 is @eq:enrc-yoneda for $\mathcal{V} = [0, \infty]$ and $F = g$. By @eq:enrc-sup the left side of @eq:enrc-yoneda is $\sup_x [d(a, x), g(x)]$, and @eq:enrc-hom gives the formula. Isomorphic objects of $[0, \infty]$ are equal. Part 2 is @eq:enrc-embedding in the same way. For $z = x$ the term is $(d(x, y) - 0)^+$. Part 3 reads part 2 as a distance of functions. In a metric space $|d(z, y) - d(z, x)|$ is the larger one of $(d(z, y) - d(z, x))^+$ and $(d(z, x) - d(z, y))^+$, and both suprema are $d(x, y)$.
 :::
 
-You can also check part 2 by hand. The triangle inequality $d(z, y) \le d(z, x) + d(x, y)$ says that no term is larger than $d(x, y)$, also if some distances are $\infty$.
+You can also check part 2 by hand. The triangle inequality $d(z, y) \le d(z, x) + d(x, y)$ says that no term is larger than $d(x, y)$, also if some distances are $\infty$. @fig:enrc-yoneda shows the points as functions.
 
 ::: figure fig:enrc-yoneda {fig=f14-enrc-yoneda width=0.95}
 The points $p = 0, 1, 4, 6$ of the line, each shown by its function $z \mapsto d(z, p) = |z - p|$. The vertical bars at $z = 0$ and at $z = 1$ show the differences $d(z, 6) - d(z, 1)$. Both are $5$, the distance from $1$ to $6$.
 :::
 
 ::: example ex:enrc-four-points (The four friends)
-Let $X = \{0, 1, 4, 6\}$ with $|x - y|$ and take $x = 1$, $y = 6$. The terms of @eq:enrc-kuratowski for $z = 0, 1, 4, 6$ are $(6 - 1)^+ = 5$, $(5 - 0)^+ = 5$, $(2 - 3)^+ = 0$ and $(0 - 5)^+ = 0$. The supremum $5$ is attained at $z = 0$ and $z = 1$ (@fig:enrc-yoneda). For $x = 6$ and $y = 1$ the terms are $0$, $0$, $1$, $5$.
+Let $X = \{0, 1, 4, 6\}$ with $|x - y|$ and take $x = 1$, $y = 6$. The terms of @eq:enrc-kuratowski for $z = 0, 1, 4, 6$ are $(6 - 1)^+ = 5$, $(5 - 0)^+ = 5$, $(2 - 3)^+ = 0$ and $(0 - 5)^+ = 0$. The supremum $5$ is attained at $z = 0$ and $z = 1$.
 :::
 
 Kuratowski used the functions $d(-, x)$ in 1935 to put a metric space into a space of functions with the uniform distance [@kuratowski1935].

@@ -17,8 +17,7 @@ For $u = \infty$ each $w \ge 0$ has $w + \infty \ge v$, so the smallest $w$ is $
 ## The spaces
 
 ::: definition def:enrc-lawvere (Lawvere metric space)
-A **Lawvere metric space** is a set $X$ with a function $d \colon X \times X \to [0, \infty]$ such that for all $x$, $y$, $z$ in $X$
-$$ d(x, x) = 0 , \qquad d(x, z) \le d(x, y) + d(y, z) . $$
+A **Lawvere metric space** is a set $X$ with a function $d \colon X \times X \to [0, \infty]$ such that $d(x, x) = 0$ and $d(x, z) \le d(x, y) + d(y, z)$ for all $x$, $y$, $z$ in $X$.
 :::
 
 ::: proposition prop:enrc-metric (Spaces as enriched categories)
@@ -34,12 +33,8 @@ Put $X(x, y) = d(x, y)$, the distance *from* $x$ *to* $y$.
 A unit $j_x \colon 0 \to X(x, x)$ is the inequality $0 \ge d(x, x)$, so $d(x, x) = 0$. A composition $X(y, z) \otimes X(x, y) \to X(x, z)$ is $d(y, z) + d(x, y) \ge d(x, z)$. The equations @eq:enrc-axioms hold, because there is at most one morphism between two objects. In part 2, the morphisms $h_{x, y}$ are the inequalities, and in part 3 a morphism $0 \to Y(h(x), k(x))$ is $0 \ge d(h(x), k(x))$. Again all equations hold. Part 4 compares the two lists of conditions.
 :::
 
-So finiteness, symmetry and separation of points are the three conditions of a metric that do not come from categories.
-
 ::: example ex:enrc-town (The town)
-Write the six streets as a table $w$ with $w = \infty$ where there is no street and $w(x, x) = 0$. The times $t(x, y)$ of the best trips form a Lawvere metric space with four points. In the order $a$, $b$, $c$, $d$, with the start in the row,
-$$ t = \begin{pmatrix} 0 & 2 & 5 & 6 \\ 9 & 0 & 3 & 4 \\ 6 & 8 & 0 & 1 \\ 5 & 7 & 10 & 0 \end{pmatrix} . $$
-The two streets of $7$ and of $9$ minutes are on no best trip (@fig:enrc-town). In general $t$ is the largest function with $t \le w$ and the two rules of @def:enrc-lawvere (@exr:enrc-graph-distance). The Go package `enriched` computes $t$ from $w$.
+Write the six streets as a table $w$ with $w = \infty$ where there is no street and $w(x, x) = 0$. The times $t(x, y)$ of the best trips form a Lawvere metric space with four points (@fig:enrc-town). The two streets of $7$ and of $9$ minutes are on no best trip. In general $t$ is the largest function with $t \le w$ and the two rules of @def:enrc-lawvere (@exr:enrc-graph-distance). The Go package `enriched` computes $t$ from $w$.
 :::
 
 ::: figure fig:enrc-town {fig=f14-enrc-town width=0.95}
@@ -52,7 +47,7 @@ On $\mathbb{R}$ put $d(x, y) = (y - x)^+$. To go up costs the height, and to go 
 
 ## The maximum in place of the sum
 
-The order $[0, \infty]$ has a second monoidal product, $u \otimes v = \max(u, v)$, again with the unit $0$. A category enriched over $([0, \infty], \max, 0)$ is a set with $d(x, x) = 0$ and $d(x, z) \le \max(d(x, y), d(y, z))$. With the three extra conditions this is an [[ultrametric]] space (@def:ms-ultrametric), for example $\mathbb{Q}$ with the $p$-adic distance. The internal hom for $\max$ is another one: $[u, v] = v$ for $u < v$ and $[u, v] = 0$ for $u \ge v$. So "enriched over $[0, \infty]$" needs a product, and without another word we mean the sum.
+The order $[0, \infty]$ has a second monoidal product, $u \otimes v = \max(u, v)$, again with the unit $0$. A category enriched over $([0, \infty], \max, 0)$ is a set with $d(x, x) = 0$ and $d(x, z) \le \max(d(x, y), d(y, z))$. With the three extra conditions this is an [[ultrametric]] space (@def:ms-ultrametric), for example $\mathbb{Q}$ with the $p$-adic distance. The internal hom for $\max$ is another one: $[u, v] = v$ for $u < v$ and $[u, v] = 0$ for $u \ge v$.
 
 ::: check chk:enrc-lawvere
 1. Is $d(x, y) = (y - x)^2$ on $\mathbb{R}$ a Lawvere metric? Is $d(x, y) = \sqrt{|x - y|}$?

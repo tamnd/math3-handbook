@@ -11,7 +11,7 @@ Let $(\mathcal{V}, \otimes, I)$ be a monoidal category. An **enriched category**
 $$ M_{a, b, c} \colon \mathcal{A}(b, c) \otimes \mathcal{A}(a, b) \to \mathcal{A}(a, c) , \qquad j_a \colon I \to \mathcal{A}(a, a) $$
 such that for all objects $a$, $b$, $c$, $d$
 $$ M \circ (M \otimes 1) = M \circ (1 \otimes M) \circ \alpha , \qquad M \circ (j_b \otimes 1) = \lambda , \qquad M \circ (1 \otimes j_a) = \rho . $$ {#eq:enrc-axioms}
-Here $\alpha$ belongs to $\mathcal{A}(c, d)$, $\mathcal{A}(b, c)$, $\mathcal{A}(a, b)$, and $\lambda$ and $\rho$ to $\mathcal{A}(a, b)$ (@fig:enrc-composition). It is small if its objects form a set.
+The first law is shown in @fig:enrc-composition. The category is small if its objects form a set.
 :::
 
 ::: figure fig:enrc-composition {fig=f14-enrc-composition width=0.95}
@@ -35,8 +35,7 @@ These are the laws of a category. From @eq:enrc-dot-laws we get back @eq:enrc-ax
 ## Functors and transformations
 
 ::: definition def:enrc-functor (Enriched functor)
-Let $\mathcal{A}$ and $\mathcal{B}$ be $\mathcal{V}$-categories. An **enriched functor**, or $\mathcal{V}$-functor, $F \colon \mathcal{A} \to \mathcal{B}$ is an object $F(a)$ of $\mathcal{B}$ for each object $a$ of $\mathcal{A}$, and morphisms $F_{a, b} \colon \mathcal{A}(a, b) \to \mathcal{B}(F(a), F(b))$ of $\mathcal{V}$ with
-$$ F_{a, c} \circ M = M \circ (F_{b, c} \otimes F_{a, b}) , \qquad F_{a, a} \circ j_a = j_{F(a)} . $$
+Let $\mathcal{A}$ and $\mathcal{B}$ be $\mathcal{V}$-categories. An **enriched functor**, or $\mathcal{V}$-functor, $F \colon \mathcal{A} \to \mathcal{B}$ is an object $F(a)$ of $\mathcal{B}$ for each object $a$ of $\mathcal{A}$, and morphisms $F_{a, b} \colon \mathcal{A}(a, b) \to \mathcal{B}(F(a), F(b))$ of $\mathcal{V}$ with $F_{a, c} \circ M = M \circ (F_{b, c} \otimes F_{a, b})$ and $F_{a, a} \circ j_a = j_{F(a)}$.
 :::
 
 For $f \colon X \to \mathcal{A}(a, b)$ we write $F(f) = F_{a, b} \circ f$. The two equations say $F(f \cdot g) = F(f) \cdot F(g)$ and $F(j_a) = j_{F(a)}$.
@@ -46,7 +45,7 @@ A natural transformation has a morphism $\theta_a \colon F(a) \to G(a)$ for each
 ::: definition def:enrc-transformation (Enriched natural transformation)
 Let $F, G \colon \mathcal{A} \to \mathcal{B}$ be $\mathcal{V}$-functors. An **enriched natural transformation**, or $\mathcal{V}$-natural transformation, $\theta \colon F \Rightarrow G$ is a family of morphisms $\theta_a \colon I \to \mathcal{B}(F(a), G(a))$ with
 $$ \theta_b \cdot F_{a, b} = G_{a, b} \cdot \theta_a \colon \mathcal{A}(a, b) \to \mathcal{B}(F(a), G(b)) $$ {#eq:enrc-natural}
-for all objects $a$ and $b$. The left side starts at $I \otimes \mathcal{A}(a, b)$ and the right side at $\mathcal{A}(a, b) \otimes I$.
+for all objects $a$ and $b$.
 :::
 
 For $\mathcal{V} = \mathsf{Set}$ this is the square $\theta_b \circ F(f) = G(f) \circ \theta_a$ for each $f$. None of the three definitions needs a braiding, since no two hom objects change places.
@@ -89,7 +88,7 @@ The first term is $(1 \otimes \sigma_{X, Y}) \circ \sigma_{X \otimes Y, Z}$, so 
 *Part 3.* The composition of $(\mathcal{A}^{\mathrm{op}})^{\mathrm{op}}$ is $M \circ \sigma \circ \sigma = M$. For $\sigma \colon \mathcal{A} \otimes \mathcal{B} \to \mathcal{B} \otimes \mathcal{A}$, both sides of the condition on a composite are $M \otimes M$ after a morphism $A_2 B_2 A_1 B_1 \to B_2 B_1 A_2 A_1$ made of $\sigma$. By the hexagons each of these exchanges $A_2$ with $B_2$, $A_1$ with $B_1$ and $A_2$ with $B_1$ once. One of them starts with two more moves, $B_2$ past $A_1$ and back, and these cancel by symmetry.
 :::
 
-If the braiding is not a symmetry, the inverse braiding gives a second opposite category, and only one after the other leads back to $\mathcal{A}$. We always use $\sigma_{\mathcal{A}(c, b), \mathcal{A}(b, a)}$.
+If the braiding is not a symmetry, the inverse braiding gives a second opposite category, and only one after the other leads back to $\mathcal{A}$.
 
 ::: check chk:enrc-categories
 1. Let $A$ and $B$ be algebras over $K$. What is a $\mathsf{Vect}_K$-functor $\mathsf{B}A \to \mathsf{B}B$, and what is a transformation between two of them?
