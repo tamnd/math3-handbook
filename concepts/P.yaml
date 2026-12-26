@@ -4745,6 +4745,60 @@
     vi: []
   home: P5/04-equipartition/08-aepr-ergodic
   prerequisites: [entropy-rate]
+- id: uniquely-decodable-code
+  term:
+    en: uniquely decodable code
+    vi: mã giải mã được duy nhất
+  forms:
+    en: [uniquely decodable codes, uniquely decodable]
+    vi: [giải mã được duy nhất]
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [prefix-code]
+- id: sardinas-patterson-test
+  term:
+    en: Sardinas-Patterson test
+    vi: phép thử Sardinas-Patterson
+  forms:
+    en: [test of Sardinas and Patterson]
+    vi: []
+  home: P5/05-source-coding/02-srcd-codes
+  prerequisites: [uniquely-decodable-code]
+- id: kraft-mcmillan-inequality
+  term:
+    en: McMillan's inequality
+    vi: bất đẳng thức McMillan
+  forms:
+    en: [inequality of McMillan]
+    vi: []
+  home: P5/05-source-coding/03-srcd-kraft
+  prerequisites: [uniquely-decodable-code, kraft-inequality]
+- id: shannon-code-lengths
+  term:
+    en: Shannon code
+    vi: mã Shannon
+  forms:
+    en: [Shannon codes]
+    vi: []
+  home: P5/05-source-coding/04-srcd-bounds
+  prerequisites: [shannon-entropy, kraft-inequality]
+- id: shannon-fano-elias-code
+  term:
+    en: Shannon-Fano-Elias code
+    vi: mã Shannon-Fano-Elias
+  forms:
+    en: [Shannon-Fano-Elias codes]
+    vi: []
+  home: P5/05-source-coding/06-srcd-elias
+  prerequisites: [prefix-code, distribution-function]
+- id: arithmetic-code
+  term:
+    en: arithmetic code
+    vi: mã số học
+  forms:
+    en: [arithmetic codes, arithmetic coding, arithmetic coder]
+    vi: []
+  home: P5/05-source-coding/07-srcd-arithmetic
+  prerequisites: [shannon-fano-elias-code]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process

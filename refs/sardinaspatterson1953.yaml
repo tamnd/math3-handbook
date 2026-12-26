@@ -1,0 +1,9 @@
+key: sardinaspatterson1953
+type: inproceedings
+authors: [August A. Sardinas, George W. Patterson]
+title: A necessary and sufficient condition for the unique decomposition of coded messages
+booktitle: "Convention Record of the I.R.E., 1953 National Convention, Part 8: Information Theory"
+year: 1953
+pages: 104-108
+open: false
+note: Gives the test with rests that decides if a finite code is uniquely decodable.
