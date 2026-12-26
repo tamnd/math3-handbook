@@ -55,7 +55,7 @@ Let $\mathbb{G}$ be a cyclic group of odd prime order $q$ with generator $g$. Th
 :::
 
 ::: exercise exr:dlgc-hashed-elgamal {level=3}
-Prove @prop:dlgc-hashed-elgamal. Write out the games $G_0$ and $G_1$, show that they agree until the event $E$, and show that $\mathcal{B}$ answers the oracle queries of $\mathcal{A}$ with the right law, including the queries that $\mathcal{A}$ makes after the challenge.
+Prove @prop:dlgc-hashed-elgamal. Write out the games $G_0$ and $G_1$, and show that they agree until the event $E$. Then show that $\mathcal{B}$ answers the oracle queries of $\mathcal{A}$ with the right law, including the queries that $\mathcal{A}$ makes after the challenge.
 :::
 
 ::: exercise exr:dlgc-generic-cdh {level=3}
@@ -65,17 +65,17 @@ Use the proof of @thm:dlgc-generic-bound with polynomials $a + bX + cY$, and the
 :::
 
 ::: exercise exr:dlgc-light-fails {level=3}
-Show that the light scheme of Cramer and Shoup (@def:dlgc-cramer-shoup) is not secure under chosen ciphertexts in the sense of @def:rsac-pke-security: give an adversary that makes one decryption query after the challenge and has advantage $\frac12$. Why does the same query fail against the full scheme, unless the adversary finds a collision of the hash?
+Show that the light scheme of Cramer and Shoup (@def:dlgc-cramer-shoup) is not secure under chosen ciphertexts in the sense of @def:rsac-pke-security. Give an adversary that makes one decryption query after the challenge and has advantage $\frac12$. Why does the same query fail against the full scheme, unless the adversary finds a collision of the hash?
 :::
 
 ::: exercise exr:dlgc-cramer-shoup-full {level=4 source=cramershoup1998}
 Prove @prop:dlgc-cramer-shoup-full with a bound of the form
 $$ \mathrm{Adv}(\mathcal{A}) \le \mathrm{Adv}_{\mathrm{DDH}}(\mathcal{B}_1) + \mathrm{Adv}_{\mathrm{CR}}(\mathcal{B}_2) + \frac{Q + 1}{q} . $$
-Follow the three steps of the proof of @thm:dlgc-cramer-shoup, and treat the queries after the challenge in three cases: the same $(u_1, u_2, e)$ as the challenge, a different triple with the same hash, and a different hash.
+Follow the three steps of the proof of @thm:dlgc-cramer-shoup. The queries after the challenge fall into three cases: the same $(u_1, u_2, e)$ as the challenge, a different triple with the same hash, and a different hash.
 :::
 
 ::: exercise exr:dlgc-relations {level=4 source=adleman1979}
-Let $\Psi(x, B)$ be the count of $B$-smooth integers in $[1, x]$. Assume that $\Psi(x, x^{1/u}) = x\, u^{-u(1 + o(1))}$ when $u \to \infty$ and $u < (\ln x)^{1/2}$, that a power $r^k \bmod p$ is smooth with the probability that a uniform integer below $p$ is smooth, that about $\pi(B)$ relations reach full rank, that the test whether one integer below $p$ is $B$-smooth costs $L_p[1/2, o(1)]$ operations, and that a sparse system of $n$ equations is solved with $n^{2 + o(1)}$ operations. Put $B = L_p[1/2, c]$. Show that the relations cost $L_p[1/2, c + 1/(2c)]$ and the linear algebra $L_p[1/2, 2c]$, and that the choice $c = 1/\sqrt{2}$ gives the total $L_p[1/2, \sqrt{2}]$. What do the cost of the relations and the total become if each test is plain trial division by the $\pi(B)$ primes up to $B$?
+Let $\Psi(x, B)$ be the count of $B$-smooth integers in $[1, x]$. Assume that $\Psi(x, x^{1/u}) = x\, u^{-u(1 + o(1))}$ when $u \to \infty$ and $u < (\ln x)^{1/2}$, that a power $r^k \bmod p$ is smooth with the probability that a uniform integer below $p$ is smooth, and that about $\pi(B)$ relations reach full rank. Assume also that the test whether one integer below $p$ is $B$-smooth costs $L_p[1/2, o(1)]$ operations. Last, assume that a sparse system of $n$ equations is solved with $n^{2 + o(1)}$ operations. Put $B = L_p[1/2, c]$. Show that the relations cost $L_p[1/2, c + 1/(2c)]$ and the linear algebra $L_p[1/2, 2c]$, and that the choice $c = 1/\sqrt{2}$ gives the total $L_p[1/2, \sqrt{2}]$. What do the cost of the relations and the total become if each test is plain trial division by the $\pi(B)$ primes up to $B$?
 :::
 
 ::: exercise exr:dlgc-compute {level=2 compute=true}

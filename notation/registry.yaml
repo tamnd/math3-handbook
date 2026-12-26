@@ -710,6 +710,8 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
       - scope: C4/12-nonconvex
         meaning: a Lipschitz constant, of the gradient of f, or of f itself for a global method
       - scope: N1/17-differential-equations
@@ -3423,6 +3425,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C9/06-discrete-logarithms
+        meaning: 'an encoding of Z/qZ by strings in the generic group model'
       - scope: C4/09-interior-point
         meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
@@ -11939,6 +11943,8 @@ symbols:
     concept: aperiodic-chain
     volume: P4
     local:
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the defect z - xy of a triple (g^x, g^y, g^z)'
       - scope: C8/04-small-oscillations
         meaning: the amplitude of the motion of a pivot
       - scope: D5/12-expander-codes
@@ -12502,6 +12508,15 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
+  # C9 Cryptography, Chapter 6
+  - latex: '\mathrm{Adv}_{\mathrm{CDH}}'
+    meaning: 'the advantage of an adversary for the computational Diffie-Hellman problem'
+    concept: computational-diffie-hellman
+    volume: C9
+  - latex: '\mathrm{Adv}_{\mathrm{DDH}}'
+    meaning: 'the advantage of a distinguisher for the decisional Diffie-Hellman problem'
+    concept: decisional-diffie-hellman
+    volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space

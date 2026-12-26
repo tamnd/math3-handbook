@@ -17,7 +17,7 @@ title: Summary
 | --- | --- | --- |
 | $(\mathbb{G}, q, g)$ | a cyclic group of prime order $q$ with generator $g$, from a group generator $\mathrm{Gen}$ | @sec:dlgc-assumptions |
 | $\mathrm{Adv}_{\mathrm{CDH}}$, $\mathrm{Adv}_{\mathrm{DDH}}$ | the advantages for the computational and the decisional problem | @sec:dlgc-assumptions |
-| $\bigl(\frac{y}{p}\bigr)$ | the Legendre symbol of $y$ modulo $p$ | @sec:dlgc-assumptions |
+| $\left(\frac{y}{p}\right)$ | the Legendre symbol of $y$ modulo $p$ | @sec:dlgc-assumptions |
 | $d = z - xy$ | the defect of the triple $(g^x, g^y, g^z)$ | @sec:dlgc-self-reduction |
 | $(c_1, c_2)$ | an ElGamal ciphertext | @sec:dlgc-elgamal |
 | $(u_1, u_2, e, v)$ | a ciphertext of Cramer and Shoup | @sec:dlgc-cramer-shoup |
