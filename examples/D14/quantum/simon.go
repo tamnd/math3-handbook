@@ -7,8 +7,7 @@ import (
 
 // region simon
 
-// Round is one round of Simon's algorithm for f on words of n bits: a random word y with an even
-// number of common ones with the hidden word s.
+// Round is one round of Simon's algorithm: a random word y with y.s = 0 for the hidden word s of f.
 func Round(n int, f func(uint64) uint64, rng *rand.Rand) uint64 {
 	psi := Basis(2*n, 0)
 	for q := range n {
