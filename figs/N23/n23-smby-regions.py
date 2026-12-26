@@ -27,14 +27,15 @@ ALT = ("Two circles in the plane touch from the inside at the point 1: a small d
 
 @figure("n23-smby-regions", size=(FULL * 0.78, 2.6), alt=ALT)
 def regions(c):
-    c.region([(-6.2, -3.4), (1, -3.4), (1, 3.4), (-6.2, 3.4)], color="series3", k=0.92, edge=None, width=0)
+    c.region([(-8, -3.25), (1, -3.25), (1, 3.25), (-8, 3.25)], color="series3", k=0.92, edge=None, width=0)
     c.region([(-2 + 3 * math.cos(math.radians(t)), 3 * math.sin(math.radians(t))) for t in range(0, 360, 2)],
              color="series1", k=0.72, edge="series1", width=0.9)
     c.region([(math.cos(math.radians(t)), math.sin(math.radians(t))) for t in range(0, 360, 3)], color="series1", k=0.35,
              edge="series1", width=0.9)
-    c.axes(-6.2, 2.4, -3.4, 3.4, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z", xticks=[-5, -2],
-           yticks=(), over=0.35, zero="")
-    c.segment((1, -3.4), (1, 3.4), color="series3", width=1.1)
+    c.axes(-8, 3.0, -3.25, 3.25, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z", xticks=[-5, -2],
+           yticks=(), over=0.35, zero="", bare=("x-5",))
+    c.label((-5, 0), "-5", pos="below left", size="footnotesize", gap=3)
+    c.segment((1, -3.25), (1, 3.25), color="series3", width=1.1)
     c.point((1, 0), "1", pos="below right", r=2.2, size="footnotesize")
     c.label((-3.6, 1.2), r"(E, 2)", pos="center", size="footnotesize", color="series1")
-    c.text((-5.2, 2.6), "Borel", pos="center", size="footnotesize", color="series3")
+    c.text((-6.6, 2.4), "Borel", pos="center", size="footnotesize", color="series3")

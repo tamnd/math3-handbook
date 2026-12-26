@@ -43,7 +43,7 @@ func TestCesaro(t *testing.T) {
 	near(t, "order 1, 999 terms", Mean(Cesaro(1), s, 998), 0.5005005, 5e-8)
 	near(t, "order 1, 1000 terms", Mean(Cesaro(1), s, 999), 0, 1e-12)
 	near(t, "order 2, 999 terms", Mean(Cesaro(2), s, 998), 0.25075075, 5e-9)
-	near(t, "order 2, 1000 terms", Mean(Cesaro(2), s, 999), 0.25025025, 5e-9)
+	near(t, "order 2, 1000 terms", Mean(Cesaro(2), s, 999), 0.25024975, 5e-9)
 }
 
 // The sum of (-2)^n is 1/3 by (E, 1): the factor of the error is -1/2.

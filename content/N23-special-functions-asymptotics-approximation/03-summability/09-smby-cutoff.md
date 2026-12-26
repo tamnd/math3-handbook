@@ -44,7 +44,7 @@ All columns tend to $-\frac1{12} = -0.0833333$. The sums themselves are far apar
 :::
 
 ::: figure fig:smby-parabola {fig=n23-smby-parabola width=1}
-(a) The smooth cutoff sums of $1 + 2 + 3 + \cdots$ against $N$ for the functions $\eta_3$, $\eta_2$ and $\eta_1$ of @ex:smby-cutoffs, from top to bottom. The dashed parabolas $C_\eta N^2 - \frac{1}{12}$ are different, but they meet the vertical axis in the same point $-\frac{1}{12}$ (dot). (b) The sums minus $C_\eta N^2$ for $2 \le N \le 12$. All three curves approach the level $-\frac{1}{12}$ (dashed).
+(a) The smooth cutoff sums of $1 + 2 + 3 + \cdots$ against $N$ for the functions $\eta_3$, $\eta_2$ and $\eta_1$ of @ex:smby-cutoffs, from top to bottom. The dashed parabolas $C_\eta N^2 - \frac{1}{12}$ are different, but they meet the vertical axis in the same point $-\frac{1}{12}$ (dot). (b) The sums minus $C_\eta N^2$ for $2 \le N \le 12$. All three curves approach the level $-\frac{1}{12}$ (dashed), the curve of $\eta_3$ with waves of decreasing height.
 :::
 
 The exponential function $e^{-x}$ has no compact support, but here we can calculate directly. Since $\sum_{n \ge 1} n x^n = \frac{x}{(1 - x)^2}$,

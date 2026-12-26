@@ -27,7 +27,8 @@ for _i in ETA:
 
 ALT = ("Left: three solid curves over N from 0 to 6 rise with different speed. Three dashed parabolas start in one dot a "
        "little below the origin, and each parabola soon meets one of the curves. Right: the three curves without the "
-       "leading terms for N from 2 to 12. They come close to a dashed horizontal line at -1/12.")
+       "leading terms for N from 2 to 12. They come close to a dashed horizontal line at -1/12, two of them soon and the "
+       "third one with waves of decreasing height.")
 
 
 @figure("n23-smby-parabola", size=(FULL, 2.4), aspect="auto", alt=ALT, panels=2, share=False)
@@ -43,7 +44,7 @@ def parabola(a, b):
     diff = {i: [(k / 20, smooth(i, k / 20) - C[i] * (k / 20) ** 2) for k in range(40, 241)] for i in ETA}
     lo, hi = min(y for p in diff.values() for _, y in p), max(y for p in diff.values() for _, y in p)
     assert -0.2 < lo < hi < -0.01
-    b.axes(1.5, 12, -0.21, 0.0, xlabel="N", ylabel="", xticks=[2, 4, 6, 8, 10, 12], yticks=[-1 / 12, 0],
+    b.axes(1.5, 12.5, -0.21, 0.012, xlabel="N", ylabel="", xticks=[2, 4, 6, 8, 10, 12], yticks=[-1 / 12, 0],
            yticklabels=[r"-\tfrac1{12}", "0"], over=0.004, zero="", origin=(1.5, -0.21))
     b.segment((1.5, -1 / 12), (12, -1 / 12), color="muted", width=0.9, dash="dashed")
     for i in ETA:
