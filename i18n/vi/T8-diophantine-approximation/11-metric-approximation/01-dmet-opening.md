@@ -36,7 +36,7 @@ Theo @eq:dmet-measure, tổng các độ đo $\operatorname{leb}(A_q)$ là hữu
 Với cuộc cược thứ hai, $\psi(q) = \frac1{q(\log q)^2}$. Vì $\varphi(q) \leq q$, tổng trong @prop:dmet-convergence không quá $\sum\frac1{q(\log q)^2} < \infty$. Đừng nhận cuộc cược này: hầu mọi $\xi$ đều thua.
 
 Với cuộc cược thứ nhất, tổng là $\sum\frac{\varphi(q)}{q^2\log q}$. Thừa số $\frac{\varphi(q)}q$ nhỏ với một số $q$, nhưng không nhỏ theo trung bình. Đặt $\Phi(x) = \sum_{n\leq x}\varphi(n)$. Vì $\Phi(x) = \frac3{\pi^2}x^2 + O(x\log x)$ (T1, @prop:arf-phi-sum), ta có
-$$ \Phi(2n) - \Phi(n) \geq \frac{n^2}2 \quad \text{với mọi } n \text{ đủ lớn}, $$ {#eq:dmet-phi-block}
+$$ \Phi(2n) - \Phi(n) \geq \frac{n^2}2 \quad \text{với mọi số đủ lớn } n, $$ {#eq:dmet-phi-block}
 vì $\frac9{\pi^2} = 0.91\ldots$. Vậy các $q$ với $2^k < q \leq 2^{k+1}$ đóng góp ít nhất $\frac{4^k}2 \cdot \frac1{4^{k+1}(k+1)\log2}$, tức là một hằng số nhân với $\frac1{k+1}$. Tổng này phân kỳ. Bây giờ mệnh đề không nói gì.
 
 Dưới đây là tổng các độ dài từ $q = 10$ đến $Q$, và độ đo của hợp các khoảng. Chương trình bên dưới cho một cận dưới và một cận trên, và hai cận này trùng nhau ở mọi chữ số được in.

@@ -66,8 +66,8 @@ reviewed_by: ""
 
 ::: solution exr:dsun-six
 Một phép tìm cho $(1, 0)$, $(0, 1)$, $(-1, -1)$, $(2, -1)$, $(1, 3)$ và $(-3, -2)$. Với $F = x^3 - 3xy^2 + y^3$, ta khai triển và được
-$$ F(-y, x - y) = -y^3 + 3y(x - y)^2 + (x - y)^3 = x^3 - 3xy^2 + y^3 . $$
-Ma trận của ánh xạ này có đa thức đặc trưng $t^2 + t + 1$, nên lập phương của nó là ma trận đơn vị. Các quỹ đạo là $(1, 0) \mapsto (0, 1) \mapsto (-1, -1)$ và $(2, -1) \mapsto (1, 3) \mapsto (-3, -2)$. Không có nghiệm nào khác [@bennett2001b, Section 1].
+$$ F(-y, x - y) = -y^3 + 3y(x - y)^2 + (x - y)^3 = x^3 - 3xy^2 + y^3 , $$
+và ma trận của ánh xạ này có đa thức đặc trưng $t^2 + t + 1$, nên lập phương của nó là ma trận đơn vị. Các quỹ đạo là $(1, 0) \mapsto (0, 1) \mapsto (-1, -1)$ và $(2, -1) \mapsto (1, 3) \mapsto (-3, -2)$. Không có nghiệm nào khác [@bennett2001b, Section 1].
 :::
 
 ::: solution exr:dsun-two

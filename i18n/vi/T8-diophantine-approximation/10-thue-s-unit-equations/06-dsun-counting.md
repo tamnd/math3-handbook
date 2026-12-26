@@ -1,7 +1,7 @@
 ---
 title: "Đếm và tìm"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/06-dsun-counting.md
-source_hash: "99f57570"
+source_hash: "3b6b72e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Phần (1) là của Evertse [@evertse1984], phần (2) là của Beukers và Sc
 Cho $F$ là một dạng hai biến có bậc ít nhất $3$, có hệ số nguyên và bất khả quy trên $\mathbb{Q}$, và cho $p_1, \dots, p_t$ là các số nguyên tố. Phương trình $F(x, y) = \pm p_1^{z_1}\cdots p_t^{z_t}$ theo các số nguyên $x$, $y$ với $\gcd(x, y) = 1$ và $z_1, \dots, z_t \geq 0$ là một **phương trình Thue-Mahler**.
 :::
 
-Mahler chứng minh vào năm 1933 rằng nó có hữu hạn nghiệm [@mahler1933]. Ta có điều này từ @thm:dsun-s-unit. Cho $L$ là một trường chứa mọi nghiệm $\theta_i$ của $F(t, 1)$. Với $S$ đủ lớn, các thừa số $x - \theta_iy$ của một nghiệm là các phần tử $S$-khả nghịch của $L$. Đồng nhất thức Siegel @eq:dsun-siegel-identity, chia cho vế phải của nó, là một phương trình $u + v = 1$ trong các phần tử $S$-khả nghịch, nên chỉ còn lại hữu hạn cặp nguyên tố cùng nhau $(x, y)$. @exr:dsun-from-units yêu cầu trình bày các chi tiết. Với phần (3) của @thm:dsun-bounds, kết quả này hữu hiệu. Chẳng hạn, $x^3 - 2y^3 = \pm2^{z_1}3^{z_2}$ có các nghiệm $(1, 0)$, $(0, 1)$, $(1, 1)$, $(1, -1)$, $(2, 1)$ và $(5, 4)$, và sai khác một dấu chung, không có nghiệm nào khác với $\lvert x\rvert, \lvert y\rvert \leq 60$.
+Mahler chứng minh vào năm 1933 rằng nó có hữu hạn nghiệm [@mahler1933]. Ta có điều này từ @thm:dsun-s-unit. Cho $L$ là một trường chứa mọi nghiệm $\theta_i$ của $F(t, 1)$. Với $S$ đủ lớn, các thừa số $x - \theta_iy$ của một nghiệm là các phần tử $S$-khả nghịch của $L$. Đồng nhất thức Siegel @eq:dsun-siegel-identity, chia cho vế phải của nó, là một phương trình $u + v = 1$ trong các phần tử $S$-khả nghịch, nên chỉ còn lại hữu hạn cặp nguyên tố cùng nhau $(x, y)$. @exr:dsun-from-units yêu cầu trình bày chi tiết lập luận này cho một phương trình Thue. Với phần (3) của @thm:dsun-bounds, kết quả này hữu hiệu. Chẳng hạn, $x^3 - 2y^3 = \pm2^{z_1}3^{z_2}$ có các nghiệm $(1, 0)$, $(0, 1)$, $(1, 1)$, $(1, -1)$, $(2, 1)$ và $(5, 4)$, và sai khác một dấu chung, không có nghiệm nào khác với $\lvert x\rvert, \lvert y\rvert \leq 60$.
 
 ::: check chk:dsun-counting
 1. Viết ra sáu nghiệm của $x + y = 1$ đến từ $1 + 8 = 9$.

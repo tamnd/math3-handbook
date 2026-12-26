@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/summary.md
-source_hash: "ecfa7685"
+source_hash: "9ab45162"
 translator: agent
 reviewed_by: ""
 ---

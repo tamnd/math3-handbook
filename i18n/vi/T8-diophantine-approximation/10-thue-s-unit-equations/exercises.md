@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/exercises.md
-source_hash: "da9a81f9"
+source_hash: "aaf3b313"
 translator: agent
 reviewed_by: ""
 ---

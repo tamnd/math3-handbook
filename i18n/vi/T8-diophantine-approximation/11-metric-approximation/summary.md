@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T8-diophantine-approximation/11-metric-approximation/summary.md
-source_hash: "fd21fa23"
+source_hash: "1d89f181"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Các tập độc lập theo trung bình có giới hạn trên với độ đo dương (@lem:dmet-quasi-independence). Cùng với cận của các phần chồng nhau (@lem:dmet-overlap), điều này cho định lý Duffin-Schaeffer (@thm:dmet-duffin-schaeffer) và định lý Khinchin (@cor:dmet-khinchin).
 - Với mọi $\psi$, độ đo là $1$ khi và chỉ khi $\sum\psi(q)\frac{\varphi(q)}q$ phân kỳ (@thm:dmet-koukoulopoulos-maynard, phát biểu mà không chứng minh).
 - $W(\tau)$ có số chiều $\frac2\tau$ với $\tau \geq 2$ (@thm:dmet-jarnik-besicovitch).
-- Các tập thắng của trò chơi Schmidt có số chiều $1$ (@thm:dmet-winning-dimension), và một số đếm được các tập như vậy có điểm chung (@prop:dmet-winning-intersection). Các số xấp xỉ kém tạo thành một tập như vậy (@thm:dmet-bad-winning).
+- Các tập thắng của trò chơi Schmidt có số chiều $1$ (@thm:dmet-winning-dimension), và một số đếm được các tập thắng với cùng một $\alpha$ có điểm chung (@prop:dmet-winning-intersection). Các số xấp xỉ kém tạo thành một tập như vậy (@thm:dmet-bad-winning).
 - Với các hệ dạng có $m \geq 2$ biến và một $\psi$ không tăng, tổng $\sum r^{m-1}\psi(r)^n$ quyết định (@thm:dmet-groshev).
 - Giả thuyết Littlewood đúng bên ngoài một tập có số chiều $0$ (@thm:dmet-littlewood-exceptions, phát biểu mà không chứng minh).
 

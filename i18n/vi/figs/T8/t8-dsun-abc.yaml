@@ -1,3 +1,4 @@
-# The alt text of figs/T8/t8-dsun-abc.py in Vietnamese.
+# Labels and alt text of figs/T8/t8-dsun-abc.py in Vietnamese.
+'$\log\mathrm{rad}(abc)$': '$\log\mathrm{rad}(abc)$'
 alt:
   t8-dsun-abc: "Một đám điểm nhỏ trong mặt phẳng, với log rad(abc) từ 0 đến 20 trên trục ngang và log c từ 0 đến 7 trên trục đứng. Hầu hết các điểm nằm bên phải đường thẳng mà trên đó hai giá trị bằng nhau. 31 điểm lớn hơn nằm phía trên đường thẳng. Điểm ứng với 3 + 125 = 128 cách xa đường thẳng nhất theo tỉ lệ."
