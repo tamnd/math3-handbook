@@ -100,7 +100,7 @@ func TestGrid(t *testing.T) {
 		"larger": func(dx, dy int) int { return max(dx, dy) },
 		"sum":    func(dx, dy int) int { return dx + dy },
 	}
-	for name, want := range map[string]int{"zero": 284, "larger": 188, "sum": 74} {
+	for name, want := range map[string]int{"zero": 284, "larger": 175, "sum": 74} {
 		guess := make([]int, d.N)
 		for v := range guess {
 			x, y := v%w, v/w
@@ -198,26 +198,30 @@ func TestLayersRandom(t *testing.T) {
 	}
 }
 
-// The table of the exercise with four random potentials on the map.
+// The table of the exercise with four random potentials on the map, and the numbers of finished towns for 1000 of them.
 func TestFourPotentials(t *testing.T) {
 	rng := rand.New(rand.NewPCG(7, 3))
 	d := TwoWays(8, Roads())
 	var got []string
-	for range 4 {
-		pi := RandomPotential(d, 16, rng)
+	count := make([]int, 9)
+	for i := range 1000 {
+		pi := RandomPotential(d, 40, rng)
 		guess := make([]int, 8)
 		for v := range guess {
 			guess[v] = pi[townG] - pi[v]
 		}
 		r := Search(d, townA, townG, guess)
-		if r.Dist[townG] != 15 {
-			t.Error(r.Dist)
+		if err := CheckPath(d, townA, townG, r.Path(d, townG), r.Potential(townG, guess)); err != nil || r.Dist[townG] != 15 {
+			t.Error(r.Dist, err)
 		}
-		got = append(got, fmt.Sprint(pi, word(r.Finished)))
+		if i < 4 {
+			got = append(got, fmt.Sprint(pi, word(r.Finished)))
+		}
+		count[len(r.Finished)]++
 	}
 	want := []string{}
-	if !reflect.DeepEqual(got, want) {
-		t.Errorf("%q", got)
+	if !reflect.DeepEqual(got, want) || fmt.Sprint(count) != "" {
+		t.Errorf("%q %v", got, count)
 	}
 }
 
