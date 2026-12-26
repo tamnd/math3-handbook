@@ -25,7 +25,7 @@ Ma trận @eq:slin-retraction là symplectic với mỗi $t$. Nó là $P$ khi $t
 Định lý này viết $\operatorname{Sp}(2n)$ thành tích của $U(n)$ và không gian các lôgarit $\log S$. Chúng là các ma trận đối xứng của $\mathfrak{sp}(2n)$, một không gian vectơ có số chiều $n(2n + 1) - n^2 = n(n + 1)$. Với $n = 1$, đây là một đường tròn nhân với một mặt phẳng, tức là một xuyến đặc mở (@fig:slin-polar).
 
 ::: figure fig:slin-polar {fig=g16-slin-polar width=0.95}
-Nhóm $\operatorname{Sp}(2)$. (a) Một xuyến đặc mở: góc quay quanh xuyến ứng với $U$, và vị trí trong mặt cắt ngang ứng với $S$. Lõi tô màu là đường tròn $U(1)$, và mũi tên là đường @eq:slin-retraction của một ma trận. (b) Phép trượt $(q, p) \mapsto (q + p, p)$. Nó đưa đường tròn đơn vị đến elip. Các mũi tên là ảnh của hai vectơ cơ sở qua $U$ và qua $P$.
+Nhóm $\operatorname{Sp}(2)$. (a) Một xuyến đặc mở: góc quay quanh xuyến ứng với $U$, và vị trí trong mặt cắt ngang ứng với $S$. Lõi tô màu là đường tròn $U(1)$, và mũi tên là đường @eq:slin-retraction của một ma trận. (b) Phép trượt $(q, p) \mapsto (q + p, p)$. Nó biến đường tròn đơn vị thành hình elip. Các mũi tên là ảnh của hai vectơ cơ sở qua $U$ và qua $P$.
 :::
 
 ::: example ex:slin-shear-polar (Dạng cực của một phép trượt)

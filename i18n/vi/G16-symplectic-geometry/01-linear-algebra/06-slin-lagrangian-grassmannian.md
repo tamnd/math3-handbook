@@ -32,7 +32,7 @@ Nếu $L \cap i\mathbb{R}^n = 0$, thì $L$ chiếu đẳng cấu lên $\mathbb{R
 
 ## Bình phương của định thức
 
-Nếu $u\mathbb{R}^n = u'\mathbb{R}^n$, thì $u' = ur$ với $r \in O(n)$, nên $\det u' = \pm\det u$. Bình phương không nhìn thấy dấu. Vậy
+Nếu $u\mathbb{R}^n = u'\mathbb{R}^n$, thì $u' = ur$ với $r \in O(n)$, nên $\det u' = \pm\det u$. Bình phương không phụ thuộc vào dấu. Vậy
 $$ \rho(L) = \det(u)^2 , \qquad L = u\mathbb{R}^n , $$ {#eq:slin-rho}
 là một ánh xạ liên tục $\rho \colon \Lambda(n) \to S^1$. Nếu các cột của ma trận phức $Z$ là một cơ sở thực bất kỳ của $L$, thì $Z = uG$ với một ma trận thực khả nghịch $G$. Điều này cho $\rho(L) = \det(Z)^2/|\det Z|^2$.
 
