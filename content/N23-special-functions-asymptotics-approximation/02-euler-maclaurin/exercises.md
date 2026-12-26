@@ -37,7 +37,7 @@ Let $f$ be a polynomial of degree $d$.
 Let $f$ have six continuous derivatives on $[a, b]$, and let $h = \frac{b - a}{n}$. Simpson's rule is $S_n = \frac{4 Q_{2n}(f) - Q_n(f)}{3}$.
 
 1. Show that $S_n = \int_a^b f \, dx + \frac{h^4}{2880} (f'''(b) - f'''(a)) + O(h^6)$ as $n \to \infty$.
-2. For $f(x) = \frac1x$ on $[1, 2]$ and $n = 4$ the rule gives $S_4 = 0.6931545307$. Subtract the main part of the error. How many decimals of $\ln 2$ do you get before and after?
+2. For $f(x) = \frac1x$ on $[1, 2]$ and $n = 4$ the rule gives $S_4 = 0.6931545307$. Subtract the main part of $S_4 - \ln 2$. How many decimals of $\ln 2$ do you get before and after?
 :::
 
 ::: exercise exr:eums-sqrt {level=2}

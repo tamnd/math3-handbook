@@ -83,7 +83,7 @@ So $h$ is strictly concave on $[0, \frac12]$. We have $h(0) = (-1)^{m+1} B_{2m+1
 
 ## The periodic extension
 
-Let $\lfloor x \rfloor$ be the integer part of a real number $x$. The *periodic Bernoulli function* is
+The *periodic Bernoulli function* is
 $$ \tilde B_n(x) = B_n(x - \lfloor x \rfloor) , \qquad x \in \mathbb{R} . $$ {#eq:eums-periodic}
 It has the period 1. For $n \ge 2$ it is continuous, because $B_n(1) = B_n(0)$. For $n = 1$ it jumps at each integer $k$: the value there is $\tilde B_1(k) = -\frac12$, the limit from the right is $-\frac12$, and the limit from the left is $\frac12$. By part 1 of @prop:eums-bernoulli-rules,
 $$ \tilde B_{n+1}'(x) = (n + 1) \tilde B_n(x) , \qquad x \in \mathbb{R} \setminus \mathbb{Z} , \; n \ge 1 . $$ {#eq:eums-periodic-derivative}

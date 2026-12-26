@@ -34,7 +34,7 @@ Let $f(x) = \frac{1}{2 + \cos 2\pi x}$. Its integral over $[0, 1]$ is $\frac{1}{
 | 8 | $0.5773809524$ | $3.1 \cdot 10^{-5}$ |
 | 16 | $0.5773502700$ | $8.2 \cdot 10^{-10}$ |
 
-The number $e^{-2\pi a}$ is $q = 2 - \sqrt 3 = 0.268$, and for even $n$ the difference is $\frac{2}{\sqrt 3} \cdot \frac{q^n}{1 - q^n}$. This follows from the Fourier series $f(x) = \frac{1}{\sqrt 3} \sum_k (-q)^{|k|} e^{2\pi i k x}$. The rule with $n$ points cannot tell $e^{2\pi i k x}$ from 1 if $n$ divides $k$, so it adds the coefficients of all these $k$. The strip ends at the poles, and the size $q^n = e^{-2\pi a n}$ is the one of the theorem.
+The number $e^{-2\pi a}$ is $q = 2 - \sqrt 3 = 0.268$, and for even $n$ the difference is $\frac{2}{\sqrt 3} \cdot \frac{q^n}{1 - q^n}$. This follows from the Fourier series $f(x) = \frac{1}{\sqrt 3} \sum_k (-q)^{|k|} e^{2\pi i k x}$. The rule with $n$ points cannot tell $e^{2\pi i k x}$ from 1 if $n$ divides $k$, so it adds the coefficients of all these $k$. The strip ends at the poles, where $f$ is not bounded. So the theorem applies for each smaller $a$, and the exact size $q^n$ shows that no larger $a$ is possible.
 :::
 
 @fig:eums-trapezoid compares this function with $e^x$ on $[0, 1]$. The rule for $e^x$ has the correction $\frac{1}{12 n^2} (e - 1)$, and its error decreases only by the factor 4 when $n$ is doubled.

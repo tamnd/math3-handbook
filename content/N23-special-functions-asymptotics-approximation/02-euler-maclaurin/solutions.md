@@ -106,7 +106,7 @@ The coefficient of $t^n / n!$ on the right side is $m \cdot m^{-n} B_n(mx)$.
 :::
 
 ::: solution exr:eums-simpson
-1. Use @eq:eums-step with $m = 3$ for the steps $h$ and $\frac h2$. The coefficient of $h^{2j} T_j$ in $S_n$ is $\frac{4 \cdot 4^{-j} - 1}{3}$. It is 0 for $j = 1$ and $-\frac14$ for $j = 2$. Since $T_2 = -\frac{1}{720} (f'''(b) - f'''(a))$, the main part of the error is $\frac{h^4}{2880} (f'''(b) - f'''(a))$. The other parts are $O(h^6)$.
+1. Use @eq:eums-step with $m = 3$ for the steps $h$ and $\frac h2$. The coefficient of $h^{2j} T_j$ in $S_n$ is $\frac{4 \cdot 4^{-j} - 1}{3}$. It is 0 for $j = 1$ and $-\frac14$ for $j = 2$. Since $T_2 = -\frac{1}{720} (f'''(b) - f'''(a))$, the main part of $S_n - \int_a^b f \, dx$ is $\frac{h^4}{2880} (f'''(b) - f'''(a))$. The other parts are $O(h^6)$.
 2. Here $f'''(x) = -6 x^{-4}$, so $f'''(2) - f'''(1) = 5.625$, and the main part is $\frac{5.625}{256 \cdot 2880} = 7.63 \cdot 10^{-6}$. The rule exceeds $\ln 2 = 0.6931471806$ by $7.35 \cdot 10^{-6}$. After the subtraction we have $0.6931469013$, with an error of $2.8 \cdot 10^{-7}$. The number of correct decimals goes from five to six, and for larger $n$ the gain is larger.
 :::
 

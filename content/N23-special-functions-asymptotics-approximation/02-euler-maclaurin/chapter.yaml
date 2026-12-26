@@ -2,4 +2,4 @@ title: "Euler-Maclaurin summation and Stirling's formula"
 budget: 48
 concepts: [bernoulli-polynomial, euler-maclaurin-summation, stirling-series, binet-function, abel-plana-formula]
 figures: [n23-eums-staircase, n23-eums-bernoulli, n23-eums-periodic, n23-eums-corrections, n23-eums-sector, n23-eums-terms, n23-eums-trapezoid, n23-eums-contour, n23-eums-zeta]
-sources: [olver1974, andrewsaskeyroy1999, trefethenweideman2014, olver2026, stirling1730, euler1738b, euler1740, stieltjes1889, milovanovic2017, edwards1974, berndt1989, mathlib2026]
+sources: [olver1974, andrewsaskeyroy1999, trefethenweideman2014, olver2026, stirling1730, euler1738b, euler1741b, stieltjes1889, milovanovic2017, edwards1974, berndt1989, mathlib2026]

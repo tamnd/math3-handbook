@@ -6,7 +6,7 @@ title: Notes
 
 James Stirling computed logarithms of factorials with a series in 1730, and he found the constant $\frac12 \ln 2\pi$ [@stirling1730]. His series is not the one of this chapter. The series with the powers of $\frac1z$ is due to Abraham de Moivre, who first had the constant only as a number. The common name for both is Stirling's.
 
-Leonhard Euler stated the summation formula in a paper that was written in 1732 [@euler1738b], and he soon used it for the sum of all $1/k^2$ and for the constant $\gamma$ [@euler1740]. Colin Maclaurin found the formula independently and published it in his *Treatise of Fluxions* of 1742. Both worked without a remainder, by a calculation like the one with symbols in @sec:eums-opening. Siméon Denis Poisson gave the formula a remainder in the 1820s. He used trigonometric series, as in @prop:eums-fourier.
+Leonhard Euler stated the summation formula in a paper that was written in 1732 [@euler1738b], and he soon used it for the sum of all $1/k^2$ and for the constant $\gamma$ [@euler1741b]. Colin Maclaurin found the formula independently and published it in his *Treatise of Fluxions* of 1742. Both worked without a remainder, by a calculation like the one with symbols in @sec:eums-opening. Siméon Denis Poisson gave the formula a remainder in the 1820s. He used trigonometric series, as in @prop:eums-fourier.
 
 Jacques Binet found his two integrals for $\mu(z)$ in a long memoir of 1839. They need $\operatorname{Re} z > 0$. Thomas Stieltjes wanted the formula of Stirling also for $\operatorname{Re} z < 0$. In 1889 he derived it in the plane without the negative axis, with an error bound from the inequality $|x + z| \ge (x + |z|) \cos \frac\theta2$ [@stieltjes1889]. This is step 3 in the proof of @thm:eums-stirling.
 

@@ -16,7 +16,7 @@ $$ C = \sum_{k=a}^{n} f(k) - \int_a^n f(x) \, dx - \frac{f(n)}{2} - \sum_{j=1}^{
 :::
 
 ::: proof
-*Part 1.* Take @eq:eums-even-form with $b = n$, and write the integral of $\tilde B_{2m} f^{(2m)}$ over $[a, n]$ as the integral over $[a, \infty)$ minus the integral over $[n, \infty)$. Both exist, since $\tilde B_{2m}$ is bounded. This is @eq:eums-constant with
+*Part 1.* For $n = a$ the equation is the definition of $C$ below. For $n > a$ take @eq:eums-even-form with $b = n$, and write the integral of $\tilde B_{2m} f^{(2m)}$ over $[a, n]$ as the integral over $[a, \infty)$ minus the integral over $[n, \infty)$. Both exist, since $\tilde B_{2m}$ is bounded. This is @eq:eums-constant with
 $$ C = \frac{f(a)}{2} - \sum_{j=1}^{m} \frac{B_{2j}}{(2j)!} f^{(2j-1)}(a) - \frac{1}{(2m)!} \int_a^\infty \tilde B_{2m}(x) f^{(2m)}(x) \, dx . $$
 
 *Part 2.* Let $C(n)$ be the right side of @eq:eums-constant-error without its last term. For integers $b > n$, the difference $C(b) - C(n)$ is the error $E_m$ of @eq:eums-error on $[n, b]$. By @thm:eums-sign-of-error it lies between 0 and

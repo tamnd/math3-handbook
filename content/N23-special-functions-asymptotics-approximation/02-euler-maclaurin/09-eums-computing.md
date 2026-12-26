@@ -68,7 +68,7 @@ So $\zeta(\frac12) = -1.4603545088$ to ten decimals.
 ::: example ex:eums-square-roots (A sum of one hundred square roots)
 Let $s = -\frac12$. @eq:eums-zeta with $N = 100$ and $m = 1$ gives
 $$ \sum_{k=1}^{100} \sqrt k = \frac23 \cdot 100^{3/2} + \frac12 \cdot 100^{1/2} + \zeta \Big( -\frac12 \Big) + \frac{1}{24} \cdot 100^{-1/2} + E , \qquad |E| \le \frac{1}{1920} \cdot 100^{-5/2} . $$
-The bound is $|T_2(-\frac12)|$ from @prop:eums-zeta-error. With $\zeta(-\frac12) = -0.2078862250$ the four parts have the sum $671.4629471083$, and $|E| \le 5.3 \cdot 10^{-9}$. The true value is $671.4629471031$. The four operations replace one hundred square roots, and for a million square roots they are still four, with a smaller error.
+The bound is $|T_2(-\frac12)|$ from @prop:eums-zeta-error. With $\zeta(-\frac12) = -0.207886224977$ the four parts have the sum $671.4629471084$, and $|E| \le 5.3 \cdot 10^{-9}$. The true value is $671.4629471031$. The four operations replace one hundred square roots, and for a million square roots they are still four, with a smaller error.
 :::
 
 ::: pitfall pit:eums-more-terms (More corrections with the same first part)

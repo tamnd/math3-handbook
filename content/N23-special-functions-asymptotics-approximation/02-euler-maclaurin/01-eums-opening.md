@@ -35,7 +35,7 @@ There is an old calculation that finds all the corrections at once. It goes back
 $$ f(x + 1) = f(x) + f'(x) + \frac{f''(x)}{2!} + \cdots = \Big( 1 + D + \frac{D^2}{2!} + \cdots \Big) f(x) = e^D f(x) . $$
 So the difference $f(x + 1) - f(x)$ is $(e^D - 1) f(x)$. A sum is the inverse of a difference. Therefore we look for the operator $\frac{1}{e^D - 1}$, and we expand it as if $D$ were a number (@eq:laur-bernoulli):
 $$ \frac{1}{e^D - 1} = \frac1D \cdot \frac{D}{e^D - 1} = \frac1D - \frac12 + \frac{B_2}{2!} D + \frac{B_4}{4!} D^3 + \cdots . $$ {#eq:eums-symbols}
-The operator $\frac1D$ is integration. The next term is $-\frac12 f$, and then come the odd derivatives. For $f(x) = 1/x^2$ the odd derivative of order $2j - 1$ is $-(2j)! \, x^{-2j-1}$. So the correction with $B_{2j}$ is $\frac{B_{2j}}{(2j)!} (2j)! \, N^{-2j-1} = B_{2j} / N^{2j+1}$. These are the corrections of the table.
+The operator $\frac1D$ is integration. The next term is $-\frac12 f$, and then come the odd derivatives. For $f(x) = 1/x^2$ the odd derivative of order $2j - 1$ is $-(2j)! \, x^{-2j-1}$. The sum over $k > N$ has $N$ as its lower end, so the derivative enters with a minus sign. The correction with $B_{2j}$ is $-\frac{B_{2j}}{(2j)!} \cdot \big( -(2j)! \, N^{-2j-1} \big) = B_{2j} / N^{2j+1}$. These are the corrections of the table.
 
 The calculation finds the formula, but it says nothing about the error. It cannot be right as an equation between numbers: for $f(x) = 1/x^2$ the series $\sum_j B_{2j} / N^{2j+1}$ diverges for every $N$, because $|B_{2j}|$ grows like $(2j)!/(2\pi)^{2j}$. @fig:eums-corrections shows what this means in practice. With $N = 3$ the errors decrease at first, and after nine corrections they grow. With $N = 10$ the same must happen, but much later.
 

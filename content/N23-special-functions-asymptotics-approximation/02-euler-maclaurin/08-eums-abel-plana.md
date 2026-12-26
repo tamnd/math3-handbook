@@ -37,7 +37,7 @@ $$ 2C \int_0^\infty \Big( 1 + \frac{N + y}{2} \Big)^{-1-\delta} dy = \frac{4C}{\
 This tends to 0 as $N \to \infty$. We let first $\varepsilon \to 0$, then $Y \to \infty$, then $N \to \infty$ in @eq:eums-abel-plana-contour, and we add $f(0)$ on both sides.
 :::
 
-The last step is the only place where $\delta > 0$ is necessary, and @exr:eums-abel-plana-sharp shows that for $\delta = 0$ the formula can be false. The function there has the largest growth that @eq:eums-abel-plana-growth allows in the vertical direction, and the right side of the rectangle keeps a contribution for all $N$.
+The condition $\delta > 0$ is used twice: for the convergence of the sum and of the integrals, and for the right side of the rectangle. @exr:eums-abel-plana-sharp shows that for $\delta = 0$ the formula can be false even if the sum and the integrals converge. The function there has the largest growth that @eq:eums-abel-plana-growth allows in the vertical direction, and the right side of the rectangle keeps a contribution for all $N$.
 
 ::: example ex:eums-abel-plana-zeta (The sum of all reciprocal squares)
 Let $f(z) = \frac{1}{(1 + z)^2}$. For $\operatorname{Re} z \ge 0$ we have $|1 + z|^2 \ge 1 + |z|^2 \ge \frac12 (1 + |z|)^2$, so @eq:eums-abel-plana-growth holds with $C = 2$ and $\delta = 1$. The left side is $\zeta(2)$, the first integral is 1, and
