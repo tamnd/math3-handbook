@@ -8,8 +8,6 @@ Can you convince someone that a statement is true and tell them nothing else? Ta
 The graphs $G_0$ and $G_1 = \sigma(G_0)$ on the vertices 0 to 4, with $\sigma = (2, 4, 1, 0, 3)$, which sends vertex $i$ to the entry in place $i$, counted from 0. The prover sends the copy $H = \pi(G_0)$ for $\pi = (2, 4, 0, 1, 3)$. The relabeling $\pi$ sends $G_0$ to $H$, and $\pi \circ \sigma^{-1} = (1, 0, 2, 3, 4)$ sends $G_1$ to $H$. Each answer by itself is a uniform random relabeling.
 :::
 
-This chapter makes the idea exact. A proof becomes a conversation between a prover and a verifier who asks random questions. It teaches nothing when a machine without the secret can make conversations with the same law. Locked boxes, the commitments, then give such proofs for every statement that has an efficient check. Three-move proofs about logarithms prove that the prover knows a secret. A hash removes the conversation, and folding makes the proof short.
-
 ## Goals
 
 After this chapter you can:

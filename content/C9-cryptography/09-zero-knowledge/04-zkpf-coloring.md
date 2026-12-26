@@ -2,7 +2,7 @@
 title: Every statement with an efficient check
 ---
 
-Graph isomorphism has a special shape: a random copy of $G_0$ looks the same whatever the witness is. A 3-coloring of a graph has no such copy. Still, with the boxes of Section 9.3 the prover can show that it knows a coloring, one edge at a time, and the verifier learns nothing but the fact. Since every statement whose proofs can be checked efficiently can be turned into a question about 3-colorings, this gives zero-knowledge proofs for all of them [@gmw1991].
+Graph isomorphism has a special shape: a random copy of $G_0$ looks the same whatever the witness is. A 3-coloring of a graph has no such copy. Still, with the boxes of Section 9.3 the prover can show that it knows a coloring, one edge at a time, and the verifier learns nothing but the fact.
 
 ## The proof for a 3-coloring
 

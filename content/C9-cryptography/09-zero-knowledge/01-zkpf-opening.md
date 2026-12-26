@@ -2,7 +2,7 @@
 title: Proofs as conversations
 ---
 
-A proof in a book is a text that anyone can check line by line, and it convinces everyone who reads it. Is there anything else that a proof can be? Suppose that Peggy claims that two graphs $G_0$ and $G_1$ are not isomorphic. A list of all $n!$ relabelings of the vertices, each with an edge that it does not keep, is a proof in the book sense, but it is far too long for $n = 100$. Here is another way. Victor flips a coin in secret, relabels the graph $G_0$ or $G_1$ that the coin chose at random, and shows Peggy the result. If Peggy can always say which graph it came from, the two graphs differ. If they were isomorphic, the relabeled graph would carry no trace of the coin, and Peggy could only guess.
+A proof in a book is a text that anyone can check line by line, and it convinces everyone who reads it. Is there anything else that a proof can be? Suppose that Peggy claims that two graphs $G_0$ and $G_1$ are not isomorphic. Victor flips a coin in secret, relabels the graph $G_0$ or $G_1$ that the coin chose at random, and shows Peggy the result. If Peggy can always say which graph it came from, the two graphs differ. If they were isomorphic, the relabeled graph would carry no trace of the coin, and Peggy could only guess.
 
 This proof is a conversation, and it convinces only the person who asks the questions. It may fail with a small probability. In exchange it can be much shorter than any known text, and later in this chapter it can hide everything but the fact that the statement is true.
 
@@ -19,7 +19,7 @@ An **interactive proof** for a set $L$ of strings is a pair $(\mathcal{P}, \math
 The number $\varepsilon$ is the **soundness error** of the proof.
 :::
 
-The verifier must be efficient, since it stands for a person who checks. The prover has no bound, so it can stand for a person who knows more than the verifier does. Completeness speaks about the honest prover, and soundness speaks about all provers, honest or not. Some books allow a small error in completeness too. The proofs of this chapter never need it. A proof with soundness error $\varepsilon = 1/2$ is useful only after repetition, as we see below.
+The verifier must be efficient, since it stands for a person who checks. The prover has no bound, so it can stand for a person who knows more than the verifier does. Completeness speaks about the honest prover, and soundness speaks about all provers, honest or not. A proof with soundness error $\varepsilon = 1/2$ is useful only after repetition, as we see below.
 
 When the prover is efficient, it needs help: a witness $w$ for $x$, such as a relabeling for two isomorphic graphs. Then $L$ is the set of $x$ that have a witness in a fixed relation $R$, and $\mathcal{P}$ gets $(x, w)$ with $(x, w) \in R$. Soundness still speaks about every $\mathcal{P}^*$ and every $x \notin L$.
 

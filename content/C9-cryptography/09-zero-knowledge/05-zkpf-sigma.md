@@ -2,7 +2,7 @@
 title: Three moves
 ---
 
-Schnorr's protocol of Section 8.4 has three moves: a commitment, a challenge and an answer. Two facts made it useful. Anybody can make accepting transcripts if the challenge is known first, and two answers to one commitment give the secret. This section names this shape, proves that the second fact makes it a proof of knowledge, and joins two such protocols into a proof of one of two statements.
+Schnorr's protocol of Section 8.4 has three moves: a commitment, a challenge and an answer. This section names this shape, proves that two answers to one commitment make it a proof of knowledge, and joins two such protocols into a proof of one of two statements.
 
 ## Sigma protocols
 
@@ -58,7 +58,7 @@ $$ \varepsilon^2 - \frac{\varepsilon}{N} - \Bigl(\varepsilon - \frac{1}{N}\Bigr)
 So $\mathcal{K}$ succeeds with probability at least $(\varepsilon - 1/N)^2$.
 :::
 
-The bound $\varepsilon(\varepsilon - 1/N)$ of @eq:zkpf-rewind is the forking lemma (@lem:dsig-forking) with one hash query. The extractor is not a possible verifier, since a verifier cannot start the prover again from a saved state. In this way the extractor is like the simulator of Section 9.2: both get their power from rewinding. @fig:zkpf-extractor shows the two runs and the averaging step.
+The bound $\varepsilon(\varepsilon - 1/N)$ of @eq:zkpf-rewind is the forking lemma (@lem:dsig-forking) with one hash query. Like the simulator of Section 9.2, the extractor gets its power from rewinding. @fig:zkpf-extractor shows the two runs and the averaging step.
 
 ::: figure fig:zkpf-extractor {fig=c9-zkpf-extractor width=0.95}
 (a) The extractor for Schnorr's protocol with the numbers of @ex:dsig-two-runs. One first message $a = 360$ gets two challenges, the answers $692$ and $165$ pass, and $w = (692 - 165)/(5 - 9) \bmod 1019 = 123$. (b) A table for a cheating prover with 16 values of its coins (rows) and $N = 8$ challenges (columns). A filled cell is an accepting transcript, and 75 of the 128 cells are filled, so $\varepsilon = 75/128 \approx 0.59$. The extractor picks a row and two columns. It succeeds when they are distinct and both filled, with probability $99/256 \approx 0.39$. The bound @eq:zkpf-rewind gives $\varepsilon(\varepsilon - 1/8) = 4425/16384 \approx 0.27$.

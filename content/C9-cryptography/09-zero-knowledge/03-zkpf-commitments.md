@@ -2,7 +2,7 @@
 title: Commitments
 ---
 
-The proof for graph isomorphism works because a copy $H$ of $G_0$ shows nothing by itself. Most statements have no such copy. For them the prover needs a way to fix an answer now and to show it later, so that the verifier cannot read it before then and the prover cannot change it after. On paper this is a locked box. Peggy puts a message into a box, locks it and gives the box to Victor. Later she gives him the key. The box hides the message until the key comes, and it binds Peggy to the message, since the box stays in Victor's hands.
+The proof for graph isomorphism works because a copy $H$ of $G_0$ shows nothing by itself. Most statements have no such copy. For them the prover needs a way to fix an answer now and to show it later, so that the verifier cannot read it before then and the prover cannot change it after. On paper this is a locked box: Peggy gives Victor the box and later the key. The box hides the message until then, and it binds Peggy to it.
 
 ## Hiding and binding
 
