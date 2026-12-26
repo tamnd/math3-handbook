@@ -23,6 +23,6 @@ title: Summary
 | $\mathrm{BitRev}_L(i)$ | the number whose $L$ binary digits are those of $i$ in reverse order | @sec:pqcs-ntt |
 | $\delta$ | the failure probability of an encryption scheme | @sec:pqcs-fo |
 | $\mathrm{FO}[\mathrm{PKE}]$ | the key encapsulation mechanism that the transform makes from $\mathrm{PKE}$ | @sec:pqcs-fo |
-| $\gamma$, $\beta$ | the bounds of the nonce and of the shift $c s$ in the rejection step | @sec:pqcs-ml-dsa |
+| $\gamma$, $\beta$ | the bound of the nonce and the bound of the shift $c s$ in the rejection step of ML-DSA | @sec:pqcs-ml-dsa |
 | $\mathrm{len}$ | the number of chains of a one-time key of SLH-DSA, $2n + 3$ | @sec:pqcs-slh-dsa |
-| $n$, $h$, $d$, $h'$, $a$, $k$ | the parameters of SLH-DSA: hash bytes, height, layers, tree height, FORS tree height and number of FORS trees | @sec:pqcs-slh-dsa |
+| $n$, $h$, $d$, $h'$, $a$, $k$ | the number of bytes of a hash value, the height of the hypertree, the number of layers, the height of one tree, the height of a FORS tree and the number of FORS trees of SLH-DSA | @sec:pqcs-slh-dsa |

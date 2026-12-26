@@ -2457,6 +2457,8 @@ symbols:
         meaning: 'the gap between the first two eigenvalues of \Sigma'
       - scope: D7/09-polynomial-method
         meaning: 'the limit of the rates c(n)^{1/n} for the largest cap sets in \mathbb{F}_3^n'
+      - scope: C9/11-post-quantum
+        meaning: 'the bound of the nonce in the rejection step of ML-DSA'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3184,6 +3186,8 @@ symbols:
         meaning: 'an approximation function from the positive integers to [0, \infty); in Section 3.7, the function of Chebyshev'
       - scope: D7/07-sunflowers
         meaning: 'the number (3 - \sqrt{5})/2 = 2 - \varphi, for the golden ratio \varphi'
+      - scope: C9/11-post-quantum
+        meaning: 'an element of order 2n in Z_q, so a root of X^n + 1'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -3811,6 +3815,8 @@ symbols:
         meaning: the low-pass filter of the scaling function
       - scope: S7/10-volume-of-boxes
         meaning: the height of a box
+      - scope: C9/11-post-quantum
+        meaning: 'the height of the hypertree of SLH-DSA'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -6168,6 +6174,8 @@ symbols:
         meaning: the excess of the exponent in the Kolmogorov-Chentsov condition
       - scope: A10/02-long-exact-sequences
         meaning: 'the Bockstein homomorphism'
+      - scope: C9/11-post-quantum
+        meaning: 'the bound of the shift c s in the rejection step of ML-DSA'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -7613,6 +7621,8 @@ symbols:
         meaning: 'the constant of a hyperbolic space'
       - scope: D7/12-hypergraph-containers
         meaning: 'the constant 2^{-k(k+1)} of the hypergraph container lemma'
+      - scope: C9/11-post-quantum
+        meaning: 'the failure probability of an encryption scheme'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -11869,10 +11879,15 @@ symbols:
         meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
       - scope: G9/10-exotic-spheres
         meaning: the odd number h - j for h + j = 1
+      - scope: C9/11-post-quantum
+        meaning: 'the number of FORS trees of SLH-DSA; also the dimension of a code'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
     volume: C8
+    local:
+      - scope: C9/11-post-quantum
+        meaning: 'the number of bytes of a hash value of SLH-DSA; also the degree of X^n + 1 and the length of a code'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -11923,6 +11938,8 @@ symbols:
         meaning: 0 for an even character and 1 for an odd one
       - scope: N12/10-schrodinger-operators
         meaning: the annihilation operator (x + d/dx)/sqrt 2 on S(R)
+      - scope: C9/11-post-quantum
+        meaning: 'the height of a FORS tree of SLH-DSA'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -11949,6 +11966,8 @@ symbols:
         meaning: 'the universal derivation B -> \Omega_{B/A}'
       - scope: S7/08-around-a-circle
         meaning: the diameter of a circle
+      - scope: C9/11-post-quantum
+        meaning: 'the number of layers of the hypertree of SLH-DSA'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -12514,6 +12533,12 @@ symbols:
   - latex: '\mathrm{FO}[.]'
     meaning: the key encapsulation mechanism that the transform of Fujisaki and Okamoto makes from a scheme
     concept: fujisaki-okamoto-transform
+    volume: C9
+  - latex: '\mathrm{BitRev}_L(.)'
+    meaning: the number whose L binary digits are those of i in reverse order
+    volume: C9
+  - latex: '\mathrm{len}'
+    meaning: the number of chains of a one-time key of SLH-DSA, 2n + 3
     volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
