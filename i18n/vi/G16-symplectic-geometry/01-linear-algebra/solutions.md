@@ -63,7 +63,7 @@ reviewed_by: ""
 ::: answer chk:slin-rigidity
 1. Cả hai đều nén. Với $T = P^{\mathsf T}$ và hai diện tích có hướng $a_1$ và $a_2$ của một cặp, ta có $\omega_0(u, v) = a_1 + a_2$ và $\omega_0(Tu, Tv) = 2a_1 + a_2$. Với $a_1 = -1$ và $a_2 = 2$, giá trị giảm từ $1$ xuống $0$, nên $P$ nén. Với $a_1 = 1$ và $a_2 = 0$, nó tăng từ $1$ lên $2$, nên $P^{-1}$ nén.
 2. Với $n = 1$, chúng là các ma trận có định thức $-1$. Với $n = 2$, ánh xạ giữ nguyên $\omega_0 \wedge \omega_0$, nên định thức là $1$.
-3. Trong Bước 1, nó dùng $T^{-1}$. Trong Bước 2, nó cần $\omega_0(Tu, Tv)$ không bằng không với mọi cặp, vì sau đó nó chia cho $\lambda$.
+3. Trong Bước 1, nó dùng $T^{-1}$. Trong Bước 2, nó cần sự kiện $\omega_0(Tu, Tv)$ không phải bằng không với tất cả các cặp, vì sau đó nó chia cho $\lambda$.
 :::
 
 ## Bài tập

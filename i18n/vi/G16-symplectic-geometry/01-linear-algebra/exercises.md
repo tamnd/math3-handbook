@@ -74,7 +74,7 @@ Với các không gian con Lagrange $L_1, L_2, L_3$ của $V$, lấy dạng toà
 :::
 
 ::: exercise exr:slin-crossing {level=3}
-Cho $L$ là một vòng trong $\Lambda(n)$ với $L(t) \cap i\mathbb{R}^n = 0$ trừ tại hữu hạn thời điểm $t_1, \dots, t_m$ trong $(0, 1)$. Tại các thời điểm khác, $L(t)$ là đồ thị $L_{A(t)}$ của một ma trận đối xứng. Giả sử tại mỗi $t_k$ có một trị riêng của $A(t)$ tiến đến $\pm\infty$ từ bên trái và đến $\mp\infty$ từ bên phải, và các trị riêng còn lại có giới hạn hữu hạn, như nhau từ cả hai phía. Chứng tỏ rằng $\mu(L)$ là số các $t_k$ có $+\infty$ ở bên trái trừ đi số các thời điểm như vậy có $-\infty$ ở bên trái. Kiểm tra điều này với $e^{\pi it}\mathbb{R}$.
+Cho $L$ là một vòng trong $\Lambda(n)$ với $L(t) \cap i\mathbb{R}^n = 0$ trừ tại hữu hạn thời điểm $t_1, \dots, t_m$ trong $(0, 1)$. Tại các thời điểm khác, $L(t)$ là đồ thị $L_{A(t)}$ của một ma trận đối xứng. Giả sử tại mỗi $t_k$ có một trị riêng của $A(t)$ tiến đến $\pm\infty$ từ bên trái và đến $\mp\infty$ từ bên phải, và các trị riêng còn lại có giới hạn hữu hạn, như nhau từ cả hai phía. Chứng tỏ rằng $\mu(L)$ là số các $t_k$ có $+\infty$ ở bên trái trừ đi số các thời điểm có $-\infty$ ở bên trái. Kiểm tra điều này với $e^{\pi it}\mathbb{R}$.
 :::
 
 ::: exercise exr:slin-compact {level=4 source=mcduffsalamon2017}
