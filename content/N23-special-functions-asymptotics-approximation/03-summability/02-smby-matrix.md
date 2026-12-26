@@ -92,7 +92,7 @@ As $n \to \infty$, the right side tends to $L + \varepsilon$ by conditions 3 and
 :::
 
 ::: example ex:smby-core (Weights with a sign can leave the range)
-The matrix of $t_n = 2 s_n - s_{n-1}$ (with $t_0 = s_0$) is regular: the absolute row sums are at most 3, and the row sums are 1. For $s_k = (-1)^k$ it gives $t_n = 3 (-1)^n$. So the condition $a_{nk} \ge 0$ in @prop:smby-core is needed.
+The matrix of $t_n = 2 s_n - s_{n-1}$ (with $t_0 = s_0$) is regular: the absolute row sums are at most 3, and the row sums are 1. For $s_k = (-1)^k$ it gives $t_n = 3 (-1)^n$ for $n \ge 1$. So the condition $a_{nk} \ge 0$ in @prop:smby-core is needed.
 :::
 
 Some methods use a continuous parameter in place of the index $n$. Abel's method takes the limit $x \to 1-$ of $\sum_k (1 - x) x^k s_k$. The sufficient half of @thm:smby-silverman-toeplitz covers them: a limit as $x \to 1-$ exists if it exists along each sequence $x_n \to 1$ in $(0, 1)$, and then $a_{nk} = (1 - x_n) x_n^k$ is a matrix.

@@ -42,7 +42,7 @@ For a convergent series this changes nothing. Here it changes the sum. The parti
 So "the sum of $1 - 1 + 1 - 1 + \cdots$" depends on the places of the terms, and not only on the terms that are not 0. A power series says which places we mean, and $1 - x^2 + x^3 - x^5 + \cdots$ is not $1 - x + x^2 - \cdots$.
 :::
 
-Three questions lead through the chapter. Which rules are regular? @sec:smby-matrix answers this for all rules that use a matrix. Which rule sums more series than another one? Sections 3.3 to 3.7 compare the classical rules. Can two regular rules give two different sums to one series? We answer this in @sec:smby-norlund, and the answer has two parts.
+Three questions lead through the chapter. Which rules are regular? @sec:smby-matrix answers this for all rules that use a matrix. Which rule sums more series than another one? @sec:smby-cesaro-order to @sec:smby-kernel compare the classical rules. Can two regular rules give two different sums to one series? We answer this in @sec:smby-norlund, and the answer has two parts.
 
 Why should we care about such sums at all? A convergent method can produce a divergent series on the way, for example when we put $x = 1$ into a power series, or exchange two limits. Fourier series of continuous functions need not converge, but their means do (@thm:fejr-fejer). In such cases the sum by a regular method is the number that the calculation needs. The converse question, when a summable series converges, is the subject of Chapter 4.
 

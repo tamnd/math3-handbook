@@ -1,7 +1,7 @@
 """N23, Chapter 3, fig:smby-map. The inclusions between the methods of the chapter, with 0 < k < l and 0 < q < r.
 
-An arrow from A to B says that B sums each series that A sums, with the same sum. The program checks three examples that
-show why the arrows do not turn: 1 - 2 + 3 - ... is (C, 2) but not (C, 1), and the series with the terms (-4)^n is (E, 2) but
+An arrow from A to B says that B sums each series that A sums, with the same sum. The program checks two examples that
+show why two of the arrows do not turn: 1 - 2 + 3 - ... is (C, 2) but not (C, 1), and the series with the terms (-4)^n is (E, 2) but
 not (E, 1).
 """
 

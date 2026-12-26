@@ -27,7 +27,7 @@ For $p_n = 2^n$ we have $\frac{p_n}{P_n} \to \frac12$, and the method is not reg
 
 ## Two Nörlund methods agree
 
-Suppose that one Nörlund method gives a series the sum $s$, and another one gives it the sum $s'$. Could $s$ and $s'$ be different? None of the two methods needs to contain the other one. The idea is to find a third method that contains both.
+Suppose that one Nörlund method gives a series the sum $s$, and another one gives it the sum $s'$. Could $s$ and $s'$ be different? Neither of the two methods needs to contain the other one. The idea is to find a third method that contains both.
 
 ::: theorem thm:smby-norlund-consistent (Regular Nörlund methods agree) {lean="none: Mathlib has no summability methods for divergent series"}
 Let the Nörlund methods with the weights $p$ and $q$ be regular. If they sum a sequence $(s_n)$ to $s$ and to $s'$, then $s = s'$.
