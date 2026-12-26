@@ -1,0 +1,69 @@
+---
+title: Computing minimax rules
+---
+
+The proof of @thm:dcsn-minimax-finite does not find the least favorable prior. This section computes it by a repeated game.
+
+## Repeated play
+
+Let $\Theta = \{\theta_1, \ldots, \theta_k\}$ with $k \ge 2$, let $\delta_1, \ldots, \delta_J$ be finitely many rules, and let all risks $R(\theta_i, \delta_j)$ lie in $[0, 1]$. One player holds a prior and puts more weight on the parameters where the risks were large, by exponential factors [@arorahazankale2012]. The other player answers each prior with a best rule.
+
+::: algorithm alg:dcsn-least-favorable (A least favorable prior by multiplicative weights)
+Input: the risks $R(\theta_i, \delta_j)$, the number $N$ of rounds. Output: a prior $\bar\pi$, a randomized rule $\bar\delta$, and bounds $V_- \le V_+$.
+
+1. Let $\eta = \sqrt{8 \ln k/N}$, and let $G_i = 0$ for $i = 1, \ldots, k$.
+2. In each round $t = 1, \ldots, N$ let $\pi^{(t)}_i = e^{\eta G_i} / \sum_l e^{\eta G_l}$. Find a rule $\delta_{j_t}$ with the least Bayes risk for the prior $\pi^{(t)}$. Add $R(\theta_i, \delta_{j_t})$ to $G_i$ for each $i$.
+3. Let $\bar\pi = \frac1N \sum_t \pi^{(t)}$. Let $\bar\delta$ choose the rule $\delta_j$ with the chance $\frac1N \, \lvert \{t : j_t = j\} \rvert$.
+4. Return $V_- = \min_j r(\bar\pi, \delta_j)$ and $V_+ = \max_i R(\theta_i, \bar\delta) = \max_i \frac{G_i}{N}$.
+:::
+
+```go file=examples/P7/risk/risk.go region=play
+for range rounds {
+    p := weights(total, eta)
+    j := best(risk, p)
+    share[j] += 1 / n
+    for i := range p {
+        prior[i] += p[i] / n
+        total[i] += risk[j][i]
+    }
+}
+```
+
+::: proposition prop:dcsn-play (The gap after N rounds) {lean="none: Mathlib has Hoeffding's lemma, but no repeated games"}
+Let $V$ be the least largest risk of the randomized mixtures of $\delta_1, \ldots, \delta_J$. The numbers of @alg:dcsn-least-favorable satisfy
+$$ V_- \le V \le V_+ \le V_- + \sqrt{\frac{\ln k}{2N}} . $$ {#eq:dcsn-gap}
+:::
+
+::: proof
+A mixture has a largest risk of at least its Bayes risk for $\bar\pi$, which is at least $V_-$. The rule $\bar\delta$ is a mixture with the largest risk $V_+$. This proves the first two inequalities.
+
+Let $G_i^{(t)}$ be the value of $G_i$ after $t$ rounds, and let $W_t = \sum_i e^{\eta G_i^{(t)}}$. Then $W_0 = k$, and $W_t/W_{t - 1} = \sum_i \pi^{(t)}_i e^{\eta R(\theta_i, \delta_{j_t})}$. This is the mean of $e^{\eta Y}$ for a variable $Y$ with values in $[0, 1]$ and the mean $\rho_t = r(\pi^{(t)}, \delta_{j_t})$. By @lem:lln-hoeffding-lemma for $Y - \rho_t$ it is at most $e^{\eta \rho_t + \eta^2/8}$. Multiply over all rounds and use $W_N \ge e^{\eta N V_+}$:
+$$ \eta N V_+ \le \ln k + \eta \sum_{t = 1}^N \rho_t + \frac{\eta^2 N}{8} . $$
+Since $\delta_{j_t}$ is a best rule for $\pi^{(t)}$, $\rho_t \le r(\pi^{(t)}, \delta_j)$ for every $j$. The mean over $t$ gives $\frac1N \sum_t \rho_t \le r(\bar\pi, \delta_j)$ for every $j$, so it is at most $V_-$. Hence $V_+ \le V_- + \frac{\ln k}{\eta N} + \frac{\eta}{8}$. For the chosen $\eta$ both terms are $\sqrt{\ln k/(8N)}$.
+:::
+
+For the coins with the chances $\frac12$ and $\frac34$ and the $16$ nonrandomized tests of three tosses, $N = 100{,}000$ rounds give $V_- = 0.3382$ and $V_+ = 0.3383$. The exact value is $\frac{23}{68} = 0.33824$. The prior is $\bar\pi = (0.529, 0.471)$, and the shares are $0.431$ for $m = 3$ and $0.569$ for $m = 2$, as in @ex:dcsn-coin. The bound @eq:dcsn-gap for the gap is $0.0019$. For exact answers one solves a linear program.
+
+## A normal mean in an interval
+
+Let $X$ have the law $N(\theta, 1)$, where $\theta$ is known to lie in $[-m, m]$, and let the loss be the squared error.
+
+Take the prior with the mass $\frac12$ at $m$ and at $-m$. The likelihoods are proportional to $e^{mx}$ and $e^{-mx}$, so the posterior mean is $\delta_m(x) = m \tanh(mx)$. Its risk is the same at both ends. If it is not larger inside the interval, then $\delta_m$ is minimax by @thm:dcsn-minimax. We compute the risk by quadrature.
+
+| $m$ | risk of $\delta_m$ at $\pm m$ | risk of $\delta_m$ at $0$ | best rule $cX$ | largest risk of $\delta_m$ |
+| --- | --- | --- | --- | --- |
+| $0.5$ | $0.1990$ | $0.0434$ | $0.2000$ | at the ends |
+| $1$ | $0.4496$ | $0.3943$ | $0.5000$ | at the ends |
+| $1.5$ | $0.4438$ | $1.2165$ | $0.6923$ | at $0$ |
+
+The rule $cX$ has the risk $c^2 + (1 - c)^2 \theta^2$. Its largest value on $[-m, m]$ is smallest for $c = \frac{m^2}{1 + m^2}$, and it is then $\frac{m^2}{1 + m^2}$, the fourth column. George Casella and William Strawderman proved that $\delta_m$ is minimax for $m \le m_0$ with $m_0 \approx 1.0567$ [@casellastrawderman1981]. For $m = 1.5$ the risk at $0$ is larger than the risk of $X$ itself (@fig:dcsn-bounded-mean). In @exr:dcsn-three-points a prior with a third point at $0$ gives a minimax value near $0.556$.
+
+::: figure fig:dcsn-bounded-mean {fig=p7-dcsn-bounded-mean width=1.0 panels=2}
+(a) The rules $m \tanh(mx)$ for $m = 0.5$, $1$ and $1.5$. The dotted line is the rule $x$. (b) Their risks for $\lvert \theta \rvert \le m$. For $m = 0.5$ and $m = 1$ the risk is largest at the ends of the interval (points). For $m = 1.5$ it is largest at $0$.
+:::
+
+::: check chk:dcsn-computing
+1. How many rounds does @eq:dcsn-gap ask for if $k = 2$ and the gap must be at most $0.001$?
+2. The risks of a problem lie in $[0, 5]$. How do we use @alg:dcsn-least-favorable, and what is the bound for the gap?
+3. Show that $\lvert \delta_m(x) \rvert < m$, and that $\delta_m(x)/x \to m^2$ for $x \to 0$. Compare this with the best rule $cX$ for small $m$.
+:::

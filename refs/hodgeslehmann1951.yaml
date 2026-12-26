@@ -1,0 +1,11 @@
+key: hodgeslehmann1951
+type: inproceedings
+authors: [J. L. Hodges, E. L. Lehmann]
+title: Some applications of the Cramér-Rao inequality
+venue: Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability
+publisher: University of California Press
+year: 1951
+pages: 13-22
+doi: 10.1525/9780520411586-003
+open: false
+note: Proves with the Cramér-Rao inequality that the mean of normal data is admissible.

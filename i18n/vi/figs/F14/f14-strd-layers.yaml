@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-strd-layers.py in Vietnamese.
+'word': 'từ'
+'layer': 'tầng'
+alt:
+  f14-strd-layers: "Ba dải xếp từ trên xuống dưới, được cắt bởi bốn đường đứt nét. Trong dải thứ nhất, hộp f nhập các sợi a và b thành một sợi c, và một sợi c chạy ở bên phải. Trong dải thứ hai, hộp g ở bên phải tách sợi này thành b và a. Trong dải thứ ba, hộp k kết thúc sợi a. Các từ trên các đường là a b c, rồi c c, rồi c b a, rồi c b. Các tầng là ((), f, c), (c, g, ()) và (c b, k, ())."
