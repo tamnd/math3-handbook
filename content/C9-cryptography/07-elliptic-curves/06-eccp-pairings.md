@@ -7,7 +7,7 @@ In @sec:eccp-mov a small embedding degree was a weakness. The same pairing also 
 ## A symmetric pairing
 
 ::: definition def:eccp-distortion (Distortion map)
-Let $E$ be an elliptic curve over $\mathbb{F}_p$, and let $P \in E(\mathbb{F}_p)$ have prime order $n \ne p$. A **distortion map** for $P$ is an endomorphism $\phi$ of $E$, defined over an extension of $\mathbb{F}_p$, with $\phi(P) \notin \langle P \rangle$. The **modified pairing** is
+Let $E$ be an elliptic curve over $\mathbb{F}_p$, and let $P \in E(\mathbb{F}_p)$ have prime order $n \ne p$. A **distortion map** for $P$ is an endomorphism $\phi$ of $E$, defined over an extension of $\mathbb{F}_p$, with $\phi(P) \notin \langle P \rangle$. The *modified pairing* is
 $$ \hat{e}(Q, R) = e_n\bigl(Q, \phi(R)\bigr) \qquad (Q, R \in \langle P \rangle) . $$ {#eq:eccp-modified}
 :::
 
@@ -77,7 +77,7 @@ Chapter 6 showed a group where the decisional problem is easy (@prop:dlgc-ddh-fa
 The decisional problem is lost, but a new computational problem appears. In this chapter pairings are symmetric, as in @prop:eccp-modified-pairing; @sec:eccp-ibe meets the form with two groups that real curves use.
 
 ::: definition def:eccp-bdh (Bilinear Diffie-Hellman problem)
-A **pairing group generator** $\mathrm{Gen}$ is an efficient algorithm that on input $1^\lambda$ returns $(q, \mathbb{G}, \mathbb{G}_T, P, \hat{e})$: a prime $q$, a group $\mathbb{G}$ of order $q$ with generator $P$, written additively, a group $\mathbb{G}_T$ of order $q$, written multiplicatively, and an efficiently computable map $\hat{e} : \mathbb{G} \times \mathbb{G} \to \mathbb{G}_T$ that is bilinear and has $\hat{e}(P, P) \ne 1$. In the **bilinear Diffie-Hellman problem** an algorithm $\mathcal{A}$ gets this output and $(aP, bP, cP)$ for independent uniform $a, b, c \in \mathbb{Z}/q$, and it must find $\hat{e}(P, P)^{abc}$. Its advantage is
+A *pairing group generator* $\mathrm{Gen}$ is an efficient algorithm that on input $1^\lambda$ returns $(q, \mathbb{G}, \mathbb{G}_T, P, \hat{e})$. Here $q$ is a prime, $\mathbb{G}$ is a group of order $q$ with generator $P$, written additively, and $\mathbb{G}_T$ is a group of order $q$, written multiplicatively. The map $\hat{e} : \mathbb{G} \times \mathbb{G} \to \mathbb{G}_T$ is efficiently computable and bilinear, and $\hat{e}(P, P) \ne 1$. In the **bilinear Diffie-Hellman problem** an algorithm $\mathcal{A}$ gets this output and $(aP, bP, cP)$ for independent uniform $a, b, c \in \mathbb{Z}/q$, and it must find $\hat{e}(P, P)^{abc}$. Its advantage is
 $$ \mathrm{Adv}_{\mathrm{BDH}}(\mathcal{A}) = \Pr\bigl[\mathcal{A}(q, \mathbb{G}, \mathbb{G}_T, P, \hat{e}, aP, bP, cP) = \hat{e}(P, P)^{abc}\bigr] , $$ {#eq:eccp-bdh}
 over the choices of $\mathrm{Gen}$, of $a, b, c$ and of $\mathcal{A}$. The bilinear Diffie-Hellman assumption for $\mathrm{Gen}$ says that each efficient $\mathcal{A}$ has a negligible advantage.
 :::
@@ -102,7 +102,7 @@ Take the pairing of @prop:eccp-modified-pairing with $p = 1019$ and $P = (568, 1
 $$ 3P = (672, 683) , \qquad 5P = (969, 555) , \qquad 11P = (824, 157) . $$
 Party $A$ computes $\hat{e}(5P, 11P)^3$, party $B$ computes $\hat{e}(3P, 11P)^5$, and party $C$ computes $\hat{e}(3P, 5P)^{11}$. All three get
 $$ K = \hat{e}(P, P)^{3 \cdot 5 \cdot 11} = (498 + 885i)^{12} = 130 + 960i , $$
-since $165 = 9 \cdot 17 + 12$.
+since $165 = 9 \cdot 17 + 12$. @fig:eccp-joux shows the round.
 :::
 
 ::: figure fig:eccp-joux {fig=c9-eccp-joux width=0.75}

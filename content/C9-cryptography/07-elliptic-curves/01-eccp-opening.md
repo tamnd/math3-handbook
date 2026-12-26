@@ -38,10 +38,6 @@ Three curves over $\mathbb{F}_{1019}$ run through the chapter. Each stands for o
 
 The prime curve has $a = -3$, as P-256, and a prime number of points, so each point $G \ne O$ generates the whole group. We use $G = (2, 166)$, with $2G = (974, 532)$. @fig:eccp-running shows its points. The supersingular curve returns in @sec:eccp-mov and @sec:eccp-pairings, and the anomalous curve in @sec:eccp-anomalous.
 
-::: figure fig:eccp-running {fig=c9-eccp-running width=0.5}
-The 1020 affine points of the prime curve $y^2 = x^3 - 3x + 41$ over $\mathbb{F}_{1019}$; with $O$ there are 1021 points. They look scattered, but they are symmetric about the dashed line, since $(x, y)$ and $(x, -y)$ are both points. The marked points are $G = (2, 166)$, $2G = (974, 532)$ and the public key $K = 437G = (678, 407)$ of @ex:eccp-invalid-curve.
-:::
-
 ## A point that is not on the curve
 
 The formulas of the group law do not contain the coefficient $b$. A receiver that computes $kQ$ for a point $Q$ that it gets, without a check, computes on whatever curve $Q$ lies on.
@@ -65,7 +61,7 @@ Let $p > 3$ be a prime, $E : y^2 = x^3 + ax + b$ a curve over $\mathbb{F}_p$, an
 An attack that uses parts 1 to 3 is an **invalid curve attack**. Biehl, Meyer and Müller pointed out such attacks on curves [@biehl2000], after Lim and Lee had described the same idea for groups of numbers modulo $p$ [@limlee1997]; the history is in [@bernstein2006, Section 3]. We give the adversary the plainest access, the point $kQ$ itself. A receiver that only uses $kQ$ as a key gives less, but if the adversary can test one guess of $kQ$ at a time, $\ell$ guesses still give $k \bmod \ell$.
 
 ::: algorithm alg:eccp-invalid-curve (The key from small groups)
-Input: a curve $E : y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ with a point $G$ of prime order $n$, a public key $K = kG$, distinct primes $\ell_1, \dots, \ell_r$ with product at least $n$, and a receiver that returns $kQ$ for each point $Q$ that it gets.
+Input: a curve $E : y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ with a point $G$ of prime order $n$, and a public key $K = kG$. Also distinct primes $\ell_1, \dots, \ell_r$ with product at least $n$, and a receiver that returns $kQ$ for each point $Q$ that it gets.
 
 1. For each $i$, find $b' \ne b$ with $4a^3 + 27b'^2 \ne 0$ such that $\ell_i$ divides the number of points of $E' : y^2 = x^3 + ax + b'$, and a point $Q_i \in E'(\mathbb{F}_p)$ of order $\ell_i$.
 2. Send $Q_i$ and get $R_i = kQ_i$.
@@ -169,7 +165,7 @@ The receiver holds $k = 437$ on the prime curve, with public key $K = 437G = (67
 | 7 | 11 | $(78, 268)$ | $(800, 737)$ | 3 |
 | 11 | 11 | $(83, 396)$ | $(475, 862)$ | 8 |
 
-For $\ell = 3$ the answer is $-Q$, so $k \equiv 2 \pmod 3$. The Chinese remainder theorem gives $k \equiv 437 \pmod{2310}$, and $437G = K$ confirms it. Five points were enough, and the searches took fewer than $2 + 3 + 5 + 7 + 11 = 28$ additions. One point does it too: $Q = (0, 101)$ on $y^2 = x^3 - 3x + 11$ has order 1001, the receiver answers $kQ = (61, 893)$, and Pohlig and Hellman (@prop:eccr-pohlig-hellman) give $k \bmod 1001 = 437$. The program ran the attack for every key from 1 to 1020 and found each one.
+For $\ell = 3$ the answer is $-Q$, so $k \equiv 2 \pmod 3$. The Chinese remainder theorem gives $k \equiv 437 \pmod{2310}$, and $437G = K$ confirms it (@fig:eccp-invalid). Five points were enough, and the searches took fewer than $2 + 3 + 5 + 7 + 11 = 28$ additions. One point does it too: $Q = (0, 101)$ on $y^2 = x^3 - 3x + 11$ has order 1001, the receiver answers $kQ = (61, 893)$, and Pohlig and Hellman (@prop:eccr-pohlig-hellman) give $k \bmod 1001 = 437$. The program ran the attack for every key from 1 to 1020 and found each one.
 :::
 
 ::: figure fig:eccp-invalid {fig=c9-eccp-invalid width=0.9}

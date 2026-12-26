@@ -4967,6 +4967,94 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: edwards-curve
+  term:
+    en: Edwards curve
+    vi: đường cong Edwards
+  forms:
+    en: [Edwards curves, twisted Edwards curve]
+  home: C9/07-elliptic-curves/02-eccp-edwards
+  prerequisites: [elliptic-curve-field, weierstrass-equation]
+- id: montgomery-form-curve
+  term:
+    en: Montgomery form of a curve
+    vi: dạng Montgomery của đường cong
+  forms:
+    en: [Montgomery curve, Montgomery curves, Montgomery form]
+  home: C9/07-elliptic-curves/02-eccp-edwards
+  prerequisites: [elliptic-curve-field, montgomery-ladder]
+- id: invalid-curve-attack
+  term:
+    en: invalid curve attack
+    vi: tấn công đường cong không hợp lệ
+  forms:
+    en: [invalid curve attacks, invalid-curve attack]
+  home: C9/07-elliptic-curves/01-eccp-opening
+  prerequisites: [elliptic-curve-field, discrete-logarithm, security-game]
+- id: anomalous-curve
+  term:
+    en: anomalous curve
+    vi: đường cong dị thường
+  forms:
+    en: [anomalous curves, anomalous]
+  home: C9/07-elliptic-curves/04-eccp-anomalous
+  prerequisites: [elliptic-curve-field, trace-of-frobenius, discrete-logarithm]
+- id: embedding-degree
+  term:
+    en: embedding degree
+    vi: bậc nhúng
+  forms:
+    en: [embedding degrees]
+  home: C9/07-elliptic-curves/05-eccp-mov
+  prerequisites: [torsion-point, finite-field, weil-pairing]
+- id: mov-attack
+  term:
+    en: MOV attack
+    vi: tấn công MOV
+  forms:
+    en: [MOV reduction]
+  home: C9/07-elliptic-curves/05-eccp-mov
+  prerequisites: [weil-pairing, discrete-logarithm, embedding-degree]
+- id: distortion-map
+  term:
+    en: distortion map
+    vi: ánh xạ biến dạng
+  forms:
+    en: [distortion maps]
+  home: C9/07-elliptic-curves/06-eccp-pairings
+  prerequisites: [weil-pairing, supersingular-curve, endomorphism-ring]
+- id: bilinear-diffie-hellman
+  term:
+    en: bilinear Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman song tuyến tính
+  forms:
+    en: [BDH problem, bilinear Diffie-Hellman assumption]
+  home: C9/07-elliptic-curves/06-eccp-pairings
+  prerequisites: [bilinear-map, distortion-map, security-game]
+- id: identity-based-encryption
+  term:
+    en: identity-based encryption
+    vi: mã hóa dựa trên định danh
+  forms:
+    en: [identity-based encryption scheme, IBE]
+  home: C9/07-elliptic-curves/07-eccp-ibe
+  prerequisites: [public-key, bilinear-diffie-hellman, security-game]
+- id: pairing-friendly-curve
+  term:
+    en: pairing-friendly curve
+    vi: đường cong thân thiện với cặp ghép
+  forms:
+    en: [pairing-friendly curves]
+  home: C9/07-elliptic-curves/07-eccp-ibe
+  prerequisites: [embedding-degree, ordinary-curve, weil-pairing]
+- id: supersingular-isogeny-graph
+  term:
+    en: supersingular isogeny graph
+    vi: đồ thị đẳng giống siêu kỳ dị
+  forms:
+    en: [supersingular isogeny graphs, isogeny graph]
+  home: C9/07-elliptic-curves/08-eccp-isogenies
+  prerequisites: [supersingular-curve, isogeny, isogeny-degree, j-invariant-weierstrass]
 - id: averaging-principle
   term:
     en: averaging principle

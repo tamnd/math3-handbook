@@ -7,7 +7,7 @@ The chord and tangent formulas of T4 have cases. One formula adds two different 
 ::: definition def:eccp-edwards (Edwards curve)
 Let $p$ be an odd prime and let $d \in \mathbb{F}_p$ with $d \ne 0, 1$. The **Edwards curve** $E_d$ is the curve
 $$ x^2 + y^2 = 1 + d x^2 y^2 . $$ {#eq:eccp-edwards}
-For two points $P_1 = (x_1, y_1)$ and $P_2 = (x_2, y_2)$ of $E_d(\mathbb{F}_p)$ with $d x_1 x_2 y_1 y_2 \ne \pm 1$, their **Edwards sum** is
+For two points $P_1 = (x_1, y_1)$ and $P_2 = (x_2, y_2)$ of $E_d(\mathbb{F}_p)$ with $d x_1 x_2 y_1 y_2 \ne \pm 1$, their *Edwards sum* is
 $$ P_1 + P_2 = \left( \frac{x_1 y_2 + y_1 x_2}{1 + d x_1 x_2 y_1 y_2},\ \frac{y_1 y_2 - x_1 x_2}{1 - d x_1 x_2 y_1 y_2} \right) . $$ {#eq:eccp-edwards-add}
 :::
 
@@ -129,7 +129,7 @@ func (M Montgomery) XLadder(n, u int64) (un int64, ok bool) {
 
 Curve25519 is the Montgomery curve $v^2 = u^3 + 486662u^2 + u$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$, and the exchange X25519 runs this ladder on $u$ [@bernstein2006]. NIST lists it, and the twisted Edwards curve Edwards25519, $-x^2 + y^2 = 1 + dx^2y^2$ with $d = -121665/121666$, as curves of 128 bits of security [@sp800186, Table 1]. The standard maps one to the other by @eq:eccp-psi, and it notes that $d$ is not a square. Edwards25519 is the curve of the signature scheme EdDSA, which Chapter 8 builds.
 
-A program is constant time in the sense of cryptography when the sequence of its operations and the addresses of its memory accesses do not depend on secret data. The time then gives no information about the key. A complete formula removes the branches on the cases of the group law, and the ladder removes the branch on the digit, if the program exchanges $R_0$ and $R_1$ by arithmetic on masks and not with an `if`. Field arithmetic must also avoid branches, for example in the reduction modulo $p$. The toy code of this chapter is not constant time. For real use, the Go package `crypto/ecdh` provides X25519.
+A program is constant time in the sense of cryptography when the sequence of its operations and the addresses of its memory accesses do not depend on secret data. The time then gives no information about the key. A complete formula removes the branches on the cases of the group law. The ladder removes the branch on the digit, if the program exchanges $R_0$ and $R_1$ by arithmetic on masks and not with an `if`. Field arithmetic must also avoid branches, for example in the reduction modulo $p$. The toy code of this chapter is not constant time. For real use, the Go package `crypto/ecdh` provides X25519.
 
 ::: pitfall pit:eccp-ladder-twist (The ladder accepts every $u$)
 The ladder never uses $v$, so it never checks that $u^3 + Au^2 + u$ divided by $B$ is a square. For about half of the values of $u$ it is not, and then $u$ belongs to a point of the quadratic twist, the curve $B'v^2 = u^3 + Au^2 + u$ with a nonsquare $B'/B$. The ladder computes $u(nP)$ on the twist without a warning. So the twist must also have a large prime factor in its order, as for Curve25519, whose twist has order 4 times a prime [@sp800186, Section 3.2.2.1]. @sec:eccp-opening shows what goes wrong otherwise.
