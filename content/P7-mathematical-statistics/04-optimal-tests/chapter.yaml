@@ -1,0 +1,5 @@
+title: "Tests: the Neyman-Pearson lemma and uniformly most powerful tests"
+budget: 35
+concepts: [generalized-neyman-pearson-lemma, unbiased-test, umpu-test, similar-test, neyman-structure, conditional-test, maximal-invariant, invariant-test, uniformly-most-accurate-confidence-set, hellinger-distance, hellinger-affinity]
+figures: [p7-umpt-two-machines, p7-umpt-generalized, p7-umpt-bioequivalence, p7-umpt-biased-power, p7-umpt-slices, p7-umpt-fisher, p7-umpt-orbits, p7-umpt-error-sum, p7-umpt-stein]
+sources: [lehmannromano2022, vandervaart1998, neyman1933, neyman1937, fisher1935, mcnemar1947, lehmann1950, lehmann1993, hellinger1909, kiefer1957, eatongeorge2021, orbanz2024, perezortiz2024, pratt1961, mathlib2026]

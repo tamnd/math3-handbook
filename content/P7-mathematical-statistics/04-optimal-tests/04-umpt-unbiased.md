@@ -2,7 +2,7 @@
 title: Unbiased tests
 ---
 
-A test with the level $\alpha$ may have a power below $\alpha$ at some points of the alternative. Then it rejects a false hypothesis less often than a true one. The one-sided tests in the proof of @prop:umpt-no-ump do this on the wrong side.
+A test with the level $\alpha$ may have a power below $\alpha$ at some points of the alternative. Then it rejects a false hypothesis less often than a true one. One-sided tests do this on the wrong side.
 
 ::: definition def:umpt-unbiased (Unbiased test)
 Let $\Theta_0$ and $\Theta_1$ be disjoint sets of parameters. A test $\phi$ of $\Theta_0$ against $\Theta_1$ is an **unbiased test** with the level $\alpha$ if
@@ -46,7 +46,7 @@ By part 1 of @thm:umpt-generalized it has the largest power at $\theta$ among al
 *Part 2.* Let $\psi(T)$ be a test as in @thm:umpt-equivalence with $E_{\theta_1} \psi = E_{\theta_2} \psi = 1 - \alpha$, and let $\phi^* = 1 - \psi(T)$. An unbiased test $\phi$ has $E_{\theta_1} \phi = E_{\theta_2} \phi = \alpha$ by continuity. So $1 - \phi$ has the chance $1 - \alpha$ at both points. By part 3 of that theorem $\psi$ has the smallest mean outside $[\theta_1, \theta_2]$ among such tests, so $\phi^*$ has the largest power there. A comparison with the constant test $\alpha$ gives a power of at least $\alpha$. On $[\theta_1, \theta_2]$ the test $\psi$ has at least the mean $1 - \alpha$ by part 2 of that theorem. So $\phi^*$ has the level $\alpha$.
 :::
 
-If the law of $T$ under $\theta_0$ is symmetric about a point $m$, then a symmetric test with the size $\alpha$ satisfies the second equation without further work: $T - m$ and $-(T - m)$ have the same law, so $E_{\theta_0} (T - m) \phi^* = 0$. This settles the question that P2 left open. For $n$ normal values with a known variance $\sigma^2$, the test that rejects for $\sqrt n \, \lvert \bar X - \theta_0 \rvert > z_{\alpha/2} \, \sigma$ is not UMP. It is UMPU: one test is best among all unbiased tests against all alternatives on both sides.
+If the law of $T$ under $\theta_0$ is symmetric about a point $m$, then a symmetric test with the size $\alpha$ satisfies the second equation without further work: $T - m$ and $-(T - m)$ have the same law, so $E_{\theta_0} (T - m) \phi^* = 0$. For $n$ normal values with a known variance $\sigma^2$, the test that rejects for $\sqrt n \, \lvert \bar X - \theta_0 \rvert > z_{\alpha/2} \, \sigma$ is not UMP. It is UMPU: one test is best among all unbiased tests against all alternatives on both sides.
 
 ## Equal tails are not always right
 
@@ -69,14 +69,14 @@ The power depends on $\sigma^2/\sigma_0^2$:
 | equal tails | $0.202$ | $0.048$ | $0.050$ | $0.062$ | $0.393$ |
 | unbiased | $0.251$ | $0.055$ | $0.050$ | $0.055$ | $0.341$ |
 
-The test with equal tails is biased. Its power falls to $0.0473$ at $\sigma^2 = 0.929 \, \sigma_0^2$ (@fig:umpt-biased-power). It is not worse everywhere: for larger variances it has more power, because it spends more of its size there.
+The test with equal tails is biased. Its power falls to $0.0473$ at $\sigma^2 = 0.929 \, \sigma_0^2$ (@fig:umpt-biased-power). For larger variances it has more power than the unbiased test.
 :::
 
 ::: figure fig:umpt-biased-power {fig=p7-umpt-biased-power width=0.8}
 The power of two tests of $\sigma^2 = \sigma_0^2$ with $9$ degrees of freedom, near the hypothesis. The test with equal tails (dashed) has its lowest power $0.0473$ at $0.929$ (dot). The unbiased test (solid) has its lowest power $0.05$ at $1$.
 :::
 
-Unbiasedness is a condition that we choose, not a law. If one direction of the error matters more, a biased test or a one-sided test can be the better choice. The condition has two merits. It excludes tests that ignore one side, and it gives one best test instead of none.
+Unbiasedness is a condition that we choose. If one direction of the error matters more, a biased test or a one-sided test can be the better choice.
 
 ::: check chk:umpt-unbiased
 1. Why does the constant test $\phi = \alpha$ show that a UMP test is unbiased?

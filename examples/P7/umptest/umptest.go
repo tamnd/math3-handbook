@@ -61,8 +61,6 @@ func Table(m, n, t int, theta float64) []float64 {
 	return Tilt(w, theta)
 }
 
-// region cuts
-
 // Share returns the part of the block of u that lies in the interval (a, b),
 // where the unit interval is cut into blocks with the lengths p[0], p[1], ...
 func Share(p []float64, a, b float64) []float64 {
@@ -78,6 +76,8 @@ func Share(p []float64, a, b float64) []float64 {
 	}
 	return phi
 }
+
+// region cuts
 
 // TwoSided returns the chance of a rejection at each u for the test with
 // E phi = alpha and E U phi = alpha E U. It rejects at both ends of the law p.
@@ -97,6 +97,8 @@ func TwoSided(p []float64, alpha float64) []float64 {
 	return phi
 }
 
+// endregion
+
 // bisect returns a root of the nonincreasing function f on [lo, hi].
 func bisect(f func(float64) float64, lo, hi float64) float64 {
 	for i := 0; i < 60; i++ {
@@ -108,8 +110,6 @@ func bisect(f func(float64) float64, lo, hi float64) float64 {
 	}
 	return (lo + hi) / 2
 }
-
-// endregion
 
 // Upper returns the test that rejects for large u and has the size alpha.
 func Upper(p []float64, alpha float64) []float64 { return Share(p, 1-alpha, 2) }
@@ -165,8 +165,6 @@ func NormalBetween(d, v, alpha float64) float64 {
 	}, 0, d+10*s)
 }
 
-// region pvalues
-
 // PValues returns three two-sided p-values of the count u under the law p:
 // twice the smaller tail, the sum of all chances that are at most p[u], and
 // the chance of a distance from the mean at least as large as that of u.
@@ -193,10 +191,6 @@ func PValues(p []float64, u int) (double, chance, distance float64) {
 	return math.Min(1, 2*math.Min(lower, upper)), chance, distance
 }
 
-// endregion
-
-// region power
-
 // TablePower returns the chance that a conditional test rejects, for two
 // groups with sizes m and n and success chances p1 and p2. The function test
 // gives the chance of a rejection for each count of the first group, from the
@@ -212,8 +206,6 @@ func TablePower(m, n int, p1, p2 float64, test func(p []float64) []float64) floa
 	}
 	return sum
 }
-
-// endregion
 
 // Whole returns the test phi without its chances: it rejects only where phi
 // is 1.

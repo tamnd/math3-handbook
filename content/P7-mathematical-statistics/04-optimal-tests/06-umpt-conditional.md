@@ -33,7 +33,7 @@ The same steps treat the variance. For $\sigma = \sigma_0$ the sum of squares $S
 
 ## Two counts and two proportions
 
-Let $X$ and $Y$ be independent Poisson counts with the means $a \lambda_1$ and $b \lambda_2$, where the times $a, b > 0$ are known. Given $X + Y = t$, $X$ is binomial with the chance $\frac{a \lambda_1}{a \lambda_1 + b \lambda_2}$. A hypothesis about $\lambda_1/\lambda_2$ is a hypothesis about this chance, and the best unbiased tests are the binomial tests with the cuts of the last sections.
+Let $X$ and $Y$ be independent Poisson counts with the means $a \lambda_1$ and $b \lambda_2$, where the times $a, b > 0$ are known. Given $X + Y = t$, $X$ is binomial with the chance $\frac{a \lambda_1}{a \lambda_1 + b \lambda_2}$. So the UMPU tests for $\lambda_1/\lambda_2$ are the binomial tests with the cuts of the last sections.
 
 For two proportions let $X$ and $Y$ be independent, $X$ binomial with $m$ trials and the chance $p_1$, $Y$ binomial with $n$ trials and the chance $p_2$, and $0 < p_1, p_2 < 1$. The odds ratio is $\frac{p_1 (1 - p_2)}{(1 - p_1) p_2}$.
 
@@ -52,7 +52,7 @@ The joint chances are $\binom{m}{x} \binom{n}{y} p_1^x (1 - p_1)^{m - x} p_2^y (
 ::: example ex:umpt-table (Twelve of twenty against five of twenty)
 A treatment helps $12$ of $20$ patients, and the control helps $5$ of $20$. Given $17$ successes in all, the chance of $12$ or more in the first group is $0.0268$ if the two chances are equal (@fig:umpt-fisher). The law @eq:umpt-hypergeometric is symmetric about $8.5$ here, because the groups are equally large. So the p-value for two sides is $0.0536$ under each usual definition: twice the tail, or the sum of all chances that are not larger than the chance of the observation.
 
-The UMPU test with the size $0.05$ against $p_1 > p_2$ rejects for $X \ge 12$ and for $X = 11$ with the chance $0.3165$. The one against $p_1 \ne p_2$ rejects for $X \le 4$, for $X \ge 13$, and for $5$ and $12$ with the chance $0.919$. The usual two-sided test does not reject here at the level $0.05$. The UMPU test rejects in $92$ of $100$ draws.
+The UMPU test with the size $0.05$ against $p_1 > p_2$ rejects for $X \ge 12$ and for $X = 11$ with the chance $0.3165$. The one against $p_1 \ne p_2$ rejects for $X \le 4$, for $X \ge 13$, and for $5$ and $12$ with the chance $0.919$. So the usual two-sided test does not reject here, and the UMPU test rejects in $92$ of $100$ draws.
 :::
 
 ::: figure fig:umpt-fisher {fig=p7-umpt-fisher width=0.8}
@@ -61,14 +61,14 @@ The law of the number of successes in the first group for $20$ and $20$ patients
 
 ## The price of whole numbers
 
-How much power does the test lose without the draw? Let $p_1 = 0.6$ and $p_2 = 0.25$, near the observed shares, with $n$ patients in each group and $\alpha = 0.05$ against $p_1 > p_2$. An exact sum over all tables gives:
+Let $p_1 = 0.6$, $p_2 = 0.25$ and $\alpha = 0.05$ against $p_1 > p_2$. An exact sum over all tables gives the power:
 
 | Patients in each group | $10$ | $20$ | $40$ |
 | --- | --- | --- | --- |
 | UMPU test | $0.456$ | $0.729$ | $0.943$ |
 | Fisher's test without the draw | $0.329$ | $0.610$ | $0.909$ |
 
-For $20$ patients the draw is worth $0.12$. It is not a real gain in knowledge, since the draw has nothing to do with the patients. Exact tests for two proportions that do not condition on the total exist as well. They need the largest size over the unknown common chance, and Section 4.10 has the program for such sums. The theorem says that none of them can be unbiased and better than the randomized test.
+For $20$ patients the draw is worth $0.12$. This is no gain in knowledge, since the draw has nothing to do with the patients. It shows how far the size of the usual test is below $\alpha$.
 
 ::: check chk:umpt-conditional
 1. Why does the proof of @prop:umpt-t need $n \ge 2$?

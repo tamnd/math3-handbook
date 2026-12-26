@@ -2,7 +2,7 @@
 title: Tests in the presence of other parameters
 ---
 
-The two machines have two unknown means, and we ask only about their ratio. The other parameter is in the way. This section shows how a sufficient statistic removes it, and proves that nothing is lost.
+The two machines have two unknown means, and we ask only about their ratio. This section removes the other parameter with a sufficient statistic, and proves that nothing is lost.
 
 ## Similar tests
 
@@ -28,7 +28,7 @@ Let $T$ be not boundedly complete. Then there is a function $f$ with $\lvert f \
 
 For the rest of the section $\{P_{\theta, \zeta} : (\theta, \zeta) \in \Omega\}$ is an exponential family as in @thm:smod-conditional-family, with the densities
 $$ \exp \big( \theta \, U(x) + \langle \zeta, T(x) \rangle - A(\theta, \zeta) \big) \, h(x) , \qquad U \in \mathbb{R}, \ T \in \mathbb{R}^k , $$ {#eq:umpt-nuisance-model}
-and we suppose that $\Omega \subseteq \mathbb{R} \times \mathbb{R}^k$ is *open*. We ask about $\theta$. The vector $\zeta$ is the disturbing parameter. Let $\Theta_1$ be the set of all $\theta$ that occur in $\Omega$. It is an open subset of $\mathbb{R}$. By @thm:smod-conditional-family there are laws $\kappa_\theta(t, \cdot)$, $\theta \in \Theta_1$, such that $\kappa_\theta(t, \cdot)$ is the conditional law of $U$ given $T = t$ under $P_{\theta, \zeta}$, for every $\zeta$. For all $t$ outside one null set of the model the laws $\kappa_\theta(t, \cdot)$ form an exponential family with the statistic $u$ and the parameter $\theta$.
+and we suppose that $\Omega \subseteq \mathbb{R} \times \mathbb{R}^k$ is *open*. We ask about $\theta$ only. Let $\Theta_1$ be the set of all $\theta$ that occur in $\Omega$. It is an open subset of $\mathbb{R}$. By @thm:smod-conditional-family there are laws $\kappa_\theta(t, \cdot)$, $\theta \in \Theta_1$, such that $\kappa_\theta(t, \cdot)$ is the conditional law of $U$ given $T = t$ under $P_{\theta, \zeta}$, for every $\zeta$. Outside one null set of $t$ these laws form an exponential family with the statistic $u$ and the parameter $\theta$.
 
 We call $\phi(U, T)$ a **conditional test** if, for each $t$, the function $u \mapsto \phi(u, t)$ is chosen as a test for the family $\kappa_\theta(t, \cdot)$, with the same level $\alpha$ for each $t$. Let $\theta_0$, or $\theta_1 < \theta_2$, be in $\Theta_1$. The four problems of the last sections have these conditional tests:
 
@@ -75,10 +75,8 @@ The plane of $(U, T)$ for the two machines, where $U$ is the number of failures 
 :::
 
 ::: example ex:umpt-machines (The answer for the two machines)
-For independent Poisson counts, $\theta = \ln (\lambda_1/\lambda_2)$, $\zeta = \ln \lambda_2$, $U = X$, $T = X + Y$ and $\Omega = \mathbb{R}^2$ (@ex:smod-two-poisson). The conditional law is binomial with the chance $\frac{e^\theta}{1 + e^\theta}$. So the test of @ex:umpt-draw, made for each sum $t$, is UMPU for $\lambda_1 \ge \lambda_2$ against $\lambda_1 < \lambda_2$. An unbiased test that uses $X - Y$, or anything else, has at most its power at every pair $(\lambda_1, \lambda_2)$ in the alternative, although we never fixed the sum in advance (@fig:umpt-slices). With $(10, 22)$ it rejects at the level $0.05$. The two-sided test rejects for $X \le 9$ and $X \ge 23$, and for $10$ and $22$ with the chance $0.997$. This is the reason for the p-value $0.0501$: a test without a draw cannot reject at the level $0.05$.
+For independent Poisson counts, $\theta = \ln (\lambda_1/\lambda_2)$, $\zeta = \ln \lambda_2$, $U = X$, $T = X + Y$ and $\Omega = \mathbb{R}^2$ (@ex:smod-two-poisson). The conditional law is binomial with the chance $\frac{e^\theta}{1 + e^\theta}$. So the test of @ex:umpt-draw, made for each sum $t$, is UMPU for $\lambda_1 \ge \lambda_2$ against $\lambda_1 < \lambda_2$. No unbiased test, for example one with $X - Y$, has more power at any pair $(\lambda_1, \lambda_2)$ in the alternative (@fig:umpt-slices). The two-sided test rejects for $X \le 9$ and $X \ge 23$, and for $10$ and $22$ with the chance $0.997$.
 :::
-
-The theorem compares unbiased tests only. A biased test may have more power at some alternatives. But near the boundary it then loses the level or has a power below $\alpha$ somewhere.
 
 ::: check chk:umpt-nuisance
 1. For which $t$ does the best one-sided test for the two machines never reject without a draw? Use $2^{-t}$.
