@@ -106,6 +106,46 @@ With chosen ciphertexts, $\mathcal{B}$ sends each query of $\mathcal{A}$ to its 
 4. $1000000 \cdot 967753 \bmod N = 792560$ encrypts $0 \oplus 1 = 1$. Euler's criterion agrees: $792560^{509} \bmod 1019 = 1018 = -1$, so it is no square modulo 1019.
 :::
 
+::: solution exr:rsac-wiener-hand
+1. The Euclidean algorithm on $e/N = 826163/1300547$ gives
+$$ \begin{aligned} 826163 &= 0 \cdot 1300547 + 826163, & 1300547 &= 1 \cdot 826163 + 474384, \\ 826163 &= 1 \cdot 474384 + 351779, & 474384 &= 1 \cdot 351779 + 122605, \\ 351779 &= 2 \cdot 122605 + 106569, & 122605 &= 1 \cdot 106569 + 16036 . \end{aligned} $$
+So $a_0, \ldots, a_5 = 0, 1, 1, 1, 2, 1$. The recurrence $k_i = a_i k_{i-1} + k_{i-2}$ and $d_i = a_i d_{i-1} + d_{i-2}$, with $k_{-1} = 1$, $d_{-1} = 0$, $k_{-2} = 0$ and $d_{-2} = 1$, gives the convergents $0/1$, $1/1$, $1/2$, $2/3$, $5/8$ and $7/11$.
+
+2. The tests of @alg:rsac-wiener:
+
+- $0/1$ is skipped, since $k_0 = 0$.
+- $1/1$: $\varphi' = 826162$, $s = 474386$ and $D = 225036874808$. Since $474380^2 = 225036384400$ and $474381^2 = 225037333161$, the number $D$ lies strictly between two squares, so it is not a square.
+- $1/2$: $\varphi' = 2e - 1 = 1652325$, which is larger than $N$, so it is not $\varphi(N)$. The test confirms this: $s = -351777$, and $D = 123741855541$ is not a square.
+- $2/3$: $\varphi' = (3e - 1)/2 = 1239244$, $s = 61304$ and $D = 3752978228$. It lies between $61261^2 = 3752910121$ and $61262^2 = 3753032644$, so it is not a square.
+- $5/8$: $8e - 1 = 6609303 \equiv 3 \pmod 5$, so $k_4 = 5$ does not divide $e d_4 - 1$.
+- $7/11$: $\varphi' = (11e - 1)/7 = 9087792/7 = 1298256$, $s = 1300547 - 1298256 + 1 = 2292$ and $D = 2292^2 - 4N = 5253264 - 5202188 = 51076 = 226^2$. So $r = 226$, $P = (2292 + 226)/2 = 1259$ and $Q = (2292 - 226)/2 = 1033$.
+
+Since $1259 \cdot 1033 = 1300547$, the attack returns $d = 11$, $p = 1259$ and $q = 1033$, with $\varphi(N) = 1258 \cdot 1032 = 1298256$ and $k = 7$.
+
+3. $N^{1/4} \approx 33.77$, so $N^{1/4}/3 \approx 11.26 > 11$. Without decimals: $d < N^{1/4}/3$ means $81 d^4 < N$, and $81 \cdot 11^4 = 1185921 < 1300547$. The key is just inside the bound of @thm:rsac-wiener. Then $kN - ed = 9103829 - 9087793 = 16036$, and
+$$ \left| \frac{e}{N} - \frac{k}{d} \right| = \frac{kN - ed}{dN} = \frac{16036}{14306017} \approx 0.00112 , $$
+below $1/(2 \cdot 11^2) = 1/242 \approx 0.00413$, as the proof of @thm:rsac-wiener predicts.
+:::
+
+::: solution exr:rsac-rabin-redundancy
+1. $c \bmod 1091 = 1054$ and $c \bmod 1103 = 278$. With $(1091 + 1)/4 = 273$ and $(1103 + 1)/4 = 276$, the roots are $1054^{273} \bmod 1091 = 713$ and $278^{276} \bmod 1103 = 553$. A check: $713^2 \equiv 1054 \pmod{1091}$ and $553^2 \equiv 278 \pmod{1103}$. The other roots are $1091 - 713 = 378$ and $1103 - 553 = 550$.
+
+2. Since $1103 \equiv 12 \pmod{1091}$ and $12 \cdot 91 = 1092$, the inverse of $1103$ modulo $1091$ is $91$. For $a = x \bmod 1091$ and $b = x \bmod 1103$, put $h = 91(a - b) \bmod 1091$ and $x = b + 1103 h$.
+
+- $(a, b) = (713, 553)$: $h = 91 \cdot 160 \bmod 1091 = 377$ and $x = 416384$.
+- $(a, b) = (378, 553)$: $h = 91 \cdot (-175) \bmod 1091 = 440$ and $x = 485873$.
+- $(a, b) = (713, 550)$: $h = 91 \cdot 163 \bmod 1091 = 650$ and $x = 717500$.
+- $(a, b) = (378, 550)$: $h = 91 \cdot (-172) \bmod 1091 = 713$ and $x = 786989$.
+
+Each of the four squares to $873854$ modulo $N$. The pairs $\pm x$ are $416384 + 786989 = N$ and $485873 + 717500 = N$.
+
+3. Write a root as $x = 1024 u + v$ with $0 \le v < 1024$. A message has $x < 2^{20}$ and $u = v$. The roots give
+$$ 416384 = 1024 \cdot 406 + 640, \quad 485873 = 1024 \cdot 474 + 497, \quad 717500 = 1024 \cdot 700 + 700, \quad 786989 = 1024 \cdot 768 + 557 . $$
+All four are below $2^{20} = 1048576$, but only $717500$ has equal halves. So $m = 717500$ and $m_0 = 700$. With $x = 717500$: the root $416384$ has the same residue $713$ modulo $1091$, so $\gcd(717500 - 416384, N) = \gcd(301116, N) = 1091$. The root $786989$ has the same residue $550$ modulo $1103$, so $\gcd(717500 - 786989, N) = 1103$. The root $485873 = N - 717500$ gives $\gcd(485873 - 717500, N) = \gcd(231627, N) = 1$, a trivial divisor. This is the rule after @thm:rsac-rabin: two roots that are not in one pair $\pm x$ give the factors.
+
+4. The messages are the numbers $1025 m_0$ with $0 \le m_0 < 1024$, so there are $1024$ of them, all below $N$. A uniform number modulo $N$ has the form with probability $1024/N \approx 1/1175$, and by the union bound, at least one of three such numbers has it with probability at most $3 \cdot 1024/N \approx 0.0026$. This is a heuristic, since the three wrong roots are not uniform and not independent: $m$ and the factors fix them. For some $N$ there may be messages whose wrong roots also have the form, and then the receiver cannot decide. The rule only makes this rare. With a pattern of $t$ bits in place of 10, the same heuristic gives about $3 \cdot 2^{-t}$.
+:::
+
 ::: solution exr:rsac-phi-factoring
 1. Since $\varphi(N) = N - p - q + 1$, the sum is $s = p + q = N - \varphi(N) + 1$, and $p$ and $q$ are the roots of $X^2 - sX + N$. With $D = s^2 - 4N = (p - q)^2$, they are $(s \pm \sqrt D)/2$. For the example $s = 1032247 - 1030216 + 1 = 2032$, $D = 4129024 - 4128988 = 36$, and the roots are $(2032 \pm 6)/2 = 1019$ and $1013$.
 2. Run the algorithm for $\varphi(N)$, apply part 1 to its answer, and check that the two numbers multiply to $N$. This factors $N$ whenever the answer is right, so with probability $\varepsilon$, at the extra cost of part 1. Conversely, from $p$ and $q$ comes $\varphi(N) = (p - 1)(q - 1)$. So computing $\varphi(N)$ and factoring $N$ are equally hard, which is not known for the RSA problem.
@@ -128,6 +168,29 @@ With chosen ciphertexts, $\mathcal{B}$ sends each query of $\mathcal{A}$ to its 
 1. Repeat $t$ times: draw a uniform unit $r$, put $y' = y r^e \bmod N$, and get $x' = \mathcal{A}(y')$. If $x'^e \equiv y'$, return $x = x' r^{-1} \bmod N$. Then $x^e = x'^e r^{-e} \equiv y' r^{-e} = y$, so each return is right. By @exr:rsac-multiplicative, part 2, each $y'$ is a uniform unit, and the rounds are independent. A round succeeds when $y' \in G$, with probability at least $\varepsilon$. So all $t$ rounds fail with probability at most $(1 - \varepsilon)^t$.
 2. Since $1 - \varepsilon \le e^{-\varepsilon}$, the error is at most $e^{-\varepsilon t}$, which is below $\delta$ for $t \ge \ln(1/\delta)/\varepsilon$.
 3. If an efficient $\mathcal{A}$ solves a fraction $\varepsilon \ge 1/\mathrm{poly}(\lambda)$ of the $y$ for a key, then $t = \lambda/\varepsilon$ rounds solve every $y$ for this key, except with probability $e^{-\lambda}$, in polynomial time. So either every efficient algorithm solves only a negligible fraction of the $y$, or all $y$ are easy. The uniform $y$ of @def:rsac-rsa-problem loses nothing against the worst $y$ for a fixed key. The argument does not move between keys.
+:::
+
+::: solution exr:rsac-sieve-step
+1. The prime 2 is always in the factor base. For an odd prime $p$, the symbol $(N/p)$ is 1 when $N \bmod p$ is a nonzero square modulo $p$. Here $N \equiv 1 \pmod 3$, $N \equiv 4 = 2^2 \pmod 5$, $N \equiv 9 = 3^2 \pmod{11}$ and $N \equiv 9 = 3^2 \pmod{13}$, so these symbols are 1. But $N \equiv 3 \pmod 7$, and the squares modulo 7 are $1, 2, 4$, so $(N/7) = -1$. The factor base is $\{2, 3, 5, 11, 13\}$.
+
+2. The factorizations and the vectors over $(2, 3, 5, 11, 13)$ are
+$$ \begin{aligned} Q(1268) &= 495 = 3^2 \cdot 5 \cdot 11, & v_1 &= (0, 0, 1, 1, 0), \\ Q(1273) &= 13200 = 2^4 \cdot 3 \cdot 5^2 \cdot 11, & v_2 &= (0, 1, 0, 1, 0), \\ Q(1279) &= 28512 = 2^5 \cdot 3^4 \cdot 11, & v_3 &= (1, 0, 0, 1, 0), \\ Q(1313) &= 116640 = 2^5 \cdot 3^6 \cdot 5, & v_4 &= (1, 0, 1, 0, 0), \\ Q(1327) &= 153600 = 2^{11} \cdot 3 \cdot 5^2, & v_5 &= (1, 1, 0, 0, 0) . \end{aligned} $$
+
+3. We look for $c_1, \ldots, c_5 \in \mathbb{F}_2$, not all zero, with $\sum c_i v_i = 0$. The coordinates give one equation each:
+$$ c_3 + c_4 + c_5 = 0, \quad c_2 + c_5 = 0, \quad c_1 + c_4 = 0, \quad c_1 + c_2 + c_3 = 0 , $$
+and the coordinate of 13 gives nothing. Elimination gives $c_4 = c_1$ and $c_5 = c_2$, then $c_3 = c_4 + c_5 = c_1 + c_2$, and the last equation becomes $c_1 + c_2 + c_1 + c_2 = 0$, which always holds. So $c_1$ and $c_2$ are free, the solutions form a space of dimension 2, and the three nonzero solutions are
+$$ S_1 = \{1268, 1279, 1313\}, \quad S_2 = \{1273, 1279, 1327\}, \quad S_3 = \{1268, 1273, 1313, 1327\} . $$
+Here $S_3$ is the sum of the first two: $1279$ occurs twice and drops out.
+
+4. For $S_1$, the product of the values is $2^{10} \cdot 3^{12} \cdot 5^2 \cdot 11^2$, so $Y = 2^5 \cdot 3^6 \cdot 5 \cdot 11 = 1283040$. Then $1268 \cdot 1279 \equiv 14443$ and $14443 \cdot 1313 \equiv 1283040 \pmod N$, so $X = Y$ and $\gcd(X - Y, N) = N$. This set gives nothing, and step 9 tries another one.
+
+For $S_2$, the product is $2^{20} \cdot 3^6 \cdot 5^4 \cdot 11^2$, so $Y = 2^{10} \cdot 3^3 \cdot 5^2 \cdot 11 = 7603200 \equiv 1173884 \pmod N$. Then $1273 \cdot 1279 \equiv 20838$ and $20838 \cdot 1327 \equiv 327433$, so $X = 327433$. Now $X - Y = -846451 = -821 \cdot 1031$, and $\gcd(X - Y, N) = 1031$. So $N = 1031 \cdot 1559$.
+
+For $S_3$, the product is $2^{20} \cdot 3^{10} \cdot 5^6 \cdot 11^2$, so $Y = 2^{10} \cdot 3^5 \cdot 5^3 \cdot 11 = 342144000 \equiv 1390252$. The partial products are $6835$, $937710$ and $X = 268524$. Then $X - Y = -1121728 = -1088 \cdot 1031$, and the gcd is again $1031$.
+
+So two of the three sets give the factor. This agrees with the remark after @alg:rsac-quadratic-sieve that a set gives a factor about half of the time.
+
+5. The value $Q(1295) = 69696 = 264^2$ is a square by itself, and its vector is zero. With $S = \{1295\}$, $X = 1295$ and $Y = 264$. Then $N = 1295^2 - 264^2 = (1295 - 264)(1295 + 264) = 1031 \cdot 1559$, and $\gcd(X - Y, N) = 1031$. This is Fermat's method: a number $N = pq$ with $p < q$ is $x^2 - y^2$ with $x = (p + q)/2$ and $y = (q - p)/2$, and here $x = 1295$ is close to $\sqrt N$ because the two factors are close. Every $x > \sqrt N$ with $Q(x) = y^2$ gives a factorization $N = (x - y)(x + y)$, so for $N = pq$ the only such $x$ are $(p + q)/2$ and $(N + 1)/2$. When the factors are far apart, both lie far above the range of the sieve.
 :::
 
 ::: solution exr:rsac-partial-message
