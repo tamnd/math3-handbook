@@ -4,7 +4,7 @@ title: The theorem of Paley and Wiener
 
 Let $a$ be integrable on the whole half-line $(0, \infty)$. Its resolvent $r$ is in $L^1_{\mathrm{loc}}$. When is $r$ integrable on $(0, \infty)$ too? If it is, then $u = g + r * g$ is bounded for each bounded $g$. We then call the kernel *stable*.
 
-@ex:volt-exponential-kernel shows that small numbers $|a|$ are not the point. What counts is where $1 - \hat a$ is 0. Write $L^1$ for $L^1(0, \infty)$. The transform $\hat a(z)$ exists for $\operatorname{Re} z \ge 0$, on the closed half-plane. The next lemma says what it does there and at infinity.
+What counts is where $1 - \hat a$ is 0, as in @ex:volt-exponential-kernel. Write $L^1$ for $L^1(0, \infty)$. The transform $\hat a(z)$ exists on the closed half-plane $\operatorname{Re} z \ge 0$.
 
 ::: lemma lem:volt-half-plane (The transform on the half-plane) {lean="none: Mathlib has no Laplace transform on a half-plane"}
 Let $a \in L^1$. Then $|\hat a(z)| \le \lVert a \rVert_1$ for $\operatorname{Re} z \ge 0$. The function $\hat a$ is continuous on $\operatorname{Re} z \ge 0$ and holomorphic for $\operatorname{Re} z > 0$, and $\hat a(z) \to 0$ as $|z| \to \infty$ in $\operatorname{Re} z \ge 0$.
@@ -18,7 +18,7 @@ For the limit, first let $a = \mathbf{1}_{(b, c)}$. Then $\hat a(z) = \frac{e^{-
 
 ## An algebra for the half-line
 
-The plan is to see $r$ as a part of an inverse. The equation $r = a + a * r$ would say $(1 - a) * (1 + r) = 1$, if $L^1$ had a unit for the convolution. It has none, so we add one.
+The equation $r = a + a * r$ would say $(1 - a) * (1 + r) = 1$, if $L^1$ had a unit for the convolution. It has none, so we add one.
 
 Let $\mathcal{A}$ be the set of formal sums $\alpha \delta + f$ with $\alpha \in \mathbb{C}$ and $f \in L^1$. The norm is $\lVert \alpha\delta + f \rVert = |\alpha| + \lVert f \rVert_1$, and the product is
 $$ (\alpha \delta + f)(\beta \delta + g) = \alpha\beta \, \delta + (\alpha g + \beta f + f * g) . $$ {#eq:volt-algebra}
@@ -48,7 +48,7 @@ $$ \Big\lVert f * g - \sum_{j=1}^N \eta \, f_{h_j} \Big\rVert_1 \le \sum_{j=1}^N
 This tends to 0 as $N \to \infty$. Apply $\varphi$: the numbers $\sum_j \eta \, \varphi(f) \chi(h_j)$ tend to $\varphi(f * g)$. They are Riemann sums, and they tend to $\varphi(f) \int_b^c \chi$. This proves @eq:volt-character-integral. Its left side is $\varphi(f) \varphi(g)$. Divide by $\varphi(f)$ to get $\varphi(g) = \int_0^\infty g(h) e^{-zh} \, dh = \hat g(z)$.
 :::
 
-The character $\varphi_\infty$ belongs to the point at infinity: $\varphi_z(x) \to \varphi_\infty(x)$ as $|z| \to \infty$, by @lem:volt-half-plane.
+By @lem:volt-half-plane, $\varphi_z(x) \to \varphi_\infty(x)$ as $|z| \to \infty$.
 
 ## The theorem
 
@@ -75,7 +75,7 @@ The plan has four steps.
 *Step 4.* The equation $(\delta - a)(\delta + b) = \delta$ says $b - a - a * b = 0$. So $b = a + a * b$. By @prop:volt-convolution-resolvent this equation has only one solution in $L^1_{\mathrm{loc}}$, so $r = b \in L^1$.
 :::
 
-This is the **theorem of Paley and Wiener on Volterra equations**. The function $\hat a$ is only continuous on the line $\operatorname{Re} z = 0$, and we need the condition there too. At infinity no condition is needed, since $1 - \hat a \to 1$. There is no bound for $\lVert r \rVert_1$ in the theorem, because the proof of @prop:gelf-maximal does not construct the inverse. Chapter 9 studies equations on the half-line whose kernels $k(t - s)$ also look into the future.
+This is the **Paley-Wiener theorem for Volterra equations**. The function $\hat a$ is only continuous on the line $\operatorname{Re} z = 0$, and we need the condition there too. At infinity no condition is needed, since $1 - \hat a \to 1$. The proof gives no bound for $\lVert r \rVert_1$, since @prop:gelf-maximal does not construct the inverse.
 
 ::: corollary cor:volt-bounded (Bounded solutions) {lean="none: Mathlib does not have the theorem of Paley and Wiener"}
 Let $a \in L^1(0, \infty)$ satisfy @eq:volt-pw-condition, and let $u = g + a * u$ with a bounded measurable function $g$. Then $|u(t)| \le (1 + \lVert r \rVert_1) \sup |g|$ for almost every $t$. If $g(t) \to 0$ as $t \to \infty$, then the function $u = g + r * g$ tends to 0.
@@ -86,28 +86,23 @@ The bound follows from $u = g + r * g$ and $|(r * g)(t)| \le \lVert r \rVert_1 \
 :::
 
 ::: pitfall pit:volt-closed-half-plane (Zeros on the imaginary axis count)
-Let $a(t) = e^{-t}$. Then $1 - \hat a(z) = \frac{z}{1 + z}$, and the only zero is $z = 0$, on the boundary. Here $r = 1$, and for $g = 1$ the solution is $u(t) = 1 + t$. So $g$ is bounded, $r$ is bounded, and $u$ is not. It is not enough to look for zeros with $\operatorname{Re} z > 0$.
+Let $a(t) = e^{-t}$. Then $1 - \hat a(z) = \frac{z}{1 + z}$, and the only zero is $z = 0$, on the boundary. Here $r = 1$, and for $g = 1$ the solution $u(t) = 1 + t$ is not bounded.
 :::
 
 ## How to see the zeros
 
-For many kernels the equation $\hat a(z) = 1$ cannot be solved by hand. A picture helps. Draw the closed curve $\hat a(iy)$ as $y$ goes from $+\infty$ to $-\infty$. It starts and ends at 0. If it does not pass through the point 1, then the number of zeros of $1 - \hat a$ with $\operatorname{Re} z > 0$, with multiplicities, is the winding number of the curve around 1.
+Often the equation $\hat a(z) = 1$ cannot be solved by hand. Then draw the closed curve $\hat a(iy)$ as $y$ goes from $+\infty$ to $-\infty$. It starts and ends at 0, as in @fig:volt-half-plane. If it does not pass through the point 1, then the number of zeros of $1 - \hat a$ with $\operatorname{Re} z > 0$, with multiplicities, is the winding number of the curve around 1.
 
-This is the argument principle (@thm:argp-argument-principle) for $1 - \hat a$ on a large half-disc whose boundary runs down the imaginary axis and back on an arc. On the arc $1 - \hat a$ is close to 1. We apply the principle to the half-disc moved a little to the right, where $\hat a$ is holomorphic on the boundary, and use the continuity of $\hat a$. So the kernel is stable if and only if the curve neither meets the point 1 nor winds around it.
+This is the argument principle (@thm:argp-argument-principle) for $1 - \hat a$ on a large half-disc, where $1 - \hat a$ is close to 1 on the arc. We move the half-disc a little to the right, so that $\hat a$ is holomorphic on its boundary, and use the continuity of $\hat a$.
 
 ::: figure fig:volt-half-plane {fig=n24-volt-half-plane width=1}
 The curves $\hat a(iy)$, $y \in \mathbb{R}$, for the kernels $a(t) = -\frac c2 t^2 e^{-t}$, and the point 1. (a) For $c = 4$ the small loop ends at $\frac12$. The curve does not wind around 1. (b) For $c = 16$ the small loop ends at 2, and the curve winds around 1 twice. The part of the curve near $-16$ is outside the picture.
 :::
 
 ::: example ex:volt-feedback (A correction that comes late)
-Let $a(t) = -\frac c2 t^2 e^{-t}$ with $c > 0$. The equation $u = 1 + a * u$ describes a quantity that is held down by a reaction to its own past values. The reaction is strongest 2 units of time later. Since $\int_0^\infty t^2 e^{-t} e^{-zt} \, dt = \frac{2}{(1 + z)^3}$, we have $\hat a(z) = -\frac{c}{(1 + z)^3}$. So $\hat a(z) = 1$ means $(1 + z)^3 = -c$, and the zeros are $z = -1 + c^{1/3} w$ with $w^3 = -1$. The largest real part is $-1 + \frac12 c^{1/3}$, for $w = e^{\pm i\pi/3}$. It is negative if and only if $c < 8$.
+Let $a(t) = -\frac c2 t^2 e^{-t}$ with $c > 0$. In the equation $u = 1 + a * u$ the past values of $u$ hold it down, and most strongly after 2 units of time. Here $\hat a(z) = -\frac{c}{(1 + z)^3}$. So $\hat a(z) = 1$ means $(1 + z)^3 = -c$, and the zeros are $z = -1 + c^{1/3} w$ with $w^3 = -1$. The largest real part is $-1 + \frac12 c^{1/3}$, for $w = e^{\pm i\pi/3}$. It is negative if and only if $c < 8$.
 
-For $c = 4$ the real part is $-0.206$. The solution has waves that become smaller, and it tends to $\frac{1}{1 + c} = \frac15$. For $c = 16$ the real part is $0.260$, and the waves grow. So a negative kernel can make the solution unstable, if the reaction is late and strong.
-
-| $t$ | 2 | 5 | 10 | 20 | 30 |
-| --- | --- | --- | --- | --- | --- |
-| $u(t)$, $c = 4$ | $-0.0431$ | $0.4705$ | $0.2845$ | $0.1985$ | $0.1985$ |
-| $u(t)$, $c = 16$ | $-0.8200$ | $-1.2592$ | $-8.5781$ | $101.9982$ | $-1140.6459$ |
+For $c = 4$ this is $-0.206$. The solution has waves that become smaller, and it tends to $\frac{1}{1 + c} = \frac15$, with $u(10) = 0.2845$ and $u(20) = 0.1985$. For $c = 16$ it is $0.260$, and the waves grow: $u(10) = -8.5781$ and $u(20) = 101.9982$. So a late and strong correction makes the solution unstable.
 :::
 
 ::: check chk:volt-paley-wiener

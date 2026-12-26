@@ -14700,7 +14700,7 @@
   mathlib: none
 - id: paley-wiener-stability
   term:
-    en: theorem of Paley and Wiener on Volterra equations
+    en: Paley-Wiener theorem for Volterra equations
     vi: định lý Paley-Wiener về phương trình Volterra
   forms:
     en: []

@@ -26,26 +26,22 @@ Let $f$ be absolutely continuous with $f(0) = 0$. Two absolutely continuous func
 :::
 
 ::: example ex:volt-cosine (The kernel cos(t - s))
-Solve $\int_0^t \cos(t - s) u(s) \, ds = f(t)$ with $f \in C^1[0, T]$ and $f(0) = 0$. Here $k(t, t) = 1$ and $\partial_1 k = -\sin(t - s)$, so @eq:volt-first-to-second is
-$$ u(t) = f'(t) + \int_0^t \sin(t - s) \, u(s) \, ds . $$
-The resolvent kernel of $\sin(t - s)$ is $r = t - s$. To check this, compute $\int_0^y \sin(y - x) \, x \, dx = y - \sin y$, which is $r = k + k \circ r$. So
-$$ u(t) = f'(t) + \int_0^t (t - s) f'(s) \, ds = f'(t) + \int_0^t f(s) \, ds . $$
-For $f(t) = \sin t$ this is $\cos t + 1 - \cos t = 1$, and $\int_0^t \cos(t - s) \, ds = \sin t$ is right.
+Solve $\int_0^t \cos(t - s) u(s) \, ds = f(t)$ with $f \in C^1[0, T]$ and $f(0) = 0$. Here $k(t, t) = 1$ and $\partial_1 k = -\sin(t - s)$, so @eq:volt-first-to-second is $u(t) = f'(t) + \int_0^t \sin(t - s) \, u(s) \, ds$. The resolvent kernel of $\sin(t - s)$ is $r = t - s$. To check this, compute $\int_0^y \sin(y - x) \, x \, dx = y - \sin y$, which is $r = k + k \circ r$. So $u(t) = f'(t) + \int_0^t (t - s) f'(s) \, ds = f'(t) + \int_0^t f(s) \, ds$. For $f(t) = \sin t$ this is $\cos t + 1 - \cos t = 1$, and $\int_0^t \cos(t - s) \, ds = \sin t$ is right.
 :::
 
 ## When the diagonal vanishes
 
-The condition $k(t, t) \ne 0$ is not a detail. Without it both parts of the theorem fail.
+Without the condition $k(t, t) \ne 0$ existence and uniqueness both fail.
 
-*More conditions on $f$.* Let $k(t, s) = t - s$. By the proof of @prop:volt-from-ode, $(Ku)'' = u$ and $(Ku)(0) = (Ku)'(0) = 0$ for $u \in C[0, T]$. So $Ku = f$ has a solution in $C[0, T]$ if and only if $f \in C^2[0, T]$ and $f(0) = f'(0) = 0$. The solution is $u = f''$. There are two conditions at 0 in place of one, and errors become worse: the second derivative of an error $\varepsilon \sin nt$ has the size $\varepsilon n^2$. @fig:volt-first-kind compares the two kernels for one $f$.
+*More conditions on $f$.* Let $k(t, s) = t - s$. By the proof of @prop:volt-from-ode, $(Ku)'' = u$ and $(Ku)(0) = (Ku)'(0) = 0$ for $u \in C[0, T]$. So $Ku = f$ has a solution in $C[0, T]$ if and only if $f \in C^2[0, T]$ and $f(0) = f'(0) = 0$. The solution is $u = f''$. There are two conditions at 0 in place of one, and the solution for an error $\varepsilon \sin nt$ has the size $\varepsilon n^2$. @fig:volt-first-kind compares the two kernels for one $f$.
 
 ::: figure fig:volt-first-kind {fig=n24-volt-first-kind width=1}
 (a) The data $f(t) = \frac{t^2}{2} + 0.01 \sin^2 10t$. The ripple has the height 0.01. (b) The solution of $Ku = f$ for $k = 1$. The ripple has the height 0.1. (c) The solution for $k(t, s) = t - s$, on another scale. The ripple has the height 2, and it hides the function 1 that belongs to $\frac{t^2}{2}$.
 :::
 
-*No uniqueness.* It is enough that $k(t, t)$ is 0 at the one point $t = 0$. Let $k(t, s) = t - 2s$. Then $\int_0^t (t - 2s) \, ds = t^2 - t^2 = 0$ for all $t$. So $u = 1$ is a solution for $f = 0$, and a solution of @eq:volt-first-kind is never unique for this kernel.
+*No uniqueness.* Let $k(t, s) = t - 2s$, so $k(t, t) = 0$ at the one point $t = 0$. Then $\int_0^t (t - 2s) \, ds = 0$ for all $t$. So $u = 1$ is a solution for $f = 0$, and no solution of @eq:volt-first-kind is unique for this kernel.
 
-*A singular kernel.* If $k(t, s) = (t - s)^{-\alpha}$ with $0 < \alpha < 1$, there is no value on the diagonal at all, and we cannot differentiate under the integral. Abel solved this equation with another idea. Chapter 4 starts with it.
+*A singular kernel.* If $k(t, s) = (t - s)^{-\alpha}$ with $0 < \alpha < 1$, there is no value on the diagonal. Abel solved this equation with another idea, and Chapter 4 starts with it.
 
 ::: check chk:volt-first-kind
 1. Solve $\int_0^t e^{t - s} u(s) \, ds = t$.

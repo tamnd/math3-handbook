@@ -2,7 +2,7 @@
 title: Kernels with a weak singularity
 ---
 
-Many kernels of physics are not bounded near the diagonal. A typical one is $\frac{1}{\sqrt{t - s}}$. It occurs, for example, when heat flows through the end of a long bar. The last moment before $t$ then has a very large weight, but the integral of the weight is finite.
+Many kernels of physics are not bounded near the diagonal. A typical one is $\frac{1}{\sqrt{t - s}}$, which occurs when heat flows through the end of a long bar. The last moment before $t$ has a large weight, but the integral of the weight is finite.
 
 ::: definition def:volt-weak (Weak singularity) {lean="none: Mathlib has no Volterra equations"}
 A **Volterra kernel with a weak singularity** is a function
@@ -10,9 +10,9 @@ $$ k(t, s) = m(t, s) \, (t - s)^{\beta - 1} , \qquad 0 \le s < t \le T , $$ {#eq
 with $0 < \beta < 1$ and a continuous function $m$ on $\Delta$. We write $M$ for the largest value of $|m|$.
 :::
 
-The kernel is in $L^1$ on each segment: $\int_0^t |k(t, s)| \, ds \le M t^\beta / \beta$. Our main tool is an integral. For $\alpha, \beta > 0$ and $s < t$, the substitution $x = s + (t - s)\tau$ gives
+Our main tool is an integral. For $\alpha, \beta > 0$ and $s < t$, the substitution $x = s + (t - s)\tau$ gives
 $$ \int_s^t (t - x)^{\alpha - 1} (x - s)^{\beta - 1} \, dx = B(\alpha, \beta) \, (t - s)^{\alpha + \beta - 1} = \frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha + \beta)} \, (t - s)^{\alpha + \beta - 1} $$ {#eq:volt-beta-integral}
-by @prop:gz-beta-gamma. So the exponents $\alpha$ and $\beta$ add up. If we compose a weak singularity with itself, it becomes weaker, and after enough steps it is gone.
+by @prop:gz-beta-gamma. So if we compose a weak singularity with itself, it becomes weaker, and after enough steps it is gone.
 
 ::: lemma lem:volt-weak-composition (Composition with weak singularities) {lean="none: Mathlib has no composition of kernels on a triangle"}
 Let $\alpha, \beta > 0$, let $m_1$ and $m_2$ be continuous on $\Delta$, and let $a = m_1 \cdot (t - s)^{\alpha - 1}$ and $b = m_2 \cdot (t - s)^{\beta - 1}$ for $s < t$. Then $a \circ b = m_3 \cdot (t - s)^{\alpha + \beta - 1}$ with a continuous function $m_3$ on $\Delta$. The operators $A$ and $B$ with the kernels $a$ and $b$ are bounded on $L^1(0, T)$, they map $C[0, T]$ into itself, and $AB$ has the kernel $a \circ b$. Composition of three such kernels is associative.
@@ -25,9 +25,7 @@ The product $m_1 m_2$ in it is uniformly continuous in $(t, s, \tau)$, and the w
 
 For $u \in L^1(0, T)$, Tonelli's theorem gives
 $$ \int_0^T \int_0^t |a(t, s)| |u(s)| \, ds \, dt = \int_0^T |u(s)| \int_s^T |a(t, s)| \, dt \, ds \le \frac{T^\alpha \max |m_1|}{\alpha} \, \lVert u \rVert_1 . $$
-So $(Au)(t)$ exists for almost every $t$, and $A$ is bounded. For $u \in C[0, T]$ put $s = t\tau$:
-$$ (Au)(t) = t^\alpha \int_0^1 m_1(t, t\tau) \, u(t\tau) \, (1 - \tau)^{\alpha - 1} \, d\tau , $$
-and this is continuous on $[0, T]$. If we take absolute values everywhere, then $ABu$ is finite almost everywhere, by the bound for $A$ and $B$. So Fubini's theorem allows us to change the order of the integrals, as in @lem:volt-composition. The associative law at a point $s < t$ follows in the same way, since the triple integral with absolute values is finite by @eq:volt-beta-integral.
+So $(Au)(t)$ exists for almost every $t$, and $A$ is bounded. For $u \in C[0, T]$ the substitution $s = t\tau$ gives $(Au)(t) = t^\alpha \int_0^1 m_1(t, t\tau) \, u(t\tau) \, (1 - \tau)^{\alpha - 1} \, d\tau$, and this is continuous on $[0, T]$. If we take absolute values everywhere, then $ABu$ is finite almost everywhere, by the bound for $A$ and $B$. So Fubini's theorem allows us to change the order of the integrals, as in @lem:volt-composition. The associative law at a point $s < t$ follows in the same way, since the triple integral with absolute values is finite by @eq:volt-beta-integral.
 :::
 
 ::: theorem thm:volt-weak-resolvent (Weakly singular kernels) {lean="none: Mathlib has no Volterra equations"}
@@ -45,29 +43,29 @@ and $k_n = m_n \cdot (t - s)^{n\beta - 1}$ with a continuous function $m_n$ on $
 $$ |k_{n+1}(t, s)| \le M \, \frac{(M \Gamma(\beta))^n}{\Gamma(n\beta)} \cdot \frac{\Gamma(\beta) \Gamma(n\beta)}{\Gamma((n+1)\beta)} \, (t - s)^{(n+1)\beta - 1} , $$
 and this is the bound for $n + 1$.
 
-*Part 2.* Put $c_n = (M\Gamma(\beta))^n / \Gamma(n\beta)$. By @eq:volt-weak-bound, $|m_n| \le c_n$ on $\{s < t\}$, and by continuity on $\Delta$. The quotient
-$$ \frac{c_{n+1}}{c_n} = M \Gamma(\beta) \, \frac{\Gamma(n\beta)}{\Gamma((n+1)\beta)} = M \, B(n\beta, \beta) = M \int_0^1 \tau^{n\beta - 1} (1 - \tau)^{\beta - 1} \, d\tau $$
-tends to 0 as $n \to \infty$, by dominated convergence. So $\sum c_n x^n$ converges for every $x > 0$. The series
+*Part 2.* Put $c_n = (M\Gamma(\beta))^n / \Gamma(n\beta)$. By @eq:volt-weak-bound, $|m_n| \le c_n$ on $\{s < t\}$, and by continuity on $\Delta$. The quotient $\frac{c_{n+1}}{c_n} = M \, B(n\beta, \beta) = M \int_0^1 \tau^{n\beta - 1} (1 - \tau)^{\beta - 1} \, d\tau$ tends to 0 as $n \to \infty$, by dominated convergence. So $\sum c_n x^n$ converges for every $x > 0$. The series
 $$ \rho(t, s) = \sum_{n=1}^\infty m_n(t, s) \, (t - s)^{(n-1)\beta} $$
-is bounded term by term by $c_n T^{(n-1)\beta}$. So it converges uniformly on $\Delta$, and $\rho$ is continuous. Multiply by $(t - s)^{\beta - 1}$ to get $r$. For fixed $s < t$ the integrals $\int_s^t |k(t, x)| |k_n(x, s)| \, dx$ are at most $c_{n+1} (t - s)^{(n+1)\beta - 1}$, and their sum is finite. So we may integrate term by term, and $k \circ r = \sum k_{n+1} = r - k$. By the associative law $k_n \circ k = k_{n+1}$, so $r \circ k = r - k$ in the same way.
+has terms of size at most $c_n T^{(n-1)\beta}$. So it converges uniformly on $\Delta$, and $\rho$ is continuous. Multiply by $(t - s)^{\beta - 1}$ to get $r$. For fixed $s < t$ the integrals $\int_s^t |k(t, x)| |k_n(x, s)| \, dx$ are at most $c_{n+1} (t - s)^{(n+1)\beta - 1}$, and their sum is finite. So we may integrate term by term, and $k \circ r = \sum k_{n+1} = r - k$. By the associative law $k_n \circ k = k_{n+1}$, so $r \circ k = r - k$ in the same way.
 
 *Part 3.* The kernels $k$ and $r$ satisfy the hypotheses of @lem:volt-weak-composition, with the exponent $\beta$. So $K$ and $R$ are bounded on $L^1(0, T)$ and map $C[0, T]$ into itself. Now the proof of parts 2 and 3 of @thm:volt-resolvent works without a change.
 :::
 
+@fig:volt-weak shows an example.
+
 ::: figure fig:volt-weak {fig=n24-volt-weak width=0.72}
-The iterated kernels of $k(t, s) = \frac{1}{\sqrt{\pi (t - s)}}$, as functions of $t - s$. Here $\beta = \frac12$, and $k_2 = 1$ is the first kernel that is continuous on the closed triangle. The next ones are 0 on the diagonal.
+The iterated kernels of $k(t, s) = \frac{1}{\sqrt{\pi (t - s)}}$, as functions of $t - s$. Here $\beta = \frac12$, and $k_2 = 1$ is the first kernel that is continuous on the closed triangle.
 :::
 
 ## The function of Mittag-Leffler
 
-For a constant $m$ the bound @eq:volt-weak-bound becomes an equality, and the series has a name.
+For a constant $m \ge 0$ the bound @eq:volt-weak-bound becomes an equality, and the series has a name.
 
 ::: definition def:volt-mittag-leffler (Mittag-Leffler function) {lean="none: Mathlib does not have this function"}
 For $\beta > 0$ the **Mittag-Leffler function** is
 $$ E_\beta(z) = \sum_{n=0}^\infty \frac{z^n}{\Gamma(n\beta + 1)} , \qquad z \in \mathbb{C} . $$ {#eq:volt-mittag-leffler}
 :::
 
-The series converges for every $z$, by the quotient of two terms as in the last proof. So $E_\beta$ is an entire function. Clearly $E_1(z) = e^z$.
+The series converges for every $z$, by the quotient of two terms as in the last proof. So $E_\beta$ is an entire function. For $\beta = 1$ it is $E_1(z) = e^z$.
 
 ::: proposition prop:volt-mittag-leffler (The equation with a power kernel) {lean="none: Mathlib does not have the function of Mittag-Leffler"}
 Let $0 < \beta \le 1$ and $\lambda \in \mathbb{C}$.
@@ -91,7 +89,7 @@ So $(e^{-z^2} F(z))' = \frac{2}{\sqrt\pi} e^{-z^2}$. Since $F(0) = 0$, this give
 :::
 
 ::: example ex:volt-erfc (A solution with a vertical tangent)
-Let $u(t) = 1 - \int_0^t \frac{u(s)}{\sqrt{\pi (t - s)}} \, ds$. Since $\Gamma(\frac12) = \sqrt\pi$, the solution is $u(t) = E_{1/2}(-\sqrt t) = e^t \operatorname{erfc}(\sqrt t)$. A program gives these values.
+The equation $u(t) = 1 - \int_0^t \frac{u(s)}{\sqrt{\pi (t - s)}} \, ds$ has the solution $u(t) = E_{1/2}(-\sqrt t) = e^t \operatorname{erfc}(\sqrt t)$.
 
 | $t$ | 0.1 | 1 | 4 |
 | --- | --- | --- | --- |
@@ -99,11 +97,11 @@ Let $u(t) = 1 - \int_0^t \frac{u(s)}{\sqrt{\pi (t - s)}} \, ds$. Since $\Gamma(\
 | $E_{3/4}(-t^{3/4})$ | 0.8283 | 0.3931 | 0.1351 |
 | $E_1(-t) = e^{-t}$ | 0.9048 | 0.3679 | 0.0183 |
 
-Two things are new. The first terms of the series are $u(t) = 1 - \frac{2 \sqrt t}{\sqrt\pi} + t - \cdots$. So $u'(t) \to -\infty$ as $t \to 0$, though $g = 1$ has all derivatives. The singularity of the kernel makes the solution rough at 0. Also $u$ goes to 0 slowly: $u(t) \sqrt{\pi t} \to 1$ as $t \to \infty$, by the bounds for $\operatorname{erfc}$ in @prop:gmfn-erfc-bounds. For $\beta = 1$ the decrease is exponential. @fig:volt-mittag compares the three functions.
+Two things are new. The series starts with $u(t) = 1 - \frac{2 \sqrt t}{\sqrt\pi} + t - \cdots$. So $u'(t) \to -\infty$ as $t \to 0$, though $g = 1$ has all derivatives. Also $u$ goes to 0 slowly, as @fig:volt-mittag shows.
 :::
 
 ::: figure fig:volt-mittag {fig=n24-volt-mittag width=0.72}
-The solutions $E_\beta(-t^\beta)$ of @eq:volt-power-equation with $\lambda = -1$, for $\beta = \frac12, \frac34$ and $1$. A smaller $\beta$ gives a faster start and a slower end.
+The solutions $E_\beta(-t^\beta)$ of @eq:volt-power-equation with $\lambda = -1$, for $\beta = \frac12, \frac34$ and $1$.
 :::
 
 ::: check chk:volt-weak

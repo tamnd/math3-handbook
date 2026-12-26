@@ -5665,7 +5665,7 @@ Terms that the plan homes, by chapter:
 |---|---|---|
 | 1 | resolvent kernel; iterated kernel; Volterra kernel with a weak singularity | nhân giải; nhân lặp; nhân Volterra kỳ dị yếu |
 | 1 | Mittag-Leffler function; comparison principle for Volterra equations; Volterra equation of the first kind | hàm Mittag-Leffler; nguyên lý so sánh cho phương trình Volterra; phương trình Volterra loại một |
-| 1 | theorem of Paley and Wiener on Volterra equations; renewal density | định lý Paley-Wiener về phương trình Volterra; mật độ đổi mới |
+| 1 | Paley-Wiener theorem for Volterra equations; renewal density | định lý Paley-Wiener về phương trình Volterra; mật độ đổi mới |
 | 2 | degenerate kernel; kernel with a weak singularity; transposed kernel | nhân suy biến; nhân kỳ dị yếu; nhân chuyển vị |
 | 2 | characteristic value of a kernel; Hadamard's inequality for determinants | giá trị đặc trưng của một nhân; bất đẳng thức Hadamard cho định thức |
 | 2 | Fredholm determinant; Fredholm's first minor; regularized determinant | định thức Fredholm; định thức con thứ nhất của Fredholm; định thức chính quy hóa |

@@ -2,9 +2,9 @@
 title: The resolvent kernel
 ---
 
-In this section $k$ is continuous on $\Delta$, and $M$ is the largest value of $|k|$. For $g \in C[0, T]$ the equation $u = g + Ku$ has exactly one solution in $C[0, T]$. This is @thm:cmap-volterra, whose proof does not change for complex values. Now we want more: one kernel that gives the solution for every $g$, and uniqueness among all functions in $L^1(0, T)$.
+In this section $k$ is continuous on $\Delta$, and $M$ is the largest value of $|k|$. For $g \in C[0, T]$ the equation $u = g + Ku$ has exactly one solution in $C[0, T]$. This is @thm:cmap-volterra. Now we want one kernel that gives the solution for every $g$, and uniqueness in $L^1(0, T)$.
 
-Put $u = g + Ku$ into its own right side. This gives $u = g + Kg + K^2 u$, and then $u = g + Kg + K^2 g + K^3 u$. So we need the powers of $K$, and they are integral operators too.
+Put $u = g + Ku$ into its own right side. This gives $u = g + Kg + K^2 u$, and then $u = g + Kg + K^2 g + K^3 u$. So we need the powers of $K$.
 
 ## Iterated kernels
 
@@ -64,48 +64,45 @@ on $L^1(0, T)$. Therefore $I - K$ is a bijection of $L^1(0, T)$, and its inverse
 The function $r$ of @thm:volt-resolvent is the **resolvent kernel** of $k$.
 :::
 
-The theorem holds for every interval $[0, T]$ and for every size of $k$. For an integral over a fixed interval, as in $u(x) - \lambda \int_0^1 k(x, y) u(y) \, dy = g(x)$, this is false. There some numbers $\lambda$ are characteristic values, and Chapter 2 is about them. Part 3 says that a Volterra operator with a continuous kernel has no characteristic value.
+The theorem holds for every size of $k$. For an integral over a fixed interval, as in $u(x) - \lambda \int_0^1 k(x, y) u(y) \, dy = g(x)$, this is false. There some numbers $\lambda$ are characteristic values, and Chapter 2 is about them. A Volterra operator with a continuous kernel has none.
 
 ## Examples
 
+@fig:volt-iterated shows the case $k = 1$.
+
 ::: figure fig:volt-iterated {fig=n24-volt-iterated width=0.72}
-The iterated kernels $k_1, k_2, k_3$ for $k = 1$, as functions of $t - s$, and the resolvent kernel $r = e^{t - s}$ (dashed). Near $t - s = 0$ the first kernel is almost the whole sum.
+The iterated kernels $k_1, k_2, k_3$ for $k = 1$, as functions of $t - s$, and the resolvent kernel $r = e^{t - s}$ (dashed).
 :::
 
 ::: example ex:volt-resolvents (Three resolvent kernels)
-1. *Let $k = \lambda$ be constant.* The integration in part 1 of the proof is now exact: $k_n(t, s) = \lambda^n \frac{(t - s)^{n-1}}{(n-1)!}$. So $r(t, s) = \lambda e^{\lambda(t - s)}$, and $u = g + \lambda \int_0^t u(s) \, ds$ has the solution
-$$ u(t) = g(t) + \lambda \int_0^t e^{\lambda(t - s)} g(s) \, ds . $$
-@fig:volt-iterated shows the case $\lambda = 1$.
+1. *Let $k = \lambda$ be constant.* The integration in part 1 of the proof is now exact: $k_n(t, s) = \lambda^n \frac{(t - s)^{n-1}}{(n-1)!}$. So $r(t, s) = \lambda e^{\lambda(t - s)}$.
 2. *Let $k(t, s) = -(t - s)$.* Here $k_n(t, s) = (-1)^n \frac{(t - s)^{2n-1}}{(2n-1)!}$, by induction with $\int_0^y (y - x) \frac{x^{2n-1}}{(2n-1)!} \, dx = \frac{y^{2n+1}}{(2n+1)!}$. So $r(t, s) = -\sin(t - s)$. For $g = 1$ this gives $u(t) = 1 - \int_0^t \sin(t - s) \, ds = \cos t$, the solution of $u'' + u = 0$ with $u(0) = 1$ and $u'(0) = 0$.
 3. *Let $k(t, s) = e^{t - s}$.* Since $e^{t - x} e^{x - s} = e^{t-s}$, the exponential comes out of each integral, and $k_n(t, s) = e^{t - s} \frac{(t - s)^{n-1}}{(n-1)!}$. So $r(t, s) = e^{2(t - s)}$. For $g = 1$ the solution is $u(t) = \frac12 (1 + e^{2t})$.
 :::
 
-Uniqueness needs a function space, and $L^1$ is the natural one for a bounded kernel. Without it the claim is false.
+Without a condition like $u \in L^1$, uniqueness is false.
 
 ::: pitfall pit:volt-not-integrable (A solution that is not integrable)
 Let $k(t, s) = s^{t - s}$ for $0 < s \le t \le 1$, and $k(t, 0) = 0$. This kernel satisfies $0 \le k \le 1$. The function $u(t) = t^{t - 1}$ is positive for $t > 0$, and
 $$ \int_0^t s^{t - s} \, s^{s - 1} \, ds = \int_0^t s^{t - 1} \, ds = \frac{t^t}{t} = u(t) \qquad (0 < t \le 1) . $$
-So $u = Ku$, and $u \ne 0$. The integral exists for each $t > 0$. But $u(t)$ behaves like $\frac1t$ near 0, and $u$ is not in $L^1(0, 1)$. In $L^1(0, 1)$ the only solution of $u = Ku$ is 0. The kernel is not continuous at $(0, 0)$, but parts 1 and 3 of the proof work for each bounded measurable kernel. The bound @eq:volt-iterated-bound and Fubini's theorem are all that they need.
+So $u = Ku$, and $u \ne 0$. But $u(t)$ behaves like $\frac1t$ near 0, and $u$ is not in $L^1(0, 1)$. There the only solution of $u = Ku$ is 0. The kernel is not continuous at $(0, 0)$, but part 3 is true for each bounded measurable kernel. The proof needs only the bound @eq:volt-iterated-bound and Fubini's theorem.
 :::
 
 ## A program
 
-A computer replaces the integral by a finite sum. The step is $d = T/m$, and the grid points are $t_i = i d$.
+A program replaces the integral by a finite sum over the grid points $t_i = i d$ with the step $d = T/m$.
 
 ::: algorithm alg:volt-trapezoid (The trapezoid rule for an equation of the second kind)
-**Input:** functions $g$ on $[0, T]$ and $k$ on $\Delta$, both continuous, and an integer $m \ge 1$ with $\frac d2 \max |k| < 1$ for $d = T/m$.
+**Input:** functions $g$ on $[0, T]$ and $k$ on $\Delta$, both continuous, and an integer $m \ge 1$ with $\frac d2 \max |k| < 1$.
 
-**Output:** numbers $u_0, \dots, u_m$, where $u_i$ is an approximation of $u(t_i)$.
+**Output:** approximations $u_i$ of $u(t_i)$ for $i = 0, \dots, m$.
 
 1. Let $u_0 = g(0)$.
 2. For $i = 1, \dots, m$ let
 $$ u_i = \frac{1}{1 - \frac d2 k(t_i, t_i)} \Big( g(t_i) + d \, \Big( \frac12 k(t_i, 0) u_0 + \sum_{j=1}^{i-1} k(t_i, t_j) u_j \Big) \Big) . $$
 :::
 
-```go file=examples/N24/volterra/volterra.go region=solve
-```
-
-The formula in step 2 is the trapezoid rule for $\int_0^{t_i} k(t_i, s) u(s) \, ds$, solved for its last unknown $u_i$. So no system of equations must be solved, and the work is about $m^2/2$ values of $k$. For @eq:volt-airy the errors at $t = 1$ are $-1.95 \cdot 10^{-3}$, $-4.89 \cdot 10^{-4}$ and $-1.22 \cdot 10^{-4}$ for $m = 10, 20, 40$. If the step is halved, the error is divided by about 4. Chapter 12 studies such rules.
+Step 2 is the trapezoid rule for $\int_0^{t_i} k(t_i, s) u(s) \, ds$, solved for its last unknown $u_i$. So no system of equations must be solved. The function `Solve` in `examples/N24/volterra` has these lines. For @eq:volt-airy the errors at $t = 1$ are $-1.95 \cdot 10^{-3}$, $-4.89 \cdot 10^{-4}$ and $-1.22 \cdot 10^{-4}$ for $m = 10, 20, 40$. If the step is halved, the error is divided by about 4.
 
 ::: check chk:volt-resolvent
 1. Let $k(t, s) = b(s)$ with $b$ continuous. Compute $k_2$, and guess $k_n$. What is $r$?

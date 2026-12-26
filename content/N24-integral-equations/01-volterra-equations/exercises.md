@@ -128,11 +128,11 @@ A bulb has a life with a normal law of mean 2 and standard deviation $\sigma$, c
 :::
 
 ::: exercise exr:volt-lean {level=2 lean=true}
-Let $M, T \in \mathbb{R}$, and let $a_0, a_1, \dots$ be real numbers with $|a_n| \le \frac{M^{n+1} T^n}{n!}$. These are the bounds @eq:volt-iterated-bound for $a_n = k_{n+1}(t, s)$ and $t - s \le T$. Prove in Lean that $\sum a_n$ converges and that $\big| \sum_n a_n \big| \le M e^{MT}$.
+Let $M, T \in \mathbb{R}$, and let $a_0, a_1, \dots$ be real numbers with $|a_n| \le \frac{M^{n+1} T^n}{n!}$. These are the bounds @eq:volt-iterated-bound for $k_{n+1}$. Prove in Lean that $\sum a_n$ converges and that $\big| \sum_n a_n \big| \le M e^{MT}$.
 :::
 
 ## Talk about it
 
-1. In which of these cases would you use a Volterra equation, and what is the kernel: a savings account, the number of infected persons, the temperature of a house with thick walls?
+1. What would be the kernel of a Volterra equation for a savings account, or for the temperature of a house with thick walls?
 2. A kernel $k(t, s)$ on $[0, T]$ always has a resolvent kernel. Why do we still need the theorem of Paley and Wiener?
-3. The renewal theorem for a density uses that a certain function has no zero on a line. Which laws of a life have such a zero, and what do they look like in the real world?
+3. Which laws of a life have a zero of $1 - \hat f(z)$ on the line $\operatorname{Re} z = 0$ with $z \ne 0$?
