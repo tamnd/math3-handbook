@@ -7165,3 +7165,84 @@
     vi: [các đại số Frobenius]
   home: F14/04-hopf-algebras/08-hpfm-frobenius
   prerequisites: [coalgebra, dual-space]
+- id: enriched-category
+  term:
+    en: enriched category
+    vi: phạm trù làm giàu
+  forms:
+    en: [enriched categories]
+    vi: [các phạm trù làm giàu]
+  home: F14/07-enriched-categories/02-enrc-categories
+  prerequisites: [category, monoidal-category]
+  mathlib: CategoryTheory.EnrichedCategory
+- id: enriched-functor
+  term:
+    en: enriched functor
+    vi: hàm tử làm giàu
+  forms:
+    en: [enriched functors]
+    vi: [các hàm tử làm giàu]
+  home: F14/07-enriched-categories/02-enrc-categories
+  prerequisites: [enriched-category, functor]
+  mathlib: CategoryTheory.EnrichedFunctor
+- id: enriched-natural-transformation
+  term:
+    en: enriched natural transformation
+    vi: phép biến đổi tự nhiên làm giàu
+  forms:
+    en: [enriched natural transformations]
+    vi: [các phép biến đổi tự nhiên làm giàu]
+  home: F14/07-enriched-categories/02-enrc-categories
+  prerequisites: [enriched-functor, natural-transformation]
+- id: lawvere-metric-space
+  term:
+    en: Lawvere metric space
+    vi: không gian mêtric Lawvere
+  forms:
+    en: [Lawvere metric spaces]
+    vi: [các không gian mêtric Lawvere]
+  home: F14/07-enriched-categories/03-enrc-lawvere
+  prerequisites: [enriched-category, metric-space]
+- id: change-of-enrichment
+  term:
+    en: change of enrichment
+    vi: phép đổi phạm trù làm giàu
+  home: F14/07-enriched-categories/04-enrc-base
+  prerequisites: [enriched-category, monoidal-functor]
+  mathlib: CategoryTheory.TransportEnrichment
+- id: tensored-category
+  term:
+    en: tensored category
+    vi: phạm trù có tensor
+  forms:
+    en: [tensored categories]
+    vi: [các phạm trù có tensor]
+  home: F14/07-enriched-categories/05-enrc-self
+  prerequisites: [enriched-category, closed-monoidal-category]
+- id: cotensored-category
+  term:
+    en: cotensored category
+    vi: phạm trù có đối tensor
+  forms:
+    en: [cotensored categories]
+    vi: [các phạm trù có đối tensor]
+  home: F14/07-enriched-categories/05-enrc-self
+  prerequisites: [enriched-category, closed-monoidal-category]
+- id: weighted-limit
+  term:
+    en: weighted limit
+    vi: giới hạn có trọng
+  forms:
+    en: [weighted limits]
+    vi: [các giới hạn có trọng]
+  home: F14/07-enriched-categories/07-enrc-weighted
+  prerequisites: [cotensored-category, enriched-natural-transformation]
+- id: cauchy-complete-category
+  term:
+    en: Cauchy complete category
+    vi: phạm trù đầy đủ Cauchy
+  forms:
+    en: [Cauchy complete categories]
+    vi: [các phạm trù đầy đủ Cauchy]
+  home: F14/07-enriched-categories/08-enrc-cauchy
+  prerequisites: [lawvere-metric-space, completion]

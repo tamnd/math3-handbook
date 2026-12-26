@@ -51,7 +51,7 @@ In Lean, let the opposite of the order $[0, \infty]$ be a monoidal category with
 
 ```lean
 import Mathlib.CategoryTheory.Enriched.Basic
-import Mathlib.Data.ENNReal.Basic
+import Mathlib.Basic.ENNReal.Basic
 open CategoryTheory MonoidalCategory ENNReal OrderDual
 
 example [MonoidalCategory ℝ≥0∞ᵒᵈ]

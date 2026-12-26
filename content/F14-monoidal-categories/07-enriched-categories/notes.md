@@ -16,7 +16,7 @@ Chapter 8 writes the object of transformations as an end. Its Section 8.6 has th
 
 ## Mathlib
 
-Mathlib [@mathlib2026] has enriched categories over a monoidal category as `EnrichedCategory`, functors as `EnrichedFunctor`, the change of base as `TransportEnrichment`, the underlying category as `ForgetEnrichment`, and closed categories as `MonoidalClosed`. A category that already has morphisms and is enriched as well is an `EnrichedOrdinaryCategory`.
+Mathlib [@mathlib2026] has enriched categories over a monoidal category as `EnrichedCategory`, functors as `EnrichedFunctor`, the change of base as `TransportEnrichment`, the underlying category as `ForgetEnrichment`, and closed categories as `MonoidalClosed`. A category that already has morphisms and is enriched as well is an `EnrichedOrdinaryCategory`. Weighted limits are there for ordinary categories only, as `HasWeightedLimit`.
 
 ## Other books
 

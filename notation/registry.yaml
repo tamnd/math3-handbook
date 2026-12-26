@@ -9981,6 +9981,8 @@ symbols:
         meaning: the area of the graph of a function u, as \mathcal{A}(u)
       - scope: G17/10-mapping-class-groups
         meaning: 'the arc graph of a surface with marked points, as \mathcal{A}(S)'
+      - scope: F14/07-enriched-categories
+        meaning: 'the hom object \mathcal{A}(a, b) of an enriched category \mathcal{A}'
   - latex: '\mathcal{L}(.)'
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
@@ -14462,6 +14464,9 @@ symbols:
     meaning: 'the pullback of functions that belongs to a morphism f of ringed spaces, the homomorphism of sheaves of rings from \mathcal{O}_Y to f_\ast \mathcal{O}_X'
     concept: ringed-space
     volume: G13
+    local:
+      - scope: F14/07-enriched-categories
+        meaning: 'the transpose X \otimes Y \to Z of a morphism f \colon X \to [Y, Z]'
   - latex: '\mathcal{C}_X'
     meaning: the sheaf of the continuous real functions on a space X
     volume: G13
@@ -17025,4 +17030,29 @@ symbols:
   - latex: 'a \tau'
     meaning: 'for a linear form \tau on an algebra, the form x \mapsto \tau(xa)'
     concept: frobenius-algebra
+    volume: F14
+  # F14 Monoidal Categories, Chapter 7
+  - latex: 'j_a'
+    meaning: 'the identity element of an object a of an enriched category, a morphism from the unit I to the hom object \mathcal{A}(a, a)'
+    concept: enriched-category
+    volume: F14
+  - latex: '(v - u)^+'
+    meaning: 'the larger of v - u and 0, the internal hom [u, v] of the order [0, \infty]; it is 0 when u = \infty'
+    concept: lawvere-metric-space
+    volume: F14
+  - latex: '\mathcal{A}_0'
+    meaning: 'the underlying ordinary category of an enriched category \mathcal{A}'
+    concept: enriched-category
+    volume: F14
+  - latex: 'X \pitchfork b'
+    meaning: 'the cotensor of an object b of an enriched category by an object X of the base'
+    concept: cotensored-category
+    volume: F14
+  - latex: 'X \odot b'
+    meaning: 'the tensor of an object b of an enriched category by an object X of the base'
+    concept: tensored-category
+    volume: F14
+  - latex: '[\mathcal{A}, \mathcal{B}](F, G)'
+    meaning: 'the object of transformations between two enriched functors F and G'
+    concept: enriched-functor
     volume: F14
