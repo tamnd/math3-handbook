@@ -4926,9 +4926,16 @@ Terms that the plan homes, by chapter:
 | 9 | linear recurrence; finitely generated ring; unit equation | dãy truy hồi tuyến tính; vành hữu hạn sinh; phương trình phần tử khả nghịch |
 | 10 | Thue equation; Thue-Mahler equation; hypergeometric method; nondegenerate solution | phương trình Thue; phương trình Thue-Mahler; phương pháp siêu bội; nghiệm không suy biến |
 | 10 | Mason-Stothers theorem; abc conjecture; Siegel's theorem on integral points | định lý Mason-Stothers; giả thuyết abc; định lý Siegel về điểm nguyên |
+| 10 | minimal block; partial sum; zero of a recurrence; gap (between solutions) | khối tối tiểu; tổng riêng; số không của dãy truy hồi; khoảng trống |
+| 10 | first bound; reduction; interval arithmetic; regulator; resultant | cận ban đầu; phép rút gọn; số học khoảng; số điều chỉnh; kết thức |
+| 10 | smooth model; unramified cover; hyperplane section; Jacobian | mô hình trơn; phủ không phân nhánh; thiết diện siêu phẳng; đa tạp Jacobi |
 | 11 | Gallagher's zero-one law; Duffin-Schaeffer theorem, conjecture; Koukoulopoulos-Maynard theorem | luật 0-1 Gallagher; định lý, giả thuyết Duffin-Schaeffer; định lý Koukoulopoulos-Maynard |
 | 11 | very well approximable; Jarník-Besicovitch theorem; mass transference principle | xấp xỉ rất tốt; định lý Jarník-Besicovitch; nguyên lý chuyển khối lượng |
 | 11 | Schmidt's game; winning set; Khinchin-Groshev theorem; Littlewood's conjecture | trò chơi Schmidt; tập thắng; định lý Khinchin-Groshev; giả thuyết Littlewood |
+| 11 | convergent half, divergent half; overlap; independent on average; independent in pairs | nửa hội tụ, nửa phân kỳ; phần chồng nhau; độc lập theo trung bình; độc lập từng đôi |
+| 11 | point of density; mass distribution principle; full measure; translate; strip | điểm mật độ; nguyên lý phân bố khối lượng; độ đo toàn phần; tập tịnh tiến; dải |
+| 11 | game: move; round; stage; strategy; to run away | nước đi; lượt; giai đoạn; chiến lược; chạy ra xa |
+| 11 | weak inhomogeneous conjecture; weighted badly approximable pair | giả thuyết không thuần nhất yếu; cặp xấp xỉ kém với các trọng số |
 
 Volumes named in the front and back matter: T3 Lý thuyết số giải tích; T5 Trường địa phương; T13 Điểm hữu tỉ; T21 Độ cao và giao bất thường; T22 Siêu việt và chu kỳ; N16 Lý thuyết ergodic.
 

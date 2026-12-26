@@ -1,7 +1,7 @@
 # Labels and alt text of figs/T8/t8-dmet-union.py in Vietnamese.
-'\text{sum, first}': '\text{tổng, thứ nhất}'
-'\text{union, first}': '\text{hợp, thứ nhất}'
-'\text{sum, second}': '\text{tổng, thứ hai}'
-'\text{union, second}': '\text{hợp, thứ hai}'
+'$\text{sum, first}$': '$\text{tổng, thứ nhất}$'
+'$\text{union, first}$': '$\text{hợp, thứ nhất}$'
+'$\text{sum, second}$': '$\text{tổng, thứ hai}$'
+'$\text{union, second}$': '$\text{hợp, thứ hai}$'
 alt:
   t8-dmet-union: "Bốn đường cong theo Q từ 10 đến 1000 trên thang lôgarit. Đường liền phía trên đi lên từ gần 0 đến 0.88, và đường nét đứt đi cùng nó vượt quá 1 và kết thúc tại 1.36. Đường liền phía dưới đi lên đến 0.34 và trở nên gần như nằm ngang, và đường nét đứt đi cùng nó kết thúc gần đó, tại 0.36."

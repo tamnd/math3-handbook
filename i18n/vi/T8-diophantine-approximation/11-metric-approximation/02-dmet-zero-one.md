@@ -23,7 +23,7 @@ Cho $q \geq 1$, và cho $I$ là một khoảng có độ dài $L$. Số các s�
 :::
 
 ::: proof
-Gọi $\omega$ là số các ước nguyên tố của $q$. Với mỗi ước không chính phương $d$ của $q$, lấy $\pm1$ nhân với số các bội của $d$ trong $I$, với dấu $+$ nếu $d$ có một số chẵn thừa số nguyên tố. Tổng của các số này là số các số nguyên trong $I$ nguyên tố cùng nhau với $q$. Số các bội khác $\frac Ld$ không quá $1$. Tổng của các số $\pm\frac Ld$ là $L\frac{\varphi(q)}q$ (T1, @prop:arf-phi-mobius). Vậy sai số không quá $2^\omega$. Cuối cùng,
+Gọi $\omega$ là số các ước nguyên tố của $q$. Với mỗi ước $d$ của $q$ mà $d$ không có ước chính phương, lấy $\pm1$ nhân với số các bội của $d$ trong $I$, với dấu $+$ nếu $d$ có một số chẵn thừa số nguyên tố. Tổng của các số này là số các số nguyên trong $I$ nguyên tố cùng nhau với $q$. Số các bội khác $\frac Ld$ không quá $1$. Tổng của các số $\pm\frac Ld$ là $L\frac{\varphi(q)}q$ (T1, @prop:arf-phi-mobius). Vậy sai số không quá $2^\omega$. Cuối cùng,
 $$ \frac{4^\omega}{\sqrt q} \leq \prod_{p \mid q}\frac4{\sqrt p} \leq \prod_{p \leq 13}\frac4{\sqrt p} = 23.63\ldots < 25 , $$ {#eq:dmet-omega}
 vì thừa số nhỏ hơn $1$ khi $p > 16$. Vậy $2^\omega \leq 5q^{1/4}$. Vì $1 - \frac1p \geq \frac12$ với mỗi số nguyên tố $p$, ta cũng có $\varphi(q) \geq q2^{-\omega} \geq \frac15q^{3/4}$.
 :::
