@@ -16,6 +16,9 @@ Let $X = G/P$ be the set of the left cosets of $P$. It has $[G : P] = m$ element
 Now $qgP = gP$ means $g^{-1} q g \in P$, that is, $q \in gPg^{-1}$. So $Q \subseteq gPg^{-1}$. If $Q$ is a Sylow $p$-subgroup as well, then $Q$ and $gPg^{-1}$ both have $p^k$ elements, so $Q = gPg^{-1}$.
 :::
 
+::: lean thm:syl-second
+:::
+
 The theorem has a second reading. Every $p$-subgroup lies in a Sylow $p$-subgroup, so the Sylow $p$-subgroups are the largest $p$-subgroups. For example, each subgroup of order 2 or 4 of $S_4$ lies in one of the three copies of $D_4$ in @fig:syl-s4-two-subgroups.
 
 ::: figure fig:syl-s4-two-subgroups {fig=a3-syl-s4-two-subgroups width=0.9}
@@ -44,12 +47,18 @@ For part 2, $P \subseteq N_G(P) \subseteq G$, so the tower law (@prop:cos-index-
 For part 3, let the subgroup $P$ act on $\operatorname{Syl}_p(G)$ by conjugation. By @prop:act-fixed-points-mod-p, $n_p$ is congruent modulo $p$ to the number of fixed points. The subgroup $P$ is a fixed point. Let $Q$ be any fixed point, so $xQx^{-1} = Q$ for all $x \in P$, that is, $P \subseteq N_G(Q)$. Then $P$ and $Q$ are subgroups of $N_G(Q)$ of order $p^k$. Since $|N_G(Q)|$ divides $|G|$, they are Sylow $p$-subgroups of $N_G(Q)$. By @thm:syl-second, applied in the group $N_G(Q)$, there is $y \in N_G(Q)$ with $P = yQy^{-1}$. But $yQy^{-1} = Q$ by the definition of $N_G(Q)$. So $P = Q$, there is exactly one fixed point, and $n_p \equiv 1 \pmod p$.
 :::
 
+::: lean thm:syl-third
+:::
+
 ::: corollary cor:syl-normal-iff-unique (A normal Sylow subgroup)
 Let $P$ be a Sylow $p$-subgroup of $G$. Then $n_p = 1$ exactly when $P$ is normal in $G$.
 :::
 
 ::: proof
 By @thm:syl-second the Sylow $p$-subgroups are the conjugates $gPg^{-1}$. So $n_p = 1$ exactly when $gPg^{-1} = P$ for all $g$, which is the definition of a normal subgroup.
+:::
+
+::: lean cor:syl-normal-iff-unique
 :::
 
 ::: example ex:syl-counts (The counts in S4 and A5)

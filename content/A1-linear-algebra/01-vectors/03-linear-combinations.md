@@ -16,6 +16,9 @@ $$ c_1\mathbf{v}_1 + c_2\mathbf{v}_2 + \dots + c_k\mathbf{v}_k $$
 with real numbers $c_1, \dots, c_k$. The numbers $c_i$ are the [weights]{.idx} of the combination.
 :::
 
+::: lean def:linear-combination
+:::
+
 The robot used whole numbers as weights. The definition allows all real numbers: half a move, or a move backwards. With real weights the robot can reach each point of the plane. To reach $(x, y)$ it needs
 $$ 2a + b = x, \qquad a + 3b = y, $$
 and the same steps as above give
@@ -76,6 +79,9 @@ Let $S = \operatorname{span}(\mathbf{v}_1, \dots, \mathbf{v}_k)$ for vectors $\m
 For part 1, take all weights 0 to get $\mathbf{0}$, and take weight 1 on $\mathbf{v}_i$ and 0 on the others to get $\mathbf{v}_i$. For part 2, write $\mathbf{x} = a_1\mathbf{v}_1 + \dots + a_k\mathbf{v}_k$ and $\mathbf{y} = b_1\mathbf{v}_1 + \dots + b_k\mathbf{v}_k$. By the rules of @prop:vector-arithmetic,
 $$ \mathbf{x} + \mathbf{y} = (a_1 + b_1)\mathbf{v}_1 + \dots + (a_k + b_k)\mathbf{v}_k , $$
 which is a linear combination, so it is in $S$. For part 3, the same rules give $c\mathbf{x} = (c a_1)\mathbf{v}_1 + \dots + (c a_k)\mathbf{v}_k$, which is in $S$.
+:::
+
+::: lean prop:span-closed
 :::
 
 @ex:three-vectors shows a first case of a question that returns in many chapters. The vector $\mathbf{w}_3$ is a combination of $\mathbf{w}_1$ and $\mathbf{w}_2$, so it adds no new direction; $\mathbf{e}_3$ is not, so it adds one. Chapter 5 names this property [[linear-independence>|linear independence]] and makes it exact. Chapter 2 gives a method that decides if a vector is in the span of any list of vectors. It is the elimination that we did by hand for the robot.

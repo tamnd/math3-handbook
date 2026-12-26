@@ -8,7 +8,7 @@ A coin with an unknown chance $p$ of heads shows $X$ heads in ten tosses. The us
 The mean squared errors of two estimates of the chance $p$ of heads after ten tosses. The curve belongs to $X/10$. Its largest value is $0.025$. The horizontal line at the height $0.01443$ belongs to $(X + \frac12 \sqrt{10})/(10 + \sqrt{10})$. The two are equal at $p = 0.1749$ and at $p = 0.8251$ (dots).
 :::
 
-This chapter gives three meanings to the word "best". No rule beats an admissible rule everywhere. A Bayes rule has the smallest mean error for a given prior law of the parameter. A minimax rule has the smallest largest error.
+This chapter gives three meanings to the word "best". For an admissible rule, no other rule is at least as good everywhere and better somewhere. A Bayes rule has the smallest mean error for a given prior law of the parameter. A minimax rule has the smallest largest error.
 
 The chapter also has a surprise. For the means of three or more normal variables, the observations themselves are not an admissible estimate, if the total squared error counts.
 

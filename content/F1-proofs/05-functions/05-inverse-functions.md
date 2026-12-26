@@ -12,6 +12,9 @@ $$ g \circ f = \operatorname{id}_A \qquad\text{and}\qquad f \circ g = \operatorn
 that is, $g(f(a)) = a$ for each $a \in A$ and $f(g(b)) = b$ for each $b \in B$. A function that has an inverse is called invertible.
 :::
 
+::: lean def:inverse-function
+:::
+
 Both equations are needed. The first says that $g$ undoes $f$. The second says that $f$ undoes $g$. For $f(x) = 3x + 2$ and $g(y) = \tfrac{y - 2}{3}$ we check both:
 $$ g(f(x)) = \frac{(3x + 2) - 2}{3} = x, \qquad f(g(y)) = 3 \cdot \frac{y - 2}{3} + 2 = y . $$
 
@@ -56,6 +59,9 @@ $$ (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ
 and in the same way $(g \circ f) \circ (f^{-1} \circ g^{-1}) = \operatorname{id}_C$. Since the inverse is unique, it is $f^{-1} \circ g^{-1}$.
 :::
 
+::: lean prop:fun-inverse-composite
+:::
+
 You put on socks and then shoes. To undo this, you take off the shoes first and then the socks. The order reverses, as in the proposition.
 
 ## Left and right inverses
@@ -64,6 +70,9 @@ A function that is not bijective has no inverse. But it can have a function that
 
 ::: definition def:left-inverse (Left and right inverses)
 Let $f \colon A \to B$. A function $g \colon B \to A$ is a **left inverse** of $f$ if $g \circ f = \operatorname{id}_A$. A function $h \colon B \to A$ is a **right inverse** of $f$ if $f \circ h = \operatorname{id}_B$.
+:::
+
+::: lean def:left-inverse
 :::
 
 The word "left" refers to the place of $g$ in $g \circ f$. An inverse function is a left inverse and a right inverse at the same time.
@@ -78,6 +87,9 @@ Let $f \colon A \to B$.
 ::: proof
 1. Let $g$ be a left inverse, and let $f(a) = f(a')$. Then $a = g(f(a)) = g(f(a')) = a'$.
 2. Let $h$ be a right inverse, and let $b \in B$. Then $a = h(b)$ satisfies $f(a) = f(h(b)) = b$.
+:::
+
+::: lean prop:left-inverse-injective
 :::
 
 These are the two halves of the first part of the proof of @thm:bijective-iff-inverse. The converses also hold, with one condition and one new idea. @fig:left-right-inverse shows both.

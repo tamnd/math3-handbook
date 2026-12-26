@@ -51,6 +51,9 @@ In an ordered field, for all $x, y, z$:
 6. O3 gives $x + u \le y + u$ and $y + u \le y + v$, and O2 joins the two.
 :::
 
+::: lean prop:reals-order-rules
+:::
+
 ::: example ex:reals-no-order (A field with no order)
 Let $F = \{0, 1\}$ with $1 + 1 = 0$. Suppose that $F$ has an order with O1 to O4. Part 3 of @prop:reals-order-rules gives $1 > 0$. Then O3 gives $1 + 1 > 0 + 1 = 1 > 0$, so $1 + 1 > 0$ by O2. But $1 + 1 = 0$, and O1 does not allow $0 > 0$. So no such order exists. The same argument shows that in an ordered field the numbers $1$, $1 + 1$, $1 + 1 + 1$, and so on, are all different and positive. So an ordered field contains a copy of $\mathbb{N}$, of $\mathbb{Z}$ and of $\mathbb{Q}$.
 :::
@@ -63,6 +66,9 @@ On the number line a number has a size and a side. The absolute value forgets th
 The **absolute value** of $x$ in an ordered field is
 $$ \lvert x \rvert = \begin{cases} x & \text{if } x \ge 0, \\ -x & \text{if } x < 0 . \end{cases} $$
 The distance between $x$ and $y$ is $\lvert x - y \rvert$.
+:::
+
+::: lean def:reals-absolute-value
 :::
 
 So $\lvert 3 \rvert = 3$, $\lvert -3 \rvert = 3$ and $\lvert 0 \rvert = 0$. The distance between $-2$ and $3$ is $\lvert -2 - 3 \rvert = 5$, which is the number of unit steps from one to the other. @fig:reals-abs-distance draws two distances and the set of points within a given distance of a point.
@@ -80,6 +86,9 @@ For all $x, y$ and each $a \ge 0$:
 2. $-\lvert x \rvert \le x \le \lvert x \rvert$.
 3. $\lvert xy \rvert = \lvert x \rvert \, \lvert y \rvert$.
 4. $\lvert x \rvert \le a$ if and only if $-a \le x \le a$. The same holds with $<$ in both places.
+:::
+
+::: lean prop:reals-abs-rules
 :::
 
 Part 4 turns a statement about distance into two inequalities without absolute values. With $x - c$ in place of $x$ it reads

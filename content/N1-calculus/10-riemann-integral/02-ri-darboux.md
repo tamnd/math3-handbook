@@ -10,6 +10,9 @@ $$ a = x_0 < x_1 < x_2 < \dots < x_n = b . $$
 The intervals $[x_{k-1}, x_k]$ for $k = 1, \dots, n$ are the pieces of $P$, and $\Delta x_k = x_k - x_{k-1}$ is the width of the $k$-th piece.
 :::
 
+::: lean def:ri-partition
+:::
+
 The widths are positive and add up to the length of the interval: $\Delta x_1 + \dots + \Delta x_n = b - a$, since the sum telescopes. The pieces cover $[a, b]$, and two neighbouring pieces share one end point.
 
 On each piece the set of values $\{f(x) : x_{k-1} \le x \le x_k\}$ is bounded, since $f$ is bounded. By completeness (@def:reals-supremum) it has an infimum and a supremum. We write
@@ -21,9 +24,15 @@ The **lower sum** of $f$ for the partition $P$ is
 $$ L(f, P) = \sum_{k=1}^{n} m_k \, \Delta x_k . $$
 :::
 
+::: lean def:lower-sum
+:::
+
 ::: definition def:upper-sum (Upper sum)
 The **upper sum** of $f$ for the partition $P$ is
 $$ U(f, P) = \sum_{k=1}^{n} M_k \, \Delta x_k . $$
+:::
+
+::: lean def:upper-sum
 :::
 
 For a positive function, $m_k \Delta x_k$ is the area of a rectangle under the graph over the $k$-th piece, and $M_k \Delta x_k$ is the area of a rectangle that contains the region over the piece. @fig:ri-lower-upper-sums shows both staircases for one partition.
@@ -48,6 +57,9 @@ The sums of @ex:ri-sums-parabola are far apart. More points should bring them cl
 
 ::: definition def:refinement (Refinement)
 A partition $P'$ of $[a, b]$ is a **refinement** of the partition $P$ when $P \subseteq P'$: each point of $P$ is a point of $P'$. For any two partitions $P$ and $Q$, the union $P \cup Q$ is a refinement of both. We call it the common refinement.
+:::
+
+::: lean def:refinement
 :::
 
 ::: lemma lem:ri-refinement (Refinement moves the sums together)
@@ -82,6 +94,9 @@ $$ L(f, P) \le U(f, Q) . $$
 ::: proof
 Let $R = P \cup Q$ be the common refinement. By @lem:ri-refinement, applied to $P$ and $R$ and then to $Q$ and $R$,
 $$ L(f, P) \le L(f, R) \le U(f, R) \le U(f, Q) . $$
+:::
+
+::: lean lem:ri-lower-upper
 :::
 
 The lemma is not obvious from the definitions. For a positive function it says that each inner staircase has a smaller area than each outer staircase, even when the two staircases come from unrelated cuts of $[a, b]$. The proof goes through a third staircase that is finer than both.

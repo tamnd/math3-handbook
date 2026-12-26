@@ -1,7 +1,7 @@
 ---
 title: Số chiều
 source: content/A1-linear-algebra/05-dimension/04-dimension-of-a-space.md
-source_hash: "82184a30"
+source_hash: "98d277df"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathbf{u}_1, \dots, \mathbf{u}_m$ và $\mathbf{w}_1, \dots, \mathbf{w}_n$ 
 
 ::: proof
 Các $\mathbf{u}_i$ độc lập, và chúng nằm trong bao tuyến tính của các $\mathbf{w}_j$, tức là $V$. Vậy $m \le n$ theo @thm:exchange. Lập luận tương tự với vai trò hai cơ sở đổi cho nhau cho $n \le m$.
+:::
+
+::: lean thm:dimension-well-defined
 :::
 
 ::: definition def:dimension (Số chiều)
@@ -50,6 +53,9 @@ Cho $W$ là một không gian con của một không gian hữu hạn chiều $V
 @sec:bases đã chỉ ra rằng $W$ hữu hạn chiều. Một cơ sở của $W$ là một danh sách độc lập trong $V$, nên theo @thm:basis-exists nó bổ sung được thành một cơ sở của $V$. Vậy $\dim W \le \dim V$. Nếu $\dim W = \dim V$, phép bổ sung không thêm vectơ nào, nên cơ sở của $W$ sinh ra $V$, và $W = V$.
 :::
 
+::: lean prop:subspace-dimension
+:::
+
 @rem:subspaces-of-r3 đã liệt kê các không gian con của $\mathbb{R}^3$ mà ta biết: $\{\mathbf{0}\}$, các đường thẳng và các mặt phẳng qua $\mathbf{0}$, và $\mathbb{R}^3$. Giờ ta biết rằng không còn không gian con nào khác. Một không gian con của $\mathbb{R}^3$ có số chiều 0, 1, 2 hoặc 3. Một không gian con có số chiều 1 là bao tuyến tính của một vectơ khác không, tức là một đường thẳng. Một không gian con có số chiều 2 là bao tuyến tính của hai vectơ độc lập, tức là một mặt phẳng. Một không gian con có số chiều 3 là $\mathbb{R}^3$, theo @prop:subspace-dimension. @fig:subspace-lattice vẽ một chuỗi gồm bốn loại này.
 
 ::: figure fig:subspace-lattice {fig=a1-subspace-lattice width=0.95}
@@ -69,6 +75,9 @@ Cho $\dim V = n$, và cho $\mathbf{v}_1, \dots, \mathbf{v}_n$ là $n$ vectơ c�
 
 ::: proof
 Với phần 1, bổ sung danh sách thành một cơ sở theo @thm:basis-exists. Cơ sở này có $n$ vectơ theo @thm:dimension-well-defined, nên phép bổ sung không thêm vectơ nào, và danh sách là một cơ sở. Với phần 2, danh sách chứa một cơ sở theo @thm:basis-exists. Cơ sở đó có $n$ vectơ, nên nó là cả danh sách.
+:::
+
+::: lean cor:n-vectors-basis
 :::
 
 Kết hợp với @thm:exchange, ta có ba quy tắc cho một không gian có số chiều $n$. Hơn $n$ vectơ thì phụ thuộc. Ít hơn $n$ vectơ thì không sinh ra không gian. Và đúng $n$ vectơ là một cơ sở khi chúng độc lập, hoặc khi chúng sinh ra không gian. Với $\mathbb{R}^n$, quy tắc thứ ba nhắc lại một phần của @thm:invertible-elementary: khi $n$ cột của một ma trận vuông $A$ độc lập, $A$ khả nghịch, và do đó $A\mathbf{x} = \mathbf{b}$ có nghiệm với mọi $\mathbf{b}$.

@@ -30,8 +30,9 @@ for q in range(1, M + 1):
 assert PI[1:] == [0, 0, 1, 2, 3, 0, 1]
 
 ALT = ("Eight circles in a row, the states 0 to 7. Solid arrows go from each state q to q plus 1 and are labelled "
-       "by the letters a, b, a, b, a, c, a of the pattern, written above the arrows. Dashed arcs below the row go back from each state q to "
-       "pi of q: " + ", ".join(f"{q} to {PI[q]}" for q in range(1, M + 1)) + ". State 7 is drawn in the accent "
+       "by the letters a, b, a, b, a, c, a of the pattern, written above the arrows. Dashed arcs go back from each "
+       "state q to pi of q: " + ", ".join(f"{q} to {PI[q]}" for q in range(1, M - 1))
+       + f" and {M - 1} to {PI[M - 1]} below the row, and {M} to {PI[M]} above it. State 7 is drawn in the accent "
        "colour: there the whole pattern has matched.")
 
 D = 1.0

@@ -1,7 +1,7 @@
 ---
 title: Ma trận hiệp phương sai
 source: content/A1-linear-algebra/14-data-pca/02-covariance.md
-source_hash: "5f90a175"
+source_hash: "ef1352c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Mọi tích vô hướng của các cột của $X_c$ là các phần tử của
 Cho $X$ là một ma trận dữ liệu cỡ $N \times d$ với $N \ge 2$, và $X_c$ là dữ liệu đã quy tâm của nó. Ta gọi ma trận cỡ $d \times d$ sau đây là **ma trận hiệp phương sai mẫu** của $X$:
 $$ S = \frac{1}{N - 1}X_c^{\mathsf T}X_c . $$ {#eq:pca-covariance}
 Phần tử $(j, k)$ của nó là hiệp phương sai $s_{jk}$, và các phần tử trên đường chéo của nó là các phương sai $s_1^2, \dots, s_d^2$.
+:::
+
+::: lean def:sample-covariance
 :::
 
 ::: example ex:pca-five-covariance

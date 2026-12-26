@@ -51,7 +51,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-This book has no boxes with Lean code. Some of its results are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has inversion, reflections, affine spaces, projective spaces and the upper half-plane. It does not yet have the cross ratio, the wallpaper groups or the hyperboloid model, so some theorems of this book have no formal proof yet.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Some results of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has inversion, reflections, affine spaces, projective spaces and the upper half-plane. It does not yet have the cross ratio, the wallpaper groups or the hyperboloid model, so some theorems of this book have no formal proof yet.
 
 ## How to read
 

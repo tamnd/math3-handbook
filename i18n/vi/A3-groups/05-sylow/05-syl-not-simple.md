@@ -1,7 +1,7 @@
 ---
 title: Không có nhóm đơn nào có cấp này
 source: content/A3-groups/05-sylow/05-syl-not-simple.md
-source_hash: "d2648f1e"
+source_hash: "294131ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $p < q$ là các số nguyên tố với $p \nmid q - 1$. Mọi nhóm cấp 
 Theo @thm:syl-third, $n_q$ chia hết $p$ và $n_q \equiv 1 \pmod q$. Vì $1 < p < q + 1$, số $p$ không đồng dư với 1 modulo $q$, nên $n_q = 1$. Tương tự, $n_p$ chia hết $q$, và $q \not\equiv 1 \pmod p$ theo giả thiết, nên $n_p = 1$. Gọi $P = \langle x \rangle$ và $Q = \langle y \rangle$ là các nhóm con Sylow, có cấp $p$ và $q$. Cả hai đều chuẩn tắc. Giao của chúng là một nhóm con của cả hai, nên cấp của nó chia hết $p$ và $q$, và $P \cap Q = \{e\}$.
 
 Phần tử $c = xyx^{-1}y^{-1}$ nằm trong $Q$, vì $c = (xyx^{-1}) y^{-1}$ và $Q$ chuẩn tắc. Nó nằm trong $P$, vì $c = x (yx^{-1}y^{-1})$ và $P$ chuẩn tắc. Vậy $c = e$, và $xy = yx$. Khi đó $(xy)^j = x^j y^j$ với mọi $j$. Cấp của $xy$ chia hết $pq$. Nếu $(xy)^p = e$ thì $y^p = x^{-p} = e$, nên $q$ chia hết $p$, điều này sai. Nếu $(xy)^q = e$ thì $x^q = y^{-q} = e$, nên $p$ chia hết $q$, điều này sai. Và $xy \neq e$, vì $x \notin Q$. Vậy $xy$ có cấp $pq$, và $G = \langle xy \rangle$.
+:::
+
+::: lean prop:syl-order-pq-cyclic
 :::
 
 Vậy mọi nhóm cấp $15 = 3 \cdot 5$, $33 = 3 \cdot 11$ hoặc $35 = 5 \cdot 7$ đều cyclic. Điều kiện $p \nmid q - 1$ là cần thiết. Với $6 = 2 \cdot 3$ ta có $2 \mid 2$, và $S_3$ không cyclic. Với $21 = 3 \cdot 7$ ta có $3 \mid 6$, và Chương 7 dựng một nhóm cấp 21 không abel. Trong mọi nhóm cấp $pq$ với $p < q$, bước đầu của chứng minh vẫn đúng: $n_q = 1$, nên nhóm không đơn.

@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel trong thực hành
 source: content/A3-groups/08-abelian-groups/06-fab-applications.md
-source_hash: "44562334"
+source_hash: "2a9c231c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vậy $U(7)$ là nhóm cyclic cấp 6. Modulo 8, mọi phần tử khả nghịc
 
 ::: definition def:fab-exponent (Số mũ)
 **Số mũ của nhóm** hữu hạn $G$ là số nguyên nhỏ nhất $m \geq 1$ sao cho $g^m = e$ với mọi $g \in G$. Theo lối viết cộng, điều kiện là $mg = 0$.
+:::
+
+::: lean def:fab-exponent
 :::
 
 Số mũ là bội chung nhỏ nhất của cấp các phần tử, vì $g^m = e$ khi và chỉ khi cấp của $g$ chia hết $m$ (@prop:grp-order-divides). Theo định lý Lagrange (@thm:cos-lagrange), mọi cấp đều chia hết $|G|$, nên số mũ chia hết $|G|$. Số mũ của $S_3$ là $\operatorname{lcm}(1, 2, 3) = 6 = |S_3|$, nhưng $S_3$ không có phần tử cấp 6. Với nhóm abel, điều này không thể xảy ra.
@@ -38,6 +41,9 @@ Cho $F$ là một trường, và cho $H$ là một nhóm con hữu hạn của n
 
 ::: proof
 Nhóm $H$ là abel. Cho $e$ là số mũ của nó. Mọi $h \in H$ đều thỏa mãn $h^e = 1$, nên nó là một nghiệm của $x^e - 1$. Đa thức này có nhiều nhất $e$ nghiệm, nên $|H| \leq e$. Vì $e$ chia hết $|H|$, ta được $e = |H|$, và $H$ là cyclic theo @prop:fab-exponent-element.
+:::
+
+::: lean prop:fab-field-cyclic
 :::
 
 Một phần tử sinh của $U(p)$ được gọi là một *căn nguyên thủy* modulo $p$. Chứng minh cho thấy căn nguyên thủy tồn tại, nhưng không tìm ra nó. Trong thực hành, ta lần lượt thử $2, 3, \dots$: $a$ là một căn nguyên thủy khi và chỉ khi $a^{(p-1)/q} \neq 1$ với mọi số nguyên tố $q$ chia hết $p - 1$. Với $p = 7$, các số nguyên tố đó là $2$ và $3$, và $3^3 = 6$ và $3^2 = 2$, nên $3$ là một căn nguyên thủy, như ở đầu mục. Số $2$ thì không, vì $2^3 = 1$.
@@ -67,6 +73,9 @@ $$ (1 + p^{j+1} u)^p = 1 + p \cdot p^{j+1} u + \binom{p}{2} p^{2j+2} u^2 + \dots
 Vì $p$ lẻ, $p$ chia hết $\binom{p}{2} = p(p-1)/2$, nên số hạng thứ ba chia hết cho $p^{2j+3}$. Các số hạng sau chia hết cho $p^{3j+3}$. Cả hai số mũ đều lớn hơn hoặc bằng $j + 3$. Vậy lũy thừa đó bằng $1 + p^{j+2} u$ modulo $p^{j+3}$, và $p^{j+2} u \equiv p^{j+2}$ modulo $p^{j+3}$, vì $u \equiv 1 \pmod p$.
 :::
 
+::: lean lem:fab-one-plus-p
+:::
+
 ::: proof
 Chứng minh @prop:fab-units-structure. Phần 1. Nếu $k = 1$, đây là @prop:fab-field-cyclic. Cho $k \geq 2$. Theo @lem:fab-one-plus-p với $j = k - 1$, $(1 + p)^{p^{k-1}} \equiv 1 \pmod{p^k}$, và với $j = k - 2$, $(1 + p)^{p^{k-2}} \equiv 1 + p^{k-1} \not\equiv 1 \pmod{p^k}$. Vậy cấp của $1 + p$ trong $U(p^k)$ chia hết $p^{k-1}$ và không chia hết $p^{k-2}$. Nó bằng $p^{k-1}$.
 
@@ -81,6 +90,9 @@ Nhóm $U(n)$ là cyclic khi và chỉ khi $n$ là $1$, $2$, $4$, $p^k$ hoặc $2
 
 ::: proof
 Với các $n$ này, nhóm là cyclic theo @prop:fab-units-structure, vì $U(2p^k) \cong U(2) \times U(p^k) \cong U(p^k)$. Một nhóm cyclic có nhiều nhất một phần tử cấp 2. Nếu $n$ không nằm trong danh sách, thì hoặc $8$ chia hết $n$, hoặc $n = m_1 m_2$ với $m_1, m_2 \geq 3$ nguyên tố cùng nhau. Trong trường hợp thứ nhất, $U(2^a)$ với $a \geq 3$ là một thừa số, và nó có ba phần tử cấp 2. Trong trường hợp thứ hai, $U(n) \cong U(m_1) \times U(m_2)$, và $-1$ là một phần tử cấp 2 trong mỗi thừa số, vì $m_i \geq 3$. Nếu $x$ và $y$ có cấp 2, thì $(x, 1)$, $(1, y)$ và $(x, y)$ là ba phần tử cấp 2 trong tích. Trong cả hai trường hợp, $U(n)$ không cyclic.
+:::
+
+::: lean cor:fab-units-cyclic
 :::
 
 @fig:fab-units tô đậm các số $n \leq 60$ mà $U(n)$ là cyclic. Chúng thưa dần khi $n$ tăng, vì phần lớn các $n$ lớn là tích của hai thừa số nguyên tố cùng nhau và lớn hơn hoặc bằng 3.

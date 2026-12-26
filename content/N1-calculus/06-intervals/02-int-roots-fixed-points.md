@@ -27,6 +27,9 @@ A fixed point is the second use. A map that sends an interval into itself moves 
 Let $f : D \to \mathbb{R}$. A point $p \in D$ with $f(p) = p$ is a **fixed point** of $f$.
 :::
 
+::: lean def:int-fixed-point
+:::
+
 On the graph, a fixed point is a point where the graph meets the diagonal $y = x$. @fig:int-fixed-point shows two maps of $[0, 1]$ into $[0, 1]$. A graph in the unit square starts on the left side, at or above the diagonal, and ends on the right side, at or below it. If it is drawn without lifting the pen, it must meet the diagonal.
 
 ::: figure fig:int-fixed-point {fig=n1-fixed-point-diagonal width=0.9}
@@ -39,6 +42,9 @@ Let $f : [a, b] \to [a, b]$ be continuous. Then $f$ has a fixed point.
 
 ::: proof
 Let $g(x) = f(x) - x$, which is continuous on $[a, b]$. Since $f(a) \ge a$ and $f(b) \le b$, we have $g(a) \ge 0 \ge g(b)$. By @thm:intermediate-value there is a $p \in [a, b]$ with $g(p) = 0$, that is $f(p) = p$.
+:::
+
+::: lean prop:fixed-point-interval
 :::
 
 ::: example ex:int-fixed-points (Fixed points)
@@ -61,6 +67,9 @@ Let $f$ be continuous on $[0, 1]$ with $f(0) = f(1)$. Then there is an $x \in [0
 Let $g(x) = f(x + \tfrac12) - f(x)$ for $x \in [0, \tfrac12]$. It is continuous, and
 $$ g(0) + g(\tfrac12) = \big(f(\tfrac12) - f(0)\big) + \big(f(1) - f(\tfrac12)\big) = f(1) - f(0) = 0 . $$
 So $g(0)$ and $g(\tfrac12)$ are $0$ or have opposite signs. In both cases @thm:intermediate-value gives an $x \in [0, \tfrac12]$ with $g(x) = 0$.
+:::
+
+::: lean prop:int-half-chord
 :::
 
 The same idea with $g(x) = f(x + \tfrac1n) - f(x)$ gives a chord of length $1/n$ for each $n \ge 1$. For lengths that are not of the form $1/n$ the statement can fail; @exr:int-universal-chord gives both parts.

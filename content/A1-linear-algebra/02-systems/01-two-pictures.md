@@ -48,6 +48,9 @@ $$ \begin{aligned} a_{11}x_1 + a_{12}x_2 + \dots + a_{1n}x_n &= b_1 \\ a_{21}x_1
 where the coefficients $a_{ij}$ and the right sides $b_i$ are given real numbers. A solution of the system is a vector $\mathbf{x} = (x_1, \dots, x_n)$ in $\mathbb{R}^n$ that satisfies all $m$ equations. The [[solution-set|solution set]] of the system is the set of all its solutions.
 :::
 
+::: lean def:linear-system
+:::
+
 The word "linear" says what may appear: each unknown is multiplied by a number, and the products are added. An equation such as $x^2 + y = 1$ is not linear, and neither is $xy = 2$ or $\sin x = y$. The first index of $a_{ij}$ names the equation and the second names the unknown, so $a_{23}$ is the coefficient of $x_3$ in the second equation.
 
 The coefficients fill a table with $m$ rows and $n$ columns, the **coefficient matrix** $A$ of the system. Its entry in row $i$ and column $j$ is $a_{ij}$. Row $i$ holds the coefficients of equation $i$, and column $j$ holds the coefficients of the unknown $x_j$ in all the equations. For @eq:two-by-two,
@@ -91,6 +94,9 @@ One kind of system comes up so often that it gets its own name.
 
 ::: definition def:homogeneous-system (Homogeneous system)
 A linear system $A\mathbf{x} = \mathbf{b}$ is **homogeneous** if all its right sides are zero, that is, if $\mathbf{b} = \mathbf{0}$.
+:::
+
+::: lean def:homogeneous-system
 :::
 
 A homogeneous system $A\mathbf{x} = \mathbf{0}$ always has at least one solution, the [[zero-vector>|zero vector]], because $A\mathbf{0}$ is a combination of the columns with all weights zero. In the row picture its lines or planes all pass through the origin. @sec:homogeneous asks when it has other solutions.

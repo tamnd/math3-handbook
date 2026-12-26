@@ -39,8 +39,8 @@ assert all(fI(u) == fI(v) for u, v in J if (u, v) not in GOOD)
 E = GOOD[0]
 
 ALT = ("Three panels on the same six vertices. The first shows the forest I with the edges 0-1 and 1-4. The second "
-       "shows the forest J with the edges 0-3, 1-4, 1-2 and 4-5. The third shows I with the edge 1-2 of J added; "
-       "it joins two trees of I, so it is still a forest.")
+       "shows the forest J with the edges 0-4, drawn dashed, 1-2, 3-4 and 4-5. The third shows I with the edge 1-2 "
+       "of J added; it joins two trees of I, so it is still a forest.")
 
 
 def draw(c, edges, extra=(), title="", dashed=()):

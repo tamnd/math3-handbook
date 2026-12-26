@@ -59,7 +59,8 @@ def entry(s, c):
 ALT = ("Left: a tape with the cells blank, 0, 0, 1, blank, blank, blank; the first cell held 1 and is crossed off. "
        "The head points to the fourth cell, in the state r1. Right: the table of moves, a row for each state s, r0, "
        "r1, c0, c1, b and a column for each symbol 0, 1, blank. An entry gives the new state, the symbol written and "
-       "the move L or R: " + "; ".join(f"{s} on {c}: {entry(s, c)}" for s in STATES for c in SYMS) + ".")
+       "the move L or R: " + "; ".join(f"{s} on {c}: {entry(s, c)}" for s in STATES for c in SYMS)
+       .replace(" on _", " on blank").replace(r"\sqcup", "blank") + ".")
 
 
 @figure("d12-npc-turing", size=(FULL, 2.0), panels=2, ratios=(1.0, 1.25), share=False, alt=ALT)

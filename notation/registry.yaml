@@ -1026,6 +1026,8 @@ symbols:
         meaning: 'the matrix with the rows (1, 1) and (0, 1)'
       - scope: D7/12-hypergraph-containers
         meaning: 'the number of open vertices at which the algorithm of Kleitman and Winston stops'
+      - scope: P5/06-universal-coding
+        meaning: 'the time until a letter or a word comes back'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1166,6 +1168,9 @@ symbols:
         meaning: 'the power series of (z/2) coth(z/2), also at a linear map'
       - scope: D7/11-graph-limits
         meaning: 'the density of the end y of a random edge of a graphon W whose other end is x, as \kappa(y \mid x)'
+      - scope: P5/06-universal-coding
+        meaning: 'the product of the chances for $a$ zeros and $b$ ones'
+        concept: krichevsky-trofimov-estimator
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -2434,6 +2439,8 @@ symbols:
         meaning: 'the length of a polynomial P, the sum of the absolute values of its coefficients, as L(P)'
       - scope: G17/08-property-t
         meaning: 'the link graph of a finite set S of generators, as L(S)'
+      - scope: P5/06-universal-coding
+        meaning: 'the length of the Lempel-Ziv code word in bits'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3215,6 +3222,8 @@ symbols:
         concept: tilt-excess
       - scope: G16
         meaning: 'the open ellipsoid with the areas a_1, ..., a_n, as E(a_1, ..., a_n)'
+      - scope: P5/06-universal-coding
+        meaning: 'the code word of the integer $k$'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3368,6 +3377,9 @@ symbols:
         meaning: 'the class of an extension of modules in Ext^1'
       - scope: D7/09-polynomial-method
         meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
+      - scope: P5/06-universal-coding
+        meaning: 'the number of phrases of $x^n$'
+        concept: lempel-ziv-parsing
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -13808,6 +13820,9 @@ symbols:
   - latex: 'q^*'
     meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
     volume: T2
+    local:
+      - scope: P5/06-universal-coding
+        meaning: 'the law that chooses the count first, equal to the mean of all $p_\theta$'
   # T2 Algebraic Number Theory, Chapter 8
   - latex: '\operatorname{Cl}^+(.)'
     meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
@@ -15409,6 +15424,9 @@ symbols:
   - latex: '\delta_n'
     meaning: 'the normalized spacing of the zeros number n and n + 1 of zeta'
     volume: T3
+    local:
+      - scope: P5/06-universal-coding
+        meaning: 'the correction in the bound of the number of phrases'
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'
     meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w
@@ -16888,6 +16906,10 @@ symbols:
   # P5 Information Theory, Chapter 4
   - latex: 'Q^{-1}(.)'
     meaning: 'the number that a standard normal variable exceeds with the chance \delta, as Q^{-1}(\delta)'
+    volume: P5
+  # P5 Information Theory, Chapter 6
+  - latex: '\eta_{.}(.)'
+    meaning: 'the loss for each letter against models of order $k$'
     volume: P5
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="102.22pt" viewBox="0 0 377.47 102.22">
 <!-- figure d12-amz-dutch-flag from figs/D12/d12-amz-dutch-flag.py, function flag; fig:amz-dutch-flag -->
-<metadata id="m3-figure">{"name": "d12-amz-dutch-flag", "source": "figs/D12/d12-amz-dutch-flag.py", "function": "flag", "labels": ["fig:amz-dutch-flag"], "sha256": "9a8e473337d9d363f563193bfea5201903117e6759321dc4946c072fa758eb1e", "alt": "A row of 12 cells, numbered 1 to 12, coloured red, white or blue. Cell 1 is red; cells 2 and 3 are white; cells 4 to 9 are grey and hold letters not yet looked at; cells 10 to 12 are blue. Arrows mark lo at cell 2, mid at cell 4 and hi at cell 9. Braces under the row name the four regions: red, white, unknown and blue."}</metadata>
+<metadata id="m3-figure">{"name": "d12-amz-dutch-flag", "source": "figs/D12/d12-amz-dutch-flag.py", "function": "flag", "labels": ["fig:amz-dutch-flag"], "sha256": "ad372a031e3e8816f1c086c9afb5915c9a9b248ec8254812bb99563b16c838e0", "alt": "A row of 12 cells, numbered 1 to 12, coloured red, white or blue. Cell 1 is red; cells 2 to 4 are white; cells 5 to 11 are grey and hold letters not yet looked at; cell 12 is blue. Arrows mark lo at cell 2, mid at cell 5 and hi at cell 11. Braces under the row name the four regions: red, white, unknown and blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

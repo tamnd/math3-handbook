@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.27pt" height="143.36pt" viewBox="0 0 172.27 143.36">
 <!-- figure d3-dig-king from figs/D3/d3-dig-king.py, function king; fig:dig-king -->
-<metadata id="m3-figure">{"name": "d3-dig-king", "source": "figs/D3/d3-dig-king.py", "function": "king", "labels": ["fig:dig-king"], "sha256": "d9418354d89dfd336ad639d0f482f3e23a62b958bfa63d378d45a400a57bfb33", "alt": "Six dots. The dot v on the left has thick colored arrows to a, b and c in a column to its right. Dashed colored arrows go from a to d and from b to e, two dots further right. Thin arrows join the other pairs, among them arrows from d and from e back to v."}</metadata>
+<metadata id="m3-figure">{"name": "d3-dig-king", "source": "figs/D3/d3-dig-king.py", "function": "king", "labels": ["fig:dig-king"], "sha256": "101981aef42e307ebc3727a9035c17f7d0f76f86dcb185a72c833dbf9a6a75f6", "alt": "Six dots. The dot v on the left has thick colored arrows to a, b and c to its right. Dashed colored arrows go from a to d and from b to e, two dots further right. Thin arrows join the other pairs, among them arrows from d and from e back to v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

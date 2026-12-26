@@ -1,7 +1,7 @@
 ---
 title: Kiểu chu trình và tính liên hợp
 source: content/A3-groups/06-symmetric-alternating/02-alt-conjugacy.md
-source_hash: "68e19657"
+source_hash: "8d880400"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép phân tích của @thm:alt-cycle-decomposition cho mỗi hoán vị một 
 
 ::: definition def:alt-cycle-type (Kiểu chu trình)
 Cho $\sigma \in S_n$. Viết độ dài các chu trình của $\sigma$ theo thứ tự giảm dần, mỗi điểm bất động được xem là một chu trình độ dài 1. Danh sách các số nguyên dương này, có tổng bằng $n$, là **kiểu chu trình** của $\sigma$. Ta viết nó dưới dạng một tổng, chẳng hạn $4 + 3 + 2$.
+:::
+
+::: lean def:alt-cycle-type
 :::
 
 Hoán vị của @fig:alt-cycle-arrows có kiểu chu trình $4 + 3 + 2$, và một chuyển vị trong $S_5$ có kiểu chu trình $2 + 1 + 1 + 1$. Một danh sách các số nguyên dương theo thứ tự giảm dần có tổng bằng $n$ là một phân hoạch của số $n$. Mỗi phân hoạch của $n$ là kiểu chu trình của một hoán vị nào đó: cắt $1, 2, \dots, n$ thành các khối liên tiếp có độ dài cho trước, và quay mỗi khối như một chu trình. Số 5 có bảy phân hoạch, và chúng là bảy ô của @fig:alt-classes-s5. Kiểu chu trình cho ta cấp, theo @prop:grp-permutation-order: cấp là lcm của các phần.
@@ -36,6 +39,9 @@ Nếu $\rho = \sigma\tau\sigma^{-1}$, thì theo @eq:alt-relabel các chu trình 
 Ngược lại, cho $\tau$ và $\rho$ có cùng kiểu chu trình. Viết các chu trình của $\tau$, kể cả các điểm bất động, nối tiếp nhau trên một hàng, chu trình dài nhất trước. Viết các chu trình của $\rho$ bên dưới theo cùng cách, sao cho mỗi chu trình của $\rho$ nằm dưới một chu trình cùng độ dài của $\tau$. Mỗi số $1, \dots, n$ xuất hiện một lần trên mỗi hàng. Cho $\sigma$ là hoán vị gửi mỗi số ở hàng trên tới số nằm dưới nó. Khi đó $\sigma$ gửi mỗi chu trình $(a_1\ \dots\ a_k)$ của $\tau$ tới chu trình $(\sigma(a_1)\ \dots\ \sigma(a_k))$ của $\rho$ nằm dưới nó, nên $\sigma\tau\sigma^{-1} = \rho$ theo @eq:alt-relabel.
 :::
 
+::: lean thm:alt-conjugacy
+:::
+
 Ví dụ, cho $\tau = (1\ 2\ 3)(4\ 5)$ và $\rho = (2\ 5\ 4)(1\ 3)$ trong $S_5$. Viết
 $$ \begin{matrix} (1 & 2 & 3) & (4 & 5) \\ (2 & 5 & 4) & (1 & 3) \end{matrix} $$
 và đọc ra $\sigma$: $1 \mapsto 2$, $2 \mapsto 5$, $3 \mapsto 4$, $4 \mapsto 1$, $5 \mapsto 3$. Vậy $\sigma = (1\ 2\ 5\ 3\ 4)$ và $\sigma\tau\sigma^{-1} = \rho$. Các cách viết khác của $\rho$ cho các $\sigma$ khác. Bắt đầu 3-chu trình tại 5, thành $(5\ 4\ 2)$, cho một hoán vị thứ hai. @exr:alt-conjugators đếm tất cả chúng.
@@ -52,6 +58,9 @@ Tâm hóa tử của mỗi hoán vị như vậy có $\prod_k k^{m_k} m_k!$ ph�
 
 ::: proof
 Lập một khuôn có $m_k$ chu trình rỗng độ dài $k$ với mỗi $k$, kể cả các điểm bất động như các chu trình độ dài 1. Điền $n$ chỗ bằng $1, \dots, n$ theo cả $n!$ cách cho ta mọi hoán vị thuộc kiểu này. Theo tính duy nhất trong @thm:alt-cycle-decomposition, hai cách điền cho cùng một hoán vị khi và chỉ khi chúng sai khác nhau ở điểm bắt đầu của một số chu trình và thứ tự của các chu trình cùng độ dài. Mỗi chu trình độ dài $k$ có $k$ điểm bắt đầu, và $m_k$ chu trình độ dài $k$ có thể xếp theo $m_k!$ thứ tự. Vậy mỗi hoán vị đến từ đúng $\prod_k k^{m_k} m_k!$ cách điền, và điều này cho @eq:alt-class-size. Theo @thm:alt-conjugacy, các hoán vị thuộc kiểu này tạo thành một lớp liên hợp, và theo @prop:act-class-size cỡ của lớp là $[S_n : C_{S_n}(\sigma)]$. Vậy $|C_{S_n}(\sigma)| = \prod_k k^{m_k} m_k!$.
+:::
+
+::: lean prop:alt-class-size
 :::
 
 Với $S_5$, bảy phân hoạch cho các lớp của @fig:alt-classes-s5. Cỡ của chúng là

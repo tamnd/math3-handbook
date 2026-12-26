@@ -1,7 +1,7 @@
 ---
 title: Tính ngoại diên
 source: content/F4-formal-mathematics/08-sets-functions-quotients/07-sfq-extensionality.md
-source_hash: "d65276a8"
+source_hash: "76836b84"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ fun {α} {β} {f g} h =>
 
 ::: proof
 Cho `f` và `g` trùng nhau tại mỗi điểm. Gọi `r` là quan hệ “trùng nhau tại mỗi điểm” trên kiểu các hàm, và lập thương `Quot r`. Định nghĩa `app : Quot r → (x : α) → β x` bởi `app q x = Quot.lift (fun h => h x) _ q`. Phép nâng này được phép, vì các hàm có quan hệ với nhau có cùng giá trị tại `x`. Theo quy tắc tính toán, `app (Quot.mk r f) = fun x => f x`, và Lean coi hạng thức này và `f` là bằng nhau nhờ tính toán (quy tắc η). Tương tự, `app (Quot.mk r g)` là `g`. Bây giờ `Quot.sound` cho `Quot.mk r f = Quot.mk r g`, vì `f` và `g` có quan hệ với nhau, nên áp dụng `app` vào hai vế cho `f = g`. ∎
+:::
+
+::: lean prop:sfq-funext-from-quot
 :::
 
 Chứng minh dùng `Quot.sound` và không dùng tiên đề nào khác. Vậy `#print axioms` của một định lý dùng `funext` liệt kê `Quot.sound`, như với `F4.lift_unique` ở Mục 8.6. @exr:sfq-funext yêu cầu viết chứng minh này trong Lean.

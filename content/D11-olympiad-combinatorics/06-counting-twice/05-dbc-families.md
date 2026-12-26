@@ -33,6 +33,9 @@ $$ \sum_{A \in \mathcal{F}} \lvert A \rvert! \, (n - \lvert A \rvert)! \le n! . 
 Divide by $n!$, and use $\frac{k! \, (n - k)!}{n!} = 1 / \binom{n}{k}$.
 :::
 
+::: lean thm:dbc-lym
+:::
+
 Each term on the left is at least $1 / \binom{n}{\lfloor n/2 \rfloor}$, since the middle binomial coefficient is the largest. So the theorem gives Sperner's bound: an antichain of subsets of $\{1, \dots, n\}$ has at most $\binom{n}{\lfloor n/2 \rfloor}$ sets. @exr:dbc-sperner works out the details and the case of equality.
 
 The proof counts with weights in disguise. Read it as an expectation: choose a maximal chain at random, and let $X$ be the number of sets of $\mathcal{F}$ on it. Then $X \le 1$, and by linearity $\mathbb{E}[X]$ is the sum over $A \in \mathcal{F}$ of the probability that the chain passes through $A$, which is $1 / \binom{n}{\lvert A \rvert}$. So the left side of the theorem is $\mathbb{E}[X] \le 1$.

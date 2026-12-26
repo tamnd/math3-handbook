@@ -24,9 +24,9 @@ assert A & B == {4, 6}
 I = 4
 X = {k: (k - 1) * 0.55 for k in range(1, N + 1)}
 
-ALT = ("Nine dots v1 to v9 on a line form a path. Arcs above the line join v1 to five dots, arcs below join v9 to "
-       "four dots. The arc from v1 to v5 and the arc from v4 to v9 are colored, and the segment from v4 to v5 is "
-       "dashed.")
+ALT = ("Nine dots v1 to v9 on a line form a path. Four arcs above the line join v1 to v3, v5, v7 and v8, and three "
+       "arcs below join v9 to v3, v4 and v6. The arc from v1 to v5 and the arc from v4 to v9 are colored, and the "
+       "segment from v4 to v5 is dashed.")
 
 
 def bow(c, a, b, up, color, width):

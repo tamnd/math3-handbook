@@ -1,7 +1,7 @@
 ---
 title: Chéo hóa
 source: content/A1-linear-algebra/08-eigenvalues/04-diagonalization.md
-source_hash: "361faa14"
+source_hash: "f36cd3fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ A = PDP^{-1} , \qquad \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix} = \begin{b
 Một ma trận $A$ cỡ $n \times n$ là **chéo hóa được** nếu có một ma trận khả nghịch $P$ cỡ $n \times n$ và một ma trận đường chéo $D$ sao cho
 $$ A = PDP^{-1} . $$ {#eq:eig-diagonalization}
 [Chéo hóa]{.idx} $A$ là tìm các ma trận $P$ và $D$ như vậy.
+:::
+
+::: lean def:diagonalizable
 :::
 
 Hãy đọc @eq:eig-diagonalization từ phải sang trái, như ba bước tác động lên một vectơ $\mathbf{x}$. Trước hết, $P^{-1}\mathbf{x}$ cho tọa độ của $\mathbf{x}$ trong cơ sở gồm các cột của $P$. Sau đó $D$ nhân mỗi tọa độ với một hệ số. Cuối cùng $P$ biến các tọa độ trở lại thành một vectơ. Theo ngôn ngữ của Chương 6, $D$ là ma trận của cùng ánh xạ đó trong một cơ sở khác.
@@ -56,6 +59,9 @@ Một ma trận cỡ $n \times n$ có $n$ trị riêng thực phân biệt thì 
 
 ::: proof
 Chọn một vectơ riêng cho mỗi trị riêng trong $n$ trị riêng. Theo @thm:eigenvectors-independent, chúng là $n$ vectơ độc lập trong $\mathbb{R}^n$, nên chúng lập thành một cơ sở. Áp dụng @thm:diagonalizable-criterion.
+:::
+
+::: lean cor:distinct-eigenvalues
 :::
 
 Điều ngược lại không đúng. Ma trận đơn vị $I$ chỉ có trị riêng 1, và nó đã là ma trận đường chéo. Ma trận $B$ của @ex:eig-eigenspaces-b có trị riêng lặp 1, và các không gian riêng của nó có số chiều 2 và 1, với tổng bằng 3. Vậy $B$ chéo hóa được, với $P$ dựng từ $(-1, 1, 0)$, $(-1, 0, 1)$, $(1, 1, 1)$ và $D = \operatorname{diag}(1, 1, 4)$.

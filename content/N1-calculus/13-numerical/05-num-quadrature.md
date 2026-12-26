@@ -11,6 +11,9 @@ The **trapezoidal rule** with $n$ panels is
 $$ T_n(f) = h \Bigl( \frac{f_0}{2} + f_1 + f_2 + \cdots + f_{n-1} + \frac{f_n}{2} \Bigr) . $$ {#eq:num-trapezoid}
 :::
 
+::: lean def:trapezoidal-rule
+:::
+
 On each panel the rule replaces $f$ by a chord, and the area under the chord is the trapezoid $h(f_{k-1} + f_k)/2$. For $f(x) = 1/x$ on $[1, 2]$,
 $$ T_2 = \frac12 \Bigl( \frac12 + \frac23 + \frac14 \Bigr) = \frac{17}{24} = 0.70833 , \qquad T_4 = \frac{1171}{1680} = 0.69702 , $$
 and $\ln 2 = 0.69315$. Both are too large, and @fig:num-trapezoid shows the reason: the graph of $1/x$ is convex, so each chord lies above it.
@@ -49,6 +52,9 @@ If $f'' \ge 0$ on $[a, b]$, then $T_n(f) \ge \int_a^b f$.
 Apply @lem:num-trapezoid-panel to each panel and add. On each panel $w \le 0$, so $\lvert \int w f'' \rvert \le M_2 \int \lvert w \rvert = M_2 h^3/12$ by @thm:integral-properties. The $n$ panels give $n M_2 h^3/12 = (b - a) h^2 M_2/12$. If $f'' \ge 0$, each $\int w f''$ is at most 0, so the integral is at most $T_n(f)$.
 :::
 
+::: lean thm:trapezoidal-error
+:::
+
 The error is of the order $h^2$. For $1/x$ on $[1, 2]$ we have $f''(x) = 2/x^3 \le 2$, so the bound is $h^2/6$, and $n \ge 409$ panels make it smaller than $10^{-6}$.
 
 ::: algorithm alg:trapezoid (Trapezoidal rule)
@@ -59,6 +65,9 @@ The error is of the order $h^2$. For $1/x$ on $[1, 2]$ we have $f''(x) = 2/x^3 \
 5. return $h s$
 :::
 
+::: lean alg:trapezoid
+:::
+
 A parabola through three points does better than a chord. On the double panel $[c - h, c + h]$, let $q$ be the polynomial of degree at most 2 that agrees with $f$ at $c - h$, $c$ and $c + h$. A short computation (@exr:num-exactness) gives
 $$ \int_{c-h}^{c+h} q(t)\,dt = \frac{h}{3} \bigl( f(c - h) + 4 f(c) + f(c + h) \bigr) . $$ {#eq:num-simpson-panel}
 The right side is also exact for $f(t) = (t - c)^3$: both sides are 0, since the function is odd about $c$. So the formula is exact for all cubics. Adding over the double panels gives the next rule.
@@ -67,6 +76,9 @@ The right side is also exact for $f(t) = (t - c)^3$: both sides are 0, since the
 For an even number $n$ of panels, **Simpson's rule** is
 $$ S_n(f) = \frac{h}{3} \bigl( f_0 + 4 f_1 + 2 f_2 + 4 f_3 + \cdots + 2 f_{n-2} + 4 f_{n-1} + f_n \bigr) , $$ {#eq:num-simpson}
 with the weight 4 at the odd nodes and the weight 2 at the even nodes inside $(a, b)$.
+:::
+
+::: lean def:simpson-rule
 :::
 
 For $1/x$ on $[1, 2]$ with $n = 2$ and $h = \tfrac12$, $S_2 = \tfrac16 (1 + \tfrac83 + \tfrac12) = \tfrac{25}{36} = 0.69444$, with the error $1.3 \cdot 10^{-3}$ from three values of $f$. @fig:num-simpson draws the parabolas on a longer interval.
@@ -88,6 +100,9 @@ $$ G'''(t) = -\frac{t}{3} \bigl( f'''(c + t) - f'''(c - t) \bigr) . $$
 By @thm:mean-value, $\lvert f'''(c + t) - f'''(c - t) \rvert \le 2t M_4$, so $\lvert G'''(t) \rvert \le \tfrac23 t^2 M_4$. Since $f'''$ is differentiable, $G'''$ is continuous, and @thm:ftc-second gives $G''(t) = \int_0^t G'''$, so $\lvert G''(t) \rvert \le \tfrac29 t^3 M_4$. Two more integrations give $\lvert G'(t) \rvert \le \tfrac1{18} t^4 M_4$ and $\lvert G(t) \rvert \le \tfrac1{90} t^5 M_4$. The $n/2$ double panels give at most $\tfrac{n}{2} \cdot \tfrac{h^5}{90} M_4 = \tfrac{(b - a) h^4}{180} M_4$.
 :::
 
+::: lean thm:simpson-error
+:::
+
 For $1/x$ on $[1, 2]$, $f^{(4)}(x) = 24/x^5 \le 24$, and the bound is $2h^4/15$. Already $n = 20$ makes it smaller than $10^{-6}$, against 409 panels for the trapezoidal rule. @exr:num-simpson-sharp shows that the constant $\tfrac1{180}$ cannot be made smaller.
 
 ::: algorithm alg:simpson (Simpson's rule)
@@ -96,6 +111,9 @@ For $1/x$ on $[1, 2]$, $f^{(4)}(x) = 24/x^5 \le 24$, and the bound is $2h^4/15$.
 3. for $k = 1, \ldots, n - 1$
 4. | add $4 f(a + kh)$ to $s$ if $k$ is odd, and $2 f(a + kh)$ if $k$ is even
 5. return $h s/3$
+:::
+
+::: lean alg:simpson
 :::
 
 The Go function for the trapezoidal rule follows the algorithm.

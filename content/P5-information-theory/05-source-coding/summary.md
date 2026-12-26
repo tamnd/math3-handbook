@@ -9,7 +9,7 @@ title: Summary
 - No code is shorter than $\log(1/p(x)) - c$ with a probability above $2^{-c}$ (@thm:srcd-competitive).
 - Huffman's code joins the $D$ least likely letters again and again, and it has the least mean length (@thm:srcd-huffman). For $D > 2$ letters of the chance 0 fill the alphabet first.
 - A piece of length $p$ in $[0, 1)$ contains the interval of a word with $\lceil \log(1/p) \rceil + 1$ bits. This gives the Shannon-Fano-Elias code (@thm:srcd-elias) and the arithmetic code of a whole text (@thm:srcd-arithmetic).
-- Integers of $w$ bits lose at most $\log \frac1{1 - T \, 2^{1-w}}$ bits for each letter (@thm:srcd-finite-precision). The left end is exact, with a carry that goes through a run of ones.
+- Integers of $w$ bits lose at most $\log \frac1{1 - T_0 \, 2^{1-w}}$ bits for each letter, if the sum of the counts stays at most $T_0$ (@thm:srcd-finite-precision). The left end is exact, with a carry that goes through a run of ones.
 
 ## Symbols
 

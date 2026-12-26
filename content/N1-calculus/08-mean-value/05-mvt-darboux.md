@@ -29,6 +29,9 @@ $$ \frac{f(c + h) - f(c)}{h} = f'(\xi_h) . $$
 Let $\varepsilon > 0$, and take $\eta \in (0, \delta)$ with $|f'(x) - L| < \varepsilon$ for $c < x < c + \eta$. For $0 < h < \eta$ the point $\xi_h$ lies in $(c, c + \eta)$, so the quotient differs from $L$ by less than $\varepsilon$. So the quotient tends to $L$ as $h \to 0^+$.
 :::
 
+::: lean prop:mvt-derivative-limit
+:::
+
 For example, let $f(x) = x^2$ for $x \le 1$ and $f(x) = 2x - 1$ for $x > 1$. This $f$ is continuous at 1, and $f'(x)$ tends to 2 from both sides. So $f'(1) = 2$, with no quotient to compute. The two propositions together give the kind of discontinuity that a derivative can have.
 
 ::: corollary cor:mvt-no-jump (Derivatives have no jumps)
@@ -37,6 +40,9 @@ Let $f$ be differentiable on an open interval $I$, and let $c \in I$. If $f'$ ha
 
 ::: proof
 By @prop:mvt-derivative-limit the right derivative of $f$ at $c$ is $L$. Since $f$ is differentiable at $c$, its right derivative is $f'(c)$. So $L = f'(c)$.
+:::
+
+::: lean cor:mvt-no-jump
 :::
 
 So the step function $H$ of Chapter 5 is not the derivative of any function on $\mathbb{R}$: it has a jump at 0. The only discontinuities of a derivative are those where a one-sided limit does not exist, as for $k'$ at 0. For $k$, Chapter 16 gives $k'(x) = 2x \sin(1/x) - \cos(1/x)$ for $x \ne 0$, which oscillates between values near $-1$ and $1$ as $x \to 0$. By Darboux's theorem, $k'$ takes each value between $-1$ and $1$ in each interval $(0, \delta)$.

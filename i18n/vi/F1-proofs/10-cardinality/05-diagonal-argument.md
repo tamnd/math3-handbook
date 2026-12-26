@@ -1,7 +1,7 @@
 ---
 title: Lập luận đường chéo
 source: content/F1-proofs/10-cardinality/05-diagonal-argument.md
-source_hash: "4654a117"
+source_hash: "2cfaf4f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho tới đây, mọi tập vô hạn của chương đều đếm được. C�
 
 ::: definition def:uncountable (Tập không đếm được)
 Một tập được gọi là **không đếm được** nếu nó không phải là một tập đếm được.
+:::
+
+::: lean def:uncountable
 :::
 
 Một tập không đếm được thì vô hạn, vì các tập hữu hạn đều đếm được. Theo @prop:countable-iff-injection, một tập $A$ là không đếm được khi và chỉ khi nó khác rỗng và không có hàm nào từ $\mathbb{N}$ tới $A$ là toàn ánh: mỗi danh sách các phần tử của $A$ đều bỏ sót một phần tử nào đó. Theo @cor:card-subset-countable, một tập chứa một tập con không đếm được thì không đếm được.
@@ -55,6 +58,9 @@ Hàm $S \mapsto \chi_S$ là một song ánh từ $\mathcal{P}(\mathbb{N})$ tới
 
 ::: proof
 Hàm ngược đưa một dãy $x$ tới tập $\{n \in \mathbb{N} \mid x_n = 1\}$. Tập các vị trí của các số 1 trong $\chi_S$ là $S$, và hàm chỉ thị của $\{n \mid x_n = 1\}$ là $x$. Vậy hai hàm là ngược của nhau, và $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$. Nếu $\mathcal{P}(\mathbb{N})$ đếm được, thì $\{0, 1\}^{\mathbb{N}}$ cũng đếm được, trái với @thm:cantor-diagonal.
+:::
+
+::: lean cor:card-power-nat-uncountable
 :::
 
 Trong ngôn ngữ tập hợp, lập luận đường chéo phát biểu như sau: với một danh sách $S_0, S_1, S_2, \dots$ các tập con của $\mathbb{N}$, tập $D = \{k \in \mathbb{N} \mid k \notin S_k\}$ khác mỗi $S_k$ ở phần tử $k$. Mục tiếp theo dùng dạng này cho một tập bất kỳ thay cho $\mathbb{N}$.

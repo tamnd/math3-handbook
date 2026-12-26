@@ -1,7 +1,7 @@
 ---
 title: Tổng Gauss
 source: content/T1-elementary-number-theory/04-reciprocity/04-rcp-gauss-sums.md
-source_hash: "e443e8bb"
+source_hash: "21fb616c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$
 g = \sum_{a=1}^{p-1} \left(\frac{a}{p}\right) \zeta^a.
 $$
 Nó là giá trị $g = G(\zeta)$ của đa thức $G(x) = \sum_{a=1}^{p-1} \left(\frac{a}{p}\right) x^a$, có các hệ số là $\pm 1$.
+:::
+
+::: lean def:rcp-gauss-sum
 :::
 
 Vậy $g$ cộng các đỉnh $\zeta^a$ ứng với các thặng dư $a$ và trừ các đỉnh ứng với các phi thặng dư.

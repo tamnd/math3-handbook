@@ -15,6 +15,9 @@ Let $P(x)$ be a predicate on a domain $D$. The statement $\forall x \, P(x)$, re
 Let $P(x)$ be a predicate on a domain $D$. The statement $\exists x \, P(x)$, read "there exists $x$ with $P(x)$", is true when $P(a)$ is true for at least one object $a$ of $D$, and false otherwise. The symbol $\exists$ is the **existential quantifier**.
 :::
 
+::: lean def:existential-quantifier
+:::
+
 The symbol $\forall$ is an A upside down, for "all". The symbol $\exists$ is an E backwards, for "exists". In terms of the truth set: $\forall x \, P(x)$ says that the truth set is the whole domain, and $\exists x \, P(x)$ says that the truth set is not empty.
 
 When the domain is not clear from the context, we write it after the letter: $\forall x \in \mathbb{R}, \; x^2 \ge 0$ and $\exists n \in \mathbb{N}, \; n^2 = 49$. Read $x \in \mathbb{R}$ as "$x$ in $\mathbb{R}$". English has many words for each quantifier, and the table below lists some of them.

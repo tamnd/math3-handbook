@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn dãy
 source: content/N1-calculus/05-continuity/02-cont-sequential.md
-source_hash: "f25bcd92"
+source_hash: "f74402ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Nếu có hai dãy $(x_n)$ và $(y_n)$ trong $D$, với mọi số hạng khác 
 
 ::: proof
 Nếu $\lim_{x \to a} f(x) = L$ thì @thm:sequential-criterion cho $f(x_n) \to L$ và $f(y_n) \to L$, mà giới hạn của dãy là duy nhất (@thm:limit-unique).
+:::
+
+::: lean cor:cont-no-limit-test
 :::
 
 ::: example ex:cont-sequential-no-limit (Các hàm không có giới hạn)

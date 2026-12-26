@@ -21,7 +21,7 @@ TRUE = math.log10(1 / 120)
 
 ALT = ("A chart with r from 1 to 14 across and log base 10 of e to the r over r to the fifth up the side, from -2.5 "
        "to 1. The curve falls from 0.43 at r = 1 to a minimum of -1.32 at r = 5, marked by a coloured point, and "
-       "rises again to about 0.6 at r = 14. A dashed horizontal line at -2.08 marks the true value 1/120; the curve "
+       "rises again to about 0.35 at r = 14. A dashed horizontal line at -2.08 marks the true value 1/120; the curve "
        "stays above it everywhere.")
 
 

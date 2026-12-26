@@ -1,7 +1,7 @@
 ---
 title: Cơ sở trực chuẩn
 source: content/A1-linear-algebra/10-orthogonality/02-orthonormal-bases.md
-source_hash: "61be3a91"
+source_hash: "46aa13d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Hãy viết $\mathbf{v} = (1, 2, 3)$ trong cơ sở $\mathbf{u}_1 = (1, 1, 1)$, 
 Một danh sách $\mathbf{u}_1, \dots, \mathbf{u}_k$ các vectơ của một không gian tích trong là một **tập trực giao** khi $\langle \mathbf{u}_i, \mathbf{u}_j \rangle = 0$ với mọi $i \neq j$.
 :::
 
+::: lean def:orthogonal-set
+:::
+
 ::: definition def:orthonormal (Danh sách trực chuẩn và cơ sở trực chuẩn)
 Một danh sách $\mathbf{q}_1, \dots, \mathbf{q}_k$ là **trực chuẩn** khi nó là một tập trực giao gồm các vectơ đơn vị:
 $$ \langle \mathbf{q}_i, \mathbf{q}_j \rangle = \begin{cases} 1 & \text{nếu } i = j, \\ 0 & \text{nếu } i \neq j. \end{cases} $$ {#eq:orth-orthonormal}
 Một **cơ sở trực chuẩn** của không gian tích trong $V$ là một danh sách trực chuẩn đồng thời là một [[basis]] của $V$.
+:::
+
+::: lean def:orthonormal
 :::
 
 Ta dùng chữ $\mathbf{q}$ cho các vectơ của một danh sách trực chuẩn. Một tập trực giao có thể chứa vectơ không, nhưng một danh sách trực chuẩn thì không, vì mỗi vectơ của nó có độ dài 1. Nếu $\mathbf{u}_1, \dots, \mathbf{u}_k$ là một tập trực giao gồm các vectơ khác không thì $\mathbf{u}_1 / \lVert \mathbf{u}_1 \rVert, \dots, \mathbf{u}_k / \lVert \mathbf{u}_k \rVert$ là trực chuẩn: chia cho một số dương giữ các tích trong bằng 0 và làm cho các độ dài bằng 1.
@@ -42,6 +48,9 @@ $$ c_1 \langle \mathbf{u}_1, \mathbf{u}_j \rangle + \dots + c_k \langle \mathbf{
 Mỗi số hạng với $i \neq j$ bằng 0, nên $c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle = 0$. Vì $\mathbf{u}_j \neq \mathbf{0}$, tính dương cho $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$, do đó $c_j = 0$. Điều này đúng với mọi $j$. Phần cuối suy ra từ @cor:n-vectors-basis: $n$ vectơ độc lập trong một không gian có số chiều $n$ lập thành một cơ sở.
 :::
 
+::: lean thm:orthogonal-independent
+:::
+
 Chẳng hạn, định lý cho biết các hàm $1, \cos x, \sin x, \dots, \cos nx, \sin nx$ độc lập tuyến tính, một điều không dễ thấy từ đồ thị của chúng.
 
 ## Tọa độ qua các tích trong
@@ -57,6 +66,9 @@ $$ \mathbf{v} = \langle \mathbf{v}, \mathbf{q}_1 \rangle \mathbf{q}_1 + \dots + 
 
 ::: proof
 Vì các $\mathbf{u}_i$ lập thành một cơ sở, ta có $\mathbf{v} = c_1\mathbf{u}_1 + \dots + c_n\mathbf{u}_n$ với các số $c_i$ nào đó. Tích trong với $\mathbf{u}_j$ cho $\langle \mathbf{v}, \mathbf{u}_j \rangle = c_j \langle \mathbf{u}_j, \mathbf{u}_j \rangle$, như trong chứng minh của @thm:orthogonal-independent. Chia cho $\langle \mathbf{u}_j, \mathbf{u}_j \rangle > 0$. Với một cơ sở trực chuẩn, mỗi $\langle \mathbf{q}_j, \mathbf{q}_j \rangle$ bằng 1.
+:::
+
+::: lean prop:orth-coordinates
 :::
 
 Vậy [[coordinate-vector|tọa độ]] thứ $j$ của $\mathbf{v}$ trong một cơ sở trực chuẩn là $\langle \mathbf{v}, \mathbf{q}_j \rangle$, độ dài có dấu của cái bóng của $\mathbf{v}$ trên đường thẳng của $\mathbf{q}_j$. @fig:orthonormal-coordinates minh họa điều này trong mặt phẳng.

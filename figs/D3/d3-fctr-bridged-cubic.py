@@ -29,8 +29,8 @@ POS = {"z1": (-0.45, 0.0), "u1": (-1.05, 0.55), "v1": (-1.05, -0.55), "p1": (-1.
 LAB = {"z1": "z", "z2": "z'"}
 
 ALT = ("Two groups of five dots, left and right, joined by one horizontal line in the middle, the bridge. Each group "
-       "is a square with one diagonal and a fifth dot z joined to the two dots of the square nearest the middle. A "
-       "perfect matching is drawn thick: the bridge and two lines in each square.")
+       "is a square with both diagonals but without the side nearest the middle, and a fifth dot, z or z', joined to "
+       "the two dots of that side. A perfect matching is drawn thick: the bridge and two lines in each square.")
 
 
 @figure("d3-fctr-bridged-cubic", size=(WIDE * 0.55, 1.3), alt=ALT)
