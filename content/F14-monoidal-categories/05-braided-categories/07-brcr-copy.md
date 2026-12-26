@@ -31,8 +31,7 @@ Let $f \colon T \to A$ and $g \colon T \to B$. We put $h = (f \otimes g) \circ \
 $$ p \circ h = (f \otimes (\varepsilon_B \circ g)) \circ \Delta_T = f \circ (1_T \otimes \varepsilon_T) \circ \Delta_T = f , $$
 and in the same way $q \circ h = g$. For uniqueness we first compute
 $$ \begin{aligned} (p \otimes q) \circ \Delta_{A \otimes B} &= (1_A \otimes \varepsilon_B \otimes \varepsilon_A \otimes 1_B) \circ (1_A \otimes \sigma_{A, B} \otimes 1_B) \circ (\Delta_A \otimes \Delta_B) \\ &= (1_A \otimes \varepsilon_A \otimes \varepsilon_B \otimes 1_B) \circ (\Delta_A \otimes \Delta_B) = 1_{A \otimes B} . \end{aligned} $$ {#eq:brcr-fox-key}
-Here we used the compatibility of $\Delta$, then the naturality of $\sigma$ with $\sigma_{I, I} = 1$, and then the counit laws. Now let $k \colon T \to A \otimes B$ satisfy $p \circ k = f$ and $q \circ k = g$. The naturality of $\Delta$ for $k$ gives
-$$ (f \otimes g) \circ \Delta_T = (p \otimes q) \circ (k \otimes k) \circ \Delta_T = (p \otimes q) \circ \Delta_{A \otimes B} \circ k = k . $$
+Here we used the compatibility of $\Delta$, then the naturality of $\sigma$ with $\sigma_{I, I} = 1$, and then the counit laws. Now let $k \colon T \to A \otimes B$ satisfy $p \circ k = f$ and $q \circ k = g$. The naturality of $\Delta$ for $k$ gives $(f \otimes g) \circ \Delta_T = (p \otimes q) \circ (k \otimes k) \circ \Delta_T = (p \otimes q) \circ \Delta_{A \otimes B} \circ k = k$.
 
 *From 1 to 2.* A morphism into $A \otimes B$ is given by its two components, its composites with $p$ and $q$. Let $\Delta_A \colon A \to A \otimes A$ have the components $1_A$ and $1_A$. By @eq:brcr-projections these two conditions are the counit laws. So there is no other choice.
 
@@ -61,7 +60,7 @@ The objects are the finite sets. A morphism $f \colon X \to Y$ is a matrix with 
 
 A fair coin is the morphism $c \colon I \to \{h, t\}$ with the column $(\tfrac12, \tfrac12)$. In the order $hh, ht, th, tt$ we get
 $$ \operatorname{copy} \circ c = (\tfrac12, \, 0, \, 0, \, \tfrac12) , \qquad (c \otimes c) \circ \operatorname{copy}_I = (\tfrac14, \, \tfrac14, \, \tfrac14, \, \tfrac14) . $$
-On the left we throw one coin and write the result twice. On the right we throw two coins. So $c$ is not deterministic. Both distributions have the same components: if we delete one of the two results, a fair coin is left. So a joint distribution is not given by its two components, and $\otimes$ is not a categorical product.
+On the left we throw one coin and write the result twice. On the right we throw two coins. So $c$ is not deterministic. If we delete one of the two results, both distributions leave a fair coin. So two components do not determine a joint distribution, and $\otimes$ is not a categorical product.
 :::
 
 ::: figure fig:brcr-copy {fig=f14-brcr-copy width=0.95}

@@ -80,7 +80,7 @@ In a braided monoidal category with objects $X_s$ for $s \in S$ we put $X_s$ for
 
 So the maps $\alpha$, $\lambda$, $\rho$ and $1$ have the trivial braid, $\lvert \sigma_{u, u'} \rvert = \beta_{m, n}$ for the lengths $m$ and $n$ of $\bar u$ and $\bar u'$, and $\lvert g \circ f \rvert = \lvert g \rvert \, \lvert f \rvert$.
 
-The letters are names, and the theorem compares expressions and not morphisms of $\mathcal{C}$. This matters if objects are repeated. The expressions $1_{a \otimes a}$ and $\sigma_{a, a}$ have the same source and target, and their braids $1$ and $s_1$ are different. If we give the names $a$ and $b$ to the two places, then $\sigma_{a, b}$ and $1_{a \otimes b}$ do not have the same target, even if later $X_a = X_b$.
+The letters are names, and the theorem compares expressions and not morphisms of $\mathcal{C}$. This matters if objects are repeated. The expressions $1_{a \otimes a}$ and $\sigma_{a, a}$ have the same source and target, and their braids $1$ and $s_1$ are different. But $\sigma_{a, b}$ and $1_{a \otimes b}$ do not have the same target, even if later $X_a = X_b$.
 
 ::: theorem thm:brcr-coherence (Coherence for braided monoidal categories)
 Let $S$ be a set and let $f, g \colon v \to w$ be two formal composites with the same source and target.
@@ -98,9 +98,7 @@ Part 2 is the case $\mathcal{C} = \mathcal{B}(S)$ with $X_s = s$. We prove part 
 $$ \sigma'_{\mathbf{X}, \mathbf{Y}} = c_{\mathbf{Y}, \mathbf{X}} \circ \sigma_{[\mathbf{X}], [\mathbf{Y}]} \circ c_{\mathbf{X}, \mathbf{Y}}^{-1} . $$ {#eq:brcr-sigma-prime}
 This is an isomorphism $\mathbf{X} \otimes \mathbf{Y} \to \mathbf{Y} \otimes \mathbf{X}$ of $\mathcal{C}'$. It is natural, since $\sigma$ is natural and the maps $c$ in $f \otimes' g$ cancel those of $\sigma'$.
 
-We check the first hexagon for $\mathbf{X}$, $\mathbf{Y}$, $\mathbf{Z}$. Put $A = [\mathbf{X}]$, $B = [\mathbf{Y}]$ and $C = [\mathbf{Z}]$. The naturality of $\sigma$ for $c_{\mathbf{Y}, \mathbf{Z}} \colon B \otimes C \to [\mathbf{Y} \otimes \mathbf{Z}]$ gives
-$$ \sigma'_{\mathbf{X}, \mathbf{Y} \otimes \mathbf{Z}} = d' \circ \sigma_{A, B \otimes C} \circ d $$
-with formal isomorphisms $d$ and $d'$. By @eq:mlch-word-product and @eq:brcr-sigma-prime
+We check the first hexagon for $\mathbf{X}$, $\mathbf{Y}$, $\mathbf{Z}$. Put $A = [\mathbf{X}]$, $B = [\mathbf{Y}]$ and $C = [\mathbf{Z}]$. The naturality of $\sigma$ for $c_{\mathbf{Y}, \mathbf{Z}} \colon B \otimes C \to [\mathbf{Y} \otimes \mathbf{Z}]$ gives $\sigma'_{\mathbf{X}, \mathbf{Y} \otimes \mathbf{Z}} = d' \circ \sigma_{A, B \otimes C} \circ d$ with formal isomorphisms $d$ and $d'$. By @eq:mlch-word-product and @eq:brcr-sigma-prime
 $$ (1 \otimes' \sigma'_{\mathbf{X}, \mathbf{Z}}) \circ (\sigma'_{\mathbf{X}, \mathbf{Y}} \otimes' 1) = e'' \circ (1_B \otimes \sigma_{A, C}) \circ e' \circ (\sigma_{A, B} \otimes 1_C) \circ e , $$
 again with formal isomorphisms. Here $e'$ goes from $(B \otimes A) \otimes C$ to $B \otimes (A \otimes C)$, so it is $\alpha_{B, A, C}$. For the same reason $d = \alpha_{A, B, C} \circ e$ and $d' \circ \alpha_{B, C, A}^{-1} = e''$. So the two sides are equal by the first hexagon of $\mathcal{C}$ for $A$, $B$, $C$. The second hexagon is proved in the same way.
 
@@ -143,8 +141,8 @@ Let $f, g \colon v \to w$ be formal composites with the same source and target.
 :::
 
 ::: example ex:brcr-use (Two uses)
-1. The two composites of the second pair in @ex:brcr-reverse are formal composites $a \otimes b \otimes c \to c \otimes b \otimes a$. In each symmetric monoidal category they are equal, by part 3. In the braided category $\mathcal{B}(\{a, b, c\})$ they are different.
-2. Let $A$ and $B$ be objects of a symmetric monoidal category. We look at maps from $A \otimes B \otimes A \otimes B$ to $A \otimes A \otimes B \otimes B$. If we use four letters $a, b, a', b'$ and the target $a \otimes a' \otimes b \otimes b'$, then all of them are equal to $1 \otimes \sigma_{B, A} \otimes 1$. With only two letters some of them exchange the two factors $A$, and they are in general different.
+1. The two composites with $\sigma_{C, A}^{-1}$ in @ex:brcr-reverse are values of formal composites $a \otimes b \otimes c \to c \otimes b \otimes a$. In each symmetric monoidal category they are equal, by part 3. In the braided category $\mathcal{B}(\{a, b, c\})$ they are different.
+2. In a symmetric monoidal category all formal composites from $a \otimes b \otimes a' \otimes b'$ to $a \otimes a' \otimes b \otimes b'$ have the value $1 \otimes \sigma_{B, A} \otimes 1$ for $X_a = X_{a'} = A$ and $X_b = X_{b'} = B$. With $a = a'$ and $b = b'$ some of them exchange the two factors $A$.
 :::
 
 ::: check chk:brcr-coherence

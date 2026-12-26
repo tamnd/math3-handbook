@@ -12,7 +12,7 @@ The first one says that crossing over $B \otimes C$ is the same as crossing over
 $$ \sigma_{A', B'} \circ (f \otimes g) = (g \otimes f) \circ \sigma_{A, B} \qquad (f \colon A \to A', \ g \colon B \to B') . $$ {#eq:brcr-natural}
 
 ::: figure fig:brcr-hexagon {fig=f14-brcr-hexagon width=0.9}
-The first hexagon as an equation between two pictures. Left: the strand $A$ crosses over the object $B \otimes C$ in one step. Right: it crosses over $B$ and then over $C$. The hexagon also has three associators, which a picture does not show.
+The first hexagon as an equation between two pictures. Left: the strand $A$ crosses over the object $B \otimes C$ in one step. Right: it crosses over $B$ and then over $C$.
 :::
 
 For example, let $u$, $v$, $w$ have degree 1 and take the sign rule. The vector $v \otimes w$ has degree $1 + 1 = 0$, so $u$ passes it without a sign. In two steps we get $(-1)(-1) = 1$. Both sides agree.

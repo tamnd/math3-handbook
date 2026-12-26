@@ -47,5 +47,4 @@ In words: two braids have the same permutation exactly if one can be changed int
 ::: check chk:brcr-symmetric-group
 1. In $\Gamma$ of @ex:brcr-cosets, find $h \in H$ with $s_3 p_1 = p_1 h$.
 2. Write the elements of $S_3$ as $p_k h$ with $k \in \{1, 2, 3\}$ and $h \in \{1, s_1\}$.
-3. How often does the proof use the braid relation for $n = 3$?
 :::

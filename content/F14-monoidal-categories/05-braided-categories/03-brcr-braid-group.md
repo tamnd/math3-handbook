@@ -49,11 +49,9 @@ The matrix $PQP$ has the square $-1$. From @eq:brcr-pqp we also get $(PQ)^3 = PQ
 :::
 
 ::: example ex:brcr-reverse (Reversing three factors)
-The two sides of @eq:brcr-yang-baxter have the pictures $s_1 s_2 s_1$ and $s_2 s_1 s_2$, which are the same braid. Now let $C$ pass in front of $A$:
-$$ (\sigma_{B, C} \otimes 1) (1 \otimes \sigma_{C, A}^{-1}) (\sigma_{A, B} \otimes 1) \qquad \text{and} \qquad (1 \otimes \sigma_{A, B}) (\sigma_{C, A}^{-1} \otimes 1) (1 \otimes \sigma_{B, C}) . $$
-The braids are $s_1 s_2^{-1} s_1$ and $s_2 s_1^{-1} s_2$. Both have the exponent sum 1 and the permutation $(1\ 3)$. Their matrices are
+The two sides of @eq:brcr-yang-baxter have the pictures $s_1 s_2 s_1$ and $s_2 s_1 s_2$, which are the same braid. Now let $C$ pass in front of $A$: on both sides we replace $\sigma_{A, C}$ by $\sigma_{C, A}^{-1}$. The braids are then $s_1 s_2^{-1} s_1$ and $s_2 s_1^{-1} s_2$. Both have the exponent sum 1 and the permutation $(1\ 3)$. Their matrices are
 $$ P Q^{-1} P = \begin{pmatrix} 2 & 3 \\ 1 & 2 \end{pmatrix} \qquad \text{and} \qquad Q P^{-1} Q = \begin{pmatrix} 2 & -1 \\ -3 & 2 \end{pmatrix} . $$
-So the braids are different. In the first picture $A$ lies over $B$, $B$ over $C$ and $C$ over $A$, in a circle.
+So the braids are different. In both pictures $A$ lies over $B$, $B$ over $C$ and $C$ over $A$, in a circle.
 :::
 
 ## The full twist
@@ -102,7 +100,7 @@ Both sides agree on $x_1$ and $x_2$, and they fix $x_1 x_2 x_3$. So they agree o
 2. For $j < n$ the letters $s_{n - 1}, \dots, s_{j + 1}$ fix $x_j$, then $s_j$ sends it to $x_{j + 1}$, and the letters $s_{j - 1}, \dots, s_1$ fix $x_{j + 1}$. So $c \cdot x_j = x_{j + 1}$. Since $x_n = (x_1 \cdots x_{n - 1})^{-1} X$ and $c$ fixes $X$, we get $c \cdot x_n = (x_2 \cdots x_n)^{-1} X = X^{-1} x_1 X$. Now apply $c$ to $x_j$ again and again. After $n - j$ steps we have $x_n$, after one more $X^{-1} x_1 X$, and after $j - 1$ more $X^{-1} x_j X$.
 :::
 
-The formulas come from a picture. Look down on the plane, with the strands as moving points $1, \dots, n$ in it. Let $x_i$ be a loop round the point $i$. When two points change places they push the loops along, as in @fig:brcr-artin-action. The loop round all points stays, which is part 1.
+The formulas come from a picture. Look down on the plane, with the strands as moving points. Let $x_i$ be a loop round the point $i$. When two points change places they push the loops along, as in @fig:brcr-artin-action.
 
 ::: figure fig:brcr-artin-action {fig=f14-brcr-artin-action width=0.95}
 The action of $s_1$ on three loops, seen from above. Left: the loops $x_1$, $x_2$, $x_3$ round three points, which start at a base point below. The arrows show the exchange of points 1 and 2. The point from the left passes in front, on the side of the base point. Right: the loops after the exchange. The loop $x_1$ now goes round the second place. The loop $x_2$ goes round the first place, but it first passes behind the second one, so it is $x_2^{-1} x_1 x_2$ in the old loops.

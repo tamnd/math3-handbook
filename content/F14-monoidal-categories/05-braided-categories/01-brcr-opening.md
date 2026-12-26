@@ -18,8 +18,8 @@ But an exchange done twice is not the identity, by @fig:brcr-double-swap. So now
 
 So we have three questions.
 
-1. Which rules must an exchange $\sigma_{A, B} \colon A \otimes B \to B \otimes A$ satisfy so that pictures with crossing strands have a value? F6 gives two hexagons. @sec:brcr-braidings asks for the solutions on graded spaces.
-2. When are two pictures with crossings the same? @sec:brcr-braid-group and @sec:brcr-symmetric-group answer this with a group for the strings and with the symmetric group for the swaps.
+1. Which exchanges $\sigma_{A, B} \colon A \otimes B \to B \otimes A$ satisfy the two hexagons of F6? @sec:brcr-braidings finds them on graded spaces.
+2. When are two pictures with crossings the same? @sec:brcr-braid-group and @sec:brcr-symmetric-group answer this with a group for the strings and one for the swaps.
 3. Are the two hexagons enough? This is the coherence theorem in @sec:brcr-coherence.
 
 The last three sections use the answers, first for symmetric categories and then for a category that gets a braiding by force.
