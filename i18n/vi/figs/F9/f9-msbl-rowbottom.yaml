@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-msbl-rowbottom.py in Vietnamese.
+alt:
+  f9-msbl-rowbottom: "Một bảng có mười hàng và mười cột, được đánh số từ 0 đến 9. Trong hàng alpha có một chấm ở mỗi cột beta lớn hơn alpha. Chấm được tô đặc nếu beta thuộc H_alpha, và có bảy chấm rỗng: hai chấm ở cột 2, hai chấm ở cột 5 và ba chấm ở cột 7. Một hình vuông ở bên phải mỗi hàng cho thấy màu của hàng đó. Hình vuông có màu trắng ở các hàng 1, 4 và 7, và có màu đen ở các hàng khác. Hai hàng nữa ở phía dưới cho thấy giao chéo X với các điểm 0, 1, 3, 4, 6, 8, 9 và tập H với các điểm 0, 3, 6, 8, 9."

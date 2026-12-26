@@ -20,7 +20,7 @@ For $\psi(q) > \frac12$ they may overlap, and then the right side is only an upp
 The sets $A_q$ for $3 \leq q \leq 12$, one row for each $q$. Left: $\psi(q) = \frac1{q\log q}$. Right: $\psi(q) = \frac1{q(\log q)^2}$. A number wins the bet if its vertical line meets infinitely many rows in an interval.
 :::
 
-::: proposition prop:dmet-convergence (The convergent half) {lean="MeasureTheory.measure_limsup_atTop_eq_zero"}
+::: proposition prop:dmet-convergence (The convergent half) {lean="none: Mathlib has the first Borel-Cantelli lemma behind it as MeasureTheory.measure_limsup_atTop_eq_zero; the tie is not made yet"}
 If $\sum_q \psi(q)\frac{\varphi(q)}q < \infty$, then $\operatorname{leb}(W(\psi)) = 0$.
 :::
 

@@ -118,7 +118,7 @@ So the least inaccessible cardinal is not measurable, and neither is the second,
 We can read the proof also without the ultrafilter. For $\alpha < \kappa$ the sentence "there is an inaccessible cardinal between $\alpha$ and $j(\kappa)$" is true in $M$, because $\kappa$ is one. Since $j(\alpha) = \alpha$, elementarity gives "there is an inaccessible cardinal between $\alpha$ and $\kappa$" in $\mathbf{V}$.
 
 ::: pitfall
-Why does the same argument not prove that there is a measurable cardinal below $\kappa$? In $\mathbf{V}$ the cardinal $\kappa$ is measurable. But $U \notin M$, and perhaps no other ultrafilter on $\kappa$ is in $M$. Then $\kappa$ is not measurable in $M$, and there is nothing to reflect. For the least measurable cardinal this is what happens.
+Why does the same argument not prove that there is a measurable cardinal below $\kappa$? In $\mathbf{V}$ the cardinal $\kappa$ is measurable. But $U \notin M$, and perhaps no other nonprincipal $\kappa$-complete ultrafilter on $\kappa$ is in $M$. Then $\kappa$ is not measurable in $M$, and there is nothing to reflect. For the least measurable cardinal this is what happens.
 :::
 
 ::: check chk:msbl-embedding
