@@ -12,7 +12,7 @@ $$ (\Delta \otimes 1) \circ \Delta = (1 \otimes \Delta) \circ \Delta , \qquad (\
 A morphism of comonoids $f \colon C \to D$ is a morphism with $\Delta_D \circ f = (f \otimes f) \circ \Delta_C$ and $\varepsilon_D \circ f = \varepsilon_C$. In a symmetric monoidal category, $C$ is *cocommutative* if $\sigma \circ \Delta = \Delta$.
 :::
 
-The first law is *coassociativity*. A comonoid in $\mathcal{C}$ is a monoid in the opposite category $\mathcal{C}^{\mathrm{op}}$. So each result on monoids gives one on comonoids. For example, an oplax functor sends comonoids to comonoids, by @prop:hpfm-lax-monoid. In sets the definition gives nothing new.
+The first law is *coassociativity*. A comonoid in $\mathcal{C}$ is a monoid in the opposite category $\mathcal{C}^{\mathrm{op}}$. So each result on monoids gives one on comonoids. For example, an oplax functor (@def:mnct-oplax) sends comonoids to comonoids, by @prop:hpfm-lax-monoid. In sets the definition gives nothing new.
 
 ::: proposition prop:hpfm-set-comonoid (Copying is the only choice)
 Let $\mathcal{C}$ be a category with finite products, with the product as the tensor product. Each object $X$ has exactly one comonoid structure, with the diagonal $\Delta = (1_X, 1_X) \colon X \to X \times X$ and the map $\varepsilon \colon X \to 1$. It is cocommutative, and each morphism of $\mathcal{C}$ is a morphism of comonoids.

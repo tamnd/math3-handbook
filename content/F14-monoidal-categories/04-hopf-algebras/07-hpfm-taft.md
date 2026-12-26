@@ -69,7 +69,7 @@ The antipode is $S(x) = -xg = gx$ and $S(gx) = S(x) S(g) = gx \cdot g = -x$. So 
 :::
 
 ::: figure fig:hpfm-sweedler {fig=f14-hpfm-sweedler width=0.95}
-Sweedler's algebra. Left: the multiplication table, with the row as the first factor. The table is not symmetric, since $gx = -xg$. Right: the antipode as a rotation of order 4 on the plane of $x$ and $gx$.
+Sweedler's algebra. Left: the multiplication table, with the row as the first factor. The table is not symmetric, since $gx = -xg$: the coloured products change if the two factors change places. Right: the antipode as a rotation of order 4 on the plane of $x$ and $gx$.
 :::
 
 The Go program in `examples/F14/hopf` stores such an algebra by its tables. It checks all axioms on the basis and counts the order of $S$.

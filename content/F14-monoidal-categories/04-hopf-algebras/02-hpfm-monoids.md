@@ -57,7 +57,7 @@ by naturality, the unit law of $X$ and the unit axiom of $F$. For part 3 let $f 
 
 ::: example ex:hpfm-lax-monoid (Two functors)
 1. The free vector space functor $X \mapsto K^{(X)}$ is strong monoidal (@prop:mcc-free-strong). It sends a monoid $M$ to the monoid algebra $K[M] = K^{(M)}$ with $e_m e_n = e_{mn}$, and a set with an action of $M$ to a module over $K[M]$. We write $m$ for the basis vector $e_m$.
-2. For a group $G$ the functor $V \mapsto V^G$ from $\operatorname{Rep}_K(G)$ to vector spaces is lax monoidal, since $v \otimes w$ is fixed if $v$ and $w$ are. So if $G$ acts on an algebra by automorphisms, then the fixed elements form an algebra.
+2. For a group $G$ the functor $V \mapsto V^G$ from $\operatorname{Rep}_K(G)$ to vector spaces is lax monoidal, since $v \otimes w$ is fixed if $v$ and $w$ are. So if $G$ acts on a finite-dimensional algebra by automorphisms, then the fixed elements form an algebra.
 :::
 
 ## The universal monoid
@@ -99,9 +99,9 @@ $$ \mu_{l_1} \circ (\mu_{k_1} \otimes \dots \otimes \mu_{k_{l_1}}) = \mu_{k_1 + 
 by @lem:hpfm-associativity. The other factors are the same with the next groups of sizes. So $E(g) \circ E(f) = E(g \circ f)$.
 :::
 
-If $\mathcal{C}$ is not strict, apply the theorem in an equivalent strict category (@thm:mlch-strictification). This gives a strong monoidal functor $\mathsf{Ord} \to \mathcal{C}$.
+If $\mathcal{C}$ is not strict, apply the theorem in an equivalent strict category (@thm:mlch-strictification). The way back is strong monoidal (@thm:mnct-equivalence). This gives a strong monoidal functor $\mathsf{Ord} \to \mathcal{C}$.
 
-A picture built from $\mu$ and $\eta$ is thus the image of a map in $\mathsf{Ord}$, and we read this map by following each strand from the top to the bottom. Two pictures are equal in all monoids exactly if they give the same map. So there are four morphisms $M^{\otimes 3} \to M^{\otimes 2}$, those of @ex:hpfm-four-maps.
+A picture built from $\mu$ and $\eta$ is thus the image of a map in $\mathsf{Ord}$, and we read this map by following each strand from the top to the bottom. Two pictures are equal in all monoids exactly if they give the same map. So exactly four morphisms $M^{\otimes 3} \to M^{\otimes 2}$ can be built from $\mu$ and $\eta$, those of @ex:hpfm-four-maps. In a special monoid some of the four can be equal.
 
 There is also a normal form. Each $f \colon m \to n$ is in exactly one way a surjection $m \to r$ followed by an injection $r \to n$, where $r$ is the number of values of $f$. The surjection consists of the products and the injection of the units, as in @fig:hpfm-ordinals. So each picture of a monoid can be redrawn with all products first and all units last.
 

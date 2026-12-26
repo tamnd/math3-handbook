@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-In 1941 Hopf studied closed manifolds with a continuous product [@hopf1941]. He proved that the rational homology ring of such a manifold is that of a product of spheres of odd dimension. In modern words, the product of the manifold gives a coproduct on its cohomology. Milnor and Moore studied the structure of graded Hopf algebras in 1965 [@milnormoore1965]. In 1969 Larson and Sweedler proved that a finite-dimensional Hopf algebra has a nondegenerate associative bilinear form [@larsonsweedler1969], so it is a Frobenius algebra. Taft built his examples in 1971, to show that the antipode can have any even order from 4 on [@taft1971]. They contain Sweedler's algebra as the smallest case.
+In 1941 Hopf studied closed oriented manifolds with a continuous product for which the left and the right multiplications have a nonzero degree [@hopf1941]. He proved that the rational homology ring of such a manifold is that of a product of spheres of odd dimension. In modern words, the product of the manifold gives a coproduct on its cohomology. Milnor and Moore studied the structure of graded Hopf algebras in 1965 [@milnormoore1965]. In 1969 Larson and Sweedler proved that a finite-dimensional Hopf algebra has a nondegenerate associative bilinear form [@larsonsweedler1969], so it is a Frobenius algebra. Taft built his examples in 1971, to show that the antipode can have any even order from 4 on [@taft1971]. They contain Sweedler's algebra as the smallest case.
 
 ## Where it goes
 

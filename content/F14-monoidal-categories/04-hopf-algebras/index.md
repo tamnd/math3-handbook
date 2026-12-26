@@ -10,7 +10,7 @@ The two groups inside the one algebra $\mathbb{C}^4$. Each group element is a ve
 
 The answer is a map in the other direction. A product takes two elements to one. A *coproduct* takes one element to a sum of pairs, and for a group algebra it is $g \mapsto g \otimes g$. @fig:hpfm-two-groups shows one algebra, but the two coproducts on it are different, and each of them remembers its group.
 
-An algebra with such a map that fits its product is a bialgebra. If it also has a map that replaces the inverse, then it is a Hopf algebra. All the axioms are equations between string diagrams. So the definitions make sense in each symmetric monoidal category, and in the category of sets they give the groups again. The chapter ends with an algebra of dimension 4 that is a Hopf algebra and comes from no group.
+An algebra with such a map that fits its product is a bialgebra. If it also has a map that replaces the inverse, then it is a Hopf algebra. All the axioms are equations between string diagrams. So the definitions make sense in each symmetric monoidal category, and in the category of sets they give the groups again. Near the end we build an algebra of dimension 4 that is a Hopf algebra and comes from no group.
 
 ## Goals
 
