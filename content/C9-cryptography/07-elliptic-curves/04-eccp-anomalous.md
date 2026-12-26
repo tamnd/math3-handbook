@@ -108,7 +108,7 @@ func psi(L Curve, R Point, p int64) (int64, bool) {
 ::: example ex:eccp-anomalous (One logarithm on the anomalous curve)
 On $y^2 = x^3 + 5x + 33$ over $\mathbb{F}_{1019}$ take $\tilde{P} = (2, 207)$ and $\tilde{Q} = (505, 839)$. Lift both with the same integers. Then @eq:eccp-lift gives, modulo $1019^2 = 1038361$,
 $$ A \equiv 63183 , \qquad B \equiv 954836 , $$
-and indeed $63183 \equiv 5$ and $954836 \equiv 33 \pmod{1019}$. On this curve modulo $p^2$ the program finds $S = 1018\tilde{P} \equiv (920159, 962748)$ and $T = 1018\tilde{Q} \equiv (349003, 283462)$. Now $x_S - x_1 = 920157 = 903 \cdot 1019$ and $y_1 - y_S \equiv 414 \pmod{1019}$, so $\psi_P = 903/414 = 364$ in $\mathbb{F}_{1019}$. In the same way $x_T - x_2 = 348498 = 342 \cdot 1019$ and $y_2 - y_T \equiv 659$, so $\psi_Q = 342/659 = 50$. The answer is
+and indeed $63183 \equiv 5$ and $954836 \equiv 33 \pmod{1019}$. On this curve modulo $p^2$ the program finds $S = 1018P \equiv (920159, 962748)$ and $T = 1018Q \equiv (349003, 283462)$. Now $x_S - x_1 = 920157 = 903 \cdot 1019$ and $y_1 - y_S \equiv 414 \pmod{1019}$, so $\psi_P = 903/414 = 364$ in $\mathbb{F}_{1019}$. In the same way $x_T - x_2 = 348498 = 342 \cdot 1019$ and $y_2 - y_T \equiv 659$, so $\psi_Q = 342/659 = 50$. The answer is
 $$ k = 50/364 = 700 \quad \text{in } \mathbb{F}_{1019} , $$
 and indeed $364 \cdot 700 = 254800 = 250 \cdot 1019 + 50$. A search over all multiples confirms that $700\tilde{P} = \tilde{Q}$.
 :::
