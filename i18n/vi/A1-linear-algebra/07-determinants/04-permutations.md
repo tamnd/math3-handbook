@@ -1,7 +1,7 @@
 ---
 title: Công thức với hoán vị
 source: content/A1-linear-algebra/07-determinants/04-permutations.md
-source_hash: "6d411fc5"
+source_hash: "f40064ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \operatorname{sgn} \sigma = (-1)^{N(\sigma)} . $$
 Hoán vị là [chẵn]{.idx} nếu dấu của nó là $1$ và [lẻ]{.idx} nếu dấu của nó là $-1$.
 :::
 
+::: lean def:permutation-sign
+:::
+
 Hoán vị đồng nhất không có nghịch thế nào và là hoán vị chẵn. Vẽ hoán vị thành $n$ sợi dây nối các số $1, \dots, n$ ở hàng trên với các vị trí $\sigma(1), \dots, \sigma(n)$ ở hàng dưới. Hai sợi dây cắt nhau khi và chỉ khi cặp của chúng là một nghịch thế. Vậy dấu cho biết số giao điểm là chẵn hay lẻ, như @fig:permutation-sign vẽ cho $n = 3$.
 
 ::: figure fig:permutation-sign {fig=a1-permutation-sign width=1.0}
@@ -34,6 +37,9 @@ Nếu hai phần tử của danh sách $\sigma(1), \dots, \sigma(n)$ đổi ch�
 Trước hết xét hai phần tử đứng cạnh nhau, ở các vị trí $i$ và $i + 1$. Cặp hai vị trí này là một nghịch thế trước khi đổi chỗ khi và chỉ khi nó không là nghịch thế sau khi đổi chỗ. Mọi cặp phần tử khác giữ nguyên thứ tự. Vậy $N(\sigma)$ thay đổi 1 đơn vị, và dấu đổi.
 
 Bây giờ xét hai phần tử ở các vị trí $i < j$, và đặt $k = j - i$. Chuyển phần tử ở vị trí $i$ sang phải, vượt qua các phần tử bên cạnh, bằng $k$ phép đổi chỗ hai phần tử kề nhau. Nó đến vị trí $j$, và phần tử ở vị trí $j$ giờ nằm ở vị trí $j - 1$. Chuyển phần tử này sang trái bằng $k - 1$ phép đổi chỗ hai phần tử kề nhau, về vị trí $i$. Các phần tử khác trở về đúng vị trí cũ. Có tất cả $2k - 1$ phép đổi chỗ hai phần tử kề nhau, một số lẻ, nên dấu đã đổi một số lẻ lần.
+:::
+
+::: lean lem:sign-exchange
 :::
 
 Vậy mọi cách sắp xếp danh sách $\sigma(1), \dots, \sigma(n)$ thành $1, \dots, n$ bằng các phép đổi chỗ đều cần một số chẵn phép đổi chỗ khi $\sigma$ chẵn, và một số lẻ phép đổi chỗ khi $\sigma$ lẻ.
@@ -73,6 +79,9 @@ Với mọi ma trận vuông $A$, $\det A^{\mathsf T} = \det A$.
 
 ::: proof
 Số hạng ứng với $\sigma$ trong @eq:det-formula cho $A^{\mathsf T}$ là $\operatorname{sgn} \sigma \; a_{\sigma(1)1} \cdots a_{\sigma(n)n}$. Sắp xếp các thừa số của nó theo thứ tự hàng. Thừa số từ hàng $i$ là $a_{i\tau(i)}$, trong đó $\tau$ là [hoán vị nghịch đảo]{.idx}: $\tau(i) = j$ khi $\sigma(j) = i$. Vậy số hạng đó là $\operatorname{sgn} \sigma \; a_{1\tau(1)} \cdots a_{n\tau(n)}$. Một cặp vị trí $j < l$ là nghịch thế của $\sigma$ khi và chỉ khi cặp giá trị $\sigma(l) < \sigma(j)$ là nghịch thế của $\tau$. Vậy $\sigma$ và $\tau$ có cùng số nghịch thế và cùng dấu. Khi $\sigma$ chạy qua mọi hoán vị thì $\tau$ cũng vậy. Tổng cho $A^{\mathsf T}$ chính là tổng cho $A$.
+:::
+
+::: lean prop:det-transpose
 :::
 
 Vậy mọi khẳng định về hàng cũng đúng cho cột. Định thức tuyến tính theo từng cột, và bằng 0 khi có hai cột bằng nhau hoặc có một cột bằng không. Đổi chỗ hai cột làm định thức đổi dấu, còn cộng một bội của một cột vào cột khác không làm thay đổi gì. Diện tích ở @sec:volume không phân biệt các cạnh là hàng hay là cột.

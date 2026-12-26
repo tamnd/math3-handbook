@@ -32,6 +32,9 @@ A subgroup $H$ of a group is free with basis $B \subseteq H$ when the homomorphi
 Every subgroup of a free group is free.
 :::
 
+::: lean thm:pres-nielsen-schreier
+:::
+
 Schreier proved the theorem in this generality [@schreier1927], and Nielsen had proved it earlier for finitely generated subgroups. We prove it for the subgroups of finite index in $F_k$, with an explicit basis.
 
 ::: proposition prop:pres-schreier-index (The Schreier index formula)

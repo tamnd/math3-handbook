@@ -1,7 +1,7 @@
 ---
 title: Hai định lý vượt ra ngoài cuốn sách này
 source: content/A3-groups/10-solvable-nilpotent/06-solv-outlook.md
-source_hash: "58a916e9"
+source_hash: "912073ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một nhóm đơn giải được là nhóm cyclic cấp nguyên tố.
 
 ::: proof
 Cho $G$ là đơn và giải được. Nếu $G' = G$, thì $G^{(i)} = G$ với mọi $i$, và $G \neq \{e\}$, trái với @prop:solv-derived-criterion. Vậy $G'$ là một nhóm con chuẩn tắc khác $G$, và tính đơn cho $G' = \{e\}$. Khi đó $G$ là abel, và một nhóm đơn abel là nhóm cyclic cấp nguyên tố (@sec:alt-simplicity).
+:::
+
+::: lean lem:solv-simple
 :::
 
 Vậy để chỉ ra rằng các nhóm có một cấp nào đó là giải được, bạn cần biết rằng không có nhóm đơn không abel nào có cấp chia hết cấp đó. Theo @prop:solv-composition, một nhóm hữu hạn giải được khi và chỉ khi không nhân tử hợp thành nào của nó là một nhóm đơn không abel.

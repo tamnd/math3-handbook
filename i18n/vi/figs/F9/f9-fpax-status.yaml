@@ -1,0 +1,17 @@
+# The labels of figs/F9/f9-fpax-status.py in Vietnamese.
+'theorem': 'định lý'
+'chapter': 'chương'
+'Isabelle/ZF': 'Isabelle/ZF'
+'Lean 3': 'Lean 3'
+'Lean 4': 'Lean 4'
+'AC by the class L': 'tiên đề chọn qua lớp L'
+'GCH holds in L': 'GCH đúng trong L'
+'the forcing theorem or its Boolean form': 'định lý forcing hoặc dạng Boole của nó'
+'a model without CH': 'một mô hình không có CH'
+'ZFC proves neither CH nor its negation': 'ZFC không chứng minh và không bác bỏ CH'
+'Easton''s theorem': 'định lý Easton'
+'a model of Martin''s axiom': 'một mô hình của tiên đề Martin'
+'a measurable cardinal gives V ≠ L': 'có một bản số đo được thì V ≠ L'
+'Borel games are determined': 'trò chơi Borel là trò chơi xác định'
+alt:
+  f9-fpax-status: "Một bảng với chín định lý của cuốn này và ba hệ thống, Isabelle/ZF, Lean 3 và Lean 4. Tiên đề chọn qua lớp L, Chương 3: đã công bố trong Isabelle/ZF, có lời công bố của tác giả một kho mã trong Lean 4. GCH đúng trong L, Chương 3: không tìm thấy chứng minh nào. Định lý forcing hoặc dạng Boole của nó, Chương 5, và một mô hình không có CH, Chương 6: đã công bố trong Isabelle/ZF và trong Lean 3, có lời công bố của tác giả một kho mã trong Lean 4. ZFC không chứng minh và không bác bỏ CH, Chương 6: đã công bố trong Lean 3, có lời công bố của tác giả một kho mã trong Lean 4. Định lý Easton, Chương 8, một mô hình của tiên đề Martin, Chương 9, và định lý nói rằng nếu có một bản số đo được thì V khác L, Chương 10: không tìm thấy chứng minh nào. Trò chơi Borel là trò chơi xác định, Chương 11: đã công bố trong Lean 4."

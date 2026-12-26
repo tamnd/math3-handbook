@@ -1,7 +1,7 @@
 ---
 title: Cực trị địa phương và quy tắc Fermat
 source: content/N1-calculus/08-mean-value/01-mvt-fermat.md
-source_hash: "9e1b2282"
+source_hash: "d70a541c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Từ một tấm bìa hình vuông cạnh 12 centimét, cắt ở mỗi góc m�
 Cho $f : D \to \mathbb{R}$ và $c \in D$. Hàm $f$ đạt **cực đại địa phương** tại $c$ khi có một $\delta > 0$ sao cho $f(x) \le f(c)$ với mọi $x \in D$ thỏa mãn $|x - c| < \delta$.
 :::
 
+::: lean def:local-maximum
+:::
+
 ::: definition def:local-minimum (Cực tiểu địa phương)
 Cho $f : D \to \mathbb{R}$ và $c \in D$. Hàm $f$ đạt **cực tiểu địa phương** tại $c$ khi có một $\delta > 0$ sao cho $f(x) \ge f(c)$ với mọi $x \in D$ thỏa mãn $|x - c| < \delta$.
+:::
+
+::: lean def:local-minimum
 :::
 
 Một cực trị địa phương là một cực đại địa phương hoặc một cực tiểu địa phương. Giá trị lớn nhất theo nghĩa của @def:int-extremum là một cực đại địa phương với mọi $\delta$; ta cũng gọi nó là cực đại toàn cục. Một cực đại địa phương không nhất thiết là cực đại toàn cục, như @fig:mvt-fermat-rule cho thấy.

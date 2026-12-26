@@ -8,16 +8,25 @@ The identity $x^2 + y^2 = (x + yi)(x - yi)$ turns a sum of two squares into a pr
 A Gaussian integer is a complex number $\alpha = a + bi$ with $a, b \in \mathbb{Z}$. The set of them is $\mathbb{Z}[i]$.
 :::
 
+::: lean def:sqs-gaussian-integer
+:::
+
 Each $\alpha \in \mathbb{Z}[i]$ is a **Gaussian integer**. Sums, differences and products of Gaussian integers are Gaussian integers. Divisibility is defined as in $\mathbb{Z}$: $\beta \mid \alpha$ if $\alpha = \kappa \beta$ for some $\kappa \in \mathbb{Z}[i]$.
 
 ::: definition def:sqs-norm (Norm)
 The norm of $\alpha = a + bi$ is $N(\alpha) = \alpha \bar\alpha = a^2 + b^2$, where $\bar\alpha = a - bi$.
 :::
 
+::: lean def:sqs-norm
+:::
+
 So $N(\alpha) = |\alpha|^2$ is the **norm of a Gaussian integer** $\alpha$. It is a nonnegative integer, zero only for $\alpha = 0$, and $N(\alpha \beta) = N(\alpha) N(\beta)$, which is @prop:sqs-brahmagupta again. If $\beta \mid \alpha$, then $N(\beta) \mid N(\alpha)$ in $\mathbb{Z}$. A unit is a divisor of 1. Its norm divides 1, so the units are $\pm 1$ and $\pm i$. Two Gaussian integers are associates if one is a unit times the other.
 
 ::: definition def:sqs-gaussian-prime (Gaussian prime)
 A Gaussian integer $\pi$ is prime if it is not 0 and not a unit, and each of its divisors is a unit or an associate of $\pi$.
+:::
+
+::: lean def:sqs-gaussian-prime
 :::
 
 Such a $\pi$ is a **Gaussian prime**. If $N(\pi)$ is a prime of $\mathbb{Z}$, then $\pi$ is a Gaussian prime, since a divisor has norm 1 or $N(\pi)$, and a divisor $\beta$ of norm $N(\pi)$ gives $\pi = \kappa \beta$ with $N(\kappa) = 1$. So $1 + i$, $2 + i$ and $3 + 2i$ are Gaussian primes, while $5 = (2 + i)(2 - i)$ is not.

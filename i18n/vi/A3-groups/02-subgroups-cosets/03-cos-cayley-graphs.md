@@ -1,7 +1,7 @@
 ---
 title: Đồ thị Cayley
 source: content/A3-groups/02-subgroups-cosets/03-cos-cayley-graphs.md
-source_hash: "1b471474"
+source_hash: "87503903"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một bảng Cayley liệt kê cả $n^2$ tích của một nhóm, và với $n 
 Cho $G$ là một nhóm và $S$ là một tập con của $G$. **Đồ thị Cayley** của $G$ ứng với $S$ có một đỉnh cho mỗi phần tử của $G$, và một mũi tên từ $x$ tới $xs$, mang nhãn $s$, cho mỗi $x$ thuộc $G$ và mỗi $s$ thuộc $S$.
 :::
 
+::: lean def:cos-cayley-graph
+:::
+
 Ta cho mỗi phần tử sinh một màu hoặc một kiểu nét riêng. Khi $s^2 = e$, mũi tên từ $x$ tới $xs$ và mũi tên từ $xs$ quay về $xs \cdot s = x$ đi thành cặp, và ta vẽ cặp đó thành một đoạn thẳng không có đầu mũi tên. Một đường đi từ $x$ theo các mũi tên mang nhãn $s_1, \dots, s_k$, và có thể đi ngược một mũi tên mang nhãn $s_i$ để dùng $s_i^{-1}$, sẽ kết thúc tại $x s_1^{\pm 1} \cdots s_k^{\pm 1}$. Vậy @prop:cos-words cho sự kiện đầu tiên về các đồ thị này.
 
 ::: proposition prop:cos-cayley-connected (Phần tử sinh và đồ thị liên thông)
@@ -22,6 +25,9 @@ Ta cho mỗi phần tử sinh một màu hoặc một kiểu nét riêng. Khi $s
 
 ::: proof
 Các đỉnh được nối với $e$ bởi một đường đi là các từ theo $S$, nên chúng tạo thành $\langle S \rangle$ theo @prop:cos-words. Nếu $\langle S \rangle = G$ thì mọi đỉnh được nối với $e$, và vì vậy hai đỉnh bất kỳ được nối với nhau qua $e$. Nếu đồ thị liên thông thì mọi phần tử được nối với $e$, nên $\langle S \rangle = G$.
+:::
+
+::: lean prop:cos-cayley-connected
 :::
 
 Đồ thị trông như nhau khi nhìn từ mọi đỉnh. Phép nhân bên trái với một phần tử $g$ đưa đỉnh $x$ tới $gx$ và đưa mũi tên từ $x$ tới $xs$ thành mũi tên từ $gx$ tới $gxs$, với cùng nhãn. Vậy mỗi $g$ biến toàn bộ đồ thị thành chính nó, giữ nguyên các nhãn, và nó đưa $e$ tới $g$.
@@ -56,6 +62,9 @@ Các quaternion của Hamilton cho một nhóm cấp 8 không phải là $D_4$.
 **Nhóm quaternion** $Q_8$ là tập $\{1, -1, i, -i, j, -j, k, -k\}$ với phép nhân cho bởi các quy tắc
 $$ i^2 = j^2 = k^2 = -1, \qquad ij = k, \quad jk = i, \quad ki = j, \qquad ji = -k, \quad kj = -i, \quad ik = -j , $$ {#eq:cos-quaternion-rules}
 trong đó $1$ là phần tử đơn vị, $-1$ giao hoán với mọi phần tử, $(-1)^2 = 1$, và $-x$ có nghĩa là $(-1)x$.
+:::
+
+::: lean def:cos-quaternion
 :::
 
 Từ các quy tắc này, không rõ phép nhân có tính kết hợp hay không. Một mô hình giải quyết điều đó. Lấy các ma trận $2 \times 2$ với các phần tử phức

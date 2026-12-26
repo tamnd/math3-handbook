@@ -10,6 +10,9 @@ Modulo 10, the number 3 has a partner: $3 \cdot 7 = 21 \equiv 1$. Multiplication
 Let $n \geq 2$. An integer $x$ is an inverse of $a$ modulo $n$ if $ax \equiv 1 \pmod{n}$. We call such an $x$ a **modular inverse** of $a$.
 :::
 
+::: lean def:pc-inverse
+:::
+
 ::: proposition prop:inverse-mod-n (Inverses modulo n)
 Let $n \geq 2$. An integer $a$ has an inverse modulo $n$ if and only if $\gcd(a, n) = 1$. The inverse is unique modulo $n$: if $ax \equiv 1$ and $ay \equiv 1$, then $x \equiv y \pmod{n}$.
 :::
@@ -43,12 +46,18 @@ If $\gcd(a, n) = 1$ and $ab \equiv ac \pmod{n}$, then $b \equiv c \pmod{n}$.
 Let $x$ be an inverse of $a$ (@prop:inverse-mod-n). Multiply both sides by $x$: $b \equiv (xa)b = x(ab) \equiv x(ac) = (xa)c \equiv c \pmod{n}$.
 :::
 
+::: lean cor:pc-cancel
+:::
+
 ## Fermat's little theorem
 
 Look at the powers of 3 modulo 7 again: $3^6 \equiv 1$. Try 2: $2^6 = 64 = 9 \cdot 7 + 1$, so $2^6 \equiv 1$ too. Try 5: $5^2 = 25 \equiv 4$, $5^3 \equiv 20 \equiv 6$, and $5^6 \equiv 6^2 = 36 \equiv 1$. In 1640 Pierre de Fermat saw that this is a law.
 
 ::: theorem thm:fermat-little (Fermat's little theorem)
 Let $p$ be a prime, and let $a$ be an integer with $p \nmid a$. Then $a^{p-1} \equiv 1 \pmod{p}$.
+:::
+
+::: lean thm:fermat-little
 :::
 
 The proof rests on one observation, which @fig:multiplication-mod-7 shows for $p = 7$. Each row of the multiplication table modulo 7 holds the numbers $1, 2, \dots, 6$, each once, in a new order.
@@ -81,6 +90,9 @@ Fermat's theorem needs a prime modulus. Leonhard Euler found the form for any $n
 For $n \geq 1$, let $\varphi(n)$ be the number of integers $k$ with $1 \leq k \leq n$ and $\gcd(k, n) = 1$. This is **Euler's phi function**.
 :::
 
+::: lean def:euler-phi
+:::
+
 For example $\varphi(10) = 4$, counting 1, 3, 7 and 9, and $\varphi(12) = 4$, counting 1, 5, 7 and 11. For a prime $p$, each of $1, \dots, p - 1$ is coprime to $p$, so $\varphi(p) = p - 1$. By @prop:inverse-mod-n, $\varphi(n)$ is the number of classes modulo $n$ that have an inverse.
 
 ::: proposition prop:euler-theorem (Euler's theorem)
@@ -91,6 +103,9 @@ Let $n \geq 2$ and $\gcd(a, n) = 1$. Then $a^{\varphi(n)} \equiv 1 \pmod{n}$.
 Repeat the proof of Fermat's theorem with fewer numbers. Let $r_1, \dots, r_m$, with $m = \varphi(n)$, be the numbers from 1 to $n$ that are coprime to $n$. The numbers $ar_1, \dots, ar_m$ are coprime to $n$ too (@thm:euclid-lemma). No two of them are congruent, by @cor:pc-cancel. So their remainders are $r_1, \dots, r_m$ in some order, and
 $$ a^m \cdot r_1 \cdots r_m \equiv r_1 \cdots r_m \pmod{n} . $$
 The product $r_1 \cdots r_m$ is coprime to $n$, so we can cancel it, and $a^m \equiv 1$ remains.
+:::
+
+::: lean prop:euler-theorem
 :::
 
 This is **Euler's theorem**. For $n = p$ prime it is Fermat's theorem. For $n = 10$ it says that $a^4 \equiv 1 \pmod{10}$ when $a$ is odd and not a multiple of 5. That is why the last digit of $7^{100}$ in @ex:pc-last-digit is 1. Now @pit:pc-no-division makes sense: when $\gcd(a, n) = 1$, exponents of $a$ can be reduced modulo $\varphi(n)$, not modulo $n$.
@@ -106,6 +121,9 @@ Euler's theorem does not help when the exponent is smaller than $\varphi(n)$, or
 4. | if $k$ is odd, replace $r$ with $rs \bmod n$
 5. | replace $s$ with $s^2 \bmod n$, and $k$ with $\lfloor k/2 \rfloor$
 6. return $r$, which is $a^k \bmod n$
+:::
+
+::: lean alg:modpow
 :::
 
 At each step $r \cdot s^k \bmod n$ stays the same, and at the end $k = 0$, so $r$ is the answer. The loop runs once for each binary digit of $k$, so a 600-digit exponent needs about 2000 steps, not $10^{600}$. In Go the products can exceed 64 bits, so the program uses a 128-bit product for each step.

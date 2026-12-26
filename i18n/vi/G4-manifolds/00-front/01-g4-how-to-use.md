@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G4-manifolds/00-front/01-g4-how-to-use.md
-source_hash: "4620674a"
+source_hash: "0eb36216"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Mỗi chương có cùng các phần.
 8. Ghi chú, tóm tắt và bài tập. Phần ghi chú kể lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có khung nào chứa mã Lean. Thư viện Lean Mathlib có đa tạp trơn, không gian tiếp xúc, nhóm Lie và đạo hàm ngoài trên các tập mở của một không gian vectơ, nên nhiều định nghĩa của cuốn sách này có một phiên bản hình thức. Mỗi chương có một bài tập bằng Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Cuốn F1, Chương 12 dạy cách đọc Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Thư viện Lean Mathlib có đa tạp trơn, không gian tiếp xúc, nhóm Lie và đạo hàm ngoài trên các tập mở của một không gian vectơ, nên nhiều định nghĩa của cuốn sách này có một phiên bản hình thức. Mỗi chương có một bài tập bằng Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Cuốn F1, Chương 12 dạy cách đọc Lean.
 
 ## Cách đọc
 

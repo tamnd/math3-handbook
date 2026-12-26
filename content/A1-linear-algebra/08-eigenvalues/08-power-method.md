@@ -18,6 +18,9 @@ $$ R(\mathbf{x}) = \frac{\mathbf{x} \cdot A\mathbf{x}}{\mathbf{x} \cdot \mathbf{
 If $A\mathbf{x} = \lambda\mathbf{x}$, then $R(\mathbf{x}) = \lambda(\mathbf{x} \cdot \mathbf{x})/(\mathbf{x} \cdot \mathbf{x}) = \lambda$. Also $R(c\mathbf{x}) = R(\mathbf{x})$ for each number $c \neq 0$.
 :::
 
+::: lean def:eig-rayleigh
+:::
+
 Chapter 12 studies the quotient $R$ for symmetric matrices (@def:rayleigh-quotient), where it has more structure.
 
 ::: algorithm alg:power-method (Power method)

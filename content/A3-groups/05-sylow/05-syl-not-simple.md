@@ -18,6 +18,9 @@ By @thm:syl-third, $n_q$ divides $p$ and $n_q \equiv 1 \pmod q$. Since $1 < p < 
 The element $c = xyx^{-1}y^{-1}$ lies in $Q$, since $c = (xyx^{-1}) y^{-1}$ and $Q$ is normal. It lies in $P$, since $c = x (yx^{-1}y^{-1})$ and $P$ is normal. So $c = e$, and $xy = yx$. Then $(xy)^j = x^j y^j$ for every $j$. The order of $xy$ divides $pq$. If $(xy)^p = e$, then $y^p = x^{-p} = e$, so $q$ divides $p$, which is false. If $(xy)^q = e$, then $x^q = y^{-q} = e$, so $p$ divides $q$, which is false. And $xy \neq e$, since $x \notin Q$. So $xy$ has order $pq$, and $G = \langle xy \rangle$.
 :::
 
+::: lean prop:syl-order-pq-cyclic
+:::
+
 So every group of order $15 = 3 \cdot 5$, $33 = 3 \cdot 11$ or $35 = 5 \cdot 7$ is cyclic. The condition $p \nmid q - 1$ is needed. For $6 = 2 \cdot 3$ we have $2 \mid 2$, and $S_3$ is not cyclic. For $21 = 3 \cdot 7$ we have $3 \mid 6$, and Chapter 7 builds a group of order 21 that is not abelian. In every group of order $pq$ with $p < q$ the first step of the proof still works: $n_q = 1$, so the group is not simple.
 
 ## Counting elements

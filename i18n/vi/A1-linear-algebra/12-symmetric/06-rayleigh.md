@@ -1,7 +1,7 @@
 ---
 title: Thương Rayleigh và phương pháp Jacobi
 source: content/A1-linear-algebra/12-symmetric/06-rayleigh.md
-source_hash: "ea06b9a1"
+source_hash: "65633ff0"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Năng lượng $\mathbf{x}^{\mathsf T}A\mathbf{x}$ tăng theo độ dài của $
 ::: definition def:rayleigh-quotient (Thương Rayleigh)
 **Thương Rayleigh** của ma trận đối xứng $A$ tại vectơ $\mathbf{x} \neq \mathbf{0}$ là
 $$ R(\mathbf{x}) = \frac{\mathbf{x}^{\mathsf T}A\mathbf{x}}{\mathbf{x}^{\mathsf T}\mathbf{x}} . $$
+:::
+
+::: lean def:rayleigh-quotient
 :::
 
 Tại một vectơ riêng, $A\mathbf{q} = \lambda\mathbf{q}$ cho $R(\mathbf{q}) = \lambda\,\mathbf{q}^{\mathsf T}\mathbf{q}/\mathbf{q}^{\mathsf T}\mathbf{q} = \lambda$. Ở giữa các vectơ riêng, $R$ nhận các giá trị nằm giữa các trị riêng.

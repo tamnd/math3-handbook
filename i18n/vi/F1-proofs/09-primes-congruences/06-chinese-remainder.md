@@ -1,7 +1,7 @@
 ---
 title: Định lý phần dư Trung Hoa
 source: content/F1-proofs/09-primes-congruences/06-chinese-remainder.md
-source_hash: "30bbfb64"
+source_hash: "19852ef7"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Cho $n_1, \dots, n_k \geq 1$ đôi một nguyên tố cùng nhau, nghĩa là $\g
 Quy nạp theo $k$. Trường hợp $k = 1$ là hiển nhiên. Với $k \geq 2$, giả thiết quy nạp cho một nghiệm $y$ của $k - 1$ đồng dư đầu tiên, duy nhất theo môđun $N = n_1 \cdots n_{k-1}$. Vậy $x$ là nghiệm của cả $k$ đồng dư khi và chỉ khi $x \equiv y \pmod{N}$ và $x \equiv a_k \pmod{n_k}$. Mỗi thừa số nguyên tố của $N$ chia hết một $n_i$ nào đó với $i < k$, nên nó không chia hết $n_k$. Do đó $\gcd(N, n_k) = 1$, và @thm:chinese-remainder cho một nghiệm, duy nhất theo môđun $N n_k$.
 :::
 
+::: lean cor:pc-crt-many
+:::
+
 ::: example ex:pc-sunzi (Bài toán của Sunzi)
 Sunzi hỏi một số chia cho 3 dư 2, chia cho 5 dư 3, và chia cho 7 dư 2. Hai điều kiện đầu cho $x \equiv 8 \pmod{15}$, như trong bài toán quả trứng. Bây giờ thử $8, 23, 38, \dots$ theo môđun 7: $8 \equiv 1$ và $23 \equiv 2$. Vậy $x \equiv 23 \pmod{105}$, và 23 là đáp số mà Sunzi đưa ra.
 :::
@@ -76,6 +79,9 @@ Nếu $\gcd(m, n) = 1$ thì $\varphi(mn) = \varphi(m) \varphi(n)$.
 
 ::: proof
 Gửi mỗi $x$ với $0 \leq x < mn$ tới cặp $(x \bmod m, x \bmod n)$. Theo @thm:chinese-remainder, đây là một song ánh lên tập các cặp $(r, s)$ với $0 \leq r < m$ và $0 \leq s < n$. Một số $x$ nguyên tố cùng nhau với $mn$ khi và chỉ khi nó nguyên tố cùng nhau với $m$ và với $n$, vì một số nguyên tố chia hết $mn$ khi và chỉ khi nó chia hết $m$ hoặc $n$ (@thm:euclid-lemma). Ngoài ra $\gcd(x, m) = \gcd(x \bmod m, m)$ (@lem:gcd-step). Vậy song ánh gửi các $x$ nguyên tố cùng nhau với $mn$ đúng lên các cặp có $r$ nguyên tố cùng nhau với $m$ và $s$ nguyên tố cùng nhau với $n$. Có $\varphi(m) \varphi(n)$ cặp như vậy.
+:::
+
+::: lean prop:pc-phi-multiplicative
 :::
 
 Với một lũy thừa của số nguyên tố $p^k$, các số từ 1 đến $p^k$ không nguyên tố cùng nhau với $p^k$ là các bội của $p$, và có $p^{k-1}$ số như vậy. Vậy $\varphi(p^k) = p^k - p^{k-1}$. Nhờ mệnh đề trên, bạn tính được $\varphi(n)$ từ phân tích ra thừa số nguyên tố của $n$. Chẳng hạn, $\varphi(100) = \varphi(4) \varphi(25) = 2 \cdot 20 = 40$. Với hai số nguyên tố khác nhau $p$ và $q$,

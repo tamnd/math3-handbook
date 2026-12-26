@@ -16,9 +16,15 @@ When there is no solution we can still ask for an $\mathbf{x}$ that makes $A\mat
 Let $A$ be an $m \times n$ matrix, $\mathbf{b}$ a vector of $\mathbb{R}^m$ and $\mathbf{x}$ a vector of $\mathbb{R}^n$. The **residual** of $\mathbf{x}$ is the vector $\mathbf{r} = \mathbf{b} - A\mathbf{x}$ of $\mathbb{R}^m$.
 :::
 
+::: lean def:residual
+:::
+
 ::: definition def:least-squares-solution (Least squares solution)
 A vector $\hat{\mathbf{x}}$ of $\mathbb{R}^n$ is a **least squares solution** of $A\mathbf{x} = \mathbf{b}$ when its residual is as short as possible:
 $$ \lVert \mathbf{b} - A\hat{\mathbf{x}} \rVert \le \lVert \mathbf{b} - A\mathbf{x} \rVert \qquad\text{for every } \mathbf{x} \text{ in } \mathbb{R}^n . $$
+:::
+
+::: lean def:least-squares-solution
 :::
 
 The name comes from the square of the length. Entry $i$ of the residual is the error $r_i = b_i - (A\mathbf{x})_i$ of equation $i$, and $\lVert \mathbf{r} \rVert^2 = r_1^2 + \dots + r_m^2$. So a least squares solution makes the sum of the squares of the errors least. The length and its square are least at the same $\mathbf{x}$.

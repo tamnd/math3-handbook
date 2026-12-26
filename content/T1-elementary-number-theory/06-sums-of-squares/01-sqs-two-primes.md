@@ -47,6 +47,9 @@ $$
 while $0 < x^2 + y^2 < 2p$. The only multiple of $p$ in this range is $p$, so $p = x^2 + y^2$.
 :::
 
+::: lean thm:sqs-two-squares-prime
+:::
+
 This result is the **two-square theorem**, or Fermat's two-square theorem. For $p = 13$, we take $a = 5$, since $5^2 = 25 \equiv -1$. The box of @fig:sqs-thue-box gives $x = 3$, $y = 2$, and indeed $13 = 3^2 + 2^2$.
 
 The proof finds $x$ and $y$ by a search over about $p$ pairs, which is slow for large $p$. @sec:sqs-gaussian gives a fast method. Fermat's uniqueness claim also holds: apart from order and signs, $p = x^2 + y^2$ in only one way (@exr:sqs-uniqueness).

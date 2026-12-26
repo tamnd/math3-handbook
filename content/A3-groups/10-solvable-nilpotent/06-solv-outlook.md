@@ -16,6 +16,9 @@ A solvable simple group is cyclic of prime order.
 Let $G$ be simple and solvable. If $G' = G$, then $G^{(i)} = G$ for all $i$, and $G \neq \{e\}$, against @prop:solv-derived-criterion. So $G'$ is a normal subgroup other than $G$, and simplicity gives $G' = \{e\}$. Then $G$ is abelian, and an abelian simple group is cyclic of prime order (@sec:alt-simplicity).
 :::
 
+::: lean lem:solv-simple
+:::
+
 So to show that a group of some order is solvable, you need to know that no nonabelian simple group has an order that divides it. By @prop:solv-composition, a finite group is solvable exactly when none of its composition factors is a nonabelian simple group.
 
 ## Burnside's theorem

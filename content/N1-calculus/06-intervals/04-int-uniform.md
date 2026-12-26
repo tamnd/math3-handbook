@@ -17,6 +17,9 @@ A function $f : D \to \mathbb{R}$ is **uniformly continuous** on $D$ when for ea
 $$ |f(x) - f(y)| < \varepsilon \quad\text{for all } x, y \in D \text{ with } |x - y| < \delta . $$
 :::
 
+::: lean def:uniformly-continuous
+:::
+
 A uniformly continuous function is continuous at each point: put $y = a$. The first examples come from bounds of the form $|f(x) - f(y)| \le K|x - y|$, as in @exr:cont-lipschitz; then $\delta = \varepsilon/K$ works.
 
 ::: example ex:int-uniform (Uniformly continuous functions)
@@ -51,6 +54,9 @@ Let $f$ be continuous on $[a, b]$. Then $f$ is uniformly continuous on $[a, b]$.
 
 ::: proof
 Suppose not. By @prop:int-not-uniform there are an $\varepsilon > 0$ and sequences $(x_n)$, $(y_n)$ in $[a, b]$ with $x_n - y_n \to 0$ and $|f(x_n) - f(y_n)| \ge \varepsilon$. By @thm:bolzano-weierstrass a subsequence $(x_{n_k})$ has a limit $c$, and $c \in [a, b]$ by @prop:limit-preserves-le. Then $y_{n_k} = x_{n_k} - (x_{n_k} - y_{n_k}) \to c - 0 = c$. By @cor:cont-sequential both $f(x_{n_k})$ and $f(y_{n_k})$ tend to $f(c)$, so their difference tends to 0. This contradicts $|f(x_{n_k}) - f(y_{n_k})| \ge \varepsilon$.
+:::
+
+::: lean thm:heine-cantor
 :::
 
 For example, $\sqrt x$ is uniformly continuous on $[0, 1]$, although the $\delta = \varepsilon\sqrt a$ of @ex:cont-sqrt suggests the opposite. That $\delta$ was one choice, not the largest one; near 0 the choice $\delta = \varepsilon^2$ works for all points (@exr:int-sqrt-uniform). The theorem gives no formula for $\delta$, but it gives a guarantee. If $f$ is continuous on $[a, b]$ and a table of values on a grid of step $\delta$ is given, then each value of $f$ is within $\varepsilon$ of the value at the nearest grid point. Chapter 10 uses this guarantee to prove that continuous functions have integrals.

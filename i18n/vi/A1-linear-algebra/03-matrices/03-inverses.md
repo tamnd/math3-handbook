@@ -1,7 +1,7 @@
 ---
 title: Ma trận nghịch đảo
 source: content/A1-linear-algebra/03-matrices/03-inverses.md
-source_hash: "45134f73"
+source_hash: "e12739e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép quay góc $90^\circ$ xoay mặt phẳng một phần tư vòng. Phép quay
 Cho $A$ là ma trận cỡ $n \times n$. Một ma trận $B$ cỡ $n \times n$ là một **nghịch đảo** của $A$ khi
 $$ AB = I \quad \text{và} \quad BA = I . $$
 Nếu $A$ có nghịch đảo thì $A$ là [khả nghịch]{.idx}, và ta viết nghịch đảo là $A^{-1}$. Một ma trận vuông không có nghịch đảo là ma trận [suy biến]{.idx}.
+:::
+
+::: lean def:inverse-matrix
 :::
 
 Một ma trận có nhiều nhất một nghịch đảo. Nếu $B$ và $C$ đều là nghịch đảo của $A$ thì
@@ -66,6 +69,9 @@ $$ (AB)^{-1} = B^{-1} A^{-1} . $$
 
 ::: proof
 Theo @prop:product-rules, $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AIA^{-1} = AA^{-1} = I$. Theo @thm:one-sided-inverse, chỉ một tích này là đủ.
+:::
+
+::: lean prop:inverse-product
 :::
 
 Thứ tự bị đảo ngược, giống như đi tất và giày: bạn đi tất trước, đi giày sau, và khi cởi thì cởi giày trước. Để hoàn tác $B$ rồi $A$, hãy hoàn tác $A$ trước và $B$ sau.

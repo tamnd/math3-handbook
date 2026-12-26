@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức trung tâm
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/03-cheb-central.md
-source_hash: "e19c3037"
+source_hash: "5fbb5b31"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$
 
 ::: proof
 Theo định lý nhị thức (@thm:binomial-theorem), $2n + 1$ số $\binom{2n}{k}$ có tổng bằng $(1 + 1)^{2n} = 4^n$. Tất cả chúng đều dương, nên $\binom{2n}{n} < 4^n$. Với cận dưới, gộp hai số hạng ở hai đầu $\binom{2n}{0} + \binom{2n}{2n} = 2$ thành một số hạng. Còn lại $2n$ số hạng có tổng $4^n$, và số hạng lớn nhất trong chúng ít nhất bằng trung bình $4^n/(2n)$ của chúng. Số hạng lớn nhất là $\binom{2n}{n}$, vì $\binom{2n}{k + 1}/\binom{2n}{k} = (2n - k)/(k + 1) \geq 1$ với $k < n$. Nó cũng ít nhất bằng 2.
+:::
+
+::: lean prop:cheb-central-bounds
 :::
 
 Vậy $\log \binom{2n}{n}$ nằm giữa $n \log 4 - \log 2n$ và $n \log 4$. Với $n = 30$, các cận là $1.9 \cdot 10^{16}$ và $1.2 \cdot 10^{18}$, và $\binom{60}{30} = 118264581564861424$ nằm giữa chúng.

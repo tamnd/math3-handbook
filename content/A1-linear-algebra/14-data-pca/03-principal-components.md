@@ -38,10 +38,16 @@ At $\mathbf{w} = \mathbf{w}_k$ the vector $\mathbf{y}$ is $\mathbf{e}_k$, and th
 Let $S$ be the covariance matrix of a data matrix, with the eigenvalues $\lambda_1 \ge \dots \ge \lambda_d$ and orthonormal eigenvectors $\mathbf{w}_1, \dots, \mathbf{w}_d$. The vector $\mathbf{w}_k$ is the **principal direction** number $k$ of the data, and $\lambda_k$ is the variance along it.
 :::
 
+::: lean def:principal-direction
+:::
+
 Many books call $\mathbf{w}_k$ the $k$-th principal component. Others give this name to the new feature of the next definition; we avoid the name for this reason. When the eigenvalues are distinct, each $\mathbf{w}_k$ is unique up to its sign. When two eigenvalues are equal, any orthonormal basis of their eigenspace serves, and the directions are not unique.
 
 ::: definition def:principal-score (Scores)
 Let $\mathbf{w}_1, \dots, \mathbf{w}_d$ be the principal directions of a data matrix $X$ with the mean $\mathbf{m}$. The **score** of sample $i$ on direction $k$ is $z_{ik} = (\mathbf{x}_i - \mathbf{m}) \cdot \mathbf{w}_k$. The vector of the scores on direction $k$ is $\mathbf{z}_k = X_c\mathbf{w}_k$, and the matrix of all the scores is $Z = X_cW$.
+:::
+
+::: lean def:principal-score
 :::
 
 The scores are the coordinates of the centred points in the orthonormal basis $\mathbf{w}_1, \dots, \mathbf{w}_d$. Since $W$ is orthogonal, $X_c = ZW^{\mathsf T}$, and each centred point is $\mathbf{x}_i - \mathbf{m} = z_{i1}\mathbf{w}_1 + \dots + z_{id}\mathbf{w}_d$. The new axes have one more property: the scores on two different axes have covariance 0. Indeed, the score columns add up to 0, and their covariance matrix is
@@ -66,6 +72,9 @@ Since $W$ is orthogonal, $\operatorname{tr}\Lambda = \operatorname{tr}(W^{\maths
 
 ::: definition def:explained-variance (Explained variance)
 Let $\lambda_1 \ge \dots \ge \lambda_d$ be the eigenvalues of the covariance matrix $S$, with $\operatorname{tr} S > 0$. The **explained variance** of direction $k$ is $\lambda_k$, and its share of the total is $\lambda_k/(\lambda_1 + \dots + \lambda_d)$. The first $k$ directions explain the share $(\lambda_1 + \dots + \lambda_k)/\operatorname{tr} S$.
+:::
+
+::: lean def:explained-variance
 :::
 
 For the five points the first direction explains $9/10 = 90\%$ of the total variance. If you replace each point by its projection onto the line of $\mathbf{w}_1$, you keep one number for each point in place of two, and you keep 90% of the variance. Data in many dimensions often behave in the same way: a few directions explain most of the variance, and the scores on these directions are a short summary of each sample. A common rule keeps the smallest $k$ whose share reaches a set level, such as 90% or 95%. Another rule draws the shares against $k$ and stops where the curve becomes flat. @sec:iris applies both.

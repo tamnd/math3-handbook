@@ -10,6 +10,9 @@ A semidirect product has a normal subgroup $N$ and a complement $H \cong G/N$. E
 Let $N$ and $Q$ be groups. An **extension** of $N$ by $Q$ is a group $G$ with a normal subgroup $N'$ such that $N' \cong N$ and $G/N' \cong Q$. The extension is a **split extension** when $N'$ has a complement in $G$.
 :::
 
+::: lean def:sdp-split
+:::
+
 Some books put $N$ and $Q$ in the other order, and speak of an extension of $Q$ by $N$. By @thm:sdp-internal-semidirect, the split extensions of $N$ by $Q$ are the semidirect products $N \rtimes_\varphi Q$. Conversely each $N \rtimes_\varphi Q$ is a split extension, by @thm:sdp-semidirect-group. So a split extension is fixed by the homomorphism $\varphi \colon Q \to \operatorname{Aut}(N)$, and @sec:sdp-classify tells us when two of them give the same group.
 
 ::: example ex:sdp-extensions (Extensions of small groups)
@@ -29,6 +32,9 @@ Every subgroup of $Q_8$ other than $\{1\}$ contains $-1$. So $Q_8$ is not a semi
 The only element of order 2 in $Q_8$ is $-1$: the elements $\pm i$, $\pm j$, $\pm k$ have square $-1$, so they have order 4. A subgroup other than $\{1\}$ has even order by Lagrange's theorem, so it has an element of order 2 by Cauchy's theorem (@thm:act-cauchy), and that element is $-1$. A semidirect product of $N$ and $H$ needs $N \cap H = \{1\}$. If $N \neq \{1\}$ and $H \neq \{1\}$, then $-1 \in N \cap H$, which is impossible.
 :::
 
+::: lean prop:sdp-q8-non-split
+:::
+
 @fig:sdp-q8-lattice compares the subgroups of $Q_8$ with those of $D_4$. In $D_4$ the subgroups $\langle r \rangle$ and $\langle s \rangle$ meet only in $\{e\}$, and $D_4 = \langle r \rangle \rtimes \langle s \rangle$. In $Q_8$ every chain of subgroups up from $\{1\}$ passes through $\langle -1 \rangle$, so no two subgroups meet only in $\{1\}$.
 
 ::: figure fig:sdp-q8-lattice {fig=a3-sdp-q8-lattice width=0.95}
@@ -45,6 +51,9 @@ One condition on the orders forces a split.
 
 ::: theorem thm:sdp-schur-zassenhaus (Schur-Zassenhaus theorem)
 Let $N$ be a normal subgroup of a finite group $G$ with $\gcd(|N|, [G : N]) = 1$. Then $N$ has a complement in $G$, so $G \cong N \rtimes_\varphi G/N$ for some $\varphi$.
+:::
+
+::: lean thm:sdp-schur-zassenhaus
 :::
 
 We do not prove the theorem in this book. @exr:sdp-schur-zassenhaus-abelian outlines a proof when $N$ is abelian. In the examples above the condition fails: $\{0, 2\}$ in $\mathbb{Z}/4$ and $\langle -1 \rangle$ in $Q_8$ have order 2 and index 2 or 4. The proof of @prop:sdp-order-pq found the complement of the normal subgroup of order $q$ by a Sylow subgroup, a case of the theorem with an easy proof. The same argument works for a normal Sylow subgroup whose index is a prime power (@exr:sdp-normal-sylow).

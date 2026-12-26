@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng quy nạp
 source: content/F1-proofs/07-induction/02-induction-proofs.md
-source_hash: "bee4c3cb"
+source_hash: "515e8eee"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$ 1 + r + \dots + r^k + r^{k+1} = \frac{r^{k+1} - 1}{r - 1} + r^{k+1} = \frac{r
 và đó là công thức với $k + 1$. Theo quy nạp, công thức đúng với mỗi $n \in \mathbb{N}$.
 :::
 
+::: lean prop:finite-geometric-sum
+:::
+
 Với $r = 2$, mệnh đề cho $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$. Với $r = \tfrac12$, nó cho $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$, số này nhỏ hơn 2 với mọi $n$, dù $n$ lớn đến đâu.
 
 ## Bất đẳng thức
@@ -78,6 +81,9 @@ Bước cơ sở. Với $n = 0$, cả hai vế đều bằng 1.
 Bước quy nạp. Cho $k \in \mathbb{N}$, và giả sử $(1 + x)^k \geq 1 + kx$. Vì $x \geq -1$, số $1 + x$ lớn hơn hoặc bằng 0, nên ta có thể nhân hai vế của giả thiết quy nạp với nó mà không đổi chiều bất đẳng thức:
 $$ (1 + x)^{k+1} = (1 + x)^k (1 + x) \geq (1 + kx)(1 + x) = 1 + (k + 1)x + kx^2 \geq 1 + (k + 1)x . $$
 Bước cuối dùng $kx^2 \geq 0$. Đây là khẳng định với $k + 1$.
+:::
+
+::: lean prop:bernoulli-inequality
 :::
 
 Chứng minh dùng giả thiết $x \geq -1$ ở một chỗ, để nhân một bất đẳng thức với $1 + x$. Không có giả thiết này, mệnh đề có thể sai: với $x = -3$ và $n = 5$, vế trái bằng $(-2)^5 = -32$ và vế phải bằng $1 - 15 = -14$.
@@ -108,6 +114,9 @@ Ta dùng quy nạp theo $n$. Gọi $P(n)$ là mệnh đề “với mỗi ô vu�
 Bước cơ sở. Một bàn cờ 2 nhân 2 thiếu một ô vuông là một L-tromino.
 
 Bước quy nạp. Cho $k \geq 1$, và giả sử $P(k)$. Lấy một bàn cờ $2^{k+1}$ nhân $2^{k+1}$ ô vuông đã bỏ đi một ô. Cắt bàn cờ thành bốn phần tư, mỗi phần $2^k$ nhân $2^k$ ô vuông. Ô bị bỏ đi nằm trong một phần tư. Đặt một tromino ở tâm bàn cờ sao cho nó phủ một ô vuông của mỗi phần tư trong ba phần tư còn lại, đó là ô ở góc sát tâm. Bây giờ mỗi phần tư trong bốn phần tư là một bàn cờ $2^k$ nhân $2^k$ có một ô vuông bị thiếu hoặc đã được phủ. Theo giả thiết quy nạp, mỗi phần tư có thể được lát kín. Bốn cách lát kín đó cùng với tromino ở tâm lát kín bàn cờ. Điều này chứng minh $P(k + 1)$.
+:::
+
+::: lean prop:ind-tromino
 :::
 
 @fig:tromino-tiling cho thấy chứng minh hoạt động như thế nào. Giả thiết quy nạp được dùng bốn lần, cho các lỗ hổng ở bốn vị trí khác nhau. Đó là lý do $P(n)$ nói “với mỗi ô vuông”. Một mệnh đề yếu hơn, về một lỗ hổng ở một góc cố định, sẽ không cho các phần tư điều chúng cần, vì ba trong các lỗ hổng của chúng nằm ở tâm bàn cờ. Ở đây một mệnh đề mạnh hơn lại dễ chứng minh hơn một mệnh đề yếu hơn, vì nó cho một giả thiết quy nạp mạnh hơn.

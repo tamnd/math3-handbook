@@ -12,6 +12,9 @@ $$ G = G_0 \geq G_1 \geq \cdots \geq G_k = \{e\} , $$
 where $G_i$ is the set of elements of $G$ that fix $b_1, \dots, b_i$. So $G_i$ is the stabilizer of $b_i$ in $G_{i-1}$. The orbit of $b_i$ under $G_{i-1}$ is the $i$-th [basic orbit]{.idx} $O_i$.
 :::
 
+::: lean def:alt-stabilizer-chain
+:::
+
 @fig:alt-stabilizer-chain shows a chain for the 24 rotations of a cube, acting on its 8 vertices. The first base point is vertex 1, and its orbit is all 8 vertices. The stabilizer $G_1$ is the group of the three turns about the diagonal through vertex 1. The second base point is vertex 2, a neighbour of vertex 1, and its orbit under $G_1$ is the set $\{2, 4, 5\}$ of the three neighbours. A rotation that fixes vertices 1 and 2 fixes the cube, so $G_2 = \{e\}$, and $24 = 8 \cdot 3$.
 
 ::: figure fig:alt-stabilizer-chain {fig=a3-alt-stabilizer-chain width=0.85}
@@ -25,6 +28,9 @@ $$ |G| = |O_1| \cdot |O_2| \cdots |O_k| . $$ {#eq:alt-chain-order}
 
 ::: proof
 By @thm:act-orbit-stabilizer for $G_{i-1}$ acting on $X$, the index of the stabilizer $G_i$ of $b_i$ in $G_{i-1}$ is $|O_i|$. So $|G_{i-1}| = |O_i| \cdot |G_i|$ for each $i$. Multiplying these equations for $i = 1, \dots, k$ and using $|G_k| = 1$ gives @eq:alt-chain-order.
+:::
+
+::: lean prop:alt-chain-order
 :::
 
 For each level $i$ and each point $y \in O_i$, choose an element $u^{(i)}_y \in G_{i-1}$ with $u^{(i)}_y(b_i) = y$, and take $u^{(i)}_{b_i} = e$. These elements form a [transversal]{.idx} of level $i$. The Schreier vector of @alg:act-orbit gives them: the function `Transversal` of Chapter 4 follows the vector back from $y$ to $b_i$ and multiplies the generators on the way.
@@ -74,6 +80,9 @@ Each Schreier generator fixes $b$: $u_y$ takes $b$ to $y$, then $s$ takes $y$ to
 Conversely, let $h \in H_b$. As $H$ is finite, the inverse of a generator is a power of it, so $h = s_m \cdots s_2 s_1$ with all $s_j \in S$. Let $y_0 = b$ and $y_j = s_j(y_{j-1})$, so $y_m = h(b) = b$. Then
 $$ h = \bigl(u_{y_m}^{-1} s_m u_{y_{m-1}}\bigr) \cdots \bigl(u_{y_2}^{-1} s_2 u_{y_1}\bigr) \bigl(u_{y_1}^{-1} s_1 u_{y_0}\bigr) , $$
 since the inner factors $u_{y_j} u_{y_j}^{-1}$ cancel and the outer factors are $u_{y_m}^{-1} = u_b^{-1} = e$ and $u_{y_0} = u_b = e$. Each bracket is a Schreier generator, as $y_j = s_j(y_{j-1})$.
+:::
+
+::: lean lem:alt-schreier
 :::
 
 For the cube of @fig:alt-stabilizer-chain with $b = 1$, there are 8 points $y$ and a few generators $s$, so the lemma gives a few dozen Schreier generators of the group $G_1$ of order 3. Most of them are $e$, and many of the others repeat. The Schreier-Sims algorithm removes the redundant ones by sifting.

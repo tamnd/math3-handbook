@@ -1,7 +1,7 @@
 ---
 title: Tổng và bội
 source: content/A1-linear-algebra/01-vectors/02-sums-and-multiples.md
-source_hash: "6e0a4bcb"
+source_hash: "c88486b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Bây giờ đi $\mathbf{v}$ hai lần. Bạn đi $2 \cdot 1 = 2$ về phía đô
 ::: definition def:sum-and-multiple (Tổng và bội vô hướng)
 Cho $\mathbf{u} = (u_1, \dots, u_n)$ và $\mathbf{v} = (v_1, \dots, v_n)$ là các vectơ trong $\mathbb{R}^n$ và $c$ là một số thực. Tổng của $\mathbf{u}$ và $\mathbf{v}$ và **bội vô hướng** của $\mathbf{v}$ với $c$ là các vectơ
 $$ \mathbf{u} + \mathbf{v} = (u_1 + v_1, \dots, u_n + v_n), \qquad c\mathbf{v} = (c v_1, \dots, c v_n). $$
+:::
+
+::: lean def:sum-and-multiple
 :::
 
 Trong đại số tuyến tính, một số thực nhân với một vectơ được gọi là một [số vô hướng]{.idx}. Vectơ có mọi thành phần bằng 0 là **vectơ không** $\mathbf{0}$; mũi tên của nó không có độ dài và không có hướng. Vectơ đối của $\mathbf{v}$ là $-\mathbf{v} = (-1)\mathbf{v}$, và hiệu là $\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$.

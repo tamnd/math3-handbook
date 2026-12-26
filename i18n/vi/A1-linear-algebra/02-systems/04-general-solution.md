@@ -1,7 +1,7 @@
 ---
 title: Tập nghiệm
 source: content/A1-linear-algebra/02-systems/04-general-solution.md
-source_hash: "101bb488"
+source_hash: "e50f0832"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Hệ $A\mathbf{x} = \mathbf{b}$ có nghiệm khi và chỉ khi $\operatorname{ra
 Cho $A$ cỡ $m \times n$, và đặt $[R \mid \mathbf{c}] = \operatorname{rref}([A \mid \mathbf{b}])$. Bỏ cột cuối của một ma trận có dạng bậc thang rút gọn ta được một ma trận có dạng bậc thang rút gọn, và các phép biến đổi hàng đưa $[A \mid \mathbf{b}]$ về $[R \mid \mathbf{c}]$ cũng đưa $A$ về $R$. Theo @thm:rref-unique, $R = \operatorname{rref}(A)$. Vậy các phần tử trụ của $[A \mid \mathbf{b}]$ là các phần tử trụ của $A$, cộng thêm một phần tử trụ nữa nếu cột cuối là một cột trụ.
 
 Nếu cột cuối là một cột trụ thì phần tử trụ của nó là phần tử dẫn đầu của một hàng $(0, \dots, 0 \mid 1)$, hệ $R\mathbf{x} = \mathbf{c}$ chứa phương trình $0 = 1$ nên vô nghiệm, và $\operatorname{rank} [A \mid \mathbf{b}] = \operatorname{rank} A + 1$. Nếu không, hai hạng bằng nhau. Khi đó $R$ có các phần tử trụ ở các hàng từ $1$ đến $r$ và các cột $p_1, \dots, p_r$. Hơn nữa $c_{r+1}, \dots, c_m$ đều bằng không, vì một số khác không trong chúng sẽ là một phần tử trụ ở cột cuối. Cho mọi biến tự do bằng 0 và $x_{p_i} = c_i$ với $i = 1, \dots, r$. Khi đó hàng $i \le r$ của $R\mathbf{x}$ là $x_{p_i} = c_i$, còn các hàng khác là $0 = 0$, nên $\mathbf{x}$ là nghiệm của $R\mathbf{x} = \mathbf{c}$. Trong cả hai trường hợp, @thm:row-operations-preserve chuyển kết luận về cho $A\mathbf{x} = \mathbf{b}$.
+:::
+
+::: lean cor:consistency
 :::
 
 Hình ảnh theo cột nói cùng điều đó bằng một giọng khác. $A\mathbf{x}$ là một tổ hợp các cột của $A$, nên hệ có nghiệm khi và chỉ khi $\mathbf{b}$ là một tổ hợp của các cột. Lấy $A = \left[\begin{smallmatrix} 1 & 2 \\ 2 & 4 \end{smallmatrix}\right]$. Các cột $\mathbf{a}_1 = (1, 2)$ và $\mathbf{a}_2 = (2, 4)$ của nó nằm trên cùng một đường thẳng qua gốc tọa độ, và mọi tổ hợp của chúng đều nằm trên đường thẳng đó, như @fig:consistency-column cho thấy. Vế phải $\mathbf{b} = (3, 6)$ nằm trên đường thẳng, và $[A \mid \mathbf{b}]$ rút gọn thành $\left[\begin{smallmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \end{smallmatrix}\right]$, có hạng 1, bằng hạng của $A$. Vế phải $\mathbf{b}' = (4, 3)$ nằm ngoài đường thẳng, và $R_2 \to R_2 - 2R_1$ biến $[A \mid \mathbf{b}']$ thành $\left[\begin{smallmatrix} 1 & 2 & 4 \\ 0 & 0 & -5 \end{smallmatrix}\right]$, có hạng 2.
@@ -84,6 +87,9 @@ Trên tập số thực, một hệ phương trình tuyến tính hoặc vô ngh
 
 ::: proof
 Cho hệ là $A\mathbf{x} = \mathbf{b}$ với $n$ ẩn, và giả sử nó có một nghiệm $\mathbf{x}_p$. Nếu $A$ có hạng $n$ thì không có biến tự do và không có nghiệm đặc biệt nào, nên theo @thm:rank-nullity, nghiệm duy nhất của $A\mathbf{x} = \mathbf{0}$ là $\mathbf{0}$, và theo @thm:solution-structure, nghiệm duy nhất của $A\mathbf{x} = \mathbf{b}$ là $\mathbf{x}_p$. Nếu hạng nhỏ hơn $n$ thì có một nghiệm đặc biệt $\mathbf{s}$, và $\mathbf{x}_p + c\mathbf{s}$ là nghiệm với mọi số thực $c$. Hai số $c$ khác nhau cho hai vectơ khác nhau, vì $\mathbf{s}$ có một thành phần bằng 1, do đó $c\mathbf{s} \ne c'\mathbf{s}$ khi $c \ne c'$. Có vô số số thực, nên có vô số nghiệm.
+:::
+
+::: lean cor:three-cases
 :::
 
 Chứng minh còn cho biết ta đang ở trường hợp nào. Với một hệ có $n$ ẩn, hệ vô nghiệm khi $\operatorname{rank}[A \mid \mathbf{b}] > \operatorname{rank} A$; có một nghiệm khi cả hai hạng đều bằng $n$; và có vô số nghiệm khi hai hạng bằng nhau và nhỏ hơn $n$. Do đó một hệ vuông có ma trận hạng $n$ có đúng một nghiệm với mọi vế phải $\mathbf{b}$, đó là tình huống của @sec:elimination.

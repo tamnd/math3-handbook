@@ -31,6 +31,9 @@ If there are two sequences $(x_n)$ and $(y_n)$ in $D$, with all terms different 
 If $\lim_{x \to a} f(x) = L$, then @thm:sequential-criterion gives $f(x_n) \to L$ and $f(y_n) \to L$, and the limit of a sequence is unique (@thm:limit-unique).
 :::
 
+::: lean cor:cont-no-limit-test
+:::
+
 ::: example ex:cont-sequential-no-limit (Functions with no limit)
 1. Let $g(x) = 1/x$ for $x \ne 0$. The sequence $x_n = 1/n$ tends to 0, and $g(x_n) = n$ does not converge. So $g$ has no limit at 0.
 2. The Dirichlet function is $D(x) = 1$ for rational $x$ and $D(x) = 0$ for irrational $x$. Let $a$ be any number. By the density of the rationals (@thm:reals-rationals-dense) there is a rational $x_n$ with $a < x_n < a + 1/n$. In the same way there is an irrational $y_n$ with $a < y_n < a + 1/n$: take a rational $q \ne 0$ with $a/\sqrt2 < q < (a + 1/n)/\sqrt2$, and put $y_n = q\sqrt2$, which is irrational because $\sqrt2$ is. Then $D(x_n) = 1$ and $D(y_n) = 0$ for all $n$, so $D$ has no limit at any point.

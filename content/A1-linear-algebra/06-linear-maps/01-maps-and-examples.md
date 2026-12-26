@@ -23,6 +23,9 @@ $$ T(c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n) = c_1\,T\mathbf{v}_1 + \dots + c
 By @prop:scalar-rules, $\mathbf{0} = 0\mathbf{0}$ in $V$, so $T\mathbf{0} = T(0\mathbf{0}) = 0\,T\mathbf{0} = \mathbf{0}$, again by @prop:scalar-rules in $W$. In the same way $-\mathbf{v} = (-1)\mathbf{v}$, so $T(-\mathbf{v}) = (-1)T\mathbf{v} = -T\mathbf{v}$. For @eq:linear-combination-map we use induction on $n$. For $n = 1$ it is the second rule of linearity. For $n > 1$, the first rule splits off the last term, $T(\sum_{i<n} c_i\mathbf{v}_i + c_n\mathbf{v}_n) = T(\sum_{i<n} c_i\mathbf{v}_i) + T(c_n\mathbf{v}_n)$. Induction turns the first part into $\sum_{i<n} c_i\,T\mathbf{v}_i$, and the second rule turns the second part into $c_n\,T\mathbf{v}_n$.
 :::
 
+::: lean prop:linear-map-rules
+:::
+
 So a linear map sends each linear combination to the same combination of the images. This is the property that all of the chapter uses. The test $T\mathbf{0} = \mathbf{0}$ is also a quick way to see that a map is not linear.
 
 ## Examples
@@ -73,6 +76,9 @@ If $T \colon V \to W$ and $S \colon W \to U$ are linear, then $S \circ T$ is lin
 For $\mathbf{u}$, $\mathbf{v}$ in $V$, $S(T(\mathbf{u} + \mathbf{v})) = S(T\mathbf{u} + T\mathbf{v}) = S(T\mathbf{u}) + S(T\mathbf{v})$, by linearity of $T$ and then of $S$. In the same way $S(T(c\mathbf{v})) = S(c\,T\mathbf{v}) = c\,S(T\mathbf{v})$.
 :::
 
+::: lean prop:composition-linear
+:::
+
 For the maps of matrices, @thm:product-composition says that $A \circ B$ is the map of $AB$. For other spaces composition gives new maps. The composition $DJ$ on $\mathcal{P}_n$ is the identity, since the derivative of $\int_0^x p$ is $p$. The other order is not: $JD$ sends $p$ to $p - p(0)$, and $JD(1 + x) = x$. Composition of linear maps is associative, since composition of any maps is, but it is not commutative.
 
 Linear maps can also be added and multiplied by numbers. For $S, T \colon V \to W$, the sum $S + T$ is the map $\mathbf{v} \mapsto S\mathbf{v} + T\mathbf{v}$, and $cT$ is the map $\mathbf{v} \mapsto c\,T\mathbf{v}$. Both are linear, and with these operations the linear maps of $V$ to $W$ form a vector space, which we write $\mathcal{L}(V, W)$. Its zero vector is the zero map. @exr:space-of-maps finds its dimension.
@@ -87,6 +93,9 @@ Let $\mathbf{v}_1, \dots, \mathbf{v}_n$ be a basis of $V$, and let $\mathbf{w}_1
 
 ::: proof
 By @prop:unique-combination, each $\mathbf{v}$ in $V$ is $c_1\mathbf{v}_1 + \dots + c_n\mathbf{v}_n$ for exactly one list of numbers $c_i$. Define $T\mathbf{v} = c_1\mathbf{w}_1 + \dots + c_n\mathbf{w}_n$. Then $T\mathbf{v}_i = \mathbf{w}_i$, since $\mathbf{v}_i$ has the coefficient 1 at place $i$ and 0 elsewhere. If $\mathbf{u} = \sum a_i\mathbf{v}_i$ and $\mathbf{v} = \sum c_i\mathbf{v}_i$, then $\mathbf{u} + \mathbf{v} = \sum (a_i + c_i)\mathbf{v}_i$, so $T(\mathbf{u} + \mathbf{v}) = \sum (a_i + c_i)\mathbf{w}_i = T\mathbf{u} + T\mathbf{v}$. In the same way $T(c\mathbf{v}) = c\,T\mathbf{v}$, so $T$ is linear. If $S$ is a second linear map with $S\mathbf{v}_i = \mathbf{w}_i$, then by @eq:linear-combination-map $S\mathbf{v} = \sum c_i\,S\mathbf{v}_i = \sum c_i\mathbf{w}_i = T\mathbf{v}$ for each $\mathbf{v}$, so $S = T$.
+:::
+
+::: lean prop:map-from-basis
 :::
 
 The basis is needed in both halves. If the $\mathbf{v}_i$ do not span $V$, the values on them do not fix $T$. If they are dependent, the values cannot be chosen freely: for $\mathbf{v}_2 = 2\mathbf{v}_1$ a linear map must have $T\mathbf{v}_2 = 2\,T\mathbf{v}_1$.

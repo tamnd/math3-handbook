@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-shea-bregman.py in Vietnamese.
+'(a)~persons and seats': '(a)~người và ghế'
+'(b)~the turns of the rows 1, 3, 5': '(b)~lượt của các hàng 1, 3, 5'
+alt:
+  p5-shea-bregman: "Hình bên trái: năm người ở phía trên và năm ghế ở phía dưới, với một đường từ mỗi người đến các ghế mà người đó được phép dùng. Các đường nét đậm cho một cặp ghép: 1 với 2, 2 với 1, 3 với 3, 4 với 5, 5 với 4. Hình bên phải: sáu thứ tự của ba người 1, 3 và 5, mỗi dòng một thứ tự, cùng với số ghế tự do của người 3: số này là 3 nếu người 3 đến lượt đầu tiên, là 2 nếu đến lượt thứ hai, và là 1 nếu đến lượt cuối cùng. Mỗi số xuất hiện hai lần."

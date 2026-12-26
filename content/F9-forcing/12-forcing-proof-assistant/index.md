@@ -4,7 +4,7 @@ title: Forcing in a proof assistant
 
 A proof of Cohen's theorem has many places where you must trust the writer. Is the formula absolute for this model? Is the name in $M$? Does this instance of replacement hold there? A *proof assistant* is a program that does not trust anybody. You write each definition and each proof in its language, and it checks every step.
 
-Jesse Han and Floris van Doorn gave the independence of the continuum hypothesis to such a program, Lean 3, and published the proof in 2020. Emmanuel Gunther, Miguel Pagano, Pedro Sánchez Terraf and Matías Steinberg did it with countable transitive models in another program, Isabelle/ZF. This chapter explains both projects. You need no experience with a proof assistant. The pieces of Lean 4 are short examples beside the mathematics.
+Jesse Han and Floris van Doorn gave the independence of the continuum hypothesis to such a program, Lean 3, and published the proof in 2020. Emmanuel Gunther, Miguel Pagano, Pedro Sánchez Terraf and Matías Steinberg built the two models of such a proof, countable transitive models with CH and without CH, in another program, Isabelle/ZF. This chapter explains both projects. You need no experience with a proof assistant. The pieces of Lean 4 are short examples beside the mathematics.
 
 The work has three layers, as @fig:fpax-opening shows. The lowest layer is the logic of the program, a *type theory*. In it we build models from trees that behave like sets, and we build the theory ZFC, with formulas and proofs as data. A theorem on soundness joins the two upper layers.
 

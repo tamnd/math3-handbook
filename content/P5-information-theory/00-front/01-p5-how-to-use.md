@@ -68,7 +68,7 @@ Some theorems are stated without proof, because their proofs need tools that thi
 
 When the text says that a question is open, it gives a date. In 2026 several preprints claimed proofs of questions that this book calls open. A preprint that no referee has read is named with its date, and no proof of the book uses it.
 
-Three sections show where a chapter meets another volume. They have the word "Link" in their heading, and they are at the ends of Chapters 3 and 6. No later section uses them.
+Three sections show where a chapter meets another volume. Their titles name the other volume, and they are at the ends of Chapters 3 and 6. No later section uses them.
 
 ## How to read
 

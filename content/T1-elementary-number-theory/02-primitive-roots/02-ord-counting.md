@@ -16,6 +16,9 @@ where the sum runs over the positive divisors $d$ of $n$.
 Write each of the $n$ fractions $\frac{1}{n}, \frac{2}{n}, \dots, \frac{n}{n}$ in lowest terms as $\frac{j}{d}$. Its denominator $d$ divides $n$, and $1 \leq j \leq d$ with $\gcd(j, d) = 1$. Conversely, each such pair $(d, j)$ comes from exactly one fraction, namely $\frac{k}{n}$ with $k = jn/d$. So the $n$ fractions are counted again when we count, for each divisor $d$ of $n$, the $\varphi(d)$ numbers $j$ coprime to $d$.
 :::
 
+::: lean thm:ord-sum-phi
+:::
+
 @fig:ord-sum-phi shows the proof for $n = 12$: $1 + 1 + 2 + 2 + 2 + 4 = 12$.
 
 ::: figure fig:ord-sum-phi {fig=t1-ord-sum-phi width=0.95}

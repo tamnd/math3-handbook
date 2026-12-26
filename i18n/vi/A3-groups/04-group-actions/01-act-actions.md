@@ -1,7 +1,7 @@
 ---
 title: Tác động
 source: content/A3-groups/04-group-actions/01-act-actions.md
-source_hash: "2eb6f4f9"
+source_hash: "401a2e31"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $G$ là một nhóm và $X$ là một tập. Một **tác động** của $G
 2. $g \cdot (h \cdot x) = (gh) \cdot x$.
 
 Khi đó ta nói $G$ tác động lên $X$.
+:::
+
+::: lean def:act-action
 :::
 
 Quy tắc thứ hai nói rằng tác động bởi $h$ rồi bởi $g$ cũng giống như tác động bởi tích $gh$, đọc từ phải sang trái như trong phần còn lại của sách. Khi tác động đã rõ, ta viết $gx$ thay cho $g \cdot x$.
@@ -56,10 +59,16 @@ Ngược lại, một đồng cấu $\rho : G \to S_X$ cho một tác động $g
 Với chiều ngược lại, $\rho(e)$ là phần tử đơn vị của $S_X$ theo @prop:hom-basic, và $\rho(gh) = \rho(g)\rho(h)$ là quy tắc thứ hai của một tác động.
 :::
 
+::: lean prop:act-action-hom
+:::
+
 Vậy một tác động của $G$ lên một tập $n$ điểm cũng chính là một đồng cấu $G \to S_n$, một khi các điểm đã được đánh số. Hạt nhân của đồng cấu này là tập các phần tử giữ cố định mọi điểm.
 
 ::: definition def:act-faithful (Tác động trung thành)
 Hạt nhân của một tác động của $G$ lên $X$ là tập các $g \in G$ với $g \cdot x = x$ với mọi $x \in X$. Tác động là **trung thành** khi hạt nhân của nó là $\{e\}$, tức là khi các phần tử khác nhau của $G$ di chuyển $X$ theo những cách khác nhau.
+:::
+
+::: lean def:act-faithful
 :::
 
 Hạt nhân này là hạt nhân của đồng cấu $G \to S_X$, nên nó là một nhóm con chuẩn tắc của $G$ (@prop:hom-kernel-normal). Theo định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism), $G$ chia cho hạt nhân đẳng cấu với một nhóm con của $S_X$. Một tác động trung thành làm cho chính $G$ đẳng cấu với một nhóm các hoán vị của $X$.

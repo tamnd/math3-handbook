@@ -1,7 +1,7 @@
 ---
 title: Nghiệm từ liên phân số
 source: content/T1-elementary-number-theory/08-pell/03-pell-from-cf.md
-source_hash: "7293abeb"
+source_hash: "04dab620"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Phương trình Pell $x^2 - d y^2 = 1$ có một nghiệm dương với mọi $d
 
 ::: proof
 Lấy $j = 2$ trong @thm:pell-from-cf: khi đó $(-1)^{2k} = 1$, nên $(p_{2k-1}, q_{2k-1})$ là nghiệm của phương trình.
+:::
+
+::: lean thm:pell-existence
 :::
 
 Nếu $k$ chẵn, chu kỳ đầu tiên đã cho $p_{k-1}^2 - d q_{k-1}^2 = 1$. Nếu $k$ lẻ, cuối chu kỳ đầu tiên cho $-1$ và cuối chu kỳ thứ hai cho $+1$. Với $d = 61$, có $k = 11$, phân số hội tụ $p_{21}/q_{21}$ là $1766319049/226153980$. @fig:pell-sizes cho thấy số chữ số của nghiệm nhỏ nhất với $d \leq 200$.

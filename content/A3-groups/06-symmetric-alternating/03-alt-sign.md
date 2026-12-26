@@ -10,6 +10,9 @@ The simplest permutations after the identity exchange two points. Every permutat
 A **transposition** is a 2-cycle $(a\ b)$: it exchanges the two points $a \neq b$ and fixes all other points.
 :::
 
+::: lean def:alt-transposition
+:::
+
 A transposition is its own inverse. A cycle is a product of transpositions, all with the first point of the cycle:
 $$ (a_1\ a_2\ \dots\ a_k) = (a_1\ a_k)(a_1\ a_{k-1}) \cdots (a_1\ a_3)(a_1\ a_2) . $$ {#eq:alt-cycle-transpositions}
 To check this, follow a point from right to left. The point $a_1$ goes to $a_2$ in the first factor, and the later factors fix $a_2$. A point $a_i$ with $1 < i < k$ stays fixed until the factor $(a_1\ a_i)$ sends it to $a_1$, and the next factor $(a_1\ a_{i+1})$ sends it on to $a_{i+1}$. The point $a_k$ goes to $a_1$ in the last factor. For example, $(1\ 2\ 3) = (1\ 3)(1\ 2)$ and $(1\ 5\ 9\ 4) = (1\ 4)(1\ 9)(1\ 5)$.
@@ -26,6 +29,9 @@ Let $n \geq 2$.
 2. By part 1 it is sufficient to write each transposition $(i\ j)$ with $i < j$ as a product of adjacent ones. We use induction on $j - i$. For $j = i + 1$ there is nothing to do. For $j > i + 1$, the relabel rule @eq:alt-relabel gives
 $$ (i\ j) = (i\ i{+}1)\,(i{+}1\ j)\,(i\ i{+}1) , $$
 since $(i\ i{+}1)$ is its own inverse and exchanges the labels $i$ and $i + 1$. The middle factor has the smaller distance $j - i - 1$, so it is a product of adjacent transpositions by induction.
+:::
+
+::: lean prop:alt-transpositions-generate
 :::
 
 Products of adjacent transpositions are the wiring diagrams of @fig:alt-adjacent-swaps. Each crossing exchanges the wires in two neighbouring places. This is the picture of the strings in A1 (@fig:permutation-sign), drawn one crossing at a time.
@@ -50,6 +56,9 @@ Let $t = (i\ j)$ with $i < j$. The list of $\sigma t$ is $\sigma(t(1)), \dots, \
 Now write $\tau = t_1 t_2 \cdots t_m$ as a product of transpositions (@prop:alt-transpositions-generate). Applying the first step $m$ times gives $\operatorname{sgn}(\sigma t_1 \cdots t_m) = (-1)^m \operatorname{sgn} \sigma$. With $\sigma = e$ this reads $\operatorname{sgn} \tau = (-1)^m$, and so $\operatorname{sgn}(\sigma\tau) = \operatorname{sgn} \sigma \operatorname{sgn} \tau$. A $k$-cycle is a product of $k - 1$ transpositions by @eq:alt-cycle-transpositions, so its sign is $(-1)^{k-1}$.
 :::
 
+::: lean prop:alt-sign-hom
+:::
+
 So a permutation cannot be both a product of an even number and of an odd number of transpositions. The sign of a permutation can now be read from its cycle type: a cycle of even length is odd, and a cycle of odd length is even. The permutation of @fig:alt-cycle-arrows, with the type $4 + 3 + 2$, has the sign $(-1)^3 (-1)^2 (-1)^1 = 1$. In general, if $\sigma \in S_n$ has $c$ cycles, fixed points included, then $\operatorname{sgn} \sigma = (-1)^{n - c}$, since a cycle of length $k$ contributes $k - 1$ to the exponent.
 
 ## The alternating group
@@ -57,6 +66,9 @@ So a permutation cannot be both a product of an even number and of an odd number
 ::: definition def:alt-alternating-group (Alternating group)
 A permutation $\sigma$ is an **even permutation** if $\operatorname{sgn} \sigma = 1$ and an **odd permutation** if $\operatorname{sgn} \sigma = -1$. The even permutations in $S_n$ form the **alternating group**
 $$ A_n = \ker(\operatorname{sgn} : S_n \to \{1, -1\}) . $$
+:::
+
+::: lean def:alt-alternating-group
 :::
 
 As a kernel, $A_n$ is a normal subgroup of $S_n$. For $n \geq 2$ the sign is onto, since $\operatorname{sgn}(1\ 2) = -1$. So $S_n / A_n$ has order 2 by the first isomorphism theorem (@thm:hom-first-isomorphism), and $|A_n| = n!/2$. The odd permutations form the other coset, $(1\ 2) A_n$.

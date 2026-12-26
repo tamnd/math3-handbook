@@ -14,6 +14,9 @@ Let $A$ be upper triangular. Suppose first that no diagonal entry is 0. Subtract
 Now let $k$ be the last place with $a_{kk} = 0$. Row $k$ has zeros in columns $1$ to $k$. The rows below it have nonzero diagonal entries, and as above they clear the entries of row $k$ in the columns $k + 1, \dots, n$, one column at a time from the left, without changing the determinant. Row $k$ becomes zero, and $\det A = 0$, which is the product of the diagonal entries. For a lower triangular matrix, the same argument runs with the rows above in place of the rows below.
 :::
 
+::: lean prop:triangular-det
+:::
+
 So $\det \begin{bmatrix} 2 & 7 & -1 \\ 0 & 3 & 5 \\ 0 & 0 & 4 \end{bmatrix} = 2 \cdot 3 \cdot 4 = 24$, and the entries above the diagonal play no part. In particular $\det$ of a diagonal matrix is the product of its diagonal, and the elementary matrices of Chapter 3 have
 $$ \det P_{ij} = -1, \qquad \det D_i(c) = c, \qquad \det E_{ij}(c) = 1 . $$ {#eq:det-elementary}
 The first is part 2 of @prop:axiom-consequences applied to $I$; the other two are triangular.
