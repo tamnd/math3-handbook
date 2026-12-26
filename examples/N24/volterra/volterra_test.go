@@ -110,3 +110,34 @@ func TestRenewal(t *testing.T) {
 		}
 	}
 }
+
+// The life of a bulb with a normal law of mean 2, cut at 0 (exr:volt-normal-life).
+func TestNormalLife(t *testing.T) {
+	at := []float64{1, 2, 3, 4, 6, 8, 10, 20}
+	cases := []struct {
+		sigma, c, mean float64
+		h              []float64
+	}{
+		{0.5, 1.000032, 2.000067, []float64{0.1080, 0.8082, 0.3167, 0.5966, 0.5256, 0.5046, 0.4998, 0.5000}},
+		{1, 1.023280, 2.055248, []float64{0.2643, 0.5071, 0.5101, 0.4737, 0.4878, 0.4867, 0.4865, 0.4866}},
+	}
+	for _, v := range cases {
+		c := 1 / (0.5 * math.Erfc(-2/(v.sigma*math.Sqrt2)))
+		mean := 2 + c*v.sigma*math.Exp(-2/(v.sigma*v.sigma))/math.Sqrt(2*math.Pi)
+		if math.Abs(c-v.c) > 1e-6 || math.Abs(mean-v.mean) > 1e-6 {
+			t.Errorf("sigma %v: c %.6f, mean %.6f", v.sigma, c, mean)
+		}
+		f := func(x float64) float64 {
+			return c * math.Exp(-(x-2)*(x-2)/(2*v.sigma*v.sigma)) / (v.sigma * math.Sqrt(2*math.Pi))
+		}
+		for _, m := range []int{100, 200} {
+			h := RenewalDensity(f, 20, 20*m)
+			for i, x := range at {
+				if d := h[int(x)*m] - v.h[i]; math.Abs(d) > 6e-5 {
+					t.Errorf("sigma %v, m %d: h(%v) = %.6f, want %.4f", v.sigma, m, x, h[int(x)*m], v.h[i])
+				}
+			}
+			t.Logf("sigma %v: 1/mean %.6f, h(8) %.6f, h(10) %.6f, h(20) %.6f", v.sigma, 1/mean, h[8*m], h[10*m], h[20*m])
+		}
+	}
+}

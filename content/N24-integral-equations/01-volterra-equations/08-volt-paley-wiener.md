@@ -75,7 +75,7 @@ The plan has four steps.
 *Step 4.* The equation $(\delta - a)(\delta + b) = \delta$ says $b - a - a * b = 0$. So $b = a + a * b$. By @prop:volt-convolution-resolvent this equation has only one solution in $L^1_{\mathrm{loc}}$, so $r = b \in L^1$.
 :::
 
-The function $\hat a$ is only continuous on the line $\operatorname{Re} z = 0$, and we need the condition there too. At infinity no condition is needed, since $1 - \hat a \to 1$. There is no bound for $\lVert r \rVert_1$ in the theorem, because the proof of @prop:gelf-maximal does not construct the inverse.
+This is the **theorem of Paley and Wiener on Volterra equations**. The function $\hat a$ is only continuous on the line $\operatorname{Re} z = 0$, and we need the condition there too. At infinity no condition is needed, since $1 - \hat a \to 1$. There is no bound for $\lVert r \rVert_1$ in the theorem, because the proof of @prop:gelf-maximal does not construct the inverse. Chapter 9 studies equations on the half-line whose kernels $k(t - s)$ also look into the future.
 
 ::: corollary cor:volt-bounded (Bounded solutions) {lean="none: Mathlib does not have the theorem of Paley and Wiener"}
 Let $a \in L^1(0, \infty)$ satisfy @eq:volt-pw-condition, and let $u = g + a * u$ with a bounded measurable function $g$. Then $|u(t)| \le (1 + \lVert r \rVert_1) \sup |g|$ for almost every $t$. If $g(t) \to 0$ as $t \to \infty$, then the function $u = g + r * g$ tends to 0.
@@ -110,10 +110,8 @@ For $c = 4$ the real part is $-0.206$. The solution has waves that become smalle
 | $u(t)$, $c = 16$ | $-0.8200$ | $-1.2592$ | $-8.5781$ | $101.9982$ | $-1140.6459$ |
 :::
 
-This is the [[paley-wiener-stability|theorem of Paley and Wiener on Volterra equations]]. It has a discrete form for sequences, and forms for the whole line. Chapter 9 uses the algebra $\mathcal{A}$ again for equations on the half-line with kernels $k(t - s)$ that also look into the future.
-
 ::: check chk:volt-paley-wiener
 1. For which real $\lambda$ is the kernel $a(t) = \lambda t e^{-t}$ stable?
 2. Let $a \in L^1$ be real with $\int_0^\infty a(t) \, dt > 1$. Show that $1 - \hat a$ has a zero $z > 0$ on the real axis.
-3. In the proof of @lem:volt-characters, which step fails for the algebra $\mathbb{C}\delta \oplus L^1(\mathbb{R})$? What changes in the list of characters?
+3. How does the proof of @lem:volt-characters change for the algebra $\mathbb{C}\delta \oplus L^1(\mathbb{R})$? What is the list of characters there?
 :::
