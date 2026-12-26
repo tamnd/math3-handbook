@@ -2283,6 +2283,8 @@ symbols:
     concept: euler-number
     volume: N1
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the exponent sum of a braid; in the group algebra of a group, the neutral element'
       - scope: A3
         meaning: the identity element of a group
       - scope: S24/05-focus-directrix
@@ -2508,6 +2510,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'a half braiding on an object Z, with the components \gamma_X from Z \otimes X to X \otimes Z'
       - scope: P4/04-mixing-first-look
         meaning: 'the spectral gap of a reversible chain; \gamma_* is the absolute spectral gap'
       - scope: C3/12-conjugate-gradients
@@ -2972,6 +2976,8 @@ symbols:
     concept: pi
     volume: N1
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the map from the braid group to the symmetric group, the permutation of a braid'
       - scope: S7/08-around-a-circle
         meaning: the number pi, the circumference of a circle divided by its diameter, about 3.14
       - scope: P1/12-markov
@@ -3311,6 +3317,8 @@ symbols:
     concept: bell-number
     volume: D1
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the braid group with n strands, with the generators s_1, ..., s_{n - 1}'
       - meaning: the number of blue balls in Pólya's urn
         scope: P3/11-martingale-convergence
       - scope: G5/04-covering-spaces
@@ -11261,6 +11269,8 @@ symbols:
     concept: brownian-zero-set
     volume: P4
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the Drinfeld center of a monoidal category, as \mathcal{Z}(\mathcal{C})'
       - scope: N16/11-multiple-recurrence
         meaning: 'an invariant σ-algebra that contains \mathcal{Y}, often a compact extension of \mathcal{Y}'
   - latex: '\tau'
@@ -12764,6 +12774,8 @@ symbols:
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'a bicharacter of an abelian group, the factor of a braiding on graded spaces'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2
       - scope: N11/12-elliptic-systems
@@ -12815,6 +12827,8 @@ symbols:
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the group with the generators and the relations of the symmetric group'
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
       - scope: N16/12-amenable-groups
@@ -12891,6 +12905,8 @@ symbols:
     concept: security-reduction
     volume: C9
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the braid category; \mathcal{B}(S) is the category of the braids with strands coloured by the set S'
       - scope: A10
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
@@ -16937,4 +16953,25 @@ symbols:
   - latex: 'a \tau'
     meaning: 'for a linear form \tau on an algebra, the form x \mapsto \tau(xa)'
     concept: frobenius-algebra
+    volume: F14
+  # F14 Monoidal Categories, Chapter 5
+  - latex: '\mathcal{B}(S)'
+    meaning: 'the category of the sequences of colours from a set S and the coloured braids between them'
+    concept: braid-category
+    volume: F14
+  - latex: '\beta_{m, n}'
+    meaning: 'the braid in which m strands on the left cross over n strands on the right, a component of the braiding of the braid category'
+    concept: braid-category
+    volume: F14
+  - latex: '\mathsf{sVect}_K'
+    meaning: 'the symmetric monoidal category of the super vector spaces over a field K'
+    concept: super-vector-space
+    volume: F14
+  - latex: '\operatorname{copy}_X'
+    meaning: 'the copy map from X to X \otimes X of an object X of a Markov category'
+    concept: markov-category
+    volume: F14
+  - latex: '\operatorname{del}_X'
+    meaning: 'the delete map from X to the unit I of an object X of a Markov category'
+    concept: markov-category
     volume: F14

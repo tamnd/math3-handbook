@@ -60,11 +60,11 @@ The objects are the finite sets. A morphism $f \colon X \to Y$ is a matrix with 
 
 A fair coin is the morphism $c \colon I \to \{h, t\}$ with the column $(\tfrac12, \tfrac12)$. In the order $hh, ht, th, tt$ we get
 $$ \operatorname{copy} \circ c = (\tfrac12, \, 0, \, 0, \, \tfrac12) , \qquad (c \otimes c) \circ \operatorname{copy}_I = (\tfrac14, \, \tfrac14, \, \tfrac14, \, \tfrac14) . $$
-On the left we throw one coin and write the result twice. On the right we throw two coins. So $c$ is not deterministic. If we delete one of the two results, both distributions leave a fair coin. So two components do not determine a joint distribution, and $\otimes$ is not a categorical product.
+On the left we throw one coin and write the result twice. On the right we throw two coins. So $c$ is not deterministic (@fig:brcr-copy). If we delete one of the two results, both distributions leave a fair coin. So two components do not determine a joint distribution, and $\otimes$ is not a categorical product.
 :::
 
 ::: figure fig:brcr-copy {fig=f14-brcr-copy width=0.95}
-Naturality of the copy map and its failure. Left: the equation for a deterministic $f$. The black dot is the copy map. Right: the two sides for a fair coin, as tables of the probabilities of $hh$, $ht$, $th$ and $tt$.
+Naturality of the copy map and its failure. Left: the equation for a deterministic $f$. The dot is the copy map. Right: the two sides for a fair coin, as tables of the probabilities of $hh$, $ht$, $th$ and $tt$.
 :::
 
 ::: check chk:brcr-copy

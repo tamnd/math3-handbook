@@ -11,6 +11,8 @@ for all $X$ and $Y$. The **Drinfeld center** $\mathcal{Z}(\mathcal{C})$ has the 
 $$ (1_X \otimes f) \circ \gamma_X = \gamma'_X \circ (f \otimes 1_X) \qquad \text{for all } X . $$ {#eq:brcr-center-morphism}
 :::
 
+@fig:brcr-half-braiding shows rule @eq:brcr-half.
+
 ::: figure fig:brcr-half-braiding {fig=f14-brcr-half-braiding width=0.9}
 The rule for a half braiding. The thick strand is $Z$. Left: $Z$ crosses over $X \otimes Y$ in one step. Right: it crosses over $X$ and then over $Y$. There is no crossing of $X$ and $Y$, because $\mathcal{C}$ need not have a braiding.
 :::

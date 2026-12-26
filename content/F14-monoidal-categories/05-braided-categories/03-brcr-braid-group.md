@@ -56,7 +56,7 @@ So the braids are different. In both pictures $A$ lies over $B$, $B$ over $C$ an
 
 ## The full twist
 
-Hold the lower ends of $n$ strands in one hand and turn the hand once round. Each strand is back at its place. This braid commutes with all others.
+Hold the lower ends of $n$ strands in one hand and turn the hand once round. Each strand is back at its place (@fig:brcr-full-twist). This braid commutes with all others.
 
 ::: proposition prop:brcr-full-twist (The full twist)
 Let $n \ge 2$ and $c = s_1 s_2 \cdots s_{n - 1}$. The *full twist* $c^n$ commutes with each element of $B_n$. Its exponent sum is $n(n - 1)$, so it has infinite order.
