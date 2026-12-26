@@ -7,8 +7,9 @@ Now we know only that the law $P$ of the data has a density. Some numbers $\psi(
 ## A mean over subsets
 
 ::: definition def:unbi-u-statistic (U-statistic)
-Let $h \colon \mathbb{R}^r \to \mathbb{R}$ be measurable and symmetric in its $r$ arguments, and let $n \ge r$. The **U-statistic** with the **kernel** $h$ for the data $X_1, \ldots, X_n$ is the mean of $h$ over all subsets with $r$ elements,
+Let $h \colon \mathbb{R}^r \to \mathbb{R}$ be measurable and symmetric in its $r$ arguments, and let $n \ge r$. The **U-statistic** with the kernel $h$ for the data $X_1, \ldots, X_n$ is the mean of $h$ over all subsets with $r$ elements,
 $$ U_n = \binom nr^{-1} \sum_{1 \le i_1 < \cdots < i_r \le n} h(X_{i_1}, \ldots, X_{i_r}) . $$ {#eq:unbi-u-statistic}
+In this role $h$ is the **kernel of a U-statistic**.
 :::
 
 If the $X_i$ are independent with the law $P$, and $\psi(P) = E_P h(X_1, \ldots, X_r)$ exists, then $E_P U_n = \psi(P)$. Hoeffding studied them in 1948 [@hoeffding1948].

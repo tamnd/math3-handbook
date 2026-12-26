@@ -66,5 +66,5 @@ Section 4.7 tests whether $\sigma_A^2$ is $0$.
 ::: check chk:unbi-random-effects
 1. Two batches of two values are $1, 3$ and $4, 8$. Compute $M_B$, $M_W$ and the estimates of the variance components.
 2. Estimate the standard deviation of $\bar X$ for the dyestuff. Compare with thirty independent values of the variance $M_W$.
-3. Let $\sigma_A^2 = 0$, and let $k$ be very large. What is the chance of a negative estimate, about?
+3. Let $\sigma_A^2 = 0$, and let $k$ be large. What is the chance of a negative estimate, about?
 :::

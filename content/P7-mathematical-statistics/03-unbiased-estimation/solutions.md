@@ -60,7 +60,7 @@ title: Solutions
 
 ::: answer chk:unbi-computing
 1. Let $f(t) = a + bt + ct^2$. Then $\frac{f(t + \varepsilon) - f(t - \varepsilon)}{2\varepsilon} = b + 2ct = f'(t)$. This is the case for $N(\theta, 1)$, where the logarithm of the density is $-\frac12 (x - \theta)^2$ plus a constant.
-2. The score in $b$ loses the term $-\frac ab$, so its mean is $\frac{ab}{b^2} = 2$ and not $0$. The score in $a$ loses the term $-\ln b$, which is $0$ for $b = 1$, so its mean stays $0$. The program reports about $(0, 2)$ and a very large $z$.
+2. The score in $b$ loses the term $-\frac ab$, so its mean is $\frac{ab}{b^2} = 2$ and not $0$. The score in $a$ loses the term $-\ln b$, which is $0$ for $b = 1$, so its mean stays $0$. The program reports about $(0, 2)$ and a large $z$.
 3. Here $\bar X^2 = 4$, and the values without one of the two are $9$ and $1$. So $\hat\psi_J = 2 \cdot 4 - \frac12 (9 + 1) = 3 = X_1 X_2$. It is the U-statistic with the kernel $xy$.
 :::
 

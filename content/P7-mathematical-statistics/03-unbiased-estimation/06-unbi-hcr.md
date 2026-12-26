@@ -2,7 +2,7 @@
 title: Bounds without derivatives
 ---
 
-The Cramér-Rao bound compares $P_\theta$ with laws very near to it. For one other law $P_{\theta'}$ no derivative is needed.
+The Cramér-Rao bound compares $P_\theta$ with laws near to it. For one other law $P_{\theta'}$ no derivative is needed.
 
 ## Two laws are enough
 

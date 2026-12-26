@@ -20,5 +20,5 @@ title: Summary
 | $\tilde s_1$, $I_{11 \cdot 2}$ | efficient score and efficient information | @sec:unbi-cramer-rao |
 | $J(w)$ | information in the prior density $w$ | @sec:unbi-van-trees |
 | $U_n$, $\zeta_c$ | U-statistic, variance of the kernel with $c$ known arguments | @sec:unbi-u-statistics |
-| $\sigma_A^2$, $\sigma^2$ | variance components | @sec:unbi-random-effects |
+| $\sigma_A^2$ | variance of the effects of the batches | @sec:unbi-random-effects |
 
