@@ -29,8 +29,6 @@ because $E_{\theta_0} U = 0$. Let $\delta$ be best unbiased at $\theta_0$. Then 
 Conversely, suppose that $E_{\theta_0}(\delta U) = 0$ for all these $U$. Let $\delta'$ be an unbiased estimator of $\psi(\theta)$ with a finite variance at $\theta_0$. Then $U = \delta' - \delta$ is an unbiased estimator of zero with $E_{\theta_0} U^2 < \infty$. By @eq:unbi-parabola with $t = 1$ the variance of $\delta'$ is larger than that of $\delta$ by $E_{\theta_0} U^2 \ge 0$. If the two are equal, then $E_{\theta_0} U^2 = 0$. This is part 2.
 :::
 
-The idea is from Lehmann and Scheffé [@lehmann1950].
-
 ::: figure fig:unbi-zero-estimators {fig=p7-unbi-zero-estimators width=0.7}
 Estimators as vectors, for the model of @ex:unbi-integers at $p = \frac12$. The origin is the constant $p$, and lengths are standard deviations. The line contains all unbiased estimators $\delta + aX$ of $p$. The best one is the foot of the perpendicular from the origin. It has the length $0.354$, and $\delta$ has the length $0.5$.
 :::

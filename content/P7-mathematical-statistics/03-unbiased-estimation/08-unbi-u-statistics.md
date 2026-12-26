@@ -27,7 +27,7 @@ Let $\mathcal{P}$ be a set of laws on $\mathbb{R}$ with densities with respect t
 The statistic $U_n$ is a symmetric function of the data, so it is a measurable function of the ordered sample. It is unbiased, and its variance is finite under each $P \in \mathcal{P}$. The ordered sample is sufficient and complete for $\mathcal{P}$ by @thm:smod-order-complete. So @thm:unbi-convex-loss, for the squared loss, gives the claim.
 :::
 
-If $\lvert h(x) \rvert \le C (1 + \lvert x_1 \rvert^q + \cdots + \lvert x_r \rvert^q)$, then all laws $Q_\eta$ meet the condition, since their densities decrease faster than any power. So $\mathcal{P}$ can be the set of all laws with a density and a finite moment of order $2q$. For $S^2$ this means four moments.
+If $\lvert h(x) \rvert \le C (1 + \lvert x_1 \rvert^q + \cdots + \lvert x_r \rvert^q)$, then all laws $Q_\eta$ meet the condition, since their densities decrease faster than any power. So $\mathcal{P}$ can be the set of all laws with a density and a finite moment of order $2q$.
 
 ## The variance
 

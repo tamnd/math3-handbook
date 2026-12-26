@@ -20,10 +20,10 @@ The first matrix is positive semidefinite. It is $0$ exactly if its trace $E \lv
 
 This is the theorem of Pythagoras in $L^2(P_\theta)$: $\dot\psi I^{-1} s_\theta$ is the projection of $T - \psi(\theta)$ onto the span of the score (@thm:lsp-projection).
 
-For $n$ independent observations replace $I$ by $nI$. For a real $\theta$ it is the bound of @thm:mle-cramer-rao, but here the derivative of $E_\theta T$ is proved to exist. An estimator of a real $\theta$ with the bias $b(\theta)$ has $\psi(\theta) = \theta + b(\theta)$. So a bias with a negative slope makes the bound smaller.
+For $n$ independent observations replace $I$ by $nI$. For a real $\theta$ it is the bound of @thm:mle-cramer-rao, but here the derivative of $E_\theta T$ is proved to exist. An estimator of a real $\theta$ with the bias $b(\theta)$ has $\psi(\theta) = \theta + b(\theta)$. So a bias with a slope between $-2$ and $0$ makes the bound smaller.
 
 ::: example ex:unbi-equality (When the bound is reached)
-In the exponential family of @ex:unbi-expfam-information the statistic $T$ is an unbiased estimator of $\psi(\eta) = \nabla A(\eta)$. Here $\dot\psi = \nabla^2 A = I$ and $s_\eta = T - \psi(\eta)$. So the bound is reached for every $\eta$. Examples are the sample mean for a Poisson rate or a normal mean.
+In the exponential family of @ex:unbi-expfam-information the statistic $T$ is an unbiased estimator of $\psi(\eta) = \nabla A(\eta)$. Here $\dot\psi = \nabla^2 A = I$ and $s_\eta = T - \psi(\eta)$. So the bound is reached for every $\eta$ with an invertible $I$.
 
 Conversely, if a real $T$ that is not constant reaches the bound at each point of an interval, the model is an exponential family with the statistic $T$ (@exr:unbi-equality-family).
 :::
@@ -53,7 +53,7 @@ Let $B_0 = I_{12} I_{22}^{-1}$.
 3. By @eq:unbi-efficient-information $I_{11 \cdot 2} \le I_{11}$. For positive definite matrices $A \le D$ implies $D^{-1} \le A^{-1}$. Equality means $B_0 I_{22} B_0^{\mathsf T} = 0$, so $B_0 = 0$ and $I_{12} = 0$.
 :::
 
-If $\theta_2$ is known, the bound for $\theta_1$ is $I_{11}^{-1}$. In linear algebra $I_{11 \cdot 2}$ is the Schur complement of $I_{22}$.
+If $\theta_2$ is known, the bound for $\theta_1$ is $I_{11}^{-1}$.
 
 For $N(\mu, \sigma^2)$ the score in $\mu$ is an odd function of $x - \mu$, and the score in $\sigma$ is an even one. The mean of their product is $0$. So location and scale cost each other nothing.
 

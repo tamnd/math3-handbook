@@ -8,7 +8,7 @@ Let $X_1, \ldots, X_{10}$ be the counts of @eq:smod-counts, independent with the
 
 1. The share of seconds without a particle, with the mean $e^{-\lambda}$.
 2. The [[maximum-likelihood-estimator|maximum likelihood estimate]] $e^{-S/10}$.
-3. The number $0.9^S$. It looks strange, but it also has the mean $e^{-\lambda}$.
+3. The number $0.9^S$. It also has the mean $e^{-\lambda}$.
 
 The sum $S$ has the Poisson law of mean $10 \lambda$, so
 $$ E_\lambda \, 0.9^S = \sum_{s=0}^\infty 0.9^s \, e^{-10 \lambda} \frac{(10 \lambda)^s}{s!} = e^{-10 \lambda} e^{9 \lambda} = e^{-\lambda} . $$ {#eq:unbi-silent-mean}

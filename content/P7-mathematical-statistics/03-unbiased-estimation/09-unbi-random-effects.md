@@ -61,8 +61,6 @@ For six batches of five values and $\sigma_A^2 = 0.1 \sigma^2$ this chance is $0
 $$ \Big( \frac{1}{\tau^2} \Big)^{(k - 1)/2} e^{-S_B/(2\tau^2)} \cdot \Big( \frac{1}{\sigma^2} \Big)^{k(m - 1)/2} e^{-S_W/(2\sigma^2)} . $$ {#eq:unbi-residual-likelihood}
 The first factor increases up to $\tau^2 = M_B$ and then decreases, and the second does the same with $\sigma^2 = M_W$. If $M_B \ge M_W$, both maxima are allowed, and we get the best unbiased estimates again. If $M_B < M_W$ and $\sigma^2 < \tau^2$, we can move one of the two numbers towards the other and increase the likelihood. So the maximum has $\sigma^2 = \tau^2$, which means $\hat\sigma_A^2 = 0$ and $\hat\sigma^2 = \frac{S_B + S_W}{km - 1}$. The package `lme4` uses this method.
 
-Section 4.7 tests whether $\sigma_A^2$ is $0$.
-
 ::: check chk:unbi-random-effects
 1. Two batches of two values are $1, 3$ and $4, 8$. Compute $M_B$, $M_W$ and the estimates of the variance components.
 2. Estimate the standard deviation of $\bar X$ for the dyestuff. Compare with thirty independent values of the variance $M_W$.
