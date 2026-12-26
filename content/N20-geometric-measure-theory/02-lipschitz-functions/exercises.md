@@ -75,7 +75,7 @@ Construct a Lipschitz function $f \colon \mathbb{R} \to \mathbb{R}$ such that ea
 :::
 
 ::: exercise exr:lipf-lean {level=3 lean=true}
-In Lean with Mathlib, let `A` be a set in a pseudometric space `X`, and let `f` have the constant `L ≥ 0` on `A`. Let `F x` be the greatest lower bound of the numbers `f a + L * dist x a`, `a ∈ A`. Prove that `F = f` on `A`, that `F` has the constant `L`, and that `F` is the largest extension with this constant.
+In Lean with Mathlib, let `A` be a nonempty set in a pseudometric space `X`, and let `f` have the constant `L ≥ 0` on `A`. Let `F x` be the greatest lower bound of the numbers `f a + L * dist x a`, `a ∈ A`. Prove that `F = f` on `A`, that `F` has the constant `L`, and that `F` is the largest extension with this constant.
 :::
 
 ::: exercise exr:lipf-c11 {level=4 source=stein1970}

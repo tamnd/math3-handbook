@@ -95,7 +95,7 @@ The algebraic categories follow from @thm:lim-products-equalizers and its dual.
 
 In the category of a poset, there is at most one morphism between two objects, so every diagram commutes. So limits and colimits are bounds. Recall that a poset is a complete lattice when every subset has a least upper bound and a greatest lower bound.
 
-::: proposition prop:lim-complete-lattice (Complete posets are complete lattices)
+::: proposition prop:lim-complete-lattice (Complete posets are complete lattices) {lean="none: this library has only some of the implications, not the equivalence of the four statements"}
 Let $P$ be a poset, as a category. The following are equivalent.
 
 1. $P$ is complete.
@@ -108,9 +108,6 @@ Let $P$ be a poset, as a category. The following are equivalent.
 A cone over a diagram $D \colon J \to P$ with apex $t$ exists exactly when $t$ is a lower bound of the set of values $\{D(i)\}$, and it is then unique. A morphism of cones from $t$ to $t'$ exists exactly when $t \le t'$. So a limit of $D$ is a greatest lower bound of the set of values. Each subset $A \subseteq P$ is the set of values of the discrete diagram on $A$. So 1 and 2 are equivalent.
 
 Assume 2. Let $A \subseteq P$, and let $U$ be the set of its upper bounds. Let $b$ be the greatest lower bound of $U$. Each $a \in A$ is a lower bound of $U$, so $a \le b$, and $b$ is an upper bound of $A$. Each upper bound $c$ of $A$ lies in $U$, so $b \le c$. So $b$ is the least upper bound of $A$, and 3 holds. Condition 3 implies 2 by definition. The dual argument shows that 3 and 4 are equivalent, since colimits are least upper bounds.
-:::
-
-::: lean prop:lim-complete-lattice
 :::
 
 The subsets of a set, ordered by inclusion, form a complete lattice, with intersections and unions as the bounds. The open sets of a space form a complete lattice too, but its greatest lower bound is the interior of the intersection, not the intersection. The poset $\mathbb{R}$ is not complete, since $\mathbb{R}$ itself has no greatest lower bound. The extended line $[-\infty, \infty]$ is complete, by the [[least-upper-bound|least upper bound]] property of $\mathbb{R}$.

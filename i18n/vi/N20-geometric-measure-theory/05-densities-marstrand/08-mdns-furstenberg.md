@@ -1,7 +1,7 @@
 ---
 title: "Các tập hướng và các tập đường thẳng"
 source: content/N20-geometric-measure-theory/05-densities-marstrand/08-mdns-furstenberg.md
-source_hash: "d4c9cfc7"
+source_hash: "13e0489a"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,5 +55,5 @@ Mọi tập Kakeya trong $\mathbb{R}^3$ có số chiều Hausdorff $3$.
 ::: check chk:mdns-furstenberg
 1. Với những $u$ nào, cận của @thm:mdns-sharp-exceptional bằng cận Kaufman?
 2. Số hạng nào trong ba số hạng ở @eq:mdns-furstenberg nhỏ nhất với $s = \frac12$ và $t = 1$?
-3. Chứng minh rằng $E = \mathbb{R}^2$ và một đường thẳng duy nhất là các trường hợp cực đoan của @def:mdns-furstenberg, và cho biết chúng thỏa mãn định nghĩa với những $s$ và $t$ nào.
+3. Với những $s$ và $t$ nào thì $E = \mathbb{R}^2$ là một tập Furstenberg loại $(s, t)$ (@def:mdns-furstenberg)? Một đường thẳng duy nhất $E$ có phải là một tập như vậy với $s$ và $t$ nào đó không?
 :::

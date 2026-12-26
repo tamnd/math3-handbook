@@ -1,0 +1,12 @@
+key: nilli1991
+type: article
+authors: [A. Nilli]
+title: On the second eigenvalue of a graph
+journal: Discrete Mathematics
+volume: 91
+number: 2
+year: 1991
+pages: 207-210
+doi: 10.1016/0012-365X(91)90112-F
+open: false
+note: A short proof that the second eigenvalue of a regular graph with a large diameter is almost as large as 2 times the root of d - 1.

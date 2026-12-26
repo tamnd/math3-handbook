@@ -13,7 +13,7 @@ Let $V_1, \dots, V_k$ be subspaces of $V$. Their sum $V_1 + \dots + V_k$ is the 
 
 The sum is a subspace: it contains $0 = 0 + \dots + 0$, and sums and multiples of vectors of this form have the same form. For $k = 2$ the definition is the direct sum of A1. The next theorem gives five ways to test a sum. The third one is the test of A1, applied to one subspace at a time.
 
-::: theorem thm:inv-direct-sum-many (Tests for a direct sum)
+::: theorem thm:inv-direct-sum-many (Tests for a direct sum) {lean="none: this library has the tests 1 and 2 for a family and the dimension test only for two subspaces, not the third test"}
 Let $V_1, \dots, V_k$ be subspaces of $V$, and let $S = V_1 + \dots + V_k$. The following statements are equivalent:
 
 1. the sum is direct;
@@ -34,9 +34,6 @@ When each $V_j$ is finite-dimensional, they are also equivalent to:
 2 gives 5: the joined list spans $S$, because each $v_j$ is a combination of $\mathcal{B}_j$. Take a combination of the joined list that is $0$, and let $w_j$ be its part with the vectors of $\mathcal{B}_j$. Then $w_1 + \dots + w_k = 0$ with $w_j$ in $V_j$, so each $w_j = 0$ by 2. The list $\mathcal{B}_j$ is independent, so the weights of $w_j$ are $0$. 5 gives 2: if $v_1 + \dots + v_k = 0$, write each $v_j$ in the basis $\mathcal{B}_j$. This is a combination of the joined list that is $0$, so all its weights are $0$, and each $v_j = 0$.
 
 5 and 4: the joined list spans $S$ and has $\dim V_1 + \dots + \dim V_k$ vectors. A spanning list of $S$ is a basis exactly when its length is $\dim S$ (A1, @thm:basis-exists and @cor:n-vectors-basis). So 5 holds exactly when 4 holds.
-:::
-
-::: lean thm:inv-direct-sum-many
 :::
 
 ::: example ex:inv-three-lines-direct (Three lines in space)

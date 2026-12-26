@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/T3-analytic-number-theory/00-front/01-t3-how-to-use.md
-source_hash: "bb6651f2"
+source_hash: "b3bf7e4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ khác hoặc cần cả một cuốn sách riêng. Miền không chứa không điểm của Vinogradov và Korobov và cận Weil cho các tổng Kloosterman là hai trong số đó. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó. Mười chương kết thúc bằng một mục có tiêu đề bắt đầu bằng “Liên kết”. Mục đó cho thấy nơi chương gặp một cuốn sách mà cuốn sách này không dựa vào. Đó là T2 Lý thuyết số đại số, T9 Phương pháp sàng, T18 Hàm zeta Riemann, N7 Giải tích hàm, N8 Giải tích Fourier và N10 Hệ động lực. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
+Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ khác hoặc cần cả một cuốn sách riêng. Miền không chứa không điểm của Vinogradov và Korobov và cận Weil cho các tổng Kloosterman là hai trong số đó. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó. Bảy chương kết thúc bằng một mục có tiêu đề bắt đầu bằng “Liên kết”, và mục cuối của các Chương 10, 11 và 12 nhìn tới một cuốn sách đang được dự định. Mỗi mục trong mười mục này cho thấy nơi chương gặp một cuốn sách mà cuốn sách này không dựa vào. Đó là T2 Lý thuyết số đại số, T9 Phương pháp sàng, T18 Hàm zeta Riemann, N7 Giải tích hàm, N8 Giải tích Fourier và N10 Hệ động lực. Không mục nào về sau của cuốn sách này dùng một trong mười mục này.
 
 ## Cách đọc
 

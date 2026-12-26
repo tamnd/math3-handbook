@@ -34,8 +34,8 @@ assert beta(1, 1) == Fr(1, 2)
 ALT = ("Two panels, each with two rows of maps. Left: the top row is f from M tensor over R N to P, and the bottom "
        "row is Phi of f from N to Hom over S of M and P. A two-headed arrow in the accent colour joins the rows, "
        "with the rule Phi of f of n is the map m to f of m tensor n. Right: the case Z mod 4, Z mod 6 and Q mod Z. "
-       "The top row is a tensor b to ab over 2, and the bottom row sends b to the map a to ab over 2. Under each "
-       "row: both groups of maps are Z mod 2.")
+       "The top row is a tensor b to ab over 2, and the bottom row sends b to the map a to ab over 2. Below: both "
+       "groups of maps are Z mod 2.")
 
 
 def rows(c, top, bottom, rule, foot):

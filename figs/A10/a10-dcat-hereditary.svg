@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.02pt" height="116.75pt" viewBox="0 0 380.02 116.75">
 <!-- figure a10-dcat-hereditary from figs/A10/a10-dcat-hereditary.py, function hereditary; fig:dcat-hereditary -->
-<metadata id="m3-figure">{"name": "a10-dcat-hereditary", "source": "figs/A10/a10-dcat-hereditary.py", "function": "hereditary", "labels": ["fig:dcat-hereditary"], "sha256": "9d865a42d7b6c5293e171e089a0be654a4b9cdc01ef4b77724f2b30af093ea36", "alt": "Left: four columns for the degrees 0 to 3. Each column has a lower block Z and an upper block L. From each L a colored arrow goes to a colored part of the block Z of the next column, the coboundaries. Right: the same blocks in four rows. Row i has the block L of degree i minus 1 in the column i minus 1 and the block Z of degree i in the column i, with a colored arrow between them. The name of the row is H i."}</metadata>
+<metadata id="m3-figure">{"name": "a10-dcat-hereditary", "source": "figs/A10/a10-dcat-hereditary.py", "function": "hereditary", "labels": ["fig:dcat-hereditary"], "sha256": "7886f70e3d82e18ca8fcc926b46016269079083d322e8a729578d614e51662cc", "alt": "Left: four columns for the degrees 0 to 3. Each column has a lower block Z, and the columns 0, 1 and 2 also have an upper block L. From each L a colored arrow goes to a colored part of the block Z of the next column, the coboundaries. Right: the same blocks in four rows. Row 0 has the block Z of degree 0. For i from 1 to 3 row i has the block L of degree i minus 1 in the column i minus 1 and the block Z of degree i in the column i, with a colored arrow between them. The name of the row is H i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

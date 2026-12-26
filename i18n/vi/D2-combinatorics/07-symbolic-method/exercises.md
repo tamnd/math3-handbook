@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/07-symbolic-method/exercises.md
-source_hash: "fa2703fd"
+source_hash: "fb2cf8e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,14 +18,11 @@ reviewed_by: ""
 3. Vẽ các cây một-hai ngôi có 4 đỉnh, và kiểm tra rằng có $M_3$ cây như vậy.
 :::
 
-::: exercise exr:smb-parts-one-two {level=1 lean=true}
+::: exercise exr:smb-parts-one-two {level=1}
 Gọi $a_{n,k}$ là số hợp thành của $n$ với các phần trong $\{1, 2\}$ và đúng $k$ phần bằng 2.
 
 1. Chứng minh rằng $\sum_{n,k} a_{n,k} x^n u^k = 1/(1 - x - u x^2)$.
 2. Chứng minh rằng $a_{n,k} = \binom{n-k}{k}$, và suy ra $F_{n+1} = \sum_{k} \binom{n-k}{k}$.
-:::
-
-::: lean exr:smb-parts-one-two
 :::
 
 ::: exercise exr:smb-odd-parts {level=2 lean=true}

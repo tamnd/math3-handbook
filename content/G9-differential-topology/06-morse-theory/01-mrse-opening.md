@@ -28,8 +28,8 @@ Near each of the four points the height looks like a quadratic form. At the bott
 
 The chapter proves three things about a function $f$ on a manifold $M$ whose critical points are all of this kind.
 
-1. If no critical value lies between $a$ and $b$, then $f \leq a$ and $f \leq b$ are diffeomorphic (@sec:mrse-regular).
-2. If one critical point of index $\lambda$ lies between them, then $f \leq b$ is $f \leq a$ with one cell of dimension $\lambda$, up to homotopy (@sec:mrse-cells).
+1. If $f^{-1}([a, b])$ is compact and no critical value lies in $[a, b]$, then $f \leq a$ and $f \leq b$ are diffeomorphic (@sec:mrse-regular).
+2. If $f^{-1}([a, b])$ is compact and contains one critical point, of index $\lambda$ and with $a < f < b$ there, then $f \leq b$ is $f \leq a$ with one cell of dimension $\lambda$, up to homotopy (@sec:mrse-cells).
 3. Each manifold has such functions, and they are the usual case (@sec:mrse-existence).
 
 So the table above shows all that can happen, on each manifold and in each dimension. The third column already shows a use of it: $\chi$ goes up by $1$ at a point and at a disc, and it goes down by $1$ at a segment. For the torus the sum is $1 - 1 - 1 + 1 = 0$, although we have chosen only one of its many height functions.

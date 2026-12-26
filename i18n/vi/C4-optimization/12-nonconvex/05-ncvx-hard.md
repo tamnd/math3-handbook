@@ -1,7 +1,7 @@
 ---
 title: "Độ khó và các phương pháp toàn cục"
 source: content/C4-optimization/12-nonconvex/05-ncvx-hard.md
-source_hash: "d5e4333e"
+source_hash: "20c23c25"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Tại $y = 0$ đa thức $p$ có gradient bằng không và ma trận Hesse bằ
 Cho $f$ là L-Lipschitz trên $[a, b]$, và cho $x_1, \dots, x_k$ là các điểm của $[a, b]$. Răng cưa của các điểm này là
 $$ \ell_k(x) = \max_{1 \le i \le k} \big( f(x_i) - L \lvert x - x_i \rvert \big) \le f(x) . $$ {#eq:ncvx-sawtooth}
 **Thuật toán Piyavskii** tính $f$ tại $a$ và $b$, rồi tại một điểm thấp nhất của răng cưa hiện tại. Nó dừng khi giá trị tốt nhất tìm được nằm trong phạm vi $\varepsilon$ so với giá trị nhỏ nhất của răng cưa.
+:::
+
+::: lean def:ncvx-piyavskii
 :::
 
 Giá trị nhỏ nhất của $\ell_k$ là một cận dưới của $\min f$, nên khi dừng giá trị tốt nhất nằm trong phạm vi $\varepsilon$ so với $\min f$, một chứng chỉ mà không phương pháp địa phương nào cho được.

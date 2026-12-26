@@ -1,0 +1,11 @@
+key: openai2026ao
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Beyond the Square-Root Exponent for Depth-Three Boolean Circuits"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Beyond-the-Square-Root-Exponent-for-Depth-Three-Boolean-Circuits-September-23-2026/main.pdf
+open: true
+note: Claims a set in P whose circuits of depth three need more than 2^(c sqrt n) gates for each constant c and all large n. Not refereed.

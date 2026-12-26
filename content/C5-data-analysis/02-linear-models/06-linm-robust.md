@@ -17,7 +17,7 @@ If $T(Z_m)$ is not defined for some $Z_m$, the supremum is taken as $\infty$.
 
 For a regression a point is a pair $(x_i, y_i)$.
 
-::: theorem thm:linm-breakdown (The breakdown of least squares and of the median)
+::: theorem thm:linm-breakdown (The breakdown of least squares and of the median) {lean="none: this library has the breakdown point of least squares, but not that of the median"}
 1. Let $X$ have rank $p$ and a column of ones. The least squares estimator has $\varepsilon^* = 1/n$ at every data set. If $y_i$ is replaced by $y_i + t$, then $\hat\beta$ changes by $t\,(X^{\mathsf T} X)^{-1} x_i$.
 2. The sample median of $n$ numbers has $\varepsilon^* = \lceil n/2 \rceil / n$ at every data set.
 :::
@@ -25,9 +25,6 @@ For a regression a point is a pair $(x_i, y_i)$.
 ::: proof
 1. The estimator $\hat\beta = (X^{\mathsf T} X)^{-1} X^{\mathsf T} y$ is linear in $y$, and $y + t e_i$ adds $t x_i$ to $X^{\mathsf T} y$. The row $x_i$ has the entry 1 of the intercept, so the change $t (X^{\mathsf T} X)^{-1} x_i$ is $t$ times a fixed nonzero vector. One replaced point is enough.
 2. @exr:linm-breakdown-median asks for the proof, a count of the points on each side of the median.
-:::
-
-::: lean thm:linm-breakdown
 :::
 
 For the cars, a typing error of 162 in the fuel economy of the first car, a Chevrolet Chevelle Malibu, moves the slope of @eq:linm-line by 0.30. We want a fit closer to the median that keeps most of the efficiency of the mean.

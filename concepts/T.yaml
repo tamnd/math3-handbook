@@ -3868,3 +3868,33 @@
     vi: định lý Ridout
   home: T8/08-roth/08-drot-places
   prerequisites: [roth-approximation-theorem]
+- id: schmidt-subspace-theorem
+  term:
+    en: Schmidt's subspace theorem
+    vi: định lý không gian con Schmidt
+  home: T8/09-subspace-theorem/01-dsub-opening
+  prerequisites: [roth-approximation-theorem, successive-minima]
+- id: parametric-subspace-theorem
+  term:
+    en: parametric subspace theorem
+    vi: định lý không gian con dạng tham số
+  home: T8/09-subspace-theorem/03-dsub-parametric
+  prerequisites: [schmidt-subspace-theorem, minkowski-second-theorem]
+- id: p-adic-subspace-theorem
+  term:
+    en: p-adic subspace theorem
+    vi: định lý không gian con p-adic
+  home: T8/09-subspace-theorem/08-dsub-general
+  prerequisites: [schmidt-subspace-theorem, place-of-number-field, s-integers]
+- id: norm-form-equation
+  term:
+    en: norm form equation
+    vi: phương trình dạng norm
+  home: T8/09-subspace-theorem/09-dsub-uses
+  prerequisites: [schmidt-subspace-theorem, field-norm]
+- id: subword-complexity-algebraic
+  term:
+    en: theorem of Adamczewski and Bugeaud
+    vi: định lý Adamczewski-Bugeaud
+  home: T8/09-subspace-theorem/09-dsub-uses
+  prerequisites: [p-adic-subspace-theorem, algebraic-number]

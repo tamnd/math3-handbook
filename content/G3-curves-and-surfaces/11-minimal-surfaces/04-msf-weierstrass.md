@@ -27,7 +27,7 @@ $$ \phi_1 = \tfrac12 f \, (1 - g^2) , \qquad \phi_2 = \tfrac{i}{2} f \, (1 + g^2
 ::: lean def:msf-weierstrass-data
 :::
 
-::: theorem thm:msf-weierstrass (The Weierstrass-Enneper formulas)
+::: theorem thm:msf-weierstrass (The Weierstrass-Enneper formulas) {lean="none: this library has only the first fundamental form at one point, not that the surface is minimal and not its normal"}
 Let $(f, g)$ be Weierstrass data with the surface $\mathbf{x}$. Then
 $$ E = G = \lambda^2 = \tfrac14 \lvert f \rvert^2 \big( 1 + \lvert g \rvert^2 \big)^2 , \qquad F = 0 . $$
 So $\mathbf{x}$ is regular exactly at the points with $f(z) \ne 0$. There it is minimal, and its unit normal is
@@ -46,9 +46,6 @@ $$ \sum_k n_k \phi_k = f \big( (1 - g^2)\operatorname{Re} g + i(1 + g^2)\operato
 The real and the imaginary parts of this sum are $\langle \mathbf{n}, \mathbf{x}_u \rangle$ and $-\langle \mathbf{n}, \mathbf{x}_v \rangle$. So $\mathbf{n}$ is normal to the surface, and $\lVert \mathbf{n} \rVert = 1 + \lvert g \rvert^2$. For the sign, the third coordinate of $\mathbf{x}_u \times \mathbf{x}_v$ is
 $$ \operatorname{Re}\phi_2 \operatorname{Im}\phi_1 - \operatorname{Re}\phi_1 \operatorname{Im}\phi_2 = \operatorname{Im}\big( \phi_1 \bar\phi_2 \big) = \tfrac14 \lvert f \rvert^2 \big( \lvert g \rvert^4 - 1 \big) = \lambda^2 \, \frac{\lvert g \rvert^2 - 1}{1 + \lvert g \rvert^2} , $$
 which is the third coordinate of $\lambda^2 \mathbf{n}/\lVert \mathbf{n} \rVert$. This fixes the sign where $\lvert g \rvert \ne 1$. If $g$ is not constant, these points are dense, and the sign holds everywhere by continuity. If $g$ is constant, the surface lies in a plane, and a direct computation of $\mathbf{x}_u \times \mathbf{x}_v$ gives the sign.
-:::
-
-::: lean thm:msf-weierstrass
 :::
 
 The normal @eq:msf-normal is the point of the unit sphere whose stereographic projection @eq:rsf-stereo is $g(z)$, by @eq:rsf-stereo-inverse. So $g$ is the Gauss map, read in the stereographic chart, and $f$ fixes the size of the surface.
@@ -119,7 +116,7 @@ The tests check the result against @def:msf-enneper for the data $(1, z)$. For t
 
 The angle $t$ of @alg:msf-weierstrass multiplies each $\phi_k$ by $e^{it}$. This keeps both sums of @eq:msf-isotropic, so it gives a new minimal surface with the same $\lambda$. The surface with $t = \pi/2$ is the [conjugate surface]{.idx}, and the whole family is the **associate family**. It exists for every minimal surface, not only for polynomial data.
 
-::: proposition prop:msf-associate-family (The associate family)
+::: proposition prop:msf-associate-family (The associate family) {lean="none: this library has only that the first fundamental form stays the same at one point, not the existence of the conjugate chart"}
 Let $\mathbf{x} \colon B \to \mathbb{R}^3$ be a minimal chart with isothermal coordinates on an open disc $B$. Then there is a minimal chart $\mathbf{x}^*$ on $B$ with $\phi^* = i\phi$ in the notation of @eq:msf-phi, unique up to a translation. For each $t$ the map
 $$ \mathbf{x}_t = \cos t \, \mathbf{x} + \sin t \, \mathbf{x}^* $$
 is minimal and isothermal with the same $\lambda$ as $\mathbf{x}$, and it has the same unit normal $N(u, v)$. So the maps $\mathbf{x}(u, v) \mapsto \mathbf{x}_t(u, v)$ are local isometries.
@@ -133,9 +130,6 @@ and $\Delta x^*_k = \partial_u\partial_v x_k - \partial_v\partial_u x_k = 0$. Th
 For the normal, write $\phi = \mathbf{a} + i\mathbf{b}$ with real vectors $\mathbf{a} = \mathbf{x}_u$ and $\mathbf{b} = -\mathbf{x}_v$. The cross product, extended to complex vectors by the same formula, gives $\phi \times \bar\phi = -2i \, \mathbf{a} \times \mathbf{b}$, so
 $$ \mathbf{x}_u \times \mathbf{x}_v = -\mathbf{a} \times \mathbf{b} = -\tfrac{i}{2} \, \phi \times \bar\phi . $$
 For $\phi_t = e^{it}\phi$ the factor $e^{it} e^{-it} = 1$ drops out, so $\mathbf{x}_{t,u} \times \mathbf{x}_{t,v} = \mathbf{x}_u \times \mathbf{x}_v$. The last claim follows from @thm:ffm-isometry-criterion.
-:::
-
-::: lean prop:msf-associate-family
 :::
 
 For polynomial data the conjugate surface is the surface of the data $(if, g)$, and $\mathbf{x}_t$ is the surface of $(e^{it} f, g)$. For the catenoid $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ the numbers @eq:msf-phi are

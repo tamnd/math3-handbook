@@ -103,7 +103,7 @@ Let $A \subset \mathbb{R}^n$ be compact. Then $\dim_H A$ is the supremum of the 
 :::
 
 ::: proof
-If $I_s(\mu) < \infty$ for such a measure, then $\mathcal{H}^s(A) \ge \mathcal{H}^s_\infty(A) > 0$ by @lem:mdns-energy, so $\dim_H A \ge s$. Conversely let $0 < s < \dim_H A$, and choose $t$ with $s < t < \dim_H A$. Then $\mathcal{H}^t(A) > 0$, and @thm:mdns-frostman gives a measure on $A$ with $\mu(\overline{B}(x, r)) \le r^t$. By the first part of @lem:mdns-energy its $s$-energy is finite.
+If $I_s(\mu) < \infty$ for such a measure, then $\mathcal{H}^s(A) \ge \mathcal{H}^s_\infty(A) > 0$ by @lem:mdns-energy, so $\dim_H A \ge s$. Conversely let $0 < s < \dim_H A$, and choose $t$ with $s < t < \dim_H A$. Then $\mathcal{H}^t(A) > 0$, and @thm:mdns-frostman gives a nonzero measure on $A$ with $\mu(\overline{B}(x, r)) \le r^t$. By the first part of @lem:mdns-energy its $s$-energy is finite.
 :::
 
 For $s = \dim_H A$ itself a finite $s$-energy is possible only if $\mathcal{H}^s(A) = \infty$ (@exr:mdns-infinite-measure).

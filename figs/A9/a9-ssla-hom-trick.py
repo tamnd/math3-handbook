@@ -5,10 +5,10 @@ A diagram with no computed numbers. The heights a = 0 and a = 1 on the left are 
 
 from mhb.figlib import FULL, figure, tint
 
-ALT = ("On the left two horizontal levels inside a frame named script V. The lower level, a = 0, is shaded and named "
-       "script W. The upper level is a = 1. An oblique line C psi through 0 meets the upper level at the point psi. An "
-       "arrow leads to the right picture: a box V split into W and ker psi, with psi equal to the identity on W and 0 on "
-       "ker psi.")
+ALT = ("On the left two horizontal levels inside a frame named script V. The lower level, a = 0, is a thick colored "
+       "line named script W. The upper level is a = 1. An oblique line C psi through 0 meets the upper level at the "
+       "point psi. An arrow leads to the right picture: a box V split into W and ker psi, with psi equal to the "
+       "identity on W and 0 on ker psi.")
 
 
 @figure("a9-ssla-hom-trick", size=(FULL, 1.95), alt=ALT)

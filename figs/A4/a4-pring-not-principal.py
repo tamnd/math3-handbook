@@ -22,9 +22,8 @@ assert IN_XY == set(PTS) - {(0, 0)} and len(IN_X) == M * (M + 1)
 assert not any({p for p in PTS if divides(g, p)} == IN_XY for g in PTS)
 
 ALT = ("Two grids of dots for the monomials x^i y^j with i and j from 0 to 4. Left, the ideal (x, y): every dot is "
-       "filled except the one at the corner, and two shaded strips, i at least 1 and j at least 1, overlap in the "
-       "quadrant i, j at least 1. Right, the ideal (x): the dots with i at least 1 are filled and shaded, and the "
-       "column i = 0 is hollow.")
+       "filled except the one at the corner, and the region where i or j is at least 1 is shaded. Right, the ideal "
+       "(x): the dots with i at least 1 are filled and shaded, and the column i = 0 is hollow.")
 
 
 def grid(c, members, shades, title):

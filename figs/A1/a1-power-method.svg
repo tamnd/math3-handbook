@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.58pt" height="205.27pt" viewBox="0 0 163.58 205.27">
 <!-- figure a1-power-method from figs/A1/a1-power-method.py, function power_method; fig:power-method -->
-<metadata id="m3-figure">{"name": "a1-power-method", "source": "figs/A1/a1-power-method.py", "function": "power_method", "labels": ["fig:power-method"], "sha256": "da6ad3451c6934a293717685c3cc19d2ebff30bdc44ff912d9947b99c0bdbe09", "alt": "An arc of the unit circle with five arrows from the centre. They start along the horizontal axis and close in on a diagonal line, each step taking a smaller turn. A second, dashed line goes down to the right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-power-method", "source": "figs/A1/a1-power-method.py", "function": "power_method", "labels": ["fig:power-method"], "sha256": "c97a7a0df1315de0302ea5a4b0086e6648e234d28ff9c4baff53430e0a2b19ff", "alt": "An arc of the unit circle with six arrows from the centre, the last two almost on top of each other. They start along the horizontal axis and close in on a diagonal line, each step taking a smaller turn. A second, dashed line goes down to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

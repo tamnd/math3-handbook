@@ -1,7 +1,7 @@
 ---
 title: "Phép trung bình hóa"
 source: content/C8-classical-mechanics/11-perturbation-kam/02-kam-averaging.md
-source_hash: "543dffe1"
+source_hash: "33a59e2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $D \subseteq \mathbb{R}^m$ mở, và cho $f \colon D \times \mathbb{R} \to \
 $$ C = 2\pi B(1 + LT)e^{LT} . $$ {#eq:kam-averaging-constant}
 Khi đó với $0 < \varepsilon < \rho/C$ nghiệm của $x' = \varepsilon f(x, t)$, $x(0) = x_0$ tồn tại trên $[0, T/\varepsilon]$, và
 $$ \lvert x(t) - Y(\varepsilon t)\rvert \le C\varepsilon \qquad \text{với } 0 \le t \le \frac T\varepsilon . $$ {#eq:kam-averaging-bound}
+:::
+
+::: lean thm:kam-averaging
 :::
 
 Bạn chứng minh điều này trong @exr:kam-averaging. Ý chính thì ngắn. Cho $y(t) = Y(\varepsilon t)$ và $g = f - \bar f$. Tích phân $G(x, t) = \int_0^tg(x, s)\,ds$ tuần hoàn theo $t$, vì $g$ có trung bình $0$. Vậy nó vẫn bị chặn, dù thời gian dài. Điểm $y(s)$ di chuyển với tốc độ nhiều nhất là $\varepsilon B$, và điều này thêm một số hạng bị chặn thứ hai. Do đó $\varepsilon\int_0^tg(y(s), s)\,ds$ có cỡ $\varepsilon$, và bất đẳng thức Gronwall làm phần còn lại. Ta còn phải chứng tỏ rằng $x$ không rời $D$ trước thời điểm $T/\varepsilon$.
@@ -51,6 +54,9 @@ Xét $\varphi' = \nu(I) + \varepsilon f(\varphi, I)$, $I' = \varepsilon g(\varph
 $$ J' = \varepsilon\,\bar g(J) , \qquad \bar g(J) = \frac1{(2\pi)^n}\int_{[0, 2\pi]^n}g(\varphi, J)\,d\varphi_1 \cdots d\varphi_n . $$ {#eq:kam-torus-mean}
 :::
 
+::: lean def:kam-averaging-principle
+:::
+
 Đây là một nguyên lý chứ không phải một định lý. Với một $\nu$ không cộng hưởng, @prop:larn-weyl làm cho nó có vẻ hợp lý: các trung bình theo thời gian là các trung bình trên xuyến. Với $n = 1$ và $\nu(I) \ge \nu_0 > 0$ nó là một định lý. Ta có thể lấy góc làm thời gian mới, và khi đó @thm:kam-averaging áp dụng được, sai khác các số hạng cỡ $\varepsilon^2$ trong $dI/d\varphi$. Với $n \ge 2$ nó có thể sai.
 
 ::: example ex:kam-averaging-fails (Một cộng hưởng)
@@ -79,6 +85,9 @@ với $\psi(0) = \phi(0)$ và $\psi'(0) = \phi'(0)$.
 1. Tồn tại $C$ và $\Omega_0$ sao cho $\lvert\phi(t) - \psi(t)\rvert \le C/\Omega$ với $0 \le t \le T$ và $\Omega \ge \Omega_0$.
 2. Nếu $d^2\Omega^2 > 2g\ell$, thì $V$ có một cực tiểu địa phương ngặt tại $\psi = 0$, và các cực đại gần nhất ở $\cos\psi = 2g\ell/(d^2\Omega^2)$.
 3. Nếu $d^2\Omega^2 \le 2g\ell$, thì $V$ có một cực đại địa phương ngặt tại $\psi = 0$.
+:::
+
+::: lean prop:kam-kapitza
 :::
 
 Bạn chứng minh điều này trong @exr:kam-kapitza. Điều kiện chính là điều kiện của @prop:sosc-kapitza. Số hạng mới có một ý nghĩa. Phần nhanh của $\phi'$ là $-\frac a\ell\sin\Omega t\sin\phi$, và trung bình của nửa bình phương của nó là $\frac{a^2}{4\ell^2}\sin^2\phi$. Vậy thế lấy trung bình là thế năng cộng với động năng trung bình của chuyển động nhanh, cả hai chia cho $m\ell^2$. Năng lượng này bằng $0$ tại $\phi = 0$ và lớn với một con lắc nằm ngang. Nó đẩy con lắc về phía đường thẳng đứng.

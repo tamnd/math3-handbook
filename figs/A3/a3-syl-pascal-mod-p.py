@@ -32,8 +32,8 @@ for n in range(1, N):
 
 ALT = ("A triangle of 27 rows of small dots: Pascal's triangle with each entry shaded by its remainder modulo 3, "
        "white for 0, light for 1 and dark for 2. The white entries form a pattern of triangles in triangles. In each "
-       "row n one entry is ringed, the entry C(n, 3^k) where 3^k is the largest power of 3 that divides n, and none "
-       "of the ringed entries is white.")
+       "row n from 1 on one entry is ringed, the entry C(n, 3^k) where 3^k is the largest power of 3 that divides n, "
+       "and none of the ringed entries is white.")
 
 
 @figure("a3-syl-pascal-mod-p", size=(FULL * 0.8, 2.9), alt=ALT)

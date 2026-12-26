@@ -1,0 +1,12 @@
+key: ko1982
+type: article
+authors: [Ker-I Ko]
+title: Some observations on the probabilistic algorithms and NP-hard problems
+journal: Information Processing Letters
+volume: 14
+number: 1
+year: 1982
+pages: 39-43
+doi: 10.1016/0020-0190(82)90139-9
+open: false
+note: Relations between NP and the classes BPP and RP.

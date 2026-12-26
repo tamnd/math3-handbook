@@ -9,7 +9,7 @@ title: Summary
 - The sum of $\frac{\log p}{p}$ over a class is $\frac{\log x}{\varphi(q)} + O_q(1)$ (@thm:anpr-dirichlet), and the sum of $\frac1p$ has a constant $B(q, a)$ (@cor:anpr-mertens).
 - $L(1 + it, \chi) \ne 0$ (@thm:anpr-line), and so all classes prime to $q$ have the same share of the primes in the limit (@thm:anpr-prime-number).
 - The squares of primes are only in classes of squares, with the size $\frac{\sqrt x}{\log x}$ (@prop:anpr-squares).
-- There are primes with any given Legendre symbols (@prop:anpr-prescribed-symbols). A square modulo almost all primes is a square (@cor:anpr-squares).
+- There are primes with any given Legendre symbols (@prop:anpr-prescribed-symbols). A number that is a square modulo all but finitely many primes is a square (@cor:anpr-squares).
 - A sieve counts the classes and finds all changes of the leader (@alg:anpr-class-count, @alg:anpr-race).
 
 ## Symbols

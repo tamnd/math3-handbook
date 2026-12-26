@@ -104,3 +104,6 @@ theorem qnwt_newton_linear (a b x : ℝ) (ha : a ≠ 0) :
   sorry
 ```
 :::
+
+::: lean exr:qnwt-lean-newton-linear
+:::

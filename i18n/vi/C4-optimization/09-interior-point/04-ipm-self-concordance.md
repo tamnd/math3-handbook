@@ -1,7 +1,7 @@
 ---
 title: "Tính tự tương hợp"
 source: content/C4-optimization/09-interior-point/04-ipm-self-concordance.md
-source_hash: "900b281e"
+source_hash: "630ee693"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi lần định tâm của phương pháp hàm chắn là một lần chạy
 Cho $f$ lồi và thuộc lớp $C^3$ trên một tập lồi mở $D \subseteq \mathbb{R}^n$. Khi đó $f$ là **tự tương hợp** nếu với mọi $x \in D$ và $v \in \mathbb{R}^n$, hàm $\phi(s) = f(x + sv)$ thỏa mãn
 $$ \lvert \phi'''(s) \rvert \le 2 \, \phi''(s)^{3/2} $$ {#eq:ipm-self-concordant}
 với mọi $s$ sao cho $x + sv \in D$.
+:::
+
+::: lean def:ipm-self-concordant
 :::
 
 Các hàm tuyến tính và các hàm bậc hai lồi là tự tương hợp, vì $\phi''' = 0$. Với $\phi(s) = -\log s$ ta được $\phi'' = 1/s^2$ và $\phi''' = -2/s^3$, nên @eq:ipm-self-concordant đúng với dấu bằng. Hằng số $2$ chỉ là một cách chọn thang đo, chọn sao cho $-\log$ thỏa mãn nó đúng với dấu bằng. Hàm $e^s$ không tự tương hợp, vì $\phi'''/\phi''^{3/2} = e^{-s/2}$ không bị chặn (@exr:ipm-log-self-concordant).

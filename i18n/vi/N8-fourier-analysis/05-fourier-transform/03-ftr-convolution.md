@@ -1,7 +1,7 @@
 ---
 title: "Tích chập, đạo hàm và sự giảm"
 source: content/N8-fourier-analysis/05-fourier-transform/03-ftr-convolution.md
-source_hash: "85b036b7"
+source_hash: "47a3b628"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Tích chập không có phần tử đơn vị trong $L^1(\mathbb{R}^n)$. Nếu 
 
 Phép lấy đạo hàm theo $x$ trở thành phép nhân với $2\pi i \xi_j$, và phép nhân với $x_j$ trở thành phép lấy đạo hàm theo $\xi$. Ta viết $\partial_j$ cho $\frac{\partial}{\partial x_j}$.
 
-::: proposition prop:ftr-derivative (Đạo hàm và mômen)
+::: proposition prop:ftr-derivative (Đạo hàm và mômen) {lean="none: thư viện này chỉ có kết quả cho một biến, chưa có cho mọi số chiều"}
 Cho $f \in L^1(\mathbb{R}^n)$ và $1 \le j \le n$.
 
 1. Nếu $f$ thuộc lớp $C^1$ và $\partial_j f \in L^1(\mathbb{R}^n)$ thì $\widehat{\partial_j f}(\xi) = 2\pi i \xi_j \, \hat f(\xi)$.
@@ -37,9 +37,6 @@ $$ \int_{\mathbb{R}} \partial_1 f(t, x') \, e^{-2\pi i t \xi_1} \, dt = 2\pi i \
 Nhân với $e^{-2\pi i x' \cdot \xi'}$ và lấy tích phân theo $x'$.
 
 Phần 2. Đạo hàm của $f(x) e^{-2\pi i x \cdot \xi}$ theo $\xi_j$ là $-2\pi i x_j f(x) e^{-2\pi i x \cdot \xi}$, có môđun $2\pi |x_j f(x)|$, một hàm trội khả tích không phụ thuộc vào $\xi$. Theo @thm:mct-parameter-derivative, ta có thể lấy đạo hàm dưới dấu tích phân. Đạo hàm là $\hat g$, và nó liên tục theo @thm:ftr-riemann-lebesgue.
-:::
-
-::: lean prop:ftr-derivative
 :::
 
 Lặp lại hai phần này cho các quy tắc với đa chỉ số. Với $\alpha = (\alpha_1, \dots, \alpha_n)$, viết $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$ và $|\alpha| = \alpha_1 + \dots + \alpha_n$. Nếu $f$ thuộc lớp $C^k$ và $\partial^\alpha f \in L^1$ với $|\alpha| \le k$ thì

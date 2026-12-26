@@ -25,7 +25,7 @@ So a class lies in $\sigma\,(\tau\,t)$ when its preimage under $\tau \circ \sigm
 
 ## The paradox
 
-::: theorem thm:univ-hurkens (Hurkens)
+::: theorem thm:univ-hurkens (Hurkens) {lean="none: this library has only a form of the argument in Lean itself, not the statement on the system λU⁻"}
 In λU⁻, with the definitions of @eq:univ-hurkens-defs, the terms
 $$ \ell_1 = \lambda p{:}\mathcal{P}U.\,\lambda h_1{:}\Pi x{:}U.\,(\sigma\,x\,p \to p\,x).\,h_1\,\Omega\,(\lambda x{:}U.\,h_1\,(\tau\,(\sigma\,x))) $$
 $$ \ell_2 = \lambda h_0.\,h_0\,\Delta\,(\lambda x{:}U.\,\lambda h_2{:}\sigma\,x\,\Delta.\,\lambda h_3.\,h_3\,\Delta\,h_2\,(\lambda p{:}\mathcal{P}U.\,h_3\,p')) \, (\lambda p{:}\mathcal{P}U.\,h_0\,p'), $$
@@ -38,9 +38,6 @@ So $\ell_2\,\ell_1 : \bot$ is a closed term of λU⁻.
 The first type says that $\Omega$ lies in each inductive class. Let $p$ be a class and $h_1$ a proof that it is inductive. Then $h_1\,\Omega$ needs a proof of $\sigma\,\Omega\,p$. By @eq:univ-sigma-tau, $\sigma\,\Omega\,p$ is β-equal to $\Pi x{:}U.\,\sigma\,x\,p' \to p'\,x$, which says that $p'$ is inductive. So we take $x : U$ and a proof $h$ of $\sigma\,x\,p'$, and we must prove $p'\,x$, that is $p\,(\tau\,(\sigma\,x))$. The term $h_1\,(\tau\,(\sigma\,x))$ proves it from a proof of $\sigma\,(\tau\,(\sigma\,x))\,p$, which is β-equal to $\sigma\,x\,p'$ by @eq:univ-sigma-tau with $t = \sigma\,x$. So $h_1\,(\tau\,(\sigma\,x))$ itself has the type $\sigma\,x\,p' \to p'\,x$, by conversion, and $\ell_1$ is typed.
 
 For $\ell_2$, let $h_0$ be a proof that $\Omega$ lies in each inductive class. First, $\Delta$ is inductive. Let $x : U$ and $h_2 : \sigma\,x\,\Delta$, and let $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$; we derive $\bot$, which proves $\Delta\,x$. The term $h_3\,\Delta\,h_2$ proves $\Delta\,(\tau\,(\sigma\,x))$, a negation, so it needs a proof that $\sigma\,(\tau\,(\sigma\,x))\,p$ implies $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$ for every $p$. By @eq:univ-sigma-tau the hypothesis is $\sigma\,x\,p'$, and $h_3\,p'$ sends it to $p'\,(\tau\,(\sigma\,x))$, which is the conclusion. So $h_0\,\Delta\,(\dots)$ proves $\Delta\,\Omega$, that is $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$. Last, for each $p$ a proof of $\sigma\,\Omega\,p$ says that $p'$ is inductive, by @eq:univ-sigma-tau, and $h_0\,p'$ turns it into $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$. This is the argument that $\Delta\,\Omega$ refutes, and $\ell_2$ is typed. Each step uses only the rules of λU⁻ and conversion by β.
-:::
-
-::: lean thm:univ-hurkens
 :::
 
 In the reading above, $\Omega$ is well founded, since it lies in each inductive class, and the proof of $\ell_2$ shows that $\tau\,(\sigma\,\Omega)$ is a predecessor of $\Omega$, while $\Delta\,\Omega$ says that it is not. It is the order of all well-founded orders, which is well founded and smaller than itself, as in the paradox of Burali-Forti (@thm:wo-burali-forti). @fig:univ-hurkens draws the chain of terms.

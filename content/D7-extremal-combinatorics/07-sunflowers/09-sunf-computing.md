@@ -76,7 +76,7 @@ Let $r = 3$, and give the program the pairs $23$, $12$, $34$, $56$ in this order
 
 ## Largest families
 
-For small ground sets a program can find the largest families without a sunflower. It decides for one set after the other whether the set is in the family. It goes back if the new set closes a sunflower, or if the sets that remain cannot beat the record.
+For small ground sets a program can find the largest families without a sunflower. It decides for one set after the other whether the set is in the family. It goes back if the new set closes a sunflower, or if the sets that remain cannot reach the record.
 
 ```go file=examples/D7/sunflowers/sunflowers.go region=largest
 var fam []Set

@@ -68,7 +68,7 @@ Then $(v, v) = \sum_{\alpha \in P}\sum_{\beta \in M} c_\alpha(-c_\beta)(\alpha, 
 
 ## Bases exist
 
-::: theorem thm:rsys-base-exists (Bases from regular vectors)
+::: theorem thm:rsys-base-exists (Bases from regular vectors) {lean="none: this library has only the existence of a base, not that the bases are the sets Δ(γ) of the regular vectors γ"}
 Let $\Phi$ be a root system in $E$.
 
 1. If $\gamma \in E$ is regular, then $\Delta(\gamma)$ is a base of $\Phi$, and its set of positive roots is $\Phi^+(\gamma)$.
@@ -85,9 +85,6 @@ In particular $\Phi$ has a base.
 2. Let $\Delta$ be a base with the positive roots $\Phi^+$. Since $\Delta$ is a basis of $E$, the linear map $E \to \mathbb{R}^\ell$, $v \mapsto ((v, \alpha))_{\alpha \in \Delta}$, is injective: a vector orthogonal to a basis is $0$. The dimensions are equal, so it is bijective. So there is $\gamma \in E$ with $(\gamma, \alpha) = 1$ for all $\alpha \in \Delta$. For a root $\beta = \sum k_\alpha\alpha$ we get $(\beta, \gamma) = \sum k_\alpha$. This is a positive integer if $\beta \in \Phi^+$ and a negative one if $\beta \in \Phi^-$. So $\gamma$ is regular, and $\Phi^+(\gamma) = \Phi^+$.
 
 Let $\alpha \in \Delta$. If $\alpha = \beta_1 + \beta_2$ with $\beta_1, \beta_2 \in \Phi^+(\gamma)$, then $1 = (\alpha, \gamma) = (\beta_1, \gamma) + (\beta_2, \gamma) \geq 2$, a contradiction. So $\alpha \in \Delta(\gamma)$, and $\Delta \subseteq \Delta(\gamma)$. By part 1 both sets are bases of $\Phi$, so both have $\ell$ elements. So $\Delta = \Delta(\gamma)$.
-:::
-
-::: lean thm:rsys-base-exists
 :::
 
 The proof uses (R4) in @lem:rsys-obtuse, where the difference of two roots has to be a root. (R2) enters at the same place, through @prop:rsys-pairs. (R3) enters twice: it gives $-\alpha \in \Phi$, and it is used in the proof of @cor:rsys-difference. The spanning condition in (R1) gives (B1).

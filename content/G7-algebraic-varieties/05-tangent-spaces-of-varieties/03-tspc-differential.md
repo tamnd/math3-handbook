@@ -6,11 +6,8 @@ title: The differential
 
 Let $\varphi : X \to Y$ be a morphism of quasi-projective varieties with $\varphi(p) = q$. The pullback $\varphi^* : \mathcal{O}_{Y,q} \to \mathcal{O}_{X,p}$ takes functions that vanish at $q$ to functions that vanish at $p$. So it takes $\mathfrak{m}_q$ into $\mathfrak{m}_p$ and $\mathfrak{m}_q^2$ into $\mathfrak{m}_p^2$, and it gives a linear map $\mathfrak{m}_q/\mathfrak{m}_q^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$.
 
-::: definition def:tspc-differential (Differential)
+::: definition def:tspc-differential (Differential) {lean="none: this library has only the matrix of partial derivatives as a linear map, not the map between the tangent spaces of the varieties"}
 The **differential of a morphism** $\varphi : X \to Y$ at $p$ is the linear map $d_p\varphi : T_pX \to T_{\varphi(p)}Y$ that is dual to the map $\mathfrak{m}_{\varphi(p)}/\mathfrak{m}_{\varphi(p)}^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ of $\varphi^*$. For derivations it is $D \mapsto D \circ \varphi^*$.
-:::
-
-::: lean def:tspc-differential
 :::
 
 In coordinates we get the usual matrix. Let $X \subseteq \mathbb{A}^m$ and $Y \subseteq \mathbb{A}^n$ be affine, and let $\varphi = (\varphi_1, \dots, \varphi_n)$ with polynomials $\varphi_j$. The derivation $D_v$ takes the pullback $\varphi_j$ of the coordinate $y_j$ to $d_p\varphi_j(v)$. So

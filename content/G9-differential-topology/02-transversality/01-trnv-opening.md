@@ -28,7 +28,7 @@ All manifolds are smooth, Hausdorff and second countable. The letters $M$, $N$ a
 
 Let $Z \subseteq N$ be an embedded submanifold without boundary. A smooth map $f \colon X \to N$ is transverse to $Z$ at a point $x$ if $f(x) \notin Z$, or if
 $$ df_x(T_xX) + T_{f(x)}Z = T_{f(x)}N . $$ {#eq:trnv-transverse-at}
-It is transverse to $Z$, written $f \pitchfork Z$, if this holds at each $x \in X$. For a map without boundary this is @def:pou-transverse. A submersion is transverse to every $Z$. If $\dim X < \operatorname{codim} Z$, then $f \pitchfork Z$ means that $f(X)$ misses $Z$.
+It is transverse to $Z$, written $f \pitchfork Z$, if this holds at each $x \in X$. If $X$ has no boundary, this is @def:pou-transverse. A submersion is transverse to every $Z$. If $\dim X < \operatorname{codim} Z$, then $f \pitchfork Z$ means that $f(X)$ misses $Z$.
 
 ::: example ex:trnv-planes (Two planes in dimension 4)
 Let $P$ be the plane of the points $(x_1, x_2, 0, 0)$ in $\mathbb{R}^4$, and let $Q$ be spanned by $(\mathbf{a}, \mathbf{b})$ and $(\mathbf{c}, \mathbf{d})$ with $\mathbf{a}, \mathbf{b}, \mathbf{c}, \mathbf{d} \in \mathbb{R}^2$. The planes span $\mathbb{R}^4$ exactly if the $2 \times 2$ matrix $D$ with the columns $\mathbf{b}$ and $\mathbf{d}$ is invertible. In this case they are transverse, and they meet in $\mathbf{0}$ only. If $D$ is singular, they meet in a line or are equal, and they are not transverse. Replace $D$ by $D + sI$. Its determinant is a polynomial in $s$ of degree $2$, so it is not $0$ for each small $s \neq 0$.

@@ -1,0 +1,6 @@
+# The labels of figs/F14/f14-mnct-kelly.py in Vietnamese.
+'triangle': 'tam giác'
+'nat': 'tự nhiên'
+'?': '?'
+alt:
+  f14-mnct-kelly: "Một ngũ giác với các đỉnh ((XI)A)B ở trên cùng, (XI)(AB) ở bên phải, X(I(AB)) ở dưới bên phải, X((IA)B) ở dưới bên trái và (X(IA))B ở bên trái. Bên trong có (XA)B và X(AB), với các mũi tên bỏ I đi từ các đỉnh. Trong năm mặt, hai mặt ghi tam giác, hai mặt ghi tự nhiên, và mặt cuối cùng, ở phía dưới, có một dấu hỏi."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.82pt" height="96.68pt" viewBox="0 0 301.82 96.68">
 <!-- figure a2-dual-double-dual from figs/A2/a2-dual-double-dual.py, function double; fig:dual-double-dual -->
-<metadata id="m3-figure">{"name": "a2-dual-double-dual", "source": "figs/A2/a2-dual-double-dual.py", "function": "double", "labels": ["fig:dual-double-dual"], "sha256": "2a0e12af30168633e3acec804e3437b91059ff8192bc71987f982534b20d56e0", "alt": "A triangle of three spaces: V on the left, V star at the top and V double star on the right. A solid arrow along the bottom from V to V double star is labelled v maps to evaluation at v, no basis. Two dashed arrows, from V to V star and from V star to V double star, are labelled needs a basis."}</metadata>
+<metadata id="m3-figure">{"name": "a2-dual-double-dual", "source": "figs/A2/a2-dual-double-dual.py", "function": "double", "labels": ["fig:dual-double-dual"], "sha256": "5afbe18e8121a32a029bb7097e3133b39862d9e1ca90d434d0d9c84cb12be2da", "alt": "A triangle of three spaces: V on the left, V star at the top and V double star on the right. A solid arrow along the bottom from V to V double star is labelled v maps to evaluation at v. Two dashed arrows, from V to V star and from V star to V double star, are labelled needs a basis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

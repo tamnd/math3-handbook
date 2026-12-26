@@ -1,7 +1,7 @@
 ---
 title: "Entropy của một ánh xạ"
 source: content/N16-ergodic-theory/08-entropy/03-kse-entropy.md
-source_hash: "4dcc722c"
+source_hash: "d325ecdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,5 +67,5 @@ Chiều ngược lại đúng với các phép dịch Bernoulli hai phía có h�
 ::: check chk:kse-entropy
 1. Entropy của ánh xạ đồng nhất là bao nhiêu?
 2. Với một hệ, $H(\xi_0^{0}) = 1$ và $H(\xi_0^{1}) = 1.4$ bit. Các cận trên tốt nhất cho $h_\mu(T, \xi)$ từ $a_1$, từ $a_2$ và từ $b_1$ là gì?
-3. Cho $\xi$ và mọi ảnh $T^{-j}\xi$ của nó độc lập với nhau. Tìm $h_\mu(T, \xi)$.
+3. Cho $\xi$ và mọi nghịch ảnh $T^{-j}\xi$ của nó độc lập với nhau. Tìm $h_\mu(T, \xi)$.
 :::

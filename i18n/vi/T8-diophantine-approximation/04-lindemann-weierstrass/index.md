@@ -1,7 +1,7 @@
 ---
 title: "Định lý Lindemann-Weierstrass"
 source: content/T8-diophantine-approximation/04-lindemann-weierstrass/index.md
-source_hash: "9b7eb88d"
+source_hash: "89c38546"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hữu hạn hàm mũ với số mũ đại số và hệ số đại số có th
 Các số mũ $0$, $\sqrt[3]{2}$ và $1 + i$ của một tổng $\beta_1 + \beta_2e^{\sqrt[3]{2}} + \beta_3e^{1+i}$ là các điểm đặc. Các điểm rỗng là các liên hợp khác của chúng trên $\mathbb{Q}$, với $\omega = e^{2\pi i/3}$.
 :::
 
-Chương 3 đã chứng minh rằng $e$ và $\pi$ siêu việt. Chương này chứng minh một định lý chứa cả hai kết quả đó. Định lý này cũng cho ta các giá trị của $\exp$, $\sin$, $\cos$, $\tan$ và $\log$ tại các điểm đại số chỉ trong một bước.
+Chương 3 đã chứng minh rằng $e$ và $\pi$ siêu việt. Chương này chứng minh một định lý chứa cả hai kết quả đó. Chỉ trong một bước, định lý này cũng giải quyết câu hỏi về tính siêu việt của các giá trị của $\exp$, $\sin$, $\cos$, $\tan$ và $\log$ tại các điểm đại số.
 
 ## Mục tiêu
 

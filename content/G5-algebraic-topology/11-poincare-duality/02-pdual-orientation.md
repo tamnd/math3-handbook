@@ -12,13 +12,13 @@ and $H_k(M \mid x; R)$ when $A = \{ x \}$. We drop $R$ when $R = \mathbb{Z}$. Fo
 
 By @prop:exc-manifold-local, $H_n(M \mid x) \cong \mathbb{Z}$ and $H_k(M \mid x) = 0$ for $k \ne n$. In $\mathbb{R}^n$ the boundary map is an isomorphism $H_n(\mathbb{R}^n \mid x) \to \tilde{H}_{n-1}(\mathbb{R}^n \setminus x)$, so a generator is a choice of generator of $H_{n-1}$ of a small sphere round $x$. For $n = 2$ it is a sense of rotation round $x$.
 
-::: definition def:pdual-local-orientation (Local orientation)
+::: definition def:pdual-local-orientation (Local orientation) {lean="none: the definition uses local homology, which Mathlib does not have"}
 A **local orientation** of $M$ at a point $x$ is a generator $\mu_x$ of the infinite cyclic group $H_n(M \mid x)$.
 :::
 
 To compare local orientations at nearby points, we use balls. A ball in $M$ is an open set $B = h^{-1}(D)$, where $h \colon U \to h(U)$ is a chart and $D$ is an open ball whose closure lies in $h(U)$. The balls form a basis of the topology of $M$.
 
-::: lemma lem:pdual-convex (Convex sets)
+::: lemma lem:pdual-convex (Convex sets) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $K$ be a bounded convex subset of $\mathbb{R}^n$, and let $y \in K$. Then the restriction $H_k(\mathbb{R}^n \mid K; R) \to H_k(\mathbb{R}^n \mid y; R)$ is an isomorphism for every $k$. So $H_n(\mathbb{R}^n \mid K; R) \cong R$, and the other groups are $0$. The same holds in $M$ for a ball $B$ and a point $y \in B$.
 :::
 
@@ -32,7 +32,7 @@ So for a ball $B$ each generator $\mu_B$ of $H_n(M \mid B)$ gives a local orient
 Local orientations of a surface. A ball $B$ carries a generator $\mu_B$ of $H_2(M \mid B)$. Its images at the points $x$ and $y$ of $B$ are the local orientations $\mu_x$ and $\mu_y$, drawn as small circles with the same sense of rotation.
 :::
 
-::: definition def:pdual-orientation (Orientation)
+::: definition def:pdual-orientation (Orientation) {lean="none: the definition uses local homology, which Mathlib does not have"}
 A **homological orientation** of $M$, or an orientation for short, is a function $x \mapsto \mu_x$ that assigns a local orientation $\mu_x$ to each point $x$ and is locally consistent. This means that each point has a ball $B$ and a class $\mu_B \in H_n(M \mid B)$ with $(\mu_B)_y = \mu_y$ for all $y \in B$. The manifold is orientable if it has an orientation, and oriented once an orientation is chosen.
 :::
 
@@ -42,13 +42,13 @@ The space $\mathbb{R}^n$ is orientable. Let $D_r$ be the open ball of radius $r$
 
 By the universal coefficient theorem for homology (@thm:coh-uct-homology), $H_n(M \mid x; R) \cong \mathbb{Z} \otimes R \cong R$. A generator of $R$ as an $R$-module is a unit of $R$.
 
-::: definition def:pdual-r-orientation (Orientation with coefficients)
+::: definition def:pdual-r-orientation (Orientation with coefficients) {lean="none: the definition uses local homology, which Mathlib does not have"}
 An **orientation with coefficients in a ring** $R$, or an $R$-orientation, is a function $x \mapsto \mu_x$ such that each $\mu_x$ generates $H_n(M \mid x; R)$ as an $R$-module. It must also be locally consistent as in @def:pdual-orientation.
 :::
 
 An orientation gives an $R$-orientation, by the map $\mathbb{Z} \to R$. For $R = \mathbb{Z}/2$ the condition on the generators is empty, since $1$ is the only unit.
 
-::: proposition prop:pdual-z2-orientable (Every manifold is orientable over Z/2)
+::: proposition prop:pdual-z2-orientable (Every manifold is orientable over Z/2) {lean="none: the statement uses orientations, which this library has not defined yet"}
 Each manifold has exactly one $\mathbb{Z}/2$-orientation.
 :::
 
@@ -62,7 +62,7 @@ Let $\hat{M}$ be the set of pairs $(x, \mu_x)$, where $x \in M$ and $\mu_x$ is a
 $$ U(\mu_B) = \{ (y, (\mu_B)_y) : y \in B \} . $$
 If $(y, \mu_y)$ lies in $U(\mu_B)$ and in $U(\mu_{B'})$, take a ball $B''$ about $y$ inside $B \cap B'$, and let $\mu_{B''}$ be the image of $\mu_B$. By @lem:pdual-convex the classes $\mu_{B''}$ and the image of $\mu_{B'}$ agree, since both map to $\mu_y$. So $U(\mu_{B''})$ lies in both sets, and the sets $U(\mu_B)$ are a basis of a topology on $\hat{M}$.
 
-::: proposition prop:pdual-orientation-cover (The orientation double cover)
+::: proposition prop:pdual-orientation-cover (The orientation double cover) {lean="none: the statement uses orientations, which this library has not defined yet"}
 1. The map $p \colon \hat{M} \to M$ is a covering map with two sheets.
 2. An orientation of $M$ is the same as a section of $p$, a map $s \colon M \to \hat{M}$ with $p \circ s = \mathrm{id}$.
 3. Let $M$ be connected. Then $M$ is orientable exactly when $\hat{M}$ is not connected, and then $M$ has exactly two orientations.

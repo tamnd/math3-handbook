@@ -38,7 +38,7 @@ So homeomorphic spaces have isomorphic homology groups: if $f$ has the inverse $
 
 The image of a singular simplex is path connected, since $\Delta^n$ is convex. So it lies in one path component of $X$ (@def:tcon-path-component). This splits the chain complex.
 
-::: lemma lem:shom-components (Homology splits over path components)
+::: lemma lem:shom-components (Homology splits over path components) {lean="none: this library has not stated it yet"}
 Let $X_\alpha$ be the path components of $X$, and $i_\alpha \colon X_\alpha \to X$ the inclusions. Then the maps $(i_\alpha)_*$ give an isomorphism
 $$ \bigoplus_\alpha H_n(X_\alpha) \cong H_n(X) . $$
 :::
@@ -79,7 +79,7 @@ with $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$, and so on. For odd $n
 
 The group $\mathbb{Z}$ in degree $0$ of a point is a nuisance: a space has trivial homology in all degrees only if it is empty. Reduced homology removes it.
 
-::: definition def:shom-reduced (Reduced homology)
+::: definition def:shom-reduced (Reduced homology) {lean="none: Mathlib has singular homology, but not reduced homology"}
 Let $X$ be a nonempty space. The augmented chain complex $\tilde{C}(X)$ agrees with $C(X)$ in each degree $n \ne -1$, and it has $\tilde{C}_{-1}(X) = \mathbb{Z}$, with the augmentation $\varepsilon \colon C_0(X) \to \mathbb{Z}$, $\varepsilon(\sum m_x x) = \sum m_x$, as $\partial_0$. Its homology is the **reduced homology** $\tilde{H}_n(X)$ of $X$.
 :::
 

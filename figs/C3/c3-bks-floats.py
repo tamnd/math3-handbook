@@ -26,9 +26,9 @@ for a, b in zip(ALL, ALL[1:]):
 assert round_format(7.5, P, EMIN, EMAX) == float("inf") and round_format(7.49, P, EMIN, EMAX) == 7
 
 ALT = ("A number line from 0 to 7 with a tick at each number of the toy format. Between 0 and 0.5 the three "
-       "subnormal numbers 0.125, 0.25 and 0.375 are grey. From 0.5 on there are four numbers in each interval from "
-       "a power of 2 to the next, so the gap is 0.125 in [0.5, 1), 0.25 in [1, 2), 0.5 in [2, 4) and 1 in [4, 8). "
-       "Braces mark these gaps.")
+       "subnormal numbers 0.125, 0.25 and 0.375 are grey. From 0.5 on there are four numbers in each interval from a "
+       "power of 2 to the next, so the gap is 0.125 in [0.5, 1), 0.25 in [1, 2), 0.5 in [2, 4) and 1 in [4, 8). "
+       "Braces mark the last three gaps.")
 
 
 @figure("c3-bks-floats", size=(WIDE, 1.3), aspect="auto", alt=ALT)

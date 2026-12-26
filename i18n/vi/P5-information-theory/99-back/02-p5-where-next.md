@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/P5-information-theory/99-back/02-p5-where-next.md
-source_hash: "fa63a1fe"
+source_hash: "173ebc47"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Mục 4.8 phát biểu định lý Shannon-McMillan-Breiman. N16 chứng minh đ
 
 ## Thống kê toán học
 
-Mục 8.7 chứng minh rằng không hàm ước lượng nào có thể tốt hơn một cận, và chứng minh dựa vào bất đẳng thức Fano. P7 Thống kê toán học có những cận chặt hơn thuộc loại này. Cột mốc của cuốn sách ấy là định lý Hájek-Le Cam cho các mô hình trông giống một mô hình chuẩn khi mẫu lớn. P7 cần P2 Thống kê và P3.
+Mục 8.7 chứng minh rằng không hàm ước lượng nào có thể tốt hơn một cận, và chứng minh dựa vào bất đẳng thức Fano. P7 Thống kê toán học có những cận chặt hơn thuộc loại này. Cột mốc của cuốn sách ấy là định lý Hájek-Le Cam cho các mô hình trông giống một mô hình chuẩn khi mẫu lớn. P7 cần P2 Thống kê và P8.
 
 ## C9 Mật mã học
 

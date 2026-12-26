@@ -1,7 +1,7 @@
 ---
 title: "Từ mạch điện đến bộ lọc đệ quy"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "e14b8662"
+source_hash: "65248210"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Chứng minh là @exr:ztrf-butterworth. Như trong Mục 5.6, ta chọn một n�
 
 Một [[mobius-transformation|phép biến đổi Möbius]] đưa nửa mặt phẳng của các mạch điện ổn định vào hình tròn đơn vị của các bộ lọc đệ quy ổn định. **Biến đổi song tuyến tính** thay $s$ bằng $\frac{z-1}{z+1}$.
 
-::: proposition prop:ztrf-bilinear (Biến đổi song tuyến tính)
+::: proposition prop:ztrf-bilinear (Biến đổi song tuyến tính) {lean="none: thư viện này chỉ có ánh xạ ngược và ảnh của đĩa, chưa có đường tròn và hàm truyền"}
 Cho $\beta(z) = \dfrac{z - 1}{z + 1}$ với $z \ne -1$.
 
 (a) $\beta$ là một song ánh từ $\mathbb{C} \setminus \{-1\}$ lên $\mathbb{C} \setminus \{1\}$ với ánh xạ ngược $s \mapsto \frac{1+s}{1-s}$. Nó đưa $|z| < 1$ vào $\operatorname{Re} s < 0$, đường tròn bỏ đi điểm $-1$ vào trục ảo, và $|z| > 1$ vào $\operatorname{Re} s > 0$ bỏ đi điểm $1$. Khi $z \to -1$ thì $|\beta(z)| \to \infty$.
@@ -42,9 +42,6 @@ Cho $\beta(z) = \dfrac{z - 1}{z + 1}$ với $z \ne -1$.
 (b) $\beta(e^{i\omega}) = i\tan\frac\omega2$ với $|\omega| < \pi$.
 
 (c) Cho $G = P/Q$ là một hàm hữu tỉ với $\deg P \le \deg Q = N$ và mọi cực điểm nằm trong $\operatorname{Re} s < 0$. Khi đó $H(z) = G(\beta(z))$ là hàm truyền của một bộ lọc đệ quy ổn định dùng nhiều nhất $N + 1$ hệ số của đầu vào và nhiều nhất $N$ đầu ra cũ, và $\hat h(\omega) = G(i\tan\frac\omega2)$ với $|\omega| < \pi$.
-:::
-
-::: lean prop:ztrf-bilinear
 :::
 
 Chứng minh là @exr:ztrf-bilinear. Nó bắt đầu từ $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$. Vậy tính ổn định được giữ nguyên, và bậc không tăng. Toàn bộ trục $-\infty < \Omega < \infty$ được đưa vào $-\pi < \omega < \pi$, mỗi điểm đúng một lần, nhưng nó bị uốn theo $\Omega = \tan\frac\omega2$ (@fig:ztrf-bilinear). Điểm $\Omega = \infty$ được đưa đến $\omega = \pi$. Vậy muốn có tần số cắt $\omega_c$, hãy thiết kế $G$ với $\Omega_c = \tan\frac{\omega_c}{2}$.

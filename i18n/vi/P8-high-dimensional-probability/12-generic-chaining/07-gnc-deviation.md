@@ -1,7 +1,7 @@
 ---
 title: "Ma trận ngẫu nhiên trên một tập"
 source: content/P8-high-dimensional-probability/12-generic-chaining/07-gnc-deviation.md
-source_hash: "5cb4f0d1"
+source_hash: "5145f103"
 translator: agent
 reviewed_by: ""
 ---

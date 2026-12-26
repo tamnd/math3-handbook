@@ -2,7 +2,7 @@
 title: Liouville numbers and the transcendence of $e$ and $\pi$
 ---
 
-How do we prove that a number is the root of no polynomial with integer coefficients? In @fig:dliu-constant the decimals of one number show it: the fractions are too good. For $e$ and $\pi$ no fraction is good enough. There the proof needs one denominator for several numbers.
+How do we prove that a number is the root of no nonzero polynomial with integer coefficients? In @fig:dliu-constant the decimals of one number show it: the fractions are too good. For $e$ and $\pi$ no fraction is good enough. There the proof needs one denominator for several numbers.
 
 ::: figure fig:dliu-constant {fig=t8-dliu-constant width=0.95}
 The first $30$ decimals of Liouville's constant, and the fractions with the denominators $10$, $10^2$, $10^6$ and $10^{24}$. Each run of zeros gives a fraction that is much better than its denominator suggests.

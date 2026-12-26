@@ -1,7 +1,7 @@
 ---
 title: "Tổng mũ"
 source: content/T3-analytic-number-theory/09-exponential-sums/index.md
-source_hash: "511dbf1c"
+source_hash: "c8688635"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hãy đi trong mặt phẳng với các bước dài 1. Bước thứ $n$ đi th
 Các tổng riêng của $e(n\alpha)$, $e(n^2\alpha)$ và $e(p\alpha)$ với 1000 số nguyên dương $n$ đầu tiên và 1000 số nguyên tố $p$ đầu tiên. Chấm đen là điểm xuất phát, và chấm rỗng là điểm cuối. Tỉ lệ của ba hình không giống nhau: đoạn thẳng làm thước có độ dài 1 ở hình bên trái và độ dài 10 ở hai hình kia.
 :::
 
-Chuyến đi thứ nhất không bao giờ ra khỏi một đường tròn có bán kính nhỏ hơn 1. Hai chuyến kia trông như những chuyến đi với các bước ngẫu nhiên: sau 1000 bước, chuyến thứ hai cách điểm xuất phát 32.8, và $\sqrt{1000} = 31.6$. Nhưng ở đây không có gì là ngẫu nhiên, và ta muốn chứng minh rằng chuyến đi ở lại gần điểm xuất phát.
+Chuyến đi thứ nhất không bao giờ ra khỏi một hình tròn có bán kính nhỏ hơn 1. Hai chuyến kia trông như những chuyến đi với các bước ngẫu nhiên: sau 1000 bước, chuyến thứ hai cách điểm xuất phát 32.8, và $\sqrt{1000} = 31.6$. Nhưng ở đây không có gì là ngẫu nhiên, và ta muốn chứng minh rằng chuyến đi ở lại gần điểm xuất phát.
 
 Nhiều sai số trong lý thuyết số là các tổng loại này: sai số trong bài toán ước số Dirichlet, độ lớn của $\zeta(\frac12 + it)$, và cách các số $p\alpha$ trải ra modulo 1. Cận tầm thường cho $N$ số hạng là $N$, và mỗi lần cải tiến cận này lại cho một định lý.
 

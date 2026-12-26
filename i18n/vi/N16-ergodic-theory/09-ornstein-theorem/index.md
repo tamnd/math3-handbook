@@ -1,7 +1,7 @@
 ---
 title: "Đẳng cấu, phép dịch Bernoulli và định lý Ornstein"
 source: content/N16-ergodic-theory/09-ornstein-theorem/index.md
-source_hash: "1ce67f82"
+source_hash: "8aa7fa7c"
 translator: agent
 reviewed_by: ""
 ---

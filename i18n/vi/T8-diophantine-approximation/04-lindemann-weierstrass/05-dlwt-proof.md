@@ -1,7 +1,7 @@
 ---
 title: "Kết thúc chứng minh"
 source: content/T8-diophantine-approximation/04-lindemann-weierstrass/05-dlwt-proof.md
-source_hash: "adf4dbc1"
+source_hash: "24497f47"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Theo @prop:dlwt-equivalent, điều này cũng chứng minh @thm:dlwt-independen
 ::: example ex:dlwt-false-relation (Hai cộng hai hàm mũ)
 Tổng hình thức $C = 2 + [\sqrt2] + [-\sqrt2]$ là đầy đủ. Giá trị của nó là $6.3563\ldots$. Ta giả sử rằng giá trị này bằng $0$, và theo dõi chứng minh cho đến khi nó gặp mâu thuẫn. Các dữ kiện là $n = 3$, $(\alpha_i) = (0, \sqrt2, -\sqrt2)$, $(\beta_i) = (2, 1, 1)$, $l = 1$ và $b = 2$. Ở đây $D_1 = -2$ và $D_2 = D_3 = 4$, nên $D = -32$. Số nguyên tố duy nhất cần tránh là $2$.
 
-Với $p = 3$, các đa thức là $f_1$, $f_2$ trong @fig:dlwt-polynomials và $f_3(x) = -f_2(-x)$. Hệ thức đã giả sử cho
+Với $p = 3$, các đa thức là $f_1$, $f_2$ trong @fig:dlwt-polynomials và $f_3(x) = f_2(-x)$. Hệ thức đã giả sử cho
 $$ J_1 = -(2F_1(0) + F_1(\sqrt2) + F_1(-\sqrt2)) = -230560, \qquad J_2, J_3 = -238592 \mp 29136\sqrt2 . $$
 Tự đẳng cấu $\sqrt2 \mapsto -\sqrt2$ cố định $J_1$ và đổi chỗ $J_2$ với $J_3$. Tích là
 $$ N = -12733443643064320 = (2!)^3 \cdot (-1591680455383040) . $$

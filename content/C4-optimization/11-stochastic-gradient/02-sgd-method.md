@@ -11,6 +11,9 @@ Let $f$ be a finite sum @eq:sgd-finite-sum. **Stochastic gradient descent**, or 
 $$ x_{k+1} = x_k - \alpha_k \nabla f_{i_k}(x_k) . $$ {#eq:sgd-step}
 :::
 
+::: lean def:sgd-method
+:::
+
 ::: algorithm alg:sgd-basic (Stochastic gradient descent) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: the terms $f_1, \dots, f_n$ with a rule for $\nabla f_i$, a start $x_0$, the steps $\alpha_k$, a count of steps $K$, and a source of random indices.
 1. set $x = x_0$
@@ -81,6 +84,9 @@ How fast may the steps decrease? Robbins and Monro answered this in 1951 for a r
 ::: definition def:sgd-robbins-monro (Robbins-Monro conditions)
 Steps $\alpha_k > 0$ satisfy the **Robbins-Monro conditions** if
 $$ \sum_{k=0}^\infty \alpha_k = \infty \quad \text{and} \quad \sum_{k=0}^\infty \alpha_k^2 < \infty . $$ {#eq:sgd-robbins-monro}
+:::
+
+::: lean def:sgd-robbins-monro
 :::
 
 The first condition lets the iterates travel any distance, so that the start is forgotten: on the mean example, $\prod_k (1 - \alpha_k)^2 \to 0$. The second keeps the total noise finite: the noise adds $\alpha_k^2 \sigma^2$ to the error at step $k$. Robbins and Monro proved that their method converges in mean square under @eq:sgd-robbins-monro and bounds on the function. On the mean example this follows from the recursion of the proof of @prop:sgd-mean-example, and @exr:sgd-robbins-monro-paper asks for it.

@@ -1,7 +1,7 @@
 ---
 title: "So sánh đơn hình và kỳ dị"
 source: content/G5-algebraic-topology/06-singular-homology/07-shom-comparison.md
-source_hash: "465880b7"
+source_hash: "2384dbc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bây giờ ta có hai lý thuyết đồng điều. Đồng điều đơn hình 
 
 Cho $X$ là một phức Delta với không gian $|X|$. Mỗi đơn hình $n$ chiều $x$ có ánh xạ đặc trưng $\sigma_x \colon \Delta^n \to |X|$, một đơn hình kỳ dị của $|X|$. Định nghĩa $\theta \colon C^\Delta_n(X) \to C_n(|X|)$ trên cơ sở bởi $\theta(x) = \sigma_x$.
 
-::: lemma lem:shom-comparison-chain-map (Ánh xạ so sánh là một ánh xạ xích)
+::: lemma lem:shom-comparison-chain-map (Ánh xạ so sánh là một ánh xạ xích) {lean="none: phát biểu dùng không gian của một phức Delta, mà thư viện này chưa định nghĩa"}
 Với mỗi đơn hình $n$ chiều $x$ và mỗi $i$, $\sigma_x \circ \delta_i = \sigma_{d_i x}$. Do đó $\theta$ là một ánh xạ xích, và nó cảm sinh các đồng cấu $\theta_* \colon H^\Delta_n(X) \to H_n(|X|)$.
 :::
 
@@ -22,7 +22,7 @@ $$ \partial \theta(x) = \sum_i (-1)^i \sigma_x \circ \delta_i = \sum_i (-1)^i \s
 và @prop:shom-chain-map-homology cho $\theta_*$.
 :::
 
-::: theorem thm:shom-simplicial-singular (Đồng điều đơn hình và đồng điều kỳ dị trùng nhau)
+::: theorem thm:shom-simplicial-singular (Đồng điều đơn hình và đồng điều kỳ dị trùng nhau) {lean="none: phát biểu dùng không gian của một phức Delta, mà thư viện này chưa định nghĩa"}
 Với mỗi phức Delta $X$ và mỗi $n$, ánh xạ $\theta_* \colon H^\Delta_n(X) \to H_n(|X|)$ là một đẳng cấu.
 :::
 
@@ -45,7 +45,7 @@ Cho $X$ là một không gian có các nhóm đồng điều hữu hạn sinh. *
 
 Theo @thm:fab-structure, $H_n(X) \cong \mathbb{Z}^{b_n(X)} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_k$, với các hệ số xoắn $d_1 \mid d_2 \mid \cdots \mid d_k$ lớn hơn $1$. Các số này xác định nhóm. Số Betti $b_n$ cũng là số chiều của không gian vectơ $H_n(X) \otimes \mathbb{Q}$, và @thm:shom-snf-homology cho $b_n = c_n - r_n - r_{n+1}$ với một phức hữu hạn.
 
-::: proposition prop:shom-euler (Đặc trưng Euler)
+::: proposition prop:shom-euler (Đặc trưng Euler) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $C$ là một phức xích với $C_n = \mathbb{Z}^{c_n}$, và $c_n = 0$ với $n < 0$ và $n > N$. Khi đó
 $$ \sum_{n=0}^{N} (-1)^n c_n = \sum_{n=0}^{N} (-1)^n \operatorname{rank} H_n(C) . $$
 :::

@@ -16,6 +16,9 @@ $$ \nabla^2 f(x_k) \, p = - \nabla f(x_k) , $$ {#eq:qnwt-newton-system}
 that is, the minimizer of the model @eq:qnwt-model. **Newton's method for minimization** starts at $x_0$ and sets $x_{k+1} = x_k + p_k$ for $k = 0, 1, 2, \dots$
 :::
 
+::: lean def:qnwt-newton-step
+:::
+
 So this is [[newton-method|Newton's method]] of N1 (@alg:newton) and N2 (@alg:newton-rn) applied to $\nabla f = 0$, whose Jacobian matrix is the Hessian. In one variable the step is $x_{k+1} = x_k - f'(x_k) / f''(x_k)$. The minimization adds three things: the Hessian is symmetric, it is positive definite near a strict minimizer (@prop:kkt-second-order-unconstrained), and the values of $f$ can judge a step.
 
 For example, let $f(x) = x - \log x$ on $x > 0$. Then $f'(x) = 1 - 1/x$ and $f''(x) = 1/x^2$, so $f$ is strictly convex with the minimizer $x^* = 1$. At $x_0 = 0.5$ we have $f'(0.5) = -1$ and $f''(0.5) = 4$, so the model is $f(0.5) - (x - 0.5) + 2 (x - 0.5)^2$. Its minimizer is $x_1 = 0.5 + \frac14 = 0.75$. @fig:qnwt-model shows the model and the function.

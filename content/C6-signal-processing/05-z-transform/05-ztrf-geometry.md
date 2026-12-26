@@ -64,7 +64,7 @@ An **all-pass filter** is a stable filter with $|\hat h(\omega)| = 1$ for all $\
 
 The delay $z^{-1}$ is one. Others pair a pole $p$ with a zero at $1/\bar p$, the mirror image of $p$ in the unit circle.
 
-::: proposition prop:ztrf-all-pass (All-pass filters)
+::: proposition prop:ztrf-all-pass (All-pass filters) {lean="none: this library has only part (b), not that the filter is all-pass"}
 (a) Let $|p| < 1$. The recursion with
 $$ H_p(z) = \frac{z^{-1} - \bar p}{1 - p\, z^{-1}} $$ {#eq:ztrf-all-pass}
 is a causal all-pass filter. Its pole is $p$, and for $p \ne 0$ its zero is $1/\bar p$. Products of such factors and of constants of modulus $1$ are all-pass filters too.
@@ -72,9 +72,6 @@ is a causal all-pass filter. Its pole is $p$, and for $p \ne 0$ its zero is $1/\
 (b) $|H_p(z)| < 1$ for $|z| > 1$, and $|H_p(z)| > 1$ for $|z| < 1$ with $z \ne 0, p$.
 
 (c) The group delay of $H_p$ is $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$.
-:::
-
-::: lean prop:ztrf-all-pass
 :::
 
 The proof is @exr:ztrf-all-pass. On the circle $\bar z = z^{-1}$, so $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$. By @eq:ltis-inversion an all-pass filter keeps the energy of every signal in $\ell^2$. For $p = 0.5$ the delay is $3$ samples at the frequency $0$ and $\frac13$ sample at $\pi$, so slow waves come later than fast ones.

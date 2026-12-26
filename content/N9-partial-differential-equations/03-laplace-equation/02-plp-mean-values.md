@@ -36,7 +36,7 @@ $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} \
 because $\nu = \xi$ at the point $x + r\xi$. The divergence theorem @eq:plp-divergence for the ball and $F = \nabla u$ gives the claim.
 :::
 
-::: theorem thm:plp-mean-value (Mean value property)
+::: theorem thm:plp-mean-value (Mean value property) {lean="none: this library has only the circle mean in the plane, not the case of `ℝⁿ` or the converse"}
 Let $u$ be of class $C^2$ on the open set $U \subseteq \mathbb{R}^n$.
 
 1. If $u$ is harmonic on $U$, then for each closed ball $\bar B(x, r) \subseteq U$
@@ -53,9 +53,6 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *The last claim.* For $0 < s < r$, part 1 in the open set $B(x, r)$ gives $M_u(x, s) = u(x)$. Let $s \to r$. The mean is continuous in $s \in [0, r]$, so $M_u(x, r) = u(x)$. Then @eq:plp-ball-from-spheres holds as before.
 
 *Part 2.* Suppose that $\Delta u(x) > 0$ for some $x \in U$. By continuity $\Delta u > 0$ on a ball $B(x, R)$ with $\bar B(x, R) \subseteq U$. By @lem:plp-mean-derivative the mean $M_u(x, r)$ increases strictly for $0 < r < R$. But by hypothesis it has the constant value $u(x)$. This is a contradiction. If $\Delta u(x) < 0$, use $-u$.
-:::
-
-::: lean thm:plp-mean-value
 :::
 
 In the plane the first formula is @thm:harm-mean-value. @fig:plp-mean-value shows an example.
@@ -100,15 +97,12 @@ In the last step $M_u(x, s) = u(x)$, and $\int_0^\varepsilon \psi_\varepsilon(s)
 *Step 3.* So $u = g * \varphi_\varepsilon$ on $B(x_0, \varepsilon)$, and $u$ has continuous derivatives of all orders there. The point $x_0$ was arbitrary. In particular $u$ is of class $C^2$, and part 2 of @thm:plp-mean-value shows that $u$ is harmonic.
 :::
 
-::: corollary cor:plp-smooth (Harmonic functions are smooth)
+::: corollary cor:plp-smooth (Harmonic functions are smooth) {lean="none: this library has only the case of the plane, not that of `ℝⁿ`"}
 A harmonic function on $U$ has continuous derivatives of all orders on $U$, and each partial derivative is again harmonic.
 :::
 
 ::: proof
 By part 1 of @thm:plp-mean-value a harmonic function satisfies the hypothesis of @thm:plp-converse. The partial derivatives commute (@thm:schwarz), so $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$.
-:::
-
-::: lean cor:plp-smooth
 :::
 
 For the wave equation this is false: $u(x, t) = F(x - ct)$ is no smoother than $F$.

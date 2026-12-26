@@ -1,7 +1,7 @@
 ---
 title: "Các hàm của nhân tử làm vô hướng"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/08-edc-module.md
-source_hash: "18b210d9"
+source_hash: "b6b1d36c"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Cho $\lVert H \rVert_\infty$ là chuẩn của $H$ trong $L^\infty(\lambda)$.
 Hai kết quả cuối nói về một hạt nhân $H$ bất biến dưới $T \times T$.
 
 ::: lemma lem:edc-kernel-detects (Một hạt nhân tìm ra một hàm)
-Cho $T$ và $S$ khả nghịch và $T$ ergodic. Cho $H$ bị chặn với $H \circ (T \times T) = H$ hầu khắp nơi đối với $\lambda$, và giả sử $H$ không là hằng hầu khắp nơi. Khi đó có một hàm bị chặn $g$ với $F = H * g - \mathbb{E}[H * g \mid \mathcal{Y}] \ne 0$. Hơn nữa $F = H' * g$ với một hàm bị chặn $H'$ thỏa mãn $H' \circ (T \times T) = H'$ hầu khắp nơi.
+Cho $T$ và $S$ khả nghịch và $T$ ergodic. Cho $H$ bị chặn với $H \circ (T \times T) = H$ hầu khắp nơi đối với $\lambda$, và giả sử $H$ không bằng một hằng số nào hầu khắp nơi. Khi đó có một hàm bị chặn $g$ với $F = H * g - \mathbb{E}[H * g \mid \mathcal{Y}] \ne 0$. Hơn nữa $F = H' * g$ với một hàm bị chặn $H'$ thỏa mãn $H' \circ (T \times T) = H'$ hầu khắp nơi.
 :::
 
 ::: proof
