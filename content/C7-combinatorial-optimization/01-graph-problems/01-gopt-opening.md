@@ -17,7 +17,7 @@ Here are five questions of a planner. Try the first three with a pencil before y
 
 1. *Route.* What is the shortest way from A to G?
 2. *Network.* The roads need a new surface, and one kilometer costs one unit. Which set of roads connects all towns at the smallest cost?
-3. *Pairs.* The towns form four pairs, and the two schools of a pair visit each other. Which pairing has the smallest total distance?
+3. *Pairs.* The towns form four pairs, and the schools of the two towns of a pair visit each other. Which pairing has the smallest total distance?
 4. *Tour.* A van starts in one town, visits each other town once and comes home. Which tour is the shortest?
 5. *Split.* The towns form two groups, and a second company takes care of the roads between the groups. How long can these roads be together?
 
@@ -62,7 +62,7 @@ A computer that tests $10^9$ tours in each second needs more than $10^{14}$ year
 So a finite number of candidates is not yet a method. Three of the five questions have a fast algorithm. For the route there is the algorithm of Dijkstra (@alg:dijkstra), and for the network the algorithm of Kruskal (@alg:kruskal). For the pairs there is an algorithm of Edmonds, the subject of Chapter 5. For the tour and the split no fast algorithm is known. Both problems are [[np-hard|NP-hard]]. For the tour this is @cor:ckl-tsp. For the split it is one of the results of Karp [@karp1972; @garey1979], and no proof in this chapter uses it.
 
 ::: pitfall pit:gopt-finite (Similar questions, different difficulty)
-The largest split is a hard problem. The *smallest* split into two nonempty groups has a fast algorithm, and Chapter 4 gives one. The shortest path from A to G is easy, and the longest path between two towns is NP-hard.
+The largest split is a hard problem. For lengths that are not negative, the *smallest* split into two nonempty groups has a fast algorithm, and Chapter 4 gives one. The shortest path from A to G is easy, and the longest path between two towns is NP-hard.
 :::
 
 ::: check chk:gopt-opening

@@ -42,7 +42,7 @@ Let $e$ be an edge with no end in $X$. Then $e$ has no common end with an edge o
 The algorithm goes through the list of the edges once. It takes an edge if both ends are unmarked, and it marks the two ends. The marks cost $n$ steps at the start, and each edge costs a constant number of steps. At the end no edge can be added: each edge had a marked end when the algorithm looked at it, or got one then, and marks stay.
 :::
 
-No proof can give a smaller ratio for this algorithm. In the graph with one edge it takes two vertices, and one is enough. In @exr:gopt-cover-tight you find graphs of every size in which the ratio is 2 for each choice of the matching. @fig:gopt-cover shows the map, where the matching BE, AC, FG gives six towns against five.
+No proof can give a smaller ratio for this algorithm. In the graph with one edge it takes two vertices, and one is enough. In @exr:gopt-cover-tight you find graphs of every even size in which the ratio is 2 for each choice of the matching. @fig:gopt-cover shows the map, where the matching BE, AC, FG gives six towns against five.
 
 ::: figure fig:gopt-cover {fig=c7-gopt-cover width=0.95}
 Two vertex covers of the map, drawn as filled squares. Left: the thick roads BE, AC and FG are a maximal matching, and their six ends are a cover. Right: the five towns A, B, C, E and G are a smallest cover.

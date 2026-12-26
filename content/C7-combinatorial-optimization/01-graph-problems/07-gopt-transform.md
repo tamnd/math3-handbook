@@ -33,7 +33,7 @@ $$
 Hence a matching of the largest weight has the largest possible number of edges. If $G$ has a perfect matching, this number is $n/2$. Then $M$ is perfect, and among the perfect matchings, which all have the weight $K n / 2 - c$, it has the smallest cost $c$. If $G$ has no perfect matching, then $M$ has fewer than $n/2$ edges.
 :::
 
-The weights and the costs can be negative in both parts, and $G$ can have parallel edges. The number $K$ has a size of at most the size of the input plus one, so the second translation makes no long numbers.
+The weights and the costs can be negative in both parts, and $G$ can have parallel edges. The size of $K$ is at most about twice the size of the input, so the second translation makes no long numbers.
 
 For the pairs of the four towns in @sec:gopt-instance, the sum of the costs is 34, so $K = 35$. The weights are 30, 29, 30, 30, 31 and 26 for AB, AC, AH, BC, BH and CH. The largest weight of two disjoint pairs is $29 + 31 = 30 + 30 = 60 = 2 \cdot 35 - 10$, and 10 is the smallest cost of @sec:gopt-instance. Chapter 5 gives an algorithm for one of the two problems, and so it solves both.
 

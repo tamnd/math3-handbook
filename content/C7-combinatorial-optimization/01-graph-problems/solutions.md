@@ -18,14 +18,14 @@ title: Solutions
 
 ::: answer chk:gopt-good-algorithm
 1. Yes. It makes $n - 1$ comparisons for $n$ items, and each number in the run comes from the input.
-2. The second condition. The number of the digits doubles in each round, so after $n$ rounds it is about $2^n$ times as long. The input has only the number $x$ and $n$. For the first condition, count $n$ items.
+2. The second condition. If all $x_i$ are 1, the number of the digits of $y$ about doubles in each round, so after $n$ rounds it is about $2^n$. The first condition holds, with $2n$ arithmetic steps for $n$ numbers.
 3. The entry stands in row 3 and column 3 after one pivot. By @eq:gopt-entry it is the determinant of the rows 1, 3 and the columns 1, 3, divided by the first pivot. This is $(2 \cdot 4 - 1 \cdot 1)/2 = \frac72$.
 :::
 
 ::: answer chk:gopt-characterization
 1. The jobs a and b and the person 4. The persons 1, 2 and 3 have edges only to a and b, and all other edges end in 4.
 2. The multipliers $u = (1, 1, 1)$. The sum of the left sides is 0, and the sum of the right sides is $1 - 1 - 1 = -1$.
-3. A set $S$ of persons who have together fewer than $\lvert S \rvert$ possible jobs, or a vertex cover with fewer vertices than there are persons. By @thm:hall and @thm:konig one of these exists if the program is right.
+3. First count. If the two sides have different sizes, this is the certificate. Otherwise ask for a set $S$ of persons who have together fewer than $\lvert S \rvert$ possible jobs, or for a vertex cover with fewer vertices than there are persons. By @thm:hall and @thm:konig both exist if the program is right.
 :::
 
 ::: answer chk:gopt-value-to-solution
@@ -68,7 +68,7 @@ $$
 :::
 
 ::: solution exr:gopt-independent
-$E$ is the set of the vertices. A set $F$ is feasible if no edge has both ends in $F$. Each cost is 1, and the goal is a maximum. The size of the instance is the size of the graph, which is a list of $m$ pairs of numbers between 1 and $n$, plus a constant number of bits for each cost. The family is never empty, since $\emptyset$ is an independent set.
+$E$ is the set of the vertices. A set $F$ is feasible if no edge has both ends in $F$. Each cost is 1, and the goal is a maximum. The size of the instance is the size of the graph, which is the list of the $n$ vertices and a list of $m$ pairs of them, plus a constant number of bits for each cost. The family is never empty, since $\emptyset$ is an independent set.
 :::
 
 ::: solution exr:gopt-half-matching
@@ -189,7 +189,7 @@ For the largest independent set all costs are 1, and $\operatorname{opt}$ is at 
 :::
 
 ::: solution exr:gopt-three-families
-1. For $\mathcal{F}_1$ and $\mathcal{F}_2$, count the arcs out of each vertex or into it. For $\mathcal{F}_3$, search for a cycle in the graph without directions. If you delete arcs, no count grows and no cycle appears. So all subsets of a member are members.
+1. For $\mathcal{F}_1$ and $\mathcal{F}_2$, count the arcs out of each vertex or into it. For $\mathcal{F}_3$, search for a cycle in the graph without directions, where two arcs between the same two vertices are a cycle. If you delete arcs, no count grows and no cycle appears. So all subsets of a member are members.
 2. For $\mathcal{F}_1$, go through the arcs and take an arc if its first vertex has none yet. The result has one arc for each vertex that has an arc going out, and no member has more. For $\mathcal{F}_3$ the greedy algorithm finds a largest forest, as in the algorithm of Kruskal with equal costs.
 3. Without the directions, a member of $\mathcal{F}_3$ is a forest. In $\mathcal{F}_1 \cap \mathcal{F}_2$ a vertex has at most two arcs, one into it and one out of it. A tree in which each vertex has at most two edges is a path. At each inner vertex one arc comes in and the other one goes out, so the path is directed. A forest with $n$ vertices and $r$ trees has $n - r$ edges. So the set has $n - 1$ arcs exactly if it is one directed path through all vertices.
 4. Let $D$ have $n \ge 2$ vertices, and delete all arcs from a vertex to itself. Choose a vertex $s$. Replace it by two vertices: $s'$ gets all arcs out of $s$, and $s''$ gets all arcs into $s$. The new graph $D'$ has $n + 1$ vertices. A Hamiltonian cycle of $D$ becomes a directed path from $s'$ to $s''$ through all vertices of $D'$. Conversely, let $P$ be a directed path through all vertices of $D'$. No arc enters $s'$, so $P$ starts there, and no arc leaves $s''$, so $P$ ends there. Put $s'$ and $s''$ together again, and $P$ becomes a Hamiltonian cycle of $D$. By item 3 such a path is a common member with $(n + 1) - 1$ arcs.

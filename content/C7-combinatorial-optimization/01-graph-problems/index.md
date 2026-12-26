@@ -16,14 +16,12 @@ Section 1.1 asks five questions about the map. Section 1.2 gives them a common f
 
 After this chapter you can:
 
-- write a question as a ground set, a family of feasible sets and costs, and say what its size is;
+- write a question as a ground set, a family of feasible sets and costs, say what its size is, and test an algorithm against complete search on small instances;
 - tell polynomial from strongly polynomial algorithms, and watch the length of the numbers in a run;
 - give a short certificate for the answer "no" of a bipartite matching problem and of a system of inequalities;
-- find an optimal solution when a routine gives only the optimal value;
+- find an optimal solution when a routine gives only the optimal value, and carry solutions from one problem to another in both directions;
 - prove that a vertex cover from a maximal matching has at most twice the smallest size;
-- replace a problem by another one, and carry the solutions in both directions;
-- come within a chosen percentage of the best value in the knapsack problem;
-- test an algorithm against complete search on small instances.
+- come within a chosen percentage of the best value in the knapsack problem.
 
 ## Prerequisites
 

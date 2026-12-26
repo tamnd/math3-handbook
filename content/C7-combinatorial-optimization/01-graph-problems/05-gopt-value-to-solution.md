@@ -32,7 +32,7 @@ Input: a ground set $E = \{e_1, \dots, e_m\}$, costs $c$, and a routine $V$. For
 4. return $S$
 :::
 
-::: theorem thm:gopt-self-reduction (A solution from the value) {lean="none: Mathlib has no optimization problems over families of finite sets"}
+::: theorem thm:gopt-self-reduction (A solution from the value) {lean="none: Math3/C7/Ch01GraphProblems.lean will state it for a family of finite sets"}
 @alg:gopt-self-reduction makes at most $\lvert E \rvert + 1$ calls of the routine. If the family is not empty, the set $S$ is an optimal solution for the costs $c$. In all calls the costs lie between $c(e)$ and $c(e) + 1$, and integer costs stay integers.
 :::
 
@@ -79,7 +79,7 @@ The self-reduction for the pairs of the eight towns. Each column is one call, in
 
 ## What the theorem gives
 
-If a problem has a polynomial algorithm for the value, then it has one for a solution. The $\lvert E \rvert + 1$ calls get costs that are at most 1 larger, and their size grows by at most a few bits for each element. In practice a direct algorithm is better, because it needs no 29 runs.
+If a problem has a polynomial algorithm for the value, then it has one for a solution. The $\lvert E \rvert + 1$ calls get costs that are at most 1 larger. The size of an integer cost grows by at most one bit, and the size of a fraction at most about doubles. In practice a direct algorithm is better, because it needs no 29 runs.
 
 We can go one step further back. Let a routine answer only the question "Is there a feasible set of cost at most $t$?", and let the costs be integers. Put $C = \sum_{e} \lvert c(e) \rvert$. Each feasible set has a cost between $-C$ and $C$. Ask first with $t = C$. If the answer is "no", the family is empty. Otherwise a binary search finds the value among the $2C + 1$ integers from $-C$ to $C$, with at most $\log_2(2C + 1) + 1$ more calls. This number is at most a polynomial in the size of the input, but it grows with the length of the costs. So the way through "yes" and "no" gives a polynomial algorithm, and not a strongly polynomial one.
 

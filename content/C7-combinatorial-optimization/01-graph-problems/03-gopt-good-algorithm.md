@@ -31,7 +31,7 @@ Let the input of an algorithm have $N$ items, where each vertex, each edge, each
 
 The bound in the first condition is the same for a cost of 5 and a cost of five million. The other steps are the steps on addresses, lists and vertices, as in the word RAM of D12 (@def:amz-word-ram).
 
-A strongly polynomial algorithm runs in polynomial time. To see this, note that $N \le L$. Each of the at most $p(L)$ steps works on numbers with at most $q(L)$ bits, and the school methods for these numbers take a polynomial number of steps on bits.
+A strongly polynomial algorithm runs in polynomial time. To see this, note that $N \le L$. Each of the at most $p(L)$ steps works on numbers with at most $q(L)$ bits. The school methods, with a reduction of each result by Euclid's algorithm, take a polynomial number of steps on bits.
 
 Rounding is *not* an arithmetic step here. With the function $\lfloor x \rfloor$ a program can take a long number apart into its bits, and a few steps on long numbers can then do the work of many steps. An algorithm that rounds can still be polynomial, but @def:gopt-strongly-polynomial does not cover it.
 
@@ -92,6 +92,6 @@ Is there a strongly polynomial algorithm for every problem with a polynomial one
 
 ::: check chk:gopt-good-algorithm
 1. An algorithm finds the largest of $n$ numbers with $n - 1$ comparisons. Is it strongly polynomial?
-2. A number $x$ gets the new value $x \cdot x + 1$ in each of $n$ rounds. Which condition of the definition fails?
+2. A program reads a list $x_1, \dots, x_n$ and starts with $y = 2$. In round $i$ it gives $y$ the new value $y \cdot y + x_i$. Which condition of the definition fails?
 3. In @ex:gopt-elimination, write the entry $\frac72$ of the first stage as a quotient of two subdeterminants of $A$.
 :::

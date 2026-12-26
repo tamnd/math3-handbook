@@ -65,13 +65,13 @@ Input: $n$ things with rational values $v_i \ge 0$ and weights $w_i \ge 0$, a li
 :::
 
 ::: definition def:gopt-fptas (Fully polynomial time approximation scheme) {lean="none: Mathlib has no approximation algorithms"}
-Consider a maximization problem with nonnegative costs. A **fully polynomial time approximation scheme** is an algorithm that gets an instance with a feasible set and a rational number $\varepsilon$ with $0 < \varepsilon \le 1$. It returns a feasible set of cost at least $(1 - \varepsilon) \operatorname{opt}$, and its number of steps is at most a polynomial in the size of the instance and $1 / \varepsilon$. For a minimization problem the cost is at most $(1 + \varepsilon) \operatorname{opt}$.
+Consider a maximization problem with nonnegative costs. A **fully polynomial time approximation scheme** is an algorithm that gets an instance with a feasible set and a rational number $\varepsilon$ with $0 < \varepsilon \le 1$. It returns a feasible set of cost at least $(1 - \varepsilon) \operatorname{opt}$, and its number of steps is at most a polynomial in the size of the input, which is the instance and $\varepsilon$, and in $1 / \varepsilon$. For a minimization problem the cost is at most $(1 + \varepsilon) \operatorname{opt}$.
 :::
 
 So you choose the percentage and pay with time. A scheme with $n^{1/\varepsilon}$ steps is polynomial for each fixed $\varepsilon$, but it is not *fully* polynomial.
 
 ::: theorem thm:gopt-knapsack-fptas (A scheme for the knapsack problem) {lean="none: Mathlib has no knapsack problem and no approximation schemes"}
-@alg:gopt-knapsack-scheme returns a set $S$ of weight at most $W$ and of value at least $(1 - \varepsilon) \operatorname{opt}$. It takes $O(n^3 / \varepsilon)$ steps. So the knapsack problem has a fully polynomial time approximation scheme.
+@alg:gopt-knapsack-scheme returns a set $S$ of weight at most $W$ and of value at least $(1 - \varepsilon) \operatorname{opt}$. It takes $O(n^3 / \varepsilon)$ arithmetic steps. So the knapsack problem has a fully polynomial time approximation scheme.
 :::
 
 ::: proof
@@ -98,7 +98,7 @@ Left: the values of the five things (hollow bars) and their rounded values times
 
 Why do we round the values and not the weights? A rounded weight can turn a set that is too heavy into one that seems to fit. A rounded value can only choose a feasible set that is a little worse.
 
-The first algorithm of this kind for the knapsack problem is due to Ibarra and Kim [@ibarrakim1975]. Not every NP-hard problem has a scheme. In @exr:gopt-small-values you show: if the optimal values of a problem are small integers, then a fully polynomial scheme would solve it exactly. The vertex cover problem is of this kind.
+The first algorithm of this kind for the knapsack problem is due to Ibarra and Kim [@ibarrakim1975]. If P is not equal to NP, some NP-hard problems have no such scheme. In @exr:gopt-small-values you show: if the optimal values of a problem are small integers, then a fully polynomial scheme would solve it exactly. The problem of the largest independent set is of this kind.
 
 ::: check chk:gopt-knapsack
 1. Compute the rounded values of the five things for $\varepsilon = 1$. How many columns has the table?

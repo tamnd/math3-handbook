@@ -23,7 +23,7 @@ A question with the answers "yes" and "no" has a **good characterization** if th
 
 In the words of D12, the question is in NP and also in coNP (@def:npc-class-np, @def:npc-class-conp). The definition says that short certificates exist. It does not say how to find them.
 
-Each question in P has a good characterization: the checker ignores the certificate and solves the instance. The converse is an open question. Nobody has a proof that each question with a good characterization has a polynomial algorithm, and nobody has a proof of the opposite. But a good characterization is a strong hint that a polynomial algorithm exists.
+Each question in P has a good characterization: the checker ignores the certificate and solves the instance. The converse is an open question. Nobody has a proof that each question with a good characterization has a polynomial algorithm, and nobody has a proof of the opposite. For many problems of this volume a good characterization came before a polynomial algorithm, or together with one. But it is only a hint. The question if an integer has a divisor between 2 and $t$ has a good characterization, and no polynomial algorithm for it is known.
 
 ## Values
 

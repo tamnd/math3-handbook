@@ -9,7 +9,7 @@ title: Summary
 - A ratio compares the answer with the optimal value on every instance (@def:gopt-ratio). The ends of a maximal matching are a vertex cover with ratio 2 (@thm:gopt-vertex-cover-two).
 - A relaxation allows more and costs no more, so its value bounds the optimal value (@def:gopt-relaxation).
 - Matchings of largest weight and perfect matchings of smallest cost translate into each other (@prop:gopt-matching-transform). Shortest closed walks are shortest tours of the metric closure (@prop:gopt-metric-closure).
-- The knapsack problem has a fully polynomial time approximation scheme with $O(n^3/\varepsilon)$ steps, by rounded values and a table over the values (@def:gopt-fptas, @thm:gopt-knapsack-fptas).
+- The knapsack problem has a fully polynomial time approximation scheme with $O(n^3/\varepsilon)$ arithmetic steps, by rounded values and a table over the values (@def:gopt-fptas, @thm:gopt-knapsack-fptas).
 - Complete search (@alg:gopt-brute-force) is a judge for fast algorithms on small instances.
 
 ## Symbols
@@ -20,6 +20,6 @@ title: Summary
 | $c(F)$ | the sum of the costs $c(e)$ of the elements $e$ of $F$ | @sec:gopt-instance |
 | $\delta(U)$ | the set of the edges with exactly one end in $U$ | @sec:gopt-instance |
 | $\nu(G)$ | the largest size of a matching of $G$ | @sec:gopt-characterization |
-| $\beta(G)$ | the smallest size of a vertex cover of $G$ | @sec:gopt-ratio |
+| $\beta(G)$ | the smallest size of a vertex cover of $G$ | @sec:gopt-characterization |
 | $d(u, v)$ | the smallest cost of a path from $u$ to $v$ | @sec:gopt-transform |
 | $L(i, p)$ | the least weight of a set of the first $i$ things with the value $p$ | @sec:gopt-knapsack |
