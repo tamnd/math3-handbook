@@ -46,9 +46,7 @@ Let $q, m \ge 1$. The laws $F(q, m, \lambda)$, $\lambda \ge 0$, have a monotone 
 ::: proof
 Let $f$ have the law $F(q, m, \lambda)$ of @def:nlm-noncentral-chi-squared. By @prop:nlm-noncentral-mean the numerator is a mixture: if $J$ is Poisson with the mean $\lambda/2$, then given $J = j$ it is $\chi^2_{q + 2j}$, divided by $q$. So, given $J = j$, the variable $y = \frac{q f}{q f + m}$ has the beta law with the parameters $\frac q2 + j$ and $\frac m2$. Its density is
 $$ e^{-\lambda/2} \, y^{q/2 - 1} (1 - y)^{m/2 - 1} \sum_{j = 0}^\infty b_j \lambda^j y^j , \qquad b_j = \frac{\Gamma(\frac{q + m}{2} + j)}{2^j \, j! \; \Gamma(\frac q2 + j) \, \Gamma(\frac m2)} > 0 . $$
-The series converges for all $y$. So the ratio for $\lambda'$ and $\lambda$ is a constant times
-$$ r(y) = \frac{\sum_j b_j \lambda'^j y^j}{\sum_j b_j \lambda^j y^j} . $$
-For $\lambda = 0$ the denominator is $b_0$, and $r$ is strictly increasing. Let $\lambda > 0$. Then $r(y) = E_y (\lambda'/\lambda)^J$, where $J$ now has chances in proportion to $b_j \lambda^j y^j$. For $y < y'$ let $g(j)$ be the ratio of the chances of $j$ for $y'$ and $y$. It is a constant times $(y'/y)^j$, so it is strictly increasing in $j$, and $r(y') - r(y)$ is the covariance of $g(J)$ and $(\lambda'/\lambda)^J$ for $y$. By @eq:umpt-two-copies it is positive. Finally $y$ is a strictly increasing function of $f$, and the change of the variable cancels in the ratio.
+The series converges for all $y$. So the ratio for $\lambda'$ and $\lambda$ is a constant times $r(y) = \sum_j b_j \lambda'^j y^j \big/ \sum_j b_j \lambda^j y^j$. For $\lambda = 0$ the denominator is $b_0$, and $r$ is strictly increasing. Let $\lambda > 0$. Then $r(y) = E_y (\lambda'/\lambda)^J$, where $J$ now has chances in proportion to $b_j \lambda^j y^j$. For $y < y'$ let $g(j)$ be the ratio of the chances of $j$ for $y'$ and $y$. It is a constant times $(y'/y)^j$, so it is strictly increasing in $j$, and $r(y') - r(y)$ is the covariance of $g(J)$ and $(\lambda'/\lambda)^J$ for $y$. By @eq:umpt-two-copies it is positive. Finally $y$ is a strictly increasing function of $f$, and the change of the variable cancels in the ratio.
 :::
 
 ::: theorem thm:umpt-f-test (The F test is the best invariant test) {lean="none: Mathlib has no F laws and no normal linear model"}
@@ -66,9 +64,7 @@ Let $0 < \alpha < 1$, $q \ge 1$ and $p < n$. The test that rejects $\mu \in V_0$
 For $q = 1$ this is the two-sided t test, which is also UMPU by a proof like that of @prop:umpt-t. For $q \ge 2$ the F test is best among invariant tests only.
 
 ::: example ex:umpt-batches (Do the batches differ?)
-Six batches of a dye with five samples each give the mean square $11271.5$ between the batches and $2451.25$ within them. These are the data of Section 3.9. In the model $X_{ij} = m + A_i + \varepsilon_{ij}$ all $A_i$ have the law $N(0, \sigma_A^2)$ and all $\varepsilon_{ij}$ the law $N(0, \sigma^2)$, independent. The batch means are independent with the variance $\sigma_A^2 + \sigma^2/5$, and independent of the variation inside the batches. So the F test with $F = 4.60$ is exact:
-$$ \frac{F}{1 + 5 \sigma_A^2/\sigma^2} \ \text{ has the law } F_{5, 24} . $$
-For $\sigma_A = 0$ the chance of $4.60$ or more is $0.0044$. The cut for the size $0.05$ is $2.621$. If the two variances are equal, the power is $P(F_{5, 24} > 2.621/6) = 0.818$. This is not the model of @thm:umpt-f-test, and we do not claim that the test is best here.
+Six batches of a dye with five samples each give the mean square $11271.5$ between the batches and $2451.25$ within them. These are the data of Section 3.9. In the model $X_{ij} = m + A_i + \varepsilon_{ij}$ all $A_i$ have the law $N(0, \sigma_A^2)$ and all $\varepsilon_{ij}$ the law $N(0, \sigma^2)$, independent. The batch means are independent with the variance $\sigma_A^2 + \sigma^2/5$, and independent of the variation inside the batches. So the F test with $F = 4.60$ is exact: $F \big/ (1 + 5 \sigma_A^2/\sigma^2)$ has the law $F_{5, 24}$. For $\sigma_A = 0$ the chance of $4.60$ or more is $0.0044$. The cut for the size $0.05$ is $2.621$. If the two variances are equal, the power is $P(F_{5, 24} > 2.621/6) = 0.818$. This is not the model of @thm:umpt-f-test, and we do not claim that the test is best here.
 :::
 
 ## Hunt and Stein

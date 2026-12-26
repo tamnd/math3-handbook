@@ -41,9 +41,7 @@ The length is $\int_\Gamma \mathbf{1}\{\gamma' \in C(x)\} \, d\gamma'$. The inte
 So a set that covers wrong values rarely is short on average [@pratt1961]. A more accurate set has a mean length that is at most as large, at *every* $\theta$, since the integrand is smaller for each $\gamma'$. For the t interval this says: at each pair $(m, \sigma)$ it has the least mean length among all unbiased confidence sets for $m$ with the same level. Without the word unbiased this is false.
 
 ::: example ex:umpt-empty (A most accurate set can be empty)
-Let $X$ have the law $N(\theta, 1)$, and suppose that we know $\theta \ge 0$, as for the mass of a particle. For each $\theta_0 \ge 0$ the test that rejects for $X < \theta_0 - 1.645$ is UMP with the level $0.05$ for $\theta \ge \theta_0$ against $\theta < \theta_0$. The accepted values form the set
-$$ C(x) = \{\theta_0 \ge 0 : \theta_0 \le x + 1.645\} . $$
-No other set with the level $0.95$ covers any value above the true one with a smaller chance. But for $x = -2$ the set is empty. For $\theta = 0$ this happens with the chance $0.05$. If we always add the value $0$, the set is never empty, and it covers each value above the true one as often as before, because $0$ is never above the true value.
+Let $X$ have the law $N(\theta, 1)$, and suppose that we know $\theta \ge 0$, as for the mass of a particle. For each $\theta_0 \ge 0$ the test that rejects for $X < \theta_0 - 1.645$ is UMP with the level $0.05$ for $\theta \ge \theta_0$ against $\theta < \theta_0$. The accepted values form the set $C(x) = \{\theta_0 \ge 0 : \theta_0 \le x + 1.645\}$. No other set with the level $0.95$ covers any value above the true one with a smaller chance. But for $x = -2$ the set is empty. For $\theta = 0$ this happens with the chance $0.05$. If we always add the value $0$, the set is never empty, and it covers each value above the true one as often as before, because $0$ is never above the true value.
 :::
 
 ::: check chk:umpt-confidence
