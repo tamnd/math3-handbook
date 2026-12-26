@@ -35,7 +35,7 @@ def chain(c):
     for j in range(4):
         c.circle(P[j], R[j], color="series3", width=0.7)
         c.arrow(P[j], P[j + 1], color="series2", width=1.3)
-    for p, l, pos in zip(P, ("x", None, None, None, "y"), ("above", "auto", "auto", "auto", "right")):
+    for p, l, pos in zip(P, ("x", None, None, None, "y"), ("above", "auto", "auto", "auto", "below")):
         c.point(p, l, pos=pos)
     c.point(Y1, "y_1", pos="left")
     c.label((5.3, -0.9), "M", pos="center")
