@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-symc-aes-round.py in Vietnamese.
+'SubBytes': 'SubBytes'
+'ShiftRows': 'ShiftRows'
+'MixColumns': 'MixColumns'
+'AddRoundKey': 'AddRoundKey'
+alt:
+  c9-symc-aes-round: "Năm hình vuông, mỗi hình gồm bốn nhân bốn byte, nằm trên một hàng và được nối bằng các mũi tên có ghi SubBytes, ShiftRows, MixColumns và AddRoundKey. Bốn byte được tô màu. Trong hai hình vuông đầu, bốn byte này nằm trên đường chéo gãy 19, f4, 8d, 08 và d4, bf, 5d, 30. Trong hình vuông thứ ba, bốn byte này lấp đầy cột thứ nhất, và chúng ở lại đó trong hai hình vuông cuối."
