@@ -63,7 +63,7 @@ for i := 1; i <= n; i++ {
 The $n$-th iterate agrees with the scheme of Section 5.9 at the first $n + 1$ grid points, since its value at the point $k$ uses the previous iterate only before $k$. For $dX = X \, dB$ from $1$ on $[0, 1]$ with $2000$ steps, the largest distance between the iterate and the scheme is $1.92$ for $n = 0$, $0.0568$ for $n = 4$, $7.7 \times 10^{-4}$ for $n = 8$ and $5.0 \times 10^{-6}$ for $n = 12$ (@fig:ssde-picard).
 
 ::: figure fig:ssde-picard {fig=p6-ssde-picard width=0.95}
-Picard's iteration for $dX = X \, dB$ from $1$ on one path with $2000$ steps on $[0, 1]$. (a) The iterates $X^0, \dots, X^4$ (thin, darker with larger $n$) and the limit (thick). (b) The decimal logarithm of the largest distance between $X^n$ and the limit, for $n = 0, \dots, 12$. The points bend down, as $(L T)^n / n!$ does.
+Picard's iteration for $dX = X \, dB$ from $1$ on one path with $2000$ steps on $[0, 1]$. (a) The iterates $X^0, \dots, X^4$ (thin) and the limit (thick). (b) The decimal logarithm of the largest distance between $X^n$ and the limit, for $n = 0, \dots, 12$. The points bend down, as $(L T)^n / n!$ does.
 :::
 
 The same argument shows that the solution depends continuously on its start. Write $X^x$ for the solution from $x \in \mathbb{R}^d$.

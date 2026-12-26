@@ -86,7 +86,7 @@ The ratio of consecutive Euler errors stays near $\sqrt 2 = 1.414$, and the leas
 :::
 
 ::: figure fig:ssde-euler-error {fig=p6-ssde-euler-error width=0.85}
-The strong errors of @ex:ssde-em-gbm against the step $h$, both on base-two logarithmic scales: Euler and Maruyama (circles) and Milstein (squares), with lines of the slopes $\frac12$ and $1$ (dashed). The errors at $T = 1$ use $4000$ paths.
+The strong errors of @ex:ssde-em-gbm against the step $h$, both on base-two logarithmic scales: Euler and Maruyama (filled dots) and Milstein (hollow dots), with lines of the slopes $\frac12$ and $1$ (dashed). The errors at $T = 1$ use $4000$ paths.
 :::
 
 ::: check chk:ssde-euler

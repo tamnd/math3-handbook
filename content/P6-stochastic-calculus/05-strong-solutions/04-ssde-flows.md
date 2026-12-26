@@ -47,7 +47,7 @@ The fields $Y^{(n)}$ and $Y^{(n + 1)}$ agree almost surely at each point of $Q_n
 The map $Y$ is the **stochastic flow** of the equation: for each $\omega$ it moves every start $x$ along its own path. From now on $X^x_t$ denotes $Y_t(x)$, defined for all $x$ at once. For coefficients that do not depend on $t$, Kunita proved more, stated here without proof: for each $t$, almost surely, $x \mapsto X^x_t$ is a homeomorphism of $\mathbb{R}^d$, and a diffeomorphism if $b$ and $\sigma$ are smooth with bounded derivatives [@kunita1990]. In dimension one, two solutions that meet stay together after the meeting, so the order of the starts is kept (@fig:ssde-flow).
 
 ::: figure fig:ssde-flow {fig=p6-ssde-flow width=0.95}
-The flow of $dX = \sin X \, dt + (0.5 + 0.25 \cos X) \, dB$ for the $13$ starts $-3, -2.5, \dots, 3$, driven by one Brownian path on $[0, 5]$. The drift pushes the starts in $(0, 3]$ towards $\pi$ and those in $[-3, 0)$ towards $-\pi$, and the curves keep their order.
+The flow of $dX = \sin X \, dt + (0.5 + 0.25 \cos X) \, dB$ for the $13$ starts $-3, -2.5, \dots, 3$, driven by one Brownian path on $[0, 5]$. The drift pushes the starts in $(0, 3]$ towards $\pi$ and those in $[-3, 0)$ towards $-\pi$ (dashed levels), and the curves keep their order.
 :::
 
 ::: check chk:ssde-flows
