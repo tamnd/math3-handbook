@@ -28,7 +28,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N20 | Geometric Measure Theory | graduate | | N11, G4 | 530 |
 | N21 | Optimal Transport | research | | N17, P3, G8 | 400 |
 | N22 | Evolution Equations | graduate | | N11, N13 | 450 |
-| N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 583 |
+| N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 590 |
 | N24 | Integral Equations | graduate | | N8 | 400 |
 | N25 | Differential and Difference Equations in the Complex Domain | graduate | | N23, N24, G5 | 400 |
 | N26 | Abstract Harmonic Analysis | graduate | | N14, G12 | 400 |
@@ -563,7 +563,7 @@ title: Special Functions, Asymptotics and Approximation
 slug: special-functions-asymptotics-approximation
 level: graduate
 prereqs: [N4, N8]
-pages: 583
+pages: 590
 msc: [33B, 33C, 40E, 40G, 41A, 44A, 42C]
 status: writing
 ```
