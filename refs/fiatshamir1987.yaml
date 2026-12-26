@@ -4,6 +4,7 @@ authors: [Amos Fiat, Adi Shamir]
 title: "How to prove yourself: practical solutions to identification and signature problems"
 booktitle: Advances in Cryptology, CRYPTO '86
 series: Lecture Notes in Computer Science
+volume: 263
 publisher: Springer
 year: 1987
 pages: 186-194

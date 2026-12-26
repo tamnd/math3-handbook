@@ -10,12 +10,12 @@ In 1991 Schnorr's scheme was under patent, and the American standard took a sche
 $$ r = (g^k \bmod p) \bmod q , \qquad s = k^{-1} (h + x r) \bmod q . $$
 ECDSA is the same scheme on an elliptic curve, with $r$ the first coordinate of $kG$ modulo the order $N$ (@def:eccr-ecdsa). The check rebuilds $g^k$ as $g^{h/s} y^{r/s}$ and compares its reduction with $r$.
 
-Compare with Schnorr signatures. There, $s = k + e x$ with $e = H(R, m)$. Here, $s k = h + r x$. In both, the answer is a linear equation in the nonce and the key. But in DSA the value $r$ comes from $g^k$ without a hash, and the message enters only through $h$. The forking argument of Section 8.5 does not apply. Proofs of security for ECDSA are known only in a model where the group itself is ideal [@bonehshoup2023, Section 19.3]. ECDSA is also not unforgeable in the strong sense of @def:dsig-unforgeable: if $(r, s)$ is a signature on $m$, so is $(r, -s)$, because the points $kG$ and $-kG$ have the same first coordinate.
+Compare with Schnorr signatures. There, $s = k + e x$ with $e = H(R, m)$. Here, $s k = h + r x$. In both, the answer is a linear equation in the nonce and the key. But in DSA the value $r$ comes from $g^k$ without a hash, and the message enters only through $h$. The forking argument of Section 8.5 does not apply. Proofs of security for ECDSA are known only in the generic group model, where the group itself is ideal [@bonehshoup2023, Section 19.3]. ECDSA is also not unforgeable in the strong sense of @def:dsig-unforgeable: if $(r, s)$ is a signature on $m$, so is $(r, -s)$, because the points $kG$ and $-kG$ have the same first coordinate.
 
 The equation $s k = h + r x$ shows at once what happens when a nonce is used twice: two equations with the two unknowns $k$ and $x$ (@prop:eccr-nonce-reuse).
 
 ::: example ex:dsig-ecdsa-nonce (The key of a signer who repeats a nonce)
-Take the curve $y^2 = x^3 - 3x + 41$ over $\mathbb{F}_{1019}$. It has $N = 1021$ points, a prime, and $G = (2, 166)$ generates it. The signer has the key $d = 345$, so $Q = 345\, G = (302, 962)$. It signs the hashes $h_1 = 100$ and $h_2 = 200$, both with the nonce $k = 678$. Then $kG = (252, 873)$, so $r = 252$ in both signatures, and
+Take the curve $y^2 = x^3 - 3x + 41$ over $\mathbb{F}_{1019}$. It has $N = 1021$ points, a prime, and $G = (2, 166)$ generates it. In the letters of @def:eccr-ecdsa, the signer has the key $d = 345$, so $Q = 345\, G = (302, 962)$. It signs the hashes $h_1 = 100$ and $h_2 = 200$, both with the nonce $k = 678$. Then $kG = (252, 873)$, so $r = 252$ in both signatures, and
 $$ s_1 = 678^{-1} (100 + 252 \cdot 345) \bmod 1021 = 32 , \qquad s_2 = 678^{-1} (200 + 252 \cdot 345) \bmod 1021 = 505 . $$
 Both signatures pass the check. Anybody who sees them notes the equal $r$. Now $h_1 - h_2 \equiv 921$ and $s_1 - s_2 \equiv 548$ modulo 1021, and $548^{-1} \equiv 177$, so by @eq:eccr-nonce
 $$ k \equiv 921 \cdot 177 \equiv 678 , \qquad d \equiv (32 \cdot 678 - 100) \cdot 252^{-1} \equiv 345 \pmod{1021} . $$
@@ -23,7 +23,7 @@ $$ k \equiv 921 \cdot 177 \equiv 678 , \qquad d \equiv (32 \cdot 678 - 100) \cdo
 
 ## Nonces from the message and the key
 
-A signer that has no good source of random bits is in danger at every signature. The repair is to compute the nonce from the message and a second secret key. For this we need a pseudorandom function. A keyed function $F$ maps a key $k'$ and an input $m$ to a value $F_{k'}(m)$, and it is computed by an efficient algorithm. A distinguisher $\mathcal{D}$ asks queries $m$ to an oracle. In one world the oracle answers with $F_{k'}(m)$ for a uniform key $k'$ drawn at the start. In the other world it answers with $f(m)$ for a function $f$ drawn uniformly from all functions on the same sets. Let
+A signer that has no good source of random bits is in danger at every signature. The repair is to compute the nonce from the message and a second secret key. For this we need a pseudorandom function (@def:owfn-prf). A keyed function $F$ maps a key $k'$ and an input $m$ to a value $F_{k'}(m)$, and it is computed by an efficient algorithm. A distinguisher $\mathcal{D}$ asks queries $m$ to an oracle. In one world the oracle answers with $F_{k'}(m)$ for a uniform key $k'$ drawn at the start. In the other world it answers with $f(m)$ for a function $f$ drawn uniformly from all functions on the same sets. Let
 $$ \mathrm{Adv}_F(\mathcal{D}) = \big| \Pr[\mathcal{D} \text{ outputs } 1 \text{ with } F_{k'}] - \Pr[\mathcal{D} \text{ outputs } 1 \text{ with } f] \big| . $$
 The function $F$ is pseudorandom if this advantage is negligible for every efficient $\mathcal{D}$.
 
@@ -40,7 +40,7 @@ The distinguisher $\mathcal{D}$ makes the key pair $(pk, sk)$ of $\Pi$ itself an
 The adversary $\mathcal{B}$ gets $pk$ and a signing oracle of $\Pi$, and it runs $\mathcal{A}$ on $pk$. For a new message $m$ it asks its oracle, stores the answer and passes it on. For a message that it has seen before it passes on the stored answer. At the end it outputs the forgery of $\mathcal{A}$. With $f$, the nonces of distinct messages are independent and uniform in $\mathcal{K}$, and a repeated message gets the same nonce and so the same signature. The oracle of $\Pi$ draws a fresh uniform nonce for each query. So $\mathcal{A}$ sees exactly the game of $W_1$. The forgery of $\mathcal{A}$ is on a message that it did not ask, and $\mathcal{B}$ asked its oracle on the same messages as $\mathcal{A}$. Hence $\mathcal{B}$ wins when $\mathcal{A}$ wins, $\Pr[W_1] \le \mathrm{Adv}_{\Pi}(\mathcal{B})$, and the two bounds add up.
 :::
 
-The proposition asks for exactly uniform nonces in $\mathcal{K} = \mathbb{Z}/q\mathbb{Z}$. RFC 6979 gets them with HMAC, by drawing candidates of the length of $q$ until one is below $q$ [@rfc6979, Section 3.2]. FIPS 186-5 approves ECDSA with these nonces [@fips1865]. The same idea is built into EdDSA.
+For DSA and ECDSA the set $\mathcal{K}$ is $\{1, \ldots, q - 1\}$. RFC 6979 computes such a nonce with HMAC: it makes candidates of the length of $q$ from the key and the hash, and it takes the first one that lies in $\mathcal{K}$ [@rfc6979, Section 3.2]. If the candidates behave like uniform strings, the nonce is uniform in $\mathcal{K}$. FIPS 186-5 approves ECDSA with these nonces [@fips1865]. The same idea is built into EdDSA.
 
 ## EdDSA
 
