@@ -49,3 +49,30 @@ func TestSmartRandom(t *testing.T) {
 	}
 	t.Logf("100 logarithms, %d needed a second lift", extra)
 }
+
+// The numbers of the exercise exr:eccp-anomalous-compute.
+func TestSmartExercise(t *testing.T) {
+	E, p := AnomCurve, AnomCurve.M
+	P, Q := Point{X: 2, Y: 207}, Point{X: 529, Y: 515}
+	if !E.On(Q) || E.Count() != p {
+		t.Fatal("Q is not on the curve, or the count is wrong")
+	}
+	m := p * p
+	A := Mod((207*207-8)-(515*515-529*529%m*529), m) * Inv(2-529, m) % m
+	L := Curve{A: A, B: Mod(207*207-8-2*A, m), M: m}
+	if L.A != 156931 || L.B != 767340 {
+		t.Fatalf("A, B = %d, %d", L.A, L.B)
+	}
+	S, _ := L.Mul(p-1, P)
+	T, _ := L.Mul(p-1, Q)
+	if S != (Point{X: 358690, Y: 85389}) || T != (Point{X: 606834, Y: 730108}) {
+		t.Fatalf("S, T = %v, %v", S, T)
+	}
+	a, _ := psi(L, P, p)
+	b, _ := psi(L, Q, p)
+	k := b * Inv(a, p) % p
+	R, _ := E.Mul(k, P)
+	if a != 55 || b != 332 || k != 321 || R != Q {
+		t.Fatalf("psi = %d, %d, k = %d", a, b, k)
+	}
+}
