@@ -1,0 +1,12 @@
+key: schnorr1974
+type: article
+authors: [Claus P. Schnorr]
+title: "Zwei lineare untere Schranken für die Komplexität Boolescher Funktionen"
+venue: Computing
+volume: "13"
+number: "2"
+year: 1974
+pages: 155-171
+doi: 10.1007/BF02246615
+open: false
+note: In German. Proves by the elimination of gates that explicit Boolean functions need about 2n gates with two inputs.

@@ -1,0 +1,12 @@
+key: efronmorris1975
+type: article
+authors: [Bradley Efron, Carl Morris]
+title: Data analysis using Stein's estimator and its generalizations
+journal: Journal of the American Statistical Association
+volume: 70
+number: 350
+year: 1975
+pages: 311-319
+doi: 10.1080/01621459.1975.10479864
+open: false
+note: Applies shrinkage to data; its Table 1 has the batting averages of 18 players in 1970.

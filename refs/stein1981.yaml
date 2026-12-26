@@ -1,0 +1,12 @@
+key: stein1981
+type: article
+authors: [Charles M. Stein]
+title: Estimation of the mean of a multivariate normal distribution
+journal: The Annals of Statistics
+volume: 9
+number: 6
+year: 1981
+pages: 1135-1151
+doi: 10.1214/aos/1176345632
+open: true
+note: Computes the risk of shrinkage rules with an integration by parts, and gives an unbiased estimate of the risk.

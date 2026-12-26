@@ -6824,6 +6824,31 @@
     vi: tiên đề xác định
   home: F9/11-descriptive-determinacy/08-dsdt-determinacy
   prerequisites: [determined-game, axiom-of-choice]
+# F9 Chapter 12: forcing in a proof assistant
+- id: sets-as-trees
+  term:
+    en: sets as trees
+    vi: tập hợp như cây
+  home: F9/12-forcing-proof-assistant/02-fpax-sets
+  prerequisites: [pre-set, universe-of-types]
+- id: deep-embedding
+  term:
+    en: deep embedding
+    vi: phép nhúng sâu
+  forms:
+    en: [deep embeddings]
+    vi: [các phép nhúng sâu]
+  home: F9/12-forcing-proof-assistant/03-fpax-syntax
+  prerequisites: [first-order-formula, first-order-derivation]
+- id: boolean-valued-model
+  term:
+    en: Boolean-valued model
+    vi: mô hình giá trị Boole
+  forms:
+    en: [Boolean-valued models]
+    vi: [các mô hình giá trị Boole]
+  home: F9/12-forcing-proof-assistant/04-fpax-boolean
+  prerequisites: [complete-boolean-algebra, sets-as-trees, boolean-value, forcing-name]
 - id: linear-monoidal-category
   term:
     en: linear monoidal category
@@ -6887,6 +6912,51 @@
     vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
   home: F14/01-monoidal-categories/07-mnct-cocycle
   prerequisites: [group, monoidal-category]
+- id: co-yoneda-lemma
+  term:
+    en: co-Yoneda lemma
+    vi: bổ đề đối Yoneda
+  home: F14/08-coends-day-convolution/03-cody-co-yoneda
+  prerequisites: [yoneda-lemma, coend]
+- id: tensor-product-of-functors
+  term:
+    en: tensor product of functors
+    vi: tích tensor của các hàm tử
+  forms:
+    en: [tensor products of functors]
+    vi: [các tích tensor của các hàm tử]
+  home: F14/08-coends-day-convolution/04-cody-tensor
+  prerequisites: [coend, presheaf]
+- id: profunctor
+  term:
+    en: profunctor
+    vi: profunctor
+  forms:
+    en: [profunctors]
+    vi: [các profunctor]
+  home: F14/08-coends-day-convolution/05-cody-profunctors
+  prerequisites: [coend, hom-functor]
+  mathlib: CategoryTheory.Profunctor
+- id: karoubi-envelope
+  term:
+    en: Karoubi envelope
+    vi: bao Karoubi
+  forms:
+    en: [Karoubi envelopes]
+    vi: [các bao Karoubi]
+  home: F14/08-coends-day-convolution/06-cody-karoubi
+  prerequisites: [functor-category, idempotent-element]
+  mathlib: CategoryTheory.Idempotents.Karoubi
+- id: day-convolution
+  term:
+    en: Day convolution
+    vi: tích chập Day
+  forms:
+    en: [Day convolutions]
+    vi: [các tích chập Day]
+  home: F14/08-coends-day-convolution/07-cody-day
+  prerequisites: [monoidal-category, coend]
+  mathlib: CategoryTheory.MonoidalCategory.DayConvolution
 - id: free-monoidal-category
   term:
     en: free monoidal category
@@ -6933,3 +7003,39 @@
     vi: [các đa diện kết hợp]
   home: F14/02-coherence/08-mlch-rewriting
   prerequisites: [monoidal-category]
+- id: monoidal-signature
+  term:
+    en: monoidal signature
+    vi: bộ ký hiệu monoidal
+  forms:
+    en: [monoidal signatures]
+    vi: [các bộ ký hiệu monoidal]
+  home: F14/03-string-diagrams/02-strd-diagrams
+  prerequisites: [monoidal-category]
+- id: string-diagram
+  term:
+    en: string diagram
+    vi: biểu đồ dây
+  forms:
+    en: [string diagrams]
+    vi: [các biểu đồ dây]
+  home: F14/03-string-diagrams/02-strd-diagrams
+  prerequisites: [monoidal-signature]
+- id: interchange-move
+  term:
+    en: interchange move
+    vi: bước hoán đổi
+  forms:
+    en: [interchange moves]
+    vi: [các bước hoán đổi]
+  home: F14/03-string-diagrams/03-strd-interchange
+  prerequisites: [string-diagram]
+- id: progressive-plane-graph
+  term:
+    en: progressive plane graph
+    vi: đồ thị phẳng tiến
+  forms:
+    en: [progressive plane graphs]
+    vi: [các đồ thị phẳng tiến]
+  home: F14/03-string-diagrams/05-strd-isotopy
+  prerequisites: [string-diagram]

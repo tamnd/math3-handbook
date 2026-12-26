@@ -1,0 +1,11 @@
+key: stein1956a
+type: inproceedings
+authors: [Charles Stein]
+title: Inadmissibility of the usual estimator for the mean of a multivariate normal distribution
+venue: "Proceedings of the Third Berkeley Symposium on Mathematical Statistics and Probability, Volume 1: Contributions to the Theory of Statistics"
+publisher: University of California Press
+year: 1956
+pages: 197-206
+doi: 10.1525/9780520313880-018
+open: false
+note: Proves that the mean of normal data is admissible in dimensions 1 and 2 and not in higher ones.

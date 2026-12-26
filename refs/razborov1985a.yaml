@@ -1,0 +1,12 @@
+key: razborov1985a
+type: article
+authors: [Alexander A. Razborov]
+title: "Lower bounds on monotone complexity of the logical permanent"
+venue: Mathematical Notes of the Academy of Sciences of the USSR
+volume: "37"
+number: "6"
+year: 1985
+pages: 485-493
+doi: 10.1007/BF01157687
+open: false
+note: A lower bound larger than each polynomial for circuits without negations that decide if a bipartite graph has a perfect matching. The paper itself was not seen.

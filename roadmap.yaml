@@ -2354,7 +2354,7 @@ volumes:
     budget: 450
     prerequisites: [C4, D3, D12]
     msc: ["90C", "05C", "52B"]
-    status: planned
+    status: writing
   - code: C8
     title: Classical Mechanics
     slug: classical-mechanics
