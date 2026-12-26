@@ -17,7 +17,7 @@ The gap comes from the large paths: a few of them pull the mean up, while half o
 Twenty paths of geometric Brownian motion with $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$ on $[0, 10]$ (thin), the mean $100 e^{0.05 t}$ (solid) and the median $100 e^{0.03 t}$ (dashed). At $t = 10$ the mean is $164.87$ and the median $134.99$.
 :::
 
-This equation is linear, and it was solved by guessing. For an equation such as $dX_t = \sin(X_t) \, dt + \sqrt{1 + X_t^2} \, dB_t$ no formula is available. The chapter answers three questions about such equations. In what sense does a process solve them? When is there a solution, and when only one? Which properties of ordinary equations survive the noise: continuous dependence on the start, the Markov property, and the convergence of Euler's method?
+This linear equation was solved by guessing. For $dX_t = \sin(X_t) \, dt + \sqrt{1 + X_t^2} \, dB_t$ no formula is available. The chapter asks: in what sense does a process solve such an equation? When is there a solution, and when only one? Which properties of ordinary equations survive the noise?
 
 ::: check chk:ssde-opening
 1. In @ex:ssde-stock, find the probability that $S_1 > 105.13$.

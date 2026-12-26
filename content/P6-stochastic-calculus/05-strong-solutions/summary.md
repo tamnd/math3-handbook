@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A strong solution of $dX = b(t, X) \, dt + \sigma(t, X) \, dB$ lives on the given space with the given Brownian motion. Pathwise uniqueness says that two solutions with the same $B$ and start agree (@def:ssde-sde, @def:ssde-strong-solution, @def:ssde-pathwise-uniqueness).
+- A strong solution of $dX = b(t, X) \, dt + \sigma(t, X) \, dB$ uses the given space and Brownian motion; pathwise uniqueness says that two with the same $B$ and start agree (@def:ssde-sde, @def:ssde-strong-solution, @def:ssde-pathwise-uniqueness).
 - Geometric Brownian motion with $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$ has the mean $105.13$ and the median $103.05$ at $t = 1$ (@ex:ssde-stock, @prop:ssde-gbm).
 - For Lipschitz coefficients with linear growth, Picard's iteration gives one strong solution from each $\xi \in L^2$, and it depends continuously on $\xi$ (@lem:ssde-gronwall, @thm:ssde-existence, @prop:ssde-dependence).
 - The bounds $\mathbb{E} \lvert X^x_t - X^y_s \rvert^p \le C_R (\lvert x - y \rvert^p + \lvert t - s \rvert^{p/2})$ give a flow continuous in $(t, x)$ (@prop:ssde-moments, @thm:ssde-flow).

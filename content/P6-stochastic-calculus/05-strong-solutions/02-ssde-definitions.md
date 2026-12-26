@@ -19,14 +19,14 @@ $$ X_t = \xi + \int_0^t b(s, X_s) \, ds + \int_0^t \sigma(s, X_s) \, dB_s \quad 
 
 The process $s \mapsto \sigma_{ij}(s, X_s)$ is progressive, as a Borel function of the continuous adapted pair $(s, X_s)$, and the finiteness of $\int_0^t \sigma_{ij}(s, X_s)^2 \, ds$ is @eq:itoi-local-condition for $M = B^j$. So the stochastic integral in @eq:ssde-integral has the components $\sum_j \int_0^t \sigma_{ij}(s, X_s) \, dB^j_s$, continuous local martingales, and $X$ is a continuous semimartingale.
 
-The word strong refers to the data fixed in advance: the space, the filtration, the Brownian motion $B$ and the start $\xi$. Many books ask in addition that $X$ be adapted to the completed filtration of $\xi$ and $B$; the solutions of Section 5.3 have this property. Chapter 6 makes the space and the Brownian motion part of the solution, which gives weak solutions. The equation $dX_t = \operatorname{sgn}(X_t) \, dB_t$ has weak solutions and no strong one.
+The word strong refers to the data fixed in advance: the space, the filtration, $B$ and $\xi$. Many books ask in addition that $X$ be adapted to the completed filtration of $\xi$ and $B$; the solutions of Section 5.3 have this property. Chapter 6 makes the space and the Brownian motion part of the solution, which gives weak solutions. The equation $dX_t = \operatorname{sgn}(X_t) \, dB_t$ has weak solutions and no strong one.
 
 ::: definition def:ssde-pathwise-uniqueness (Pathwise uniqueness)
 The equation @eq:ssde-sde has **pathwise uniqueness** if any two strong solutions $X$ and $X'$ on the same space, with the same Brownian motion and the same start, are indistinguishable: $\mathbb{P}(X_t = X'_t \text{ for all } t) = 1$.
 :::
 
 ::: example ex:ssde-constant (Constant and additive coefficients)
-If $b$ and $\sigma$ are constant, @eq:ssde-integral reads $X_t = \xi + b t + \sigma B_t$, a Brownian motion with drift and the covariance matrix $\sigma \sigma^{\mathsf T}$, and the one solution. If only $\sigma$ is constant and $b(t, x) = b(x)$ is Lipschitz, then $Y = X - \sigma B$ solves the ordinary equation $Y_t = \xi + \int_0^t b(Y_s + \sigma B_s) \, ds$, and Picard's theorem for ordinary equations gives one solution path by path. The rest of the chapter handles noise that depends on the state.
+If $b$ and $\sigma$ are constant, @eq:ssde-integral reads $X_t = \xi + b t + \sigma B_t$, a Brownian motion with drift and the covariance matrix $\sigma \sigma^{\mathsf T}$, and the one solution. If only $\sigma$ is constant and $b(t, x) = b(x)$ is Lipschitz, then $Y = X - \sigma B$ solves the ordinary equation $Y_t = \xi + \int_0^t b(Y_s + \sigma B_s) \, ds$, and Picard's theorem for ordinary equations gives one solution path by path.
 :::
 
 ::: check chk:ssde-definitions

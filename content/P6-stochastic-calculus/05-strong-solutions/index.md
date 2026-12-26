@@ -2,9 +2,9 @@
 title: "Strong solutions of stochastic differential equations"
 ---
 
-An ordinary differential equation $x' = b(x)$ says how a state moves. A stochastic differential equation adds noise whose size may depend on the state: $dX_t = b(X_t) \, dt + \sigma(X_t) \, dB_t$. Chapters 2 and 3 gave the integral in the second term and the rules for computing with it. This chapter asks when such an equation has a unique solution, and what it looks like.
+An ordinary differential equation $x' = b(x)$ says how a state moves. A stochastic differential equation adds noise whose size may depend on the state: $dX_t = b(X_t) \, dt + \sigma(X_t) \, dB_t$. This chapter asks when such an equation has a unique solution, and what it looks like.
 
-For Lipschitz coefficients the answer is the theorem of Itô (Section 5.3), proved by Picard's iteration with Doob's inequality. The solution is continuous in the start and the time (Section 5.4), and it is a Markov process (Section 5.5). Linear equations are solved in closed form (Section 5.6). Sections 5.7 and 5.8 relax the growth and the smoothness of the coefficients. Section 5.9 proves that the scheme of Euler and Maruyama has the strong order $\frac12$, and Section 5.10 compares it with Euler's method for ordinary equations.
+For Lipschitz coefficients the answer is the theorem of Itô (Section 5.3). The solution is continuous in the start and the time (Section 5.4) and Markov (Section 5.5). Linear equations are solved in closed form (Section 5.6). Sections 5.7 and 5.8 relax the growth and the smoothness of the coefficients. Section 5.9 proves that the scheme of Euler and Maruyama has the strong order $\frac12$, and Section 5.10 compares it with Euler's method.
 
 ## Goals
 

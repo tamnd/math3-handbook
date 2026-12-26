@@ -2,7 +2,7 @@
 title: "Lipschitz coefficients"
 ---
 
-For an ordinary equation $x' = b(t, x)$ with $b$ Lipschitz in $x$, Picard's iteration $x_{n+1}(t) = x_0 + \int_0^t b(s, x_n(s)) \, ds$ converges, and Grönwall's lemma proves uniqueness. Both steps carry over to @eq:ssde-sde, with the mean of the squared supremum as the norm, and Doob's inequality for the stochastic integral.
+For an ordinary equation $x' = b(t, x)$ with $b$ Lipschitz in $x$, Picard's iteration $x_{n+1}(t) = x_0 + \int_0^t b(s, x_n(s)) \, ds$ converges, and Grönwall's lemma proves uniqueness. Both steps carry over to @eq:ssde-sde, with Doob's inequality for the stochastic integral.
 
 Throughout this section there is a constant $K$ such that for all $t \ge 0$ and $x, y \in \mathbb{R}^d$
 $$ \lvert b(t, x) - b(t, y) \rvert + \lvert \sigma(t, x) - \sigma(t, y) \rvert \le K \lvert x - y \rvert , \qquad \lvert b(t, x) \rvert + \lvert \sigma(t, x) \rvert \le K (1 + \lvert x \rvert) . $$ {#eq:ssde-lipschitz}
@@ -43,7 +43,7 @@ so by the lemma of Borel and Cantelli the series $\sum_n (X^{n + 1} - X^n)$ conv
 *Step 3: uniqueness.* Let $X$ and $X'$ be two strong solutions from $\xi$, with no assumption on their moments. Let $\tau_N = \inf \{ t : \lvert X_t \rvert \ge N \text{ or } \lvert X'_t \rvert \ge N \}$, so $\tau_N = 0$ on $\{ \lvert \xi \rvert \ge N \}$, and let $g(t) = \mathbb{E} \sup_{u \le t} \lvert X_{u \wedge \tau_N} - X'_{u \wedge \tau_N} \rvert^2$, a function bounded by $4 N^2$. By @prop:itoi-stopping (3) the stopped difference is $\int_0^{u} \mathbf{1}_{s \le \tau_N} (b(s, X_s) - b(s, X'_s)) \, ds + \int_0^u \mathbf{1}_{s \le \tau_N} (\sigma(s, X_s) - \sigma(s, X'_s)) \, dB_s$, and the integrands are bounded by $K \lvert X_{s \wedge \tau_N} - X'_{s \wedge \tau_N} \rvert$. The argument of Step 1 gives $g(t) \le L \int_0^t g(s) \, ds$, and @lem:ssde-gronwall with $a = 0$ gives $g = 0$. So $X = X'$ on $[0, \tau_N \wedge T]$. Since the paths are continuous, $\tau_N \to \infty$, and $X$ and $X'$ are indistinguishable.
 :::
 
-Each iterate is built from $\xi$ and $B$, so the solution is adapted to their completed filtration. The distances fall like $(L T)^n / n!$, faster than any geometric sequence. The algorithm below runs the iteration on a grid with left sums, for $d = m = 1$.
+Each iterate is built from $\xi$ and $B$, so the solution is adapted to their completed filtration. The algorithm below runs the iteration on a grid with left sums, for $d = m = 1$.
 
 ::: algorithm alg:ssde-picard (Picard iterates on a grid)
 The array `iter[i]` holds the $i$-th iterate at the grid points $k h$, and each iterate is computed from the previous one.

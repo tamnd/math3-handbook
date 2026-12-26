@@ -5,7 +5,7 @@ title: "Explosion"
 The growth condition in @eq:ssde-lipschitz cannot simply be dropped: already without noise, a solution may run off to infinity in finite time.
 
 ::: example ex:ssde-blowup (A solution that explodes)
-The equation $x' = x^2$ with $x(0) = x_0 > 0$ has the solution $x(t) = x_0/(1 - x_0 t)$, since $x' = x_0^2/(1 - x_0 t)^2 = x^2$. It tends to $\infty$ as $t \uparrow 1/x_0$, so the explosion time is $1/x_0$, and from $x_0 = 1$ the solution explodes at $t = 1$. The drift $x^2$ is Lipschitz on every bounded set, and it is the growth that fails.
+The equation $x' = x^2$ with $x(0) = x_0 > 0$ has the solution $x(t) = x_0/(1 - x_0 t)$, since $x' = x_0^2/(1 - x_0 t)^2 = x^2$. It tends to $\infty$ as $t \uparrow 1/x_0$, so the explosion time is $1/x_0$, and from $x_0 = 1$ the solution explodes at $t = 1$. The drift $x^2$ is Lipschitz on bounded sets; the growth fails.
 :::
 
 Such coefficients are locally Lipschitz: for each $N$ there is a constant $K_N$ with $\lvert b(x) - b(y) \rvert + \lvert \sigma(x) - \sigma(y) \rvert \le K_N \lvert x - y \rvert$ for $\lvert x \rvert, \lvert y \rvert \le N$. In this section $b$ and $\sigma$ do not depend on $t$, and the start is a fixed point $x \in \mathbb{R}^d$.
@@ -20,7 +20,7 @@ On the event $\{ \zeta < \infty \}$, $\sup_{t < \zeta} \lvert X_t \rvert = \inft
 Let $\pi_N(y) = y$ for $\lvert y \rvert \le N$ and $\pi_N(y) = N y/\lvert y \rvert$ otherwise, the radial projection onto the closed ball of radius $N$. It is $1$-Lipschitz. The coefficients $b \circ \pi_N$ and $\sigma \circ \pi_N$ are Lipschitz with the constant $K_N$ and bounded, so they satisfy @eq:ssde-lipschitz. Let $X^N$ be the solution of @thm:ssde-existence for them from $x$, and let $\tau_N$ be the first time with $\lvert X^N_t \rvert \ge N$. For $M > N$ the coefficients for $M$ and for $N$ agree on the ball of radius $N$. So $X^M$ and $X^N$ both solve, up to $\tau_N$, the stopped equation with the coefficients for $N$, and the argument of Step 3 of @thm:ssde-existence shows that $X^M = X^N$ on $[0, \tau_N]$. In particular the first time with $\lvert X^M \rvert \ge N$ is $\tau_N$, and $\tau_N \le \tau_M$. Put $\zeta = \lim_N \tau_N$, and $X = X^N$ on $[0, \tau_N]$. This is consistent, and it has the stated properties. On $\{ \zeta < \infty \}$, $\lvert X_{\tau_N} \rvert = N$ with $\tau_N < \zeta$ for every $N$, so $\sup_{t < \zeta} \lvert X_t \rvert = \infty$. The same Step 3 gives the uniqueness.
 :::
 
-The time $\zeta$ is the explosion time. If $\zeta = \infty$ almost surely, then $X$ is a strong solution in the sense of @def:ssde-strong-solution, the only one. A test for this uses the operator that Itô's formula attaches to the equation. With $a = \sigma \sigma^{\mathsf T}$ and $f \in C^2(\mathbb{R}^d)$, let
+The time $\zeta$ is the explosion time. If $\zeta = \infty$ almost surely, then $X$ is the strong solution (@def:ssde-strong-solution). A test uses the operator that Itô's formula attaches to the equation. With $a = \sigma \sigma^{\mathsf T}$ and $f \in C^2(\mathbb{R}^d)$, let
 $$ \mathcal{L} f(x) = \frac12 \sum_{i, j} a_{ij}(x) \, \partial_{ij} f(x) + \sum_i b_i(x) \, \partial_i f(x) . $$ {#eq:ssde-generator}
 By @thm:itof-ito and $d\langle X^i, X^j \rangle = a_{ij}(X) \, dt$, the process $f(X_t) - \int_0^t \mathcal{L} f(X_s) \, ds$ is a continuous local martingale.
 
