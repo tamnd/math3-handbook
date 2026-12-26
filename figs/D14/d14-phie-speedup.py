@@ -13,7 +13,7 @@ assert K_EXP + S_EXP == T_EXP - K_EXP == F(7, 5)
 assert F(6, 5) * F(7, 5) == F(42, 25) < 2
 
 ALT = ("A long horizontal line for a run, with a brace above it and the text t steps, cut into k parts. Short "
-       "vertical bars cut it into parts. They are named C start, C 1, C 2, C 3, then dots, C k minus 1 and C accept. "
+       "vertical bars cut it into parts. They are named C start, C 1, C 2, C 3, then dots, C k minus 1 and C acc. "
        "The third part, from C 2 to C 3, is shaded. Dashed lines lead from its two ends to a longer line below, "
        "where C 2 goes to C 3 by an arrow with the text t over k steps. Beside the lower line is the text: the "
        "second player picks one of the parts.")

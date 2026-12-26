@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-phie-collapse.py in Vietnamese.
+'level 0': 'mức 0'
+'level 1': 'mức 1'
+'level 2': 'mức 2'
+'level 3': 'mức 3'
+'level 4': 'mức 4'
+alt:
+  d14-phie-collapse: "Một vùng tô màu chứa, từ dưới lên, lớp P, rồi Sigma 1 ở bên trái và Pi 1 ở bên phải, rồi Delta 2, và ở trên cùng của vùng là một lớp với dòng chữ Sigma 2 bằng Pi 2 bằng PH. Có các đường đi lên từ mỗi lớp tới các lớp tiếp theo. Phía trên vùng này, bằng màu xám, là Sigma 3 và Pi 3, và phía trên nữa là Sigma 4 và Pi 4. Các mũi tên nét đứt đi xuống từ Sigma 4 tới Sigma 3, từ Pi 4 tới Pi 3, và từ Sigma 3 và Pi 3 tới lớp ở trên cùng của vùng tô màu. Giữa các lớp màu xám có dòng chữ bằng Sigma 2. Các chữ màu xám ở bên trái ghi tên các mức. Các dấu chấm ở trên cùng cho thấy các mức còn tiếp tục."

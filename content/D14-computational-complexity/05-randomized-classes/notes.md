@@ -8,7 +8,7 @@ J. Gill defined the classes $\mathrm{RP}$, $\mathrm{BPP}$, $\mathrm{ZPP}$ and $\
 
 That a polynomial has few zeros in a box was used for tests by R. DeMillo and R. Lipton [@demillolipton1978], R. Zippel [@zippel1979] and J. Schwartz [@schwartz1980]. O. H. Ibarra and S. Moran studied probabilistic tests for programs of additions and multiplications [@ibarramoran1983]. V. Kabanets and R. Impagliazzo showed what a test without coins would imply [@kabanetsimpagliazzo2004].
 
-M. Sipser proved that $\mathrm{BPP}$ is in the polynomial hierarchy [@sipser1983], and C. Lautemann found the short proof [@lautemann1983]. K.-I Ko studied what happens if $\mathrm{NP} \subseteq \mathrm{BPP}$ [@ko1982]; see @exr:bppr-np-in-bpp.
+M. Sipser proved that $\mathrm{BPP}$ is in the polynomial hierarchy [@sipser1983], and C. Lautemann found the short proof [@lautemann1983]. K.-I. Ko studied what happens if $\mathrm{NP} \subseteq \mathrm{BPP}$ [@ko1982]; see @exr:bppr-np-in-bpp.
 
 G. A. Margulis constructed the first explicit expanders in 1973 [@margulis1973]. O. Gabber and Z. Galil gave constants [@gabbergalil1981], and S. Jimbo and A. Maruoka found a proof with sums over roots of unity [@jimboamaruoka1987]. The random walk for undirected paths is from 1979 [@aleliunas1979]. O. Reingold removed the coins almost thirty years later, with expanders [@reingold2008].
 

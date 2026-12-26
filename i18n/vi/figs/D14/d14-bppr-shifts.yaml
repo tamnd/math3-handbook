@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bppr-shifts.py in Vietnamese.
+alt:
+  d14-bppr-shifts: "Bốn hình vuông, mỗi hình có bốn nhân bốn ô. Trong hình thứ nhất, một tập S, mọi ô trừ hai ô được tô màu. Trong hình thứ hai, tập S được tịnh tiến, hai ô khác để trống. Trong hình thứ ba, một tập nhỏ S, chỉ có hai ô được tô màu. Trong hình thứ tư, bốn phép tịnh tiến của tập nhỏ, tám ô được tô màu, mỗi số từ 1 đến 4 ở hai ô, và tám ô để trống."
