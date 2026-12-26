@@ -1,0 +1,12 @@
+key: rissanenlangdon1979
+type: article
+authors: [Jorma J. Rissanen, Glen G. Langdon]
+title: Arithmetic coding
+journal: IBM Journal of Research and Development
+volume: 23
+number: 2
+year: 1979
+pages: 149-162
+doi: 10.1147/rd.232.0149
+open: false
+note: Gives a general form of arithmetic coding that has many known lossless codes as special cases, with an analysis of the decoding.

@@ -1,0 +1,12 @@
+key: moffat1998
+type: article
+authors: [Alistair Moffat, Radford M. Neal, Ian H. Witten]
+title: Arithmetic coding revisited
+journal: ACM Transactions on Information Systems
+volume: 16
+number: 3
+year: 1998
+pages: 256-294
+doi: 10.1145/290159.290162
+open: false
+note: Describes an implementation of arithmetic coding with several improvements over the widely used coder of Witten, Neal and Cleary.
