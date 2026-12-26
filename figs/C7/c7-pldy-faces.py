@@ -54,8 +54,8 @@ def faces(a, b, c):
         p, q = sorted(f)
         if f in hidden:
             a.segment3(p, q, color="muted", width=0.7, dash="dotted")
-    a.polygon3([P[2], P[3], TOP], color="accent", k=0.8, opacity=0.6, edge=None)
-    a.polygon3([P[3], P[0], TOP], color="accent", k=0.7, opacity=0.6, edge=None)
+    a.polygon3([P[2], P[3], TOP], k=0.8, opacity=0.6, edge=None)
+    a.polygon3([P[3], P[0], TOP], k=0.7, opacity=0.6, edge=None)
     for f in EDGES:
         p, q = sorted(f)
         if f not in hidden:

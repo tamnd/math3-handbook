@@ -63,7 +63,7 @@ def solid(c, tops):
     for v in (E1, E2, E3):
         c.segment3(O, v, color="muted", width=0.7, dash="dotted")
     for f in tops:
-        c.polygon3(f, color="accent", k=0.75, opacity=0.6, edge="ink")
+        c.polygon3(f, k=0.75, opacity=0.6, edge="ink")
     for v, n, p in ((E1, "e_1", "below left"), (E2, "e_2", "below right"), (E3, "e_3", "above")):
         c.point(v, color="ink", label=n, pos=p)
 
