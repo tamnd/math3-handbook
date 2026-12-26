@@ -1,0 +1,5 @@
+title: "Summability methods"
+budget: 36
+concepts: [summability-method, regular-summability-method, silverman-toeplitz-theorem, cesaro-mean-of-order, borel-sum, euler-sum, lambert-summability, norlund-mean, smooth-cutoff-sum]
+figures: [n23-smby-grandi, n23-smby-matrix, n23-smby-orders, n23-smby-abel, n23-smby-regions, n23-smby-euler, n23-smby-cutoffs, n23-smby-map, n23-smby-parabola]
+sources: [hardy1949, korevaar2004, knopp1990, borel1899, toeplitz1911, holder1882a, cesaro1890, mazurorlicz1954, mathlib2026]
