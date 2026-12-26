@@ -200,6 +200,8 @@ symbols:
         meaning: 'the digit n of the continued fraction of x, as a_n'
       - scope: G12/12-lattices
         meaning: 'the diagonal entries of a in the factorization g = kan of SL(n, R), as a_i'
+      - scope: C7
+        meaning: 'row i of the matrix A of a linear system, as a_i'
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -2441,6 +2443,8 @@ symbols:
         meaning: 'the link graph of a finite set S of generators, as L(S)'
       - scope: P5/06-universal-coding
         meaning: 'the length of the Lempel-Ziv code word in bits'
+      - scope: C7/01-graph-problems
+        meaning: 'the least weight of a set of the first i things of a knapsack with the value p, as L(i, p)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3224,6 +3228,8 @@ symbols:
         meaning: 'the open ellipsoid with the areas a_1, ..., a_n, as E(a_1, ..., a_n)'
       - scope: P5/06-universal-coding
         meaning: 'the code word of the integer $k$'
+      - scope: C7/02-polyhedra-duality
+        meaning: 'the ellipsoid with the center z and the matrix M, as E(z, M)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3241,6 +3247,8 @@ symbols:
         meaning: the dimension of O'/O for the local ring O of a curve at p and its integral closure O'
       - scope: G17/01-cayley-graphs
         meaning: 'the Dehn function of a finite presentation'
+      - scope: C7
+        meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3380,6 +3388,8 @@ symbols:
       - scope: P5/06-universal-coding
         meaning: 'the number of phrases of $x^n$'
         concept: lempel-ziv-parsing
+      - scope: C7
+        meaning: 'the sum of the costs c(e) of the elements e of a set F, as c(F)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3909,6 +3919,8 @@ symbols:
         meaning: 'the number of edges of the reduced path between two vertices v and w of a tree, as d(v, w)'
       - scope: F14/03-string-diagrams
         meaning: 'the value d(X) of a string diagram d for an assignment X'
+      - scope: C7/01-graph-problems
+        meaning: 'the smallest cost of a path from u to v in a graph with costs, as d(u, v)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -12112,6 +12124,9 @@ symbols:
   - latex: '\chi^{.}'
     meaning: the irreducible character of S_n for the partition lambda, as chi^lambda
     volume: A8
+    local:
+      - scope: C7
+        meaning: 'the incidence vector of a set F, with the coordinate 1 for e in F and 0 for the other e, as \chi^F'
   - latex: 'f^{.}'
     meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
     concept: young-diagram
@@ -15774,6 +15789,9 @@ symbols:
     meaning: 'the standard parabolic subgroup for a subset I of the base of the restricted roots'
     concept: real-parabolic-subgroup
     volume: G12
+    local:
+      - scope: C7
+        meaning: 'the integer hull of a polyhedron P, the convex hull of its integer points'
   - latex: 'r_{ij}(.)'
     meaning: 'the rank of the corner of a matrix with the rows i, ..., n and the columns 1, ..., j'
     volume: G12
@@ -17256,3 +17274,21 @@ symbols:
     meaning: 'the variance of the effects of the batches in the random effects model'
     concept: variance-component
     volume: P7
+  # C7 Combinatorial Optimization, Chapter 1
+  - latex: '\operatorname{opt}'
+    meaning: 'the optimal value of an instance of an optimization problem'
+    concept: combinatorial-optimization-problem
+    volume: C7
+  # C7 Combinatorial Optimization, Chapter 2
+  - latex: 'x(.)'
+    meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
+    volume: C7
+  - latex: 'A_j'
+    meaning: 'column j of the matrix A of a linear system'
+    volume: C7
+  - latex: 'P_{\mathcal{F}}'
+    meaning: 'the polytope of the problem with the family \mathcal{F} of feasible sets'
+    volume: C7
+  - latex: 'A_I'
+    meaning: 'the rows of the matrix A with numbers in the set I, as in A_I x \le b_I'
+    volume: C7

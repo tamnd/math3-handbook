@@ -1,0 +1,11 @@
+key: schrijver1986
+type: book
+authors: [Alexander Schrijver]
+title: Theory of Linear and Integer Programming
+publisher: John Wiley and Sons
+address: Chichester
+series: Wiley-Interscience Series in Discrete Mathematics
+year: 1986
+isbn: 0-471-90854-1
+open: false
+note: Lattices and linear diophantine equations, polyhedra and their faces, the simplex method and the ellipsoid method, integral polyhedra, totally dual integral systems and cutting planes, with long historical notes.
