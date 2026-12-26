@@ -55,6 +55,23 @@ Let $(N, z)$ be a public key of the Goldwasser-Micali scheme of @def:rsac-goldwa
 4. With $N = 1032247$ and $z = 2$, the bit $0$ and the bit $1$ were encrypted as $1000000$ and $967753$ in @ex:rsac-gm. Which bit does $1000000 \cdot 967753 \bmod N$ encrypt? Check your answer with Euler's criterion modulo $1019$.
 :::
 
+::: exercise exr:rsac-wiener-hand {level=2}
+The owner of the public key $(N, e) = (1300547, 826163)$ chose a small secret exponent $d$, an inverse of $e$ modulo $\varphi(N)$ as in @thm:rsac-wiener. The two primes satisfy $q < p < 2q$. You do not know them.
+
+1. Compute the partial quotients $a_0, \ldots, a_5$ of $e/N$ with the Euclidean algorithm, and the convergents $k_i/d_i$ for $i \le 5$ with @thm:cfr-recurrence.
+2. Run @alg:rsac-wiener on these convergents and find $d$, $p$ and $q$. You may use a calculator for the products and the integer square roots.
+3. Check that $d < N^{1/4}/3$. Compute $kN - ed$ and $|e/N - k/d|$, and compare the second number with the bound $1/(2d^2)$ of @lem:rsac-legendre-rational.
+:::
+
+::: exercise exr:rsac-rabin-redundancy {level=2}
+A receiver uses the Rabin cryptosystem of @sec:rsac-rabin with $N = 1203373 = 1091 \cdot 1103$. Both primes are $\equiv 3 \pmod 4$. A message is a block $m_0$ of 10 bits written twice, $m = 2^{10} m_0 + m_0 = 1025 m_0$ with $0 \le m_0 < 1024$. So the 20 bits of $m$ have two equal halves. The receiver gets the ciphertext $c = 873854$.
+
+1. Compute $c \bmod 1091$ and $c \bmod 1103$, and a square root of each with @prop:qres-root-3-mod-4.
+2. Join the roots to the four square roots of $c$ modulo $N$ with @alg:zn-crt, in the form $x = b + 1103 h$ with $b = x \bmod 1103$.
+3. Which root has the form of a message, and what is $m_0$? For each other root $z$, compute $\gcd(z - x, N)$, where $x$ is this root. Which roots give a factor?
+4. How many numbers in $\{0, \ldots, N - 1\}$ have the form of a message? If a wrong root were a uniform number modulo $N$, how likely would it be to have this form? Why is this a heuristic and not a proof?
+:::
+
 ::: exercise exr:rsac-phi-factoring {level=3}
 Let $N = pq$ with distinct primes.
 
@@ -85,6 +102,18 @@ Let $(N, e)$ be an RSA key, and let $G$ be the set of units $y$ on which an algo
 1. Give an algorithm that, for each unit $y$, makes $t$ calls to $\mathcal{A}$ and finds $x$ with $x^e = y$ except with probability at most $(1 - \varepsilon)^t$. Hint: multiply $y$ by $r^e$ for a uniform unit $r$.
 2. How large must $t$ be for an error probability below $\delta$?
 3. Explain why this shows that the RSA problem for a fixed key is either hard for nearly all $y$ or easy for all $y$.
+:::
+
+::: exercise exr:rsac-sieve-step {level=3}
+Run the last steps of @alg:rsac-quadratic-sieve on $N = 1607329$ with $B = 13$, so $s = \lfloor \sqrt N \rfloor = 1267$.
+
+1. Find the factor base.
+2. Five of the relations for $x = 1268, \ldots, 1327$ are
+$$ Q(1268) = 495, \quad Q(1273) = 13200, \quad Q(1279) = 28512, \quad Q(1313) = 116640, \quad Q(1327) = 153600 . $$
+Factor these values over the factor base and write their vectors modulo 2.
+3. Find all nonempty sets $S$ of these five relations whose vectors add to zero, by Gaussian elimination over $\mathbb{F}_2$.
+4. For each set, compute $X$ and $Y$ as in step 8 and $\gcd(X - Y, N)$. Which sets give a factor of $N$?
+5. In the same range, $Q(1295) = 69696 = 264^2$. What does this relation give by itself, and why?
 :::
 
 ::: exercise exr:rsac-partial-message {level=4 source=coppersmith1997}
