@@ -2,7 +2,7 @@
 title: How hard is factoring?
 ---
 
-Every attack in this chapter so far used a mistake: a small exponent, a missing padding, a leaked $d$. Without a mistake, the best known attack on RSA is to factor $N$. This section shows the main idea of the modern methods on a small number, states their cost, gives the sizes of the numbers that have been factored, and ends with the reduction that a quantum computer would use.
+Every attack in this chapter so far used a mistake: a small exponent, a missing padding, a leaked $d$. Without a mistake, the best known attack on RSA is to factor $N$. This section shows the main idea of the modern methods on a small number and states their cost. It gives the sizes of the numbers that have been factored, and ends with the reduction that a quantum computer would use.
 
 ## Squares from smooth numbers
 
@@ -26,12 +26,12 @@ Only primes $p$ with $p = 2$ or $(N/p) = 1$ can divide a value $Q(x)$, since $p 
 9. if $X \not\equiv \pm Y \pmod N$: return $\gcd(X - Y, N)$; else try another set $S$, or a larger $z$
 :::
 
-Every return is right, by the fact above. The rest is not proved. No theorem says that the range holds enough relations, or that a set $S$ gives $X \not\equiv \pm Y$, but in practice each set gives a factor about half of the time, and the algorithm works as expected [@shoup2008, Section 15.4.2]. The **quadratic sieve** is @alg:rsac-quadratic-sieve: factoring by smooth values of $x^2 - N$ near $\sqrt N$, found with a sieve and combined by linear algebra modulo 2. Pomerance introduced it [@shoup2008, Section 15.5], and his own account of the sieves is [@pomerance1996].
+Every return is right, by the fact above. The rest is not proved. No theorem says that the range holds enough relations, or that a set $S$ gives $X \not\equiv \pm Y$. In practice each set gives a factor about half of the time, and the algorithm works as expected [@shoup2008, Section 15.4.2]. The **quadratic sieve** is @alg:rsac-quadratic-sieve: factoring by smooth values of $x^2 - N$ near $\sqrt N$, found with a sieve and combined by linear algebra modulo 2. Pomerance introduced it [@shoup2008, Section 15.5], and his own account of the sieves is [@pomerance1996].
 
 ::: example ex:rsac-sieve (The sieve on 1005799)
 Take $N = 1005799$, $B = 11$ and $s = 1002$. For each of $p = 3, 5, 7, 11$ the symbol $(N/p)$ is 1, so the factor base is $\{2, 3, 5, 7, 11\}$. The values for $x = 1003, \ldots, 1022$ hold three smooth numbers:
 $$ Q(1003) = 210 = 2 \cdot 3 \cdot 5 \cdot 7, \quad Q(1006) = 6237 = 3^4 \cdot 7 \cdot 11, \quad Q(1007) = 8250 = 2 \cdot 3 \cdot 5^3 \cdot 11 . $$ {#eq:rsac-sieve-relations}
-Their vectors modulo 2 over $(2, 3, 5, 7, 11)$ are $(1,1,1,1,0)$, $(0,0,0,1,1)$ and $(1,1,1,0,1)$, and they add to zero. The product is $2^2 \cdot 3^6 \cdot 5^4 \cdot 7^2 \cdot 11^2 = 103950^2$. So $Y = 103950$ and $X = 1003 \cdot 1006 \cdot 1007 \bmod N = 224136$. Then $\gcd(X - Y, N) = \gcd(120186, N) = 607$ and $N = 607 \cdot 1657$. A value such as $Q(1013) = 20370 = 2 \cdot 3 \cdot 5 \cdot 7 \cdot 97$ is not a relation, because of the prime 97.
+Their vectors modulo 2 over $(2, 3, 5, 7, 11)$ are $(1,1,1,1,0)$, $(0,0,0,1,1)$ and $(1,1,1,0,1)$, and they add to zero. The product is $2^2 \cdot 3^6 \cdot 5^4 \cdot 7^2 \cdot 11^2 = 103950^2$. So $Y = 103950$ and $X = 1003 \cdot 1006 \cdot 1007 \bmod N = 224136$. Then $\gcd(X - Y, N) = \gcd(120186, N) = 607$ and $N = 607 \cdot 1657$. A value such as $Q(1013) = 20370 = 2 \cdot 3 \cdot 5 \cdot 7 \cdot 97$ is not a relation, because of the prime 97. @fig:rsac-sieve shows the values and the exponents.
 :::
 
 ::: figure fig:rsac-sieve {fig=c9-rsac-sieve width=0.9}
@@ -52,7 +52,7 @@ The list gives the RSA challenge numbers that we use as data points. These are t
 - RSA-260, of 862 bits, was reported on 9 September 2026 by Eric Lu (web page, not refereed) [@lu2026rsa]. The page says that a new implementation of the general number field sieve for GPUs was used.
 - RSA-896, of 896 bits, was reported in September 2026 by Stephen Weis (web page, not refereed) [@weis2026rsa]. The page dates the factorization 19 September 2026 and says that the work used the general number field sieve of CADO-NFS, moved to GPUs.
 
-For the last two, a program checked for this book that the published factors multiply to the number and pass 30 rounds of the test of Miller and Rabin (@alg:prt-miller-rabin). The numbers came from one public list of the challenge numbers, and no second list was checked. Advice on key sizes does not rest on these reports but on the standards: the signature standard FIPS 186-5 asks for RSA moduli of at least 2048 bits [@fips1865].
+For the last two, a program checked for this book that the published factors multiply to the number and pass 30 rounds of the test of Miller and Rabin (@alg:prt-miller-rabin). The numbers came from one public list of the challenge numbers, and no second list was checked. @fig:rsac-records shows the list against the years. Advice on key sizes does not rest on these reports but on the standards: the signature standard FIPS 186-5 asks for RSA moduli of at least 2048 bits [@fips1865].
 
 ::: figure fig:rsac-records {fig=c9-rsac-records width=0.9}
 The bit lengths of the RSA challenge numbers in the list above against the year of their factorization. The filled points have a refereed paper. The open points, RSA-260 and RSA-896, are reports on web pages. The dashed line is the smallest modulus that FIPS 186-5 allows, 2048 bits. The program reads a table that names a source for each point.
