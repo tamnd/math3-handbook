@@ -31,7 +31,7 @@ Let $(\mathrm{Gen}_K, \mathrm{Encaps}, \mathrm{Decaps})$ be a mechanism with key
 Correctness follows from that of the two parts. Each message gets a fresh key, so the cipher only needs to resist one challenge. Its security under chosen ciphertexts is that of @def:symc-cca, where the adversary may also ask for encryptions, but the proof below asks only for decryptions.
 
 ::: theorem thm:rsac-hybrid (The hybrid scheme is CCA-secure)
-For each adversary $\mathcal{A}$ against the hybrid scheme with chosen ciphertexts (@def:rsac-pke-security), there are adversaries $\mathcal{B}_1$ against the mechanism and $\mathcal{B}_2$ against the cipher with about the running time of $\mathcal{A}$ and at most as many decryption queries, such that
+For each adversary $\mathcal{A}$ against the hybrid scheme with chosen ciphertexts (@def:rsac-pke-security), there are adversaries $\mathcal{B}_1$ against the mechanism and $\mathcal{B}_2$ against the cipher with the following bound. They have about the running time of $\mathcal{A}$ and make at most as many decryption queries, and
 $$ \mathrm{Adv}(\mathcal{A}) \le 2\,\mathrm{Adv}_{KEM}(\mathcal{B}_1) + \mathrm{Adv}_{S}(\mathcal{B}_2) . $$ {#eq:rsac-hybrid-bound}
 So if the mechanism and the cipher are CCA-secure, so is the hybrid scheme, and by @prop:rsac-one-message it stays so for many challenges.
 :::
