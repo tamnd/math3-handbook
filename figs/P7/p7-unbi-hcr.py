@@ -30,8 +30,8 @@ assert abs(START - 2.69) < 5e-3 and abs(poisson(1e-6) - START) < 1e-3
 
 ALT = ("(a) A curve over the distance u from 0 to 0.6 that rises quickly from 0 to 0.00559 at u = 0.131 and then falls "
        "slowly to almost 0. A dashed horizontal line at 0.00833 is above it. (b) A curve over the distance from 0 to 1.3 "
-       "that starts at 2.69, touches a dashed horizontal line at 3.24 at the distance 0.36, and then falls to 0.7.")
-assert abs(poisson(1.3) - 0.7) < 0.1
+       "that starts at 2.69, touches a dashed horizontal line at 3.24 at the distance 0.36, and then falls to 0.5.")
+assert abs(poisson(1.3) - 0.5) < 0.05
 
 
 @figure("p7-unbi-hcr", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

@@ -8,7 +8,7 @@ import math
 from mhb.figlib import FULL, figure
 
 GOAL = math.exp(-3.6)
-SHARE = [(k / 10, math.comb(10, k) * GOAL**k * (1 - GOAL) ** (10 - k)) for k in range(5)]
+SHARE = [(k / 10, math.comb(10, k) * GOAL**k * (1 - GOAL) ** (10 - k)) for k in range(11)]
 CHANCE = [math.exp(-36 + s * math.log(36) - math.lgamma(s + 1)) for s in range(150)]
 MLE = [(math.exp(-s / 10), q) for s, q in enumerate(CHANCE)]
 BEST = [(0.9**s, q) for s, q in enumerate(CHANCE)]
