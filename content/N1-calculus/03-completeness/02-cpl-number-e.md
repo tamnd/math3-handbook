@@ -36,6 +36,9 @@ So $e_1 < e_2 < \dots$ and $f_1 > f_2 > \dots$. Also $e_n < e_n (1 + 1/n) = f_n$
 $$ e = \lim_{n \to \infty} \Bigl( 1 + \frac{1}{n} \Bigr)^n . $$
 :::
 
+::: lean def:euler-number
+:::
+
 So the bank account settles: no number of payments gives more than $e \approx 2.71828$. @fig:cpl-e-sequence shows the two sequences closing in on $e$ from the two sides.
 
 ::: figure fig:cpl-e-sequence {fig=n1-e-sequence width=1}

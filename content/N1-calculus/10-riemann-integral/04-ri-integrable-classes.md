@@ -49,6 +49,9 @@ $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} (M_k - m_k) \, h < \frac{\varepsilon}{
 and @thm:riemann-criterion gives the result.
 :::
 
+::: lean thm:continuous-integrable
+:::
+
 @fig:ri-continuous-integrable shows the proof. Each box over a piece holds the graph over that piece, and its height $M_k - m_k$ is less than the given bound. The boxes have the total width $b - a$, so their total area is less than the bound times $b - a$.
 
 ::: figure fig:ri-continuous-integrable {fig=n1-continuous-integrable width=0.8}

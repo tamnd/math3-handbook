@@ -15,6 +15,9 @@ $$
 It is the value $g = G(\zeta)$ of the polynomial $G(x) = \sum_{a=1}^{p-1} \left(\frac{a}{p}\right) x^a$, whose coefficients are $\pm 1$.
 :::
 
+::: lean def:rcp-gauss-sum
+:::
+
 So $g$ adds the corners $\zeta^a$ for the residues $a$ and subtracts them for the nonresidues.
 
 ::: example ex:rcp-gauss-five

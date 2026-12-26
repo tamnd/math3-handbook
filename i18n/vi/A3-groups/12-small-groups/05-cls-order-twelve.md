@@ -1,7 +1,7 @@
 ---
 title: Cấp 12
 source: content/A3-groups/12-small-groups/05-cls-order-twelve.md
-source_hash: "0e1c5e55"
+source_hash: "5006981d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Phân bố cấp của năm nhóm cấp 12. Mỗi hàng là một nhóm và mỗ
 
 ::: definition def:cls-dicyclic (Nhóm dicyclic)
 **Nhóm dicyclic** $\mathrm{Dic}_3$ là tích nửa trực tiếp $\mathbb{Z}/3 \rtimes_\varphi \mathbb{Z}/4$ với $\varphi_1(x) = -x$. Trong nhóm này, $b = (1, 0)$ có cấp 3, $y = (0, 1)$ có cấp 4, và $y b y^{-1} = b^{-1}$. Mọi phần tử có dạng $b^i y^j$ với $0 \leq i < 3$ và $0 \leq j < 4$.
+:::
+
+::: lean def:cls-dicyclic
 :::
 
 Phần tử $y^2$ tác động lên $\langle b \rangle$ bởi $\varphi_2 = \varphi_1^2$, đó là ánh xạ đồng nhất. Vậy $y^2$ giao hoán với $b$ và với $y$, và nó nằm trong tâm. Nó là phần tử cấp 2 duy nhất: một phần tử $b^i y^j$ với $j$ lẻ có cấp 4, và một phần tử với $j = 2$ và $i \neq 0$ có cấp 6. Vậy phân bố của $\mathrm{Dic}_3$ là $1{:}1 \ 2{:}1 \ 3{:}2 \ 4{:}6 \ 6{:}2$. Tâm là $\{e, y^2\}$, và nhóm thương theo tâm là một nhóm cấp 6 không abel, nên nó là $S_3$.
@@ -38,6 +41,9 @@ Nhóm con cấp 12 duy nhất trong $S_4$ là $A_4$.
 
 ::: proof
 Cho $H \leq S_4$ với $|H| = 12$. Nó có chỉ số 2, nên nó chứa bình phương của mọi phần tử của $S_4$ (@lem:cos-index-two-squares). Một 3-chu trình $c$ có cấp 3, nên $c = c^4 = (c^2)^2$ là một bình phương. Bình phương của $(1\ 2\ 3\ 4)$ là $(1\ 3)(2\ 4)$, và tương tự $(1\ 2)(3\ 4)$ và $(1\ 4)(2\ 3)$ là bình phương của các 4-chu trình. Vậy $H$ chứa $e$, tám 3-chu trình và ba tích của hai chuyển vị rời nhau. Đó là 12 phần tử, đều chẵn, nên $H = A_4$.
+:::
+
+::: lean lem:cls-s4-twelve
 :::
 
 ::: theorem thm:cls-order-twelve (Các nhóm cấp 12)

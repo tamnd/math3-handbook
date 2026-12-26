@@ -1,7 +1,7 @@
 ---
 title: Chuỗi hàm và tiêu chuẩn M
 source: content/N1-calculus/14-function-series/05-fs-m-test.md
-source_hash: "aa05995e"
+source_hash: "d215efb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chuỗi $\sum_{k \ge 1} x^k/k^2$ hội tụ tại mỗi $x \in [-1, 1]$ theo @th
 
 ::: definition def:fs-series-of-functions (Chuỗi hàm)
 Cho $u_k : D \to \mathbb{R}$ với $k \ge 1$. **Chuỗi hàm** $\sum_{k \ge 1} u_k$ là dãy các tổng riêng $s_n = u_1 + \cdots + u_n$ của nó. Chuỗi hội tụ điểm, hoặc hội tụ đều, trên $D$ khi $(s_n)$ hội tụ như vậy, và tổng của chuỗi là giới hạn $f = \lim s_n$, viết là $f(x) = \sum_{k=1}^\infty u_k(x)$.
+:::
+
+::: lean def:fs-series-of-functions
 :::
 
 Định nghĩa này lặp lại @def:series-converges tại mỗi điểm, và thêm vào sự hội tụ đều. Tiêu chuẩn Cauchy của @prop:uniform-cauchy trở thành một tiêu chuẩn chỉ cần một chuỗi số.
@@ -41,6 +44,9 @@ Cho $u_k$ liên tục trên $[a, b]$, với $|u_k| \le M_k$ trên $[a, b]$ và $
 
 ::: proof
 Mỗi tổng riêng $s_n$ liên tục theo @thm:continuity-algebra, và $s_n \to f$ đều theo @thm:weierstrass-m-test. Phần 1 suy ra từ @thm:uniform-limit-continuous và @thm:uniform-limit-integral, vì $\int_a^b s_n = \sum_{k=1}^n \int_a^b u_k$ theo tính tuyến tính của tích phân. Với phần 2, chuỗi $\sum u_k'$ hội tụ đều theo tiêu chuẩn M, nên $s_n' = \sum_{k \le n} u_k'$ hội tụ đều, và $(s_n(a))$ hội tụ. @thm:uniform-limit-derivative cho phần còn lại.
+:::
+
+::: lean cor:fs-termwise
 :::
 
 ::: example ex:fs-m-test (Dùng tiêu chuẩn M)

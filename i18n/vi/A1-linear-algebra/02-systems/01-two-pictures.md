@@ -1,7 +1,7 @@
 ---
 title: Hai hình ảnh
 source: content/A1-linear-algebra/02-systems/01-two-pictures.md
-source_hash: "e1f465f7"
+source_hash: "175a0cb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \begin{aligned} a_{11}x_1 + a_{12}x_2 + \dots + a_{1n}x_n &= b_1 \\ a_{21}x_1
 trong đó các hệ số $a_{ij}$ và các vế phải $b_i$ là những số thực cho trước. Một nghiệm của hệ là một vectơ $\mathbf{x} = (x_1, \dots, x_n)$ thuộc $\mathbb{R}^n$ thỏa mãn cả $m$ phương trình. [[solution-set|Tập nghiệm]] của hệ là tập hợp tất cả các nghiệm của nó.
 :::
 
+::: lean def:linear-system
+:::
+
 Chữ “tuyến tính” cho biết những gì được phép xuất hiện: mỗi ẩn được nhân với một số, và các tích được cộng lại. Một phương trình như $x^2 + y = 1$ không tuyến tính, $xy = 2$ hay $\sin x = y$ cũng vậy. Chỉ số thứ nhất của $a_{ij}$ chỉ phương trình, chỉ số thứ hai chỉ ẩn, nên $a_{23}$ là hệ số của $x_3$ trong phương trình thứ hai.
 
 Các hệ số lấp đầy một bảng gồm $m$ hàng và $n$ cột, gọi là **ma trận hệ số** $A$ của hệ. Phần tử của nó ở hàng $i$, cột $j$ là $a_{ij}$. Hàng $i$ chứa các hệ số của phương trình thứ $i$, còn cột $j$ chứa các hệ số của ẩn $x_j$ trong tất cả các phương trình. Với @eq:two-by-two,
@@ -95,6 +98,9 @@ Có một loại hệ xuất hiện thường xuyên đến mức được đặ
 
 ::: definition def:homogeneous-system (Hệ thuần nhất)
 Hệ phương trình tuyến tính $A\mathbf{x} = \mathbf{b}$ là **thuần nhất** nếu mọi vế phải của nó đều bằng không, tức là nếu $\mathbf{b} = \mathbf{0}$.
+:::
+
+::: lean def:homogeneous-system
 :::
 
 Hệ thuần nhất $A\mathbf{x} = \mathbf{0}$ luôn có ít nhất một nghiệm, đó là [[zero-vector>|vectơ không]], vì $A\mathbf{0}$ là tổ hợp các cột với mọi hệ số bằng không. Trong hình ảnh theo hàng, các đường thẳng hay mặt phẳng của nó đều đi qua gốc tọa độ. @sec:homogeneous đặt câu hỏi khi nào nó có nghiệm khác.

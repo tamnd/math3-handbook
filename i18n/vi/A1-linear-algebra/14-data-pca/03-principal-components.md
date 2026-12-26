@@ -1,7 +1,7 @@
 ---
 title: Thành phần chính
 source: content/A1-linear-algebra/14-data-pca/03-principal-components.md
-source_hash: "bc52461b"
+source_hash: "ff55deff"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,10 +42,16 @@ Tại $\mathbf{w} = \mathbf{w}_k$, vectơ $\mathbf{y}$ là $\mathbf{e}_k$, và g
 Cho $S$ là ma trận hiệp phương sai của một ma trận dữ liệu, với các trị riêng $\lambda_1 \ge \dots \ge \lambda_d$ và các vectơ riêng trực chuẩn $\mathbf{w}_1, \dots, \mathbf{w}_d$. Vectơ $\mathbf{w}_k$ được gọi là **hướng chính** thứ $k$ của dữ liệu, và $\lambda_k$ là phương sai theo hướng đó.
 :::
 
+::: lean def:principal-direction
+:::
+
 Nhiều sách gọi $\mathbf{w}_k$ là thành phần chính thứ $k$. Một số sách khác dùng tên này cho đặc trưng mới ở định nghĩa tiếp theo; vì vậy ta tránh dùng tên này. Khi các trị riêng phân biệt, mỗi $\mathbf{w}_k$ là duy nhất, sai khác một dấu. Khi hai trị riêng bằng nhau, mọi cơ sở trực chuẩn của không gian riêng của chúng đều dùng được, và các hướng không duy nhất.
 
 ::: definition def:principal-score (Điểm thành phần chính)
 Cho $\mathbf{w}_1, \dots, \mathbf{w}_d$ là các hướng chính của một ma trận dữ liệu $X$ có trung bình $\mathbf{m}$. Số $z_{ik} = (\mathbf{x}_i - \mathbf{m}) \cdot \mathbf{w}_k$ được gọi là **điểm thành phần chính** của mẫu $i$ theo hướng $k$. Vectơ các điểm thành phần chính theo hướng $k$ là $\mathbf{z}_k = X_c\mathbf{w}_k$, và ma trận gồm mọi điểm thành phần chính là $Z = X_cW$.
+:::
+
+::: lean def:principal-score
 :::
 
 Các điểm thành phần chính là tọa độ của các điểm đã quy tâm trong cơ sở trực chuẩn $\mathbf{w}_1, \dots, \mathbf{w}_d$. Vì $W$ trực giao nên $X_c = ZW^{\mathsf T}$, và mỗi điểm đã quy tâm là $\mathbf{x}_i - \mathbf{m} = z_{i1}\mathbf{w}_1 + \dots + z_{id}\mathbf{w}_d$. Các trục mới còn một tính chất nữa: điểm thành phần chính trên hai trục khác nhau có hiệp phương sai bằng 0. Thật vậy, mỗi cột điểm thành phần chính có tổng bằng 0, và ma trận hiệp phương sai của chúng là
@@ -70,6 +76,9 @@ Vì $W$ trực giao nên $\operatorname{tr}\Lambda = \operatorname{tr}(W^{\maths
 
 ::: definition def:explained-variance (Phương sai giải thích được)
 Cho $\lambda_1 \ge \dots \ge \lambda_d$ là các trị riêng của ma trận hiệp phương sai $S$, với $\operatorname{tr} S > 0$. Số $\lambda_k$ được gọi là **phương sai giải thích được** của hướng $k$, và tỉ lệ của nó trong tổng là $\lambda_k/(\lambda_1 + \dots + \lambda_d)$. Với $k$ hướng đầu tiên, tỉ lệ giải thích được là $(\lambda_1 + \dots + \lambda_k)/\operatorname{tr} S$.
+:::
+
+::: lean def:explained-variance
 :::
 
 Với năm điểm, hướng thứ nhất giải thích được $9/10 = 90\%$ phương sai toàn phần. Nếu thay mỗi điểm bằng hình chiếu của nó lên đường thẳng của $\mathbf{w}_1$, bạn giữ một số cho mỗi điểm thay vì hai số, và giữ được 90% phương sai. Dữ liệu nhiều chiều thường cũng như vậy: một vài hướng giải thích được phần lớn phương sai, và các điểm thành phần chính theo các hướng này là một bản tóm tắt ngắn của mỗi mẫu. Một quy tắc thường dùng là giữ $k$ nhỏ nhất mà tỉ lệ đạt tới một mức cho trước, chẳng hạn 90% hoặc 95%. Một quy tắc khác vẽ các tỉ lệ theo $k$ và dừng ở chỗ đường cong trở nên phẳng. @sec:iris áp dụng cả hai quy tắc.

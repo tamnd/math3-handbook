@@ -1,7 +1,7 @@
 ---
 title: Dạng Smith trên các số nguyên
 source: content/A3-groups/08-abelian-groups/03-fab-smith.md
-source_hash: "9d9562e4"
+source_hash: "1eaac167"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Các phép biến đổi cột nguyên được định nghĩa tương tự. Tr�
 ::: definition def:fab-smith-form (Dạng Smith)
 Một ma trận số nguyên $m \times n$ $D$ ở **dạng Smith** khi $d_{ij} = 0$ với $i \neq j$, các phần tử đường chéo $d_1 = d_{11}, \dots, d_r = d_{rr}$, với $r = \min(m, n)$, đều lớn hơn hoặc bằng $0$, và
 $$ d_1 \mid d_2 \mid \dots \mid d_r . $$
+:::
+
+::: lean def:fab-smith-form
 :::
 
 Vì mọi số nguyên đều chia hết $0$ và $0$ chỉ chia hết $0$, các phần tử bằng không của đường chéo nằm ở cuối. Chẳng hạn, $\operatorname{diag}(1, 2, 6, 0)$ ở dạng Smith, còn $\operatorname{diag}(2, 3)$ thì không, vì $2$ không chia hết $3$.

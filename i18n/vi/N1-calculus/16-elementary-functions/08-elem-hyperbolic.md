@@ -1,7 +1,7 @@
 ---
 title: Các hàm hyperbolic
 source: content/N1-calculus/16-elementary-functions/08-elem-hyperbolic.md
-source_hash: "b09ece76"
+source_hash: "81ba9bd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,9 +13,15 @@ Chuỗi của sin và côsin là phần lẻ và phần chẵn của chuỗi c�
 $$ \sinh x = \frac{e^x - e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k+1}}{(2k+1)!} = x + \frac{x^3}{6} + \frac{x^5}{120} + \cdots . $$ {#eq:elem-sinh}
 :::
 
+::: lean def:sinh
+:::
+
 ::: definition def:cosh (Côsin hyperbolic)
 **Hàm côsin hyperbolic** là hàm $\cosh : \mathbb{R} \to \mathbb{R}$ với
 $$ \cosh x = \frac{e^x + e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k}}{(2k)!} = 1 + \frac{x^2}{2} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-cosh}
+:::
+
+::: lean def:cosh
 :::
 
 Các chuỗi suy ra từ @eq:elem-exp-series: trong $e^x + e^{-x}$, các lũy thừa bậc lẻ triệt tiêu và các lũy thừa bậc chẵn được nhân đôi, còn trong $e^x - e^{-x}$ thì ngược lại. Vậy $\cosh$ là hàm chẵn và $\sinh$ là hàm lẻ, $\cosh 0 = 1$ và $\sinh 0 = 0$. Ngoài ra $\cosh x + \sinh x = e^x$.

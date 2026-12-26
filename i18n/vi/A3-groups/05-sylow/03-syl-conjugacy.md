@@ -1,7 +1,7 @@
 ---
 title: Tính liên hợp và số nhóm con Sylow
 source: content/A3-groups/05-sylow/03-syl-conjugacy.md
-source_hash: "5d2fb746"
+source_hash: "d81712d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $G$ là một nhóm hữu hạn, $P$ là một $p$-nhóm con Sylow của $G$
 Gọi $X = G/P$ là tập các lớp kề trái của $P$. Nó có $[G : P] = m$ phần tử, và $p \nmid m$. Cho $Q$ tác động lên $X$ bằng phép nhân bên trái, $q \cdot gP = qgP$. Vì $Q$ là một $p$-nhóm, @prop:act-fixed-points-mod-p cho $|X^Q| \equiv m \not\equiv 0 \pmod p$. Vậy có một lớp kề $gP$ được mọi $q \in Q$ giữ cố định.
 
 Ta có $qgP = gP$ nghĩa là $g^{-1} q g \in P$, tức là $q \in gPg^{-1}$. Vậy $Q \subseteq gPg^{-1}$. Nếu $Q$ cũng là một $p$-nhóm con Sylow thì $Q$ và $gPg^{-1}$ đều có $p^k$ phần tử, nên $Q = gPg^{-1}$.
+:::
+
+::: lean thm:syl-second
 :::
 
 Định lý này còn có một cách đọc thứ hai. Mọi $p$-nhóm con đều nằm trong một $p$-nhóm con Sylow, nên các $p$-nhóm con Sylow là các $p$-nhóm con lớn nhất. Chẳng hạn, mỗi nhóm con cấp 2 hoặc 4 của $S_4$ nằm trong một trong ba bản sao của $D_4$ ở @fig:syl-s4-two-subgroups.
@@ -48,12 +51,18 @@ Với phần 2, $P \subseteq N_G(P) \subseteq G$, nên quy tắc tháp (@prop:co
 Với phần 3, cho nhóm con $P$ tác động lên $\operatorname{Syl}_p(G)$ bằng phép liên hợp. Theo @prop:act-fixed-points-mod-p, $n_p$ đồng dư modulo $p$ với số điểm bất động. Nhóm con $P$ là một điểm bất động. Gọi $Q$ là một điểm bất động bất kỳ, nên $xQx^{-1} = Q$ với mọi $x \in P$, tức là $P \subseteq N_G(Q)$. Khi đó $P$ và $Q$ là các nhóm con của $N_G(Q)$ có cấp $p^k$. Vì $|N_G(Q)|$ chia hết $|G|$, chúng là các $p$-nhóm con Sylow của $N_G(Q)$. Theo @thm:syl-second, áp dụng trong nhóm $N_G(Q)$, có $y \in N_G(Q)$ với $P = yQy^{-1}$. Nhưng $yQy^{-1} = Q$ theo định nghĩa của $N_G(Q)$. Vậy $P = Q$, có đúng một điểm bất động, và $n_p \equiv 1 \pmod p$.
 :::
 
+::: lean thm:syl-third
+:::
+
 ::: corollary cor:syl-normal-iff-unique (Một nhóm con Sylow chuẩn tắc)
 Cho $P$ là một $p$-nhóm con Sylow của $G$. Khi đó $n_p = 1$ khi và chỉ khi $P$ chuẩn tắc trong $G$.
 :::
 
 ::: proof
 Theo @thm:syl-second, các $p$-nhóm con Sylow là các nhóm con liên hợp $gPg^{-1}$. Vậy $n_p = 1$ khi và chỉ khi $gPg^{-1} = P$ với mọi $g$, và đó chính là định nghĩa của một nhóm con chuẩn tắc.
+:::
+
+::: lean cor:syl-normal-iff-unique
 :::
 
 ::: example ex:syl-counts (Các số đếm trong S4 và A5)

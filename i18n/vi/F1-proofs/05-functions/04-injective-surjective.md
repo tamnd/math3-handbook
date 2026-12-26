@@ -1,7 +1,7 @@
 ---
 title: Đơn ánh, toàn ánh và song ánh
 source: content/F1-proofs/05-functions/04-injective-surjective.md
-source_hash: "ae84a249"
+source_hash: "75f80540"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong một lớp có 30 học sinh, mỗi học sinh có một chỗ ngồi. C�
 Một hàm $f \colon A \to B$ là một **đơn ánh** nếu các phần tử khác nhau của $A$ có giá trị khác nhau: với mọi $a, a' \in A$,
 $$ f(a) = f(a') \implies a = a' . $$
 Ta cũng nói $f$ là một hàm đơn ánh, hay một hàm một đối một.
+:::
+
+::: lean def:injective
 :::
 
 Định nghĩa dùng mệnh đề phản đảo của “nếu $a \neq a'$ thì $f(a) \neq f(a')$”. Theo Chương 3, hai dạng này nói cùng một điều, nhưng dạng với các đẳng thức dễ dùng hơn. Nó cho ta một khuôn mẫu chứng minh.
@@ -39,6 +42,9 @@ Ví dụ thứ hai cho thấy tập xác định là quan trọng. Cùng một c
 Một hàm $f \colon A \to B$ là một **toàn ánh** nếu mỗi phần tử của $B$ là một giá trị của $f$: với mỗi $b \in B$ có một $a \in A$ với $f(a) = b$. Nói cách khác, tập giá trị $f(A)$ là toàn bộ $B$. Ta cũng nói $f$ là một hàm toàn ánh, hay một hàm từ $A$ lên $B$.
 :::
 
+::: lean def:surjective
+:::
+
 Phát biểu này có dạng “với mọi $b$ tồn tại $a$”, và Chương 2 cho bạn biết cách chứng minh một phát biểu như vậy.
 
 - Để chứng minh $f$ là toàn ánh: lấy một $b \in B$ tùy ý, rồi tìm một $a \in A$ với $f(a) = b$. Thường thì bạn tìm $a$ bằng cách giải phương trình $f(a) = b$ theo ẩn $a$, rồi kiểm tra rằng $a$ này nằm trong $A$ và thỏa mãn.
@@ -59,6 +65,9 @@ Lại cho $f(x) = 3x + 2$ trên $\mathbb{R}$, và lấy $y \in \mathbb{R}$. Ta c
 
 ::: definition def:bijective (Song ánh)
 Một hàm là một **song ánh** nếu nó vừa là đơn ánh vừa là toàn ánh. Ta cũng nói hàm đó là một hàm song ánh, hay một tương ứng một đối một.
+:::
+
+::: lean def:bijective
 :::
 
 Một song ánh $f \colon A \to B$ ghép cặp các phần tử của $A$ với các phần tử của $B$: mỗi phần tử của $B$ nhận đúng một mũi tên. Hàm $f(x) = 3x + 2$ trên $\mathbb{R}$ là một song ánh, theo @ex:fun-injective-linear và @ex:fun-surjective-linear. @fig:injective-surjective vẽ bốn trường hợp có thể xảy ra.
@@ -83,12 +92,18 @@ Nếu $f \colon A \to B$ và $g \colon B \to C$ là đơn ánh, thì $g \circ f$
 Lấy $a, a' \in A$ với $(g \circ f)(a) = (g \circ f)(a')$, tức là $g(f(a)) = g(f(a'))$. Vì $g$ là đơn ánh, $f(a) = f(a')$. Vì $f$ là đơn ánh, $a = a'$.
 :::
 
+::: lean prop:comp-injective
+:::
+
 ::: proposition prop:comp-surjective (Hợp của các toàn ánh là toàn ánh)
 Nếu $f \colon A \to B$ và $g \colon B \to C$ là toàn ánh, thì $g \circ f$ là toàn ánh.
 :::
 
 ::: proof
 Lấy $c \in C$. Vì $g$ là toàn ánh, có một $b \in B$ với $g(b) = c$. Vì $f$ là toàn ánh, có một $a \in A$ với $f(a) = b$. Khi đó $(g \circ f)(a) = g(f(a)) = g(b) = c$.
+:::
+
+::: lean prop:comp-surjective
 :::
 
 Hai chứng minh đi theo hai hướng ngược nhau. Chứng minh cho đơn ánh bắt đầu ở $C$ và lùi về $A$, dùng $g$ trước. Chứng minh cho toàn ánh cũng bắt đầu ở $C$, rồi chọn một phần tử của $B$, sau đó một phần tử của $A$. Gộp lại, hai mệnh đề cho ta kết quả với song ánh.

@@ -1,7 +1,7 @@
 ---
 title: Tích nửa trực tiếp
 source: content/A3-groups/07-products/03-sdp-semidirect.md
-source_hash: "c2a98e68"
+source_hash: "98894b5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vì $N$ chuẩn tắc, $h_1 n_2 h_1^{-1}$ nằm trong $N$. Vậy tích được 
 
 ::: definition def:sdp-complement (Phần bù)
 Cho $N$ là một nhóm con chuẩn tắc của nhóm $G$. Một **phần bù** của $N$ là một nhóm con $H$ của $G$ với $N \cap H = \{e\}$ và $NH = G$.
+:::
+
+::: lean def:sdp-complement
 :::
 
 Nếu $H$ là một phần bù của $N$, thì mọi phần tử của $G$ là một tích $nh$ với $n \in N$ và $h \in H$ theo đúng một cách. Nếu $n_1 h_1 = n_2 h_2$, thì $n_2^{-1} n_1 = h_2 h_1^{-1}$ nằm trong $N \cap H = \{e\}$. Ánh xạ $G/N \to H$ biến lớp kề $nhN = hN$ thành $h$ được định nghĩa tốt, và nó là một đẳng cấu. Vậy một phần bù là một bản sao của $G/N$ nằm trong $G$.
@@ -29,6 +32,9 @@ Bây giờ ta bắt đầu từ hai nhóm và một đồng cấu, rồi xây nh
 ::: definition def:sdp-semidirect (Tích nửa trực tiếp)
 Cho $N$ và $H$ là các nhóm, và cho $\varphi \colon H \to \operatorname{Aut}(N)$, $h \mapsto \varphi_h$, là một đồng cấu. **Tích nửa trực tiếp** $N \rtimes_\varphi H$ là tập $N \times H$ với phép nhân
 $$ (n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), \ h_1 h_2) . $$ {#eq:sdp-semidirect}
+:::
+
+::: lean def:sdp-semidirect
 :::
 
 Nếu mọi $\varphi_h$ đều là ánh xạ đồng nhất, thì @eq:sdp-semidirect là phép nhân của @def:sdp-direct-product, và $N \rtimes_\varphi H = N \times H$. Ký hiệu $\rtimes$ ghép $\times$ với tam giác của $N \trianglelefteq G$, và mũi của tam giác nằm về phía thừa số chuẩn tắc $N$. Khi $\varphi$ rõ từ ngữ cảnh, ta viết $N \rtimes H$.
@@ -53,6 +59,9 @@ $$ (e, h)(n, e) = (\varphi_h(n), h) = (\varphi_h(n), e)(e, h) , $$
 đó là khẳng định thứ ba.
 :::
 
+::: lean thm:sdp-semidirect-group
+:::
+
 Phép dựng đi ngược lại phép phân tích ở phần đầu của mục.
 
 ::: theorem thm:sdp-internal-semidirect (Nhóm có một phần bù)
@@ -61,6 +70,9 @@ Cho $N$ là một nhóm con chuẩn tắc của $G$ có một phần bù $H$, v�
 
 ::: proof
 Ánh xạ là một song ánh, theo tính duy nhất của phân tích $g = nh$. Nó là một đồng cấu theo @eq:sdp-move: tích $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ được biến thành $n_1 h_1 n_2 h_1^{-1} h_1 h_2 = (n_1 h_1)(n_2 h_2)$.
+:::
+
+::: lean thm:sdp-internal-semidirect
 :::
 
 Vậy một nhóm có nhóm con chuẩn tắc $N$ và phần bù $H$ được xác định sai khác đẳng cấu bởi $N$, $H$ và tác động của $H$ lên $N$. Tích trực tiếp là trường hợp mọi $\varphi_h$ đều là ánh xạ đồng nhất, tức là khi $H$ cũng chuẩn tắc (@exr:sdp-projection).

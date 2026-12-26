@@ -1,7 +1,7 @@
 ---
 title: Nhóm lũy linh
 source: content/A3-groups/10-solvable-nilpotent/04-solv-nilpotent.md
-source_hash: "a49db5ac"
+source_hash: "b372bcc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,10 +24,16 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 với $[G, G_i] \subseteq G_{i+1}$ với mỗi $i$.
 :::
 
+::: lean def:solv-central-series
+:::
+
 Điều kiện này nói rằng $G_i/G_{i+1}$ nằm trong tâm của $G/G_{i+1}$. Thật vậy, với $x \in G$ và $y \in G_i$, các lớp kề $xG_{i+1}$ và $yG_{i+1}$ giao hoán khi và chỉ khi $[x, y] \in G_{i+1}$. Nói riêng, mỗi nhân tử $G_i/G_{i+1}$ là abel.
 
 ::: definition def:solv-nilpotent (Nhóm lũy linh)
 Một nhóm $G$ là **lũy linh** khi nó có một dãy tâm.
+:::
+
+::: lean def:solv-nilpotent
 :::
 
 Một nhóm abel $G$ là lũy linh, với dãy tâm $G \supseteq \{e\}$. Chuỗi ở trên chỉ ra rằng $Q_8$ là lũy linh. Điều tương tự đúng với $D_4$: tâm và nhóm con hoán tử của nó đều là $\{e, r^2\}$, và $D_4 \supseteq \{e, r^2\} \supseteq \{e\}$ là một dãy tâm.
@@ -40,6 +46,9 @@ Mọi nhóm lũy linh đều giải được.
 Một dãy tâm gồm các nhóm con chuẩn tắc của $G$, nên mỗi $G_{i+1}$ chuẩn tắc trong $G_i$, và nó là một dãy á chuẩn tắc. Các nhân tử của nó là abel, như ta đã thấy ở trên.
 :::
 
+::: lean prop:solv-nilpotent-solvable
+:::
+
 Chiều ngược lại sai. Tâm của $S_3$ là $\{e\}$, nên không lớp nào của một dãy tâm của $S_3$ có thể bắt đầu ở $\{e\}$: số hạng không tầm thường cuối cùng $G_{n-1}$ sẽ thỏa $[G, G_{n-1}] = \{e\}$, và do đó nó sẽ nằm trong tâm. Vì vậy $S_3$ giải được nhưng không lũy linh.
 
 ## Dãy tâm dưới và dãy tâm trên
@@ -50,12 +59,18 @@ Như với nhóm giải được, có hai dãy làm việc tìm kiếm thay cho 
 Cho $G$ là một nhóm. Đặt $\gamma_1(G) = G$ và $\gamma_{i+1}(G) = [G, \gamma_i(G)]$. Chuỗi $\gamma_1(G) \supseteq \gamma_2(G) \supseteq \dots$ là **dãy tâm dưới** của $G$.
 :::
 
+::: lean def:solv-lower-central
+:::
+
 Ta viết $\gamma_i$ thay cho $\gamma_i(G)$. Vậy $\gamma_2 = G'$. Mỗi $\gamma_i$ chuẩn tắc trong $G$, với chứng minh của @lem:solv-derived-normal: một tự đẳng cấu biến $[x, y]$ với $y \in \gamma_i$ thành $[\varphi(x), \varphi(y)]$ với $\varphi(y) \in \gamma_i$. Chuỗi đi xuống, vì với $x \in G$ và $y \in \gamma_i$ hoán tử $[x, y] = (xyx^{-1})y^{-1}$ nằm trong $\gamma_i$.
 
 ::: definition def:solv-upper-central (Dãy tâm trên)
 Cho $G$ là một nhóm. Đặt $Z_0 = \{e\}$, và đặt
 $$ Z_{i+1} = \{ x \in G : [x, y] \in Z_i \text{ for all } y \in G \}. $$
 Chuỗi $Z_0 \subseteq Z_1 \subseteq Z_2 \subseteq \dots$ là **dãy tâm trên** của $G$.
+:::
+
+::: lean def:solv-upper-central
 :::
 
 Vậy $Z_1 = Z(G)$, tức là tâm. Tổng quát, $Z_{i+1}/Z_i$ là tâm của $G/Z_i$, vì $xZ_i$ giao hoán với mọi $yZ_i$ khi và chỉ khi $[x, y] \in Z_i$ với mọi $y$. Theo định lý tương ứng (@thm:hom-correspondence), $Z_{i+1}$ là một nhóm con chuẩn tắc của $G$. Dãy dưới là đường đi xuống nhanh nhất, và dãy trên là đường đi lên nhanh nhất.
@@ -72,10 +87,16 @@ Tiếp theo, $G_n = \{e\} = Z_0$. Giả sử $G_{n-i} \subseteq Z_i$, và cho $x
 Cho $\gamma_{c+1} = \{e\}$. Chuỗi $\gamma_1 \supseteq \dots \supseteq \gamma_{c+1}$ là một dãy tâm với $n = c$, vì $[G, \gamma_i] = \gamma_{i+1}$. Bao hàm thức thứ hai với $i = c$ cho $G = \gamma_1 \subseteq Z_c$. Ngược lại, cho $Z_c = G$. Chuỗi $G = Z_c \supseteq Z_{c-1} \supseteq \dots \supseteq Z_0 = \{e\}$ là một dãy tâm, vì $[G, Z_{i+1}] \subseteq Z_i$ theo định nghĩa của $Z_{i+1}$. Bao hàm thức thứ nhất với $i = c$ cho $\gamma_{c+1} \subseteq Z_0 = \{e\}$.
 :::
 
+::: lean prop:solv-lower-upper
+:::
+
 Vậy một nhóm là lũy linh khi và chỉ khi dãy tâm dưới của nó đạt tới $\{e\}$, và cũng khi và chỉ khi dãy tâm trên của nó đạt tới $G$. Cả hai cần cùng một số bước.
 
 ::: definition def:solv-class (Lớp lũy linh)
 **Lớp lũy linh** của một nhóm lũy linh $G$ là số $c \geq 0$ nhỏ nhất với $\gamma_{c+1} = \{e\}$, hay tương đương, với $Z_c = G$.
+:::
+
+::: lean def:solv-class
 :::
 
 Nhóm tầm thường có lớp 0, và một nhóm abel không tầm thường có lớp 1. Các nhóm $Q_8$ và $D_4$ có lớp 2. Hai dãy có thể có cùng độ dài mà vẫn khác nhau ở từng số hạng. @fig:solv-upper-lower so sánh chúng cho hai nhóm cấp 16. Trong $D_8$, nhóm các phép đối xứng của bát giác đều, chúng dùng cùng các nhóm con. Trong $\mathbb{Z}/2 \times D_4$, tâm $Z_1 = \mathbb{Z}/2 \times \{e, r^2\}$ có cấp 4, còn $\gamma_2 = \{0\} \times \{e, r^2\}$ có cấp 2.
@@ -118,6 +139,9 @@ Mọi $p$-nhóm hữu hạn đều lũy linh.
 
 ::: proof
 Cho $G$ là một nhóm cấp $p^n$. Giả sử $Z_i \neq G$. Khi đó $G/Z_i$ là một $p$-nhóm có nhiều hơn một phần tử, nên tâm $Z_{i+1}/Z_i$ của nó không tầm thường (@prop:act-p-group-center), và $Z_{i+1} \supsetneq Z_i$. Dãy tâm trên tăng ngặt cho đến khi nó đạt tới $G$, và $G$ hữu hạn, nên $Z_c = G$ với một $c$ nào đó.
+:::
+
+::: lean prop:solv-p-group-nilpotent
 :::
 
 Chứng minh cũng cho một cận của lớp. Cho $|G| = p^n$ với $n \geq 2$, và cho $G$ có lớp $c \geq 2$. Nhóm thương $G/Z_{c-1}$ là nhóm thương của $G/Z_{c-2}$ theo tâm của nó. Nếu nó cyclic, thì $G/Z_{c-2}$ sẽ là abel (@exr:hom-center-cyclic-quotient), và $Z_{c-1}$ sẽ là toàn bộ $G$. Vậy $G/Z_{c-1}$ có cấp ít nhất $p^2$, và mỗi bước trong $c - 1$ bước bên dưới nó có chỉ số ít nhất $p$. Do đó $c \leq n - 1$.

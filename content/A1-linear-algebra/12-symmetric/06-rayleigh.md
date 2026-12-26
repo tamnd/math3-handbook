@@ -9,6 +9,9 @@ The **Rayleigh quotient** of a symmetric matrix $A$ at a vector $\mathbf{x} \neq
 $$ R(\mathbf{x}) = \frac{\mathbf{x}^{\mathsf T}A\mathbf{x}}{\mathbf{x}^{\mathsf T}\mathbf{x}} . $$
 :::
 
+::: lean def:rayleigh-quotient
+:::
+
 At an eigenvector, $A\mathbf{q} = \lambda\mathbf{q}$ gives $R(\mathbf{q}) = \lambda\,\mathbf{q}^{\mathsf T}\mathbf{q}/\mathbf{q}^{\mathsf T}\mathbf{q} = \lambda$. Between the eigenvectors, $R$ takes the values between the eigenvalues.
 
 ::: theorem thm:rayleigh (Rayleigh)
