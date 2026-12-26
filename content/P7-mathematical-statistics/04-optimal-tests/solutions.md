@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:umpt-invariance
 1. The length $M(x) = \lvert x \rvert$, because two vectors with the same length differ by a rotation. A map $s$ is $s(r) = r e_1$ with a fixed unit vector $e_1$ for $r \ge 0$.
-2. Here $Z_1 = \bar Y \mathbf{1}$ and $Z_2 = 0$, so $\lvert Z_1 \rvert^2 = n \bar Y^2$ and $\lvert Z_3 \rvert^2 = (n - 1) s^2$. So $F = \frac{n \bar Y^2}{s^2}$, the square of the $t$ statistic for $m_0 = 0$.
+2. Let $n \ge 2$. Here $Z_1 = \bar Y \mathbf{1}$ and $Z_2 = 0$, so $\lvert Z_1 \rvert^2 = n \bar Y^2$ and $\lvert Z_3 \rvert^2 = (n - 1) s^2$. So $F = \frac{n \bar Y^2}{s^2}$, the square of the $t$ statistic for $m_0 = 0$.
 3. The maps $y \mapsto c y$ are in $G$, and they change $\lvert Z_1 \rvert$ to $c \lvert Z_1 \rvert$. For $Z_1 \ne 0$ this is above every cut for large $c$ and below it for small $c$.
 :::
 
@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:umpt-hellinger
 1. For $P = Q$ they are $1$, $0$ and $0$. For laws on disjoint sets $pq = 0$, so they are $0$, $\sqrt 2$ and $1$.
-2. Now $\rho = 1$, $d_{TV} = 0$ and $D = 0$. In part 2 the first inequality says $\frac12 \le 1$ and is strict, and the other two say $1 \le 1$. The inequality $\rho^2 \ge e^{-D}$ is an equality too.
+2. Now $\rho = 1$, $d_{TV} = 0$ and $D = 0$. In part 2 the first inequality says $\frac12 \le 1$ and is strict, and the other two are equalities, $1 = 1$. The inequality $\rho^2 \ge e^{-D}$ is an equality too.
 3. The factor $P^n(B_n) - \alpha$ is then at most $0$, and the lower bound says nothing. In fact the test that always rejects gives $\beta_n(1) = 0$.
 :::
 
@@ -73,11 +73,11 @@ The ratio of the chances under $Q$ and $P$ is $6$, $2$, $1$ and $0.2$ at the fou
 ::: solution exr:umpt-double-time
 Let the rates be $\lambda_1$ and $\lambda_2$. The means are $\lambda_1$ and $2 \lambda_2$, and given the sum $15$ the count $X$ is binomial with $p = \frac{\lambda_1}{\lambda_1 + 2 \lambda_2}$. The hypothesis $\lambda_1 \ge \lambda_2$ is $p \ge \frac13$. By @lem:umpt-monotone the chance of $X \le 3$ is largest at $p = \frac13$. It is
 $$ \sum_{j = 0}^{3} \binom{15}{j} \Big( \frac13 \Big)^j \Big( \frac23 \Big)^{15 - j} = 0.209 . $$
-So the data do not show that the first machine has the smaller rate. The first machine has a quarter of the failures, but the second one ran twice as long.
+So the data do not show that the first machine has the smaller rate. The first machine has a quarter as many failures as the second one, but the second one ran twice as long.
 :::
 
 ::: solution exr:umpt-uniform-errors
-Both densities are $1$ on $(h, 1)$, and elsewhere at least one of them is $0$. By @prop:umpt-error-sum the least sum is $\int \min(p, q) \, dx = 1 - h$. For $n$ observations the densities are $1$ on the cubes $(0, 1)^n$ and $(h, 1 + h)^n$. The common part is the cube $(h, 1)^n$, so the least sum is $(1 - h)^n$. A best test rejects $P$ if some value is larger than $1$, and on the common part it may decide in any way.
+Both densities are $1$ on $(h, 1)$, and elsewhere at least one of them is $0$. By @prop:umpt-error-sum the least sum is $\int \min(p, q) \, dx = 1 - h$. For $n$ observations the densities are $1$ on the cubes $(0, 1)^n$ and $(h, 1 + h)^n$. The common part is the cube $(h, 1)^n$, so the least sum is $(1 - h)^n$. A best test rejects $P$ if some value is larger than $1$, and it accepts $P$ if some value is smaller than $h$. On the common part it may decide in any way.
 :::
 
 ::: solution exr:umpt-normal-affinity

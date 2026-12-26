@@ -49,7 +49,7 @@ In a small group $3$ of $8$ patients recover, and in a larger one $15$ of $18$. 
 | all values with a chance of at most $P(X = 3)$ | $0.0601$ |
 | all values at least as far from the mean as $3$ | $0.0321$ |
 
-The value $8$ has the chance $0.0280$ and the distance $2.46$ from the mean, and $3$ has the distance $2.54$. So the second p-value contains $8$ and the third one does not. At the level $0.05$ only the third one rejects. The UMPU test rejects for $X = 3$ with the chance $0.725$. For equal groups, as in @ex:umpt-table, the three p-values agree. Choose the definition before you see the data, and name it in the report.
+The value $8$ has the chance $0.0280$ and the distance $2.46$ from the mean, and $3$ has the distance $2.54$. So the second p-value contains $8$ and the third one does not. At the level $0.05$ only the third one rejects. The UMPU test rejects for $X = 3$ with the chance $0.725$. For equal groups, as in @ex:umpt-table, the three p-values agree if the observation is not at the center. Choose the definition before you see the data, and name it in the report.
 
 ::: check chk:umpt-computing
 1. What does @alg:umpt-cuts return for $n = 1$, $p_0 = p_1 = \frac12$ and $\alpha = 0.05$?

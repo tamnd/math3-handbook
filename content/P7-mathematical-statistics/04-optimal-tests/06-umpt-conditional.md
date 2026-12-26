@@ -36,7 +36,7 @@ Let $X$ and $Y$ be independent Poisson counts with the means $a \lambda_1$ and $
 For two proportions let $X$ and $Y$ be independent, $X$ binomial with $m$ trials and the chance $p_1$, $Y$ binomial with $n$ trials and the chance $p_2$, and $0 < p_1, p_2 < 1$. The odds ratio is $\frac{p_1 (1 - p_2)}{(1 - p_1) p_2}$.
 
 ::: proposition prop:umpt-fisher (Two proportions) {lean="none: Mathlib has no hypergeometric law and no optimal tests"}
-Let $\theta$ be the logarithm of the odds ratio. Given $X + Y = t$, the law of $X$ for $\theta = 0$ is hypergeometric,
+Let $0 < \alpha < 1$, and let $\theta$ be the logarithm of the odds ratio. Given $X + Y = t$, the law of $X$ for $\theta = 0$ is hypergeometric,
 $$ P_0(X = x \mid t) = \binom{m}{x} \binom{n}{t - x} \Big/ \binom{m + n}{t} , $$ {#eq:umpt-hypergeometric}
 and for other $\theta$ its chances are in proportion to $\binom{m}{x} \binom{n}{t - x} e^{\theta x}$. The test that rejects for $X > c(t)$, and for $X = c(t)$ with the chance $\gamma(t)$, such that the size given $t$ is $\alpha$ under @eq:umpt-hypergeometric, is UMPU with the level $\alpha$ for $p_1 \le p_2$ against $p_1 > p_2$. The test with two cuts that satisfies the conditions of row (d) is UMPU for $p_1 = p_2$ against $p_1 \ne p_2$.
 :::
@@ -45,7 +45,7 @@ and for other $\theta$ its chances are in proportion to $\binom{m}{x} \binom{n}{
 The joint chances are $\binom{m}{x} \binom{n}{y} p_1^x (1 - p_1)^{m - x} p_2^y (1 - p_2)^{n - y}$. With $\zeta = \ln \frac{p_2}{1 - p_2}$ the logarithm of the factor with $x$ and $y$ is $x (\theta + \zeta) + y \zeta = \theta x + \zeta (x + y)$, up to a term without $x$ and $y$. So $U = X$, $T = X + Y$, and $\Omega = \mathbb{R}^2$, since $(\theta + \zeta, \zeta)$ takes every value. The chances of $X$ given $t$ are in proportion to $\binom{m}{x} \binom{n}{t - x} e^{\theta x}$. For $\theta = 0$ their sum is $\binom{m + n}{t}$ (count the subsets with $t$ elements). The hypothesis $p_1 \le p_2$ is $\theta \le 0$. Now use @thm:umpt-umpu-nuisance.
 :::
 
-*Fisher's exact test* rejects if the tail of @eq:umpt-hypergeometric from the observed value on is at most $\alpha$. This is the test of the proposition *without* the draw. It is not the UMPU test: its size is smaller than $\alpha$, and so is its power.
+*Fisher's exact test* rejects if the tail of @eq:umpt-hypergeometric from the observed value on is at most $\alpha$. This is the test of the proposition *without* the draw. It is not the UMPU test: its size is smaller than $\alpha$, and its power is smaller than the power of the UMPU test.
 
 ::: example ex:umpt-table (Twelve of twenty against five of twenty)
 A treatment helps $12$ of $20$ patients, and the control helps $5$ of $20$. Given $17$ successes in all, the chance of $12$ or more in the first group is $0.0268$ if the two chances are equal (@fig:umpt-fisher). The law @eq:umpt-hypergeometric is symmetric about $8.5$ here, because the groups are equally large. So the p-value for two sides is $0.0536$ under each usual definition: twice the tail, or the sum of all chances that are not larger than the chance of the observation.

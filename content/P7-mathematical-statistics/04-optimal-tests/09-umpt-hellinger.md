@@ -41,7 +41,7 @@ $$ \tfrac12 \rho^2 \le 1 - \sqrt{1 - \rho^2} \le 1 - d_{TV}(P, Q) \le \rho . $$ 
 $$ d_{TV}(P, Q)^2 = \frac14 \Big( \int \lvert \sqrt p - \sqrt q \rvert \, \big( \sqrt p + \sqrt q \big) \, d\mu \Big)^2 \le \frac14 (2 - 2 \rho)(2 + 2 \rho) = 1 - \rho^2 . $$
 This is the second inequality. The first one is $\sqrt{1 - u} \le 1 - \frac u2$ with $u = \rho^2$.
 
-*Part 3.* If $D(P \Vert Q) = \infty$, there is nothing to prove. Otherwise $q > 0$ holds $P$-almost surely, and $\rho = E_P \exp \big( -\frac12 \ln \frac pq \big) \ge \exp \big( -\frac12 D(P \Vert Q) \big)$ by Jensen's inequality (@prop:lsp-jensen).
+*Part 3.* If $D(P \Vert Q) = \infty$, there is nothing to prove. Otherwise $q > 0$ holds $P$-almost surely and $\ln \frac pq$ is integrable under $P$, and $\rho = E_P \exp \big( -\frac12 \ln \frac pq \big) \ge \exp \big( -\frac12 D(P \Vert Q) \big)$ by Jensen's inequality (@prop:lsp-jensen).
 :::
 
 For $n$ data and laws $P_n$, $Q_n$ of one observation that may depend on $n$, let $H_n = H(P_n, Q_n)$. The affinity is $(1 - \frac12 H_n^2)^n$. So by @eq:umpt-affinity-bounds the best sum of errors tends to $1$ if $n H_n^2 \to 0$, and to $0$ if $n H_n^2 \to \infty$. So $n$ data begin to separate two laws at the distance $H \approx 1/\sqrt n$.
@@ -88,10 +88,10 @@ With the chance $0.5$ of heads under $P$ and $0.6$ under $Q$ we get $D(P \Vert Q
 The number $-\frac1n \ln \beta_n(0.05)$ for $n$ tosses of a coin, with the chance $0.5$ of heads under $P$ and $0.6$ under $Q$. The horizontal line is the limit $0.0204$.
 :::
 
-The two errors have different roles here: only the second one goes to $0$. If both go to $0$ and we want their sum small, the exponent is another number, $-\ln \min_{0 \le s \le 1} \int p^{1 - s} q^s \, d\mu$ (@sec:ldev-uses). Section 2.8 of P5 proves a form of the lemma for information theory.
+The two errors have different roles here: only the second one goes to $0$. If both go to $0$ and we want their sum small, the exponent is another number, $-\ln \inf_{0 < s < 1} \int p^{1 - s} q^s \, d\mu$. @sec:ldev-uses proves this for a coin. Section 2.8 of P5 proves a form of the lemma for information theory.
 
 ::: check chk:umpt-hellinger
 1. What are $\rho$, $H$ and $d_{TV}$ for $P = Q$, and for two laws that live on disjoint sets?
-2. Which of the four inequalities in part 2 and part 3 of @prop:umpt-affinity-bounds are equalities for $P = Q$?
+2. Which of the three inequalities in part 2 of @prop:umpt-affinity-bounds are equalities for $P = Q$? Is $\rho^2 \ge e^{-D}$ an equality?
 3. In the proof of @thm:umpt-stein, where would $\alpha = 1$ fail?
 :::

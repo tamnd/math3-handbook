@@ -17268,6 +17268,7 @@ symbols:
   - latex: '\sigma_A^2'
     meaning: 'the variance of the effects of the batches in the random effects model'
     concept: variance-component
+    volume: P7
   # P7 Mathematical Statistics, Chapter 4
   - latex: '\phi^*'
     meaning: a best test for the problem in question

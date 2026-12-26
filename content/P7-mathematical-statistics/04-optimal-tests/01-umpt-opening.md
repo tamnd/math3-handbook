@@ -15,7 +15,7 @@ This computation leaves four questions open.
 - Against two sides we doubled a tail. Why? By @prop:hyt-no-two-sided-ump no test is best against both sides. Is some test best in a weaker sense?
 - What if the question is not "do they differ", but "are they nearly equal"?
 
-The answer to the first question is that nothing is lost. Among all tests of the kind called unbiased, the test with the sum given is the best one, for every pair $(\lambda_1, \lambda_2)$ in the alternative. This is @thm:umpt-umpu-nuisance, the main theorem of the chapter. It also covers the t test and the comparison of two proportions.
+The answer to the first question is that nothing is lost. Among all tests of the kind called unbiased, the test with the sum given, with a draw at the cut, is the best one, for every pair $(\lambda_1, \lambda_2)$ in the alternative. This is @thm:umpt-umpu-nuisance, the main theorem of the chapter. It also covers the t test and the comparison of two proportions.
 
 ## What we know
 

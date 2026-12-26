@@ -6,7 +6,7 @@ The theorem on unbiased tests is about one number $\theta$. The F test of P2 ask
 
 ## Invariant tests
 
-Let a group $G$ act on the sample space $\mathcal{X}$ by measurable maps $x \mapsto g x$. We say that the *testing problem is invariant* under two conditions. For each $g$ and each $\theta$, the law of $g X$ under $P_\theta$ is again a law $P_{\bar g \theta}$ of the model. And $\bar g$ maps $\Theta_0$ onto $\Theta_0$ and $\Theta_1$ onto $\Theta_1$. So two people who use different units should reach the same decision. The *orbit* of a point $x$ is the set of all points $g x$ with $g \in G$.
+Let a group $G$ act on the sample space $\mathcal{X}$ by measurable maps $x \mapsto g x$. We say that the *testing problem is invariant* under two conditions. For each $g$ and each $\theta$, the law of $g X$ under $P_\theta$ is again a law $P_{\bar g \theta}$ of the model. And $\bar g$ maps $\Theta_0$ onto $\Theta_0$ and $\Theta_1$ onto $\Theta_1$. Then a decision should not change with the units: two people who use different units should reach the same one. The *orbit* of a point $x$ is the set of all points $g x$ with $g \in G$.
 
 ::: definition def:umpt-invariant (Invariant tests and maximal invariants)
 A test is an **invariant test** if $\phi(g x) = \phi(x)$ for all $x$ and all $g$. A measurable map $M$ on $\mathcal{X}$ is a **maximal invariant** if $M(x) = M(x')$ holds exactly if $x$ and $x'$ are on the same orbit of $G$.
@@ -61,10 +61,10 @@ Let $0 < \alpha < 1$, $q \ge 1$ and $p < n$. The test that rejects $\mu \in V_0$
 *The best test.* We have $Z_3 \ne 0$ almost surely. So $M = F$ has the law $F(q, n - p, \lambda)$ with $\lambda = \lvert \mu - P_0 \mu \rvert^2/\sigma^2$, where $P_0$ is the projection to $V_0$. The hypothesis is $\lambda = 0$. By @lem:umpt-noncentral-mlr and @thm:hyt-karlin-rubin the test that rejects for large $F$ is UMP among all tests that use $F$ only.
 :::
 
-For $q = 1$ this is the two-sided t test, which is also UMPU by a proof like that of @prop:umpt-t. For $q \ge 2$ the F test is best among invariant tests only.
+For $q = 1$ this is the two-sided t test, which is also UMPU by a proof like that of @prop:umpt-t. For $q \ge 2$ the theorem compares it with invariant tests only.
 
 ::: example ex:umpt-batches (Do the batches differ?)
-Six batches of a dye with five samples each give the mean square $11271.5$ between the batches and $2451.25$ within them. These are the data of Section 3.9. In the model $X_{ij} = m + A_i + \varepsilon_{ij}$ all $A_i$ have the law $N(0, \sigma_A^2)$ and all $\varepsilon_{ij}$ the law $N(0, \sigma^2)$, independent. The batch means are independent with the variance $\sigma_A^2 + \sigma^2/5$, and independent of the variation inside the batches. So the F test with $F = 4.60$ is exact: $F \big/ (1 + 5 \sigma_A^2/\sigma^2)$ has the law $F_{5, 24}$. For $\sigma_A = 0$ the chance of $4.60$ or more is $0.0044$. The cut for the size $0.05$ is $2.621$. If the two variances are equal, the power is $P(F_{5, 24} > 2.621/6) = 0.818$. This is not the model of @thm:umpt-f-test, and we do not claim that the test is best here.
+Six batches of a dye with five samples each give the mean square $11271.5$ between the batches and $2451.25$ within them. These are the data of @sec:unbi-random-effects [@davies1972]. In the model $X_{ij} = m + A_i + \varepsilon_{ij}$ all $A_i$ have the law $N(0, \sigma_A^2)$ and all $\varepsilon_{ij}$ the law $N(0, \sigma^2)$, independent. The batch means are independent with the variance $\sigma_A^2 + \sigma^2/5$, and independent of the variation inside the batches. So the F test with $F = 4.60$ is exact: $F \big/ (1 + 5 \sigma_A^2/\sigma^2)$ has the law $F_{5, 24}$. For $\sigma_A = 0$ the chance of $4.60$ or more is $0.0044$. The cut for the size $0.05$ is $2.621$. If the two variances are equal, the power is $P(F_{5, 24} > 2.621/6) = 0.818$. This is not the model of @thm:umpt-f-test, and we do not claim that the test is best here.
 :::
 
 ## Hunt and Stein
@@ -72,13 +72,13 @@ Six batches of a dye with five samples each give the mean square $11271.5$ betwe
 Do we lose something with invariant tests only? For some groups we do not, if we judge a test by its smallest power. Let the group $G$ be locally compact with a complete separable metric. It is *amenable* if it has compact sets $A_1, A_2, \ldots$ of positive Haar measure such that, for every $g \in G$, the share of $A_k$ that lies in $g A_k$ tends to $1$. The intervals $[-k, k]$ show this for the shifts of $\mathbb{R}$. Compact and commutative groups are amenable, but the group of all invertible $d \times d$ matrices with $d \ge 2$ is not [@perezortiz2024].
 
 ::: theorem thm:umpt-hunt-stein (Hunt and Stein, stated from [@orbanz2024]) {lean="none: stated here without a proof"}
-Let the group $G$ be amenable and act on the data, and let two sets of laws $\{P_\theta : \theta \in \Theta_0\}$ and $\{P_\theta : \theta \in \Theta_1\}$ be mapped onto themselves by $G$. Suppose that all these laws have densities for a σ-finite measure $\mu$ that $G$ does not change. Let a test have the largest value of $\inf_{\theta \in \Theta_1} E_\theta \phi$ among all tests with the level $\alpha$. Then there is a test $\phi'$ with the same property and with $\phi'(gx) = \phi'(x)$ for $\mu$-almost every $x$, for each $g \in G$.
+Let the group $G$ be amenable and act on the data, a Borel set in a Euclidean space, such that $(g, x) \mapsto g x$ is measurable. Let two sets of laws $\{P_\theta : \theta \in \Theta_0\}$ and $\{P_\theta : \theta \in \Theta_1\}$ be mapped onto themselves by $G$. Suppose that all these laws have densities for a σ-finite measure $\mu$ that $G$ does not change. Let a test have the largest value of $\inf_{\theta \in \Theta_1} E_\theta \phi$ among all tests with the level $\alpha$. Then there is a test $\phi'$ with the same property and with $\phi'(gx) = \phi'(x)$ for $\mu$-almost every $x$, for each $g \in G$.
 :::
 
-@exr:umpt-hunt-stein proves the theorem for the shifts along a line, with means of $\phi(gx)$ over larger and larger sets of $g$. For the F test it leads to this statement: no test with the level $\alpha$ has a larger least power over the alternatives with $\lambda \ge \delta$. We do not prove this. Two more steps are needed: a best test exists, and an almost invariant test agrees almost everywhere with an invariant one.
+@exr:umpt-hunt-stein proves the theorem for the shifts along a line, with means of $\phi(gx)$ over larger and larger sets of $g$. The group of the F test is amenable: it is built from two commutative groups, the shifts by $V_0$ and the scales $c > 0$, and from a compact group of rotations. The measure $\lvert Z_3 \rvert^{-n} \, dy$ is σ-finite, does not change under the group, and all laws of the model have densities for it. So the theorem leads to this statement [@lehmann2009]: no test with the level $\alpha$ has a larger least power over the alternatives with $\lambda \ge \delta$ than the F test. We do not prove this. Two more steps are needed: a best test exists, and an almost invariant test agrees almost everywhere with an invariant one.
 
 ::: check chk:umpt-invariance
 1. Let $G$ be the group of all rotations of $\mathbb{R}^n$ around $0$. Name a maximal invariant and a map $s$.
-2. What does the F statistic become in the case $q = 1$, $V_0 = \{0\}$ and $V$ the line through $(1, \ldots, 1)$?
+2. Let $n \ge 2$. What does the F statistic become in the case $q = 1$, $V_0 = \{0\}$ and $V$ the line through $(1, \ldots, 1)$?
 3. Why is a test that rejects for large $\lvert Z_1 \rvert$ not invariant under the group $G$ of the F test?
 :::
