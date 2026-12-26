@@ -54,7 +54,7 @@ Số bit cho mỗi chữ cái, $\frac1n \log N_n(0.01)$, với đồng xu có x�
 Dấu của số hạng hiệu chỉnh phụ thuộc vào xác suất lỗi. Với $\delta < \frac12$, ta cần nhiều hơn $nH$ bit. Với $\delta = \frac12$, số hạng cỡ $\sqrt n$ bằng $0$. Với $\delta > \frac12$, ít hơn $nH$ bit đã đủ. Chẳng hạn, $N_{1000}(0.9)$ là $2^{424.3}$, còn công thức cho $430.5$.
 
 Công thức cũng cho biết cách chọn độ dài của một khối. Giả sử ta chấp nhận nhiều hơn entropy $5$ phần trăm, và xác suất lỗi $0.001$. Với đồng xu có xác suất $0.1$, ta cần $\sqrt{V/n} \, Q^{-1}(0.001) \le 0.05 \, H$. Vì $Q^{-1}(0.001) = 3.090$, điều kiện này là
-$$ n \ge \Bigl( \frac{3.090 \cdot 0.951}{0.05 \cdot 0.469} \Bigr)^2 \approx 15700 . $$ {#eq:aepr-blocklength}
+$$ n \ge \Bigl( \frac{3.090 \cdot 0.951}{0.05 \cdot 0.469} \Bigr)^2 \approx 15{,}700 . $$ {#eq:aepr-blocklength}
 Các khối gồm vài trăm chữ cái sẽ không đủ. Với cả một tệp gồm $10^6$ lần tung, số hạng hiệu chỉnh chỉ là $2939$ bit bên cạnh $468996$ bit, tức là $0.6$ phần trăm. Đây là lý do vì sao $H$ là con số thích hợp cho các tệp dài, còn $V$ quan trọng với các thông điệp ngắn.
 
 ::: remark rem:aepr-zero-variance (Khi $V = 0$)
