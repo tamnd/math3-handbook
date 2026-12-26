@@ -35,7 +35,9 @@ ALT = ("On the interval from -pi to pi: the square wave, -1 on the left half and
 @figure("n8-fwrk-heat", size=(FULL * 0.8, 2.0), aspect="auto", alt=ALT)
 def heat(c):
     c.axes(-PI - 0.1, PI + 0.4, -1.4, 1.4, xlabel=r"\theta", ylabel="", xticks=[-PI, PI / 2, PI],
-           xticklabels=[r"-\pi", r"\tfrac{\pi}{2}", r"\pi"], yticks=[-1, 1], over=0.3, zero="", halo=("y-1",))
+           xticklabels=["", r"\tfrac{\pi}{2}", r"\pi"], yticks=[-1, 1], yticklabels=["", "1"], over=0.3, zero="")
+    c.label((-PI, 0), r"-\pi", pos="above", size="footnotesize", gap=2.6)      # below, the curves cross it
+    c.label((0, -1), "-1", pos="right", size="footnotesize", gap=2.6)          # left of the axis the curves cross it
     c.path([(-PI, -1), (0, -1)], color="ink", width=0.4)
     c.path([(0, 1), (PI, 1)], color="ink", width=0.4)
     for t, col, dash in TS:

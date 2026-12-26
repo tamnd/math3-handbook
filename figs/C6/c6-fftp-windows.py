@@ -25,10 +25,10 @@ for name, w, level in WINDOWS:
     assert abs(lobe(w)[0] - level) < 0.005, (name, lobe(w))
 assert abs(lobe(cosine(N, 0.54, 0.46))[0] + 42.45) < 0.005
 LOW, X = -100, 12
-ALT = ("Four panels, one for each window: rectangular, Hann, Blackman and Kaiser. Each has a small picture of the window "
-       "and a curve of its transform in decibels against the distance from the peak, 0 to 12 bins. The main lobe gets "
-       "wider from panel to panel, and the side lobes get lower. Dashed lines are at minus 13, minus 31, minus 58 and "
-       "minus 63 decibels.")
+ALT = ("Four panels, one for each window: rectangular, Hann, Blackman and Kaiser. Each has a small picture of the "
+       "window and a curve of its transform in decibels against the distance from the peak, 0 to 12 bins. The main "
+       "lobe gets wider from the first panel to the third and is nearly as wide in the fourth, and the side lobes "
+       "get lower from panel to panel. Dashed lines are at minus 13, minus 31, minus 58 and minus 63 decibels.")
 
 
 @figure("c6-fftp-windows", size=(FULL, 3.6), panels=4, cols=2, share=False, aspect="auto", alt=ALT)

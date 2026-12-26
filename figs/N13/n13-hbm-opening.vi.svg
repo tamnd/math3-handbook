@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="157.36pt" viewBox="0 0 359.02 157.36">
 <!-- figure n13-hbm-opening from figs/N13/n13-hbm-opening.py, function opening; fig:hbm-opening -->
-<metadata id="m3-figure">{"name": "n13-hbm-opening", "source": "figs/N13/n13-hbm-opening.py", "function": "opening", "labels": ["fig:hbm-opening"], "sha256": "753686e90ef38f69c2357ec36fb989982f7e1a6976a13351e856d916537d0a13", "alt": "Two panels with the same curve, which rises from minus infinity at the left end. In the left panel the interval is (0, 1) and a dashed line at -1 is the mean. In the right panel the interval is (0, 1/8) and the mean is -3.08. The region between the curve and the line is gray and has the same shape in both panels."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hbm-opening", "source": "figs/N13/n13-hbm-opening.py", "function": "opening", "labels": ["fig:hbm-opening"], "sha256": "47c8a973097b24a3e5c605b955073143a0d7d787405a7471cb893d358da98416", "alt": "Two panels with the same curve, which rises from minus infinity at the left end. In the left panel the interval is (0, 1) and a dashed line at -1 is the mean. In the right panel the interval is (0, 1/8) and the mean is -3.08. The region between the curve and the line is gray and has the same form and height in both panels, but is drawn half as wide on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Điểm yên ngựa và minimax"
 source: content/C4-optimization/04-lagrange-duality/03-ldual-saddle.md
-source_hash: "abac3607"
+source_hash: "3b9ac268"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Vậy $p^* = \inf_{x \in D} \sup_{\lambda \ge 0, \nu} \mathcal{L}(x, \lambda, \n
 Nếu $g_i(x) > 0$ với một $i$ nào đó, cho $\lambda_i \to \infty$ và các giá khác bằng $0$. Nếu $h_j(x) \ne 0$, cho $\nu_j \to \pm\infty$ cùng dấu với $h_j(x)$. Trong cả hai trường hợp $\mathcal{L} \to +\infty$. Nếu $x$ chấp nhận được, thì mỗi $\lambda_i g_i(x) \le 0$ và mỗi $h_j(x) = 0$, nên $\mathcal{L}(x, \lambda, \nu) \le f(x)$, với dấu bằng tại $\lambda = 0$. Công thức cho $d^*$ chính là định nghĩa của $q$.
 :::
 
+::: lean prop:ldual-sup-lagrange
+:::
+
 Vậy bài toán gốc yêu cầu người cực tiểu hóa đi trước, đối đầu với một đối thủ chọn các giá sau đó. Bài toán đối ngẫu cho các giá đi trước. Đối ngẫu yếu nói rằng đi sau không bao giờ thiệt hơn, và điều này đúng với mọi hàm hai biến.
 
 ::: proposition prop:ldual-minimax-inequality (Bất đẳng thức minimax)
@@ -29,6 +32,9 @@ $$ \sup_{y \in Y} \inf_{x \in X} F(x, y) \le \inf_{x \in X} \sup_{y \in Y} F(x, 
 Với mọi $x' \in X$ và $y' \in Y$, $\inf_x F(x, y') \le F(x', y') \le \sup_y F(x', y)$. Vế trái không phụ thuộc vào $x'$, và vế phải không phụ thuộc vào $y'$. Lấy supremum theo $y'$ ở vế trái và infimum theo $x'$ ở vế phải.
 :::
 
+::: lean prop:ldual-minimax-inequality
+:::
+
 ## Điểm yên ngựa
 
 Dấu bằng trong bất đẳng thức minimax, với cả hai giá trị đều đạt được, nghĩa là có một cặp điểm mà không bên nào muốn dịch chuyển.
@@ -36,6 +42,9 @@ Dấu bằng trong bất đẳng thức minimax, với cả hai giá trị đề
 ::: definition def:ldual-saddle-point (Điểm yên ngựa của hàm Lagrange)
 Một **điểm yên ngựa của hàm Lagrange** là một bộ ba $(x^*, \lambda^*, \nu^*)$ với $x^* \in D$ và $\lambda^* \ge 0$ sao cho
 $$ \mathcal{L}(x^*, \lambda, \nu) \le \mathcal{L}(x^*, \lambda^*, \nu^*) \le \mathcal{L}(x, \lambda^*, \nu^*) \quad \text{với mọi } x \in D , \ \lambda \ge 0 , \ \nu . $$ {#eq:ldual-saddle}
+:::
+
+::: lean def:ldual-saddle-point
 :::
 
 Điểm $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*, \nu^*)$, và các giá $(\lambda^*, \nu^*)$ cực đại hóa $\mathcal{L}(x^*, \cdot, \cdot)$. Một [[saddle-point|điểm yên ngựa]] trong N2 có cùng hình dạng, cực tiểu theo một số hướng và cực đại theo các hướng khác, nhưng ở đó nó là một điểm tới hạn của một hàm trơn. Ở đây hai nhóm biến có vai trò cố định, và không cần đạo hàm.
@@ -46,6 +55,9 @@ Một bộ ba $(x^*, \lambda^*, \nu^*)$ là điểm yên ngựa của hàm Lagra
 
 ::: proof
 Cho $(x^*, \lambda^*, \nu^*)$ là một điểm yên ngựa. Theo bất đẳng thức thứ nhất của @eq:ldual-saddle, supremum của $\mathcal{L}(x^*, \cdot, \cdot)$ trên các giá là số hữu hạn $\mathcal{L}(x^*, \lambda^*, \nu^*)$. Theo @prop:ldual-sup-lagrange, $x^*$ chấp nhận được và số này bằng $f(x^*)$. Theo bất đẳng thức thứ hai, $q(\lambda^*, \nu^*) = \mathcal{L}(x^*, \lambda^*, \nu^*)$. Vậy $q(\lambda^*, \nu^*) = f(x^*)$, và @cor:ldual-certificate cho ba khẳng định. Chiều ngược lại là @exr:ldual-saddle-proof.
+:::
+
+::: lean thm:ldual-saddle
 :::
 
 @fig:ldual-saddle vẽ điểm yên ngựa của ví dụ xuyên suốt @eq:ldual-running như chỗ giao nhau của các đường mức. Điểm $(x^*, \lambda^*) = (2, 2)$ cũng là một điểm yên ngựa theo nghĩa của N2, một điểm tới hạn của $\mathcal{L}$ không phải là cực trị địa phương. Nhưng cực đại theo $\lambda$ không ngặt. Ràng buộc tích cực, nên $g(2) = 0$, và trên đường thẳng $x = 2$ hàm $\mathcal{L}(2, \lambda) = 5 + \lambda g(2) = 5$ là hằng.
@@ -63,6 +75,9 @@ Nếu người chơi hàng công bố $y$ trước, người chơi cột đáp l
 ::: theorem thm:ldual-von-neumann (Định lý minimax của von Neumann)
 Với mọi ma trận thực $A$ cỡ $m \times n$,
 $$ \max_{y \in \Delta_m} \min_{x \in \Delta_n} \langle y, Ax \rangle = \min_{x \in \Delta_n} \max_{y \in \Delta_m} \langle y, Ax \rangle . $$
+:::
+
+::: lean thm:ldual-von-neumann
 :::
 
 Các max và min tồn tại, vì các đơn hình compact và các hàm liên tục. J. von Neumann chứng minh định lý này năm 1928 [@vonneumann1928a]. Chương 5 chứng minh lại nó như đối ngẫu của hai quy hoạch tuyến tính, và @exr:ldual-von-neumann chứng minh nó bằng một siêu phẳng tách. Giá trị chung là giá trị của trò chơi. Mỗi người chơi có một chiến lược bảo đảm được giá trị đó, và không lời công bố nào giúp được đối thủ.

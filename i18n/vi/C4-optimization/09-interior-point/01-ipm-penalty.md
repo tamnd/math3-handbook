@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp phạt bậc hai"
 source: content/C4-optimization/09-interior-point/01-ipm-penalty.md
-source_hash: "e01d696c"
+source_hash: "828d014e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Xét bài toán @eq:kkt-problem chỉ với các ràng buộc đẳng thức: c�
 Với $\rho > 0$, hàm phạt bậc hai của bài toán là
 $$ P_\rho(x) = f(x) + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-penalty}
 **Phương pháp phạt bậc hai** cực tiểu hóa $P_\rho$ với một dãy giá trị tăng của $\rho$, mỗi lần bắt đầu từ điểm cực tiểu trước đó. Một bất đẳng thức $g_i(x) \le 0$ thêm số hạng $\frac{\rho}{2} \max(0, g_i(x))^2$.
+:::
+
+::: lean def:ipm-quadratic-penalty
 :::
 
 ::: algorithm alg:ipm-penalty (Phương pháp phạt bậc hai) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
@@ -79,6 +82,9 @@ $$ f(x) + \rho \Big( \sum_{j=1}^p \lvert h_j(x) \rvert + \sum_{i=1}^m \max(0, g_
 Nó là một **hàm phạt chính xác**: theo @prop:ipm-exact-penalty, một $\rho$ hữu hạn làm cho một nghiệm của bài toán trở thành một điểm cực tiểu của hàm này.
 :::
 
+::: lean def:ipm-exact-penalty
+:::
+
 ::: proposition prop:ipm-exact-penalty (Một tham số phạt hữu hạn là chính xác)
 Cho $f$ lồi, cho $h(x) = Ax - b$, và cho $x^*$ cực tiểu hóa hàm Lagrange $f + \langle \nu^*, h \rangle$ với $h(x^*) = 0$. Nếu $\rho \ge \lVert \nu^* \rVert_\infty$ thì $x^*$ cực tiểu hóa $f + \rho \lVert h \rVert_1$. Nếu $\rho > \lVert \nu^* \rVert_\infty$ thì mọi điểm cực tiểu của $f + \rho \lVert h \rVert_1$ đều chấp nhận được, và do đó là nghiệm của bài toán.
 :::
@@ -87,6 +93,9 @@ Cho $f$ lồi, cho $h(x) = Ax - b$, và cho $x^*$ cực tiểu hóa hàm Lagrang
 Với mọi $x$, $f(x) + \langle \nu^*, h(x) \rangle \ge f(x^*)$, và $\lvert \langle \nu^*, h(x) \rangle \rvert \le \lVert \nu^* \rVert_\infty \lVert h(x) \rVert_1$. Do đó
 $$ f(x) + \rho \lVert h(x) \rVert_1 \ge f(x^*) + (\rho - \lVert \nu^* \rVert_\infty) \lVert h(x) \rVert_1 \ge f(x^*) . $$
 Nếu $\rho > \lVert \nu^* \rVert_\infty$ và $h(x) \ne 0$, số hạng ở giữa lớn hơn $f(x^*)$, nên $x$ không phải là một điểm cực tiểu.
+:::
+
+::: lean prop:ipm-exact-penalty
 :::
 
 Trong ví dụ, $\nu^* = -1$. Với $\rho < 1$ điểm cực tiểu của $x^2 + y^2 + \rho \lvert x + y - 1 \rvert$ là $(\frac\rho2, \frac\rho2)$, và với $\rho \ge 1$ nó là nghiệm $(\frac12, \frac12)$. Cái giá phải trả là một điểm gãy tại nghiệm, nơi phương pháp Newton không áp dụng được. Mục tiếp theo giữ hàm phạt trơn và thêm số hạng nhân tử của chứng minh trên.

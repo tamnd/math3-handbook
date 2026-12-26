@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-pcar-spectrum.py in Vietnamese.
+'closed': 'đóng'
+'$\theta$-cc': '$\theta$-cc'
+alt:
+  f9-pcar-spectrum: "Hai hàng với cùng các vạch omega, omega_1, các dấu chấm, kappa, kappa^+, kappa^++, kappa^+3 và kappa^+4. Trong cả hai hàng, một thanh có tên “đóng” đi từ omega đến kappa. Ở hàng trên, một thanh thứ hai có tên “theta-cc” bắt đầu tại kappa^+ và tiếp tục sang phải, nên mỗi vạch đều có một thanh. Ở hàng dưới, thanh thứ hai bắt đầu tại kappa^+3. Các vạch kappa^+ và kappa^++ không có thanh nào, và tại đó có các điểm rỗng."

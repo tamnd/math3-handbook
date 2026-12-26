@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-east-silver.py in Vietnamese.
+'no more $f(\alpha) = g(\alpha)$': 'không còn $f(\alpha) = g(\alpha)$'
+alt:
+  f9-east-silver: "Hai mươi bậc của một bậc thang màu xám đi lên về phía bên phải. Độ cao của bậc thang tại chỗ alpha là kappa_alpha. Các chấm đen của một hàm f và các vòng tròn của một hàm g nằm dưới bậc thang. Tại bốn chỗ ở bên trái, là chỗ thứ hai, thứ tư, thứ sáu và thứ mười, chấm nằm trong vòng tròn. Một đường nét đứt thẳng đứng nằm sau chỗ cuối cùng trong bốn chỗ này, và ở bên phải đường đó f và g khác nhau tại mỗi chỗ. Một đường nét chấm nằm ngang có độ cao kappa_beta. Tại bốn chỗ được đánh dấu của tập T, ở dưới trục, chấm của f nằm dưới đường này."

@@ -1,7 +1,7 @@
 ---
 title: "Tính các hàm L bằng máy tính"
 source: content/T3-analytic-number-theory/04-characters-l-functions/09-anch-computing.md
-source_hash: "62174de5"
+source_hash: "aa1ff4c4"
 translator: agent
 reviewed_by: ""
 ---

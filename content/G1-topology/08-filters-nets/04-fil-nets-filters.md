@@ -12,7 +12,7 @@ The tails of the sequence $x_n = (1/n) (\cos n, \sin n)$, which spirals in to th
 
 *The net of a filter.* Let $\mathcal{F}$ be a filter on $X$. Let $D_{\mathcal{F}}$ be the set of the pairs $(x, A)$ with $A \in \mathcal{F}$ and $x \in A$, and put $(x, A) \le (y, B)$ when $B \subseteq A$. This relation is reflexive and transitive. Two pairs $(x, A)$ and $(y, B)$ have an upper bound $(z, A \cap B)$, for any $z$ in the set $A \cap B$, which is not empty. So $D_{\mathcal{F}}$ is a directed set. The *net of* $\mathcal{F}$ is the net $x_{(x, A)} = x$ indexed by $D_{\mathcal{F}}$. Its index carries a point and a large set that holds it, and a later index has a smaller large set.
 
-::: theorem thm:fil-nets-filters (Nets and filters)
+::: theorem thm:fil-nets-filters (Nets and filters) {lean="none: this library has only the filter of a net, not the net of a filter"}
 1. A net converges to $x$ exactly when its filter of tails converges to $x$, and $x$ is a cluster point of the net exactly when it is a cluster point of its filter of tails.
 2. The filter of tails of the net of a filter $\mathcal{F}$ is $\mathcal{F}$.
 3. A filter converges to $x$ exactly when its net converges to $x$, and the two have the same cluster points.
@@ -27,9 +27,6 @@ The tails of the sequence $x_n = (1/n) (\cos n, \sin n)$, which spirals in to th
 3. This follows from parts 1 and 2.
 
 4. This is @exr:fil-nets-filters-proof.
-:::
-
-::: lean thm:fil-nets-filters
 :::
 
 So the two languages say the same things, and each theorem in one has a proof in the other. @fig:fil-correspondence draws the two maps between them. The map from filters to nets and back gives the same filter by part 2. The map from nets to filters and back gives a new net, with new indices, that has the same filter of tails and so the same limits.

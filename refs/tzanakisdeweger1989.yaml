@@ -1,0 +1,13 @@
+key: tzanakisdeweger1989
+type: article
+authors: [Nikos Tzanakis, Benne M. M. de Weger]
+last_names: [Tzanakis, de Weger]
+title: On the practical solution of the Thue equation
+journal: Journal of Number Theory
+volume: 31
+number: 2
+year: 1989
+pages: 99-132
+doi: 10.1016/0022-314X(89)90014-0
+open: false
+note: Solves Thue equations completely with linear forms in logarithms and lattice basis reduction, with worked examples.

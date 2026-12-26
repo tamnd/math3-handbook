@@ -12,8 +12,14 @@ In this section $f \colon \mathbb{R}^n \to \mathbb{R}$ is differentiable.
 Let $\mu > 0$. The function $f$ is **strongly convex** with the modulus $\mu$ when $f(x) - \frac{\mu}{2} \lVert x \rVert^2$ is convex.
 :::
 
+::: lean def:cvxf-strongly-convex
+:::
+
 ::: definition def:cvxf-l-smooth (L-smooth function)
 Let $L > 0$. The function $f$ is **L-smooth** when its gradient is a [[lipschitz-map|Lipschitz map]] with the constant $L$: $\lVert \nabla f(x) - \nabla f(y) \rVert \le L \lVert x - y \rVert$ for all $x, y$.
+:::
+
+::: lean def:cvxf-l-smooth
 :::
 
 A strongly convex function is strictly convex. The function $\frac{\mu}{2} \lVert x \rVert^2$ itself is strongly convex with the modulus $\mu$, and it is $\mu$-smooth, since its gradient is $\mu x$. The function $e^x$ on $\mathbb{R}$ is strictly convex but not strongly convex, since $e^x - \frac{\mu}{2} x^2$ has the second derivative $e^x - \mu < 0$ for $x < \log \mu$. It is not L-smooth either, since $e^x$ grows faster than any linear function.
@@ -29,6 +35,9 @@ $$ f(y) - \frac{\mu}{2} \lVert y \rVert^2 \ge f(x) - \frac{\mu}{2} \lVert x \rVe
 Since $\lVert y \rVert^2 - \lVert x \rVert^2 - 2 \langle x, y - x \rangle = \lVert y - x \rVert^2$, this is @eq:cvxf-strong-lower.
 :::
 
+::: lean prop:cvxf-strong-quadratic-bound
+:::
+
 ::: theorem thm:cvxf-descent-lemma (Descent lemma)
 Let $f$ be L-smooth. Then for all $x, y$
 $$ f(y) \le f(x) + \langle \nabla f(x), y - x \rangle + \frac{L}{2} \lVert y - x \rVert^2 . $$ {#eq:cvxf-descent}
@@ -38,6 +47,9 @@ $$ f(y) \le f(x) + \langle \nabla f(x), y - x \rangle + \frac{L}{2} \lVert y - x
 Let $\varphi(t) = f(x + t(y - x))$, so that $\varphi'(t) = \langle \nabla f(x + t(y - x)), y - x \rangle$. By the fundamental theorem of calculus,
 $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(x + t(y - x)) - \nabla f(x), y - x \rangle \, dt . $$
 By the Cauchy-Schwarz inequality and the Lipschitz condition, the integrand is at most $L t \lVert y - x \rVert^2$, and $\int_0^1 L t \, dt = \frac{L}{2}$.
+:::
+
+::: lean thm:cvxf-descent-lemma
 :::
 
 The **descent lemma** needs no convexity. @fig:cvxf-strong-smooth shows the two bounds together. At each point $x$, the graph of a function that is $\mu$-strongly convex and L-smooth lies between two parabolas that touch it at $x$, with the curvatures $\mu$ and $L$.

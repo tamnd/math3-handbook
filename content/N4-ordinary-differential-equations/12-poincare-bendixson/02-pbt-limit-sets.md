@@ -27,7 +27,7 @@ The limit set depends only on the orbit: $\omega(\varphi_s(\boldsymbol{\xi})) = 
 
 When the solution is not bounded, $\omega(\boldsymbol{\xi})$ can be empty: for $x' = 1$ every solution tends to infinity. By @lem:lyap-limit-set a solution that stays in a compact set $K \subseteq W$ for $t \ge 0$ has a limit set that is nonempty, compact, contained in $K$, and invariant, and the solution tends to it. The plane is not needed for any of these facts. One more property holds in any dimension.
 
-::: theorem thm:pbt-limit-set (Limit sets are connected)
+::: theorem thm:pbt-limit-set (Limit sets are connected) {lean="none: this library has only that the limit set is nonempty and lies in `K`, not that it is connected"}
 Let the solution of $\boldsymbol{\xi}$ lie in a compact set $K \subseteq W$ for all $t \ge 0$. Then $\omega(\boldsymbol{\xi})$ is a nonempty, compact, connected and invariant subset of $K$, and $\operatorname{dist}(\varphi_t(\boldsymbol{\xi}), \omega(\boldsymbol{\xi})) \to 0$ as $t \to \infty$.
 :::
 
@@ -35,9 +35,6 @@ Let the solution of $\boldsymbol{\xi}$ lie in a compact set $K \subseteq W$ for 
 All but connectedness is @lem:lyap-limit-set. Write $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ and $\Omega = \omega(\boldsymbol{\xi})$. Suppose $\Omega = A \cup B$ with $A$, $B$ nonempty, closed and disjoint. Both are compact, so $d = \operatorname{dist}(A, B) > 0$. Let $g(\mathbf{y}) = \operatorname{dist}(\mathbf{y}, A)$, a continuous function with $g = 0$ on $A$ and $g \ge d$ on $B$.
 
 The solution comes near $A$ and near $B$ at arbitrarily late times. So there are times $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ with $g(\mathbf{x}(s_k)) < d/2$ and $g(\mathbf{x}(t_k)) > d/2$. By the intermediate value theorem there is a $\tau_k \in (s_k, t_k)$ with $g(\mathbf{x}(\tau_k)) = d/2$. The points $\mathbf{x}(\tau_k)$ lie in $K$, so a subsequence converges to some $\mathbf{q}$. Then $\mathbf{q} \in \Omega$ and $g(\mathbf{q}) = d/2$. But $g = 0$ on $A$ and $g \ge d$ on $B$, so $\mathbf{q} \notin A \cup B = \Omega$. This is a contradiction.
-:::
-
-::: lean thm:pbt-limit-set
 :::
 
 Compactness matters. In @exr:pbt-connected a solution in the strip $|x| < 1$ winds around ever longer loops that reach further up and down the strip. Its $\omega$-limit set is the pair of lines $x = \pm 1$, which is not connected. The solution there is not bounded.

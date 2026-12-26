@@ -1,7 +1,7 @@
 ---
 title: "Độ đo vô hạn"
 source: content/N16-ergodic-theory/02-recurrence/07-prc-infinite.md
-source_hash: "3fcbc612"
+source_hash: "563c2fb8"
 translator: agent
 reviewed_by: ""
 ---

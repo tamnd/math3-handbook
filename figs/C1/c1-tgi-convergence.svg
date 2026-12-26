@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.87pt" height="150.8pt" viewBox="0 0 377.87 150.8">
 <!-- figure c1-tgi-convergence from figs/C1/c1-tgi-convergence.py, function convergence; fig:tgi-convergence -->
-<metadata id="m3-figure">{"name": "c1-tgi-convergence", "source": "figs/C1/c1-tgi-convergence.py", "function": "convergence", "labels": ["fig:tgi-convergence"], "sha256": "12f2158f54f406ca1a00e2c187db2c924168aca2b71cabffcfd0652c5cab83ad", "alt": "A plot of the largest error against N from 0 to 64 on a scale of powers of ten from 10^-16 to 1. The accent dots for 1/(2 - cos x) fall along a straight line, following the dashed line (2 - sqrt 3)^{N/2}, to the rounding level near 10^-15 at N = 52 and stay there. The black dots for |sin x| fall slowly, like 1/N, from 0.1 to about 0.01."}</metadata>
+<metadata id="m3-figure">{"name": "c1-tgi-convergence", "source": "figs/C1/c1-tgi-convergence.py", "function": "convergence", "labels": ["fig:tgi-convergence"], "sha256": "382645a58a1d9216d50af023b5df05bba38fa6f04413e209d7d28ed407331b59", "alt": "A plot of the largest error against N from 0 to 64 on a scale of powers of ten from 10^-16 to 1. The accent dots for 1/(2 - cos x) fall along a straight line, following the dashed line (2 - sqrt 3)^{N/2}, to the rounding level near 10^-15 at N = 52 and stay there. The black dots for |sin x| fall slowly, like 1/N, from about 0.25 to about 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

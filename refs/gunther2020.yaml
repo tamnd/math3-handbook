@@ -1,0 +1,12 @@
+key: gunther2020
+type: article
+authors: [Emmanuel Gunther, Miguel Pagano, Pedro Sánchez Terraf]
+last_names: [Gunther, Pagano, Sánchez Terraf]
+title: Formalization of Forcing in Isabelle/ZF
+venue: "Automated Reasoning (IJCAR 2020), Lecture Notes in Computer Science"
+publisher: Springer
+year: 2020
+pages: 221-235
+doi: 10.1007/978-3-030-51054-1_13
+open: true
+note: The definition of the forcing relation and the forcing theorems in Isabelle/ZF. A free copy is arXiv 2001.09715.

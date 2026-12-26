@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.7pt" height="190.7pt" viewBox="0 0 327.7 190.7">
 <!-- figure a5-aclo-liouville from figs/A5/a5-aclo-liouville.py, function liouville; fig:aclo-liouville -->
-<metadata id="m3-figure">{"name": "a5-aclo-liouville", "source": "figs/A5/a5-aclo-liouville.py", "function": "liouville", "labels": ["fig:aclo-liouville"], "sha256": "628714c58c13c34f6198c21f20f29f5968e7d1088ffa56814903bc038b386151", "alt": "Axes with log10 q from 0 to 26 across and minus log10 of the error from 0 to 125 up. Three lines through the origin with slopes 2, 3 and 4 are drawn in grey. Four points mark the partial sums: (1, 2), (2, 6), (6, 24) and (24, 120). The last point lies far above all three lines, which reach only 48, 72 and 96 at 24."}</metadata>
+<metadata id="m3-figure">{"name": "a5-aclo-liouville", "source": "figs/A5/a5-aclo-liouville.py", "function": "liouville", "labels": ["fig:aclo-liouville"], "sha256": "6afccadbd475fb132c43f0dce79ad391f6f5e9a73d957b6e5814978cce6f59c2", "alt": "Axes with log10 q from 0 to 26 across and minus log10 of the error from 0 to 125 up. Three dashed lines through the origin have slopes 2, 3 and 4. Four points mark the partial sums: (1, 2), (2, 6), (6, 24) and (24, 120). The last point lies far above all three lines, which reach only 48, 72 and 96 at 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

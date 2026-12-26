@@ -28,7 +28,7 @@ ERR = max(abs(Y[n] - env(n - 9) * cmath.exp(1j * W0 * n)) for n in Y)
 SQ = sum(k * k * 0.1 * 0.9**k for k in range(2000))
 assert abs(SQ - 171) < 1e-6 and abs(ERR - 0.026) < 5e-4 and ERR < (SQ + 81) / 3200
 
-ALT = ("Two plots, one above the other, of 201 samples of a tone with a period of ten samples inside a bell-shaped "
+ALT = ("Two plots, one above the other, of 191 samples of a tone with a period of ten samples inside a bell-shaped "
        "envelope. In the input the envelope is highest at 0. In the output it has almost the same height and is "
        "highest at 9, while the peaks of the tone inside it stay at the multiples of ten.")
 

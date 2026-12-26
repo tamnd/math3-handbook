@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Paul Cohen announced his results in the spring of 1963 and published them in two parts [@cohen1963; @cohen1964]. A manuscript of April 1963 already had four of them. The first two are one new real, and many new reals with the failure of CH. In the third model the reals have no well-order, and in the fourth choice fails for a countable family of pairs. Cohen found the Δ-system lemma for himself and used it to show that cardinals are preserved. In June 1963 Cohen and Robert Solovay found, each on his own, that the continuum in the first model is exactly $\aleph_2$ [@kanamori2008]. Cohen's book gives the proofs in the form of 1966 [@cohen1966].
+Paul Cohen announced his results in the spring of 1963 and published them in two parts [@cohen1963; @cohen1964]. A manuscript of April 1963 already had four of them. The first two are one new real, and many new reals with the failure of CH. In the third model the reals have no well-order, and in the fourth choice fails for a countable family of pairs. Cohen found the Δ-system lemma for himself and used it to show that cardinals are preserved. In June 1963 Cohen and Robert Solovay found, each on his own, that the continuum in the first model in which CH fails is exactly $\aleph_2$ [@kanamori2008]. Cohen's book gives the proofs in the form of 1966 [@cohen1966].
 
 The Δ-system lemma for uncountable families of finite sets goes back to a note by N. A. Shanin [@shanin1946]. Erdős and Rado studied such systems for sets of all sizes, and gave the bound of Section 6.9 [@erdosrado1960]. Solovay determined which values $2^{\aleph_0}$ can have [@solovay1965]. William Easton did this for all regular cardinals at once [@easton1970].
 

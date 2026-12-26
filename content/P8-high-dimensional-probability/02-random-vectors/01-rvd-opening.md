@@ -27,7 +27,7 @@ The density of $g$ is largest at the origin, but the volume of the shell between
 Let $B$ be the unit ball of $\mathbb{R}^n$. The ball of radius $1 - \frac1n$ has the volume $(1 - \frac1n)^n \, m(B)$. So the shell of thickness $\frac1n$ at the boundary has the share $1 - (1 - \frac1n)^n$ of the volume, which tends to $1 - \frac1e = 0.632$. For $n = 1{,}000$ a layer with the thickness $0.001$ has $63.2$ percent of the ball.
 :::
 
-For the angle between two independent Gaussian vectors $g$ and $h$, fix $h$. The product $\langle g, h \rangle$ is a sum of independent normal variables with the variance $\lvert h \rvert^2$, so it is of the order $\lvert h \rvert$. The cosine is this product divided by $\lvert g \rvert \lvert h \rvert$, so it is of the order $1/\sqrt n$. For $n = 1{,}000$ this is $0.032$, and the angle is $90$ degrees up to a standard deviation of $1.8$ degrees. The next section replaces the normal law by any law of independent sub-Gaussian coordinates.
+For the angle between two independent Gaussian vectors $g$ and $h$, fix $h$. The product $\langle g, h \rangle$ is a sum of independent normal variables, and this sum has the variance $\lvert h \rvert^2$, so it is of the order $\lvert h \rvert$. The cosine is this product divided by $\lvert g \rvert \lvert h \rvert$, so it is of the order $1/\sqrt n$. For $n = 1{,}000$ this is $0.032$, and the angle is $90$ degrees up to a standard deviation of $1.8$ degrees. The next section replaces the normal law by any law of independent sub-Gaussian coordinates.
 
 ::: check chk:rvd-opening
 1. For which thickness $t$ does the shell $1 - t < \lvert x \rvert \le 1$ have half of the volume of the unit ball in dimension $1{,}000$?

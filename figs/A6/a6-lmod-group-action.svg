@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.11pt" height="162.09pt" viewBox="0 0 338.11 162.09">
 <!-- figure a6-lmod-group-action from figs/A6/a6-lmod-group-action.py, function group_action; fig:lmod-group-action -->
-<metadata id="m3-figure">{"name": "a6-lmod-group-action", "source": "figs/A6/a6-lmod-group-action.py", "function": "group_action", "labels": ["fig:lmod-group-action"], "sha256": "0a03a7d7a89f75cb7efc11c128673f64ac5d8020a78d12fb866dd998b2c1ca29", "alt": "Two panels. Left: axes in the plane with three arrows v, gv and g squared v from the origin, at angles of 120 degrees, whose tips are joined into an equilateral triangle; a curved arrow marks the rotation g. Right: three axes e1, e2, e3 in space with curved arrows from e1 to e2, e2 to e3 and e3 to e1; a line through the origin and (1, 1, 1) is marked as fixed by g, and a shaded hexagon in the plane x + y + z = 0 is marked as rotated by g."}</metadata>
+<metadata id="m3-figure">{"name": "a6-lmod-group-action", "source": "figs/A6/a6-lmod-group-action.py", "function": "group_action", "labels": ["fig:lmod-group-action"], "sha256": "b6db38ff52fdf50ad93eb399f028b215988b8a689972410ca784920c9d26a4d6", "alt": "Two panels. Left: axes in the plane with three arrows v, gv and g squared v from the origin, at angles of 120 degrees, whose tips are joined into an equilateral triangle; a curved arrow marks the rotation g. Right: three axes e1, e2, e3 in space with curved arrows from e1 to e2, e2 to e3 and e3 to e1; a line through the origin, which g fixes, is labelled R(1, 1, 1), and a shaded hexagon, which g rotates, is labelled x + y + z = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

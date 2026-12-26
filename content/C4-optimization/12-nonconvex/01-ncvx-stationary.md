@@ -20,6 +20,9 @@ In more variables there is a third kind of critical point, the [[saddle-point|sa
 Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be differentiable and let $\varepsilon > 0$. A point $x$ is an **ε-stationary point** of $f$ if $\lVert \nabla f(x) \rVert \le \varepsilon$.
 :::
 
+::: lean def:ncvx-eps-stationary
+:::
+
 An ε-stationary point need not lie near a critical point. The function $f(x) = \arctan x$ is bounded below by $-\pi/2$ and has $f'(x) = 1/(1 + x^2) > 0$, so it has no critical point. Yet every $x$ with $\lvert x \rvert \ge \sqrt{1/\varepsilon - 1}$ is ε-stationary.
 
 ## Gradient descent finds an ε-stationary point
@@ -30,6 +33,9 @@ We restate @thm:gdes-nonconvex-rate for every step $t \in (0, 2/L)$ and turn it 
 Let $f$ be L-smooth (@def:cvxf-l-smooth) and bounded below. Let $x_{k+1} = x_k - t \nabla f(x_k)$ with a fixed step $0 < t < 2/L$. Then for each $k \ge 1$
 $$ \min_{0 \le j < k} \lVert \nabla f(x_j) \rVert^2 \le \frac{f(x_0) - f_{\inf}}{k \, t (1 - L t/2)} . $$ {#eq:ncvx-gd-stationary}
 With $t = 1/L$, the right side is $2L(f(x_0) - f_{\inf})/k$. Then for each $\varepsilon > 0$ some index $j \le 2L(f(x_0) - f_{\inf})/\varepsilon^2$ has $\lVert \nabla f(x_j) \rVert \le \varepsilon$.
+:::
+
+::: lean thm:ncvx-gd-stationary
 :::
 
 The plan of the proof is that of @thm:gdes-nonconvex-rate, and @exr:ncvx-gd-stationary-proof asks for the details.
@@ -78,6 +84,9 @@ Let $f$ be L-smooth and bounded below, and let $0 < t < 2/L$. Every limit point 
 
 ::: proof
 Let $x_{k_i} \to \bar x$ along a subsequence. Since $\nabla f(x_k) \to 0$ and $\nabla f$ is continuous, $\nabla f(\bar x) = \lim_i \nabla f(x_{k_i}) = 0$.
+:::
+
+::: lean prop:ncvx-limit-points
 :::
 
 The proposition does not say that the iterates converge. They may have no limit point, as on $\arctan x$. They may also have many. P.-A. Absil, R. Mahony and B. Andrews describe a smooth function, shaped like a hat, that is positive inside the unit disc and zero outside it [@absil2005]. On it the iterates of a descent method spiral toward the unit circle, and every point of the circle is a limit point. @sec:ncvx-pl gives a condition under which the iterates do converge, and @sec:ncvx-saddles asks which critical points they find.

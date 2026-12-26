@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.13pt" height="155.42pt" viewBox="0 0 331.13 155.42">
 <!-- figure n13-hrs-plane from figs/N13/n13-hrs-plane.py, function plane; no label -->
-<metadata id="m3-figure">{"name": "n13-hrs-plane", "source": "figs/N13/n13-hrs-plane.py", "function": "plane", "labels": [], "sha256": "19820d668519dc87619430676601518c138182b689de66ea53a79d720aa3fb20", "alt": "Left: a unit circle with the two unit vectors w and w'. With their sum m they form a rhombus. Right: many points in a disc of radius 2. They lie on circles around 0 and are closest to each other near the center and near the edge."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hrs-plane", "source": "figs/N13/n13-hrs-plane.py", "function": "plane", "labels": [], "sha256": "f019829911aba178176eea57071faf10731865882cac3b388d7160f043436b3c", "alt": "Left: a unit circle with the two unit vectors omega and omega'. With their sum m they form a rhombus. Right: many points in a disc of radius 2. They lie on circles around 0 and are closest to each other near the center and near the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

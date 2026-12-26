@@ -33,7 +33,7 @@ So the $u_\varepsilon$ are bounded in $L^1(W)$, with bounded variation $|Du_\var
 *The boundary.* Now @eq:curr-boundary-variation has $\int_V u \operatorname{div} X \, dx$ in the supremum. This is the definition of $|Du|(V)$. The two Radon measures $\lVert \partial T \rVert$ and $|Du|$ agree on open sets, so they are equal. The last claim is $\mathbf{M}(T) = \int_U |u| \, dx$ and $\mathbf{M}(\partial T) = |Du|(U)$.
 :::
 
-So $\partial([\![U]\!] \llcorner u)$ is the derivative of $u$ in the language of forms. For $u = \mathbf{1}_E$ its mass in $V$ is the perimeter of $E$ in $V$. If the boundary is $0$, then the function has no derivative.
+So $\partial([\![U]\!] \llcorner u)$ is the derivative of $u$ in the language of forms. For $u = \mathbf{1}_E$ its mass in $V$ is the perimeter of $E$ in $V$. If the boundary is $0$, then the derivative of the function is $0$.
 
 ::: corollary cor:curr-constancy (Constancy theorem) {lean="none: Mathlib has no currents"}
 Let $U$ be connected and let $T \in \mathcal{D}_n(U)$ have $\partial T = 0$. Then $T = c \, [\![U]\!]$ for a real number $c$. No finite mass is assumed.

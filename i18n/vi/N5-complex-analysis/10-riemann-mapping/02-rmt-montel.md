@@ -1,7 +1,7 @@
 ---
 title: Định lý Montel
 source: content/N5-complex-analysis/10-riemann-mapping/02-rmt-montel.md
-source_hash: "85cbc456"
+source_hash: "cc5a2242"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Vậy $L = M/r$ thỏa mãn. Cho $\varepsilon > 0$, số $\delta = \min(r, \vare
 
 ## Định lý Montel
 
-::: theorem thm:rmt-montel (Định lý Montel)
+::: theorem thm:rmt-montel (Định lý Montel) {lean="none: thư viện này chỉ có việc các giới hạn là chỉnh hình, chưa có việc một họ bị chặn địa phương là chuẩn tắc"}
 Một họ bị chặn địa phương $\mathcal{F} \subseteq H(U)$ là chuẩn tắc. Giới hạn của các dãy hội tụ trong họ là hàm chỉnh hình trên $U$.
 :::
 
@@ -61,9 +61,6 @@ Một họ bị chặn địa phương $\mathcal{F} \subseteq H(U)$ là chuẩn 
 Cho $(f_k)$ là một dãy trong $\mathcal{F}$ và cho $(K_n)$ là một dãy vét cạn của $U$. Trên tập compact $K_1$ các hàm $f_k$ bị chặn bởi cùng một số và đồng liên tục theo @prop:rmt-equicontinuous. Khi đó các phần thực $\operatorname{Re} f_k$ trên $K_1$ là một họ bị chặn và đồng liên tục trong $C(K_1)$, nên theo định lý Arzelà-Ascoli (@thm:asc-arzela-ascoli) một dãy con của chúng hội tụ đều trên $K_1$. Áp dụng định lý một lần nữa cho các phần ảo của dãy con này. Kết quả là một dãy con $(f_{1, k})$ của $(f_k)$ hội tụ đều trên $K_1$.
 
 Tương tự, $(f_{1, k})$ có một dãy con $(f_{2, k})$ hội tụ đều trên $K_2$, và cứ thế. Dãy đường chéo $g_k = f_{k, k}$ là một dãy con của $(f_k)$, và từ chỉ số $n$ trở đi nó là một dãy con của $(f_{n, k})$, như trong @prop:asc-diagonal. Vậy $(g_k)$ hội tụ đều trên mọi $K_n$. Mọi tập con compact của $U$ nằm trong một $K_n$ nào đó, nên $(g_k)$ hội tụ đều địa phương. Giới hạn của nó chỉnh hình theo @thm:cif-weierstrass.
-:::
-
-::: lean thm:rmt-montel
 :::
 
 Ta gọi @thm:rmt-montel là **định lý Montel**. Nó cho tính compact miễn phí một khi đã biết một cận, và các cận trong định lý ánh xạ đến từ đĩa: một họ các ánh xạ vào $\mathbb{D}$ bị chặn bởi $1$. Điều ngược lại cũng đúng: một họ chuẩn tắc thì bị chặn địa phương (@exr:rmt-montel-converse). Vậy trong $H(U)$ một tập có bao đóng compact khi và chỉ khi nó bị chặn địa phương, giống như trong $\mathbb{C}^n$, nơi một tập có bao đóng compact khi và chỉ khi nó bị chặn.

@@ -18,9 +18,9 @@ Let $v_1, \dots, v_n$ be the vectors of @prop:dgeo-minima-attained.
 
 *Part 1.* The body $K$ contains the points $\pm v_i/\lambda_i$, so it contains all $\sum_i t_iv_i/\lambda_i$ with $\sum|t_i| \leq 1$. The set $\sum|t_i| \leq 1$ has the volume $\frac{2^n}{n!}$ (T2, @lem:geon-volume with $r_2 = 0$ and $t = 1$). So $\operatorname{vol} K \geq \frac{2^n}{n!} \cdot \frac{D}{\lambda_1 \cdots \lambda_n}$ with $D = |\det(v_1, \dots, v_n)|$. The number $D$ is the covolume of a sublattice of $\Lambda$, so $D \geq \operatorname{covol}(\Lambda)$ (T2, @prop:geon-index).
 
-*Part 2.* A linear map changes $\operatorname{vol} K$ and $\operatorname{covol}(\Lambda)$ by the same factor (N2, @thm:linear-change-volume), and it keeps the minima (@prop:dgeo-minima-rules). So we may assume that $K$ is the unit ball. Let $V_i$ be the span of $v_1, \dots, v_i$, and let $u_1, \dots, u_n$ be the orthonormal basis that the Gram-Schmidt process makes from $v_1, \dots, v_n$ (A1, @thm:gram-schmidt). Then $u_1, \dots, u_i$ is a basis of $V_i$. Let $S$ be the linear map with $Su_i = u_i/\lambda_i$ for all $i$, so $\det S = (\lambda_1 \cdots \lambda_n)^{-1}$.
+*Part 2.* An invertible linear map changes $\operatorname{vol} K$ and $\operatorname{covol}(\Lambda)$ by the same factor (N2, @thm:linear-change-volume), and it keeps the minima (@prop:dgeo-minima-rules). So we may assume that $K$ is the unit ball. Let $U_i$ be the span of $v_1, \dots, v_i$, and let $u_1, \dots, u_n$ be the orthonormal basis that the Gram-Schmidt process makes from $v_1, \dots, v_n$ (A1, @thm:gram-schmidt). Then $u_1, \dots, u_i$ is a basis of $U_i$. Let $S$ be the linear map with $Su_i = u_i/\lambda_i$ for all $i$, so $\det S = (\lambda_1 \cdots \lambda_n)^{-1}$.
 
-We claim that $|Sx|_2 \geq 1$ for every $x \in \Lambda$ with $x \neq 0$. Let $i$ be the smallest index with $x \in V_i$, and write $x = t_1u_1 + \dots + t_iu_i$. As $x \notin V_{i-1}$, we have $|x|_2 \geq \lambda_i$ by @prop:dgeo-minima-attained. Since $\lambda_j \leq \lambda_i$ for $j \leq i$,
+We claim that $|Sx|_2 \geq 1$ for every $x \in \Lambda$ with $x \neq 0$. Let $i$ be the smallest index with $x \in U_i$, and write $x = t_1u_1 + \dots + t_iu_i$. As $x \notin U_{i-1}$, we have $|x|_2 \geq \lambda_i$ by @prop:dgeo-minima-attained. Since $\lambda_j \leq \lambda_i$ for $j \leq i$,
 $$ |Sx|_2^2 = \sum_{j=1}^{i} \frac{t_j^2}{\lambda_j^2} \geq \frac{1}{\lambda_i^2}\sum_{j=1}^{i} t_j^2 = \frac{|x|_2^2}{\lambda_i^2} \geq 1 . $$
 So the open unit ball contains no point of $S\Lambda$ except $0$. By the [[minkowski-convex-body-theorem]] (T2, @thm:geon-minkowski) its volume $V_n$ is at most $2^n\operatorname{covol}(S\Lambda) = 2^n\operatorname{covol}(\Lambda)/(\lambda_1 \cdots \lambda_n)$. This is part 2.
 :::
@@ -68,5 +68,5 @@ The volumes give no upper bound for $\lambda_n$. For the lattice $\mathbb{Z}(s, 
 ::: check chk:dgeo-second
 1. Check both bounds for the unit disc and the lattice $\mathbb{Z}(s, 0) + \mathbb{Z}(0, \frac1s)$ with $s \geq 1$.
 2. Let $\operatorname{covol}(\Lambda) = 1$, $\operatorname{vol} K = 2^n$ and $\lambda_1 \geq \delta$. Bound $\lambda_n$ from above with $C_n$.
-3. In the proof of part 2, why do we take the smallest $i$ with $x \in V_i$, and not $i = n$ for all $x$?
+3. In the proof of part 2, why do we take the smallest $i$ with $x \in U_i$, and not $i = n$ for all $x$?
 :::

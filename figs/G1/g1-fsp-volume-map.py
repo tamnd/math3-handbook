@@ -13,11 +13,12 @@ PARTS = [("Part I", "spaces, maps", range(1, 4)), ("Part II", "properties", rang
 assert sorted(ch for _, _, r in PARTS for ch in r) == list(range(1, 13))
 W, HT, GAP = 2.2, 1.0, 0.6
 XS = [k * (W + GAP) for k in range(4)]
-BELOW = [("F6, F9", "categories, forcing", 0.9, [0, 2]), ("G4, G5", "manifolds, homotopy", 4.4, [0, 1, 3]),
+BELOW = [("F6, F9", "categories, forcing", 1.1, [0, 2]), ("G4, G5", "manifolds, homotopy", 4.4, [0, 1, 3]),
          ("N6, N7, N10", "measure, analysis", 7.9, [1, 3])]
-ALT = ("Four boxes in a row, Part I to Part IV of the volume, with their chapters and a few words on each, joined "
-       "by arrows from left to right. Below them three boxes: F6 and F9, G4 and G5, and N6, N7 and N10. Arrows go "
-       "down from the parts to the volumes that use them.")
+ALT = ("Four boxes in a row, Part I to Part IV of the volume, with their chapters and a few words on each, joined by "
+       "arrows from left to right. Below them three boxes: F6 and F9, G4 and G5, and N6, N7 and N10. Arrows go down "
+       "from the parts to the volumes that use them: from Part I to the first and second box, from Part II to the "
+       "second and third, from Part III to the first, and from Part IV to the second and third.")
 
 
 def chapters(r):

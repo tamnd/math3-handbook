@@ -28,7 +28,7 @@ func ExactOrbit(a, q uint64, n int) []uint64 {
 }
 ```
 
-The output is the exact orbit of a point at a distance of at most $\frac{1}{2q}$ from $x$. After $n$ steps the distance to the orbit of $x$ can be $\frac{2^n}{2q}$, so for $q \approx 2^{62}$ the two orbits separate after about $60$ steps. But the orbit does not end at $0$. It is periodic, and its period is the order of $2$ modulo $q$ if $a$ and $q$ have no common factor.
+The output is the exact orbit of a point at a distance of at most $\frac{1}{2q}$ from $x$. After $n$ steps the distance to the orbit of $x$ can be $\frac{2^n}{2q}$, so for $q \approx 2^{62}$ the two orbits separate after about $60$ steps. But for $a \ne 0$ the orbit does not end at $0$. It is periodic, and its period is the order of $2$ modulo $q$ if $a$ and $q$ have no common factor.
 
 Take a prime $q = 2p + 1$ with $p$ prime. By @thm:fermat-little the order divides $2p$, and it is not $1$ or $2$ if $q > 3$. So it is at least $p$. The number $q = 2^{62} - 10565 = 4611686018427377339$ is such a prime, and the period is more than $2 \cdot 10^{18}$. For $x = 0.1$ the shares of the first $10^6$ points in the four quarters of $[0, 1)$ are $0.2504$, $0.2500$, $0.2500$ and $0.2496$.
 

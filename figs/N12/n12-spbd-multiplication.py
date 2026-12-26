@@ -33,7 +33,8 @@ ALT = ("Two panels. Left: the valley 2 - 2 cos theta on [-pi, pi], with a horizo
 @figure("n12-spbd-multiplication", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def multiplication(a, b):
     a.axes(-math.pi, math.pi, 0, 4.2, xlabel=r"\theta", ylabel="g", xticks=[-math.pi, math.pi],
-           xticklabels=[r"-\pi", r"\pi"], yticks=[1, 4])
+           xticklabels=[r"-\pi", r"\pi"], yticks=[1, 4], bare="y1")
+    a.label((0, 1), "1", pos="above left", size="footnotesize")
     a.function(lambda t: 2 - 2 * math.cos(t), -math.pi, math.pi, n=200, color="ink")
     a.path([(-math.pi, 1), (math.pi, 1)], color="muted", width=0.5, dash="dashed")
     for s in (-1, 1):

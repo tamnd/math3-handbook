@@ -19,6 +19,9 @@ $$ f(x_{k+1}) - f^* \le f(x_k) - f^* - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^
 Apply this $k$ times. For the distance, the lower bound @eq:cvxf-strong-lower at the point $x^*$, where $\nabla f(x^*) = 0$, gives $f(x_k) - f^* \ge \frac{\mu}{2} \lVert x_k - x^* \rVert^2$.
 :::
 
+::: lean thm:gdes-strong-rate
+:::
+
 The one-step inequality contracts the gap by the factor $1 - 1/\kappa$, so on a plot of $\log(f(x_k) - f^*)$ against $k$ the bound is a line of slope $\log(1 - 1/\kappa)$.
 
 The proof used strong convexity only through @eq:cvxf-pl. So the same lines give a linear rate for every L-smooth function that satisfies @eq:cvxf-pl, convex or not, as Polyak observed [@polyak1963]. This is the [Polyak-Łojasiewicz inequality]{.idx}; @exr:gdes-pl-nonconvex gives an example.
@@ -58,6 +61,9 @@ So under the hypotheses of @prop:gdes-contraction, gradient descent with the ste
 
 ::: proof
 For $t \le 1/L$ the factor is $q(t) = 1 - t\mu$, which falls as $t$ grows. For $t \ge 1/\mu$ it is $q(t) = tL - 1$, which grows with $t$. Between $1/L$ and $1/\mu$, the term $1 - t\mu$ falls and the term $tL - 1$ grows, and $q(t)$ is the larger of the two. So the minimum is where they are equal: $1 - t\mu = tL - 1$, that is $t = 2/(\mu + L)$. There $q = 1 - 2\mu/(\mu + L) = (L - \mu)/(L + \mu)$. Divide by $\mu$.
+:::
+
+::: lean prop:gdes-optimal-step
 :::
 
 The best step balances the flat and the steep direction, which then contract by the same factor with opposite signs. For $\kappa = 10$ the step is $2/11$, and from $(10, 1)$ the iterates are $(\frac{9}{11})^k (10, (-1)^k)$, so $f(x_k) = 55 \, (\frac{81}{121})^k$. This falls below $10^{-3}$ at $k = 28$, against $52$ steps for the step $1/L$. For large $\kappa$ its factor is about $1 - 2/\kappa$, so it is about twice as fast as the step $1/L$, but not faster in order (`TestOptimalStep`).

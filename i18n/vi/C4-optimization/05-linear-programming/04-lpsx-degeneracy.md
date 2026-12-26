@@ -1,7 +1,7 @@
 ---
 title: "Suy biến và hiện tượng xoay vòng"
 source: content/C4-optimization/05-linear-programming/04-lpsx-degeneracy.md
-source_hash: "2bf4a70e"
+source_hash: "9620680d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lpsx-degenerate (Nghiệm cơ sở chấp nhận được suy biến)
 Một nghiệm cơ sở chấp nhận được $x$ của cơ sở $B$ là một **nghiệm cơ sở chấp nhận được suy biến** nếu $x_{B(i)} = 0$ với một $i$ nào đó, tức là nếu $x$ có ít hơn $m$ thành phần dương.
+:::
+
+::: lean def:lpsx-degenerate
 :::
 
 Tại một $x$ suy biến, có nhiều hơn $n - m$ ràng buộc $x_j \ge 0$ là tích cực. Khi đó nhiều cơ sở có thể ứng với cùng một điểm: bất kỳ $m$ cột độc lập nào chứa các cột của các thành phần dương đều cho một cơ sở có nghiệm cơ sở là $x$. Về mặt hình học, có nhiều siêu phẳng đi qua đỉnh hơn số mà số chiều của nó cần. @fig:lpsx-degenerate minh họa điều này trong mặt phẳng và trong không gian.
@@ -49,6 +52,9 @@ Chi phí không bao giờ rời khỏi $0$, trong khi giá trị tối ưu là $
 
 ::: definition def:lpsx-bland (Quy tắc Bland)
 **Quy tắc Bland** chọn biến vào $x_s$ có chỉ số $s$ nhỏ nhất trong số các biến có $\bar c_s < 0$. Trong phép thử tỉ số, trong số các hàng đạt cực tiểu, nó chọn hàng có biến cơ sở mang chỉ số nhỏ nhất.
+:::
+
+::: lean def:lpsx-bland
 :::
 
 Quy tắc này là của R. Bland [@bland1977]. Đó là quy tắc của các bước 2 và 4 của @alg:lpsx-tableau với chỉ số nhỏ nhất ở cả hai chỗ. Trên ví dụ của Beale, nó thực hiện ba phép xoay đầu giống quy tắc Dantzig. Tại cơ sở thứ tư, nó đưa $x_1$ vào, trong khi quy tắc Dantzig đưa $x_7$ vào, và nó kết thúc sau sáu phép xoay tại điểm tối ưu.

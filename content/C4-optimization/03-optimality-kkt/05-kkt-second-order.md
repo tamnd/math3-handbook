@@ -15,6 +15,9 @@ The **critical cone** of a KKT point $x^*$ with the multipliers $(\lambda^*, \nu
 $$ \mathcal{C}(x^*, \lambda^*) = \{ d \in \mathcal{F}(x^*) : \langle \nabla g_i(x^*), d \rangle = 0 \text{ for all } i \in \mathcal{A}(x^*) \text{ with } \lambda^*_i > 0 \} . $$
 :::
 
+::: lean def:kkt-critical-cone
+:::
+
 By the computation above, $\mathcal{C}(x^*, \lambda^*)$ is the set of the $d \in \mathcal{F}(x^*)$ with $\langle \nabla f(x^*), d \rangle = 0$. An active constraint with $\lambda^*_i > 0$ must stay active along a critical direction. An active constraint with $\lambda^*_i = 0$ only has to stay satisfied.
 
 ::: theorem thm:kkt-second-order (Conditions of the second order) {lean="none: Mathlib has no second order conditions for constrained problems"}

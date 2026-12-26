@@ -9,7 +9,7 @@ In Chapter 3 the averages at $x$ and at $Tx$ differed by two terms only. For the
 
 ## A group with a large border
 
-Now let $S$ and $T$ be invertible maps with no relation between them. The times are the words in $S$, $T$ and their inverses. They form the free group $F$ on two letters $a, b$ (@fig:riem-free-group). A natural finite set is the ball $B_n$ of the reduced words with at most $n$ letters.
+Now let $S$ and $T$ be invertible maps with no relation between them. The times are the words in $S$, $T$ and their inverses. They form the free group $F$ on two letters $a, b$, where $a$ stands for $S$ and $b$ for $T$ (@fig:riem-free-group). A natural finite set is the ball $B_n$ of the reduced words with at most $n$ letters.
 
 ::: example ex:flr-free-balls (Balls of the free group)
 For $n \ge 1$ there are $4 \cdot 3^{n-1}$ reduced words with exactly $n$ letters. So $\lvert B_n \rvert = 1 + 4(1 + 3 + \dots + 3^{n-1}) = 2 \cdot 3^n - 1$. Multiply all words of $B_n$ by $a$ on the left. A word leaves the ball if it has $n$ letters and does not start with $a^{-1}$. For $n \ge 1$ these are three quarters of the words with $n$ letters, so $3^n$. As many are new in $aB_n$. Let $A \triangle B$ be the set of the points in exactly one of $A$ and $B$. Then $\lvert aB_n \triangle B_n \rvert / \lvert B_n \rvert = 2 \cdot 3^n / (2 \cdot 3^n - 1)$. For $n = 1, 2, 3$ this is $\frac65$, $\frac{18}{17}$ and $\frac{54}{53}$. It tends to $1$ and not to $0$.

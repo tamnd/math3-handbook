@@ -1,0 +1,12 @@
+key: joux2004b
+type: inproceedings
+authors: [Antoine Joux]
+title: Multicollisions in iterated hash functions. Application to cascaded constructions
+booktitle: Advances in Cryptology, CRYPTO 2004
+series: Lecture Notes in Computer Science 3152
+publisher: Springer
+year: 2004
+pages: 306-316
+doi: 10.1007/978-3-540-28628-8_19
+open: false
+note: Finds 2^t messages with one hash value in an iterated hash with t birthday attacks, and concludes that the concatenation of two iterated hashes is not much stronger than the stronger of the two.

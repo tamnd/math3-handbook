@@ -14,7 +14,7 @@ Let $\mathcal{K}$ and $\mathcal{L}$ be finite simplicial complexes. A **simplici
 
 The map $|g|$ is the restriction of the linear map that sends $e_v$ to $e_{g(v)}$, so it is continuous. It is affine on each closed simplex and sends $|s|$ onto $|g(s)|$, a simplex that may have a smaller dimension. We write $g$ for $|g|$. A simplicial map is cellular for the structures whose cells are the open simplices, since it sends the $k$-simplices into the union of the simplices of dimension at most $k$.
 
-::: definition def:lef-star (Open star)
+::: definition def:lef-star (Open star) {lean="none: the definition uses the space of a simplicial complex, which Mathlib does not have"}
 The **open star** of a vertex $v$ of $\mathcal{K}$ is $\operatorname{St} v = \{ x \in |\mathcal{K}| : x_v > 0 \}$.
 :::
 
@@ -24,7 +24,7 @@ The coordinate $x_v$ is continuous, so $\operatorname{St} v$ is open in $|\mathc
 (a) A triangulated disc and the open star of the vertex $v$, shaded. It contains the open triangles and edges at $v$ and the point $v$, but not the outer edges of those triangles. (b) The star condition: a map $f$ sends the open star of $v$ into the open star of the vertex $g(v)$.
 :::
 
-::: lemma lem:lef-stars (Stars that meet)
+::: lemma lem:lef-stars (Stars that meet) {lean="none: the statement uses open stars, which this library has not defined yet"}
 Let $w_0, \ldots, w_k$ be vertices of $\mathcal{L}$. A point $y$ lies in $\operatorname{St} w_0 \cap \cdots \cap \operatorname{St} w_k$ exactly when $w_0, \ldots, w_k$ are vertices of the carrier of $y$. So the intersection is not empty exactly when $\{ w_0, \ldots, w_k \}$ is a simplex of $\mathcal{L}$.
 :::
 
@@ -34,12 +34,12 @@ The first statement is the definition: $y_{w_i} > 0$ for each $i$. If $y$ is in 
 
 ## Simplicial approximations
 
-::: definition def:lef-simplicial-approximation (Simplicial approximation)
+::: definition def:lef-simplicial-approximation (Simplicial approximation) {lean="none: the definition uses open stars, which Mathlib does not have"}
 Let $f \colon |\mathcal{K}| \to |\mathcal{L}|$ be a map. A **simplicial approximation** to $f$ is a map $g$ of the vertices of $\mathcal{K}$ to those of $\mathcal{L}$ with
 $$ f(\operatorname{St} v) \subseteq \operatorname{St} g(v) \qquad \text{for each vertex } v \text{ of } \mathcal{K} . $$ {#eq:lef-star-condition}
 :::
 
-::: lemma lem:lef-approximation-close (A simplicial approximation is close)
+::: lemma lem:lef-approximation-close (A simplicial approximation is close) {lean="none: the statement uses simplicial approximation, which this library has not defined yet"}
 Let $g$ be a simplicial approximation to $f \colon |\mathcal{K}| \to |\mathcal{L}|$. Then $g$ is a simplicial map. For each $x \in |\mathcal{K}|$, the points $f(x)$ and $g(x)$ lie in the closed simplex $|t|$ of the carrier $t$ of $f(x)$. The maps $f$ and $g$ are homotopic by $h_s(x) = (1 - s) f(x) + s \, g(x)$.
 :::
 
@@ -55,7 +55,7 @@ The barycentric subdivision $\operatorname{Sd} \mathcal{K}$ is the simplicial co
 $$ \operatorname{mesh} \operatorname{Sd}^r \mathcal{K} \le \Big( \frac{n}{n+1} \Big)^r \operatorname{mesh} \mathcal{K} , $$
 which tends to $0$ as $r \to \infty$.
 
-::: theorem thm:lef-simplicial-approximation (Simplicial approximation)
+::: theorem thm:lef-simplicial-approximation (Simplicial approximation) {lean="none: the statement uses simplicial approximation, which this library has not defined yet"}
 Let $\mathcal{K}$ and $\mathcal{L}$ be finite simplicial complexes, and let $f \colon |\mathcal{K}| \to |\mathcal{L}|$ be a map. Then there is an $r \ge 0$ and a simplicial approximation $g \colon \operatorname{Sd}^r \mathcal{K} \to \mathcal{L}$ to $f$, and $g \simeq f$. Moreover, $r$ can be any integer with $\operatorname{mesh} \operatorname{Sd}^r \mathcal{K}$ smaller than a Lebesgue number of the cover of $|\mathcal{K}|$ by the sets $f^{-1}(\operatorname{St} w)$.
 :::
 

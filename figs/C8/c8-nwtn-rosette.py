@@ -33,9 +33,9 @@ assert np.max(np.abs(EN + 0.33)) < 1e-9
 KEP = rk4(central(), [*X0, *V0], period(25 / 14), 4000)
 assert math.hypot(KEP[-1, 0] - 1, KEP[-1, 1]) < 1e-6
 
-ALT = ("Two panels. On the left a curve winds round a dot at the center many times between two circles, like the "
-       "petals of a rose; its loops never repeat, since the nearest point turns a little in each loop. On the right "
-       "the running Kepler ellipse, drawn once, closes on itself.")
+ALT = ("Two panels. On the left a curve winds about six times round a dot, which lies to the right of the middle of "
+       "each loop; its loops never repeat, since the nearest point turns a little in each loop. On the right the "
+       "running Kepler ellipse, drawn once, closes on itself.")
 
 
 @figure("c8-nwtn-rosette", size=(5.3, 2.5), panels=2, alt=ALT)

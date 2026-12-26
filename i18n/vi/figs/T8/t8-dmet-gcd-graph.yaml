@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dmet-gcd-graph.py in Vietnamese.
+alt:
+  t8-dmet-gcd-graph: "Một đồ thị với 28 điểm, mỗi điểm mang một số từ 2 đến 60, và 34 cạnh. Các số 4, 6, 8, 12, 15 và 60 có nhiều cạnh. 28 cạnh là nét liền, và 6 cạnh là nét đứt, chẳng hạn cạnh giữa 4 và 15: hai số của mỗi cạnh này không có ước chung."

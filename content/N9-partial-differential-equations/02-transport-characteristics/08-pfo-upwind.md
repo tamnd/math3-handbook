@@ -17,7 +17,7 @@ $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \q
 
 The Courant number is the distance that the wind covers in one time step, measured in cells of length $h$. For $0 \le \lambda \le 1$ the new value is a mean of two old values, with weights $1 - \lambda$ and $\lambda$. There is a geometric reason. The exact solution takes the value at $jh$ from the point $jh - b\tau = (j - \lambda)h$ of the old time. For $0 \le \lambda \le 1$ this point lies between the two grid points, and the scheme reads the value there by linear interpolation.
 
-::: theorem thm:pfo-upwind (Convergence of the upwind scheme)
+::: theorem thm:pfo-upwind (Convergence of the upwind scheme) {lean="none: this library has only the bounds of the computed values, not the error bound"}
 Let $b > 0$, $h > 0$ and $\tau > 0$ with $0 < \lambda \le 1$, where $\lambda = \frac{b\tau}{h}$. Let $g$ be a bounded function on $\mathbb{R}$.
 
 1. All computed values satisfy $\inf g \le U_j^k \le \sup g$.
@@ -38,9 +38,6 @@ Multiply by $1 - \lambda$ and $\lambda$ and add. The terms with $g'(z)$ cancel, 
 $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 \lambda (1 - \lambda) \big( \lambda + (1 - \lambda) \big) h^2 M = \tfrac12 \lambda (1 - \lambda) h^2 M . $$
 
 Step 3, the sum. The error $E_j^k = U_j^k - u_j^k$ satisfies the recursion of Step 1 with $r = \frac12 \lambda(1 - \lambda)h^2 M$, and $E_j^0 = 0$. By @eq:pfo-stability, $\sup_j |E_j^k| \le kr$. Since $k\lambda h = kb\tau = bt_k$, this is @eq:pfo-upwind-error. As $1 - \lambda \le 1$ and $h \le \tau + h$, the bound with $C$ follows.
-:::
-
-::: lean thm:pfo-upwind
 :::
 
 The proof has two parts that return in every convergence proof for a grid method. The scheme nearly holds for the exact solution (Step 2), and it does not enlarge errors (Step 1). The second part is the stability of the scheme, and it is where $\lambda \le 1$ was used.

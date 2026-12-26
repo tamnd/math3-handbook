@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-glim-dominating-vertex.py in Vietnamese.
+alt:
+  d7-glim-dominating-vertex: "Ba hình vẽ của cùng bảy điểm: a0 ở trên cùng, b1 đến b4 trong một hàng ở dưới a0, và a1 và a2 trong hàng thứ ba. Bên trái: chỉ có a0 màu đen, các điểm khác là các vòng tròn màu xám, và không có đường nối nào. Ở giữa: b1 đến b4 cũng màu đen và được nối với a0 bằng các đường màu đỏ. Bên phải: mọi điểm đều màu đen. Các đường màu đỏ nối a1 với b1, b2 và b3, và nối a2 với b3 và b4, còn các đường từ a0 có màu xám."

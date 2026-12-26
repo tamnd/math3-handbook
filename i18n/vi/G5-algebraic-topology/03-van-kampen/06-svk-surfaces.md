@@ -1,7 +1,7 @@
 ---
 title: "Mặt và nút"
 source: content/G5-algebraic-topology/03-van-kampen/06-svk-surfaces.md
-source_hash: "7d72667f"
+source_hash: "2012a31d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một đa giác có một từ trên biên được dán như trong G1 (@fig:spq
 Bốn đa giác với các từ của chúng, đọc ngược chiều kim đồng hồ từ đỉnh được đánh dấu. (a) Xuyến, $a b a^{-1} b^{-1}$. (b) Mặt phẳng xạ ảnh, đĩa với $a a$: mỗi điểm biên được dán vào điểm đối diện. (c) Chai Klein, $a b a b^{-1}$. (d) Mặt giống $2$, hình bát giác với $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$. Trong mỗi đa giác, mọi đỉnh được dán vào một điểm.
 :::
 
-::: proposition prop:svk-surfaces (Nhóm của các mặt)
+::: proposition prop:svk-surfaces (Nhóm của các mặt) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Các đa giác sau dán mọi đỉnh của chúng vào một điểm, và các không gian đã dán có các nhóm được chỉ ra.
 
 1. Xuyến $T^2$, hình vuông với $a b a^{-1} b^{-1}$: $\langle a, b \mid a b a^{-1} b^{-1} \rangle \cong \mathbb{Z}^2$.
@@ -46,7 +46,7 @@ Chứng minh của @lem:svk-polygon vẫn đúng khi thay bó đường tròn b�
 
 Các nhóm của @prop:svk-surfaces được cho bởi các phép trình bày, và nói chung việc quyết định hai phép trình bày có cho cùng một nhóm hay không là khó. Abel hóa của chúng thì dễ so sánh. Với một từ $r$ và một chữ cái $s$, tổng số mũ $e_s(r)$ là tổng các số mũ của $s$ trong $r$. Vậy $e_a(a b a b^{-1}) = 2$ và $e_b(a b a b^{-1}) = 0$.
 
-::: lemma lem:svk-abelianize (Abel hóa của một phép trình bày)
+::: lemma lem:svk-abelianize (Abel hóa của một phép trình bày) {lean="none: Mathlib có nhóm được trình bày và Abel hóa, nhưng không có Abel hóa của một phép trình bày"}
 Cho $G = \langle S \mid R \rangle$. Khi đó abel hóa $G / G'$ đẳng cấu với $\mathbb{Z}^S / L$, trong đó $L$ là nhóm con sinh bởi các vectơ $(e_s(r))_{s \in S}$ với $r \in R$.
 :::
 
@@ -66,7 +66,7 @@ Với $S$ và $R$ hữu hạn, hãy viết các tổng số mũ thành một ma 
 
 Hàm `Abelianize` trong `examples/G5/freegroup/freegroup.go` đi theo thuật toán này. Nó nhận các phần tử quan hệ dưới dạng chuỗi, với một chữ thường cho một phần tử sinh và chữ hoa tương ứng cho nghịch đảo của nó, nên `abaB` là $a b a b^{-1}$. Các phép thử của nó kiểm tra bốn nhóm của hệ quả tiếp theo. Chai Klein cho hạng $1$ và phần xoắn $2$, xuyến cho hạng $2$, mặt giống $2$ cho hạng $4$, và nhóm $\langle x, y \mid x^2 y^{-3} \rangle$ cho hạng $1$.
 
-::: corollary cor:svk-abelianization-distinguishes (Các mặt khác nhau)
+::: corollary cor:svk-abelianization-distinguishes (Các mặt khác nhau) {lean="none: chứng minh cần nhóm của các mặt, mà thư viện này chưa phát biểu"}
 Các nhóm của $S^2$, $M_g$ và $N_h$ có abel hóa lần lượt là
 $$ 0, \qquad \mathbb{Z}^{2g}, \qquad \mathbb{Z}^{h-1} \oplus \mathbb{Z}/2 . $$
 Vậy không có hai không gian nào trong số $S^2$, $M_g$ với $g \ge 1$ và $N_h$ với $h \ge 1$ có cùng kiểu đồng luân, và không có hai không gian nào đồng phôi. Đặc biệt, $T^2$, $\mathbb{R}P^2$, $K$ và $S^2$ khác nhau.
@@ -90,7 +90,7 @@ là một phép đồng phôi từ $S^3 \setminus \{ p_\infty \}$ lên $\mathbb{
 
 Bỏ đi một điểm không làm thay đổi nhóm của các phần bù này. Cho $O$ là một tập con mở liên thông đường của $S^3$ và $p \in O$. Một quả cầu mở nhỏ $B$ quanh $p$ trong $O$ đồng phôi với một quả cầu mở trong $\mathbb{R}^3$. Vậy $B \setminus \{ p \}$ liên thông đường, có kiểu đồng luân của $S^2$ và đơn liên (@prop:htpy-punctured-space, @prop:fgrp-sphere). Tập $O \setminus \{ p \}$ cũng liên thông đường. Lấy một đường trong $O$ giữa hai điểm của $O \setminus \{ p \}$. Các thời điểm mà nó gặp $p$ tạo thành một tập compact, được phủ bởi hữu hạn thành phần của nghịch ảnh của $B$. Trong mỗi thành phần như thế, lấy một khoảng đóng chứa các thời điểm này và có các đầu mút được ánh xạ vào $B \setminus \{ p \}$. Trên khoảng ấy, thay đường bằng một đường trong $B \setminus \{ p \}$ có cùng các đầu mút. Giờ hãy áp dụng @thm:svk-van-kampen cho $O \setminus \{ p \}$ và $B$, với điểm gốc trong $B \setminus \{ p \}$. Cả $\pi_1(B)$ lẫn $\pi_1(B \setminus \{ p \})$ đều tầm thường, nên $\pi_1(O \setminus \{ p \}) \cong \pi_1(O)$.
 
-::: proposition prop:svk-circle-complement (Phần bù của một đường tròn)
+::: proposition prop:svk-circle-complement (Phần bù của một đường tròn) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Phần bù của một đường tròn trong $\mathbb{R}^3$ có nhóm $\mathbb{Z}$.
 :::
 
@@ -100,7 +100,7 @@ Một phép đồng dạng của $\mathbb{R}^3$ đưa đường tròn về $\sig
 
 Một phần tử sinh là một vòng nhỏ đi một lần quanh đường tròn, như một chiếc nhẫn trên ngón tay. @exr:svk-two-lines bỏ đi hai đường thẳng thay cho một đường tròn. Giờ cho $k$ là đường cong $\theta \mapsto (e^{2 i \theta}, e^{3 i \theta}) / \sqrt{2}$ trên $T$. Ảnh $\sigma(k)$ của nó trong $\mathbb{R}^3$ là nút ba lá của @fig:svk-trefoil.
 
-::: proposition prop:svk-trefoil (Nhóm của nút ba lá)
+::: proposition prop:svk-trefoil (Nhóm của nút ba lá) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Phần bù của nút ba lá $k$ trong $S^3$, và phần bù của $\sigma(k)$ trong $\mathbb{R}^3$, có nhóm $\langle x, y \mid x^2 = y^3 \rangle$.
 :::
 

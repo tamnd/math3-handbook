@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.37pt" height="158.73pt" viewBox="0 0 178.37 158.73">
 <!-- figure a7-intx-counterexample from figs/A7/a7-intx-counterexample.py, function counterexample; fig:intx-counterexample -->
-<metadata id="m3-figure">{"name": "a7-intx-counterexample", "source": "figs/A7/a7-intx-counterexample.py", "function": "counterexample", "labels": ["fig:intx-counterexample"], "sha256": "d94aa90df286ecef9933ab969f28b2634df531b8a4e548b60c4dd26efcfb0ffe", "alt": "A square piece of the plane. The vertical lines x = 0 and x = 1 are drawn in accent colour, with short double arrows between them to show the gluing. The origin is a filled dot labeled q = (x, y), and (1, 0) is a filled dot. A muted line x + y = 1 runs through (1, 0) and (0, 1) and misses the origin."}</metadata>
+<metadata id="m3-figure">{"name": "a7-intx-counterexample", "source": "figs/A7/a7-intx-counterexample.py", "function": "counterexample", "labels": ["fig:intx-counterexample"], "sha256": "cdf622887a328f3288c8ff0467a28dee460087d6ff3474663cf84dc01663380f", "alt": "A square piece of the plane. The vertical lines x = 0 and x = 1 are drawn in accent colour, with short double arrows between them to show the gluing. The origin is a filled dot labeled q = (x, y), and (1, 0) is a filled dot. A black line x + y = 1 runs through (1, 0) and (0, 1) and misses the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -53,10 +53,11 @@ def profile(a, c):
     return [(a * math.cosh(z / a), z) for z in np.linspace(-c, c, 81)]
 
 
-ALT = ("Two panels. Left: a waisted tube around a vertical axis, the catenoid, with vertical and horizontal curves on "
-       "it. Right: a plane with a vertical axis and dots for two rings at distance 1 from it. For the lowest pair of "
-       "rings two curves join the dots, one bending a little toward the axis and one bending close to it. A dashed "
-       "curve joins a higher pair of rings, and the highest pair has no curve.")
+ALT = ("Two panels. Left: a waisted tube around a vertical axis, the catenoid, with vertical and horizontal curves "
+       "on it. Right: a plane with a vertical axis and dots at distance 1 from it for three pairs of rings, one ring "
+       "of each pair above the horizontal axis and one below. For the closest pair, at heights 0.5 and -0.5, two "
+       "curves join the dots, one bending a little toward the axis and one bending close to it. A dashed curve joins "
+       "the next pair, at heights c* and -c*, and the pair farthest apart, at 0.9 and -0.9, has no curve.")
 
 
 @figure("g3-msf-catenoid", size=(FULL, 2.3), panels=2, share=False, ratios=(1, 1.2), view=(-60, 15), alt=ALT)
@@ -71,14 +72,14 @@ def catenoid(a, b):
             m = (p + q) / 2
             n = np.array([m[0], m[1], -math.sinh(m[2]) * math.cosh(m[2])])
             if n @ eye > 0:
-                s.curve([p, q], color="ink", width=0.5, bias=0.02)
+                s.curve([p, q], color="ink", width=0.5, bias=0.12)
 
     for k in range(8):
         u = k * math.pi / 4
         front([cat(u, v) for v in np.linspace(-1.2, 1.2, 41)])
     for v in (-1.2, -0.6, 0, 0.6, 1.2):
         front([cat(u, v) for u in np.linspace(0, 2 * math.pi, 97)])
-    s.curve([cat(u, 1.2) for u in np.linspace(0, 2 * math.pi, 97)], color="ink", width=0.5, bias=0.02)
+    s.curve([cat(u, 1.2) for u in np.linspace(0, 2 * math.pi, 97)], color="ink", width=0.5, bias=0.12)
     s.draw()
     b.aspect = "equal"
     b.axes(0, 1.35, -1.05, 1.05, xlabel="r", ylabel="z", xticks=[1], yticks=[-0.9, -0.5, 0.5, 0.9],

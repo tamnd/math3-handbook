@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The large sieve inequality bounds $\sum_r |S(\alpha_r)|^2$ by $(N + \frac1\delta) \sum |a_n|^2$ for points with the distance $\delta$ (@thm:anls-additive). For all fractions with denominators up to $Q$ the constant is $N + Q^2$ (@cor:anls-farey).
+- The large sieve inequality bounds $\sum_r |S(\alpha_r)|^2$ by $(N + \frac1\delta) \sum |a_n|^2$ for points with distances of at least $\delta$ (@thm:anls-additive). For all fractions with denominators up to $Q$ the constant is $N + Q^2$ (@cor:anls-farey).
 - A bound for a matrix is a bound for its transpose (@lem:anls-duality). The proof uses this and the generalized Hilbert inequality (@thm:anls-hilbert).
 - A set that misses $\nu(p)$ classes modulo $p$ has large sums at fractions. This gives the sieve (@thm:anls-sieve), the factor 2 for primes in an interval or a class (@thm:anls-brun-titchmarsh) and Brun's order for twin primes (@cor:anls-twin).
 - Gauss sums move the inequality to the primitive characters (@thm:anls-multiplicative). A maximum over $mn \le u$ costs one logarithm (@thm:anls-bilinear).

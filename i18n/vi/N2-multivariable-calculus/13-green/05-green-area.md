@@ -1,23 +1,20 @@
 ---
 title: Diện tích bằng một tích phân đường
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "abec0b9b"
+source_hash: "bfd26f20"
 translator: agent
 reviewed_by: ""
 ---
 
 Nếu rot vô hướng của một trường bằng 1, định lý Green biến tích phân kép thành diện tích của miền. Ba trường có tính chất này cho ba công thức tính diện tích.
 
-::: proposition prop:area-line-integral (Diện tích là một tích phân đường)
+::: proposition prop:area-line-integral (Diện tích là một tích phân đường) {lean="none: thư viện này chỉ có trường hợp hình chữ nhật, chưa có trường hợp miền tổng quát"}
 Cho $D$ là một miền mà định lý Green đúng với nó, như trong @thm:green-general. Khi đó
 $$ \operatorname{area}(D) = \int_{\partial D} x \, dy = -\int_{\partial D} y \, dx = \frac{1}{2} \int_{\partial D} x \, dy - y \, dx . $$ {#eq:green-area}
 :::
 
 ::: proof
 Các trường $(0, x)$, $(-y, 0)$ và $\tfrac{1}{2}(-y, x)$ thuộc lớp $C^1$ trên $\mathbb{R}^2$, và mỗi trường có rot vô hướng bằng 1. Theo định lý Green, mỗi tích phân đường bằng $\iint_D 1 \, dA = \operatorname{area}(D)$.
-:::
-
-::: lean prop:area-line-integral
 :::
 
 ::: example ex:green-ellipse-area (Diện tích của một elip)

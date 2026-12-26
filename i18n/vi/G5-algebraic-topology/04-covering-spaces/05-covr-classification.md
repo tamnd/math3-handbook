@@ -1,7 +1,7 @@
 ---
 title: "Phủ phổ dụng và sự phân loại"
 source: content/G5-algebraic-topology/04-covering-spaces/05-covr-classification.md
-source_hash: "ad788ede"
+source_hash: "09e15417"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một không gian $X$ là **nửa địa phương đơn liên** khi mỗi điể
 
 Các vòng không cần đồng luân không trong $U$. Một không gian đơn liên, một đa tạp và một đồ thị là nửa địa phương đơn liên.
 
-::: lemma lem:covr-slsc-necessary (Một phủ đơn liên cần điều kiện này)
+::: lemma lem:covr-slsc-necessary (Một phủ đơn liên cần điều kiện này) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ liên thông. Nếu $X$ có một không gian phủ đơn liên, thì $X$ là nửa địa phương đơn liên.
 :::
 
@@ -24,7 +24,7 @@ Cho $X$ liên thông. Nếu $X$ có một không gian phủ đơn liên, thì $X
 Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ với $\tilde{X}$ đơn liên, và cho $x \in X$. Cho $U$ là một lân cận được phủ đều của $x$, và cho $V$ là một lá trên $U$. Thớ trên $x$ khác rỗng, theo @lem:covr-sheets-constant, nên $V$ chứa một điểm $\tilde{x}$ nằm trên $x$. Cho $f$ là một vòng trong $U$ tại $x$. Khi đó $(p|_V)^{-1} \circ f$ là một vòng trong $\tilde{X}$ tại $\tilde{x}$. Nó đồng luân không, bởi một đồng luân $F$ rel $\partial I$ tới vòng hằng, vì $\tilde{X}$ đơn liên. Khi đó $p \circ F$ là một đồng luân rel $\partial I$ từ $f$ tới vòng hằng tại $x$.
 :::
 
-::: proposition prop:covr-hawaiian (Bông tai Hawaii)
+::: proposition prop:covr-hawaiian (Bông tai Hawaii) {lean="none: Mathlib không có bông tai Hawaii"}
 Với $n \ge 1$, cho $C_n \subseteq \mathbb{R}^2$ là đường tròn bán kính $1/n$ với tâm $(1/n, 0)$, và cho $W = \bigcup_{n \ge 1} C_n$, với tôpô con của $\mathbb{R}^2$. Khi đó $W$ liên thông đường và liên thông đường địa phương, nhưng không nửa địa phương đơn liên. Vậy $W$ không có không gian phủ đơn liên nào.
 :::
 
@@ -38,7 +38,7 @@ Mỗi lân cận $U$ của $0$ chứa một đĩa quanh $0$ với một bán kí
 
 ## Phủ phổ dụng
 
-::: theorem thm:covr-universal (Phủ phổ dụng)
+::: theorem thm:covr-universal (Phủ phổ dụng) {lean="none: Mathlib không có phủ phổ dụng"}
 Cho $X$ liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên, và cho $x_0 \in X$. Khi đó $X$ có một không gian phủ đơn liên $p \colon \tilde{X} \to X$. Một không gian phủ đơn liên của $X$ là duy nhất sai khác một đẳng cấu, và nó phủ mỗi không gian phủ liên thông đường của $X$.
 :::
 
@@ -70,7 +70,7 @@ Không gian phủ của định lý là **phủ phổ dụng** của $X$. Với 
 
 ## Sự phân loại
 
-::: theorem thm:covr-classification (Phân loại các không gian phủ)
+::: theorem thm:covr-classification (Phân loại các không gian phủ) {lean="none: Mathlib không có phân loại các không gian phủ"}
 Cho $X$ liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên, và cho $x_0 \in X$.
 
 1. Với mỗi nhóm con $H$ của $\pi_1(X, x_0)$ có một ánh xạ phủ $p_H \colon (X_H, \tilde{x}_H) \to (X, x_0)$ với $X_H$ liên thông đường và $p_{H*} \pi_1(X_H, \tilde{x}_H) = H$.

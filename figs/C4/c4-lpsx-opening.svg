@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.33pt" height="183.35pt" viewBox="0 0 240.33 183.35">
 <!-- figure c4-lpsx-opening from figs/C4/c4-lpsx-opening.py, function opening; fig:lpsx-opening -->
-<metadata id="m3-figure">{"name": "c4-lpsx-opening", "source": "figs/C4/c4-lpsx-opening.py", "function": "opening", "labels": ["fig:lpsx-opening"], "sha256": "df72a5f03d37a5400c7f5d2b07634628353850c828332f029ce7bba192f3e39b", "alt": "The first quadrant with the tinted region of feasible diets, bounded below by three lines; its corners (0, 4), (1, 2), (3/2, 3/2) and (6, 0) are marked. Five parallel grey lines of slope -3/2 are the costs 5, 7, 10, 13 and 16. The line of cost 5 misses the region, and the accent line of cost 7 touches it only at the corner (1, 2). An arrow shows the direction in which the cost falls."}</metadata>
+<metadata id="m3-figure">{"name": "c4-lpsx-opening", "source": "figs/C4/c4-lpsx-opening.py", "function": "opening", "labels": ["fig:lpsx-opening"], "sha256": "882722beee340ae5b39204a580fc56656331ada0b3ee2d9173cb20264e8ca677", "alt": "The first quadrant with the tinted region of feasible diets, bounded below by three lines; its corners (0, 4), (1, 2), (3/2, 3/2) and (6, 0) are marked. Five parallel lines of slope -3/2, four of them grey, are the costs 5, 7, 10, 13 and 16. The line of cost 5 misses the region, and the accent line of cost 7 touches it only at the corner (1, 2). An arrow shows the direction in which the cost falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

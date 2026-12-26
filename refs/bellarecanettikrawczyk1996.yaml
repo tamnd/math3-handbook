@@ -1,0 +1,12 @@
+key: bellarecanettikrawczyk1996
+type: inproceedings
+authors: [Mihir Bellare, Ran Canetti, Hugo Krawczyk]
+title: Keying hash functions for message authentication
+booktitle: Advances in Cryptology, CRYPTO '96
+series: Lecture Notes in Computer Science 1109
+publisher: Springer
+year: 1996
+pages: 1-15
+doi: 10.1007/3-540-68697-5_1
+open: false
+note: Defines NMAC and HMAC, and proves NMAC unforgeable when the compression function is an unforgeable code and the keyed iterated hash resists collisions by adversaries who do not know the key.

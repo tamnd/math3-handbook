@@ -1,7 +1,7 @@
 ---
 title: "Thủ thuật Whitney"
 source: content/G9-differential-topology/09-h-cobordism-theorem/04-hcob-whitney.md
-source_hash: "ad8bfa2f"
+source_hash: "411e61b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ trong đó $S^2$ là xích đạo của $S^3$ ở nhân tử thứ hai, là mộ
 
 *Các điểm.* Một điểm của $M_a \cap N$ ứng với $\vartheta = 0$ và $m_a(\tau) = \frac{\pi}{2}$. Khi $a = 1$, phương trình này có các nghiệm $\tau = \frac{\pi}{2}$ và $\tau = \frac{\pi}{2} \pm u$ với $\sin 2u = u$, $u \approx 0.948$. Đạo hàm $m_1'(\tau) = 1 + 2\cos 2\tau$ bằng $-1$ tại điểm giữa và dương tại hai điểm kia. Vậy các dấu là $+$, $-$, $+$, với các định hướng thích hợp.
 
-*Đĩa.* Gọi $C$ là phần của $M_1$ có $\vartheta = 0$ và $\frac{\pi}{2} \leq \tau \leq \frac{\pi}{2} + u$. Nó nối điểm có dấu $-$ với một điểm có dấu $+$. Gọi $C' \subset N$ là cung có cùng các tọa độ thứ hai. Các điểm $((0, b), (0, \tau))$ với $m_1(\tau) \leq b \leq \frac{\pi}{2}$ tạo thành một đĩa $D$ giữa $C$ và $C'$. Tọa độ thứ hai cho thấy $D$ chỉ gặp $M_1$ tại các điểm của $C$, và tọa độ thứ nhất cho thấy $D$ chỉ gặp $N$ tại các điểm của $C'$. Vậy $D$ là một đĩa Whitney. Phần bù của $N$ là $\mathbb{R}^2 \times S^3$, sai khác một vi phôi, và nó đơn liên. Đây là điều kiện 2 của @thm:hcob-whitney-trick với $r = 2$ và $s = 3$.
+*Đĩa.* Gọi $C$ là phần của $M_1$ có $\vartheta = 0$ và $\frac{\pi}{2} \leq \tau \leq \frac{\pi}{2} + u$. Nó nối điểm có dấu $-$ với một điểm có dấu $+$. Gọi $C' \subset N$ là cung có cùng các tọa độ thứ hai. Các điểm $((0, b), (0, \tau))$ với $\frac{\pi}{2} \leq \tau \leq \frac{\pi}{2} + u$ và $m_1(\tau) \leq b \leq \frac{\pi}{2}$ tạo thành một đĩa $D$ giữa $C$ và $C'$. Tọa độ thứ hai cho thấy $D$ chỉ gặp $M_1$ tại các điểm của $C$, và tọa độ thứ nhất cho thấy $D$ chỉ gặp $N$ tại các điểm của $C'$. Vậy $D$ là một đĩa Whitney. Phần bù của $N$ là $\mathbb{R}^2 \times S^3$, sai khác một vi phôi, và nó đơn liên. Đây là điều kiện 2 của @thm:hcob-whitney-trick với $r = 2$ và $s = 3$.
 
 *Phép đẳng luân.* Ở đây ta cũng thấy ngay một phép đẳng luân: hãy cho $a$ đi từ $1$ đến $0$. Khi $a < \frac12$, hàm $m_a$ tăng, và $M_a$ gặp $N$ tại một điểm. Tại $a = \frac12$, ba điểm nhập vào nhau.
 :::

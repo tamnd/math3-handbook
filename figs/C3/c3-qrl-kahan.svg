@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="165.17pt" viewBox="0 0 294.45 165.17">
 <!-- figure c3-qrl-kahan from figs/C3/c3-qrl-kahan.py, function kahan_fig; fig:qrl-kahan -->
-<metadata id="m3-figure">{"name": "c3-qrl-kahan", "source": "figs/C3/c3-qrl-kahan.py", "function": "kahan_fig", "labels": ["fig:qrl-kahan"], "sha256": "c40a71bce8174de2c8da54d5d5ef107817d79819faca9a4642fa9a870059a809", "alt": "A plot against the index i from 1 to 50 of two sequences on a scale of powers of ten from 10 to the -9 to 10. The black dots |r_ii| = s to the i - 1 fall on a straight line from 1 at i = 1 to about 3 times 10 to the -2 at i = 50. The accent dots sigma_i lie on or a little above the black ones from 4 down to 4 times 10 to the -2 at i = 49, and the last one drops to 1.6 times 10 to the -8."}</metadata>
+<metadata id="m3-figure">{"name": "c3-qrl-kahan", "source": "figs/C3/c3-qrl-kahan.py", "function": "kahan_fig", "labels": ["fig:qrl-kahan"], "sha256": "3f6e114ee85b0ddef69eaa8122508f8e22f193c243b339b8454cbcfa0df76fe8", "alt": "A plot against the index i from 1 to 50 of two sequences on a scale of powers of ten from 10 to the -9 to 10. The black dots |r_ii| = s to the i - 1 fall on a straight line from 1 at i = 1 to about 3 times 10 to the -2 at i = 50. The accent dots sigma_i lie on or a little above the black ones after the first, which is 6.1, down to 4 times 10 to the -2 at i = 49, and the last one drops to 1.6 times 10 to the -8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

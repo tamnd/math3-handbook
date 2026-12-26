@@ -34,7 +34,7 @@ N6 Measure builds the Lebesgue integral, and it is written. Eleven of its sectio
 
 ## Further on
 
-Some books need this book through P2 or P3. D4 Probabilistic Method is written. It proves that an object exists by choosing one at random. It uses the first and second moments of Chapter 4, the lemmas of Borel and Cantelli of Section 2.5 and the bounds of Section 10.3. It needs D3 Graph Theory and P3. C5 Data Analysis is written, and it needs P2. P4 Stochastic Processes will continue Chapter 12 after P3, up to Donsker's theorem, which says that a rescaled random walk converges in law to Brownian motion.
+Some books need this book through P2 or P3. D4 Probabilistic Method is written. It proves that an object exists by choosing one at random. It uses the first and second moments of Chapter 4, the lemmas of Borel and Cantelli of Section 2.5 and the bounds of Section 10.3. It needs D3 Graph Theory and P3. C5 Data Analysis is written, and it needs P2. P4 Stochastic Processes is written. It continues Chapter 12 after P3, up to Donsker's theorem, which says that a rescaled random walk converges in law to Brownian motion.
 
 ## Books
 

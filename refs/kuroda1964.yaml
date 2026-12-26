@@ -1,0 +1,12 @@
+key: kuroda1964
+type: article
+authors: [S.-Y. Kuroda]
+title: "Classes of languages and linear-bounded automata"
+venue: "Information and Control"
+volume: "7"
+number: "2"
+pages: 207-223
+year: 1964
+doi: 10.1016/S0019-9958(64)90120-2
+open: false
+note: Proves that the context-sensitive languages are the sets that nondeterministic machines decide in linear space, and asks if these sets are closed under complement.

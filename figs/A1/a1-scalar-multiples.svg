@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.04pt" height="222.65pt" viewBox="0 0 336.04 222.65">
 <!-- figure a1-scalar-multiples from figs/A1/a1-scalar-multiples.py; fig:scalar-multiples -->
-<metadata id="m3-figure">{"name": "a1-scalar-multiples", "source": "figs/A1/a1-scalar-multiples.py", "function": "", "labels": ["fig:scalar-multiples"], "sha256": "07a98c923fd32ee498bf1e85a5ca27183de0c43e07e2e63b40ceb12c61101253"}</metadata>
+<metadata id="m3-figure">{"name": "a1-scalar-multiples", "source": "figs/A1/a1-scalar-multiples.py", "function": "", "labels": ["fig:scalar-multiples"], "sha256": "07a98c923fd32ee498bf1e85a5ca27183de0c43e07e2e63b40ceb12c61101253", "alt": "A line through the origin with dots at -2v, -v, 0, one half v, v, 2v and five halves v. The arrow v goes up to the right to (2, 1), the longer multiples go on in the same direction, and the negative ones point down to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

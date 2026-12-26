@@ -1,7 +1,7 @@
 ---
 title: "Các điểm ở xa gốc tọa độ"
 source: content/P8-high-dimensional-probability/02-random-vectors/01-rvd-opening.md
-source_hash: "2c2688cc"
+source_hash: "39e9d674"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Mật độ của $g$ lớn nhất tại gốc tọa độ, nhưng thể tích c
 Gọi $B$ là hình cầu đơn vị của $\mathbb{R}^n$. Hình cầu bán kính $1 - \frac1n$ có thể tích $(1 - \frac1n)^n \, m(B)$. Vậy lớp vỏ có bề dày $\frac1n$ ở sát biên chiếm phần $1 - (1 - \frac1n)^n$ của thể tích, và phần này tiến tới $1 - \frac1e = 0.632$. Với $n = 1000$, một lớp có bề dày $0.001$ chứa $63.2$ phần trăm của hình cầu.
 :::
 
-Để xét góc giữa hai vectơ Gauss độc lập $g$ và $h$, hãy cố định $h$. Tích $\langle g, h \rangle$ là một tổng các biến chuẩn độc lập và có phương sai $\lvert h \rvert^2$, nên tích này có cỡ $\lvert h \rvert$. Côsin của góc là tích này chia cho $\lvert g \rvert \lvert h \rvert$, nên có cỡ $1/\sqrt n$. Với $n = 1000$, cỡ này là $0.032$, và góc bằng $90$ độ với độ lệch chuẩn $1.8$ độ. Mục tiếp theo thay phân phối chuẩn bằng một phân phối bất kỳ có các tọa độ dưới Gauss độc lập.
+Để xét góc giữa hai vectơ Gauss độc lập $g$ và $h$, hãy cố định $h$. Tích $\langle g, h \rangle$ là một tổng các biến chuẩn độc lập, và tổng này có phương sai $\lvert h \rvert^2$, nên tích này có cỡ $\lvert h \rvert$. Côsin của góc là tích này chia cho $\lvert g \rvert \lvert h \rvert$, nên có cỡ $1/\sqrt n$. Với $n = 1000$, cỡ này là $0.032$, và góc bằng $90$ độ với độ lệch chuẩn $1.8$ độ. Mục tiếp theo thay phân phối chuẩn bằng một phân phối bất kỳ có các tọa độ dưới Gauss độc lập.
 
 ::: check chk:rvd-opening
 1. Với bề dày $t$ nào thì lớp vỏ $1 - t < \lvert x \rvert \le 1$ chứa một nửa thể tích của hình cầu đơn vị trong số chiều $1000$?

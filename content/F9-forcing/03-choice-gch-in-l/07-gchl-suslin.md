@@ -32,7 +32,7 @@ A **tree in set theory** is a partially ordered set $(T, <_T)$ such that for eac
 A part of a tree. The nodes of the level $T_2$ are in one row. The thick path is a part of a branch. The three marked nodes form an antichain: no one of them is above another one. They are on different levels.
 :::
 
-In a graph a tree has no such order, and in this chapter "tree" always has the meaning of the definition. Each level is an antichain, since comparable nodes have different heights. So the levels of a Suslin tree are countable, and each Suslin tree is an Aronszajn tree (@exr:gchl-suslin-is-aronszajn).
+In a graph a tree has no such order, and in this chapter "tree" always has the meaning of the definition. Each level is an antichain, since different comparable nodes have different heights. So the levels of a Suslin tree are countable, and each Suslin tree is an Aronszajn tree (@exr:gchl-suslin-is-aronszajn).
 
 For height $\omega$ nothing of this kind exists. [[konig-lemma|König's lemma]] says that a tree of height $\omega$ with finite levels has a cofinal branch (@exr:gchl-konig). One would expect the same for height $\omega_1$ with countable levels. This is false in ZFC.
 

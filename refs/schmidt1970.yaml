@@ -1,0 +1,12 @@
+key: schmidt1970
+type: article
+authors: [Wolfgang M. Schmidt]
+last_names: [Schmidt]
+title: Simultaneous approximation to algebraic numbers by rationals
+journal: Acta Mathematica
+volume: 125
+year: 1970
+pages: 189-201
+doi: 10.1007/BF02392334
+open: false
+note: Schmidt proves that for real algebraic numbers 1, alpha_1, ..., alpha_n linearly independent over the rationals there are only finitely many q with q^{1+1/n+delta} times the largest distance of q alpha_i to an integer below 1. It is the first case of the subspace theorem beyond Roth's theorem.

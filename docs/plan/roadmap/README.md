@@ -81,7 +81,7 @@ level: graduate              # elementary | middle | high | undergraduate | grad
 year:                        # undergraduate only: 1 to 4, the usual year of study
 grades:                      # school levels only: the school years covered, 1 to 12, as [3, 4]
 prereqs: [G7, F6]            # direct prerequisites only
-pages: 500                   # the budget (D14)
+pages: 502                   # the budget (D14)
 msc: [14A, 14F]              # MSC2020 classes that the volume covers
 status: planned              # planned | writing | review | released | redirect | withdrawn
 ```
@@ -107,6 +107,7 @@ status: planned              # planned | writing | review | released | redirect 
 4. **Research covers every branch.** Each MSC2020 class from 03 to 94 (coverage.md) is covered by at least one research volume and at least one graduate volume. A new branch of research is added as a new research volume on its shelf, or on X if it joins two shelves.
 5. **Research stays current.** Each research volume has a field `state: YYYY-MM` when its plan is written: the month when its survey of the literature was closed. The yearly review updates the "Recent research" of each research volume, and a volume whose state is older than three years gets an issue.
 6. **One pull request.** A change to the map changes the shelf file, `volumes.md` (by the script), and the paths and coverage that it touches, in one pull request with the label `roadmap`.
+7. **One budget, one list of prerequisites.** When a volume has a folder in `content/`, the `budget` and the `prerequisites` of its `volume.yaml` and the `pages` and the `prereqs` of its shelf file are the same. A change of one changes the other in the same pull request, with the sums that rest on it. `scripts/roadmap_paths.py` of math3-agent reports a difference. Both lists name only the direct prerequisites.
 
 ## The checks
 

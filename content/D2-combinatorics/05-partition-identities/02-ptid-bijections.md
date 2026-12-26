@@ -76,7 +76,7 @@ into odd parts. The map $S$ sends $\lambda$ to $d_1, d_2$ followed by $S(\lambda
 
 Call a run of a partition into distinct parts a maximal block of consecutive integers among its parts. The image $9 + 6 + 4 + 2 + 1$ has the four runs $9$, $6$, $4$ and $2 + 1$, and the partition $7 + 5 + 5 + 3 + 1 + 1$ has four different parts $7, 5, 3, 1$. This is no accident.
 
-::: theorem thm:ptid-sylvester (Sylvester's bijection)
+::: theorem thm:ptid-sylvester (Sylvester's bijection) {lean="none: this library has only the equality of the two counts, not the bijection of Sylvester"}
 The map $S$ is a bijection from the partitions of $n$ into odd parts to the partitions of $n$ into distinct parts. The number of different parts of $\lambda$ equals the number of runs of $S(\lambda)$.
 :::
 
@@ -86,9 +86,6 @@ Each cell lies in exactly one angle, so $S(\lambda)$ is a partition of $n$. We s
 Next, $S$ is injective. If $S(\lambda)$ has one part $d_1$, then $\lambda = 1 + \dots + 1$ with $d_1$ parts. Otherwise $(d_3, d_4, \dots) = S(\lambda^-)$ determines $\lambda^-$, by induction. Then $m_1 = d_2 - (\ell_3 - 1)$, where $\ell_3 - 1$ is the number of parts of $\lambda^-$, and $\lambda$ has $d_1 - d_2 - 1 = \ell - \ell_3$ parts equal to 1. These numbers determine $\lambda$. By @thm:odd-equals-distinct, the two classes are finite sets of the same size, so the injective map $S$ is a bijection.
 
 For the runs, note that $d_1 - d_2 - 1$ is the number of parts 1 of $\lambda$, and $d_2 - d_3 - 1 = m_1 - m_2 = (\lambda_1 - \lambda_2)/2$. So there is a gap after $d_1$ exactly when 1 is a part, and a gap after $d_2$ exactly when $\lambda_1 > \lambda_2$. The number of runs is 1 plus the number of gaps. By induction, the number of runs of $S(\lambda^-)$ is the number of different parts of $\lambda^-$, and $\lambda^-$ has the different parts of $\lambda_2, \dots, \lambda_{\ell_3}$ less 2. Adding the two gaps counts the part 1 and the part $\lambda_1$ when it differs from $\lambda_2$. The cases with $\ell_3 \le 1$ have at most two parts in the image and follow in the same way.
-:::
-
-::: lean thm:ptid-sylvester
 :::
 
 The proof of injectivity used the count of @thm:odd-equals-distinct to get a bijection. @exr:ptid-sylvester-bijection builds the inverse map directly, so the theorem gives a second proof of that count. The function `Sylvester` follows the recursive description:

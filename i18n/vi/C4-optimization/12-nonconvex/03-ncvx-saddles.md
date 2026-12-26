@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện bậc hai và điểm yên ngựa"
 source: content/C4-optimization/12-nonconvex/03-ncvx-saddles.md
-source_hash: "804957f6"
+source_hash: "4402a594"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$. Một điểm $x
 $$ \lVert \nabla f(x) \rVert \le \varepsilon \qquad \text{and} \qquad \lambda_{\min} \big( \nabla^2 f(x) \big) \ge -\sqrt{\rho \varepsilon} . $$ {#eq:ncvx-eps-second-order}
 :::
 
+::: lean def:ncvx-second-order-stationary
+:::
+
 Hai dung sai co giãn như nhau: $\sqrt{\rho \varepsilon}$ có đơn vị của ma trận Hesse. Cách co giãn này đến từ phương pháp Newton với chính quy hóa bậc ba của Y. Nesterov và B. Polyak, phương pháp tìm ra những điểm như vậy [@nesterov2018, Section 4.1].
 
 ::: definition def:ncvx-strict-saddle (Điểm yên ngựa ngặt)
 Cho $f$ thuộc lớp $C^2$. Một điểm tới hạn $x$ của $f$ là một **điểm yên ngựa ngặt** nếu $\lambda_{\min}(\nabla^2 f(x)) < 0$.
+:::
+
+::: lean def:ncvx-strict-saddle
 :::
 
 Tại một điểm yên ngựa ngặt có một hướng $d$ với $d^{\mathsf T} \nabla^2 f(x) d < 0$, một hướng có độ cong âm, và $f$ giảm dọc theo hướng đó ở bậc hai. Vậy một điểm yên ngựa ngặt không phải là điểm cực tiểu địa phương. Mỗi điểm tới hạn của một hàm $C^2$ hoặc là một điểm dừng bậc hai, hoặc là một điểm yên ngựa ngặt. Vấn đề là một điểm dừng bậc hai không nhất thiết là điểm cực tiểu địa phương. Hàm $f(x, y) = x^2 + y^3$ có một điểm tới hạn duy nhất $0$, với ma trận Hesse $\operatorname{diag}(2, 0)$, là ma trận nửa xác định dương. Thế nhưng $f(0, y) = y^3 < 0$ với $y < 0$. @sec:ncvx-hard chỉ ra rằng nói chung không có phép kiểm tra hiệu quả nào quyết định được những trường hợp như vậy. Tính dừng bậc hai là mục tiêu mà các phương pháp có thể đạt tới.

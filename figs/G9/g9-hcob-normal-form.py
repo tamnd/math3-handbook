@@ -24,8 +24,9 @@ T = np.linspace(0, 2 * np.pi, 181)
 K = F(2.5 * np.cos(T), 0.5 * np.sin(T))
 assert 2 < K[:, 0].max() < 3 and np.abs(K[:, 1]).max() < 1
 
-ALT = ("Two panels with two round discs in a rectangle. In the first a wavy arc joins the nearest points of the two discs. In the "
-       "second the arc goes on to the centres of the discs, and a thin oval region K contains it.")
+ALT = ("Two panels with two round discs in a rectangle. In the first a wavy arc joins the nearest points of the two "
+       "discs. In the second the arc goes on to the centres of the discs, and a region K with a dashed edge, which "
+       "follows the arc from disc to disc, contains it.")
 
 
 def draw(ax, step):

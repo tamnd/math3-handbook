@@ -24,7 +24,7 @@ Two words give the same surface in three trivial cases. A cyclic shift of $w$ ch
 
 The gluing sorts the vertices of the polygons into classes. Each letter glues the two starts of its edges and the two ends. Let $V$ be the number of classes, $E$ the number of letters and $F$ the number of words. The number $\chi(w) = V - E + F$ is the *Euler characteristic* of the family. The torus square $a b a^{-1} b^{-1}$ has one class of vertices, so $\chi = 1 - 2 + 1 = 0$. The disc $a a$ of $\mathbb{R}P^2$ has $\chi = 1 - 1 + 1 = 1$. The square $a b a b$ of $\mathbb{R}P^2$ has two classes (@sec:svk-surfaces), so again $\chi = 2 - 2 + 1 = 1$.
 
-::: proposition prop:cw-word-surface (The surface of a word)
+::: proposition prop:cw-word-surface (The surface of a word) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $W$ be a family of words. Then $X_W$ is a compact Hausdorff space, and it is a finite CW complex with $V$ $0$-cells, $E$ $1$-cells and $F$ $2$-cells. Each point of $X_W$ has an open neighbourhood homeomorphic to an open disc. So $X_W$ is a closed manifold of dimension $2$, and a closed surface if $W$ has one word.
 :::
 
@@ -52,7 +52,7 @@ The standard surfaces of Chapter 3 now have words, which @fig:cw-surface-list in
 
 The surface of a word does not change when we cut its polygon along a diagonal and glue the pieces along another pair of edges. These two operations are the tools of the classification.
 
-::: lemma lem:cw-cut-paste (Cutting and pasting)
+::: lemma lem:cw-cut-paste (Cutting and pasting) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $W$ be a family of words, and let $A$, $B$, $X$, $Y$ stand for subwords.
 
 1. Pasting: if $W$ contains the two words $u X$ and $u^{-1} Y$ for a letter $u$, then replacing them by the one word $X Y$ gives a family $W'$ with $X_{W'} \cong X_W$.
@@ -70,7 +70,7 @@ In part 1 the letter $u$ must occur once with each exponent. If both words conta
 
 The first use of the lemma moves a twisted pair together.
 
-::: lemma lem:cw-twisted (Moving a twisted pair together)
+::: lemma lem:cw-twisted (Moving a twisted pair together) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 For a letter $x$ and subwords $A$ and $B$, with a new letter $y$,
 $$ X_{x A x B} \cong X_{y y A B^{-1}} . $$
 :::
@@ -87,13 +87,13 @@ The move of @lem:cw-twisted on the hexagon $x a b x b a$, with $A = a b$ and $B 
 
 ## The connected sum
 
-::: definition def:cw-connected-sum (Connected sum)
+::: definition def:cw-connected-sum (Connected sum) {lean="none: Mathlib has no connected sum of surfaces"}
 Let $S_1$ and $S_2$ be closed surfaces. Choose a closed disc $D_i \subseteq S_i$ that lies in the domain of a chart and is a closed disc in it. The **connected sum** $S_1 \# S_2$ is the union of $S_1 \setminus \operatorname{int} D_1$ and $S_2 \setminus \operatorname{int} D_2$, with the boundary circles of $D_1$ and $D_2$ glued by a homeomorphism.
 :::
 
 We state without proof that, up to homeomorphism, $S_1 \# S_2$ does not depend on the choice of the discs or of the homeomorphism [@massey1991, Chapter 1]. The proof needs the fact that two discs in a connected surface can be moved onto each other by a homeomorphism. The operation is commutative and associative, and $S \# S^2 \cong S$. Indeed, $S^2$ minus an open disc is a closed disc $D$, and the gluing homeomorphism $h \colon \partial D \to \partial D_1$ extends to the homeomorphism $t x \mapsto t h(x)$ of $D$ onto $D_1$, in polar coordinates.
 
-::: proposition prop:cw-sum-words (The connected sum of two words)
+::: proposition prop:cw-sum-words (The connected sum of two words) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $w_1$ and $w_2$ be words of polygons with no common letter. Then $X_{w_1} \# X_{w_2} \cong X_{w_1 w_2}$.
 :::
 
@@ -109,7 +109,7 @@ The connected sum of two tori. (a) Two squares $a b a^{-1} b^{-1}$ and $c d c^{-
 
 ## Two relations
 
-::: proposition prop:cw-klein-rp2 (The Klein bottle from two projective planes)
+::: proposition prop:cw-klein-rp2 (The Klein bottle from two projective planes) {lean="none: the statement uses the connected sum, which Mathlib does not have"}
 The Klein bottle is the connected sum of two projective planes: $K \cong \mathbb{R}P^2 \# \mathbb{R}P^2$.
 :::
 
@@ -125,7 +125,7 @@ The Klein bottle as two Möbius bands. (a) The square $a b a b^{-1}$ with the li
 
 @fig:cw-klein-cut shows the cut. The proposition also follows from words: $\mathbb{R}P^2 \# \mathbb{R}P^2 \cong X_{a a b b}$ by @prop:cw-sum-words, and $X_{a a b b} \cong K$ by @lem:cw-twisted. @exr:cw-klein-diagonal gives a third proof, with one diagonal cut.
 
-::: proposition prop:cw-three-crosscaps (A handle and a cross-cap)
+::: proposition prop:cw-three-crosscaps (A handle and a cross-cap) {lean="none: the statement uses the connected sum, which Mathlib does not have"}
 $T^2 \# \mathbb{R}P^2 \cong \mathbb{R}P^2 \# \mathbb{R}P^2 \# \mathbb{R}P^2$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.28pt" height="221pt" viewBox="0 0 230.28 221">
 <!-- figure a1-grid-of-combinations from figs/A1/a1-grid-of-combinations.py; fig:grid-of-combinations -->
-<metadata id="m3-figure">{"name": "a1-grid-of-combinations", "source": "figs/A1/a1-grid-of-combinations.py", "function": "", "labels": ["fig:grid-of-combinations"], "sha256": "e0cc7e6ac3e8e94603b4610e8b74e1f257b152d3dc00d7bc21037dc9321e3f89"}</metadata>
+<metadata id="m3-figure">{"name": "a1-grid-of-combinations", "source": "figs/A1/a1-grid-of-combinations.py", "function": "", "labels": ["fig:grid-of-combinations"], "sha256": "e0cc7e6ac3e8e94603b4610e8b74e1f257b152d3dc00d7bc21037dc9321e3f89", "alt": "Dots at the crossings of a slanted grid. From O a path of three arrows u and then two arrows v leads to the point (8, 9) = 3u + 2v, and a dashed line joins O to that point directly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

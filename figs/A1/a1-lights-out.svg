@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.49pt" height="102.87pt" viewBox="0 0 201.49 102.87">
 <!-- figure a1-lights-out from figs/A1/a1-lights-out.py; fig:lights-out -->
-<metadata id="m3-figure">{"name": "a1-lights-out", "source": "figs/A1/a1-lights-out.py", "function": "", "labels": ["fig:lights-out"], "sha256": "323455f1b9db94f38e44ab24126048c871e83f7ecbd706c20403b2f524e7b35a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-lights-out", "source": "figs/A1/a1-lights-out.py", "function": "", "labels": ["fig:lights-out"], "sha256": "323455f1b9db94f38e44ab24126048c871e83f7ecbd706c20403b2f524e7b35a", "alt": "Two boards of 5 by 5 squares with an arrow from (a) before to (b) after. The square in row 2, column 3 is marked in (a). In (b) this square and the one above it are lit, its left, right and lower neighbours are dark, and the other squares have not changed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

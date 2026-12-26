@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="90.12pt" viewBox="0 0 377.34 90.12">
 <!-- figure a8-chor-fourier from figs/A8/a8-chor-fourier.py, function fourier; fig:chor-fourier -->
-<metadata id="m3-figure">{"name": "a8-chor-fourier", "source": "figs/A8/a8-chor-fourier.py", "function": "fourier", "labels": ["fig:chor-fourier"], "sha256": "93098382a2bd51ab7653f6bb78bdfa27ebda3e83105ec4bc53ed2113c8699975", "alt": "Left: the six elements of S 3 as dots in two rows, 1, r, r squared above and s 1, s 2, s 3 below, with the dots for 1 and r filled and the others hollow. An arrow labeled hat leads right to three coefficients: hat f of 1 equals 2, hat f of sgn equals 2, and hat f of chi equals the matrix with rows 1, minus 1 and 1, 0. Below them stand the weights d equal to 1, 1 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "a8-chor-fourier", "source": "figs/A8/a8-chor-fourier.py", "function": "fourier", "labels": ["fig:chor-fourier"], "sha256": "85d8b631f51a3114fe8503188404fb492e0637923079ea43b6c094bdacbe4a7f", "alt": "Left: the six elements of S 3 as dots in two rows, 1, r, r squared above and s 1, s 2, s 3 below, with the dots for 1 and r filled and the others hollow. An arrow leads right to three coefficients: hat f of 1 equals 2, hat f of sgn equals 2, and hat f of chi equals the matrix with rows 1, minus 1 and 1, 0. Below them stand the weights d equal to 1, 1 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

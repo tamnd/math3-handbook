@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="116.23pt" viewBox="0 0 377.86 116.23">
 <!-- figure a10-dcat-perfect from figs/A10/a10-dcat-perfect.py, function perfect; fig:dcat-perfect -->
-<metadata id="m3-figure">{"name": "a10-dcat-perfect", "source": "figs/A10/a10-dcat-perfect.py", "function": "perfect", "labels": ["fig:dcat-perfect"], "sha256": "b41b67fded9e117ee5547e9c1e510a544f62b58ec2b421c42c6b1c18099e7448", "alt": "Three nested rounded rectangles. The inner one, colored, has the name perfect and the examples Z, Z/6 shifted by 1, and the complex Z to Z with the map 2. The middle one has the name D b of Ab and the examples Q, Q/Z, and an infinite direct sum of copies of Z. The outer one has the name D of Ab and the examples: the direct sum of Z/2 shifted by n for all n at least 0, and the product of the Q shifted by minus n."}</metadata>
+<metadata id="m3-figure">{"name": "a10-dcat-perfect", "source": "figs/A10/a10-dcat-perfect.py", "function": "perfect", "labels": ["fig:dcat-perfect"], "sha256": "2efcccb0fa9f4c07abe92f55b881fa9d8edcb891c181d266296c2aa44cd4fd82", "alt": "Three nested rectangles. The inner one, colored, has the name perfect and the examples Z, Z/6 shifted by 1, and the complex Z to Z with the map 2. The middle one has the name D b of Ab and the examples Q, Q/Z, and an infinite direct sum of copies of Z. The outer one has the name D of Ab and the examples: the direct sum of Z/2 shifted by n for all n at least 0, and the product of the Q shifted by minus n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

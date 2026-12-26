@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.9pt" height="172.12pt" viewBox="0 0 356.9 172.12">
 <!-- figure n16-fmr-compact-extension from figs/N16/n16-fmr-compact-extension.py, function compact_extension; fig:fmr-compact-extension -->
-<metadata id="m3-figure">{"name": "n16-fmr-compact-extension", "source": "figs/N16/n16-fmr-compact-extension.py", "function": "compact_extension", "labels": ["fig:fmr-compact-extension"], "sha256": "763cb861413d4d359e1851f2b48280640e45f741514c72c34feb7d04787f617b", "alt": "A strip with seven bands, one for each function of the net, over the times j from 0 to 34. Each j has one dot at the angle of its function, in the band of its color. Three dots at equal distances in the same band have rings."}</metadata>
+<metadata id="m3-figure">{"name": "n16-fmr-compact-extension", "source": "figs/N16/n16-fmr-compact-extension.py", "function": "compact_extension", "labels": ["fig:fmr-compact-extension"], "sha256": "17ff0c554bd35ec89e1abd3d29426efd9a26167976b4970e690baa0b21503e99", "alt": "A strip with seven bands, one for each function of the net, over the times j from 0 to 34. Each j has one dot at the angle of its function, in the band of the nearest function. Three dots at equal distances in the same band have rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

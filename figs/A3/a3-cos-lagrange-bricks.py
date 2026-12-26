@@ -26,8 +26,9 @@ for h, cs in WALLS:
     assert sorted(x for c in cs for x in c) == list(range(N)) and len(cs) * len(h) == N
 
 ALT = ("Two walls of numbered cells. The left wall has four rows of three cells: 0 4 8, 1 5 9, 2 6 10, 3 7 11, with "
-       "the first row shaded as the subgroup. The right wall has three rows of four cells: 0 3 6 9, 1 4 7 10, "
-       "2 5 8 11. Braces mark the number of rows as the index and the length of a row as the order of the subgroup.")
+       "the first row shaded as the subgroup. The right wall has three rows of four cells: 0 3 6 9, 1 4 7 10, 2 5 8 "
+       "11. A line beside each wall marks the number of rows as the index, and a line above it marks the length of a "
+       "row as the order of the subgroup.")
 
 
 def wall(c, h, cs):

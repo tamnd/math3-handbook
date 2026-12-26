@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp tựa Newton và BFGS"
 source: content/C4-optimization/08-newton-quasi-newton/04-qnwt-bfgs.md
-source_hash: "6fa36e58"
+source_hash: "a989e545"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ B_{k+1} s_k = y_k . $$ {#eq:qnwt-secant}
 Một **phương pháp tựa Newton** đi các bước $x_{k+1} = x_k + t_k p_k$ với $B_k p_k = -\nabla f(x_k)$, trong đó mỗi $B_{k+1}$ đối xứng xác định dương và thỏa mãn @eq:qnwt-secant.
 :::
 
+::: lean def:qnwt-secant-equation
+:::
+
 Trong một biến, phương trình này làm $b_{k+1}$ thành hệ số góc của một cát tuyến của $f'$ (@exr:qnwt-secant-one-dim). Vì $s_k^{\mathsf T} y_k = s_k^{\mathsf T} B_{k+1} s_k$, một phương pháp tựa Newton cần $s_k^{\mathsf T} y_k > 0$ ở mọi bước.
 
 ## Cập nhật BFGS
@@ -28,6 +31,9 @@ Với $n > 1$ phương trình cát tuyến không xác định duy nhất $B_{k+
 Cho $B_k$ đối xứng xác định dương và $s_k^{\mathsf T} y_k > 0$. Cập nhật BFGS là
 $$ B_{k+1} = B_k - \frac{B_k s_k s_k^{\mathsf T} B_k}{s_k^{\mathsf T} B_k s_k} + \frac{y_k y_k^{\mathsf T}}{y_k^{\mathsf T} s_k} . $$ {#eq:qnwt-bfgs-b}
 **Phương pháp BFGS** là phương pháp tựa Newton với cập nhật này. Tên của nó lấy từ Broyden, Fletcher, Goldfarb và Shanno, những người tìm ra nó năm 1970 [@broyden1970; @fletcher1970; @goldfarb1970; @shanno1970].
+:::
+
+::: lean def:qnwt-bfgs
 :::
 
 Cập nhật này thỏa mãn phương trình cát tuyến, vì $B_{k+1} s_k = B_k s_k - B_k s_k + y_k$. Trong các ma trận đối xứng thỏa mãn phương trình đó, $B_{k+1}^{-1}$ gần $B_k^{-1}$ nhất theo một chuẩn Frobenius có trọng số [@nocedal2006, Section 6.1]. Dưới đây ta viết $s = s_k$, $y = y_k$ và $\sigma_k = 1/(y^{\mathsf T} s)$.
@@ -55,6 +61,9 @@ $$ z^{\mathsf T} H_{k+1} z = w^{\mathsf T} H_k w + \sigma_k (s^{\mathsf T} z)^2 
 Cả hai số hạng đều không nhỏ hơn $0$. Nếu tổng bằng $0$, thì $s^{\mathsf T} z = 0$ và $w = 0$. Nhưng khi đó $w = z$, nên $z = 0$.
 :::
 
+::: lean prop:qnwt-bfgs-positive
+:::
+
 ## Điều kiện Wolfe
 
 Tìm kiếm quay lui (@alg:gdes-backtracking) không bảo đảm $s^{\mathsf T} y > 0$. Một điều kiện thứ hai bảo đảm điều đó. Cho $p$ là một [[descent-direction|hướng giảm]] tại $x$, để $\varphi(t) = f(x + tp)$ có $\varphi'(0) = \nabla f(x)^{\mathsf T} p < 0$.
@@ -64,6 +73,9 @@ Cho $0 < c_1 < c_2 < 1$. Một bước $t > 0$ thỏa mãn **điều kiện Wolf
 $$ f(x + tp) \le f(x) + c_1 t \nabla f(x)^{\mathsf T} p , $$ {#eq:qnwt-armijo-w}
 $$ \nabla f(x + tp)^{\mathsf T} p \ge c_2 \nabla f(x)^{\mathsf T} p . $$ {#eq:qnwt-curvature}
 Điều kiện thứ nhất là [[armijo-condition|điều kiện Armijo]] @eq:gdes-armijo, và điều kiện thứ hai là **điều kiện độ cong**. Các điều kiện Wolfe mạnh thay @eq:qnwt-curvature bằng $\lvert \nabla f(x + tp)^{\mathsf T} p \rvert \le c_2 \lvert \nabla f(x)^{\mathsf T} p \rvert$ [@wolfe1969].
+:::
+
+::: lean def:qnwt-wolfe
 :::
 
 Điều kiện độ cong loại các bước quá ngắn, tức là các bước mà sau đó $\varphi$ vẫn còn giảm dốc. Với $s = tp$ nó cho $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$. Vậy theo @prop:qnwt-bfgs-positive, BFGS với các bước Wolfe giữ mọi $H_k$ xác định dương. Các hằng số thường dùng là $c_1 = 10^{-4}$ và $c_2 = 0.9$ [@nocedal2006, Section 3.1]. @fig:qnwt-wolfe cho thấy các bước thỏa mãn cả hai điều kiện.

@@ -48,5 +48,5 @@ For $\gcd(a, q) = 1$ the sum of $\mu(n)$ over $n \le x$ with $n \equiv a \pmod q
 ::: check chk:ansg-siegel-walfisz
 1. What does @thm:ansg-siegel-walfisz say for $q = 1$? Is its constant effective then?
 2. Where does the proof break if we use @prop:anzr-effective for $A = 3$?
-3. Let $q \le (\log x)^A$. Why is the error in @eq:ansg-siegel-walfisz smaller than each fixed part of the share $\frac{x}{\varphi(q)}$, if $x$ is large?
+3. Let $q \le (\log x)^A$. Why is the error in @eq:ansg-siegel-walfisz smaller than each fixed fraction of the share $\frac{x}{\varphi(q)}$, if $x$ is large?
 :::

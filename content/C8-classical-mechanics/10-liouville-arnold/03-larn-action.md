@@ -17,12 +17,18 @@ $$ g^\tau \circ g^\sigma = (g_1^{\tau_1} \circ g_1^{\sigma_1}) \circ \dots \circ
 Each factor can be put first. So the derivative of $\tau \mapsto g^\tau(x)$ in the direction $e_i$ is $X_i(g^\tau(x))$, and by the chain rule $\frac{d}{ds}g^{sa}(x) = \sum_ia_iX_i(g^{sa}(x))$.
 :::
 
+::: lean prop:larn-action
+:::
+
 Fix a point $x_0 \in Y$. The orbit map is
 $$ \Theta \colon \mathbb{R}^n \to Y , \qquad \Theta(\tau) = g^\tau(x_0) , \qquad d\Theta_\tau(e_i) = X_i(\Theta(\tau)) . $$ {#eq:larn-orbit-map}
 Its differential carries a basis to a basis. By @thm:inverse-function in charts, $\Theta$ is a [[local-diffeomorphism|local diffeomorphism]].
 
 ::: lemma lem:larn-open-orbit (One orbit)
 The action is transitive: $\Theta$ is surjective.
+:::
+
+::: lean lem:larn-open-orbit
 :::
 
 You prove this in @exr:larn-open-orbit. The idea is short. Each orbit is open, since the orbit map is a local diffeomorphism. The complement of an orbit is a union of other orbits, so it is open too. A connected manifold is not a union of two disjoint nonempty open sets.

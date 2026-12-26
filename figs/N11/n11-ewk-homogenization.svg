@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.29pt" height="147.63pt" viewBox="0 0 354.29 147.63">
 <!-- figure n11-ewk-homogenization from figs/N11/n11-ewk-homogenization.py, function draw; fig:ewk-homogenization -->
-<metadata id="m3-figure">{"name": "n11-ewk-homogenization", "source": "figs/N11/n11-ewk-homogenization.py", "function": "draw", "labels": ["fig:ewk-homogenization"], "sha256": "4f2300cbb7d760cb4972e1c34265f3ad990aa5d0a4d6976a6634c217073b5286", "alt": "Two panels over x from 0 to 1. (a) Three wavy arches with smaller and smaller waves follow a smooth arch with the top at 0.078. A dashed arch with the top at 0.05 lies below them. (b) A curve that jumps up and down between two falling lines eight times, and the straight line of the limit between them. All pass near 0 at x = 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "n11-ewk-homogenization", "source": "figs/N11/n11-ewk-homogenization.py", "function": "draw", "labels": ["fig:ewk-homogenization"], "sha256": "edf83f9c720b32bb3a96dc42b7b63346da8978e7fc105964329c4e03c95d9b25", "alt": "Two panels over x from 0 to 1. (a) Three wavy arches with smaller and smaller waves follow a smooth arch with the top at 0.078. A dashed arch with the top at 0.05 lies below the smooth arch; near the right end the wavy arches go below the dashed one for a short way. (b) A curve that jumps up and down between two falling lines eight times, and the straight line of the limit between them. All pass near 0 at x = 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

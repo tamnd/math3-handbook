@@ -1,7 +1,7 @@
 ---
 title: Bao hàm và loại trừ như một phép đối hợp
 source: content/D2-combinatorics/01-involutions/03-invol-inclusion-exclusion.md
-source_hash: "900edf53"
+source_hash: "1a792257"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 đã chứng minh nguyên lý bao hàm và loại trừ bằng cách đếm x
 
 Cho $U$ là một tập hữu hạn và cho $A_1, \dots, A_n \subseteq U$, với $A_J = \bigcap_{i \in J} A_i$ và $A_\varnothing = U$ như trong D1. Với $x \in U$, đặt $P(x) = \{ i : x \in A_i \}$ là tập các tính chất của $x$.
 
-::: proposition prop:invol-inclusion-exclusion (Bao hàm và loại trừ bằng một phép đối hợp)
+::: proposition prop:invol-inclusion-exclusion (Bao hàm và loại trừ bằng một phép đối hợp) {lean="none: thư viện này chỉ có giá trị của tổng có dấu, chưa có phép đối hợp"}
 Cho $\Omega$ là tập các cặp $(x, T)$ với $x \in U$ và $T \subseteq P(x)$, với dấu $(-1)^{\lvert T \rvert}$. Ánh xạ
 $$ \iota(x, T) = \begin{cases} (x, T \triangle \{\min P(x)\}) & \text{nếu } P(x) \neq \varnothing , \\ (x, T) & \text{nếu } P(x) = \varnothing \end{cases} $$
 là một phép đối hợp đổi dấu của $\Omega$. Các điểm bất động của nó là các cặp $(x, \varnothing)$ với $x$ không thuộc $A_i$ nào, và
@@ -21,9 +21,6 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^n A_i \Bigr\rvert = \sum_{J \subseteq [
 
 ::: proof
 Cặp $(x, T)$ nằm trong $\Omega$ đúng khi $x \in A_T$. Vậy với mỗi $J \subseteq [n]$, các cặp với $T = J$ chính là các phần tử của $A_J$, và tổng có dấu của $\Omega$ là vế phải. Ánh xạ giữ nguyên $x$, nên nó giữ nguyên $P(x)$ và phần tử nhỏ nhất $i_0$ của nó. Tập $T \triangle \{i_0\}$ lại là một tập con của $P(x)$. Bật tắt $i_0$ hai lần cho lại $T$, nên $\iota$ là một phép đối hợp, và ở ngoài các điểm bất động nó thay đổi $\lvert T \rvert$ đi một. Nếu $P(x) \neq \varnothing$, thì $(x, T)$ không bất động. Nếu $P(x) = \varnothing$, thì $T = \varnothing$ là lựa chọn duy nhất. Vậy các điểm bất động là các cặp $(x, \varnothing)$ với $P(x) = \varnothing$, tất cả đều dương, và @thm:invol-signed-sum cho công thức.
-:::
-
-::: lean prop:invol-inclusion-exclusion
 :::
 
 Chứng minh dùng khuôn mẫu của @sec:invol-signed-sets. Phần tử $x$ xác định một vị trí, tức là tính chất nhỏ nhất của nó, và phép đối hợp thay đổi $T$ tại vị trí đó. Việc thay đổi $T$ không làm dịch chuyển vị trí, vì vị trí chỉ phụ thuộc vào $x$. @fig:invol-toggle cho thấy các cặp với ba phần tử.
@@ -39,16 +36,13 @@ $$ \sum_{x \in U,\ P(x) = \varnothing} y^{w(x)} = \sum_{J \subseteq [n]} (-1)^{\
 
 Trong phần lớn các ứng dụng, chính các phần tử $x$ là những cấu trúc, và $T$ là một tập các vị trí được đánh dấu, nơi cấu trúc là xấu. Một [[derangement|hoán vị không điểm bất động]] của $[n]$ là một hoán vị không có điểm bất động nào. Số $D_n$ của chúng được cho bởi @eq:ie-derangements.
 
-::: proposition prop:invol-derangement-involution (Hoán vị không điểm bất động bằng một phép đối hợp)
+::: proposition prop:invol-derangement-involution (Hoán vị không điểm bất động bằng một phép đối hợp) {lean="none: thư viện này chỉ có công thức cho số hoán vị không có điểm bất động, chưa có phép đối hợp"}
 Cho $\Omega_n$ là tập các cặp $(\sigma, T)$ trong đó $\sigma$ là một hoán vị của $[n]$ và $T$ là một tập các điểm bất động của $\sigma$, với dấu $(-1)^{\lvert T \rvert}$. Bật tắt điểm bất động nhỏ nhất của $\sigma$ trong $T$ là một phép đối hợp đổi dấu, có các điểm bất động là các cặp $(\sigma, \varnothing)$ với $\sigma$ là một hoán vị không điểm bất động. Vậy
 $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 :::
 
 ::: proof
 Đây là @prop:invol-inclusion-exclusion với $U$ là các hoán vị của $[n]$ và $A_i$ là các hoán vị giữ cố định $i$. Để đếm các cặp với $\lvert T \rvert = k$, hãy chọn tập $T$ theo $\binom{n}{k}$ cách rồi chọn một hoán vị giữ cố định mỗi điểm của $T$, tức là một hoán vị của $n - k$ điểm còn lại.
-:::
-
-::: lean prop:invol-derangement-involution
 :::
 
 Với $n = 3$ tổng có dấu là $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$, và hai hoán vị không điểm bất động là $231$ và $312$. Trong 16 cặp của $\Omega_3$, phép đối hợp ghép 14 cặp thành bảy đôi. Chẳng hạn, phép đồng nhất có các điểm bất động $1, 2, 3$, và phép đối hợp ghép $(123, T)$ với $(123, T \triangle \{1\})$ với mỗi $T$.

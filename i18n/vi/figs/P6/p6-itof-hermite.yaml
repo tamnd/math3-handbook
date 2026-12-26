@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-itof-hermite.py in Vietnamese.
+alt:
+  p6-itof-hermite: "Hai khung, mỗi khung có bốn quỹ đạo gồ ghề, tất cả xuất phát từ 0 tại thời điểm 0. Trong khung thứ nhất, các quỹ đạo của B bình phương trừ t nằm trên một đường thẳng nét đứt giảm từ 0 xuống -2, và có giá trị trong khoảng từ -2 đến 1.4. Trong khung thứ hai, các quỹ đạo của B lập phương trừ 3 t B tỏa ra rộng hơn, trong khoảng từ -5.5 đến 5.3."

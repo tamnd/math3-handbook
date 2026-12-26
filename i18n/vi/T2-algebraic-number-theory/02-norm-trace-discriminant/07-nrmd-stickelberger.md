@@ -1,7 +1,7 @@
 ---
 title: "Dấu và thặng dư của biệt thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "29341ffc"
+source_hash: "fbbae3d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một số biệt thức của chương này là $-23$, $-107$, $-108$, $-300$, 
 
 Cho $r_1$ là số phép nhúng thực của $K$ và $r_2$ là số cặp phép nhúng phức, nên $n = r_1 + 2r_2$.
 
-::: proposition prop:nrmd-sign (Dấu của biệt thức)
+::: proposition prop:nrmd-sign (Dấu của biệt thức) {lean="none: thư viện này chỉ có kết quả cho biệt thức của trường, chưa có cho mọi cơ sở"}
 Với mọi cơ sở $w_1, \dots, w_n$ của $K$ trên $\mathbb{Q}$, dấu của $\operatorname{disc}(w_1, \dots, w_n)$ là $(-1)^{r_2}$. Nói riêng, đây là dấu của $d_K$.
 :::
 

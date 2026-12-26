@@ -1,0 +1,11 @@
+key: openai2026ap
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Circuit lower bounds for Hamiltonian cycle and the permanent
+series: "Preprint of November 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf
+open: true
+note: Claims a lower bound larger than each polynomial for the size of arithmetic circuits of the Hamiltonian cycle polynomial over every field and of the permanent outside characteristic 2. Not refereed.

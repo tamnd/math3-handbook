@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.33pt" height="219.67pt" viewBox="0 0 379.33 219.67">
 <!-- figure n10-stm-tangle from figs/N10/n10-stm-tangle.py, function tangle; fig:stm-tangle -->
-<metadata id="m3-figure">{"name": "n10-stm-tangle", "source": "figs/N10/n10-stm-tangle.py", "function": "tangle", "labels": ["fig:stm-tangle"], "sha256": "797217f0ce5fb09029834bf446c8f28be421c12af7ecac6f11310d246e5394d4", "alt": "One turn of the cylinder, from the saddle near theta = -pi to the saddle near theta = pi, with v from -2.6 to 2.6. Accent and grey curves leave and enter the saddle at the left and right edges above and below the axis. Near the edges they swing out in long thin loops that cross each other many times and fold back and forth, filling a band around the separatrices of the unforced pendulum."}</metadata>
+<metadata id="m3-figure">{"name": "n10-stm-tangle", "source": "figs/N10/n10-stm-tangle.py", "function": "tangle", "labels": ["fig:stm-tangle"], "sha256": "47f90839001a895fb37481a1fc12a92e92fa9d27a548f77195888e64b4aa99e6", "alt": "One turn of the cylinder, from the saddle near theta = -pi to the saddle near theta = pi, with v from -2.6 to 2.6. Accent and grey curves leave and enter the saddle at the left and right edges above and below the axis. On the left they run in narrow bundles; on the right half, between theta = 1 and the right saddle, they swing out in long loops that cross each other many times and fold back, filling a band around the separatrices of the unforced pendulum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
