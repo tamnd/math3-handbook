@@ -8,7 +8,7 @@ Itô solved a stochastic integral equation by successive approximation in 1946 [
 
 ## Where it goes
 
-Chapter 6 drops the given Brownian motion: a weak solution comes with its own space, and the theorem of Yamada and Watanabe shows that pathwise uniqueness makes the law unique and the solution strong. The equation $dX = \operatorname{sgn}(X) \, dB$ of Section 5.2 returns there and in Chapter 9. Chapter 7 changes the drift of an equation by a change of measure. Chapter 11 prices options on the price of Section 5.1, and Chapter 12 identifies the generator of the semigroup of Section 5.5 with the operator $\mathcal{L}$ of Section 5.7 and solves equations of Kolmogorov and of Feynman and Kac with it.
+Chapter 6 drops the given Brownian motion: a weak solution comes with its own space, and the theorem of Yamada and Watanabe shows that pathwise uniqueness makes the law unique and the solution strong. The equation $dX = \operatorname{sgn}(X) \, dB$ of Section 5.2 returns there and in Chapter 9. Chapter 7 changes the drift of an equation by a change of measure. Chapter 11 prices options on the price of Section 5.1. Chapter 12 identifies the generator of the semigroup of Section 5.5 with the operator $\mathcal{L}$ of Section 5.7 and solves equations of Kolmogorov and of Feynman and Kac with it.
 
 ## Other books
 

@@ -2,7 +2,7 @@
 title: "Explosion"
 ---
 
-The growth condition in @eq:ssde-lipschitz cannot simply be dropped: already without noise, a solution may run off to infinity in finite time.
+The growth condition in @eq:ssde-lipschitz cannot be dropped: already without noise, a solution may run off to infinity in finite time.
 
 ::: example ex:ssde-blowup (A solution that explodes)
 The equation $x' = x^2$ with $x(0) = x_0 > 0$ has the solution $x(t) = x_0/(1 - x_0 t)$, since $x' = x_0^2/(1 - x_0 t)^2 = x^2$. It tends to $\infty$ as $t \uparrow 1/x_0$, so the explosion time is $1/x_0$, and from $x_0 = 1$ the solution explodes at $t = 1$. The drift $x^2$ is Lipschitz on bounded sets; the growth fails.

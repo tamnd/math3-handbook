@@ -124,7 +124,7 @@ For geometric Brownian motion, $b(x) = \mu x$ and $\sigma(x) = \sigma x$ on $(0,
 :::
 
 ::: solution exr:ssde-cube
-$X = 0$ solves the equation trivially. For $X = B^3$ the real cube root gives $X^{1/3} = B$ and $X^{2/3} = B^2$, and Itô's formula gives $d(B^3) = 3B^2 \, dB + 3B \, dt = 3 X^{1/3} \, dt + 3 X^{2/3} \, dB$. The diffusion coefficient satisfies the hypothesis of @thm:ssde-yamada: $\lvert x^{2/3} - y^{2/3} \rvert \le \lvert x - y \rvert^{2/3}$, and $h(u) = 3 u^{2/3}$ satisfies @eq:ssde-osgood, as $\frac23 \ge \frac12$. The drift $3 x^{1/3}$ is not Lipschitz at $0$, and this is the hypothesis that fails.
+$X = 0$ solves the equation, as both sides vanish. For $X = B^3$ the real cube root gives $X^{1/3} = B$ and $X^{2/3} = B^2$, and Itô's formula gives $d(B^3) = 3B^2 \, dB + 3B \, dt = 3 X^{1/3} \, dt + 3 X^{2/3} \, dB$. The diffusion coefficient satisfies the hypothesis of @thm:ssde-yamada: $\lvert x^{2/3} - y^{2/3} \rvert \le \lvert x - y \rvert^{2/3}$, and $h(u) = 3 u^{2/3}$ satisfies @eq:ssde-osgood, as $\frac23 \ge \frac12$. The drift $3 x^{1/3}$ is not Lipschitz at $0$, and this is the hypothesis that fails.
 :::
 
 ::: solution exr:ssde-cir-feller

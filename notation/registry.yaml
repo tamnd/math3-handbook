@@ -16582,6 +16582,13 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  # P6 Stochastic Calculus, Chapter 5
+  - latex: 'X^x_t'
+    meaning: 'the solution of a stochastic differential equation at the time t from the start x'
+    volume: P6
+  - latex: 'X^h_t'
+    meaning: 'the scheme of Euler and Maruyama with the step h at the time t'
+    volume: P6
   # P5 Information Theory, Chapter 3
   - latex: 'X_S'
     meaning: 'the list of the variables X_i with the index i in the set S'

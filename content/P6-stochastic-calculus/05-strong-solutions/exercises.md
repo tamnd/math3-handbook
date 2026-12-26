@@ -73,7 +73,7 @@ Let $\sigma(x) = \lvert x \rvert^\alpha$ with $0 < \alpha < 1$, and consider $dX
 :::
 
 ::: exercise exr:ssde-em-gbm-mc {level=2 compute=true}
-With `GBMErrors` of `examples/P6/sde`, estimate the strong errors at $T = 1$ of the schemes of Euler and Maruyama and of Milstein for geometric Brownian motion with $\mu = 1$, $\sigma = 1$ and $S_0 = 1$, for $h = 2^{-4}, \dots, 2^{-10}$, with $4000$ paths and the seed $6$. Compare with `EulerGBMError`, and fit the slopes.
+With `GBMErrors` of `examples/P6/sde`, estimate the strong errors at $T = 1$ of the schemes of Euler and Maruyama and of Milstein for geometric Brownian motion with $\mu = 1$, $\sigma = 1$ and $S_0 = 1$. Use $h = 2^{-4}, \dots, 2^{-10}$, $4000$ paths and the seed $6$. Compare with `EulerGBMError`, and fit the slopes.
 :::
 
 ::: exercise exr:ssde-gronwall-lean {level=2 lean=true}

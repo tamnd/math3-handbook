@@ -2,7 +2,11 @@
 title: "Strong solutions of stochastic differential equations"
 ---
 
-An ordinary differential equation $x' = b(x)$ says how a state moves. A stochastic differential equation adds noise whose size may depend on the state: $dX_t = b(X_t) \, dt + \sigma(X_t) \, dB_t$. This chapter asks when such an equation has a unique solution, and what it looks like.
+An ordinary differential equation $x' = b(x)$ says how a state moves. A stochastic differential equation adds noise whose size may depend on the state: $dX_t = b(X_t) \, dt + \sigma(X_t) \, dB_t$. This chapter asks when such an equation has a unique solution, and what it looks like. @fig:ssde-gbm shows twenty solutions of the equation of a stock price from @ex:ssde-stock.
+
+::: figure fig:ssde-gbm {fig=p6-ssde-gbm width=0.95}
+Twenty paths of geometric Brownian motion with $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$ on $[0, 10]$ (thin), the mean $100 e^{0.05 t}$ (solid) and the median $100 e^{0.03 t}$ (dashed). At $t = 10$ the mean is $164.87$ and the median $134.99$.
+:::
 
 For Lipschitz coefficients the answer is the theorem of Itô (Section 5.3). The solution is continuous in the start and the time (Section 5.4) and Markov (Section 5.5). Linear equations are solved in closed form (Section 5.6). Sections 5.7 and 5.8 relax the growth and the smoothness of the coefficients. Section 5.9 proves that the scheme of Euler and Maruyama has the strong order $\frac12$, and Section 5.10 compares it with Euler's method.
 

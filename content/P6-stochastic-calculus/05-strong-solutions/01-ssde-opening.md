@@ -13,10 +13,6 @@ Let $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$. The exponent in @eq:ssde-gbm-s
 
 The gap comes from the large paths: a few of them pull the mean up, while half of the paths stay below the median. The function `GBMMeanMedian` of `examples/P6/sde` computes both numbers. A sample of $200000$ exact values of $S_1$ in its test has the mean $105.10$, and $50.1$ percent of the values lie below $103.05$.
 
-::: figure fig:ssde-gbm {fig=p6-ssde-gbm width=0.95}
-Twenty paths of geometric Brownian motion with $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$ on $[0, 10]$ (thin), the mean $100 e^{0.05 t}$ (solid) and the median $100 e^{0.03 t}$ (dashed). At $t = 10$ the mean is $164.87$ and the median $134.99$.
-:::
-
 This linear equation was solved by guessing. For $dX_t = \sin(X_t) \, dt + \sqrt{1 + X_t^2} \, dB_t$ no formula is available. The chapter asks: in what sense does a process solve such an equation? When is there a solution, and when only one? Which properties of ordinary equations survive the noise?
 
 ::: check chk:ssde-opening
