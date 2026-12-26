@@ -2,15 +2,15 @@
 title: Summary
 ---
 
-- A stochastic differential equation $dX = b(t, X) \, dt + \sigma(t, X) \, dB$ asks for a process with $X_t = \xi + \int_0^t b \, ds + \int_0^t \sigma \, dB$ (@def:ssde-sde). A strong solution lives on the given space with the given Brownian motion, and pathwise uniqueness says that two solutions with the same $B$ and $\xi$ are indistinguishable (@def:ssde-strong-solution, @def:ssde-pathwise-uniqueness).
-- Geometric Brownian motion $S_t = S_0 \exp((\mu - \frac12 \sigma^2) t + \sigma B_t)$ solves $dS = \mu S \, dt + \sigma S \, dB$. For $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$, the mean of $S_1$ is $105.13$ and the median $103.05$ (@ex:ssde-stock, @prop:ssde-gbm).
-- For coefficients that are Lipschitz in $x$ and grow at most linearly, Picard's iteration with Doob's inequality and Grönwall's lemma gives one strong solution from each $\xi \in L^2$, with $\mathbb{E} \sup_{t \le T} \lvert X_t \rvert^2 < \infty$ (@lem:ssde-gronwall, @thm:ssde-existence). Solutions from two starts stay close in $L^2$ (@prop:ssde-dependence).
-- By the inequalities of Burkholder, Davis and Gundy, $\mathbb{E} \lvert X^x_t - X^y_s \rvert^p \le C_R (\lvert x - y \rvert^p + \lvert t - s \rvert^{p/2})$, and the theorem of Kolmogorov and Chentsov gives a version of $(t, x) \mapsto X^x_t$ that is continuous in both (@prop:ssde-moments, @thm:ssde-flow).
-- For coefficients that do not depend on $t$, the solution is a Markov process, also at stopping times, with the semigroup $P_s f(x) = \mathbb{E} f(X^x_s)$, which maps bounded continuous functions to bounded continuous functions (@thm:ssde-markov, @prop:ssde-feller).
-- Linear equations are solved by variation of constants (@eq:ssde-linear-solution). The Ornstein-Uhlenbeck process $dX = -\theta X \, dt + \sigma \, dB$ settles into $N(0, \sigma^2/(2\theta))$, with the variance $0.4323$ at $t = 1$ for $\theta = \sigma = 1$ (@prop:ssde-ou, @ex:ssde-ou-variance). The equation $dX = -X/(1 - t) \, dt + dB$ gives the Brownian bridge (@prop:ssde-bridge).
-- Locally Lipschitz coefficients give one solution up to an explosion time (@prop:ssde-local); $x' = x^2$ from $1$ explodes at $t = 1$ (@ex:ssde-blowup). A function $V \ge 0$ with $V \to \infty$ and $\mathcal{L} V \le c V$ rules explosion out (@thm:ssde-khasminskii).
-- In dimension one a diffusion coefficient with the modulus $h$, $\int_0 h^{-2} = \infty$, such as $\sqrt{\lvert x \rvert}$, still gives pathwise uniqueness, while the drift $\sqrt{\lvert x \rvert}$ does not (@thm:ssde-yamada). The equation of Cox, Ingersoll and Ross stays away from $0$ when $2\kappa\theta \ge \sigma^2$ (@ex:ssde-cir).
-- The scheme of Euler and Maruyama has the strong order $\frac12$: $\mathbb{E} \sup_{t \le T} \lvert X_t - X^h_t \rvert^2 \le C h$ (@def:ssde-euler-maruyama, @thm:ssde-euler). The scheme of Milstein has the order $1$. For geometric Brownian motion the errors fall by $\sqrt 2$ and by $2$ with each halving of $h$, and at $h = 2^{-10}$ they are $0.0954$ and $0.00113$ (@ex:ssde-em-gbm).
+- A strong solution of $dX = b(t, X) \, dt + \sigma(t, X) \, dB$ lives on the given space with the given Brownian motion. Pathwise uniqueness says that two solutions with the same $B$ and start agree (@def:ssde-sde, @def:ssde-strong-solution, @def:ssde-pathwise-uniqueness).
+- Geometric Brownian motion with $\mu = 0.05$, $\sigma = 0.2$ and $S_0 = 100$ has the mean $105.13$ and the median $103.05$ at $t = 1$ (@ex:ssde-stock, @prop:ssde-gbm).
+- For Lipschitz coefficients with linear growth, Picard's iteration gives one strong solution from each $\xi \in L^2$, and it depends continuously on $\xi$ (@lem:ssde-gronwall, @thm:ssde-existence, @prop:ssde-dependence).
+- The bounds $\mathbb{E} \lvert X^x_t - X^y_s \rvert^p \le C_R (\lvert x - y \rvert^p + \lvert t - s \rvert^{p/2})$ give a flow continuous in $(t, x)$ (@prop:ssde-moments, @thm:ssde-flow).
+- The solution is a strong Markov process with the Feller semigroup $P_s f(x) = \mathbb{E} f(X^x_s)$ (@thm:ssde-markov, @prop:ssde-feller).
+- Linear equations are solved by variation of constants. The Ornstein-Uhlenbeck process settles into $N(0, \sigma^2/(2\theta))$, and $dX = -X/(1 - t) \, dt + dB$ gives the Brownian bridge (@eq:ssde-linear-solution, @prop:ssde-ou, @ex:ssde-ou-variance, @prop:ssde-bridge).
+- Locally Lipschitz coefficients give a solution up to an explosion time, and $\mathcal{L} V \le c V$ rules explosion out (@prop:ssde-local, @ex:ssde-blowup, @thm:ssde-khasminskii).
+- In dimension one the noise $\sqrt{\lvert x \rvert}$ keeps pathwise uniqueness, and the equation of Cox, Ingersoll and Ross stays away from $0$ when $2\kappa\theta \ge \sigma^2$ (@thm:ssde-yamada, @ex:ssde-cir).
+- The scheme of Euler and Maruyama has the strong order $\frac12$ and the scheme of Milstein the order $1$; at $h = 2^{-10}$ their errors for geometric Brownian motion are $0.0954$ and $0.00113$ (@thm:ssde-euler, @ex:ssde-em-gbm).
 
 ## Symbols
 

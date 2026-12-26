@@ -2,7 +2,7 @@
 title: "The Markov property"
 ---
 
-The solution of an ordinary equation $x' = b(x)$ after the time $t$ is the solution from $x(t)$, so the future depends on the past only through the present. For @eq:ssde-sde the same holds in law: after the time $t$ the noise is fresh, and the solution starts again from $X_t$. In this section $b$ and $\sigma$ do not depend on $t$ and satisfy @eq:ssde-lipschitz, and $X^x$ is the flow of @thm:ssde-flow. For a bounded Borel function $f$ on $\mathbb{R}^d$ and $s \ge 0$ let
+After the time $t$, the solution of $x' = b(x)$ is the solution from $x(t)$. For @eq:ssde-sde the same holds in law, since the noise after $t$ is fresh. In this section $b$ and $\sigma$ do not depend on $t$ and satisfy @eq:ssde-lipschitz, and $X^x$ is the flow of @thm:ssde-flow. For a bounded Borel function $f$ on $\mathbb{R}^d$ and $s \ge 0$ let
 $$ P_s f(x) = \mathbb{E} f(X^x_s) . $$ {#eq:ssde-semigroup}
 The map $(x, \omega) \mapsto X^x_s(\omega)$ is continuous in $x$ and measurable in $\omega$, so it is jointly measurable, and $P_s f$ is a bounded Borel function by Fubini's theorem.
 
@@ -23,7 +23,7 @@ Let $x \in \mathbb{R}^d$, let $f$ be bounded and Borel, and let $s \ge 0$.
 ::: proof
 *Step 1: the law of $X^y_s$ depends only on $y$.* Let $W$ be a Brownian motion in $\mathbb{R}^m$ for some filtration $(\mathcal{G}_u)$ with the usual conditions, perhaps on another space, and let $\tilde X^y$ be the solution driven by $W$ from $y$. Let $X^n$ and $\tilde X^n$ be the Picard iterates from $y$ of Step 2 of @thm:ssde-existence, driven by $B$ and by $W$. The claim is that $(X^n, B)$ and $(\tilde X^n, W)$ have the same finite-dimensional laws. For $n = 0$ this holds, since $X^0 = \tilde X^0 = y$. If it holds for $n$, then by @prop:itoi-riemann the value $X^{n + 1}_r$ is a limit in probability of the left sums
 $$ y + \sum_k b(X^n_{r_k}) (r_{k + 1} - r_k) + \sum_k \sigma(X^n_{r_k}) (B_{r_{k + 1}} - B_{r_k}) $$
-along partitions of $[0, r]$, and $\tilde X^{n + 1}_r$ is the limit of the same function of $(\tilde X^n, W)$. Limits in probability of the same functions of vectors with equal laws have equal laws, which gives the claim for $n + 1$. As $X^n_s \to X^y_s$ and $\tilde X^n_s \to \tilde X^y_s$ in $L^2$, the variables $X^y_s$ and $\tilde X^y_s$ have the same law. The same argument shows that $\tilde X^y_s$ is measurable for the completion of $\sigma(W)$.
+along partitions of $[0, r]$, and $\tilde X^{n + 1}_r$ is the limit of the same function of $(\tilde X^n, W)$. Such limits have equal laws, which gives the claim for $n + 1$. As $X^n_s \to X^y_s$ and $\tilde X^n_s \to \tilde X^y_s$ in $L^2$, the variables $X^y_s$ and $\tilde X^y_s$ have the same law. The same argument shows that $\tilde X^y_s$ is measurable for the completion of $\sigma(W)$.
 
 *Step 2: a fresh start at the time $t$.* Let $W_u = B_{t + u} - B_t$ and $\mathcal{G}_u = \mathcal{F}_{t + u}$. Then $W$ is a $(\mathcal{G}_u)$ Brownian motion, independent of $\mathcal{G}_0 = \mathcal{F}_t$. Let $Z_u = X^x_{t + u}$ and $\xi = X^x_t$, which is $\mathcal{G}_0$-measurable and in $L^2$. Then
 $$ Z_u = \xi + \int_0^u b(Z_r) \, dr + \int_0^u \sigma(Z_r) \, dW_r , $$
@@ -40,7 +40,7 @@ For general $\xi$, apply this to $\xi_n$. As $n \to \infty$, $f(\tilde X^{\xi_n}
 
 The functions $P_s$ form a semigroup: by the tower rule and part 1,
 $$ P_{t + s} f(x) = \mathbb{E} \, \mathbb{E}[f(X^x_{t + s}) \mid \mathcal{F}_t] = \mathbb{E} \, P_s f(X^x_t) = P_t (P_s f)(x) . $$
-So the solution is a Markov process with the transition semigroup $(P_t)$. Chapter 12 finds its generator, the operator $\mathcal{L}$ of Section 5.7. Step 1 returns in Chapter 6, where pathwise uniqueness gives uniqueness of the law even for solutions on different spaces.
+So the solution is a Markov process with the transition semigroup $(P_t)$, whose generator Chapter 12 finds. Step 1 returns in Chapter 6.
 
 ::: check chk:ssde-markov
 1. For $dX = dB$ in $\mathbb{R}$, write $P_s f(x)$ as an integral against the standard normal density.

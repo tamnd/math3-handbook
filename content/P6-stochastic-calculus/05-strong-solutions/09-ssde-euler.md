@@ -2,7 +2,7 @@
 title: "The scheme of Euler and Maruyama"
 ---
 
-Most equations have no formula for their solution, and they are solved on a computer. The simplest scheme freezes both coefficients on each step of a grid, as Euler's method does for ordinary equations. In this section $b$ and $\sigma$ do not depend on $t$ and satisfy @eq:ssde-lipschitz, and $\xi \in L^2$ is $\mathcal{F}_0$-measurable.
+Most equations are solved on a computer. The simplest scheme freezes both coefficients on each step of a grid, as Euler's method does for ordinary equations. In this section $b$ and $\sigma$ do not depend on $t$ and satisfy @eq:ssde-lipschitz, and $\xi \in L^2$ is $\mathcal{F}_0$-measurable.
 
 ::: definition def:ssde-euler-maruyama (The scheme of Euler and Maruyama)
 Let $h > 0$ and $t_k = k h$. The **Euler-Maruyama scheme** with the step $h$ is $X^h_0 = \xi$ and
@@ -11,7 +11,7 @@ Between the grid points it is interpolated by the continuous process
 $$ X^h_t = \xi + \int_0^t b(X^h_{\eta(s)}) \, ds + \int_0^t \sigma(X^h_{\eta(s)}) \, dB_s , \qquad \eta(s) = h \lfloor s/h \rfloor . $$ {#eq:ssde-em-continuous}
 :::
 
-On $[t_k, t_{k + 1}]$ both integrands of @eq:ssde-em-continuous are constant, so the interpolation agrees with @eq:ssde-em at the grid points. Between them it moves like a Brownian motion with frozen coefficients. The scheme needs only the increments of $B$ over the steps, which are independent with the law $N(0, h I_m)$.
+On $[t_k, t_{k + 1}]$ both integrands of @eq:ssde-em-continuous are constant, so the interpolation agrees with @eq:ssde-em at the grid points. The scheme needs only the increments of $B$ over the steps, independent with the law $N(0, h I_m)$.
 
 ::: algorithm alg:ssde-euler (The scheme of Euler and Maruyama in d dimensions)
 The slice `dB[k]` holds the $m$ increments of $B$ over the $k$-th step, and `out[k]` the value at $t_k$.
@@ -67,7 +67,7 @@ for k, w := range dB {
 ```
 :::
 
-Two further facts are stated without proof. If $b$ and $\sigma$ have two bounded continuous derivatives, the scheme of Milstein has the strong order $1$: with $X^h$ the scheme of Milstein, the left side of @eq:ssde-strong-order is at most $C h^2$ [@milstein1974], [@kloedenplaten1992, Chapter 10]. For smooth $f$ whose derivatives grow at most polynomially and for smooth coefficients, the scheme of Euler and Maruyama has the weak order $1$: $\lvert \mathbb{E} f(X_T) - \mathbb{E} f(X^h_T) \rvert \le C h$ [@kloedenplaten1992, Chapter 14]. A mean is computed with a smaller error than a path.
+Two further facts are stated without proof. If $b$ and $\sigma$ have two bounded continuous derivatives, the scheme of Milstein has the strong order $1$: its left side of @eq:ssde-strong-order is at most $C h^2$ [@milstein1974], [@kloedenplaten1992, Chapter 10]. For smooth coefficients and smooth $f$ whose derivatives grow at most polynomially, the scheme of Euler and Maruyama has the weak order $1$: $\lvert \mathbb{E} f(X_T) - \mathbb{E} f(X^h_T) \rvert \le C h$ [@kloedenplaten1992, Chapter 14].
 
 ::: example ex:ssde-em-gbm (The strong error for geometric Brownian motion)
 Take @eq:ssde-gbm-equation with $\mu = 0.05$, $\sigma = 0.2$, $S_0 = 100$ and $T = 1$, whose exact solution is known. The function `GBMErrors` of `examples/P6/sde` estimates $(\mathbb{E} \lvert S_1 - S^h_1 \rvert^2)^{1/2}$ over $4000$ paths with the seed $5$. For each path it draws the increments on the grid with the step $2^{-10}$ and sums them over the coarser steps, so all the schemes of one path see the same Brownian motion. `EulerGBMError` computes the exact error of Euler and Maruyama from the product formula of @exr:ssde-em-gbm-formula.

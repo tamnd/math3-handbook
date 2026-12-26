@@ -2,9 +2,9 @@
 title: "Strong solutions of stochastic differential equations"
 ---
 
-An ordinary differential equation $x' = b(x)$ says how a state moves. A stochastic differential equation adds noise whose size may depend on the state: $dX_t = b(X_t) \, dt + \sigma(X_t) \, dB_t$. Chapter 2 gave the integral that makes sense of the second term, and Chapter 3 gave the rules for computing with it. This chapter asks when such an equation has a solution, whether the solution is unique, and what it looks like.
+An ordinary differential equation $x' = b(x)$ says how a state moves. A stochastic differential equation adds noise whose size may depend on the state: $dX_t = b(X_t) \, dt + \sigma(X_t) \, dB_t$. Chapters 2 and 3 gave the integral in the second term and the rules for computing with it. This chapter asks when such an equation has a unique solution, and what it looks like.
 
-The answer for Lipschitz coefficients is the theorem of Itô (Section 5.3), proved by Picard's iteration as for ordinary equations, with Doob's inequality in place of the supremum norm. The solution depends continuously on the start, and with the inequalities of Chapter 4 even jointly in the start and the time (Section 5.4). It is a Markov process (Section 5.5). Linear equations are solved in closed form (Section 5.6). Sections 5.7 and 5.8 relax the Lipschitz condition in two directions: growth, where a solution may explode, and smoothness, where the theorem of Yamada and Watanabe covers $\sigma(x) = \sqrt x$. Section 5.9 proves that the scheme of Euler and Maruyama converges with the strong order $\frac12$, and Section 5.10 compares this with Euler's method for ordinary equations.
+For Lipschitz coefficients the answer is the theorem of Itô (Section 5.3), proved by Picard's iteration with Doob's inequality. The solution is continuous in the start and the time (Section 5.4), and it is a Markov process (Section 5.5). Linear equations are solved in closed form (Section 5.6). Sections 5.7 and 5.8 relax the growth and the smoothness of the coefficients. Section 5.9 proves that the scheme of Euler and Maruyama has the strong order $\frac12$, and Section 5.10 compares it with Euler's method for ordinary equations.
 
 ## Goals
 
@@ -12,11 +12,11 @@ After this chapter you can:
 
 - state what a strong solution and pathwise uniqueness are;
 - prove existence and uniqueness for Lipschitz coefficients by Picard's iteration and Grönwall's lemma;
-- find a version of the solution that is continuous in the start and the time, and prove the Markov property;
-- solve linear equations, and compute the laws of geometric Brownian motion, the Ornstein-Uhlenbeck process and the bridge;
-- decide whether a solution explodes with a Lyapunov function;
+- build a flow of solutions and prove the Markov property;
+- solve linear equations;
+- rule out explosion with a Lyapunov function;
 - prove pathwise uniqueness for the equation of Cox, Ingersoll and Ross;
-- simulate an equation with the schemes of Euler and Maruyama and of Milstein, and measure their orders.
+- simulate an equation and measure the order of the scheme.
 
 ## Prerequisites
 

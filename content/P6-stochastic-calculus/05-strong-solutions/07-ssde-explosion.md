@@ -2,7 +2,7 @@
 title: "Explosion"
 ---
 
-The growth condition in @eq:ssde-lipschitz cannot simply be dropped. Already without noise, an equation with a smooth drift may have a solution that runs off to infinity in finite time.
+The growth condition in @eq:ssde-lipschitz cannot simply be dropped: already without noise, a solution may run off to infinity in finite time.
 
 ::: example ex:ssde-blowup (A solution that explodes)
 The equation $x' = x^2$ with $x(0) = x_0 > 0$ has the solution $x(t) = x_0/(1 - x_0 t)$, since $x' = x_0^2/(1 - x_0 t)^2 = x^2$. It tends to $\infty$ as $t \uparrow 1/x_0$, so the explosion time is $1/x_0$, and from $x_0 = 1$ the solution explodes at $t = 1$. The drift $x^2$ is Lipschitz on every bounded set, and it is the growth that fails.
@@ -36,7 +36,7 @@ $$ e^{-c (t \wedge \tau_N)} V(X_{t \wedge \tau_N}) = V(x) + \int_0^{t \wedge \ta
 Before $\tau_N$ the path stays in the ball of radius $N$, where $\nabla V^{\mathsf T} \sigma$ is bounded. So the last integral is a martingale with mean $0$ by @cor:itoi-isometry, and the middle integral is at most $0$. Taking means, $\mathbb{E} \, e^{-c (t \wedge \tau_N)} V(X_{t \wedge \tau_N}) \le V(x)$. On $\{ \tau_N \le t \}$ the integrand on the left is at least $e^{-ct} v_N$, since $\lvert X_{\tau_N} \rvert = N$, and $V \ge 0$ elsewhere. So $e^{-ct} v_N \, \mathbb{P}(\tau_N \le t) \le V(x)$. Finally $\{ \zeta \le t \} \subseteq \{ \tau_N \le t \}$ for every $N$, and the bound tends to $0$ as $N \to \infty$.
 :::
 
-The function $V$ is a Lyapunov function, and $\mathcal{L} V \le c V$ says that $\mathbb{E} V(X_t)$ grows at most like $e^{ct}$. Two choices cover the common cases. If $b$ and $\sigma$ grow at most linearly, $\lvert b(x) \rvert + \lvert \sigma(x) \rvert \le K (1 + \lvert x \rvert)$, take $V(x) = 1 + \lvert x \rvert^2$. Then $\mathcal{L} V = 2 x \cdot b(x) + \lvert \sigma(x) \rvert^2 \le 2K \lvert x \rvert (1 + \lvert x \rvert) + K^2 (1 + \lvert x \rvert)^2 \le c V$ with $c = 3K + 2K^2$, since $2 \lvert x \rvert \le 1 + \lvert x \rvert^2$. So locally Lipschitz coefficients with linear growth never explode. A drift that points inwards may grow fast: @exr:ssde-cubic shows with the same $V$ that $dX = -X^3 \, dt + dB$ does not explode. In @ex:ssde-blowup the drift points outwards, and no such $V$ exists, since the solution explodes. @fig:ssde-explosion shows both behaviours.
+The function $V$ is a Lyapunov function, and $\mathcal{L} V \le c V$ says that $\mathbb{E} V(X_t)$ grows at most like $e^{ct}$. If $\lvert b(x) \rvert + \lvert \sigma(x) \rvert \le K (1 + \lvert x \rvert)$, take $V(x) = 1 + \lvert x \rvert^2$. Then $\mathcal{L} V = 2 x \cdot b(x) + \lvert \sigma(x) \rvert^2 \le 2K \lvert x \rvert (1 + \lvert x \rvert) + K^2 (1 + \lvert x \rvert)^2 \le c V$ with $c = 3K + 2K^2$, since $2 \lvert x \rvert \le 1 + \lvert x \rvert^2$. So locally Lipschitz coefficients with linear growth never explode. A drift that points inwards may grow fast: @exr:ssde-cubic shows with the same $V$ that $dX = -X^3 \, dt + dB$ does not explode. @fig:ssde-explosion shows both behaviours.
 
 ::: figure fig:ssde-explosion {fig=p6-ssde-explosion width=0.95}
 (a) Five paths of the scheme of Euler and Maruyama for $dX = X^2 \, dt + 0.5 \, dB$ from $1$ (thin), each drawn until it leaves $[-5, 20]$, and the solution $1/(1 - t)$ of $x' = x^2$ from $1$ (dashed), which explodes at $t = 1$. (b) Five paths of $dX = -X^3 \, dt + dB$ from $3$ on $[0, 10]$. The drift brings them to the interval $[-2, 2]$ within a short time, and they stay near it.

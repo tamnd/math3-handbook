@@ -2,7 +2,7 @@
 title: "Flows"
 ---
 
-@thm:ssde-existence gives, for each start $x$, a solution $X^x$ that is unique up to a null set. The null set depends on $x$, and there are uncountably many starts. So the map $(t, x) \mapsto X^x_t$ is so far defined only up to a null set for each $x$, and nothing is known about its continuity in $x$. This section finds a version that is continuous in both variables, by the theorem of Kolmogorov and Chentsov. That theorem needs moments of high order, and these come from the inequality of Burkholder, Davis and Gundy.
+@thm:ssde-existence gives, for each start $x$, a solution $X^x$ that is unique up to a null set depending on $x$. With uncountably many starts, nothing is yet known about the continuity in $x$. This section finds a version continuous in both variables by the theorem of Kolmogorov and Chentsov, with moments of high order from the inequality of Burkholder, Davis and Gundy.
 
 Let $p \ge 2$, let $0 \le s < t$, and let $H$ be a progressive process in $\mathbb{R}^{d \times m}$ with $\mathbb{E} \int_s^t \lvert H_r \rvert^p \, dr < \infty$. The process $M_u = \int_0^u \mathbf{1}_{(s, t]}(r) H_r \, dB_r$ has the components $M^i$ with $\langle M^i \rangle_t \le \int_s^t \lvert H_r \rvert^2 \, dr$. By @thm:bdg-bdg for each $M^i$, by $\lvert M \rvert^p \le d^{p/2 - 1} \sum_i \lvert M^i \rvert^p$, and by Hölder's inequality $(\int_s^t \lvert H \rvert^2 \, dr)^{p/2} \le (t - s)^{p/2 - 1} \int_s^t \lvert H \rvert^p \, dr$,
 $$ \mathbb{E} \sup_{s \le u \le t} \Big\lvert \int_s^u H_r \, dB_r \Big\rvert^p \le C_p d^{p/2} (t - s)^{p/2 - 1} \, \mathbb{E} \int_s^t \lvert H_r \rvert^p \, dr , $$ {#eq:ssde-bdg-holder}
@@ -32,21 +32,21 @@ by part 1.
 For @eq:ssde-moments, split $X^x_t - X^y_s = (X^x_t - X^y_t) + (X^y_t - X^y_s)$ and use parts 2 and 3 with $\lvert y \rvert \le R$.
 :::
 
-The constant in part 3 grows with $\lvert x \rvert$, and @eq:ssde-moments needs the bound $R$ on the starts. This is harmless, since the theorem of Kolmogorov and Chentsov is applied on bounded cubes.
+The bound $R$ on the starts is harmless, since the theorem of Kolmogorov and Chentsov is applied on bounded cubes.
 
 ::: theorem thm:ssde-flow (A continuous flow)
 Let $b$ and $\sigma$ satisfy @eq:ssde-lipschitz. There is a map $(t, x, \omega) \mapsto Y_t(x, \omega)$ such that $(t, x) \mapsto Y_t(x, \omega)$ is continuous on $[0, \infty) \times \mathbb{R}^d$ for every $\omega$, and $Y(x)$ is indistinguishable from $X^x$ for every $x$. It is locally Hölder continuous of each order less than $\frac12$.
 :::
 
 ::: proof
-Fix $n$, and let $Q_n = [0, n] \times [-n, n]^d$, a box in $\mathbb{R}^{1 + d}$. For points $z = (t, x)$ and $z' = (s, y)$ of $Q_n$ write $\lvert z - z' \rvert$ for their distance. Since $\lvert x - y \rvert \le 2 n \sqrt d$ and $\lvert t - s \rvert \le n$, @eq:ssde-moments with $R = n \sqrt d$ gives
+Fix $n$, let $Q_n = [0, n] \times [-n, n]^d$, and let $z = (t, x)$ and $z' = (s, y)$ be points of $Q_n$. Since $\lvert x - y \rvert \le 2 n \sqrt d$ and $\lvert t - s \rvert \le n$, @eq:ssde-moments with $R = n \sqrt d$ gives
 $$ \mathbb{E} \lvert X^x_t - X^y_s \rvert^p \le C' \lvert z - z' \rvert^{p/2} $$
 for a constant $C'$. Choose $p > 2(d + 1)$, so that $p/2 = (d + 1) + \beta$ with $\beta > 0$. An affine map takes $[0, 1]^{d + 1}$ onto $Q_n$ and changes distances by a bounded factor. Apply @thm:bmc-chentsov-fields with $\alpha = p$ to each component of the family $(X^x_t)_{(t, x) \in Q_n}$. It gives a modification $Y^{(n)}$ on $Q_n$, Hölder continuous of each order less than $\beta/p$.
 
 The fields $Y^{(n)}$ and $Y^{(n + 1)}$ agree almost surely at each point of $Q_n$, hence at all points of $Q_n$ with rational coordinates at once, and by continuity on all of $Q_n$. Outside the union of these countably many null sets, put $Y = Y^{(n)}$ on $Q_n$, and put $Y = 0$ on the union. This $Y$ is continuous on $[0, \infty) \times \mathbb{R}^d$ for every $\omega$. For fixed $x$, the processes $Y(x)$ and $X^x$ are continuous in $t$ and agree almost surely at each rational $t$, so they are indistinguishable. As $p \to \infty$ the orders $\beta/p = \frac12 - (d + 1)/p$ tend to $\frac12$.
 :::
 
-The map $Y$ is the **stochastic flow** of the equation: for each $\omega$ it moves every start $x$ along its own path. From now on $X^x_t$ denotes $Y_t(x)$, so that $X^x_t(\omega)$ is defined for all $x$ at once and is continuous. In the variable $x$ alone, part 2 of @prop:ssde-moments and the same theorem give Hölder continuity of each order less than $1$. For coefficients that do not depend on $t$, Kunita proved more: for each $t$, almost surely, the map $x \mapsto X^x_t$ is a homeomorphism of $\mathbb{R}^d$, and it is a diffeomorphism if $b$ and $\sigma$ are smooth with bounded derivatives [@kunita1990]. This is stated without proof. In dimension one a part of it is elementary: two solutions that meet stay together, by pathwise uniqueness after the time of the meeting, so the order of the starts is kept (@fig:ssde-flow).
+The map $Y$ is the **stochastic flow** of the equation: for each $\omega$ it moves every start $x$ along its own path. From now on $X^x_t$ denotes $Y_t(x)$, defined for all $x$ at once. For coefficients that do not depend on $t$, Kunita proved more, stated here without proof: for each $t$, almost surely, $x \mapsto X^x_t$ is a homeomorphism of $\mathbb{R}^d$, and a diffeomorphism if $b$ and $\sigma$ are smooth with bounded derivatives [@kunita1990]. In dimension one, two solutions that meet stay together after the meeting, so the order of the starts is kept (@fig:ssde-flow).
 
 ::: figure fig:ssde-flow {fig=p6-ssde-flow width=0.95}
 The flow of $dX = \sin X \, dt + (0.5 + 0.25 \cos X) \, dB$ for the $13$ starts $-3, -2.5, \dots, 3$, driven by one Brownian path on $[0, 5]$. The drift pushes the starts in $(0, 3]$ towards $\pi$ and those in $[-3, 0)$ towards $-\pi$. The curves come close but keep their order.
