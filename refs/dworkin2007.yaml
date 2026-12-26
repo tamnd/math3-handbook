@@ -1,0 +1,10 @@
+key: dworkin2007
+type: report
+authors: [Morris Dworkin]
+title: "Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC"
+series: NIST Special Publication 800-38D
+publisher: National Institute of Standards and Technology
+year: 2007
+doi: 10.6028/NIST.SP.800-38D
+open: true
+note: Specifies GCM, counter mode with the hash GHASH over the field with 2^128 elements, the multiplication of blocks in Section 6.3 and the encryption with associated data in Section 7.1.
