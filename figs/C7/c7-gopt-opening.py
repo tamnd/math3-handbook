@@ -32,7 +32,7 @@ for r, s in combinations(ROAD, 2):
 ALT = ("A map of eight towns on a grid: A at (0, 0), B at (2, 3), C at (5, 1), D at (6, 5), E at (3, 6), F at (9, 2), "
        "G at (8, 7) and H at (0, 5). Twelve straight roads with their lengths: BE 4, BH 4, DE 4, DG 4, EH 4, AB 5, "
        "AH 5, BC 5, CD 5, CF 5, AC 6 and FG 6.")
-POS = {"A": "below", "B": "below right", "C": "below", "D": "above left", "E": "above", "F": "right", "G": "above",
+POS = {"A": "below", "B": "right", "C": "below", "D": "right", "E": "above", "F": "right", "G": "above",
        "H": "above"}
 
 

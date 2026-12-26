@@ -61,11 +61,11 @@ ALT = ("Five copies of the map of the eight towns, each with some thick roads. R
        "AH, 38 km. Split: the towns C, E, G and H are squares, the other four are dots, and the ten roads between the "
        "two groups are thick, 48 km; the two thin roads are EH and AB.")
 assert sorted(set(ROAD) - set(split(SIDE))) == ["AB", "EH"]
-POS = {"A": "below", "B": "below right", "C": "below", "D": "above left", "E": "above", "F": "right", "G": "above",
+POS = {"A": "below", "B": "right", "C": "below", "D": "right", "E": "above", "F": "right", "G": "above",
        "H": "above"}
 
 
-@figure("c7-gopt-five-answers", size=(FULL, 3.1), panels=5, cols=3, alt=ALT)
+@figure("c7-gopt-five-answers", size=(FULL, 3.6), panels=5, cols=3, alt=ALT)
 def five(*cs):
     for c, (name, roads, value) in zip(cs, PANELS):
         for r in ROAD:
@@ -81,4 +81,4 @@ def five(*cs):
                 c.label((x, y), v, pos=POS[v], size="scriptsize", gap=3.4)
             else:
                 c.point((x, y), v, pos=POS[v], r=1.7, size="scriptsize")
-        c.text((4.5, -1.9), f"{name}: {value} km", pos="center", size="footnotesize")
+        c.text((4.5, -2.5), f"{name}: {value} km", pos="center", size="footnotesize")

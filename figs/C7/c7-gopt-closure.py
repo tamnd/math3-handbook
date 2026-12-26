@@ -46,7 +46,7 @@ def closure(a, b):
         (x0, y0), (x1, y1) = AT[u], AT[v]
         n = math.hypot(x1 - x0, y1 - y0)
         ox, oy = -(y1 - y0) / n * 0.36, (x1 - x0) / n * 0.36
-        s, t = 0.2, 0.8
+        s, t = {"TQ": (0.12, 0.66), "QR": (0.34, 0.84)}.get(u + v, (0.2, 0.8))
         a.arrow((x0 + s * (x1 - x0) + ox, y0 + s * (y1 - y0) + oy), (x0 + t * (x1 - x0) + ox, y0 + t * (y1 - y0) + oy),
                 color="accent", width=0.8)
     for u, v in combinations(V, 2):

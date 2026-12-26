@@ -32,7 +32,7 @@ ALT = ("Left: five pairs of bars for the things 1 to 5. The hollow bars show the
 
 @figure("c7-gopt-knapsack", size=(FULL, 2.2), panels=2, aspect="auto", ratios=(1, 1.3), alt=ALT)
 def knapsack(a, b):
-    a.view(0.2, 5.9, -5, 47)
+    a.view(0.2, 6.3, -5, 47)
     a.axes(0.4, 5.7, 0, 45, xlabel="i", ylabel="", origin=(0.4, 0), zero="", xticks=[1, 2, 3, 4, 5],
            yticks=[10, 20, 30, 40])
     for i, (v, r) in enumerate(zip(VALUES, ROUND), 1):

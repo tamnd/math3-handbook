@@ -17,7 +17,7 @@ assert covers("ABCEG") and not any(covers(S) for S in combinations(TOWN, 4))
 ALT = ("Two copies of the map of the eight towns. Left: the roads BE, AC and FG are thick, and their ends A, B, C, E, F "
        "and G are filled squares; D and H are hollow dots. Right: the towns A, B, C, E and G are filled squares; D, F "
        "and H are hollow dots. In both maps each road has at least one end that is a square.")
-POS = {"A": "below", "B": "below right", "C": "below", "D": "above left", "E": "above", "F": "right", "G": "above",
+POS = {"A": "below", "B": "right", "C": "below", "D": "right", "E": "above", "F": "right", "G": "above",
        "H": "above"}
 
 
