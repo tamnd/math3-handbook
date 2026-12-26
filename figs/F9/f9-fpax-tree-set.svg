@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.85pt" height="97.69pt" viewBox="0 0 334.85 97.69">
 <!-- figure f9-fpax-tree-set from figs/F9/f9-fpax-tree-set.py, function trees; no label -->
-<metadata id="m3-figure">{"name": "f9-fpax-tree-set", "source": "figs/F9/f9-fpax-tree-set.py", "function": "trees", "labels": [], "sha256": "4304005876aa19880f5f9b8282667e505ae17ace0ea83be7b05622b9a9a0726d", "alt": "Two trees. The left tree has two branches at the root, with the labels false and true. The branch false ends at once. The branch true goes to a point with one more branch below it. The right tree has infinitely many branches at the root, with the labels 0, 1, 2, 3 and dots. The branch 0 ends at once. Each other branch goes to a point with one more branch below it. Below both trees is the same set, {0, {0}}."}</metadata>
+<metadata id="m3-figure">{"name": "f9-fpax-tree-set", "source": "figs/F9/f9-fpax-tree-set.py", "function": "trees", "labels": [], "sha256": "3dff7f6fb0274ada742712dc6b637df850ed1ffb045ad89977052dbc0cb8e3a0", "alt": "Two trees. The left tree has two branches at the root, with the labels false and true. The branch false ends at once. The branch true goes to a point with one more branch below it. The right tree has infinitely many branches at the root, with the labels 0, 1, 2, 3 and dots. The branch 0 ends at once. Each other branch goes to a point with one more branch below it. Below both trees is the same set, {∅, {∅}}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

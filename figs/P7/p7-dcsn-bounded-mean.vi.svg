@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.19pt" height="140.73pt" viewBox="0 0 377.19 140.73">
 <!-- figure p7-dcsn-bounded-mean from figs/P7/p7-dcsn-bounded-mean.py, function bounded; fig:dcsn-bounded-mean -->
-<metadata id="m3-figure">{"name": "p7-dcsn-bounded-mean", "source": "figs/P7/p7-dcsn-bounded-mean.py", "function": "bounded", "labels": ["fig:dcsn-bounded-mean"], "sha256": "8c8ed5a6bd697ffe812ca863483fcfddc94360c4c9ade4861b9fc31e6068d7e7", "alt": "(a) Three increasing curves through 0 that level off at the heights 0.5, 1 and 1.5 on the right and at the opposite heights on the left, with a dotted diagonal line. (b) Three curves. The one for m = 0.5 is short and lowest at 0. The one for m = 1 is a little lower at 0 than at its ends. The one for m = 1.5 has a high top at 0 above the height 1 and is lower at its ends."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dcsn-bounded-mean", "source": "figs/P7/p7-dcsn-bounded-mean.py", "function": "bounded", "labels": ["fig:dcsn-bounded-mean"], "sha256": "8c8ed5a6bd697ffe812ca863483fcfddc94360c4c9ade4861b9fc31e6068d7e7", "alt": "(a) Ba đường cong tăng đi qua 0, gần như nằm ngang ở các độ cao 0.5, 1 và 1.5 về bên phải và ở các độ cao đối của chúng về bên trái, cùng một đường chéo nét chấm. (b) Ba đường cong. Đường với m = 0.5 ngắn và thấp nhất tại 0. Đường với m = 1 tại 0 thấp hơn một chút so với tại hai đầu. Đường với m = 1.5 có đỉnh cao tại 0, trên độ cao 1, và thấp hơn tại hai đầu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4800,6 +4800,44 @@
   home: P5/05-source-coding/07-srcd-arithmetic
   prerequisites: [shannon-fano-elias-code]
 
+# P5 Information Theory, Chapter 6
+- id: universal-code
+  term:
+    en: universal code
+    vi: mã phổ dụng
+  forms:
+    en: [universal codes]
+    vi: []
+  home: P5/06-universal-coding/02-lziv-redundancy
+  prerequisites: [entropy-rate]
+- id: regret-code
+  term:
+    en: regret of a code
+    vi: độ hối tiếc của một mã
+  forms:
+    en: [regret]
+    vi: [độ hối tiếc]
+  home: P5/06-universal-coding/02-lziv-redundancy
+  prerequisites: [kullback-leibler-divergence]
+- id: krichevsky-trofimov-estimator
+  term:
+    en: Krichevsky-Trofimov estimator
+    vi: ước lượng Krichevsky-Trofimov
+  forms:
+    en: [estimator of Krichevsky and Trofimov]
+    vi: []
+  home: P5/06-universal-coding/03-lziv-kt
+  prerequisites: [regret-code]
+- id: lempel-ziv-parsing
+  term:
+    en: Lempel-Ziv parsing
+    vi: phép tách Lempel-Ziv
+  forms:
+    en: []
+    vi: []
+  home: P5/06-universal-coding/05-lziv-parsing
+  prerequisites: [entropy-rate]
+
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
   term:

@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-shea-lattice.py in Vietnamese.
+alt:
+  p5-shea-lattice: "Bốn hộp xếp thành hình thoi. Hộp trên cùng là hợp {1, 2, 3} với entropy 2. Hai hộp ở giữa là S = {1, 2} và T = {1, 3}, mỗi hộp có entropy 1.5. Hộp dưới cùng là giao {1} với entropy 0.811. Các đường nối mỗi hộp ở giữa với hộp trên cùng và với hộp dưới cùng."
