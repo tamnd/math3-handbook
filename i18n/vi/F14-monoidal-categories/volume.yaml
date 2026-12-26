@@ -1,0 +1,25 @@
+code: F14
+title: "Phạm trù monoidal"
+slug: monoidal-categories
+level: graduate
+year: 5
+budget: 425
+prerequisites: [F6, A8]
+lean_lib: F14
+chapters:
+  - 01-monoidal-categories
+  - 02-coherence
+  - 03-string-diagrams
+  - 04-hopf-algebras
+  - 05-braided-categories
+  - 06-rigid-categories
+  - 07-enriched-categories
+  - 08-coends-day-convolution
+  - 09-representation-categories
+  - 10-tannaka-finite-groups
+  - 11-tannakian-categories
+  - 12-deligne-theorem
+source: content/F14-monoidal-categories/volume.yaml
+source_hash: "a7ee5bc0"
+translator: agent
+reviewed_by: ""

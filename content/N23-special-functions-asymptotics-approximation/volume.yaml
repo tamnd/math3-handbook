@@ -3,7 +3,7 @@ title: Special Functions, Asymptotics and Approximation
 slug: special-functions-asymptotics-approximation
 level: graduate
 year: 5
-budget: 577
+budget: 583
 prerequisites: [N4, N8]
 lean_lib: N23
 chapters:

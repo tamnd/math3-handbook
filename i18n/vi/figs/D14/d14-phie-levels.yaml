@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-phie-levels.py in Vietnamese.
+'level 0': 'mức 0'
+'level 1': 'mức 1'
+'level 2': 'mức 2'
+'level 3': 'mức 3'
+alt:
+  d14-phie-levels: "Một tháp các lớp, được nối bằng những đường đi lên từ một lớp tới một lớp lớn hơn. Dưới cùng là P, tức là Delta 1. Phía trên là Sigma 1, tức là NP, ở bên trái và Pi 1, tức là coNP, ở bên phải. Cả hai lớp này có đường đi lên tới Delta 2 ở giữa. Từ Delta 2 có đường đi lên tới Sigma 2 ở bên trái và Pi 2 ở bên phải, và cả hai lớp này có đường đi lên tới Delta 3. Phía trên là Sigma 3 và Pi 3, rồi đến các đường nét chấm, rồi đến PH, và trên cùng là PSPACE. Các chữ màu xám ở bên trái ghi tên các mức."

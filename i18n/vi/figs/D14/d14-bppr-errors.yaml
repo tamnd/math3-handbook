@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bppr-errors.py in Vietnamese.
+alt:
+  d14-bppr-errors: "Bốn cặp thanh trên đoạn từ 0 đến 1. Với RP, thanh trên đi từ 1/2 đến 1, và bên dưới chỉ có một chấm ở 0. Với coRP có một chấm ở 1, và thanh dưới đi từ 0 đến 1/2. Với BPP, thanh trên đi từ 2/3 đến 1 và thanh dưới đi từ 0 đến 1/3. Với PP, hai thanh đi từ 1/2 đến 1 và từ 0 đến 1/2. Đầu bên trái của thanh trên là một chấm rỗng, và đầu bên phải của thanh dưới là một chấm tô đặc."

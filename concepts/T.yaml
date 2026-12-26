@@ -3898,3 +3898,111 @@
     vi: định lý Adamczewski-Bugeaud
   home: T8/09-subspace-theorem/09-dsub-uses
   prerequisites: [p-adic-subspace-theorem, algebraic-number]
+- id: thue-equation
+  term:
+    en: Thue equation
+    vi: phương trình Thue
+  home: T8/10-thue-s-unit-equations/01-dsun-opening
+  prerequisites: [thue-theorem-approximation]
+- id: hypergeometric-method
+  term:
+    en: hypergeometric method
+    vi: phương pháp siêu bội
+  home: T8/10-thue-s-unit-equations/04-dsun-hypergeometric
+  prerequisites: [pade-approximant, thue-equation]
+- id: thue-mahler-equation
+  term:
+    en: Thue-Mahler equation
+    vi: phương trình Thue-Mahler
+  home: T8/10-thue-s-unit-equations/06-dsun-counting
+  prerequisites: [thue-equation]
+- id: nondegenerate-solution
+  term:
+    en: nondegenerate solution
+    vi: nghiệm không suy biến
+  home: T8/10-thue-s-unit-equations/07-dsun-more
+  prerequisites: [s-unit-equation]
+- id: abc-conjecture
+  term:
+    en: abc conjecture
+    vi: giả thuyết abc
+  home: T8/10-thue-s-unit-equations/08-dsun-abc
+  prerequisites: [prime-factorization]
+- id: mason-stothers-theorem
+  term:
+    en: Mason-Stothers theorem
+    vi: định lý Mason-Stothers
+  home: T8/10-thue-s-unit-equations/08-dsun-abc
+  prerequisites: [polynomial-ring, wronskian]
+- id: siegel-integral-points-theorem
+  term:
+    en: Siegel's theorem on integral points
+    vi: định lý Siegel về điểm nguyên
+  home: T8/10-thue-s-unit-equations/09-dsun-integral-points
+  prerequisites: [thue-equation]
+- id: gallagher-zero-one-law
+  term:
+    en: Gallagher's zero-one law
+    vi: luật 0-1 Gallagher
+  home: T8/11-metric-approximation/02-dmet-zero-one
+  prerequisites: [density-point, euler-phi]
+- id: duffin-schaeffer-theorem
+  term:
+    en: Duffin-Schaeffer theorem
+    vi: định lý Duffin-Schaeffer
+  home: T8/11-metric-approximation/03-dmet-duffin-schaeffer
+  prerequisites: [gallagher-zero-one-law]
+- id: duffin-schaeffer-conjecture
+  term:
+    en: Duffin-Schaeffer conjecture
+    vi: giả thuyết Duffin-Schaeffer
+  home: T8/11-metric-approximation/04-dmet-koukoulopoulos-maynard
+  prerequisites: [duffin-schaeffer-theorem]
+- id: koukoulopoulos-maynard-theorem
+  term:
+    en: Koukoulopoulos-Maynard theorem
+    vi: định lý Koukoulopoulos-Maynard
+  home: T8/11-metric-approximation/04-dmet-koukoulopoulos-maynard
+  prerequisites: [duffin-schaeffer-conjecture]
+- id: very-well-approximable
+  term:
+    en: very well approximable
+    vi: xấp xỉ rất tốt
+  home: T8/11-metric-approximation/05-dmet-jarnik
+  prerequisites: [irrationality-exponent]
+- id: jarnik-besicovitch-theorem
+  term:
+    en: Jarník-Besicovitch theorem
+    vi: định lý Jarník-Besicovitch
+  home: T8/11-metric-approximation/05-dmet-jarnik
+  prerequisites: [very-well-approximable, hausdorff-dimension]
+- id: mass-transference-principle
+  term:
+    en: mass transference principle
+    vi: nguyên lý chuyển khối lượng
+  home: T8/11-metric-approximation/05-dmet-jarnik
+  prerequisites: [hausdorff-dimension]
+- id: schmidt-game
+  term:
+    en: Schmidt's game
+    vi: trò chơi Schmidt
+  home: T8/11-metric-approximation/06-dmet-schmidt-game
+  prerequisites: [badly-approximable-vector]
+- id: winning-set
+  term:
+    en: winning set
+    vi: tập thắng
+  home: T8/11-metric-approximation/06-dmet-schmidt-game
+  prerequisites: [schmidt-game]
+- id: khinchin-groshev-theorem
+  term:
+    en: Khinchin-Groshev theorem
+    vi: định lý Khinchin-Groshev
+  home: T8/11-metric-approximation/07-dmet-groshev
+  prerequisites: [duffin-schaeffer-theorem]
+- id: littlewood-conjecture
+  term:
+    en: Littlewood's conjecture
+    vi: giả thuyết Littlewood
+  home: T8/11-metric-approximation/08-dmet-littlewood
+  prerequisites: [badly-approximable-vector]

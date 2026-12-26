@@ -1,0 +1,12 @@
+key: stein1955
+type: article
+authors: [Charles Stein]
+title: A necessary and sufficient condition for admissibility
+journal: The Annals of Mathematical Statistics
+volume: 26
+number: 3
+year: 1955
+pages: 518-522
+doi: 10.1214/aoms/1177728497
+open: true
+note: Characterizes the admissible rules by sequences of priors.

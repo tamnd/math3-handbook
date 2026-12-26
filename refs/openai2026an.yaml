@@ -1,0 +1,11 @@
+key: openai2026an
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The Exponential Time Hypothesis is False"
+series: "Preprint of October 25, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf
+open: true
+note: Claims an algorithm that counts the satisfying assignments of a k-CNF with n variables in time 2^(o(n)), and from it circuit lower bounds larger than each constant times n for a set in E with an oracle in NP, for infinitely many lengths. Not refereed.
