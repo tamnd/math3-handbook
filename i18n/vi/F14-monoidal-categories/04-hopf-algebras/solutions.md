@@ -70,7 +70,7 @@ Phép đối xứng giữ nguyên $g \otimes g$, nên $\sigma \circ \Delta = \De
 :::
 
 ::: solution exr:hpfm-matrix-dual
-Gọi $f_{ij}$ là cơ sở đối ngẫu của $e_{ij}$. Khi đó $(f_{ij} * f_{kl})(e_{ab}) = \sum_c f_{ij}(e_{ac}) f_{kl}(e_{cb})$. Một số hạng bằng 1 khi và chỉ khi $a = i$, $c = j = k$ và $b = l$. Vậy $f_{ij} * f_{kl}$ là $f_{il}$ nếu $j = k$ và bằng 0 nếu không. Đây là quy tắc của các ma trận $e_{ij}$. Đơn vị là $\varepsilon = \sum_i f_{ii}$.
+Gọi $f_{ij}$ là cơ sở đối ngẫu của $e_{ij}$. Khi đó $(f_{ij} * f_{kl})(e_{ab}) = \sum_c f_{ij}(e_{ac}) f_{kl}(e_{cb})$. Một số hạng bằng 1 khi và chỉ khi $a = i$, $c = j = k$ và $b = l$. Vậy $f_{ij} * f_{kl}$ là $f_{il}$ nếu $j = k$ và bằng 0 trong các trường hợp khác. Đây là quy tắc của các ma trận $e_{ij}$. Đơn vị là $\varepsilon = \sum_i f_{ii}$.
 :::
 
 ::: solution exr:hpfm-maps
@@ -80,11 +80,11 @@ Gọi $f_{ij}$ là cơ sở đối ngẫu của $e_{ij}$. Khi đó $(f_{ij} * f_
 
 ::: solution exr:hpfm-functions
 1. Các hàm $\delta_m \otimes \delta_n$ ứng với một cơ sở của không gian các hàm trên $M \times M$, nên $K^M \otimes K^M$ là đại số của các hàm này. Cả hai vế của luật đối kết hợp là $(l, m, n) \mapsto f(lmn)$. Các luật đối đơn vị là $f(1n) = f(n)$ và $f(m1) = f(m)$. Ngoài ra $\Delta(f f')(m, n) = f(mn) f'(mn)$, nên $\Delta$ tương thích với tích, và nó đưa hàm hằng 1 đến 1. Ánh xạ $\varepsilon$ là phép lấy giá trị tại 1, một đồng cấu.
-2. $\Delta(f) = f \otimes f$ nói rằng $f(mn) = f(m) f(n)$, và $\varepsilon(f) = 1$ nói rằng $f(1) = 1$. Vậy các phần tử kiểu nhóm là các đồng cấu từ $M$ đến $K$ với phép nhân của $K$. Chúng độc lập trong một không gian có số chiều $|M|$ theo @prop:hpfm-grouplike.
+2. $\Delta(f) = f \otimes f$ nói rằng $f(mn) = f(m) f(n)$, và $\varepsilon(f) = 1$ nói rằng $f(1) = 1$. Vậy các phần tử kiểu nhóm là các đồng cấu từ $M$ đến vị nhóm nhân của $K$. Chúng độc lập trong một không gian có số chiều $|M|$ theo @prop:hpfm-grouplike.
 :::
 
 ::: solution exr:hpfm-matrices
-Trong một song đại số, $\varepsilon \colon M_n(K) \to K$ là một đồng cấu đại số với $\varepsilon(1) = 1$. Với $i \neq j$ ta có $e_{ij}^2 = 0$, nên $\varepsilon(e_{ij})^2 = 0$ và $\varepsilon(e_{ij}) = 0$. Khi đó $\varepsilon(e_{ii}) = \varepsilon(e_{ij}) \varepsilon(e_{ji}) = 0$ với mỗi $i$, với một $j \neq i$ nào đó. Vậy $\varepsilon(1) = \sum_i \varepsilon(e_{ii}) = 0$, mâu thuẫn.
+Trong một song đại số, $\varepsilon \colon M_n(K) \to K$ là một đồng cấu đại số với $\varepsilon(1) = 1$. Với $i \neq j$ ta có $e_{ij}^2 = 0$, nên $\varepsilon(e_{ij})^2 = 0$ và $\varepsilon(e_{ij}) = 0$. Khi đó $\varepsilon(e_{ii}) = \varepsilon(e_{ij}) \varepsilon(e_{ji}) = 0$ với mỗi $i$, trong đó $j \neq i$ là một chỉ số nào đó. Vậy $\varepsilon(1) = \sum_i \varepsilon(e_{ii}) = 0$, mâu thuẫn.
 :::
 
 ::: solution exr:hpfm-matrix-functions
@@ -95,7 +95,7 @@ Trong một song đại số, $\varepsilon \colon M_n(K) \to K$ là một đồn
 ::: solution exr:hpfm-sl2
 Đặt $D = ad - bc$. Theo @exr:hpfm-matrix-functions, $\Delta(D) = D \otimes D$ và $\varepsilon(D) = 1$. Trong $A \otimes A$, ảnh của $\Delta(D)$ là $1 \otimes 1$. Vậy $\Delta$ và $\varepsilon$ được xác định trên thương $A$, và các tiên đề đúng ở đó.
 
-Ánh xạ đối cực đến từ ma trận nghịch đảo: $S(a) = d$, $S(b) = -b$, $S(c) = -c$, $S(d) = a$. Điều này tương thích với $ad - bc = 1$, và $A$ giao hoán, nên $S$ mở rộng thành một đồng cấu cũng đảo thứ tự các tích. Theo @lem:hpfm-generators, ta kiểm tra các phần tử sinh. Với $a$ ta có $\Delta(a) = a \otimes a + b \otimes c$, và $S(a) a + S(b) c = da - bc = 1 = \varepsilon(a)$. Với $b$ ta có $\Delta(b) = a \otimes b + b \otimes d$, và $S(a) b + S(b) d = db - bd = 0$. Các phần tử sinh $c$ và $d$ và phía bên kia là các phần tử còn lại của cũng hai tích ma trận ấy.
+Ánh xạ đối cực nhận được từ ma trận nghịch đảo: $S(a) = d$, $S(b) = -b$, $S(c) = -c$, $S(d) = a$. Điều này tương thích với $ad - bc = 1$, và $A$ giao hoán, nên $S$ mở rộng thành một đồng cấu, và đồng cấu này cũng đảo thứ tự các tích. Theo @lem:hpfm-generators, ta kiểm tra các phần tử sinh. Với $a$ ta có $\Delta(a) = a \otimes a + b \otimes c$, và $S(a) a + S(b) c = da - bc = 1 = \varepsilon(a)$. Với $b$ ta có $\Delta(b) = a \otimes b + b \otimes d$, và $S(a) b + S(b) d = db - bd = 0$. Với các phần tử sinh $c$ và $d$ và với phía bên kia, ta gặp các phần tử còn lại của chính hai tích ma trận ấy.
 :::
 
 ::: solution exr:hpfm-dimension-two
@@ -124,11 +124,11 @@ example {K H : Type*} [Field K] [Ring H] [HopfAlgebra K H]
   simpa using hxy
 ```
 
-Mathlib có kết quả này mà không cần hai giả thiết ấy, là `HopfAlgebra.antipode_mul_antidistrib`.
+Mathlib có kết quả này mà không cần hai giả thiết ấy, với tên `HopfAlgebra.antipode_mul_antidistrib`.
 :::
 
 ::: solution exr:hpfm-grouplike-taft
-Cho $x^i g^j$ có bậc $i$, và $x^i g^j \otimes x^k g^l$ có bậc $i + k$. Phép nhân tương thích với bậc, và $\Delta(g)$ và $\Delta(x)$ có bậc 0 và 1. Vậy $\Delta$ đưa một phần tử bậc $i$ đến một phần tử bậc $i$. Cho $u$ có kiểu nhóm, và gọi $N$ là bậc lớn nhất xuất hiện trong $u$. Khi đó $\Delta(u)$ chỉ có các bậc không quá $N$. Nhưng $u \otimes u$ có một phần bậc $2N$ khác 0, là bình phương tensor của phần bậc $N$ của $u$. Vậy $2N \le N$ và $N = 0$. Do đó $u$ thuộc không gian sinh bởi các lũy thừa của $g$. Không gian này là đối đại số $K[\mathbb{Z}/n]$, và theo @prop:hpfm-grouplike các phần tử kiểu nhóm của nó là các lũy thừa của $g$.
+Ta gán cho $x^i g^j$ bậc $i$, và gán cho $x^i g^j \otimes x^k g^l$ bậc $i + k$. Phép nhân tương thích với bậc, còn $\Delta(g)$ và $\Delta(x)$ lần lượt có bậc 0 và 1. Vậy $\Delta$ đưa một phần tử bậc $i$ đến một phần tử bậc $i$. Cho $u$ có kiểu nhóm, và gọi $N$ là bậc lớn nhất xuất hiện trong $u$. Khi đó $\Delta(u)$ chỉ có các bậc không quá $N$. Nhưng $u \otimes u$ có một phần bậc $2N$ khác 0, là bình phương tensor của phần bậc $N$ của $u$. Vậy $2N \le N$ và $N = 0$. Do đó $u$ thuộc không gian sinh bởi các lũy thừa của $g$. Không gian này là đối đại số $K[\mathbb{Z}/n]$, và theo @prop:hpfm-grouplike các phần tử kiểu nhóm của nó là các lũy thừa của $g$.
 :::
 
 ::: solution exr:hpfm-frobenius-unique

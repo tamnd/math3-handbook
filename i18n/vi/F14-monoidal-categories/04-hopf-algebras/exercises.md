@@ -36,7 +36,7 @@ Cho $C$ là đối đại số các ma trận $n \times n$ trong @ex:hpfm-coalge
 Cho $M$ là một vị nhóm hữu hạn.
 
 1. Chứng minh rằng $K^M$ với $\Delta(f)(m, n) = f(mn)$ và $\varepsilon(f) = f(1)$ là một song đại số.
-2. Tìm các phần tử kiểu nhóm của nó. Suy ra rằng $M$ có nhiều nhất $|M|$ đồng cấu đến $K$ với phép nhân của $K$.
+2. Tìm các phần tử kiểu nhóm của nó. Suy ra rằng $M$ có nhiều nhất $|M|$ đồng cấu đến vị nhóm nhân của $K$.
 :::
 
 ::: exercise exr:hpfm-matrices {level=2}
@@ -94,5 +94,5 @@ Cho $H$ là một vị nhóm Hopf trong một phạm trù monoidal đối xứng
 ## Cùng trao đổi
 
 - Hãy dạy lại: giải thích cho một người bạn vì sao một tập hợp chỉ có một cách sao chép, còn một không gian vectơ có nhiều phép đối nhân. Hãy dùng hai mặt của một đồng xu, trước hết là một tập hợp, rồi là các vectơ cơ sở.
-- Một nhóm có thể được cho bởi một phép nhân và một đơn vị, và khi đó có nghịch đảo là một tính chất. Những phần nào của một đại số Hopf là dữ liệu, và những phần nào là tính chất?
+- Một nhóm có thể được cho bởi một phép nhân và một đơn vị, và khi đó việc có nghịch đảo là một tính chất. Những phần nào của một đại số Hopf là dữ liệu, và những phần nào là tính chất?
 - Dự án: mở rộng gói Go để nó tìm ánh xạ đối cực của một song đại số từ ánh xạ trượt. Thử nó trên các đại số vị nhóm của mọi vị nhóm có 3 phần tử.

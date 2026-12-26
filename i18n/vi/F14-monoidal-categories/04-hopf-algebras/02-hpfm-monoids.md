@@ -6,26 +6,26 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một [[monoid-object|vật vị nhóm]] $(M, \mu, \eta)$ có phép nhân $\mu \colon M \otimes M \to M$ và đơn vị $\eta \colon I \to M$ (@def:mcc-monoid-object). Trong tập hợp, đó là một vị nhóm, trong nhóm abel, đó là một vành, và trong không gian vectơ, đó là một đại số (@thm:mcc-monoid-objects). Vị nhóm tác động lên tập hợp, và vành tác động lên môđun. Định nghĩa chung là gì?
+Một [[monoid-object|vật vị nhóm]] $(M, \mu, \eta)$ có phép nhân $\mu \colon M \otimes M \to M$ và đơn vị $\eta \colon I \to M$ (@def:mcc-monoid-object). Trong tập hợp, đó là một vị nhóm; trong nhóm abel, đó là một vành; còn trong không gian vectơ, đó là một đại số (@thm:mcc-monoid-objects). Vị nhóm tác động lên tập hợp, và vành tác động lên môđun. Định nghĩa chung là gì?
 
 ## Môđun
 
 Trong cả chương, ta bỏ các ánh xạ $\alpha$, $\lambda$ và $\rho$ trong công thức, như @cor:mlch-diagrams cho phép. Vậy $\mu \circ (\mu \otimes 1) = \mu \circ (1 \otimes \mu)$ là luật kết hợp, và $\mu \circ (\eta \otimes 1) = 1 = \mu \circ (1 \otimes \eta)$ là các luật đơn vị. @fig:hpfm-monoid-axioms cho thấy các luật này bằng hình.
 
 ::: figure fig:hpfm-monoid-axioms {fig=f14-hpfm-monoid-axioms width=0.95}
-Phía trên: luật kết hợp và các luật đơn vị của một vị nhóm. Một chấm ở chỗ hai sợi gặp nhau là $\mu$, và một vòng tròn nhỏ ở đầu một sợi là $\eta$. Phía dưới: các luật của một đối vị nhóm (@sec:hpfm-coalgebras) là chính các hình ấy lộn ngược.
+Phía trên: luật kết hợp và các luật đơn vị của một vị nhóm. Một chấm ở chỗ hai sợi gặp nhau là $\mu$, và một vòng tròn nhỏ ở đầu một sợi là $\eta$. Phía dưới: các luật của một đối vị nhóm (@sec:hpfm-coalgebras) chính là các hình ấy lật ngược lại.
 :::
 
 ::: definition def:hpfm-module (Môđun trên một vật vị nhóm)
-Cho $(M, \mu, \eta)$ là một vật vị nhóm của một phạm trù monoidal $\mathcal{C}$. Một **môđun trên một vật vị nhóm** $M$, ở bên trái, là một vật $X$ của $\mathcal{C}$ cùng với một cấu xạ $a \colon M \otimes X \to X$, gọi là *tác động*, sao cho
+Cho $(M, \mu, \eta)$ là một vật vị nhóm của một phạm trù monoidal $\mathcal{C}$. Một **môđun trên một vật vị nhóm** $M$ (môđun trái) là một vật $X$ của $\mathcal{C}$ cùng với một cấu xạ $a \colon M \otimes X \to X$, gọi là *tác động*, sao cho
 $$ a \circ (\mu \otimes 1_X) = a \circ (1_M \otimes a) , \qquad a \circ (\eta \otimes 1_X) = 1_X . $$ {#eq:hpfm-module}
-Một cấu xạ môđun $f \colon (X, a) \to (Y, b)$ là một cấu xạ $f \colon X \to Y$ với $f \circ a = b \circ (1_M \otimes f)$. Các môđun lập thành phạm trù $\mathsf{Mod}_M(\mathcal{C})$.
+Một cấu xạ môđun $f \colon (X, a) \to (Y, b)$ là một cấu xạ $f \colon X \to Y$ sao cho $f \circ a = b \circ (1_M \otimes f)$. Các môđun lập thành phạm trù $\mathsf{Mod}_M(\mathcal{C})$.
 :::
 
-Trong tập hợp, hai luật đọc là $(mn) x = m(nx)$ và $1x = x$, nên một môđun trên $M$ là một tập hợp với một tác động của $M$. Trong nhóm abel, một môđun trên một vành $R$ là một $R$-môđun trái, và trong không gian vectơ, một môđun trên $K[G]$ là một biểu diễn của $G$. Với mỗi vật $X$ có một môđun tự do $M \otimes X$.
+Trong tập hợp, hai luật trở thành $(mn) x = m(nx)$ và $1x = x$, nên một môđun trên $M$ là một tập hợp với một tác động của $M$. Trong nhóm abel, một môđun trên một vành $R$ là một $R$-môđun trái, và trong không gian vectơ, một môđun trên $K[G]$ là một biểu diễn của $G$. Với mỗi vật $X$ có một môđun tự do $M \otimes X$.
 
 ::: proposition prop:hpfm-free-module (Môđun tự do)
-Cho $M$ là một vật vị nhóm và $X$ là một vật của $\mathcal{C}$. Khi đó $(M \otimes X, \, \mu \otimes 1_X)$ là một môđun. Với mỗi môđun $(Y, b)$ và mỗi cấu xạ $f \colon X \to Y$ trong $\mathcal{C}$, có đúng một cấu xạ môđun $\hat{f} \colon M \otimes X \to Y$ với $\hat{f} \circ (\eta \otimes 1_X) = f$, đó là $\hat{f} = b \circ (1_M \otimes f)$.
+Cho $M$ là một vật vị nhóm và $X$ là một vật của $\mathcal{C}$. Khi đó $(M \otimes X, \, \mu \otimes 1_X)$ là một môđun. Với mỗi môđun $(Y, b)$ và mỗi cấu xạ $f \colon X \to Y$ trong $\mathcal{C}$, có đúng một cấu xạ môđun $\hat{f} \colon M \otimes X \to Y$ sao cho $\hat{f} \circ (\eta \otimes 1_X) = f$, cụ thể là $\hat{f} = b \circ (1_M \otimes f)$.
 :::
 
 ::: proof
@@ -37,13 +37,13 @@ Bây giờ cho $h$ là một cấu xạ môđun bất kỳ với $h \circ (\eta 
 $$ h = h \circ (\mu \otimes 1_X) \circ (1 \otimes \eta \otimes 1_X) = b \circ (1 \otimes h) \circ (1 \otimes \eta \otimes 1_X) = b \circ (1 \otimes f) . $$
 :::
 
-F6 có mệnh đề này ở một dạng khác. Hàm tử $T(X) = M \otimes X$ là một [[monad|đơn tử]], và @eq:hpfm-module nói rằng $(X, a)$ là một đại số của $T$ (@def:mnd-algebra). Khi đó mệnh đề là định lý về đại số tự do, @thm:mnd-eilenberg-moore.
+F6 có mệnh đề này ở một dạng khác. Hàm tử $T(X) = M \otimes X$ là một [[monad|đơn tử]], và @eq:hpfm-module nói rằng $(X, a)$ là một đại số của $T$ (@def:mnd-algebra). Khi đó mệnh đề trên chính là định lý về đại số tự do, @thm:mnd-eilenberg-moore.
 
 ## Hàm tử đưa vị nhóm đến vị nhóm
 
-Đại số nhóm chuyển từ vị nhóm trong tập hợp sang vị nhóm trong không gian vectơ. Mệnh đề tiếp theo bao gồm mọi phép chuyển như thế.
+Phép dựng đại số nhóm chuyển các vị nhóm trong tập hợp thành các vị nhóm trong không gian vectơ. Mệnh đề tiếp theo bao quát mọi phép chuyển như thế.
 
-::: proposition prop:hpfm-lax-monoid (Hàm tử lỏng giữ vị nhóm và môđun)
+::: proposition prop:hpfm-lax-monoid (Hàm tử lỏng bảo toàn vị nhóm và môđun)
 Cho $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ là một hàm tử monoidal lỏng, $(M, \mu, \eta)$ là một vật vị nhóm của $\mathcal{C}$ và $(X, a)$ là một môđun trên $M$.
 
 1. $F(M)$ là một vật vị nhóm với phép nhân $F(\mu) \circ \varphi_{M, M}$ và đơn vị $F(\eta) \circ \varphi_0$.
@@ -52,9 +52,9 @@ Cho $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ là một hàm 
 :::
 
 ::: proof
-Ta chứng minh các luật của phần 2. Các luật của phần 1 là trường hợp $X = M$, $a = \mu$, cùng với luật đơn vị thứ hai, là ảnh gương của luật thứ nhất. Luật thứ nhất trong @eq:hpfm-module đúng vì
+Ta chứng minh các luật của phần 2. Các luật của phần 1 là trường hợp $X = M$, $a = \mu$, cùng với luật đơn vị thứ hai, vốn là ảnh gương của luật thứ nhất. Luật thứ nhất trong @eq:hpfm-module đúng vì
 $$ \begin{aligned} F(a) \circ \varphi_{M, X} \circ (F(\mu) \varphi_{M, M} \otimes 1) &= F(a) \circ F(\mu \otimes 1_X) \circ \varphi_{M \otimes M, X} \circ (\varphi_{M, M} \otimes 1) \\ &= F(a) \circ F(1_M \otimes a) \circ \varphi_{M, M \otimes X} \circ (1 \otimes \varphi_{M, X}) \\ &= F(a) \circ \varphi_{M, X} \circ (1 \otimes F(a) \varphi_{M, X}) . \end{aligned} $$
-Bước đầu và bước cuối dùng việc $\varphi$ là tự nhiên. Bước giữa dùng luật của $X$ và tiên đề thứ nhất của hàm tử lỏng (@def:mcc-monoidal-functor). Với đơn vị,
+Bước đầu và bước cuối dùng tính tự nhiên của $\varphi$. Bước giữa dùng luật của $X$ và tiên đề thứ nhất của hàm tử lỏng (@def:mcc-monoidal-functor). Với đơn vị,
 $$ F(a) \circ \varphi_{M, X} \circ (F(\eta) \varphi_0 \otimes 1) = F(a \circ (\eta \otimes 1_X)) \circ \varphi_{I, X} \circ (\varphi_0 \otimes 1) = 1_{F(X)} , $$
 do tính tự nhiên, luật đơn vị của $X$ và tiên đề đơn vị của $F$. Với phần 3, cho $f \colon (X, a) \to (Y, b)$ là một cấu xạ môđun. Khi đó $F(f) \circ F(a) \circ \varphi_{M, X} = F(b) \circ F(1 \otimes f) \circ \varphi_{M, X} = F(b) \circ \varphi_{M, Y} \circ (1 \otimes F(f))$. Với các vật vị nhóm, hãy thay $1 \otimes f$ bằng $f \otimes f$, và chú ý rằng $F(f) \circ F(\eta) \circ \varphi_0 = F(\eta') \circ \varphi_0$.
 :::
@@ -96,16 +96,16 @@ $$ E(f) = \mu_{k_1} \otimes \mu_{k_2} \otimes \dots \otimes \mu_{k_n} . $$ {#eq:
 :::
 
 ::: proof
-*Tính duy nhất.* Cho $E$ là một hàm tử như thế. Cấu xạ $\mu_k$ của vật vị nhóm 1 trong $\mathsf{Ord}$ là một ánh xạ $k \to 1$, nên nó là ánh xạ duy nhất $k \to 1$. Một ánh xạ $f$ với các cỡ $k_1, \dots, k_n$ là tổng $\mu_{k_1} \oplus \dots \oplus \mu_{k_n}$ của các ánh xạ như thế. Một hàm tử monoidal ngặt giữ $\otimes$ và phép hợp thành, nên nó đưa $\mu_k$ trong $\mathsf{Ord}$ đến $\mu_k$ trong $\mathcal{C}$, và @eq:hpfm-universal được suy ra.
+*Tính duy nhất.* Cho $E$ là một hàm tử như thế. Cấu xạ $\mu_k$ của vật vị nhóm 1 trong $\mathsf{Ord}$ là một ánh xạ $k \to 1$, nên nó là ánh xạ duy nhất $k \to 1$. Một ánh xạ $f$ với các cỡ $k_1, \dots, k_n$ là tổng $\mu_{k_1} \oplus \dots \oplus \mu_{k_n}$ của các ánh xạ như thế. Một hàm tử monoidal ngặt bảo toàn $\otimes$ và phép hợp thành, nên nó đưa $\mu_k$ trong $\mathsf{Ord}$ đến $\mu_k$ trong $\mathcal{C}$, và từ đó suy ra @eq:hpfm-universal.
 
-*Sự tồn tại.* Định nghĩa $E(n) = M^{\otimes n}$ và định nghĩa $E(f)$ bằng @eq:hpfm-universal. Ánh xạ đồng nhất của $n$ có các cỡ $1, \dots, 1$, nên $E(1_n) = 1$. Các cỡ của $f \oplus f'$ là các cỡ của $f$, tiếp theo là các cỡ của $f'$, nên $E(f \oplus f') = E(f) \otimes E(f')$. Các giá trị tại $2 \to 1$ và $0 \to 1$ là $\mu$ và $\eta$. Bây giờ cho $f \colon m \to n$ có các cỡ $k_1, \dots, k_n$ và cho $g \colon n \to p$ có các cỡ $l_1, \dots, l_p$. Tập $(g \circ f)^{-1}(1)$ là hợp của $f^{-1}(1), \dots, f^{-1}(l_1)$, nên cỡ của nó là $k_1 + \dots + k_{l_1}$. Nhân tử thứ 1 của $E(g) \circ E(f)$ là
+*Sự tồn tại.* Định nghĩa $E(n) = M^{\otimes n}$ và định nghĩa $E(f)$ bằng @eq:hpfm-universal. Ánh xạ đồng nhất của $n$ có các cỡ $1, \dots, 1$, nên $E(1_n) = 1$. Các cỡ của $f \oplus f'$ là các cỡ của $f$, tiếp theo là các cỡ của $f'$, nên $E(f \oplus f') = E(f) \otimes E(f')$. Các giá trị tại $2 \to 1$ và $0 \to 1$ là $\mu$ và $\eta$. Bây giờ cho $f \colon m \to n$ có các cỡ $k_1, \dots, k_n$ và cho $g \colon n \to p$ có các cỡ $l_1, \dots, l_p$. Tập $(g \circ f)^{-1}(1)$ là hợp của $f^{-1}(1), \dots, f^{-1}(l_1)$, nên cỡ của nó là $k_1 + \dots + k_{l_1}$. Nhân tử thứ nhất của $E(g) \circ E(f)$ là
 $$ \mu_{l_1} \circ (\mu_{k_1} \otimes \dots \otimes \mu_{k_{l_1}}) = \mu_{k_1 + \dots + k_{l_1}} $$
 theo @lem:hpfm-associativity. Các nhân tử khác cũng vậy, với các nhóm cỡ tiếp theo. Vậy $E(g) \circ E(f) = E(g \circ f)$.
 :::
 
 Nếu $\mathcal{C}$ không ngặt, hãy áp dụng định lý trong một phạm trù ngặt tương đương (@thm:mlch-strictification). Hàm tử đi ngược lại là monoidal mạnh (@thm:mnct-equivalence). Ta được một hàm tử monoidal mạnh $\mathsf{Ord} \to \mathcal{C}$.
 
-Vậy một hình dựng từ $\mu$ và $\eta$ là ảnh của một ánh xạ trong $\mathsf{Ord}$, và ta đọc ánh xạ này bằng cách đi theo mỗi sợi từ trên xuống dưới. Hai hình bằng nhau trong mọi vị nhóm khi và chỉ khi chúng cho cùng một ánh xạ. Vậy có thể dựng đúng bốn cấu xạ $M^{\otimes 3} \to M^{\otimes 2}$ từ $\mu$ và $\eta$, là các cấu xạ trong @ex:hpfm-four-maps. Trong một vị nhóm đặc biệt, một số trong bốn cấu xạ ấy có thể bằng nhau.
+Vậy một hình dựng từ $\mu$ và $\eta$ là ảnh của một ánh xạ trong $\mathsf{Ord}$, và ta đọc ánh xạ này bằng cách đi theo mỗi sợi từ trên xuống dưới. Hai hình bằng nhau trong mọi vị nhóm khi và chỉ khi chúng cho cùng một ánh xạ. Vậy có thể dựng đúng bốn cấu xạ $M^{\otimes 3} \to M^{\otimes 2}$ từ $\mu$ và $\eta$, đó là các cấu xạ trong @ex:hpfm-four-maps. Trong một vị nhóm đặc biệt, một số trong bốn cấu xạ ấy có thể bằng nhau.
 
 Cũng có một dạng chuẩn. Mỗi $f \colon m \to n$ viết được theo đúng một cách thành một toàn ánh $m \to r$, tiếp theo là một đơn ánh $r \to n$, trong đó $r$ là số giá trị của $f$. Toàn ánh gồm các phép nhân và đơn ánh gồm các đơn vị, như trong @fig:hpfm-ordinals. Vậy mỗi hình của một vị nhóm có thể vẽ lại với mọi phép nhân ở trước và mọi đơn vị ở sau.
 

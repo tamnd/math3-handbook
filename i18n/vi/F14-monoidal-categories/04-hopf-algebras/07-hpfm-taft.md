@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các đại số nhóm là đối giao hoán, còn các hàm trên một nhóm là giao hoán. Trong cả hai trường hợp, $S \circ S = 1$ theo @thm:hpfm-antipode. Có đại số Hopf nào với $S \circ S \neq 1$ không? Nó phải không giao hoán và cũng không đối giao hoán.
+Các đại số nhóm là đối giao hoán, còn các hàm trên một nhóm là giao hoán. Trong cả hai trường hợp, $S \circ S = 1$ theo @thm:hpfm-antipode. Có đại số Hopf nào với $S \circ S \neq 1$ không? Một đại số như thế không thể giao hoán và cũng không thể đối giao hoán.
 
 ## Đại số của Taft
 
-Cho $n \ge 2$, và cho trường $K$ chứa một căn nguyên thủy bậc $n$ của đơn vị $q$. Vậy $q^n = 1$ và $q^k \neq 1$ với $0 < k < n$. Ta tìm một đại số có một phần tử kiểu nhóm $g$ cấp $n$ và một phần tử $x$ với
+Cho $n \ge 2$, và giả sử trường $K$ chứa một căn nguyên thủy bậc $n$ của đơn vị $q$. Vậy $q^n = 1$ và $q^k \neq 1$ với $0 < k < n$. Ta tìm một đại số có một phần tử kiểu nhóm $g$ cấp $n$ và một phần tử $x$ với
 $$ g^n = 1 , \qquad x^n = 0 , \qquad g x = q \, x g . $$ {#eq:hpfm-taft-relations}
 Hệ thức thứ ba dời mỗi $g$ sang phải. Vậy mỗi từ theo $g$ và $x$ là một bội của một $x^i g^j$ nào đó, và
 $$ (x^i g^j)(x^k g^l) = q^{jk} \, x^{i + k} g^{j + l} . $$ {#eq:hpfm-taft-product}
@@ -23,12 +23,12 @@ Lũy thừa $q^{jk}$ được xác định với $j \in \mathbb{Z}/n$, vì $q^n 
 
 ## Một phép đối nhân cho x
 
-Cho $g$ có kiểu nhóm. Nếu $x$ là nguyên thủy, thì $\Delta(x)^n$ sẽ chứa số hạng $n \, x^{n - 1} \otimes x$. Số hạng này khác 0, vì một trường có căn nguyên thủy bậc $n$ của đơn vị thì có $n \neq 0$. Ta đặt $g$ vào một chỗ:
+Giả sử $g$ có kiểu nhóm. Nếu $x$ là nguyên thủy, thì $\Delta(x)^n$ sẽ chứa số hạng $n \, x^{n - 1} \otimes x$. Số hạng này khác 0, vì một trường có căn nguyên thủy bậc $n$ của đơn vị thì có $n \neq 0$. Ta đặt $g$ vào một chỗ:
 $$ \Delta(g) = g \otimes g , \qquad \Delta(x) = 1 \otimes x + x \otimes g . $$ {#eq:hpfm-taft-coproduct}
-$\Delta(x)^n$ có bằng 0 không? Hai số hạng $A = 1 \otimes x$ và $B = x \otimes g$ không giao hoán. Chúng thỏa mãn $BA = x \otimes gx = q \, x \otimes xg = q AB$. Trong đặc số $p$, các hệ số nhị thức ở giữa của $(A + B)^p$ bằng 0. Ở đây một căn của đơn vị cũng làm được như thế.
+Có phải $\Delta(x)^n = 0$ không? Hai số hạng $A = 1 \otimes x$ và $B = x \otimes g$ không giao hoán với nhau. Chúng thỏa mãn $BA = x \otimes gx = q \, x \otimes xg = q AB$. Trong đặc số $p$, các hệ số nhị thức ở giữa của $(A + B)^p$ bằng 0. Ở đây một căn của đơn vị cũng làm được như thế.
 
 ::: lemma lem:hpfm-q-binomial (Định lý nhị thức tại một căn của đơn vị)
-Cho $q$ là một căn nguyên thủy bậc $n$ của đơn vị, và cho $A$ và $B$ là các phần tử của một đại số trên $K$ với $BA = q AB$. Khi đó $(A + B)^n = A^n + B^n$.
+Cho $q$ là một căn nguyên thủy bậc $n$ của đơn vị, và cho $A$ và $B$ là các phần tử của một đại số trên $K$ sao cho $BA = q AB$. Khi đó $(A + B)^n = A^n + B^n$.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ Do đó $(1 - q^k) \, c(n, k) = (1 - q^{n + 1 - k}) \, c(n, k - 1)$. Với $k = 
 :::
 
 ::: theorem thm:hpfm-taft (Đại số của Taft)
-Trên đại số $H_{n, q}$ có đúng một cấu trúc đại số Hopf thỏa mãn @eq:hpfm-taft-coproduct. Nó có $\varepsilon(g) = 1$, $\varepsilon(x) = 0$, $S(g) = g^{-1}$ và $S(x) = -x g^{-1}$. Nó không giao hoán và cũng không đối giao hoán. Hơn nữa $S^2(x) = q x$, và $S$ có cấp $2n$.
+Trên đại số $H_{n, q}$ có đúng một cấu trúc đại số Hopf thỏa mãn @eq:hpfm-taft-coproduct. Cấu trúc ấy có $\varepsilon(g) = 1$, $\varepsilon(x) = 0$, $S(g) = g^{-1}$ và $S(x) = -x g^{-1}$. Nó không giao hoán và cũng không đối giao hoán. Hơn nữa $S^2(x) = q x$, và $S$ có cấp $2n$.
 :::
 
 ::: proof
@@ -67,7 +67,7 @@ $$ S^2(x) = -S(x g^{-1}) = -S(g^{-1}) S(x) = g x g^{-1} = q x , \qquad S^2(g) = 
 :::
 
 ::: example ex:hpfm-sweedler (Đại số Sweedler)
-Cho $n = 2$ và $q = -1$, trong đặc số khác 2. Cơ sở là $1, g, x, gx$ với $g^2 = 1$, $x^2 = 0$ và $xg = -gx$. Chẳng hạn $x \cdot gx = -g x^2 = 0$ và $gx \cdot g = -g^2 x = -x$. @fig:hpfm-sweedler có mọi tích. Các phép đối nhân là
+Cho $n = 2$ và $q = -1$, trong đặc số khác 2. Cơ sở là $1, g, x, gx$ với $g^2 = 1$, $x^2 = 0$ và $xg = -gx$. Chẳng hạn $x \cdot gx = -g x^2 = 0$ và $gx \cdot g = -g^2 x = -x$. @fig:hpfm-sweedler cho thấy mọi tích. Các phép đối nhân là
 $$ \Delta(x) = 1 \otimes x + x \otimes g , \qquad \Delta(gx) = \Delta(g) \Delta(x) = g \otimes gx + gx \otimes 1 . $$
 Ánh xạ đối cực là $S(x) = -xg = gx$ và $S(gx) = S(x) S(g) = gx \cdot g = -x$. Vậy $S$ chạy qua $x \mapsto gx \mapsto -x \mapsto -gx \mapsto x$, một chu trình độ dài 4.
 :::

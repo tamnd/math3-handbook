@@ -1,25 +1,25 @@
 ---
-title: Đối đại số
+title: Đối vị nhóm và đối đại số
 source: content/F14-monoidal-categories/04-hopf-algebras/03-hpfm-coalgebras.md
 source_hash: "4707aa95"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy lật ngược các hình của một vị nhóm. Ta được một vật có một ánh xạ $C \to C \otimes C$ tách nó ra và một ánh xạ $C \to I$ xóa nó đi. Trong tập hợp ta biết những ánh xạ như thế, là $x \mapsto (x, x)$ và ánh xạ đến một điểm. Trong không gian vectơ, chúng là gì?
+Hãy lật ngược các hình của một vị nhóm. Ta được một vật có một ánh xạ $C \to C \otimes C$ tách nó ra và một ánh xạ $C \to I$ xóa nó đi. Trong tập hợp ta biết những ánh xạ như thế, đó là $x \mapsto (x, x)$ và ánh xạ đến một điểm. Trong không gian vectơ, chúng là gì?
 
 ## Đối vị nhóm
 
 ::: definition def:hpfm-comonoid (Vật đối vị nhóm)
 Một **vật đối vị nhóm** $(C, \Delta, \varepsilon)$ của một phạm trù monoidal $\mathcal{C}$ là một vật $C$ cùng với các cấu xạ $\Delta \colon C \to C \otimes C$, gọi là *phép đối nhân*, và $\varepsilon \colon C \to I$, gọi là *đối đơn vị*, sao cho
 $$ (\Delta \otimes 1) \circ \Delta = (1 \otimes \Delta) \circ \Delta , \qquad (\varepsilon \otimes 1) \circ \Delta = 1_C = (1 \otimes \varepsilon) \circ \Delta . $$ {#eq:hpfm-comonoid}
-Một cấu xạ đối vị nhóm $f \colon C \to D$ là một cấu xạ với $\Delta_D \circ f = (f \otimes f) \circ \Delta_C$ và $\varepsilon_D \circ f = \varepsilon_C$. Trong một phạm trù monoidal đối xứng, $C$ được gọi là *đối giao hoán* nếu $\sigma \circ \Delta = \Delta$.
+Một cấu xạ đối vị nhóm $f \colon C \to D$ là một cấu xạ sao cho $\Delta_D \circ f = (f \otimes f) \circ \Delta_C$ và $\varepsilon_D \circ f = \varepsilon_C$. Trong một phạm trù monoidal đối xứng, $C$ được gọi là *đối giao hoán* nếu $\sigma \circ \Delta = \Delta$.
 :::
 
 Luật thứ nhất là *luật đối kết hợp*. Một đối vị nhóm trong $\mathcal{C}$ là một vị nhóm trong phạm trù đối $\mathcal{C}^{\mathrm{op}}$. Vậy mỗi kết quả về vị nhóm cho một kết quả về đối vị nhóm. Chẳng hạn, một hàm tử đối lỏng (@def:mnct-oplax) đưa đối vị nhóm đến đối vị nhóm, theo @prop:hpfm-lax-monoid. Trong tập hợp, định nghĩa không cho điều gì mới.
 
 ::: proposition prop:hpfm-set-comonoid (Sao chép là cách chọn duy nhất)
-Cho $\mathcal{C}$ là một phạm trù có các tích hữu hạn, với tích làm tích tensor. Mỗi vật $X$ có đúng một cấu trúc đối vị nhóm, gồm ánh xạ chéo $\Delta = (1_X, 1_X) \colon X \to X \times X$ và ánh xạ $\varepsilon \colon X \to 1$. Cấu trúc ấy đối giao hoán, và mỗi cấu xạ của $\mathcal{C}$ là một cấu xạ đối vị nhóm.
+Cho $\mathcal{C}$ là một phạm trù có các tích hữu hạn, trong đó ta lấy tích làm tích tensor. Mỗi vật $X$ có đúng một cấu trúc đối vị nhóm, gồm ánh xạ chéo $\Delta = (1_X, 1_X) \colon X \to X \times X$ và ánh xạ $\varepsilon \colon X \to 1$. Cấu trúc ấy đối giao hoán, và mỗi cấu xạ của $\mathcal{C}$ là một cấu xạ đối vị nhóm.
 :::
 
 ::: proof
@@ -36,8 +36,8 @@ Một **đối đại số** trên một trường $K$ là một vật đối v�
 1. *Tập hợp.* Với một tập hợp $S$, không gian $K^{(S)}$ có cơ sở $S$ là một đối đại số với $\Delta(s) = s \otimes s$ và $\varepsilon(s) = 1$. Nó là ảnh của đối vị nhóm $S$ qua hàm tử không gian vectơ tự do.
 2. *Ma trận.* Không gian các ma trận $n \times n$ với cơ sở $e_{ij}$ là một đối đại số với
 $$ \Delta(e_{ij}) = \sum_k e_{ik} \otimes e_{kj} , \qquad \varepsilon(e_{ij}) = \delta_{ij} . $$
-Cả hai vế của luật đối kết hợp là $\sum_{k, l} e_{ik} \otimes e_{kl} \otimes e_{lj}$. Luật đối đơn vị thứ nhất là $\sum_k \delta_{ik} e_{kj} = e_{ij}$. Với $n \ge 2$, đối đại số này không đối giao hoán.
-3. *Lũy thừa chia.* Không gian với cơ sở $d_0, d_1, d_2, \dots$ là một đối đại số với $\Delta(d_n) = \sum_{i = 0}^n d_i \otimes d_{n - i}$, $\varepsilon(d_0) = 1$ và $\varepsilon(d_n) = 0$ với $n \ge 1$. Trong đặc số 0, bạn có thể đọc $d_n$ là $x^n / n!$, như ta sẽ thấy trong @sec:hpfm-bialgebras.
+Cả hai vế của luật đối kết hợp đều là $\sum_{k, l} e_{ik} \otimes e_{kl} \otimes e_{lj}$. Luật đối đơn vị thứ nhất là $\sum_k \delta_{ik} e_{kj} = e_{ij}$. Với $n \ge 2$, đối đại số này không đối giao hoán.
+3. *Lũy thừa chia.* Không gian với cơ sở $d_0, d_1, d_2, \dots$ là một đối đại số với $\Delta(d_n) = \sum_{i = 0}^n d_i \otimes d_{n - i}$, $\varepsilon(d_0) = 1$ và $\varepsilon(d_n) = 0$ với $n \ge 1$. Trong đặc số 0, bạn có thể xem $d_n$ như $x^n / n!$, như ta sẽ thấy trong @sec:hpfm-bialgebras.
 :::
 
 ## Ký hiệu Sweedler
@@ -48,7 +48,7 @@ Các ký hiệu $c_1$ và $c_2$ không phải là những phần tử do $c$ xá
 
 Nhờ luật đối kết hợp, ta có thể viết $\sum c_1 \otimes c_2 \otimes c_3$ cho giá trị chung của $\sum \Delta(c_1) \otimes c_2$ và $\sum c_1 \otimes \Delta(c_2)$, và cứ như thế cho nhiều nhân tử hơn. Các luật đối đơn vị là
 $$ \sum \varepsilon(c_1) c_2 = c = \sum c_1 \varepsilon(c_2) . $$ {#eq:hpfm-counit-sweedler}
-Vậy một nhân tử $\varepsilon(c_i)$ trong một tổng dài hơn biến mất, và các chỉ số sau nó giảm đi một. Chẳng hạn, $\sum c_1 \otimes \varepsilon(c_2) c_3 = \sum c_1 \otimes c_2$.
+Vậy trong một tổng dài hơn, một nhân tử $\varepsilon(c_i)$ sẽ biến mất, và các chỉ số sau nó giảm đi một. Chẳng hạn, $\sum c_1 \otimes \varepsilon(c_2) c_3 = \sum c_1 \otimes c_2$.
 
 ## Tích chập
 
@@ -63,21 +63,21 @@ Cho $(C, \Delta, \varepsilon)$ là một đối vị nhóm và $(M, \mu, \eta)$ 
 :::
 
 ::: proof
-1. Cả $(f * g) * h$ và $f * (g * h)$ đều là một phép nhân ba nhân tử, làm sau $f \otimes g \otimes h$, làm sau một phép đối nhân ra ba nhân tử:
+1. Cả $(f * g) * h$ và $f * (g * h)$ đều gồm ba bước: một phép đối nhân ra ba nhân tử, rồi $f \otimes g \otimes h$, rồi một phép nhân ba nhân tử:
 $$ \mu \circ (\mu \otimes 1) \circ (f \otimes g \otimes h) \circ (\Delta \otimes 1) \circ \Delta = \mu \circ (1 \otimes \mu) \circ (f \otimes g \otimes h) \circ (1 \otimes \Delta) \circ \Delta . $$
 Với đơn vị, $(\eta \varepsilon) * f = \mu \circ (\eta \otimes 1) \circ f \circ (\varepsilon \otimes 1) \circ \Delta = f$, và phía bên kia cũng vậy.
-2. Ta có $u \circ \mu = \mu' \circ (u \otimes u)$ và $\Delta \circ v = (v \otimes v) \circ \Delta'$. Đặt cả hai vào $u \circ \mu \circ (f \otimes g) \circ \Delta \circ v$. Khẳng định về đơn vị là $u \circ \eta = \eta'$ và $\varepsilon \circ v = \varepsilon'$.
+2. Ta có $u \circ \mu = \mu' \circ (u \otimes u)$ và $\Delta \circ v = (v \otimes v) \circ \Delta'$. Thay cả hai vào $u \circ \mu \circ (f \otimes g) \circ \Delta \circ v$. Khẳng định về đơn vị là $u \circ \eta = \eta'$ và $\varepsilon \circ v = \varepsilon'$.
 3. Tích $(f * g)(c) = \sum f(c_1) g(c_2)$ tuyến tính theo $f$ và theo $g$.
 :::
 
-Tích $f * g$ là **tích chập của các ánh xạ tuyến tính**. Với $C = K^{(S)}$, ta có $(f * g)(s) = f(s) g(s)$, nên $C^*$ là đại số của mọi hàm trên $S$. Với các lũy thừa chia, $(f * g)(d_n) = \sum_i f(d_i) g(d_{n - i})$. Nếu ta viết $f$ thành chuỗi lũy thừa $\sum_n f(d_n) t^n$, thì đó là tích của các chuỗi lũy thừa, và $C^* \cong K[[t]]$.
+Tích $f * g$ là **tích chập của các ánh xạ tuyến tính**. Với $C = K^{(S)}$, ta có $(f * g)(s) = f(s) g(s)$, nên $C^*$ là đại số của mọi hàm trên $S$. Với các lũy thừa chia, ta có $(f * g)(d_n) = \sum_i f(d_i) g(d_{n - i})$. Nếu ta viết $f$ thành chuỗi lũy thừa $\sum_n f(d_n) t^n$, thì đó là tích của các chuỗi lũy thừa, và $C^* \cong K[[t]]$.
 
 ## Phần tử kiểu nhóm
 
 @ex:hpfm-two-groups đã tìm thấy nhóm ở bên trong đại số của nó. Bây giờ ta làm điều này trong mỗi đối đại số.
 
 ::: definition def:hpfm-grouplike (Phần tử kiểu nhóm)
-Một phần tử $g$ của một đối đại số $C$ là một **phần tử kiểu nhóm** (group-like element) nếu $\Delta(g) = g \otimes g$ và $\varepsilon(g) = 1$. Tập các phần tử này là $G(C)$.
+Một phần tử $g$ của một đối đại số $C$ là một **phần tử kiểu nhóm** (group-like element) nếu $\Delta(g) = g \otimes g$ và $\varepsilon(g) = 1$. Tập các phần tử này được ký hiệu là $G(C)$.
 :::
 
 Nếu $\Delta(g) = g \otimes g$, thì $g = \varepsilon(g) g$ theo @eq:hpfm-counit-sweedler. Vậy điều kiện thứ hai tương đương với $g \neq 0$.

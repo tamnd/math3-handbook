@@ -28,11 +28,11 @@ Với $\mathcal{C} = \mathsf{Set}$, đó là các nhóm.
 Theo @prop:hpfm-set-comonoid, vật $H$ có một cấu trúc đối vị nhóm duy nhất, với ánh xạ chéo $\Delta$, và mỗi cấu xạ là một cấu xạ đối vị nhóm. Vật $H \times H$ cũng chỉ có một cấu trúc, nên $(1 \otimes \sigma \otimes 1) \circ (\Delta \otimes \Delta)$ là ánh xạ chéo của nó. Vậy $\mu$ và $\eta$ là các cấu xạ đối vị nhóm, và đó là bốn đẳng thức @eq:hpfm-bimonoid. Chúng đúng với mỗi vật vị nhóm. Vì $(S \times 1) \circ \Delta = (S, 1_H)$, tiên đề @eq:hpfm-hopf-monoid là đẳng thức đã nêu trong mệnh đề. Trong tập hợp, nó là $S(h) h = 1 = h S(h)$.
 :::
 
-Một vật vị nhóm có một $S$ như thế được gọi là một *vật nhóm*. Trong các không gian tôpô, các vật nhóm là các nhóm tôpô. Mệnh đề giải thích bước đi từ nhóm đến đại số Hopf. Trong tập hợp, mỗi vật chỉ có một cách sao chép, nên không ai viết $\Delta$. Trong không gian vectơ không có phép sao chép như thế, và $\Delta$ trở thành một phần của dữ liệu.
+Một vật vị nhóm có một $S$ như thế được gọi là một *vật nhóm*. Trong các không gian tôpô, các vật nhóm là các nhóm tôpô. Mệnh đề này giải thích bước đi từ nhóm đến đại số Hopf. Trong tập hợp, mỗi vật chỉ có một cách sao chép, nên không ai viết $\Delta$. Trong không gian vectơ không có phép sao chép như thế, và $\Delta$ trở thành một phần của dữ liệu.
 
 Các tiên đề không thay đổi nếu ta lật ngược mọi hình. Vậy một vị nhóm Hopf trong $\mathcal{C}$ cũng là một vị nhóm Hopf trong $\mathcal{C}^{\mathrm{op}}$, với vai trò của $\mu, \eta$ và $\Delta, \varepsilon$ đổi cho nhau. @sec:hpfm-frobenius dùng điều này cho không gian đối ngẫu.
 
-## Ánh xạ đối cực và một ánh xạ ngược
+## Ánh xạ đối cực xem như một ánh xạ ngược
 
 Để kiểm tra một vị nhóm hữu hạn có phải là nhóm hay không, bạn có thể nhìn vào bảng của nó: mỗi hàng phải là một hoán vị. Gom lại trong một ánh xạ, đó là $(x, y) \mapsto (x, xy)$. Với một nhóm, nó là một song ánh của $G \times G$, một phép trượt, và @fig:hpfm-shear vẽ nó cho $\mathbb{Z}/5$.
 
@@ -51,9 +51,9 @@ Khi đó $H$ là một đại số Hopf khi và chỉ khi $\beta$ là song ánh.
 $$ \beta(\gamma(x \otimes y)) = \sum x_1 \otimes x_2 S(x_3) y = \sum x_1 \otimes \varepsilon(x_2) y = x \otimes y , $$
 và tương tự $\gamma(\beta(x \otimes y)) = \sum x_1 \otimes S(x_2) x_3 y = x \otimes y$. Vậy $\beta$ là song ánh.
 
-*Từ $\beta^{-1}$ đến $S$.* Cho $\beta$ có ánh xạ ngược $\gamma$. Kế hoạch: hai tính chất của $\beta$ truyền sang $\gamma$, và chúng buộc $\gamma$ có dạng ở trên với một $S$ nào đó. Rồi ta đọc ra tiên đề.
+*Từ $\beta^{-1}$ đến $S$.* Giả sử $\beta$ có ánh xạ ngược $\gamma$. Kế hoạch: hai tính chất của $\beta$ truyền sang $\gamma$, và chúng buộc $\gamma$ có dạng ở trên với một $S$ nào đó. Sau đó ta suy ra tiên đề từ dạng ấy.
 
-Ánh xạ $\beta$ tương thích với phép nhân bên phải nhân tử thứ hai với $z$: $\beta(x \otimes yz) = \beta(x \otimes y)(1 \otimes z)$. Nó cũng tương thích với $\Delta$ trên nhân tử thứ nhất. Theo luật đối kết hợp, cả hai vế của đẳng thức sau đưa $x \otimes y$ đến $\sum x_1 \otimes x_2 \otimes x_3 y$:
+Ánh xạ $\beta$ tương thích với phép nhân nhân tử thứ hai với $z$ ở bên phải: $\beta(x \otimes yz) = \beta(x \otimes y)(1 \otimes z)$. Nó cũng tương thích với $\Delta$ trên nhân tử thứ nhất. Theo luật đối kết hợp, cả hai vế của đẳng thức sau đưa $x \otimes y$ đến $\sum x_1 \otimes x_2 \otimes x_3 y$:
 $$ (\Delta \otimes 1) \circ \beta = (1 \otimes \beta) \circ (\Delta \otimes 1) . $$
 Lấy hợp thành của hai tính chất ấy với $\gamma$ ở cả hai phía. Ta được $\gamma(x \otimes yz) = \gamma(x \otimes y)(1 \otimes z)$ và
 $$ (\Delta \otimes 1) \circ \gamma = (1 \otimes \gamma) \circ (\Delta \otimes 1) . $$ {#eq:hpfm-shear-colinear}
@@ -67,10 +67,10 @@ Bây giờ $\beta(\gamma(x \otimes 1)) = x \otimes 1$ nói rằng $\sum x_1 \oti
 2. Cho $x$ có kiểu nhóm trong $K[x]$. Khi đó $\beta(x^m \otimes x^n) = x^m \otimes x^{m + n}$. Phần tử $x \otimes 1$ không thuộc ảnh, và không có ánh xạ đối cực.
 :::
 
-Điều kiện của định lý không nhắc đến $S$. Vậy nó là một phép thử cho một song đại số mà ta chưa biết ánh xạ đối cực. Với một $H$ hữu hạn chiều, ánh xạ $\beta$ là một ma trận vuông, và phép thử là một định thức. Chứng minh chỉ dùng các tiên đề, nên nó đúng trong mỗi phạm trù monoidal đối xứng, với "đẳng cấu" thay cho "song ánh".
+Điều kiện của định lý không nhắc đến $S$. Vậy nó là một phép thử cho một song đại số mà ta chưa biết ánh xạ đối cực. Với một $H$ hữu hạn chiều, ánh xạ $\beta$ là một ma trận vuông, và phép thử là tính một định thức. Chứng minh chỉ dùng các tiên đề, nên nó đúng trong mỗi phạm trù monoidal đối xứng, với "đẳng cấu" thay cho "song ánh".
 
 ::: check chk:hpfm-hopf-monoids
 1. Chứng minh của @prop:hpfm-set-hopf dùng giả thiết $\otimes$ là tích ở chỗ nào?
 2. Với $H = K[G]$, hãy viết $\beta$ và $\beta^{-1}$ trên cơ sở.
-3. Với vị nhóm $M = \{0, 1\}$ và phép nhân, hãy tìm hai vectơ cơ sở khác nhau của $K[M] \otimes K[M]$ có cùng ảnh qua $\beta$.
+3. Với vị nhóm $M = \{0, 1\}$ dưới phép nhân, hãy tìm hai vectơ cơ sở khác nhau của $K[M] \otimes K[M]$ có cùng ảnh qua $\beta$.
 :::

@@ -57,22 +57,22 @@ Cho $H$ là một đại số Hopf với ánh xạ đối cực $S$.
 :::
 
 ::: proof
-Cả năm phần dùng một điều về vị nhóm. Nếu $L * m = e$ và $m * R = e$ với $e$ là đơn vị, thì $L = L * (m * R) = (L * m) * R = R$. Vậy một nghịch đảo trái và một nghịch đảo phải của cùng một phần tử thì bằng nhau. Trong mỗi phần, ta chọn một vị nhóm tích chập và hai nghịch đảo trong đó.
+Cả năm phần đều dùng một tính chất của vị nhóm. Nếu $L * m = e$ và $m * R = e$ với $e$ là đơn vị, thì $L = L * (m * R) = (L * m) * R = R$. Vậy một nghịch đảo trái và một nghịch đảo phải của cùng một phần tử thì bằng nhau. Trong mỗi phần, ta chọn một vị nhóm tích chập và hai nghịch đảo trong đó.
 
 *Phần 1.* Nghịch đảo của $1_H$ trong vị nhóm $\operatorname{Hom}(H, H)$ là duy nhất.
 
-*Phần 2.* Không gian $H \otimes H$ là một đối đại số theo @eq:hpfm-tensor-coalgebra. Trong $\operatorname{Hom}(H \otimes H, H)$, đặt $L(x \otimes y) = S(xy)$ và $R(x \otimes y) = S(y) S(x)$. Cả hai là nghịch đảo của $\mu$, vì
+*Phần 2.* Không gian $H \otimes H$ là một đối đại số theo @eq:hpfm-tensor-coalgebra. Trong $\operatorname{Hom}(H \otimes H, H)$, đặt $L(x \otimes y) = S(xy)$ và $R(x \otimes y) = S(y) S(x)$. Cả hai đều là nghịch đảo của $\mu$, vì
 $$ (L * \mu)(x \otimes y) = \sum S(x_1 y_1) x_2 y_2 = \sum S((xy)_1) (xy)_2 = \varepsilon(xy) 1 = \varepsilon(x) \varepsilon(y) 1 , $$
 $$ (\mu * R)(x \otimes y) = \sum x_1 y_1 S(y_2) S(x_2) = \sum x_1 \varepsilon(y) S(x_2) = \varepsilon(x) \varepsilon(y) 1 . $$
 Các vế phải là đơn vị của $\operatorname{Hom}(H \otimes H, H)$, nên $L = R$. Tiên đề tại $x = 1$ nói rằng $S(1) \cdot 1 = 1$.
 
-*Phần 3.* Trong $\operatorname{Hom}(H, H \otimes H)$, đặt $L(x) = \Delta(S(x))$ và $R(x) = \sum S(x_2) \otimes S(x_1)$. Cả hai là nghịch đảo của $\Delta$. Vì $\Delta$ là một đồng cấu, $(L * \Delta)(x) = \Delta\bigl( \sum S(x_1) x_2 \bigr) = \varepsilon(x) \, 1 \otimes 1$. Trong tích còn lại có bốn nhân tử, và trước hết ta dùng tiên đề cho hai nhân tử ở giữa:
+*Phần 3.* Trong $\operatorname{Hom}(H, H \otimes H)$, đặt $L(x) = \Delta(S(x))$ và $R(x) = \sum S(x_2) \otimes S(x_1)$. Cả hai đều là nghịch đảo của $\Delta$. Vì $\Delta$ là một đồng cấu, $(L * \Delta)(x) = \Delta\bigl( \sum S(x_1) x_2 \bigr) = \varepsilon(x) \, 1 \otimes 1$. Trong tích còn lại có bốn nhân tử, và trước hết ta dùng tiên đề cho hai nhân tử ở giữa:
 $$ (\Delta * R)(x) = \sum x_1 S(x_4) \otimes x_2 S(x_3) = \sum x_1 S(x_3) \otimes \varepsilon(x_2) 1 = \sum x_1 S(x_2) \otimes 1 = \varepsilon(x) \, 1 \otimes 1 . $$
 Vậy $L = R$. Với đối đơn vị, hãy áp dụng $\varepsilon$ cho $\sum S(x_1) x_2 = \varepsilon(x) 1$. Vế trái là $\varepsilon\bigl( S\bigl( \sum x_1 \varepsilon(x_2) \bigr) \bigr) = \varepsilon(S(x))$.
 
-*Phần 4.* Trong $\operatorname{Hom}(H, H')$, cả hai ánh xạ là nghịch đảo của $f$. Theo @prop:hpfm-convolution, $(f \circ S) * f = f \circ (S * 1_H)$ và $f * (S' \circ f) = (1_{H'} * S') \circ f$, và cả hai đều là đơn vị.
+*Phần 4.* Trong $\operatorname{Hom}(H, H')$, cả hai ánh xạ đều là nghịch đảo của $f$. Theo @prop:hpfm-convolution, $(f \circ S) * f = f \circ (S * 1_H)$ và $f * (S' \circ f) = (1_{H'} * S') \circ f$, và cả hai đều là đơn vị.
 
-*Phần 5.* Cho $H$ giao hoán. Khi đó $S$ là một đồng cấu đại số theo phần 2. Vậy $S * (S \circ S) = S \circ (1_H * S)$ là đơn vị của $\operatorname{Hom}(H, H)$. Cho $H$ đối giao hoán. Khi đó $S$ là một cấu xạ đối đại số theo phần 3, và $S * (S \circ S) = (1_H * S) \circ S$ lại là đơn vị. Trong cả hai trường hợp, $S \circ S$ là một nghịch đảo phải của $S$. Ánh xạ $1_H$ là một nghịch đảo trái của $S$. Vậy $S \circ S = 1_H$.
+*Phần 5.* Giả sử $H$ giao hoán. Khi đó $S$ là một đồng cấu đại số theo phần 2. Vậy $S * (S \circ S) = S \circ (1_H * S)$ là đơn vị của $\operatorname{Hom}(H, H)$. Giả sử $H$ đối giao hoán. Khi đó $S$ là một cấu xạ đối đại số theo phần 3, và $S * (S \circ S) = (1_H * S) \circ S$ lại là đơn vị. Trong cả hai trường hợp, $S \circ S$ là một nghịch đảo phải của $S$. Ánh xạ $1_H$ là một nghịch đảo trái của $S$. Vậy $S \circ S = 1_H$.
 :::
 
 Phần 1 nói rằng một song đại số hoặc là đại số Hopf, hoặc không. Có ánh xạ đối cực là một tính chất chứ không phải một sự lựa chọn, giống như nghịch đảo trong một vị nhóm. Với đại số vị nhóm, hai tính chất ấy là một.
@@ -87,7 +87,7 @@ Nếu $M$ là một nhóm, hãy dùng @ex:hpfm-antipodes. Ngược lại, cho $S
 
 Lập luận này cho nhiều hơn thế. Trong mỗi đại số Hopf, vị nhóm $G(H)$ là một nhóm, với $g^{-1} = S(g)$. Với một phần tử nguyên thủy $x$, tiên đề cho $S(x) + x = 0$. Vậy $S$ là phép lấy nghịch đảo trên các phần tử kiểu nhóm và là phép đổi dấu trên các phần tử nguyên thủy.
 
-Với $M = \mathbb{N}$, đại số $K[M]$ là $K[x]$ với $\Delta(x) = x \otimes x$. Nó không có ánh xạ đối cực, vì $x$ không có nghịch đảo. Cũng đại số ấy, với $x$ nguyên thủy, thì có. Vậy phép đối nhân là quan trọng.
+Với $M = \mathbb{N}$, đại số $K[M]$ là $K[x]$ với $\Delta(x) = x \otimes x$. Nó không có ánh xạ đối cực, vì $x$ không có nghịch đảo. Cũng đại số ấy, với $x$ nguyên thủy, thì có. Vậy việc chọn phép đối nhân là quan trọng.
 
 ::: check chk:hpfm-antipode
 1. Trên đại số tensor $T(V)$, giá trị của $S$ tại tích $v w$ của hai vectơ là gì?
