@@ -8,4 +8,4 @@ year: 1935
 pages: 534-545
 doi: 10.4064/fm-25-1-534-545
 open: true
-note: In French. Shows that each metric space sits isometrically inside the space of its bounded real functions with the uniform distance, by the map that sends a point to its distance function.
+note: In French. Shows that each bounded metric space sits isometrically inside the space of its bounded real functions with the uniform distance, by the map that sends a point to its distance function.

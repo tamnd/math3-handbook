@@ -19,7 +19,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F11 | Homotopy Type Theory | graduate | | F7, G5 | 450 |
 | F12 | History of Mathematics | graduate | | A5, N5, G2 | 450 |
 | F13 | Proof Theory | graduate | | F3, F5, F7 | 450 |
-| F14 | Monoidal Categories | graduate | | F6, A8 | 447 |
+| F14 | Monoidal Categories | graduate | | F6, A8 | 451 |
 | F15 | History of Modern Mathematics | research | | F12, F5, F6 | 400 |
 | F16 | Large Cardinals and Inner Models | research | | F9 | 450 |
 | F17 | Descriptive Set Theory and Borel Combinatorics | research | | F9, D3, N16 | 400 |
@@ -32,7 +32,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F24 | Large-Scale Formalization | research | | F7, A10 | 400 |
 | F25 | Tensor Categories | research | | F14, A9 | 400 |
 
-Totals: 25 volumes, 10,272 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,157 pages; research 11 volumes, 4,350 pages.
+Totals: 25 volumes, 10,276 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,161 pages; research 11 volumes, 4,350 pages.
 
 ## Undergraduate
 
@@ -364,7 +364,7 @@ title: Monoidal Categories
 slug: monoidal-categories
 level: graduate
 prereqs: [F6, A8]
-pages: 447
+pages: 451
 msc: [18M, 18D, 16T]
 status: writing
 ```
