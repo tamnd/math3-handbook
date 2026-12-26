@@ -43,7 +43,7 @@ The kernel of $\pi \colon B_n \to S_n$ is the smallest normal subgroup of $B_n$ 
 Let $N$ be this smallest normal subgroup. Then $B_n / N$ is given by the generators $s_i$ with the braid relations and $s_i^2 = 1$. By @thm:brcr-symmetric-presentation the map $B_n / N \to S_n$ is an isomorphism, so $N = \ker \pi$. The products in the statement form a subgroup, conjugation keeps it, and each normal subgroup with all $s_i^2$ contains it. So it is $N$.
 :::
 
-In words: two braids have the same permutation exactly if one can be changed into the other by exchanging, at some crossings, which strand lies in front. The coherence theorem for symmetric categories will follow from this.
+In words: two braids have the same permutation exactly if one can be changed into the other by exchanging, at some crossings, which strand lies in front.
 
 ::: check chk:brcr-symmetric-group
 1. In $\Gamma$ of @ex:brcr-cosets, find $h \in H$ with $s_3 p_1 = p_1 h$.

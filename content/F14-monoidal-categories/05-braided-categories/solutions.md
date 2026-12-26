@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:brcr-braid-group
 1. The letter $s_2$ acts first. So $1 \mapsto 1 \mapsto 2$, $2 \mapsto 3 \mapsto 3$ and $3 \mapsto 2 \mapsto 1$, and $\pi(s_1 s_2) = (1\ 2\ 3)$. The strand from place 3 lies below at both crossings.
 2. We have $s_1^2 \cdot x_1 = s_1 \cdot x_2 = x_2^{-1} x_1 x_2$. And $s_1^2 \cdot x_2 = s_1 \cdot (x_2^{-1} x_1 x_2)$ is $(x_2^{-1} x_1^{-1} x_2) \, x_2 \, (x_2^{-1} x_1 x_2) = x_2^{-1} x_1^{-1} x_2 x_1 x_2$. For $n = 2$ this is the full twist, and with $X = x_1 x_2$ both results are $X^{-1} x_i X$.
-3. Only $b = 1$. Let $b = s_1^k$ fix $x_1$. It also fixes $X = x_1 x_2$, so it fixes $x_2$ and acts trivially. Then $s_1^{2k}$ is trivial too, and $X^k$ commutes with $x_1$. In a free group this holds for $k = 0$ only.
+3. Only $b = 1$. Let $b = s_1^k$ fix $x_1$. It also fixes $X = x_1 x_2$, so it fixes $x_2$ and all of $F_2$. Then $s_1^{2k}$ is trivial too, and $X^k$ commutes with $x_1$. In a free group this holds for $k = 0$ only.
 :::
 
 ::: answer chk:brcr-symmetric-group
@@ -159,6 +159,6 @@ By @exr:brcr-inverse-braiding $\bar\sigma_{A, X} = \sigma_{X, A}^{-1}$ is a brai
 :::
 
 ::: solution exr:brcr-faithful
-1. An element of $B_2$ is $b = s_1^k$. If $b$ acts trivially, then so does $b^2 = s_1^{2k}$. Here $s_1^2$ is the full twist, and by @prop:brcr-artin-action it acts by $x \mapsto X^{-1} x X$ with $X = x_1 x_2$. So $X^k$ commutes with $x_1$ in the free group on $x_1$ and $x_2$. For $k > 0$ the words $x_1 X^k$ and $X^k x_1$ are reduced and different, since the second letter is $x_1$ in the first word and $x_2$ in the second one. For $k < 0$ take inverses. So $k = 0$.
+1. An element of $B_2$ is $b = s_1^k$. If $b$ fixes all elements of $F_2$, then so does $b^2 = s_1^{2k}$. Here $s_1^2$ is the full twist, and by @prop:brcr-artin-action it acts by $x \mapsto X^{-1} x X$ with $X = x_1 x_2$. So $X^k$ commutes with $x_1$ in the free group on $x_1$ and $x_2$. For $k > 0$ the words $x_1 X^k$ and $X^k x_1$ are reduced and different, since the second letter is $x_1$ in the first word and $x_2$ in the second one. For $k < 0$ take inverses. So $k = 0$.
 2. A program lists the $1 + 2 + 4 + \dots + 64 = 127$ words. It joins two words if one becomes the other by one step $s_1 s_2 s_1 \leftrightarrow s_2 s_1 s_2$. For the lengths $0, 1, \dots, 6$ it finds $1, 2, 4, 7, 12, 20, 33$ classes, together 79. Words in one class are equal in $B_3$. Then it computes the reduced words $b \cdot x_1$, $b \cdot x_2$, $b \cdot x_3$ for one word of each class, and it finds 79 different actions. So two words with the same action lie in the same class, and they are equal in $B_3$. The test `TestPositive` of the package `braids` does this.
 :::

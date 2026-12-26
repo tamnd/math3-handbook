@@ -8,7 +8,7 @@ In 1897 Moore gave a presentation of $S_n$ by $n - 1$ generators [@moore1897]. A
 
 ## Where it goes
 
-Section 6.7 uses duals to build representations of the braid group. In Section 9.7 a braiding on the modules of a Hopf algebra comes from one element, an R-matrix. The braid group is also the fundamental group of a space of $n$ points in the plane (@prop:covr-braids).
+Section 6.7 uses duals to build representations of the braid group. In Section 9.7 a braiding on the modules of a Hopf algebra comes from one element, an R-matrix.
 
 ## Mathlib
 

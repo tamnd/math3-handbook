@@ -2671,6 +2671,8 @@ symbols:
     concept: chromatic-number
     volume: D1
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'a bicharacter of an abelian group, the factor of a braiding on graded spaces, as \chi(a, b)'
       - scope: T5/10-positive-characteristic
         meaning: '1 if c in F_q^x is a square, and -1 if not, for odd q'
       - meaning: 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4
@@ -2921,6 +2923,8 @@ symbols:
     concept: sigma-algebra
     volume: P1
     local:
+      - scope: F14/05-braided-categories
+        meaning: 'the category of the braids with strands coloured by the elements of a set S'
       - scope: N6
         meaning: the σ-algebra of Borel sets of a topological space
   # N1 Calculus, Chapter 16
@@ -11269,8 +11273,6 @@ symbols:
     concept: brownian-zero-set
     volume: P4
     local:
-      - scope: F14/05-braided-categories
-        meaning: 'the Drinfeld center of a monoidal category, as \mathcal{Z}(\mathcal{C})'
       - scope: N16/11-multiple-recurrence
         meaning: 'an invariant σ-algebra that contains \mathcal{Y}, often a compact extension of \mathcal{Y}'
   - latex: '\tau'
@@ -12775,7 +12777,7 @@ symbols:
     volume: C8
     local:
       - scope: F14/05-braided-categories
-        meaning: 'a bicharacter of an abelian group, the factor of a braiding on graded spaces'
+        meaning: 'a bicharacter of an abelian group'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the factor n/(n - 2) between two powers in Moser's iteration, any number above 1 for n = 2
       - scope: N11/12-elliptic-systems
@@ -12906,7 +12908,7 @@ symbols:
     volume: C9
     local:
       - scope: F14/05-braided-categories
-        meaning: 'the braid category; \mathcal{B}(S) is the category of the braids with strands coloured by the set S'
+        meaning: 'the braid category, with the elements of the braid groups as morphisms'
       - scope: A10
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
@@ -16955,9 +16957,9 @@ symbols:
     concept: frobenius-algebra
     volume: F14
   # F14 Monoidal Categories, Chapter 5
-  - latex: '\mathcal{B}(S)'
-    meaning: 'the category of the sequences of colours from a set S and the coloured braids between them'
-    concept: braid-category
+  - latex: '\mathcal{Z}(.)'
+    meaning: 'the Drinfeld center of a monoidal category, as \mathcal{Z}(\mathcal{C})'
+    concept: drinfeld-center
     volume: F14
   - latex: '\beta_{m, n}'
     meaning: 'the braid in which m strands on the left cross over n strands on the right, a component of the braiding of the braid category'

@@ -77,7 +77,7 @@ The group $S_3$ has three classes.
 So there are 8 simple objects with the dimensions $1, 1, 2, 3, 3, 2, 2, 2$. The sum of the squares is $1 + 1 + 4 + 9 + 9 + 4 + 4 + 4 = 36 = \lvert S_3 \rvert^2$.
 :::
 
-The number of irreducible representations of a finite group over $\mathbb{C}$ is the number of its classes (@cor:chor-sum-squares). So a program can count the simple objects from the multiplication table `g` alone:
+The number of irreducible representations of a finite group over $\mathbb{C}$ is the number of its classes (@cor:chor-sum-squares). So a program can count the simple objects from the multiplication table `g`:
 
 ```go file=examples/F14/braids/center.go region=center
 for _, class := range g.classes(all) {
@@ -91,8 +91,6 @@ for _, class := range g.classes(all) {
     out = append(out, Pair{len(class), len(z), len(g.classes(z))})
 }
 ```
-
-The center of a category that is braided already is the subject of @exr:brcr-center-double.
 
 ::: check chk:brcr-center
 1. Where does the proof of @thm:brcr-center use that $\gamma$ is natural, apart from the naturality of the braiding?

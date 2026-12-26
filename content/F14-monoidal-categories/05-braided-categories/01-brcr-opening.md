@@ -22,7 +22,7 @@ So we have three questions.
 2. When are two pictures with crossings the same? @sec:brcr-braid-group and @sec:brcr-symmetric-group answer this with a group for the strings and one for the swaps.
 3. Are the two hexagons enough? This is the coherence theorem in @sec:brcr-coherence.
 
-The last three sections use the answers, first for symmetric categories and then for a category that gets a braiding by force.
+The last three sections use the answers.
 
 ## How we read a picture
 
