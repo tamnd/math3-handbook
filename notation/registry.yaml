@@ -4950,6 +4950,9 @@ symbols:
     meaning: the Grundy value of a position x of an impartial game, as G(x)
     concept: grundy-value
     volume: D11
+    local:
+      - scope: G16/02-darboux-moser
+        meaning: 'the group of the finite products of the maps \varphi_H^1 of a symplectic manifold M, for functions H with compact support, as \mathcal{G}(M)'
   # A2 Advanced Linear Algebra, Chapter 7
   - latex: 'V_T'
     meaning: the module over F[x] of an operator T
@@ -16999,4 +17002,26 @@ symbols:
   - latex: 'w_L(.)'
     meaning: 'the linear symplectic width of a set A, as w_L(A), the supremum of \pi r^2 over the balls of radius r that an affine symplectic map puts into A'
     concept: linear-symplectic-width
+    volume: G16
+  # G16 Symplectic Geometry, Chapter 2
+  - latex: '\omega_{\mathrm{FS}}'
+    meaning: 'the Fubini-Study form of \mathbb{C}P^n, for which a complex line has the area \pi'
+    concept: fubini-study-form
+    volume: G16
+  - latex: '\omega \oplus \omega^{\prime}'
+    meaning: 'the product form on M \times M^{\prime}, the sum of the pullbacks of \omega and \omega^{\prime}'
+    volume: G16
+  - latex: '\operatorname{Symp}(.)'
+    meaning: 'the group of the symplectomorphisms of a symplectic manifold, as \operatorname{Symp}(M, \omega)'
+    concept: symplectomorphism
+    volume: G16
+  - latex: 'M_{\mathrm{KT}}'
+    meaning: 'the Kodaira-Thurston manifold, the quotient of R^4 by the group \Gamma'
+    concept: kodaira-thurston-manifold
+    volume: G16
+  - latex: '\varphi_H^t'
+    meaning: 'the flow of the Hamiltonian field X_H at the time t'
+    volume: G16
+  - latex: 'N^\omega Q'
+    meaning: 'the symplectic normal bundle of a symplectic submanifold Q, with the fiber (T_xQ)^\omega at x'
     volume: G16
