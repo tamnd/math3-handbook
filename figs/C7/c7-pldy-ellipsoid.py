@@ -76,7 +76,7 @@ def ellipsoid(a, b):
     b.polyline([to(p) for p in CIRC], color="muted", width=0.8)
     b.segment(to((0, -1.35)), to((0, 1.35)), color="ink", width=0.9, dash="dashed")
     b.polyline([to(p) for p in NEW], color="accent", width=1.7)
-    b.polygon(K, fill="paper", color="ink", width=0.9)
+    b.polygon(K, fill="white", color="ink", width=0.9)
     b.label((0.94, 0.30), "K", pos="center", size="footnotesize")
     b.point(Z, color="ink", label="z", pos="left", size="footnotesize")
     b.point(tuple(Z2), color="accent", label="z'", pos="below", size="footnotesize")

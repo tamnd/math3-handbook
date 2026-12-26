@@ -7,7 +7,7 @@ x1 <= 3. It checks the values 61/5, 31/3 and 10 and the two rows that the loop a
 from fractions import Fraction as F
 from itertools import combinations
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, tint
 
 START = [((-1, 0), 0), ((0, -1), 0), ((-1, 2), 3), ((2, 1), 7)]
 FAMILY = [((-1, 1), 1), ((0, 1), 2), ((1, 1), 4), ((1, 0), 3)]
@@ -57,7 +57,7 @@ def cutting(a, b, c):
     for p, (pts, best, _, cut), name in zip((a, b, c), ROUNDS, names):
         p.view(-0.45, 4.0, -0.4, 3.75)
         p.axes(0, 3.8, 0, 3.4, xticks=[1, 2, 3], yticks=[1, 2, 3])
-        p.polygon([(float(x), float(y)) for x, y in pts], fill="fill", color="ink", width=1.0)
+        p.polygon([(float(x), float(y)) for x, y in pts], fill=tint("accent", 0.88), color="ink", width=1.0)
         p.points([(i, j) for i in range(4) for j in range(3)
                   if all(dot(r, (i, j)) <= s for r, s in START)], color="ink", r=1.2)
         x, y = float(best[0]), float(best[1])

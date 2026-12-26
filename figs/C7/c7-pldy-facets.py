@@ -4,7 +4,7 @@ The triangle is x >= 0, x1 + x2 <= 2. The program checks how many corners each r
 facets, one for x1 <= 2 and none for x1 + 2 x2 <= 5. It checks that the last two rows are nonnegative combinations of
 the first three, with a right side that is not larger."""
 
-from mhb.figlib import figure
+from mhb.figlib import figure, tint
 
 V = [(0, 0), (2, 0), (0, 2)]
 ROWS = {"x1": ((-1, 0), 0), "x2": ((0, -1), 0), "sum": ((1, 1), 2), "right": ((1, 0), 2), "far": ((1, 2), 5)}
@@ -32,7 +32,7 @@ ALT = ("A triangle with the corners (0, 0), (2, 0) and (0, 2) on coordinate axes
 def facets(c):
     c.view(-0.5, 4.1, -0.45, 3.0)
     c.axes(0, 3.7, 0, 2.8, xlabel="x_1", ylabel="x_2", xticks=[1, 2, 3], yticks=[1, 2])
-    c.polygon(V, fill="fill", color="ink", width=1.3)
+    c.polygon(V, fill=tint("accent", 0.88), color="ink", width=1.3)
     c.segment((2, -0.2), (2, 2.4), color="accent", width=1.1, dash="dashed")
     c.segment((0, 2.5), (3.6, 0.7), color="accent", width=1.1, dash="dotted")
     c.label((2.06, 2.2), "x_1 = 2", pos="right", color="accent", size="footnotesize")

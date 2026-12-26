@@ -39,7 +39,7 @@ def cone(c, good):
         else:
             s = 0.11
             x, y = v
-            c.polygon([(x - s, y - s), (x + s, y - s), (x + s, y + s), (x - s, y + s)], fill="paper", color="ink",
+            c.polygon([(x - s, y - s), (x + s, y - s), (x + s, y + s), (x - s, y + s)], fill="white", color="ink",
                       width=0.9)
     c.arrow((0, 0), (1, 0), color="accent", width=1.5)
     c.arrow((0, 0), (1, 2), color="accent", width=1.5)

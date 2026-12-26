@@ -5,7 +5,7 @@ multiplier y, the product y (b - ax) is at least 0, and for each kind of unknown
 (yA - c) x is at least 0. The sum of these products is yb - cx, so the rules give an upper bound. It also checks that
 no larger set of signs would do."""
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import FULL, figure, tint
 
 VALS = (-2, -1, 0, 1, 2)
 OK = {"<=": lambda t: t <= 0, "=": lambda t: t == 0, ">=": lambda t: t >= 0, "free": lambda t: True}
@@ -29,7 +29,7 @@ ALT = ("Two tables with two columns, primal (max) and dual (min). Left table: th
 
 def table(c, rows):
     c.view(0, 4, -0.15, 4.1)
-    c.polygon([(0, 1), (4, 1), (4, 2), (0, 2)], fill="fill", color=None)
+    c.polygon([(0, 1), (4, 1), (4, 2), (0, 2)], fill=tint("accent", 0.88), color=None)
     for y in (0, 3, 4):
         c.segment((0, y), (4, y), color="ink", width=0.8)
     c.text((1, 3.5), "primal (max)", pos="center", size="footnotesize")

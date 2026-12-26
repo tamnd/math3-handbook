@@ -7,7 +7,7 @@ of the drawing with these values at the corners. The dashed lines are its level 
 import math
 from itertools import combinations
 
-from mhb.figlib import WIDE, figure
+from mhb.figlib import WIDE, figure, tint
 
 COST = {(1, 2): 3, (1, 3): 2, (1, 4): 5, (2, 3): 1, (2, 4): 2, (3, 4): 4}
 ROADS = sorted(COST)
@@ -51,7 +51,7 @@ def small(c, at, m):
 @figure("c7-pldy-hull", size=(WIDE, 2.7), alt=ALT)
 def hull(c):
     c.view(-1.0, 3.05, -0.62, 2.5)
-    c.polygon([AT[m] for m in MATCH], fill="fill", color="ink", width=1.0)
+    c.polygon([AT[m] for m in MATCH], fill=tint("accent", 0.88), color="ink", width=1.0)
     for v in (7, 6, 5, 4):
         c.segment(level(v, -0.35), level(v, 2.1), color="muted", width=0.8, dash="dashed")
         c.label(level(v, -0.35), str(v), pos="below", color="muted", size="footnotesize")
