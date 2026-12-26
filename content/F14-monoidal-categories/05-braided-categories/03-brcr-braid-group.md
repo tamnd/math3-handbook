@@ -15,10 +15,10 @@ Its elements are called *braids* with $n$ strands. We put $B_0 = B_1 = 1$.
 In a picture, $s_i$ is one crossing: the strand at place $i$ goes to place $i + 1$ and lies over the strand that goes from place $i + 1$ to place $i$. The inverse $s_i^{-1}$ is the crossing where the strand from place $i$ lies below. As for all morphisms of this volume, the product $ab$ means first $b$ and then $a$. So $b$ stands above $a$, and the last letter of a word is the highest crossing. @fig:brcr-generators shows the relations.
 
 ::: figure fig:brcr-generators {fig=f14-brcr-generators width=0.95}
-The relations of $B_4$. Left: $s_1 s_2 s_1 = s_2 s_1 s_2$, the Yang-Baxter equation for four strands. Middle: $s_2 s_3 s_2 = s_3 s_2 s_3$. Right: $s_1 s_3 = s_3 s_1$, two crossings without a common strand can be done in each order.
+The relations of $B_4$. Left: $s_1 s_2 s_1 = s_2 s_1 s_2$, the Yang-Baxter equation, next to a straight strand. Middle: $s_2 s_3 s_2 = s_3 s_2 s_3$. Right: $s_1 s_3 = s_3 s_1$, two crossings without a common strand can be done in each order.
 :::
 
-*Braids in space.* One can also start with $n$ curves in space that go down from $n$ points to $n$ points below them without meeting. Two such systems are the same if one can be moved to the other while the ends stay fixed and the strands do not meet. Artin proved that these classes form the group $B_n$ [@artin1925]. A proof is in Chapter 1 of [@kasselturaev2008]. G5 meets the same group as a fundamental group (@prop:covr-braids). Our proofs use the relations only.
+*Braids in space.* One can also start with $n$ curves in space that go down from $n$ points to $n$ points below them without meeting. Two such systems are the same if one can be moved to the other while the ends stay fixed and the strands do not meet. Artin found in 1925 that these classes form the group $B_n$ [@artin1925]. A proof is in Chapter 1 of [@kasselturaev2008]. G5 meets the same group as a fundamental group (@prop:covr-braids). Our proofs use the relations only.
 
 ## Maps out of the braid group
 
@@ -89,7 +89,7 @@ $$ s_i \cdot x_i = x_{i + 1} , \qquad s_i \cdot x_{i + 1} = x_{i + 1}^{-1} x_i x
 :::
 
 ::: proof
-The formulas @eq:brcr-artin define a homomorphism $F_n \to F_n$. The homomorphism with $x_i \mapsto x_i x_{i + 1} x_i^{-1}$ and $x_{i + 1} \mapsto x_i$ is inverse to it. It fixes $X$, since $s_i \cdot (x_i x_{i + 1}) = x_{i + 1} x_{i + 1}^{-1} x_i x_{i + 1} = x_i x_{i + 1}$.
+The formulas @eq:brcr-artin define a homomorphism $F_n \to F_n$. The homomorphism with $x_i \mapsto x_i x_{i + 1} x_i^{-1}$ and $x_{i + 1} \mapsto x_i$ is inverse to it. So $s_i$ acts by an automorphism. It fixes $X$, since $s_i \cdot (x_i x_{i + 1}) = x_{i + 1} x_{i + 1}^{-1} x_i x_{i + 1} = x_i x_{i + 1}$.
 
 We check the relations. If $\lvert i - j \rvert \ge 2$, then $s_i$ and $s_j$ change different generators and commute. For the other relation take $i = 1$ and $n = 3$, since the other generators are fixed. We apply the last letter first:
 $$ \begin{aligned} s_1 s_2 s_1 &\colon & x_1 &\mapsto x_2 \mapsto x_3 \mapsto x_3 , & x_2 &\mapsto x_2^{-1} x_1 x_2 \mapsto x_3^{-1} x_1 x_3 \mapsto x_3^{-1} x_2 x_3 , \\ s_2 s_1 s_2 &\colon & x_1 &\mapsto x_1 \mapsto x_2 \mapsto x_3 , & x_2 &\mapsto x_3 \mapsto x_3 \mapsto x_3^{-1} x_2 x_3 . \end{aligned} $$
@@ -106,7 +106,7 @@ The formulas come from a picture. Look down on the plane, with the strands as mo
 The action of $s_1$ on three loops, seen from above. Left: the loops $x_1$, $x_2$, $x_3$ round three points, which start at a base point below. The arrows show the exchange of points 1 and 2. The point from the left passes in front, on the side of the base point. Right: the loops after the exchange. The loop $x_1$ now goes round the second place. The loop $x_2$ goes round the first place, but it first passes behind the second one, so it is $x_2^{-1} x_1 x_2$ in the old loops.
 :::
 
-Artin proved that the action is faithful: if $b \cdot x = x$ for all $x \in F_n$, then $b = 1$ [@artin1925], [@artin1947]. Another proof is in Chapter 1 of [@kasselturaev2008]. We state this result without proof and do not use it later. It gives a method to compare two braids: apply both to $x_1, \dots, x_n$ and compare the reduced words, which are unique (@thm:pres-reduced-unique). The Go package `examples/F14/braids` does this.
+Artin proved that the action is faithful: if $b \cdot x = x$ for all $x \in F_n$, then $b = 1$ [@artin1925], with a rigorous proof in [@artin1947]. Another proof is in Chapter 1 of [@kasselturaev2008]. We state this result without proof and do not use it later. It gives a method to compare two braids: apply both to $x_1, \dots, x_n$ and compare the reduced words, which are unique (@thm:pres-reduced-unique). The Go package `examples/F14/braids` does this.
 
 ::: check chk:brcr-braid-group
 1. Find $\pi(s_1 s_2)$. Which strand of $s_1 s_2$ lies in front of no other one?

@@ -6,7 +6,7 @@ In sets we can copy an element, $x \mapsto (x, x)$, and we can delete it. In vec
 
 ## Natural copying means products
 
-By @prop:hpfm-set-comonoid the product of a category with finite products has a natural copy map. Fox proved a converse: if copying is natural, then the tensor product was a categorical product all along [@fox1976].
+By @prop:hpfm-set-comonoid the product of a category with finite products has a natural copy map. A theorem of Fox gives a converse: if copying is natural, then the tensor product was a categorical product all along [@fox1976].
 
 For the precise statement let $\mathcal{C}$ be a symmetric monoidal category. If $I$ is terminal, we write $\varepsilon_A \colon A \to I$ for the only morphism, and we have the two maps
 $$ p = 1_A \otimes \varepsilon_B \colon A \otimes B \to A , \qquad q = \varepsilon_A \otimes 1_B \colon A \otimes B \to B , $$ {#eq:brcr-projections}
@@ -36,7 +36,7 @@ Here we used the compatibility of $\Delta$, then the naturality of $\sigma$ with
 *From 1 to 2.* A morphism into $A \otimes B$ is given by its two components, its composites with $p$ and $q$. Let $\Delta_A \colon A \to A \otimes A$ have the components $1_A$ and $1_A$. By @eq:brcr-projections these two conditions are the counit laws. So there is no other choice.
 
 - *Naturality.* For $\varepsilon$ it holds since $I$ is terminal. For $f \colon A \to B$ we have $p \circ (f \otimes f) = f \circ p$ and $q \circ (f \otimes f) = f \circ q$. So $(f \otimes f) \circ \Delta_A$ and $\Delta_B \circ f$ both have the components $f$ and $f$.
-- *Cocommutativity.* By naturality and @prop:brcr-unit, $p \circ \sigma_{A, B} = \sigma_{A, I} \circ (\varepsilon_A \otimes 1_B) = q$, where $\sigma_{I, B}$ is an identity when units are left out, and in the same way $q \circ \sigma_{A, B} = p$. So $\sigma_{A, A} \circ \Delta_A$ has the components $1_A$ and $1_A$.
+- *Cocommutativity.* By naturality and @prop:brcr-unit, $p \circ \sigma_{A, B} = \sigma_{I, B} \circ (\varepsilon_A \otimes 1_B) = q$, where $\sigma_{I, B}$ is an identity when units are left out, and in the same way $q \circ \sigma_{A, B} = p$. So $\sigma_{A, A} \circ \Delta_A$ has the components $1_A$ and $1_A$.
 - *Coassociativity.* A morphism into $A \otimes A \otimes A$ is given by three components, which we get if we delete two of the factors. For $(\Delta_A \otimes 1) \circ \Delta_A$ and for $(1 \otimes \Delta_A) \circ \Delta_A$ all three components are $1_A$, by the counit laws.
 - *Compatibility.* We compose $(1 \otimes \sigma_{A, B} \otimes 1) \circ (\Delta_A \otimes \Delta_B)$ with $p$ for the object $A \otimes B$. This deletes the last two of the factors $A, B, A, B$. By the naturality of $\sigma$ the result is $(1_A \otimes \varepsilon_A) \Delta_A \otimes (1_B \otimes \varepsilon_B) \Delta_B = 1$. The same holds for $q$. So this map is $\Delta_{A \otimes B}$. The equations for $\varepsilon_{A \otimes B}$, $\varepsilon_I$ and $\Delta_I$ hold because their targets are terminal: $I \otimes I \cong I$.
 :::
