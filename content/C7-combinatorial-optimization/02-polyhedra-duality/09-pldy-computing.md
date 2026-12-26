@@ -19,7 +19,7 @@ Input: a row $c$, a finite family $\mathcal{A}$ of inequalities with a separatio
 1. Solve the program $\max \{cx : Bx \le d\}$ with the simplex method. Let $x$ be the optimal solution.
 2. Ask the routine for an inequality of $\mathcal{A}$ that $x$ violates. If there is none, return $x$.
 3. Add the violated inequality to the system.
-4. Solve the new program with the dual simplex method, starting at the old basis. If it is infeasible, stop and say that no point satisfies the first rows and $\mathcal{A}$. Otherwise let $x$ be the new optimal solution, and go to 2.
+4. Solve the new program with the dual simplex method, starting at the old basis. If it is infeasible, stop and say that no point satisfies the first rows and $\mathcal{A}$. We see this when a row says that a sum of nonnegative terms is negative. Otherwise let $x$ be the new optimal solution, and go to 2.
 :::
 
 ::: proposition prop:pldy-loop-correct (The loop is correct) {lean="none: checked by the Go tests"}
@@ -69,7 +69,7 @@ Now take the family of Section 2.8 with $n = 20$ coordinates, and random integer
 | 16 | 65535 | 35 | 50 | 77 | 1331 |
 | 20 | 1048575 | 55 | 74 | 173 | 2183 |
 
-For $n = 20$ the loop adds 54 of the 1048575 inequalities. The last column shows what the dual simplex method saves. The answer can be checked by hand. It pairs the largest coefficient with 20, the second largest with 19, and so on. Chapter 8 proves that this greedy rule is optimal for such families, and the dual solution of @ex:pldy-nested is the reason.
+For $n = 20$ the loop adds 54 of the 1048575 inequalities. The last column shows what the dual simplex method saves. The answer can be checked by hand. It pairs the largest coefficient with 20, the second largest with 19, and so on. Chapter 9 proves that this greedy rule is optimal for such families, with a dual solution like the one in @ex:pldy-nested.
 
 ## Exact numbers
 

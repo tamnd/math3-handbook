@@ -23,7 +23,7 @@ $$ c \chi^F = c(F) = \sum_{e \in F} c_e $$
 is the cost of $F$. *The cost of a set is a linear function of its incidence vector.* This is the reason for all that follows.
 
 ::: definition def:pldy-polytope-of-problem (Polytope of a problem)
-Let $\mathcal{F}$ be a family of subsets of a finite set $E$, the feasible sets of a problem. The *polytope of the problem* is
+Let $\mathcal{F}$ be a family of subsets of a finite set $E$, the feasible sets of an instance of a problem (@def:gopt-problem). The *polytope of the problem* is
 $$ P_{\mathcal{F}} = \operatorname{conv} \{ \chi^F : F \in \mathcal{F} \} \subseteq \mathbb{R}^E . $$
 It is empty if $\mathcal{F}$ is empty.
 :::
@@ -50,7 +50,7 @@ The three perfect matchings of the complete graph with four vertices, as the cor
 
 ## The right system of inequalities
 
-We now look for the smallest value of $cx$ over a polytope. A linear program does this if we know a system of inequalities for the polytope. By @prop:cvxs-minkowski-weyl-bounded there is one with finitely many rows, but how do we find it for a whole family of problems? There is an easy half and a hard half. Write down linear conditions that each feasible set satisfies, and let $Q$ be the set of all $x$ with these conditions. Then $Q$ contains each $\chi^F$, and since $Q$ is convex, $P_{\mathcal{F}} \subseteq Q$. This is the relaxation of Chapter 1. The hard half is $Q \subseteq P_{\mathcal{F}}$, "no inequality is missing". For the polyhedra of this volume we use the corners.
+We now look for the smallest value of $cx$ over a polytope. A linear program does this if we know a system of inequalities for the polytope. By @prop:cvxs-minkowski-weyl-bounded there is one with finitely many rows, but how do we find it for a whole family of problems? There is an easy half and a hard half. Write down linear conditions that each feasible set satisfies, and let $Q$ be the set of all $x$ with these conditions. Then $Q$ contains each $\chi^F$, and since $Q$ is convex, $P_{\mathcal{F}} \subseteq Q$. So the smallest value of $cx$ over $Q$ is the value of a relaxation (@def:gopt-relaxation). The hard half is $Q \subseteq P_{\mathcal{F}}$, "no inequality is missing". For the polyhedra of this volume we use the corners.
 
 ::: corollary cor:pldy-right-system (When a system is right) {lean="none: a short consequence of the proposition"}
 Let $Q = \{x \in \mathbb{R}^E : Ax \le b\}$ be bounded, and let the corners of $Q$ be exactly the vectors $\chi^F$ with $F \in \mathcal{F}$. Then $Q = P_{\mathcal{F}}$. If each corner of $Q$ is an integer point, $Q \subseteq [0, 1]^E$, and the integer points of $Q$ are the vectors $\chi^F$ with $F \in \mathcal{F}$, then also $Q = P_{\mathcal{F}}$.

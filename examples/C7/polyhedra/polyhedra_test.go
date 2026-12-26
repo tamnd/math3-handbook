@@ -257,7 +257,7 @@ func TestRandomDuality(t *testing.T) {
 	}
 }
 
-// The polyhedron P of Section 2.6 and the hull of its nine integer points.
+// The polyhedron P of Section 2.6 and the hull of its ten integer points.
 var plane = []Row{R(3, -1, 2), R(7, 2, 1)}
 
 var planeHull = []Row{R(1, -1, 1), R(2, 0, 1), R(4, 1, 1), R(3, 1, 0)}

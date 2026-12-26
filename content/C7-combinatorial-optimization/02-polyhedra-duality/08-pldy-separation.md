@@ -12,7 +12,7 @@ This section shows that such a short answer is enough for optimization.
 Let $K \subseteq \mathbb{R}^n$ be a convex set. The **separation problem** for $K$ is: given a point $y \in \mathbb{R}^n$, say that $y \in K$, or find a row $c$ with $cx < cy$ for all $x \in K$. A *separation routine* for $K$ is an algorithm that solves this problem.
 :::
 
-For a closed convex set such a row exists for each $y \notin K$ by @thm:cvxs-separation. For a polyhedron given by a family of inequalities, a violated member $ax \le \beta < ay$ is an answer. The routine is often a combinatorial algorithm. For example, the constraints "$x(\delta(U)) \ge 1$ for each set $U$ that contains $s$ and not $t$" are separated by one computation of a smallest cut between $s$ and $t$, with the capacities $x$.
+For a closed convex set such a row exists for each $y \notin K$ by @thm:cvxs-separation. For a polyhedron given by a family of inequalities, a violated member $ax \le \beta < ay$ is an answer. The routine is often a combinatorial algorithm. For example, for a point $x \ge 0$ the constraints "$x(\delta(U)) \ge 1$ for each set $U$ that contains $s$ and not $t$" are separated by one computation of a smallest cut between $s$ and $t$, with the capacities $x$.
 
 ## One step
 
@@ -23,7 +23,7 @@ $$ E(z, M) = \{x \in \mathbb{R}^n : (x - z)^{\mathsf{T}} M^{-1} (x - z) \le 1\} 
 We have $M = LL^{\mathsf{T}}$ with an invertible matrix $L$, and then $E(z, M) = \{z + Lu : |u| \le 1\}$. So an ellipsoid is the image of the unit ball under an affine map. The ball with the radius $R$ has $M = R^2 I$. @fig:pldy-ellipsoid shows one step.
 
 ::: figure fig:pldy-ellipsoid {fig=c7-pldy-ellipsoid width=0.95}
-One step in the plane. Left: the unit disk, the half with $u_1 \ge 0$ (light), and the ellipse of the step (thick) with the center $(1/3, 0)$ and the half axes $2/3$ and $2/\sqrt{3}$. It passes through $(1, 0)$ and $(0, \pm 1)$. Right: the same picture after an affine map. The dashed line goes through the old center, and the triangle is the set that we look for.
+One step in the plane. Left: the unit disk, the half with $u_1 \ge 0$ (light), and the ellipse of the step (thick) with the center $(1/3, 0)$ and the half axes $2/3$ and $2/\sqrt{3}$. It passes through $(1, 0)$ and $(0, \pm 1)$. Right: the same picture after an affine map. In both pictures the dashed line goes through the old center. The triangle is the set $K$ that we look for.
 :::
 
 ::: lemma lem:pldy-ellipsoid-step (One step of the ellipsoid method) {lean="none: not in Mathlib"}
@@ -97,7 +97,7 @@ The areas fall by the factor 0.7698 each time. The largest disk in the triangle 
 
 To find the best point of $K$, go on when the center $z$ is in $K$. Note it, and cut with the objective function. The better points $x$ satisfy $cx \ge cz$, so use the row $-c$ for the next step. The volume continues to fall. After enough steps no part of $K$ with a value much larger than the best noted value is left. So we get the optimum up to a small error.
 
-For rational data we want the exact optimum in polynomial time. This needs three additions. The square roots are rounded, and each ellipsoid is enlarged a little so that it still contains $K$. Polyhedra without interior points, as the perfect matchings of four towns, must be treated. And from a good approximation the exact optimum must be found by rounding to a fraction with a small denominator. The book of Grötschel, Lovász and Schrijver [@grotschellovaszschrijver1988, Chapters 3 and 6] does this work, and we state the result. The *size* of rational data is the number of bits that write them.
+For rational data we want the exact optimum in polynomial time. This needs three additions. The square roots are rounded, and each ellipsoid is enlarged a little so that it still contains $K$. Polyhedra without interior points, as the perfect matchings of four towns, must be treated. And from a good approximation the exact optimum must be found by rounding to a fraction with a small denominator. The book of Grötschel, Lovász and Schrijver [@grotschellovaszschrijver1988, Chapters 3 and 6] does this work, and we state the result. The size of rational data is the number of bits, as in Section 1.2.
 
 ::: theorem thm:pldy-gls (Separation and optimization, stated) {lean="none: stated with its source"}
 Take a class of rational polyhedra. For each $P \subseteq \mathbb{R}^n$ in the class let a number $\varphi$ be given such that $P$ has a description by rational inequalities, each of a size of at most $\varphi$. Then the following are equivalent.
@@ -106,7 +106,7 @@ Take a class of rational polyhedra. For each $P \subseteq \mathbb{R}^n$ in the c
 2. For rational rows $c$ one can find in time polynomial in $n$, $\varphi$ and the size of $c$ an optimal solution of $\max \{cx : x \in P\}$, or say that $P$ is empty, or that the maximum is infinite.
 :::
 
-The answers in both parts are exact. The number of the inequalities plays no role. For the polytope of a combinatorial problem, whose corners have coordinates 0 and 1, there is such a $\varphi$ that is polynomial in $n$. So for a family $\mathcal{F}$ of sets, *a fast algorithm for the best set exists exactly when a fast separation routine for the polytope exists*.
+The answers in both parts are exact. The number of the inequalities plays no role. For the polytope of a combinatorial problem, whose corners have coordinates 0 and 1, there is such a $\varphi$ that is polynomial in $n$. So for a class of such problems, *a fast algorithm for the best set exists exactly when a fast separation routine for the polytopes exists*.
 
 We use the theorem to learn that a problem is solvable in polynomial time. No proof of this volume depends on it. The algorithms that it gives are slow in practice, and for most problems of this volume we find better ones. @exr:pldy-polar proves one direction in a special case.
 

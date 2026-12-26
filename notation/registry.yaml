@@ -16891,3 +16891,9 @@ symbols:
   - latex: 'A_j'
     meaning: 'column j of the matrix A of a linear system'
     volume: C7
+  - latex: 'P_{\mathcal{F}}'
+    meaning: 'the polytope of the problem with the family \mathcal{F} of feasible sets'
+    volume: C7
+  - latex: 'A_I'
+    meaning: 'the rows of the matrix A with numbers in the set I, as in A_I x \le b_I'
+    volume: C7

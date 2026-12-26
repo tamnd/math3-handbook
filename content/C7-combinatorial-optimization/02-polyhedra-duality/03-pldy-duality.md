@@ -12,7 +12,7 @@ The left side is our function if $y_1 + y_3 = 1$ and $y_2 + y_3 = 2$. It must be
 
 In general, let $A$ be a matrix with $m$ rows and $n$ columns. We write $a_i$ for row $i$ and $A_j$ for column $j$. The main form of duality is
 $$ \max \{ cx : Ax \le b \} = \min \{ yb : y \ge 0, \ yA = c \} , $$ {#eq:pldy-main-form}
-where $x$ is a column and $y$ is a row. It holds when one of the two sides is finite. This is the theorem of C4: the program on the right has the equations $A^{\mathsf{T}} y^{\mathsf{T}} = c^{\mathsf{T}}$ and nonnegative unknowns, so it is in standard form, and its dual (@def:lpsx-dual) is the program on the left.
+where $x$ is a column and $y$ is a row. It holds when one of the two sides is finite. This is the theorem of C4: the program on the right has the equations $A^{\mathsf{T}} y^{\mathsf{T}} = c^{\mathsf{T}}$ and nonnegative unknowns, so it is in standard form, and its dual (@def:lpsx-dual) is the program on the left. By @prop:lpsx-four-cases it does not matter which side is known to be finite.
 
 ## All forms
 
@@ -30,7 +30,7 @@ Write all conditions of the primal as inequalities $A'x \le b'$ with the sign $\
 
 The main form gives the dual: minimize $y'b'$ subject to $y' \ge 0$ and $y'A' = c$. Let $y_i$ be the multiplier of row $i$ if the row has $\le$. Let $y_i$ be the negative of the multiplier if the row has $\ge$, and the difference of the two multipliers if it is an equation. This gives the signs of rule 1, and each $y_i$ with such a sign comes from multipliers $y' \ge 0$. The rows for the signs of $x$ have the right side 0. So $y'b' = yb$. Let $v_j \ge 0$ be the multiplier of the row for the sign of $x_j$. Column $j$ of $y'A' = c$ is
 $$ yA_j - v_j = c_j \ \text{ if } x_j \ge 0, \qquad yA_j = c_j \ \text{ if } x_j \text{ is free}, \qquad yA_j + v_j = c_j \ \text{ if } x_j \le 0 . $$
-A number $v_j \ge 0$ with this property exists exactly when rule 2 holds. So the two dual programs have the same feasible values. The claims now follow from @prop:lpsx-weak-duality and @thm:lpsx-duality for the main form. If one program is unbounded, a feasible point of the other one would give a bound.
+A number $v_j \ge 0$ with this property exists exactly when rule 2 holds. So the two dual programs have the same feasible values. The claims now follow from @prop:lpsx-weak-duality, @thm:lpsx-duality and @prop:lpsx-four-cases for the main form. If one program is unbounded, a feasible point of the other one would give a bound.
 :::
 
 Both programs can be infeasible. For example, maximize $x$ subject to $0 \cdot x \le -1$. The dual constraint $0 \cdot y = 1$ is impossible too.
@@ -70,10 +70,10 @@ If $A$ and $b$ are rational and the system has a solution, then it has a rationa
 ::: proof
 Part 1 is @thm:cvxs-farkas, and part 2 is @cor:cvxs-farkas-inequalities. For part 3, write the system as $Ax \le b$, $-x \le 0$ and use part 2. The multipliers are $y \ge 0$ for the first rows and $z \ge 0$ for the others. The condition is $yA - z = 0$, and the number is $yb + z \cdot 0 = yb$. A vector $z \ge 0$ with $z = yA$ exists exactly when $yA \ge 0$. This is part 3.
 
-Now let $A$ and $b$ be rational. A system $Ax = b$, $x \ge 0$ with a solution has a basic feasible solution by @thm:lpsx-fundamental. Its nonzero coordinates are the unique solution of rational equations, so they are rational. The other two forms are the first form in other letters: write $x = u - v$ with $u, v \ge 0$ where $x$ is free, and add slacks. So all three parts have rational solutions when they have real ones. Now let the system have no solution, and let $y$ be a vector as in its part with $yb < 0$. Multiply $y$ by a positive number so that $yb \le -1$. The conditions on $y$ and $yb \le -1$ are linear inequalities with rational coefficients, and they have a solution. So they have a rational solution. Multiply it by a common denominator.
+Now let $A$ and $b$ be rational. Let a system $Ax = b$, $x \ge 0$ have a solution. Delete the equations that are combinations of the others. This does not change the solutions, and the rows that stay are independent. So there is a basic feasible solution by @thm:lpsx-fundamental. Its nonzero coordinates are the unique solution of rational equations, so they are rational. The other two forms are the first form in other letters: write $x = u - v$ with $u, v \ge 0$ where $x$ is free, and add slacks. So all three parts have rational solutions when they have real ones. Now let the system have no solution, and let $y$ be a vector as in its part with $yb < 0$. Multiply $y$ by a positive number so that $yb \le -1$. The conditions on $y$ and $yb \le -1$ are linear inequalities with rational coefficients, and they have a solution. So they have a rational solution. Multiply it by a common denominator.
 :::
 
-So a proof of infeasibility for rational data can be written down with integers.
+So a proof of infeasibility for rational data can be written down with integers. By @prop:gopt-lp-certificate there is one whose size is polynomial in the size of the data.
 
 ::: example ex:pldy-farkas (A system without a solution)
 Take $x_1 + x_2 \le 1$, $-x_1 \le -1$, $-x_2 \le -1$. Add the three rows: $0 \le -1$. So $y = (1, 1, 1)$ proves that the system has no solution, in the sense of part 2.
@@ -96,7 +96,7 @@ By the rules, the two factors of each term have the same sign, or one of them is
 
 For an equation and for a free unknown the condition holds without a test. So we test only the inequalities. In the example with the mixed rows, $y_1 = 2$ and $y_3 = -1$ are not 0, and the rows 1 and 3 hold with equality at $x = (2, 1, 1)$. Also $x_1 = 2$ and $x_2 = 1$ are not 0, and their dual constraints are equations at $y$.
 
-The proposition gives a plan for combinatorial algorithms. There are three properties: $x$ is feasible, $y$ is feasible, and both conditions hold. Keep two of them, and work until the third one holds. The algorithms of Chapters 3 to 6 and 8 all have this form.
+The proposition gives a plan for combinatorial algorithms. There are three properties: $x$ is feasible, $y$ is feasible, and both conditions hold. Keep two of them, and work until the third one holds. Many algorithms of Chapters 3, 4, 5 and 8 have this form.
 
 ::: check chk:pldy-duality
 1. Write the dual of: maximize $x_1 - x_2$ subject to $x_1 + 2x_2 \ge 3$, $x_1 = 4$, $x_1 \ge 0$, $x_2 \le 0$. Is the primal feasible?

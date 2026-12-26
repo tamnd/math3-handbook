@@ -9,7 +9,7 @@ $$ x_1 + x_2 \le 1, \qquad x_1 + x_3 \le 1, \qquad x_2 + x_3 \le 1, \qquad x_1, 
 
 ## The relaxation
 
-The condition $x_i \in \{0, 1\}$ is the hard part. We replace it by $x_i \ge 0$, and get a linear program. The other constraints give $x_i \le 1$ without more work. What is its largest value? Try the point $x = (1/2, 1/2, 1/2)$. All three edge constraints hold, and the sum is $3/2$.
+The condition $x_i \in \{0, 1\}$ is the hard part. We replace it by $x_i \ge 0$, and get a linear program that is a relaxation (@def:gopt-relaxation). The other constraints give $x_i \le 1$ without more work. What is its largest value? Try the point $x = (1/2, 1/2, 1/2)$. All three edge constraints hold, and the sum is $3/2$.
 
 No point does better. Add the three edge constraints: $2x_1 + 2x_2 + 2x_3 \le 3$, so $x_1 + x_2 + x_3 \le 3/2$. This line is a proof, and we found it with the multipliers $1/2, 1/2, 1/2$ for the three constraints. They are a solution of the dual program:
 $$ \text{minimize } y_{12} + y_{13} + y_{23} \quad \text{subject to} \quad y_{12} + y_{13} \ge 1, \quad y_{12} + y_{23} \ge 1, \quad y_{13} + y_{23} \ge 1, \quad y \ge 0 . $$

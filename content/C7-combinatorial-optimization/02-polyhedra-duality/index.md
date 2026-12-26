@@ -19,8 +19,7 @@ After this chapter you can:
 - write a combinatorial problem as a linear program over the hull of its incidence vectors;
 - write the dual of a program with inequalities, equations and free unknowns, and use complementary slackness;
 - find the faces of a polyhedron and their dimensions, and test if an inequality defines a facet;
-- prove that a polyhedron is integral with the theorem of Edmonds and Giles;
-- show that a system is totally dual integral, and say why this belongs to the system and not to the polyhedron;
+- prove that a polyhedron is integral with the theorem of Edmonds and Giles or with a totally dual integral system, and say why total dual integrality belongs to the system and not to the polyhedron;
 - state the separation problem of a family of inequalities, and explain how the ellipsoid method uses it;
 - run a cutting loop with the dual simplex method in exact fractions.
 

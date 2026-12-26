@@ -60,7 +60,7 @@ The cone of the rows $(1, 0)$ and $(1, 2)$ with its integer vectors. Left: the f
 
 In the triangle at the start of the section the rows $(1, 1)$ and $(1, -1)$ at the corner $(1, 0)$ have the same defect, with $(1, 0)$ in the middle between them. The new row $x_1 \le 1$ repairs it. At the two other corners the rows form a matrix with the determinant $\pm 1$, so all multipliers are integers there. Hence the triangle with four rows is TDI.
 
-Such a repair is always possible: each rational polyhedron has a TDI system with an integer matrix (@exr:pldy-tdi-system). Its right side is integer exactly when the polyhedron is integral. A TDI system can need superfluous rows, so it can be much longer than the list of the facets.
+Such a repair is always possible: each rational polyhedron has a TDI system with an integer matrix (@exr:pldy-tdi-system). For a nonempty polyhedron, the system of that exercise has an integer right side exactly when the polyhedron is integral. A TDI system can need superfluous rows, so it can be much longer than the list of the facets.
 
 ## A family that is totally dual integral
 

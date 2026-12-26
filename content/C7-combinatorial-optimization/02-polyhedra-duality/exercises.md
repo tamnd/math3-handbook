@@ -74,7 +74,7 @@ Let $P \subseteq \mathbb{R}^n$ be a polytope with $B(0, r) \subseteq P \subseteq
 
 1. Let $P^\circ$ be the set of the rows $c$ with $cx \le 1$ for all $x \in P$. Show that it is convex and that $B(0, 1/R) \subseteq P^\circ \subseteq B(0, 1/r)$.
 2. Give a separation routine for $P^\circ$ that makes one call.
-3. Let $|y| \le R$, $0 < \varepsilon < 1$ and $(1 - \varepsilon) y \notin P$. Show that $K = \{c \in P^\circ : cy \ge 1\}$ contains a ball with the radius $\varepsilon/(2R)$.
+3. Let $0 < |y| \le R$, $0 < \varepsilon < 1$ and $(1 - \varepsilon) y \notin P$. Show that $K = \{c \in P^\circ : cy \ge 1\}$ contains a ball with the radius $\varepsilon/(2R)$.
 4. Apply the ellipsoid method to $K$. Show that after at most $2n(n+1) \ln \frac{2R}{r\varepsilon}$ steps we have a row $c$ with $cx \le 1 \le cy$ for all $x \in P$, or we know that $(1 - \varepsilon) y \in P$.
 :::
 

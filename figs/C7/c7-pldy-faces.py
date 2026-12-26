@@ -45,7 +45,7 @@ ALT = ("Three panels. (a) A pyramid with a square base and five marked corners; 
        "along the axes. (c) A vertical strip between two dashed lines, without corners.")
 
 
-@figure("c7-pldy-faces", size=(FULL, 2.1), panels=3, view=(-68, 20), alt=ALT)
+@figure("c7-pldy-faces", size=(FULL, 2.1), panels=3, view=(-65, 10), alt=ALT)
 def faces(a, b, c):
     a.polygon3(P[:4], k=0.8, opacity=0.6, edge=None)
     hidden = {frozenset((P[0], P[1])), frozenset((P[1], P[2])), frozenset((P[1], TOP))}

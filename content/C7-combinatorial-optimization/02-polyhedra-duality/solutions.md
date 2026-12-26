@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:pldy-facets
 1. $P$ has the corners $(0, 0)$, $(1, 0)$, $(1, 1)$ and $(0, 2)$. The facets come from $x_1 \ge 0$, $x_2 \ge 0$, $x_1 \le 1$ and $x_1 + x_2 \le 2$. The row $x_1 + 2x_2 \le 4$ is superfluous: it is twice $x_1 + x_2 \le 2$ plus $-x_1 \le 0$. It is tight only at the corner $(0, 2)$.
-2. For $0 < k < n$ the dimension is $n - 1$. All points satisfy $x_1 + \dots + x_n = k$. The differences $e_i - e_j$ of two feasible sets that differ by one exchange span a space with the dimension $n - 1$. For $k = 0$ there is one point, and the dimension is 0.
+2. For $0 < k < n$ the dimension is $n - 1$. All points satisfy $x_1 + \dots + x_n = k$. The differences $e_i - e_j$ of the incidence vectors of two feasible sets that differ by one exchange span a space with the dimension $n - 1$. For $k = 0$ there is one point, and the dimension is 0.
 3. The $n$ points $0$ and $e_u$ for $u \ne v$ are in $P$, they are affinely independent, and they satisfy $x_v = 0$.
 :::
 
