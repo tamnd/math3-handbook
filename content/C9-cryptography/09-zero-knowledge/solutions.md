@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:zkpf-opening
-1. The copy $H$ is isomorphic to both graphs, so the prover cannot know $b$. Whatever rule it uses, it answers $b$ with probability $1/2$, by @prop:zkpf-non-isomorphism. So $\mathcal{V}$ accepts half of the time.
+1. The copy $H$ is isomorphic to both graphs, so the honest prover answers 0, by step 2. Then $\mathcal{V}$ accepts exactly when $b = 0$, half of the time. By @prop:zkpf-non-isomorphism no other rule does better.
 2. The error after $k$ rounds is $2^{-k}$. Since $2^{-19} \approx 1.9 \cdot 10^{-6}$ and $2^{-20} \approx 9.5 \cdot 10^{-7}$, 20 rounds are needed.
 3. Soundness. A cheating prover sends back the bit it got, and $\mathcal{V}$ accepts every pair of graphs, isomorphic or not.
 :::
@@ -115,7 +115,7 @@ Each try guesses $c'$ uniformly and independently of $H$, so it is kept with pro
 ::: solution exr:zkpf-squares
 1. Here $x = 100 \bmod 77 = 23$ and $a = 16$. The answer is $z = 4 \cdot 10 = 40$. The check: $40^2 = 1600 \equiv 60$ and $16 \cdot 23 = 368 \equiv 60 \pmod{77}$.
 2. The verifier rejects a first message $a$ that is not a unit. From $(a, 0, z_0)$ and $(a, 1, z_1)$ we get $z_0^2 = a$ and $z_1^2 = a x$. Then $z_0$ is a unit, and $(z_1 z_0^{-1})^2 = x$. The simulator guesses $c'$, draws a uniform unit $z$, and puts $a = z^2 x^{-c'}$. It runs $\mathcal{V}^*$ on $a$, and keeps the try if the answer is $c'$. Squaring maps the units onto the squares, four to one, so $z^2$ is a uniform square. Multiplication by the square $x^{-c'}$ permutes the squares, so $a$ is a uniform square whatever $c'$ is. So a try is kept with probability $1/2$. Given $a$ and $c$, the honest $z = k w^c$ is uniform among the four square roots of $a x^c$, since $k$ is uniform among the roots of $a$. The simulated $z$ has the same law.
-3. If $x$ is not a square, each $a$ has an answer for at most one $c$, by part 2. So a round passes with probability at most $1/2$, and $k$ rounds with $2^{-k}$, as in Section 9.1. Zero knowledge follows round by round, as in the proof of @thm:zkpf-graph-isomorphism.
+3. If $x$ is not a unit, the verifier rejects. If $x$ is a unit and not a square, each $a$ has an answer for at most one $c$, by part 2. So a round passes with probability at most $1/2$, and $k$ rounds with $2^{-k}$, as in Section 9.1. Zero knowledge follows round by round, as in the proof of @thm:zkpf-graph-isomorphism.
 :::
 
 ::: solution exr:zkpf-weak-fs
@@ -136,8 +136,8 @@ Hiding: let $\mathcal{A}$ have advantage $\delta$ in the hiding game. The distin
 :::
 
 ::: solution exr:zkpf-gmw-parallel
-1. The boxes bind perfectly, so copy $i$ fixes a map $\chi_i'$ from the vertices to the colors, as in the proof of @thm:zkpf-coloring. If the graph has no 3-coloring, each $\chi_i'$ has a bad edge. The $k$ edges of the verifier are uniform and independent of the boxes. So all $k$ copies pass with probability at most $(1 - 1/\lvert E \rvert)^k$.
-2. The simulator for the honest verifier draws the $k$ edges first. In copy $i$ it gives the two ends of edge $i$ two distinct uniform colors and all other vertices the color 1. Then it makes the boxes and opens the asked ends. In a real run, the opened pair in each copy is also a uniform pair of distinct colors, because of the new $\tau$. The two views differ only in the boxes that are not opened, $k(n - 2)$ of them. A hybrid argument over these boxes, as in the proof of @thm:zkpf-coloring, turns a distinguisher with advantage $\Delta$ into an adversary with advantage at least $\Delta / (2k(n - 2))$ in the hiding game for one box.
+1. The boxes bind perfectly for every key that the verifier accepts, so copy $i$ fixes a map $\chi_i'$ from the vertices to the colors, as in the proof of @thm:zkpf-coloring. If the graph has no 3-coloring, each $\chi_i'$ has a bad edge. The $k$ edges of the verifier are uniform and independent of the boxes. So all $k$ copies pass with probability at most $(1 - 1/\lvert E \rvert)^k$.
+2. The simulator for the honest verifier draws the $k$ edges first. In copy $i$ it draws a new key and gives the two ends of edge $i$ two distinct uniform colors and all other vertices the color 1. Then it makes the boxes and opens the asked ends. In a real run, the opened pair in each copy is also a uniform pair of distinct colors, because of the new $\tau$. The two views differ only in the boxes that are not opened, $k(n - 2)$ of them. A hybrid argument over these boxes, as in the proof of @thm:zkpf-coloring, turns a distinguisher with advantage $\Delta$ into an adversary with advice $(x, w)$ and with advantage at least $\Delta / (2k(n - 2))$ in the hiding game for one box.
 3. A verifier that computes its edges from the boxes asks for edges that the simulator cannot know before it makes the boxes. The simulator must guess all $k$ edges at once. By hiding, its boxes do not show its guesses, so the $k$ guesses are all right with probability about $\lvert E \rvert^{-k}$. So it needs about $\lvert E \rvert^k$ tries, which is not polynomial when $k$ grows with $\lvert x \rvert$.
 :::
 

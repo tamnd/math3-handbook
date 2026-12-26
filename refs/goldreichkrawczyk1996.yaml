@@ -1,0 +1,12 @@
+key: goldreichkrawczyk1996
+type: article
+authors: [Oded Goldreich, Hugo Krawczyk]
+title: On the composition of zero-knowledge proof systems
+journal: SIAM Journal on Computing
+volume: 25
+number: 1
+year: 1996
+pages: 169-192
+doi: 10.1137/S0097539791220688
+open: false
+note: Proofs with three messages and a black-box simulator exist only for problems in BPP; so the parallel forms of the proofs for graph isomorphism and for NP have no such simulator, unless these problems are in BPP.

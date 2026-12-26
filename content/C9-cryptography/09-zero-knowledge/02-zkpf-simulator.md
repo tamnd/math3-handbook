@@ -31,7 +31,7 @@ Let $(\mathcal{P}, \mathcal{V})$ be an interactive proof for $L$, where $\mathca
 A **zero-knowledge proof** is an interactive proof with one of these three properties.
 :::
 
-The **simulator** gets neither the witness nor a conversation with the prover. It may run $\mathcal{V}^*$ as a subroutine, save its state, and start it again from a saved state. A real verifier cannot do this to the prover, and the simulator gets its power from this one difference. In the computational form the distinguisher sees the witness too, so the view hides even what the distinguisher knows already. The words of @def:secd-indistinguishable fit with $\lvert x \rvert$ in place of $\lambda$. The definition asks for one simulator for each verifier. The verifier may run in any polynomial time, and the simulator may take longer by a polynomial factor.
+The **simulator** gets neither the witness nor a conversation with the prover. It may run $\mathcal{V}^*$ as a subroutine, save its state, and start it again from a saved state. A real verifier cannot do this to the prover, and the simulator gets its power from this one difference. In the computational form the distinguisher also gets the witness $w$, so the simulated view must pass even a test that uses $w$. The words of @def:secd-indistinguishable fit with $\lvert x \rvert$ in place of $\lambda$. The definition asks for one simulator for each verifier. The verifier may run in any polynomial time, and the simulator may take longer by a polynomial factor.
 
 The simulator for the proof above guesses the challenge before it makes the copy. If the verifier asks for the guessed bit, the simulator keeps the round. If not, it puts the verifier back to its saved state and tries again.
 

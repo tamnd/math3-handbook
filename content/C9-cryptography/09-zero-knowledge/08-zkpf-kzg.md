@@ -22,21 +22,21 @@ $$ \hat{e}(C - yP, \, P) = \hat{e}(\pi, \, sP - zP) . $$ {#eq:zkpf-kzg}
 
 An honest opening passes: by @eq:zkpf-pairing both sides equal $\hat{e}(P, P)^{q(s)(s - z)}$, since $f(s) - y = (s - z) q(s)$. The commitment and the proof are one group element each, for every $d$. The check costs two pairings.
 
-The security rests on an assumption of Boneh and Boyen [@bonehboyen2008]. The $d$-strong Diffie-Hellman assumption says: for every efficient algorithm that gets the list $(P, sP, \dots, s^d P)$ for a uniform $s$, the probability to output a pair $(c, \frac{1}{s + c} P)$ with $c \ne -s$ is negligible. Like the other assumptions of this volume, it is a statement that no efficient method is known, and not a theorem.
+The security rests on an assumption of Boneh and Boyen [@bonehboyen2008]. The $d$-strong Diffie-Hellman assumption says: for every efficient algorithm that gets the list $(P, sP, \dots, s^d P)$ for a uniform $s$, the probability to output a pair $(c, \frac{1}{s + c} P)$ with $c \ne -s$ is negligible. Like the other assumptions of this volume, it is not proved.
 
 ::: proposition prop:zkpf-kzg (Binding of the polynomial commitment)
-Let $\mathcal{A}$ get the list of the setup and output $C$, a point $z$ and two openings $(y, \pi)$ and $(y', \pi')$ with $y \ne y'$ that both pass @eq:zkpf-kzg. Suppose that it succeeds with probability $\varepsilon$. Then an algorithm with the time of $\mathcal{A}$ plus $O(1)$ group operations outputs a pair $(c, \frac{1}{s + c} P)$ with $c \ne -s$ with probability $\varepsilon$.
+Let $\mathcal{A}$ get the list of the setup and output $C$, a point $z$ and two openings $(y, \pi)$ and $(y', \pi')$ with $y \ne y'$ that both pass @eq:zkpf-kzg. Suppose that it succeeds with probability $\varepsilon$. Then an algorithm with the time of $\mathcal{A}$ plus $O(\log n)$ group operations outputs a pair $(c, \frac{1}{s + c} P)$ with $c \ne -s$ with probability $\varepsilon$.
 :::
 
 ::: proof
 The algorithm $\mathcal{B}$ gets the list and runs $\mathcal{A}$ on it. Suppose that $\mathcal{A}$ succeeds. If $zP = sP$, then $\mathcal{B}$ knows $s = z$, and it outputs $(1 - z, P)$; indeed $s + (1 - z) = 1$. Else $s - z \ne 0$. Write $\pi = uP$ and $\pi' = u'P$. The two checks give, by @eq:zkpf-pairing,
 $$ t - y = u (s - z) , \qquad t - y' = u' (s - z) \qquad \text{modulo } n , $$
-where $C = tP$. Subtract: $y' - y = (u - u')(s - z)$. So $\frac{1}{s - z} P = (y' - y)^{-1} (\pi - \pi')$, and $\mathcal{B}$ outputs $(-z, (y' - y)^{-1}(\pi - \pi'))$. Here $-z \ne -s$. Both cases take $O(1)$ group operations beyond the run of $\mathcal{A}$.
+where $C = tP$. Subtract: $y' - y = (u - u')(s - z)$. So $\frac{1}{s - z} P = (y' - y)^{-1} (\pi - \pi')$, and $\mathcal{B}$ outputs $(-z, (y' - y)^{-1}(\pi - \pi'))$. Here $-z \ne -s$. Both cases take a fixed number of multiples of points beyond the run of $\mathcal{A}$, that is $O(\log n)$ group operations.
 :::
 
 The commitment also binds the polynomial itself. Suppose that $C$ is opened as $f$ and as $f' \ne f$, both of degree at most $d < n$. By @prop:idom-roots, $f - f'$ has at most $d$ roots, so some $z$ has $f(z) \ne f'(z)$. The honest openings of $f$ and $f'$ at $z$ both pass, and @prop:zkpf-kzg applies.
 
-The secret $s$ must be destroyed. Whoever knows it can open $C = fP$ at $z \ne s$ to any value $y'$, with the proof $\pi' = \frac{f(s) - y'}{s - z} P$. The commitment does not hide $f$ either: it is a fixed function of $f$, so a guess of $f$ can be tested. The paper [@kate2010] adds a second generator, as in Pedersen's commitment, and the commitment then hides $f$ perfectly.
+The secret $s$ must be destroyed. Whoever knows it can open $C = f(s)P$ at $z \ne s$ to any value $y'$, with the proof $\pi' = \frac{f(s) - y'}{s - z} P$. The commitment does not hide $f$ either: it is a fixed function of $f$, so a guess of $f$ can be tested. The paper [@kate2010] adds a second generator, as in Pedersen's commitment, and the commitment then hides $f$ perfectly.
 
 ::: example ex:zkpf-kzg (A commitment on the curve of order 17)
 Take $n = 17$, $P = (568, 136)$, $d = 2$ and the secret $s = 6$. The list is $(P, 6P, 36P) = ((568, 136), (824, 862), (48, 155))$, since $36 \equiv 2 \pmod{17}$. Commit to $f = X^2 + 3X + 2$: $C = 2P + 3 \cdot (6P) + (36P) = f(6)P = 56P = 5P = (969, 555)$.

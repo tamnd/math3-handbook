@@ -1,0 +1,11 @@
+key: holmgren2021
+type: inproceedings
+authors: [Justin Holmgren, Alex Lombardi, Ron D. Rothblum]
+title: "Fiat-Shamir via list-recoverable codes (or: parallel repetition of GMW is not zero-knowledge)"
+booktitle: Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing
+publisher: ACM
+year: 2021
+pages: 750-760
+doi: 10.1145/3406325.3451116
+open: false
+note: If learning with errors is hard, the proof for graph 3-coloring does not stay zero-knowledge when its rounds run in parallel.

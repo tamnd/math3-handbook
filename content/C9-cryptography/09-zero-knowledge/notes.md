@@ -12,7 +12,7 @@ The lemma of @lem:zkpf-schwartz-zippel was found by Schwartz [@schwartz1980] and
 
 ## Where it goes
 
-Every proof of this chapter rests on discrete logarithms, on a pairing, or on a commitment. A quantum computer finds discrete logarithms in polynomial time, as Chapter 6 states. Chapter 11 turns to schemes for which no such attack is known. The Fiat-Shamir transform does not need a group: it applies to every Sigma protocol, and @thm:zkpf-fiat-shamir uses only the three properties of @def:zkpf-sigma. Short proofs of computations combine @lem:zkpf-schwartz-zippel with a commitment to polynomials, as in Section 9.8.
+The proofs of Sections 9.1 and 9.2 need no assumption, and the proof of Section 9.4 with Naor's boxes needs only a pseudorandom generator. The later sections work in groups where discrete logarithms are hard. A quantum computer finds discrete logarithms in polynomial time, as Chapter 6 states. Chapter 11 turns to schemes for which no such attack is known. The Fiat-Shamir transform does not need a group: it applies to every Sigma protocol, and @thm:zkpf-fiat-shamir uses only the three properties of @def:zkpf-sigma. Short proofs of computations combine @lem:zkpf-schwartz-zippel with a commitment to polynomials, as in Section 9.8.
 
 ## Other books
 

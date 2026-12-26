@@ -53,7 +53,7 @@ Write a program for the simulator of @alg:zkpf-isomorphism with $G_0$ the path $
 :::
 
 ::: exercise exr:zkpf-squares {level=3}
-Let $N$ be a product of two distinct odd primes, and let the statement be a unit $x$ modulo $N$ that is a square, with a witness $w$ such that $w^2 \equiv x$. The prover sends $a = k^2$ for a uniform unit $k$. The verifier sends $c \in \{0, 1\}$, and the prover answers $z = k w^c$. The verifier checks that $a$ is a unit and that $z^2 \equiv a x^c$.
+Let $N$ be a product of two distinct odd primes, and let the statement be a unit $x$ modulo $N$ that is a square, with a witness $w$ such that $w^2 \equiv x$. The prover sends $a = k^2$ for a uniform unit $k$. The verifier sends $c \in \{0, 1\}$, and the prover answers $z = k w^c$. The verifier checks that $x$ and $a$ are units and that $z^2 \equiv a x^c$.
 
 1. Run the round with $N = 77$, $w = 10$, $k = 4$ and $c = 1$.
 2. Show special soundness and give a simulator as in Section 9.2.
@@ -83,7 +83,7 @@ Prove @prop:zkpf-naor. For hiding, turn an adversary in the hiding game into a d
 Consider the proof for a 3-coloring of Section 9.4 with $k$ copies in parallel: all boxes in one message, then $k$ edges, then $k$ openings.
 
 1. Show that the soundness error is $(1 - 1/\lvert E \rvert)^k$.
-2. Show that the parallel form is computational zero-knowledge for the honest verifier.
+2. Let the boxes be as in @thm:zkpf-coloring. Show that the parallel form is computational zero-knowledge for the honest verifier.
 3. Explain why the simulator of @thm:zkpf-coloring needs about $\lvert E \rvert^k$ tries for a verifier that computes its edges from the boxes.
 :::
 

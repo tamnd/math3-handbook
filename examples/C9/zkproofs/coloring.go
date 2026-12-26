@@ -76,10 +76,11 @@ func ThreeColor(n int, edges [][2]int) []int64 {
 
 // region coloring
 // ColorRound runs one round of the proof that col is a 3-coloring. The
-// prover renames the colors by a random permutation and puts the color of
-// each vertex in a box. The verifier asks for an edge; the prover opens the
-// two boxes at its ends, and the verifier checks the openings and that the
-// two colors are different colors of {1, 2, 3}.
+// prover has drawn the key h for this round. It renames the colors by a
+// random permutation and puts the color of each vertex in a box. The
+// verifier asks for an edge; the prover opens the two boxes at its ends, and
+// the verifier checks the openings and that the two colors are different
+// colors of {1, 2, 3}.
 func ColorRound(h int64, edges [][2]int, col []int64, ask func([]Box) int, r *rand.Rand) bool {
 	rename := r.Perm(3)
 	m := make([]int64, len(col))
