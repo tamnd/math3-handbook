@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:pldy-polytope
 1. The vectors are $(1, 1, 0)$, $(1, 0, 1)$ and $(0, 1, 1)$. The system is $x_1 + x_2 + x_3 = 2$ and $x_1, x_2, x_3 \le 1$. To check it, put $z_i = 1 - x_i$. Then $z \ge 0$ and $z_1 + z_2 + z_3 = 1$, so $z$ is a convex combination of the unit vectors, and $x$ is a convex combination of the three given vectors.
-2. The costs with $c_{12} + c_{34} = c_{13} + c_{24} = c_{14} + c_{23}$. For example, the costs $1, 2, 3, 3, 4, 5$ of the roads $12, 13, 14, 23, 24, 34$ give the cost 6 for each matching.
+2. The costs with $c_{12} + c_{34} = c_{13} + c_{24} = c_{14} + c_{23}$. For example, the costs $1, 2, 3, 4, 5, 6$ of the roads $12, 13, 14, 23, 24, 34$ give the cost 7 for each matching.
 3. By part 1 of @prop:pldy-linear-over-hull the smallest value of $cx$ over $P_{\mathcal{F}}$ is the smallest of the numbers $c(F)$, and this is at least 5.
 :::
 
@@ -163,7 +163,7 @@ Put $x = Uz$. The equations become $2z_1 = 2$ and $z_2 = 4$, and $z_3 = k$ is fr
 :::
 
 ::: solution exr:pldy-tdi-system
-If $P$ is empty, take the system $0x \le -1$. No maximum is finite, so it is TDI. Now let $P = \{x : Cx \le d\}$ be nonempty, with an integer matrix $C$ and a rational $d$. For each minimal face $F$ let $I(F)$ be the set of the rows of $C$ that are tight on $F$, and choose a point $x_F \in F$. Let $H_F$ be the finite set of @exr:pldy-hilbert for the vectors $c_i$ with $i \in I(F)$, or $\{0\}$ if $I(F) = \emptyset$. The new system has the rows
+If $P$ is empty, take the system $0x \le -1$. No maximum is finite, so it is TDI. Now let $P = \{x : Cx \le d\}$ be nonempty, with an integer matrix $C$ and a rational $d$. For each minimal face $F$ let $I(F)$ be the set of the rows of $C$ that are tight on $F$, and choose a rational point $x_F \in F$. Let $H_F$ be the finite set of @exr:pldy-hilbert for the vectors $c_i$ with $i \in I(F)$, or $\{0\}$ if $I(F) = \emptyset$. The new system has the rows
 $$ ax \le a x_F \qquad \text{for each minimal face } F \text{ and each } a \in H_F . $$
 
 *It describes $P$.* Each $a \in H_F$ is a nonnegative combination of rows that are tight on $F$. So $ax \le a x_F$ holds on $P$, with equality on $F$. Conversely, let $x$ satisfy the new system, and let $c_i x \le d_i$ be a row of the old one. The maximum of $c_i x$ over $P$ is finite, so it is attained on some minimal face $F$. By complementary slackness $c_i$ is in $\operatorname{cone}\{c_j : j \in I(F)\}$. So $c_i$ is a sum of elements of $H_F$ with nonnegative integer multipliers. The new rows then give $c_i x \le c_i x_F \le d_i$.
@@ -174,7 +174,7 @@ $$ ax \le a x_F \qquad \text{for each minimal face } F \text{ and each } a \in H
 :::
 
 ::: solution exr:pldy-feasibility
-*A point of a nonempty polyhedron.* Let $Bx \le d$ be a system with $k$ rows that has a solution. For $i = 1, \dots, k$ ask if the system still has a solution when row $i$ becomes an equation, together with the equations fixed before. If yes, fix row $i$ as an equation. An equation is two inequalities, so the algorithm can answer.
+*A point of a nonempty polyhedron.* Let $Bx \le d$ be a system with $k$ rows that has a solution. For $i = 1, \dots, k$ ask if the system still has a solution when row $i$ becomes an equation. Keep the equations that were fixed before. If yes, fix row $i$ as an equation. An equation is two inequalities, so the algorithm can answer.
 
 Let $I$ be the set of the fixed rows at the end, and let $F$ be the set of the solutions. It is not empty. A row $j \notin I$ is not tight at any point of $F$: it was impossible to make it tight with fewer equations. Now let $z$ be *any* solution of the equations $B_I z = d_I$. Suppose that $z$ violates some row. Go from a point $x \in F$ to $z$. The equations hold on the way, and at the last point that satisfies all rows some row $j \notin I$ is tight. This is impossible. So $z$ is a solution of the system. We find it by elimination. This takes $k$ calls, after one call that tests if the system has a solution.
 
