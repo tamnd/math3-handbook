@@ -1,0 +1,10 @@
+# The labels of figs/F9/f9-msbl-small-l.py in Vietnamese.
+'(a)~the real line': '(a)~đường thẳng thực'
+'(b)~the ordinals': '(b)~các số thứ tự'
+'reals of L': 'các số thực của L'
+'not in L': 'không thuộc L'
+'countable': 'đếm được'
+'inaccessible in L': 'không đạt tới được trong L'
+'measurable': 'đo được'
+alt:
+  f9-msbl-small-l: "Hai hình. Hình bên trái: một đường nằm ngang có nhiều chấm tách rời nhau với các cỡ khác nhau, và có tên “các số thực của L”. Một điểm rỗng nằm giữa các chấm có tên “không thuộc L”. Hình bên phải: một trục thẳng đứng của các số thứ tự với các dấu 0, omega, omega_1 của L, omega_2 của L, omega_1 và kappa từ dưới lên trên. Một dấu ngoặc nối các dấu từ 0 đến omega_2 của L và có dòng chữ “đếm được”. Bên cạnh omega_1 là dòng chữ “không đạt tới được trong L”, và bên cạnh kappa là dòng chữ “đo được”."

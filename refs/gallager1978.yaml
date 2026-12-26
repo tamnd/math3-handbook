@@ -1,0 +1,12 @@
+key: gallager1978
+type: article
+authors: [Robert G. Gallager]
+title: Variations on a theme by Huffman
+journal: IEEE Transactions on Information Theory
+volume: 24
+number: 6
+year: 1978
+pages: 668-674
+doi: 10.1109/TIT.1978.1055959
+open: false
+note: Bounds the redundancy of the Huffman code by p_1 + 0.086, where p_1 is the probability of the most likely letter.

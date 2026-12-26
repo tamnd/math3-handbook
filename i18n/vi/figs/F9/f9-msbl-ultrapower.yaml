@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-msbl-ultrapower.py in Vietnamese.
+'large set': 'tập lớn'
+'measure 0': 'độ đo 0'
+alt:
+  f9-msbl-ultrapower: "Một đường nằm ngang biểu diễn tập S, với phần ở giữa được tô màu và có tên “tập lớn”. Phía trên là đồ thị của f và g. Ở phía trên phần giữa, hai đồ thị là cùng một đường cong đậm. Ở bên trái phần này, g nằm trên f. Ở bên phải, g nằm dưới f và được vẽ bằng nét đứt."

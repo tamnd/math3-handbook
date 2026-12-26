@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-bppr-walk.py in Vietnamese.
+'0 steps': '0 bước'
+'10 steps': '10 bước'
+'100 steps': '100 bước'
+'1000 steps': '1000 bước'
+alt:
+  d14-bppr-walk: "Bốn biểu đồ cột cho xác suất của mỗi phòng trong 30 phòng. Sau 0 bước có một cột với chiều cao 1 ở phòng 1. Sau 10 bước, các cột giảm từ khoảng 0.3 xuống 0 trong tám phòng đầu tiên. Sau 100 bước, các cột giảm chậm từ khoảng 0.11 xuống gần 0 ở phòng 30. Sau 1000 bước, mọi cột đều gần đường nét đứt ở 1/30, cao hơn đường này một chút ở bên trái và thấp hơn một chút ở bên phải."

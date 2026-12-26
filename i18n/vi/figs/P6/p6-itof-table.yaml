@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-itof-table.py in Vietnamese.
+alt:
+  p6-itof-table: "Một bảng ba nhân ba với tiêu đề hàng và cột là delta B i, delta B j và h. Hai ô trên đường chéo, cho delta B i nhân delta B i và delta B j nhân delta B j, được tô nền và ghi h, dần tới dt. Các ô cho delta B i nhân delta B j ghi cấp h, dần tới 0. Các ô có h và một số gia ghi h mũ ba phần hai, dần tới 0, và ô h nhân h ghi h bình phương, dần tới 0."
