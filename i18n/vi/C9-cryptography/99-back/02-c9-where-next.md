@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C9-cryptography/99-back/02-c9-where-next.md
-source_hash: "9f73c50e"
+source_hash: "863ec570"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mục 10.7 đã phát biểu công thức tổng Poisson cho một dàn mà khô
 
 ## T2 và hình học của các số
 
-Chương 10 đã phát biểu định lý Minkowski mà không chứng minh, và dùng nó để chặn độ dài vectơ ngắn nhất của một dàn. Lý thuyết số dùng cùng định lý đó cho các dàn đến từ các trường số. T2 Lý thuyết số đại số là cuốn sách của bộ sách về các trường số, và chứng minh của định lý thuộc về Chương 5 của nó. T2 chưa được viết. Vành $\mathbb{Z}[X]/(X^n + 1)$ của Chương 11 là một ví dụ về các vành mà nó nghiên cứu.
+Chương 10 đã phát biểu định lý Minkowski mà không chứng minh, và dùng nó để chặn độ dài vectơ ngắn nhất của một dàn. Lý thuyết số dùng cùng định lý đó cho các dàn đến từ các trường số. T2 Lý thuyết số đại số là cuốn sách của bộ sách về các trường số, và Chương 5 của nó chứng minh định lý này. Vành $\mathbb{Z}[X]/(X^n + 1)$ của Chương 11 là một ví dụ về các vành mà nó nghiên cứu.
 
 ## Chứng minh, tính ngẫu nhiên và máy tính lượng tử
 
@@ -30,7 +30,7 @@ Ba chủ đề của cuốn sách này có những cuốn riêng trong kế ho�
 
 ## Chọn một con đường
 
-Nếu bạn thích các phép quy dẫn của các Chương 1 và 2, hãy đọc D12. Nếu bạn thích các cuộc tấn công vào đường cong trong Chương 7, hãy trở lại T4 và đọc các chương cuối của nó. Nếu bạn thích các dàn của Chương 10, hãy đọc N8 để có công thức tổng, và sau này đọc T2 khi cuốn đó được viết. Nếu bạn thích các mã của Chương 11, hãy đọc D5.
+Nếu bạn thích các phép quy dẫn của các Chương 1 và 2, hãy đọc D12. Nếu bạn thích các cuộc tấn công vào đường cong trong Chương 7, hãy trở lại T4 và đọc các chương cuối của nó. Nếu bạn thích các dàn của Chương 10, hãy đọc N8 để có công thức tổng, rồi đọc T2. Nếu bạn thích các mã của Chương 11, hãy đọc D5.
 
 ## Sách
 

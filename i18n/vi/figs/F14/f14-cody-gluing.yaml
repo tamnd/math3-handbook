@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-cody-gluing.py in Vietnamese.
+alt:
+  f14-cody-gluing: "Sáu cặp trên hai hàng. Hàng trên có các cặp (1, a), (2, a), (3, a), và hàng dưới có các cặp (1, b), (2, b), (3, b). Đường 1 nối (1, a) và (2, b). Đường 2 nối (1, b) và (2, a), và hai đường này cắt nhau. Đường 3 thẳng đứng và nối (3, a) và (3, b)."

@@ -1,0 +1,11 @@
+key: fips197
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: "Advanced Encryption Standard (AES)"
+series: Federal Information Processing Standards Publication 197
+publisher: National Institute of Standards and Technology
+year: 2001
+doi: 10.6028/NIST.FIPS.197-upd1
+open: true
+note: The standard of AES, published on 26 November 2001 and updated on 9 May 2023 without a change of the cipher. It gives the S-box, the matrix of MixColumns, the key expansion and an example with all intermediate values.

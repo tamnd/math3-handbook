@@ -1,0 +1,11 @@
+key: legall2016
+type: book
+authors: [Jean-François Le Gall]
+title: Brownian Motion, Martingales, and Stochastic Calculus
+publisher: Springer
+series: Graduate Texts in Mathematics 274
+year: 2016
+isbn: 978-3-319-31088-6
+doi: 10.1007/978-3-319-31089-3
+open: false
+note: A short graduate text on Brownian motion and stochastic calculus; Chapter 4 treats continuous local martingales, the quadratic variation and continuous semimartingales.

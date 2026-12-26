@@ -1,0 +1,11 @@
+key: razborov1985
+type: article
+authors: [Alexander A. Razborov]
+title: "Lower bounds on the monotone complexity of some Boolean functions"
+venue: Soviet Mathematics Doklady
+volume: "31"
+year: 1985
+pages: 354-357
+url: https://encyclopediaofmath.org/wiki/Boolean_circuit
+open: false
+note: Proves lower bounds larger than each polynomial for circuits without negations, among them circuits for cliques. The Russian original is in Doklady Akademii Nauk SSSR 281 (1985), pages 798 to 801. The papers are not in Crossref. The data of the translation are those of the reference list of the article "Boolean circuit" in the Encyclopedia of Mathematics, which the link opens; the papers themselves were not seen.

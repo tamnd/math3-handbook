@@ -10,7 +10,7 @@ Let $S$ be a set and $U$ an ultrafilter on $S$. In this section a *function* $f,
 
 For functions $f$ and $g$ let
 $$ f =_U g \iff \{s \in S : f(s) = g(s)\} \in U, \qquad f \in_U g \iff \{s \in S : f(s) \in g(s)\} \in U . $$ {#eq:msbl-ult-relations}
-As in F2, the relation $=_U$ is an equivalence relation, and $\in_U$ respects it. But the functions $g$ with $g =_U f$ form a proper class if $U$ contains a set that is not $S$: outside this set $g$ can have any values. A class cannot be an element of anything. We use a trick from Dana Scott and keep only the functions of the least possible rank (@def:cum-rank).
+As in F2, the relation $=_U$ is an equivalence relation, and $\in_U$ respects it. But the functions $g$ with $g =_U f$ form a proper class if $U$ contains a set that is not $S$: outside this set $g$ can have any values. A proper class cannot be an element of anything. We use a trick from Dana Scott and keep only the functions of the least possible rank (@def:cum-rank).
 
 ::: definition def:msbl-ultrapower (Ultrapower of the universe)
 For a function $f$ let $[f]$ be the set of all $g$ with $g =_U f$ such that no $g'$ with $g' =_U f$ has a smaller rank than $g$. The **ultrapower of the universe** by $U$ is the class

@@ -2,4 +2,4 @@ title: Measurable cardinals and Scott's theorem
 budget: 37
 concepts: [measurable-cardinal, complete-ultrafilter, normal-ultrafilter, ultrapower-of-universe, elementary-embedding-of-universe, critical-point-of-embedding, zero-sharp, woodin-cardinal, supercompact-cardinal]
 figures: [f9-msbl-opening, f9-msbl-inaccessible, f9-msbl-normal, f9-msbl-rowbottom, f9-msbl-ultrapower, f9-msbl-embedding, f9-msbl-scott, f9-msbl-small-l, f9-msbl-hierarchy]
-sources: [kanamori2003, jech2003, ulam1930, scott1961, rowbottom1971, silver1971, levysolovay1967, kunen1971, woodin2017, goldberg2022, keislertarski1964, hanf1964, gaifman1974, sierpinski1933, martin1970, martinsteel1989, shelahwoodin1990, solovay1970, aguilerabagarialucke2024, mathlib2026, magidor1977, magidor1977a, mitchell1992]
+sources: [kanamori2003, jech2003, ulam1930, scott1961, rowbottom1971, silver1971, levysolovay1967, kunen1971, woodin2017, goldberg2022, keislertarski1964, hanf1964, gaifman1974, sierpinski1933, martin1970, martinsteel1989, shelahwoodin1990, solovay1970, aguilerabagarialucke2024, mathlib2026, magidor1977, magidor1977a, mitchell1992, suzuki1999, godel1947]
