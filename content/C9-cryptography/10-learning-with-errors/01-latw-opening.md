@@ -26,11 +26,7 @@ Both determinants have the absolute value $11$: $\det B = -2 - 9 = -11$ and $\de
 
 Why is $L$ the whole set and not a smaller part of it? The rows of $B$ span a subgroup of $\mathbb{Z}^2$ of index $\lvert \det B \rvert = 11$ (A3, @prop:fab-index-det). The map $(x, y) \mapsto y - 3x \bmod 11$ from $\mathbb{Z}^2$ onto $\mathbb{Z}/11$ has a kernel of index $11$, and the kernel contains the span. A subgroup of index $11$ inside another one of index $11$ is equal to it.
 
-We call $(1, 3)$, $(3, -2)$ the good basis and $(23, 14)$, $(37, 23)$ the bad basis. @fig:latw-bases shows both. The good vectors are short and nearly orthogonal. The bad vectors are long and nearly parallel: the angle between them is $0.54°$. They span the same points, but as the chapter shows, the bad basis hides the short vectors and the good basis reveals them.
-
-::: figure fig:latw-bases {fig=c9-latw-bases width=0.86}
-The running lattice $y \equiv 3x \pmod{11}$ with the good basis $(1, 3)$, $(3, -2)$ and its cell (accent), and the bad basis $(23, 14)$, $(37, 23)$ and its cell (ink). Both cells have area $11$. The thin cell is long and crosses many lattice points on its way.
-:::
+We call $(1, 3)$, $(3, -2)$ the good basis and $(23, 14)$, $(37, 23)$ the bad basis. @fig:latw-bases, at the start of the chapter, shows both. The good vectors are short and nearly orthogonal. The bad vectors are long and nearly parallel: the angle between them is $0.54°$. They span the same points, but as the chapter shows, the bad basis hides the short vectors and the good basis reveals them.
 
 ::: proposition prop:latw-bases (Two bases of one lattice)
 Let $B$ and $B'$ be invertible real $n \times n$ matrices. Their rows span the same lattice if and only if $B' = UB$ for an integer matrix $U$ with $\det U = \pm 1$. In that case $\lvert \det B' \rvert = \lvert \det B \rvert$, and this number is the volume of the cell
