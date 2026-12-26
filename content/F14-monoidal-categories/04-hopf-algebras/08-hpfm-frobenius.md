@@ -24,7 +24,7 @@ $$ (f f')(xy) = \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f
 and this is the value of $\Delta(f) \Delta(f')$. The equation $\varepsilon(xy) = \varepsilon(x) \varepsilon(y)$ says that the unit $\varepsilon$ of $H^*$ is group-like. The counit respects products and units since $(f f')(1) = f(1) f'(1)$ and $\varepsilon(1) = 1$.
 - *Antipode.* The value of $\sum S(f_1) f_2$ on $x$ is $\sum f_1(S(x_1)) f_2(x_2) = f\bigl( \sum S(x_1) x_2 \bigr) = \varepsilon(x) f(1)$. This is the counit of $f$ times the unit. The other equation is the same.
 
-The evaluation sends $x$ to the form $f \mapsto f(x)$ and is bijective in finite dimension. The product of the images of $x$ and $y$ sends $f$ to $\sum f_1(x) f_2(y) = f(xy)$. The coproduct of the image of $x$ sends $f \otimes f'$ to $(f f')(x) = \sum f(x_1) f'(x_2)$. So the evaluation is a map of bialgebras, and it respects $S$ by @thm:hpfm-antipode.
+The evaluation sends $x$ to the form $f \mapsto f(x)$ and is bijective in finite dimension. The product of the images of $x$ and $y$ sends $f$ to $\sum f_1(x) f_2(y) = f(xy)$. The coproduct of the image of $x$ sends $f \otimes f'$ to $(f f')(x) = \sum f(x_1) f'(x_2)$. The image of $1$ is $f \mapsto f(1)$, the counit of $H^*$ and so the unit of $H^{**}$. The counit of $H^{**}$ is the value at the unit $\varepsilon$ of $H^*$, and for the image of $x$ this is $\varepsilon(x)$. So the evaluation is a map of bialgebras, and it respects $S$ by @thm:hpfm-antipode.
 
 If $H$ is cocommutative, then $f f' = f' f$ by @eq:hpfm-dual. Conversely, let $H^*$ be commutative. Then $f \otimes f'$ has the same value on $\Delta(x)$ and on $\sigma(\Delta(x))$ for all $f$ and $f'$, so the two are equal.
 :::

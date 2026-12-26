@@ -85,7 +85,7 @@ The set $G(C)$ is linearly independent. In particular $G(K^{(S)}) = S$.
 ::: proof
 Suppose that $G(C)$ is dependent, and take a dependent subset with the smallest number of elements. Then one of its elements $g$ is a combination $g = \sum_{i = 1}^n c_i g_i$ of the others, and $g_1, \dots, g_n$ are independent. Apply $\Delta$ to both sides:
 $$ \sum_i c_i \, g_i \otimes g_i = \Delta(g) = g \otimes g = \sum_{i, j} c_i c_j \, g_i \otimes g_j . $$
-The elements $g_i \otimes g_j$ are independent in $C \otimes C$ (@thm:tp-basis). So $c_i c_j = 0$ for $i \neq j$ and $c_i^2 = c_i$. Not all $c_i$ are 0, since $g \neq 0$. Hence one $c_i$ is 1 and the others are 0, and $g = g_i$. This contradicts that $g$ is different from $g_1, \dots, g_n$.
+The set $g_1, \dots, g_n$ is part of a basis $B$ of $C$ (@thm:fld-basis-exists), so $C = K^{(B)}$. By @prop:mcc-free-strong the elements $b \otimes b'$ with $b, b' \in B$ form a basis of $C \otimes C$. In particular the $g_i \otimes g_j$ are independent. So $c_i c_j = 0$ for $i \neq j$ and $c_i^2 = c_i$. Not all $c_i$ are 0, since $g \neq 0$. Hence one $c_i$ is 1 and the others are 0, and $g = g_i$. This contradicts that $g$ is different from $g_1, \dots, g_n$.
 
 In $K^{(S)}$ all $s \in S$ are group-like and form a basis. A further group-like element would be independent of them, which is impossible.
 :::

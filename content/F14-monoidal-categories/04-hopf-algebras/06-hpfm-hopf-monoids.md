@@ -21,7 +21,7 @@ For $\mathcal{C} = \mathsf{Set}$ these are the groups.
 :::
 
 ::: proof
-By @prop:hpfm-set-comonoid the object $H$ has one comonoid structure, with the diagonal $\Delta$, and each morphism is a morphism of comonoids. So $\mu$ and $\eta$ are morphisms of comonoids, and these are the four equations @eq:hpfm-bimonoid. They hold for each monoid object. Since $(S \times 1) \circ \Delta = (S, 1_H)$, the axiom @eq:hpfm-hopf-monoid is the displayed one. In sets it reads $S(h) h = 1 = h S(h)$.
+By @prop:hpfm-set-comonoid the object $H$ has one comonoid structure, with the diagonal $\Delta$, and each morphism is a morphism of comonoids. The object $H \times H$ also has only one, so $(1 \otimes \sigma \otimes 1) \circ (\Delta \otimes \Delta)$ is its diagonal. So $\mu$ and $\eta$ are morphisms of comonoids, and these are the four equations @eq:hpfm-bimonoid. They hold for each monoid object. Since $(S \times 1) \circ \Delta = (S, 1_H)$, the axiom @eq:hpfm-hopf-monoid is the displayed one. In sets it reads $S(h) h = 1 = h S(h)$.
 :::
 
 A monoid object with such an $S$ is called a *group object*. In topological spaces the group objects are the topological groups. The proposition explains the step from groups to Hopf algebras. In sets each object can be copied in one way, so nobody writes $\Delta$. In vector spaces there is no such copying, and $\Delta$ becomes part of the data.
