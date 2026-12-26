@@ -28,6 +28,14 @@ Prove @prop:pqcs-kyber-split. Put $\zeta = 17$ and $Y = X^2$, and first factor $
 Prove @prop:pqcs-slh-sizes: name the parts of a signature, count the bytes of each, and add. Then check the sizes of the sets 128f and 256f in the table of @sec:pqcs-slh-dsa.
 :::
 
+::: exercise exr:pqcs-slh-work {level=2}
+Count the work of SLH-DSA in steps of the Winternitz chains, with $w = 16$, and leave out all other hashes.
+
+1. The signer computes the $d$ trees on its path from the seed. Show that this takes $15 \, d \, 2^{h'} \mathrm{len}$ chain steps, and that a check takes at most $15 \, d \, \mathrm{len}$ chain steps. So the signer does $2^{h'}$ times the work of the worst check.
+2. Compute both numbers for the sets 128s and 128f. Compute also the number $k \, 2^a$ of FORS leaves that the signer hashes.
+3. Which of the two sets has the shorter signatures, and which has the faster signer? Which has the faster check in this count?
+:::
+
 ::: exercise exr:pqcs-ntt-crt {level=3}
 This exercise proves @thm:pqcs-ntt by the Chinese remainder theorem (@thm:rcrt-crt). Put $x_i = \psi^{2i+1}$ for $0 \le i < n$.
 
@@ -62,6 +70,16 @@ A FORS key with the parameters $k$ and $a$, and $t = 2^a$, has signed $r$ messag
 2. Show that $p_r \le (r/t)^k$, the bound of @sec:pqcs-slh-dsa.
 3. Let $k = 14$ and $a = 12$, as in the set 128s. Find the smallest $r$ with $p_r \ge 2^{-64}$, and the smallest $r$ with $p_r \ge \frac12$.
 4. Let the forger try $2^{64}$ uniform messages in place of one, for $r = 8$. Bound its chance to win.
+:::
+
+::: exercise exr:pqcs-hybrid-oracle {level=3}
+This exercise makes the argument for a hybrid key exchange in @sec:pqcs-next exact. Let $F$ be a random oracle (@def:hmsg-random-oracle) with outputs of 32 bytes. Let $S_1$ and $S_2$ be the two shared secrets, each of 32 bytes, and let $T$ be the transcript. The session key is $F(S_1, S_2, T)$. As an idealization, let $S_2$ be uniform on a set of $N$ values and independent of $S_1$ and $T$.
+
+The adversary $\mathcal{A}$ gets $S_1$, $T$ and a value $Z$. A fair coin $b$ is drawn, and $Z = F(S_1, S_2, T)$ if $b = 1$, while $Z$ is uniform on the strings of 32 bytes if $b = 0$. $\mathcal{A}$ asks $F$ at most $q$ times and outputs a guess $b'$.
+
+1. Show that $\lvert \Pr[b' = b] - \frac12 \rvert \le q/(2N)$. Use @lem:secd-difference with the event that $\mathcal{A}$ asks $F$ at the point $(S_1, S_2, T)$.
+2. Evaluate the bound for $N = 2^{256}$ and $q = 2^{64}$.
+3. Let the session key be $F(S_1, T)$, without $S_2$. Give an adversary with one query, and find its advantage. Do the same for the session key $S_1 \| S_2$ without $F$, against a uniform string of 64 bytes.
 :::
 
 ::: exercise exr:pqcs-gauss-reject {level=4 source=lyubashevsky2012}
