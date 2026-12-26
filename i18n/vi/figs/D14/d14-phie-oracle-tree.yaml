@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-phie-oracle-tree.py in Vietnamese.
+'no': 'không'
+'yes': 'có'
+alt:
+  d14-phie-oracle-tree: "Một cây được đọc từ trên xuống dưới. Gốc hỏi alpha có ít nhất là 3 không. Cạnh bên trái của gốc, cho câu trả lời “không”, đi tới câu hỏi alpha có ít nhất là 2 không, và cạnh bên phải, cho câu trả lời “có”, đi tới câu hỏi alpha có ít nhất là 5 không. Từ câu hỏi bên trái, câu trả lời “không” dẫn tới câu hỏi alpha có ít nhất là 1 không, với các lá 0 và 1, và câu trả lời “có” dẫn tới lá 2. Từ câu hỏi bên phải, câu trả lời “không” dẫn tới câu hỏi alpha có ít nhất là 4 không, với các lá 3 và 4, và câu trả lời “có” dẫn tới lá 5. Một đường đi vẽ đậm đi từ gốc sang trái rồi sang phải, tới lá 2."

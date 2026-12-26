@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-bppr-eigenvalues.py in Vietnamese.
+alt:
+  d14-bppr-eigenvalues: "Một đồ thị có trục hoành là n từ 2 đến 40 và trục tung là các giá trị từ 4 đến 8. Các chấm bắt đầu ở 4 với n = 2, tăng nhanh tới khoảng 5.8 với n = 7, giảm một chút, rồi tăng chậm tới 6.36 với n = 40. Các chấm luôn nằm dưới đường nét đứt ở 7.07 và đường nét liền ở 8. Có một đường nét chấm ở 5.29."

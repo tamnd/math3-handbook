@@ -1,0 +1,11 @@
+key: openai2026duffin
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The weak inhomogeneous Duffin-Schaeffer conjecture
+series: Preprint of September 25, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-weak-inhomogeneous-Duffin-Schaeffer-conjecture-September-25-2026/paper.pdf
+open: true
+note: Claims for every real shift that almost every number has infinitely many solutions of the shifted inequality if the sum of psi(q) phi(q)/q diverges, with integers that need not be prime to q. Not refereed.

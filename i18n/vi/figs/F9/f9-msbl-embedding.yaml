@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-msbl-embedding.py in Vietnamese.
+'does not move': 'không dời'
+alt:
+  f9-msbl-embedding: "Hai hình nón mở lên trên, V ở bên trái và M ở bên phải, mỗi hình có một trục thẳng đứng của các số thứ tự. Một đường nét đứt ở độ cao kappa nối hai hình nón. Bên dưới đường này, hai hình nón bằng nhau và được tô màu, còn ở phía trên, M hẹp hơn V. Hai mũi tên nằm ngang bên dưới kappa có dòng chữ “không dời”. Một mũi tên có tên j đi từ điểm kappa của V lên đến điểm j(kappa) của M, và điểm này nằm cao hơn kappa."

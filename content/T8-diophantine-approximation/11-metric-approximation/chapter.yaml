@@ -1,0 +1,5 @@
+title: Metric Diophantine approximation and the Duffin-Schaeffer theorem
+budget: 31
+concepts: [gallagher-zero-one-law, duffin-schaeffer-theorem, duffin-schaeffer-conjecture, koukoulopoulos-maynard-theorem, very-well-approximable, jarnik-besicovitch-theorem, mass-transference-principle, schmidt-game, winning-set, khinchin-groshev-theorem, littlewood-conjecture]
+figures: [t8-dmet-union, t8-dmet-intervals, t8-dmet-zero-one, t8-dmet-overlap, t8-dmet-gcd-graph, t8-dmet-dimension, t8-dmet-cantor, t8-dmet-game, t8-dmet-strips]
+sources: [cassels1957, sprindzuk1969, bugeaud2004, schmidt1980, borel1909, khinchin1924b, khinchin1926, jarnik1929, besicovitch1934, groshev1938, duffinschaeffer1941, cassels1950, gallagher1961, schmidt1966, pollingtonvaughan1990, kleinbockmargulis1998, bugeaud2003, einsiedlerkatoklindenstrauss2006, beresnevichvelani2006, beresnevichvelani2009, beresnevichhaukevelani2024, hauketreuer2026, badziahinpollingtonvelani2011, koukoulopoulosmaynard2020, mathlib2026, openai2026duffin]
