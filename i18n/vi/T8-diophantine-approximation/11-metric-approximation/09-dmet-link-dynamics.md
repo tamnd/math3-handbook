@@ -10,7 +10,7 @@ Mục này dành cho bạn đọc của N16 Lý thuyết ergodic. Không có ph�
 
 ## Các chữ số và các quỹ đạo {#sec:dmet-link-digits link=N16}
 
-Viết $\xi = [0; a_1, a_2, \dots]$ dưới dạng liên phân số. Một thương riêng $a_{k+1}$ lớn có nghĩa là phân số hội tụ $\frac{p_k}{q_k}$ xấp xỉ tốt, vì sai số nằm giữa $\frac1{(a_{k+1}+2)q_k^2}$ và $\frac1{a_{k+1}q_k^2}$ (T1, @thm:cfr-error). Ánh xạ Gauss bỏ đi thương riêng đầu tiên. Vậy lý thuyết độ đo của phép xấp xỉ là lý thuyết về những lần một quỹ đạo của ánh xạ này ghé qua các điểm gần $0$.
+Viết $\xi = [0; a_1, a_2, \dots]$ dưới dạng liên phân số. Một thương riêng $a_{k+1}$ lớn có nghĩa là phân số hội tụ $\frac{p_k}{q_k}$ xấp xỉ tốt, vì sai số nằm giữa $\frac1{(a_{k+1}+2)q_k^2}$ và $\frac1{a_{k+1}q_k^2}$ (T1, @thm:cfr-error). Ánh xạ Gauss bỏ đi thương riêng đầu tiên. Vậy lý thuyết xấp xỉ theo độ đo là lý thuyết về những lần một quỹ đạo của ánh xạ này ghé qua các điểm gần $0$.
 
 N16 đi theo con đường này. Ánh xạ Gauss có một độ đo bất biến và là ergodic (N16, @thm:gkm-ergodic). Với các số $b_k \geq 1$, hầu mọi $\xi$ có $a_k \geq b_k$ vô hạn lần khi và chỉ khi $\sum\frac1{b_k} = \infty$ (N16, @thm:gkm-borel-bernstein). Điều này cho một chứng minh thứ hai của @cor:dmet-khinchin nếu $q\psi(q)$ không tăng (N16, @thm:gkm-khinchin-approx). Nó cũng cho thấy rằng hầu như không có số nào có các thương riêng bị chặn (N16, @prop:gkm-badly-approximable).
 

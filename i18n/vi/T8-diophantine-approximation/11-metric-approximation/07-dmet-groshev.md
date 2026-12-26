@@ -43,7 +43,7 @@ $$ \sum_q\operatorname{leb}(B_q) \geq \psi(2^{k+1})^n2^{k(m-2)}\frac{4^k}2 = \tf
 Ta không cần luật 0-1: tính độc lập chính xác cho ngay độ đo toàn phần.
 
 ::: example ex:dmet-one-form (Một dạng tuyến tính hai biến)
-Cho $m = 2$, $n = 1$ và $\psi(r) = r^{-2}$. Với mọi $(x, y)$, định lý Dirichlet cho vô hạn $q$ với $\lVert q_1x + q_2y\rVert < \lvert q\rvert^{-2}$, hoặc một giá trị nguyên của $q_1x + q_2y$ với một $q \neq 0$ nào đó. Định lý phù hợp với điều này, vì $\sum r \cdot r^{-2} = \infty$. Có $8\varphi(r)$ vectơ nguyên thủy với $\lvert q\rvert = r \geq 2$, tức là $4\varphi(r)$ vectơ sai khác dấu, và $4$ vectơ sai khác dấu với $r = 1$. Khi $\psi$ bị cắt tại $\frac12$, tổng các độ đo với $\lvert q\rvert \leq Q$ là
+Cho $m = 2$, $n = 1$ và $\psi(r) = r^{-2}$. Với mọi $(x, y)$, định lý Dirichlet cho vô hạn $q$ với $\lVert q_1x + q_2y\rVert < \lvert q\rvert^{-2}$, hoặc một giá trị nguyên của $q_1x + q_2y$ với một $q \neq 0$ nào đó. Định lý phù hợp với điều này, vì $\sum r \cdot r^{-2} = \infty$. Có $8\varphi(r)$ vectơ nguyên thủy với $\lvert q\rvert = r \geq 2$, tức là $4\varphi(r)$ vectơ nếu không phân biệt dấu, và $4$ vectơ như vậy với $r = 1$. Khi $\psi$ bị cắt tại $\frac12$, tổng các độ đo với $\lvert q\rvert \leq Q$ là
 $$ 4 + 8\sum_{2\leq r\leq Q}\frac{\varphi(r)}{r^2} = 12.89\ldots, \quad 23.97\ldots, \quad 35.17\ldots \quad \text{với } Q = 10, \, 100, \, 1000 . $$ {#eq:dmet-one-form}
 Nó tăng như $\frac{48}{\pi^2}\log Q$. Với $\psi(r) = \frac1{r^2\log r}$, tổng $\sum r\psi(r)$ vẫn phân kỳ, và hầu mọi cặp có vô hạn nghiệm. Các cặp mà $(x, y)$ là một hàng xấp xỉ kém chỉ có hữu hạn nghiệm (@def:dgeo-bad).
 :::

@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dmet-groshev
-1. Với $\tau \leq \frac mn$, vì $\sum_rr^{m-1-\tau n}$ phân kỳ đúng với các $\tau$ này.
+1. Với $\tau \leq \frac mn$, vì $\sum_rr^{m-1-\tau n}$ phân kỳ khi và chỉ khi $\tau$ thỏa mãn điều kiện này.
 2. Với tọa độ thứ nhất $x$ của hàng, các tập là $\lVert x\rVert < \frac18$ và $\lVert2x\rVert < \frac18$. Cả hai có độ đo $\frac14$. Tập thứ hai gồm các $x$ cách $0$ hoặc $\frac12$ một khoảng nhỏ hơn $\frac1{16}$. Giao có độ đo $\frac18$, gấp đôi tích $\frac1{16}$.
 3. Trong nửa phân kỳ. Với $m = 1$, mọi $q$ song song với nhau, và $P = \{1\}$.
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một phương trình Thue có hữu hạn nghiệm (@thm:dsun-thue). Một dạng chỉ nhận một giá trị vô hạn lần nếu nó là một hằng số nhân với một lũy thừa của một dạng tuyến tính hoặc của một dạng toàn phương không xác định (@prop:dsun-thue-condition).
+- Một phương trình Thue có hữu hạn nghiệm (@thm:dsun-thue). Một dạng nhận một giá trị khác không vô hạn lần chỉ khi nó là một hằng số nhân với một lũy thừa của một dạng tuyến tính hoặc của một dạng toàn phương không xác định (@prop:dsun-thue-condition).
 - Đồng nhất thức Siegel biến một nghiệm lớn thành một dạng tuyến tính rất nhỏ của các lôgarit (@prop:dsun-to-logarithms). Vậy các nghiệm có một cận tính được (@thm:dsun-effective).
 - Một cận ban đầu, hai lần rút gọn và một phép tìm nhỏ giải phương trình $s^3 - 9st^2 - 2t^3 = 1$ (@prop:dsun-index-equation).
 - Các xấp xỉ Padé của $(1-z)^{1/3}$ cho $\lvert\sqrt[3]2 - p/q\rvert > 10^{-5}q^{-2.95}$ (@thm:dsun-cube-root).

@@ -52,6 +52,6 @@ Với $\max_i\lVert q\xi^i\rVert < q^{-1/n-\varepsilon}$, đây là một bài t
 
 ::: check chk:dmet-littlewood
 1. Chứng minh @eq:dmet-littlewood với $\alpha = \beta$.
-2. $(\sqrt2, 0)$ có thuộc một $\mathrm{Bad}(i, j)$ nào đó không?
+2. Cặp $(\sqrt2, 0)$ có thuộc một $\mathrm{Bad}(i, j)$ nào đó không?
 3. @thm:dmet-curve nói gì với $n = 1$, và kết quả nào của chương này chứng minh điều đó?
 :::

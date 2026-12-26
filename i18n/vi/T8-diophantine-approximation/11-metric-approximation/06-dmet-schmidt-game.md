@@ -44,7 +44,7 @@ Cho Bob chơi với $\beta$, và đánh số các nước đi của Alice là $1
 Với $S + t$, Alice dời mọi khoảng đi $-t$, và chơi cho $S$.
 :::
 
-## Các số xấp xỉ kém thắng
+## Các số xấp xỉ kém tạo thành một tập thắng
 
 Gọi $\mathrm{Bad}$ là tập các số xấp xỉ kém: các số thực $\xi$ có một số $c > 0$ sao cho $\lvert\xi - \frac pq\rvert \geq \frac c{q^2}$ với mọi phân số.
 
