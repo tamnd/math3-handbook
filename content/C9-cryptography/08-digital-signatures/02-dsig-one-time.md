@@ -63,7 +63,7 @@ Winternitz proposed to sign several bits with one secret value, in what is now c
 
 The checksum is at most $L_1 (w - 1)$, so $L_2$ digits hold it. For $n = 32$ and $w = 16$ the hash gives $L_1 = 64$ digits, the checksum is at most $960$ and needs $L_2 = 3$ digits, and there are $67$ chains. A signature has $67 \cdot 32 = 2144$ bytes, about a quarter of the size for Lamport's scheme. The public key can be replaced by its hash. The price is time. Key generation costs $67 \cdot 15 = 1005$ evaluations of $f$, and signing and checking together cost the same, since a digit $a$ costs $a$ steps to sign and $w - 1 - a$ steps to check.
 
-The package `signatures` carries out the algorithm with $w = 16$, $n = 32$ and SHA-256 as the step $f$. @fig:dsig-winternitz shows the chains for a small base. The tests of the package check the 67 chains and the size of 2144 bytes, and they check @prop:dsig-winternitz on more than 9800 pairs of different hashes where the second has no smaller digit than the first.
+The package `signatures` carries out the algorithm with $w = 16$, $n = 32$ and SHA-256 as the step $f$. @fig:dsig-winternitz shows the chains for a small base. The tests of the package check the 67 chains and the size of 2144 bytes. They also check @prop:dsig-winternitz on more than 9800 pairs of different hashes where the second has no smaller digit than the first.
 
 ```go file=examples/C9/signatures/winternitz.go region=winternitz
 // The parameters of the text: base w = 16 and hashes of n = 32 bytes, so
