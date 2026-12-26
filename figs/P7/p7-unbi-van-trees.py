@@ -33,8 +33,7 @@ ALT = ("(a) Three bells with the center 0 that reach 0 at their ends. The one fo
 
 @figure("p7-unbi-van-trees", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def trees(a, b):
-    a.axes(-5.5, 5.5, 0, 1.1, xlabel="\\theta", ylabel="", xticks=[-5, -3, -1, 1, 3, 5], yticks=[0.5, 1], over=0.05,
-           zero="")
+    a.axes(-5.5, 5.5, 0, 1.1, xlabel="\\theta", ylabel="", xticks=[-5, -3, -1, 1, 3, 5], yticks=[1], over=0.05, zero="")
     for m, col, width in ((5, "muted", 1.2), (3, "ink", 1.2), (1, "accent", 1.4)):
         a.curve([(float(t), prior(m, float(t))) for t in np.linspace(-m, m, 121)], color=col, width=width)
     a.label((0.6, 0.72), "m = 1", pos="right", color="accent", size="footnotesize")

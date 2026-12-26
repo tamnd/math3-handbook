@@ -24,7 +24,7 @@ assert [round(m) for m in MEANS] == [1505, 1528, 1564, 1498, 1600, 1470]
 @figure("p7-unbi-batches", size=(0.8 * FULL, 2.0), aspect="auto", alt=ALT)
 def batches(c):
     c.axes(0.4, 6.7, 1420, 1650, xlabel="", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[1450, 1500, 1550, 1600],
-           over=6, origin=(0.4, 1420))
+           over=0.3, origin=(0.4, 1420))
     c.segment((0.4, GRAND), (6.6, GRAND), color="ink", width=0.8, dash="dashed")
     for i, (row, m) in enumerate(zip(DATA, MEANS), start=1):
         c.segment((i - 0.33, m), (i + 0.33, m), color="accent", width=2.2)

@@ -29,7 +29,7 @@ def silent(a, b):
     a.segment((GOAL, 0), (GOAL, 0.86), color="ink", width=0.8, dash="dashed")
     for v, q in SHARE[:3]:
         a.segment((v, 0), (v, q), color="accent", width=3.0)
-    a.label((0.045, 0.74), "0.758", pos="right", color="accent", size="footnotesize")
+    a.label((0.035, 0.758), "0.758", pos="right", color="accent", size="footnotesize")
     a.caption = "share of silent seconds"
     b.axes(0, 0.115, 0, 0.074, xlabel="", ylabel="", xticks=[0.05, 0.1], yticks=[0.02, 0.04, 0.06], over=0.004)
     b.segment((GOAL, 0), (GOAL, 0.073), color="ink", width=0.8, dash="dashed")
