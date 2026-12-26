@@ -2,8 +2,8 @@ title: Định lý số nguyên tố
 budget: 32
 concepts: [logarithmic-integral, newman-tauberian-theorem, mertens-function, selberg-symmetry-formula, wiener-ikehara-theorem]
 figures: [t3-anpt-opening, t3-anpt-ratio, t3-anpt-li, t3-anpt-line, t3-anpt-swing, t3-anpt-contour, t3-anpt-mobius, t3-anpt-selberg, t3-anpt-legendre]
-sources: [newman1980, zagier1997, korevaar1982, montgomeryvaughan2007, ingham1932]
+sources: [newman1980, zagier1997, korevaar1982, montgomeryvaughan2007, ingham1932, openai2026da]
 source: content/T3-analytic-number-theory/03-prime-number-theorem/chapter.yaml
-source_hash: "464664fb"
+source_hash: "62d658ad"
 translator: agent
 reviewed_by: ""

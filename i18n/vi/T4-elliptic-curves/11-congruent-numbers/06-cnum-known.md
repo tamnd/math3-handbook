@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/T4-elliptic-curves/11-congruent-numbers/06-cnum-known.md
-source_hash: "48fe320e"
+source_hash: "57c2a07f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $n \equiv 5, 6$ hoặc $7 \pmod 8$. Nếu $n = mk^2$ với $m$ không có ư
 Giả thuyết: mọi số nguyên $n \geq 1$ với $n \equiv 5, 6$ hoặc $7 \pmod 8$ đều là số đồng dư.
 :::
 
-Đây là một hệ quả của giả thuyết Birch và Swinnerton-Dyer, theo lập luận trên. Nó không cần toàn bộ giả thuyết: mệnh đề về tính chẵn lẻ, rằng hạng và cấp triệt tiêu có cùng tính chẵn lẻ, là đủ. Phần 3 của @thm:cnum-parity chứng minh tính chẵn lẻ của hạng khi Ш hữu hạn. Vậy giả thuyết này cũng suy ra từ tính hữu hạn của Ш$(E_n)$ với các $n$ đó.
+Đây là một hệ quả của giả thuyết Birch và Swinnerton-Dyer, theo lập luận trên. Nó không cần toàn bộ giả thuyết: mệnh đề về tính chẵn lẻ, rằng hạng và cấp triệt tiêu có cùng tính chẵn lẻ, là đủ. Phần 3 của @thm:cnum-parity chứng minh tính chẵn lẻ của hạng khi Ш hữu hạn. Vậy giả thuyết này cũng suy ra từ tính hữu hạn của Ш$(E_n)$ với các $n$ đó. Hai bản thảo của OpenAI, cùng đề ngày 19 tháng 12 năm 2026, đưa ra các tuyên bố về những mệnh đề này. Một bản tuyên bố rằng hạng và hạng giải tích bằng nhau với mọi đường cong eliptic trên $\mathbb{Q}$ [@openai2026dc]. Bản kia tuyên bố rằng Ш hữu hạn với mọi đường cong eliptic trên một trường số [@openai2026dd]. Vào lúc viết sách, cả hai bản đều chưa được bình duyệt, và chương này không dùng đến chúng.
 
 @fig:cnum-table cho thấy dữ liệu đến 100. Mọi số trong các hàng 5, 6 và 7 đều là số đồng dư, tổng cộng 36 số. Trong các hàng 1, 2 và 3 chỉ có 41, 65 và 34. Các hàng 0 và 4 chứa các số $4m$ và $8m$, là số đồng dư đúng khi $m$ hoặc $2m$ là số đồng dư, theo phép rút gọn của @sec:cnum-problem.
 

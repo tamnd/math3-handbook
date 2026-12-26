@@ -4995,7 +4995,7 @@ Words that need a choice:
 | unitary; tensor product | unita; tích tensor, as in A2 |
 | hybrid argument | lập luận lai |
 | tradeoff; lower bound; to bound | đánh đổi; cận dưới; chặn. Bound is never giới hạn |
-| circuit of constant depth; polynomial size | mạch có độ sâu hằng số; kích thước đa thức |
+| circuit of constant depth; polynomial size | mạch có độ sâu hằng số; cỡ đa thức |
 | stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
 | milestone (of the volume); oracle world | cột mốc; thế giới có lời sấm |
 | the clock runs out; description (of a machine) | đồng hồ hết giờ; mô tả |
@@ -5018,6 +5018,9 @@ Words that need a choice:
 | coin word; fair coin; tie (of a majority vote) | từ gồm các kết quả tung; đồng xu cân đối; hòa phiếu |
 | one-sided error; to miss an error | sai số một phía; bỏ sót lỗi |
 | edge expansion; asymptotic lower bound; explicit family | độ giãn nở cạnh; cận dưới tiệm cận; họ tường minh |
+| snapshot (of a circuit simulation); band, pattern, selection (in Lupanov's circuit) | ảnh tức thời; dải, mẫu, phép chọn |
+| leaf, term (of a formula); gain (of a rotation) | lá, hạng tử; độ lợi |
+| tally set; commutator; disjoint transpositions | tập đơn ký hiệu; hoán tử, as in A3; các phép đổi chỗ rời nhau |
 
 Terms that the plan homes, by chapter:
 
@@ -5043,7 +5046,7 @@ Terms that the plan homes, by chapter:
 | 5 | undirected path problem; expander graph; expander mixing lemma | bài toán đường đi trong đồ thị vô hướng; đồ thị giãn nở; bổ đề trộn của đồ thị giãn nở |
 | 5 | spectral expansion; Gabber-Galil graph | độ giãn nở phổ; đồ thị Gabber-Galil |
 | 5 | derandomization | khử ngẫu nhiên |
-| 6 | Boolean circuit; size of a circuit; depth of a circuit | mạch Boole; kích thước của mạch; độ sâu của mạch |
+| 6 | Boolean circuit; size of a circuit; depth of a circuit | mạch Boole; cỡ của mạch; độ sâu của mạch |
 | 6 | advice; class P/poly; circuit value problem; P-complete | lời khuyên; lớp P/poly; bài toán giá trị của mạch; P-đầy đủ |
 | 6 | Adleman's theorem; Karp-Lipton theorem; Barrington's theorem | định lý Adleman; định lý Karp-Lipton; định lý Barrington |
 | 6 | class NC; class AC⁰; branching program | lớp NC; lớp AC⁰; chương trình rẽ nhánh |

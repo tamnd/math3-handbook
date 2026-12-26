@@ -1,0 +1,11 @@
+key: openai2026db
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Beal's Conjecture and Primes of Order Three"
+series: Preprint of December 14, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+open: true
+note: Claims Beal's conjecture for positive integers and exponents of at least 3. Not refereed.
