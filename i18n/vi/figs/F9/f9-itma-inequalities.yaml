@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-itma-inequalities.py in Vietnamese.
+'all equal under MA': 'đều bằng nhau khi có MA'
+alt:
+  f9-itma-inequalities: "Sáu bản số trên một hàng: aleph_1, p, t, b, d và continuum. Một mũi tên đi từ mỗi bản số đến bản số tiếp theo. Mũi tên từ p đến t có một dấu bằng ở phía trên. Một dấu ngoặc ở phía dưới năm bản số cuối cùng có dòng chữ “đều bằng nhau khi có MA”."

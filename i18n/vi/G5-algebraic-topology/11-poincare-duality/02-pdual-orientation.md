@@ -1,7 +1,7 @@
 ---
 title: "Các định hướng"
 source: content/G5-algebraic-topology/11-poincare-duality/02-pdual-orientation.md
-source_hash: "52b37fc3"
+source_hash: "52974f58"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ và viết $H_k(M \mid x; R)$ khi $A = \{ x \}$. Ta bỏ $R$ khi $R = \mathbb{Z}
 
 Theo @prop:exc-manifold-local, $H_n(M \mid x) \cong \mathbb{Z}$ và $H_k(M \mid x) = 0$ với $k \ne n$. Trong $\mathbb{R}^n$, ánh xạ biên là một đẳng cấu $H_n(\mathbb{R}^n \mid x) \to \tilde{H}_{n-1}(\mathbb{R}^n \setminus x)$, nên chọn một phần tử sinh là chọn một phần tử sinh của $H_{n-1}$ của một mặt cầu nhỏ quanh $x$. Với $n = 2$, đó là một chiều quay quanh $x$.
 
-::: definition def:pdual-local-orientation (Định hướng địa phương)
+::: definition def:pdual-local-orientation (Định hướng địa phương) {lean="none: định nghĩa dùng đồng điều địa phương, mà Mathlib không có"}
 Một **định hướng địa phương** của $M$ tại một điểm $x$ là một phần tử sinh $\mu_x$ của nhóm cyclic vô hạn $H_n(M \mid x)$.
 :::
 
 Để so sánh các định hướng địa phương tại những điểm gần nhau, ta dùng các hình cầu. Một hình cầu trong $M$ là một tập mở $B = h^{-1}(D)$, trong đó $h \colon U \to h(U)$ là một bản đồ và $D$ là một hình cầu mở có bao đóng nằm trong $h(U)$. Các hình cầu lập thành một cơ sở của tôpô của $M$.
 
-::: lemma lem:pdual-convex (Các tập lồi)
+::: lemma lem:pdual-convex (Các tập lồi) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $K$ là một tập con lồi bị chặn của $\mathbb{R}^n$, và cho $y \in K$. Khi đó ánh xạ hạn chế $H_k(\mathbb{R}^n \mid K; R) \to H_k(\mathbb{R}^n \mid y; R)$ là một đẳng cấu với mọi $k$. Vậy $H_n(\mathbb{R}^n \mid K; R) \cong R$, và các nhóm còn lại bằng $0$. Điều tương tự đúng trong $M$ cho một hình cầu $B$ và một điểm $y \in B$.
 :::
 
@@ -36,7 +36,7 @@ Vậy với một hình cầu $B$, mỗi phần tử sinh $\mu_B$ của $H_n(M \
 Các định hướng địa phương của một mặt. Một hình cầu $B$ mang một phần tử sinh $\mu_B$ của $H_2(M \mid B)$. Các ảnh của nó tại các điểm $x$ và $y$ của $B$ là các định hướng địa phương $\mu_x$ và $\mu_y$, được vẽ thành những vòng tròn nhỏ có cùng chiều quay.
 :::
 
-::: definition def:pdual-orientation (Định hướng)
+::: definition def:pdual-orientation (Định hướng) {lean="none: định nghĩa dùng đồng điều địa phương, mà Mathlib không có"}
 Một **định hướng đồng điều** của $M$, gọi tắt là một định hướng, là một hàm $x \mapsto \mu_x$ gán một định hướng địa phương $\mu_x$ cho mỗi điểm $x$ và nhất quán địa phương. Điều này nghĩa là mỗi điểm có một hình cầu $B$ và một lớp $\mu_B \in H_n(M \mid B)$ với $(\mu_B)_y = \mu_y$ với mọi $y \in B$. Đa tạp là định hướng được nếu nó có một định hướng, và là đã định hướng khi một định hướng đã được chọn.
 :::
 
@@ -46,13 +46,13 @@ Không gian $\mathbb{R}^n$ định hướng được. Cho $D_r$ là hình cầu 
 
 Theo định lý hệ số phổ dụng cho đồng điều (@thm:coh-uct-homology), $H_n(M \mid x; R) \cong \mathbb{Z} \otimes R \cong R$. Một phần tử sinh của $R$ như một $R$-môđun là một phần tử khả nghịch của $R$.
 
-::: definition def:pdual-r-orientation (Định hướng với hệ số)
+::: definition def:pdual-r-orientation (Định hướng với hệ số) {lean="none: định nghĩa dùng đồng điều địa phương, mà Mathlib không có"}
 Một **định hướng với hệ số trong một vành** $R$, hay một $R$-định hướng, là một hàm $x \mapsto \mu_x$ sao cho mỗi $\mu_x$ sinh ra $H_n(M \mid x; R)$ như một $R$-môđun. Nó cũng phải nhất quán địa phương như trong @def:pdual-orientation.
 :::
 
 Một định hướng cho một $R$-định hướng, qua ánh xạ $\mathbb{Z} \to R$. Với $R = \mathbb{Z}/2$, điều kiện trên các phần tử sinh là rỗng, vì $1$ là phần tử khả nghịch duy nhất.
 
-::: proposition prop:pdual-z2-orientable (Mọi đa tạp đều định hướng được trên Z/2)
+::: proposition prop:pdual-z2-orientable (Mọi đa tạp đều định hướng được trên Z/2) {lean="none: phát biểu dùng định hướng, mà thư viện này chưa định nghĩa"}
 Mỗi đa tạp có đúng một $\mathbb{Z}/2$-định hướng.
 :::
 
@@ -66,7 +66,7 @@ Cho $\hat{M}$ là tập các cặp $(x, \mu_x)$, trong đó $x \in M$ và $\mu_x
 $$ U(\mu_B) = \{ (y, (\mu_B)_y) : y \in B \} . $$
 Nếu $(y, \mu_y)$ nằm trong $U(\mu_B)$ và trong $U(\mu_{B'})$, hãy lấy một hình cầu $B''$ quanh $y$ nằm trong $B \cap B'$, và cho $\mu_{B''}$ là ảnh của $\mu_B$. Theo @lem:pdual-convex, các lớp $\mu_{B''}$ và ảnh của $\mu_{B'}$ trùng nhau, vì cả hai đều được gửi tới $\mu_y$. Vậy $U(\mu_{B''})$ nằm trong cả hai tập, và các tập $U(\mu_B)$ là một cơ sở của một tôpô trên $\hat{M}$.
 
-::: proposition prop:pdual-orientation-cover (Phủ kép định hướng)
+::: proposition prop:pdual-orientation-cover (Phủ kép định hướng) {lean="none: phát biểu dùng định hướng, mà thư viện này chưa định nghĩa"}
 1. Ánh xạ $p \colon \hat{M} \to M$ là một ánh xạ phủ hai lá.
 2. Một định hướng của $M$ cũng chính là một lát cắt của $p$, tức một ánh xạ $s \colon M \to \hat{M}$ với $p \circ s = \mathrm{id}$.
 3. Cho $M$ liên thông. Khi đó $M$ định hướng được đúng khi $\hat{M}$ không liên thông, và khi đó $M$ có đúng hai định hướng.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.24pt" height="140.16pt" viewBox="0 0 239.24 140.16">
 <!-- figure a1-hilbert-digits from figs/A1/a1-hilbert-digits.py; fig:hilbert-digits -->
-<metadata id="m3-figure">{"name": "a1-hilbert-digits", "source": "figs/A1/a1-hilbert-digits.py", "function": "", "labels": ["fig:hilbert-digits"], "sha256": "3e21412bb841d8edf73a2b163b55d6c0ea60a6b23185b64b378cfbae09061d42"}</metadata>
+<metadata id="m3-figure">{"name": "a1-hilbert-digits", "source": "figs/A1/a1-hilbert-digits.py", "function": "", "labels": ["fig:hilbert-digits"], "sha256": "3e21412bb841d8edf73a2b163b55d6c0ea60a6b23185b64b378cfbae09061d42", "alt": "Correct digits against the size n of the Hilbert matrix, from 2 to 14. A dashed line at 16 is marked exact. The float64 points fall from about 15 at n = 2 to about 6 at n = 9 and 3 at n = 10, and reach 0 at n = 13 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

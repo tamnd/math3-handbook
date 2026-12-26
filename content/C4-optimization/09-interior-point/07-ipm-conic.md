@@ -17,6 +17,9 @@ and its dual is
 $$ \text{maximize } \langle b, y \rangle \quad \text{subject to} \quad S = C - \sum_{i=1}^m y_i A_i \succeq 0 . $$ {#eq:ipm-sdp-dual}
 :::
 
+::: lean def:ipm-sdp
+:::
+
 A linear program is the case of diagonal matrices. The dual form says that an affine function of $y$ takes values in $\mathbb{S}^n_+$, a linear matrix inequality.
 
 ::: theorem thm:ipm-sdp-duality (Duality for semidefinite programs) {lean="none: the second part needs strong duality for semidefinite programs, which Mathlib does not have"}

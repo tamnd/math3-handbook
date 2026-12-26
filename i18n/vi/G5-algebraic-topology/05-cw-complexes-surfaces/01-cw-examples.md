@@ -1,7 +1,7 @@
 ---
 title: "Dựng không gian từ các ô"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/01-cw-examples.md
-source_hash: "0d4b76ce"
+source_hash: "895aded4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $X$ là một không gian, cho $J$ là một tập, và cho $\varphi_\alpha 
 $$ Y = X \cup_\varphi \bigsqcup_{\alpha \in J} D^n_\alpha $$
 được xác định. Ta nói $Y$ đến từ $X$ bằng cách dán các ô $n$ chiều $D^n_\alpha$ dọc theo các ánh xạ $\varphi_\alpha$. Dán các ô $0$ chiều là thêm một tập điểm, vì $S^{-1}$ là rỗng. Dán một ô $1$ chiều là dán hai đầu mút của một đoạn vào hai điểm của $X$, hai điểm này có thể trùng nhau. Dán một ô $2$ chiều là [[cell-attachment|dán một ô]] theo nghĩa của @sec:svk-cells.
 
-::: lemma lem:cw-attach (Không gian sau khi dán các ô)
+::: lemma lem:cw-attach (Không gian sau khi dán các ô) {lean="none: Mathlib không có không gian thu được bằng cách dán các ô"}
 Cho $Y$ đến từ $X$ bằng cách dán các ô $n$ chiều $D^n_\alpha$, và cho $q$ là ánh xạ thương từ $X \sqcup \bigsqcup_\alpha D^n_\alpha$ lên $Y$.
 
 1. Hạn chế của $q$ trên $X$ là một phép đồng phôi lên một tập con đóng của $Y$.
@@ -36,7 +36,7 @@ Phần 3 là định nghĩa của tôpô thương, vì một tập là đóng tr
 
 Từ đây trở đi ta đồng nhất $X$ với ảnh $q(X)$ của nó, để $X$ là một không gian con đóng của $Y$. Bổ đề tiếp theo nhận ra một không gian dán bên trong một không gian đã biết.
 
-::: lemma lem:cw-recognize (Nhận ra một không gian dán)
+::: lemma lem:cw-recognize (Nhận ra một không gian dán) {lean="none: Mathlib không có không gian thu được bằng cách dán các ô"}
 Cho $X$ compact, cho $J$ hữu hạn, và cho $Z$ là một không gian Hausdorff. Cho $g \colon X \sqcup \bigsqcup_{\alpha \in J} D^n_\alpha \to Z$ liên tục và toàn ánh, và giả sử $g(x) = g(y)$ khi và chỉ khi $x$ và $y$ được dán với nhau trong $Y = X \cup_\varphi \bigsqcup_\alpha D^n_\alpha$. Khi đó $g$ cảm sinh một phép đồng phôi từ $Y$ lên $Z$.
 :::
 

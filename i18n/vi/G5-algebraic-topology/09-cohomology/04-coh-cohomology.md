@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều"
 source: content/G5-algebraic-topology/09-cohomology/04-coh-cohomology.md
-source_hash: "0978db92"
+source_hash: "bdd3e688"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Nguồn chính của các phức đối xích là đối ngẫu của một ph�
 $$ \operatorname{Hom}(C, G)^n = \operatorname{Hom}(C_n, G) , \qquad \delta \varphi = \varphi \circ \partial_{n+1} . $$ {#eq:coh-dual}
 Khi đó $\delta \delta \varphi = \varphi \circ \partial \circ \partial = 0$, nên đây là một phức đối xích. Ta viết $H^n(C; G)$ cho đối đồng điều của nó. Một ánh xạ xích $f \colon C \to C'$ cho một ánh xạ đối xích $f^\sharp \colon \operatorname{Hom}(C', G) \to \operatorname{Hom}(C, G)$ với $f^\sharp \varphi = \varphi \circ f$.
 
-::: lemma lem:coh-dual (Đối ngẫu của ánh xạ xích và của dãy)
+::: lemma lem:coh-dual (Đối ngẫu của ánh xạ xích và của dãy) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $G$ là một nhóm abel.
 
 1. Nếu $s$ là một đồng luân xích giữa các ánh xạ xích $f, g \colon C \to C'$, thì $s^\sharp$, với $s^\sharp \varphi = \varphi \circ s$, là một đồng luân đối xích giữa $f^\sharp$ và $g^\sharp$. Vậy một tương đương đồng luân xích $f$ cảm sinh các đẳng cấu $f^* \colon H^n(C'; G) \to H^n(C; G)$.
@@ -39,7 +39,7 @@ Nếu $g f$ và $f g$ đồng luân với các ánh xạ đồng nhất, thì $f
 
 ## Đối đồng điều kỳ dị
 
-::: definition def:coh-cohomology (Đối đồng điều kỳ dị)
+::: definition def:coh-cohomology (Đối đồng điều kỳ dị) {lean="none: Mathlib có đồng điều kỳ dị, nhưng không có đối đồng điều kỳ dị"}
 Cho $X$ là một không gian, $A \subseteq X$ là một không gian con và $G$ là một nhóm abel. Nhóm các đối xích kỳ dị bậc $n$ là $C^n(X; G) = \operatorname{Hom}(C_n(X), G)$, tức nhóm các hàm từ các đơn hình kỳ dị $n$ chiều của $X$ vào $G$. Ta gọi **đối đồng điều kỳ dị** của $X$ với hệ số trong $G$ là
 $$ H^n(X; G) = H^n(\operatorname{Hom}(C_\bullet(X), G)) . $$
 Với $C^n(X, A; G) = \operatorname{Hom}(C_n(X, A), G)$, nhóm tương đối là $H^n(X, A; G)$. Ta viết $H^n(X) = H^n(X; \mathbb{Z})$.
@@ -47,7 +47,7 @@ Với $C^n(X, A; G) = \operatorname{Hom}(C_n(X, A), G)$, nhóm tương đối l�
 
 Một đối xích của $C^n(X, A; G)$ là một đối xích trên $X$ triệt tiêu trên các đơn hình của $A$, vì $C_n(X, A)$ là tự do trên các đơn hình của $X$ không nằm trong $A$. Một ánh xạ $f \colon X \to Y$ cho ánh xạ đối xích $f^\sharp \varphi = \varphi \circ f_\sharp$ và các ánh xạ $f^* \colon H^n(Y; G) \to H^n(X; G)$. Ở đây $(g f)^* = f^* g^*$. Ở bậc $0$ một đối xích là một hàm từ các điểm của $X$ vào $G$, và $H^0(X; G)$ là nhóm các hàm từ tập các thành phần liên thông đường của $X$ vào $G$ (@exr:coh-h0).
 
-::: theorem thm:coh-cohomology-axioms (Các tính chất của đối đồng điều kỳ dị)
+::: theorem thm:coh-cohomology-axioms (Các tính chất của đối đồng điều kỳ dị) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $G$ là một nhóm abel.
 
 1. *Đồng luân.* Nếu $f, g \colon X \to Y$ đồng luân với nhau, thì $f^* = g^* \colon H^n(Y; G) \to H^n(X; G)$.
@@ -77,7 +77,7 @@ Với một phức Delta $X$, các xích đơn hình $C^\Delta_\bullet(X)$ là t
 
 Với một phức CW $X$, Chương 8 dựng phức xích tế bào $C^{\mathrm{CW}}_\bullet(X)$ (@def:cell-cellular-complex). Nó tự do trên các ô $n$ chiều, và đối ngẫu của nó cho đối đồng điều tế bào $H^n_{\mathrm{CW}}(X; G)$.
 
-::: proposition prop:coh-cellular (Đối đồng điều đơn hình và đối đồng điều tế bào)
+::: proposition prop:coh-cellular (Đối đồng điều đơn hình và đối đồng điều tế bào) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $G$ là một nhóm abel.
 
 1. Với một phức Delta $X$, ánh xạ $\theta$ của @thm:shom-simplicial-singular cảm sinh các đẳng cấu $\theta^* \colon H^n(|X|; G) \to H^n_\Delta(X; G)$.

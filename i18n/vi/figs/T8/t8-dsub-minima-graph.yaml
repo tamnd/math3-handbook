@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsub-minima-graph.py in Vietnamese.
+alt:
+  t8-dsub-minima-graph: "Một đồ thị theo log Q từ 0 đến 9.2. Ba đường gấp khúc với ba màu cho log lambda_1, log lambda_2 và log lambda_3, gồm các đoạn thẳng đi lên và đi xuống. Chúng nằm trong khoảng từ -1.5 đến 0.5. Một đường gấp khúc nét đứt cho tổng của chúng nằm giữa hai đường ngang chấm chấm ở log(1/6) và log 9.92."

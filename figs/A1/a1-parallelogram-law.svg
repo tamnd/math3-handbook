@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.03pt" height="100.08pt" viewBox="0 0 168.03 100.08">
 <!-- figure a1-parallelogram-law from figs/A1/a1-parallelogram-law.py; fig:parallelogram-law -->
-<metadata id="m3-figure">{"name": "a1-parallelogram-law", "source": "figs/A1/a1-parallelogram-law.py", "function": "", "labels": ["fig:parallelogram-law"], "sha256": "b42a1a00f2153f0d8a388c43d64b0df6292473781e117e724966f617ae388c4f"}</metadata>
+<metadata id="m3-figure">{"name": "a1-parallelogram-law", "source": "figs/A1/a1-parallelogram-law.py", "function": "", "labels": ["fig:parallelogram-law"], "sha256": "b42a1a00f2153f0d8a388c43d64b0df6292473781e117e724966f617ae388c4f", "alt": "A tinted parallelogram on arrows u and v from O. The long diagonal is the arrow u + v from O, and the short diagonal is the dashed arrow u minus v from the tip of v to the tip of u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

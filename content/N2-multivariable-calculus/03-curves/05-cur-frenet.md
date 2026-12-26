@@ -37,7 +37,7 @@ $$ \mathbf{B}'(s) = -\tau(s) \, \mathbf{N}(s) . $$
 
 The minus sign makes the torsion of a helix that turns like a common screw positive, as @ex:cur-helix-frenet shows. Unlike the curvature, the torsion has a sign. A curve and its mirror image have torsions of opposite signs.
 
-::: theorem thm:frenet-equations (Frenet equations)
+::: theorem thm:frenet-equations (Frenet equations) {lean="none: this library has only the first equation, not the equations for the normal and the binormal"}
 Let $\boldsymbol{\beta}$ be a unit speed curve in $\mathbb{R}^3$ of class $C^3$ with $\kappa > 0$. Then
 $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \tau \mathbf{B} , \qquad \mathbf{B}' = -\tau \mathbf{N} . $$ {#eq:cur-frenet}
 :::
@@ -46,9 +46,6 @@ $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \
 The first equation is the definition of $\mathbf{N}$, and the third is the definition of $\tau$. For the second we write $\mathbf{N}'$ in the orthonormal basis, $\mathbf{N}' = (\mathbf{N}' \cdot \mathbf{T})\mathbf{T} + (\mathbf{N}' \cdot \mathbf{N})\mathbf{N} + (\mathbf{N}' \cdot \mathbf{B})\mathbf{B}$. We differentiate the constant products $\mathbf{N} \cdot \mathbf{T} = 0$, $\mathbf{N} \cdot \mathbf{N} = 1$ and $\mathbf{N} \cdot \mathbf{B} = 0$:
 $$ \mathbf{N}' \cdot \mathbf{T} = -\mathbf{N} \cdot \mathbf{T}' = -\kappa , \qquad \mathbf{N}' \cdot \mathbf{N} = 0 , \qquad \mathbf{N}' \cdot \mathbf{B} = -\mathbf{N} \cdot \mathbf{B}' = \tau . $$
 These are the three coefficients.
-:::
-
-::: lean thm:frenet-equations
 :::
 
 In matrix form the equations say that the frame turns by a skew-symmetric matrix:

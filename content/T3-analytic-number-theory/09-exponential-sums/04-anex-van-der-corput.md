@@ -16,7 +16,7 @@ If $\lambda \ge \frac14$, the first term is at least $\frac32 N$, and the trivia
 
 Put $\delta = \sqrt{\lambda / \pi}$, so $\delta < \frac12$. For an integer $k$ the points with $|f'(x) - k| < \delta$ form an interval, if there are any. Its length is at most $\frac{2\delta}{\lambda}$, since $f'' \ge \lambda$. So it has at most $\frac{2\delta}{\lambda} + 1$ integers, and we use the trivial bound there. At most $L + 1 + 2\delta \le L + 2$ integers $k$ occur.
 
-The other points lie in at most $L + 2$ intervals, in which $k + \delta \le f'(x) \le k + 1 - \delta$ for some $k$. On each of them @thm:anex-kusmin-landau gives at most $\frac{2}{\pi\delta}$. With our $\delta$ both $\frac{2\delta}{\lambda}$ and $\frac{2}{\pi\delta}$ are equal to $\frac{2}{\sqrt{\pi\lambda}}$. Since $1 < \frac{1}{2\sqrt\lambda}$, the sum is at most $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$. This proves the bound.
+The other points lie in at most $L + 2$ intervals, in which $k + \delta \le f'(x) \le k + 1 - \delta$ for some $k$. On each of them @thm:anex-kusmin-landau gives at most $\frac{2}{\pi\delta}$. With our $\delta$ both $\frac{2\delta}{\lambda}$ and $\frac{2}{\pi\delta}$ are equal to $\frac{2}{\sqrt{\pi\lambda}}$. Since $1 < \frac{1}{2\sqrt\lambda}$, the absolute value of the sum is at most $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$. This proves the bound.
 :::
 
 The first term counts the integers $k$ that $f'$ meets, about $\lambda N$ of them. Each gives about $\frac{1}{\sqrt\lambda}$ terms with nearly the same direction.
@@ -50,7 +50,7 @@ $$ \Big|\sum_{n = a}^b e(f(n)) \Big| \le 6 R^{2/K} N \lambda^{\frac{1}{2K - 2}} 
 The constants 6 and 8 do not depend on $k$. The next section needs this. For $k = 3$ the constants are a little better.
 
 ::: theorem thm:anex-third-derivative (Third derivative test)
-Let $k = 3$ in @thm:anex-kth-derivative, so $\lambda \le f''' \le R\lambda$ or $\lambda \le -f''' \le R\lambda$ on $[a, b]$. Then the sum of $e(f(n))$ over $a \le n \le b$ is at most $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$.
+Let $k = 3$ in @thm:anex-kth-derivative, so $\lambda \le f''' \le R\lambda$ or $\lambda \le -f''' \le R\lambda$ on $[a, b]$. Then the sum of $e(f(n))$ over $a \le n \le b$ is at most $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$ in absolute value.
 :::
 
 ::: proof
@@ -68,7 +68,7 @@ Let $k \ge 3$, so $K \ge 4$, and suppose that the bound holds for $k - 1$ with c
 $$ |S|^2 \le (2 + 4 \sqrt2 \, C_1) R^{4/K} N^2 \lambda^{\frac{1}{K - 1}} + 8 C_2 N^{2 - \frac 4K} \lambda^{- \frac{1}{K - 1}} . $$
 Take square roots and use $\sqrt{u + v} \le \sqrt u + \sqrt v$. This is the bound for $k$ with the constants $\sqrt{2 + 4 \sqrt2 \, C_1}$ and $\sqrt{8 C_2}$.
 
-*Step 5: the constants.* From $C_1 = 3$ and $C_2 = 6$ we get $\sqrt{18.98} < 5$ and $\sqrt{48} < 7$. This is @thm:anex-third-derivative. If $C_1 \le 6$ and $C_2 \le 8$, then $2 + 4\sqrt2 \cdot 6 < 36$ and $8 \cdot 8 = 64$, so the new constants are again at most 6 and 8. This proves @thm:anex-kth-derivative for all $k$.
+*Step 5: the constants.* From $C_1 = 3$ and $C_2 = 6$ we get $\sqrt{2 + 12\sqrt2} < 5$ and $\sqrt{48} < 7$. This is @thm:anex-third-derivative. If $C_1 \le 6$ and $C_2 \le 8$, then $2 + 4\sqrt2 \cdot 6 < 36$ and $8 \cdot 8 = 64$, so the new constants are again at most 6 and 8. This proves @thm:anex-kth-derivative for all $k$.
 :::
 
 ::: example ex:anex-zeta-block (A block of a zeta sum)

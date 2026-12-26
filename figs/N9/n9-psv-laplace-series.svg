@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.03pt" height="136.86pt" viewBox="0 0 336.03 136.86">
 <!-- figure n9-psv-laplace-series from figs/N9/n9-psv-laplace-series.py, function draw; fig:psv-laplace-series -->
-<metadata id="m3-figure">{"name": "n9-psv-laplace-series", "source": "figs/N9/n9-psv-laplace-series.py", "function": "draw", "labels": ["fig:psv-laplace-series"], "sha256": "d159068601025c88279f478e9218668e86db4727c18f9029c429fa4f7e55d88e", "alt": "Two panels with the angle from 0 to pi. (a) The data are 1 up to pi/2 and 0 after it. The sum of degree 1 is a smooth falling curve, that of degree 3 is steeper with one wave on each side, and that of degree 15 goes in small waves around the data. (b) At r = 1/2 all three curves fall smoothly from about 0.83 to about 0.17, and the last two almost lie on each other."}</metadata>
+<metadata id="m3-figure">{"name": "n9-psv-laplace-series", "source": "figs/N9/n9-psv-laplace-series.py", "function": "draw", "labels": ["fig:psv-laplace-series"], "sha256": "4d57be3066a59a14532e092713439f3c076e3307f4d06d4329353dc1da8a94d0", "alt": "Two panels with the angle from 0 to pi. (a) The data are 1 up to pi/2 and 0 after it. The sum of degree 1 is a smooth falling curve, that of degree 3 is steeper with one wave on each side, and that of degree 15 goes in small waves around the data. (b) At r = 1/2 all three curves fall smoothly, the first from about 0.88 to about 0.12 and the others from about 0.83 to about 0.17, and the last two almost lie on each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="88.87pt" viewBox="0 0 377.47 88.87">
 <!-- figure c8-nwtn-galilean from figs/C8/c8-nwtn-galilean.py, function galilean; fig:nwtn-galilean -->
-<metadata id="m3-figure">{"name": "c8-nwtn-galilean", "source": "figs/C8/c8-nwtn-galilean.py", "function": "galilean", "labels": ["fig:nwtn-galilean"], "sha256": "59ad9d392e026db2bc61a403caf89f10db4f9e2003dfaf36f13a38a1045fb78a", "alt": "Two panels. On the left, in the frame K, the dots of a stone at equal times lie on a wide arch from the origin to the right. On the right, in the frame K' that moves to the right, the same dots lie on a narrow arch that leans to the left. At three of the dots in each panel a short arrow points straight down: the acceleration is the same in both frames."}</metadata>
+<metadata id="m3-figure">{"name": "c8-nwtn-galilean", "source": "figs/C8/c8-nwtn-galilean.py", "function": "galilean", "labels": ["fig:nwtn-galilean"], "sha256": "32f89b67e8444189dfb820fd37de6ac21d3a50a54977a83ece3e03b630d7dc8c", "alt": "Two panels. On the left, in the frame K, the dots of a stone at equal times lie on a wide arch from the origin to the right. On the right, in the frame K' that moves to the right, the same dots lie on a narrow arch from the origin to the left. At three of the dots in each panel a short arrow points straight down: the acceleration is the same in both frames."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

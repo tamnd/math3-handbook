@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.27pt" height="157.64pt" viewBox="0 0 298.27 157.64">
 <!-- figure a5-kumm-resolvent from figs/A5/a5-kumm-resolvent.py, function resolvent; fig:kumm-resolvent -->
-<metadata id="m3-figure">{"name": "a5-kumm-resolvent", "source": "figs/A5/a5-kumm-resolvent.py", "function": "resolvent", "labels": ["fig:kumm-resolvent"], "sha256": "c91a8bb9a31d0a643f7d382ab0cd47b0c53c8fe8ff66ff17e23f5984684d0c6a", "alt": "The complex plane. Three dots on the real axis mark the roots theta, about 1.53, sigma theta, about 0.35, and sigma squared theta, about minus 1.88. Three arrows head to tail start at 0: theta along the real axis, then omega times sigma theta, then omega squared times sigma squared theta. They end at the resolvent, a point at distance 3 from 0 at the angle 40 degrees, on a dashed arc of radius 3. A thin arrow goes from 0 straight to it."}</metadata>
+<metadata id="m3-figure">{"name": "a5-kumm-resolvent", "source": "figs/A5/a5-kumm-resolvent.py", "function": "resolvent", "labels": ["fig:kumm-resolvent"], "sha256": "8ee9bf126c8cfe1dad414b0505487b330eef618624d3f83848f64d93f3ae025a", "alt": "The complex plane. Three dots on the real axis mark the roots theta, about 1.53, sigma theta, about 0.35, and sigma squared theta, about minus 1.88. Three arrows head to tail start at 0: theta along the real axis, then omega times sigma theta, then omega squared times sigma squared theta. They end at the resolvent, a point at distance 3 from 0 at the angle 40 degrees, on a dashed arc of radius 3. A dashed line goes from 0 straight to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

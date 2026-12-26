@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/summary.md
-source_hash: "41a03ff5"
+source_hash: "dcb3f386"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - Tổng của $\frac{\log p}{p}$ trên một lớp là $\frac{\log x}{\varphi(q)} + O_q(1)$ (@thm:anpr-dirichlet), và tổng của $\frac1p$ có một hằng số $B(q, a)$ (@cor:anpr-mertens).
 - Ta có $L(1 + it, \chi) \ne 0$ (@thm:anpr-line), nên trong giới hạn mọi lớp nguyên tố cùng nhau với $q$ có cùng một tỉ lệ các số nguyên tố (@thm:anpr-prime-number).
 - Bình phương của các số nguyên tố chỉ nằm trong các lớp chứa số chính phương, và phần đóng góp của chúng có độ lớn cỡ $\frac{\sqrt x}{\log x}$ (@prop:anpr-squares).
-- Với mọi bộ ký hiệu Legendre cho trước đều có các số nguyên tố thỏa mãn (@prop:anpr-prescribed-symbols). Một số là bình phương modulo hầu hết mọi số nguyên tố thì là số chính phương (@cor:anpr-squares).
+- Với mọi bộ ký hiệu Legendre cho trước đều có các số nguyên tố thỏa mãn (@prop:anpr-prescribed-symbols). Một số là bình phương modulo mọi số nguyên tố, trừ hữu hạn số nguyên tố, thì là số chính phương (@cor:anpr-squares).
 - Một cái sàng đếm các lớp và tìm mọi lần thay đổi lớp dẫn đầu (@alg:anpr-class-count, @alg:anpr-race).
 
 ## Ký hiệu

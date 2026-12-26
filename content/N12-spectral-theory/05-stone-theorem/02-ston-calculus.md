@@ -49,7 +49,7 @@ Let $H = -\Delta$ on $H^2(\mathbb{R}^d)$ and $T(t) = e^{-tH}$ for $t \ge 0$, the
 
 ## Multipliers and fractional powers
 
-For $-\Delta$ the calculus gives exactly the Fourier multipliers of N8 on $L^2$ (@def:fpde-multiplier), and boundedness can be decided by the Lebesgue measure.
+For $-\Delta$ the calculus gives exactly the Fourier multipliers of N8 on $L^2$ that depend on $|\xi|$ only (@def:fpde-multiplier), and boundedness can be decided by the Lebesgue measure.
 
 ::: proposition prop:ston-multiplier (Multipliers of the Laplacian)
 Let $m$ be a Borel function on $[0, \infty)$. Then $m(-\Delta) = \mathcal{F}^{-1} M_{\tilde m} \mathcal{F}$ with $\tilde m(\xi) = m(4\pi^2 |\xi|^2)$, on the domain $\{ u \in L^2(\mathbb{R}^n) : \tilde m \hat u \in L^2 \}$. It is bounded if and only if $m$ is bounded off a Lebesgue null set of $[0, \infty)$, and then $m(-\Delta) = T_{\tilde m}$ with $\lVert m(-\Delta) \rVert = \operatorname{ess\,sup} |m|$.

@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsie-wronskian.py in Vietnamese.
+alt:
+  t8-dsie-wronskian: "Hai đồ thị theo x từ 1.24 đến 1.28, với thang thẳng đứng từ -0.0005 đến 0.0015. Đồ thị nét đứt của P(x, alpha) tiếp xúc với trục x tại alpha = 1.2599 và nằm phía trên trục đó. Đồ thị nét liền của P(x, 63/50) nằm thấp hơn một chút và cắt trục hai lần, tại 5/4 và tại khoảng 1.2699."

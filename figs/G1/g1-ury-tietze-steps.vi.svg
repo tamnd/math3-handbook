@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="77.05pt" viewBox="0 0 377.99 77.05">
 <!-- figure g1-ury-tietze-steps from figs/G1/g1-ury-tietze-steps.py, function steps; fig:ury-tietze-steps -->
-<metadata id="m3-figure">{"name": "g1-ury-tietze-steps", "source": "figs/G1/g1-ury-tietze-steps.py", "function": "steps", "labels": ["fig:ury-tietze-steps"], "sha256": "2d5aefa0b4812476a077e99542d5de6da7a7adc2add22b104e78ef4a55786176", "alt": "Three panels with the same axes. In each, a thick curve on two intervals of the x-axis is the given function on A, a sine wave. A thin curve over the whole range is the sum after one, two and three steps. The first sum is a rough step between minus one third and one third; the third follows the sine wave closely on A and joins its two pieces across the gap."}</metadata>
+<metadata id="m3-figure">{"name": "g1-ury-tietze-steps", "source": "figs/G1/g1-ury-tietze-steps.py", "function": "steps", "labels": ["fig:ury-tietze-steps"], "sha256": "3c1682f428e80a94c6a96d70787e3c24025368d24e24d936a4c314f3daf47209", "alt": "Three panels with the same axes. In each, a thick curve on two intervals of the x-axis is the given function on A, a sine wave. A thin curve over the whole range is the sum after one, two and three steps. The first sum is a rough step between minus one third and one third; the third is closer to the sine wave on A, but it stays between about -0.7 and 0.7 and is flat where the wave goes higher or lower. It joins the two pieces across the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

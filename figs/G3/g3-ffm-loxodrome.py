@@ -37,9 +37,10 @@ for k in range(200, 4000, 400):
     assert abs(w @ m / np.linalg.norm(w) - math.cos(BETA)) < 1e-4
 assert abs(np.linalg.norm(np.diff(PTS, axis=0), axis=1).sum() - 2 * PM / math.cos(BETA)) < 1e-4
 NORTH = [(q[0], q[1]) for q in PTS if q[2] >= 0]
-ALT = ("Two panels. Left: a sphere with meridians and a curve that spirals around it from the south pole to the north "
-       "pole, crossing each meridian at the same steep angle and winding ever more tightly near the poles. Right: the "
-       "northern half seen from above, a spiral that winds inward toward the pole at the centre of a circle.")
+ALT = ("Two panels. Left: a sphere with meridians and a curve that spirals around it from the south pole to the "
+       "north pole, crossing each meridian at the same angle of 75 degrees and winding ever more tightly near the "
+       "poles. Right: the northern half seen from above, a spiral that winds inward toward the pole at the centre of "
+       "a circle.")
 
 
 @figure("g3-ffm-loxodrome", size=(FULL, 2.5), panels=2, share=False, view=(-60, 18), alt=ALT)

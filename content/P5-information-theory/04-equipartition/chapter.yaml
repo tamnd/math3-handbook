@@ -1,0 +1,5 @@
+title: The asymptotic equipartition property
+budget: 33
+concepts: [asymptotic-equipartition-property, varentropy, typical-set, type-class-word, entropy-rate, ergodic-source]
+figures: [p5-aepr-histogram, p5-aepr-paths, p5-aepr-typical, p5-aepr-speed, p5-aepr-types, p5-aepr-ball, p5-aepr-rate, p5-aepr-chain, p5-aepr-mixture]
+sources: [coverthomas2006, csiszarkorner2011, shields1996, shannon1948, shannon1951, mcmillan1953, breiman1957, birch1962, polyanskiy2010, kontoyiannisverdu2014, mathlib2026]

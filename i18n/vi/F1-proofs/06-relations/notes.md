@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-proofs/06-relations/notes.md
-source_hash: "f23eba27"
+source_hash: "26a3cf98"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Quan hệ đi vào logic ở thế kỷ mười chín. Logic cổ điển của 
 
 Quan hệ tương đương đã được dùng từ lâu trước khi có tên gọi. Carl Friedrich Gauss đưa vào khái niệm đồng dư và ký hiệu $a \equiv b \pmod{n}$ trong cuốn sách về lý thuyết số năm 1801 của ông, và ông tính toán với các lớp như với các số. Về sau trong thế kỷ đó, Richard Dedekind dựng các hệ số mới dưới dạng các tập đối tượng, và Gottlob Frege định nghĩa số lượng của một tập hợp qua quan hệ tương đương “có thể đặt tương ứng một đối một”. Cách dựng các số nguyên từ các cặp số tự nhiên và các số hữu tỉ từ các cặp số nguyên trở thành chuẩn mực vào đầu thế kỷ hai mươi. Halmos trình bày quan hệ, quan hệ tương đương và phân hoạch như các tập hợp chỉ trong vài trang [@halmos1960, Section 7].
 
-Các tập sắp thứ tự trở thành một chủ đề riêng với cuốn sách về lý thuyết tập hợp năm 1914 của Felix Hausdorff, cuốn sách nghiên cứu các thứ tự bộ phận và thứ tự toàn phần một cách tổng quát. Các biểu đồ ở @sec:orders-hasse mang tên Helmut Hasse, người đã dùng chúng trong đại số, dù những hình vẽ tương tự đã xuất hiện trước ông. Năm 1930, Edward Szpilrajn chứng minh rằng mọi thứ tự bộ phận đều mở rộng được thành một thứ tự toàn phần [@szpilrajn1930], đó là kết quả của @exr:rel-szpilrajn. Với các tập vô hạn, chứng minh của ông dùng tiên đề chọn. Cận trên nhỏ nhất có trước lý thuyết tổng quát: cách dựng các số thực của Dedekind năm 1872 dựa trên tính chất mọi tập số thực bị chặn đều có cận trên nhỏ nhất.
+Các tập sắp thứ tự trở thành một chủ đề riêng với cuốn sách về lý thuyết tập hợp năm 1914 của Felix Hausdorff, cuốn sách nghiên cứu các thứ tự bộ phận và thứ tự toàn phần một cách tổng quát. Các biểu đồ ở @sec:orders-hasse mang tên Helmut Hasse, người đã dùng chúng trong đại số, dù những hình vẽ tương tự đã xuất hiện trước ông. Năm 1930, Edward Szpilrajn chứng minh rằng mọi thứ tự bộ phận đều mở rộng được thành một thứ tự toàn phần [@szpilrajn1930], đó là kết quả của @exr:rel-szpilrajn. Với các tập vô hạn, chứng minh của ông dùng tiên đề chọn. Cận trên nhỏ nhất có trước lý thuyết tổng quát: cách dựng các số thực của Dedekind năm 1872 dựa trên tính chất mọi tập số thực khác rỗng bị chặn trên đều có cận trên nhỏ nhất.
 
 ## Đi tiếp từ đây
 

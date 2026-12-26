@@ -43,7 +43,7 @@ Let the digits of $x$ repeat from some place on, with the period $b_1, \dots, b_
 :::
 
 ::: exercise exr:gkm-even {level=3}
-Which share of the digits of almost every number is even? Write it as $\log_2$ of a product, and find the product with the formula $\Gamma(s + 1) = s \, \Gamma(s)$ and $\frac{\Gamma(n + s)}{\Gamma(n)} n^{-s} \to 1$.
+Which share of the digits of almost every number is even? Write it as $\log_2$ of a product, and find the product with the formulas $\Gamma(s + 1) = s \, \Gamma(s)$ and $\frac{\Gamma(n + s)}{\Gamma(n)} n^{-s} \to 1$.
 :::
 
 ::: exercise exr:gkm-bounded {level=3}

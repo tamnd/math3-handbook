@@ -74,7 +74,7 @@ A **Kuratowski closure operator** on a set $X$ is a map $c$ that sends each set 
 ::: lean def:tsp-kuratowski
 :::
 
-::: theorem thm:tsp-closure-axioms (Closure operators and topologies)
+::: theorem thm:tsp-closure-axioms (Closure operators and topologies) {lean="none: this library has only that the closure is a Kuratowski operator, not that such an operator gives a topology"}
 1. In each topological space, the map $A \mapsto \overline{A}$ is a Kuratowski closure operator.
 2. Let $c$ be a Kuratowski closure operator on $X$. Then the sets $F$ with $c(F) = F$ are the closed sets of exactly one topology on $X$, and the closure in this topology is $c$.
 :::
@@ -85,9 +85,6 @@ For part 1, the empty set is closed, so it is its own closure. Property 2 holds 
 For part 2, first $c$ keeps inclusions: if $A \subseteq B$, then $c(B) = c(A \cup B) = c(A) \cup c(B) \supseteq c(A)$. Let $\mathcal{F}$ be the family of the sets $F$ with $c(F) = F$. It contains $\varnothing$ by property 1, and $X$ since $X \subseteq c(X) \subseteq X$. It is closed under finite unions by property 4. Let $F$ be the intersection of a family of members $F_i$ of $\mathcal{F}$. For each $i$, $c(F) \subseteq c(F_i) = F_i$, so $c(F) \subseteq F$, and $F \subseteq c(F)$ by property 2. By De Morgan the complements of the members of $\mathcal{F}$ form a topology, and $\mathcal{F}$ is its family of closed sets.
 
 In this topology $c(A)$ is closed by property 3 and contains $A$, so $\overline{A} \subseteq c(A)$. Each closed $F \supseteq A$ has $c(A) \subseteq c(F) = F$, so $c(A) \subseteq \overline{A}$. A topology with closure $c$ has the sets with $c(F) = F$ as its closed sets, so it is this topology.
-:::
-
-::: lean thm:tsp-closure-axioms
 :::
 
 So a topology can be given by its open sets, by its closed sets or by its closure operator.

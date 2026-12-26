@@ -29,7 +29,7 @@ for x in (0, R2, -R2):
     assert abs(d(quart, x)) < 1e-8
 assert abs(quart(R2) + 0.25) < 1e-12 and quart(0.1) < 0 and quart(-0.1) < 0
 
-ALT = ("Two graphs. Left: y = x^3 for x from -1.2 to 1.2, flat at the origin, where a hollow dot marks a critical "
+ALT = ("Two graphs. Left: y = x^3 for x from about -1 to 1, flat at the origin, where a hollow dot marks a critical "
        "point that is not a minimum. Right: y = x^4 - x^2, a W shape with a local maximum at the origin (hollow dot) "
        "and two minima at x = -1/sqrt 2 and 1/sqrt 2 with the value -1/4 (filled dots).")
 

@@ -1,0 +1,12 @@
+key: knuthyao1976
+type: incollection
+authors: [Donald E. Knuth, Andrew C. Yao]
+title: The complexity of nonuniform random number generation
+booktitle: "Algorithms and Complexity: New Directions and Recent Results"
+editors: [J. F. Traub]
+publisher: Academic Press
+year: 1976
+pages: 357-428
+url: https://zbmath.org/3614066
+open: false
+note: Studies trees of fair coin flips that produce a given law, and the least mean number of flips. The book has the papers of a symposium at Carnegie Mellon University in April 1976.

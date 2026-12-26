@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.42pt" height="203.21pt" viewBox="0 0 298.42 203.21">
 <!-- figure c4-ncvx-opening from figs/C4/c4-ncvx-opening.py, function opening; fig:ncvx-opening -->
-<metadata id="m3-figure">{"name": "c4-ncvx-opening", "source": "figs/C4/c4-ncvx-opening.py", "function": "opening", "labels": ["fig:ncvx-opening"], "sha256": "2b9b9441511c06af6aa43df714632c35e5eada186b76d9e417c2160fbf729b5c", "alt": "Level curves of f(x, y) = x^2/2 - y^2/2 + y^4/4 in the square from -2 to 2: two small ovals around the minima (0, 1) and (0, -1), a figure eight through the saddle at the origin, and larger closed curves around both. Twelve paths of gradient descent start at random points of [-1, 1]^2; each moves toward the y-axis and ends at the minimum on its own side of the x-axis. A hollow dot marks the saddle and filled dots the minima."}</metadata>
+<metadata id="m3-figure">{"name": "c4-ncvx-opening", "source": "figs/C4/c4-ncvx-opening.py", "function": "opening", "labels": ["fig:ncvx-opening"], "sha256": "88f936073721962675202c0791a85cf5d944eb34c7a8f2b92521694f1e426469", "alt": "Level curves of f(x, y) = x^2/2 - y^2/2 + y^4/4 in the square from -2 to 2: two small ovals around each of the minima (0, 1) and (0, -1), a figure eight through the saddle at the origin, and larger closed curves around both. Twelve paths of gradient descent start at random points of [-1, 1]^2; each moves toward the y-axis and ends at the minimum on its own side of the x-axis. A hollow dot marks the saddle and filled dots the minima."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

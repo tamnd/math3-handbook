@@ -32,24 +32,30 @@ assert abs(UN * US - 1) < 1e-12
 p3 = sphere(0.9, 0.45)
 uN, uS = stereo_north(p3), stereo_south(p3)
 S = grid(sphere, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 36, 18)
-ALT = ("Two panels. On the left, a pale sphere sits on a grey square of the plane through its equator. A line from "
-       "the north pole N passes through a point p of the sphere and meets the plane at the point phi N of p; a line "
-       "from the south pole S through p meets the plane at phi S of p, nearer the centre. On the right, the same in "
-       "a section: a unit circle, a horizontal axis, the poles N and S, and the two lines through p, which meet the "
-       "axis at the distances r and 1 over r from the centre.")
+ALT = ("Two panels. On the left, a sphere stands with its centre in a horizontal plane, drawn as a grey square. A "
+       "line from the north pole N passes through a point p of the sphere and meets the plane at the point phi N of "
+       "p; a line from the south pole S through p meets the plane at phi S of p, nearer the centre. On the right, "
+       "the same in a section: a unit circle, a horizontal axis, the poles N and S, and the two lines through p, "
+       "which meet the axis at the distances r and 1 over r from the centre.")
 
 
 @figure("g4-smf-stereographic", size=(FULL, 2.4), panels=2, view=(-60, 20), share=False, ratios=(1.2, 1), alt=ALT)
 def stereo(a, b):
     L = 2.3
-    a.polygon3([(-L, -L, 0), (L, -L, 0), (L, L, 0), (-L, L, 0)], fill="muted", k=0.88, opacity=0.6)
+    # The eye is above the plane: first the lower half of the sphere, then the plane, then the upper half.
+    for lower in (True, False):
+        s = Scene(a)
+        s.surface(S, color="series4", edge="series4", width=0.04, k=(0.7, 0.93), opacity=0.55,
+                  skip=lambda i, j: (j < 9) != lower)
+        s.draw()
+        if lower:
+            a.polygon3([(-L, -L, 0), (L, -L, 0), (L, L, 0), (-L, L, 0)], fill="muted", k=0.88, opacity=0.6)
     s = Scene(a)
-    s.surface(S, color="series4", edge="series4", width=0.04, k=(0.7, 0.93), opacity=0.55)
     N, So = np.array([0, 0, 1.0]), np.array([0, 0, -1.0])
     qN = np.array([uN[0], uN[1], 0])
     qS = np.array([uS[0], uS[1], 0])
     s.curve([N, qN], color="series1", width=0.8, bias=0.5)
-    s.curve([So, qS], color="series3", width=0.8, bias=0.5)
+    s.curve([So, p3], color="series3", width=0.8, bias=0.5)
     for q, col in ((N, "ink"), (So, "ink"), (p3, "ink"), (qN, "series1"), (qS, "series3")):
         s.dot(q, r=0.06, color=col, bias=0.6)
     s.draw()

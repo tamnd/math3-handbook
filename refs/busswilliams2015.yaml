@@ -1,0 +1,12 @@
+key: busswilliams2015
+type: article
+authors: [Samuel R. Buss, Ryan Williams]
+title: "Limits on Alternation Trading Proofs for Time-Space Lower Bounds"
+venue: "Computational Complexity"
+volume: "24"
+number: "3"
+pages: 533-600
+year: 2015
+doi: 10.1007/s00037-015-0104-9
+open: false
+note: Shows which exponents the method of trading alternations can reach.

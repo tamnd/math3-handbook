@@ -27,8 +27,9 @@ LINES = {name: [l for l in chain(contour(diff(g), X0, X1, Y0, Y1, 120)) if len(l
 assert len(LINES["LDA"]) == 1
 
 ALT = ("A scatter plot of 200 points: filled dots of class 0 in a round cloud around the origin and hollow dots of "
-       "class 1 in a long cloud tilted up to the right around (2, 1). A straight line and a curved line both run "
-       "between the clouds. The curve bends around the round cloud.")
+       "class 1 in a long cloud tilted up to the right around (2, 1). A straight line runs between the clouds. A "
+       "dashed curve has two branches: one opens to the upper right around most of the long cloud, and the other is "
+       "at the lower left, around its lower end.")
 
 
 @figure("c5-clf-lda-qda", size=(WIDE, 2.9), aspect="equal", alt=ALT)

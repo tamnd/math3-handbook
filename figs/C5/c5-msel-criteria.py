@@ -18,9 +18,9 @@ assert C.n == 392 and [round(RSS[d - 1], 1) for d in (1, 2, 6, 7, 8)] == [9385.9
 assert D[ia] == 7 and round(AIC[ia], 1) == 2265.2 and D[ib] == 2 and round(BIC[ib], 1) == 2290.2
 assert round(AIC[0], 1) == 2363.3 and round(BIC[-1], 1) == 2317.3 and round(AIC[1], 1) == 2274.4
 
-ALT = ("AIC and BIC against the degree from 1 to 10 for all 392 cars. Both fall steeply from degree 1, AIC 2363.3 and "
-       "BIC 2375.2, to degree 2. BIC is least at degree 2, 2290.2, and then rises steadily to 2317.3 at degree 10. AIC "
-       "keeps a flat valley and is least at degree 7, 2265.2.")
+ALT = ("AIC and BIC against the degree from 1 to 10 for all 392 cars. Both fall steeply from degree 1, AIC 2363.3 "
+       "and BIC 2375.2, to degree 2. BIC is least at degree 2, 2290.2, and then rises, with a small dip at degree 5, "
+       "to 2317.3 at degree 10. AIC keeps a flat valley and is least at degree 7, 2265.2.")
 
 
 @figure("c5-msel-criteria", size=(WIDE, 2.3), aspect="auto", alt=ALT)

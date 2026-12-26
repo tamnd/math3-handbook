@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-pcar-suslin-square.py in Vietnamese.
+'(a)~two pairs': '(a)~hai cặp'
+'(b)~a branch and an antichain': '(b)~một nhánh và một phản xích'
+alt:
+  f9-pcar-suslin-square: "Hai hình với các cây mọc lên trên. Hình bên trái: phía trên gốc là một đỉnh t với các đỉnh kế tiếp t_0 ở bên trái và t_1 ở bên phải. Đỉnh u nằm trên t_0, và có các đỉnh kế tiếp u_0 và u_1. Các đỉnh t_1 và u_1 được khoanh tròn, và chúng nằm trong hai phần khác nhau của cây. Hình bên phải: một đường đi nét đậm đi lên từ gốc. Tại mỗi đỉnh trong bốn đỉnh đầu tiên của đường đi này, một đường mảnh dẫn đến một đỉnh được khoanh tròn không nằm trên đường đi."

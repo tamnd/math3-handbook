@@ -1,7 +1,7 @@
 ---
 title: Tương đương liên hợp
 source: content/F6-category-theory/06-adjunctions/07-adj-equivalence.md
-source_hash: "50cc7e14"
+source_hash: "5fbf4536"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,15 +42,12 @@ Theo @thm:adj-universal-arrows, các mũi tên phổ dụng $\eta_X$ cho một l
 
 Một phép liên hợp có đơn vị và đối đơn vị không phải là đẳng cấu vẫn chứa một tương đương. Các vật mà tại đó đơn vị và đối đơn vị là đẳng cấu tạo thành hai phạm trù tương đương.
 
-::: proposition prop:adj-fixed (Các vật cố định của một phép liên hợp)
+::: proposition prop:adj-fixed (Các vật cố định của một phép liên hợp) {lean="none: thư viện này chỉ có một bước của chứng minh, chưa có tương đương giữa hai phạm trù con đầy đủ"}
 Cho $F \dashv G$ là một phép liên hợp với $F \colon \mathcal{C} \to \mathcal{D}$, đơn vị $\eta$ và đối đơn vị $\varepsilon$. Cho $\mathcal{C}_1$ là phạm trù con đầy của $\mathcal{C}$ gồm các vật $X$ với $\eta_X$ là một đẳng cấu, và cho $\mathcal{D}_1$ là phạm trù con đầy của $\mathcal{D}$ gồm các vật $Y$ với $\varepsilon_Y$ là một đẳng cấu. Khi đó $F$ gửi $\mathcal{C}_1$ vào $\mathcal{D}_1$, $G$ gửi $\mathcal{D}_1$ vào $\mathcal{C}_1$, và các thu hẹp của $F$ và $G$ tạo thành một tương đương liên hợp $\mathcal{C}_1 \simeq \mathcal{D}_1$.
 :::
 
 ::: proof
 Cho $X$ thuộc $\mathcal{C}_1$. Đẳng thức tam giác thứ nhất nói rằng $\varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)}$. Vì $F(\eta_X)$ là một đẳng cấu, $\varepsilon_{F(X)} = F(\eta_X)^{-1}$ cũng là một đẳng cấu, nên $F(X)$ thuộc $\mathcal{D}_1$. Tương tự, đẳng thức tam giác thứ hai cho $\eta_{G(Y)} = G(\varepsilon_Y)^{-1}$ với $Y$ thuộc $\mathcal{D}_1$, nên $G(Y)$ thuộc $\mathcal{C}_1$. Các thu hẹp của $\eta$ và $\varepsilon$ là các đẳng cấu tự nhiên giữa các hàm tử đã thu hẹp, và chúng thỏa mãn các đẳng thức tam giác, vì các đẳng thức này đúng trong $\mathcal{C}$ và $\mathcal{D}$. Vậy chúng tạo thành một tương đương liên hợp.
-:::
-
-::: lean prop:adj-fixed
 :::
 
 Với một liên thông Galois, @prop:adj-galois-closure nói nhiều hơn: mọi phần tử $f(x)$ đều thuộc $\mathcal{D}_1$ và mọi $g(y)$ đều thuộc $\mathcal{C}_1$. Với các ảnh qua một ánh xạ, $\mathcal{C}_1$ là tập các hợp của các thớ và $\mathcal{D}_1$ là tập các tập con của ảnh, như trong @fig:adj-galois. Với các tập không điểm và các iđêan triệt tiêu của các đa thức trên một trường đóng đại số, $\mathcal{C}_1$ gồm các tập không điểm của các tập đa thức. Định lý Nullstellensatz của Hilbert nói rằng $\mathcal{D}_1$ gồm các iđêan căn. Với một phạm trù con phản xạ, $\varepsilon$ là một đẳng cấu ở mọi nơi, và $\mathcal{C}_1$ là phạm trù con đầy gồm các vật đẳng cấu với các vật của $\mathcal{A}$. Với abel hóa, $\mathcal{C}_1$ chứa các nhóm abel.

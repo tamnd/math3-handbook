@@ -6,7 +6,7 @@ This section proves that each closed surface is a sphere, a connected sum of tor
 
 ## Triangulations
 
-::: theorem thm:cw-rado (Radó's theorem)
+::: theorem thm:cw-rado (Radó's theorem) {lean="none: the proof needs the Schoenflies theorem, which Mathlib does not have"}
 Each closed surface $S$ is homeomorphic to the surface $X_W$ of a family $W$ of words of length $3$.
 :::
 
@@ -18,7 +18,7 @@ The square $a b a^{-1} b^{-1}$ cut along one diagonal is already a family of two
 A triangulation of the torus with $7$ vertices, $21$ edges and $14$ triangles, drawn on the square $a b a^{-1} b^{-1}$. The vertices are $0, 1, \ldots, 6$, and the triangles are $\{ i, i + 1, i + 3 \}$ and $\{ i, i + 2, i + 3 \}$ for $i$ modulo $7$. Each pair of vertices is joined by an edge.
 :::
 
-::: lemma lem:cw-one-polygon (One polygon)
+::: lemma lem:cw-one-polygon (One polygon) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $W$ be a family of words whose surface $X_W$ is connected. Then pasting gives one word $w$ with $X_w \cong X_W$ and $\chi(w) = \chi(W)$.
 :::
 
@@ -46,7 +46,7 @@ The functions `Classes`, `Euler`, `Orientable` and `Classify` in `examples/G5/su
 
 The proof reduces a word by four moves. @lem:cw-twisted gave the first one. The other three follow.
 
-::: lemma lem:cw-moves (Moves on a word)
+::: lemma lem:cw-moves (Moves on a word) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $A$, $P$, $Q$, $R$, $S$, $U$, $U_1$, $U_2$ stand for subwords, and let $c$ and $d$ be new letters.
 
 1. Cancellation: if $A$ is not empty, then $X_{x x^{-1} A} \cong X_A$.
@@ -68,7 +68,7 @@ The vertex move changes the corners. Let $v$ be the vertex between $a$ and $b$, 
 
 ## The normal form
 
-::: theorem thm:cw-classification (Classification of surfaces)
+::: theorem thm:cw-classification (Classification of surfaces) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $w$ be a word of a polygon. Then $X_w$ is homeomorphic to exactly one of the surfaces $S^2$, $M_g$ for $g \ge 1$, and $N_h$ for $h \ge 1$. If $w$ is orientable, it is $S^2$ for $\chi(w) = 2$ and $M_g$ for $\chi(w) = 2 - 2g$. If $w$ is not orientable, it is $N_h$ for $\chi(w) = 2 - h$.
 :::
 
@@ -115,7 +115,7 @@ Each step lowers a measure. The vertex moves lower the number of corners in the 
 
 With Radó's theorem, @thm:cw-classification gives the **classification theorem for surfaces**, @cor:cw-distinct-surfaces below. It turns the type and the Euler characteristic into properties of the surface, not of the word.
 
-::: proposition prop:cw-surface-groups (The groups of the surfaces)
+::: proposition prop:cw-surface-groups (The groups of the surfaces) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Let $w$ be a word of a polygon. The group $\pi_1(X_w)$ has a presentation with $2 - \chi(w)$ generators and one relation. Its abelianization is $\mathbb{Z}^{2 - \chi(w)}$ if $w$ is orientable, and $\mathbb{Z}^{1 - \chi(w)} \oplus \mathbb{Z}/2$ if not.
 :::
 
@@ -123,7 +123,7 @@ Let $w$ be a word of a polygon. The group $\pi_1(X_w)$ has a presentation with $
 By @prop:cw-word-surface, $X_w$ is a CW complex with $V$ vertices, $E$ edges and one $2$-cell. A maximal tree of the $1$-skeleton has $V - 1$ edges. So @prop:cw-presentation gives $E - V + 1 = 2 - \chi(w)$ generators and one relation. For the abelianization, @thm:cw-classification identifies $X_w$ with $S^2$, $M_g$ or $N_h$. By @cor:svk-abelianization-distinguishes the abelianizations are $0$, $\mathbb{Z}^{2g}$ and $\mathbb{Z}^{h-1} \oplus \mathbb{Z}/2$. With $\chi = 2$, $2 - 2g$ and $2 - h$ these are the stated groups.
 :::
 
-::: corollary cor:cw-distinct-surfaces (Closed surfaces are determined by two invariants)
+::: corollary cor:cw-distinct-surfaces (Closed surfaces are determined by two invariants) {lean="none: the proof needs the classification of surfaces, which this library has not stated yet"}
 Each closed surface $S$ is homeomorphic to exactly one of $S^2$, $M_g$ and $N_h$. For two closed surfaces $S$ and $S'$ the following are equivalent.
 
 1. $S$ and $S'$ are homeomorphic.

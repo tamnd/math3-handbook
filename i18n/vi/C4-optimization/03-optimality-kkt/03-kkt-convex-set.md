@@ -1,7 +1,7 @@
 ---
 title: "Cực tiểu hóa trên một tập lồi"
 source: content/C4-optimization/03-optimality-kkt/03-kkt-convex-set.md
-source_hash: "6a78f33c"
+source_hash: "eac895b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trước khi các ràng buộc được viết thành các hàm, hãy xét một
 
 ::: definition def:kkt-tangent-cone (Nón tiếp xúc)
 Cho $C \subseteq \mathbb{R}^n$ và $x \in C$. Một vectơ $d$ là một **hướng tiếp tuyến** của $C$ tại $x$ nếu có các điểm $x_k \in C$ và các số $t_k > 0$ với $x_k \to x$, $t_k \to 0$ và $(x_k - x)/t_k \to d$. Tập $T_C(x)$ của các vectơ này là **nón tiếp xúc** của $C$ tại $x$.
+:::
+
+::: lean def:kkt-tangent-cone
 :::
 
 Vectơ $0$ luôn là tiếp tuyến, với $x_k = x$. Nếu $d$ là tiếp tuyến, thì $s d$ cũng vậy với $s > 0$: thay $t_k$ bằng $t_k / s$. Vậy $T_C(x)$ là một nón. Nó cũng đóng. Cho $d^{(l)} \in T_C(x)$ dần tới $d$. Với mỗi $l$, chọn $k_l$ sao cho $t_{k_l} < \frac1l$ và $\lVert d^{(l)}_{k_l} - d^{(l)} \rVert < \frac1l$, trong đó $t_k$ và $d_k$ thuộc về $d^{(l)}$. Các bước và các hướng này cho thấy $d$ là tiếp tuyến. Tại một điểm trong của $C$, nón là toàn bộ $\mathbb{R}^n$. Tại một điểm của một đường cong trơn, nón là đường tiếp tuyến, và tại một điểm trên biên của một miền trơn, nón là một nửa không gian. @fig:kkt-tangent-cone cho thấy trường hợp thứ nhất và thứ ba với miền mở đầu, cùng một trường hợp mới tại góc.
@@ -26,6 +29,9 @@ $$ T_C(x) = \overline{ \{ s (y - x) : y \in C , \ s \ge 0 \} } \qquad \text{vớ
 ::: definition def:kkt-normal-cone (Nón pháp tuyến)
 Cho $C \subseteq \mathbb{R}^n$ lồi và $x \in C$. **Nón pháp tuyến** của $C$ tại $x$ là
 $$ N_C(x) = \{ g \in \mathbb{R}^n : \langle g, y - x \rangle \le 0 \text{ với mọi } y \in C \} . $$
+:::
+
+::: lean def:kkt-normal-cone
 :::
 
 Đây là tập @eq:cvxf-normal-cone của Chương 2, ở đó nó xuất hiện như dưới vi phân của hàm chỉ. Một vectơ $g$ là pháp tuyến tại $x$ khi $x$ cực đại hóa hàm tuyến tính $\langle g, \cdot \rangle$ trên $C$. Theo @eq:kkt-tangent-convex, $g \in N_C(x)$ khi và chỉ khi $\langle g, d \rangle \le 0$ với mọi $d \in T_C(x)$. Theo ngôn ngữ của Chương 1, $N_C(x) = -T_C(x)^*$, là đối của nón đối ngẫu (@def:cvxs-dual-cone). Nón pháp tuyến là một nón lồi đóng. Nó là $\{ 0 \}$ tại một điểm trong, và nó lớn dần khi biên càng nhọn, như trong @fig:kkt-normal-cone.
@@ -61,6 +67,9 @@ $$ \langle \nabla f(x^*), y - x^* \rangle \ge 0 \quad \text{với mọi } y \in 
 Phần 1 là @exr:kkt-variational-proof: viết $x_k = x^* + t_k d_k$ với $d_k \to d$, và khai triển $f(x_k) \ge f(x^*)$ đến bậc một. Phần 2 suy ra từ phần 1, vì $y - x^* \in T_C(x^*)$ với $y \in C$. Với phần 3, @thm:cvxf-first-order cho $f(y) \ge f(x^*) + \langle \nabla f(x^*), y - x^* \rangle \ge f(x^*)$ với $y \in C$.
 :::
 
+::: lean thm:kkt-variational
+:::
+
 Tại một điểm trong, $N_C(x^*) = \{ 0 \}$, và định lý là quy tắc Fermat. Trên biên, $-\nabla f(x^*)$ hướng ra ngoài $C$, vào trong nón pháp tuyến: mọi hướng đi vào $C$ đều đi lên dốc. Kết hợp với @prop:kkt-normal-cone-examples, định lý cho các điều kiện trên ba tập.
 
 - Hộp: $\partial f / \partial x_i (x^*)$ là $\ge 0$ ở những chỗ $x^*_i = l_i$, là $\le 0$ ở những chỗ $x^*_i = u_i$, và bằng $0$ ở giữa.
@@ -80,6 +89,9 @@ $$ x^* = P_C \big( x^* - t \nabla f(x^*) \big) . $$ {#eq:kkt-fixed-point}
 
 ::: proof
 Theo @thm:cvxs-projection, $x^* = P_C(z)$ khi và chỉ khi $\langle z - x^*, y - x^* \rangle \le 0$ với mọi $y \in C$. Với $z = x^* - t \nabla f(x^*)$, điều này thành $-t \langle \nabla f(x^*), y - x^* \rangle \le 0$, chính là @eq:kkt-variational vì $t > 0$.
+:::
+
+::: lean prop:kkt-fixed-point
 :::
 
 Ánh xạ $x \mapsto P_C(x - t \nabla f(x))$ đi một bước xuống dốc rồi trở về $C$. Các điểm bất động của nó là các điểm thỏa mãn điều kiện bậc một. Chương 6 lặp ánh xạ này thành phương pháp gradient chiếu. Khoảng cách $\lVert x - P_C(x - t \nabla f(x)) \rVert$ đo xem $x$ cách một điểm như vậy bao xa, và nó bằng không đúng tại các điểm đó.

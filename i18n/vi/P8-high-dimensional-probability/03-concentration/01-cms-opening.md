@@ -1,7 +1,7 @@
 ---
 title: "Gần mọi xích đạo"
 source: content/P8-high-dimensional-probability/03-concentration/01-cms-opening.md
-source_hash: "ed16e90f"
+source_hash: "423d7171"
 translator: agent
 reviewed_by: ""
 ---

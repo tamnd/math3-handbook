@@ -1,0 +1,11 @@
+key: doleansdade1970
+type: article
+authors: [Catherine Doléans-Dade]
+title: Quelques applications de la formule de changement de variables pour les semimartingales
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 16
+year: 1970
+pages: 181-194
+doi: 10.1007/BF00534595
+open: false
+note: Introduces the exponential of a semimartingale as the solution of Z = 1 + ∫ Z dX, now called the stochastic exponential or the Doléans-Dade exponential.

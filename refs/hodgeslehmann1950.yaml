@@ -1,0 +1,12 @@
+key: hodgeslehmann1950
+type: article
+authors: [J. L. Hodges, E. L. Lehmann]
+title: Some problems in minimax point estimation
+journal: The Annals of Mathematical Statistics
+volume: 21
+number: 2
+year: 1950
+pages: 182-197
+doi: 10.1214/aoms/1177729838
+open: true
+note: Finds minimax estimates from Bayes rules with constant risk, among them the one for a proportion.

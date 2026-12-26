@@ -1,7 +1,7 @@
 ---
 title: "Dán các ô"
 source: content/G5-algebraic-topology/03-van-kampen/05-svk-cells.md
-source_hash: "d4d355c1"
+source_hash: "2b93e7ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ thương của $X \sqcup D^2$ trong đó mỗi $z \in S^1$ được dán vào $\
 Dán một đĩa vào hình số tám. (a) Đường tròn biên của đĩa được cắt thành bốn cung, mang nhãn $a$, $b$, $a^{-1}$ và $b^{-1}$. (b) Ánh xạ dán đưa bốn cung chạy một lần quanh các vòng $a$, $b$, $a$ theo chiều ngược và $b$ theo chiều ngược. (c) Kết quả là xuyến. Đĩa triệt tiêu lớp $[a][b][a]^{-1}[b]^{-1}$.
 :::
 
-::: theorem thm:svk-attach-cell (Dán một đĩa)
+::: theorem thm:svk-attach-cell (Dán một đĩa) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Phép nhúng $X \to Y$ cảm sinh một toàn cấu $\pi_1(X, x_0) \to \pi_1(Y, x_0)$, có hạt nhân là bao đóng chuẩn tắc của $[\varphi]$. Vậy $\pi_1(Y, x_0) \cong \pi_1(X, x_0) / \langle\langle [\varphi] \rangle\rangle$.
 :::
 
@@ -38,7 +38,7 @@ Giờ hãy áp dụng @thm:svk-van-kampen cho $U$ và $V$ tại $y_0$. Vì $\pi_
 
 Gán nhãn $k$ cạnh của một đa giác bằng các chữ cái của $w$ theo thứ tự đọc. Phép dán cho một không gian: các cạnh có cùng chữ cái được dán sao cho các mũi tên của chúng khớp nhau, trong đó chữ cái $x^{-1}$ đánh dấu một mũi tên ngược chiều đọc. Đây là phép dán của G1 cho hình vuông (@fig:spq-gluing-words).
 
-::: lemma lem:svk-polygon (Một đa giác là một bó đường tròn có dán một đĩa)
+::: lemma lem:svk-polygon (Một đa giác là một bó đường tròn có dán một đĩa) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Giả sử mỗi chữ cái của $S$ xuất hiện trong $w$, và phép dán đưa mọi đỉnh của đa giác $P$ vào một lớp. Khi đó đa giác đã dán $P/{\sim}$ đồng phôi với $\bigvee_S S^1 \cup_{\varphi_w} D^2$.
 :::
 
@@ -54,7 +54,7 @@ khớp với công thức tích của Chương 2 (@prop:fgrp-product, @prop:pres
 
 ## Các ô có số chiều cao hơn
 
-::: proposition prop:svk-higher-cells (Các ô có số chiều từ 3 trở lên)
+::: proposition prop:svk-higher-cells (Các ô có số chiều từ 3 trở lên) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Cho $n \ge 3$, cho $\varphi \colon S^{n-1} \to X$ là một ánh xạ vào một không gian liên thông đường, và đặt $Y = X \cup_\varphi D^n$ và $x_0 = \varphi(1, 0, \dots, 0)$. Khi đó phép nhúng cảm sinh một đẳng cấu $\pi_1(X, x_0) \cong \pi_1(Y, x_0)$. Điều tương tự đúng cho mọi họ ô có số chiều ít nhất là $3$.
 :::
 
@@ -66,7 +66,7 @@ Với $n = 2$, giao có nhóm $\mathbb{Z}$, và đó là nơi quan hệ xuất h
 
 ## Mọi nhóm đều là một nhóm cơ bản
 
-::: theorem thm:svk-every-group (Mọi nhóm đều là một nhóm cơ bản)
+::: theorem thm:svk-every-group (Mọi nhóm đều là một nhóm cơ bản) {lean="none: chứng minh cần định lý Seifert và van Kampen, mà Mathlib không có"}
 Với mỗi nhóm $G$ có một không gian $X_G$, được tạo từ một bó đường tròn bằng cách dán các đĩa, với $\pi_1(X_G) \cong G$. Nếu $G$ có một phép trình bày hữu hạn, thì $X_G$ có hữu hạn đường tròn và đĩa.
 :::
 

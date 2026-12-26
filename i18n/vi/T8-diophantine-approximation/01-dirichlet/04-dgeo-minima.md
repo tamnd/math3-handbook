@@ -1,7 +1,7 @@
 ---
 title: "Các cực tiểu liên tiếp"
 source: content/T8-diophantine-approximation/01-dirichlet/04-dgeo-minima.md
-source_hash: "8b253cf0"
+source_hash: "dc955459"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,14 +35,14 @@ Các cực tiểu tồn tại, và có các vectơ độc lập tuyến tính $v
 :::
 
 ::: proof
-Mỗi $tK$ bị chặn, nên nó chứa hữu hạn điểm của $\Lambda$. Lần lượt chọn $v_1, v_2, \dots$ như sau: $v_i$ là một vectơ của $\Lambda$ nằm ngoài không gian $V_{i-1}$ sinh bởi $v_1, \dots, v_{i-1}$ và có chuẩn $|v_i|_K$ nhỏ nhất có thể. Một vectơ như vậy tồn tại với $i \leq n$, vì $\Lambda$ sinh ra $\mathbb{R}^n$. Vì $v_{i+1}$ cũng nằm ngoài $V_{i-1}$, ta có $|v_i|_K \leq |v_{i+1}|_K$. Vậy vật $tK$ với $t = |v_i|_K$ chứa $i$ vectơ độc lập. Với $t < |v_i|_K$, mọi vectơ của $\Lambda$ trong $tK$ đều nằm trong $V_{i-1}$ theo cách chọn $v_i$, nên không có $i$ vectơ nào trong số đó là độc lập. Điều này chứng minh $\lambda_i = |v_i|_K$ và khẳng định cuối.
+Mỗi $tK$ bị chặn, nên nó chứa hữu hạn điểm của $\Lambda$. Lần lượt chọn $v_1, v_2, \dots$ như sau: $v_i$ là một vectơ của $\Lambda$ nằm ngoài không gian $U_{i-1}$ sinh bởi $v_1, \dots, v_{i-1}$ và có chuẩn $|v_i|_K$ nhỏ nhất có thể. Một vectơ như vậy tồn tại với $i \leq n$, vì $\Lambda$ sinh ra $\mathbb{R}^n$. Vì $v_{i+1}$ cũng nằm ngoài $U_{i-1}$, ta có $|v_i|_K \leq |v_{i+1}|_K$. Vậy vật $tK$ với $t = |v_i|_K$ chứa $i$ vectơ độc lập. Với $t < |v_i|_K$, mọi vectơ của $\Lambda$ trong $tK$ đều nằm trong $U_{i-1}$ theo cách chọn $v_i$, nên không có $i$ vectơ nào trong số đó là độc lập. Điều này chứng minh $\lambda_i = |v_i|_K$ và khẳng định cuối.
 :::
 
 ::: example ex:dgeo-minima-plane (Hai cực tiểu trong mặt phẳng)
 Cho $\Lambda = \mathbb{Z}(2, -1) + \mathbb{Z}(3, 1)$, với đối thể tích $5$, và cho $K$ là hình elip $\frac{x^2}4 + y^2 \leq 1$. Vậy $|(x, y)|_K^2 = \frac{x^2}4 + y^2$. Các giá trị nhỏ nhất của nó tại các điểm khác không của $\Lambda$ là $2$ tại $\pm(2, -1)$ và $3.25$ tại $\pm(3, 1)$. Vậy $\lambda_1 = \sqrt2 = 1.41\ldots$ và $\lambda_2 = \sqrt{3.25} = 1.80\ldots$.
 :::
 
-@fig:dgeo-minima vẽ hai hình elip. Ở đây hai vectơ là một cơ sở của $\Lambda$, và điều này đúng với mỗi dàn và mỗi hình elip trong mặt phẳng (@exr:dgeo-plane-basis). Nó không còn đúng trong số chiều cao hơn.
+@fig:dgeo-minima vẽ hai hình elip. Ở đây hai vectơ là một cơ sở của $\Lambda$, và điều này đúng với mỗi dàn và mỗi hình elip trong mặt phẳng (@exr:dgeo-plane-basis). Nó không còn đúng khi số chiều từ $4$ trở lên (@exr:dgeo-four).
 
 ::: figure fig:dgeo-minima {fig=t8-dgeo-minima width=0.8}
 Dàn và hình elip $K$ của @ex:dgeo-minima-plane. Hình elip $\lambda_1K$ gặp một cặp điểm dàn, và $\lambda_2K$ gặp một cặp thứ hai theo một hướng mới.

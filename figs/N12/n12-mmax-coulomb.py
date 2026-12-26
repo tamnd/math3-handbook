@@ -70,7 +70,9 @@ def coulomb(a, b):
         a.label((1.5 * s, float(phi(np.array([1.5 * s]), s)[0])), f"\\varphi_{{{int(s)}}}", pos="above right",
                 size="scriptsize", color=col)
     b.axes(-2, 4.6, -1.1, 1.1, xlabel="R", ylabel="", xticks=[-1, 0, 1, 2, 3],
-           xticklabels=["a/b", "R_0", "R_1", "R_2", "R_3"], yticks=[-1, -0.5, 0.5, 1], origin=(-2, 0), over=0.3)
+           xticklabels=["a/b", "R_0", "R_1", "R_2", "R_3"], yticks=[-1, -0.5, 0.5, 1], origin=(-2, 0), over=0.3,
+           bare="x-1")
+    b.label((-1, 0), "a/b", pos="above right", size="footnotesize")
     b.function(lambda t: 2 ** (-t) / 2 - 1, -2, 4, n=200, color="series1", width=0.9)
     b.segment((-2, -0.5), (4, -0.5), color="muted", width=0.5, dash="dashed")
     for k in range(4):

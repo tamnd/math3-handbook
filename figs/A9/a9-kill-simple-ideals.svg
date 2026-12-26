@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.58pt" height="167.18pt" viewBox="0 0 321.58 167.18">
 <!-- figure a9-kill-simple-ideals from figs/A9/a9-kill-simple-ideals.py, function ideals; fig:kill-simple-ideals -->
-<metadata id="m3-figure">{"name": "a9-kill-simple-ideals", "source": "figs/A9/a9-kill-simple-ideals.py", "function": "ideals", "labels": ["fig:kill-simple-ideals"], "sha256": "bff6298216bfe1db8f5cc3cfd7751576b79881db7ce857a12a10150944d5b95d", "alt": "A 6 by 6 matrix with rows and columns X_1, X_2, X_3, Y_1, Y_2, Y_3. The diagonal entries are -2 and the others are empty. The top left block is shaded and named I, the bottom right block is shaded and named I perp. On the right are the 4 by 4 matrices of 2X_1, with rows (0, 0, 0, -1), (0, 0, -1, 0), (0, 1, 0, 0), (1, 0, 0, 0), and of 2Y_1, with rows (0, 0, 0, 1), (0, 0, -1, 0), (0, 1, 0, 0), (-1, 0, 0, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "a9-kill-simple-ideals", "source": "figs/A9/a9-kill-simple-ideals.py", "function": "ideals", "labels": ["fig:kill-simple-ideals"], "sha256": "eccf4acad6126747820eede6942da79812b1f20a804461add1d73853b9e59f4f", "alt": "A 6 by 6 matrix with rows and columns X_1, X_2, X_3, Y_1, Y_2, Y_3. The diagonal entries are -2. Each of the two blocks off the diagonal holds one 0, and the other cells are empty. The top left block is shaded and named I, the bottom right block is shaded and named I perp. On the right are the 4 by 4 matrices of 2X_1, with rows (0, 0, 0, -1), (0, 0, -1, 0), (0, 1, 0, 0), (1, 0, 0, 0), and of 2Y_1, with rows (0, 0, 0, 1), (0, 0, -1, 0), (0, 1, 0, 0), (-1, 0, 0, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

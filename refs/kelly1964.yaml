@@ -1,0 +1,12 @@
+key: kelly1964
+type: article
+authors: [G. M. Kelly]
+title: On MacLane's conditions for coherence of natural associativities, commutativities, etc.
+journal: Journal of Algebra
+volume: 1
+number: 4
+year: 1964
+pages: 397-402
+doi: 10.1016/0021-8693(64)90018-3
+open: false
+note: Shows that some of the coherence conditions in Mac Lane's list for a category with a product follow from the others, so that the pentagon and one condition on the unit are enough for the associator and the unit maps.

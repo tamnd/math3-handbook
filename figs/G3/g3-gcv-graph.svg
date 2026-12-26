@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.34pt" height="160.26pt" viewBox="0 0 363.34 160.26">
 <!-- figure g3-gcv-graph from figs/G3/g3-gcv-graph.py, function graph; fig:gcv-graph -->
-<metadata id="m3-figure">{"name": "g3-gcv-graph", "source": "figs/G3/g3-gcv-graph.py", "function": "graph", "labels": ["fig:gcv-graph"], "sha256": "ddbfafd1c86d2d37d7107c91951d95bdde99bfd07c779f9083cac0080f8bb759", "alt": "Two panels. Left: a saddle-shaped sheet over a square, with a thick curve on it shaped like a slanted X where the sheet crosses its tangent plane at the centre. Right: a square map of level curves, solid for the sheet and dashed for its quadratic part: both are families of hyperbolas around a cross of two lines, and the two families agree near the centre and drift apart near the edges."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gcv-graph", "source": "figs/G3/g3-gcv-graph.py", "function": "graph", "labels": ["fig:gcv-graph"], "sha256": "89407fad0b042657d8c2068672772cf7c6921cd5e487f42eafb0f079a8e6bfec", "alt": "Two panels. Left: a saddle-shaped sheet over a square, with a thick curve on it shaped like a slanted X where the sheet crosses its tangent plane at the centre. Right: a square map of level curves, solid for the sheet and dashed for its quadratic part: the dashed ones are hyperbolas around a cross of two straight lines, the solid ones are bent hyperbolas around a cross with curved arms, and the two families agree near the centre and drift apart near the edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Dãy
 source: content/D2-combinatorics/07-symbolic-method/02-smb-sequence.md
-source_hash: "9410f221"
+source_hash: "c75a0bbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Một [[integer-partition|phân hoạch]] là một hợp thành khi bỏ qua th
 8 hợp thành của 4 dưới dạng một thanh gồm 4 hộp đơn vị được cắt thành các mảnh. Mỗi mảnh là một phần và có màu riêng. Một hợp thành là một cách chọn các nhát cắt trong 3 khe giữa các hộp, nên có $2^3$ hợp thành.
 :::
 
-::: proposition prop:smb-compositions (Đếm các hợp thành)
+::: proposition prop:smb-compositions (Đếm các hợp thành) {lean="none: thư viện này chỉ có số các hợp thành, chưa có hàm sinh"}
 Cho $S$ là một tập các số nguyên dương và gọi $c_S(n)$ là số hợp thành của $n$ có mọi phần thuộc $S$. Khi đó
 $$ \sum_{n \ge 0} c_S(n) \, x^n = \frac{1}{1 - \sum_{s \in S} x^s} . $$ {#eq:smb-compositions}
 Với $S$ là tập tất cả các số nguyên dương, chuỗi là $(1 - x)/(1 - 2x)$, và $n \ge 1$ có $2^{n-1}$ hợp thành. Đúng $\binom{n-1}{k-1}$ hợp thành trong số đó có $k$ phần.
@@ -56,9 +56,6 @@ Với $S$ là tập tất cả các số nguyên dương, chuỗi là $(1 - x)/(
 Gọi $\mathcal{I}_S$ là lớp các số nguyên thuộc $S$, với $s$ có cỡ $s$. Hàm sinh của nó là $\sum_{s \in S} x^s$, và các hợp thành có các phần thuộc $S$ là $\operatorname{SEQ}(\mathcal{I}_S)$. Vậy @eq:smb-compositions chính là @eq:smb-sequence. Với tất cả các số nguyên dương, $\sum_{s \ge 1} x^s = x/(1 - x)$, và
 $$ \frac{1}{1 - \frac{x}{1 - x}} = \frac{1 - x}{1 - 2x} = 1 + \sum_{n \ge 1} 2^{n-1} x^n . $$
 Các hợp thành có $k$ phần là $\mathcal{I}^k$, với chuỗi $x^k/(1 - x)^k$, và hệ số của $x^n$ trong chuỗi này là $\binom{n-1}{k-1}$ theo @eq:gf-negative-powers.
-:::
-
-::: lean prop:smb-compositions
 :::
 
 Hình vẽ của @fig:smb-compositions cho cùng các số đếm mà không cần chuỗi. Một hợp thành của $n$ là một tập các nhát cắt trong $n - 1$ khe của một thanh, và một hợp thành có $k$ phần là một tập $k - 1$ nhát cắt. Chuỗi phát huy tác dụng khi các phần bị hạn chế.

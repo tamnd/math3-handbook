@@ -1,7 +1,7 @@
 ---
 title: Phép dựng gán nhãn
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "246d2074"
+source_hash: "f6fcfd82"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,8 @@ Tích của Chương 7 đặt hai đối tượng cạnh nhau. Với các đối
 
 ## Tích gán nhãn
 
-::: definition def:lbl-labelled-product (Tích gán nhãn)
+::: definition def:lbl-labelled-product (Tích gán nhãn) {lean="none: thư viện này chỉ có dãy đếm của tích có nhãn, chưa có lớp các cặp"}
 Cho $\mathcal{A}$ và $\mathcal{B}$ là các lớp gán nhãn, và cho $\alpha \in \mathcal{A}_k$ và $\beta \in \mathcal{B}_m$. Một tích gán nhãn của $\alpha$ và $\beta$ là một cặp $(\iota_S(\alpha), \iota_T(\beta))$, trong đó $S$ và $T$ chia $[k + m]$ thành hai tập với $\lvert S \rvert = k$ và $\lvert T \rvert = m$. **Tích gán nhãn** $\mathcal{A} \star \mathcal{B}$ là lớp mọi tích gán nhãn của các đối tượng của $\mathcal{A}$ và $\mathcal{B}$, với kích thước $k + m$.
-:::
-
-::: lean def:lbl-labelled-product
 :::
 
 Một tích gán nhãn của $\alpha$ và $\beta$ là một đối tượng trên $[k + m]$, nên $\mathcal{A} \star \mathcal{B}$ là một lớp gán nhãn. @fig:lbl-relabel cho thấy một trong các tích của một hoán vị vòng cỡ 3 và một cạnh cỡ 2.
@@ -49,14 +46,11 @@ với các số đếm $1, 1, 3, 13, 75, 541$ với $n \le 5$. Chúng là các [
 
 Các đối tượng của $\operatorname{SEQ}_k(\mathcal{A})$ có một phần thứ nhất, một phần thứ hai và cứ thế. Nhiều cấu trúc có các phần không có thứ tự, như các chu trình của một hoán vị hay các khối của một phân hoạch tập hợp.
 
-::: definition def:lbl-set-construction (Tập hợp và chu trình gán nhãn)
+::: definition def:lbl-set-construction (Tập hợp và chu trình gán nhãn) {lean="none: thư viện này chỉ có các dãy đếm của phép dựng tập hợp và chu trình, chưa có các lớp đối tượng"}
 Cho $\mathcal{A}$ là một lớp gán nhãn với $a_0 = 0$, và cho $k \ge 0$. Một đối tượng $(\gamma_1, \dots, \gamma_k)$ của $\operatorname{SEQ}_k(\mathcal{A})$ có các phần $\gamma_1, \dots, \gamma_k$.
 
 1. Lớp $\operatorname{SET}_k(\mathcal{A})$ có các tập $\{\gamma_1, \dots, \gamma_k\}$ gồm các phần của các đối tượng này. **Phép dựng tập hợp** $\operatorname{SET}(\mathcal{A})$ là tổng của các lớp này trên $k \ge 0$.
 2. Với $k \ge 1$, lớp $\operatorname{CYC}_k(\mathcal{A})$ có các đối tượng của $\operatorname{SEQ}_k(\mathcal{A})$ sai khác phép quay, sao cho $(\gamma_1, \dots, \gamma_k)$ và $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ cho cùng một chu trình. **Phép dựng chu trình gán nhãn** $\operatorname{CYC}(\mathcal{A})$ là tổng của các lớp này trên $k \ge 1$.
-:::
-
-::: lean def:lbl-set-construction
 :::
 
 Các phần của một đối tượng gán nhãn có các tập nhãn không giao nhau, và mỗi phần khác rỗng vì $a_0 = 0$. Vậy các phần là $k$ đối tượng khác nhau. Đây là điều đứng sau định lý tiếp theo, và nó không đúng với các đối tượng không gán nhãn, nơi hai phần có thể bằng nhau.

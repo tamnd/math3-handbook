@@ -1,0 +1,5 @@
+title: Relative entropy, mutual information and data processing
+budget: 37
+concepts: [divergence-finite-laws, log-sum-inequality, mutual-information, conditional-mutual-information, information-markov-triple, data-processing-inequality, strong-data-processing-inequality, stein-lemma-testing, maximum-entropy-law, information-projection]
+figures: [p5-mutu-processing, p5-mutu-divergence, p5-mutu-bars, p5-mutu-xor, p5-mutu-functions, p5-mutu-contraction, p5-mutu-pinsker, p5-mutu-stein, p5-mutu-maxent]
+sources: [coverthomas2006, polyanskiywu2025, csiszarkorner2011, kullback1951, chernoff1952, jaynes1957, csiszar1975, ahlswedegacs1976, evansschulman1999, courtadekumar2014, chengohari2026, kytran2026, ky2026, mahdavifar2026, openai2026ba, openai2026bb, mathlib2026]

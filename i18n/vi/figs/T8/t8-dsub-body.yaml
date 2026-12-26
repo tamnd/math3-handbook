@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsub-body.py in Vietnamese.
+alt:
+  t8-dsub-body: "Ba hình con ứng với Q = 3, 8 và 20. Mỗi hình con cho thấy hình vuông từ -1 đến 1 theo các tọa độ x_1/Q và Q(căn 2 x_1 - x_2), ảnh của các điểm nguyên là các chấm, và một hình vuông nhỏ hơn viền nét đứt đi qua điểm đạt cực tiểu thứ nhất: (2, 3) ở mức 2/3, (5, 7) ở mức 5/8 và (12, 17) ở mức 3/5. Từ hình con này sang hình con khác, các chấm di chuyển còn hình vuông đứng yên."

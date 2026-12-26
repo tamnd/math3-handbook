@@ -36,7 +36,7 @@ The chain that starts with 23 also gives a bound for the Turán density. For $N 
 
 To find $\operatorname{ex}(m, \mathcal{H})$ we look at the edges that are *not* there. List all copies of $\mathcal{H}$ in the complete hypergraph on $m$ vertices. A hypergraph is $\mathcal{H}$-free exactly when its missing edges meet every copy. So $\operatorname{ex}(m, \mathcal{H}) = \binom{m}{k} - \tau$, where $\tau$ is the smallest number of $k$-sets that meet every copy. For $K_4^{(3)}$ and $m = 7$ there are 35 copies with 4 triples each, and $\tau = 12$.
 
-The search takes a copy that is not met, and tries to remove each of its edges. After it has tried an edge, it keeps this edge for the rest of the loop, so it looks at no set of missing edges two times. A lower bound cuts the search: if $j$ copies that are not met have no edge in common that may still be removed, then at least $j$ more edges must go.
+The search takes a copy that is not met, and tries to remove each of its edges. After it has tried an edge, it keeps this edge for the rest of the loop, so it looks at no set of missing edges two times. A lower bound cuts the search: if no two of $j$ copies that are not met share an edge that may still be removed, then at least $j$ more edges must go.
 
 ```go file=examples/D7/density/density.go region=search
 var search func(gone, kept uint64)

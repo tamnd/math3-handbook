@@ -56,7 +56,7 @@ So the torus minus a point and the Klein bottle minus a point have the same homo
 
 A contractible space has a deformation retraction onto some of its points, but perhaps not onto all of them.
 
-::: proposition prop:htpy-comb-no-retraction (The comb space and the point (0, 1))
+::: proposition prop:htpy-comb-no-retraction (The comb space and the point (0, 1)) {lean="none: this library has not stated it yet"}
 The comb space $P$ has no deformation retraction onto the point $(0, 1)$.
 :::
 
@@ -76,7 +76,7 @@ So the comb space is contractible and has a deformation retraction onto $(0, 0)$
 
 The theta graph $\Theta$ has two vertices $p$ and $q$ and three edges $a$, $b$, $c$ from $p$ to $q$. As a space it is the quotient of three copies of $I$ in which the three points $0$ go to $p$ and the three points $1$ go to $q$.
 
-::: proposition prop:htpy-theta (The theta graph and the figure eight)
+::: proposition prop:htpy-theta (The theta graph and the figure eight) {lean="none: this library has no graphs as spaces yet"}
 The theta graph and the figure eight have the same homotopy type.
 :::
 

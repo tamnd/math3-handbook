@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.36pt" height="155.13pt" viewBox="0 0 356.36 155.13">
 <!-- figure n9-pne-cone from figs/N9/n9-pne-cone.py, function cone; fig:pne-cone -->
-<metadata id="m3-figure">{"name": "n9-pne-cone", "source": "figs/N9/n9-pne-cone.py", "function": "cone", "labels": ["fig:pne-cone"], "sha256": "af3133f225b01c4097111a8399dc14a34a64999897761fd4ec28ad0d84af0643", "alt": "Two panels. Left: a shaded triangle with the base from -1 to 1 and the tip at (0, 1), with three horizontal slices and arrows that point outward through the two sloping sides. Right: two curves that start at 1. The energy in the slices falls to one half near t = 0.5 and to 0 at t = 1. The energy in the fixed interval stays near 1 longer and ends at one half."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pne-cone", "source": "figs/N9/n9-pne-cone.py", "function": "cone", "labels": ["fig:pne-cone"], "sha256": "d712443a817523d774b947383682e7dac3607e40494e6d41a22dd4996a0e50b2", "alt": "Two panels. Left: a shaded triangle with the base from -1 to 1 and the tip at (0, 1), with three horizontal slices and arrows that point outward through the two sloping sides. Right: two curves that start at 1. The energy in the slices falls to one half near t = 0.5 and is almost 0 from t = 0.8 on. The energy in the fixed interval stays near 1 longer and ends at one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

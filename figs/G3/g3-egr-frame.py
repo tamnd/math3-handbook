@@ -56,15 +56,15 @@ def frame(a, b):
     s.surface(grid(torus, -0.3, 4 * math.pi / 3 + 0.5, -math.pi, math.pi, 30, 16), color="light", edge="muted",
               width=0.03, k=(0.2, 0.75))
     s.curve([torus(u, V0) for u in np.linspace(-0.3, 4 * math.pi / 3 + 0.5, 60)], color="ink", width=1.0,
-            bias=0.08)
+            bias=0.22)
     for u in US:
         p = torus(u, V0)
         xu, xv = partials(torus, u, V0)
         n = unit_normal(torus, u, V0)
-        s.arrow(p, p + 0.5 * xu, color="series1", width=0.9, bias=0.2)
-        s.arrow(p, p + xv, color="series2", width=0.9, bias=0.2)
-        s.arrow(p, p + 0.9 * n, color="series3", width=0.9, bias=0.2)
-        s.dot(p, r=0.05, bias=0.25)
+        s.arrow(p, p + 0.5 * xu, color="series1", width=0.9, bias=0.3)
+        s.arrow(p, p + xv, color="series2", width=0.9, bias=0.3)
+        s.arrow(p, p + 0.9 * n, color="series3", width=0.9, bias=0.3)
+        s.dot(p, r=0.05, bias=0.35)
     s.draw()
     b.camera = None
     b.axes(-math.pi, math.pi, -3.2, 3.2, xlabel="v", ylabel="", xticks=[-math.pi, -math.pi / 2, V0, math.pi / 2],

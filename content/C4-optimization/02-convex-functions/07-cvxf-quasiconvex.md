@@ -10,6 +10,9 @@ Some problems are not convex but keep one of the properties that make convex pro
 A function $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is **quasiconvex** when all its sublevel sets $\{ x : f(x) \le \alpha \}$ are convex.
 :::
 
+::: lean def:cvxf-quasiconvex
+:::
+
 Every convex function is quasiconvex, by the remark after @def:cvxf-sublevel-set. The converse fails. On $\mathbb{R}$, a continuous function is quasiconvex exactly when it decreases up to some point and increases after it, or is monotone (@exr:cvxf-quasiconvex-line). So $\sqrt{\lvert x \rvert}$, $\log x$ on $x > 0$ and the step function $\lceil x \rceil$ are quasiconvex, and none of them is convex. @fig:cvxf-quasiconvex shows the first of them with an interval as its sublevel set.
 
 ::: figure fig:cvxf-quasiconvex {fig=c4-cvxf-quasiconvex width=0.95}
@@ -25,6 +28,9 @@ $$ f((1 - t) x + t y) \le \max \big( f(x), f(y) \big) . $$ {#eq:cvxf-quasiconvex
 Let the sublevel sets be convex, and put $\alpha = \max(f(x), f(y))$. Both $x$ and $y$ lie in the sublevel set at $\alpha$, so the point $(1 - t) x + t y$ lies in it. Conversely, if @eq:cvxf-quasiconvex holds and $f(x), f(y) \le \alpha$, then $f((1 - t) x + t y) \le \alpha$.
 :::
 
+::: lean prop:cvxf-quasiconvex-max
+:::
+
 A quasiconvex function can have local minimizers that are not global, as on a flat part of $\lceil x \rceil$, and points with $\nabla f(x) = 0$ that are not minimizers, as $x^3$ at $0$. So the first-order theory of @sec:cvxf-first-order does not carry over. For each $\alpha$ the question "is there an $x$ with $f(x) \le \alpha$?" is a convex feasibility problem. Bisection on $\alpha$ then finds $\min f$: if the set at level $\alpha$ is empty, the minimum is above $\alpha$, and otherwise it is at most $\alpha$.
 
 The linear-fractional function $f(x) = (a^{\mathsf T} x + b) / (c^{\mathsf T} x + d)$ on the half-space $c^{\mathsf T} x + d > 0$ is the main example. Its sublevel set at $\alpha$ is
@@ -36,6 +42,9 @@ the intersection of two half-spaces, so it is convex. The same holds for the sup
 ::: definition def:cvxf-log-concave (Log-concave function)
 A function $f \colon \mathbb{R}^n \to [0, \infty)$ is **log-concave** when $\log f$ is concave, with $\log 0 = -\infty$. Equivalently, for all $x, y$ and $0 \le t \le 1$,
 $$ f((1 - t) x + t y) \ge f(x)^{1 - t} f(y)^t . $$ {#eq:cvxf-log-concave}
+:::
+
+::: lean def:cvxf-log-concave
 :::
 
 So $f$ is log-concave when $-\log f$ is convex. Then $-\log f$ is quasiconvex, and the superlevel sets $\{ x : f(x) \ge \alpha \}$ of $f$ are convex. Examples:

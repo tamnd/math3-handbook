@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/solutions.md
-source_hash: "c875ce75"
+source_hash: "78ac39b9"
 translator: agent
 reviewed_by: ""
 ---

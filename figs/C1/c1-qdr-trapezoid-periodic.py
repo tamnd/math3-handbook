@@ -36,10 +36,10 @@ def y(v):
     return max(math.log10(v), -16) if v > 0 else -16
 
 
-ALT = ("A plot of the error against the number of panels n from 0 to 64, on a scale of powers of ten from 10^-16 "
-       "to 1. The accent dots for the full period fall steeply, reach the rounding level near 10^-15 at n = 16 and "
-       "stay there. The black dots for the interval [0, pi/2] fall slowly along a gentle curve, from 10^-2 to "
-       "about 10^-5.")
+ALT = ("A plot of the error against the number of panels n from 0 to 64, on a scale of powers of ten from 10^-16 to "
+       "1. The accent dots for the full period fall steeply, reach the rounding level near 10^-15 at n = 16 and stay "
+       "there. The black dots for the interval [0, pi/2] fall slowly along a gentle curve, from 5 times 10^-2 to "
+       "about 5 times 10^-5.")
 
 
 @figure("c1-qdr-trapezoid-periodic", size=(FULL, 2.2), aspect="auto", alt=ALT)

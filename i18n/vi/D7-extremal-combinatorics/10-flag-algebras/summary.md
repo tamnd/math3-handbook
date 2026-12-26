@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D7-extremal-combinatorics/10-flag-algebras/summary.md
-source_hash: "8c69c208"
+source_hash: "9715d75f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Quy tắc dây chuyền viết mật độ của một cờ nhỏ bằng các cờ lớn hơn (@lem:flga-chain). Mật độ của một tích là tích của các mật độ, sai khác một sai số cấp $\frac1n$ (@lem:flga-product).
 - Các cờ modulo quy tắc dây chuyền tạo thành một đại số $\mathcal{A}^\sigma$ có phần tử đơn vị $1_\sigma$ (@prop:flga-well-defined). Mọi dãy đồ thị có số đỉnh tiến tới vô cùng đều có một dãy con mà giới hạn là một đồng cấu dương (@prop:flga-limit-homomorphism).
 - Trung bình $[\![ \cdot ]\!]_\sigma$ là giá trị trung bình theo các đỉnh gốc ngẫu nhiên (@lem:flga-average). Trung bình của một bình phương lớn hơn hoặc bằng 0 trong mọi giới hạn (@thm:flga-cauchy-schwarz).
-- Một bình phương chứng minh được $\rho \le \frac12$ khi không có tam giác (@ex:flga-mantel) và $D_0 + D_3 \ge \frac14$ cho mọi đồ thị (@thm:flga-goodman).
+- Một bình phương chứng minh được $\rho \le \frac12$ khi không có tam giác (@ex:flga-mantel) và $D_0 + D_3 \ge \frac14$ cho mọi giới hạn của các đồ thị (@thm:flga-goodman).
 - Các ma trận nửa xác định dương $Q_j$ cho một cận trên: giá trị $v(L)$ lớn nhất, xét trên mọi $L$ có $m$ đỉnh (@thm:flga-certificate). Một chứng chỉ chặt thỏa mãn các phương trình tuyến tính xuất phát từ cách xây dựng tốt nhất (@prop:flga-sharp).
 - Một đồ thị không chứa tam giác có $n$ đỉnh có không quá $(n/5)^5$ ngũ giác (@thm:flga-pentagons). Bảy bình phương chứng minh dạng giới hạn (@lem:flga-pentagon-certificate), và các đồ thị thổi phồng cho kết quả với mọi $n$.
 - Mật độ tam giác nhỏ nhất ứng với một mật độ cạnh cho trước đạt được ở các đồ thị nhiều phần đầy đủ có một phần nhỏ (@prop:flga-unequal-parts). Cận dưới là định lý Razborov (@thm:flga-razborov), được phát biểu mà không chứng minh.

@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Coxeter và sơ đồ Dynkin"
 source: content/A9-lie-algebras/09-dynkin-classification/03-dynk-diagrams.md
-source_hash: "92dcc5e9"
+source_hash: "0620b988"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Phần tử $-2$ đứng ở vị trí $(i, j)$ khi mũi tên đi từ $i$ đế
 
 ## Sơ đồ liên thông
 
-::: proposition prop:dynk-connected (Sơ đồ liên thông và hệ nghiệm bất khả quy)
+::: proposition prop:dynk-connected (Sơ đồ liên thông và hệ nghiệm bất khả quy) {lean="none: thư viện này chỉ có việc sơ đồ của một hệ nghiệm bất khả quy là liên thông, chưa có chiều ngược lại và các thành phần"}
 Một hệ nghiệm là bất khả quy khi và chỉ khi sơ đồ Dynkin của một cơ sở nghiệm liên thông. Tổng quát, các thành phần liên thông của sơ đồ là các sơ đồ Dynkin của các phần bất khả quy của $\Phi$.
 :::
 
@@ -72,9 +72,6 @@ Một hệ nghiệm là bất khả quy khi và chỉ khi sơ đồ Dynkin của
 Sơ đồ không liên thông khi và chỉ khi $\Delta$ là hợp của hai tập con khác rỗng không có cạnh nào giữa chúng. Không có cạnh nghĩa là trực giao. Vậy khẳng định thứ nhất là @prop:rsys-irreducible-base.
 
 Với khẳng định thứ hai cho $\Phi$ là hợp trực giao của các phần bất khả quy $\Phi_1, \dots, \Phi_m$ của nó, và đặt $\Delta_k = \Delta \cap \Phi_k$. Một nghiệm $\beta \in \Phi_k$ là một tổ hợp của $\Delta$. Các không gian sinh của các phần trực giao với nhau, nên chỉ các phần tử của $\Delta_k$ xuất hiện. Vậy $\Delta_k$ là một cơ sở nghiệm của $\Phi_k$. Sơ đồ của nó liên thông theo khẳng định thứ nhất, và không có cạnh nào giữa $\Delta_k$ và $\Delta_l$ với $k \neq l$.
-:::
-
-::: lean prop:dynk-connected
 :::
 
 Vậy chỉ cần tìm các sơ đồ liên thông. Với một đại số Lie nửa đơn, các thành phần của sơ đồ thuộc về các iđêan đơn, theo @thm:rsys-simple-irreducible và @thm:kill-simple-ideals.

@@ -1,14 +1,14 @@
 ---
 title: "Các không gian xạ ảnh"
 source: content/G5-algebraic-topology/10-cup-products/05-cup-projective.md
-source_hash: "fe08b1f0"
+source_hash: "ec4a98c5"
 translator: agent
 reviewed_by: ""
 ---
 
 Mục này chứng tỏ rằng mỗi lớp của một không gian xạ ảnh là một lũy thừa của lớp có bậc thấp nhất.
 
-::: theorem thm:cup-projective (Các vành của các không gian xạ ảnh)
+::: theorem thm:cup-projective (Các vành của các không gian xạ ảnh) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $n \ge 1$.
 
 1. $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[\alpha] / (\alpha^{n+1})$, với $\alpha$ có bậc $1$.
@@ -29,7 +29,7 @@ Vậy theo quy nạp trên $n$, chỉ cần chứng minh điều sau. Cho $n \ge
 
 Với các cặp $(X, A)$ và $(Y, B)$, trong đó $A$ mở trong $X$ và $B$ mở trong $Y$, tích chéo tương đối của $a \in H^p(X, A; R)$ và $b \in H^q(Y, B; R)$ là $a \times b = p_1^* a \smile p_2^* b$. Nó nằm trong $H^{p+q}(X \times Y, A \times Y \cup X \times B; R)$, theo @eq:cup-relative.
 
-::: lemma lem:cup-local (Tích chéo địa phương)
+::: lemma lem:cup-local (Tích chéo địa phương) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $p, q \ge 1$, và cho $a$ và $b$ lần lượt sinh ra $H^p(\mathbb{R}^p, \mathbb{R}^p \setminus 0) \cong \mathbb{Z}$ và $H^q(\mathbb{R}^q, \mathbb{R}^q \setminus 0) \cong \mathbb{Z}$. Khi đó $a \times b$ sinh ra $H^{p+q}(\mathbb{R}^{p+q}, \mathbb{R}^{p+q} \setminus 0) \cong \mathbb{Z}$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="228.67pt" viewBox="0 0 377.1 228.67">
 <!-- figure c6-fftp-windows from figs/C6/c6-fftp-windows.py, function windows; fig:fftp-windows -->
-<metadata id="m3-figure">{"name": "c6-fftp-windows", "source": "figs/C6/c6-fftp-windows.py", "function": "windows", "labels": ["fig:fftp-windows"], "sha256": "746a1afa78b64c130fd02f57fafc1e2a78a4b6e3fe3896ee4942638878343357", "alt": "Four panels, one for each window: rectangular, Hann, Blackman and Kaiser. Each has a small picture of the window and a curve of its transform in decibels against the distance from the peak, 0 to 12 bins. The main lobe gets wider from panel to panel, and the side lobes get lower. Dashed lines are at minus 13, minus 31, minus 58 and minus 63 decibels."}</metadata>
+<metadata id="m3-figure">{"name": "c6-fftp-windows", "source": "figs/C6/c6-fftp-windows.py", "function": "windows", "labels": ["fig:fftp-windows"], "sha256": "b432f0787c9d0bdf24c9c25c91437652ab3694f3e20942456c952805ca0fae90", "alt": "Four panels, one for each window: rectangular, Hann, Blackman and Kaiser. Each has a small picture of the window and a curve of its transform in decibels against the distance from the peak, 0 to 12 bins. The main lobe gets wider from the first panel to the third and is nearly as wide in the fourth, and the side lobes get lower from panel to panel. Dashed lines are at minus 13, minus 31, minus 58 and minus 63 decibels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

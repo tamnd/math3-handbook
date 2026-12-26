@@ -66,12 +66,12 @@ def P(p):
     return (float(p[0]), float(p[1]))
 
 
-ALT = ("Two panels. (a) A tinted triangle with corners (0, 0), (1, 0) and (0, 1). Nested ellipses are centred at "
-       "the point (1, 0.8) outside the triangle, and one of them touches the slanted edge at x* = (0.36, 0.64). From "
-       "the corner (0, 0) a dashed arrow goes up to a point outside the triangle, and a short solid segment goes back "
-       "to the edge. (b) An enlarged view near the edge: three pairs of a dashed arrow, which leaves the edge, and a "
-       "solid segment at right angles to the edge, which comes back to it; each pair is shorter, and the points on "
-       "the edge close in on x*.")
+ALT = ("Two panels. (a) A tinted triangle with corners (0, 0), (1, 0) and (0, 1). Nested ellipses are centred at the "
+       "point (1, 0.8) outside the triangle, and one of them touches the slanted edge at x* = (0.36, 0.64). From the "
+       "corner (0, 0) a dashed arrow goes up to a point outside the triangle, and a short solid segment goes back to "
+       "the edge. (b) An enlarged view near the edge: three pairs of a dashed arrow, which leaves the edge, and a "
+       "solid segment at right angles to the edge, which comes back to it; the points on the edge move by a shorter "
+       "step each time and close in on x*.")
 
 
 def scene(c, zoom):

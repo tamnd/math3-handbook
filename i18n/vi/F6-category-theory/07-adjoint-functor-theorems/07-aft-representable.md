@@ -1,14 +1,14 @@
 ---
 title: Hàm tử biểu diễn được
 source: content/F6-category-theory/07-adjoint-functor-theorems/07-aft-representable.md
-source_hash: "3fc13d47"
+source_hash: "91e20ddd"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hàm tử $H \colon \mathcal{C} \to \mathsf{Set}$ là biểu diễn được khi $H \cong \mathcal{C}(A, -)$ với một vật $A$ nào đó (@def:yon-representable). Chương 4 đã chỉ ra rằng điều này xảy ra khi và chỉ khi phạm trù các phần tử $\operatorname{el}(H)$ có một vật đầu (@thm:yon-elements). Cùng với @thm:aft-initial, điều này cho một tiêu chuẩn biểu diễn được có cùng dạng với @thm:aft-general.
 
-::: theorem thm:aft-representable (Định lý biểu diễn được)
+::: theorem thm:aft-representable (Định lý biểu diễn được) {lean="none: thư viện này chỉ có một chiều, chưa có chiều ngược lại cho ra hàm tử biểu diễn được"}
 Cho $\mathcal{C}$ là một phạm trù đầy đủ, và cho $H \colon \mathcal{C} \to \mathsf{Set}$ là một hàm tử. Khi đó $H$ biểu diễn được khi và chỉ khi $H$ bảo toàn giới hạn và có một tập các cặp $(A_i, x_i)$, $i \in I$, với $x_i \in H(A_i)$, có tính chất sau. Với mỗi vật $Y$ và mỗi $y \in H(Y)$, có $i \in I$ và $h \colon A_i \to Y$ sao cho $H(h)(x_i) = y$.
 :::
 
@@ -16,9 +16,6 @@ Cho $\mathcal{C}$ là một phạm trù đầy đủ, và cho $H \colon \mathcal
 Nếu $H \cong \mathcal{C}(A, -)$, thì $H$ bảo toàn giới hạn theo @thm:lim-hom-preserves. Một phần tử phổ dụng $x \in H(A)$ cho tập $\{(A, x)\}$, có tính chất cần có theo @def:yon-universal-element.
 
 Ngược lại, đặt $\mathbf{1} = \{\ast\}$. Một phần tử $y \in H(Y)$ là một ánh xạ $\mathbf{1} \to H(Y)$, nên $\operatorname{el}(H)$ là phạm trù dấu phẩy $(\mathbf{1} \downarrow H)$. Vì $H$ bảo toàn giới hạn, phạm trù này đầy đủ, theo @lem:aft-comma-complete. Các cặp $(A_i, x_i)$ tạo thành một tập đầu yếu của nó. Theo @thm:aft-initial, $\operatorname{el}(H)$ có một vật đầu, và theo @thm:yon-elements đây là một phần tử phổ dụng của $H$. Vậy $H$ biểu diễn được.
-:::
-
-::: lean thm:aft-representable
 :::
 
 Định lý dùng tập nghiệm tại một vật duy nhất $\mathbf{1}$, trong khi @thm:aft-general cần một tập nghiệm tại mỗi tập $X$. Sau đây là bốn ví dụ. Trong ba ví dụ đầu, vật biểu diễn có thể dựng bằng tay, nhưng định lý chứng minh rằng nó tồn tại mà không cần cách dựng. Hàm tử thứ tư không biểu diễn được.

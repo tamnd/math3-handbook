@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.55pt" height="230.64pt" viewBox="0 0 233.55 230.64">
 <!-- figure n10-apm-opening from figs/N10/n10-apm-opening.py, function opening; fig:apm-opening -->
-<metadata id="m3-figure">{"name": "n10-apm-opening", "source": "figs/N10/n10-apm-opening.py", "function": "opening", "labels": ["fig:apm-opening"], "sha256": "91e10a84ef496e7a97203695152ce4dc7be117b55a46b72d5a049c49fe7178df", "alt": "The square [0, 2 pi] by [0, 2 pi] with dark grey curves: closed loops around (pi, 0) and (pi, 2 pi), chains of small islands, and a few wavy lines across; a light grey zone of scattered cells fills the space between them. An accent wavy line crosses the square from left to right near r = 3.9, dipping near theta = pi: an orbit that lies close to the invariant circle with the golden rotation number."}</metadata>
+<metadata id="m3-figure">{"name": "n10-apm-opening", "source": "figs/N10/n10-apm-opening.py", "function": "opening", "labels": ["fig:apm-opening"], "sha256": "61e5174837efb8c1c9c343299439fbd01564499e8894c12d42b10d313b2c4f14", "alt": "The square [0, 2 pi] by [0, 2 pi] with dark grey curves: closed loops around (pi, 0) and (pi, 2 pi), chains of small islands, and a few wavy lines across; a light grey zone of scattered cells fills the space between them. An accent wavy line crosses the square from left to right near r = 3.9, lowest near theta = 1.8 and highest near theta = 5: an orbit that lies close to the invariant circle with the golden rotation number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

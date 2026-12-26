@@ -1,7 +1,7 @@
 ---
 title: "Các ô đối ngẫu"
 source: content/G5-algebraic-topology/11-poincare-duality/01-pdual-examples.md
-source_hash: "15da6e66"
+source_hash: "074f8a28"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này chứng minh đối ngẫu cho các mặt được tam giác phân b�
 
 Cho $\mathcal{K}$ là một phức đơn hình hữu hạn (@def:shom-simplicial-complex) có đa diện là một mặt đóng $M$. Ta giả sử rằng mỗi cạnh nằm trong đúng hai tam giác, và các tam giác tại mỗi đỉnh $v$ tạo thành một chu trình, trong đó hai tam giác kề nhau có chung một cạnh tại $v$. Mọi phép tam giác phân của các Chương 5 và 6 đều có hai tính chất này. Ký hiệu $b(s)$ là trọng tâm của một đơn hình $s$. Phép chia trọng tâm của $\mathcal{K}$ (@def:exc-subdivision) có các đơn hình $[b(s_0), \ldots, b(s_m)]$ với $s_0 \subsetneq s_1 \subsetneq \cdots \subsetneq s_m$.
 
-::: definition def:pdual-dual-cells (Các ô đối ngẫu)
+::: definition def:pdual-dual-cells (Các ô đối ngẫu) {lean="none: định nghĩa dùng phép chia trọng tâm của một phức đơn hình, mà Mathlib không có"}
 Ô đối ngẫu $s^\vee$ của một đơn hình $s$ của $\mathcal{K}$ là hợp của các đơn hình $[b(s_0), \ldots, b(s_m)]$ của phép chia trọng tâm với $s_0 = s$. Các ô $s^\vee$ tạo thành **phân tích ô đối ngẫu** của $M$.
 :::
 
@@ -24,7 +24,7 @@ Trên một mặt có ba trường hợp.
 
 Vậy một đỉnh có $d$ cạnh cho một đa giác có $d$ cạnh. Trên mặt xuyến của @fig:pdual-opening, mỗi đỉnh có $6$ cạnh, và các ô đối ngẫu của các đỉnh là các lục giác.
 
-::: proposition prop:pdual-dual-surface (Đối ngẫu cho một mặt được tam giác phân)
+::: proposition prop:pdual-dual-surface (Đối ngẫu cho một mặt được tam giác phân) {lean="none: phát biểu dùng các ô đối ngẫu, mà thư viện này chưa định nghĩa"}
 Cho $\mathcal{K}$ tam giác phân một mặt đóng $M$ như trên, với $V$ đỉnh, $E$ cạnh và $F$ tam giác.
 
 1. Các ô đối ngẫu là các ô của một cấu trúc CW trên $M$ với $F$ ô số chiều $0$, $E$ ô số chiều $1$ và $V$ ô số chiều $2$.

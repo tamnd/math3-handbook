@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/T3-analytic-number-theory/04-characters-l-functions/notes.md
-source_hash: "c92f8fe3"
+source_hash: "db77a3eb"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Dirichlet đưa ra các đặc trưng modulo $q$ và các hàm $L(s, \chi)$ trong công trình năm 1837 về các số nguyên tố trong cấp số cộng [@dirichlet1837]. Ông dùng chúng với $s > 1$ thực. Các tổng $g(\chi_p)$ có từ trước đó: Gauss đã có bình phương của tổng này trong Disquisitiones [@gauss1801], và ông công bố chứng minh về dấu vào năm 1811 [@gauss1811]. Chứng minh của @thm:anch-quadratic-gauss dựa theo một phương pháp của Dirichlet, với một chuỗi Fourier thay cho các đa thức của Gauss [@davenport2000, Chương 2].
+Dirichlet đưa ra các đặc trưng modulo $q$ và các hàm $L(s, \chi)$ trong công trình năm 1837 về các số nguyên tố trong cấp số cộng [@dirichlet1837]. Ông dùng chúng với $s > 1$ thực. Các tổng $g(\chi_{p^*})$ có từ trước đó: Gauss đã có bình phương của tổng này trong Disquisitiones [@gauss1801], và ông công bố chứng minh về dấu vào năm 1811 [@gauss1811]. Chứng minh của @thm:anch-quadratic-gauss dựa theo một phương pháp của Dirichlet, với một chuỗi Fourier thay cho các đa thức của Gauss [@davenport2000, Chương 2].
 
 Năm 1882, Hurwitz thác triển $L(s, \chi)$ với các đặc trưng thực và chứng minh phương trình hàm, bằng những hàm mà ngày nay mang tên ông [@hurwitz1882]. Pólya chứng minh bất đẳng thức cho các đặc trưng nguyên thủy và $q$ lớn vào năm 1918 [@polya1918]. Vinogradov tìm ra nó một cách độc lập trong cùng năm đó. Chứng minh sơ cấp của Schur, in ngay sau bài báo của Pólya, cho hằng số $1$ với mọi đặc trưng nguyên thủy [@schur1918] (@exr:anch-schur). Năm 1936, Davenport và Heilbronn chứng tỏ rằng một phương trình hàm mà không có tích Euler thì không ngăn được các không điểm xuất hiện trong miền $\sigma > 1$ [@davenportheilbronn1936]. @exr:anch-off-line có một hàm loại này.
 

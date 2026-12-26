@@ -31,7 +31,7 @@ No level larger than $\frac12$ is proved. But there are results with moduli beyo
 Exponents $\theta$ of $Q = x^\theta$. Up to $\frac12$: the Bombieri-Vinogradov theorem. Up to $\frac12 + \frac{1}{584}$: smooth moduli and the classes that Zhang needs. Up to $\frac47$: one fixed class and special weights. Up to 1: the conjecture of Elliott and Halberstam. The lower line enlarges the part near $\frac12$.
 :::
 
-Bombieri, Friedlander and Iwaniec fix one integer $a \ne 0$. They study sums of $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$ over $q \le Q$ with $\gcd(a, q) = 1$, where the weights $\lambda(q)$ have special forms. For weights that factor well they reach $Q = x^{4/7 - \varepsilon}$. For the constant weight $\lambda(q) = 1$ the errors may cancel, and they reach $Q = x (\log x)^{-B}$ with $B$ depending on $A$. This gives a second main term in the problem of Titchmarsh and an error smaller than $x$ by any power of $\log x$ [@bfi1986].
+Bombieri, Friedlander and Iwaniec fix one integer $a \ne 0$. They study sums of $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$ over $q \le Q$ with $\gcd(a, q) = 1$, where the weights $\lambda(q)$ have special forms. For weights that factor well they reach $Q = x^{4/7 - \varepsilon}$. For the constant weight $\lambda(q) = 1$ the errors may cancel, and they reach $Q = x (\log x)^{-B}$ with $B$ depending on $A$. This gives a second main term in the problem of Titchmarsh and an error smaller than $x$ by a factor of any power of $\log x$ [@bfi1986].
 
 ## Small gaps between primes
 

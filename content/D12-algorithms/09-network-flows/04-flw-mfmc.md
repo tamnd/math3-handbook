@@ -8,7 +8,7 @@ When the Ford-Fulkerson method stops, the residual network has no path from $s$ 
 
 A maximum flow exists for any real capacities. The flows form a closed and bounded set in the space $\mathbb{R}^{n^2}$ of functions on pairs, since the conditions of @def:flw-flow are finitely many inequalities and equations. The value $|f|$ is a continuous function on this set, so it reaches its largest value. The **max-flow min-cut theorem** says that this value is the least capacity of a cut.
 
-::: theorem thm:flw-max-flow-min-cut (Max-flow min-cut)
+::: theorem thm:flw-max-flow-min-cut (Max-flow min-cut) {lean="none: this library has only some of the implications, not that a maximum flow has a cut of the same value"}
 For a flow $f$ in a network $N$, the following three conditions are equivalent.
 
 1. $f$ is a maximum flow.
@@ -28,9 +28,6 @@ Both terms in the sum are at least 0, so both are 0: $f(u, v) = c(u, v)$ and $f(
 3 implies 1. This is @prop:flw-weak-duality.
 
 For the last claim, take a maximum flow $f$. By 1 and 3 some cut has the capacity $|f|$, and by @prop:flw-weak-duality no cut has less.
-:::
-
-::: lean thm:flw-max-flow-min-cut
 :::
 
 The proof of "2 implies 3" is an algorithm. Once a flow has no augmenting path, one search in $N_f$ gives a minimum cut.

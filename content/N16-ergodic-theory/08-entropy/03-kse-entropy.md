@@ -63,5 +63,5 @@ The converse holds for two-sided Bernoulli shifts with finitely many symbols. Th
 ::: check chk:kse-entropy
 1. What is the entropy of the identity map?
 2. For a system, $H(\xi_0^{0}) = 1$ and $H(\xi_0^{1}) = 1.4$ bits. What are the best upper bounds for $h_\mu(T, \xi)$ from $a_1$, from $a_2$, and from $b_1$?
-3. Let $\xi$ and all its images $T^{-j}\xi$ be independent. What is $h_\mu(T, \xi)$?
+3. Let $\xi$ and all its preimages $T^{-j}\xi$ be independent. What is $h_\mu(T, \xi)$?
 :::

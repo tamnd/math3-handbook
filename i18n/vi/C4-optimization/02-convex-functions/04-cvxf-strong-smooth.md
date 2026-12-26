@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và tính L-trơn"
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "ce1e6679"
+source_hash: "69314523"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Trong mục này $f \colon \mathbb{R}^n \to \mathbb{R}$ khả vi.
 Cho $\mu > 0$. Hàm $f$ là **lồi mạnh** với môđun $\mu$ khi $f(x) - \frac{\mu}{2} \lVert x \rVert^2$ lồi.
 :::
 
+::: lean def:cvxf-strongly-convex
+:::
+
 ::: definition def:cvxf-l-smooth (Hàm L-trơn)
 Cho $L > 0$. Hàm $f$ là **L-trơn** khi gradient của nó là một [[lipschitz-map|ánh xạ Lipschitz]] với hằng số $L$: $\lVert \nabla f(x) - \nabla f(y) \rVert \le L \lVert x - y \rVert$ với mọi $x, y$.
+:::
+
+::: lean def:cvxf-l-smooth
 :::
 
 Một hàm lồi mạnh thì lồi ngặt. Bản thân hàm $\frac{\mu}{2} \lVert x \rVert^2$ lồi mạnh với môđun $\mu$, và nó $\mu$-trơn, vì gradient của nó là $\mu x$. Hàm $e^x$ trên $\mathbb{R}$ lồi ngặt nhưng không lồi mạnh, vì $e^x - \frac{\mu}{2} x^2$ có đạo hàm cấp hai $e^x - \mu < 0$ với $x < \log \mu$. Nó cũng không L-trơn, vì $e^x$ tăng nhanh hơn mọi hàm tuyến tính.
@@ -33,6 +39,9 @@ $$ f(y) - \frac{\mu}{2} \lVert y \rVert^2 \ge f(x) - \frac{\mu}{2} \lVert x \rVe
 Vì $\lVert y \rVert^2 - \lVert x \rVert^2 - 2 \langle x, y - x \rangle = \lVert y - x \rVert^2$, đây là @eq:cvxf-strong-lower.
 :::
 
+::: lean prop:cvxf-strong-quadratic-bound
+:::
+
 ::: theorem thm:cvxf-descent-lemma (Bổ đề giảm)
 Cho $f$ L-trơn. Khi đó với mọi $x, y$
 $$ f(y) \le f(x) + \langle \nabla f(x), y - x \rangle + \frac{L}{2} \lVert y - x \rVert^2 . $$ {#eq:cvxf-descent}
@@ -42,6 +51,9 @@ $$ f(y) \le f(x) + \langle \nabla f(x), y - x \rangle + \frac{L}{2} \lVert y - x
 Đặt $\varphi(t) = f(x + t(y - x))$, khi đó $\varphi'(t) = \langle \nabla f(x + t(y - x)), y - x \rangle$. Theo định lý cơ bản của giải tích,
 $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(x + t(y - x)) - \nabla f(x), y - x \rangle \, dt . $$
 Theo bất đẳng thức Cauchy-Schwarz và điều kiện Lipschitz, hàm dưới dấu tích phân không vượt quá $L t \lVert y - x \rVert^2$, và $\int_0^1 L t \, dt = \frac{L}{2}$.
+:::
+
+::: lean thm:cvxf-descent-lemma
 :::
 
 **Bổ đề giảm** không cần tính lồi. @fig:cvxf-strong-smooth vẽ hai cận cùng nhau. Tại mỗi điểm $x$, đồ thị của một hàm $\mu$-lồi mạnh và L-trơn nằm giữa hai parabol tiếp xúc với nó tại $x$, với các độ cong $\mu$ và $L$.

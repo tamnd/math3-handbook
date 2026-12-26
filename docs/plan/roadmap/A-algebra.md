@@ -6,7 +6,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 
 | Code | Title | Level | Year | Prerequisites | Pages |
 | --- | --- | --- | --- | --- | --- |
-| A1 | Linear Algebra | undergraduate | 1 | S24 | 500 |
+| A1 | Linear Algebra | undergraduate | 1 | S24 | 560 |
 | A2 | Advanced Linear Algebra | undergraduate | 1 | A1, N1 | 450 |
 | A3 | Groups | undergraduate | 2 | F1, A1 | 400 |
 | A4 | Rings | undergraduate | 2 | A2, A3 | 400 |
@@ -16,7 +16,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 | A8 | Representations of Finite Groups | undergraduate | 3 | A6 | 350 |
 | A9 | Lie Algebras | undergraduate | 4 | A6 | 450 |
 | A10 | Homological Algebra | graduate | | A6, F6 | 450 |
-| A11 | Algebraic Groups | graduate | | A9, A10, G7 | 450 |
+| A11 | Algebraic Groups | graduate | | A9, A10, G7, F14 | 450 |
 | A12 | Geometric Representation Theory | research | | A11, G14 | 450 |
 | A13 | Algebraic K-Theory | graduate | | A7, G10 | 450 |
 | A14 | Lattices and Universal Algebra | graduate | | A4, F2, G1 | 400 |
@@ -40,7 +40,7 @@ Shelf A holds linear algebra, groups, rings, fields, modules, Lie algebras, repr
 | A32 | Derived Categories | research | | G14 | 400 |
 | A33 | Trace Methods | research | | A13, X1 | 400 |
 
-Totals: 33 volumes, 13,650 pages; by level: undergraduate 9 volumes, 3,800 pages (year 1: 2 volumes, 950 pages; year 2: 2 volumes, 800 pages; year 3: 3 volumes, 1,150 pages; year 4: 2 volumes, 900 pages); graduate 11 volumes, 4,600 pages; research 13 volumes, 5,250 pages.
+Totals: 33 volumes, 13,710 pages; by level: undergraduate 9 volumes, 3,860 pages (year 1: 2 volumes, 1,010 pages; year 2: 2 volumes, 800 pages; year 3: 3 volumes, 1,150 pages; year 4: 2 volumes, 900 pages); graduate 11 volumes, 4,600 pages; research 13 volumes, 5,250 pages.
 
 ## Undergraduate
 
@@ -53,7 +53,7 @@ slug: linear-algebra
 level: undergraduate
 year: 1
 prereqs: [S24]
-pages: 500
+pages: 560
 msc: [15A]
 status: released
 ```
@@ -199,7 +199,7 @@ year: 4
 prereqs: [A5, A6]
 pages: 450
 msc: [13A, 13B, 13C, 13E, 13H, 13P]
-status: writing
+status: released
 ```
 
 **Why read it.** Commutative algebra is the algebra of algebraic geometry and of algebraic number theory. Here you learn what the dimension of a ring is, why a system of polynomial equations without common zero generates the unit ideal, and how to compute with ideals by Gröbner bases.
@@ -247,7 +247,7 @@ year: 4
 prereqs: [A6]
 pages: 450
 msc: [17B]
-status: writing
+status: released
 ```
 
 **Why read it.** Lie algebras are the linear shadows of continuous symmetry groups. The simple ones over the complex numbers fall into four infinite families and five exceptions, read off from small diagrams. This classification, and the highest weight theory that comes with it, is used in physics, geometry and number theory.
@@ -272,7 +272,7 @@ level: graduate
 prereqs: [A6, F6]
 pages: 450
 msc: [18G, 20J, 13D, 18E]
-status: writing
+status: released
 ```
 
 **Why read it.** Homology measures how far an exact construction fails to stay exact. The same machine computes the cohomology of a group, the obstructions to extending a module, and the invariants of a space. After this volume you can read the homological parts of algebraic geometry, topology and number theory.
@@ -294,7 +294,7 @@ code: A11
 title: Algebraic Groups
 slug: algebraic-groups
 level: graduate
-prereqs: [A9, A10, G7]
+prereqs: [A9, A10, G7, F14]
 pages: 450
 msc: [20G, 14L]
 status: planned
@@ -883,7 +883,7 @@ Weak spots. Class 17 beyond Lie algebras (Jordan, alternative and other nonassoc
 
 ## Changes from the first roadmap
 
-1. **Fixed first-year volumes.** A1 now has 500 pages (was 450) and ends with the spectral theorem and the singular value decomposition, as in the finished pilot plan 04_pilot_linear_algebra.md. A2 keeps 450 pages and now takes `[A1, F1, N1]`: it uses the proofs of F1 and the sequences of N1. The general theory of modules over a principal ideal domain stays in A4; A2 treats only modules over $F[x]$.
+1. **Fixed first-year volumes.** A1 got 500 pages (was 450; 560 since 2026-12-25, point 11) and ends with the spectral theorem and the singular value decomposition, as in the finished pilot plan 04_pilot_linear_algebra.md. A2 keeps 450 pages and now takes `[A1, F1, N1]`: it uses the proofs of F1 and the sequences of N1. The general theory of modules over a principal ideal domain stays in A4; A2 treats only modules over $F[x]$.
 2. **Re-levelled to undergraduate.** A3 and A4 (old level 2) are year 2. A5 (old level 2) is year 3, because it needs A4, a year 2 volume. A6 and A8 (old level 3) are year 3. A7 and A9 (old level 3) are year 4: A7 needs A5 and A6, and A9 is taught after modules, as at strong universities.
 3. **Re-levelled to graduate.** A10 and A11 (old level 4) are graduate. A13 Algebraic K-Theory moves from level 5 to graduate, with 450 pages (was 400): it now ends at Quillen's computation for finite fields, which is graduate material. The norm residue theorem becomes a statement in chapter 11 (its proof is on X9), and the trace methods of old chapter 11 move to the new research volume A33.
 4. **A12 kept at research.** Its old chapter 10 (quantum groups and canonical bases) moves to the new A31. In its place come Soergel bimodules and modular representation theory, the two fronts of the field since 2014.
@@ -892,3 +892,6 @@ Weak spots. Class 17 beyond Lie algebras (Jordan, alternative and other nonassoc
 7. **Choices of field.** Tensor categories are not on this shelf: shelf F has a research volume on them, so A31 treats quantum groups as algebra and recalls the tensor categories. Algebraic cycles and motivic cohomology stay on X9 (Motives). Geometric group theory at graduate level stays on G17; A25 starts where G17 ends. Additive combinatorics stays on D8, which A24 takes as a prerequisite. Combinatorial order (posets, Dilworth, Sperner) stays on shelf D; A14 covers the algebraic side of class 06.
 8. **No merge, split or drop.** Every code of the first roadmap (A1 to A13) is kept with its title.
 9. **Edges that break the old Rule G1** (shelf order F, A, N, G, T, D, P, C, X at the same level). This file checks levels and acyclicity instead. These edges go from A to a later shelf at the same level: A2 needs N1 (both undergraduate year 1); A13 needs G10 (both graduate, since A13 moves down from research); A21 needs T5 (both graduate); A26 needs G19, A27 needs T14 and A33 needs X1 (all research).
+10. **A new prerequisite (2026-12-24).** A11 takes F14 Monoidal Categories. F14 is the home of `hopf-algebra` and `affine-group-scheme`, which Chapter 1 of A11 needs, and it proves the reconstruction of an affine group scheme from its representations. The edge puts A8 and F14, 750 pages, before A11. A31 has F14 through A11 and does not list it.
+11. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: A1 560 (was 500).
+12. **A redundant prerequisite that stays.** A6 keeps A2 on purpose, although A4 implies it, because the book and its plan name A2 as a direct prerequisite.

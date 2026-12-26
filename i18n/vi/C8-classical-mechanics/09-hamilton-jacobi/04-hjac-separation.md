@@ -1,7 +1,7 @@
 ---
 title: "Tách biến"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/04-hjac-separation.md
-source_hash: "7d904c42"
+source_hash: "f2c708c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Theo định lý cơ bản của giải tích $\partial S/\partial q^j = w_j$, v
 *Trường hợp 2.* Các hàm $w_j$ tồn tại theo cùng định lý đó. Tổng của các phương trình @eq:hjac-quotient là $A_1 + A_2 = E(B_1 + B_2)$, nên $H = E$. Với $a_j = \partial A_j/\partial p_j$ các hàng của ma trận là $(B_1/a_1, 1/a_1)$ và $(B_2/a_2, -1/a_2)$. Định thức của nó là $-(B_1 + B_2)/(a_1a_2) \ne 0$.
 :::
 
+::: lean prop:hjac-separation
+:::
+
 Một tọa độ $q^j$ không xuất hiện trong $H$ tách ra ngay: $w_j = P_j$ là hằng số. Mệnh đề này cho các điều kiện đủ, không phải một phép thử. Hạt tự do trong $\mathbb{R}^n$ và một tổng các dao động tử tách biến được trong tọa độ Descartes.
 
 ## Trường xuyên tâm
@@ -58,6 +61,9 @@ Ta muốn bắt đầu tích phân của $w_r$ tại một điểm quay lại. �
 ::: lemma lem:hjac-turning (Bắt đầu tại một điểm quay lại)
 Cho $g(r, P)$ là trơn và cho $\rho(P)$ là trơn với $g(\rho(P), P) = 0$ và $\partial g/\partial r > 0$ tại $r = \rho(P)$. Cho $g > 0$ với $\rho(P) < r < R$. Khi đó $F(r, P) = \int_{\rho(P)}^r\sqrt{g(s, P)}\,ds$ là trơn với $\rho(P) < r < R$, và
 $$ \frac{\partial F}{\partial P_j} = \int_{\rho(P)}^r\frac{\partial g/\partial P_j}{2\sqrt g}\,ds . $$ {#eq:hjac-turning}
+:::
+
+::: lean lem:hjac-turning
 :::
 
 Bạn chứng minh điều này trong @exr:hjac-turning. Tại một điểm quay lại trên, điều tương tự đúng, với các dấu được đổi. Gần $r = \rho$ hàm $F$ có dáng điệu như $(r - \rho)^{3/2}$. Chuyển động quay lại ở đó và đi tiếp với $-w_r$.

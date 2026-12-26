@@ -1,7 +1,7 @@
 ---
 title: "Số Lefschetz"
 source: content/G5-algebraic-topology/12-lefschetz/02-lef-number.md
-source_hash: "17504690"
+source_hash: "4f2d579b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ L(f) = \sum_{k \ge 0} (-1)^k \operatorname{tr} \big( f_* \colon H_k(X; \mathb
 
 Đặt $F_k = H_k(X) / T_k$ với nhóm con xoắn $T_k$; đây là một nhóm tự do hạng $b_k$. Ánh xạ $f_*$ gửi $T_k$ vào $T_k$, nên nó cảm sinh một ánh xạ của $F_k$, với một ma trận nguyên trong một cơ sở của $F_k$. Cơ sở đó cũng là một cơ sở của $H_k(X) \otimes \mathbb{Q}$, nơi $f_*$ có cùng ma trận. Vậy $L(f)$ là tổng đan dấu của các vết của $f_*$ trên các phần tự do của $H_k(X)$, và nó là một số nguyên.
 
-::: proposition prop:lef-homotopy-invariance (Các quy tắc cho số Lefschetz)
+::: proposition prop:lef-homotopy-invariance (Các quy tắc cho số Lefschetz) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ và $Y$ như trong @def:lef-number.
 
 1. Nếu $f \simeq g \colon X \to X$ thì $L(f) = L(g)$.
@@ -40,7 +40,7 @@ Với chai Klein $K$, ta có $H_1(K; \mathbb{Q}) \cong \mathbb{Q}$ và $H_2(K; \
 
 Định nghĩa dùng đồng điều. Các nhóm xích thường dễ dùng hơn, vì một ánh xạ tác động lên chúng bằng các ma trận tường minh. Bổ đề sau là đại số tuyến tính.
 
-::: lemma lem:lef-chain-trace (Vết trên một phức xích)
+::: lemma lem:lef-chain-trace (Vết trên một phức xích) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $C$ là một phức xích các không gian vectơ trên $\mathbb{Q}$, với $\dim C_k < \infty$ với mọi $k$ và $C_k = 0$ khi $k < 0$ và khi $k > N$. Cho $\varphi \colon C \to C$ là một ánh xạ xích, và $\varphi_*$ là ánh xạ cảm sinh trên $H_k(C)$. Khi đó
 $$ \sum_{k=0}^{N} (-1)^k \operatorname{tr} \varphi_k = \sum_{k=0}^{N} (-1)^k \operatorname{tr} \varphi_* |_{H_k(C)} . $$ {#eq:lef-chain-trace}
 :::
@@ -53,7 +53,7 @@ trong đó $\bar{\varphi}_k$ là ánh xạ cảm sinh trên $C_k / Z_k$. Biên $
 
 Cho $X$ là một phức CW hữu hạn và $f \colon X \to X$ là một ánh xạ tế bào. Theo @def:cell-cellular-map, $f$ cảm sinh một ánh xạ xích $f_k$ của phức xích tế bào $C^{\mathrm{CW}}(X)$, và các ánh xạ của nó trên đồng điều là $f_*$ qua đẳng cấu của @thm:cell-cellular-singular. Chọn một định hướng cho mỗi ô, sao cho $C^{\mathrm{CW}}_k(X) = \mathbb{Z}^{c_k}$ và $f_k$ là một ma trận nguyên.
 
-::: theorem thm:lef-hopf-trace (Công thức vết Hopf)
+::: theorem thm:lef-hopf-trace (Công thức vết Hopf) {lean="none: phát biểu dùng phức xích tế bào, mà thư viện này chưa định nghĩa"}
 Cho $X$ là một phức CW hữu hạn có số chiều $N$, và cho $f \colon X \to X$ là một ánh xạ tế bào. Khi đó
 $$ L(f) = \sum_{k=0}^{N} (-1)^k \operatorname{tr} \big( f_k \colon C^{\mathrm{CW}}_k(X) \to C^{\mathrm{CW}}_k(X) \big) . $$ {#eq:lef-hopf-trace}
 :::

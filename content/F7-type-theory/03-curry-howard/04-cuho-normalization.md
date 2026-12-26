@@ -163,12 +163,9 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 
 ## Normalization
 
-::: theorem thm:cuho-normalization (Normalization of proofs)
+::: theorem thm:cuho-normalization (Normalization of proofs) {lean="none: this library has only part 1 on strong normalization without the disjunction, not a normal form for every proof term"}
 1. In the fragment without $\vee$, every proof term is strongly normalizing: there is no infinite sequence of steps from it.
 2. Every proof term has a normal form: some sequence of steps from it ends in a normal term [@prawitz1965].
-:::
-
-::: lean thm:cuho-normalization
 :::
 
 We prove part 1 and take part 2 from Prawitz.

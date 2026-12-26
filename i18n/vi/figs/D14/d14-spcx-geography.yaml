@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-spcx-geography.py in Vietnamese.
+alt:
+  d14-spcx-geography: "Một đồ thị có hướng đi từ trái sang phải. Ba hình thoi xếp thành một hàng ứng với z, x và y. Mỗi hình thoi có đỉnh a ở bên trái, đỉnh t ở trên, đỉnh f ở dưới và đỉnh b ở bên phải. Sau đó là đỉnh c với các mũi tên tới hai đỉnh của các mệnh đề tuyển, một đỉnh ở trên và một đỉnh ở dưới. Đỉnh ở trên có các mũi tên tới các literal x và y, đỉnh ở dưới có các mũi tên tới phủ định của x và phủ định của y. Các mũi tên cong dẫn từ x và y trở về các đỉnh t của x và của y, và từ phủ định của x và phủ định của y trở về các đỉnh f. Một đường đi đậm qua t của z, t của x, f của y, c, mệnh đề tuyển ở trên và literal x."

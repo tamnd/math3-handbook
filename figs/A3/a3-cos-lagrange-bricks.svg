@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.77pt" height="139.31pt" viewBox="0 0 367.77 139.31">
 <!-- figure a3-cos-lagrange-bricks from figs/A3/a3-cos-lagrange-bricks.py, function bricks; fig:cos-lagrange-bricks -->
-<metadata id="m3-figure">{"name": "a3-cos-lagrange-bricks", "source": "figs/A3/a3-cos-lagrange-bricks.py", "function": "bricks", "labels": ["fig:cos-lagrange-bricks"], "sha256": "0e9ced2b8cc5009f4240a07b9e0ef0a20136571cc87f33ed78b2569f39f90183", "alt": "Two walls of numbered cells. The left wall has four rows of three cells: 0 4 8, 1 5 9, 2 6 10, 3 7 11, with the first row shaded as the subgroup. The right wall has three rows of four cells: 0 3 6 9, 1 4 7 10, 2 5 8 11. Braces mark the number of rows as the index and the length of a row as the order of the subgroup."}</metadata>
+<metadata id="m3-figure">{"name": "a3-cos-lagrange-bricks", "source": "figs/A3/a3-cos-lagrange-bricks.py", "function": "bricks", "labels": ["fig:cos-lagrange-bricks"], "sha256": "4975d318ce855a29ddf28da0f44f8e09057c1ffbd7c0620c5a4481943a2f09be", "alt": "Two walls of numbered cells. The left wall has four rows of three cells: 0 4 8, 1 5 9, 2 6 10, 3 7 11, with the first row shaded as the subgroup. The right wall has three rows of four cells: 0 3 6 9, 1 4 7 10, 2 5 8 11. A line beside each wall marks the number of rows as the index, and a line above it marks the length of a row as the order of the subgroup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

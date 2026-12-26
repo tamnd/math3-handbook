@@ -1,7 +1,7 @@
 ---
 title: "Vi phân"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/03-tspc-differential.md
-source_hash: "24fe9e87"
+source_hash: "3da4c263"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,11 +11,8 @@ reviewed_by: ""
 
 Cho $\varphi : X \to Y$ là một cấu xạ giữa các đa tạp tựa xạ ảnh với $\varphi(p) = q$. Phép kéo lùi $\varphi^* : \mathcal{O}_{Y,q} \to \mathcal{O}_{X,p}$ biến các hàm triệt tiêu tại $q$ thành các hàm triệt tiêu tại $p$. Vậy nó đưa $\mathfrak{m}_q$ vào $\mathfrak{m}_p$ và $\mathfrak{m}_q^2$ vào $\mathfrak{m}_p^2$, và nó cho một ánh xạ tuyến tính $\mathfrak{m}_q/\mathfrak{m}_q^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$.
 
-::: definition def:tspc-differential (Vi phân)
+::: definition def:tspc-differential (Vi phân) {lean="none: thư viện này chỉ có ma trận các đạo hàm riêng như một ánh xạ tuyến tính, chưa có ánh xạ giữa các không gian tiếp xúc của các đa tạp"}
 Ta gọi **vi phân của một cấu xạ** $\varphi : X \to Y$ tại $p$ là ánh xạ tuyến tính $d_p\varphi : T_pX \to T_{\varphi(p)}Y$ đối ngẫu với ánh xạ $\mathfrak{m}_{\varphi(p)}/\mathfrak{m}_{\varphi(p)}^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ của $\varphi^*$. Với các phép đạo hàm nó là $D \mapsto D \circ \varphi^*$.
-:::
-
-::: lean def:tspc-differential
 :::
 
 Trong tọa độ ta được ma trận quen thuộc. Cho $X \subseteq \mathbb{A}^m$ và $Y \subseteq \mathbb{A}^n$ là afin, và cho $\varphi = (\varphi_1, \dots, \varphi_n)$ với các đa thức $\varphi_j$. Phép đạo hàm $D_v$ biến kéo lùi $\varphi_j$ của tọa độ $y_j$ thành $d_p\varphi_j(v)$. Vậy

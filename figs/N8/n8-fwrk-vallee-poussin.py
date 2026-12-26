@@ -59,8 +59,11 @@ ALT = ("Two panels. Left: on the interval from -pi to pi, three kernels peaked a
 
 @figure("n8-fwrk-vallee-poussin", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def vallee_poussin(left, right):
-    left.axes(-PI - 0.1, PI + 0.4, -3.5, 19, xlabel="t", ylabel="", xticks=[-PI, PI], xticklabels=[r"-\pi", r"\pi"],
-              yticks=[6, 11, 18], over=0.3, zero="")
+    left.axes(-PI - 0.1, PI + 0.4, -3.5, 19, xlabel="t", ylabel="", xticks=[-PI, 0, PI],
+              xticklabels=[r"-\pi", "0", r"\pi"], yticks=[0, 6, 11, 18], over=0.3, zero="", origin=(-PI - 0.1, -3.5))
+    left.path([(-PI - 0.1, 0), (PI + 0.4, 0)], color="muted", width=0.35)
+    for y in (6, 11, 18):                       # from the axis to the three peaks
+        left.path([(-PI - 0.1, y), (0, y)], color="muted", width=0.35)
     for k, _, col, dash in KS:
         left.function(k, -PI, PI, n=1200, color=col, width=0.9 if dash == "solid" else 0.8, dash=dash)
     left.label((0.18, 15), "T_5", pos="right", size="scriptsize", color="series1", gap=3)
@@ -68,7 +71,7 @@ def vallee_poussin(left, right):
     left.label((-0.32, D(5, -0.32)), "D_5", pos="left", size="scriptsize", color="series3", gap=4)
     left.caption = r"$T_5$, $F_5$ and $D_5$"
     right.axes(-13.5, 13.5, 0, 1.2, xlabel="n", ylabel="", xticks=[-12, -6, 0, 6, 12], yticks=[1], over=0.8,
-               zero="")
+               zero="", origin=(-13.5, 0))
     for _, coef, col, dash in KS:
         right.polyline([(n, coef(n)) for n in range(-13, 14)], color=col, width=0.6, dash=dash)
         for n in range(-13, 14):

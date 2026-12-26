@@ -26,10 +26,11 @@ for x0, y0 in STARTS:
     assert math.hypot(end[0], end[1] - math.copysign(1, y0)) < 1e-9
     PATHS.append(path[:60])
 
-ALT = ("Level curves of f(x, y) = x^2/2 - y^2/2 + y^4/4 in the square from -2 to 2: two small ovals around the minima "
-       "(0, 1) and (0, -1), a figure eight through the saddle at the origin, and larger closed curves around both. "
-       "Twelve paths of gradient descent start at random points of [-1, 1]^2; each moves toward the y-axis and ends "
-       "at the minimum on its own side of the x-axis. A hollow dot marks the saddle and filled dots the minima.")
+ALT = ("Level curves of f(x, y) = x^2/2 - y^2/2 + y^4/4 in the square from -2 to 2: two small ovals around each of "
+       "the minima (0, 1) and (0, -1), a figure eight through the saddle at the origin, and larger closed curves "
+       "around both. Twelve paths of gradient descent start at random points of [-1, 1]^2; each moves toward the "
+       "y-axis and ends at the minimum on its own side of the x-axis. A hollow dot marks the saddle and filled dots "
+       "the minima.")
 
 
 @figure("c4-ncvx-opening", size=(WIDE, 2.9), alt=ALT)

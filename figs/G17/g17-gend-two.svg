@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="116.18pt" viewBox="0 0 378.1 116.18">
 <!-- figure g17-gend-two from figs/G17/g17-gend-two.py, function two; fig:gend-two -->
-<metadata id="m3-figure">{"name": "g17-gend-two", "source": "figs/G17/g17-gend-two.py", "function": "two", "labels": ["fig:gend-two"], "sha256": "c7a4500e8cd6e68d3d0db1d3dc68f5f9d8b69b6be56b7bc144a95c5bd6bd454f", "alt": "A ladder that goes on to the left and to the right. Two columns form the set K, and the same two columns three steps to the right form gK. The ladder is divided into blocks of three columns with the names g to the minus 2 F, g to the minus 1 F, F, gF and g squared F. The block F is coloured. Braces show A, from the start of F to the right, and gA, from the end of F to the right."}</metadata>
+<metadata id="m3-figure">{"name": "g17-gend-two", "source": "figs/G17/g17-gend-two.py", "function": "two", "labels": ["fig:gend-two"], "sha256": "01ee97d4f0304a207ed9ea76cafa7b71a18d2b801a0a40009efa18b62e0e04cc", "alt": "A ladder that goes on to the left and to the right. Two columns form the set K, and the same two columns three steps to the right form gK. The ladder is divided into blocks of three columns with the names g to the minus 2 F, g to the minus 1 F, F, gF and g squared F. The block F is coloured. Long arrows show A, from the start of F to the right, and gA, from the end of F to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

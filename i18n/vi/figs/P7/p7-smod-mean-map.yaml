@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-smod-mean-map.py in Vietnamese.
+'(a)~log-normalizer': '(a)~lôgarit hằng số chuẩn hóa'
+'(b)~mean map': '(b)~ánh xạ trung bình'
+alt:
+  p7-smod-mean-map: "(a) Một đường cong lồi tăng. Ở bên trái nó gần như là một đường thẳng có hệ số góc 1, và một tiếp tuyến nét đứt có hệ số góc 2.5 chạm nó tại 0.8027. (b) Một đường cong tăng, đi từ độ cao 1 ở bên trái và tăng ngày càng nhanh. Các nét đứt dẫn từ độ cao 2.5 đến đường cong rồi xuống 0.8027."

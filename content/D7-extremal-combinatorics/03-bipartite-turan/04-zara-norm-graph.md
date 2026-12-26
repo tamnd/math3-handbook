@@ -6,7 +6,7 @@ The bound for $K_{3,3}$ has the order $n^{5/3}$. To show that this order is righ
 
 ## A field with $p^2$ elements
 
-Let $p$ be an odd prime. A nonzero number modulo $p$ is a [nonresidue]{.idx} if it is not a square modulo $p$. By @prop:srg-squares-mod-p there are $\frac{1}{2}(p - 1)$ nonzero squares, so there are also $\frac{1}{2}(p - 1)$ nonresidues. Fix a nonresidue $d$. Let $\mathbb{F}_p[\sqrt d]$ be the set of all expressions $X = x + y \sqrt d$ with $x, y \in \mathbb{F}_p$. We calculate with them as usual and replace $\sqrt d \cdot \sqrt d$ by $d$. The construction is the same as that of the complex numbers, where $-1$ is not a square. The [conjugate]{.idx} of $X$ is $\bar X = x - y \sqrt d$, and the [norm]{.idx} is
+Let $p$ be an odd prime. A nonzero number modulo $p$ is a [nonresidue]{.idx} if it is not a square modulo $p$. By @prop:srg-squares-mod-p there are $\frac{1}{2}(p - 1)$ nonzero squares, so there are also $\frac{1}{2}(p - 1)$ nonresidues. Fix a nonresidue $d$. Let $\mathbb{F}_p[\sqrt d]$ be the set of all expressions $X = x + y \sqrt d$ with $x, y \in \mathbb{F}_p$. We calculate with them as usual and replace $\sqrt d \cdot \sqrt d$ by $d$. The construction is the same as that of the complex numbers from the real numbers, where $-1$ is not a square. The [conjugate]{.idx} of $X$ is $\bar X = x - y \sqrt d$, and the [norm]{.idx} is
 $$ N(X) = X \bar X = x^2 - d y^2 \in \mathbb{F}_p . $$
 
 ::: lemma lem:zara-norm (The norm)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="140.43pt" viewBox="0 0 377.1 140.43">
 <!-- figure c1-tgi-opening from figs/C1/c1-tgi-opening.py, function opening; fig:tgi-opening -->
-<metadata id="m3-figure">{"name": "c1-tgi-opening", "source": "figs/C1/c1-tgi-opening.py", "function": "opening", "labels": ["fig:tgi-opening"], "sha256": "55d79e31004ca3b93c859cfe75549da6d38bb23cefffc529555f7a1c00d70aaf", "alt": "Two plots side by side over x from 0 to 2 pi of the function exp(sin 2x), which has two humps reaching e and two dips to 1/e. (a) Eight sample dots and the interpolant in the accent colour, which follows the function closely but misses it by up to 0.08 near the tops. (b) Sixteen sample dots; the interpolant and the function cannot be told apart."}</metadata>
+<metadata id="m3-figure">{"name": "c1-tgi-opening", "source": "figs/C1/c1-tgi-opening.py", "function": "opening", "labels": ["fig:tgi-opening"], "sha256": "c3b119ea270acb16d04c83931f1aec6858dddaa8999b3cc892906abe2e1dd3e3", "alt": "Two plots side by side over x from 0 to 2 pi of the function exp(sin 2x), which has two humps reaching e and two dips to 1/e. (a) Eight sample dots and the interpolant in the accent colour, which follows the function closely but misses it by up to 0.08 on the slopes between the dots. (b) Sixteen sample dots; the interpolant and the function cannot be told apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

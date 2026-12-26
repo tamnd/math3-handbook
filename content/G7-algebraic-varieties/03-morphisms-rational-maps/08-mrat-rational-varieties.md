@@ -63,7 +63,7 @@ For the circle $x^2 + y^2 - z^2$, the point $p = (-1, 0, 1)$ and $v = (2, 1, 0)$
 
 ## The quadratic Cremona transformation
 
-::: proposition prop:mrat-cremona (Quadratic Cremona transformation)
+::: proposition prop:mrat-cremona (Quadratic Cremona transformation) {lean="none: this library has only the identity of the coordinate vectors, not the rational map and its domain"}
 The rational map
 $$ \kappa : \mathbb{P}^2 \dashrightarrow \mathbb{P}^2 , \qquad \kappa([x : y : z]) = [yz : xz : xy] $$ {#eq:mrat-cremona}
 satisfies $\kappa \circ \kappa = \mathrm{id}$, so it is birational. Its domain is $\mathbb{P}^2$ without the three points $[1 : 0 : 0]$, $[0 : 1 : 0]$ and $[0 : 0 : 1]$.
@@ -73,9 +73,6 @@ satisfies $\kappa \circ \kappa = \mathrm{id}$, so it is birational. Its domain i
 If $xyz \ne 0$, then $\kappa([x : y : z]) = [\tfrac1x : \tfrac1y : \tfrac1z]$. So $\kappa$ is its own inverse on this set. The forms $yz, xz, xy$ have only the three corners as common zeros, so $\kappa$ is defined at all other points.
 
 Suppose that $\kappa$ is defined at $[0 : 0 : 1]$. Near this point it is given by three forms $F_0, F_1, F_2$ of one degree, not all $0$ at the point. Both formulas give the same map, so $F_0 \cdot xz = F_1 \cdot yz$ and $F_0 \cdot xy = F_2 \cdot yz$ as forms. Hence $xF_0 = yF_1$ and $xF_0 = zF_2$. So $F_0$ is divisible by $y$ and by $z$, $F_1$ by $x$, and $F_2$ by $x$. All three are $0$ at $[0 : 0 : 1]$, a contradiction. The other corners follow by symmetry.
-:::
-
-::: lean prop:mrat-cremona
 :::
 
 The map $\kappa$ is the **quadratic Cremona transformation**. It sends each side of the triangle $xyz = 0$, without its corners, to the opposite corner. A line $ax + by + cz = 0$ with $abc \ne 0$ goes to the conic $ayz + bxz + cxy = 0$ through the three corners (@fig:mrat-cremona). For a line through a corner this conic splits, and only a part of it is the image (@exr:mrat-cremona-line).
