@@ -56,7 +56,7 @@ ALT = ("A light polygon with a dashed border and the corners (0, 0), (0, 3/2), (
 
 @figure("c7-pldy-integer-hull", size=(3.9, 2.9), alt=ALT)
 def integer_hull(c):
-    c.view(-0.5, 4.4, -0.45, 3.1)
+    c.view(-0.6, 4.8, -0.45, 3.6)
     c.axes(0, 4.1, 0, 2.95, xlabel="x_1", ylabel="x_2", xticks=[1, 2, 3], yticks=[1, 2])
     c.polygon([(float(x), float(y)) for x, y in VP], fill=tint("accent", 0.9), color=None)
     c.polygon(VI, fill=tint("accent", 0.65), color="ink", width=1.2)
@@ -67,5 +67,5 @@ def integer_hull(c):
         c.point(z, color="ink", hollow=z not in VI)
     c.label((2.24, 2.64), r"(\frac{11}{5}, \frac{13}{5})", pos="right", size="footnotesize")
     c.label((3.5, 0.06), r"(\frac{7}{2}, 0)", pos="above right", size="footnotesize")
-    c.label((0, 1.5), r"(0, \frac{3}{2})", pos="above right", size="footnotesize")
+    c.label((-0.05, 1.5), r"(0, \frac{3}{2})", pos="left", size="footnotesize")
     c.label((1.35, 1.0), "P_I", pos="center", size="footnotesize")

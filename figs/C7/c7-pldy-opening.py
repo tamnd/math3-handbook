@@ -50,21 +50,21 @@ assert corners(NEG + EDGE + CUT) == {O, E1, E2, E3}
 assert all(dot(r, H) == b for r, b in EDGE)
 # each edge row is tight at two unit vectors and at H
 assert all(sum(dot(r, v) == b for v in (O, E1, E2, E3, H)) == 3 for r, b in EDGE)
-VIEW = (35, 20)
+VIEW = (125, 15)
 
 ALT = ("Three panels. (a) A graph with three vertices 1, 2, 3 and all three edges. (b) A polytope in space with the "
        "corners 0 and the three unit vectors, and a marked fifth corner with all coordinates one half that sticks "
-       "out. (c) The tetrahedron with the corners 0 and the three unit vectors.")
+       "out to the left. (c) The tetrahedron with the corners 0 and the three unit vectors.")
 
 
-def solid(c, tops):
-    for f in ([O, E1, E2], [O, E2, E3], [O, E1, E3]):
-        c.polygon3(f, k=0.9, opacity=0.5, edge=None)
-    for v in (E1, E2, E3):
-        c.segment3(O, v, color="muted", width=0.7, dash="dotted")
-    for f in tops:
-        c.polygon3(f, k=0.75, opacity=0.6, edge="ink")
-    for v, n, p in ((E1, "e_1", "below left"), (E2, "e_2", "below right"), (E3, "e_3", "above")):
+def solid(c, sides, seen, hidden):
+    for f, k in sides:
+        c.polygon3(f, k=k, opacity=0.7, edge=None)
+    for p, q in hidden:
+        c.segment3(p, q, color="muted", width=0.7, dash="dotted")
+    for p, q in seen:
+        c.segment3(p, q, color="ink", width=1.0)
+    for v, n, p in ((O, "0", "right"), (E1, "e_1", "left"), (E2, "e_2", "below"), (E3, "e_3", "above")):
         c.point(v, color="ink", label=n, pos=p)
 
 
@@ -76,8 +76,11 @@ def opening(a, b, c):
     for i, pos in enumerate(("below", "below", "above")):
         a.point(p[i], color="ink", label=str(i + 1), pos=pos)
     a.caption = "a triangle graph"
-    solid(b, ([E1, E2, H], [E1, E3, H], [E2, E3, H]))
-    b.point(tuple(float(t) for t in H), color="accent", r=2.4)
+    h = tuple(float(t) for t in H)
+    solid(b, [([O, E2, E3], 0.88), ([E1, E2, h], 0.7), ([E2, E3, h], 0.78)],
+          [(O, E2), (O, E3), (E1, E2), (E2, E3), (E1, h), (E2, h), (E3, h)], [(O, E1), (E1, E3)])
+    b.point(h, color="accent", r=2.6)
     b.caption = r"$x_i + x_j \le 1$"
-    solid(c, ([E1, E2, E3],))
+    solid(c, [([O, E2, E3], 0.88), ([E1, E2, E3], 0.78)],
+          [(O, E2), (O, E3), (E1, E2), (E2, E3), (E1, E3)], [(O, E1)])
     c.caption = r"$x_1 + x_2 + x_3 \le 1$"

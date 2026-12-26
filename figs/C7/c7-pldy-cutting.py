@@ -4,6 +4,7 @@ The start system is x >= 0, -x1 + 2 x2 <= 3, 2 x1 + x2 <= 7. In exact arithmetic
 the optimal corner of each relaxation, and adds the most violated of the rows -x1 + x2 <= 1, x2 <= 2, x1 + x2 <= 4,
 x1 <= 3. It checks the values 61/5, 31/3 and 10 and the two rows that the loop adds."""
 
+import math
 from fractions import Fraction as F
 from itertools import combinations
 
@@ -26,9 +27,7 @@ def corners(rows):
             if all(dot(r, x) <= s for r, s in rows):
                 out.add(x)
     m = (sum(x for x, _ in out) / len(out), sum(y for _, y in out) / len(out))
-    up = sorted((v for v in out if v[1] >= m[1]), key=lambda v: (v[0], v[1]))
-    low = sorted((v for v in out if v[1] < m[1]), key=lambda v: (-v[0], v[1]))
-    return up + low
+    return sorted(out, key=lambda v: math.atan2(v[1] - m[1], v[0] - m[0]))
 
 
 ROUNDS, rows = [], list(START)
@@ -56,7 +55,7 @@ def cutting(a, b, c):
     names = (r"value $61/5$", r"value $31/3$", r"value $10$")
     for p, (pts, best, _, cut), name in zip((a, b, c), ROUNDS, names):
         p.view(-0.45, 4.0, -0.4, 3.75)
-        p.axes(0, 3.8, 0, 3.4, xticks=[1, 2, 3], yticks=[1, 2, 3])
+        p.axes(0, 3.8, 0, 3.4, xlabel="x_1", ylabel="x_2", xticks=[1, 2, 3], yticks=[1, 2, 3])
         p.polygon([(float(x), float(y)) for x, y in pts], fill=tint("accent", 0.88), color="ink", width=1.0)
         p.points([(i, j) for i in range(4) for j in range(3)
                   if all(dot(r, (i, j)) <= s for r, s in START)], color="ink", r=1.2)

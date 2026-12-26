@@ -53,7 +53,7 @@ def hull(c):
     c.view(-1.0, 3.05, -0.62, 2.5)
     c.polygon([AT[m] for m in MATCH], fill=tint("accent", 0.88), color="ink", width=1.0)
     for v in (7, 6, 5, 4):
-        c.segment(level(v, -0.35), level(v, 2.1), color="muted", width=0.8, dash="dashed")
+        c.segment(level(v, -0.35), level(v, 1.35 if v == 5 else 2.1), color="muted", width=0.8, dash="dashed")
         c.label(level(v, -0.35), str(v), pos="below", color="muted", size="footnotesize")
     n = math.hypot(GX, GY)
     q = (0.80, 0.62)
@@ -62,4 +62,4 @@ def hull(c):
         c.point(AT[m], color="ink")
     small(c, (-0.62, 0.12), MATCH[0])
     small(c, (2.62, 0.12), MATCH[1])
-    small(c, (1.62, 1.95), MATCH[2])
+    small(c, (1.55, 1.95), MATCH[2])
