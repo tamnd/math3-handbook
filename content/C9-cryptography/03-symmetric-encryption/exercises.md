@@ -121,7 +121,7 @@ The functions `Toy`, `ToyInverse` and `MeetMiddle` of the package `symmetric` be
 :::
 
 ::: exercise exr:symc-lean {level=2 lean=true}
-Adding a pad two times gives the message back, so $\mathrm{Dec}(k, \mathrm{Enc}(k, m)) = m$ for each cipher that adds a pad. A word of $n$ bits is a function from `Fin n` to `Bool` in Lean, and `xor` is the sum of two bits. Prove the claim with `Bool.xor_assoc` and `Bool.xor_self`.
+Adding a pad two times gives the message back, so $\mathrm{Dec}(k, \mathrm{Enc}(k, m)) = m$ for each cipher that adds a pad. A word of $n$ bits is a function from `Fin n` to `Bool` in Lean, and `xor` is the sum of two bits. Prove the claim with `Bool.xor_assoc`, `Bool.xor_self` and `Bool.xor_false`.
 
 ```lean
 example {n : ℕ} (m pad : Fin n → Bool) :

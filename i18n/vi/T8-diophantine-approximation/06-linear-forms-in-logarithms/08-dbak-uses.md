@@ -1,7 +1,7 @@
 ---
 title: "Các cận cho ta điều gì"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/08-dbak-uses.md
-source_hash: "a5f27a91"
+source_hash: "347fc22b"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Có một số $C$ tính được sao cho mọi số nguyên $x, y, p, q \geq 2$
 
 Kết quả này lấy từ [@tijdeman1976]. Dạng tuyến tính nào được dùng? Chỉ cần xét các số nguyên tố $p \neq q$, và trường hợp chính là cả hai đều lẻ. Theo một định lý của Cassels, $p$ chia hết $y$ và $q$ chia hết $x$. Các số $x - 1$ và $\frac{x^p-1}{x-1}$ có tích $y^q$ và ước chung lớn nhất $p$, và $p^2$ không chia hết số thứ hai. Vậy $x - 1 = p^{q-1}r^q$ với một số nguyên $r$, và tương tự $y + 1 = q^{p-1}s^p$. Bây giờ $x^p$ và $y^q$ gần như bằng nhau, nên $(x - 1)^p$ và $(y + 1)^q$ gần nhau. Do đó
 $$ \Lambda = p(q - 1)\log p - q(p - 1)\log q + pq\log\frac rs $$ {#eq:dbak-catalan}
-nhỏ. Dạng này có ba lôgarit, các hệ số không quá $pq$, và chỉ có độ cao cuối cùng là không nhỏ. Các cận dưới cho những dạng loại này chặn $p$ và $q$, và với $p$ và $q$ cố định, một định lý khác của Baker chặn $x$ và $y$. Mihăilescu chứng minh trọn vẹn khẳng định của Catalan năm 2004 bằng các trường chia đường tròn [@mihailescu2004].
+nhỏ. Dạng này có ba lôgarit, các hệ số không quá $pq$, và chỉ có độ cao cuối cùng là không nhỏ. Các cận dưới cho những dạng loại này chặn $p$ và $q$, và với $p$ và $q$ cố định, một định lý khác của Baker chặn $x$ và $y$. Mihăilescu chứng minh trọn vẹn khẳng định của Catalan năm 2004 bằng các trường chia đường tròn [@mihailescu2004]. Một bản thảo của OpenAI, đề ngày 14 tháng 12 năm 2026, tuyên bố điều tương tự cho các số hữu tỉ khác 0: hai lũy thừa mang dấu cộng hoặc trừ, với số mũ nguyên ít nhất là 2 và không cùng bằng 2, chỉ có tổng bằng 1 khi đó là $9 - 8 = 1$ [@openai2026db]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó.
 
 ::: check chk:dbak-uses
 1. Tìm mọi $n \leq 100$ sao cho $n(n + 1)$ chỉ có các ước nguyên tố $2$ và $3$.

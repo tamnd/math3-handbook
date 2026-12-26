@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-symc-padding.py in Vietnamese.
+'(a)~the query that succeeds': '(a)~truy vấn thành công'
+'(b)~queries for the last byte': '(b)~các truy vấn cho byte cuối'
+alt:
+  c9-symc-padding: "Ở bên trái là ba hàng với bốn byte cuối của một khối. Hàng r là 00, 00, 00, 37, hàng x có bốn dấu hỏi, và tổng của hai hàng này kết thúc bằng 01. Ở bên phải là một lưới vuông gồm 16 nhân 16 ô, mỗi ô ứng với một giá trị của byte cuối của r. Các ô đứng trước giá trị 37 có màu nhạt, ô 37 có màu đậm, và các ô còn lại màu trắng."

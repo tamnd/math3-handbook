@@ -1,0 +1,11 @@
+key: openai2026da
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The Extended Riemann Hypothesis for Dedekind Zeta Functions"
+series: Preprint of December 11, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf
+open: true
+note: Claims that every zero of the Dedekind zeta function of a number field in the open critical strip has real part 1/2, with the same for Hecke L-functions of finite order and for Artin L-functions. Not refereed.

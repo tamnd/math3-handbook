@@ -5246,3 +5246,41 @@
     vi: []
   home: P7/02-decision-theory/08-dcsn-equivariance
   prerequisites: [equivariant-estimator, generalized-bayes-rule]
+
+# P6 Stochastic Calculus, Chapter 4
+- id: levy-characterization
+  term:
+    en: Lévy's characterization of Brownian motion
+    vi: đặc trưng Lévy của chuyển động Brown
+  home: P6/04-levy-bdg/02-bdg-levy
+  prerequisites: [brownian-motion, continuous-time-martingale, quadratic-variation, characteristic-function]
+- id: dambis-dubins-schwarz-theorem
+  term:
+    en: Dambis-Dubins-Schwarz theorem
+    vi: định lý Dambis-Dubins-Schwarz
+  home: P6/04-levy-bdg/03-bdg-dds
+  prerequisites: [levy-characterization, stopping-time]
+- id: complex-brownian-motion
+  term:
+    en: complex Brownian motion
+    vi: chuyển động Brown phức
+  forms:
+    en: [complex Brownian motions]
+    vi: []
+  home: P6/04-levy-bdg/04-bdg-conformal
+  prerequisites: [multidimensional-brownian-motion]
+- id: conformal-invariance-brownian-motion
+  term:
+    en: conformal invariance of Brownian motion
+    vi: tính bất biến bảo giác của chuyển động Brown
+  home: P6/04-levy-bdg/04-bdg-conformal
+  prerequisites: [complex-brownian-motion, holomorphic-function, dambis-dubins-schwarz-theorem]
+- id: burkholder-davis-gundy-inequality
+  term:
+    en: Burkholder-Davis-Gundy inequality
+    vi: bất đẳng thức Burkholder-Davis-Gundy
+  forms:
+    en: [Burkholder-Davis-Gundy inequalities]
+    vi: []
+  home: P6/04-levy-bdg/05-bdg-inequalities
+  prerequisites: [doob-lp-inequality, quadratic-variation]
