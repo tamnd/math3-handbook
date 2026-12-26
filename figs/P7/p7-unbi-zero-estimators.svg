@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.27pt" height="121.39pt" viewBox="0 0 263.27 121.39">
 <!-- figure p7-unbi-zero-estimators from figs/P7/p7-unbi-zero-estimators.py, function zero; fig:unbi-zero-estimators -->
-<metadata id="m3-figure">{"name": "p7-unbi-zero-estimators", "source": "figs/P7/p7-unbi-zero-estimators.py", "function": "zero", "labels": ["fig:unbi-zero-estimators"], "sha256": "a56618a6af88a959ef4cf95b56bbcb97f47b6e3c10ec23d81a36e9965273c1f2", "alt": "A horizontal line above the origin. An arrow of the length 0.5 goes from the origin up and to the left to the point delta on the line. A thick arrow of the length 0.354 goes straight up to the foot of the perpendicular, with a right angle at the line. An arrow along the line from delta to the foot has the label X/4."}</metadata>
+<metadata id="m3-figure">{"name": "p7-unbi-zero-estimators", "source": "figs/P7/p7-unbi-zero-estimators.py", "function": "zero", "labels": ["fig:unbi-zero-estimators"], "sha256": "8707d2e336b6460a0327bf6c12bc85d2e75360dbd48988e5181a1c89d3dc6cf5", "alt": "A horizontal line above the origin. An arrow of the length 0.5 goes from the origin up and to the left to the point delta on the line. A thick arrow of the length 0.354 goes straight up to the foot of the perpendicular, with a right angle at the line. An arrow along the line from delta to the foot has the label X/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,7 +63,7 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.995, 0, 0, -0.995, 151.318, 19.518)"/>
 <path fill="none" stroke-width="1.594" stroke="#2c2c96" stroke-miterlimit="10" d="M 158.4 -102.47 L 158.4 -18.35 " transform="matrix(0.995, 0, 0, -0.995, -1.613, 4.993)"/>
 <path fill="#2c2c96" stroke-width="1.049" stroke="#2c2c96" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0, -0.995, -0.995, 0, 155.997, 25.704)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 158.4 -20.07 L 163.9 -20.07 L 163.9 -14.6 " transform="matrix(0.995, 0, 0, -0.995, -1.613, 4.993)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 158.4 -23.59 L 167.39 -23.59 L 167.39 -14.6 " transform="matrix(0.995, 0, 0, -0.995, -1.613, 4.993)"/>
 <path fill="#1f2328" d="M 157.68 106.95 C 157.68 106.02 156.93 105.27 156 105.27 C 155.07 105.27 154.31 106.02 154.31 106.95 C 154.31 107.89 155.07 108.64 156 108.64 C 156.93 108.64 157.68 107.89 157.68 106.95 Z M 157.68 106.95 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="153.463" y="115.192"/>
