@@ -6155,6 +6155,61 @@
   home: C6/10-compressed-sensing/08-cpsr-algorithms
   prerequisites: [basis-pursuit]
   mathlib: none
+# C7 Chapter 1 Graph problems and what a good algorithm is
+- id: combinatorial-optimization-problem
+  term:
+    en: combinatorial optimization problem
+    vi: bài toán tối ưu tổ hợp
+  forms:
+    en: [combinatorial optimization problems]
+  home: C7/01-graph-problems/02-gopt-instance
+  prerequisites: [travelling-salesman-problem, minimum-spanning-tree, matching]
+  mathlib: none
+- id: strongly-polynomial-algorithm
+  term:
+    en: strongly polynomial algorithm
+    vi: thuật toán đa thức mạnh
+  forms:
+    en: [strongly polynomial algorithms, strongly polynomial]
+  home: C7/01-graph-problems/03-gopt-good-algorithm
+  prerequisites: [polynomial-time, combinatorial-optimization-problem]
+  mathlib: none
+- id: good-characterization
+  term:
+    en: good characterization
+    vi: đặc trưng tốt
+  forms:
+    en: [good characterizations]
+  home: C7/01-graph-problems/04-gopt-characterization
+  prerequisites: [polynomial-time, proof-certificate]
+  mathlib: none
+- id: relaxation-of-a-problem
+  term:
+    en: relaxation
+    vi: bài toán nới lỏng
+  forms:
+    en: [relaxations, relaxation of a problem]
+  home: C7/01-graph-problems/06-gopt-ratio
+  prerequisites: [combinatorial-optimization-problem]
+  mathlib: none
+- id: metric-closure-of-a-graph
+  term:
+    en: metric closure of a graph
+    vi: bao đóng metric của đồ thị
+  forms:
+    en: [metric closure]
+  home: C7/01-graph-problems/07-gopt-transform
+  prerequisites: [complete-graph, triangle-inequality]
+  mathlib: none
+- id: fully-polynomial-time-approximation-scheme
+  term:
+    en: fully polynomial time approximation scheme
+    vi: sơ đồ xấp xỉ hoàn toàn đa thức
+  forms:
+    en: [fully polynomial time approximation schemes, fully polynomial scheme]
+  home: C7/01-graph-problems/08-gopt-knapsack
+  prerequisites: [polynomial-time, combinatorial-optimization-problem]
+  mathlib: none
 # C7 Chapter 2 Polyhedra and LP duality
 - id: incidence-vector
   term:

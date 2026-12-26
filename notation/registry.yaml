@@ -2411,6 +2411,8 @@ symbols:
         meaning: 'the length of a polynomial P, the sum of the absolute values of its coefficients, as L(P)'
       - scope: G17/08-property-t
         meaning: 'the link graph of a finite set S of generators, as L(S)'
+      - scope: C7/01-graph-problems
+        meaning: 'the least weight of a set of the first i things of a knapsack with the value p, as L(i, p)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3338,6 +3340,8 @@ symbols:
         meaning: 'the class of an extension of modules in Ext^1'
       - scope: D7/09-polynomial-method
         meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
+      - scope: C7
+        meaning: 'the sum of the costs c(e) of the elements e of a set F, as c(F)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3855,6 +3859,8 @@ symbols:
         meaning: 'the number of edges of the reduced path between two vertices v and w of a tree, as d(v, w)'
       - scope: F14/03-string-diagrams
         meaning: 'the value d(X) of a string diagram d for an assignment X'
+      - scope: C7/01-graph-problems
+        meaning: 'the smallest cost of a path from u to v in a graph with costs, as d(u, v)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -16884,6 +16890,11 @@ symbols:
   - latex: '\mathsf{Bij}'
     meaning: 'the category of the finite sets and the bijections'
     volume: F14
+  # C7 Combinatorial Optimization, Chapter 1
+  - latex: '\operatorname{opt}'
+    meaning: 'the optimal value of an instance of an optimization problem'
+    concept: combinatorial-optimization-problem
+    volume: C7
   # C7 Combinatorial Optimization, Chapter 2
   - latex: 'x(.)'
     meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
