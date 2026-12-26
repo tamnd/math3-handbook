@@ -1,5 +1,7 @@
-# The labels of figs/P7/p7-dcsn-posterior-loss.py in Vietnamese.
-'(a)~posterior law': '(a)~luật hậu nghiệm'
+# Labels and alt text of figs/P7/p7-dcsn-posterior-loss.py in Vietnamese.
+'(a)~posterior law': '(a)~phân phối hậu nghiệm'
 '(b)~posterior loss': '(b)~tổn thất hậu nghiệm'
-absolute loss: tổn thất tuyệt đối
-squared loss: tổn thất bình phương
+'absolute loss': 'tổn thất tuyệt đối'
+'squared loss': 'tổn thất bình phương'
+alt:
+  p7-dcsn-posterior-loss: "(a) Một mật độ trên [0, 1] có một đỉnh gần 0.2 và một đuôi về bên phải. Một đường thẳng đứng nét liền ở 0.25 và một đường nét đứt lệch sang trái một chút, ở 0.236. Phần diện tích nhỏ bên phải 1/2 được tô màu. (b) Hai đường cong theo ước lượng a từ 0 đến 0.6: một parabol thoải có điểm thấp nhất tại 0.25, và ở phía trên nó là một đường cong lồi nét đứt có điểm thấp nhất tại 0.236."

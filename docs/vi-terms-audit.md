@@ -5343,6 +5343,16 @@ Words that need a choice:
 | bowl-shaped; symmetric convex set | hình bát; tập lồi đối xứng |
 | stated without proof; open; preprint, not refereed | được phát biểu mà không chứng minh; mở; bản thảo, chưa qua phản biện |
 | milestone (of the volume) | cột mốc |
+| law; conditional law; null set | phân phối, never luật; phân phối có điều kiện; tập không đáng kể |
+| unit mass; mixture; support; closed convex support | khối lượng điểm; hỗn hợp; giá; giá lồi đóng |
+| ordered sample; range of a sample; midrange | mẫu đã sắp xếp; khoảng biến thiên; điểm giữa của khoảng biến thiên |
+| odds; odds ratio; row sum, column sum | số chênh; tỉ số chênh; tổng hàng, tổng cột |
+| goodness-of-fit test | kiểm định độ phù hợp |
+| nonrandomized rule; rule with constant risk; inadmissible | quy tắc không ngẫu nhiên hóa; quy tắc có rủi ro hằng; không chấp nhận được |
+| Bayes for the prior π; posterior loss; uniform prior | quy tắc Bayes đối với π; tổn thất hậu nghiệm; tiên nghiệm đều |
+| squared loss; absolute loss; total squared error | tổn thất bình phương; tổn thất tuyệt đối; tổng sai số bình phương |
+| positive part (of the James-Stein rule); shrunken value | phần dương; giá trị đã co lại |
+| location family; repeated play; round | họ vị trí; chơi lặp lại; vòng |
 
 Terms that the plan homes, by chapter:
 
