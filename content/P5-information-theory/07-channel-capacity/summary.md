@@ -19,7 +19,7 @@ title: Summary
 | $W^n$ | the channel for words, $n$ uses of $W$ without memory | @sec:cpty-channels |
 | $C(W)$, $C$ | the capacity, in bits for each use | @sec:cpty-capacity |
 | $q^*$ | the output law of all best input laws | @sec:cpty-kkt |
-| $p_t$, $q_t$, $Z_t$ | input law, output law and sum of the weights in step $t$ | @sec:cpty-blahut |
+| $p_t$ | the input law in step $t$ of the algorithm | @sec:cpty-blahut |
 | $\alpha_n$ | the largest number of words of length $n$ of which no two can be confused | @sec:cpty-composition |
 | $C_0(W)$ | the zero-error capacity | @sec:cpty-composition |
 | $R(\Theta)$ | the price for not knowing which source in $\Theta$ is at work | @sec:cpty-redundancy |

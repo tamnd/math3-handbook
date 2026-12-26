@@ -16910,8 +16910,8 @@ symbols:
     meaning: 'the channel for words of length n, n uses of the channel W without memory'
     concept: discrete-memoryless-channel
     volume: P5
-  - latex: 'Z_t'
-    meaning: 'the sum of the new weights in step t of the Blahut-Arimoto algorithm'
+  - latex: 'p_t'
+    meaning: 'the input law in step t of the Blahut-Arimoto algorithm'
     concept: blahut-arimoto-algorithm
     volume: P5
   # F9 Forcing, Chapter 9
