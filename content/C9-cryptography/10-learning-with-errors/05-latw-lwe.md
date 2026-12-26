@@ -6,7 +6,7 @@ Solving a system of linear equations modulo a prime is easy: Gaussian eliminatio
 
 ## The problem
 
-Fix a dimension $n$, a modulus $q$, a number of samples $m$ and a law $\chi$ on $\mathbb{Z}$ that gives small values with high probability. Vectors in this section are rows, as in the rest of the chapter, and $A$ is an $n \times m$ matrix whose columns are the samples.
+Fix a dimension $n$, a modulus $q$, the number $m$ of samples and a law $\chi$ on $\mathbb{Z}$ that gives small values with high probability. Vectors in this section are rows, as in the rest of the chapter, and $A$ is an $n \times m$ matrix whose columns are the samples.
 
 ::: definition def:latw-lwe (Learning with errors)
 Let $s \in \mathbb{Z}_q^n$ be uniform, let $A \in \mathbb{Z}_q^{n \times m}$ be uniform, and let $e \in \mathbb{Z}^m$ have independent entries with the law $\chi$. Put

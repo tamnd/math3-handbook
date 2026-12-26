@@ -57,7 +57,7 @@ Let $L$ be a lattice of full rank in $\mathbb{R}^n$, let $0 < \varepsilon < 1$, 
 
 (c) Let $k = [L' : L]$. The coset $c + L$ with $c \in L'$ has the probability $\rho_s(c + L) / \rho_s(L')$. By (a) its numerator lies in $[1 - \varepsilon, 1 + \varepsilon]\, s^n/\det L$. The denominator is the sum of the $k$ numerators, so it lies in $[1 - \varepsilon, 1 + \varepsilon]\, k s^n/\det L$. So the probability lies between $\frac{1 - \varepsilon}{1 + \varepsilon} \frac1k$ and $\frac{1 + \varepsilon}{1 - \varepsilon} \frac1k$, and it differs from $\frac1k$ by at most $\frac{2\varepsilon}{1 - \varepsilon} \frac1k$. Half the sum over the $k$ cosets is at most $\frac{\varepsilon}{1 - \varepsilon}$.
 
-(d) Let $w \in L^*$ have $\lvert w \rvert = \lambda_1(L^*)$, and put $s = \eta_\varepsilon(L)$. The vectors $w$ and $-w$ alone give $\varepsilon \ge \rho_{1/s}(L^* \setminus \{0\}) \ge 2 e^{-\pi s^2 \lambda_1(L^*)^2}$. Take logarithms and solve for $s$.
+(d) Let $w \in L^*$ have $\lvert w \rvert = \lambda_1(L^*)$, and put $s = \eta_\varepsilon(L)$. The vectors $w$ and $-w$ already give $\varepsilon \ge \rho_{1/s}(L^* \setminus \{0\}) \ge 2 e^{-\pi s^2 \lambda_1(L^*)^2}$. Take logarithms and solve for $s$.
 :::
 
 Part (c) is the form that the reductions use. Take $L' $ to be a lattice $\Lambda$ and $L = q\Lambda$. Then $\Lambda / q\Lambda$ is the group $\mathbb{Z}_q^n$: a point $v = aB$ of $\Lambda$, with the basis $B$, has the class $a \bmod q$. So if $s \ge \eta_\varepsilon(q\Lambda) = q\, \eta_\varepsilon(\Lambda)$, the coefficients modulo $q$ of a sample of $D_{\Lambda, s}$ are within $\varepsilon/(1-\varepsilon)$ of uniform on $\mathbb{Z}_q^n$. This is how a lattice point becomes a column of $A$.

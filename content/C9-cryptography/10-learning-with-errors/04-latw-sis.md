@@ -6,7 +6,7 @@ The running lattice is the set of integer points $(x, y)$ with $3x - y \equiv 0 
 
 ## The problem
 
-Fix a dimension $n$, a modulus $q$, a number of columns $m$ and a bound $\beta$. For an $n \times m$ matrix $A$ with entries in $\mathbb{Z}_q = \mathbb{Z}/q\mathbb{Z}$ put
+Fix a dimension $n$, a modulus $q$, the number $m$ of columns and a bound $\beta$. For an $n \times m$ matrix $A$ with entries in $\mathbb{Z}_q = \mathbb{Z}/q\mathbb{Z}$ put
 $$ \Lambda_q^{\perp}(A) = \{ z \in \mathbb{Z}^m : Az \equiv 0 \pmod q \} . $$ {#eq:latw-perp}
 
 ::: definition def:latw-sis (The SIS problem)

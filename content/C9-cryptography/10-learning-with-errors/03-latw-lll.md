@@ -135,7 +135,7 @@ $$ \lvert b_1 \rvert^{2n} \le 2^{0 + 1 + \cdots + (n-1)} \prod_i \lvert b_i^* \r
 by fact 1. Take the $2n$-th root.
 :::
 
-The theorem counts swaps, not bit operations. Each pass of the loop costs a number of arithmetic operations that is polynomial in $n$. Lenstra, Lenstra and Lovász also proved that all the numbers $\mu_{ij}$ and $\lvert b_i^* \rvert^2$ stay rational numbers of polynomial size, so the whole algorithm runs in time polynomial in $n$ and $\log X$ [@lenstralenstralovasz1982]. We do not repeat that part of the proof.
+The theorem counts swaps, not bit operations. Each pass of the loop uses a count of arithmetic operations that is polynomial in $n$. Lenstra, Lenstra and Lovász also proved that all the numbers $\mu_{ij}$ and $\lvert b_i^* \rvert^2$ stay rational numbers of polynomial size, so the whole algorithm runs in time polynomial in $n$ and $\log X$ [@lenstralenstralovasz1982]. We do not repeat that part of the proof.
 
 For the running lattice, $X = \sqrt{37^2 + 23^2} = 43.57$, and the bound in (a) is $6 \log_{4/3} 43.57 = 78.7$ swaps. The true number was 3. The bound is far from sharp, and in experiments the output of LLL is also much shorter than (b) promises. But the ratio to the shortest vector still grows exponentially with $n$, and in the dimensions of the schemes in this chapter it is far too large to break them.
 

@@ -2,7 +2,7 @@
 title: Regev's encryption scheme
 ---
 
-A public key that looks random, and a ciphertext that looks random too: decision LWE gives the first, and a counting lemma gives the second. Regev put the two together in 2005 [@regev2009]. The result encrypts one bit at a time, and its security rests on LWE alone. This section defines the scheme, proves that it decrypts correctly, and proves that it hides the bit.
+A public key that looks random, and a ciphertext that looks random too: decision LWE gives the first, and a counting lemma gives the second. Regev put the two together in 2005 [@regev2009]. The result encrypts one bit at a time, and its security rests only on LWE. This section defines the scheme, proves that it decrypts correctly, and proves that it hides the bit.
 
 ## The scheme
 
