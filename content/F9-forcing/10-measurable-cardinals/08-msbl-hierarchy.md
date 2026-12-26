@@ -94,7 +94,7 @@ The ladder of the large cardinals of this chapter. To the left of each step is i
 The first line is a statement about consistency: forcing builds the new model from the given one. The other lines are theorems in $\mathbf{V}$. None of the hypotheses in the table decides CH, since small forcing preserves all of them [@kanamori2003].
 :::
 
-So large cardinals do decide natural statements about the reals, if these have a simple definition. CH speaks about *all* sets of reals, and there the large cardinals of this list are silent.
+So large cardinals do decide natural statements about sets of reals that have a simple definition. CH speaks about *all* sets of reals, and there the large cardinals of this list are silent.
 
 ## HOD, Ultimate L and exacting cardinals
 

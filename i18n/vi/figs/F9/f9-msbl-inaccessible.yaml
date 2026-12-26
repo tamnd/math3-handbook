@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-msbl-inaccessible.py in Vietnamese.
+alt:
+  f9-msbl-inaccessible: "Một cây nhị phân với gốc ở trên cùng và bốn tầng nằm dưới gốc. Tại mỗi đỉnh, một cạnh đi sang trái và một cạnh đi sang phải, và hai cạnh đầu tiên có các dấu 0 và 1. Một đường đậm từ gốc đi sang phải, sang trái, sang phải rồi lại sang phải. Các dấu chấm nối tiếp đường này đến tên t. Các đường nét chấm bên dưới tầng cuối cùng cho thấy cây còn tiếp tục đến tầng lambda."

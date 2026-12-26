@@ -4779,6 +4779,10 @@ Words of the running text:
 | step, support (of an iteration) | bước; giá (của phép lặp) |
 | splitting (of a surjective homomorphism); generator; basis element | phép tách; phần tử sinh; phần tử cơ sở |
 | supercompact cardinal; measurable cardinal; stationary set | bản số siêu compact; bản số đo được; tập dừng |
+| large set, small set (for an ultrafilter); two-valued measure | tập lớn, tập nhỏ; độ đo hai giá trị |
+| exacting cardinal; extendible cardinal; Ultimate $L$; dichotomy theorem | bản số khắt khe; bản số mở rộng được; $L$ tối hậu; định lý phân đôi |
+| ultrapower axiom; set-like relation; restriction (of an embedding) | tiên đề siêu lũy thừa; quan hệ giống tập; thu hẹp |
+| seed (of a computation); instance (of a Lean theorem); preprint | giá trị khởi đầu; thể hiện; bản thảo công bố trước |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
