@@ -1,0 +1,12 @@
+key: hammersley1950
+type: article
+authors: [J. M. Hammersley]
+title: On estimating restricted parameters
+journal: "Journal of the Royal Statistical Society. Series B"
+volume: 12
+number: 2
+year: 1950
+pages: 192-229
+doi: 10.1111/j.2517-6161.1950.tb00056.x
+open: false
+note: On estimates of a parameter that can take only some values, such as whole numbers. A source of the lower bound for the variance without derivatives. A discussion follows on pages 230-240.
