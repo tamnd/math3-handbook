@@ -2,7 +2,7 @@
 title: Wrapping a key
 ---
 
-A public-key operation costs a power modulo a number of thousands of bits, and a ciphertext of RSA has the size of $N$ whatever the message. A symmetric cipher of Chapter 3 is far faster and adds only a few bytes. So real systems use the public key only to send a fresh symmetric key, and the symmetric cipher carries the message, as @fig:rsac-hybrid shows. This section defines the first half and proves that the pair is secure when each half is.
+A public-key operation costs a power modulo a number with thousands of bits, and a ciphertext of RSA has the size of $N$ whatever the message. A symmetric cipher of Chapter 3 is far faster and adds only a few bytes. So real systems use the public key only to send a fresh symmetric key, and the symmetric cipher carries the message, as @fig:rsac-hybrid shows. This section defines the first half and proves that the pair is secure when each half is.
 
 ## Key encapsulation
 
@@ -31,7 +31,7 @@ Let $(\mathrm{Gen}_K, \mathrm{Encaps}, \mathrm{Decaps})$ be a mechanism with key
 Correctness follows from that of the two parts. Each message gets a fresh key, so the cipher only needs to resist one challenge. Its security under chosen ciphertexts is that of @def:symc-cca, where the adversary may also ask for encryptions, but the proof below asks only for decryptions.
 
 ::: theorem thm:rsac-hybrid (The hybrid scheme is CCA-secure)
-For each adversary $\mathcal{A}$ against the hybrid scheme in the game of @def:rsac-pke-security with chosen ciphertexts, there are adversaries $\mathcal{B}_1$ against the mechanism and $\mathcal{B}_2$ against the cipher, each with about the running time of $\mathcal{A}$, such that
+For each adversary $\mathcal{A}$ against the hybrid scheme in the game of @def:rsac-pke-security with chosen ciphertexts, there are adversaries $\mathcal{B}_1$ against the mechanism and $\mathcal{B}_2$ against the cipher with about the running time of $\mathcal{A}$ and
 $$ \mathrm{Adv}(\mathcal{A}) \le 2\,\mathrm{Adv}_{KEM}(\mathcal{B}_1) + \mathrm{Adv}_{S}(\mathcal{B}_2) . $$ {#eq:rsac-hybrid-bound}
 So if the mechanism and the cipher are CCA-secure, so is the hybrid scheme, and by @prop:rsac-one-message it stays so for many challenges.
 :::
