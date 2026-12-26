@@ -6,7 +6,7 @@ A blurred photograph is a sharp one seen through a matrix. In one dimension, let
 $$ b = A x , \qquad a_{ij} = \frac{1}{s \sqrt{2 \pi}} \exp\Bigl( -\frac{(i - j)^{2}}{2 s^{2}} \Bigr) , \qquad s = 3 . $$ {#eq:svdc-blur}
 The function `Blur(64, 3)` builds this matrix. It is symmetric and positive definite, so in exact arithmetic its rank is 64. @fig:svdc-opening shows its singular values as computed in double precision.
 
-The largest value is $\sigma_1 = 0.9903$. From $\sigma_{30}$ on, each value is smaller than the one before by a factor that grows from about 1.8 to almost 4. Near $\sigma_{61} \approx 2 \cdot 10^{-16}$ the fall stops, and the last values level off near $5 \cdot 10^{-17}$. The computed ones have hit the level of rounding: a change in the entries of the size of one rounding error moves some of them by 10% or more.
+The largest value is $\sigma_1 = 0.9903$. From $\sigma_{30}$ on, each value is smaller than the one before by a factor that grows from about 1.8 to almost 4. Near $\sigma_{61} \approx 2 \cdot 10^{-16}$ the fall stops, and the last values level off near $5 \cdot 10^{-17}$. The computed ones have hit the level of rounding: a change in the entries of the size of one rounding error moves some of them by several percent or more.
 
 So what is the rank of this matrix? Three answers are reasonable.
 

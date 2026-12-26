@@ -5,7 +5,7 @@ title: The singular value decomposition
 @fig:svdc-opening shows the singular values of a blurring matrix of order 64. They fall from 1 to below $10^{-16}$, and the last ones are noise.
 
 ::: figure fig:svdc-opening {fig=c3-svdc-opening width=0.9}
-The singular values of the Gaussian blurring matrix of order 64 of @sec:svdc-opening, computed in double precision, on a log scale (accent dots). The grey circles are the singular values of the same matrix after each entry was multiplied by $1 + 2^{-53} r$ with $r$ random in $(-1, 1)$. The two sets agree to 1% down to $\sigma_{60}$; beyond, they differ by 2% to 26%. The dashed line is $64 \varepsilon_{\mathrm{mach}} \sigma_1 \approx 1.4 \cdot 10^{-14}$, with 57 values above it.
+The singular values of the Gaussian blurring matrix of order 64 of @sec:svdc-opening, computed in double precision, on a log scale (accent dots). The grey circles are the singular values of the same matrix after each entry was multiplied by $1 + 2^{-53} r$ with $r$ random in $(-1, 1)$. The two sets agree to 2% down to $\sigma_{60}$; beyond, some of the values differ by several percent or more. The dashed line is $64 \varepsilon_{\mathrm{mach}} \sigma_1 \approx 1.4 \cdot 10^{-14}$, with 57 values above it.
 :::
 
 A1 proved that every matrix has a singular value decomposition $A = U \Sigma V^{\mathsf T}$ and read off from it the rank, the norms and the best approximations of lower rank. It computed the factors by the one-sided Jacobi method. This chapter computes them the way libraries do, and asks what the computed numbers mean.
