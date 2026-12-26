@@ -121,8 +121,7 @@ $$ |\Gamma(\sigma + it)| = \sqrt{2\pi} \, |t|^{\sigma - 1/2} \, e^{-\pi |t|/2} \
 ::: proof
 Since $\Gamma(\bar z) = \overline{\Gamma(z)}$, it is enough to take $t \ge 1$. Let $z = \sigma + it$ and $\theta = \operatorname{Arg} z = \frac\pi2 - \arctan \frac\sigma t$. For $t \ge 1$ this angle is at most $\pi - \delta$ with a $\delta > 0$ that depends only on $\sigma_1$. So @thm:eums-stirling with $m = 1$ gives
 $$ \ln |\Gamma(z)| = \Big( \sigma - \frac12 \Big) \ln |z| - t \theta - \sigma + \frac12 \ln 2\pi + O \Big( \frac1t \Big) , $$
-because the real part of $(z - \frac12) \operatorname{Log} z$ is $(\sigma - \frac12) \ln |z| - t \theta$.
-All constants depend only on $\sigma_1$ and $\sigma_2$. Here $\ln |z| = \ln t + \frac12 \ln(1 + \sigma^2/t^2) = \ln t + O(t^{-2})$. From $|\arctan u - u| \le \frac13 |u|^3$ we get $t \theta = \frac{\pi t}{2} - \sigma + O(t^{-2})$. So
+because the real part of $(z - \frac12) \operatorname{Log} z$ is $(\sigma - \frac12) \ln |z| - t \theta$. All constants depend only on $\sigma_1$ and $\sigma_2$. Here $\ln |z| = \ln t + \frac12 \ln(1 + \sigma^2/t^2) = \ln t + O(t^{-2})$. From $|\arctan u - u| \le \frac13 |u|^3$ we get $t \theta = \frac{\pi t}{2} - \sigma + O(t^{-2})$. So
 $$ \ln |\Gamma(\sigma + it)| = \Big( \sigma - \frac12 \Big) \ln t - \frac{\pi t}{2} + \frac12 \ln 2\pi + O \Big( \frac1t \Big) , $$
 and the exponential of a term $O(1/t)$ is $1 + O(1/t)$ for $t \ge 1$.
 :::

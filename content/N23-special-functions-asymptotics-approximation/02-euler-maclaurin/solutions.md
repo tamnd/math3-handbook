@@ -214,7 +214,7 @@ So $S_N \to \frac{1}{24} - \frac{1}{8\pi} = 0.0018779$.
 | $14.134725$ | $1.24 \cdot 10^{-7}$ | $3.1 \cdot 10^{-8}$ |
 | $14.17$ | $0.0280588$ | $3.2 \cdot 10^{-8}$ |
 
-2. They prove that $|\zeta|$ is at least $0.027$ at the two outer points and at most $1.6 \cdot 10^{-7}$ at the middle one. This is no proof of a zero, since a small value need not be 0. A proof needs a change of sign of a real function as in @sec:eums-link-zeta, or Rouché's theorem on a small circle, where $|Z_5|$ is larger than the error bound.
+2. They prove that $|\zeta|$ is at least $0.027$ at the two outer points and at most $1.6 \cdot 10^{-7}$ at the middle one. This is no proof of a zero, since a small value need not be 0. A proof needs a change of sign of a real function with the same absolute value, or Rouché's theorem on a small circle, where $|Z_5|$ is larger than the error bound.
 3. With $m = 10$ the value is $1.124 \cdot 10^{-7}$ and the bound is $4.7 \cdot 10^{-13}$. The value stays, because the point is not the zero. The zero is at $t = 14.1347251417$ to ten decimals.
 :::
 

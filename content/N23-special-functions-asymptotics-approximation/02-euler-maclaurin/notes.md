@@ -16,7 +16,7 @@ Giovanni Plana published the formula of @sec:eums-abel-plana in 1820, and Niels 
 
 Chapter 5 of this volume makes the notion of an asymptotic series precise. The rule of @sec:eums-divergence, to stop before the least term, is the start of the theory of exponentially small errors there. Chapters 7 and 11 integrate along vertical lines, and they need @cor:eums-vertical for the convergence. The trapezoidal rule on a contour gives numerical inverse Laplace transforms in Chapter 10.
 
-In number theory, the size of $\Gamma$ on vertical lines is in every proof that uses the functional equation of $\zeta$. There @thm:eums-zeta is the usual way to compute $\zeta$ and the zeros at a small height (@sec:eums-link-zeta).
+In number theory, the size of $\Gamma$ on vertical lines is in every proof that uses the functional equation of $\zeta$. There @thm:eums-zeta is the usual way to compute $\zeta$ and the zeros at a small height.
 
 ## Other books
 
