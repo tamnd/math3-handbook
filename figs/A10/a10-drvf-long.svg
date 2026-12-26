@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.78pt" height="132.55pt" viewBox="0 0 377.78 132.55">
 <!-- figure a10-drvf-long from figs/A10/a10-drvf-long.py, function long; fig:drvf-long -->
-<metadata id="m3-figure">{"name": "a10-drvf-long", "source": "figs/A10/a10-drvf-long.py", "function": "long", "labels": ["fig:drvf-long"], "sha256": "1577c2c190e361b07dd6d7a76d08b0d6fca691e49c92c9a431cd48d6ce55f6b1"}</metadata>
+<metadata id="m3-figure">{"name": "a10-drvf-long", "source": "figs/A10/a10-drvf-long.py", "function": "long", "labels": ["fig:drvf-long"], "sha256": "1577c2c190e361b07dd6d7a76d08b0d6fca691e49c92c9a431cd48d6ce55f6b1", "alt": "Three rows. The first row is 0, F of A, F of B, F of C with arrows between them. The second and the third row have the first and the second derived functor at A, B and C. Colored arrows with the name delta lead from the right end of a row, around and down, to the left end of the next row. Dots follow after the third row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

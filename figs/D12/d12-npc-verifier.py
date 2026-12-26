@@ -21,7 +21,7 @@ POS = {v: (0.55 * math.cos(math.pi / 2 + 2 * math.pi * v / N), 0.55 * math.sin(m
 
 ALT = ("Left: an instance, a graph on the vertices 0 to 5 with the edges "
        + ", ".join(f"{u}{v}" for u, v in EDGES) + ", and the number k = 4. Below it, a certificate, the list 1, 2, 4, "
-       "5. Arrows lead from both into a box marked verifier, with a clock that allows at most p(n) steps. An arrow "
+       "5. Arrows lead from both into a box marked verifier V, at most p(n) steps. An arrow "
        "leads out to the answer yes, since the four vertices are pairwise adjacent.")
 
 

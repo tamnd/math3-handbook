@@ -59,10 +59,10 @@ for a in PTS:
 assert DROP is not None and len(CHAIN) >= 3
 KEPT = CHAIN[:-1]
 
-ALT = ("Left: twelve dots, with a closed convex polygon through some of them; the polygon corners are filled dots and "
-       "the dots inside are hollow. Right: the same dots. A chain of solid segments runs from the leftmost dot to the "
-       "right; its last segment and a dashed segment to the next dot form a right turn, and a new solid segment runs "
-       "to the new dot r.")
+ALT = ("Left: twelve dots, with a closed convex polygon through some of them; the polygon corners are filled dots "
+       "and the dots inside are hollow. Right: the same dots. A solid segment runs from the leftmost dot to the next "
+       "corner of the chain. Two dashed segments, from this corner up to a dot q and from q down to a dot r, form a "
+       "right turn, and a new solid segment runs from the corner to r.")
 
 
 @figure("d11-cgeo-hull", size=(FULL, 2.2), panels=2, alt=ALT)

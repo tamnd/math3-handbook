@@ -39,9 +39,9 @@ SIGMA, TENTS = FAMILIES[0]
 assert SIGMA == tuple(range(N))
 assert all(p == [(x, 2 * i - abs(x)) for x in range(-2 * i, 2 * i + 1)] for i, p in enumerate(TENTS))
 
-ALT = ("Four nested tents drawn on a grid of diagonal steps above a base line: a single point at the origin, and "
-       "three paths that go straight up and straight down, from the points -2, -4, -6 to the points 2, 4, 6 on the "
-       "base line. The paths are coloured and do not touch.")
+ALT = ("Four nested tents above a base line: a single point at the origin, and three paths that go straight up and "
+       "straight down, from the points -2, -4, -6 to the points 2, 4, 6 on the base line. The paths are coloured and "
+       "do not touch.")
 
 
 @figure("d2-lgv-hankel-dyck", size=(FULL, 1.6), alt=ALT)

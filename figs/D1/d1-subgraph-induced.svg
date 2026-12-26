@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.48pt" height="129.63pt" viewBox="0 0 346.48 129.63">
 <!-- figure d1-subgraph-induced from figs/D1/d1-subgraph-induced.py, function subgraphs; fig:subgraph-induced -->
-<metadata id="m3-figure">{"name": "d1-subgraph-induced", "source": "figs/D1/d1-subgraph-induced.py", "function": "subgraphs", "labels": ["fig:subgraph-induced"], "sha256": "2ecf151c2f395fe6d84984a458f85e198ea94cc9745dca907bcaa16cae4a23f5", "alt": "Three drawings of five dots 1 to 5, with 1, 2, 3, 4 at the corners of a square and 5 above it as the top of a house. Left, G: the four sides of the square, the diagonal 1-3, and the edges 3-5 and 4-5. Middle, H: only the edges 1-2, 2-3 and 3-4; vertex 5 and its edges are light. Right, G[S]: the four sides and the diagonal, with vertex 5 light."}</metadata>
+<metadata id="m3-figure">{"name": "d1-subgraph-induced", "source": "figs/D1/d1-subgraph-induced.py", "function": "subgraphs", "labels": ["fig:subgraph-induced"], "sha256": "d8a04644a6bdefbd65e74dafe2271a519e6d777e860bcba9d45490165ce7f5b0", "alt": "Three drawings of five dots 1 to 5, with 1, 2, 3, 4 at the corners of a square and 5 above it as the top of a house. Left, G: the four sides of the square, the diagonal 1-3, and the edges 3-5 and 4-5. Middle, H: only the edges 1-2, 2-3 and 3-4; the edges 1-3 and 1-4 are dashed; vertex 5 and its edges are light. Right, G[S]: the four sides and the diagonal, with vertex 5 light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

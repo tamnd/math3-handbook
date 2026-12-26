@@ -48,9 +48,9 @@ assert D2 == Fr(25, 36) and PAIRS[1][0] > D2
 assert P0 == G and L0 == frozenset({MA, MB}) and len(L0) == 2
 FOOT = (G[0], MA[1])
 
-ALT = ("A triangle with its three medians meeting at the centroid G. The midpoints of the sides are marked, and the "
-       "three lines through two midpoints are drawn dashed. The dashed line through the midpoints of the two upper "
-       "sides is drawn thick, and a short segment with a right angle mark joins G to it: G and this line are the "
+ALT = ("A triangle with its three medians meeting at the centroid P. The midpoints of the sides are marked, with the "
+       "three lines through two of them. The line l through the midpoints of the two upper sides is drawn thick, the "
+       "other two are dashed, and a short segment with a right angle mark joins P to l: P and this line are the "
        "closest pair of a point and a line.")
 
 
