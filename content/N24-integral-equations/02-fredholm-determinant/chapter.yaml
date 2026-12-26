@@ -1,0 +1,5 @@
+title: "Fredholm equations and the Fredholm determinant"
+budget: 38
+concepts: [degenerate-kernel, weakly-singular-kernel, transposed-kernel, characteristic-value, hadamard-determinant-inequality, fredholm-determinant, fredholm-minor, regularized-determinant, determinant-trace-class]
+figures: [n24-fdet-sine, n24-fdet-matrices, n24-fdet-degenerate, n24-fdet-weak, n24-fdet-hadamard, n24-fdet-coefficients, n24-fdet-resolvent, n24-fdet-multiplicity, n24-fdet-circle]
+sources: [fredholm1903, hadamard1893, hilbert1904, carleman1921, hilletamarkin1931, smithies1938, simon1977, simon2005, lax2002, kress2014, bornemann2010, mathlib2026]
