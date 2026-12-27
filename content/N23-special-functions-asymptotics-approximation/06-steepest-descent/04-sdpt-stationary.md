@@ -23,7 +23,7 @@ The rest in @eq:sdpt-endpoints is at most $x^{-N} \int_a^b |g_N| \, dt$. So the 
 
 ## A stationary point
 
-A point $c$ with $\varphi'(c) = 0$ is a stationary point of the phase $\varphi$. Near it the wave $e^{ix\varphi}$ stops to oscillate on an interval with a length of order $\frac{1}{\sqrt x}$, as @fig:sdpt-fresnel shows. So we expect a term of order $\frac{1}{\sqrt x}$, larger than the terms of the end points.
+A point $c$ with $\varphi'(c) = 0$ is a stationary point of the phase $\varphi$. Near it the wave $e^{ix\varphi}$ does not oscillate on an interval with a length of order $\frac{1}{\sqrt x}$, as @fig:sdpt-fresnel shows. So we expect a term of order $\frac{1}{\sqrt x}$, larger than the terms of the end points.
 
 ::: figure fig:sdpt-fresnel {fig=n23-sdpt-fresnel width=0.95}
 Left: $\cos(100 t^2)$ on $[0, 1]$. Right: the integral $\int_0^u \cos(100 t^2) \, dt$ as a function of $u$. It gets its value on the first arch, and then it oscillates around the dashed level $\frac12 \sqrt{\frac{\pi}{200}} = 0.0627$.
@@ -65,7 +65,7 @@ The function $\psi$ is smooth, and $\psi(c) = |\varphi''(c)| > 0$. So $y(t) = (t
 
 *Two parts.* Let $\chi$ be a smooth function with $0 \le \chi \le 1$ that is 1 near $c$ and 0 outside a compact subset of the interior of $J$ (@exr:tay-bump). Then $g = \chi g + (1 - \chi) g$. On the support of $(1 - \chi) g$ the function $\varphi'$ has no zero. So by part 2 of @prop:sdpt-endpoints this part of the integral is $O(x^{-N})$ for each $N$. In the other part we substitute $y = y(t)$. With
 $$ h(y) = \frac{\chi(t) g(t)}{y'(t)} , \qquad \text{and } h(y) = 0 \text{ for } y \notin y(J) , $$ {#eq:sdpt-h}
-the function $h$ is smooth with compact support (@thm:inverse-function), and
+the function $h$ is smooth with compact support (@thm:inverse-function, @rem:inv-ck), and
 $$ \int \chi g \, e^{ix\varphi} \, dt = e^{ix\varphi(c)} \int_{-\infty}^\infty h(y) \, e^{i\sigma x y^2/2} \, dy . $$
 @lem:sdpt-quadratic gives the expansion with $a_k = \sqrt{|\varphi''(c)|} \, \frac{1}{k!} \big( \frac{i\sigma}2 \big)^k h^{(2k)}(0)$. Since $h(0) = g(c)/\sqrt{|\varphi''(c)|}$, we get $a_0 = g(c)$.
 

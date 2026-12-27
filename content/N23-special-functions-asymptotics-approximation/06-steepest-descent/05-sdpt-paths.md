@@ -23,7 +23,7 @@ So inside $V$ the following holds.
 :::
 
 ::: proof
-The function $f(z_0) - f$ has a zero of order 2 at $z_0$. By @thm:argp-local-form it is $w^2$ near $z_0$ with a holomorphic $w$, $w(z_0) = 0$ and $w'(z_0) \ne 0$. By @thm:argp-inverse, $w$ maps a neighborhood $V$ of $z_0$ conformally onto a disc $|w| < \rho$. If we differentiate @eq:sdpt-square twice at $z_0$, we get $f''(z_0) = -2w'(z_0)^2$.
+The function $f(z_0) - f$ has a zero of order 2 at $z_0$. By @thm:argp-local-form it is $w^2$ near $z_0$ with a holomorphic $w$, $w(z_0) = 0$ and $w'(z_0) \ne 0$. By @thm:argp-local-form with $m = 1$, $w$ is one-to-one near $z_0$. So by @thm:argp-inverse it maps a neighborhood $V$ of $z_0$ conformally onto a disc $|w| < \rho$. If we differentiate @eq:sdpt-square twice at $z_0$, we get $f''(z_0) = -2w'(z_0)^2$.
 
 In the $w$-plane $\operatorname{Re} f - \operatorname{Re} f(z_0) = -\operatorname{Re} w^2$ and $\operatorname{Im} f - \operatorname{Im} f(z_0) = -\operatorname{Im} w^2$. With $w = u + iv$ the first is 0 on the lines $v = \pm u$. The second is 0 on the axes. The inverse of $w$ takes these lines to smooth curves, and it preserves angles (@thm:conf-holomorphic-conformal). On the real axis $-\operatorname{Re} w^2 = -u^2$ decreases on both sides of 0, and on the imaginary axis it is $v^2$. A direction $\omega$ at $z_0$ belongs to the real axis if $w'(z_0) \, \omega$ is real, and then $f''(z_0) \, \omega^2 = -2 (w'(z_0) \omega)^2 < 0$. On the imaginary axis $w'(z_0) \, \omega$ is imaginary, and the sign changes.
 :::
@@ -49,7 +49,7 @@ Let $f$ and $g$ be holomorphic in an open set that contains the path $\Gamma$. L
 
 1. Near $z_0$ the path is smooth with the unit direction $\omega$ at $z_0$, and $\operatorname{Re} (f''(z_0) \, \omega^2) < 0$.
 2. $\int_\Gamma |g \, e^{x_0 f}| \, |dz| < \infty$ for some $x_0 \ge 0$.
-3. For each arc of $\Gamma$ that contains $z_0$ as an interior point, the supremum of $\operatorname{Re} f$ on the rest of $\Gamma$ is less than $\operatorname{Re} f(z_0)$.
+3. For each arc of $\Gamma$ that contains $z_0$ as an interior point, the supremum of $\operatorname{Re} f$ on the rest of $\Gamma$ is less than $\operatorname{Re} f(z_0)$. Here an arc is given by an interval of the parameter, so a path that passes $z_0$ two times is excluded.
 
 Then as $x \to \infty$
 $$ \int_\Gamma g \, e^{xf} \, dz = e^{x f(z_0)} \sqrt{\frac{2\pi}{-x f''(z_0)}} \; \Big( g(z_0) + O \Big( \frac1x \Big) \Big) . $$ {#eq:sdpt-saddle}
@@ -84,7 +84,7 @@ To use the theorem we need four steps.
 3. Move the path so that it goes from valley to valley through one or more saddle points. Show with Cauchy's theorem that this is allowed.
 4. Prove that $\operatorname{Re} f$ is smaller on the rest of the new path.
 
-Step 4 often needs the most work. A vertical line, a circle or a polygon through the saddle point can be better than the true path of steepest descent, because the bound for $\operatorname{Re} f$ is easier there.
+Step 4 often needs the most work. The bound for $\operatorname{Re} f$ is often easier on a vertical line, a circle or a polygon.
 
 ::: remark rem:sdpt-double (Higher order)
 If $f'$ has a zero of order $m - 1 \ge 2$ at $z_0$, then $f = f(z_0) - w^m$ near $z_0$ with a conformal $w$. Now there are $m$ valleys. A path that goes from one valley to another one consists of two rays in the $w$-plane, and @thm:sdpt-laplace with $\mu = m$ applies to each of them. If $g(z_0) \ne 0$, the two leading terms do not cancel, since their directions are different. @prop:sdpt-cauchy-bessel is a case with $m = 3$.

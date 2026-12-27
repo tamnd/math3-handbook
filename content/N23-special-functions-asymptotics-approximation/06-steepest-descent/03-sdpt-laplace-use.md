@@ -70,13 +70,13 @@ $$ \varphi(t) \ge \tfrac14 \lambda |t|^2 \quad \text{and} \quad |g(t)| \le |g(0)
 $$ x^{d/2} \int_{|t| \le \delta} g(t) \, e^{-x\varphi(t)} \, dt = \int_{|s| \le \delta \sqrt x} g \Big( \frac{s}{\sqrt x} \Big) \, e^{-x \varphi(s/\sqrt x)} \, ds . $$
 For a fixed $s$ the integrand tends to $g(0) \, e^{-s^{\mathsf T} H s / 2}$, and its modulus is at most $(|g(0)| + 1) \, e^{-\lambda |s|^2/4}$. By @thm:mct-dominated the limit is $g(0) \int e^{-s^{\mathsf T} H s/2} \, ds$.
 
-*The Gaussian integral.* Let $H = O^{\mathsf T} \Lambda O$ with an orthogonal matrix $O$ and the diagonal matrix $\Lambda$ of the eigenvalues $\lambda_1, \dots, \lambda_d$. The substitution $s \mapsto O^{\mathsf T} s$ does not change the volume. So by @thm:fub-tonelli the integral is $\prod_j \int_{-\infty}^\infty e^{-\lambda_j s^2/2} \, ds = \prod_j \sqrt{2\pi/\lambda_j} = \frac{(2\pi)^{d/2}}{\sqrt{\det H}}$.
+*The Gaussian integral.* We use @prop:gaussian-integral-rn with the matrix $\frac12 H$, whose determinant is $2^{-d} \det H$. The integral is $\frac{(2\pi)^{d/2}}{\sqrt{\det H}}$.
 :::
 
 ::: example ex:sdpt-trinomial (Three equal parts)
 Euler's beta integral has a form for the triangle $D$ of the points $(u, v)$ with $u, v > 0$ and $u + v < 1$. With $w = 1 - u - v$,
 $$ \iint_D (uvw)^n \, du \, dv = \frac{(n!)^3}{(3n + 2)!} . $$
-To see this, put $v = (1 - u) s$ and use @prop:gz-beta-gamma two times. Outside $D$ we put $g = 0$. Here $\varphi = -\ln(uvw)$ is smallest at $u = v = w = \frac13$, with $\varphi = 3 \ln 3$. The second derivatives there are $\varphi_{uu} = \varphi_{vv} = \frac{1}{u^2} + \frac{1}{w^2} = 18$ and $\varphi_{uv} = \frac{1}{w^2} = 9$. So $\det H = 243$, and the integral is asymptotic to $27^{-n} \, \frac{2\pi}{9\sqrt3 \, n}$. Since $(3n + 2)(3n + 1) \sim 9n^2$,
+To see this, put $v = (1 - u) s$ and use @prop:gz-beta-gamma two times. Outside $D$ we put $g = 0$ and $\varphi = 4 \ln 3$. Here $\varphi = -\ln(uvw)$ is smallest at $u = v = w = \frac13$, with $\varphi = 3 \ln 3$. The second derivatives there are $\varphi_{uu} = \varphi_{vv} = \frac{1}{u^2} + \frac{1}{w^2} = 18$ and $\varphi_{uv} = \frac{1}{w^2} = 9$. So $\det H = 243$, and the integral is asymptotic to $27^{-n} \, \frac{2\pi}{9\sqrt3 \, n}$. Since $(3n + 2)(3n + 1) \sim 9n^2$,
 $$ \frac{(3n)!}{(n!)^3} \sim \frac{\sqrt 3}{2\pi n} \, 27^n . $$ {#eq:sdpt-trinomial}
 For $n = 10$ the left side is $5550996791340$, and the right side is larger by $2.2\%$.
 :::

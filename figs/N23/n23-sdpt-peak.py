@@ -45,11 +45,13 @@ def peak(left, right):
             left.segment((t, 0.6), at, color=col, width=0.5)
             left.label(at, f"n = {n}", pos="right" if t > 0 else "left", size="scriptsize", color=col, gap=2)
     left.label((0.36, f(0.36, 10)), "n = 10", pos="right", size="scriptsize", color="series1", gap=5)
-    right.axes(-3, 3, 0, 1.05, xlabel="s", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1], over=0.12, zero="0")
-    for n, col, at in ((2, "series4", -0.95), (10, "series1", 1.0)):
+    right.axes(-3, 3, 0, 1.05, xlabel="s", ylabel="", xticks=[-2, -1, 1, 2], yticks=[], over=0.12, zero="0")
+    right.label((0, 1), "1", pos="above left", size="scriptsize", gap=5)
+    for n, col in ((2, "series4"), (10, "series1")):
         r = min(3.0, math.sqrt(n))
         right.function(lambda s, n=n: f(s / math.sqrt(n), n), -r, r, n=300, color=col, width=1.2)
-        right.label((at, f(at / math.sqrt(n), n)), f"n = {n}", pos="left" if at < 0 else "below left", size="scriptsize",
-                    color=col, gap=4)
+    right.label((-0.95, f(0.95 / math.sqrt(2), 2)), "n = 2", pos="right", size="scriptsize", color="series4", gap=5)
+    right.segment((-1.3, f(1.3 / math.sqrt(10), 10)), (-1.75, 0.45), color="series1", width=0.5)
+    right.label((-1.75, 0.45), "n = 10", pos="left", size="scriptsize", color="series1", gap=2)
     right.function(lambda s: math.exp(-s * s), -3, 3, n=300, color="ink", width=0.9, dash="dashed")
     right.label((0.75, math.exp(-0.5625)), "e^{-s^2}", pos="right", size="scriptsize", gap=4)
