@@ -8631,3 +8631,57 @@
     vi: [đặc trưng Euler của các tập định nghĩa được]
   home: F8/13-o-minimality/07-omin-dimension
   prerequisites: [cell-decomposition, o-minimal-dimension]
+- id: uncountably-categorical-theory
+  term:
+    en: uncountably categorical theory
+    vi: lý thuyết phạm trù ở các cỡ không đếm được
+  forms:
+    en: [uncountably categorical theories, uncountably categorical]
+    vi: [các lý thuyết phạm trù ở các cỡ không đếm được]
+  home: F8/11-morley-theorem/01-mcat-opening
+  prerequisites: [categorical-theory]
+- id: skolem-expansion
+  term:
+    en: Skolem expansion
+    vi: mở rộng Skolem
+  forms:
+    en: [Skolem expansions]
+    vi: [các mở rộng Skolem]
+  home: F8/11-morley-theorem/02-mcat-ehrenfeucht-mostowski
+  prerequisites: [skolem-function]
+- id: ehrenfeucht-mostowski-model
+  term:
+    en: Ehrenfeucht-Mostowski model
+    vi: mô hình Ehrenfeucht-Mostowski
+  forms:
+    en: [Ehrenfeucht-Mostowski models]
+    vi: [các mô hình Ehrenfeucht-Mostowski]
+  home: F8/11-morley-theorem/02-mcat-ehrenfeucht-mostowski
+  prerequisites: [indiscernible-sequence, skolem-expansion]
+- id: prime-model-over-set
+  term:
+    en: prime model over a set
+    vi: mô hình nguyên tố trên một tập
+  forms:
+    en: [prime models over a set, prime models over sets]
+    vi: [các mô hình nguyên tố trên một tập]
+  home: F8/11-morley-theorem/04-mcat-prime
+  prerequisites: [isolated-type, omega-stable-theory]
+- id: vaughtian-pair
+  term:
+    en: Vaughtian pair
+    vi: cặp Vaught
+  forms:
+    en: [Vaughtian pairs]
+    vi: [các cặp Vaught]
+  home: F8/11-morley-theorem/05-mcat-vaughtian
+  prerequisites: [elementary-substructure]
+- id: morley-theorem
+  term:
+    en: Morley's categoricity theorem
+    vi: định lý phạm trù của Morley
+  forms:
+    en: [Morley's theorem]
+    vi: [định lý Morley]
+  home: F8/11-morley-theorem/08-mcat-theorem
+  prerequisites: [uncountably-categorical-theory, vaughtian-pair, omega-stable-theory, strongly-minimal-set]
