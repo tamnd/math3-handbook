@@ -72,7 +72,7 @@ u^p = 1 + p \cdot p^jv + \binom p2 p^{2j}v^2 + \dots + p^{pj}v^p .
 $$
 Mọi hạng tử sau hạng tử thứ hai là bội của $p^{j+2}$, vì $p$ lẻ. Vậy $p^{j+1}$ là lũy thừa chính xác của $p$ trong $u^p - 1$, và $j + 1 \ge n - 1$. Vì $u \not\equiv 1$, ta được $j = n - 2$. Vậy $u \equiv 1 + vp^{n-2}$. Một lũy thừa $t^k$ tác động bởi $u^k \equiv 1 + kvp^{n-2}$. Chọn $k$ với $kv \equiv 1 \pmod p$ và thay $t$ bằng $t^k$. Khi đó $u = 1 + p^{n-2}$.
 
-*Bước 1, $p = 2$.* Lúc này $(u - 1)(u + 1)$ là một bội của $2^{n-1}$, và một trong hai nhân tử chẵn này không chia hết cho 4. Vậy nhân tử kia là một bội của $2^{n-2}$, và $u \equiv \pm 1 \pmod{2^{n-2}}$. Modulo $2^{n-1}$, các giá trị có thể là $-1$, $1 + 2^{n-2}$ và $-1 + 2^{n-2}$. Với $n = 3$, hai giá trị sau là $-1$ và $1$, nên chỉ còn lại $u = -1$.
+*Bước 1, $p = 2$.* Lúc này $(u - 1)(u + 1)$ là một bội của $2^{n-1}$, và một trong hai nhân tử chẵn này không chia hết cho 4. Vậy nhân tử kia là một bội của $2^{n-2}$, và $u \equiv \pm 1 \pmod{2^{n-2}}$. Modulo $2^{n-1}$, các giá trị có thể là $-1$, $1 + 2^{n-2}$ và $-1 + 2^{n-2}$. Với $n = 3$, hai giá trị cuối là $-1$ và $1$, nên chỉ còn lại $u = -1$.
 
 *Bước 2.* Phần tử $t^p$ nằm trong $A$ và giao hoán với $t$. Một lũy thừa $r^i$ giao hoán với $t$ khi và chỉ khi $i(u - 1) \equiv 0 \pmod{p^{n-1}}$.
 
@@ -128,7 +128,7 @@ Vậy $p = 2$. Theo bước thứ nhất của chứng minh trước, phần t�
 Còn phải loại trừ $|U| \ge 4$. Khi đó $a \ge 3$. Nếu $U$ có hai phần tử cấp 2, thì chúng là $-1$ và $-1 + 2^{a-1}$, và tích của chúng là $1 - 2^{a-1} \equiv 1 + 2^{a-1}$, và giá trị này không được phép. Nếu $U$ chỉ có một phần tử cấp 2, thì nó có một phần tử $v$ cấp 4, và $v^2$ là $-1$ hoặc $-1 + 2^{a-1}$. Nhưng bình phương của một số lẻ đồng dư với 1 modulo 4, còn các số này thì không.
 :::
 
-::: theorem thm:pgrp-unique-subgroup (Một nhóm con cấp p) {lean="none: không có trong Mathlib"}
+::: theorem thm:pgrp-unique-subgroup (Chỉ một nhóm con cấp p) {lean="none: không có trong Mathlib"}
 Một $p$-nhóm $P \ne 1$ có đúng một nhóm con cấp $p$ khi và chỉ khi nó là cyclic, hoặc $p = 2$ và $P$ là một nhóm quaternion suy rộng.
 :::
 
@@ -136,7 +136,7 @@ Một $p$-nhóm $P \ne 1$ có đúng một nhóm con cấp $p$ khi và chỉ khi
 Các nhóm cyclic và các nhóm $Q_{2^n}$ chỉ có một nhóm con cấp $p$, theo @prop:pgrp-two-groups. Ngược lại, giả sử $P$ chỉ có một nhóm con như thế. Nhóm $\mathbb{Z}/p \times \mathbb{Z}/p$ có $p + 1$ nhóm con cấp $p$, nên $P$ không chứa nó. Theo @lem:pgrp-no-rank-two, $P$ là cyclic hoặc là một trong các 2-nhóm của danh sách. Các nhóm $D_{2^{n-1}}$ và $SD_{2^n}$ có nhiều hơn một phần tử cấp 2, nên chỉ còn lại $Q_{2^n}$.
 :::
 
-Định lý này trở lại trong Chương 6. Ở đó, một nhóm tác động lên một nhóm khác sao cho không phần tử nào khác 1 giữ bất động một phần tử khác 1. Một nhóm như thế không thể chứa $\mathbb{Z}/p \times \mathbb{Z}/p$. Vậy các nhóm con Sylow của nó là cyclic hoặc quaternion suy rộng.
+Định lý này trở lại trong Chương 6. Ở đó, một nhóm tác động lên một nhóm khác sao cho không phần tử nào khác 1 giữ cố định một phần tử khác 1. Một nhóm như thế không thể chứa $\mathbb{Z}/p \times \mathbb{Z}/p$. Vậy các nhóm con Sylow của nó là cyclic hoặc quaternion suy rộng.
 
 ::: check chk:pgrp-cyclic
 1. $\langle r, t \mid r^8 = 1, \ t^2 = r^2, \ trt^{-1} = r^5 \rangle$ là nhóm nào trong @thm:pgrp-cyclic-maximal?

@@ -41,7 +41,7 @@ Kế hoạch là tìm các nhóm này dưới dạng các nhóm con của $S_n$ 
 
 *Cấp.* Cho $|P_k| = p^{e_k}$. Khi đó $e_0 = 0$ và $e_k = p\,e_{k-1} + 1$. Vậy $e_k = 1 + p + \dots + p^{k-1} = (p^k - 1)/(p - 1)$.
 
-*Hai khẳng định.* Chia $n$ điểm thành $a_i$ khối có kích thước $p^i$ với mỗi $i$. Nhóm $\prod_i P_i^{a_i}$ tác động trung thành, mỗi nhân tử tác động lên khối của riêng nó. Vậy nó đẳng cấu với một nhóm con của $S_n$. Cấp của nó là $p^e$ với $e = \sum_i a_ie_i$, và số này là $\nu_p(n!)$ theo @eq:pgrp-digits. Vậy nhóm con ấy là một $p$-nhóm con Sylow. Mọi $p$-nhóm con Sylow khác đều liên hợp với nó theo @thm:syl-second. Phần 1 là trường hợp $n = p^k$.
+*Hai khẳng định.* Chia $n$ điểm thành $a_i$ khối có cỡ $p^i$ với mỗi $i$. Nhóm $\prod_i P_i^{a_i}$ tác động trung thành, mỗi nhân tử tác động lên khối của riêng nó. Vậy nó đẳng cấu với một nhóm con của $S_n$. Cấp của nó là $p^e$ với $e = \sum_i a_ie_i$, và số này là $\nu_p(n!)$ theo @eq:pgrp-digits. Vậy nhóm con ấy là một $p$-nhóm con Sylow. Mọi $p$-nhóm con Sylow khác đều liên hợp với nó theo @thm:syl-second. Phần 1 là trường hợp $n = p^k$.
 :::
 
 ::: example ex:pgrp-tree (Cây với tám điểm)
@@ -110,7 +110,7 @@ for i := range e {
 }
 ```
 
-Nếu ta viết ra các quy tắc mà không có sẵn một nhóm thì sao? Khi đó thuật toán cho thấy nhóm với các phần tử sinh và các hệ thức này có nhiều nhất $p^n$ phần tử. Nó có đúng $p^n$ phần tử nếu các quy tắc nhất quán, tức là nếu việc gom một từ theo hai cách khác nhau luôn cho cùng một kết quả. Chỉ cần kiểm tra hữu hạn từ ngắn, như $g_kg_jg_i$ và $g_i^{p+1}$ [@holt2005]. Các chương trình liệt kê các nhóm cấp $p^n$ dùng các quy tắc như thế. Chúng mở rộng các nhóm nhỏ hơn bằng một tầng mới, và ở đó các điều kiện nhất quán là các phương trình tuyến tính trên $\mathbb{F}_p$.
+Nếu ta viết ra các quy tắc mà không có sẵn một nhóm thì sao? Khi đó thuật toán cho thấy nhóm với các phần tử sinh và các hệ thức này có nhiều nhất $p^n$ phần tử. Nó có đúng $p^n$ phần tử nếu các quy tắc nhất quán, tức là nếu việc gom một từ theo hai cách khác nhau luôn cho cùng một kết quả. Chỉ cần kiểm tra một số hữu hạn từ ngắn, như $g_kg_jg_i$ và $g_i^{p+1}$ [@holt2005]. Các chương trình liệt kê các nhóm cấp $p^n$ dùng các quy tắc như thế. Chúng mở rộng các nhóm nhỏ hơn bằng một tầng mới, và ở đó các điều kiện nhất quán là các phương trình tuyến tính trên $\mathbb{F}_p$.
 
 ::: check chk:pgrp-symmetric
 1. Tìm cấp và cấu trúc của một 3-nhóm con Sylow của $S_{15}$.

@@ -42,7 +42,7 @@ Vậy $C_A(t) = Z_0$. Các bình phương của các phần tử của $A$ tạo
 Vậy $P$ là một nhóm không abel có một nhóm con cyclic chỉ số 2. Theo @thm:pgrp-cyclic-maximal, nó là một trong ba nhóm trên hoặc là $M_{2^n}$. Trường hợp cuối bị loại trừ, vì $|M_{2^n} : M_{2^n}'| = 2^{n-1} \ge 8$.
 :::
 
-Chứng minh này dùng cùng phép tính cho ta $|P| = p|P'||Z(P)|$ với các nhóm có một nhóm con abel chỉ số $p$, xem @exr:pgrp-abelian-index-p. Với $p$ lẻ, có nhiều nhóm có lớp cực đại hơn hẳn. $p$-nhóm con Sylow của $S_{p^2}$ là một trong số đó, theo @exr:pgrp-sylow-p-squared. Blackburn nghiên cứu chúng vào năm 1958 [@blackburn1958].
+Chứng minh này dùng chính phép tính cho ta công thức $|P| = p|P'||Z(P)|$ với các nhóm có một nhóm con abel chỉ số $p$, xem @exr:pgrp-abelian-index-p. Với $p$ lẻ, có nhiều nhóm có lớp cực đại hơn hẳn. $p$-nhóm con Sylow của $S_{p^2}$ là một trong số đó, theo @exr:pgrp-sylow-p-squared. Blackburn nghiên cứu chúng vào năm 1958 [@blackburn1958].
 
 ## Mười bốn nhóm cấp 16
 

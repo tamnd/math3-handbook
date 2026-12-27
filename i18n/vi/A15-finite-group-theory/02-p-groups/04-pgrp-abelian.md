@@ -37,7 +37,7 @@ $$
 hạn chế khác nhau. Theo @thm:pgrp-self-centralizing, hai phần tử của $P$ có cùng hạn chế đúng khi chúng nằm trong cùng một lớp kề của $A$. Vậy $p^{n - a} \le p^{a(a-1)/2}$, và $n \le a + a(a-1)/2$.
 :::
 
-Chẳng hạn, một nhóm cấp $p^4$ có một nhóm con chuẩn tắc abel cấp $p^3$, vì $a = 2$ chỉ cho $n \le 3$. Một nhóm cấp $p^{11}$ có một nhóm con như thế cấp $p^5$, vì $a = 4$ cho $n \le 10$. Cận này có độ lớn đúng loại. Theo một định lý của Ol'shanskii, có một số $c$ sao cho với mọi $n$, có một nhóm cấp $p^n$ không có nhóm con abel nào có cấp lớn hơn $p^{c\sqrt n}$. Ta phát biểu điều này mà không chứng minh [@olshanskii1978].
+Chẳng hạn, một nhóm cấp $p^4$ có một nhóm con chuẩn tắc abel cấp $p^3$, vì $a = 2$ chỉ cho $n \le 3$. Một nhóm cấp $p^{11}$ có một nhóm con như thế cấp $p^5$, vì $a = 4$ cho $n \le 10$. Cận này đúng về bậc độ lớn. Theo một định lý của Ol'shanskii, có một số $c$ sao cho với mọi $n$, có một nhóm cấp $p^n$ không có nhóm con abel nào có cấp lớn hơn $p^{c\sqrt n}$. Ta phát biểu điều này mà không chứng minh [@olshanskii1978].
 
 ::: example ex:pgrp-extension-of-abelian (Một nhóm nhìn qua A)
 Trong $U = U_3(\mathbb{F}_p)$, các ma trận $(a, 0, c)$ tạo thành một nhóm con chuẩn tắc abel $A$ cấp $p^2$. Ta có $n = 3 = a(a + 1)/2$ với $a = 2$, nên cận trở thành đẳng thức. Thương $U/A$ cấp $p$ tác động lên $A = \mathbb{F}_p^2$ bằng các ma trận $\begin{pmatrix} 1 & 0 \\ -b & 1 \end{pmatrix}$. Đó là tất cả các ma trận tác động như phép đồng nhất trên đường thẳng $\{(0, 0, c)\}$ và trên thương.
@@ -45,7 +45,7 @@ Trong $U = U_3(\mathbb{F}_p)$, các ma trận $(a, 0, c)$ tạo thành một nh�
 
 ## Nhóm con Thompson
 
-Nhóm con chuẩn tắc abel tối đại của định lý trên không duy nhất. Trong $D_4$, cả ba nhóm con cấp 4 đều đạt yêu cầu. Một sự lựa chọn phá vỡ tính đối xứng. Khi so sánh các nhóm con khác nhau cùng chứa $P$ của một nhóm $G$, ta muốn có một nhóm con mà mọi tự đẳng cấu của $P$ đều giữ nguyên. Cách chữa là lấy tất cả các ứng viên cùng một lúc.
+Nhóm con chuẩn tắc abel tối đại của định lý trên không duy nhất. Trong $D_4$, cả ba nhóm con cấp 4 đều đạt yêu cầu. Một sự lựa chọn phá vỡ tính đối xứng. Khi so sánh các nhóm con khác nhau của một nhóm $G$ cùng chứa $P$, ta muốn có một nhóm con mà mọi tự đẳng cấu của $P$ đều giữ nguyên. Cách chữa là lấy tất cả các ứng viên cùng một lúc.
 
 ::: definition def:pgrp-thompson-subgroup (Nhóm con Thompson) {lean="none: không có trong Mathlib"}
 Cho $P$ là một $p$-nhóm, và gọi $\mathcal{A}(P)$ là tập các nhóm con abel của $P$ có cấp lớn nhất có thể. **Nhóm con Thompson** $J(P)$ là nhóm con được sinh bởi tất cả các nhóm con thuộc $\mathcal{A}(P)$.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:pgrp-opening
 1. Như trong @ex:pgrp-look-alike, $(r^is)^2 = r^i\,r^{-i}s^2 = s^2$. Vậy mọi phần tử nằm ngoài $\langle r, s^2 \rangle$ có cấp 4. Nhóm con $\langle r, s^2 \rangle$ là $\mathbb{Z}/4 \times \mathbb{Z}/2$, với ba phần tử cấp 2. Vậy $B$ có 1, 3 và 12 phần tử cấp 1, 2 và 4. Nhóm $\mathbb{Z}/4 \times \mathbb{Z}/4$ có cùng các số ấy.
-2. Theo @lem:pgrp-basic, có một nhóm con chuẩn tắc với mỗi cấp $1, p, \dots, p^n$. Nếu có đúng $n + 1$ nhóm con, thì có một nhóm con tối đại $M$ (với $n \ge 1$). Một phần tử nằm ngoài $M$ sinh ra một nhóm con không nằm trong nhóm con tối đại nào, nên nó sinh ra $P$, và $P$ là cyclic. Ngược lại, một nhóm cyclic cấp $p^n$ có đúng $n + 1$ nhóm con.
+2. Theo @lem:pgrp-basic, có một nhóm con chuẩn tắc với mỗi cấp $1, p, \dots, p^n$. Nếu có đúng $n + 1$ nhóm con, thì chỉ có một nhóm con tối đại $M$ (với $n \ge 1$). Một phần tử nằm ngoài $M$ sinh ra một nhóm con không nằm trong nhóm con tối đại nào, nên nó sinh ra $P$, và $P$ là cyclic. Ngược lại, một nhóm cyclic cấp $p^n$ có đúng $n + 1$ nhóm con.
 3. Tâm khác 1 và khác $P$. Nếu nó có cấp $p^3$, thì thương sẽ cyclic và $P$ sẽ abel. Vậy cấp của nó là $p$ hoặc $p^2$. Với $p = 2$, cả hai đều xảy ra: $D_8$ có tâm cấp 2, và $D_4 \times \mathbb{Z}/2$ có tâm cấp 4.
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:pgrp-maximal-class
 1. Một nhóm cyclic có lớp 1, nên đối lớp của nó là $n - 1$ với $n \ge 2$. Nhóm siêu đặc biệt có lớp 2 và cấp $p^{1 + 2n}$, nên đối lớp của nó là $2n - 1$.
 2. Theo @thm:pgrp-maximal-class, nó là nhị diện, nửa nhị diện hoặc quaternion suy rộng, hoặc nó abel. Một nhóm abel có thương này là $\mathbb{Z}/2 \times \mathbb{Z}/2$, với ba phần tử cấp 2. Với $D_{2^{n-1}}$, ta cần $2^{n-1} + 1 = 5$, nên $n = 3$. Với $SD_{2^n}$, ta cần $2^{n-2} + 1 = 5$, nên $n = 4$. Vậy $P$ là $D_4$ hoặc $SD_{16}$. Cấp của $P$ quyết định nó là nhóm nào trong hai nhóm.
-3. Có một nhóm con chuẩn tắc với mỗi cấp $1, 2, \dots, 2^{n-2}$, rồi ba nhóm con tối đại, và $P$. Tất cả là $(n - 1) + 3 + 1 = n + 3$.
+3. Có đúng một nhóm con chuẩn tắc với mỗi cấp $1, 2, \dots, 2^{n-2}$, rồi ba nhóm con tối đại, và $P$. Tất cả là $(n - 1) + 3 + 1 = n + 3$.
 :::
 
 ::: answer chk:pgrp-symmetric
@@ -85,7 +85,7 @@ Theo @eq:pgrp-legendre, số mũ là $50 + 25 + 12 + 6 + 3 + 1 = 97$. Trong cơ 
 ::: solution exr:pgrp-frattini-product
 Nhóm $\Phi(N)$ đặc trưng trong $N$, nên nó chuẩn tắc trong $G$ theo @lem:prim-characteristic. Giả sử $\Phi(N) \not\le \Phi(G)$. Khi đó có một nhóm con tối đại $M$ của $G$ với $\Phi(N) \not\le M$, nên $G = \Phi(N)M$. Mỗi $x \in N$ có dạng $x = ym$ với $y \in \Phi(N)$ và $m \in M$. Khi đó $m = y^{-1}x \in N \cap M$. Vậy $N = \Phi(N)(N \cap M)$. Theo @thm:pgrp-nongenerators, $N = N \cap M$, nên $\Phi(N) \le N \le M$. Đây là một mâu thuẫn.
 
-Với tích, ta được $\Phi(G) \times \Phi(H) \le \Phi(G \times H)$, vì cả hai nhân tử đều chuẩn tắc. Với chiều kia, cho $M$ tối đại trong $G$. Khi đó $M \times H$ tối đại trong $G \times H$. Vậy $\Phi(G \times H)$ nằm trong mọi $M \times H$, do đó nằm trong $\Phi(G) \times H$. Cũng như vậy, nó nằm trong $G \times \Phi(H)$. Giao của hai nhóm này là $\Phi(G) \times \Phi(H)$. Nếu $G$ hoặc $H$ tầm thường, khẳng định là rõ ràng.
+Với tích, ta được $\Phi(G) \times \Phi(H) \le \Phi(G \times H)$, vì cả hai nhân tử đều chuẩn tắc. Với chiều kia, cho $M$ tối đại trong $G$. Khi đó $M \times H$ tối đại trong $G \times H$. Vậy $\Phi(G \times H)$ nằm trong mọi $M \times H$, do đó nằm trong $\Phi(G) \times H$. Cũng như vậy, nó nằm trong $G \times \Phi(H)$. Giao của hai nhóm này là $\Phi(G) \times \Phi(H)$. Nếu $G$ hoặc $H$ tầm thường, thì khẳng định này hiển nhiên đúng.
 :::
 
 ::: solution exr:pgrp-frattini-derived
@@ -139,7 +139,7 @@ Do đó $|\operatorname{Aut}(Q_8)| = 4 \cdot 6 = 24$, và thương theo các t�
 :::
 
 ::: solution exr:pgrp-extraspecial-characters
-Cho $\chi$ là đặc trưng của một biểu diễn bất khả quy. Theo bổ đề Schur, @thm:ssm-schur, phần tử sinh $z$ của $Z = Z(P)$ tác động như phép nhân với một số $\zeta$ với $\zeta^p = 1$.
+Cho $\chi$ là đặc trưng của một biểu diễn bất khả quy. Theo bổ đề Schur, @thm:ssm-schur, phần tử sinh $z$ của $Z = Z(P)$ tác động như phép nhân với một số $\zeta$ thỏa mãn $\zeta^p = 1$.
 
 Nếu $\zeta = 1$, thì $\chi$ là một đặc trưng của nhóm abel $P/Z$, nên bậc của nó là 1. Có $p^{2n}$ đặc trưng như thế.
 
@@ -163,13 +163,13 @@ Với $p = 2$, nhóm $D_4 \circ D_4$ không có nhóm con nào như thế, vì m
 $$
 (xy)w = x + y + \{x, y\} + w + \{x, w\} + \{y, w\} = x(yw) .
 $$
-Phần tử 0 là phần tử trung hòa, và $-x$ là nghịch đảo của $x$, vì $b(x, -x) = 0$. Bằng quy nạp, $x^k = kx$, nên $x^p = 0$, phần tử trung hòa. Ta có $xy = b(x, y) \cdot (yx)$: vế phải là $b(x, y) + y + x + \{y, x\}$, do $b(b(x, y), \cdot) = 0$, và $b(x, y) - \{x, y\} = \{x, y\}$. Vậy hoán tử của $x$ và $y$ trong nhóm này là $b(x, y)$. Nó giao hoán với mọi phần tử, nên lớp nhiều nhất là 2.
+Phần tử 0 là phần tử đơn vị, và $-x$ là nghịch đảo của $x$, vì $b(x, -x) = 0$. Bằng quy nạp, $x^k = kx$, nên $x^p = 0$, tức là phần tử đơn vị. Ta có $xy = b(x, y) \cdot (yx)$: vế phải là $b(x, y) + y + x + \{y, x\}$, do $b(b(x, y), \cdot) = 0$, và $b(x, y) - \{x, y\} = \{x, y\}$. Vậy hoán tử của $x$ và $y$ trong nhóm này là $b(x, y)$. Nó giao hoán với mọi phần tử, nên lớp nhiều nhất là 2.
 
 2. Viết $c(x, y) = [x, y]^{1/2}$. Các hoán tử nằm trong tâm và song tuyến tính, và $[x, y]^p = [x^p, y] = 1$. Vậy $c$ cũng song tuyến tính, và $c(y, x) = c(x, y)^{-1}$. Khi đó $x + y = xy\,c(x, y)^{-1}$, và
 $$
 y + x = yx\,c(y, x)^{-1} = xy\,[x, y]^{-1}c(x, y) = xy\,c(x, y)^{-1} = x + y .
 $$
-Cả $(x + y) + w$ và $x + (y + w)$ đều là $xyw\,c(x, y)^{-1}c(x, w)^{-1}c(y, w)^{-1}$. Vậy $+$ là phép toán của một nhóm abel với phần tử trung hòa 1. Tổng của $k$ số hạng $x$ là $x^k$, vì $c(x, x) = 1$. Vậy $px = x^p = 1$, và $P$ là một không gian vectơ trên $\mathbb{F}_p$. Ánh xạ $b(x, y) = [x, y]$ là cộng tính: $[x + x', y] = [xx', y] = [x, y][x', y]$, và với các phần tử nằm trong tâm, tích chính là tổng. Nó có $b(x, x) = 1$ và $b(b(x, y), w) = 1$, trong đó 1 là vectơ không.
+Cả $(x + y) + w$ và $x + (y + w)$ đều là $xyw\,c(x, y)^{-1}c(x, w)^{-1}c(y, w)^{-1}$. Vậy $+$ là phép toán của một nhóm abel với phần tử đơn vị 1. Tổng của $k$ số hạng $x$ là $x^k$, vì $c(x, x) = 1$. Vậy $px = x^p = 1$, và $P$ là một không gian vectơ trên $\mathbb{F}_p$. Ánh xạ $b(x, y) = [x, y]$ là cộng tính: $[x + x', y] = [xx', y] = [x, y][x', y]$, và với các phần tử nằm trong tâm, tích chính là tổng. Nó có $b(x, x) = 1$ và $b(b(x, y), w) = 1$, trong đó 1 là vectơ không.
 
 3. Bắt đầu từ một nhóm $P$. Với cặp của phần 2, tích của phần 1 là $x + y + \frac12b(x, y) = (xy\,c(x, y)^{-1}) + c(x, y) = xy$, vì $c(x, y)$ nằm trong tâm. Bắt đầu từ một cặp Baer. Nhóm của nó có $[x, y] = b(x, y)$ và $[x, y]^{1/2} = \{x, y\}$. Vậy tổng của phần 2 là $xy \cdot (-\{x, y\}) = x + y + \{x, y\} - \{x, y\} = x + y$.
 :::

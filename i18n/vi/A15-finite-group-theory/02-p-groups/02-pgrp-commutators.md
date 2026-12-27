@@ -113,7 +113,7 @@ và $n(n-1)/2 + n = (n+1)n/2$.
 Số mũ $n(n-1)/2$ tạo ra sự khác nhau giữa $p = 2$ và $p$ lẻ. Với $p$ lẻ, số $p(p-1)/2$ là một bội của $p$. Với $p = 2$, nó bằng 1.
 
 ::: example ex:pgrp-odd-and-two (Ánh xạ lũy thừa bậc p)
-Cho $p$ lẻ và cho $P$ có lớp 2 với $[x, y]^p = 1$ với mọi $x, y$. Khi đó $(xy)^p = x^py^p$, nên $x \mapsto x^p$ là một đồng cấu. Điều này sai với $p = 2$. Trong $D_4$, hai phép phản xạ $\sigma$ và $\sigma'$ có $\sigma^2 = \sigma'^2 = 1$. Nếu trục của chúng cắt nhau theo góc 45 độ, thì tích của chúng là một phép quay góc 90 độ, và $(\sigma\sigma')^2 = [\sigma', \sigma]$ khác 1.
+Cho $p$ lẻ và cho $P$ có lớp 2 và $[x, y]^p = 1$ với mọi $x, y$. Khi đó $(xy)^p = x^py^p$, nên $x \mapsto x^p$ là một đồng cấu. Điều này sai với $p = 2$. Trong $D_4$, hai phép phản xạ $\sigma$ và $\sigma'$ có $\sigma^2 = \sigma'^2 = 1$. Nếu trục của chúng cắt nhau theo góc 45 độ, thì tích của chúng là một phép quay góc 90 độ, và $(\sigma\sigma')^2 = [\sigma', \sigma]$ khác 1.
 :::
 
 Với lớp lớn hơn, có một công thức với nhiều hạng tử hơn. P. Hall đã chứng minh rằng

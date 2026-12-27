@@ -29,7 +29,7 @@ Cho $P$ là siêu đặc biệt, cho $z$ sinh ra $Z(P)$, và viết $V = P/Z(P)$
 ::: lemma lem:pgrp-commutator-form (Các dạng của một nhóm siêu đặc biệt) {lean="none: không có trong Mathlib"}
 Cho $P$ là một $p$-nhóm siêu đặc biệt.
 
-1. Công thức $[x, y] = z^{\beta(\bar x, \bar y)}$ xác định một dạng symplectic $\beta$ trên $V$, tức là một dạng thay phiên với $\beta(v, \cdot) \ne 0$ với mỗi $v \ne 0$. Vậy $\dim V = 2n$ là số chẵn, và $|P| = p^{1 + 2n}$.
+1. Công thức $[x, y] = z^{\beta(\bar x, \bar y)}$ xác định một dạng symplectic $\beta$ trên $V$, tức là một dạng thay phiên có $\beta(v, \cdot) \ne 0$ với mỗi $v \ne 0$. Vậy $\dim V = 2n$ là số chẵn, và $|P| = p^{1 + 2n}$.
 2. Nếu $p$ lẻ, thì $x^p = z^{\lambda(\bar x)}$ xác định một dạng tuyến tính $\lambda$ trên $V$.
 3. Nếu $p = 2$, thì $x^2 = z^{q(\bar x)}$ xác định một dạng toàn phương $q$ trên $V$ với $q(v + w) = q(v) + q(w) + \beta(v, w)$.
 :::
