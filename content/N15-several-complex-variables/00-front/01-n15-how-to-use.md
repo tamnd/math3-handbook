@@ -24,7 +24,7 @@ A complex manifold looks near each point like a piece of $\mathbb{C}^n$. So the 
 
 The method is useful for other questions too. The same estimate gives the best constant in an extension theorem, and this constant proves a conjecture on plane domains from 1972. It also shows that the worst points of a singular weight are the common zeros of holomorphic functions. A theorem on integrals of log-concave functions follows from the last section.
 
-There is also a warning for the theory of differential equations. The sphere in $\mathbb{C}^2$ carries a linear equation of order one with smooth coefficients. For some smooth right sides it has no solution near a given point. Chapter 11 proves this for a sphere with one point at infinity.
+There is also a warning for the theory of differential equations. The sphere in $\mathbb{C}^2$ carries a linear equation of order one with smooth coefficients. For some smooth right sides it has no solution near a given point. Chapter 11 proves this for the sphere without one point, in coordinates that move this point to infinity.
 
 When you finish the book, you can:
 
@@ -47,11 +47,11 @@ The book is for graduate students, and for adults who learn on their own. You kn
 
 You need these parts of earlier books.
 
-- From N5 Complex Analysis: Section 1.6 on the derivatives $\frac{\partial}{\partial z}$ and $\frac{\partial}{\partial \bar z}$, and Chapter 4 on Cauchy's formula and its consequences. Also Sections 5.1 and 5.3 on Laurent series and singularities, and Chapter 7 on the argument principle. From later chapters you need Sections 8.1 to 8.4 and 8.6 on harmonic functions, 9.5 on the lemma of Schwarz and 10.2 on Montel's theorem.
+- From N5 Complex Analysis: Section 1.6 on the derivatives $\frac{\partial}{\partial z}$ and $\frac{\partial}{\partial \bar z}$, Section 3.5 on Green's formula, and Chapter 4 on Cauchy's formula and its consequences. Also Sections 5.1 and 5.3 on Laurent series and singularities, and Chapter 7 on the argument principle. From later chapters you need Sections 8.1 to 8.4 and 8.6 on harmonic functions, 9.5 on the lemma of Schwarz and 10.2 on Montel's theorem.
 - From N7 Functional Analysis: Sections 2.3 and 2.4 on projections and the theorem of Riesz, 5.5 on closed operators, and 7.2 and 7.5 on weak limits. Also Sections 12.3, 12.5 and 12.6 on Fréchet spaces and distributions.
 - From G4 Smooth Manifolds: Sections 4.1, 4.2 and 4.4 on cutoff functions, partitions of unity and Sard's theorem. Also Sections 8.2, 8.4, 8.6 and 9.5 on differential forms and Stokes's theorem.
-- From A7 Commutative Algebra: Sections 1.7 and 7.4 on dimension, 2.8 and 8.7 on local rings, 5.2 and 5.4 on integral extensions, and 9.6 on the dimension theorem.
-- From A10 Homological Algebra: Sections 2.7 on filtered colimits, 3.7, 5.2 and 5.6 on free resolutions, 4.4 to 4.8 on the cohomology of sheaves, and 10.7 on open covers.
+- From A7 Commutative Algebra: Sections 1.7 and 7.4 on dimension, 2.8 and 8.7 on local rings, 5.2 and 5.4 on integral extensions, and 9.6 on the dimension theorem. Also Sections 4.3 on minimal primes, and 11.2 and 11.3 on regular local rings.
+- From A10 Homological Algebra: Sections 2.7 on filtered colimits, 3.7, 5.2 and 5.6 on free resolutions, 4.4 to 4.8 on the cohomology of sheaves, and 10.7 on open covers. The definitions of sheaves and stalks are in F6, Sections 12.3 to 12.7.
 
 Only Chapters 7 to 10 and Sections 12.7 and 12.8 need A7 and A10. If you want the milestone, Bergman kernels or the extension theorem of Chapter 12, you can start without them.
 
@@ -66,7 +66,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A new phenomenon comes first for $n = 2$ in the coordinates $(z, w)$, often with a picture in the plane of $(\lvert z \rvert, \lvert w \rvert)$. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Programs. They compute the numbers of the examples, such as the coefficients of a Weierstrass polynomial or the values of a kernel. They are written in the language Go, in the folder `examples/N15` of the source of the book, with tests that check the numbers of the text.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has Cauchy's formula in one variable, integrals over a torus, adjoints of closed operators, and the preparation theorem for formal power series. We found no pseudoconvex domain in it, no theorem of Hartogs and no Bergman kernel. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has Cauchy's formula in one variable, integrals over a torus, adjoints of closed operators, and the preparation theorem for formal power series. We found no pseudoconvex domain in it, no theorem of Hartogs and no Bergman kernel. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. A box with the name "In Lean" gives a statement as Lean reads it, and you can skip it. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
@@ -108,7 +108,7 @@ The ring of holomorphic functions on $\Omega$ is $\mathcal{O}(\Omega)$. The ring
 
 Part I, Chapters 1 to 3, is on extension. Chapter 1 carries Cauchy's formula to $n$ variables and shows what stays the same. Its last section proves that the ball and the bidisc are different. In Chapter 2 holes close themselves, and the reason is an equation with compact support. Chapter 3 describes the domains with a function that stops at the boundary, by hulls of compact sets.
 
-Part II, Chapters 4 to 6, is on the $\bar\partial$-equation. Chapter 4 replaces hulls by real functions with a property like convexity, and it finds Levi's test at the boundary. Chapter 5 proves the bound of Hörmander for all these domains. Chapter 6 takes the harvest. It solves the Levi problem, approximates functions on compact sets, and builds functions with given poles or given zeros.
+Part II, Chapters 4 to 6, is on the $\bar\partial$-equation. Chapter 4 replaces hulls by real functions with a property like convexity, and it finds Levi's test at the boundary. Chapter 5 proves the bound of Hörmander for all these domains. Chapter 6 uses this bound. It solves the Levi problem, approximates functions on compact sets, and builds functions with given poles or given zeros.
 
 Part III, Chapters 7 to 10, looks at one point first and then at the whole space. Chapter 7 replaces a function near a zero by a polynomial in one variable. Chapter 8 uses this to describe the common zeros of several functions. Chapter 9 proves the theorem of Oka on relations. In Chapter 10 these local facts and the $\bar\partial$-equation give Theorems A and B of Cartan on Stein manifolds.
 
@@ -124,7 +124,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Analytic sets and Chow's theorem: Sections 1.2 to 1.6, 2.2, 2.7, 7.2 to 7.8 and 8.2 to 8.8.
 - Theorems A and B: Sections 1.2 to 1.7, 2.2 to 2.4, 2.7, 2.8, 3.2 to 3.5, 4.2, 4.4 to 4.6, 5.2 and 5.4 to 5.9. Then read Sections 7.2 to 7.8, 8.2, 8.4 to 8.8, 9.2 to 9.7 and 10.2 to 10.8.
 - Bergman kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 11.2 to 11.5.
-- Functions on the boundary: Sections 1.2 to 1.7, 2.4, 2.5, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 11.6 to 11.9.
+- Functions on the boundary: Sections 1.2 to 1.7, 2.4, 2.5, 3.2 to 3.5, 4.2, 4.4, 4.5, 4.7 and 11.6 to 11.9.
 - The extension theorem, Suita's conjecture and moving kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 2.9, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 11.2, 11.3, 12.2 to 12.6 and 12.9.
 - Singular weights, with Siu's theorem and multiplier ideals: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 to 3.5, 4.2 and 4.4 to 4.6. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 7.2 to 7.6, 8.2, 9.2 to 9.4, 11.2, 12.2 to 12.5, 12.7 and 12.8.
 - A course of one semester: Sections 1.2 to 1.8, 2.2 to 2.6, 2.8, 2.9, 3.2 to 3.6, 3.8 and 4.2 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.2, 6.3, 6.5, 6.6, 7.2 to 7.5 and 11.2 to 11.4.

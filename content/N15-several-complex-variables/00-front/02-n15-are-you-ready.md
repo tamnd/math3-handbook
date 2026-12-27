@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from N5 Complex Analysis, N7 Functional Analysis, G4 Smooth Manifolds, A7 Commutative Algebra and A10 Homological Algebra. It has 15 questions. Do them with a pencil. Most people need about 75 minutes. The answers are at the back of the book, in @sec:n15-answers, and each answer names the section that teaches the skill.
 
-If you get 10 or more of the first 12 right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 5 and 6 are needed for Chapter 1. Questions 3, 10 and 12 are needed for Chapter 2, and Question 4 for Chapter 7. Questions 7, 8 and 9 are needed for Chapter 5, and Question 11 for Chapter 11.
+If you get 10 or more of the first 12 right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 5, 6 and 10 are needed for Chapter 1. Questions 3 and 12 are needed for Chapter 2, and Question 4 for Chapter 7. Questions 7, 8 and 9 are needed for Chapter 5, and Question 11 for Chapter 11.
 
 Questions 13, 14 and 15 are needed only for Chapters 7 to 10 and for Sections 12.7 and 12.8. If you want the milestone of the book, you can leave them for later.
 

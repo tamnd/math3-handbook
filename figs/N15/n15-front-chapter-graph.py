@@ -11,7 +11,7 @@ checks the drawing: no arrow runs through a box, and no two arrows cross.
 from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Holomorphy", 2: "Hartogs", 3: "Hulls", 4: "Levi's test", 5: "Estimates", 6: "Levi problem", 7: "Germs",
-          8: "Analytic sets", 9: "Oka's theorem", 10: "Theorems A, B", 11: "Bergman", 12: "Extension"}
+          8: "Analytic sets", 9: "Oka's theorem", 10: "Stein", 11: "Bergman", 12: "Extension"}
 PARTS = {"I": [1, 2, 3], "II": [4, 5, 6], "III": [7, 8, 9, 10], "IV": [11, 12]}
 MILESTONE = {1, 2, 3, 4, 5, 6}   # the chapters with sections on the shortest path to the milestone
 # The chapters that each chapter uses, from docs/plan/88_n15.md, Section 4.
