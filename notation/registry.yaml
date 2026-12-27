@@ -19856,6 +19856,8 @@ symbols:
     local:
       - scope: A9/08-weyl-group
         meaning: 'the simple reflection of the simple root \alpha_i'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted sum of the vectors of the neighbors of the vertex i'
   - latex: 'M_\Delta'
     meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
     concept: symplectic-toric-manifold
