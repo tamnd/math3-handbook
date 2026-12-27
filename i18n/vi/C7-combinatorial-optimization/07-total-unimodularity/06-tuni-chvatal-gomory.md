@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hãy quay lại xưởng của @ex:tuni-plane. Góc $(\frac94, \frac{15}{4})$ của nó không nguyên. Ta muốn một bất đẳng thức cắt bỏ góc này và giữ mọi điểm nguyên. Lấy $\frac34$ của hàng $x + y \le 6$ và $\frac14$ của hàng $5x + 9y \le 45$, rồi cộng lại:
 $$ 2x + 3y \le 15.75 . $$
-Với $x$ và $y$ nguyên, vế trái là một số nguyên. Vậy nó nhiều nhất là 15, và ta đã chứng minh $2x + 3y \le 15$. Tại góc ấy, vế trái là $15.75$, nên góc này biến mất. Như @fig:tuni-rounding cho thấy, một đường thẳng này cho cả bao nguyên. Góc tốt nhất mới là $(0, 5)$ với giá trị 40.
+Với $x$ và $y$ nguyên, vế trái là một số nguyên. Vậy nó nhiều nhất là 15, và ta đã chứng minh $2x + 3y \le 15$. Tại góc ấy, vế trái là $15.75$, nên góc này biến mất. Như @fig:tuni-rounding cho thấy, chỉ một đường thẳng này đã cho cả bao nguyên. Góc tốt nhất mới là $(0, 5)$ với giá trị 40.
 
 ::: figure fig:tuni-rounding {fig=c7-tuni-rounding width=0.62}
 Đường nét đứt $2x + 3y = 15.75$ đi qua góc không nguyên. Không điểm nguyên nào nằm giữa nó và đường nét liền $2x + 3y = 15$, nên ta có thể dời bất đẳng thức vào trong.
@@ -80,7 +80,7 @@ Nếu chọn cẩn thận các hàng và các phép đổi cơ sở, thì phươ
 Các vòng có luôn kết thúc không? Có. Với một đa diện lồi, đây là một định lý của Chvátal [@chvatal1973a], và Schrijver đã chứng minh nó cho mọi tập đa diện hữu tỉ [@schrijver1980]: *có một số $t$ với $P^{(t)} = P_I$*. Ta phát biểu định lý này mà không chứng minh. @exr:tuni-cube-rounds dẫn bạn qua một chứng minh cho các tập đa diện trong hình lập phương $0 \le x \le 1$, khi đó $t$ bị chặn bởi một đa thức theo $n$ [@eisenbrandschulz2003]. Không có hình lập phương thì không có cận nào chỉ phụ thuộc vào $n$. Trong @exr:tuni-long-triangle, bạn tìm những tam giác trong mặt phẳng cần số vòng lớn tùy ý.
 
 ::: pitfall pit:tuni-floor-sign (Làm tròn vế trái cần một dấu)
-Ta được phép làm tròn xuống các hệ số ở vế trái chỉ vì $x \ge 0$. Nếu một ẩn có thể âm, thì hệ số của nó trong $yA$ phải nguyên ngay từ đầu. Nếu không, từ $\frac12 x \le -\frac12$ ta sẽ được $0 \le -1$, dù $x = -1$ là một nghiệm.
+Ta được phép làm tròn xuống các hệ số ở vế trái chỉ vì $x \ge 0$. Nếu một ẩn có thể âm, thì hệ số của nó trong $yA$ phải nguyên ngay từ đầu. Nếu ta vẫn làm tròn hệ số không nguyên, thì từ $\frac12 x \le -\frac12$ ta sẽ được $0 \le -1$, dù $x = -1$ là một nghiệm.
 :::
 
 ::: check chk:tuni-chvatal-gomory

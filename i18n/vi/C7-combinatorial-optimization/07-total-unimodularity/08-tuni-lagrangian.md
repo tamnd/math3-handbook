@@ -25,7 +25,7 @@ Với các giá cao hơn, tập $\{1\}$ rồi đến tập rỗng cho đường 
 :::
 
 ::: figure fig:tuni-lagrange {fig=c7-tuni-lagrange width=0.95}
-Các đường thẳng của ví dụ với các giá từ 0 đến 5. Tám trong 19 đường thẳng không vượt lên trên 55 và không được vẽ. Đường biên trên là $L(\lambda)$, với các góc tại $\frac14$ và 3. Chấm tròn là cận tốt nhất 74. Đường nét đứt là giá trị của bài toán nới lỏng tuyến tính, và đường chấm chấm là giá trị tốt nhất của một nghiệm nguyên.
+Các đường thẳng của ví dụ với các giá từ 0 đến 5. Tám trong 19 đường thẳng không vượt lên trên 55 và không được vẽ. Đường biên trên là $L(\lambda)$, với các góc tại $\frac14$ và 3. Chấm tròn là cận tốt nhất 74. Đường nét đứt là giá trị của bài toán nới lỏng tuyến tính, và đường chấm là giá trị tốt nhất của một nghiệm nguyên.
 :::
 
 ## Cận tốt nhất là gì?

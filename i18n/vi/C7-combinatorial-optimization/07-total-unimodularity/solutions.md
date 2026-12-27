@@ -68,7 +68,7 @@ reviewed_by: ""
 1. Giá trị của các nghiệm nguyên là số nguyên. Vậy không nghiệm nào ở phía dưới nút này tốt hơn $\lfloor v \rfloor$.
 2. Bài toán quy hoạch tuyến tính đầu tiên có nghiệm $x_1 = \frac12$. Hai nút mới có $x_1 = 0$ và $x_1 = 1$, và cả hai đều không có nghiệm. Vậy danh sách trở thành rỗng, và câu trả lời là bài toán không có nghiệm.
 3. Giá trị tốt nhất đã là 77 rồi, từ nút có $x_1 = 1$. Vì $\lfloor 75.75 \rfloor = 75 \le 77$, bước 4 kết thúc nút này.
-4. Có, bước 3 có thể dừng sớm, và không khẳng định nào cần một thủ tục như thế. Chứng minh chỉ dùng việc mỗi nhát cắt là hợp lệ và mới. Chương trình vẫn đúng ngay cả khi việc tìm kiếm không tìm được gì; khi đó nó là nhánh và cận.
+4. Có, bước 3 có thể dừng sớm, và không khẳng định nào cần một thủ tục như thế. Chứng minh chỉ dùng việc mỗi nhát cắt là hợp lệ và mới. Chương trình vẫn đúng ngay cả khi thủ tục không tìm được gì cả; khi đó nó là nhánh và cận.
 :::
 
 ## Bài tập

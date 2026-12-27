@@ -46,7 +46,7 @@ $$ \max 5x + 8y \quad \text{với điều kiện} \quad x + y \le 6, \quad 5x + 
 Hai đường thẳng cắt nhau tại $(\frac94, \frac{15}{4})$. Tại đó giá trị là $\frac{45}{4} + 30 = 41.25$, và đây là giá trị tốt nhất của bài toán quy hoạch tuyến tính. Nhưng không ai mua một phần tư cái bàn.
 :::
 
-Ta có thể làm tròn góc này không? Điểm nguyên gần nhất là $(2, 4)$, và nó cần $10 + 36 = 46$ tấm ván, tức là thừa một tấm. Làm tròn xuống cho $(2, 3)$ với giá trị 34. Đa giác có 25 điểm nguyên, ít đến mức có thể thử từng điểm một. Điểm tốt nhất là $(0, 5)$ với giá trị 40. Nó không làm cái bàn nào cả, và nằm xa góc kia.
+Ta có thể làm tròn góc này không? Điểm nguyên gần nhất là $(2, 4)$, và nó cần $10 + 36 = 46$ tấm ván, tức là thừa một tấm. Làm tròn xuống cho $(2, 3)$ với giá trị 34. Đa giác có 25 điểm nguyên, ít đến mức có thể thử từng điểm một. Điểm tốt nhất là $(0, 5)$ với giá trị 40. Khi đó xưởng không làm cái bàn nào cả, và điểm này nằm xa góc kia.
 
 Vậy hai bài toán quy hoạch tuyến tính cư xử khác nhau. Trong bài toán thứ nhất, mọi góc đều nguyên. Trong bài toán thứ hai, góc tốt nhất không nguyên, và thậm chí nó không cho ta biết phải tìm ở đâu. Định thức của hai hàng của bài toán này là $1 \cdot 9 - 1 \cdot 5 = 4$, và các phân số của góc là những phần tư.
 
@@ -57,6 +57,6 @@ Một góc đã làm tròn có thể vi phạm một điều kiện, và cũng c
 ::: check chk:tuni-opening
 1. Bà chủ cần 6 người trong giờ 4 thay vì 5. Dùng các giá của các giờ để tìm một cận dưới cho tổng tiền công. Cận này có đạt được không?
 2. Những hàng nào và những cột nào của ma trận @eq:tuni-shifts bằng nhau? Điều này nói gì về số người cần trong hai giờ đầu?
-3. Trong bài toán của xưởng, cho một cái bàn mang về 7 và một cái kệ mang về 8. Giá trị của bài toán quy hoạch tuyến tính tại góc $(\frac94, \frac{15}{4})$ là bao nhiêu? Vì sao $(3, 3)$ là một điểm nguyên tốt nhất?
+3. Trong bài toán của xưởng, giả sử một cái bàn mang về 7 và một cái kệ mang về 8. Giá trị của bài toán quy hoạch tuyến tính tại góc $(\frac94, \frac{15}{4})$ là bao nhiêu? Vì sao $(3, 3)$ là một điểm nguyên tốt nhất?
 4. Trong cửa hàng không bao giờ đóng cửa, mỗi khối cần $k$ người. Giá trị tốt nhất của bài toán quy hoạch tuyến tính là bao nhiêu, và của một kế hoạch nguyên là bao nhiêu?
 :::

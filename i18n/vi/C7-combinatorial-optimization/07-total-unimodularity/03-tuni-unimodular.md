@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong @ex:tuni-by-hand, góc nguyên vì định thức là $-1$. Quy tắc Cramer giải thích điều này: với một hệ $Bz = d$ có dữ liệu nguyên, mỗi phần tử của nghiệm là một số nguyên chia cho $\det B$ (@cor:cramer). Nếu $\det B = \pm 1$, thì mọi phần tử đều nguyên. Những hàng nào có dấu bằng tại góc tốt nhất thì tùy vào chi phí. Vì vậy ta đòi hỏi nhiều hơn: *mọi* ma trận con vuông đều phải dễ chịu.
+Trong @ex:tuni-by-hand, góc nguyên vì định thức là $-1$. Quy tắc Cramer giải thích điều này: với một hệ $Bz = d$ có dữ liệu nguyên, mỗi phần tử của nghiệm là một số nguyên chia cho $\det B$ (@cor:cramer). Nếu $\det B = \pm 1$, thì mọi phần tử đều nguyên. Những hàng nào có dấu bằng tại góc tốt nhất thì tùy vào chi phí. Vì vậy ta đòi hỏi nhiều hơn: *mọi* ma trận con vuông đều phải có tính chất tốt như vậy.
 
 ## Định nghĩa
 
@@ -96,7 +96,7 @@ Xác định $\bar x$ bằng $\bar x_j = z_j$ với $j \in J$ và $\bar x_j = 0$
 Điểm $\bar x$ là một góc. Nó thỏa với dấu bằng $k$ hàng $a_l x \le b_l$ với $l \in R$ và $n - k$ hàng $x_j \ge 0$ với $j \notin J$. Chừng ấy là $n$ hàng độc lập tuyến tính: nếu $a_l x = 0$ với $l \in R$ và $x_j = 0$ với $j \notin J$, thì $B x_J = 0$ và do đó $x = 0$. Theo @prop:cvxs-extreme-active, điểm $\bar x$ là một góc. Theo @thm:pldy-faces, tập $\{\bar x\}$ là một mặt cực tiểu. Nó không chứa điểm nguyên nào, nên $P$ không nguyên.
 :::
 
-::: example ex:tuni-bad-side (Chứng minh ấy với tam giác)
+::: example ex:tuni-bad-side (Chứng minh trên áp dụng cho tam giác)
 Cho $A = B$ là ma trận của @ex:tuni-triangle-matrix. Cột thứ nhất của $B^{-1}$ là $(\frac12, \frac12, -\frac12)$, và bạn có thể kiểm tra bằng một phép nhân. Với $t = 1$, ta được $z = (\frac32, \frac32, \frac12)$ và $b = Bz = (3, 2, 2)$. Vậy bài toán quy hoạch với các điều kiện $x_1 + x_2 \le 3$, $x_1 + x_3 \le 2$, $x_2 + x_3 \le 2$ và $x \ge 0$ có góc $(\frac32, \frac32, \frac12)$. Một nửa tổng của ba hàng cho $x_1 + x_2 + x_3 \le \frac72$. Đó là giá trị của góc này, còn các điểm nguyên chỉ đạt tới 3.
 :::
 

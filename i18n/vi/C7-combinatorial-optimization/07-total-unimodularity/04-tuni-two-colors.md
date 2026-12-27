@@ -42,7 +42,7 @@ $$ y = \varepsilon e_1 B^{-1} = \frac{\varepsilon}{d}\, q . $$
 Cả $y$ và $q$ đều có một phần tử $\pm 1$ ở cùng một vị trí, nên $d = 1$.
 :::
 
-::: example ex:tuni-coloring-triangle (Chứng minh ấy xét tam giác)
+::: example ex:tuni-coloring-triangle (Chứng minh trên và tam giác)
 Với ma trận $B$ của tam giác, ta có $d = 2$, và $2B^{-1}$ có hàng thứ nhất $q = (1, 1, -1)$. Quả vậy, $qB = (2, 0, 0)$. Cả ba hàng đều thuộc $R$. Nếu có một cách tô màu tốt $y$ của các hàng này, thì chứng minh cho $y = \pm \frac12 q$, và đó không phải là một cách tô màu. Vậy không cách tô màu nào của $R$ là tốt, như ta đã thấy.
 :::
 
