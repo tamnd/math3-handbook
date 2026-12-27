@@ -5415,6 +5415,9 @@ Words that need a choice:
 | quantile function; failure rate; control batch | hàm phân vị; tần suất hỏng; đối chứng |
 | orbit; almost invariant; amenable group | quỹ đạo; hầu bất biến; nhóm amenable, which has no firm Vietnamese word (#2560) |
 | Pratt's identity; reflection; affine function | đồng nhất thức Pratt; phép phản xạ; hàm afin |
+| highest point (of a criterion); zero (of a function); solution (of an equation) | điểm cao nhất; không điểm; nghiệm |
+| clipped; iteratively reweighted least squares; check function | bị cắt; bình phương tối thiểu có trọng số lặp; hàm kiểm tra, with the English at the first use of the last two |
+| heavy tails; price of protection; block | đuôi nặng; chi phí của sự bảo vệ; khối, for the median of means |
 
 Terms that the plan homes, by chapter:
 
@@ -5953,6 +5956,12 @@ Words that the chapters added:
 | 4 | section (of a surface by a plane); section (of a bundle) | mặt cắt; lát cắt |
 | 4 | area class; rotation number; slogan | lớp diện tích; chỉ số quay; khẩu hiệu |
 | 4 | nearby Lagrangian conjecture | giả thuyết về các đa tạp con Lagrange ở gần |
+| 5 | effective action; error (of a moment map); cocycle | tác động trung thành; sai lệch; đối chu trình |
+| 5 | sheet (of a covering); sheet (of a hyperboloid) | lá; tầng |
+| 5 | motion (of the plane); scaling; Heisenberg group | phép dời hình; phép co giãn; nhóm Heisenberg |
+| 5 | zone (of a sphere); band; orthant; half-cone | đới cầu; dải; góc tọa độ; nửa mặt nón |
+| 5 | homogeneous Hamiltonian space; points over an edge | không gian Hamilton thuần nhất; các điểm nằm phía trên một cạnh |
+| 5 | spectrum; flag; quantization | phổ; cờ; lượng tử hóa |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
