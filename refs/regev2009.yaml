@@ -1,0 +1,13 @@
+key: regev2009
+type: article
+authors: [Oded Regev]
+title: "On lattices, learning with errors, random linear codes, and cryptography"
+journal: Journal of the ACM
+volume: 56
+number: 6
+year: 2009
+pages: 1-40
+doi: 10.1145/1568318.1568324
+url: https://cims.nyu.edu/~regev/papers/qcrypto.pdf
+open: true
+note: Defines learning with errors, gives a public-key cipher whose security rests on it, and proves by a quantum reduction that it is as hard as approximating lattice problems in the worst case. The conference version appeared in 2005. Article 34.

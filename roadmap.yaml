@@ -986,7 +986,7 @@ volumes:
     budget: 530
     prerequisites: [N11, G4]
     msc: ["28A", "26B", "49Q"]
-    status: writing
+    status: released
   - code: N21
     title: Optimal Transport
     slug: optimal-transport
