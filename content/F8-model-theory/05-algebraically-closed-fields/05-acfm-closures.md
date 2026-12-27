@@ -17,7 +17,7 @@ Let $K$ be an algebraically closed field, let $A \subseteq K$, and let $k$ be th
 :::
 
 ::: proof
-1. Let $b$ be algebraic over $k$. Clear the denominators of a nonzero polynomial over $k$ with the root $b$. We get $H(x, a)$ with $H$ an integer polynomial, $a$ in $A$, and $H(x, a)$ not the zero polynomial in $x$. The formula $H(x, a) = 0$ has finitely many solutions (@prop:idom-roots), and $b$ is one of them. So $b \in \operatorname{acl}(A)$.
+1. Let $b$ be algebraic over $k$. Multiply a nonzero polynomial over $k$ with the root $b$ by the product of the denominators of its coefficients. We get $H(x, a)$ with $H$ an integer polynomial, $a$ in $A$, and $H(x, a)$ not the zero polynomial in $x$. The formula $H(x, a) = 0$ has finitely many solutions (@prop:idom-roots), and $b$ is one of them. So $b \in \operatorname{acl}(A)$.
 
 Let $b$ be transcendental over $k$, and let $\varphi(x, a)$ be a formula over $A$ with $b$ as a solution. By @thm:acfm-elimination and @thm:acfm-projection, $\varphi(x, a)$ defines a finite union of sets $\{f_1 = \dots = f_r = 0, \ g \neq 0\}$, where now the $f_i$ and $g$ have coefficients in $k$. The point $b$ lies in one of them. Since $b$ is transcendental, $f_i(b) = 0$ forces $f_i = 0$. So this set is $\{g \neq 0\}$ with $g \neq 0$, which is infinite. So $b$ lies in no finite set that is definable over $A$, and $b \notin \operatorname{acl}(A)$.
 
