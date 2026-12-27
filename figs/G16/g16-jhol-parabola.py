@@ -50,12 +50,14 @@ def draw(a, b):
             x, y = r * math.cos(th), r * math.sin(th)
             return (x, y, float(graph(x, y, bump)[0].real))
 
-        # The cells and the pieces of the boundary, from the farthest to the nearest.
-        items = [([P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)], True) for i in range(R) for j in range(T)]
-        items += [([P(R, j - 0.1), P(R, j + 1.1)], False) for j in range(T)]
-        items.sort(key=lambda it: float(np.mean(c.camera.depth(it[0]))) + (0.0 if it[1] else 0.02))
-        for pts, cell in items:
-            if cell:
+        # The cells from the farthest to the nearest. A piece of the boundary comes after the three cells next to it.
+        cell = lambda i, j: [P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)]
+        depth = lambda pts: float(np.mean(c.camera.depth(pts)))
+        items = [(depth(cell(i, j)), cell(i, j), True) for i in range(R) for j in range(T)]
+        items += [(max(depth(cell(R - 1, j + k)) for k in (-1, 0, 1)) + 1e-6, [P(R, j - 0.1), P(R, j + 1.1)], False)
+                  for j in range(T)]
+        for _, pts, filled in sorted(items, key=lambda it: it[0]):
+            if filled:
                 c.path(pts, color="series1", width=0.3, closed=True, fill=tint("series1", 0.75))
             else:
                 c.path(pts, color="series2", width=1.5)

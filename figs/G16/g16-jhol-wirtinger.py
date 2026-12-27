@@ -22,10 +22,10 @@ for t in np.linspace(0, math.pi, 37):
     assert math.isclose(real(v, v) * real(w, w) - real(v, w)**2, 1)
 
 COL = ("series1", "series2", "series3")
-ALT = ("Two panels. On the left a half circle with four arrows from its center: one to the right with the name J v, and "
-       "three colored ones at the angles 35, 90 and 140 degrees from it. A small circle with a dot at the center has "
-       "the name v. On the right the graph of the cosine from 0 to pi, which falls from 1 to minus 1, with three dots "
-       "in the colors of the arrows. The middle dot is at the height 0.")
+ALT = ("Two panels. On the left a half circle with four arrows from its center: one to the right with the name J v, "
+       "and three colored ones at the angles 35, 90 and 140 degrees from it. A small circle with a dot at the center "
+       "has the name v. On the right the graph of the cosine from 0 to pi, which falls from 1 to minus 1, with three "
+       "dots in the colors of the arrows. The middle dot is at the height 0.")
 
 
 @figure("g16-jhol-wirtinger", size=(5.0, 2.2), panels=2, share=False, ratios=(1, 1.25), alt=ALT)

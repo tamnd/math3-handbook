@@ -35,7 +35,7 @@ MOMENTS = (1 / 3, 2 / 3, 1.0)
 for t in MOMENTS:
     assert math.isclose(np.prod(phi(path(t))), 1) and np.allclose(phi(path(t)), path(t) / math.sqrt(np.prod(path(t))))
 
-ALT = ("A light blue square region and in it an orange curve that falls from the upper left to the lower right and "
+ALT = ("A light blue rectangle and in it an orange curve that falls from the upper left to the lower right and "
        "bends toward the lower left corner. A straight line starts at the point g J on the curve and ends at the point "
        "g 1 to the right of the curve. Three dashed arrows go from the line back to the curve.")
 
