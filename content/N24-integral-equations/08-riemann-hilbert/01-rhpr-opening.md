@@ -13,7 +13,7 @@ There are two free constants.
 
 *Second problem: $\Phi^+(t) = t^{-1} \, \Phi^-(t)$.* For $n \ge 0$ we get $a_n = b_{n+1} = 0$, so $\Phi = 0$ inside. Then $\Phi^- = t\Phi^+ = 0$, and $\Phi = 0$ outside as well. Only 0 is a solution.
 
-*Third problem: $\Phi^+(t) = t^{-2} \, \Phi^-(t) + g(t)$* with a given function $g$ with the Fourier coefficients $g_n$. For $n \ge 0$ we get $a_n = b_{n+2} + g_n = g_n$. For $n = -1$ we get $0 = b_1 + g_{-1}$, and since $b_1 = 0$, this is the condition
+*Third problem: $\Phi^+(t) = t^{-2} \, \Phi^-(t) + g(t)$* with a given Hölder continuous function $g$ with the Fourier coefficients $g_n$. For $n \ge 0$ we get $a_n = b_{n+2} + g_n = g_n$. For $n = -1$ we get $0 = b_1 + g_{-1}$, and since $b_1 = 0$, this is the condition
 $$ g_{-1} = 0 , \qquad \text{that is,} \quad \int_\Gamma g(\tau) \, d\tau = 0 . $$ {#eq:rhpr-one-condition}
 For $n \le -2$ we get $b_{n+2} = -g_n$. So if $g$ satisfies the condition, there is exactly one solution. For example, $g(t) = 2t + \frac{5}{t^2}$ gives $\Phi(z) = 2z$ inside and $\Phi(z) = -5$ outside. For $g(t) = \frac1t$ there is no solution.
 :::

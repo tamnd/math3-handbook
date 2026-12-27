@@ -44,7 +44,7 @@ The solutions $\varphi$ correspond to the solutions $\Phi$ of @eq:rhpr-from-equa
 
 *Part 3.* By @thm:plem-privalov $S$ is bounded on $C^\alpha(\Gamma)$, and the multiplications with $a$ and $b$ are bounded too. The kernel of $A$ has the dimension $\max(\kappa, 0)$. For $\kappa \ge 0$ the range is the whole space. For $\kappa < 0$ the range is the common kernel of $-\kappa$ linear functionals that are independent, so its codimension is $-\kappa$. In both cases $\dim \ker A - \dim \operatorname{coker} A = \kappa$.
 
-*Part 4.* By @thm:rhpr-nonhomogeneous $\Phi = X(\Psi + P)$ with $\Psi = C \big( \frac fZ \big)$ and $\deg P \le \kappa - 1$. Here $\Psi^\pm = \pm \frac{f}{2Z} + \frac12 S \big( \frac fZ \big)$. So
+*Part 4.* By @thm:rhpr-nonhomogeneous $\Phi = X(\Psi + P)$ with $\Psi = C \big( \frac fZ \big)$ and $\deg P \le \kappa - 1$, which means $P = 0$ for $\kappa \le 0$. Here $\Psi^\pm = \pm \frac{f}{2Z} + \frac12 S \big( \frac fZ \big)$. So
 $$ \varphi = X^+(\Psi^+ + P) - X^-(\Psi^- + P) = \frac{X^+ + X^-}{2} \cdot \frac fZ + (X^+ - X^-) \left( \frac12 S \Big( \frac fZ \Big) + P \right) . $$
 By @eq:rhpr-z $X^+ = \frac{Z}{a + b}$ and $X^- = \frac{Z}{a - b}$. Hence $X^+ + X^- = \frac{2aZ}{a^2 - b^2}$ and $X^+ - X^- = -\frac{2bZ}{a^2 - b^2}$. With $Q = -2P$ this is @eq:rhpr-closed.
 :::
@@ -103,6 +103,6 @@ The theorem counts Hölder continuous solutions. @thm:siec-solvability looks for
 
 ::: check chk:rhpr-dominant
 1. Find $\kappa$ for $a(t) = t^2 + 1$ and $b(t) = t^2 - 1$ on the unit circle. How many conditions must $f$ satisfy?
-2. Solve $\varphi$ from $t\varphi + S\varphi = f$ on a circle of radius $\frac12$ with the center 0: is there a solution for each $f$, and is it unique?
+2. Consider $t\varphi + S\varphi = f$ on the circle of radius $\frac12$ with the center 0. Is there a solution for each $f$, and is it unique?
 3. Why is $a = b$ at a point of $\Gamma$ not allowed?
 :::

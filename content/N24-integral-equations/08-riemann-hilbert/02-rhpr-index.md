@@ -40,7 +40,7 @@ Let $G$ and $H$ be continuous functions on $\Gamma$ without zeros.
 2. If $|H(t) - G(t)| < |G(t)|$ for all $t \in \Gamma$, then $\operatorname{wind} H = \operatorname{wind} G$.
 3. If $G_x(t)$ is continuous in $(x, t) \in [0, 1] \times \Gamma$ and is never 0, then $\operatorname{wind} G_x$ does not depend on $x$.
 4. If $G \circ \gamma$ is piecewise smooth, then $\operatorname{wind} G$ is the winding number of the curve $G \circ \gamma$ around 0. Let $F$ be meromorphic on an open set that contains $D \cup \Gamma$, without zeros and poles on $\Gamma$. If $G = F$ on $\Gamma$, then $\operatorname{wind} G$ is the number of zeros minus the number of poles of $F$ in $D$, each counted with its order.
-5. $\operatorname{wind} G = 0$ if and only if $G = e^h$ with a continuous function $h$ on $\Gamma$. If then $G \in C^\alpha(\Gamma)$ with $0 < \alpha \le 1$, so $h \in C^\alpha(\Gamma)$.
+5. $\operatorname{wind} G = 0$ if and only if $G = e^h$ with a continuous function $h$ on $\Gamma$. If in this case $G \in C^\alpha(\Gamma)$ with $0 < \alpha \le 1$, then $h \in C^\alpha(\Gamma)$.
 :::
 
 ::: proof
@@ -63,10 +63,10 @@ For $|t - \tau| > \delta$ we have $|h(t) - h(\tau)| \le 2 \max |h| \, \delta^{-\
 
 By part 4 the function $t - z_0$ has the index 1 if $z_0 \in D$, and 0 if $z_0$ is outside. For a rational function we count: $\frac{2t - 1}{t + 3}$ on the unit circle has the zero $\frac12$ inside and the pole $-3$ outside, so $\kappa = 1$. The function $t^2 e^{t + 1/t}$ is the product of $t^2$ and $e^h$ with $h(t) = t + \frac1t$. So parts 1 and 5 give $\kappa = 2$.
 
-Part 2 says that the index is stable. If we change $G$ by less than its smallest modulus, $\kappa$ stays the same. If the curve $G(\Gamma)$ comes near 0, a small change can move it over 0. Then $\kappa$ jumps by 1, and we will see that a solution is lost or won.
+Part 2 says that the index is stable. If we change $G$ by less than its smallest modulus, $\kappa$ stays the same. If the curve $G(\Gamma)$ comes near 0, a small change can move it over 0. Then $\kappa$ jumps, by 1 if one piece of the curve crosses 0. We will see that a solution is lost or won.
 
 ::: algorithm alg:rhpr-index (The index by a program)
-Input: the closed curve `g`, a function of the parameter $s$, which is $G \circ \gamma$, and the count $n$ of the steps. Output: the index. The program adds the changes of the argument. Each quotient `next / last` must have an argument between $-\pi$ and $\pi$, and this holds if $n$ is large enough. This is the function `Winding` of the package `examples/N24/rhp`.
+Input: the closed curve `g`, a function of the parameter $s$, which is $G \circ \gamma$, and the count $n$ of the steps. Output: the index. The program adds the changes of the argument. In each step the argument of $G$ must change by less than $\pi$ in absolute value, and this holds if $n$ is large enough. This is the function `Winding` of the package `examples/N24/rhp`.
 
 ```go file=examples/N24/rhp/rhp.go region=winding
 sum, last := 0.0, g(0)
@@ -82,7 +82,7 @@ return int(math.Round(sum / (2 * math.Pi)))
 The sum is an integer multiple of $2\pi$ up to rounding, for each $n$. So the output is always an integer, but it can be the wrong one.
 
 ::: pitfall pit:rhpr-steps (Too few steps)
-For $G = t^5$ on the unit circle the program gives 1 with 4 steps, $-1$ with 6 steps, $-3$ with 8 steps, and the right value 5 for all $n \ge 11$. For $n = 8$ the argument grows by $\frac{5\pi}{4}$ in each step, and the program takes this for $-\frac{3\pi}{4}$. No output shows the error. A safe program checks that $\big| \frac{\text{next}}{\text{last}} - 1 \big|$ is smaller than 1 in each step, or it doubles $n$ until the steps are small.
+For $G = t^5$ on the unit circle the program gives 1 with 4 steps, $-1$ with 6 steps, $-3$ with 8 steps, and the right value 5 for all $n \ge 11$. For $n = 8$ the argument grows by $\frac{5\pi}{4}$ in each step, and the program takes this for $-\frac{3\pi}{4}$. No output shows the error. A test at the sample points alone is no proof: for $n = 5$ all quotients are 1, and the program gives 0. A bound for the derivative is enough. If $|G| \ge m > 0$ and $\big| \frac{d}{ds} G(\gamma(s)) \big| \le L$, take $n > \frac{2\pi L}{m}$. Then $G$ changes by less than $m$ in each step, and the argument by less than $\frac\pi2$. To double $n$ until the output stays the same is useful, but it is no proof.
 :::
 
 ::: check chk:rhpr-index

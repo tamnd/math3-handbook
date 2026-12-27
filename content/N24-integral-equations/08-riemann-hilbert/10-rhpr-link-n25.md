@@ -8,7 +8,7 @@ This section connects the chapter with conformal maps and with two planned volum
 
 The [[riemann-mapping-theorem|Riemann mapping theorem]] of N5 (@thm:rmt-riemann-mapping) says that a simply connected domain $U \ne \mathbb{C}$ has a conformal map onto the unit disc. For the inside $D$ of the curve $\Gamma$ the map is the solution of a problem of the kind of @sec:rhpr-hilbert. Let $0 \in D$ and let $f \colon D \to \mathbb{D}$ be the map with $f(0) = 0$. The function $\frac{f(z)}{z}$ has no zeros in $D$, so it has a logarithm $w$ in $D$. At the boundary $|f| \to 1$. So
 $$ \operatorname{Re} w(t) = -\log |t| \qquad (t \in \Gamma) . $$ {#eq:rhpr-map}
-This is Hilbert's problem for $D$ with $\lambda = 1$. The real part of $w$ is the solution of a Dirichlet problem, and the free imaginary constant turns the disc. Conversely, the map $f$ moves each problem of Hilbert from $D$ to the disc, and so @thm:rhpr-hilbert gives the count for $D$. If $D$ is far from a disc, one solves the Dirichlet problem by an integral equation, as in Chapter 5.
+This is Hilbert's problem for $D$ with $\lambda = 1$. The real part of $w$ is the solution of a Dirichlet problem, and the free imaginary constant turns the disc. Conversely, the map $f$ moves each problem of Hilbert from $D$ to the disc, and so @thm:rhpr-hilbert gives the count for $D$. This uses that $f$ and its inverse have Hölder continuous derivatives up to the boundary. For a curve of class $C^2$ this is a theorem of Kellogg, which we do not prove. If $D$ is far from a disc, one solves the Dirichlet problem by an integral equation, as in Chapter 5.
 
 ## Equations with a given monodromy {#sec:rhpr-link-monodromy}
 

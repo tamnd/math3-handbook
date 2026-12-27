@@ -44,7 +44,7 @@ $$ \Big\| \Phi^- - \sum_{k=0}^n T^k I \Big\| \le \frac{\sqrt N \, \delta^{n+1}}{
 $$ (\Phi^+ - I) - (\Phi^- - I) = \Delta \Phi^- . $$ {#eq:rhpr-small-split}
 The first bracket is in $\mathcal{H}_+$ and the second one in $\mathcal{H}_-$. We apply $P_-$ and $P_+$ and get @eq:rhpr-small-equation. Conversely, if $\Phi^- \in \mathcal{H}$ satisfies the first equation of @eq:rhpr-small-equation, and $\Phi^+$ is defined by the second one, then $\Phi^- - I \in \mathcal{H}_-$, $\Phi^+ \in \mathcal{H}_+$, and the difference is $\Phi^+ - \Phi^- = \Delta\Phi^-$. So we must solve $(I - T)\Phi^- = I$ in $\mathcal{H}$, where $I$ on the right is the constant matrix function. Now
 $$ \|TF\| \le \|\Delta F\| \le \delta \|F\| , $$
-because $P_-$ has the norm 1. Since $\delta < 1$, the Neumann series shows that there is exactly one solution, $\Phi^- = \sum_k T^k I$.
+because $P_-$ has the norm 1. Since $\delta < 1$, the Neumann series (@prop:cmap-neumann) shows that there is exactly one solution, $\Phi^- = \sum_k T^k I$.
 
 *Part 2.* Let $x = \|\Phi^- - I\|^2$ and $y = \|\Phi^+ - I\|^2$. The two brackets in @eq:rhpr-small-split are orthogonal, so $x + y = \|\Delta\Phi^-\|^2 \le \delta^2 \|\Phi^-\|^2$. The constant $I$ has the norm $\sqrt N$ and is orthogonal to $\mathcal{H}_-$, so
 $$ \|\Phi^-\|^2 = N + x . $$ {#eq:rhpr-small-pythagoras}

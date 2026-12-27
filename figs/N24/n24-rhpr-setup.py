@@ -37,7 +37,7 @@ assert turns(normal(0.4)) == 1 and turns(normal(-0.4)) == 0
 assert abs((gamma(S + 1e-6) - gamma(S - 1e-6)) / 2e-6 - speed(S)) < 1e-6
 
 ALT = ("A closed curve Gamma with an arrow that shows the counterclockwise direction. The inside is light and has the name D. "
-       "Two arrows come to a point t of the curve, one from the inside with the name Phi plus and one from the outside with the "
+       "Two arrows show how z comes to a point t of the curve, one from the inside with the name Phi plus and one from the outside with the "
        "name Phi minus. Beside the curve stands the equation Phi plus = G Phi minus + g.")
 
 

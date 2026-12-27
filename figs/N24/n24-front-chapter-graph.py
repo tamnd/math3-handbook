@@ -81,7 +81,8 @@ assert all((2, 9) in SEC_USES[x] for x in ((10, 8), (11, 6)))
 # names.
 NAMED = {(3, 3): [(2, 2)], (3, 6): [(2, 8)], (3, 9): [(2, 3), (2, 5), (2, 6)], (5, 7): [(7, 6)],
          (7, 2): [(6, 7)], (7, 4): [(8, 5), (11, 7)], (7, 6): [(12, 6)], (7, 7): [(7, 6)], (8, 5): [(7, 4)],
-         (8, 6): [(7, 5)], (9, 6): [(7, 7)], (11, 7): [(8, 5)], (11, 8): [(9, 4)], (12, 6): [(1, 4)]}
+         (8, 6): [(7, 5)], (8, 7): [(5, 6), (8, 3)],
+         (8, 9): [(8, 8)], (9, 6): [(7, 7)], (11, 7): [(8, 5)], (11, 8): [(9, 4)], (12, 6): [(1, 4)]}
 LINKS = {(c, n) for c, n in SECTIONS.items()}
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
 assert not any(x in LINKS for us in SEC_USES.values() for x in us)   # no section names a Link section
