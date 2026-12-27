@@ -12,11 +12,11 @@ a *free resolution* of $M$. We show that it stops after $n$ steps if each list o
 
 $$ 0 \longrightarrow \mathcal{O}_2 \xrightarrow{\ \binom{-w}{z}\ } \mathcal{O}_2^2 \xrightarrow{\ (z, \, w)\ } \mathcal{O}_2 \longrightarrow \mathbb{C} \longrightarrow 0 . $$ {#eq:ochr-koszul-two}
 
+@fig:ochr-koszul counts the monomials. In degree $m \ge 1$ the module on the right has $m + 1$ of them, the middle one has $2m$, since the entries $z$ and $w$ raise the degree by one, and the left one has $m - 1$. The sum with signs is $(m - 1) - 2m + (m + 1) = 0$, as it must be in an exact sequence.
+
 ::: figure fig:ochr-koszul {fig=n15-ochr-koszul width=1.0 panels=2}
 The Koszul complex for $n = 2$. Left: the monomials $z^iw^j$. The multiples of $z$ and the multiples of $w$ overlap in the multiples of $zw$. Right: the numbers of monomials of degree $m$ in the three modules, for $m = 3$.
 :::
-
-@fig:ochr-koszul counts the monomials. In degree $m \ge 1$ the module on the right has $m + 1$ of them, the middle one has $2m$, since the entries $z$ and $w$ raise the degree by one, and the left one has $m - 1$. The sum with signs is $(m - 1) - 2m + (m + 1) = 0$, as it must be in an exact sequence.
 
 ::: theorem thm:ochr-syzygies (Hilbert's syzygy theorem for germs) {lean="none: rests on thm:exto-tor-balance and thm:exto-koszul-regular"}
 Let $M$ be a finitely generated module over $\mathcal{O}_n$. Then $M$ has a free resolution

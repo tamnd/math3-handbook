@@ -113,7 +113,7 @@ Let $I \ne 0$ be an ideal. By the splitting $I$ contains monic polynomials whose
 
 *The bidisc.* By @lem:wprp-good there is $\rho_0$ such that each $\rho \le \rho_0$ has a $\delta > 0$ with the following property. For $|z| \le \delta$ all $k_i$ zeros of $W_i(z, \cdot)$ are in $D = \{|w| < \rho\}$. We take $\rho < \rho_0$ as small as we like, and $K = K' \times \bar D$, where $K'$ is a closed disc with center $0$ and a radius less than $\delta$.
 
-*Division.* Let $a \in \mathcal{O}(K)^q$ be a relation. Its components are holomorphic on $U' \times D_1$, where $U'$ is a disc a little larger than $K'$, and $D_1$ is a disc a little larger than $\bar D$. By @thm:wprp-division with $W_q$ we get $a_i = q_iW_q + r_i$ on $U' \times D_1$ for $i < q$. Here $r_i$ is a polynomial in $w$ of degree less than $k_q$ with coefficients in $\mathcal{O}(U')$. The vectors
+*Division.* Let $a \in \mathcal{O}(K)^q$ be a relation. Its components are holomorphic on $U' \times D_1$, where $U'$ is a disc a little larger than $K'$, and $D_1$ is a disc a little larger than $\bar D$. All zeros of $W_q(z, \cdot)$ with $z \in U'$ are in $D$, so $U' \times D_1$ is good for $W_q$. By @thm:wprp-division with $W_q$ we get $a_i = q_iW_q + r_i$ on $U' \times D_1$ for $i < q$. Here $r_i$ is a polynomial in $w$ of degree less than $k_q$ with coefficients in $\mathcal{O}(U')$. The vectors
 $$ T_i = W_qe_i - z^{m_i}W_ie_q \qquad (i < q) $$
 are relations. So $b = a - \sum_{i < q} q_iT_i$ is a relation too, with $b_i = r_i$ for $i < q$. For the last component we have
 $$ b_qW_q = -\sum_{i < q} r_iz^{m_i}W_i . $$

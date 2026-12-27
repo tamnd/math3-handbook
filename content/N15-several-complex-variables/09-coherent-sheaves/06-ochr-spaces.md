@@ -55,7 +55,7 @@ All stalks of $\mathcal{O}_X/\mathcal{I}$ off the zero set $V = V(\mathcal{I})$ 
 
 ::: definition def:ochr-space (Complex space) {lean="none: rests on lem:ochr-quotient"}
 1. Let $U \subseteq \mathbb{C}^n$ be open and $\mathcal{I} \subseteq \mathcal{O}_U$ a coherent sheaf of ideals. The *local model* of $\mathcal{I}$ is the set $V = V(\mathcal{I})$ with the sheaf of rings $\mathcal{O}_V = \mathcal{O}_U/\mathcal{I}$ on $V$.
-2. A **complex space** is a Hausdorff space $X$ with a sheaf $\mathcal{O}_X$ of $\mathbb{C}$-algebras, its *structure sheaf*, such that each point has an open neighborhood that is isomorphic, with its sheaf, to a local model.
+2. A **complex space** is a Hausdorff space $X$ with a sheaf $\mathcal{O}_X$ of $\mathbb{C}$-algebras, its *structure sheaf*. Each point has an open neighborhood that is isomorphic, with its sheaf, to a local model.
 3. A complex space is *reduced* if no ring $\mathcal{O}_{X, x}$ has a nilpotent element different from $0$.
 4. A *holomorphic map* $F : X \to Y$ of complex spaces is a continuous map with a homomorphism $F^{\#} : \mathcal{O}_Y \to F_\ast\mathcal{O}_X$ of sheaves of $\mathbb{C}$-algebras.
 :::

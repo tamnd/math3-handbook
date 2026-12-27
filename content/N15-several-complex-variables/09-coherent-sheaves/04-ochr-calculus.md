@@ -26,11 +26,11 @@ So $\mathcal{R}(h_1, \dots, h_p)$ is the image of $\mathcal{R}(g_1, \dots, g_p, 
 *(c) Let $\mathcal{F}$ and $\mathcal{H}$ be coherent.* Near $a$ take generators of $\mathcal{F}$, and sections of $\mathcal{G}$ whose images generate $\mathcal{H}$. Together they generate $\mathcal{G}$. Now let $g_1, \dots, g_p$ be any sections of $\mathcal{G}$ near $a$. Let $c_1, \dots, c_s$ generate $\mathcal{R}(\beta g_1, \dots, \beta g_p)$ near $a$, and let $f_l \in \mathcal{F}$ be as in @eq:ochr-transfer. Let $d_1, \dots, d_t$ generate $\mathcal{R}(f_1, \dots, f_s)$ near $a$. If $\sum_i a_ig_i = 0$ at $x$, then $a = \sum_l b_lc_l$ as in (a), and $0 = \sum_l b_lf_l$. So $b$ is a combination of $d_1, \dots, d_t$. Hence the $t$ vectors $\sum_l d_{ml}c_l$ generate $\mathcal{R}(g_1, \dots, g_p)$ near $a$.
 :::
 
+@fig:ochr-three shows the three cases. In (a) the relations of $\mathcal{H}$ become generators of $\mathcal{F}$. In (b) the generators of $\mathcal{F}$ become relations of $\mathcal{H}$.
+
 ::: figure fig:ochr-three {fig=n15-ochr-three width=1.0}
 The three cases of @thm:ochr-serre. A full box is a sheaf known to be coherent. The second line of a box names the list that the proof takes from this sheaf, or finds for it.
 :::
-
-@fig:ochr-three shows the three cases. In (a) the relations of $\mathcal{H}$ become generators of $\mathcal{F}$. In (b) the generators of $\mathcal{F}$ become relations of $\mathcal{H}$.
 
 From now on $X$ is a complex manifold and $\mathcal{A} = \mathcal{O} = \mathcal{O}_X$. Let $\mathcal{F}$ and $\mathcal{G}$ be sheaves of $\mathcal{O}$-modules. The *sheaf tensor product* $\mathcal{F} \otimes \mathcal{G}$ is the sheaf associated with $U \mapsto \mathcal{F}(U) \otimes_{\mathcal{O}(U)} \mathcal{G}(U)$. Its stalks are $\mathcal{F}_x \otimes_{\mathcal{O}_x} \mathcal{G}_x$. The *sheaf Hom* $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ has over $U$ the homomorphisms $\mathcal{F}|_U \to \mathcal{G}|_U$. The *annihilator* $\operatorname{Ann} \mathcal{F} \subseteq \mathcal{O}$ consists of the functions $h$ with $h\mathcal{F} = 0$. For a subsheaf $\mathcal{F} \subseteq \mathcal{G}$ and $g \in \mathcal{O}(X)$ let $(\mathcal{F} : g) \subseteq \mathcal{G}$ be the sheaf of the sections $s$ of $\mathcal{G}$ with $gs \in \mathcal{F}$.
 

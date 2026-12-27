@@ -36,7 +36,7 @@ $$ \mathcal{A}_U^q \xrightarrow{\ M\ } \mathcal{A}_U^p \longrightarrow \mathcal{
 
 Here $M$ is a matrix with entries in $\mathcal{A}(U)$ and the columns $m_1, \dots, m_q$. So near each point a coherent sheaf is the cokernel of a matrix. By @cor:ochr-calculus the converse holds for $\mathcal{A} = \mathcal{O}$.
 
-The first property alone has a strong consequence. Finitely many germs at one point control the sheaf in a neighborhood.
+The first property already has a strong consequence. Finitely many germs at one point control the sheaf in a neighborhood.
 
 ::: lemma lem:ochr-near (Generators at a point generate near it) {lean="none: rests on def:ochr-relations"}
 Let $\mathcal{F}$ be a sheaf of $\mathcal{A}$-modules and $a \in X$.

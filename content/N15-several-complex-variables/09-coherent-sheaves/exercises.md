@@ -97,7 +97,7 @@ Let $A = \{w^2 = z^3\} \subseteq \mathbb{C}^2$ and $F : \mathbb{C} \to A$, $F(t)
 :::
 
 ::: exercise exr:ochr-noetherian {level=4}
-Let $K = \{|z_1| \le r_1, \, |z_2| \le r_2\} \subseteq \mathbb{C}^2$, and let $R = \mathcal{O}(K)$ be as in @exr:ochr-closed-bidisc. Show that the ring $R$ is Noetherian. You can use one result of Chapter 10: *if sections $s_1, \dots, s_m$ of a coherent sheaf near $K$ generate it at all points of $K$, then each section near $K$ is $\sum_i c_is_i$ with $c_i \in R$.* The steps are ours.
+Let $K = \{|z_1| \le r_1, \, |z_2| \le r_2\} \subseteq \mathbb{C}^2$, and let $R = \mathcal{O}(K)$ be as in @exr:ochr-closed-bidisc. Show that the ring $R$ is Noetherian. You can use one result of Chapter 10. *Let sections $s_1, \dots, s_m$ of a coherent sheaf near $K$ generate it at all points of $K$. Then each section near $K$ is $\sum_i c_is_i$ with $c_i \in R$.* The steps are ours.
 
 1. Let $I_1 \subseteq I_2 \subseteq \dots$ be finitely generated ideals of $R$. It is enough to find $k_0$ with $I_k\mathcal{O}_x = I_{k_0}\mathcal{O}_x$ for all $k \ge k_0$ and all $x \in K$.
 2. Let $0 \ne f \in I_1$ and $A = \{f = 0\}$. Then $E = K \cap \operatorname{Sing} A$ is finite, and $(A \cap K) \setminus E$ has only finitely many connected components. *Hint:* on a branch of $A$ with a parameter $t$ look at the arcs $|z_i(t)| = r_i$.
