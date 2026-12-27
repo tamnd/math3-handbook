@@ -38,7 +38,7 @@ reviewed_by: ""
 ::: answer chk:gchn-coding
 1. Số hình cầu là $(1 + 3)^{50} = 2^{100}$.
 2. Tổng các bình phương có trung bình bằng $n$ lần trung bình bình phương. Với trung bình bình phương $P$, trung bình này chính là ranh giới $nP$, và một phần đáng kể các từ được lấy sẽ vi phạm ràng buộc. Với $P - \delta$, phần này dần tới 0.
-3. Bảng chữ cái đầu vào sẽ là vô hạn. Hệ quả @cor:ccth-real-output dành cho một bảng chữ cái đầu vào hữu hạn, khi đó các bảng từ tạo thành một tập hữu hạn.
+3. Bảng chữ cái đầu vào sẽ là vô hạn. Kết quả trong @cor:ccth-real-output dành cho một bảng chữ cái đầu vào hữu hạn, khi đó các bảng từ tạo thành một tập hữu hạn.
 4. Trong hai lần dùng bất đẳng thức Chebyshev. Các số $J$, $\varepsilon$, $v$ và $s$ phụ thuộc vào các mức. Vì các số này cố định nên $\frac v{n \varepsilon^2}$ và $\frac s{n \delta^2}$ dần tới 0.
 :::
 
