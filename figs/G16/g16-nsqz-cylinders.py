@@ -51,7 +51,7 @@ ALT = ("Two panels with axes. On the left a blue circle of radius 1 and a long o
 @figure("g16-nsqz-cylinders", size=(5.0, 2.4), panels=2, share=True, alt=ALT)
 def draw(a, b):
     for p, y, A, j in ((a, "p_1", STRETCH, 1), (b, "q_2", QUARTER, 2)):
-        p.axes(-2, 2, -1.3, 1.3, xlabel="q_1", ylabel=y, xticks=(-1, 1), yticks=(), zero="", over=0.25)
+        p.axes(-2, 2, -1.3, 1.3, xlabel="q_1", ylabel=y, xticks=(), yticks=(), zero="", over=0.25)
         p.circle((0, 0), 1, color="series1", width=1.2)
         curve = shadow(A, 0, j)[0]
         p.region(curve, color="series2", k=0.8)

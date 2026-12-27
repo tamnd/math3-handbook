@@ -8,7 +8,7 @@ The open ball $B^4(1)$ has the volume $\frac12\pi^2 = 4.93$. The open cylinder $
 
 The linear map
 $$ (q_1, p_1, q_2, p_2) \mapsto \bigl(\tfrac1{10}q_1,\ \tfrac1{10}p_1,\ 10\,q_2,\ 10\,p_2\bigr) $$ {#eq:nsqz-needle}
-has the determinant $1$, so it keeps the volume. The image of the ball lies in $Z(\frac1{10})$. It is $20$ units long in the directions of $q_2$ and $p_2$. This is the map of panel (b) of @fig:nsqz-needle. The ball goes through the eye of the needle after a long stretch.
+has the determinant $1$, so it keeps the volume. The image of the ball lies in $Z(\frac1{10})$. It is $20$ units long in the directions of $q_2$ and $p_2$. Panel (b) of @fig:nsqz-needle shows such a map, with $\frac25$ in place of $\frac1{10}$. The ball goes through the eye of the needle after a long stretch.
 
 Think of a point of $\mathbb{R}^4$ as the state of two particles on a line, with positions $q_1$, $q_2$ and momenta $p_1$, $p_2$. A measurement gives us a cloud of possible states and not one state. The map @eq:nsqz-needle would sharpen our knowledge: after it, both the position and the momentum of the first particle are known to within $\frac1{10}$. We pay with the second particle.
 

@@ -20,8 +20,8 @@ inside = dist < R
 assert np.count_nonzero(np.diff(inside.astype(int))) == 2 and not inside[0] and not inside[-1]
 part = (curve[inside] - CENTER) / R
 
-ALT = ("Two panels. On the left a rectangle with thin gray vertical lines, a blue disc in it, and an orange curve from "
-       "the lower to the upper side through the center of the disc. On the right the blue disc in a larger size with "
+ALT = ("Two panels. On the left a rectangle with six thin gray vertical lines, a blue circle in it, and an orange curve "
+       "from the lower to the upper side through the center of the circle. On the right the blue circle in a larger size with "
        "the part of the orange curve in it. A dot marks the center.")
 
 

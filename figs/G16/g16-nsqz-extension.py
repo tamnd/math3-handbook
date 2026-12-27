@@ -28,8 +28,8 @@ assert math.isclose(float(inner(1.0)), TOP) and np.all(f >= SLOPE * s - 1e-6)
 assert np.allclose(f[s >= 1 + ELL], SLOPE * s[s >= 1 + ELL], atol=1e-6)
 
 ALT = ("Two panels. On the left a blue curve that is 0 at first, rises to the height 3.5 and is flat up to q equal to 1. "
-       "There an orange curve goes on, bends up and rises as a line. A dashed line from the origin runs below the orange "
-       "curve. On the right the part near q equal to 1 in a larger size. The orange curve starts flat above a thin "
+       "There an orange curve goes on, bends up and rises as a line. A dashed line from the origin crosses the blue "
+       "curve and runs below the orange one. On the right the part near q equal to 1 in a larger size. The orange curve starts flat above a thin "
        "black line and joins it at a dot. The dashed line lies below both.")
 
 
