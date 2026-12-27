@@ -14,7 +14,7 @@ Chapter 8 omits types and counts the countable models. Chapter 11 proves Morley'
 
 ## Other books
 
-- [@marker2002, Chapter 4]: the chapter "Realizing and omitting types".
-- [@tentziegler2012, Chapter 4]: the chapter "Countable models".
-- [@hodges1993, Chapter 10]: the chapter "Saturation".
-- [@mathlib2026]: the type `CompleteType` and the theorem `exists_modelType_is_realized_in` in `Mathlib/ModelTheory/Types.lean`, and the compact and totally separated topology in `Mathlib/ModelTheory/Topology/Types.lean`.
+- The chapter "Realizing and omitting types" [@marker2002, Chapter 4].
+- The chapter "Countable models" [@tentziegler2012, Chapter 4].
+- The chapter "Saturation" [@hodges1993, Chapter 10].
+- The type `CompleteType` and the theorem `exists_modelType_is_realized_in` in `Mathlib/ModelTheory/Types.lean`, and the compact and totally separated topology in `Mathlib/ModelTheory/Topology/Types.lean` [@mathlib2026].
