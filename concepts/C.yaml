@@ -7294,7 +7294,6 @@
   home: C7/06-matching-polytope/08-mpol-extension
   prerequisites: [extended-formulation]
   mathlib: none
-<<<<<<< HEAD
 # C7 Chapter 7 Total unimodularity and integer programs
 - id: integer-linear-program
   term:
@@ -7386,5 +7385,3 @@
   home: C7/07-total-unimodularity/09-tuni-computing
   prerequisites: [branch-and-bound, cutting-plane-method]
   mathlib: none
-=======
->>>>>>> origin/main
