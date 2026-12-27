@@ -59,7 +59,7 @@ If the integrals in a projection method are computed by a rule, then its error a
 
 A direct solution of a full system with $N$ unknowns takes $\frac{2N^3}{3}$ operations. The Neumann series $\sum_m K^m g$ takes only products, but it converges only if the spectral radius of $K$ is below 1. We now keep the same vectors $g, Kg, K^2g, \dots$ and choose better coefficients. The space
 $$ \mathcal{K}_m = \operatorname{span} \{ g, Kg, \dots, K^{m-1}g \} $$ {#eq:nyst-krylov-space}
-is called a [Krylov space]{.idx}. It is the same for $K$ and for $I - K$. For $v \in \mathcal{K}_m$ the *residual* is $g - (I - K)v$. If $v = q(K)g$ with a polynomial $q$ of degree at most $m - 1$, then the residual is $p(K)g$ with
+is called a [[krylov-subspace|Krylov space]]. It is the same for $K$ and for $I - K$. For $v \in \mathcal{K}_m$ the *residual* is $g - (I - K)v$. If $v = q(K)g$ with a polynomial $q$ of degree at most $m - 1$, then the residual is $p(K)g$ with
 $$ p(z) = 1 - (1 - z) q(z) , \qquad \deg p \le m , \quad p(1) = 1 . $$ {#eq:nyst-residual-polynomial}
 Each polynomial $p$ with these two properties occurs, since $1 - p(z)$ is then divisible by $1 - z$.
 
