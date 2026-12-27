@@ -1,7 +1,7 @@
 ---
 title: "Khi số tham số không hữu hạn"
 source: content/P7-mathematical-statistics/12-convolution-theorem/10-cvlm-beyond.md
-source_hash: "2e184642"
+source_hash: "62adae23"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ta chỉ biết rằng phân phối của dữ liệu có phương sai hữu h�
 
 ## Các đường cong gồm các phân phối
 
-Cho $P$ là một phân phối trên $\mathbb{R}$ với kỳ vọng $\mu_P$ và phương sai $\sigma^2 \in (0, \infty)$. Cho $g$ là một hàm Borel bị chặn với $\int g \, dP = 0$ và không phải là hàm bằng $0$ hầu khắp nơi. Với $\lvert t \rvert$ nhỏ,
+Cho $P$ là một phân phối trên $\mathbb{R}$ với kỳ vọng $\mu_P$ và phương sai $\sigma^2 \in (0, \infty)$. Cho $g$ là một hàm Borel bị chặn với $\int g \, dP = 0$ và $E_P g^2 > 0$. Với $\lvert t \rvert$ nhỏ,
 $$ dP_{t,g} = (1 + t g) \, dP $$ {#eq:cvlm-tilt}
 là một độ đo xác suất. Đây là một mô hình với một tham số thực $t$, và $P_{0,g} = P$. Với $\lvert t g \rvert \le \frac12$, ta có $\lvert \sqrt{1 + tg} - 1 - \frac12 t g \rvert \le t^2 g^2$. Vậy mô hình khả vi theo trung bình bình phương tại $t = 0$, với hàm điểm $g$ và thông tin $E_P g^2$. Kỳ vọng của $P_{t,g}$ là
 $$ \mu_P + t \, E_P [x g(x)] = \mu_P + t \, E_P [(x - \mu_P) g(x)] . $$ {#eq:cvlm-mean-curve}
