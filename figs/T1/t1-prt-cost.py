@@ -29,10 +29,10 @@ YEAR, UNIVERSE = math.log10(3.156e7), math.log10(4.4e17)
 assert trial(30) < YEAR + 0.2 and trial(52) < UNIVERSE < trial(54)
 assert mr(1000) < 0 and mr(100) < -3
 
-ALT = ("A plot of log10 of the time in seconds against the number of digits, from 10 to 1000 on a logarithmic "
-       "scale. The trial division line rises steeply and passes one year near 30 digits and the age of the universe "
-       "near 53 digits. The Miller-Rabin curve stays low, from about a millionth of a second at 10 digits to about a "
-       "third of a second at 1000 digits.")
+ALT = ("A plot of log10 of the time in seconds against the number of digits, from 10 to 1000 on a logarithmic scale. "
+       "The trial division line rises steeply and passes one year near 33 digits and the age of the universe near 53 "
+       "digits. The Miller-Rabin curve stays low, from about a millionth of a second at 10 digits to about a third "
+       "of a second at 1000 digits.")
 
 
 @figure("t1-prt-cost", size=(FULL * 0.8, 2.4), aspect="auto", alt=ALT)

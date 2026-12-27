@@ -20,9 +20,9 @@ while len(PTS) < 5:
 assert PTS == [(17, -12), (3, -2), (1, 0), (3, 2), (17, 12)]
 assert all(x * x - 2 * y * y == 1 for x, y in PTS)
 
-ALT = ("The right branch of the hyperbola x^2 - 2y^2 = 1 for y from -13 to 13, with the five lattice points "
-       "(17, -12), (3, -2), (1, 0), (3, 2) and (17, 12). Curved arrows just inside the branch lead from each point to the "
-       "next, the image under (x, y) -> (3x + 4y, 2x + 3y).")
+ALT = ("The right branch of the hyperbola x^2 - 2y^2 = 1 for y from -13 to 13, with the five lattice points (17, "
+       "-12), (3, -2), (1, 0), (3, 2) and (17, 12). Arrows just to the left of the branch lead from each point to "
+       "the next, the image under (x, y) -> (3x + 4y, 2x + 3y).")
 
 
 @figure("t1-pell-composition", size=(WIDE, 3.0), alt=ALT)

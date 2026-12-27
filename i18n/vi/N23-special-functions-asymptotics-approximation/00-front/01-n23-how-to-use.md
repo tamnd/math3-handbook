@@ -74,7 +74,7 @@ Một số định lý được phát biểu mà không chứng minh, vì chứn
 
 Khi văn bản nói rằng một điều chưa ai biết, văn bản ghi rõ ngày. Một bản thảo chưa qua phản biện được nêu tên cùng với ngày của nó, và không chứng minh nào của cuốn sách dùng nó.
 
-Mục cuối của mỗi chương có từ “Liên hệ” trong tiêu đề. Mục ấy cho thấy chương đó gặp một cuốn sách khác ở chỗ nào. Không mục nào về sau dùng một mục như vậy.
+Mục cuối của mỗi chương có từ “Liên kết” trong tiêu đề. Mục ấy cho thấy chương đó gặp một cuốn sách khác ở chỗ nào. Không mục nào về sau dùng một mục như vậy.
 
 ## Cách đọc
 

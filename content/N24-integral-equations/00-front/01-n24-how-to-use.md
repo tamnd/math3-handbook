@@ -93,7 +93,7 @@ Some objects come back in many chapters. Test each new theorem on them.
 
 The scalar field is $\mathbb{C}$ if the text does not say "real". An equation of the second kind is $u - \lambda K u = g$, with the unknown function $u$, the given function $g$ and the operator $(Ku)(x) = \int k(x, y) u(y) \, dy$. An equation of the first kind is $K u = f$. A characteristic value is a number $\lambda$ for which $u = \lambda K u$ has a solution $u \ne 0$. So it is the reciprocal of an eigenvalue, and the letter $\mu$ is for eigenvalues.
 
-Three words have a fixed meaning.
+Some words and signs have a fixed meaning.
 
 - A closed curve $\Gamma$ of Chapters 5 to 8 is a Jordan curve with a parametrization of class $C^2$ whose derivative is never 0. A section says so when it needs more, and Section 5.9 says when there are corners.
 - A function $\varphi$ on $\Gamma$ is Hölder of order $\alpha$ if $|\varphi(t) - \varphi(\tau)| \le c\,|t - \tau|^\alpha$, with $0 < \alpha < 1$. For $\alpha = 1$ the word is Lipschitz.

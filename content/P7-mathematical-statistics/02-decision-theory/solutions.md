@@ -110,7 +110,7 @@ Let $a < 0$ and $c = \frac{b}{1 - a}$. Then $(a - 1) \theta + b = -(1 - a)(\thet
 
 ::: solution exr:dcsn-quantile
 Let $q$ be an $\alpha$-quantile of the posterior law $\Pi$: $\Pi(\theta \le q) \ge \alpha$ and $\Pi(\theta \ge q) \ge 1 - \alpha$. All posterior losses are finite, since $\Pi$ has a mean. Let $a > q$. The difference $L(\theta, a) - L(\theta, q)$ is $(1 - \alpha)(a - q)$ for $\theta \le q$. For $\theta > q$ it is at least $-\alpha (a - q)$: for $q < \theta < a$ it is $(a - \theta) - \alpha (a - q)$, and for $\theta \ge a$ it is $-\alpha(a - q)$. So
-$$ \rho(a) - \rho(q) \ge (a - q) \big( (1 - \alpha) \, \Pi(\theta \le q) - \alpha \, \Pi(\theta > q) \big) = (a - q) \big( \Pi(\theta \le q) - \alpha \big) \ge 0 . $$
+$$ \begin{aligned} \rho(a) - \rho(q) &\ge (a - q) \big( (1 - \alpha) \, \Pi(\theta \le q) - \alpha \, \Pi(\theta > q) \big) \\ &= (a - q) \big( \Pi(\theta \le q) - \alpha \big) \ge 0 . \end{aligned} $$
 For $a < q$ the same steps with the two sides exchanged give $\rho(a) - \rho(q) \ge (q - a) \big( \Pi(\theta \ge q) - (1 - \alpha) \big) \ge 0$.
 :::
 

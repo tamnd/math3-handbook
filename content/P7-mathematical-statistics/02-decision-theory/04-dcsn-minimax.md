@@ -3,7 +3,7 @@ title: Minimax rules
 ---
 
 The third way looks at the largest risk $\sup_\theta R(\theta, \delta)$ and needs no prior. A **minimax rule** is a rule $\delta$ whose largest risk is as small as possible: $\sup_\theta R(\theta, \delta) \le \sup_\theta R(\theta, \delta')$ for every rule $\delta'$, randomized or not. Priors give a lower bound for the largest risk of every rule, because a mean is at most the largest value:
-$$ \sup_{\theta \in \Theta} R(\theta, \delta') \ge \int_\Theta R(\theta, \delta') \, \pi(d\theta) = r(\pi, \delta') \ge r(\pi) \qquad \text{for each rule } \delta' \text{ and each prior } \pi . $$ {#eq:dcsn-prior-bound}
+$$ \begin{aligned} \sup_{\theta \in \Theta} R(\theta, \delta') &\ge \int_\Theta R(\theta, \delta') \, \pi(d\theta) = r(\pi, \delta') \ge r(\pi) \\ &\qquad \text{for each rule } \delta' \text{ and each prior } \pi . \end{aligned} $$ {#eq:dcsn-prior-bound}
 We take the hypotheses on $\Theta$ and $L$ from @sec:dcsn-bayes.
 
 ## One prior

@@ -26,8 +26,9 @@ assert all(V[p] == 0 for p in PRIMES if 2 * N / 3 < p <= N) and [p for p in PRIM
 assert [p for p in PRIMES if V[p] > 1] == [2] and V[2] == 4
 
 ALT = ("A bar chart over the primes up to 60. The bar at p has height log of the power of p in C(60, 30). All bars "
-       "stay below a dashed line at log 60. The bar at 2 is tallest (2 to the 4th); the primes 23 and 29 between 20 "
-       "and 30 have no bar, in a shaded band; the primes from 31 to 59 all have bars of height log p.")
+       "stay below a dashed line at log 60. The bar at 2 stands for 2 to the 4th. The primes 3, 5 and 13 have no "
+       "bar, and neither have 23 and 29, the two primes in the shaded band from 20 to 30; the primes from 31 to 59 "
+       "all have bars of height log p.")
 
 
 @figure("t1-cheb-central", size=(FULL * 0.9, 2.0), aspect="auto", alt=ALT)
