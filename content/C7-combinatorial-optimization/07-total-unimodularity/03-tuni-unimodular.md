@@ -10,7 +10,7 @@ In @ex:tuni-by-hand the corner was whole because the determinant was $-1$. The r
 A **totally unimodular matrix** is a matrix for which the determinant of each square submatrix is $0$, $1$ or $-1$.
 :::
 
-A square submatrix is given by some rows and as many columns, which need not be next to each other. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$. In other books, an integer matrix is called *unimodular* if it is square with determinant $\pm 1$. That is a condition on one determinant only.
+A square submatrix is given by some rows and as many columns, which need not be next to each other. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$. In other books, an integer matrix is called *unimodular* if it is square with determinant $\pm 1$.
 
 ::: figure fig:tuni-minors {fig=c7-tuni-minors width=0.95}
 Three submatrices of the same matrix. On the left, the rows and columns 1, 2, 3 have the determinant $-2$, so the matrix is not totally unimodular. In the middle and on the right there are submatrices with the determinants $1$ and $0$.
@@ -19,7 +19,7 @@ Three submatrices of the same matrix. On the left, the rows and columns 1, 2, 3 
 ::: example ex:tuni-triangle-matrix (The triangle)
 Let a triangle have the vertices 1, 2, 3 and the edges 12, 13, 23. The matrix with a row for each vertex and a column for each edge is
 $$ B = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix}, \qquad \det B = 1 \cdot (0 - 1) - 1 \cdot (1 - 0) + 0 = -2 . $$
-All entries are 0 or 1, and all submatrices with two rows have determinants $0, 1, -1$. The whole matrix is the smallest obstacle. It is the submatrix on the left of @fig:tuni-minors. The equations $Bz = (1, 1, 1)$ have the solution $(\frac12, \frac12, \frac12)$.
+All smaller submatrices have determinants $0, 1, -1$. The whole matrix is the submatrix on the left of @fig:tuni-minors. The equations $Bz = (1, 1, 1)$ have the solution $(\frac12, \frac12, \frac12)$.
 :::
 
 A test by the definition is a loop over all square submatrices:
@@ -74,8 +74,6 @@ Let $F$ be a minimal face. By @thm:pldy-faces there is a set $I$ of rows with $F
 Let $r \ge 1$. Choose $r$ linearly independent rows $R \subseteq I$. The other equations of $M_I x = d_I$ follow from the equations of $R$, because $F$ is not empty. The matrix $M_R$ has rank $r$, so it has $r$ linearly independent columns $J$. Let $B$ be the square submatrix with the rows $R$ and the columns $J$. Then $\det B \neq 0$, so $\det B = \pm 1$. By @cor:cramer the system $Bz = d_R$ has a solution $z$ with integer entries, since the numerators are determinants of integer matrices. Put $x_j = z_j$ for $j \in J$ and $x_j = 0$ otherwise. Then $M_R x = d_R$, so $x$ is an integer point of $F$.
 :::
 
-The proof needs no corners. It also works for the polyhedron $x_1 + x_2 \le 1$ in the plane, whose only minimal face is a line.
-
 The converse is false for a single right side: a polyhedron can be integral by luck. But if the system is integral for *all* integer right sides, the matrix must be totally unimodular. This is the theorem of Hoffman and Kruskal [@hoffmankruskal1956].
 
 ::: theorem thm:tuni-hoffman-kruskal (Hoffman and Kruskal) {lean="none: Mathlib has the definition of totally unimodular, but no polyhedra of a system of inequalities"}
@@ -117,7 +115,7 @@ By @prop:pldy-duality the dual program has a finite optimum too. Its rows are th
 So for these matrices the best whole point is as good as the best point, and the good characterization of @prop:gopt-lp-certificate holds with whole certificates on both sides. This is how the min-max theorems of Section 7.5 arise.
 
 ::: pitfall pit:tuni-right-side (The right side must be whole)
-A totally unimodular matrix does not help if $b$ is not an integer vector. The program $\max x$ with $x \le \frac12$ has the matrix $(1)$. In the same way, one extra row, such as a limit on the total pay, usually destroys the property.
+A totally unimodular matrix does not help if $b$ is not an integer vector. The program $\max x$ with $x \le \frac12$ has the matrix $(1)$. And one extra row, such as a limit on the total pay, usually destroys the property.
 :::
 
 How do we see that a matrix is totally unimodular without all its determinants? The next two sections give two answers: a coloring of the rows, and a tree behind the matrix.

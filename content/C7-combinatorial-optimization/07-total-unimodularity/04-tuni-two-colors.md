@@ -42,7 +42,7 @@ Both $y$ and $q$ have an entry $\pm 1$ at the same place, so $d = 1$.
 For the matrix $B$ of the triangle we have $d = 2$, and $2B^{-1}$ has the first row $q = (1, 1, -1)$. Indeed $qB = (2, 0, 0)$. All three rows are in $R$. If a coloring $y$ of these rows were good, the proof would give $y = \pm \frac12 q$, and this is no coloring. So no coloring of $R$ is good, as we saw.
 :::
 
-## Two families at once
+## Intervals
 
 ::: corollary cor:tuni-interval (Interval matrices) {lean="none: a short consequence of the theorem"}
 Let $A$ be a matrix with entries 0 and 1 in which the ones of each column stand in consecutive rows. Then $A$ is totally unimodular.
@@ -54,16 +54,7 @@ Let $R$ be a set of rows, in the order of the matrix. Give the first row of $R$ 
 
 This explains the shop of Section 7.1. With whole needs and any pay the program @eq:tuni-staff has a whole optimal plan and whole prices (@cor:tuni-both-integer).
 
-::: corollary cor:tuni-incidence-colors (Graphs without odd cycles, and directed graphs) {lean="none: a short consequence of the theorem"}
-1. Let $G$ be a bipartite graph. Its matrix with a row for each vertex, a column for each edge, and two ones in each column at the ends of the edge is totally unimodular.
-2. Let $D$ be a directed graph. Its matrix with a row for each vertex, a column for each arc, with $-1$ at the tail, $1$ at the head and a zero column for each loop is totally unimodular.
-:::
-
-::: proof
-Let $R$ be a set of rows, that is, of vertices. In part 1 give the vertices of $R$ on one side of $G$ the sign 1 and those on the other side the sign $-1$. A column has at most two ones in $R$, and if it has two, they have different signs. So the sums are $0$, $1$ or $-1$. In part 2 give all vertices of $R$ the sign 1. A column has at most one entry $1$ and one entry $-1$ in $R$, so its sum is $0$, $1$ or $-1$.
-:::
-
-Parallel edges give equal columns, and the proof does not mind them. For directed graphs one color is enough, because the signs are already in the matrix. Section 7.5 finds a common source of all these families.
+For the matrix of a digraph, with $-1$ at the tail and $1$ at the head of each arc, *one* color is enough: each column has at most one entry $1$ and one entry $-1$ in $R$. Section 7.5 finds a common source of these families.
 
 ## The theorem as a test
 
@@ -89,19 +80,19 @@ for s := uint(0); s < 1<<len(R); s++ {
 return nil
 ```
 
-There are $2^m$ sets of rows and at most $2^{\lvert R \rvert}$ colorings for each of them. By the binomial theorem this makes at most $3^m$ colorings, and each one costs at most $mn$ additions. So this is not a fast test either. But the theorem gives short proofs. To show that a matrix is *not* totally unimodular, one submatrix with the determinant 2 is enough. To show that a whole family of matrices *is* totally unimodular, one rule for the colors is enough.
+There are $2^m$ sets of rows and at most $2^{\lvert R \rvert}$ colorings for each of them. By the binomial theorem this makes at most $3^m$ colorings, and each one costs at most $mn$ additions. So this is not a fast test either. Its strength is in proofs: one rule for the colors settles a whole family of matrices.
 
-We compared the two tests on 1000 random $4 \times 4$ matrices with the entries $0, 1, -1$. They agreed on all of them, and 117 of the matrices were totally unimodular. Larger random matrices almost never are.
+We compared the two tests on 1000 random $4 \times 4$ matrices with the entries $0, 1, -1$. They agreed on all of them, and 117 of the matrices were totally unimodular.
 
 ::: pitfall pit:tuni-one-coloring (Every set of rows needs its own coloring)
-A good coloring of all rows is not enough. The three rows of the triangle together with a fourth row equal to $(1, 1, 1)$ have a good coloring: $(1, 1, 0) + (0, 1, 1) - (1, 0, 1) - (1, 1, 1) = (-1, 1, -1)$. But the first three rows have none, so the matrix is not totally unimodular. The sets of the theorem cannot borrow rows from outside.
+A good coloring of all rows is not enough. The three rows of the triangle together with a fourth row equal to $(1, 1, 1)$ have a good coloring: $(1, 1, 0) + (0, 1, 1) - (1, 0, 1) - (1, 1, 1) = (-1, 1, -1)$. But the first three rows have none, so the matrix is not totally unimodular.
 :::
 
-By @lem:tuni-operations the property is the same for the transpose. So we may color the columns instead of the rows. This helps if a matrix has few columns or if its columns have the simpler structure.
+By @lem:tuni-operations the property is the same for the transpose. So we may color the columns instead of the rows.
 
 ::: check chk:tuni-two-colors
 1. Find a good coloring of the rows 1, 2, 5, 8 of the matrix @eq:tuni-shifts.
-2. Which coloring of all rows of the incidence matrix of a path is good? Which one of a cycle with four vertices?
+2. Let $G$ be a bipartite graph. Which coloring is good for each set of rows of the matrix with a row for each vertex and two ones in the column of each edge?
 3. The rows of a matrix are $(1, 1, 0, 0)$, $(0, 1, 1, 0)$, $(0, 0, 1, 1)$, $(1, 0, 0, 1)$. Is it totally unimodular?
 4. Where does the second part of the proof use that $B$ is invertible?
 :::
