@@ -1,0 +1,5 @@
+title: p-groups
+budget: 40
+concepts: [frattini-subgroup, burnside-basis-theorem, three-subgroups-lemma, thompson-subgroup, generalized-quaternion-group, semidihedral-group, central-product, extraspecial-group, p-group-of-maximal-class, coclass]
+figures: [a15-pgrp-opening, a15-pgrp-frattini, a15-pgrp-basis, a15-pgrp-cyclic, a15-pgrp-involutions, a15-pgrp-commutator-form, a15-pgrp-counting, a15-pgrp-class, a15-pgrp-tree]
+sources: [huppert1967, kurzweil2004, isaacs2008, aschbacher2000, leedhamgreen2002, holt2005, sylow1872, frattini1885, burnside1911, hall1934, gaschutz1953, kaloujnine1948, baer1938, thompson1964, feitthompson1963, blackburn1958, higman1960, sims1965, olshanskii1978, besche2002, burrell2022, leedhamgreennewman1980, leedhamgreen1994, shalev1994, liqiao2026, legendre1808, oeisa000001, oeisa000679, mathlib2026]

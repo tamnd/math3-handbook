@@ -122,7 +122,7 @@ Conversely, let $H \le \mathrm{GL}(V)$ be irreducible and $G = V \rtimes H$. The
 :::
 
 ::: example ex:prim-affine-plane (The plane over two elements)
-For $V = \mathbb{F}_2^2$ the group $\mathrm{GL}_2(2)$ has 6 elements, since it permutes the three nonzero vectors in every possible way. So $\mathrm{AGL}(V)$ has $4 \cdot 6 = 24$ elements, and it is the group $S_4$ on the four vectors. Its translations form $V_4$. The irreducible subgroups of $\mathrm{GL}_2(2)$ are those of the orders 3 and 6. They give $A_4$ and $S_4$, the two primitive groups of degree 4. A subgroup of order 2 fixes a nonzero vector, and $V \rtimes H$ is then the group $D_4$ of the square, which has blocks.
+For $V = \mathbb{F}_2^2$ the group $\mathrm{GL}_2(2)$ has 6 elements, since it permutes the three nonzero vectors in every possible way. So $\mathrm{AGL}(V)$ has $4 \cdot 6 = 24$ elements, and it is the group $S_4$ on the four vectors. Its translations form $V_4$. The irreducible subgroups of $\mathrm{GL}_2(2)$ are those of the orders 3 and 6. They give $A_4$ and $S_4$, the two primitive groups of degree 4. A subgroup of order 2 fixes a nonzero vector, and $V \rtimes H$ is then the group $D_4$ of the square, which has nontrivial blocks.
 :::
 
 ::: corollary cor:prim-solvable (Solvable primitive groups) {lean="none: not in Mathlib"}
