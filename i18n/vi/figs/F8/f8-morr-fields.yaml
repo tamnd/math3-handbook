@@ -1,0 +1,12 @@
+# The labels of figs/F8/f8-morr-fields.py in Vietnamese.
+'$(K, +)$ is connected': '$(K, +)$ liên thông'
+'$K^\times$ is connected': '$K^\times$ liên thông'
+'$x \mapsto x^p - x$ is onto': '$x \mapsto x^p - x$ là toàn ánh'
+'$x \mapsto x^n$ is onto': '$x \mapsto x^n$ là toàn ánh'
+'no Galois extension': 'không có mở rộng Galois'
+'of degree $p$': 'bậc $p$'
+'of prime degree $q \neq p$': 'có bậc nguyên tố $q \neq p$'
+'$K$ is algebraically closed': '$K$ đóng đại số'
+'degree 1': 'bậc 1'
+alt:
+  f8-morr-fields: "Một sơ đồ gồm bảy khung. Khung nhóm cộng liên thông có một mũi tên tới khung nhóm nhân liên thông. Từ hai khung này, các mũi tên đi xuống hai ánh xạ x tới x^p - x và x tới x^n, đều là toàn ánh, rồi tới việc không có mở rộng Galois bậc p và không có mở rộng Galois có bậc nguyên tố q khác p, rồi tới một khung: K đóng đại số."
