@@ -12,6 +12,7 @@ Use $\log 2 \approx 0.3010$ and $\log 3 \approx 0.4771$, and no calculator, to c
 
 ::: exercise exr:logl-expand {level=1}
 Expand into sums and differences of logarithms. All the letters are positive numbers.
+
 1. $\log(100 x^3)$
 2. $\log_2 \frac{x}{4y}$
 3. $\ln\left(e^2 \sqrt{x}\right)$
@@ -20,6 +21,7 @@ Expand into sums and differences of logarithms. All the letters are positive num
 
 ::: exercise exr:logl-combine {level=1}
 Write as one logarithm. All the letters are positive numbers.
+
 1. $\log x + 2 \log y - 3 \log z$
 2. $\frac12 \log_3 x - \log_3 9$
 3. $\ln a - \ln b + 1$
@@ -36,6 +38,7 @@ Compute without a calculator: $\log_4 64 \cdot \log_{64} 4$, $\log_9 3$, $\log_{
 
 ::: exercise exr:logl-true-false {level=1}
 True or false for every $x > 0$? Give a proof or a counterexample.
+
 1. $\log(2x) = 2 \log x$
 2. $\log \frac{x}{10} = \log x - 1$
 3. $\log(x + 10) = \log x + 1$

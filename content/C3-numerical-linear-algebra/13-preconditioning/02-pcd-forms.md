@@ -72,6 +72,9 @@ For a nonsymmetric $A$ there is no $\hat{A}$ to keep symmetric, and $M$ can be p
 Let $A$ and $M = M_1 M_2$ be invertible. **Left preconditioning** applies a Krylov method to $M^{-1} A x = M^{-1} b$. **Right preconditioning** applies it to $A M^{-1} u = b$ and returns $x = M^{-1} u$. **Split preconditioning** applies it to $M_1^{-1} A M_2^{-1} u = M_1^{-1} b$ and returns $x = M_2^{-1} u$.
 :::
 
+::: lean def:pcd-split
+:::
+
 Left and right are the cases $M_2 = I$ and $M_1 = I$ of the split form. PCG is the split form with $M_1 = C$ and $M_2 = C^{\mathsf T}$. That is the form that keeps a symmetric $A$ symmetric (@exr:pcd-split-symmetric). All three matrices $M^{-1} A$, $A M^{-1}$ and $M_1^{-1} A M_2^{-1}$ are similar, so they share eigenvalues. GMRES on them is still not the same method.
 
 ::: proposition prop:pcd-left-right-norms (What GMRES minimizes) {lean="none: the statement compares the iterates of GMRES on the three systems mapped back to x, a change of variables in the Krylov spaces that is not done here"}

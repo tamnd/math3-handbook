@@ -7251,6 +7251,98 @@
   home: F14/05-braided-categories/08-brcr-center
   prerequisites: [braided-monoidal-category]
   mathlib: CategoryTheory.Center
+- id: dual-object
+  term:
+    en: dual object
+    vi: vật đối ngẫu
+  forms:
+    en: [dual objects]
+    vi: [các vật đối ngẫu]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.ExactPairing
+- id: rigid-category
+  term:
+    en: rigid category
+    vi: phạm trù cứng
+  forms:
+    en: [rigid categories]
+    vi: [các phạm trù cứng]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [dual-object]
+  mathlib: CategoryTheory.RigidCategory
+- id: invertible-object
+  term:
+    en: invertible object
+    vi: vật khả nghịch
+  forms:
+    en: [invertible objects]
+    vi: [các vật khả nghịch]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [monoidal-category]
+- id: tensor-category
+  term:
+    en: tensor category
+    vi: phạm trù tensor
+  forms:
+    en: [tensor categories]
+    vi: [các phạm trù tensor]
+  home: F14/06-rigid-categories/04-rgpv-closed
+  prerequisites: [rigid-category, abelian-category, linear-monoidal-category]
+- id: compact-closed-category
+  term:
+    en: compact closed category
+    vi: phạm trù đóng compact
+  forms:
+    en: [compact closed categories]
+    vi: [các phạm trù đóng compact]
+  home: F14/06-rigid-categories/05-rgpv-compact
+  prerequisites: [dual-object, symmetric-monoidal-category]
+- id: pivotal-category
+  term:
+    en: pivotal category
+    vi: phạm trù pivotal
+  forms:
+    en: [pivotal categories]
+    vi: [các phạm trù pivotal]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [dual-object]
+- id: categorical-trace
+  term:
+    en: categorical trace
+    vi: vết phạm trù
+  forms:
+    en: [categorical traces]
+    vi: [các vết phạm trù]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [pivotal-category]
+- id: categorical-dimension
+  term:
+    en: categorical dimension
+    vi: số chiều phạm trù
+  forms:
+    en: [categorical dimensions]
+    vi: [các số chiều phạm trù]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [categorical-trace]
+- id: spherical-category
+  term:
+    en: spherical category
+    vi: phạm trù cầu
+  forms:
+    en: [spherical categories]
+    vi: [các phạm trù cầu]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [categorical-trace]
+- id: temperley-lieb-category
+  term:
+    en: Temperley-Lieb category
+    vi: phạm trù Temperley-Lieb
+  forms:
+    en: [Temperley-Lieb categories]
+    vi: [các phạm trù Temperley-Lieb]
+  home: F14/06-rigid-categories/07-rgpv-temperley-lieb
+  prerequisites: [spherical-category, linear-monoidal-category]
 - id: enriched-category
   term:
     en: enriched category
@@ -7332,6 +7424,164 @@
     vi: [các phạm trù đầy đủ Cauchy]
   home: F14/07-enriched-categories/08-enrc-cauchy
   prerequisites: [lawvere-metric-space, completion]
+- id: comodule
+  term:
+    en: comodule
+    vi: đối môđun
+  forms:
+    en: [comodules]
+    vi: [các đối môđun]
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [coalgebra]
+- id: subcoalgebra
+  term:
+    en: subcoalgebra
+    vi: đối đại số con
+  forms:
+    en: [subcoalgebras]
+    vi: [các đối đại số con]
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [coalgebra]
+- id: fundamental-theorem-of-coalgebras
+  term:
+    en: fundamental theorem of coalgebras
+    vi: định lý cơ bản về đối đại số
+  home: F14/09-representation-categories/03-rphf-comodules
+  prerequisites: [comodule, subcoalgebra]
+- id: representation-ring
+  term:
+    en: representation ring
+    vi: vành biểu diễn
+  forms:
+    en: [representation rings]
+    vi: [các vành biểu diễn]
+  home: F14/09-representation-categories/04-rphf-fusion
+  prerequisites: [irreducible-representation, tensor-product-representations]
+- id: hopf-module
+  term:
+    en: Hopf module
+    vi: môđun Hopf
+  forms:
+    en: [Hopf modules]
+    vi: [các môđun Hopf]
+  home: F14/09-representation-categories/06-rphf-integrals
+  prerequisites: [hopf-algebra, comodule]
+- id: integral-in-a-hopf-algebra
+  term:
+    en: integral in a Hopf algebra
+    vi: tích phân trong đại số Hopf
+  forms:
+    en: [integrals in a Hopf algebra]
+    vi: [các tích phân trong đại số Hopf]
+  home: F14/09-representation-categories/06-rphf-integrals
+  prerequisites: [hopf-algebra]
+- id: quasitriangular-hopf-algebra
+  term:
+    en: quasitriangular Hopf algebra
+    vi: đại số Hopf tựa tam giác
+  forms:
+    en: [quasitriangular Hopf algebras]
+    vi: [các đại số Hopf tựa tam giác]
+  home: F14/09-representation-categories/07-rphf-r-matrices
+  prerequisites: [hopf-algebra, universal-r-matrix]
+- id: universal-r-matrix
+  term:
+    en: universal R-matrix
+    vi: R-ma trận phổ dụng
+  forms:
+    en: [universal R-matrices]
+    vi: [các R-ma trận phổ dụng]
+  home: F14/09-representation-categories/07-rphf-r-matrices
+  prerequisites: [bialgebra, braided-monoidal-category]
+- id: expansion-of-structure
+  term:
+    en: expansion of a structure
+    vi: mở rộng ngôn ngữ của một cấu trúc
+  forms:
+    en: [expansion, expansions, expansions of a structure]
+    vi: [các mở rộng ngôn ngữ của một cấu trúc]
+  home: F8/01-structures-theories/02-mstr-expansions
+  prerequisites: [first-order-structure, constant-symbol]
+  mathlib: FirstOrder.Language.withConstants
+- id: reduct-of-structure
+  term:
+    en: reduct of a structure
+    vi: thu hẹp của một cấu trúc
+  forms:
+    en: [reduct, reducts, reducts of a structure]
+    vi: [các thu hẹp của một cấu trúc]
+  home: F8/01-structures-theories/02-mstr-expansions
+  prerequisites: [first-order-structure, expansion-of-structure]
+- id: atomic-diagram
+  term:
+    en: atomic diagram
+    vi: sơ đồ nguyên tử
+  forms:
+    en: [atomic diagrams]
+    vi: [các sơ đồ nguyên tử]
+  home: F8/01-structures-theories/03-mstr-diagrams
+  prerequisites: [expansion-of-structure, first-order-substructure]
+- id: elementary-diagram
+  term:
+    en: elementary diagram
+    vi: sơ đồ sơ cấp
+  forms:
+    en: [elementary diagrams]
+    vi: [các sơ đồ sơ cấp]
+  home: F8/01-structures-theories/03-mstr-diagrams
+  prerequisites: [atomic-diagram, elementary-embedding]
+  mathlib: FirstOrder.Language.elementaryDiagram
+- id: partial-elementary-map
+  term:
+    en: partial elementary map
+    vi: ánh xạ sơ cấp bộ phận
+  forms:
+    en: [partial elementary maps]
+    vi: [các ánh xạ sơ cấp bộ phận]
+  home: F8/01-structures-theories/04-mstr-partial-maps
+  prerequisites: [elementary-embedding, elementary-equivalence]
+- id: elementary-chain
+  term:
+    en: elementary chain
+    vi: xích sơ cấp
+  forms:
+    en: [elementary chains]
+    vi: [các xích sơ cấp]
+  home: F8/01-structures-theories/05-mstr-chains
+  prerequisites: [elementary-substructure]
+- id: definable-closure
+  term:
+    en: definable closure
+    vi: bao đóng định nghĩa được
+  forms:
+    en: [definable closures]
+    vi: [các bao đóng định nghĩa được]
+  home: F8/01-structures-theories/08-mstr-closure
+  prerequisites: [definable-set, expansion-of-structure]
+- id: model-theoretic-algebraic-closure
+  term:
+    en: algebraic closure in a structure
+    vi: bao đóng đại số trong một cấu trúc
+  forms:
+    en: [algebraic closures in a structure]
+    vi: [các bao đóng đại số trong một cấu trúc]
+  home: F8/01-structures-theories/08-mstr-closure
+  prerequisites: [definable-closure, algebraic-closure]
+- id: imaginary-element
+  term:
+    en: imaginary element
+    vi: phần tử ảo
+  forms:
+    en: [imaginary elements]
+    vi: [các phần tử ảo]
+  home: F8/01-structures-theories/09-mstr-imaginaries
+  prerequisites: [definable-set, equivalence-relation]
+- id: elimination-of-imaginaries
+  term:
+    en: elimination of imaginaries
+    vi: khử phần tử ảo
+  home: F8/01-structures-theories/09-mstr-imaginaries
+  prerequisites: [imaginary-element, definable-closure]
 - id: orderable-group
   term:
     en: orderable group

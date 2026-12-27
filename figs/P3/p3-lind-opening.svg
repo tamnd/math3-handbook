@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="140.7pt" viewBox="0 0 377.44 140.7">
 <!-- figure p3-lind-opening from figs/P3/p3-lind-opening.py, function opening; fig:lind-opening -->
-<metadata id="m3-figure">{"name": "p3-lind-opening", "source": "figs/P3/p3-lind-opening.py", "function": "opening", "labels": ["fig:lind-opening"], "sha256": "3c8fe82cc0d6448cc770b83b454097bc84a6836849f36db24816c7e1cfd882a3", "alt": "Two panels. (a) Bars of the law of the number of cycles for n = 1000, from 1 to 18, with their top near 8, and a dashed normal bell that follows them closely. (b) Two falling rows of points against log10 n from 1 to 5: the distance from the normal law falls from 0.18 to 0.08, and the Lyapunov ratio falls from 0.56 to 0.29."}</metadata>
+<metadata id="m3-figure">{"name": "p3-lind-opening", "source": "figs/P3/p3-lind-opening.py", "function": "opening", "labels": ["fig:lind-opening"], "sha256": "ce649c7e00343c053f1a26ec6db515fe766d66bc6f7246cc2ad87d4ca99cf2d8", "alt": "Two panels. (a) Bars of the law of the number of cycles for n = 1000, from 1 to 18, with their top at 7, and a dashed normal bell that follows them closely. (b) Two falling rows of points against log10 n from 1 to 5: the distance from the normal law falls from 0.18 to 0.08, and the Lyapunov ratio falls from 0.56 to 0.29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

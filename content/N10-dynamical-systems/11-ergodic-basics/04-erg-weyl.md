@@ -16,6 +16,7 @@ A real sequence is equidistributed modulo $1$ when its fractional parts are.
 
 ::: theorem thm:erg-weyl (Weyl's criterion)
 For a sequence $x_1, x_2, \ldots$ in $[0, 1)$ the following are equivalent.
+
 1. The sequence is equidistributed.
 2. $\frac1N \sum_{n=1}^N \varphi(x_n) \to \int_0^1 \varphi \, dx$ for every $\varphi \in C(\mathbb{S})$.
 3. $\frac1N \sum_{n=1}^N e^{2\pi i k x_n} \to 0$ for every integer $k \ne 0$.

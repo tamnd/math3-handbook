@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/F4-formal-mathematics/99-back/04-f4-where-next.md
-source_hash: "28602f36"
+source_hash: "d55c7ebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Cuốn sách này dùng các quy tắc của Lean như một người dùng gặ
 
 Chương 10 mô tả các dự án lớn của hai mươi năm qua, và Chương 11 mô tả thư viện của sổ tay này. F24 tiếp nối cả hai. Nó dạy cách thiết kế các định nghĩa mở rộng được tới một thư viện hàng triệu dòng và cách lập kế hoạch với một bản thiết kế. Nó cũng kể những gì Liquid Tensor Experiment, dự án PFR và dự án FLT đã dạy.
 
-## Lean của mọi tập
+## Lean của các tập khác
 
-Mỗi tập sau của sổ tay này có các liên kết Lean: một phát biểu của văn bản được liên kết với một khai báo của math3-lean. Hãy đọc phần Lean của các tập mà bạn học, và làm các bài tập có `lean=true` trong một bản checkout của math3-lean, như ở Mục 11.5. A3 Nhóm và A4 Vành dùng hệ thống cấp bậc đại số của Chương 4. A2 Đại số tuyến tính nâng cao tiếp nối Chương 9, với không gian thương của chứng minh thứ hai của chương đó.
+Nhiều tập của sổ tay này có các liên kết Lean: một phát biểu của văn bản được liên kết với một khai báo của math3-lean. Hãy đọc phần Lean của các tập mà bạn học, và làm các bài tập có `lean=true` trong một bản checkout của math3-lean, như ở Mục 11.5. A3 Nhóm và A4 Vành dùng hệ thống cấp bậc đại số của Chương 4. A2 Đại số tuyến tính nâng cao tiếp nối Chương 9, với không gian thương của chứng minh thứ hai của chương đó.
 
 ## Về sau
 

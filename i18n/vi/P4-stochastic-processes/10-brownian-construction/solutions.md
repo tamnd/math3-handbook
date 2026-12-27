@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/10-brownian-construction/solutions.md
-source_hash: "70d320cd"
+source_hash: "d3c4d4ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -175,6 +175,7 @@ Do đó $\mathbb{P}(E_n) \le (n + 1) \, c^m \, n^{-m(\gamma - 1/2)} \to 0$, vì 
 | $0.7$ | $4.567$ | $8.568$ | $19.702$ | $39.858$ | $85.791$ |
 
 Tại $n = 20$, các hạt giống $5$ và $6$ cho các giá trị $1.554$, $2.050$, $4.984$, $19.936$, $79.743$ và $1.600$, $2.263$, $5.039$, $18.949$, $75.796$.
+
 2. Với $\gamma = 0.3$ và $0.4$, cực đại đạt được tại một lưới thô, với $n \le 8$, và các lưới sau không làm nó thay đổi. Với $\gamma \ge \frac12$, cực đại tăng. Tại $n = 20$ ta có $\sqrt{40 \ln 2} \approx 5.27$, và các giá trị so sánh cho $\gamma = 0.5$, $0.6$ và $0.7$ là $5.27$, $21.1$ và $84.2$. Các giá trị mô phỏng lệch khỏi chúng không quá $11$ phần trăm. Với $\gamma = \frac12$, sự tăng có cấp $\sqrt n$ và khó thấy trong một bảng như vậy.
 :::
 

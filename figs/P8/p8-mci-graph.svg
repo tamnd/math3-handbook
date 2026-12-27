@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.53pt" height="121.97pt" viewBox="0 0 319.53 121.97">
 <!-- figure p8-mci-graph from figs/P8/p8-mci-graph.py, function graph; fig:mci-graph -->
-<metadata id="m3-figure">{"name": "p8-mci-graph", "source": "figs/P8/p8-mci-graph.py", "function": "graph", "labels": ["fig:mci-graph"], "sha256": "d5c92c19115ce702169c12d915d46d66b29ed8bac60713f699ec2f643e9404fd", "alt": "Seven dots over the degrees 2 to 128 on a logarithmic axis fall from about 1.6 to 0.15. A solid curve, 2 over the root of d, runs close to the dots. A dashed curve, the bound, is above them and leaves the picture on the left."}</metadata>
+<metadata id="m3-figure">{"name": "p8-mci-graph", "source": "figs/P8/p8-mci-graph.py", "function": "graph", "labels": ["fig:mci-graph"], "sha256": "be887c248e1d124140b9849f1eb0c4559b09524c7dedb30d510938fb1589d3e0", "alt": "Seven dots over the degrees 2 to 128 on a logarithmic axis fall from about 1.7 to 0.15. A solid curve, 2 over the root of d, runs close to the dots. A dashed curve, the bound, is above them and leaves the picture on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

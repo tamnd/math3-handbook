@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.35pt" height="133.23pt" viewBox="0 0 377.35 133.23">
 <!-- figure p2-conj-priors from figs/P2/p2-conj-priors.py, function priors; fig:conj-priors -->
-<metadata id="m3-figure">{"name": "p2-conj-priors", "source": "figs/P2/p2-conj-priors.py", "function": "priors", "labels": ["fig:conj-priors"], "sha256": "303d0503b01d9f46315c5342d1fde6868c032c7c17a492cc425321dbd298612c", "alt": "Two panels over p from 0 to 1, each with three curves. Left, after 4 of 5, a solid and a dashed curve rise towards p equal to 1 and a dotted curve peaks near 0.56. Right, after 70 of 100, three narrow peaks near 0.7 almost on top of each other."}</metadata>
+<metadata id="m3-figure">{"name": "p2-conj-priors", "source": "figs/P2/p2-conj-priors.py", "function": "priors", "labels": ["fig:conj-priors"], "sha256": "3f265fbe16a24e8d7821a4d152b2bc145137d799c1c02881d4766e5d3f41897a", "alt": "Two panels over p from 0 to 1, each with three curves. Left, after 4 of 5, a solid curve peaks at 0.8, a dashed curve near 0.88 and a dotted curve near 0.56. Right, after 70 of 100, the solid and the dashed curve coincide in a narrow peak at 0.7, and the dotted peak lies a little to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

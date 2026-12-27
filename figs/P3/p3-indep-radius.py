@@ -20,8 +20,8 @@ for seed in range(1, 21):
 assert all(0.99 <= p[-1][1] <= 1.001 for p in PATHS)
 LO = min(y for p in PATHS for _, y in p)
 
-ALT = ("Against log10 N from 1 to 4, twenty thin curves that start spread between about " + f"{LO:.1f}"
-       + " and 1 at N = 10 and close in on the dashed level 1 as N grows.")
+ALT = ("Against log10 N from 1 to 4, twenty thin curves that start spread between about 0.87 and "
+       "1.07 at N = 10 and close in on the dashed level 1 as N grows.")
 
 
 @figure("p3-indep-radius", size=(FULL, 2.0), aspect="auto", alt=ALT)

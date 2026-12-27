@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ trên đa tạp
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "e323de33"
+source_hash: "eded91e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Cho $T^2$ là mặt xuyến tròn xoay @eq:smf-torus với các bản đồ góc
 
 Đường tròn và mặt xuyến mang những trường không có không điểm. Mọi mặt cầu có số chiều lẻ cũng vậy.
 
-::: proposition prop:vff-odd-spheres (Mặt cầu lẻ chiều) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:vff-odd-spheres (Mặt cầu lẻ chiều)
 Trên $S^{2n - 1} \subseteq \mathbb{R}^{2n}$, trường
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 là một trường vectơ trơn với $\lVert X(p) \rVert = 1$ tại mỗi điểm. Nói riêng, nó không có không điểm nào.
@@ -63,6 +63,9 @@ là một trường vectơ trơn với $\lVert X(p) \rVert = 1$ tại mỗi đi�
 
 ::: proof
 Ánh xạ $X$ tuyến tính trên $\mathbb{R}^{2n}$, nên nó trơn. Tại $p \in S^{2n - 1}$, các số hạng của $p \cdot X(p)$ triệt tiêu nhau theo từng cặp, $-x_1 x_2 + x_2 x_1 = 0$, và cứ thế. Vậy $X(p) \in p^\perp = T_pS^{2n - 1}$, và ta áp dụng được @prop:vff-restriction. Độ dài của $X(p)$ bằng độ dài của $p$, tức là $1$.
+:::
+
+::: lean prop:vff-odd-spheres
 :::
 
 Với $z_k = x_{2k - 1} + i x_{2k}$, trường @eq:vff-odd-field là phép nhân với $i$ trên $\mathbb{C}^n$. Với $n = 1$, nó là trường quay của đường tròn. Với $n = 2$, nó là trường $(-x_2, x_1, -x_4, x_3)$ trên $S^3$, mà ta gọi là trường Hopf. Các đường cong của nó là các đường tròn $t \mapsto e^{it} z$, tức là các thớ của ánh xạ Hopf trong @prop:sie-hopf-map. @fig:vff-odd-sphere vẽ chúng qua phép chiếu nổi của $S^3$, trong đó chúng trở thành các đường tròn móc vào nhau.

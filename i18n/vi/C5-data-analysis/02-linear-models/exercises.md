@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/02-linear-models/exercises.md
-source_hash: "3076be74"
+source_hash: "aee6fed5"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,7 @@ Hãy chứng minh rằng $1, x, \ldots, x^k$ và mỗi $(x - \xi_m)_+^k$ là cá
 
 ::: exercise exr:linm-koenker {level=4 source=koenker1978}
 Cho $\hat\beta(\tau; y, X)$ là một điểm cực tiểu bất kỳ của $F_\tau$. Hãy chứng minh rằng có thể chọn các điểm cực tiểu sao cho:
+
 1. $\hat\beta(\tau; \lambda y, X) = \lambda \hat\beta(\tau; y, X)$ với $\lambda > 0$;
 2. $\hat\beta(\tau; -y, X) = -\hat\beta(1 - \tau; y, X)$;
 3. $\hat\beta(\tau; y + X\gamma, X) = \hat\beta(\tau; y, X) + \gamma$ với mọi $\gamma \in \mathbb{R}^p$;

@@ -71,6 +71,9 @@ theorem rotation_mem_orthogonalGroup (c s : ℝ) (h : c ^ 2 + s ^ 2 = 1) :
 ```
 :::
 
+::: lean exr:qrl-lean-rotation
+:::
+
 ::: exercise exr:qrl-wy-two {level=2}
 Let $H_1 = I - \beta_1 v_1 v_1^{\mathsf T}$ and $H_2 = I - \beta_2 v_2 v_2^{\mathsf T}$.
 

@@ -1,7 +1,7 @@
 ---
 title: "Giả thiết RSA"
 source: content/C9-cryptography/05-rsa-encryption/03-rsac-assumption.md
-source_hash: "dd6f79ed"
+source_hash: "666f4ce2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \Pr\bigl[\mathcal{A}(I, f_I(x)) = x\bigr], \qquad (I, \tau) \leftarrow \mathr
 là không đáng kể theo $\lambda$.
 :::
 
-Kẻ tấn công có phần công khai và ảnh của một điểm phân phối đều, và kẻ tấn công phải tìm điểm đó. Đây là một trò chơi trong đó $\mathcal{A}$ phải tìm một xâu, nên theo @def:secd-advantage, lợi thế của kẻ tấn công là xác suất thành công. Một hoán vị cửa sập chưa phải là một hệ mã hóa: hoán vị này không có lựa chọn ngẫu nhiên, và @prop:rsac-deterministic loại nó ra.
+Kẻ tấn công có phần công khai và ảnh của một điểm phân phối đều, và kẻ tấn công phải tìm điểm đó. Đây là một trò chơi trong đó $\mathcal{A}$ phải tìm một xâu, nên theo @def:secd-advantage, lợi thế của kẻ tấn công là xác suất thành công. Một hoán vị cửa sập chưa phải là một hệ mã hóa: hoán vị này không có lựa chọn ngẫu nhiên, và @prop:rsac-deterministic loại nó ra. @sec:rsac-padding dựng các hệ mã hóa từ một hoán vị cửa sập.
 
 ## Giải mã đúng với hàm Carmichael
 

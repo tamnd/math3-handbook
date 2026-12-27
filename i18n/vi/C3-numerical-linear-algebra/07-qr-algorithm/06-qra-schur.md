@@ -1,7 +1,7 @@
 ---
 title: Sau khi hội tụ
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/06-qra-schur.md
-source_hash: "0a48d1d8"
+source_hash: "c3f5e71f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Khi @alg:qra-francis dừng, $H$ đã trở thành một ma trận tam giác tr�
 
 ::: definition def:qra-real-schur (Dạng Schur thực)
 Một **dạng Schur thực** của một ma trận thực $A$ cỡ $n \times n$ là một phân tích $A = Z T Z^{\mathsf T}$ với $Z$ là ma trận trực giao thực và $T$ là ma trận thực tam giác trên theo khối. Mỗi khối đường chéo của $T$ có cấp 1, hoặc có cấp 2 với một cặp trị riêng phức liên hợp.
+:::
+
+::: lean def:qra-real-schur
 :::
 
 [[schur-form|Dạng Schur]] phức của A2 (@thm:spec-schur) làm cho $T$ có dạng tam giác, nhưng với các phần tử phức. [[real-schur-form|Dạng Schur thực]] giữ mọi phép tính là thực. Mỗi cặp phức tốn một khối $2 \times 2$.

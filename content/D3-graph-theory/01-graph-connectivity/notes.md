@@ -10,7 +10,7 @@ W. T. Tutte proved the wheel theorem in 1961 [@tutte1961], and R. Halin found th
 
 ## Where it goes
 
-Chapter 2 builds the factor-critical graphs from odd ears, with the method of @sec:kcon-ears. Chapter 9 proves Robbins's theorem again. C7 Combinatorial Optimization proves the max-flow min-cut theorem, and the augmenting paths of @sec:kcon-directed are its case with unit capacities. Chapter 12 uses @thm:kcon-contractible-edge for Thomassen's proof of Kuratowski's theorem. D10 continues with minors and tree decompositions.
+Chapter 2 builds the factor-critical graphs from odd ears, with the method of @sec:kcon-ears. Chapter 9 proves Robbins's theorem again. D12 Algorithms proves the max-flow min-cut theorem in its Chapter 9, and the augmenting paths of @sec:kcon-directed are its case with unit capacities. Chapter 12 uses @thm:kcon-contractible-edge for Thomassen's proof of Kuratowski's theorem. D10 continues with minors and tree decompositions.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.3pt" height="237.45pt" viewBox="0 0 241.3 237.45">
 <!-- figure c9-eccp-running from figs/C9/c9-eccp-running.py, function running; no label -->
-<metadata id="m3-figure">{"name": "c9-eccp-running", "source": "figs/C9/c9-eccp-running.py", "function": "running", "labels": [], "sha256": "177c55269d1f196524392b2ae3716d7c134a39e0372e9635f7e2e17d83fa5f8a", "alt": "A square of side 1019 filled with 1020 dots, the points (x, y) of y^2 = x^3 - 3x + 41 modulo 1019. The dots look scattered at random, but they are symmetric about the line y = 1019/2, since (x, y) and (x, 1019 - y) are both points. Three points are marked: G = (2, 166), 2G = (974, 532) and K = 437G = (678, 407)."}</metadata>
+<metadata id="m3-figure">{"name": "c9-eccp-running", "source": "figs/C9/c9-eccp-running.py", "function": "running", "labels": [], "sha256": "ef9d3b5cd44a0d80a7c1d950dae47b6d55eae7cc9e530c2792947a8848807bd4", "alt": "A square of side 1019 filled with 1020 dots, the points (x, y) of y^2 = x^3 - 3x + 41 modulo 1019. The dots look scattered at random, but they are symmetric about the dashed line y = 1019/2, since (x, y) and (x, 1019 - y) are both points. Three points are marked: G = (2, 166), 2G = (974, 532) and K = 437G = (678, 407)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

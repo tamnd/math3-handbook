@@ -1,7 +1,7 @@
 ---
 title: Tương đương logic
 source: content/F1-proofs/01-statements/04-equivalence.md
-source_hash: "957252f1"
+source_hash: "100e4de0"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,8 @@ Cho $p$, $q$ và $r$ là các mệnh đề.
 1. Khi $p$ là T, $\neg p$ là F và $\neg\neg p$ là T. Khi $p$ là F, $\neg p$ là T và $\neg\neg p$ là F. Ở cả hai hàng, $\neg\neg p$ có giá trị của $p$.
 2. Định nghĩa của $\wedge$ và $\vee$ đối xử với hai phần của chúng như nhau: “cả hai đều đúng” và “ít nhất một phần đúng” không phụ thuộc vào thứ tự.
 3. Mỗi vế của luật thứ nhất đúng khi và chỉ khi cả ba mệnh đề $p$, $q$, $r$ đều đúng. Mỗi vế của luật thứ hai sai khi và chỉ khi cả ba đều sai.
-5. $p \wedge p$ đúng khi cả hai phần đều đúng, nghĩa là khi $p$ đúng. $p \vee p$ đúng khi ít nhất một phần đúng, nghĩa là khi $p$ đúng.
+
+Với luật lũy đẳng (phần 5), $p \wedge p$ đúng khi cả hai phần đều đúng, nghĩa là khi $p$ đúng. $p \vee p$ đúng khi ít nhất một phần đúng, nghĩa là khi $p$ đúng.
 
 Với luật phân phối (phần 4), luật thứ nhất có bảng sau, gồm tám hàng cho ba chữ:
 

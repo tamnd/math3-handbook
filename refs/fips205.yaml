@@ -1,0 +1,11 @@
+key: fips205
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: "Stateless Hash-Based Digital Signature Standard"
+series: Federal Information Processing Standards Publication 205
+publisher: National Institute of Standards and Technology
+year: 2024
+doi: 10.6028/NIST.FIPS.205
+open: true
+note: The standard SLH-DSA, published on 13 August 2024, a signature scheme built from a hash function only, with Winternitz chains, a tree of Merkle trees and the few-time scheme FORS. Table 2 gives the twelve parameter sets and the sizes of their signatures, from 7856 to 49856 bytes.

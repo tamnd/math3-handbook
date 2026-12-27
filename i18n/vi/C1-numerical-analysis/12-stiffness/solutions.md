@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C1-numerical-analysis/12-stiffness/solutions.md
-source_hash: "b7465d73"
+source_hash: "54e6c654"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Tổng mỗi cột bằng 0, nên 0 là một trị riêng. Hai trị riêng cò
 :::
 
 ::: solution exr:stf-robertson-compute
-Trên server3, với dung sai tuyệt đối bằng $10^{-4}$ nhân dung sai tương đối:
+Với dung sai tuyệt đối bằng $10^{-4}$ nhân dung sai tương đối:
 
 | Bộ giải | rtol | Số bước | Số lần tính | Bị loại |
 | --- | --- | --- | --- | --- |

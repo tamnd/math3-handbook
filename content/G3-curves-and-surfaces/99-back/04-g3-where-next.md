@@ -14,7 +14,7 @@ The regular surfaces of Chapter 3 are the submanifolds of dimension $2$ in $\mat
 
 ## G5 Algebraic Topology
 
-Chapter 10 proved that $\chi$ does not depend on the triangulation, with the Gauss-Bonnet theorem and so with a metric, and it stated the classification of compact surfaces. G5 proves both with homology, for each triangulated surface. The rotation index of Chapter 2 is the degree of a map from the circle to the circle. G5 defines the degree of any map between compact oriented surfaces. Then $\iint_S K\,dA$ is $4\pi$ times the degree of the Gauss map, and the Poincaré-Hopf theorem of Section 10.6 becomes a statement about the Euler class. G5 needs G1 and A4.
+Chapter 10 proved that $\chi$ does not depend on the triangulation, with the Gauss-Bonnet theorem and so with a metric, and it stated the classification of compact surfaces. G5 proves without a metric that $\chi$ is the same for homeomorphic surfaces. It also proves the classification up to homeomorphism, and G9 proves it up to diffeomorphism. The rotation index of Chapter 2 is the degree of a map from the circle to the circle. G5 defines the degree of any map between compact oriented surfaces. Then $\iint_S K\,dA$ is $4\pi$ times the degree of the Gauss map, and the Poincaré-Hopf theorem of Section 10.6 becomes a statement about the Euler class. G5 needs G1 and A4.
 
 ## G11 Characteristic Classes
 

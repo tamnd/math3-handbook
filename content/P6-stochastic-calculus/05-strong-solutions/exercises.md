@@ -68,6 +68,7 @@ Prove the Markov property of the Ornstein-Uhlenbeck process directly from @eq:ss
 
 ::: exercise exr:ssde-holder-alpha {level=4}
 Let $\sigma(x) = \lvert x \rvert^\alpha$ with $0 < \alpha < 1$, and consider $dX = \sigma(X) \, dB$ from $0$.
+
 1. For $\alpha \ge \frac12$, show that $X = 0$ is the only solution.
 2. For $\alpha < \frac12$, let $W$ be a Brownian motion from $0$, let $A_t = \int_0^t \lvert W_s \rvert^{-2\alpha} \, ds$, and let $X_t = W_{A^{-1}(t)}$. Show that $X$ solves the equation for the Brownian motion $\beta = \int \lvert X \rvert^{-\alpha} \mathbf{1}_{X \ne 0} \, dX$, and conclude that pathwise uniqueness fails.
 :::

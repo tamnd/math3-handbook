@@ -121,6 +121,7 @@ because $m + 1 < 2m$. If $x \notin A$, then $N \leq 2^{m - 1}$ and $q' \leq \fra
 1. *In $\mathrm{prBPP}$.* A machine with coins simulates $M$ on $x$ for at most $t$ steps, and it takes the coins of $M$ from its own coins. It keeps the state, the heads and the visited cells of $M$ as one word. In $t$ steps $M$ visits at most $t$ cells of each tape, so this word has a length polynomial in $|\langle M, x, 1^t \rangle|$. For each step it searches the table of $M$ and writes the word again, in time polynomial in this length. It accepts if $M$ accepts within this time, and it rejects in all other cases. The probability is the one in the definition of $Y$ and $N$, and the time is polynomial in the length of $\langle M, x, 1^t \rangle$.
 
 *A reduction.* Let $(Y', N')$ be in $\mathrm{prBPP}$ with a machine $M$ that halts within $p(n)$ steps. The function $x \mapsto \langle M, x, 1^{p(|x|)} \rangle$ is computable in polynomial time, since $M$ is fixed and $p$ is a polynomial. It maps $Y'$ into $Y$ and $N'$ into $N$.
+
 2. A machine for the set $Y$ must reject *all* other words with probability at least $\frac23$, also a word $\langle M, x, 1^t \rangle$ for which $M$ accepts with probability $\frac12$ or $0.6$. The simulation accepts such words with probability $\frac12$ or $0.6$.
 :::
 

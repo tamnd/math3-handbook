@@ -1,7 +1,7 @@
 ---
 title: Vi phân trong tọa độ
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "dfdc75c5"
+source_hash: "433ca48f"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Hãy so sánh với quy tắc dây chuyền của N2, nơi chứng minh cần c�
 
 Vi phân cũng tương thích với các tập con mở. Nếu $U \subseteq M$ mở thì $F|_U = F \circ \iota$, và $d(F|_U)_p = dF_p \circ d\iota_p$. Qua phép đồng nhất của @prop:tgt-open-subset, $d\iota_p$ là ánh xạ đồng nhất, nên $d(F|_U)_p = dF_p$. Ta có thể tính vi phân trên bất kỳ tập mở nào chứa $p$.
 
-::: corollary cor:tgt-dimension (Số chiều của không gian tiếp xúc) {lean="none: chứng minh cần định lý về không gian tiếp xúc của không gian Euclid, mà thư viện này chưa phát biểu"}
+::: corollary cor:tgt-dimension (Số chiều của không gian tiếp xúc)
 Cho $M$ là một đa tạp trơn $n$ chiều và $p \in M$. Khi đó $\dim T_pM = n$.
 :::
 
@@ -53,11 +53,14 @@ Cho $M$ là một đa tạp trơn $n$ chiều và $p \in M$. Khi đó $\dim T_pM
 Cho $(U, \varphi)$ là một bản đồ trơn tại $p$. Theo @prop:tgt-composition, $\varphi \colon U \to \varphi(U)$ là một vi phôi, nên $d\varphi_p \colon T_pU \to T_{\varphi(p)}\varphi(U)$ là một đẳng cấu theo @thm:tgt-chain-rule. Không gian thứ nhất là $T_pM$, theo @prop:tgt-open-subset, và không gian thứ hai có số chiều $n$, theo @thm:tgt-basis.
 :::
 
+::: lean cor:tgt-dimension
+:::
+
 ## Vi phân giữa các không gian Euclid
 
 Với một tập mở $U \subseteq \mathbb{R}^n$, ta đồng nhất $T_{\mathbf{a}}U$ với $\mathbb{R}^n$ theo @thm:tgt-basis: vectơ $\mathbf{v}$ đại diện cho đạo hàm $D_{\mathbf{v}}|_{\mathbf{a}}$. Qua phép đồng nhất này, $dF_{\mathbf{a}}$ là gì?
 
-::: proposition prop:tgt-jacobian (Vi phân là ma trận Jacobi) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
+::: proposition prop:tgt-jacobian (Vi phân là ma trận Jacobi)
 Cho $U \subseteq \mathbb{R}^n$ và $V \subseteq \mathbb{R}^m$ mở, và cho $F \colon U \to V$ trơn. Khi đó
 $$ dF_{\mathbf{a}}\Big( \frac{\partial}{\partial x^j}\Big|_{\mathbf{a}} \Big) = \sum_{i=1}^m \frac{\partial F^i}{\partial x^j}(\mathbf{a}) \, \frac{\partial}{\partial y^i}\Big|_{F(\mathbf{a})} . $$ {#eq:tgt-jacobian}
 Vậy trong các cơ sở gồm các đạo hàm riêng theo tọa độ, $dF_{\mathbf{a}}$ có [[jacobian-matrix|ma trận Jacobi]] $\big( \partial F^i/\partial x^j(\mathbf{a}) \big)$, và $dF_{\mathbf{a}}(D_{\mathbf{v}}) = D_{\mathbf{w}}$ với $\mathbf{w} = DF(\mathbf{a})\mathbf{v}$ cho bởi [[total-derivative|đạo hàm toàn phần]] của N2.
@@ -65,6 +68,9 @@ Vậy trong các cơ sở gồm các đạo hàm riêng theo tọa độ, $dF_{\
 
 ::: proof
 Theo @eq:tgt-basis, hệ số của $\partial/\partial y^i$ trong $dF_{\mathbf{a}}(\partial/\partial x^j|_{\mathbf{a}})$ là giá trị của nó trên hàm tọa độ $y^i$. Giá trị này là $\partial/\partial x^j|_{\mathbf{a}} (y^i \circ F) = \partial F^i/\partial x^j(\mathbf{a})$.
+:::
+
+::: lean prop:tgt-jacobian
 :::
 
 Vậy với các tập mở của không gian Euclid thì không có gì mới: vi phân là đạo hàm toàn phần. Điểm khác là bây giờ $dF_p$ có nghĩa trên mọi đa tạp.

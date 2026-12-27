@@ -1,7 +1,7 @@
 ---
 title: Tinh chỉnh lặp trong độ chính xác hỗn hợp
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/07-luc-refinement.md
-source_hash: "25d05773"
+source_hash: "1d01c51a"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ \lVert e_{k + 1} \rVert \le \frac{\eta \lVert e_k \rVert + \varphi}{1 - \eta}
 $$ \lVert e_k \rVert \le c^{k} \lVert e_0 \rVert + \beta (1 + c + \dots + c^{k - 1}) . $$
 Số hạng đầu tiến tới 0 và tổng tiến tới $\beta/(1 - c)$. Vì $1 - c = (1 - 2\eta)/(1 - \eta)$,
 $$ \frac{\beta}{1 - c} = \Bigl( \frac{\varphi}{1 - \eta} + \psi \Bigr) \frac{1 - \eta}{1 - 2 \eta} = \frac{\varphi + (1 - \eta) \psi}{1 - 2 \eta} . $$
+:::
+
+::: lean thm:luc-mixed-refinement
 :::
 
 Bây giờ ta thay các độ lớn cho @alg:luc-mixed-refinement, theo chuẩn $\infty$.

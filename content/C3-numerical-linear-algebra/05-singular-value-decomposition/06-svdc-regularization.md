@@ -34,6 +34,9 @@ $$ \lVert A x - b \rVert_2^{2} + \lambda^{2} \lVert x \rVert_2^{2} . $$ {#eq:svd
 The number $\lambda$ is the regularization parameter.
 :::
 
+::: lean def:svdc-tikhonov
+:::
+
 Tikhonov proposed the method in 1963 for integral equations [@tikhonov1963]. In statistics the same method is ridge regression [@hoerl1970].
 
 ::: proposition prop:svdc-tikhonov-stacked (Tikhonov as least squares)
@@ -44,6 +47,9 @@ and it solves $(A^{\mathsf T} A + \lambda^{2} I) x = A^{\mathsf T} b$.
 
 ::: proof
 The square of the norm in @eq:svdc-stacked is $\lVert A x - b \rVert^{2} + \lVert \lambda x \rVert^{2}$, which is @eq:svdc-tikhonov. The stacked matrix has the independent columns of $\lambda I$, so the least squares solution is unique and solves the normal equations (@thm:normal-equations). Its Gram matrix is $A^{\mathsf T} A + \lambda^{2} I$, and its product with $(b, 0)$ is $A^{\mathsf T} b$.
+:::
+
+::: lean prop:svdc-tikhonov-stacked
 :::
 
 So Householder QR of the $(m + n) \times n$ stacked matrix computes $x_\lambda$ without forming $A^{\mathsf T} A$ (@exr:svdc-stacked).

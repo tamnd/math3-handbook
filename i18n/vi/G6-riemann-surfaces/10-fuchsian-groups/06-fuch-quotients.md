@@ -1,7 +1,7 @@
 ---
 title: "Không gian thương và đường cong modula"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/06-fuch-quotients.md
-source_hash: "0c2ed965"
+source_hash: "61b0fb18"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,7 @@ Với $\Gamma_0(N)$, các số có thể được đếm trong một tập hữu
 1. Phần tử ở góc dưới bên trái của $M' M^{-1}$ là $c'd - d'c$. Nó bằng $0$ modulo $N$ đúng khi $(c : d) = (c' : d')$. Thật vậy, giả sử nó bằng $0$ và $xc + yd = 1$, và đặt $u = xc' + yd'$. Khi đó $uc = c'$ và $ud = d'$ modulo $N$, và $u$ khả nghịch, vì $\gcd(c', d') = 1$. Chiều ngược lại là rõ ràng. Mỗi lớp đều xuất hiện. Với $c \in \{ 1, \dots, N \}$ và $d$ với $\gcd(c, d, N) = 1$, chọn $k$ sao cho không có ước nguyên tố nào của $c$ chia hết $d + kN$. Điều này làm được nhờ định lý phần dư Trung Hoa, vì các số nguyên tố chia hết cả $c$ và $N$ không chia hết $d$. Khi đó $c$ và $d + kN$ là hàng thứ hai của một ma trận.
 
 Các điểm của $X(\Gamma)$ trên $j = 1728$ là các quỹ đạo của các điểm $Mi$. Chúng tương ứng với các quỹ đạo của nhóm con ổn định $\{ 1, S \}$ của $i$ trên các lớp kề $\Gamma M$, qua $\Gamma M \mapsto \Gamma M S$. Điểm $Mi$ là eliptic đối với $\Gamma$ đúng khi $M S M^{-1} \in \Gamma$, tức là $\Gamma M S = \Gamma M$. Phép nhân với $S$ đưa hàng $(c, d)$ tới $(d, - c)$. Tương tự, ta dùng $ST$, phần tử cố định $\rho$ và đưa $(c, d)$ tới $(d, d - c)$. Với điểm nhọn $M \infty$, ta dùng $T$, phần tử đưa $(c, d)$ tới $(c, c + d)$, và bề rộng là số $h$ nhỏ nhất với $\Gamma M T^h = \Gamma M$.
+
 2. Có $p + 1$ điểm, là $(0 : 1)$ và các $(1 : x)$ với $x \in \mathbb{F}_p$. Ánh xạ ứng với $T$ cố định $(0 : 1)$, là điểm của $M = 1$, và đưa $x$ tới $x + 1$, tạo thành một chu trình có độ dài $p$ chứa điểm $(1 : 0)$ của $M = S$. Ánh xạ ứng với $S$ là $x \mapsto - \frac{1}{x}$ và ánh xạ ứng với $ST$ là $x \mapsto \frac{x - 1}{x}$. Chúng đưa $(0 : 1)$ tới $(1 : 0)$ và tới $(1 : 1)$.
 3. Các số chính phương trong $\mathbb{F}_{11}$ là $0, 1, 3, 4, 5, 9$. Vậy $-1 = 10$ không là số chính phương, và biệt thức $-3 = 8$ của $x^2 - x + 1$ cũng vậy. Giống là $1 + 1 - 0 - 0 - 1 = 1$.
 :::

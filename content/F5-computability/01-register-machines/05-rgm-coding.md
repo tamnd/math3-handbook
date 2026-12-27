@@ -58,6 +58,7 @@ F2 coded the sequence $(a_1, \dots, a_k)$ by the number $p_1^{a_1 + 1} \cdots p_
 ::: theorem thm:rgm-sequence-coding (Sequence coding) {lean="none: the proof needs the computable pairing, which this library has not stated yet"}
 Define the code of a finite sequence of natural numbers by
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
+
 1. The map $\operatorname{code}$ is a bijection from the set of finite sequences of natural numbers onto $\mathbb{N}$.
 2. For each $k$, the function $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ is computable.
 3. The length $\operatorname{lh}(z)$ of the sequence with the code $z$ is a computable function of $z$, and so is its $i$-th entry $\operatorname{entry}(z, i)$, taken to be $0$ when $i = 0$ or $i > \operatorname{lh}(z)$.
@@ -85,6 +86,7 @@ and the empty string has the code $0$. For example $\operatorname{str}_2(121) = 
 
 ::: proposition prop:rgm-strings (Strings as numbers)
 Let $b \ge 1$.
+
 1. The map $\operatorname{str}_b$ is a bijection from the strings over $\{ 1, \dots, b \}$ onto $\mathbb{N}$.
 2. The last letter of the string with the code $z > 0$ is $c = ((z - 1) \bmod b) + 1$, and the rest of the string has the code $(z - c)/b$. Adding the letter $c$ at the end maps the code $z$ to $bz + c$.
 3. These functions of $z$, the length of the string, and the code of the concatenation of two strings are computable functions of the codes.
@@ -92,6 +94,7 @@ Let $b \ge 1$.
 
 ::: proof
 1 and 2. For $z > 0$, the last letter $c$ of a string with the code $z$ satisfies $c \equiv z \pmod b$ and $1 \le c \le b$, and only $c = ((z - 1) \bmod b) + 1$ does. The rest has the code $(z - c)/b < z$. Strong induction on $z$, as in @thm:rgm-sequence-coding, gives exactly one string with each code. Adding $c$ at the end multiplies the value of the earlier digits by $b$ and adds $c$.
+
 3. The functions of part 2 use $\bmod$, division, subtraction, multiplication and addition, which are computable by @prop:rgm-div and the programs before it, and @prop:rgm-macro composes them. The length counts how often one can remove the last letter before reaching $0$. The concatenation of $u$ and $v$ has the code $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$, a product, a power and a sum.
 :::
 

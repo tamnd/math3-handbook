@@ -12,6 +12,9 @@ Let $\mathcal{X}$ and $\mathcal{Y}$ be subspaces of $\mathbb{C}^n$ of dimension 
 Let $\cos \theta_1 \ge \dots \ge \cos \theta_k$ be the singular values of $X^{*} Y$, with $0 \le \theta_1 \le \dots \le \theta_k \le \pi / 2$. The numbers $\theta_i$ are the **canonical angles** between $\mathcal{X}$ and $\mathcal{Y}$. We write $\Theta(\mathcal{X}, \mathcal{Y}) = \operatorname{diag}(\theta_1, \dots, \theta_k)$.
 :::
 
+::: lean def:ept-canonical-angles
+:::
+
 They do not depend on the choice of bases. For $k = 1$, $\cos \theta_1 = \lvert x^{*} y \rvert$. If $X^{*} Y = P \cos \Theta \, R^{*}$ is an SVD, the columns of $X P$ and $Y R$ are the principal vectors, pairs at the angles $\theta_i$. @fig:ept-angles shows two planes.
 
 ::: figure fig:ept-angles {fig=c3-ept-angles width=0.75}

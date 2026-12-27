@@ -4887,7 +4887,7 @@
 - id: zero-error-capacity
   term:
     en: zero-error capacity
-    vi: dung lượng với sai số không
+    vi: dung lượng không sai số
   forms:
     en: [zero-error capacities]
     vi: []
@@ -4902,6 +4902,78 @@
     vi: []
   home: P5/07-channel-capacity/08-cpty-redundancy
   prerequisites: [channel-capacity, divergence-finite-laws]
+- id: fano-inequality
+  term:
+    en: Fano's inequality
+    vi: bất đẳng thức Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/02-cnvs-inequality
+  prerequisites: [conditional-entropy-variable, information-markov-triple]
+- id: channel-code
+  term:
+    en: channel code
+    vi: mã cho kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [discrete-memoryless-channel]
+- id: maximal-error-code
+  term:
+    en: maximal error of a code
+    vi: sai số lớn nhất của một mã
+  forms:
+    en: [maximal error of the code]
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code]
+- id: achievable-rate
+  term:
+    en: achievable rate
+    vi: tốc độ đạt được
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code, maximal-error-code]
+- id: weak-converse
+  term:
+    en: weak converse
+    vi: phần đảo yếu
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/04-cnvs-converse
+  prerequisites: [fano-inequality, channel-code, channel-capacity]
+- id: feedback-code
+  term:
+    en: feedback code
+    vi: mã có phản hồi
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/05-cnvs-feedback
+  prerequisites: [channel-code]
+- id: strong-converse
+  term:
+    en: strong converse
+    vi: phần đảo mạnh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/06-cnvs-strong-converse
+  prerequisites: [channel-code, channel-capacity]
+- id: fano-method
+  term:
+    en: Fano's method
+    vi: phương pháp Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/07-cnvs-minimax
+  prerequisites: [fano-inequality]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5623,3 +5695,112 @@
     vi: []
   home: P7/04-optimal-tests/09-umpt-hellinger
   prerequisites: [hellinger-affinity, total-variation-distance]
+# P7 Mathematical Statistics, Chapter 5
+- id: z-estimator
+  term:
+    en: Z-estimator
+    vi: ước lượng Z
+  forms:
+    en: [Z-estimators, Z-estimation]
+    vi: []
+  home: P7/05-m-estimators/02-mzes-definition
+  prerequisites: [m-estimator]
+- id: estimating-equation
+  term:
+    en: estimating equation
+    vi: phương trình ước lượng
+  forms:
+    en: [estimating equations]
+    vi: []
+  home: P7/05-m-estimators/02-mzes-definition
+  prerequisites: [z-estimator]
+- id: wald-consistency-theorem
+  term:
+    en: Wald's consistency theorem
+    vi: định lý vững của Wald
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/03-mzes-consistency
+  prerequisites: [m-estimator, consistent-estimator]
+- id: misspecified-model
+  term:
+    en: misspecified model
+    vi: mô hình đặt sai
+  forms:
+    en: [misspecified models, misspecified]
+    vi: []
+  home: P7/05-m-estimators/05-mzes-misspecified
+  prerequisites: [statistical-model]
+- id: pseudo-true-parameter
+  term:
+    en: pseudo-true parameter
+    vi: tham số giả đúng
+  forms:
+    en: [pseudo-true parameters]
+    vi: []
+  home: P7/05-m-estimators/05-mzes-misspecified
+  prerequisites: [misspecified-model, relative-entropy]
+- id: one-step-estimator
+  term:
+    en: one-step estimator
+    vi: ước lượng một bước
+  forms:
+    en: [one-step estimators]
+    vi: []
+  home: P7/05-m-estimators/06-mzes-one-step
+  prerequisites: [z-estimator, newton-method]
+- id: influence-function
+  term:
+    en: influence function
+    vi: hàm ảnh hưởng
+  forms:
+    en: [influence functions]
+    vi: []
+  home: P7/05-m-estimators/08-mzes-robustness
+  prerequisites: [z-estimator]
+- id: gross-error-sensitivity
+  term:
+    en: gross error sensitivity
+    vi: độ nhạy với sai số thô
+  forms:
+    en: [gross error sensitivities]
+    vi: []
+  home: P7/05-m-estimators/08-mzes-robustness
+  prerequisites: [influence-function]
+- id: contamination-neighbourhood
+  term:
+    en: contamination neighbourhood
+    vi: lân cận nhiễm bẩn
+  forms:
+    en: [contamination neighbourhoods]
+    vi: []
+  home: P7/05-m-estimators/09-mzes-huber
+  prerequisites: [normal-distribution]
+- id: huber-minimax-theorem
+  term:
+    en: Huber's minimax theorem
+    vi: định lý minimax của Huber
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/09-mzes-huber
+  prerequisites: [contamination-neighbourhood, huber-loss]
+- id: median-of-means
+  term:
+    en: median of means
+    vi: trung vị của các trung bình
+  forms:
+    en: [medians of means]
+    vi: []
+  home: P7/05-m-estimators/10-mzes-heavy-tails
+  prerequisites: [median]
+- id: catoni-estimator
+  term:
+    en: Catoni's estimator
+    vi: ước lượng Catoni
+  forms:
+    en: []
+    vi: []
+  home: P7/05-m-estimators/10-mzes-heavy-tails
+  prerequisites: [m-estimator]

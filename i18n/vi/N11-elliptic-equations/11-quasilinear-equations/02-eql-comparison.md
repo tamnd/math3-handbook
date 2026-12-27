@@ -1,7 +1,7 @@
 ---
 title: "So sánh"
 source: content/N11-elliptic-equations/11-quasilinear-equations/02-eql-comparison.md
-source_hash: "d15b2d85"
+source_hash: "c15aceec"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,7 @@ Phương trình không tuyến tính, nên hiệu của hai nghiệm không th�
 
 ::: theorem thm:eql-comparison (So sánh cho phương trình tựa tuyến tính)
 Giả sử $Q$ như trong @def:eql-quasilinear, và $u, v \in C^2(U)$ thỏa mãn $Qu \le Qv$ trong $U$.
+
 1. Nếu $u$ và $v$ liên tục trên $\bar U$ và $u \le v$ trên $\partial U$, thì $u \le v$ trong $U$.
 2. Nếu $U$ liên thông, $u \le v$ trong $U$ và $u(x_1) = v(x_1)$ với một $x_1 \in U$ nào đó, thì $u = v$ trong $U$.
 :::

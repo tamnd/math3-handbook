@@ -1,7 +1,7 @@
 ---
 title: Những ví dụ đầu tiên
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "26f73e1b"
+source_hash: "67310531"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,12 +88,15 @@ Theo @prop:smf-graph-charts, mỗi $\gamma_i^\pm$ là một phép đồng phôi 
 
 Hai tập bản đồ có một đặc điểm chung. Mỗi bản đồ là thu hẹp trên $S^n$ của một ánh xạ trơn trên một tập mở của $\mathbb{R}^{n+1}$, và mỗi bản đồ ngược trơn khi xem là ánh xạ vào $\mathbb{R}^{n+1}$. Điều này đủ cho tính tương thích.
 
-::: lemma lem:smf-ambient-charts (Các bản đồ đến từ không gian bao quanh) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: lemma lem:smf-ambient-charts (Các bản đồ đến từ không gian bao quanh)
 Cho $M \subseteq \mathbb{R}^N$ là một $n$-đa tạp tôpô với tôpô con. Cho $(U, \varphi)$ và $(V, \psi)$ là các bản đồ của $M$ sao cho $\varphi^{-1}$ và $\psi^{-1}$ trơn khi xem là ánh xạ vào $\mathbb{R}^N$. Giả sử thêm rằng $\varphi$ và $\psi$ là thu hẹp của các ánh xạ trơn $\Phi$ và $\Psi$ xác định trên các tập mở $O_\varphi \supseteq U$ và $O_\psi \supseteq V$ của $\mathbb{R}^N$. Khi đó hai bản đồ tương thích trơn.
 :::
 
 ::: proof
 Trên tập mở $\varphi(U \cap V)$, ta có $\psi \circ \varphi^{-1} = \Psi \circ \varphi^{-1}$, vì $\varphi^{-1}$ lấy giá trị trong $U \cap V \subseteq O_\psi$. Đây là hợp của các ánh xạ trơn, nên nó trơn. Đổi chỗ hai bản đồ để có ánh xạ chuyển còn lại.
+:::
+
+::: lean lem:smf-ambient-charts
 :::
 
 ::: theorem thm:smf-sphere (Một cấu trúc trơn trên mặt cầu) {lean="none: Mathlib có tập bản đồ chiếu nổi của mặt cầu, nhưng không có các bản đồ đồ thị"}

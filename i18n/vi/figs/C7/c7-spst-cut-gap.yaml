@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-spst-cut-gap.py in Vietnamese.
+'(a)~cut relaxation: value 3': '(a)~nới lỏng theo lát cắt: giá trị 3'
+'(b)~spanning tree: cost 5': '(b)~cây khung: chi phí 5'
+alt:
+  c7-spst-cut-gap: 'Hai hình lục giác có sáu đỉnh. (a) Mỗi cạnh có nhãn 1/2, và một đường nét đứt nằm ngang tách ba đỉnh trên khỏi ba đỉnh dưới và cắt hai cạnh. (b) Năm cạnh được vẽ đậm với nhãn 1, còn cạnh ở phía dưới bên phải là nét chấm mảnh với nhãn 0.'

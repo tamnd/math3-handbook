@@ -10,7 +10,7 @@ Gromov proved his theorem in 1981 [@gromov1981b]. His proof takes a limit of the
 
 ## Where it goes
 
-Chapter 4 studies hyperbolic groups. They have exponential growth, or they are finite or virtually $\mathbb{Z}$. Chapter 7 uses the inequality in the proof of @lem:grow-laplacian: a group of subexponential growth is amenable. The operator $A$ describes a random walk on $G$, and P4 treats random walks. N43 treats approximate groups and the theorem of Breuillard, Green and Tao.
+Chapter 4 studies hyperbolic groups. They have exponential growth, or they are finite or virtually $\mathbb{Z}$. Chapter 7 uses the inequality in the proof of @lem:grow-laplacian: a group of subexponential growth is amenable. The operator $A$ describes a random walk on $G$, and P4 treats random walks. D8 treats approximate groups, and A24 treats the theorem of Breuillard, Green and Tao on them.
 
 ## Other books
 

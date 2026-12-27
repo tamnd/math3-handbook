@@ -24,10 +24,10 @@ for _, b, h, _ in CASES:
 assert np.allclose(CASES[0][1], B0, atol=1e-3) and abs(CASES[0][3]) < 1e-3
 assert np.allclose(CASES[1][1], [6.2618, 0.1087], atol=1e-4) and abs(CASES[1][3] - 6.97) < 0.01
 
-ALT = ("Two scatter plots of the same eleven points with a dashed line, plus a twelfth point far to the right at x equal "
-       "to 24. (a) The new point lies on the dashed line, and the solid fit with it is the same line. (b) The new point "
-       "lies far below the dashed line, and the solid fit with it is pulled down to an almost flat line that passes "
-       "near it.")
+ALT = ("Two scatter plots of the same eleven points with a dashed line, plus a twelfth point far to the right at x "
+       "equal to 24. (a) The new point lies on the dashed line, and the solid fit with it is the same line. (b) The "
+       "new point lies far below the dashed line, and the solid fit with it is pulled down towards it, to an almost "
+       "flat line.")
 
 
 @figure("p2-ols-hat-value", size=(FULL, 1.9), panels=2, share=True, aspect="auto", alt=ALT)

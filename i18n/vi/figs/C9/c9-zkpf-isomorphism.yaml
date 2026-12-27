@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-zkpf-isomorphism.py in Vietnamese.
+alt:
+  c9-zkpf-isomorphism: "Ba đồ thị trên các đỉnh 0 đến 4, mỗi đồ thị được vẽ trên các góc của một ngũ giác. Bên trái là G0, một ngôi nhà: chu trình 0, 1, 2, 3, 4 với dây cung 13. Bên phải là G1, với các cạnh 01, 03, 04, 14, 23, 24. Ở giữa là bản sao H, với các cạnh 01, 04, 13, 14, 23, 24, được vẽ bằng màu xanh. Một mũi tên từ G0 tới H mang π, và một mũi tên từ G1 tới H mang π hợp với σ nghịch đảo."

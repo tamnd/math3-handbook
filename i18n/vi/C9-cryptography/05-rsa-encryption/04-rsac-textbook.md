@@ -1,7 +1,7 @@
 ---
 title: "RSA sách giáo khoa thất bại"
 source: content/C9-cryptography/05-rsa-encryption/04-rsac-textbook.md
-source_hash: "4716419f"
+source_hash: "317bcc3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,10 +69,10 @@ Ba lỗi nữa suy ra từ cùng phép tính đại số đó.
 
 Håstad mở rộng cuộc tấn công trên ba người dùng cho các thông điệp không bằng nhau nhưng có liên hệ với nhau, chẳng hạn $m$ với một phần đầu khác nhau cho mỗi người dùng [@hastad1988]. Khi đó các môđun xác định một phương trình đa thức theo $m$, và các phương pháp dàn tìm ra nghiệm nhỏ của phương trình này. @sec:rsac-small-exponents phát biểu công cụ đó.
 
-Các hệ mã hóa đang được dùng thêm các bit ngẫu nhiên vào thông điệp trước phép lũy thừa, theo một cách mã hóa dữ liệu (encoding) do một tiêu chuẩn quy định [@rfc8017, Mục 7].
+Mọi lỗi này có cùng một cách chữa. Bên gửi thêm các bit ngẫu nhiên vào thông điệp trước phép lũy thừa, theo một cách mã hóa dữ liệu (encoding) do một tiêu chuẩn quy định [@rfc8017, Mục 7]. @sec:rsac-padding đưa ra một cách mã hóa dữ liệu như vậy, OAEP, và một cơ chế có chứng minh trong mô hình tiên tri ngẫu nhiên.
 
 ::: pitfall pit:rsac-small-e (Lỗi không nằm ở số mũ nhỏ)
-Các cuộc tấn công của mục này dùng $e = 3$, nhưng lỗi nằm ở việc thiếu tính ngẫu nhiên. Số mũ $e = 65537 = 2^{16} + 1$ cũng phổ biến. Theo @prop:zn-power-cost, số mũ này tốn 17 phép nhân cho mỗi lần mã hóa, và cuộc tấn công thuần túy của @prop:rsac-broadcast sẽ cần 65537 người dùng.
+Các cuộc tấn công của mục này dùng $e = 3$, nhưng lỗi nằm ở việc thiếu tính ngẫu nhiên. Với phần đệm OAEP của @sec:rsac-padding, RSA an toàn trước tấn công chọn bản mã trong mô hình tiên tri ngẫu nhiên với mọi $e$, kể cả $e = 3$, khi bài toán RSA khó [@fujisaki2004]. Số mũ $e = 65537 = 2^{16} + 1$ cũng phổ biến. Theo @prop:zn-power-cost, số mũ này tốn 17 phép nhân cho mỗi lần mã hóa, và cuộc tấn công thuần túy của @prop:rsac-broadcast sẽ cần 65537 người dùng.
 :::
 
 ::: check chk:rsac-textbook

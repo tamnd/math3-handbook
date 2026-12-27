@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-dlgc-relations.py in Vietnamese.
+alt:
+  c9-dlgc-relations: "Một đám điểm, với k từ 1 đến 2037 trên trục hoành và 7 mũ k modulo 2039 trên trục tung. Cả 2037 giá trị là các chấm xám nhạt rải khắp hình vuông. Các chấm đậm là 188 giá trị phân tích được thành tích của các lũy thừa của 2, 3, 5 và 7. Các chấm đậm nằm trên những vệt cong, và nhiều chấm đậm nằm thấp, gần trục hoành, vì một số nhỏ có nhiều khả năng trơn hơn. Ba chấm đậm được khoanh tròn và có nhãn k = 232, 276 và 312."
