@@ -109,7 +109,7 @@ For the mean, take the factor $np$ out of the sum, and put $j = k - 1$.
 
 ::: solution exr:bdi-mean-direct
 By @prop:cmb-chair and @thm:bnt-binomial,
-$$ E(X) = \sum_{k=1}^{n} k \binom{n}{k} p^k q^{n-k} = np \sum_{k=1}^{n} \binom{n-1}{k-1} p^{k-1} q^{n-k} = np \sum_{j=0}^{n-1} \binom{n-1}{j} p^{j} q^{n-1-j} = np\,(p + q)^{n-1} = np. $$
+$$ \begin{aligned} E(X) &= \sum_{k=1}^{n} k \binom{n}{k} p^k q^{n-k} = np \sum_{k=1}^{n} \binom{n-1}{k-1} p^{k-1} q^{n-k} \\ &= np \sum_{j=0}^{n-1} \binom{n-1}{j} p^{j} q^{n-1-j} = np\,(p + q)^{n-1} = np. \end{aligned} $$
 :::
 
 ::: hint exr:bdi-sum

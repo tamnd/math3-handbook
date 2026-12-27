@@ -33,10 +33,10 @@ assert all(lower(_x) < math.erfc(_x) < upper(_x) for _x in XS)
 assert all(qlow(_a) < qlow(_b) and qup(_a) > qup(_b) for _a, _b in zip(XS, XS[1:]))
 assert 0.96 < qlow(4) < 1 < qup(4) < 1.04
 
-ALT = ("Two panels. Left: the logarithm to the base 10 of erfc and of two bounds, for x between 0.3 and 4. All three curves "
-       "fall from about 0 to about -8. The dashed curves are above and below the solid one, and from x = 2 on the three "
-       "are close together. Right: the quotients of the two bounds by erfc. One curve falls to 1 from above, and one "
-       "rises to 1 from below.")
+ALT = ("Two panels. Left: the logarithm to the base 10 of erfc and of two bounds, for x between 0.3 and 4. All three "
+       "curves fall to about -8; the curve of the lower bound starts near -0.6 and first rises slightly. The dashed "
+       "curves are above and below the solid one, and from x = 2 on the three are close together. Right: the "
+       "quotients of the two bounds by erfc. One curve falls to 1 from above, and one rises to 1 from below.")
 
 
 @figure("n23-gmfn-erfc", size=(FULL * 0.92, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

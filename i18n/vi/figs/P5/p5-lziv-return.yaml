@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-lziv-return.py in Vietnamese.
+'(a)~the letter 1': '(a)~chữ cái 1'
+'(b)~words of $n$ letters': '(b)~các từ gồm $n$ chữ cái'
+alt:
+  p5-lziv-return: "Hai hình. Hình bên trái: các cột trên r = 1 đến 14. Cột đầu tiên có độ cao 0.6, cột thứ hai có độ cao 0.04, và các cột tiếp theo thấp dần một cách chậm chạp. Có một điểm ở đỉnh của mỗi cột. Hình bên phải: năm vòng tròn trên n = 2, 4, 8, 12, 16 giảm từ 1.20 xuống 0.74, lúc đầu nhanh, sau đó chậm. Năm điểm tăng từ 0.37 lên 0.42. Một đường nét đứt nằm ngang ở 0.469 nằm giữa các vòng tròn và các điểm."

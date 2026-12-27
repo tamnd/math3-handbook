@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="150.77pt" viewBox="0 0 376.04 150.77">
 <!-- figure p5-lziv-parsing from figs/P5/p5-lziv-parsing.py, function parsing; fig:lziv-parsing -->
-<metadata id="m3-figure">{"name": "p5-lziv-parsing", "source": "figs/P5/p5-lziv-parsing.py", "function": "parsing", "labels": ["fig:lziv-parsing"], "sha256": "9d749aeb9a084c4e9a55331bbf9792ebc07a5d70336b0f265311a255e30b18aa", "alt": "A row of 47 blocks over the axis from n = 0 to n = 300. Each block is as high as it is wide. The first six have the heights 1, 2, 3, 4, 5, 6. Later ones change between low blocks of 2 to 5 letters and high ones of up to 14 letters. A line rises in steps from 1 at the left to 7 at the right. The higher blocks are above it."}</metadata>
+<metadata id="m3-figure">{"name": "p5-lziv-parsing", "source": "figs/P5/p5-lziv-parsing.py", "function": "parsing", "labels": ["fig:lziv-parsing"], "sha256": "7840d8462dbbee4b8b5298e244458a53ea7f4f907509f757e4ec13799e8cb8b9", "alt": "A row of 47 blocks over the axis from n = 0 to n = 300. Each block is as high as it is wide. The first six have the heights 1, 2, 3, 4, 5, 6. Later ones change between low blocks of 1 to 5 letters and high ones of up to 14 letters. A line rises in steps from 1 at the left to 7 near the right end, and falls to 6 at the last block. The higher blocks are above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

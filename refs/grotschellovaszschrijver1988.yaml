@@ -1,0 +1,9 @@
+key: grotschellovaszschrijver1988
+type: book
+authors: [Martin Grötschel, László Lovász, Alexander Schrijver]
+title: Geometric Algorithms and Combinatorial Optimization
+publisher: Springer (Algorithms and Combinatorics 2)
+year: 1988
+doi: 10.1007/978-3-642-97881-4
+open: false
+note: The ellipsoid method and its consequences for combinatorial optimization. Chapter 1 fixes the sizes of numbers and the meaning of polynomial and strongly polynomial time.

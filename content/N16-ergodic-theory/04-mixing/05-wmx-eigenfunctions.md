@@ -39,7 +39,7 @@ $$ k(y, x) = \overline{k(x, y)} , \qquad k(Tx, Ty) = k(x, y) , \qquad \int k \, 
 *A compact operator.* Let $Kf(x) = \int k(x, y) f(y) \, d\mu(y)$ for $f \in L^2(\mu)$. The inequality of Cauchy and Schwarz gives $\lVert Kf \rVert \le \lVert k \rVert \lVert f \rVert$, with the norm of $k$ in $L^2(\mu \times \mu)$. By Fubini's theorem and @eq:wmx-kernel $K$ is self-adjoint. By @lem:wmx-pi-dense there are linear combinations $k^{(j)}$ of indicators of rectangles with $\lVert k - k^{(j)} \rVert \to 0$. Their operators have finite rank and tend to $K$ in norm, so $K$ is compact by @prop:fred-ideal. It is not $0$: otherwise $\int_{A \times B} k \, d(\mu \times \mu) = \langle K 1_B, 1_A \rangle = 0$ for all rectangles, and $k$ would be $0$ almost everywhere.
 
 *It commutes with $U$.* Because $T$ keeps $\mu$ and $k$ is invariant,
-$$ (UKf)(x) = \int k(Tx, y) f(y) \, d\mu(y) = \int k(Tx, Ty) f(Ty) \, d\mu(y) = \int k(x, y) f(Ty) \, d\mu(y) = (KUf)(x) . $$ {#eq:wmx-commute}
+$$ \begin{aligned} (UKf)(x) &= \int k(Tx, y) f(y) \, d\mu(y) = \int k(Tx, Ty) f(Ty) \, d\mu(y) \\ &= \int k(x, y) f(Ty) \, d\mu(y) = (KUf)(x) . \end{aligned} $$ {#eq:wmx-commute}
 
 *An eigenfunction.* By @thm:cst-spectral the operator $K$ has an eigenvalue $\kappa \ne 0$, and its eigenspace $V = \{ f : Kf = \kappa f \}$ has finite dimension. If $f \in V$, then $K(Uf) = U(Kf) = \kappa \, Uf$, so $U$ maps $V$ into $V$. It keeps norms there. A linear isometry of a space of finite dimension is onto, so $U$ is unitary on $V$, though it may not be unitary on $L^2$. So $U$ has an eigenvector $f \in V$, which is an eigenfunction of the system. If $f$ were constant, then $K1 = \kappa 1$, and $\int k \, d(\mu \times \mu) = \langle K1, 1 \rangle = \kappa \ne 0$, against @eq:wmx-kernel.
 :::

@@ -1,0 +1,12 @@
+key: hoffman1974
+type: article
+authors: [Alan J. Hoffman]
+title: A generalization of max flow-min cut
+journal: Mathematical Programming
+volume: 6
+number: 1
+year: 1974
+pages: 352-359
+doi: 10.1007/BF01580250
+open: false
+note: A theorem with an integer min-max relation that generalizes the theorem of the largest flow and the smallest cut.

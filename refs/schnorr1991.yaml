@@ -1,0 +1,11 @@
+key: schnorr1991
+type: article
+authors: [Claus-Peter Schnorr]
+title: Efficient signature generation by smart cards
+journal: Journal of Cryptology
+volume: 4
+year: 1991
+pages: 161-174
+doi: 10.1007/BF00196725
+open: false
+note: The identification scheme with commitment g^k, challenge e and answer k + ex in a group of prime order, and the signature scheme that takes the challenge from a hash.

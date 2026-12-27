@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-lziv-regret.py in Vietnamese.
+alt:
+  p5-lziv-regret: "Hai hàng, mỗi hàng 51 dấu, trên trục từ k = 0 đến k = 50. Các điểm nằm giữa 3.16 và 3.65 và gần như nằm ngang, với các giá trị lớn nhất ở hai đầu. Các vòng tròn tạo thành một thung lũng: 5.67 ở cả hai đầu, thấp hơn các điểm từ k = 6 đến k = 44, và 2.52 ở giữa. Một đường nét đứt nằm ngang ở độ cao 3.82 nằm phía trên mọi điểm."

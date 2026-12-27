@@ -1,0 +1,5 @@
+# The labels of figs/N23/n23-gmfn-chords.py in Vietnamese.
+'$\text{slope } 0$': '$\text{hệ số góc } 0$'
+'$\text{slope } \ln 2$': '$\text{hệ số góc } \ln 2$'
+alt:
+  n23-gmfn-chords: "Đồ thị của lôgarit của hàm gamma giữa 1 và 3, vẽ bằng nét đậm. Một đường thẳng nằm ngang ở độ cao 0 đi qua các điểm của đồ thị tại 1 và 2. Một đường thẳng thứ hai có hệ số góc ln 2 đi qua các điểm của đồ thị tại 2 và 3. Giữa 2 và 3, đường cong nằm trên đường thẳng thứ nhất và dưới đường thẳng thứ hai. Một đoạn thẳng đứng nét đứt tại x = 2.4 cắt đường thẳng thứ nhất, đường cong và đường thẳng thứ hai theo thứ tự này."

@@ -209,7 +209,7 @@ With the start value $\frac1{32}$ the estimators give:
 | chain | 0.722 | 0.569 | 0.571 | 0.575 |
 | products | 3.517 | 2.756 | 2.402 | 2.441 |
 
-Each estimator must learn that most of the 256 bytes do not occur. With the start value $\frac12$ the bytes that never come hold 128 counts together at the start of each context, and long contexts repeat this price many times. The value $\frac1{32}$ makes it smaller. For the chain the order 1 is the right one, and with $\frac1{32}$ it reaches the rate 0.569. The Lempel-Ziv code pays 8 bits for each new letter and loses more here. All numbers from 1 to 20000 in order have a short description, but no code in the table finds it, since none of them can count.
+Each estimator must learn that most of the 256 bytes do not occur. With the start value $\frac12$ the bytes that never come hold between 121 and 127 counts together at the start of each context, and long contexts repeat this price many times. The value $\frac1{32}$ makes it smaller. For the chain the order 1 is the right one, and with $\frac1{32}$ it reaches the rate 0.569. The Lempel-Ziv code pays 8 bits for each new letter and loses more here. All numbers from 1 to 20000 in order have a short description, but no code in the table finds it, since none of them can count.
 :::
 
 ::: solution exr:lziv-lean-order

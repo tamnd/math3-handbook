@@ -1,0 +1,10 @@
+key: ajtai1996
+type: inproceedings
+authors: [Miklós Ajtai]
+title: "Generating hard instances of lattice problems (extended abstract)"
+venue: "Proceedings of the 28th Annual ACM Symposium on Theory of Computing"
+pages: 99-108
+year: 1996
+doi: 10.1145/237814.237838
+open: false
+note: Shows that finding short integer solutions of a random linear system modulo q is as hard as approximating lattice problems in the worst case, the first such link between the average case and the worst case.

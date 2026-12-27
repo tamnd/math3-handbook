@@ -33,9 +33,10 @@ for n, h in COUNT:
     assert h <= 0.5 * math.log2(2 * math.pi * math.e * (n / 4 + 1 / 12)) < h + 0.26
 assert abs(COUNT[-1][1] - 4.87) < 5e-3 and abs(FLAT[-1][1] - 7.65) < 5e-3
 
-ALT = ("Two panels. Left: two hills of marks around 0. The circles for n = 25 reach the height 0.17 and are close to 0 "
-       "outside of the numbers from -7 to 7. The points for n = 100 reach 0.087 and spread from -14 to 14. Right: two "
-       "curves that rise from 0 and get flatter. At n = 200 the upper one has the height 7.65 and the lower one 4.87.")
+ALT = ("Two panels. Left: two hills of marks around 0. The circles for n = 25 reach the height 0.17 and are close to "
+       "0 outside of the numbers from -7 to 7. The points for n = 100 reach 0.087 and spread from -14 to 15. Right: "
+       "two curves that rise from 0 and get flatter. At n = 200 the upper one has the height 7.65 and the lower one "
+       "4.87.")
 
 
 @figure("p5-lziv-binomial", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

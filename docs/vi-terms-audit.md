@@ -5276,7 +5276,7 @@ Terms that the plan homes, by chapter:
 | 5 | uniquely decodable code; McMillan's inequality; Sardinas-Patterson test | mã giải mã được duy nhất; bất đẳng thức McMillan; phép thử Sardinas-Patterson |
 | 5 | Shannon code; Shannon-Fano-Elias code; arithmetic code | mã Shannon; mã Shannon-Fano-Elias; mã số học |
 | 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
-| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | hàm ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
+| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
 | 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
 | 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
 | 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
@@ -5487,6 +5487,9 @@ Terms that the plan homes, by chapter:
 | 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
 | 4 | bialgebra; Hopf algebra; antipode of a Hopf algebra; Hopf monoid | song đại số; đại số Hopf; ánh xạ đối cực của đại số Hopf; vị nhóm Hopf |
 | 4 | Taft algebra; Frobenius algebra | đại số Taft; đại số Frobenius |
+| 4 | coproduct (of a coalgebra); coassociative; cocommutative | phép đối nhân; có tính đối kết hợp (luật đối kết hợp); đối giao hoán |
+| 4 | Sweedler's algebra; Frobenius form; Frobenius monoid | đại số Sweedler; dạng Frobenius; vị nhóm Frobenius |
+| 4 | group object; shear map; divided powers; monoid algebra | vật nhóm; ánh xạ trượt; lũy thừa chia; đại số vị nhóm |
 | 5 | braided monoidal functor; Yang-Baxter equation; bicharacter of an abelian group | hàm tử monoidal bện; phương trình Yang-Baxter; song đặc trưng của nhóm abel |
 | 5 | braid group; braid category; super vector space | nhóm bện; phạm trù các bện; siêu không gian vectơ |
 | 5 | commutative monoid object; Markov category; Drinfeld center | vật vị nhóm giao hoán; phạm trù Markov; tâm Drinfeld |
@@ -5900,7 +5903,7 @@ Volumes named in the front and back matter: C4 Tối ưu hóa; D3 Lý thuyết �
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1 and 3 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1, 3 and 4 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -5920,6 +5923,11 @@ Words that need a choice:
 | search for the key; plain search; candidate | tìm khóa; tìm vét cạn; ứng viên |
 | primitive | thành phần cơ sở |
 | codebook (table of pairs) | bảng đối chiếu. The mode electronic codebook keeps its English name |
+| forgery; to forge | giả mạo, for the noun and the verb |
+| lazy table | bảng lười |
+| second preimage resistance; derived key | tính kháng va chạm yếu; khóa dẫn xuất |
+| absorbing; squeezing | hấp thụ; vắt |
+| proof of membership (in a Merkle tree) | bằng chứng thuộc tập |
 
 Terms that the plan homes, by chapter:
 
@@ -5930,3 +5938,8 @@ Terms that the plan homes, by chapter:
 | 3 | cipher block chaining; counter mode | chế độ xích các khối mã; chế độ bộ đếm |
 | 3 | chosen-ciphertext security; padding oracle attack | độ an toàn trước tấn công chọn bản mã; tấn công dùng máy kiểm tra phần đệm |
 | 3 | meet-in-the-middle attack; differential cryptanalysis | tấn công gặp nhau ở giữa; thám mã vi sai |
+| 4 | message authentication code; unforgeability under chosen messages | mã xác thực thông điệp; tính không thể giả mạo dưới thông điệp được chọn |
+| 4 | polynomial authentication code; HMAC; authenticated encryption | mã xác thực đa thức; HMAC; mã hóa có xác thực |
+| 4 | collision resistance; birthday attack; random oracle model | tính kháng va chạm; tấn công ngày sinh; mô hình tiên tri ngẫu nhiên |
+| 4 | Merkle-Damgård construction; length extension attack | cấu trúc Merkle-Damgård; tấn công mở rộng độ dài |
+| 4 | sponge construction; Merkle tree | cấu trúc bọt biển; cây Merkle |

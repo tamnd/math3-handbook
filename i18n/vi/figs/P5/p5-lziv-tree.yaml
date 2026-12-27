@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-lziv-tree.py in Vietnamese.
+'(a)~two phrases': '(a)~hai cụm'
+'(b)~four phrases': '(b)~bốn cụm'
+'(c)~seven phrases': '(c)~bảy cụm'
+alt:
+  p5-lziv-tree: "Ba cây với gốc 0 ở trên cùng. Một đường đi xuống bên trái có nhãn 0, và một đường đi xuống bên phải có nhãn 1. Bên trái: dưới gốc có nút 2 ở bên trái và nút 1 ở bên phải. Ở giữa: thêm nút 4 ở bên phải, dưới nút 2, và nút 3 ở bên phải, dưới nút 1. Bên phải: thêm nút 6 ở bên trái, dưới nút 2, nút 5 ở bên trái, dưới nút 4, và nút 7 ở bên trái, dưới nút 1. Trong mỗi cây, các nút mới được tô màu."

@@ -1,0 +1,5 @@
+# The labels of figs/N23/n23-gmfn-impostor.py in Vietnamese.
+'(a)~$\Gamma(x)$ and $G(x)$': '(a)~$\Gamma(x)$ và $G(x)$'
+'(b)~$\ln \Gamma(x)$ and $\ln G(x)$': '(b)~$\ln \Gamma(x)$ và $\ln G(x)$'
+alt:
+  n23-gmfn-impostor: "Hai hình. Hình bên trái: đồ thị của hàm gamma giữa 0.15 và 4.4, và một đường cong nét đứt lượn lên trên và xuống dưới đồ thị ấy như một làn sóng. Cả hai đường cong đi qua bốn chấm có độ cao 1, 1, 2 và 6 tại x = 1, 2, 3, 4. Hình bên phải: lôgarit của hai hàm này giữa 0.2 và 5. Đường cong nét liền cong lên ở mọi nơi. Đường cong nét đứt có các gợn sóng và không lồi."

@@ -1,7 +1,7 @@
 ---
 title: "Định lý luân phiên Fredholm"
 source: content/N11-elliptic-equations/03-weak-solutions/05-ewk-fredholm.md
-source_hash: "afa67b0f"
+source_hash: "4bc6f5b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ u(x) = \frac{1}{\pi^2} \Big( \frac12 - x - \frac12 \cos \pi x \Big) + t \sin 
 :::
 
 Trường hợp tổng quát cũng như vậy, với *dạng liên hợp* $a^*(v, u) = a(u, v)$. Khi các hệ số trơn, nó ứng với toán tử $L^* v = -\operatorname{div}(A^T \nabla v) - \operatorname{div}(b v) + c v$. Đặt
-$$ N = \{ u \in H_0^1(U) : a(u, v) = 0 \text{ với mọi } v \in H_0^1(U) \} , \quad N^* = \{ v \in H_0^1(U) : a(u, v) = 0 \text{ với mọi } u \in H_0^1(U) \} . $$
+$$ \begin{gathered} N = \{ u \in H_0^1(U) : a(u, v) = 0 \text{ với mọi } v \in H_0^1(U) \} , \\ N^* = \{ v \in H_0^1(U) : a(u, v) = 0 \text{ với mọi } u \in H_0^1(U) \} . \end{gathered} $$
 $N$ là tập các nghiệm của $Lu = 0$, và $N^*$ là tập các nghiệm của $L^* v = 0$.
 
 ::: theorem thm:ewk-fredholm (Định lý luân phiên Fredholm cho toán tử eliptic)
