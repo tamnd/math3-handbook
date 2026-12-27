@@ -8,9 +8,9 @@ For one edge we compare two functions of the angle, $\frac\theta\pi$ and $\frac1
 
 | $\theta$ in degrees | 60 | 90 | 120 | 144 | 180 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| the plane, $\theta / \pi$ | 0.3333 | 0.5000 | 0.6667 | 0.8000 | 1.0000 |
-| the program, $\frac12 (1 - \cos\theta)$ | 0.2500 | 0.5000 | 0.7500 | 0.9045 | 1.0000 |
-| quotient | 1.3333 | 1.0000 | 0.8889 | 0.8845 | 1.0000 |
+| the plane, $\theta / \pi$ | 0.333 | 0.5 | 0.667 | 0.8 | 1 |
+| the program, $\frac12 (1 - \cos\theta)$ | 0.25 | 0.5 | 0.75 | 0.905 | 1 |
+| quotient | 1.333 | 1 | 0.889 | 0.884 | 1 |
 
 Up to 90 degrees the plane separates more often than the program counts. The loss is in the angles above 90 degrees, and it is largest somewhere between 120 and 144.
 
@@ -31,7 +31,7 @@ More digits come from halving the interval: $\theta^* = 133.5634\ldots$ degrees 
 The solid curve is what the program counts for an edge, $\frac12 (1 - \cos\theta)$. The dashed line is the probability $\theta / \pi$ that the plane separates the edge. The dotted line is $\theta / (\alpha_{\mathrm{GW}} \pi)$. It touches the solid curve at 133.56 degrees, and it is nowhere below this curve.
 :::
 
-A mean over all edges is only as bad as $\alpha_{\mathrm{GW}}$ if nearly all edges have an angle near $\theta^*$. If the program has many edges with 180 degrees, the result is better. @exr:sdpr-near-bipartite makes this exact for graphs that are nearly bipartite.
+The mean over all edges is only as bad as $\alpha_{\mathrm{GW}}$ if nearly all edges have an angle near $\theta^*$. @exr:sdpr-near-bipartite shows a better result for graphs that are nearly bipartite.
 
 ## A bound from an eigenvalue
 
@@ -47,9 +47,7 @@ Let $L$ be the weighted Laplacian of a graph with $n$ vertices, and $\lambda$ it
 ::: proof
 *Part 1.* The numbers $y_i = \frac\lambda4$ are feasible for @eq:sdpr-cut-dual, and their sum is $\frac{n\lambda}{4}$. Use part 1 of @prop:sdpr-cut-duality.
 
-*Part 2.* Let $P$ be the projection matrix onto the space of all $x$ with $Lx = \lambda x$, and let $k \ge 1$ be its dimension. Then $P$ is positive semidefinite, $LP = \lambda P$, and $\operatorname{tr} P = k$. Let $Q$ be the matrix of a permutation that keeps all weights. Then $QL = LQ$, so $Q$ maps the space to itself, and $Q P Q^{\mathsf T} = P$. If the permutation moves $i$ to $j$, this gives $p_{ii} = p_{jj}$. So all diagonal entries of $P$ are equal, and each one is $\frac kn$. The matrix $X = \frac nk P$ is feasible for the program, and its value is
-$$ \frac14 \langle L, X \rangle = \frac{n}{4k} \operatorname{tr}(LP) = \frac{n}{4k} \cdot \lambda k = \frac{n\lambda}{4} . $$
-With part 1 this is the largest value.
+*Part 2.* Let $P$ be the projection matrix onto the space of all $x$ with $Lx = \lambda x$, and let $k \ge 1$ be its dimension. Then $P \succeq 0$, $LP = \lambda P$, and $\operatorname{tr} P = k$. Let $Q$ be the matrix of a permutation that keeps all weights. Then $QL = LQ$, so $Q$ maps the space to itself, and $Q P Q^{\mathsf T} = P$. If the permutation moves $i$ to $j$, this gives $p_{ii} = p_{jj}$. So all diagonal entries of $P$ are equal, and each one is $\frac kn$. The matrix $X = \frac nk P$ is feasible for the program, and its value is $\frac14 \langle L, X \rangle = \frac{n}{4k} \operatorname{tr}(LP) = \frac{n}{4k} \cdot \lambda k = \frac{n\lambda}{4}$. With part 1 this is the largest value.
 :::
 
 This bound was known before the rounding [@delormepoljak1993]. In general the program is better. A star with three leaves has the Laplacian eigenvalues 0, 1, 1, 4, so the eigenvalue bound is $\frac{4 \cdot 4}{4} = 4$. The program says 3, because no term is larger than 1, and 3 is the largest cut.
@@ -57,7 +55,7 @@ This bound was known before the rounding [@delormepoljak1993]. In general the pr
 ::: example ex:sdpr-petersen (The graph of Petersen)
 The Petersen graph (@def:graph-petersen) has 10 vertices of degree 3 and 15 edges. Two neighbors have no common neighbor, and two other vertices have exactly one. For the adjacency matrix $A$ and the matrix $J$ with all entries 1 this says $A^2 = 3I + (J - I - A)$, or $A^2 + A - 2I = J$. Take an eigenvector whose entries have the sum 0, with the eigenvalue $\mu$. Then $\mu^2 + \mu - 2 = 0$, so $\mu$ is 1 or $-2$. The all-ones vector has the eigenvalue 3. The trace of $A$ is 0, so $-2$ must occur.
 
-For $L = 3I - A$ the largest eigenvalue is therefore $3 + 2 = 5$. Each pair of a set with five elements can be moved to each other pair, so part 2 applies: the value of the program is $\frac{10 \cdot 5}{4} = 12.5$. A cut has a whole number of edges, so no cut has more than 12. The search through all $2^9$ splits finds one with 12. The bound 12.5 leaves no doubt here.
+For $L = 3I - A$ the largest eigenvalue is therefore $3 + 2 = 5$. Each pair of a set with five elements can be moved to each other pair, so part 2 applies: the value of the program is $\frac{10 \cdot 5}{4} = 12.5$. A cut has a whole number of edges, so no cut has more than 12. The search through all $2^9$ splits finds one with 12 edges.
 :::
 
 ## All cycles
@@ -84,19 +82,11 @@ Two different vectors $z_k$ are orthogonal, by the sum of a geometric series. So
 The part of the edges that the program counts (solid line with circles) and the part that a largest cut has (dashed line with squares), for the cycles with 3 to 15 vertices. For even cycles both are 1. For odd cycles the two parts have a gap, and it shrinks when the cycle grows.
 :::
 
-For odd $n$ the program stays below $n$ by $\frac n2 (1 - \cos\frac\pi n)$, which is close to $\frac{\pi^2}{4n}$. The cut stays below $n$ by 1. So on a long odd cycle the program sees nearly nothing of the one lost edge. In parts of the total, both losses are small. The smallest quotient among all cycles is the one for $n = 5$ in the table.
-
-| $n$ | 3 | 5 | 7 | 9 | 11 | 13 | 15 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| $\operatorname{sdp}(C_n)$ | 2.2500 | 4.5225 | 6.6534 | 8.7286 | 10.7772 | 12.8111 | 14.8361 |
-| largest cut | 2 | 4 | 6 | 8 | 10 | 12 | 14 |
-| quotient | 0.8889 | 0.8845 | 0.9018 | 0.9165 | 0.9279 | 0.9367 | 0.9437 |
+For odd $n$ the program stays below $n$ by $\frac n2 (1 - \cos\frac\pi n)$, which is close to $\frac{\pi^2}{4n}$. The cut stays below $n$ by 1. The quotient of the cut and the program is $0.8889$ for $n = 3$, $0.8845$ for $n = 5$ and $0.9018$ for $n = 7$. For larger odd $n$ it is at least $\frac{n-1}{n} \ge \frac89$, so $n = 5$ is the worst cycle.
 
 ## The constant is best possible for this program
 
-The cycle with five vertices has the quotient $0.8845$, near to $\alpha_{\mathrm{GW}} = 0.8786$ but above it. Is there a graph with a smaller quotient? Feige and Schechtman answered this question [@feigeschechtman2002]. We state their theorem without proof: for each $\varepsilon > 0$ there is a graph with
-$$ \operatorname{opt} < (\alpha_{\mathrm{GW}} + \varepsilon) \operatorname{sdp}(G) . $$ {#eq:sdpr-gap}
-Their graphs have many vertices that are spread over a sphere in many dimensions. Two of them are joined if their angle is close to $\theta^*$ or larger. So the left inequality in @eq:sdpr-sandwich cannot be improved. A proof of a better constant must use a stronger bound than $\operatorname{sdp}(G, w)$. This is a statement about one program, and it says nothing about other algorithms. Section 11.9 comes back to them.
+The cycle with five vertices has the quotient $0.8845$, near to $\alpha_{\mathrm{GW}} = 0.8786$ but above it. Is there a graph with a smaller quotient? Feige and Schechtman answered this question [@feigeschechtman2002]. We state their theorem without proof: for each $\varepsilon > 0$ there is a graph with $\operatorname{opt} < (\alpha_{\mathrm{GW}} + \varepsilon) \operatorname{sdp}(G)$. Their graphs have many vertices that are spread over a sphere in many dimensions. Two of them are joined if their angle is close to $\theta^*$ or larger. So the left inequality in @eq:sdpr-sandwich cannot be improved. A proof of a better constant must use a stronger bound than $\operatorname{sdp}(G, w)$. This says nothing about other algorithms, see Section 11.9.
 
 ::: check chk:sdpr-bound
 1. Find $\operatorname{sdp}(C_4)$ and an optimal solution of the dual.

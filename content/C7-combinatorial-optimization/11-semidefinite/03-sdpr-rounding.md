@@ -2,15 +2,15 @@
 title: A random plane
 ---
 
-Two unit vectors in the plane have an angle of 60 degrees. We draw a line through the center in a random direction. When does it separate the two tips? Exactly when it passes through the angle between them. Turn the line through a half circle, 180 degrees. It passes through the angle for 60 of the 180 degrees, so the probability is $\frac{60}{180} = \frac13$.
+Two unit vectors in the plane have an angle of 60 degrees. We draw a line through the center in a random direction. When does it separate the two tips? Exactly when it passes through the angle between them. If we turn the line through 180 degrees, this happens for 60 of them, so the probability is $\frac{60}{180} = \frac13$.
 
-In more dimensions a plane through the center plays the part of the line. Such a set $\{ z : g \cdot z = 0 \}$ with a vector $g \neq 0$ is called a hyperplane. To choose it at random, choose $g$ at random, and give $i$ the sign of $g \cdot v_i$, where 0 counts as plus. This is called **random hyperplane rounding**. We need vectors $g$ that prefer no direction.
+In more dimensions a plane through the center plays the part of the line, the set $\{ z : g \cdot z = 0 \}$ with a vector $g \neq 0$. It is called a hyperplane. Choose $g$ at random, and give $i$ the sign of $g \cdot v_i$, where 0 counts as plus. This is called **random hyperplane rounding**. We need vectors $g$ that prefer no direction.
 
 ## A vector without a preferred direction
 
 Fill $g = (g_1, \dots, g_r)$ with independent standard normal numbers. For two of them the joint density is
 $$ \frac{1}{\sqrt{2\pi}} e^{-a^2/2} \cdot \frac{1}{\sqrt{2\pi}} e^{-b^2/2} = \frac{1}{2\pi} e^{-(a^2 + b^2)/2} . $$ {#eq:sdpr-density}
-It depends only on the distance from the origin. So a rotation of the plane does not change it. This is the whole reason why we take normal numbers. Numbers that are uniform on $[-1, 1]$ would prefer the corners of a square.
+It depends only on the distance from the origin. So a rotation of the plane does not change it. Numbers that are uniform on $[-1, 1]$ would prefer the corners of a square.
 
 ::: figure fig:sdpr-plane {fig=c7-sdpr-plane width=0.9}
 (a) A random plane and its normal vector $g$ separate $u$ from $v$. (b) The view in the plane of $u$ and $v$. The projection of $g$ has a direction $\varphi$ that is uniform on the circle. If it is in one of the two dark arcs of length $\theta$, then $g \cdot u$ and $g \cdot v$ have different signs.
@@ -25,9 +25,7 @@ Let $u, v \in \mathbb{R}^r$ be unit vectors with the angle $\theta \in [0, \pi]$
 
 Let $r \ge 2$. A rotation can turn a pair $(a, b)$ into $(\sqrt{a^2 + b^2}, 0)$. So rotations of the coordinates $1, k$ for $k = 2, \dots, r$ make $u = (1, 0, \dots, 0)$. Then rotations of the coordinates $2, k$ for $k = 3, \dots, r$ do not move $u$, and they make $v = (\cos\theta, \pm\sin\theta, 0, \dots, 0)$. If the sign is minus, replace $g_2$ by $-g_2$ and the second entry of $v$ by its negative. This changes no inner product, and $-g_2$ is standard normal too.
 
-*Two dimensions.* Now $g \cdot u = g_1$ and $g \cdot v = g_1 \cos\theta + g_2 \sin\theta$. In polar coordinates $(g_1, g_2) = R \, (\cos\varphi, \sin\varphi)$ with $R > 0$, and the angle $\varphi$ is uniform on $(0, 2\pi)$ (@ex:jd-polar-normal). Hence
-$$ g \cdot u = R \cos \varphi , \qquad g \cdot v = R \cos(\varphi - \theta) . $$
-Each of them is 0 for only two angles $\varphi$, which have the probability 0. The first number is positive on the half circle around the direction 0, the second one on the half circle around the direction $\theta$. The two half circles differ in two arcs of length $\theta$, see @fig:sdpr-plane. So the signs differ with the probability $\frac{2\theta}{2\pi} = \frac\theta\pi$. This also holds for $\theta = 0$ and for $\theta = \pi$. If $r = 1$, then $u$ and $v$ are $1$ or $-1$. The two signs are always equal for $\theta = 0$ and always different for $\theta = \pi$, unless $g = 0$.
+*Two dimensions.* Now $g \cdot u = g_1$ and $g \cdot v = g_1 \cos\theta + g_2 \sin\theta$. In polar coordinates $(g_1, g_2) = R \, (\cos\varphi, \sin\varphi)$ with $R > 0$, and the angle $\varphi$ is uniform on $(0, 2\pi)$ (@ex:jd-polar-normal). Hence $g \cdot u = R \cos \varphi$ and $g \cdot v = R \cos(\varphi - \theta)$. Each of them is 0 for only two angles $\varphi$, which have the probability 0. The first number is positive on the half circle around the direction 0, the second one on the half circle around the direction $\theta$. The two half circles differ in two arcs of length $\theta$, see @fig:sdpr-plane. So the signs differ with the probability $\frac{2\theta}{2\pi} = \frac\theta\pi$. This also holds for $\theta = 0$ and for $\theta = \pi$. If $r = 1$, then $u$ and $v$ are $1$ or $-1$. The two signs are always equal for $\theta = 0$ and always different for $\theta = \pi$, unless $g = 0$.
 :::
 
 ## The algorithm
@@ -56,7 +54,7 @@ for range planes {
 ```
 
 For each edge we now have two numbers. The program counts $\frac12 (1 - \cos\theta)$ for an edge with the angle $\theta$, and the random plane separates it with the probability $\frac\theta\pi$. How much can we lose on one edge? The worst quotient has a name:
-$$ \alpha_{\mathrm{GW}} = \min_{0 < \theta \le \pi} \frac{\theta / \pi}{(1 - \cos\theta)/2} = \min_{0 < \theta \le \pi} \frac{2}{\pi} \cdot \frac{\theta}{1 - \cos\theta} > 0.87856 . $$ {#eq:sdpr-alpha}
+$$ \alpha_{\mathrm{GW}} = \min_{0 < \theta \le \pi} \frac{\theta / \pi}{(1 - \cos\theta)/2} > 0.87856 . $$ {#eq:sdpr-alpha}
 The minimum exists, because the quotient is continuous and goes to infinity for $\theta \to 0$. @prop:sdpr-constant computes it.
 
 ::: theorem thm:sdpr-goemans-williamson (Goemans and Williamson) {lean="none: Mathlib has no approximation algorithms; the parts are @lem:sdpr-angle and @prop:sdpr-constant"}
@@ -66,12 +64,12 @@ For an optimal solution of the program, this is at least $\alpha_{\mathrm{GW}} \
 :::
 
 ::: proof
-The weight of the cut is the sum of $w_{ij}$ over the separated edges. By @lem:sdpr-angle the edge $ij$ is separated with the probability $\frac{\theta_{ij}}{\pi}$. The expected value of a sum is the sum of the expected values (@thm:linearity-expectation), which gives the equation. We do not need that the events for different edges are independent, and they are not.
+The weight of the cut is the sum of $w_{ij}$ over the separated edges. By @lem:sdpr-angle the edge $ij$ is separated with the probability $\frac{\theta_{ij}}{\pi}$. The expected value of a sum is the sum of the expected values (@thm:linearity-expectation), which gives the equation. The events for different edges need not be independent.
 
 By @eq:sdpr-alpha, $\frac{\theta}{\pi} \ge \alpha_{\mathrm{GW}} \frac{1 - \cos\theta}{2}$ for $0 < \theta \le \pi$. For $\theta = 0$ both sides are 0. Multiply by $w_{ij} \ge 0$ and add over all edges. The last sentence follows from $\operatorname{opt} \le \operatorname{sdp}(G, w)$.
 :::
 
-The theorem compares the cut with the value of the program, not only with the optimum. So the number 0.878 has two uses. The cut is good, and the bound is good as well: from $\operatorname{opt} \ge \mathbb{E}[w(\delta(U))]$ we get
+The theorem compares the cut with the value of the program, not only with the optimum. So the bound is good as well: from $\operatorname{opt} \ge \mathbb{E}[w(\delta(U))]$ we get
 $$ \alpha_{\mathrm{GW}} \operatorname{sdp}(G, w) \le \operatorname{opt} \le \operatorname{sdp}(G, w) . $$ {#eq:sdpr-sandwich}
 
 ::: example ex:sdpr-pentagon (The cycle with five vertices)
@@ -88,7 +86,7 @@ The theorem speaks about a mean. What does a single run promise? Let $W = \sum_{
 $$ \frac{W - m}{W - (1 - \varepsilon) m} = 1 - \frac{\varepsilon m}{W - (1 - \varepsilon) m} \le 1 - 0.43 \, \varepsilon . $$ {#eq:sdpr-runs}
 So 1000 independent runs with $\varepsilon = 0.01$ all fail with a probability of at most $0.9957^{1000} < 0.014$. In practice a few runs are enough. @exr:sdpr-derandomize shows how to replace the random plane by a computation.
 
-A normal number and a random plane with real coordinates are ideals. A machine has pseudorandom numbers with finitely many digits. A rounding error can put $i$ on the wrong side only if $g \cdot v_i$ is near 0. The density of $g \cdot v_i$ is below $0.4$, so $\lvert g \cdot v_i \rvert \le 10^{-10}$ has a probability below $10^{-10}$, and for 1000 vertices such an event has a probability below $10^{-7}$. We do not count this error in the theorems of this chapter.
+A random plane with real coordinates is an ideal. A machine has pseudorandom numbers with finitely many digits. A rounding error can put $i$ on the wrong side only if $g \cdot v_i$ is near 0, and $\lvert g \cdot v_i \rvert \le 10^{-10}$ has a probability below $10^{-10}$. We do not count this error in the theorems of this chapter.
 
 ::: check chk:sdpr-rounding
 1. Two vectors have the inner product 0. How much does the program count for an edge between them, and what is the probability that a random plane separates them?

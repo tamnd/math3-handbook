@@ -17,8 +17,8 @@ Let $G$ be a connected bipartite graph with weights $w > 0$ on all edges. Find t
 :::
 
 ::: exercise exr:sdpr-three-by-three {level=1}
-Which of these matrices are tables of inner products of unit vectors? If the answer is yes, give vectors in as few dimensions as possible.
-$$ \begin{bmatrix} 1 & -0.6 & -0.6 \\ -0.6 & 1 & -0.6 \\ -0.6 & -0.6 & 1 \end{bmatrix} , \qquad \begin{bmatrix} 1 & 0 & 0.8 \\ 0 & 1 & 0.6 \\ 0.8 & 0.6 & 1 \end{bmatrix} , \qquad \begin{bmatrix} 1 & 0.9 & 0.9 \\ 0.9 & 1 & 0.1 \\ 0.9 & 0.1 & 1 \end{bmatrix} $$
+Which of these two matrices are tables of inner products of unit vectors? If the answer is yes, give vectors in as few dimensions as possible.
+$$ \begin{bmatrix} 1 & 0 & 0.8 \\ 0 & 1 & 0.6 \\ 0.8 & 0.6 & 1 \end{bmatrix} , \qquad \begin{bmatrix} 1 & 0.9 & 0.9 \\ 0.9 & 1 & 0.1 \\ 0.9 & 0.1 & 1 \end{bmatrix} $$
 :::
 
 ::: exercise exr:sdpr-complete {level=2}
@@ -34,8 +34,7 @@ The arcs of a digraph have weights $w \ge 0$. We look for a set $U$ of vertices 
 :::
 
 ::: exercise exr:sdpr-triangles {level=2}
-Let $x_{ij} = v_i \cdot v_j$. Add to @eq:sdpr-cut-program for all three different vertices $i, j, k$ the *triangle inequalities*
-$$ x_{ij} + x_{jk} + x_{ik} \ge -1 , \qquad x_{ij} - x_{jk} - x_{ik} \ge -1 . $$
+Let $x_{ij} = v_i \cdot v_j$. Add to @eq:sdpr-cut-program for all three different vertices $i, j, k$ the *triangle inequalities* $x_{ij} + x_{jk} + x_{ik} \ge -1$ and $x_{ij} - x_{jk} - x_{ik} \ge -1$.
 
 1. Show that signs satisfy them, so the program is still a relaxation.
 2. Show that for the cycle with five vertices the value is now 4.
@@ -76,11 +75,10 @@ All clauses of a formula have exactly two literals, and the weights $w \ge 0$ ha
 
 1. Which expected weight does a fair coin give? Describe an algorithm without a coin that always reaches it.
 2. Give a formula for which no truth values do better.
-3. The coin has the ratio $\frac34$, and @thm:sdpr-max-2sat has $0.878$. For which formulas is the coin's guarantee larger, if the program has the value $Z$?
 :::
 
 ::: exercise exr:sdpr-derandomize {level=3 source=mahajanramesh1999}
-This exercise replaces the random plane by a computation. Let $w \ge 0$ with $W > 0$, let $v_1, \dots, v_n \in \mathbb{R}^r$ be an optimal solution of @eq:sdpr-cut-program, and let $0 < \delta < 1$ be fixed. Count operations with real numbers. Let $k = \lceil 18 / \delta^2 \rceil$, and let $p$ be the smallest odd prime number with $p \ge kr$.
+We replace the random plane by a computation. Let $w \ge 0$ with $W > 0$, let $v_1, \dots, v_n \in \mathbb{R}^r$ be an optimal solution of @eq:sdpr-cut-program, and let $0 < \delta < 1$ be fixed. Count operations with real numbers. Let $k = \lceil 18 / \delta^2 \rceil$, and let $p$ be the smallest odd prime number with $p \ge kr$.
 
 1. For $a, b, c, d \in \{0, \dots, p-1\}$ put $h(x) = a + bx + cx^2 + dx^3$ modulo $p$ and $\sigma(x) = \kappa \, \bigl( h(x) - \frac{p-1}{2} \bigr)$ with $\kappa = \sqrt{12 / (p^2 - 1)}$. If $a, b, c, d$ are random, show that $\sigma(x)$ for four different $x \in \{0, \dots, p-1\}$ are independent, and that $\mathbb{E}[\sigma] = 0$, $\mathbb{E}[\sigma^2] = 1$, $\mathbb{E}[\sigma^4] \le 3$.
 2. Write $kr$ different values $\sigma(x)$ into a $k \times r$ matrix $S$, and let $u_i = \frac{1}{\sqrt k} S v_i \in \mathbb{R}^k$. Show $\mathbb{E} \bigl[ (u_i \cdot u_j - v_i \cdot v_j)^2 \bigr] \le \frac2k$, also for $i = j$.
@@ -90,11 +88,11 @@ This exercise replaces the random plane by a computation. Let $w \ge 0$ with $W 
 :::
 
 ::: exercise exr:sdpr-clusters {level=3 source=charikarguruswamiwirth2005}
-Photos of people are given. For each two photos $i$ and $j$ there are numbers $p_{ij} \ge 0$ for "the same person" and $m_{ij} \ge 0$ for "different people". We put the photos into groups, as many groups as we like. We gain $p_{ij}$ if $i$ and $j$ are in one group, and $m_{ij}$ if they are not.
+For each two photos $i$ and $j$ of a collection there are numbers $p_{ij} \ge 0$ for "the same person" and $m_{ij} \ge 0$ for "different people". We put the photos into any number of groups. We gain $p_{ij}$ if $i$ and $j$ are in one group, and $m_{ij}$ if they are not.
 
 1. Show that this program is a relaxation: maximize $\sum_{i < j} \bigl( p_{ij} \, v_i \cdot v_j + m_{ij} (1 - v_i \cdot v_j) \bigr)$ for unit vectors with $v_i \cdot v_j \ge 0$.
 2. Round with two independent random planes, which make at most four groups. With which probability are $i$ and $j$ in one group?
-3. Show that the expected gain is at least $\frac34$ of the value of the program. With $s = \theta / \pi$ you need two inequalities on $[0, \frac12]$. One function is convex, the other one is concave.
+3. Show that the expected gain is at least $\frac34$ of the value of the program. With $s = \theta / \pi$ you need two inequalities on $[0, \frac12]$, one for a convex function and one for a concave one.
 :::
 
 ::: exercise exr:sdpr-clebsch {level=3}
@@ -106,7 +104,7 @@ The vertices of the graph of Clebsch with degree 5 are the 16 words of four bits
 :::
 
 ::: exercise exr:sdpr-two-over-pi {level=4 source=alonnaor2006}
-This exercise shows that the ratio $\frac2\pi$ of @thm:sdpr-nesterov is best possible for random hyperplane rounding. Let $d \ge 2$ and $N = 2^d$. Let $v_1, \dots, v_N$ be the $N$ vectors with the entries $\pm \frac{1}{\sqrt d}$ in $\mathbb{R}^d$, and let $A$ be the $N \times N$ matrix with $a_{ij} = \frac{1}{N^2} \, v_i \cdot v_j$.
+We show that the ratio $\frac2\pi$ of @thm:sdpr-nesterov is best possible for random hyperplane rounding. Let $d \ge 2$ and $N = 2^d$. Let $v_1, \dots, v_N$ be the $N$ vectors with the entries $\pm \frac{1}{\sqrt d}$ in $\mathbb{R}^d$, and let $A$ be the $N \times N$ matrix with $a_{ij} = \frac{1}{N^2} \, v_i \cdot v_j$.
 
 1. Show $A \succeq 0$ and $\sum_i v_i v_i^{\mathsf T} = \frac Nd I$.
 2. For unit vectors $u_1, \dots, u_N$ put $M = \frac1N \sum_i u_i v_i^{\mathsf T}$. Show that $\sum_{i,j} a_{ij} \, u_i \cdot u_j = \sum_{k,l} M_{kl}^2$. Then write this number as $\frac1N \sum_i u_i \cdot M v_i$, and show that it is at most $\frac1d$. Conclude that $u_i = v_i$ is an optimal solution.
@@ -126,7 +124,7 @@ Let $v_1, \dots, v_n$ be vectors in the Euclidean space $\mathbb{R}^d$. Prove in
 
 ## Talk about it
 
-- *Teach it.* Draw five arrows with angles of 144 degrees on paper, and let a friend put a ruler through the center in any direction. Count the separated neighbors together. Why is it always four?
-- A company says that its cut is "97 percent optimal". Which two numbers would you ask for, and how can you check them without its program?
-- The random plane does not know the graph. Where did the information about the graph go?
-- Project: Ask ten friends which two of them should not sit at one table, with weights from 1 to 5. Find a good split with the program of this chapter and a bound that proves how good it is.
+- *Teach it.* Draw five arrows with angles of 144 degrees, and let a friend put a ruler through the center in any direction. Why does it always separate four pairs of neighbors?
+- A company says that its cut has 97 percent of the optimum. Which two numbers would you ask for, and how can you check them?
+- The random plane does not know the graph. Where is the information about the graph?
+- Project: Ask ten friends who should not sit at one table with whom, with weights from 1 to 5. Find a good split and a bound with the program of this chapter.

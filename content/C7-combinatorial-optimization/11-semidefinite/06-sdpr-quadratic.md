@@ -12,7 +12,7 @@ With unit vectors in the place of signs the value is
 $$ \sum_{i,j} a_{ij} \, v_i \cdot v_j = 16 + 4 v_1 \cdot v_2 + 4 v_1 \cdot v_3 - 8 v_2 \cdot v_3 = 25 - \lVert 2 v_2 + 2 v_3 - v_1 \rVert^2 . $$
 So it is at most 25. It is equal to 25 for $v_1 = 2(v_2 + v_3)$, that is for $v_2 \cdot v_3 = -\frac78$ and $v_1 \cdot v_2 = v_1 \cdot v_3 = \frac14$, and such vectors exist in the plane.
 
-The largest cut is a case of this problem. By @eq:sdpr-laplacian it is the form with $A = \frac14 L$, and for $w \ge 0$ this matrix is positive semidefinite. In general a positive semidefinite $A$ can have entries $a_{ij} > 0$ and entries $a_{ij} < 0$ outside the diagonal. Then the proof of Section 11.3 breaks down: it compared the two sides edge by edge, and this needs the same sign everywhere. We need an argument for the whole matrix at once.
+The largest cut is a case of this problem. By @eq:sdpr-laplacian it is the form with $A = \frac14 L$, and for $w \ge 0$ this matrix is positive semidefinite. In general a positive semidefinite $A$ can have entries $a_{ij} > 0$ and entries $a_{ij} < 0$ outside the diagonal. Then the proof of Section 11.3 breaks down: it compared the two sides edge by edge, and this needs the same sign everywhere.
 
 ## Products of signs
 
@@ -32,7 +32,7 @@ $$ a_{ij} b_{ij} = \sum_{k} u_i(k) u_j(k) \cdot \sum_{l} v_i(l) v_j(l) = \sum_{k
 This is the inner product of two long vectors: the vector of $i$ has the entries $u_i(k) v_i(l)$ for all pairs $(k, l)$. So the matrix is a table of inner products, and @prop:sdpr-gram gives the claim.
 :::
 
-Note that this is not the matrix product. The product $AB$ of two positive semidefinite matrices does not even have to be symmetric.
+This is not the matrix product: $AB$ does not even have to be symmetric.
 
 ::: theorem thm:sdpr-nesterov (Nesterov) {lean="none: Mathlib has no approximation algorithms"}
 Let $A$ be a positive semidefinite $n \times n$ matrix, and let $v_1, \dots, v_n$ be unit vectors with the value $Z = \sum_{i,j} a_{ij} \, v_i \cdot v_j$. Then the signs $x$ of random hyperplane rounding have
@@ -52,12 +52,11 @@ We also need $t = \pm 1$. For $0 < t < 1$ a partial sum $\sum_{k \le K} c_k t^{2
 *The end.* Two positive semidefinite matrices have $\langle A, Y \rangle \ge 0$, as in part 1 of @thm:ipm-sdp-duality. This says $\sum_{i,j} a_{ij} \arcsin(v_i \cdot v_j) \ge Z$. The last sentence holds because signs are unit vectors in one dimension, so $Z$ is at least the largest value over signs.
 :::
 
-The number is $\frac2\pi = 0.6366\ldots$, less than $\alpha_{\mathrm{GW}}$. This is the price for matrices with entries of both signs. In the example the theorem promises $15.9$ and the mean was $22.7$. @exr:sdpr-two-over-pi shows with a guided proof that $\frac2\pi$ is best possible for this rounding: there are matrices and optimal vectors for which the random plane does not get more.
+The number is $\frac2\pi = 0.6366\ldots$, less than $\alpha_{\mathrm{GW}}$. This is the price for matrices with entries of both signs. In the example the theorem promises $15.9$ and the mean was $22.7$. @exr:sdpr-two-over-pi shows with a guided proof that $\frac2\pi$ is best possible for this rounding.
 
-The condition $A \succeq 0$ is needed. The pitfall with the negative weights in Section 11.3 is a form that is not semidefinite, and there no ratio holds. If $A$ has a negative eigenvalue, one can add a multiple of $I$. For signs this adds a constant, but a ratio does not survive the addition of a constant.
+The condition $A \succeq 0$ is needed. The pitfall with the negative weights in Section 11.3 is a form that is not semidefinite, and there no ratio holds.
 
 ::: check chk:sdpr-quadratic
 1. Let $A$ be the matrix with all entries 1. Find the largest value over signs and over vectors. What does random hyperplane rounding give for optimal vectors?
 2. The first two terms of the series are $t + \frac{t^3}{6}$. Compute them for $t = \frac14$, and compare with $\arcsin\frac14 = 0.25268\ldots$
-3. Two matrices $A, B \succeq 0$ have the property that $a_{ij} b_{ij} = 0$ for all $i \neq j$. What does @lem:sdpr-schur say, and why is it easy to see here?
 :::

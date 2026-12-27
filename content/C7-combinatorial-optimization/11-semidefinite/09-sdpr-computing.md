@@ -2,11 +2,11 @@
 title: Computing, and what is known
 ---
 
-A program with 1000 vertices has a matrix with half a million different entries. @thm:sdpr-low-rank says that vectors in 44 dimensions are enough, which are 44000 numbers. So we compute with the vectors themselves.
+The matrix of a graph with 1000 vertices has half a million different entries. By @thm:sdpr-low-rank vectors in 44 dimensions are enough, which are 44000 numbers. So we compute with the vectors.
 
 ## One vector at a time
 
-Hold all vectors but $v_i$ fixed. The value of the program depends on $v_i$ only through the term $-\frac12 v_i \cdot s_i$ with $s_i = \sum_j w_{ij} v_j$. The best unit vector is known at once: it points against $s_i$. By the inequality of Cauchy and Schwarz, $-v_i \cdot s_i \le \lVert s_i \rVert$, with equality for $v_i = -s_i / \lVert s_i \rVert$. We do this for one vertex after the other. This is what a guest at the round table would do: turn away from the sum of the people that he dislikes.
+Hold all vectors but $v_i$ fixed. The value depends on $v_i$ only through the term $-\frac12 v_i \cdot s_i$ with $s_i = \sum_j w_{ij} v_j$. By the inequality of Cauchy and Schwarz the best unit vector points against $s_i$: we have $-v_i \cdot s_i \le \lVert s_i \rVert$, with equality for $v_i = -s_i / \lVert s_i \rVert$. We do this for one vertex after the other.
 
 ::: algorithm alg:sdpr-low-rank (Row steps, certificate and rounding)
 **Input.** A graph with whole weights $w \ge 0$, a dimension $r$, a number $\tau > 0$, a number $N$ of planes, and a whole number $q \ge 1$.
@@ -37,13 +37,13 @@ for i := range v {
 }
 ```
 
-What is certain here, and what is a hope?
+What is certain here?
 
 - *Certain:* a row step never lowers the value. It adds $\frac12 (\lVert s_i \rVert + v_i \cdot s_i) \ge 0$. The value is at most $W$, so there are at most $1 + \frac W\tau$ rounds.
-- *Certain:* the returned number is an upper bound for each cut. The numbers $y_i$ passed an exact test, so they are feasible for @eq:sdpr-cut-dual, no matter where they come from. All pivots of a symmetric matrix are positive exactly if it is positive definite (@thm:positive-definite-tests). The loop ends, because for large $y$ the matrix is positive definite.
+- *Certain:* the returned number is an upper bound for each cut. The numbers $y_i$ passed an exact test, so they are feasible for @eq:sdpr-cut-dual. All pivots of a symmetric matrix are positive exactly if it is positive definite (@thm:positive-definite-tests). The loop ends, because for large $y$ the matrix is positive definite.
 - *A hope:* the vectors are nearly optimal. In general this is not proved here. If the value and the bound are close, the bound itself proves it for this run.
 
-The hope can fail for bad starts. Put 12 vectors for the cycle $C_{12}$ in the plane, and turn by 150 degrees in each step. The two neighbors of a vector have the sum $-\sqrt3 \, v_i$, so no row step changes anything. The value is $12 \cdot \frac12 (1 - \cos 150^\circ) = 11.196\ldots$, but the best value is 12. Random starts in more dimensions avoid this in practice. The idea to compute with a low-rank factor is from Burer and Monteiro [@burermonteiro2003]. For $\frac{r(r+1)}{2} > n$, Boumal, Voroninski and Bandeira prove that for almost all cost matrices each point that passes the first and second derivative tests is optimal [@boumal2020]. Our program takes the smallest such $r$.
+The hope can fail for bad starts. Put 12 vectors for the cycle $C_{12}$ in the plane, and turn by 150 degrees in each step. The two neighbors of a vector have the sum $-\sqrt3 \, v_i$, so no row step changes anything. The value is $12 \cdot \frac12 (1 - \cos 150^\circ) = 11.196\ldots$, but the best value is 12. The idea to compute with a low-rank factor is from Burer and Monteiro [@burermonteiro2003]. For $\frac{r(r+1)}{2} > n$, Boumal, Voroninski and Bandeira prove that for almost all cost matrices each point that passes the first and second derivative tests is optimal [@boumal2020]. Our program takes the smallest such $r$.
 
 ## The eight towns
 
@@ -67,24 +67,17 @@ For a larger test we took a random graph with 100 vertices of degree 3. It has 1
 The cuts of 1000 random planes for one graph with 100 vertices of degree 3. The bar at the number $c$ shows how many planes cut exactly $c$ edges. The dotted line at 126.2 is the promise of the theorem for the mean, $\alpha_{\mathrm{GW}} \cdot 143.69$. The solid line at 132.4 is the mean of the 1000 cuts, and the dashed line at 143.7 is the bound from the certificate.
 :::
 
-The best plane cuts 137 edges. So the largest cut has between 137 and 143 edges, and our cut has at least 95 percent of the optimum. The theorem promised less than 88 percent. Such a distance between the promise and the result is usual, and the certificate shows it for each single run.
+The best plane cuts 137 edges. So the largest cut has between 137 and 143 edges, and our cut has at least 95 percent of the optimum. The theorem promised less than 88 percent.
 
 ## Can a better algorithm exist?
 
 Two theorems limit all polynomial algorithms and not only this program. We state them without proof.
 
-*Under a conjecture, no.* Khot, Kindler, Mossel and O'Donnell proved: if the unique games conjecture is true, then for each $\varepsilon > 0$ it is NP-hard to find a cut with a weight of at least $(\alpha_{\mathrm{GW}} + \varepsilon) \operatorname{opt}$ [@khotkindlermosselodonnell2007]. The conjecture is from Khot [@khot2002]. It says that a certain problem about equations with two unknowns is NP-hard, even if nearly all equations can be satisfied together. If it is true, the number from the line that touches a cosine is the exact limit for a problem about graphs.
+*Under a conjecture, no.* Khot, Kindler, Mossel and O'Donnell proved: if the unique games conjecture is true, then for each $\varepsilon > 0$ it is NP-hard to find a cut with a weight of at least $(\alpha_{\mathrm{GW}} + \varepsilon) \operatorname{opt}$ [@khotkindlermosselodonnell2007]. The conjecture is from Khot [@khot2002]. It says that a certain problem about equations with two unknowns is NP-hard, even if nearly all equations can be satisfied together.
 
 *Without a conjecture, there is a weaker limit.* Håstad proved: if P $\neq$ NP, then for each $\varepsilon > 0$ no polynomial algorithm always finds a cut with a weight of at least $(\frac{16}{17} + \varepsilon) \operatorname{opt}$ [@hastad2001]. The number $\frac{16}{17} = 0.941\ldots$ comes from his theorem on equations with three unknowns together with a small graph that translates such an equation into a cut. This graph is from Trevisan, Sorkin, Sudan and Williamson [@trevisanetal2000].
 
-| Problem | Ratio in this chapter | Limit | Hypothesis |
-| --- | --- | --- | --- |
-| Largest cut, $w \ge 0$ | $\alpha_{\mathrm{GW}} = 0.8785\ldots$ | $\alpha_{\mathrm{GW}} + \varepsilon$ [@khotkindlermosselodonnell2007] | unique games conjecture |
-| Largest cut, $w \ge 0$ | $\alpha_{\mathrm{GW}}$ | $\frac{16}{17} + \varepsilon$ [@hastad2001] | P $\neq$ NP |
-| Quadratic form, $A \succeq 0$ | $\frac2\pi = 0.6366\ldots$ | no better for this rounding (@exr:sdpr-two-over-pi) | none |
-| Clauses with at most two literals | $\alpha_{\mathrm{GW}}$ | not the best ratio: $0.940$ is known [@lewinlivnatzwick2002] | none |
-
-The refereed literature leaves the space between $0.8785\ldots$ and $\frac{16}{17}$ open. The notes name texts of 2026 that claim more.
+The refereed literature leaves the space between $0.8785\ldots$ and $\frac{16}{17}$ open. The notes name texts of 2026 that claim more. For the clauses with at most two literals the ratio of this chapter is not the best one: $0.940$ is known [@lewinlivnatzwick2002].
 
 ::: check chk:sdpr-computing
 1. A run ends with vectors of the value 31.2 and with a certificate of 34.9 for a graph with weights 1. What do you know about the largest cut and about the vectors?

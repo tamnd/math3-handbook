@@ -4,7 +4,7 @@ title: Numbers become vectors
 
 ## Tables of inner products
 
-Three unit vectors have the inner products $v_1 \cdot v_2 = v_1 \cdot v_3 = v_2 \cdot v_3 = -\frac12$. Do such vectors exist? Yes, in the plane, with angles of 120 degrees. And with $-\frac35$ in the place of $-\frac12$? Suppose that they exist. The sum $s = v_1 + v_2 + v_3$ has the squared length $s \cdot s = 3 - 6 \cdot \frac35 < 0$, which is impossible. So a table of numbers must pass a test before it is a table of inner products. The test is that no such "squared length" is negative.
+Three unit vectors have the inner products $v_1 \cdot v_2 = v_1 \cdot v_3 = v_2 \cdot v_3 = -\frac12$. Do such vectors exist? Yes, in the plane, with angles of 120 degrees. And with $-\frac35$ in the place of $-\frac12$? Suppose that they exist. The sum $s = v_1 + v_2 + v_3$ has the squared length $s \cdot s = 3 - 6 \cdot \frac35 < 0$, which is impossible. So a table of inner products must pass a test: no such "squared length" is negative.
 
 ::: proposition prop:sdpr-gram (Tables of inner products) {lean="none: Mathlib has Matrix.posSemidef_gram for part 1 in one direction; @exr:sdpr-lean-gram states it"}
 Let $X$ be a real symmetric $n \times n$ matrix.
@@ -19,7 +19,7 @@ Let $x_{ij} = v_i \cdot v_j$, and let $V$ be the $d \times n$ matrix with the co
 Conversely, let $X$ be positive semidefinite with the rank $r$. By the spectral theorem (@thm:spectral-real) there are orthonormal eigenvectors $q_1, \dots, q_n$ with $X = \sum_k \lambda_k q_k q_k^{\mathsf T}$. The eigenvalues are at least 0, and exactly $r$ of them are positive, say the first $r$. Let $v_i \in \mathbb{R}^r$ have the entries $\sqrt{\lambda_k} \, q_k(i)$ for $k = 1, \dots, r$. Then $v_i \cdot v_j = \sum_{k \le r} \lambda_k q_k(i) q_k(j) = x_{ij}$. So $r$ dimensions are enough, and by the first part fewer are not.
 :::
 
-For a positive definite matrix there is a faster way than eigenvectors: the columns of the factor $R$ in the [[cholesky-factorization]] $X = R^{\mathsf T} R$ are such vectors (@thm:cholesky). The vectors are not unique. If we turn all of them together, no inner product changes, so the picture has no direction of its own. Section 11.3 uses this.
+For a positive definite matrix there is a faster way than eigenvectors: the columns of the factor $R$ in the [[cholesky-factorization]] $X = R^{\mathsf T} R$ are such vectors (@thm:cholesky). If we turn all vectors together, no inner product changes.
 
 ::: definition def:sdpr-vector-program (Vector program) {lean="none: Mathlib has no optimization problems over tuples of vectors"}
 A **vector program** asks for vectors $v_1, \dots, v_n \in \mathbb{R}^n$ that make a linear function of their inner products largest or smallest, subject to linear equations and inequalities between their inner products:
@@ -27,7 +27,7 @@ $$ \max \sum_{i,j} c_{ij} \, v_i \cdot v_j \quad \text{subject to} \quad \sum_{i
 where some of the signs $\le$ can be $=$.
 :::
 
-By @prop:sdpr-gram the inner products $x_{ij} = v_i \cdot v_j$ run through all positive semidefinite matrices. The dimension $n$ is enough, because the rank of $X$ is at most $n$. So a vector program is a semidefinite program for the matrix $X$. An inequality needs one more number $s_k \ge 0$ that fills the gap to $b_k$, and we put these numbers on the diagonal of a larger matrix. The vectors are the picture, and the matrix is what a solver computes. A program with products of three vectors, or with the length $\lVert v_i \rVert$ without the square, is not a vector program.
+By @prop:sdpr-gram the inner products $x_{ij} = v_i \cdot v_j$ run through all positive semidefinite matrices. The dimension $n$ is enough, because the rank of $X$ is at most $n$. So a vector program is a semidefinite program for the matrix $X$. An inequality needs one more number $s_k \ge 0$ that fills the gap to $b_k$, and we put these numbers on the diagonal of a larger matrix.
 
 ## The program for the largest cut
 
@@ -45,7 +45,7 @@ For $n = 3$ the matrix $X$ has only three free numbers, $x_{12}$, $x_{13}$ and $
 The body of the positive semidefinite $3 \times 3$ matrices with ones on the diagonal, in the coordinates $x_{12}$, $x_{13}$, $x_{23}$. The four marked points are the matrices of the splits of three vertices, for example $(1, 1, 1)$ if all three are together. They are corners of the body, and the six segments between them lie on its surface. The curved part of the surface has infinitely many further corners.
 :::
 
-A linear function on this body has its largest value on the surface. If we are lucky, a cut has the largest value. If not, it is only reached at a point on the curved part, and the bound is larger than each cut.
+A linear function on this body has its largest value on the surface. If only points on the curved part reach it, the bound is larger than each cut.
 
 ::: example ex:sdpr-triangle (The triangle)
 Three vertices, all weights 1. For all unit vectors, $0 \le \lVert v_1 + v_2 + v_3 \rVert^2 = 3 + 2 (v_1 \cdot v_2 + v_1 \cdot v_3 + v_2 \cdot v_3)$. So the sum of the three inner products is at least $-\frac32$, and the value of the program is at most $\frac12 (3 + \frac32) = \frac94$. Vectors with angles of 120 degrees reach it. The largest cut has 2 edges, so the quotient is $\frac89$.
@@ -74,7 +74,7 @@ because each inner sum is the quadratic form of $M$ at one vector.
 *Part 3.* The left side of @eq:sdpr-weak is 0 now. So for each $k$ the vector $(v_1(k), \dots, v_n(k))$ has the value 0 in the quadratic form of $M \succeq 0$, and hence $M$ sends it to 0. The row $i$ of these equations says $(y_i - \frac14 d_i) v_i + \frac14 s_i = 0$. The number $y_i - \frac14 d_i$ is a diagonal entry of $M$, so it is at least 0. Taking lengths gives $y_i - \frac14 d_i = \frac14 \lVert s_i \rVert$.
 :::
 
-Part 3 has a picture. In an optimal solution each vector points exactly against the sum of its neighbors, and $y_i$ measures how hard the neighbors push. Section 11.9 builds a solver and a certificate from this.
+Part 3 has a picture. In an optimal solution each vector points exactly against the sum of its neighbors. Section 11.9 builds a solver and a certificate from this.
 
 For the triangle, $d_i = 2$, and $s_i = v_j + v_k = -v_i$ has the length 1. So $y_i = \frac34$ for all three vertices, with the sum $\frac94$.
 
