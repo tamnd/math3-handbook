@@ -12,7 +12,7 @@ REGIONS = [
 ]
 assert [len(lines) for _, lines in REGIONS] == [3, 3, 1]
 
-HI = 2.5
+HI = 2.35
 ALT = ("Three frames, one inside the other. The inner frame at the bottom has the title: proved in PA. In it stand the finite theorem of Ramsey, "
        "the end of each single Goodstein sequence, and the victory over each single hydra. The middle frame has the title: proved "
        "in ATR0, not in PA. In it stand: all Goodstein sequences end, Hercules always wins, and the Paris-Harrington principle. The "

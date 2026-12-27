@@ -19,12 +19,12 @@ while True:
         break
 assert [G.value(3, a) for a in WALK] == [27, 27, 27, 27, 27, 26] and WALK[-1] == G.code(3, 26)
 
-HI = 1.75
+HI = 1.62
 ALT = ("Two rows of boxes. In the upper row a box at the left end has the number 4 in base 2, and a box at the right end has "
-       "the number 26 in base 3. An arrow joins them with the words: 3 for 2, then minus 1. In the lower row six boxes have the "
+       "the number 26 in base 3. An arrow joins them with the words: put 3 for 2, then subtract 1. In the lower row six boxes have the "
        "codes omega to the omega, omega cubed, omega squared times 3, omega squared times 2 + omega times 3, omega squared times 2 + omega "
        "times 2 + 3, and omega squared times 2 + omega times 2 + 2. Below the first five codes stands 27, below the last one "
-       "stands 26. Four arrows are marked limit, and the last one is marked minus 1.")
+       "stands 26. Four arrows are marked limit, and the last one is marked with 1 subtracted.")
 
 
 @figure("f13-indp-cichon", size=(FULL, HI), alt=ALT)

@@ -28,8 +28,8 @@ def hydra_step(c):
     W, H = (FULL - 0.12) * 2.54, (HI - 0.12) * 2.54
     c.view(0, W, 0, H)
     dx, dy, y0 = 0.95, 1.0, 0.75
-    P = T.draw(c, BEFORE, 0.7, y0, dx, dy)
-    Q = T.draw(c, AFTER, 7.4, y0, dx, dy)
+    P = T.draw(c, BEFORE, 1.5, y0, dx, dy)
+    Q = T.draw(c, AFTER, 8.0, y0, dx, dy)
     x, y = P[(0, 0, 1)]
     for s in (-1, 1):
         c.segment((x - 0.17, y - 0.17 * s), (x + 0.17, y + 0.17 * s), color="accent", width=1.4)
@@ -45,5 +45,5 @@ def hydra_step(c):
         c.point(a, color="accent")
         c.point(b, color="accent")
     c.text(((Q[(0, 1, 0)][0] + Q[(0, 2, 0)][0]) / 2, Q[(0, 1, 0)][1] + 0.35), "two new copies", size="footnotesize", color="accent")
-    c.arrow((4.5, 2.2), (6.5, 2.2), width=0.9)
-    c.text((5.5, 2.5), "cut at stage 2", size="footnotesize")
+    c.arrow((5.2, 2.2), (7.2, 2.2), width=0.9)
+    c.text((6.2, 2.5), "cut at stage 2", size="footnotesize")

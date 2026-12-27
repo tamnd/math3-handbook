@@ -38,7 +38,9 @@ def hereditary(c):
     for x, dx, lab in ((0.25, 1.0, lambda a: str(G.value(2, a))), (6.15, 1.33, T.tex)):
         P = T.draw(c, A, x, 0.75, dx, dy)
         for p, (u, v) in P.items():
-            if p:
+            if p == (0,):
+                c.label((u - 0.06, v - 0.24), lab(at(A, p)), pos="left", size="footnotesize", gap=0)
+            elif p:
                 c.label((u + 0.1, v + 0.02), lab(at(A, p)), pos="right", size="footnotesize", gap=0)
             else:
                 c.label((u, v - 0.4), lab(A), pos="center", size="small")

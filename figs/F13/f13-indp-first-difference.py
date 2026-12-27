@@ -26,7 +26,7 @@ def delta(a, b):
 DELTA = [delta(p, q) for p, q in zip(CODES, CODES[1:])]
 assert DELTA == [0, 1]
 
-HI = 1.9
+HI = 1.55
 ALT = ("A table with three rows for the bases 10, 11 and 23. Each row has the code and its coefficients at the exponents 2, 1 and "
        "0. Base 10 has the coefficients 2, 1, 1, base 11 has 2, 1, 0, and base 23 has 2, 0, 0. In the column of the exponent 0 the first two "
        "rows are framed together. In the column of the exponent 1 the last two rows are framed together. To the right stand the "
@@ -37,12 +37,12 @@ ALT = ("A table with three rows for the bases 10, 11 and 23. Each row has the co
 def first_difference(c):
     W, H = (FULL - 0.12) * 2.54, (HI - 0.12) * 2.54
     c.view(0, W, 0, H)
-    top, dy = H - 0.95, 1.05
+    top, dy = H - 0.95, 1.0
     ys = [top - dy * i for i in range(3)]
     col = {e: 5.6 + 1.1 * i for i, e in enumerate(EXPS)}
     for x, words in ((0.6, "base"), (2.9, "code")):
         c.text((x, H - 0.3), words, size="footnotesize", color="muted")
-    c.text((4.75, H - 0.3), "exponent", size="footnotesize", color="muted")
+    c.text((4.55, H - 0.3), "exponent", size="footnotesize", color="muted")
     for e in EXPS:
         c.label((col[e], H - 0.3), str(e), pos="center", size="footnotesize", color="muted")
     c.segment((0.2, H - 0.55), (col[0] + 0.5, H - 0.55), color="muted", width=0.5)
@@ -57,5 +57,5 @@ def first_difference(c):
         mid = (ys[i] + ys[i + 1]) / 2
         c.arrow((col[0] + 0.45, mid), (col[0] + 1.25, mid), color="accent", width=0.8)
         c.text((col[0] + 1.35, mid), r"$\delta = %d$" % e, pos="right", size="small", color="accent", gap=0)
-    c.text((W - 1.0, ys[1]), "$0 < 1$", size="small")
-    c.text((W - 1.0, ys[1] - 0.5), "colour $<$", size="footnotesize")
+    c.text((W - 1.25, ys[1] + 0.02), "$0 < 1$, so the", size="footnotesize")
+    c.text((W - 1.25, ys[1] - 0.48), "colour is $<$", size="footnotesize")

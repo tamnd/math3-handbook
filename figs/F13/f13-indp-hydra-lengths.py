@@ -36,7 +36,7 @@ ALT = ("Four lines with five points each. The horizontal axis has the first stag
 def hydra_lengths(c):
     W, H = (FULL - 0.12) * 2.54, (HI - 0.12) * 2.54
     c.view(0, W, 0, H)
-    x0, dx, y0, dy = 1.9, 1.95, 0.95, 1.65
+    x0, dx, y0, dy = 1.9, 2.3, 0.95, 1.65
     for e in range(4):
         y = y0 + dy * e
         c.segment((x0 - 0.5, y), (x0 + 4 * dx + 0.4, y), color="ink" if e == 0 else "light", width=0.6)
@@ -44,13 +44,13 @@ def hydra_lengths(c):
     for i in range(5):
         c.label((x0 + dx * i, y0 - 0.3), str(i + 1), pos="center", size="footnotesize")
     c.text((x0 + 2 * dx, 0.2), "first stage", size="footnotesize", color="muted")
-    c.text((x0 - 0.5, y0 + 3 * dy + 0.28), "steps", size="footnotesize", color="muted")
+    c.text((x0 - 0.1, y0 + 3 * dy + 0.28), "steps", size="footnotesize", color="muted")
     for a, out in LINES:
         color = "accent" if len(a) == 1 and a[0] != T.ONE else "ink"
         pts = [(x0 + dx * i, y0 + dy * math.log10(k)) for i, k in enumerate(out)]
         c.polyline(pts, color=color, width=1.0)
         for p, k in zip(pts, out):
             c.point(p, r=1.6, color=color)
-        for i in (0, 4):
-            c.label((pts[i][0], pts[i][1] + 0.22), str(out[i]), pos="center", size="footnotesize", color=color)
+        up = -0.24 if a == (T.ONE,) else 0.24
+        c.label((pts[-1][0], pts[-1][1] + up), str(out[-1]), pos="center", size="footnotesize", color=color)
         c.label((pts[-1][0] + 0.45, pts[-1][1]), T.tex(a), pos="right", size="small", color=color, gap=0)

@@ -22,8 +22,8 @@ assert triples(THICK) == WANT and (4, 5) in THICK and (5, 6) in THICK
 HI = 2.3
 WIDE = FULL * 0.75
 ALT = ("Six points on a circle with the numbers 1 to 6, and a line between any two of them. Some lines are thick and the others are thin. "
-       "The lines from 2 to 4, from 4 to 6 and from 2 to 6 are thick. The lines from 5 to 4 and to 6 are thick too. No other "
-       "triangle has three thick or three thin sides.")
+       "The lines from 2 to 4, from 4 to 6 and from 2 to 6 are thick. The other thick lines go from 1 to 2, from 1 to 3, from 3 to 5, "
+       "from 4 to 5 and from 5 to 6.")
 
 
 @figure("f13-indp-relatively-large", size=(WIDE, HI), alt=ALT)
