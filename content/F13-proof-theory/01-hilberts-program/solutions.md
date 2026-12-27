@@ -130,7 +130,7 @@ with $\chi_A$ from @lem:hilp-indicator. If $A(\vec{x})$, then $\chi_A(\vec{x}) =
 
 ::: solution exr:hilp-twin-primes
 
-1. $\forall x \, \exists y \, ( x < y \wedge \mathrm{Prime}(y) \wedge \mathrm{Prime}(S(S(y))) )$. The quantifier $\exists y$ has no bound and stands behind $\forall x$. This does not show that no $\Pi_1$ sentence is equivalent to the conjecture. It says that this form is not one, and nobody knows a form that is.
+1. $\forall x \, \exists y \, ( x < y \wedge \mathrm{Prime}(y) \wedge \mathrm{Prime}(S(S(y))) )$. The quantifier $\exists y$ has no bound and stands behind $\forall x$. This does not show that no $\Pi_1$ sentence is equivalent to the conjecture. It says only that this form is not one. No $\Pi_1$ sentence is known that one can prove to be equivalent to the conjecture.
 2. $\forall x \, \exists y < S((x + \overline{10}) \cdot (x + \overline{10})) \, ( x < y \wedge \mathrm{Prime}(y) \wedge \mathrm{Prime}(S(S(y))) )$. It implies the conjecture and says more.
 3. The conjecture is not a $\Pi_1$ sentence in this form. If set theory proves it, then set theory proves for each number $n$ that a pair of twin primes above $n$ exists. This is a $\Sigma_1$ sentence. A consistent theory can prove a false $\Sigma_1$ sentence. So the consistency of set theory does not exclude that the pairs stop at some place.
 :::

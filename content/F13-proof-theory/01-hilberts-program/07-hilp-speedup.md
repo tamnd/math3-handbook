@@ -23,13 +23,13 @@ Let $f \colon \mathbb{N} \to \mathbb{N}$ be a computable function. There are a s
 ::: proof
 The sentence has to know $p$, and $p$ is a proof of the sentence. We avoid this circle. We make one sentence $L(\bar{n})$ for each program $n$, and choose the program at the end.
 
-*The formula.* Let $\varphi_x$ be the function that program $x$ computes. By @thm:murec-normal-form, "$s$ codes a halting computation of program $x$ on the input $x$" is a primitive recursive relation, and the output is a primitive recursive function $U(s)$. Let $H(x, s)$ say that $s$ is the smallest number with this property. So for each $x$ at most one $s$ satisfies $H(x, s)$, and $\mathsf{PRA}$ proves this. By @lem:hilp-diagonal there is a formula $L(x)$ of $\mathsf{PRA}$ with
+*The formula.* Let $\varphi_x$ be the function that program $x$ computes. By @thm:murec-normal-form, "$s$ codes a halting computation of program $x$ on the input $x$" is a primitive recursive relation, and the output is a primitive recursive function $U(s)$. Let $H(x, s)$ say that $s$ is the smallest number with this property. We write $H$ without quantifiers, as in @sec:hilp-pra. So for each $x$ at most one $s$ satisfies $H(x, s)$, and $\mathsf{PRA}$ proves this. By @lem:hilp-diagonal there is a formula $L(x)$ of $\mathsf{PRA}$ with
 $$ \mathsf{PRA} \vdash L(x) \leftrightarrow \forall s \, \forall q \, \bigl( H(x, s) \wedge q \le U(s) \rightarrow \neg \mathrm{Prf}_{\mathsf{PA}}(q, \ulcorner L^{\circ}(\dot{x}) \urcorner) \bigr) . $$ {#eq:hilp-speedup-formula}
 The sentence $L(\bar{n})$ says: "if program $n$ stops on the input $n$ with the output $b$, then no proof in $\mathsf{PA}$ of me has a code that is at most $b$."
 
 *A proof in $\mathsf{PA}^{+}$ for all $x$.* We show
 $$ \mathsf{PRA} \vdash \mathrm{Con}_{\mathsf{PA}} \rightarrow L(x) . $$ {#eq:hilp-speedup-con}
-Work in $\mathsf{PRA}$ and suppose that $L(x)$ is false. Then there are $s$ and $q$ with $H(x, s)$, $q \le U(s)$ and $\mathrm{Prf}_{\mathsf{PA}}(q, \ulcorner L^{\circ}(\dot{x}) \urcorner)$. The conjunction $C(x, s, q)$ of these three facts has no unbounded quantifiers. By @eq:hilp-sigma-complete, $\mathsf{PA}$ proves $C^{\circ}(\dot{x}, \dot{s}, \dot{q})$. By @eq:hilp-speedup-formula, $C(x, s, q) \rightarrow \neg L(x)$ is a theorem of $\mathsf{PRA}$, so $\mathsf{PA}$ proves $\neg L^{\circ}(\dot{x})$ by @lem:hilp-operations. But $q$ is a proof of $L^{\circ}(\dot{x})$ in $\mathsf{PA}$. So $\mathsf{PA}$ proves $\bot$, and $\mathrm{Con}_{\mathsf{PA}}$ is false.
+Work in $\mathsf{PRA}$ and suppose that $L(x)$ is false. Then there are $s$ and $q$ with $H(x, s)$, $q \le U(s)$ and $\mathrm{Prf}_{\mathsf{PA}}(q, \ulcorner L^{\circ}(\dot{x}) \urcorner)$. The conjunction $C(x, s, q)$ of these three facts has no quantifiers. By @eq:hilp-sigma-complete, $\mathsf{PA}$ proves $C^{\circ}(\dot{x}, \dot{s}, \dot{q})$. By @eq:hilp-speedup-formula, $C(x, s, q) \rightarrow \neg L(x)$ is a theorem of $\mathsf{PRA}$, so $\mathsf{PA}$ proves $\neg L^{\circ}(\dot{x})$ by @lem:hilp-operations. But $q$ is a proof of $L^{\circ}(\dot{x})$ in $\mathsf{PA}$. So $\mathsf{PA}$ proves $\bot$, and $\mathrm{Con}_{\mathsf{PA}}$ is false.
 
 The translation of @eq:hilp-speedup-con is a theorem of $\mathsf{PA}$. Hence $\mathsf{PA}^{+}$ proves $\forall x \, L^{\circ}(x)$. Take one such proof and add one step ${\forall}\mathrm{E}$ with the numeral of $n$. Let $h(n)$ be the code of the result. The function $h$ is primitive recursive, and $h(n)$ is a proof of $L^{\circ}(\bar{n})$ in $\mathsf{PA}^{+}$.
 
@@ -46,14 +46,14 @@ The function $f$ can grow as fast as you like, as long as it is computable. $\ma
 ::: example ex:hilp-speedup-tower (The sentence for $f(p) = 2^p$)
 For $f(p) = 2^p$ the sentence $A$ says: "I have no proof in $\mathsf{PA}$ with a code that is at most $2^p$." Here $p$ is not a letter but a fixed number, the code of a proof of $A$ in $\mathsf{PA}^{+}$. A person who trusts $\mathrm{Con}_{\mathsf{PA}}$ needs one proof with the code $p$. A person who trusts only $\mathsf{PA}$ needs a proof with a code above $2^p$.
 
-There are faster functions. The towers are defined by $2_0 = 1$ and $2_{k + 1} = 2^{2_k}$. So $2_1 = 2$ and $2_2 = 4$, then $2_3 = 16$ and $2_4 = 65536$. The function $f(p) = 2_p$ is computable. So for some sentence and its code $p$, each proof in $\mathsf{PA}$ has a code above a tower of $p$ twos (@fig:hilp-speedup). No computer could hold it. Yet it exists, and $\mathsf{PA}^{+}$ tells us so in one line.
+There are faster functions. The towers are defined by $2_0 = 1$ and $2_{k + 1} = 2^{2_k}$. So $2_1 = 2$ and $2_2 = 4$, then $2_3 = 16$ and $2_4 = 65536$. The function $f(p) = 2_p$ is computable. So for some sentence and its code $p$, each proof in $\mathsf{PA}$ has a code above a tower of $p$ twos (@fig:hilp-speedup). No computer could hold it. Yet it exists, by the theorem.
 :::
 
 ::: figure fig:hilp-speedup {fig=f13-hilp-speedup width=1.0}
 The codes of the two proofs on a scale of towers. The marks on the line are the towers $2_0, 2_1, 2_2, \dots$, at equal distances, so a step to the right takes $x$ to $2^x$. The code $p$ of the proof in $\mathsf{PA}$ with $\mathrm{Con}_{\mathsf{PA}}$ is on the left. For $f(p) = 2_p$, no proof in $\mathsf{PA}$ has a code up to the mark $2_p$, and the shortest one is somewhere to the right of it.
 :::
 
-The theorem is not about $\mathsf{PA}$ only. The proof works for each consistent theory $T$ that contains $\mathsf{PRA}$ and has a primitive recursive list of axioms. Ehrenfeucht and Mycielski have a general reason [@ehrenfeuchtmycielski1971]: if $T$ with the axiom $\neg B$ is undecidable, then the axiom $B$ shortens the proofs of some theorems of $T$ by more than any given computable function. So a real statement can be provable by finite methods in principle and by ideal methods in practice. That is a use of the infinite that Hilbert would have liked.
+The theorem is not about $\mathsf{PA}$ only. The proof works for each consistent theory $T$ that contains $\mathsf{PRA}$ and has a primitive recursive list of axioms. Ehrenfeucht and Mycielski have a general reason [@ehrenfeuchtmycielski1971]: if $T$ with the axiom $\neg B$ is undecidable, then the axiom $B$ shortens the proofs of some theorems of $T$ by more than any given computable function. So a real statement can be provable by finite methods in principle and by ideal methods in practice.
 
 Chapter 2 has a speed-up of another kind. There the theory stays the same, and one rule, the cut, makes proofs shorter by a tower.
 
