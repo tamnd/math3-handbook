@@ -1,0 +1,11 @@
+key: openai2026ca
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A counterexample to the nearby Lagrangian conjecture
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026
+open: true
+note: Claims a closed exact Lagrangian submanifold of the cotangent bundle of a product of two spheres that is diffeomorphic to the base and not Hamiltonian isotopic to the zero section. Not refereed.

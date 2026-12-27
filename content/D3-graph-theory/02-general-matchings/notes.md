@@ -10,7 +10,7 @@ I. Anderson gave the proof of Tutte's theorem by Hall's theorem in 1971 [@anders
 
 ## Where it goes
 
-Chapter 3 uses Tutte's theorem for $f$-factors and regular graphs. Chapter 10 returns to the Tutte matrix of @exr:gmat-tutte-matrix. D12 Algorithms analyzes the time of the blossom algorithm and the faster algorithms. C7 Combinatorial Optimization treats weighted matchings and the matching polytope, where blossoms appear as inequalities.
+Chapter 3 uses Tutte's theorem for $f$-factors and regular graphs. Chapter 10 returns to the Tutte matrix of @exr:gmat-tutte-matrix. D12 Algorithms, Chapter 9 finds matchings in bipartite graphs with flows in networks. C7 Combinatorial Optimization treats weighted matchings and the matching polytope, where blossoms appear as inequalities.
 
 ## Other books
 

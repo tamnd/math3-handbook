@@ -1,0 +1,5 @@
+# Labels and alt text of figs/P7/p7-mzes-wrong-model.py in Vietnamese.
+'(a)~two densities with the mean 1': '(a)~hai mật độ có kỳ vọng 1'
+'(b)~the relative entropy': '(b)~entropy tương đối'
+alt:
+  p7-mzes-wrong-model: "(a) Một đường cong nét liền bắt đầu từ 0, có đỉnh 0.74 tại x = 0.5 rồi giảm, và một đường cong nét đứt giảm từ 1. Chúng cắt nhau hai lần. (b) Một đường cong giảm nhanh tới điểm thấp nhất 0.116 tại kỳ vọng 1 rồi tăng chậm."

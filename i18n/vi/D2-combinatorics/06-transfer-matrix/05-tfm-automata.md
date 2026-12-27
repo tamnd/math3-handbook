@@ -1,7 +1,7 @@
 ---
 title: Ôtômat hữu hạn và mẫu
 source: content/D2-combinatorics/06-transfer-matrix/05-tfm-automata.md
-source_hash: "d81b7814"
+source_hash: "854cf54b"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ trong đó $\mathbf{e}$ đánh dấu trạng thái đầu và $\mathbf{f}$ đán
 Mỗi từ độ dài $n$ cho một hành trình độ dài $n$ từ $s_0$, và mỗi hành trình như vậy đến từ một từ, vì các cạnh đi ra khỏi một trạng thái mang các chữ cái khác nhau. Từ đó thuộc $L$ khi hành trình kết thúc trong $F$. Vậy $\ell_n = \sum_{t \in F} (A^n)_{s_0 t}$, và @thm:tfm-transfer cho phần còn lại.
 :::
 
-Chiều ngược lại không đúng: một hàm sinh hữu tỉ không nhất thiết đến từ một ngôn ngữ chính quy. Kleene chứng minh năm 1956 rằng các ngôn ngữ chính quy là các ngôn ngữ được mô tả bởi các biểu thức chính quy, dựng từ các chữ cái bằng phép hợp, phép ghép nối và phép lặp. Năm 1959 Rabin và Scott chứng tỏ rằng các ôtômat có thể chọn giữa nhiều phép chuyển không chấp nhận thêm ngôn ngữ nào ngoài các ngôn ngữ của @def:tfm-automaton. D9 bàn đến cả hai điều này.
+Chiều ngược lại không đúng: một hàm sinh hữu tỉ không nhất thiết đến từ một ngôn ngữ chính quy. Kleene chứng minh năm 1956 rằng các ngôn ngữ chính quy là các ngôn ngữ được mô tả bởi các biểu thức chính quy, dựng từ các chữ cái bằng phép hợp, phép ghép nối và phép lặp. Năm 1959 Rabin và Scott chứng tỏ rằng các ôtômat có thể chọn giữa nhiều phép chuyển không chấp nhận thêm ngôn ngữ nào ngoài các ngôn ngữ của @def:tfm-automaton. Cuốn sách này không chứng minh định lý nào trong hai định lý đó; các bài báo gốc là [@kleene1956] và [@rabinscott1959].
 
 ## Ôtômat của một mẫu
 

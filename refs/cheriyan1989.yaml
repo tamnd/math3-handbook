@@ -1,0 +1,12 @@
+key: cheriyan1989
+type: article
+authors: [J. Cheriyan, S. N. Maheshwari]
+title: Analysis of preflow push algorithms for maximum network flow
+journal: SIAM Journal on Computing
+volume: 18
+number: 6
+year: 1989
+pages: 1057-1086
+doi: 10.1137/0218072
+open: false
+note: Proves the bound O(n^2 m^(1/2)) for the preflow push algorithm that always takes a highest active vertex, and shows that this bound, and the bound O(n^3) for the first-in first-out rule, cannot be improved.
