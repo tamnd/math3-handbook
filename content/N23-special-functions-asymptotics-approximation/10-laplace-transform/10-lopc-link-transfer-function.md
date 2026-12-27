@@ -32,6 +32,6 @@ $$ \frac{z}{z - q} - \frac{z}{z - q^2} = \frac{(q - q^2) \, z}{(z - q)(z - q^2)}
 Nothing later depends on this section.
 
 ::: check chk:lopc-link-response
-1. The response of a circuit is $h(t) = e^{-t} \sin 3t$. Find the poles of $H$, and the poles of the discrete system with $\tau = \frac\pi3$. What is remarkable?
+1. The response of a circuit is $h(t) = e^{-t} \sin 3t$. Find the poles of $H$, and the poles of the discrete system with $\tau = \frac\pi3$. What do you notice?
 2. The equation $y'' + y = x$ has a bounded response $h(t) = \sin t$. Find a bounded input with an unbounded output.
 :::

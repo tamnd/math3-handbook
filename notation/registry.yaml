@@ -1528,6 +1528,8 @@ symbols:
         concept: moment-map
       - scope: N23/08-orthogonal-polynomials
         meaning: 'a positive measure on the line with finite moments and an infinite support'
+      - scope: N23/10-laplace-transform
+        meaning: 'the positive measure on [0, \infty) in Bernstein''s theorem'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -4015,6 +4017,8 @@ symbols:
         meaning: the forrelation of two functions f and g, as \Phi(f, g)
       - scope: N23/07-hypergeometric-functions
         meaning: 'the product of gamma functions and a power under the integral of Barnes, as \Phi(s)'
+      - scope: N23/10-laplace-transform
+        meaning: 'the integral of e^{-s_0 u} f(u) over [0, t], as \Phi(t)'
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -4115,6 +4119,8 @@ symbols:
         meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
       - scope: G17/03-growth
         meaning: 'the right translation of functions on a group, (\rho(g)f)(x) = f(xg)'
+      - scope: N23/10-laplace-transform
+        meaning: 'the integral of e^{-s_0 u} f(u) over [t, \infty), as \rho(t)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -8646,6 +8652,8 @@ symbols:
         meaning: 'the generator of a diffusion, \frac12 \sum a_{ij} \partial_i \partial_j + \sum b_i \partial_i'
       - scope: F8
         meaning: 'a language of first-order logic'
+      - scope: N23/10-laplace-transform
+        meaning: 'the Laplace transform of a function f on [0, \infty), with the values F(s)'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -11174,6 +11182,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the power of the noise, the variance of the noise in one use'
         concept: gaussian-channel
+      - scope: N23/10-laplace-transform
+        meaning: 'the number of nodes of Talbot''s rule'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -11218,6 +11228,8 @@ symbols:
         scope: N7/05-baire-at-work
       - scope: N8
         meaning: the Lebesgue constant L_n of order n, the mean of |D_n| over the circle
+      - scope: N23/10-laplace-transform
+        meaning: 'the approximation of f from the n-th derivative of its Laplace transform, by Post and Widder, as L_n f(t)'
   # T4 Elliptic Curves, Chapter 5
   - latex: 'S^{(2)}(.)'
     meaning: the 2-Selmer group S^(2)(E/Q) of an elliptic curve, the pairs whose 2-covering has points over R and every Q_p
@@ -11581,6 +11593,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: C8/07-hamiltonian-mechanics
         meaning: the conjugate momentum, a covector at the point q
+      - scope: N23/10-laplace-transform
+        meaning: 'the symbol of Heaviside for the derivative d/dt'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -15706,6 +15720,9 @@ symbols:
     meaning: the abscissa of convergence of a Dirichlet series
     concept: abscissa-of-convergence
     volume: T3
+    local:
+      - scope: N23/10-laplace-transform
+        meaning: 'the abscissa of convergence of a Laplace transform'
   - latex: '\sigma_a'
     meaning: the abscissa of absolute convergence of a Dirichlet series
     concept: abscissa-of-absolute-convergence
@@ -15715,6 +15732,8 @@ symbols:
         meaning: 'the automorphism $\zeta_n \mapsto \zeta_n^a$'
       - scope: T2/09-cyclotomic-fields
         meaning: 'the automorphism $\zeta_n \mapsto \zeta_n^a$'
+      - scope: N23/10-laplace-transform
+        meaning: 'the abscissa of absolute convergence of a Laplace transform'
   # T3 Analytic Number Theory, Chapter 2
   - latex: '\tilde B_{.}(.)'
     meaning: the periodic Bernoulli function, the Bernoulli polynomial B_k at the fractional part of x
@@ -18662,6 +18681,9 @@ symbols:
     meaning: 'the iterated kernels of a Volterra kernel k, k_1 = k and k_{n+1} = k \circ k_n'
     concept: iterated-kernel
     volume: N24
+    local:
+      - scope: N23/10-laplace-transform
+        meaning: 'the gamma density n^{n+1} v^n e^{-nv}/n! of the Post-Widder formula, as k_n(v)'
   - latex: 'L^1_{\mathrm{loc}}'
     meaning: 'the measurable functions on (0, \infty) that are integrable on (0, T) for each T > 0'
     concept: volterra-resolvent-kernel
@@ -19371,4 +19393,9 @@ symbols:
   - latex: 'j_n(.)'
     meaning: 'the spherical Bessel function \sqrt{\pi/(2z)} J_{n+1/2}(z), as j_n(z)'
     concept: spherical-bessel-function
+    volume: N23
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 10
+  - latex: 'I^\alpha f'
+    meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
+    concept: fractional-integral
     volume: N23

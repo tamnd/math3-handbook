@@ -7,8 +7,8 @@ import (
 	"math/cmplx"
 )
 
-// Talbot returns the approximation of f(t) from its transform F with n nodes, for t > 0. The function f must be
-// real, and all singular points of F must lie to the left of the contour.
+// Talbot returns the approximation of f(t) from its transform F with n nodes, for t > 0 and even n. The function f
+// must be real, and all singular points of F must lie to the left of the contour.
 func Talbot(F func(complex128) complex128, t float64, n int) float64 {
 	r := float64(n) / t
 	// region talbot
