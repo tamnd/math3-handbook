@@ -29,11 +29,11 @@ $$ X_{i + 1} = X_i \cup \{ f_\varphi(a) : \varphi(x, y) \text{ is an } \mathcal{
 *Elementary.* Let $a$ be a tuple in $N$ with $\mathfrak{M} \models \exists y \, \varphi(a, y)$. Again $a$ lies in some $X_i$, and $f_\varphi(a) \in X_{i + 1} \subseteq N$ is a witness. By the test of Tarski and Vaught, $\mathfrak{N} \preccurlyeq \mathfrak{M}$.
 :::
 
+@fig:mstr-skolem shows why infinitely many steps are enough: a tuple is finite, so it is complete at some step, and its witnesses come one step later.
+
 ::: figure fig:mstr-skolem {fig=f8-mstr-skolem width=0.95}
 The sets $X_0 \subseteq X_1 \subseteq X_2 \subseteq \cdots$ in the proof, inside $M$. A tuple in one set has its values under the Skolem functions in the next set. The union $N$ is closed under all these functions. The picture shows three sets of the infinite sequence and one value for each step.
 :::
-
-@fig:mstr-skolem shows why infinitely many steps are enough: a tuple is finite, so it is complete at some step, and its witnesses come one step later.
 
 ## Each size
 

@@ -70,7 +70,7 @@ Show that each automorphism of $\mathfrak{M}$ extends in exactly one way to an a
 :::
 
 ::: exercise exr:mstr-sums-of-z {level=4 source=ehrenfeucht1961}
-For a nonempty linear order $L$ let $L \times \mathbb{Z}$ have the lexicographic order: each point of $L$ is replaced by a copy of $\mathbb{Z}$. Let $L$ be a suborder of $L'$. We show that $L \times \mathbb{Z} \preccurlyeq L' \times \mathbb{Z}$, with games. Let the distance of two points be the difference of their integers if they lie in one copy, and $\infty$ if not. Call two increasing tuples $a$ in $L \times \mathbb{Z}$ and $b$ in $L' \times \mathbb{Z}$ of the same length *$n$-close* if for all $i < j$ the distances of $a_i, a_j$ and of $b_i, b_j$ are equal or are both at least $2^n$.
+For a nonempty linear order $L$ let $L \times \mathbb{Z}$ have the lexicographic order: each point of $L$ is replaced by a copy of $\mathbb{Z}$. Let $L$ be a suborder of $L'$. We show that $L \times \mathbb{Z} \preccurlyeq L' \times \mathbb{Z}$, with games. Let the distance of two points be the difference of their integers if they lie in one copy, and $\infty$ if not. Let $a$ in $L \times \mathbb{Z}$ and $b$ in $L' \times \mathbb{Z}$ be increasing tuples of the same length. Call them *$n$-close* if for all $i < j$ the distances of $a_i, a_j$ and of $b_i, b_j$ are equal or are both at least $2^n$.
 
 1. Show that it is enough to test the distances of neighbors $a_i, a_{i+1}$.
 2. Let $a$ and $b$ be $(n + 1)$-close. Let $c$ be a point on one side. Show that there is a point $c'$ on the other side such that the two longer tuples are $n$-close. Here both are put into increasing order, with $c$ and $c'$ at the same place.
