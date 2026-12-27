@@ -1,0 +1,12 @@
+key: hochberg1988
+type: article
+authors: [Yosef Hochberg]
+title: "A sharper Bonferroni procedure for multiple tests of significance"
+journal: Biometrika
+volume: 75
+number: 4
+year: 1988
+pages: 800-802
+doi: 10.1093/biomet/75.4.800
+open: false
+note: "A rule that uses the critical values of Holm but starts from the largest p-value."
