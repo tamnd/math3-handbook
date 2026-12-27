@@ -467,6 +467,8 @@ symbols:
         meaning: 'the value of the output of the circuit C for the word x, as C(x)'
       - scope: F14/11-tannakian-categories
         meaning: 'the span of the matrix coefficients of a representation V in the algebra of functions, as C(V)'
+      - scope: N15/08-analytic-sets
+        meaning: 'the cone in \mathbb{C}^{n + 1} without 0 of a set V in projective n-space, as C(V)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -1227,6 +1229,8 @@ symbols:
         meaning: 'the Hessian matrix of the exponent at its minimum'
       - scope: P6/07-girsanov
         meaning: 'the Cameron-Martin space of absolutely continuous h with h(0) = 0 and h'' in L^2[0, 1]'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the Hartogs figure, the points (z, w) of the bidisc with \lvert z \rvert < a or \lvert w \rvert > b, and its general form'
       - scope: N24/08-riemann-hilbert
         meaning: 'the operator of Schwarz on the circle: Hw is holomorphic in the disc, has the real part w on the circle, and \operatorname{Im}(Hw)(0) = 0'
   - latex: '\hat{\mathbf{x}}'
@@ -1843,6 +1847,8 @@ symbols:
         meaning: 'the size of a set or of a structure; for a language \mathcal{L}, the number of its formulas, at least \aleph_0'
       - scope: F13/04-gentzen
         meaning: 'the place of a number n in a well-founded relation, an ordinal, as |n|'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the set of all points (\lvert z_1 \rvert, \ldots, \lvert z_n \rvert) with z in a Reinhardt domain \Omega, as \lvert \Omega \rvert; with a star, \lvert \Omega \rvert^*, only the points without a coordinate 0'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1977,6 +1983,8 @@ symbols:
         meaning: 'the inverse of the exponential map near the identity element, and the matching power series'
       - scope: T5/04-complete-dvrs
         meaning: the p-adic logarithm of a principal unit u of a complete field, the sum of its series, as log u
+      - scope: N15/02-hartogs-extension
+        meaning: 'the natural logarithm; for a Reinhardt domain \Omega the set of the points (\log \lvert z_1 \rvert, \ldots, \log \lvert z_n \rvert) with z in \Omega and all z_j not 0, as \log \lvert \Omega \rvert'
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -3435,6 +3443,8 @@ symbols:
         meaning: 'the field K as a graded vector space in the degree a, for an element a of a group, as K_a'
       - scope: N15/01-holomorphic-functions
         meaning: 'the set of all points at most \delta from K in the maximum norm, as K_\delta'
+      - scope: P7/11-bernstein-von-mises
+        meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3857,6 +3867,8 @@ symbols:
         meaning: 'the theory of a structure with new constants for a tuple a, as T_a'
       - scope: F8/09-fraisse-limits
         meaning: 'the theory of the limit of a Fraisse class \mathcal{K}, as T_{\mathcal{K}}'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the torus with the center 0 and the radii \rho_j > 0, as T_\rho'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -6199,6 +6211,8 @@ symbols:
         meaning: 'the parametric convex body of the x with |L_i(x)| \leq Q^{c_i} for all i, as \Pi_c(Q)'
       - scope: N24/10-toeplitz-szego
         meaning: 'the orthogonal projection of H^2 onto the polynomials of degree less than n, as \Pi_n'
+      - scope: P7/11-bernstein-von-mises
+        meaning: 'the posterior law after n observations, as \Pi_n'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -8575,6 +8589,8 @@ symbols:
         meaning: the transforms of h and g, divided by the root of 2, as m_0 and m_1
       - scope: G12/11-noncompact-groups
         meaning: the multiplicity m_α of a restricted root α, the dimension of its root space
+      - scope: N15/02-hartogs-extension
+        meaning: 'the moment of a function f with compact support in the plane, the integral of \zeta^j f, as m_j'
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -8697,6 +8713,8 @@ symbols:
         meaning: 'the failure probability of an encryption scheme'
       - scope: N24/07-singular-equations
         meaning: 'the opening of a crack, as \delta(x)'
+      - scope: N15/08-analytic-sets
+        meaning: 'the discriminant of the Weierstrass polynomial of the first dependent coordinate, a function of z'''
       - scope: N24/08-riemann-hilbert
         meaning: 'the largest value of the norm |\Delta(t)| on the circle'
   - latex: '\tau F'
@@ -9921,6 +9939,8 @@ symbols:
       - scope: F8/01-structures-theories
         meaning: 'the new constant that names the element a, as c_a'
         concept: constant-symbol
+      - scope: N15/02-hartogs-extension
+        meaning: 'the Laurent coefficient of a function on a Reinhardt domain for \nu \in \mathbb{Z}^n, as c_\nu'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -10743,6 +10763,8 @@ symbols:
         meaning: the completion of a field K with an absolute value, as \hat K
       - scope: N16/07-spectral-theory
         meaning: 'the Fourier coefficient of a measure \sigma on the circle, the integral of e^{2\pi inx} d\sigma, as \hat\sigma(n)'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the least complete, logarithmically convex Reinhardt domain that contains \Omega, as \hat\Omega'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -17398,6 +17420,9 @@ symbols:
     meaning: 'the Torelli group of the closed surface of genus g, as \mathcal{I}(S_g)'
     concept: torelli-group
     volume: G17
+    local:
+      - scope: N15/08-analytic-sets
+        meaning: 'the ideal of the germs at x that vanish on an analytic set A near x, as \mathcal{I}(A_x)'
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
@@ -19940,6 +19965,32 @@ symbols:
   - latex: 'T^*'
     meaning: 'the smallest integer for which the program for jobs on machines has a solution'
     volume: C7
+  # P7 Mathematical Statistics, Chapter 11
+  - latex: '\tilde\Pi_n'
+    meaning: 'the posterior law of \sqrt n (\theta - \theta_0)'
+    volume: P7
+  - latex: '\hat\ell_j'
+    meaning: 'the largest log likelihood of the model M_j'
+    volume: P7
+  - latex: 'B_{10}'
+    meaning: 'the Bayes factor of the model M_1 against the model M_0'
+    volume: P7
+  # N15 Several Complex Variables, Chapter 8
+  - latex: '\mathcal{V}(.)'
+    meaning: 'the germ of the common zeros of an ideal of germs of holomorphic functions, as \mathcal{V}(I)'
+    volume: N15
+  - latex: '\operatorname{Reg} A'
+    meaning: the set of the regular points of an analytic set A
+    concept: regular-point-analytic-set
+    volume: N15
+  - latex: '\operatorname{Sing} A'
+    meaning: the set of the singular points of an analytic set A
+    concept: regular-point-analytic-set
+    volume: N15
+  - latex: 'A_\delta'
+    meaning: 'the part of an analytic set over the points at which the discriminant \delta is not 0'
+    concept: local-parametrization-theorem
+    volume: N15
   # N24 Integral Equations, Chapter 8
   - latex: '\operatorname{wind} .'
     meaning: 'the number of turns around 0 of a continuous function without zeros on a closed curve'
