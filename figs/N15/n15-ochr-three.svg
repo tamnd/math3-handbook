@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.56pt" height="190.87pt" viewBox="0 0 370.56 190.87">
 <!-- figure n15-ochr-three from figs/N15/n15-ochr-three.py, function draw; fig:ochr-three -->
-<metadata id="m3-figure">{"name": "n15-ochr-three", "source": "figs/N15/n15-ochr-three.py", "function": "draw", "labels": ["fig:ochr-three"], "sha256": "85c986f6b49fa2f1a43360bf9dd26094a060b4a6190904302b122930d808e7d4", "alt": "Three rows, each with three boxes for the sheaves F, G and H and arrows from left to right. In the first row the box of F is empty, in the second the box of H, in the third the box of G. The full boxes are known. In each box stand the generators or relations that the proof uses."}</metadata>
+<metadata id="m3-figure">{"name": "n15-ochr-three", "source": "figs/N15/n15-ochr-three.py", "function": "draw", "labels": ["fig:ochr-three"], "sha256": "3f7942e4d310491b2e777d2bf5d7093688c0b08bd43dade0da42aa7cdeae15be", "alt": "Three rows, each with three boxes for the sheaves F, G and H and arrows from left to right. In the first row the box of F is not shaded, in the second the box of H, in the third the box of G. The shaded boxes are known. In each box stand the generators or relations that the proof uses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
