@@ -14,13 +14,11 @@ A set $A \subseteq \{0, 1\}^*$ is in $\mathrm{BQP}$ if there is a deterministic 
 with the following property. For each $x \in \{0, 1\}^n$ start with the state $\lvert x \rangle \lvert 0^w \rangle \lvert 11 \rangle$, apply $Q_n$ and measure the output qubit. If $x \in A$, the result is $1$ with probability at least $\frac23$. If $x \notin A$, the result is $1$ with probability at most $\frac13$.
 :::
 
-This is the [[complexity-class-bqp|**class BQP**]]. The letters stand for bounded error, quantum and polynomial time. We say that the circuit *accepts* $x$ if the result is $1$, and $\Pr[Q_n(x) = 1]$ is the probability of this. Some remarks on the definition:
+This is the [[complexity-class-bqp|**class BQP**]]. The letters stand for bounded error, quantum and polynomial time. We say that the circuit *accepts* $x$ if the result is $1$, and $\Pr[Q_n(x) = 1]$ is the probability of this. Three remarks:
 
 - The machine sees only $1^n$. So all words of length $n$ share one circuit, and $x$ enters as a basis state. The machine writes in polynomial time, and so $w$ and the size of $Q_n$ are at most polynomial in $n$.
-- There is one measurement, at the end. This is no loss. In place of a measurement in the middle, a controlled NOT copies the qubit to a new qubit, which no later gate touches. By @def:bqpc-measurement the final probabilities are the same.
+- There is one measurement, at the end. In place of a measurement in the middle, a controlled NOT copies the qubit to a new qubit, which no later gate touches. The final probabilities are the same.
 - The amplitudes are real, and all gates come from a set of two gates. @thm:bqpc-shi explains why this is enough.
-
-A Toffoli gate makes a new qubit $1$ from a new qubit $0$ and the two qubits $1$. So a circuit can begin with as many ones as it needs.
 
 ## Coins
 
@@ -34,11 +32,11 @@ $$ 2^{-p/2} \sum_{r \in \{0, 1\}^p} \lvert x \rangle \lvert r \rangle \lvert 0 \
 Then $Q$ writes the bit $d$ of $\langle x, r \rangle$ over the qubit $b$. The output qubit is $b$. The probability of the result $1$ is $2^{-p}$ times the number of the $r$ with $\langle x, r \rangle \in D$. This is $\Pr[M(x) \text{ accepts}]$.
 :::
 
-With $p = 0$ the proof shows $\mathrm{P} \subseteq \mathrm{BQP}$, with a circuit of Toffoli gates and with no error. The circuit of the theorem never uses that amplitudes can be negative. The qubits of $r$ stay different for different paths, so nothing cancels.
+With $p = 0$ the proof shows $\mathrm{P} \subseteq \mathrm{BQP}$, with a circuit of Toffoli gates and with no error. The qubits of $r$ stay different for different paths, so nothing cancels.
 
 ## Small errors
 
-What happens if a machine builds its gates with small mistakes? For a matrix $M$ let $\lVert M \rVert$ be the largest length of $M v$ for vectors $v$ of length $1$. For orthogonal matrices $\lVert M \rVert = 1$.
+Now suppose that the gates have small errors. For a matrix $M$ let $\lVert M \rVert$ be the largest length of $M v$ for vectors $v$ of length $1$. For orthogonal matrices $\lVert M \rVert = 1$.
 
 ::: lemma lem:bqpc-errors (Errors add up) {lean="none: a sum of norms along a product; Mathlib has no such statement on gates"}
 Let $U_1, \dots, U_s$ and $V_1, \dots, V_s$ be orthogonal matrices with $2^m$ rows and with $\lVert U_i - V_i \rVert \leq \varepsilon_i$.
@@ -55,15 +53,13 @@ All factors other than $U_i - V_i$ are orthogonal and keep lengths. So the term 
 *Part 2.* Let $P$ be the map that keeps the amplitudes of the words whose result is in $S$ and replaces the others by $0$. The two probabilities are $\bigl| P \lvert \psi \rangle \bigr|^2$ and $\bigl| P \lvert \varphi \rangle \bigr|^2$. For the lengths $a$ and $b$ of these two vectors we have $a, b \leq 1$, and $|a - b| \leq \varepsilon$ by the triangle inequality. So $|a^2 - b^2| = |a - b| (a + b) \leq 2 \varepsilon$.
 :::
 
-So a circuit with $s$ gates tolerates an error of $\frac{1}{100 s}$ in each gate: the probability of acceptance changes by at most $\frac{1}{50}$. The errors only add, although the vector has $2^m$ entries.
+So a circuit with $s$ gates tolerates an error of $\frac{1}{100 s}$ in each gate: the probability of acceptance changes by at most $\frac{1}{50}$.
 
 Which sets of gates give the same class? The following theorem is from Y. Shi's paper [@shi2003, Theorem 1.1]. We state it without a proof, and no proof in this book uses it.
 
 ::: theorem thm:bqpc-shi (Shi, stated) {lean="none: Mathlib has no quantum circuits; stated without a proof"}
 Let $U$ be an orthogonal matrix with $2^k$ rows, and let $\varepsilon > 0$. There are $r \geq 0$, a state $\lvert e \rangle$ of $r$ qubits and a circuit $Q$ of Hadamard gates and Toffoli gates on $k + r$ qubits with the following property. For all states $\lvert \psi \rangle$ of $k$ qubits, $Q \lvert \psi \rangle \lvert e \rangle$ and $(U \lvert \psi \rangle) \lvert e \rangle$ have a difference of length at most $\varepsilon$. A circuit of the same two gates makes $\lvert e \rangle$ from a basis state.
 :::
-
-The theorem speaks about real matrices. At the end of the chapter we replace complex gates by real ones, with one more qubit.
 
 ## Error reduction
 
@@ -79,8 +75,6 @@ The set of the pairs $\langle x, r \rangle$ for which $r$ has more ones than zer
 Each measurement is wrong with probability at most $\frac13$. If the majority is wrong, then at least $\frac{k}{2}$ measurements are wrong. This is at least $\frac{k}{6}$ more than the mean. By Hoeffding's inequality (@thm:hoeffding), the probability is at most
 $$ \exp \Bigl( - \frac{2 (k/6)^2}{k} \Bigr) = e^{-k/18} = e^{-q(n)} < 2^{-q(n)} . $$
 :::
-
-Measuring at the end was enough, although $k$ results take part in the vote. This is as for the coins: Toffoli gates act on the words, and the squares of the amplitudes move with the words.
 
 ::: check chk:bqpc-class
 1. For $n = 0$ there is one word $x$, the empty word. What must the circuit $Q_0$ do if this word is in $A$?

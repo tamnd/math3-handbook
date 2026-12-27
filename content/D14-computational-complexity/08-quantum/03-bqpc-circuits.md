@@ -34,7 +34,7 @@ A [[quantum-circuit|**quantum circuit**]] on $m$ qubits is a finite sequence of 
 
 For the linear map of a circuit $Q$ we also write $Q$. If we apply the inverse gates in the opposite order, we get the inverse map $Q^{-1}$. For Hadamard and Toffoli gates this is the same list of gates, read from the end.
 
-A simulator needs only two loops. In the program the qubit $q$ is the bit $q$ of the index `x`, and `x | 1<<q` is the word with a $1$ at this place.
+In the program the qubit $q$ is the bit $q$ of the index `x`, and `x | 1<<q` is the word with a $1$ at this place.
 
 ```go file=examples/D14/quantum/quantum.go region=gates
 // State has the amplitudes of the basis states of some qubits. Qubit q is bit q of the index.
@@ -70,7 +70,7 @@ The vector has $2^m$ entries, so this simulation takes exponential space. It is 
 
 ## Classical circuits without garbage
 
-A Boolean circuit loses information: from $a \wedge b = 0$ we cannot find $a$ and $b$. Toffoli gates cannot lose information. They keep the inputs, and they add the result to a further bit. The intermediate results are *garbage*. For a classical machine garbage does no harm. For us it does, since paths cancel only if they end in the same word, and garbage makes the words different. The solution is to compute, copy the result, and compute backwards (@fig:bqpc-uncompute).
+A Boolean circuit loses information: from $a \wedge b = 0$ we cannot find $a$ and $b$. Toffoli gates cannot lose information. They keep the inputs, and they add the result to a further bit. The intermediate results are *garbage*. Garbage does harm, since paths cancel only if they end in the same word, and garbage makes the words different. The solution is to compute, copy the result, and compute backwards (@fig:bqpc-uncompute).
 
 ::: figure fig:bqpc-uncompute {fig=d14-bqpc-uncompute width=1}
 The circuit of @lem:bqpc-reversible. Each line stands for some qubits, and time runs from left to right. The first box fills the work qubits, the middle gates add the result to $y$, and the last box clears the work qubits.
@@ -94,11 +94,11 @@ for all $x \in \{0, 1\}^n$ and $y \in \{0, 1\}^l$.
 *The last part.* Now apply $Q_1^{-1}$. The qubits that $Q_1$ reads or changes have the same values as after $Q_1$, since the copy changed only qubits of $y$. So $\lvert w \rangle$ goes back to $\lvert 0^s \rangle$.
 :::
 
-By linearity @eq:bqpc-reversible holds also for sums: $Q$ sends $\sum_x a_x \lvert x \rangle \lvert 0^l \rangle$ to $\sum_x a_x \lvert x \rangle \lvert C(x) \rangle$, together with the unchanged work qubits. A circuit computes $C$ "for all $x$ at once" in this sense. But a measurement shows only one of the words $x$ and its value.
+By linearity @eq:bqpc-reversible holds also for sums: $Q$ sends $\sum_x a_x \lvert x \rangle \lvert 0^l \rangle$ to $\sum_x a_x \lvert x \rangle \lvert C(x) \rangle$, together with the unchanged work qubits. But a measurement shows only one of the words $x$ and its value.
 
 ## Circuits from machines
 
-We need such circuits for all input lengths, and a machine must write them. In Chapter 6 a table of a run gives a circuit. We use one statement from there. For $D \in \mathrm{P}$ there is a machine that writes, from $1^m$ and in polynomial time, a Boolean circuit $C_m$ with $m$ inputs and with $C_m(u) = 1$ exactly if $u \in D$, for all $u \in \{0, 1\}^m$. It follows from @lem:ckts-table, since a machine with one tape decides $D$ in polynomial time.
+A machine must write such circuits for all input lengths. We use one statement from Chapter 6. For $D \in \mathrm{P}$ there is a machine that writes, from $1^m$ and in polynomial time, a Boolean circuit $C_m$ with $m$ inputs and with $C_m(u) = 1$ exactly if $u \in D$, for all $u \in \{0, 1\}^m$. It follows from @lem:ckts-table, since a machine with one tape decides $D$ in polynomial time.
 
 ::: theorem thm:bqpc-classical (Classical computation in quantum circuits) {lean="none: Mathlib has no classes defined by time and no quantum circuits"}
 Let $D \in \mathrm{P}$, and let $p$ be a polynomial with values in $\{0, 1, 2, \dots\}$. A machine writes from $1^n$, in polynomial time, a number $w$ and a circuit $Q$ of Toffoli gates such that for all $x \in \{0, 1\}^n$, $r \in \{0, 1\}^{p(n)}$ and $b \in \{0, 1\}$

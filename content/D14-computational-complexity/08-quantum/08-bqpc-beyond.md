@@ -2,7 +2,7 @@
 title: Beyond the hierarchy?
 ---
 
-Simon's problem compares $\mathrm{BQP}$ with machines that toss coins. Now we compare it with $\mathrm{NP}$ and with the hierarchy $\mathrm{PH}$, in a problem without an oracle and in one with an oracle.
+Now we compare $\mathrm{BQP}$ with $\mathrm{NP}$ and with the hierarchy $\mathrm{PH}$.
 
 ## Factoring
 
@@ -40,7 +40,7 @@ After a last Hadamard gate on the control qubit the part with the control letter
 :::
 
 ::: example ex:bqpc-forrelation (Two bits)
-Let $n = 2$ and $f(x) = (-1)^{x_1 x_2}$, so $f$ has the values $1, 1, 1, -1$. The $16$ terms of the sum for $\Phi(f, f)$ add up to $8$, so $\Phi(f, f) = 1$, and the result is $0$ with probability $1$. For the constant function $g = 1$ the sum is $4$, and $\Phi(f, g) = \frac12$. The result is $0$ with probability $\frac34$. The function `ForrelationTest` of our Go package runs the circuit and gives the same numbers.
+Let $n = 2$ and $f(x) = (-1)^{x_1 x_2}$, so $f$ has the values $1, 1, 1, -1$. The $16$ terms of the sum for $\Phi(f, f)$ add up to $8$, so $\Phi(f, f) = 1$, and the result is $0$ with probability $1$. For the constant function $g = 1$ the sum is $4$, and $\Phi(f, g) = \frac12$. The result is $0$ with probability $\frac34$.
 :::
 
 So $k$ rounds, with a fixed $k$, separate the pairs with $\Phi(f, g) \geq \frac35$ from the pairs with $|\Phi(f, g)| \leq \frac{1}{100}$. In the first case the probability of the result $0$ is at least $0.8$, and in the second case at most $0.505$. S. Aaronson and A. Ambainis proved that a randomized algorithm needs at least $c \, \frac{\sqrt N}{\log N}$ questions for this, with $N = 2^n$ and a constant $c > 0$ [@aaronsonambainis2018, Theorem 1].
@@ -51,7 +51,7 @@ So $k$ rounds, with a fixed $k$, separate the pairs with $\Phi(f, g) \geq \frac3
 There is a set $A$ with $\mathrm{BQP}^A \not\subseteq \mathrm{PH}^A$.
 :::
 
-Here $\mathrm{PH}^A$ is the union of the levels with the oracle $A$. R. Raz and A. Tal [@raztal2022] give a random choice of the inputs that a quantum algorithm tells from uniform inputs, with one question and with an advantage of order $\frac{1}{\log N}$. Boolean circuits of constant depth and quasi-polynomial size cannot do this. The step from such circuits to $\mathrm{PH}$ replaces the quantifiers by gates $\vee$ and $\wedge$ whose inputs are answers of the oracle. S. Aaronson had shown in 2010 that such an oracle follows from a conjecture about circuits of constant depth [@aaronson2010]. The theorem is about an oracle. It does not say that $\mathrm{BQP} \not\subseteq \mathrm{PH}$.
+Here $\mathrm{PH}^A$ is the union of the levels with the oracle $A$. R. Raz and A. Tal [@raztal2022] give a random choice of the inputs that a quantum algorithm tells from uniform inputs, with one question and with an advantage of order $\frac{1}{\log N}$. Boolean circuits of constant depth and quasi-polynomial size cannot do this. S. Aaronson had shown in 2010 that such an oracle follows from a conjecture about circuits of constant depth [@aaronson2010]. The theorem does not say that $\mathrm{BQP} \not\subseteq \mathrm{PH}$ without an oracle.
 
 ## What we have proved
 
@@ -61,14 +61,12 @@ Here $\mathrm{PH}^A$ is the union of the levels with the oracle $A$. R. Raz and 
 The class $\mathrm{BQP}$ among the classes of this book. A line goes from a class up to a larger class. Each inclusion has a proof in Chapters 1 to 8.
 :::
 
-With $\mathrm{P} \subseteq \mathrm{BPP} \subseteq \mathrm{BQP} \subseteq \mathrm{PP} \subseteq \mathrm{PSPACE}$ a proof of $\mathrm{BPP} \neq \mathrm{BQP}$ would also prove $\mathrm{P} \neq \mathrm{PSPACE}$. The oracles show what a proof cannot look like. A statement *holds with every oracle* if it stays true when all its classes get the same oracle $A$, for each $A$.
+With $\mathrm{P} \subseteq \mathrm{BPP} \subseteq \mathrm{BQP} \subseteq \mathrm{PP} \subseteq \mathrm{PSPACE}$ a proof of $\mathrm{BPP} \neq \mathrm{BQP}$ would also prove $\mathrm{P} \neq \mathrm{PSPACE}$. A statement *holds with every oracle* if it stays true when all its classes get the same oracle $A$, for each $A$.
 
 1. $\mathrm{BQP} \subseteq \mathrm{BPP}$ does not hold with every oracle (@cor:bqpc-simon-oracle).
 2. $\mathrm{NP} \subseteq \mathrm{BQP}$ does not hold with every oracle (@cor:bqpc-np-oracle).
 3. $\mathrm{BQP} \subseteq \mathrm{PH}$ does not hold with every oracle, by the stated @thm:bqpc-raz-tal.
 4. The opposite statements $\mathrm{BQP} \not\subseteq \mathrm{BPP}$ and $\mathrm{NP} \not\subseteq \mathrm{BQP}$ do not hold with every oracle. Take $A = \mathrm{TQBF}$. By @thm:phie-baker-gill-solovay $\mathrm{P}^A = \mathrm{NP}^A = \mathrm{PSPACE}$. A machine in polynomial space can go through all coins of a $\mathrm{PP}$ machine and decide its questions to $\mathrm{TQBF}$. So $\mathrm{BQP}^A \subseteq \mathrm{PP}^A \subseteq \mathrm{PSPACE} = \mathrm{P}^A$, and all these classes are equal.
-
-The next chapter studies proofs that hold with every oracle.
 
 ::: check chk:bqpc-beyond
 1. Let $n = 1$, $f = (1, 1)$ and $g = (1, -1)$, as values at $0$ and $1$. Compute $\Phi(f, g)$ and the probability of the result $0$.

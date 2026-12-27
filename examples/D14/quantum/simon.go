@@ -20,6 +20,8 @@ func Round(n int, f func(uint64) uint64, rng *rand.Rand) uint64 {
 	return psi.Measure(rng) & (1<<n - 1)
 }
 
+// endregion simon
+
 // Simon runs k rounds. It returns the only nonzero word that fulfils all equations y.s = 0 if the
 // rank is n-1, and 0 otherwise. The second value is the rank.
 func Simon(n, k int, f func(uint64) uint64, rng *rand.Rand) (s uint64, rank int) {
@@ -46,8 +48,6 @@ func Simon(n, k int, f func(uint64) uint64, rng *rand.Rand) (s uint64, rank int)
 	}
 	return s, rank
 }
-
-// endregion simon
 
 // Hidden returns a function on words of n bits with f(x) = f(x') exactly if x' is x or x xor s.
 func Hidden(n int, s uint64, rng *rand.Rand) func(uint64) uint64 {

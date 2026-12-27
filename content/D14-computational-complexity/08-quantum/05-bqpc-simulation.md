@@ -26,8 +26,6 @@ We use induction over the number of gates. With no gate there is one path, the e
 The square of the sum in the first formula is $\sum \sigma(y) \sigma(y')$ over all pairs with $e(y) = e(y') = z$. A pair adds $1$ if the signs are equal, and $-1$ if not. We take the sum over all $z$ with the letter $1$ at $q$.
 :::
 
-The pairs come from the square. In a machine with coins one path accepts. Here two paths must meet, and each path meets itself.
-
 ::: example ex:bqpc-eight-paths (Eight paths)
 Start with $\lvert 000 \rangle$. Apply $H$ to the first qubit, $H$ to the second qubit, a Toffoli gate that flips the third qubit if the first two are $1$, and $H$ to the first qubit again. A path has the letters $y_1, y_2, y_3$. Its end is the word with the letters $y_3$, $y_2$ and $y_1 y_2$, and its sign is $(-1)^{y_1 y_3}$. @fig:bqpc-sum shows the eight paths. The amplitudes are $\frac{1}{\sqrt8}$ times
 $$ 000 : 2 , \qquad 100 : 1 - 1 = 0 , \qquad 010 : 1 , \qquad 011 : 1 , \qquad 110 : 1 , \qquad 111 : -1 . $$
@@ -49,19 +47,18 @@ $\mathrm{BQP} \subseteq \mathrm{PP}$. So $\mathrm{BQP} \subseteq \mathrm{PSPACE}
 ::: proof
 Let $A \in \mathrm{BQP}$ with the circuits $Q_n$. On an input $x$ of length $n$ the machine $M$ writes $Q_n$. If $Q_n$ has no Hadamard gate, $M$ adds one, on a further qubit. This does not change the output qubit. So $h \geq 1$. Now $M$ tosses $2h + 2$ coins and reads them as two words $y, y' \in \{0, 1\}^h$ and two letters $c$ and $d$.
 
-*The case $d = 0$.* The machine follows the paths $y$ and $y'$ from the start word $x \, 0^w \, 11$. If $e(y) = e(y')$ and the output letter of this word is $1$, then $M$ accepts for equal signs and rejects for different signs. For all other pairs $M$ accepts exactly if $c = 1$. So a pair of $E$ has two accepting values of $c$, a pair of $O$ has none, and each other pair has one. The number of accepted words $(y, y', c)$ is
-$$ 2 E + (4^h - E - O) = 4^h + (E - O) . $$
+*The case $d = 0$.* The machine follows the paths $y$ and $y'$ from the start word $x \, 0^w \, 11$. If $e(y) = e(y')$ and the output letter of this word is $1$, then $M$ accepts for equal signs and rejects for different signs. For all other pairs $M$ accepts exactly if $c = 1$. So a pair of $E$ has two accepting values of $c$, a pair of $O$ has none, and each other pair has one. So $M$ accepts $2 E + (4^h - E - O) = 4^h + (E - O)$ of the words $(y, y', c)$.
 
 *The case $d = 1$.* Of the $2 \cdot 4^h$ words $(y, y', c)$ the machine accepts exactly $4^h - 2^{h-1}$. For this it reads $y y'$ as a binary number, and it accepts if $c = 0$ and this number is at least $2^{h-1}$. Here we need $h \geq 1$.
 
 *Together.* Of the $4 \cdot 4^h$ words, $M$ accepts $2 \cdot 4^h + (E - O) - 2^{h-1}$. This is more than half of them exactly if $E - O > 2^{h-1}$. By @eq:bqpc-pairs this means $\Pr[Q_n(x) = 1] > \frac12$. If $x \in A$, the probability is at least $\frac23$, and if $x \notin A$, it is at most $\frac13$. So $x \in A$ exactly if $M$ accepts with a probability above $\frac12$, and $A \in \mathrm{PP}$. The second sentence follows from $\mathrm{PP} \subseteq \mathrm{PSPACE}$ (@prop:bppr-pp).
 :::
 
-L. Adleman, J. DeMarrais and M.-D. Huang published this bound in 1997 [@adlemandemarrais1997]. The proof uses less than the definition of $\mathrm{BQP}$ gives. It needs only that the probability lies above $\frac12$ for $x \in A$ and not above $\frac12$ for $x \notin A$. For such circuits without a gap the theorem is an equality (@exr:bqpc-threshold).
+L. Adleman, J. DeMarrais and M.-D. Huang published this bound in 1997 [@adlemandemarrais1997]. The proof needs only that the probability lies above $\frac12$ exactly for $x \in A$. For such circuits without a gap the theorem is an equality (@exr:bqpc-threshold).
 
 The bound also holds for each oracle. If a gate permutes the words, a path passes through it as through a Toffoli gate, and $M$ can ask the oracle for the image. We return to this at the end of the next section.
 
-What does the bound say about $\mathrm{NP}$ and $\mathrm{PH}$? The class $\mathrm{PP}$ contains $\mathrm{NP}$, and by Toda's theorem (@thm:shrp-toda, @exr:shrp-pp-oracle) $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{PP}}$. So the theorem gives no relation between $\mathrm{BQP}$ and $\mathrm{NP}$: both lie in $\mathrm{PP}$. The next sections compare the classes with oracles.
+The class $\mathrm{PP}$ contains $\mathrm{NP}$, and by Toda's theorem (@thm:shrp-toda, @exr:shrp-pp-oracle) $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{PP}}$. So both $\mathrm{BQP}$ and $\mathrm{NP}$ lie in $\mathrm{PP}$, and the theorem does not compare them.
 
 ::: check chk:bqpc-simulation
 1. In @ex:bqpc-eight-paths measure the third qubit. What are $E$ and $O$, and what is the probability of the result $1$?

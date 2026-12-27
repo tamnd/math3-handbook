@@ -2,7 +2,7 @@
 title: The limit for search
 ---
 
-A nondeterministic machine finds a certificate among $2^n$ words. A quantum circuit has all $2^n$ words in one state. Does it find the certificate too? We ask it as a question about an oracle: a function $f$ on $N$ places is $1$ at one place, and we want this *marked* place.
+A nondeterministic machine finds a certificate among $2^n$ words. A quantum circuit has all $2^n$ words in one state. Does it find the certificate too? Let a function $f$ on $N$ places be $1$ at one place. We may ask $f$, and we want this *marked* place.
 
 ## Four places, one question
 
@@ -11,9 +11,7 @@ $$ \lvert x \rangle \tfrac{1}{\sqrt2} \bigl( \lvert 0 \rangle - \lvert 1 \rangle
 In the other direction take a sign question that is controlled by a qubit $b$, that is, $\lvert x \rangle \lvert b \rangle \mapsto (-1)^{b f(x)} \lvert x \rangle \lvert b \rangle$. With a Hadamard gate on $b$ before and after it, this is the question of @def:bqpc-query, because $HZH = X$ (@exr:bqpc-hadamard).
 
 ::: example ex:bqpc-four (The marked place among four)
-Let $N = 4$, with the marked word $11$. Two Hadamard gates give the amplitudes $\frac12, \frac12, \frac12, \frac12$. A sign question changes them to
-$$ \tfrac12 , \quad \tfrac12 , \quad \tfrac12 , \quad -\tfrac12 . $$
-Their mean is $\frac14$. Now we reflect each amplitude at the mean: $a$ goes to $2 \cdot \frac14 - a$. This gives $0, 0, 0, 1$. So a measurement shows $11$ with probability $1$, after one question. A classical algorithm may need three questions.
+Let $N = 4$, with the marked word $11$. Two Hadamard gates give the amplitudes $\frac12, \frac12, \frac12, \frac12$. A sign question changes them to $\frac12, \frac12, \frac12, -\frac12$. Their mean is $\frac14$. Now we reflect each amplitude at the mean: $a$ goes to $2 \cdot \frac14 - a$. This gives $0, 0, 0, 1$. So a measurement shows $11$ with probability $1$, after one question. A classical algorithm may need three questions.
 :::
 
 The reflection at the mean is a map that we can build. Let $\lvert u \rangle = 2^{-n/2} \sum_x \lvert x \rangle$. The mean of the amplitudes $a_x$ is $2^{-n/2} \, (\lvert u \rangle \cdot \lvert \psi \rangle)$. So the reflection is $\lvert \psi \rangle \mapsto 2 (\lvert u \rangle \cdot \lvert \psi \rangle) \lvert u \rangle - \lvert \psi \rangle$. It keeps $\lvert u \rangle$ and multiplies all vectors orthogonal to $\lvert u \rangle$ with $-1$. We get it with $H$ on each qubit, then the sign $-1$ for all words $x \neq 0^n$, and $H$ on each qubit again.
@@ -45,7 +43,7 @@ func Grover(n, t int, marked uint64) float64 {
 }
 ```
 
-After $t$ steps the marked place has the probability $\sin^2 ((2t + 1) \theta)$ with $\sin \theta = \frac{1}{\sqrt N}$ (@exr:bqpc-grover). For $N = 1024$ and $t = 25$ the program and the formula give $0.99946$. In general about $\frac{\pi}{4} \sqrt N$ questions are enough. After more steps the probability falls again. A classical search in a random order needs about $\frac{N}{2}$ questions on average.
+After $t$ steps the marked place has the probability $\sin^2 ((2t + 1) \theta)$ with $\sin \theta = \frac{1}{\sqrt N}$ (@exr:bqpc-grover). For $N = 1024$ and $t = 25$ the program and the formula give $0.99946$. In general about $\frac{\pi}{4} \sqrt N$ questions are enough. A classical search in a random order needs about $\frac{N}{2}$ questions on average.
 
 ## No algorithm is much better
 
@@ -56,7 +54,7 @@ Let $S \subseteq \{0, 1\}^n$ have $N \geq 1$ elements. Take a circuit that asks 
 2. Suppose that the circuit accepts with probability at least $\frac23$ for each function with one mark $x \in S$, and with probability at most $\frac13$ for the function without a mark. Then $T \geq \frac{1}{12} \sqrt N$.
 :::
 
-This is the [[bbbv-theorem|**hybrid lower bound for quantum search**]] [@bennett1997a]. The idea is to look at the run without a mark and to ask how much each question looks at the place $x$. All places share one vector of length $1$ in each question. So there is a place at which the run hardly looks, and a mark at this place makes little difference. We change the answers one question after the other; the runs between the two are the hybrids.
+This is the [[bbbv-theorem|**hybrid lower bound for quantum search**]] [@bennett1997a]. The idea is to look at the run without a mark and to ask how much each question looks at the place $x$. All places share one vector of length $1$ in each question. So there is a place at which the run hardly looks, and a mark at this place makes little difference.
 
 ::: proof
 *The weights.* Let $\lvert \varphi_i \rangle$ be the state before the question number $i$ in the run without a mark. Let $w_i(x)$ be the sum of the squares of its amplitudes for the basis words that ask $f(x)$ in this question, with the control letter $1$. The parts for different $x$ have no common word, so
@@ -73,7 +71,7 @@ The sum over $x \in S$ and @eq:bqpc-weights give Part 1.
 
 The bound and Grover's algorithm agree up to a constant factor. The place $x$ is chosen after the circuit. For a fixed $x$ there is a circuit that asks only $f(x)$.
 
-Now take the $2^n$ words of length $n$ as places. A circuit that only asks needs at least $\frac{1}{12} \, 2^{n/2}$ questions. In this sense a quantum computer does not try all certificates at once. The theorem says nothing about an algorithm that reads a formula and uses its form.
+Now take the $2^n$ words of length $n$ as places. A circuit that only asks needs at least $\frac{1}{12} \, 2^{n/2}$ questions. In this sense a quantum computer does not try all certificates at once.
 
 ## NP and BQP with an oracle
 

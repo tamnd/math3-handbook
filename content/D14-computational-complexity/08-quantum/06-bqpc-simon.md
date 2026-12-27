@@ -7,14 +7,12 @@ Now we give a problem where the signs win. The input is a function that we can o
 ## Questions
 
 ::: definition def:bqpc-query (Quantum query) {lean="none: Mathlib has no quantum circuits"}
-Let $f : \{0, 1\}^n \to \{0, 1\}^l$. A [[quantum-query|**quantum query**]] or *question* to $f$ is the gate on $n + l$ qubits with
-$$ \lvert x \rangle \lvert y \rangle \mapsto \lvert x \rangle \lvert y \oplus f(x) \rangle . $$
-For a set $A \subseteq \{0, 1\}^*$ and $k \geq 0$, a question to $A$ is the gate $\lvert u \rangle \lvert b \rangle \mapsto \lvert u \rangle \lvert b \oplus A(u) \rangle$ on $k + 1$ qubits, with $u \in \{0, 1\}^k$, where $A(u) = 1$ if $u \in A$ and $A(u) = 0$ if not.
+Let $f : \{0, 1\}^n \to \{0, 1\}^l$. A [[quantum-query|**quantum query**]] or *question* to $f$ is the gate $\lvert x \rangle \lvert y \rangle \mapsto \lvert x \rangle \lvert y \oplus f(x) \rangle$ on $n + l$ qubits. For a set $A \subseteq \{0, 1\}^*$ and $k \geq 0$, a question to $A$ is the gate $\lvert u \rangle \lvert b \rangle \mapsto \lvert u \rangle \lvert b \oplus A(u) \rangle$ on $k + 1$ qubits, with $u \in \{0, 1\}^k$, where $A(u) = 1$ if $u \in A$ and $A(u) = 0$ if not.
 
 The class $\mathrm{BQP}^A$ is defined as in @def:bqpc-bqp, but the circuits may also contain questions to $A$. The machine that writes the circuits has no oracle.
 :::
 
-The gate permutes the words, so it is an orthogonal matrix, and it is its own inverse. By linearity one question acts on a sum of words. The size of a circuit and the number of its questions are polynomial in $n$, and so are the lengths $k$. For a randomized algorithm a question is a word $x$ with the answer $f(x)$. It may choose the next question after it has seen the answers.
+The gate permutes the words, so it is an orthogonal matrix, and it is its own inverse. For a randomized algorithm a question is a word $x$ with the answer $f(x)$. It may choose the next question after it has seen the answers.
 
 For words $x, y$ of length $n$ let $x \cdot y$ be the sum $x_1 y_1 + \dots + x_n y_n$ modulo $2$. If we apply $H$ to each of $n$ qubits, a word $x$ goes to a product of $n$ states, and we multiply out:
 $$ \lvert x \rangle \mapsto 2^{-n/2} \sum_{y \in \{0, 1\}^n} (-1)^{x \cdot y} \lvert y \rangle . $$ {#eq:bqpc-hadamard-all}
@@ -49,7 +47,7 @@ It is $0$ if $s \cdot y = 1$, and $\pm 2^{1-n}$ if $s \cdot y = 0$. There are $2
 *Let $s = 0^n$.* Then each amplitude is $\pm 2^{-n}$, and there are $2^n$ values. Each $y$ has the probability $2^{-n}$, and $V_s$ contains all words.
 :::
 
-Two paths to the same $\lvert y \rangle \lvert v \rangle$ go through $x$ and through $x \oplus s$. They cancel if $s \cdot y = 1$. No one has to know $s$ for this.
+Two paths to the same $\lvert y \rangle \lvert v \rangle$ go through $x$ and through $x \oplus s$. They cancel if $s \cdot y = 1$.
 
 ::: example ex:bqpc-simon-three (Three bits)
 Let $n = 3$ and $s = 110$. Then $s \cdot y = y_1 + y_2$ modulo $2$, and the results are $000$, $001$, $110$ and $111$, each with probability $\frac14$. In the cube of all words they form a plane (@fig:bqpc-simon-lines). The results $001$ and $111$ together give the equations $s_3 = 0$ and $s_1 + s_2 + s_3 = 0$. So $s$ is $000$ or $110$.
@@ -77,7 +75,7 @@ The algorithm finds the solutions $t$ of the $n + 2$ equations $t \cdot y = 0$ b
 The space $V_s$ has the dimension $n$ if $s = 0^n$, and $n - 1$ if not. If the results span $V_s$, the solutions are the words orthogonal to $V_s$, and these are $0^n$ and $s$. So the answer is right. By @lem:bqpc-span the results do not span $V_s$ with probability less than $2^{n - (n+2)} = \frac14$.
 :::
 
-This is the algorithm, on the simulator. The function `Query` applies one question to `f`, and `Measure` measures all qubits.
+This is one round on the simulator. The function `Query` applies one question to `f`, and `Measure` measures all qubits.
 
 ```go file=examples/D14/quantum/simon.go region=simon
 // Round is one round of Simon's algorithm: a random word y with y.s = 0 for the hidden word s of f.
@@ -92,36 +90,9 @@ func Round(n int, f func(uint64) uint64, rng *rand.Rand) uint64 {
     }
     return psi.Measure(rng) & (1<<n - 1)
 }
-
-// Simon runs k rounds. It returns the only nonzero word that fulfils all equations y.s = 0 if the
-// rank is n-1, and 0 otherwise. The second value is the rank.
-func Simon(n, k int, f func(uint64) uint64, rng *rand.Rand) (s uint64, rank int) {
-    row := make([]uint64, n) // row[i] is 0 or has its highest bit at the place i
-    for range k {
-        y := Round(n, f, rng)
-        for i := n - 1; i >= 0 && y != 0; i-- {
-            if y>>i&1 == 1 {
-                if row[i] == 0 {
-                    row[i] = y
-                    rank++
-                }
-                y ^= row[i]
-            }
-        }
-    }
-    if rank != n-1 {
-        return 0, rank
-    }
-    for i := range n { // the place without a row is the free bit of s
-        if row[i] == 0 || bits.OnesCount64(row[i]&s)%2 == 1 {
-            s |= 1 << i
-        }
-    }
-    return s, rank
-}
 ```
 
-The slice `row` keeps the equations in the form of a triangle. After $n - 1$ independent equations one place `i` has no row. There the program sets the bit of `s`, and the rows below give the other bits.
+The function `Simon` of the package runs the rounds and solves the equations.
 
 ## Machines with coins
 
@@ -132,12 +103,10 @@ If $q \geq 2^n$, the claim is true. So let $q < 2^n$. We may assume that the alg
 
 *Two random functions.* Choose different words $z_1, z_2, \dots, z_q$ of length $n$ at random, and fix the coins of the algorithm. In the first case let $s = 0^n$, and let $f$ be a random permutation. Then we can give the word $z_i$ as the answer to question number $i$. Let $x_1, \dots, x_q$ be the questions in this run. In the second case let $s$ be uniform in the $2^n - 1$ nonzero words, independent of all $z_i$ and of the coins, and let $f$ be a random function with the promise for $s$. Each new pair $\{x, x \oplus s\}$ gets a random new value. So we can give $z_i$ as the answer to question number $i$ again, as long as no two questions differ by $s$.
 
-*The difference.* If $s$ is none of the words $x_i \oplus x_j$ with $i < j$, the two runs are equal. The $x_i$ do not depend on $s$. There are at most $\frac{q (q-1)}{2}$ such words, so the runs differ with probability at most
-$$ \delta = \frac{q (q-1)}{2 \, (2^n - 1)} . $$
-The algorithm says "$s = 0^n$" with probability at least $\frac23$ in the first case, and with probability at most $\frac13$ in the second case. This holds for each $f$, so also for a random $f$. Hence $\frac13 \leq \delta$.
+*The difference.* If $s$ is none of the words $x_i \oplus x_j$ with $i < j$, the two runs are equal. The $x_i$ do not depend on $s$. There are at most $\frac{q (q-1)}{2}$ such words, so the runs differ with probability at most $\delta = \frac{q (q-1)}{2 (2^n - 1)}$. The algorithm says "$s = 0^n$" with probability at least $\frac23$ in the first case, and with probability at most $\frac13$ in the second case. This holds for each $f$, so also for a random $f$. Hence $\frac13 \leq \delta$.
 :::
 
-D. R. Simon published the algorithm in 1997 [@simon1997]. For $n = 20$ the quantum algorithm needs $22$ questions. The theorem says that an algorithm with coins needs at least $837$. With $1024$ different random questions one finds two words with the same value with probability $0.393$, and with $1206$ the probability is above $\frac12$. This is the birthday problem.
+D. R. Simon published the algorithm in 1997 [@simon1997]. For $n = 20$ the quantum algorithm needs $22$ questions. The theorem says that an algorithm with coins needs at least $837$. This is the birthday problem: $1024$ different random questions find two words with the same value with probability $0.393$, and $1206$ with probability above $\frac12$.
 
 ## An oracle
 
@@ -159,7 +128,7 @@ where $n_0 = 0$. Now let $f_{n_i}$ run through all functions with the promise, a
 The later stages change $A$ only in words of length $2 n_k > p_i(n_i)$ with $k > i$, and $M_i$ on $1^{n_i}$ never asks such a word. So also with the final $A$ the machine $M_i$ does not decide $L$ with error at most $\frac13$. Each stage is a finite search, so $A$ is decidable.
 :::
 
-Each promise holds for all $n$, so $L$ is defined for every input. By the remark after @thm:bqpc-pp we have $\mathrm{BQP}^A \subseteq \mathrm{PP}^A$ for each $A$, where $M$ asks the oracle when a path passes a question. A proof of $\mathrm{BQP} = \mathrm{BPP}$ that stays valid with every oracle would contradict the corollary.
+By the remark after @thm:bqpc-pp we have $\mathrm{BQP}^A \subseteq \mathrm{PP}^A$ for each $A$, where $M$ asks the oracle when a path passes a question. A proof of $\mathrm{BQP} = \mathrm{BPP}$ that stays valid with every oracle would contradict the corollary.
 
 ::: check chk:bqpc-simon
 1. Let $n = 3$ and $s = 111$. Which results $y$ can occur?
