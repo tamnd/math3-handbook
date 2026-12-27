@@ -50,7 +50,7 @@ The first inequality is the hypothesis for $\lambda[n] < \lambda$ and the number
 
 A hydra is a finite object with a code number, and so is a battle with finitely many steps. A cut is a primitive recursive operation on code numbers. So "the battle from $h$ at stage 1 with the head on the right is over after $k$ steps" is a formula $r(h, k) = 0$ of $\mathsf{PRA}$ without quantifiers. The sentence
 $$ \forall h \, \exists k \; r(h, k) = 0 $$ {#eq:indp-hydra-right}
-says that Hercules wins all battles from stage 1 with this strategy. For all strategies together we use the finite bound of the last section. *For each hydra $h$ there is a number $k$ such that each battle from $h$ at stage 1 is over after at most $k$ steps.* This is also a sentence of arithmetic, since the battles with $k$ steps are finitely many finite objects.
+says that Hercules wins all battles from stage 1 with this strategy. For all strategies together we use the finite bound of the last section. *For each hydra $h$ there is a number $k$ such that each battle from $h$ at stage 1 is over after at most $k$ steps*. This is also a sentence of arithmetic, since the battles with $k$ steps are finitely many finite objects.
 
 ::: theorem thm:indp-hydra-unprovable (The hydra and $\mathsf{PA}$) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
 Let $h_n$ be the hydra in order with the code $e_{n + 1} + n$: a path with $n + 3$ edges, and to the right of it $n$ heads on the root. The battle from $h_n$ at stage 1 with the head on the right ends at a stage larger than $F_{\varepsilon_0}(n)$.

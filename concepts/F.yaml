@@ -7975,13 +7975,13 @@
   forms:
     en: [relatively large sets]
   home: F13/06-independence/06-indp-ramsey
-  prerequisites: [infinite-ramsey-theorem]
+  prerequisites: [pigeonhole-principle]
 - id: paris-harrington-principle
   term:
     en: Paris-Harrington principle
     vi: nguyên lý Paris-Harrington
   home: F13/06-independence/06-indp-ramsey
-  prerequisites: [relatively-large-set, infinite-ramsey-theorem]
+  prerequisites: [relatively-large-set, konig-lemma]
 - id: orderable-group
   term:
     en: orderable group

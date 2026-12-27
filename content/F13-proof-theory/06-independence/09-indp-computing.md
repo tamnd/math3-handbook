@@ -151,7 +151,7 @@ For the colouring of @sec:indp-paris-harrington there are functions `Difference`
 
 ::: check chk:indp-computing
 
-1. The function `Next` never sees a number of the sequence. What does it need to know besides the code?
+1. The function `Next` never sees the numbers of the sequence. What does it need to know besides the code?
 2. In step 5 of @alg:indp-hydra, what happens if the copies are put at the left end of the branches of $q$? Is the ordinal affected? Is @eq:indp-right-cut?
 3. The search for the interval from 3 to 9 finds 7230 colourings. How many colourings of the pairs of 7 numbers are there in all?
 :::
