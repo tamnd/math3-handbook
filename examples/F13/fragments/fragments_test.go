@@ -175,7 +175,7 @@ func TestSideFormula(t *testing.T) {
 	y, v := V("y"), V("v")
 	big := exists("w", atom("less", N(8), V("w")))
 	some := func(x *Term) Line { return exists("w", atom("P", x, V("w"))) }
-		small := atom("less", N(8), v).Not()
+	small := atom("less", N(8), v).Not()
 	a := Exists(Fact(atom("P", y, v).Not(), small.Not(), atom("P", Fn("S", y), Fn("+", v, v))), some(Fn("S", y)), Fn("+", v, v))
 	b := Exists(Fact(small, atom("less", N(8), v)), big, v)
 	step := Forall(CutOn(b, a, small), some(y).Not(), "v") // the test 8 < v comes first
