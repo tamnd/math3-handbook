@@ -19,7 +19,7 @@ holds for all $x \in K$. If each proper subset of $C$ fits, then @eq:tuni-cover 
 :::
 
 ::: proof
-If the inequality fails, then $x_j = 1$ for all $j \in C$, and $ax > b$. Now let each proper subset of $C$ fit. For $i \in C$ the incidence vector of $C \setminus \{i\}$ is in $K_C$ and satisfies the inequality with equality. These $\lvert C \rvert$ points are affinely independent: their differences to the incidence vector of $C$ are the vectors $-e_i$, and the vector of $C$ itself is not on the hyperplane. So the face has the dimension $\lvert C \rvert - 1$.
+If the inequality fails, then $x_j = 1$ for all $j \in C$, and $ax > b$. Now let each proper subset of $C$ fit. For $i \in C$ the incidence vector of $C \setminus \{i\}$ is in $K_C$ and satisfies the inequality with equality. These $\lvert C \rvert$ points are $\chi^C - e_i$, and they are affinely independent, since the vectors $e_i$ are. So the face has the dimension $\lvert C \rvert - 1$.
 :::
 
 We call $C$ a *smallest cover* if each proper subset fits. The example has seven of them:
@@ -59,14 +59,14 @@ Let $G = (V, E)$ be a graph without loops. The independent sets of $G$ are the s
 - If the vertices of $Q$ are pairwise adjacent, then $x(Q) \le 1$. This is a *clique inequality*.
 - If $C$ is a cycle with $2k + 1$ vertices, then $x(V(C)) \le k$. This is an *odd cycle inequality*. We get it by one rounding from the edges of $C$ with the weights $\frac12$.
 
-In @exr:tuni-clique-rounds you get the clique inequalities by several rounds. In @exr:tuni-odd-cycles you separate the odd cycle inequalities with shortest paths. For the clique inequalities the separation is NP-hard; we state this without proof [@wolsey2020, Chapter 9].
+In @exr:tuni-clique-rounds you get the clique inequalities by several rounds. In @exr:tuni-odd-cycles you separate the odd cycle inequalities with shortest paths. For the clique inequalities the separation is NP-hard. If all entries of $x$ are $\frac1k$, the question is if $G$ has more than $k$ pairwise adjacent vertices, that is, if the complement of $G$ has an independent set of this size (@prop:ckl-independent-set).
 
 ::: pitfall pit:tuni-cover (A cover belongs to one row)
 A cover inequality is valid for the whole program, because each row of the program must hold. But a lifted coefficient is computed for one row and for *all* unknowns that are still free. If some unknowns were fixed before the lifting, the inequality is valid only for the points with these fixed values.
 :::
 
 ::: check chk:tuni-valid
-1. Which cover inequality does the point $(\frac12, 1, 1, 0, \frac38)$ violate?
+1. Which cover inequality does the point $(\frac57, 1, 1, 0, 0)$ violate?
 2. Lift the cover inequality of $\{1, 2, 3\}$ with the thing 5.
 3. Why must each thing fit if we want $\operatorname{conv} K$ to have the dimension $n$?
 4. Which inequality of a cycle with three vertices is a clique inequality and an odd cycle inequality?

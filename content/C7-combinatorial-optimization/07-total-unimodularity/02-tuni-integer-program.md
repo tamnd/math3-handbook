@@ -32,16 +32,13 @@ $$ P_I = \operatorname{conv} (P \cap \mathbb{Z}^n) . $$
 ::: proposition prop:tuni-integer-hull (The integer hull of a bounded polyhedron) {lean="none: a short consequence of the proposition on hulls of finite sets"}
 Let $P \subseteq \mathbb{R}^n$ be a bounded polyhedron. Then $P_I$ is a polytope, and all its corners are integer points of $P$. If $P$ contains an integer point, then for each row $c$
 $$ \max \{cx : x \in P \cap \mathbb{Z}^n\} = \max \{cx : x \in P_I\} . $$
-Moreover $P$ is an integral polyhedron if and only if $P = P_I$.
 :::
 
 ::: proof
 A bounded set contains only finitely many integer points. So $P_I$ is the hull of a finite set, which is a polytope. A corner of the hull of a set is a point of this set. The equation is @prop:pldy-linear-over-hull.
-
-A bounded polyhedron is the hull of its corners (@prop:cvxs-minkowski-weyl-bounded), and its minimal faces are its corners (@thm:pldy-faces). If $P$ is integral, all corners are integer points, so $P \subseteq P_I$. The other inclusion always holds, since $P$ is convex. If $P = P_I$, then the corners of $P$ are the corners of $P_I$, and these are integer points. If $P$ is empty, both sides of the claim are true.
 :::
 
-So an integer program over a bounded polyhedron *is* a linear program, over another polyhedron. The difficulty has moved: we need the inequalities of $P_I$. For the workshop one new inequality is enough. The line through $(0, 5)$ and $(3, 3)$ is $2x + 3y = 15$, and
+A bounded polyhedron $P$ is integral exactly if $P = P_I$, as we saw in @sec:pldy-integral. In any case an integer program over a bounded polyhedron *is* a linear program, over another polyhedron. The difficulty has moved: we need the inequalities of $P_I$. For the workshop one new inequality is enough. The line through $(0, 5)$ and $(3, 3)$ is $2x + 3y = 15$, and
 $$ P_I = \{(x, y) : x, y \ge 0, \ x + y \le 6, \ 2x + 3y \le 15\} . $$
 For other problems there are a great many inequalities. In most cases nobody knows them all.
 

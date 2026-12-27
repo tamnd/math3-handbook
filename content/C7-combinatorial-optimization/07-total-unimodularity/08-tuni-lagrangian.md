@@ -41,7 +41,7 @@ Let $v$ be the right side of @eq:tuni-geoffrion. For each $x \in Q_I$ with $Ax \
 
 Let $v$ be finite. By @prop:pldy-duality the program $\max \{cx : Ax \le b, \ C'x \le d'\}$ attains $v$, and its dual has an optimal solution $\lambda, \mu \ge 0$ with $\lambda A + \mu C' = c$ and $\lambda b + \mu d' = v$. For this $\lambda$ and each $x \in Q_I$ we have $(c - \lambda A)x = \mu C'x \le \mu d'$. So $L(\lambda) \le \lambda b + \mu d' = v$, and the infimum is attained.
 
-Since $Q_I \subseteq Q$, the number is at most $\operatorname{lp}$. If $Q$ is integral, then $Q_I = Q$ (for a bounded $Q$ by @prop:tuni-integer-hull; in general each nonempty face contains an integer point, so all linear functions have the same supremum on $Q$ and $Q_I$). For equations the dual unknowns $\lambda$ are free, and the proof is the same.
+Since $Q_I \subseteq Q$, the number is at most $\operatorname{lp}$. If $Q$ is integral, then $Q_I = Q$. For a bounded $Q$ this is in @sec:pldy-integral, and for the general case see [@schrijver1986, Chapter 16]. For equations the dual unknowns $\lambda$ are free, and the proof is the same.
 :::
 
 So the bound of Lagrange is never worse than the linear relaxation (Geoffrion [@geoffrion1974]). It has a chance to be better only if the easy polyhedron is *not* integral. In the example the easy set is a knapsack, and the hull of its 19 points is smaller than its linear relaxation. If the easy part is a flow, a matching in a bipartite graph or a spanning tree, given by an integral system, then the best bound is $\operatorname{lp}$. Even then it can be a good way to *compute* $\operatorname{lp}$, because a combinatorial algorithm replaces the simplex method.
