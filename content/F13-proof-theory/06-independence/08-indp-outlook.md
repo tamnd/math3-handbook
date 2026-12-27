@@ -59,7 +59,7 @@ They do give a measure. The end of the Goodstein sequences costs an induction up
 
 ::: check chk:indp-outlook
 
-1. Is a path with three nodes embeddable in a star with one center as the root and three leaves? Is it embeddable in a path with five nodes?
+1. Take a path with three nodes and the root at one end. Is it embeddable in a star with the root at the center and three leaves? Is it embeddable in a path with five nodes and the root at one end?
 2. Compute $|1000|_h$ for $h = 1, 2, 3$, and $\operatorname{inv}(1000)$.
 3. Which of these sentences have the form "for each $x$ there is a $y$" with a condition that a program can check: Goldbach's conjecture, "there are infinitely many twin primes", @eq:indp-goodstein?
 :::
