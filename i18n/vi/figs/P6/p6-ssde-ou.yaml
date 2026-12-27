@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ssde-ou.py in Vietnamese.
+alt:
+  p6-ssde-ou: "Hai ô hình. Ô thứ nhất vẽ mười quỹ đạo lởm chởm cùng xuất phát từ 2 và rơi về phía 0 trong khoảng hai đơn vị thời gian, rồi đi lang thang quanh 0 giữa khoảng -2 và 2. Một đường cong trơn nét liền, là trung bình, giảm từ 2 đến gần 0. Hai đường cong nét đứt ở hai bên đường này tạo thành một dải: đường trên lên đến khoảng 2.4 rồi giảm về khoảng 1.4, và đường dưới giảm về khoảng -1.4. Ô thứ hai vẽ một biểu đồ tần suất hình chuông có tâm tại 0, các đỉnh cột đi theo một mật độ chuẩn trơn có độ cao khoảng 0.56."

@@ -1,7 +1,7 @@
 ---
 title: "Tích tự do"
 source: content/G5-algebraic-topology/03-van-kampen/02-svk-free-product.md
-source_hash: "f352a4d5"
+source_hash: "ee4af083"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $(G_\alpha)_{\alpha \in A}$ là một họ các nhóm. Một *từ* là mộ
 
 ::: definition def:svk-free-product (Tích tự do)
 Cho $(G_\alpha)_{\alpha \in A}$ là một họ các nhóm, với các $G_\alpha$ được lấy rời nhau. **Tích tự do** $\mathop{\ast}_{\alpha} G_\alpha$ là tập các từ rút gọn, với phép nhân $u \cdot v = \operatorname{red}(u v)$, dạng rút gọn của từ nối $u v$. Với hai nhóm, ta viết $G \ast H$.
+:::
+
+::: lean def:svk-free-product
 :::
 
 Định nghĩa cần hai sự kiện: mỗi từ chỉ có một dạng rút gọn, để $\operatorname{red}$ có nghĩa, và phép nhân tuân theo các luật nhóm. Chứng minh giống chứng minh mà A3 đưa ra cho $F(S)$ (@thm:pres-reduced-unique), với các chữ cái $g \in G_\alpha$ thay cho các chữ cái $s^{\pm 1}$.
@@ -32,6 +35,9 @@ Với một từ $w = (g_1, \dots, g_m)$, đặt $L_w = L_{g_1} \circ \dots \cir
 Với $u, v, w$ rút gọn, các từ $(u \cdot v) \cdot w$ và $u \cdot (v \cdot w)$ đều là dạng rút gọn của từ $u v w$, nên chúng bằng nhau. Từ rỗng là một phần tử đơn vị. Từ $(g_1, \dots, g_m, g_m^{-1}, \dots, g_1^{-1})$ rút gọn về $()$ từ giữa ra ngoài. Cuối cùng, $\iota_\alpha(g) \cdot \iota_\alpha(h) = \operatorname{red}((g, h)) = \iota_\alpha(g h)$, và $\iota_\alpha(g) = ()$ chỉ khi $g = 1$.
 :::
 
+::: lean prop:svk-reduced-words
+:::
+
 Ta đồng nhất $G_\alpha$ với ảnh của nó qua $\iota_\alpha$. Khi đó từ rút gọn $(g_1, \dots, g_m)$ là tích $g_1 g_2 \cdots g_m$. Vậy tích tự do được sinh bởi hợp của các $G_\alpha$. Mỗi phần tử khác $1$ được viết theo đúng một cách thành một tích $g_1 \cdots g_m$ với mỗi $g_i \neq 1$ và các thừa số kề nhau thuộc các nhóm khác nhau. Đây là *dạng chuẩn tắc* của phần tử ấy.
 
 Với một tích tự do của các nhóm cyclic, dạng chuẩn tắc được tìm bằng một lần duyệt qua từ, như A3 làm với nhóm tự do (@alg:pres-reduce). Cho $s_j$ sinh một nhóm cyclic cấp $n_j$, với $n_j = 0$ khi nhóm vô hạn. Một *âm tiết* là một lũy thừa $s_j^e$ với $s_j^e \neq 1$, và ta lấy $0 < e < n_j$ khi $n_j > 0$.
@@ -48,6 +54,9 @@ Mỗi bước giữ nguyên phần tử được gọi tên bởi ngăn xếp n�
 
 ::: theorem thm:svk-free-product-universal (Tính chất phổ dụng)
 Cho $H$ là một nhóm, và cho $\varphi_\alpha \colon G_\alpha \to H$ là một đồng cấu với mỗi $\alpha$. Có đúng một đồng cấu $\varphi \colon \mathop{\ast}_{\alpha} G_\alpha \to H$ với $\varphi \circ \iota_\alpha = \varphi_\alpha$ với mỗi $\alpha$.
+:::
+
+::: lean thm:svk-free-product-universal
 :::
 
 Đồng cấu ấy buộc phải là $\varphi(g_1 \cdots g_m) = \varphi_{\alpha_1}(g_1) \cdots \varphi_{\alpha_m}(g_m)$, vì các $G_\alpha$ sinh ra nhóm. Chứng minh rằng công thức này cho một đồng cấu là @exr:svk-universal-proof. Vậy tích tự do là đối tích của các $G_\alpha$ trong phạm trù các nhóm, như F6 đã tìm ra bằng một phép trình bày.
@@ -81,6 +90,9 @@ Tích tự do không đặt quan hệ nào giữa các thừa số. Khi hai nhó
 ::: definition def:svk-amalgam (Tích hỗn hợp)
 Cho $i_1 \colon H \to G_1$ và $i_2 \colon H \to G_2$ là các đồng cấu. Cho $N$ là bao đóng chuẩn tắc trong $G_1 \ast G_2$ của các phần tử $i_1(h)\, i_2(h)^{-1}$ với $h \in H$. **Tích tự do hỗn hợp** của $G_1$ và $G_2$ trên $H$ là
 $$ G_1 \ast_H G_2 = (G_1 \ast G_2) / N . $$
+:::
+
+::: lean def:svk-amalgam
 :::
 
 Ký hiệu che đi các ánh xạ $i_1$ và $i_2$, nhưng nhóm này phụ thuộc vào chúng. Với $H = 1$, nhóm $N$ tầm thường và $G_1 \ast_H G_2 = G_1 \ast G_2$. Nhóm này có tính chất phổ dụng riêng. Cho $\varphi_1 \colon G_1 \to G$ và $\varphi_2 \colon G_2 \to G$ là các đồng cấu với $\varphi_1 i_1 = \varphi_2 i_2$. Theo @thm:svk-free-product-universal, chúng cho một đồng cấu $G_1 \ast G_2 \to G$, và đồng cấu này triệt tiêu mỗi $i_1(h) i_2(h)^{-1}$, nên triệt tiêu $N$. Theo @prop:hom-universal, nó chuyển qua thương, theo đúng một cách. Vậy $G_1 \ast_H G_2$ là đối tích thớ của $i_1$ và $i_2$ trong phạm trù các nhóm, theo nghĩa của F6.

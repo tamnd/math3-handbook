@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N7-functional-analysis/11-banach-algebras/exercises.md
-source_hash: "909a7c3c"
+source_hash: "b6efa437"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,4 +130,7 @@ Dùng @alg:gelf-inverse cho $f = a + \cos t$ với $a > 1$.
 
 ::: exercise exr:gelf-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `A` là một đại số Banach phức và `a : A`. Chứng minh công thức Gelfand của @prop:gelf-radius ở dạng `(‖a ^ n‖₊ : ℝ≥0∞) ^ (1 / n : ℝ)` dần tới `spectralRadius ℂ a`. Hãy dùng `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`. Sau đó chứng minh rằng `spectralRadius ℂ a` nhiều nhất bằng `‖a ^ (n + 1)‖₊ ^ (1 / (n + 1))` khi `‖1‖ = 1`.
+:::
+
+::: lean exr:gelf-lean
 :::

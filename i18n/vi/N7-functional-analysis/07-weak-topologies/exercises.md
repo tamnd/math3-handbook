@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/07-weak-topologies/exercises.md
-source_hash: "0695bc7c"
+source_hash: "a1c8a1be"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,4 +132,7 @@ Dùng @alg:wtop-empirical với $x_0 = 0$.
 
 ::: exercise exr:wtop-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `E` là một không gian định chuẩn thực. Chứng minh rằng hình cầu đơn vị đóng của đối ngẫu là compact theo tôpô yếu-sao, như trong @thm:wtop-alaoglu. Dùng `WeakDual.isCompact_closedBall (𝕜 := ℝ) 0 1`.
+:::
+
+::: lean exr:wtop-lean
 :::

@@ -4902,6 +4902,78 @@
     vi: []
   home: P5/07-channel-capacity/08-cpty-redundancy
   prerequisites: [channel-capacity, divergence-finite-laws]
+- id: fano-inequality
+  term:
+    en: Fano's inequality
+    vi: bất đẳng thức Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/02-cnvs-inequality
+  prerequisites: [conditional-entropy-variable, information-markov-triple]
+- id: channel-code
+  term:
+    en: channel code
+    vi: mã cho kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [discrete-memoryless-channel]
+- id: maximal-error-code
+  term:
+    en: maximal error of a code
+    vi: sai số lớn nhất của một mã
+  forms:
+    en: [maximal error of the code]
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code]
+- id: achievable-rate
+  term:
+    en: achievable rate
+    vi: tốc độ đạt được
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code, maximal-error-code]
+- id: weak-converse
+  term:
+    en: weak converse
+    vi: phần đảo yếu
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/04-cnvs-converse
+  prerequisites: [fano-inequality, channel-code, channel-capacity]
+- id: feedback-code
+  term:
+    en: feedback code
+    vi: mã có phản hồi
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/05-cnvs-feedback
+  prerequisites: [channel-code]
+- id: strong-converse
+  term:
+    en: strong converse
+    vi: phần đảo mạnh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/06-cnvs-strong-converse
+  prerequisites: [channel-code, channel-capacity]
+- id: fano-method
+  term:
+    en: Fano's method
+    vi: phương pháp Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/07-cnvs-minimax
+  prerequisites: [fano-inequality]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
@@ -5469,3 +5541,157 @@
     vi: []
   home: P7/03-unbiased-estimation/09-unbi-random-effects
   prerequisites: [random-effects-model]
+- id: stochastic-differential-equation
+  term:
+    en: stochastic differential equation
+    vi: phương trình vi phân ngẫu nhiên
+  forms:
+    en: [stochastic differential equations, SDE]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [ito-integral, differential-equation, brownian-motion]
+- id: strong-solution-sde
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [stochastic-differential-equation, filtration]
+- id: pathwise-uniqueness
+  term:
+    en: pathwise uniqueness
+    vi: tính duy nhất theo quỹ đạo
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [strong-solution-sde]
+- id: stochastic-flow
+  term:
+    en: stochastic flow
+    vi: luồng ngẫu nhiên
+  forms:
+    en: [stochastic flows]
+    vi: []
+  home: P6/05-strong-solutions/04-ssde-flows
+  prerequisites: [strong-solution-sde, kolmogorov-chentsov-theorem]
+- id: geometric-brownian-motion
+  term:
+    en: geometric Brownian motion
+    vi: chuyển động Brown hình học
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/06-ssde-linear
+  prerequisites: [stochastic-differential-equation, stochastic-exponential]
+- id: euler-maruyama-scheme
+  term:
+    en: Euler-Maruyama scheme
+    vi: lược đồ Euler-Maruyama
+  forms:
+    en: [scheme of Euler and Maruyama]
+    vi: []
+  home: P6/05-strong-solutions/09-ssde-euler
+  prerequisites: [stochastic-differential-equation, euler-method]
+# P7 Mathematical Statistics, Chapter 4
+- id: generalized-neyman-pearson-lemma
+  term:
+    en: generalized Neyman-Pearson lemma
+    vi: bổ đề Neyman-Pearson suy rộng
+  forms:
+    en: []
+    vi: []
+  home: P7/04-optimal-tests/02-umpt-generalized
+  prerequisites: [neyman-pearson-lemma, randomized-test]
+- id: unbiased-test
+  term:
+    en: unbiased test
+    vi: kiểm định không chệch
+  forms:
+    en: [unbiased tests]
+    vi: []
+  home: P7/04-optimal-tests/04-umpt-unbiased
+  prerequisites: [power-function, significance-level]
+- id: umpu-test
+  term:
+    en: uniformly most powerful unbiased test
+    vi: kiểm định không chệch mạnh nhất đều
+  forms:
+    en: [uniformly most powerful unbiased tests, uniformly most powerful unbiased, UMPU, UMPU test, UMPU tests]
+    vi: []
+  home: P7/04-optimal-tests/04-umpt-unbiased
+  prerequisites: [unbiased-test, uniformly-most-powerful-test]
+- id: similar-test
+  term:
+    en: similar test
+    vi: kiểm định đồng dạng
+  forms:
+    en: [similar tests]
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [unbiased-test, exponential-family]
+- id: neyman-structure
+  term:
+    en: Neyman structure
+    vi: cấu trúc Neyman
+  forms:
+    en: []
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [similar-test, boundedly-complete-statistic, sufficient-statistic]
+- id: conditional-test
+  term:
+    en: conditional test
+    vi: kiểm định có điều kiện
+  forms:
+    en: [conditional tests]
+    vi: []
+  home: P7/04-optimal-tests/05-umpt-nuisance
+  prerequisites: [neyman-structure, regular-conditional-distribution]
+- id: invariant-test
+  term:
+    en: invariant test
+    vi: kiểm định bất biến
+  forms:
+    en: [invariant tests]
+    vi: []
+  home: P7/04-optimal-tests/07-umpt-invariance
+  prerequisites: [randomized-test]
+- id: maximal-invariant
+  term:
+    en: maximal invariant
+    vi: bất biến cực đại
+  forms:
+    en: [maximal invariants]
+    vi: []
+  home: P7/04-optimal-tests/07-umpt-invariance
+  prerequisites: [invariant-test]
+- id: uniformly-most-accurate-confidence-set
+  term:
+    en: uniformly most accurate confidence set
+    vi: tập tin cậy chính xác nhất đều
+  forms:
+    en: [uniformly most accurate confidence sets, uniformly most accurate]
+    vi: []
+  home: P7/04-optimal-tests/08-umpt-confidence
+  prerequisites: [confidence-interval, uniformly-most-powerful-test]
+- id: hellinger-affinity
+  term:
+    en: affinity
+    vi: độ tương hợp
+  forms:
+    en: [affinities]
+    vi: []
+  home: P7/04-optimal-tests/09-umpt-hellinger
+  prerequisites: [density]
+- id: hellinger-distance
+  term:
+    en: Hellinger distance
+    vi: khoảng cách Hellinger
+  forms:
+    en: [Hellinger distances]
+    vi: []
+  home: P7/04-optimal-tests/09-umpt-hellinger
+  prerequisites: [hellinger-affinity, total-variation-distance]

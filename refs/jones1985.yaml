@@ -1,0 +1,12 @@
+key: jones1985
+type: article
+authors: [Vaughan F. R. Jones]
+title: A polynomial invariant for knots via von Neumann algebras
+journal: Bulletin of the American Mathematical Society
+volume: 12
+number: 1
+year: 1985
+pages: 103-111
+doi: 10.1090/S0273-0979-1985-15304-2
+open: true
+note: Defines a polynomial of a link from a trace on representations of the braid groups.

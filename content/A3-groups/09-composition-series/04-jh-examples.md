@@ -58,6 +58,9 @@ of $G$ with $|G_i| = p^{n-i}$. In particular, every composition factor of $G$ is
 We use induction on $n$. For $n = 0$ there is nothing to prove. Let $n \geq 1$. The center $Z(G)$ has more than one element (@prop:act-p-group-center), and its order is a power of $p$, so by Cauchy's theorem (@thm:act-cauchy) it has an element $z$ of order $p$. The subgroup $N = \langle z \rangle$ is normal in $G$, since $z$ commutes with every element. The quotient $G/N$ has order $p^{n-1}$. By the induction hypothesis it has normal subgroups $G/N = Q_0 \supseteq \dots \supseteq Q_{n-1} = \{N\}$ with $|Q_i| = p^{n-1-i}$. By the correspondence theorem, $Q_i = G_i/N$ for a normal subgroup $G_i$ of $G$ that contains $N$, and $|G_i| = p \cdot |Q_i| = p^{n-i}$. Put $G_n = \{e\}$. Each factor has order $p$, so it is $\mathbb{Z}/p$, which is simple.
 :::
 
+::: lean prop:jh-p-group-series
+:::
+
 For $D_4$, of order 8, the proof starts from the center $\langle r^2 \rangle$, and it can give the series of @fig:jh-p-group-series. All three steps are normal in $D_4$, not only in the term before.
 
 ::: figure fig:jh-p-group-series {fig=a3-jh-p-group-series width=0.9}

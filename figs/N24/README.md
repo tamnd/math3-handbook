@@ -4,25 +4,26 @@ Written by `mhb figs --index --volume N24`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="n24-fdet-circle.svg" width="220" alt="n24-fdet-circle"><br>n24-fdet-circle | [n24-fdet-circle.py `circle`](n24-fdet-circle.py#L40) | fig:fdet-circle | [N24-integral-equations/02-fredholm-determinant/08-fdet-regularized.md:19](../../content/N24-integral-equations/02-fredholm-determinant/08-fdet-regularized.md#L19) |
+| <img src="n24-fdet-coefficients.svg" width="220" alt="n24-fdet-coefficients"><br>n24-fdet-coefficients | [n24-fdet-coefficients.py `coefficients`](n24-fdet-coefficients.py#L61) | fig:fdet-coefficients | [N24-integral-equations/02-fredholm-determinant/04-fdet-series.md:108](../../content/N24-integral-equations/02-fredholm-determinant/04-fdet-series.md#L108) |
+| <img src="n24-fdet-degenerate.svg" width="220" alt="n24-fdet-degenerate"><br>n24-fdet-degenerate | [n24-fdet-degenerate.py `degenerate`](n24-fdet-degenerate.py#L44) | fig:fdet-degenerate | [N24-integral-equations/02-fredholm-determinant/02-fdet-degenerate.md:48](../../content/N24-integral-equations/02-fredholm-determinant/02-fdet-degenerate.md#L48) |
+| <img src="n24-fdet-hadamard.svg" width="220" alt="n24-fdet-hadamard"><br>n24-fdet-hadamard | [n24-fdet-hadamard.py `hadamard`](n24-fdet-hadamard.py#L51) | fig:fdet-hadamard | [N24-integral-equations/02-fredholm-determinant/04-fdet-series.md:19](../../content/N24-integral-equations/02-fredholm-determinant/04-fdet-series.md#L19) |
+| <img src="n24-fdet-matrices.svg" width="220" alt="n24-fdet-matrices"><br>n24-fdet-matrices | [n24-fdet-matrices.py `matrices`](n24-fdet-matrices.py#L44) | fig:fdet-matrices | [N24-integral-equations/02-fredholm-determinant/01-fdet-opening.md:16](../../content/N24-integral-equations/02-fredholm-determinant/01-fdet-opening.md#L16) |
+| <img src="n24-fdet-multiplicity.svg" width="220" alt="n24-fdet-multiplicity"><br>n24-fdet-multiplicity | [n24-fdet-multiplicity.py `multiplicity`](n24-fdet-multiplicity.py#L23) | fig:fdet-multiplicity | [N24-integral-equations/02-fredholm-determinant/06-fdet-products.md:67](../../content/N24-integral-equations/02-fredholm-determinant/06-fdet-products.md#L67) |
+| <img src="n24-fdet-resolvent.svg" width="220" alt="n24-fdet-resolvent"><br>n24-fdet-resolvent | [n24-fdet-resolvent.py `resolvent`](n24-fdet-resolvent.py#L47) | fig:fdet-resolvent | [N24-integral-equations/02-fredholm-determinant/05-fdet-minor.md:46](../../content/N24-integral-equations/02-fredholm-determinant/05-fdet-minor.md#L46) |
+| <img src="n24-fdet-sine.svg" width="220" alt="n24-fdet-sine"><br>n24-fdet-sine | [n24-fdet-sine.py `sine`](n24-fdet-sine.py#L39) | fig:fdet-sine | [N24-integral-equations/02-fredholm-determinant/index.md:7](../../content/N24-integral-equations/02-fredholm-determinant/index.md#L7) |
+| <img src="n24-fdet-weak.svg" width="220" alt="n24-fdet-weak"><br>n24-fdet-weak | [n24-fdet-weak.py `weak`](n24-fdet-weak.py#L55) | fig:fdet-weak | [N24-integral-equations/02-fredholm-determinant/03-fdet-alternative.md:60](../../content/N24-integral-equations/02-fredholm-determinant/03-fdet-alternative.md#L60) |
 | <img src="n24-front-chapter-graph.svg" width="220" alt="n24-front-chapter-graph"><br>n24-front-chapter-graph | [n24-front-chapter-graph.py `chapter_graph`](n24-front-chapter-graph.py#L192) | fig:n24-chapter-graph | [N24-integral-equations/00-front/01-n24-how-to-use.md:17](../../content/N24-integral-equations/00-front/01-n24-how-to-use.md#L17) |
-| <img src="n24-hske-decay.svg" width="220" alt="n24-hske-decay"><br>n24-hske-decay | [n24-hske-decay.py `decay`](n24-hske-decay.py#L30) |  |  |
-| <img src="n24-hske-ellipse.svg" width="220" alt="n24-hske-ellipse"><br>n24-hske-ellipse | [n24-hske-ellipse.py `ellipses`](n24-hske-ellipse.py#L35) |  |  |
-| <img src="n24-hske-jentzsch.svg" width="220" alt="n24-hske-jentzsch"><br>n24-hske-jentzsch | [n24-hske-jentzsch.py `jentzsch`](n24-hske-jentzsch.py#L46) |  |  |
-| <img src="n24-hske-modes.svg" width="220" alt="n24-hske-modes"><br>n24-hske-modes | [n24-hske-modes.py `modes`](n24-hske-modes.py#L28) |  |  |
-| <img src="n24-hske-picard.svg" width="220" alt="n24-hske-picard"><br>n24-hske-picard | [n24-hske-picard.py `picard`](n24-hske-picard.py#L34) |  |  |
-| <img src="n24-hske-rank.svg" width="220" alt="n24-hske-rank"><br>n24-hske-rank | [n24-hske-rank.py `rank`](n24-hske-rank.py#L36) |  |  |
-| <img src="n24-hske-smooth.svg" width="220" alt="n24-hske-smooth"><br>n24-hske-smooth | [n24-hske-smooth.py `smooth`](n24-hske-smooth.py#L33) |  |  |
-| <img src="n24-hske-tikhonov.svg" width="220" alt="n24-hske-tikhonov"><br>n24-hske-tikhonov | [n24-hske-tikhonov.py `tikhonov`](n24-hske-tikhonov.py#L42) |  |  |
-| <img src="n24-hske-weyl.svg" width="220" alt="n24-hske-weyl"><br>n24-hske-weyl | [n24-hske-weyl.py `weyl`](n24-hske-weyl.py#L26) |  |  |
+| <img src="n24-volt-comparison.svg" width="220" alt="n24-volt-comparison"><br>n24-volt-comparison | [n24-volt-comparison.py `comparison`](n24-volt-comparison.py#L40) | fig:volt-comparison | [N24-integral-equations/01-volterra-equations/05-volt-comparison.md:21](../../content/N24-integral-equations/01-volterra-equations/05-volt-comparison.md#L21) |
+| <img src="n24-volt-first-kind.svg" width="220" alt="n24-volt-first-kind"><br>n24-volt-first-kind | [n24-volt-first-kind.py `first_kind`](n24-volt-first-kind.py#L38) | fig:volt-first-kind | [N24-integral-equations/01-volterra-equations/06-volt-first-kind.md:38](../../content/N24-integral-equations/01-volterra-equations/06-volt-first-kind.md#L38) |
+| <img src="n24-volt-half-plane.svg" width="220" alt="n24-volt-half-plane"><br>n24-volt-half-plane | [n24-volt-half-plane.py `half_plane`](n24-volt-half-plane.py#L45) | fig:volt-half-plane | [N24-integral-equations/01-volterra-equations/08-volt-paley-wiener.md:98](../../content/N24-integral-equations/01-volterra-equations/08-volt-paley-wiener.md#L98) |
+| <img src="n24-volt-iterated.svg" width="220" alt="n24-volt-iterated"><br>n24-volt-iterated | [n24-volt-iterated.py `iterated`](n24-volt-iterated.py#L26) | fig:volt-iterated | [N24-integral-equations/01-volterra-equations/03-volt-resolvent.md:73](../../content/N24-integral-equations/01-volterra-equations/03-volt-resolvent.md#L73) |
+| <img src="n24-volt-lamps.svg" width="220" alt="n24-volt-lamps"><br>n24-volt-lamps | [n24-volt-lamps.py `lamps`](n24-volt-lamps.py#L34) | fig:volt-lamps | [N24-integral-equations/01-volterra-equations/index.md:7](../../content/N24-integral-equations/01-volterra-equations/index.md#L7) |
+| <img src="n24-volt-mittag.svg" width="220" alt="n24-volt-mittag"><br>n24-volt-mittag | [n24-volt-mittag.py `mittag`](n24-volt-mittag.py#L35) | fig:volt-mittag | [N24-integral-equations/01-volterra-equations/04-volt-weak.md:103](../../content/N24-integral-equations/01-volterra-equations/04-volt-weak.md#L103) |
+| <img src="n24-volt-renewal.svg" width="220" alt="n24-volt-renewal"><br>n24-volt-renewal | [n24-volt-renewal.py `renewal`](n24-volt-renewal.py#L40) | fig:volt-renewal | [N24-integral-equations/01-volterra-equations/09-volt-renewal.md:63](../../content/N24-integral-equations/01-volterra-equations/09-volt-renewal.md#L63) |
+| <img src="n24-volt-triangle.svg" width="220" alt="n24-volt-triangle"><br>n24-volt-triangle | [n24-volt-triangle.py `triangle`](n24-volt-triangle.py#L16) | fig:volt-triangle | [N24-integral-equations/01-volterra-equations/02-volt-memory.md:15](../../content/N24-integral-equations/01-volterra-equations/02-volt-memory.md#L15) |
+| <img src="n24-volt-weak.svg" width="220" alt="n24-volt-weak"><br>n24-volt-weak | [n24-volt-weak.py `weak`](n24-volt-weak.py#L37) | fig:volt-weak | [N24-integral-equations/01-volterra-equations/04-volt-weak.md:55](../../content/N24-integral-equations/01-volterra-equations/04-volt-weak.md#L55) |
 
 ## Figures no text uses
 
-- n24-hske-decay
-- n24-hske-ellipse
-- n24-hske-jentzsch
-- n24-hske-modes
-- n24-hske-picard
-- n24-hske-rank
-- n24-hske-smooth
-- n24-hske-tikhonov
-- n24-hske-weyl
+None.

@@ -6,7 +6,7 @@ Let $A$ be a real $m \times n$ matrix of full column rank, and $x_{\mathrm{LS}}$
 
 ## CGNR and CGNE
 
-::: definition def:cgm-cgnr (CGNR)
+::: definition def:cgm-cgnr (CGNR) {lean="none: a definition of an algorithm by a change of the pseudocode of alg:cgm-cg"}
 **CGNR**, also called **CGLS**, is @alg:cgm-cg applied to $A^{\mathsf T} A x = A^{\mathsf T} b$ from $x_0 = 0$, with each product $A^{\mathsf T} A p$ computed as $A^{\mathsf T} (A p)$ and the residual $r_k = b - A x_k$ updated instead of $A^{\mathsf T} r_k$.
 :::
 
@@ -24,7 +24,7 @@ so CGNR minimizes the residual norm over that space. CGNE applies CG to $A A^{\m
 
 The price is the condition number.
 
-::: proposition prop:cgm-cgnr-rate (The rate of CGNR)
+::: proposition prop:cgm-cgnr-rate (The rate of CGNR) {lean="none: it follows from the Chebyshev bound for CG, cor:cgm-kappa-bound, applied to A^T A, which is also not stated"}
 Let $\kappa = \kappa(A) = \sigma_{\max}(A)/\sigma_{\min}(A)$. Then CGNR satisfies
 $$ \lVert A (x_k - x_{\mathrm{LS}}) \rVert \le 2 \Bigl( \frac{\kappa - 1}{\kappa + 1} \Bigr)^{k} \lVert A x_{\mathrm{LS}} \rVert . $$
 :::
@@ -45,13 +45,13 @@ with each $\mu_j, \nu_j > 0$ chosen to make the vector a unit vector. In exact a
 $$ A V_k = U_{k + 1} B_k , $$ {#eq:cgm-gkl-relation}
 where $B_k$ is the $(k + 1) \times k$ lower bidiagonal matrix with the diagonal $\mu_1, \dots, \mu_k$ and the entries $\nu_2, \dots, \nu_{k + 1}$ below it (@exr:cgm-lsqr-cgls).
 
-::: definition def:cgm-lsqr (LSQR)
+::: definition def:cgm-lsqr (LSQR) {lean="none: a definition of an algorithm by the Golub-Kahan bidiagonalization and Givens rotations, and Mathlib has neither"}
 **LSQR** takes $x_k = V_k y_k$, where $y_k$ minimizes $\lVert \nu_1 e_1 - B_k y \rVert$. It solves this small problem by Givens rotations, updated at each step, as GMRES does in Chapter 11.
 :::
 
 By @eq:cgm-gkl-relation and $b = \nu_1 U_{k + 1} e_1$, $\lVert b - A V_k y \rVert = \lVert \nu_1 e_1 - B_k y \rVert$. So LSQR minimizes the residual over the span of $V_k$.
 
-::: theorem thm:cgm-lsqr-cgls (LSQR and CGLS agree)
+::: theorem thm:cgm-lsqr-cgls (LSQR and CGLS agree) {lean="none: the statement compares LSQR and CGLS, def:cgm-lsqr and def:cgm-cgnr, which are algorithms in pseudocode and are not modelled in Lean"}
 Let $A$ have full column rank, and let neither process stop before step $k$. In exact arithmetic the $k$-th iterates of LSQR and of CGLS are equal: both are the unique minimizer of $\lVert b - A x \rVert$ over $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$.
 :::
 

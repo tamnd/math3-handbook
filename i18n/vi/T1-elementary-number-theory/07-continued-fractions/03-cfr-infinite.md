@@ -1,7 +1,7 @@
 ---
 title: Liên phân số vô hạn
 source: content/T1-elementary-number-theory/07-continued-fractions/03-cfr-infinite.md
-source_hash: "8612faa3"
+source_hash: "09efc267"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $x$ là số vô tỉ. Theo @prop:cfr-rational-finite, khai triển của n�
 
 ## Sai số của một phân số hội tụ
 
-::: theorem thm:cfr-error (Sai số của một phân số hội tụ)
+::: theorem thm:cfr-error (Sai số của một phân số hội tụ) {lean="none: thư viện này có một cận trên không ngặt cho sai số của một phân số hội tụ, nhưng không có công thức chính xác cho sai số và các cận dưới và cận trên ngặt"}
 Cho $x$ là số vô tỉ với các phân số hội tụ $p_n/q_n$. Khi đó với $n \geq 0$
 $$
 x - \frac{p_n}{q_n} = \frac{(-1)^n}{q_n (x_{n+1} q_n + q_{n-1})}, \qquad\text{so}\qquad \frac{1}{q_n (q_n + q_{n+1})} < \left| x - \frac{p_n}{q_n} \right| < \frac{1}{q_n q_{n+1}} \leq \frac{1}{q_n^2} .

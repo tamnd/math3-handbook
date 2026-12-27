@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.41pt" height="136.35pt" viewBox="0 0 303.41 136.35">
 <!-- figure p1-cdf-mixed from figs/P1/p1-cdf-mixed.py, function mixed; fig:rv-cdf-mixed -->
-<metadata id="m3-figure">{"name": "p1-cdf-mixed", "source": "figs/P1/p1-cdf-mixed.py", "function": "mixed", "labels": ["fig:rv-cdf-mixed"], "sha256": "5d174a1dc6c0e0e872d8bdeff273b7f44719ad4a981bd45cd626bd38e1337f21", "alt": "A graph on axes from -1 to 3. It is 0 left of 0, jumps at 0 to 1/3 (hollow dot below, full dot above), rises in a straight line to 1 at w = 2, and stays at 1. A brace at the jump is labelled 1/3."}</metadata>
+<metadata id="m3-figure">{"name": "p1-cdf-mixed", "source": "figs/P1/p1-cdf-mixed.py", "function": "mixed", "labels": ["fig:rv-cdf-mixed"], "sha256": "c892178f1604e5ae4de62114002402afa9442e42f887a33bd13cd643caa50169", "alt": "A graph on axes from -1 to 3. It is 0 left of 0, jumps at 0 to 1/3 (hollow dot below, full dot above), rises in a straight line to 1 at w = 2, and stays at 1. A brace at the jump is labelled P(W = 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

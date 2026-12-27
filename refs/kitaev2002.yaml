@@ -1,0 +1,12 @@
+key: kitaev2002
+type: book
+authors: [A. Yu. Kitaev, A. H. Shen, M. N. Vyalyi]
+last_names: [Kitaev, Shen, Vyalyi]
+title: "Classical and Quantum Computation"
+publisher: American Mathematical Society
+series: Graduate Studies in Mathematics 47
+year: 2002
+isbn: 978-0-8218-3229-5
+doi: 10.1090/gsm/047
+open: false
+note: A textbook on classical computation and on quantum computation.

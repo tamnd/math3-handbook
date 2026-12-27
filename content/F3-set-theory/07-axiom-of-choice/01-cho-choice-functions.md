@@ -17,7 +17,7 @@ The axiom of choice (@def:zfc-choice) says that each set of nonempty sets has a 
 A family of five nonempty sets $X_1, \dots, X_5$ and a choice function $f$. The point $f(X_i)$, in colour, is the point that $f$ picks from $X_i$.
 :::
 
-::: proposition prop:cho-forms (Forms of the axiom of choice)
+::: proposition prop:cho-forms (Forms of the axiom of choice) {lean="none: Lean always has the axiom of choice, so an equivalence over ZF has no Lean form, and each form is a theorem of Lean"}
 Over ZF, these statements are equivalent.
 
 1. Each set of nonempty sets has a choice function.
@@ -34,9 +34,6 @@ Over ZF, these statements are equivalent.
 3 implies 4. Let $A = \bigcup \mathcal{F}$. Each $x \in A$ lies in exactly one $X \in \mathcal{F}$, as the sets are disjoint. Let $f(x)$ be that $X$. Then $f \colon A \to \mathcal{F}$ is a surjection, as each $X$ is nonempty. Let $g$ be a right inverse, and let $S$ be the range of $g$. For $X \in \mathcal{F}$, the point $g(X)$ is in $S \cap X$. If $y = g(Y)$ is in $S \cap X$, then $Y = f(y) = X$, so $y = g(X)$.
 
 4 implies 1. Let $\mathcal{F}$ be a set of nonempty sets. The sets $\{X\} \times X$ for $X \in \mathcal{F}$ are nonempty and pairwise disjoint. Let $S$ meet each of them in one pair. Then $S$ is a set of pairs, and it is a function with domain $\mathcal{F}$ and $S(X) \in X$.
-:::
-
-::: lean prop:cho-forms
 :::
 
 A set $S$ as in part 4 is a transversal of $\mathcal{F}$. Part 3 was an exercise of F1, Chapter 5, which proved it with choice (@exr:fun-right-inverse-choice). The proof of 2 implies 3 is that exercise. In the words of Chapter 6, part 2 says that a product of nonzero cardinals is nonzero.

@@ -1,7 +1,7 @@
 ---
 title: Chứng minh tính nguyên tố
 source: content/T1-elementary-number-theory/11-primality-factoring/05-prt-proofs.md
-source_hash: "83780632"
+source_hash: "41adc8c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Cho $n \geq 1$. Khi đó $F_n$ là số nguyên tố khi và chỉ khi $3^{(F_n 
 
 ::: proof
 @sec:rcp-applications đã chứng minh đồng dư thức khi $F_n$ là số nguyên tố. Ngược lại, nếu nó đúng, thì $3^{F_n - 1} \equiv 1$. Ước nguyên tố duy nhất của $F_n - 1 = 2^{2^n}$ là 2, và $3^{(F_n - 1)/2} \equiv -1 \not\equiv 1$. Vậy $F_n$ là số nguyên tố theo @thm:prt-lucas.
+:::
+
+::: lean prop:prt-pepin
 :::
 
 Pépin đưa ra phép thử năm 1877 [@pepin1877]. Nó cần $2^n - 1$ phép bình phương modulo $F_n$. Các **số Fermat** $F_0, \dots, F_4$ là số nguyên tố, và chưa biết số nguyên tố Fermat nào khác.

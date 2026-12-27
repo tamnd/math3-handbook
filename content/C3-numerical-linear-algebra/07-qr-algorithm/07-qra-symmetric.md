@@ -66,7 +66,7 @@ The formula $(D - \lambda_i I)^{-1} z$ loses orthogonality when roots are close 
 $$ z_j^{2} = \frac{\prod_{i} (\lambda_i - d_j)}{\rho \prod_{i \ne j} (d_i - d_j)} . $$ {#eq:qra-gu-eisenstat}
 They put the computed roots into @eq:qra-gu-eisenstat to get a vector $\hat z$, of which the computed roots are the exact eigenvalues. The vectors $(D - \hat\lambda_i I)^{-1} \hat z$ are then orthogonal to working accuracy.
 
-::: proposition prop:qra-cuppen-cost (Cost of divide and conquer)
+::: proposition prop:qra-cuppen-cost (Cost of divide and conquer) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 Let $n = 2^{p}$. If each merge solves its secular equations in $O(n^{2})$ flops and multiplies $Q$ by the eigenvector matrix of $D + \rho z z^{\mathsf T}$ as dense matrices, then the divide and conquer method costs
 $$ \sum_{j = 0}^{p - 1} 2^{j} \Bigl( \frac{n}{2^{j}} \Bigr)^{3} + O(n^{2}) = \frac{4}{3} n^{3} \bigl( 1 - 4^{-p} \bigr) + O(n^{2}) \text{ flops.} $$ {#eq:qra-cuppen-cost}
 :::

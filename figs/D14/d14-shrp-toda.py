@@ -19,10 +19,11 @@ assert ONE == [3 if t % 2 else 0 for t in F]
 assert TWO == [15 if t % 2 else 0 for t in F]
 assert N == 6 and sum(TWO) == 90 and -sum(TWO) % 16 == N
 
-ALT = ("Three rows with eight boxes, one box for each coin word 000 to 111. The first row has the counts 5, 3, 4, 7, 1, 9, 2, 3. "
-       "Six of them are odd, and their boxes are shaded. Arrows with the letter g lead down to the second row, with 3 in "
-       "the shaded boxes and 0 in the others, modulo 4. Arrows lead to the third row, with 15 in the shaded boxes and 0 in the "
-       "others, modulo 16. At the right of the third row stands the sum, 10 modulo 16, which is minus 6.")
+ALT = ("Three rows with eight boxes, one box for each coin word 000 to 111. The first row has the counts 5, 3, 4, 7, "
+       "1, 9, 2, 3. Six of them are odd, and their boxes are shaded. At the right of this row stands N = 6. Arrows "
+       "with the letter g lead down to the second row, with 3 in the shaded boxes and 0 in the others, modulo 4. "
+       "Arrows lead to the third row, with 15 in the shaded boxes and 0 in the others, modulo 16. A note at the "
+       "right of the third row says that the sum is congruent to minus 6.")
 
 
 @figure("d14-shrp-toda", size=(FULL, 2.3), alt=ALT)

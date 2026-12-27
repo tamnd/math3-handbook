@@ -1,0 +1,12 @@
+key: arimoto1973
+type: article
+authors: [Suguru Arimoto]
+title: On the converse to the coding theorem for discrete memoryless channels
+journal: IEEE Transactions on Information Theory
+volume: 19
+number: 3
+year: 1973
+pages: 357-359
+doi: 10.1109/TIT.1973.1055007
+open: false
+note: Gives an exponential bound for the chance of success of codes with a rate above capacity.

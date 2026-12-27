@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-shrp-line.py in Vietnamese.
+'$\mathrm{perm} = 1$': '$\mathrm{perm} = 1$'
+'$\mathrm{perm} = 2$': '$\mathrm{perm} = 2$'
+'$\mathrm{perm} = 3$': '$\mathrm{perm} = 3$'
+alt:
+  d14-shrp-line: "Năm hộp xếp thành một hàng, được nối bằng một đường nằm ngang kéo dài về cả hai phía. Mỗi hộp chứa một ma trận có ba hàng, và phía trên các hộp ghi t = 0, 1, 2, 3, 4. Các hàng là, với t = 0: 1 1 0, 0 1 1, 1 0 0; t = 1: 3 1 3, 3 3 0, 3 2 1; t = 2: 0 1 1, 1 0 4, 0 4 2; t = 3: 2 1 4, 4 2 3, 2 1 3; t = 4: 4 1 2, 2 4 2, 4 3 4. Bên dưới các hộp ghi các vĩnh thức 1, 2, 1, 3, 3. Hộp ứng với t = 0 được tô màu, còn các hộp khác màu trắng."

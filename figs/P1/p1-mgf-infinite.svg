@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.95pt" height="162.33pt" viewBox="0 0 377.95 162.33">
 <!-- figure p1-mgf-infinite from figs/P1/p1-mgf-infinite.py, function mgf_infinite; fig:gf-mgf-infinite -->
-<metadata id="m3-figure">{"name": "p1-mgf-infinite", "source": "figs/P1/p1-mgf-infinite.py", "function": "mgf_infinite", "labels": ["fig:gf-mgf-infinite"], "sha256": "d0b0d8085775f2413351e7a77deda463b6ded4906f55e982d1fc8d0d0c8a6fb1", "alt": "Two panels. (a) Two curves over x from minus 4 to 13: a low bump near 0, and a curve that stays near 0 and then climbs steeply on the right. (b) A smooth skewed density on the positive axis with a peak near 0.37, and a wavy density that swings above and below it, touching 0 several times."}</metadata>
+<metadata id="m3-figure">{"name": "p1-mgf-infinite", "source": "figs/P1/p1-mgf-infinite.py", "function": "mgf_infinite", "labels": ["fig:gf-mgf-infinite"], "sha256": "3b4d3acfdf1bbaf883f65ed0288ebbb33b3ee03569cf880fbe839f50ce95fcd8", "alt": "Two panels. (a) Two curves over x from minus 4 to 13: a low bump near 0, and a curve with a bump of its own near 0 that falls to about 0.15 and then climbs steeply on the right. (b) A smooth skewed density on the positive axis with a peak near 0.37, and a wavy density that swings above and below it, touching 0 several times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

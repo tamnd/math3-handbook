@@ -32,7 +32,7 @@ assert RS.mean() < np.median(RS)
 assert abs(SE - 0.202) < 0.0005 and abs(SE - (1 - R * R) / math.sqrt(N)) < 0.03, SE
 
 ALT = ("Left: a scatter of 15 points rising from lower left to upper right. Right: a histogram of 2000 bootstrap "
-       "correlations between about minus 0.7 and 0.95, with a peak near 0.65 and a long tail to the left. A dashed "
+       "correlations between about minus 0.7 and 0.95, with a peak near 0.6 and a long tail to the left. A dashed "
        "line marks the sample correlation 0.569.")
 
 

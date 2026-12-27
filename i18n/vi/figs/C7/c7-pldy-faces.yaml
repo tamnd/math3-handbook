@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-pldy-faces.py in Vietnamese.
+'(a)~a pyramid': '(a)~một hình chóp'
+'(b)~two corners': '(b)~hai góc'
+'(c)~no corner': '(c)~không có góc'
+alt:
+  c7-pldy-faces: 'Ba hình. (a) Một hình chóp có đáy vuông và năm góc được đánh dấu; bốn mặt hai chiều gặp nhau tại đỉnh chóp. (b) Một miền không bị chặn của mặt phẳng có hai góc được đánh dấu (1, 0) và (0, 1), một đoạn thẳng nối chúng và hai tia dọc theo các trục. (c) Một dải thẳng đứng giữa hai đường nét đứt, không có góc.'

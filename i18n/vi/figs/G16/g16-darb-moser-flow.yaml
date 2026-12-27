@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-darb-moser-flow.py in Vietnamese.
+'(a)~the standard grid and the field $X_1$': '(a)~lưới chuẩn và trường $X_1$'
+'(b)~the image of the grid under $\psi$': '(b)~ảnh của lưới qua $\psi$'
+alt:
+  g16-darb-moser-flow: "Hai hình vuông với các đường lưới thẳng đứng và nằm ngang. Trong hình bên trái các đường cách đều nhau, và các mũi tên nằm ngang chỉ sang trái ở nửa bên trái và sang phải ở nửa bên phải. Trong hình bên phải các dải thẳng đứng hẹp ở cạnh trái và cạnh phải và rộng ở giữa."

@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-rsac-oaep.py in Vietnamese.
+'$k - k_0 \text{ bits}$': '$k - k_0 \text{ bit}$'
+'$k_0 \text{ bits}$': '$k_0 \text{ bit}$'
+alt:
+  c9-rsac-oaep: "Hai nhánh thẳng đứng. Nhánh bên trái bắt đầu bằng khối m, theo sau là k1 bit 0, và kết thúc bằng s. Nhánh bên phải bắt đầu bằng xâu ngẫu nhiên r và kết thúc bằng t. Ở vòng thứ nhất, một hộp G đọc r từ nhánh bên phải, và đầu ra của hộp này được cộng vào nhánh bên trái, nhánh này khi đó mang s. Ở vòng thứ hai, một hộp H đọc s từ nhánh bên trái, và đầu ra của hộp này được cộng vào nhánh bên phải, nhánh này khi đó mang t. Ở dưới cùng, xâu s theo sau là t đi vào hoán vị f, và kết quả là bản mã c."

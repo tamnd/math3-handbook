@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/07-reductions/summary.md
-source_hash: "23b11a60"
+source_hash: "33925789"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 - Tính toàn phần, tính tương đương, việc dừng trên $0$, tính rỗng và việc là hằng $0$ đều không quyết định được, nhờ một chương trình dựng bằng định lý s-m-n (@prop:rice-totality, @prop:rice-equivalence).
 - Định lý Rice: mọi tập chỉ số khác $\emptyset$ và $\mathbb{N}$ đều không quyết định được. Các tính chất của văn bản chương trình hoặc của thời gian chạy của nó không thuộc phạm vi định lý (@def:rice-index-set, @thm:rice-rice, @fig:rice-rice).
 - Bài toán tương ứng Post không quyết định được: thể hiện ứng với một máy có lời giải đúng khi lần chạy dừng. Trên một chữ cái nó quyết định được (@def:rice-pcp, @lem:rice-pcp-run, @thm:rice-pcp, @prop:rice-pcp-unary, @fig:rice-pcp, @fig:rice-pcp-from-tm).
-- Bài toán từ cho nửa nhóm không quyết định được, nhờ một hệ Thue tất định của một máy. Bài toán từ của một nhóm có trình bày hữu hạn nào đó và bài toán lát mặt phẳng cũng không quyết định được (@def:rice-thue-system, @thm:rice-word-semigroups, @thm:rice-word-groups, @thm:rice-tiling, @fig:rice-thue, @fig:rice-wang).
+- Bài toán từ cho nửa nhóm không quyết định được, nhờ một hệ Thue tất định của một máy. Bài toán từ của một nhóm có trình bày hữu hạn nào đó và bài toán lát mặt phẳng cũng không quyết định được, nhưng hai điều này chỉ được phát biểu, không có chứng minh (@def:rice-thue-system, @thm:rice-word-semigroups, @thm:rice-word-groups, @thm:rice-tiling, @fig:rice-thue, @fig:rice-wang).
 - Định lý Church: lần chạy của một máy là một câu bậc nhất hằng đúng logic đúng khi máy dừng, nên tính hằng đúng logic không quyết định được (@prop:rice-tableau-sentence, @thm:rice-church, @fig:rice-tableau).
-- Tính khả tử của các ma trận nguyên $3 \times 3$ và bài toán thứ mười của Hilbert không quyết định được. Mỗi câu hỏi riêng lẻ đều có câu trả lời, và cái không có là một phương pháp đồng nhất (@thm:rice-mortality, @fig:rice-mortality).
+- Tính khả tử của các ma trận nguyên $3 \times 3$ và bài toán thứ mười của Hilbert không quyết định được. Điều thứ nhất chỉ được phát biểu, và Chương 13 chứng minh điều thứ hai. Mỗi câu hỏi riêng lẻ đều có câu trả lời, và cái không có là một phương pháp đồng nhất (@thm:rice-mortality, @fig:rice-mortality).
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |

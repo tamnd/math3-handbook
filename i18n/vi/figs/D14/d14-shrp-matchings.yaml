@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-shrp-matchings.py in Vietnamese.
+alt:
+  d14-shrp-matchings: "Năm hình vẽ xếp thành một hàng. Đầu tiên là một đồ thị hai phía với các chấm x1, x2, x3 ở bên trái và y1, y2, y3 ở bên phải. Các đường màu đen nối x1 với cả ba chấm bên phải, x2 với y1 và y3, và x3 với y1 và y2. Tiếp theo là ma trận của đồ thị trên một nền xám, với các hàng 1 1 1, 1 0 1 và 1 1 0. Sau đó là ba bản sao của đồ thị với các cạnh mảnh màu xám. Trong mỗi bản sao, các đường đậm được tô màu cho thấy một cặp ghép hoàn hảo: x1y1, x2y3, x3y2 trong bản thứ nhất, x1y2, x2y3, x3y1 trong bản thứ hai, và x1y3, x2y1, x3y2 trong bản thứ ba."

@@ -1,7 +1,7 @@
 ---
 title: Sau khi hội tụ
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/06-qra-schur.md
-source_hash: "e9319a49"
+source_hash: "0a48d1d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **dạng Schur thực** của một ma trận thực $A$ cỡ $n \times n$
 
 [[schur-form|Dạng Schur]] phức của A2 (@thm:spec-schur) làm cho $T$ có dạng tam giác, nhưng với các phần tử phức. [[real-schur-form|Dạng Schur thực]] giữ mọi phép tính là thực. Mỗi cặp phức tốn một khối $2 \times 2$.
 
-::: theorem thm:qra-real-schur (Dạng Schur thực)
+::: theorem thm:qra-real-schur (Dạng Schur thực) {lean="none: chứng minh cần một không gian con bất biến thực có số chiều 1 hoặc 2 cho mọi ma trận thực và một phép quy nạp theo cấp, và Mathlib không có dạng Schur thực"}
 Mọi ma trận vuông thực đều có một dạng Schur thực.
 :::
 

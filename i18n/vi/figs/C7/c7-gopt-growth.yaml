@@ -1,0 +1,4 @@
+# The labels of figs/C7/c7-gopt-growth.py in Vietnamese.
+'tours': 'lộ trình'
+alt:
+  c7-gopt-growth: 'Một đồ thị với n từ 3 đến 15 và một thang lôgarit từ 1 đến 10^11. Đường liền có chấm, là số lộ trình, bắt đầu bằng 1 tại n = 3, có giá trị 2520 tại n = 8 và 1814400 tại n = 11, và đạt 4.4 nhân 10^10 tại n = 15. Ba đường cong n^2 (đường chấm), n^3 (nét đứt) và n^5 (liền mảnh) lúc đầu nằm trên nó và kết thúc ở 225, 3375 và 759375. Số lộ trình vượt chúng tại n = 6, n = 7 và n = 10.'

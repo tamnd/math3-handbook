@@ -44,10 +44,10 @@ for n in range(1, 1001):
 assert all(e > H for e in EXPS) and all(a > b for a, b in zip(EXPS, EXPS[1:]))
 assert abs(EXPS[0] - 0.15849) < 1e-4 and abs(EXPS[-1] - 0.04631) < 1e-4
 
-ALT = ("Two panels. (a) Sixty broken lines over the faces 1 to 6: the lines for n = 30 swing between about 0.05 and "
-       "0.3, the lines for n = 300 stay near 1/6, and the lines for n = 3000 nearly lie on the dashed line 1/6. (b) "
-       "Dots that fall from about 0.16 at n = 10 to about 0.046 at n = 1000 and approach a horizontal line at "
-       "0.043 from above.")
+ALT = ("Two panels. (a) Sixty broken lines over the faces 1 to 6: the lines for n = 30 swing between 0 and about "
+       "0.37, the lines for n = 300 stay near 1/6, and the lines for n = 3000 nearly lie on the dashed line 1/6. (b) "
+       "Dots that fall from about 0.16 at n = 10 to about 0.046 at n = 1000 and approach a horizontal line at 0.043 "
+       "from above.")
 
 
 @figure("p3-ldev-sanov", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="140.73pt" viewBox="0 0 377.9 140.73">
 <!-- figure p3-lind-berry-esseen from figs/P3/p3-lind-berry-esseen.py, function berry_esseen; fig:lind-berry-esseen -->
-<metadata id="m3-figure">{"name": "p3-lind-berry-esseen", "source": "figs/P3/p3-lind-berry-esseen.py", "function": "berry_esseen", "labels": ["fig:lind-berry-esseen"], "sha256": "35560d7ea8a69ed8989726a3b05260a5d1f93e0efbc8e04ce47747d11b0bd9b6", "alt": "Two panels. (a) A staircase with steps a third apart against a dashed S-shaped curve over -3.5 to 3.5, with the largest vertical gap marked at a jump just below 0. (b) Two rows of points against log10 n from 1 to 4: the row for p = 0.1 rises from 0.75 to 0.84, below a dashed line at 1.30, and the row for p = 0.5 stays near 0.4, below a dashed line at 0.47."}</metadata>
+<metadata id="m3-figure">{"name": "p3-lind-berry-esseen", "source": "figs/P3/p3-lind-berry-esseen.py", "function": "berry_esseen", "labels": ["fig:lind-berry-esseen"], "sha256": "b62a10739a354e698a2f6f14c6c956e765c6c9ef37ce8b2d803c4d3ae0cfe71d", "alt": "Two panels. (a) A staircase with steps a third apart against a dashed S-shaped curve over -3.5 to 3.5, with the largest vertical gap marked at the jump at 0. (b) Two rows of points against log10 n from 1 to 4: the row for p = 0.1 rises from 0.75 to 0.84, below a dashed line at 1.30, and the row for p = 0.5 stays near 0.4, below a dashed line at 0.47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

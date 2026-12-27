@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ssde-picard.py in Vietnamese.
+alt:
+  p6-ssde-picard: "Hai ô hình. Ô thứ nhất vẽ một đường ngang ở mức 1, là phần tử lặp 0, và bốn quỹ đạo mảnh lởm chởm, là các phần tử lặp từ 1 đến 4, đi theo một quỹ đạo đen đậm lởm chởm, là giới hạn, ngày càng sát hơn. Giới hạn xuất phát từ 1, đạt đỉnh gần 3 tại khoảng thời điểm 0.8 và kết thúc gần 0.75, còn phần tử lặp 1 kết thúc gần 1.25. Ô thứ hai vẽ mười ba chấm ứng với n từ 0 đến 12, đi xuống từ khoảng 0.3 đến khoảng -5.3, dốc hơn một chút khi n tăng."
