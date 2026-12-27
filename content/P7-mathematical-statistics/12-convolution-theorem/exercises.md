@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:cvlm-median {level=1}
-Let $P_\theta = N(\theta, 1)$. Show with @prop:sdist-quantile-asymptotic that the sample median is regular for $\theta$ at every $\theta_0$. 
+Let $P_\theta = N(\theta, 1)$. Show with @prop:sdist-quantile-asymptotic that the sample median is regular for $\theta$ at every $\theta_0$.
 :::
 
 ::: exercise exr:cvlm-constant {level=1}

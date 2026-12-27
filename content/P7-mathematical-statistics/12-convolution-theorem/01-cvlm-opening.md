@@ -9,7 +9,7 @@ Is the mean of a normal sample the best estimator of $\theta$ for large $n$? The
 Let $X_1, \ldots, X_n$ be independent with the law $N(\theta, 1)$. **Hodges's estimator** changes the mean $\bar X$ to $0$ if it is small:
 $$ T_n = \begin{cases} \bar X & \text{if } \lvert \bar X \rvert \ge n^{-1/4} , \\ 0 & \text{if } \lvert \bar X \rvert < n^{-1/4} . \end{cases} $$ {#eq:cvlm-hodges}
 
-The number $\sqrt n \, (\bar X - \theta)$ has the law $N(0, 1)$. So $\bar X$ is off by about $1/\sqrt n$, and the cut $n^{-1/4}$ is much larger than that.
+The number $\sqrt n \, (\bar X - \theta)$ has the law $N(0, 1)$. So the cut $n^{-1/4}$ is much larger than the usual error.
 
 - If $\theta = 0$, then $\lvert \bar X \rvert < n^{-1/4}$ means $\lvert \sqrt n \bar X \rvert < n^{1/4}$. The chance of this goes to $1$, so $\sqrt n \, T_n \to 0$ in probability.
 - If $\theta \ne 0$, the chance of $\lvert \bar X \rvert < n^{-1/4}$ goes to $0$. So $\sqrt n \, (T_n - \theta) \Rightarrow N(0, 1)$, as for the mean.
@@ -20,7 +20,7 @@ So the following claim is false: "if $\sqrt n \, (T_n - \theta)$ has a normal li
 
 ## The price
 
-Now fix $n$ and look at all $\theta$. The mean has $n E_\theta (\bar X - \theta)^2 = 1$ everywhere. For $T_n$ this number has an exact formula (@prop:cvlm-hodges), and @fig:cvlm-hodges shows it. It is very small at $0$ and large near the cut:
+Now fix $n$ and look at all $\theta$. The mean has $n E_\theta (\bar X - \theta)^2 = 1$ everywhere. For $T_n$ this number has an exact formula (@prop:cvlm-hodges), and @fig:cvlm-hodges shows it. It is small at $0$ and large near the cut:
 
 | $n$ | cut $n^{-1/4}$ | $n E T_n^2$ at $\theta = 0$ | largest $n E_\theta (T_n - \theta)^2$ | at $\theta =$ |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Now fix $n$ and look at all $\theta$. The mean has $n E_\theta (\bar X - \theta)
 | $10{,}000$ | $0.100$ | $0.0000$ | $68.9$ | $0.088$ |
 | $1{,}000{,}000$ | $0.032$ | $0.0000$ | $858$ | $0.030$ |
 
-If $\theta$ is a little smaller than the cut, the estimator is often $0$, and then it misses $\theta$ by almost $n^{-1/4}$. This is $n^{1/4}$ times the usual error. The bad place moves to $0$ as $n$ grows. A limit for one fixed $\theta$ does not see it.
+If $\theta$ is a little smaller than the cut, the estimator is often $0$, and then it misses $\theta$ by almost $n^{-1/4}$. The bad place moves to $0$ as $n$ grows. A limit for one fixed $\theta$ does not see it.
 
 ## Two ways to ask
 

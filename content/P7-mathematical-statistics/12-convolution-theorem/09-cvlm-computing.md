@@ -36,7 +36,7 @@ Input: a real estimator $T$, a law $P_{\theta_0}$ from which we can draw, the sc
 
 1. For $j = 1, \ldots, N$ draw $x_1, \ldots, x_n$ from $P_{\theta_0}$. Compute $S_j = \sqrt n \, (T - \psi(\theta_0))$, $\Delta_j = n^{-1/2} \sum_i s(x_i)$ and $R_j = S_j - \dot\psi I^{-1} \Delta_j$.
 2. Return the means of $S_j \Delta_j^{\mathsf T}$ and of $R_j^2$. For each one return its standard deviation over the $N$ samples divided by $\sqrt N$.
-3. If the first mean is far from $\dot\psi$ in units of its error, $T$ is probably not regular. If it is near $\dot\psi$ and the second mean is near $0$ compared with $\dot\psi I^{-1} \dot\psi^{\mathsf T}$, the estimator looks efficient at $\theta_0$.
+3. If the first mean is far from $\dot\psi$ in units of its error, $T$ is probably not regular. If it is near $\dot\psi$ and the second mean is small compared with $\Sigma$, the estimator looks efficient at $\theta_0$.
 :::
 
 ```go file=examples/P7/efficiency/efficiency.go region=check
@@ -74,5 +74,5 @@ What the check cannot show:
 ::: check chk:cvlm-computing
 1. An estimator of a normal mean has the mean $0.50$ for $S \Delta$ with the error $0.01$. Guess an estimator.
 2. How does the error of the estimates change if $N$ is four times as large?
-3. For regular estimators $E S^2 = \dot\psi I^{-1} \dot\psi^{\mathsf T} + E R^2$. Why does the check not use $E S^2$ alone?
+3. For regular estimators $E S^2 = \Sigma + E R^2$. Why is $E S^2$ not enough for the check?
 :::

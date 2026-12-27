@@ -28,7 +28,7 @@ Since $\Phi(-x) \le \varphi_0(x)/x$ for $x > 0$, the middle term is at most $\fr
 :::
 
 ::: example ex:cvlm-hodges-100 (One hundred data)
-Let $n = 100$, so $c = 3.162$. At $\theta = 0$ the value is $0.0186$. At the cut, $\mu = c$, it is $5.50$, the same as the lower bound @eq:cvlm-hodges-worst to this precision. The largest value is $5.58$ at $\mu = 2.966$, which is $\theta = 0.297$ or $0.94 \, n^{-1/4}$.
+Let $n = 100$, so $c = 3.162$. At the cut, $\mu = c$, the value is $5.50$, the same as the lower bound @eq:cvlm-hodges-worst to this precision. The largest value is $5.58$ at $\mu = 2.966$.
 :::
 
 ## Every superefficient estimator pays
@@ -66,8 +66,8 @@ From @eq:dcsn-poisson:
 
 The risk of $\bar X$ is $3$ for every $h$. So $T_n$ is better at every $h$, although $\bar X$ is asymptotically efficient. No theorem is broken:
 
-- $T_n$ is not regular at $0$, because the law of its error depends on $h$. So the convolution theorem does not speak about it.
-- The minimax bound for the loss $\lvert x \rvert^2$ is $E \lvert Z \rvert^2 = 3$. The supremum of @eq:cvlm-stein over $h$ is $3$ too. $T_n$ reaches the bound and does not pass it.
+- $T_n$ is not regular at $0$, because the law of its error depends on $h$.
+- The minimax bound for the loss $\lvert x \rvert^2$ is $E \lvert Z \rvert^2 = 3$. The supremum of @eq:cvlm-stein over $h$ is $3$ too.
 - For a single coordinate the bound is $1$, and it holds for each of the three.
 
 At a fixed $\theta \ne 0$ the factor changes $\bar X$ only by a term of the order $\frac1n$, so $T_n$ gains at $0$ only. By @thm:cvlm-almost-all an estimator of one parameter with a limit law at every $\theta$ is superefficient at most on a set of measure $0$.

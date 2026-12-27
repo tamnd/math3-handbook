@@ -6,7 +6,7 @@ We now admit every sequence of estimators, also those without any limit law.
 
 ## The theorem
 
-Recall that $E_{n,h}$ is the mean under $\theta_0 + h/\sqrt n$. The next result is the **local asymptotic minimax theorem**.
+The next result is the **local asymptotic minimax theorem**.
 
 ::: theorem thm:cvlm-minimax (Local asymptotic minimax) {lean="none: not in Mathlib"}
 Let the model have local asymptotic normality at the inner point $\theta_0$ of $\Theta \subseteq \mathbb{R}^k$, with an invertible $I$. Let $\psi \colon \Theta \to \mathbb{R}^m$ be differentiable at $\theta_0$, let $\ell$ be bowl-shaped and $Z \sim N(0, \dot\psi I^{-1} \dot\psi^{\mathsf T})$. Then for every sequence of estimators $T_n$
@@ -84,7 +84,7 @@ $$ r \ge E \, \ell^K_{2 \varepsilon}(Z_\tau) . $$ {#eq:cvlm-step-three}
 ## The bound is reached
 
 ::: corollary cor:cvlm-attained (Estimators that reach the bound) {lean="none: rests on thm:cvlm-minimax"}
-Let $T_n$ be regular for $\psi$ at $\theta_0$ with the limit law $N(0, \Sigma)$, $\Sigma = \dot\psi I^{-1} \dot\psi^{\mathsf T}$. Let $\ell$ be bounded and bowl-shaped. Let $\ell$ be continuous, or let $\dot\psi$ have the rank $m$. Then for every $h$
+Let $T_n$ be regular for $\psi$ at $\theta_0$ with the limit law $N(0, \Sigma)$ of $Z$. Let $\ell$ be bounded and bowl-shaped. Let $\ell$ be continuous, or let $\dot\psi$ have the rank $m$. Then for every $h$
 $$ E_{n,h} \, \ell \Big( \sqrt n \, \big( T_n - \psi(\theta_0 + \tfrac{h}{\sqrt n}) \big) \Big) \to E \, \ell(Z) . $$ {#eq:cvlm-attained}
 So in @eq:cvlm-minimax equality holds for $T_n$.
 :::
@@ -97,13 +97,13 @@ In the second case $\Sigma$ is invertible, so $Z$ has a density. We show that $\
 The set $C$ is convex and symmetric. If it lies in a subspace of a smaller dimension, its measure is $0$. If not, it contains $m$ independent vectors and their negatives, so it contains a ball $B$ around $0$. For $x \in C$ and $0 < t < 1$ the set $t x + (1 - t) B$ lies in $C$, so $t x$ is an inner point. Let $C'$ be the part of $C$ in a large ball around $0$. Then $t C'$ lies in the interior of $C$ and in the same large ball. So the points of $C'$ that are not in the interior of $C$ have a measure of at most $(1 - t^m) \lvert C' \rvert$. Let $t \to 1$.
 :::
 
-For a loss that is not bounded, like $\lvert x \rvert^2$, one needs more: the losses of $T_n$ must be uniformly integrable under $\theta_0 + h/\sqrt n$ (@prop:wconv-ui-means). For example $\bar X$ in the model $N(\theta, 1)$ has exactly the risk of the limit.
+For a loss that is not bounded, like $\lvert x \rvert^2$, one needs more: the losses of $T_n$ must be uniformly integrable under $\theta_0 + h/\sqrt n$ (@prop:wconv-ui-means).
+
+A rule can have a smaller risk at some $h$ (@fig:cvlm-minimax). If only $\lvert h \rvert \le c$ is admitted for a fixed $c$, the minimax risk is smaller too (@exr:cvlm-ball).
 
 ::: figure fig:cvlm-minimax {fig=p7-cvlm-minimax width=0.8}
 The risk $n E_{n,h} (T_n - h/\sqrt n)^2$ for one normal mean, $\theta_0 = 0$ and $n = 100$, against $h$: the mean (solid), Hodges's estimator (thick, colored) and $\frac34 \bar X$ (dashed). The bound of @thm:cvlm-minimax for the largest risk is $1$.
 :::
-
-So a rule can have a smaller risk at some $h$ (@fig:cvlm-minimax). If only $\lvert h \rvert \le c$ is admitted for a fixed $c$, the minimax risk is smaller too (@exr:cvlm-ball).
 
 ::: check chk:cvlm-local-minimax
 1. Let $T_n = \psi(\theta_0)$. Compute the left side of @eq:cvlm-minimax for $k = m = 1$, $\dot\psi = 1$ and the squared loss.

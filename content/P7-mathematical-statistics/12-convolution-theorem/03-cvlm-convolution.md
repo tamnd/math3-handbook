@@ -8,11 +8,11 @@ The limit law of a regular estimator is the law of a sum of two independent vari
 
 From now on $I$ is invertible. The matrix
 $$ \Sigma = \dot\psi \, I^{-1} \dot\psi^{\mathsf T} $$ {#eq:cvlm-sigma}
-is the information bound for unbiased estimators of $\psi$ from one observation (Chapter 3). For two laws $L_1, L_2$ on $\mathbb{R}^m$ let $L_1 * L_2$ be the law of the sum of two independent vectors with these laws. The next result is the **Hájek-Le Cam convolution theorem**.
+is the bound of Chapter 3 for unbiased estimators of $\psi$ from one observation. For two laws $L_1, L_2$ on $\mathbb{R}^m$ let $L_1 * L_2$ be the law of the sum of two independent vectors with these laws. The next result is the **Hájek-Le Cam convolution theorem**.
 
 ::: theorem thm:cvlm-convolution (Hájek and Le Cam) {lean="none: not in Mathlib"}
 Let the model have local asymptotic normality at the inner point $\theta_0$ of $\Theta \subseteq \mathbb{R}^k$, with an invertible $I$. Let $\psi \colon \Theta \to \mathbb{R}^m$ be differentiable at $\theta_0$, and let $T_n$ be regular for $\psi$ at $\theta_0$ with the limit law $L$. Then there is exactly one law $M$ on $\mathbb{R}^m$ with
-$$ L = N \big( 0, \, \dot\psi \, I^{-1} \dot\psi^{\mathsf T} \big) * M . $$ {#eq:cvlm-convolution}
+$$ L = N(0, \Sigma) * M , \qquad \Sigma = \dot\psi \, I^{-1} \dot\psi^{\mathsf T} . $$ {#eq:cvlm-convolution}
 Moreover, under $\theta_0$
 $$ \big( \sqrt n \, (T_n - \psi(\theta_0)) - \dot\psi I^{-1} \Delta_n , \; \Delta_n \big) \Rightarrow (R, \Delta) , $$ {#eq:cvlm-split}
 where $R \sim M$ and $\Delta \sim N(0, I)$ are independent.
@@ -86,15 +86,14 @@ $$ \liminf_{n \to \infty} \, n E_{\theta_0} \big( u^{\mathsf T} (T_n - \psi(\the
 
 The two parts are different statements. The variance of a limit law can be smaller than the limit of the variances, because rare large errors count in the second one only.
 
-The representation theorem gives a second view. By @eq:cvlm-shift and @thm:cgla-representation a regular $T_n$ belongs to a randomized rule for one observation $X \sim N(h, I^{-1})$ whose law is $L$ moved by $\dot\psi h$. So this rule has the law of $\dot\psi X$ plus independent noise.
+There is a second view. By @thm:cgla-representation a regular $T_n$ belongs to a randomized rule for one observation $X \sim N(h, I^{-1})$. This rule has the law of $\dot\psi X$ plus independent noise.
 
 ## Without regularity
 
 Hodges's estimator is superefficient at one point only. The next theorem shows that this is no accident. We state it without proof [@vandervaart1998, Section 8.6], and @exr:cvlm-almost-all proves it for one parameter.
 
 ::: theorem thm:cvlm-almost-all (Almost all parameters) {lean="none: not in Mathlib"}
-Let $\Theta \subseteq \mathbb{R}^k$ be open, let the densities $p_\theta(x)$ be jointly measurable, and let the model be differentiable in quadratic mean at every $\theta$ with an invertible $I(\theta)$. Let $\psi$ be differentiable on $\Theta$. For every $\theta \in \Theta$ let $\sqrt n \, (T_n - \psi(\theta)) \Rightarrow L_\theta$ under $\theta$. Then for almost every $\theta$ there is a law $M_\theta$ with
-$$ L_\theta = N \big( 0, \, \dot\psi_\theta \, I(\theta)^{-1} \dot\psi_\theta^{\mathsf T} \big) * M_\theta . $$
+Let $\Theta \subseteq \mathbb{R}^k$ be open, let the densities $p_\theta(x)$ be jointly measurable, and let the model be differentiable in quadratic mean at every $\theta$ with an invertible $I(\theta)$. Let $\psi$ be differentiable on $\Theta$. For every $\theta \in \Theta$ let $\sqrt n \, (T_n - \psi(\theta)) \Rightarrow L_\theta$ under $\theta$. Then for almost every $\theta$ there is a law $M_\theta$ with $L_\theta = N(0, \Sigma_\theta) * M_\theta$, where $\Sigma_\theta$ is the matrix @eq:cvlm-sigma at $\theta$.
 :::
 
 ::: check chk:cvlm-convolution

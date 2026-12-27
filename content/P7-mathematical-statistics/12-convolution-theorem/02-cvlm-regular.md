@@ -2,7 +2,7 @@
 title: Regular estimators
 ---
 
-The limit law of a good estimator should not change when the parameter makes a small move. We turn this wish into a definition.
+The limit law of a good estimator should not change when the parameter makes a small move.
 
 ## The setting
 
@@ -24,7 +24,6 @@ $$ \sqrt n \, \big( T_n - \psi(\theta_0 + h/\sqrt n) \big) \Rightarrow L \quad \
 
 The law $L$ may depend on $\theta_0$, but not on $h$. Let $S_n = \sqrt n \, (T_n - \psi(\theta_0))$ be the error with the old target. By @eq:cvlm-target the two errors differ by $\dot\psi h + o(1)$. So $T_n$ is regular with the limit law $L$ if and only if for every $h$
 $$ S_n \Rightarrow S + \dot\psi h \quad \text{under } \theta_0 + h/\sqrt n , \qquad S \sim L . $$ {#eq:cvlm-shift}
-If the true parameter moves, the estimator must move with it.
 
 ::: example ex:cvlm-regular (The mean, the median and Hodges's estimator)
 Take $P_\theta = N(\theta, 1)$ and $\psi(\theta) = \theta$. The error $\sqrt n \, (\bar X - \theta)$ has the law $N(0, 1)$ for every $\theta$ and $n$. So the mean is regular at each $\theta_0$ with $L = N(0, 1)$. The law of the error of the median does not depend on $\theta$ either. It has the limit $N(0, \frac\pi2)$, so the median is regular (@exr:cvlm-median).
@@ -56,7 +55,7 @@ $$ N \big( (C - \dot\psi) h , \; E_{\theta_0} [a \, a^{\mathsf T}] \big) . $$
 Normal laws with different means are different. So the limit is the same for all $h \in \mathbb{R}^k$ if and only if $(C - \dot\psi) h = 0$ for all $h$.
 :::
 
-The function $a$ is the [[influence-function|influence function]] of the estimator. The condition @eq:cvlm-condition says that the covariance of the estimator with the score is the derivative of the target. For unbiased estimators this was the first step to the information bound (@lem:unbi-interchange).
+The function $a$ is the [[influence-function|influence function]] of the estimator. For unbiased estimators the condition @eq:cvlm-condition was the first step to the information bound (@lem:unbi-interchange).
 
 ::: example ex:cvlm-mean-sum (Two sums in the normal model)
 Let $P_\theta = N(\theta, 1)$ and $\theta_0 = 0$, so $s(x) = x$. The mean has $a(x) = x$ and $E_0 [a s] = 1 = \dot\psi$. The estimator $\frac12 \bar X$ has $a(x) = \frac12 x$ and $E_0 [a s] = \frac12$. It is not regular at $0$. Its scaled error under $h/\sqrt n$ has the law $N(-\frac12 h, \frac14)$.

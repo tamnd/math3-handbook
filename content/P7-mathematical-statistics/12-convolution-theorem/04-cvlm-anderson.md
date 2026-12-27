@@ -6,10 +6,8 @@ Every regular limit law is $N(0, \Sigma)$ with noise added. Does noise always ma
 
 ## Losses
 
-Suppose that we pay $\ell(x)$ for the scaled error $x$.
-
 ::: definition def:cvlm-bowl (Bowl-shaped loss)
-A function $\ell \colon \mathbb{R}^m \to [0, \infty)$ is **bowl-shaped** if for every $c \ge 0$ the set $\{x : \ell(x) \le c\}$ is closed, convex and symmetric about $0$. It may be empty.
+A loss $\ell \colon \mathbb{R}^m \to [0, \infty)$ for the scaled error is **bowl-shaped** if for every $c \ge 0$ the set $\{x : \ell(x) \le c\}$ is closed, convex and symmetric about $0$. It may be empty.
 :::
 
 - The functions $\lvert x \rvert^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > c\}$ are bowl-shaped, and so is $\min \{\ell, K\}$ for a bowl-shaped $\ell$ and $K > 0$. The last two are not convex.
@@ -44,6 +42,8 @@ where the last step is the inequality between the weighted arithmetic and geomet
 
 *Higher dimensions.* Let the lemma hold in dimension $d - 1$, and write points of $\mathbb{R}^d$ as $(x, r)$ with $r \in \mathbb{R}$. Let $\bar f(r) = \int f(x, r) \, dx$, and define $\bar g$ and $\bar q$ in the same way. These are Borel functions (@thm:fub-tonelli). Fix $r_0, r_1$ and $r = (1 - \lambda) r_0 + \lambda r_1$. The functions $f(\cdot, r_0)$, $g(\cdot, r_1)$ and $q(\cdot, r)$ satisfy the condition in dimension $d - 1$, so $\bar q(r) \ge \bar f(r_0)^{1 - \lambda} \bar g(r_1)^\lambda$. This is the condition for $\bar f, \bar g, \bar q$ on the line. The case of dimension 1 gives @eq:cvlm-pl.
 :::
+
+@fig:cvlm-prekopa shows a case on the line.
 
 ::: figure fig:cvlm-prekopa {fig=p7-cvlm-prekopa width=0.8}
 Two densities $f$ (solid) and $g$ (dashed) on the line, and the smallest function $q$ (thick, colored) that satisfies @eq:cvlm-pl-condition for $\lambda = \frac12$. At the point $z$ it has the largest value of $\sqrt{f(x) g(y)}$ over all pairs with $\frac{x + y}{2} = z$. The area under $q$ is $1.17$, and the lemma says that it is at least $1$.
@@ -84,7 +84,7 @@ For the losses $x^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > 1\}$ 
 Level curves of a normal density in the plane, and a convex symmetric set $C$. (a) The set at its place has the mass $0.578$. (b) The set moved by the vector $- \theta$. Its mass, $0.227$, is the chance of $Z + \theta \in C$.
 :::
 
-In general, let $T_n$ be regular as in @thm:cvlm-convolution, so its limit law $L$ is the law of $Z + R$ with $Z \sim N(0, \Sigma)$ and an independent $R$. By @eq:cvlm-lsc and @eq:cvlm-noise, for every bowl-shaped $\ell$ and every $h$,
+Let $T_n$ be regular as in @thm:cvlm-convolution, so $L$ is the law of $Z + R$ with $Z \sim N(0, \Sigma)$ and an independent $R$. By @eq:cvlm-lsc and @eq:cvlm-noise, for every bowl-shaped $\ell$ and every $h$,
 $$ \liminf_{n \to \infty} E_{n,h} \, \ell \big( \sqrt n \, ( T_n - \psi(\theta_0 + \tfrac{h}{\sqrt n}) ) \big) \ge E \, \ell(Z) . $$ {#eq:cvlm-regular-loss}
 So among regular estimators $N(0, \Sigma)$ is the best limit law for all bowl-shaped losses at once.
 
