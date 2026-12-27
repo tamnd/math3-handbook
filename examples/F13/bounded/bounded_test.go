@@ -2,7 +2,6 @@ package bounded
 
 import (
 	"fmt"
-	"math"
 	"math/big"
 	"strings"
 	"testing"
@@ -138,13 +137,11 @@ func TestAdd(t *testing.T) {
 	for x := int64(63); x < 5000; x = 2*x + 1 {
 		try(x, x)
 		try(x+1, 1)
-		_, m := value(Add, n(x), n(x))
-		t.Logf("%d digits: %d steps", n(x).BitLen(), m.Steps)
 	}
 	_, m := value(Add, n(4999), n(4999))
-	t.Logf("4999 + 4999: %d steps, %d rounds", m.Steps, m.Rounds)
+	want(t, "steps for 4999 + 4999", m.Steps, 113127300)
 	_, m = value(Add, n(5), n(3))
-	t.Logf("5 + 3: %d steps, %d rounds", m.Steps, m.Rounds)
+	want(t, "steps for 5 + 3", m.Steps, 48441)
 }
 
 // The recursion of ex:barm-base-three with a large bound and with 2z.
@@ -225,21 +222,18 @@ func TestRoots(t *testing.T) {
 		}
 		return m
 	}
-	worst := 0.0
 	for x := int64(0); x < 5000; x++ {
-		m := check(n(x))
-		l := float64(n(x).BitLen())
-		worst = max(worst, math.Cbrt(float64(m.Steps))-l)
+		check(n(x))
 	}
-	t.Logf("worst sum %.2f", worst)
 	m := check(n(99999))
 	a, _ := Root(m, n(99999))
 	want(t, "root of 99999", a, 316)
-	t.Logf("99999: %d steps in %d rounds", check(n(99999)).Steps, check(n(99999)).Rounds)
-	for _, l := range []uint{50, 100, 200, 400, 800} {
+	want(t, "steps for 99999", check(n(99999)).Steps, 3772)
+	want(t, "rounds for 99999", check(n(99999)).Rounds, 17)
+	for l, steps := range map[uint]int{100: 179871, 200: 1044746, 400: 6829492} {
 		x := new(big.Int).Lsh(n(1), l)
 		x.Sub(x, n(1))
-		t.Logf("%d digits: %d steps", l, check(x).Steps)
+		want(t, "steps for a long root", check(x).Steps, steps)
 	}
 	tests := 0
 	for y := int64(0); ; y++ {
@@ -252,7 +246,6 @@ func TestRoots(t *testing.T) {
 }
 
 func TestGCD(t *testing.T) {
-	worst := 0.0
 	check := func(a, b N) (Divisor, *Meter) {
 		m := NewMeter(1 << 50)
 		d := GCD(m, a, b)
@@ -268,7 +261,6 @@ func TestGCD(t *testing.T) {
 		if m.Cuts > 0 || m.Rounds > a.BitLen()+b.BitLen() || m.Steps > l*l*l {
 			t.Fatalf("gcd of %v and %v: %+v", a, b, m)
 		}
-		worst = max(worst, math.Cbrt(float64(m.Steps))-float64(l-5))
 		return d, m
 	}
 	for a := int64(0); a < 200; a++ {
@@ -281,11 +273,10 @@ func TestGCD(t *testing.T) {
 			check(n(a), n(b))
 		}
 	}
-	t.Logf("worst sum %.2f", worst)
 	d, m := check(n(252), n(198))
 	want(t, "witness", d, "{18 14 5 11 4}")
 	want(t, "rounds", m.Rounds, 16)
-	t.Logf("252, 198: %d steps", m.Steps)
+	want(t, "steps", m.Steps, 5463)
 	last, w, s := "", 0, ""
 	for j := uint(0); j <= 16; j++ { // w = 0, 1, 3, 7, ... has j digits
 		v := Pairs(NewMeter(1e9), n(252), n(198), n(1<<j-1))
@@ -299,8 +290,7 @@ func TestGCD(t *testing.T) {
 	for x.BitLen() < 300 {
 		x, y = new(big.Int).Add(x, y), x
 		if x.BitLen()%60 == 0 {
-			_, m := check(x, y)
-			t.Logf("%d digits: %d steps", x.BitLen(), m.Steps)
+			check(x, y)
 		}
 	}
 }
@@ -336,5 +326,28 @@ func TestClassify(t *testing.T) {
 		got := Classify(c.f)
 		want(t, fmt.Sprintf("formula %d", i+1), got, c.want)
 		want(t, "negation", Classify(not(c.f)), Class{got.P, got.S})
+	}
+}
+
+// The numbers of the exercise with the divisor.
+func TestExercise(t *testing.T) {
+	for _, c := range []struct {
+		a, b                int64
+		d                   string
+		divs, rounds, steps int
+	}{
+		{99, 37, "{1 99 8 37 3}", 4, 12, 3693},
+		{4181, 2584, "{1 4181 1597 2584 987}", 17, 24, 13484},
+	} {
+		m := NewMeter(1e6)
+		d := GCD(m, n(c.a), n(c.b))
+		divs := 0
+		for r, s := c.a, c.b; s > 0; r, s = s, r%s {
+			divs++
+		}
+		want(t, "witness", d, c.d)
+		want(t, "divisions", divs, c.divs)
+		want(t, "rounds", m.Rounds, c.rounds)
+		want(t, "steps", m.Steps, c.steps)
 	}
 }
