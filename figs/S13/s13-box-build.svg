@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.39pt" height="134.37pt" viewBox="0 0 344.39 134.37">
 <!-- figure s13-box-build from figs/S13/s13-box-build.py, function build; fig:box-build -->
-<metadata id="m3-figure">{"name": "s13-box-build", "source": "figs/S13/s13-box-build.py", "function": "build", "labels": ["fig:box-build"], "sha256": "7da9390b3d784ccc83693f591e870ec1e4fb7ca5323853d640cdd397704c2e8c", "alt": "A dot plot of 11 values from 2 to 21 books. Below it, on the same scale, a box plot: a whisker from 2 to 5, a box from 5 to 12 with a thick line at the median 8, and a whisker from 12 to 21. Words name the five parts: least value, lower quartile, median, upper quartile and greatest value."}</metadata>
+<metadata id="m3-figure">{"name": "s13-box-build", "source": "figs/S13/s13-box-build.py", "function": "build", "labels": ["fig:box-build"], "sha256": "5a391f55c59f9e575f30568916c6d2ff0876e4077282b84af3413fd46764be8c", "alt": "A dot plot of 11 values from 2 to 21 books. Above it, on the same scale, a box plot: a whisker from 2 to 5, a box from 5 to 12 with a thick line at the median 8, and a whisker from 12 to 21. Labels name the five parts: least value, Q1, median, Q3 and greatest value. Dashed lines join them to the scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

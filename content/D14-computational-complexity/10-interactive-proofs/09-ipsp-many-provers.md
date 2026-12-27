@@ -1,0 +1,39 @@
+---
+title: More than one prover
+---
+
+## Two suspects in two rooms
+
+Two suspects in separate rooms can both lie, but it is hard to lie in the same way without knowing what the other was asked. In a [[multi-prover-interactive-proof|**multi-prover interactive proof**]] a verifier in polynomial time sends questions to two or more provers. The provers may agree on a strategy before, but during the conversation no prover sees the messages of another. Completeness and soundness are as in @def:ipsp-class. The class is $\mathrm{MIP}$. M. Ben-Or, S. Goldwasser, J. Kilian and A. Wigderson defined this model [@benor1988].
+
+The later answers of one prover may depend on all earlier questions. A second prover can be asked one of the earlier questions again, and it does not know in which context the first prover saw it. So the first one is held to a function that is fixed in advance.
+
+::: theorem thm:ipsp-mip (Babai, Fortnow, Lund, stated) {lean="none: stated without proof; Mathlib has no interactive proofs"}
+$\mathrm{MIP} = \mathrm{NEXP}$.
+:::
+
+The proof is in [@babaifortnowlund1991]. It uses the technique of @sec:ipsp-sum-check.
+
+## Proofs for the work of another computer
+
+In @sec:ipsp-shamir the prover does exponential work. For a practical use it should have polynomial time too, and the verifier much less.
+
+::: theorem thm:ipsp-delegation (Goldwasser, Kalai, Rothblum, stated) {lean="none: stated without proof; Mathlib has no uniform circuits"}
+Let a set be decided by Boolean circuits of polynomial size and depth $d(n)$ that a machine in logarithmic space writes down. Then it has an interactive proof with public coins in which the prover takes polynomial time and the verifier takes $n$ times a polynomial in $d(n)$ and $\log n$ steps.
+:::
+
+The theorem is in [@goldwasserkalairothblum2015]. The verifier goes through the circuit layer by layer, and a sum-check reduces a claim about one layer to a claim about the layer below.
+
+## Provers that share a quantum state
+
+If the provers share an entangled state, as in Chapter 8, they still cannot send messages, but their answers can agree in ways that no common plan allows. The class with such provers is $\mathrm{MIP}^*$. In 2021 Z. Ji, A. Natarajan, T. Vidick, J. Wright and H. Yuen published the statement $\mathrm{MIP}^* = \mathrm{RE}$, where $\mathrm{RE}$ is the class of the computably enumerable sets [@jinatarajan2021]. A note of the editors in the same place says that the paper was then still under review. Nothing in this book rests on it.
+
+## A long proof
+
+Suppose that a prover has fixed its answers to all questions. Then nobody has to ask it: all answers can be written in one long list. The verifier tosses its coins, computes the questions, and reads the answers at a few places of the list. So the list is a written proof again, of which the reader sees a small part. Chapter 11 asks how small this part can be for sets in $\mathrm{NP}$.
+
+::: check chk:ipsp-many-provers
+1. Why is $\mathrm{IP} \subseteq \mathrm{MIP}$?
+2. A verifier asks two provers that cannot talk the same question. What does it learn if the answers differ?
+3. The answers of one prover in the first round of @thm:ipsp-gni are written in a list, with one entry for each message $H$ that can come. How many entries are there for the path and the star of @ex:ipsp-path-star?
+:::

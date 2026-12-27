@@ -21,7 +21,7 @@ for x in range(-5, 6):
     assert dq(x) - p(x) == 4 and u(x) - ev(x) == 7 - 2 * x
 
 
-@figure("s17-pdiv-graphs", size=(FULL, 2.8), panels=2, aspect="auto", share=False, alt="Two panels. On the left, two cubic graphs of the same shape, one exactly 4 units below the other; short vertical marks of length 4 join them. On the right, two cubic graphs whose vertical gap changes along the x-axis: it is 7 minus 2x, large on the left and negative on the right.")
+@figure("s17-pdiv-graphs", size=(FULL, 2.8), panels=2, aspect="auto", share=False, alt="Two panels. On the left, two cubic graphs of the same shape, one exactly 4 units below the other; short vertical marks of length 4 join them. On the right, two cubic graphs whose vertical gap changes along the x-axis: it is 7 minus 2x, and four marks show the lengths 8, 6, 4 and 3 from left to right.")
 def graphs(a, b):
     a.axes(-3, 4, -10, 10, xticks=[-2, -1, 1, 2, 3], yticks=[-8, -4, 4, 8], grid=True)
     halo_ticks(a, 0)

@@ -11,7 +11,7 @@ chapters:
   - 02-polyhedra-duality
   - 03-paths-trees
   - 04-flows-cuts
-  - 05-matchings
+  - 05-weighted-matchings
   - 06-matching-polytope
   - 07-total-unimodularity
   - 08-matroids

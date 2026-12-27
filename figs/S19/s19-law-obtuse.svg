@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.06pt" height="132.26pt" viewBox="0 0 255.06 132.26">
 <!-- figure s19-law-obtuse from figs/S19/s19-law-figs.py, function obtuse; fig:law-obtuse -->
-<metadata id="m3-figure">{"name": "s19-law-obtuse", "source": "figs/S19/s19-law-figs.py", "function": "obtuse", "labels": ["fig:law-obtuse"], "sha256": "c0ce4230a3dd2707f3c506697fdf9f82ee4fbe02a3229ff18352788a362aa1e8", "alt": "Coordinate axes with the origin O. An obtuse angle theta is turned counterclockwise from the positive x-axis. The point P with the coordinates x and y lies on its second side, at the distance r from O, and x is negative. The mirror image of P in the y-axis is the point P prime with the coordinates minus x and y. It lies on the side of the acute angle 180 degrees minus theta."}</metadata>
+<metadata id="m3-figure">{"name": "s19-law-obtuse", "source": "figs/S19/s19-law-figs.py", "function": "obtuse", "labels": ["fig:law-obtuse"], "sha256": "feb282695900a0f4c741efc802e167dda06951e5253fa798680d6f2471577e8b", "alt": "Coordinate axes with the origin O. An obtuse angle theta is turned counterclockwise from the positive x-axis. The point P with the coordinates x and y lies on its second side, at the distance r from O, and x is negative. The mirror image of P in the y-axis is the point P prime with the coordinates minus x and y. It lies on the side of the acute angle 180 degrees minus theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

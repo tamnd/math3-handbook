@@ -48,7 +48,7 @@ assert area == 2 * (L * H + L * W + W * H) == 900
 assert len(NET) == 6 and len(joins(NET)) == 5 and 12 - len(joins(NET)) == 7
 
 
-@figure("s7-nets-opening", size=(FULL, 2.0), panels=2, ratios=(19, 38), share=True, alt="(a) A tall box of cereal drawn in a slanted view. (b) The same box opened out flat: four tall rectangles in a row, the front, the right side, the back and the left side, with a short rectangle above and below the front.")
+@figure("s7-nets-opening", size=(FULL, 2.0), panels=2, ratios=(19, 38), share=True, alt="(a) A tall box of cereal drawn in a slanted view. (b) The same box opened out flat: four tall rectangles in a row, the left side, the front, the right side and the back, with a short rectangle above and below the front.")
 def nets_opening(a, b):
     kid(a)
     kid(b)

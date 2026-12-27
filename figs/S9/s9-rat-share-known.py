@@ -8,7 +8,7 @@ from _s9 import ratio_bars
 U, H, GAP = 0.62, 0.55, 0.3
 
 
-@figure("s9-rat-share-known", size=(FULL, 1.45), panels=2, share=True, alt="Left: bars of 5 and 3 boxes with a brace of 12 over the 2 extra boxes. Right: bars of 2 and 5 boxes with a brace of 14 under the 2 boxes.")
+@figure("s9-rat-share-known", size=(FULL, 1.45), panels=2, share=True, alt="Left: bars of 5 and 3 boxes with a brace of 12 over the 2 extra boxes. Right: bars of 2 and 5 boxes with a brace of 14 over the 2 boxes.")
 def known(a, b):
     m, l, more = 5, 3, 12
     assert more % (m - l) == 0

@@ -14,7 +14,7 @@ assert g(Q(1)) == Q(1, 2) and g(Q(-1)) == Q(-1, 2)
 assert all(abs(g(k / 10)) <= 0.5 for k in range(-60, 61))
 
 
-@figure("s17-dom-range", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt="Left: a piece of an upward parabola from (0, 5) down to (2, 1) and up to (5, 10); a thick segment on the y-axis from 1 to 10. Right: a wave that rises from near 0 on the left to a top at (1, 0.5) after a bottom at (-1, -0.5), between two dashed horizontal lines.")
+@figure("s17-dom-range", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt="Left: a piece of an upward parabola from (0, 5) down to (2, 1) and up to (5, 10); a thick segment on the y-axis from 1 to 10. Right: a wave that falls from near 0 on the left to a bottom at (-1, -0.5), rises through the origin to a top at (1, 0.5) and then falls slowly, between two dashed horizontal lines.")
 def rng(a, b):
     a.axes(-1, 6, -1, 11, xticks=[1, 2, 3, 4, 5], yticks=[1, 5, 10], grid=True)
     a.function(f, 0, 5, color="ink")

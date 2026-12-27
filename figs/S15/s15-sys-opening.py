@@ -11,7 +11,7 @@ assert abs(ball(8) - 3.6) < 1e-12 and abs(ramp(8) - 3.6) < 1e-12
 assert abs(ball(-2) - ramp(-2)) < 1e-12
 
 
-@figure("s15-sys-opening", size=(WIDE, 2.4), aspect="auto", alt="A downward arc, the path of a ball, starts at height 2 above the origin, rises to 4.5 at x = 5 and comes down. A straight ramp rises from the origin. The arc hits the ramp at (8, 3.6). Dashed continuations of both graphs to the left meet at a hollow point (-2, -0.4).")
+@figure("s15-sys-opening", size=(WIDE, 2.4), aspect="auto", alt="A downward arc, the path of a ball, starts at height 2 above the origin, rises to 4.5 at x = 5 and comes down. A straight ramp rises from the point (0, 0.4) on the y-axis. The arc hits the ramp at (8, 3.6). Dashed continuations of both graphs to the left meet at a hollow point (-2, -0.4).")
 def opening(c):
     c.axes(-3, 11, -1.5, 5.5, xticks=[2, 4, 6, 8, 10], yticks=[2, 4], grid=True)
     c.function(ball, -2.6, 0, color="ink", dash="dashed")

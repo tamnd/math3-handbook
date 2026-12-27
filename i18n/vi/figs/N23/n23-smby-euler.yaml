@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-smby-euler.py in Vietnamese.
+alt:
+  n23-smby-euler: "Các sai số trên thang lôgarit với n từ 1 đến 25. Các vòng tròn của các tổng riêng nằm gần phía trên và đi xuống chậm từ khoảng 0.3 đến 0.02. Các chấm của biến đổi Euler đi xuống gần như theo một đường thẳng đến khoảng 10^-9, thấp hơn một chút so với một đường nét đứt."

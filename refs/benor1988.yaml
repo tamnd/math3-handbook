@@ -1,0 +1,10 @@
+key: benor1988
+type: article
+authors: [Michael Ben-Or, Shafi Goldwasser, Joe Kilian, Avi Wigderson]
+title: "Multi-prover interactive proofs: how to remove intractability assumptions"
+venue: "Proceedings of the 20th Annual ACM Symposium on Theory of Computing, STOC 1988"
+year: 1988
+pages: 113-131
+doi: 10.1145/62212.62223
+open: false
+note: Defines interactive proofs with more than one prover.

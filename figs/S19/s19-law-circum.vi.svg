@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.33pt" height="201.26pt" viewBox="0 0 194.33 201.26">
 <!-- figure s19-law-circum from figs/S19/s19-law-figs.py, function circum; fig:law-circum -->
-<metadata id="m3-figure">{"name": "s19-law-circum", "source": "figs/S19/s19-law-figs.py", "function": "circum", "labels": ["fig:law-circum"], "sha256": "c0ce4230a3dd2707f3c506697fdf9f82ee4fbe02a3229ff18352788a362aa1e8", "alt": "A triangle ABC inside its circumcircle with the centre O and the radius R. The diameter BD goes from B through O to D. The angle at D in the triangle BCD equals the angle at A, since both stand on the arc BC. The angle BCD is a right angle, since it stands on a diameter."}</metadata>
+<metadata id="m3-figure">{"name": "s19-law-circum", "source": "figs/S19/s19-law-figs.py", "function": "circum", "labels": ["fig:law-circum"], "sha256": "feb282695900a0f4c741efc802e167dda06951e5253fa798680d6f2471577e8b", "alt": "A triangle ABC inside its circumcircle with the centre O and the radius R. The diameter BD goes from B through O to D. The angle at D in the triangle BCD equals the angle at A, since both stand on the arc BC. The angle BCD is a right angle, since it stands on a diameter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

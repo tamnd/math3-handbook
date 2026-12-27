@@ -1,0 +1,5 @@
+title: Matchings and Edmonds' algorithm
+budget: 38
+concepts: [minimum-cost-perfect-matching, hungarian-method, odd-cut, weighted-blossom-algorithm, t-join, chinese-postman-problem]
+figures: [c7-wmat-opening, c7-wmat-prices, c7-wmat-hungarian, c7-wmat-triangles, c7-wmat-moats, c7-wmat-dual-change, c7-wmat-expand, c7-wmat-t-join, c7-wmat-postman]
+sources: [schrijver2003, kortevygen2018, cookcunningham1998, edmonds1965, edmonds1965a, edmondsjohnson1973, egervary1931, konig1931, kuhn1955, munkres1957, kwan1962, hadlock1975, gabow2018, duanpettiesu2018, micali1980, jacobi1865, ollivier2022, openai2026matchtime, mathlib2026]

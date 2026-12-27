@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="125.47pt" height="125.44pt" viewBox="0 0 125.47 125.44">
 <!-- figure s12-irr-odd-square from figs/S12/s12-irr-odd-square.py, function odd_square; fig:irr-odd-square -->
-<metadata id="m3-figure">{"name": "s12-irr-odd-square", "source": "figs/S12/s12-irr-odd-square.py", "function": "odd_square", "labels": ["fig:irr-odd-square"], "sha256": "de7f98ee52a93942b8ed6a0ab6f6e0cc9473b4590daa193d637aa6bacb2a6ffc", "alt": "A square of 7 rows of 7 dots. Four shaded blocks of 3 by 3 dots fill the corners, four lighter strips of 3 dots lie between them, and one coloured dot is in the centre."}</metadata>
+<metadata id="m3-figure">{"name": "s12-irr-odd-square", "source": "figs/S12/s12-irr-odd-square.py", "function": "odd_square", "labels": ["fig:irr-odd-square"], "sha256": "baf10a75cc81dbb5bf9f20a44fc07e77a44e36019635109cf5de376032b98769", "alt": "A square of 7 rows of 7 dots. Four shaded blocks of 3 by 3 dots fill the corners, four darker strips of 3 dots lie between them, and one coloured dot is in the centre."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.02 66 L 59 66 L 59 124.88 L 0.02 124.88 Z M 0.02 66 "/>
