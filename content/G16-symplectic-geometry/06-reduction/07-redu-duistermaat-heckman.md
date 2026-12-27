@@ -39,9 +39,7 @@ The volume $v(t) = \int_{M_t} \omega_t^m/m!$ is a polynomial in $t$ of degree at
 
 *The classes.* Let $\Omega = F^*\omega$. Then $\Omega(\xi, \cdot) = dt$. The closed form
 $$ \Omega + d\bigl( (t - c)\,\alpha \bigr) = \Omega + dt \wedge \alpha + (t - c)\,\pi^*\beta $$ {#eq:redu-corrected-form}
-is invariant, and $\xi$ inserted into it gives $dt - dt = 0$. So it is basic, and by @lem:redu-basic-forms it is the pullback of a closed form $\kappa$ on $B \times I$. Let $\kappa_t$ be the restriction of $\kappa$ to $B \times \{t\}$. On $Q \times \{t\}$ the equation says
-$$ f_t^*\omega_t = \kappa_t - (t - c)\beta . $$
-The inclusions $B \to B \times \{t\} \subset B \times I$ are smoothly homotopic to each other. By @thm:drc-homotopy-invariance the class of $\kappa_t$ does not depend on $t$. For $t = c$ it is $[\omega_c]$.
+is invariant, and $\xi$ inserted into it gives $dt - dt = 0$. So it is basic, and by @lem:redu-basic-forms it is the pullback of a closed form $\kappa$ on $B \times I$. Let $\kappa_t$ be the restriction of $\kappa$ to $B \times \{t\}$. On $Q \times \{t\}$ the equation says $f_t^*\omega_t = \kappa_t - (t - c)\beta$. The inclusions $B \to B \times \{t\} \subset B \times I$ are smoothly homotopic to each other. By @thm:drc-homotopy-invariance the class of $\kappa_t$ does not depend on $t$. For $t = c$ it is $[\omega_c]$.
 
 *The volume.* The forms $f_t^*\omega_t^m$ have no zero and depend continuously on $t$, so they all give the same orientation of $B$. By @prop:stk-exact-zero an integral over $B$ depends only on the classes, so
 $$ v(t) = \frac{1}{m!}\int_B \bigl( \omega_c - (t - c)\beta \bigr)^m . $$ {#eq:redu-volume-polynomial}
