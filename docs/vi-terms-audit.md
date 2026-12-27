@@ -6031,7 +6031,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality). The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6202,7 +6202,36 @@ Words from the pages of Chapter 7, for the later chapters:
 | slope (of a line); upper border | hệ số góc; đường biên trên |
 | shift; pay; need (of people) | ca; tiền công; số người cần |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên.
+Words from the pages of Chapter 8, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| independent; dependent (set) | độc lập; phụ thuộc, as in D12. For vectors always độc lập tuyến tính; phụ thuộc tuyến tính |
+| base (of a matroid); basis (of a vector space) | cơ sở; cơ sở của không gian vectơ, with the space named |
+| circuit; cycle (of a graph) | mạch, with the English word in brackets at the first use; chu trình |
+| rank (of a set); rank (of a matrix) | hạng của tập; hạng của ma trận |
+| loop; coloop; parallel elements | phần tử khuyên; phần tử đối khuyên; phần tử song song |
+| co-independent | đối độc lập |
+| maximal, minimal (under inclusion); largest, smallest. A minimal face stays mặt cực tiểu, as in Chapter 2 | tối đại, tối tiểu; lớn nhất, nhỏ nhất |
+| submodular | dưới môđun, with the English word in brackets at the first use |
+| class, limit (of a partition matroid) | lớp, giới hạn |
+| transversal matroid | matroid ngang, with the English words in brackets at the first use |
+| common independent set; common base | tập độc lập chung; cơ sở chung |
+| base polytope (of a matroid) | đa diện cơ sở |
+| exchange graph; start, end | đồ thị trao đổi; phần tử xuất phát, phần tử đích |
+| shortest path; shortcut; reached | đường đi ngắn nhất; lối tắt; tới được |
+| chain of exchanges | chuỗi các phép trao đổi. Xích stays for the chain of sets |
+| certificate | chứng chỉ |
+| packing; covering (with bases, trees, forests) | xếp; phủ |
+| disjoint spanning trees | các cây khung rời nhau, explained as đôi một không có cạnh chung |
+| copy (of an element) | bản sao |
+| union of matroids; union of sets | hợp của các matroid; hợp của các tập |
+| independent representatives | các phần tử đại diện độc lập |
+| question (to an oracle) | câu hỏi |
+| matroid parity problem | bài toán chẵn lẻ trên matroid |
+| tree with all colors | cây có đủ mọi màu |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid.
 
 Terms that the plan homes, by chapter:
 
