@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.39pt" height="122.4pt" viewBox="0 0 356.39 122.4">
 <!-- figure n15-stei-slices from figs/N15/n15-stei-slices.py, function draw; fig:stei-slices -->
-<metadata id="m3-figure">{"name": "n15-stei-slices", "source": "figs/N15/n15-stei-slices.py", "function": "draw", "labels": ["fig:stei-slices"], "sha256": "2506ebcd093d7fb5dc589fd815532a16340cad7ba0b16598462c27463784d9aa", "alt": "Two panels, each with a rectangle that stands for the box, over an axis x from a to b. Left: a thick vertical segment K_t at x = t, with a shaded strip on both sides of it. Right: the rectangle is cut by vertical segments into four strips S_1 to S_4, every second one shaded. One of the cuts, K_{t_2}, is thick."}</metadata>
+<metadata id="m3-figure">{"name": "n15-stei-slices", "source": "figs/N15/n15-stei-slices.py", "function": "draw", "labels": ["fig:stei-slices"], "sha256": "a8535ca419d5de40580332a07bf7687ed1c8f57419d511f2409f32963ab37990", "alt": "Two panels, each with a rectangle that stands for the box, over an axis x. Left: the axis has the marks a, t and b. A thick vertical segment K_t stands at x = t, with a shaded strip on both sides of it. Right: the axis has the marks t_0 to t_4. The rectangle is cut by vertical segments into four strips S_1 to S_4, every second one shaded. One of the cuts, K_{t_2}, is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

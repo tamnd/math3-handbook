@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-stei-slices.py in Vietnamese.
+'(a)~one slice': '(a)~một mặt cắt'
+'(b)~finitely many slabs': '(b)~hữu hạn lát'
+alt:
+  n15-stei-slices: "Hai hình, mỗi hình có một hình chữ nhật biểu diễn hộp, ở phía trên một trục x. Bên trái, trục có các dấu a, t và b, và một đoạn thẳng đứng nét dày K_t ở x = t, với một dải được tô màu ở cả hai phía của nó. Bên phải, trục có các dấu từ t_0 đến t_4, và hình chữ nhật được các đoạn thẳng đứng cắt thành bốn dải từ S_1 đến S_4, cứ hai dải thì có một dải được tô màu. Một trong các đoạn cắt, K_{t_2}, dày hơn."

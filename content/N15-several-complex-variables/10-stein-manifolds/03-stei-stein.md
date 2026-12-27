@@ -30,7 +30,7 @@ By @thm:hsev-inverse the third property says that the differentials of $f_1, \do
 4. On a compact component all functions are constant by @prop:stei-constant, and for $n \ge 1$ this contradicts property 2.
 :::
 
-So each closed submanifold of $\mathbb{C}^N$ is Stein. In particular this holds for each smooth *affine algebraic manifold*, the common zeros of polynomials if they form a submanifold. The curve $\{zw = 1\}$ is an example. Not Stein are $\mathbb{P}^n$, tori and Hopf's surface, by part 4. The manifold $\mathbb{C}^2 \setminus \{0\}$ is not Stein, because it is not a domain of holomorphy.
+So each closed submanifold of $\mathbb{C}^N$ is Stein. In particular this holds for each smooth *affine algebraic manifold*, the common zeros of polynomials if they form a submanifold. The curve $\{zw = 1\}$ is an example. Not Stein are $\mathbb{P}^n$ with $n \ge 1$, tori of positive dimension and Hopf's surface, by part 4. The manifold $\mathbb{C}^2 \setminus \{0\}$ is not Stein, because it is not a domain of holomorphy.
 
 ::: example ex:stei-conic (The complement of a conic)
 Let $q(z) = z_0^2 + z_1^2 + z_2^2$ and $X = \mathbb{P}^2 \setminus \{q = 0\}$. The manifold $\mathbb{P}^2$ has no functions but constants. On $X$ there are the six functions

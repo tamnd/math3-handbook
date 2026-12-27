@@ -1,0 +1,9 @@
+# The labels of figs/N15/n15-stei-problems.py in Vietnamese.
+'obstruction': 'trở ngại'
+'solution': 'nghiệm'
+'data': 'dữ kiện'
+'poles': 'cực điểm'
+'extension': 'thác triển'
+'division': 'phép chia'
+alt:
+  n15-stei-problems: "Ba hàng với các tên cực điểm, thác triển và phép chia. Mỗi hàng có ba ô, mỗi ô chứa một bó, và các mũi tên từ trái sang phải. Dưới bó thứ nhất là nhóm đối đồng điều thứ nhất của nó. Dưới bó thứ hai là ẩn, và dưới bó thứ ba là dữ kiện. Ô thứ ba được tô màu. Tiêu đề phía trên các cột là trở ngại, nghiệm và dữ kiện."
