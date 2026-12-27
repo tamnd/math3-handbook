@@ -42,7 +42,7 @@ Let $\mathfrak{M}$ be o-minimal, and let $A \subseteq M$ be definable.
 Write $A$ as a finite union of points and intervals. If there is no interval in the union, then $A$ is finite. This proves 1. For 2 let $F$ be the finite set of the points and of the ends of the intervals that lie in $M$. Choose $q > p$ in $M$ such that no element of $F$ lies in $(p, q)$. Then each interval of the union contains $(p, q)$ or misses it. The other side is the same.
 :::
 
-We often use part 2 for a partition: if $M$, or an interval, is the union of finitely many definable sets, then one of them contains an interval $(p, q)$ to the right of a given $p$. We say that a property holds *for all $x$ near $p$ on the right* if it holds on some $(p, q)$.
+We often use part 2 for a partition. If an interval $(p, r)$ is the union of finitely many definable sets, then one of them contains some interval $(p, q)$. We say that a property holds *for all $x$ near $p$ on the right* if it holds on some $(p, q)$.
 
 Unlike the real numbers, $M$ can have sets with an upper bound and no supremum. In $(\mathbb{Q}, <)$ the set of all $x$ with $x < \sqrt{2}$ is one. But such a set is not definable. For definable sets the [[supremum]] exists, and with it come the usual theorems on continuous functions, in a weak form that is sufficient here.
 
@@ -106,7 +106,7 @@ Let $g \neq e$. The [[centralizer]] of $g$ (@def:act-centralizer) is a definable
 2. In an ordered field addition and multiplication are continuous for the topology of the order. The proof is the one for $\mathbb{R}$. So each polynomial $p$ with coefficients in $M$ gives a definable continuous function $M \to M$. By part 3 of @prop:omin-supremum it has the intermediate value property. By the equivalence of conditions 1 and 4 in @thm:rcfm-equivalents the field is real closed.
 :::
 
-With @ex:omin-examples we get two exact descriptions. An ordered group with no further structure and more than one element is o-minimal if and only if it is abelian and divisible. An ordered field is o-minimal if and only if it is real closed. For the group note that a divisible ordered abelian group $\neq 0$ is dense, since $a < \frac{a + b}{2} < b$ for $a < b$.
+With @ex:omin-examples we get two exact descriptions. An ordered group with no further structure and more than one element is o-minimal if and only if it is abelian and divisible. An ordered field is o-minimal if and only if it is real closed. A divisible ordered abelian group $\neq 0$ is dense, since $a < \frac{a + b}{2} < b$ for $a < b$.
 
 ::: pitfall
 The condition is about subsets of $M$, not of $M^2$. The set $\{(x, y) : x < y\}$ is definable in every ordered structure, and it is not a finite union of points and boxes. In dimension $2$ boxes are not sufficient, and Section 13.5 finds the right pieces.
