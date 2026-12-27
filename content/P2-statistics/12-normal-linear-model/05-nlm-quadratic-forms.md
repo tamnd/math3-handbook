@@ -74,14 +74,17 @@ Let $U \sim \chi^2(r, \lambda)$.
 :::
 
 ::: proof
-2. Take $\boldsymbol{\mu} = \sqrt\lambda\,\mathbf{e}_1$. Then $U = (\sqrt\lambda + Z_1)^2 + Z_2^2 + \dots + Z_r^2$ with independent standard normal $Z_j$. Completing the square in the integral gives, for $t < \frac12$,
+*Part 2.* Take $\boldsymbol{\mu} = \sqrt\lambda\,\mathbf{e}_1$. Then $U = (\sqrt\lambda + Z_1)^2 + Z_2^2 + \dots + Z_r^2$ with independent standard normal $Z_j$. Completing the square in the integral gives, for $t < \frac12$,
 $$ E\,e^{t(a + Z)^2} = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}} e^{t(a + z)^2 - z^2/2}\,dz = (1 - 2t)^{-1/2}\exp\Big(\frac{a^2t}{1 - 2t}\Big) . $$
 Multiply by $(1 - 2t)^{-(r-1)/2}$ for the other $r - 1$ terms.
-1. The logarithm of the function in part 2 is $K(t) = -\frac r2\ln(1 - 2t) + \frac{\lambda t}{1 - 2t}$. Then $K'(0) = r + \lambda$ and $K''(0) = 2r + 4\lambda$, and these are the mean and the variance (@thm:mgf-moments).
-3. The mixture has the generating function
+
+*Part 1.* The logarithm of the function in part 2 is $K(t) = -\frac r2\ln(1 - 2t) + \frac{\lambda t}{1 - 2t}$. Then $K'(0) = r + \lambda$ and $K''(0) = 2r + 4\lambda$, and these are the mean and the variance (@thm:mgf-moments).
+
+*Part 3.* The mixture has the generating function
 $$ \sum_{j=0}^\infty e^{-\lambda/2}\frac{(\lambda/2)^j}{j!}(1 - 2t)^{-r/2 - j} = (1 - 2t)^{-r/2}\exp\Big(-\frac\lambda2 + \frac{\lambda/2}{1 - 2t}\Big) , $$
 and $-\frac\lambda2 + \frac{\lambda/2}{1 - 2t} = \frac{\lambda t}{1 - 2t}$. The two functions agree for $t < \frac12$, so the laws agree by @thm:mgf-uniqueness.
-4. Write $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ with orthonormal $\mathbf{u}_j$, by @thm:spectral-real. Then $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$. The vector $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ is normal with the covariance $I_r$ and the mean $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$, whose squared length is $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$.
+
+*Part 4.* Write $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ with orthonormal $\mathbf{u}_j$, by @thm:spectral-real. Then $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$. The vector $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ is normal with the covariance $I_r$ and the mean $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$, whose squared length is $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$.
 :::
 
 ::: lean prop:nlm-noncentral-mean

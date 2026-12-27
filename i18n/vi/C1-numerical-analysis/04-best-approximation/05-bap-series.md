@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Chebyshev
 source: content/C1-numerical-analysis/04-best-approximation/05-bap-series.md
-source_hash: "8a126d02"
+source_hash: "b163379c"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,7 @@ Các elip Bernstein $E_\rho$ với $\rho = 1.22$, $1.5$ và $2$ quanh khoảng $
 
 ::: theorem thm:bap-analytic-decay (Tốc độ giảm với hàm giải tích) {lean="none: chứng minh cần chuỗi Chebyshev và một tích phân đường trên elip Bernstein, mà Mathlib không có"}
 Cho $f$ giải tích trong miền mở giới hạn bởi $E_\rho$, với $\lvert f \rvert \le M$ ở đó. Khi đó
+
 1. $\lvert a_k \rvert \le 2M \rho^{-k}$ với $k \ge 1$;
 2. $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$ với chuỗi cắt cụt $f_n$;
 3. $\lVert f - p_n \rVert_\infty \le \dfrac{4M \rho^{-n}}{\rho - 1}$ với đa thức nội suy $p_n$ tại các điểm Chebyshev $\cos(j\pi/n)$.

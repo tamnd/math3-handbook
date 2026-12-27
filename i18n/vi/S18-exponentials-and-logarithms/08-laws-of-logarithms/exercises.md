@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S18-exponentials-and-logarithms/08-laws-of-logarithms/exercises.md
-source_hash: "2d394954"
+source_hash: "50347d70"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ Dùng $\log 2 \approx 0.3010$ và $\log 3 \approx 0.4771$, không dùng máy tí
 
 ::: exercise exr:logl-expand {level=1}
 Khai triển thành tổng và hiệu của các lôgarit. Mọi chữ cái đều là số dương.
+
 1. $\log(100 x^3)$
 2. $\log_2 \frac{x}{4y}$
 3. $\ln\left(e^2 \sqrt{x}\right)$
@@ -24,6 +25,7 @@ Khai triển thành tổng và hiệu của các lôgarit. Mọi chữ cái đ�
 
 ::: exercise exr:logl-combine {level=1}
 Viết thành một lôgarit. Mọi chữ cái đều là số dương.
+
 1. $\log x + 2 \log y - 3 \log z$
 2. $\frac12 \log_3 x - \log_3 9$
 3. $\ln a - \ln b + 1$
@@ -40,6 +42,7 @@ Tính mà không dùng máy tính: $\log_4 64 \cdot \log_{64} 4$, $\log_9 3$, $\
 
 ::: exercise exr:logl-true-false {level=1}
 Đúng hay sai với mọi $x > 0$? Hãy chứng minh hoặc cho một phản ví dụ.
+
 1. $\log(2x) = 2 \log x$
 2. $\log \frac{x}{10} = \log x - 1$
 3. $\log(x + 10) = \log x + 1$

@@ -1,7 +1,7 @@
 ---
 title: "Miền Dirichlet"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "9d34333f"
+source_hash: "6d08a9bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,7 @@ Một tự đẳng cấu đưa đường trắc địa qua $p$ và $q$ về đư
 
 ::: theorem thm:fuch-dirichlet (Miền Dirichlet) {lean="none: các cạnh của một miền Dirichlet là các đường trung trực, tức là các đường trắc địa, và Mathlib không có đường trắc địa trong nửa mặt phẳng trên"}
 Cho $\Gamma$ là một nhóm Fuchs và $D = D_p$ là một miền Dirichlet.
+
 1. Tập $D$ đóng và lồi. Trong mỗi đĩa đóng quanh $p$, nó được bao bởi hữu hạn đường trung trực của $p$ và các điểm $gp$.
 2. Tập $D$ là một miền cơ bản của $\Gamma$, và mỗi tập compact chỉ gặp hữu hạn trong số các tập $gD$.
 3. Tập $D$ compact khi và chỉ khi $H/\Gamma$ compact.

@@ -8,6 +8,7 @@ Many functions on the ordinals that recursion defines have two properties: they 
 
 ::: definition def:tfr-normal (Normal function)
 A class function $f$ from the ordinals to the ordinals is a **normal function** if
+
 1. it is strictly increasing: $\alpha < \beta$ implies $f(\alpha) < f(\beta)$;
 2. it is continuous: $f(\lambda) = \sup_{\beta < \lambda} f(\beta)$ for each limit ordinal $\lambda$.
 :::
@@ -33,6 +34,7 @@ By @ex:tfr-increasing, a normal function $f$ has $\alpha \le f(\alpha)$ for each
 
 ::: theorem thm:tfr-fixed-point (Fixed points of normal functions)
 Let $f$ be a normal function and $\alpha$ an ordinal.
+
 1. The ordinal $\beta = \sup_{n < \omega} f^n(\alpha)$ is a fixed point of $f$, and it is the least fixed point $\ge \alpha$.
 2. The supremum of a nonempty set of fixed points of $f$ is a fixed point.
 

@@ -82,7 +82,7 @@ In the example the numbers are $y_{\{1\}} = 3$, $y_{\{2\}} = 2$, $y_{\{3\}} = 1$
 
 Part 2 is a theorem of Fulkerson [@fulkerson1974]. It says that for $c \ge 0$ the program
 $$ \min cx \quad \text{subject to} \quad x \ge 0, \quad x(\delta^-(U)) \ge 1 \ \ (\emptyset \ne U \subseteq V \setminus \{r\}) $$ {#eq:spst-directed-cuts}
-has an arborescence as an optimal solution, and that the numbers $y_U$ are a dual solution (@prop:pldy-duality). Compare it with @sec:spst-cut-relaxation, where a cut needs one unit from an edge and the value can be almost half of the truth. Replace each edge of a graph by two arcs with its cost, and choose any root $r$. Then the cheapest arborescence costs as much as the cheapest spanning tree, and the relaxation @eq:spst-directed-cuts is exact. *The direction of the arcs closes the gap.*
+has an arborescence as an optimal solution, and that the numbers $y_U$ are a dual solution (@prop:pldy-duality). Compare it with @sec:spst-cut-relaxation, where a cut needs one unit from an edge and the value can be only slightly more than half of the truth. Replace each edge of a graph by two arcs with its cost, and choose any root $r$. Then the cheapest arborescence costs as much as the cheapest spanning tree, and the relaxation @eq:spst-directed-cuts is exact. *The direction of the arcs closes the gap.*
 
 ::: pitfall pit:spst-prim (The cheapest next arc is wrong)
 For graphs one can start at $r$ and always add the cheapest edge that leaves the present tree. For digraphs this fails. Take the arcs $r \to a$ of cost 2, $r \to b$ of cost 3 and $b \to a$ of cost 0. The rule takes $r \to a$ first and pays 5. The arcs $r \to b$ and $b \to a$ cost 3.

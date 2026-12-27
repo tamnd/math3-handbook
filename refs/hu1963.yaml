@@ -1,0 +1,12 @@
+key: hu1963
+type: article
+authors: [T. C. Hu]
+title: Multi-commodity network flows
+journal: Operations Research
+volume: 11
+number: 3
+year: 1963
+pages: 344-360
+doi: 10.1287/opre.11.3.344
+open: false
+note: Extends the max-flow min-cut theorem to two commodities in an undirected network and gives a labelling method for the two flows.

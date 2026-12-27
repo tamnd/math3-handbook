@@ -1,7 +1,7 @@
 ---
 title: Hàm mũ ngẫu nhiên
 source: content/P6-stochastic-calculus/03-ito-formula/05-itof-exponential.md
-source_hash: "23e51227"
+source_hash: "2ab749b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,7 @@ Trong phép tính vi tích phân thông thường, phương trình $z(t) = 1 + \
 ::: theorem thm:itof-exponential (Hàm mũ ngẫu nhiên)
 Cho $X$ là một semimartingale liên tục, và đặt
 $$ \mathcal{E}(X)_t = \exp \Big( X_t - X_0 - \frac12 \langle X \rangle_t \Big) . $$ {#eq:itof-exponential}
+
 1. $Z = \mathcal{E}(X)$ thỏa mãn $Z_t = 1 + \int_0^t Z_s \, dX_s$, và nó là semimartingale liên tục duy nhất thỏa mãn phương trình này.
 2. Nếu $X$ là một martingale địa phương liên tục thì $\mathcal{E}(X)$ là một martingale địa phương liên tục dương và là một siêu martingale, với $\mathbb{E} \, \mathcal{E}(X)_t \le 1$. Nó là một martingale khi và chỉ khi $\mathbb{E} \, \mathcal{E}(X)_t = 1$ với mọi $t$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Các mở rộng không chẻ ra
 source: content/A3-groups/07-products/05-sdp-extensions.md
-source_hash: "65813eb8"
+source_hash: "20390da3"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,7 @@ Sách này không chứng minh định lý. @exr:sdp-schur-zassenhaus-abelian ph
 
 ::: example ex:sdp-order-12 (Nhóm cấp 12 có một nhóm con chuẩn tắc cấp 3)
 Cho $|G| = 12$, và cho 3-nhóm con Sylow $N$ chuẩn tắc. Một 2-nhóm con Sylow $H$ có cấp 4 và giao với $N$ tại $\{e\}$, nên nó là một phần bù, đúng như định lý dự đoán. Vậy $G \cong \mathbb{Z}/3 \rtimes_\varphi H$ với $H \cong \mathbb{Z}/4$ hoặc $H \cong V_4$, và $\varphi \colon H \to \operatorname{Aut}(\mathbb{Z}/3) \cong \{\pm 1\}$.
+
 1. Với $\varphi$ tầm thường ta được $\mathbb{Z}/12$ và $\mathbb{Z}/3 \times V_4 \cong \mathbb{Z}/6 \times \mathbb{Z}/2$.
 2. Với $H = V_4$ có ba đồng cấu $\varphi$ không tầm thường, và các tự đẳng cấu của $V_4$ hoán vị chúng, nên theo @prop:sdp-isomorphic-twists chúng cho một nhóm. Đó là $D_6 \cong S_3 \times \mathbb{Z}/2$ (@prop:sdp-hexagon), vì $D_6$ có nhóm con chuẩn tắc $\langle r^2 \rangle$ cấp 3 và phần bù $\{e, r^3, s, r^3 s\} \cong V_4$.
 3. Với $H = \mathbb{Z}/4$ và $\varphi_1(x) = -x$ ta được một nhóm có sáu phần tử cấp 4 (@exr:sdp-compute). Nó không phải là $D_6$, vì nhóm nhị diện đó không có phần tử cấp 4.

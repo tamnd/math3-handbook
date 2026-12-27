@@ -33,6 +33,7 @@ The eight signed permutation matrices for $n = 2$, each drawn by the images of $
 
 ::: proposition prop:sdp-hyperoctahedral-order (The symmetries of the cube) {lean="none: Lean proves only the order 2^n n! of B_n, which is one step of the proposition. The symmetries of the cube and the wreath product are not formalized"}
 Let $C = [-1, 1]^n$ be the cube in $\mathbb{R}^n$.
+
 1. An orthogonal matrix $A$ satisfies $A(C) = C$ if and only if $A \in B_n$.
 2. $B_n \cong \mathbb{Z}/2 \wr S_n$, so $|B_n| = 2^n \, n!$.
 :::

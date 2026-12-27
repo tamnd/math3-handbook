@@ -1,7 +1,7 @@
 ---
 title: Tích nửa trực tiếp
 source: content/A3-groups/07-products/03-sdp-semidirect.md
-source_hash: "98894b5e"
+source_hash: "4f141994"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,7 @@ Nếu mọi $\varphi_h$ đều là ánh xạ đồng nhất, thì @eq:sdp-semidi
 
 ::: theorem thm:sdp-semidirect-group (Tích nửa trực tiếp là một nhóm)
 Cho $G = N \rtimes_\varphi H$. Khi đó
+
 1. $G$ là một nhóm, với phần tử đơn vị $(e, e)$ và $(n, h)^{-1} = (\varphi_{h^{-1}}(n^{-1}), h^{-1})$;
 2. $\hat N = \{(n, e)\}$ là một nhóm con chuẩn tắc đẳng cấu với $N$, và $\hat H = \{(e, h)\}$ là một nhóm con đẳng cấu với $H$ và là một phần bù của $\hat N$;
 3. phép liên hợp bởi $(e, h)$ tác động lên $\hat N$ bằng $\varphi_h$: $(e, h)(n, e)(e, h)^{-1} = (\varphi_h(n), e)$.

@@ -1,7 +1,7 @@
 ---
 title: Mô hình của số học
 source: content/C3-numerical-linear-algebra/02-backward-stability/02-bks-model.md
-source_hash: "d81c0b58"
+source_hash: "88953be1"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,7 @@ $$ \gamma_n = \frac{nu}{1 - nu} \qquad (nu < 1) $$ {#eq:bks-gamma}
 
 ::: lemma lem:bks-gamma-rules (Các quy tắc cho $\gamma_n$)
 Cho $\lvert \delta_i \rvert \le u$ và $\rho_i = \pm 1$ với $i = 1, \dots, n$, và cho $nu < 1$. Khi đó
+
 1. $\prod_{i = 1}^{n} (1 + \delta_i)^{\rho_i} = 1 + \theta_n$ với $\lvert \theta_n \rvert \le \gamma_n$;
 2. $(1 + \theta_k)(1 + \theta_j) = 1 + \theta_{k + j}$ và $(1 + \theta_k)/(1 + \theta_j) = 1 + \theta_{k + j}$;
 3. $\gamma_k + \gamma_j + \gamma_k \gamma_j \le \gamma_{k + j}$;

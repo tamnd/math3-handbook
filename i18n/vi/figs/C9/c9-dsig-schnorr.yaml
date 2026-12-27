@@ -1,0 +1,6 @@
+# The labels of figs/C9/c9-dsig-schnorr.py in Vietnamese.
+'prover': 'bên chứng minh'
+'checker': 'bên kiểm tra'
+'all numbers modulo 2039; exponents modulo 1019': 'mọi số theo môđun 2039; số mũ theo môđun 1019'
+alt:
+  c9-dsig-schnorr: "Hai ô, bên chứng minh ở bên trái với x = 123 và k = 77, và bên kiểm tra ở bên phải với y = 572. Ba mũi tên đi giữa hai ô từ trên xuống dưới: R = 360 từ bên chứng minh đến bên kiểm tra, câu thách đấu e = 5 trở lại bên chứng minh, và câu trả lời s = 692 đến bên kiểm tra. Trong ô của bên kiểm tra: 4^692 = 272 và 360 nhân 572^5 = 272, nên hai vế bằng nhau. Một ghi chú ở dưới cho biết mọi số được lấy theo môđun 2039 và số mũ theo môđun 1019."

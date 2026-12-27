@@ -44,11 +44,11 @@ Let $D$ be a determinant function, and let $A$ be an $n \times n$ matrix.
 :::
 
 ::: proof
-1. A zero row is $0$ times itself, so by rule 1, $D(A) = 0 \cdot D(A) = 0$.
+*Part 1.* A zero row is $0$ times itself, so by rule 1, $D(A) = 0 \cdot D(A) = 0$.
 
-3. By rule 1 in row $i$, $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$. The last matrix has row $j$ in two places, so by rule 2 its value is 0.
+*Part 3.* By rule 1 in row $i$, $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$. The last matrix has row $j$ in two places, so by rule 2 its value is 0.
 
-2. We write only rows $i$ and $j$, since the other rows stay fixed. The matrix with $\mathbf{r}_i + \mathbf{r}_j$ in both places has two equal rows. By rule 2 and then by rule 1 in both places,
+*Part 2.* We write only rows $i$ and $j$, since the other rows stay fixed. The matrix with $\mathbf{r}_i + \mathbf{r}_j$ in both places has two equal rows. By rule 2 and then by rule 1 in both places,
 $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r}_i, \mathbf{r}_i) + D(\mathbf{r}_i, \mathbf{r}_j) + D(\mathbf{r}_j, \mathbf{r}_i) + D(\mathbf{r}_j, \mathbf{r}_j) . $$
 The first and the last term are 0 by rule 2. So $D(\mathbf{r}_j, \mathbf{r}_i) = -D(\mathbf{r}_i, \mathbf{r}_j)$.
 :::

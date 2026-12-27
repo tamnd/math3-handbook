@@ -154,6 +154,7 @@ Use $\ell^1(\mathbb{Z}^2)$, the families $(x_{m n})$ with $\sum |x_{m n}| < \inf
 | $32$ | $0$ | $5.76 \cdot 10^{-19}$ |
 
 For $N = 32$ the error is below the rounding of double precision.
+
 3. For $a = 1.01$, $s = 0.141774$ and $r = 0.868226$. The error is $\frac{2}{s} \frac{r^N}{1 - r^N}$: it is $1.97 \cdot 10^{-7}$ for $N = 128$ and $2.75 \cdot 10^{-15}$ for $N = 256$. So $N = 256$. The zeros $-r$ and $-1/r$ are now close to the circle, so the coefficients decay slowly, and the factor $1/s \approx 7.05$ is large.
 :::
 

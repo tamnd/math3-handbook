@@ -1,7 +1,7 @@
 ---
 title: Gram-Schmidt trong dấu phẩy động
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/05-qrl-gram-schmidt.md
-source_hash: "8c159f88"
+source_hash: "96de6691"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,7 @@ Vậy $\hat{R}$ của Gram-Schmidt cải biên ổn định ngược, theo @thm:
 
 ::: theorem thm:qrl-mgs-orthogonality (Sự mất tính trực giao của Gram-Schmidt) {lean="none: mô hình làm tròn là một giả thiết về phần cứng, như trong A2, và các hằng số chỉ được trích từ tài liệu"}
 Cho $A \in \mathbb{R}^{m \times n}$ có hạng cột đầy đủ và $\kappa = \kappa_2(A)$, và cho $c_1$ và $c_2$ là các hằng số chỉ phụ thuộc vào $m$ và $n$. Theo @eq:bks-model:
+
 1. Nếu $c_1 u \kappa < 1$, Gram-Schmidt cải biên tính được $\hat{Q}$ với $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa / (1 - c_1 u \kappa)$ [@bjorck1967; @bjorckpaige1992].
 2. Nếu $c_1 u \kappa^{2} < 1$, Gram-Schmidt cổ điển tính được $\hat{Q}$ với $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa^{2}$ [@giraud2005].
 3. Nếu $c_1 u \kappa < 1$, Gram-Schmidt cổ điển chạy hai lần tính được $\hat{Q}$ với $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u$ [@giraud2005b].

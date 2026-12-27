@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/07-extrema/solutions.md
-source_hash: "8d002ee8"
+source_hash: "00cb52c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -157,5 +157,6 @@ vì $\sum t_i = 6$, $\sum t_i^2 = 14$, $\sum y_i = 9$ và $\sum t_i y_i = 0 + 2 
 Cho $\mathbf{x}$ là một điểm của đường đi, $\mathbf{g} = \nabla f(\mathbf{x})$ và $\mathbf{y} = \mathbf{x} - \tau\rho(\mathbf{x})\mathbf{g}$. Theo @prop:chain-mvt-scalar có một điểm $\mathbf{z}$ của đoạn thẳng $[\mathbf{x}, \mathbf{y}]$ với $f(\mathbf{y}) - f(\mathbf{x}) = -\tau\rho(\mathbf{x}) \nabla f(\mathbf{z}) \cdot \mathbf{g}$. Ở đây $\nabla f(\mathbf{z}) \cdot \mathbf{g} \ge \lVert \mathbf{g} \rVert^2 - \tfrac{\alpha}{2} \lVert \mathbf{g} \rVert \ge -\alpha^2/16$, nên $f(\mathbf{y}) \le f(\mathbf{x}) + \tau\alpha^2/16$ trong mọi trường hợp. Nếu $f(\mathbf{x}) \le c - \varepsilon/2$, điều này cho $f(\mathbf{y}) < c$. Nếu $f(\mathbf{x}) > c - \varepsilon/2$ thì $\rho(\mathbf{x}) = 1$ và $\lVert \mathbf{g} \rVert \ge \alpha$ theo phần 3, nên $\nabla f(\mathbf{z}) \cdot \mathbf{g} \ge \lVert \mathbf{g} \rVert (\lVert \mathbf{g} \rVert - \alpha/2) \ge \alpha^2/2$. Khi đó $f(\mathbf{y}) \le f(\mathbf{x}) - \tau\alpha^2/2 < c + \eta - \tau\alpha^2/2 \le c$.
 
 Hai đầu $\mathbf{p}$ và $\mathbf{q}$ có $f < c - \varepsilon$, nên tại đó $\rho = 0$, và chúng đứng yên. Đường đi mới liên tục, nên nó nằm trong $\Gamma$, và giá trị lớn nhất của nó nhỏ hơn $c$. Điều này mâu thuẫn với định nghĩa của $c$. Vậy có một điểm tới hạn với giá trị $c$, và vì $c > f(\mathbf{p}), f(\mathbf{q})$, nó không phải là $\mathbf{p}$ cũng không phải là $\mathbf{q}$.
+
 5. $\nabla f = (4x(x^2 - 1), 2y)$ bằng không tại $(-1, 0)$, $(0, 0)$ và $(1, 0)$. Hàm này $\ge 0$ và bằng 0 tại $(\pm 1, 0)$, hai điểm cực tiểu. Nó bức, vì $f \ge y^2$ và $f \ge (x^2 - 1)^2$. Mỗi đường đi từ $(-1, 0)$ đến $(1, 0)$ cắt trục $y$ tại một điểm $(0, y)$ nào đó, tại đó $f = 1 + y^2 \ge 1$, và đường đi dọc theo trục $x$ có giá trị lớn nhất $f(0, 0) = 1$. Vậy $c = 1$, giá trị tại gốc tọa độ. Tại đó $H_f = \operatorname{diag}(-4, 2)$ không xác định dấu, nên điểm tới hạn thứ ba là một điểm yên ngựa: đèo.
 :::

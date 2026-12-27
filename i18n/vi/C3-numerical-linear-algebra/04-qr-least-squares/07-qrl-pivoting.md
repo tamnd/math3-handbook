@@ -1,7 +1,7 @@
 ---
 title: Thiếu hạng và chọn trụ theo cột
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/07-qrl-pivoting.md
-source_hash: "0b7d673c"
+source_hash: "b1cb69e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,7 @@ $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 &
 
 ::: proposition prop:qrl-kahan (Chọn trụ theo cột trên ma trận Kahan) {lean="none: phần thứ hai nói về quá trình chạy của QR với chọn trụ theo cột, và Mathlib không có QR Householder"}
 Cho $K = K_n(\theta)$ với $n \ge 2$.
+
 1. Mọi cột của $K$ có chuẩn 1.
 2. Trong số học chính xác, nếu khi bằng nhau ta ưu tiên cột đầu tiên, thì chọn trụ theo cột không đổi chỗ cột nào, và $\lvert r_{ii} \rvert = s^{i - 1}$. Nói riêng $\lvert r_{nn} \rvert = s^{n - 1}$.
 3. Giá trị kỳ dị nhỏ nhất thỏa mãn $\sigma_n(K) \le s^{n - 1} / (c (1 + c)^{n - 2})$. Vậy $\lvert r_{nn} \rvert / \sigma_n \ge c (1 + c)^{n - 2}$.
