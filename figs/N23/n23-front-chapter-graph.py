@@ -152,14 +152,14 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 g = 0.08
 G1, G2, G3, G4 = 4.725, 9.675, 14.625, 19.575   # the free columns between the five columns of boxes
 UP, DOWN, TOP = 4.35, 2.375, 6.03   # the free heights between the two upper rows, below Parts I and II, and above 6
-ROUTE = {(2, 6): [(BOX[2][2] + g, YS[1] + 0.25), (G1, YS[1] + 0.25), (G1, UP), (G2 - 0.11, UP), (G2 - 0.11, YS[2]),
+ROUTE = {(2, 6): [(BOX[2][2] + g, YS[1] + 0.25), (G1, YS[1] + 0.25), (G1, UP), (G2 + 0.04, UP), (G2 + 0.04, YS[2]),
                   (BOX[6][0] - g, YS[2])],
          (2, 7): [(BOX[2][2] + g, YS[1] - 0.25), (G1, YS[1] - 0.25), (G1, DOWN), (G3 - 0.12, DOWN),
                   (G3 - 0.12, YS[0] - 0.25), (BOX[7][0] - g, YS[0] - 0.25)],
          (5, 7): [(BOX[5][2] + g, YS[1] - 0.25), (G3 + 0.12, YS[1] - 0.25), (G3 + 0.12, YS[0] + 0.25),
                   (BOX[7][0] - g, YS[0] + 0.25)],
          (6, 8): [(BOX[6][2] + g, YS[2]), (G3, YS[2]), (G3, YS[1] + 0.25), (BOX[8][0] - g, YS[1] + 0.25)],
-         (1, 9): [(BOX[1][2] + g, YS[1] + 0.25), (G2 + 0.11, YS[1] + 0.25), (G2 + 0.11, TOP), (G3, TOP),
+         (1, 9): [(BOX[1][2] + g, YS[1] + 0.25), (G2 - 0.12, YS[1] + 0.25), (G2 - 0.12, TOP), (G3, TOP),
                   (G3, YS[2] + 0.25), (BOX[9][0] - g, YS[2] + 0.25)],
          (8, 11): [(BOX[8][2] + g, YS[1] + 0.25), (G4, YS[1] + 0.25), (G4, YS[2] - 0.25),
                    (BOX[11][0] - g, YS[2] - 0.25)]}
