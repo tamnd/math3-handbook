@@ -22,7 +22,7 @@ The arcsine is close to its argument near 0. In the example, the random plane gi
 
 To compare $\arcsin(v_i \cdot v_j)$ with $v_i \cdot v_j$ for all pairs together, we use the power series of the arcsine. It contains powers of the entries of a matrix, and for these there is a theorem of Schur.
 
-::: lemma lem:sdpr-schur (Schur) {lean="none: Mathlib has the Hadamard product as Matrix.hadamard; the statement here is proved in the text"}
+::: lemma lem:sdpr-schur (Schur) {lean="none: the statement is Matrix.PosSemidef.hadamard in Mathlib"}
 Let $A$ and $B$ be positive semidefinite $n \times n$ matrices. Then the matrix with the entries $a_{ij} b_{ij}$ is positive semidefinite.
 :::
 
