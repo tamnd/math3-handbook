@@ -83,7 +83,7 @@ We replace the random plane by a computation. Let $w \ge 0$ with $W > 0$, let $v
 1. For $a, b, c, d \in \{0, \dots, p-1\}$ put $h(x) = a + bx + cx^2 + dx^3$ modulo $p$ and $\sigma(x) = \kappa \, \bigl( h(x) - \frac{p-1}{2} \bigr)$ with $\kappa = \sqrt{12 / (p^2 - 1)}$. If $a, b, c, d$ are random, show that $\sigma(x)$ for four different $x \in \{0, \dots, p-1\}$ are independent, and that $\mathbb{E}[\sigma] = 0$, $\mathbb{E}[\sigma^2] = 1$, $\mathbb{E}[\sigma^4] \le 3$.
 2. Write $kr$ different values $\sigma(x)$ into a $k \times r$ matrix $S$, and let $u_i = \frac{1}{\sqrt k} S v_i \in \mathbb{R}^k$. Show $\mathbb{E} \bigl[ (u_i \cdot u_j - v_i \cdot v_j)^2 \bigr] \le \frac2k$, also for $i = j$.
 3. Let $\hat u_i$ be the unit vector in the direction of $u_i$, and any unit vector if $u_i = 0$. Show that for some choice of $a, b, c, d$ the vectors $\hat u_i$ have at least the value $(1 - \delta) \operatorname{sdp}(G, w)$.
-4. Show that the planes through 0 in $\mathbb{R}^k$ that contain none of the vectors $\hat u_i$ split them in at most $2n^{k-1}$ ways, and that all these ways can be found in polynomial time for fixed $k$.
+4. Show that the planes through 0 in $\mathbb{R}^k$ that contain none of the vectors $\hat u_i$ split them in at most $2n^{k-1}$ ways. Then show that all these ways can be found in polynomial time for fixed $k$.
 5. Conclude: for fixed $\delta$ a polynomial algorithm without randomness finds from $v_1, \dots, v_n$ a cut with at least the weight $(1 - \delta) \, \alpha_{\mathrm{GW}} \operatorname{sdp}(G, w)$.
 :::
 

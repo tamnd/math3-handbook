@@ -10,7 +10,7 @@ In more dimensions a plane through the center plays the part of the line, the se
 
 Fill $g = (g_1, \dots, g_r)$ with independent standard normal numbers. For two of them the joint density is
 $$ \frac{1}{\sqrt{2\pi}} e^{-a^2/2} \cdot \frac{1}{\sqrt{2\pi}} e^{-b^2/2} = \frac{1}{2\pi} e^{-(a^2 + b^2)/2} . $$ {#eq:sdpr-density}
-It depends only on the distance from the origin. So a rotation of the plane does not change it. Numbers that are uniform on $[-1, 1]$ would prefer the corners of a square.
+It depends only on the distance from the origin. So a rotation of the plane does not change it. Numbers that are uniform on $[-1, 1]$ would prefer the corners of a square. @fig:sdpr-plane shows two vectors and a random plane between them.
 
 ::: figure fig:sdpr-plane {fig=c7-sdpr-plane width=0.9}
 (a) A random plane and its normal vector $g$ separate $u$ from $v$. (b) The view in the plane of $u$ and $v$. The projection of $g$ has a direction $\varphi$ that is uniform on the circle. If it is in one of the two dark arcs of length $\theta$, then $g \cdot u$ and $g \cdot v$ have different signs.

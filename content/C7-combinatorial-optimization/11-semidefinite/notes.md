@@ -22,4 +22,4 @@ Three texts of OpenAI from September 2026 belong to this subject. We looked at t
 
 [@williamsonshmoys2011, Chapter 6] treats the largest cut, quadratic forms, correlation clustering and colorings with random planes. [@vazirani2001, Chapter 26] has the largest cut and the clauses with two literals. For semidefinite programs as a part of convex optimization see [@boyd2004] and the survey [@vandenberghe1996].
 
-Mathlib has positive semidefinite matrices as `Matrix.PosSemidef`, tables of inner products as `Matrix.gram` and the angle between two vectors as `InnerProductGeometry.angle` [@mathlib2026]. As far as we found, it has no semidefinite programs and no random hyperplanes. @exr:sdpr-lean-gram proves the first half of @prop:sdpr-gram.
+Mathlib has positive semidefinite matrices as `Matrix.PosSemidef`, tables of inner products as `Matrix.gram` and the angle between two vectors as `InnerProductGeometry.angle` [@mathlib2026]. The lemma of Schur is `Matrix.PosSemidef.hadamard`. As far as we found, it has no semidefinite programs and no random hyperplanes. @exr:sdpr-lean-gram proves the first half of @prop:sdpr-gram.

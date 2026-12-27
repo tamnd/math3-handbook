@@ -78,11 +78,11 @@ $$ (L z_k)_j = 2 z_k(j) - z_k(j-1) - z_k(j+1) = \Bigl( 2 - 2 \cos \frac{2\pi k}{
 Two different vectors $z_k$ are orthogonal, by the sum of a geometric series. So these $n$ numbers are all eigenvalues of $L$. The largest one belongs to the $k$ for which $\frac{2\pi k}{n}$ is nearest to $\pi$. This is $k = \frac{n-1}{2}$, and $\lambda = 2 - 2\cos\varphi = 2 + 2\cos\frac\pi n$. By @prop:sdpr-eigenvalue-bound the value is at most $\frac{n\lambda}{4} = \frac n2 (1 + \cos\frac\pi n)$.
 :::
 
+For odd $n$ the program stays below $n$ by $\frac n2 (1 - \cos\frac\pi n)$, which is close to $\frac{\pi^2}{4n}$. The cut stays below $n$ by 1. The quotient of the cut and the program is $0.8889$ for $n = 3$, $0.8845$ for $n = 5$ and $0.9018$ for $n = 7$. For larger odd $n$ it is at least $\frac{n-1}{n} \ge \frac89$, so $n = 5$ is the worst cycle. @fig:sdpr-cycles compares the two parts.
+
 ::: figure fig:sdpr-cycles {fig=c7-sdpr-cycles width=0.9}
 The part of the edges that the program counts (solid line with circles) and the part that a largest cut has (dashed line with squares), for the cycles with 3 to 15 vertices. For even cycles both are 1. For odd cycles the two parts have a gap, and it shrinks when the cycle grows.
 :::
-
-For odd $n$ the program stays below $n$ by $\frac n2 (1 - \cos\frac\pi n)$, which is close to $\frac{\pi^2}{4n}$. The cut stays below $n$ by 1. The quotient of the cut and the program is $0.8889$ for $n = 3$, $0.8845$ for $n = 5$ and $0.9018$ for $n = 7$. For larger odd $n$ it is at least $\frac{n-1}{n} \ge \frac89$, so $n = 5$ is the worst cycle.
 
 ## The constant is best possible for this program
 

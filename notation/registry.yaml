@@ -874,6 +874,8 @@ symbols:
         meaning: 'a path from -i\infty to i\infty that separates the poles of \Gamma(a + s) \Gamma(b + s) from those of \Gamma(-s)'
       - scope: C7/10-lp-rounding
         meaning: 'the value of the linear program that belongs to a problem'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted Laplacian of a graph'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -7202,6 +7204,8 @@ symbols:
         meaning: the degree of vertex i of a weighted graph, the sum of the weights at i
       - scope: A10
         meaning: 'the differential C_i -> C_(i-1) of a chain complex'
+      - scope: C7/11-semidefinite
+        meaning: 'the weighted degree of the vertex i'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -11819,6 +11823,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'a channel with two senders or two receivers, as W(y \mid x_1, x_2) and W(y, z \mid x)'
         concept: multiple-access-channel
+      - scope: C7/11-semidefinite
+        meaning: 'the sum of all weights of a graph'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -13246,6 +13252,8 @@ symbols:
         meaning: the high-pass filter of the wavelet
       - scope: G9/01-sard-theorem
         meaning: 'the function of class C^1 with g(C) = K and g'' = 0 on C'
+      - scope: C7/11-semidefinite
+        meaning: 'a vector with independent standard normal entries'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -18854,6 +18862,9 @@ symbols:
     meaning: 'the atomic diagram of a structure'
     concept: atomic-diagram
     volume: F8
+    local:
+      - scope: C7/11-semidefinite
+        meaning: 'the matrix with the entries of a vector on the diagonal and zeros outside, as \operatorname{Diag}(y)'
   - latex: '\operatorname{Diag}_{\mathrm{el}}(.)'
     meaning: 'the elementary diagram of a structure'
     concept: elementary-diagram
@@ -19281,6 +19292,11 @@ symbols:
     meaning: 'the value of the vector program for the largest cut of a graph with weights, as \operatorname{sdp}(G, w)'
     concept: vector-program
     volume: C7
-  - latex: '\operatorname{Diag}(.)'
-    meaning: 'the matrix with the entries of a vector on the diagonal and zeros outside, as \operatorname{Diag}(y)'
+  - latex: 'w_{ij}'
+    meaning: 'the weight of the edge ij of a graph'
+    concept: vector-program
+    volume: C7
+  - latex: '\theta^*'
+    meaning: 'the angle at which the quotient of Goemans and Williamson is smallest, about 133.56 degrees'
+    concept: random-hyperplane-rounding
     volume: C7

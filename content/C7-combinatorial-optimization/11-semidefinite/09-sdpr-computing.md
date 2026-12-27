@@ -49,7 +49,7 @@ The hope can fail for bad starts. Put 12 vectors for the cycle $C_{12}$ in the p
 
 Chapter 1 asked for a split of eight towns (@sec:gopt-opening). With the twelve roads the search found 48 km of 57 km. Here the program ends with vectors of the value $48.7810\ldots$, and the exact test accepts numbers $y_i$ with a sum below $48.79$. A split has a whole number of kilometers. So this proves without any search that no split has more than 48.
 
-Now take all 28 pairs of towns with their distances, which have the sum 226 km. The row steps end with vectors on one line: up to rounding, all are $e$ or $-e$. The groups are A, B, E, H and C, D, F, G, and the distances between them have the sum 156. Is this the best split? The bound says yes. The numbers in step 4 are very close to halves:
+Now take all 28 pairs of towns with their distances, which have the sum 226 km. The row steps end with vectors on one line: up to rounding, all are $e$ or $-e$. The groups are A, B, E, H and C, D, F, G, and the distances between them have the sum 156. Is this the best split? The bound says yes. The numbers in step 4 are close to halves:
 
 | | A | B | C | D | E | F | G | H |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -73,7 +73,7 @@ The best plane cuts 137 edges. So the largest cut has between 137 and 143 edges,
 
 Two theorems limit all polynomial algorithms and not only this program. We state them without proof.
 
-*Under a conjecture, no.* Khot, Kindler, Mossel and O'Donnell proved: if the unique games conjecture is true, then for each $\varepsilon > 0$ it is NP-hard to find a cut with a weight of at least $(\alpha_{\mathrm{GW}} + \varepsilon) \operatorname{opt}$ [@khotkindlermosselodonnell2007]. The conjecture is from Khot [@khot2002]. It says that a certain problem about equations with two unknowns is NP-hard, even if nearly all equations can be satisfied together.
+*Under a conjecture, no.* Khot, Kindler, Mossel and O'Donnell proved a limit that uses the unique games conjecture. If the conjecture is true, then for each $\varepsilon > 0$ it is NP-hard to find a cut with a weight of at least $(\alpha_{\mathrm{GW}} + \varepsilon) \operatorname{opt}$ [@khotkindlermosselodonnell2007]. The conjecture is from Khot [@khot2002]. It says that a certain problem about equations with two unknowns is NP-hard, even if nearly all equations can be satisfied together.
 
 *Without a conjecture, there is a weaker limit.* Håstad proved: if P $\neq$ NP, then for each $\varepsilon > 0$ no polynomial algorithm always finds a cut with a weight of at least $(\frac{16}{17} + \varepsilon) \operatorname{opt}$ [@hastad2001]. The number $\frac{16}{17} = 0.941\ldots$ comes from his theorem on equations with three unknowns together with a small graph that translates such an equation into a cut. This graph is from Trevisan, Sorkin, Sudan and Williamson [@trevisanetal2000].
 

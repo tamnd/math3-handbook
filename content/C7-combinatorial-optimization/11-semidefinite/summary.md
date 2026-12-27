@@ -18,7 +18,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $w_{ij}$, $W$ | the weight of the edge $ij$, and the sum of all weights | @sec:sdpr-opening |
-| $\delta(U)$, $\operatorname{opt}$ | the cut of the set $U$, and the largest weight of a cut | @sec:sdpr-opening |
+| $\delta(U)$, $\operatorname{opt}$ | the set of the edges with exactly one end in $U$, and the optimal value, here the largest weight of a cut | @sec:sdpr-opening |
 | $v_i$, $v_i \cdot v_j$ | the unit vector of the vertex $i$, and an inner product | @sec:sdpr-opening |
 | $\operatorname{sdp}(G, w)$ | the value of the vector program | @sec:sdpr-vectors |
 | $L$, $d_i$ | the weighted Laplacian, and the weighted degree | @sec:sdpr-vectors |
