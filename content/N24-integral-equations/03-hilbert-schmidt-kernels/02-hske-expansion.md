@@ -37,7 +37,7 @@ The series converges in $L^2$ of the square. For a continuous kernel without neg
 ::: example ex:hske-one-product (The kernel $k(x, y) = x$)
 Let $k(x, y) = x$ on $[0, 1]^2$. This is one product. The functions $e_1(y) = 1$ and $\tilde e_1(x) = \sqrt3 \, x$ have the norm 1, and
 $$ x = \frac{1}{\sqrt3} \cdot \sqrt3 \, x \cdot 1 . $$
-So by part 2 the only singular value is $s_1 = \frac{1}{\sqrt3} = 0.577$. The operator is $(K f)(x) = x \int_0^1 f(y) \, dy$, and an eigenfunction for an eigenvalue $\mu \ne 0$ is a multiple of $x$. Since $K$ maps the function $x$ to $\frac12 x$, the only nonzero eigenvalue is $\frac12$. For a kernel that is not Hermitian the two lists are different.
+So by part 2 the only singular value is $s_1 = \frac{1}{\sqrt3} = 0.577$. The operator is $(K f)(x) = x \int_0^1 f(y) \, dy$, and an eigenfunction for an eigenvalue $\mu \ne 0$ is a multiple of $x$. Since $K$ maps the function $x$ to $\frac12 x$, the only nonzero eigenvalue is $\frac12$. For a kernel that is not Hermitian the two lists can be different.
 :::
 
 ::: example ex:hske-min-expansion (Two kernels with sines and cosines)

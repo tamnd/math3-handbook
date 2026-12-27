@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-hypg-ideal.py in Vietnamese.
 '(a)~the half-plane': '(a)~nửa mặt phẳng'
 '(b)~the disc': '(b)~đĩa'
+alt:
+  g17-hypg-ideal: 'Hai hình vẽ một tam giác có cả ba góc ở vô cực, với một đường tròn bên trong tiếp xúc với ba cạnh. Bên trái: hai nửa đường thẳng đứng và một nửa đường tròn trên một đường nằm ngang. Bên phải: ba cung trong một đĩa gặp nhau trên rìa của đĩa. Trong cả hai hình, hai cung tô màu dẫn từ điểm thấp nhất của đường tròn bên trong đến hai cạnh kia và kết thúc ở phía dưới một chút so với các điểm mà đường tròn chạm hai cạnh này.'

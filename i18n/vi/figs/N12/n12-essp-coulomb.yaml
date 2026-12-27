@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-essp-coulomb.py in Vietnamese.
 '(a)~$V = -1/r$ and the levels $-\tfrac{1}{4k^2}$': '(a)~$V = -1/r$ và các mức $-\tfrac{1}{4k^2}$'
 '(b)~the levels and $[0, \infty)$': '(b)~các mức và $[0, \infty)$'
+alt:
+  n12-essp-coulomb: 'Hai phần. Bên trái: đường cong -1/r tăng về phía 0 với r từ 3 đến 40, và tám mức nằm ngang dưới 0; mức -1/4 kết thúc tại r = 4, mức -1/16 tại r = 16, mức -1/36 tại r = 36, còn các mức khác chạy hết chiều ngang và dồn lại dưới 0. Bên phải: một trục năng lượng từ -0.28 đến 0.12, với tám chấm tại các mức, dồn về 0 từ bên trái, có ghi các bội 1, 4 và 9, và một thanh đậm từ 0 sang phải.'

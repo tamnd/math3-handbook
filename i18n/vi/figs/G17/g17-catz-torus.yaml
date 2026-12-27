@@ -2,3 +2,5 @@
 '(a)~the tree': '(a)~cây'
 '(b)~two planes': '(b)~hai mặt phẳng'
 '(c)~the lattice': '(c)~dàn'
+alt:
+  g17-catz-torus: '(a) Một cây có bốn cạnh tại mỗi đỉnh. Đường nằm ngang và đường thẳng đứng qua đỉnh 1 được tô màu. (b) Hai mặt phẳng tô màu trong không gian, vuông góc với nhau, cắt nhau theo một đường thẳng đứng. (c) Một mặt phẳng với các điểm của một dàn vuông và một hình vuông tô nền giữa bốn điểm trong số đó.'

@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-rmn-angle.py in Vietnamese.
 '(a)~two eigenvectors': '(a)~hai vectơ riêng'
 '(b)~$\sin \alpha$ and the bound': '(b)~$\sin \alpha$ và cận'
+alt:
+  p8-rmn-angle: '(a) Hai vectơ đơn vị từ gốc tọa độ: x dọc theo trục ngang và y quay lên 15.5 độ, với một phần của đường tròn đơn vị. (b) Đường cong nét liền của sin tăng từ 0 đến 0.38 tại r = 0.5, nằm dưới đường thẳng nét đứt 2r.'

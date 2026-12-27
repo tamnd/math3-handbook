@@ -1,7 +1,7 @@
 ---
 title: Định lý Yamada-Watanabe
 source: content/P6-stochastic-calculus/06-martingale-problem/03-wsol-yamada-watanabe.md
-source_hash: "e6a7682e"
+source_hash: "73efe47e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Không gian trong chứng minh của @thm:wsol-yamada-watanabe. Mỗi nghiệm $
 Cho $X$ là một quá trình liên tục và thích nghi trong $\mathbb{R}^d$, $B$ là một chuyển động Brown trong $\mathbb{R}^m$ đối với $(\mathcal{F}_t)$, và $\sigma$ là một hàm Borel sao cho, hầu chắc chắn, $\int_0^t \lvert \sigma(X_s) \rvert^2 \, ds < \infty$ với mọi $t$. Khi đó có các ánh xạ Borel $\Phi_n \colon C^d \times C^m \to C^d$, chỉ phụ thuộc vào $\sigma$, sao cho $\rho(\Phi_n(X, B), \int_0^\cdot \sigma(X_s) \, dB_s) \to 0$ theo xác suất. Nói riêng:
 
 1. phân phối của bộ ba $(X, B, \int_0^\cdot \sigma(X_s) \, dB_s)$ chỉ phụ thuộc vào phân phối của cặp $(X, B)$;
-2. nếu $(X, B)$ là một nghiệm yếu của @eq:wsol-sde, và $(X', B')$ là một cặp cùng loại, có cùng phân phối, trên một không gian có bộ lọc khác, thì $(X', B')$ là một nghiệm yếu với cùng phân phối ban đầu.
+2. Giả sử $(X, B)$ là một nghiệm yếu của @eq:wsol-sde, và $(X', B')$ là một cặp cùng loại, có cùng phân phối, trên một không gian có bộ lọc khác. Khi đó $(X', B')$ là một nghiệm yếu với cùng phân phối ban đầu.
 :::
 
 ::: proof

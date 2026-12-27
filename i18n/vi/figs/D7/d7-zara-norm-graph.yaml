@@ -1,0 +1,3 @@
+# The words of figs/D7/d7-zara-norm-graph.py in Vietnamese.
+alt:
+  d7-zara-norm-graph: 'Ba phần, mỗi phần có 18 đỉnh xếp thành hai hình vuông gồm chín vị trí, a = 1 ở dưới và a = 2 ở trên. Trong mỗi phần, một vòng tròn đánh dấu một đỉnh của hình vuông dưới, lần lượt là (0, 0), (1, 0) và (0, 1). Các đỉnh kề của đỉnh này, lần lượt là 8, 7 và 7 đỉnh, được tô. Trong cả ba phần, vị trí (1, 1) của hình vuông trên được tô, và có một hình vuông nhỏ vẽ quanh nó.'

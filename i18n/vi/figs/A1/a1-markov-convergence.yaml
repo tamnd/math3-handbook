@@ -2,3 +2,5 @@
 sunny $(1, 0, 0)$: nắng $(1, 0, 0)$
 cloudy $(0, 1, 0)$: nhiều mây $(0, 1, 0)$
 rainy $(0, 0, 1)$: mưa $(0, 0, 1)$
+alt:
+  a1-markov-convergence: 'Một tam giác có các đỉnh ghi nắng, nhiều mây và mưa. Từ mỗi đỉnh, một hàng chấm chạy trên một đường thẳng đến một điểm chung ở bên trong, ghi q, và các chấm càng gần q thì càng sát nhau.'

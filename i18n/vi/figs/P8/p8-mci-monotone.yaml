@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-mci-monotone.py in Vietnamese.
 '(a)~$e^x$ and $x^2$': '(a)~$e^x$ và $x^2$'
 '(b)~$\log x$ and $-1/x$': '(b)~$\log x$ và $-1/x$'
+alt:
+  p8-mci-monotone: 'Hai phần theo s từ 0 đến 3. (a) Đường cong nét liền của hàm mũ và đường cong nét đứt của hàm bình phương bắt đầu từ 0 và âm với mọi s > 0. (b) Đường cong nét liền của lôgarit và đường cong nét đứt của hàm trừ nghịch đảo bắt đầu từ 0 và dương với mọi s > 0.'

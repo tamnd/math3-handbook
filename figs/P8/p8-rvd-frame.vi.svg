@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.44pt" height="133.58pt" viewBox="0 0 278.44 133.58">
 <!-- figure p8-rvd-frame from figs/P8/p8-rvd-frame.py, function frame; fig:rvd-frame -->
-<metadata id="m3-figure">{"name": "p8-rvd-frame", "source": "figs/P8/p8-rvd-frame.py", "function": "frame", "labels": ["fig:rvd-frame"], "sha256": "203c5181195ac4b66bd521e0e5e449f626076e22945c5bfc4fd4b4f9800858e4", "alt": "Two panels. (a) Three arrows of length 1 from the origin to a dashed circle, at 0, 120 and 240 degrees. (b) An arrow from the origin to x = (1.2, 0.9), and a path of three arrows from the origin to x. The first is a long one along the first axis, the second a short one up and to the left, and the third a long one up and to the right."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rvd-frame", "source": "figs/P8/p8-rvd-frame.py", "function": "frame", "labels": ["fig:rvd-frame"], "sha256": "203c5181195ac4b66bd521e0e5e449f626076e22945c5bfc4fd4b4f9800858e4", "alt": "Hai phần. (a) Ba mũi tên độ dài 1 từ gốc tọa độ đến một đường tròn nét đứt, ở 0, 120 và 240 độ. (b) Một mũi tên từ gốc tọa độ đến x = (1.2, 0.9), và một đường đi gồm ba mũi tên từ gốc tọa độ đến x. Mũi tên thứ nhất dài và nằm dọc theo trục thứ nhất, mũi tên thứ hai ngắn và đi lên sang trái, mũi tên thứ ba dài và đi lên sang phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

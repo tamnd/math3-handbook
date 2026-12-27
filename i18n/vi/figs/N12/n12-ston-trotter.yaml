@@ -3,3 +3,5 @@
 '(b)~error at $n$ over error at $2n$': '(b)~sai số tại $n$ chia cho sai số tại $2n$'
 'Lie': 'Lie'
 'Strang': 'Strang'
+alt:
+  n12-ston-trotter: 'Hai phần. Bên trái: trên các trục lôgarit, các sai số Lie giảm dọc theo một đường thẳng nét đứt có hệ số góc -1 xuống khoảng 7 nhân 10^-4 tại n = 1024, và các sai số Strang giảm dọc theo một đường thẳng nét đứt có hệ số góc -2 xuống khoảng 3 nhân 10^-7. Bên phải: tỉ số của các sai số liên tiếp theo log10 n, ổn định ở 2 với Lie và ở 4 với Strang.'

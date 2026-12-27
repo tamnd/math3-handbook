@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.97pt" height="133.23pt" viewBox="0 0 375.97 133.23">
 <!-- figure a1-fourier-square-wave from figs/A1/a1-fourier-square-wave.py, function square_wave; fig:fourier-square-wave -->
-<metadata id="m3-figure">{"name": "a1-fourier-square-wave", "source": "figs/A1/a1-fourier-square-wave.py", "function": "square_wave", "labels": ["fig:fourier-square-wave"], "sha256": "d139b273ecffcff1a46887dc5866eec8957f2a7d1320ddc30e499e6e55205294", "alt": "Three panels with the same 32 dots of a square wave: up at 1 for the first half period and down at -1 for the second. A smooth curve through each panel is a partial Fourier sum: one sine wave on the left, two sines in the middle, four sines on the right, which follows the jumps more and more closely."}</metadata>
+<metadata id="m3-figure">{"name": "a1-fourier-square-wave", "source": "figs/A1/a1-fourier-square-wave.py", "function": "square_wave", "labels": ["fig:fourier-square-wave"], "sha256": "d139b273ecffcff1a46887dc5866eec8957f2a7d1320ddc30e499e6e55205294", "alt": "Ba phần với cùng 32 chấm của một sóng vuông: ở mức 1 trong nửa chu kỳ đầu và ở mức -1 trong nửa chu kỳ sau. Một đường cong trơn qua mỗi phần là một tổng Fourier riêng: một sóng sin ở bên trái, hai sóng sin ở giữa, bốn sóng sin ở bên phải, theo sát các bước nhảy ngày càng tốt hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

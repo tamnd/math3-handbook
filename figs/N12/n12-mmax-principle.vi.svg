@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.09pt" height="140.71pt" viewBox="0 0 377.09 140.71">
 <!-- figure n12-mmax-principle from figs/N12/n12-mmax-principle.py, function principle; fig:mmax-principle -->
-<metadata id="m3-figure">{"name": "n12-mmax-principle", "source": "figs/N12/n12-mmax-principle.py", "function": "principle", "labels": ["fig:mmax-principle"], "sha256": "a6fc50e09303e859b4fd75bd178a636e5302cec82238f2288895aa9c5fc75dca", "alt": "Two panels. Left: an energy axis from -5 to 3 with dots at -4 and -1 and a thick bar from 0 to the right, the essential spectrum. Right: the values mu_k against k = 1 to 7: -4 at k = 1, -1 at k = 2 and 0 for every k from 3 on, on a dashed line at Sigma = 0."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-principle", "source": "figs/N12/n12-mmax-principle.py", "function": "principle", "labels": ["fig:mmax-principle"], "sha256": "a6fc50e09303e859b4fd75bd178a636e5302cec82238f2288895aa9c5fc75dca", "alt": "Hai phần. Bên trái: một trục năng lượng từ -5 đến 3 với các chấm tại -4 và -1 và một thanh đậm từ 0 sang phải, là phổ cốt yếu. Bên phải: các giá trị mu_k theo k = 1 đến 7: -4 tại k = 1, -1 tại k = 2 và 0 với mọi k từ 3 trở đi, nằm trên một đường nét đứt ở Sigma = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

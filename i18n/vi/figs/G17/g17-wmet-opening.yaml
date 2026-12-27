@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-wmet-opening.py in Vietnamese.
 '(a)~the generator $1$': '(a)~phần tử sinh $1$'
 '(b)~the generators $2$ and $3$': '(b)~các phần tử sinh $2$ và $3$'
+alt:
+  g17-wmet-opening: 'Hai hàng, mỗi hàng mười lăm điểm trên một đường thẳng. Trong hàng trên, các đoạn thẳng nối các điểm kề nhau, và các số dưới các điểm giảm từ 7 xuống 0 rồi tăng lên 7. Trong hàng dưới, các cung thấp nét liền nối các điểm cách nhau hai đơn vị, các cung cao hơn nét đứt nối các điểm cách nhau ba đơn vị, và các số là 3, 2, 2, 2, 1, 1, 2, 0 rồi trở lại theo thứ tự đối xứng. Ba cung đậm dẫn từ điểm 0 đến điểm cuối cùng.'

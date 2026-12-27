@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="133.77pt" viewBox="0 0 359 133.77">
 <!-- figure f9-absm-ctm from figs/F9/f9-absm-ctm.py, function ctm; fig:absm-ctm -->
-<metadata id="m3-figure">{"name": "f9-absm-ctm", "source": "figs/F9/f9-absm-ctm.py", "function": "ctm", "labels": ["fig:absm-ctm"], "sha256": "cf2dceb585c645370caa98b70f22e6fdf0b0bc5023d5e12005aaa56ccc7f66b9", "alt": "Three cones with the tip at the bottom. The first is filled and labelled V_beta, with its height beta. The second has the same outline, dashed, and seven points of the countable submodel N at uneven heights. The third is filled, narrower and lower, labelled M, with height alpha, and has seven points at even heights. Dashed arrows go from three points of N to points of M: the lowest one stays at its height, the others go down."}</metadata>
+<metadata id="m3-figure">{"name": "f9-absm-ctm", "source": "figs/F9/f9-absm-ctm.py", "function": "ctm", "labels": ["fig:absm-ctm"], "sha256": "cf2dceb585c645370caa98b70f22e6fdf0b0bc5023d5e12005aaa56ccc7f66b9", "alt": "Ba hình nón có đỉnh ở dưới cùng. Hình thứ nhất được tô nền và có nhãn V_beta, với độ cao beta. Hình thứ hai có cùng đường viền, vẽ bằng nét đứt, và bảy điểm của mô hình con đếm được N ở các độ cao không đều. Hình thứ ba được tô nền, hẹp hơn và thấp hơn, có nhãn M, với độ cao alpha, và có bảy điểm ở các độ cao đều nhau. Các mũi tên nét đứt đi từ ba điểm của N đến các điểm của M: mũi tên thấp nhất giữ nguyên độ cao, các mũi tên khác đi xuống."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

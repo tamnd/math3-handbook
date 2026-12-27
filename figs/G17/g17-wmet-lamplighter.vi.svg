@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="166.47pt" viewBox="0 0 377.57 166.47">
 <!-- figure g17-wmet-lamplighter from figs/G17/g17-wmet-lamplighter.py, function lamplighter; fig:wmet-lamplighter -->
-<metadata id="m3-figure">{"name": "g17-wmet-lamplighter", "source": "figs/G17/g17-wmet-lamplighter.py", "function": "lamplighter", "labels": ["fig:wmet-lamplighter"], "sha256": "917ff1c06695ed1ace3a7493d26637a98b6a84e766c4aa776ed9760f9d3070f3", "alt": "A row of lamps over the numbers from -4 to 5. The lamps at -2 and 3 are lit, with rays, the others are open circles. A small man stands under the lamp at 1. Below, two walks start at 0 and end at 1. The first goes left to -2, then right to 3, then back, in 9 steps. The second goes right to 3, then left to -2, then right, in 11 steps."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-lamplighter", "source": "figs/G17/g17-wmet-lamplighter.py", "function": "lamplighter", "labels": ["fig:wmet-lamplighter"], "sha256": "917ff1c06695ed1ace3a7493d26637a98b6a84e766c4aa776ed9760f9d3070f3", "alt": "Một hàng đèn ở phía trên các số từ -4 đến 5. Các đèn tại -2 và 3 sáng, có tia sáng, các đèn khác là vòng tròn rỗng. Một người nhỏ đứng dưới đèn tại 1. Ở dưới, hai chuyến đi bắt đầu tại 0 và kết thúc tại 1. Chuyến thứ nhất đi sang trái đến -2, rồi sang phải đến 3, rồi quay lại, trong 9 bước. Chuyến thứ hai đi sang phải đến 3, rồi sang trái đến -2, rồi sang phải, trong 11 bước."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

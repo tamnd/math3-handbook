@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.48pt" height="141.05pt" viewBox="0 0 381.48 141.05">
 <!-- figure a1-circle-ellipse from figs/A1/a1-circle-ellipse.py, function circle; fig:circle-ellipse -->
-<metadata id="m3-figure">{"name": "a1-circle-ellipse", "source": "figs/A1/a1-circle-ellipse.py", "function": "circle", "labels": ["fig:circle-ellipse"], "sha256": "f5a5fa07dfa4511732cf1d8c5ed4b9b4f6997646a474d8c5747e17f9e75454f3", "alt": "Three panels. The unit circle with two perpendicular unit vectors v1 and v2. Its image under A, a tilted ellipse whose axes are sigma1 u1 and sigma2 u2, again perpendicular. The length of A x against the angle t, a wave between sqrt 5 and 3 sqrt 5 with its top at pi/4 and its bottom at 3 pi/4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-circle-ellipse", "source": "figs/A1/a1-circle-ellipse.py", "function": "circle", "labels": ["fig:circle-ellipse"], "sha256": "f5a5fa07dfa4511732cf1d8c5ed4b9b4f6997646a474d8c5747e17f9e75454f3", "alt": "Ba phần. Đường tròn đơn vị với hai vectơ đơn vị vuông góc v1 và v2. Ảnh của nó qua A, một elip nằm nghiêng có các trục là sigma1 u1 và sigma2 u2, cũng vuông góc với nhau. Độ dài của A x theo góc t, một sóng giữa căn 5 và 3 căn 5 với đỉnh tại pi/4 và đáy tại 3 pi/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
