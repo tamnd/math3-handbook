@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-latw-regev.py in Vietnamese.
+alt:
+  c9-latw-regev: "Một biểu đồ tần suất trên các giá trị của c từ -260 đến 260. Một đỉnh cao màu đậm nằm tại 0, ứng với bit 0. Hai nửa đỉnh màu nhấn nằm ở hai đầu, gần -260 và gần 260, ứng với bit 1. Các đường nét đứt tại -130 và 130 nằm trong khoảng trống giữa chúng."

@@ -6192,7 +6192,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1 and 3 to 9 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1 and 3 to 10 and were compared with the registry and with the Vietnamese pages of A5, D5, D14, P1 and T2. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6261,6 +6261,16 @@ Words that need a choice:
 | hypertree; layer (of a hypertree) | siêu cây; tầng |
 | security category (of NIST); round (of the NIST process) | hạng, hạng an toàn; vòng |
 | certificate chain; learning parity with noise | chuỗi chứng chỉ; học chẵn lẻ có nhiễu |
+| good basis; bad basis; cell (of a basis); tiling | cơ sở tốt; cơ sở xấu; ô; lát kín |
+| transference bounds; successive minima | các cận chuyển đổi, with the English in brackets at the first place; các cực tiểu liên tiếp |
+| disc (of Blichfeldt's lemma) | đĩa, as in T2 |
+| fact 1, 2, 3 (of Section 10.3); Fact A, B, C (of Section 10.8) | điều 1, 2, 3; Kết quả A, B, C. Sự kiện stays the fact of the random oracle model |
+| size condition; Lovász condition; swap | điều kiện kích thước; điều kiện Lovász; đổi chỗ |
+| target point; approximation factor; promise (of a gap problem) | điểm đích; hệ số xấp xỉ; lời hứa |
+| noise; margin; batch (of samples) | nhiễu; khoảng dư; lô mẫu |
+| Gaussian elimination; subset sum; knapsack cipher | phép khử Gauss; bài toán tổng tập con; hệ mã cái túi |
+| hybrid argument; distinguisher; non-negligible | lập luận lai; bộ phân biệt; không phải là không đáng kể |
+| superposition; amplitude; quantum Fourier transform | chồng chập, as in Chapter 6; biên độ; phép biến đổi Fourier lượng tử |
 
 Terms that the plan homes, by chapter:
 
@@ -6299,6 +6309,11 @@ Terms that the plan homes, by chapter:
 | 9 | zero-knowledge proof; proof of knowledge; knowledge extractor | chứng minh không tiết lộ tri thức; chứng minh tri thức; bộ trích xuất tri thức |
 | 9 | commitment scheme; Pedersen commitment; polynomial commitment | lược đồ cam kết; cam kết Pedersen; cam kết đa thức |
 | 9 | Sigma protocol; Fiat-Shamir transform; inner-product argument | giao thức Sigma; phép biến đổi Fiat-Shamir; lập luận tích trong |
+| 10 | dual of a Euclidean lattice; shortest vector problem; closest vector problem | đối ngẫu của một dàn Euclid; bài toán vectơ ngắn nhất; bài toán vectơ gần nhất |
+| 10 | bounded distance decoding problem; LLL algorithm; nearest plane algorithm | bài toán giải mã khoảng cách bị chặn; thuật toán LLL; thuật toán mặt phẳng gần nhất |
+| 10 | short integer solution problem; learning with errors; leftover hash lemma | bài toán nghiệm nguyên ngắn; học với lỗi; bổ đề băm phần dư |
+| 10 | Regev cryptosystem; discrete Gaussian distribution; smoothing parameter | hệ mã hóa Regev; phân phối Gauss rời rạc; tham số làm trơn |
+| 10 | worst-case to average-case reduction | phép quy dẫn từ trường hợp xấu nhất về trường hợp trung bình |
 | 11 | post-quantum cryptography; module learning with errors | mật mã hậu lượng tử; học với lỗi trên môđun |
 | 11 | number-theoretic transform; Fujisaki-Okamoto transform | biến đổi lý thuyết số; phép biến đổi Fujisaki-Okamoto |
 | 11 | Fiat-Shamir with aborts; few-time signature; hybrid key exchange | Fiat-Shamir có hủy; chữ ký dùng vài lần; trao đổi khóa lai |
