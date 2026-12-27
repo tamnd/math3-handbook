@@ -122,7 +122,7 @@ The attack is easy to follow in a toy hash, where all numbers are small.
 ::: example ex:hmsg-length-extension (Length extension of a toy hash)
 The toy hash has its blocks and chain values in $\mathbb{Z}_{1019}$, the compression function $h(z, x) = (z + x)^3 + z \bmod 1019$, the start value $\mathrm{IV} = 1$, and as its length block the number of blocks. It is broken on purpose. Cubing is a bijection of $\mathbb{Z}_{1019}$, since $3$ is prime to $1018$, so for all $z$, $x$ and $z'$ the equation $(z' + x')^3 = (z + x)^3 + z - z'$ has a solution $x'$, and collisions of $h$ are easy to find. Take the code $H(k \| m)$ with the key $k = 345$ and the message $m = (3, 141)$. The chain of the blocks $345, 3, 141$ and the length block $3$ is
 $$ z_1 = h(1, 345) = 406, \quad z_2 = h(406, 3) = 637, \quad z_3 = h(637, 141) = 100, \quad z_4 = h(100, 3) = 459 , $$
-so the tag of $m$ is $459$. The adversary sees $m$ and $459$ but not $k$. It appends the block $500$. The message $m' = (3, 141, 3, 500)$ gives the five blocks $345, 3, 141, 3, 500$ after the key, so the chain of $k \| m'$ passes $459$ after four steps and ends with the length block $5$. Its tag is
+so the tag of $m$ is $459$. The adversary sees $m$ and $459$ but not $k$. It appends the block $500$. The message $m' = (3, 141, 3, 500)$ gives, with the key in front, the five blocks $345, 3, 141, 3, 500$, so the chain of $k \| m'$ passes $459$ after four steps and ends with the length block $5$. Its tag is
 $$ h(h(459, 500), 5) = h(487, 5) = 350 . $$
 A direct computation with the key gives the same value $350$. @fig:hmsg-length-extension shows the two chains as one.
 :::

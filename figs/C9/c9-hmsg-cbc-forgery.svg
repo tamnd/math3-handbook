@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.91pt" height="165.38pt" viewBox="0 0 332.91 165.38">
 <!-- figure c9-hmsg-cbc-forgery from figs/C9/c9-hmsg-cbc-forgery.py, function forgery; no label -->
-<metadata id="m3-figure">{"name": "c9-hmsg-cbc-forgery", "source": "figs/C9/c9-hmsg-cbc-forgery.py", "function": "forgery", "labels": [], "sha256": "51ab65553d09ab90306bc841e0b616a7374794cf95b857a4d8191f49ef9579ae", "alt": "Top row: two queries. The block 41 goes into a box E and gives the tag aa; the block 42 goes into another box E and gives the tag b5. Bottom row: the forged message. The block 41 goes into E and gives aa; at a circle with a plus sign the second block e8 is added, which gives 42; a second box E, coloured, gives b5, the tag of the second query."}</metadata>
+<metadata id="m3-figure">{"name": "c9-hmsg-cbc-forgery", "source": "figs/C9/c9-hmsg-cbc-forgery.py", "function": "forgery", "labels": [], "sha256": "50b9046ca981b1314b1b31793e273387c5d59837fe4fb00160aa80d18d3fe2dc", "alt": "Top row: two queries. The block 41 goes into a box E_k and gives the tag aa; the block 42 goes into another box E_k and gives the tag b5. Bottom row: the forged message. The block 41 goes into E_k and gives aa; at a circle with a plus sign the second block e8 is added, which gives 42; a second box E_k, coloured, gives b5, the tag of the second query."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
