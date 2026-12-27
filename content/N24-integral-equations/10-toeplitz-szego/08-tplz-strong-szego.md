@@ -98,7 +98,7 @@ The determinants converge faster than every power $q^n$ with $0 < q < 1$.
 Let $a = \frac{1}{|1 - z/2|^2}$. From the geometric series $a_k = \frac43 \, 2^{-|k|}$, for example $a_0 = \sum_{k \ge 0} 4^{-k} = \frac43$. Now $b_k = \frac{2^{-|k|}}{|k|}$ for $k \ne 0$ and $b_0 = 0$. So $G = 1$, and the strong limit theorem gives the limit $\frac43$. Here the determinants are $D_n(a) = \frac43$ for each $n \ge 1$. Indeed, for $n \ge 1$ the polynomial $q = 1 - \frac z2$ is allowed in @lem:tplz-least, and $\int |q|^2 a \, dm = 1$. The quotient $D_{n+1}/D_n$ is at least $G(a) = 1$, so it is 1. And $D_1 = a_0 = \frac43$.
 :::
 
-For a real function $b$ we have $b_{-k} = \overline{b_k}$. Then $a > 0$, and the limit is $\exp \sum_{k \ge 1} k |b_k|^2 \ge 1$. The quotients $D_{n+1}/D_n$ are at least $G$ by @lem:tplz-least and @thm:tplz-first-szego. So the numbers $D_n / G^n$ increase to the limit, as in @fig:tplz-ratios.
+For a real function $b$ we have $b_{-k} = \overline{b_k}$. Then $a > 0$, and the limit is $\exp \sum_{k \ge 1} k |b_k|^2 \ge 1$. The quotients $D_{n+1}/D_n$ are at least $G$ by @lem:tplz-least and @thm:tplz-first-szego. So the numbers $D_n / G^n$ never decrease, and they tend to the limit, as in @fig:tplz-ratios.
 
 ## An exact formula
 

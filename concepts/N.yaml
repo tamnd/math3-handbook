@@ -16066,6 +16066,76 @@
   prerequisites: [bessel-function, plancherel-theorem]
   mathlib: none
 # N24 Integral Equations, Chapter 5
+- id: haar-space
+  term:
+    en: Haar space
+    vi: không gian Haar
+  forms:
+    en: [Haar spaces]
+    vi: [các không gian Haar]
+  home: N23/12-best-uniform-approximation/02-chba-haar
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: kolmogorov-criterion
+  term:
+    en: Kolmogorov criterion
+    vi: tiêu chuẩn Kolmogorov
+  forms:
+    en: ["Kolmogorov's criterion", criterion of Kolmogorov]
+    vi: []
+  home: N23/12-best-uniform-approximation/03-chba-alternation
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: haar-alternation-theorem
+  term:
+    en: alternation theorem for Haar spaces
+    vi: định lý luân phiên cho không gian Haar
+  forms:
+    en: []
+    vi: []
+  home: N23/12-best-uniform-approximation/03-chba-alternation
+  prerequisites: [haar-space, equioscillation]
+  mathlib: none
+- id: strong-uniqueness
+  term:
+    en: strong uniqueness
+    vi: tính duy nhất mạnh
+  forms:
+    en: [theorem on strong uniqueness]
+    vi: []
+  home: N23/12-best-uniform-approximation/04-chba-strong
+  prerequisites: [haar-space, kolmogorov-criterion]
+  mathlib: none
+- id: exchange-method
+  term:
+    en: exchange method
+    vi: phương pháp thay điểm
+  forms:
+    en: [exchange methods]
+    vi: []
+  home: N23/12-best-uniform-approximation/05-chba-exchange
+  prerequisites: [haar-alternation-theorem]
+  mathlib: none
+- id: rational-function-type
+  term:
+    en: type of a rational function
+    vi: kiểu của hàm hữu tỉ
+  forms:
+    en: []
+    vi: []
+  home: N23/12-best-uniform-approximation/08-chba-rational
+  prerequisites: []
+  mathlib: none
+- id: newman-rational-theorem
+  term:
+    en: "Newman's theorem on rational approximation"
+    vi: định lý Newman về xấp xỉ hữu tỉ
+  forms:
+    en: []
+    vi: []
+  home: N23/12-best-uniform-approximation/08-chba-rational
+  prerequisites: [rational-function-type]
+  mathlib: none
 - id: double-layer-potential
   term:
     en: double layer potential

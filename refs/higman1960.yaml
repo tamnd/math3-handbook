@@ -1,0 +1,12 @@
+key: higman1960
+type: article
+authors: [Graham Higman]
+title: "Enumerating p-groups. I: Inequalities"
+journal: Proceedings of the London Mathematical Society
+volume: s3-10
+number: 1
+year: 1960
+pages: 24-30
+doi: 10.1112/plms/s3-10.1.24
+open: false
+note: The lower bound for the number of groups of order p^n that comes from the groups of class two.

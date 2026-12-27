@@ -1,0 +1,15 @@
+# The labels of figs/F13/f13-gent-square.py in Vietnamese.
+'transfinite induction': 'quy nạp siêu hạn'
+'consistency': 'tính phi mâu thuẫn'
+'each single case': 'từng trường hợp'
+'$\mathsf{PA}$ proves it': '$\mathsf{PA}$ chứng minh được'
+'$\mathrm{TI}(\alpha, A)$ for each': '$\mathrm{TI}(\alpha, A)$ với mỗi'
+'$\alpha < \varepsilon_0$ and each $A$': '$\alpha < \varepsilon_0$ và mỗi $A$'
+'$p$ is not a proof of $0 = 1$,': '$p$ không chứng minh $0 = 1$,'
+'for each number $p$': 'với mỗi số $p$'
+'all in one sentence': 'tất cả trong một câu'
+'$\mathsf{PA}$ does not prove it': '$\mathsf{PA}$ không chứng minh được'
+'the descent principle for $d$,': 'nguyên lý giảm cho $d$'
+'and $\mathrm{TI}(\varepsilon_0, D)$': 'và $\mathrm{TI}(\varepsilon_0, D)$'
+alt:
+  f13-gent-square: "Một bảng có hai cột, “quy nạp siêu hạn” và “tính phi mâu thuẫn”, và hai hàng. Hàng trên, “từng trường hợp”, PA chứng minh được: TI(alpha, A) với mỗi alpha nhỏ hơn epsilon 0 và mỗi A; và p không chứng minh 0 = 1, với mỗi số p. Hàng dưới, “tất cả trong một câu”, PA không chứng minh được: nguyên lý giảm cho d và TI(epsilon 0, D); và Con PA. Một mũi tên với nhãn PRA dẫn từ khung bên trái của hàng dưới sang khung bên phải."

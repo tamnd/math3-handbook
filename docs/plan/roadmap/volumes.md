@@ -10,16 +10,16 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,964 |
-| graduate | 86 | 37,916 |
+| graduate | 86 | 37,931 |
 | research | 137 | 55,600 |
-| total | 302 | 123,276 |
+| total | 302 | 123,291 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
 | F Foundations | 25 | 10,299 |
 | A Algebra | 33 | 13,710 |
-| N Analysis | 52 | 22,468 |
+| N Analysis | 52 | 22,483 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,300 |
@@ -158,7 +158,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 530 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
-| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 670 |
+| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 685 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 538 |
 | [N25](N-analysis.md#n25-differential-and-difference-equations-in-the-complex-domain) | Differential and Difference Equations in the Complex Domain | N23, N24, G5 | 400 |
 | [N26](N-analysis.md#n26-abstract-harmonic-analysis) | Abstract Harmonic Analysis | N14, G12 | 400 |
