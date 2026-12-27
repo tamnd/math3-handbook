@@ -1,0 +1,11 @@
+key: lewinlivnatzwick2002
+type: inproceedings
+authors: [Michael Lewin, Dror Livnat, Uri Zwick]
+title: "Improved Rounding Techniques for the MAX 2-SAT and MAX DI-CUT Problems"
+venue: "Integer Programming and Combinatorial Optimization (IPCO 2002), Lecture Notes in Computer Science 2337"
+publisher: Springer
+pages: 67-82
+year: 2002
+doi: 10.1007/3-540-47867-1_6
+open: false
+note: "Rounds the vectors after a turn toward the vector for true, and gets the ratio 0.940 for clauses with two literals."

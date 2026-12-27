@@ -13,7 +13,7 @@ In general there are $m$ machines and $n$ jobs, and $p_{ij} \ge 0$ is the time o
 
 ## The right program
 
-The first idea for a program is to minimize $T$ subject to loads of at most $T$. This is too weak. One job that takes $m$ hours on each of $m$ machines can be split into $m$ equal parts. Then each machine works one hour, and $T = 1$, though the job needs $m$ hours. A job that takes more than $T$ hours cannot be part of a plan with the makespan $T$. So we forbid such pairs. For a given integer $T$ we ask for a solution of
+The first idea for a program is to minimize $T$ subject to loads of at most $T$. This is too weak. One job that takes $m$ hours on each of $m$ machines can be split into $m$ equal parts. Then each machine works one hour, and $T = 1$, though the job needs $m$ hours. A job that takes more than $T$ hours on a machine cannot run there in a plan with the makespan $T$. So we forbid such pairs. For a given integer $T$ we ask for a solution of
 $$ \sum_i x_{ij} = 1 \ \text{ for each job } j, \qquad \sum_j p_{ij} x_{ij} \le T \ \text{ for each machine } i, \qquad x \ge 0 , $$ {#eq:lpro-jobs}
 where only the pairs with $p_{ij} \le T$ have an unknown. A plan with the makespan $\operatorname{opt}$ is a solution for $T = \operatorname{opt}$. If $T$ has a solution, then so has $T + 1$. So let $T^*$ be the smallest integer with a solution. We have $T^* \le \operatorname{opt}$.
 

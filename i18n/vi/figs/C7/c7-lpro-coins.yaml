@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-lpro-coins.py in Vietnamese.
+'fair coin': 'đồng xu cân đối'
+'mean': 'trung bình'
+'program': 'bài toán quy hoạch'
+alt:
+  c7-lpro-coins: 'Một đồ thị với k từ 1 đến 8 và các giá trị từ 0.5 đến 1. Đường nét đứt có các hình vuông bắt đầu ở 0.5 với k = 1, có giá trị 0.75 với k = 2 và đi lên đến 0.996 với k = 8. Đường chấm có các tam giác bắt đầu ở 1, có giá trị 0.75 với k = 2 và đi xuống đến 0.656 với k = 8. Đường nét liền có các hình tròn có giá trị 0.75 với k = 1 và k = 2 và đi lên đến 0.826 với k = 8. Một đường nằm ngang mảnh ở 3/4.'

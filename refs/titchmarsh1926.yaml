@@ -1,0 +1,12 @@
+key: titchmarsh1926
+type: article
+authors: [E. C. Titchmarsh]
+title: The Zeros of Certain Integral Functions
+journal: Proceedings of the London Mathematical Society
+volume: s2-25
+number: 1
+year: 1926
+pages: 283-302
+doi: 10.1112/plms/s2-25.1.283
+open: false
+note: Counts the zeros of the transforms of functions on a finite interval, and derives the theorem that a convolution vanishes on an interval only if the two factors vanish near 0 on intervals whose lengths add up to at least its length.

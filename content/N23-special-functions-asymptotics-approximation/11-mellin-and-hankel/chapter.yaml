@@ -1,0 +1,5 @@
+title: Mellin and Hankel transforms
+budget: 45
+concepts: [mellin-transform, fundamental-strip, mellin-inversion-theorem, harmonic-sum-mellin, ramanujan-master-theorem, hankel-transform]
+figures: [n23-melh-divisors, n23-melh-strips, n23-melh-dictionary, n23-melh-shift, n23-melh-periodic, n23-melh-ramanujan, n23-melh-eigen, n23-melh-disc, n23-melh-grid]
+sources: [titchmarsh1937, watson1922, hankel1875, mellin1910, flajoletgourdondumas1995, olafssonpasquale2012, hardyramanujan1918, mathlib2026]
