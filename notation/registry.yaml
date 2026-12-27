@@ -2631,6 +2631,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the unsat value at which the rounds of the gap amplification stop'
       - scope: P4/04-mixing-first-look
         meaning: 'the spectral gap of a reversible chain; \gamma_* is the absolute spectral gap'
       - scope: C3/12-conjugate-gradients
@@ -5415,6 +5417,8 @@ symbols:
     concept: liouville-function
     volume: T1
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the largest absolute value of an eigenvalue of a regular graph G other than the first one, as \lambda(G)'
       - scope: D14/05-randomized-classes
         meaning: the largest absolute value of an eigenvalue of the adjacency matrix of a regular graph G other than the first, as lambda(G)
       - scope: C4/08-newton-quasi-newton
@@ -6130,6 +6134,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the long word of a letter a, the table of the linear function x \mapsto a \cdot x, as H(a)'
       - scope: P7/04-optimal-tests
         meaning: 'the Hellinger distance of two laws, the L_2 distance of the roots of their densities, as H(P, Q)'
       - scope: P5/02-divergence-information
@@ -10016,6 +10022,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the factor by which the number of edges grows in one round of the gap amplification'
       - scope: P7/05-m-estimators
         meaning: 'the number of the blocks of the median of means'
       - scope: P7/01-models-sufficiency
@@ -11862,6 +11870,8 @@ symbols:
     concept: dissimilarity-matrix
     volume: C5
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'a constraint graph, a graph with an alphabet \Sigma and a constraint for each edge'
       - scope: C5/10-random-projections
         meaning: the k by d matrix of independent standard normal numbers of a random projection
       - scope: C4/11-stochastic-gradient

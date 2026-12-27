@@ -161,6 +161,7 @@ func TestLinearityAllFunctions(t *testing.T) {
 // The numbers of the table in the solution of the exercise on random functions.
 func TestRandomFunctions(t *testing.T) {
 	rng := rand.New(rand.NewPCG(11, 2026))
+	want := map[int][2]float64{4: {0.4875, 0.2750}, 6: {0.5097, 0.3578}, 8: {0.5029, 0.4117}, 10: {0.5002, 0.4504}}
 	for n := 4; n <= 10; n += 2 {
 		size := 1 << n
 		const runs = 20
@@ -173,7 +174,9 @@ func TestRandomFunctions(t *testing.T) {
 			}
 			part, dist = part+r/runs, dist+d/runs
 		}
-		t.Logf("n = %d: mean rejection %.4f, mean distance %.4f", n, part, dist)
+		if math.Abs(part-want[n][0]) > 5e-5 || math.Abs(dist-want[n][1]) > 5e-5 {
+			t.Errorf("n = %d: mean rejection %.4f, mean distance %.4f", n, part, dist)
+		}
 	}
 }
 

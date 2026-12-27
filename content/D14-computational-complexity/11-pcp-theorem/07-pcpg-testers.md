@@ -15,10 +15,10 @@ Let $q \geq 1$ and $\rho > 0$. An [[assignment-tester|**assignment tester**]] wi
 2. If $a$ is $\delta$-far from $C$ with $0 < \delta \leq 1$, then for *each* $\pi$ the word $(a, \pi)$ violates at least the part $\rho \, \delta$ of the constraints.
 :::
 
-The numbers $q$ and $\rho$ belong to the algorithm and are the same for all circuits. The definition does not limit $N$, $R$ and the running time. We apply a tester only to circuits from a finite list. @fig:pcpg-tester shows the parts.
+The numbers $q$ and $\rho$ belong to the algorithm and are the same for all circuits. The definition does not limit $N$, $R$ and the running time. We apply a tester only to circuits from a finite list. @fig:pcpg-tester shows the parts of the tester that we build next.
 
 ::: figure fig:pcpg-tester {fig=d14-pcpg-tester width=0.95}
-A tester for a circuit. Each constraint reads ten bits: some of them in the word $a$, the others in the added proof.
+The tester of @lem:pcpg-tester. Each constraint reads ten bits: one in the word $a$ and nine in the added proof.
 :::
 
 ::: lemma lem:pcpg-tester (A tester with ten bits) {lean="none: uses the linearity test and circuits, which are not in Mathlib"}
