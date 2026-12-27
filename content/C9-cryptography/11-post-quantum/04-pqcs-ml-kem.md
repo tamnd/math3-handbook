@@ -110,7 +110,7 @@ The proof is the proof of @thm:latw-regev-secure with the leftover lemma replace
 FIPS 203 does not draw $A$, $s$, $e$, $y$, $e_1$ and $e_2$ directly. It expands $A$ from a public seed $\rho$ of 32 bytes with SHAKE128, and the small elements from secret seeds with SHAKE256. The theorem then needs these functions to behave like random functions. The designers state the bound with this assumption and one more term for the pseudorandom function [@kyberspec2021, Theorem 1].
 
 ::: pitfall pit:pqcs-k-pke-cca (K-PKE needs the transform)
-K-PKE is malleable, like Regev's scheme (@pit:latw-regev-malleable). Adding $\lceil q/2 \rfloor X^i$ to $v$ flips bit $i$ of the message. Worse, a reply that tells whether a changed ciphertext still decrypts to the same message leaks the key bit by bit, as @prop:pqcs-reaction-attack shows for a toy scheme. FIPS 203 says that K-PKE "shall not be used as a stand-alone cryptographic scheme" [@fips203, Section 3.3]. It is approved only inside ML-KEM.
+K-PKE is malleable, like Regev's scheme (@pit:latw-regev-malleable). Adding $2^{d_v - 1}$ modulo $2^{d_v}$ to coefficient $i$ of $c_2$ moves $v'$ there by about $q/2$, and this flips bit $i$ of the message, except with a very small probability. Worse, a reply that tells whether a changed ciphertext still decrypts to the same message leaks the key bit by bit, as @prop:pqcs-reaction-attack shows for a toy scheme. FIPS 203 says that K-PKE "shall not be used as a stand-alone cryptographic scheme" [@fips203, Section 3.3]. It is approved only inside ML-KEM.
 :::
 
 ## The mechanism

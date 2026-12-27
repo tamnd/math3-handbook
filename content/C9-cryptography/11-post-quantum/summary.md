@@ -4,7 +4,7 @@ title: Summary
 
 - An adversary can record ciphertexts now and read them when it has a quantum computer, so key exchange must change first. The standards FIPS 203, 204 and 205 of 13 August 2024 give ML-KEM, ML-DSA and SLH-DSA, each in several of five categories of strength.
 - The ring $R_q = \mathbb{Z}_q[X]/(X^n + 1)$ with $n$ a power of 2 has a product with a sign on the wrap (@def:pqcs-ring, @eq:pqcs-negacyclic). A product is a negacyclic matrix times a vector, but only $n$ numbers are stored. $X^n + 1$ is the cyclotomic polynomial $\Phi_{2n}$.
-- Module-LWE asks to tell $b = sA + e$ over $R_q$ from a uniform vector (@def:pqcs-module-lwe). It is LWE with a pattern in its matrix, and it is as hard as problems on module lattices in the worst case (@prop:pqcs-module-worst-case).
+- Module-LWE asks to tell $b = sA + e$ over $R_q$ from a uniform vector (@def:pqcs-module-lwe). It is LWE with a pattern in its matrix, and for suitable parameters it is as hard as problems on module lattices in the worst case (@prop:pqcs-module-worst-case).
 - If $q \equiv 1 \pmod{2n}$, evaluation at the roots of $X^n + 1$ is an isomorphism of $R_q$ onto $\mathbb{Z}_q^n$ (@thm:pqcs-ntt). Butterflies compute it with $(n/2) \log_2 n$ products (@alg:pqcs-ntt).
 - Modulo 3329, 17 has order 256 and no element has order 512, so $X^{256} + 1$ is a product of 128 irreducible factors of degree 2 (@prop:pqcs-kyber-split). Modulo 8380417 it splits into linear factors.
 - K-PKE is the scheme of Regev over $R_q$, with small secrets and rounded ciphertexts (@def:pqcs-k-pke). It decrypts correctly when each coefficient of the noise has $\lvert N_i \rvert \le 831$, and for ML-KEM-768 it fails with the probability $2^{-164.8}$ (@prop:pqcs-correctness). Module-LWE makes it secure under chosen plaintexts (@thm:pqcs-pke-secure).
@@ -34,6 +34,6 @@ title: Summary
 | $\gamma$, $\beta$ | the bound of the nonce and the bound of the shift $c s$ in the rejection step of ML-DSA | @sec:pqcs-ml-dsa |
 | $\gamma_1$ | the bound of the coefficients of the nonce $y$ of ML-DSA | @sec:pqcs-ml-dsa |
 | $\gamma_2$ | half the step of the high bits of ML-DSA | @sec:pqcs-ml-dsa |
-| $\mathrm{HighBits}(r)$ | the high part $r_1$ of $r \in \mathbb{Z}_q$ in $r = 2\gamma_2 r_1 + r_0$ with $-\gamma_2 < r_0 \le \gamma_2$, in ML-DSA | @sec:pqcs-ml-dsa |
+| $\mathrm{HighBits}(r)$ | the high part $r_1$ of $r \in \mathbb{Z}_q$ in $r = 2\gamma_2 r_1 + r_0$ modulo $q$ with $-\gamma_2 \le r_0 \le \gamma_2$, in ML-DSA | @sec:pqcs-ml-dsa |
 | $\mathrm{len}$ | the number of chains of a one-time key of SLH-DSA, $2n + 3$ | @sec:pqcs-slh-dsa |
 | $n$, $h$, $d$, $h'$, $a$, $k$ | the number of bytes of a hash value, the height of the hypertree, the number of layers, the height of one tree, the height of a FORS tree and the number of FORS trees of SLH-DSA | @sec:pqcs-slh-dsa |
