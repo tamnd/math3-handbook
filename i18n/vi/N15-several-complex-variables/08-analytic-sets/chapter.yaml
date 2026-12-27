@@ -1,0 +1,9 @@
+title: "Tập giải tích"
+budget: 42
+concepts: [complex-analytic-set, irreducible-germ-analytic, regular-point-analytic-set, local-parametrization-theorem, ruckert-nullstellensatz, dimension-analytic-set, finite-holomorphic-map, chow-theorem-analytic]
+figures: [n15-aset-three, n15-aset-germs, n15-aset-injective, n15-aset-sheets, n15-aset-cover, n15-aset-dimension, n15-aset-components, n15-aset-projection, n15-aset-image]
+sources: [demailly2012, grauertremmert1984, gunningrossi2009, ruckert1933, chow1949, remmertstein1953, remmert1957, zariski1971, openai2026multtwo, openai2026multfour, mathlib2026]
+source: content/N15-several-complex-variables/08-analytic-sets/chapter.yaml
+source_hash: "9c7cbd2b"
+translator: agent
+reviewed_by: ""
