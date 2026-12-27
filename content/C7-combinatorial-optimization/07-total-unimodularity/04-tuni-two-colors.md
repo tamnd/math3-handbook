@@ -54,7 +54,7 @@ Let $R$ be a set of rows, in the order of the matrix. Give the first row of $R$ 
 
 This explains the shop of Section 7.1. With whole needs and any pay the program @eq:tuni-staff has a whole optimal plan and whole prices (@cor:tuni-both-integer).
 
-For the matrix of a digraph, with $-1$ at the tail and $1$ at the head of each arc, *one* color is enough: each column has at most one entry $1$ and one entry $-1$ in $R$. Section 7.5 finds a common source of these families.
+For the matrix of a digraph, with $-1$ at the tail and $1$ at the head of each arc, *one* color is enough. Each column has at most one entry $1$ and one entry $-1$ in $R$. Section 7.5 finds a common source of these families.
 
 ## The theorem as a test
 

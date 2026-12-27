@@ -28,13 +28,13 @@ The solution at a node satisfies all inequalities that were added to it and to t
 If the algorithm returns a solution, it is whole and satisfies $Ax \le b$. Let $x^*$ be an optimal solution. The first node contains it. A cut does not remove it, and if a node with $x^*$ branches, one of the two new nodes contains it. So there is a node with $x^*$ that does not branch. There the linear program has a solution with $v \ge cx^*$, and at the end the best value is at least $\lfloor v \rfloor \ge cx^*$, by step 4 or by step 5.
 :::
 
-Each step is a linear program and a search, and the dual simplex method goes on from the last tableau. The number of nodes can be exponential in $n$. If P is not NP, no polynomial rule for the cuts and the unknowns keeps the numbers of nodes and cuts polynomial for all programs (@prop:tuni-binary-np-complete).
+@fig:tuni-tree shows two runs. Each step is a linear program and a search, and the dual simplex method goes on from the last tableau. The number of nodes can be exponential in $n$. If P is not NP, no polynomial rule for the cuts and the unknowns keeps the numbers of nodes and cuts polynomial for all programs (@prop:tuni-binary-np-complete).
 
 ::: figure fig:tuni-tree {fig=c7-tuni-tree width=0.98}
 Two runs for the knapsack. Left: without cuts there are seven nodes. Right: with three cover inequalities at the first node there are five. The number in a node is the value of its last linear program. The nodes with a thick border have the optimal value 78.
 :::
 
-@fig:tuni-tree shows both trees. With lifted covers the first cut is $x_1 + x_2 + x_3 + x_5 \le 2$. Then the first linear program has the whole solution $\{2, 4, 5\}$, and there is only one node.
+With lifted covers the first cut is $x_1 + x_2 + x_3 + x_5 \le 2$. Then the first linear program has the whole solution $\{2, 4, 5\}$, and there is only one node.
 
 ## What the cuts save
 

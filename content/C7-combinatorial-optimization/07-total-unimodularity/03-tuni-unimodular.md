@@ -10,7 +10,7 @@ In @ex:tuni-by-hand the corner was whole because the determinant was $-1$. The r
 A **totally unimodular matrix** is a matrix for which the determinant of each square submatrix is $0$, $1$ or $-1$.
 :::
 
-A square submatrix is given by some rows and as many columns, which need not be next to each other. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$.
+A square submatrix is given by some rows and as many columns, which need not be next to each other. @fig:tuni-minors shows three of them. The submatrices with one row are the entries. So all entries of a totally unimodular matrix are $0$, $1$ or $-1$.
 
 ::: figure fig:tuni-minors {fig=c7-tuni-minors width=0.95}
 Three submatrices of the same matrix. On the left, the rows and columns 1, 2, 3 have the determinant $-2$, so the matrix is not totally unimodular. In the middle and on the right there are submatrices with the determinants $1$ and $0$.
@@ -19,7 +19,7 @@ Three submatrices of the same matrix. On the left, the rows and columns 1, 2, 3 
 ::: example ex:tuni-triangle-matrix (The triangle)
 Let a triangle have the vertices 1, 2, 3 and the edges 12, 13, 23. The matrix with a row for each vertex and a column for each edge is
 $$ B = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix}, \qquad \det B = 1 \cdot (0 - 1) - 1 \cdot (1 - 0) + 0 = -2 . $$
-All smaller submatrices have determinants $0, 1, -1$. The whole matrix is the submatrix on the left of @fig:tuni-minors. The equations $Bz = (1, 1, 1)$ have the solution $(\frac12, \frac12, \frac12)$.
+All smaller submatrices have determinants $0, 1, -1$. The whole matrix is the submatrix on the left of the figure. The equations $Bz = (1, 1, 1)$ have the solution $(\frac12, \frac12, \frac12)$.
 :::
 
 A test by the definition is a loop over all square submatrices:
@@ -107,7 +107,7 @@ have a finite optimum. If $b$ has integer entries, then the program has an optim
 :::
 
 ::: proof
-Rewrite the first program as $\max cx$ subject to $Mx \le d$: a row with $\ge$ is multiplied by $-1$, an equation gives two rows $a_i$ and $-a_i$, and the sign of an unknown or a bound gives a row $\pm e_j$. By @lem:tuni-operations the matrix $M$ is totally unimodular, and $d$ is an integer vector if $b$ and the bounds are. The optimal points contain a minimal face (@cor:pldy-optimal-face), and it contains an integer point by @lem:tuni-integral. This is the claim for the primal program.
+Rewrite the first program as $\max cx$ subject to $Mx \le d$. A row with $\ge$ is multiplied by $-1$, and an equation gives two rows $a_i$ and $-a_i$. The sign of an unknown or a bound gives a row $\pm e_j$. By @lem:tuni-operations the matrix $M$ is totally unimodular, and $d$ is an integer vector if $b$ and the bounds are. The optimal points contain a minimal face (@cor:pldy-optimal-face), and it contains an integer point by @lem:tuni-integral. This is the claim for the primal program.
 
 By @prop:pldy-duality the dual program has a finite optimum too. Its rows are the columns of $A$, its right side is $c$, and it has conditions of the same kinds. If there are bounds, it has more unknowns, one for each bound, and their columns are $\pm e_j$. So its matrix is the transpose of a matrix that is totally unimodular, and the first part of the proof applies to it.
 :::
