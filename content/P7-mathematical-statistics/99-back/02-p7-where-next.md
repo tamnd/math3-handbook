@@ -6,7 +6,7 @@ You can now say in which sense a method is best, prove it, and prove what no met
 
 ## P15 High-Dimensional Statistics
 
-In this book the number of parameters stays fixed while the sample grows. In P15 there can be more parameters than data, and then the maximum likelihood estimator can fail completely. The way out is structure, for example a vector of which only a few entries are not 0. Section 2.6 shows the first sign of this in three dimensions, and the methods of Chapter 8 give the lower bounds. The milestone of P15 is a theorem of Berthet and Rigollet (2013) on sparse principal components. It says that a signal can be strong enough for a slow search and too weak for each fast algorithm, if a certain problem on graphs is hard.
+In this book the number of parameters stays fixed while the sample grows. In P15 there can be more parameters than data, and then the maximum likelihood estimator can fail completely. The way out is structure, for example a vector of which only a few entries are not 0. In three dimensions Section 2.6 shows the first sign of trouble: there the maximum likelihood estimator is not admissible. The methods of Chapter 8 give the lower bounds. The milestone of P15 is a theorem of Berthet and Rigollet (2013) on sparse principal components. It says that a signal can be strong enough for a slow search and too weak for each fast algorithm, if a certain problem on graphs is hard.
 
 ## P16 Causal Inference
 
@@ -18,7 +18,7 @@ Chapter 11 proves for smooth models with finitely many parameters that the prior
 
 ## P18 Distribution-Free Inference
 
-Chapter 9 needs only that a p-value is not too small under its hypothesis. For the false discovery rate the procedure of Benjamini and Hochberg also needs p-values that are independent or that depend on each other in a positive way. P18 goes further with weak assumptions of this kind. It has prediction sets that are valid for each law of the data, and a control of false discoveries with artificial variables. It also has tests that stay valid if you look at the data after each new observation. The milestone rests on an inequality of Ville and gives a valid test in each model with a likelihood (Wasserman, Ramdas and Balakrishnan, 2020).
+Chapter 9 needs only that a p-value is not small too often under its hypothesis. For the false discovery rate the procedure of Benjamini and Hochberg also needs p-values that are independent or that depend on each other in a positive way. P18 goes further with weak assumptions of this kind. It has prediction sets that are valid for each law of the data, and a control of false discoveries with artificial variables. It also has tests that stay valid if you look at the data after each new observation. The milestone rests on an inequality of Ville and gives a valid test in each model with a likelihood (Wasserman, Ramdas and Balakrishnan, 2020).
 
 ## P4 Stochastic Processes
 
@@ -37,7 +37,7 @@ C5 fits models to real data sets and tests them on data that the fit has not see
 Five books cover much of the ground of this one, each with its own order and taste.
 
 - A. van der Vaart, *Asymptotic Statistics*, is the closest to Parts II and IV of this book. It goes further in efficiency for models with an unknown function.
-- E. Lehmann and G. Casella, *Theory of Point Estimation*, has unbiased, invariant, Bayes and minimax estimators in detail, with many problems.
+- E. Lehmann and G. Casella, *Theory of Point Estimation*, has unbiased, equivariant, Bayes and minimax estimators in detail, with many problems.
 - E. Lehmann and J. Romano, *Testing Statistical Hypotheses*, is the standard book for Chapters 4 and 9.
 - A. Tsybakov, *Introduction to Nonparametric Estimation*, has the rates and the lower bounds of Chapter 8 in a short and clear form.
 - A. van der Vaart and J. Wellner, *Weak Convergence and Empirical Processes*, has the full theory behind Chapter 7.
