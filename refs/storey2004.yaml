@@ -1,0 +1,12 @@
+key: storey2004
+type: article
+authors: [John D. Storey, Jonathan E. Taylor, David Siegmund]
+title: "Strong control, conservative point estimation and simultaneous conservative consistency of false discovery rates: a unified approach"
+journal: "Journal of the Royal Statistical Society: Series B"
+volume: 66
+number: 1
+year: 2004
+pages: 187-205
+doi: 10.1111/j.1467-9868.2004.00439.x
+open: false
+note: "Connects the estimates of the false discovery rate with rules that control it."

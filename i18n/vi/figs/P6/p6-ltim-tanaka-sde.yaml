@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ltim-tanaka-sde.py in Vietnamese.
+alt:
+  p6-ltim-tanaka-sde: "Hai khung theo thời gian từ 0 đến 1. Khung thứ nhất vẽ một đường gồ ghề nét liền có nhãn X và ảnh đối xứng của nó qua trục ngang, nét đứt và có nhãn -X. Đường nét liền phần lớn ở phía trên 0 cho đến t = 0.5, cắt 0 nhiều lần trong khoảng từ 0.5 đến 0.8, và kết thúc gần -1.06, còn đường nét đứt kết thúc gần 1.06. Khung thứ hai vẽ một đường gồ ghề nét liền ở 0 hoặc phía trên 0, kết thúc gần 1.06, một đường nét đứt đi lên theo từng bậc từ 0 tới khoảng 0.87 và nằm ngang khi đường nét liền ở xa 0, và một đường gồ ghề nét chấm có nhãn B, xuống tới khoảng -0.87 gần t = 0.8 và kết thúc gần 0.19."

@@ -1,7 +1,7 @@
 ---
 title: "Đa tập hữu hạn"
 source: content/F13-proof-theory/03-ordinal-notations/08-onot-multisets.md
-source_hash: "9ad806c6"
+source_hash: "3192caff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chứng minh rằng trò chơi tự do kết thúc đã dùng các số thứ t�
 
 Cho $A$ là một tập với một quan hệ $<$. Ta đọc $y < x$ là “$y$ đơn giản hơn $x$”. Một trạng thái của trò chơi là một đa tập hữu hạn $M$ trên $A$: một họ hữu hạn các phần tử, trong đó một phần tử có thể xuất hiện hơn một lần. Gọi $M + K$ là đa tập gồm mọi phần tử của $M$ và của $K$, được đếm gộp lại.
 
-::: definition def:onot-multiset-order (Thứ tự trên các đa tập)
+::: definition def:onot-multiset-order (Thứ tự trên các đa tập) {lean="none: dự kiến làm trong math3-lean, từ quan hệ cho một nước đi trong Mathlib"}
 Cho $<$ là một quan hệ trên $A$. Một *nước đi* lấy một phần tử $x$ ra khỏi một đa tập hữu hạn và đặt vào hữu hạn phần tử $y_1, \dots, y_r$ có $y_i < x$ với mỗi $i$, trong đó $r \ge 0$. Vậy nó dẫn từ $K + \{x\}$ tới $K + \{y_1, \dots, y_r\}$. **Thứ tự trên các đa tập** hữu hạn trên $A$ là quan hệ $N <_{\mathrm{m}} M$, đúng khi ta đi được từ $M$ tới $N$ bằng một hay nhiều nước đi.
 :::
 

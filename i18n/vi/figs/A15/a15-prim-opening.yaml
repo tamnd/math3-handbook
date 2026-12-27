@@ -1,0 +1,7 @@
+# The labels of figs/A15/a15-prim-opening.py in Vietnamese.
+'before': 'trước'
+'after': 'sau'
+'(a)~turn the deck round': '(a)~đảo ngược cả cỗ bài'
+'(b)~turn the lower half round and interleave': '(b)~đảo ngược nửa dưới rồi xen kẽ hai nửa'
+alt:
+  a15-prim-opening: 'Hai hình, mỗi hình có hai cột ghi các vị trí 0 đến 11, trước khi tráo ở bên trái và sau khi tráo ở bên phải. Hình trái: các mũi tên nét liền đi từ t đến 11 trừ t, tất cả cắt nhau tại một điểm. Hình phải: các mũi tên nét liền đi từ 0, 1, 2, 3, 4, 5 đến 0, 2, 4, 6, 8, 10, và các mũi tên nét đứt đi từ 6, 7, 8, 9, 10, 11 đến 11, 9, 7, 5, 3, 1.'

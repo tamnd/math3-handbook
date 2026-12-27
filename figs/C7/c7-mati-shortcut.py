@@ -45,7 +45,7 @@ NAME = {k: f"{k[0]}_{k[1]}" for k in EDGE}
 
 ALT = ("Two panels. (a) A graph with the vertices 1, 2, 3, 4: the thick edges y1 from 1 to 2 with color 1 and y2 from 2 to 3 with color 2, "
        "two parallel edges x1 with color 2 and x2 with color 3 from 1 to 3, and x0 from 3 to 4 with color 1. (b) The exchange graph with the "
-       "arcs from x0 to y1, y1 to x1, x1 to y2, y2 to x2, and the thick arc from y1 to x2.")
+       "thin arcs from y1 to x1, x1 to y2 and y2 to x2, and the thick arcs from x0 to y1 and from y1 to x2.")
 
 
 @figure("c7-mati-shortcut", size=(FULL, 1.75), panels=2, alt=ALT)
