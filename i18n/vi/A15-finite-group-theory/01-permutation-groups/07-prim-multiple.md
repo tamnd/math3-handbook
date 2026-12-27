@@ -11,7 +11,7 @@ Hai cách tráo mười hai lá bài đưa năm lá bất kỳ đến năm vị 
 ## Di chuyển nhiều điểm
 
 ::: definition def:prim-multiply-transitive (k-bắc cầu và k-bắc cầu chính xác) {lean="none: Mathlib có các tác động tiền bắc cầu bội, và liên kết chưa được tạo"}
-Cho $G$ tác động lên $X$ với $|X| = n$, và cho $1 \le k \le n$. Tác động là *$k$-bắc cầu* nếu với hai dãy bất kỳ $(x_1, \dots, x_k)$ và $(y_1, \dots, y_k)$ gồm các điểm khác nhau, có một $g \in G$ với $gx_i = y_i$ với mọi $i$. Nó là một **tác động k-bắc cầu chính xác** nếu luôn có đúng một $g$ như thế. Một **tác động bắc cầu bội** là một tác động $k$-bắc cầu với một $k \ge 2$ nào đó.
+Cho $G$ tác động lên $X$ với $|X| = n$, và cho $1 \le k \le n$. Tác động là *$k$-bắc cầu* nếu với hai dãy bất kỳ $(x_1, \dots, x_k)$ và $(y_1, \dots, y_k)$ gồm các điểm khác nhau, có một $g \in G$ sao cho $gx_i = y_i$ với mọi $i$. Nó là một **tác động k-bắc cầu chính xác** nếu luôn có đúng một $g$ như thế. Một **tác động bắc cầu bội** là một tác động $k$-bắc cầu với một $k \ge 2$ nào đó.
 :::
 
 Vậy 1-bắc cầu có nghĩa là bắc cầu, và 1-bắc cầu chính xác có nghĩa là chính quy. Một tác động $k$-bắc cầu cũng $j$-bắc cầu với mọi $j \le k$. Ta thường kiểm tra tính chất này theo từng điểm một.
@@ -26,7 +26,7 @@ Cho $1 \le j < k \le n$, và cho $G$ tác động lên một tập $X$ gồm $n$
 ::: proof
 Với phần 1, cố định một thứ tự $(y_1, \dots, y_j)$ của $Y$. Nếu tác động là $k$-bắc cầu, hãy xét các dãy $k$ điểm bắt đầu bằng $y_1, \dots, y_j$. Một phần tử gửi một dãy như thế tới một dãy khác như thế nằm trong $G_{(Y)}$, nên $G_{(Y)}$ là $(k - j)$-bắc cầu trên phần còn lại. Ngược lại, cho $(x_1, \dots, x_k)$ là một dãy bất kỳ gồm các điểm khác nhau. Do tính $j$-bắc cầu, có một $g$ gửi $j$ điểm đầu của dãy tới $y_1, \dots, y_j$. Khi đó một phần tử của $G_{(Y)}$ gửi $k - j$ ảnh còn lại tới các điểm tùy ý cho trước nằm ngoài $Y$. Vậy mọi dãy chuyển được tới một dãy cố định, và do đó tới mọi dãy khác.
 
-Với phần 2, $G$ tác động bắc cầu lên $n(n - 1) \cdots (n - k + 1)$ dãy gồm $k$ điểm khác nhau. Theo định lý quỹ đạo và nhóm con ổn định, số này chia hết $|G|$. Thương là cấp của nhóm con ổn định của một dãy. Tác động lên các dãy là chính quy khi và chỉ khi cấp này bằng 1.
+Với phần 2, $G$ tác động bắc cầu lên $n(n - 1) \cdots (n - k + 1)$ dãy gồm $k$ điểm khác nhau. Theo định lý quỹ đạo-nhóm con ổn định, số này chia hết $|G|$. Thương là cấp của nhóm con ổn định của một dãy. Tác động lên các dãy là chính quy khi và chỉ khi cấp này bằng 1.
 :::
 
 Nhóm $S_n$ là $n$-bắc cầu chính xác trên $n$ điểm. Nó cũng $(n - 1)$-bắc cầu chính xác, vì ảnh của điểm cuối cùng không còn lựa chọn nào. Nhóm $A_n$ với $n \ge 3$ là $(n - 2)$-bắc cầu chính xác. Trong hai hoán vị của $n$ điểm gửi $n - 2$ điểm cho trước tới các ảnh cho trước, một là hoán vị chẵn và một là hoán vị lẻ. Theo Mục 1.1, nhóm của hai cách tráo $r$ và $s$ là 5-bắc cầu chính xác trên 12 điểm.
@@ -62,7 +62,7 @@ Nhóm $\mathrm{PGL}_2(5)$ tác động lên $0, 1, 2, 3, 4, \infty$ và có $6 \
 :::
 
 ::: figure fig:prim-projective-line {fig=a15-prim-projective-line width=0.85}
-Đường thẳng xạ ảnh trên $\mathbb{F}_5$ với sáu điểm của nó, và phần tử $x \mapsto 1/(x + 1)$ của $\mathrm{PGL}_2(5)$. Ba mũi tên liền nét vẽ các ảnh $0 \mapsto 1$, $1 \mapsto 3$ và $\infty \mapsto 0$ mà ta chọn. Chúng xác định ánh xạ. Các mũi tên đứt nét và khuyên đứt nét tại 2 vẽ ba ảnh còn lại.
+Đường thẳng xạ ảnh trên $\mathbb{F}_5$ với sáu điểm của nó, và phần tử $x \mapsto 1/(x + 1)$ của $\mathrm{PGL}_2(5)$. Ba mũi tên nét liền vẽ các ảnh $0 \mapsto 1$, $1 \mapsto 3$ và $\infty \mapsto 0$ mà ta chọn. Chúng xác định ánh xạ. Các mũi tên nét đứt và khuyên nét đứt tại 2 vẽ ba ảnh còn lại.
 :::
 
 ::: example ex:prim-shuffles-pgl (Sáu cặp của hai cách tráo hoàn hảo)
@@ -84,14 +84,14 @@ Cho $G$ là một nhóm hoán vị $k$-bắc cầu trên $X$ với $k \ge 2$, v�
 ::: proof
 Cố định một điểm $x$ và đặt tên $u \in N$ cho điểm $ux$. Như trong chứng minh của @thm:prim-affine, một phần tử $g \in G_x$ gửi $ux$ tới $(gug^{-1})x$. Vậy theo các tên mới, $G_x$ tác động lên $N$ bằng các tự đẳng cấu. Theo @lem:prim-one-point-more, nó là $(k - 1)$-bắc cầu trên tập $N \setminus \{1\}$. Một tự đẳng cấu bảo toàn các đẳng thức, và từ đó ta có các hạn chế.
 
-Với phần 1, hai phần tử bất kỳ của $N \setminus \{1\}$ được một tự đẳng cấu biến phần tử này thành phần tử kia, nên chúng có cùng cấp. Cấp này là một số nguyên tố $p$, vì một phần tử có cấp là hợp số có một lũy thừa khác 1 với cấp nhỏ hơn. Vậy $N$ là một $p$-nhóm, và $Z(N) \ne 1$ theo @prop:act-p-group-center. Tâm là nhóm con đặc trưng, nên khi chứa một phần tử của $N \setminus \{1\}$ thì nó chứa mọi phần tử của tập đó. Do đó $N$ abel.
+Với phần 1, với hai phần tử bất kỳ của $N \setminus \{1\}$, có một tự đẳng cấu biến phần tử này thành phần tử kia, nên chúng có cùng cấp. Cấp này là một số nguyên tố $p$, vì một phần tử có cấp là hợp số thì có một lũy thừa khác 1 với cấp nhỏ hơn. Vậy $N$ là một $p$-nhóm, và $Z(N) \ne 1$ theo @prop:act-p-group-center. Tâm là nhóm con đặc trưng, nên khi chứa một phần tử của $N \setminus \{1\}$ thì nó chứa mọi phần tử của tập đó. Do đó $N$ abel.
 
 Với phần 2, cho $u \ne 1$ và $p \ne 2$. Khi đó $u^{-1} \ne u$. Một phần tử của $G_x$ giữ cố định $u$ thì cũng giữ cố định $u^{-1}$. Nhưng nhóm con ổn định của $u$ trong $G_x$ bắc cầu trên $N \setminus \{1, u\}$. Vậy tập này là $\{u^{-1}\}$, và $|N| = 3$.
 
 Với phần 3, $|N| = |X| \ge 4$, nên $p = 2$ theo phần 2. Cho $u \ne v$ nằm trong $N \setminus \{1\}$. Một phần tử của $G_x$ giữ cố định $u$ và $v$ thì cũng giữ cố định $uv$, và $uv$ khác cả $1, u, v$. Nhóm con ổn định của $u$ và $v$ trong $G_x$ bắc cầu trên $N \setminus \{1, u, v\}$. Vậy tập này là $\{uv\}$, và $|X| = 4$. Một nhóm 4-bắc cầu trên 4 điểm là cả nhóm đối xứng.
 :::
 
-Mọi trường hợp đều xảy ra. Các ánh xạ affine $x \mapsto ax + b$ của $\mathbb{F}_q$ với $a \ne 0$ tạo thành một nhóm 2-bắc cầu chính xác, và các phép tịnh tiến là nhóm con chuẩn tắc chính quy. Nhóm $\mathrm{AGL}(V)$ của một không gian trên $\mathbb{F}_2$ có số chiều ít nhất 2 là 3-bắc cầu (@exr:prim-agl-two). Ngoại lệ $|N| = 3$ là $S_3$ trên ba điểm.
+Mọi trường hợp đều xảy ra. Các ánh xạ afin $x \mapsto ax + b$ của $\mathbb{F}_q$ với $a \ne 0$ tạo thành một nhóm 2-bắc cầu chính xác, và các phép tịnh tiến là nhóm con chuẩn tắc chính quy. Nhóm $\mathrm{AGL}(V)$ của một không gian trên $\mathbb{F}_2$ có số chiều ít nhất 2 là 3-bắc cầu (@exr:prim-agl-two). Ngoại lệ $|N| = 3$ là $S_3$ trên ba điểm.
 
 ## Một phép kiểm tra cho nhóm đơn
 
@@ -110,7 +110,7 @@ Giả sử ta biết $A_5$ là nhóm đơn (@thm:alt-a5-simple). Nhóm $A_6$ là
 :::
 
 ::: check chk:prim-multiple
-1. Trong tám điểm của đường thẳng xạ ảnh, có bao nhiêu phần tử của $\mathrm{PGL}_2(7)$ không giữ cố định điểm nào, giữ cố định đúng một điểm, đúng hai điểm? Hãy dùng việc nhóm là 3-bắc cầu chính xác, và việc các phần tử chỉ có một điểm bất động là các liên hợp của $x \mapsto x + b$ với $b \ne 0$.
+1. Có bao nhiêu phần tử của $\mathrm{PGL}_2(7)$ không giữ cố định điểm nào, giữ cố định đúng một điểm, đúng hai điểm trong tám điểm của đường thẳng xạ ảnh? Hãy dùng việc nhóm là 3-bắc cầu chính xác, và việc các phần tử chỉ có một điểm bất động là các liên hợp của $x \mapsto x + b$ với $b \ne 0$.
 2. Tìm phần tử của $\mathrm{PGL}_2(5)$ đổi chỗ $0$ và $\infty$ và giữ cố định $1$.
 3. Một nhóm 4-bắc cầu bậc 9 có thể có một nhóm con chuẩn tắc cấp 9 không?
 :::

@@ -28,6 +28,6 @@ reviewed_by: ""
 | $\operatorname{Hol}(G)$ | nhóm toàn hình của $G$ | @sec:prim-actions |
 | $\Delta$ | một quỹ đạo cặp, tức là một quỹ đạo của $G$ trên các cặp điểm có thứ tự | @sec:prim-orbitals |
 | $\operatorname{Soc}(G)$ | đế của $G$ | @sec:prim-minimal-normal |
-| $\mathrm{AGL}(V)$ | nhóm các ánh xạ affine của không gian vectơ $V$ | @sec:prim-minimal-normal |
+| $\mathrm{AGL}(V)$ | nhóm các ánh xạ afin của không gian vectơ $V$ | @sec:prim-minimal-normal |
 | $\mathrm{PGL}_2(q)$ | nhóm các ánh xạ phân tuyến tính trên trường có $q$ phần tử | @sec:prim-multiple |
 | $\beta(n)$ | tỉ lệ các phần tử có một chu trình nguyên tố dài trong phép kiểm tra | @sec:prim-computing |

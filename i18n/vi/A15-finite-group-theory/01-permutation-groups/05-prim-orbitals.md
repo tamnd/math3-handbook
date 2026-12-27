@@ -22,7 +22,7 @@ $$ {#eq:prim-suborbit}
 
 Đây là tập các điểm có một cung từ $x$ đi tới. Nếu $y$ và $y'$ nằm trong $\Delta(x)$, thì có một $g$ gửi $(x, y)$ tới $(x, y')$, và $g \in G_x$. Vậy $\Delta(x)$ là một quỹ đạo của $G_x$, và $\Delta \mapsto \Delta(x)$ là một song ánh từ các quỹ đạo cặp tới các quỹ đạo con của $G_x$. Đường chéo tương ứng với $\{x\}$.
 
-Hạng chỉ bằng 1 khi có đúng một điểm. Hạng bằng 2 khi và chỉ khi $|X| \ge 2$ và mỗi cặp điểm khác nhau chuyển được tới mọi cặp điểm khác nhau khác, tức là đúng cho các tác động 2-bắc cầu.
+Hạng chỉ bằng 1 khi có đúng một điểm. Hạng bằng 2 khi và chỉ khi $|X| \ge 2$ và mỗi cặp gồm hai điểm khác nhau chuyển được tới mọi cặp như thế, tức là đúng cho các tác động 2-bắc cầu.
 
 Nếu $\Delta$ là một quỹ đạo cặp, thì $\Delta^* = \{(y, x) : (x, y) \in \Delta\}$ cũng vậy. Nó được gọi là *quỹ đạo cặp ngược* của $\Delta$, và đồ thị của nó có mọi cung bị đảo chiều. Nếu $\Delta = \Delta^*$, thì các cung đi theo cả hai chiều, và ta vẽ đồ thị quỹ đạo bằng các cạnh vô hướng.
 

@@ -24,7 +24,7 @@ Dùng $r$ hai lần thì cỗ bài trở về như cũ, còn $s$ có cấp 11. M
 
 Cách tráo $s$ giữ cố định vị trí 0 và chuyển mười một vị trí còn lại theo một chu trình. Cách tráo $r$ gửi 0 tới 11. Vậy các lũy thừa của $s$ cùng với $r$ đưa một lá bài từ vị trí bất kỳ đến vị trí bất kỳ khác. Ta còn làm được nhiều hơn: có thể đưa hai lá bất kỳ đến hai vị trí bất kỳ. Giả sử hai lá bài nằm ở các vị trí $x$ và $y$. Dùng một tích nào đó để đưa lá thứ nhất về vị trí 0. Lúc này lá thứ hai ở một vị trí khác 0, và một lũy thừa của $s$ đưa nó đến vị trí 1 mà không động đến lá thứ nhất. Vậy mọi cặp vị trí đều đi được đến $(0, 1)$, và khi đi ngược lại thì $(0, 1)$ đi được đến mọi cặp.
 
-Các con số được suy ra từ định lý quỹ đạo và nhóm con ổn định (@thm:act-orbit-stabilizer). Quỹ đạo của 0 có 12 vị trí. Quỹ đạo của 1 dưới nhóm con ổn định của 0 có 11 vị trí. Vậy $12 \cdot 11 = 132$ chia hết cấp của $G$. Các bước tiếp theo khó làm bằng tay hơn, và ta để máy tính làm tiếp.
+Các con số được suy ra từ định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer). Quỹ đạo của 0 có 12 vị trí. Quỹ đạo của 1 dưới nhóm con ổn định của 0 có 11 vị trí. Vậy $12 \cdot 11 = 132$ chia hết cấp của $G$. Các bước tiếp theo khó làm bằng tay hơn, và ta để máy tính làm tiếp.
 
 ## Một chuỗi ổn định hóa
 
@@ -44,11 +44,11 @@ Theo @prop:alt-chain-order, cấp của $G$ là tích của các độ dài, $12
 Như vậy $G$ là một phần nhỏ của $S_{12}$. Sau khi đặt xong năm lá bài, có $7! = 5040$ cách đặt bảy lá còn lại, và $G$ đạt được một trong số đó. Sự kiện này do máy tính tìm ra, và nó không phải là một lời giải thích. Chương 11 dựng lại nhóm này bằng tay, và ở đó nó sẽ có tên.
 
 ::: example ex:prim-other-shuffles (Hai cách tráo hoàn hảo)
-Hãy thay đổi hai cách tráo một chút. Ta lại cắt cỗ bài ở giữa, nhưng xen kẽ hai nửa mà không đảo ngược nửa nào. Có hai cách làm: lá trên cùng cũ vẫn ở trên cùng, hoặc nó xuống vị trí thứ hai. Cách tráo ngoài $o$ và cách tráo trong $i$ là
+Hãy thay đổi hai cách tráo một chút. Ta lại cắt cỗ bài ở giữa, nhưng xen kẽ hai nửa mà không đảo ngược nửa nào. Có hai cách làm: lá trên cùng cũ vẫn ở trên cùng, hoặc nó xuống vị trí thứ hai. Cách tráo ngoài (out-shuffle) $o$ và cách tráo trong (in-shuffle) $i$ là
 $$
 o(t) = \begin{cases} 2t & t \le 5 \\ 2t - 11 & t \ge 6 , \end{cases} \qquad i(t) = \begin{cases} 2t + 1 & t \le 5 \\ 2t - 12 & t \ge 6 . \end{cases}
 $$ {#eq:prim-perfect-shuffles}
-Chương trình tìm được các quỹ đạo $12, 10, 8, 2, 2, 2$ và cấp $7680$. Lần này không phải hai lá bài nào cũng đi được đến hai vị trí bất kỳ. Số thứ hai là 10 chứ không phải 11, nên có một vị trí mà không phần tử nào giữ cố định $0$ gửi $1$ tới đó. Hãy tính $o(11 - t) = 11 - o(t)$ và $i(11 - t) = 11 - i(t)$. Hai lá bài nằm ở hai vị trí đối xứng $t$ và $11 - t$ thì sau mỗi lần tráo vẫn nằm ở hai vị trí đối xứng. Vậy sáu cặp $\{t, 11 - t\}$ mãi mãi không bị tách ra. Mục 1.4 cho thấy cách tìm các cặp như thế mà không cần đoán may mắn.
+Chương trình tìm được các quỹ đạo $12, 10, 8, 2, 2, 2$ và cấp $7680$. Lần này không phải hai lá bài nào cũng đi được đến hai vị trí bất kỳ. Số thứ hai là 10 chứ không phải 11, nên có một vị trí mà không phần tử nào giữ cố định $0$ gửi $1$ tới đó. Hãy tính $o(11 - t) = 11 - o(t)$ và $i(11 - t) = 11 - i(t)$. Hai lá bài nằm ở hai vị trí đối xứng $t$ và $11 - t$ thì sau mỗi lần tráo vẫn nằm ở hai vị trí đối xứng. Vậy sáu cặp $\{t, 11 - t\}$ mãi mãi không bị tách ra. Mục 1.4 cho thấy cách tìm các cặp như thế mà không cần may mắn đoán trúng.
 :::
 
 ## Các từ dùng trong cả chương

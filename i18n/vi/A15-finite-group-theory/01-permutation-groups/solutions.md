@@ -91,7 +91,7 @@ Tập $G_x g G_x$ gồm các phần tử $a$ với $ax \in G_x(gx)$. Quả thậ
 :::
 
 ::: solution exr:prim-derived
-Vì $G$ không abel, $G' \ne 1$, và $G'$ chuẩn tắc. Vậy nó bắc cầu theo @thm:prim-normal-transitive. Nhóm cấp 3 trên ba điểm nguyên thủy và abel, và nhóm con hoán tử của nó là tầm thường. Bây giờ cho $G$ thêm điều kiện giải được. Theo @thm:prim-minimal-normal và chứng minh của @cor:prim-solvable, một nhóm con chuẩn tắc tối tiểu $N$ của $G$ là abel. Theo @thm:prim-two-minimal nó chính quy, nên cấp của nó là bậc của $G$, và nó là nhóm con chuẩn tắc tối tiểu duy nhất. Nhóm con chuẩn tắc $G' \ne 1$ chứa một nhóm con chuẩn tắc tối tiểu của $G$, và đó phải là $N$.
+Vì $G$ không abel, $G' \ne 1$, và $G'$ chuẩn tắc. Vậy nó bắc cầu theo @thm:prim-normal-transitive. Nhóm cấp 3 trên ba điểm nguyên thủy và abel, và nhóm con hoán tử của nó là tầm thường. Bây giờ giả sử thêm rằng $G$ giải được. Theo @thm:prim-minimal-normal và chứng minh của @cor:prim-solvable, một nhóm con chuẩn tắc tối tiểu $N$ của $G$ là abel. Theo @thm:prim-two-minimal nó chính quy, nên cấp của nó là bậc của $G$, và nó là nhóm con chuẩn tắc tối tiểu duy nhất. Nhóm con chuẩn tắc $G' \ne 1$ chứa một nhóm con chuẩn tắc tối tiểu của $G$, và đó phải là $N$.
 :::
 
 ::: solution exr:prim-wreath-maximal
@@ -103,7 +103,7 @@ Cho $W < M \le \operatorname{Sym}(X)$. Một khối của $M$ cũng là một kh
 ::: solution exr:prim-agl-two
 Cho $u, v, w$ là ba vectơ khác nhau. Sau phép tịnh tiến theo $u$, chúng là $0$, $v + u$ và $w + u$. Hai vectơ sau khác nhau và khác 0. Trên $\mathbb{F}_2$, hai vectơ như thế độc lập tuyến tính, vì các bội của một vectơ chỉ là 0 và chính nó. Một ánh xạ tuyến tính gửi chúng tới hai vectơ đầu của một cơ sở cố định. Vậy mọi bộ ba chuyển được tới một bộ ba cố định, và nhóm là 3-bắc cầu.
 
-Với $n = 2$, nhóm là $S_4$ trên bốn điểm, và nó là 4-bắc cầu. Với $n \ge 3$ thì không. Một ánh xạ affine giữ nguyên đẳng thức $u + v + w + z = 0$, vì phần tịnh tiến xuất hiện bốn lần. Ba vectơ $u, v, w$ có đúng một vectơ thứ tư thỏa mãn đẳng thức này, và có những vectơ khác không thỏa mãn nó.
+Với $n = 2$, nhóm là $S_4$ trên bốn điểm, và nó là 4-bắc cầu. Với $n \ge 3$ thì không. Một ánh xạ afin giữ nguyên đẳng thức $u + v + w + z = 0$, vì phần tịnh tiến xuất hiện bốn lần. Ba vectơ $u, v, w$ có đúng một vectơ thứ tư thỏa mãn đẳng thức này, và có những vectơ khác không thỏa mãn nó.
 :::
 
 ::: solution exr:prim-s5-in-s6
@@ -113,7 +113,7 @@ Với $n = 2$, nhóm là $S_4$ trên bốn điểm, và nó là 4-bắc cầu. V
 :::
 
 ::: solution exr:prim-suborbit-two
-Cho $\Delta$ là quỹ đạo cặp với $|\Delta(x)| = 2$, cho $y \in \Delta(x)$, và đặt $D = G_x \cap G_y$. Quỹ đạo của $y$ dưới $G_x$ có hai điểm, nên $D$ có chỉ số 2 trong $G_x$. Vì $G$ bắc cầu, $|G_x| = |G_y|$, và vậy $D$ cũng có chỉ số 2 trong $G_y$. Một nhóm con chỉ số 2 là chuẩn tắc. Vậy $D$ chuẩn tắc trong $\langle G_x, G_y \rangle$. Ta có $G_x \ne G_y$, vì $G_x$ di chuyển $y$. Vì $G_x$ là một nhóm con tối đại, $\langle G_x, G_y \rangle = G$. Vậy $D$ chuẩn tắc trong $G$ và giữ cố định một điểm. Một nhóm con chuẩn tắc khác 1 thì bắc cầu, nên $D = 1$.
+Cho $\Delta$ là quỹ đạo cặp với $|\Delta(x)| = 2$, cho $y \in \Delta(x)$, và đặt $D = G_x \cap G_y$. Quỹ đạo của $y$ dưới $G_x$ có hai điểm, nên $D$ có chỉ số 2 trong $G_x$. Vì $G$ bắc cầu, $|G_x| = |G_y|$, nên $D$ cũng có chỉ số 2 trong $G_y$. Một nhóm con chỉ số 2 là chuẩn tắc. Vậy $D$ chuẩn tắc trong $\langle G_x, G_y \rangle$. Ta có $G_x \ne G_y$, vì $G_x$ di chuyển $y$. Vì $G_x$ là một nhóm con tối đại, $\langle G_x, G_y \rangle = G$. Vậy $D$ chuẩn tắc trong $G$ và giữ cố định một điểm. Một nhóm con chuẩn tắc khác 1 thì bắc cầu, nên $D = 1$.
 
 Do đó $|G_x| = |G_y| = 2$ và $|G| = 2n$. Cho $G_x = \langle a \rangle$ và $G_y = \langle b \rangle$. Khi đó $G = \langle a, b \rangle$. Đặt $\rho = ab$. Khi đó $a \rho a^{-1} = ba = \rho^{-1}$, nên $\langle \rho \rangle$ chuẩn tắc trong $G$ và $G = \langle \rho \rangle \cup a \langle \rho \rangle$. Nếu $a \in \langle \rho \rangle$, thì $G$ cyclic, nhóm con $\langle a \rangle$ chuẩn tắc và giữ cố định $x$, và điều này không thể xảy ra, như trên. Vậy $\langle \rho \rangle$ có chỉ số 2 và cấp $n$, và $G$ là nhóm nhị diện.
 

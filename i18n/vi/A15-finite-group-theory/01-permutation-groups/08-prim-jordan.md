@@ -36,7 +36,7 @@ Bất đẳng thức đúng vì $hE$ và $E$ có điểm chung. Đặt $g' = g^{
 *Kết luận.* Tập $Y \setminus \{w\}$ có $m - 1 \ge 1$ điểm. Theo giả thiết quy nạp, $G$ là $m$-bắc cầu. Nhóm $G_{(Y)}$ của $m$ điểm thuộc $Y$ bắc cầu trên phần còn lại. Theo @lem:prim-one-point-more, $G$ là $(m + 1)$-bắc cầu.
 :::
 
-Tính nguyên thủy của $G_{(Y)}$ trên phần còn lại đã được dùng cho khẳng định $|E| = 1$. Nếu $G_{(Y)}$ chỉ bắc cầu trên $X \setminus Y$, thì kết luận yếu hơn. Ví dụ: nhóm affine của $\mathbb{F}_2^3$ là 3-bắc cầu trên 8 điểm. Nhóm con ổn định từng điểm của một mặt phẳng gồm 4 điểm bắc cầu trên 4 điểm còn lại. Nhưng nhóm không phải 5-bắc cầu, vì một ánh xạ giữ cố định ba điểm của một mặt phẳng thì giữ cố định cả điểm thứ tư.
+Tính nguyên thủy của $G_{(Y)}$ trên phần còn lại đã được dùng cho khẳng định $|E| = 1$. Nếu $G_{(Y)}$ chỉ bắc cầu trên $X \setminus Y$, thì kết luận yếu hơn. Ví dụ: nhóm afin của $\mathbb{F}_2^3$ là 3-bắc cầu trên 8 điểm. Nhóm con ổn định từng điểm của một mặt phẳng gồm 4 điểm bắc cầu trên 4 điểm còn lại. Nhưng nhóm không phải 5-bắc cầu, vì một ánh xạ giữ cố định ba điểm của một mặt phẳng thì giữ cố định cả điểm thứ tư.
 
 ## Các chu trình ngắn
 
@@ -63,7 +63,7 @@ Cho $G$ là một nhóm hoán vị nguyên thủy bậc $n$ chứa một chu tr�
 ::: proof
 Cho $c \in G$ là chu trình đó, $Z$ là tập gồm $p$ điểm mà nó di chuyển, $Y = X \setminus Z$, và $m = |Y| = n - p \ge 3$. Kế hoạch là tìm một phần tử của $G$ giao hoán với $c$ và hoán vị $Y$ như một 3-chu trình. Một lũy thừa của nó là một 3-chu trình trong $G$, và @thm:prim-jordan-three kết thúc chứng minh.
 
-*Nhóm có tính bắc cầu cao.* Như trước đây, $H = G_{(Y)}$ chứa $c$, nên nó bắc cầu và nguyên thủy trên $p$ điểm của $Z$. Theo @lem:prim-jordan-set, $G$ là $(m + 1)$-bắc cầu. Nói riêng, nhóm con ổn định của tập $K = G_{\{Y\}}$ cảm sinh mọi hoán vị của $Y$. Nhóm $H$ là hạt nhân của tác động của $K$ lên $Y$, nên $H \trianglelefteq K$.
+*Nhóm có tính bắc cầu cao.* Như trên, $H = G_{(Y)}$ chứa $c$, nên nó bắc cầu và nguyên thủy trên $p$ điểm của $Z$. Theo @lem:prim-jordan-set, $G$ là $(m + 1)$-bắc cầu. Nói riêng, nhóm con ổn định $K = G_{\{Y\}}$ của tập $Y$ cảm sinh mọi hoán vị của $Y$. Nhóm $H$ là hạt nhân của tác động của $K$ lên $Y$, nên $H \trianglelefteq K$.
 
 *Một nhóm con Sylow.* Đặt $P = \langle c \rangle$. Nhóm $H$ tác động trung thành lên $Z$, nên $|H|$ chia hết $p!$, và $p^2$ không chia hết $p!$. Do đó $P$ là một $p$-nhóm con Sylow của $H$. Lập luận Frattini (@prop:syl-frattini) cho $K = HN$ với $N = N_K(P)$. Vì $H$ giữ cố định mọi điểm của $Y$, nhóm $N$ cũng cảm sinh mọi hoán vị của $Y$.
 

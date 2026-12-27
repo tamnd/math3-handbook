@@ -38,7 +38,7 @@ Còn phải so sánh với khối nhỏ nhất $B$ chứa $x$ và $y$. Lớp c�
 ::: example ex:prim-shuffle-blocks (Trở lại hai cách tráo hoàn hảo)
 Lấy hai cách tráo hoàn hảo $o$ và $i$ của @eq:prim-perfect-shuffles và hai điểm 0 và 11. Hàng đợi bắt đầu với $(0, 11)$. Cách tráo $o$ giữ cố định cả hai điểm, nên không có gì xảy ra. Cách tráo $i$ gửi chúng tới 1 và 10, và hai lớp này được gộp. Từ $(1, 10)$ ta được $(2, 9)$ nhờ $o$ và $(3, 8)$ nhờ $i$. Từ $(2, 9)$ ta được $(4, 7)$ và $(5, 6)$. Mọi phép so sánh khác đều gặp hai điểm của cùng một lớp. Lần chạy này có 6 cặp và 12 phép so sánh, và nó kết thúc với sáu khối $\{t, 11 - t\}$. @fig:prim-minimal-block vẽ lần chạy này.
 
-Bây giờ hãy bắt đầu với 0 và 1. Khi đó các cặp $(0, 2)$, $(1, 3)$, $(0, 4)$ và cứ thế tiếp theo xuất hiện, và sau 11 lần gộp thì mọi điểm nằm trong một lớp. Chương trình thấy điều tương tự với 0 và mỗi $y$ từ 1 đến 10. Vậy theo nhận xét dưới đây, các khối $\{t, 11 - t\}$ là các khối không tầm thường duy nhất của nhóm này.
+Bây giờ hãy bắt đầu với 0 và 1. Khi đó lần lượt xuất hiện các cặp $(0, 2)$, $(1, 3)$, $(0, 4)$, và cứ thế tiếp tục; sau 11 lần gộp thì mọi điểm nằm trong một lớp. Chương trình thấy điều tương tự với 0 và mỗi $y$ từ 1 đến 10. Vậy theo nhận xét dưới đây, các khối $\{t, 11 - t\}$ là các khối không tầm thường duy nhất của nhóm này.
 :::
 
 ::: figure fig:prim-minimal-block {fig=a15-prim-minimal-block width=0.95}
@@ -66,7 +66,7 @@ for len(queue) > 0 {
 }
 ```
 
-Phép kiểm thử `TestRandomImprimitive` dựng các nhóm ngẫu nhiên có các khối ẩn, và kiểm tra rằng thuật toán tìm được các khối nằm trong chúng.
+Phép kiểm thử `TestRandomImprimitive` dựng các nhóm ngẫu nhiên có các khối ẩn, và kiểm tra rằng thuật toán tìm được các khối nằm trong những khối ẩn đó.
 
 ## Các nhóm không nguyên thủy được dựng từ các nhóm nhỏ hơn
 

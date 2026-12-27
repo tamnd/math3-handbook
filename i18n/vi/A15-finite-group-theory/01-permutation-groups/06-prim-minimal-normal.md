@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con chuẩn tắc tối tiểu"
 source: content/A15-finite-group-theory/01-permutation-groups/06-prim-minimal-normal.md
-source_hash: "fcf1141a"
+source_hash: "01b5a90a"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Hai nhân tử $A_5 \times 1$ và $1 \times A_5$ là các nhóm con chuẩn tắ
 
 Trường hợp 2 có thể mô tả đầy đủ. Các điểm trở thành các vectơ của một không gian trên $\mathbb{F}_p$.
 
-Cho $V$ là một không gian vectơ trên $\mathbb{F}_p$ có số chiều $n \ge 1$. Một *ánh xạ affine* của $V$ là một ánh xạ $v \mapsto Av + b$ với $A \in \mathrm{GL}(V)$ và $b \in V$. Các ánh xạ này tạo thành *nhóm affine* $\mathrm{AGL}(V)$. Đó là nhóm toàn hình của nhóm $V$, vì $\operatorname{Aut}(V) = \mathrm{GL}(V)$. Với $H \le \mathrm{GL}(V)$, ký hiệu $V \rtimes H$ là nhóm các ánh xạ affine có $A \in H$. Nhóm $H$ tác động *bất khả quy* lên $V$ nếu $0$ và $V$ là các không gian con duy nhất $W$ với $AW = W$ với mọi $A \in H$.
+Cho $V$ là một không gian vectơ trên $\mathbb{F}_p$ có số chiều $n \ge 1$. Một *ánh xạ afin* của $V$ là một ánh xạ $v \mapsto Av + b$ với $A \in \mathrm{GL}(V)$ và $b \in V$. Các ánh xạ này tạo thành *nhóm afin* $\mathrm{AGL}(V)$. Đó là nhóm toàn hình của nhóm $V$, vì $\operatorname{Aut}(V) = \mathrm{GL}(V)$. Với $H \le \mathrm{GL}(V)$, ký hiệu $V \rtimes H$ là nhóm các ánh xạ afin có $A \in H$. Nhóm $H$ tác động *bất khả quy* lên $V$ nếu $0$ và $V$ là các không gian con duy nhất $W$ sao cho $AW = W$ với mọi $A \in H$.
 
 ::: theorem thm:prim-affine (Nhóm nguyên thủy có một nhóm con chuẩn tắc tối tiểu abel) {lean="none: không có trong Mathlib"}
 Cho $G \le \operatorname{Sym}(X)$ nguyên thủy với một nhóm con chuẩn tắc tối tiểu abel $V$, và cho $x_0 \in X$. Khi đó $|X| = |V| = p^n$ với một số nguyên tố $p$. Song ánh $V \to X$, $v \mapsto vx_0$ biến $G$ thành $V \rtimes G_0$, trong đó $V$ tác động bằng các phép tịnh tiến và $G_0$, nhóm con ổn định của $x_0$, là một nhóm con bất khả quy của $\mathrm{GL}(V)$. Ngược lại, với mỗi nhóm con bất khả quy $H$ của $\mathrm{GL}(V)$, nhóm $V \rtimes H$ nguyên thủy trên $V$.
@@ -120,7 +120,7 @@ Cho $G \le \operatorname{Sym}(X)$ nguyên thủy với một nhóm con chuẩn t
 ::: proof
 Theo @thm:prim-two-minimal, nhóm $V$ là abel sơ cấp và chính quy. Vậy nó là một không gian vectơ trên một $\mathbb{F}_p$ nào đó, và $v \mapsto vx_0$ là một song ánh. Ta viết $V$ theo phép cộng và đặt tên $v$ cho điểm $vx_0$. Phần tử $w \in V$ gửi $vx_0$ tới $(w + v)x_0$, nên nó tác động như phép tịnh tiến theo $w$. Một phần tử $g \in G_0$ gửi $vx_0$ tới $gvx_0 = (gvg^{-1})gx_0 = (gvg^{-1})x_0$. Vậy $g$ tác động lên các tên như phép liên hợp $v \mapsto gvg^{-1}$, là một tự đẳng cấu của $V$ và do đó tuyến tính. Các phần tử khác nhau của $G_0$ là các hoán vị khác nhau, nên $G_0$ trở thành một nhóm con của $\mathrm{GL}(V)$. Vì $V$ bắc cầu, $G = VG_0$ theo @lem:prim-transitive, và $V \cap G_0 = 1$ vì $V$ chính quy. Vậy $G$ gồm các ánh xạ $v \mapsto Av + b$ với $A \in G_0$ và $b \in V$.
 
-Cho $W$ là một không gian con của $V$ với $AW = W$ với mọi $A \in G_0$. Khi đó $G_0$ chuẩn hóa nhóm con $W$, và nhóm abel $V$ cũng vậy. Vậy $W$ chuẩn tắc trong $G = VG_0$. Vì $V$ là một nhóm con chuẩn tắc tối tiểu, $W = 0$ hoặc $W = V$.
+Cho $W$ là một không gian con của $V$ sao cho $AW = W$ với mọi $A \in G_0$. Khi đó $G_0$ chuẩn hóa nhóm con $W$, và nhóm abel $V$ cũng vậy. Vậy $W$ chuẩn tắc trong $G = VG_0$. Vì $V$ là một nhóm con chuẩn tắc tối tiểu, $W = 0$ hoặc $W = V$.
 
 Ngược lại, cho $H \le \mathrm{GL}(V)$ bất khả quy và $G = V \rtimes H$. Các phép tịnh tiến làm cho $G$ bắc cầu, và $H$ là nhóm con ổn định của $0$. Cho $H \le M \le G$. Nhóm $W = M \cap V$ là một không gian con, và $H$ chuẩn hóa nó, nên $W = 0$ hoặc $W = V$. Mỗi phần tử của $M$ là một tích $vh$ với $v \in V$ và $h \in H \le M$, nên $v \in W$. Do đó $M = WH$ là $H$ hoặc $G$. Vậy $H$ tối đại, và $G$ nguyên thủy theo @cor:prim-maximal.
 :::
@@ -142,5 +142,5 @@ Galois đã tìm ra sự kiện này. Theo ngôn ngữ của ông: nếu một p
 ::: check chk:prim-minimal-normal
 1. Tìm các nhóm con chuẩn tắc tối tiểu và đế của $D_6$. Có tác động nguyên thủy trung thành nào của $D_6$ không?
 2. Cho $T$ là một nhóm đơn không abel. $T \times T \times T$ có bao nhiêu nhóm con chuẩn tắc?
-3. Trường hợp nào trong ba trường hợp của @thm:prim-two-minimal áp dụng cho $S_5$ trên năm điểm, cho $S_3$ trên ba điểm, và cho $S_5$ trên mười cặp, nơi nó cũng nguyên thủy?
+3. Trường hợp nào trong ba trường hợp của @thm:prim-two-minimal áp dụng cho $S_5$ trên năm điểm, cho $S_3$ trên ba điểm, và cho $S_5$ trên mười cặp (tác động này cũng nguyên thủy)?
 :::

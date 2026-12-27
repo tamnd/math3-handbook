@@ -10,10 +10,10 @@ Mỗi tác động bắc cầu ẩn chứa một nhóm con, đó là nhóm con �
 
 ## Một tác động là một nhóm con
 
-Nhóm $S_3$ tác động lên ba điểm $1, 2, 3$. Nó cũng tác động lên ba chuyển vị của nó bằng phép liên hợp. Hãy gửi điểm $k$ tới chuyển vị giữ cố định $k$. Ánh xạ này là một song ánh, và nó biến tác động thứ nhất thành tác động thứ hai: nếu $g$ chuyển $k$ tới $l$, thì phép liên hợp bởi $g$ chuyển chuyển vị giữ cố định $k$ thành chuyển vị giữ cố định $l$. Vậy hai tác động chỉ khác nhau ở tên của các điểm.
+Nhóm $S_3$ tác động lên ba điểm $1, 2, 3$. Nó cũng tác động lên ba chuyển vị của nó bằng phép liên hợp. Hãy gửi điểm $k$ tới chuyển vị giữ cố định $k$. Ánh xạ này là một song ánh, và nó biến tác động thứ nhất thành tác động thứ hai: nếu $g$ chuyển $k$ tới $l$, thì phép liên hợp bởi $g$ biến chuyển vị giữ cố định $k$ thành chuyển vị giữ cố định $l$. Vậy hai tác động chỉ khác nhau ở tên của các điểm.
 
 ::: definition def:prim-equivalent (Tác động tương đương) {lean="none: Mathlib có các song ánh đẳng biến, và không có từ riêng cho các tác động tương đương"}
-Hai tác động của một nhóm $G$ lên các tập $X$ và $Y$ là *tương đương* nếu có một song ánh $f \colon X \to Y$ với $f(gx) = g f(x)$ với mọi $g \in G$ và mọi $x \in X$.
+Hai tác động của một nhóm $G$ lên các tập $X$ và $Y$ là *tương đương* nếu có một song ánh $f \colon X \to Y$ sao cho $f(gx) = g f(x)$ với mọi $g \in G$ và mọi $x \in X$.
 :::
 
 Một phép tương đương giữ nguyên mọi con số của một tác động: độ dài các quỹ đạo, số điểm bất động của mỗi phần tử, cấp của mỗi nhóm con ổn định. Thật ra $G_x = G_{f(x)}$, vì $gx = x$ cũng có nghĩa là $gf(x) = f(x)$.
@@ -45,7 +45,7 @@ Sáu phép quay của một hình lục giác đều tác động lên các đ�
 Một tác động của $G$ lên $X$ là một **tác động nửa chính quy** nếu $G_x = 1$ với mọi $x \in X$. Nó là một **tác động chính quy** nếu nó nửa chính quy và bắc cầu.
 :::
 
-Nói bằng lời, một tác động là nửa chính quy nếu không phần tử nào khác 1 có điểm bất động. Theo định lý quỹ đạo và nhóm con ổn định, mỗi quỹ đạo của một tác động nửa chính quy có $|G|$ điểm, nên $|G|$ chia hết $|X|$. Nếu tác động là chính quy, thì $|G| = |X|$. Ngược lại, nếu $|G| = |X|$, thì một tác động bắc cầu là chính quy, và một tác động nửa chính quy cũng vậy. Tác động của $D_6$ lên các đỉnh của một hình lục giác không nửa chính quy, vì một phép phản xạ có trục đi qua hai đỉnh giữ cố định cả hai đỉnh đó.
+Nói bằng lời, một tác động là nửa chính quy nếu không phần tử nào khác 1 có điểm bất động. Theo định lý quỹ đạo-nhóm con ổn định, mỗi quỹ đạo của một tác động nửa chính quy có $|G|$ điểm, nên $|G|$ chia hết $|X|$. Nếu tác động là chính quy, thì $|G| = |X|$. Ngược lại, nếu $|G| = |X|$, thì một tác động bắc cầu là chính quy, và một tác động nửa chính quy cũng vậy. Tác động của $D_6$ lên các đỉnh của một hình lục giác không nửa chính quy, vì một phép phản xạ có trục đi qua hai đỉnh giữ cố định cả hai đỉnh đó.
 
 Theo @prop:prim-cosets, mỗi tác động chính quy của $G$ tương đương với một mẫu duy nhất, là tác động lên các lớp kề của nhóm con tầm thường. Đó là tác động của $G$ lên chính nó. Có hai cách tự nhiên để viết tác động này. Với $a, b \in G$, đặt
 
@@ -56,7 +56,7 @@ $$ {#eq:prim-translations}
 Các *phép tịnh tiến trái* $\lambda_a$ tạo thành nhóm hoán vị $\lambda(G)$, và các *phép tịnh tiến phải* $\rho_b$ tạo thành $\rho(G)$. Ta cần phần tử nghịch đảo trong $\rho_b$ để có $\rho_b \rho_c = \rho_{bc}$. Cả hai nhóm đều chính quy trên $G$. Chúng giao hoán với nhau, vì $a(xb^{-1}) = (ax)b^{-1}$. @fig:prim-regular vẽ chúng cho $S_3$.
 
 ::: figure fig:prim-regular {fig=a15-prim-regular width=0.95}
-Nhóm $S_3$ dưới dạng đồ thị Cayley cho $a = (1\ 2\ 3)$, với các mũi tên liền nét từ $x$ tới $xa$, và $b = (1\ 2)$, với các đường đứt nét từ $x$ tới $xb$. Trái: các mũi tên đậm vẽ phép tịnh tiến trái $x \mapsto bx$. Nó chuyển cả đồ thị thành chính đồ thị ấy và đổi chỗ hai tam giác. Phải: các mũi tên đậm vẽ phép tịnh tiến phải $x \mapsto xb$. Nó chuyển mỗi điểm dọc theo đường đứt nét của điểm đó, và nó đảo chiều các mũi tên liền nét của mỗi tam giác.
+Nhóm $S_3$ dưới dạng đồ thị Cayley cho $a = (1\ 2\ 3)$, với các mũi tên nét liền từ $x$ tới $xa$, và $b = (1\ 2)$, với các đường nét đứt từ $x$ tới $xb$. Trái: các mũi tên đậm vẽ phép tịnh tiến trái $x \mapsto bx$. Nó chuyển cả đồ thị thành chính đồ thị ấy và đổi chỗ hai tam giác. Phải: các mũi tên đậm vẽ phép tịnh tiến phải $x \mapsto xb$. Nó chuyển mỗi điểm dọc theo đường nét đứt của điểm đó, và nó đảo chiều các mũi tên nét liền của mỗi tam giác.
 :::
 
 Một phép tịnh tiến trái $\lambda_g$ giữ nguyên các mũi tên của đồ thị Cayley (@def:cos-cayley-graph), vì nó gửi mũi tên từ $x$ tới $xs$ thành mũi tên từ $gx$ tới $gxs$. Các mũi tên chính là các phép tịnh tiến phải được vẽ lên giấy. Định lý tiếp theo tìm mọi hoán vị giao hoán với một nhóm bắc cầu cho trước.
@@ -111,7 +111,7 @@ Một phần tử $\lambda_a \alpha$ gửi 1 tới $a$. Vậy nhóm con ổn đ�
 Đặt $c_b(x) = bxb^{-1}$. Khi đó $\lambda_{b^{-1}} c_b (x) = xb^{-1} = \rho_b(x)$, nên $\rho(G) \le M$.
 :::
 
-::: example ex:prim-holomorph-cyclic (Các ánh xạ affine)
+::: example ex:prim-holomorph-cyclic (Các ánh xạ afin)
 Với $G = \mathbb{Z}/n$, các tự đẳng cấu là các ánh xạ $x \mapsto ux$ với $u \in U(n)$, theo @prop:hom-aut-cyclic. Vậy nhóm toàn hình gồm các ánh xạ $x \mapsto ux + b$, và nó có $n\varphi(n)$ phần tử. Với $n = 7$, đó là 42 ánh xạ. Với $n = 6$, ta chỉ được 12 ánh xạ, $x \mapsto \pm x + b$, và đây là $D_6$ trên các đỉnh của hình lục giác.
 :::
 

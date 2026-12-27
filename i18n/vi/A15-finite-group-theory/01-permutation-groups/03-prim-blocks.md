@@ -20,7 +20,7 @@ Cách chia thành $\{0, 1\}, \{2, 3\}, \{4, 5\}$ thì khác. Phép quay 60 độ
 Cho $G$ tác động bắc cầu lên $X$. Một **khối của nhóm hoán vị**, gọi tắt là *khối*, là một tập con khác rỗng $B$ của $X$ sao cho với mỗi $g \in G$, hoặc $gB = B$ hoặc $gB \cap B = \varnothing$. Các tập một điểm và tập $X$ là các khối *tầm thường*. Một **hệ khối** là một phân hoạch của $X$ mà các phần của nó được $G$ hoán vị.
 :::
 
-Hai khái niệm này ăn khớp với nhau. Nếu $B$ là một khối, thì các ảnh $gB$ của nó tạo thành một hệ khối: hai ảnh $gB$ và $hB$ có một điểm chung thỏa mãn $h^{-1}gB \cap B \ne \varnothing$, nên $gB = hB$. Các ảnh phủ $X$, vì $G$ bắc cầu. Ngược lại, mỗi phần của một hệ khối là một khối, vì một phần tử $g$ gửi một phần tới một phần, và hai phần bằng nhau hoặc rời nhau. Mọi ảnh của $B$ có cùng số điểm. Vậy $|B|$ chia hết $|X|$, và số khối là $|X|/|B|$.
+Hai khái niệm này ăn khớp với nhau. Nếu $B$ là một khối, thì các ảnh $gB$ của nó tạo thành một hệ khối: nếu hai ảnh $gB$ và $hB$ có một điểm chung, thì $h^{-1}gB \cap B \ne \varnothing$, nên $gB = hB$. Các ảnh phủ $X$, vì $G$ bắc cầu. Ngược lại, mỗi phần của một hệ khối là một khối, vì một phần tử $g$ gửi một phần tới một phần, và hai phần bằng nhau hoặc rời nhau. Mọi ảnh của $B$ có cùng số điểm. Vậy $|B|$ chia hết $|X|$, và số khối là $|X|/|B|$.
 
 ## Khối và nhóm con
 
@@ -35,7 +35,7 @@ Cho $B$ là một khối với $x \in B$, và đặt $H = G_{\{B\}}$. Nếu $g \
 
 Ngược lại, cho $G_x \le H \le G$ và $B = Hx$. Giả sử $gB$ và $B$ có một điểm chung $ghx = h'x$ với $h, h' \in H$. Khi đó $h'^{-1}gh$ giữ cố định $x$, nên nó nằm trong $G_x \le H$, và $g \in H$. Do đó $gB = gHx = Hx = B$. Vậy $B$ là một khối. Ta cũng đã chứng minh rằng $gB = B$ kéo theo $g \in H$, và do đó $G_{\{B\}} = H$.
 
-Vậy hai ánh xạ là ngược của nhau. Định lý quỹ đạo và nhóm con ổn định cho $H$ trên $B = Hx$ cho $|B| = |H : G_x|$. Nếu $H \le H'$, thì $Hx \subseteq H'x$. Nếu $B \subseteq B'$ là hai khối chứa $x$ và $gB = B$, thì $gB'$ và $B'$ có điểm chung $gx \in B$, nên $gB' = B'$.
+Vậy hai ánh xạ là ngược của nhau. Định lý quỹ đạo-nhóm con ổn định cho $H$ trên $B = Hx$ cho $|B| = |H : G_x|$. Nếu $H \le H'$, thì $Hx \subseteq H'x$. Nếu $B \subseteq B'$ là hai khối chứa $x$ và $gB = B$, thì $gB'$ và $B'$ có điểm chung $gx \in B$, nên $gB' = B'$.
 :::
 
 ::: example ex:prim-hexagon-lattice (Các khối của hình lục giác)
@@ -96,7 +96,7 @@ Với $g \in G$ và $x \in X$ ta có $g(Nx) = (gNg^{-1})gx = N(gx)$. Vậy $g$ g
 Định lý này là công cụ chính của chương. Nó nói rằng một nhóm nguyên thủy không có nhóm con chuẩn tắc nhỏ: theo @lem:prim-transitive, mỗi nhóm con chuẩn tắc $N \ne 1$ thỏa mãn $G = NG_x$, và cấp của nó là một bội của $|X|$.
 
 ::: pitfall pit:prim-quasiprimitive (Điều ngược lại không đúng)
-Có thể xảy ra trường hợp mọi nhóm con chuẩn tắc khác 1 đều bắc cầu mà nhóm vẫn không nguyên thủy. Cho $A_5$ tác động lên các lớp kề của một nhóm con $H$ cấp 5. Bậc là 12, và tác động trung thành vì $A_5$ là nhóm đơn. Nhóm con chuẩn tắc duy nhất khác 1 là chính $A_5$, và nó bắc cầu. Nhưng $H$ nằm trong một nhóm con nhị diện cấp 10, nên $H$ không tối đại và có các khối gồm hai điểm. Bạn có thể thấy tác động này trên mười hai đỉnh của một hình hai mươi mặt, và các khối là sáu cặp đỉnh đối diện.
+Có thể xảy ra trường hợp mọi nhóm con chuẩn tắc khác 1 đều bắc cầu mà nhóm vẫn không nguyên thủy. Cho $A_5$ tác động lên các lớp kề của một nhóm con $H$ cấp 5. Bậc là 12, và tác động trung thành vì $A_5$ là nhóm đơn. Nhóm con chuẩn tắc duy nhất khác 1 là chính $A_5$, và nó bắc cầu. Nhưng $H$ nằm trong một nhóm con nhị diện cấp 10, nên $H$ không tối đại và có các khối gồm hai điểm. Bạn có thể thấy tác động này trên mười hai đỉnh của một khối hai mươi mặt đều, và các khối là sáu cặp đỉnh đối diện.
 :::
 
 Các nhóm bắc cầu nhỏ nhất là các nhóm chính quy.

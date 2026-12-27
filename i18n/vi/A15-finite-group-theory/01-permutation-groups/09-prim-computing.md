@@ -48,7 +48,7 @@ Với hai số nguyên tố khác nhau lớn hơn $n/2$, hai biến cố loại 
 Cột $\log 2/\log n$ là giá trị mà định lý số nguyên tố dự đoán khi $n$ lớn. Ngay cả với 10000 điểm, cứ 13 phần tử thì có một phần tử dùng được.
 
 ::: figure fig:prim-giant {fig=a15-prim-giant width=0.9}
-Tỉ lệ $\beta(n)$ của các phần tử của $S_n$ hoặc $A_n$ có một chu trình độ dài nguyên tố $p$ với $n/2 < p \le n - 3$, cho $8 \le n \le 200$. Các điểm nhảy khi một số nguyên tố đi vào hoặc ra khỏi khoảng. Đường cong đứt nét là $\log 2/\log n$. Tỉ lệ luôn lớn hơn 0.09 trong cả hình.
+Tỉ lệ $\beta(n)$ của các phần tử của $S_n$ hoặc $A_n$ có một chu trình độ dài nguyên tố $p$ với $n/2 < p \le n - 3$, cho $8 \le n \le 200$. Các điểm nhảy khi một số nguyên tố đi vào hoặc ra khỏi khoảng. Đường cong nét đứt là $\log 2/\log n$. Tỉ lệ luôn lớn hơn 0.09 trong cả hình.
 :::
 
 ## Phép kiểm tra
