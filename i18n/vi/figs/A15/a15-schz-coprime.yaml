@@ -1,0 +1,3 @@
+# The figure a15-schz-coprime has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-schz-coprime: 'Hai hình lập phương có các đỉnh là các vectơ từ 000 đến 111. Bên trái: bảy mũi tên tạo thành một chu trình qua các đỉnh 100, 010, 001, 110, 011, 111 và 101, và 000 là một chấm riêng. Bên phải: các đỉnh 000, 110, 101 và 011 được tô đặc. Có khung vuông quanh 000 và quanh 111. Ba mũi tên tạo thành một chu trình từ 110 đến 011 đến 101, và ba mũi tên khác tạo thành một chu trình từ 100 đến 010 đến 001.'
