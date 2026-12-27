@@ -25,10 +25,10 @@ C = np.linspace(-1, 1, 81)
 OUTER = np.column_stack([1.5 - 2 * C ** 2, 1.5 * C])
 INNER = np.column_stack([0.5 - C ** 2, 1.5 * C])
 
-ALT = ("The ring between the circles of radius 1 and 2 around 0 is lightly shaded. An arc of a parabola with the vertex "
-       "(1.5, 0) opens to the left and ends at the points (-0.5, 1.5) and (-0.5, -1.5). It stays in the ring. A darker "
-       "region between this arc and a second curve through (0.5, 0) enters the inner disc. An arrow on the horizontal "
-       "axis goes from the dot at 1.5 to the dot at 0.5.")
+ALT = ("The ring between the circles of radius 1 and 2 around 0 is lightly shaded. An arc of a parabola with the "
+       "vertex (1.5, 0) opens to the left and ends at the points (-0.5, 1.5) and (-0.5, -1.5). It stays in the ring. "
+       "A darker region between this arc and a second curve through (0.5, 0) enters the inner disc. An arrow on the "
+       "horizontal axis goes from the dot at 1.5 to the dot at 0.5.")
 
 
 @figure("n15-plsh-tube", size=(2.8, 2.8), alt=ALT)
@@ -48,5 +48,5 @@ def tube(c):
     c.point((1.5, 0), r=2.0)
     c.point((0.5, 0), r=2.0)
     c.label((1.5, 0), r"\frac32", pos="below right", size="footnotesize")
-    c.label((0.5, 0), r"\frac12", pos="below", size="footnotesize")
+    c.label((0.5, 0), r"\frac12", pos="below left", size="footnotesize")
     c.label((-1.45, 0.45), r"\omega", pos="center")

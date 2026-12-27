@@ -26,9 +26,10 @@ assert all(in_shell(x, 0.5) for x in XS) and np.all(in_shell(0.55, y)) and np.al
 assert np.isclose(np.hypot(0.5, 0), 0.5) and np.hypot(0.75, 0.62) < 1
 
 ALT = ("Two charts with the axes |z| and |w|. Left: an L-shaped region is filled, the part left of 0.4 and the part "
-       "above 0.6. Four vertical segments go from the horizontal axis up to the height 0.8, where they end in dots. The "
-       "last two cross the empty rectangle. Right: the region outside a quarter circle of radius 0.5 is filled. Three "
-       "segments of height 0.5 stand at 0.6, 0.55 and 0.5. The last one starts at the end of the quarter circle.")
+       "above 0.6. Four vertical segments go from the horizontal axis up to the height 0.8, where they end in dots. "
+       "The last two cross the empty rectangle. Right: the region outside a quarter circle of radius 0.5 is filled. "
+       "Three segments of height 0.5 stand at 0.6, 0.55 and 0.5. The last one starts at the end of the quarter "
+       "circle.")
 
 
 @figure("n15-plsh-discs", size=(WIDE, 2.3), panels=2, share=False, alt=ALT)

@@ -29,8 +29,8 @@ ALT = ("Two charts. Left: with the axes |z| and |w| a region is filled, bounded 
 
 @figure("n15-plsh-ellipsoid", size=(WIDE, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def ellipsoid(a, b):
-    y = np.linspace(0, 1, 81)
-    edge = np.column_stack([np.sqrt(1 - y ** 4), y])
+    q = np.linspace(0, np.pi / 2, 81)
+    edge = np.column_stack([np.cos(q), np.sqrt(np.sin(q))])
     a.view(-0.17, 1.36, -0.2, 1.28)
     a.region([(0, 0), *map(tuple, edge)], k=0.84)
     a.axes(0, 1.12, 0, 1.08, xlabel=r"\lvert z \rvert", ylabel=r"\lvert w \rvert", xticks=(1,), yticks=(1,), zero="0",

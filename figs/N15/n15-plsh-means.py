@@ -38,9 +38,8 @@ ALT = ("Two charts. Left: three curves over the angle from 0 to 2 pi. The curve 
 def means(a, b):
     a.view(-0.9, 8.6, -3.35, 1.0)
     a.axes(0, 6.6, LOW, 0.6, xlabel=r"\theta", ylabel="", xticks=(), yticks=(-1, -2, -3), zero="0", over=0.25)
-    for x, s in ((np.pi, r"\pi"), (2 * np.pi, r"2\pi")):
-        a.tick((x, 0), (0, 1))
-        a.label((x, 0), s, pos="above", size="footnotesize")
+    a.tick((2 * np.pi, 0), (0, 1))
+    a.label((2 * np.pi, 0), r"2\pi", pos="above", size="footnotesize")
     for r, col, w, t in ((0.3, "muted", 1.0, T), (0.5, "accent", 1.3, MID), (0.8, "ink", 1.0, T)):
         a.path(np.column_stack([t, v(r, t)]), color=col, width=w)
     a.label((T[-1], v(0.3, T[-1])), "0.3", pos="right", color="muted", size="footnotesize")

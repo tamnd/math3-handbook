@@ -40,5 +40,5 @@ def separate(a, b):
     a.label((P + S, 0), "p", pos="below right")
     b.label((P, 0), "p", pos="below right")
     b.point((0, 0), r=1.6)
-    b.label((-0.125, 0), "0", pos="above left", size="footnotesize")
+    b.label((-0.08, -0.25), "0", pos="center", size="footnotesize")
     a.caption, b.caption = "a thin bounded set", "a wide bounded set"

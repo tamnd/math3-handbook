@@ -15,10 +15,10 @@ assert np.allclose(1 + u ** 2 >= 1, True) and np.count_nonzero(np.isclose(1 + u 
 SHIFTS = (1.04, 1.08, 1.12)
 assert min(SHIFTS) > 1
 
-ALT = ("Two charts with the axes Re z and Re w near the point (1, 0). An arc of the unit circle goes through this point, "
-       "and the vertical line z = 1 touches it there. Left: the region to the left of the arc is shaded. Right: the "
-       "region to the right of the arc is shaded, and three short vertical segments lie in it, to the right of the "
-       "line.")
+ALT = ("Two charts near the point (1, 0), with Re z to the right and Re w upward. An arc of the unit circle goes "
+       "through this point, and the vertical line z = 1 touches it there. Left: the region to the left of the arc is "
+       "shaded. Right: the region to the right of the arc is shaded, and three short vertical segments lie in it, to "
+       "the right of the line.")
 
 
 @figure("n15-plsh-two-sides", size=(WIDE, 2.2), panels=2, alt=ALT)

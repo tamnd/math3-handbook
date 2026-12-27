@@ -4,7 +4,6 @@ The program checks on a grid that the sublevel sets stay away from the boundary 
 """
 
 import numpy as np
-from contourpy import contour_generator
 
 from mhb.figlib import figure, tint
 
@@ -23,8 +22,37 @@ for c in LEVELS:
     assert D[p <= c].min() >= np.exp(-c) - 1e-9
 gaps = [2 - np.abs(X[(p <= c)]).max() for c in LEVELS]
 assert np.all(np.diff(gaps) < 0)
-GEN = contour_generator(G, G, np.minimum(p, 9.0))
-LINES = [GEN.lines(c) for c in LEVELS]
+P = np.minimum(p, 9.0)
+
+
+def level_lines(c):
+    """The closed level lines of P for the number c, by linear interpolation on the edges of the grid cells."""
+    up = P >= c
+    links = {}
+    mixed = (up[:-1, :-1] != up[1:, :-1]) | (up[:-1, :-1] != up[:-1, 1:]) | (up[:-1, :-1] != up[1:, 1:])
+    for i, j in zip(*np.nonzero(mixed)):
+        corners = [(i, j), (i, j + 1), (i + 1, j + 1), (i + 1, j)]
+        cut = [frozenset((m, n)) for m, n in zip(corners, corners[1:] + corners[:1]) if up[m] != up[n]]
+        assert len(cut) == 2
+        links.setdefault(cut[0], []).append(cut[1])
+        links.setdefault(cut[1], []).append(cut[0])
+    assert all(len(k) == 2 for k in links.values())
+    out, seen = [], set()
+    for first in links:
+        if first in seen:
+            continue
+        chain, edge = [], first
+        while edge is not None:
+            seen.add(edge)
+            m, n = sorted(edge)
+            t = (c - P[m]) / (P[n] - P[m])
+            chain.append((G[m[1]] + t * (G[n[1]] - G[m[1]]), G[m[0]] + t * (G[n[0]] - G[m[0]])))
+            edge = next((k for k in links[edge] if k not in seen), None)
+        out.append(np.array(chain))
+    return out
+
+
+LINES = [level_lines(c) for c in LEVELS]
 assert [len(k) for k in LINES] == [1, 1, 1, 2]
 
 

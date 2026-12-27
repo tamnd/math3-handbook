@@ -14,10 +14,10 @@ assert np.all(r[1:] ** 2 > 0)                        # c = 1: Re w + |z|^2 > 0 o
 HEIGHTS = (-0.36, -0.24, -0.12)
 assert all(np.all(h - r ** 2 < 0) for h in HEIGHTS) and np.all(0 - r[1:] ** 2 < 0)
 
-ALT = ("Two charts with the axes |z| and Re w. Left: the region below a curve that starts at 0 and falls is shaded. A "
-       "horizontal segment from the point 0 to a dot at 0.75 lies above it. Right: the region below a curve that starts "
-       "at 0 and rises is shaded. Four horizontal segments, one above the other, go from the vertical axis to dots at "
-       "0.75. The highest one starts at the point 0, and all dots lie in the shaded region.")
+ALT = ("Two charts with the axes |z| and Re w. Left: the region below a curve that starts at 0 and falls is shaded. "
+       "A horizontal segment from the point 0 to a dot at 0.75 lies above it. Right: the region below a curve that "
+       "starts at 0 and rises is shaded. Four horizontal segments, one above the other, go from the vertical axis to "
+       "dots at 0.75. The highest one starts at the point 0, and all dots lie in the shaded region.")
 
 
 @figure("n15-plsh-levi", size=(WIDE, 2.3), panels=2, alt=ALT)
