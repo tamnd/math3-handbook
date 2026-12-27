@@ -9,8 +9,8 @@ A confidence interval should cover the true value, and it should not cover many 
 Let $\gamma = \gamma(\theta)$ be the number that we want to know, with values in a Borel set $\Gamma \subseteq \mathbb{R}$. For each data $x$ let $C(x) \subseteq \Gamma$ be a set, such that $\{(x, \gamma') : \gamma' \in C(x)\}$ is measurable. It is a confidence set with the level $1 - \alpha$ if $P_\theta(\gamma(\theta) \in C(X)) \ge 1 - \alpha$ for all $\theta$.
 
 ::: definition def:umpt-accurate (Accurate confidence sets)
-A confidence set $C$ with the level $1 - \alpha$ is a **uniformly most accurate confidence set**, if for every other one $C'$ with this level
-$$ P_\theta \big( \gamma' \in C(X) \big) \le P_\theta \big( \gamma' \in C'(X) \big) \qquad \text{for all } \theta \text{ and all } \gamma' \in \Gamma , \ \gamma' \ne \gamma(\theta) . $$ {#eq:umpt-accurate}
+A confidence set $C$ with the level $1 - \alpha$ is a **uniformly most accurate confidence set**, if for every other one $C'$ with this level, for all $\theta$ and for all $\gamma' \in \Gamma$ with $\gamma' \ne \gamma(\theta)$,
+$$ P_\theta \big( \gamma' \in C(X) \big) \le P_\theta \big( \gamma' \in C'(X) \big) . $$ {#eq:umpt-accurate}
 It is *unbiased* if $P_\theta(\gamma' \in C(X)) \le 1 - \alpha$ for these $\theta$ and $\gamma'$. It is *most accurate among the unbiased sets* if it is unbiased and @eq:umpt-accurate holds for every unbiased $C'$.
 :::
 

@@ -22,7 +22,7 @@ For $n$ independent data the overlap is hard to compute. The next quantity is ea
 
 ::: definition def:umpt-hellinger (Hellinger distance and affinity)
 The **affinity** of $P$ and $Q$ and their **Hellinger distance** $H(P, Q) \ge 0$ are given by
-$$ \rho(P, Q) = \int \sqrt{p q} \, d\mu , \qquad H^2(P, Q) = \int \big( \sqrt p - \sqrt q \big)^2 \, d\mu = 2 - 2 \rho(P, Q) . $$ {#eq:umpt-hellinger}
+$$ \begin{aligned} \rho(P, Q) &= \int \sqrt{p q} \, d\mu , \\ H^2(P, Q) &= \int \big( \sqrt p - \sqrt q \big)^2 \, d\mu = 2 - 2 \rho(P, Q) . \end{aligned} $$ {#eq:umpt-hellinger}
 :::
 
 Neither number depends on $\mu$: for another measure the densities change by a common factor. Some authors put a factor $\frac12$ before the integral for $H^2$. Let $D(P \Vert Q) = \int p \ln \frac pq \, d\mu$ be the [[relative-entropy|relative entropy]] (@def:ldev-relative-entropy), with the value $\infty$ if $P$ has mass where $q = 0$.
@@ -38,7 +38,7 @@ $$ \tfrac12 \rho^2 \le 1 - \sqrt{1 - \rho^2} \le 1 - d_{TV}(P, Q) \le \rho . $$ 
 *Part 1* is Tonelli's theorem for $\sqrt{p_1 q_1} \sqrt{p_2 q_2}$.
 
 *Part 2.* From $\min(p, q) \le \sqrt{pq}$ we get the last inequality. The Cauchy-Schwarz inequality gives
-$$ d_{TV}(P, Q)^2 = \frac14 \Big( \int \lvert \sqrt p - \sqrt q \rvert \, \big( \sqrt p + \sqrt q \big) \, d\mu \Big)^2 \le \frac14 (2 - 2 \rho)(2 + 2 \rho) = 1 - \rho^2 . $$
+$$ \begin{aligned} d_{TV}(P, Q)^2 &= \frac14 \Big( \int \lvert \sqrt p - \sqrt q \rvert \, \big( \sqrt p + \sqrt q \big) \, d\mu \Big)^2 \\ &\le \frac14 (2 - 2 \rho)(2 + 2 \rho) = 1 - \rho^2 . \end{aligned} $$
 This is the second inequality. The first one is $\sqrt{1 - u} \le 1 - \frac u2$ with $u = \rho^2$.
 
 *Part 3.* If $D(P \Vert Q) = \infty$, there is nothing to prove. Otherwise $q > 0$ holds $P$-almost surely and $\ln \frac pq$ is integrable under $P$, and $\rho = E_P \exp \big( -\frac12 \ln \frac pq \big) \ge \exp \big( -\frac12 D(P \Vert Q) \big)$ by Jensen's inequality (@prop:lsp-jensen).

@@ -12,7 +12,7 @@ Let $\mu$ be a measure on the sample space $\mathcal{X}$. By the **generalized N
 Let $f_0, f_1, \ldots, f_m$ be real functions that are integrable for $\mu$, let $c_1, \ldots, c_m$ be real numbers, and let $\mathcal{C}$ be the set of all tests $\phi$ with
 $$ \int \phi f_i \, d\mu = c_i , \qquad i = 1, \ldots, m . $$ {#eq:umpt-constraints}
 Suppose that a test $\phi^* \in \mathcal{C}$ and real numbers $k_1, \ldots, k_m$ satisfy, for almost every $x$,
-$$ \phi^*(x) = 1 \ \text{ if } f_0(x) > \sum_{i = 1}^m k_i f_i(x) , \qquad \phi^*(x) = 0 \ \text{ if } f_0(x) < \sum_{i = 1}^m k_i f_i(x) . $$ {#eq:umpt-form}
+$$ \begin{aligned} \phi^*(x) &= 1 \ \text{ if } f_0(x) > \sum_{i = 1}^m k_i f_i(x) , \\ \phi^*(x) &= 0 \ \text{ if } f_0(x) < \sum_{i = 1}^m k_i f_i(x) . \end{aligned} $$ {#eq:umpt-form}
 
 1. Then $\int \phi^* f_0 \, d\mu \ge \int \phi f_0 \, d\mu$ for every $\phi \in \mathcal{C}$.
 2. If $k_i \ge 0$ for all $i$, then the same inequality holds for every test $\phi$ with $\int \phi f_i \, d\mu \le c_i$ for all $i$.

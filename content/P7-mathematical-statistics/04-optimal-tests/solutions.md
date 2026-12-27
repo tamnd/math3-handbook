@@ -94,7 +94,7 @@ For one toss let $\phi_0$ and $\phi_1$ be the chances of a rejection for tails a
 
 ::: solution exr:umpt-exponential-cuts
 This is the model @eq:umpt-one-parameter with $T = X$ and $\theta = -\lambda$. The test accepts between the cuts $a < b$. For $\lambda = 1$ we have $E X = 1$, so the conditions @eq:umpt-two-sided say
-$$ \int_a^b e^{-x} \, dx = e^{-a} - e^{-b} = 1 - \alpha , \qquad \int_a^b x \, e^{-x} \, dx = (a + 1) e^{-a} - (b + 1) e^{-b} = 1 - \alpha . $$
+$$ \begin{aligned} \int_a^b e^{-x} \, dx &= e^{-a} - e^{-b} = 1 - \alpha , \\ \int_a^b x \, e^{-x} \, dx &= (a + 1) e^{-a} - (b + 1) e^{-b} = 1 - \alpha . \end{aligned} $$
 The difference of the two equations is $a e^{-a} = b e^{-b}$. For $\alpha = 0.05$ a bisection gives $a = 0.0424$ and $b = 4.765$. The left tail is $1 - e^{-a} = 0.0415$ and the right tail is $e^{-b} = 0.0085$. So the unbiased test spends most of its size on small values. (In the package, $2X$ has the law $\chi^2_2$ for $\lambda = 1$, and `VarianceCuts(2, 0.05)` returns $2a$ and $2b$.)
 :::
 
@@ -192,7 +192,7 @@ Along these $n$ the upper limit of $- \frac1n \ln \beta_n(\alpha_n)$ is at most 
 *Part 2.* For $h \in \mathbb{R}$ the averages for $x + h \mathbf{1}$ and $x$ differ only near the two ends:
 $$ \phi_N(x + h \mathbf{1}) - \phi_N(x) = \frac{1}{2N} \Big( \int_N^{N + h} \phi(x + s \mathbf{1}) \, ds - \int_{-N}^{-N + h} \phi(x + s \mathbf{1}) \, ds \Big) , $$
 so the difference is at most $\frac{\lvert h \rvert}{N}$ in absolute value. For $f \in L^1$ a shift of the variable gives, along the subsequence,
-$$ \int \phi'(x + h \mathbf{1}) f(x) \, dx = \int \phi'(x) f(x - h \mathbf{1}) \, dx = \lim \int \phi_N(x + h \mathbf{1}) f(x) \, dx = \lim \int \phi_N(x) f(x) \, dx = \int \phi' f \, dx . $$
+$$ \begin{aligned} \int \phi'(x + h \mathbf{1}) f(x) \, dx &= \int \phi'(x) f(x - h \mathbf{1}) \, dx = \lim \int \phi_N(x + h \mathbf{1}) f(x) \, dx \\ &= \lim \int \phi_N(x) f(x) \, dx = \int \phi' f \, dx . \end{aligned} $$
 So for each $h$ we have $\phi'(x + h \mathbf{1}) = \phi'(x)$ for almost every $x$. The null set may depend on $h$.
 
 Use the coordinates $u = x_1$ and $v = (x_2 - x_1, \ldots, x_n - x_1)$. This linear map has the determinant $1$, and the shift changes $u$ to $u + h$ and keeps $v$. Write $\phi'(x) = g(u, v)$. By Tonelli's theorem
