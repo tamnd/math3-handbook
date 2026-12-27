@@ -33,10 +33,10 @@ Near $\partial\Omega$ we have $\alpha = \min(\rho, 0)^2 \beta$. The function $t 
 
 Here $n \ge 2$ is used twice. For $n = 1$ there are no tangential equations, and the solution $u$ need not have compact support.
 
-The complement must be connected. On the boundary of the shell $\{ 1 < \lvert z \rvert < 2 \}$ let $f = 0$ on the inner sphere and $f = 1$ on the outer one. This is a CR function. Suppose that $F$ exists. By @thm:hart-extension it extends holomorphically to the whole ball of radius 2. By the maximum principle $F - 1 = 0$, so $F$ is not 0 on the inner sphere.
+The complement must be connected. On the boundary of the shell $\{ 1 < \lvert z \rvert < 2 \}$ let $f = 0$ on the inner sphere and $f = 1$ on the outer one. This is a CR function. Suppose that $F$ exists. Write $z = (z', z_n)$, and fix $z'$ with $1 < \lvert z' \rvert < 2$. The disc of all $z_n$ with $\lvert z' \rvert^2 + \lvert z_n \rvert^2 < 4$ lies in the shell, and its boundary circle in the outer sphere. So $F = 1$ on this disc by the maximum principle. These discs fill a nonempty open set, and the shell is connected. So $F = 1$ on the whole shell by @thm:hsev-identity, and $F$ is not 0 on the inner sphere.
 
 ::: example ex:berg-boundary-sphere (A boundary value found by hand)
-On the unit sphere in $\mathbb{C}^2$ let $f = \lvert z \rvert^2 w + \lvert w \rvert^2 w$. This is $w$ on the sphere, so $F(z, w) = w$. The function $f = \lvert z \rvert^2$ is not a CR function: with $L$ from @eq:berg-sphere-field we get $L f = z w$.
+Let $c \in \mathbb{C}$ and $f = \bar z (z^2 + c \, w) + \lvert w \rvert^2 z$ on the unit sphere in $\mathbb{C}^2$. For which $c$ does $f$ have a holomorphic extension $F$ to the ball? On the sphere $f = z (\lvert z \rvert^2 + \lvert w \rvert^2) + c \, \bar z w = z + c \, \bar z w$. With $L$ from @eq:berg-sphere-field we get $L f = c \, w^2$. So $f$ is a CR function only for $c = 0$, and then $F(z, w) = z$.
 :::
 
 ::: check chk:berg-bochner

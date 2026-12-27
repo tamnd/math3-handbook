@@ -43,5 +43,5 @@ def circles(a, b):
     b.path([(-0.95, 0), (0.95, 0)], color="accent", width=2.0)
     b.label((-0.95, 0), r"-\tau", pos="below", size="footnotesize", gap=4)
     b.label((0.95, 0), r"\tau", pos="below", size="footnotesize", gap=4)
-    b.label((0, 1), "S", pos="above left", size="footnotesize", gap=3)
+    b.label((-0.55, 1), "s = S", pos="above", size="footnotesize", gap=3)
     a.caption, b.caption = r"the plane of $z$", r"the plane of $\omega = t + is$"

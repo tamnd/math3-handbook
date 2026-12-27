@@ -46,7 +46,7 @@ title: Solutions
 :::
 
 ::: answer chk:berg-lewy-extension
-1. To the inside, where $\rho = \lvert z \rvert^2 + \lvert w \rvert^2 - 1 < 0$. Near $(1, 0)$ the function $\sum_k e^{-\sqrt k} z^k$ of @ex:berg-sphere does not extend to the outside. Suppose that it does, and take $w = 0$. Then the extension and the series have the same values on an arc of the circle $\lvert z \rvert = 1$. By Morera's theorem the series extends holomorphically across $z = 1$. A power series with coefficients $\ge 0$ and radius of convergence 1 does not do this.
+1. To the inside, where $\rho = \lvert z \rvert^2 + \lvert w \rvert^2 - 1 < 0$. Near $(1, 0)$ the function $\sum_k e^{-\sqrt k} z^k$ of @ex:berg-sphere does not extend to the outside. Suppose that it does, and take $w = 0$. Then the extension and the series have the same values on an arc of the circle $\lvert z \rvert = 1$. By Morera's theorem the series extends holomorphically across $z = 1$. Then its Taylor series at $\frac12$ converges at some $x > 1$. All terms of this series are $\ge 0$ at $x$, so we may reorder them, and the first power series also converges at $x$. But its radius of convergence is 1.
 2. For these $w$ the form $\alpha(\cdot, w)$ is 0, so $u_0(\cdot, w) = 0$. The identity theorem carries this to all $w \in V$ with $\lvert z \rvert > r$.
 :::
 

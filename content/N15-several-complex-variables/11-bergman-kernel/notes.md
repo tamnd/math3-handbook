@@ -8,7 +8,7 @@ Stefan Bergman began his dissertation in Berlin in 1920, under Richard von Mises
 
 For the second half of the chapter we follow a report of Range [@range2010]. The tangential equations are already in a paper of Wirtinger from 1926. Severi proved an extension theorem for real analytic functions in 1931. Hellmuth Kneser found the extension to one side in 1936, for continuous functions near a strongly pseudoconvex point in $\mathbb{C}^2$. Lewy proved this theorem again twenty years later [@lewy1956], and he did not know the paper of Kneser. A year after that he published the equation without solutions [@lewy1957].
 
-The theorem of Section 11.7 often has the name of Bochner, because of his paper on Hartogs' theorem [@bochner1943]. According to Range this name is an error. Fichera proved the theorem without real analytic data in 1957. Kohn and Rossi studied forms on the boundary and extended smooth CR functions to complex manifolds [@kohnrossi1965].
+The theorem of Section 11.7 often has the name of Bochner, because of his paper on Hartogs' theorem [@bochner1943]. According to Range this name is an error. Fichera proved the theorem without real analytic data in 1957. Kohn and Rossi studied forms on the boundary of a domain in a complex manifold. They extended smooth CR functions from the boundary to the domain, under a condition on the Levi form [@kohnrossi1965].
 
 Fefferman's theorem on the boundary behavior of the kernel is from 1974 [@fefferman1974]. The later proof of Bell and Ligocka for the maps uses only the regularity of the Bergman projection [@bellligocka1980].
 
@@ -16,11 +16,11 @@ Fefferman's theorem on the boundary behavior of the kernel is from 1974 [@feffer
 
 Chapter 12 uses the kernel with a weight, @prop:berg-weight. An extension theorem with a bound gives estimates of $K_\varphi(z, z)$ from below, and such estimates describe the poles of a plurisubharmonic function.
 
-If a bounded domain has a compact quotient by a group of automorphisms, how much symmetry must it have? For a bounded domain given by polynomial inequalities, a preprint of September 24, 2026 claims that it is biholomorphic to a bounded symmetric domain [@openai2026semialgebraic]. A preprint of September 25, 2026 is about a contractible domain of dimension three with a complete Kähler metric. All its real sectional curvatures lie between two negative constants. The preprint claims that this domain is not biholomorphic to a bounded domain [@openai2026pinched]. The two preprints are not refereed.
+If a bounded domain has a compact quotient by a discrete group of automorphisms, how much symmetry must it have? For such a domain, if it is given by polynomial inequalities, a preprint of September 24, 2026 claims that it is biholomorphic to a bounded symmetric domain [@openai2026semialgebraic]. A preprint of September 25, 2026 is about a contractible domain of dimension three with a complete Kähler metric. All its real sectional curvatures lie between two negative constants. The preprint claims that this domain is not biholomorphic to a bounded domain [@openai2026pinched]. The two preprints are not refereed.
 
 ## Link: partial differential equations
 
-N9 proves the theorem of Cauchy and Kovalevskaya: with real analytic data a linear equation has local solutions. @thm:berg-lewy shows that "real analytic" cannot be replaced by "smooth". For operators with constant coefficients there is no such obstacle.
+N9 proves the theorem of Cauchy and Kovalevskaya, @thm:pcl-kovalevskaya: with real analytic data a linear equation has local solutions. @thm:berg-lewy shows that "real analytic" cannot be replaced by "smooth". For operators with constant coefficients there is no such obstacle [@malgrange1956].
 
 ## Link: Riemannian geometry
 

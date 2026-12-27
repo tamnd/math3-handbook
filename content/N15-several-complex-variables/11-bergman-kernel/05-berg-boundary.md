@@ -39,7 +39,7 @@ $$ \frac{K_{\Omega \cap U}(z, z)}{K_\Omega(z, z)} \to 1 \qquad \text{for } z \to
 ::: proof
 The quotient is at least 1 by part 5 of @thm:berg-kernel. We need an upper bound.
 
-*A peak function.* By @lem:plsh-strong there is a defining function $\rho$ near $p$ whose Levi form at $p$ is positive definite on $\mathbb{C}^n$. Let $P$ be the holomorphic polynomial of degree at most 2 in Taylor's formula at $p$, with $\rho(z) = \operatorname{Re} P(z) + L_\rho(p; z - p) + o(\lvert z - p \rvert^2)$, as in @eq:plsh-second-order. So there are $c, r > 0$ such that the closed ball with center $p$ and radius $r$ lies in $U$ and in the domain of $\rho$, and there
+*A peak function.* By @lem:plsh-strong, whose proof is local, there is a defining function $\rho$ near $p$ whose Levi form at $p$ is positive definite on $\mathbb{C}^n$. Let $P$ be the holomorphic polynomial of degree at most 2 in Taylor's formula at $p$, with $\rho(z) = \operatorname{Re} P(z) + L_\rho(p; z - p) + o(\lvert z - p \rvert^2)$, as in @eq:plsh-second-order. So there are $c, r > 0$ such that the closed ball with center $p$ and radius $r$ lies in $U$ and in the domain of $\rho$, and there
 $$ \operatorname{Re} P(z) \le \rho(z) - c \lvert z - p \rvert^2 . $$
 The function $h = e^P$ has $h(p) = 1$. For $z \in \Omega$ with $\lvert z - p \rvert \le r$ we have $\lvert h(z) \rvert < 1$. If also $\lvert z - p \rvert \ge \frac r2$, then $\lvert h(z) \rvert \le \eta = e^{-c r^2 / 4} < 1$.
 

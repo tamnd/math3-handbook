@@ -98,7 +98,7 @@ $$ P_\Omega f(z) = \int_\Omega K_\Omega(z, w) \, f(w) \, d\lambda(w) . $$ {#eq:b
 Let $\Omega = \Delta$. In polar coordinates $\int_\Delta \bar z^k \cdot \bar z \, d\lambda = 0$ for all $k \ge 0$, so $\bar z$ is orthogonal to $A^2(\Delta)$ and $P_\Delta \bar z = 0$. The function $\lvert z \rvert^2$ is orthogonal to $z^k$ for $k \ge 1$. Its projection is the constant $\frac1\pi \int_\Delta \lvert z \rvert^2 \, d\lambda = \frac12$.
 :::
 
-If $f$ is also of class $C^1$, then $u = f - P_\Omega f$ satisfies $\bar\partial u = \bar\partial f$, and $u$ is orthogonal to all holomorphic functions in $L^2(\Omega)$. So $u$ is the minimal solution of this equation in the sense of @def:dbar-minimal. The projection and the $\bar\partial$-equation contain the same information.
+If $f$ is also of class $C^1$, then $u = f - P_\Omega f$ satisfies $\bar\partial u = \bar\partial f$, and $u$ is orthogonal to all holomorphic functions in $L^2(\Omega)$. So $u$ is the minimal solution of this equation in the sense of @def:dbar-minimal. If we know the minimal solution, we also know $P_\Omega f = f - u$.
 
 ## Weights
 

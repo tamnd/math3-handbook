@@ -14,7 +14,7 @@ Let $f \in A^2(\Omega)$ with the Laurent series $f = \sum_\nu c_\nu z^\nu$ of @t
 $$ \int_\Omega h \, d\lambda = \int_{\lvert \Omega \rvert^*} \Bigl( \int_{[0, 2\pi]^n} h(\rho_1 e^{i\theta_1}, \ldots, \rho_n e^{i\theta_n}) \, d\theta \Bigr) \rho_1 \cdots \rho_n \, d\rho $$ {#eq:berg-polar}
 for $h \ge 0$ and for integrable $h$. For fixed $\rho \in \lvert \Omega \rvert^*$ the Laurent series converges uniformly on the torus $T_\rho$. So we may integrate term by term:
 $$ \int \lvert f \rvert^2 \, d\theta = (2\pi)^n \sum_\nu \lvert c_\nu \rvert^2 \rho^{2\nu} , \qquad \int \overline{z^\nu} f \, d\theta = (2\pi)^n c_\nu \, \rho^{2\nu} . $$
-With @eq:berg-polar the first formula gives $\lVert f \rVert^2 = \sum_\nu \lvert c_\nu \rvert^2 \lVert z^\nu \rVert^2$. So $c_\nu \ne 0$ only for $\nu \in \Lambda$. The second one gives $(z^\nu, f) = c_\nu \lVert z^\nu \rVert^2$ for $\nu \in \Lambda$. For $f = z^\mu$ this is the orthogonality. The two formulas together are part 3 of @thm:hilb-parseval, so the system is complete.
+With @eq:berg-polar the first formula gives $\lVert f \rVert^2 = \sum_\nu \lvert c_\nu \rvert^2 \lVert z^\nu \rVert^2$. So $c_\nu \ne 0$ only for $\nu \in \Lambda$. If $\Omega$ has a point with $z_j = 0$, no negative $\nu_j$ occurs, by part 2 of @thm:hart-laurent. The second one gives $(z^\nu, f) = c_\nu \lVert z^\nu \rVert^2$ for $\nu \in \Lambda$. For $f = z^\mu$ this is the orthogonality. The two formulas together are part 3 of @thm:hilb-parseval, so the system is complete.
 :::
 
 ## The ball and the polydisc
@@ -40,7 +40,7 @@ $$ K_{B_2} = \frac{2}{\pi^2 (3/4)^3} = 0.4803 , \qquad K_{\Delta^2} = \frac{1}{\
 @fig:berg-levels shows the values of $K_\Omega(z, z)$ on the two domains. On the ball a level set is a sphere, and the kernel goes to infinity at the whole boundary. On the bidisc the level sets have the equation $(1 - \lvert z \rvert^2)(1 - \lvert w \rvert^2) = c$, and they come close to the corner.
 
 ::: figure fig:berg-levels {fig=n15-berg-levels width=0.95 panels=2}
-Level sets of $K_\Omega((z, w), (z, w))$ in the plane of $\lvert z \rvert$ and $\lvert w \rvert$, for the values $2^k / \pi^2$. Left: the ball. Right: the bidisc.
+Level sets of $K_\Omega((z, w), (z, w))$ in the plane of $\lvert z \rvert$ and $\lvert w \rvert$, for the values $2^k / \pi^2$ with $k = 2, \ldots, 7$. Left: the ball. Right: the bidisc.
 :::
 
 ## An ellipsoid

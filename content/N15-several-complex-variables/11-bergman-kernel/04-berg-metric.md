@@ -4,7 +4,7 @@ title: The Bergman metric
 
 By @thm:berg-transform a biholomorphic map $F \colon \Omega \to \Omega'$ changes the function $k_\Omega(z) = K_\Omega(z, z)$ only by a factor:
 $$ \log k_\Omega = \log k_{\Omega'} \circ F + \log \lvert \det F' \rvert^2 . $$ {#eq:berg-log}
-The last term is locally the real part of a holomorphic function. So all its derivatives $\partial^2 / \partial z_j \partial \bar z_k$ are 0, and the mixed second derivatives of $\log k_\Omega$ depend only on the domain.
+The last term is locally the real part of a holomorphic function. So all its derivatives $\partial^2 / \partial z_j \partial \bar z_k$ are 0, and the mixed second derivatives of $\log k_\Omega$ change under $F$ by the chain rule alone, like a metric.
 
 ::: definition def:berg-metric (Bergman metric) {lean="none: not in Mathlib"}
 Let $\Omega \subset \mathbb{C}^n$ be a nonempty bounded open set. The **Bergman metric** of $\Omega$ is given by the matrix and the length
@@ -46,7 +46,7 @@ On $B_n$ we have $\log k = \text{const} - (n+1) \log(1 - \lvert z \rvert^2)$, an
 $$ \lvert v \rvert_z^2 = (n+1) \Bigl( \frac{\lvert v \rvert^2}{1 - \lvert z \rvert^2} + \frac{\lvert \langle v, z \rangle \rvert^2}{(1 - \lvert z \rvert^2)^2} \Bigr) . $$ {#eq:berg-metric-ball}
 The ball with this metric, up to a constant factor, is called complex hyperbolic space. On $\Delta^n$ we get $\lvert v \rvert_z^2 = \sum_j \frac{2 \lvert v_j \rvert^2}{(1 - \lvert z_j \rvert^2)^2}$.
 
-The numbers $G_\Omega$ follow from the values at $0$. By part 3 and @prop:hsev-automorphisms they are the same at all points:
+In @eq:berg-metric-ball one eigenvalue of the matrix is $(n+1) (1 - \lvert z \rvert^2)^{-2}$, for $v$ in the direction of $z$, and the other $n - 1$ are $(n+1) (1 - \lvert z \rvert^2)^{-1}$. So the determinant is $(n+1)^n (1 - \lvert z \rvert^2)^{-n-1}$. This has the same power of $1 - \lvert z \rvert^2$ as $k$, and $G_{B_n}$ is a constant. In the same way $G_{\Delta^n}$ is a constant:
 $$ G_{B_n} = \frac{(n+1)^n \, \pi^n}{n!} , \qquad G_{\Delta^n} = 2^n \pi^n . $$ {#eq:berg-invariant}
 For $n = 2$ they are $\frac92 \pi^2 = 44.4$ and $4 \pi^2 = 39.5$.
 :::
@@ -66,7 +66,7 @@ $$ c \, \lvert v \rvert \le \lvert v \rvert_z \le C \, \lvert v \rvert \qquad \t
 Let the closed Euclidean ball $Q$ of radius $r$ around $a$ lie in $\Omega$. A curve from $a$ to $z$ stays in $Q$ or has a part of Euclidean length $r$ in $Q$. So $d_\Omega(a, z) \ge c \min(\lvert z - a \rvert, r)$, and $d_\Omega(a, z) \le C \lvert z - a \rvert$ for $z \in Q$. Hence $d_\Omega$ is a distance, and it has the same convergent sequences in $\Omega$ as the Euclidean distance. We call the metric complete if each Cauchy sequence for $d_\Omega$ converges to a point of $\Omega$.
 
 ::: lemma lem:berg-line (The map to unit vectors) {lean="none: not in Mathlib"}
-Let $\Omega$ be a bounded domain and $e_z = K_z / \lVert K_z \rVert$. For $z, w \in \Omega$ there is a number $c$ with $\lvert c \rvert = 1$ and $\lVert e_z - c \, e_w \rVert \le 2 d_\Omega(z, w)$.
+Let $\Omega$ be a bounded domain and $e_z = K_z / \lVert K_z \rVert$. For $z, w \in \Omega$ there is a number $c$ with $\lvert c \rvert = 1$ and $\lVert e_z - c \, e_w \rVert \le d_\Omega(z, w)$.
 :::
 
 ::: proof
@@ -74,7 +74,7 @@ Let $\gamma$ be a $C^1$ curve in $\Omega$ from $z$ to $w$, and $y(t) = K_{\gamma
 $$ (y(t), f) = f(\gamma(t)) , \qquad (D_{\gamma'(t)}, f) = \sum_j \gamma_j'(t) \frac{\partial f}{\partial z_j}(\gamma(t)) = \frac{d}{dt} f(\gamma(t)) . $$
 By @prop:hsev-estimates and @eq:berg-compact the first and second derivatives of all these $f$ have a common bound near the curve. So $\frac{d}{dt} f(\gamma(t))$ is continuous in $t$, uniformly in $f$. Hence $y$ is a $C^1$ curve in $A^2(\Omega)$ with $y'(t) = D_{\gamma'(t)}$.
 
-Let $e(t) = y(t) / \lVert y(t) \rVert$. The derivative of $\lVert e \rVert^2 = 1$ gives $(e, e') = i \kappa(t)$ with a real continuous function $\kappa$. Put $x(t) = \exp\bigl( -i \int_0^t \kappa \bigr) e(t)$. Then $x'$ is, up to a factor of modulus 1, the vector $e' - i \kappa e$. This is the part of $e'$ orthogonal to $e$, so it is $D_{\gamma'}^\perp / \lVert y \rVert$. By @eq:berg-perp $\lVert x'(t) \rVert = \lvert \gamma'(t) \rvert_{\gamma(t)}$. So $\lVert x(1) - x(0) \rVert$ is at most the length of $\gamma$. For a piecewise $C^1$ curve add the parts. If $d_\Omega(z, w) > 0$, choose $\gamma$ of length at most $2 d_\Omega(z, w)$.
+Let $e(t) = y(t) / \lVert y(t) \rVert$. The derivative of $\lVert e \rVert^2 = 1$ gives $(e, e') = i \kappa(t)$ with a real continuous function $\kappa$. Put $x(t) = \exp\bigl( -i \int_0^t \kappa \bigr) e(t)$. Then $x'$ is, up to a factor of modulus 1, the vector $e' - i \kappa e$. This is the part of $e'$ orthogonal to $e$, so it is $D_{\gamma'}^\perp / \lVert y \rVert$. By @eq:berg-perp $\lVert x'(t) \rVert = \lvert \gamma'(t) \rvert_{\gamma(t)}$. So $\lVert x(1) - x(0) \rVert$ is at most the length of $\gamma$. For a piecewise $C^1$ curve join the parts of $x$, each with a constant factor of modulus 1. Here $x(0) = e_z$, and $x(1)$ is $e_w$ times a number of modulus 1. So the distance of $e_z$ from the compact set $\{ c \, e_w : \lvert c \rvert = 1 \}$ is at most the length of each curve, hence at most $d_\Omega(z, w)$. Some $c$ attains it.
 :::
 
 ::: proposition prop:berg-complete (A criterion for completeness) {lean="none: not in Mathlib"}
@@ -84,16 +84,16 @@ Then the Bergman metric of $\Omega$ is complete. The condition holds if $K_\Omeg
 :::
 
 ::: proof
-Let $(z_\nu)$ be a Cauchy sequence for $d_\Omega$ that does not converge in $\Omega$. A Cauchy sequence with a convergent subsequence converges, so no subsequence converges in $\Omega$. Since $\overline\Omega$ is compact, $z_\nu \to \partial\Omega$. We pass to a subsequence with $d_\Omega(z_\nu, z_{\nu+1}) \le 2^{-\nu}$. By @lem:berg-line we can choose one after the other numbers $c_\nu$ of modulus 1 such that $x_\nu = c_\nu e_{z_\nu}$ satisfies $\lVert x_\nu - x_{\nu+1} \rVert \le 2^{1-\nu}$. So $(x_\nu)$ converges in $A^2(\Omega)$ to a unit vector $e$. For each $f \in A^2(\Omega)$
+Let $(z_\nu)$ be a Cauchy sequence for $d_\Omega$ that does not converge in $\Omega$. A Cauchy sequence with a convergent subsequence converges, so no subsequence converges in $\Omega$. Since $\overline\Omega$ is compact, $z_\nu \to \partial\Omega$. We pass to a subsequence with $d_\Omega(z_\nu, z_{\nu+1}) \le 2^{-\nu}$. By @lem:berg-line we can choose one after the other numbers $c_\nu$ of modulus 1 such that $x_\nu = c_\nu e_{z_\nu}$ satisfies $\lVert x_\nu - x_{\nu+1} \rVert \le 2^{-\nu}$. So $(x_\nu)$ converges in $A^2(\Omega)$ to a unit vector $e$. For each $f \in A^2(\Omega)$
 $$ \frac{\lvert f(z_\nu) \rvert^2}{K_\Omega(z_\nu, z_\nu)} = \lvert (e_{z_\nu}, f) \rvert^2 = \lvert (x_\nu, f) \rvert^2 \to \lvert (e, f) \rvert^2 . $$
 By hypothesis the limit is 0 for each $f$. But for $f = e$ it is 1.
 
 For the last sentence let $f \in A^2(\Omega)$ and $\varepsilon > 0$. Choose a bounded $h \in A^2(\Omega)$ with $\lVert f - h \rVert \le \varepsilon$. Then $\lvert f(z) \rvert \le \varepsilon \sqrt{K_\Omega(z, z)} + \sup \lvert h \rvert$. Divide by $\sqrt{K_\Omega(z, z)}$, and let $z \to \partial\Omega$.
 :::
 
-On the ball, the polydisc, the ellipsoid $E$ and the annulus $A$ of Section 11.3 the kernel tends to infinity at the boundary. The finite sums of the monomials in $A^2(\Omega)$ are bounded and dense. So the metrics of these four domains are complete.
+On the ball, the polydisc, the ellipsoid $E$ and the annulus $A$ of Section 11.3 the kernel tends to infinity at the boundary. For $A$ this is seen in @eq:berg-annulus. With $t = \lvert z \rvert^2$ all terms are positive, and one of the two series diverges at $t = 1$ and the other at $t = r^2$. The finite sums of the monomials in $A^2(\Omega)$ are bounded and dense. So the metrics of these four domains are complete.
 
-The disc without its center has the kernel of $\Delta$, so it also has the metric of $\Delta$. The points $\frac1\nu$ are a Cauchy sequence without a limit in this domain, and the metric is not complete. Here $K(z, z) \to \frac1\pi$ at the boundary point $0$.
+The disc without its center has the kernel of $\Delta$, so it also has the metric of $\Delta$. The points $\frac1\nu$ with $\nu \ge 2$ are a Cauchy sequence without a limit in this domain, and the metric is not complete. Here $K(z, z) \to \frac1\pi$ at the boundary point $0$.
 
 ::: check chk:berg-metric
 1. Compute the distance from $0$ to $\frac12$ in the Bergman metric of $\Delta$. You may use that the segment is the shortest curve.
