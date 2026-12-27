@@ -39,12 +39,12 @@ func TestRandomGraph(t *testing.T) {
 }
 
 func TestTriangleFree(t *testing.T) {
-	for k, w := range []int64{1, 2, 7, 41} {
+	for k, w := range []int64{1, 2, 7, 41, 388, 5789} {
 		if got := TriangleFree(k + 1); got.Cmp(big.NewInt(w)) != 0 {
 			t.Errorf("triangle-free graphs on %d points = %v, want %d", k+1, got, w)
 		}
 	}
-	check(t, "triangle-free graph", TriangleFree, []int64{1, 3, 14, 98})
+	check(t, "triangle-free graph", TriangleFree, []int64{1, 3, 14, 98, 1004, 14967})
 }
 
 func TestVectorSpaces(t *testing.T) {
