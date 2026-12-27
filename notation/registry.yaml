@@ -2430,6 +2430,8 @@ symbols:
         scope: C4
       - scope: F5/10-arithmetical-hierarchy
         meaning: the relations that are both Sigma_n and Pi_n
+      - scope: F13/08-fragments
+        meaning: 'the formulas that are \Sigma_1 and also \Pi_1 in the theory I\Sigma_1, as \Delta_1'
       - scope: C4/08-newton-quasi-newton
         meaning: the radius Delta_k of the trust region at step k
       - scope: G7/03-morphisms-rational-maps

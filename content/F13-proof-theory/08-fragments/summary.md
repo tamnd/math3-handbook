@@ -16,7 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\Sigma_n$, $\Pi_n$, $\Delta_n$ | classes of formulas by unbounded quantifiers in front | @sec:frag-principles |
+| $\Sigma_n$, $\Pi_n$ | classes of formulas by unbounded quantifiers in front | @sec:frag-principles |
+| $\Delta_1$ | $\Sigma_1$ and also $\Pi_1$, both in $\mathsf{I}\Sigma_1$ | @sec:frag-isigma-one |
 | $\mathsf{I}\Sigma_n$, $\mathsf{I}\Pi_n$ | induction for the formulas of the class | @sec:frag-principles |
 | $\mathsf{L}\Sigma_n$, $\mathsf{L}\Pi_n$ | least number principle for the class | @sec:frag-principles |
 | $\mathsf{B}\Sigma_n$, $\mathsf{B}\Pi_n$ | collection for the class | @sec:frag-principles |

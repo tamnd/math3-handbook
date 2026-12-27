@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-frag-free-cut.py in Vietnamese.
+'before': 'trước'
+'induction': 'quy nạp'
+'cut that stays': 'phép cắt ở lại'
+'free cut': 'phép cắt tự do'
+'after': 'sau'
+alt:
+  f13-frag-free-cut: "Hai phép suy dẫn đặt cạnh nhau, có tiêu đề “trước” và “sau”, mỗi phép suy dẫn có dãy suy diễn cuối ở dưới cùng. Một mũi tên dẫn từ phép suy dẫn bên trái sang phép suy dẫn bên phải. Ở góc trên bên phải có ghi: E(t) là công thức nói rằng tồn tại y với P(t, y), và L là công thức nói rằng E(x) đúng với mọi x. Bên trái: dãy cuối E(5) có được từ một phép cắt, được ghi là phép cắt tự do, với hai tiền đề L và không L, E(5). Tiền đề L có được từ E(x). Dãy E(x) có được từ một phép cắt ở lại, với hai tiền đề E(0) và không E(0), E(x). Tiền đề thứ hai này có được bằng quy nạp. Bên phải: dãy cuối E(5) có được từ phép cắt ở lại, với hai tiền đề E(0) và không E(0), E(5). Tiền đề thứ hai này có được bằng quy nạp."

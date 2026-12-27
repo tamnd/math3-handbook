@@ -1,0 +1,15 @@
+# The labels of figs/F13/f13-frag-opening.py in Vietnamese.
+'theorem': 'định lý'
+'induction formula': 'công thức quy nạp'
+'quantifiers': 'lượng từ'
+'addition commutes': 'phép cộng giao hoán'
+'division with remainder': 'phép chia có dư'
+'powers of two exist': 'các lũy thừa của 2 tồn tại'
+'the function of': 'hàm Ackermann'
+'Ackermann has values': 'có các giá trị'
+'none': 'không có'
+'two, with bounds': 'hai, có cận'
+'one, without a bound': 'một, không có cận'
+'two, without a bound': 'hai, không có cận'
+alt:
+  f13-frag-opening: "Một bảng có ba cột: định lý, công thức quy nạp, lượng từ. Các lượng từ nằm trong các khung ở phía trước phần còn lại của công thức. Dòng một, phép cộng giao hoán, không có khung nào. Công thức là y + x = x + y. Dòng hai, phép chia có dư, có hai khung nhạt với viền nét đứt: tồn tại q không vượt quá x, và tồn tại r nhỏ hơn y. Phần còn lại là x = y nhân q + r. Dòng ba, các lũy thừa của 2 tồn tại, có một khung đậm: tồn tại y. Phần còn lại là y = 2 lũy thừa x. Dòng bốn, hàm Ackermann có các giá trị, có hai khung đậm: trước hết là với mọi y, sau đó là tồn tại z. Phần còn lại là A(x, y) = z. Cột cuối lần lượt ghi: không có; hai, có cận; một, không có cận; hai, không có cận."

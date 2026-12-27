@@ -62,7 +62,7 @@ $$ c' = c + t \cdot M \qquad \text{with} \qquad t = s \cdot \bigl( y + (m_k - 1)
 :::
 
 ::: example ex:frag-powers-code (The powers of two up to 32)
-We code $1, 2, 4, 8, 16, 32$. The number $d = 6$ is large enough: it gives the numbers $7, 13, 19, 25, 31, 37$, no two of them have a common divisor, and each is larger than its value. Now correct one place after the other, each time with the smallest $t$:
+We code $1, 2, 4, 8, 16, 32$. The number $d = 6$ is large enough: it gives the numbers $7, 13, 19, 25, 31, 37$, no two of them have a common divisor larger than 1, and each is larger than its value. Now correct one place after the other, each time with the smallest $t$:
 
 | Place | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |

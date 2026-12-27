@@ -15,10 +15,12 @@ RUN = [h(x, 1) for x in range(6)]
 assert RUN == [1, 2, 4, 8, 16, 32]
 
 HI = 2.3
-ALT = ("From the left to the right: a small box for the start with the sequent there is w with P of 0 and w. An arrow with the number 1 leads "
-       "from it into a large box for the induction, with the sequent of line 4 at its top. Inside the large box is a smaller box for the step, which takes v in on the "
-       "left and gives v plus v on the right. A thick arc leads from its right side below it back to its left side, with the words x times. An "
-       "arrow with 2 to the power x leaves the large box on the right. Below stand the numbers for x equal to 5: 1, 2, 4, 8, 16, 32.")
+ALT = ("From the left to the right: a small box for the start with the sequent there is w with P of 0 and w. An "
+       "arrow with the number 1 leads from it into a large box for the induction, with the sequent of line 4 at "
+       "its top. Inside the large box is a smaller box for the step, which takes v in on the left and gives v "
+       "plus v on the right. A thick arrow with right angles leads from its right side below it back to its left "
+       "side, with the words x times. An arrow with 2 to the power x leaves the large box on the right. Below "
+       "stand the numbers for x equal to 5: 1, 2, 4, 8, 16, 32.")
 
 
 @figure("f13-frag-witness", size=(FULL, HI), alt=ALT)
