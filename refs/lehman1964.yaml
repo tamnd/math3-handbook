@@ -1,0 +1,12 @@
+key: lehman1964
+type: article
+authors: [Alfred Lehman]
+title: A Solution of the Shannon Switching Game
+journal: Journal of the Society for Industrial and Applied Mathematics
+volume: 12
+number: 4
+year: 1964
+pages: 687-725
+doi: 10.1137/0112059
+open: false
+note: Decides who wins the switching game on graphs and matroids.

@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-focl-lower-bound.py in Vietnamese.
+'16 instances of the first axiom, each covers one interval': '16 trường hợp riêng của tiên đề thứ nhất, mỗi trường hợp riêng phủ một khoảng'
+alt:
+  f13-focl-lower-bound: "Một trục số từ 0 đến 16. Ở dưới trục là 16 khoảng có độ dài 1 được đánh dấu, mỗi khoảng cho một trường hợp riêng của tiên đề thứ nhất, với y từ 0 đến 15. Ở trên trục là bốn cung bắt đầu tại 0: chúng kết thúc tại 1, tức là z chỉ số 3, tại 2, tức là z chỉ số 2, tại 4, tức là z chỉ số 1, và tại 16, tức là z chỉ số 0."

@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:tnfg-opening
 1. On $K$ the element acts by $3 + 5 = 8$, and on $L$ by $3 - 5 = -2$. So it is the pair $(8, -2)$.
-2. For the trivial group, where there is no nontrivial irreducible representation, and for $\mathbb{Z}/2$, where the family is the action of $g$. For the other groups it is not an element of $G$. By @thm:tnfg-tannaka it would be a central $g$ with $g^2 = 1$ that is $-1$ on all nontrivial irreducible $V$. Then $\chi(g) = -\chi(1)$ for these $\chi$, and $0 = \sum_\chi \chi(1) \chi(g) = 1 - (\lvert G \rvert - 1)$ for the regular representation. Hence $\lvert G \rvert = 2$.
+2. For the trivial group, where there is no nontrivial irreducible representation, and for $\mathbb{Z}/2$, where the family is the action of $g$. For the other groups it is not an element of $G$. If it were a tensor automorphism, by @thm:tnfg-tannaka it would be a central $g$ with $g^2 = 1$ that is $-1$ on all nontrivial irreducible $V$. Then $\chi(g) = -\chi(1)$ for these $\chi$, and $0 = \sum_\chi \chi(1) \chi(g) = 1 - (\lvert G \rvert - 1)$ for the regular representation. Hence $\lvert G \rvert = 2$.
 :::
 
 ::: answer chk:tnfg-endomorphisms
@@ -135,7 +135,7 @@ A homomorphism $K^Y \to K^X$ of algebras in $\operatorname{Rep}_K(G)$ sends a po
 :::
 
 ::: solution exr:tnfg-sweedler
-The algebra $H$ has the basis $1, g, x, gx$ with $g^2 = 1$, $x^2 = 0$ and $gx = -xg$. Let $e_\pm = \frac{1}{2}(1 \pm g)$. These are idempotents with $e_+ + e_- = 1$, so $H = H e_+ \oplus H e_-$. Since $g e_\pm = \pm e_\pm$, the module $P_\pm = H e_\pm$ has the basis $e_\pm$, $x e_\pm$. The element $g$ acts on $e_\pm$ by $\pm 1$ and on $x e_\pm$ by $\mp 1$. Let $U \neq 0$ be a submodule of $P_\pm$. If $U$ contains a vector with a part in $e_\pm$, then $x$ gives $x e_\pm \in U$. Otherwise $U$ is the line of $x e_\pm$. So $x e_\pm$ is in each nonzero submodule, and $P_\pm$ is indecomposable.
+The algebra $H$ has the basis $1, g, x, gx$ with $g^2 = 1$, $x^2 = 0$ and $gx = -xg$. Let $e_\pm = \frac{1}{2}(1 \pm g)$. These are idempotents with $e_+ + e_- = 1$, so $H = H e_+ \oplus H e_-$. Since $g e_\pm = \pm e_\pm$, the module $P_\pm = H e_\pm$ has the basis $e_\pm$, $x e_\pm$. The element $g$ acts on $e_\pm$ by $\pm 1$ and on $x e_\pm$ by $\mp 1$. Let $U \neq 0$ be a submodule of $P_\pm$. If $U$ contains a vector with a nonzero part in $e_\pm$, then $x$ gives $x e_\pm \in U$. Otherwise $U$ is the line of $x e_\pm$. So $x e_\pm$ is in each nonzero submodule, and $P_\pm$ is indecomposable.
 
 By @cor:tnfg-end-algebra a natural endomorphism of $\omega$ is an element $a \in H$, and it is monoidal exactly if $a$ is group-like, as in the proof of @thm:tnfg-tannaka. Let $a = \alpha + \beta g + \gamma x + \delta gx$. The span of $1, g$ and the span of $x, gx$ give a grading of $H$ that $\Delta$ respects. The part of $a \otimes a$ in the product of the second span with itself is $(\gamma x + \delta gx) \otimes (\gamma x + \delta gx)$, and $\Delta(a)$ has no such part, since $\Delta(x)$ and $\Delta(gx)$ have degree 1. So $\gamma = \delta = 0$, and $a$ is group-like in $K[\mathbb{Z}/2]$. Hence $a = 1$ or $a = g$.
 

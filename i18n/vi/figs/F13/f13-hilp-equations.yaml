@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-hilp-equations.py in Vietnamese.
+'number of signs $S$': 'số ký hiệu $S$'
+alt:
+  f13-hilp-equations: "Một hình vuông gồm 17 nhân 17 ô. Các hàng và các cột là các hạng thức đóng có nhiều nhất năm ký hiệu, xếp theo số ký hiệu S. Các ô đậm tạo thành năm khối vuông dọc theo đường chéo, với 4, 4, 7, 1 và 1 hàng, cho các số từ 0 đến 4. Mọi ô khác đều trống. Một trong các ô trống, ở hàng của 0 và cột đầu tiên của khối thứ hai, được đánh dấu: đó là đẳng thức 0 = S0."

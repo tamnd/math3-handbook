@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G16-symplectic-geometry/02-darboux-moser/02-darb-examples.md
-source_hash: "c64faa4d"
+source_hash: "382a6e87"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Với ta, hai đa tạp symplectic là như nhau khi một vi phôi đưa dạng
 
 ## Các ánh xạ giữ nguyên dạng
 
-::: definition def:darb-symplectomorphism (Vi phôi symplectic)
+::: definition def:darb-symplectomorphism (Vi phôi symplectic) {lean="none: Mathlib has no symplectic manifolds"}
 Cho $(M, \omega)$ và $(M', \omega')$ là các đa tạp symplectic. Một **vi phôi symplectic** từ $M$ đến $M'$ là một vi phôi $\varphi \colon M \to M'$ với $\varphi^*\omega' = \omega$. Một phép nhúng symplectic là một phép nhúng trơn $\varphi \colon M \to M'$ với $\varphi^*\omega' = \omega$. Các vi phôi symplectic từ $M$ đến $M$ tạo thành nhóm $\operatorname{Symp}(M, \omega)$.
 :::
 
 Một [[canonical-transformation|phép biến đổi chính tắc]] của C8 là một ánh xạ trơn $\Phi$ với $\Phi^*\omega' = \omega$ giữa các đa tạp có cùng số chiều (@def:cano-canonical-transformation). Nó là một vi phôi địa phương, nhưng nó không nhất thiết đơn ánh. Ánh xạ $z \mapsto z^2/(\sqrt2\,|z|)$ của $\mathbb{C} \setminus \{0\}$ giảm $|z|^2$ đi một nửa và nhân đôi góc. Trong tọa độ cực $\omega_0 = r\,dr \wedge d\theta = d(\frac12 r^2) \wedge d\theta$, nên ánh xạ này giữ nguyên $\omega_0$. Nhưng $z$ và $-z$ có cùng ảnh. Vậy nó là một phép biến đổi chính tắc và không phải là một vi phôi symplectic.
 
-::: definition def:darb-symplectic-submanifold (Đa tạp con symplectic)
+::: definition def:darb-symplectic-submanifold (Đa tạp con symplectic) {lean="none: Mathlib has no symplectic manifolds"}
 Một **đa tạp con symplectic** của $(M, \omega)$ là một đa tạp con nhúng $Q$ sao cho hạn chế của $\omega$ trên $Q$ không suy biến. Nói cách khác, mỗi $T_xQ$ là một không gian con symplectic của $T_xM$ (@def:slin-subspaces).
 :::
 

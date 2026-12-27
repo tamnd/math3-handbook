@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D12-algorithms/00-front/01-d12-how-to-use.md
-source_hash: "72d07fac"
+source_hash: "4e069dd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Mỗi chương có cùng các phần.
 1. Một hình và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
-4. Các mục. Mỗi mục bắt đầu bằng một lần chạy nhỏ của một thuật toán mà bạn có thể làm bằng tay: tám số cần sắp xếp, một đồ thị có sáu đỉnh, một mạng có năm nút. Rồi mục đưa ra định nghĩa, thuật toán, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Mỗi mục bắt đầu bằng một lần chạy nhỏ của một thuật toán mà bạn có thể làm bằng tay: tám số cần sắp xếp, một đồ thị có sáu đỉnh, một mạng có năm nút. Rồi mục đưa ra định nghĩa, thuật toán, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6.
 5. Thuật toán. Mỗi thuật toán được viết bằng mã giả, và phần lớn chúng cũng được viết thành một chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/D12` của mã nguồn cuốn sách, cùng các phép thử so sánh chúng với các phương pháp chậm hơn trên nhiều đầu vào ngẫu nhiên.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Một mục về Lean ở cuối chương. Mục này cho thấy cách Mathlib phát biểu một số kết quả của chương, và phần văn bản giải thích từng dòng. Bạn có thể đọc mục này mà không cần chạy Lean, và bạn có thể bỏ qua nó mà không mất gì cho phần còn lại của cuốn sách. Mỗi đoạn mã đã được kiểm tra với Lean 4 và Mathlib.

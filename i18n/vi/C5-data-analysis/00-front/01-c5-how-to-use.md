@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C5-data-analysis/00-front/01-c5-how-to-use.md
-source_hash: "eb0edb89"
+source_hash: "6909a667"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,11 +48,11 @@ Hãy làm việc theo nhóm nếu có thể. Hai người bạn chạy một ch�
 
 1. Một hình của một tập dữ liệu và một câu hỏi mà chương trả lời.
 2. Mục tiêu, và các chương của cuốn sách này và của các cuốn trước mà chương dùng.
-3. Bảy mục. Mục đầu tiên đặt câu hỏi trên một tập dữ liệu. Các mục sau cho định nghĩa, phương pháp, định lý với chứng minh đầy đủ, và các phép kiểm tra trên dữ liệu. Một chứng minh dài bắt đầu bằng kế hoạch của nó theo các bước đánh số. Mục cuối cùng nói chương chưa bàn đến điều gì và điều đó được trình bày ở đâu.
+3. Bảy mục. Mục đầu tiên đặt câu hỏi trên một tập dữ liệu. Các mục sau cho định nghĩa, phương pháp, định lý với chứng minh đầy đủ, và các phép kiểm tra trên dữ liệu. Một chứng minh dài bắt đầu bằng kế hoạch của nó theo các bước đánh số. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Mục cuối cùng nói chương chưa bàn đến điều gì và điều đó được trình bày ở đâu.
 4. Mỗi phương pháp được viết bằng mã giả và thành một chương trình trong ngôn ngữ Go.
 5. Các câu hỏi “Tự kiểm tra” ở cuối mỗi mục, với đáp án ở cuối chương.
 6. Ghi chú, với lịch sử của các ý tưởng và các sách khác, và một bản tóm tắt.
-7. Mười tám bài tập. Một sao (★) là một áp dụng trực tiếp của một mục, hai sao (★★) cần hai mục hay một lựa chọn phương pháp, ba sao (★★★) cần một ý tưởng, và bốn sao (★★★★) đến từ các bài báo nghiên cứu. Các bài đánh dấu (Tính trên máy) yêu cầu bạn chạy và sửa một chương trình trên một tập dữ liệu. Một bài tập bằng Lean, mà F1, Chương 12 dạy bạn cách đọc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
+7. Mười tám bài tập. Một sao (★) là một áp dụng trực tiếp của một mục, hai sao (★★) cần hai mục hay một lựa chọn phương pháp, ba sao (★★★) cần một ý tưởng, và bốn sao (★★★★) đến từ các bài báo nghiên cứu. Các bài đánh dấu (Tính trên máy) yêu cầu bạn chạy và sửa một chương trình trên một tập dữ liệu. Một bài tập dùng Lean. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
 Các Mục 8.7 và 10.7 dẫn đến P3 Lý thuyết xác suất, và Mục 11.3 dẫn đến N6 Độ đo. Đây là các mục Liên kết tới những cuốn sách không phải là kiến thức cần có, và không có gì về sau phụ thuộc vào chúng.
 

@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-onot-opening.py in Vietnamese.
+alt:
+  f13-onot-opening: "Năm trạng thái của một trò chơi với các hộp, được nối bằng bốn mũi tên. Trạng thái đầu tiên là một hộp mức 2. Tiếp theo là ba hộp mức 1. Sau đó là hai hộp mức 1 và ba hộp mức 0. Mỗi nước đi trong hai nước đi tiếp theo lấy ra một hộp mức 0. Trong mỗi trạng thái, hộp cuối cùng có viền đậm. Dưới các trạng thái là các số thứ tự omega bình phương, omega nhân 3, omega nhân 2 + 3, omega nhân 2 + 2 và omega nhân 2 + 1."

@@ -1,0 +1,12 @@
+key: meyer1974
+type: article
+authors: [R. R. Meyer]
+title: On the existence of optimal solutions to integer and mixed-integer programming problems
+journal: Mathematical Programming
+volume: 7
+number: 1
+year: 1974
+pages: 223-235
+doi: 10.1007/BF01585518
+open: false
+note: Shows that rational data guarantee an optimal solution when the values are bounded, and that the hull of the integer points is then a polyhedron.
