@@ -338,3 +338,19 @@ func TestTurn(t *testing.T) {
 	want(t, []bool{d(0), d(4), d(5), d(6)}, "[true true false false]")
 	want(t, []bool{!d(6 - 0), !d(6 - 1), !d(6 - 2)}, "[true true false]")
 }
+
+// The numbers of the exercises on two bounds and on one cut.
+func TestExercises(t *testing.T) {
+	w := 0 // the least bound for a witness y of y + u = x*x with u <= 2, for each x <= 3
+	for x := 0; x <= 3; x++ {
+		w = max(w, x*x-min(2, x*x))
+	}
+	want(t, w, "7")
+	for x := range 200 {
+		u, v := x/2, x/2*(x+1)
+		if (2*u+1 == x) == (2*v == x*(x+1)) {
+			t.Errorf("x = %d: want one witness", x)
+		}
+	}
+	want(t, []int{6 / 2, 6 / 2 * 7, 5 / 2, 5 / 2 * 6}, "[3 21 2 12]")
+}
