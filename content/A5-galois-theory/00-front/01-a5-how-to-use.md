@@ -75,5 +75,5 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The classical problems: the core, then Chapters 3, 7, 8 and 9.
 - The path to finite fields and coding (D5): Chapters 1, 2, 4, 5, 6 and 7.
 - The path to number theory (T2 and T4): the core, then Chapters 5, 7, 10 and 12.
-- The path to commutative algebra and model theory (A7 and F8): the core, then Chapters 5 and 11.
+- The path to commutative algebra and model theory (A7 and F8): the core, then Chapters 5 and 11. For A7, also read Sections 12.1 and 12.2, on the algebraic closure of a finite field and on inverse limits.
 - A course of one semester: Chapters 1 to 4 and 6 to 9.
