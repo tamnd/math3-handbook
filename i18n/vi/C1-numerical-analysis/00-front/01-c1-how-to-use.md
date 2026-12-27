@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C1-numerical-analysis/00-front/01-c1-how-to-use.md
-source_hash: "0b832b4b"
+source_hash: "a5f15972"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Mỗi chương có cùng các phần.
 1. Một hình và một bài toán mà chương giải quyết.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
-4. Các mục. Mỗi mục bắt đầu bằng một phép tính nhỏ mà bạn có thể theo dõi với một máy tính bỏ túi hoặc một chương trình ngắn: $\sqrt{2}$ bằng bốn phương pháp, một hàm được lấy mẫu tại mười một điểm, một hệ ba phương trình. Sau đó mục đưa ra định nghĩa, thuật toán, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
+4. Các mục. Mỗi mục bắt đầu bằng một phép tính nhỏ mà bạn có thể theo dõi với một máy tính bỏ túi hoặc một chương trình ngắn: $\sqrt{2}$ bằng bốn phương pháp, một hàm được lấy mẫu tại mười một điểm, một hệ ba phương trình. Sau đó mục đưa ra định nghĩa, thuật toán, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6.
 5. Thuật toán. Mỗi thuật toán được viết bằng mã giả và thành một chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/C1` của mã nguồn cuốn sách. Mỗi gói có các phép thử kiểm tra chương trình với các đáp số đã biết và với các cận sai số của các định lý. Các chương trình chỉ dùng thư viện chuẩn của Go, nên bạn không cần gì khác để chạy chúng.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau và trong phần mềm, và các sách khác.

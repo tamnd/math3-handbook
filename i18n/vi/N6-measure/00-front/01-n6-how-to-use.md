@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N6-measure/00-front/01-n6-how-to-use.md
-source_hash: "331093ba"
+source_hash: "df62ff3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng đến.
 4. Các mục. Mỗi mục mở đầu bằng một hình vẽ hoặc một ví dụ giải sẵn trên một trường hợp nhỏ, như một tập hữu hạn, một khoảng hay một hàm bậc thang. Sau đó nó đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài hơn nửa trang bắt đầu bằng kế hoạch của nó trong vài bước được đánh số. Một định lý mà cuốn sách phát biểu không kèm chứng minh thì nói rõ điều đó, và nêu tên một nguồn. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng chương trình viết bằng ngôn ngữ Go. Chẳng hạn σ-đại số sinh bởi một họ các tập con của một tập hữu hạn và diện tích của một tập phẳng bị kẹp giữa các hình vuông nhị phân. Các ví dụ khác là hàm cực đại của một dãy và số chiều của một tập tự đồng dạng. Các chương trình nằm trong thư mục `examples/N6` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng với các giá trị chính xác. Phần lớn các hình của cuốn sách được vẽ từ kết quả của những chương trình như vậy.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có một phần lớn của lý thuyết độ đo. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có một phần lớn của lý thuyết độ đo. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
