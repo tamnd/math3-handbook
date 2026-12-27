@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tính thông tin bằng mô phỏng
 
-Nếu tích phân @eq:unbi-information không có dạng đóng, ta rút dữ liệu từ mô hình và lấy trung bình. Chính các lần rút đó kiểm tra xem trung bình của hàm điểm có bằng $0$ hay không.
+Nếu tích phân @eq:unbi-information không có dạng đóng, ta rút dữ liệu từ mô hình và lấy trung bình. Các giá trị rút đó cũng dùng để kiểm tra xem trung bình của hàm điểm có bằng $0$ hay không.
 
 ::: algorithm alg:unbi-information (Thông tin từ lôgarit của mật độ)
 Đầu vào: một hàm cho $\ln p_\theta(x)$, một điểm $\theta \in \mathbb{R}^k$, $N$ giá trị rút từ $P_\theta$, và một bước $\varepsilon > 0$. Đầu ra: hàm điểm trung bình $\bar s$, một ma trận $\hat I$, và trung bình chuẩn hóa lớn nhất $z$.
@@ -50,7 +50,7 @@ Chữ “không có” nghĩa là các điều kiện không được thỏa mã
 $$ \hat\psi_J = n \hat\psi - \frac{n - 1}{n} \sum_{i=1}^n \hat\psi_{(i)} . $$ {#eq:unbi-jackknife}
 Nếu độ chệch của $\hat\psi$ đúng bằng $\frac an$ với mọi cỡ mẫu, thì phương pháp jackknife khử nó (@thm:boot-jackknife-bias). Nếu độ chệch có các số hạng khác, thì một phần của chúng còn lại.
 
-::: example ex:unbi-jackknife (Phương pháp jackknife không chính xác)
+::: example ex:unbi-jackknife (Phương pháp jackknife không khử hết độ chệch)
 Cho $\hat\psi = e^{-\bar X}$ với $n$ số đếm Poisson. Trung bình của nó là $f(n) = \exp ( n \lambda (e^{-1/n} - 1) )$, và trung bình của ước lượng jackknife là $n f(n) - (n - 1) f(n - 1)$. Với $n = 10$ và $\lambda = 3.6$, độ chệch đổi từ $0.00520$ thành $-0.00031$. Với các số đếm trong @eq:smod-counts, phương pháp jackknife cho $0.0242$.
 :::
 

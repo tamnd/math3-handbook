@@ -18,11 +18,11 @@ Một **ước lượng không chệch của số 0** là một thống kê $U =
 
 Nếu $\delta$ là một ước lượng không chệch của $\psi(\theta)$, thì mọi ước lượng không chệch khác là $\delta + U$ với một $U$ như vậy. Ước lượng tốt nhất tại $\theta_0$ là vectơ ngắn nhất trong tập này (@fig:unbi-zero-estimators).
 
-::: theorem thm:unbi-zero-covariance (Tốt nhất nghĩa là không tương quan với số 0) {lean="none: một bài tập có phần đại số"}
+::: theorem thm:unbi-zero-covariance (Tốt nhất nghĩa là không tương quan với các ước lượng của số 0) {lean="none: một bài tập có phần đại số"}
 Cho $\delta$ là một ước lượng không chệch của $\psi(\theta)$, cho $\theta_0 \in \Theta$, và cho $\operatorname{Var}_{\theta_0} \delta < \infty$.
 
 1. Ước lượng $\delta$ là không chệch tốt nhất tại $\theta_0$ khi và chỉ khi $E_{\theta_0}(\delta U) = 0$ với mọi ước lượng không chệch $U$ của số 0 có $E_{\theta_0} U^2 < \infty$.
-2. Nếu cả $\delta$ và $\delta'$ là không chệch tốt nhất tại $\theta_0$, thì $\delta = \delta'$ $P_{\theta_0}$-hầu chắc chắn.
+2. Nếu cả $\delta$ và $\delta'$ đều là không chệch tốt nhất tại $\theta_0$, thì $\delta = \delta'$ $P_{\theta_0}$-hầu chắc chắn.
 :::
 
 ::: proof
@@ -45,7 +45,7 @@ $$ P_p(X = -1) = p , \qquad P_p(X = j) = q^2 p^j \quad (j = 0, 1, 2, \ldots) . $
 
 *Các ước lượng tốt nhất tại mỗi $p$.* Cho $\delta$ là không chệch tốt nhất cho một hàm $\psi(p)$ nào đó, tại mọi $p$. Theo @thm:unbi-zero-covariance, $E_p(\delta X) = 0$ với mọi $p$. Vậy $\delta X$ là một ước lượng không chệch của số 0, và $\delta(j) j = aj$ với một số $a$ nào đó. Do đó $\delta(j) = a$ với $j \ne 0$, còn $\delta(0) = b$ là tùy ý. Ngược lại, mỗi $\delta$ như vậy bị chặn, và $\delta X = aX$ có trung bình $0$, nên $\delta$ là không chệch tốt nhất. Trung bình của nó là $a + (b - a) q^2$. Vậy các hàm có một ước lượng không chệch tốt nhất là đúng các hàm $a + c \, (1 - p)^2$.
 
-*Chính tham số.* Hàm chỉ thị $\delta$ của $\{X = -1\}$ là một ước lượng không chệch của $p$, với phương sai $pq$. Mọi ước lượng không chệch khác là $\delta + aX$. Vì $E_p(\delta X) = -p$, ước lượng tốt nhất tại một điểm $p_0$ có $a = \frac{p_0}{2p_0/q_0} = \frac{1 - p_0}{2}$. Phương sai của nó tại đó là $\frac12 p_0 q_0$, bằng một nửa phương sai của $\delta$. Ước lượng này phụ thuộc vào $p_0$, nên không có ước lượng không chệch tốt nhất của $p$.
+*Bản thân tham số.* Hàm chỉ thị $\delta$ của $\{X = -1\}$ là một ước lượng không chệch của $p$, với phương sai $pq$. Mọi ước lượng không chệch khác là $\delta + aX$. Vì $E_p(\delta X) = -p$, ước lượng tốt nhất tại một điểm $p_0$ có $a = \frac{p_0}{2p_0/q_0} = \frac{1 - p_0}{2}$. Phương sai của nó tại đó là $\frac12 p_0 q_0$, bằng một nửa phương sai của $\delta$. Ước lượng này phụ thuộc vào $p_0$, nên không có ước lượng không chệch tốt nhất của $p$.
 :::
 
 ## Thống kê đầy đủ
@@ -63,7 +63,7 @@ Cho $T$ là một thống kê đủ và đầy đủ, cho $\psi \colon \Theta \t
 ::: proof
 Cho $\delta$ là một ước lượng không chệch bất kỳ của $\psi(\theta)$. Khi đó $E_\theta \lvert \delta \rvert < \infty$ với mọi $\theta$, và tập các hành động là $\mathbb{R}^m$. Vậy phần 2 của @thm:dcsn-rao-blackwell cho một hàm đo được $\eta_\delta$ với $\eta_\delta(T) = E_\theta(\delta \mid T)$ và $R(\theta, \eta_\delta(T)) \le R(\theta, \delta)$ với mọi $\theta$. Trung bình của $\eta_\delta(T)$ là $E_\theta \delta = \psi(\theta)$.
 
-Nếu cả $\eta(T)$ và $\eta_1(T)$ không chệch cho $\psi(\theta)$, thì mỗi tọa độ của hiệu có trung bình $0$ dưới mọi $P_\theta$. Theo tính đầy đủ, nó bằng $0$ hầu chắc chắn. Đó là phần 1. Vậy $\eta_\delta(T) = \eta(T)$ hầu chắc chắn dưới mọi $P_\theta$, và phần 2 suy ra từ đó. Trong phần 3, hai rủi ro bằng nhau và hữu hạn, nên phần 3 của @thm:dcsn-rao-blackwell áp dụng được.
+Nếu cả $\eta(T)$ và $\eta_1(T)$ đều không chệch cho $\psi(\theta)$, thì mỗi tọa độ của hiệu có trung bình $0$ dưới mọi $P_\theta$. Theo tính đầy đủ, nó bằng $0$ hầu chắc chắn. Đó là phần 1. Vậy $\eta_\delta(T) = \eta(T)$ hầu chắc chắn dưới mọi $P_\theta$, và phần 2 suy ra từ đó. Trong phần 3, hai rủi ro bằng nhau và hữu hạn, nên phần 3 của @thm:dcsn-rao-blackwell áp dụng được.
 :::
 
 Với $m = 1$ và tổn thất bình phương, rủi ro là phương sai. Nếu nó hữu hạn với mọi $\theta$, thì $\eta(T)$ là ước lượng không chệch tốt nhất. Với mười số đếm, $S$ là đủ và đầy đủ (@thm:smod-full-rank-complete). Vậy $0.9^S$ là ước lượng không chệch tốt nhất, cả với sai số tuyệt đối trung bình.

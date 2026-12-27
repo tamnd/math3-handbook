@@ -20,7 +20,7 @@ là một đa thức của $p$ có bậc không quá $n$. Ngược lại, với 
 :::
 
 ::: proposition prop:unbi-tanks (Số sê-ri lớn nhất) {lean="none: Mathlib không có thống kê đầy đủ"}
-Từ các số $1, \ldots, N$, ta rút một mẫu gồm $n$ số không lặp lại, và mỗi tập gồm $n$ số có cùng xác suất. Ở đây $n$ đã biết còn $N \in \{n, n + 1, \ldots\}$ thì không. Gọi $M$ là số lớn nhất trong mẫu.
+Từ các số $1, \ldots, N$, ta rút một mẫu gồm $n$ số không lặp lại, và mỗi tập gồm $n$ số có cùng xác suất. Ở đây $n$ đã biết còn $N \in \{n, n + 1, \ldots\}$ thì chưa biết. Gọi $M$ là số lớn nhất trong mẫu.
 
 1. Thống kê $M$ là đủ và đầy đủ.
 2. Thống kê $( 1 + \frac1n ) M - 1$ là ước lượng không chệch tốt nhất của $N$, với phương sai $\frac{(N - n)(N + 1)}{n(n + 2)}$.

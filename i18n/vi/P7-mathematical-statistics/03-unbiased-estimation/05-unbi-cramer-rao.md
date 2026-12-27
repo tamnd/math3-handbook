@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $E_\theta T = \psi(\theta)$ với mọi $\theta$. Đạo hàm của phương trình này là hiệp phương sai của $T$ với hàm điểm. Một hiệp phương sai lớn cần một phương sai lớn.
+Cho $E_\theta T = \psi(\theta)$ với mọi $\theta$. Lấy đạo hàm hai vế, ta được hiệp phương sai của $T$ với hàm điểm. Một hiệp phương sai lớn cần một phương sai lớn.
 
 ## Cận
 
@@ -29,7 +29,7 @@ Với $n$ quan sát độc lập, thay $I$ bằng $nI$. Với $\theta$ thực, �
 ::: example ex:unbi-equality (Khi nào cận được đạt)
 Trong họ mũ của @ex:unbi-expfam-information, thống kê $T$ là một ước lượng không chệch của $\psi(\eta) = \nabla A(\eta)$. Ở đây $\dot\psi = \nabla^2 A = I$ và $s_\eta = T - \psi(\eta)$. Vậy cận được đạt với mọi $\eta$ có $I$ khả nghịch.
 
-Ngược lại, nếu một $T$ thực không phải là hằng đạt cận tại mỗi điểm của một khoảng, thì mô hình là một họ mũ với thống kê $T$ (@exr:unbi-equality-family).
+Ngược lại, nếu một thống kê thực $T$, không phải là hằng, đạt cận tại mỗi điểm của một khoảng, thì mô hình là một họ mũ với thống kê $T$ (@exr:unbi-equality-family).
 :::
 
 ## Cái giá của một tham số phiền nhiễu
@@ -59,9 +59,9 @@ Cho mô hình thỏa mãn các điều kiện thông tin, và cho $I(\theta)$ kh
 
 Nếu $\theta_2$ đã biết, thì cận cho $\theta_1$ là $I_{11}^{-1}$.
 
-Với $N(\mu, \sigma^2)$, hàm điểm theo $\mu$ là một hàm lẻ của $x - \mu$, còn hàm điểm theo $\sigma$ là một hàm chẵn. Trung bình của tích của chúng là $0$. Vậy vị trí và tỉ lệ không làm nhau tốn thêm gì.
+Với $N(\mu, \sigma^2)$, hàm điểm theo $\mu$ là một hàm lẻ của $x - \mu$, còn hàm điểm theo $\sigma$ là một hàm chẵn. Trung bình của tích của chúng là $0$. Vậy tham số vị trí và tham số tỉ lệ không gây thêm cái giá nào cho nhau.
 
-::: example ex:unbi-gamma (Hình dạng và tỉ lệ của một phân phối gamma)
+::: example ex:unbi-gamma (Tham số hình dạng và tham số tỉ lệ của một phân phối gamma)
 Phân phối gamma với tham số hình dạng $a > 0$ và tham số tỉ lệ $b > 0$ có mật độ $\frac{x^{a - 1} e^{-x/b}}{\Gamma(a) \, b^a}$ với $x > 0$. Mô hình là một họ mũ theo các tham số $a$ và $-\frac1b$, nên nó thỏa mãn các điều kiện thông tin (@ex:unbi-expfam-information và @prop:unbi-information-rules). Các hàm điểm là $s_a = \ln \frac xb - (\ln \Gamma)'(a)$ và $s_b = \frac{x}{b^2} - \frac ab$. Với $v = (\ln \Gamma)''$, hàm trigamma,
 $$ I(a, b) = \begin{pmatrix} v(a) & \frac1b \\ \frac1b & \frac{a}{b^2} \end{pmatrix} , \qquad I_{11 \cdot 2} = v(a) - \frac{1}{b} \cdot \frac{b^2}{a} \cdot \frac1b = v(a) - \frac1a . $$ {#eq:unbi-gamma}
 Ở đây $\operatorname{Var} s_a$ là đạo hàm cấp hai của $A$ theo $a$, và $\operatorname{Var} s_b = \frac{ab^2}{b^4}$. Theo @lem:unbi-interchange, đạo hàm $b$ của $E \, X = ab$ theo $a$ là $E(X s_a)$, nên $E \, s_a s_b = \frac{b}{b^2}$.
@@ -72,7 +72,7 @@ $$ I(a, b) = \begin{pmatrix} v(a) & \frac1b \\ \frac1b & \frac{a}{b^2} \end{pmat
 | $2$ | $0.6449$ | $0.1449$ | $4.45$ |
 | $5$ | $0.2213$ | $0.0213$ | $10.4$ |
 
-Với $a = 5$ và tham số tỉ lệ chưa biết, ta cần khoảng mười lần số giá trị để có cùng một cận (@fig:unbi-score-projection, @fig:unbi-ellipses).
+Với $a = 5$ và tham số tỉ lệ chưa biết, ta cần số giá trị nhiều gấp khoảng mười lần để có cùng một cận (@fig:unbi-score-projection, @fig:unbi-ellipses).
 :::
 
 ::: figure fig:unbi-score-projection {fig=p7-unbi-score-projection width=0.7}

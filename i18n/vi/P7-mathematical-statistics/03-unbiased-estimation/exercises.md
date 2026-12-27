@@ -23,7 +23,7 @@ Chứng minh rằng $\sqrt p$ không có ước lượng không chệch nào t�
 :::
 
 ::: exercise exr:unbi-exponential-of-mean {level=2}
-Cho $X_1, \ldots, X_n$ độc lập có phân phối $N(\theta, 1)$. Tìm ước lượng không chệch tốt nhất của $e^\theta$. Chứng minh rằng phương sai của nó là $e^{2\theta}(e^{1/n} - 1)$, lớn hơn cận $\frac1n e^{2\theta}$ với mọi $n$. Định lý @thm:unbi-hcr có cho một cận tốt hơn không?
+Cho $X_1, \ldots, X_n$ độc lập có phân phối $N(\theta, 1)$. Tìm ước lượng không chệch tốt nhất của $e^\theta$. Chứng minh rằng phương sai của nó là $e^{2\theta}(e^{1/n} - 1)$, lớn hơn cận $\frac1n e^{2\theta}$ với mọi $n$. Từ @thm:unbi-hcr, ta có được một cận tốt hơn không?
 :::
 
 ::: exercise exr:unbi-groups {level=2}
@@ -35,7 +35,7 @@ Cho $X$ và $Y$ độc lập với các phân phối $N(\alpha, 1)$ và $N(\beta
 :::
 
 ::: exercise exr:unbi-equality-family {level=2}
-Cho $\Theta$ là một khoảng mở và cho mô hình thỏa mãn các điều kiện thông tin với $I > 0$. Cho $T$ là một thống kê thực không phải là hằng hầu chắc chắn, với $E_\theta T^2$ bị chặn ở gần mỗi $\theta$, và cho $T$ đạt cận @eq:unbi-cramer-rao tại mỗi $\theta \in \Theta$. Chứng minh rằng $p_\theta(x) = e^{a(\theta) T(x) - b(\theta)} p_{\theta_0}(x)$ với $\mu$-hầu hết mọi $x$.
+Cho $\Theta$ là một khoảng mở và cho mô hình thỏa mãn các điều kiện thông tin với $I > 0$. Cho $T$ là một thống kê thực, không hầu chắc chắn bằng một hằng số, với $E_\theta T^2$ bị chặn ở gần mỗi $\theta$, và cho $T$ đạt cận @eq:unbi-cramer-rao tại mỗi $\theta \in \Theta$. Chứng minh rằng $p_\theta(x) = e^{a(\theta) T(x) - b(\theta)} p_{\theta_0}(x)$ với $\mu$-hầu mọi $x$.
 :::
 
 ::: exercise exr:unbi-location {level=2}
@@ -47,7 +47,7 @@ Tính phương sai của độ sai khác trung bình Gini cho $n$ giá trị đ�
 :::
 
 ::: exercise exr:unbi-same-information {level=3}
-Cho mô hình thỏa mãn các điều kiện thông tin, và cho $T$ là một thống kê với $I_T(\theta) = I(\theta)$ với mọi $\theta$.
+Cho mô hình thỏa mãn các điều kiện thông tin, và cho $T$ là một thống kê có $I_T(\theta) = I(\theta)$ với mọi $\theta$.
 
 1. Cho $\Theta$ liên thông. Chứng minh rằng $T$ là đủ. Gợi ý: lấy tích phân của hàm điểm dọc theo một đường.
 2. Tìm một mô hình với $\Theta = (0, 1) \cup (2, 3)$ và một $T$ như vậy mà không đủ.

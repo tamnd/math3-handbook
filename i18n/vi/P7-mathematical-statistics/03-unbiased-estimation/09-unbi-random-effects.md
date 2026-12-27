@@ -28,7 +28,7 @@ Sáu lô này là một mẫu lấy từ mọi lô, nên mỗi lô có một hi�
 ::: definition def:unbi-random-effects (Mô hình hiệu ứng ngẫu nhiên)
 Cho $k \ge 2$ và $m \ge 2$. Trong **mô hình hiệu ứng ngẫu nhiên** một nhân tố cân bằng
 $$ X_{ij} = \mu + A_i + \varepsilon_{ij} , \qquad i = 1, \ldots, k , \quad j = 1, \ldots, m , $$ {#eq:unbi-random-effects}
-mọi $A_i$ và $\varepsilon_{ij}$ độc lập, $A_i$ có phân phối $N(0, \sigma_A^2)$, và $\varepsilon_{ij}$ có phân phối $N(0, \sigma^2)$. Các tham số là $\mu \in \mathbb{R}$, $\sigma_A^2 \ge 0$ và $\sigma^2 > 0$. Các số $\sigma_A^2$ và $\sigma^2$ là **các thành phần phương sai**.
+mọi $A_i$ và $\varepsilon_{ij}$ độc lập, $A_i$ có phân phối $N(0, \sigma_A^2)$, và $\varepsilon_{ij}$ có phân phối $N(0, \sigma^2)$. Các tham số là $\mu \in \mathbb{R}$, $\sigma_A^2 \ge 0$ và $\sigma^2 > 0$. Các số $\sigma_A^2$ và $\sigma^2$ là các **thành phần phương sai**.
 :::
 
 Gọi $\bar X_i$ là trung bình của lô $i$ và $\bar X$ là trung bình của mọi giá trị. Như trong P2, đặt
@@ -59,7 +59,7 @@ Với thuốc nhuộm, $M_B = 11271.5$ và $M_W = 2451.25$. Ước lượng củ
 $$ P(M_B < M_W) = P \Big( F < \frac{\sigma^2}{\tau^2} \Big) = P \Big( F < \frac{1}{1 + m \sigma_A^2/\sigma^2} \Big) . $$ {#eq:unbi-negative}
 Với sáu lô, mỗi lô năm giá trị, và $\sigma_A^2 = 0.1 \sigma^2$, xác suất này là $0.35$.
 
-*Ước lượng $0$.* Đặt $\delta = \frac1m (M_B - M_W)$ và $\delta^+ = \max(\delta, 0)$. Nếu $\delta < 0$, thì $\lvert \delta^+ - \sigma_A^2 \rvert < \lvert \delta - \sigma_A^2 \rvert$, vì $\sigma_A^2 \ge 0$. Xác suất của điều này là dương. Vậy $\delta^+$ có sai số bình phương trung bình nhỏ hơn $\delta$ với mọi tham số. Nó không còn là không chệch, vì $E \, \delta^+ > E \, \delta = \sigma_A^2$.
+*Ước lượng bằng $0$.* Đặt $\delta = \frac1m (M_B - M_W)$ và $\delta^+ = \max(\delta, 0)$. Nếu $\delta < 0$, thì $\lvert \delta^+ - \sigma_A^2 \rvert < \lvert \delta - \sigma_A^2 \rvert$, vì $\sigma_A^2 \ge 0$. Xác suất của điều này là dương. Vậy $\delta^+$ có sai số bình phương trung bình nhỏ hơn của $\delta$ với mọi tham số. Nó không còn là không chệch, vì $E \, \delta^+ > E \, \delta = \sigma_A^2$.
 
 *Hàm hợp lý của các phần dư.* Phân phối của $(S_B, S_W)$ không phụ thuộc vào $\mu$. Hàm hợp lý của nó với $\sigma^2 \le \tau^2$ tỉ lệ với
 $$ \Big( \frac{1}{\tau^2} \Big)^{(k - 1)/2} e^{-S_B/(2\tau^2)} \cdot \Big( \frac{1}{\sigma^2} \Big)^{k(m - 1)/2} e^{-S_W/(2\sigma^2)} . $$ {#eq:unbi-residual-likelihood}

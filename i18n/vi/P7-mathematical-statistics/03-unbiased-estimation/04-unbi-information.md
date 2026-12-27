@@ -51,7 +51,7 @@ Tích phân này tiến đến $0$ theo phần 1.
 
 *Phần 3.* Cho $E_\theta T^2 \le C$ trên $U$, nên $\lVert T r_\theta \rVert \le \sqrt C$. Trước hết ta chứng minh rằng khi $\theta' \to \theta$ trong $U$, với một $b \in L^2(\mu)$ cố định,
 $$ \int T \, r_{\theta'} \, b \, d\mu \to \int T \, r_\theta \, b \, d\mu . $$ {#eq:unbi-weak}
-Cắt $T$ tại $K > 0$. Phần của các tích phân với $\lvert T \rvert \le K$ hội tụ, vì $\lVert r_{\theta'} - r_\theta \rVert \to 0$ theo phần 2. Phần với $\lvert T \rvert > K$ không quá $\sqrt C \, \lVert b \, \mathbf{1}\{\lvert T \rvert > K\} \rVert$, với $\theta'$ cũng như với $\theta$. Số này nhỏ khi $K$ lớn, theo định lý hội tụ bị chặn.
+Cắt $T$ tại $K > 0$. Phần của các tích phân với $\lvert T \rvert \le K$ hội tụ, vì $\lVert r_{\theta'} - r_\theta \rVert \to 0$ theo phần 2. Phần với $\lvert T \rvert > K$ không quá $\sqrt C \, \lVert b \, \mathbf{1}\{\lvert T \rvert > K\} \rVert$, với $\theta'$ cũng như với $\theta$. Số này nhỏ khi $K$ lớn, theo định lý hội tụ bị trội.
 
 Cho $h \to 0$. Vì $p_{\theta + h} - p_\theta = (r_{\theta + h} + r_\theta)(r_{\theta + h} - r_\theta)$, phần 2 cho
 $$ \psi(\theta + h) - \psi(\theta) = \int T (r_{\theta + h} + r_\theta) \, h^{\mathsf T} \dot r_\theta \, d\mu + o(\lvert h \rvert) , $$

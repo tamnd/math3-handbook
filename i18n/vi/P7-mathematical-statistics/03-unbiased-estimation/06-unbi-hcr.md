@@ -24,7 +24,7 @@ $$ \psi(\theta') - \psi(\theta) = E_\theta ( T (L - 1) ) = E_\theta ( (T - \psi(
 Bình phương của số này không quá $\operatorname{Var}_\theta T \cdot \chi^2$ theo @thm:cauchy-schwarz-expectation. Dấu bằng nghĩa là $T - \psi(\theta)$ là một bội của $L - 1$, vì $\chi^2 > 0$.
 :::
 
-Số $\chi^2$ được gọi là khoảng cách khi bình phương của $P_{\theta'}$ tới $P_\theta$. Ta có thể lấy cận trên đúng theo $\theta'$. Cả @eq:unbi-hcr và cận trên đúng này đều được gọi là **cận Hammersley-Chapman-Robbins** [@hammersley1950; @chapmanrobbins1951].
+Số $\chi^2$ được gọi là khoảng cách khi bình phương từ $P_{\theta'}$ tới $P_\theta$. Ta có thể lấy cận trên đúng theo $\theta'$. Cả @eq:unbi-hcr và cận trên đúng này đều được gọi là **cận Hammersley-Chapman-Robbins** [@hammersley1950; @chapmanrobbins1951].
 
 ::: example ex:unbi-hcr-poisson (Trở lại xác suất của một giây im lặng)
 Với $n \ge 2$ số đếm Poisson có tổng $S$ và hai cường độ $\lambda$ và $\lambda'$, ta có

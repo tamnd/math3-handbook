@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Một ước lượng không chệch là tốt nhất tại $\theta_0$ khi và chỉ khi nó không tương quan với mọi ước lượng của số 0 có phương sai hữu hạn tại đó (@thm:unbi-zero-covariance). Một hàm không chệch của một thống kê đủ và đầy đủ là tốt nhất với mọi tổn thất lồi (@thm:unbi-convex-loss).
 - Ước lượng tốt nhất có thể vô dụng, như $(-2)^X$ (@ex:unbi-useless).
-- Dưới các điều kiện thông tin (@def:unbi-regular), đạo hàm đi vào được trong tích phân (@lem:unbi-interchange). Một thống kê làm mất đi trung bình của hiệp phương sai có điều kiện của hàm điểm (@thm:unbi-information-loss).
+- Dưới các điều kiện thông tin (@def:unbi-regular), ta có thể đưa đạo hàm vào trong tích phân (@lem:unbi-interchange). Một thống kê làm mất đi trung bình của hiệp phương sai có điều kiện của hàm điểm (@thm:unbi-information-loss).
 - Ma trận hiệp phương sai của $T$ ít nhất là $\dot\psi I^{-1} \dot\psi^{\mathsf T}$ (@thm:unbi-cramer-rao). Một tham số phiền nhiễu chưa biết làm thông tin giảm xuống $I_{11 \cdot 2}$ (@prop:unbi-nuisance).
 - Hai phân phối cho một cận không dùng đạo hàm (@thm:unbi-hcr).
 - Nhờ một tiên nghiệm, ta có một cận cho mọi ước lượng (@thm:unbi-van-trees), và một cận địa phương khi $n$ lớn (@cor:unbi-local).

@@ -105,7 +105,7 @@ Lấy $\theta' = \theta + h$ trong @thm:unbi-hcr. Khi đó $L = e^{nh(\bar X - \
 ::: solution exr:unbi-groups
 Đặt $q = 1 - p$. Theo câu hỏi thứ nhất của @chk:unbi-information, số món bị lỗi có thông tin $\frac{10}{pq}$. Phép thử dương tính với xác suất $g(p) = 1 - q^{10}$. Đó là một lần tung với xác suất $g(p)$, nên theo @eq:unbi-reparametrize thông tin của nó là
 $$ \frac{g'(p)^2}{g(p)(1 - g(p))} = \frac{(10 q^9)^2}{(1 - q^{10}) \, q^{10}} = \frac{100 q^8}{1 - q^{10}} . $$
-Tỉ lệ là $\frac{10 p q^9}{1 - q^{10}}$. Với $p = 0.01$, nó là $0.955$, và với $p = 0.2$, nó là $0.301$. Nếu lỗi hiếm gặp, một phép thử cho cả nhóm cho biết gần như nhiều bằng mười phép thử riêng lẻ.
+Tỉ lệ là $\frac{10 p q^9}{1 - q^{10}}$. Với $p = 0.01$, nó là $0.955$, và với $p = 0.2$, nó là $0.301$. Nếu lỗi hiếm gặp, một phép thử cho cả nhóm cho gần như nhiều thông tin bằng mười phép thử riêng lẻ.
 :::
 
 ::: solution exr:unbi-product
@@ -144,7 +144,7 @@ $$ \operatorname{Var} U_n = \frac{2}{n(n - 1)} \Big( \frac{2(n - 2)}{180} + \fra
 
 Cho $\theta \in \Theta$. Tập $\Theta$ mở và liên thông, nên có một đường $\gamma \colon [0, 1] \to \Theta$ gồm hữu hạn đoạn thẳng từ $\theta_0$ đến $\theta$. Với $x \in \mathcal{X}_0$, hàm $t \mapsto \ln p_{\gamma(t)}(x)$ liên tục, và nó có đạo hàm liên tục trên mỗi đoạn thẳng. Do đó
 $$ \ln p_\theta(x) - \ln p_{\theta_0}(x) = \int_0^1 \dot\gamma(t)^{\mathsf T} s_{\gamma(t)}(x) \, dt = \lim_{N \to \infty} \frac1N \sum_{j=1}^N \dot\gamma(\tfrac jN)^{\mathsf T} s_{\gamma(j/N)}(x) . $$
-Tại hữu hạn đỉnh của đường này, lấy $\dot\gamma = 0$. Các điểm $\frac jN$ tạo thành một tập đếm được. Vậy bên ngoài một tập không đáng kể, ta có thể thay mỗi $s_{\gamma(j/N)}(x)$ bằng $v_{\gamma(j/N)}(T(x))$. Khi đó các tổng là các hàm đo được của $T(x)$. Gọi $G_\theta(T(x))$ là giới hạn của chúng ở nơi giới hạn tồn tại, và đặt nó bằng $0$ ở những chỗ khác. Khi đó $p_\theta(x) = e^{G_\theta(T(x))} p_{\theta_0}(x)$ với $\mu$-hầu hết mọi $x$. Theo @thm:smod-factorization, $T$ là đủ.
+Tại hữu hạn đỉnh của đường này, lấy $\dot\gamma = 0$. Các điểm $\frac jN$ tạo thành một tập đếm được. Vậy bên ngoài một tập không đáng kể, ta có thể thay mỗi $s_{\gamma(j/N)}(x)$ bằng $v_{\gamma(j/N)}(T(x))$. Khi đó các tổng là các hàm đo được của $T(x)$. Gọi $G_\theta(T(x))$ là giới hạn của chúng ở nơi giới hạn tồn tại, và đặt nó bằng $0$ ở những chỗ khác. Khi đó $p_\theta(x) = e^{G_\theta(T(x))} p_{\theta_0}(x)$ với $\mu$-hầu mọi $x$. Theo @thm:smod-factorization, $T$ là đủ.
 
 *Phần 2.* Cho $X = (Y, Z)$ với $Y$ và $Z$ độc lập trong $\{0, 1\}$. Cho $P_\theta(Y = 1) = \frac{1 + \theta}{4}$. Cho $P_\theta(Z = 1)$ là $\frac14$ với $\theta < 1$ và $\frac34$ với $\theta > 2$. Cả bốn xác suất đều dương và có đạo hàm liên tục trên $\Theta$, nên các điều kiện thông tin được thỏa mãn. Xác suất của $Z$ không đổi ở gần mỗi $\theta$, nên hàm điểm chỉ phụ thuộc vào $Y$. Với $T = Y$, ta được $I_T = I$. Nhưng phân phối của $Z$ khi biết $Y$ không giống nhau trên hai khoảng, nên $T$ không đủ.
 :::
@@ -152,7 +152,7 @@ Tại hữu hạn đỉnh của đường này, lấy $\dot\gamma = 0$. Các đi
 ::: solution exr:unbi-van-trees-vector
 *Ma trận $M$.* Cho $v \ne 0$ và $v^{\mathsf T} M v = 0$. Cả hai phần của $M$ nửa xác định dương, nên $\int (v^{\mathsf T} \nabla u)^2 \, d\theta = 0$. Vì $\nabla u$ liên tục, $u$ không đổi trên mỗi đường thẳng có hướng $v$. Nó bằng $0$ ở xa trên đường thẳng đó, nên $u = 0$. Điều này mâu thuẫn với $\int u^2 \, d\theta = 1$. Vậy $M$ xác định dương.
 
-*Đồng nhất thức.* Cho vế trái hữu hạn. Ở nơi $u = 0$, hàm $u \ge 0$ đạt giá trị nhỏ nhất, nên $\nabla u = 0$ ở đó. Đặt $D_\theta(x) = s_\theta(x) + \frac{2 \nabla u(\theta)}{u(\theta)}$, trong đó thương là $0$ nếu $u(\theta) = 0$. Khi đó $\nabla_\theta (p_\theta(x) w(\theta)) = D_\theta(x) \, p_\theta(x) \, w(\theta)$ với $x \in \mathcal{X}_0$. Hàm $(T(x) - \psi(\theta)) \, p_\theta(x) \, w(\theta)$ khả vi liên tục theo $\theta$ và bằng $0$ bên ngoài một tập con compact của $\Theta$. Vậy tích phân của mỗi đạo hàm riêng trên $\mathbb{R}^k$ bằng $0$: lấy tích phân theo tọa độ đó trước. Do đó
+*Đồng nhất thức.* Giả sử vế trái hữu hạn. Ở nơi $u = 0$, hàm $u \ge 0$ đạt giá trị nhỏ nhất, nên $\nabla u = 0$ ở đó. Đặt $D_\theta(x) = s_\theta(x) + \frac{2 \nabla u(\theta)}{u(\theta)}$, trong đó thương là $0$ nếu $u(\theta) = 0$. Khi đó $\nabla_\theta (p_\theta(x) w(\theta)) = D_\theta(x) \, p_\theta(x) \, w(\theta)$ với $x \in \mathcal{X}_0$. Hàm $(T(x) - \psi(\theta)) \, p_\theta(x) \, w(\theta)$ khả vi liên tục theo $\theta$ và bằng $0$ bên ngoài một tập con compact của $\Theta$. Vậy tích phân của mỗi đạo hàm riêng trên $\mathbb{R}^k$ bằng $0$: lấy tích phân theo tọa độ đó trước. Do đó
 $$ \int (T(x) - \psi(\theta)) \, D_\theta(x) \, p_\theta(x) \, w(\theta) \, d\theta = \int \nabla\psi(\theta) \, p_\theta(x) \, w(\theta) \, d\theta . $$
 
 *Bất đẳng thức.* Gọi $Q$ là phân phối của $(\theta, X)$ với mật độ $p_\theta(x) w(\theta)$. Vì $E_\theta s_\theta = 0$, các số hạng hỗn hợp triệt tiêu và
@@ -165,9 +165,9 @@ Với $a \ne 0$, chia cho $a^{\mathsf T} M^{-1} a > 0$. Với $a = 0$, không c�
 ::: solution exr:unbi-hcr-constant
 Đặt $x = nu$. Khi đó $n^2 B_n$ là cận trên đúng theo $0 < x < n$ của $\frac{x^2}{(1 - x/n)^{-n} - 1}$. Đặt $g(x) = \frac{x^2}{e^x - 1}$.
 
-*Chặn trên.* Từ $-\ln(1 - t) \ge t$, ta được $(1 - \frac xn)^{-n} \ge e^x$. Vậy $n^2 B_n \le \sup_{x > 0} g(x)$ với mọi $n$.
+*Cận trên.* Từ $-\ln(1 - t) \ge t$, ta được $(1 - \frac xn)^{-n} \ge e^x$. Vậy $n^2 B_n \le \sup_{x > 0} g(x)$ với mọi $n$.
 
-*Chặn dưới.* Với một $x > 0$ cố định và $n > x$, ta có $n^2 B_n \ge \frac{x^2}{(1 - x/n)^{-n} - 1} \to g(x)$. Vậy giới hạn dưới của $n^2 B_n$ ít nhất là $\sup g$. Kết hợp lại, $n^2 B_n \to \sup_{x > 0} g(x)$.
+*Cận dưới.* Với một $x > 0$ cố định và $n > x$, ta có $n^2 B_n \ge \frac{x^2}{(1 - x/n)^{-n} - 1} \to g(x)$. Vậy giới hạn dưới của $n^2 B_n$ ít nhất là $\sup g$. Kết hợp lại, $n^2 B_n \to \sup_{x > 0} g(x)$.
 
 *Giá trị lớn nhất.* Hàm $g$ dương và tiến đến $0$ khi $x \to 0$ và khi $x \to \infty$. Vậy nó có giá trị lớn nhất, và tại đó $g'(x) = 0$. Điều này nghĩa là $2x(e^x - 1) = x^2 e^x$, hay $x = 2(1 - e^{-x})$. Hàm $x - 2(1 - e^{-x})$ bằng $0$ tại $0$, có độ dốc $-1$ tại đó, lồi ngặt và tiến ra vô cùng. Vậy nó có đúng một không điểm dương, $x = 1.5936$, và $g(1.5936) = 0.6476$. Khoảng cách tốt nhất là $u \approx \frac{1.59}{n}$.
 :::

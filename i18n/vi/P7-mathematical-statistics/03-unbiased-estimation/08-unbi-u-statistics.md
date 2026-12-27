@@ -59,7 +59,7 @@ Với một phân phối chuẩn, $\mu_4 = 3 \sigma^4$, và phương sai này l�
 *Hạch của Wilcoxon.* Cho phân phối có một mật độ đối xứng qua $0$, với hàm phân phối $F$. Khi đó $h_1(x) = P(X_2 > -x) = F(x)$. Biến $F(X_1)$ có phân phối đều trên $(0, 1)$, nên $\zeta_1 = \frac{1}{12}$. Hàm chỉ thị có $\zeta_2 = \frac14$. Vậy $\operatorname{Var} U_n = \frac{2n - 1}{6n(n - 1)}$ với mọi phân phối như vậy, và $n \operatorname{Var} U_n \to \frac13$.
 :::
 
-Nếu $\zeta_1 > 0$, phân phối của $U_n$ gần chuẩn khi $n$ lớn (Mục 6.4). Trường hợp $\zeta_1 = 0$ được gọi là suy biến, và phân phối giới hạn là một phân phối khác.
+Nếu $\zeta_1 > 0$, phân phối của $U_n$ gần với phân phối chuẩn khi $n$ lớn (Mục 6.4). Trường hợp $\zeta_1 = 0$ được gọi là suy biến, và phân phối giới hạn là một phân phối khác.
 
 ::: check chk:unbi-u-statistics
 1. Viết $\binom n2^{-1} \sum_{i < j} X_i X_j$ thành một hàm của $\bar X$ và $S^2$. Nó ước lượng đại lượng nào? Khi nào $\zeta_1 = 0$?

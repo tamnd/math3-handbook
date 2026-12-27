@@ -25,7 +25,7 @@ Mẫu số hữu hạn, vì $I$ liên tục trên $[\alpha, \beta]$. Nó dương
 *Lấy tích phân theo $\theta$.* Cố định $x \in \mathcal{X}_0$. Hàm $\theta \mapsto p_\theta(x) w(\theta)$ liên tục tuyệt đối trên $[\alpha, \beta]$ và bằng $0$ tại cả hai đầu mút. Điều này vẫn đúng sau khi nhân với $T(x) - \psi(\theta)$. Vậy tích phân của đạo hàm của tích bằng $0$ (@thm:ldiff-ftc):
 $$ \int_\alpha^\beta ( T(x) - \psi(\theta) ) \, \frac{\partial}{\partial\theta} ( p_\theta(x) w(\theta) ) \, d\theta = \int_\alpha^\beta \psi'(\theta) \, p_\theta(x) \, w(\theta) \, d\theta . $$ {#eq:unbi-parts}
 
-*Viết lại đạo hàm.* Tại một điểm có $w(\theta) = 0$, hàm $w \ge 0$ đạt giá trị nhỏ nhất. Vậy tại đó $w'(\theta) = 0$ nếu đạo hàm tồn tại. Do đó với hầu hết mọi $\theta$
+*Viết lại đạo hàm.* Tại một điểm có $w(\theta) = 0$, hàm $w \ge 0$ đạt giá trị nhỏ nhất. Vậy tại đó $w'(\theta) = 0$ nếu đạo hàm tồn tại. Do đó với hầu mọi $\theta$
 $$ \frac{\partial}{\partial\theta} ( p_\theta(x) w(\theta) ) = D_\theta(x) \, p_\theta(x) \, w(\theta) , \qquad D_\theta(x) = s_\theta(x) + \frac{w'(\theta)}{w(\theta)} , $$
 trong đó thương cuối cùng là $0$ nếu $w(\theta) = 0$.
 
@@ -42,7 +42,7 @@ $$ J(w) = \int_{-m}^m \frac{\pi^2}{m^3} \sin^2 \frac{\pi\theta}{2m} \, d\theta =
 Cho $X$ có phân phối $N(\theta, 1)$. Trung bình của một hàm không quá giá trị lớn nhất của nó, nên mọi ước lượng $T$ của $\theta$ thỏa mãn
 $$ \sup_{\lvert \theta \rvert \le m} E_\theta (T - \theta)^2 \ge \frac{1}{1 + \pi^2/m^2} = \frac{m^2}{m^2 + \pi^2} . $$ {#eq:unbi-bounded-mean}
 
-Với $m = 1, 3, 5, 10$, cận là $0.092$, $0.477$, $0.717$, $0.910$. Theo @sec:dcsn-computing, rủi ro lớn nhất của quy tắc tốt nhất dạng $cX$ là $\frac{m^2}{1 + m^2}$. Giá trị minimax nằm giữa hai số này. Với $m = 1$, giá trị minimax là $0.4496$ theo mục đó, nên ở đây cận yếu. Với $m$ lớn, cận tốt (@fig:unbi-van-trees).
+Với $m = 1, 3, 5, 10$, cận là $0.092$, $0.477$, $0.717$, $0.910$. Theo @sec:dcsn-computing, rủi ro lớn nhất của quy tắc tốt nhất dạng $cX$ là $\frac{m^2}{1 + m^2}$. Giá trị minimax nằm giữa hai số này. Với $m = 1$, giá trị minimax là $0.4496$ theo mục đó, nên ở đây cận yếu. Với $m$ lớn, cận này tốt (@fig:unbi-van-trees).
 :::
 
 ::: figure fig:unbi-van-trees {fig=p7-unbi-van-trees width=1.0 panels=2}
@@ -62,10 +62,10 @@ $$ \frac{n \, ( \int \psi' w_n \, d\theta )^2}{n \int I \, w_n \, d\theta + n \p
 Giản ước $n$. Vì $\psi'$ và $I$ liên tục tại $\theta_0$, các trung bình của chúng theo $w_n$ tiến đến $\psi'(\theta_0)$ và $I(\theta_0)$.
 :::
 
-Nếu $I(\theta_0) > 0$, vế phải tiến đến $\psi'(\theta_0)^2/I(\theta_0)$ khi $c \to \infty$. Vậy cận Cramér-Rao trở lại cho mọi ước lượng, nếu ta xét rủi ro lớn nhất trong các khoảng nhỏ. Mục 12.7 có các ước lượng đạt được nó.
+Nếu $I(\theta_0) > 0$, vế phải tiến đến $\psi'(\theta_0)^2/I(\theta_0)$ khi $c \to \infty$. Vậy cận Cramér-Rao lại đúng cho mọi ước lượng, nếu ta xét rủi ro lớn nhất trong các khoảng nhỏ. Mục 12.7 có các ước lượng đạt được nó.
 
 ::: check chk:unbi-van-trees
 1. Cho dữ liệu không nói lên điều gì, nên $I = 0$. Với $\psi(\theta) = \theta$, bạn được bất đẳng thức nào cho phương sai của một tiên nghiệm?
-2. Chứng minh thất bại ở đâu với tiên nghiệm đều trên $[-m, m]$?
+2. Chứng minh không dùng được ở chỗ nào với tiên nghiệm đều trên $[-m, m]$?
 3. Cho $X_1, \ldots, X_n$ độc lập có phân phối $N(\theta, 1)$, $\lvert \theta \rvert \le m$. Với $m$ nào thì cận cho rủi ro lớn nhất ít nhất là $\frac{0.9}{n}$?
 :::
