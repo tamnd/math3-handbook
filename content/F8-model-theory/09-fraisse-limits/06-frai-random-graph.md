@@ -9,13 +9,13 @@ We return to the graph of Section 9.1 with the tools of Sections 9.3 and 9.5. Pr
 ::: definition def:frai-extension-property (Extension property of a graph)
 Let $k, l \geq 0$. The **extension axiom** for $k$ and $l$ is the sentence
 $$ \forall u_1 \cdots \forall u_k \, \forall v_1 \cdots \forall v_l \, \Big( \bigwedge \text{distinct} \to \exists z \, \big( \bigwedge_{i} (z \neq u_i \wedge E(z, u_i)) \wedge \bigwedge_{j} (z \neq v_j \wedge \neg E(z, v_j)) \big) \Big) , $$
-where "distinct" stands for the formulas $w \neq w'$ for any two different variables $w, w'$ among the $u_i$ and $v_j$. A graph has the *extension property* if it satisfies the extension axioms for all $k$ and $l$: for any disjoint finite sets $U$ and $V$ of vertices there is a vertex $z \notin U \cup V$ joined to each vertex of $U$ and to no vertex of $V$.
+where "distinct" stands for the formulas $w \neq w'$ for any two different variables $w, w'$ among the $u_i$ and $v_j$. A graph has the *extension property* if it satisfies the extension axioms for all $k$ and $l$. In other words, for any disjoint finite sets $U$ and $V$ of vertices there is a vertex $z \notin U \cup V$ joined to each vertex of $U$ and to no vertex of $V$.
 :::
 
 @fig:frai-extension shows one case. The vertex $z$ is required to lie outside $U \cup V$. For a vertex in $V$ this follows from the rest, since a vertex is not joined to itself, but a vertex of $U$ could otherwise serve as its own witness. The proof of @prop:frai-pieces needs a witness outside the sets.
 
 ::: figure fig:frai-extension {fig=f8-frai-extension width=0.7}
-A set $U$ of three vertices, a set $V$ of two vertices, and a vertex $z$ that the extension axiom for $k = 3$ and $l = 2$ gives: joined to each vertex of $U$ and to no vertex of $V$. The picture leaves out the edges inside $U \cup V$, which play no part.
+A set $U$ of three vertices, a set $V$ of two vertices, and a vertex $z$ that the extension axiom for $k = 3$ and $l = 2$ gives. It is joined to each vertex of $U$ and to no vertex of $V$. The picture leaves out the edges inside $U \cup V$, which play no part.
 :::
 
 The **random graph** $\mathfrak{R}$ is the countable graph with the extension property. The next theorem shows that it exists and is unique up to isomorphism.
@@ -36,7 +36,7 @@ Let $\mathfrak{G}$ be a graph with the extension property. Then $\mathfrak{G}$ h
 
 Conversely let $\mathfrak{M}$ be the limit of $\mathcal{K}$, and let $U$ and $V$ be disjoint finite sets of its vertices. Let $\mathfrak{A}$ be the induced subgraph on $U \cup V$, and let $\mathfrak{B}$ be $\mathfrak{A}$ with one new vertex joined to the vertices of $U$ only. The extension property for $\mathfrak{A} \subseteq \mathfrak{B}$ gives an embedding of $\mathfrak{B}$ over $\mathfrak{A}$. The image of the new vertex is a witness, and it is not in $U \cup V$, since an embedding is injective. If $U \cup V$ is empty, any vertex is a witness.
 
-Now part 2 follows from part 3 of @lem:frai-extension-homogeneous and @thm:frai-fraisse, and part 1 follows from part 2. Part 3 is part 2 of @lem:frai-extension-homogeneous, since the age of each graph lies in $\mathcal{K}$. For part 4, the theory of the graphs with the extension property is $T_{\mathcal{K}}$ of Section 9.5 up to equivalence: both say that the substructures are graphs and that each finite graph extends by one vertex in each possible way. So part 4 is @thm:frai-theory.
+Now part 2 follows from part 3 of @lem:frai-extension-homogeneous and @thm:frai-fraisse, and part 1 follows from part 2. Part 3 is part 2 of @lem:frai-extension-homogeneous, since the age of each graph lies in $\mathcal{K}$. For part 4, the theory of the graphs with the extension property is $T_{\mathcal{K}}$ of Section 9.5 up to equivalence. Both say that the substructures are graphs and that each finite graph extends by one vertex in each possible way. So part 4 is @thm:frai-theory.
 :::
 
 ## The digits graph
@@ -61,7 +61,7 @@ First let there be two parts $P_1$ and $P_2$. If one part is empty, the other is
 For $r > 2$ parts, cut into $P_1$ and the union of the others. If $P_1$ is not a copy of $\mathfrak{R}$, then the union of the others is one, and it is cut into $r - 1$ parts. Induction on $r$ finishes the proof.
 :::
 
-The proof uses only the extension property, and not the way the parts are chosen. The complement of a coin graph is again a coin graph, and the same holds for $\mathfrak{R}$: exchange edges and non-edges, and the extension property for $U$ and $V$ becomes the one for $V$ and $U$.
+The proof uses only the extension property, and not the way the parts are chosen. The complement of a coin graph is again a coin graph, and the same holds for $\mathfrak{R}$. Exchange edges and non-edges; then the extension property for $U$ and $V$ becomes the one for $V$ and $U$.
 
 ::: check chk:frai-random-graph
 

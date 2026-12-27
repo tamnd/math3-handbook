@@ -40,7 +40,7 @@ Let $\mathcal{K}$ be the class of finite graphs, and suppose first that $\mathfr
 If $\mathfrak{R} \not\models \sigma$, then $\mathfrak{R} \models \neg \sigma$, so $\mu_n(\neg \sigma) \to 1$ and $\mu_n(\sigma) = 1 - \mu_n(\neg \sigma) \to 0$.
 :::
 
-The same statement for a language of relations is the **zero-one law for first-order logic**: for each sentence $\sigma$, the fraction of the structures with universe $\{1, \dots, n\}$ in which $\sigma$ is true tends to $0$ or to $1$. The proof above works for each finite language of relations. The class of all finite structures is a Fraïssé class by free amalgamation, and its limit has extension axioms that hold in almost all finite structures, by the same count.
+The same statement for a language of relations is the **zero-one law for first-order logic**. It says that for each sentence $\sigma$, the fraction of the structures with universe $\{1, \dots, n\}$ in which $\sigma$ is true tends to $0$ or to $1$. The proof above works for each finite language of relations. The class of all finite structures is a Fraïssé class by free amalgamation, and its limit has extension axioms that hold in almost all finite structures, by the same count.
 
 The law gives a decision procedure for limits of fractions. To find the limit of $\mu_n(\sigma)$, ask whether $\mathfrak{R} \models \sigma$. Since $T_{\mathcal{K}}$ is a complete theory with a list of axioms that a program can write down, a search for a proof of $\sigma$ or of $\neg \sigma$ from $T_{\mathcal{K}}$ ends. For example, the sentence that says that some vertex is joined to all other vertices is false in $\mathfrak{R}$, by the extension axiom for $k = 0$ and $l = 1$. So almost no finite graph has such a vertex.
 
