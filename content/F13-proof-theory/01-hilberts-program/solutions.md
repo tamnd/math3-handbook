@@ -69,6 +69,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:hilp-one-plus-two
+
 | Line | Equation | Reason |
 | --- | --- | --- |
 | 1 | $S0 + SS0 = S(S0 + S0)$ | sum with $S$ |
@@ -194,6 +195,7 @@ The program is `Search` in `examples/F13/checker`, and @sec:hilp-computing descr
 :::
 
 ::: solution exr:hilp-lean-invariant
+
 ```lean
 import Mathlib
 

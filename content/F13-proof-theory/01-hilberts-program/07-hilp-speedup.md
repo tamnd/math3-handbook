@@ -44,7 +44,7 @@ $$ \varphi_e(e) = f(h(e)) = f(p) . $$
 The function $f$ can grow as fast as you like, as long as it is computable. $\mathsf{PA}$ need not prove that the program for $f$ always stops. The proof uses only that it stops on one input, and that is a finite computation.
 
 ::: example ex:hilp-speedup-tower (The sentence for $f(p) = 2^p$)
-For $f(p) = 2^p$ the sentence $A$ says: "I have no proof in $\mathsf{PA}$ with a code that is at most $2^p$." Here $p$ is not a letter but a fixed number, the code of a proof of $A$ in $\mathsf{PA}^{+}$. A person who trusts $\mathrm{Con}_{\mathsf{PA}}$ needs one proof with the code $p$. A person who trusts only $\mathsf{PA}$ needs a proof with a code above $2^p$.
+For $f(p) = 2^p$ the sentence $A$ says that it has no proof in $\mathsf{PA}$ with a code that is at most $2^p$. Here $p$ is not a letter but a fixed number, the code of a proof of $A$ in $\mathsf{PA}^{+}$. A person who trusts $\mathrm{Con}_{\mathsf{PA}}$ needs one proof with the code $p$. A person who trusts only $\mathsf{PA}$ needs a proof with a code above $2^p$.
 
 There are faster functions. The towers are defined by $2_0 = 1$ and $2_{k + 1} = 2^{2_k}$. So $2_1 = 2$ and $2_2 = 4$, then $2_3 = 16$ and $2_4 = 65536$. The function $f(p) = 2_p$ is computable. So for some sentence and its code $p$, each proof in $\mathsf{PA}$ has a code above a tower of $p$ twos (@fig:hilp-speedup). No computer could hold it. Yet it exists, by the theorem.
 :::
