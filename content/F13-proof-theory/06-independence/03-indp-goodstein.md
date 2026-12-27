@@ -83,7 +83,7 @@ Let $A(a)$ be the formula $\forall b \ge 2 \; \forall m \, \bigl( \hat{o}(b, m) 
 - If $m < m'$, then $\hat{o}(b, m) \prec \hat{o}(b, m')$. Further $\hat{o}(b + 1, B_b(m)) = \hat{o}(b, m)$, and $B_b(m) \ge m$.
 - If $m > 0$ and $m' = B_b(m) \mathbin{\dot{-}} 1$, then $G(b, m, j + 1) = G(b + 1, m', j)$ for all $j$.
 
-The first two are the statements of @lem:oar-hereditary. Their proofs in F3 use strong induction on numbers, facts about digits, and the comparison of two normal forms at the first place where they differ. These are ordinary inductions, for formulas of arithmetic, and the comparison of codes is in @prop:onot-arithmetization. The third one is an induction on $j$ with the equations for $G$.
+The first two are the statements of @lem:oar-hereditary, except for $B_b(m) \ge m$, which follows by the same induction. Their proofs in F3 use strong induction on numbers, facts about digits, and the comparison of two normal forms at the first place where they differ. These are ordinary inductions, for formulas of arithmetic, and the comparison of codes is in @prop:onot-arithmetization. The third one is an induction on $j$ with the equations for $G$.
 
 *$A$ is progressive.* We work in $\mathsf{PA}$. Let $a$ be a code with $A(a')$ for all $a' \prec a$, and let $\hat{o}(b, m) = a$. If $m = 0$, then $j = 0$ is a witness. If $m > 0$, let $m' = B_b(m) \mathbin{\dot{-}} 1$. Then $m' < B_b(m)$, so
 $$ \hat{o}(b + 1, m') \prec \hat{o}(b + 1, B_b(m)) = \hat{o}(b, m) = a . $$

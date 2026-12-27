@@ -47,13 +47,13 @@ Now begin with 4.
 | 9 | 173 | $9^2 \cdot 2 + 9 + 2$ | $\omega^2 \cdot 2 + \omega + 2$ |
 | 10 | 211 | $10^2 \cdot 2 + 10 + 1$ | $\omega^2 \cdot 2 + \omega + 1$ |
 
-The numbers rise in each of these steps, and they go on to rise. Look at the third column. The large part $b^2 \cdot 2$ grows with the base, and subtracting 1 takes only a little from the small end. The last column tells another story. There the base has no influence, because $\omega$ stands in its place, and the only thing that a step does is to subtract. The ordinals fall.
+The numbers rise in each of these steps, and they keep on rising. Look at the third column. The large part $b^2 \cdot 2$ grows with the base, and subtracting 1 takes only a little from the small end. The last column tells another story. There the base has no influence, because $\omega$ stands in its place, and the only thing that a step does is to subtract. The ordinals fall.
 
 This is the whole proof that each sequence ends. By @lem:oar-hereditary the bump does not change the ordinal, and a smaller number has a smaller ordinal in the same base. So the ordinals of the terms go down strictly, and ordinals cannot go down for ever (@thm:oar-goodstein).
 
 ## How long is "for ever"?
 
-When does the sequence from 4 end? The computer can tell us, if we ask for the ordinals and not for the numbers. The ordinal $\omega^2 \cdot 2 + \omega$ comes in base 11, and $\omega^2 \cdot 2$ in base 23. Then one of the two squares is broken up. The ordinal is $\omega^2$ for the first time in the base
+When does the sequence from 4 end? The computer can tell us, if we ask for the ordinals and not for the numbers. The ordinal $\omega^2 \cdot 2 + \omega$ comes in base 11, and $\omega^2 \cdot 2$ in base 23. Then one of the two squares is broken up. The ordinal is $\omega^2$ in the base
 $$ 402\,653\,183 = 3 \cdot 2^{27} - 1 , $$
 and the last base is
 $$ 3 \cdot 2^{402\,653\,211} - 1 . $$ {#eq:indp-last-base-four}

@@ -116,7 +116,7 @@ Show that $\mathsf{PA}$ proves the principle of Paris and Harrington for pairs, 
 ::: exercise exr:indp-ph-goodstein {level=4 source=ketonen1981}
 We show in $\mathsf{PA}$: the principle of Paris and Harrington implies that each Goodstein sequence ends. The idea of colouring descending sequences of ordinals in this way comes from the work of Ketonen and Solovay. Work in $\mathsf{PA}$ and use the function signs $B$, $G$ and $\hat{o}$ of @sec:indp-goodstein.
 
-1. Show: if $m \le m'$, then $G(b, m, j) \le G(b, m', j)$ for all $j$.
+1. Let $b \ge 2$. Show: if $m \le m'$, then $G(b, m, j) \le G(b, m', j)$ for all $j$.
 2. Let $E(n, d)$ be the number that has the hereditary form $e_d$ in base $n$. Suppose that for some $n \ge 2$ and $d \ge 1$ the sequence from $E(n, d)$ in base $n$ never reaches 0. Read the proof of @lem:indp-colouring for a finite part of this sequence, with the bases $n + 1, \dots, M$. Which inductions does it use? Where does it use that codes are well-ordered?
 3. Apply the principle and get a contradiction. So $\mathsf{PA}$ with the principle as an axiom proves that all sequences from $E(n, d)$ in base $n$ end.
 4. Conclude the sentence @eq:indp-goodstein. This gives a second proof that $\mathsf{PA}$ does not prove the principle.

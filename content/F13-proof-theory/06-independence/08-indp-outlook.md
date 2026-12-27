@@ -8,7 +8,7 @@ We have seen three statements about finite objects that are true and that $\math
 
 All three have the form "for each $x$ there is a $y$ such that $R(x, y)$", where a program can check $R$. The number $y$ is the length of a sequence, the length of a battle or the end of an interval. In each case the smallest $y$ grows, for suitable $x$, faster than each function that $\mathsf{PA}$ proves total. By Chapter 5 this is enough.
 
-The pattern also says where the method does *not* work. Take a sentence of the form "for all $x$, $R(x)$", with a condition $R$ that a program can check. The conjecture of Goldbach has this form: each even number from 4 on is a sum of two primes. Here there is nothing to search for, and so no function that could grow. If such a sentence is true and $\mathsf{PA}$ does not prove it, the reason must be another one, as for the consistency of $\mathsf{PA}$. So the results of this chapter are no hint that a famous open problem has no proof in $\mathsf{PA}$.
+The pattern also says where the method does *not* work. Take a sentence of the form "for all $x$, $R(x)$", with a condition $R$ that a program can check. The conjecture of Goldbach has this form: each even number from 4 on is a sum of two primes. Here there is nothing to search for, and so no function that could grow. If such a sentence is true and $\mathsf{PA}$ does not prove it, the reason must be another one, as for the consistency of $\mathsf{PA}$. So the results of this chapter are no hint that an open problem of this form has no proof in $\mathsf{PA}$.
 
 And the pattern tells us how to get beyond $\mathsf{PA}$. For the first two statements we needed only that there is no endless descent below $\varepsilon_0$. A theory that proves this induction up to $\varepsilon_0$ proves them. For the principle of Paris and Harrington we needed the theorem of Ramsey for all $k$ at once. The theory $\mathsf{ATR}_0$ of Chapter 10 has both. @fig:indp-map puts the statements into their places.
 
@@ -61,5 +61,5 @@ They do give a measure. The end of the Goodstein sequences costs an induction up
 
 1. Take a path with three nodes and the root at one end. Is it embeddable in a star with the root at the center and three leaves? Is it embeddable in a path with five nodes and the root at one end?
 2. Compute $|1000|_h$ for $h = 1, 2, 3$, and $\operatorname{inv}(1000)$.
-3. Which of these sentences have the form "for each $x$ there is a $y$" with a condition that a program can check: Goldbach's conjecture, "there are infinitely many twin primes", @eq:indp-goodstein?
+3. In which of these sentences must a program search for a $y$ without a bound that is known before the search: Goldbach's conjecture, "there are infinitely many twin primes", @eq:indp-goodstein?
 :::

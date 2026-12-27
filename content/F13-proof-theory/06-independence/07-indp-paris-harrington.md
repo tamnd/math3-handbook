@@ -56,6 +56,10 @@ In the left sequence the triple $\{3, 4, 5\}$ has the differences 0 and 0, so it
 Is there a large homogeneous set? In the left sequence the bases $6, 7, \dots, 11$ have the codes $\omega^2 \cdot 2 + \omega + i$ for $i = 5, 4, \dots, 0$. All differences are 0, so each triple has the colour $=$. The set has 6 members, and it cannot go on, because the coefficient at the exponent 0 has gone down to 0. A homogeneous set of the colour $=$ uses up one coefficient. A homogeneous set of the colour $>$ or $<$ uses up exponents.
 :::
 
+For $d = 2$ the sets have 4 members and the colour has two signs. Take four codes that fall:
+$$ \omega^{\omega^2} + \omega^\omega + \omega , \quad \omega^{\omega^2} + \omega^\omega + 5 , \quad \omega^{\omega^2} + \omega^3 , \quad \omega^{\omega \cdot 2} . $$
+Row 1 is $1, \omega, \omega^2$, and row 2 is $1, 2$. Both begin with a step up, so the colour is $(<, <)$. The codes of row 0 are below $\omega^{\omega^\omega}$, those of row 1 below $\omega^\omega$, and those of row 2 are numbers. Row 1 goes up, and all its entries are exponents in the first code of row 0. The proof uses this.
+
 ::: lemma lem:indp-colouring (Homogeneous sets are short) {lean="none: planned in math3-lean on the codes of Chapter 3"}
 Let $d \ge 1$ and $n \ge 2$, and let $H \subseteq Q$ be homogeneous for this colouring of the subsets with $d + 2$ members. If $H$ has at least $d + 2$ members and $x_1$ is the smallest one, then $|H| \le x_1 - 1 + 2d$.
 :::
@@ -119,7 +123,7 @@ Now suppose that $\mathsf{PA}$ proves the principle. Let $R(n, N)$ be the formul
 By @thm:indp-paris-harrington-true the principle is true.
 :::
 
-We did not use any special $m$: the relatively large sets of the theorem have at least $3n + 3$ members, because their smallest member is at least that large. So $m = n + 4$ is only there to keep the sets with fewer than $n + 4$ members out of the game.
+The number $m = n + 4$ plays no role here. The first number is $3n + 3$, so each relatively large set has at least $3n + 3$ members, and this is more than $n + 4$. We write $n + 4$ only because the principle asks for some $m$.
 
 In the theorem $n$ enters at three places: the size of the sets, the number of colours and the first number. The size of the sets is the important one. For each fixed size $k$, $\mathsf{PA}$ proves the principle for all numbers of colours, all $m$ and all first numbers. @exr:indp-ph-pairs shows the method for pairs. So once more $\mathsf{PA}$ has a proof for each $k$ and no proof for all $k$.
 

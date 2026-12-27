@@ -20,7 +20,7 @@ So the battle is a walk on codes, and the number of the stage grows in each step
 $$ (\beta + 1, \; n) \; \longrightarrow \; (\beta, \; n + 1) , \qquad (\lambda, \; n) \; \longrightarrow \; (\lambda[n], \; n + 1) \; \text{ for a limit } \lambda . $$ {#eq:indp-battle-step}
 Compare this with the steps of Hardy in @eq:ptot-hardy-step. There is one difference: the number grows also at a limit step. That makes the battle longer.
 
-Begin a battle at stage $n$ with the hydra in order of the code $\alpha$, and let Hercules always cut the head on the right. Let $B_\alpha(n)$ be the stage at which only the root is left. The number of steps is $B_\alpha(n) - n$. By @eq:indp-battle-step,
+Begin a battle at stage $n$ with the hydra in order of the code $\alpha$, and let Hercules always cut the head on the right. Let $B_\alpha(n)$ be the stage at which only the root is left. (In the sections before, the letter $B$ with a base as index was the bump. In this section the index is always a code, and $B_\alpha(n)$ is always a stage.) The number of steps is $B_\alpha(n) - n$. By @eq:indp-battle-step,
 $$ B_0(n) = n , \qquad B_{\beta + 1}(n) = B_\beta(n + 1) , \qquad B_\lambda(n) = B_{\lambda[n]}(n + 1) . $$ {#eq:indp-battle}
 
 ::: example ex:indp-battle-lengths (Lengths)
@@ -78,6 +78,6 @@ Look at the height. For all hydras of height at most 2, that is, for the ordinal
 
 1. Follow the battle with the hydra $\omega + 1$ from stage 1 by @eq:indp-battle-step.
 2. Compute $B_{\omega \cdot 2 + 1}(1)$ with @eq:indp-battle-omega.
-3. Where would the proof of @eq:indp-battle-hardy fail if we compared the hydra with $H$ at a smaller number, that is, $B_\alpha(n)$ with $H_\alpha(n + 1)$?
+3. Where would the proof of @eq:indp-battle-hardy fail if we compared the hydra with $H$ at a larger number, that is, $B_\alpha(n)$ with $H_\alpha(n + 1)$?
 4. Hercules always cuts the head on the left of a hydra in order. Does @eq:indp-right-cut tell you something about this battle?
 :::

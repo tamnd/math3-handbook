@@ -9,7 +9,7 @@ title: Summary
 - If he always cuts the head on the right, the battle is at least as long as a walk of Hardy. $\mathsf{PA}$ does not prove that he always wins (@thm:indp-hydra-unprovable).
 - The infinite theorem of Ramsey (@thm:indp-ramsey) and the lemma of Kőnig give the Paris-Harrington principle (@thm:indp-paris-harrington-true). It asks for a homogeneous set that has at least as many members as its smallest member says.
 - The first differences of the ordinals of a Goodstein sequence give a colouring whose homogeneous sets are short (@lem:indp-colouring). So the numbers $N$ of the principle grow too fast, and $\mathsf{PA}$ does not prove it (@thm:indp-paris-harrington).
-- All these proofs use one pattern. The sentence says "for each $x$ there is a $y$", a program can check the condition, and the smallest $y$ is larger than each function that $\mathsf{PA}$ proves total.
+- All these proofs use one pattern. The sentence says "for each $x$ there is a $y$", a program can check the condition, and for suitable $x$ the smallest $y$ grows faster than each function that $\mathsf{PA}$ proves total.
 - There are finite statements that much stronger theories do not prove (@thm:indp-friedman), and there are sharp borders between provable and unprovable (@thm:indp-weiermann).
 
 ## Symbols

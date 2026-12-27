@@ -33,7 +33,7 @@ func Sequence(b int, m *big.Int, steps, bits int) ([]Term, error) {
 
 With numbers one cannot come far. But a second function, `Next`, takes only the code of a term and its base. It makes the limit steps and the successor step of @lem:indp-step. The test compares `Next` with the numbers, for all $m$ from 1 to 299 and the bases 2, 3 and 4. It checks also that the code goes down in the step and that all coefficients are smaller than the base. For @thm:indp-cichon the test compares the last base with the function `Hardy` of Chapter 5. It takes the starts $m < 60$ in the bases 2 to 6. Of these 300 sequences, 90 end within 300 steps with numbers of at most 64 bits, and in all 90 cases the two values agree.
 
-How does the program find the last base of the sequence from 4? It does not walk. Below $\omega^2$ there is a formula: a term $\omega$ is used up when the base goes from $x$ to $2x + 1$. So the test works with numbers of the form $a \cdot 2^c - 1$ and follows the terms $\omega$ one after another. It arrives at the base 402 653 183 with the code $\omega^2$, and from there at the last base @eq:indp-last-base-four.
+How does the program find the last base of the sequence from 4? It does not walk. Below $\omega^2$ there is a formula: a term $\omega$ is used up when the base goes from $x$ to $2x + 1$. So $k$ terms $\omega$ take the base $x$ to $2^k (x + 1) - 1$. With this the test goes from the base 23 to the base 402 653 183 with the code $\omega^2$. It does not write down the last base. It checks the two equations between numbers that give @eq:indp-last-base-four.
 
 ## Battles
 

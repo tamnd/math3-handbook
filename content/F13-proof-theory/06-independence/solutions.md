@@ -64,13 +64,13 @@ title: Solutions
 
 1. Not in the star. The images of the three nodes must lie one behind the other on a path from the root, and such a path in the star has only two nodes. In the path with five nodes it is embeddable.
 2. $|1000|_1 = 10$, $|1000|_2 = 4$ and $|1000|_3 = 3$. The next value is 2, so $\operatorname{inv}(1000) = 4$.
-3. The second and the third. For the twin primes: for each $x$ there is a $y > x$ such that $y$ and $y + 2$ are prime. Goldbach's conjecture has no search in it.
+3. The second and the third. For the twin primes: for each $x$ there is a $y > x$ such that $y$ and $y + 2$ are prime. Nobody can give a bound for this $y$ in advance, since the conjecture is open. In Goldbach's conjecture the two primes are smaller than the even number. So a program can check all pairs, and the sentence has the form "for all $x$, $R(x)$".
 :::
 
 ::: answer chk:indp-computing
 
 1. The base. It enters at the limit steps, where $\omega$ is replaced by the base plus 1.
-2. The ordinal is not affected, since the natural sum does not depend on the order. @eq:indp-right-cut is affected: if $q$ has other branches, the new hydra need not be in order, and the head on the right can belong to another branch.
+2. The ordinal is not affected, since the natural sum does not depend on the order. @eq:indp-right-cut is affected: if $q$ has other branches, the new hydra need not be in order. Hercules first uses up the damaged branch, which still stands on the right. After that the head on the right belongs to an older and larger branch, and not to a copy.
 3. There are 21 pairs and $2^{21} = 2\,097\,152$ colourings.
 :::
 
@@ -103,7 +103,7 @@ With the smallest member 1 all sets count: 16. With 2 there must be at least one
 
 1. If the term $g$ is at least $b$, then a power $b^e$ with $e \ge 1$ occurs in its form. The bump makes it larger, so $B_b(g) \ge g + 1$, and the next term is at least $g$. If $0 < g < b$, then $g$ is a digit, $B_b(g) = g$, and the next term is $g - 1$.
 2. Let $g \ge b$ be the term. The next term $B_b(g) - 1$ is smaller than its base $b + 1$, so $B_b(g) \le b + 1$. The bump is strictly increasing by @lem:oar-hereditary, and $B_b(b) = b + 1$. So $g \le b$, and $g = b$.
-3. The next term is $b$ in base $b + 1$. From there each step subtracts 1, and the term 0 comes in base $2b + 1$. By part 1 the terms do not fall up to the base $b$, and after the base $b + 1$ they fall. So $b$ is the largest term. For the start 4, $L = 3 \cdot 2^{402\,653\,211} - 1$, and the largest term is $(L - 1)/2 = 3 \cdot 2^{402\,653\,210} - 1$.
+3. The next term is $b$ in base $b + 1$. From there each step subtracts 1, and the term 0 comes in base $2b + 1$. If a term is smaller than its base, so are all later terms. So by part 1 the terms do not fall up to the base $b$, and after the base $b + 1$ they fall. So $b$ is the largest term. For the start 4, $L = 3 \cdot 2^{402\,653\,211} - 1$, and the largest term is $(L - 1)/2 = 3 \cdot 2^{402\,653\,210} - 1$.
 :::
 
 ::: solution exr:indp-other-bases
@@ -248,7 +248,7 @@ $$ X_i = \{ x \ge n : x > x_j \text{ and } F(x_j, x, c_j) \text{ for all } j < i
 ::: solution exr:indp-ph-goodstein
 
 1. By the facts about one step in the proof of @prop:indp-each-start, $B_b$ is increasing: if $m \le m'$, then the ordinals of the two bumped numbers in base $b + 1$ are $\hat{o}(b, m) \preceq \hat{o}(b, m')$, and so $B_b(m) \le B_b(m')$. The function $x \mathbin{\dot{-}} 1$ is increasing too. The claim follows by induction on $j$.
-2. Let $\alpha_x$ be the code of the term in base $x$, for all $x \ge n$. By assumption no term is 0. So $\mathsf{PA}$ proves by the facts about one step that $\alpha_{x + 1} \prec \alpha_x$ for all $x \ge n$. For each $M$ we have the colouring of the subsets with $d + 2$ members of $\{n + 1, \dots, M\}$, and it has a code number. The functions $\delta$ and $K$ are primitive recursive, and (D1) and (D2) follow from the definition of the comparison (@prop:onot-arithmetization). The proof of the lemma uses an induction on $r$ for the claim of step 2, with a formula that has only bounded quantifiers. It uses inductions on $j$ for "goes strictly up" and for the coefficients. And it uses that $q + 1$ different numbers cannot all be below $q$. All this is in $\mathsf{PA}$. That codes are well-ordered is used nowhere. In the text it gave only the last base $L$, and here there is none.
+2. Let $\alpha_x$ be the code of the term in base $x$, for all $x \ge n$. By assumption no term is 0. So $\mathsf{PA}$ proves by the facts about one step that $\alpha_{x + 1} \prec \alpha_x$ for all $x \ge n$. By induction on $m$, all coefficients in $\hat{o}(x, m)$ are smaller than $x$, and by induction on $d$ the code at the start is $e_d$. For each $M$ we have the colouring of the subsets with $d + 2$ members of $\{n + 1, \dots, M\}$, and it has a code number. The functions $\delta$ and $K$ are primitive recursive, and (D1) and (D2) follow from the definition of the comparison (@prop:onot-arithmetization). The proof of the lemma uses an induction on $r$ for the claim of step 2, with a formula that has only bounded quantifiers. It uses inductions on $j$ for "goes strictly up" and for the coefficients. And it uses that $q + 1$ different numbers cannot all be below $q$. All this is in $\mathsf{PA}$. That codes are well-ordered is used nowhere. In the text it gave only the last base $L$, and here there is none.
 3. By the principle there is an $N$ with
 $$ [n + 1 + 2d, \; N] \to_* (d + 3)^{d + 2}_{c} , \qquad c = 3^d . $$
    We can take $N$ as large as we like, so let $M = N - 2d > n$. Colour the subsets with $d + 2$ members of $\{n + 1 + 2d, \dots, N\}$ by the shifted colouring. By @eq:indp-too-short a homogeneous set with at least $d + 2$ members is not relatively large. This contradicts the choice of $N$.
