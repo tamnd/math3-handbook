@@ -15389,6 +15389,87 @@
   home: N24/10-toeplitz-szego/09-tplz-singular
   prerequisites: [strong-szego-limit-theorem]
   mathlib: none
+# N24 Integral Equations, Chapter 7
+- id: singular-integral-equation
+  term:
+    en: singular integral equation
+    vi: phương trình tích phân kỳ dị
+  forms:
+    en: [singular integral equations]
+    vi: []
+  home: N24/07-singular-equations/02-siec-constant
+  prerequisites: [singular-cauchy-operator, holder-continuous]
+  mathlib: none
+- id: regularizer
+  term:
+    en: regularizer of an operator
+    vi: toán tử chính quy hóa của một toán tử
+  forms:
+    en: [regularizer, regularizers]
+    vi: [toán tử chính quy hóa]
+  home: N24/07-singular-equations/03-siec-regularizer
+  prerequisites: [singular-integral-equation, compact-operator, fredholm-operator]
+  mathlib: none
+- id: transposed-singular-equation
+  term:
+    en: transposed singular equation
+    vi: phương trình kỳ dị chuyển vị
+  forms:
+    en: [transposed equation, transposed singular equations]
+    vi: []
+  home: N24/07-singular-equations/04-siec-solvability
+  prerequisites: [singular-integral-equation, regularizer]
+  mathlib: none
+- id: finite-hilbert-transform
+  term:
+    en: finite Hilbert transform
+    vi: biến đổi Hilbert hữu hạn
+  forms:
+    en: [finite Hilbert transforms]
+    vi: []
+  home: N24/07-singular-equations/05-siec-interval
+  prerequisites: [cauchy-principal-value, chebyshev-polynomial]
+  mathlib: none
+- id: airfoil-equation
+  term:
+    en: airfoil equation
+    vi: phương trình cánh máy bay
+  forms:
+    en: [airfoil equations, equation of the airfoil]
+    vi: []
+  home: N24/07-singular-equations/01-siec-opening
+  prerequisites: [cauchy-principal-value]
+  mathlib: none
+- id: symm-equation
+  term:
+    en: "Symm's equation"
+    vi: phương trình Symm
+  forms:
+    en: [equation of Symm]
+    vi: []
+  home: N24/07-singular-equations/06-siec-logarithm
+  prerequisites: [single-layer-potential, finite-hilbert-transform]
+  mathlib: none
+- id: finite-part-integral
+  term:
+    en: finite part integral
+    vi: tích phân phần hữu hạn
+  forms:
+    en: [finite part integrals]
+    vi: []
+  home: N24/07-singular-equations/07-siec-hypersingular
+  prerequisites: [cauchy-principal-value]
+  mathlib: none
+- id: hypersingular-equation
+  term:
+    en: hypersingular integral equation
+    vi: phương trình tích phân siêu kỳ dị
+  forms:
+    en: [hypersingular integral equations, hypersingular equation]
+    vi: []
+  home: N24/07-singular-equations/07-siec-hypersingular
+  prerequisites: [finite-part-integral, finite-hilbert-transform]
+  mathlib: none
 - id: laplace-method
   term:
     en: "Laplace's method"

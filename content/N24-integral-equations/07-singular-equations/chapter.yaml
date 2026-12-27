@@ -1,0 +1,5 @@
+title: "Singular integral equations on curves"
+budget: 41
+concepts: [singular-integral-equation, regularizer, transposed-singular-equation, finite-hilbert-transform, airfoil-equation, symm-equation, finite-part-integral, hypersingular-equation]
+figures: [n24-siec-wing, n24-siec-two-solutions, n24-siec-commutator, n24-siec-regularizer, n24-siec-chebyshev, n24-siec-ends, n24-siec-log, n24-siec-crack, n24-siec-map]
+sources: [muskhelishvili1977, kress2014, glauert1983, noether1920f, symm1963, carleman1922, tricomi1951, sneddon1946, hadamard1923, eomsingular2026, oconnor2016no, coifmanrochbergweiss1976, uchiyama1978, sarason1975, mathlib2026]

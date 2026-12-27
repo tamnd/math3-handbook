@@ -1,7 +1,7 @@
 ---
 title: "Các dãy suy diễn một phía"
 source: content/F13-proof-theory/02-cuts-and-herbrand/02-focl-calculus.md
-source_hash: "05164022"
+source_hash: "8977c0e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Dãy suy diễn của Gentzen có hai vế, và phép tính của ông có một
 
 Như trong F2, một công thức được lập trên một ngôn ngữ bậc nhất, và dấu bằng là một ký hiệu logic. Các biến bị một lượng từ ràng buộc không có tên riêng: trong chương này, hai công thức chỉ khác nhau ở tên của các biến ràng buộc là cùng một công thức. Vì vậy $A[t/x]$ luôn có nghĩa. Nếu một biến của $t$ sắp bị ràng buộc, trước hết ta đổi tên biến ràng buộc trong $A$.
 
-::: definition def:focl-negation-normal-form (Dạng chuẩn phủ định)
+::: definition def:focl-negation-normal-form (Dạng chuẩn phủ định) {lean="none: Mathlib chưa có dạng chuẩn phủ định cho các công thức bậc nhất"}
 Một *literal* là $\top$, $\bot$, một nguyên tử $P(\vec t\,)$ hoặc $t = u$, hoặc một trong hai công thức $\neg P(\vec t\,)$ và $t \neq u$. Các công thức ở **dạng chuẩn phủ định** được dựng từ các literal bằng $\wedge$, $\vee$, $\forall$ và $\exists$. *Phủ định* $\neg A$ của một công thức như vậy được định nghĩa bởi
 $$ \begin{aligned} & \neg \top = \bot, \quad \neg \bot = \top, \quad \neg\neg P(\vec t\,) = P(\vec t\,), \quad \neg (t \neq u) = (t = u), \\ & \neg (A \wedge B) = \neg A \vee \neg B, \quad \neg (A \vee B) = \neg A \wedge \neg B, \quad \neg \forall x \, A = \exists x \, \neg A, \quad \neg \exists x \, A = \forall x \, \neg A. \end{aligned} $$
 *Hạng* $\operatorname{rk}(A)$ là $0$ với một literal, là $\max(\operatorname{rk}(A), \operatorname{rk}(B)) + 1$ với $A \wedge B$ và $A \vee B$, và là $\operatorname{rk}(A) + 1$ với $\forall x \, A$ và $\exists x \, A$.
@@ -24,7 +24,7 @@ Một công thức $\varphi$ của F2, trong đó $\neg \varphi$ thay cho $\varp
 
 ## Sáu quy tắc
 
-::: definition def:focl-calculus (Phép tính dãy suy diễn một phía)
+::: definition def:focl-calculus (Phép tính dãy suy diễn một phía) {lean="none: dự kiến có trong math3-lean cho một phép tính viết dưới dạng kiểu quy nạp"}
 Một *dãy suy diễn* là một tập hữu hạn $\Gamma$ gồm các công thức ở dạng chuẩn phủ định. Ta viết $\Gamma, A$ thay cho $\Gamma \cup \{A\}$; công thức $A$ có thể đã thuộc $\Gamma$. **Phép tính dãy suy diễn một phía** có các quy tắc sau.
 
 1. *Tiên đề.* Tập $\Gamma$ là một tiên đề nếu các literal của $\Gamma$ cùng nhau hằng đúng: trong mỗi cấu trúc và dưới mỗi phép gán, có một literal trong số đó đúng.
@@ -90,7 +90,7 @@ Vậy một chương trình kiểm tra được một tiên đề: nó tính $\s
 
 ## Chiều cao và hạng cắt
 
-::: definition def:focl-height (Chiều cao và hạng cắt)
+::: definition def:focl-height (Chiều cao và hạng cắt) {lean="none: dự kiến có trong math3-lean cho một phép tính viết dưới dạng kiểu quy nạp"}
 *Chiều cao* của một phép suy dẫn là $0$ nếu nó là một tiên đề, và trong các trường hợp còn lại là chiều cao lớn nhất của các phép suy dẫn của các tiền đề cộng thêm $1$. Ta viết
 $$ \vdash^{a}_{\rho} \Gamma $$
 nếu $\Gamma$ có một phép suy dẫn với chiều cao nhiều nhất là $a$ trong đó mỗi công thức cắt có hạng nhỏ hơn $\rho$. Số $\rho$ nhỏ nhất như vậy đối với một phép suy dẫn cho trước là **hạng cắt** (cut rank) của nó.

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N24-integral-equations/00-front/01-n24-how-to-use.md
-source_hash: "45a72091"
+source_hash: "37f0606f"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,7 +135,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Phương trình có nhớ: Mục 1.2 đến 1.9.
 - Định thức của nhân: Mục 2.2, 2.4 đến 2.9 và 12.2 đến 12.4.
 - Phương trình loại một và bài toán ngược: Mục 1.2 đến 1.4, 1.6, 3.2 đến 3.8 và 4.2 đến 4.9.
-- Một chương trình giải phương trình Laplace: Mục 2.2 đến 2.4, 5.2 đến 5.9, 6.2 đến 6.6, 7.5, 7.6 và 12.2 đến 12.9.
+- Một chương trình giải phương trình Laplace: Mục 2.2 đến 2.4, 5.2 đến 5.9, 6.2 đến 6.6, 7.2, 7.5, 7.6 và 12.2 đến 12.9.
 - Bài toán bước nhảy trong mặt phẳng: Mục 2.3, 6.2 đến 6.8, 7.2 đến 7.5, 7.7 và 8.2 đến 8.9. Đây là lộ trình tới cuốn Phương trình vi phân và sai phân trong miền phức, hiện còn trong kế hoạch.
 - Phương trình trên nửa đường thẳng: Mục 1.2, 1.3, 1.7, 1.8, 8.2 và 9.2 đến 9.8.
 - Định thức Toeplitz: Mục 2.2, 2.4, 2.5, 2.8, 2.9 và 10.2 đến 10.9.
