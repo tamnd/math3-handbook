@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-bqpc-simon.py in Vietnamese.
+question: câu hỏi
+'$\text{to } f$': '$\text{đến } f$'
+measure: đo
+alt:
+  d14-bqpc-simon: "Hai đường ngang bắt đầu ở bên trái với 0 mũ n. Trên đường trên có một hộp H, rồi một hộp cao được tô phủ cả hai đường với chữ câu hỏi đến f, rồi một hộp H thứ hai, và một hộp với chữ đo. Sau đó một mũi tên chỉ tới kết quả y. Đường dưới chỉ đi qua hộp cao và có nhãn f của x sau hộp đó."

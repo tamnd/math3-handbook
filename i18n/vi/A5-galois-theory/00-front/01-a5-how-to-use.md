@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A5-galois-theory/00-front/01-a5-how-to-use.md
-source_hash: "31a76c99"
+source_hash: "0d249bab"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,5 +79,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Các bài toán cổ điển: phần lõi, rồi Chương 3, 7, 8 và 9.
 - Lộ trình tới trường hữu hạn và lý thuyết mã (D5): Chương 1, 2, 4, 5, 6 và 7.
 - Lộ trình tới lý thuyết số (T2 và T4): phần lõi, rồi Chương 5, 7, 10 và 12.
-- Lộ trình tới đại số giao hoán và lý thuyết mô hình (A7 và F8): phần lõi, rồi Chương 5 và 11.
+- Lộ trình tới đại số giao hoán và lý thuyết mô hình (A7 và F8): phần lõi, rồi Chương 5 và 11. Với A7, hãy đọc thêm các Mục 12.1 và 12.2, về bao đóng đại số của một trường hữu hạn và về giới hạn ngược.
 - Một khóa học một học kỳ: Chương 1 đến 4 và 6 đến 9.

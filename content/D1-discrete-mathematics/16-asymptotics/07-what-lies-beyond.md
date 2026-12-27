@@ -55,7 +55,7 @@ A coloring with 3 colors is a certificate for "this graph is 3-colorable": to ch
 
 In 1971 S. Cook proved that some problems in NP are the hardest ones [@cook1971]: if one of them lies in P, then every problem in NP does. Such problems are called [NP-complete]{.idx}. A year later R. Karp showed that 21 well-known problems are NP-complete [@karp1972], among them the 3-coloring of graphs and the Hamiltonian cycle.
 
-Whether P equals NP is open. Most researchers believe that P is not NP, so that no NP-complete problem has an algorithm that runs in polynomial time. C2 Algorithms treats these classes with precise models of computation, and it proves that problems are NP-complete.
+Whether P equals NP is open. Most researchers believe that P is not NP, so that no NP-complete problem has an algorithm that runs in polynomial time. D12 Algorithms treats these classes with precise models of computation. Its Chapter 12 proves Cook's theorem, and it proves that 3-coloring and other problems are NP-complete.
 
 ::: check chk:asy-beyond
 1. What is $\lceil \log_2 n! \rceil$ for $n = 6$? Does merge sort reach it?

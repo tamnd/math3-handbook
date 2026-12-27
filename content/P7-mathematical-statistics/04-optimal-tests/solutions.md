@@ -105,7 +105,7 @@ So $\phi = \phi_\theta$ almost everywhere where $f_\theta \ne k f_0$. The equati
 $$ R = \{x : 1 + x^2 > k \, (1 + (x - \theta)^2)\} , $$
 and this holds for every $\theta > 0$, with a $k$ that depends on $\theta$. The number $k$ is not $0$, because the size is not $1$.
 
-If $k = 1$, then $R = \{x > \frac{\theta}{2}\}$. This happens for at most one $\theta$, since the size of $R$ is $\alpha$. For all other $\theta$ the set $R$ is given by a quadratic inequality. It has two different real roots $x_1$ and $x_2$, because otherwise the size of $R$ would be $0$ or $1$. The equation is $(1 - k) x^2 + 2 k \theta x + 1 - k - k \theta^2 = 0$, so
+If $k = 1$, then $R = \{x > \frac{\theta}{2}\}$. This happens for at most one $\theta$, since the size of $R$ is $\alpha$. For all other $\theta$ the set $R$ is given by a quadratic inequality. The quadratic equation with the same sides has two different real roots $x_1$ and $x_2$, because otherwise the size of $R$ would be $0$ or $1$. The equation is $(1 - k) x^2 + 2 k \theta x + 1 - k - k \theta^2 = 0$, so
 $$ x_1 + x_2 = - \frac{2 k \theta}{1 - k} \ne 0 , \qquad x_1 x_2 = 1 - \frac{k \theta^2}{1 - k} = 1 + \frac{\theta}{2} (x_1 + x_2) . $$
 The roots are the ends of $R$, so they are the same for two such values $\theta \ne \theta'$. The second equation for both values gives $x_1 + x_2 = 0$, a contradiction.
 :::
