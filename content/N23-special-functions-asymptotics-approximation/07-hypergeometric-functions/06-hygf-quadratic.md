@@ -35,7 +35,7 @@ and this is @eq:hygf-quadratic-ode. Since $h(0) = f(0) = 1$, we get $h = g$.
 
 For $a = b = \frac12$ all three parameters on the right are again $\frac12, \frac12, 1$. So the transformation connects two values of the same function $K$.
 
-::: corollary cor:hygf-landen (Landen's transformation) {lean="none: Mathlib has no elliptic integral of this form"}
+::: corollary cor:hygf-landen (Landen's transformation) {lean="none: Mathlib has the arithmetic-geometric mean as NNReal.agm, but no elliptic integral"}
 For $0 \le k < 1$,
 $$ K \Big( \frac{2 \sqrt k}{1 + k} \Big) = (1 + k) \, K(k) . $$ {#eq:hygf-landen}
 With $k' = \sqrt{1 - k^2}$ and the [[arithmetic-geometric-mean]] $M$ of @def:ell-agm,
@@ -103,7 +103,7 @@ $$ q = e^{-\pi K(k')/K(k)} . $$ {#eq:hygf-nome}
 For $t = 1$ we have $k = k' = \frac{1}{\sqrt2}$. With $K(\frac{1}{\sqrt2}) = \frac{\Gamma(1/4)^2}{4 \sqrt\pi}$ from @exr:gmfn-lemniscate and the reflection formula, part 3 gives $\vartheta_3(e^{-\pi}) = \frac{\pi^{1/4}}{\Gamma(3/4)} = 1.0864348$. This is the formula @eq:psum-theta-one that N8 states without proof.
 
 ::: check chk:hygf-quadratic
-1. Use @eq:hygf-landen from right to left to write $K(0.8)$ as a multiple of $K$ at a smaller modulus.
+1. Use @eq:hygf-landen to write $K(0.8)$ as a multiple of $K$ at a smaller modulus.
 2. Compare the coefficients of $z$ and of $z^2$ on the two sides of @eq:hygf-quadratic for $a = 1$, $b = 1$.
 3. Compute $\vartheta_3(q)$ for $q = e^{-\pi}$ from the terms with $|n| \le 2$. How large is the rest?
 :::

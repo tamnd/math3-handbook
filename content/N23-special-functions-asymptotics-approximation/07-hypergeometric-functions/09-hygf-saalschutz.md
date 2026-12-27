@@ -4,7 +4,7 @@ title: Sums with three parameters, and computing
 
 ## More parameters
 
-::: definition def:hygf-general (The generalized hypergeometric series) {lean="none: Mathlib has only the case of three parameters, as ordinaryHypergeometric"}
+::: definition def:hygf-general (The generalized hypergeometric series) {lean="none: Mathlib has the series divided by gamma factors as Complex.regularizedHGFun; the tie comes with the Lean file of the volume"}
 Let $p, q \ge 0$, and let no $c_j$ be in $\{0, -1, -2, \dots\}$. The **generalized hypergeometric series** is
 $$ {}_pF_q(a_1, \dots, a_p; c_1, \dots, c_q; z) = \sum_{n=0}^{\infty} \frac{(a_1)_n \cdots (a_p)_n}{(c_1)_n \cdots (c_q)_n \, n!} \, z^n $$ {#eq:hygf-general}
 for all $z$ for which it converges.

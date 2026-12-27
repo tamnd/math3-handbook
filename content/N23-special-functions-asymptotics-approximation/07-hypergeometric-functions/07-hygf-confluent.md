@@ -6,7 +6,7 @@ title: Confluent functions
 
 In $F(a, b; c; \frac zb)$ we let $b \to \infty$. The singular point $z = b$ of the equation moves to infinity, where another singular point already is. In the series $\frac{(b)_n}{b^n} \to 1$, and one parameter disappears.
 
-::: definition def:hygf-confluent (Confluent hypergeometric functions) {lean="none: Mathlib has no confluent hypergeometric function"}
+::: definition def:hygf-confluent (Confluent hypergeometric functions) {lean="none: Mathlib has the series of M, divided by a gamma factor, as a case of Complex.regularizedHGFun, but not U"}
 For $a \in \mathbb{C}$, $c \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ and $z \in \mathbb{C}$ the **confluent hypergeometric function** $M$ is
 $$ M(a, c, z) = \sum_{n=0}^{\infty} \frac{(a)_n}{(c)_n \, n!} \, z^n . $$ {#eq:hygf-kummer-m}
 For $\operatorname{Re} a > 0$, $c \in \mathbb{C}$ and $\operatorname{Re} z > 0$ let
@@ -22,7 +22,7 @@ $$ z w'' + (c - z) w' - a w = 0 . $$ {#eq:hygf-kummer-equation}
 The function $U$ satisfies it too. Let $\varphi(t) = e^{-zt} t^{a-1} (1 + t)^{c-a-1}$. For $w = \int_0^\infty \varphi(t) \, dt$, @lem:gmfn-parameter allows us to differentiate under the integral, and the left side of @eq:hygf-kummer-equation is
 $$ \int_0^\infty \varphi(t) \, \big( z t^2 - (c - z) t - a \big) \, dt = -\int_0^\infty \frac{d}{dt} \Big( e^{-zt} t^a (1 + t)^{c-a} \Big) \, dt = 0 . $$
 
-::: proposition prop:hygf-kummer (Kummer's transformation) {lean="none: Mathlib has no confluent hypergeometric function"}
+::: proposition prop:hygf-kummer (Kummer's transformation) {lean="none: Mathlib has the series as a case of Complex.regularizedHGFun, but no transformation"}
 For $c \notin \{0, -1, -2, \dots\}$, $\; M(a, c, z) = e^z M(c - a, c, -z)$.
 :::
 
@@ -53,7 +53,7 @@ $$ \bigg| \int_0^\infty e^{-\zeta t} f_N(t) \, dt \bigg| \le B \, \frac{\Gamma(\
 This is $O(|\zeta^{-\alpha - N}|)$, because $|\zeta^{-\alpha}|$ and $|\zeta|^{-\operatorname{Re} \alpha}$ differ by a bounded factor. The first $N$ terms give $h_n \Gamma(\alpha + n) \zeta^{-\alpha - n}$. This formula is the gamma integral for $\zeta > 0$, and both sides are holomorphic for $\operatorname{Re} \zeta > 0$.
 :::
 
-::: theorem thm:hygf-confluent-asymptotic (Confluent functions at infinity) {lean="none: Mathlib has no confluent hypergeometric function"}
+::: theorem thm:hygf-confluent-asymptotic (Confluent functions at infinity) {lean="none: Mathlib has the series of M as a case of Complex.regularizedHGFun, but no expansion at infinity"}
 Let $0 < \delta < \frac\pi2$.
 
 1. Let $\operatorname{Re} a > 0$ and $c \in \mathbb{C}$. The function $U(a, c, z)$ has a holomorphic continuation from $\operatorname{Re} z > 0$ to the sector $|\arg z| < \frac{3\pi}{2}$, and uniformly for $|\arg z| \le \frac{3\pi}{2} - \delta$
