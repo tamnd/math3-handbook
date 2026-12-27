@@ -69,7 +69,7 @@ func TestDrinker(t *testing.T) {
 	}
 }
 
-// Example ex:focl-excluded-middle: A ∨ ¬A for A = ∀x (P(x) ∧ Q(x)).
+// Exercise exr:focl-excluded-middle: A ∨ ¬A for A = ∀x (P(x) ∧ Q(x)).
 func TestExcludedMiddle(t *testing.T) {
 	f := Forall("x", Conj(p(x), q(x)))
 	g := Disj(f, Not(f))

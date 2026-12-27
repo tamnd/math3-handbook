@@ -109,6 +109,10 @@ func Reduce(d, e *Derivation, c *Formula, s Sequent) *Derivation {
 	return &f
 }
 
+// endregion
+
+// region eliminate
+
 // Lower removes the cuts of rank r from a derivation whose cuts all have a rank of at most r. A height h becomes at
 // most 2 to the power h (Theorem thm:focl-cut-elimination).
 func Lower(d *Derivation, r int) *Derivation {
