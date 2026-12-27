@@ -29,6 +29,8 @@ The solution at a node satisfies all inequalities that were added to it and to t
 If the algorithm returns a solution, it is whole and satisfies $Ax \le b$. Let $x^*$ be an optimal solution. The first node contains it. A cut does not remove it, and if a node with $x^*$ branches, one of the two new nodes contains it. So there is a node with $x^*$ that does not branch. There the linear program has a solution with $v \ge cx^*$, and at the end the best value is at least $\lfloor v \rfloor \ge cx^*$, by step 4 or by step 5.
 :::
 
+If $Ax \le b$ has too many rows, we may start with some of them and put the others into $\mathcal{A}$. The proof stays right if the routine finds a violated row for each whole $x$ that is not a solution. Chapter 12 does this for tours.
+
 @fig:tuni-tree shows two runs. Each step is a linear program and a search, and the dual simplex method goes on from the last tableau. The number of nodes can be exponential in $n$. If P is not NP, no polynomial rule for the cuts and the unknowns keeps the numbers of nodes and cuts polynomial for all programs (@prop:tuni-binary-np-complete).
 
 ::: figure fig:tuni-tree {fig=c7-tuni-tree width=0.98}

@@ -52,7 +52,7 @@ What if no point of $Q_I$ satisfies $Ax \le b$? If $X$ is finite, the lemma of F
 
 The function $L$ is a maximum of linear functions, so it is convex. Let $\hat x$ attain $L(\lambda)$. For each $\mu \ge 0$ we have
 $$ L(\mu) \ge c\hat x + \mu (b - A\hat x) = L(\lambda) + (\mu - \lambda)(b - A\hat x) . $$
-So $b - A\hat x$ is a subgradient of $L$ at $\lambda$. It says what to do: if a condition is violated, raise its price, and if there is room, lower it. The *subgradient method* takes steps $\lambda \leftarrow \max(0, \lambda - \tau (b - A\hat x))$ with step lengths $\tau$ that become small. For equations we leave out the $\max$. It needs only an algorithm for the easy problem.
+So $b - A\hat x$ is a subgradient of $L$ at $\lambda$. It says what to do: if a condition is violated, raise its price, and if there is room, lower it. The *subgradient method* takes steps $\lambda \leftarrow \max(0, \lambda - \tau (b - A\hat x))$ with step lengths $\tau$ that become small. For equations we leave out the $\max$. The method needs only an algorithm for the easy problem.
 
 ::: pitfall pit:tuni-lagrange (The best price does not give the best solution)
 At the best price an optimal set of the easy problem can violate the hard condition, as $\{1, 5\}$ does. And if it satisfies the condition, it need not be optimal. We can be sure that it is optimal if also $\lambda (b - A\hat x) = 0$. Then $L(\lambda) = c\hat x$, and the bound is reached.
