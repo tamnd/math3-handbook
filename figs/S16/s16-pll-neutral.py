@@ -64,7 +64,7 @@ def opening(c):
 
 ALT_PLL_EXTERIOR_PROOF = ("Triangle ABC, A at the top, B at the bottom left; BC runs on to D at the right. M is on "
                           "AC, one tick on AM and MC. Segment BM goes on to E at the top right, two ticks on BM and "
-                          "ME. Segment CE. Angle BAC and angle ACE are shaded; a plain arc marks angle ACD.")
+                          "ME. Segment CE. Angle BAC and angle ACE are shaded; a plain arc marks angle ECD.")
 
 
 @figure("s16-pll-exterior-proof", size=(3.2, 1.9), alt=ALT_PLL_EXTERIOR_PROOF)

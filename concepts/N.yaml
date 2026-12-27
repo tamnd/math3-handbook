@@ -15076,4 +15076,84 @@
     vi: []
   home: N23/05-asymptotic-expansions/08-asxp-stokes
   prerequisites: [asymptotic-expansion, identity-theorem]
+# N24 Integral Equations, Chapter 3
+- id: singular-expansion-kernel
+  term:
+    en: singular value expansion of a kernel
+    vi: khai triển của một nhân theo giá trị kỳ dị
+  forms:
+    en: [singular value expansion, singular value expansions]
+    vi: [khai triển theo giá trị kỳ dị]
+  home: N24/03-hilbert-schmidt-kernels/02-hske-expansion
+  prerequisites: [singular-value, hilbert-schmidt-operator, integral-operator]
+  mathlib: none
+- id: best-degenerate-approximation
+  term:
+    en: best degenerate approximation
+    vi: xấp xỉ suy biến tốt nhất
+  forms:
+    en: [best degenerate approximations]
+    vi: [các xấp xỉ suy biến tốt nhất]
+  home: N24/03-hilbert-schmidt-kernels/03-hske-schmidt
+  prerequisites: [singular-expansion-kernel, degenerate-kernel]
+  mathlib: none
+- id: approximation-number
+  term:
+    en: approximation number
+    vi: số xấp xỉ
+  forms:
+    en: [approximation numbers, approximation number of an operator]
+    vi: [các số xấp xỉ, số xấp xỉ của một toán tử]
+  home: N24/03-hilbert-schmidt-kernels/03-hske-schmidt
+  prerequisites: [operator-norm, rank-of-map, compact-operator]
+  mathlib: none
+- id: weyl-multiplicative-inequality
+  term:
+    en: "Weyl's multiplicative inequality"
+    vi: bất đẳng thức Weyl dạng tích
+  forms:
+    en: ["Weyl's inequality between eigenvalues and singular values", "Weyl's inequality for the products"]
+    vi: [bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị]
+  home: N24/03-hilbert-schmidt-kernels/06-hske-weyl
+  prerequisites: [singular-value, algebraic-multiplicity, compact-operator]
+  mathlib: none
+- id: first-kind-equation
+  term:
+    en: integral equation of the first kind
+    vi: phương trình tích phân loại một
+  forms:
+    en: [integral equations of the first kind, equation of the first kind, equations of the first kind]
+    vi: [các phương trình tích phân loại một, phương trình loại một]
+  home: N24/03-hilbert-schmidt-kernels/07-hske-picard
+  prerequisites: [integral-operator, compact-operator]
+  mathlib: none
+- id: picard-criterion
+  term:
+    en: "Picard's criterion"
+    vi: tiêu chuẩn Picard
+  forms:
+    en: [criterion of Picard]
+    vi: []
+  home: N24/03-hilbert-schmidt-kernels/07-hske-picard
+  prerequisites: [first-kind-equation, singular-expansion-kernel]
+  mathlib: none
+- id: source-condition
+  term:
+    en: source condition
+    vi: điều kiện nguồn
+  forms:
+    en: [source conditions]
+    vi: [các điều kiện nguồn]
+  home: N24/03-hilbert-schmidt-kernels/08-hske-tikhonov
+  prerequisites: [picard-criterion, adjoint-operator]
+  mathlib: none
+- id: jentzsch-theorem
+  term:
+    en: "Jentzsch's theorem"
+    vi: định lý Jentzsch
+  forms:
+    en: [theorem of Jentzsch]
+    vi: []
+  home: N24/03-hilbert-schmidt-kernels/09-hske-jentzsch
+  prerequisites: [integral-operator, algebraic-multiplicity, transposed-kernel]
   mathlib: none

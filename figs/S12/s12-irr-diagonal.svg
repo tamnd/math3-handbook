@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.81pt" height="136.08pt" viewBox="0 0 134.81 136.08">
 <!-- figure s12-irr-diagonal from figs/S12/s12-irr-diagonal.py, function diagonal; fig:irr-diagonal -->
-<metadata id="m3-figure">{"name": "s12-irr-diagonal", "source": "figs/S12/s12-irr-diagonal.py", "function": "diagonal", "labels": ["fig:irr-diagonal"], "sha256": "f9a76a32139f9237e274bc062d7628f1d5899ec0510ac789c60183bd9b89fcd5", "alt": "Four unit squares make a square of side 2. A tilted square in colour joins the midpoints of the sides of the big square; each of its sides is the diagonal of one unit square, marked d."}</metadata>
+<metadata id="m3-figure">{"name": "s12-irr-diagonal", "source": "figs/S12/s12-irr-diagonal.py", "function": "diagonal", "labels": ["fig:irr-diagonal"], "sha256": "06c45eef46d1cf9be8089fb54848bba12f17c5eacab658a5ed6ecac0a217695b", "alt": "Four unit squares make a square of side 2. A tilted square in colour joins the midpoints of the sides of the big square; each of its sides is the diagonal of one unit square, marked d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -26,6 +26,8 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#892c96" stroke-miterlimit="10" d="M 76.93 -120.76 L 137.31 -60.38 L 76.93 0 L 16.52 -60.38 Z M 76.93 -120.76 " transform="matrix(0.993, 0, 0, -0.993, -4.601, 2.475)"/>
 </g>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 76.93 -120.76 L 76.93 0 " transform="matrix(0.993, 0, 0, -0.993, -4.601, 2.475)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.52 -60.38 L 137.31 -60.38 " transform="matrix(0.993, 0, 0, -0.993, -4.601, 2.475)"/>
 <path fill="#ffffff" fill-opacity="0.85" d="M 75.07 57.33 L 68.56 57.33 C 68.01 57.33 67.57 57.77 67.57 58.32 L 67.57 66.58 C 67.57 67.12 68.01 67.57 68.56 67.57 L 75.07 67.57 C 75.62 67.57 76.06 67.12 76.06 66.58 L 76.06 58.32 C 76.06 57.77 75.62 57.33 75.07 57.33 Z M 75.07 57.33 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="69.054" y="66.058"/>

@@ -18,7 +18,7 @@ E = math.sqrt(1 + 2 ** -3.5)  # x(x - 2) = 2^-3.5 at x = 1 +- E, where the curve
 assert abs(g(1 + E) + 3.5) < 1e-9
 
 
-@figure("s18-xeq-domains", size=(FULL * 0.85, 2.3), aspect="auto", alt="Two curves that fall steeply towards the dashed lines x = 0 and x = 2. The left branch, drawn dashed, lives on x less than 0 and rises to the left. The right branch, drawn solid, lives on x greater than 2 and rises to the right. The line y = 3 meets the right branch at x = 4, a solution, and the left branch at x = -2, a hollow point marked false root.")
+@figure("s18-xeq-domains", size=(FULL * 0.85, 2.3), aspect="auto", alt="Two curves that fall steeply towards the y-axis and the dotted line x = 2. The left branch, drawn dashed, lives on x less than 0 and rises to the left. The right branch, drawn solid, lives on x greater than 2 and rises to the right. The line y = 3 meets the right branch at x = 4, a solution, and the left branch at x = -2, a hollow point marked false root.")
 def domains(c):
     c.axes(L, R, -3.5, 4.6, xticks=[-2, 2, 4], yticks=())
     c.function(g, 1 + E, R, n=401, color="series1")

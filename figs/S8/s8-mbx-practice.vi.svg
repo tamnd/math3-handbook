@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.12pt" height="190.83pt" viewBox="0 0 288.12 190.83">
 <!-- figure s8-mbx-practice from figs/S8/s8-mbx-solve.py, function practice; fig:mbx-practice -->
-<metadata id="m3-figure">{"name": "s8-mbx-practice", "source": "figs/S8/s8-mbx-solve.py", "function": "practice", "labels": ["fig:mbx-practice"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Ba cân đĩa thăng bằng, từ (a) đến (c), mỗi túi ghi dấu chấm hỏi. (a) Bên trái: 2 túi và 3 khối lập phương; bên phải: 11 khối lập phương. (b) Bên trái: 4 túi và 2 khối lập phương; bên phải: 1 túi và 17 khối lập phương. (c) Bên trái: 3 túi và 5 khối lập phương; bên phải: 2 túi và 11 khối lập phương."}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-practice", "source": "figs/S8/s8-mbx-solve.py", "function": "practice", "labels": ["fig:mbx-practice"], "sha256": "babfc9d17f1e9fbb0359e3281228c54e7fdd25af5b53d1e0e795e654b13e98e6", "alt": "Ba cân đĩa thăng bằng, từ (a) đến (c), mỗi túi ghi dấu chấm hỏi. (a) Bên trái: 2 túi và 3 khối lập phương; bên phải: 11 khối lập phương. (b) Bên trái: 4 túi và 2 khối lập phương; bên phải: 1 túi và 17 khối lập phương. (c) Bên trái: 3 túi và 5 khối lập phương; bên phải: 2 túi và 11 khối lập phương."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

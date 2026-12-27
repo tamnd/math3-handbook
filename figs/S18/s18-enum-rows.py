@@ -12,7 +12,7 @@ assert all(p[1] < math.e < q[1] for p, q in zip(A, B))
 assert all(A[i][1] < A[i + 1][1] and B[i][1] > B[i + 1][1] for i in range(19))
 
 
-@figure("s18-enum-rows", size=(FULL * 0.85, 2.3), aspect="auto", alt="Twenty points of a lower row that rise from 2 towards 2.66, and twenty points of an upper row that fall from 4 towards 2.83. A dashed horizontal line at e lies between the two rows.")
+@figure("s18-enum-rows", size=(FULL * 0.85, 2.3), aspect="auto", alt="Twenty points of a lower row that rise from 2 to about 2.65, and twenty points of an upper row that fall from 4 to about 2.79. A dashed horizontal line at e lies between the two rows.")
 def fig(c):
     c.axes(0, 20.8, 1.9, 4.1, xlabel=r"n", ylabel="", origin=(0, 1.9), zero="", xticks=[5, 10, 15, 20],
            yticks=[2, 2.5, 3, 3.5, 4])

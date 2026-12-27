@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-fcut-contraction.py in Vietnamese.
+'(a)~no contraction': '(a)~chưa co'
+'(b)~contracted: BE, FG, AC': '(b)~đã co: BE, FG, AC'
+'(c)~then: BH, DG, AB': '(c)~rồi co: BH, DG, AB'
+alt:
+  c7-fcut-contraction: 'Ba đồ thị. Bên trái: bản đồ với các khả năng thông qua AB 2, AC 4, AH 3, BC 1, BE 5, BH 5, CD 1, CF 1, DE 1, DG 3, EH 3 và FG 4, trong đó CD, CF và DE được vẽ đậm. Ở giữa: năm đỉnh AC, BE, D, FG và H với các khả năng thông qua AC đến BE 3, AC đến H 3, AC đến D 1, AC đến FG 1, BE đến H 8, BE đến D 1 và D đến FG 3. Ba cạnh có số 1 được vẽ đậm. Bên phải: hai đỉnh ABCEH và DFG, nối với nhau bằng một cạnh nét đậm có số 3.'

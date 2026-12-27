@@ -20,7 +20,7 @@ assert dec(T) == "2.25"
 U = 1.25  # drawing units for 1 m
 
 
-@figure("s6-dadd-opening", size=(WIDE, 1.7), alt="A shaded ribbon of 1.45 metres and a hatched ribbon of 0.8 metres laid end to end over a measuring tape from 0 to 3 metres. A brace over both says 2.25 metres.")
+@figure("s6-dadd-opening", size=(WIDE, 1.7), alt="A shaded ribbon of 1.45 metres and a hatched ribbon of 0.8 metres laid end to end over a measuring tape from 0 to 3 metres. A brace over both has a question mark.")
 def opening(c):
     kid(c)
     for i in range(31):

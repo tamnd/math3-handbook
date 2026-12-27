@@ -1,0 +1,11 @@
+key: arikantelatar2009
+type: article
+authors: [Erdal Arıkan, Emre Telatar]
+title: On the rate of channel polarization
+journal: 2009 IEEE International Symposium on Information Theory
+year: 2009
+pages: 1493-1495
+doi: 10.1109/isit.2009.5205856
+arxiv: "0807.3806"
+open: true
+note: Shows that the block error of a polar code of length N below capacity is smaller than 2^(-N^b) for each b below one half and N large.

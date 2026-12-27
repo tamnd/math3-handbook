@@ -96,7 +96,7 @@ def guess(a, b):
             b.arrow((prev[0] + (0.26 if g > prev[0] else -0.26), prev[1] + 0.12),
                     (g + (-0.26 if g > prev[0] else 0.26), h - 0.06), color="accent", width=0.7)
         prev = (g, h)
-    b.caption = "each guess comes closer"
+    b.caption = "the guesses in order"
 
 
 ALT_MBX_CARD = ("Three rectangles drawn on a grid of 1 cm squares. (a) 4 cm by 7 cm, with 4 times 7 = 28 under it. "

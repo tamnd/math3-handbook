@@ -43,7 +43,7 @@ def special_angles(a, b, c):
     sixty(b)
     trace(b, B, 2.2, D, span=30)
     trace(b, C, 2.2, D, span=30)
-    b.segment(A, polar(A, 3.8, 30), color="ink", width=1.0)
+    b.segment(A, polar(A, 4.7, 30), color="ink", width=1.0)
     b.angle(A, B, D, label=r"30^\circ", r=16)
     name(b, D, "D", pos="right", gap=8)
     b.caption = "30 degrees"

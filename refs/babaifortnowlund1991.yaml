@@ -1,0 +1,12 @@
+key: babaifortnowlund1991
+type: article
+authors: [László Babai, Lance Fortnow, Carsten Lund]
+title: "Non-deterministic exponential time has two-prover interactive protocols"
+journal: Computational Complexity
+volume: 1
+number: 1
+year: 1991
+pages: 3-40
+doi: 10.1007/BF01200056
+open: false
+note: Proves that the sets with interactive proofs with two provers are the sets in NEXP.

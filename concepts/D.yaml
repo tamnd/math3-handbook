@@ -6920,3 +6920,84 @@
     vi: tương quan Fourier
   home: D14/08-quantum/08-bqpc-beyond
   prerequisites: [quantum-query]
+- id: complexity-class-ip
+  term:
+    en: class IP
+    vi: lớp IP
+  home: D14/10-interactive-proofs/02-ipsp-protocols
+  prerequisites: [probabilistic-turing-machine, complexity-class-np, complexity-class-pspace]
+- id: graph-non-isomorphism-problem
+  term:
+    en: graph non-isomorphism problem
+    vi: bài toán hai đồ thị không đẳng cấu
+  home: D14/10-interactive-proofs/03-ipsp-non-isomorphism
+  prerequisites: [graph-isomorphism, complexity-class-ip]
+- id: public-coin-protocol
+  term:
+    en: protocol with public coins
+    vi: giao thức với đồng xu công khai
+  forms:
+    en: [protocols with public coins]
+    vi: [các giao thức với đồng xu công khai]
+  home: D14/10-interactive-proofs/04-ipsp-public-coins
+  prerequisites: [complexity-class-ip]
+- id: merlin-arthur-class
+  term:
+    en: class MA
+    vi: lớp MA
+  home: D14/10-interactive-proofs/04-ipsp-public-coins
+  prerequisites: [public-coin-protocol, complexity-class-bpp]
+- id: arthur-merlin-class
+  term:
+    en: class AM
+    vi: lớp AM
+  home: D14/10-interactive-proofs/04-ipsp-public-coins
+  prerequisites: [public-coin-protocol, polynomial-hierarchy]
+- id: set-lower-bound-protocol
+  term:
+    en: set lower bound protocol
+    vi: giao thức cận dưới cho số phần tử
+  forms:
+    en: [set lower bound protocols]
+    vi: [các giao thức cận dưới cho số phần tử]
+  home: D14/10-interactive-proofs/05-ipsp-set-size
+  prerequisites: [arthur-merlin-class, pairwise-independent]
+- id: sum-check-protocol
+  term:
+    en: sum-check protocol
+    vi: giao thức kiểm tra tổng
+  forms:
+    en: [sum-check protocols]
+    vi: [các giao thức kiểm tra tổng]
+  home: D14/10-interactive-proofs/06-ipsp-sum-check
+  prerequisites: [public-coin-protocol]
+- id: arithmetization
+  term:
+    en: arithmetization
+    vi: số học hóa
+  home: D14/10-interactive-proofs/06-ipsp-sum-check
+  prerequisites: [sum-check-protocol, sharp-p-class]
+- id: linearization-operator
+  term:
+    en: linearization operator
+    vi: toán tử tuyến tính hóa
+  forms:
+    en: [linearization operators]
+    vi: [các toán tử tuyến tính hóa]
+  home: D14/10-interactive-proofs/07-ipsp-shamir
+  prerequisites: [arithmetization, quantified-boolean-formula]
+- id: shamir-theorem
+  term:
+    en: Shamir's theorem
+    vi: định lý Shamir
+  home: D14/10-interactive-proofs/07-ipsp-shamir
+  prerequisites: [linearization-operator, complexity-class-ip]
+- id: multi-prover-interactive-proof
+  term:
+    en: multi-prover interactive proof
+    vi: chứng minh tương tác nhiều người chứng minh
+  forms:
+    en: [multi-prover interactive proofs]
+    vi: [các chứng minh tương tác nhiều người chứng minh]
+  home: D14/10-interactive-proofs/09-ipsp-many-provers
+  prerequisites: [complexity-class-ip]
