@@ -16,7 +16,7 @@ In the rest of this chapter the formulas in infinite derivations are closed form
 
 ## The rules
 
-::: definition def:gent-omega-rule (Infinite calculus)
+::: definition def:gent-omega-rule (Infinite calculus) {lean="none: planned in math3-lean for a calculus as an inductive type"}
 A *sequent* is a finite set $\Gamma$ of closed formulas of $\mathcal{L}_A(X)$ in negation normal form and in value form. The *infinite calculus* has these rules.
 
 1. *Axiom.* $\Gamma$ is an axiom if it contains a true literal without $X$, or if it contains $X(n)$ and $\neg X(n)$ for some $n$.

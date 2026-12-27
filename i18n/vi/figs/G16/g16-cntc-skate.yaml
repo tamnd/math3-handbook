@@ -1,0 +1,9 @@
+# The labels of figs/G16/g16-cntc-skate.py in Vietnamese.
+'(a)~the path': '(a)~đường đi'
+'(b)~the angle $\theta$': '(b)~góc $\theta$'
+"start": "xuất phát"
+"end": "kết thúc"
+"forward": "đi tới"
+"backward": "đi lùi"
+alt:
+  g16-cntc-skate: "Hai khung. Bên trái là một đường đi bắt đầu tại một chấm ở dưới cùng, vòng sang phải và đi lên theo hai cung liền nét màu xanh lam đến một điểm quay lại, rồi trở về bên trái theo hai cung nét đứt màu cam. Nó kết thúc ở ngay phía trên điểm xuất phát. Các vạch ngắn dọc theo đường đi cho thấy lưỡi giày. Bên phải, góc theta tăng, giảm qua không, rồi lại tăng đến không."

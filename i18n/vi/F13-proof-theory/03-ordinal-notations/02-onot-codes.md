@@ -1,7 +1,7 @@
 ---
 title: "Các mã"
 source: content/F13-proof-theory/03-ordinal-notations/02-onot-codes.md
-source_hash: "574d363a"
+source_hash: "862953b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Số thứ tự $\omega^\omega + \omega \cdot 2$ là một tập vô hạn. Tên
 
 Trong một dạng chuẩn, ta viết mỗi số hạng đúng bằng số lần nó xuất hiện, nên $\omega \cdot 3$ trở thành $\omega + \omega + \omega$. Khi đó một tên chỉ có một loại thành phần, đó là các số mũ của nó.
 
-::: definition def:onot-code (Các mã dưới $\varepsilon_0$)
+::: definition def:onot-code (Các mã dưới $\varepsilon_0$) {lean="none: dự kiến làm trong math3-lean với một kiểu riêng cho các mã"}
 
 1. Một *biểu thức* là một tổng hữu hạn
 $$ \omega^{a_1} + \omega^{a_2} + \dots + \omega^{a_k} $$
