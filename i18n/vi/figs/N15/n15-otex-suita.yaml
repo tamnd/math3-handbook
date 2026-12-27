@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-otex-suita.py in Vietnamese.
+alt:
+  n15-otex-suita: "Hai đồ thị với thang lôgarit, mỗi đồ thị có một đường cong nét liền đi xuống từ đầu bên trái, có điểm thấp nhất ở bên phải điểm giữa và đi lên ở đầu bên phải. Bên trái, với r = 0.1, một đường cong nét đứt nằm trùng lên đường nét liền. Bên phải, với r = 0.01, đường nét liền cao hơn đường nét đứt một chút ở giữa, và hai đường gần như trùng nhau ở gần cả hai đầu."

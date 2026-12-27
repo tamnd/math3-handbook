@@ -18,7 +18,7 @@ $$ \int_\Omega \frac{\lvert u \rvert^2 \, e^{-\varphi}}{(1 + \lvert z \rvert^2)^
 Tại các điểm có $\varphi = -\infty$, ta đặt $e^{-\varphi} = \infty$ và $0 \cdot \infty = 0$. Trên mỗi tập compact, một hàm nửa liên tục trên thì bị chặn trên. Vậy trên các tập đó $e^{-\varphi}$ có một cận dưới dương, và $f$ có các hệ số thuộc $L^2_{\mathrm{loc}}(\Omega)$.
 
 ::: proof
-*Các thành phần.* Nếu $\varphi = -\infty$ trên một thành phần của $\Omega$ thì $f = 0$ hầu khắp nơi trên thành phần đó, và ta lấy $u = 0$ trên đó. Hợp của các thành phần còn lại là giả lồi theo phần 1 của @prop:plsh-operations. Vậy ta có thể giả sử rằng $\varphi \ne -\infty$ trên mỗi thành phần.
+*Các thành phần.* Nếu $\varphi = -\infty$ trên một thành phần của $\Omega$ thì $f = 0$ hầu khắp nơi trên thành phần đó, và ta lấy $u = 0$ trên đó. Hợp của các thành phần còn lại là giả lồi theo phần 1 của @prop:plsh-operations. Vậy ta có thể giả sử rằng trên mỗi thành phần, $\varphi$ không đồng nhất bằng $-\infty$.
 
 *Trọng bổ sung.* Đặt $\sigma = \log(1 + \lvert z \rvert^2)$. Khi đó $\bar\partial_k \sigma = z_k / (1 + \lvert z \rvert^2)$ và
 $$ L_\sigma(z; w) = \frac{(1 + \lvert z \rvert^2) \lvert w \rvert^2 - \lvert \langle w, z \rangle \rvert^2}{(1 + \lvert z \rvert^2)^2} \ge \frac{\lvert w \rvert^2}{(1 + \lvert z \rvert^2)^2} , $$ {#eq:dbar-sigma}

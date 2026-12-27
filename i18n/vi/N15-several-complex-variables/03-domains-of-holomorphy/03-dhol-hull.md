@@ -14,7 +14,7 @@ $$ \hat K_\Omega = \Bigl\{ z \in \Omega : \lvert f(z) \rvert \le \max_K \lvert f
 Với $K = \emptyset$, ta đặt $\hat K_\Omega = \emptyset$. Tập $\Omega$ là một **miền lồi chỉnh hình** nếu $\hat K_\Omega$ compact với mỗi tập compact $K \subseteq \Omega$. Như trong @def:dhol-domain, $\Omega$ không nhất thiết liên thông.
 :::
 
-Tên gọi này có lý do. Thay $\lvert f \rvert$ bằng các hàm affine thực trên $\mathbb{R}^n$. Mỗi nửa không gian đóng được cho bởi một hàm như vậy, và bao lồi đóng của $K$ là giao của các nửa không gian đóng chứa $K$. Vậy bao lồi này là tập các điểm mà tại đó không có hàm affine nào lớn hơn giá trị lớn nhất của nó trên $K$. Bao $\hat K_\Omega$ có cùng dạng, nhưng với nhiều hàm hơn. Càng nhiều hàm thì bao càng nhỏ.
+Tên gọi này có lý do. Thay $\lvert f \rvert$ bằng các hàm afin thực trên $\mathbb{R}^n$. Mỗi nửa không gian đóng được cho bởi một hàm như vậy, và bao lồi đóng của $K$ là giao của các nửa không gian đóng chứa $K$. Vậy bao lồi này là tập các điểm mà tại đó không có hàm afin nào lớn hơn giá trị lớn nhất của nó trên $K$. Bao $\hat K_\Omega$ có cùng dạng, nhưng với nhiều hàm hơn. Càng nhiều hàm thì bao càng nhỏ.
 
 ::: proposition prop:dhol-hull (Tính chất của bao) {lean="none: thư viện không có mệnh đề này"}
 Cho $\Omega \subseteq \mathbb{C}^n$ là tập mở, và cho $K \subseteq \Omega$ là tập compact.

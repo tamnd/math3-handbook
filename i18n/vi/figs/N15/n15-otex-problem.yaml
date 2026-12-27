@@ -1,0 +1,4 @@
+# The labels of figs/N15/n15-otex-problem.py in Vietnamese.
+'$f \text{ on } \Omega''$': '$f \text{ trên } \Omega''$'
+alt:
+  n15-otex-problem: "Một tập mở trong mặt phẳng, được tô màu, với trục nằm ngang ứng với z' và phương thẳng đứng ứng với z_n. Hai đường nét đứt nằm ngang ở các độ cao R và trừ R nằm ở phía trên và phía dưới tập này. Phần của trục ở bên trong tập là một đoạn đậm có hai đầu rỗng. Một nhãn ghi rằng f được cho trên đoạn này, và một dấu hỏi đứng thay cho các giá trị của F trên phần còn lại của tập."

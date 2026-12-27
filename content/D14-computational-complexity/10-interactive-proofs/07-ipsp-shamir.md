@@ -16,7 +16,7 @@ This polynomial has the same values as $g$ at the points with $x_i \in \{0, 1\}$
 Let $g = x^3 y + x^2 y^2$. For $x = 0$ it is $0$, and for $x = 1$ it is $y + y^2$. So linearization in $x$ gives $x (y + y^2)$. For $y = 0$ this is $0$ and for $y = 1$ it is $2x$. So linearization in $y$ gives $2xy$. In general, each power $x^a$ with $a \geq 1$ becomes $x$.
 :::
 
-For a formula $Q_1 x_1 \cdots Q_n x_n \, \varphi$ we linearize after each quantifier all variables that are bound outside of the next one:
+For a formula $Q_1 x_1 \cdots Q_n x_n \, \varphi$ we write after each quantifier $Q_i$ the linearizations for $x_1, \dots, x_i$:
 $$ Q_1 \Lambda_1 \; \; Q_2 \Lambda_1 \Lambda_2 \; \; Q_3 \Lambda_1 \Lambda_2 \Lambda_3 \; \; \cdots \; \; Q_n \Lambda_1 \cdots \Lambda_n \; \hat\varphi . $$ {#eq:ipsp-row}
 Here $Q_i$ stands for the operator $\forall_i$ or $\exists_i$. The operator next to $\hat\varphi$ is applied first. There are $J = n + \frac{n(n+1)}2$ operators. @fig:ipsp-operators shows the row for $n = 3$.
 

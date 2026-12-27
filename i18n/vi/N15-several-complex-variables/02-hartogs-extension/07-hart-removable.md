@@ -19,7 +19,7 @@ Tập $Z$ có thể rỗng, và khi đó ta không phải làm gì.
 ::: proof
 Theo @thm:hsev-identity, $Z$ không chứa tập mở nào ngoài tập rỗng. Vậy $\Omega \setminus Z$ trù mật trong $\Omega$, và có nhiều nhất một thác triển liên tục. Điều này cũng đúng với mỗi phần mở của $\Omega$. Vậy chỉ cần thác triển $f$ lên một lân cận của mỗi $a \in Z$: ở nơi hai lân cận như vậy cắt nhau, các thác triển trùng nhau.
 
-*Các tọa độ.* Cho $a \in Z$. Trong một hình cầu quanh $a$ chứa trong $\Omega$, có một điểm $b$ với $g(b) \ne 0$. Chọn các tọa độ affine với $a = 0$ sao cho $b$ nằm trên trục cuối cùng, và viết $z = (z', w)$. Khi đó $g(0, w)$ là một hàm chỉnh hình của $w$ ở gần 0 và không đồng nhất bằng 0. Theo @prop:cif-zeros-isolated, có $c > 0$ sao cho
+*Các tọa độ.* Cho $a \in Z$. Trong một hình cầu quanh $a$ chứa trong $\Omega$, có một điểm $b$ với $g(b) \ne 0$. Chọn các tọa độ afin với $a = 0$ sao cho $b$ nằm trên trục cuối cùng, và viết $z = (z', w)$. Khi đó $g(0, w)$ là một hàm chỉnh hình của $w$ ở gần 0 và không đồng nhất bằng 0. Theo @prop:cif-zeros-isolated, có $c > 0$ sao cho
 $$ g(0, w) \ne 0 \qquad \text{với } 0 < \lvert w \rvert \le c . $$
 
 *Đường tròn.* Hàm $g$ liên tục và không có không điểm nào trên tập compact $z' = 0$, $\lvert w \rvert = c$. Vậy có $\delta > 0$ sao cho $g(z', w) \ne 0$ với $\lvert z' \rvert < \delta$ và $\lvert w \rvert = c$. Ta lấy $c$ và $\delta$ nhỏ đến mức tập $\lvert z' \rvert < \delta$, $\lvert w \rvert \le c$ là tập con của một lân cận $W$ của $a$ mà trên đó $f$ bị chặn ở ngoài $Z$. @fig:hart-riemann cho thấy tập này. Đặt

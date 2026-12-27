@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-otex-slices.py in Vietnamese.
+'(a)~three slices': '(a)~ba mặt cắt'
+'(b)~the kernel at 0': '(b)~nhân tại 0'
+alt:
+  n15-otex-slices: "Hai đồ thị theo |t|. Bên trái: miền ở phía dưới đường cong |z| = exp(-|t|^2/2), được tô màu, đường cong bắt đầu ở độ cao 1 và đi xuống. Ba đoạn thẳng đứng tại |t| = 0, 0.7 và 1.4 đi từ trục đến đường cong, càng về bên phải càng ngắn. Bên phải: hai đường cong bắt đầu tại cùng một điểm ở độ cao -1.14 và đi lên. Đường nét đứt đi lên nhanh hơn và ra khỏi hình trước |t| = 1, đường nét liền đi tiếp đến 1.6."
