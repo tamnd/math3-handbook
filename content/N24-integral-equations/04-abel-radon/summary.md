@@ -21,7 +21,7 @@ title: Summary
 | $S(y)$ | the length of the curve up to the height $y$ | @sec:abeq-opening |
 | $J^\beta$ | the integral of order $\beta$, with the kernel $\frac{(t - s)^{\beta - 1}}{\Gamma(\beta)}$ | @sec:abeq-inversion |
 | $L(x, s)$ | the kernel after the second integration | @sec:abeq-general |
-| $Rf$ | the Radon transform of $f$. The number $Rf(\varphi, p)$ is the integral of $f$ over the line $x \cdot \theta = p$ with $\theta = (\cos \varphi, \sin \varphi)$ | @sec:abeq-radial |
+| $Rf$ | the integral of $f$ over the line $x \cdot \theta = p$ with $\theta = (\cos \varphi, \sin \varphi)$, as $Rf(\varphi, p)$ | @sec:abeq-radial |
 | $F(p)$ | the line transform of a radial function | @sec:abeq-radial |
 | $F_x(q)$ | the mean of the integrals over the lines at the distance $q$ from $x$ | @sec:abeq-radon |
 | $f_l(r)$, $g_l(p)$ | the Fourier coefficients of $f$ and $Rf$ in the angle | @sec:abeq-support |

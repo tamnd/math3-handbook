@@ -14350,7 +14350,7 @@ symbols:
       - scope: N13/11-restriction
         meaning: the restriction of the Fourier transform of f to a surface
       - scope: N24/04-abel-radon
-        meaning: 'the integral of f over the line with the points x with x \cdot \theta = p, \theta = (\cos \varphi, \sin \varphi), as Rf(\varphi, p)'
+        meaning: 'the integral of f over the line x \cdot \theta = p with \theta = (\cos \varphi, \sin \varphi), as Rf(\varphi, p)'
   - latex: '\theta^\perp'
     meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
     concept: radon-transform
