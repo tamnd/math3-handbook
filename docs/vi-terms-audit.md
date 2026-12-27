@@ -6022,7 +6022,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1, 3 and 4 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1, 3, 4 and 5 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6047,6 +6047,12 @@ Words that need a choice:
 | second preimage resistance; derived key | tính kháng va chạm yếu; khóa dẫn xuất |
 | absorbing; squeezing | hấp thụ; vắt |
 | proof of membership (in a Merkle tree) | bằng chứng thuộc tập |
+| encapsulation; to encapsulate, to decapsulate | bản đóng gói, for the text that carries the key; đóng gói, mở gói |
+| textbook RSA | RSA sách giáo khoa; RSA dạng sách giáo khoa at the first place |
+| running key; CRT form | khóa mẫu; dạng phần dư Trung Hoa |
+| factor of $N$; factor of a product | nhân tử; thừa số |
+| smooth number; factor base | số trơn; cơ sở nhân tử |
+| union bound | cận hợp |
 
 Terms that the plan homes, by chapter:
 
@@ -6062,3 +6068,8 @@ Terms that the plan homes, by chapter:
 | 4 | collision resistance; birthday attack; random oracle model | tính kháng va chạm; tấn công ngày sinh; mô hình tiên tri ngẫu nhiên |
 | 4 | Merkle-Damgård construction; length extension attack | cấu trúc Merkle-Damgård; tấn công mở rộng độ dài |
 | 4 | sponge construction; Merkle tree | cấu trúc bọt biển; cây Merkle |
+| 5 | public-key encryption scheme; key encapsulation mechanism | hệ mã hóa khóa công khai; cơ chế đóng gói khóa |
+| 5 | hybrid encryption; trapdoor permutation; RSA problem | mã hóa lai; hoán vị cửa sập; bài toán RSA |
+| 5 | Wiener's attack; quadratic sieve | tấn công Wiener; sàng bậc hai |
+| 5 | Rabin cryptosystem; Goldwasser-Micali cryptosystem | hệ mật Rabin; hệ mật Goldwasser-Micali |
+| 5 | quadratic residuosity assumption | giả thiết thặng dư bậc hai |

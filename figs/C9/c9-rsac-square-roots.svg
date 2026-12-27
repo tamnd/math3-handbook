@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.9pt" height="205.27pt" viewBox="0 0 298.9 205.27">
-<!-- figure c9-rsac-square-roots from figs/C9/c9-rsac-square-roots.py, function square_roots; fig:rsac-square-roots -->
-<metadata id="m3-figure">{"name": "c9-rsac-square-roots", "source": "figs/C9/c9-rsac-square-roots.py", "function": "square_roots", "labels": ["fig:rsac-square-roots"], "sha256": "1ca8779b2e05fad3739a7499fb44550b90263ed05795d65470d81392f64bc01c", "alt": "A square whose horizontal side holds the residues modulo 1019 and whose vertical side holds the residues modulo 1013. The four square roots of 1 are dots near the four corners: 1 at the bottom left, 687826 at the top left, 344421 at the bottom right and 1032246 at the top right. An arrow goes from the point 695976 near the bottom right edge to the root 687826 at the top left."}</metadata>
+<!-- figure c9-rsac-square-roots from figs/C9/c9-rsac-square-roots.py, function square_roots; no label -->
+<metadata id="m3-figure">{"name": "c9-rsac-square-roots", "source": "figs/C9/c9-rsac-square-roots.py", "function": "square_roots", "labels": [], "sha256": "e4d871fc6b34aaa76cfce4cc23dfc134d52169c481c10fc730e200a1fe5347ac", "alt": "A square whose horizontal side holds the residues modulo 1019 and whose vertical side holds the residues modulo 1013. The four square roots of 1 are dots near the four corners: 1 at the bottom left, 687826 at the top left, 344421 at the bottom right and 1032246 at the top right. An arrow goes from the point 695976 on the right edge near the bottom right corner to the root 687826 at the top left. Arrow marks on opposite edges show that they are glued."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -85,7 +85,7 @@ Left: the models of a complete theory $T$. They need not be isomorphic, but they
 A complete theory has a second property, which F5 makes precise. Say that a set of sentences is *listable* when a program prints its elements one after the other. Let $T$ be complete with a listable set of axioms. A program can list all derivations from the axioms, since each derivation is a finite object. For a given $\sigma$, it waits until a derivation of $\sigma$ or of $\neg \sigma$ appears, and one of them does appear, by completeness of $T$ and @thm:henk-completeness. So a program decides, for each $\sigma$, whether $T \models \sigma$.
 
 ::: remark rem:dfn-complete-decidable (Complete theories are decidable)
-A complete theory with a listable set of axioms in a countable language is decidable: a program decides for each sentence whether it is a consequence. F5 proves this with a definition of programs.
+A complete theory with a listable set of axioms in a countable language is decidable: a program decides for each sentence whether it is a consequence. F5 proves this for finite languages, with an exact definition of programs.
 :::
 
 ::: check chk:dfn-theories

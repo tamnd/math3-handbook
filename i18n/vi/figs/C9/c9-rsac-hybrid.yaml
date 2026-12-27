@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-rsac-hybrid.py in Vietnamese.
+'sender': 'bên gửi'
+'receiver': 'bên nhận'
+'k locked with pk': 'k khóa bằng pk'
+'m under k': 'm mã bằng k'
+alt:
+  c9-rsac-hybrid: "Một sơ đồ gồm ba cột. Ở bên trái, một hộp của bên gửi tạo một khóa mới k cùng với bản đóng gói c1 của khóa này dưới khóa công khai pk, và mã hóa m dưới k. Ở giữa, bản mã gồm một khối ngắn c1, rồi đến một khối dài c2, là thông điệp được mã hóa dưới k. Ở bên phải, một hộp của bên nhận mở c1 bằng khóa bí mật sk để lấy k, rồi mở c2 bằng k để lấy m."
