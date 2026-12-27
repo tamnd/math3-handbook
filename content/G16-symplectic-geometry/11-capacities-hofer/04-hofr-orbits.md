@@ -54,7 +54,7 @@ Let $H \colon \mathbb{R}^{2n} \to \mathbb{R}$ be smooth, and let $H^{-1}(c)$ be 
 Take $e$ and $N$ from @lem:hofr-tube, and apply @thm:hofr-dense-orbits on the symplectic manifold $(N, \omega_0)$ to $F = H - c$ and a number $e' < e$. The set $F^{-1}([-e', e']) = \Psi(S \times [-e', e'])$ is compact and has no critical point. The set $F^{-1}((-e', e'))$ lies in a ball $B^{2n}(R)$, so its capacity in $N$ is at most $\pi R^2$ by @prop:hofr-hz-monotone. The field of $F$ on $N$ is $X_H$. So a dense set of $t \in (c - e', c + e')$ has closed orbits of $X_H$ on $H^{-1}(t)$.
 :::
 
-This is the statement that Chapter 3 announced. The theorem of Ginzburg and Gürel, quoted there, shows that we cannot say "all levels": they found a proper function of class $C^2$ on $\mathbb{R}^4$ with a regular level that carries no closed orbit [@ginzburggurel2003]. In 1990 Struwe proved more than density. For a function of class $C^2$ with a compact connected regular level, almost every nearby level carries a closed orbit [@struwe1990].
+This is the statement that Chapter 3 announced. The theorem of Ginzburg and Gürel, quoted there, shows that we cannot say "all levels": they found a proper function of class $C^2$ on $\mathbb{R}^4$ with a regular level that carries no closed orbit [@ginzburggurel2003]. In 1990 Struwe proved more than density. For a smooth function with a compact regular level, almost every nearby level carries a closed orbit, in the sense of Lebesgue measure [@struwe1990].
 
 ## Hypersurfaces of contact type
 

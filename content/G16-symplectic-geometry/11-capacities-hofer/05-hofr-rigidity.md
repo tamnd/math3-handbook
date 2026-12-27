@@ -41,7 +41,7 @@ Let $U \subseteq \mathbb{R}^{2n}$ be open, and let $\varphi_k \colon U \to \math
 :::
 
 ::: proof
-We assume that $A$ is invertible. In @thm:hofr-eliashberg-gromov this holds, because $\varphi$ is a diffeomorphism there.
+The lemma assumes that $A$ is invertible. In @thm:hofr-eliashberg-gromov this holds, because $\varphi$ is a diffeomorphism there.
 
 *Reduction.* The maps $z \mapsto \varphi_k(x_0 + z) - \varphi(x_0)$ are symplectic embeddings of $U - x_0$, and they converge to $z \mapsto \varphi(x_0 + z) - \varphi(x_0)$. So we may assume that $x_0 = 0$ and $\varphi(0) = 0$. Let $c = w_G$, which is a capacity by @prop:hofr-equivalent.
 
@@ -83,7 +83,7 @@ This is not $\hat\omega$, because $\omega_x \ne 0$, and not $-\hat\omega$, becau
 
 The product trick works because one sign must hold on all of $T_x M \oplus \mathbb{R}^2$ at once. A map that reverses $\omega$ is a limit of nothing symplectic, and $\varphi \times \mathrm{id}$ reverses one factor and keeps the other.
 
-Eliashberg proved the theorem in 1987 with a theorem on wave fronts [@eliashberg1987]. Our proof follows the capacity route of Ekeland and Hofer [@ekelandhofer1989], which is the proof in the book of Hofer and Zehnder [@hoferzehnder1994]. The theorem makes symplectic homeomorphisms a natural class. Whether they behave like symplectic diffeomorphisms in other ways is the subject of $C^0$ symplectic topology, which this chapter does not treat.
+Eliashberg published an argument in 1987. It rests on a structure theorem for wave fronts, which the paper states without a full proof [@eliashberg1987]. Our proof follows the capacity route of Ekeland and Hofer [@ekelandhofer1989], which is the proof in the book of Hofer and Zehnder [@hoferzehnder1994]. The theorem makes symplectic homeomorphisms a natural class. Whether they behave like symplectic diffeomorphisms in other ways is the subject of $C^0$ symplectic topology, which this chapter does not treat.
 
 ::: check chk:hofr-rigidity
 1. Let $A = \operatorname{diag}(2, \frac12, 1, 1)$ in the coordinates $(q_1, p_1, q_2, p_2)$. Is $A^*\omega_0 = \pm\omega_0$? Compute $w_L(A(B^4(1)))$.

@@ -63,7 +63,7 @@ For each $A \subseteq \mathbb{R}^{2n}$ we have $w_G(A) \le 2e(A)$.
 :::
 
 ::: proof
-We may assume $e(A) < \infty$. Let $\varphi \in \operatorname{Ham}(\mathbb{R}^{2n})$ displace $A$, let $\psi \colon U \to \mathbb{R}^{2n}$ be a symplectic embedding with $\psi(B^{2n}(r)) \subseteq A$, and let $\delta > 0$. We show $\pi r^2 < 2\lVert \varphi \rVert + 4\delta$. This gives the theorem.
+We may assume $e(A) < \infty$. Let $\varphi \in \operatorname{Ham}(\mathbb{R}^{2n})$ displace $A$, let $\psi \colon U \to \mathbb{R}^{2n}$ be a symplectic embedding with $\psi(B^{2n}(r)) \subseteq A$, and let $\delta > 0$. We show $\pi r^2 \le 2\lVert \varphi \rVert + 4\delta$. This gives the theorem.
 
 *Step 1: the region.* Take $K$ from @lem:hofr-flat-time, and extend it by $0$ to all $t \in \mathbb{R}$. Then $K$ is smooth on $\mathbb{R} \times \mathbb{R}^{2n}$, its flow $\varphi^t$ is defined for all $t$, $\varphi^t = \mathrm{id}$ for $t \le 0$ and $\varphi^t = \varphi$ for $t \ge 1$. Let $\Delta = \lVert \varphi \rVert + 2\delta$, and let $\delta' = \frac{\delta}{6}$. There is $t_0 > 0$ with $K_t = 0$ for $t \le t_0$ and $t \ge 1 - t_0$. Let $M(t) = \max K_t \ge 0$ and $m(t) = \min K_t \le 0$. These functions are continuous, and they are $0$ outside $[t_0, 1 - t_0]$.
 
@@ -97,10 +97,10 @@ So $\pi r^2 \le I + \Delta < 2\Delta = 2\lVert \varphi \rVert + 4\delta$.
 @fig:hofr-fold shows Steps 1 and 3 for a small $T$. The ends of the region overlap after the wrap. Over the left end the maps are the identity, and over the right end they are $\varphi$. Since $\varphi$ moves $A$ off itself, the two layers do not meet.
 
 ::: figure fig:hofr-fold {fig=g16-hofr-fold width=0.95}
-(a) The region $V$ between the graphs of $a$ and $\Delta + b$ for $-T < t < 1 + T$, with dashed vertical lines at $t = 0$ and $t = 1$. Outside $[0, 1]$ the region is the strip $0 < s < \Delta$. (b) Its image under the wrap $\Theta$. The band $s = 0$ goes to the outer circle, and the two ends of the region overlap in the gray sector.
+(a) The region $V$ between the graphs of $a$ and $\Delta + b$ for $-T < t < 1 + T$, with dashed vertical lines at $t = 0$ and $t = 1$. Outside $[0, 1]$ the region is the strip $0 < s < \Delta$. (b) Its image under the wrap $\Theta$. The line $s = 0$ goes to the dashed circle. The image lies between the outer curve and the inner loop. The two ends of the region overlap in the gray sector.
 :::
 
-The proof is due to Lalonde and McDuff, who used it on all symplectic manifolds [@lalondemcduff1995]. Our version uses Gromov's theorem in $\mathbb{R}^{2n+2}$, so it works only in $\mathbb{R}^{2n}$. The idea is that a displacing map, run as a flow, turns a disc of the extra plane into a larger disc. The energy is the cost of the turn. A construction that puts two parts of a fibered set over one part of the base, with disjoint fibers, is called **symplectic folding**.
+The proof is due to Lalonde and McDuff, who used it on all symplectic manifolds [@lalondemcduff1995]. Our version uses Gromov's theorem in $\mathbb{R}^{2n+2}$, so it works only in $\mathbb{R}^{2n}$. The idea is that a displacing map, run as a flow, lets a region of the extra plane overlap itself. So the region fits over a smaller disc. The energy bounds the area of this disc, and Gromov's theorem forbids an area below $\pi r^2$. A symplectic embedding that places two parts of a fibered set over one part of the base, with disjoint fibers, is called **symplectic folding**.
 
 ## The Hofer metric is a metric
 
@@ -112,12 +112,12 @@ Let $\varphi \in \operatorname{Ham}(\mathbb{R}^{2n})$ with $\varphi \ne \mathrm{
 Let $\varphi(x) \ne x$. By continuity there is $\rho > 0$ such that the ball $B$ with the center $x$ and the radius $\rho$ has $\varphi(B) \cap B = \emptyset$. A translation takes $B^{2n}(\rho)$ onto $B$, so $w_G(B) \ge \pi\rho^2$. By @thm:hofr-energy-capacity, $\pi\rho^2 \le 2e(B) \le 2\lVert \varphi \rVert$. The rest is @cor:hofr-bi-invariant.
 :::
 
-For the ball the two bounds give $\frac12\pi r^2 \le e(B^{2n}(r)) \le \pi r^2$. In $\mathbb{R}^{2n}$ the factor $2$ is not needed: Hofer proved $w_G(A) \le e(A)$, so that $e(B^{2n}(r)) = \pi r^2$ [@hofer1990]. For a closed symplectic manifold $M$, Usher proved the sharp inequality $c_{HZ}(A) \le e(A)$ for all $A \subseteq M$, with $e$ defined in $M$ [@usher2010]. Lalonde and McDuff proved that the Hofer distance is a metric on $\operatorname{Ham}(M)$ for all symplectic manifolds $M$ [@lalondemcduff1995]. Our proof does not reach these results.
+For the ball the two bounds give $\frac12\pi r^2 \le e(B^{2n}(r)) \le \pi r^2$. In $\mathbb{R}^{2n}$ the factor $2$ is not needed: Hofer proved $w_G(A) \le e(A)$, so that $e(B^{2n}(r)) = \pi r^2$ [@hofer1990]. For a closed symplectic manifold $M$, Usher proved the sharp inequality $c_{HZ}(A) \le e(A)$ for all open sets $A \subseteq M$, with $e$ defined in $M$ [@usher2010]. Lalonde and McDuff proved that the Hofer distance is a metric on $\operatorname{Ham}(M)$ for all symplectic manifolds $M$ [@lalondemcduff1995]. Our proof does not reach these results.
 
 The energy measures the cost of a motion, and Chapter 2 said that this chapter would measure it. For a ball the answer is the capacity, up to the factor $2$ of our proof.
 
 ::: check chk:hofr-energy
 1. Compute $e(\lambda A)$ in terms of $e(A)$ for $\lambda > 0$.
-2. In the proof of @prop:hofr-displace-ball, which point of the disc of radius $1$ moves the farthest, and by how much, if $\eta$ is small?
+2. In the proof of @prop:hofr-displace-ball, which points of the disc of radius $1$ move the farthest, and by how much, if $\eta$ is small?
 3. In Step 4, why is $1 + 2T < 2\ell$ needed?
 :::

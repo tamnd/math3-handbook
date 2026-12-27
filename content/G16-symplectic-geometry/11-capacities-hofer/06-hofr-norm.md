@@ -2,7 +2,7 @@
 title: The Hofer norm
 ---
 
-A capacity measures sets. This section starts to measure maps. The size of a Hamiltonian diffeomorphism is the least total oscillation of a Hamiltonian that generates it. The rules of @prop:hflw-group-rules make this size a norm on the group, and the norm gives a distance that does not change under left or right products.
+A capacity measures sets. This section starts to measure maps. The size of a Hamiltonian diffeomorphism is the infimum of the total oscillation over the Hamiltonians that generate it. The rules of @prop:hflw-group-rules make this size a norm on the group, and the norm gives a distance that does not change under left or right products.
 
 ## Length and norm
 

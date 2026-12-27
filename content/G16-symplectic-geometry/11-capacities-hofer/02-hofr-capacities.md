@@ -22,7 +22,7 @@ A **symplectic capacity** on $\mathbb{R}^{2n}$ is a map $c$ from the subsets of 
 3. *Normalized.* $c(B^{2n}(1)) = c(Z(1)) = \pi$.
 :::
 
-Two sets that a symplectic map takes onto each other embed into each other, so they have the same capacity. Translations and linear symplectic maps are symplectic embeddings of $\mathbb{R}^{2n}$, so they keep each capacity. By the second rule $c(B^{2n}(r)) = c(Z(r)) = \pi r^2$. So a capacity measures a set by the area of a disc.
+Two sets that a symplectic embedding takes onto each other embed into each other, so they have the same capacity. Translations and linear symplectic maps are symplectic embeddings of $\mathbb{R}^{2n}$, so they keep each capacity. By the second rule $c(B^{2n}(r)) = c(Z(r)) = \pi r^2$. So a capacity measures a set by the area of a disc.
 
 ## The smallest and the largest capacity
 

@@ -69,7 +69,7 @@ By @prop:hofr-ellipsoid the capacity of Hofer and Zehnder of $E(a, b)$ with $a \
 @fig:hofr-transport shows the transport of @prop:hofr-hz-monotone. A symplectic map carries the levels of an admissible function to the levels of a new admissible function, and it carries the orbits along.
 
 ::: figure fig:hofr-transport {fig=g16-hofr-transport width=0.95}
-(a) Six level circles of the radial admissible function $G$ on the disc $B^2(1)$. The function is constant on the inner dashed disc and $0$ outside the outer dashed circle. (b) The images of the same circles and of the dashed circles under the map $(q, p) \mapsto (q, p + \frac12q^2)$, which keeps the area. They are the levels of $K = G \circ \varphi^{-1}$, and each one is an orbit of $K$.
+(a) Six level circles of the radial admissible function $G$ on the disc $B^2(1)$. The function is constant on the inner dashed disc and $0$ outside the outer dashed circle. (b) The images of the same circles and of the dashed circles under the map $(q, p) \mapsto (q, p + \frac12q^2)$, which keeps the area. The six solid curves are levels of $K = G \circ \varphi^{-1}$, and each one is an orbit of $K$.
 :::
 
 ::: check chk:hofr-hofer-zehnder

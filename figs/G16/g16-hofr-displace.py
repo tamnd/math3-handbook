@@ -43,7 +43,7 @@ def draw(a, b):
     left = np.stack([speed(pd) - c, pd], axis=-1)
     right = np.stack([speed(pd) + c, pd], axis=-1)
     a.path(np.concatenate([left, right[::-1]]), color="series1", width=1.2, closed=True)
-    a.axes(-1.3, 3.5, -1.3, 1.3, xlabel="q", ylabel="p", xticks=(2, 3), yticks=(1,), zero="", over=0.2, halo=("y1",))
+    a.axes(-1.3, 3.5, -1.3, 1.3, xlabel="q", ylabel="p", xticks=(2, 3), yticks=(), zero="", over=0.2)
     a.view(-1.5, 4.0, -1.45, 1.75)
     b.aspect = "auto"
     b.axes(-1.2, 1.2, 0, 4.0, xlabel="p", ylabel="", xticks=(-1, 0, 1), yticks=(1, 2, 3), zero="",

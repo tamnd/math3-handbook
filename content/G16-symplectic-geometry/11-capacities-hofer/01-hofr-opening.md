@@ -14,7 +14,7 @@ A size for symplectic geometry must change like an area. It must not increase un
 
 In @ex:slin-half-axes of Chapter 1 the two ellipsoids of $\mathbb{R}^4$ with the half axes $1, 2, 3, 4$ have the same volume. In the normal form of Williamson they are $E(2\pi, 12\pi)$ and $E(3\pi, 8\pi)$, and their linear widths are $2\pi$ and $3\pi$. So no linear symplectic map takes one onto the other. Chapter 1 asked if a nonlinear symplectic map can do it.
 
-@prop:hofr-ellipsoid answers this question. Every capacity has the value $2\pi$ on the first ellipsoid and $3\pi$ on the second. A capacity does not increase under symplectic maps in either direction, so it is the same on two sets that a symplectic map takes onto each other. Hence no symplectic map of an open set takes the first ellipsoid onto the second, linear or not.
+@prop:hofr-ellipsoid answers this question. Every capacity has the value $2\pi$ on the first ellipsoid and $3\pi$ on the second. A capacity does not increase under symplectic maps in either direction, so it is the same on two sets that a symplectic embedding takes onto each other. Hence no symplectic embedding of an open set takes the first ellipsoid onto the second, linear or not.
 
 ## Limits of symplectic maps
 
@@ -22,7 +22,7 @@ The second question concerns limits. The shears of @fig:hofr-limit keep the area
 $$ d\varphi_k = \begin{pmatrix} 1 & \cos kp \\ 0 & 1 \end{pmatrix} $$ {#eq:hofr-shear-derivative}
 do not converge at any point with $p \notin 2\pi\mathbb{Z}$. In this example the limit is symplectic, but nothing in the derivatives tells us why. Suppose that a sequence of symplectic diffeomorphisms converges uniformly to a diffeomorphism. Is the limit symplectic?
 
-In the plane the answer is yes, and the reason is the measure. A map keeps the area exactly if it keeps the area of every disc, and a uniform limit keeps this property (@exr:hofr-volume-limit). In $\mathbb{R}^{2n}$ with $n \ge 2$ the form $\omega_0$ is not determined by the volume of sets. A capacity takes the place of the measure, and the answer is again yes (@thm:hofr-eliashberg-gromov). The reason is the theorem on linear maps of Chapter 1: a linear map that keeps the capacity of all ellipsoids keeps $\omega_0$ up to the sign.
+In the plane the answer is yes, and the reason is the measure. A map keeps the area exactly if it keeps the area of every disc, and a uniform limit keeps this property (@exr:hofr-volume-limit). This gives the determinant $1$ or $-1$ for the derivative. That the sign is $+1$ is part of @thm:hofr-eliashberg-gromov. In $\mathbb{R}^{2n}$ with $n \ge 2$ the form $\omega_0$ is not determined by the volume of sets. A capacity takes the place of the measure, and the answer is again yes (@thm:hofr-eliashberg-gromov). The reason is the theorem on linear maps of Chapter 1: a linear map that keeps the capacity of all ellipsoids keeps $\omega_0$ up to the sign.
 
 ## The energy of a motion
 

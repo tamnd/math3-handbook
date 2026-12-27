@@ -37,7 +37,7 @@ The function $s$ of @eq:hofr-embedding-function has the following form [@mcduffs
 
 1. On $[a_n, b_n]$ we have $s(a) = a/\sqrt{a_n}$, and on $[b_n, a_{n+1}]$ we have $s(a) = \sqrt{a_{n+1}}$.
 2. On $[\tau^4, 7]$ we have $s(a) = \frac13(a + 1)$.
-3. On $[7, \frac{289}{36}]$ the function $s$ is piecewise linear with finitely many pieces.
+3. On $[7, \frac{289}{36}]$ we have $s(a) = \sqrt a$ except on finitely many closed intervals. On each of these the function $s$ is piecewise linear.
 4. For $a \ge \frac{289}{36}$ we have $s(a) = \sqrt a$.
 :::
 
@@ -83,10 +83,10 @@ On our test machine, $K = 4000$ gives the exact values of part 1 and part 2 on t
 @fig:hofr-staircase shows the result. The steps become shorter and accumulate at $\tau^4$.
 
 ::: figure fig:hofr-staircase {fig=g16-hofr-staircase width=0.95}
-(a) The function $s$ on $[1, 7]$ by @thm:hofr-staircase, solid, the volume bound $\sqrt a$, dashed, and the lower bounds from @eq:hofr-ech with $K = 4000$ on $[7, 9]$, dots. (b) The part $6 \le a \le 7$, with the corners $a_2 = 6.25$, $a_3 = 6.76$ and $a_4 = 6.84$ and a dotted vertical line at $\tau^4$.
+(a) The function $s$ on $[1, 7]$ by @thm:hofr-staircase, solid, the volume bound $\sqrt a$, dashed, and the lower bounds from @eq:hofr-ech with $K = 4000$ on $[7, 9]$, dots. Some dots lie below the dashed curve, where the volume gives the better bound. (b) The part $6 \le a \le 7$, with the corners $a_2 = 6.25$, $a_3 = 6.76$ and $a_4 = 6.84$ and a dotted vertical line at $\tau^4$.
 :::
 
-For $n = 1$ in @sec:hofr-capacities, @ex:hofr-ellipsoid-2-12 gave the value $5$ for $E(2, 12) = 2E(1, 6)$. This is $2s(6) = 2 \cdot \frac52$. In higher dimensions much less is known, and @sec:hofr-viterbo returns to the general question of how a capacity compares with the volume.
+In @sec:hofr-capacities, @ex:hofr-ellipsoid-2-12 gave the value $5$ for $E(2, 12) = \sqrt2\,E(1, 6)$. The factor $\sqrt2$ doubles all areas, so this is $2s(6) = 2 \cdot \frac52$. In higher dimensions much less is known, and @sec:hofr-viterbo returns to the general question of how a capacity compares with the volume.
 
 ::: check chk:hofr-staircase
 1. Write $N(1, 4)$ up to $N_6$, and find $N_5(1, a)/N_5(1, 1)$ for $4 \le a \le 5$.

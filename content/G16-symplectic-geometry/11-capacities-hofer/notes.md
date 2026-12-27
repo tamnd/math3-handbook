@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The width comes from the non-squeezing theorem in Gromov's paper of 1985 [@gromov1985]. Eliashberg proved the theorem on limits with wave fronts [@eliashberg1987]. Ekeland and Hofer defined capacities by axioms and built them from closed orbits [@ekelandhofer1989]. The capacity of Hofer and Zehnder and its use for closed orbits on dense sets of levels are in their book [@hoferzehnder1994]. Viterbo had proved the theorem on hypersurfaces of contact type in 1987 [@viterbo1987]. Hofer introduced the norm in 1990 [@hofer1990], and Lalonde and McDuff proved that it is a norm on each symplectic manifold [@lalondemcduff1995]. McDuff and Schlenk found the staircase [@mcduffschlenk2012], and Haim-Kislev and Ostrover found the pentagons [@haimkislevostrover2026].
+The width comes from the non-squeezing theorem in Gromov's paper of 1985 [@gromov1985]. Eliashberg derived the theorem on limits from a structure theorem for wave fronts, which he stated without a full proof [@eliashberg1987]. Ekeland and Hofer defined capacities by axioms and built them from closed orbits [@ekelandhofer1989]. The capacity of Hofer and Zehnder and its use for closed orbits on dense sets of levels are in their book [@hoferzehnder1994]. Viterbo had proved the theorem on hypersurfaces of contact type in 1987 [@viterbo1987]. Hofer introduced the norm in 1990 [@hofer1990], and Lalonde and McDuff proved that it is a norm on each symplectic manifold [@lalondemcduff1995]. McDuff and Schlenk found the staircase [@mcduffschlenk2012], and Haim-Kislev and Ostrover found the pentagons [@haimkislevostrover2026].
 
 ## Where it goes
 

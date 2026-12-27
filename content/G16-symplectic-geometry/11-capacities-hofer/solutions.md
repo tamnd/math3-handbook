@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:hofr-opening
 1. The derivative of $z \mapsto \lambda z$ is $\lambda$ times the identity of $\mathbb{R}^{2n}$, and its determinant is $\lambda^{2n}$. The disc in the plane of $z_1$ goes to a disc with the radius multiplied by $\lambda$, so its area is multiplied by $\lambda^2$.
 2. The map $z \mapsto (\sqrt{a_1/\pi}\,z_1, \sqrt{a_2/\pi}\,z_2)$ takes $B^4(1)$ onto $E(a_1, a_2)$, with the determinant $a_1a_2/\pi^2$. So $\operatorname{vol} E(a_1, a_2) = \frac12 a_1a_2$. Both ellipsoids give $\frac12 \cdot 24\pi^2 = 12\pi^2$.
-3. By @eq:hofr-shear-derivative the shear is $\varphi_k(q, p) = (q + \frac1k\sin kp, p)$. The distance is $\frac1k|\sin kp| \le \frac1k$, with equality where $\sin kp = \pm1$. The derivative is the identity where $\cos kp = 0$, which are the same points.
+3. The shear is $\varphi_k(q, p) = (q + \frac1k\sin kp, p)$, with the derivative @eq:hofr-shear-derivative. The distance is $\frac1k|\sin kp| \le \frac1k$, with equality where $\sin kp = \pm1$. The derivative is the identity where $\cos kp = 0$, which are the same points.
 :::
 
 ::: answer chk:hofr-capacities
@@ -61,7 +61,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:hofr-square
-The square is the region between two constant functions on an interval. By @lem:hofr-graph-region there is a symplectomorphism $\beta$ of $Q$ onto the disc $D$ of area $3$. Then $\beta \times \mathrm{id}$ maps $Q \times \mathbb{R}^{2n-2}$ onto $Z(R)$ with $\pi R^2 = 3$, and its inverse maps back. So $c(Q \times \mathbb{R}^{2n-2}) = c(Z(R)) = 3$ for each capacity.
+A rotation of the plane is symplectic, so we may assume that the sides of $Q$ are parallel to the axes. Then $Q$ is the region between two constant functions on an interval. By @lem:hofr-graph-region there is a symplectomorphism $\beta$ of $Q$ onto the disc $D$ of area $3$. Then $\beta \times \mathrm{id}$ maps $Q \times \mathbb{R}^{2n-2}$ onto $Z(R)$ with $\pi R^2 = 3$, and its inverse maps back. So $c(Q \times \mathbb{R}^{2n-2}) = c(Z(R)) = 3$ for each capacity.
 :::
 
 ::: solution exr:hofr-bounded
