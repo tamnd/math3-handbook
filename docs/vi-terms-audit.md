@@ -5762,6 +5762,8 @@ Words that need a choice:
 | dipole; quadrupole; Radau rule; step function | lưỡng cực; tứ cực; quy tắc Radau; hàm bậc thang |
 | choice of a diagonal sequence; square summable sequence; asymptotic form | cách chọn một dãy chéo; dãy bình phương khả tổng; dạng tiệm cận |
 | QR iteration, QL iteration; Mehler kernel; gap (of a support); resolution of the degree n | phép lặp QR, phép lặp QL; nhân Mehler; khe hở; độ phân giải của bậc $n$ |
+| overtone; mode (of a drum); nodal diameter | họa âm; dạng dao động; đường kính nút |
+| forward, backward recurrence; second of arc; eccentricity | truy hồi tiến, truy hồi lùi; giây cung; tâm sai |
 
 Terms that the plan homes, by chapter:
 
