@@ -17135,9 +17135,12 @@ symbols:
     concept: digital-signature
     volume: C9
   - latex: 'q_H'
-    meaning: the number of hash queries of an adversary
-    concept: full-domain-hash
+    meaning: 'the number of queries of an adversary to a random oracle H_2'
+    concept: identity-based-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the number of hash queries of an adversary
   - latex: 'g^x'
     meaning: "the public key y = g^x of Schnorr's protocol, with the secret key x"
     concept: identification-scheme
