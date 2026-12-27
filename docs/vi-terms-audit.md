@@ -5668,6 +5668,12 @@ Words that need a choice:
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; claimed, not refereed; preprint | được phát biểu mà không chứng minh; giả thuyết; được công bố, chưa qua phản biện; bản thảo |
 | milestone (of the volume) | cột mốc |
+| transformed sequence (of a method); null sequence | dãy biến đổi; dãy hội tụ về 0 |
+| matrix with finite rows; absolute row sum | ma trận có hàng hữu hạn; tổng tuyệt đối của hàng |
+| summation by parts; to telescope | phép lấy tổng từng phần; rút gọn liên tiếp |
+| integral form, exponential form (of Borel's method); Euler transform | dạng tích phân, dạng mũ; biến đổi Euler |
+| logarithmic mean; time average; weighted mean | trung bình lôgarit; trung bình theo thời gian; trung bình có trọng số |
+| two methods agree (on a series) | hai phương pháp cho cùng một tổng |
 
 Terms that the plan homes, by chapter:
 
@@ -5771,8 +5777,8 @@ Terms that the plan homes, by chapter:
 | 2 | characteristic value of a kernel; Hadamard's inequality for determinants | giá trị đặc trưng của một nhân; bất đẳng thức Hadamard cho định thức |
 | 2 | Fredholm determinant; Fredholm's first minor; regularized determinant | định thức Fredholm; định thức con thứ nhất của Fredholm; định thức chính quy hóa |
 | 2 | determinant of the identity plus a trace class operator | định thức của toán tử đồng nhất cộng một toán tử lớp vết |
-| 3 | singular value expansion of a kernel; best degenerate approximation; approximation number of an operator | khai triển của một nhân theo giá trị kỳ dị; xấp xỉ suy biến tốt nhất; số xấp xỉ của một toán tử |
-| 3 | Weyl's inequality between eigenvalues and singular values; integral equation of the first kind | bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị; phương trình tích phân loại một |
+| 3 | singular value expansion of a kernel; best degenerate approximation; approximation number (of an operator) | khai triển của một nhân theo giá trị kỳ dị; xấp xỉ suy biến tốt nhất; số xấp xỉ (của một toán tử) |
+| 3 | Weyl's multiplicative inequality (between eigenvalues and singular values); integral equation of the first kind | bất đẳng thức Weyl dạng tích (giữa trị riêng và giá trị kỳ dị); phương trình tích phân loại một |
 | 3 | Picard's criterion; source condition; Jentzsch's theorem | tiêu chuẩn Picard; điều kiện nguồn; định lý Jentzsch |
 | 4 | Abel's equation with a general kernel; tautochrone; line transform of a radial function | phương trình Abel với nhân tổng quát; đường đẳng thời; biến đổi theo đường thẳng của hàm xuyên tâm |
 | 4 | Radon's inversion formula; Cormack's formula | công thức nghịch đảo Radon; công thức Cormack |
@@ -5904,6 +5910,11 @@ Words that the chapters added:
 | 3 | Weinstein's splitting theorem; flux conjecture; Alexander trick | định lý tách Weinstein; giả thuyết thông lượng; thủ thuật Alexander |
 | 3 | regular level; swept area; last map (of a flow); proper map | mức chính quy; diện tích quét được; ánh xạ cuối; ánh xạ riêng |
 | 3 | Dehn twist; implicit midpoint rule; ring | phép xoắn Dehn; công thức trung điểm ẩn; hình vành khăn |
+| 4 | push-off; self-intersection number; antidiagonal | phép đẩy lệch; số tự giao; phản đường chéo |
+| 4 | lobe (of a figure eight); sector; immersed curve | thùy; hình quạt; đường cong dìm |
+| 4 | section (of a surface by a plane); section (of a bundle) | mặt cắt; lát cắt |
+| 4 | area class; rotation number; slogan | lớp diện tích; chỉ số quay; khẩu hiệu |
+| 4 | nearby Lagrangian conjecture | giả thuyết về các đa tạp con Lagrange ở gần |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -5911,7 +5922,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap and one-tree. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap and one-tree. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -5991,7 +6002,29 @@ Words from the pages of Chapter 3, for the later chapters:
 | star (a tree); ring road | hình sao; đường vành đai |
 | checker; round (of an algorithm) | bộ kiểm tra; vòng |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung.
+Words from the pages of Chapter 4, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| source; sink; room; residual network | đỉnh phát; đỉnh thu; phần còn trống, or chỗ trống in everyday text; mạng thặng dư, as in D12 |
+| full, empty (arc); flow arc | đầy, rỗng; cung có luồng |
+| excess; preflow; active vertex | lượng dư; tiền luồng; đỉnh hoạt động, each with the English word in brackets at the first use |
+| height function; push; relabel; saturating push | hàm độ cao; phép đẩy; phép gán nhãn lại; phép đẩy làm đầy |
+| gap (of heights); highest vertex; first in, first out | khoảng trống, because khe is the gap between two values; đỉnh cao nhất; vào trước, ra trước |
+| fractional cut; amount | lát cắt phân số; lượng |
+| forward arc, reverse arc | cung thuận, cung ngược |
+| supply; demand; circulation; feasible flow | lượng cung cấp, because cung alone is an arc; nhu cầu; lưu thông; luồng chấp nhận được |
+| to send around a cycle; to cancel a cycle | gửi đi một vòng theo chu trình; triệt tiêu một chu trình |
+| successive shortest paths; minimum mean canceling | các đường đi ngắn nhất liên tiếp; triệt tiêu theo trung bình nhỏ nhất |
+| assignment problem; worker; job | bài toán phân công; người thợ; việc |
+| to cross (two sets); to divide (a branch); to separate | chồng chéo nhau; chia cắt; tách |
+| order of largest adjacency; noted cut; critical | thứ tự kề lớn nhất, with the English word in brackets; lát cắt được ghi lại; tới hạn |
+| contraction at random; to destroy, to survive (a cut) | phép co ngẫu nhiên; phá hỏng, sống sót |
+| goods (two kinds in one network); pass (of a queue) | loại hàng; lượt |
+| grid; random network; with high probability | lưới; mạng ngẫu nhiên; với xác suất cao |
+| sparsest cut; expander | lát cắt thưa nhất; đồ thị giãn nở |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt.
 
 Terms that the plan homes, by chapter:
 

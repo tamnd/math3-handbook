@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="228.98pt" height="112pt" viewBox="0 0 228.98 112">
 <!-- figure s12-cone-profile from figs/S12/s12-cone-profile.py, function profile; fig:cone-profile -->
-<metadata id="m3-figure">{"name": "s12-cone-profile", "source": "figs/S12/s12-cone-profile.py", "function": "profile", "labels": ["fig:cone-profile"], "sha256": "7c7b5f6b83d584fbb1a60a1acc4af4eb4188bc1b9f81dd33e2fa17137c797f05", "alt": "(a) A quarter of a disc of radius r beside a vertical axis, with a horizontal line at the height z from the axis to the curve, and the right triangle with the sides z, the line and the radius r. (b) A square r by r beside the axis with a triangle taken away under the diagonal from the bottom of the axis, and a horizontal line at the height z from the diagonal to the right side."}</metadata>
+<metadata id="m3-figure">{"name": "s12-cone-profile", "source": "figs/S12/s12-cone-profile.py", "function": "profile", "labels": ["fig:cone-profile"], "sha256": "d3f4cfd79232301c7fd6f4e136444441e6e1d0f207b76a2358bbe9b1efe5da31", "alt": "(a) A quarter of a disc of radius r beside a vertical axis, with a horizontal line at the height z from the axis to the curve, and the right triangle with the sides z, the line and the radius r. (b) A square r by r beside the axis with the triangle above the diagonal from the bottom of the axis taken away, and a horizontal line at the height z from the diagonal to the right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

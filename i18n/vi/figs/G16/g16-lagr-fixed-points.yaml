@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-lagr-fixed-points.py in Vietnamese.
+'(a)~level lines of $f$': '(a)~các đường mức của $f$'
+'(b)~the map': '(b)~ánh xạ'
+alt:
+  g16-lagr-fixed-points: "Hai hình vuông với các dấu giống nhau: một chấm ở mỗi góc trong bốn góc, hai đường tròn nhỏ trên đường chéo, và các hình vuông nhỏ ở tâm và ở trung điểm của mỗi cạnh. Trong hình vuông bên trái, các đường thẳng nối các hình vuông nhỏ, và các đường cong màu xám chạy quanh các chấm ở góc và quanh hai đường tròn. Trong hình vuông bên phải có nhiều mũi tên ngắn màu xanh lam. Chúng ngắn ở gần các dấu, dài hơn ở giữa các dấu, và xoay quanh hai đường tròn."
