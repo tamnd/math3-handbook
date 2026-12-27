@@ -20,7 +20,7 @@ title: Summary
 | $\ulcorner A \urcorner$ | the code of the formula $A$ | @sec:hilp-arithmetization |
 | $\operatorname{num}$ | the function that takes $x$ to the code of the numeral of $x$ | @sec:hilp-arithmetization |
 | $\ulcorner A(\dot{x}) \urcorner$ | the code of $A$ with the numeral of $x$ in place of the variable | @sec:hilp-arithmetization |
-| $\mathrm{Prf}_T$ | the function that checks if $p$ codes a proof in $T$ of the formula with the code $a$ | @sec:hilp-arithmetization |
+| $\mathrm{Prf}_T$ | the function of $\mathsf{PRA}$ that checks proofs in the theory $T$ | @sec:hilp-arithmetization |
 | $A^{\circ}$ | the translation of the formula $A$ of $\mathsf{PRA}$ into the language of $T$ | @sec:hilp-arithmetization |
 | $\Box_T A$ | the sentence that says that $T$ proves $A^{\circ}$ | @sec:hilp-arithmetization |
 | $\mathrm{Con}_T$ | the sentence that says that $T$ is consistent | @sec:hilp-arithmetization |

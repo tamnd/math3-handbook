@@ -224,7 +224,7 @@ inductive Der : Tm → Tm → Prop
 
 /-- Each rule keeps the number of signs `S`. -/
 theorem Der.countS_eq {t u : Tm} (h : Der t u) : t.countS = u.countS := by
-  induction h <;> simp only [countS] <;> omega
+  induction h <;> (try simp only [countS]) <;> omega
 
 /-- The calculus of sums is consistent. -/
 theorem not_der_zero_one : ¬ Der zero (succ zero) := by
