@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/F13-proof-theory/06-indp-unprovable/notes.md
-source_hash: "0f04403f"
+source_hash: "8e9e1013"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vậy trong một thời gian dài, chưa có ví dụ nào về một mệnh đ
 
 L. Kirby và J. Paris trở lại với Goodstein năm 1982 [@kirby1982]. Họ dùng các mô hình của số học để chỉ ra rằng $\mathsf{PA}$ không chứng minh định lý của ông, ngay cả với các cơ số $2, 3, 4, \dots$, và họ nghĩ ra con hydra. Một năm sau, E. A. Cichon tìm ra con đường trực tiếp qua hệ thống phân cấp Hardy [@cichon1983], và @thm:indp-cichon là nhận xét của ông. Rathjen cho thấy chính Goodstein năm 1944 đã ở gần đến mức nào: với các công cụ của thời ấy, ta có thể làm chậm một dãy giảm cho đến khi nó là một dãy Goodstein [@rathjen2015].
 
-H. Friedman tìm ra dạng hữu hạn của định lý Kruskal. S. Simpson viết ra các chứng minh năm 1985 [@simpson1985]. Từ năm 2003, A. Weiermann bắt đầu tìm các ranh giới chính xác, với các kết quả của R. Otter, J. Matoušek và M. Loebl về số lượng cây và về các phép nhúng cây [@weiermann2003].
+H. Friedman tìm ra dạng hữu hạn của định lý Kruskal. S. Simpson viết ra các chứng minh năm 1985 [@simpson1985]. Ta chưa đọc bài báo ấy. Cận $k + i$ trong @thm:indp-friedman và lý thuyết $\mathsf{ATR}_0$ được lấy từ Định lý 2.6 trong một bài báo muộn hơn của G. Lee [@lee2014]. Bài này dùng cùng khái niệm phép nhúng và ghi nguồn của kết quả là Friedman và R. Smith. Từ năm 2003, A. Weiermann bắt đầu tìm các ranh giới chính xác, với các kết quả của R. Otter, J. Matoušek và M. Loebl về số lượng cây và về các phép nhúng cây [@weiermann2003].
 
 ## Các quy ước khác
 

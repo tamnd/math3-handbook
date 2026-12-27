@@ -8026,6 +8026,36 @@
     vi: phép diễn giải không phản ví dụ
   home: F13/07-dialectica/09-dial-computing
   prerequisites: [dialectica-interpretation, negative-translation]
+- id: sigma-n-induction
+  term:
+    en: Σₙ induction
+    vi: quy nạp Σₙ
+  home: F13/08-fragments/02-frag-principles
+  prerequisites: [peano-arithmetic, arithmetical-hierarchy]
+- id: least-number-principle-schema
+  term:
+    en: least number principle for a class
+    vi: nguyên lý số nhỏ nhất
+  home: F13/08-fragments/02-frag-principles
+  prerequisites: [sigma-n-induction]
+- id: collection-schema
+  term:
+    en: collection schema
+    vi: lược đồ thu thập
+  home: F13/08-fragments/02-frag-principles
+  prerequisites: [sigma-n-induction]
+- id: free-cut
+  term:
+    en: free cut
+    vi: phép cắt tự do
+  home: F13/08-fragments/04-frag-free-cut
+  prerequisites: [cut-elimination, sigma-n-induction]
+- id: witnessing-method
+  term:
+    en: witnessing method
+    vi: phương pháp nhân chứng
+  home: F13/08-fragments/05-frag-parsons
+  prerequisites: [free-cut, primitive-recursive-function]
 - id: orderable-group
   term:
     en: orderable group
