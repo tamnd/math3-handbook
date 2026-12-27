@@ -1,2 +1,4 @@
 # The labels of figs/S11/s11-for-taxi.py in Vietnamese.
 '$\text{start}$': '$\text{bắt đầu}$'
+alt:
+  s11-for-taxi: 'Một thanh gồm một phần 3 màu xám, có nhãn bắt đầu, và sáu phần 2 bằng nhau, có nhãn k bằng 6 km. Số đo dưới cả thanh ghi C bằng 3 cộng 2 nhân 6 bằng 15.'

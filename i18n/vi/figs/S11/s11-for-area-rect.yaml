@@ -1,0 +1,3 @@
+# The words of figs/S11/s11-for-area-rect.py in Vietnamese.
+alt:
+  s11-for-area-rect: 'Một hình chữ nhật được chia thành 4 hàng, mỗi hàng 6 ô vuông. Chiều dài ở phía trên ghi l bằng 6, còn chiều rộng ở bên cạnh ghi w kèm dấu hỏi. Bên cạnh hình ghi A bằng 24, và w bằng A chia l, tức là 24 chia 6, bằng 4.'

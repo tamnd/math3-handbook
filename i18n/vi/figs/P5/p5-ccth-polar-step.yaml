@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-ccth-polar-step.py in Vietnamese.
+'(a)~one step': '(a)~một bước'
+'(b)~chance of a loss': '(b)~xác suất bị mất'
+alt:
+  p5-ccth-polar-step: "Hai hình. Bên trái: bit u1 đi vào một hình tròn có dấu cộng, bit u2 cũng đi lên vào hình tròn này, và kết quả x1 đi vào một hộp W có đầu ra y1. Bit u2 cũng là x2 và đi vào một hộp W thứ hai có đầu ra y2. Bên phải: ba thanh có cùng độ dài. Phần tô màu của thanh cho kênh W là 0.5, cho bit u1 là 0.75, và cho bit u2 là 0.25."

@@ -2,3 +2,5 @@
 'Ana': 'Ana'
 'Tom': 'Tom'
 'together $2n + 3 = 25$': 'gộp lại $2n + 3 = 25$'
+alt:
+  s11-wri-opening: 'Hai thanh. Thanh của Ana là một phần n. Thanh của Tom là một phần n và một phần 3 màu xám. Một dấu móc nối hai thanh và ghi gộp lại 2n cộng 3 bằng 25.'

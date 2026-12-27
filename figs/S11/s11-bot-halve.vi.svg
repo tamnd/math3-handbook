@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="398.6pt" height="118.76pt" viewBox="0 0 398.6 118.76">
-<!-- figure s11-bot-halve from figs/S11/s11-bot-halve.py; fig:bot-halve -->
-<metadata id="m3-figure">{"name": "s11-bot-halve", "source": "figs/S11/s11-bot-halve.py", "function": "", "labels": ["fig:bot-halve"], "sha256": "8fea2b1e4f2e9822a95297cb415893373c59a8f69bffe6ccc35bd3b0ba9c445e"}</metadata>
+<!-- figure s11-bot-halve from figs/S11/s11-bot-halve.py, function tikz; fig:bot-halve -->
+<metadata id="m3-figure">{"name": "s11-bot-halve", "source": "figs/S11/s11-bot-halve.py", "function": "tikz", "labels": ["fig:bot-halve"], "sha256": "d73cb49ae2ef6e0546b895eeabc30d7f65cb2b4748a74aa79dcba2ca4ca5fd91", "alt": "Bên trái, (a), trước: một chiếc cân thăng bằng có 2 hộp x trên đĩa bên trái và 6 ô vuông trên đĩa bên phải. Một mũi tên ghi chia cho 2 chỉ sang phải. Bên phải, (b), sau: một chiếc cân thăng bằng có 1 hộp x trên đĩa bên trái và 3 ô vuông trên đĩa bên phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

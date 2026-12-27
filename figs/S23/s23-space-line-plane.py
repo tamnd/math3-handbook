@@ -14,6 +14,8 @@ STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0
 
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # A fixed orthographic view of right-handed space with the z-axis up: the eye looks from azimuth AZ and
 # elevation EL. The x-axis comes toward the reader at the lower left, the y-axis goes to the right.
 AZ, EL = math.radians(38), math.radians(22)
@@ -104,7 +106,13 @@ def arc3(c, u, w, a0, a1, r, n=40):
 S = 1.0
 
 
-def tikz() -> str:
+ALT = ("A tinted slanted plane x minus y plus 2z equals 4 and a steep line through it. The line meets the plane at "
+       "the marked point (2, 2, 2). The part above this point is solid; the part below, with the point A, is "
+       "dashed, since it lies behind the plane.")
+
+
+@figure("s23-space-line-plane", alt=ALT)
+def tikz(_canvas) -> str:
     A, D, N, c = (1, 1, 0), (1, 1, 2), (1, -1, 2), 4
     t0 = (c - d3(N, A)) / d3(N, D)
     M = add3(A, D, t0)

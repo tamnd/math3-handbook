@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.54pt" height="51.15pt" viewBox="0 0 164.54 51.15">
-<!-- figure s11-sam-test-numbers from figs/S11/s11-sam-test-numbers.py; fig:sam-test-numbers -->
-<metadata id="m3-figure">{"name": "s11-sam-test-numbers", "source": "figs/S11/s11-sam-test-numbers.py", "function": "", "labels": ["fig:sam-test-numbers"], "sha256": "12907c7c1d993ef4e5c887db538aa7f028112c6168f71fddc9bf8562fff7ceb8"}</metadata>
+<!-- figure s11-sam-test-numbers from figs/S11/s11-sam-test-numbers.py, function tikz; fig:sam-test-numbers -->
+<metadata id="m3-figure">{"name": "s11-sam-test-numbers", "source": "figs/S11/s11-sam-test-numbers.py", "function": "tikz", "labels": ["fig:sam-test-numbers"], "sha256": "0aff64843cbb922d612b3c88809b3cb3e698f66ae4133959c1b350603c48cd51", "alt": "A table for x from 0 to 4. The row of 2x reads 0, 2, 4, 6, 8, and the row of x squared reads 0, 1, 4, 9, 16. The equal values under 0 and 2 have a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

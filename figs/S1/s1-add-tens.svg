@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.84pt" height="109.27pt" viewBox="0 0 267.84 109.27">
-<!-- figure s1-add-tens from figs/S1/s1-add-tens.py; fig:add-tens -->
-<metadata id="m3-figure">{"name": "s1-add-tens", "source": "figs/S1/s1-add-tens.py", "function": "", "labels": ["fig:add-tens"], "sha256": "cbd0db0f2481d7684678b4ef6c54ce678cf7851d673d40b315f87f52ee0f6d3e"}</metadata>
+<!-- figure s1-add-tens from figs/S1/s1-add-tens.py, function tikz; fig:add-tens -->
+<metadata id="m3-figure">{"name": "s1-add-tens", "source": "figs/S1/s1-add-tens.py", "function": "tikz", "labels": ["fig:add-tens"], "sha256": "55ae491c56fb6d6ce4ccd66dfea76d554df9d90b7b55eaf320ab44f62472552c", "alt": "Top row: the number 34 beside 3 dark bundles of ten and 4 loose sticks, a plus sign, and 2 white bundles of ten beside the number 20. Bottom row: the number 54 beside 3 dark bundles, 2 white bundles and 4 loose sticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

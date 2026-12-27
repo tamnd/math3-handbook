@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.95pt" height="85.23pt" viewBox="0 0 260.95 85.23">
-<!-- figure s11-lik-factor-area from figs/S11/s11-lik-factor-area.py; fig:lik-factor-area -->
-<metadata id="m3-figure">{"name": "s11-lik-factor-area", "source": "figs/S11/s11-lik-factor-area.py", "function": "", "labels": ["fig:lik-factor-area"], "sha256": "16932049b75df491e6da6152cbdba0964254af80cd34a535c244f84a67a15b5d"}</metadata>
+<!-- figure s11-lik-factor-area from figs/S11/s11-lik-factor-area.py, function tikz; fig:lik-factor-area -->
+<metadata id="m3-figure">{"name": "s11-lik-factor-area", "source": "figs/S11/s11-lik-factor-area.py", "function": "tikz", "labels": ["fig:lik-factor-area"], "sha256": "e9d238c35598ded31e1078bdb3a5d1dac8bd5cd7aebaa35e01e2e76b8ca991e8", "alt": "Two rectangles of height 4, each cut into a part of area 4x and a part of area 12. Left, (a), area 4x plus 12: the two widths are marked with question marks. Right, (b), 4 times the bracket x plus 3: the widths are x and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

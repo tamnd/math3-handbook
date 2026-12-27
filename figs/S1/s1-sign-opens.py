@@ -8,13 +8,21 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 A, B = 9, 2
 CUBE = 0.45
 
 
-def tikz() -> str:
+ALT = ("A tower of 9 cubes on the left and a tower of 2 cubes on the right. Between them stands a large sign: its "
+       "open side is as high as the tower of 9, and its point touches the tower of 2. Under it stands 9 is greater "
+       "than 2, written with the sign.")
+
+
+@figure("s1-sign-opens", alt=ALT)
+def tikz(_canvas) -> str:
     o = tower(0.0, 0.0, A, CUBE) + tower(4.4, 0.0, B, CUBE)
     top, foot = A * CUBE, 0.0
     tip = (4.1, B * CUBE / 2)

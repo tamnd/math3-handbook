@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.92pt" height="236.92pt" viewBox="0 0 236.92 236.92">
-<!-- figure s1-hundred-chart from figs/S1/s1-hundred-chart.py; fig:hundred-chart -->
-<metadata id="m3-figure">{"name": "s1-hundred-chart", "source": "figs/S1/s1-hundred-chart.py", "function": "", "labels": ["fig:hundred-chart"], "sha256": "49c2ca2bf239b6be31e0689a1a8900853ff7625de51530727475df578de48d30"}</metadata>
+<!-- figure s1-hundred-chart from figs/S1/s1-hundred-chart.py, function tikz; fig:hundred-chart -->
+<metadata id="m3-figure">{"name": "s1-hundred-chart", "source": "figs/S1/s1-hundred-chart.py", "function": "tikz", "labels": ["fig:hundred-chart"], "sha256": "7fe49a9c57efe468457e702859ca6a8aa66135c84f72825dcdb1456cf1bd5738", "alt": "A chart with ten rows of ten numbers, from 1 to 100. The row from 31 to 40 and the column of the numbers that end in 7, from 7 to 97, are tinted. They cross at 37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

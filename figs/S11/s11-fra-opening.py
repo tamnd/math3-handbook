@@ -5,12 +5,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 from fractions import Fraction
 
+from mhb.figlib import figure  # noqa: E402
+
 X = 60                     # the bill
 W = 1.5                    # the width of one sixth, in cm
 PARTS = [("Ana", 3, "accent!22", "\\tfrac{x}{2}"), ("Ben", 2, "muted!25", "\\tfrac{x}{3}"), ("Chris", 1, "white", "10")]
 
 
-def tikz() -> str:
+ALT = ("A bar x cut into 6 equal parts. The first 3 parts are tinted and marked x over 2, Ana. The next 2 parts "
+       "are grey and marked x over 3, Ben. The last part is white and marked 10, Chris.")
+
+
+@figure("s11-fra-opening", alt=ALT)
+def tikz(_canvas) -> str:
     assert Fraction(X, 2) + Fraction(X, 3) + 10 == X
     out, x, h = "", 0.0, 0.7
     for name, k, fill, lab in PARTS:

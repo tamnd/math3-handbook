@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-rphf-d4-q8.py in Vietnamese.
+alt:
+  f14-rphf-d4-q8: "Bên trái: một bảng đặc trưng với năm cột và năm hàng. Phía trên các cột có hai hàng tên, 1, r^2, r, s, rs đối với D_4 và 1, -1, i, j, k đối với Q_8. Các hàng là 1, 1, 1, 1, 1, rồi 1, 1, 1, -1, -1, rồi 1, 1, -1, 1, -1, rồi 1, 1, -1, -1, 1, và 2, -2, 0, 0, 0. Bên phải: năm lớp liên hợp của mỗi nhóm, với một mũi tên từ mỗi lớp đến lớp chứa các bình phương của nó. Đối với D_4, mũi tên của r đi đến r^2, và tất cả các mũi tên khác đi đến 1. Đối với Q_8, các mũi tên của i, j và k đi đến -1, còn các mũi tên của 1 và -1 đi đến 1."

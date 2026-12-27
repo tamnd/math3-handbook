@@ -7,6 +7,8 @@ z^n = r^n (cos 30n deg + i sin 30n deg); the script checks it against repeated m
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -97,7 +99,14 @@ S = 0.55
 SHIFT = 6.6
 
 
-def tikz() -> str:
+ALT = ("Three complex planes with a dashed unit circle and a chain of 13 dots that starts at 1, goes on to z and "
+       "turns once around the origin. (a), the modulus of z is 1.1: the chain moves outwards. (b), the modulus of "
+       "z is 1: the dots stay on the circle, and the last one is again 1. (c), the modulus of z is 0.9: the chain "
+       "moves inwards.")
+
+
+@figure("s23-moivre-spiral", alt=ALT)
+def tikz(_canvas) -> str:
     t = math.radians(30)
     out = [STYLE]
     for k, r in enumerate([1.1, 1.0, 0.9]):

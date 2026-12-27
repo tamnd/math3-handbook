@@ -99,7 +99,7 @@ Let $K$ be a field with $+$ and $\cdot$. The elements $0$ and $1$ are definable 
 *Pairs without order.* Let $E$ relate $(a, b)$ to $(a, b)$ and to $(b, a)$. The class stands for the set $\{a, b\}$. Its code is $d = (a + b, a \cdot b)$, with the formula $\psi(x, w)$ that says $x_1 + x_2 = w_1$ and $x_1 \cdot x_2 = w_2$. Indeed, $\psi(x, d)$ implies that the polynomials $(t - x_1)(t - x_2)$ and $(t - a)(t - b)$ are equal. So they have the same roots with the same multiplicities, and $x$ is $(a, b)$ or $(b, a)$. If $\psi(x, w)$ defines the class, then $(a, b)$ is a solution and $w = d$. This argument also covers $a = b$ and fields of characteristic 2.
 :::
 
-So a field has codes for its pairs. A set without structure has none.
+So a field has codes for its pairs. An infinite set without structure has no codes for the pairs of two different elements.
 
 ::: proposition prop:mstr-pairs (No code for a pair)
 Let $M$ be an infinite set, in the language without symbols, and let $a \neq b$ in $M$. Let $E$ be the relation on $M^2$ with $(x_1, x_2) E (y_1, y_2)$ if and only if $\{x_1, x_2\} = \{y_1, y_2\}$. Then the class of $(a, b)$ has no code. So the theory of infinite sets does not have elimination of imaginaries.

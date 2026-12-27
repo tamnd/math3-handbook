@@ -68,7 +68,7 @@ This is the main result of the book. The number $C$ was defined in Chapter 7 as 
 
 The rate $R = C$ itself is a border case. A channel without noise that sends one bit for each use has $C = 1$, and all $2^n$ words arrive without an error. So there the rate $C$ is achievable. For the noise 0.1 it is not, as @sec:ccth-one-shot explains.
 
-::: pitfall pit:ccth-order (Which comes first, the code or the message)
+::: pitfall pit:ccth-order (Which comes first, the rate or the length)
 The theorem fixes a rate $R < C$ and lets $n$ grow. It does not say that a given $n$ is enough. It also does not say that long words are good by themselves: a code of 1000 copies of one bit is long and has the rate 0.001. Long words allow a good code. They do not force it.
 :::
 
