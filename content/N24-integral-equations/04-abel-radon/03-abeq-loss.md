@@ -36,7 +36,7 @@ $$ c_1 n^{-\beta} \le s_n(J^\beta) \le c_2 n^{-\beta} \qquad \text{for all } n \
 One can take $c_2 = \frac{2^{1 + \beta}}{\Gamma(1 + \beta)}$. For $\beta < 1$ one can take $c_1 = \frac{2^{\beta - 3} \, \Gamma(2 - \beta)}{\pi}$, and $c_1 = \frac1\pi$ for $\beta = 1$.
 :::
 
-The proof needs two facts on singular values that Section 3.3 proves. The first says that $s_{N + 1}(A)$ is the smallest value of $\lVert A - F \rVert$ over all operators $F$ with rank at most $N$. The second is the inequality $s_{2n - 1}(AB) \le s_n(A) \, s_n(B)$.
+The proof needs two facts from @lem:hske-approximation-numbers. Part 1 says that $s_{N + 1}(A)$ is the smallest value of $\lVert A - F \rVert$ over all operators $F$ with rank at most $N$. Part 3, with $m = n - 1$ and $n - 1$ in the place of $n$, gives $s_{2n - 1}(AB) \le s_n(A) \, s_n(B)$.
 
 ::: proof
 For $\beta = 1$ both bounds follow from $s_n(V) = \frac{2}{(2n - 1)\pi}$, since $n \le 2n - 1 \le 2n$. Let $0 < \beta < 1$.
@@ -45,9 +45,9 @@ For $\beta = 1$ both bounds follow from $s_n(V) = \frac{2}{(2n - 1)\pi}$, since 
 $$ \int_{I_j} |v - m|^2 = \frac N2 \int_{I_j} \! \int_{I_j} |v(t) - v(x)|^2 \, dx \, dt , $$
 as one sees by expanding the square. Let $v = J^\beta u$ and add over $j$. Two points of one interval have a distance less than $\frac1N$, so by @eq:abeq-square-modulus
 $$ \lVert v - P_N v \rVert_2^2 \le N \int_0^{1/N} \! \int_0^{1 - h} |v(t + h) - v(t)|^2 \, dt \, dh \le \frac{4N \lVert u \rVert_2^2}{\Gamma(\beta + 1)^2} \int_0^{1/N} h^{2\beta} \, dh = \frac{4 \lVert u \rVert_2^2}{\Gamma(\beta + 1)^2} \cdot \frac{N^{-2\beta}}{2\beta + 1} . $$
-So $\lVert J^\beta - P_N J^\beta \rVert \le \frac{2}{\Gamma(\beta + 1)} N^{-\beta}$. Hence $J^\beta$ is a limit of operators with finite rank, and it is compact (@prop:fred-ideal). By the first fact, $s_{N + 1}(J^\beta) \le \frac{2}{\Gamma(\beta + 1)} N^{-\beta}$. For $n \ge 2$ take $N = n - 1 \ge \frac n2$ and get $s_n(J^\beta) \le c_2 n^{-\beta}$. For $n = 1$ we have it already.
+So $\lVert J^\beta - P_N J^\beta \rVert \le \frac{2}{\Gamma(\beta + 1)} N^{-\beta}$. Hence $J^\beta$ is a limit of operators with finite rank, and it is compact (@prop:fred-ideal). By part 1 of @lem:hske-approximation-numbers, $s_{N + 1}(J^\beta) \le \frac{2}{\Gamma(\beta + 1)} N^{-\beta}$. For $n \ge 2$ take $N = n - 1 \ge \frac n2$ and get $s_n(J^\beta) \le c_2 n^{-\beta}$. For $n = 1$ we have it already.
 
-*The lower bound.* We proved the upper bound for every exponent in $(0, 1)$, so also for $1 - \beta$. By @eq:abeq-semigroup $V = J^\beta J^{1 - \beta}$, and the second fact gives
+*The lower bound.* We proved the upper bound for every exponent in $(0, 1)$, so also for $1 - \beta$. By @eq:abeq-semigroup $V = J^\beta J^{1 - \beta}$, and part 3 of @lem:hske-approximation-numbers gives
 $$ \frac{1}{2\pi n} \le \frac{2}{(4n - 3)\pi} = s_{2n - 1}(V) \le s_n(J^\beta) \, s_n(J^{1 - \beta}) \le s_n(J^\beta) \cdot \frac{2^{2 - \beta}}{\Gamma(2 - \beta)} \, n^{\beta - 1} . $$
 Divide by the last two factors.
 :::

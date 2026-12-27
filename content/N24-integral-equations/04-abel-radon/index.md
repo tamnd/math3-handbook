@@ -27,7 +27,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need weakly singular kernels and equations of the first kind (@def:volt-weak, @lem:volt-weak-composition, @thm:volt-first-kind). @sec:abeq-loss uses two facts on singular values from Section 3.3, and it states them.
+From Chapter 1 you need weakly singular kernels and equations of the first kind (@def:volt-weak, @lem:volt-weak-composition, @thm:volt-first-kind). From Chapter 3 you need two facts on singular values (@lem:hske-approximation-numbers).
 
 From N6 you need Fubini's theorem (@thm:fub-tonelli, @thm:fub-fubini), dominated convergence with its rules for integrals with a parameter (@thm:mct-dominated, @thm:mct-parameter-continuity, @thm:mct-parameter-derivative), absolutely continuous functions (@thm:ldiff-ftc) and polar coordinates (@thm:cvar-polar). From N3 you need the Chebyshev polynomials (@def:sw-chebyshev-polynomial).
 

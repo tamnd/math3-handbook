@@ -20,7 +20,7 @@ The size of the singular values of $J^\beta$ was studied much later. The exact l
 
 The kernel $(t - s)^{-\alpha}$ is on one side of the diagonal only. Chapter 7 treats kernels with a stronger singularity on both sides, for which the integral exists only as a principal value. Chapter 12 looks at numerical methods. There the kernel of Abel appears again, with methods that are more exact than the one of @alg:abeq-invert.
 
-For data with errors one does not use the formulas of this chapter as they stand. One damps the high frequencies, as in C6, or one uses the methods of Section 3.8.
+For data with errors one does not use the formulas of this chapter as they stand. One damps the high frequencies, as in C6, or one uses the methods of @sec:hske-tikhonov.
 
 ## Other books
 
