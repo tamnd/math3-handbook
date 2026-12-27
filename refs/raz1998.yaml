@@ -1,0 +1,12 @@
+key: raz1998
+type: article
+authors: [Ran Raz]
+title: "A Parallel Repetition Theorem"
+journal: SIAM Journal on Computing
+volume: 27
+number: 3
+year: 1998
+pages: 763-803
+doi: 10.1137/S0097539795280895
+open: false
+note: "The value of a repeated game with two provers falls exponentially. The rate depends on the value of the game and on the number of the possible answers."

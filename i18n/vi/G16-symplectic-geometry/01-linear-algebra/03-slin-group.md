@@ -1,7 +1,7 @@
 ---
 title: "Nhóm symplectic"
 source: content/G16-symplectic-geometry/01-linear-algebra/03-slin-group.md
-source_hash: "0d129552"
+source_hash: "a1635540"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các ánh xạ symplectic từ $\mathbb{R}^{2n}$ vào chính nó lập thành m�
 
 ## Các ma trận giữ nguyên dạng
 
-::: definition def:slin-group (Nhóm symplectic)
+::: definition def:slin-group (Nhóm symplectic) {lean="none: Mathlib has Matrix.symplecticGroup, but not the group of a symplectic vector space, and math3-lean has no tie for it yet"}
 **Nhóm symplectic** $\operatorname{Sp}(2n)$ là nhóm các ma trận thực $P$ cỡ $2n \times 2n$ với $\omega_0(Pv, Pw) = \omega_0(v, w)$ với mọi $v, w \in \mathbb{R}^{2n}$. Với một không gian vectơ symplectic $(V, \omega)$, nhóm các ánh xạ symplectic $V \to V$ của nó là $\operatorname{Sp}(V, \omega)$.
 :::
 

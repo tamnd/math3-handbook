@@ -1,0 +1,5 @@
+title: Hypergeometric functions
+budget: 53
+concepts: [hypergeometric-function, generalized-hypergeometric-series, contiguous-relation, connection-formula, quadratic-transformation, confluent-hypergeometric-function, mellin-barnes-integral]
+figures: [n23-hygf-pendulum, n23-hygf-members, n23-hygf-cut, n23-hygf-arguments, n23-hygf-connection, n23-hygf-logarithm, n23-hygf-landen, n23-hygf-confluent, n23-hygf-poles]
+sources: [andrewsaskeyroy1999, olver1974, olver2026, cox1984, gauss1813b, gauss1866b, kummer1836, barnes1908, apery1979, fauzan2026, davidson2026, openai2026q, mathlib2026]

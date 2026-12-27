@@ -41,7 +41,7 @@ We take three wires with $x$ and $y$ in meters, and $g = 9.81$ meters per second
 
 On the cycloid the time does not depend on the height. A bead that starts higher has a longer way, and it has exactly the speed that it needs. Christiaan Huygens found this with geometry in 1673 [@huygens1673]. Abel's method finds it from the equation, and it shows that the cycloids are the only smooth wires with this property.
 
-The method solves @eq:abeq-descent for every function $T$. It uses the kernel a second time and an exchange of two integrals. The second half of the chapter meets the same kernel in another place: when we know the integrals of a function over the lines of the plane and look for the function.
+The method solves @eq:abeq-descent for every function $T$ for which there is a solution. It uses the kernel a second time and an exchange of two integrals. The second half of the chapter meets the same kernel in another place: when we know the integrals of a function over the lines of the plane and look for the function.
 
 ::: check chk:abeq-opening
 1. How long does a bead fall straight down from the height 1? Which entry of the table is equal to this number, and why?

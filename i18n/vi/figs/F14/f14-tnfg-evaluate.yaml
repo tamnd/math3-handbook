@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-tnfg-evaluate.py in Vietnamese.
+alt:
+  f14-tnfg-evaluate: "Bên trái: một hình vuông gồm các mũi tên. Hàng trên đi từ K[G] đến K[G] bởi theta tại K[G], hàng dưới đi từ V đến V bởi theta tại V, và cả hai mũi tên thẳng đứng là r_v. Bên phải: cùng hình vuông ấy cho các phần tử. Phần tử 1 đi sang phải đến a, và a đi xuống đến av. Phần tử 1 đi xuống đến v, và v đi sang phải đến theta_V(v) = av."

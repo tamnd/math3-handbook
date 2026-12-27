@@ -74,5 +74,5 @@ def tree_dual(a, b):
         w = 0.24 * len(s) + 0.3
         b.polygon([(p[0] - w, p[1] - 0.36), (p[0] + w, p[1] - 0.36), (p[0] + w, p[1] + 0.36), (p[0] - w, p[1] + 0.36)],
                   fill="white", color="accent" if Z[s] else "ink", width=1.3 if Z[s] else 0.6)
-        b.label(p, r"\text{" + s + "}", pos="center", size="scriptsize")
+        b.label(p, r"\mathrm{" + s + "}", pos="center", size="scriptsize")
         b.label((p[0] + w + 0.1, p[1]), str(Z[s]), pos="right", size="footnotesize", color="accent" if Z[s] else "ink")

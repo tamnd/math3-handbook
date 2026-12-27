@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G8-riemannian-geometry/00-front/01-g8-how-to-use.md
-source_hash: "103ba9a8"
+source_hash: "8b6501b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng được thấy lần đầu trên mặt cầu, mặt phẳng Euclid và mặt phẳng hyperbolic. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ trong đó độ cong thay đổi. Một chứng minh dài bắt đầu bằng kế hoạch của nó, viết bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là độ cong của một mêtric cho bởi một hàm và các điểm liên hợp của một ellipsoid. Các ví dụ khác là một đường cong ngắn dần cho đến khi thành một đường trắc địa, và trung bình của các ma trận xác định dương. Các chương trình nằm trong thư mục `examples/G8` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng với các giá trị chính xác.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có mêtric Riemann, độ dài của đường đi, đạo hàm hiệp biến cùng độ xoắn của chúng, và ánh xạ phủ. Nó chưa có tensor độ cong và chưa có đường trắc địa của một đa tạp Riemann, nên phần lớn các định lý của cuốn sách này còn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có mêtric Riemann, độ dài của đường đi, đạo hàm hiệp biến cùng độ xoắn của chúng, và ánh xạ phủ. Nó chưa có tensor độ cong và chưa có đường trắc địa của một đa tạp Riemann, nên phần lớn các định lý của cuốn sách này còn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.
