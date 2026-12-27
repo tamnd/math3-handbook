@@ -1,0 +1,12 @@
+key: girard1981
+type: article
+authors: [Jean-Yves Girard]
+title: "Π¹₂-logic, Part 1: Dilators"
+journal: Annals of Mathematical Logic
+volume: 21
+issue: 2-3
+year: 1981
+pages: 75-219
+doi: 10.1016/0003-4843(81)90016-4
+open: false
+note: Introduces dilators and compares the slow-growing with the fast-growing hierarchy.

@@ -1,0 +1,12 @@
+key: queyranne1998
+type: article
+authors: [Maurice Queyranne]
+title: Minimizing symmetric submodular functions
+journal: Mathematical Programming
+volume: 82
+number: 1-2
+year: 1998
+pages: 3-12
+doi: 10.1007/BF01585863
+open: false
+note: Finds a smallest set that is not empty and not the whole ground set for a symmetric submodular function, with an extension of the algorithm of Stoer and Wagner.

@@ -5931,7 +5931,7 @@ Words that need a choice:
 | reduced space | không gian rút gọn |
 | blow-up (symplectic); blow-up (of a solution) | phép nổ, as in G7; bùng nổ, as in N9 |
 | cut (symplectic); cut-off function | phép cắt symplectic; hàm cắt |
-| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt đối chiều một; cạnh; đỉnh |
+| polytope; facet; edge; vertex | đa diện lồi, as in C4; mặt tối đa, as in C7; cạnh; đỉnh |
 | weight (of a torus action); lattice | trọng, as in A9; dàn. Trọng số is the weight of an edge or of a sum |
 | flow; isotopy; path of maps | dòng; phép đẳng luân; đường các ánh xạ |
 | Hamiltonian; Hamiltonian vector field; Hamiltonian flow | hàm Hamilton; trường vectơ Hamilton; dòng Hamilton |
@@ -6024,6 +6024,11 @@ Words that the chapters added:
 | 6 | bending flow; flat triangle | dòng uốn; tam giác dẹt |
 | 6 | connection form; magnetic term; density | dạng liên thông; số hạng từ; mật độ |
 | 6 | cone point; shell; to blow up a point | đỉnh nón; lớp vỏ; nổ một điểm |
+| 7 | inward normal; corner chart; corner ball | pháp tuyến trong; bản đồ tại đỉnh; hình cầu tại đỉnh |
+| 7 | side (of a polytope); to cut a corner; lattice length | mặt bên, and cạnh in the plane; cắt một góc; độ dài theo dàn |
+| 7 | automorphism; doubly stochastic; dent | tự đẳng cấu; ngẫu nhiên kép; chỗ lõm |
+| 7 | toric variety; fan; sector (between two rays) | đa tạp đại số toric; quạt; miền góc, since hình quạt is a bounded sector |
+| 7 | Hirzebruch surface | mặt Hirzebruch |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6031,7 +6036,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality). The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge), one-tree, interval matrix, first closure and lifting (of an inequality), exchange graph, coloop, co-independent, transversal matroid, weight splitting, arboricity, matroid parity problem. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6202,7 +6207,36 @@ Words from the pages of Chapter 7, for the later chapters:
 | slope (of a line); upper border | hệ số góc; đường biên trên |
 | shift; pay; need (of people) | ca; tiền công; số người cần |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên.
+Words from the pages of Chapter 8, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| independent; dependent (set) | độc lập; phụ thuộc, as in D12. For vectors always độc lập tuyến tính; phụ thuộc tuyến tính |
+| base (of a matroid); basis (of a vector space) | cơ sở; cơ sở của không gian vectơ, with the space named |
+| circuit; cycle (of a graph) | mạch, with the English word in brackets at the first use; chu trình |
+| rank (of a set); rank (of a matrix) | hạng của tập; hạng của ma trận |
+| loop; coloop; parallel elements | phần tử khuyên; phần tử đối khuyên; phần tử song song |
+| co-independent | đối độc lập |
+| maximal, minimal (under inclusion); largest, smallest. A minimal face stays mặt cực tiểu, as in Chapter 2 | tối đại, tối tiểu; lớn nhất, nhỏ nhất |
+| submodular | dưới môđun, with the English word in brackets at the first use |
+| class, limit (of a partition matroid) | lớp, giới hạn |
+| transversal matroid | matroid ngang, with the English words in brackets at the first use |
+| common independent set; common base | tập độc lập chung; cơ sở chung |
+| base polytope (of a matroid) | đa diện cơ sở |
+| exchange graph; start, end | đồ thị trao đổi; phần tử xuất phát, phần tử đích |
+| shortest path; shortcut; reached | đường đi ngắn nhất; lối tắt; tới được |
+| chain of exchanges | chuỗi các phép trao đổi. Xích stays for the chain of sets |
+| certificate | chứng chỉ |
+| packing; covering (with bases, trees, forests) | xếp; phủ |
+| disjoint spanning trees | các cây khung rời nhau, explained as đôi một không có cạnh chung |
+| copy (of an element) | bản sao |
+| union of matroids; union of sets | hợp của các matroid; hợp của các tập |
+| independent representatives | các phần tử đại diện độc lập |
+| question (to an oracle) | câu hỏi |
+| matroid parity problem | bài toán chẵn lẻ trên matroid |
+| tree with all colors | cây có đủ mọi màu |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid.
 
 Terms that the plan homes, by chapter:
 

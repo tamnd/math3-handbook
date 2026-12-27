@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-delz-components.py in Vietnamese.
+'(a)~a ring': '(a)~một hình vành khăn'
+'(b)~a band that covers a part twice': '(b)~một dải phủ một phần hai lần'
+alt:
+  g16-delz-components: "Hai khung. Bên trái là một hình vành khăn được tô, có các biên nét đứt, quanh một chấm đen nhỏ. Bên phải là một dải được tô, có các biên nét đứt, đi hơn một vòng quanh một chấm đen nhỏ. Ở phần trên bên phải, dải nằm chồng lên chính nó, và phần này đậm hơn và có một chấm màu cam ở trong."

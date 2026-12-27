@@ -1,0 +1,11 @@
+key: oeisa000019
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A000019: Number of primitive permutation groups of degree n"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A000019
+accessed: 2026-12-27
+open: true
+note: Gives the terms 1, 1, 2, 2, 5, 4, 7, 7, 11, 9, 8, 6 for the degrees 1 to 12, and a table up to degree 4095.

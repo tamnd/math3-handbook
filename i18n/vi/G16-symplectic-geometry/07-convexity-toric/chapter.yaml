@@ -1,0 +1,9 @@
+title: Định lý lồi và các đa tạp toric của Delzant
+budget: 42
+concepts: [moment-polytope, atiyah-guillemin-sternberg-theorem, schur-horn-theorem, symplectic-toric-manifold, delzant-polytope, hirzebruch-trapezoid]
+figures: [g16-delz-hexagon, g16-delz-cones, g16-delz-components, g16-delz-geodesic, g16-delz-delzant, g16-delz-reduction, g16-delz-corrections, g16-delz-trapezoids, g16-delz-fan]
+sources: [mcduffsalamon2017, cannasdasilva2001, audin2004, atiyah1982, guilleminsternberg1982, guilleminsternberg1984, delzant1988, kirwan1984, kostant1973, schur1923, horn1954, hilgertneebplank1993, bjorndahlkarshon2010, karshon1999, karshonkesslerpinsonnault2007, pelayo2006]
+source: content/G16-symplectic-geometry/07-convexity-toric/chapter.yaml
+source_hash: "8ef9745e"
+translator: agent
+reviewed_by: ""
