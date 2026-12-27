@@ -16,7 +16,7 @@ Let $S_n$ act on $X = K^n$ by permuting the basis $v_1, \dots, v_n$. There are m
 $$ u \colon K \to X , \quad 1 \mapsto \sum_i v_i , \qquad c \colon X \to K , \quad v_i \mapsto 1 , \qquad m \colon X \otimes X \to X , \quad v_i \otimes v_j \mapsto \delta_{ij} v_i . $$
 We compose them and look for the number $n$. The composite $c \circ u$ is $n$. Let $m^* \colon X \to X \otimes X$ be the map $v_i \mapsto v_i \otimes v_i$. Then $m \circ m^* = 1$, and $c \circ m \circ m^* \circ u = n$. So $n$ enters the rules only as the value of a closed piece. All other coefficients are 0 and 1. In these rules we can write a scalar $t \in K$ for $n$, and nothing forces $t$ to be a natural number.
 
-Deligne made a category from this observation. It has an object $X$ of dimension $t$ for each $t \in K$, and it is the subject of @sec:dlgn-partitions. For $t = \frac{1}{2}$ the exterior powers of $X$ have the dimensions
+Deligne made categories from this observation. For each $t \in K$ there is one such category, with an object $X$ of dimension $t$. These categories are the subject of @sec:dlgn-partitions. For $t = \frac{1}{2}$ the exterior powers of $X$ have the dimensions
 $$ t = \tfrac{1}{2} , \qquad \tfrac{1}{2} t(t - 1) = -\tfrac{1}{8} , \qquad \tfrac{1}{6} t(t - 1)(t - 2) = \tfrac{1}{16} , \qquad \dots $$ {#eq:dlgn-half-powers}
 None of them is $0$, since $t - k \neq 0$ for each integer $k$. For the odd line no exterior power vanishes, but the symmetric square does. For $t = \frac{1}{2}$ no symmetric power vanishes either.
 

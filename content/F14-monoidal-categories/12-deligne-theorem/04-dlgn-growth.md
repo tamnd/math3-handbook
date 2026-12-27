@@ -24,13 +24,13 @@ Let $K$ have characteristic 0. Let $\mathcal{C}$ be a symmetric monoidal abelian
 ::: proof
 *Part 1.* An abelian category has direct sums and split idempotents, so @thm:dlgn-schur-decomposition holds. It writes $X^{\otimes n}$ as a direct sum of $\sum_\lambda f^\lambda$ nonzero objects. The partial sums are a chain of this length. By @prop:ytab-sum-squares $\sum_\lambda (f^\lambda)^2 = n!$, and $(\sum_\lambda f^\lambda)^2 \geq \sum_\lambda (f^\lambda)^2$.
 
-*Part 2.* Assume $S_\lambda(X) \neq 0$ for all $\lambda$. By part 1 and @eq:dlgn-moderate $n! \leq N^{2 n}$ for all $n$. But $n! / N^{2 n}$ is multiplied by $(n + 1) / N^2$ when $n$ grows by 1, and this factor is at least $2$ for $n + 1 \geq 2 N^2$. So the quotient has no bound, a contradiction.
+*Part 2.* Assume $S_\lambda(X) \neq 0$ for all $\lambda$. We may take $N \geq 1$ in @eq:dlgn-moderate. By part 1 and @eq:dlgn-moderate $n! \leq N^{2 n}$ for all $n$. But $n! / N^{2 n}$ is multiplied by $(n + 1) / N^2$ when $n$ grows by 1, and this factor is at least $2$ for $n + 1 \geq 2 N^2$. So the quotient has no bound, a contradiction.
 
-*Part 3.* Let $\mu \vdash m$ and $\lambda \vdash n$. We use the branching rule (@thm:ytab-branching) $n - m$ times: $S^\mu$ is a summand of the restriction of $S^\lambda$ to $S_m$. So $e_\mu \in K[S_m] \subseteq K[S_n]$ acts on $S^\lambda$ by a matrix with some nonzero entry $a$, in row $i$ and column $j$ say. Then $E^\lambda_{1i} \, e_\mu \, E^\lambda_{j1} = a \, e_\lambda$. The idempotent $P(e_\mu)$ on $X^{\otimes n}$ has the image $S_\mu(X) \otimes X^{\otimes (n - m)} = 0$. So $P(e_\mu) = 0$, and $P(e_\lambda) = a^{-1} P(E^\lambda_{1i}) P(e_\mu) P(E^\lambda_{j1}) = 0$.
+*Part 3.* Let $\mu \vdash m$ and $\lambda \vdash n$. We use the branching rule of @sec:dlgn-schur $n - m$ times: $S^\mu$ is a summand of the restriction of $S^\lambda$ to $S_m$. So $e_\mu \in K[S_m] \subseteq K[S_n]$ acts on $S^\lambda$ by a matrix with some nonzero entry $a$, in row $i$ and column $j$ say. Then $E^\lambda_{1i} \, e_\mu \, E^\lambda_{j1} = a \, e_\lambda$. The idempotent $P(e_\mu)$ on $X^{\otimes n}$ has the image $S_\mu(X) \otimes X^{\otimes (n - m)} = 0$. So $P(e_\mu) = 0$, and $P(e_\lambda) = a^{-1} P(E^\lambda_{1i}) P(e_\mu) P(E^\lambda_{j1}) = 0$.
 :::
 
 ::: figure fig:dlgn-growth {fig=f14-dlgn-growth width=0.95}
-The number $\sum_\lambda f^\lambda$ (points) and the lower bound $\sqrt{n!}$ (curve), with the lines $2^n$ and $3^n$. The vertical scale is logarithmic. An object that no Schur functor kills has a length above the points.
+The number $\sum_\lambda f^\lambda$ (points) and the lower bound $\sqrt{n!}$ (curve), with the lines $2^n$ and $3^n$. The vertical scale is logarithmic. An object that no Schur functor kills has powers $X^{\otimes n}$ whose lengths are at the points or above them.
 :::
 
 The curve passes $2^n$ at $n = 9$, since $9! = 362880 > 4^9 = 262144$, and it passes $3^n$ at $n = 22$.

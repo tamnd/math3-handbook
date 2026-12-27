@@ -37,7 +37,7 @@ $$ \operatorname{tr}(P_w) = t^{\operatorname{cyc}(w)} . $$ {#eq:dlgn-cycles}
 :::
 
 ::: proof
-*Step 1: one cycle.* Let $w = s_1 s_2 \cdots s_{n - 1}$, a cycle of length $n$. Put $v = s_1 \cdots s_{n - 2} \in S_{n - 1}$. Then $P_w = (P_v \otimes 1_X) \circ (1 \otimes \sigma_{X, X})$. We close the last strand. By parts 1 and 3 of @lem:dlgn-partial-trace,
+*Step 1: one cycle.* Let $w = s_1 s_2 \cdots s_{n - 1}$, a cycle of length $n$. Put $v = s_1 \cdots s_{n - 2} \in S_{n - 1}$. Then $P_w = (P_v \otimes 1_X) \circ (1 \otimes \sigma_{X, X})$. We close the last strand. The other strands of $1 \otimes \sigma_{X, X}$ on its left are not touched by this. By parts 1 and 3 of @lem:dlgn-partial-trace,
 $$ \operatorname{ptr}_X(P_w) = P_v \circ (1 \otimes \operatorname{ptr}_X(\sigma_{X, X})) = P_v . $$
 By part 2, $\operatorname{tr}(P_w) = \operatorname{tr}(P_v)$. We repeat this until one strand is left, and $\operatorname{tr}(P_w) = \operatorname{tr}(1_X) = t$.
 

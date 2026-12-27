@@ -60,7 +60,7 @@ Let $K$ be algebraically closed of characteristic 0. Each symmetric fusion categ
 
 We state it without proof [@deligne2002, Corollary 0.8], see also [@etingof2015, Section 9.9]. One part is easy: such a category has moderate growth. Let $X_1, \dots, X_r$ be the simple objects, and let $N$ be the largest length of an $X \otimes X_i$. Then $X^{\otimes n}$ has length at most $N^n$, by induction on $n$.
 
-So in characteristic 0 a fusion category with a symmetry is nothing but a finite group with a chosen $\varepsilon$. Without a symmetry this is far from true (volume F25). Without semisimplicity it is false too, by the second item of @ex:dlgn-super-groups.
+So over an algebraically closed field of characteristic 0 a fusion category with a symmetry comes from a finite group with a chosen $\varepsilon$. Without a symmetry this is far from true (volume F25). Without semisimplicity it is false too, by the second item of @ex:dlgn-super-groups.
 
 ::: check chk:dlgn-theorem
 1. Which category is $\operatorname{Rep}_K(G, \varepsilon)$ for the trivial group? For $G = \mathbb{Z}/4$ with its element of order 2, which of the four lines are odd?

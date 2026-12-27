@@ -10,6 +10,8 @@ Let $\lambda \vdash n$ be a partition of $n$. The [[specht-module|Specht module]
 $$ K[S_n] \to \prod_{\lambda \vdash n} \operatorname{End}_K(S^\lambda) . $$ {#eq:dlgn-group-algebra}
 It is an isomorphism. For $K = \mathbb{C}$ this is @cor:artw-closed with @thm:ytab-irreducible. A matrix of rational numbers that is invertible over $\mathbb{C}$ is invertible over $\mathbb{Q}$, so the claim holds for $K = \mathbb{Q}$, and then for each field $K \supseteq \mathbb{Q}$.
 
+The branching rule (@thm:ytab-branching) is proved in A8 over $\mathbb{C}$, and it holds over $K$ too. Over $\mathbb{Q}$ the restriction of $S^\lambda$ to $S_{n - 1}$ is a sum of some $S^\mu$, by the isomorphism for $n - 1$. Over $\mathbb{C}$ we see which $\mu$ occur and how often. For $n = 1$ the rule says that $S^{(1)}$ restricts to $S^\varnothing = K$.
+
 Choose a basis of each $S^\lambda$, and let $E^\lambda_{ij} \in K[S_n]$ act on $S^\lambda$ as the matrix unit with entry 1 in row $i$ and column $j$. On $S^\mu$ for $\mu \neq \lambda$ it acts as $0$. Then $e_\lambda = E^\lambda_{11}$ is an idempotent.
 
 ::: definition def:dlgn-schur-functor (Schur functor)
@@ -66,7 +68,7 @@ Let $\lambda \vdash n$ with $n \geq 1$, and let $T_n$ be the sum of all transpos
 
 So $c_\lambda$ is the number of pairs in one row minus the number of pairs in one column. The box $(i, j)$ has $j - 1$ boxes on its left and $i - 1$ boxes above it. Hence $c_\lambda = \sum ((j - 1) - (i - 1)) = \sum c(i, j)$.
 
-*Step 2.* We have $J_n = T_n - T_{n - 1}$ in $K[S_n]$, with $T_0 = T_1 = 0$. By step 1 $T_n$ acts on $S^\mu \subseteq S^\lambda$ as $c_\lambda$, and $T_{n - 1}$ acts as $c_\mu$. By the branching rule (@thm:ytab-branching) $\mu$ is $\lambda$ without one box, and $c_\lambda - c_\mu$ is the content of this box.
+*Step 2.* We have $J_n = T_n - T_{n - 1}$ in $K[S_n]$, with $T_0 = T_1 = 0$. By step 1 $T_n$ acts on $S^\mu \subseteq S^\lambda$ as $c_\lambda$, and $T_{n - 1}$ acts as $c_\mu$. By the branching rule $\mu$ is $\lambda$ without one box, and $c_\lambda - c_\mu$ is the content of this box. For $n = 1$ both are $0$.
 :::
 
 *Proof of @thm:dlgn-dimension.* Put $z = \sum_w t^{\operatorname{cyc}(w)} w \in K[S_n]$. It commutes with $S_n$, since conjugate permutations have the same number of cycles.

@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:dlgn-growth
 1. $1 + 3 + 2 + 3 + 1 = 10$, and $\sqrt{24} < 5$.
-2. The number for $n = 6$ is $76 > 2^6 = 64$. So $S_\lambda(X) = 0$ for some $\lambda$ with 6 boxes, and for each larger diagram. For $n \leq 5$ the numbers are at most $2^n$, and we get nothing.
+2. The number for $n = 6$ is $76 > 2^6 = 64$. So $S_\lambda(X) = 0$ for some $\lambda$ with 6 boxes, and for each diagram that contains it. For $n \leq 5$ the numbers are at most $2^n$, and we get nothing.
 3. The dimension of $S_{(2, 2)}(X)$ is $0$, so $\dim X \in \{0, 1, -1\}$. All three occur: a super space of dimension $1|1$, a line and an odd line.
 :::
 
@@ -133,7 +133,7 @@ The converse is true if $F$ is full: then each morphism $F(Y) \to F(X)$ is some 
 :::
 
 ::: solution exr:dlgn-killed-powers
-The diagrams of the permutations of $n$ points are different partitions, so they are linearly independent in $\operatorname{End}(X^{\otimes n})$. So $P \colon K[S_n] \to \operatorname{End}(X^{\otimes n})$ is injective, $P(e_\lambda) \neq 0$ and $S_\lambda(X) \neq 0$.
+None is $0$ in $\operatorname{Rep}(S_t)$. The proof of part 2 of @prop:dlgn-no-fibre shows this for each $t$: the permutations of $k$ points are linearly independent diagrams, so $P \colon K[S_k] \to \operatorname{End}(X^{\otimes k})$ is injective and $P(e_\lambda) \neq 0$ for $\lambda \vdash k$.
 
 For $t = n$ the quotient is $\operatorname{Rep}_K(S_n)$ by @ex:dlgn-natural-quotient, and $X$ goes to $K^n$. The functor keeps Schur functors. So by @cor:dlgn-rows exactly the $S_\lambda(X)$ with more than $n$ rows become $0$.
 
@@ -163,7 +163,7 @@ This holds for $r = 1$, and it is the last formula for $r = 2$. For $r \geq 2$ u
 ::: solution exr:dlgn-jucys-murphy
 *Part 1.* Let $T_i$ be the sum of the transpositions of $S_i$. Then $J_i = T_i - T_{i - 1}$. The element $T_i$ commutes with $S_i$, so it commutes with $T_j$ for $j \leq i$. So all $T_i$ commute, and the $J_i$ too.
 
-*Part 2.* By induction on $n$. For $n = 1$ there is one tableau and $J_1 = 0$. Let $n > 1$. By the branching rule (@thm:ytab-branching) the restriction of $S^\lambda$ to $S_{n - 1}$ is a direct sum of one copy of $S^\mu$ for each $\mu$ that we get from $\lambda$ if we remove one corner box. By @lem:dlgn-contents $J_n$ acts on $S^\mu$ as the content of this box. By induction $S^\mu$ has a basis $(v_{T'})$ for the standard tableaux $T'$ of shape $\mu$. We add the box with the number $n$ to $T'$ and call the result $T$. Each standard tableau of shape $\lambda$ comes from exactly one pair $(\mu, T')$, since $n$ is in a corner box. We put $v_T = v_{T'}$. For $i < n$ we have $J_i \in K[S_{n - 1}]$, and $J_i v_T = c_{T'}(i) v_T = c_T(i) v_T$.
+*Part 2.* By induction on $n$. For $n = 1$ there is one tableau and $J_1 = 0$. Let $n > 1$. By the branching rule (@thm:ytab-branching, over $K$ as in @sec:dlgn-schur) the restriction of $S^\lambda$ to $S_{n - 1}$ is a direct sum of one copy of $S^\mu$ for each $\mu$ that we get from $\lambda$ if we remove one corner box. By @lem:dlgn-contents $J_n$ acts on $S^\mu$ as the content of this box. By induction $S^\mu$ has a basis $(v_{T'})$ for the standard tableaux $T'$ of shape $\mu$. We add the box with the number $n$ to $T'$ and call the result $T$. Each standard tableau of shape $\lambda$ comes from exactly one pair $(\mu, T')$, since $n$ is in a corner box. We put $v_T = v_{T'}$. For $i < n$ we have $J_i \in K[S_{n - 1}]$, and $J_i v_T = c_{T'}(i) v_T = c_T(i) v_T$.
 
 *Part 3.* The boxes $1, \dots, i$ of $T$ form a diagram $\lambda_i$. We show by induction that the contents determine $\lambda_i$. The box $i$ is added to $\lambda_{i - 1}$. A box can be added at the end of a diagonal only: the box $(a, b)$ can be added only if all other boxes $(a - k, b - k)$ on its diagonal are in the diagram, and $(a, b)$ is not. So each diagonal has at most one box that can be added. The content $c_T(i)$ is the number of the diagonal, and so it determines the box.
 

@@ -20,7 +20,7 @@ For categories that are not semisimple moderate growth is not enough. For a vect
 Let $K$ be an algebraically closed field of characteristic $p > 0$. Let $\mathcal{C}$ be a tensor category over $K$ with a symmetry. There is an exact $K$-linear symmetric strong monoidal functor $\mathcal{C} \to \mathsf{Ver}_p$ if and only if $\mathcal{C}$ is Frobenius exact and all its objects have moderate growth. The functor is then unique up to isomorphism.
 :::
 
-This is [@coulembieretingofostrik2023, Theorem 1.1]. For semisimple categories only the growth is left as a condition. So for $p = 2$ and $p = 3$ @thm:dlgn-deligne is true for semisimple categories, with spaces and super spaces as the targets.
+This is [@coulembieretingofostrik2023, Theorem 1.1]. For semisimple categories only the growth is left as a condition. So for $p = 2$ each semisimple symmetric tensor category of moderate growth has such a functor to spaces, and for $p = 3$ to super spaces.
 
 ## The open question
 
@@ -28,4 +28,4 @@ The condition of Frobenius cannot be dropped. Benson, Etingof and Ostrik built s
 $$ \mathsf{Ver}_p \subset \mathsf{Ver}_{p^2} \subset \mathsf{Ver}_{p^3} \subset \cdots $$
 with finitely many simple objects, and $\mathsf{Ver}_{p^n}$ is Frobenius exact only for $n = 1$ [@bensonetingofostrik2023]. They conjecture that each symmetric tensor category of moderate growth in characteristic $p$ has a functor to the union of this chain [@bensonetingofostrik2023, Conjecture 1.4].
 
-At the end of 2026 this conjecture is open in general. A manuscript of September 24, 2026 [@openai2026verlinde] claims a proof for the finite tensor categories, those with finitely many simple objects and enough projective objects. It is not yet reviewed, and this handbook does not use it.
+As far as we know, this conjecture is open in general at the end of 2026. A manuscript of September 24, 2026 [@openai2026verlinde] claims a proof for the finite tensor categories, those with finitely many simple objects and enough projective objects. It is not yet reviewed, and this handbook does not use it.

@@ -95,7 +95,7 @@ This is stated here without proof [@deligne2007, Theorem 2.18], see also [@comes
 Let $K$ be a field of characteristic 0, and let $t \in K$ be no natural number.
 
 1. There is no $K$-linear symmetric strong monoidal functor from $\operatorname{Rep}(S_t)$ to the category $\mathsf{sVect}_K$ of super spaces of finite dimension.
-2. If $K$ is algebraically closed, then $\operatorname{length}(X^{\otimes n}) \geq \sqrt{n!}$ for all $n$. So $X$ does not have moderate growth.
+2. No Schur functor kills $X$, and $\operatorname{length}(X^{\otimes n}) \geq \sqrt{n!}$ for all $n$. So $X$ does not have moderate growth.
 :::
 
 ::: proof
@@ -105,14 +105,13 @@ Let $K$ be a field of characteristic 0, and let $t \in K$ be no natural number.
 $$ \dim \operatorname{End}(X^{\otimes n}) \leq \dim \operatorname{End}_K(F(X)^{\otimes n}) = N^{2n} . $$
 The left side is the number of partitions of $2n$ points. The diagrams of permutations are among them, so it is at least $n!$. But $n! \leq N^{2n}$ is false for large $n$, as we saw in the proof of @prop:dlgn-growth-schur.
 
-*Part 2.* By @thm:dlgn-generic $X^{\otimes n}$ is a sum of simple objects, $m_i$ copies of $Y_i$, where the $Y_i$ are not isomorphic. The algebra $\operatorname{End}(Y_i)$ is a division algebra of finite dimension over $K$. Since $K$ is algebraically closed, it is $K$. So
-$$ n! \leq \dim \operatorname{End}(X^{\otimes n}) = \sum_i m_i^2 \leq \Bigl( \sum_i m_i \Bigr)^2 = \operatorname{length}(X^{\otimes n})^2 . $$
+*Part 2.* Different permutations of $n$ points are different partition diagrams, and the diagrams are a basis of $\operatorname{End}(X^{\otimes n})$. So the homomorphism $P \colon K[S_n] \to \operatorname{End}(X^{\otimes n})$ is injective. Hence $P(e_\lambda) \neq 0$ and $S_\lambda(X) \neq 0$ for each $\lambda$. By @thm:dlgn-generic the category is abelian, so part 1 of @prop:dlgn-growth-schur gives the bound, and part 2 gives the last claim.
 :::
 
-For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric square of the odd line is $0$, and no Schur functor kills $X$ for the reason that the diagrams of the permutations of $X^{\otimes n}$ are linearly independent. By @thm:dlgn-deligne these categories do not come from super groups.
+For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric square of the odd line is $0$, and no Schur functor kills $X$. So the dimension alone does not tell if a category comes from a super group.
 
 ::: check chk:dlgn-partitions
 1. How many partition diagrams from 2 to 1 are there? Which $x_\pi$ among them does $F$ kill for $n = 2$?
-2. Let $b$ be the diagram from 2 to 2 with the two upper points in one block and the two lower points in the other. Compute $b \circ b$. For which $t$ is a multiple of $b$ an idempotent?
+2. Let $b$ be the diagram from 2 to 2 with the two upper points in one block and the two lower points in the other. Compute $b \circ b$. For which $t$ is some nonzero multiple of $b$ an idempotent?
 3. The object $X$ of $\operatorname{Rep}(S_3)$ has a functor to spaces. Which step of the proof of @prop:dlgn-no-fibre fails for $t = 3$?
 :::

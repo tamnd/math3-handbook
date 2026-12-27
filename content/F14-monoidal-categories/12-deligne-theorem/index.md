@@ -12,7 +12,7 @@ The symmetric groups give the test. In a symmetric category $S_n$ acts on $X^{\o
 
 Then we ask how fast the powers $X^{\otimes n}$ grow. Deligne's theorem says that in characteristic 0 slow growth is the only condition, if we allow super vector spaces. We prove the parts of the way that need only this volume and A8, and we state the rest with its source.
 
-There are categories that fail the test. In one of them an object behaves like a permutation representation with $\frac{1}{2}$ points. We build it from pictures. In characteristic $p$ the test is not enough, and a new category with an equation $X^2 = 1 + X$ shows why. The question for characteristic $p$ is open at the end of 2026, and the last section says what is known.
+There are categories that fail the test. In one of them an object behaves like a permutation representation with $\frac{1}{2}$ points. We build it from pictures. In characteristic $p$ the test is not enough, and a new category with an equation $X^2 = 1 + X$ shows why. As far as we know, the general question for characteristic $p$ is open at the end of 2026. The last section says what is known.
 
 ## Goals
 
