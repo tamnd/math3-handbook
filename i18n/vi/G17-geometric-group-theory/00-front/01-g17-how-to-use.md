@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G17-geometric-group-theory/00-front/01-g17-how-to-use.md
-source_hash: "54f1cd86"
+source_hash: "52187d62"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng được thấy lần đầu trên lưới $\mathbb{Z}^2$, trên nhóm tự do $F_2$ và trên nhóm Heisenberg nguyên. Sau đó là các định nghĩa, các định lý với chứng minh của chúng, và các ví dụ khác. Một chứng minh dài bắt đầu bằng kế hoạch của nó, viết bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Một trong số đó là thuật toán Dehn. Các thuật toán khác đếm các mặt cầu của một nhóm, rút gọn một từ trong một tích tự do hỗn hợp, hoặc tìm khe phổ của một đồ thị hữu hạn. Các chương trình nằm trong thư mục `examples/G17` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng với các giá trị chính xác.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có mêtric từ, nhóm tự do, tích tự do hỗn hợp, mở rộng HNN, các đầu của một đồ thị và dãy Følner. Nó chưa có tựa đẳng cự, nhóm hyperbolic và tính chất (T), nên phần lớn các định lý của cuốn sách này còn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có mêtric từ, nhóm tự do, tích tự do hỗn hợp, mở rộng HNN, các đầu của một đồ thị và dãy Følner. Nó chưa có tựa đẳng cự, nhóm hyperbolic và tính chất (T), nên phần lớn các định lý của cuốn sách này còn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

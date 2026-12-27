@@ -1,0 +1,12 @@
+key: bennettgill1981
+type: article
+authors: [Charles H. Bennett, John Gill]
+title: "Relative to a random oracle A, P^A ≠ NP^A ≠ co-NP^A with probability 1"
+journal: SIAM Journal on Computing
+volume: 10
+number: 1
+year: 1981
+pages: 96-113
+doi: 10.1137/0210008
+open: false
+note: Separates classes with a random oracle.
