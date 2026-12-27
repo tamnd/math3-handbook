@@ -1,7 +1,7 @@
 ---
 title: "Tác động nguyên tố cùng nhau"
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/04-schz-coprime.md
-source_hash: "a57a9910"
+source_hash: "f058441f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tính các phần bù và các nhóm con Hall"
 source: content/A15-finite-group-theory/03-schur-zassenhaus-hall/09-schz-computing.md
-source_hash: "1effd1b7"
+source_hash: "76cc51d9"
 translator: agent
 reviewed_by: ""
 ---
