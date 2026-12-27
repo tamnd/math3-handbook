@@ -117,7 +117,7 @@ for i := 1; i < n; i++ {
 
 ## The theorem
 
-::: theorem thm:taub-prime-number (Prime number theorem) {lean="none: Mathlib has no proof of the prime number theorem"}
+::: theorem thm:taub-prime-number (Prime number theorem) {lean="Chebyshev.tendsto_psi_div_atTop"}
 As $x \to \infty$,
 $$ \frac{\psi(x)}{x} \to 1 \qquad \text{and} \qquad \frac{\pi(x) \ln x}{x} \to 1 . $$
 :::
