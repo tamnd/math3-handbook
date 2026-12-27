@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-bdg-clock.py in Vietnamese.
+alt:
+  p6-bdg-clock: "Hai khung. Khung thứ nhất vẽ một đường cong tăng theo thời gian từ 0 đến 1. Nó tăng tới khoảng 0.48 tại thời điểm 0.4, nằm ngang cho đến 0.6, rồi lại tăng tới khoảng 1.7. Khung thứ hai vẽ đường cong nghịch đảo theo s. Nó tăng tới 0.4 tại s khoảng 0.48, nhảy ở đó từ một chấm rỗng tại 0.4 lên một chấm đặc tại 0.6, rồi lại tăng tới 1."

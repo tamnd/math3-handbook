@@ -43,10 +43,10 @@ TABLE = [[times(m, n) for n in NAMES] for m in NAMES]
 assert TABLE == [["1", "g", "x", "gx"], ["g", "1", "gx", "x"], ["x", "-gx", "0", "0"], ["gx", "-x", "0", "0"]]
 assert antipode("x") == "gx" and antipode("gx") == "-x" and antipode("g") == "g"
 
-ALT = ("Left: a table with the rows and columns 1, g, x, gx. The rows are 1, g, x, gx; then g, 1, gx, x; then x, -gx, 0, "
-       "0; then gx, -x, 0, 0. The four cells with a minus sign or its mirror image without one are coloured. Right: a "
-       "plane with the arrows x to the right, gx up, -x to the left and -gx down, and four curved arrows S from each "
-       "arrow to the next one, counterclockwise.")
+ALT = ("Left: a table with the rows and columns 1, g, x, gx. The rows are 1, g, x, gx; then g, 1, gx, x; then x, "
+       "-gx, 0, 0; then gx, -x, 0, 0. Four cells are coloured: the two with a minus sign and their two mirror images "
+       "without one. Right: a plane with the arrows x to the right, gx up, -x to the left and -gx down, and four "
+       "curved arrows S from each arrow to the next one, counterclockwise.")
 
 
 @figure("f14-hpfm-sweedler", size=(FULL, 2.2), alt=ALT)
