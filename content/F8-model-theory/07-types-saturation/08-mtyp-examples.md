@@ -11,7 +11,7 @@ Let $K$ be an algebraically closed field with prime field $F$, and $B$ a transce
 :::
 
 ::: proof
-*The size.* The field $F(B)$ consists of quotients of polynomials over $F$ in finitely many elements of $B$, so $\lvert F(B) \rvert \leq \max(\aleph_0, \lvert B \rvert)$. Each element of $K$ is a root of a nonzero polynomial over $F(B)$, and each of these has finitely many roots. So $\lvert K \rvert \leq \max(\aleph_0, \lvert B \rvert)$. Conversely $B \subseteq K$, and $K$ is infinite, since a finite field $\{c_1, \dots, c_m\}$ omits the roots of $(x - c_1) \cdots (x - c_m) + 1$.
+*The size.* The field $F(B)$ consists of quotients of polynomials over $F$ in finitely many elements of $B$, so $\lvert F(B) \rvert \leq \max(\aleph_0, \lvert B \rvert)$. Each element of $K$ is a root of a nonzero polynomial over $F(B)$, and each of these has finitely many roots. So $\lvert K \rvert \leq \max(\aleph_0, \lvert B \rvert)$. Conversely $B \subseteq K$, and $K$ is infinite, since a finite field $\{c_1, \dots, c_m\}$ contains no root of $(x - c_1) \cdots (x - c_m) + 1$.
 
 *If $B$ is finite.* Then $K$ is countable, and $B$ is a finite set of parameters. The generic type over $B$, with the ideal $(0)$ of $F(B)[x]$, is not realized, since $K$ is algebraic over $F(B)$. So $K$ is not saturated.
 
@@ -34,7 +34,7 @@ So $\mathbb{C}$ is saturated. By @thm:mtyp-saturated-unique it is the only satur
 2. The set $\Pi$ of Section 7.1 is a partial type over the empty set, and no real number satisfies it.
 :::
 
-The ordered field $\mathbb{R}$ is a model of $\operatorname{RCF}$, so its elementary extensions realize $\Pi$ and the next type.
+The ordered field $\mathbb{R}$ is a model of $\operatorname{RCF}$, so some elementary extensions of it realize $\Pi$ and the next type.
 
 ::: example ex:mtyp-infinitesimal (An infinitely small number over the real field)
 We take the set $\Sigma_0$ of Section 7.1 now over $\mathbb{R}$: let $\Sigma_0(x) = \{0 < x\} \cup \{x < r : r \in \mathbb{R}, r > 0\}$ in the ordered field $\mathbb{R}$. It is a partial type. We show that it lies in exactly one complete type $0^+$. Let $\varphi(x)$ be a formula over $\mathbb{R}$. By @cor:rcfm-line, $\varphi(\mathbb{R})$ is a finite union of points and intervals. So for some real $\delta > 0$ the interval $(0, \delta)$ lies inside $\varphi(\mathbb{R})$ or is disjoint from it. In the first case each complete type that contains $\Sigma_0$ contains $0 < x < \delta$, and so $\varphi$; in the second case it contains $\neg \varphi$.

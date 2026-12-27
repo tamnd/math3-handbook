@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-tplz-minimum.py in Vietnamese.
+alt:
+  n24-tplz-minimum: "Bốn đường cong theo góc từ -pi đến pi. Ký hiệu a có giá trị nhỏ nhất 0.5 tại 0 và giá trị lớn nhất 4.5 ở cả hai đầu. Đường cong ứng với bậc 1 là một ngọn đồi thấp có độ cao 1.96 tại 0. Đường cong ứng với bậc 4 có độ cao 3.64 tại 0 và ở dưới 1 khi góc có giá trị tuyệt đối lớn hơn khoảng 1.3. Đường cong nét đứt 2/a có độ cao 4 tại 0 và ở gần đường cong ứng với bậc 4."

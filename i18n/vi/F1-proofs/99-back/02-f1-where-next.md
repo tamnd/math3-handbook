@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/F1-proofs/99-back/02-f1-where-next.md
-source_hash: "ea54ffcf"
+source_hash: "c2533915"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ Chương 9 đã kết thúc với đồng dư, các định lý của Fermat và
 
 ## F2 Logic
 
-Chương 1 và 2 đã dùng bảng chân trị và lượng từ làm công cụ. F2 biến chúng thành đối tượng nghiên cứu. Sách định nghĩa công thức, chứng minh và cấu trúc, và hỏi khi nào một công thức đúng trong mọi cấu trúc thì có một chứng minh. Cột mốc của F2 là định lý đầy đủ của Gödel, ở Chương 7 của nó, cùng với định lý compact và định lý Löwenheim-Skolem ở Chương 8 của nó. Chương 10 của F2 so sánh tiên đề quy nạp của Mục 11.1 với dạng bậc nhất của nó, và nghiên cứu các mô hình của số học Peano không đẳng cấu với $\mathbb{N}$. Chương cuối của F2 phát biểu các định lý không đầy đủ. F2 dùng nhiều nhất Chương 1, 2, 7, 10 và 11. F5 Tính toán được và F7 Lý thuyết kiểu bắt đầu từ F2 và đã được viết, và F7 cũng cần F4 Toán học hình thức. F8 Lý thuyết mô hình, F9 Phương pháp forcing và F10 Lý thuyết topos sẽ bắt đầu từ F2, và chúng chưa được viết.
+Chương 1 và 2 đã dùng bảng chân trị và lượng từ làm công cụ. F2 biến chúng thành đối tượng nghiên cứu. Sách định nghĩa công thức, chứng minh và cấu trúc, và hỏi khi nào một công thức đúng trong mọi cấu trúc thì có một chứng minh. Cột mốc của F2 là định lý đầy đủ của Gödel, ở Chương 7 của nó, cùng với định lý compact và định lý Löwenheim-Skolem ở Chương 8 của nó. Chương 10 của F2 so sánh tiên đề quy nạp của Mục 11.1 với dạng bậc nhất của nó, và nghiên cứu các mô hình của số học Peano không đẳng cấu với $\mathbb{N}$. Chương cuối của F2 phát biểu các định lý không đầy đủ. F2 dùng nhiều nhất Chương 1, 2, 7, 10 và 11. F5 Tính toán được và F7 Lý thuyết kiểu bắt đầu từ F2 và đã được viết, và F7 cũng cần F4 Toán học hình thức. F8 Lý thuyết mô hình và F9 Phương pháp forcing cũng bắt đầu từ F2 và đã được viết, và F9 cũng cần G1 Tôpô. F10 Lý thuyết topos sẽ bắt đầu từ F2 và F6 Lý thuyết phạm trù, và nó chưa được viết.
 
 ## F3 Lý thuyết tập hợp
 
-Mục 4.7 đã cho thấy rằng tập của mọi tập không chứa chính nó dẫn tới một mâu thuẫn. F3 bắt đầu từ nghịch lý này và đưa ra các tiên đề của Zermelo và Fraenkel, tránh được nó. Sách xây dựng các số tự nhiên và các số thứ tự bên trong các tiên đề này. Chương 6 của F3 về bản số bắt đầu từ Chương 10, với định lý Schröder-Bernstein và định lý Cantor. Chương 7 của F3 chứng minh rằng tiên đề chọn của Mục 10.8 tương đương với bổ đề Zorn và với định lý sắp thứ tự tốt. Cột mốc của F3 là số học của các bản số vô hạn: $\kappa \cdot \kappa = \kappa$ với mọi bản số vô hạn $\kappa$, và định lý König, cho thấy $2^{\aleph_0} \ne \aleph_\omega$. F3 dùng nhiều nhất Chương 4 đến 7, 10 và 11, và các mục Lean của nó dùng Chương 12. G1 Tôpô bắt đầu từ F3 và N3 Giải tích thực, và nó đã được viết. F8 Lý thuyết mô hình sẽ bắt đầu từ F3 và F2, và nó chưa được viết.
+Mục 4.7 đã cho thấy rằng tập của mọi tập không chứa chính nó dẫn tới một mâu thuẫn. F3 bắt đầu từ nghịch lý này và đưa ra các tiên đề của Zermelo và Fraenkel, tránh được nó. Sách xây dựng các số tự nhiên và các số thứ tự bên trong các tiên đề này. Chương 6 của F3 về bản số bắt đầu từ Chương 10, với định lý Schröder-Bernstein và định lý Cantor. Chương 7 của F3 chứng minh rằng tiên đề chọn của Mục 10.8 tương đương với bổ đề Zorn và với định lý sắp thứ tự tốt. Cột mốc của F3 là số học của các bản số vô hạn: $\kappa \cdot \kappa = \kappa$ với mọi bản số vô hạn $\kappa$, và định lý König, cho thấy $2^{\aleph_0} \ne \aleph_\omega$. F3 dùng nhiều nhất Chương 4 đến 7, 10 và 11, và các mục Lean của nó dùng Chương 12. G1 Tôpô bắt đầu từ F3 và N3 Giải tích thực, và nó đã được viết. F8 Lý thuyết mô hình bắt đầu từ F3, F2 và A5 Lý thuyết Galois, và nó đã được viết.
 
 ## A3 Nhóm và F4 Toán học hình thức
 

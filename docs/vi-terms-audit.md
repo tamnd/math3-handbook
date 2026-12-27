@@ -5450,6 +5450,10 @@ Words that need a choice:
 | sequence model; soft threshold, hard threshold; median of means | mô hình dãy; ngưỡng mềm, ngưỡng cứng; trung vị của các trung bình |
 | oracle, a person who gives hints; contraction (of a divergence) | người mách nước lý tưởng; sự co |
 | privacy level; private answer, public answer; histogram | mức riêng tư; câu trả lời riêng tư, câu trả lời công khai; biểu đồ tần số ghép nhóm |
+| closure principle; adjusted p-value; test on the maximum; permutation test | nguyên lý bao đóng; giá trị p hiệu chỉnh; kiểm định theo giá trị lớn nhất; kiểm định hoán vị |
+| true share (of the false results); marginal rate, tail rate, local rate; empirical null | tỉ phần thật; tỉ lệ biên, tỉ lệ ở đuôi, tỉ lệ địa phương; phân phối quy chiếu thực nghiệm |
+| simple selection rule; detection boundary; common factor | quy tắc chọn đơn giản; biên phát hiện; nhân tố chung |
+| e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
 
 Terms that the plan homes, by chapter:
 
@@ -5755,6 +5759,9 @@ Words that need a choice:
 | summation by parts | phép lấy tổng từng phần |
 | complementary modulus | môđun bù |
 | q-form (of an identity) | dạng q |
+| dipole; quadrupole; Radau rule; step function | lưỡng cực; tứ cực; quy tắc Radau; hàm bậc thang |
+| choice of a diagonal sequence; square summable sequence; asymptotic form | cách chọn một dãy chéo; dãy bình phương khả tổng; dạng tiệm cận |
+| QR iteration, QL iteration; Mehler kernel; gap (of a support); resolution of the degree n | phép lặp QR, phép lặp QL; nhân Mehler; khe hở; độ phân giải của bậc $n$ |
 
 Terms that the plan homes, by chapter:
 
@@ -5871,6 +5878,9 @@ Words that need a choice:
 | dispersion relation; bilinear pairing; maximal Hilbert transform | hệ thức tán sắc; phép ghép cặp song tuyến; biến đổi Hilbert cực đại |
 | left and right side of a curve (limits from the left and from the right) | bên trái và bên phải đường cong; giới hạn từ bên trái, từ bên phải |
 | trapezoidal rule | công thức hình thang, as in "công thức cầu phương" |
+| upper left corner (of a matrix); the two neighboring diagonals; pivot | góc trên bên trái; hai đường chéo bên cạnh; phần tử trụ |
+| essential range (of a symbol); geometric mean; inner function; second difference | miền giá trị cốt yếu; trung bình nhân; hàm trong; sai phân cấp hai |
+| spontaneous magnetization (of the Ising model) | độ từ hóa tự phát |
 
 Terms that the plan homes, by chapter:
 
@@ -6050,6 +6060,12 @@ Words that the chapters added:
 | 10 | resonance; gradient flow; mountain pass theorem | cộng hưởng; dòng gradient; định lý qua núi |
 | 10 | symplectic camel; uncertainty relation | con lạc đà symplectic; hệ thức bất định |
 | 10 | fraction (of a packing); full packing; spherical cap | tỉ lệ; phép xếp đầy; chỏm cầu |
+| 11 | polydisc; cylindrical capacity; extreme capacities | đa đĩa; dung lượng trụ; các dung lượng cực biên |
+| 11 | conformal (axiom of a capacity); admissible function | bảo giác, the name of the axiom and not a claim on angles; hàm chấp nhận được |
+| 11 | oscillation; plateau; dense set of levels | dao độ; phần phẳng; tập trù mật các mức |
+| 11 | to displace a set (move it off itself); suspension; wrap | dời một tập khỏi chính nó; phép treo; phép cuốn |
+| 11 | polar body; support function; billiard path | vật đối cực; hàm tựa; đường bi-a |
+| 11 | Lagrangian product; Fibonacci staircase; preprint | tích Lagrange; cầu thang Fibonacci; bản thảo |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6314,7 +6330,34 @@ Words from the pages of Chapter 10, for the later chapters:
 | unique games conjecture | giả thuyết trò chơi duy nhất, as in D14 |
 | fire station; site; district; guard; ring road | trạm cứu hỏa; địa điểm; khu phố; người gác; đường vành đai |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu.
+Words from the pages of Chapter 11, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| random plane; angle; arrow | mặt phẳng ngẫu nhiên; góc; mũi tên |
+| corner (of a convex body); corner (of a cube) | điểm cực biên; góc |
+| to split; a split; side; to separate (an edge) | chia; cách chia; phía; tách |
+| the program counts (a number for an edge); a clause counts | bài toán quy hoạch gán (giá trị …) cho (một cạnh); mệnh đề tuyển được tính là |
+| table of inner products; quadratic form | bảng các tích trong; dạng toàn phương |
+| weighted degree; weighted Laplacian | bậc có trọng số; ma trận Laplace có trọng số |
+| eigenvalue bound | cận theo trị riêng lớn nhất |
+| in the mean; the promise (of a theorem); to promise | tính trung bình; mức bảo đảm; bảo đảm |
+| loss (of a rounding); gain (of groups) | phần mất; lợi ích |
+| low-rank factor; row step; pivot | thừa số có hạng thấp; bước theo hàng; phần tử trụ |
+| certificate; to repair (a certificate); solver | chứng chỉ; sửa; chương trình giải |
+| coloring with three colors; bad edge; region | cách tô ba màu; cạnh xấu; vùng |
+| clause; truth value; switch; wish | mệnh đề tuyển; giá trị chân lý; công tắc; nguyện vọng |
+| half circle (the arc); half circle (shaded) | nửa đường tròn; nửa hình tròn |
+| polar coordinates; joint density; pseudorandom | tọa độ cực; mật độ đồng thời; giả ngẫu nhiên |
+| second moment; fourth moment; sign pattern | mômen bậc hai; mômen bậc bốn; mẫu dấu |
+| projection matrix; test of Weierstrass | ma trận chiếu; tiêu chuẩn Weierstrass |
+| unique games conjecture | giả thuyết trò chơi duy nhất (unique games conjecture) |
+| cut norm; correlation clustering | chuẩn lát cắt (cut norm), as in D7; phân cụm theo tương quan (correlation clustering) |
+| theta number; perfect graph; sums of squares | số theta (theta number); đồ thị hoàn hảo; các tổng bình phương |
+| triangle inequalities; postulate of Bertrand | bất đẳng thức tam giác; định đề Bertrand |
+| Petersen, Grötzsch, Clebsch graph | đồ thị Petersen, Grötzsch, Clebsch |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép; 7 Tính unimodular hoàn toàn và các bài toán quy hoạch nguyên; 8 Tối ưu hóa trên matroid và giao của hai matroid; 9 Hàm dưới môđun; 10 Làm tròn nghiệm quy hoạch tuyến tính và phương pháp gốc-đối ngẫu; 11 Quy hoạch nửa xác định và thuật toán Goemans-Williamson.
 
 Terms that the plan homes, by chapter:
 
@@ -6407,6 +6450,19 @@ Words that need a choice:
 | half-line | nửa đường thẳng |
 | model completion | bổ sung mô hình |
 | to lie strictly between | nằm hẳn giữa |
+| pseudo-division; pseudo-remainder | phép giả chia; giả dư |
+| perfect closure; purely inseparable | bao đóng hoàn chỉnh; thuần túy không tách được |
+| piecewise rational; cofinite | hữu tỉ từng mảnh; có phần bù hữu hạn |
+| shadow (the image of a set under a projection) | cái bóng |
+| Sturm chain; sign table | dãy Sturm; bảng dấu |
+| cone (of an order); ordered domain | nón; miền nguyên sắp thứ tự |
+| clopen; totally disconnected; totally separated | vừa mở vừa đóng; hoàn toàn không liên thông; hoàn toàn tách được |
+| ultrahomogeneous; partial elementary map | siêu thuần nhất; ánh xạ sơ cấp bộ phận |
+| small set; orbit; cofinality | tập nhỏ; quỹ đạo; độ đồng cuối |
+| discrete order; prime cone; back and forth | thứ tự rời rạc; nón nguyên tố; phép tiến lùi |
+| pattern, order pattern; piece (of a model); perfect set | mẫu, mẫu thứ tự; mảnh; tập hoàn hảo |
+| infinitary logic; descriptive set theory; inclusion-exclusion principle | logic vô hạn; lý thuyết tập hợp mô tả; nguyên lý bù trừ |
+| proper elementary end extension; standard part; level (of a tree) | mở rộng sơ cấp về cuối thực sự; phần chuẩn; mức |
 
 Terms that the plan homes, by chapter:
 
@@ -6638,6 +6694,9 @@ Words that need a choice:
 | partner (in the comparison of two trees) | đỉnh tương ứng |
 | descent principle; progressive (of a predicate) | nguyên lý giảm; lũy tiến |
 | computable in the limit; computable well-order | tính được theo giới hạn; thứ tự tốt tính được |
+| tooth, comb (of infinitely many premises in a picture) | răng, cái lược |
+| value form; place of a code (in a tower) | dạng giá trị; chỗ |
+| repetition rule; name of a derivation; stuck | phép lặp; tên của phép suy dẫn; bị kẹt |
 
 Terms that the plan homes, by chapter:
 
@@ -6782,6 +6841,10 @@ Words that need a choice:
 | logarithmic capacity | dung lượng lôgarit. Dung tích is the word of S7 for vessels |
 | sharp (constant) | tốt nhất: hằng số tốt nhất |
 | the planned volumes G15, G29 and N50 | các cuốn sách dự kiến G15, G29 và N50 |
+| bidisc; radii of a polydisc | song đĩa (bidisc at its first use); bộ bán kính |
+| slice; model domain; shear; iterate of a map | lát cắt; miền mẫu; phép trượt; ánh xạ lặp (giá trị lặp for the values) |
+| basis form; ∂̄-closed; zero of order m | dạng cơ sở; ∂̄-đóng; không điểm cấp m |
+| Cauchy's estimates; maximum principle | ước lượng Cauchy, as in N5; nguyên lý cực đại |
 
 Terms that the plan homes, by chapter:
 

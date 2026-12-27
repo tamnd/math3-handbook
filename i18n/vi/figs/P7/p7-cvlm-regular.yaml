@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-cvlm-regular.py in Vietnamese.
+'(a)~the mean': '(a)~trung bình mẫu'
+'(b)~Hodges''s estimator': '(b)~ước lượng Hodges'
+alt:
+  p7-cvlm-regular: "Hai đồ thị của các hàm phân phối từ -3.5 đến 3.5. (a) Một đường cong trơn đi lên từ 0 đến 1 và có giá trị một nửa tại 0. (b) Ba đường gần bằng 0, nhảy lên gần 1 tại một điểm rồi ở lại gần 1. Đường nét liền nhảy tại 0, đường nét đứt tại -1 và đường nét chấm tại -2, nơi độ cao sau bước nhảy khoảng 0.88."

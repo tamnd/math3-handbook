@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-sdpr-constant.py in Vietnamese.
+'program': 'bài toán quy hoạch'
+'plane': '\hspace*{-5pt}\shortstack[l]{mặt\\phẳng}'
+alt:
+  c7-sdpr-constant: 'Một đồ thị theo góc từ 0 đến 180 độ với các giá trị từ 0 đến 1.14. Đường cong nét liền bắt đầu nằm ngang ở 0, có giá trị 0.5 tại 90 độ và kết thúc nằm ngang ở 1. Đường nét đứt đi thẳng từ 0 đến 1 và gặp đường cong tại 90 độ. Đường chấm dốc hơn. Nó đi từ 0 đến 1.138 và tiếp xúc từ phía trên với đường cong nét liền tại 133.56 độ, nơi cả hai có giá trị 0.845.'

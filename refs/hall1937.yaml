@@ -1,0 +1,12 @@
+key: hall1937
+type: article
+authors: [Philip Hall]
+title: A characteristic property of soluble groups
+journal: Journal of the London Mathematical Society
+volume: s1-12
+number: 3
+year: 1937
+pages: 198-200
+doi: 10.1112/jlms/s1-12.2.198
+open: false
+note: Proves that a finite group is soluble if it has, for each prime p, a subgroup whose index is the full power of p in the order.

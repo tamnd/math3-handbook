@@ -12,7 +12,6 @@ rng = random.Random(11)
 MEANS = [sum(rng.gauss(0, 2) for _ in range(N)) / N for _ in range(SAMPLES)]
 SHORT, LONG = 1.96 / 5, 2 * 1.96 / 5
 MISS = [sum(abs(m) > r for m in MEANS) for r in (SHORT, LONG)]
-print("means", [round(m, 3) for m in MEANS], "without 0:", MISS)
 assert abs(math.erf(1.96 / 2 / math.sqrt(2)) - 0.6729) < 5.1e-5
 assert MISS == [7, 1]
 

@@ -56,7 +56,7 @@ For an $\mathcal{L}$-theory $T$, let $S_n(T)$ be the set of the types $\operator
 
 ## Equal types and automorphisms
 
-Two tuples with the same type over $A$ cannot be told apart by formulas over $A$. The next result shows that an automorphism of an elementary extension can exchange them. Its proof builds the extension by a chain, a method that Sections 7.6 and 7.7 use again.
+Two tuples with the same type over $A$ cannot be told apart by formulas over $A$. The next result shows that an automorphism of an elementary extension can take one to the other. Its proof builds the extension by a chain, a method that Sections 7.6 and 7.7 use again.
 
 ::: proposition prop:mtyp-same-type (Equal types)
 Let $\mathfrak{M}$ be an $\mathcal{L}$-structure, $A \subseteq M$, and $a, b \in M^n$. These are equivalent.

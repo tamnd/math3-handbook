@@ -6882,3 +6882,94 @@
     vi: []
   home: P7/11-bernstein-von-mises/07-brvm-laplace
   prerequisites: []
+# P7 Mathematical Statistics, Chapter 12
+- id: superefficient-estimator
+  term:
+    en: superefficient estimator
+    vi: ước lượng siêu hiệu quả
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/01-cvlm-opening
+  prerequisites: [maximum-likelihood-estimator, fisher-information]
+- id: hodges-estimator
+  term:
+    en: Hodges's estimator
+    vi: ước lượng Hodges
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/01-cvlm-opening
+  prerequisites: [normal-distribution]
+- id: regular-estimator
+  term:
+    en: regular estimator
+    vi: ước lượng chính quy
+  forms:
+    en: [regular]
+    vi: []
+  home: P7/12-convolution-theorem/02-cvlm-regular
+  prerequisites: [local-asymptotic-normality, convergence-in-distribution]
+- id: hajek-convolution-theorem
+  term:
+    en: Hájek-Le Cam convolution theorem
+    vi: định lý tích chập Hájek-Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/03-cvlm-convolution
+  prerequisites: [regular-estimator, le-cam-third-lemma]
+- id: bowl-shaped-loss
+  term:
+    en: bowl-shaped loss
+    vi: hàm tổn thất hình bát
+  forms:
+    en: [bowl-shaped]
+    vi: []
+  home: P7/12-convolution-theorem/04-cvlm-anderson
+  prerequisites: [loss-function]
+- id: anderson-lemma
+  term:
+    en: Anderson's lemma
+    vi: bổ đề Anderson
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/04-cvlm-anderson
+  prerequisites: [bowl-shaped-loss, multivariate-normal-distribution]
+- id: local-asymptotic-minimax-theorem
+  term:
+    en: local asymptotic minimax theorem
+    vi: định lý minimax tiệm cận địa phương
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/06-cvlm-local-minimax
+  prerequisites: [local-asymptotic-normality, bowl-shaped-loss, minimax-rule]
+- id: asymptotically-efficient-estimator
+  term:
+    en: asymptotically efficient estimator
+    vi: ước lượng hiệu quả tiệm cận
+  forms:
+    en: [asymptotically efficient estimators, asymptotically efficient]
+    vi: []
+  home: P7/12-convolution-theorem/07-cvlm-efficient
+  prerequisites: [regular-estimator, hajek-convolution-theorem]
+- id: efficient-influence-function
+  term:
+    en: efficient influence function
+    vi: hàm ảnh hưởng hiệu quả
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/07-cvlm-efficient
+  prerequisites: [influence-function, asymptotically-efficient-estimator]
+- id: efficient-score
+  term:
+    en: efficient score
+    vi: hàm điểm hiệu quả
+  forms:
+    en: []
+    vi: []
+  home: P7/12-convolution-theorem/07-cvlm-efficient
+  prerequisites: [efficient-information, score-function]
