@@ -12,7 +12,7 @@ Input: $x > 0$. Output: $K(x)$ with an error below $10^{-20}$, apart from roundi
 :::
 
 ::: proof
-The full sum in step 1 is $\sum_{j \in \mathbb{Z}} (-1)^j e^{-2 j^2 x^2}$. By the [[poisson-summation-formula]] of N8 it is equal to the sum over all whole $m$ of the Fourier transform of $t \mapsto e^{-2 t^2 x^2}$ at the frequencies $m + \frac12$. That transform is $\xi \mapsto \sqrt{\pi/2} \, x^{-1} e^{-\pi^2 \xi^2 / (2 x^2)}$. The terms for $m$ and $-m - 1$ are equal, and this is the full sum in step 2. For $x \ge 1$ the first term left out is at most $2 e^{-50}$, and the terms fall and change their signs. For $x < 1$ the terms left out are together less than $10^{-40}$.
+The full sum in step 1 is $\sum_{j \in \mathbb{Z}} (-1)^j e^{-2 j^2 x^2}$. By Poisson's summation formula it is equal to the sum over all whole $m$ of the Fourier transform of $t \mapsto e^{-2 t^2 x^2}$ at the frequencies $m + \frac12$. That transform is $\xi \mapsto \sqrt{\pi/2} \, x^{-1} e^{-\pi^2 \xi^2 / (2 x^2)}$. The terms for $m$ and $-m - 1$ are equal, and this is the full sum in step 2. For $x \ge 1$ the first term left out is at most $2 e^{-50}$, and the terms fall and change their signs. For $x < 1$ the terms left out are together less than $10^{-40}$.
 :::
 
 The exact tail for two samples of the size $n$ needs whole numbers with about $2n$ binary digits.

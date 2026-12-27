@@ -13,7 +13,7 @@ $$ \operatorname{Cov}(G_P f, G_P g) = P f g - P f \, P g . $$ {#eq:dnkc-bridge}
 Let $\mathcal{F}$ follow the rule for suprema, with an envelope $F$ such that $P F^2 < \infty$. It is a **Donsker class** for $P$ if $G_n \Rightarrow G_P$ in $\ell^\infty(\mathcal{F})$ for a $P$-bridge $G_P$ with all paths in $UC_\rho(\mathcal{F})$, where $\rho$ is a distance for which $\mathcal{F}$ is totally bounded.
 :::
 
-If $P$ is uniform on $[0, 1]$ and $\mathcal{F}$ holds the half-lines $\mathbf{1}_{(-\infty, t]}$, then the $P$-bridge is the [[brownian-bridge|Brownian bridge]] $B$ on $[0, 1]$ (@exr:dnkc-bridge-covariance).
+If $P$ is uniform on $[0, 1]$ and $\mathcal{F}$ holds the half-lines $\mathbf{1}_{(-\infty, t]}$, then the $P$-bridge is the Brownian bridge $B$ on $[0, 1]$ (@exr:dnkc-bridge-covariance).
 
 Let $H(\varepsilon) = \sup_Q \ln N(\mathcal{F}, L_2(Q), \varepsilon \lVert F \rVert_{Q,2})$, where $Q$ goes through the laws with finite support and $\lVert F \rVert_{Q,2} > 0$, and let $J(a) = \int_0^a \sqrt{H(\varepsilon)} \, d\varepsilon$. The class satisfies the **uniform entropy condition** if
 $$ J(1) = \int_0^1 \sqrt{H(\varepsilon)} \, d\varepsilon < \infty . $$ {#eq:dnkc-entropy}
