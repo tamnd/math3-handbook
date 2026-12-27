@@ -27,4 +27,4 @@ Chapter 13 gives the geometry of the definable sets of this chapter in a more ge
 - [@marker2002, Section 3.3 and Appendix B]: real closed fields and the elimination of quantifiers in a graduate text on model theory, with the algebra of ordered fields in the appendix.
 - [@bochnakcosteroy1998, Chapters 1, 2, 5 and 6]: ordered fields and real closed fields, semialgebraic sets, the Tarski-Seidenberg theorem as a tool of transfer, and Hilbert's seventeenth problem.
 - [@basupollackroy2006, Chapter 2]: real closed fields with a view to algorithms.
-- [@mathlib2026]: the classes `IsFormallyReal` and `IsRealClosed`, the sequence `Polynomial.sturmSeq`, and Sturm's theorem over $\mathbb{R}$ as `Polynomial.card_roots_Ioo_eq_sturmSignVariations_sub`.
+- [@mathlib2026]: the classes `IsFormallyReal` and `IsRealClosed`, and the sequence `Polynomial.sturmSeq` in the file `Mathlib/Algebra/Polynomial/Sturm/Sequence.lean`. That file has lemmas about the sequence. It has no form of @thm:rcfm-sturm, and no other file of this version uses `sturmSeq`.

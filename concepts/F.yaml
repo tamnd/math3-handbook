@@ -8020,7 +8020,6 @@
     en: []
   home: F8/06-real-closed-fields/04-rcfm-sturm
   prerequisites: [real-closed-field, polynomial]
-  mathlib: Polynomial.card_roots_Ioo_eq_sturmSignVariations_sub
 - id: semialgebraic-set
   term:
     en: semialgebraic set
