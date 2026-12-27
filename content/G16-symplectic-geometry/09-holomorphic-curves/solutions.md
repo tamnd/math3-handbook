@@ -192,7 +192,7 @@ example (v w : Fin 4 → ℝ) :
     (v 0 * w 2 + v 1 * w 3 - v 2 * w 0 - v 3 * w 1) ^ 2 ≤
       (∑ i, v i ^ 2) * (∑ i, w i ^ 2) - (∑ i, v i * w i) ^ 2 := by
   simp only [Fin.sum_univ_four]
-  nlinarith [sq_nonneg (v 0 * w 1 - v 1 * w 0 - (v 2 * w 3 - v 3 * w 2)),
+  linarith [sq_nonneg (v 0 * w 1 - v 1 * w 0 - (v 2 * w 3 - v 3 * w 2)),
     sq_nonneg (v 0 * w 3 - v 3 * w 0 - (v 1 * w 2 - v 2 * w 1))]
 ```
 :::
