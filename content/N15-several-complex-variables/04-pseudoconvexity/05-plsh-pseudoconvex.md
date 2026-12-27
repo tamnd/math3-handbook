@@ -2,7 +2,7 @@
 title: Pseudoconvex domains
 ---
 
-We now have two families of functions: the functions $\log \lvert f \rvert$ with $f$ holomorphic, and the larger family of all plurisubharmonic functions. The larger family is easier to build, since we can take maxima and glue. This section repeats the ideas of Chapter 3 with the larger family.
+This section repeats the ideas of Chapter 3 with plurisubharmonic functions in the place of $\log \lvert f \rvert$ with $f$ holomorphic.
 
 For an open set $\Omega \ne \mathbb{C}^n$ let
 $$ d_\Omega(z) = \min \{ \lvert z - p \rvert : p \in \mathbb{C}^n \setminus \Omega \} , \qquad z \in \Omega , $$ {#eq:plsh-distance}
@@ -36,12 +36,7 @@ For an open set $\Omega \subsetneq \mathbb{C}^n$ these statements are equivalent
 For $\Omega = \mathbb{C}^n$ statements (2), (3) and (4) are true.
 :::
 
-Statement (4) is the **continuity principle for discs**. In words: a disc that moves with its boundary inside $\Omega$ cannot leave $\Omega$. The plan of the proof is a circle of four steps:
-
-- (1) implies (2): add $\lvert z \rvert^2$ to $-\log d_\Omega$, and the sublevel sets become bounded.
-- (2) implies (3): the hull stays in a sublevel set of the exhaustion function.
-- (3) implies (4): by the maximum principle the discs stay in the hull of the set of all boundary points.
-- (4) implies (1): put a disc around a point $a$, and add at each of its points a vector that is shorter than the distance to the complement. The center then tells us how large $d_\Omega(a)$ is.
+Statement (4) is the **continuity principle for discs**. In words: a disc that moves with its boundary inside $\Omega$ cannot leave $\Omega$. The proof goes around in a circle. For the step from (4) to (1) we put a disc around a point $a$, and add at each of its points a vector that is shorter than the distance to the complement. The center then tells us how large $d_\Omega(a)$ is.
 
 ::: proof
 **(1) implies (2).** Let $p(z) = \lvert z \rvert^2 - \log d_\Omega(z)$. This function is continuous and plurisubharmonic. Fix a point $q \notin \Omega$. Then $d_\Omega(z) \le \lvert z \rvert + \lvert q \rvert$, so
@@ -70,9 +65,7 @@ Now let $\varepsilon \to 0$.
 :::
 
 ::: example ex:plsh-discs (A disc that leaves a Hartogs figure)
-Let $H$ be the Hartogs figure @eq:dhol-figure: the points of $\Delta^2$ with $\lvert z \rvert < a$ or $\lvert w \rvert > b$. Take $z_0$ with $a \le \lvert z_0 \rvert < 1$ and $c$ with $b < c < 1$, and the discs
-$$ \varphi_t(\zeta) = (t z_0, c \zeta) , \qquad 0 \le t \le 1 . $$
-The disc $\varphi_0$ lies in $H$, and all boundary circles lie in $H$ since $c > b$. But $\varphi_1(0) = (z_0, 0)$ is not in $H$. So (4) is false, and $H$ is not pseudoconvex. The discs $(x, \frac12 \zeta)$ of Section 4.1 do the same for the shell $S$. @fig:plsh-discs shows both families.
+Let $H$ be the Hartogs figure @eq:dhol-figure: the points of $\Delta^2$ with $\lvert z \rvert < a$ or $\lvert w \rvert > b$. Take $z_0$ with $a \le \lvert z_0 \rvert < 1$ and $c$ with $b < c < 1$, and the discs $\varphi_t(\zeta) = (t z_0, c \zeta)$ for $0 \le t \le 1$. The disc $\varphi_0$ lies in $H$, and all boundary circles lie in $H$ since $c > b$. But $\varphi_1(0) = (z_0, 0)$ is not in $H$. So (4) is false, and $H$ is not pseudoconvex. The discs $(x, \frac12 \zeta)$ of Section 4.1 do the same for the shell $S$. @fig:plsh-discs shows both families.
 :::
 
 ::: figure fig:plsh-discs {fig=n15-plsh-discs width=0.95 panels=2}
@@ -125,9 +118,7 @@ In parts 1 to 3 let $\Omega$ be the set in the claim (the open set, the interior
 
 *Part 4.* Let $p$ and $q$ be continuous plurisubharmonic exhaustion functions of $\Omega$ and $D$. They have lower bounds, so let $p \ge -M$ and $q \ge -M$. The function $p + q \circ F$ is continuous and plurisubharmonic on $F^{-1}(D)$. Its sublevel set for $c$ lies in the compact set of all $z$ with $p(z) \le c + M$ and $q(F(z)) \le c + M$, and it is closed there. If $G \colon \Omega' \to \Omega$ is biholomorphic, then $p \circ G$ is an exhaustion function of $\Omega'$.
 
-*Part 5.* Replace $v$ by $v - c$, so that $c = 0$. By part 1 we may assume that $\Omega$ is connected. For $v = -\infty$ the set is $\Omega$. In the other case let $p$ be a continuous plurisubharmonic exhaustion function of $\Omega$. Choose $\varepsilon_1 > \varepsilon_2 > \cdots \to 0$ such that $\{ p \le j \} \subset \Omega_{\varepsilon_j}$, and let $v_{\varepsilon_j}$ be the mollified functions of @eq:plsh-psh-mollified. The sets
-$$ \Omega_j = \{ z \in \Omega : p(z) < j , \ v_{\varepsilon_j}(z) < 0 \} $$
-increase to $\{ v < 0 \}$, since the values $v_{\varepsilon_j}(z)$ decrease to $v(z)$. On $\Omega_j$ the function
+*Part 5.* Replace $v$ by $v - c$, so that $c = 0$. By part 1 we may assume that $\Omega$ is connected. For $v = -\infty$ the set is $\Omega$. In the other case let $p$ be a continuous plurisubharmonic exhaustion function of $\Omega$. Choose $\varepsilon_1 > \varepsilon_2 > \cdots \to 0$ such that $\{ p \le j \} \subset \Omega_{\varepsilon_j}$, and let $v_{\varepsilon_j}$ be the mollified functions of @eq:plsh-psh-mollified. The sets $\Omega_j$ of all $z \in \Omega$ with $p(z) < j$ and $v_{\varepsilon_j}(z) < 0$ increase to $\{ v < 0 \}$, since the values $v_{\varepsilon_j}(z)$ decrease to $v(z)$. On $\Omega_j$ the function
 $$ p_j = \frac{1}{j - p} + \frac{1}{-v_{\varepsilon_j}} $$
 is plurisubharmonic by part 3 of @prop:plsh-calculus. Both terms are positive. So $p_j \le c$ with $c > 0$ gives $p \le j - \frac1c$ and $v_{\varepsilon_j} \le -\frac1c$, and $\{ p_j \le c \}$ is compact. Now use part 3.
 :::
@@ -144,7 +135,7 @@ Each domain of holomorphy in $\mathbb{C}^n$ is pseudoconvex.
 Let $\Omega \ne \mathbb{C}^n$ be a domain of holomorphy and $K \subset \Omega$ compact. By @thm:dhol-cartan-thullen the hull $\hat K_\Omega$ is compact. By @eq:plsh-two-hulls it contains $\hat K_\Omega^{\mathrm{psh}}$. So statement (3) of @thm:plsh-pseudoconvex is true.
 :::
 
-So $-\log d_\Omega$ is plurisubharmonic for each domain of holomorphy $\Omega \ne \mathbb{C}^n$. The converse question is the *Levi problem*: is each pseudoconvex domain a domain of holomorphy? On $\mathbb{R}^n$ the analog is easy, since the functions that test convexity are linear and we can write them down. Here we have a plurisubharmonic function, and we need holomorphic ones. Chapter 6 builds them with the equation $\bar\partial u = f$. For this it needs a better exhaustion function, and the next section gives it.
+So $-\log d_\Omega$ is plurisubharmonic for each domain of holomorphy $\Omega \ne \mathbb{C}^n$. The converse question is the *Levi problem*: is each pseudoconvex domain a domain of holomorphy? On $\mathbb{R}^n$ the analog is easy, since the functions that test convexity are linear and we can write them down. Here we have a plurisubharmonic function, and we need holomorphic ones. Chapter 6 builds them with the equation $\bar\partial u = f$.
 
 ::: check chk:plsh-pseudoconvex
 1. Why does @thm:plsh-pseudoconvex exclude $\mathbb{C}^n$ in statement (1)?

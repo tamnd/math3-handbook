@@ -36,9 +36,7 @@ $$ L_{\chi \circ v}(z; w) = \chi'(v(z)) \, L_v(z; w) + \chi''(v(z)) \, \Bigl\lve
 :::
 
 ::: proof
-*Part 2.* The functions $F_i$ are holomorphic, so $\bar\partial_k F_i = 0$ and $\bar\partial_k \overline{F_i} = \overline{\partial_k F_i}$. The chain rule gives
-$$ \bar\partial_k (v \circ F) = \sum_{l} \bigl( (\bar\partial_l v) \circ F \bigr) \, \overline{\partial_k F_l} . $$
-The factor $\overline{\partial_k F_l}$ has $\partial_j \overline{\partial_k F_l} = 0$. So
+*Part 2.* The functions $F_i$ are holomorphic, so $\bar\partial_k F_i = 0$ and $\bar\partial_k \overline{F_i} = \overline{\partial_k F_i}$. The chain rule gives $\bar\partial_k (v \circ F) = \sum_l \bigl( (\bar\partial_l v) \circ F \bigr) \, \overline{\partial_k F_l}$. The factor $\overline{\partial_k F_l}$ has $\partial_j \overline{\partial_k F_l} = 0$. So
 $$ \partial_j \bar\partial_k (v \circ F) = \sum_{i, l} (v_{i \bar l} \circ F) \, \partial_j F_i \, \overline{\partial_k F_l} . $$
 Multiply by $w_j \bar w_k$ and take the sum.
 
@@ -58,6 +56,14 @@ At $(0, 0)$ the matrix is diagonal with the entries $1$ and $-1$, so the form ta
 The program in `examples/N15/levi/` finds Levi forms of polynomials with exact derivatives. This is the function for the form:
 
 ```go file=examples/N15/levi/levi.go region=form
+// Form gives the Levi form of v at the point (z, w) for the vector (s, t).
+func Form(v Poly, z, w, s, t complex128) float64 {
+    a := v.D(Z).D(ZBar).Eval(z, w)
+    b := v.D(Z).D(WBar).Eval(z, w)
+    d := v.D(W).D(WBar).Eval(z, w)
+    mixed := 2 * real(b*s*cmplx.Conj(t))
+    return real(a)*abs2(s) + mixed + real(d)*abs2(t)
+}
 ```
 
 ## Rules
@@ -112,11 +118,9 @@ So $u$ is strictly plurisubharmonic, and it tends to $\infty$ at the boundary.
 ::: example ex:plsh-powers (Powers of the norm)
 Let $a \in \mathbb{R}$, $a \ne 0$. For $z \ne 0$ we have $\lvert z \rvert^a = \chi(u)$ with $u = \log \lvert z \rvert^2$ and $\chi(t) = e^{at/2}$.
 
-For $a > 0$ the function $\chi$ is convex and increasing with $\chi(-\infty) = 0$. By part 3 of the proposition $\lvert z \rvert^a$ is plurisubharmonic on $\mathbb{C}^n$.
+For $a > 0$ the function $\chi$ is convex and increasing with $\chi(-\infty) = 0$. So $\lvert z \rvert^a$ is plurisubharmonic on $\mathbb{C}^n$ by part 3.
 
-For $a < 0$ the function $\chi$ is convex and decreasing, and the case $n = 1$ differs from $n \ge 2$. In $\mathbb{C} \setminus \{0\}$ the function $u$ is harmonic. Only the second term of @eq:plsh-levi-chi remains, and it is positive. So $\frac{1}{\lvert z \rvert}$ is subharmonic on $\mathbb{C} \setminus \{0\}$. For $n \ge 2$ take a vector $w \ne 0$ with $\langle w, z \rangle = 0$. Then the second term is 0, and
-$$ L_{\lvert z \rvert^a}(z; w) = \frac a2 \, \lvert z \rvert^{a - 2} \, \lvert w \rvert^2 < 0 . $$
-So $\frac{1}{\lvert z \rvert}$ is not plurisubharmonic near any point of $\mathbb{C}^n \setminus \{0\}$ for $n \ge 2$.
+For $a < 0$ the function $\chi$ is convex and decreasing. If $n = 1$, then $u$ is harmonic on $\mathbb{C} \setminus \{0\}$. Only the second term of @eq:plsh-levi-chi remains, and it is positive. So $\frac{1}{\lvert z \rvert}$ is subharmonic there. For $n \ge 2$ take $w \ne 0$ with $\langle w, z \rangle = 0$. Then the second term is 0, and the form is $\frac a2 \lvert z \rvert^{a - 2} \lvert w \rvert^2 < 0$. So $\frac{1}{\lvert z \rvert}$ is not plurisubharmonic near any point of $\mathbb{C}^n \setminus \{0\}$ for $n \ge 2$.
 :::
 
 ## Gluing
@@ -133,7 +137,7 @@ is plurisubharmonic on $\Omega$.
 On $\Omega'$ and on the interior of $\Omega \setminus \Omega'$ there is nothing to show, since the property is local. Let $p \in \Omega \cap \partial\Omega'$. Then $v(p) = v_2(p)$, and by @eq:plsh-glue the upper limit of $v$ at $p$ is at most $v_2(p)$. So $v$ is upper semicontinuous. For all small $w$ the value $v(p) = v_2(p)$ is at most the mean of $v_2$ over the circle $p + e^{i\theta} w$. Since $v \ge v_2$ on $\Omega$, it is at most the mean of $v$.
 :::
 
-@fig:plsh-glue shows an example with $n = 1$. The function $v_1$ is larger than $v_2$ in the middle of $\Omega'$, and it is smaller near the boundary of $\Omega'$. So the change from one function to the other happens inside $\Omega'$.
+In @fig:plsh-glue the change from one function to the other happens inside $\Omega'$.
 
 ::: figure fig:plsh-glue {fig=n15-plsh-glue width=0.8}
 Values on the real axis for $v_2(z) = \lvert z \rvert^2 - 1$ on $\mathbb{C}$ and $v_1(z) = \frac15 \operatorname{Re} z - \frac35$ on the disc $\lvert z \rvert < \frac45$. The thick line is the glued function. At the ends of the interval $v_1$ lies below $v_2$.

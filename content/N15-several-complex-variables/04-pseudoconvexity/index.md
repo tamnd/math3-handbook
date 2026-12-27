@@ -12,7 +12,7 @@ So near the point the line lies on the outer side, as in @fig:plsh-two-sides. A 
 The unit sphere of $\mathbb{C}^2$ in the plane of $\operatorname{Re} z$ and $\operatorname{Re} w$, near the point $(1, 0)$, and the complex line $z = 1$. The shaded side is the domain. Left: the line touches the domain from outside. Right: the line lies in the domain, except for one point, and near it there are discs in the domain.
 :::
 
-This chapter turns the picture into a theory. The first step is a class of functions: the plurisubharmonic functions, whose value at the center of a disc is at most the mean over the boundary circle. They contain all $\log \lvert f \rvert$ with $f$ holomorphic. But they are much easier to build, because we may take maxima and glue. A domain is pseudoconvex if it has such a function that goes to $\infty$ at the boundary.
+The first step is a class of functions: the plurisubharmonic functions, whose value at the center of a disc is at most the mean over the boundary circle. They contain all $\log \lvert f \rvert$ with $f$ holomorphic. But they are much easier to build, because we may take maxima and glue. A domain is pseudoconvex if it has such a function that goes to $\infty$ at the boundary.
 
 Four conditions turn out to be the same: a condition on the distance to the boundary, one on functions, one on compact sets and one on moving discs. For a smooth boundary there is a fifth one, the condition of Levi. It is the sign of a matrix of second derivatives on a complex space of dimension $n - 1$, and it can be computed. Each domain of holomorphy is pseudoconvex. The converse is the Levi problem, and Chapter 6 solves it.
 

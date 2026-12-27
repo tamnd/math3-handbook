@@ -91,8 +91,7 @@ For $a > -2$ let $D_a = \{ (z, w) \in \mathbb{C}^2 : \lvert z \rvert^4 + \lvert 
 :::
 
 ::: exercise exr:plsh-removable {level=3}
-Let $\Omega \subseteq \mathbb{C}^n$ be open, let $g \in \mathcal{O}(\Omega)$ be not 0 everywhere on any component, and let $E = \{ g = 0 \}$. Let $v \in \operatorname{PSH}(\Omega \setminus E)$, and suppose that each point of $E$ has a neighborhood $N$ such that $v$ is bounded above on $N \setminus E$. Put $V = v$ on $\Omega \setminus E$ and
-$$ V(a) = \limsup_{\Omega \setminus E \ni z \to a} v(z) \qquad \text{for } a \in E . $$
+Let $\Omega \subseteq \mathbb{C}^n$ be open, let $g \in \mathcal{O}(\Omega)$ be not 0 everywhere on any component, and let $E = \{ g = 0 \}$. Let $v \in \operatorname{PSH}(\Omega \setminus E)$, and suppose that each point of $E$ has a neighborhood $N$ such that $v$ is bounded above on $N \setminus E$. Put $V = v$ on $\Omega \setminus E$, and for $a \in E$ let $V(a)$ be the upper limit of $v(z)$ for $z \to a$ with $z \in \Omega \setminus E$.
 
 1. Show that $V \in \operatorname{PSH}(\Omega)$. Use the functions $v + \frac1j \log \lvert g \rvert$ for points $a \notin E$, and a limit $a_k \to a$ for points $a \in E$.
 2. Show that $V$ is the only function in $\operatorname{PSH}(\Omega)$ that is equal to $v$ on $\Omega \setminus E$.

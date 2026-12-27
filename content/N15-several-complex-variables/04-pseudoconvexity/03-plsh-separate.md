@@ -43,7 +43,7 @@ $$ \lvert c_\nu(z_n) \rvert \le \Bigl( \frac2R \Bigr)^{\lvert \nu \rvert} \qquad
 Let $z' \in P'(p, \frac38 R)$. For $\lvert \nu \rvert \ge k_0$ the term of the series is at most $(\frac34)^{\lvert \nu \rvert}$, and the sum of these numbers over all $\nu$ is $4^{n-1}$ by @eq:hsev-geometric. The finitely many other terms are bounded too, by step 2. So $f$ is bounded on $P'(p, \frac38 R) \times D(0, \frac R2)$. Since $\lvert p \rvert_\infty < \frac R4$, this set contains all $z$ with $\lvert z \rvert_\infty < \frac R8$.
 :::
 
-The proof shows how weak the information from Baire's theorem is. We do not know $M$, and we do not know how small $s$ is. This does not matter: the bound $\log M - \log s$ is only needed as the common bound in Hartogs' lemma. The good constant $\frac34 R$ comes from the upper limits.
+Baire's theorem does not tell us how large $M$ and how small $s$ is. This does not matter: we need $\log M - \log s$ only as the common bound in Hartogs' lemma.
 
 From now on we may call a function holomorphic as soon as it is holomorphic in each variable. It is not enough to test $f$ on a smaller family of lines. The function $f(z, w) = 1$ for $zw = 0$ and $f(z, w) = 0$ for $zw \ne 0$ is holomorphic on the line $w = 0$ and on the line $z = 0$. But on the line $w = 1$ it is not continuous at $z = 0$.
 

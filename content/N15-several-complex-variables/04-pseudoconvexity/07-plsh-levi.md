@@ -64,9 +64,7 @@ Let $w$ be a complex tangent vector at $p$. For $z \in \Omega$ near $p$ let $w(z
 $$ \log d_\Omega(z + \tau w) = \log d_\Omega(z) + \operatorname{Re}(A \tau + B \tau^2) + c \lvert \tau \rvert^2 + o(\lvert \tau \rvert^2) . $$ {#eq:plsh-taylor}
 Let $z_0 \in \partial\Omega$ with $\lvert z_0 - z \rvert = d_\Omega(z)$, and put
 $$ \gamma(\tau) = z + \tau w + (z_0 - z) \, e^{A \tau + B \tau^2} . $$ {#eq:plsh-touching}
-This is holomorphic in $\tau$ with $\gamma(0) = z_0$. The point $z + \tau w$ has the distance $d_\Omega(z + \tau w)$ to the complement, and $\gamma(\tau)$ is at the distance $d_\Omega(z) \, \lvert e^{A \tau + B \tau^2} \rvert$ from it. By @eq:plsh-taylor the first number is the second one times $e^{c \lvert \tau \rvert^2 + o(\lvert \tau \rvert^2)}$. So with $c' = \frac12 c \, d_\Omega(z) > 0$ we have for all small $\tau \ne 0$
-$$ \gamma(\tau) \in \Omega , \qquad d_\Omega(\gamma(\tau)) \ge c' \lvert \tau \rvert^2 . $$
-The function $g(\tau) = s(\gamma(\tau))$ is of class $C^2$ near 0 with $g(0) = 0$ and $g(\tau) \le -c' \lvert \tau \rvert^2$. It has a maximum at 0, so $\partial_\tau g(0) = \sum_j s_j(z_0) \gamma_j'(0) = 0$. Hence $\gamma'(0)$ is a complex tangent vector at $z_0$. The means of $g$ over small circles give $\partial_\tau \bar\partial_\tau g(0) \le -c'$. By @eq:plsh-levi-map this number is $L_s(z_0; \gamma'(0))$, which is $\ge 0$ by the Levi condition. This is a contradiction.
+This is holomorphic in $\tau$ with $\gamma(0) = z_0$. The point $z + \tau w$ has the distance $d_\Omega(z + \tau w)$ to the complement, and $\gamma(\tau)$ is at the distance $d_\Omega(z) \, \lvert e^{A \tau + B \tau^2} \rvert$ from it. By @eq:plsh-taylor the first number is the second one times $e^{c \lvert \tau \rvert^2 + o(\lvert \tau \rvert^2)}$. So with $c' = \frac12 c \, d_\Omega(z) > 0$ we have $\gamma(\tau) \in \Omega$ and $d_\Omega(\gamma(\tau)) \ge c' \lvert \tau \rvert^2$ for all small $\tau \ne 0$. The function $g(\tau) = s(\gamma(\tau))$ is of class $C^2$ near 0 with $g(0) = 0$ and $g(\tau) \le -c' \lvert \tau \rvert^2$. It has a maximum at 0, so $\partial_\tau g(0) = \sum_j s_j(z_0) \gamma_j'(0) = 0$. Hence $\gamma'(0)$ is a complex tangent vector at $z_0$. The means of $g$ over small circles give $\partial_\tau \bar\partial_\tau g(0) \le -c'$. By @eq:plsh-levi-map this number is $L_s(z_0; \gamma'(0))$, which is $\ge 0$ by the Levi condition. This is a contradiction.
 :::
 
 ::: example ex:plsh-spheres (A sphere from its two sides)
@@ -101,9 +99,7 @@ Let $p \in \partial\Omega$ be a strongly pseudoconvex point. Then there are an o
 ::: proof
 Let $p = 0$, and take a defining function $\rho$ as in part 1 of the lemma. Taylor's formula at 0 is
 $$ \rho(z) = \operatorname{Re} \Bigl( 2 \sum_j \rho_j z_j + \sum_{j, k} \rho_{jk} z_j z_k \Bigr) + L_\rho(0; z) + o(\lvert z \rvert^2) , $$ {#eq:plsh-second-order}
-where $\rho_j = \partial_j \rho(0)$ and $\rho_{jk} = \partial_j \partial_k \rho(0)$. We may assume $\rho_1 \ne 0$. Let $\zeta_1$ be the holomorphic polynomial in the large brackets, and let $\zeta_j = z_j$ for $j \ge 2$. The complex derivative of this map $\Psi$ at 0 has the determinant $2 \rho_1 \ne 0$. By @thm:hsev-inverse $\Psi$ is biholomorphic near 0. Let $M$ be the derivative of $\Psi^{-1}$ at 0. Then $\tilde\rho = \rho \circ \Psi^{-1}$ satisfies
-$$ \tilde\rho(\zeta) = \operatorname{Re} \zeta_1 + L_\rho(0; M \zeta) + o(\lvert \zeta \rvert^2) . $$
-So the Hessian matrix of $\tilde\rho$ at 0 is the matrix of the real quadratic form $2 L_\rho(0; M \zeta)$, which is positive definite. By continuity it is positive definite on a small ball $B$ around 0. By @prop:ext-convex-hessian $\tilde\rho$ is convex on $B$. Let $U = \Psi^{-1}(B)$.
+where $\rho_j = \partial_j \rho(0)$ and $\rho_{jk} = \partial_j \partial_k \rho(0)$. We may assume $\rho_1 \ne 0$. Let $\zeta_1$ be the holomorphic polynomial in the large brackets, and let $\zeta_j = z_j$ for $j \ge 2$. The complex derivative of this map $\Psi$ at 0 has the determinant $2 \rho_1 \ne 0$. By @thm:hsev-inverse $\Psi$ is biholomorphic near 0. Let $M$ be the derivative of $\Psi^{-1}$ at 0. Then $\tilde\rho = \rho \circ \Psi^{-1}$ satisfies $\tilde\rho(\zeta) = \operatorname{Re} \zeta_1 + L_\rho(0; M \zeta) + o(\lvert \zeta \rvert^2)$. So the Hessian matrix of $\tilde\rho$ at 0 is the matrix of the real quadratic form $2 L_\rho(0; M \zeta)$, which is positive definite. By continuity it is positive definite on a small ball $B$ around 0. By @prop:ext-convex-hessian $\tilde\rho$ is convex on $B$. Let $U = \Psi^{-1}(B)$.
 :::
 
 ::: example ex:plsh-ellipsoid (An ellipsoid with weak points)
@@ -119,7 +115,7 @@ Left: the domain $\lvert z \rvert^2 + \lvert w \rvert^4 < 1$ in the plane of $\l
 :::
 
 ::: example ex:plsh-triangle (A domain without a smooth boundary)
-The Hartogs triangle $T$ of @eq:dhol-triangle is a domain of holomorphy, so it is pseudoconvex. But no real function $\rho$ of class $C^1$ near 0 satisfies $T \cap U = \{ \rho < 0 \}$ and $d\rho(0) \ne 0$. If it did, there would be $h$ with $d\rho(0) h < 0$. Then $\epsilon h \in T$ for small $\epsilon > 0$, and so $-\epsilon h \in T$, because $T = -T$. But $d\rho(0)(-h) > 0$ gives $-\epsilon h \notin T$. So @thm:plsh-levi says nothing about the point 0. The definition with exhaustion functions covers such domains too.
+The Hartogs triangle $T$ of @eq:dhol-triangle is a domain of holomorphy, so it is pseudoconvex. But no real function $\rho$ of class $C^1$ near 0 satisfies $T \cap U = \{ \rho < 0 \}$ and $d\rho(0) \ne 0$. If it did, there would be $h$ with $d\rho(0) h < 0$. Then $\epsilon h \in T$ for small $\epsilon > 0$, and so $-\epsilon h \in T$, because $T = -T$. But $d\rho(0)(-h) > 0$ gives $-\epsilon h \notin T$. So @thm:plsh-levi does not apply to $T$.
 :::
 
 ## Two results without proof

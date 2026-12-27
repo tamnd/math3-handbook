@@ -74,8 +74,6 @@ $$ v_\varepsilon(z) = \varepsilon^{-2} \int_U v(\omega) \, \kappa \Bigl( \frac{\
 Here $z$ stands only in the smooth factor. For $z$ near a point of $U_\varepsilon$ the integral extends over a fixed compact set, on which $v$ is integrable. So we may differentiate under the integral as often as we like (@thm:mct-parameter-derivative), and $v_\varepsilon$ is of class $C^\infty$. Let $\overline{D}(a, r) \subset U_\varepsilon$. By Fubini's theorem $M_{v_\varepsilon}(a, r)$ is the integral of $M_v(a + \varepsilon \zeta, r) \, \kappa(\zeta) \ge v(a + \varepsilon \zeta) \, \kappa(\zeta)$, so it is at least $v_\varepsilon(a)$.
 :::
 
-The six facts will be used so often that we do not always cite the part. Fact 6 replaces a function with the value $-\infty$ by smooth ones, and the approximation always comes from above.
-
 ## The logarithm of a holomorphic function
 
 ::: example ex:plsh-log (The function log |f|)
@@ -95,9 +93,7 @@ The function $v(z) = \log \lvert z - \frac12 \rvert$. Left: its values on the ci
 Let $v_1, v_2, \ldots$ be functions with $\limsup_k v_k(z) \le c$ for each $z$. In general nothing follows for the largest values on a set: the bad point can move with $k$. For subharmonic functions it cannot hide, because a large value at one point forces large means around it.
 
 ::: lemma lem:plsh-hartogs (Hartogs' lemma) {lean="none: not in Mathlib"}
-Let $U \subseteq \mathbb{C}$ be open and let $v_1, v_2, \ldots$ be subharmonic on $U$. Suppose that for each compact $K \subset U$ there is a number $M_K$ with $v_k \le M_K$ on $K$ for all $k$. Let $c \in \mathbb{R}$, and suppose that
-$$ \limsup_{k \to \infty} v_k(z) \le c \qquad \text{for each } z \in U . $$
-Then for each compact $K \subset U$ and each $\varepsilon > 0$ there is a $k_0$ with $v_k \le c + \varepsilon$ on $K$ for all $k \ge k_0$.
+Let $U \subseteq \mathbb{C}$ be open and let $v_1, v_2, \ldots$ be subharmonic on $U$. Suppose that for each compact $K \subset U$ there is a number $M_K$ with $v_k \le M_K$ on $K$ for all $k$. Let $c \in \mathbb{R}$, and suppose that $\limsup_{k \to \infty} v_k(z) \le c$ for each $z \in U$. Then for each compact $K \subset U$ and each $\varepsilon > 0$ there is a $k_0$ with $v_k \le c + \varepsilon$ on $K$ for all $k \ge k_0$.
 :::
 
 ::: proof

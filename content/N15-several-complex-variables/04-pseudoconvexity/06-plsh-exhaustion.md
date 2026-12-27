@@ -2,7 +2,7 @@
 title: Smooth exhaustion functions
 ---
 
-The function $\lvert z \rvert^2 - \log d_\Omega(z)$ is continuous, but it is not smooth. It has a corner where two boundary points are equally near. In Chapters 5 and 6 we need a function with derivatives of all orders and a positive definite Levi form. We also want to choose what happens near a given compact set. The next theorem gives both.
+The function $\lvert z \rvert^2 - \log d_\Omega(z)$ is continuous, but it is not smooth. It has a corner where two boundary points are equally near. In Chapters 5 and 6 we need a function with derivatives of all orders and a positive definite Levi form. We also want to prescribe it near a given compact set.
 
 ::: theorem thm:plsh-exhaustion (Smooth strictly plurisubharmonic exhaustion) {lean="none: not in Mathlib"}
 Let $\Omega \subseteq \mathbb{C}^n$ be a pseudoconvex domain, $K \subseteq \Omega$ compact and $U \subseteq \Omega$ open with $\hat K_\Omega^{\mathrm{psh}} \subseteq U$. Then there is a real function $p \in C^\infty(\Omega)$ with these properties.
@@ -18,12 +18,10 @@ The sets $K$ and $U$ may be empty, and $U$ may come up to the boundary of $\Omeg
 The domain $\Omega$ of all $z \in \mathbb{C}$ with $\lvert z \rvert < 2$ and $\lvert z - 1 \rvert > \frac12$, and level lines of $p(z) = \lvert z \rvert^2 - \log d_\Omega(z)$ for four values. The larger the value, the closer the line comes to both boundary circles.
 :::
 
-The proof has two steps. Step 1 finds a continuous function with properties 2 and 3: for each bad point there is a function in $\operatorname{PSH}(\Omega)$ that is large at this point, and finitely many of them are enough. Step 2 makes the function smooth on larger and larger sets, with a sum of convex functions.
+Step 1 of the proof finds a continuous function with properties 2 and 3. Step 2 makes it smooth on larger and larger sets, with a sum of convex functions.
 
 ::: proof
-**Step 1: a continuous function.** Let $p_0$ be a continuous plurisubharmonic exhaustion function of $\Omega$. We subtract a constant, so that $p_0 < 0$ on $K$. The sets
-$$ L = \{ p_0 \le 2 \} \qquad \text{and} \qquad L' = \{ z \in \Omega \setminus U : p_0(z) \le 0 \} $$
-are compact. We look for a continuous function $u_1$ that is plurisubharmonic on a neighborhood of $L$, with $u_1 < 0$ on $K$ and $u_1 > 0$ on $L'$.
+**Step 1: a continuous function.** Let $p_0$ be a continuous plurisubharmonic exhaustion function of $\Omega$. We subtract a constant, so that $p_0 < 0$ on $K$. The sets $L = \{ p_0 \le 2 \}$ and $L' = \{ z \in \Omega \setminus U : p_0(z) \le 0 \}$ are compact. We look for a continuous function $u_1$ that is plurisubharmonic on a neighborhood of $L$, with $u_1 < 0$ on $K$ and $u_1 > 0$ on $L'$.
 
 Let $x \in L'$. Then $x \notin \hat K_\Omega^{\mathrm{psh}}$. So there is $v \in \operatorname{PSH}(\Omega)$ with $v(x) > 0$ and $v < 0$ on $K$, after we subtract a constant. (For $K = \emptyset$ take $v = 1$.) Replace $v$ by $\max(v, -1)$, which is locally bounded. For small $\varepsilon$ the mollified function $v_\varepsilon$ of @eq:plsh-psh-mollified is continuous and plurisubharmonic on a neighborhood of $L$, and $v_\varepsilon(x) \ge v(x) > 0$. The compact sets $\{ z \in K : v_\varepsilon(z) \ge 0 \}$ decrease as $\varepsilon \to 0$, and no point lies in all of them. So one of them is empty. We fix such an $\varepsilon$. The function $v_\varepsilon$ is negative on $K$ and positive on a neighborhood of $x$.
 

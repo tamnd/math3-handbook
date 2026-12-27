@@ -27,14 +27,12 @@ If $\omega$ is convex, then $T_\omega$ is convex, and (2) follows from part 1 of
 *Each segment with ends in $\omega$ lies in $\omega$.* Let $S$ be the set of all $(x, y) \in \omega \times \omega$ whose segment lies in $\omega$. It contains the pairs $(x, x)$. It is open, because a segment is compact. Let $(x_k, y_k) \in S$ tend to $(x, y) \in \omega \times \omega$. By the first part $u \le \max(u(x_k), u(y_k))$ on the segment from $x_k$ to $y_k$, and these numbers are at most some $M$. So all points of these segments have distance at least $e^{-M}$ to $\mathbb{R}^n \setminus \omega$. This goes over to the limit, and so $(x, y) \in S$. Hence $S$ is open and closed in the connected set $\omega \times \omega$, and $S = \omega \times \omega$.
 :::
 
-The second step is necessary. A function on $\omega$ can be convex on each segment in $\omega$ although $\omega$ is not convex.
+The second step is necessary: a function can be convex on each segment in $\omega$ although $\omega$ is not convex.
 
 ::: example ex:plsh-annulus-tube (The tube over an annulus)
 Let $\omega = \{ x \in \mathbb{R}^2 : 1 < \lvert x \rvert < 2 \}$. The tube $T_\omega$ is not pseudoconvex. We can see this with the discs
 $$ \varphi_t(\zeta) = \Bigl( \frac32 - t^2 - t^2 \zeta^2 , \ \frac32 t \zeta \Bigr) , \qquad 0 \le t \le 1 . $$ {#eq:plsh-tube-discs}
-For $\zeta = e^{i\theta}$ and $c = t \cos\theta$ the real part is $x = (\frac32 - 2c^2, \frac32 c)$, with
-$$ \lvert x \rvert^2 = \frac94 - \frac{15}{4} c^2 + 4 c^4 , \qquad 0 \le c^2 \le 1 . $$
-This lies between $\frac{351}{256} \approx 1.371$ (at $c^2 = \frac{15}{32}$) and $\frac52$ (at $c^2 = 1$). So all boundary circles lie in $T_\omega$, on the tube over an arc of a parabola. The disc $\varphi_0$ is the point $(\frac32, 0) \in T_\omega$. But the center $\varphi_1(0) = (\frac12, 0)$ is not in $T_\omega$, as we see in @fig:plsh-tube.
+For $\zeta = e^{i\theta}$ and $c = t \cos\theta$ the real part is $x = (\frac32 - 2c^2, \frac32 c)$, with $\lvert x \rvert^2 = \frac94 - \frac{15}{4} c^2 + 4 c^4$ and $0 \le c^2 \le 1$. This lies between $\frac{351}{256} \approx 1.371$ (at $c^2 = \frac{15}{32}$) and $\frac52$ (at $c^2 = 1$). So all boundary circles lie in $T_\omega$, on the tube over an arc of a parabola. The disc $\varphi_0$ is the point $(\frac32, 0) \in T_\omega$. But the center $\varphi_1(0) = (\frac12, 0)$ is not in $T_\omega$, as we see in @fig:plsh-tube.
 :::
 
 ::: figure fig:plsh-tube {fig=n15-plsh-tube width=0.65}
@@ -62,7 +60,7 @@ $$ \varphi_t(\zeta) = (a + \zeta b , \ t \, e^{-f(\zeta)}) , \qquad 0 \le t \le 
 have their boundaries in $G_v$, because $e^{-g_k(\theta)} < e^{-v(a + e^{i\theta} b)}$, and $\varphi_0(\overline\Delta) \subset G_v$. By the continuity principle $\varphi_1(0) \in G_v$. This says $v(a) < f(0)$, and $f(0)$ is the mean of $g_k$. For $k \to \infty$ the means of $g_k$ tend to the mean of $v$ by monotone convergence. This is @eq:plsh-psh-mean.
 :::
 
-So each upper semicontinuous function has a set $G_v$ that is pseudoconvex exactly if the function is plurisubharmonic (for pseudoconvex $G$). For example, the ball $B_2$ is $G_v$ for $G = \Delta$ and $v(z) = -\frac12 \log(1 - \lvert z \rvert^2)$. With exchanged coordinates the Hartogs triangle has $G = \Delta \setminus \{0\}$ and $v(w) = -\log \lvert w \rvert$, which is harmonic.
+For example, the ball $B_2$ is $G_v$ for $G = \Delta$ and $v(z) = -\frac12 \log(1 - \lvert z \rvert^2)$. With exchanged coordinates the Hartogs triangle has $G = \Delta \setminus \{0\}$ and $v(w) = -\log \lvert w \rvert$, which is harmonic.
 
 ::: check chk:plsh-tubes
 1. For which intervals $\omega \subset \mathbb{R}$ is $T_\omega$ pseudoconvex? Compare with the result for open sets in $\mathbb{C}$.
