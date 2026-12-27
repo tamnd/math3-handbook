@@ -87,7 +87,7 @@ In @fig:mcat-few-types the element $x_1$ gives the name to the gap below it. In 
 
 ::: check chk:mcat-ehrenfeucht-mostowski
 
-1. Why is it not enough to add Skolem functions for the formulas of $\mathcal{L}$ only?
+1. Suppose that we add Skolem functions for the formulas of $\mathcal{L}$ only, and stop after this step. For which formulas is $\langle X \rangle$ still an elementary substructure, and where can it fail?
 2. How large is an Ehrenfeucht-Mostowski model over the ordinal $\omega_1$ if $\mathcal{L}$ is countable?
 3. Let $W = \omega_1$ and $X = \{0, 1, 2, \dots\}$, the finite ordinals. How many places against $X$ does an element of $W$ have?
 4. Where does the proof of @thm:mcat-few-types use that $W$ is a well-order?
