@@ -2,9 +2,9 @@
 title: Rational symbols
 ---
 
-If the symbol is rational, we find the factors from its zeros and poles, and the resolvent kernel is a sum of exponential functions. The first case is the kernel of Section 9.1.
+If the symbol is rational, we find the factors from its zeros and poles, and the resolvent kernel is a sum of exponential functions. The first case is the kernel of @sec:whop-opening.
 
-## The kernel λe^{-|x|}
+## The exponential kernel
 
 By @eq:whop-two-transforms the symbol of $k(x) = \lambda e^{-|x|}$ is
 $$ \sigma(\omega) = 1 - \frac{2\lambda}{\omega^2 + 1} = \frac{\omega^2 + 1 - 2\lambda}{\omega^2 + 1} . $$ {#eq:whop-exponential-symbol}
@@ -21,13 +21,15 @@ For $g = 1$ it is $u(x) = \frac{1}{b^2} - \big( \frac{1}{b^2} - \frac1b \big) e^
 The zeros of $\sigma$ are $\pm ib$, and the poles are $\pm i$. So the two fractions are the factors (@prop:whop-unique-factors), and $\kappa = 0$. From
 $$ \frac{1}{\sigma_+} = 1 + \frac{i(1 - b)}{\omega + ib} $$
 and @eq:whop-two-transforms we get $\gamma_+$, and $\gamma_- = \gamma_+$ since $k$ is even. Let $m = \min(x, y)$. Then $x + y - 2m = |x - y|$, and @cor:whop-resolvent gives
-$$ r(x, y) = (1 - b)e^{-b|x-y|} + (1 - b)^2 \int_0^m e^{-b(x + y - 2z)} \, dz = (1 - b)e^{-b|x-y|} + \frac{(1 - b)^2}{2b} \big( e^{-b|x-y|} - e^{-b(x+y)} \big) . $$
+$$ r(x, y) = (1 - b)e^{-b|x-y|} + (1 - b)^2 \int_0^m e^{-b(x + y - 2z)} \, dz , $$
+and the second term is
+$$ \frac{(1 - b)^2}{2b} \big( e^{-b|x-y|} - e^{-b(x+y)} \big) . $$
 Since $(1 - b) + \frac{(1-b)^2}{2b} = \frac{(1 - b)(1 + b)}{2b}$, this is @eq:whop-exponential-resolvent. For $g = 1$ we use @prop:whop-constant with $\sigma_-(0) = b$: $u(x) = \frac1b \big( 1 + \frac{1 - b}{b} (1 - e^{-bx}) \big)$.
 :::
 
 The first term of @eq:whop-exponential-resolvent is the resolvent kernel of the whole line. The second term is the correction for the edge. It depends on $x + y$, the distance from $x$ to the mirror image $-y$ of $y$. If $x$ and $y$ are far from the edge, it is small.
 
-::: example ex:whop-three-eighths (The equation of Section 9.1 again)
+::: example ex:whop-three-eighths (The equation of the opening again)
 For $\lambda = \frac38$ we have $b = \frac12$ and
 $$ r(x, y) = \tfrac34 \, e^{-|x-y|/2} - \tfrac14 \, e^{-(x+y)/2} . $$
 So $g = 1$ gives $u(x) = 1 + \frac34 \big( 4 - 2e^{-x/2} \big) - \frac14 \cdot 2 e^{-x/2} = 4 - 2e^{-x/2}$. For the particle, $r(x, y)$ is the density of the later visits: from a start at $x$ the mean number of later visits to a set $A \subseteq (0, \infty)$ is $\int_A r(x, y) \, dy$.
@@ -74,7 +76,7 @@ When $\lambda$ increases past $\frac12$, the operator changes from a bijection t
 
 ## The differential equation behind it
 
-In Section 9.1 we solved the equation with a differential equation. For a right side $g$ with two continuous derivatives the same steps give
+In @sec:whop-opening we solved the equation with a differential equation. Let $g$ be bounded with two continuous derivatives, and let $u$ be a bounded solution. The same steps give
 $$ -u'' + b^2 u = g - g'' , \qquad u'(0) - g'(0) = u(0) - g(0) . $$ {#eq:whop-boundary-problem}
 The differential equation is $(\omega^2 + b^2) \hat u = (\omega^2 + 1) \hat g$ with $\omega$ replaced by $i \frac{d}{dx}$. So the numerator of the symbol acts on $u$, and the denominator acts on $g$.
 

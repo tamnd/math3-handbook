@@ -96,7 +96,7 @@ is the only possible solution. It is a solution, since $u_T = D_T g - D_T K u_T$
 *Step 5: bounded $g$.* Let $p = \infty$ and $g \in L^\infty(0, \infty)$. We say that $w_T \to w$ *locally* if the norms $\lVert w_T \rVert_\infty$ are bounded and $w_T \to w$ uniformly on each $(0, a)$. Let $w_T \to w$ locally. Then two facts hold.
 
 - For $\tau \in \mathcal{W}$ also $W_\tau w_T \to W_\tau w$ locally. For $x < a$ and $b > a$ the part of the integral with $y < b$ tends to 0 uniformly in $x$, and the part with $y > b$ is at most $C \int_{-\infty}^{a - b} |f| \, dt$. This is small for large $b$.
-- $\lVert K(w_T - w) \rVert_\infty \to 0$. By the first fact it is enough to look at one operator $H_f$. There $\int_0^\infty |f(x + s)| \, |w_T(s) - w(s)| \, ds$ is at most $\lVert f \rVert_1 \sup_{s < b} |w_T(s) - w(s)|$ plus $C \int_b^\infty |f| \, dt$ for each $x$.
+- $\lVert K(w_T - w) \rVert_\infty \to 0$. The operator $K$ is a product of two operators of the form $H_f$, and both are bounded on $L^\infty$. So it is enough to show this for the operator that acts first. For $H_f$ the integral $\int_0^\infty |f(x + s)| \, |w_T(s) - w(s)| \, ds$ is at most $\lVert f \rVert_1 \sup_{s < b} |w_T(s) - w(s)|$ plus $C \int_b^\infty |f| \, dt$ for each $x$.
 
 Since $P_T w_T \to w$ locally too, the first fact gives $D_T g \to D g$ locally. Let $b_T = D_T g$ and $b_\infty = D g$. Then $u = C^{-1} b_\infty$ and
 $$ u_T - u = (C_T^{-1} - C^{-1}) b_\infty + C_T^{-1} (b_T - b_\infty) , \qquad C_T^{-1} (b_T - b_\infty) = (b_T - b_\infty) - C_T^{-1} D_T K (b_T - b_\infty) . $$

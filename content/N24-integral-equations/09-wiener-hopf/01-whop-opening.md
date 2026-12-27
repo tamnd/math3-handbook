@@ -40,7 +40,7 @@ because $u'(0) = \beta = u(0)$ and $u'' = -\beta^2 u$. So a bounded solution of 
 
 ## Three numbers to explain
 
-Three numbers describe the solution for $\lambda = \frac38$: the limit 4, the value 2 at the edge, and the rate $\frac12$ of the exponential function. We found them with a differential equation, and this works only for kernels like $e^{-|x|}$. This chapter finds such numbers for each integrable kernel $k(x - y)$. All three come from one function, the *symbol*
+Three numbers describe the solution for $\lambda = \frac38$: the limit 4, the value 2 at the edge, and the rate $\frac12$ of the exponential function. We found them with a differential equation, and this works only for kernels like $e^{-|x|}$. This chapter finds the limit and the edge value for other integrable kernels $k(x - y)$ too, and the rates if the kernel is a sum of exponential functions. All three numbers come from one function, the *symbol*
 $$ \sigma(\omega) = 1 - \int_{-\infty}^\infty k(x) \, e^{i\omega x} \, dx , \qquad \omega \in \mathbb{R} . $$
 For $k(x) = \frac38 e^{-|x|}$ it is $\sigma(\omega) = \frac{\omega^2 + 1/4}{\omega^2 + 1}$. The limit is $\frac{1}{\sigma(0)} = 4$, and this is a fact about the whole line. The zeros of $\sigma$ are $\pm \frac i2$, and they give the rate $\frac12$. The value at the edge is $\frac{1}{\sqrt{\sigma(0)}} = 2$. This last rule is not easy to guess. It holds for each real even kernel with $\int |k| \, dx < 1$, and @prop:whop-constant proves it.
 
