@@ -28,8 +28,8 @@ Written by `mhb figs --index --volume C7`; do not edit. Each picture is drawn fr
 | <img src="c7-mati-dual.svg" width="220" alt="c7-mati-dual"><br>c7-mati-dual | [c7-mati-dual.py `dual`](c7-mati-dual.py#L61) | fig:mati-dual | [C7-combinatorial-optimization/08-matroids/03-mati-dual.md:41](../../content/C7-combinatorial-optimization/08-matroids/03-mati-dual.md#L41) |
 | <img src="c7-mati-exchange.svg" width="220" alt="c7-mati-exchange"><br>c7-mati-exchange | [c7-mati-exchange.py `exchange`](c7-mati-exchange.py#L73) | fig:mati-exchange | [C7-combinatorial-optimization/08-matroids/06-mati-algorithm.md:16](../../content/C7-combinatorial-optimization/08-matroids/06-mati-algorithm.md#L16) |
 | <img src="c7-mati-opening.svg" width="220" alt="c7-mati-opening"><br>c7-mati-opening | [c7-mati-opening.py `opening`](c7-mati-opening.py#L58) | fig:mati-opening | [C7-combinatorial-optimization/08-matroids/index.md:7](../../content/C7-combinatorial-optimization/08-matroids/index.md#L7) |
-| <img src="c7-mati-packing.svg" width="220" alt="c7-mati-packing"><br>c7-mati-packing | [c7-mati-packing.py `packing`](c7-mati-packing.py#L31) | fig:mati-packing | [C7-combinatorial-optimization/08-matroids/07-mati-union.md:49](../../content/C7-combinatorial-optimization/08-matroids/07-mati-union.md#L49) |
-| <img src="c7-mati-polytope.svg" width="220" alt="c7-mati-polytope"><br>c7-mati-polytope | [c7-mati-polytope.py `polytope`](c7-mati-polytope.py#L43) | fig:mati-polytope | [C7-combinatorial-optimization/08-matroids/04-mati-polytope.md:37](../../content/C7-combinatorial-optimization/08-matroids/04-mati-polytope.md#L37) |
+| <img src="c7-mati-packing.svg" width="220" alt="c7-mati-packing"><br>c7-mati-packing | [c7-mati-packing.py `packing`](c7-mati-packing.py#L31) | fig:mati-packing | [C7-combinatorial-optimization/08-matroids/07-mati-union.md:51](../../content/C7-combinatorial-optimization/08-matroids/07-mati-union.md#L51) |
+| <img src="c7-mati-polytope.svg" width="220" alt="c7-mati-polytope"><br>c7-mati-polytope | [c7-mati-polytope.py `polytope`](c7-mati-polytope.py#L43) | fig:mati-polytope | [C7-combinatorial-optimization/08-matroids/04-mati-polytope.md:39](../../content/C7-combinatorial-optimization/08-matroids/04-mati-polytope.md#L39) |
 | <img src="c7-mati-rank.svg" width="220" alt="c7-mati-rank"><br>c7-mati-rank | [c7-mati-rank.py `kinds`](c7-mati-rank.py#L62) | fig:mati-rank | [C7-combinatorial-optimization/08-matroids/02-mati-rank.md:77](../../content/C7-combinatorial-optimization/08-matroids/02-mati-rank.md#L77) |
 | <img src="c7-mati-shortcut.svg" width="220" alt="c7-mati-shortcut"><br>c7-mati-shortcut | [c7-mati-shortcut.py `shortcut`](c7-mati-shortcut.py#L51) | fig:mati-shortcut | [C7-combinatorial-optimization/08-matroids/06-mati-algorithm.md:32](../../content/C7-combinatorial-optimization/08-matroids/06-mati-algorithm.md#L32) |
 | <img src="c7-mpol-birkhoff.svg" width="220" alt="c7-mpol-birkhoff"><br>c7-mpol-birkhoff | [c7-mpol-birkhoff.py `birkhoff`](c7-mpol-birkhoff.py#L32) | fig:mpol-birkhoff | [C7-combinatorial-optimization/06-matching-polytope/02-mpol-bipartite.md:11](../../content/C7-combinatorial-optimization/06-matching-polytope/02-mpol-bipartite.md#L11) |
@@ -59,6 +59,15 @@ Written by `mhb figs --index --volume C7`; do not edit. Each picture is drawn fr
 | <img src="c7-spst-opening.svg" width="220" alt="c7-spst-opening"><br>c7-spst-opening | [c7-spst-opening.py `opening`](c7-spst-opening.py#L61) | fig:spst-opening | [C7-combinatorial-optimization/03-paths-trees/index.md:7](../../content/C7-combinatorial-optimization/03-paths-trees/index.md#L7) |
 | <img src="c7-spst-potential.svg" width="220" alt="c7-spst-potential"><br>c7-spst-potential | [c7-spst-potential.py `potential`](c7-spst-potential.py#L31) | fig:spst-potential | [C7-combinatorial-optimization/03-paths-trees/02-spst-potentials.md:63](../../content/C7-combinatorial-optimization/03-paths-trees/02-spst-potentials.md#L63) |
 | <img src="c7-spst-tree-dual.svg" width="220" alt="c7-spst-tree-dual"><br>c7-spst-tree-dual | [c7-spst-tree-dual.py `tree_dual`](c7-spst-tree-dual.py#L56) | fig:spst-tree-dual | [C7-combinatorial-optimization/03-paths-trees/05-spst-tree-polytope.md:58](../../content/C7-combinatorial-optimization/03-paths-trees/05-spst-tree-polytope.md#L58) |
+| <img src="c7-subm-diminishing.svg" width="220" alt="c7-subm-diminishing"><br>c7-subm-diminishing | [c7-subm-diminishing.py `diminishing`](c7-subm-diminishing.py#L52) |  |  |
+| <img src="c7-subm-extension.svg" width="220" alt="c7-subm-extension"><br>c7-subm-extension | [c7-subm-extension.py `extension`](c7-subm-extension.py#L42) |  |  |
+| <img src="c7-subm-greedy-max.svg" width="220" alt="c7-subm-greedy-max"><br>c7-subm-greedy-max | [c7-subm-greedy-max.py `greedy_max`](c7-subm-greedy-max.py#L31) |  |  |
+| <img src="c7-subm-greedy.svg" width="220" alt="c7-subm-greedy"><br>c7-subm-greedy | [c7-subm-greedy.py `greedy`](c7-subm-greedy.py#L30) |  |  |
+| <img src="c7-subm-hexagon.svg" width="220" alt="c7-subm-hexagon"><br>c7-subm-hexagon | [c7-subm-hexagon.py `hexagon`](c7-subm-hexagon.py#L38) |  |  |
+| <img src="c7-subm-level-sets.svg" width="220" alt="c7-subm-level-sets"><br>c7-subm-level-sets | [c7-subm-level-sets.py `levels`](c7-subm-level-sets.py#L32) |  |  |
+| <img src="c7-subm-norm.svg" width="220" alt="c7-subm-norm"><br>c7-subm-norm | [c7-subm-norm.py `norm`](c7-subm-norm.py#L58) |  |  |
+| <img src="c7-subm-opening.svg" width="220" alt="c7-subm-opening"><br>c7-subm-opening | [c7-subm-opening.py `opening`](c7-subm-opening.py#L43) |  |  |
+| <img src="c7-subm-separation.svg" width="220" alt="c7-subm-separation"><br>c7-subm-separation | [c7-subm-separation.py `separation`](c7-subm-separation.py#L26) |  |  |
 | <img src="c7-tuni-cover.svg" width="220" alt="c7-tuni-cover"><br>c7-tuni-cover | [c7-tuni-cover.py `cover`](c7-tuni-cover.py#L48) | fig:tuni-cover | [C7-combinatorial-optimization/07-total-unimodularity/07-tuni-valid.md:29](../../content/C7-combinatorial-optimization/07-total-unimodularity/07-tuni-valid.md#L29) |
 | <img src="c7-tuni-hull.svg" width="220" alt="c7-tuni-hull"><br>c7-tuni-hull | [c7-tuni-hull.py `hull`](c7-tuni-hull.py#L37) | fig:tuni-hull | [C7-combinatorial-optimization/07-total-unimodularity/02-tuni-integer-program.md:7](../../content/C7-combinatorial-optimization/07-total-unimodularity/02-tuni-integer-program.md#L7) |
 | <img src="c7-tuni-lagrange.svg" width="220" alt="c7-tuni-lagrange"><br>c7-tuni-lagrange | [c7-tuni-lagrange.py `lagrange`](c7-tuni-lagrange.py#L50) | fig:tuni-lagrange | [C7-combinatorial-optimization/07-total-unimodularity/08-tuni-lagrangian.md:23](../../content/C7-combinatorial-optimization/07-total-unimodularity/08-tuni-lagrangian.md#L23) |
@@ -80,4 +89,12 @@ Written by `mhb figs --index --volume C7`; do not edit. Each picture is drawn fr
 
 ## Figures no text uses
 
-None.
+- c7-subm-diminishing
+- c7-subm-extension
+- c7-subm-greedy-max
+- c7-subm-greedy
+- c7-subm-hexagon
+- c7-subm-level-sets
+- c7-subm-norm
+- c7-subm-opening
+- c7-subm-separation
