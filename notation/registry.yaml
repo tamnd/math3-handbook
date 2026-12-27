@@ -10508,6 +10508,8 @@ symbols:
         meaning: the Sobolev space W^{k,2}(U) of an open set U
       - scope: N13
         meaning: the real Hardy space H^1(R^n), which consists of the sums of atoms
+      - scope: N15/10-stein-manifolds
+        meaning: 'the cohomology of a sheaf \mathcal{F} near a compact set K, as H^q(K, \mathcal{F}), the colimit of the groups H^q(U, \mathcal{F}) over the open sets U that contain K'
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -20702,9 +20704,6 @@ symbols:
   - latex: 'H^{p, q}(X)'
     meaning: 'the Dolbeault cohomology of a complex manifold X, the closed forms of type (p, q) modulo the exact ones for \bar\partial'
     concept: dolbeault-cohomology
-    volume: N15
-  - latex: 'H^q(K, \mathcal{F})'
-    meaning: 'the colimit of the groups H^q(U, \mathcal{F}) over the open sets U that contain K'
     volume: N15
   - latex: '\lvert s \rvert_\nu'
     meaning: 'the size of a section s near K_\nu, by its coefficients for fixed generators'
