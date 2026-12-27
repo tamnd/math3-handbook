@@ -113,7 +113,7 @@ with the branches off $[-1, 1]$ that behave at $\infty$ like $\frac1z$, 1, 1 and
 
 ## The airfoil equation again
 
-Section 7.5 studies the equation of a thin wing,
+@thm:siec-finite-hilbert solves the equation of a thin wing with Chebyshev polynomials,
 $$ \frac1\pi \operatorname{PV} \int_{-1}^1 \frac{\varphi(t)}{t - x} \, dt = f(x) \qquad (-1 < x < 1) . $$ {#eq:rhpr-airfoil}
 The left side is $iS\varphi$, so $S\varphi = -if$. We look for $\varphi$ among the functions $\Phi^+ - \Phi^-$, where $\Phi$ is in a class $B$ and $\Phi(\infty) = 0$. For such a function
 $$ \Phi = C\varphi , \qquad S\varphi = \Phi^+ + \Phi^- . $$ {#eq:rhpr-arc-density}
@@ -132,7 +132,7 @@ The number $\kappa$ of the class says what happens to $c$:
 | $1$ | $\sqrt{\frac{1 - x}{1 + x}}$ | 0 | exactly one, $c = 0$ |
 | $-1$ and $1$ | $\sqrt{1 - x^2}$ | $-1$ | $c = 0$, only if $\int_{-1}^1 \frac{f(t)}{\sqrt{1 - t^2}} \, dt = 0$ |
 
-For a wing, $\varphi$ is the density of the circulation. The end where the air leaves the wing is sharp, and the speed must stay bounded there. This picks one of the two lines with $\kappa = 0$.
+For a wing, $\varphi$ is the density of the circulation. The end where the air leaves the wing is sharp, and the speed must stay bounded there. This picks one of the two lines with $\kappa = 0$. The four lines agree with parts 2 to 4 of @thm:siec-finite-hilbert. There the solutions are sought in an $L^2$ space with a weight, and here the class of the canonical solution says what is allowed at the ends.
 
 ::: algorithm alg:rhpr-airfoil (The airfoil equation in four classes)
 Input: `f`, the class as two truth values `left` (bounded at $-1$) and `right` (bounded at 1), the point `x`, and the number `n` of nodes. Output: $\varphi(x)$ with $c = 0$. The program writes $f(t) = f(x) + (f(t) - f(x))$. The integral with the constant $f(x)$ is known in closed form. The rest has a smooth function times $\frac{1}{\sqrt{1 - t^2}}$, and the Gauss rule with the nodes $\cos \frac{\pi (j + 1/2)}{n}$ computes it.

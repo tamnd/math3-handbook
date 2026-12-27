@@ -2,7 +2,7 @@
 title: The dominant singular equation
 ---
 
-Chapter 7 studies the equation $a\varphi + bS\varphi + K\varphi = f$ on $\Gamma$, where $S$ is the singular Cauchy operator and $K$ has a weaker singularity. The part without $K$ is the *dominant equation*
+Chapter 7 studies the equation $a\varphi + bS\varphi + K\varphi = f$ on $\Gamma$ (@eq:siec-equation), where $S$ is the singular Cauchy operator and $K$ has a weaker singularity. The part without $K$ is the *dominant equation*
 $$ a(t) \, \varphi(t) + b(t) \, (S\varphi)(t) = f(t) \qquad (t \in \Gamma) . $$ {#eq:rhpr-dominant}
 If $a$ and $b$ are constant, $S^2 = I$ solves it. For variable coefficients $S$ does not commute with them. But the equation is a Riemann-Hilbert problem, and this gives all solutions.
 
@@ -58,7 +58,7 @@ Here $a + b = 2$ and $a - b = 2t$, so $G(t) = t$ and $\kappa = 1$. The canonical
 $$ \Phi^+ = \tfrac12 P_+ f + c , \qquad \Phi^- = \tfrac1t \big( {-\tfrac12} P_- f + c \big) , \qquad \varphi = \tfrac12 \Big( P_+ f + \frac{P_- f}{t} \Big) + c \Big( 1 - \frac1t \Big) . $$ {#eq:rhpr-example-solution}
 There is a solution for each $f$, with one free constant. The function $1 - \frac1t$ solves the homogeneous equation: $S \big( 1 - \frac1t \big) = 1 + \frac1t$, and $(1 + t)(1 - \frac1t) + (1 - t)(1 + \frac1t) = 0$.
 
-For $f(t) = t + \frac1t$ the solutions are $\varphi(t) = \frac12 \big( t + \frac{1}{t^2} \big) + c \big( 1 - \frac1t \big)$. Chapter 7 finds the same solutions from the Fourier coefficients.
+For $f(t) = t + \frac1t$ the solutions are $\varphi(t) = \frac12 \big( t + \frac{1}{t^2} \big) + c \big( 1 - \frac1t \big)$. @ex:siec-solvability finds the same solutions from the Fourier coefficients.
 :::
 
 The closed form @eq:rhpr-closed is also a numerical method. On the circle the function $S$ of $\frac fZ$ comes from the Fourier coefficients of $\frac fZ$, because $S$ keeps the ones with $n \ge 0$ and changes the sign of the others.
@@ -99,7 +99,7 @@ The sign depends on the place of $G$. On the left the operator is $aI + bS = (a 
 $$ aI + bS = (a + b) \, (P_+ + G P_-) . $$ {#eq:rhpr-factor-operator}
 So $G$ belongs to $P_-$, and the index is $+\operatorname{wind} G$. If the coefficient stands at $P_+$, as in $cP_+ + P_- = c \, (P_+ + \frac1c P_-)$, the index is $-\operatorname{wind} c$. Chapter 11 has the coefficient $c$ at this place, and its index has the minus sign.
 
-The theorem counts Hölder continuous solutions. Section 7.4 looks for solutions in $L^2(\Gamma)$ and adds the operator $K$. For Hölder continuous data both spaces give the same solutions, since each solution in $L^2(\Gamma)$ is then Hölder continuous. The operator $K$ can change the dimension of the kernel and the number of conditions, but not their difference.
+The theorem counts Hölder continuous solutions. @thm:siec-solvability looks for solutions in $L^2(\Gamma)$ and adds the operator $K$. For $K = 0$ and Hölder continuous data both spaces give the same solutions, since each solution in $L^2(\Gamma)$ is then Hölder continuous (@prop:siec-regularity). The operator $K$ can change the dimension of the kernel and the number of conditions, but not their difference (@thm:siec-fredholm).
 
 ::: check chk:rhpr-dominant
 1. Find $\kappa$ for $a(t) = t^2 + 1$ and $b(t) = t^2 - 1$ on the unit circle. How many conditions must $f$ satisfy?
