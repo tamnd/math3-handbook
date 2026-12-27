@@ -22,7 +22,7 @@ $\mathsf{PRA}$ proves for all codes $a, b$ and all numbers $n, y, z$:
 1. if $H_a(n) = y$ and $H_a(n) = z$, then $y = z$;
 2. $H_0(n) = n$, and $H_{a + 1}(n) = y \leftrightarrow H_a(n + 1) = y$, and $H_a(n) = y \leftrightarrow H_{a[n]}(n) = y$ if $a$ is a limit;
 3. if $b + a$ is normal, then $H_{b + a}(n) = y \leftrightarrow \exists z \, \bigl( H_a(n) = z \wedge H_b(z) = y \bigr)$;
-4. $F_0(n) = n + 1$, and $F_a(n) = y \leftrightarrow F_{a[n]}(n) = y$ if $a$ is a limit; and $F_{a + 1}(n) = y$ holds if and only if there are sequences $z_0, \dots, z_{n + 1}$ and $i_0, \dots, i_n$ with $z_0 = n$ and $z_{n + 1} = y$ such that for each $j \le n$ the walk from $(\hat{\omega}^a, z_j)$ comes to the code 0 after exactly $i_j$ steps, with the number $z_{j + 1}$.
+4. $F_0(n) = n + 1$, and $F_a(n) = y \leftrightarrow F_{a[n]}(n) = y$ if $a$ is a limit. And $F_{a + 1}(n) = y$ holds if and only if there are sequences $z_0, \dots, z_{n + 1}$ and $i_0, \dots, i_n$ with the following two properties. We have $z_0 = n$ and $z_{n + 1} = y$. For each $j \le n$ the walk from $(\hat{\omega}^a, z_j)$ comes to the code 0 after exactly $i_j$ steps, with the number $z_{j + 1}$.
 :::
 
 ::: proof
