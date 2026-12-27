@@ -6,7 +6,7 @@ This section connects the chapter with the harmonic analysis of N13. Nothing lat
 
 ## Densities in $L^p$ {#sec:plem-link-lp link=N13}
 
-By @prop:plem-line the operator $S$ on the line is $i$ times the Hilbert transform. So M. Riesz's theorem @thm:hht-riesz is a theorem on $S$: for $1 < p < \infty$ the operator $S$ has a bounded extension to $L^p(\mathbb{R})$, and there $S^2 = i^2 H^2 = I$.
+By @prop:plem-line the operator $S$ on the line is $i$ times the Hilbert transform. So @thm:hht-riesz, which is due to M. Riesz, is a statement on $S$: for $1 < p < \infty$ the operator $S$ has a bounded extension to $L^p(\mathbb{R})$, and there $S^2 = i^2 H^2 = I$.
 
 On the circle N13 has the [[periodic-conjugate-function|periodic conjugate function]] $\tilde f$ with the factors $-i \operatorname{sgn} k$ (@def:hht-conjugate). By @eq:plem-circle
 $$ S\varphi = i \tilde \varphi + \hat \varphi(0) . $$ {#eq:plem-conjugate}

@@ -20,7 +20,7 @@ The letter $\gamma$ without an argument is the exponent, and $\gamma(s)$ is the 
 $$ \frac12 (1 - i \cot \pi\gamma) = \frac{1}{1 - e^{-2\pi i\gamma}} = \frac{e^{\pi i\gamma}}{2i \sin \pi\gamma} . $$ {#eq:plem-end-factor}
 
 ::: proof
-The function $\gamma$ has an extension of class $C^2$ to a slightly larger interval. It is still one to one there with $\gamma' \ne 0$, if the interval is small enough, because the function $q$ in the proof of @lem:plem-chord-arc is not 0 on a compact set, so also not near it. So parts 1 and 2 of @lem:plem-chord-arc and @lem:plem-comparison hold for the arc, with the same proofs.
+The function $\gamma$ has an extension of class $C^2$ to a slightly larger interval. The function $q$ in the proof of @lem:plem-chord-arc is not 0 on a compact set, so also not near it. So $\gamma$ is still one to one with $\gamma' \ne 0$ if the larger interval is small enough. Hence parts 1 and 2 of @lem:plem-chord-arc and @lem:plem-comparison hold for the arc, with the same proofs.
 
 *Part 1.* Let $z = z_\rho(s)$ with $s$ in a compact part of $(0, \ell)$. By @lem:plem-comparison
 $$ \frac{1}{2\pi i} \int_\Gamma \frac{d\tau}{\tau - z} = \frac{1}{2\pi i} \int_{-s}^{\ell - s} \frac{du}{u - i\rho} + \frac{1}{2\pi i} \int_{-s}^{\ell - s} b_\rho(u) \, du . $$

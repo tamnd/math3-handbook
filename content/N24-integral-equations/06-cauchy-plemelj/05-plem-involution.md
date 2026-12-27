@@ -44,13 +44,13 @@ This proves the uniqueness in part 4, since the difference of two pairs is a pai
 $$ S^2 \varphi = S\Phi^+ + S\Phi^- = \Phi^+ - \Phi^- = \varphi . $$
 :::
 
-::: figure fig:plem-split {fig=n24-plem-split width=0.95}
-A real density $\varphi$ on the unit circle and its two parts $\Phi^+$ and $-\Phi^-$, over the angle $s$. Left: the real parts. Their sum is $\varphi$. Right: the imaginary parts. Their sum is 0. The function $\Phi^+$ continues to the inside, and $\Phi^-$ continues to the outside.
-:::
-
 The operators
 $$ P_+ = \tfrac12 (I + S) , \qquad P_- = \tfrac12 (I - S) $$ {#eq:plem-projections}
 satisfy $P_+ + P_- = I$, and $S^2 = I$ gives $P_+^2 = P_+$, $P_-^2 = P_-$ and $P_+ P_- = 0$. They are projections. In this notation $\Phi^+ = P_+ \varphi$ and $\Phi^- = -P_- \varphi$ (@fig:plem-split). Note the sign in the second formula.
+
+::: figure fig:plem-split {fig=n24-plem-split width=0.95}
+A real density $\varphi$ on the unit circle and its two parts $\Phi^+$ and $-\Phi^-$, over the angle $s$. Left: the real parts. Their sum is $\varphi$. Right: the imaginary parts. Their sum is 0. The function $\Phi^+$ continues to the inside, and $\Phi^-$ continues to the outside.
+:::
 
 ::: example ex:plem-one-over (Densities with two poles)
 Let $a \in D$, let $b$ be in the outside, and $\varphi(\tau) = \frac{1}{(\tau - a)(\tau - b)}$. Partial fractions give
@@ -93,7 +93,7 @@ $$ \operatorname{PV} \int_\Gamma \frac{d\tau}{\tau - t} \operatorname{PV} \int_\
 All principal values exist. The outer integral on the right converges absolutely.
 :::
 
-This is the **Poincaré-Bertrand formula**. The plan of the proof has four steps.
+This is the **Poincaré-Bertrand formula**. @fig:plem-triangle shows which gaps the two orders of integration have. The plan of the proof has four steps.
 
 1. Split $\varphi(\tau, \tau_1) = \varphi(\tau_1, \tau_1) + \chi(\tau, \tau_1)$, so that $\chi$ is 0 on the diagonal.
 2. For the first part $S^2 = I$ gives $-\pi^2 \varphi(t, t)$ on the left, and by @eq:plem-fractions the right integral is 0.

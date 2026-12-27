@@ -2704,6 +2704,8 @@ symbols:
         meaning: 'the bound of the nonce in the rejection step of ML-DSA'
       - scope: P7/06-delta-method
         meaning: 'the map whose zeros are the hypothesis, or the skewness of a law'
+      - scope: N24/06-cauchy-plemelj
+        meaning: 'the parametrization of the closed curve \Gamma, with the period 2\pi'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -4640,6 +4642,8 @@ symbols:
         meaning: 'the winding number of a closed path in SL(2, R), as w(\gamma)'
       - scope: P8/12-generic-chaining
         meaning: 'the Gaussian width of a set T, as w(T)'
+      - scope: N24/06-cauchy-plemelj
+        meaning: 'the difference between the kernel of a closed curve \Gamma and \frac12 \cot \frac{\sigma - s}{2}, as w(s, \sigma)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -11385,6 +11389,9 @@ symbols:
         meaning: 'the standard normal distribution function'
       - scope: C7/04-flows-cuts
         meaning: 'the sum of the heights of the active vertices'
+      - scope: N24/06-cauchy-plemelj
+        meaning: 'the Cauchy integral of a density \varphi, a function off \Gamma'
+        concept: cauchy-type-integral
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -13507,6 +13514,8 @@ symbols:
         meaning: 'the group with the generators and the relations of the symmetric group'
       - scope: G16/03-hamiltonian-flows
         meaning: 'the group of the fluxes of the closed paths of symplectomorphisms, a subgroup of H^1(M)'
+      - scope: N24/06-cauchy-plemelj
+        meaning: 'a closed curve of class C^2 with positive direction'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -13695,10 +13704,17 @@ symbols:
     local:
       - scope: C6/06-time-frequency
         meaning: the pseudoinverse of the analysis map of the short-time transform of records
+      - scope: N24/06-cauchy-plemelj
+        meaning: 'the limits of the Cauchy integral \Phi on \Gamma from the left'
+        concept: sokhotski-plemelj-formulas
   - latex: '\Phi^-'
     meaning: the set of the negative roots of a root system Phi for a base
     concept: positive-root
     volume: A9
+    local:
+      - scope: N24/06-cauchy-plemelj
+        meaning: 'the limits of the Cauchy integral \Phi on \Gamma from the right'
+        concept: sokhotski-plemelj-formulas
   - latex: 'G_2'
     meaning: the root system of rank 2 with twelve roots
     concept: root-system
@@ -18643,4 +18659,13 @@ symbols:
   - latex: 'g_l(.)'
     meaning: 'the Fourier coefficient of Rf(\varphi, p) in the angle \varphi, as g_l(p), where f_l(r) is the one of f'
     concept: cormack-formula
+    volume: N24
+  # N24 Integral Equations, Chapter 6
+  - latex: 'S\varphi'
+    meaning: 'the singular Cauchy operator on a closed curve \Gamma, 1/(\pi i) times the principal value of the integral of \varphi(\tau)/(\tau - t)'
+    concept: singular-cauchy-operator
+    volume: N24
+  - latex: 'C\varphi'
+    meaning: 'the Cauchy integral of a density \varphi on a closed curve \Gamma, a function off \Gamma'
+    concept: cauchy-type-integral
     volume: N24

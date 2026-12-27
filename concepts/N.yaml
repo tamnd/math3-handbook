@@ -15227,6 +15227,67 @@
   home: N24/04-abel-radon/09-abeq-stability
   prerequisites: [radial-line-transform]
   mathlib: none
+# N24 Integral Equations, Chapter 6
+- id: cauchy-type-integral
+  term:
+    en: Cauchy integral of a density
+    vi: tích phân Cauchy của một mật độ
+  forms:
+    en: [Cauchy integral of the density, Cauchy integrals of densities]
+    vi: []
+  home: N24/06-cauchy-plemelj/04-plem-jump
+  prerequisites: [index-of-curve]
+  mathlib: none
+- id: singular-cauchy-operator
+  term:
+    en: singular Cauchy operator
+    vi: toán tử Cauchy kỳ dị
+  forms:
+    en: [singular Cauchy operators]
+    vi: []
+  home: N24/06-cauchy-plemelj/03-plem-principal-value
+  prerequisites: [cauchy-principal-value, holder-continuous]
+  mathlib: none
+- id: sokhotski-plemelj-formulas
+  term:
+    en: Sokhotski-Plemelj formulas
+    vi: các công thức Sokhotski-Plemelj
+  forms:
+    en: [Plemelj formulas, formulas of Sokhotski and Plemelj]
+    vi: [công thức Sokhotski-Plemelj]
+  home: N24/06-cauchy-plemelj/04-plem-jump
+  prerequisites: [cauchy-type-integral, singular-cauchy-operator]
+  mathlib: none
+- id: privalov-theorem
+  term:
+    en: "Privalov's theorem"
+    vi: định lý Privalov
+  forms:
+    en: [theorem of Privalov]
+    vi: []
+  home: N24/06-cauchy-plemelj/04-plem-jump
+  prerequisites: [singular-cauchy-operator, sokhotski-plemelj-formulas]
+  mathlib: none
+- id: poincare-bertrand-formula
+  term:
+    en: Poincaré-Bertrand formula
+    vi: công thức Poincaré-Bertrand
+  forms:
+    en: [formula of Poincaré and Bertrand]
+    vi: []
+  home: N24/06-cauchy-plemelj/05-plem-involution
+  prerequisites: [singular-cauchy-operator, weakly-singular-kernel]
+  mathlib: none
+- id: hilbert-kernel-circle
+  term:
+    en: Hilbert kernel
+    vi: nhân Hilbert
+  forms:
+    en: [Hilbert kernels]
+    vi: []
+  home: N24/06-cauchy-plemelj/06-plem-circle
+  prerequisites: [singular-cauchy-operator]
+  mathlib: none
 - id: laplace-method
   term:
     en: "Laplace's method"

@@ -8,7 +8,7 @@ exists. It is a holomorphic function of $z$ off the segment, by @prop:cif-integr
 
 We can compute the integral. Let $z = x + iy$ with $y \ne 0$. For real $\tau$ the number $\tau - z$ stays in one half-plane, so the principal logarithm of $\tau - z$ is a primitive. Hence
 $$ \Phi(z) = \frac{1}{2\pi i} \big( \operatorname{Log}(1 - z) - \operatorname{Log}(-1 - z) \big) = \frac{1}{2\pi i} \log \frac{z - 1}{z + 1} . $$ {#eq:plem-log}
-The logarithm on the right is the one that tends to 0 as $z \to \infty$. Its imaginary part is the angle at which the segment is seen from $z$, with a sign. It is positive for $z$ above the segment and negative for $z$ below.
+The logarithm on the right is the one that tends to 0 as $z \to \infty$. Its imaginary part is the angle at which the segment is seen from $z$, with a sign. It is positive for $z$ above the segment and negative for $z$ below (@fig:plem-cut).
 
 ::: example ex:plem-log (Above and below the segment)
 Let $x = 0.5$ and $z = x \pm i\varepsilon$. The formula @eq:plem-log gives the numbers of this table, and a program that computes the integral @eq:plem-segment gives the same.
@@ -28,7 +28,7 @@ For $x = 0.5$ this is $\pm 0.5 + 0.17485 i$.
 Left: the argument of $\frac{z - 1}{z + 1}$ for $z = 0.5 + iy$ and $-2 \le y \le 2$. It jumps by $2\pi$ where this line crosses the segment. Right: the angle at which the segment is seen from $z$.
 :::
 
-The difference of the two limits is 1 (@fig:plem-cut). This is the value of the density: in @eq:plem-segment the function 1 stands before $\frac{1}{\tau - z}$. We shall see that a density $\varphi$ gives the jump $\varphi(x)$.
+The difference of the two limits is 1. This is the value of the density: in @eq:plem-segment the function 1 stands before $\frac{1}{\tau - z}$. We shall see that a density $\varphi$ gives the jump $\varphi(x)$.
 
 What is the mean of the two limits? It is $\frac{1}{2\pi i} \log \frac{1 - x}{1 + x}$. One would like to say that this is the value of @eq:plem-segment for $z = x$. But $\int_{-1}^1 \frac{d\tau}{\tau - x}$ does not converge: near $x$ the integrand is like $\frac1u$ on both sides. If we leave out the interval from $x - \varepsilon$ to $x + \varepsilon$, however, the two large parts cancel, and
 $$ \int_{-1}^{x - \varepsilon} \frac{d\tau}{\tau - x} + \int_{x + \varepsilon}^1 \frac{d\tau}{\tau - x} = \log \frac{\varepsilon}{1 + x} + \log \frac{1 - x}{\varepsilon} = \log \frac{1 - x}{1 + x} $$ {#eq:plem-log-principal}

@@ -31,7 +31,7 @@ Let $-1 < x < 1$.
 :::
 
 ::: exercise exr:plem-small-circle {level=2}
-In this exercise you prove $S1 = 1$ in another way. Let $t = \gamma(s)$ be a point of the closed curve $\Gamma$ of class $C^2$, and let $\varepsilon$ be small. Let $\Gamma_\varepsilon$ be the part of $\Gamma$ with $|\tau - t| > \varepsilon$, and let $c_\varepsilon$ be the arc of the circle $|\tau - t| = \varepsilon$ that leads from the end of $\Gamma_\varepsilon$ to its beginning and runs on the right side of $\Gamma$.
+In this exercise you prove $S1 = 1$ in another way. Let $t = \gamma(s)$ be a point of the closed curve $\Gamma$ of class $C^2$, and let $\varepsilon$ be small. Let $\Gamma_\varepsilon$ be the part of $\Gamma$ with $|\tau - t| > \varepsilon$, and let $c_\varepsilon$ be an arc of the circle $|\tau - t| = \varepsilon$. It leads from the end of $\Gamma_\varepsilon$ to its beginning and runs on the right side of $\Gamma$.
 
 1. Show that the closed curve that consists of $\Gamma_\varepsilon$ and $c_\varepsilon$ has the index 1 about $t$. *Hint: Compare it with the index of $\Gamma$ about a point $z_\rho(s)$ with a small $\rho > 0$.*
 2. Compute the limit of $\int_{c_\varepsilon} \frac{d\tau}{\tau - t}$ for $\varepsilon \to 0$, and conclude that $S1 = 1$.

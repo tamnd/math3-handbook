@@ -29,7 +29,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From N5 you need Cauchy's formula for cycles (@thm:cif-general-formula), Morera's theorem (@thm:cif-morera), Liouville's theorem (@thm:cif-liouville), integrals with a holomorphic parameter (@prop:cif-integral-holomorphic), removable singularities (@thm:laur-riemann-removable), the index of a curve (@def:cint-index, @thm:cint-index-integer) and principal values on an interval (@def:res-principal-value). From N2 you need the Jordan curve theorem (@thm:jordan-curve).
+From N5 you need Cauchy's formula for cycles (@thm:cif-general-formula), Morera's theorem (@thm:cif-morera), Liouville's theorem (@thm:cif-liouville), integrals with a holomorphic parameter (@prop:cif-integral-holomorphic) and removable singularities (@thm:laur-riemann-removable). You also need the index of a curve (@def:cint-index, @thm:cint-index-integer) and principal values on an interval (@def:res-principal-value). From N2 you need the Jordan curve theorem (@thm:jordan-curve).
 
 From N6 you need Fubini's theorem (@thm:fub-fubini) and dominated convergence (@thm:mct-dominated). From N7 you need Schur's test (@prop:bop-schur). From N8 you need Fourier series in $L^2$ (@thm:ltwo-riesz-fischer) and the Hilbert transform (@def:plch-hilbert, @thm:plch-hilbert-unitary, @prop:plch-principal-value).
 
