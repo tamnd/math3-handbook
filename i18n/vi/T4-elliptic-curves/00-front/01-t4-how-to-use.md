@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/T4-elliptic-curves/00-front/01-t4-how-to-use.md
-source_hash: "137d95f0"
+source_hash: "dd75d1d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ của các sách sau đại học. Định lý Mazur về phần xoắn của các đường cong trên $\mathbb{Q}$, định lý modula và định lý Tunnell nằm trong số đó. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ.
 
-Cuốn sách này không có khung nào chứa mã Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Nhiều định nghĩa của cuốn sách này được viết bằng Lean trong thư viện của bộ sách, và mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có các phương trình Weierstrass, các bất biến của chúng và nhóm các điểm. Nó chưa có cận Hasse, định lý Nagell-Lutz hay định lý Mordell trên $\mathbb{Q}$, nên các định lý này chưa có chứng minh trong Lean.
+Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có các phương trình Weierstrass, các bất biến của chúng và nhóm các điểm. Nó chưa có cận Hasse, định lý Nagell-Lutz hay định lý Mordell trên $\mathbb{Q}$.
 
 ## Cách đọc
 

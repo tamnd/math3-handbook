@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp phạt bậc hai"
 source: content/C4-optimization/09-interior-point/01-ipm-penalty.md
-source_hash: "828d014e"
+source_hash: "d35b74f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,7 @@ Các đường mức $P_\rho = \min P_\rho + d$ với $d = 0.02$, $0.08$ và $0.
 
 ::: theorem thm:ipm-penalty-convergence (Sự hội tụ của phương pháp phạt) {lean="none: Mathlib không có kết quả hội tụ cho các phương pháp phạt, và chứng minh cả ba phần đều dài"}
 Cho $f$ và $h$ liên tục, và cho $x^*$ là một điểm cực tiểu toàn cục của $f$ trên tập $\{ h = 0 \}$. Cho $0 < \rho_0 < \rho_1 < \dots$ với $\rho_k \to \infty$, và cho $x_k$ là một điểm cực tiểu toàn cục của $P_{\rho_k}$.
+
 1. Các giá trị $P_{\rho_k}(x_k)$ và $f(x_k)$ tăng theo $k$, chúng không vượt quá $f(x^*)$, và $\lVert h(x_k) \rVert$ giảm.
 2. Mọi điểm giới hạn của $(x_k)$ là một điểm cực tiểu toàn cục của $f$ trên $\{ h = 0 \}$.
 :::

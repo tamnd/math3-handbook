@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn hai chiều
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "ee2a2e10"
+source_hash: "17c7e96d"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,13 +33,13 @@ Cho $-1 < \rho < 1$ và $s = \sqrt{1 - \rho^2}$.
 :::
 
 ::: proof
-1. Chia @eq:jd-complete-square cho $2s^2 = 2(1 - \rho^2)$: số mũ của $f_\rho$ là $-\frac{x^2}{2} - \frac{(y - \rho x)^2}{2s^2}$. Hằng số $\frac{1}{2\pi s}$ bằng $\frac{1}{\sqrt{2\pi}} \cdot \frac{1}{s\sqrt{2\pi}}$. Điều này cho tích. Với $x$ cố định, phép thế $w = (y - \rho x)/s$ cho $\int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \int \varphi(w) \, dw = 1$.
+*Phần 1.* Chia @eq:jd-complete-square cho $2s^2 = 2(1 - \rho^2)$: số mũ của $f_\rho$ là $-\frac{x^2}{2} - \frac{(y - \rho x)^2}{2s^2}$. Hằng số $\frac{1}{2\pi s}$ bằng $\frac{1}{\sqrt{2\pi}} \cdot \frac{1}{s\sqrt{2\pi}}$. Điều này cho tích. Với $x$ cố định, phép thế $w = (y - \rho x)/s$ cho $\int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \int \varphi(w) \, dw = 1$.
 
-3. Đặt $Y' = \rho Z_1 + s Z_2$. Với $z$ cố định, $\mathbb{P}(\rho z + s Z_2 \le y) = \int_{-\infty}^{(y - \rho z)/s} \varphi(w) \, dw = \int_{-\infty}^{y} \frac1s \varphi(\frac{v - \rho z}{s}) \, dv$, với $w = (v - \rho z)/s$. Lấy tích phân theo các giá trị $z \le x$ của $Z_1$, biến độc lập với $Z_2$ và có mật độ $\varphi$:
+*Phần 3.* Đặt $Y' = \rho Z_1 + s Z_2$. Với $z$ cố định, $\mathbb{P}(\rho z + s Z_2 \le y) = \int_{-\infty}^{(y - \rho z)/s} \varphi(w) \, dw = \int_{-\infty}^{y} \frac1s \varphi(\frac{v - \rho z}{s}) \, dv$, với $w = (v - \rho z)/s$. Lấy tích phân theo các giá trị $z \le x$ của $Z_1$, biến độc lập với $Z_2$ và có mật độ $\varphi$:
 $$ \mathbb{P}(Z_1 \le x, \ Y' \le y) = \int_{-\infty}^{x} \varphi(z) \int_{-\infty}^{y} \frac1s \varphi\Big(\frac{v - \rho z}{s}\Big) dv \, dz = \int_{-\infty}^{x} \int_{-\infty}^{y} f_\rho(z, v) \, dv \, dz , $$
 theo phần 1. Vậy $f_\rho$ là một mật độ đồng thời của $(Z_1, Y')$, và nói riêng phần 1 được chứng minh xong.
 
-2. Theo phần 1 và @prop:jd-marginal-density, $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$. Mật độ đối xứng theo $x$ và $y$, nên $f_Y = \varphi$ cũng vậy. Theo phần 3 và @thm:jd-joint-cdf-determines, $(X, Y)$ có phân phối của $(Z_1, \rho Z_1 + s Z_2)$, và hiệp phương sai chỉ phụ thuộc vào phân phối đồng thời. Vậy $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$, theo @prop:jd-covariance-rules. Cả hai phương sai đều bằng 1, nên hệ số tương quan cũng bằng $\rho$.
+*Phần 2.* Theo phần 1 và @prop:jd-marginal-density, $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$. Mật độ đối xứng theo $x$ và $y$, nên $f_Y = \varphi$ cũng vậy. Theo phần 3 và @thm:jd-joint-cdf-determines, $(X, Y)$ có phân phối của $(Z_1, \rho Z_1 + s Z_2)$, và hiệp phương sai chỉ phụ thuộc vào phân phối đồng thời. Vậy $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$, theo @prop:jd-covariance-rules. Cả hai phương sai đều bằng 1, nên hệ số tương quan cũng bằng $\rho$.
 :::
 
 ::: lean prop:jd-bivariate-normal

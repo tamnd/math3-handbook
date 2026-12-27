@@ -54,7 +54,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. A new idea is first seen in dimension 1 or 2, where a picture is a proof. Then come the definitions, the theorems and a case in a dimension that has no picture. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. A section near the end of each chapter gives algorithms with programs in the language Go. Examples are linking numbers from a drawing, the homology of a handle decomposition and the critical points of a function on a torus. The programs are in the folder `examples/G9` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has little differential topology so far. Each chapter ties its theorems to Mathlib where they are there, and says which ones are not. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has little differential topology so far. The notes of each chapter say what Mathlib has on its topic and what it does not have. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

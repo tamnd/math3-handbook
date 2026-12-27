@@ -239,5 +239,6 @@ $$ C' \bigl( (1 + |r|)^{-2} + \varepsilon \bigr) . $$
 The term $\varepsilon$ gives at most $2C'\ell h$ to the integral. The other term has a finite integral over all $r$, so by dominated convergence we may take the limit $\varepsilon \to 0$ under the integral. In the limit $G = rT + u$. With $r = \tan\varphi$ the direction of $G$ is $\cos\varphi \, u + \sin\varphi \, T$, the map $c$ of part 2, and $r$ from $-\infty$ to $\infty$ is $\varphi$ from $-\pi/2$ to $\pi/2$. So the integral over the strip differs from $4\pi \operatorname{Tw}$ by at most $C_2h$ in the limit $\varepsilon \to 0$.
 
 *The end.* We have $|4\pi \operatorname{Lk} - 4\pi \operatorname{Wr} - 4\pi \operatorname{Tw}| \leq (C_1 + C_2)h$ for all small $h$. So the formula holds.
+
 4. In a plane the three vectors in the determinant are dependent, so $\operatorname{Wr} = 0$ and $\operatorname{Tw} = \operatorname{Lk}$ is an integer. In general only $\operatorname{Lk}$ is an integer. Only $\operatorname{Wr}$ is determined by the curve $x$; $\operatorname{Lk}$ and $\operatorname{Tw}$ depend on the ribbon. So all ribbons on the same curve have the same difference $\operatorname{Lk} - \operatorname{Tw}$. Fuller takes this as the definition of the writhe [@fuller1971].
 :::

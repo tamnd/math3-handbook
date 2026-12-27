@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N5-complex-analysis/12-gamma-zeta/notes.md
-source_hash: "e714400d"
+source_hash: "6097760c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Riemann viết một công trình ngắn duy nhất về số các số nguyên 
 
 ## Đi tiếp từ đây
 
-N1, Chapter 12, nghiên cứu $\Gamma$ trên đường thẳng thực, với công thức Stirling và hằng số Euler. Chương này mở rộng công việc đó lên mặt phẳng phức. Chương về hàm nguyên chứng minh tích của hàm sin mà @exr:gz-reflection-product dùng, và phân tích Hadamard, viết $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ thành một tích trên các không điểm của $\zeta$. Chương về hàm elliptic dùng các hàm theta hai biến. Trong các tập sách về lý thuyết số, T1 đưa ra các cận Chebyshev cho $\pi(x)$ bằng các phương pháp sơ cấp, và T3 chứng minh định lý số nguyên tố từ @thm:gz-no-zeros-line. N8 chứng minh công thức tổng Poisson đứng sau @prop:gz-theta. G6 dựng mặt Riemann của một phần tử hàm, hình ảnh của @sec:gz-monodromy.
+N1, Chapter 12, nghiên cứu $\Gamma$ trên đường thẳng thực, với công thức Stirling và hằng số Euler. Chương này mở rộng công việc đó lên mặt phẳng phức. Chương về hàm nguyên chứng minh tích của hàm sin mà @exr:gz-reflection-product dùng, và phân tích Hadamard, viết $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ thành một tích trên các không điểm của $\zeta$. Chương về hàm elliptic dùng các hàm theta hai biến. Trong các tập sách về lý thuyết số, T1 đưa ra các cận Chebyshev cho $\pi(x)$ bằng các phương pháp sơ cấp, và T3 chứng minh định lý số nguyên tố từ @thm:gz-no-zeros-line. N8 chứng minh công thức tổng Poisson đứng sau @prop:gz-theta. G6 dựng các mặt Riemann của $\sqrt z$, của $\log z$ và của các hàm đại số, hình ảnh của @sec:gz-monodromy.
 
 ## Sách khác
 

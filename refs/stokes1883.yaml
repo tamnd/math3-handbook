@@ -1,0 +1,11 @@
+key: stokes1883
+type: incollection
+authors: [George Gabriel Stokes]
+title: On the numerical calculation of a class of definite integrals and infinite series
+booktitle: Mathematical and Physical Papers, Volume 2
+publisher: Cambridge University Press
+year: 1883
+pages: 329-357
+doi: 10.1017/cbo9780511702259.018
+open: false
+note: The first paper on Airy's integral, in the collected papers. It finds the divergent series on both sides of 0 and leaves the relation between the constants open.

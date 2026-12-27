@@ -1,0 +1,5 @@
+title: "Asymptotic expansions and Watson's lemma"
+budget: 47
+concepts: [asymptotic-scale, asymptotic-expansion, borel-ritt-theorem, watson-lemma, optimal-truncation, stokes-phenomenon]
+figures: [n23-asxp-euler, n23-asxp-terms, n23-asxp-scale, n23-asxp-sectors, n23-asxp-ritt, n23-asxp-watson, n23-asxp-turn, n23-asxp-jump, n23-asxp-tangent]
+sources: [olver1974, debruijn1958, wong2001, olver2026, corless1996, poincare1886, borel1895, ritt1916, watson1918, watson1912, sokal1980, stokes1883, stokes1857, berry1988, berry1989, mathlib2026]

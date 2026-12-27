@@ -40,7 +40,7 @@ assert EPS == Fraction(75, 128) and PAIR == Fraction(99, 256)
 
 ALT = ("Left: a tree. A prover sends a = 360; from the same state it answers the challenge 5 with 692 and the "
        "challenge 9 with 165, and the two answers give the key 123. Right: a grid of 16 rows and 8 columns, with the "
-       "accepted cells filled. Some rows are full, some empty, and some in between.")
+       "accepted cells filled. Five rows are full, and each of the others has between one and six filled cells.")
 
 
 @figure("c9-zkpf-extractor", size=(5.3, 2.3), panels=2, ratios=(1.15, 0.85), share=False, aspect="auto", alt=ALT)

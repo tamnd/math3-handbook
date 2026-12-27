@@ -40,7 +40,7 @@ For $E = E_w$, the function $u$ is the factor $\frac{z - w}{1 - \overline{w} z}$
 
 ## Bounded functions and Blaschke products
 
-N5 proved that the zeros $a_n$ of a bounded holomorphic function $h$ on $\mathbb{D}$ satisfy $\sum_n (1 - |a_n|) < \infty$, and that the Blaschke product with these zeros converges (@thm:ent-blaschke-condition). Dividing by it keeps $h$ bounded.
+N5 outlined the proof that the zeros $a_n$ of a bounded holomorphic function $h$ on $\mathbb{D}$ satisfy $\sum_n (1 - |a_n|) < \infty$, and that the Blaschke product with these zeros converges (@thm:ent-blaschke-condition). Dividing by it keeps $h$ bounded.
 
 ::: proposition prop:sptr-blaschke-factorization (Blaschke factorization) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 Let $h$ be holomorphic and bounded on $\mathbb{D}$, not $0$ everywhere, and let $c = \sup_{\mathbb{D}} |h|$. Let $B$ be the Blaschke product @eq:ent-blaschke-infinite with the zeros of $h$, repeated by their orders. Then $h = B u$, where $u$ is holomorphic on $\mathbb{D}$, has no zeros, and $\sup_{\mathbb{D}} |u| = c$.

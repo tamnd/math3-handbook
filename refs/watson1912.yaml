@@ -1,0 +1,11 @@
+key: watson1912
+type: article
+authors: [G. N. Watson]
+title: A theory of asymptotic series
+journal: Philosophical Transactions of the Royal Society A
+volume: 211
+year: 1912
+pages: 279-313
+doi: 10.1098/rsta.1912.0007
+open: true
+note: Read in March 1911. Studies asymptotic series with a bound for the error after each number of terms, and proves that such a series determines the function if the sector is large enough.

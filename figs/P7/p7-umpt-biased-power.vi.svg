@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.67pt" height="136.37pt" viewBox="0 0 295.67 136.37">
 <!-- figure p7-umpt-biased-power from figs/P7/p7-umpt-biased-power.py, function biased; no label -->
-<metadata id="m3-figure">{"name": "p7-umpt-biased-power", "source": "figs/P7/p7-umpt-biased-power.py", "function": "biased", "labels": [], "sha256": "e07b57db535ef6ab5f944048074f598a3143d64d8a92b0c82a49d8a34aae29d3", "alt": "Hai đường cong của lực lượng theo tỉ số của hai phương sai từ 0.7 đến 1.35. Đường liền có điểm thấp nhất 0.05 tại 1. Đường đứt có điểm thấp nhất 0.0473 tại 0.929, dưới mức 0.05, và nằm trên đường liền ở bên phải của 1."}</metadata>
+<metadata id="m3-figure">{"name": "p7-umpt-biased-power", "source": "figs/P7/p7-umpt-biased-power.py", "function": "biased", "labels": [], "sha256": "e07b57db535ef6ab5f944048074f598a3143d64d8a92b0c82a49d8a34aae29d3", "alt": "Hai đường cong lực theo tỉ số của hai phương sai từ 0.7 đến 1.35. Đường nét liền có điểm thấp nhất 0.05 tại 1. Đường nét đứt có điểm thấp nhất 0.0473 tại 0.929, dưới mức 0.05, và nằm phía trên đường nét liền ở bên phải của 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

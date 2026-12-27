@@ -18,6 +18,7 @@ Each definition says what the connective is good for. A proof of $A \vee B$ is a
 
 ::: proposition prop:sysf-connectives (Defined connectives)
 With these definitions, the introduction and elimination rules of $\wedge$, $\vee$, $\bot$ and $\exists$ are derivable in System F. In terms:
+
 1. If $\Gamma \vdash M : A$ and $\Gamma \vdash N : B$, then $\Gamma \vdash \Lambda X.\lambda k{:}A \to B \to X.k\,M\,N : A \wedge B$. If $\Gamma \vdash P : A \wedge B$, then $\Gamma \vdash P\,[A]\,(\lambda a{:}A.\lambda b{:}B.a) : A$, and $B$ in the same way.
 2. If $\Gamma \vdash M : A$, then $\Gamma \vdash \Lambda X.\lambda f{:}A \to X.\lambda g{:}B \to X.f\,M : A \vee B$, and $B$ in the same way. If $\Gamma \vdash P : A \vee B$, $\Gamma, x : A \vdash N_1 : C$ and $\Gamma, y : B \vdash N_2 : C$, then $\Gamma \vdash P\,[C]\,(\lambda x{:}A.N_1)\,(\lambda y{:}B.N_2) : C$.
 3. If $\Gamma \vdash P : \bot$, then $\Gamma \vdash P\,[C] : C$.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/06-morse-theory/solutions.md
-source_hash: "6deba823"
+source_hash: "f083deb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -143,6 +143,7 @@ Giả sử $dE$ triệt tiêu tại $(\dot x, \dot v) \neq 0$. Nếu $w = \mathb
 Ngược lại, cho $w \neq \mathbf{0}$ và $\operatorname{Hess}(w, \cdot) = 0$. Khi đó, với mỗi đường cong có $\dot x = w$, vectơ $m = \dot x + \dot v$ trực giao với $T_xM$. Vectơ $(\mathbf{0}, m)$ tiếp xúc với thớ của $\nu_M$ tại $(x, v)$, và do đó $(w, \dot v - m)$ là một vectơ tiếp xúc của $\nu_M$. Vectơ này khác $0$, và $dE$ biến nó thành $\mathbf{0}$. Số chiều của $\nu_M$ và của $\mathbb{R}^N$ bằng nhau, nên $(x, v)$ là một điểm tới hạn của $E$.
 
 Vậy $L_p$ là một hàm Morse khi và chỉ khi $p$ là một giá trị chính quy của $E$. Theo @thm:msrd-morse-sard, hầu hết mọi $p$ là giá trị chính quy.
+
 3. Với $p = x(s) + \rho n(s)$, công thức của phần 2 với $|x'| = 1$ và $\langle x'', p - x \rangle = \rho\kappa$ cho $\operatorname{Hess}(x', x') = 2(1 - \rho\kappa)$. Điểm này suy biến khi và chỉ khi $\rho = 1/\kappa$, tức là khi $p$ là tâm cong. Chỉ số là $1$ khi $\rho\kappa > 1$, tức là khi $p$ nằm xa hơn tâm cong. Với mọi $\rho \neq 1/\kappa$ khác, chỉ số là $0$.
 4. Trong tọa độ $x$, ta có $L_p = x^2 + (x^2 - t)^2$, với đạo hàm cấp một $2x(1 + 2x^2 - 2t)$ và đạo hàm cấp hai $2 + 12x^2 - 4t$. Khi $t < \frac12$, điểm tới hạn duy nhất là $x = 0$, với chỉ số $0$. Khi $t > \frac12$, điểm $x = 0$ có chỉ số $1$, và có thêm hai điểm $x = \pm\sqrt{t - \frac12}$, với đạo hàm cấp hai $8t - 4 > 0$ và chỉ số $0$. Khi $t = \frac12$, điểm $x = 0$ suy biến, và $(0, \frac12)$ là tâm cong tại đỉnh.
 :::
@@ -171,6 +172,7 @@ Hai vết bậc hai là $\sum j|a_{ji}|^2$ và $\sum i|a_{ji}|^2$. Từ đó ta 
 | Chỉ số | $0$ | $2$ | $4$ | $4$ | $6$ | $8$ |
 
 Mọi chỉ số đều chẵn. Theo @cor:mrse-lacunary, $H_k(X; \mathbb{Z})$ là $\mathbb{Z}$ với $k = 0, 2, 6, 8$, là $\mathbb{Z}^2$ với $k = 4$, và bằng $0$ trong mọi bậc khác. Vậy $\chi(X) = 6$.
+
 4. Với $Y$ phản đối xứng và $A$ thực, cũng phép tính đó đúng, và mỗi cặp cho một hướng âm. Vậy các chỉ số là $0, 1, 2, 2, 3, 4$, và $\chi(X') = 1 - 1 + 2 - 1 + 1 = 2$. Các số Betti trên mỗi trường lần lượt không vượt quá $1, 1, 2, 1, 1$. Nguyên lý lỗ hổng không áp dụng được, và để tìm đồng điều ta sẽ phải nghiên cứu các ánh xạ biên.
 :::
 
@@ -181,6 +183,7 @@ Mọi chỉ số đều chẵn. Theo @cor:mrse-lacunary, $H_k(X; \mathbb{Z})$ l�
 Nếu $\sigma_i = \sigma_j$ với một cặp $i \neq j$ nào đó, lấy một ma trận đường chéo $X$ với $e_i = 1$ và $e_j = -1$. Đây là một điểm tới hạn, và hệ số của $a_{ij}^2$ bằng $0$. Vậy $f$ không phải là một hàm Morse.
 
 Giả sử các $\sigma_i$ đôi một khác nhau. Nếu $S = \Sigma X$ đối xứng thì $S^2 = SS^T = \Sigma^2$, nên $S$ giao hoán với $\Sigma^2$ và là ma trận đường chéo. Hàng $i$ của $\Sigma X$ là $\sigma_i$ nhân với hàng $i$ của $X$. Vậy khi $\sigma_i > 0$, hàng $i$ của $X$ là $\pm\mathbf{e}_i$. Có nhiều nhất một $\sigma_i$ bằng $0$. Hàng ứng với nó là một vectơ đơn vị trực giao với hai hàng kia, nên cũng là $\pm\mathbf{e}_i$. Do đó $X$ là ma trận đường chéo. Với $i < j$, số $\sigma_ie_i + \sigma_je_j$ có dấu của $e_j$, vì $\sigma_j > \sigma_i \geq 0$. Vậy mọi hệ số của dạng Hesse đều khác $0$, và $f$ là một hàm Morse.
+
 3. Các điểm tới hạn là tám ma trận $\operatorname{diag}(e_1, e_2, e_3)$. Chỉ số là số các cặp $i < j$ với $e_j = 1$, nên $e_2 = 1$ đóng góp $1$ và $e_3 = 1$ đóng góp $2$. Dấu $e_1$ không ảnh hưởng đến chỉ số. Với mỗi cách chọn $e_2$ và $e_3$, dấu này được định thức xác định. Vậy trên mỗi thành phần có một điểm tới hạn với mỗi chỉ số $0, 1, 2, 3$.
 4. Với các giá trị kỳ dị khác nhau $\sigma_1 < \dots < \sigma_n$, trong trường hợp $D = \Sigma$ các điểm tới hạn là các ma trận $\operatorname{diag}(e_1, \dots, e_n)$, và chỉ số là tổng của mọi $j - 1$ với $e_j = 1$. Chứng minh vẫn như trên. Trên mỗi thành phần, dấu $e_1$ được các dấu khác xác định. Vậy các số $c_k$ là các hệ số của
 $$ (1 + t)(1 + t^2) \cdots (1 + t^{n-1}) . $$
@@ -206,11 +209,13 @@ Với $n = 4$, đây là $1 + t + t^2 + 2t^3 + t^4 + t^5 + t^6$. Vậy $SO(4)$ c
 
 Theo phần 1, tập đóng $A$ nằm trong phần trong của $W_a$. Vậy @thm:exc-excision với $Z = A$ cho
 $$ H_k(W, W_a) \cong H_k(W \setminus A, W_a \setminus A) = H_k(V, V^a) = 0 \qquad \text{với } k < n . $$
+
 3. Cho $a$ lớn hơn mọi giá trị tới hạn. Phần trong của $W_a$ là một lân cận của $A$, nên @thm:tubn-tubular cho một ống của $A$ trong lân cận này. Vì $A$ compact, ta có thể lấy $T$ là một ống đóng có bán kính nhỏ. Ống này co rút dọc theo các thớ về $A$, nên $A \to T$ là một tương đương đồng luân. Theo phần 1, có một $a' > a$ với $W_{a'} \subseteq T$.
 
 Theo phần 1 của @thm:mrse-regular-interval cho $-L_p$, có một phép biến dạng của $V^a$ lên $V^{a'}$ không di chuyển các điểm của $V^{a'}$. Mở rộng nó bằng ánh xạ đồng nhất trên $A$. Tập $W_a$ là hợp của hai tập đóng $W_{a'}$ và $\{ x \in V : a \leq L_p(x) \leq a' \}$, và phép biến dạng liên tục trên cả hai tập. Vậy $W_{a'} \to W_a$ là một tương đương đồng luân.
 
 Trong dãy $H_k(A) \to H_k(W_{a'}) \to H_k(T) \to H_k(W_a)$, gọi các ánh xạ lần lượt là $\alpha$, $\beta$ và $\gamma$. Ta biết rằng $\beta\alpha$ và $\gamma\beta$ là các đẳng cấu. Vậy $\beta$ là toàn ánh và đơn ánh, do đó là một đẳng cấu. Khi đó $\alpha$ và $\gamma$ cũng là các đẳng cấu, và $\gamma\beta\alpha$ cũng vậy.
+
 4. Theo phần 3, $H_k(W_a, A) = 0$ với mọi $k$. Khi đó dãy khớp của bộ ba $(W, W_a, A)$ cho $H_k(W, A) \cong H_k(W, W_a)$, và nhóm này bằng $0$ với $k < n$. Phát biểu về $H_k(A) \to H_k(W)$ là dãy khớp của cặp (@prop:exc-pair-sequence).
 
 Với $W = \mathbb{C}P^n$, tập $A$ là một siêu phẳng $\mathbb{C}P^{n-1}$ trong nó. Phép bao hàm cảm sinh các đẳng cấu với $k \leq 2n - 2$, và kết quả này mạnh hơn khẳng định của định lý. Với mặt đã cho, lấy siêu phẳng $z_0 = z_3$. Đường conic $A$ là $z_0^2 = z_1z_2$, và nó vi phôi với $\mathbb{C}P^1$. Định lý nói rằng $H_0(A) \to H_0(W)$ là một đẳng cấu và $H_1(A) = 0 \to H_1(W)$ là toàn ánh. Theo @exr:mrse-spheres, $H_1(W) = 0$, đúng như phải có, và $H_2(W) \cong \mathbb{Z}^2$. Vậy $H_2(A) \cong \mathbb{Z} \to H_2(W)$ không phải là toàn ánh, và cận cho $k$ không thể lớn hơn.
@@ -227,6 +232,7 @@ Các con số dưới đây đến từ phép thử `TestRandomPolynomials` tron
 | Số hàm | 2 | 1 | 2 | 17 | 31 | 50 | 31 | 32 | 13 | 11 | 3 | 4 | 3 |
 
 Từ $c_1 = c_0 + c_2$ ta thấy số điểm tới hạn là $2c_1$, nên nó chẵn. Số nhỏ nhất có thể là $4$, và số này không xuất hiện ở đây.
+
 3. Hai trăm hàm này có $971$ điểm cực tiểu, $1953$ điểm yên ngựa và $982$ điểm cực đại, tức là khoảng $4.9$, $9.8$ và $4.9$ điểm cho mỗi hàm. Số điểm yên ngựa bằng đúng tổng của hai số kia. Nếu ta thay $a_{jk}$ bằng $-a_{jk}$ thì phân phối không thay đổi, và $f$ trở thành $-f$. Vậy kỳ vọng của số điểm cực tiểu và kỳ vọng của số điểm cực đại bằng nhau, và sự chênh lệch trong thí nghiệm là do ngẫu nhiên.
 :::
 

@@ -37,6 +37,7 @@ If every $\varphi_h$ is the identity, then @eq:sdp-semidirect is the product of 
 
 ::: theorem thm:sdp-semidirect-group (The semidirect product is a group)
 Let $G = N \rtimes_\varphi H$. Then
+
 1. $G$ is a group, with identity $(e, e)$ and $(n, h)^{-1} = (\varphi_{h^{-1}}(n^{-1}), h^{-1})$;
 2. $\hat N = \{(n, e)\}$ is a normal subgroup isomorphic to $N$, and $\hat H = \{(e, h)\}$ is a subgroup isomorphic to $H$ and a complement of $\hat N$;
 3. conjugation by $(e, h)$ acts on $\hat N$ by $\varphi_h$: $(e, h)(n, e)(e, h)^{-1} = (\varphi_h(n), e)$.

@@ -12,7 +12,7 @@ W. Penney posed his game in 1969, in the Journal of Recreational Mathematics. J.
 
 ## Where it goes
 
-Chapter 7 builds generating functions from the structure of the objects, and the regular languages of @sec:tfm-automata are among its first examples. Chapter 11 finds the growth of the coefficients of functions that are not rational. D9 studies finite automata and regular languages for their own sake. D3, Chapter 10 returns to perfect matchings and determinants, the idea behind Kasteleyn's proof. The volume A2 proves the theorem of Perron and Frobenius.
+Chapter 7 builds generating functions from the structure of the objects, and the regular languages of @sec:tfm-automata are among its first examples. Chapter 11 finds the growth of the coefficients of functions that are not rational. F5, Section 2.6 compares finite automata with Turing machines, and shows that the palindromes are not a regular language. D3, Chapter 10 returns to perfect matchings and determinants, the idea behind Kasteleyn's proof. The volume A2 proves the theorem of Perron and Frobenius.
 
 ## Other books
 

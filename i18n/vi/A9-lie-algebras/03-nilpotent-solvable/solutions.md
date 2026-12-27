@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A9-lie-algebras/03-nilpotent-solvable/solutions.md
-source_hash: "bd10c6c4"
+source_hash: "7271af72"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,7 @@ $$
 $$
 
 Ở đây $x^2 = E_{13}$ và $x^3 = 0$. Với $j = 4$ số hạng duy nhất với $i \le 2$ và $4 - i \le 2$ là $i = 2$. Nó cho $\binom{4}{2} x^2 E_{31} x^2 = 6E_{13}E_{31}E_{13} = 6E_{13}$. Vậy $(\operatorname{ad} x)^4 \ne 0$, trong khi $(\operatorname{ad} x)^5 = 0$ theo bổ đề với $n = 3$.
+
 2. Giờ $x^{n-1} = E_{1n}$ và $x^n = 0$. Với $j = 2n - 2$, số hạng duy nhất với $i \le n - 1$ và $j - i \le n - 1$ là $i = n - 1$, với dấu $(-1)^{n-1}$. Nó cho $(-1)^{n-1}\binom{2n-2}{n-1} E_{1n}E_{n1}E_{1n} = (-1)^{n-1}\binom{2n-2}{n-1} E_{1n}$. Với $n = 2, 3, 4, 5$ các hệ số là $-2, 6, -20, 70$. Vậy $(\operatorname{ad} x)^{2n-2} \ne 0$ trên $\mathbb{Q}$.
 :::
 

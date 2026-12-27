@@ -1,7 +1,7 @@
 ---
 title: "Định lý đảo"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/05-kpit-converse.md
-source_hash: "95f2f0dd"
+source_hash: "07ca6753"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,7 @@ Cho $A$ là một vành Noether và $\mathfrak{p}$ là một iđêan nguyên t�
 Cho $\mathfrak{q}$ là tối tiểu trên $I_i$. Nó chứa $I_{i - 1}$, nên theo @prop:prsp-minimal-exist nó chứa một $\mathfrak{q}_j$ nào đó. Nó cũng chứa $x_i$, nên $\mathfrak{q} \neq \mathfrak{q}_j$ và $\operatorname{ht}(\mathfrak{q}) \ge \operatorname{ht}(\mathfrak{q}_j) + 1 = i$. Theo @thm:kpit-height, $\operatorname{ht}(\mathfrak{q}) \le i$.
 
 Cuối cùng $I_n \subseteq \mathfrak{p}$, nên $\mathfrak{p}$ chứa một iđêan nguyên tố $\mathfrak{q}$ tối tiểu trên $I_n$, có độ cao $n$. Nếu $\mathfrak{q} \neq \mathfrak{p}$ thì $\operatorname{ht}(\mathfrak{p}) \ge n + 1$. Vậy $\mathfrak{p} = \mathfrak{q}$ là tối tiểu trên $I_n$.
+
 2. Theo @cor:kpit-local-finite, $d = \operatorname{ht}(\mathfrak{m})$ hữu hạn. Áp dụng phần 1 cho $\mathfrak{m}$. Mọi iđêan nguyên tố đều nằm trong $\mathfrak{m}$, nên $\mathfrak{m}$ là iđêan nguyên tố duy nhất chứa $(x_1, \dots, x_d)$, và căn của iđêan đó là $\mathfrak{m}$.
 :::
 

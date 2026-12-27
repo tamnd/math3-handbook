@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C6-signal-processing/99-back/02-c6-where-next.md
-source_hash: "3ad0bd95"
+source_hash: "86dddd7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Chương 7 đã chỉ ra rằng các sóng con lập thành một cơ sở của
 
 ## N24 Phương trình tích phân
 
-Mục 3.6 đã giải các hệ Toeplitz hữu hạn. N24 là cuốn sách về các phương trình tích phân, và kế hoạch của nó có các ma trận Toeplitz vô hạn như những toán tử. Cuốn đó chỉ cần N8 và bao đóng của nó. Cuốn này chưa được viết.
+Mục 3.6 đã giải các hệ Toeplitz hữu hạn. N24 là cuốn sách về các phương trình tích phân, và kế hoạch của nó có các ma trận Toeplitz vô hạn như những toán tử. Cuốn đó chỉ cần N8 và bao đóng của nó. Các chương đầu của nó đã được viết.
 
 ## C24 Lý thuyết điều khiển
 

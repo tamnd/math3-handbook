@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N7-functional-analysis/07-weak-topologies/solutions.md
-source_hash: "7c85ded1"
+source_hash: "2f2d4588"
 translator: agent
 reviewed_by: ""
 ---
@@ -163,6 +163,7 @@ nên $|\nu_n(u)| \le (2 \lVert u \rVert_\infty + \lVert u' \rVert_\infty) / (2 \
 | $10^4$ | $0.00003$ $(0.00010)$ | $-0.00003$ $(0.00019)$ | $0.00012$ $(0.00014)$ | $0.00011$ $(0.00011)$ | $-0.00013$ $(0.00045)$ |
 
 Mỗi giá trị nằm trong cận của nó, và các cận giảm như $1/n$.
+
 2. Dán hai đầu mút của $[0, 1]$ thành một đường tròn. Theo @prop:wtop-sequential, mỗi dãy con của các độ đo thực nghiệm có một dãy con của nó hội tụ yếu-sao tới một độ đo xác suất $\mu$. Các tích phân của $\cos(2 \pi k x)$ và $\sin(2 \pi k x)$ theo độ đo này bằng $0$ với $k \ge 1$, như với độ đo Lebesgue $\lambda$. Các đa thức lượng giác tạo thành một đại số chứa các hàm hằng và tách các điểm của đường tròn, nên chúng trù mật trong các hàm liên tục trên đường tròn theo @thm:sw-stone-weierstrass. Vậy $\mu = \lambda$. Mỗi dãy con có một dãy con của nó dần tới $\lambda$, nên cả dãy dần tới $\lambda$ trong mêtric của @prop:wtop-sequential.
 3. Quỹ đạo là $0, \frac25, \frac45, \frac15, \frac35$, với chu kỳ $5$. Các giá trị chính xác là $c_1 = c_2 = c_3 = c_4 = 0$ và $c_5 = 1$, vì các điểm $e^{2 \pi i k x_j}$ chạy qua các căn bậc năm của đơn vị, mỗi căn một lần, với $k = 1, \dots, 4$. Chương trình in $0.00000$ cho $c_1$ và $c_2$, $-0.00000$ cho $c_3$ và $c_4$, ở đó sai số làm tròn để lại một giá trị âm rất nhỏ, và $1.00000$ cho $c_5$. Các độ đo thực nghiệm dần tới $\frac15 (\delta_0 + \delta_{1/5} + \delta_{2/5} + \delta_{3/5} + \delta_{4/5})$.
 :::

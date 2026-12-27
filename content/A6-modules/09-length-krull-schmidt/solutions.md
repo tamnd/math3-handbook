@@ -126,7 +126,8 @@ A $\mathbb{Z}$-module with these factors has a submodule $N \cong \mathbb{Z}/p$ 
 :::
 
 ::: solution exr:flen-compute
-1. and 2. The product of the invariant factors is $n$. So, by @thm:flen-length-additive and @prop:flen-zn-length, the length is the number of prime factors of $n$, and the factors are the $\mathbb{Z}/p$ for these primes. $n = 128$ has the most groups, $15$, the partitions of $7$.
+1 and 2. The product of the invariant factors is $n$. So, by @thm:flen-length-additive and @prop:flen-zn-length, the length is the number of prime factors of $n$, and the factors are the $\mathbb{Z}/p$ for these primes. $n = 128$ has the most groups, $15$, the partitions of $7$.
+
 3. $x^{15} - 1 = (x + 1)(x^2 + x + 1)(x^4 + x + 1)(x^4 + x^3 + 1)(x^4 + x^3 + x^2 + x + 1)$ over $\mathbb{F}_2$, so the length is $5$. Over $\mathbb{F}_3$, $x^8 - 1 = (x - 1)(x + 1)(x^2 + 1)(x^2 + x + 2)(x^2 + 2x + 2)$, so the length is $5$.
 :::
 
