@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure c7-tuni-lagrange from figs/C7/c7-tuni-lagrange.py, function lagrange; fig:tuni-lagrange -->
-<metadata id="m3-figure">{"name": "c7-tuni-lagrange", "source": "figs/C7/c7-tuni-lagrange.py", "function": "lagrange", "labels": ["fig:tuni-lagrange"], "sha256": "54309c4b22f65282d1abe9b930d1bdae189fbc67cda649886317a9bcdd88bc31", "alt": "Một mặt phẳng với giá từ 0 đến 5 và cận từ 55 đến 85. Mười một đường thẳng mảnh. Đường biên trên vẽ đậm đi từ (0, 78) đến (1/4, 76.75), rồi đi xuống đến một chấm đặc tại (3, 74), rồi đi lên đến (5, 80). Một đường nằm ngang nét đứt ở 78.8 có nhãn nới lỏng, và một đường nằm ngang nét chấm ở 65 có nhãn tốt nhất."}</metadata>
+<metadata id="m3-figure">{"name": "c7-tuni-lagrange", "source": "figs/C7/c7-tuni-lagrange.py", "function": "lagrange", "labels": ["fig:tuni-lagrange"], "sha256": "54309c4b22f65282d1abe9b930d1bdae189fbc67cda649886317a9bcdd88bc31", "alt": "Một mặt phẳng với giá từ 0 đến 5 và cận từ 55 đến 85. Mười một đường thẳng mảnh. Đường biên trên vẽ đậm đi từ (0, 78) đến (1/4, 76.75), rồi đi xuống đến một chấm đặc tại (3, 74), rồi đi lên đến (5, 80). Một đường nằm ngang nét đứt ở 78.8 có nhãn nới lỏng, và một đường chấm nằm ngang ở 65 có nhãn tốt nhất."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
