@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="107.07pt" viewBox="0 0 302.5 107.07">
 <!-- figure n15-dhol-circles from figs/N15/n15-dhol-circles.py, function circles; fig:dhol-circles -->
-<metadata id="m3-figure">{"name": "n15-dhol-circles", "source": "figs/N15/n15-dhol-circles.py", "function": "circles", "labels": ["fig:dhol-circles"], "sha256": "41be893b38631a2aa908c773395898571fcf528b58f9d78636be1b4701ca825f", "alt": "Two oblique views of the z-plane, drawn as a parallelogram. Left: the unit circle K_1 lies in the plane, and the disc inside it is filled. Right: the unit circle of the plane is dashed. The closed curve K_2 lies over it, high on the right side and below the plane on the left side. Thin vertical lines join the two curves."}</metadata>
+<metadata id="m3-figure">{"name": "n15-dhol-circles", "source": "figs/N15/n15-dhol-circles.py", "function": "circles", "labels": ["fig:dhol-circles"], "sha256": "9ffebe6e1132e58d4da914bd5c362211218fa19dbf31ab6ae35ed598c0ff3366", "alt": "Two oblique views of the z-plane, drawn as a parallelogram. Left: the unit circle K_1 lies in the plane, and the disc inside it is filled. Right: the unit circle of the plane is dashed. The closed curve K_2 lies over it, high on the right side and below the plane on the left side. Thin vertical lines join the two curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -98,10 +98,10 @@
 <use xlink:href="#glyph-2-0" x="72.812" y="51.144"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="119.333" y="59.225"/>
+<use xlink:href="#glyph-0-1" x="117.871" y="57.23"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="124.374" y="60.885"/>
+<use xlink:href="#glyph-2-0" x="122.912" y="58.889"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="40.79" y="99.069"/>
