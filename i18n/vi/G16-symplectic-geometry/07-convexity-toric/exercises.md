@@ -24,11 +24,11 @@ Tìm mọi ma trận đối xứng thực $2 \times 2$ có các trị riêng $1$
 :::
 
 ::: exercise exr:delz-cut-volume {level=1}
-Nổ $\mathbb{C}P^2$ có đường thẳng với diện tích $3$ tại hai điểm bất động của $T^2$, với các cỡ $1$ và $\frac32$. Tìm thể tích và diện tích của năm mặt cầu phía trên các cạnh.
+Nổ $\mathbb{C}P^2$ (đường thẳng có diện tích $3$) tại hai điểm bất động của $T^2$, với các cỡ $1$ và $\frac32$. Tìm thể tích và diện tích của năm mặt cầu phía trên các cạnh.
 :::
 
 ::: exercise exr:delz-cp3 {level=2}
-Tìm đa diện của $\mathbb{C}P^3$ có đường thẳng với diện tích $1$ và các pháp tuyến trong của nó. Kiểm tra điều kiện về dàn. Đọc ra thể tích, $\chi$ và diện tích của các mặt cầu phía trên các cạnh.
+Tìm đa diện của $\mathbb{C}P^3$ mà đường thẳng có diện tích $1$ và các pháp tuyến trong của nó. Kiểm tra điều kiện về dàn. Đọc ra thể tích, $\chi$ và diện tích của các mặt cầu phía trên các cạnh.
 :::
 
 ::: exercise exr:delz-schur {level=2}

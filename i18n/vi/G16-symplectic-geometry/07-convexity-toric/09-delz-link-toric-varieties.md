@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Quạt và đa diện {#sec:delz-link-fans}
 
-Mục này nhìn trước đến cuốn G39 dự kiến, và không mục nào sau đó của cuốn này dùng nó. Các nhà hình học đại số dựng cùng các đa tạp này từ một đối tượng khác. Với mỗi mặt của một đa diện Delzant $\Delta$, lấy nón được sinh bởi các pháp tuyến trong của các mặt đối chiều một đi qua mặt này. Các nón này khớp với nhau thành *quạt pháp tuyến* của $\Delta$ (@fig:delz-fan). Trong mặt phẳng, quạt gồm gốc tọa độ, các tia của các $\nu_i$ và các miền góc giữa các tia kề nhau.
+Mục này nhìn trước đến cuốn G39 dự kiến, và không mục nào sau đó của cuốn này dùng nó. Các nhà hình học đại số dựng cùng các đa tạp này từ một đối tượng khác. Với mỗi mặt của một đa diện Delzant $\Delta$, lấy nón được sinh bởi các pháp tuyến trong của các mặt tối đa đi qua mặt này. Các nón này khớp với nhau thành *quạt pháp tuyến* của $\Delta$ (@fig:delz-fan). Trong mặt phẳng, quạt gồm gốc tọa độ, các tia của các $\nu_i$ và các miền góc giữa các tia kề nhau.
 
 ::: figure fig:delz-fan {fig=g16-delz-fan width=0.95}
 (a) Một hình thang với bốn pháp tuyến trong của nó. (b) Quạt của nó. Mỗi đỉnh của hình thang cho một miền góc giữa hai tia. (c) Một hình thang dài hơn có cùng quạt đó.

@@ -37,7 +37,7 @@ Nhóm $T$ tác động lên $T_xM$ bởi các đạo hàm tại $x$. Lấy $A \c
 Dạng $F_0^*\omega$ bất biến và symplectic, và tại $0$ nó bằng $\omega_0$. Theo @cor:darb-equivariant với $Q = \{0\}$, có một vi phôi đẳng biến $\varphi$ giữa các lân cận của $0$ với $\varphi(0) = 0$ và $\varphi^*F_0^*\omega = \omega_0$. Cho $F = F_0 \circ \varphi$ trên một hình cầu nhỏ $B$. Khi đó $\mu \circ F$ và vế phải của @eq:delz-normal-form là các ánh xạ mômen của cùng một tác động trên $B$. Chúng trùng nhau tại $0$, nên chúng bằng nhau theo @prop:momt-existence.
 :::
 
-Ta có ngay hai hệ quả. Tập các điểm bất động ở gần $x$ là không gian con gồm các $z$ với $z_j = 0$ với mỗi $w_j \ne 0$. Trên không gian con này, $\mu$ là hằng.
+Ta có ngay hai hệ quả. Tập các điểm bất động ở gần $x$ là không gian con gồm các $z$ có $z_j = 0$ với mỗi $w_j \ne 0$. Trên không gian con này, $\mu$ là hằng.
 
 ## Ở gần một quỹ đạo
 

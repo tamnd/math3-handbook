@@ -36,7 +36,7 @@ Trong các tọa độ $(a_{11}, a_{22})$, ta thấy hình chiếu của lục g
 Ta tìm một ma trận Hermite có các trị riêng $3, 1, 0$ và mọi phần tử chéo bằng $\frac43$. Vectơ $(\frac43, \frac43, \frac43)$ là trung bình của sáu hoán vị, nên định lý cho một ma trận như vậy. Đây là một ma trận. Cho $\zeta = e^{2\pi i/3}$ và $U = \frac{1}{\sqrt3}(\zeta^{jk})$ với $0 \le j, k \le 2$. Mọi phần tử của $U$ có giá trị tuyệt đối $1/\sqrt3$, nên theo @eq:delz-diagonal-entry, mỗi phần tử chéo của $U\operatorname{diag}(3, 1, 0)U^*$ là $\frac43$.
 :::
 
-## Nửa của Schur bằng ma trận
+## Chứng minh nửa của Schur bằng ma trận
 
 Nửa thứ nhất của định lý có một chứng minh trực tiếp. Nếu $A = U\operatorname{diag}(\lambda)U^*$, thì
 $$ a_{ii} = \sum_{j = 1}^n p_{ij}\lambda_j , \qquad p_{ij} = \lvert u_{ij}\rvert^2 . $$ {#eq:delz-doubly-stochastic}

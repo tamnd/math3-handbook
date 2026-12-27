@@ -27,7 +27,7 @@ Cho $(M, \omega, \mu)$ là một đa tạp symplectic toric có ảnh $\Delta$. 
 $$ h \cdot F(q, a, z) = F(q + \gamma, a, h_0 \cdot z) = F(q, a, \gamma \cdot h_0 \cdot z) = F(q, a, z) . $$
 Vậy $h$ giữ cố định một tập mở. Một phép đẳng cự của một đa tạp liên thông mà giữ cố định một tập mở là ánh xạ đồng nhất, và $T$ giữ nguyên một mêtric. Vì tác động trung thành, $h = 0$. Do đó $H$ đẳng cấu với một nhóm con đóng của nhóm các ma trận unita chéo cỡ $m \times m$. Nhóm này là một xuyến có số chiều $m = \dim H$, nên nhóm con là cả xuyến. Vậy $H$ liên thông, và $\Gamma = K \cap H$ tầm thường vì $H = \Gamma \times H_0$. Đẳng cấu $h \mapsto (\langle w_1, h\rangle, \dots, \langle w_m, h\rangle)$ từ $H$ đến $(\mathbb{R}/\mathbb{Z})^m$ biến dàn của $\mathfrak{h}$ thành $\mathbb{Z}^m$. Vậy $w_1, \dots, w_m$ là một cơ sở của dàn đối ngẫu. Theo tính chất 4, $F$ đơn ánh.
 
-*Phần 2.* Trong ảnh của $F$, giá trị của $\mu$ xác định $a$ và các số $\lvert z_j\rvert^2$, vì các $w_j$ độc lập tuyến tính. Nhóm $K$ dời $q$ đến mỗi giá trị, và $H$ thay đổi các argument của các $z_j$ theo mọi cách. Vậy phần của thớ của $\mu(x)$ nằm trong ảnh của $F$ là một quỹ đạo. Do đó mỗi quỹ đạo là mở trong thớ của nó. Các thớ là liên thông theo @thm:delz-convexity, nên mỗi thớ là một quỹ đạo. Song ánh liên tục $M/T^n \to \Delta$ đi từ một không gian compact đến một không gian Hausdorff.
+*Phần 2.* Trong ảnh của $F$, giá trị của $\mu$ xác định $a$ và các số $\lvert z_j\rvert^2$, vì các $w_j$ độc lập tuyến tính. Nhóm $K$ dời $q$ đến mỗi giá trị, và $H$ thay đổi các acgumen của các $z_j$ theo mọi cách. Vậy phần của thớ của $\mu(x)$ nằm trong ảnh của $F$ là một quỹ đạo. Do đó mỗi quỹ đạo là mở trong thớ của nó. Các thớ là liên thông theo @thm:delz-convexity, nên mỗi thớ là một quỹ đạo. Song ánh liên tục $M/T^n \to \Delta$ đi từ một không gian compact đến một không gian Hausdorff.
 
 *Phần 3.* Theo @lem:delz-subtorus, dàn $\mathbb{Z}^n$ trong $\mathfrak{t}^*$ là tổng của các dàn của $\mathfrak{h}^*$ và $\mathfrak{k}^* = \mathfrak{h}^\circ$. Lấy $u_j = w_j$ với $j \le m$, và một cơ sở của dàn của $\mathfrak{h}^\circ$ với $j > m$. Khi đó $C_x$ là nón đã cho, và @thm:delz-convexity cho điều khẳng định.
 :::
@@ -59,7 +59,7 @@ Bây giờ cho $a \in \Delta$ là một điểm bất kỳ, và cho $\langle\,\c
 *Phần 2.* Cho $a \in \Delta$, và cho $I$ là tập các $i$ với $s_i(a) = 0$. Tập các $b \in \Delta$ với $s_i(b) = 0$ với mọi $i \in I$ là compact. Điểm lớn nhất $v$ của nó theo thứ tự từ điển là một đỉnh của $\Delta$. Thật vậy, nếu $v$ là trung điểm của hai điểm của $\Delta$, thì $s_i \ge 0$ cho $s_i = 0$ tại cả hai điểm với $i \in I$, và một trong hai điểm lớn hơn. Vậy các $\nu_i$ với $i \in I$ là một phần của một cơ sở của $\mathbb{Z}^n$. Ở gần $a$, các bất đẳng thức khác là nghiêm ngặt. Cơ sở đối ngẫu của cơ sở này cho dạng của định nghĩa.
 :::
 
-Các $\nu_i$ là các *pháp tuyến trong* nguyên thủy của các mặt bên, và $s_i$ đo xem $a$ cách mặt bên thứ $i$ bao xa. Một tập $\{s_i = 0\} \cap \Delta$ được gọi là một *mặt đối chiều một*. Trong mặt phẳng, nó là một cạnh.
+Các $\nu_i$ là các *pháp tuyến trong* nguyên thủy của các mặt bên, và $s_i$ đo xem $a$ cách mặt bên thứ $i$ bao xa. Một tập $\{s_i = 0\} \cap \Delta$ được gọi là một *mặt tối đa*. Trong mặt phẳng, nó là một cạnh.
 
 ::: example ex:delz-not-delzant (Hai tam giác)
 Tam giác có các đỉnh $(0, 0)$, $(a, 0)$, $(0, a)$ có các pháp tuyến $(1, 0)$, $(0, 1)$ và $(-1, -1)$. Hai pháp tuyến bất kỳ trong đó là một cơ sở của $\mathbb{Z}^2$, nên nó là một đa diện Delzant với mỗi số thực $a > 0$. Tam giác có các đỉnh $(0, 0)$, $(2, 0)$, $(0, 1)$ có các vectơ cạnh $(0, -1)$ và $(2, -1)$ tại đỉnh $(0, 1)$. Định thức của chúng là $2$. Theo @prop:delz-image, không đa tạp toric nào có tam giác này làm ảnh.
@@ -115,7 +115,7 @@ Sai khác một hằng số, đây là hàm Hamilton của $\lambda(\xi)$ trên 
 :::
 
 ::: example ex:delz-triangle (Tam giác và khoảng)
-Với tam giác có các đỉnh $(0, 0)$, $(c, 0)$, $(0, c)$ ta có $s = (a_1, a_2, c - a_1 - a_2)$. Điều kiện trong @eq:delz-kernel là $t_1 = t_3 = t_2$ trong $\mathbb{R}/\mathbb{Z}$, nên $N$ là đường tròn chéo. Mức là mặt cầu $\pi\lvert z\rvert^2 = c$, và $M_\Delta$ là $\mathbb{C}P^2$ có đường thẳng với diện tích $c$ (@ex:redu-cpn). Ánh xạ mômen là $\pi(\lvert z_1\rvert^2, \lvert z_2\rvert^2)$ trên mặt cầu. Theo cùng cách đó, một khoảng có độ dài $c$ cho $\mathbb{C}P^1$, một mặt cầu có diện tích $c$. Một tích của các đa diện cho tích của các đa tạp, nên một hình chữ nhật có các cạnh $a$ và $b$ cho $S^2 \times S^2$ với các diện tích $a$ và $b$.
+Với tam giác có các đỉnh $(0, 0)$, $(c, 0)$, $(0, c)$ ta có $s = (a_1, a_2, c - a_1 - a_2)$. Điều kiện trong @eq:delz-kernel là $t_1 = t_3 = t_2$ trong $\mathbb{R}/\mathbb{Z}$, nên $N$ là đường tròn chéo. Mức là mặt cầu $\pi\lvert z\rvert^2 = c$, và $M_\Delta$ là $\mathbb{C}P^2$ mà đường thẳng có diện tích $c$ (@ex:redu-cpn). Ánh xạ mômen là $\pi(\lvert z_1\rvert^2, \lvert z_2\rvert^2)$ trên mặt cầu. Theo cùng cách đó, một khoảng có độ dài $c$ cho $\mathbb{C}P^1$, một mặt cầu có diện tích $c$. Một tích của các đa diện cho tích của các đa tạp, nên một hình chữ nhật có các cạnh $a$ và $b$ cho $S^2 \times S^2$ với các diện tích $a$ và $b$.
 :::
 
 ## Các bản đồ tại các đỉnh

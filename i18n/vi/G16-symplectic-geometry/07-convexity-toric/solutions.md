@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:delz-construction
-1. Có. Các pháp tuyến của nó là $(1, 0)$, $(0, 1)$, $(-1, -1)$, như với tam giác nhỏ. $M_\Delta$ là $\mathbb{C}P^2$ có đường thẳng với diện tích $3$.
+1. Có. Các pháp tuyến của nó là $(1, 0)$, $(0, 1)$, $(-1, -1)$, như với tam giác nhỏ. $M_\Delta$ là $\mathbb{C}P^2$ mà đường thẳng có diện tích $3$.
 2. Điều kiện là $t_1 = t_3$ và $t_2 = 2t_3$, nên $N$ gồm các phần tử $(t, 2t, t)$. Phía trên đỉnh $(0, 1)$ ta có $s = (0, 1, 0)$, nên điểm $z = (0, 1/\sqrt\pi, 0)$ nằm trong $Z$. Phần tử với $t = \frac12$ giữ cố định nó.
 3. Các pháp tuyến là $(1, 0)$, $(0, 1)$, $(-1, 0)$, $(0, -1)$. Vậy $N = \{(t, t', t, t')\}$, một xuyến có số chiều $2$.
 :::
@@ -102,7 +102,7 @@ Mỗi vectơ $\lambda_\sigma$ có các phần tử $\le \lambda_1$, và mỗi đ
 :::
 
 ::: solution exr:delz-three-fixed-points
-Đa tạp là toric, và ảnh của nó là một đa giác Delzant. Đa giác này có các điểm trong, nên nó có ít nhất ba đỉnh. Mỗi điểm phía trên một đỉnh là bất động. Nếu có đúng ba điểm bất động, thì đa giác là một tam giác. Theo @exr:delz-triangles, một phép đổi cơ sở của $\mathbb{Z}^2$, tức là một tự đẳng cấu của xuyến, và một phép tịnh tiến cho tam giác $(0, 0)$, $(c, 0)$, $(0, c)$. Theo @thm:delz-uniqueness, đa tạp là $\mathbb{C}P^2$ có đường thẳng với diện tích $c$.
+Đa tạp là toric, và ảnh của nó là một đa giác Delzant. Đa giác này có các điểm trong, nên nó có ít nhất ba đỉnh. Mỗi điểm phía trên một đỉnh là bất động. Nếu có đúng ba điểm bất động, thì đa giác là một tam giác. Theo @exr:delz-triangles, một phép đổi cơ sở của $\mathbb{Z}^2$, tức là một tự đẳng cấu của xuyến, và một phép tịnh tiến cho tam giác $(0, 0)$, $(c, 0)$, $(0, c)$. Theo @thm:delz-uniqueness, đa tạp là $\mathbb{C}P^2$ mà đường thẳng có diện tích $c$.
 :::
 
 ::: solution exr:delz-second-betti

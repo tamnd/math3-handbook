@@ -20,7 +20,7 @@ Nói riêng, thể tích của $M$ là thể tích Euclid của $\Delta$.
 Trong một bản đồ tại đỉnh, $\mu^{-1}(\partial\Delta)$ là một hợp của các không gian con $z_j = 0$, nên nó có độ đo $0$. Trên phần còn lại, @cor:delz-angle-coordinates cho $\omega^n/n! = dt_1 \wedge da_1 \wedge \dots \wedge dt_n \wedge da_n$. Tích phân trên $T^n$ là $1$, và @thm:fubini-box cho điều khẳng định.
 :::
 
-Với $\mathbb{C}P^n$ có đường thẳng với diện tích $c$, ảnh là một đơn hình có thể tích $c^n/n!$, phù hợp với @exr:darb-volume-cpn.
+Với $\mathbb{C}P^n$ mà đường thẳng có diện tích $c$, ảnh là một đơn hình có thể tích $c^n/n!$, phù hợp với @exr:darb-volume-cpn.
 
 ## Các số Betti
 
@@ -69,7 +69,7 @@ Hình cầu nằm phía trên đơn hình có các đỉnh $v, v + cu_1, \dots, 
 Trên phép cắt của hình cầu tại $c$, xuyến tác động bởi tác động của nó trên $z$, vì tác động này giao hoán với đường tròn. Hàm $v + \pi\sum_j \lvert z_j\rvert^2u_j$ được xác định trên phép cắt và là một ánh xạ mômen. Phép nhúng @eq:redu-cut-map của lớp vỏ giữ nguyên tác động và hàm này. Vậy phép nổ có một tác động của $T^n$ với một ánh xạ mômen. Ảnh là $\Delta$ bỏ đi các điểm mà ở đó $\sum_j s_j < c$. Phép nổ compact và liên thông, và tác động là trung thành.
 :::
 
-Vậy $\Delta_c$ là một đa diện Delzant, theo @prop:delz-image. Mặt đối chiều một mới có pháp tuyến $\nu_1 + \dots + \nu_n$. Theo @thm:delz-uniqueness, phép nổ là $M_{\Delta_c}$. Đa diện mất thể tích $c^n/n!$, như trong @prop:redu-blow-up-volume. Với $n = 2$, cạnh mới có độ dài theo dàn $c$, và hai cạnh tại $v$ mất độ dài $c$.
+Vậy $\Delta_c$ là một đa diện Delzant, theo @prop:delz-image. Mặt tối đa mới có pháp tuyến $\nu_1 + \dots + \nu_n$. Theo @thm:delz-uniqueness, phép nổ là $M_{\Delta_c}$. Đa diện mất thể tích $c^n/n!$, như trong @prop:redu-blow-up-volume. Với $n = 2$, cạnh mới có độ dài theo dàn $c$, và hai cạnh tại $v$ mất độ dài $c$.
 
 ::: example ex:delz-hexagon (Ba góc)
 Cắt ba góc của tam giác $(0, 0)$, $(3, 0)$, $(0, 3)$ với $c = 1$. Kết quả là lục giác có các đỉnh $(1, 0)$, $(2, 0)$, $(2, 1)$, $(1, 2)$, $(0, 2)$, $(0, 1)$. Diện tích của nó là $\frac92 - 3 \cdot \frac12 = 3$. Đa tạp là $\mathbb{C}P^2$ được nổ tại ba điểm. Nó có $\chi = 6$ và $b_2 = 4$, và sáu cạnh là các mặt cầu có diện tích $1$.
