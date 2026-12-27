@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-mmax-ritz.py in Vietnamese.
 '(a)~$\nu_1, \ldots, \nu_4$ against $n$': '(a)~$\nu_1, \ldots, \nu_4$ theo $n$'
 '(b)~the errors $\nu_k - \mu_k$': '(b)~các sai số $\nu_k - \mu_k$'
+alt:
+  n12-mmax-ritz: 'Hai phần. Bên trái: bốn dãy chấm theo n từ 1 đến 24, bắt đầu tại n = 1, 2, 3, 4 và hạ theo từng bậc xuống các đường nét đứt ở 1.06, 3.80, 7.46 và 11.64. Bên phải: lôgarit của các sai số theo n; mỗi dãy giảm gần như theo một đường thẳng, dãy thấp nhất giảm nhanh nhất, xuống khoảng 1e-7 tại n = 24 với giá trị thứ nhất.'

@@ -1,0 +1,13 @@
+key: haase2018
+type: article
+authors: [Christoph Haase]
+title: A survival guide to Presburger arithmetic
+venue: ACM SIGLOG News
+volume: 5
+issue: 3
+pages: 67-82
+year: 2018
+doi: 10.1145/3242953.3242964
+url: https://www.cs.ox.ac.uk/people/christoph.haase/home/publication/haa-18/haa-18.pdf
+open: true
+note: A survey of decision procedures for Presburger arithmetic and of their running times, with a short history.

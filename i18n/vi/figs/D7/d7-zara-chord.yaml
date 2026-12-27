@@ -4,3 +4,5 @@
 '(c)~length 3': '(c)~độ dài 3'
 '(d)~length 4': '(d)~độ dài 4'
 '(e)~length 5': '(e)~độ dài 5'
+alt:
+  d7-zara-chord: 'Năm bản của một lục giác với một dây cung giữa hai đỉnh có khoảng cách hai. Các đỉnh lần lượt là tô đặc và rỗng. Các bản có một đường đi được đánh dấu với độ dài 1, 2, 3, 4 và 5 từ một đỉnh tô đặc đến một đỉnh rỗng. Các đường đi có độ dài 2 và 4 dùng dây cung.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.97pt" height="100.94pt" viewBox="0 0 229.97 100.94">
 <!-- figure g17-wmet-opening from figs/G17/g17-wmet-opening.py, function opening; fig:wmet-opening -->
-<metadata id="m3-figure">{"name": "g17-wmet-opening", "source": "figs/G17/g17-wmet-opening.py", "function": "opening", "labels": ["fig:wmet-opening"], "sha256": "0c9bc19db8a876eedb6e7e7ed7a21686bdcc0a58cd15693a20ea85b745a6df9e", "alt": "Two rows of fifteen points on a line. In the upper row lines join neighbours, and the numbers under the points go down from 7 to 0 and up to 7. In the lower row low solid arcs join points two apart, higher dashed arcs join points three apart, and the numbers are 3, 2, 2, 2, 1, 1, 2, 0 and back in mirror order. Three heavy arcs lead from the point 0 to the last point."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-opening", "source": "figs/G17/g17-wmet-opening.py", "function": "opening", "labels": ["fig:wmet-opening"], "sha256": "0c9bc19db8a876eedb6e7e7ed7a21686bdcc0a58cd15693a20ea85b745a6df9e", "alt": "Hai hàng, mỗi hàng mười lăm điểm trên một đường thẳng. Trong hàng trên, các đoạn thẳng nối các điểm kề nhau, và các số dưới các điểm giảm từ 7 xuống 0 rồi tăng lên 7. Trong hàng dưới, các cung thấp nét liền nối các điểm cách nhau hai đơn vị, các cung cao hơn nét đứt nối các điểm cách nhau ba đơn vị, và các số là 3, 2, 2, 2, 1, 1, 2, 0 rồi trở lại theo thứ tự đối xứng. Ba cung đậm dẫn từ điểm 0 đến điểm cuối cùng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

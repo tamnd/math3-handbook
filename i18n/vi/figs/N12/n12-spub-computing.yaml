@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-spub-computing.py in Vietnamese.
 '(a)~the largest error': '(a)~sai số lớn nhất'
 '(b)~the error at $t = 1$, $L = 10$': '(b)~sai số tại $t = 1$, $L = 10$'
+alt:
+  n12-spub-computing: 'Hai phần trên thang lôgarit. Bên trái: sai số lớn nhất theo t từ 0 đến 1 với các hộp có độ dài 10, 20 và 40. Với L = 10 nó tăng tới khoảng 10^-3, với L = 20 tới khoảng 10^-11, mỗi đường đi theo đường cong nét đứt của sai số do ảnh; với L = 40 nó ở lại mức làm tròn gần 10^-16. Bên phải: sai số dọc theo hộp có độ dài 10 tại t = 1, một thung lũng có đáy khoảng 10^-10 ở giữa và lên tới khoảng 10^-3 ở cả hai mép.'

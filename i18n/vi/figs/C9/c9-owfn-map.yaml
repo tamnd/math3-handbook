@@ -6,3 +6,5 @@
 'function': '\raisebox{11.5pt}[0pt][0pt]{hàm}'
 'permutation': '\raisebox{11.5pt}[0pt][0pt]{hoán vị}'
 'generator': '\raisebox{11.5pt}[0pt][0pt]{bộ sinh}'
+alt:
+  c9-owfn-map: "Bốn khung trên một hàng: hàm một chiều, bộ sinh an toàn, hàm giả ngẫu nhiên, hoán vị giả ngẫu nhiên. Các mũi tên nối hai khung kề nhau theo cả hai chiều. Mũi tên từ hàm một chiều tới bộ sinh an toàn là nét đứt, vì kết quả này chỉ được phát biểu mà không có chứng minh. Một khung cho hoán vị một chiều đứng ở trên, với các mũi tên đi xuống hai khung đầu và không có mũi tên nào đi ngược lại."

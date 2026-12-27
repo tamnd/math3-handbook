@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.9pt" height="162.33pt" viewBox="0 0 376.9 162.33">
 <!-- figure p8-sgv-centring from figs/P8/p8-sgv-centring.py, function centring; fig:sgv-centring -->
-<metadata id="m3-figure">{"name": "p8-sgv-centring", "source": "figs/P8/p8-sgv-centring.py", "function": "centring", "labels": ["fig:sgv-centring"], "sha256": "52361872c388741069927902c1031b827da6b80c88253ab5c7177f1cef2ab35f", "alt": "Two panels. (a) Three curves with the value 1 at 0: the solid curve of a random sign is the lowest, a dashed bound is close above it, and a dotted bound rises much faster. (b) The solid curve of the shifted variable has a positive slope at 0 and is above the dotted bound between 0 and a marked point."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-centring", "source": "figs/P8/p8-sgv-centring.py", "function": "centring", "labels": ["fig:sgv-centring"], "sha256": "52361872c388741069927902c1031b827da6b80c88253ab5c7177f1cef2ab35f", "alt": "Hai phần. (a) Ba đường cong có giá trị 1 tại 0: đường cong nét liền của một dấu ngẫu nhiên thấp nhất, một cận nét đứt nằm sát phía trên nó, và một cận chấm chấm tăng nhanh hơn nhiều. (b) Đường cong nét liền của biến đã tịnh tiến có hệ số góc dương tại 0 và nằm trên cận chấm chấm giữa 0 và một điểm được đánh dấu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

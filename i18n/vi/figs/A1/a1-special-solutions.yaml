@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-special-solutions.py in Vietnamese.
 pivot: trụ
 free: tự do
+alt:
+  a1-special-solutions: 'Bên trái là ma trận R với các hàng 1 3 0 2, 0 0 1 3 và 0 0 0 0; các cột 1 và 3 được tô màu và ghi trụ, các cột 2 và 4 ghi tự do. Một mũi tên dẫn đến các nghiệm đặc biệt s1 = (-3, 1, 0, 0), với x2 = 1 và x4 = 0, và s2 = (-2, 0, -3, 1), với x2 = 0 và x4 = 1.'

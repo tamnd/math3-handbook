@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-sdpt-fresnel.py in Vietnamese.
+alt:
+  n23-sdpt-fresnel: "Bên trái: một sóng nằm giữa -1 và 1 trên khoảng từ 0 đến 1. Sóng bắt đầu nằm ngang tại giá trị 1, rồi các nhịp của nó hẹp dần. Bên phải: một đường cong đi lên từ 0 đến giá trị lớn nhất gần 0.098 tại u = 0.125, rồi dao động quanh một đường ngang nét đứt với biên độ nhỏ dần."

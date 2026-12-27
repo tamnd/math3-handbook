@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.12pt" height="173.26pt" viewBox="0 0 377.12 173.26">
 <!-- figure d7-esst-supersaturation from figs/D7/d7-esst-supersaturation.py, function rich; fig:esst-supersaturation -->
-<metadata id="m3-figure">{"name": "d7-esst-supersaturation", "source": "figs/D7/d7-esst-supersaturation.py", "function": "rich", "labels": ["fig:esst-supersaturation"], "sha256": "a11b8f7b74be028c5324e01ae0fc812f2cfa4d093521291a4b6d00eb584ed6c7", "alt": "Left, a graph with 8 vertices in two rows of four. All pairs between the rows are joined, two more edges are in the top row and one in the bottom row. Right, 70 dots in columns by the number of edges of a set of four vertices. The columns for 5 and 6 edges are marked."}</metadata>
+<metadata id="m3-figure">{"name": "d7-esst-supersaturation", "source": "figs/D7/d7-esst-supersaturation.py", "function": "rich", "labels": ["fig:esst-supersaturation"], "sha256": "a11b8f7b74be028c5324e01ae0fc812f2cfa4d093521291a4b6d00eb584ed6c7", "alt": "Bên trái: một đồ thị có 8 đỉnh xếp thành hai hàng, mỗi hàng bốn đỉnh. Mọi cặp giữa hai hàng được nối, thêm hai cạnh trong hàng trên và một cạnh trong hàng dưới. Bên phải: 70 chấm xếp thành các cột theo số cạnh của một tập gồm bốn đỉnh. Các cột ứng với 5 và 6 cạnh được đánh dấu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

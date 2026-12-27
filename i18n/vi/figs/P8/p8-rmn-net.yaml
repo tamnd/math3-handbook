@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-rmn-net.py in Vietnamese.
 '(a)~radius $\varepsilon$': '(a)~bán kính $\varepsilon$'
 '(b)~radius $\varepsilon/2$': '(b)~bán kính $\varepsilon/2$'
+alt:
+  p8-rmn-net: 'Hai phần với cùng các điểm của hình tròn đơn vị. (a) Các hình tròn bán kính 0.5 quanh các điểm chồng lên nhau và phủ hình tròn đơn vị. (b) Các hình tròn bán kính 0.25 quanh các điểm không chồng lên nhau và nằm trong hình tròn nét đứt bán kính 1.25.'

@@ -5296,6 +5296,10 @@ Words that need a choice:
 | list of answers; error pattern; channel with memory; maximum likelihood decoder | danh sách câu trả lời; mẫu lỗi; kênh có nhớ; bộ giải mã hợp lý cực đại |
 | encoder; decoder; gap (between a rate and the capacity) | bộ mã hóa; bộ giải mã; khe hở |
 | coupling; total variation | ghép cặp; biến phân toàn phần |
+| joint equipartition; dependence testing bound; sphere packing bound (for the exponent) | tính chất phân hoạch đều đồng thời; cận kiểm định sự phụ thuộc; cận xếp cầu, as in D5 |
+| shifted code; coset leader; odds | mã tịnh tiến; đại diện lớp kề; số chênh, as in P2 |
+| polar code; lower group, upper group (of the bits); flip (of a bit) | mã phân cực; nhóm dưới, nhóm trên; lần lật |
+| source-channel code; separated codes; joint encoder, joint decoder | mã nguồn-kênh; các mã tách rời; bộ mã hóa chung, bộ giải mã chung |
 
 Terms that the plan homes, by chapter:
 
@@ -5724,6 +5728,8 @@ Terms that the plan homes, by chapter:
 | 5 | Watson's lemma; optimal truncation; Stokes phenomenon | bổ đề Watson; ngắt tối ưu; hiện tượng Stokes |
 | 6 | Laplace's method; stationary phase expansion; uniform asymptotic expansion | phương pháp Laplace; khai triển pha dừng; khai triển tiệm cận đều |
 | 6 | saddle point of a holomorphic function; path of steepest descent; method of steepest descent for integrals | điểm yên ngựa của hàm chỉnh hình; đường dốc nhất; phương pháp đường dốc nhất cho tích phân |
+| 6 | simple saddle point; direction of steepest descent; cut plane | điểm yên ngựa đơn; hướng dốc nhất; mặt phẳng có vết cắt |
+| 6 | group velocity; action (physics) | vận tốc nhóm; hàm tác dụng |
 | 7 | hypergeometric function; generalized hypergeometric series; confluent hypergeometric function | hàm siêu bội; chuỗi siêu bội tổng quát; hàm siêu bội hợp lưu |
 | 7 | contiguous relation; connection formula; quadratic transformation; Mellin-Barnes integral | hệ thức kề; công thức nối; phép biến đổi bậc hai; tích phân Mellin-Barnes |
 | 8 | orthonormal polynomials of a measure; Christoffel-Darboux formula; Christoffel function | đa thức trực chuẩn của một độ đo; công thức Christoffel-Darboux; hàm Christoffel |
@@ -5795,6 +5801,9 @@ Words that need a choice:
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+| potential (the function q in an equation of Sturm-Liouville type) | hàm thế. Thế vị is the potential of a density in Chapter 5 |
+| max norm; trace ideal; midpoint rule | chuẩn max; iđêan vết; công thức trung điểm |
+| mildly ill posed | đặt không chỉnh ở mức nhẹ |
 | rate of failure, rate of an exponential law; rate of replacements | cường độ, as in P1; tốc độ thay thế |
 | comparison test; argument principle; pairing | tiêu chuẩn so sánh; nguyên lý acgumen, as in N5; phép ghép cặp |
 | slide (of Abel's problem); flux | máng trượt; thông lượng |
@@ -6194,6 +6203,11 @@ Words that need a choice:
 | next element (in a discrete order); neighbors | điểm kề sau; hai điểm kề nhau |
 | dyadic rational number; end point | số nhị phân hữu hạn; điểm biên |
 | suborder; directed family; extension of arithmetic | thứ tự con; họ có hướng; mở rộng số học |
+| amalgam; elementary amalgamation; joint consistency | cấu trúc hợp nhất; phép hợp nhất sơ cấp; tính phi mâu thuẫn chung, with the consistency of F2 |
+| coloring of a graph | cách tô màu |
+| linear extension of an order; invariant order; torsion-free | mở rộng tuyến tính của một thứ tự; thứ tự bất biến; không xoắn, as in A3 |
+| universal sentence; existential sentence; positive sentence | câu phổ dụng; câu tồn tại; câu dương |
+| interpolant | câu nội suy |
 
 Terms that the plan homes, by chapter:
 
@@ -6235,7 +6249,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1 and 3 to 9 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1 to 11 and were compared with the registry and with the Vietnamese pages of A5, D5, D14, P1 and T2. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6304,11 +6318,39 @@ Words that need a choice:
 | hypertree; layer (of a hypertree) | siêu cây; tầng |
 | security category (of NIST); round (of the NIST process) | hạng, hạng an toàn; vòng |
 | certificate chain; learning parity with noise | chuỗi chứng chỉ; học chẵn lẻ có nhiễu |
+| good basis; bad basis; cell (of a basis); tiling | cơ sở tốt; cơ sở xấu; ô; lát kín |
+| transference bounds; successive minima | các cận chuyển đổi, with the English in brackets at the first place; các cực tiểu liên tiếp |
+| disc (of Blichfeldt's lemma) | đĩa, as in T2 |
+| fact 1, 2, 3 (of Section 10.3); Fact A, B, C (of Section 10.8) | điều 1, 2, 3; Kết quả A, B, C. Sự kiện stays the fact of the random oracle model |
+| size condition; Lovász condition; swap | điều kiện kích thước; điều kiện Lovász; đổi chỗ |
+| target point; approximation factor; promise (of a gap problem) | điểm đích; hệ số xấp xỉ; lời hứa |
+| noise; margin; batch (of samples) | nhiễu; khoảng dư; lô mẫu |
+| Gaussian elimination; subset sum; knapsack cipher | phép khử Gauss; bài toán tổng tập con; hệ mã cái túi |
+| hybrid argument; distinguisher; non-negligible | lập luận lai; bộ phân biệt; không phải là không đáng kể |
+| superposition; amplitude; quantum Fourier transform | chồng chập, as in Chapter 6; biên độ; phép biến đổi Fourier lượng tử |
+| predictor; inverter | bộ dự đoán; bộ nghịch đảo |
+| advantage; loss (of a reduction) | lợi thế; độ hao hụt |
+| stretch (of a generator); state; output bit | độ giãn; trạng thái; bit đầu ra |
+| fair bits; uniform | bit cân đối; phân phối đều |
+| hybrid (one distribution of a hybrid argument) | biến lai |
+| inversion game; preimage | trò chơi nghịch đảo; nghịch ảnh |
+| hard-core predicate; decoder (of Goldreich and Levin) | vị từ lõi cứng; bộ giải mã. Here the decoder finds a preimage, it does not decrypt |
+| votes; majority | phiếu; đa số |
+| keyed function; inverse query | hàm có khóa; truy vấn ngược |
+| round function; exchange of the halves | hàm vòng; phép đổi chỗ hai nửa |
+| taps (of a shift register); feedback polynomial | các ô trích; đa thức phản hồi |
+| toy modulus; unit (of the integers modulo $N$) | môđun đồ chơi; phần tử khả nghịch |
+| involution; unpredictable generator | phép đối hợp; bộ sinh không dự đoán được |
+| modulo $N$ | modulo $N$, not theo môđun $N$ |
 
 Terms that the plan homes, by chapter:
 
 | Chapter | English | Vietnamese |
 |---|---|---|
+| 2 | secure pseudorandom generator; one-way function; one-way permutation | bộ sinh giả ngẫu nhiên an toàn; hàm một chiều; hoán vị một chiều |
+| 2 | hard-core bit; next-bit test; Blum-Blum-Shub generator | bit lõi cứng; phép thử bit kế tiếp; bộ sinh Blum-Blum-Shub |
+| 2 | pseudorandom function; GGM tree | hàm giả ngẫu nhiên; cây GGM |
+| 2 | pseudorandom permutation; switching lemma for permutations; Feistel network | hoán vị giả ngẫu nhiên; bổ đề chuyển đổi cho hoán vị; mạng Feistel |
 | 3 | stream cipher; nonce; chosen-plaintext security | mã dòng; số dùng một lần; độ an toàn trước tấn công chọn bản rõ |
 | 3 | block cipher; AES; S-box; branch number | mã khối; AES; hộp S; số nhánh |
 | 3 | cipher block chaining; counter mode | chế độ xích các khối mã; chế độ bộ đếm |
@@ -6342,6 +6384,11 @@ Terms that the plan homes, by chapter:
 | 9 | zero-knowledge proof; proof of knowledge; knowledge extractor | chứng minh không tiết lộ tri thức; chứng minh tri thức; bộ trích xuất tri thức |
 | 9 | commitment scheme; Pedersen commitment; polynomial commitment | lược đồ cam kết; cam kết Pedersen; cam kết đa thức |
 | 9 | Sigma protocol; Fiat-Shamir transform; inner-product argument | giao thức Sigma; phép biến đổi Fiat-Shamir; lập luận tích trong |
+| 10 | dual of a Euclidean lattice; shortest vector problem; closest vector problem | đối ngẫu của một dàn Euclid; bài toán vectơ ngắn nhất; bài toán vectơ gần nhất |
+| 10 | bounded distance decoding problem; LLL algorithm; nearest plane algorithm | bài toán giải mã khoảng cách bị chặn; thuật toán LLL; thuật toán mặt phẳng gần nhất |
+| 10 | short integer solution problem; learning with errors; leftover hash lemma | bài toán nghiệm nguyên ngắn; học với lỗi; bổ đề băm phần dư |
+| 10 | Regev cryptosystem; discrete Gaussian distribution; smoothing parameter | hệ mã hóa Regev; phân phối Gauss rời rạc; tham số làm trơn |
+| 10 | worst-case to average-case reduction | phép quy dẫn từ trường hợp xấu nhất về trường hợp trung bình |
 | 11 | post-quantum cryptography; module learning with errors | mật mã hậu lượng tử; học với lỗi trên môđun |
 | 11 | number-theoretic transform; Fujisaki-Okamoto transform | biến đổi lý thuyết số; phép biến đổi Fujisaki-Okamoto |
 | 11 | Fiat-Shamir with aborts; few-time signature; hybrid key exchange | Fiat-Shamir có hủy; chữ ký dùng vài lần; trao đổi khóa lai |

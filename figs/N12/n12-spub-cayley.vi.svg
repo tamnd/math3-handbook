@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.14pt" height="133.85pt" viewBox="0 0 370.14 133.85">
 <!-- figure n12-spub-cayley from figs/N12/n12-spub-cayley.py, function cayley; fig:spub-cayley -->
-<metadata id="m3-figure">{"name": "n12-spub-cayley", "source": "figs/N12/n12-spub-cayley.py", "function": "cayley", "labels": ["fig:spub-cayley"], "sha256": "092d44ebc9b4a8bb31357b4a8943187464e4fa78865014983f05230dc2d11804", "alt": "Two panels. Left: a horizontal real line from -2 to 5 with the half-line from 0 to the right drawn thick, and dots at -1, 0, 1 and 3. Right: the unit circle; its lower half from -1 through -i to 1 is drawn thick, and dots mark i, -1, -i and 0.8 - 0.6i, the images of -1, 0, 1 and 3. The point 1 on the right of the circle is an open circle."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-cayley", "source": "figs/N12/n12-spub-cayley.py", "function": "cayley", "labels": ["fig:spub-cayley"], "sha256": "092d44ebc9b4a8bb31357b4a8943187464e4fa78865014983f05230dc2d11804", "alt": "Hai phần. Bên trái: đường thẳng thực nằm ngang từ -2 đến 5 với nửa đường thẳng từ 0 sang phải được vẽ đậm, và các chấm tại -1, 0, 1 và 3. Bên phải: đường tròn đơn vị; nửa dưới của nó từ -1 qua -i đến 1 được vẽ đậm, và các chấm đánh dấu i, -1, -i và 0.8 - 0.6i, là ảnh của -1, 0, 1 và 3. Điểm 1 ở bên phải đường tròn là một chấm rỗng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

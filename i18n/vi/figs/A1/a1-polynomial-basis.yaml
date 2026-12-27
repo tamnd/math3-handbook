@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-polynomial-basis.py in Vietnamese.
 (a)~monomials: (a)~các đơn thức
 (b)~Lagrange basis for 0, 1, 2: (b)~cơ sở Lagrange ứng với 0, 1, 2
+alt:
+  a1-polynomial-basis: 'Hai phần gồm các đồ thị. Bên trái: hằng số 1, đường thẳng x và parabol x bình phương. Bên phải: ba parabol L0, L1 và L2; mỗi parabol bằng 1 tại một trong các điểm 0, 1, 2 và bằng 0 tại hai điểm còn lại, được đánh dấu bằng các chấm.'

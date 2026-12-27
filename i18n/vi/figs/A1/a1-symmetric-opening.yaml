@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-symmetric-opening.py in Vietnamese.
 (a)~the unit circle, enlarged: (a)~đường tròn đơn vị, phóng to
 (b)~its image under $S$: (b)~ảnh của nó qua $S$
+alt:
+  a1-symmetric-opening: 'Đường tròn đơn vị và ảnh của nó qua S, một elip có trục dài dọc theo (1, 1) và trục ngắn dọc theo (-1, 1).'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.46pt" height="167.24pt" viewBox="0 0 358.46 167.24">
 <!-- figure f9-absm-axiom-table from figs/F9/f9-absm-axiom-table.py, function axiom_table; fig:absm-axiom-table -->
-<metadata id="m3-figure">{"name": "f9-absm-axiom-table", "source": "figs/F9/f9-absm-axiom-table.py", "function": "axiom_table", "labels": ["fig:absm-axiom-table"], "sha256": "e93080e999c61bd14b67f9ce282e04937b94b1d95160e5fc4ef85dd63a0c91ef", "alt": "A table with nine rows, the axioms, and five columns, the sets V_4, V_omega, V_(omega+omega), H(omega_1) and V_kappa. In V_4 extensionality, foundation, separation and union are true, the other five are false. In V_omega only infinity is false. In V_(omega+omega) only replacement is false. In H(omega_1) only power set is false. In V_kappa all nine are true."}</metadata>
+<metadata id="m3-figure">{"name": "f9-absm-axiom-table", "source": "figs/F9/f9-absm-axiom-table.py", "function": "axiom_table", "labels": ["fig:absm-axiom-table"], "sha256": "e93080e999c61bd14b67f9ce282e04937b94b1d95160e5fc4ef85dd63a0c91ef", "alt": "Một bảng với chín hàng là các tiên đề và năm cột là các tập V_4, V_omega, V_(omega+omega), H(omega_1) và V_kappa. Trong V_4, các tiên đề ngoại diên, chính quy, tách và hợp đúng, năm tiên đề còn lại sai. Trong V_omega, chỉ tiên đề vô hạn sai. Trong V_(omega+omega), chỉ tiên đề thay thế sai. Trong H(omega_1), chỉ tiên đề tập lũy thừa sai. Trong V_kappa, cả chín tiên đề đều đúng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

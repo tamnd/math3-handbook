@@ -1,0 +1,3 @@
+# The words of figs/G17/g17-gend-nested.py in Vietnamese.
+alt:
+  g17-gend-nested: 'Bên trái: các tam giác xếp theo dạng một cây. Một cạnh dẫn từ mỗi góc của một tam giác đến một góc của tam giác khác, và một vạch ngắn tô màu cắt ngang mỗi cạnh này. Bên phải: một cây ở cùng các vị trí. Các điểm đặc có ba cạnh ứng với các tam giác, và các điểm rỗng ở giữa các cạnh có hai cạnh.'

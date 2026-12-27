@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-qfrm-dirichlet-square.py in Vietnamese.
+alt:
+  n12-qfrm-dirichlet-square: 'Sáu hình vuông đơn vị xếp thành hai hàng ba hình. Mỗi hình bị các đường nút đứng và ngang chia thành một bàn cờ gồm các hình chữ nhật tô hai màu theo dấu của hàm riêng: một mảnh với (1, 1), hai mảnh chồng lên nhau với (1, 2), hai mảnh cạnh nhau với (2, 1), bốn mảnh với (2, 2), ba dải ngang với (1, 3) và ba dải đứng với (3, 1). Các trị riêng ghi dưới các hình vuông là 2 pi bình phương, 5 pi bình phương hai lần, 8 pi bình phương và 10 pi bình phương hai lần.'

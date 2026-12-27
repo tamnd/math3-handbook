@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-exchange-step.py in Vietnamese.
 (b)~$\mathbf{u}$ in place of $\mathbf{w}_1$: (b)~$\mathbf{u}$ thế chỗ $\mathbf{w}_1$
+alt:
+  a1-exchange-step: 'Hai phần vẽ cùng một mặt phẳng nghiêng W. Bên trái: các mũi tên w1 và w2 trong mặt phẳng và tổng u của chúng. Bên phải: w1 nay là nét đứt, và các mũi tên u và w2 còn lại; chúng sinh ra cùng mặt phẳng đó.'

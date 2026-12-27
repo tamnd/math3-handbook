@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="133.53pt" viewBox="0 0 377.74 133.53">
 <!-- figure n12-spbd-pvm from figs/N12/n12-spbd-pvm.py, function pvm; fig:spbd-pvm -->
-<metadata id="m3-figure">{"name": "n12-spbd-pvm", "source": "figs/N12/n12-spbd-pvm.py", "function": "pvm", "labels": ["fig:spbd-pvm"], "sha256": "88e3eb8d2c71ea480518fc5822cf24852b99692452c610042dbe5c9d03c4ac45", "alt": "Two panels. Left: a staircase that is 0 up to 0.2, jumps to 1/4, jumps at 0.5 to 3/4, and at 0.9 to 1. Right: a ramp that is 0 for negative lambda, rises in a straight line from 0 to 1 on [0, 1], and stays at 1."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spbd-pvm", "source": "figs/N12/n12-spbd-pvm.py", "function": "pvm", "labels": ["fig:spbd-pvm"], "sha256": "88e3eb8d2c71ea480518fc5822cf24852b99692452c610042dbe5c9d03c4ac45", "alt": "Hai phần. Bên trái: một hàm bậc thang bằng 0 cho tới 0.2, nhảy lên 1/4, rồi tại 0.5 nhảy lên 3/4 và tại 0.9 nhảy lên 1. Bên phải: một đường dốc bằng 0 với lambda âm, tăng theo đường thẳng từ 0 đến 1 trên [0, 1], rồi giữ nguyên ở 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

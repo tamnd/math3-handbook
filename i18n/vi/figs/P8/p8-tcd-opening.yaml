@@ -7,3 +7,5 @@
 '$5{,}100$': '$5100$'
 '(a)~the number of ones': '(a)~số tọa độ bằng $1$'
 '(b)~the distance to $A$ and to $K$': '(b)~khoảng cách đến $A$ và đến $K$'
+alt:
+  p8-tcd-opening: 'Hai phần theo số tọa độ bằng 1 từ 4800 đến 5200. (a) Một đường cong hình chuông có đỉnh tại 5000 và một phần đuôi nhỏ được tô màu từ 5100 trở lên. (b) Hai đường cong bằng 0 cho đến 5000. Đường nét liền tăng như một căn bậc hai đến 10 tại 5100 và đến 14 tại 5200. Đường nét đứt tăng chậm đến 1.4 tại 5100 và đến 2.8 tại 5200. Một đường mảnh thẳng đứng tại 5100 nối hai chấm trên chúng.'
