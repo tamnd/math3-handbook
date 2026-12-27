@@ -43,7 +43,7 @@ $$ (xA + yB)^2 = 2xy\,AB , \quad \int_M AB = 1 . $$
 Vậy các lớp có bình phương $0$ là các bội của $A$ và các bội của $B$. Dạng $\frac{1}{4\pi}(a\sigma \oplus b\sigma)$ có lớp $aA + bB$. Hai nhân tử có các diện tích $a$ và $b$, và với $a, b > 0$ dạng này là symplectic. Thể tích $\int \omega^2/2$ của nó là $ab$. Trong @exr:darb-s2xs2-areas, hai đường thẳng gồm các lớp có bình phương $0$ cho thấy $a$ và $b$ là các bất biến, sai khác thứ tự. Vậy với các thể tích bằng nhau, các dạng vẫn có thể khác nhau.
 :::
 
-Điều kiện của định lý không phải là điều kiện đủ. Cho $M$ là tổng liên thông của ba bản sao của $\mathbb{C}P^2$. Nó là một $4$-đa tạp đóng có một lớp $a$ với $a^2 > 0$. Nó không có dạng symplectic nào. Sự kiện này được phát biểu ở đây mà không chứng minh. Taubes đã chứng tỏ nó bằng các phương trình của Seiberg và Witten [@taubes1994], và [@cannasdasilva2001, Bài 17] cho biết bối cảnh. Các phương pháp của chương này không đủ cho việc đó.
+Điều kiện của định lý không phải là điều kiện đủ. Cho $M$ là tổng liên thông của ba bản sao của $\mathbb{C}P^2$. Nó là một $4$-đa tạp đóng có một lớp $a$ với $a^2 > 0$. Nó không có dạng symplectic nào. Sự kiện này được phát biểu ở đây mà không chứng minh. Taubes đã chứng tỏ nó bằng các phương trình của Seiberg và Witten [@taubes1994], và [@cannasdasilva2001, Lecture 17] cho biết bối cảnh. Các phương pháp của chương này không đủ cho việc đó.
 
 Khi không có tính compact thì không có điều kiện như thế trên lớp: dạng của $\mathbb{R}^{2n}$ là khớp.
 
@@ -83,7 +83,7 @@ Biến $t$ là một nhân tử $S^1$ của $M_{\mathrm{KT}}$. @fig:darb-heisenb
 Theo @thm:covr-orbit, nhóm cơ bản của $M_{\mathrm{KT}}$ là $\Gamma$. Từ @eq:darb-kt-product, hoán tử của $\gamma_{a,b,c,d}$ và $\gamma_{a',b',c',d'}$ là $\gamma_{0,0,ab'-a'b,0}$. Vậy nhóm con hoán tử gồm các ánh xạ $\gamma_{0,0,c,0}$, và thương $\Gamma/[\Gamma, \Gamma]$ là $\mathbb{Z}^3$ với các tọa độ $a$, $b$ và $d$. Hạng của nó lại là $3$. Để so sánh, xuyến $T^4$ có nhóm $\mathbb{Z}^4$ và $b_1 = 4$. Một cách đếm khác là dùng các dạng bất biến. Trong các tổ hợp của $e_1, \dots, e_4$, các tổ hợp đóng là các tổ hợp không có $e_4$, và không tổ hợp nào khác $0$ là khớp.
 :::
 
-Chương 9 định nghĩa các đa tạp Kähler. Đó là các đa tạp phức có một dạng symplectic phù hợp với cấu trúc phức, và các đa tạp con phức của $\mathbb{C}P^n$ là các ví dụ. Chương đó phát biểu rằng $b_1$ là chẵn với một đa tạp Kähler đóng. Vậy $M_{\mathrm{KT}}$ không có dạng Kähler nào. Thurston tìm ra điều này năm 1976 [@thurston1976], và đó là đa tạp symplectic đóng đầu tiên mà người ta biết là không có dạng Kähler nào [@cannasdasilva2001, Bài 17].
+Chương 9 định nghĩa các đa tạp Kähler. Đó là các đa tạp phức có một dạng symplectic phù hợp với cấu trúc phức, và các đa tạp con phức của $\mathbb{C}P^n$ là các ví dụ. Chương đó phát biểu rằng $b_1$ là chẵn với một đa tạp Kähler đóng. Vậy $M_{\mathrm{KT}}$ không có dạng Kähler nào. Thurston tìm ra điều này năm 1976 [@thurston1976], và đó là đa tạp symplectic đóng đầu tiên mà người ta biết là không có dạng Kähler nào [@cannasdasilva2001, Lecture 17].
 
 Còn nhiều đa tạp khác nữa. Mỗi nhóm có trình bày hữu hạn là nhóm cơ bản của một đa tạp symplectic đóng có số chiều $4$. Định lý này của Gompf [@gompf1995] được phát biểu ở đây mà không chứng minh. Nó nói rằng không danh sách nào xếp các $4$-đa tạp symplectic đóng theo nhóm của chúng có thể ngắn.
 

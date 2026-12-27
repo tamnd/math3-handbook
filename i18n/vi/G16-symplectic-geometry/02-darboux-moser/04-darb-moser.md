@@ -85,7 +85,7 @@ $$ \psi_t = \varphi^j_{h(Nt - j)} \circ \varphi^{j-1}_1 \circ \dots \circ \varph
 Vì $h$ là hằng trên $(-\infty, 0]$ và trên $[1, \infty)$, mọi đạo hàm theo $t$ bằng không từ cả hai phía tại mỗi $t_j$. Vậy $\psi_t$ trơn theo $(t, x)$ trên $[0, 1] \times M$.
 :::
 
-Như @fig:darb-segments cho thấy, chứng minh rời khỏi đường $\omega_t$. Vậy phép đẳng luân thỏa mãn $\psi_t^*\omega_t = \omega_0$ tại các thời điểm $t = t_j$, và không thỏa mãn tại các thời điểm ở giữa. Cũng có một phiên bản với phương trình này tại mọi thời điểm. Nó cần các nguyên hàm phụ thuộc trơn vào $t$, và lý thuyết các dạng điều hòa cho các nguyên hàm đó (được phát biểu ở đây, xem [@mcduffsalamon2017, Chương 3]).
+Như @fig:darb-segments cho thấy, chứng minh rời khỏi đường $\omega_t$. Vậy phép đẳng luân thỏa mãn $\psi_t^*\omega_t = \omega_0$ tại các thời điểm $t = t_j$, và không thỏa mãn tại các thời điểm ở giữa. Cũng có một phiên bản với phương trình này tại mọi thời điểm. Nó cần các nguyên hàm phụ thuộc trơn vào $t$, và lý thuyết các dạng điều hòa cho các nguyên hàm đó (được phát biểu ở đây, xem [@mcduffsalamon2017, Chapter 3]).
 
 ::: figure fig:darb-segments {fig=g16-darb-segments width=0.85}
 Các dạng đóng của một lớp, vẽ như một mặt phẳng. Tập tô nền gồm các dạng symplectic. Đường cong là đường $\omega_t$. Các đĩa quanh các điểm của nó nằm trong tập tô nền, và chuỗi các đoạn thẳng từ $\omega_{t_j}$ đến $\omega_{t_{j+1}}$ nằm trong các đĩa.
