@@ -145,17 +145,17 @@ Put $z = t^4$ and $w = t^6 + v$, where $v$ has an order greater than 6 in $t$. T
 :::
 
 ::: solution exr:wprp-circle
-The program takes the power sums $s_m$ from @eq:wprp-power-sums, with the integral replaced by the mean value over $n$ equal steps on the circle. Then it uses @eq:wprp-newton-formulas.
+The program takes the power sums $s_m$ from @eq:wprp-power-sums, with the integral replaced by the mean value over $N$ equal steps on the circle. Then it uses @eq:wprp-newton-formulas.
 
 ```go file=examples/N15/weierstrass/circle.go region=circle
 // Circle returns the coefficients a[1], ..., a[k] at one point z' of the
-// Weierstrass polynomial of f, from n points on the circle |w| = r. Here f
+// Weierstrass polynomial of f, from N points on the circle |w| = r. Here f
 // and df are the function w -> f(z', w) and its derivative.
-func Circle(f, df func(complex128) complex128, k, n int, r float64) []complex128 {
+func Circle(f, df func(complex128) complex128, k, N int, r float64) []complex128 {
     s := make([]complex128, k+1) // the power sums of the zeros
-    for l := range n {
-        w := cmplx.Rect(r, 2*math.Pi*float64(l)/float64(n))
-        t := w * df(w) / f(w) / complex(float64(n), 0)
+    for l := range N {
+        w := cmplx.Rect(r, 2*math.Pi*float64(l)/float64(N))
+        t := w * df(w) / f(w) / complex(float64(N), 0)
         for p := range s {
             s[p] += t
             t *= w
@@ -181,7 +181,7 @@ At $z = 0.1$ the exact values are $a_1 = -0.0663694455$ and $a_2 = 0.1988889407$
 | 16 | $2.1 \cdot 10^{-6}$ | $2.5 \cdot 10^{-7}$ |
 | 32 | $3.4 \cdot 10^{-12}$ | $7.5 \cdot 10^{-13}$ |
 
-Twice as many points give about twice as many correct digits. The reason is a geometric series. For $|\alpha| < 1$ the mean value of $w/(w - \alpha) = \sum_j \alpha^jw^{-j}$ over the $n$ points with $w^n = 1$ is $1 + \alpha^n + \alpha^{2n} + \cdots$. The integral gives $1$. The two zeros have the modulus $0.446$, and $0.446^{32} < 10^{-11}$. The other zeros of $f$ lie far outside of the circle, and they give still smaller errors.
+Twice as many points give about twice as many correct digits. The reason is a geometric series. For $|\alpha| < 1$ the mean value of $w/(w - \alpha) = \sum_j \alpha^jw^{-j}$ over the $N$ points with $w^N = 1$ is $1 + \alpha^N + \alpha^{2N} + \cdots$. The integral gives $1$. The two zeros have the modulus $0.446$, and $0.446^{32} < 10^{-11}$. The other zeros of $f$ lie far outside of the circle, and they give still smaller errors.
 :::
 
 ::: solution exr:wprp-completion
@@ -210,12 +210,12 @@ $$ f(z + y) = f(z) + \sum_j \partial_jf(z) \, y_j + \sum_{a, b} y_ay_b \, q_{ab}
 with functions $q_{ab}$ that are holomorphic near $(0, 0)$, because the terms of degree at least 2 in $y$ are in the ideal of the products $y_ay_b$. Put $y_j = \sum_i \partial_if(z) \, Y_{ij}$. Then
 $$ f(z + y) - f(z) = \sum_{i, j} \partial_if \, \partial_jf \, \left( Y_{ij} + \sum_{a, b} Y_{ia}Y_{jb} \, q_{ab}(z, y) \right) . $$
 So $f(z + y) = g(z)$ holds if for all $i, j$
-$$ Y_{ij} + \sum_{a, b} Y_{ia}Y_{jb} \, q_{ab}\Big( z, \Big( \sum_i \partial_if(z) \, Y_{ij} \Big)_j \Big) = H_{ij}(z) . $$
+$$ Y_{ij} + \sum_{a, b} Y_{ia}Y_{jb} \, q_{ab}\Big( z, \Big( \sum_c \partial_cf(z) \, Y_{ce} \Big)_e \Big) = H_{ij}(z) . $$
 These are $n^2$ equations for the $n^2$ unknowns $Y_{ij}$, holomorphic near $(z, Y) = (0, 0)$. At $(0, 0)$ both sides are $0$, since $H_{ij}(0) = 0$. The derivative with respect to $Y$ at $(0, 0)$ is the identity, because the second term is quadratic in $Y$. By the implicit function theorem (@thm:hsev-inverse) there is a holomorphic solution $Y(z)$ with $Y(0) = 0$.
 
 Put $\varphi(z) = z + y(z)$ with $y_j = \sum_i \partial_if \, Y_{ij}$. Both $\partial_if$ and $Y_{ij}$ are $0$ at $0$, so $y$ has order at least 2 and $\varphi'(0)$ is the identity. By @thm:hsev-inverse $\varphi$ is a holomorphic change of coordinates near $0$. It satisfies $f \circ \varphi = g$.
 
-A sharper result says that the Taylor polynomial of degree $\mu + 1$ is enough. It is Theorem 9.3.3 in the notes of L. Nicolaescu [@nicolaescu2013].
+A sharper result says that the Taylor polynomial of degree $\mu + 1$ is enough. It is Theorem 9.3.3 in the notes of L. Nicolaescu [@nicolaescu2013]. The proof there is different: it uses the flow of a vector field.
 :::
 
 ::: solution exr:wprp-lean-division

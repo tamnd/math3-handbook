@@ -8,13 +8,13 @@ import (
 // region circle
 
 // Circle returns the coefficients a[1], ..., a[k] at one point z' of the
-// Weierstrass polynomial of f, from n points on the circle |w| = r. Here f
+// Weierstrass polynomial of f, from N points on the circle |w| = r. Here f
 // and df are the function w -> f(z', w) and its derivative.
-func Circle(f, df func(complex128) complex128, k, n int, r float64) []complex128 {
+func Circle(f, df func(complex128) complex128, k, N int, r float64) []complex128 {
 	s := make([]complex128, k+1) // the power sums of the zeros
-	for l := range n {
-		w := cmplx.Rect(r, 2*math.Pi*float64(l)/float64(n))
-		t := w * df(w) / f(w) / complex(float64(n), 0)
+	for l := range N {
+		w := cmplx.Rect(r, 2*math.Pi*float64(l)/float64(N))
+		t := w * df(w) / f(w) / complex(float64(N), 0)
 		for p := range s {
 			s[p] += t
 			t *= w

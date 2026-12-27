@@ -21,10 +21,12 @@ $$ \Delta(z') = \prod_{i < j} (w_i(z') - w_j(z'))^2 . $$ {#eq:wprp-discriminant}
 
 For $W = w^2 + a_1w + a_2$ the discriminant is $a_1^2 - 4a_2$. For the function $e^w - 1 - w + z$ of @sec:wprp-opening it is
 $$ \Delta(z) = -8z + \frac{8}{9}z^2 - \frac{16}{405}z^3 + \cdots . $$
-So near $z = 0$ the two zeros are different for $z \ne 0$. For $w^3 + aw + b$ over $\mathcal{O}_2$, with the coordinates $(a, b)$, it is $-4a^3 - 27b^2$ by @prop:cgal-cubic-formula. @fig:wprp-discriminant shows the picture for one variable $z$.
+So near $z = 0$ the two zeros are different for $z \ne 0$. For $w^3 + aw + b$ over $\mathcal{O}_2$, with the coordinates $(a, b)$, it is $-4a^3 - 27b^2$ by @prop:cgal-cubic-formula.
+
+The polynomial $w^3 - 3w + 2z$ is not a Weierstrass polynomial, since for $z = 0$ it is $w^3 - 3w$. But @eq:wprp-discriminant makes sense for each monic polynomial in $z_n$ whose coefficients are holomorphic functions of $z'$. Part 1 holds too, because by Newton's formulas the power sums are polynomials in the coefficients. Part 3 holds with the same proof. @fig:wprp-discriminant shows this example.
 
 ::: figure fig:wprp-discriminant {fig=n15-wprp-discriminant width=0.95}
-The zeros of $W = w^3 - 3w + 2z$ for real $z$, as a curve over the $z$-line. The discriminant is $108(1 - z^2)$. Over $z = 1$ and $z = -1$ two zeros meet. Over each other point the zeros are different, and near it they are holomorphic functions of $z$. For $|z| > 1$ two of them are not real.
+The zeros of $w^3 - 3w + 2z$ for real $z$, as a curve over the $z$-line. The discriminant is $108(1 - z^2)$. Over $z = 1$ and $z = -1$ two zeros meet. Over each other point the zeros are different, and near it they are holomorphic functions of $z$. For $|z| > 1$ two of them are not real.
 :::
 
 ## One turn around the origin
@@ -38,7 +40,7 @@ The zeros of $w^3 - z^2$ during one turn. Left: $z$ goes once around the circle.
 :::
 
 ::: definition def:wprp-puiseux (Puiseux series) {lean="none: convergent Puiseux series are not in Mathlib"}
-A **Puiseux series** in $z$ is an expression $\sum_{j \ge m} c_jz^{j/d}$ with $d \ge 1$, $m \in \mathbb{Z}$ and $c_j \in \mathbb{C}$, where $\sum_{j \ge m} c_jt^j$ converges for small $t \ne 0$. We identify $z^{1/d}$ with $(z^{1/(de)})^e$ for each $e \ge 1$. Its *order* is the least $j/d$ with $c_j \ne 0$.
+A **Puiseux series** in $z$ is an expression $\sum_{j \ge m} c_jz^{j/d}$ with $d \ge 1$, $m \in \mathbb{Z}$ and $c_j \in \mathbb{C}$, where $\sum_{j \ge m} c_jt^j$ converges for small $t \ne 0$. We identify $z^{1/d}$ with $(z^{1/(de)})^e$ for each $e \ge 1$. Its *order* is the least $j/d$ with $c_j \ne 0$, and it is $\infty$ for the series $0$.
 :::
 
 So a Puiseux series is $h(z^{1/d})$ with a function $h$ that is holomorphic near $0$ or has a pole there. At a point $z \ne 0$ there are $d$ values of the root $z^{1/d}$. They give the values $h(\zeta t)$ with $t^d = z$ and $\zeta^d = 1$.
@@ -71,7 +73,7 @@ A Weierstrass polynomial that is not irreducible is a product of irreducible one
 
 ## The Newton polygon
 
-How do we find the first term of a Puiseux series? Take $W = w^3 - 3zw + z^2$. If $w \sim cz^\lambda$ with $c \ne 0$, then the three terms have the orders $3\lambda$, $1 + \lambda$ and $2$. The two smallest orders have to be equal, since otherwise the smallest term has nothing to cancel it. There are two possibilities, $\lambda = \frac12$ and $\lambda = 1$. The Newton polygon shows this for each polynomial. Plot the points $(i, \operatorname{ord} b_i)$ for the coefficients $b_i(z)$ of $w^i$. The lower boundary of their convex hull is the *Newton polygon*, see @fig:wprp-newton.
+How do we find the first term of a Puiseux series? Take $W = w^3 - 3zw + z^2$. If $w \sim cz^\lambda$ with $c \ne 0$, then the three terms have the orders $3\lambda$, $1 + \lambda$ and $2$. The two smallest orders have to be equal, since otherwise the smallest term has nothing to cancel it. There are two possibilities, $\lambda = \frac12$ and $\lambda = 1$. The Newton polygon shows this for each polynomial. Plot the points $(i, \operatorname{ord} b_i)$ for the coefficients $b_i(z)$ of $w^i$. A coefficient $b_i = 0$ gives no point. The lower boundary of their convex hull is the *Newton polygon*, see @fig:wprp-newton.
 
 ::: figure fig:wprp-newton {fig=n15-wprp-newton width=1.0}
 Left: the Newton polygon of $w^3 - 3zw + z^2$. The edge of slope $-\frac12$ belongs to two zeros of order $\frac12$, and the edge of slope $-1$ belongs to one zero of order 1. Right: the polygon of $w^4 - 2z^3w^2 - 4z^5w + z^6 - z^7$ has one edge of slope $-\frac32$. The point $(1, 5)$ lies above it.
@@ -85,7 +87,7 @@ Let $W = \sum_{i = 0}^{k} b_i(z)w^i$ be a Weierstrass polynomial in $\mathcal{O}
 :::
 
 ::: proof
-Order the zeros such that $\lambda_1 \le \dots \le \lambda_k$ for their orders, and let $c_1, \dots, c_k$ be their first coefficients. Up to sign $b_{k - j}$ is the elementary symmetric function $e_j$ of the zeros. Each of its terms has order at least $m_j = \lambda_1 + \dots + \lambda_j$. If $j = k$ or $\lambda_j < \lambda_{j + 1}$, exactly one term has this order, so $\operatorname{ord} b_{k - j} = m_j$. The points $(k - j, m_j)$ are the corners of a convex polygon, whose edge of slope $-\lambda$ has as its length the number of $j$ with $\lambda_j = \lambda$. All points $(i, \operatorname{ord} b_i)$ lie on it or above it, and its vertices are among them. So it is the Newton polygon.
+Order the zeros such that $\lambda_1 \le \dots \le \lambda_k$ for their orders, and let $c_1, \dots, c_k$ be their first coefficients. Up to sign $b_{k - j}$ is the elementary symmetric function $e_j$ of the zeros. Each of its terms has order at least $m_j = \lambda_1 + \dots + \lambda_j$. If $j = k$ or $\lambda_j < \lambda_{j + 1}$, exactly one term has this order, so $\operatorname{ord} b_{k - j} = m_j$. Join the points $(k - j, m_j)$ for $j = 0, \dots, k$. This gives a convex polygonal line, since the $\lambda_j$ do not decrease. Its corners are among the points with $j = 0$, $j = k$ or $\lambda_j < \lambda_{j + 1}$. The length of its edge of slope $-\lambda$ is the number of $j$ with $\lambda_j = \lambda$. All points $(i, \operatorname{ord} b_i)$ lie on the line or above it, and its corners are among them. So it is the Newton polygon.
 
 For part 2 let $\lambda_{q + 1} = \dots = \lambda_{q + l} = \lambda$ be the zeros of order $\lambda$. For $0 \le j \le l$ the coefficient of the order $m_{q + j}$ in $e_{q + j}$ is $c_1 \cdots c_q$ times the elementary symmetric function $e_j(c_{q + 1}, \dots, c_{q + l})$. With the signs, the sum in part 2 is a constant times $\prod_{j = 1}^{l} (X - c_{q + j})$.
 :::

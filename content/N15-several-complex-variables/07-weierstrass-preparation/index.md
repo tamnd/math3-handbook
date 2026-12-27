@@ -28,9 +28,9 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @thm:hsev-equivalent, @thm:hsev-taylor, @thm:hsev-identity, @thm:hsev-maximum, @thm:hsev-weierstrass and @thm:hsev-inverse. The chapter uses nothing else of this book, so you can read it directly after Section 1.6.
+Chapter 1: @lem:hsev-termwise, @thm:hsev-equivalent, @thm:hsev-taylor, @thm:hsev-identity, @thm:hsev-maximum, @thm:hsev-weierstrass and @thm:hsev-inverse. The chapter uses nothing else of this book, so you can read it directly after Section 1.6.
 
-N5: @thm:argp-power-sums, @prop:cif-integral-holomorphic, @prop:cif-zeros-isolated, @thm:laur-riemann-removable, @thm:gz-monodromy, @thm:argp-local-form, @thm:cif-integral-formula.
+N5: @thm:argp-power-sums, @prop:cif-integral-holomorphic, @prop:cif-zeros-isolated, @thm:laur-riemann-removable, @thm:gz-monodromy, @thm:cif-integral-formula.
 
 A4: @prop:ufd-prime-criterion, @prop:noeth-factorization-exists, @cor:noeth-direct-sum, @prop:noeth-fg-module, @thm:pring-division, @thm:pring-ufd, @prop:pring-irreducible-over-fraction-field. A5: @prop:splf-newton-identities, @def:cgal-discriminant, @prop:cgal-cubic-formula, @thm:sepn-multiple-root. A6: @thm:jrad-nakayama.
 

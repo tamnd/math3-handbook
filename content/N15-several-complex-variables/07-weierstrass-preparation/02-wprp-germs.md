@@ -18,7 +18,7 @@ A germ $f$ has a value $f(a)$ at the point $a$, but no value at another point. W
 :::
 
 ::: proof
-1. By @thm:hsev-taylor a function that is holomorphic near $0$ is the sum of its Taylor series in a polydisc. So the series determines the germ. By @thm:hsev-equivalent a convergent power series is a holomorphic function.
+1. By @thm:hsev-taylor a function that is holomorphic near $0$ is the sum of its Taylor series in a polydisc. So the series determines the germ. By @lem:hsev-termwise the sum of a convergent power series is a holomorphic function.
 2. If $fg = 1$, then $f(0)g(0) = 1$. If $f(0) \ne 0$, then $f$ has no zeros near $0$, and $1/f$ is holomorphic there.
 3. By part 2 the germs that are not units form the ideal $\mathfrak{m}_n$. So it contains each ideal other than $\mathcal{O}_n$. Let $f = \sum c_\nu z^\nu$ have only terms of degree $\ge k$, with $k \ge 1$. Give each exponent $\nu$ with $c_\nu \ne 0$ to one exponent $\mu \le \nu$ with $|\mu| = k$. This splits $f$ into finitely many sums $z^\mu g_\mu$. The series $g_\mu$ converges at each point without zero coordinates near $0$ where $f$ converges absolutely, so it converges in a polydisc. Hence $f \in \mathfrak{m}_n^k$, and for $k = 1$ the monomials $z^\mu$ are the coordinates. In the other direction, a product of $k$ germs with the value $0$ at $0$ has no terms of degree less than $k$.
 4. This follows from @eq:wprp-order below.

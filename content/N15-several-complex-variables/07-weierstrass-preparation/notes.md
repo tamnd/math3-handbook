@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Weierstrass called the preparation theorem the "Vorbereitungssatz". It opens a paper on functions of several variables in the second volume of his works [@weierstrass1895]. A footnote there says that he had presented the theorem in his lectures in Berlin since 1860. His proof uses the logarithmic derivative and the power sums of the zeros, as ours does.
+Weierstrass called the preparation theorem the "Vorbereitungssatz". It opens a paper on functions of several variables in the second volume of his works [@weierstrass1895]. A footnote there says that he had presented the theorem repeatedly in his university lectures since 1860. His proof uses the logarithmic derivative and the power sums of the zeros, as ours does.
 
 Puiseux studied the roots of an algebraic equation $f(u, z) = 0$ near a point where some of them become equal. He showed that the roots form systems in which one turn of $z$ moves each root to the next, and that they are convergent series in fractional powers [@puiseux1850]. Our proof of @thm:wprp-puiseux follows this path.
 

@@ -129,12 +129,12 @@ func TestCircle(t *testing.T) {
 	df := func(w complex128) complex128 { return cmplx.Exp(w) - 1 }
 	best := Circle(f, df, 2, 256, 1)
 	for _, c := range []struct {
-		n     int
+		N     int
 		error float64
 	}{{8, 1e-2}, {16, 1e-5}, {32, 1e-10}} {
-		a := Circle(f, df, 2, c.n, 1)
+		a := Circle(f, df, 2, c.N, 1)
 		if e := cmplx.Abs(a[2] - best[2]); e > c.error {
-			t.Errorf("n = %d: error %g", c.n, e)
+			t.Errorf("N = %d: error %g", c.N, e)
 		}
 	}
 	if e := cmplx.Abs(best[1] - (-2*z/3 + 4*z*z/135 + 8*z*z*z/8505)); e > 2e-8 {

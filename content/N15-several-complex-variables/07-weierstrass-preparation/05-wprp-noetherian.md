@@ -55,7 +55,7 @@ A Weierstrass polynomial with coefficients in $\mathbb{C}[z]$ can be irreducible
 ::: example ex:wprp-split (The curve $w^2 = z^2 + z^3$)
 The number of factors of $W = w^2 - z^2 - z^3$ depends on the ring. In $\mathbb{C}[z, w]$ it is irreducible: a factorization would be $(w - a)(w + a)$ with a polynomial $a(z)$ and $a^2 = z^2(1 + z)$, but $1 + z$ is not a square. In $\mathcal{O}_2$ the germ $1 + z$ has the square root $\sqrt{1 + z} = 1 + \frac{z}{2} - \cdots$, and
 $$ w^2 - z^2 - z^3 = \left( w - z\sqrt{1 + z} \right) \left( w + z\sqrt{1 + z} \right) . $$
-Near $0$ the curve in @fig:wprp-split has two branches, $w = \pm(z + \frac{z^2}{2} - \cdots)$. Far from $0$ they are joined in one loop. A germ sees only the crossing.
+Near $0$ the curve in @fig:wprp-split has two branches, $w = \pm(z + \frac{z^2}{2} - \cdots)$. For $z < 0$ they meet again at the point $(-1, 0)$ and form a loop. A germ sees only the crossing.
 :::
 
 ::: figure fig:wprp-split {fig=n15-wprp-split width=0.9}
