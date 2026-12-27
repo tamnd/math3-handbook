@@ -32,7 +32,7 @@ Talbot used the curve $\theta \cot\theta + i\theta$ for $-\pi < \theta < \pi$, w
 $$ s(\theta) = \frac Nt \big( -0.6122 + 0.5017 \, \theta \cot(0.6407 \, \theta) + 0.2645 \, i\theta \big) , \qquad -\pi \le \theta \le \pi , $$ {#eq:lopc-talbot-contour}
 with an even number $N$ of nodes at the midpoints of $N$ equal parts of $[-\pi, \pi]$:
 $$ f(t) \approx \frac{1}{iN} \sum_{k=0}^{N-1} e^{s(\theta_k) t} F(s(\theta_k)) \, s'(\theta_k) , \qquad \theta_k = -\pi + \frac{(2k + 1)\pi}{N} . $$ {#eq:lopc-talbot-rule}
-The contour is finite. Its ends have the real part $-1.358 \, \frac Nt$, so the part that is missing is of the size $e^{-1.36 N}$. The authors choose the constants such that the error of the trapezoidal rule has this size too. For a real $f$ the nodes come in conjugate pairs, and $\frac N2$ values of $F$ are enough.
+The contour is finite. Its ends have the real part $-1.358 \, \frac Nt$, so the part that is missing is of the size $e^{-1.36 N}$. The constants are chosen such that, for an $F$ with all singularities on the negative real axis, the error of the trapezoidal rule has this size too. For a real $f$ the nodes come in conjugate pairs, and $\frac N2$ values of $F$ are enough.
 
 ```go file=examples/N23/laplace/talbot.go region=talbot
 sum := 0.0

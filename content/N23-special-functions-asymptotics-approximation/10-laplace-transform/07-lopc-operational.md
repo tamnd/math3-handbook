@@ -85,7 +85,7 @@ It is also the derivative of $I^{1 - \alpha} g$, almost everywhere.
 ::: proof
 *Uniqueness.* Let $f \in L^1[0, T]$ with $I^\alpha f = g$ almost everywhere. We apply $I^{1 - \alpha}$ to both sides. By @prop:lopc-fractional
 $$ \int_0^t f(u) \, du = I^1 f(t) = I^{1 - \alpha} I^\alpha f(t) = I^{1 - \alpha} g(t) $$ {#eq:lopc-abel-step}
-for almost every $t$. The left side is continuous in $t$, and its derivative is $f(t)$ for almost every $t$ (@thm:ldiff-lebesgue-differentiation). The right side is continuous too, since $g$ is continuous and $I^{1 - \alpha} g(t) = \frac{1}{\Gamma(1 - \alpha)} \int_0^t w^{-\alpha} g(t - w) \, dw$. So @eq:lopc-abel-step holds for every $t$, and $g$ determines $f$ almost everywhere, as the derivative of $I^{1 - \alpha} g$.
+for almost every $t$. The left side is continuous in $t$, and its derivative is $f(t)$ for almost every $t$ (@thm:ldiff-ftc). The right side is continuous too, since $g$ is continuous and $I^{1 - \alpha} g(t) = \frac{1}{\Gamma(1 - \alpha)} \int_0^t w^{-\alpha} g(t - w) \, dw$. So @eq:lopc-abel-step holds for every $t$, and $g$ determines $f$ almost everywhere, as the derivative of $I^{1 - \alpha} g$.
 
 *Existence.* Let $f$ be the function in @eq:lopc-abel-solution. Since $g' \in L^1[0, T]$, the second term is $I^{1 - \alpha} g'$, and it is in $L^1[0, T]$ by @prop:lopc-fractional. The first term is integrable because $\alpha < 1$. For $t > 0$ the substitution $u = tw$ gives
 $$ I^\alpha \Big\{ \frac{u^{-\alpha}}{\Gamma(1 - \alpha)} \Big\}(t) = \frac{1}{\Gamma(\alpha) \Gamma(1 - \alpha)} \int_0^1 (1 - w)^{\alpha - 1} w^{-\alpha} \, dw = 1 , $$ {#eq:lopc-abel-one}
@@ -105,7 +105,7 @@ For $T(h) = T_0 + bh$, for example, $S'(y) = \frac{\sqrt{2\kappa}}{\pi} \big( T_
 
 What is the curve of equal time of descent? Now $T(h) = T_0$ for all $h$, and $S'(y) = \sqrt{2a/y}$ with $a = \frac{\kappa T_0^2}{\pi^2}$. Hence $S(y)^2 = 8ay$. A horizontal coordinate $x$ exists as long as $S'(y) \ge 1$, that is, for $y \le 2a$. The curve is
 $$ x = a (\varphi + \sin\varphi) , \qquad y = a (1 - \cos\varphi) \qquad (0 \le \varphi \le \pi) , $$
-an arch of a cycloid. To check this, note that $dx^2 + dy^2 = 2a^2 (1 + \cos\varphi) \, d\varphi^2 = 4a^2 \cos^2\frac\varphi2 \, d\varphi^2$. So $S = 4a \sin\frac\varphi2$, and $S^2 = 16a^2 \sin^2\frac\varphi2 = 8ay$.
+half an arch of a cycloid. To check this, note that $dx^2 + dy^2 = 2a^2 (1 + \cos\varphi) \, d\varphi^2 = 4a^2 \cos^2\frac\varphi2 \, d\varphi^2$. So $S = 4a \sin\frac\varphi2$, and $S^2 = 16a^2 \sin^2\frac\varphi2 = 8ay$.
 
 @fig:lopc-abel at the start of the chapter shows four beads on this curve. Along the curve the acceleration is $-\kappa \frac{dy}{dS} = -\frac{\kappa}{4a} S$. So $S(t) = S_0 \cos\omega t$ with $\omega = \sqrt{\kappa/(4a)}$, and each bead arrives after the time $\frac{\pi}{2\omega} = \pi \sqrt{a/\kappa} = T_0$.
 :::
@@ -128,7 +128,7 @@ for i := range f {
 
 For $\alpha = \frac12$ and the constant $g = 1$ the solution is $\frac{1}{\sqrt{\pi t}}$. With $n = 100$ intervals on $[0, 1]$ the last value is $0.567028$, and the solution at the middle of the last interval is $0.565605$. The difference is $0.0014$, and with $n = 200$ it is $0.0007$.
 
-Volume N24 studies such equations further, with other kernels and with data that are not absolutely continuous.
+Volume N24 studies such equations further, with other kernels and with data that are not absolutely continuous. It also proves that a slide with a continuous slope and equal times of descent is an arc of a cycloid.
 
 ## The theorem of Titchmarsh
 

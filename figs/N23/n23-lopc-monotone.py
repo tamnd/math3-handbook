@@ -18,7 +18,7 @@ ALT = ("Four curves for s from 0 to 3 and a thin line at the height 0. Two of th
 
 @figure("n23-lopc-monotone", size=(FULL * 0.8, 3.0), aspect="auto", alt=ALT)
 def monotone(c):
-    c.axes(0, 3, -6, 2, xlabel="s", ylabel="", xticks=[1, 2, 3], yticks=[-6, -4, -2, 0, 1, 2], over=0.12, zero="",
+    c.axes(0, 3, -6, 2.4, xlabel="s", ylabel="", xticks=[1, 2, 3], yticks=[-6, -4, -2, 0, 1, 2], over=0.12, zero="",
            origin=(0, -6))
     c.segment((0, 0), (3, 0), color="muted", width=0.6)
     marks = ((0, "F", "series1", 0.25, "below"), (1, "F'", "series2", 0.45, "below"), (2, "F''", "series3", 0.3, "above right"),

@@ -68,7 +68,7 @@ $$ \varphi(t) = \frac{1}{2\pi i} \int_{H_{r,\eta}} e^{ts} \, \frac{F(s)}{s^2} \,
 
 *Two derivatives.* On the loop $|s| \ge r$, and $F$ is bounded by a constant $B$, because it is continuous and tends to 0 at infinity. On the two rays $|e^{ts}| = e^{-t|s|\cos\eta}$. Let $t \ge t_1 > 0$. The derivatives in $t$ of the integrand up to the order 2 are at most $B (1 + r^{-2}) \, e^{-t_1 |s| \cos\eta}$ on the rays, and they are bounded on the arc for bounded $t$. So we can differentiate twice under the integral (@thm:mct-parameter-derivative), and the result is continuous. This gives $\varphi'' = J$ on $(0, \infty)$, with $J$ from @eq:lopc-loop.
 
-*The function $f$.* We have $\varphi' = f_1$, and the derivative of $f_1$ is $f$ almost everywhere (@thm:ldiff-lebesgue-differentiation). So $f = J$ almost everywhere.
+*The function $f$.* We have $\varphi' = f_1$, and the derivative of $f_1$ is $f$ almost everywhere (@thm:ldiff-ftc). So $f = J$ almost everywhere.
 
 *The expansion.* By hypothesis 1 $F$ is bounded for $|s| \ge 1$ in the closed sector. So @thm:asxp-loop applies to $F$ with $c = 0$. It says that $J(t)$ does not depend on $r$, and it gives @eq:lopc-large-time.
 :::
@@ -79,7 +79,7 @@ $$ F(s) = \sum_{n=0}^\infty (-1)^n s^{(n - 1)/2} , \qquad \lambda_n = \frac{n + 
 The remainder after $n$ terms is $\frac{(-1)^n s^{(n-1)/2}}{1 + \sqrt s}$, so the expansion is uniform. The terms with odd $n$ give 0. With $\Gamma(\frac12) = \sqrt\pi$, $\Gamma(-\frac12) = -2\sqrt\pi$ and $\Gamma(-\frac32) = \frac43 \sqrt\pi$ the inverse $f$ satisfies
 $$ f(t) = \frac{1}{\sqrt{\pi t}} - \frac{1}{2\sqrt\pi \, t^{3/2}} + \frac{3}{4\sqrt\pi \, t^{5/2}} + O(t^{-7/2}) \qquad (t \to \infty) . $$
 
-Is $F$ a transform, and of what? Let $f(t) = e^t \operatorname{erfc}(\sqrt t)$. Then $f' = f - \frac{1}{\sqrt{\pi t}}$ and $f(0) = 1$, and $f$ is bounded, because $e^{y^2} \operatorname{erfc}(y) = \frac{2}{\sqrt\pi} \int_0^\infty e^{-w^2 - 2yw} \, dw \le 1$ for $y \ge 0$. So $s F - 1 = F - s^{-1/2}$ for $s > 1$, by @eq:lopc-derivative-rule and @eq:lopc-power. This gives $F = \frac{1 - s^{-1/2}}{s - 1} = \frac{1}{s + \sqrt s}$, and by the identity theorem the formula holds for $\operatorname{Re} s > 0$.
+Is $F$ a transform, and of what? Let $f(t) = e^t \operatorname{erfc}(\sqrt t)$. Then $f' = f - \frac{1}{\sqrt{\pi t}}$ and $f(0) = 1$, and $f$ is bounded, because $e^{y^2} \operatorname{erfc}(y) = \frac{2}{\sqrt\pi} \int_0^\infty e^{-w^2 - 2yw} \, dw \le 1$ for $y \ge 0$. So $s F - 1 = F - s^{-1/2}$ for $s > 1$, by @eq:lopc-derivative-rule and $\int_0^\infty t^{-1/2} e^{-st} \, dt = \sqrt{\pi/s}$. This gives $F = \frac{1 - s^{-1/2}}{s - 1} = \frac{1}{s + \sqrt s}$, and by the identity theorem the formula holds for $\operatorname{Re} s > 0$.
 
 | $t$ | one term | two terms | three terms | $f(t)$ |
 | --- | --- | --- | --- | --- |
