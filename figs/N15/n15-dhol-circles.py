@@ -38,7 +38,7 @@ def circles(a, b):
         c.label(draw(np.array([-1.12]), np.array([1.08]), np.zeros(1))[0], "z", pos="center", size="footnotesize", color="muted")
     a.region(list(map(tuple, FLAT[:-1])), k=0.75, edge="accent", width=1.6)
     a.label((0, 0), r"\hat K_1", pos="center", color="accent")
-    a.label(draw(np.array([1.08]), np.array([-1.02]), np.zeros(1))[0], "K_1", pos="center", size="footnotesize")
+    a.label(draw(np.array([1.11]), np.array([-0.84]), np.zeros(1))[0], "K_1", pos="center", size="footnotesize")
     b.path(FLAT, color="muted", width=0.8, dash="dashed")
     for i in range(0, 144, 9):
         b.segment(FLAT[i], HIGH[i], color="muted", width=0.5)
