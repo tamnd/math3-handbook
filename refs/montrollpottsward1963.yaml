@@ -1,0 +1,12 @@
+key: montrollpottsward1963
+type: article
+authors: [Elliott W. Montroll, Renfrey B. Potts, John C. Ward]
+title: Correlations and spontaneous magnetization of the two-dimensional Ising model
+journal: Journal of Mathematical Physics
+volume: 4
+number: 2
+year: 1963
+pages: 308-322
+doi: 10.1063/1.1703955
+open: false
+note: Writes the correlations of the plane Ising model as Toeplitz determinants and gets the spontaneous magnetization from the strong limit theorem.

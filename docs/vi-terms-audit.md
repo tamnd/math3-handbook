@@ -6279,6 +6279,11 @@ Words that need a choice:
 | infinitely near (hyperreal numbers) | gần nhau vô hạn |
 | under the continuum hypothesis | dưới giả thuyết continuum |
 | coloured box (in a table) | ô được tô màu |
+| test point (Cooper's algorithm) | điểm thử |
+| gap (between intervals) | khe |
+| half-line | nửa đường thẳng |
+| model completion | bổ sung mô hình |
+| to lie strictly between | nằm hẳn giữa |
 
 Terms that the plan homes, by chapter:
 
