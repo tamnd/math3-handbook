@@ -31,7 +31,7 @@ Let $(M, \omega)$ be a symplectic manifold.
 :::
 
 ::: proof
-*Part 1.* Let $g$ be a Riemannian metric on $M$. At each point $x$, @prop:slin-polar-structure gives a compatible structure $J_x = \Phi(g)_x$ on $(T_xM, \omega_x)$. We claim that $\Phi(g)$ is smooth. In a Darboux chart (@thm:darb-darboux) the form $\omega$ is $\omega_0$ at each point, and $g$ is a smooth function of the point with values in the inner products on $\mathbb{R}^{2n}$. The matrix of $J_x$ is the value of a fixed smooth function on $g_x$, by the same proposition. So it is smooth in $x$. Since $M$ has a Riemannian metric (@thm:tlie-metric-exists), $\mathcal{J}(M, \omega)$ is not empty.
+*Part 1.* Let $g$ be a Riemannian metric on $M$. At each point $x$, @prop:slin-polar-structure gives a compatible structure $J_x = \Phi(g)_x$ on $(T_xM, \omega_x)$. We claim that $\Phi(g)$ is smooth. Near each point $x_0$ there are smooth vector fields that are a symplectic basis at each point. To see this, take fields $X_1, \dots, X_{2n}$ with constant coefficients in a chart that are a symplectic basis at $x_0$, in the order $e_1, f_1, e_2, \dots$. Put $e_1 = X_1$ and $f_1 = X_2/\omega(X_1, X_2)$ near $x_0$. Replace each other $X$ by $X - \omega(X, f_1)e_1 + \omega(X, e_1)f_1$, which does not change it at $x_0$. Then go on in the same way with the other fields. In this basis $\omega$ is $\omega_0$ at each point, and $g$ is a smooth function of the point with values in the inner products on $\mathbb{R}^{2n}$. The matrix of $J_x$ is the value of a fixed smooth function on $g_x$, by the same proposition. So it is smooth in $x$. Since $M$ has a Riemannian metric (@thm:tlie-metric-exists), $\mathcal{J}(M, \omega)$ is not empty.
 
 By the chain rule $\Phi$ is continuous in the $C^\infty$ topology, and so is $J \mapsto g_J$. The proposition also says that $\Phi(g_J) = J$. Fix a metric $g_1$. For metrics $g$ and $g_1$ and $0 \le t \le 1$, $(1 - t)g + tg_1$ is a metric. So
 $$ H(t, J) = \Phi\big( (1 - t)\,g_J + t\,g_1 \big) $$ {#eq:jhol-retraction}
@@ -63,7 +63,7 @@ Let $k \ge 1$, and let $v \colon [0, 1]^k \to M$ be continuous. Then there is a 
 :::
 
 ::: proof
-Near each point of $M$ a Darboux chart gives a frame. So we can divide the cube into small equal cubes such that a frame exists over each of them. Order the small cubes by their first index, then by the second, and so on. We add them one after the other. The next small cube $Q$ meets the union of the earlier ones in a set $A$, a union of faces of $Q$ that all contain the lowest corner of $Q$. If $A$ is empty, there is nothing to do. Otherwise there is a continuous $r \colon Q \to A$ with $r = \operatorname{id}$ on $A$.
+Near each point of $M$ there is a frame, by the symplectic bases in the proof of @thm:jhol-compatible. So we can divide the cube into small equal cubes such that a frame exists over each of them. Order the small cubes by their first index, then by the second, and so on. We add them one after the other. The next small cube $Q$ meets the union of the earlier ones in a set $A$, a union of faces of $Q$ that all contain the lowest corner of $Q$. If $A$ is empty, there is nothing to do. Otherwise there is a continuous $r \colon Q \to A$ with $r = \operatorname{id}$ on $A$.
 
 Let $F$ be the frame over the earlier cubes and $G$ a frame over $Q$. On $A$ we have $F = GP$ with a continuous $P \colon A \to \operatorname{Sp}(2n)$. Then $G(\zeta)P(r(\zeta))$ is a frame over $Q$ that equals $F$ on $A$. So $F$ extends to $Q$.
 :::
