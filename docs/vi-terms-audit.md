@@ -5969,7 +5969,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap, slack (of a pair or an edge) and one-tree. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, slack matrix, nonnegative rank, isolation lemma, dual fitting, integrality gap, slack (of a pair or an edge) and one-tree. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6092,7 +6092,33 @@ Words from the pages of Chapter 5, for the later chapters:
 | street; crossing (of streets); one-way street | con phố; giao lộ; phố một chiều |
 | the easy half (of a theorem) | nửa dễ |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds.
+Words from the pages of Chapter 6, for the later chapters:
+
+| English | Vietnamese |
+| --- | --- |
+| perfect matching polytope; matching polytope | đa diện cặp ghép hoàn hảo; đa diện cặp ghép |
+| T-join polyhedron; $T$-cut | tập đa diện T-nối; $T$-lát cắt |
+| edge cover polytope; spanning tree polytope | đa diện phủ cạnh; đa diện cây khung |
+| odd cut inequality; blossom inequality | bất đẳng thức lát cắt lẻ; bất đẳng thức bông hoa |
+| doubly stochastic matrix; permutation matrix | ma trận ngẫu nhiên kép; ma trận hoán vị |
+| mixture (of matchings, of $T$-joins) | tổ hợp lồi |
+| to glue two mixtures at a tight cut | dán hai tổ hợp lồi lại với nhau tại một lát cắt chặt |
+| to shrink a side of a cut | co một phía của lát cắt thành một đỉnh |
+| star of a vertex | hình sao của đỉnh |
+| to leave a vertex free; heaviest, lightest matching | để một đỉnh tự do; cặp ghép nặng nhất, nhẹ nhất |
+| facet of an edge, of a cut | mặt tối đa của cạnh, của lát cắt |
+| up to a factor | sai khác một thừa số |
+| extended formulation; its size; extension complexity | mô tả mở rộng; cỡ của nó; độ phức tạp mở rộng |
+| slack matrix. Its entries are values, so độ hở and not biến bù (which stays for the slack variable of a row) | ma trận độ hở |
+| nonnegative matrix; nonnegative rank | ma trận không âm; hạng không âm |
+| shadow (of a body) | bóng |
+| roof; slope; ridge | mái nhà; mái dốc; nóc |
+| cutting loop; round; pivot | vòng lặp cắt; vòng; phép đổi cơ sở |
+| tolerance | sai số cho phép |
+| isolation lemma; weights isolate a matching; doubtful element | bổ đề cô lập; cách cho trọng số cô lập một cặp ghép; phần tử mập mờ |
+| semidefinite program | bài toán quy hoạch nửa xác định |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt; 5 Cặp ghép và thuật toán Edmonds; 6 Đa diện cặp ghép.
 
 Terms that the plan homes, by chapter:
 

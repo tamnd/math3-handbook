@@ -20,7 +20,7 @@ và số này lẻ, nên ít nhất là 1. @fig:mpol-t-join cho thấy một lá
 Một $T$-nối trong một lưới, vẽ đậm. Các hình vuông tô kín là các đỉnh của $T$. Đường nét đứt đi vòng quanh một tập $U$ có ba đỉnh của $T$.
 :::
 
-Với các $T$-nối, ta tìm một $T$-nối rẻ nhất khi các chi phí $c \ge 0$. Một tập cạnh lớn hơn không gây hại gì, nên ta mô tả mọi điểm nằm trên các tổ hợp lồi của các $T$-nối. **Tập đa diện T-nối** là tập
+Trong các $T$-nối, ta tìm một tập rẻ nhất với các chi phí $c \ge 0$. Một tập cạnh lớn hơn không gây hại gì, nên ta mô tả mọi điểm nằm trên các tổ hợp lồi của các $T$-nối. **Tập đa diện T-nối** là tập
 $$ \operatorname{conv} \{ \chi^J : J \text{ là một } T\text{-nối} \} + \mathbb{R}^E_{\ge 0} . $$ {#eq:mpol-join-polyhedron}
 Nó gồm mọi $x$ mà có một tổ hợp lồi $p$ của các $T$-nối với $p \le x$.
 
@@ -49,7 +49,7 @@ Với khẳng định cuối cùng, $cx \ge cp$ vì $c \ge 0$, và $cp$ là mộ
 :::
 
 ::: example ex:mpol-join-k4 (Một cận từ các hình sao)
-Cho $G = K_4$, $T = V$, và cho mỗi cạnh có chi phí 1. Điểm có $x_e = \frac13$ nằm trong tập đa diện này: các $T$-lát cắt chỉ là bốn hình sao, với giá trị 1. Nó có chi phí 2. Vậy có một $T$-nối có nhiều nhất hai cạnh, và một cặp ghép hoàn hảo là một $T$-nối như thế. Để có một cận dưới, hãy cho mỗi hình sao trong bốn hình sao trọng số $\frac12$. Mỗi cạnh nằm trong hai hình sao, nên nó mang 1. Mỗi $T$-nối gặp mỗi hình sao, nên nó có ít nhất $4 \cdot \frac12 = 2$ cạnh.
+Cho $G = K_4$, $T = V$, và cho mỗi cạnh có chi phí 1. Điểm có $x_e = \frac13$ nằm trong tập đa diện này: các $T$-lát cắt chỉ là bốn hình sao, với giá trị 1. Nó có chi phí 2. Vậy có một $T$-nối có nhiều nhất hai cạnh, và một cặp ghép hoàn hảo là một tập như thế. Để có một cận dưới, hãy cho mỗi hình sao trong bốn hình sao trọng số $\frac12$. Mỗi cạnh nằm trong hai hình sao, nên nó mang 1. Mỗi $T$-nối gặp mỗi hình sao, nên nó có ít nhất $4 \cdot \frac12 = 2$ cạnh.
 :::
 
 Câu cuối cùng của định lý là dạng mà Chương 12 dùng. Ở đó, một nửa của một điểm $x$ từ một bài toán nới lỏng của bài toán người bán hàng thỏa hệ này. Vậy có một $T$-nối có chi phí nhiều nhất là $\frac12 cx$, và không ai phải viết ra tổ hợp lồi.
