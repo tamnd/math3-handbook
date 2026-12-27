@@ -8,7 +8,7 @@ Rückert proved @thm:aset-nullstellensatz in 1933, with the algebra of the ring 
 
 Remmert and Stein asked when the closure of an analytic set is analytic. Their paper of 1953 on the essential singularities of analytic sets has the extension theorem that we state in @sec:aset-remmert [@remmertstein1953]. Remmert's paper of 1957 on holomorphic maps has the theorem on images under proper maps [@remmert1957].
 
-In 1971 Zariski asked whether two reduced germs of hypersurfaces have the same multiplicity if a homeomorphism of the surrounding space carries one to the other. Two preprints from September 2026 give a negative answer. The first has germs with isolated singularities and multiplicities $2$ and $3$, in a dimension divisible by $8$ [@openai2026multtwo]. The second has multiplicities $4$ and $5$ in $\mathbb{C}^4$ [@openai2026multfour]. They are preprints, and we did not check their proofs.
+In 1971 Zariski asked whether two reduced germs of hypersurfaces have the same multiplicity if a homeomorphism of the surrounding space carries one to the other [@zariski1971]. A preprint of OpenAI from 24 September 2026 claims a negative answer, with the multiplicities $2$ and $3$ in a dimension divisible by $8$ [@openai2026multtwo]. A second one from 27 September 2026 claims a negative answer in $\mathbb{C}^4$, with the multiplicities $4$ and $5$ [@openai2026multfour]. The two preprints are not refereed, and we did not check their proofs.
 
 ## Where it goes
 

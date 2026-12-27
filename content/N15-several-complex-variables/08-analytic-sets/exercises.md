@@ -115,7 +115,7 @@ Which graphs $\{(z, g(z))\}$ with an entire function $g : \mathbb{C} \to \mathbb
 :::
 
 ::: exercise exr:aset-lean {level=2 lean=true}
-Let $K \subseteq \mathbb{C}^n$ be compact and connected. Suppose that each coordinate satisfies the maximum principle on $K$: if $|z_j|$ has its maximum over $K$ at $x \in K$, then $z_j$ is constant on $K$ near $x$. Prove in Lean that $K$ has at most one point. Where does this enter in the proof of @prop:aset-compact?
+Let $K \subseteq \mathbb{C}^n$ be compact and connected. Suppose that each coordinate satisfies the maximum principle on $K$: if $|z_j|$ has its maximum over $K$ at $x \in K$, then $z_j$ is constant on $K$ near $x$. Prove in Lean that $K$ has at most one point. Which steps of the proof of @prop:aset-compact can this replace?
 :::
 
 ## Talk about it

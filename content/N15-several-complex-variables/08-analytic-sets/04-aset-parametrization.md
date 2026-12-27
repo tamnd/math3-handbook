@@ -52,6 +52,8 @@ A continuous map is *proper* if the inverse image of each compact set is compact
 ::: theorem thm:aset-parametrization (Local parametrization theorem) {lean="none: rests on lem:aset-coordinates"}
 Let $\mathfrak{p} \subseteq \mathcal{O}_n$ be a prime ideal with $d = \dim \mathcal{O}_n/\mathfrak{p} < n$, and let the coordinates be as in part 2 of @lem:aset-coordinates. Let $A$ be an analytic set in a neighborhood of $0$ with $A_0 = \mathcal{V}(\mathfrak{p})$. Then there are polydiscs $P = P' \times P''$ with center $0$, as small as we like, with $P' \subseteq \mathbb{C}^d$, $P'' \subseteq \mathbb{C}^{n - d}$ and the following properties. We put $P'_\delta = \{z' \in P' : \delta(z') \ne 0\}$, and $A_\delta$ is the part of $A \cap P$ over $P'_\delta$.
 
+*The equations.* The function $\delta$ and the coefficients of all $W_j$ and $Q_j$ are holomorphic on $P'$. The functions $W_j(z', z_j)$ for $j > d$ and $\delta(z') \, z_j - Q_j(z', z_{d + 1})$ for $j > d + 1$ vanish on $A \cap P$. For $z' \in P'$ all zeros of $W_j(z', \cdot)$ are in the disc of $P''$ that belongs to $z_j$.
+
 1. The projection $\pi : A \cap P \to P'$, $\pi(z) = z'$, is proper and onto. Each fiber has at most $k$ points, and $\pi^{-1}(0) = \{0\}$.
 2. $A_\delta$ is the set of all $z$ with $z' \in P'_\delta$ and
 $$ W_{d + 1}(z', z_{d + 1}) = 0 , \qquad z_j = \frac{Q_j(z', z_{d + 1})}{\delta(z')} \quad (j > d + 1) . $$ {#eq:aset-sheets}
@@ -60,18 +62,20 @@ It is a connected complex submanifold of dimension $d$. Each point of $P'_\delta
 4. Let $g \in \mathcal{O}(P')$, not identically $0$. The part of $A_\delta$ over the points with $g(z') \ne 0$ is connected and dense in $A \cap P$ too.
 :::
 
-This is the **local parametrization theorem**. The number $k$ is the *number of sheets*. Part 2 says that $A_\delta \to P'_\delta$ is a covering map with $k$ sheets. For $d = n$ we have $\mathfrak{p} = 0$, and $A$ is a neighborhood of $0$. Then we take $A_\delta = P$, $\delta = 1$ and $k = 1$.
+This is the **local parametrization theorem**. The number $k$ is the *number of sheets*. Part 2 says that $A_\delta \to P'_\delta$ is a covering map with $k$ sheets. For $d = n$ we have $\mathfrak{p} = 0$, and $A$ is a neighborhood of $0$. Then there are no $W_j$ and $Q_j$, and we take a polydisc $P = P'$ in $A$, $A_\delta = P$, $\delta = 1$ and $k = 1$. Parts 1, 3 and 4 hold in this case too, with @cor:hart-connected and @thm:hsev-identity for part 4.
 
 The plan of the proof: over $P'_\delta$ the equations @eq:aset-sheets imply all others, since $\delta^Nf$ is a combination of them for each $f \in \mathfrak{p}$. If $A_\delta$ had two parts, the polynomial $W_{d + 1}$ would be a product. For the density we consider a point of $A$ that is no limit of points of $A_\delta$. A linear form separates it from these limits and gives a function in $\mathfrak{p}$ that is not $0$ at the point.
 
 ::: proof
+*The case $d = 0$.* Here $P'$ is one point. The ring $\mathcal{O}_n/\mathfrak{p}$ has no zero divisors, and it is finite over $\mathbb{C}$. So it is $\mathbb{C}$, and $\mathfrak{p}$ is the maximal ideal. Hence $k = 1$, $W_j = z_j$, $\delta = 1$, $Q_j = 0$, and $A$ is $\{0\}$ near $0$. All claims hold. From now on let $d \ge 1$.
+
 *The choice of $P$.* Let $f_1, \dots, f_m$ generate $\mathfrak{p}$. By @eq:aset-successive-division $f_i$ is modulo $(W_{d + 1}, \dots, W_n)$ a polynomial $F_i \in \mathcal{O}_d[z'']$. We multiply $F_i$ by a power $\delta^N$, replace each $\delta z_j$ with $j > d + 1$ by $Q_j(z_{d + 1})$, and divide by $W_{d + 1}$. The remainder is a polynomial in $z_{d + 1}$ of degree less than $k$. It is in $\mathfrak{p}$, so it is $0$ by the uniqueness in @lem:aset-coordinates. So we have identities of germs
 
 $$ \delta^Nf_i = \sum_{j > d} a_{ij}W_j + \sum_{j > d + 1} b_{ij} (\delta z_j - Q_j) . $$ {#eq:aset-generic-equations}
 
-Next, $\delta^{\deg W_j}W_j(z', Q_j/\delta)$ is for $j > d + 1$ a polynomial in $z_{d + 1}$ over $\mathcal{O}_d$, and $x_{d + 1}$ is a zero of it. So it is a multiple of $W_{d + 1}$ in $\mathcal{O}_d[z_{d + 1}]$. All these identities hold on a polydisc $P_0$ on which all functions are holomorphic and $A = \{f_1 = \dots = f_m = 0\}$. By @lem:wprp-good we choose first small radii $\rho_j$ for $j > d$, then $P'$ such that $P' \times D(0, \rho_j)$ is good for $W_j$ for each $j > d$. With $P'' = \prod_{j > d} D(0, \rho_j)$ the polydisc $P = P' \times P''$ is in $P_0$ and as small as we like.
+Next, $\delta^{\deg W_j}W_j(z', Q_j/\delta)$ is for $j > d + 1$ a polynomial in $z_{d + 1}$ over $\mathcal{O}_d$, and $x_{d + 1}$ is a zero of it. So it is a multiple of $W_{d + 1}$ in $\mathcal{O}_d[z_{d + 1}]$. All these identities hold on a polydisc $P_0$ on which all functions are holomorphic and $A = \{f_1 = \dots = f_m = 0\}$. The germs $W_j$ for $j > d$ and $\delta z_j - Q_j(z_{d + 1})$ for $j > d + 1$ are in $\mathfrak{p}$. So we can take $P_0$ so small that these functions vanish on $A \cap P_0$. By @lem:wprp-good we choose first small radii $\rho_j$ for $j > d$, then $P'$ such that $P' \times D(0, \rho_j)$ is good for $W_j$ for each $j > d$. With $P'' = \prod_{j > d} D(0, \rho_j)$ the polydisc $P = P' \times P''$ is in $P_0$ and as small as we like. This also gives the claims on the equations.
 
-*Part 2, the equations.* On $A \cap P$ all functions of $\mathfrak{p}$ that we have used vanish. So @eq:aset-sheets holds on $A_\delta$. Conversely let $z$ satisfy @eq:aset-sheets. Then $W_j(z', z_j) = 0$ for all $j > d$ by the second identity. All zeros of $W_j(z', \cdot)$ are in $D(0, \rho_j)$, so $z \in P$. By @eq:aset-generic-equations $f_i(z) = 0$ for all $i$, so $z \in A$.
+*Part 2, the equations.* On $A \cap P$ the functions $W_{d + 1}$ and $\delta z_j - Q_j(z_{d + 1})$ vanish. So @eq:aset-sheets holds on $A_\delta$. Conversely let $z$ satisfy @eq:aset-sheets. Then $W_j(z', z_j) = 0$ for all $j > d$ by the second identity. All zeros of $W_j(z', \cdot)$ are in $D(0, \rho_j)$, so $z \in P$. By @eq:aset-generic-equations $f_i(z) = 0$ for all $i$, so $z \in A$.
 
 *Part 2, the sheets.* Let $c' \in P'_\delta$. By @prop:wprp-discriminant there are a ball $U' \subseteq P'_\delta$ around $c'$ and holomorphic functions $h_1, \dots, h_k$ on $U'$ with different values at each point, such that the $h_i(z')$ are the zeros of $W_{d + 1}(z', \cdot)$. So the part of $A_\delta$ over $U'$ is the union of the graphs of the maps
 $$ s_i(z') = \left( h_i(z'), \ \frac{Q_{d + 2}(z', h_i(z'))}{\delta(z')}, \ \dots, \ \frac{Q_n(z', h_i(z'))}{\delta(z')} \right) . $$ {#eq:aset-sections}
@@ -101,7 +105,7 @@ In @thm:aset-parametrization let $f$ be bounded and holomorphic on $P$, and let 
 :::
 
 ::: proof
-For $z' \in P'_\delta$ let $g(z')$ be the product of the $k$ values of $f$ at the points of $A$ over $z'$. It is holomorphic and bounded, so it extends to $P'$ by @thm:hart-riemann. Suppose $g = 0$. Over a small ball $U'$ the product of the $k$ functions $f(z', s_i(z'))$ is $0$, so one of them is $0$. Then $\{f = 0\}$ contains an open part of $A_\delta$. By @lem:aset-identity $f = 0$ on $A_\delta$. As for the functions $h_s$ in the last proof, it follows that the germ of $f$ is in $\mathfrak{p}$. This is a contradiction, so $g$ is not $0$. The other statements are parts 2 and 4 of the theorem.
+For $d = 0$ we have $f(0) \ne 0$ and take $g = 1$. Let $d \ge 1$. For $z' \in P'_\delta$ let $g(z')$ be the product of the $k$ values of $f$ at the points of $A$ over $z'$. It is holomorphic and bounded, so it extends to $P'$ by @thm:hart-riemann. Suppose $g = 0$. Over a small ball $U'$ the product of the $k$ functions $f(z', s_i(z'))$ is $0$, so one of them is $0$. Then $\{f = 0\}$ contains an open part of $A_\delta$. By @lem:aset-identity $f = 0$ on $A_\delta$. As for the functions $h_s$ in the last proof, it follows that the germ of $f$ is in $\mathfrak{p}$. This is a contradiction, so $g$ is not $0$. The other statements are parts 2 and 4 of the theorem.
 :::
 
 ::: check chk:aset-parametrization

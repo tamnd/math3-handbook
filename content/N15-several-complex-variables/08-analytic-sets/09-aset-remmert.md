@@ -28,7 +28,7 @@ The second theorem is about images. In @thm:aset-finite the fibers are finite.
 Let $X$ be an analytic set in an open subset of $\mathbb{C}^N \times \mathbb{P}^M$, and let $D \subseteq \mathbb{C}^m$ be open. If $F : X \to D$ is a proper holomorphic map, then $F(X)$ is an analytic set in $D$.
 :::
 
-Here analytic means analytic in each of the coordinate charts, as for $\mathbb{P}^n$. The theorem holds for all complex spaces $X$, and this is the form in [@remmert1957]. For $M = 0$, that is, for $X \subseteq \mathbb{C}^N$, it says nothing new: a proper map has finite fibers there, by @prop:aset-compact. The new case has compact fibers of positive dimension. An example is the projection $\mathbb{P}^N \times D \to D$ and its restriction to an analytic set. There the theorem says that one can eliminate homogeneous variables.
+Here analytic means analytic in each of the coordinate charts, as for $\mathbb{P}^n$. The theorem holds for all complex spaces $X$ [@remmert1957]. For $M = 0$, that is, for $X \subseteq \mathbb{C}^N$, it says nothing new: a proper map has finite fibers there, by @prop:aset-compact. The new case has compact fibers of positive dimension. An example is the projection $\mathbb{P}^N \times D \to D$ and its restriction to an analytic set. There the theorem says that one can eliminate homogeneous variables.
 
 ::: example ex:aset-image (An image that is not analytic)
 Let $F(z, w) = (z, zw)$ on $\mathbb{C}^2$. The image contains each $(x, y)$ with $x \ne 0$, namely $F(x, y/x)$, and it contains $0$. So

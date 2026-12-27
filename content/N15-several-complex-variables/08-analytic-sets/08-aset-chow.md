@@ -72,7 +72,7 @@ Each analytic set $V \subseteq \mathbb{P}^n$ is the set of common zeros of finit
 The plan of the proof: a cone of dimension $e$ is projected to $\mathbb{C}^e$ along coordinates in which the projection is proper. For a curve in the plane this is the projection from a point (@fig:aset-projection). One more linear coordinate gives a monic equation. Its coefficients are homogeneous and holomorphic, so they are polynomials. All these equations together have no other zeros.
 
 ::: figure fig:aset-projection {fig=n15-aset-projection width=0.9}
-A projection from a point $q$ that is not on the curve $V$. Each line through $q$ meets $V$ in finitely many points, here in two. The two values of a coordinate on the line are the zeros of a polynomial of degree 2, and its coefficients depend on the line.
+A projection from a point $q$ that is not on the curve $V$. Each line through $q$ meets $V$ in finitely many points, here in two. The two values of a coordinate on the line are the zeros of a polynomial of degree 2, and its coefficients depend on the line. The vertical line stands for the $\mathbb{P}^1$ of all lines through $q$, and each hollow point stands for one of them.
 :::
 
 ::: proof

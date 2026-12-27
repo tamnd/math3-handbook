@@ -13,7 +13,7 @@ From now on we say *analytic set*. The books on descriptive set theory use these
 
 The point $a$ runs through $\Omega$ and not only through $A$. So $A$ is closed in $\Omega$: for $a \notin A$ one of the $f_j$ is not $0$ at $a$, and it is not $0$ near $a$. The set $\{(z, 0) : |z| < 1\}$ is analytic in the open set $|z| < 1$ of $\mathbb{C}^2$. It is not analytic in $\mathbb{C}^2$, since it is not closed there. The sets $\emptyset$ and $\Omega$ are analytic, with the functions $1$ and $0$.
 
-For finite unions and intersections we take products and collections of equations: if $A \cap U$ is given by the $f_i$ and $B \cap U$ by the $g_j$, then all $f_ig_j$ together give $(A \cup B) \cap U$. The common zeros of infinitely many functions in $\mathcal{O}(\Omega)$ are an analytic set too, by @cor:wprp-families. Biholomorphic maps take analytic sets to analytic sets.
+For finite unions and intersections we take products and collections of equations: if $A \cap U$ is given by the $f_i$ and $B \cap U$ by the $g_j$, then all $f_ig_j$ together give $(A \cup B) \cap U$. The common zeros of infinitely many functions in $\mathcal{O}(\Omega)$ are an analytic set too, by @cor:wprp-families. For infinite intersections of analytic sets see @exr:aset-intersection. Biholomorphic maps take analytic sets to analytic sets.
 
 ## Germs of sets and their ideals
 

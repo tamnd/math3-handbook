@@ -6,7 +6,8 @@ from mhb.figlib import FULL, figure
 
 VALUES = [(1.0, "$z = 1$"), (0.25, r"$z = \frac14$"), (0.0, "$z = 0$")]
 ALT = ("Three panels with the axes x and y. For z = 1 a solid line rises to the right and a dashed line falls, both "
-       "through 0 with the slope 1. For z = 1/4 both lines are steeper. For z = 0 there is one vertical line.")
+       "through 0, with the slopes 1 and minus 1. For z = 1/4 both lines are steeper. For z = 0 there is one "
+       "vertical line.")
 
 
 @figure("n15-aset-sheets", size=(FULL, 2.0), panels=3, alt=ALT)

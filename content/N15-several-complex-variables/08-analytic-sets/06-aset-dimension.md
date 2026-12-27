@@ -24,7 +24,7 @@ Put $\mathfrak{p}_i = \mathcal{I}(A^i)$. For $i \ne j$ we have $A^i \not\subsete
 
 *1 and 2.* A prime ideal that contains $\mathcal{I}(A_x) = \bigcap_i \mathfrak{p}_i$ contains one of the $\mathfrak{p}_i$. So each chain of prime ideals over $\mathcal{I}(A_x)$ is a chain over some $\mathfrak{p}_i$. Hence $\dim_x A = \max_i \dim \mathcal{O}_{n, x}/\mathfrak{p}_i = \max_i d_i$.
 
-*Regular points.* We choose representatives of the $A^i$ in a neighborhood $U_0$ of $x$ in which $A = A^1 \cup \dots \cup A^s$ and in which the $g_{ij}$ are holomorphic and vanish on $A^j$. For each $i$ let $P_i \subseteq U_0$ be a polydisc as in @thm:aset-parametrization, in coordinates that belong to $i$. By @cor:aset-generic for $G_i$ there is a set $S_i \subseteq A^i \cap P_i$, dense in $A^i \cap P_i$, open in $A^i$, and a connected submanifold of dimension $d_i$, on which $G_i \ne 0$. Near a point of $S_i$ the set $A$ is $A^i$. So
+*Regular points.* We choose representatives of the $A^i$ in a neighborhood $U_0$ of $x$ in which $A = A^1 \cup \dots \cup A^s$ and in which the $g_{ij}$ are holomorphic and vanish on $A^j$. For each $i$ let $P_i$ be a polydisc with $\bar P_i \subseteq U_0$ as in @thm:aset-parametrization, in coordinates that belong to $i$. By @cor:aset-generic for $G_i$ there is a set $S_i \subseteq A^i \cap P_i$, dense in $A^i \cap P_i$, open in $A^i$, and a connected submanifold of dimension $d_i$, on which $G_i \ne 0$. Near a point of $S_i$ the set $A$ is $A^i$. So
 $$ S_i \subseteq \operatorname{Reg} A \text{ with dimension } d_i , \qquad S_1 \cup \dots \cup S_s \text{ is dense in } A \text{ near } x . $$ {#eq:aset-good-parts}
 In particular the regular points are dense in $A$.
 
@@ -59,7 +59,9 @@ The dimension can depend on the point, but not in all ways.
 1. Near $x$ the dimensions at regular points are among the numbers $d_1, \dots, d_s$. So the claim follows from part 3 of @thm:aset-dimension at $y$.
 2. In the polydisc $P$ of @thm:aset-parametrization each neighborhood of a point $y \in A \cap P$ contains points of $A_\delta$. So the regular points near $y$ have the dimension $d$, and $\dim_y A = d$.
 3. The ideal $\mathfrak{p} = \mathcal{I}(A_x)$ is prime, and it is smaller than $\mathcal{I}(B_x)$. We put $\mathfrak{p}$ at the start of a chain of prime ideals over $\mathcal{I}(B_x)$. So $\dim_x A \ge 1 + \dim_x B$.
-4. If $\dim_x A = n$, then some $\mathfrak{p}_i$ is $0$ by @lem:aset-coordinates. Now let all $d_i = n - 1$. Then $\mathfrak{p}_i \ne 0$, and it contains an irreducible germ $p_i$. The ideals $(p_i) \subseteq \mathfrak{p}_i$ are both prime with quotients of dimension $n - 1$, so they are equal. Hence $\mathcal{I}(A_x) = \bigcap_i (p_i) = (p_1 \cdots p_s)$. The converse is part 1 of @thm:aset-hypersurface with @prop:hsam-hypersurface.
+4. If $\dim_x A = n$, then some $\mathfrak{p}_i$ is $0$ by @lem:aset-coordinates. Now let all $d_i = n - 1$. Then $\mathfrak{p}_i \ne 0$, and it contains an irreducible germ $p_i$. The ideals $(p_i) \subseteq \mathfrak{p}_i$ are both prime with quotients of dimension $n - 1$, so they are equal. Hence $\mathcal{I}(A_x) = \bigcap_i (p_i) = (p_1 \cdots p_s)$.
+
+   Conversely let $\mathcal{I}(A_x) = (f)$ with $f \ne 0$ and $f(x) = 0$. The ring is factorial (@thm:wprp-noetherian), and the ideal of a germ is equal to its radical. So $f$ is a unit times a product $p_1 \cdots p_s$ of irreducible germs, none of which is a unit times another. Hence $(f) = \bigcap_i (p_i)$, the ideals $(p_i)$ are prime, and none contains another. By @cor:aset-primes and @lem:aset-dictionary the $\mathcal{V}(p_i)$ are the components of $A_x$, and their ideals are the $(p_i)$. By @prop:hsam-hypersurface they have the dimension $n - 1$.
 :::
 
 ::: example ex:aset-plane-line (A plane and a line)

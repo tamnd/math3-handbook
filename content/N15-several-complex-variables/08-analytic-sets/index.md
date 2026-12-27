@@ -25,7 +25,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @def:hsev-submanifold, @prop:hsev-equations, @thm:hsev-identity, @thm:hsev-inverse, @thm:hsev-maximum. Chapter 2: @thm:hart-riemann, @cor:hart-connected.
+Chapter 1: @def:hsev-submanifold, @prop:hsev-equations, @thm:hsev-equivalent, @thm:hsev-identity, @thm:hsev-inverse, @thm:hsev-maximum. Chapter 2: @thm:hart-riemann, @cor:hart-connected.
 
 Chapter 7, almost all of it: @cor:wprp-families, @lem:wprp-regular, @lem:wprp-good, @thm:wprp-preparation, @thm:wprp-division, @thm:wprp-noetherian, @cor:wprp-dimension, @lem:wprp-factors, @prop:wprp-coprime, @prop:wprp-discriminant, @lem:wprp-hensel, @thm:wprp-noether, @ex:wprp-umbrella, @ex:wprp-split.
 

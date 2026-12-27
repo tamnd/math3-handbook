@@ -47,7 +47,7 @@ At $0$ the set is irreducible, although it has two components at points as near 
 :::
 
 ::: figure fig:aset-sheets {fig=n15-aset-sheets width=1.0 panels=3}
-The real points of the umbrella $x^2 = y^2z$ with $z = 1$, $z = \frac14$ and $z = 0$. The solid line belongs to $x = sy$, the dashed line to $x = -sy$, with $s = \sqrt z$. For $z = 0$ the two lines are one.
+The real points of the umbrella $x^2 = y^2z$ with $z = 1$, $z = \frac14$ and $z = 0$. The solid line belongs to $x = sy$, the dashed line to $x = -sy$, with $s = \sqrt z$. For $z = 0$ the two lines are one. When $z$ goes once around $0$ in $\mathbb{C}$, the number $s$ changes its sign, and the solid and the dashed line change places.
 :::
 
 ## Injective maps

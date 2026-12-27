@@ -246,5 +246,5 @@ theorem subsingleton_of_max {n : ℕ} {K : Set (Fin n → ℂ)}
   rw [hj a ha, hj b hb]
 ```
 
-The proof compiles with Mathlib. In the proof of @prop:aset-compact, $K$ is an irreducible component $A_l$ of the compact set. It is closed in a compact set, so it is compact. It is connected, because it is the closure of the connected set $M_l$. The hypothesis on the maxima is @prop:aset-maximum.
+The proof compiles with Mathlib. The theorem can replace the steps with @lem:aset-identity in the proof of @prop:aset-compact. There $K$ is an irreducible component $A_l$ of the compact set. It is closed in a compact set, so it is compact. It is connected, because it is the closure of the connected set $M_l$. The hypothesis on the maxima is @prop:aset-maximum.
 :::

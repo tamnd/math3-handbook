@@ -16,7 +16,7 @@ The absolute values give $t = 0$. But $0$ is in the component of $1$ and $-1$. W
 :::
 
 ::: figure fig:aset-components {fig=n15-aset-components width=1.0 panels=2}
-Left: the real points of the curve of @ex:aset-ball and the spheres with $R = 0.8$ and $R = 1.2$. Right: the sets $\varphi < R^2$ in the $t$-plane for the same two radii. The smaller one has two parts and the larger one has one.
+Left: the real points of the curve of @ex:aset-ball and the spheres with $R = 0.8$ (solid) and $R = 1.2$ (dashed). Right: the sets $\varphi < R^2$ in the $t$-plane for the same two radii. The smaller one has two parts and the larger one has one.
 :::
 
 The example shows the rule: the components are the closures of the connected parts of $\operatorname{Reg} A$.
@@ -28,7 +28,7 @@ Let $A$ be an analytic set in $\Omega$. Let $M_l$ for $l \in \Lambda$ be the con
 2. No $A_l$ is contained in the union of the others. Each irreducible analytic set $B \subseteq A$ in $\Omega$ is contained in some $A_l$.
 :::
 
-By part 2 the $A_l$ are the only irreducible analytic sets with the union $A$, none of which contains another, if compact sets meet only finitely many of them. They are the *irreducible components* of $A$.
+The $A_l$ are the *irreducible components* of $A$. No other family $\mathcal{F}$ of irreducible analytic sets has the union $A$, if none of its sets contains another and compact sets meet only finitely many of them. By part 2 each set of $\mathcal{F}$ is in some $A_l$. The end of the proof of part 2 also shows that each $A_l$ is in a set of $\mathcal{F}$. So the two families are the same.
 
 ::: proof
 *The sets near one point.* Let $x \in A$, and let $A^1, \dots, A^s$ be the components of the germ $A_x$, with $U_0$, $P_i$ and $S_i$ as in the proof of @thm:aset-dimension. The set $S_i$ is a connected subset of $\operatorname{Reg} A$, so it is in $M_{l(i)}$ for exactly one index $l(i)$. Let $V = P_1 \cap \dots \cap P_s$. We show
@@ -47,7 +47,7 @@ Let $A$ be an analytic set and $x \in A$. Let $f$ be holomorphic in a neighborho
 :::
 
 ::: proof
-It is enough to show this for each component $A^i$ of the germ. We use @thm:aset-parametrization for it, with $x = 0$ and a small $P$. For $z' \in P'_\delta$ let $g(z')$ be the mean of the $k$ values of $f$ at the points of $A^i$ over $z'$. As in the proof of the theorem, $g$ extends to a holomorphic function on $P'$ by @thm:hart-riemann. For $z' \to 0$ all points over $z'$ go to $0$, so $g(0) = f(0)$. Also $|g| \le |f(0)|$. By @thm:hsev-maximum $g$ is the constant $f(0)$. So over each $z' \in P'_\delta$ the mean of $k$ numbers of absolute value at most $|f(0)|$ is $f(0)$. Then all of them are $f(0)$. Hence $f = f(0)$ on $A^i_\delta$, which is dense in $A^i \cap P$.
+It is enough to show this for each component $A^i$ of the germ. If $A^i = \{x\}$, there is nothing to show. In all other cases we use @thm:aset-parametrization for it, with $x = 0$ and a small $P$. For $z' \in P'_\delta$ let $g(z')$ be the mean of the $k$ values of $f$ at the points of $A^i$ over $z'$. As in the proof of the theorem, $g$ extends to a holomorphic function on $P'$ by @thm:hart-riemann. For $z' \to 0$ all points over $z'$ go to $0$, so $g(0) = f(0)$. Also $|g| \le |f(0)|$. By @thm:hsev-maximum $g$ is the constant $f(0)$. So over each $z' \in P'_\delta$ the mean of $k$ numbers of absolute value at most $|f(0)|$ is $f(0)$. Then all of them are $f(0)$. Hence $f = f(0)$ on $A^i_\delta$, which is dense in $A^i \cap P$.
 :::
 
 ::: proposition prop:aset-compact (Compact analytic sets are finite) {lean="none: rests on prop:aset-maximum"}
@@ -58,7 +58,7 @@ Let $A$ be an analytic set in an open set $\Omega \subseteq \mathbb{C}^n$. If $A
 Let $A_l$ be an irreducible component. It is compact, so $|z_j|$ has a maximum on $A_l$ at some point $x$. By @prop:aset-maximum the function $z_j$ is a constant $c$ on $A_l$ near $x$. The set $\{z_j = c\}$ is analytic and contains an open part of $M_l$. By @lem:aset-identity it contains $M_l$ and so $A_l$. This holds for $j = 1, \dots, n$. So $A_l$ is one point. The compact set $A$ meets only finitely many components, and it is their union.
 :::
 
-This is a difference to real geometry, where the sphere $x_1^2 + \dots + x_n^2 = 1$ is compact. The complex set with this equation is not bounded.
+This is a difference to real geometry, where the sphere $x_1^2 + \dots + x_n^2 = 1$ is compact. For $n \ge 2$ the complex set with this equation is not bounded.
 
 ## Extension over analytic sets
 
@@ -78,10 +78,12 @@ The set $\Omega \setminus A$ is dense in $\Omega$ by @cor:aset-dimension. So the
 
 2. Let $d = \dim_0 A \le n - 2$. By @thm:wprp-noether, after a linear change of coordinates $\mathcal{I}(A_0)$ contains Weierstrass polynomials $W_{n - 1}$ in $z_{n - 1}$ and $W_n$ in $z_n$ with coefficients that depend on $z_1, \dots, z_d$ only. Choose $\rho > 0$ and then a small polydisc $Q'$ in the variables $z_1, \dots, z_d$ such that for $(z_1, \dots, z_d) \in Q'$ all zeros of the two polynomials have absolute values less than $\frac{\rho}{2}$. Let $Q$ be the polydisc of all $z$ with $(z_1, \dots, z_d) \in Q'$ and $|z_j| < \rho$ for $j > d$. For $\rho$ and $Q'$ small, $f$ is defined on $Q \setminus A$, and $W_{n - 1}$ and $W_n$ vanish on $A \cap Q$. Fix $r$ with $\frac{\rho}{2} < r < \rho$. For $z \in Q$ with $|z_n| < r$ put
 $$ \tilde f(z) = \frac{1}{2\pi i} \int_{|\zeta| = r} \frac{f(z_1, \dots, z_{n - 1}, \zeta)}{\zeta - z_n} \, d\zeta . $$ {#eq:aset-extension}
-The points with $|z_n| = r$ are not in $A$. So the integrand is holomorphic in $z$ and continuous, and $\tilde f$ is holomorphic by @prop:cif-integral-holomorphic in each variable. If $|z_{n - 1}| > \frac{\rho}{2}$, then no point $(z_1, \dots, z_{n - 1}, \zeta)$ with $|\zeta| < \rho$ is in $A$. For these $z$ Cauchy's formula gives $\tilde f(z) = f(z)$. Let $Q_r = \{z \in Q : |z_n| < r\}$. By @cor:hart-connected the set $Q_r \setminus \{W_n = 0\}$ is connected. It is dense in $Q_r \setminus A$, so $Q_r \setminus A$ is connected too. By @thm:hsev-identity $\tilde f = f$ on $Q_r \setminus A$.
+The points with $|z_n| = r$ are not in $A$. So the integrand is holomorphic in $z$, and it is continuous in $z$ and $\zeta$ together. Hence $\tilde f$ is continuous, and by @prop:cif-integral-holomorphic it is holomorphic in each variable. By @thm:hsev-equivalent it is holomorphic. If $|z_{n - 1}| > \frac{\rho}{2}$, then no point $(z_1, \dots, z_{n - 1}, \zeta)$ with $|\zeta| < \rho$ is in $A$. For these $z$ Cauchy's formula gives $\tilde f(z) = f(z)$. Let $Q_r = \{z \in Q : |z_n| < r\}$. By @cor:hart-connected the set $Q_r \setminus \{W_n = 0\}$ is connected. It is dense in $Q_r \setminus A$, so $Q_r \setminus A$ is connected too. By @thm:hsev-identity $\tilde f = f$ on $Q_r \setminus A$.
 :::
 
 For $n = 2$ and $A = \{0\}$ part 2 is a special case of the theorem of Hartogs: a holomorphic function has no isolated singularities in $\mathbb{C}^2$. The bound on the dimension is sharp. The function $1/z$ on $\mathbb{C}^2$ has no extension over the line $z = 0$.
+
+Chapter 10 needs these facts on complex manifolds, and it defines them there: spaces with charts in open sets of $\mathbb{C}^n$ and biholomorphic changes of charts. A subset of a complex manifold is *analytic* if its part in each chart is analytic. Regular points and the dimension are defined near a point, and they do not change under biholomorphic maps. So @thm:aset-global-components and @thm:aset-riemann hold on complex manifolds of dimension $n$ too, with the same proofs. But @prop:aset-compact does not. The space $\mathbb{P}^1$ is compact and infinite, and it is an analytic set in itself.
 
 ::: check chk:aset-global
 1. Find the irreducible components of $\{z^3 = zw^2\}$ in $\mathbb{C}^2$ and in $\{(z, w) : z \ne 0\}$.
