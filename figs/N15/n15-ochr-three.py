@@ -13,7 +13,7 @@ CASES = [
 W, H = 2.6, 1.1
 
 ALT = ("Three rows, each with three boxes for the sheaves F, G and H and arrows from left to right. In the first row "
-       "the box of F is empty, in the second the box of H, in the third the box of G. The full boxes are known. "
+       "the box of F is not shaded, in the second the box of H, in the third the box of G. The shaded boxes are known. "
        "In each box stand the generators or relations that the proof uses.")
 
 

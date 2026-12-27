@@ -32,7 +32,7 @@ So $\mathcal{R}(h_1, \dots, h_p)$ is the image of $\mathcal{R}(g_1, \dots, g_p, 
 The three cases of @thm:ochr-serre. A full box is a sheaf known to be coherent. The second line of a box names the list that the proof takes from this sheaf, or finds for it.
 :::
 
-From now on $X$ is a complex manifold and $\mathcal{A} = \mathcal{O} = \mathcal{O}_X$. Let $\mathcal{F}$ and $\mathcal{G}$ be sheaves of $\mathcal{O}$-modules. The *sheaf tensor product* $\mathcal{F} \otimes \mathcal{G}$ is the sheaf associated with $U \mapsto \mathcal{F}(U) \otimes_{\mathcal{O}(U)} \mathcal{G}(U)$. Its stalks are $\mathcal{F}_x \otimes_{\mathcal{O}_x} \mathcal{G}_x$. The *sheaf Hom* $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ has over $U$ the homomorphisms $\mathcal{F}|_U \to \mathcal{G}|_U$. The *annihilator* $\operatorname{Ann} \mathcal{F} \subseteq \mathcal{O}$ consists of the functions $h$ with $h\mathcal{F} = 0$. For a subsheaf $\mathcal{F} \subseteq \mathcal{G}$ and $g \in \mathcal{O}(X)$ let $(\mathcal{F} : g) \subseteq \mathcal{G}$ be the sheaf of the sections $s$ of $\mathcal{G}$ with $gs \in \mathcal{F}$.
+From now on $X$ is a complex manifold and $\mathcal{A} = \mathcal{O} = \mathcal{O}_X$. Let $\mathcal{F}$ and $\mathcal{G}$ be sheaves of $\mathcal{O}$-modules. The *sheaf tensor product* $\mathcal{F} \otimes \mathcal{G}$ is the sheaf associated with $U \mapsto \mathcal{F}(U) \otimes_{\mathcal{O}(U)} \mathcal{G}(U)$. Its stalks are $\mathcal{F}_x \otimes_{\mathcal{O}_x} \mathcal{G}_x$. The *sheaf Hom* $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ has over $U$ the homomorphisms $\mathcal{F}|_U \to \mathcal{G}|_U$. The *annihilator* $\operatorname{Ann}(\mathcal{F}) \subseteq \mathcal{O}$ consists of the functions $h$ with $h\mathcal{F} = 0$. For a subsheaf $\mathcal{F} \subseteq \mathcal{G}$ and $g \in \mathcal{O}(X)$ let $(\mathcal{F} : g) \subseteq \mathcal{G}$ be the sheaf of the sections $s$ of $\mathcal{G}$ with $gs \in \mathcal{F}$.
 
 ::: corollary cor:ochr-calculus (Rules for coherent sheaves) {lean="none: rests on thm:ochr-serre and thm:ochr-oka"}
 Let $\mathcal{F}$ and $\mathcal{G}$ be coherent sheaves on $X$.
@@ -42,7 +42,7 @@ Let $\mathcal{F}$ and $\mathcal{G}$ be coherent sheaves on $X$.
 3. $\mathcal{F} \oplus \mathcal{G}$ is coherent. If $\mathcal{F}$ and $\mathcal{F}'$ are coherent subsheaves of $\mathcal{G}$, then $\mathcal{F} + \mathcal{F}'$ and $\mathcal{F} \cap \mathcal{F}'$ are coherent.
 4. A sheaf of $\mathcal{O}$-modules is coherent exactly if near each point there is an exact sequence $\mathcal{O}^q \to \mathcal{O}^p \to \mathcal{F} \to 0$.
 5. $\mathcal{F} \otimes \mathcal{G}$ and $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ are coherent. The stalk of $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ at $x$ is $\operatorname{Hom}(\mathcal{F}_x, \mathcal{G}_x)$.
-6. $\operatorname{Ann} \mathcal{F}$ is coherent, with the stalk $\operatorname{Ann} \mathcal{F}_x$ at $x$. For a coherent subsheaf $\mathcal{F} \subseteq \mathcal{G}$ and $g \in \mathcal{O}(X)$ the sheaf $(\mathcal{F} : g)$ is coherent.
+6. $\operatorname{Ann}(\mathcal{F})$ is coherent, with the stalk $\operatorname{Ann}(\mathcal{F}_x)$ at $x$. For a coherent subsheaf $\mathcal{F} \subseteq \mathcal{G}$ and $g \in \mathcal{O}(X)$ the sheaf $(\mathcal{F} : g)$ is coherent.
 7. In the situation of part 6 each point $a \in X$ has a neighborhood $U$ and a number $N_0$ with $(\mathcal{F} : g^N) = (\mathcal{F} : g^{N_0})$ on $U$ for all $N \ge N_0$.
 :::
 
@@ -52,7 +52,7 @@ Let $\mathcal{F}$ and $\mathcal{G}$ be coherent sheaves on $X$.
 3. Use $0 \to \mathcal{F} \to \mathcal{F} \oplus \mathcal{G} \to \mathcal{G} \to 0$ and @thm:ochr-serre. The sum $\mathcal{F} + \mathcal{F}'$ is the image of $\mathcal{F} \oplus \mathcal{F}' \to \mathcal{G}$, and $\mathcal{F} \cap \mathcal{F}'$ is the kernel of $\mathcal{F} \to \mathcal{G}/\mathcal{F}'$.
 4. A coherent sheaf has such sequences by @eq:ochr-presentation. Conversely $\mathcal{O}^q$ and $\mathcal{O}^p$ are coherent by @thm:ochr-oka, and part 2 applies to the cokernel.
 5. Near a given point let $\mathcal{F}$ be the cokernel of $M = (M_{ij}) : \mathcal{O}^q \to \mathcal{O}^p$, with generators $s_1, \dots, s_p$. The tensor product of modules is right exact, so $\mathcal{F} \otimes \mathcal{G}$ is the cokernel of $M : \mathcal{G}^q \to \mathcal{G}^p$. Let $V$ be open. A homomorphism $\mathcal{F}|_V \to \mathcal{G}|_V$ is determined by the images $g_i \in \mathcal{G}(V)$ of the $s_i$. A tuple $(g_i)$ belongs to a homomorphism exactly if $\sum_i M_{ij}g_i = 0$ for all $j$. So $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ is the kernel of the transpose $M^T : \mathcal{G}^p \to \mathcal{G}^q$. The same argument for modules shows that the kernel of $M^T : \mathcal{G}_x^p \to \mathcal{G}_x^q$ is $\operatorname{Hom}(\mathcal{F}_x, \mathcal{G}_x)$.
-6. With generators $s_1, \dots, s_p$ near a point, $\operatorname{Ann} \mathcal{F}$ is the kernel of $\mathcal{O} \to \mathcal{F}^p$, $h \mapsto (hs_1, \dots, hs_p)$. Its stalk consists of the germs that annihilate the generators of $\mathcal{F}_x$. The sheaf $(\mathcal{F} : g)$ is the kernel of $\mathcal{G} \to \mathcal{G}/\mathcal{F}$, $s \mapsto gs$.
+6. With generators $s_1, \dots, s_p$ near a point, $\operatorname{Ann}(\mathcal{F})$ is the kernel of $\mathcal{O} \to \mathcal{F}^p$, $h \mapsto (hs_1, \dots, hs_p)$. Its stalk consists of the germs that annihilate the generators of $\mathcal{F}_x$. The sheaf $(\mathcal{F} : g)$ is the kernel of $\mathcal{G} \to \mathcal{G}/\mathcal{F}$, $s \mapsto gs$.
 7. The sheaves $(\mathcal{F} : g^N)$ increase with $N$. The module $\mathcal{G}_a$ is finitely generated over the Noetherian ring $\mathcal{O}_a$, so the chain of the stalks at $a$ becomes constant, say from $N_0$ on. By part 3 of @lem:ochr-near $(\mathcal{F} : g^{N_0}) = (\mathcal{F} : g^{N_0 + 1})$ on a neighborhood $U$ of $a$. Since $(\mathcal{F} : g^{N + 1}) = \bigl((\mathcal{F} : g^N) : g\bigr)$, the chain is constant on $U$ from $N_0$ on.
 :::
 
@@ -62,12 +62,12 @@ A coherent sheaf has a number at each point. The *fiber* of $\mathcal{F}$ at $x$
 Let $\mathcal{F}$ be a coherent sheaf on $X$. Near a given point let it be the cokernel of a matrix $M : \mathcal{O}^q \to \mathcal{O}^p$.
 
 1. Near this point $\dim \mathcal{F}(x) = p - \operatorname{rank} M(x)$. For each $s$ the set $\{x \in X : \dim \mathcal{F}(x) \ge s\}$ is an analytic set in $X$.
-2. The support of $\mathcal{F}$ is the set $\{x : \dim \mathcal{F}(x) \ge 1\}$. It is also the set of the common zeros of the functions in $\operatorname{Ann} \mathcal{F}$. For $p = q$ it is near the point the set $\{\det M = 0\}$.
+2. The support of $\mathcal{F}$ is the set $\{x : \dim \mathcal{F}(x) \ge 1\}$. It is also the set of the common zeros of the functions in $\operatorname{Ann}(\mathcal{F})$. For $p = q$ it is near the point the set $\{\det M = 0\}$.
 :::
 
 ::: proof
 1. The columns of $M$ generate the image of $M$ at $x$. So $\mathcal{F}(x)$ is the quotient of $\mathbb{C}^p = \mathcal{O}_x^p/\mathfrak{m}_x\mathcal{O}_x^p$ by the space of the columns of $M(x)$. Its dimension is $p - \operatorname{rank} M(x)$. It is at least $s$ exactly if $\operatorname{rank} M(x) \le p - s$. For $1 \le s \le p$ this means that all minors of $M$ of size $p - s + 1$ vanish at $x$. For $s \le 0$ the set is everything, and for $s > p$ it is empty. So near each point the set is given by finitely many holomorphic equations.
-2. By Nakayama's lemma $\mathcal{F}_x = 0$ exactly if $\mathcal{F}(x) = 0$. All functions in $(\operatorname{Ann} \mathcal{F})_x = \operatorname{Ann} \mathcal{F}_x$ vanish at $x$ exactly if this ideal is not $\mathcal{O}_x$, that is, exactly if $\mathcal{F}_x \ne 0$. For $p = q$ we have $\operatorname{rank} M(x) < p$ exactly if $\det M(x) = 0$.
+2. By Nakayama's lemma $\mathcal{F}_x = 0$ exactly if $\mathcal{F}(x) = 0$. All functions in $\operatorname{Ann}(\mathcal{F})_x = \operatorname{Ann}(\mathcal{F}_x)$ vanish at $x$ exactly if this ideal is not $\mathcal{O}_x$, that is, exactly if $\mathcal{F}_x \ne 0$. For $p = q$ we have $\operatorname{rank} M(x) < p$ exactly if $\det M(x) = 0$.
 :::
 
 ::: example ex:ochr-support (A sheaf on the cusp)

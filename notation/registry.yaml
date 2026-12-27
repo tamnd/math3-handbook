@@ -6886,6 +6886,8 @@ symbols:
     local:
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the annihilator of a sheaf of modules, a sheaf of ideals'
+      - scope: N15/09-coherent-sheaves
+        meaning: 'the sheaf of the functions that annihilate \mathcal{F}'
   - latex: '._{\mathrm{tors}}'
     meaning: the torsion submodule of a module M over a domain, the set of its torsion elements
     concept: torsion-element
@@ -19940,7 +19942,4 @@ symbols:
   - latex: '\mathcal{I}_A'
     meaning: the ideal sheaf of the analytic set A
     concept: ideal-sheaf-analytic-set
-    volume: N15
-  - latex: '\operatorname{Ann} \mathcal{F}'
-    meaning: 'the sheaf of the functions that annihilate \mathcal{F}'
     volume: N15

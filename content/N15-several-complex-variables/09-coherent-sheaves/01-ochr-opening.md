@@ -33,7 +33,7 @@ Let $\varphi(x) = e^{-1/x}$ for $x > 0$ and $\varphi(x) = 0$ for $x \le 0$. This
 Let $\psi \in J$. By continuity $\psi(0) = 0$, so $\psi = xg$ with a smooth $g$ by @prop:tgt-hadamard. For small $x > 0$ also $g(x) = 0$, so $g \in J$. Hence $J = xJ$. The germ $x$ is in the maximal ideal of the local ring $\mathcal{E}_0$. If $J$ had finitely many generators, then $J = 0$ by Nakayama's lemma (@thm:jrad-nakayama). So $J$ is not finitely generated.
 :::
 
-The curves on the right of @fig:ochr-relations are $\varphi$ and $\varphi(-x)$. From $\psi$ we get the relations $\psi/x, \psi/x^2, \dots$, and none of them is a multiple of the ones before.
+The curves on the right of @fig:ochr-relations are $\varphi$ and $\varphi(-x)$. From $\psi \ne 0$ we get the relations $\psi/x, \psi/x^2, \dots$, and none of them is a multiple of the ones before.
 
 ::: check chk:ochr-opening
 1. Find two relations that generate all relations of the triple $(z, w, z + w)$ at each point of $\mathbb{C}^2$.

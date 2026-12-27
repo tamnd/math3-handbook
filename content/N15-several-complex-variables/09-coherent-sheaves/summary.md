@@ -19,7 +19,7 @@ title: Summary
 | $\mathcal{R}(s_1, \dots, s_p)$ | the sheaf of relations between the sections $s_1, \dots, s_p$ | @sec:ochr-coherent |
 | $(\mathcal{F} : g)$ | the sheaf of the sections $s$ with $gs \in \mathcal{F}$ | @sec:ochr-calculus |
 | $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ | the sheaf of the homomorphisms from $\mathcal{F}$ to $\mathcal{G}$ | @sec:ochr-calculus |
-| $\operatorname{Ann} \mathcal{F}$ | the sheaf of the functions that annihilate $\mathcal{F}$ | @sec:ochr-calculus |
+| $\operatorname{Ann}(\mathcal{F})$ | the sheaf of the functions that annihilate $\mathcal{F}$ | @sec:ochr-calculus |
 | $\mathcal{F}(x)$ | the fiber $\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$ of the sheaf $\mathcal{F}$ at $x$ | @sec:ochr-calculus |
 | $\mathcal{I}_A$ | the ideal sheaf of the analytic set $A$ | @sec:ochr-cartan |
 | $V(\mathcal{I})$ | the zero set of the sheaf of ideals $\mathcal{I}$ | @sec:ochr-cartan |
