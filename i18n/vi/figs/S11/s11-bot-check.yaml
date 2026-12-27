@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-bot-check.py in Vietnamese.
 '(a) $x = 2$: tilts': '(a) $x = 2$: nghiêng'
 '(b) $x = 3$: level': '(b) $x = 3$: thăng bằng'
+alt:
+  s11-bot-check: 'Bên trái, (a), với x bằng 2: đĩa bên trái chứa 10 ô vuông, 3 nhân 2 cộng 4, còn đĩa bên phải chứa 12 ô vuông, 2 cộng 10; cân nghiêng xuống bên phải. Bên phải, (b), với x bằng 3: cả hai đĩa đều chứa 13 ô vuông, và cân thăng bằng.'

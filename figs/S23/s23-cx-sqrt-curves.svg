@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.6pt" height="165.8pt" viewBox="0 0 198.6 165.8">
-<!-- figure s23-cx-sqrt-curves from figs/S23/s23-cx-sqrt-curves.py; fig:cx-sqrt-curves -->
-<metadata id="m3-figure">{"name": "s23-cx-sqrt-curves", "source": "figs/S23/s23-cx-sqrt-curves.py", "function": "", "labels": ["fig:cx-sqrt-curves"], "sha256": "077ce947ecd41a330988d1e2a1bf6b245efd8e542463c6afbf12c61616120c60"}</metadata>
+<!-- figure s23-cx-sqrt-curves from figs/S23/s23-cx-sqrt-curves.py, function tikz; fig:cx-sqrt-curves -->
+<metadata id="m3-figure">{"name": "s23-cx-sqrt-curves", "source": "figs/S23/s23-cx-sqrt-curves.py", "function": "tikz", "labels": ["fig:cx-sqrt-curves"], "sha256": "cdc354c8f45cb63fc215c38a13a73447a4936204d9745993b5f73b0d7d2add0c", "alt": "Axes x and y with two curves of two branches each. The curve x squared minus y squared equals 3 opens to the left and to the right. The curve xy equals 2 lies in the upper right and the lower left. They meet at two marked points, (2, 1) and (minus 2, minus 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

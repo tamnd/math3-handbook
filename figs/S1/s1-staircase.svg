@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.59pt" height="194.41pt" viewBox="0 0 306.59 194.41">
-<!-- figure s1-staircase from figs/S1/s1-staircase.py; fig:staircase -->
-<metadata id="m3-figure">{"name": "s1-staircase", "source": "figs/S1/s1-staircase.py", "function": "", "labels": ["fig:staircase"], "sha256": "4f087c78d0e843efa64ea70f799bbbd59110f4c9d67c8d7877514931ad6690d9"}</metadata>
+<!-- figure s1-staircase from figs/S1/s1-staircase.py, function tikz; fig:staircase -->
+<metadata id="m3-figure">{"name": "s1-staircase", "source": "figs/S1/s1-staircase.py", "function": "tikz", "labels": ["fig:staircase"], "sha256": "a101d830f9871867bc7299bee0caf5eaede64bd8800788658f3ffb4e4ca4c907", "alt": "Ten towers of cubes in a row, like stairs, with 1, 2, 3 and so on up to 10 cubes. The number of cubes stands under each tower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

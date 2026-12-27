@@ -5,6 +5,8 @@ checks the cosine rule |v - u|^2 = |u|^2 + |v|^2 - 2|u||v| cos(theta) with theta
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,12 @@ U = (5, 1)
 V = (2, 3)
 
 
-def tikz() -> str:
+ALT = ("A tinted triangle OAB. The arrow u goes from O to A, the arrow v from O to B, and the coloured arrow v "
+       "minus u from A to B. The angle at O between u and v is marked theta.")
+
+
+@figure("s23-dot-cosine-rule", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     th = math.atan2(V[1], V[0]) - math.atan2(U[1], U[0])
     d = sub(V, U)

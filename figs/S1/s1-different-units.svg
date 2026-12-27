@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.67pt" height="69.68pt" viewBox="0 0 252.67 69.68">
-<!-- figure s1-different-units from figs/S1/s1-different-units.py; fig:different-units -->
-<metadata id="m3-figure">{"name": "s1-different-units", "source": "figs/S1/s1-different-units.py", "function": "", "labels": ["fig:different-units"], "sha256": "099156f7d930f5e63ffdc8c9214f3820163b67f3b5219a2f777a8c483aa88b37"}</metadata>
+<!-- figure s1-different-units from figs/S1/s1-different-units.py, function tikz; fig:different-units -->
+<metadata id="m3-figure">{"name": "s1-different-units", "source": "figs/S1/s1-different-units.py", "function": "tikz", "labels": ["fig:different-units"], "sha256": "2a315ee7b19414de29219a689321ff4d3d1a5fc78b0a649645085c5c383b8098", "alt": "The same ribbon drawn twice. Top, (a): 8 paper clips fit under it, end to end. Bottom, (b): 4 straws fit under it, end to end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

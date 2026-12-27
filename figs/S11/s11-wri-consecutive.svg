@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.2pt" height="120.52pt" viewBox="0 0 193.2 120.52">
-<!-- figure s11-wri-consecutive from figs/S11/s11-wri-consecutive.py; fig:wri-consecutive -->
-<metadata id="m3-figure">{"name": "s11-wri-consecutive", "source": "figs/S11/s11-wri-consecutive.py", "function": "", "labels": ["fig:wri-consecutive"], "sha256": "249d59d13d510383aca5690dc0970d7c607ff10db69f0a093e3ac61f4f9048de"}</metadata>
+<!-- figure s11-wri-consecutive from figs/S11/s11-wri-consecutive.py, function tikz; fig:wri-consecutive -->
+<metadata id="m3-figure">{"name": "s11-wri-consecutive", "source": "figs/S11/s11-wri-consecutive.py", "function": "tikz", "labels": ["fig:wri-consecutive"], "sha256": "943668afdd902ac8a7a290156a40d0ae7e4e2897c480a0427f01d8fd76d5c939", "alt": "Left, (a), 4 plus 5 plus 6: three columns of 4, 5 and 6 squares, marked n, n plus 1 and n plus 2; an arrow goes from the coloured top square of the last column to the top of the first. Right, (b), 3 times 5 equals 15: three columns of 5 squares, each marked n plus 1, with the coloured square on top of the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

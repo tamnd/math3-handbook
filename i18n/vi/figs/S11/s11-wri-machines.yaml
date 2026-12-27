@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-wri-machines.py in Vietnamese.
 '(a) add $3$, then double: $2(n + 3)$': '(a) cộng $3$, rồi gấp đôi: $2(n + 3)$'
 '(b) double, then add $3$: $2n + 3$': '(b) gấp đôi, rồi cộng $3$: $2n + 3$'
+alt:
+  s11-wri-machines: 'Hai hàng máy. (a), cộng 3, rồi gấp đôi: 5 vào máy cộng 3, 8 đi tiếp vào máy nhân 2, và 16 đi ra, 2 nhân với ngoặc n cộng 3. (b), gấp đôi, rồi cộng 3: 5 vào máy nhân 2, 10 đi tiếp vào máy cộng 3, và 13 đi ra, 2n cộng 3.'

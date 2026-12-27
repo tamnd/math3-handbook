@@ -8,12 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 PAIRS = [(6, 4), (5, 5), (3, 7)]
 
 
-def tikz() -> str:
+ALT = ("Three pairs of rows, dark counters above and white counters below. (a) 6 dark and 4 white, the white ones "
+       "far apart, so that both rows are as long as each other. (b) 5 dark and 5 white, the white row longer. (c) "
+       "3 dark and 7 white, the dark ones far apart, so that both rows are as long as each other.")
+
+
+@figure("s1-practice-match", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k, (a, b) in enumerate(PAIRS):
         y = -k * 1.7

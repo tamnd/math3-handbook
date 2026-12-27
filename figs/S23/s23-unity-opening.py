@@ -8,6 +8,8 @@ that the six sides have one length.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -87,7 +89,13 @@ S = 1.7
 N = 6
 
 
-def tikz() -> str:
+ALT = ("A regular hexagon in the unit circle of the complex plane with an arrow from 0 to each corner. The corners "
+       "are 1, omega, omega squared, omega cubed equals minus 1, omega to the power 4 and omega to the power 5, "
+       "counterclockwise.")
+
+
+@figure("s23-unity-opening", alt=ALT)
+def tikz(_canvas) -> str:
     w = cmath.exp(2j * math.pi / N)
     pts = [w ** k for k in range(N)]
     assert all(abs(z ** N - 1) < 1e-12 for z in pts)

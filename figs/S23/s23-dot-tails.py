@@ -6,6 +6,8 @@ AB . BC = -(BA . BC).
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -115,7 +117,14 @@ def angle(p, q):
     return math.degrees(math.acos(inner(p, q) / (math.hypot(*p) * math.hypot(*q))))
 
 
-def tikz() -> str:
+ALT = ("The same triangle ABC twice. Left, (a), tails together, right: arrows go from B to A and from B to C, and "
+       "the angle between them is the angle B of the triangle. Right, (b), head to tail, wrong: arrows go from A "
+       "to B and from B to C; the first is prolonged by a dashed line, and the marked angle outside the triangle "
+       "is 180 degrees minus the angle B.")
+
+
+@figure("s23-dot-tails", alt=ALT)
+def tikz(_canvas) -> str:
     inside = angle(sub(A, B), sub(C, B))
     outer = angle(sub(B, A), sub(C, B))
     assert abs(inside + outer - 180) < 1e-9 and inner(sub(B, A), sub(C, B)) == -inner(sub(A, B), sub(C, B))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.9pt" height="78.02pt" viewBox="0 0 259.9 78.02">
-<!-- figure s11-fra-opening from figs/S11/s11-fra-opening.py; fig:fra-opening -->
-<metadata id="m3-figure">{"name": "s11-fra-opening", "source": "figs/S11/s11-fra-opening.py", "function": "", "labels": ["fig:fra-opening"], "sha256": "2d777696b8420f4a79e533fafdfffd6f697d78d3f2b8f9d3cc5fc758c4b469f4"}</metadata>
+<!-- figure s11-fra-opening from figs/S11/s11-fra-opening.py, function tikz; fig:fra-opening -->
+<metadata id="m3-figure">{"name": "s11-fra-opening", "source": "figs/S11/s11-fra-opening.py", "function": "tikz", "labels": ["fig:fra-opening"], "sha256": "c9bc31be10c1469d43b9c9b46b8ab9dfa68470225820e66fd297dc2995bdb167", "alt": "Một thanh x được chia thành 6 phần bằng nhau. 3 phần đầu được tô màu và ghi x phần 2, Ana. 2 phần tiếp theo có màu xám và ghi x phần 3, Ben. Phần cuối có màu trắng và ghi 10, Chris."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

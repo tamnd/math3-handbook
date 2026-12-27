@@ -4,11 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 N, MORE, TOTAL = 11, 3, 25
 SC = 0.3
 
 
-def tikz() -> str:
+ALT = ("Two bars. The bar of Ana is one part n. The bar of Tom is one part n and a grey part 3. A bracket joins "
+       "both bars and says together 2n plus 3 equals 25.")
+
+
+@figure("s11-wri-opening", alt=ALT)
+def tikz(_canvas) -> str:
     assert N + N + MORE == TOTAL
     out = text(-0.2, 1.25, "Ana", anchor="east") + text(-0.2, 0.3, "Tom", anchor="east")
     c, e1 = bar(0, 0.95, [(N, "n", "x")], scale=SC)

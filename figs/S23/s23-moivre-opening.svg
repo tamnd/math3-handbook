@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.15pt" height="120.22pt" viewBox="0 0 235.15 120.22">
-<!-- figure s23-moivre-opening from figs/S23/s23-moivre-opening.py; fig:moivre-opening -->
-<metadata id="m3-figure">{"name": "s23-moivre-opening", "source": "figs/S23/s23-moivre-opening.py", "function": "", "labels": ["fig:moivre-opening"], "sha256": "04303d70697708cf5c27fa024d4e97d982d78730761780151aeaac936658bc1b"}</metadata>
+<!-- figure s23-moivre-opening from figs/S23/s23-moivre-opening.py, function tikz; fig:moivre-opening -->
+<metadata id="m3-figure">{"name": "s23-moivre-opening", "source": "figs/S23/s23-moivre-opening.py", "function": "tikz", "labels": ["fig:moivre-opening"], "sha256": "43b56feb1abd70c56de084661f2d02ac0615a447e2cacec3d71501aa4c49441a", "alt": "A spiral in the complex plane through the dots 1, 1 plus i and the powers of 1 plus i with the exponents 2 to 8. It turns counterclockwise and moves away from the origin. Dashed lines from the origin to the dots are one eighth of a turn apart, so the dot with the exponent 8 lies again on the positive real axis, far to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

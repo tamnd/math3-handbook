@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.77pt" height="193.79pt" viewBox="0 0 313.77 193.79">
-<!-- figure s11-ine-opening from figs/S11/s11-ine-opening.py; fig:ine-opening -->
-<metadata id="m3-figure">{"name": "s11-ine-opening", "source": "figs/S11/s11-ine-opening.py", "function": "", "labels": ["fig:ine-opening"], "sha256": "c1d6fe806b7e56282556aff71e1ba8c0d7fc9e754e50aef7c12db170e1559d34"}</metadata>
+<!-- figure s11-ine-opening from figs/S11/s11-ine-opening.py, function tikz; fig:ine-opening -->
+<metadata id="m3-figure">{"name": "s11-ine-opening", "source": "figs/S11/s11-ine-opening.py", "function": "tikz", "labels": ["fig:ine-opening"], "sha256": "8170a3a1ae34c0f6999b27e9c8753465eac87d8195c0d04ea2fb42d16237202d", "alt": "A bar chart of heights h in cm: Ana 112, Ben 118, Chen 120, Dara 127 and Eli 135. A level line is marked h at least 120. The bars of Chen, Dara and Eli reach the line and are tinted; the bars of Ana and Ben end below it and are white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

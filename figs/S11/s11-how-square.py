@@ -4,10 +4,18 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U = -5, 5, 0.6
 
 
-def tikz() -> str:
+ALT = ("Two number lines from minus 5 to 5. The upper one, for x equals 3, has one dot at 3. An arrow marked "
+       "square goes down to the lower one, for x squared equals 9, which has dots at 3 and at minus 3; the dot at "
+       "minus 3 has a circle around it and the word new.")
+
+
+@figure("s11-how-square", alt=ALT)
+def tikz(_canvas) -> str:
     s1 = [x for x in range(LO, HI + 1) if x == 3]
     s2 = [x for x in range(LO, HI + 1) if x * x == 9]
     assert s2 == [-3, 3]

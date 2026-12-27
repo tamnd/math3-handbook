@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.54pt" height="107.05pt" viewBox="0 0 263.54 107.05">
-<!-- figure s23-space-diagonal from figs/S23/s23-space-diagonal.py; fig:space-diagonal -->
-<metadata id="m3-figure">{"name": "s23-space-diagonal", "source": "figs/S23/s23-space-diagonal.py", "function": "", "labels": ["fig:space-diagonal"], "sha256": "935980a79b5aca7f34f1f9749510862f6412c7ac37b5cd5aecbefa0c8ac846d4"}</metadata>
+<!-- figure s23-space-diagonal from figs/S23/s23-space-diagonal.py, function tikz; fig:space-diagonal -->
+<metadata id="m3-figure">{"name": "s23-space-diagonal", "source": "figs/S23/s23-space-diagonal.py", "function": "tikz", "labels": ["fig:space-diagonal"], "sha256": "15dbd2897e7e907e4b2cab4423c813652194896233612c98fb9b08508de3cfef", "alt": "The same box twice. Left, (a), on the floor: a tinted right triangle on the floor has the sides 3 and 4, and its longest side from O to Q is 5. Right, (b), standing up: a tinted right triangle stands on OQ equals 5 with the vertical side QP equals 2, and its longest side from O to P is the square root of 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

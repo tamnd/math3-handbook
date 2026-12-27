@@ -5,6 +5,8 @@ dot product 0 with (4, 1) and the same length sqrt(17).
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -109,7 +111,13 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32):
 V = (4, 1)
 
 
-def tikz() -> str:
+ALT = ("A grid with axes x and y and three arrows of the same length from the origin. One ends at (4, 1). The two "
+       "coloured arrows, which end at (minus 1, 4) and at (1, minus 4), point in opposite directions, and each "
+       "makes a right angle with the first.")
+
+
+@figure("s23-dot-turn", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     L, R = (-V[1], V[0]), (V[1], -V[0])
     assert L == (-1, 4) and R == (1, -4)
