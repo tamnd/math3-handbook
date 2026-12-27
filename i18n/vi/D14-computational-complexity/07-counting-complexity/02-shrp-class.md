@@ -1,7 +1,7 @@
 ---
 title: "Đếm chứng chỉ"
 source: content/D14-computational-complexity/07-counting-complexity/02-shrp-class.md
-source_hash: "b75f8454"
+source_hash: "eff97873"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một tập trong $\mathrm{NP}$ hỏi có một chứng chỉ hay không. Bây giờ ta hỏi về số chứng chỉ. Ta đo số này bằng một đa thức và một tập trong $\mathrm{P}$, nên mọi chứng chỉ cho $x$ có cùng một độ dài.
 
 ::: definition def:shrp-class (Lớp #P) {lean="none: Mathlib chưa có lớp nào gồm các hàm đếm"}
-[[sharp-p-class|**Lớp #P**]] là tập tất cả các hàm $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$ mà có một đa thức $q$ và một tập $B \in \mathrm{P}$ sao cho với mọi $x$
+**Lớp #P** là tập tất cả các hàm $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$ mà có một đa thức $q$ và một tập $B \in \mathrm{P}$ sao cho với mọi $x$
 $$ f(x) = \# \{ y \in \{0, 1\}^{q(|x|)} : \langle x, y \rangle \in B \} . $$
 Trong các công thức, ta viết $\mathrm{\#P}$.
 :::
@@ -32,9 +32,9 @@ Một từ không phải là mã của một công thức, một ma trận hay m
 ::: definition def:shrp-reductions (Phép quy dẫn bảo toàn số nghiệm, #P-đầy đủ) {lean="none: Mathlib chưa có phép quy dẫn trong thời gian đa thức giữa các hàm"}
 Cho $f, g \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$.
 
-1. Một [[parsimonious-reduction|**phép quy dẫn bảo toàn số nghiệm**]] từ $f$ về $g$ là một hàm $h$ tính được trong thời gian đa thức và có $f(x) = g(h(x))$ với mọi $x$.
+1. Một **phép quy dẫn bảo toàn số nghiệm** từ $f$ về $g$ là một hàm $h$ tính được trong thời gian đa thức và có $f(x) = g(h(x))$ với mọi $x$.
 2. Một máy *có lời sấm cho* $g$ viết một từ $z$ lên băng câu hỏi, và trong một bước máy nhận được $g(z)$ dưới dạng nhị phân. Lớp các tập mà những máy như vậy quyết định trong thời gian đa thức là $\mathrm{P}^g$. Ta đặt $\mathrm{P}^{\mathrm{\#P}} = \bigcup_{g \in \mathrm{\#P}} \mathrm{P}^g$.
-3. Một hàm $g$ là *#P-khó* nếu với mỗi $f \in \mathrm{\#P}$, có một máy có lời sấm cho $g$ tính $f$ trong thời gian đa thức. Hàm này là [[sharp-p-complete|**#P-đầy đủ**]] nếu ngoài ra $g \in \mathrm{\#P}$.
+3. Một hàm $g$ là *#P-khó* nếu với mỗi $f \in \mathrm{\#P}$, có một máy có lời sấm cho $g$ tính $f$ trong thời gian đa thức. Hàm này là **#P-đầy đủ** nếu ngoài ra $g \in \mathrm{\#P}$.
 :::
 
 Với $g \in \mathrm{\#P}$, có thể thay lời sấm này bằng một lời sấm cho một tập: tập các từ $\langle z, 1^i \rangle$ sao cho chữ số nhị phân thứ $i$ của $g(z)$ là $1$. Vậy ký hiệu này phù hợp với @def:phie-relativized. Tính khó cũng được định nghĩa cho các hàm có giá trị nguyên, với một chữ cái dành cho dấu.

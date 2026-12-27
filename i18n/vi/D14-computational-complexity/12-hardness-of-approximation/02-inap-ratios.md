@@ -1,7 +1,7 @@
 ---
 title: "Tỉ số và sơ đồ"
 source: content/D14-computational-complexity/12-hardness-of-approximation/02-inap-ratios.md
-source_hash: "4a7c6abe"
+source_hash: "c2872232"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,18 +9,18 @@ reviewed_by: ""
 ## Các bài toán có giá trị
 
 ::: definition def:inap-ratio (Bài toán tối ưu NP, tỉ số xấp xỉ, sơ đồ) {lean="none: thư viện này không có các bài toán tối ưu với cận thời gian"}
-Một [[optimization-problem-np|**bài toán tối ưu NP**]] gồm
+Một **bài toán tối ưu NP** gồm
 
 - một tập các thể hiện có thể nhận biết được trong thời gian đa thức,
 - với mỗi thể hiện $x$, một tập các *nghiệm chấp nhận được*, tập này không rỗng. Độ dài của các nghiệm nhiều nhất là một đa thức cố định theo $|x|$, và một thuật toán thời gian đa thức quyết định xem một từ có phải là nghiệm chấp nhận được của $x$ hay không,
 - một giá trị nguyên $c(x, y) \geq 0$ cho mỗi nghiệm chấp nhận được $y$, tính được trong thời gian đa thức,
 - từ “cực đại hóa” hoặc từ “cực tiểu hóa”.
 
-Giá trị tối ưu $\mathrm{opt}(x)$ là giá trị lớn nhất, hoặc nhỏ nhất, của một nghiệm chấp nhận được. Một [[approximation-algorithm|**thuật toán xấp xỉ**]] là một thuật toán thời gian đa thức tìm được một nghiệm chấp nhận được $y$ cho mỗi thể hiện $x$. Thuật toán có [[approximation-ratio|**tỉ số xấp xỉ**]] $\rho$ nếu với mọi $x$
+Giá trị tối ưu $\mathrm{opt}(x)$ là giá trị lớn nhất, hoặc nhỏ nhất, của một nghiệm chấp nhận được. Một **thuật toán xấp xỉ** là một thuật toán thời gian đa thức tìm được một nghiệm chấp nhận được $y$ cho mỗi thể hiện $x$. Thuật toán có **tỉ số xấp xỉ** $\rho$ nếu với mọi $x$
 $$
 c(x, y) \leq \rho \cdot \mathrm{opt}(x) \ \text{(cực tiểu hóa, } \rho \geq 1\text{)}, \qquad c(x, y) \geq \rho \cdot \mathrm{opt}(x) \ \text{(cực đại hóa, } 0 < \rho \leq 1\text{)}.
 $$
-Tỉ số cũng có thể là một hàm của thể hiện, chẳng hạn của số $n$ các thành phố. Một [[polynomial-time-approximation-scheme|**sơ đồ xấp xỉ thời gian đa thức**]] là một thuật toán với đầu vào là $x$ và một số hữu tỉ $\varepsilon \in (0, 1)$. Sơ đồ có tỉ số $1 + \varepsilon$ đối với một bài toán cực tiểu hóa và $1 - \varepsilon$ đối với một bài toán cực đại hóa. Với mỗi $\varepsilon$ cố định, thời gian chạy của sơ đồ nhiều nhất là một đa thức theo $|x|$.
+Tỉ số cũng có thể là một hàm của thể hiện, chẳng hạn của số $n$ các thành phố. Một **sơ đồ xấp xỉ thời gian đa thức** là một thuật toán với đầu vào là $x$ và một số hữu tỉ $\varepsilon \in (0, 1)$. Sơ đồ có tỉ số $1 + \varepsilon$ đối với một bài toán cực tiểu hóa và $1 - \varepsilon$ đối với một bài toán cực đại hóa. Với mỗi $\varepsilon$ cố định, thời gian chạy của sơ đồ nhiều nhất là một đa thức theo $|x|$.
 :::
 
 Có hữu hạn nghiệm, nên giá trị tối ưu tồn tại. Nếu giá trị tối ưu của một bài toán cực tiểu hóa là $0$, thì một thuật toán với tỉ số bất kỳ phải tìm được một nghiệm tốt nhất.

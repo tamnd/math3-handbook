@@ -1,7 +1,7 @@
 ---
 title: "Định lý số nguyên tố cho cấp số cộng"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/06-anpr-asymptotic.md
-source_hash: "ed341aa3"
+source_hash: "d3ace27f"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ \psi(x; q, a) \sim \frac{x}{\varphi(q)} , \qquad \theta(x; q, a) \sim \frac{x
 Vậy $\frac{\pi(x; q, a)}{\pi(x)} \to \frac{1}{\varphi(q)}$.
 :::
 
-Đây là [[prime-number-theorem-progressions|**định lý số nguyên tố cho cấp số cộng**]].
+Đây là **định lý số nguyên tố cho cấp số cộng**.
 
 ::: proof
 *Bước 1: chuỗi.* Đặt $a_n = \Lambda(n)$ nếu $n \equiv a \pmod q$, và $a_n = 0$ nếu không. Khi đó $a_n \ge 0$, và $A(x) = \psi(x; q, a) \le \psi(x) \le 4x$ theo @eq:anpt-psi-bound. Với $\sigma > 1$, lấy đạo hàm của @eq:anpr-log-l ta được $\frac{L'(s, \chi)}{L(s, \chi)} = -\sum \chi(n) \Lambda(n) n^{-s}$. Theo @eq:anch-class-sum

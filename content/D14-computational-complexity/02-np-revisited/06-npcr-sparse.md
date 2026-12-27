@@ -8,14 +8,14 @@ Suppose that $\mathrm{SAT} \le_p S$ for a sparse set $S$ (@def:npcr-tally). Then
 If $\mathrm{P} \neq \mathrm{NP}$, then no sparse set is NP-hard. That is, if $\mathrm{SAT} \le_p S$ for a sparse set $S$, then $\mathrm{P} = \mathrm{NP}$.
 :::
 
-This is [[mahaney-theorem|**Mahaney's theorem**]] [@mahaney1982]. We follow the shorter proof of M. Ogiwara and O. Watanabe [@ogiwarawatanabe1991]. The set $S$ need not be in $\mathrm{NP}$. It is enough that its polynomial exists.
+This is **Mahaney's theorem** [@mahaney1982]. We follow the shorter proof of M. Ogiwara and O. Watanabe [@ogiwarawatanabe1991]. The set $S$ need not be in $\mathrm{NP}$. It is enough that its polynomial exists.
 
 ## Questions about the left side
 
 The assignments for a formula $\varphi$ with $m$ variables are the words in $\{0, 1\}^m$, and we order them from left to right as numbers. One question for $\varphi$ gives only one word in $S$ or outside $S$, and we have nothing to compare. So we ask a question for each assignment.
 
 ::: definition def:npcr-left-set (Left set) {lean="none: not in Mathlib"}
-The [[left-set|**left set**]] $\mathrm{Left}$ of $\mathrm{SAT}$ consists of the pairs $\langle \varphi, a \rangle$ for which $\varphi$ has a satisfying assignment $b \leq a$. Here $\varphi$ is a formula with $m$ variables, and $a, b \in \{0, 1\}^m$ are compared as binary numerals.
+The **left set** $\mathrm{Left}$ of $\mathrm{SAT}$ consists of the pairs $\langle \varphi, a \rangle$ for which $\varphi$ has a satisfying assignment $b \leq a$. Here $\varphi$ is a formula with $m$ variables, and $a, b \in \{0, 1\}^m$ are compared as binary numerals.
 :::
 
 The set $\mathrm{Left}$ is in $\mathrm{NP}$, since $b$ is a certificate. Let $\varphi$ be satisfiable, and let $a^*$ be its leftmost satisfying assignment. Then $\langle \varphi, a \rangle \in \mathrm{Left}$ exactly if $a \geq a^*$. So all answers are no to the left of $a^*$, and all are yes from $a^*$ on, as in @fig:npcr-left-set. We want to find this border.

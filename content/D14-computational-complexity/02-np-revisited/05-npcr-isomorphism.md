@@ -5,7 +5,7 @@ title: Are all NP-complete sets the same set?
 Formulas and graphs look different. But reductions from $\mathrm{SAT}$ to $\mathrm{CLIQUE}$ and back translate each question on one side into a question on the other side. Could $\mathrm{CLIQUE}$ even be $\mathrm{SAT}$ with other names for the words?
 
 ::: definition def:npcr-isomorphic (Isomorphic sets) {lean="none: not in Mathlib"}
-Two sets $A, B \subseteq \{0, 1\}^*$ are [[polynomially-isomorphic-sets|**isomorphic in polynomial time**]] if there is a bijection $h : \{0, 1\}^* \to \{0, 1\}^*$ such that $x \in A$ exactly if $h(x) \in B$, and both $h$ and $h^{-1}$ can be computed in polynomial time.
+Two sets $A, B \subseteq \{0, 1\}^*$ are **isomorphic in polynomial time** if there is a bijection $h : \{0, 1\}^* \to \{0, 1\}^*$ such that $x \in A$ exactly if $h(x) \in B$, and both $h$ and $h^{-1}$ can be computed in polynomial time.
 :::
 
 Two injections in opposite directions give a bijection, by the Schröder-Bernstein theorem (@thm:schroeder-bernstein). L. Berman and J. Hartmanis used this in 1977 [@bermanhartmanis1977]. They made the two reductions injective and joined them as in that theorem. The computation of the bijection needs care, since the proof in F1 follows a chain that can be infinite.
@@ -15,7 +15,7 @@ Two injections in opposite directions give a bijection, by the Schröder-Bernste
 A reduction can map many words to one. We repair this by writing the word $x$ itself into the result, at a place where it can be found again.
 
 ::: definition def:npcr-paddable (Paddable set) {lean="none: not in Mathlib"}
-A set $A$ is a [[paddable-set|**paddable set**]] if there are functions $\mathrm{pad} : \{0, 1\}^* \times \{0, 1\}^* \to \{0, 1\}^*$ and $\mathrm{dec} : \{0, 1\}^* \to \{0, 1\}^*$, both computable in polynomial time, such that for all words $x$ and $y$
+A set $A$ is a **paddable set** if there are functions $\mathrm{pad} : \{0, 1\}^* \times \{0, 1\}^* \to \{0, 1\}^*$ and $\mathrm{dec} : \{0, 1\}^* \to \{0, 1\}^*$, both computable in polynomial time, such that for all words $x$ and $y$
 
 1. $\mathrm{pad}(x, y) \in A$ exactly if $x \in A$;
 2. $|\mathrm{pad}(x, y)| > |x| + |y|$;
@@ -82,7 +82,7 @@ Three chains between two copies of the words, where the height of a dot is the l
 So $\mathrm{SAT}$, $\mathrm{3SAT}$ and $\mathrm{CLIQUE}$ are one set with three names. All other natural NP-complete problems that Berman and Hartmanis checked were paddable too.
 
 ::: remark rem:npcr-conjecture (The isomorphism conjecture)
-The [[berman-hartmanis-conjecture|**isomorphism conjecture of Berman and Hartmanis**]] says that all NP-complete sets are isomorphic to each other in polynomial time. It is open on 24 December 2026. It implies $\mathrm{P} \neq \mathrm{NP}$. For if $\mathrm{P} = \mathrm{NP}$, then the finite set $\{1\}$ is NP-complete, and it is not isomorphic to the infinite set $\mathrm{SAT}$.
+The **isomorphism conjecture of Berman and Hartmanis** says that all NP-complete sets are isomorphic to each other in polynomial time. It is open on 24 December 2026. It implies $\mathrm{P} \neq \mathrm{NP}$. For if $\mathrm{P} = \mathrm{NP}$, then the finite set $\{1\}$ is NP-complete, and it is not isomorphic to the infinite set $\mathrm{SAT}$.
 :::
 
 Many researchers doubt the conjecture. Let $f$ be an injective function that is easy to compute and hard to invert, and that makes no word more than polynomially shorter. Then $f(\mathrm{SAT})$ is NP-complete, but it is not clear how to pad this set. The conjecture implies that no sparse set is NP-complete. For $\mathrm{SAT}$ has exponentially many words of length at most $n$, and $h$ makes words at most polynomially longer. This consequence is a theorem, if $\mathrm{P} \neq \mathrm{NP}$, and we prove it next.

@@ -5,7 +5,7 @@ title: The Lindelöf hypothesis
 The next hypothesis is about size. In 1908 Lindelöf asked how fast $\zeta(\frac12 + it)$ can grow [@lindelof1908]. The convexity bound gives the exponent $\frac14$, and @thm:anex-zeta-half gives $\frac16$.
 
 ::: definition def:anrh-lindelof (Lindelöf hypothesis)
-The [[lindelof-hypothesis|**Lindelöf hypothesis**]] says: for every $\varepsilon > 0$ we have $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$ for $t \ge 1$.
+The **Lindelöf hypothesis** says: for every $\varepsilon > 0$ we have $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$ for $t \ge 1$.
 :::
 
 To compare different lines we define the growth exponent

@@ -7,7 +7,7 @@ D12 defined $\mathrm{NP}$ with certificates. The same class comes from machines 
 ::: definition def:tihi-ntime (Nondeterministic time) {lean="none: Mathlib has no nondeterministic time"}
 A *nondeterministic machine* $N$ is a machine as in @def:tihi-machine with two transition functions $\delta_0$ and $\delta_1$. At each step it may use either one. A word $b_1 b_2 \dots b_t$ over $\{0, 1\}$ fixes the choices of the first $t$ steps. Each sequence of choices gives one *path* of $N$ on $x$, which ends when $N$ halts. At a step where $\delta_0$ and $\delta_1$ agree, both choices give the same path. $N$ *accepts* $x$ if at least one path halts in $q_{\mathrm{acc}}$.
 
-$N$ decides $A$ *in time* $T$ if each path on each input of length $n$ halts after at most $T(n)$ steps, and $N$ accepts exactly the $x \in A$. The [[ntime-class|**class NTIME**]]$(T)$ is the class of all sets that a nondeterministic machine decides in time $c \, T$ for a constant $c$. Moreover $\mathrm{NE} = \bigcup_{c \geq 1} \mathrm{NTIME}(2^{cn})$ and $\mathrm{NEXP} = \bigcup_{k \geq 1} \mathrm{NTIME}(2^{n^k})$.
+$N$ decides $A$ *in time* $T$ if each path on each input of length $n$ halts after at most $T(n)$ steps, and $N$ accepts exactly the $x \in A$. The **class NTIME**$(T)$ is the class of all sets that a nondeterministic machine decides in time $c \, T$ for a constant $c$. Moreover $\mathrm{NE} = \bigcup_{c \geq 1} \mathrm{NTIME}(2^{cn})$ and $\mathrm{NEXP} = \bigcup_{k \geq 1} \mathrm{NTIME}(2^{n^k})$.
 :::
 
 The description of a nondeterministic machine lists both tables. Codes and numbers are as in @sec:tihi-machines, and $N_\alpha$ and $N_i$ are the nondeterministic machines with the code $\alpha$ and with the number $i$.

@@ -1,7 +1,7 @@
 ---
 title: "Các lớp có lời sấm"
 source: content/D14-computational-complexity/04-polynomial-hierarchy/04-phie-oracles.md
-source_hash: "2a0a969b"
+source_hash: "cf0dc79c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một *máy có lời sấm* là một máy của @def:tihi-machine có thêm m�
 3. Một tập $B$ *quy dẫn được về $A$ trong thời gian đa thức*, viết là $B \leq_T^p A$, nếu $B \in \mathrm{P}^A$.
 :::
 
-Đó là [[oracle-complexity-class|**các lớp có lời sấm**]] và [[polynomial-time-turing-reduction|**phép quy dẫn Turing trong thời gian đa thức**]]. Phép quy dẫn này là $\leq_T$ của F5 (@def:ahier-turing-reducible) với một cận thời gian đa thức.
+Đó là **các lớp có lời sấm** và **phép quy dẫn Turing trong thời gian đa thức**. Phép quy dẫn này là $\leq_T$ của F5 (@def:ahier-turing-reducible) với một cận thời gian đa thức.
 
 Một máy có cận thời gian $p(n)$ chỉ hỏi những câu hỏi có độ dài không vượt quá $p(n)$, và số câu hỏi nhiều nhất là $p(n)$.
 

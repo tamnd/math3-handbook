@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra các không điểm tới một độ cao"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/07-anrh-turing.md
-source_hash: "1de1742b"
+source_hash: "cae3279f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một chương trình tìm được 649 lần đổi dấu của $Z(t)$ tới đ
 
 ## Các điểm Gram
 
-Hàm $\vartheta$ tăng với $t \ge 7$. Với $n \ge -1$, [[gram-point|**điểm Gram**]] $g_n$ là số $t \ge 7$ với $\vartheta(t) = \pi n$. Khi đó $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Năm 1903, Gram nhận thấy rằng số này thường dương [@gram1903]. Nếu nó dương tại $g_n$ và $g_{n+1}$, thì có một không điểm nằm giữa hai điểm đó. Quy tắc $(-1)^n Z(g_n) > 0$ được gọi là *luật Gram*, nhưng nó sai lần đầu tiên tại $n = 126$.
+Hàm $\vartheta$ tăng với $t \ge 7$. Với $n \ge -1$, **điểm Gram** $g_n$ là số $t \ge 7$ với $\vartheta(t) = \pi n$. Khi đó $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Năm 1903, Gram nhận thấy rằng số này thường dương [@gram1903]. Nếu nó dương tại $g_n$ và $g_{n+1}$, thì có một không điểm nằm giữa hai điểm đó. Quy tắc $(-1)^n Z(g_n) > 0$ được gọi là *luật Gram*, nhưng nó sai lần đầu tiên tại $n = 126$.
 
 | $n$ | 0 | 1 | 125 | 126 | 127 | 128 |
 | --- | --- | --- | --- | --- | --- | --- |

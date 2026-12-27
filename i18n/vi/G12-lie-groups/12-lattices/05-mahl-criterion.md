@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Mahler"
 source: content/G12-lie-groups/12-lattices/05-mahl-criterion.md
-source_hash: "bf8bf221"
+source_hash: "693dc83b"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong hai mục trước, nhóm đã cho sẵn và ta nghiên cứu thương. Bây giờ ta quay sang các điểm của thương: chúng là các dàn trong $\mathbb{R}^n$, và ta hỏi khi nào một tập các dàn bị chặn.
 
 ::: definition def:mahl-space-of-lattices (Không gian các dàn)
-[[space-of-lattices|**Không gian các dàn đơn modula**]] là $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$. Điểm $g\,SL(n, \mathbb{Z})$ là dàn $g\mathbb{Z}^n$. Với $\Lambda \in X_n$, cho $\ell(\Lambda)$ là độ dài của một vectơ khác không ngắn nhất của $\Lambda$.
+**Không gian các dàn đơn modula** là $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$. Điểm $g\,SL(n, \mathbb{Z})$ là dàn $g\mathbb{Z}^n$. Với $\Lambda \in X_n$, cho $\ell(\Lambda)$ là độ dài của một vectơ khác không ngắn nhất của $\Lambda$.
 :::
 
 ::: lean def:mahl-space-of-lattices
@@ -33,7 +33,7 @@ $$ a_i \ge \Big( \frac{\sqrt3}{2} \Big)^{i - 1}a_1 \ge \Big( \frac{\sqrt3}{2} \B
 Vì $\prod a_i = 1$, ta cũng có $a_i \le s^{-(n - 1)}$. Vậy $(k, a, n)$ nằm trong một tập con compact của $K \times A \times N$, không phụ thuộc vào $\Lambda$. Ảnh của tập này trong $X_n$ compact và chứa $M$.
 :::
 
-Định lý này là [[mahler-criterion|**tiêu chuẩn compact Mahler**]] [@mahler1946]. Nói bằng lời, các dàn của một dãy trong $X_n$ chỉ có thể rời khỏi mọi tập compact theo một cách: chúng chứa các vectơ ngày càng ngắn. Vậy $X_n$ là hợp của các tập compact $\{ \Lambda : \ell(\Lambda) \ge r \}$, và phần còn lại $\{ \ell < r \}$ được gọi là *điểm nhọn*. Với $n = 2$, cơ sở rút gọn có $|v_1| = y^{-1/2}$, nên
+Định lý này là **tiêu chuẩn compact Mahler** [@mahler1946]. Nói bằng lời, các dàn của một dãy trong $X_n$ chỉ có thể rời khỏi mọi tập compact theo một cách: chúng chứa các vectơ ngày càng ngắn. Vậy $X_n$ là hợp của các tập compact $\{ \Lambda : \ell(\Lambda) \ge r \}$, và phần còn lại $\{ \ell < r \}$ được gọi là *điểm nhọn*. Với $n = 2$, cơ sở rút gọn có $|v_1| = y^{-1/2}$, nên
 $$ \ell(\Lambda) = y^{-1/2} \quad \text{với hình dạng } x + iy \in \mathcal{F} , $$ {#eq:mahl-ell-y}
 và điểm nhọn là đầu phía trên của $\mathcal{F}$.
 

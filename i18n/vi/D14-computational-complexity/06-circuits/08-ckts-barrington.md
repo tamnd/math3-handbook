@@ -1,7 +1,7 @@
 ---
 title: "Năm trạng thái là đủ"
 source: content/D14-computational-complexity/06-circuits/08-ckts-barrington.md
-source_hash: "2d1384a3"
+source_hash: "8ed74054"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một máy đọc các chữ cái của $x$ theo một thứ tự cố định, và đọc một số chữ cái nhiều lần. Giữa hai lần đọc, máy chỉ giữ một ít thông tin: một trong $w$ trạng thái. Nếu $w$ là hằng số, một máy như vậy có thể tính được đến đâu? Với $w = 2$, máy tìm được tính chẵn lẻ. Hàm đa số dường như cần một bộ đếm, và do đó cần khoảng $\log n$ bit.
 
 ::: definition def:ckts-branching (Chương trình rẽ nhánh) {lean="none: Mathlib chưa có chương trình rẽ nhánh"}
-Một [[branching-program|**chương trình rẽ nhánh**]] với $n$ đầu vào, *bề rộng* $w$ và *độ dài* $\ell$ là một danh sách gồm $\ell$ *lệnh* $(v_t, g_t, h_t)$ cùng với một tập $F \subseteq \{1, \dots, w\}$. Ở đây $v_t$ là một trong các đầu vào $x_1, \dots, x_n$ hoặc là một hằng, còn $g_t$ và $h_t$ là các hàm từ $\{1, \dots, w\}$ vào chính tập đó. Chương trình bắt đầu ở trạng thái $1$. Ở bước $t$, chương trình đổi trạng thái $a$ thành $g_t(a)$ nếu $v_t = 1$, và thành $h_t(a)$ nếu $v_t = 0$. Chương trình *chấp nhận* $x$ nếu trạng thái sau bước cuối cùng thuộc $F$.
+Một **chương trình rẽ nhánh** với $n$ đầu vào, *bề rộng* $w$ và *độ dài* $\ell$ là một danh sách gồm $\ell$ *lệnh* $(v_t, g_t, h_t)$ cùng với một tập $F \subseteq \{1, \dots, w\}$. Ở đây $v_t$ là một trong các đầu vào $x_1, \dots, x_n$ hoặc là một hằng, còn $g_t$ và $h_t$ là các hàm từ $\{1, \dots, w\}$ vào chính tập đó. Chương trình bắt đầu ở trạng thái $1$. Ở bước $t$, chương trình đổi trạng thái $a$ thành $g_t(a)$ nếu $v_t = 1$, và thành $h_t(a)$ nếu $v_t = 0$. Chương trình *chấp nhận* $x$ nếu trạng thái sau bước cuối cùng thuộc $F$.
 :::
 
 Với hàm chẵn lẻ, ta lấy $w = 2$, một lệnh cho mỗi đầu vào, phép đổi chỗ $1$ và $2$ làm $g_t$, hoán vị đồng nhất làm $h_t$ và $F = \{2\}$.
@@ -45,7 +45,7 @@ Một 5-chu trình là một hoán vị chẵn. Vậy $p$, $q$ và mọi tích �
 Cho $C$ là một mạch có độ sâu $D$, trong đó không cổng nào thuộc loại $\oplus$ hoặc $\leftrightarrow$. Với mỗi 5-chu trình $\sigma$ có một danh sách gồm không quá $4^D$ lệnh dùng các hoán vị trong $A_5$ và tính $C$ với $\sigma$. Nói riêng, $C$ có một chương trình rẽ nhánh với bề rộng $5$ và độ dài không vượt quá $4^D$.
 :::
 
-Đây là [[barrington-theorem|**định lý Barrington**]] [@barrington1989]. Bề rộng không phụ thuộc vào mạch.
+Đây là **định lý Barrington** [@barrington1989]. Bề rộng không phụ thuộc vào mạch.
 
 ::: proof
 Bằng quy nạp theo $D$, ta chứng minh khẳng định cho mọi 5-chu trình $\sigma$ cùng một lúc, với một nút có độ sâu không vượt quá $D$.

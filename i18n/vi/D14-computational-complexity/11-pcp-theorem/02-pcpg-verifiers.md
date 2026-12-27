@@ -1,7 +1,7 @@
 ---
 title: "Những chứng minh mà ta chỉ đọc ba bit"
 source: content/D14-computational-complexity/11-pcp-theorem/02-pcpg-verifiers.md
-source_hash: "0eb5cc69"
+source_hash: "e3f0436c"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Đồng xu và vị trí
 
 ::: definition def:pcpg-verifier (Bộ kiểm chứng PCP) {lean="none: Mathlib chưa có máy xác suất"}
-Cho $r, q \colon \mathbb{N} \to \mathbb{N}$ là các hàm có giá trị không vượt quá một đa thức theo $n$, và giả sử một máy tính được các hàm này từ $1^n$ trong thời gian đa thức theo $n$. Một [[pcp-verifier|**bộ kiểm chứng PCP**]] $V$ với $r$ đồng xu và $q$ câu hỏi là một máy tất định chạy trong thời gian đa thức theo $n = |x|$. Bộ kiểm chứng nhận đầu vào $x$ và một từ $\rho \in \{0, 1\}^{r(n)}$ gồm kết quả tung các đồng xu cân đối. Không nhìn thấy chứng minh, bộ kiểm chứng viết ra một danh sách gồm $q(n)$ *vị trí*, là các số nguyên dương trong hệ nhị phân. Sau đó bộ kiểm chứng nhận các bit của *chứng minh* $\pi \colon \{1, 2, 3, \dots\} \to \{0, 1\}$ tại các vị trí này, rồi chấp nhận hoặc bác bỏ.
+Cho $r, q \colon \mathbb{N} \to \mathbb{N}$ là các hàm có giá trị không vượt quá một đa thức theo $n$, và giả sử một máy tính được các hàm này từ $1^n$ trong thời gian đa thức theo $n$. Một **bộ kiểm chứng PCP** $V$ với $r$ đồng xu và $q$ câu hỏi là một máy tất định chạy trong thời gian đa thức theo $n = |x|$. Bộ kiểm chứng nhận đầu vào $x$ và một từ $\rho \in \{0, 1\}^{r(n)}$ gồm kết quả tung các đồng xu cân đối. Không nhìn thấy chứng minh, bộ kiểm chứng viết ra một danh sách gồm $q(n)$ *vị trí*, là các số nguyên dương trong hệ nhị phân. Sau đó bộ kiểm chứng nhận các bit của *chứng minh* $\pi \colon \{1, 2, 3, \dots\} \to \{0, 1\}$ tại các vị trí này, rồi chấp nhận hoặc bác bỏ.
 
 Lớp $\mathrm{PCP}(r, q)$ gồm tất cả các tập $A$ mà có một bộ kiểm chứng như vậy với hai tính chất sau.
 
@@ -37,16 +37,16 @@ Ta có $\mathrm{PCP}(O(\log n), O(1)) \subseteq \mathrm{NP}$.
 Giả sử $V$ có $r(n) = c \lceil \log_2(n + 2) \rceil$ đồng xu và $c$ câu hỏi. Có $2^{r(n)} \leq (2n + 4)^c$ từ gồm các kết quả tung. Một chứng chỉ cho $x$ là một danh sách các cặp gồm một vị trí và một bit, trong đó mỗi vị trí mà $V$ có thể hỏi xuất hiện đúng một lần. Danh sách này có nhiều nhất $c \, (2n + 4)^c$ cặp, mỗi cặp có độ dài đa thức. Trong thời gian đa thức, một máy chạy $V$ với mọi từ gồm các kết quả tung, lấy các bit từ danh sách, và kiểm tra rằng lần nào $V$ cũng chấp nhận. Nếu $x \in A$, thì có một danh sách như vậy theo tính đầy đủ. Nếu $x \notin A$, thì mỗi danh sách làm cho $V$ bác bỏ với ít nhất một nửa số từ gồm các kết quả tung.
 :::
 
-[[pcp-theorem|**Định lý PCP**]] là bao hàm ngược lại: $\mathrm{NP} \subseteq \mathrm{PCP}(O(\log n), O(1))$. Ta chứng minh định lý này trong @sec:pcpg-proof dưới dạng @thm:pcpg-main.
+**Định lý PCP** là bao hàm ngược lại: $\mathrm{NP} \subseteq \mathrm{PCP}(O(\log n), O(1))$. Ta chứng minh định lý này trong @sec:pcpg-proof dưới dạng @thm:pcpg-main.
 
 ## Một khoảng cách
 
 Bộ kiểm chứng trở thành một mệnh đề về các công thức nếu ta viết ra việc bộ kiểm chứng làm với từng từ gồm các kết quả tung.
 
 ::: definition def:pcpg-csp (Thỏa mãn ràng buộc, bài toán khoảng cách) {lean="none: chỉ dùng cho một bài toán về các từ"}
-Cho $q \geq 1$. Một thể hiện $I$ của một [[constraint-satisfaction-problem|**bài toán thỏa mãn ràng buộc**]] với $q$ bit trong mỗi ràng buộc có $v \geq 1$ biến nhận giá trị trong $\{0, 1\}$ và một danh sách gồm $m \geq 1$ *ràng buộc*. Một ràng buộc gồm một danh sách $q$ biến, trong đó các biến có thể lặp lại, và một tập các từ được chấp nhận trong $\{0, 1\}^q$, viết dưới dạng một bảng có $2^q$ bit. Số $\mathrm{val}(I)$ là tỉ lệ lớn nhất các ràng buộc mà một phép gán thỏa mãn được.
+Cho $q \geq 1$. Một thể hiện $I$ của một **bài toán thỏa mãn ràng buộc** với $q$ bit trong mỗi ràng buộc có $v \geq 1$ biến nhận giá trị trong $\{0, 1\}$ và một danh sách gồm $m \geq 1$ *ràng buộc*. Một ràng buộc gồm một danh sách $q$ biến, trong đó các biến có thể lặp lại, và một tập các từ được chấp nhận trong $\{0, 1\}^q$, viết dưới dạng một bảng có $2^q$ bit. Số $\mathrm{val}(I)$ là tỉ lệ lớn nhất các ràng buộc mà một phép gán thỏa mãn được.
 
-Một [[promise-problem|bài toán có hứa hẹn]] là một cặp $(Y, N)$ gồm hai tập từ rời nhau. Bài toán này là $\mathrm{NP}$-khó nếu với mỗi $A \in \mathrm{NP}$ có một hàm $f$ tính được trong thời gian đa thức, với $f(x) \in Y$ khi $x \in A$ và $f(x) \in N$ khi $x \notin A$. Với $0 < \varepsilon < 1$, [[gap-problem|**bài toán khoảng cách**]] với $q$ bit và khoảng cách $\varepsilon$ là bài toán có hứa hẹn với
+Một [[promise-problem|bài toán có hứa hẹn]] là một cặp $(Y, N)$ gồm hai tập từ rời nhau. Bài toán này là $\mathrm{NP}$-khó nếu với mỗi $A \in \mathrm{NP}$ có một hàm $f$ tính được trong thời gian đa thức, với $f(x) \in Y$ khi $x \in A$ và $f(x) \in N$ khi $x \notin A$. Với $0 < \varepsilon < 1$, **bài toán khoảng cách** với $q$ bit và khoảng cách $\varepsilon$ là bài toán có hứa hẹn với
 $$ Y = \{ I : \mathrm{val}(I) = 1 \} , \qquad N = \{ I : \mathrm{val}(I) \leq 1 - \varepsilon \} . $$ {#eq:pcpg-gap}
 :::
 

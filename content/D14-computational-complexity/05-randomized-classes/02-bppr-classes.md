@@ -5,7 +5,7 @@ title: Machines that toss coins
 A nondeterministic machine has two transition functions and may use either one at each step (@def:tihi-ntime). Now a coin chooses. The machine is the same, but we count the accepting paths in a new way.
 
 ::: definition def:bppr-machine (Probabilistic machine) {lean="none: Mathlib has no machines that toss coins"}
-A [[probabilistic-turing-machine|**probabilistic Turing machine**]] is a machine with two transition functions $\delta_0$ and $\delta_1$. Before step $i$ it tosses a fair coin with the result $r_i \in \{0, 1\}$, and it uses $\delta_{r_i}$. The tosses are independent. The machine *runs in polynomial time* if there is a polynomial $p$ such that for each input $x$ and each sequence of coins it halts after at most $p(|x|)$ steps.
+A **probabilistic Turing machine** is a machine with two transition functions $\delta_0$ and $\delta_1$. Before step $i$ it tosses a fair coin with the result $r_i \in \{0, 1\}$, and it uses $\delta_{r_i}$. The tosses are independent. The machine *runs in polynomial time* if there is a polynomial $p$ such that for each input $x$ and each sequence of coins it halts after at most $p(|x|)$ steps.
 
 For such a machine $M$, an input $x$ of length $n$ and a word $r \in \{0, 1\}^{p(n)}$, let $M(x, r)$ be the answer of $M$ on $x$ with the coins $r$. If $M$ halts earlier, it does not use the rest of $r$. We put
 $$ \Pr[M(x) \text{ accepts}] = \frac{\bigl| \{ r \in \{0, 1\}^{p(n)} : M(x, r) \text{ accepts} \} \bigr|}{2^{p(n)}} . $$ {#eq:bppr-count}
@@ -26,10 +26,10 @@ What does it mean that a machine with errors decides a set? There are several an
 ::: definition def:bppr-classes (Randomized classes) {lean="none: Mathlib has no classes defined by coins"}
 Let $A \subseteq \{0, 1\}^*$. In each case, $M$ is a probabilistic machine that runs in polynomial time, and the condition holds for *every* input $x$.
 
-1. $A$ is in the [[complexity-class-rp|**class RP**]] if there is an $M$ with $\Pr[M(x) \text{ accepts}] \geq \frac12$ for $x \in A$, and $\Pr[M(x) \text{ accepts}] = 0$ for $x \notin A$. The class $\mathrm{coRP}$ has the complements of the sets in $\mathrm{RP}$.
-2. $A$ is in the [[complexity-class-bpp|**class BPP**]] if there is an $M$ with $\Pr[M(x) \text{ accepts}] \geq \frac23$ for $x \in A$, and $\Pr[M(x) \text{ accepts}] \leq \frac13$ for $x \notin A$.
-3. $A$ is in the [[complexity-class-zpp|**class ZPP**]] if there is an $M$ with a third halting state, the answer "?", and with two properties. It never rejects an $x \in A$ and never accepts an $x \notin A$. It answers "?" with probability at most $\frac12$.
-4. $A$ is in the [[complexity-class-pp|**class PP**]] if there is an $M$ such that $x \in A$ exactly if $\Pr[M(x) \text{ accepts}] > \frac12$.
+1. $A$ is in the **class RP** if there is an $M$ with $\Pr[M(x) \text{ accepts}] \geq \frac12$ for $x \in A$, and $\Pr[M(x) \text{ accepts}] = 0$ for $x \notin A$. The class $\mathrm{coRP}$ has the complements of the sets in $\mathrm{RP}$.
+2. $A$ is in the **class BPP** if there is an $M$ with $\Pr[M(x) \text{ accepts}] \geq \frac23$ for $x \in A$, and $\Pr[M(x) \text{ accepts}] \leq \frac13$ for $x \notin A$.
+3. $A$ is in the **class ZPP** if there is an $M$ with a third halting state, the answer "?", and with two properties. It never rejects an $x \in A$ and never accepts an $x \notin A$. It answers "?" with probability at most $\frac12$.
+4. $A$ is in the **class PP** if there is an $M$ such that $x \in A$ exactly if $\Pr[M(x) \text{ accepts}] > \frac12$.
 :::
 
 The letters stand for *randomized* (R), *bounded error, probabilistic* (BP), *zero error, probabilistic* (ZP) and *polynomial time* (the last P). The classes come from the paper of J. Gill [@gill1977]. @fig:bppr-errors shows the conditions.

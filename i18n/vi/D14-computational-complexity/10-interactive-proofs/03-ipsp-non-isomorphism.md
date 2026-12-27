@@ -1,7 +1,7 @@
 ---
 title: "Hai đồ thị không đẳng cấu"
 source: content/D14-computational-complexity/10-interactive-proofs/03-ipsp-non-isomorphism.md
-source_hash: "ede3c83c"
+source_hash: "04fd2a37"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các đồ thị trong mục này là đơn đồ thị và có các đỉnh $1, \dots, n$ với $n \geq 1$. Với một hoán vị $\pi$ của $\{1, \dots, n\}$, gọi $\pi(G)$ là đồ thị có các cạnh $\{\pi(u), \pi(v)\}$ với mọi cạnh $\{u, v\}$ của $G$. Vậy $G \cong H$ khi và chỉ khi $H = \pi(G)$ với một $\pi$ nào đó.
 
-[[graph-non-isomorphism-problem|**Bài toán hai đồ thị không đẳng cấu**]] là tập $\mathrm{GNI}$ gồm tất cả các cặp $\langle G_0, G_1 \rangle$ của hai đồ thị không đẳng cấu. Tập các cặp đồ thị đẳng cấu là $\mathrm{GI}$. Tập này thuộc $\mathrm{NP}$, với một hoán vị làm chứng chỉ. Vậy $\mathrm{GNI} \in \mathrm{coNP}$. (Một từ không phải là một cặp đồ thị thì không thuộc tập nào trong hai tập, và một máy phát hiện ra điều này trong thời gian đa thức.)
+**Bài toán hai đồ thị không đẳng cấu** là tập $\mathrm{GNI}$ gồm tất cả các cặp $\langle G_0, G_1 \rangle$ của hai đồ thị không đẳng cấu. Tập các cặp đồ thị đẳng cấu là $\mathrm{GI}$. Tập này thuộc $\mathrm{NP}$, với một hoán vị làm chứng chỉ. Vậy $\mathrm{GNI} \in \mathrm{coNP}$. (Một từ không phải là một cặp đồ thị thì không thuộc tập nào trong hai tập, và một máy phát hiện ra điều này trong thời gian đa thức.)
 
 ::: theorem thm:ipsp-gni (Goldreich, Micali, Wigderson) {lean="none: Mathlib có đẳng cấu của các đồ thị, nhưng chưa có chứng minh tương tác"}
 Ta có $\mathrm{GNI} \in \mathrm{IP}$. Có một bộ kiểm chứng với nhiều nhất hai vòng, chấp nhận mỗi từ thuộc tập với xác suất $1$ khi trao đổi với một bên chứng minh nào đó, và chấp nhận mỗi từ không thuộc tập với xác suất nhiều nhất là $\frac13$ khi trao đổi với mỗi bên chứng minh.

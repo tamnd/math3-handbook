@@ -11,7 +11,7 @@ Let the primes run in two teams, the class 1 and the class 3 modulo 4. In the li
 | $10^5$ | 4 783 | 4 808 | 25 |
 | $10^6$ | 39 175 | 39 322 | 147 |
 
-The comparison of the counts $\pi(x; q, a)$ for several classes is a [[prime-number-race|**prime number race**]]. @fig:anpr-race shows this one.
+The comparison of the counts $\pi(x; q, a)$ for several classes is a **prime number race**. @fig:anpr-race shows this one.
 
 ::: figure fig:anpr-race {fig=t3-anpr-race width=0.95}
 The difference $\pi(x; 4, 3) - \pi(x; 4, 1)$ for $x \le 10^6$. Above the axis the class 3 is ahead. The two marks show the first two ranges in which the class 1 leads, at $26\,861$ and from $616\,841$.
