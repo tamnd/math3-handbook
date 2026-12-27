@@ -13477,3 +13477,48 @@
     vi: [cầu thang symplectic]
   home: G16/11-capacities-hofer/08-hofr-staircase
   prerequisites: [symplectic-embedding, symplectic-capacity, ellipsoid]
+- id: arnold-conjecture
+  term:
+    en: Arnold conjecture
+    vi: giả thuyết Arnold
+  forms:
+    en: [conjecture of Arnold]
+    vi: [giả thuyết của Arnold]
+  home: G16/12-generating-functions-arnold/02-genf-arnold
+  prerequisites: [hamiltonian-diffeomorphism, critical-point-smooth-map, fixed-point]
+- id: nondegenerate-fixed-point
+  term:
+    en: nondegenerate fixed point
+    vi: điểm bất động không suy biến
+  forms:
+    en: [nondegenerate fixed points]
+    vi: [các điểm bất động không suy biến]
+  home: G16/12-generating-functions-arnold/02-genf-arnold
+  prerequisites: [fixed-point, differential-of-manifold-map]
+- id: cup-length
+  term:
+    en: cup length
+    vi: độ dài cup
+  forms:
+    en: [cup lengths]
+    vi: [các độ dài cup]
+  home: G16/12-generating-functions-arnold/02-genf-arnold
+  prerequisites: [cup-product, cohomology-ring]
+- id: broken-hamiltonian-path
+  term:
+    en: discrete Hamiltonian path
+    vi: đường Hamilton rời rạc
+  forms:
+    en: [discrete Hamiltonian paths]
+    vi: [các đường Hamilton rời rạc]
+  home: G16/12-generating-functions-arnold/03-genf-generating
+  prerequisites: [hamiltonian-diffeomorphism]
+- id: generating-function-at-infinity
+  term:
+    en: generating function quadratic at infinity
+    vi: hàm sinh toàn phương ở vô cực
+  forms:
+    en: [generating functions quadratic at infinity, quadratic at infinity]
+    vi: [các hàm sinh toàn phương ở vô cực, toàn phương ở vô cực]
+  home: G16/12-generating-functions-arnold/04-genf-conley-zehnder
+  prerequisites: [broken-hamiltonian-path, quadratic-form, critical-point-smooth-map]
