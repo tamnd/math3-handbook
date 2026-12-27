@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A7-commutative-algebra/00-front/01-a7-how-to-use.md
-source_hash: "61103eb1"
+source_hash: "fb9a32b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Hochster về những không gian là phổ trong Chương 1 và định lý cấu trúc của Cohen cho các vành địa phương đầy đủ trong Chương 8 nằm trong số đó. Định lý Serre rằng một địa phương hóa của một vành địa phương chính quy là chính quy trong Chương 11, và định lý rằng một họ phẳng các đa tạp xạ ảnh giữ nguyên đa thức Hilbert của nó trong Chương 12 cũng vậy. Văn bản đánh dấu mỗi định lý đó, nói nơi tìm chứng minh, và kiểm tra nó trên các vành của cuốn sách.
 
-Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Lean Mathlib có phổ nguyên tố với tôpô của nó, địa phương hóa, các vành Noether và vành Artin, và định lý Lasker-Noether. Nó có bao đóng nguyên với các định lý đi lên và đi xuống, định lý không điểm, chuẩn hóa Noether, và các định lý iđêan chính và độ cao của Krull. Nó có bổ đề Artin-Rees, định lý giao Krull, đầy đủ hóa adic, các vành định giá, các miền Dedekind với nhóm lớp, các vành địa phương chính quy, tính phẳng và thuật toán chia cho các thứ tự đơn thức. Nó không có định lý số chiều cho một vành Noether địa phương, không có hàm Hilbert-Samuel, không có tiêu chuẩn Jacobi và không có thuật toán Buchberger, nên thư viện của bộ sách tự chứng minh các kết quả này.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1 dạy cách đọc nó, bắt đầu từ Mục 1.6. Thư viện Lean Mathlib có phổ nguyên tố với tôpô của nó, địa phương hóa, các vành Noether và vành Artin, và định lý Lasker-Noether. Nó có bao đóng nguyên với các định lý đi lên và đi xuống, định lý không điểm, chuẩn hóa Noether, và các định lý iđêan chính và độ cao của Krull. Nó có bổ đề Artin-Rees, định lý giao Krull, đầy đủ hóa adic, các vành định giá, các miền Dedekind với nhóm lớp, các vành địa phương chính quy, tính phẳng và thuật toán chia cho các thứ tự đơn thức. Nó không có định lý số chiều cho một vành Noether địa phương, không có hàm Hilbert-Samuel, không có tiêu chuẩn Jacobi và không có thuật toán Buchberger, nên thư viện của bộ sách tự chứng minh các kết quả này.
 
 ## Cách đọc
 

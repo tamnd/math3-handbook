@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D1-discrete-mathematics/00-front/01-d1-how-to-use.md
-source_hash: "03981819"
+source_hash: "91c4fb4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của F1 mà chương dùng đến.
 4. Các mục. Mỗi mục bắt đầu bằng một trường hợp nhỏ mà bạn có thể đếm hay vẽ bằng tay, rồi đưa ra định nghĩa, định lý với chứng minh đầy đủ, và thêm ví dụ. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Nhiều mục đưa ra một thuật toán, cùng một chương trình viết bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/D1` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng. Chúng liệt kê các hoán vị và các tập con, tính hệ số nhị thức, số Stirling và số phân hoạch, và kiểm tra một danh sách bậc. Chúng cũng chạy các phép tìm kiếm của Chương 10, dựng cây khung nhỏ nhất và mã Prüfer, tìm cặp ghép và cặp ghép ổn định, và tô màu đồ thị. Các chương trình khác mô phỏng ngày sinh và phiếu thưởng, sắp xếp danh sách, và chạy thuật toán Dijkstra.
-6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
+6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1 dạy cách đọc chúng, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

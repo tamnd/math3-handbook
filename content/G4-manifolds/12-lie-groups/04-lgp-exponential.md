@@ -49,7 +49,7 @@ We write $\log$ for the inverse of $\exp$ near $e$, defined on a neighbourhood o
 
 In $SO(3)$ the exponential map has a closed form.
 
-::: proposition prop:lgp-rodrigues (Rodrigues' formula) {lean="none: this library has not stated it yet"}
+::: proposition prop:lgp-rodrigues (Rodrigues' formula)
 For a unit vector $\mathbf{n}$ and $t \in \mathbb{R}$, with $K = \hat{\mathbf{n}}$,
 $$ \exp(tK) = e^{tK} = I + \sin t \, K + (1 - \cos t) \, K^2 = R(\mathbf{n}, t) . $$ {#eq:lgp-rodrigues}
 So $\exp \colon \mathfrak{so}(3) \to SO(3)$ is onto, and the one-parameter subgroups of $SO(3)$ are the rotations $t \mapsto R(\mathbf{n}, ct)$ about a fixed axis at a constant speed $c$.
@@ -59,6 +59,9 @@ So $\exp \colon \mathfrak{so}(3) \to SO(3)$ is onto, and the one-parameter subgr
 For $\mathbf{x} \in \mathbb{R}^3$, $K^2 \mathbf{x} = \mathbf{n} \times (\mathbf{n} \times \mathbf{x}) = (\mathbf{n} \cdot \mathbf{x}) \mathbf{n} - \mathbf{x}$. So $K^2 = \mathbf{n}\mathbf{n}^{\mathsf{T}} - I$, and $K^3 = K\mathbf{n}\mathbf{n}^{\mathsf{T}} - K = -K$, since $K\mathbf{n} = \mathbf{0}$. Then $K^{2m+1} = (-1)^m K$ and $K^{2m+2} = (-1)^m K^2$, and the series of @def:matrix-exponential splits:
 $$ e^{tK} = I + \Big( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \cdots \Big) K + \Big( \frac{t^2}{2!} - \frac{t^4}{4!} + \cdots \Big) K^2 = I + \sin t \, K + (1 - \cos t) \, K^2 . $$
 This is $R(\mathbf{n}, t)$ of @eq:smf-rodrigues, the rotation by $t$ about $\mathbf{n}$. Each rotation is some $R(\mathbf{n}, \theta)$ by @lem:smf-axis, so $\exp$ is onto. Each element of $\mathfrak{so}(3)$ is $cK$ for a unit $\mathbf{n}$, and $\exp(t cK) = R(\mathbf{n}, ct)$.
+:::
+
+::: lean prop:lgp-rodrigues
 :::
 
 Chapter 1 met this formula as @eq:smf-rodrigues, a rotation with a given axis and angle. Now it is the exponential of the skew matrix $\theta \hat{\mathbf{n}}$, so each rotation lies on a one-parameter subgroup. The formula is **Rodrigues' formula** [@rodrigues1840]. In the ball of @prop:smf-so3-ball the point $\mathbf{v}$ stands for $R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert) = \exp(\hat{\mathbf{v}})$, so the ball is the image of $\exp$ on the vectors of length at most $\pi$. A one-parameter subgroup runs along a diameter, leaves the ball at a boundary point and comes back at the opposite point, which stands for the same rotation (@fig:lgp-exponential).
@@ -73,7 +76,7 @@ The exponential map is onto for every compact connected Lie group, a theorem tha
 
 For noncompact groups $\exp$ can miss elements, even in a connected group.
 
-::: proposition prop:lgp-sl2-not-onto (The exponential map of SL(2, R) is not onto) {lean="none: this library has not stated it yet"}
+::: proposition prop:lgp-sl2-not-onto (The exponential map of SL(2, R) is not onto)
 For each $X \in \mathfrak{sl}(2, \mathbb{R})$, $\operatorname{tr} e^X \ge -2$, with equality only if $e^X = -I$. So the matrix
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -1/2 \end{pmatrix} \in SL(2, \mathbb{R}) $$
 is not $\exp(X)$ for any $X \in \mathfrak{sl}(2, \mathbb{R})$.
@@ -81,6 +84,9 @@ is not $\exp(X)$ for any $X \in \mathfrak{sl}(2, \mathbb{R})$.
 
 ::: proof
 A $2 \times 2$ matrix with trace $0$ satisfies $X^2 = -\det(X) I$ by the Cayley-Hamilton theorem. Let $\delta = -\det X$, so $X^2 = \delta I$, and sum the series in three cases. If $\delta = \mu^2 > 0$, the even and odd powers give $e^X = \cosh\mu \, I + \frac{\sinh\mu}{\mu} X$, of trace $2\cosh\mu \ge 2$. If $\delta = 0$, then $e^X = I + X$, of trace $2$. If $\delta = -\omega^2 < 0$, then $e^X = \cos\omega \, I + \frac{\sin\omega}{\omega} X$, of trace $2\cos\omega \ge -2$. Equality needs $\cos\omega = -1$, so $\sin\omega = 0$ and $e^X = -I$. The matrix $g$ has the trace $-5/2 < -2$.
+:::
+
+::: lean prop:lgp-sl2-not-onto
 :::
 
 The group $SL(2, \mathbb{R})$ is connected, so by @lem:lgp-generated the image of $\exp$ still generates it. Here $g = (-I) \operatorname{diag}(2, 1/2) = \exp(\pi F') \exp\big( (\ln 2) H \big)$ with $F' = E - F$ and $H$ of @eq:lgp-sl2-brackets, a product of two exponentials. @fig:lgp-sl2 shows the gap.

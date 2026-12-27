@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N13-harmonic-analysis/00-front/01-n13-how-to-use.md
-source_hash: "06af1073"
+source_hash: "9d5b1273"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ có lời giải. Ở nơi một định lý sai tại một điểm đầu mút, một ví dụ trong cùng mục cho thấy điều đó. Một chứng minh dài bắt đầu bằng kế hoạch của nó bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là hàm cực đại của một bảng trong thời gian tuyến tính, chuẩn của một ma trận từ $\ell^p$ đến $\ell^q$, và diện tích chính xác của một hợp các tam giác mảnh. Các chương trình nằm trong thư mục `examples/N13` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng với các giá trị chính xác.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có định lý Plancherel, định lý ba đường thẳng của Chương 2 và định lý phủ Besicovitch của Chương 1. Nó không có định lý nội suy nào và không có tích phân kỳ dị nào trên $L^p$, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có định lý Plancherel, định lý ba đường thẳng của Chương 2 và định lý phủ Besicovitch của Chương 1. Nó không có định lý nội suy nào và không có tích phân kỳ dị nào trên $L^p$, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.
