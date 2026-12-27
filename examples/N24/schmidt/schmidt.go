@@ -65,7 +65,7 @@ type System struct {
 // Singular returns the singular system of the integral operator with the
 // kernel k(x, y). The rule out has the nodes for x, and in those for y.
 func Singular(k func(x, y float64) float64, out, in Rule) System {
-	// region: singular
+	// region singular
 	a := make([][]float64, len(in.X)) // a[j] is column j
 	for j, y := range in.X {
 		a[j] = make([]float64, len(out.X))
@@ -201,7 +201,7 @@ func (s System) Truncate(g []float64, m int) []float64 {
 
 // Tikhonov returns f_alpha = (alpha I + K*K)^{-1} K* g.
 func (s System) Tikhonov(g []float64, alpha float64) []float64 {
-	// region: tikhonov
+	// region tikhonov
 	c := s.Coefficients(g)
 	for n, sn := range s.S {
 		c[n] *= sn / (sn*sn + alpha)
@@ -218,7 +218,7 @@ func Positive(k func(x, y float64) float64, r Rule, steps int) (lo, hi float64, 
 	for i := range u {
 		u[i] = 1
 	}
-	// region: positive
+	// region positive
 	for range steps {
 		v := make([]float64, len(u))
 		lo, hi = math.Inf(1), 0

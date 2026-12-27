@@ -210,7 +210,7 @@ If $\rho u = \int_{-1}^1 |x - y| u(y) \, dy$, then $\rho u'' = 2u$. So we try $u
 | 0.01 | 0.00550 | 0.116 | 0.112 | 2.30 | 0.104, 0.00018 |
 | 0.001 | 0.000550 | 0.103 | 0.129 | 0.257 | 0.096, 0.00001 |
 
-3. The singular values fall very fast. So data that are 100 times better give only 11 more singular functions. But $f$ has two jumps, and its coefficients fall slowly. The part of $f$ that belongs to $s_n$ with $n > 25$ still has the norm $0.089$. The error is near the two jumps, where a smooth sum cannot follow $f$. A source condition does not hold here, since every function $K^* w$ is smooth.
+3. The singular values fall fast. So data that are 100 times better give only 11 more singular functions. But $f$ has two jumps, and its coefficients fall slowly. The part of $f$ that belongs to $s_n$ with $n > 25$ still has the norm $0.089$. The error is near the two jumps, where a smooth sum cannot follow $f$. A source condition does not hold here, since every function $K^* w$ is smooth.
 :::
 
 ::: solution exr:hske-lean-diagonal

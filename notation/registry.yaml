@@ -204,6 +204,8 @@ symbols:
         meaning: 'the diagonal entries of a in the factorization g = kan of SL(n, R), as a_i'
       - scope: C7
         meaning: 'row i of the matrix A of a linear system, as a_i'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the approximation number a_n(T), the distance of T to the operators of rank less than n'
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -356,6 +358,8 @@ symbols:
       - scope: N24/02-fredholm-determinant
         meaning: 'the operator with the transposed kernel k(y, x), without a conjugate, as K^T'
         concept: transposed-kernel
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the operator with the transposed kernel k(y, x), without a conjugate, as K^T'
   - latex: '\mathcal{P}_{.}'
     meaning: the vector space of the polynomials of degree at most n with real coefficients
     concept: vector-space
@@ -502,6 +506,8 @@ symbols:
         meaning: 'the neighborhood of a vertex v, the set of its neighbors'
       - scope: D14/06-circuits
         meaning: 'the number of lists of S gates for n inputs, as N(n, S)'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the null space of an integral operator K, as N(K)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -770,6 +776,8 @@ symbols:
         meaning: 'the error after m corrections in the Euler-Maclaurin formula'
       - scope: N23/03-summability
         meaning: 'the sum of the first n terms of the Euler transform of a series, as E_n'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the inside of the ellipse with the foci 1 and -1 whose half axes have the sum \rho, as E_\rho'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -6027,6 +6035,8 @@ symbols:
         meaning: the k-th min-max value of A, as mu_k(A)
       - scope: C9/10-learning-with-errors
         meaning: 'the Gram-Schmidt coefficients mu_ij of a basis of a lattice'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the nonzero eigenvalues of a compact operator, repeated by their algebraic multiplicity, with falling modulus'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6529,6 +6539,8 @@ symbols:
         meaning: an eigenvector of the mean matrix, the values of one individual of each type
       - scope: D5/12-expander-codes
         meaning: the number of the unsatisfied checks
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the positive eigenfunction of an integral operator K with a positive kernel'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8059,6 +8071,8 @@ symbols:
         meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k, as e_k
       - scope: T5/04-complete-dvrs
         meaning: the absolute ramification index of a field K with a discrete valuation, the valuation of p, as e_K
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the singular functions of an integral operator K, orthonormal with K e_n = s_n \tilde e_n'
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -9329,6 +9343,8 @@ symbols:
         meaning: 'the reflection of a root \alpha on i\mathfrak{t}, as s_\alpha'
       - scope: P7
         meaning: 'the score of a model at the parameter \theta, as s_\theta'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the singular values of an integral operator K in falling order, as s_n(K)'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -11438,6 +11454,8 @@ symbols:
         meaning: 'half the sum of the positive restricted roots with their multiplicities'
       - scope: D7/10-flag-algebras
         meaning: 'the edge density, of a graph or of a limit'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the largest eigenvalue of an integral operator with a positive kernel'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -11782,6 +11800,9 @@ symbols:
     meaning: the characteristic map of the cell e_alpha
     concept: characteristic-map
     volume: G5
+    local:
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the functional ||K f - g||^2 + \alpha ||f||^2 of Tikhonov'
   - latex: '\varphi_\alpha'
     meaning: the attaching map of the cell e_alpha
     concept: attaching-map
@@ -12359,6 +12380,8 @@ symbols:
         meaning: 'the integral f^H of a function f on a group G over the cosets gH of a closed subgroup H'
       - scope: G12/09-weyl-formulas
         meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the solution of least norm of K f = g, as f^\dagger'
   # A8 Representations of Finite Groups, Chapter 9
   - latex: 'S^\lambda'
     meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
@@ -13934,6 +13957,8 @@ symbols:
     local:
       - scope: N13/09-weights
         meaning: the dual weight w^(1-p') of a weight w in A_p
+      - scope: N24/03-hilbert-schmidt-kernels
+        meaning: 'the positive eigenfunction of the operator K^T with the transposed kernel'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -17973,4 +17998,19 @@ symbols:
   - latex: 'k\binom{., \dots, .}{., \dots, .}'
     meaning: 'the determinant of the matrix with the entries k(x_i, y_j), for a kernel k and points x_1, ..., x_n, y_1, ..., y_n'
     concept: fredholm-determinant
+    volume: N24
+  # N24 Integral Equations, Chapter 3
+  - latex: 'k_N'
+    meaning: 'the sum of the first N terms of the singular value expansion of a kernel k'
+    concept: best-degenerate-approximation
+    volume: N24
+  - latex: 'g^\delta'
+    meaning: 'data with an error of at most \delta for an equation K f = g'
+    concept: first-kind-equation
+    volume: N24
+  - latex: 'f_\alpha'
+    meaning: 'the minimum point of the functional ||K f - g||^2 + \alpha ||f||^2'
+    volume: N24
+  - latex: 'f_\alpha^\delta'
+    meaning: 'the minimum point of the functional ||K f - g||^2 + \alpha ||f||^2 for data g with an error of at most \delta'
     volume: N24

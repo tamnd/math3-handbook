@@ -64,7 +64,7 @@ The singular values $s_n$ of the kernel $e^{-(x-y)^2}$ (line), and the coefficie
 :::
 
 ::: pitfall pit:hske-residual (A small residual proves nothing)
-In @ex:hske-gaussian-data let $f_8$ be the sum of the first 8 terms for the data with errors. Its residual $\lVert G f_8 - g \rVert$ against these data is $3.9 \cdot 10^{-7}$, smaller than the size of the errors. But $\lVert f_8 - f \rVert = 65.3$. For an equation of the first kind a function can fit the data very well and be far from the solution. To test a program, use data from a known $f$ and compare with $f$.
+In @ex:hske-gaussian-data let $f_8$ be the sum of the first 8 terms for the data with errors. Its residual $\lVert G f_8 - g \rVert$ against these data is $3.9 \cdot 10^{-7}$, smaller than the size of the errors. But $\lVert f_8 - f \rVert = 65.3$. For an equation of the first kind a function can fit the data well and be far from the solution. To test a program, use data from a known $f$ and compare with $f$.
 :::
 
 ::: check chk:hske-picard

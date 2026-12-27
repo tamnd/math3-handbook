@@ -72,7 +72,7 @@ So $m_n \to \rho$ and $M_n \to \rho$.
 :::
 
 ::: algorithm alg:hske-iteration (The largest eigenvalue of a positive kernel)
-**Input:** a continuous kernel $k > 0$, a quadrature rule with nodes $x_i$ and weights $w_i > 0$, and a number of steps.
+**Input:** a continuous kernel $k > 0$, a quadrature rule with nodes $x_i$ and weights $w_i > 0$, and the number of steps.
 
 **Output:** a lower and an upper bound for the largest eigenvalue of the matrix $(k(x_i, x_j) w_j)$, and an approximate positive eigenfunction with the maximum 1.
 

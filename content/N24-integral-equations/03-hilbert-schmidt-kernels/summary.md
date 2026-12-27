@@ -30,4 +30,5 @@ title: Summary
 | $\Phi_\alpha$ | the functional $\lVert K f - g \rVert^2 + \alpha \lVert f \rVert^2$ | @sec:hske-tikhonov |
 | $f_\alpha$, $f_\alpha^\delta$ | the minimum point of this functional for the data $g$ and for the data $g^\delta$ | @sec:hske-tikhonov |
 | $K^{\mathsf T}$ | the operator with the transposed kernel $k(y, x)$ | @sec:hske-jentzsch |
-| $\rho$, $u$, $v$ | the largest eigenvalue of a positive kernel, and the positive eigenfunctions of $K$ and $K^{\mathsf T}$ | @sec:hske-jentzsch |
+| $\rho$ | the largest eigenvalue of an operator $K$ with a positive kernel | @sec:hske-jentzsch |
+| $u$, $v$ | the positive eigenfunctions of $K$ and of $K^{\mathsf T}$ | @sec:hske-jentzsch |

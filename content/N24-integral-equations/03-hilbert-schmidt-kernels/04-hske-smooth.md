@@ -5,7 +5,7 @@ title: Smooth kernels
 The operator $V$ of integration has $s_n(V) = \frac{1}{(n - \frac12) \pi}$, so it makes the direction number $n$ smaller by about $\frac{1}{\pi n}$. If a kernel has $r$ derivatives in $x$, then we can write its operator with $r$ factors $V$. So each derivative gives one factor $\frac1n$.
 
 ::: theorem thm:hske-smooth (Singular values of smooth kernels) {lean="none: the library has no singular values of integral operators"}
-Let $r \ge 0$ be an integer, let $k \in L^2([0, 1] \times I)$, and let $K \colon L^2(I) \to L^2[0, 1]$ have the kernel $k$. For $r \ge 1$ suppose that there is a function $d \in L^2([0, 1] \times I)$ with this property: for almost every $y$ the function $x \mapsto k(x, y)$ has $r - 1$ continuous derivatives on $[0, 1]$, the last one is absolutely continuous, and its derivative is $d(x, y)$ for almost every $x$. For $r = 0$ let $d = k$. Then
+Let $r \ge 0$ be an integer, let $k \in L^2([0, 1] \times I)$, and let $K \colon L^2(I) \to L^2[0, 1]$ have the kernel $k$. For $r \ge 1$ suppose that there is a function $d \in L^2([0, 1] \times I)$ with the following property. For almost every $y$ the function $x \mapsto k(x, y)$ has $r - 1$ continuous derivatives on $[0, 1]$, the last one is absolutely continuous, and its derivative is $d(x, y)$ for almost every $x$. For $r = 0$ let $d = k$. Then
 $$ n^{r + 1/2} \, s_n(K) \to 0 \qquad (n \to \infty) , $$ {#eq:hske-smooth-rate}
 $$ s_{(r+1)n}(K) \le \Big( \frac{2}{\pi n} \Big)^r \frac{\lVert d \rVert}{\sqrt n} \qquad (n \ge 1) . $$ {#eq:hske-smooth-bound}
 :::

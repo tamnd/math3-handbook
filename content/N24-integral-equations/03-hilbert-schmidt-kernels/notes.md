@@ -16,7 +16,7 @@ Jacques Hadamard asked for problems whose solution exists, is unique and depends
 
 Chapter 4 finds the size of the singular values for Abel's operator, with @lem:hske-approximation-numbers as the tool. They fall only like a power of $\frac1n$ with a small exponent, so Abel's equation reacts less to errors than the equations of @sec:hske-picard with smooth kernels. Chapter 12 studies the error of quadrature rules. There a smooth kernel gives fast convergence for the same reason as in @sec:hske-smooth and @sec:hske-analytic.
 
-The theory of @sec:hske-picard and @sec:hske-tikhonov continues in the planned volume Inverse Problems, with other methods and with rules that choose $\alpha$ from the data. The sums $\sum s_n^p$ lead to the Schatten classes of N12, and @sec:hske-link-ideals makes the connection.
+The theory of @sec:hske-picard and @sec:hske-tikhonov continues in the planned volume Inverse Problems, with other methods and with rules that choose $\alpha$ from the data. The sums $\sum s_n^p$ lead to the Schatten classes of N12. The Link section of this chapter makes the connection.
 
 ## Other books
 
