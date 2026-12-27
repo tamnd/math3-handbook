@@ -149,7 +149,7 @@ The chosen functions for $\varepsilon = 1, \frac12, \frac13, \ldots$ form a coun
 Here $F(t) = 0$ for $t < 0$ and $F(t) = \frac{1 + t}{2}$ for $0 \le t \le 1$. By @eq:dnkc-donsker-line and the continuous map $z \mapsto \sup_t z(t)$ the limit is $S = \sup_t B(F(t))$. The values of $F$ are $0$ and all points of $[\frac12, 1]$. Since $B(0) = B(1) = 0$, the limit is $S = \max_{1/2 \le u \le 1} B(u) \ge 0$. At the jump $t = 0$ the limit process has the value $B(\frac12)$ with the law $N(0, \frac14)$.
 
 *A Brownian motion.* The process $(1 - u) \, W(u/(1-u))$ on $[0, 1)$ is Gaussian with continuous paths, and for $s \le u$ its covariance is $(1 - s)(1 - u) \frac{s}{1-s} = s (1 - u)$. So it has the law of $B$ on $[0, 1)$. With $r = \frac{u}{1-u}$ and $1 - u = \frac{1}{1 + r}$
-$$ P(S \le x) = P \big( W(r) \le x (1 + r) \text{ for all } r \ge 1 \big) , \qquad P(\sup B > x) = P \big( W(r) > x (1 + r) \text{ for some } r \ge 0 \big) . $$
+$$ \begin{aligned} P(S \le x) &= P \big( W(r) \le x (1 + r) \text{ for all } r \ge 1 \big) , \\ P(\sup B > x) &= P \big( W(r) > x (1 + r) \text{ for some } r \ge 0 \big) . \end{aligned} $$
 
 *A line.* For $a, x > 0$ the process $W(a r / x) \sqrt{x/a}$ is a Brownian motion too. So with $r = a r'/x$ and @exr:dnkc-one-side
 $$ P \big( W(r) > a + x r \text{ for some } r \ge 0 \big) = P \big( W(r') > \sqrt{a x} \, (1 + r') \text{ for some } r' \ge 0 \big) = e^{-2 a x} . $$

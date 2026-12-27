@@ -46,7 +46,7 @@ assert all(abs(z) < EDGE for _, z in STEPS + LINE)
 assert abs(deviation(0.5) - math.sqrt(math.pi / 2)) < 1e-9 and 1.96 * deviation(A) < EDGE
 
 ALT = ("A path with small steps and a thin curve that stays near it, between 0.1 and 0.9. Two dashed curves lie above and below "
-       "them, nearest to the axis in the middle and farther away at both ends.")
+       "them, nearest to each other in the middle and farther apart at both ends.")
 
 
 @figure("p7-dnkc-quantile-process", size=(WIDE * 1.06, 2.3), aspect="auto", alt=ALT)
