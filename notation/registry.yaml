@@ -708,6 +708,8 @@ symbols:
         meaning: 'the integral of x^n(x-1)^{n+1} e^x/n! over [0, 1]'
       - scope: N23/03-summability
         meaning: 'the integral of x \eta(x) over [0, \infty) for a cutoff function \eta, as C_\eta'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the coefficients of the two solutions at 1 in F, as C_1 and C_2'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -862,6 +864,8 @@ symbols:
         meaning: 'a lattice, the integer combinations of the rows of a basis B'
       - scope: C9/06-discrete-logarithms
         meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'a path from -i\infty to i\infty that separates the poles of \Gamma(a + s) \Gamma(b + s) from those of \Gamma(-s)'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1877,6 +1881,8 @@ symbols:
         meaning: a fundamental discriminant, the modulus of chi_D with a sign
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the product of all the numbers D_i'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the plane without the half-lines (-\infty, 0] and [1, \infty)'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2638,6 +2644,8 @@ symbols:
         meaning: 'the set of the patterns h(x, y) with y \in A, as U(x, A)'
       - scope: G17/05-ends-of-groups
         meaning: the set of the ends that lie in a component C of the graph X without the finite set K, as U(K, C)
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the confluent function of Tricomi, as U(a, c, z)'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -3059,6 +3067,8 @@ symbols:
         meaning: 'the 2-form dx^1 \wedge dy^1 + ... + dx^k \wedge dy^k on \mathbb{C}^k'
       - scope: F14/06-rigid-categories
         meaning: 'the vector \sum_j e_j \otimes e_j of H \otimes H for an orthonormal basis e_j'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the inside of the closed curve \Gamma; the outside is \Omega'''
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -3611,6 +3621,8 @@ symbols:
         meaning: 'the cost of a flow f, the sum of the costs c(a) f(a), as c(f)'
       - scope: G16/05-moment-maps
         meaning: 'the error \{\mu_\xi, \mu_\zeta\} - \mu_{[\xi, \zeta]} of a moment map \mu, as c(\xi, \zeta)'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -3945,6 +3957,8 @@ symbols:
         meaning: the sum of \varphi(n) for the integers 1 <= n <= x
       - scope: D14/08-quantum
         meaning: the forrelation of two functions f and g, as \Phi(f, g)
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the product of gamma functions and a power under the integral of Barnes, as \Phi(s)'
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -6131,6 +6145,8 @@ symbols:
         meaning: 'the number of monomials in n variables with exponents at most 2 and total degree at most 2n/3, as M(n)'
       - scope: N23/04-tauberian-theorems
         meaning: 'the sum of the Möbius function \mu(n) over n at most x, as M(x)'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the arithmetic-geometric mean of two positive numbers, as M(\alpha, \beta); with three arguments, the confluent function of Kummer, as M(a, c, z)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -6893,6 +6909,8 @@ symbols:
         meaning: 'a maximal torus of a compact Lie group'
       - scope: N12/10-schrodinger-operators
         meaning: the kinetic energy of an eigenvector psi, the square of the norm of grad psi
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the unit tangent vector of the closed curve \Gamma, as T(y)'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -6977,6 +6995,8 @@ symbols:
         meaning: 'the drift that Girsanov''s theorem removes'
       - scope: P6/11-black-scholes
         meaning: 'the market price of risk (\mu - r)/\sigma'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the operator z d/dz'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -7247,6 +7267,8 @@ symbols:
         meaning: 'the mean of -log Z_r(x) over the source letters x, for a law r on the answers, as F(r)'
       - scope: N24/04-abel-radon
         meaning: 'the line transform of a radial function, its integral over a line at the distance p from 0, as F(p)'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the hypergeometric function and its continuation to the plane without [1, \infty), as F(a, b; c; z); also this function with one changed parameter, as F(a + 1) for F(a + 1, b; c; z)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -7480,6 +7502,8 @@ symbols:
         meaning: the sectional curvature of the plane sigma, also written K(u, v) for a basis u, v
       - scope: A10/05-ext-tor
         meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the complete elliptic integral of the first kind with the modulus k, as K(k)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -7768,6 +7792,8 @@ symbols:
         meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
       - scope: D7/11-graph-limits
         meaning: 'the degree of the point x of a graphon divided by the edge density, the density of the end of a random edge'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the mean of a function f on a curve with the equilibrium density as the weight, as m(f)'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -8057,6 +8083,8 @@ symbols:
         meaning: 'the rate in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
       - scope: P7/06-delta-method
         meaning: 'the inverse of a change of parameters, or a standardized fourth moment'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the curvature of the closed curve \Gamma'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -10274,6 +10302,8 @@ symbols:
         meaning: 'the operator with the Volterra kernel k, (Ku)(t) = \int_0^t k(t, s) u(s) ds'
       - scope: N23/04-tauberian-theorems
         meaning: 'the kernel 2k(v) - k(v - 1) - k(v - \sqrt{2}) in the proof of the prime number theorem'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the operator with the kernel of the double layer potential on a curve, the Neumann-Poincaré operator'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -10758,6 +10788,8 @@ symbols:
         meaning: the Frobenius of Witt vectors, which shifts the ghost components by one place to the left
       - scope: T8/03-liouville-e-pi
         meaning: 'the sum of a polynomial f and all its derivatives'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the hypergeometric function F(a, b; c; z) with fixed parameters'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -11188,6 +11220,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the channel that makes the weak output from the strong one'
         concept: degraded-broadcast-channel
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the constant value of the potential of the equilibrium density inside a curve'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -11488,6 +11522,8 @@ symbols:
         meaning: 'the standard normal distribution function'
       - scope: C7/04-flows-cuts
         meaning: 'the sum of the heights of the active vertices'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the fundamental solution of -\Delta, in the plane (1/(2 pi)) log(1/|x|) and in space 1/(4 pi |x|)'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -13004,6 +13040,8 @@ symbols:
         meaning: 'the number of FORS trees of SLH-DSA; also the rank of the module in module-LWE, ML-KEM and ML-DSA, and the dimension of a code'
       - scope: N23/04-tauberian-theorems
         meaning: 'the kernel of a mean k * h on \mathbb{R}'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the kernel (x - y).n(y)/(2 pi |x - y|^2) of the double layer potential on a curve'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -13013,6 +13051,8 @@ symbols:
         meaning: 'the block length of a block cipher'
       - scope: C9/11-post-quantum
         meaning: 'the number of bytes of a hash value of SLH-DSA; also the degree of X^n + 1 and the length of a code'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'the outer unit normal of the closed curve \Gamma, as n(y)'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -13409,6 +13449,8 @@ symbols:
     local:
       - scope: P4/01-kolmogorov-extension
         meaning: a countable set of coordinates on which an event depends
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the period of small swings of a pendulum'
   - latex: 'U_0'
     meaning: the matrix of the second derivatives of the potential energy at an equilibrium, in the quadratic part U_2(q) = q . U_0 q / 2
     concept: normal-mode
@@ -13615,6 +13657,8 @@ symbols:
         meaning: 'the group with the generators and the relations of the symmetric group'
       - scope: G16/03-hamiltonian-flows
         meaning: 'the group of the fluxes of the closed paths of symplectomorphisms, a subgroup of H^1(M)'
+      - scope: N24/05-boundary-integral-equations
+        meaning: 'a closed curve of class C^2 in the plane, and in the section on surfaces a closed surface'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -13811,6 +13855,9 @@ symbols:
     meaning: the root system of rank 2 with twelve roots
     concept: root-system
     volume: A9
+    local:
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'with G_1, the two solutions of the hypergeometric equation with a simple behavior at 1'
   # P4 Stochastic Processes, Chapter 6, symbol tables
   - latex: '\zeta'
     meaning: the explosion time
@@ -13869,6 +13916,8 @@ symbols:
     local:
       - scope: N16/09-ornstein-theorem
         meaning: 'the probability that a bracket has no partner within n places, 2^{-n} times the middle binomial coefficient of n'
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'the coefficient of z^n in a hypergeometric series'
   - latex: 'Q_t'
     meaning: a regenerative process, or the number in a system at the time t
     concept: regenerative-process
@@ -14772,6 +14821,9 @@ symbols:
     meaning: the constant of the data error in the bound for stable recovery
     concept: restricted-isometry-constant
     volume: C6
+    local:
+      - scope: N23/07-hypergeometric-functions
+        meaning: 'with C_2, the coefficients of the solutions G_1 and G_2 in F'
   - latex: '\lVert w \rVert_A'
     meaning: the smallest 1-norm of a vector z with Az = w
     volume: C6
@@ -18922,3 +18974,28 @@ symbols:
   - latex: 'I_h'
     meaning: 'the Wiener integral \int_0^1 h'' \, dB of h in the Cameron-Martin space, as a function of the path'
     volume: P6
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 7
+  - latex: 'G_1'
+    meaning: 'with G_2, the two solutions of the hypergeometric equation with a simple behavior at 1'
+    volume: N23
+  - latex: '{}_pF_q'
+    meaning: 'the generalized hypergeometric series with p parameters above and q parameters below'
+    concept: generalized-hypergeometric-series
+    volume: N23
+  - latex: '\vartheta_{.}'
+    meaning: 'the theta functions of q for j = 2, 3, 4: the sums of q^{(n + 1/2)^2}, of q^{n^2} and of (-1)^n q^{n^2} over all integers n'
+    concept: theta-function
+    volume: N23
+  # N24 Integral Equations, Chapter 5
+  - latex: 'D\varphi'
+    meaning: 'the double layer potential with the density \varphi on a curve or a surface'
+    concept: double-layer-potential
+    volume: N24
+  - latex: 'q_\Gamma'
+    meaning: 'the largest value of 2|\lambda| over the eigenvalues \lambda of the Neumann-Poincaré operator of a curve \Gamma other than -1/2'
+    concept: neumann-poincare-operator
+    volume: N24
+  - latex: '\widetilde K'
+    meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
+    concept: neumann-poincare-operator
+    volume: N24

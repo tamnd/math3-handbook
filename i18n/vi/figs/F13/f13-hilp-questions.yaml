@@ -1,0 +1,17 @@
+# The labels of figs/F13/f13-hilp-questions.py in Vietnamese.
+'Which induction proves that it is consistent?': 'Phép quy nạp nào chứng minh rằng nó phi mâu thuẫn?'
+'Which ordinals does it prove well-ordered?': 'Nó chứng minh những số thứ tự nào được sắp thứ tự tốt?'
+'Which functions does it prove total?': 'Nó chứng minh những hàm nào là toàn phần?'
+'Which true statements does it miss?': 'Nó bỏ sót những mệnh đề đúng nào?'
+'Over which weaker theory is it conservative?': 'Nó bảo toàn trên lý thuyết yếu hơn nào?'
+'Chapter 4': 'Chương 4'
+'Chapter 5': 'Chương 5'
+'Chapter 6': 'Chương 6'
+'Chapter 7': 'Chương 7'
+'Gentzen''s proof': 'Chứng minh của Gentzen'
+'Provable totality': 'Tính toàn phần chứng minh được'
+'Independence': 'Tính độc lập'
+'Dialectica': 'Dialectica'
+'The same questions: weaker theories in Chapters 8 and 9, stronger ones in Chapters 10 to 12': 'Cùng các câu hỏi đó: lý thuyết yếu hơn ở Chương 8 và 9, lý thuyết mạnh hơn ở Chương 10 đến 12'
+alt:
+  f13-hilp-questions: "Ở bên trái có năm khung với các câu hỏi về một lý thuyết. Phép quy nạp nào chứng minh rằng nó phi mâu thuẫn? Nó chứng minh những số thứ tự nào được sắp thứ tự tốt? Nó chứng minh những hàm nào là toàn phần? Nó bỏ sót những mệnh đề đúng nào? Nó bảo toàn trên lý thuyết yếu hơn nào? Ở bên phải có bốn khung với các chương. Các mũi tên dẫn từ hai câu hỏi đầu đến Chương 4, Chứng minh của Gentzen, từ câu hỏi thứ ba đến Chương 5, Tính toàn phần chứng minh được, từ câu hỏi thứ tư đến Chương 6, Tính độc lập, và từ câu hỏi cuối đến Chương 7, Dialectica. Một khung rộng ở dưới nói: cùng các câu hỏi đó cho những lý thuyết yếu hơn ở Chương 8 và 9, và cho những lý thuyết mạnh hơn ở Chương 10 đến 12."

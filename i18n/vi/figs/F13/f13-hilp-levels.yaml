@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-hilp-levels.py in Vietnamese.
+'a proof in $T$': 'một chứng minh trong $T$'
+'a number': 'một số'
+'a formula of $\mathsf{PRA}$': 'một công thức của $\mathsf{PRA}$'
+'code': 'mã hóa'
+'check': 'kiểm tra'
+'proof': 'chứng minh'
+'again': 'lần nữa'
+alt:
+  f13-hilp-levels: "Ba khung từ trái sang phải. Khung bên trái có một chứng minh, vẽ thành một cây với công thức A ở gốc. Một mũi tên với chữ “mã hóa” dẫn đến khung giữa có số p. Một mũi tên với chữ “kiểm tra” dẫn đến khung bên phải có đẳng thức Prf của p và mã của A bằng 1, một công thức của PRA. Một mũi tên nét đứt đi từ khung bên phải sang phải, chỉ một chứng minh của công thức này, và chứng minh đó lại có một mã."

@@ -5971,6 +5971,11 @@ Words that the chapters added:
 | 5 | zone (of a sphere); band; orthant; half-cone | đới cầu; dải; góc tọa độ; nửa mặt nón |
 | 5 | homogeneous Hamiltonian space; points over an edge | không gian Hamilton thuần nhất; các điểm nằm phía trên một cạnh |
 | 5 | spectrum; flag; quantization | phổ; cờ; lượng tử hóa |
+| 6 | slice (of an action); basic form; central value | lát; dạng cơ sở; giá trị trung tâm |
+| 6 | shifting trick; reduction in stages; normal form near a level | thủ thuật dịch chuyển; rút gọn theo giai đoạn; dạng chuẩn ở gần một mức |
+| 6 | bending flow; flat triangle | dòng uốn; tam giác dẹt |
+| 6 | connection form; magnetic term; density | dạng liên thông; số hạng từ; mật độ |
+| 6 | cone point; shell; to blow up a point | đỉnh nón; lớp vỏ; nổ một điểm |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6394,6 +6399,12 @@ Words that need a choice:
 | ordinal analysis | phân tích số thứ tự |
 | collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
 | base theory | lý thuyết nền |
+| bound (noun) | cận; bị chặn is the adjective |
+| arithmetization; code | phép số học hóa; mã |
+| Rosser proof; disturbed (of a proof) | chứng minh Rosser; bị phá |
+| interpretation of a theory; to restrict quantifiers to a domain | phép diễn giải; giới hạn các lượng từ vào miền |
+| detour | đường vòng |
+| tactic; inductive family (computer proofs) | chiến thuật; họ quy nạp |
 | the planned volume F20 | cuốn sách dự kiến F20 |
 
 Terms that the plan homes, by chapter:

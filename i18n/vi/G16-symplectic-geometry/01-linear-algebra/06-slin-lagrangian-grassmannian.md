@@ -1,7 +1,7 @@
 ---
 title: "Không gian các không gian con Lagrange"
 source: content/G16-symplectic-geometry/01-linear-algebra/06-slin-lagrangian-grassmannian.md
-source_hash: "650d208d"
+source_hash: "3b435b46"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong mặt phẳng, các không gian con Lagrange là các đường thẳng qu
 
 ## Không gian con Lagrange và ma trận unita
 
-::: definition def:slin-lagrangian-grassmannian (Đa tạp Grassmann Lagrange)
+::: definition def:slin-lagrangian-grassmannian (Đa tạp Grassmann Lagrange) {lean="none: Mathlib has no Lagrangian subspaces"}
 **Đa tạp Grassmann Lagrange** $\Lambda(n)$ là tập mọi không gian con Lagrange của $(\mathbb{R}^{2n}, \omega_0)$.
 :::
 

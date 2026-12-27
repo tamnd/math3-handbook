@@ -1,0 +1,12 @@
+# The labels of figs/F13/f13-hilp-program.py in Vietnamese.
+'ideal mathematics': 'toán học lý tưởng'
+'infinite sets, all of analysis': 'các tập vô hạn, toàn bộ giải tích'
+'real statements': 'các mệnh đề thực'
+'finite objects that one can check': 'các đối tượng hữu hạn kiểm tra được'
+'a proof goes up': 'chứng minh đi lên'
+'and comes down': 'rồi đi xuống'
+'finitary proof of': 'chứng minh hữu hạn luận'
+'consistency': 'của tính phi mâu thuẫn'
+'makes it safe': 'bảo đảm an toàn'
+alt:
+  f13-hilp-program: "Hai khung rộng, khung này ở trên khung kia. Khung trên là toán học lý tưởng: các tập vô hạn và toàn bộ giải tích. Khung dưới bên trái là các mệnh đề thực, với những đối tượng hữu hạn mà ta kiểm tra được. Một đường đi bắt đầu ở khung dưới, đi lên khung trên, chạy sang phải trong khung đó, rồi đi xuống một mệnh đề thực ở khung dưới. Khung thứ hai ở dưới bên phải là một chứng minh hữu hạn luận của tính phi mâu thuẫn. Một mũi tên với dòng chữ “bảo đảm an toàn” dẫn từ khung này lên toán học lý tưởng."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="100.87pt" viewBox="0 0 378.1 100.87">
 <!-- figure f13-hilp-speedup from figs/F13/f13-hilp-speedup.py, function speedup; fig:hilp-speedup -->
-<metadata id="m3-figure">{"name": "f13-hilp-speedup", "source": "figs/F13/f13-hilp-speedup.py", "function": "speedup", "labels": ["fig:hilp-speedup"], "sha256": "99cd7570f7747d7280412f61553836f08236b54413b075ede6a6b03a6530486a", "alt": "A horizontal line with marks at equal distances: 2 sub 0, 2 sub 1, 2 sub 2, 2 sub 3, 2 sub 4, with the values 1, 2, 4, 16 and 65536 under them, then dots, then the mark 2 sub p. A dot near the left end, after 2 sub 4, is the code p of the proof in PA with the axiom Con of PA. A tinted band covers the line from the left end to the mark 2 sub p: here is no code of a proof in PA. An arrow points to the right of this mark, where the shortest proof in PA is."}</metadata>
+<metadata id="m3-figure">{"name": "f13-hilp-speedup", "source": "figs/F13/f13-hilp-speedup.py", "function": "speedup", "labels": ["fig:hilp-speedup"], "sha256": "2ae09ab85375996d0043f187adf7c1b5dc0fe9aa86e32d58e318a10cd2565b13", "alt": "A horizontal line with marks at equal distances: 2 sub 0, 2 sub 1, 2 sub 2, 2 sub 3, 2 sub 4, with the values 1, 2, 4, 16 and 65536 under them, then dots, then the mark 2 sub p. A dot just after the mark 2 sub 4 is the code p of the proof in PA with the axiom Con of PA. A tinted band covers the line from the left end to the mark 2 sub p: here is no code of a proof in PA. An arrow points to the right of this mark, where the shortest proof in PA is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
