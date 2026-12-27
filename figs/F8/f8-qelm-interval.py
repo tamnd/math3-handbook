@@ -40,7 +40,7 @@ def interval(c):
             c.label((v * s, low), str(v // 6), pos="below", size="small", gap=6)
     c.label((0, top), "0", pos="below", size="small", gap=6)
     for v, t in ((3, "3a"), (6, "2b"), (12, "6c")):
-        c.label((v * s, top), t, pos="below left" if v == 6 else ("below right" if v == 12 else "below"), size="small", gap=5)
+        c.label((v * s, top), t, pos={3: "below", 6: "below left", 12: "below right"}[v], size="small", gap=5)
     for y, v, w, t, pos in ((0.45, 3, 8.4, "3a < 6x", "left"), (0.95, 6, 11.4, "2b < 6x", "left"),
                             (1.45, 12, 5.0, "6x < 6c", "right")):
         c.segment((v * s, top), (v * s, y), color="light", width=0.5)

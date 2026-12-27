@@ -29,7 +29,7 @@ assert COUNT == (81, 59, 25)
 
 ALT = ("Three grids of 9 by 9 points in the plane of b and c, each with the curve b^2 = 4c. Over the complex numbers "
        "all points are full. Over the real numbers the points on and below the curve are full, and the points above "
-       "it are empty circles. Over the rational numbers only some points on and below the curve are full, 29 of the "
+       "it are empty circles. Over the rational numbers only some points on and below the curve are full, 25 of the "
        "81.")
 
 

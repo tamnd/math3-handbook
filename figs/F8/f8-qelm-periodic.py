@@ -32,5 +32,5 @@ def periodic(c):
         if x % 6 == 0:
             c.label((x * s, 0), str(x), pos="below", size="scriptsize", gap=6)
     for lo in (-18, -12, 6, 12):
-        c.brace(((lo - 0.4 + (0 if lo < 0 else 0)) * s, 0.28), ((lo + 5.4) * s, 0.28), "6", size="scriptsize", color="ink")
+        c.brace(((lo - 0.4) * s, 0.28), ((lo + 5.4) * s, 0.28), "6", size="scriptsize", color="ink")
     c.text((0, 0.4), "no pattern", size="small", pos="above", gap=0)
