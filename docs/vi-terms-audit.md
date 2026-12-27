@@ -6881,6 +6881,8 @@ Words that need a choice:
 | slice; model domain; shear; iterate of a map | lát cắt; miền mẫu; phép trượt; ánh xạ lặp (giá trị lặp for the values) |
 | basis form; ∂̄-closed; zero of order m | dạng cơ sở; ∂̄-đóng; không điểm cấp m |
 | Cauchy's estimates; maximum principle | ước lượng Cauchy, as in N5; nguyên lý cực đại |
+| good polydisc; order of a germ; monodromy | đa đĩa tốt; cấp của mầm; đơn đạo |
+| convex polygonal line; truncated series; initial part | đường gấp khúc lồi; chuỗi cắt cụt; phần đầu |
 
 Terms that the plan homes, by chapter:
 

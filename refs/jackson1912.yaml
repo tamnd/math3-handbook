@@ -1,0 +1,12 @@
+key: jackson1912
+type: article
+authors: [Dunham Jackson]
+title: On approximation by trigonometric sums and polynomials
+journal: Transactions of the American Mathematical Society
+volume: 13
+number: 4
+year: 1912
+pages: 491-515
+doi: 10.1090/S0002-9947-1912-1500930-2
+open: true
+note: Bounds the distance from a function to the trigonometric sums and to the polynomials of degree n by its modulus of continuity and by its derivatives.
