@@ -194,7 +194,7 @@ Let $g_i = z^{m - i}w^i$ for $i = 0, \dots, m$. The $m$ relations
 $$ r_i = w \, e_{i - 1} - z \, e_i \qquad (i = 1, \dots, m) $$
 hold, since $wz^{m - i + 1}w^{i - 1} = z \cdot z^{m - i}w^i$.
 
-*They generate all relations.* We use induction on $m$. For $m = 0$ there is one generator $1$ and only the relation $0$. Let $m \ge 1$ and $\sum_i a_ig_i = 0$. All $g_i$ with $i < m$ are multiples of $z$, so $z$ divides $a_mw^m$, and $a_m = -hz$ for a germ $h$. The relation $a - hr_m$ has the last component $0$. We divide it by $z$ and get a relation of the generators for $m - 1$. By the induction it is a combination of $r_1, \dots, r_{m - 1}$.
+*They generate all relations.* We use induction on $m$. For $m = 0$ there is one generator $1$ and only the relation $0$. Let $m \ge 1$ and $\sum_i a_ig_i = 0$. All $g_i$ with $i < m$ are multiples of $z$, so $z$ divides $a_mw^m$, and $a_m = -hz$ for a germ $h$. The relation $a - hr_m$ has the last component $0$. We divide its equation by $z$ and get a relation of the generators for $m - 1$. By the induction it is a combination of $r_1, \dots, r_{m - 1}$.
 
 *They have no relations.* Let $\sum_i h_ir_i = 0$. The component $0$ is $h_1w = 0$, so $h_1 = 0$. The component $1$ is then $h_2w = 0$, and so on. So all $h_i$ are $0$. The resolution is
 $$ 0 \longrightarrow \mathcal{O}_2^m \longrightarrow \mathcal{O}_2^{m + 1} \longrightarrow \mathcal{O}_2 \longrightarrow \mathcal{O}_2/I \longrightarrow 0 . $$
