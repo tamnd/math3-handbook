@@ -151,8 +151,8 @@ func Combination(c Term, a ...int64) Formula {
 		parts = append(parts, AtMost(Num(0), Var(v)))
 	}
 	f := All(append(parts, Equal(sum, c))...)
-	for _, v := range vars {
-		f = Exists(v, f)
+	for i := range vars { // the last variable is the innermost one
+		f = Exists(vars[len(vars)-1-i], f)
 	}
 	return f
 }

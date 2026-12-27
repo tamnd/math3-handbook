@@ -75,6 +75,7 @@ func TestCombinations(t *testing.T) {
 		var miss []int64
 		last := test.miss[len(test.miss)-1]
 		g := Eliminate(Combination(c, test.a...))
+		t.Logf("%v: %d parts", test.a, len(g.Args))
 		for k := int64(0); k <= 2*last; k++ {
 			if !isTrue(t, g.Sub("c", Num(k))) {
 				miss = append(miss, k)
