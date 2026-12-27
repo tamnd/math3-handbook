@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 22,115 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,495 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 22,128 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,508 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
