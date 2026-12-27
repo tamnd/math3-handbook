@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.01pt" height="140.73pt" viewBox="0 0 371.01 140.73">
 <!-- figure n12-krel-relative from figs/N12/n12-krel-relative.py, function relative; fig:krel-relative -->
-<metadata id="m3-figure">{"name": "n12-krel-relative", "source": "figs/N12/n12-krel-relative.py", "function": "relative", "labels": ["fig:krel-relative"], "sha256": "0183447074e5b97b7728a3b93e0cdf41dca41dd989963a79e7db2853f210ce5b", "alt": "Two panels. Left: three bell-shaped radial profiles against r, for s = 1, 1/2 and 1/4; the narrower ones are taller, the narrowest reaching 3.4 at r = 0. Right: on logarithmic axes with s from 0.01 to 10, a line of slope -1 for ||Vu||/||u|| and a line of slope 1 for ||Vu||/||Delta u||."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-relative", "source": "figs/N12/n12-krel-relative.py", "function": "relative", "labels": ["fig:krel-relative"], "sha256": "0183447074e5b97b7728a3b93e0cdf41dca41dd989963a79e7db2853f210ce5b", "alt": "Hai phần. Bên trái: ba biên dạng hình chuông theo bán kính r, với s = 1, 1/2 và 1/4; biên dạng càng hẹp thì càng cao, và biên dạng hẹp nhất đạt 3.4 tại r = 0. Bên phải: trên các trục lôgarit với s từ 0.01 đến 10, một đường thẳng có hệ số góc -1 cho ||Vu||/||u|| và một đường thẳng có hệ số góc 1 cho ||Vu||/||Delta u||."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

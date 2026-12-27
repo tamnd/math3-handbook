@@ -1,0 +1,8 @@
+# The labels of figs/F8/f8-ulpr-tree.py in Vietnamese.
+'level 0': 'mức 0'
+'level 1': 'mức 1'
+'level 2': 'mức 2'
+'level 3': 'mức 3'
+'level 4': 'mức 4'
+alt:
+  f8-ulpr-tree: "Một cây nhị phân mọc xuống dưới với các mức từ 0 đến 4, lần lượt có 1, 2, 4, 8 và 16 điểm. Hai nhánh được đánh dấu, một nhánh bằng nét liền đậm và một nhánh bằng nét đứt đậm. Chúng đi chung từ mức 0 đến mức 1 và có các điểm khác nhau ở các mức 2, 3 và 4. Các dấu chấm dưới mức cuối cho thấy cây còn tiếp tục."

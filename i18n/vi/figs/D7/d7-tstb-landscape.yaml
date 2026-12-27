@@ -1,0 +1,3 @@
+# The words of figs/D7/d7-tstb-landscape.py in Vietnamese.
+alt:
+  d7-tstb-landscape: 'Một đồ thị với số cạnh m từ 0 đến 25 theo chiều ngang và số cạnh phải xóa từ 0 đến 10 theo chiều đứng. Các chấm tạo thành các bậc ở độ cao 0, 1, 2 và 3, đạt 4 tại m = 20, rồi giảm xuống 1 tại 21 và bằng 0 từ 22 trở đi. Một đường nét đứt giảm xuống 0 tại 25. Một đường cong tăng đến 6.25 tại 12.5, giảm xuống 0 tại 25, và chạm vào chấm tại 20.'

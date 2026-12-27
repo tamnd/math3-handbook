@@ -1,2 +1,4 @@
 # The labels of figs/F9/f9-absm-opening.py in Vietnamese.
 'no element': 'không có phần tử'
+alt:
+  f9-absm-opening: 'Năm hàng, từ V_0 đến V_4 kể từ dưới lên. V_0 không có chấm nào, V_1 có một, V_2 có hai, V_3 có bốn và V_4 có mười sáu chấm. Các chấm của một hàng mà cũng thuộc hàng dưới là chấm rỗng, và các chấm mới là chấm đặc. Trong hàng của V_4, hai chấm được khoanh tròn, b = {V_2} ở giữa và a = V_3 ở đầu bên phải. Phía trên hàng này là một hình vuông rỗng cho cặp {a, b}, được nối với hai chấm bằng các đường nét đứt, với ghi chú rằng cặp này không thuộc V_4.'

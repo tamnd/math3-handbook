@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-mmax-counting.py in Vietnamese.
 '(a)~four pieces of side $\frac12$': '(a)~bốn mảnh cạnh $\frac12$'
 '(b)~sixteen pieces of side $\frac14$': '(b)~mười sáu mảnh cạnh $\frac14$'
+alt:
+  n12-mmax-counting: 'Hai phần, mỗi phần có ba hàm bậc thang tăng theo lambda từ 0 đến 400 với một đường nét đứt lambda/(4 pi) đi lên tới 32. Bên trái, bốn mảnh: hàm bậc thang thấp nhất N_D nhảy lên 4 tại 79 và đạt 24, hàm ở giữa là hàm đếm Dirichlet của hình vuông, nằm dưới đường nét đứt và đạt 26, và hàm cao nhất N_N đạt 52. Bên phải, mười sáu mảnh: N_D bằng 0 cho tới 316 rồi bằng 16, và N_N nhảy lên 16 tại 0 và đạt 64.'

@@ -4,3 +4,5 @@
 'exact tail': 'đuôi chính xác'
 '(b)~the mean $1$': '(b)~kỳ vọng $1$'
 'Bernstein': 'Bernstein'
+alt:
+  p8-sgv-bennett: 'Hai phần trên thang lôgarit. (a) Với kỳ vọng 100, hai cận nằm sát nhau phía trên các chấm của đuôi chính xác, và đuôi Gauss chấm chấm xuống thấp hơn các chấm. (b) Với kỳ vọng 1, đường cong Bennett nét liền đi theo các chấm, còn đường cong Bernstein nét đứt nằm cao hơn nhiều ở bên phải.'

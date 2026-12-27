@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.92pt" height="113.91pt" viewBox="0 0 373.92 113.91">
 <!-- figure a1-householder-mirror from figs/A1/a1-householder-mirror.py, function mirror; fig:householder-mirror -->
-<metadata id="m3-figure">{"name": "a1-householder-mirror", "source": "figs/A1/a1-householder-mirror.py", "function": "mirror", "labels": ["fig:householder-mirror"], "sha256": "2ba77625297852a1ed5991b9abd201c782337f005e9e55242ed1b86d550efaff", "alt": "Two panels with the arrow x = (3, 4). On the left a dashed mirror line through the origin, at a right angle to v = (-2, 4), reflects x onto (5, 0). On the right another mirror, at a right angle to v = (8, 4), reflects x onto (-5, 0). An arc of radius 5 joins x to its image in each panel."}</metadata>
+<metadata id="m3-figure">{"name": "a1-householder-mirror", "source": "figs/A1/a1-householder-mirror.py", "function": "mirror", "labels": ["fig:householder-mirror"], "sha256": "2ba77625297852a1ed5991b9abd201c782337f005e9e55242ed1b86d550efaff", "alt": "Hai phần với mũi tên x = (3, 4). Bên trái, một đường gương nét đứt qua gốc tọa độ, vuông góc với v = (-2, 4), phản xạ x thành (5, 0). Bên phải, một tấm gương khác, vuông góc với v = (8, 4), phản xạ x thành (-5, 0). Trong mỗi phần, một cung tròn bán kính 5 nối x với ảnh của nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

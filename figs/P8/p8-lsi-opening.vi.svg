@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.2pt" height="153.89pt" viewBox="0 0 358.2 153.89">
 <!-- figure p8-lsi-opening from figs/P8/p8-lsi-opening.py, function opening; fig:lsi-opening -->
-<metadata id="m3-figure">{"name": "p8-lsi-opening", "source": "figs/P8/p8-lsi-opening.py", "function": "opening", "labels": ["fig:lsi-opening"], "sha256": "e74edd1739fec0980139f5275b83de66c6c78042a3cabebc112b8df976131f7b", "alt": "Two drawings of a cube. (a) The value 3 at two opposite vertices and 1 at the six others. (b) Numbers at the middles of the twelve edges: 2 on the six thick edges that end at a vertex with the value 3, and 1 on the six thin edges."}</metadata>
+<metadata id="m3-figure">{"name": "p8-lsi-opening", "source": "figs/P8/p8-lsi-opening.py", "function": "opening", "labels": ["fig:lsi-opening"], "sha256": "e74edd1739fec0980139f5275b83de66c6c78042a3cabebc112b8df976131f7b", "alt": "Hai hình vẽ một hình lập phương. (a) Giá trị 3 tại hai đỉnh đối nhau và 1 tại sáu đỉnh còn lại. (b) Các số ở giữa mười hai cạnh: 2 trên sáu cạnh đậm có một đầu là đỉnh mang giá trị 3, và 1 trên sáu cạnh mảnh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

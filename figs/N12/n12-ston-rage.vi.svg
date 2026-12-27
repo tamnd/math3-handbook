@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.15pt" height="140.73pt" viewBox="0 0 373.15 140.73">
 <!-- figure n12-ston-rage from figs/N12/n12-ston-rage.py, function rage; fig:ston-rage -->
-<metadata id="m3-figure">{"name": "n12-ston-rage", "source": "figs/N12/n12-ston-rage.py", "function": "rage", "labels": ["fig:ston-rage"], "sha256": "8202081f4a612759f1c1c3599027654c0f2b8c599f67f5b91d86b7329e7856e4", "alt": "Two panels. Left: on x from -20 to 30, the dashed well -2 sech^2 x at a quarter of its depth, a density with two peaks of height 0.38 near the origin at t = 0, and at t = 2 and t = 4 lower, wider densities moving to the right, with a small part moving left. Right: against t from 0 to 8, a flat line just below 1 for the bound state, and the mass of the scattering state in [-5, 5] falling from 1 to about 0.23 at t = 2 and 0.02 at t = 8."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ston-rage", "source": "figs/N12/n12-ston-rage.py", "function": "rage", "labels": ["fig:ston-rage"], "sha256": "8202081f4a612759f1c1c3599027654c0f2b8c599f67f5b91d86b7329e7856e4", "alt": "Hai phần. Bên trái: với x từ -20 đến 30, giếng thế nét đứt -2 sech^2 x vẽ ở một phần tư độ sâu, một mật độ với hai đỉnh cao 0.38 ở gần gốc tọa độ tại t = 0, và tại t = 2 và t = 4 các mật độ thấp hơn, rộng hơn chuyển động sang phải, với một phần nhỏ chuyển động sang trái. Bên phải: theo t từ 0 đến 8, một đường nằm ngang ngay dưới 1 ứng với trạng thái liên kết, và khối lượng của trạng thái tán xạ trong [-5, 5] giảm từ 1 xuống khoảng 0.23 tại t = 2 và 0.02 tại t = 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

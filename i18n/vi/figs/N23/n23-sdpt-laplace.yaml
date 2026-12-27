@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-sdpt-laplace.py in Vietnamese.
+alt:
+  n23-sdpt-laplace: "Bên trái: một đường cong đi xuống từ góc trên bên trái đến điểm thấp nhất tại t = 1 với giá trị 1, ở đó đường nằm ngang, rồi đi lên chậm. Bên phải: ba đỉnh tại t = 1 với độ cao 1. Đỉnh rộng nhất ứng với x = 5, đỉnh hẹp nhất ứng với x = 100. Một dải màu nhạt từ khoảng 0.55 đến 1.45 chứa gần như toàn bộ diện tích dưới đường cong ở giữa."

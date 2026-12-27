@@ -1,0 +1,6 @@
+# The labels of figs/F8/f8-qelm-three-fields.py in Vietnamese.
+'(a)~over $\mathbb{C}$': '(a)~trên $\mathbb{C}$'
+'(b)~over $\mathbb{R}$': '(b)~trên $\mathbb{R}$'
+'(c)~over $\mathbb{Q}$': '(c)~trên $\mathbb{Q}$'
+alt:
+  f8-qelm-three-fields: "Ba lưới gồm 9 nhân 9 điểm trong mặt phẳng của b và c, mỗi lưới có đường cong b^2 = 4c. Trên các số phức, mọi điểm đều đặc. Trên các số thực, các điểm nằm trên đường cong và phía dưới nó là điểm đặc, còn các điểm phía trên là vòng tròn rỗng. Trên các số hữu tỉ, chỉ một số điểm trên đường cong và phía dưới nó là điểm đặc, đó là 25 trong 81 điểm."

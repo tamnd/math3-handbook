@@ -2,3 +2,5 @@
 '(a)~$|e^{-itH_V} x|^2$ at $t = 0, 2, 4$': '(a)~$|e^{-itH_V} x|^2$ tại $t = 0, 2, 4$'
 '(b)~the mass in $[-5, 5]$': '(b)~khối lượng trong $[-5, 5]$'
 'the packet': 'bó sóng'
+alt:
+  n12-ston-rage: 'Hai phần. Bên trái: với x từ -20 đến 30, giếng thế nét đứt -2 sech^2 x vẽ ở một phần tư độ sâu, một mật độ với hai đỉnh cao 0.38 ở gần gốc tọa độ tại t = 0, và tại t = 2 và t = 4 các mật độ thấp hơn, rộng hơn chuyển động sang phải, với một phần nhỏ chuyển động sang trái. Bên phải: theo t từ 0 đến 8, một đường nằm ngang ngay dưới 1 ứng với trạng thái liên kết, và khối lượng của trạng thái tán xạ trong [-5, 5] giảm từ 1 xuống khoảng 0.23 tại t = 2 và 0.02 tại t = 8.'

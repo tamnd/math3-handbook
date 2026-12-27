@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-gcp-opening.py in Vietnamese.
 '(a)~side $0.8$': '(a)~cạnh $0.8$'
 '(b)~side $2$': '(b)~cạnh $2$'
+alt:
+  p8-gcp-opening: 'Hai phần với một đường thẳng qua 0 và một mũi tên g trên đường thẳng đó. (a) Ba điểm gần 0, có chân đường vuông góc trên đường thẳng ở gần nhau. (b) Ba điểm của một tam giác lớn hơn, có chân đường vuông góc trên đường thẳng ở xa nhau. Trong cả hai phần, chân của điểm thứ nhất là xa nhất theo hướng của g.'

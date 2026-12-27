@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-sadj-escape.py in Vietnamese.
+alt:
+  n12-sadj-escape: 'Hai đường cong của vị trí x theo thời gian t, cùng bắt đầu tại x = 1. Đường cong 1/(1 - 2t) ứng với thế -x^4 vọt lên dọc theo đường thẳng đứng nét đứt t = 1/2 và ra khỏi hình trước đường này. Đường cong e^{2t} ứng với thế -x^2 đi lên chậm hơn và ở khoảng 7.4 tại t = 1.'

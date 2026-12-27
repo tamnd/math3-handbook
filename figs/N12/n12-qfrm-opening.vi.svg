@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.16pt" height="205.14pt" viewBox="0 0 205.16 205.14">
 <!-- figure n12-qfrm-opening from figs/N12/n12-qfrm-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "n12-qfrm-opening", "source": "figs/N12/n12-qfrm-opening.py", "function": "opening", "labels": [], "sha256": "9fc12c7cb99bb765538a5f4dc4094a29b49a8324357b545f55499b002e518e7f", "alt": "An L-shaped region made of three unit squares: the square from -1 to 1 in both directions without its lower right quarter. Nine closed level lines of the first eigenfunction fill it. The outer ones follow the edge, bending around the inner corner at the origin; the inner ones are small ovals in the upper left square, where the eigenfunction is largest."}</metadata>
+<metadata id="m3-figure">{"name": "n12-qfrm-opening", "source": "figs/N12/n12-qfrm-opening.py", "function": "opening", "labels": [], "sha256": "9fc12c7cb99bb765538a5f4dc4094a29b49a8324357b545f55499b002e518e7f", "alt": "Một miền hình chữ L ghép từ ba hình vuông đơn vị: hình vuông từ -1 đến 1 theo cả hai chiều, bỏ đi phần tư bên phải ở dưới. Chín đường mức khép kín của hàm riêng đầu tiên lấp đầy miền. Các đường ở ngoài đi theo mép và uốn quanh góc lõm ở gốc tọa độ; các đường ở trong là những hình bầu dục nhỏ trong hình vuông trên bên trái, nơi hàm riêng lớn nhất."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

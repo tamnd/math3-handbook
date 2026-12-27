@@ -2,3 +2,5 @@
 'uniform': 'phân phối đều'
 'sign': 'dấu ngẫu nhiên'
 'Gaussian': 'Gauss'
+alt:
+  p8-sgv-psi2: 'Ba đường cong giảm theo trục s. Mỗi đường cắt mức nét đứt 2 một lần, tại 0.773 với phân phối đều, tại 1.201 với một dấu ngẫu nhiên và tại 1.633 với một biến Gauss. Cả ba dần tới 1.'

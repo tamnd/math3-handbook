@@ -51,7 +51,7 @@ for _k in range(1, 161):
     assert abs(_m * (ai(-_r) - lead(-_r)[0])) < 0.115 / _z and abs(_m * (bi(-_r) - lead(-_r)[1])) < 0.115 / _z
 
 ALT = ("Two waves on the left side with slowly falling height towards the left. On the right side Ai falls to 0 and Bi rises "
-       "out of the picture. Dashed curves lie on the solid ones, and near 0 they bend away up or down.")
+       "out of the picture. Dashed curves lie on the solid ones, and near 0 they leave them and bend up.")
 
 
 @figure("n23-sdpt-airy", size=(FULL * 0.95, 2.6), aspect="auto", alt=ALT)

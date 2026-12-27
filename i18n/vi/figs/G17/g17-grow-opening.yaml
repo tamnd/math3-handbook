@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-grow-opening.py in Vietnamese.
 'slope 2': 'hệ số góc 2'
 'slope 4': 'hệ số góc 4'
+alt:
+  g17-grow-opening: 'Năm dãy chấm theo bán kính n từ 1 đến 32, với thang lôgarit trên cả hai trục. Các chấm của Z2 đi theo một đường nét đứt có hệ số góc 2, và các chấm của nhóm Heisenberg đi theo một đường nét đứt có hệ số góc 4. Các chấm của nhóm tự do, nhóm người thắp đèn và nhóm Grigorchuk cong lên trên, trong đó các chấm của nhóm tự do cong nhiều nhất.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="459.79pt" height="185.33pt" viewBox="0 0 459.79 185.33">
 <!-- figure a1-parallelogram from figs/A1/a1-parallelogram.py; fig:vector-sum-parallelogram -->
-<metadata id="m3-figure">{"name": "a1-parallelogram", "source": "figs/A1/a1-parallelogram.py", "function": "", "labels": ["fig:vector-sum-parallelogram"], "sha256": "90fa1d3a8e8371b717f05352f069f6c8ca57d54ff71176049851d67340a2a158", "alt": "Three panels on a grid, all from the origin to the point (3, 4). (a) The arrow u and then v from its tip. (b) The arrow v and then u from its tip. (c) Both arrows from the origin, the tinted parallelogram on them, and its diagonal u + v."}</metadata>
+<metadata id="m3-figure">{"name": "a1-parallelogram", "source": "figs/A1/a1-parallelogram.py", "function": "", "labels": ["fig:vector-sum-parallelogram"], "sha256": "90fa1d3a8e8371b717f05352f069f6c8ca57d54ff71176049851d67340a2a158", "alt": "Ba phần trên một lưới, tất cả đều đi từ gốc tọa độ đến điểm (3, 4). (a) Mũi tên u rồi mũi tên v từ ngọn của u. (b) Mũi tên v rồi mũi tên u từ ngọn của v. (c) Cả hai mũi tên từ gốc tọa độ, hình bình hành tô màu dựng trên chúng, và đường chéo u + v của nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

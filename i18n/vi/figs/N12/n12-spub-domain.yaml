@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-spub-domain.py in Vietnamese.
 '(a)~the densities': '(a)~các mật độ'
+alt:
+  n12-spub-domain: 'Hai phần. Bên trái: hai mật độ giảm trên [0, 40] trên thang lôgarit; mật độ của x có một đỉnh nhọn tại 0 và giảm theo một đường gần như thẳng, mật độ của y bắt đầu ở 1.5 rồi cong đi, giảm như một lũy thừa, và nằm trên đường kia khi lambda lớn hơn 32. Bên phải: các tích phân riêng phần của lambda bình phương cho tới 400. Đường cong của x ổn định ở 3 pi^2, khoảng 29.6, được đánh dấu bằng một đường nét đứt; đường cong của y tiếp tục tăng như một căn bậc hai.'
