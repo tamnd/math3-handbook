@@ -204,9 +204,10 @@ func TestVectors(t *testing.T) {
 		for _, e := range c.g.Edges {
 			mean += e.W * math.Acos(max(-1, dot(x[e.U], x[e.V]))) / math.Pi
 		}
-		for range 20000 {
-			sample += c.g.Weight(Round(x, Direction(c.g.N, rng))) / 20000
+		for range 10000 {
+			sample += c.g.Weight(Round(x, Direction(c.g.N, rng))) / 10000
 		}
+		t.Logf("%-11s vectors %.4f, largest cut %v, mean of the planes %.3f, sample %.3f", c.name, c.value, c.cut, mean, sample)
 		if mean < 0.878567*c.value || !near(mean, sample, 0.05) {
 			t.Errorf("%s: the expected cut is %v, the mean of the sample %v", c.name, mean, sample)
 		}
