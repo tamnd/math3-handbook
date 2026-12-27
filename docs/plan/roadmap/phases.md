@@ -65,7 +65,7 @@ The first track has 9 volumes and 3,417 pages; the second has 9 volumes and 3,80
 
 ## Phase 6: year four
 
-1. **Wave 1 (8 volumes, 3,305 pages):** N8 Fourier Analysis, A7 Commutative Algebra, A9 Lie Algebras, G6 Riemann Surfaces, P4 Stochastic Processes, C8 Classical Mechanics, D5 Coding Theory, C9 Cryptography.
+1. **Wave 1 (8 volumes, 3,423 pages):** N8 Fourier Analysis, A7 Commutative Algebra, A9 Lie Algebras, G6 Riemann Surfaces, P4 Stochastic Processes, C8 Classical Mechanics, D5 Coding Theory, C9 Cryptography.
 2. **Wave 2 (4 volumes, 1,717 pages):** N9 Partial Differential Equations, G7 Algebraic Varieties, T2 Algebraic Number Theory, C6 Signal Processing.
 
 ## Phase 7: graduate
