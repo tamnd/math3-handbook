@@ -12,7 +12,7 @@ reviewed_by: ""
 - Một thủ tục cho giá trị tối ưu cho ta một nghiệm tối ưu với $\lvert E \rvert + 1$ lần gọi: lần lượt tăng từng chi phí thêm 1, và giữ lần tăng nếu giá trị không đổi (@thm:gopt-self-reduction).
 - Một tỉ số so sánh câu trả lời với giá trị tối ưu trên mọi thể hiện (@def:gopt-ratio). Các đầu mút của một cặp ghép tối đại là một phủ đỉnh với tỉ số 2 (@thm:gopt-vertex-cover-two).
 - Một bài toán nới lỏng cho phép nhiều hơn và không tốn hơn, nên giá trị của nó chặn giá trị tối ưu (@def:gopt-relaxation).
-- Cặp ghép có trọng số lớn nhất và cặp ghép hoàn hảo có chi phí nhỏ nhất chuyển được qua lại với nhau (@prop:gopt-matching-transform). Hành trình khép kín ngắn nhất chính là lộ trình ngắn nhất của bao đóng metric (@prop:gopt-metric-closure).
+- Cặp ghép có trọng số lớn nhất và cặp ghép hoàn hảo có chi phí nhỏ nhất chuyển được qua lại với nhau (@prop:gopt-matching-transform). Hành trình khép kín ngắn nhất chính là lộ trình ngắn nhất của bao đóng mêtric (@prop:gopt-metric-closure).
 - Bài toán cái túi có một sơ đồ xấp xỉ hoàn toàn đa thức với $O(n^3/\varepsilon)$ bước số học, nhờ các giá trị làm tròn và một bảng theo giá trị (@def:gopt-fptas, @thm:gopt-knapsack-fptas).
 - Tìm kiếm vét cạn (@alg:gopt-brute-force) là trọng tài cho các thuật toán nhanh trên các thể hiện nhỏ.
 

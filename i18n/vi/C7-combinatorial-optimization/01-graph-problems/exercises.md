@@ -19,7 +19,7 @@ Hãy tìm một đồ thị có một cặp ghép tối đại chỉ có số c�
 :::
 
 ::: exercise exr:gopt-path-closure {level=1}
-Một đường đi $a, b, c, d$ có các chi phí $ab = 2$, $bc = 3$ và $cd = 1$. Hãy vẽ bao đóng metric của nó, rồi tìm lộ trình ngắn nhất và hành trình khép kín tương ứng.
+Một đường đi $a, b, c, d$ có các chi phí $ab = 2$, $bc = 3$ và $cd = 1$. Hãy vẽ bao đóng mêtric của nó, rồi tìm lộ trình ngắn nhất và hành trình khép kín tương ứng.
 :::
 
 ::: exercise exr:gopt-add-constant {level=2}
@@ -43,7 +43,7 @@ Thuật toán tham lam cho phủ đỉnh lấy một đỉnh có nhiều cạnh 
 :::
 
 ::: exercise exr:gopt-fractions {level=2}
-Một phép khử của một ma trận $n \times n$ có các phần tử nguyên nhiều nhất $\ell$ bit giữ mỗi phần tử dưới dạng một cặp (tử số, mẫu số) và không bao giờ rút gọn. Chứng minh rằng cận mà bạn có được cho độ dài tăng khoảng 4 lần với mỗi phần tử trụ. So sánh với các số của @fig:gopt-squaring, và với cận của @thm:gopt-gauss.
+Một phép khử, áp dụng cho một ma trận $n \times n$ có các phần tử nguyên nhiều nhất $\ell$ bit, giữ mỗi phần tử dưới dạng một cặp (tử số, mẫu số) và không bao giờ rút gọn. Chứng minh rằng cận mà bạn có được cho độ dài tăng khoảng 4 lần với mỗi phần tử trụ. So sánh với các số của @fig:gopt-squaring, và với cận của @thm:gopt-gauss.
 :::
 
 ::: exercise exr:gopt-value-table {level=2}

@@ -18,7 +18,7 @@ Một lũy thừa lớn hơn dời điểm cắt sang phải, ngoài ra không t
 
 ## Các bước với những số dài
 
-Có hai cách đếm số bước của một thuật toán có chi phí. Bạn có thể đếm các phép tính trên bit. Hoặc bạn có thể đếm các bước số học, trong đó một phép cộng hai số là một bước, dù hai số dài đến đâu. Cách đếm thứ hai gần với một chương trình hơn. Khi nào thì nó trung thực?
+Có hai cách đếm số bước của một thuật toán có chi phí. Bạn có thể đếm các phép tính trên bit. Hoặc bạn có thể đếm các bước số học, trong đó một phép cộng hai số là một bước, dù hai số dài đến đâu. Cách đếm thứ hai gần với một chương trình hơn. Khi nào thì cách đếm này đáng tin?
 
 Hãy bắt đầu với số 2 và bình phương nó, hết lần này đến lần khác.
 $$
@@ -35,7 +35,7 @@ Cho đầu vào của một thuật toán gồm $N$ đối tượng, trong đó 
 
 Cận trong điều kiện thứ nhất là như nhau với một chi phí bằng 5 và một chi phí bằng năm triệu. Các bước khác là các bước trên địa chỉ, danh sách và đỉnh, như trong máy RAM theo từ của D12 (@def:amz-word-ram).
 
-Một thuật toán đa thức mạnh chạy trong thời gian đa thức. Để thấy điều này, hãy để ý rằng $N \le L$. Có nhiều nhất $p(L)$ bước, và mỗi bước làm việc với các số có nhiều nhất $q(L)$ bit. Các cách tính học ở trường, kèm theo việc rút gọn mỗi kết quả bằng thuật toán Euclid, cần một số đa thức các bước trên bit.
+Một thuật toán đa thức mạnh chạy trong thời gian đa thức. Để thấy điều này, hãy để ý rằng $N \le L$. Có nhiều nhất $p(L)$ bước, và mỗi bước làm việc với các số có nhiều nhất $q(L)$ bit. Các cách tính học ở trường, kèm theo việc rút gọn mỗi kết quả bằng thuật toán Euclid, cần số bước trên bit nhiều nhất bằng một đa thức.
 
 Ở đây, làm tròn *không* phải là một bước số học. Với hàm $\lfloor x \rfloor$, một chương trình có thể tách một số dài thành từng bit của nó, và khi đó vài bước trên các số dài có thể làm công việc của rất nhiều bước. Một thuật toán có làm tròn vẫn có thể là đa thức, nhưng @def:gopt-strongly-polynomial không áp dụng cho nó.
 
@@ -55,7 +55,7 @@ Phần tử trụ thứ nhất là 2, và các hàng bên dưới trở thành
 $$
 \begin{pmatrix} 0 & \tfrac{5}{2} & \tfrac{3}{2} & -\tfrac12 \\[2pt] 0 & \tfrac12 & \tfrac72 & \tfrac12 \\[2pt] 0 & \tfrac12 & -\tfrac12 & \tfrac12 \end{pmatrix}, \qquad\text{rồi}\qquad \begin{pmatrix} 0 & 0 & \tfrac{16}{5} & \tfrac35 \\[2pt] 0 & 0 & -\tfrac45 & \tfrac35 \end{pmatrix}, \qquad\text{rồi}\qquad \begin{pmatrix} 0 & 0 & 0 & \tfrac34 \end{pmatrix}.
 $$
-Ở giai đoạn thứ hai, mẫu số có thể là $2 \cdot 2 \cdot 5 = 20$, nhưng nó chỉ là 5. Các mẫu số đến từ định thức. Định thức của các ô vuông ở góc trên bên trái của $A$ với 1, 2, 3 và 4 hàng là 2, 5, 16 và 12. Các phần tử trụ là các thương $\frac{2}{1}$, $\frac{5}{2}$, $\frac{16}{5}$ và $\frac{12}{16} = \frac34$. Phần tử $-\frac45$ cũng theo quy tắc đó: các hàng 1, 2, 4 và các cột 1, 2, 3 có định thức $-4$.
+Ở giai đoạn thứ hai, mẫu số có thể là $2 \cdot 2 \cdot 5 = 20$, nhưng nó chỉ là 5. Các mẫu số đến từ định thức. Định thức của các khối vuông ở góc trên bên trái của $A$ với 1, 2, 3 và 4 hàng là 2, 5, 16 và 12. Các phần tử trụ là các thương $\frac{2}{1}$, $\frac{5}{2}$, $\frac{16}{5}$ và $\frac{12}{16} = \frac34$. Phần tử $-\frac45$ cũng theo quy tắc đó: các hàng 1, 2, 4 và các cột 1, 2, 3 có định thức $-4$.
 :::
 
 Một *định thức con* của một ma trận là định thức của một phần vuông của nó: bạn chọn $k$ hàng và $k$ cột, theo thứ tự bất kỳ. Với $k = 0$, nó bằng 1. Định thức con của một ma trận có các phần tử ngắn thì ngắn. Nếu mọi phần tử là số nguyên có giá trị tuyệt đối nhiều nhất $B$, với $B \ge 1$, thì công thức của @thm:det-formula có $k!$ tích, mỗi tích gồm $k$ phần tử, nên

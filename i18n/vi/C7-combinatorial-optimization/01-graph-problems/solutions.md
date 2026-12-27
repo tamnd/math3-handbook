@@ -82,7 +82,7 @@ Cho $M$ là một cặp ghép tối đại và $M'$ là một cặp ghép bất 
 :::
 
 ::: solution exr:gopt-path-closure
-Bao đóng metric có các cạnh $ab = 2$, $bc = 3$, $cd = 1$, $ac = 5$, $bd = 4$ và $ad = 6$. Có ba lộ trình. Lộ trình $a, b, c, d$ có chi phí $2 + 3 + 1 + 6 = 12$, và $a, b, d, c$ có chi phí $2 + 4 + 1 + 5 = 12$. Lộ trình $a, c, b, d$ có chi phí $5 + 3 + 4 + 6 = 18$. Vậy các lộ trình ngắn nhất có chi phí 12. Cả hai đều cho hành trình khép kín $a, b, c, d, c, b, a$: đi đến đầu kia rồi quay về.
+Bao đóng mêtric có các cạnh $ab = 2$, $bc = 3$, $cd = 1$, $ac = 5$, $bd = 4$ và $ad = 6$. Có ba lộ trình. Lộ trình $a, b, c, d$ có chi phí $2 + 3 + 1 + 6 = 12$, và $a, b, d, c$ có chi phí $2 + 4 + 1 + 5 = 12$. Lộ trình $a, c, b, d$ có chi phí $5 + 3 + 4 + 6 = 18$. Vậy các lộ trình ngắn nhất có chi phí 12. Cả hai đều cho hành trình khép kín $a, b, c, d, c, b, a$: đi đến đầu kia rồi quay về.
 :::
 
 ::: solution exr:gopt-add-constant

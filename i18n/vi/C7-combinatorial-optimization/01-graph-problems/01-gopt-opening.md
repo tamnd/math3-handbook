@@ -65,7 +65,7 @@ Một máy tính thử $10^9$ lộ trình mỗi giây cần hơn $10^{14}$ năm 
 
 Vậy có hữu hạn ứng viên thì vẫn chưa phải là có phương pháp. Ba trong năm câu hỏi có thuật toán nhanh. Với đường đi có thuật toán Dijkstra (@alg:dijkstra), và với mạng đường có thuật toán Kruskal (@alg:kruskal). Với cách ghép cặp có một thuật toán của Edmonds, chủ đề của Chương 5. Với lộ trình và cách chia nhóm, chưa có thuật toán nhanh nào được biết. Cả hai bài toán đều [[np-hard|NP-khó]]. Với lộ trình, đó là @cor:ckl-tsp. Với cách chia nhóm, đó là một trong các kết quả của Karp [@karp1972; @garey1979], và không chứng minh nào trong chương này dùng nó.
 
-::: pitfall pit:gopt-finite (Câu hỏi giống nhau, độ khó khác nhau)
+::: pitfall pit:gopt-finite (Câu hỏi tương tự, độ khó khác nhau)
 Tìm cách chia nhóm lớn nhất là một bài toán khó. Với các độ dài không âm, tìm cách chia *nhỏ nhất* thành hai nhóm khác rỗng lại có thuật toán nhanh, và Chương 4 cho một thuật toán như vậy. Tìm đường đi ngắn nhất từ A đến G thì dễ, còn tìm đường đi dài nhất giữa hai thị trấn thì NP-khó.
 :::
 

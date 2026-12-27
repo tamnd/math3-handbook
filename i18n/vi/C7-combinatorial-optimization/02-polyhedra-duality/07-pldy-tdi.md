@@ -59,7 +59,7 @@ Hãy thêm hàng $x_1 + x_2 \le 0$. Nó là một nửa tổng của hai hàng k
 @fig:pldy-tdi cho thấy nón này với cả hai hệ.
 
 ::: figure fig:pldy-tdi {fig=c7-pldy-tdi width=0.95}
-Nón của các hàng $(1, 0)$ và $(1, 2)$ cùng các vectơ nguyên của nó. Bên trái: các chấm đặc là các tổng của hai hàng với hệ số nhân nguyên không âm. Các ô vuông rỗng, có tọa độ thứ hai lẻ, thì không phải. Bên phải: có thêm hàng thứ ba $(1, 1)$, mũi tên nét đứt, thì mọi vectơ nguyên đều là tổng như thế.
+Nón của các hàng $(1, 0)$ và $(1, 2)$ cùng các vectơ nguyên của nó. Bên trái: các chấm đặc là các tổng của hai hàng với hệ số nhân nguyên không âm. Các hình vuông rỗng, có tọa độ thứ hai lẻ, thì không phải. Bên phải: có thêm hàng thứ ba $(1, 1)$, mũi tên nét đứt, thì mọi vectơ nguyên đều là tổng như thế.
 :::
 
 Trong tam giác ở đầu mục này, các hàng $(1, 1)$ và $(1, -1)$ tại góc $(1, 0)$ cũng thiếu như thế, với $(1, 0)$ ở chính giữa chúng. Hàng mới $x_1 \le 1$ sửa được chỗ thiếu này. Tại hai góc còn lại, các hàng tạo thành một ma trận có định thức $\pm 1$, nên mọi hệ số nhân ở đó đều nguyên. Do đó tam giác với bốn hàng là TDI.

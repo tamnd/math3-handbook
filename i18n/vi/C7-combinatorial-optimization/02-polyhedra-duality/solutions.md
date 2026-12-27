@@ -29,12 +29,12 @@ reviewed_by: ""
 ::: answer chk:pldy-faces
 1. Bất đẳng thức $x_1 \le 1$. Một hàng $c$ có giá trị lớn nhất hữu hạn trên dải khi và chỉ khi $c_2 = 0$, vì $x_2$ có thể có giá trị bất kỳ.
 2. Có 8 góc, 12 cạnh, 6 mặt vuông, hình lập phương và $\emptyset$, tất cả là 28 mặt. Một tập hàng cho mặt rỗng khi và chỉ khi nó chứa $-x_j \le 0$ và $x_j \le 1$ với cùng một $j$.
-3. Tập này là một không gian con afin. Một hàm tuyến tính bị chặn trên trên nó thì là hằng trên nó. Vậy chỉ có hai mặt là chính tập đó và $\emptyset$.
+3. Tập này là một không gian con afin. Trên tập này, một hàm tuyến tính bị chặn trên thì là hằng. Vậy chỉ có hai mặt là chính tập đó và $\emptyset$.
 :::
 
 ::: answer chk:pldy-facets
 1. $P$ có các góc $(0, 0)$, $(1, 0)$, $(1, 1)$ và $(0, 2)$. Các mặt tối đa đến từ $x_1 \ge 0$, $x_2 \ge 0$, $x_1 \le 1$ và $x_1 + x_2 \le 2$. Hàng $x_1 + 2x_2 \le 4$ là hàng thừa: nó bằng hai lần $x_1 + x_2 \le 2$ cộng với $-x_1 \le 0$. Nó chỉ chặt tại góc $(0, 2)$.
-2. Với $0 < k < n$, số chiều là $n - 1$. Mọi điểm đều thỏa mãn $x_1 + \dots + x_n = k$. Các hiệu $e_i - e_j$ của các vectơ liên thuộc của hai tập chấp nhận được chỉ khác nhau một lần đổi phần tử sinh ra một không gian có số chiều $n - 1$. Với $k = 0$ chỉ có một điểm, và số chiều là 0.
+2. Với $0 < k < n$, số chiều là $n - 1$. Mọi điểm đều thỏa mãn $x_1 + \dots + x_n = k$. Các hiệu $e_i - e_j$ của các vectơ liên thuộc của hai tập chấp nhận được chỉ khác nhau ở một phép đổi phần tử sinh ra một không gian có số chiều $n - 1$. Với $k = 0$ chỉ có một điểm, và số chiều là 0.
 3. Lấy $n$ điểm, gồm $0$ và các $e_u$ với $u \ne v$. Chúng nằm trong $P$, độc lập afin, và thỏa mãn $x_v = 0$.
 :::
 

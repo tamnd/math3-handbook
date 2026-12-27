@@ -46,20 +46,20 @@ Với cách ghép cặp của bốn thị trấn trong @sec:gopt-instance, tổn
 Một người lái xe sẽ hỏi câu hỏi về lộ trình theo cách khác: [[walk|hành trình]] ngắn nhất trên các con đường, bắt đầu và kết thúc ở cùng một thị trấn và ghé mọi thị trấn ít nhất một lần, là hành trình nào? Người lái xe được phép đi qua một thị trấn hai lần. Trong mạng đường ở bên trái của @fig:gopt-closure, điều này là bắt buộc. Thị trấn T chỉ có một con đường, nên trên các con đường không có lộ trình nào.
 
 ::: figure fig:gopt-closure {fig=c7-gopt-closure width=0.95}
-Bên trái: năm thị trấn với năm con đường và độ dài của chúng. Các mũi tên chỉ hành trình khép kín P, Q, T, Q, R, S, P có độ dài 15, dùng con đường QT hai lần. Bên phải: bao đóng metric của mạng này. Mỗi cặp thị trấn có một cạnh mang độ dài của một đường đi ngắn nhất. Các cạnh đậm là lộ trình P, Q, T, R, S, cũng có độ dài 15.
+Bên trái: năm thị trấn với năm con đường và độ dài của chúng. Các mũi tên chỉ hành trình khép kín P, Q, T, Q, R, S, P có độ dài 15, dùng con đường QT hai lần. Bên phải: bao đóng mêtric của mạng này. Mỗi cặp thị trấn có một cạnh mang độ dài của một đường đi ngắn nhất. Các cạnh đậm là lộ trình P, Q, T, R, S, cũng có độ dài 15.
 :::
 
-Cho $G$ là một đồ thị liên thông với các chi phí $c(e) \ge 0$. **Bao đóng metric của đồ thị** $G$ là [[complete-graph|đồ thị đầy đủ]] trên các đỉnh của $G$. Trong đó, cạnh $uv$ có chi phí $d(u, v)$, là chi phí nhỏ nhất của một đường đi từ $u$ đến $v$ trong $G$.
+Cho $G$ là một đồ thị liên thông với các chi phí $c(e) \ge 0$. **Bao đóng mêtric của đồ thị** $G$ là [[complete-graph|đồ thị đầy đủ]] trên các đỉnh của $G$. Trong đó, cạnh $uv$ có chi phí $d(u, v)$, là chi phí nhỏ nhất của một đường đi từ $u$ đến $v$ trong $G$.
 
 Các chi phí này thỏa mãn [[triangle-inequality|bất đẳng thức tam giác]] $d(u, w) \le d(u, v) + d(v, w)$, vì một đường đi từ $u$ đến $v$ và một đường đi từ $v$ đến $w$ cho một hành trình từ $u$ đến $w$. Nếu có những chi phí bằng 0, thì hai đỉnh khác nhau có thể có khoảng cách 0. Thuật toán Floyd-Warshall tính mọi khoảng cách với $O(n^3)$ bước.
 
-::: proposition prop:gopt-metric-closure (Hành trình khép kín và lộ trình) {lean="none: Mathlib không có bao đóng metric của một đồ thị có trọng số"}
+::: proposition prop:gopt-metric-closure (Hành trình khép kín và lộ trình) {lean="none: Mathlib không có bao đóng mêtric của một đồ thị có trọng số"}
 Cho $G$ là một đồ thị liên thông với $n \ge 3$ đỉnh và các chi phí $c(e) \ge 0$.
 
-1. Cho $W$ là một hành trình khép kín trong $G$ ghé mọi đỉnh. Thứ tự của các lần ghé đầu tiên là một lộ trình của bao đóng metric, và chi phí của nó nhiều nhất bằng chi phí của $W$.
-2. Cho $C$ là một lộ trình của bao đóng metric. Thay mỗi cạnh $uv$ của $C$ bằng một đường đi từ $u$ đến $v$ trong $G$ có chi phí $d(u, v)$. Kết quả là một hành trình khép kín trong $G$ ghé mọi đỉnh, và nó có cùng chi phí với $C$.
+1. Cho $W$ là một hành trình khép kín trong $G$ ghé mọi đỉnh. Thứ tự của các lần ghé đầu tiên là một lộ trình của bao đóng mêtric, và chi phí của nó nhiều nhất bằng chi phí của $W$.
+2. Cho $C$ là một lộ trình của bao đóng mêtric. Thay mỗi cạnh $uv$ của $C$ bằng một đường đi từ $u$ đến $v$ trong $G$ có chi phí $d(u, v)$. Kết quả là một hành trình khép kín trong $G$ ghé mọi đỉnh, và nó có cùng chi phí với $C$.
 
-Vậy chi phí nhỏ nhất của một hành trình khép kín qua mọi đỉnh của $G$ bằng chi phí nhỏ nhất của một lộ trình của bao đóng metric.
+Vậy chi phí nhỏ nhất của một hành trình khép kín qua mọi đỉnh của $G$ bằng chi phí nhỏ nhất của một lộ trình của bao đóng mêtric.
 :::
 
 ::: proof
@@ -74,7 +74,7 @@ Trong mạng của @fig:gopt-closure, các lần ghé đầu tiên của hành t
 
 Điều kiện $c \ge 0$ là cần thiết. Nếu một cạnh có chi phí âm, thì một hành trình có thể đi tới đi lui trên cạnh đó bao nhiêu lần tùy ý, và không có hành trình ngắn nhất. Nếu $G$ không liên thông, thì không có hành trình khép kín nào qua mọi đỉnh, và bao đóng sẽ có những khoảng cách vô hạn.
 
-Một phương pháp cho lộ trình khi có bất đẳng thức tam giác nay trở thành một phương pháp cho hành trình khép kín trong mọi mạng liên thông, và Chương 12 dùng điều này. Nếu hành trình chỉ phải ghé một số thị trấn, thì hãy lấy bao đóng metric và chỉ giữ lại các thị trấn đó (@exr:gopt-some-towns).
+Một phương pháp cho lộ trình khi có bất đẳng thức tam giác nay trở thành một phương pháp cho hành trình khép kín trong mọi mạng liên thông, và Chương 12 dùng điều này. Nếu hành trình chỉ phải ghé một số thị trấn, thì hãy lấy bao đóng mêtric và chỉ giữ lại các thị trấn đó (@exr:gopt-some-towns).
 
 ::: pitfall pit:gopt-ratio-transform (Một phép chuyển có thể làm mất tỉ số)
 Phần 2 của @prop:gopt-matching-transform giữ được các nghiệm tối ưu. Nó không giữ được tỉ số. Trong ví dụ với $K = 35$, các cặp AB và CH có trọng số 56, lớn hơn 0.93 lần trọng số lớn nhất 60. Chi phí của chúng là 14 so với 10. Hằng số lớn che đi sự chênh lệch của các chi phí. Với mỗi phép chuyển, hãy kiểm tra xem điều gì xảy ra với những nghiệm chỉ gần tốt nhất.

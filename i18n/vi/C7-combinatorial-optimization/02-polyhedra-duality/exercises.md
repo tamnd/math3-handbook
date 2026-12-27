@@ -70,7 +70,7 @@ Chứng minh rằng mỗi tập đa diện hữu tỉ $P$ là tập nghiệm c�
 :::
 
 ::: exercise exr:pldy-feasibility {level=3}
-Một thuật toán cho biết mỗi hệ bất đẳng thức tuyến tính hữu tỉ có nghiệm hay không, và không cho biết gì thêm. Hãy dùng nó để tìm một nghiệm tối ưu của $\max \{cx : Ax \le b\}$ với dữ liệu hữu tỉ, hoặc để trả lời rằng bài toán không có nghiệm chấp nhận được hay không bị chặn. Với $m$ hàng và $n$ ẩn, bạn cần bao nhiêu lần gọi?
+Một thuật toán cho biết mỗi hệ bất đẳng thức tuyến tính hữu tỉ có nghiệm hay không, và không cho biết gì thêm. Hãy dùng nó để tìm một nghiệm tối ưu của $\max \{cx : Ax \le b\}$ với dữ liệu hữu tỉ, hoặc để trả lời rằng bài toán không có nghiệm chấp nhận được, hoặc nó không bị chặn. Với $m$ hàng và $n$ ẩn, bạn cần bao nhiêu lần gọi?
 :::
 
 ::: exercise exr:pldy-polar {level=4 source=grotschellovaszschrijver1988}

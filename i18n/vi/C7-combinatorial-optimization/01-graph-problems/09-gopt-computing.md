@@ -57,9 +57,9 @@ Bảng tiếp theo, lấy từ chương trình, đếm xem với $n$ thị trấ
 | 10 | 181440 | 1814400 | 512 | 9225 |
 | 11 | 1814400 | 19958400 | 1024 | 23050 |
 
-Từ 10 lên 11 thị trấn, việc tìm lộ trình tăng 11 lần, và thị trấn tiếp theo nhân nó với 12. Với Held-Karp, thừa số là 2.5 và dần tới 2. Số cách chia nhóm tăng gấp đôi với mỗi thị trấn. Vì vậy 40 thị trấn nằm ngoài tầm với của phương pháp thứ nhất, và là khó với phương pháp thứ hai, vì bảng cần bộ nhớ cho $2^{39}$ tập con. Ta in ra số lần đếm chứ không in số giây, vì số giây khác nhau trên mỗi máy tính. Các thừa số thì không khác: với một máy tính nhanh hơn 1000 lần, trong cùng thời gian, tìm kiếm vét cạn trên các lộ trình được thêm hai hoặc ba thị trấn, còn Held-Karp được thêm khoảng chín.
+Từ 10 lên 11 thị trấn, việc tìm lộ trình tăng 11 lần, và thị trấn tiếp theo nhân nó với 12. Với Held-Karp, thừa số là 2.5 và dần tới 2. Số cách chia nhóm tăng gấp đôi với mỗi thị trấn. Vì vậy 40 thị trấn nằm ngoài tầm với của phương pháp thứ nhất, và là khó với phương pháp thứ hai, vì bảng cần bộ nhớ cho $2^{39}$ tập con. Ta in ra kết quả đếm chứ không in số giây, vì số giây khác nhau trên mỗi máy tính. Các thừa số thì không khác: với một máy tính nhanh hơn 1000 lần, trong cùng thời gian, tìm kiếm vét cạn trên các lộ trình được thêm hai hoặc ba thị trấn, còn Held-Karp được thêm khoảng chín.
 
-Chương 12 giải các thể hiện lớn hơn của câu hỏi về lộ trình. Nó không liệt kê các lộ trình. Nó dùng các bài toán nới lỏng như trong @sec:gopt-ratio, và cắt bỏ những phần lớn của họ cùng một lúc, vì cận dưới của chúng đã quá cao.
+Chương 12 giải các thể hiện lớn hơn của câu hỏi về lộ trình. Nó không liệt kê các lộ trình. Nó dùng các bài toán nới lỏng như trong @sec:gopt-ratio, và loại ngay một lúc những phần rất lớn của họ này, vì cận dưới của chúng đã quá cao.
 
 ::: check chk:gopt-computing
 1. Tìm kiếm vét cạn trên 4096 tập con của tập các con đường tìm ra mạng đường rẻ nhất. Với 30 con đường thì có bao nhiêu tập con?

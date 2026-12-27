@@ -75,7 +75,7 @@ Với đa diện lồi của @fig:pldy-integer-hull và $c = (1, 0)$, giá trị
 :::
 
 ::: pitfall pit:pldy-irrational (Dữ liệu phải hữu tỉ)
-Chứng minh nhân các hàng để chúng thành nguyên. Với các hàng thực thì định lý sai. Cho $P \subset \mathbb{R}^2$ là đường thẳng $x_2 = \sqrt{2}\, x_1 + 1/2$, một tập đa diện có hai hàng. Nó là mặt cực tiểu của chính nó. Nó không có điểm nguyên: với $x_1 = 0$ ta được $x_2 = 1/2$, và với một số nguyên $x_1 \ne 0$ thì số $x_2$ là vô tỉ. Vậy $P$ không phải là nguyên. Nhưng một hàm $cx$ chỉ bị chặn trên trên một đường thẳng nếu nó là hằng ở đó, nên $c$ là một bội của $(-\sqrt{2}, 1)$. Hàng nguyên duy nhất thuộc loại này là $c = 0$, và giá trị lớn nhất của nó là số nguyên 0.
+Chứng minh nhân các hàng để chúng thành nguyên. Với các hàng thực thì định lý sai. Cho $P \subset \mathbb{R}^2$ là đường thẳng $x_2 = \sqrt{2}\, x_1 + 1/2$, một tập đa diện có hai hàng. Nó là mặt cực tiểu của chính nó. Nó không có điểm nguyên: với $x_1 = 0$ ta được $x_2 = 1/2$, và với một số nguyên $x_1 \ne 0$ thì số $x_2$ là vô tỉ. Vậy $P$ không phải là nguyên. Nhưng trên một đường thẳng, một hàm $cx$ chỉ bị chặn trên nếu nó là hằng ở đó, nên $c$ là một bội của $(-\sqrt{2}, 1)$. Hàng nguyên duy nhất thuộc loại này là $c = 0$, và giá trị lớn nhất của nó là số nguyên 0.
 :::
 
 ::: check chk:pldy-integral
