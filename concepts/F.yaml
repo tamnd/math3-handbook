@@ -7493,6 +7493,33 @@
     vi: [các R-ma trận phổ dụng]
   home: F14/09-representation-categories/07-rphf-r-matrices
   prerequisites: [bialgebra, braided-monoidal-category]
+- id: tensor-automorphism
+  term:
+    en: tensor automorphism
+    vi: tự đẳng cấu tensor
+  forms:
+    en: [tensor automorphisms]
+    vi: [các tự đẳng cấu tensor]
+  home: F14/10-tannaka-finite-groups/03-tnfg-theorem
+  prerequisites: [monoidal-functor, monoidal-natural-transformation]
+- id: tannaka-reconstruction
+  term:
+    en: Tannaka reconstruction
+    vi: phép dựng lại Tannaka
+  forms:
+    en: [Tannaka reconstructions]
+    vi: [các phép dựng lại Tannaka]
+  home: F14/10-tannaka-finite-groups/03-tnfg-theorem
+  prerequisites: [tensor-automorphism, grouplike-element]
+- id: fibre-functor
+  term:
+    en: fibre functor
+    vi: hàm tử thớ
+  forms:
+    en: [fibre functors]
+    vi: [các hàm tử thớ]
+  home: F14/10-tannaka-finite-groups/06-tnfg-fibre-functors
+  prerequisites: [tensor-category, monoidal-functor]
 - id: hilberts-program
   term:
     en: Hilbert's program
