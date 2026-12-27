@@ -6,7 +6,7 @@ title: Notes
 
 Karl Stein introduced these manifolds in 1951, in a paper on the second problem of Cousin [@stein1951]. In May 1952 Cartan stated Theorems A and B for them in his seminar in Paris and proved them in two talks. The text says that a good part of the progress since his paper of 1950 is due to Serre [@cartan1952]. The proof goes by induction on the real dimension of a cube, as in @sec:stei-box. In June 1952 Serre spoke in the same seminar on applications. His talk contains @thm:stei-serre and the statement on $H^q(X, \mathbb{C})$ in @cor:stei-topology [@serre1952].
 
-The first case of Oka's principle is older. In 1939 Oka showed for domains of holomorphy that the second problem of Cousin has a holomorphic solution if it has a continuous one. Grauert proved the case of vector bundles in 1958. In the same year he solved the Levi problem for manifolds. The survey [@forstnericlarusson2011] tells this history and the later one.
+The first case of Oka's principle is older. In 1939 Oka showed for domains of holomorphy that the second problem of Cousin has a holomorphic solution if it has a continuous one. Grauert proved the case of vector bundles in 1958 [@grauert1958b]. In the same year he solved the Levi problem for manifolds [@grauert1958]. The survey [@forstnericlarusson2011] tells this history and the later one.
 
 ## Where it goes
 

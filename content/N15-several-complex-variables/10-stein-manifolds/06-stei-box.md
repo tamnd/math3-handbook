@@ -17,7 +17,7 @@ The second map is given by the two restrictions, and the third by their differen
 :::
 
 ::: proof
-Let $U' \supseteq K'$ and $U'' \supseteq K''$ be open. By @thm:drvf-mayer-vietoris there is such a sequence for $U' \cup U''$, $U'$, $U''$ and $U' \cap U''$. Take the colimit over all pairs $(U', U'')$. It is exact by @prop:lexh-filtered. The sets $U' \cup U''$ are all neighborhoods of $K' \cup K''$, since $U' = U''$ is allowed. It remains to see that each open $W \supseteq K' \cap K''$ contains $U' \cap U''$ for some pair. The sets $K' \setminus W$ and $K'' \setminus W$ are compact and disjoint. So they have disjoint open neighborhoods $V'$ and $V''$. Put $U' = W \cup V'$ and $U'' = W \cup V''$. Then $U' \cap U'' = W$.
+All open sets in this proof lie in the open set on which $\mathcal{F}$ is given. Let $U' \supseteq K'$ and $U'' \supseteq K''$ be open. By @thm:drvf-mayer-vietoris there is such a sequence for $U' \cup U''$, $U'$, $U''$ and $U' \cap U''$. Take the colimit over all pairs $(U', U'')$. It is exact by @prop:lexh-filtered. The sets $U' \cup U''$ are all neighborhoods of $K' \cup K''$, since $U' = U''$ is allowed. It remains to see that each open $W \supseteq K' \cap K''$ contains $U' \cap U''$ for some pair. The sets $K' \setminus W$ and $K'' \setminus W$ are compact and disjoint. So they have disjoint open neighborhoods $V'$ and $V''$. Put $U' = W \cup V'$ and $U'' = W \cup V''$. Then $U' \cap U'' = W$.
 :::
 
 ## The dimension bounds the degree

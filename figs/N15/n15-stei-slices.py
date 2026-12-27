@@ -34,7 +34,7 @@ def draw(a, b):
     for j in (1, 3):
         b.path([(CUTS[j], 0), (CUTS[j], H)], color="ink", width=0.8)
     b.path([(CUTS[2], 0), (CUTS[2], H)], color="accent", width=1.8)
-    b.label((CUTS[2], H), "K_t", pos="above", gap=3)
+    b.label((CUTS[2], H), "K_{t_2}", pos="above", gap=3)
     for j, x in enumerate(CUTS):
         b.tick((x, -0.25), (0, 1))
         b.label((x, -0.25), f"t_{j}", pos="below", size="footnotesize", gap=4)

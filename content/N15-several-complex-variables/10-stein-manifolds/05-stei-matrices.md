@@ -99,7 +99,7 @@ Let $S_j$ be the projection of $K$ to the plane of $z_j$, and let $R_j$ be a sli
 $$ f(z) = \frac{1}{(2\pi i)^m}\int_{\partial R_1} \cdots \int_{\partial R_m} \frac{f(\zeta)}{(\zeta_1 - z_1) \cdots (\zeta_m - z_m)} \, d\zeta_m \cdots d\zeta_1 . $$
 The integrand is uniformly continuous for $\zeta_j \in \partial R_j$ and $z \in K$. So Riemann sums converge to the integral uniformly in $z \in K$. They are linear combinations of products of functions $1/(\zeta_j - z_j)$ with $\zeta_j \in \partial R_j$. Hence it is enough to approximate $1/(\zeta - z)$ on $S = S_j$ by polynomials in $z$, for a fixed $\zeta \notin S$.
 
-One of the four sides of the rectangle $S$ lies on a line that separates $\zeta$ from $S$. So a closed half plane contains $S$ and not $\zeta$. A large disc $|z - c| \le \rho$ with its center $c$ far inside this half plane contains $S$ and not $\zeta$. For $z \in S$ we have $|z - c| \le \rho < |\zeta - c|$, so
+Let $S = \{z : s_1 \le \operatorname{Re} z \le s_2, \ s_3 \le \operatorname{Im} z \le s_4\}$, where $s_1 = s_2$ or $s_3 = s_4$ is allowed. The point $\zeta$ breaks one of the four inequalities. So a closed half plane contains $S$ and not $\zeta$. A large disc $|z - c| \le \rho$ with its center $c$ far inside this half plane contains $S$ and not $\zeta$. For $z \in S$ we have $|z - c| \le \rho < |\zeta - c|$, so
 $$ \frac{1}{\zeta - z} = \sum_{k \ge 0} \frac{(z - c)^k}{(\zeta - c)^{k + 1}} $$
 converges uniformly on $S$. The partial sums are polynomials.
 :::

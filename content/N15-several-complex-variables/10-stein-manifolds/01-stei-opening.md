@@ -2,7 +2,7 @@
 title: One theorem for many problems
 ---
 
-Let $\Omega$ be an open set in $\mathbb{C}^n$. @sec:lvpb-cousin and @sec:lvpb-cousin-two treat problems of the following kind on $\Omega$.
+Let $\Omega$ be an open set in $\mathbb{C}^n$. Chapter 6 has problems of the following kind on $\Omega$. The first two are in @sec:lvpb-cousin, and the third one is @exr:lvpb-two-functions. The problem of zeros in @sec:lvpb-cousin-two comes back in @sec:stei-consequences.
 
 1. *Poles.* On the sets $U_i$ of an open cover meromorphic functions $m_i$ are given, and each $m_i - m_j$ is holomorphic on $U_i \cap U_j$. Find a meromorphic function $m$ on $\Omega$ with all $m - m_i$ holomorphic.
 2. *Extension.* Let $A = \Omega \cap \{z_n = 0\}$, and let $g$ be a holomorphic function on $A$. Find $f \in \mathcal{O}(\Omega)$ with $f = g$ on $A$.
