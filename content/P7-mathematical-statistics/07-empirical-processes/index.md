@@ -23,6 +23,6 @@ After this chapter you can:
 
 Chapter 5: @thm:mzes-argmax. P2: @thm:desc-glivenko-cantelli, @thm:desc-dkw, @eq:perm-kolmogorov, @pit:perm-ks-estimated. P3: @thm:indep-kolmogorov-extension, @prop:slaw-iid-truncation, @def:wconv-weak, @thm:wconv-portmanteau, @thm:lind-multivariate. P8: @def:rmn-covering, @prop:rmn-packing, @prop:rmn-volume, @thm:vcu-symmetrization, @prop:vcu-tail, @prop:vcu-linear, @thm:vcu-covering, @eq:chn-exponential, @ex:chn-processes, @thm:chn-continuity. D1: @thm:reflection-principle.
 
-As in Chapter 5, $G_n f = \sqrt n \, (P_n f - P f)$. The letter $F$ is an envelope in Sections 7.2 to 7.4, 7.7 and 7.8, and a distribution function elsewhere, and in the examples and captions that say so. $K$ is Kolmogorov's distribution function, and $C$ is a constant.
+As in Chapter 5, $G_n f = \sqrt n \, (P_n f - P f)$. The letter $F$ is an envelope in Sections 7.2 to 7.4, 7.7 and 7.8, except where the text calls it a distribution function. In the other sections it is a distribution function. $K$ is Kolmogorov's distribution function, and $C$ is a constant.
 
 The programs are in `examples/P7/empproc/`.

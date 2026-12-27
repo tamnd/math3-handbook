@@ -5437,6 +5437,10 @@ Words that need a choice:
 | function that gives the rank scores; near maximizer; slope function | hàm tạo điểm số; điểm gần cực đại; hàm hệ số góc |
 | drop (of a statistic from one model to another); null space; divisor | mức giảm; không gian null; số chia |
 | coverage error; equal tails; Cramér's condition | sai số phủ; hai đuôi bằng nhau; điều kiện Cramér |
+| supremum; VC dimension; to shatter | cận trên đúng; số chiều VC, as in P8; tách hoàn toàn |
+| maximal inequality; ends of a bracket; truncation | bất đẳng thức cực đại; hai đầu của ngoặc; phép cắt cụt, as in P3 |
+| shell (of a peeling argument); separated maximum | lớp vỏ; cực đại tách biệt |
+| differentiable tangentially to a subspace | khả vi theo phương tiếp xúc với một không gian con |
 
 Terms that the plan homes, by chapter:
 
