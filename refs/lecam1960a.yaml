@@ -1,0 +1,11 @@
+key: lecam1960a
+type: article
+authors: [Lucien Le Cam]
+last_names: [Le Cam]
+title: "Locally asymptotically normal families of distributions. Certain approximations to families of distributions and their use in the theory of estimation and testing hypotheses"
+journal: University of California Publications in Statistics
+volume: 3
+year: 1960
+pages: 37-98
+open: false
+note: Introduces local asymptotic normality and contiguity. zbMATH 0104.12701. The paper on the Poisson binomial law of the same year has the key lecam1960.

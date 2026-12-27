@@ -1,0 +1,12 @@
+key: jainvazirani2001
+type: article
+authors: [Kamal Jain, Vijay V. Vazirani]
+title: "Approximation algorithms for metric facility location and k-median problems using the primal-dual schema and Lagrangian relaxation"
+journal: Journal of the ACM
+volume: 48
+number: 2
+year: 2001
+pages: 274-296
+doi: 10.1145/375827.375845
+open: false
+note: "The primal-dual algorithm for facility location with ratio 3, and an algorithm for the k-median problem."

@@ -7551,4 +7551,94 @@
     vi: định lý tách rời rạc
   home: C7/09-submodular-functions/07-subm-two
   prerequisites: [submodular-function]
+# C7 Chapter 10 LP rounding and the primal-dual method
+- id: set-cover-problem
+  term:
+    en: set cover problem
+    vi: bài toán phủ tập hợp
+  forms:
+    en: [set cover problems]
+    vi: [các bài toán phủ tập hợp]
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [linear-program, np-hard]
+  mathlib: none
+- id: half-integrality
+  term:
+    en: half-integrality
+    vi: tính nửa nguyên
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/02-lpro-half-integral
+  prerequisites: [vertex-cover, extreme-point]
+  mathlib: none
+- id: dual-fitting
+  term:
+    en: dual fitting
+    vi: phép khớp đối ngẫu
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/03-lpro-set-cover
+  prerequisites: [set-cover-problem, weak-duality]
+  mathlib: none
+- id: randomized-rounding
+  term:
+    en: randomized rounding
+    vi: phép làm tròn ngẫu nhiên hóa
+  forms:
+    en: []
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [linear-program, expected-value]
+  mathlib: none
+- id: maximum-satisfiability
+  term:
+    en: maximum satisfiability problem
+    vi: bài toán thỏa được cực đại
+  forms:
+    en: [maximum satisfiability]
+    vi: []
+  home: C7/10-lp-rounding/04-lpro-random
+  prerequisites: [satisfiable-formula]
+  mathlib: none
+- id: primal-dual-method
+  term:
+    en: primal-dual method
+    vi: phương pháp gốc-đối ngẫu
+  forms:
+    en: [primal-dual methods]
+    vi: [các phương pháp gốc-đối ngẫu]
+  home: C7/10-lp-rounding/05-lpro-primal-dual
+  prerequisites: [complementary-slackness, weak-duality, vertex-cover]
+  mathlib: none
+- id: steiner-tree
+  term:
+    en: Steiner tree
+    vi: cây Steiner
+  forms:
+    en: [Steiner trees]
+    vi: [các cây Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [spanning-tree]
+  mathlib: none
+- id: steiner-forest
+  term:
+    en: Steiner forest
+    vi: rừng Steiner
+  forms:
+    en: [Steiner forests]
+    vi: [các rừng Steiner]
+  home: C7/10-lp-rounding/06-lpro-steiner
+  prerequisites: [steiner-tree, primal-dual-method]
+  mathlib: none
+- id: facility-location-problem
+  term:
+    en: facility location problem
+    vi: bài toán đặt cơ sở phục vụ
+  forms:
+    en: [facility location problems, facility location]
+    vi: [các bài toán đặt cơ sở phục vụ]
+  home: C7/10-lp-rounding/07-lpro-facility
+  prerequisites: [metric-space, primal-dual-method]
   mathlib: none

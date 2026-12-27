@@ -1,0 +1,13 @@
+key: vandervaart1991
+type: article
+authors: [Aad van der Vaart]
+last_names: [Van der Vaart]
+title: An asymptotic representation theorem
+journal: International Statistical Review
+volume: 59
+number: 1
+year: 1991
+pages: 97-121
+doi: 10.2307/1403577
+open: false
+note: A review paper. Limit laws of a sequence of estimators under every parameter are the laws of one randomized estimator in the limit experiment. zbMATH 0742.62004.
