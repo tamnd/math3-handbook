@@ -5266,6 +5266,11 @@ Words that need a choice:
 | shift; carry; register; doubling (of the width) | phép dịch; số nhớ; thanh ghi; lần nhân đôi |
 | dot and dash (of the Morse code); pause | dấu chấm và dấu gạch; khoảng nghỉ |
 | law of the counts; arithmetic coder; test of a package | phân phối của các số đếm; bộ mã hóa số học; phép kiểm thử |
+| best input law; test (for a best law); gain (of a step); stopping rule | phân phối đầu vào tốt nhất; phép kiểm tra; mức giảm; quy tắc dừng |
+| binary symmetric channel; erasure channel; Z channel | kênh nhị phân đối xứng, as in D5; kênh xóa; kênh Z |
+| product channel; channels in parallel; choice between two channels (sum) | kênh tích; các kênh song song; lựa chọn giữa hai kênh (tổng) |
+| without feedback; to be confused (two letters) | không có phản hồi; có thể nhầm lẫn với nhau |
+| mixture; to hedge; semidefinite program | hỗn hợp; phòng xa; quy hoạch nửa xác định |
 
 Terms that the plan homes, by chapter:
 
@@ -5288,7 +5293,7 @@ Terms that the plan homes, by chapter:
 | 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
 | 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
 | 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
-| 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
+| 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng không sai số; định lý độ dư thừa và dung lượng |
 | 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
 | 8 | achievable rate; weak converse; strong converse; feedback code | tốc độ đạt được; phần đảo yếu; phần đảo mạnh; mã có phản hồi |
 | 9 | jointly typical sequences; random coding; expurgation of a code | các dãy điển hình đồng thời; mã hóa ngẫu nhiên; phép loại bỏ từ mã xấu (expurgation) |
