@@ -5852,6 +5852,8 @@ Words that need a choice:
 | ring, outermost ring; onion peeling | vành, vành ngoài cùng; bóc củ hành |
 | interior problem; hole theorem (support theorem) | bài toán miền trong; định lý về lỗ (định lý về giá) |
 | center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
+| outgoing solution; parallel curve; bounded rotation; cusp (of a curve) | nghiệm đi ra; đường song song; độ quay bị chặn; điểm lùi |
+| peak (of a kernel); quasiconformal reflection; half axes (of an ellipse) | đỉnh nhọn; phép phản xạ tựa bảo giác; các bán trục |
 
 Terms that the plan homes, by chapter:
 
