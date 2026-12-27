@@ -55,7 +55,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need the tools of graduate books. Mazur's theorem on the torsion of curves over $\mathbb{Q}$, the modularity theorem and Tunnell's theorem are among them. The text marks each of them, says where to find its proof, and checks it on examples.
 
-Lean is a computer program that checks every step of a proof. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has Weierstrass equations, their invariants and the group of points. It does not have Hasse's bound, the Nagell-Lutz theorem or Mordell's theorem over $\mathbb{Q}$.
+Lean is a computer program that checks every step of a proof. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on. The Lean library Mathlib has Weierstrass equations, their invariants and the group of points. It does not have Hasse's bound, the Nagell-Lutz theorem or Mordell's theorem over $\mathbb{Q}$.
 
 ## How to read
 

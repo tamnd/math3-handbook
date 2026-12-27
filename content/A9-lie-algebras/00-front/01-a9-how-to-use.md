@@ -56,7 +56,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. Among them are the theorems of Levi and Ado in Chapter 5, the conjugacy of Cartan subalgebras in Chapter 6 and Serre's theorem in Chapter 9. The text marks each of them, says where to find its proof, and checks it on the algebras of the book.
 
-Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The library of the series has a module for each chapter of this book. The Lean library Mathlib has Lie algebras, Engel's and Lie's theorems, the Killing form, root systems and the Weyl group. It has no Weyl theorem on complete reducibility, no PBW theorem and no Weyl character formula, so these results have no Lean proof yet.
+Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. The library of the series has a module for each chapter of this book. The Lean library Mathlib has Lie algebras, Engel's and Lie's theorems, the Killing form, root systems and the Weyl group. It has no Weyl theorem on complete reducibility, no PBW theorem and no Weyl character formula, so these results have no Lean proof yet.
 
 ## How to read
 

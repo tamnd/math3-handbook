@@ -1,7 +1,7 @@
 ---
 title: Phép khử
 source: content/A1-linear-algebra/02-systems/02-elimination.md
-source_hash: "c11cd0f1"
+source_hash: "47f3c0ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -143,7 +143,7 @@ Mũi tên thứ nhất là $R_2 \to 3R_2 - 2R_1$ và $R_3 \to 3R_3 - R_1$; chẳ
 ::: lean thm:row-operations-preserve
 :::
 
-Đây là phát biểu hình thức đầu tiên của tập sách. Khung trên trình bày định lý đúng như nó được phát biểu và chứng minh trong math3-lean, thư viện Lean đi kèm cuốn sách này; phụ lục “Cách đọc Lean” giải thích cách đọc nó. Bạn có thể bỏ qua mọi khung Lean: phần văn bản không bao giờ phụ thuộc vào chúng.
+Khung trên trình bày định lý đúng như nó được phát biểu và chứng minh trong math3-lean, thư viện Lean đi kèm cuốn sách này; F1, Mục 1.6 giải thích các phần của một phát biểu như vậy. Bạn có thể bỏ qua mọi khung Lean: phần văn bản không bao giờ phụ thuộc vào chúng.
 
 ::: pitfall pit:right-side
 Một phép biến đổi hàng tác động lên cả hàng, kể cả vế phải. Từ $x - 2y = 1$ và $3x + 2y = 11$, bước $R_2 \to R_2 - 3R_1$ cho $8y = 8$. Nếu quên cột cuối, bạn sẽ được $8y = 11$ và đáp số sai $y = 11/8$.
