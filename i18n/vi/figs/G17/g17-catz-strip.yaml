@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-catz-strip.py in Vietnamese.
 '(a)~the strip': '(a)~dải phẳng'
 '(b)~three parallel lines': '(b)~ba đường thẳng song song'
+alt:
+  g17-catz-strip: '(a) Một dải tô nền giữa hai đường thẳng c và c''. Một đoạn thẳng tô màu chạy từ P trên đường dưới qua p và q đến Q trên đường trên. (b) Ba đường thẳng song song c, c_1 và c_2 trong không gian với các dải tô nền giữa chúng. Một đường đi tô màu bắt đầu trên c, chạm c_1 và c_2 rồi trở lại c. Điểm cuối của nó nằm trước một điểm rỗng, cách điểm đó một khoảng b.'

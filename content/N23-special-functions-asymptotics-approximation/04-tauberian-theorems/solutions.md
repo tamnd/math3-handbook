@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:taub-karamata
 1. $D(x) = \frac{1}{1 - x} + \frac{1}{1 + x}$, so $(1 - x) D(x) \to 1 = A$. The terms are $2, 0, 2, 0, \dots$, and $\frac1N \sum_{n \le N} d_n \to 1$.
 2. $p(0) \le g(0) = 0$, and $P(1) \ge g(1) = 1$.
-3. It does not apply. We have $n a_n = (-1)^n \sqrt n$, and this is not bounded below. The series converges, because its terms alternate and decrease to 0.
+3. It does not apply. We have $n a_n = (-1)^n \sqrt n$, and this is not bounded below. The series converges, because its terms alternate in sign and their absolute values decrease to 0.
 :::
 
 ::: answer chk:taub-division
@@ -183,7 +183,7 @@ $$ w \sum_{n=1}^{\infty} \frac{d_n}{e^{nw} + 1} \le 1 + C \qquad (0 < w \le w_0)
 Let $w = \frac1t$. For $n \le t$ the denominator is at most $e + 1$. So $\sum_{n \le t} d_n \le (e + 1)(1 + C) \, t$ for $t \ge \frac{1}{w_0}$. For $1 \le t \le \frac{1}{w_0}$ the sum is bounded.
 4. For $w > 0$ we have $0 \le 1 - \ell(w) \le \frac w2$, since $\ell(w) + \frac w2 = \frac w2 \cdot \frac{e^{w/2} + e^{-w/2}}{e^{w/2} - e^{-w/2}} \ge 1$. Moreover $n |a_n| \le d_n + C$. For $t \ge \frac{1}{w_0}$,
 $$ \Big| s(t) - L \Big( \frac1t \Big) \Big| \le \sum_{n \le t} \frac{d_n + C}{n} \cdot \frac{n}{2t} + \sum_{n > t} \frac{d_n + C}{n} \cdot \frac{n/t}{e^{n/t} - 1} . $$
-The first sum is $\frac{1}{2t} \sum_{n \le t} (d_n + C) = O(1)$ by part 3. In the second sum $\frac nt > 1$, so $\frac{1}{e^{n/t} - 1} \le \frac{e + 1}{e - 1} \cdot \frac{1}{e^{n/t} + 1}$, and by part 3 the sum is at most $\frac{e + 1}{e - 1} (1 + 2C)$. So $s$ is bounded for $t \ge \frac{1}{w_0}$, because $|L(\frac1t)| \le |s| + 1$. For smaller $t$ it has only finitely many values.
+The first sum is $\frac{1}{2t} \sum_{n \le t} (d_n + C) = O(1)$ by part 3. In the second sum $\frac nt > 1$, so $\frac{1}{e^{n/t} - 1} \le \frac{e + 1}{e - 1} \cdot \frac{1}{e^{n/t} + 1}$, and by part 3 the sum is at most $\frac{e + 1}{e - 1} (1 + 2C)$. So $s(t)$ is bounded for $t \ge \frac{1}{w_0}$, because $|L(\frac1t)| \le |s| + 1$. For smaller $t$ the function $s(t)$ has only finitely many values.
 
 So $h$ is bounded, it is slowly decreasing by @eq:taub-slowly-sums, $(k * h)(x) \to s = s \, \hat k(0)$, and $\hat k$ has no zero. @thm:taub-pitt gives $h(u) \to s$.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="184.25pt" viewBox="0 0 364.38 184.25">
 <!-- figure g17-hypg-dehn from figs/G17/g17-hypg-dehn.py, function dehn; fig:hypg-dehn -->
-<metadata id="m3-figure">{"name": "g17-hypg-dehn", "source": "figs/G17/g17-hypg-dehn.py", "function": "dehn", "labels": ["fig:hypg-dehn"], "sha256": "98f826a60e173daab859c87896c258ca70b45c100ac4688f19ed40d5c6e08936", "alt": "Two discs with the pale lines of a tiling by octagons. In the left one a thick closed path goes around three octagons in a row. The edges between the middle octagon and the two outer ones are coloured. In the right one the path goes around the middle octagon and the left one only, and one of the two coloured edges is now a part of the path."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-dehn", "source": "figs/G17/g17-hypg-dehn.py", "function": "dehn", "labels": ["fig:hypg-dehn"], "sha256": "98f826a60e173daab859c87896c258ca70b45c100ac4688f19ed40d5c6e08936", "alt": "Hai đĩa với các đường nhạt của một cách lát bằng các hình tám cạnh. Trong đĩa bên trái, một đường đi khép kín nét đậm bao quanh ba hình tám cạnh liên tiếp. Các cạnh giữa hình tám cạnh ở giữa và hai hình ở phía ngoài được tô màu. Trong đĩa bên phải, đường đi chỉ bao quanh hình tám cạnh ở giữa và hình bên trái, và một trong hai cạnh tô màu bây giờ là một phần của đường đi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

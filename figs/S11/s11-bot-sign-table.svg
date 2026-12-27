@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.3pt" height="111.11pt" viewBox="0 0 177.3 111.11">
-<!-- figure s11-bot-sign-table from figs/S11/s11-bot-sign-table.py; fig:bot-sign-table -->
-<metadata id="m3-figure">{"name": "s11-bot-sign-table", "source": "figs/S11/s11-bot-sign-table.py", "function": "", "labels": ["fig:bot-sign-table"], "sha256": "1f29991911d31a64a4cc948c6e9411e77d7acd289a1e364c52cad213545e8228"}</metadata>
+<!-- figure s11-bot-sign-table from figs/S11/s11-bot-sign-table.py, function tikz; fig:bot-sign-table -->
+<metadata id="m3-figure">{"name": "s11-bot-sign-table", "source": "figs/S11/s11-bot-sign-table.py", "function": "tikz", "labels": ["fig:bot-sign-table"], "sha256": "d586b6fd2ca13e7013f6ed77131786307668d1dc7b4d1f03d6dc42beee635117", "alt": "A table for x from 1 to 5. The row of 5x minus 3 reads 2, 7, 12, 17, 22, and the row of 2x plus 9 reads 11, 13, 15, 17, 19. In the column of 4 the two values 17 have a frame, and an arrow from above says 17 equals 17. An arrow from below points to the column of 2 and says that 7 is not equal to 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

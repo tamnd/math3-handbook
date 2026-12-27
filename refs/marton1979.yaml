@@ -1,0 +1,12 @@
+key: marton1979
+type: article
+authors: [Katalin Marton]
+title: "A coding theorem for the discrete memoryless broadcast channel"
+journal: IEEE Transactions on Information Theory
+volume: 25
+number: 3
+year: 1979
+pages: 306-311
+doi: 10.1109/tit.1979.1056046
+open: false
+note: Gives an achievable region for a general broadcast channel with two receivers.

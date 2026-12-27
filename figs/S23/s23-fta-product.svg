@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.08pt" height="102.43pt" viewBox="0 0 157.08 102.43">
-<!-- figure s23-fta-product from figs/S23/s23-fta-product.py; fig:fta-product -->
-<metadata id="m3-figure">{"name": "s23-fta-product", "source": "figs/S23/s23-fta-product.py", "function": "", "labels": ["fig:fta-product"], "sha256": "31e4e5677462ce99df6f435cdf751abd84c9892624e27be93e8766de4851cb94"}</metadata>
+<!-- figure s23-fta-product from figs/S23/s23-fta-product.py, function tikz; fig:fta-product -->
+<metadata id="m3-figure">{"name": "s23-fta-product", "source": "figs/S23/s23-fta-product.py", "function": "tikz", "labels": ["fig:fta-product"], "sha256": "48d722fc33976f755df589060a056b155baf73cec57d24b9243408335c9abe56", "alt": "A complex plane with the point z equals 1 plus i and three dots: z1 on the negative real axis, z2 above and z3 below the positive real axis. Three segments join z to z1, z2 and z3 and are marked d1, d2 and d3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

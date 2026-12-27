@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.33pt" height="67.41pt" viewBox="0 0 257.33 67.41">
-<!-- figure s1-pencils-opening from figs/S1/s1-pencils-opening.py; fig:pencils-opening -->
-<metadata id="m3-figure">{"name": "s1-pencils-opening", "source": "figs/S1/s1-pencils-opening.py", "function": "", "labels": ["fig:pencils-opening"], "sha256": "a82650a56197882d963b249c7f56f71cd87e0d53c0d3e465d1733a713b542e32"}</metadata>
+<!-- figure s1-pencils-opening from figs/S1/s1-pencils-opening.py, function tikz; fig:pencils-opening -->
+<metadata id="m3-figure">{"name": "s1-pencils-opening", "source": "figs/S1/s1-pencils-opening.py", "function": "tikz", "labels": ["fig:pencils-opening"], "sha256": "bc005f7d2e71564e7e415911b19bdb36c8cf4f922eb57abd7e8b633d9fdf1bfe", "alt": "Three pencils lie one under the other, and no two ends line up. The top one starts in the middle. The second starts furthest to the left. The third starts furthest to the right and its tip is also furthest to the right."}</metadata>
 <path fill="#e1cae5" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 68.03 -5.95 L 68.03 5.95 L 197.01 5.95 L 197.01 -5.95 Z M 68.03 -5.95 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
 <path fill="#f3eaf5" stroke-width="0.498" stroke-linejoin="round" stroke="#1f2328" stroke-miterlimit="10" d="M 197.01 -5.95 L 209.77 0 L 197.01 5.95 Z M 197.01 -5.95 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
 <path fill="#1f2328" d="M 210.53 9.89 L 214.32 8.12 L 210.53 6.35 Z M 210.53 9.89 "/>

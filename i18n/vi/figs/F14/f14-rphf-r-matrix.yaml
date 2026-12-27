@@ -1,0 +1,3 @@
+# The alt text of figs/F14/f14-rphf-r-matrix.py in Vietnamese.
+alt:
+  f14-rphf-r-matrix: "Hai đẳng thức giữa các hình. Trong đẳng thức thứ nhất, một chỗ giao cắt của hai sợi V và W, trong đó sợi đi từ phía trên bên trái nằm ở phía trước, bằng một hộp rộng R trên V và W, theo sau là một chỗ giao cắt không có sợi nào ở phía trước. Trong đẳng thức thứ hai, một hộp rộng R nằm trên một sợi U và một sợi kép V tensor W, rồi hai sợi này cắt nhau. Hình này bằng một hình có ba sợi U, V, W. Trước hết một hộp R nằm trên U và V, và U cắt qua V. Sau đó một hộp R nằm trên U và W, và U cắt qua W. Ở dưới cùng, thứ tự là V, W, U."

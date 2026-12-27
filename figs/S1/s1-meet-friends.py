@@ -8,6 +8,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 S = 1.9
@@ -18,7 +20,11 @@ def head(x: float, y: float) -> tuple[float, float]:
     return x, y + 0.92 * S
 
 
-def tikz() -> str:
+ALT = ("Three smiling children. Lan has two buns of hair, Ben wears a cap, and Kim has a bow in her hair.")
+
+
+@figure("s1-meet-friends", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     kids = [("Lan", "accent!30"), ("Ben", "accent!60"), ("Kim", "accent!15")]
     for k, (name, fill) in enumerate(kids):

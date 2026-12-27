@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.26pt" height="93.77pt" viewBox="0 0 281.26 93.77">
-<!-- figure s11-ine-double from figs/S11/s11-ine-double.py; fig:ine-double -->
-<metadata id="m3-figure">{"name": "s11-ine-double", "source": "figs/S11/s11-ine-double.py", "function": "", "labels": ["fig:ine-double"], "sha256": "06b0b4062d14c906445bc4bc60bc54608588d938f47af0661d19cc3860d2cdce"}</metadata>
+<!-- figure s11-ine-double from figs/S11/s11-ine-double.py, function tikz; fig:ine-double -->
+<metadata id="m3-figure">{"name": "s11-ine-double", "source": "figs/S11/s11-ine-double.py", "function": "tikz", "labels": ["fig:ine-double"], "sha256": "6fb4c3cd9cb5ceb20c29b54f3fc104af7b63a32e64101c837f7c175ac016267e", "alt": "Three number lines from minus 5 to 6. For x greater than minus 2: an open dot at minus 2 and a thick ray to the right. For x at most 3: a closed dot at 3 and a thick ray to the left. For both together: a thick segment from an open dot at minus 2 to a closed dot at 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

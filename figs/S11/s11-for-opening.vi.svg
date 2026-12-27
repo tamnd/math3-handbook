@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.12pt" height="213.92pt" viewBox="0 0 192.12 213.92">
-<!-- figure s11-for-opening from figs/S11/s11-for-opening.py; fig:for-opening -->
-<metadata id="m3-figure">{"name": "s11-for-opening", "source": "figs/S11/s11-for-opening.py", "function": "", "labels": ["fig:for-opening"], "sha256": "e11f2d70bf60df8a021e74a06a94aadbb470b586686242c54978e05e3654f74c"}</metadata>
+<!-- figure s11-for-opening from figs/S11/s11-for-opening.py, function tikz; fig:for-opening -->
+<metadata id="m3-figure">{"name": "s11-for-opening", "source": "figs/S11/s11-for-opening.py", "function": "tikz", "labels": ["fig:for-opening"], "sha256": "993da39e6c84412b2307d5b407544dbee655f21961e5cd48f59256365a774e22", "alt": "Hai thang đo thẳng đứng cạnh nhau, C ở bên trái từ dưới 0 đến 200, và F ở bên phải từ 0 đến trên 350. Các đường nét đứt nối 0 ở bên trái với 32, nước đá, ở bên phải, và 100 ở bên trái với 212, nước sôi, ở bên phải. Đường nét đứt thứ ba nối 350, lò nướng, ở bên phải với một chấm rỗng có dấu hỏi trên thang đo bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

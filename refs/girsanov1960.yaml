@@ -1,0 +1,12 @@
+key: girsanov1960
+type: article
+authors: [I. V. Girsanov]
+title: On transforming a certain class of stochastic processes by absolutely continuous substitution of measures
+journal: Theory of Probability and Its Applications
+volume: 5
+number: 3
+year: 1960
+pages: 285-301
+doi: 10.1137/1105027
+open: false
+note: Proves that a change of measure by a stochastic exponential turns a Brownian motion into a Brownian motion with a drift that may depend on the path.

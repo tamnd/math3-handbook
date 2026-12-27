@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-wmet-lamplighter.py in Vietnamese.
 "9 steps": "9 bước"
 "11 steps": "11 bước"
+alt:
+  g17-wmet-lamplighter: 'Một hàng đèn ở phía trên các số từ -4 đến 5. Các đèn tại -2 và 3 sáng, có tia sáng, các đèn khác là vòng tròn rỗng. Một người nhỏ đứng dưới đèn tại 1. Ở dưới, hai chuyến đi bắt đầu tại 0 và kết thúc tại 1. Chuyến thứ nhất đi sang trái đến -2, rồi sang phải đến 3, rồi quay lại, trong 9 bước. Chuyến thứ hai đi sang phải đến 3, rồi sang trái đến -2, rồi sang phải, trong 11 bước.'

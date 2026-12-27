@@ -45,9 +45,9 @@ TWO = strips([SQUARE], 2, -1)
 BOTH = strips(ONE, 2, -1)
 assert sum(map(area, ONE)) == Fr(1, 4) and sum(map(area, TWO)) == Fr(1, 4) and sum(map(area, BOTH)) == Fr(1, 16)
 
-ALT = ("Three squares. In the first, strips that go down to the right cover a quarter of the area. In the second, steeper strips that go up to "
-       "the right cover a quarter. The third shows both outlines and, dark, the small rectangles where they cross, a "
-       "sixteenth of the area.")
+ALT = ("Three squares. In the first, strips that go down to the right cover a quarter of the area. In the second, "
+       "steeper strips that go up to the right cover a quarter. The third shows both kinds of strips in pale colors "
+       "and, dark, the small rectangles where they cross, a sixteenth of the area.")
 
 
 @figure("t8-dmet-strips", size=(5.2, 1.95), panels=3, alt=ALT)

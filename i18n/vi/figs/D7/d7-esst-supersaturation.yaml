@@ -2,3 +2,5 @@
 '(a)~8 vertices, 19 edges': '(a)~8 đỉnh, 19 cạnh'
 '(b)~the 70 sets of 4 vertices': '(b)~70 tập gồm 4 đỉnh'
 'number of edges': 'số cạnh'
+alt:
+  d7-esst-supersaturation: 'Bên trái: một đồ thị có 8 đỉnh xếp thành hai hàng, mỗi hàng bốn đỉnh. Mọi cặp giữa hai hàng được nối, thêm hai cạnh trong hàng trên và một cạnh trong hàng dưới. Bên phải: 70 chấm xếp thành các cột theo số cạnh của một tập gồm bốn đỉnh. Các cột ứng với 5 và 6 cạnh được đánh dấu.'

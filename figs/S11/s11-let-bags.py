@@ -3,10 +3,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 BAGS, LOOSE = 3, 2
 
 
-def tikz() -> str:
+ALT = ("Three bags in a row, each marked n, and two single round sweets on the right. A measure under all of them "
+       "says 3n plus 2.")
+
+
+@figure("s11-let-bags", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     x = 0.0
     for k in range(BAGS):

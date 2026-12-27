@@ -5,6 +5,8 @@ a + t d with a = (1, 1) and d = (2, 1) (km per 10 minutes); the script checks th
 one line and that the step between neighbours is d.
 """
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -43,7 +45,13 @@ A, D, L = (1, 1), (2, 1), (6, 6)
 S = 0.62
 
 
-def tikz() -> str:
+ALT = ("Axes with a dashed rising line and five dots marked 12:00 at (1, 1), 12:10 at (3, 2), 12:20 at (5, 3), "
+       "12:30 at (7, 4) and 12:40 at (9, 5). The arrow d goes from the first dot to the second. A lighthouse L "
+       "stands at (6, 6), above the line.")
+
+
+@figure("s23-line-opening", alt=ALT)
+def tikz(_canvas) -> str:
     pts = [add(A, D, t) for t in range(5)]
     for p, q in zip(pts, pts[1:]):
         assert (q[0] - p[0], q[1] - p[1]) == D

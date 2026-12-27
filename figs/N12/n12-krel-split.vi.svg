@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.69pt" height="140.5pt" viewBox="0 0 376.69 140.5">
 <!-- figure n12-krel-split from figs/N12/n12-krel-split.py, function split; fig:krel-split -->
-<metadata id="m3-figure">{"name": "n12-krel-split", "source": "figs/N12/n12-krel-split.py", "function": "split", "labels": ["fig:krel-split"], "sha256": "86f06861c738503f2e8de1ace6492b0149d98603ee22723b05b8100310c21af9", "alt": "Two panels. Left: against r from 0 to 4, the curve -1/r, drawn in one colour on r &lt; 1, where it falls to -4 near 0, and in a second colour on r &gt;= 1, where it stays between -1 and 0. Right: a shaded rectangle of height 4 pi = 12.6 over 0 &lt; r &lt; 1, and the value 0 for r &gt; 1."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-split", "source": "figs/N12/n12-krel-split.py", "function": "split", "labels": ["fig:krel-split"], "sha256": "86f06861c738503f2e8de1ace6492b0149d98603ee22723b05b8100310c21af9", "alt": "Hai phần. Bên trái: theo r từ 0 đến 4, đường cong -1/r, vẽ bằng một màu trên r &lt; 1, nơi nó xuống tới -4 ở gần 0, và bằng màu thứ hai trên r &gt;= 1, nơi nó ở giữa -1 và 0. Bên phải: một hình chữ nhật tô màu có chiều cao 4 pi = 12.6 trên 0 &lt; r &lt; 1, và giá trị 0 với r &gt; 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.07pt" height="141.58pt" viewBox="0 0 365.07 141.58">
 <!-- figure n12-ston-laplace from figs/N12/n12-ston-laplace.py, function laplace; fig:ston-laplace -->
-<metadata id="m3-figure">{"name": "n12-ston-laplace", "source": "figs/N12/n12-ston-laplace.py", "function": "laplace", "labels": ["fig:ston-laplace"], "sha256": "08747051574304780a406b28d4207096d607974d74743ab017db20c571ff641f", "alt": "Two panels. Left: on [0, 8], the decaying curve exp(-t) and the damped oscillation exp(-t) cos 3t inside it. Right: in the complex plane, a curve that starts at 0, swings out to real part 0.28 and imaginary part 0.41, and spirals inward to the marked point 0.1 + 0.3i."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ston-laplace", "source": "figs/N12/n12-ston-laplace.py", "function": "laplace", "labels": ["fig:ston-laplace"], "sha256": "08747051574304780a406b28d4207096d607974d74743ab017db20c571ff641f", "alt": "Hai phần. Bên trái: trên [0, 8], đường cong giảm exp(-t) và dao động tắt dần exp(-t) cos 3t nằm bên trong nó. Bên phải: trong mặt phẳng phức, một đường cong bắt đầu từ 0, vòng ra tới phần thực 0.28 và phần ảo 0.41, rồi xoắn vào điểm được đánh dấu 0.1 + 0.3i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

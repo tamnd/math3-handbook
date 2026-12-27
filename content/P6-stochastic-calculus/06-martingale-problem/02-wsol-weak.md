@@ -14,7 +14,7 @@ Such a triple is a **weak solution** of @eq:wsol-sde. We write it as $(X, B)$ an
 Since the space is not fixed, two weak solutions can only be compared through what does not depend on the space: the law of $X$ on $(C^d, \mathcal{C})$.
 
 ::: definition def:wsol-uniqueness-in-law (Uniqueness in law)
-The equation @eq:wsol-sde has uniqueness in law if for any two weak solutions $(X, B)$ and $(X', B')$ with the same initial law, possibly on different spaces, the processes $X$ and $X'$ have the same law on $C^d$.
+Take any two weak solutions $(X, B)$ and $(X', B')$ of @eq:wsol-sde with the same initial law, possibly on different spaces. The equation has uniqueness in law if for every such pair the processes $X$ and $X'$ have the same law on $C^d$.
 :::
 
 This property is **uniqueness in law**. Pathwise uniqueness (@def:ssde-pathwise-uniqueness) compares two strong solutions on one space with the same Brownian motion. Two weak solutions $(X, B)$ and $(X', B)$ on one filtered space with the same $B$ and $X_0 = X'_0$ are strong solutions of that space, so the definition applies to them. It asks for much more than uniqueness in law: the two paths must agree, not only their laws. Section 6.3 shows that pathwise uniqueness implies uniqueness in law, and Section 6.8 shows that the converse fails.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.08pt" height="170.21pt" viewBox="0 0 250.08 170.21">
-<!-- figure s11-how-tables from figs/S11/s11-how-tables.py; fig:how-tables -->
-<metadata id="m3-figure">{"name": "s11-how-tables", "source": "figs/S11/s11-how-tables.py", "function": "", "labels": ["fig:how-tables"], "sha256": "6e49821a95ed9e569505157c232b1d490da97e21f5e3d7ef4f184288c383430b"}</metadata>
+<!-- figure s11-how-tables from figs/S11/s11-how-tables.py, function tikz; fig:how-tables -->
+<metadata id="m3-figure">{"name": "s11-how-tables", "source": "figs/S11/s11-how-tables.py", "function": "tikz", "labels": ["fig:how-tables"], "sha256": "2d731da8f5c58db08f2929a27ef1259fb4bd565acd9422cfdd57874d766a88c0", "alt": "Ba bảng với x từ âm 1 đến 3. (a), một cột: 2x cộng 3 và 5 chỉ bằng nhau ở cột 1 có khung. (b), không cột nào: 2x cộng 3 là 1, 3, 5, 7, 9 còn 2x cộng 5 là 3, 5, 7, 9, 11. (c), mọi cột: 2 nhân với ngoặc x cộng 3 và 2x cộng 6 đều là 4, 6, 8, 10, 12, và cả năm cột có khung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

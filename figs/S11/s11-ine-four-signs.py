@@ -5,11 +5,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 LO, HI, U, X0 = -3, 7, 0.5, 2.2
 ROWS = [("x < 2", False, False), ("x > 2", False, True), ("x \\le 2", True, False), ("x \\ge 2", True, True)]
 
 
-def tikz() -> str:
+ALT = ("Four number lines from minus 3 to 7, each with a thick ray that starts at 2. For x less than 2: an open "
+       "dot, ray to the left. For x greater than 2: an open dot, ray to the right. For x at most 2: a closed dot, "
+       "ray to the left. For x at least 2: a closed dot, ray to the right.")
+
+
+@figure("s11-ine-four-signs", alt=ALT)
+def tikz(_canvas) -> str:
     out = ""
     for i, (tex, closed, right) in enumerate(ROWS):
         y = -i * 1.15

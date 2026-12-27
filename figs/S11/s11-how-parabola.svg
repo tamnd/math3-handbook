@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.09pt" height="153.87pt" viewBox="0 0 257.09 153.87">
-<!-- figure s11-how-parabola from figs/S11/s11-how-parabola.py; fig:how-parabola -->
-<metadata id="m3-figure">{"name": "s11-how-parabola", "source": "figs/S11/s11-how-parabola.py", "function": "", "labels": ["fig:how-parabola"], "sha256": "7ca948d809bdd5dc72986cb00967c30810910831c4a0c8efd99bf7fe6ad38be4"}</metadata>
+<!-- figure s11-how-parabola from figs/S11/s11-how-parabola.py, function tikz; fig:how-parabola -->
+<metadata id="m3-figure">{"name": "s11-how-parabola", "source": "figs/S11/s11-how-parabola.py", "function": "tikz", "labels": ["fig:how-parabola"], "sha256": "46218ed6ee4417861515a0d42aea121d474cdb2a67bf89b47058653bef90f53a", "alt": "Left, (a), x equals 3: the rising line y equals x crosses the level line y equals 3 at one dot, above x equal to 3. Right, (b), x squared equals 9: the bowl-shaped curve y equals x squared crosses the level line y equals 9 at two dots, above minus 3 and above 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

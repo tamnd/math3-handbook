@@ -8,12 +8,20 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 CUBE = 0.42
 
 
-def tikz() -> str:
+ALT = ("Eleven towers of 10 cubes each, dark cubes below and light cubes above. From left to right the number of "
+       "dark cubes, written under the tower, goes down from 10 to 0, and the number of light cubes, written above "
+       "it, goes up from 0 to 10.")
+
+
+@figure("s1-ten-towers", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k in range(11):
         x = k * 0.95

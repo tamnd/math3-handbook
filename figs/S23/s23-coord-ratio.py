@@ -5,6 +5,8 @@ checks p = (5, 3) and that AP is twice PB.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -110,7 +112,12 @@ A = (1, 1)
 B = (7, 4)
 
 
-def tikz() -> str:
+ALT = ("A segment on a grid from A equals (1, 1) to B equals (7, 4), cut into three equal parts by two marks. The "
+       "second mark is the point P equals (5, 3); 2 parts lie between A and P and 1 part between P and B.")
+
+
+@figure("s23-coord-ratio", alt=ALT)
+def tikz(_canvas) -> str:
     p = mul(1 / 3, add(A, mul(2, B)))
     assert close(p, (5, 3)) and abs(math.dist(A, p) - 2 * math.dist(p, B)) < 1e-12
     ticks = [add(A, mul(k / 3, sub(B, A))) for k in (1, 2)]

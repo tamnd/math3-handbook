@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.15pt" height="186.4pt" viewBox="0 0 379.15 186.4">
-<!-- figure s1-shapes-room from figs/S1/s1-shapes-room.py; fig:shapes-room -->
-<metadata id="m3-figure">{"name": "s1-shapes-room", "source": "figs/S1/s1-shapes-room.py", "function": "", "labels": ["fig:shapes-room"], "sha256": "70c8ce89eae4cd6d4fe38ee5ff9bcb35952b04c30a18f43bafaf7bac9da8f106"}</metadata>
+<!-- figure s1-shapes-room from figs/S1/s1-shapes-room.py, function tikz; fig:shapes-room -->
+<metadata id="m3-figure">{"name": "s1-shapes-room", "source": "figs/S1/s1-shapes-room.py", "function": "tikz", "labels": ["fig:shapes-room"], "sha256": "13651107716211a9d1eb69d74afed9086c08b122cec7982f9caf3d48ba108395", "alt": "A room. On the wall hang a string of 5 small triangle flags, a window of two tall panes, a round clock and a square picture of a flower. On the table stand a cube, a cylinder, a ball and a cone."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.18 0 L 378.12 0 L 378.12 185.8 L 0.18 185.8 Z M 0.18 0 "/>

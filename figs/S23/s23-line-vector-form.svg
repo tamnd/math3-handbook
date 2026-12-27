@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="397.22pt" height="128.44pt" viewBox="0 0 397.22 128.44">
-<!-- figure s23-line-vector-form from figs/S23/s23-line-vector-form.py; fig:line-vector-form -->
-<metadata id="m3-figure">{"name": "s23-line-vector-form", "source": "figs/S23/s23-line-vector-form.py", "function": "", "labels": ["fig:line-vector-form"], "sha256": "cd35c0dae6c55684dda13ff18900c2b82fa1d615f419ae9dbd7b736e34c0c36d"}</metadata>
+<!-- figure s23-line-vector-form from figs/S23/s23-line-vector-form.py, function tikz; fig:line-vector-form -->
+<metadata id="m3-figure">{"name": "s23-line-vector-form", "source": "figs/S23/s23-line-vector-form.py", "function": "tikz", "labels": ["fig:line-vector-form"], "sha256": "74dc3ba16d6726edde418b7be1edb7119db53cb1b12b6e5d11f592b6f341fa81", "alt": "Three panels. (a), a point and a direction: the arrow a goes from O to A, and the arrow d starts at A. (b), the point a plus 2d: after a the arrow 2d goes from A to P, and the arrow a plus 2d goes from O straight to P. (c), all points a plus t d: a rising line, with O below it, has the points t equals minus 1, 0, 1 and 2 at equal distances."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,13 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 H = 1.7
 GAP = 0.36
 
 
-def tikz() -> str:
+ALT = ("Ten bundles of ten sticks in a row, with the numbers 10, 20, 30 and so on to 100 under them.")
+
+
+@figure("s1-ten-tens", alt=ALT)
+def tikz(_canvas) -> str:
     o = ""
     for k in range(1, 11):
         x = (k - 1) * (BUNDLE_W + GAP) + BUNDLE_W / 2

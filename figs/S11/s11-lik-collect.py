@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 PARTS = [(2, 3), (3, 1)]   # 2x + 3 and 3x + 1
 
 
-def tikz() -> str:
+ALT = ("Left, (a): 2 long tiles x and 3 unit tiles, a plus sign, then 3 long tiles x and 1 unit tile, for 2x plus "
+       "3 plus 3x plus 1. Right, (b): a loop around 5 long tiles x and a loop around 4 unit tiles, for 5x plus 4.")
+
+
+@figure("s11-lik-collect", alt=ALT)
+def tikz(_canvas) -> str:
     a = sum(p[0] for p in PARTS)
     b = sum(p[1] for p in PARTS)
     assert (a, b) == (5, 4)

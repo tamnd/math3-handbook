@@ -1,2 +1,4 @@
 # The labels of figs/P8/p8-cms-lipschitz.py in Vietnamese.
 '$\text{distance to } [-1, 1]^n$': '$\text{khoảng cách đến } [-1, 1]^n$'
+alt:
+  p8-cms-lipschitz: 'Bốn biểu đồ tần suất hẹp trên một trục từ 0 đến 35. Tọa độ lớn nhất ở gần 3.2, khoảng cách đến hình lập phương ở gần 12.3, tổng đã co giãn ở gần 25.2, và độ dài ở gần 31.6. Gần như toàn bộ mỗi biểu đồ nằm trong một khoảng rộng bốn đơn vị.'

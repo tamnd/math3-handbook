@@ -1,0 +1,12 @@
+key: padbergrao1982
+type: article
+authors: [Manfred W. Padberg, M. R. Rao]
+title: Odd minimum cut-sets and b-matchings
+journal: Mathematics of Operations Research
+volume: 7
+number: 1
+year: 1982
+pages: 67-80
+doi: 10.1287/moor.7.1.67
+open: false
+note: Finds a smallest cut with an odd side, and with it a separation algorithm for matchings.

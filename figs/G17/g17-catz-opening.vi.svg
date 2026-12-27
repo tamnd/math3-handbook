@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="216.94pt" viewBox="0 0 372.89 216.94">
 <!-- figure g17-catz-opening from figs/G17/g17-catz-opening.py, function opening; fig:catz-opening -->
-<metadata id="m3-figure">{"name": "g17-catz-opening", "source": "figs/G17/g17-catz-opening.py", "function": "opening", "labels": ["fig:catz-opening"], "sha256": "178fa73baf6e606114893e4c96f12a9ffd958128cf56e4bd82fe8f695e78b2ae", "alt": "Three triangles with equal sides in the upper row, and three plane triangles with equal sides below them. The coloured line from the corner p to the midpoint m has the length 1 in a tree and 1.732 below it. In the disc model of the hyperbolic plane the lengths are 1.988 and 2.376. On a sphere they are 1.571 and 1.360."}</metadata>
+<metadata id="m3-figure">{"name": "g17-catz-opening", "source": "figs/G17/g17-catz-opening.py", "function": "opening", "labels": ["fig:catz-opening"], "sha256": "178fa73baf6e606114893e4c96f12a9ffd958128cf56e4bd82fe8f695e78b2ae", "alt": "Ba tam giác có ba cạnh bằng nhau ở hàng trên, và ba tam giác phẳng có ba cạnh bằng nhau ở dưới chúng. Đường tô màu từ góc p đến trung điểm m có độ dài 1 trong một cây và 1.732 ở hình dưới. Trong mô hình đĩa của mặt phẳng hyperbolic, các độ dài là 1.988 và 2.376. Trên một mặt cầu, chúng là 1.571 và 1.360."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

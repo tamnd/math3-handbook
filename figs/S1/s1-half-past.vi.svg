@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.7pt" height="113.17pt" viewBox="0 0 342.7 113.17">
-<!-- figure s1-half-past from figs/S1/s1-half-past.py; fig:half-past -->
-<metadata id="m3-figure">{"name": "s1-half-past", "source": "figs/S1/s1-half-past.py", "function": "", "labels": ["fig:half-past"], "sha256": "571933000fdd8c3dd1af328197a6c0b27b778de75e6ed955d38a8b6dee6c766b"}</metadata>
+<!-- figure s1-half-past from figs/S1/s1-half-past.py, function tikz; fig:half-past -->
+<metadata id="m3-figure">{"name": "s1-half-past", "source": "figs/S1/s1-half-past.py", "function": "tikz", "labels": ["fig:half-past"], "sha256": "55da29b38fa43a3fdd439ef71145fbf25e4d2b9592bdbaf10fe1cfca95ba41dd", "alt": "Ba chiếc đồng hồ ghi 2 giờ rưỡi, 6 giờ rưỡi và 11 giờ rưỡi. Ở mỗi đồng hồ, kim phút dài chỉ số 6, còn kim giờ ngắn ở chính giữa số giờ đó và số tiếp theo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

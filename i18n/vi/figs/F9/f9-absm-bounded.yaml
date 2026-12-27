@@ -1,0 +1,3 @@
+# The words of figs/F9/f9-absm-bounded.py in Vietnamese.
+alt:
+  f9-absm-bounded: 'Tập b ở trên cùng được nối bằng các đường với các phần tử {1} và 2 của nó. Tập {1} được nối với 1, tập 2 với 0 và 1, và 1 với 0. Một khung nét đứt quanh {1}, 2, 1 và 0 có nhãn TC(b). Ở bên phải, ngoài khung, là bốn điểm rỗng: {2}, omega, tập lũy thừa của omega, và {b}.'
