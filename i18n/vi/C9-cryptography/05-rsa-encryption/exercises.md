@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C9-cryptography/05-rsa-encryption/exercises.md
-source_hash: "83bef073"
+source_hash: "1a15d3f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,13 @@ Các bản mã là $c_1 = 221436$, $c_2 = 814763$ và $c_3 = 229854$. Tìm thôn
 
 ::: exercise exr:rsac-roots-of-one {level=1}
 Tìm bốn căn bậc hai của 1 theo môđun $N = 1032247 = 1019 \cdot 1013$ bằng định lý phần dư Trung Hoa, ở dạng $x = b + 1013 h$ của @ex:rsac-crt-form. Với mỗi căn $x$, tính $\gcd(x - 1, N)$, và so sánh với @fig:rsac-square-roots.
+:::
+
+::: exercise exr:rsac-oaep-invert {level=1}
+Cho $G : \{0,1\}^{k_0} \to \{0,1\}^{k - k_0}$ và $H : \{0,1\}^{k - k_0} \to \{0,1\}^{k_0}$ là hai hàm bất kỳ. Với $M \in \{0,1\}^{k - k_0}$ và $r \in \{0,1\}^{k_0}$, đặt $s = M \oplus G(r)$ và $t = r \oplus H(s)$, như trong @eq:rsac-oaep với $M$ thay cho $m \,\|\, 0^{k_1}$.
+
+1. Chứng minh rằng $(M, r) \mapsto (s, t)$ là một song ánh, và viết ra ánh xạ ngược của ánh xạ này.
+2. Lấy các kích thước mẫu $k = 10$, $k_0 = 4$ và $k_1 = 2$. Có bao nhiêu thông điệp? Có bao nhiêu xâu $s \,\|\, t$ gồm 10 bit qua được phép kiểm tra các số 0 khi giải mã, và số xâu này là bao nhiêu phần của tất cả các xâu?
 :::
 
 ::: exercise exr:rsac-one-message {level=2}
@@ -65,6 +72,15 @@ Chủ của khóa công khai $(N, e) = (1300547, 826163)$ đã chọn một số
 1. Tính các thương riêng $a_0, \ldots, a_5$ của $e/N$ bằng thuật toán Euclid, và các phân số hội tụ $k_i/d_i$ với $i \le 5$ bằng @thm:cfr-recurrence.
 2. Chạy @alg:rsac-wiener trên các phân số hội tụ này và tìm $d$, $p$ và $q$. Bạn có thể dùng máy tính bỏ túi cho các phép nhân và các phép lấy căn bậc hai nguyên.
 3. Kiểm tra rằng $d < N^{1/4}/3$. Tính $kN - ed$ và $|e/N - k/d|$, và so sánh số thứ hai với cận $1/(2d^2)$ của @lem:rsac-legendre-rational.
+:::
+
+::: exercise exr:rsac-kem-plain-hash {level=2}
+Trong cơ chế RSA của @sec:rsac-padding, thay tiên tri ngẫu nhiên bằng hàm cố định $H(x) = x \bmod 2^\ell$, với $2 \le \ell$ và $2^\ell < N$. Gọi $x^*$ là điểm của thách đấu.
+
+1. Chỉ ra rằng truy vấn $c' = 2^e c^* \bmod N$ được phép, và câu trả lời của truy vấn này là $k' = (2x^* \bmod N) \bmod 2^\ell$. Với khóa mẫu, $x^* = 2024$ và $\ell = 8$, tính $c'$ và $k'$.
+2. Chỉ ra cách $k'$ cho $x^* \bmod 2^{\ell - 1}$. Gợi ý: $2x^* \bmod N$ là $2x^*$ hoặc $2x^* - N$, và $N$ là số lẻ.
+3. Dựng một kẻ tấn công có một truy vấn và lợi thế $\frac12 - 2^{-\ell}$.
+4. Bước nào của chứng minh @thm:rsac-rsa-kem không đúng với hàm $H$ này, và bước đó cần sự kiện nào về máy tiên tri của @sec:hmsg-random-oracle?
 :::
 
 ::: exercise exr:rsac-rabin-redundancy {level=2}

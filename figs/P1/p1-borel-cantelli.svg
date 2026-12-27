@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.18pt" height="163.12pt" viewBox="0 0 376.18 163.12">
 <!-- figure p1-borel-cantelli from figs/P1/p1-borel-cantelli.py, function borel_cantelli; fig:cp-borel-cantelli -->
-<metadata id="m3-figure">{"name": "p1-borel-cantelli", "source": "figs/P1/p1-borel-cantelli.py", "function": "borel_cantelli", "labels": ["fig:cp-borel-cantelli"], "sha256": "f8e7022e784037f80676f858c7d4d7189f9516b3a93f3c3e479722a009db7f28", "alt": "Two panels, each with 20 rows and the tosses 1 to 200 across. In the left panel, with probability 1 over n squared, each row has a dot at toss 1 and at most a few more dots near the start. In the right panel, with probability 1 over n, the dots thin out to the right but appear in every row far out."}</metadata>
+<metadata id="m3-figure">{"name": "p1-borel-cantelli", "source": "figs/P1/p1-borel-cantelli.py", "function": "borel_cantelli", "labels": ["fig:cp-borel-cantelli"], "sha256": "b894951d05050fd1222647e9971392883b125825650919fb7f99018387005b11", "alt": "Two panels, each with 20 rows and the tosses 1 to 200 across. In the left panel, with probability 1 over n squared, each row has a dot at toss 1 and at most a few more dots near the start. In the right panel, with probability 1 over n, the dots thin out to the right, but many rows still have dots far out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -382,13 +382,13 @@ volumes:
     budget: 450
     prerequisites: [F3, F5, F7]
     msc: ["03F"]
-    status: planned
+    status: writing
   - code: F14
     title: Monoidal Categories
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 451
+    budget: 459
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing

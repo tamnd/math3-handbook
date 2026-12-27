@@ -1,6 +1,7 @@
 key: schmidt2017
 type: article
 authors: [Mark Schmidt, Nicolas Le Roux, Francis Bach]
+last_names: [Schmidt, Le Roux, Bach]
 title: Minimizing finite sums with the stochastic average gradient
 journal: Mathematical Programming
 volume: 162

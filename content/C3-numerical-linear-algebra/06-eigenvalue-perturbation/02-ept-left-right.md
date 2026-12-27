@@ -10,6 +10,9 @@ In this chapter $A$ is a complex $n \times n$ matrix, $x^{*}$ is the conjugate t
 A **left eigenvector** of $A$ for the eigenvalue $\lambda$ is a nonzero $y \in \mathbb{C}^n$ with $y^{*} A = \lambda y^{*}$. Equivalently, $A^{*} y = \bar{\lambda} y$.
 :::
 
+::: lean def:ept-left-eigenvector
+:::
+
 An ordinary eigenvector is then called a right eigenvector. Every eigenvalue has left eigenvectors, since $A^{*}$ has the conjugate eigenvalues.
 
 A left and a right eigenvector of different eigenvalues are orthogonal: if $y^{*} A = \lambda y^{*}$ and $A x = \mu x$, then $\lambda y^{*} x = y^{*} A x = \mu y^{*} x$. For $A = V \Lambda V^{-1}$ the rows of $V^{-1}$ are left eigenvectors with $y_i^{*} x_i = 1$.

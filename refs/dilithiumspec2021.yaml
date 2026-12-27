@@ -1,0 +1,11 @@
+key: dilithiumspec2021
+type: report
+authors: [Shi Bai, Léo Ducas, Eike Kiltz, Tancrède Lepoint, Vadim Lyubashevsky, Peter Schwabe, Gregor Seiler, Damien Stehlé]
+last_names: [Bai, Ducas, Kiltz, Lepoint, Lyubashevsky, Schwabe, Seiler, Stehlé]
+title: "CRYSTALS-Dilithium: Algorithm Specifications and Supporting Documentation (version 3.1)"
+series: Submission to the third round of the NIST post-quantum cryptography standardization process
+publisher: National Institute of Standards and Technology
+year: 2021
+url: https://pq-crystals.org/dilithium/data/dilithium-specification-round3-20210208.pdf
+open: true
+note: The specification of Dilithium of 8 February 2021, from which ML-DSA was made, and reference [6] of FIPS 204. Lemmas 1 and 2 give the properties of the rounding maps and the hints, Section 3.3 proves that honest signatures verify, and Section 3.4 derives the expected number of tries, eq. (5).

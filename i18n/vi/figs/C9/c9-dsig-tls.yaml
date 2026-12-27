@@ -1,0 +1,11 @@
+# The labels of figs/C9/c9-dsig-tls.py in Vietnamese.
+'client': 'máy khách'
+'server': 'máy chủ'
+'$\text{ClientHello}, \; g^a$': '$\text{ClientHello}, \; g^a$'
+'$\text{ServerHello}, \; g^b$': '$\text{ServerHello}, \; g^b$'
+'$\{\text{EncryptedExtensions}\}$': '$\{\text{EncryptedExtensions}\}$'
+'$\{\text{Certificate}\}$': '$\{\text{Certificate}\}$'
+'$\{\text{CertificateVerify: } \mathrm{Sign}(\text{hash of transcript})\}$': '$\{\text{CertificateVerify: } \mathrm{Sign}(\text{giá trị băm của bản ghi})\}$'
+'$\{\text{Finished: MAC of transcript}\}$': '$\{\text{Finished: MAC của bản ghi}\}$'
+alt:
+  c9-dsig-tls: "Hai đường thẳng đứng, máy khách ở bên trái và máy chủ ở bên phải, với bảy mũi tên giữa hai đường từ trên xuống dưới: ClientHello với g^a gửi đến máy chủ; ServerHello với g^b gửi đến máy khách; sau đó, trong dấu ngoặc nhọn và được mã hóa, EncryptedExtensions, Certificate, CertificateVerify với một chữ ký trên giá trị băm của bản ghi, và Finished với một MAC của bản ghi, tất cả gửi đến máy khách; và cuối cùng là Finished từ máy khách gửi đến máy chủ. Một dải tô đậm đánh dấu các thông điệp được mã hóa."

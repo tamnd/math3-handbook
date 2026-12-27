@@ -1,6 +1,7 @@
 key: knuthmorrispratt1977
 type: article
 authors: [Donald E. Knuth, James H. Morris Jr., Vaughan R. Pratt]
+last_names: [Knuth, Morris, Pratt]
 title: Fast Pattern Matching in Strings
 journal: SIAM Journal on Computing
 volume: 6

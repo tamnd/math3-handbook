@@ -73,7 +73,7 @@ is smooth on $\mathbb{R}^n$, equal to $1$ for $\lVert \mathbf{x} \rVert \le r$ a
 
 This is where the Hausdorff condition of a manifold matters for calculus. On the line with two origins, a bump at one origin cannot vanish near the other origin, and the proof fails.
 
-::: proposition prop:tgt-local (Derivations are local) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-local (Derivations are local)
 Let $v \in T_pM$, and let $f, g \in C^\infty(M)$ agree on a neighbourhood of $p$. Then $v(f) = v(g)$.
 :::
 
@@ -81,9 +81,12 @@ Let $v \in T_pM$, and let $f, g \in C^\infty(M)$ agree on a neighbourhood of $p$
 Let $h = f - g$. It vanishes on an open neighbourhood $W$ of $p$. Take $\beta$ as in @lem:tgt-bump. Then $\beta h = 0$ on all of $M$: on $W$ since $h = 0$, and outside $K \subseteq W$ since $\beta = 0$. So $0 = v(\beta h) = \beta(p) \, v(h) + h(p) \, v(\beta) = v(h)$, since $\beta(p) = 1$ and $h(p) = 0$.
 :::
 
+::: lean prop:tgt-local
+:::
+
 Locality lets us compare the tangent spaces of $M$ and of an open set $U \ni p$. The open set $U$ is a manifold with the charts of $M$ inside $U$ (@prop:smf-open-subset).
 
-::: proposition prop:tgt-open-subset (The tangent space of an open subset) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
+::: proposition prop:tgt-open-subset (The tangent space of an open subset)
 Let $U$ be an open subset of $M$ and $p \in U$. The map $T_pU \to T_pM$ that sends $v$ to the derivation $f \mapsto v(f|_U)$ is an isomorphism of vector spaces.
 :::
 
@@ -95,13 +98,16 @@ This is a derivation. The functions $\widetilde{fg}$ and $\tilde{f}\tilde{g}$ ag
 The two maps are inverse to each other. For $f \in C^\infty(M)$, $\iota(\kappa(w))(f) = w\big( (f|_U)^\sim \big) = w(f)$, since $(f|_U)^\sim$ agrees with $f$ near $p$. For $f \in C^\infty(U)$, $\kappa(\iota(v))(f) = v(\tilde{f}|_U) = v(f)$, by @prop:tgt-local on the manifold $U$.
 :::
 
+::: lean prop:tgt-open-subset
+:::
+
 From now on we identify $T_pU$ with $T_pM$ by this map. A tangent vector at $p$ acts on the functions defined near $p$.
 
 ## The tangent space of Euclidean space
 
 For $\mathbb{R}^n$ we can find all derivations. The tool is a formula of Hadamard that writes a function as its value at $\mathbf{a}$ plus a sum of the coordinates $x^i - a^i$ times smooth functions.
 
-::: proposition prop:tgt-hadamard (Hadamard's lemma) {lean="none: this library has not stated it yet"}
+::: proposition prop:tgt-hadamard (Hadamard's lemma)
 Let $U \subseteq \mathbb{R}^n$ be an open ball about $\mathbf{a}$, or $\mathbb{R}^n$, and let $f \in C^\infty(U)$. There are $g_1, \dots, g_n \in C^\infty(U)$ such that
 $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \quad \text{for } \mathbf{x} \in U , \qquad g_i(\mathbf{a}) = \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$ {#eq:tgt-hadamard}
 :::
@@ -112,9 +118,12 @@ $$ f(\mathbf{x}) - f(\mathbf{a}) = \int_0^1 \frac{d}{dt} f\big( \mathbf{a} + t(\
 Let $g_i(\mathbf{x})$ be the last integral. At $\mathbf{x} = \mathbf{a}$ the integrand is the constant $\partial_i f(\mathbf{a})$, so $g_i(\mathbf{a}) = \partial_i f(\mathbf{a})$. The integrand is smooth in $(t, \mathbf{x})$, and its derivatives in $\mathbf{x}$ of each order are bounded on $[0, 1] \times \bar{B}$ for each closed ball $\bar{B} \subseteq U$. So we may differentiate under the integral sign, as many times as we like, by @lem:tech-differentiate-under of N1 applied to one variable at a time. Thus $g_i$ is smooth.
 :::
 
+::: lean prop:tgt-hadamard
+:::
+
 For $n = 1$ and $a = 0$, the lemma says $f(x) = f(0) + x \, g(x)$ with $g(x) = \int_0^1 f'(tx) \, dt$, which is $(f(x) - f(0))/x$ for $x \ne 0$ and $f'(0)$ for $x = 0$. For $f = \cos$ we get $g(x) = (\cos x - 1)/x$. Hadamard's lemma says that this quotient, filled in at $0$, is smooth.
 
-::: theorem thm:tgt-basis (The tangent space of Euclidean space) {lean="none: the proof needs Hadamard's lemma, which this library has not stated yet"}
+::: theorem thm:tgt-basis (The tangent space of Euclidean space)
 Let $\mathbf{a} \in \mathbb{R}^n$. The derivations $\partial/\partial x^1|_{\mathbf{a}}, \dots, \partial/\partial x^n|_{\mathbf{a}}$ form a basis of $T_{\mathbf{a}}\mathbb{R}^n$. Each $v \in T_{\mathbf{a}}\mathbb{R}^n$ is the directional derivative $D_{\mathbf{v}}|_{\mathbf{a}}$ along the vector $\mathbf{v} = \big( v(x^1), \dots, v(x^n) \big)$:
 $$ v = \sum_{i=1}^n v(x^i) \, \frac{\partial}{\partial x^i}\Big|_{\mathbf{a}} . $$ {#eq:tgt-basis}
 So $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ is an isomorphism $\mathbb{R}^n \to T_{\mathbf{a}}\mathbb{R}^n$, and $\dim T_{\mathbf{a}}\mathbb{R}^n = n$. The same holds for $T_{\mathbf{a}}U$, for each open set $U \ni \mathbf{a}$.
@@ -126,6 +135,9 @@ So $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ is an isomorphism $\mathbb{
 *Spanning.* Let $v \in T_{\mathbf{a}}\mathbb{R}^n$ and $f \in C^\infty(\mathbb{R}^n)$. Write $f$ as in @eq:tgt-hadamard, with $U = \mathbb{R}^n$. By linearity, @prop:tgt-constants and @eq:tgt-leibniz,
 $$ v(f) = v\big( f(\mathbf{a}) \big) + \sum_{i=1}^n \Big( (a^i - a^i) \, v(g_i) + g_i(\mathbf{a}) \, v(x^i - a^i) \Big) = \sum_{i=1}^n v(x^i) \, \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$
 This is @eq:tgt-basis applied to $f$. For an open set $U \ni \mathbf{a}$, use @prop:tgt-open-subset.
+:::
+
+::: lean thm:tgt-basis
 :::
 
 The proof shows where the product rule does its work. A derivation kills the constant $f(\mathbf{a})$, and it kills the products $(x^i - a^i)(g_i - g_i(\mathbf{a}))$ of two functions that vanish at $\mathbf{a}$. What is left is the first order part of $f$, and a derivation must act on it as a directional derivative. Hadamard's lemma needs $f$ to be smooth. For the functions of class $C^k$ with $k$ finite, the space of derivations at a point has infinite dimension, and the definition would fail.

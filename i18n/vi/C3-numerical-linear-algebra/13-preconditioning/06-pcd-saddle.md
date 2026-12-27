@@ -1,7 +1,7 @@
 ---
 title: Các hệ điểm yên ngựa
 source: content/C3-numerical-linear-algebra/13-preconditioning/06-pcd-saddle.md
-source_hash: "e03a1250"
+source_hash: "2b1f4393"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Trường hợp $\lambda = 1$. Khi đó $B^{\mathsf T} v = 0$, nên $v = 0$, vì
 Trường hợp $\lambda \ne 1$. Khi đó $u = A^{-1} B^{\mathsf T} v / (\lambda - 1)$, nên $v \ne 0$, và phương trình thứ hai trở thành $S v / (\lambda - 1) = \lambda S v$. Vì $S$ khả nghịch, $\lambda (\lambda - 1) = 1$, nên $\lambda = (1 \pm \sqrt{5})/2$. Ngược lại, với mỗi nghiệm $\lambda$ và mỗi $v \ne 0$, cặp $(A^{-1} B^{\mathsf T} v / (\lambda - 1), v)$ là nghiệm của @eq:pcd-saddle-eig. Một cơ sở của $\mathbb{R}^{m}$ cho $v$ cho $m$ vectơ riêng độc lập với mỗi nghiệm.
 
 Các vectơ riêng ứng với các trị riêng phân biệt thì độc lập, nên ta có $(n - m) + 2m = n + m$ vectơ riêng độc lập, và $P^{-1} K$ chéo hóa được. Khi đó $q(P^{-1} K) = 0$, vì $q$ triệt tiêu tại mọi trị riêng.
+:::
+
+::: lean thm:pcd-saddle-three
 :::
 
 MINRES cần một ma trận đối xứng. Phân tích $P = C C^{\mathsf T}$ với $C = \operatorname{diag}(L_A, L_S)$ từ các nhân tử Cholesky của $A$ và $S$, và đặt $H = C^{-1} K C^{-\mathsf T}$. Nó đối xứng và đồng dạng với $P^{-1} K$, nên $q(H) = 0$. Vì $q(0) = 1$, đa thức $q$ được phép dùng trong cận phần dư của MINRES. Vậy phần dư bằng không sau 3 bước, theo @prop:gmr-finite. @fig:pcd-saddle cho thấy ba trị riêng. Trong @fig:pcd-saddle-minres, các phần dư của MINRES trên $H$ là 1, 0.6039, 0.4611 và sau đó dưới $10^{-14}$.

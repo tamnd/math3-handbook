@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-zkpf-schwartz-zippel.py in Vietnamese.
+'$(X - Y)(X + Y - 1)\text{: 25 zeros}$': '$(X - Y)(X + Y - 1)\text{: 25 không điểm}$'
+'$X^2 + Y^2 - 1\text{: 12 zeros}$': '$X^2 + Y^2 - 1\text{: 12 không điểm}$'
+alt:
+  c9-zkpf-schwartz-zippel: "Hai lưới gồm 13 nhân 13 điểm. Hình bên trái: 25 điểm được đánh dấu, là các không điểm của (X - Y)(X + Y - 1), nằm trên hai đường thẳng, đường chéo và một đường quấn vòng qua mép lưới. Hình bên phải: 12 điểm được đánh dấu, là các không điểm của X bình phương cộng Y bình phương trừ 1."

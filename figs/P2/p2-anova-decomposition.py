@@ -17,9 +17,9 @@ B = np.array([m - GM for _, _, m in ROWS])
 W = np.array([y - m for _, y, m in ROWS])
 assert (B @ B, W @ W, (B + W) @ (B + W)) == (85, 48, 133)
 ALT = ("Twenty vertical bars in four groups of five, A to D, starting from a horizontal line at the grand mean. Each "
-       "bar ends at a plot's harvest. A dot on each bar marks the group mean: at -2.5 for A, 1.5 for B, -1.5 for C and "
-       "2.5 for D. The part from the line to the dot is the same within a group; the part from the dot to the end "
-       "varies from -3 to 3.")
+       "bar ends at a plot's harvest. A dot on each bar marks the group mean: at -2.5 for A, 1.5 for B, -1.5 for C "
+       "and 2.5 for D. The part from the line to the dot is the same within a group; the part from the dot to the "
+       "end varies from -2 to 3.")
 
 
 @figure("p2-anova-decomposition", size=(FULL, 1.9), aspect="auto", alt=ALT)

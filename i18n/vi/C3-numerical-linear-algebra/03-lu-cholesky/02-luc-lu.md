@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp LU
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/02-luc-lu.md
-source_hash: "067e9324"
+source_hash: "b88604a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Với các vectơ độ dài $n$ và các ma trận cấp $n$, đếm các số 
 
 ::: proof
 Phép cập nhật $\alpha x + y$ làm một phép nhân và một phép cộng cho mỗi phần tử, đọc $x$ và $y$ và ghi $y$. Tích $A x + y$ làm một phép nhân và một phép cộng cho mỗi phần tử của $A$; nó đọc $A$, $x$ và $y$ và ghi $y$, tức là $n^{2} + 3n$ số, và $2n^{2}/(n^{2} + 3n) < 2$. Tích $A B + C$ làm $n$ phép nhân và $n$ phép cộng cho mỗi phần tử trong $n^{2}$ phần tử của $C$; nó đọc $A$, $B$ và $C$ và ghi $C$.
+:::
+
+::: lean prop:luc-blas-ratio
 :::
 
 Chỉ cấp 3 có một tỉ số tăng theo $n$. Nếu $A$, $B$ và $C$ là các khối cấp $b$ cùng vừa trong một bộ nhớ đệm, tích này làm $b/2$ flop cho mỗi số được đưa từ bộ nhớ vào. Với $b$ cỡ hàng chục hay hàng trăm, bộ xử lý chạy gần tốc độ tối đa của nó.

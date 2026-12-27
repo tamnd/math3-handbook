@@ -1,6 +1,7 @@
 key: molervanloan2003
 type: article
 authors: [Cleve Moler, Charles Van Loan]
+last_names: [Moler, Van Loan]
 title: Nineteen dubious ways to compute the exponential of a matrix, twenty-five years later
 journal: SIAM Review
 volume: 45

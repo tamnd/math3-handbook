@@ -1,7 +1,7 @@
 ---
 title: SVD dưới nhiễu
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "fd2a63d7"
+source_hash: "cd4a3c84"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $A$ là một ma trận thực cỡ $m \times n$ với $m \ge n$ và các gi
 Ma trận đối xứng cấp $m + n$
 $$ J(A) = \begin{pmatrix} 0 & A \\ A^{\mathsf T} & 0 \end{pmatrix} $$ {#eq:svdc-jw}
 có các trị riêng $\pm \sigma_1, \dots, \pm \sigma_n$ và $m - n$ số không. Các vectơ riêng ứng với $\pm \sigma_i$ là $(u_i, \pm v_i)/\sqrt{2}$, và các vectơ riêng ứng với các số không là $(u_j, 0)$ với $j > n$, trong đó $u_j$ lấy từ SVD đầy đủ.
+:::
+
+::: lean prop:svdc-jordan-wielandt
 :::
 
 Chứng minh chỉ cần nhân ra (@exr:svdc-jordan-wielandt). Mệnh đề này biến các câu hỏi về giá trị kỳ dị thành các câu hỏi về trị riêng của ma trận đối xứng, nơi A2 và C1 đã có câu trả lời.

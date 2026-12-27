@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.9pt" height="157.97pt" viewBox="0 0 296.9 157.97">
 <!-- figure p3-pexp-ui from figs/P3/p3-pexp-ui.py, function ui; fig:pexp-ui -->
-<metadata id="m3-figure">{"name": "p3-pexp-ui", "source": "figs/P3/p3-pexp-ui.py", "function": "ui", "labels": ["fig:pexp-ui"], "sha256": "a7b8acbc364b0dadc831960df5e679f4a984cf61a1c860e069bfccb11f74e9ba", "alt": "Three curves against K from 0 to 16. A flat line at height 1 for the spikes n 1{U &lt; 1/n}. A curve that falls like 1/K for the spikes sqrt(n) 1{U &lt; 1/n}. A curve that falls fast to 0 for one exponential variable. Dots from a simulation sit on the first two curves at K = 1, 4 and 16."}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-ui", "source": "figs/P3/p3-pexp-ui.py", "function": "ui", "labels": ["fig:pexp-ui"], "sha256": "a99d087b161c8ab5bc9e03d52196dc25936bef9fed2d9f4695fb5e356fb0ebcd", "alt": "Three curves against K from 0 to 16. A flat line at height 1 for the spikes n 1{U &lt; 1/n}. A staircase that falls like 1/K for the spikes sqrt(n) 1{U &lt; 1/n}. A curve that falls fast to 0 for one exponential variable. Dots from a simulation sit on the first two curves at K = 1, 4 and 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,8 +27,8 @@ assert AVG[4][999] > 3 and AVG[4][99] > 20
 if __name__ == "__main__":
     print("averages at 10^5:", ", ".join(f"{a[-1]:.3f}" for a in AVG), f"; from 40 at 1000: {AVG[4][999]:.2f}")
 
-ALT = ("Five wiggly curves against n from 10 to 100000 on a log scale. Two start near 0, the others near 10, 20 "
-       "and 40. All five come together and settle at the dashed level 2 by the right end.")
+ALT = ("Five wiggly curves against n from 10 to 100000 on a log scale. Two start near 1 and 2, the others near 7, 20 "
+       "and 37. All five come together and settle at the dashed level 2 by the right end.")
 NS = np.unique(np.round(np.logspace(1, 5, 400)).astype(int))
 
 

@@ -16,7 +16,7 @@ $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
 
 The operator $[X, Y]$ is linear, and it obeys the product rule: when we expand $X(Y(fg)) - Y(X(fg))$, the terms with one derivative on each factor cancel in pairs, as @exr:vff-bracket-derivation asks you to check. So by @prop:vff-derivation, $[X, Y]$ is a smooth vector field, the **Lie bracket of vector fields** $X$ and $Y$. At a point, $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$.
 
-::: proposition prop:vff-bracket-coordinates (The bracket in coordinates) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-bracket-coordinates (The bracket in coordinates)
 In a chart $(x^i)$ with $X = \sum_j X^j \, \partial/\partial x^j$ and $Y = \sum_j Y^j \, \partial/\partial x^j$,
 $$ [X, Y] = \sum_{i=1}^n \sum_{j=1}^n \Big( X^j \frac{\partial Y^i}{\partial x^j} - Y^j \frac{\partial X^i}{\partial x^j} \Big) \frac{\partial}{\partial x^i} . $$ {#eq:vff-bracket-coordinates}
 For fields on an open set of $\mathbb{R}^n$, written as maps into $\mathbb{R}^n$, this is $[X, Y] = DY \, X - DX \, Y$.
@@ -24,6 +24,9 @@ For fields on an open set of $\mathbb{R}^n$, written as maps into $\mathbb{R}^n$
 
 ::: proof
 By @eq:tgt-components, the component $i$ of $[X, Y]$ is $[X, Y] x^i = X(Y^i) - Y(X^i)$, and $X(Y^i) = \sum_j X^j \, \partial Y^i/\partial x^j$.
+:::
+
+::: lean prop:vff-bracket-coordinates
 :::
 
 For $X = \partial/\partial x$ and $Y = x \, \partial/\partial y$, only the term $X^1 \, \partial Y^2/\partial x = 1$ survives, so $[X, Y] = \partial/\partial y$, as we found above. Coordinate fields have bracket $0$: $[\partial/\partial x^i, \partial/\partial x^j] f = \partial_i \partial_j \hat{f} - \partial_j \partial_i \hat{f} = 0$.
@@ -58,7 +61,7 @@ Item 4 says, for a diffeomorphism, $F_*[X, Y] = [F_*X, F_*Y]$. So the bracket do
 
 For $\mathbf{a} \in \mathbb{R}^3$, let $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$, the [[cross-product|cross product]] of A1. It is the velocity field of the rotation about the axis $\mathbf{a}$, and it is tangent to $S^2$, since $\mathbf{x} \cdot (\mathbf{a} \times \mathbf{x}) = 0$. The fields of @ex:vff-sphere-rotation are $L_x = V_{\mathbf{e}_1} = (0, -z, y)$, $L_y = V_{\mathbf{e}_2} = (z, 0, -x)$ and $L_z = V_{\mathbf{e}_3} = (-y, x, 0)$.
 
-::: proposition prop:vff-rotation-brackets (Brackets of rotation fields) {lean="none: this library has not stated it yet"}
+::: proposition prop:vff-rotation-brackets (Brackets of rotation fields)
 For $\mathbf{a}, \mathbf{b} \in \mathbb{R}^3$, $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ on $\mathbb{R}^3$ and on $S^2$. In particular
 $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ {#eq:vff-rotation-brackets}
 :::
@@ -67,6 +70,9 @@ $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ 
 $V_{\mathbf{b}}$ is linear, so $DV_{\mathbf{b}} \, \mathbf{v} = \mathbf{b} \times \mathbf{v}$. By @prop:vff-bracket-coordinates,
 $$ [V_{\mathbf{a}}, V_{\mathbf{b}}](\mathbf{x}) = \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) . $$
 The cross product obeys its own Jacobi identity, $\mathbf{a} \times (\mathbf{b} \times \mathbf{x}) + \mathbf{b} \times (\mathbf{x} \times \mathbf{a}) + \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = \mathbf{0}$, which follows from $\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}$. With $\mathbf{x} \times \mathbf{a} = -\mathbf{a} \times \mathbf{x}$ it gives $\mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) = \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = -V_{\mathbf{a} \times \mathbf{b}}(\mathbf{x})$. On $S^2$ the fields are $\iota$-related to the fields of $\mathbb{R}^3$, so item 4 of @thm:vff-bracket-jacobi carries the result over.
+:::
+
+::: lean prop:vff-rotation-brackets
 :::
 
 So the bracket of rotation fields is the cross product of their axes, up to the sign. The fields $L_x$, $L_y$, $L_z$ span a Lie algebra of dimension $3$ inside $\mathfrak{X}(S^2)$, the Lie algebra of the rotation group $SO(3)$. Chapter 12 meets it again, and explains the sign.

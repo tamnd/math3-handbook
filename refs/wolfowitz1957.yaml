@@ -1,0 +1,12 @@
+key: wolfowitz1957
+type: article
+authors: [Jacob Wolfowitz]
+title: The coding of messages subject to chance errors
+journal: Illinois Journal of Mathematics
+volume: 1
+number: 4
+year: 1957
+pages: 591-606
+doi: 10.1215/ijm/1255380682
+open: true
+note: Proves the strong converse of the channel coding theorem, by which the error of long codes above capacity tends to 1.

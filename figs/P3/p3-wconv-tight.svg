@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="140.73pt" viewBox="0 0 374.29 140.73">
 <!-- figure p3-wconv-tight from figs/P3/p3-wconv-tight.py, function tight; fig:wconv-tight -->
-<metadata id="m3-figure">{"name": "p3-wconv-tight", "source": "figs/P3/p3-wconv-tight.py", "function": "tight", "labels": ["fig:wconv-tight"], "sha256": "73b1e3aa59698d4ef4ced4c6ea98c077c31c911d147f2d262980cd7b73f38643", "alt": "Two panels of bell curves. (a) Nine bell curves of different centres and widths, all inside a shaded interval from about -3.9 to 3.9. (b) Five bell curves of equal width with centres 0, 1, 2, 3 and 4 that move to the right."}</metadata>
+<metadata id="m3-figure">{"name": "p3-wconv-tight", "source": "figs/P3/p3-wconv-tight.py", "function": "tight", "labels": ["fig:wconv-tight"], "sha256": "e0c4ea91d2274295db0a265733dc496d8b1e5a05ce06b804fe5f1a221b3fab9b", "alt": "Two panels of bell curves. (a) Nine bell curves of different centres and widths, with almost all of their mass inside a shaded interval from about -3.9 to 3.9. (b) Five bell curves of equal width with centres 0, 1, 2, 3 and 4 that move to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

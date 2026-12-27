@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.9pt" height="169.18pt" viewBox="0 0 353.9 169.18">
 <!-- figure p3-indep-generators from figs/P3/p3-indep-generators.py, function generators; fig:indep-generators -->
-<metadata id="m3-figure">{"name": "p3-indep-generators", "source": "figs/P3/p3-indep-generators.py", "function": "generators", "labels": ["fig:indep-generators"], "sha256": "6e60a49e255faa2dbac6b2255fc03b9a82b51c6fb560b8327b9a2bb0c901b870", "alt": "Two panels, each a six by six grid of cells for the two dice. (a) Columns 2 and 5 and rows 1, 3 and 4 are lightly tinted, and the six cells where they cross are in the accent. (b) Three nested rectangles from the corner (1, 1): up to (2, 2), up to (4, 3) and up to (6, 5), drawn with thick outlines."}</metadata>
+<metadata id="m3-figure">{"name": "p3-indep-generators", "source": "figs/P3/p3-indep-generators.py", "function": "generators", "labels": ["fig:indep-generators"], "sha256": "32ecc665d5d266c6227f4f1c76eaa945b67766adad1c77271a4ee79950f69075", "alt": "Two panels, each a six by six grid of cells for the two dice. (a) Columns 2 and 5 and rows 1, 3 and 4 are lightly tinted, and the six cells where they cross are in the accent. (b) Three nested rectangles from the corner (1, 1): up to (2, 2), up to (4, 3) and up to (6, 5), drawn with thick outlines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,36 +96,36 @@
 </g>
 </g>
 </defs>
-<path fill="#5252a9" d="M 45.99 123.51 L 66.21 123.51 L 66.21 103.29 L 45.99 103.29 Z M 45.99 123.51 "/>
-<path fill="#5252a9" d="M 45.99 103.29 L 66.21 103.29 L 66.21 83.06 L 45.99 83.06 Z M 45.99 103.29 "/>
-<path fill="#5252a9" d="M 45.99 83.06 L 66.21 83.06 L 66.21 62.86 L 45.99 62.86 Z M 45.99 83.06 "/>
-<path fill="#5252a9" d="M 45.99 62.86 L 66.21 62.86 L 66.21 42.64 L 45.99 42.64 Z M 45.99 62.86 "/>
-<path fill="#5252a9" d="M 45.99 42.64 L 66.21 42.64 L 66.21 22.41 L 45.99 22.41 Z M 45.99 42.64 "/>
-<path fill="#5252a9" d="M 45.99 22.41 L 66.21 22.41 L 66.21 2.18 L 45.99 2.18 Z M 45.99 22.41 "/>
-<path fill="#5252a9" d="M 106.67 123.51 L 126.87 123.51 L 126.87 103.29 L 106.67 103.29 Z M 106.67 123.51 "/>
-<path fill="#5252a9" d="M 106.67 103.29 L 126.87 103.29 L 126.87 83.06 L 106.67 83.06 Z M 106.67 103.29 "/>
-<path fill="#5252a9" d="M 106.67 83.06 L 126.87 83.06 L 126.87 62.86 L 106.67 62.86 Z M 106.67 83.06 "/>
-<path fill="#5252a9" d="M 106.67 62.86 L 126.87 62.86 L 126.87 42.64 L 106.67 42.64 Z M 106.67 62.86 "/>
-<path fill="#5252a9" d="M 106.67 42.64 L 126.87 42.64 L 126.87 22.41 L 106.67 22.41 Z M 106.67 42.64 "/>
-<path fill="#5252a9" d="M 106.67 22.41 L 126.87 22.41 L 126.87 2.18 L 106.67 2.18 Z M 106.67 22.41 "/>
-<path fill="#5252a9" d="M 25.79 123.51 L 45.99 123.51 L 45.99 103.29 L 25.79 103.29 Z M 25.79 123.51 "/>
-<path fill="#5252a9" d="M 66.21 123.51 L 86.44 123.51 L 86.44 103.29 L 66.21 103.29 Z M 66.21 123.51 "/>
-<path fill="#5252a9" d="M 86.44 123.51 L 106.67 123.51 L 106.67 103.29 L 86.44 103.29 Z M 86.44 123.51 "/>
-<path fill="#5252a9" d="M 126.87 123.51 L 147.09 123.51 L 147.09 103.29 L 126.87 103.29 Z M 126.87 123.51 "/>
-<path fill="#5252a9" d="M 25.79 83.06 L 45.99 83.06 L 45.99 62.86 L 25.79 62.86 Z M 25.79 83.06 "/>
-<path fill="#5252a9" d="M 66.21 83.06 L 86.44 83.06 L 86.44 62.86 L 66.21 62.86 Z M 66.21 83.06 "/>
-<path fill="#5252a9" d="M 86.44 83.06 L 106.67 83.06 L 106.67 62.86 L 86.44 62.86 Z M 86.44 83.06 "/>
-<path fill="#5252a9" d="M 126.87 83.06 L 147.09 83.06 L 147.09 62.86 L 126.87 62.86 Z M 126.87 83.06 "/>
-<path fill="#5252a9" d="M 25.79 62.86 L 45.99 62.86 L 45.99 42.64 L 25.79 42.64 Z M 25.79 62.86 "/>
-<path fill="#5252a9" d="M 66.21 62.86 L 86.44 62.86 L 86.44 42.64 L 66.21 42.64 Z M 66.21 62.86 "/>
-<path fill="#5252a9" d="M 86.44 62.86 L 106.67 62.86 L 106.67 42.64 L 86.44 42.64 Z M 86.44 62.86 "/>
-<path fill="#5252a9" d="M 126.87 62.86 L 147.09 62.86 L 147.09 42.64 L 126.87 42.64 Z M 126.87 62.86 "/>
-<path fill="#cacae5" d="M 45.99 123.51 L 66.21 123.51 L 66.21 103.29 L 45.99 103.29 Z M 45.99 123.51 "/>
-<path fill="#cacae5" d="M 45.99 83.06 L 66.21 83.06 L 66.21 62.86 L 45.99 62.86 Z M 45.99 83.06 "/>
-<path fill="#cacae5" d="M 45.99 62.86 L 66.21 62.86 L 66.21 42.64 L 45.99 42.64 Z M 45.99 62.86 "/>
-<path fill="#cacae5" d="M 106.67 123.51 L 126.87 123.51 L 126.87 103.29 L 106.67 103.29 Z M 106.67 123.51 "/>
-<path fill="#cacae5" d="M 106.67 83.06 L 126.87 83.06 L 126.87 62.86 L 106.67 62.86 Z M 106.67 83.06 "/>
-<path fill="#cacae5" d="M 106.67 62.86 L 126.87 62.86 L 126.87 42.64 L 106.67 42.64 Z M 106.67 62.86 "/>
+<path fill="#d9d9ec" d="M 45.99 123.51 L 66.21 123.51 L 66.21 103.29 L 45.99 103.29 Z M 45.99 123.51 "/>
+<path fill="#d9d9ec" d="M 45.99 103.29 L 66.21 103.29 L 66.21 83.06 L 45.99 83.06 Z M 45.99 103.29 "/>
+<path fill="#d9d9ec" d="M 45.99 83.06 L 66.21 83.06 L 66.21 62.86 L 45.99 62.86 Z M 45.99 83.06 "/>
+<path fill="#d9d9ec" d="M 45.99 62.86 L 66.21 62.86 L 66.21 42.64 L 45.99 42.64 Z M 45.99 62.86 "/>
+<path fill="#d9d9ec" d="M 45.99 42.64 L 66.21 42.64 L 66.21 22.41 L 45.99 22.41 Z M 45.99 42.64 "/>
+<path fill="#d9d9ec" d="M 45.99 22.41 L 66.21 22.41 L 66.21 2.18 L 45.99 2.18 Z M 45.99 22.41 "/>
+<path fill="#d9d9ec" d="M 106.67 123.51 L 126.87 123.51 L 126.87 103.29 L 106.67 103.29 Z M 106.67 123.51 "/>
+<path fill="#d9d9ec" d="M 106.67 103.29 L 126.87 103.29 L 126.87 83.06 L 106.67 83.06 Z M 106.67 103.29 "/>
+<path fill="#d9d9ec" d="M 106.67 83.06 L 126.87 83.06 L 126.87 62.86 L 106.67 62.86 Z M 106.67 83.06 "/>
+<path fill="#d9d9ec" d="M 106.67 62.86 L 126.87 62.86 L 126.87 42.64 L 106.67 42.64 Z M 106.67 62.86 "/>
+<path fill="#d9d9ec" d="M 106.67 42.64 L 126.87 42.64 L 126.87 22.41 L 106.67 22.41 Z M 106.67 42.64 "/>
+<path fill="#d9d9ec" d="M 106.67 22.41 L 126.87 22.41 L 126.87 2.18 L 106.67 2.18 Z M 106.67 22.41 "/>
+<path fill="#d9d9ec" d="M 25.79 123.51 L 45.99 123.51 L 45.99 103.29 L 25.79 103.29 Z M 25.79 123.51 "/>
+<path fill="#d9d9ec" d="M 66.21 123.51 L 86.44 123.51 L 86.44 103.29 L 66.21 103.29 Z M 66.21 123.51 "/>
+<path fill="#d9d9ec" d="M 86.44 123.51 L 106.67 123.51 L 106.67 103.29 L 86.44 103.29 Z M 86.44 123.51 "/>
+<path fill="#d9d9ec" d="M 126.87 123.51 L 147.09 123.51 L 147.09 103.29 L 126.87 103.29 Z M 126.87 123.51 "/>
+<path fill="#d9d9ec" d="M 25.79 83.06 L 45.99 83.06 L 45.99 62.86 L 25.79 62.86 Z M 25.79 83.06 "/>
+<path fill="#d9d9ec" d="M 66.21 83.06 L 86.44 83.06 L 86.44 62.86 L 66.21 62.86 Z M 66.21 83.06 "/>
+<path fill="#d9d9ec" d="M 86.44 83.06 L 106.67 83.06 L 106.67 62.86 L 86.44 62.86 Z M 86.44 83.06 "/>
+<path fill="#d9d9ec" d="M 126.87 83.06 L 147.09 83.06 L 147.09 62.86 L 126.87 62.86 Z M 126.87 83.06 "/>
+<path fill="#d9d9ec" d="M 25.79 62.86 L 45.99 62.86 L 45.99 42.64 L 25.79 42.64 Z M 25.79 62.86 "/>
+<path fill="#d9d9ec" d="M 66.21 62.86 L 86.44 62.86 L 86.44 42.64 L 66.21 42.64 Z M 66.21 62.86 "/>
+<path fill="#d9d9ec" d="M 86.44 62.86 L 106.67 62.86 L 106.67 42.64 L 86.44 42.64 Z M 86.44 62.86 "/>
+<path fill="#d9d9ec" d="M 126.87 62.86 L 147.09 62.86 L 147.09 42.64 L 126.87 42.64 Z M 126.87 62.86 "/>
+<path fill="#7676bb" d="M 45.99 123.51 L 66.21 123.51 L 66.21 103.29 L 45.99 103.29 Z M 45.99 123.51 "/>
+<path fill="#7676bb" d="M 45.99 83.06 L 66.21 83.06 L 66.21 62.86 L 45.99 62.86 Z M 45.99 83.06 "/>
+<path fill="#7676bb" d="M 45.99 62.86 L 66.21 62.86 L 66.21 42.64 L 45.99 42.64 Z M 45.99 62.86 "/>
+<path fill="#7676bb" d="M 106.67 123.51 L 126.87 123.51 L 126.87 103.29 L 106.67 103.29 Z M 106.67 123.51 "/>
+<path fill="#7676bb" d="M 106.67 83.06 L 126.87 83.06 L 126.87 62.86 L 106.67 62.86 Z M 106.67 83.06 "/>
+<path fill="#7676bb" d="M 106.67 62.86 L 126.87 62.86 L 126.87 42.64 L 106.67 42.64 Z M 106.67 62.86 "/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 42.29 -121.92 L 42.29 0 " transform="matrix(0.995, 0, 0, -0.995, -16.3, 2.181)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 42.29 -121.92 L 164.19 -121.92 " transform="matrix(0.995, 0, 0, -0.995, -16.3, 2.181)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 62.59 -121.92 L 62.59 0 " transform="matrix(0.995, 0, 0, -0.995, -16.3, 2.181)"/>
@@ -230,9 +230,9 @@
 <use xlink:href="#glyph-2-6" x="121.753" y="161.258"/>
 <use xlink:href="#glyph-2-6" x="124.653" y="161.258"/>
 </g>
-<path fill="#4c4ca6" d="M 209.75 123.51 L 331.05 123.51 L 331.05 22.41 L 209.75 22.41 Z M 209.75 123.51 "/>
-<path fill="#7676bb" d="M 209.75 123.51 L 290.62 123.51 L 290.62 62.86 L 209.75 62.86 Z M 209.75 123.51 "/>
-<path fill="#ababd5" d="M 209.75 123.51 L 250.2 123.51 L 250.2 83.06 L 209.75 83.06 Z M 209.75 123.51 "/>
+<path fill="#dfdfef" d="M 209.75 123.51 L 331.05 123.51 L 331.05 22.41 L 209.75 22.41 Z M 209.75 123.51 "/>
+<path fill="#b5b5da" d="M 209.75 123.51 L 290.62 123.51 L 290.62 62.86 L 209.75 62.86 Z M 209.75 123.51 "/>
+<path fill="#8080c0" d="M 209.75 123.51 L 250.2 123.51 L 250.2 83.06 L 209.75 83.06 Z M 209.75 123.51 "/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 227.14 -121.92 L 227.14 0 " transform="matrix(0.995, 0, 0, -0.995, -16.3, 2.181)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 227.14 -121.92 L 349.03 -121.92 " transform="matrix(0.995, 0, 0, -0.995, -16.3, 2.181)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 247.47 -121.92 L 247.47 0 " transform="matrix(0.995, 0, 0, -0.995, -16.3, 2.181)"/>

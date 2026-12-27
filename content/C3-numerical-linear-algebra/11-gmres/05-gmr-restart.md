@@ -8,6 +8,9 @@ Step $k$ of GMRES needs all $k$ basis vectors, and $k$ steps cost about $2 n k^2
 **Restarted GMRES**, or GMRES($m$), runs $m$ steps of GMRES from $x_0$, replaces $x_0$ by $x_m$, and repeats. Each $m$ steps form a cycle.
 :::
 
+::: lean def:gmr-restarted
+:::
+
 The storage is $m + 1$ vectors, and a cycle costs about $2 n m^2$ operations besides the $m$ products. The residual still does not increase, since each cycle starts from the last iterate. But each cycle forgets the Krylov space of the one before, and the method can stall.
 
 ::: proposition prop:gmr-stagnation (Stagnation on the cyclic shift) {lean="none: the statement needs the Krylov spaces of the cyclic shift for every k < n and the run of GMRES(m) through its restarts, a long computation on indices that is not done here"}
@@ -32,6 +35,9 @@ A second way to choose $x_k \in x_0 + \mathcal{K}_k$ is the Galerkin condition $
 
 ::: definition def:gmr-fom (Full orthogonalization method)
 The **full orthogonalization method**, FOM, takes $x_k = x_0 + V_k y_k$ with $H_k y_k = \beta e_1$, when $H_k$ is nonsingular.
+:::
+
+::: lean def:gmr-fom
 :::
 
 Then $V_k^{\mathsf T} r_k = \beta e_1 - H_k y_k = 0$ by @eq:gmr-residual. FOM is the Arnoldi analogue of conjugate gradients, and for symmetric positive definite $A$ it is conjugate gradients. Its residual norm is $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$, and it is linked to GMRES by the cosines of @prop:gmr-givens-residual [@saad2003]:

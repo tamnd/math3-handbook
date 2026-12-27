@@ -29,13 +29,13 @@ Let $-1 < \rho < 1$ and $s = \sqrt{1 - \rho^2}$.
 :::
 
 ::: proof
-1. Divide @eq:jd-complete-square by $2s^2 = 2(1 - \rho^2)$: the exponent of $f_\rho$ is $-\frac{x^2}{2} - \frac{(y - \rho x)^2}{2s^2}$. The constant $\frac{1}{2\pi s}$ is $\frac{1}{\sqrt{2\pi}} \cdot \frac{1}{s\sqrt{2\pi}}$. This gives the product. For fixed $x$, the substitution $w = (y - \rho x)/s$ gives $\int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \int \varphi(w) \, dw = 1$.
+*Part 1.* Divide @eq:jd-complete-square by $2s^2 = 2(1 - \rho^2)$: the exponent of $f_\rho$ is $-\frac{x^2}{2} - \frac{(y - \rho x)^2}{2s^2}$. The constant $\frac{1}{2\pi s}$ is $\frac{1}{\sqrt{2\pi}} \cdot \frac{1}{s\sqrt{2\pi}}$. This gives the product. For fixed $x$, the substitution $w = (y - \rho x)/s$ gives $\int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \int \varphi(w) \, dw = 1$.
 
-3. Let $Y' = \rho Z_1 + s Z_2$. For fixed $z$, $\mathbb{P}(\rho z + s Z_2 \le y) = \int_{-\infty}^{(y - \rho z)/s} \varphi(w) \, dw = \int_{-\infty}^{y} \frac1s \varphi(\frac{v - \rho z}{s}) \, dv$, with $w = (v - \rho z)/s$. Integrate over the values $z \le x$ of $Z_1$, which is independent of $Z_2$ and has the density $\varphi$:
+*Part 3.* Let $Y' = \rho Z_1 + s Z_2$. For fixed $z$, $\mathbb{P}(\rho z + s Z_2 \le y) = \int_{-\infty}^{(y - \rho z)/s} \varphi(w) \, dw = \int_{-\infty}^{y} \frac1s \varphi(\frac{v - \rho z}{s}) \, dv$, with $w = (v - \rho z)/s$. Integrate over the values $z \le x$ of $Z_1$, which is independent of $Z_2$ and has the density $\varphi$:
 $$ \mathbb{P}(Z_1 \le x, \ Y' \le y) = \int_{-\infty}^{x} \varphi(z) \int_{-\infty}^{y} \frac1s \varphi\Big(\frac{v - \rho z}{s}\Big) dv \, dz = \int_{-\infty}^{x} \int_{-\infty}^{y} f_\rho(z, v) \, dv \, dz , $$
 by part 1. So $f_\rho$ is a joint density of $(Z_1, Y')$, and in particular part 1 is complete.
 
-2. By part 1 and @prop:jd-marginal-density, $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$. The density is symmetric in $x$ and $y$, so $f_Y = \varphi$ too. By part 3 and @thm:jd-joint-cdf-determines, $(X, Y)$ has the law of $(Z_1, \rho Z_1 + s Z_2)$, and covariances depend only on the joint law. So $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$, by @prop:jd-covariance-rules. Both variances are 1, so the correlation is $\rho$ too.
+*Part 2.* By part 1 and @prop:jd-marginal-density, $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$. The density is symmetric in $x$ and $y$, so $f_Y = \varphi$ too. By part 3 and @thm:jd-joint-cdf-determines, $(X, Y)$ has the law of $(Z_1, \rho Z_1 + s Z_2)$, and covariances depend only on the joint law. So $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$, by @prop:jd-covariance-rules. Both variances are 1, so the correlation is $\rho$ too.
 :::
 
 ::: lean prop:jd-bivariate-normal

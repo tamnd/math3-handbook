@@ -16,6 +16,9 @@ with $\tilde{T}_k$ tridiagonal, now nonsymmetric. The columns of $V_k$ are not o
 Let $\tilde{r}_0$ satisfy $\tilde{r}_0^{\mathsf T} r_0 \ne 0$. The **biconjugate gradient method**, BiCG, takes $x_k \in x_0 + \mathcal{K}_k(A, r_0)$ with $r_k \perp \mathcal{K}_k(A^{\mathsf T}, \tilde{r}_0)$.
 :::
 
+::: lean def:gmr-bicg
+:::
+
 For symmetric positive definite $A$ and $\tilde{r}_0 = r_0$ this is conjugate gradients. In general it takes $x_k = x_0 + V_k y$ with $T_k y = \beta e_1$, the analogue of FOM. The coupled recurrences of conjugate gradients carry over [@fletcher1976].
 
 ::: algorithm alg:gmr-bicg (BiCG)

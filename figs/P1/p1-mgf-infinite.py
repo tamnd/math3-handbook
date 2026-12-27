@@ -51,9 +51,10 @@ for n in range(4):
     assert abs(mf - math.exp(n * n / 2)) < 1e-6 * math.exp(n * n / 2)
     assert abs(mg - mf) < 1e-6 * mf
 
-ALT = ("Two panels. (a) Two curves over x from minus 4 to 13: a low bump near 0, and a curve that stays near 0 and "
-       "then climbs steeply on the right. (b) A smooth skewed density on the positive axis with a peak near 0.37, "
-       "and a wavy density that swings above and below it, touching 0 several times.")
+ALT = ("Two panels. (a) Two curves over x from minus 4 to 13: a low bump near 0, and a curve with a bump of its own "
+       "near 0 that falls to about 0.15 and then climbs steeply on the right. (b) A smooth skewed density on the "
+       "positive axis with a peak near 0.37, and a wavy density that swings above and below it, touching 0 several "
+       "times.")
 
 
 @figure("p1-mgf-infinite", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
