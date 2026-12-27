@@ -79,7 +79,7 @@ The theorem needs universal axioms. From $U = \{\exists x \, P(x)\}$ we get $\ex
 
 The theorem gives a method to find the list with no derivation in hand. List all closed terms, those of small depth first. For $k = 0, 1, 2, \dots$ take all instances of the matrices with terms of depth at most $k$, and test by @lem:focl-quantifier-free whether they are valid together. If $\exists \vec x \, A$ follows from finitely many universal sentences, then the search ends with a list. @sec:focl-computing has the program.
 
-If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants and no other function symbols the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be.
+If $\exists \vec x \, A$ does not follow, the search runs for ever, unless there are only finitely many closed terms. So for a language with constants only the search is a decision method. In general it is not, and @prop:focl-no-bound will show that no program can tell in advance how large the depth of the terms must be.
 
 ::: check chk:focl-herbrand
 1. Let $c$ and $d$ be constants. Find a Herbrand disjunction for $\exists x \, (P(x) \to P(c) \wedge P(d))$. How many members does it need?

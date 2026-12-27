@@ -78,11 +78,11 @@ With the sign $=$ the replacement of terms by variables can fail. For example, l
 ## The search has no computable bound
 
 ::: proposition prop:focl-no-bound (No computable bound on the terms) {lean="none: this undecidability result is not in Mathlib"}
-Let $A$ be free of quantifiers. A *depth bound* for the sentence $\exists \vec x \, A$ is a number $N$ with this property: if the sentence is valid, then finitely many closed instances of $A$ with terms of depth at most $N$ are valid together. No program computes a depth bound for each such sentence.
+Let $A$ be free of quantifiers. A *depth bound* for the sentence $\exists \vec x \, A$ is a number $N$ such that a valid $\exists \vec x \, A$ has finitely many closed instances of $A$, with terms of depth at most $N$, that are valid together. No program computes a depth bound for each such sentence.
 :::
 
 ::: proof
-Suppose that there is such a program. Let $\varphi$ be a sentence of the finite language of @thm:henk-church. Compute a prenex form of $\varphi$ and its Herbrand normal form $\exists \vec x \, A$, and let the program give $N$. There are finitely many closed terms of depth at most $N$. By @lem:focl-quantifier-free, test whether all instances of $A$ with these terms are valid together. By @thm:focl-herbrand-general and the property of $N$, the answer is "yes" if and only if $\varphi$ is valid. So a program would decide which sentences of this language are valid, and @thm:henk-church excludes that.
+Suppose that there is such a program. Let $\varphi$ be a sentence of the finite language of @thm:henk-church. Compute a prenex form of $\varphi$ and its Herbrand normal form $\exists \vec x \, A$, and let the program give $N$. There are finitely many closed terms of depth at most $N$. By @lem:focl-quantifier-free, test whether all instances of $A$ with these terms are valid together. By @thm:focl-herbrand-general the answer is "yes" if and only if $\varphi$ is valid. So a program would decide which sentences of this language are valid, and @thm:henk-church excludes that.
 :::
 
 ## Skolem functions
