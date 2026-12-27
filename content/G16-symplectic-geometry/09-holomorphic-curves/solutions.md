@@ -44,7 +44,7 @@ title: Solutions
 ::: answer chk:jhol-bubbling
 1. In the limit the energy is $\pi + \pi\tau/(1 + \tau)$. This is $\frac32\pi$ for $\tau = 1$.
 2. We have $u_\varepsilon(\sqrt\varepsilon\,\eta) = [\varepsilon\eta^2 : \varepsilon : \sqrt\varepsilon\,\eta] = [\sqrt\varepsilon\,\eta : \sqrt\varepsilon/\eta : 1]$. On compact subsets of $\mathbb{C} \setminus \{0\}$ it converges to the constant $o = [0 : 0 : 1]$. This is the neck.
-3. No. A sphere in $\mathbb{C}P^2$ has an area $m\pi$ with an integer $m$, so each nonconstant holomorphic one has at least the energy $\pi$. The sum of the energies is $2\pi$, so at most two are not constant.
+3. No. A sphere in $\mathbb{C}P^2$ has a symplectic area $m\pi$ with an integer $m$, so each nonconstant holomorphic one has at least the energy $\pi$. The sum of the energies is $2\pi$, so at most two are not constant.
 :::
 
 ::: answer chk:jhol-moduli

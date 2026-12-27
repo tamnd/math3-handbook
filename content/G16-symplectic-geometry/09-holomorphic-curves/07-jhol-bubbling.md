@@ -71,7 +71,7 @@ This follows from @thm:jhol-gromov-compactness. Let $(M, \omega)$, $J_k$ and $J$
 The energies are $E(u_k) = \omega(A)$, so the theorem applies. Each $v_i$ that is not constant has the energy $\omega([v_i]) > 0$, hence at least $\omega(A)$. The sum of the energies is $\omega(A)$. So exactly one $v_i$ is not constant, say $v_1$. If $Z_1$ were not empty, a second one would be nonconstant, by part 3. So $Z_1$ is empty, and $u_k \circ \varphi_k^1 \to v_1$ on all of $S^2$. For large $k$ the two maps are close and therefore homotopic, so $[v_1] = A$.
 :::
 
-In $\mathbb{C}P^n$ the class of a line has the least positive area, since $\mathbb{C}P^1$ is the $2$-skeleton of $\mathbb{C}P^n$ and its class generates $H_2(\mathbb{C}P^n)$ (@prop:cell-cpn). So each sphere has the area $m\pi$ with an integer $m$. Hence lines do not bubble, and conics can.
+In $\mathbb{C}P^n$ the class of a line has the least positive symplectic area, since $\mathbb{C}P^1$ is the $2$-skeleton of $\mathbb{C}P^n$ and its class generates $H_2(\mathbb{C}P^n)$ (@prop:cell-cpn). So each sphere has the symplectic area $m\pi$ with an integer $m$. Hence lines do not bubble, and conics can.
 
 ::: check chk:jhol-bubbling
 1. For which $\tau$ is the energy in @eq:jhol-conic-energy equal to $\frac32\pi$ in the limit $\varepsilon \to 0$?

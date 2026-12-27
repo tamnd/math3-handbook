@@ -1,0 +1,12 @@
+key: agrawalkleinravi1995
+type: article
+authors: [Ajit Agrawal, Philip Klein, R. Ravi]
+title: "When trees collide: an approximation algorithm for the generalized Steiner problem on networks"
+journal: SIAM Journal on Computing
+volume: 24
+number: 3
+year: 1995
+pages: 440-456
+doi: 10.1137/S0097539792236237
+open: false
+note: "The first approximation algorithm for the problem of joining given pairs of vertices at low cost, also with several edge-disjoint paths for a pair."
