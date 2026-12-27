@@ -2,7 +2,7 @@
 title: The link to algebraic geometry
 ---
 
-## Fans and polytopes {#sec:delz-link-fans link=G39}
+## Fans and polytopes {#sec:delz-link-fans}
 
 This section looks ahead to the planned volume G39, and no later section of this volume uses it. Algebraic geometers build the same manifolds from another object. For each face of a Delzant polytope $\Delta$ take the cone that the inward normals of the facets through this face span. These cones fit together to the *normal fan* of $\Delta$ (@fig:delz-fan). In the plane the fan consists of the origin, the rays of the $\nu_i$ and the sectors between neighbors.
 

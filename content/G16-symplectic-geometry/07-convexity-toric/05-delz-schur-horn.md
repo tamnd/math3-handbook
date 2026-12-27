@@ -42,7 +42,7 @@ The numbers $p_{ij}$ are $\ge 0$. All rows and all columns of $(p_{ij})$ have th
 
 The theorem is the case of $U(n)$ of a statement on compact groups. Let $G$ be a compact connected Lie group with a maximal torus $T$, and let $\mathcal{O}$ be a coadjoint orbit. By restriction to $\mathfrak{t}$ we get a map $\mathcal{O} \to \mathfrak{t}^*$, the moment map of $T$. By @thm:delz-convexity its image is the convex hull of the values at the fixed points of $T$ in $\mathcal{O}$. The fixed points form one orbit of the finite Weyl group, a fact that we do not prove here. Kostant published this theorem in 1973, together with a version for noncompact groups [@kostant1973]. His work is older than the convexity theorem for general manifolds.
 
-The set $\mathcal{O}_\lambda$ also contains real symmetric matrices. Their diagonals fill the same polytope (@exr:delz-real-schur-horn), although the real matrices are not a symplectic manifold.
+The set $\mathcal{O}_\lambda$ also contains real symmetric matrices. Their diagonals fill the same polytope (@exr:delz-real-schur-horn), although the symplectic form is $0$ on them.
 
 ::: check chk:delz-schur-horn
 1. Is $(2, 2, 0)$ the diagonal of a Hermitian matrix with the eigenvalues $3$, $1$, $0$?

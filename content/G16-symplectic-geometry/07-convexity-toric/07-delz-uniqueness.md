@@ -92,7 +92,7 @@ Where the first two sets meet, $\chi f = f$ and $\Phi_{l + 1} \circ A_f = \Psi_l
 The step of the proof in the direction $a_1$. (a) The sets $V_l$ and $U_{l + 1}$ in the polygon, with the overlap shaded darker. (b) The function $\chi$ of $a_1$ is $1$ near $t_l$ and $0$ near $t_{l + 1}$, so the corrected map joins $\Psi_l$ to $\Phi_{l + 1}$.
 :::
 
-The proof works because $f$ is a function. A cutoff function times $f$ is again a function, and it gives an automorphism. A cutoff of the angles $\nabla f$ would not give a gradient, and the map would not be symplectic.
+The proof works because $f$ is a function. A cutoff function times $f$ is again a function, and it gives an automorphism. For $n \ge 2$ a cutoff of the angles $\nabla f$ is in general not a gradient, and then the map is not symplectic.
 
 ::: corollary cor:delz-classification (Classification) {lean="none: Mathlib has no symplectic manifolds"}
 The map $(M, \omega, \mu) \mapsto \mu(M)$ is a bijection from the symplectic toric manifolds of dimension $2n$, up to isomorphisms over the whole polytope, to the Delzant polytopes in $\mathbb{R}^n$.

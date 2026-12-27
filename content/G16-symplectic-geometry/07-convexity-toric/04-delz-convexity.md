@@ -50,7 +50,7 @@ If a subtorus $T' \subseteq T$ acts, its moment map is $\mu$ followed by the pro
 
 ## Groups that are not commutative
 
-Let a compact connected group $G$ act on a compact connected $M$ with an equivariant moment map. The image in $\mathfrak{g}^*$ is a union of coadjoint orbits, and it is not convex in general. A coadjoint sphere in $\mathfrak{su}(2)^*$ is an example. The right question is which orbits occur. We state the answer without proof. If each orbit is recorded by its point in a fixed Weyl chamber, the recorded points form a convex polytope. For Kähler manifolds Guillemin and Sternberg proved this in 1982 and 1984 [@guilleminsternberg1982; @guilleminsternberg1984]. Kirwan proved the general case in 1984 [@kirwan1984]. For $G = U(n)$ the record of a Hermitian matrix is its ordered list of eigenvalues.
+Let a compact connected group $G$ act on a compact connected $M$ with an equivariant moment map. The image in $\mathfrak{g}^*$ is a union of coadjoint orbits, and it is not convex in general. A coadjoint sphere in $\mathfrak{su}(2)^*$ is an example. The right question is which orbits occur. We state the answer without proof. If each orbit is recorded by its point in a fixed Weyl chamber, the recorded points form a convex polytope. For holomorphic actions on Kähler manifolds Guillemin and Sternberg proved this in 1982 and 1984 [@guilleminsternberg1982; @guilleminsternberg1984]. Kirwan proved the general case in 1984 [@kirwan1984]. For $G = U(n)$ the record of a Hermitian matrix is its ordered list of eigenvalues.
 
 ::: check chk:delz-convexity
 1. A circle acts on a compact connected $M$ with a moment map that is not constant. Why are there at least two fixed points?

@@ -27,6 +27,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From this volume you need moment maps and their images (@sec:momt-image), the equivariant theorem of Darboux (@cor:darb-equivariant), reduction (@thm:redu-mwm) and blow-ups (@def:redu-blow-up). @sec:delz-reading also uses de Rham cohomology from Volume G5, with Mayer-Vietoris and Poincaré duality.
+From this volume you need moment maps and their images (@sec:momt-image), the equivariant theorem of Darboux (@cor:darb-equivariant), reduction (@thm:redu-mwm) and blow-ups (@def:redu-blow-up). @sec:delz-reading also uses de Rham cohomology from Volume G4, with Mayer-Vietoris, the Künneth formula and Poincaré duality. G4 states the last two without proof.
 
 As before, $\omega(X_H, \cdot) = dH$, the torus is $T^n = \mathbb{R}^n/\mathbb{Z}^n$, and the flow of $\pi\lvert z\rvert^2$ is $z \mapsto e^{-2\pi it}z$. With these units a polytope and its manifold have the same volume.
