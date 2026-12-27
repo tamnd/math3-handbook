@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F8-model-theory/00-front/01-f8-how-to-use.md
-source_hash: "c862c671"
+source_hash: "fd55ef09"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi khái niệm mới được chỉ ra ngay trên cùng vài ví dụ. Sau đó là các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Các Chương 4, 5, 6, 8, 9 và 13 có các chương trình viết bằng ngôn ngữ Go. Chúng quyết định các câu, chiếu các tập, đếm các kiểu, dựng các đồ thị và đếm các ô. Chúng nằm trong thư mục `examples/F8` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có ngôn ngữ bậc nhất, siêu tích, tính compact và tiêu chuẩn Vaught. Vào cuối năm 2026, nó chưa có hạng Morley và chưa có lý thuyết về sự rẽ nhánh. Các khung có tên "Trong Lean", ở những chương có chúng, cho tên Lean và phát biểu Lean của một kết quả. Bạn có thể bỏ qua các khung đó. Mỗi chương có nhiều nhất một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có ngôn ngữ bậc nhất, siêu tích, tính compact và tiêu chuẩn Vaught. Vào cuối năm 2026, nó chưa có hạng Morley và chưa có lý thuyết về sự rẽ nhánh. Các khung có tên "Trong Lean", ở những chương có chúng, cho tên Lean và phát biểu Lean của một kết quả. Bạn có thể bỏ qua các khung đó. Mỗi chương có nhiều nhất một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

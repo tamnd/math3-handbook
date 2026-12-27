@@ -89,4 +89,4 @@ The reader sees a tie only in a box, which a writer puts after the statement ([w
 
 The box has the title "In Lean" and is generated from `book.json`. It prints the Lean name, the statement as Lean prints it, and a line that says whether the proof in Lean is complete. The PDF and the EPUB show at most eight lines of a statement, and then a link to the file and the line in math3-lean at the pinned commit. The website shows the whole statement. When the docstring of the declaration has the word "Partial:", the title is "In Lean (partial)", and the box says that the Lean statement covers only part of the text. Nobody copies a Lean statement into the text by hand.
 
-A tie without a box and a reason `lean="none: ..."` are not printed. The front page "How to use this book" of a volume with Lean boxes says in one sentence what a box is, and F1, Chapter 12 teaches how to read one.
+A tie without a box and a reason `lean="none: ..."` are not printed. The front page "How to use this book" of a volume with Lean boxes says in one sentence what a box is, and F1 teaches how to read one, from Section 1.6 on.

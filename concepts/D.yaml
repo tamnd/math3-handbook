@@ -6938,10 +6938,10 @@
 - id: random-oracle-set
   term:
     en: random oracle
-    vi: oracle ngẫu nhiên
+    vi: lời sấm ngẫu nhiên
   forms:
     en: [random oracles]
-    vi: [các oracle ngẫu nhiên]
+    vi: [các lời sấm ngẫu nhiên]
   home: D14/09-barriers/03-barr-random-oracle
   prerequisites: [oracle-complexity-class]
 - id: natural-proof
@@ -6956,10 +6956,10 @@
 - id: pseudorandom-circuit-family
   term:
     en: pseudorandom function family against circuits
-    vi: họ hàm giả ngẫu nhiên chống mạch
+    vi: họ hàm giả ngẫu nhiên đối với các mạch
   forms:
     en: [pseudorandom function families against circuits]
-    vi: [các họ hàm giả ngẫu nhiên chống mạch]
+    vi: [các họ hàm giả ngẫu nhiên đối với các mạch]
   home: D14/09-barriers/05-barr-razborov-rudich
   prerequisites: [circuit-size, p-poly-class]
 - id: circuit-minimization-problem
@@ -6980,7 +6980,7 @@
 - id: algebrization
   term:
     en: algebrization
-    vi: đại số hóa
+    vi: đại số hóa lời sấm
   home: D14/09-barriers/07-barr-algebrization
   prerequisites: [low-degree-extension, oracle-complexity-class]
 - id: complexity-class-ip

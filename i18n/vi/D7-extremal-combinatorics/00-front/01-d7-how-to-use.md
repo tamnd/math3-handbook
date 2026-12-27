@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D7-extremal-combinatorics/00-front/01-d7-how-to-use.md
-source_hash: "f1bf1712"
+source_hash: "7912a62d"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Một phát biểu tổng quát được gặp lần đầu qua các con số. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng chương trình viết bằng ngôn ngữ Go. Ví dụ là phân hoạch của bổ đề chính quy, phép tìm kiếm các tập mũ, phép kiểm tra một chứng chỉ của đại số cờ và cách chọn một dấu vân tay. Các chương trình nằm trong thư mục `examples/D7` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có định lý Turán, bổ đề chính quy, bổ đề xóa bỏ tam giác, định lý Kruskal-Katona và Nullstellensatz tổ hợp. Nó không có đại số cờ, không có giới hạn đồ thị và không có định lý container, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức. Mỗi chương có một bài tập trong Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có định lý Turán, bổ đề chính quy, bổ đề xóa bỏ tam giác, định lý Kruskal-Katona và Nullstellensatz tổ hợp. Nó không có đại số cờ, không có giới hạn đồ thị và không có định lý container, nên nhiều định lý của cuốn sách này vẫn đang chờ một chứng minh hình thức. Mỗi chương có một bài tập trong Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

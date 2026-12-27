@@ -54,7 +54,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. Each new notion is shown at once in the same few examples. Then come the theorems with full proofs, and more examples. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Chapters 4, 5, 6, 8, 9 and 13 have programs in the language Go. They decide sentences, project sets, count types, build graphs and count cells. They are in the folder `examples/F8` of the source of the book, with tests that check their numbers.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has first-order languages, ultraproducts, compactness and the test of Vaught. At the end of 2026 it had no Morley rank and no theory of forking. Boxes with the name "In Lean", where a chapter has them, give the Lean name and the Lean statement of a result. You can skip them. Each chapter has at most one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has first-order languages, ultraproducts, compactness and the test of Vaught. At the end of 2026 it had no Morley rank and no theory of forking. Boxes with the name "In Lean", where a chapter has them, give the Lean name and the Lean statement of a result. You can skip them. Each chapter has at most one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

@@ -1,7 +1,7 @@
 ---
 title: Cộng các mũi tên
 source: content/S23-vectors-and-complex-numbers/01-arrows-that-add/02-adding-arrows.md
-source_hash: "5c580476"
+source_hash: "bd215355"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Quy tắc ba điểm qua ba bước. (a) Hai vectơ $\mathbf{u}$ và $\mathbf{v}
 ::: lean thm:triangle-rule
 :::
 
-Khung ở trên trình bày quy tắc ba điểm đúng như trợ lý chứng minh Lean phát biểu nó, trong thư viện Lean của cuốn sách mà máy tính đã kiểm tra. Bạn không cần khung này để đọc tiếp; phụ lục “Cách đọc Lean” giải thích các ký hiệu nếu bạn muốn thử.
+Khung ở trên trình bày quy tắc ba điểm đúng như trợ lý chứng minh Lean phát biểu nó, trong thư viện Lean của cuốn sách mà máy tính đã kiểm tra. Bạn không cần khung này để đọc tiếp; nếu bạn muốn thử, Mục 1.6 của F1 *Chứng minh* giải thích các phần của một phát biểu như vậy.
 
 ## Quy tắc hình bình hành
 
