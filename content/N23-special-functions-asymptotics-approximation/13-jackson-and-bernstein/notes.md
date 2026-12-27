@@ -6,7 +6,7 @@ title: Notes
 
 In 1912 Bernstein gave the short proof of Weierstrass's theorem with the polynomials $B_n f$ and an argument from probability [@bernstein1912]. In the same year Jackson published his bounds for approximation by trigonometric sums and by polynomials [@jackson1912]. Bernstein's long paper on $|x|$ appeared in 1914 [@bernstein1914b]. It has the proof that $n E_n(|x|)$ has a limit.
 
-Marcel Riesz found his formula for the derivative in 1914 and drew several inequalities for polynomials from it [@rieszm1914]. The paper of V. A. Markov on higher derivatives is best known in a German translation of 1916 [@markoff1916]. The class for the exponent 1 has its name from Zygmund, who studied it in a paper on smooth functions in 1945 [@zygmund1945].
+Marcel Riesz found his formula for the derivative in 1914 and drew several inequalities for polynomials from it [@rieszm1914]. The paper of V. A. Markov on higher derivatives appeared in a German translation in 1916 [@markoff1916]. The class for the exponent 1 has its name from Zygmund, who studied it in a paper on smooth functions in 1945 [@zygmund1945].
 
 Varga and Carpenter settled the question about $\frac{1}{2\sqrt\pi}$ in 1985 with proved bounds from both sides [@vargacarpenter1985]. The computed numbers $n E_n(|x|)$ do not prove such a thing by themselves. They grow so slowly that at $n = 104$ they are still below $0.28016$.
 
