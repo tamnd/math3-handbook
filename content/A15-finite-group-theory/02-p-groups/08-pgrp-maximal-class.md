@@ -38,7 +38,7 @@ So $C_A(t) = Z_0$. The squares of the elements of $A$ form the group $\langle r^
 So $P$ is a nonabelian group with a cyclic subgroup of index 2. By @thm:pgrp-cyclic-maximal it is one of the three groups or $M_{2^n}$. The last case is excluded, because $|M_{2^n} : M_{2^n}'| = 2^{n-1} \ge 8$.
 :::
 
-In the proof the same calculation is used that gives $|P| = p|P'||Z(P)|$ for groups with an abelian subgroup of index $p$, see @exr:pgrp-abelian-index-p. For odd $p$ there are many more groups of maximal class. The Sylow $p$-subgroup of $S_{p^2}$ is one of them, by @exr:pgrp-sylow-p-squared. Blackburn began their systematic study in 1958 [@blackburn1958].
+In the proof the same calculation is used that gives $|P| = p|P'||Z(P)|$ for groups with an abelian subgroup of index $p$, see @exr:pgrp-abelian-index-p. For odd $p$ there are many more groups of maximal class. The Sylow $p$-subgroup of $S_{p^2}$ is one of them, by @exr:pgrp-sylow-p-squared. Blackburn studied them in 1958 [@blackburn1958].
 
 ## The fourteen groups of order 16
 
