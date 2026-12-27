@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.76pt" height="191.23pt" viewBox="0 0 365.76 191.23">
-<!-- figure c7-spst-tree-dual from figs/C7/c7-spst-tree-dual.py, function tree_dual; no label -->
-<metadata id="m3-figure">{"name": "c7-spst-tree-dual", "source": "figs/C7/c7-spst-tree-dual.py", "function": "tree_dual", "labels": [], "sha256": "ff2379d635399e31819be4986adc64ee9879661957d4b5ac6f3a55944f8f3bb1", "alt": "Left: the map with the seven roads BE, BH, DG, DE, AB, BC and CF thick, and a closed curve around the towns B, D, E, G and H. Right: a tree of sets. At the bottom BE is below BEH, and DG is next to it. BEH and DG are below BDEGH. Above it, one after the other, are ABDEGH, ABCDEGH and all eight towns. The numbers next to the sets are 0 for BE, BEH, DG, ABDEGH and ABCDEGH, minus 1 for BDEGH, and 5 for all eight towns."}</metadata>
+<!-- figure c7-spst-tree-dual from figs/C7/c7-spst-tree-dual.py, function tree_dual; fig:spst-tree-dual -->
+<metadata id="m3-figure">{"name": "c7-spst-tree-dual", "source": "figs/C7/c7-spst-tree-dual.py", "function": "tree_dual", "labels": ["fig:spst-tree-dual"], "sha256": "2b99394ec84f96057b227b4615897b9833b19e798cc20bc208b0243e23c62456", "alt": "Left: the map with the seven roads BE, BH, DG, DE, AB, BC and CF thick, and a closed curve around the towns B, D, E, G and H. Right: a tree of sets. At the bottom BE is below BEH, and DG is next to it. BEH and DG are below BDEGH. Above it, one after the other, are ABDEGH, ABCDEGH and all eight towns. The numbers next to the sets are 0 for BE, BEH, DG, ABDEGH and ABCDEGH, minus 1 for BDEGH, and 5 for all eight towns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

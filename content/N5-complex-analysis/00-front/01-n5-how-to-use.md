@@ -36,12 +36,12 @@ Each chapter has the same parts.
 1. A figure and a problem that the chapter solves.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. Each section gives definitions, theorems with full proofs, and examples. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. Each section gives definitions, theorems with full proofs, and examples. A box with the name "Pitfall" names an error that is easy to make. A box with the name "In Lean" gives the Lean name of the statement above it and the statement as Lean reads it, and you can skip it. Lean is a computer program that checks every step of a proof, and F1 teaches how to read it, from Section 1.6 on.
 5. Algorithms. Some sections give an algorithm, with a program in the language Go. The programs are in the folder `examples/N5` of the source of the book, with tests that check them.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.
 8. A summary.
-9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers and classic books. Some exercises ask for a computation with a program, and some ask for a proof in Lean, a computer program that checks every step of a proof. F1, Chapter 12 teaches how to read Lean. Every exercise has a solution or a hint at the end of its chapter.
+9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers and classic books. Some exercises ask for a computation with a program, and some ask for a proof in Lean. Every exercise has a solution or a hint at the end of its chapter.
 
 ## How to read
 

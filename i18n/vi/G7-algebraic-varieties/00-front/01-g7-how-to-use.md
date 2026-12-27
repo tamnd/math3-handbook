@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G7-algebraic-varieties/00-front/01-g7-how-to-use.md
-source_hash: "8802a187"
+source_hash: "69775817"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng mới được thấy lần đầu trên một đường cong hay một mặt mà bạn vẽ được. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó theo các bước đánh số, và chứng minh đi theo kế hoạch đó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là đường conic qua năm điểm, số giao của hai đường cong, cây các phép nổ của một điểm kỳ dị và các đường thẳng của một mặt bậc ba trên một trường hữu hạn. Các chương trình nằm trong thư mục `examples/G7` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có Nullstellensatz, chiều Krull, các vành địa phương chính quy và các lược đồ. Nó không có định lý Bézout cho đường cong phẳng, không có định lý Riemann-Roch và không có mặt bậc ba, nên nhiều định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có Nullstellensatz, chiều Krull, các vành địa phương chính quy và các lược đồ. Nó không có định lý Bézout cho đường cong phẳng, không có định lý Riemann-Roch và không có mặt bậc ba, nên nhiều định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

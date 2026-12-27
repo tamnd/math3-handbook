@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N10-dynamical-systems/00-front/01-n10-how-to-use.md
-source_hash: "c7c974b6"
+source_hash: "20387192"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ. Một định lý mà cuốn sách phát biểu không kèm chứng minh thì nói rõ điều đó, và nêu tên một nguồn. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán cùng các chương trình viết bằng ngôn ngữ Go. Ví dụ là các quỹ đạo và các biểu đồ mạng nhện của một ánh xạ, phép tiếp nối một điểm bất động theo một tham số và số quay của một ánh xạ đường tròn. Các chương trình khác vẽ biểu đồ rẽ nhánh của họ logistic, đếm các điểm tuần hoàn của một phép dịch con và tìm thời gian thoát của một tập Julia. Các chương trình nằm trong thư mục `examples/N10` của mã nguồn cuốn sách, cùng các phép kiểm thử so các con số của chúng với các giá trị chính xác. Phần lớn các hình của cuốn sách được vẽ từ kết quả của một chương trình như vậy.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

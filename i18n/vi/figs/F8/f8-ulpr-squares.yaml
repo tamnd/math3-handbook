@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-ulpr-squares.py in Vietnamese.
+alt:
+  f8-ulpr-squares: "17 số nguyên tố nhỏ hơn 60 trong một dãy ô, theo thứ tự. Các ô được tô màu, đặt cao hơn một chút: 2, 5, 13, 17, 29, 37, 41, 53. Các ô rỗng, đặt thấp hơn: 3, 7, 11, 19, 23, 31, 43, 47, 59. Cả hai hàng đều có các dấu chấm tiếp theo."

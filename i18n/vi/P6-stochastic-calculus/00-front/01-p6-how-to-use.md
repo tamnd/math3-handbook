@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P6-stochastic-calculus/00-front/01-p6-how-to-use.md
-source_hash: "4e125547"
+source_hash: "638bdd69"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn với số cụ thể. Một chứng minh dài bắt đầu bằng kế hoạch của nó, viết bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là lược đồ Euler-Maruyama, phép lấy mẫu với các trọng số Girsanov, giá và các hệ số Hy Lạp của một quyền chọn, và công thức Feynman-Kac bằng mô phỏng. Các chương trình nằm trong thư mục `examples/P6` của mã nguồn cuốn sách, với các phép thử kiểm tra các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó, tại commit fc4f59e ngày 2026-11-16, có chuyển động Brown trên đường thẳng, các quá trình Gauss, các thời điểm dừng, martingale trong thời gian rời rạc và sự hội tụ của chúng, và các dãy địa phương hóa (localizing sequence). Trong commit đó chúng tôi không tìm thấy tích phân ngẫu nhiên, biến phân bậc hai của một quá trình hay công thức Itô, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh trong Mathlib. Bên ngoài Mathlib, có các dự án Lean kiểm tra chuyển động Brown [@degenneledvinkamarionpfaffelhuber2025] và một số phần của giải tích Itô, trong đó có tích phân Itô theo chuyển động Brown và công thức Itô cho các hàm có đạo hàm bị chặn [@coelho2026]; vào ngày 2026-12-24 cả hai đều là bản thảo chưa được bình duyệt. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó, tại commit fc4f59e ngày 2026-11-16, có chuyển động Brown trên đường thẳng, các quá trình Gauss, các thời điểm dừng, martingale trong thời gian rời rạc và sự hội tụ của chúng, và các dãy địa phương hóa (localizing sequence). Trong commit đó chúng tôi không tìm thấy tích phân ngẫu nhiên, biến phân bậc hai của một quá trình hay công thức Itô, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh trong Mathlib. Bên ngoài Mathlib, có các dự án Lean kiểm tra chuyển động Brown [@degenneledvinkamarionpfaffelhuber2025] và một số phần của giải tích Itô, trong đó có tích phân Itô theo chuyển động Brown và công thức Itô cho các hàm có đạo hàm bị chặn [@coelho2026]; vào ngày 2026-12-24 cả hai đều là bản thảo chưa được bình duyệt. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.

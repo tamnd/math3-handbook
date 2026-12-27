@@ -1587,6 +1587,8 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
         meaning: a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q
       - scope: C3/04-qr-least-squares
@@ -2565,6 +2567,14 @@ symbols:
         concept: lagrangian-relaxation
       - scope: C9/05-rsa-encryption
         meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
+<<<<<<< HEAD
+=======
+      - scope: N24/04-abel-radon
+        meaning: 'the kernel L(x, s) that is left after the second integration of an equation of Abel type'
+      - scope: C7/07-total-unimodularity
+        meaning: 'the value of the Lagrangian relaxation with the prices \lambda, as L(\lambda)'
+        concept: lagrangian-relaxation
+>>>>>>> origin/main
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -11588,6 +11598,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the approximation ratio'
       - scope: P7/05-m-estimators
         meaning: 'the loss of an M-estimator, and its values \rho(x - \theta)'
       - scope: C4/12-nonconvex
@@ -13419,6 +13431,8 @@ symbols:
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'a label cover instance'
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
       - scope: N16/12-amenable-groups
@@ -17488,6 +17502,54 @@ symbols:
     meaning: the sets with interactive proofs with several provers
     concept: multi-prover-interactive-proof
     volume: D14
+<<<<<<< HEAD
+=======
+  # D14 Computational Complexity, Chapter 11
+  - latex: '\mathrm{PCP}(.)'
+    meaning: 'the sets with a verifier with r coins and q questions to a proof, as \mathrm{PCP}(r, q)'
+    concept: pcp-verifier
+    volume: D14
+  - latex: '\mathrm{val}(.)'
+    meaning: 'the largest part of the constraints of I that one assignment satisfies, as \mathrm{val}(I)'
+    concept: constraint-satisfaction-problem
+    volume: D14
+    local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the largest part of the edges of a label cover instance \Gamma that one labelling satisfies, as \mathrm{val}(\Gamma)'
+  - latex: '\mathrm{UNSAT}(.)'
+    meaning: 'the least part of the edges of a constraint graph G that an assignment violates, as \mathrm{UNSAT}(G)'
+    concept: unsat-value
+    volume: D14
+  - latex: 'G^t'
+    meaning: 'the power of a constraint graph G, with one edge for each walk with t steps'
+    concept: graph-powering
+    volume: D14
+  - latex: '\mathrm{dist}(.)'
+    meaning: 'the distance from f to a nearest linear function, the least part of the points at which they differ, as \mathrm{dist}(f)'
+    concept: linearity-test
+    volume: D14
+  # D14 Computational Complexity, Chapter 12
+  - latex: '\mathrm{opt}(.)'
+    meaning: 'the best value of a feasible solution of an instance x, as \mathrm{opt}(x)'
+    concept: optimization-problem-np
+    volume: D14
+  - latex: '\varepsilon_0'
+    meaning: 'the part of the clauses that each assignment violates in the no instances of MAX-3SAT'
+    concept: max-three-sat
+    volume: D14
+  - latex: '\mathrm{Gap}_{., .}(.)'
+    meaning: 'the gap problem of an optimization problem P with the bounds c and s, as \mathrm{Gap}_{c, s}(P)'
+    concept: gap-preserving-reduction
+    volume: D14
+  - latex: '\Gamma^k'
+    meaning: 'the label cover game that asks k questions of the game \Gamma at once'
+    concept: parallel-repetition-theorem
+    volume: D14
+  - latex: '\mathrm{sdp}(.)'
+    meaning: 'the largest value of the vector program for the cuts of a graph G, as \mathrm{sdp}(G)'
+    concept: goemans-williamson-algorithm
+    volume: D14
+>>>>>>> origin/main
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -18488,7 +18550,41 @@ symbols:
   - latex: '\operatorname{rk}_+(.)'
     meaning: 'the nonnegative rank of a matrix S with no negative entry, as \operatorname{rk}_+(S)'
     volume: C7
+<<<<<<< HEAD
 
+=======
+  - latex: '\mathbb{W}_h'
+    meaning: 'the law of B + h on C[0, 1] for a function h of the Cameron-Martin space'
+    volume: P6
+  - latex: 'I_h'
+    meaning: 'the Wiener integral \int_0^1 h'' \, dB of h in the Cameron-Martin space, as a function of the path'
+    volume: P6
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 7
+  - latex: 'G_1'
+    meaning: 'with G_2, the two solutions of the hypergeometric equation with a simple behavior at 1'
+    volume: N23
+  - latex: '{}_pF_q'
+    meaning: 'the generalized hypergeometric series with p parameters above and q parameters below'
+    concept: generalized-hypergeometric-series
+    volume: N23
+  - latex: '\vartheta_{.}'
+    meaning: 'the theta functions of q for j = 2, 3, 4: the sums of q^{(n + 1/2)^2}, of q^{n^2} and of (-1)^n q^{n^2} over all integers n'
+    concept: theta-function
+    volume: N23
+  # N24 Integral Equations, Chapter 5
+  - latex: 'D\varphi'
+    meaning: 'the double layer potential with the density \varphi on a curve or a surface'
+    concept: double-layer-potential
+    volume: N24
+  - latex: 'q_\Gamma'
+    meaning: 'the largest value of 2|\lambda| over the eigenvalues \lambda of the Neumann-Poincaré operator of a curve \Gamma other than -1/2'
+    concept: neumann-poincare-operator
+    volume: N24
+  - latex: '\widetilde K'
+    meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
+    concept: neumann-poincare-operator
+    volume: N24
+>>>>>>> origin/main
   # C7 Combinatorial Optimization, Chapter 7
   - latex: '\operatorname{lp}'
     meaning: 'the value of the linear relaxation of an integer program'
@@ -18507,6 +18603,7 @@ symbols:
     local:
       - scope: P4/01-kolmogorov-extension
         meaning: 'a covariance function, with K_J its matrix on J'
+<<<<<<< HEAD
 
   # C7 Combinatorial Optimization, Chapter 8
   - latex: 'S + e'
@@ -18523,3 +18620,5 @@ symbols:
     meaning: 'the contraction of a set S of elements of the matroid M'
     concept: matroid-minor
     volume: C7
+=======
+>>>>>>> origin/main

@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-barr-natural.py in Vietnamese. The two lines "small" and "circuits" read "các mạch" and "nhỏ".
+'all functions of n variables': 'mọi hàm của n biến'
+'small': 'các mạch'
+'circuits': 'nhỏ'
+'large, easy to test': 'lớn, dễ kiểm tra'
+alt:
+  d14-barr-natural: "Một hình chữ nhật lớn với tiêu đề mọi hàm của n biến. Ở phần bên trái của nó là một hình chữ nhật nhỏ với chữ các mạch nhỏ. Ở phần bên phải là một hình chữ nhật lớn được tô màu, có tên P n và chữ lớn, dễ kiểm tra. Hai hình chữ nhật bên trong không giao nhau. Một điểm h nằm trong hình chữ nhật được tô màu."

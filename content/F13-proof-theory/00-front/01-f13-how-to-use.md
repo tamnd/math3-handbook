@@ -53,7 +53,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. A general notion is first seen on a small derivation or a small ordinal. Then come the definitions, the theorems with full proofs, and more examples. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Many proofs of this book are programs: they take a derivation and give back another one. Each chapter has programs in the language Go for its main constructions. They are in the folder `examples/F13` of the source of the book, with tests that check the numbers of the text.
-6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the functions of Veblen on ordinals, well-quasi-orders and primitive recursive functions. It has no sequent calculus and no theory of proofs in arithmetic, so many theorems of this book still wait for a formal proof there. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
+6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the functions of Veblen on ordinals, well-quasi-orders and primitive recursive functions. It has no sequent calculus and no theory of proofs in arithmetic, so many theorems of this book still wait for a formal proof there. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N8-fourier-analysis/00-front/01-n8-how-to-use.md
-source_hash: "b5853a54"
+source_hash: "bb9ceffc"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục bắt đầu bằng một hàm mà bạn tính được các hệ số hay biến đổi của nó bằng tay. Sau đó nó đưa ra các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó theo các bước được đánh số, và chứng minh đi theo kế hoạch đó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với các chương trình bằng ngôn ngữ Go. Ví dụ là các tổng riêng của sóng vuông, tổng của hàm theta, biến đổi Fourier nhanh và phương trình nhiệt trên một khoảng dài. Các chương trình nằm trong thư mục `examples/N8` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các con số của chúng với các giá trị chính xác.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có chuỗi Fourier trên đường tròn, biến đổi Fourier trên $\mathbb{R}^n$ cùng phép nghịch đảo, và công thức tổng Poisson. Nó cũng có không gian Schwartz, các phân bố ôn hòa và đối ngẫu Pontryagin. Nhiều định nghĩa và định lý của cuốn sách này được gắn với tên của chúng trong Mathlib, và mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có chuỗi Fourier trên đường tròn, biến đổi Fourier trên $\mathbb{R}^n$ cùng phép nghịch đảo, và công thức tổng Poisson. Nó cũng có không gian Schwartz, các phân bố ôn hòa và đối ngẫu Pontryagin. Nhiều định nghĩa và định lý của cuốn sách này được gắn với tên của chúng trong Mathlib, và mỗi chương có một bài tập bằng Lean. Một khung mang tên “Trong Lean” cho biết tên trong Lean của phát biểu ở phía trên nó và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua khung này. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

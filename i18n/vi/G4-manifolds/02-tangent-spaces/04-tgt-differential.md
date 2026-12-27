@@ -1,7 +1,7 @@
 ---
 title: Vi phân trong tọa độ
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "433ca48f"
+source_hash: "b8521e69"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,7 +121,7 @@ Vậy ma trận của $dF_I$ là $\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \end{p
 
 Hai bản đồ tại $p$ cho hai cơ sở của $T_pM$. Chúng liên hệ với nhau thế nào? Áp dụng @eq:tgt-differential-coordinates cho ánh xạ đồng nhất, với bản đồ $\varphi = (x^i)$ ở nguồn và $\tilde{\varphi} = (\tilde{x}^j)$ ở đích. Biểu diễn địa phương là ánh xạ chuyển $\tilde{\varphi} \circ \varphi^{-1}$.
 
-::: proposition prop:tgt-change-of-coordinates (Quy tắc đổi tọa độ) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
+::: proposition prop:tgt-change-of-coordinates (Quy tắc đổi tọa độ)
 Cho $(x^i)$ và $(\tilde{x}^j)$ là tọa độ của hai bản đồ trơn tại $p$. Khi đó
 $$ \frac{\partial}{\partial x^i}\Big|_p = \sum_{j=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, \frac{\partial}{\partial \tilde{x}^j}\Big|_p , $$ {#eq:tgt-change-basis}
 trong đó $\partial \tilde{x}^j/\partial x^i(p)$ là đạo hàm riêng của ánh xạ chuyển $\tilde{\varphi} \circ \varphi^{-1}$ tại $\varphi(p)$. Các thành phần của $v \in T_pM$ thay đổi theo
@@ -130,6 +130,9 @@ $$ \tilde{v}^j = \sum_{i=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, v^
 
 ::: proof
 Công thức thứ nhất là @eq:tgt-differential-coordinates cho ánh xạ đồng nhất của $M$. Với công thức thứ hai, $\tilde{v}^j = v(\tilde{x}^j)$ theo @eq:tgt-components. Viết $v = \sum_i v^i \, \partial/\partial x^i|_p$ và áp dụng @eq:tgt-coordinate-vector cho $f = \tilde{x}^j$.
+:::
+
+::: lean prop:tgt-change-of-coordinates
 :::
 
 Quy tắc @eq:tgt-change-components là lối thứ hai của @sec:tgt-velocities: một vectơ tiếp xúc có một vectơ thành phần trong mỗi bản đồ, và các vectơ này thay đổi theo ma trận Jacobi của ánh xạ chuyển. Đây là định nghĩa cũ của vectơ phản biến trong vật lý.
@@ -161,12 +164,15 @@ Nó tác động lên các hàm theo $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
 
 Trong một bản đồ $(x^i)$, đường cong có các thành phần $\hat{\gamma}^i = x^i \circ \gamma$, và @eq:tgt-differential-coordinates cho $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. Nếu $M$ là một tập mở của $\mathbb{R}^n$, đây là vectơ vận tốc thông thường của N1 và N2.
 
-::: proposition prop:tgt-velocity-derivation (Mỗi vectơ tiếp xúc là một vận tốc) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
+::: proposition prop:tgt-velocity-derivation (Mỗi vectơ tiếp xúc là một vận tốc)
 Cho $v \in T_pM$. Tồn tại một đường cong trơn $\gamma \colon (-\delta, \delta) \to M$ với $\gamma(0) = p$ và $\gamma'(0) = v$. Nếu $F \colon M \to N$ trơn thì $(F \circ \gamma)'(0) = dF_p(v)$.
 :::
 
 ::: proof
 Cho $(U, \varphi)$ là một bản đồ tại $p$ và $\hat{\mathbf{v}} = (v(x^1), \dots, v(x^n))$ là các thành phần của $v$. Chọn $\delta > 0$ sao cho $\varphi(p) + t\hat{\mathbf{v}} \in \varphi(U)$ với $\lvert t \rvert < \delta$, và đặt $\gamma(t) = \varphi^{-1}\big( \varphi(p) + t\hat{\mathbf{v}} \big)$. Các thành phần của nó là $\hat{\gamma}^i(t) = x^i(p) + t v^i$, với đạo hàm $v^i$, nên $\gamma'(0) = v$ theo @eq:tgt-components. Khẳng định cuối là quy tắc dây chuyền: $(F \circ \gamma)'(0) = d(F \circ \gamma)_0(d/dt) = dF_p\big( \gamma'(0) \big)$.
+:::
+
+::: lean prop:tgt-velocity-derivation
 :::
 
 Vậy lối thứ nhất của @sec:tgt-velocities cũng cho $T_pM$. Hai đường cong qua $p$ xác định cùng một đạo hàm tại một điểm khi và chỉ khi các thành phần của chúng có cùng đạo hàm tại $0$ trong một bản đồ, và do đó trong mọi bản đồ.

@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-abeq-triangle.py in Vietnamese.
+alt:
+  n24-abeq-triangle: "Tam giác nằm dưới đường chéo s = t với t từ 0 đến x. Một đoạn thẳng đứng tại t đi từ trục lên đến đường chéo. Một đoạn nằm ngang ở độ cao s đi từ đường chéo, nơi t = s, đến cạnh bên phải, nơi t = x."
