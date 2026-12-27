@@ -96,6 +96,26 @@ func TestFamilies(t *testing.T) {
 	same(t, "exercise, second table", IsSubmodular(FromTable(0, 2, 2, 3, 2, 3, 3, 5)), false)
 }
 
+// TestShares has the numbers by hand of Sections 9.3 and 9.5.
+func TestShares(t *testing.T) {
+	cost := Workshop().Machines()
+	same(t, "cost", Table(cost), []int{0, 10, 6, 10, 9, 15, 15, 15})
+	same(t, "order 1 2 3", Corner(cost, []int{0, 1, 2}), []int{10, 0, 5})
+	same(t, "order 3 2 1", Corner(cost, []int{2, 1, 0}), []int{0, 6, 9})
+	same(t, "order 2 1 3", Corner(cost, []int{1, 0, 2}), []int{4, 6, 5})
+	same(t, "certificate", InBase(Workshop().Loss(), []int{-2, -1, 1}), true)
+	cut := Cut(3, path)
+	f := Plus(cut, []int{1, -3, 1})
+	value, sets := Smallest(f)
+	same(t, "path", []any{value, sets}, "[-1 [[1] [0 1] [1 2] [0 1 2]]]")
+	same(t, "certificate of the path", InBase(f, []int{0, -1, 0}), true)
+	hexagon := Size(0, 3, 5, 6)
+	same(t, "largest", Extension(hexagon, []int{5, 1, 4}), 24)
+	same(t, "smallest", -Extension(hexagon, []int{-5, -1, -4}), 16)
+	same(t, "path, second point", Extension(cut, []int{2, 9, 5}), 11)
+	same(t, "path, third point", Extension(cut, []int{-1, 2, 0}), 5)
+}
+
 func TestHexagon(t *testing.T) {
 	f := Size(0, 3, 5, 6)
 	same(t, "submodular", IsSubmodular(f), true)
@@ -332,13 +352,14 @@ func TestMinimizeTable(t *testing.T) {
 		m := RandomModular(n, 15, rng)
 		f, asked := Counted(Plus(Cut(n, edges), m))
 		a, proved := Minimize(f, 1<<20)
+		questions := *asked
 		same(t, "proved", proved, true)
 		check(t, f, a)
 		value, _ := ByFlow(n, edges, m)
 		same(t, "flow", a.Value, value)
-		rows = append(rows, fmt.Sprint(n, " ", len(edges), " ", a.Value, " ", len(flows.Members(a.Set)), " ", a.Rounds, " ", *asked))
+		rows = append(rows, fmt.Sprint(n, " ", len(edges), " ", a.Value, " ", len(flows.Members(a.Set)), " ", a.Rounds, " ", questions))
 	}
-	same(t, "table", rows, []string{"10 16 -1 1 9 91", "20 45 -23 19 28 561", "40 83 -91 33 49 1961", "80 158 -69 50 193 15441"})
+	same(t, "table", rows, []string{"10 16 -1 1 9 90", "20 45 -23 19 28 560", "40 83 -91 33 49 1960", "80 158 -69 50 193 15440"})
 }
 
 func TestTown(t *testing.T) {
@@ -521,6 +542,12 @@ func TestSeparation(t *testing.T) {
 }
 
 func TestTwoPolymatroids(t *testing.T) {
+	for _, two := range [][2][]int{{{0, 3, 2, 4}, {0, 1, 4, 4}}, {{0, 2, 2, 3}, {0, 3, 1, 3}}} {
+		f1, f2 := two[0], two[1]
+		same(t, "two elements", IsSubmodular(FromTable(f1...)) && IsSubmodular(FromTable(f2...)), true)
+		same(t, "largest", min(min(f1[1], f2[1])+min(f1[2], f2[2]), f1[3], f2[3]), 3)
+		same(t, "smallest", min(f1[0]+f2[3], f1[1]+f2[2], f1[2]+f2[1], f1[3]+f2[0]), 3)
+	}
 	rng := rand.New(rand.NewPCG(9, 14))
 	for range 300 {
 		f1, f2 := Table(first(random(3, rng))), Table(first(random(3, rng)))
