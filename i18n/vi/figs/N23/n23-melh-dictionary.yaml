@@ -1,0 +1,5 @@
+# The labels of figs/N23/n23-melh-dictionary.py in Vietnamese.
+'$\text{term}$': '$\text{số hạng}$'
+'$\text{residue}$': '$\text{thặng dư}$'
+alt:
+  n23-melh-dictionary: "Trục thực với một dải được tô màu giữa 0 và 1. Các dấu chéo đánh dấu các cực điểm tại -3, -2, -1, 0 và tại 1, 2, 3, 4. Phía trên các dấu chéo, từ phải sang trái tại 0, -1, -2, -3, là 1, -x, x bình phương, -x lập phương. Phía trên 1, 2, 3, 4 là 1/x, -1/x bình phương, 1/x lập phương, -1/x mũ 4. Phía dưới trục là các thặng dư, lần lượt xen kẽ -1 và 1, từ -1 tại -3 đến 1 tại 4."

@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-aset-germs.py in Vietnamese.
+'(a)~the set': '(a)~tập'
+'(b)~three germs': '(b)~ba mầm'
+alt:
+  n15-aset-germs: "Bên trái: một đường cong có điểm lùi, với mũi nhọn tại 0, mở về bên phải, và một đường thẳng đứng tại z = 1 cắt hai nhánh của nó. Có các đường tròn nhỏ quanh 0, quanh chỗ cắt nhau phía trên và quanh một điểm ở giữa hai điểm đó. Bên phải: ba đường tròn được phóng to, chứa lần lượt một mũi nhọn, hai đường cắt nhau và một đường."

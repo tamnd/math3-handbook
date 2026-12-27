@@ -1,0 +1,5 @@
+title: Stein manifolds and Cartan's theorems A and B
+budget: 44
+concepts: [complex-manifold, stein-manifold, dolbeault-cohomology, cartan-lemma-matrices, cartan-theorem-a, cartan-theorem-b, oka-principle]
+figures: [n15-stei-hopf, n15-stei-problems, n15-stei-polyhedron, n15-stei-punctured, n15-stei-boxes, n15-stei-iteration, n15-stei-slices, n15-stei-exhaustion, n15-stei-oka]
+sources: [abe2007, behnkestein1949, bishop1961, cartan1952, demailly2012, eliashberggromov1992, forstneric2017, forstneric2023, forstnericlarusson2011, grauert1958, grauert1958b, hormander1990, mathlib2026, narasimhan1960, openai2026k3, openai2026shaffourfold, openai2026shafsurface, serre1952, stein1951]
