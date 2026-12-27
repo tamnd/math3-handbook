@@ -1,7 +1,7 @@
 ---
 title: Hệ số tuần hoàn
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/06-lvar-floquet.md
-source_hash: "5846ea27"
+source_hash: "76dc1c1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Nghiệm Floquet của $y'' + (-0.2 - \cos 2t) y = 0$ với $y(0) = 1$ và $y'(0
 
 ## Tính ổn định từ các nhân tử
 
-::: proposition prop:lvar-multiplier-stability (Tính ổn định từ các nhân tử)
+::: proposition prop:lvar-multiplier-stability (Tính ổn định từ các nhân tử) {lean="none: chứng minh cần dạng chuẩn Jordan của ma trận đơn đạo, mà thư viện này chưa phát biểu"}
 Với hệ $T$-tuần hoàn @eq:lvar-homogeneous:
 
 1. Mọi nghiệm dần tới $\mathbf{0}$ khi $t \to \infty$ đúng khi mọi nhân tử có $|\rho| < 1$.
@@ -107,9 +107,6 @@ Với hệ $T$-tuần hoàn @eq:lvar-homogeneous:
 
 ::: proof
 Theo nhận xét sau @def:lvar-monodromy, một nghiệm bị chặn trên $[0, \infty)$ hay dần tới $\mathbf{0}$ đúng khi dãy $M^k \boldsymbol{\xi}$ cũng vậy. Vậy mọi nghiệm bị chặn, hay mọi nghiệm dần tới $\mathbf{0}$, đúng khi các lũy thừa $M^k$ bị chặn, hay dần tới $0$. Viết $M = S J S^{-1}$ (@cor:jor-complex). Theo @prop:jor-power, các phần tử của $J_m(\rho)^k$ là $\binom{k}{j} \rho^{k-j}$ với $0 \le j < m$. Chúng dần tới $0$ với mọi $j$ khi $|\rho| < 1$, điều này cho phần 1 cùng với phần 2 của @cor:jor-stability. Khi $|\rho| = 1$, chúng vẫn bị chặn với $m = 1$, và phần tử $k \rho^{k-1}$ không bị chặn với $m \ge 2$. Khi $|\rho| > 1$, các phần tử đường chéo $\rho^k$ không bị chặn. Điều này cho phần 2. Với phần 3, lấy nghiệm của @prop:lvar-floquet-solution, nghiệm này có $\mathbf{x}(kT) = \rho^k \mathbf{x}(0)$.
-:::
-
-::: lean prop:lvar-multiplier-stability
 :::
 
 Với một ma trận hằng $A$, các nhân tử là $e^{T\lambda}$ với các trị riêng $\lambda$ của $A$, và $|e^{T\lambda}| < 1$ đúng khi $\operatorname{Re} \lambda < 0$. Rất dễ bị cám dỗ để kết luận rằng một hệ tuần hoàn ổn định khi mỗi ma trận đóng băng $A(t)$ có các trị riêng với phần thực âm. Ví dụ tiếp theo cho thấy điều này sai.

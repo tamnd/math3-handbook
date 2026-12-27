@@ -1,7 +1,7 @@
 ---
 title: Hàm nhân tính
 source: content/T1-elementary-number-theory/05-arithmetic-functions/02-arf-multiplicative.md
-source_hash: "0174f4c9"
+source_hash: "4995befc"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ $$
 
 ::: proof
 Theo @thm:arf-multiplicative-sum, mỗi hàm đều nhân tính, nên chỉ cần xét $n = p^a$. Các ước của nó là $p^j$ với $0 \leq j \leq a$. Có $a + 1$ ước như vậy, và tổng các lũy thừa bậc $k$ của chúng là tổng cấp số nhân $1 + p^k + \dots + p^{ka} = (p^{k(a+1)} - 1)/(p^k - 1)$.
+:::
+
+::: lean prop:arf-tau-sigma-formulas
 :::
 
 @fig:arf-divisor-lattice cho thấy vì sao tổng phân tích được thành tích. Các ước của $72 = 2^3 \cdot 3^2$ tạo thành một lưới, mỗi hàng ứng với một lũy thừa của 3. Mỗi hàng là một lũy thừa của 3 nhân với hàng $1, 2, 4, 8$, nên tổng các hàng là $15$, $45$ và $135$, và $\sigma(72) = 15 \cdot (1 + 3 + 9) = 195$.

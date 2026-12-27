@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G5-algebraic-topology/02-fundamental-group/exercises.md
-source_hash: "20e16366"
+source_hash: "1c15aa49"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ example (x : AddCircle (1 : ℝ)) :
     Nonempty (FundamentalGroup (AddCircle (1 : ℝ)) x ≃* Multiplicative ℤ) := by
   sorry
 ```
+:::
+
+::: lean exr:fgrp-lean-circle
 :::
 
 ::: exercise exr:fgrp-basepoint-iso {level=2}

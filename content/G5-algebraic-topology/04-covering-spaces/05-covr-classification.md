@@ -10,6 +10,9 @@ This section shows that every subgroup of $\pi_1(X, x_0)$ belongs to a covering 
 A space $X$ is **semilocally simply connected** when each point $x \in X$ has a neighbourhood $U$ such that each loop in $U$ at $x$ is nullhomotopic in $X$. In other words, the map $\pi_1(U, x) \to \pi_1(X, x)$ induced by the inclusion is trivial.
 :::
 
+::: lean def:covr-slsc
+:::
+
 The loops need not be nullhomotopic in $U$. A simply connected space, a manifold and a graph are semilocally simply connected.
 
 ::: lemma lem:covr-slsc-necessary (A simply connected cover needs the condition) {lean="none: this library has not stated it yet"}

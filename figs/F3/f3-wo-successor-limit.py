@@ -17,8 +17,8 @@ assert [n for n, _ in PTS if n in LIMITS] == LIMITS
 assert all(a[1] < b[1] for a, b in zip(PTS, PTS[1:]))
 
 ALT = ("A line of dots from 0 up to omega times 2 plus 3. Small dots are successor ordinals. A copy of omega crowds "
-       "toward a ring marked omega, then another copy crowds toward a ring marked omega times 2, which is followed by "
-       "three more dots, marked omega times 2 plus 1, plus 2 and plus 3. The rings are the limit ordinals.")
+       "toward a ring marked omega, then another copy crowds toward a ring marked omega times 2, which is followed "
+       "by three more dots, the last one marked omega times 2 plus 3. The rings are the limit ordinals.")
 
 
 @figure("f3-wo-successor-limit", size=(FULL, 0.95), alt=ALT)

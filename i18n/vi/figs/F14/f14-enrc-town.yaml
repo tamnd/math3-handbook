@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-enrc-town.py in Vietnamese.
+alt:
+  f14-enrc-town: "Bên trái: một hình vuông có các đỉnh a ở trên bên trái, b ở trên bên phải, c ở dưới bên phải và d ở dưới bên trái. Các mũi tên đi vòng quanh nó: từ a đến b với số 2, từ b đến c với số 3, từ c đến d với số 1, từ d đến a với số 5. Hai mũi tên cong nét đứt nối a và c: từ a đến c với số 7 và từ c đến a với số 9. Bên phải: một bảng có các hàng và các cột a, b, c, d. Các hàng là 0, 2, 5, 6, rồi 9, 0, 3, 4, rồi 6, 8, 0, 1, rồi 5, 7, 10, 0. Số 5 ở hàng a, cột c và số 6 ở hàng c, cột a được tô nền."

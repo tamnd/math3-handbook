@@ -11,8 +11,7 @@ MEMBER = {n: n % 2 == 0 for n in NS}
 assert [n for n in NS if MEMBER[n]] == [0, 2, 4]
 
 ALT = ("On the left, the numbers 0 to 5 in a column under the label N. On the right, the two propositions True and "
-       "False under the label Prop. Arrows go from 0, 2 and 4 to True, in colour, and from 1, 3 and 5 to False. The "
-       "caption above says evens : Set N is the function n maps to n % 2 = 0.")
+       "False under the label Prop. Arrows go from 0, 2 and 4 to True, in colour, and from 1, 3 and 5 to False.")
 
 
 @figure("f3-stl-set-as-predicate", size=(FULL * 0.6, 2.0), alt=ALT)

@@ -2,13 +2,13 @@
 title: Symplectic manifolds, Darboux's theorem and Moser's method
 ---
 
-Push each point of the unit sphere away from the axis, at its own height, to the cylinder that touches the sphere along the equator. Cut the cylinder and unroll it. The result is a map of the earth that is badly wrong near the poles, and yet no country has a wrong area. @fig:darb-cylinder shows two regions of the sphere and their images. A flat map can keep all areas, and no flat map can keep all distances. So an area form has no local shape, and a metric has one. Is the same true for a symplectic form in dimension $4$, which is a finer object than a volume?
+Push each point of the unit sphere away from the axis, at its own height, to the cylinder that touches the sphere along the equator. Cut the cylinder and unroll it. The result is a map of the earth that is badly wrong near the poles, and yet no country has a wrong area. @fig:darb-cylinder shows two regions of the sphere and their images. A flat map can keep all areas, and no flat map can keep all distances. So an area form has no local shape, and a metric has one. Does a symplectic form in dimension $4$, which is a finer object than a volume, have a local shape?
 
 ::: figure fig:darb-cylinder {fig=g16-darb-cylinder width=0.95}
 The projection of the unit sphere to the cylinder, unrolled. A point with the longitude $\theta$ and the height $h$ goes to the point $(\theta, h)$. The two shaded regions of the sphere have the same area $\frac{\pi}{6}$, and so have their images.
 :::
 
-The answer is yes, and one method proves it. @sec:darb-opening makes the question exact. @sec:darb-examples collects the examples, with the projective spaces as the main one. @sec:darb-topology shows that the form of a closed manifold leaves a mark in the cohomology. @sec:darb-moser turns a path of forms into a flow. This is Moser's method. @sec:darb-darboux uses it at a point, and @sec:darb-volume uses it for volume forms on a whole manifold. @sec:darb-tubular uses it along a submanifold, also when a compact group acts. @sec:darb-transitive moves any point to any other point.
+The answer is no, and one method proves it. @sec:darb-opening makes the question exact. @sec:darb-examples collects the examples, with the projective spaces as the main one. @sec:darb-topology shows that the form of a closed manifold leaves a mark in the cohomology. @sec:darb-moser turns a path of forms into a flow. This is Moser's method. @sec:darb-darboux uses it at a point, and @sec:darb-volume uses it for volume forms on a whole manifold. @sec:darb-tubular uses it along a submanifold, also when a compact group acts. @sec:darb-transitive moves any point to any other point.
 
 ## Goals
 

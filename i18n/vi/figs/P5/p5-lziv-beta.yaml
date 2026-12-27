@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-lziv-beta.py in Vietnamese.
+'(a)~before the word': '(a)~trước từ này'
+'(b)~after the word': '(b)~sau từ này'
+alt:
+  p5-lziv-beta: "Hai hình trên trục từ 0 đến 1. Hình bên trái: một đường cong nét liền có hình chữ U, với độ cao 0.64 ở giữa và không bị chặn ở cả hai đầu, và một đường nét đứt nằm ngang ở độ cao 1. Hình bên phải: hai ngọn đồi ở gần đầu bên trái. Ngọn đồi nét liền có đỉnh 4.0 tại 0.07, ngọn đồi nét đứt có đỉnh 3.5 tại 0.125. Cả hai gần bằng 0 từ 0.6 trở đi."

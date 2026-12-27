@@ -24,8 +24,8 @@ assert len(parallel(M2)) == 8 and all(key(develop(M2)) in parallel(n) for n in p
 H = 1.75
 ALT = ("Left, a triangle of three points: M at the top left, N at the top right and M star at the bottom. A double "
        "arrow goes from M to N, a dashed double arrow from N to M star, and a double arrow from M to M star. Right, "
-       "(λx.xx)((λy.y)z) at the top, with double arrows to (λy.y)z((λy.y)z) and (λx.xx)z, and from it and from them "
-       "dashed double arrows to zz at the bottom, which is M star.")
+       "(λx.xx)((λy.y)z) at the top, with arrows to (λy.y)z((λy.y)z), to (λx.xx)z and straight down to zz at the "
+       "bottom, which is M star. Dashed arrows go from the two middle terms to zz.")
 
 
 def double(c, p, q, **kw):

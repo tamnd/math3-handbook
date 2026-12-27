@@ -17,8 +17,8 @@ for bits in product([False, True], repeat=len(PAIRS)):
     line3 = any(all(not P[x, y] for y in D) for x in D)
     assert line1 == line2 == line3
 
-ALT = ("Three lines stacked from top to bottom. Top: not, for all x, there exists y, P of x and y. Middle: there exists "
-       "x, not, there exists y, P. Bottom: there exists x, for all y, not P. Curved arrows show the sign not jumping "
+ALT = ("Three lines stacked from top to bottom. Top: not, for all x, there exists y, P of x and y. Middle: there "
+       "exists x, not, there exists y, P. Bottom: there exists x, for all y, not P. Arrows show the sign not jumping "
        "over one quantifier at each step, and the quantifier it jumps over is highlighted and changed.")
 
 LINES = [

@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-hmsg-birthday.py in Vietnamese.
+'$\text{mean } 82\,138$': '$\text{trung bình } 82\,138$'
+alt:
+  c9-hmsg-birthday: "Một đường cong hình chữ S: xác suất có một va chạm trong n lần thử 32 bit, với n từ 0 đến 250000. Đường cong gần 0 cho tới 20000 lần thử, vượt qua một nửa tại 77164 lần thử, và gần 1 sau 200000 lần thử. Một đường cong nét đứt, là cận n(n-1)/2N, nằm phía trên đường cong kia và đạt 1 tại khoảng 92700 lần thử. Một đường thẳng đứng nét chấm đánh dấu giá trị trung bình, 82138 lần thử."

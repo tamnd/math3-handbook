@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-enrc-base.py in Vietnamese.
+'(a)~a lax functor': '(a)~một hàm tử lỏng'
+'(b)~the square root': '(b)~căn bậc hai'
+alt:
+  f14-enrc-base: "Hai biểu đồ có cùng hình dạng. Bên trái: hàng trên là một mũi tên M từ bc nhân ab đến ac. Hàng dưới là một mũi tên phi từ F(bc) nhân F(ab) đến F(bc nhân ab), rồi một mũi tên F(M) đến F(ac). Các mũi tên nét đứt F đi từ hàng trên xuống hàng dưới. Bên phải: hàng trên nói rằng 16 + 9 ít nhất bằng 25, và hàng dưới nói rằng 4 + 3 ít nhất bằng căn bậc hai của 16 + 9, và căn này ít nhất bằng 5. Các mũi tên nét đứt có dấu căn đi xuống."

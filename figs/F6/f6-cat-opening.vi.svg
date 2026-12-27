@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.19pt" height="74.2pt" viewBox="0 0 374.19 74.2">
 <!-- figure f6-cat-opening from figs/F6/f6-cat-opening.py, function opening; fig:cat-opening -->
-<metadata id="m3-figure">{"name": "f6-cat-opening", "source": "figs/F6/f6-cat-opening.py", "function": "opening", "labels": ["fig:cat-opening"], "sha256": "a03028d3a56a888546c5286c4144350a249e76f80075469e7ba4802db997b411", "alt": "Four small diagrams side by side. (a) S goes into F of S, S goes into G by f, and a dashed arrow from F of S to G. (b) R goes into R of x, R goes into S by phi, and a dashed arrow from R of x to S sends x to s. (c) Z on top with arrows f and g down to X and Y, and a dashed arrow from Z to X times Y, which has the projections to X and Y. (d) a and b at the bottom, with arrows up to a join b and to c, and a dashed arrow from a join b to c."}</metadata>
+<metadata id="m3-figure">{"name": "f6-cat-opening", "source": "figs/F6/f6-cat-opening.py", "function": "opening", "labels": ["fig:cat-opening"], "sha256": "1ec75be16049c27ded1182b4e50f76ee020af7c51e84418d1c197aaeca98d2f2", "alt": "Four small diagrams side by side. (a) S goes into F of S, S goes into G by f, and a dashed arrow from F of S to G. (b) R goes into R of x, R goes into S by phi, and a dashed arrow from R of x to S sends x to s. (c) Z on top with arrows f and g down to X and Y, and a dashed arrow from Z to X times Y, which has the projections to X and Y. (d) a, a join b and b in a row at the bottom, with arrows from a and from b to a join b and up to c, and a dashed arrow up from a join b to c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

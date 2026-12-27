@@ -1,0 +1,7 @@
+# The labels of figs/F14/f14-enrc-weights.py in Vietnamese.
+'limit 5': 'giới hạn 5'
+'limit 3': 'giới hạn 3'
+'(a)~no allowances': '(a)~không có phần miễn phí'
+'(b)~allowances 1, 4, 0': '(b)~các phần miễn phí 1, 4, 0'
+alt:
+  f14-enrc-weights: "Hai đồ thị với x từ 0 đến 6 và chi phí từ 0 đến 5. Bên trái: ba đường mảnh đi xuống với hệ số góc trừ 1 từ các độ cao 2, 5 và 3 tại x = 0 và chạm 0 tại x = 2, x = 5 và x = 3. Đường đậm phủ lên đường cao nhất trong ba đường và chạm 0 tại giới hạn 5. Bên phải: một đường mảnh đi xuống từ độ cao 3 đến 0 tại x = 3, còn hai đường mảnh trùng nhau và đi xuống từ độ cao 1 đến 0 tại x = 1. Đường đậm phủ lên đường cao nhất và chạm 0 tại giới hạn 3."

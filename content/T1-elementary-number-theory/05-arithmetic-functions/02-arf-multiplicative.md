@@ -75,6 +75,9 @@ $$
 By @thm:arf-multiplicative-sum each function is multiplicative, so it is enough to take $n = p^a$. Its divisors are $p^j$ for $0 \leq j \leq a$. There are $a + 1$ of them, and the sum of their $k$-th powers is the geometric sum $1 + p^k + \dots + p^{ka} = (p^{k(a+1)} - 1)/(p^k - 1)$.
 :::
 
+::: lean prop:arf-tau-sigma-formulas
+:::
+
 @fig:arf-divisor-lattice shows why the sum factors. The divisors of $72 = 2^3 \cdot 3^2$ form a grid, a row for each power of 3. Each row is a power of 3 times the row $1, 2, 4, 8$, so the rows add up to $15$, $45$ and $135$, and $\sigma(72) = 15 \cdot (1 + 3 + 9) = 195$.
 
 ::: figure fig:arf-divisor-lattice {fig=t1-arf-divisor-lattice width=0.7}

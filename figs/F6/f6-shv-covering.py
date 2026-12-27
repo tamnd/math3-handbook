@@ -31,9 +31,10 @@ lifts = [round(s(n, ARC[0]) - s(0, ARC[0])) for n in range(-3, 4)]
 assert lifts == list(range(-3, 4)) and len(set(lifts)) == 7       # distinct n give distinct sections
 
 ALT = ("Left: an ellipse, the circle seen at an angle, and above it a helix that winds around it three times. A "
-       "highlighted arc on the ellipse has three highlighted pieces of the helix above it, one on each turn. "
-       "Right: a box with the angle from 0 to 2 pi on the horizontal axis and parallel slanted lines, the graphs "
-       "of theta over 2 pi plus n. Over an interval of angles, three short pieces of these lines are highlighted.")
+       "highlighted arc on the ellipse has three highlighted pieces of the helix above it, one on each turn. Right: "
+       "a pair of axes with the angle from 0 to 2 pi on the horizontal axis and three parallel slanted lines, the "
+       "graphs of theta over 2 pi plus n. Over an interval of angles, three short pieces of these lines are "
+       "highlighted.")
 
 
 def proj(t, h=0.55):

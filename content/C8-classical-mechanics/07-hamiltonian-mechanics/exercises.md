@@ -81,3 +81,6 @@ Carry $2000$ points of the circle about $(0, 1.4)$ with the radius $0.5$ by the 
 ::: exercise exr:hmec-lean {level=2 lean=true}
 In Mathlib the group `Matrix.symplecticGroup` consists of the matrices $A$ with $AJA^{\mathsf T} = J$. Prove in Lean that the determinant of such a real matrix is a unit. For $2 \times 2$ matrices with $A^{\mathsf T}JA = J$, prove that the determinant is $1$.
 :::
+
+::: lean exr:hmec-lean
+:::

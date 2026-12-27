@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm tác động lên Q"
 source: content/C8-classical-mechanics/05-symmetry-noether/02-symn-actions.md
-source_hash: "6efed370"
+source_hash: "6c86010b"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ và $h_s$ là dòng của $X$. Nếu một nhóm Lie $G$ tác động lên $Q$ v
 
 Nhiều trường có một dòng chỉ xác định trong thời gian ngắn, hoặc chỉ trên một phần của $Q$. Với chúng ta cần dạng vô cùng bé của điều kiện. Trong một bản đồ, đặt $X = \sum_i X^i\,\partial/\partial q^i$.
 
-::: lemma lem:symn-infinitesimal (Điều kiện vô cùng bé)
+::: lemma lem:symn-infinitesimal (Điều kiện vô cùng bé) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $h_s$ là dòng của $X$, xác định với các điểm và các thời điểm mà nó tồn tại. Khi đó $L \circ Th_s = L$ ở mọi nơi $h_s$ xác định, khi và chỉ khi trong mỗi bản đồ tự nhiên
 $$ \sum_i X^i\frac{\partial L}{\partial q^i} + \sum_{i,j}\frac{\partial X^i}{\partial q^j}v^j\frac{\partial L}{\partial v^i} = 0 . $$ {#eq:symn-infinitesimal}
 :::

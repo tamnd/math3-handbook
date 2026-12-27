@@ -10,6 +10,9 @@ This section proves that the collapse of one edge of a graph is a homotopy equiv
 Let $A \subseteq X$. The pair $(X, A)$ has the **homotopy extension property** when for each map $f \colon X \to Y$ and each homotopy $H \colon A \times I \to Y$ with $H_0 = f$ on $A$, there is a homotopy $F \colon X \times I \to Y$ with $F_0 = f$ and $F = H$ on $A \times I$.
 :::
 
+::: lean def:htpy-hep
+:::
+
 So a homotopy of the part $A$ can be extended to a homotopy of the whole, if its start already extends. When $A$ is closed, the sets $X \times \{ 0 \}$ and $A \times I$ are closed in $X \times I$, and $f$ and $H$ together form one map $h$ on their union, by the pasting lemma. The property then asks for an extension of $h$ to $X \times I$.
 
 ::: lemma lem:htpy-hep-retraction (The property by a retraction) {lean="none: this library has not stated it yet"}

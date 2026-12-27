@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.6pt" height="162.07pt" viewBox="0 0 347.6 162.07">
-<!-- figure n23-gmfn-erfc from figs/N23/n23-gmfn-erfc.py, function erfc; no label -->
-<metadata id="m3-figure">{"name": "n23-gmfn-erfc", "source": "figs/N23/n23-gmfn-erfc.py", "function": "erfc", "labels": [], "sha256": "9c9330581df21ffdd545a64c5122678c77a1dbfe91a8a839f94bb12b28f66e3d", "alt": "Hai hình. Hình bên trái: lôgarit cơ số 10 của erfc và của hai cận, với x giữa 0.3 và 4. Cả ba đường cong đi xuống tới khoảng -8; đường của cận dưới bắt đầu ở gần -0.6 và lúc đầu hơi đi lên. Các đường cong nét đứt nằm trên và dưới đường cong nét liền, và từ x = 2 trở đi ba đường nằm sát nhau. Hình bên phải: các thương của hai cận chia cho erfc. Một đường cong giảm dần về 1 từ phía trên, và một đường cong tăng dần lên 1 từ phía dưới."}</metadata>
+<!-- figure n23-gmfn-erfc from figs/N23/n23-gmfn-erfc.py, function erfc; fig:gmfn-erfc -->
+<metadata id="m3-figure">{"name": "n23-gmfn-erfc", "source": "figs/N23/n23-gmfn-erfc.py", "function": "erfc", "labels": ["fig:gmfn-erfc"], "sha256": "9c9330581df21ffdd545a64c5122678c77a1dbfe91a8a839f94bb12b28f66e3d", "alt": "Hai hình. Hình bên trái: lôgarit cơ số 10 của erfc và của hai cận, với x giữa 0.3 và 4. Cả ba đường cong đi xuống tới khoảng -8; đường của cận dưới bắt đầu ở gần -0.6 và lúc đầu hơi đi lên. Các đường cong nét đứt nằm trên và dưới đường cong nét liền, và từ x = 2 trở đi ba đường nằm sát nhau. Hình bên phải: các thương của hai cận chia cho erfc. Một đường cong giảm dần về 1 từ phía trên, và một đường cong tăng dần lên 1 từ phía dưới."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

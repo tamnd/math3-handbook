@@ -68,6 +68,9 @@ Use @alg:omap-lebesgue.
 In Lean with Mathlib, let `E` and `F` be real Banach spaces, and let `T : E →L[ℝ] F` be onto. Prove `IsOpenMap T`, as in @thm:omap-open-mapping. Then let `T` be one to one too, and build `S : F →L[ℝ] E` with `T (S y) = y` for all `y`, as in @thm:omap-bounded-inverse.
 :::
 
+::: lean exr:omap-lean
+:::
+
 ::: exercise exr:omap-open-from-inverse {level=3}
 Assume part 1 of @thm:omap-bounded-inverse, and deduce @thm:omap-open-mapping. Let $T \in B(X, Y)$ be onto, and let $M$ be its kernel.
 

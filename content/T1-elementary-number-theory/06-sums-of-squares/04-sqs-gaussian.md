@@ -44,6 +44,9 @@ N(\rho) = |\alpha / \beta - \kappa|^2 \, N(\beta) = \bigl( (s - m)^2 + (t - n)^2
 $$
 :::
 
+::: lean prop:sqs-gaussian-division
+:::
+
 The quotient $\kappa$ is the lattice point nearest to $\alpha / \beta$, as in @fig:sqs-gaussian-division.
 
 ::: figure fig:sqs-gaussian-division {fig=t1-sqs-gaussian-division width=0.6}
@@ -64,7 +67,7 @@ The result $\gamma$ is a gcd of $\alpha$ and $\beta$: it divides both, and each 
 
 ## The Gaussian primes
 
-::: theorem thm:sqs-gaussian-primes (The Gaussian primes)
+::: theorem thm:sqs-gaussian-primes (The Gaussian primes) {lean="none: this library has the rational primes that stay prime in the Gaussian integers, but not the list of all Gaussian primes up to units"}
 Up to units, the Gaussian primes are:
 
 - $1 + i$, of norm 2;

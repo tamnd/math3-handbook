@@ -14,6 +14,9 @@ There is no retraction of $D^2$ onto its boundary circle $S^1$.
 Let $i \colon S^1 \to D^2$ be the inclusion and suppose that $r \colon D^2 \to S^1$ is a retraction. Then $r_* i_* = \mathrm{id}$ on $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$, by @sec:fgrp-functor. But $i_*$ goes to $\pi_1(D^2, (1, 0))$, which is trivial by @ex:fgrp-convex. So $r_* i_*$ is trivial, and $\mathbb{Z}$ is not the trivial group.
 :::
 
+::: lean cor:fgrp-no-retraction
+:::
+
 This settles three claims of earlier volumes. G1 states after the Tietze theorem (@thm:ury-tietze) that the identity of $S^1$ has no extension to a map from $D^2$ onto $S^1$. F6 states that the inclusion $S^1 \to D^2$ is a monomorphism of $\mathsf{Top}$ that does not split. Chapter 1 states that $S^1$ is not a retract of $D^2$. By @prop:htpy-nullhomotopic-extends the identity of $S^1$ is not nullhomotopic, which @thm:fgrp-circle gave as well.
 
 ## Fixed points
@@ -56,6 +59,9 @@ Each polynomial $g(z) = z^n + c_{n-1} z^{n-1} + \dots + c_1 z + c_0$ with comple
 Suppose that $g$ has no root. For $\rho \ge 0$ let $\gamma_\rho(s) = g(\rho e^{2\pi i s})$, a loop in $\mathbb{C} \setminus \{ 0 \}$. Let $R > 1$ and $R > |c_0| + \dots + |c_{n-1}|$. The map $(s, t) \mapsto \gamma_{tR}(s) / |\gamma_{tR}(s)|$ satisfies the condition of @lem:fgrp-degree-homotopy, so $\deg \gamma_R = \deg \gamma_0 = 0$, since $\gamma_0$ is constant. Now put $g_t(z) = z^n + t (c_{n-1} z^{n-1} + \dots + c_0)$ for $t \in I$. For $|z| = R$,
 $$ |c_{n-1} z^{n-1} + \dots + c_0| \le (|c_{n-1}| + \dots + |c_0|) R^{n-1} < R^n = |z^n| , $$
 so $g_t$ has no root on the circle $|z| = R$. By @lem:fgrp-degree-homotopy again, the loop $\gamma_R = g_1(R e^{2\pi i s})$ has the degree of $g_0(R e^{2\pi i s}) = R^n e^{2\pi i n s}$, which is $\deg \omega_n = n$. So $n = 0$, a contradiction.
+:::
+
+::: lean cor:fgrp-algebra
 :::
 
 The proof counts how often the image of a large circle winds round $0$. S23 proves the theorem with the least value of $|g|$ (@thm:fta-fundamental), and N5 proves it with Liouville's theorem.

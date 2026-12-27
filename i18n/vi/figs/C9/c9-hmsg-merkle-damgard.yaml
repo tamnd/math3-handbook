@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-hmsg-merkle-damgard.py in Vietnamese.
+alt:
+  c9-hmsg-merkle-damgard: "Hai chuỗi hộp có ghi h, chuỗi này nằm trên chuỗi kia, cả hai đều bắt đầu tại IV. Các khối x1, x2, x3 đi vào các hộp ở trên từ phía trên, và các khối x'1, x'2, x'3 đi vào các hộp ở dưới từ phía dưới. Các giá trị chuỗi là z1, z2 ở trên và z'1, z'2 ở dưới. Hộp thứ ba của cả hai chuỗi được tô màu: đầu ra của hai hộp này là cùng một giá trị z3 = z'3, và từ đó một chuỗi chung nhận khối độ dài L và cho H(x) = H(x')."

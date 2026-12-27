@@ -78,9 +78,9 @@ LABELS = [r"D.\mathrm{rec}\,F\,\delta\,\delta", r"F\,\omega\,H\,\delta", r"(\lam
 
 H = 1.9
 ALT = ("Four terms on a cycle, joined by arrows: D.rec F delta delta goes by an iota step to F omega H delta, then "
-       "by a beta step to (lambda h. omega) H delta, then by a beta step to omega delta, then by a beta step back "
-       "to D.rec F delta delta. Below, the definitions: F is lambda f. lambda h. f, omega is lambda x. D.rec F x x, "
-       "delta is lam omega, and H is lambda y. D.rec F (omega y).")
+       "by a beta step to (lambda h. omega) H delta, then by a beta step to omega delta, then by a beta step back to "
+       "D.rec F delta delta. On the right, the definitions: F is lambda f. lambda h. f, omega is lambda x. D.rec F x "
+       "x, delta is lam omega, and H is lambda y. D.rec F (omega y).")
 
 
 @figure("f7-indt-negative", size=(FULL, H), alt=ALT)

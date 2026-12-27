@@ -1,7 +1,7 @@
 ---
 title: "Tích phân đầu và định lý Poisson"
 source: content/C8-classical-mechanics/08-canonical-transformations/03-cano-integrals.md
-source_hash: "10a1b969"
+source_hash: "61cc9385"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một tích phân đầu là một hàm không đổi dọc theo mỗi nghiệm.
 
 ## Tốc độ biến thiên
 
-::: proposition prop:cano-first-integral (Tốc độ biến thiên dọc theo một dòng)
+::: proposition prop:cano-first-integral (Tốc độ biến thiên dọc theo một dòng) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $H$ và $f$ là các hàm trơn trên $\mathbb{R} \times N$, tức là các hàm của $(t, z)$. Dọc theo mỗi nghiệm $z(t)$ của các phương trình Hamilton ứng với $H$,
 $$ \frac{d}{dt}f(t, z(t)) = \Bigl( \frac{\partial f}{\partial t} + \{f, H\} \Bigr)(t, z(t)) . $$ {#eq:cano-rate}
 Ở đây móc được lấy tại một thời điểm cố định. Vậy $f$ không đổi dọc theo mọi nghiệm khi và chỉ khi $\partial f/\partial t + \{f, H\} = 0$. Nếu $f$ và $H$ không phụ thuộc $t$, thì $f$ là một [[first-integral|tích phân đầu]] của $X_H$ khi và chỉ khi $\{f, H\} = 0$.
@@ -22,7 +22,7 @@ Quy tắc dây chuyền cho $\partial f/\partial t + df(X_H)$, và $df(X_H) = \{
 
 Điều kiện $\{f, H\} = 0$ là đối xứng. Nếu $f$ là một tích phân đầu ứng với $H$, thì $H$ là một tích phân đầu ứng với $f$: dòng của $X_f$ giữ nguyên năng lượng. Đây là một dạng khác của mối liên hệ giữa đối xứng và tích phân đầu trong @thm:symn-noether.
 
-::: theorem thm:cano-poisson-theorem (Định lý Poisson)
+::: theorem thm:cano-poisson-theorem (Định lý Poisson) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $f$ và $g$ không đổi dọc theo mọi nghiệm ứng với $H$, trong đó $f$, $g$ và $H$ có thể phụ thuộc $t$. Khi đó $\{f, g\}$ không đổi dọc theo mọi nghiệm.
 :::
 

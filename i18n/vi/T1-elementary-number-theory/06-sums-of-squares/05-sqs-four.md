@@ -1,7 +1,7 @@
 ---
 title: Bốn bình phương
 source: content/T1-elementary-number-theory/06-sums-of-squares/05-sqs-four.md
-source_hash: "785a8969"
+source_hash: "133d6099"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$
 
 ::: proof
 Khai triển vế phải. Các bình phương cho 16 tích $a^2 w^2, a^2 x^2, \dots, d^2 z^2$ của vế trái. Mỗi số hạng trong 24 số hạng chéo, chẳng hạn $2 aw \cdot bx$ trong bình phương thứ nhất, xuất hiện thêm một lần nữa với dấu ngược lại, ở đây là $-2 ax \cdot bw$ trong bình phương thứ hai. Vậy các số hạng chéo triệt tiêu nhau.
+:::
+
+::: lean prop:sqs-euler-identity
 :::
 
 Vậy tích của các tổng bốn bình phương là một tổng bốn bình phương. Vì $1 = 1^2 + 0^2 + 0^2 + 0^2$ và $2 = 1^2 + 1^2 + 0^2 + 0^2$, ta chỉ cần xét các số nguyên tố lẻ.

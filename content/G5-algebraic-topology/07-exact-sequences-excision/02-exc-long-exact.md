@@ -36,6 +36,9 @@ At $H_n(C_\bullet)$: if $c = j(b)$ with $b$ a cycle, then $\partial b = 0 = i(0)
 At $H_{n-1}(A_\bullet)$: $i_* \partial [c] = [i(a)] = [\partial b] = 0$. Conversely, let $a$ be a cycle with $i(a) = \partial b$. Then $c = j(b)$ is a cycle, since $\partial c = j(i(a)) = 0$, and $\partial [c] = [a]$ by @eq:exc-connecting.
 :::
 
+::: lean thm:exc-long-exact
+:::
+
 The sequence of part 1 is the **long exact sequence in homology** of the short exact sequence. Part 2 says that a map of short exact sequences gives a map of long exact sequences in which each square commutes.
 
 ## The five lemma
@@ -52,6 +55,9 @@ In this situation, if $f_1$ is onto, $f_2$ and $f_4$ are isomorphisms and $f_5$ 
 Injective: let $x \in A_3$ with $f_3(x) = 0$. Then $f_4(\alpha_3 x) = \beta_3 f_3(x) = 0$, so $\alpha_3 x = 0$, and $x = \alpha_2 y$ for some $y \in A_2$. Now $\beta_2 f_2(y) = f_3(x) = 0$, so $f_2(y) = \beta_1 z$ with $z \in B_1$, and $z = f_1(w)$ since $f_1$ is onto. Then $f_2(\alpha_1 w) = \beta_1 f_1(w) = f_2(y)$, so $y = \alpha_1 w$, since $f_2$ is injective. So $x = \alpha_2 \alpha_1 w = 0$.
 
 Onto: let $z \in B_3$. Since $f_4$ is onto, $\beta_3 z = f_4(y)$ for some $y \in A_4$. Then $f_5(\alpha_4 y) = \beta_4 \beta_3 z = 0$, so $\alpha_4 y = 0$, and $y = \alpha_3 x$ for some $x \in A_3$. Now $\beta_3 (z - f_3(x)) = f_4(y) - f_4(\alpha_3 x) = 0$. So $z - f_3(x) = \beta_2 u$ with $u \in B_2$, and $u = f_2(v)$ since $f_2$ is onto. Then $f_3(x + \alpha_2 v) = f_3(x) + \beta_2 f_2(v) = z$.
+:::
+
+::: lean prop:exc-five-lemma
 :::
 
 The first half of the proof uses only that $f_1$ is onto and that $f_2$ and $f_4$ are injective. The second half uses only that $f_2$ and $f_4$ are onto and that $f_5$ is injective. In most uses, all four outer maps are isomorphisms.

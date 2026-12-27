@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/03-noetherian-artinian/exercises.md
-source_hash: "2dd2b6a8"
+source_hash: "caa20dc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,4 +92,7 @@ example (R : Type*) [CommRing R] :
     IsArtinianRing R ↔ IsNoetherianRing R ∧ Ring.KrullDimLE 0 R := by
   sorry
 ```
+:::
+
+::: lean exr:nart-lean
 :::

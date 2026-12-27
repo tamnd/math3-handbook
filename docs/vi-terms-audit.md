@@ -4988,8 +4988,8 @@ Words that need a choice:
 | quantifier block; alternation | khối lượng từ; sự luân phiên |
 | gate; input gate; fan-in; circuit; uniform family | cổng; cổng đầu vào; số đầu vào của cổng; mạch; họ mạch đều. Chu trình stays for a cycle or circuit of a graph |
 | literal; clause; satisfiable; assignment | literal; mệnh đề tuyển, as in D12; thỏa được; phép gán |
-| gadget; junction | khối ghép, as in D12; khối nối |
-| matching; perfect matching; cycle cover | cặp ghép; cặp ghép hoàn hảo; phủ bằng chu trình |
+| gadget; junction | khối ghép, as in D12; chỗ nối |
+| matching; perfect matching; cycle cover | cặp ghép; cặp ghép hoàn hảo; phủ chu trình |
 | permanent; determinant | vĩnh thức; định thức |
 | vertex, edge, loop, parallel edges; walk; random walk | đỉnh, cạnh, khuyên, cạnh song song; hành trình; bước ngẫu nhiên |
 | expander; expansion; second eigenvalue; spectral gap | đồ thị giãn nở; độ giãn nở; trị riêng thứ hai; khe phổ |
@@ -5027,6 +5027,9 @@ Words that need a choice:
 | snapshot (of a circuit simulation); band, pattern, selection (in Lupanov's circuit) | ảnh tức thời; dải, mẫu, phép chọn |
 | leaf, term (of a formula); gain (of a rotation) | lá, hạng tử; độ lợi |
 | tally set; commutator; disjoint transpositions | tập đơn ký hiệu; hoán tử, as in A3; các phép đổi chỗ rời nhau |
+| term (of a DNF); disjunctive normal form; hit (of a sample) | số hạng; dạng chuẩn tuyển; lần trúng |
+| cycle cover; variable graph, clause graph; true cycle, false cycle | phủ chu trình; đồ thị của biến, đồ thị của mệnh đề tuyển; chu trình đúng, chu trình sai |
+| random equation; approximate counting, exact counting | phương trình ngẫu nhiên; đếm gần đúng, đếm chính xác |
 
 Terms that the plan homes, by chapter:
 
@@ -5058,9 +5061,9 @@ Terms that the plan homes, by chapter:
 | 6 | class NC; class AC⁰; branching program | lớp NC; lớp AC⁰; chương trình rẽ nhánh |
 | 6 | Nisan-Wigderson generator | bộ sinh Nisan-Wigderson |
 | 7 | class #P; parsimonious reduction; #P-complete | lớp #P; phép quy dẫn bảo toàn số nghiệm; #P-đầy đủ |
-| 7 | permanent of a matrix; Valiant's theorem on the permanent | vĩnh thức của một ma trận; định lý Valiant về vĩnh thức |
+| 7 | permanent of a matrix; Valiant's theorem on the permanent | vĩnh thức của ma trận; định lý Valiant về vĩnh thức |
 | 7 | Valiant-Vazirani theorem; class ⊕P; Toda's theorem | định lý Valiant-Vazirani; lớp ⊕P; định lý Toda |
-| 7 | fully polynomial randomized approximation scheme; downward self-reducible | sơ đồ xấp xỉ ngẫu nhiên hóa hoàn toàn đa thức; tự quy dẫn xuống dưới |
+| 7 | fully polynomial randomized approximation scheme; downward self-reducible | sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ; tự quy dẫn xuống dưới |
 | 8 | qubit; quantum state; quantum measurement; entangled state | qubit; trạng thái lượng tử; phép đo lượng tử; trạng thái vướng víu |
 | 8 | no-cloning theorem; quantum gate; quantum circuit; class BQP | định lý không sao chép; cổng lượng tử; mạch lượng tử; lớp BQP |
 | 8 | Simon's problem; quantum query; hybrid lower bound for quantum search; forrelation | bài toán Simon; câu hỏi lượng tử; cận dưới lai cho tìm kiếm lượng tử; tương quan Fourier (forrelation) |
@@ -5283,7 +5286,7 @@ Terms that the plan homes, by chapter:
 | 5 | uniquely decodable code; McMillan's inequality; Sardinas-Patterson test | mã giải mã được duy nhất; bất đẳng thức McMillan; phép thử Sardinas-Patterson |
 | 5 | Shannon code; Shannon-Fano-Elias code; arithmetic code | mã Shannon; mã Shannon-Fano-Elias; mã số học |
 | 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
-| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | hàm ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
+| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
 | 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
 | 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
 | 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
@@ -5366,6 +5369,17 @@ Words that need a choice:
 | squared loss; absolute loss; total squared error | tổn thất bình phương; tổn thất tuyệt đối; tổng sai số bình phương |
 | positive part (of the James-Stein rule); shrunken value | phần dương; giá trị đã co lại |
 | location family; repeated play; round | họ vị trí; chơi lặp lại; vòng |
+| information conditions; score of a statistic | các điều kiện thông tin; hàm điểm của một thống kê |
+| best unbiased at a point; efficient (attains the bound) | không chệch tốt nhất tại điểm đó; hiệu quả |
+| foot of the perpendicular; zero estimator | chân đường vuông góc; ước lượng không chệch của số 0 |
+| difference quotient; central difference | tỉ số sai phân; sai phân trung tâm |
+| dominating integrable function; chi-squared distance | hàm khả tích trội; khoảng cách khi bình phương |
+| cosine prior; information in the prior | tiên nghiệm cosin; thông tin trong tiên nghiệm |
+| Gini's mean difference; signed-rank statistic; degenerate | độ sai khác trung bình Gini; thống kê hạng có dấu; suy biến |
+| batch; mean squares; balanced one-way layout | lô; các bình phương trung bình; mô hình một nhân tố cân bằng |
+| restricted maximum likelihood (REML) | hợp lý cực đại hạn chế, with the English at its first use; waits for a native reader (#2560) |
+| shape; scale; trigamma function; jackknife | tham số hình dạng; tham số tỉ lệ; hàm trigamma; phương pháp jackknife |
+| draws (of a simulation); log-density | giá trị rút; lôgarit của mật độ |
 
 Terms that the plan homes, by chapter:
 
@@ -5500,14 +5514,28 @@ Terms that the plan homes, by chapter:
 | 5 | braided monoidal functor; Yang-Baxter equation; bicharacter of an abelian group | hàm tử monoidal bện; phương trình Yang-Baxter; song đặc trưng của nhóm abel |
 | 5 | braid group; braid category; super vector space | nhóm bện; phạm trù các bện; siêu không gian vectơ |
 | 5 | commutative monoid object; Markov category; Drinfeld center | vật vị nhóm giao hoán; phạm trù Markov; tâm Drinfeld |
+| 5 | swap, to exchange; double crossing; to cross over; in front, behind | phép đổi chỗ, đổi chỗ; chỗ giao cắt làm hai lần; đi qua phía trên; phía trước, phía sau. Hoán đổi stays the word for the interchange law |
+| 5 | braid relations; exponent sum; coloured braid; formal composite | các quan hệ bện; tổng số mũ; bện có màu; hợp thành hình thức |
+| 5 | loop (Artin action); base point; faithful action; braided equivalence | vòng dây; điểm gốc; tác động trung thành; tương đương bện |
+| 5 | categorical product; copy map, delete map; deterministic morphism | một tích trong phạm trù; ánh xạ sao chép, ánh xạ xóa; cấu xạ tất định |
+| 5 | half braiding; coset; centralizer | nửa phép bện; lớp kề; tâm hóa tử, as in A3 |
 | 6 | dual object; rigid category; tensor category | vật đối ngẫu; phạm trù cứng; phạm trù tensor |
 | 6 | compact closed category; invertible object | phạm trù đóng compact; vật khả nghịch |
 | 6 | pivotal category; spherical category | phạm trù pivotal; phạm trù cầu |
 | 6 | categorical trace; categorical dimension; Temperley-Lieb category | vết phạm trù; số chiều phạm trù; phạm trù Temperley-Lieb |
+| 6 | planar matching; normal word; block (of a word); dualizable (object, module) | cặp ghép phẳng, with cặp ghép as in C4; từ dạng chuẩn, as dạng chuẩn in Chapter 2, since chuẩn tắc is also canonical; khối; có đối ngẫu, and môđun có đối ngẫu for a dualizable module |
 | 7 | enriched category; enriched functor; enriched natural transformation | phạm trù làm giàu; hàm tử làm giàu; phép biến đổi tự nhiên làm giàu |
 | 7 | change of enrichment; Lawvere metric space | phép đổi phạm trù làm giàu; không gian mêtric Lawvere |
 | 7 | tensored category; cotensored category | phạm trù có tensor; phạm trù có đối tensor |
 | 7 | weighted limit; Cauchy complete category | giới hạn có trọng; phạm trù đầy đủ Cauchy |
+| 7 | $\mathcal{V}$-category; $\mathcal{V}$-functor; $\mathcal{V}$-natural transformation | $\mathcal{V}$-phạm trù; $\mathcal{V}$-hàm tử; phép biến đổi $\mathcal{V}$-tự nhiên |
+| 7 | base; change of base | cơ sở; đổi cơ sở, phép đổi cơ sở |
+| 7 | tensor, cotensor (of an object $b$ with $X$); transformation of shape $X$ | tensor, đối tensor của $b$ với $X$; phép biến đổi có hình dạng $X$ |
+| 7 | weight; $\phi$-cone; allowance (of a weight, in distances) | trọng; $\phi$-nón; phần miễn phí |
+| 7 | conical limit; conical product; conical equalizer | giới hạn theo nón, and at the definition giới hạn theo nón (conical limit); tích theo nón; bộ cân bằng theo nón. No firm source, waits for a native reader (#2560) |
+| 7 | adjoint pair (on a space); to represent a pair; Cauchy completeness | cặp liên hợp; biểu diễn một cặp; tính đầy đủ Cauchy |
+| 7 | non-expanding map; one-way line; fully faithful (enriched functor) | ánh xạ không giãn; đường thẳng một chiều; đầy đủ và trung thành |
+| 7 | truth value; reach (a change of base) | giá trị chân lý; khả năng đi đến |
 | 8 | co-Yoneda lemma; tensor product of functors | bổ đề đối Yoneda; tích tensor của các hàm tử |
 | 8 | profunctor; Karoubi envelope; Day convolution | profunctor; bao Karoubi; tích chập Day |
 | 8 | splitting (of an idempotent); copower; to glue, gluing rule | cách chẻ, and the verb chẻ ra; đối tích của các bản sao; dán, quy tắc dán |
@@ -5550,6 +5578,7 @@ Words of the running text:
 | module endofunctor; structure map; value at the unit | tự hàm tử môđun; ánh xạ cấu trúc; giá trị tại vật đơn vị |
 | standard map; iterated structure map; exchange map | ánh xạ tiêu chuẩn; ánh xạ cấu trúc lặp; ánh xạ đổi chỗ |
 | normalization (a method of proof); proof assistant; tactic | chuẩn hóa; trợ lý chứng minh; chiến thuật |
+| square (of a town); one-way street; detour; gap (in a space) | quảng trường; đường một chiều; đường vòng; chỗ trống |
 
 Chapter titles: 1 Phạm trù monoidal từ không gian vectơ, tập hợp và hàm tử; 2 Định lý nhất quán của Mac Lane; 3 Biểu đồ dây và vì sao chúng đúng; 4 Vị nhóm, môđun và đại số Hopf trong một phạm trù monoidal; 5 Phạm trù monoidal bện, phạm trù monoidal đối xứng và nhóm bện; 6 Phạm trù đóng, cứng và pivotal; 7 Phạm trù làm giàu; 8 Mút, đối mút, profunctor và tích chập Day; 9 Phạm trù biểu diễn của nhóm và đại số Hopf; 10 Phép dựng lại Tannaka cho nhóm hữu hạn; 11 Phạm trù Tannaka và phép dựng lại các lược đồ nhóm afin; 12 Định lý Deligne về phạm trù tensor trong đặc số không.
 
@@ -5706,7 +5735,7 @@ Terms that the plan homes, by chapter:
 |---|---|---|
 | 1 | resolvent kernel; iterated kernel; Volterra kernel with a weak singularity | nhân giải; nhân lặp; nhân Volterra kỳ dị yếu |
 | 1 | Mittag-Leffler function; comparison principle for Volterra equations; Volterra equation of the first kind | hàm Mittag-Leffler; nguyên lý so sánh cho phương trình Volterra; phương trình Volterra loại một |
-| 1 | theorem of Paley and Wiener on Volterra equations; renewal density | định lý Paley-Wiener về phương trình Volterra; mật độ đổi mới |
+| 1 | Paley-Wiener theorem for Volterra equations; renewal density | định lý Paley-Wiener về phương trình Volterra; mật độ đổi mới |
 | 2 | degenerate kernel; kernel with a weak singularity; transposed kernel | nhân suy biến; nhân kỳ dị yếu; nhân chuyển vị |
 | 2 | characteristic value of a kernel; Hadamard's inequality for determinants | giá trị đặc trưng của một nhân; bất đẳng thức Hadamard cho định thức |
 | 2 | Fredholm determinant; Fredholm's first minor; regularized determinant | định thức Fredholm; định thức con thứ nhất của Fredholm; định thức chính quy hóa |
@@ -5832,6 +5861,15 @@ Terms that the plan homes, by chapter:
 | 12 | Arnold conjecture; generating function quadratic at infinity | giả thuyết Arnold; hàm sinh toàn phương tại vô cực |
 | 12 | cup length; nondegenerate fixed point; discrete Hamiltonian path | độ dài cup; điểm bất động không suy biến; đường Hamilton rời rạc, which has no link with the đường đi Hamilton of D3 |
 
+Words that the chapters added:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1, 2 | affine (chart, symplectic map) | bản đồ afin; ánh xạ symplectic afin |
+| 2 | mapping torus; foot point (of a covector); handle | xuyến ánh xạ; điểm gốc; quai |
+| 2 | symplectomorphic to; continued by 0 | vi phôi symplectic với; được mở rộng bằng 0 |
+| 2 | total area; total volume | tổng diện tích; tổng thể tích |
+
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
 ### 5.46 Combinatorial optimization (C7)
@@ -5910,7 +5948,7 @@ Volumes named in the front and back matter: C4 Tối ưu hóa; D3 Lý thuyết �
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1 and 3 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1, 3 and 4 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -5930,6 +5968,11 @@ Words that need a choice:
 | search for the key; plain search; candidate | tìm khóa; tìm vét cạn; ứng viên |
 | primitive | thành phần cơ sở |
 | codebook (table of pairs) | bảng đối chiếu. The mode electronic codebook keeps its English name |
+| forgery; to forge | giả mạo, for the noun and the verb |
+| lazy table | bảng lười |
+| second preimage resistance; derived key | tính kháng va chạm yếu; khóa dẫn xuất |
+| absorbing; squeezing | hấp thụ; vắt |
+| proof of membership (in a Merkle tree) | bằng chứng thuộc tập |
 
 Terms that the plan homes, by chapter:
 
@@ -5940,3 +5983,8 @@ Terms that the plan homes, by chapter:
 | 3 | cipher block chaining; counter mode | chế độ xích các khối mã; chế độ bộ đếm |
 | 3 | chosen-ciphertext security; padding oracle attack | độ an toàn trước tấn công chọn bản mã; tấn công dùng máy kiểm tra phần đệm |
 | 3 | meet-in-the-middle attack; differential cryptanalysis | tấn công gặp nhau ở giữa; thám mã vi sai |
+| 4 | message authentication code; unforgeability under chosen messages | mã xác thực thông điệp; tính không thể giả mạo dưới thông điệp được chọn |
+| 4 | polynomial authentication code; HMAC; authenticated encryption | mã xác thực đa thức; HMAC; mã hóa có xác thực |
+| 4 | collision resistance; birthday attack; random oracle model | tính kháng va chạm; tấn công ngày sinh; mô hình tiên tri ngẫu nhiên |
+| 4 | Merkle-Damgård construction; length extension attack | cấu trúc Merkle-Damgård; tấn công mở rộng độ dài |
+| 4 | sponge construction; Merkle tree | cấu trúc bọt biển; cây Merkle |
