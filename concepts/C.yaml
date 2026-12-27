@@ -7219,3 +7219,78 @@
   home: C7/05-weighted-matchings/08-wmat-t-join
   prerequisites: [t-join, eulerian-trail]
   mathlib: none
+# C7 Chapter 6 The matching polytope
+- id: perfect-matching-polytope
+  term:
+    en: perfect matching polytope
+    vi: đa diện cặp ghép hoàn hảo
+  forms:
+    en: [perfect matching polytopes]
+    vi: [các đa diện cặp ghép hoàn hảo]
+  home: C7/06-matching-polytope/01-mpol-opening
+  prerequisites: [polytope, incidence-vector, perfect-matching]
+  mathlib: none
+- id: doubly-stochastic-matrix
+  term:
+    en: doubly stochastic matrix
+    vi: ma trận ngẫu nhiên kép
+  forms:
+    en: [doubly stochastic matrices]
+    vi: [các ma trận ngẫu nhiên kép]
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: []
+  mathlib: doublyStochastic
+- id: birkhoff-von-neumann-theorem
+  term:
+    en: Birkhoff-von Neumann theorem
+    vi: định lý Birkhoff-von Neumann
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: [doubly-stochastic-matrix, extreme-point]
+  mathlib: doublyStochastic_eq_convexHull_permMatrix
+- id: matching-polytope
+  term:
+    en: matching polytope
+    vi: đa diện cặp ghép
+  forms:
+    en: [matching polytopes]
+    vi: [các đa diện cặp ghép]
+  home: C7/06-matching-polytope/02-mpol-bipartite
+  prerequisites: [polytope, incidence-vector, matching]
+  mathlib: none
+- id: blossom-inequality
+  term:
+    en: blossom inequality
+    vi: bất đẳng thức bông hoa
+  forms:
+    en: [blossom inequalities]
+    vi: [các bất đẳng thức bông hoa]
+  home: C7/06-matching-polytope/04-mpol-matching
+  prerequisites: [matching-polytope]
+  mathlib: none
+- id: t-join-polyhedron
+  term:
+    en: T-join polyhedron
+    vi: tập đa diện T-nối
+  forms:
+    en: [T-join polyhedra]
+    vi: [các tập đa diện T-nối]
+  home: C7/06-matching-polytope/06-mpol-t-join
+  prerequisites: [t-join, incidence-vector]
+  mathlib: none
+- id: extended-formulation
+  term:
+    en: extended formulation
+    vi: mô tả mở rộng
+  forms:
+    en: [extended formulations]
+    vi: [các mô tả mở rộng]
+  home: C7/06-matching-polytope/08-mpol-extension
+  prerequisites: [polytope]
+  mathlib: none
+- id: extension-complexity
+  term:
+    en: extension complexity
+    vi: độ phức tạp mở rộng
+  home: C7/06-matching-polytope/08-mpol-extension
+  prerequisites: [extended-formulation]
+  mathlib: none

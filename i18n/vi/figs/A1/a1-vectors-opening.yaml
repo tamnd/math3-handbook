@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-vectors-opening.py in Vietnamese.
 3 east\\2 north: 3 về đông\\2 về bắc
+alt:
+  a1-vectors-opening: 'Một mũi tên v trên một lưới từ O đến điểm (3, 2), với các đoạn nét đứt ghi 3 dọc theo trục và 2 theo hướng lên trên. Ba mũi tên màu xám có cùng độ dài và cùng hướng bắt đầu tại các điểm khác. Ở bên phải là cột v với các phần tử 3 và 2, và dưới nó là dòng chữ “3 về đông, 2 về bắc”.'

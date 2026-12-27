@@ -2,7 +2,7 @@
 title: The form on nearby reduced spaces
 ---
 
-The level $c$ of a moment map is a choice. What happens to the reduced space when $c$ moves? For $\mathbb{C}^n$ the answer is @ex:redu-cpn. The manifold stays the same, and its form is multiplied by a factor that is linear in $c$. This section shows that the circle always acts like this.
+The level $c$ of a moment map is a choice. What happens to the reduced space when $c$ moves? For $\mathbb{C}^n$ the answer is @ex:redu-cpn. The manifold stays the same, and its form is multiplied by a factor that is linear in $c$. This section shows how the form changes for every free circle action.
 
 ## A model near one level
 
@@ -26,7 +26,7 @@ At the level $c + s$ the reduced form of the model is $\omega_c - s\beta$ on the
 
 ## The theorem of Duistermaat and Heckman
 
-The lemma is about small $s$. The classes of the forms are linear in the level on every interval without a critical value. A map $\mu \colon U \to I$ is *proper* if the preimage of each compact set is compact.
+The lemma is about small $s$. The classes of the forms are linear in the level on every interval over which the action is free and $\mu$ is proper. A map $\mu \colon U \to I$ is *proper* if the preimage of each compact set is compact.
 
 ::: theorem thm:redu-duistermaat-heckman (Duistermaat-Heckman) {lean="none: Mathlib has no moment maps and no de Rham cohomology"}
 Let $\dim M = 2m + 2$, and let $I$ be an open interval such that $U = \mu^{-1}(I)$ is nonempty, $\mu \colon U \to I$ is proper and the circle acts freely on $U$. Let $c \in I$, and let $M_t = \mu^{-1}(t)/S^1$ with the reduced form $\omega_t$. There are diffeomorphisms $f_t \colon B = M_c \to M_t$ that depend smoothly on $t \in I$, with $f_c = \mathrm{id}$ and
@@ -47,7 +47,7 @@ $$ v(t) = \frac{1}{m!}\int_B \bigl( \omega_c - (t - c)\beta \bigr)^m . $$ {#eq:r
 
 The function $v$ also gives volumes in $M$. By @eq:redu-corrected-form the form $\Omega^{m+1}/(m+1)!$ is, up to sign, $dt \wedge \alpha \wedge (\kappa - (t-c)\beta)^m/m!$. The integral of $\alpha$ over each orbit is $1$. So
 $$ \operatorname{vol}\bigl( \mu^{-1}(J) \bigr) = \int_J v(t)\,dt $$ {#eq:redu-pushforward}
-for each interval $J \subset I$. For $m = 0$ the number $v$ is the count of the orbits in a level, and we are back at the theorem of Archimedes @eq:momt-zone. This is the content of the **Duistermaat-Heckman theorem**: the volume that $\mu$ carries to the line has a density which is a polynomial between critical values.
+for each interval $J \subset I$. For $m = 0$ the number $v$ is the count of the orbits in a level, and we are back at the theorem of Archimedes @eq:momt-zone. This is the content of the **Duistermaat-Heckman theorem**: the volume that $\mu$ carries to the line has a density that is a polynomial on each such $I$.
 
 ::: example ex:redu-projective-levels (Spheres that grow)
 On $\mathbb{C}P^2$ let the circle act by $t \cdot [z_0 : z_1 : z_2] = [z_0 : e^{-2\pi it}z_1 : e^{-2\pi it}z_2]$. For $\lvert z\rvert = 1$ the moment map is $\mu = \pi(\lvert z_1\rvert^2 + \lvert z_2\rvert^2)$, with the image $[0, \pi]$. The value $0$ belongs to the fixed point $[1 : 0 : 0]$ and the value $\pi$ to a fixed line. Between them the action is free, and $M_t$ is $\mathbb{C}P^1$ with the area $t$ (@exr:redu-scaled-fs). The area is linear in $t$, and $\int_0^\pi t\,dt = \frac{\pi^2}{2}$ is the volume of $\mathbb{C}P^2$ (@fig:redu-levels).

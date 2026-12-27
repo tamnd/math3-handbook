@@ -51,7 +51,7 @@ def branch(lev, side, bs):
     return [p for p in pts if abs(p[0]) <= A + 0.12]
 
 
-ALT = ("A square with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. "
+ALT = ("A rectangle with thin level lines around a saddle point in its center. Two thick lines cross there at a right angle. "
        "The shaded sectors between them are above and below the center. A curve with two arrows leaves "
        "the center up and down inside the shaded sectors and bends slowly to the right. The levels 0.6 and 0.8 are written in "
        "the upper sector and 1.3 and 1.7 on the right.")

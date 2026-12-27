@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-ccth-polar.py in Vietnamese.
+alt:
+  p5-ccth-polar: "Ba hình có tỉ lệ các vị trí từ 0 đến 1 trên trục hoành và số Z từ 0 đến 1 trên trục tung. Mỗi hình có một đường cong đi lên và một đường thẳng đứng nét đứt tại 0.5. Với n = 4 có 16 điểm trên một đường cong thoải hình chữ S. Với n = 8, đường cong dốc hơn ở giữa và bằng phẳng ở hai đầu. Với n = 12, đường cong gần như là một bước nhảy từ 0 lên 1 ở gần đường nét đứt. Tỉ lệ các số nằm giữa 0.1 và 0.9 lần lượt là 0.50, 0.20 và 0.09."

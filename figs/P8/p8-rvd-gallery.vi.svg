@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.12pt" viewBox="0 0 378.1 79.12">
 <!-- figure p8-rvd-gallery from figs/P8/p8-rvd-gallery.py, function gallery; fig:rvd-gallery -->
-<metadata id="m3-figure">{"name": "p8-rvd-gallery", "source": "figs/P8/p8-rvd-gallery.py", "function": "gallery", "labels": ["fig:rvd-gallery"], "sha256": "2a1dca6db4b54cdfe579a1028de702e915d70ea1237c1f4620f652a5ebc9ddbf", "alt": "Five small panels with the same axes. (a) A circle of radius 1.41. (b) The four corners of a square on a dashed circle of the same radius. (c) A round cloud of points with the dashed circle between two solid ones. (d) Two points on the dashed circle, one on each axis. (e) Three points on the dashed circle with equal angles."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rvd-gallery", "source": "figs/P8/p8-rvd-gallery.py", "function": "gallery", "labels": ["fig:rvd-gallery"], "sha256": "2a1dca6db4b54cdfe579a1028de702e915d70ea1237c1f4620f652a5ebc9ddbf", "alt": "Năm hình nhỏ với cùng hệ trục. (a) Một đường tròn bán kính 1.41. (b) Bốn đỉnh của một hình vuông trên một đường tròn nét đứt có cùng bán kính. (c) Một đám điểm tròn với đường tròn nét đứt nằm giữa hai đường tròn nét liền. (d) Hai điểm trên đường tròn nét đứt, mỗi trục một điểm. (e) Ba điểm trên đường tròn nét đứt với các góc bằng nhau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

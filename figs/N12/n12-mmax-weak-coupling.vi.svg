@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="140.73pt" viewBox="0 0 377.99 140.73">
 <!-- figure n12-mmax-weak-coupling from figs/N12/n12-mmax-weak-coupling.py, function weak; fig:mmax-weak-coupling -->
-<metadata id="m3-figure">{"name": "n12-mmax-weak-coupling", "source": "figs/N12/n12-mmax-weak-coupling.py", "function": "weak", "labels": ["fig:mmax-weak-coupling"], "sha256": "70aebb369a6933fa1d0148cb1392524e2e8442502384fce6d246ace83be5e3f8", "alt": "Two panels. Left: the square well, -1 between -1 and 1 and 0 outside, and the bound state for lambda = 0.5, a cosine arch of height 1 inside the well that decays slowly outside it. Right: against lambda from 0 to 1, the energy E(lambda) falling from 0 to about -0.45, and the dashed parabola -lambda^2 just below it near 0 and falling to -1."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-weak-coupling", "source": "figs/N12/n12-mmax-weak-coupling.py", "function": "weak", "labels": ["fig:mmax-weak-coupling"], "sha256": "70aebb369a6933fa1d0148cb1392524e2e8442502384fce6d246ace83be5e3f8", "alt": "Hai phần. Bên trái: giếng vuông, bằng -1 giữa -1 và 1 và bằng 0 ở ngoài, và trạng thái liên kết với lambda = 0.5, là một vòm côsin có chiều cao 1 ở trong giếng và giảm chậm ở ngoài giếng. Bên phải: theo lambda từ 0 đến 1, năng lượng E(lambda) giảm từ 0 xuống khoảng -0.45, và parabol nét đứt -lambda^2 nằm ngay dưới nó ở gần 0 rồi xuống tới -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

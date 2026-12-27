@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.41pt" height="129.44pt" viewBox="0 0 320.41 129.44">
 <!-- figure f9-absm-hierarchy from figs/F9/f9-absm-hierarchy.py, function hierarchy; fig:absm-hierarchy -->
-<metadata id="m3-figure">{"name": "f9-absm-hierarchy", "source": "figs/F9/f9-absm-hierarchy.py", "function": "hierarchy", "labels": ["fig:absm-hierarchy"], "sha256": "1d8808e6e54177c49f94571900b0699edc39b23533bcc2c94bebce43f9891751", "alt": "Four boxes. Delta_0 is at the bottom, Delta_1 in T above it, and above that Sigma_1 to the left and Pi_1 to the right. Lines join Delta_0 to Delta_1, and Delta_1 to Sigma_1 and to Pi_1. The boxes say: Delta_0 and Delta_1, M if and only if V; Sigma_1, from M to V; Pi_1, from V to M."}</metadata>
+<metadata id="m3-figure">{"name": "f9-absm-hierarchy", "source": "figs/F9/f9-absm-hierarchy.py", "function": "hierarchy", "labels": ["fig:absm-hierarchy"], "sha256": "1d8808e6e54177c49f94571900b0699edc39b23533bcc2c94bebce43f9891751", "alt": "Bốn hộp. Delta_0 ở dưới cùng, Delta_1 trong T ở phía trên nó, và trên nữa là Sigma_1 ở bên trái và Pi_1 ở bên phải. Các đường nối Delta_0 với Delta_1, và nối Delta_1 với Sigma_1 và với Pi_1. Các hộp ghi: Delta_0 và Delta_1, M khi và chỉ khi V; Sigma_1, từ M đến V; Pi_1, từ V đến M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

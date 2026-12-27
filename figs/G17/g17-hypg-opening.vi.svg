@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="133.54pt" viewBox="0 0 378.07 133.54">
 <!-- figure g17-hypg-opening from figs/G17/g17-hypg-opening.py, function opening; fig:hypg-opening -->
-<metadata id="m3-figure">{"name": "g17-hypg-opening", "source": "figs/G17/g17-hypg-opening.py", "function": "opening", "labels": ["fig:hypg-opening"], "sha256": "04ea819e8942dc4e51a7dc15d63b4363a1a16295455cf88337471808fec29bba", "alt": "Three triangles with the corners x, y and z. On the left, in the plane, a coloured region lies around the two sides at x, and the thick middle part of the bottom side is far outside it. In the middle, in a tree, three ways from the corners meet in one vertex. On the right, in a disc, the three sides bend toward the centre, and the region around the two sides at x covers the bottom side."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-opening", "source": "figs/G17/g17-hypg-opening.py", "function": "opening", "labels": ["fig:hypg-opening"], "sha256": "04ea819e8942dc4e51a7dc15d63b4363a1a16295455cf88337471808fec29bba", "alt": "Ba tam giác với các góc x, y và z. Bên trái, trong mặt phẳng, một vùng tô màu nằm quanh hai cạnh tại x, và phần giữa vẽ đậm của cạnh dưới nằm xa bên ngoài vùng này. Ở giữa, trong một cây, ba đường từ các góc gặp nhau tại một đỉnh. Bên phải, trong một đĩa, ba cạnh cong về phía tâm, và vùng quanh hai cạnh tại x phủ cạnh dưới."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

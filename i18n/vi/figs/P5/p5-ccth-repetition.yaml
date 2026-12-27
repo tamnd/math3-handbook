@@ -1,0 +1,4 @@
+# The labels of figs/P5/p5-ccth-repetition.py in Vietnamese.
+'rates below capacity': 'các tốc độ nhỏ hơn dung lượng'
+alt:
+  p5-ccth-repetition: "Đồ thị có tốc độ từ 0 đến 1 trên trục hoành và sai số của một bit từ 0.0001 đến 1 trên trục tung theo thang lôgarit. Sáu điểm cho 1, 3, 5, 7, 9 và 11 bản sao nằm trên một đường cong. Đi từ phải sang trái, sai số giảm từ 0.1 tại tốc độ 1 xuống 0.0003 tại tốc độ 0.09. Dải gồm mọi tốc độ nhỏ hơn 0.531 được tô màu xuống tận đáy."

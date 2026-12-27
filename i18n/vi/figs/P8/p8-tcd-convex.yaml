@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-tcd-convex.py in Vietnamese.
 '(a)~the square': '(a)~hình vuông'
 '(b)~the patterns': '(b)~các vectơ sai khác'
+alt:
+  p8-tcd-convex: 'Hai phần với hình vuông đơn vị. (a) Một hình tròn tô màu K bên trong hình vuông, và một đoạn thẳng từ đỉnh (1, 1) đến điểm gần nhất của nó. (b) Hình vuông của các vectơ sai khác, với một chấm tại (1, 1) và một mũi tên từ gốc tọa độ đến chấm đó.'

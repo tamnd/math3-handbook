@@ -1,2 +1,4 @@
 # The labels of figs/P8/p8-cms-opening.py in Vietnamese.
 '(d)~$n = 1{,}000$': '(d)~$n = 1000$'
+alt:
+  p8-cms-opening: 'Bốn đường tròn đơn vị với một dải ngang mảnh quanh phần giữa. Với n = 3, 200 điểm nằm trên cả đường tròn. Với n = 30 và 100, chúng ở gần dải hơn, bên trái và bên phải. Với n = 1000, hầu hết các điểm nằm trong dải.'

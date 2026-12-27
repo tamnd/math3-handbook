@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-sgv-tails.py in Vietnamese.
 'Gaussian': 'Gauss'
 'Student': 'Student'
+alt:
+  p8-sgv-tails: 'Ba đường cong giảm trên thang lôgarit. Đuôi Gauss cong xuống như một parabol và là đường thấp nhất. Đuôi mũ là một đường thẳng. Đuôi Student cong lên và là đường cao nhất ở bên phải. Một parabol nét đứt nằm trên đuôi Gauss.'

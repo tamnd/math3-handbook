@@ -78,7 +78,7 @@ The reduced space does not depend on $\alpha$, but its identification with $T^*B
 ::: example ex:redu-magnetic-plane (A charged particle in the plane)
 Let $Q = \mathbb{R}^2 \times S^1$ with the coordinates $(x, y, \theta)$, $\theta \in \mathbb{R}/\mathbb{Z}$, and $\alpha = d\theta + \frac{b}{2}(x\,dy - y\,dx)$ with a constant $b$. Then $\beta = b\,dx \wedge dy$. For $h = \frac12(p_x^2 + p_y^2)$ and the form @eq:redu-magnetic the equations are
 $$ x' = p_x , \quad y' = p_y , \quad p_x' = cb\,p_y , \quad p_y' = -cb\,p_x . $$ {#eq:redu-magnetic-motion}
-The velocity turns with the constant angular speed $cb$, so the orbits are circles. This is the motion of a particle with charge $c$ in a constant magnetic field $b$. The charge is the value of the moment map of a hidden circle.
+The velocity turns with the constant angular speed $cb$, so for $cb \ne 0$ the orbits are circles. This is the motion of a particle with charge $c$ in a constant magnetic field $b$. The charge is the value of the moment map of a hidden circle.
 :::
 
 ::: check chk:redu-stages

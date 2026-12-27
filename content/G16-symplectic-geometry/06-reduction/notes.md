@@ -8,7 +8,7 @@ Meyer [@meyer1973] and Marsden and Weinstein [@marsdenweinstein1974] published t
 
 ## Where it goes
 
-Chapter 7 reduces $\mathbb{C}^N$ by a torus to build a manifold from a polytope, and the cut corner of @fig:redu-blow-up returns there. Chapter 10 uses balls and blow-ups.
+Chapter 7 reduces $\mathbb{C}^N$ by a torus to build a manifold from a polytope, and the cut corner of @fig:redu-blow-up returns there. Chapter 10 is about embeddings of balls.
 
 ## Other books
 

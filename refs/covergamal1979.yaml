@@ -1,0 +1,12 @@
+key: covergamal1979
+type: article
+authors: [Thomas M. Cover, Abbas El Gamal]
+title: "Capacity theorems for the relay channel"
+journal: IEEE Transactions on Information Theory
+volume: 25
+number: 5
+year: 1979
+pages: 572-584
+doi: 10.1109/tit.1979.1056084
+open: false
+note: Finds the capacity of the degraded relay channel and bounds for the general one.

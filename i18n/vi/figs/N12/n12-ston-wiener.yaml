@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-ston-wiener.py in Vietnamese.
 '(b)~time means over $[0, T]$': '(b)~trung bình theo thời gian trên $[0, T]$'
+alt:
+  n12-ston-wiener: 'Hai phần. Bên trái: trên [0, 3], đường cong cos^2(2 pi t), dao động giữa 0 và 1 với chu kỳ 1/2, và đường cong giảm (1 + 4 pi^2 t^2)^{-1/2}. Bên phải: trên (0, 20], các trung bình chạy: một trung bình ổn định ở mức nét đứt 1/2, một trung bình giảm về 0, và trung bình của vectơ hỗn hợp ổn định ở gần mức nét đứt 1/8.'

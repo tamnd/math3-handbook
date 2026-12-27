@@ -3,3 +3,5 @@
 '$\text{Dirichlet}$': '$\text{Dirichlet}$'
 '$\text{Neumann}$': '$\text{Neumann}$'
 '(a)~Dirichlet, Robin, Neumann': '(a)~Dirichlet, Robin, Neumann'
+alt:
+  n12-qfrm-extensions: 'Hai phần trên khoảng từ 0 đến 1. (a) Bốn đường cong: vòm sin Dirichlet, bằng 0 ở hai đầu và khoảng 1.41 ở giữa; đường cong Robin với h = 10, gần với nó nhưng dương ở hai đầu; đường cong Robin phẳng hơn với h = 1; đường ngang Neumann ở độ cao 1. (b) Mở rộng Krein: đường ngang ở độ cao 1 và đường thẳng đi lên từ khoảng -1.73 đến 1.73.'

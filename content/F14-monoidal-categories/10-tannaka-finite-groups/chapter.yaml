@@ -1,0 +1,5 @@
+title: Tannaka reconstruction for finite groups
+budget: 25
+concepts: [tannaka-reconstruction, tensor-automorphism, fibre-functor]
+figures: [f14-tnfg-family, f14-tnfg-evaluate, f14-tnfg-s3, f14-tnfg-functors, f14-tnfg-recognition, f14-tnfg-twist]
+sources: [joyalstreet1991b, etingof2015, delignemilne1982, etingofgelaki2001, tannaka1939, cartier1962, ulbrich1990, mathlib2026]

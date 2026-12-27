@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-ston-group.py in Vietnamese.
 '(b)~$\operatorname{Re} R(s) f$ for $s = 0, \frac\pi3, \frac{2\pi}3$': '(b)~$\operatorname{Re} R(s) f$ với $s = 0, \frac\pi3, \frac{2\pi}3$'
+alt:
+  n12-ston-group: 'Hai phần. Bên trái: một đường cong hình số tám qua gốc tọa độ, với x từ -1 đến 1 và y từ -0.5 đến 0.5, có các điểm đánh dấu tại (1, 0) ứng với s = 0, tại gốc tọa độ ứng với s = pi/2 và 3 pi/2, và tại (-1, 0) ứng với s = pi. Bên phải: ba đường cong tuần hoàn trên [0, 2 pi], mỗi đường là một bản tịnh tiến của đường đầu tiên, với giá trị từ khoảng -1.3 đến 1.3.'

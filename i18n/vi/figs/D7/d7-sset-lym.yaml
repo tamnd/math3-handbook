@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-sset-lym.py in Vietnamese.
 '(a)~4 chains': '(a)~4 xích'
 '(b)~6 chains': '(b)~6 xích'
+alt:
+  d7-sset-lym: 'Hai bản của hình gồm 16 tập con của các số từ 1 đến 4. Bên trái: bốn đường đi từ tập rỗng đến 1234 qua tập 12 được đánh dấu; chúng đi qua 1 hoặc 2 ở phía dưới nó, và 123 hoặc 124 ở phía trên nó. Bên phải: sáu đường đi qua tập 3 được đánh dấu; chúng đi qua một trong các tập 13, 23, 34 rồi một bộ ba chứa 3.'

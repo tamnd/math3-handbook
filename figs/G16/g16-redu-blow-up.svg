@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.92pt" height="169.82pt" viewBox="0 0 346.92 169.82">
 <!-- figure g16-redu-blow-up from figs/G16/g16-redu-blow-up.py, function draw; fig:redu-blow-up -->
-<metadata id="m3-figure">{"name": "g16-redu-blow-up", "source": "figs/G16/g16-redu-blow-up.py", "function": "draw", "labels": ["fig:redu-blow-up"], "sha256": "e1b05db4f76f8c8e2161091c775a0abf9cad23bb2346a1b696a3eb5a530551d5", "alt": "Two panels. On the left a right triangle with a small shaded triangle in its right corner. On the right the same triangle without this corner. The new slanted edge is orange and has the label a, the two edges on the axes have the label pi minus a, and the long edge has the label pi."}</metadata>
+<metadata id="m3-figure">{"name": "g16-redu-blow-up", "source": "figs/G16/g16-redu-blow-up.py", "function": "draw", "labels": ["fig:redu-blow-up"], "sha256": "4b37a80205308411beea2e96e20381623c4611bdd3273b5ff9fffcb07bbaad08", "alt": "Two panels. On the left a right triangle with a small shaded triangle in the corner at the origin. On the right the same triangle without this corner. The new slanted edge is orange and has the label a, the two edges on the axes have the label pi minus a, and the long edge has the label pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

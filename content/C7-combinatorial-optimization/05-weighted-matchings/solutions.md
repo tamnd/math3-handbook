@@ -179,7 +179,7 @@ It joins two outer nodes, so limit 2 gives $\varepsilon \le y_v$. After the roun
 
 3. Let $J = E \setminus F$. At each face the degrees in $F^*$ and in $J^*$ add up to the degree in $G^*$. So all degrees in $F^*$ are even if and only if $J^*$ has an odd degree exactly at the faces of $T$. This says that $J^*$ is a $T$-join. A loop counts twice and does not matter for the parity. Since $w(F) = w(E) - w(J)$, a largest cut belongs to a cheapest $T$-join.
 
-To compute it, put each loop of $G^*$ into $J$ if its weight is negative, and leave it out otherwise. For the other edges use @eq:wmat-join-negative and @thm:wmat-t-join. The graph $G^*$ has at most $m + 1$ faces and $m$ edges, so the time is polynomial.
+To compute it, put each loop of $G^*$ into $J$ if its weight is negative, and leave it out otherwise. For the other edges use @eq:wmat-join-negative and @thm:wmat-t-join. The graph $G^*$ has at most $m + 1$ vertices and $m$ edges, so the time is polynomial.
 
 4. The map has the faces ABC, ABH and BEH with three roads, BCDE and CDGF with four roads, and the outer face with the seven roads AC, CF, FG, GD, DE, EH and HA. So $T$ has the first three faces and the outer one. The cheapest join has the roads AB and EH with 9 km: AB joins the faces ABC and ABH, and EH joins BEH and the outer face. So the largest cut has $57 - 9 = 48$ km. Its sides are A, B, D, F and C, E, G, H, and all roads except AB and EH go across.
 :::

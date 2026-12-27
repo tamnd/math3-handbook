@@ -18,3 +18,5 @@
 '12 Symmetric matrices': '12 Ma trận đối xứng'
 '13 The singular value decomposition': '13 Phân tích giá trị kỳ dị'
 '14 Data and principal components': '14 Dữ liệu và thành phần chính'
+alt:
+  a1-front-chapter-graph: 'Năm hộp bo góc, mỗi hộp ứng với một phần của cuốn sách, ghi số và tên các chương của phần đó. Phần I là một dải rộng dọc theo đáy, nằm dưới bốn phần kia. Phía trên nó, Phần II ở bên trái và Phần III ở bên phải, với một mũi tên từ Phần II đến Phần III. Ở hàng trên cùng, Phần IV ở bên trái và Phần V ở bên phải, với một mũi tên từ Phần IV đến Phần V. Các mũi tên đi thẳng lên từ Phần II đến Phần IV và từ Phần III đến Phần V, và hai mũi tên cắt nhau đi từ Phần II đến Phần V và từ Phần III đến Phần IV.'

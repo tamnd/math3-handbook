@@ -1,0 +1,12 @@
+key: kazamaki1977
+type: article
+authors: [Norihiko Kazamaki]
+title: On a problem of Girsanov
+journal: Tohoku Mathematical Journal
+volume: 29
+number: 4
+year: 1977
+pages: 597-600
+doi: 10.2748/tmj/1178240496
+open: false
+note: Proves that the stochastic exponential of a continuous local martingale L is a uniformly integrable martingale when exp(L/2) is a uniformly integrable submartingale.

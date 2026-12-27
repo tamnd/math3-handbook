@@ -51,7 +51,7 @@ The **symplectic blow-up** of $M$ of size $\pi r^2$ along $\psi$ is the manifold
 The identification is a symplectomorphism of open sets, so the forms fit together. The result is Hausdorff. Let points $z_k$ of the shell converge in both parts. In the cut, $\lvert z_k\rvert$ has a limit $r' < R$. If $r' = r$, the limits of the $\psi(z_k)$ lie in the ball that we removed. So $r' > r$, and the two limits are identified. The blow-up depends on $r$ and $\psi$. A smaller $R > r$ gives the same manifold.
 
 ::: proposition prop:redu-blow-up-volume (Volume and lines) {lean="none: Mathlib has no symplectic manifolds"}
-The blow-up is $M$ with a closed ball replaced by $(\mathbb{C}P^{n-1}, r^2\omega_{\mathrm{FS}})$. A line in this submanifold has the area $\pi r^2$. If $M$ is compact, the volume of the blow-up is $\operatorname{vol}(M) - \pi^nr^{2n}/n!$.
+The blow-up is $M$ with a closed ball replaced by $(\mathbb{C}P^{n-1}, r^2\omega_{\mathrm{FS}})$. For $n \ge 2$ a line in this submanifold has the area $\pi r^2$. If $M$ is compact, the volume of the blow-up is $\operatorname{vol}(M) - \pi^nr^{2n}/n!$.
 :::
 
 ::: proof

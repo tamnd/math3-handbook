@@ -2,3 +2,5 @@
 '(a)~a torus': '(a)~một mặt xuyến'
 '(b)~a corner of a cube': '(b)~một góc của hình lập phương'
 '(c)~seven triangles': '(c)~bảy tam giác'
+alt:
+  g17-catz-links: 'Ba hình, dưới mỗi hình có một đồ thị. (a) Một hình vuông với các cạnh a, b, a, b và các mũi tên. Dưới nó là một đường tròn với bốn đỉnh. (b) Ba hình vuông tại một góc của hình lập phương, và dưới chúng là một đường tròn nhỏ hơn với ba đỉnh. (c) Hai tam giác có một cạnh chung và có mũi tên trên các cạnh. Dưới chúng là một đồ thị với 14 đỉnh trên một đường tròn, mỗi đỉnh được nối với ba đỉnh khác. Một vòng gồm sáu cạnh được tô màu.'

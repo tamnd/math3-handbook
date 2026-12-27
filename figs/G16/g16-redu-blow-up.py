@@ -27,8 +27,8 @@ lattice = lambda v: np.abs(v).max()      # the edges have the directions (1, 0),
 edges = [lattice(e) for e in np.roll(CUT, -1, axis=0) - CUT]
 assert np.allclose(edges, [math.pi - A, math.pi, math.pi - A, A])
 
-ALT = ("Two panels. On the left a right triangle with a small shaded triangle in its right corner. On the right the same "
-       "triangle without this corner. The new slanted edge is orange and has the label a, the two edges on the axes "
+ALT = ("Two panels. On the left a right triangle with a small shaded triangle in the corner at the origin. On the right "
+       "the same triangle without this corner. The new slanted edge is orange and has the label a, the two edges on the axes "
        "have the label pi minus a, and the long edge has the label pi.")
 
 

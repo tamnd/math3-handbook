@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-redu-levels.py in Vietnamese.
+'(a)~the reduced spaces': '(a)~các không gian rút gọn'
+'(b)~the density': '(b)~mật độ'
+alt:
+  g16-redu-levels: "Hai khung. Bên trái là một trục nằm ngang từ 0 đến pi với một chấm tại 0 và bốn mặt cầu phía trên trục, lớn dần từ trái sang phải. Bên phải là đường thẳng v = t trên cùng trục đó, với một tam giác được tô bên dưới nó cho đến một giá trị t."

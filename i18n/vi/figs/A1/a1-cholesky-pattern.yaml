@@ -2,3 +2,5 @@
 '(b)~$L$: 21 new entries': '(b)~$L$: 21 phần tử mới'
 (c)~$A$ reordered: (c)~$A$ đổi thứ tự
 '(d)~$L$: no new entries': '(d)~$L$: không có phần tử mới'
+alt:
+  a1-cholesky-pattern: 'Bốn lưới 8 nhân 8 ô. Một ma trận mũi tên có hàng đầy và cột đầy ở đầu, và thừa số Cholesky của nó, đầy ở phía dưới đường chéo. Cũng ma trận đó với hàng đầy và cột đầy ở cuối, và thừa số của nó, có cùng các số 0 như ma trận.'

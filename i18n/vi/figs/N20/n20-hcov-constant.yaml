@@ -1,0 +1,3 @@
+# The words of figs/N20/n20-hcov-constant.py in Vietnamese.
+alt:
+  n20-hcov-constant: 'Một đường cong theo các số s từ 0 đến 6. Nó bắt đầu ở độ cao 1, tăng một chút, lại ở độ cao 1 tại s = 1 rồi giảm xuống 0.79 tại 2, 0.52 tại 3, 0.31 tại 4, 0.16 tại 5 và 0.08 tại 6. Các chấm đánh dấu những điểm này.'

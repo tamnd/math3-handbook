@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.47pt" height="148.25pt" viewBox="0 0 375.47 148.25">
 <!-- figure p8-cms-extension from figs/P8/p8-cms-extension.py, function extension; fig:cms-extension -->
-<metadata id="m3-figure">{"name": "p8-cms-extension", "source": "figs/P8/p8-cms-extension.py", "function": "extension", "labels": ["fig:cms-extension"], "sha256": "568075b7567d8d8e7a72d43c07d64b1ad331c2c77170af115ad433bd7f1adb27", "alt": "(a) A sine curve with two periods between the angles 0 and 360 degrees, with the largest value one half. (b) The plane with the two axes, the origin and the unit circle. In each quadrant there are three curves that bend toward the origin and end at the distance 2 from it. The curves are solid in the first and third quadrant and dashed in the other two."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-extension", "source": "figs/P8/p8-cms-extension.py", "function": "extension", "labels": ["fig:cms-extension"], "sha256": "568075b7567d8d8e7a72d43c07d64b1ad331c2c77170af115ad433bd7f1adb27", "alt": "(a) Một đường hình sin có hai chu kỳ giữa các góc 0 và 360 độ, với giá trị lớn nhất bằng một nửa. (b) Mặt phẳng với hai trục, gốc tọa độ và đường tròn đơn vị. Trong mỗi góc phần tư có ba đường cong uốn về phía gốc tọa độ và kết thúc ở khoảng cách 2 từ gốc. Các đường cong là nét liền trong góc phần tư thứ nhất và thứ ba, và là nét đứt trong hai góc còn lại."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

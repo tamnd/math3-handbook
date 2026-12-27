@@ -1,0 +1,4 @@
+# The labels of figs/P5/p5-ccth-codebook.py in Vietnamese.
+'distance': 'khoảng cách'
+alt:
+  p5-ccth-codebook: "Bảng gồm 8 hàng và 20 cột chứa các bit. Ô tô màu là số một và ô trắng là số không. Hàng 5 có khung đậm. Bên dưới bảng là từ nhận được, khác với hàng 5 ở hai vị trí. Các số vị trí khác nhau ghi ở bên phải là 12, 10, 10, 10, 2, 9, 9 và 8 cho các hàng từ 1 đến 8."

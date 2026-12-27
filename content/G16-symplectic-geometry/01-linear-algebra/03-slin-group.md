@@ -6,7 +6,7 @@ The symplectic maps of $\mathbb{R}^{2n}$ to itself form a group of matrices. C8 
 
 ## Matrices that keep the form
 
-::: definition def:slin-group (Symplectic group)
+::: definition def:slin-group (Symplectic group) {lean="none: Mathlib has Matrix.symplecticGroup, but not the group of a symplectic vector space, and math3-lean has no tie for it yet"}
 The **symplectic group** $\operatorname{Sp}(2n)$ is the group of the real $2n \times 2n$ matrices $P$ with $\omega_0(Pv, Pw) = \omega_0(v, w)$ for all $v, w \in \mathbb{R}^{2n}$. For a symplectic vector space $(V, \omega)$, the group of its symplectic maps $V \to V$ is $\operatorname{Sp}(V, \omega)$.
 :::
 

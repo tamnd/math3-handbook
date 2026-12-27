@@ -1,0 +1,13 @@
+key: fiorini2015
+type: article
+authors: [Samuel Fiorini, Serge Massar, Sebastian Pokutta, Hans Raj Tiwary, Ronald de Wolf]
+title: Exponential lower bounds for polytopes in combinatorial optimization
+journal: Journal of the ACM
+volume: 62
+number: 2
+year: 2015
+pages: 1-23
+doi: 10.1145/2716307
+url: https://arxiv.org/abs/1111.0837
+open: true
+note: Proves that the cut polytope, the stable set polytope and the tour polytope have no extended formulation of polynomial size.

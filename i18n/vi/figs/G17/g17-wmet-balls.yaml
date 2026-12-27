@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-wmet-balls.py in Vietnamese.
 '(a)~$\mathbb{Z}^2$, radius $3$': '(a)~$\mathbb{Z}^2$, bán kính $3$'
 '(b)~$F_2$, radius $3$': '(b)~$F_2$, bán kính $3$'
+alt:
+  g17-wmet-balls: 'Hai phần gồm các chấm được nối bằng các đường. Bên trái là một lưới ô vuông cắt thành hình thoi với 25 chấm. Bên phải là một hình chữ thập có bốn nhánh chia tiếp hai lần thành các hình chữ thập nhỏ hơn, với 53 chấm. Trong cả hai phần, chấm ở giữa lớn, và các chấm nhạt dần theo khoảng cách từ nó.'

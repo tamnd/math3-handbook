@@ -42,7 +42,7 @@ The model $\mathfrak{M}$ can have elements that are no vertices. We look at the 
 
 The language has $\lvert V \rvert$ constants, and it is uncountable if $V$ is. The compactness theorem allows this.
 
-F2 treats the countable case with propositional variables (@ex:psc-four-colors), and @exr:psc-de-bruijn-erdos asks for the general one. The predicates $P_i(c_v)$ do the work of the variables. From Section 2.4 on we need sentences with quantifiers, and then propositional logic is not enough.
+F2 treats the countable case with propositional variables (@ex:psc-four-colors), and @exr:psc-de-bruijn-erdos asks for the general one. The sentences $P_i(c_v)$ do the work of the variables. From Section 2.4 on we need sentences with quantifiers, and then propositional logic is not enough.
 
 ## The map
 

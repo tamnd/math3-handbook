@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="116.58pt" viewBox="0 0 378.1 116.58">
 <!-- figure g17-hypg-density from figs/G17/g17-hypg-density.py, function density; fig:hypg-density -->
-<metadata id="m3-figure">{"name": "g17-hypg-density", "source": "figs/G17/g17-hypg-density.py", "function": "density", "labels": ["fig:hypg-density"], "sha256": "67a31ee07f1f8e2d11e6de237274c5705ccaef29225248227d7214b41453e056", "alt": "Five rows with a bar over a line from 0 to 1. Short pieces: from 0 to 1/12. Dehn presentation: from 0 to 1/5. Property (T): from 1/3 to 1. Infinite, hyperbolic, without torsion: from 0 to 1/2. One or two elements: from 1/2 to 1."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-density", "source": "figs/G17/g17-hypg-density.py", "function": "density", "labels": ["fig:hypg-density"], "sha256": "67a31ee07f1f8e2d11e6de237274c5705ccaef29225248227d7214b41453e056", "alt": "Năm hàng, mỗi hàng có một thanh ở phía trên một đường từ 0 đến 1. Mảnh ngắn: từ 0 đến 1/12. Phép trình bày Dehn: từ 0 đến 1/5. Tính chất (T): từ 1/3 đến 1. Vô hạn, hyperbolic, không xoắn: từ 0 đến 1/2. Một hoặc hai phần tử: từ 1/2 đến 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

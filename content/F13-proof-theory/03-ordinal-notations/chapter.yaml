@@ -1,0 +1,5 @@
+title: Ordinal notations up to ε₀
+budget: 36
+concepts: [ordinal-notation, natural-sum, norm-of-an-ordinal-notation, fundamental-sequence, transfinite-induction-schema, multiset-order]
+figures: [f13-onot-opening, f13-onot-codes, f13-onot-line, f13-onot-compare, f13-onot-natural-sum, f13-onot-trees, f13-onot-fundamental, f13-onot-walk, f13-onot-pathological]
+sources: [buchholzcichonweiermann1994, schwichtenbergwainer2012, rathjen1999]
