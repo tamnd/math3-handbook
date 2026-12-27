@@ -69,7 +69,7 @@ $$ \pi t \, K_A(z, w) = \frac{1}{2 \log(1/r)} + \sum_{k=1}^\infty \frac{k}{1 - r
 The kernel $K(z, z)$ against $\lvert z \rvert$ for the annulus $0.1 < \lvert z \rvert < 1$ (solid) and for the disc (dashed).
 :::
 
-If we take out only the center of the disc, the kernel does not change. A holomorphic function on $\Delta \setminus \{0\}$ with a finite integral has no negative powers in its Laurent series, because $\int \lvert z \rvert^{-2k} \, d\lambda = \infty$ for $k \ge 1$ (@exr:berg-punctured).
+If we take out only the center of the disc, the kernel does not change. A holomorphic function $f$ on $\Delta \setminus \{0\}$ with a finite integral of $\lvert f \rvert^2$ has no negative powers in its Laurent series, because $\int \lvert z \rvert^{-2k} \, d\lambda = \infty$ for $k \ge 1$ (@exr:berg-punctured).
 
 ::: example ex:berg-triangle (The Hartogs triangle)
 Let $T = \{ (z, w) : \lvert z \rvert < \lvert w \rvert < 1 \}$. The map $F(z, w) = (z / w, w)$ is biholomorphic from $T$ onto $\Delta \times (\Delta \setminus \{0\})$, with $\det F' = \frac1w$. By @prop:berg-reinhardt and the last remark, the kernel of the image is that of the bidisc. So @thm:berg-transform gives

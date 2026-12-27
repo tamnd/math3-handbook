@@ -6923,6 +6923,8 @@ Words that need a choice:
 | continuous family of discs; signed distance to the boundary | họ liên tục các đĩa; khoảng cách có dấu đến biên |
 | direct image of a sheaf; support and annihilator of a coherent sheaf; Koszul complex | ảnh trực tiếp của bó; giá và linh hóa tử của bó mạch lạc; phức Koszul |
 | diagonal sequence; power iteration; cross term, curvature term | dãy đường chéo; phép lặp lũy thừa; số hạng hỗn hợp, số hạng độ cong |
+| transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
+| complete orthonormal system | hệ trực chuẩn đầy đủ |
 
 Terms that the plan homes, by chapter:
 

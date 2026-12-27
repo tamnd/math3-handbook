@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-berg-circles.py in Vietnamese.
+'(a)~the plane of $z$': '(a)~mặt phẳng của $z$'
+'(b)~the plane of $\omega = t + is$': '(b)~mặt phẳng của $\omega = t + is$'
+alt:
+  n15-berg-circles: "Hai hình vẽ. Bên trái: mặt phẳng của z với năm đường tròn quanh 0, càng ra ngoài càng gần nhau hơn. Đường tròn ngoài cùng được ghi |z|^2 = S. Bên phải: một mặt phẳng có trục ngang t và trục đứng s. Một hình chữ nhật được tô màu nằm trên trục t, từ trừ tau đến tau, và lên đến độ cao S. Cạnh dưới của hình chữ nhật được vẽ đậm."

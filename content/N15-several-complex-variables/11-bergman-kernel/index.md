@@ -10,7 +10,7 @@ $$ f_a(z) = \frac{1 - a^2}{\sqrt\pi \, (1 - a z)^2} , \qquad f_a(a) = \frac{1}{\
 The unit disc, on the real axis: the best function for $a = 0$, the best function for $a = \frac12$, and the largest possible value at each point $x$ (dashed).
 :::
 
-The square of the largest value is the *Bergman kernel* $K_\Omega(a, a)$. A biholomorphic map changes it by one factor, the square of its Jacobian determinant. So the kernel carries the geometry of $\Omega$: it gives a metric that all automorphisms keep, and it grows at the boundary at a rate that the Levi form fixes.
+The square of the largest value is the *Bergman kernel* $K_\Omega(a, a)$. A biholomorphic map changes it by one factor, the square of the absolute value of its Jacobian determinant. So the kernel carries the geometry of $\Omega$: it gives a metric that all automorphisms keep, and it grows at the boundary at a rate that the Levi form fixes.
 
 The second half of the chapter is about the boundary itself. A real hypersurface in $\mathbb{C}^n$ keeps a part of the Cauchy-Riemann equations. Their solutions are the CR functions, and under suitable hypotheses they are the boundary values of holomorphic functions. One of these equations, with a smooth right side, has no solution at all.
 
