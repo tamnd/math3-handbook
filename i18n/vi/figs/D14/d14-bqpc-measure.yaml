@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-bqpc-measure.py in Vietnamese.
+'$\text{before}$': '$\text{trước khi đo}$'
+'$\text{result } 0,\ p = \tfrac12$': '$\text{kết quả } 0,\ p = \tfrac12$'
+'$\text{result } 1,\ p = \tfrac12$': '$\text{kết quả } 1,\ p = \tfrac12$'
+alt:
+  d14-bqpc-measure: "Ba biểu đồ cột trên các từ 00, 01, 10 và 11. Biểu đồ thứ nhất cho thấy trạng thái trước phép đo. Các cột của nó có chiều cao 2, 1, trừ 1 và 2 chia cho căn của 10. Hai cột đầu có màu, và hai cột sau màu xám. Biểu đồ thứ hai là trạng thái sau kết quả 0, với xác suất 1/2: các cột có màu dài hơn, 2 và 1 chia cho căn của 5, và không có cột màu xám. Biểu đồ thứ ba là trạng thái sau kết quả 1, với xác suất 1/2: các cột màu xám dài hơn, trừ 1 và 2 chia cho căn của 5, và không có cột có màu. Các từ được ghi màu xám bên dưới mỗi biểu đồ."

@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G2-classical-geometry/99-back/04-g2-where-next.md
-source_hash: "377499b2"
+source_hash: "e05fe2b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các ánh xạ Möbius của Chương 11 là các ánh xạ bảo giác của m�
 
 ## A4 Vành
 
-Cuốn sách này coi các trường hữu hạn là cho sẵn, hoặc dựng chúng bằng tay, như trường có bốn phần tử trong @sec:hax-finite-models. A4 dựng mỗi trường hữu hạn dưới dạng một thương $\mathbb{F}_p[x]/(f)$ với $f$ bất khả quy, nên các mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ của Chương 8 tồn tại với mỗi lũy thừa của số nguyên tố $q$. Dạng chuẩn Smith của nó mô tả các nhóm con của $\mathbb{Z}^2$, chẳng hạn các lưới con của các lưới hình nền trong Chương 4. A4 cần A2 và A3.
+Cuốn sách này coi các trường hữu hạn là cho sẵn, hoặc dựng chúng bằng tay, như trường có bốn phần tử trong @sec:hax-finite-models. A4 chỉ ra rằng một thương $\mathbb{F}_p[x]/(f)$ với $f$ bất khả quy là một trường hữu hạn. A5 chứng minh rằng có một trường gồm $q$ phần tử với mỗi lũy thừa $q$ của một số nguyên tố, nên các mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ của Chương 8 tồn tại với mỗi $q$ như vậy. Dạng chuẩn Smith của A4 mô tả các nhóm con của $\mathbb{Z}^2$, chẳng hạn các lưới con của các lưới hình nền trong Chương 4. A4 cần A2 và A3.
 
 ## Các cuốn sách khác
 

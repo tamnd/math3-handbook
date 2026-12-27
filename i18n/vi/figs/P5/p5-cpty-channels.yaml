@@ -1,0 +1,6 @@
+# The labels of figs/P5/p5-cpty-channels.py in Vietnamese.
+'(a)~symmetric': '(a)~đối xứng'
+'(b)~erasure': '(b)~xóa'
+'(c)~Z-channel': '(c)~kênh Z'
+alt:
+  p5-cpty-channels: "Ba sơ đồ với các đầu vào 0 và 1 ở bên trái. Hình bên trái: các mũi tên từ 0 đến 0 và từ 1 đến 1 với xác suất 1 trừ epsilon, và hai mũi tên cắt nhau với xác suất epsilon. Hình ở giữa: các mũi tên từ 0 đến 0 và từ 1 đến 1 có xác suất 1 trừ alpha, và hai mũi tên với xác suất alpha đi tới một dấu hỏi. Hình bên phải: một mũi tên từ 0 đến 0 với xác suất 1, một mũi tên từ 1 đến 0 với xác suất alpha và một mũi tên từ 1 đến 1 với xác suất 1 trừ alpha."
