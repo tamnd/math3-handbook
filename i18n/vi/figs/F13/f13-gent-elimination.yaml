@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-gent-elimination.py in Vietnamese.
+alt:
+  f13-gent-elimination: "Một đường thẳng từ 0 đến một điểm rỗng ứng với epsilon 0. Các vạch nằm ở omega, omega + 5, omega nhân 32, omega lũy thừa 32 và omega lũy thừa omega lũy thừa 31, và sau đó đường thẳng được vẽ bằng nét chấm. Kể từ omega + 5, một mũi tên hình cung dẫn từ mỗi vạch đến vạch tiếp theo. Mỗi cung mang nhãn 2 lũy thừa alpha."
