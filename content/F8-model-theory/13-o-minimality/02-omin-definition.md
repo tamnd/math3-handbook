@@ -65,7 +65,7 @@ Let $\mathfrak{M}$ be o-minimal.
 
 2. Let $I = U \cup V$ with $U$, $V$ definable, disjoint, nonempty and open in $I$. Choose $u \in U$ and $v \in V$. We may assume that $u < v$. Let $s$ be the supremum of $U \cap [u, v]$. It lies in $[u, v] \subseteq I$. If $s \in U$, then $s < v$, and $U$ contains some $(s, q)$ with $q < v$, against the choice of $s$. If $s \in V$, then $s > u$, and $V$ contains some $(q, s)$ with $q > u$, so $q$ is already an upper bound, a contradiction.
 
-3. If no such $c$ exists, take an interval $J \subseteq I$ with $a, b \in J$. If $f$ took the value $d$ at no point of $[a, b]$, the sets $\{x \in (a, b) : f(x) < d\}$ and $\{x \in (a, b) : f(x) > d\}$ would be definable, open and disjoint with union $(a, b)$. By continuity at $a$ and at $b$ both are nonempty, against 2.
+3. Suppose that $f$ takes the value $d$ at no point of $[a, b]$. Then the sets $\{x \in (a, b) : f(x) < d\}$ and $\{x \in (a, b) : f(x) > d\}$ are definable, open and disjoint, and their union is $(a, b)$. By continuity at $a$ and at $b$ both are nonempty, against 2.
 :::
 
 ::: lemma lem:omin-connected (Rules for definably connected sets)
