@@ -1393,9 +1393,9 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the singular Cauchy operator on a closed curve, with S^2 = I'
         concept: singular-cauchy-operator
-
       - scope: C7/12-travelling-salesman
         meaning: 'the set of the vertices with an odd degree in a cheapest spanning tree T'
+
   # S12 Geometry and Transformations
   # S12 Chapter 1
   - latex: '\angle .'
