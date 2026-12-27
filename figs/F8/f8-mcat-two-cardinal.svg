@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.66pt" height="141.07pt" viewBox="0 0 358.66 141.07">
 <!-- figure f8-mcat-two-cardinal from figs/F8/f8-mcat-two-cardinal.py, function chain; fig:mcat-two-cardinal -->
-<metadata id="m3-figure">{"name": "f8-mcat-two-cardinal", "source": "figs/F8/f8-mcat-two-cardinal.py", "function": "chain", "labels": ["fig:mcat-two-cardinal"], "sha256": "274df09762327143be34ffffe2362b9fc595015c433ecac3cbcd11b4e179b7a1", "alt": "A horizontal colored band with the name phi(M) runs through the whole picture. On it stand boxes of growing height from left to right: M_0, M_1, M_2, dots, M_omega, M_(omega+1), dots, and the union K at the right end. Between M_0 and M_1 and between M_1 and M_2 stands the sign for an elementary substructure. Below the boxes: all are isomorphic to M_0, for each alpha below omega_1. Below the last box: size aleph_1."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mcat-two-cardinal", "source": "figs/F8/f8-mcat-two-cardinal.py", "function": "chain", "labels": ["fig:mcat-two-cardinal"], "sha256": "80f05c84c7aa42d30e51b3d7e426e09b107ab82ff7d8fdbb9e3b9ae9554c0699", "alt": "A horizontal colored band with the label phi(M_0) = phi(M_alpha) = phi(K) runs through the whole picture. On it stand boxes of growing height from left to right: M_0, M_1, M_2, dots, M_omega, M_(omega+1), dots, and the union K at the right end. Between M_0 and M_1, between M_1 and M_2, and between M_omega and M_(omega+1) stands the sign for an elementary substructure. Below the boxes: all are isomorphic to M_0, for each alpha below omega_1. Below the last box: size aleph_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

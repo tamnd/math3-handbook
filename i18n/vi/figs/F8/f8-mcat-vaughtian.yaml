@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-mcat-vaughtian.py in Vietnamese.
+'new elements': 'các phần tử mới'
+alt:
+  f8-mcat-vaughtian: "Trái: một khung là mô hình M với hai cột, mỗi cột năm điểm, là các lớp C_0 và C_1. Khung lớn hơn N còn chứa một điểm rỗng c. Điểm này nằm trong khung của lớp C_1, bên dưới năm điểm cũ, và khung ấy kéo ra ngoài M. Lớp C_0 được tô màu. Phải: một khung N có khung M bên trong, và bên trong M là một vùng tô màu mang tên phi(M) = phi(N). Phần của N nằm ngoài M không có chỗ nào thuộc vùng tô màu, và mang nhãn “các phần tử mới”."

@@ -18,7 +18,7 @@ Let $f$ begin with the values $5, 3, 2, 2$. The second proof compares $5 \le 3$,
 What does the first proof say? If all later values are 2 or more, then the smallest value is 2, and $i = 2$ is a possible answer. But four values do not show this. Suppose that $f(1000) = 0$ and that $f(n) = 2$ for all other $n \ge 2$. Then the smallest value is 0, and the only place that the first proof gives is $i = 1000$ (@fig:dial-opening). To find it, you must look at a thousand values, and even then you cannot be sure that no later value is smaller.
 :::
 
-The trouble with the first proof is not that the search takes long. There is no program for it at all.
+The trouble with the first proof is not that the search takes long. There is no program for this search at all.
 
 ::: proposition prop:dial-no-minimum (No program finds the smallest value) {lean="none: planned in math3-lean on Nat.Partrec.Code"}
 There is no program that takes a program for a total function $f \colon \mathbb{N} \to \mathbb{N}$ and gives a place where $f$ has its smallest value.

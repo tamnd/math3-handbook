@@ -61,7 +61,7 @@ For each formula $A$ of $\mathsf{HA}^\omega$ and a list of terms $t$ of types th
 6. $s, t \mathrel{\mathbf{mr}} \exists x \, A(x)$ is $t \mathrel{\mathbf{mr}} A(s)$.
 :::
 
-Compare clause 4 with the clause of Kleene. Here an input $u$ has the right type, and $t u$ always has a value. But this value is evidence for $B$ only if $u$ is evidence for $A$. The formula $t \mathrel{\mathbf{mr}} A$ contains neither $\vee$ nor $\exists$. We call such formulas *$\exists$-free*. For an $\exists$-free formula $A$ the list is empty and $\mathrel{\mathbf{mr}} A$ is $A$ itself, as you see from the clauses.
+Compare clause 4 with the clause of Kleene. Here an input $u$ has the right type, and $t u$ always has a value. But this value is sure to be evidence for $B$ only if $u$ is evidence for $A$. The formula $t \mathrel{\mathbf{mr}} A$ contains neither $\vee$ nor $\exists$. We call such formulas *$\exists$-free*. For an $\exists$-free formula $A$ the list is empty and $\mathrel{\mathbf{mr}} A$ is $A$ itself, as you see from the clauses.
 
 ::: example ex:dial-even-modified (Even or odd with types)
 A modified realizer of $E$ in @eq:dial-even is a list of three functions $z, h, k$ of type $\mathbb{N} \to \mathbb{N}$ with

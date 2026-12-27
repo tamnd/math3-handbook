@@ -1,0 +1,14 @@
+# The labels of figs/F13/f13-dial-system-t.py in Vietnamese.
+'total by a proof': 'toàn phần nhờ một'
+'in $\mathsf{PA}$': 'chứng minh trong $\mathsf{PA}$'
+'in $\mathsf{HA}$': 'chứng minh trong $\mathsf{HA}$'
+'a closed term': 'một hạng thức đóng'
+'of System T': 'của Hệ T'
+'time below $F_\alpha$': 'thời gian dưới $F_\alpha$'
+'for an $\alpha < \varepsilon_0$': 'với một $\alpha < \varepsilon_0$'
+'Friedman, 7.4': 'Friedman, 7.4'
+'Gödel, 7.7': 'Gödel, 7.7'
+'Chapter 5': 'Chương 5'
+'Tait, 7.8': 'Tait, 7.8'
+alt:
+  f13-dial-system-t: "Bốn khung ở bốn góc của một hình chữ nhật. Trên bên trái: toàn phần nhờ một chứng minh trong PA. Trên bên phải: toàn phần nhờ một chứng minh trong HA. Dưới bên phải: một hạng thức đóng của Hệ T. Dưới bên trái: thời gian dưới F alpha với một alpha nhỏ hơn epsilon 0. Một mũi tên hai chiều nối hai khung ở trên, với dòng chữ: Friedman, 7.4. Một mũi tên đi xuống ở bên phải, với dòng chữ: Gödel, 7.7. Một mũi tên chéo đi từ khung dưới bên phải đến khung trên bên trái, với dòng chữ: Tait, 7.8. Một mũi tên hai chiều nối hai khung ở bên trái, với dòng chữ: Chương 5."

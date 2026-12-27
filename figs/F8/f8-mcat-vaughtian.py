@@ -19,10 +19,11 @@ for old in C1:
 a = C0[0]
 assert [u for u in N if E(u, a)] == [u for u in M if E(u, a)] == C0
 
-ALT = ("Left: a box for the model M with two columns of five points, the classes C_0 and C_1. The larger box N also "
-       "contains one hollow point c below the class C_1. The class C_0 is colored. Right: a box N with the box M "
-       "inside it, and inside M a colored region with the name phi(M) = phi(N). The part of N outside M is empty of "
-       "the colored region.")
+ALT = ("Left: a box for the model M with two columns of five points, the classes C_0 and C_1. The larger box N "
+       "also contains one hollow point c. It lies in the box of the class C_1, below the five old points, and "
+       "this box extends out of M. The class C_0 is colored. Right: a box N with the box M inside it, and inside "
+       "M a colored region with the name phi(M) = phi(N). The part of N outside M is empty of the colored "
+       "region, and it has the label: new elements.")
 
 
 @figure("f8-mcat-vaughtian", size=(FULL * 0.95, 2.5), alt=ALT)

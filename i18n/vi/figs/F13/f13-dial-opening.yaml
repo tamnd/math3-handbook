@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-dial-opening.py in Vietnamese.
+'second proof: walk from the left, stop at 2': 'chứng minh thứ hai: đi từ bên trái, dừng tại 2'
+'first proof:': 'chứng minh thứ nhất:'
+'the smallest value': 'giá trị nhỏ nhất'
+alt:
+  f13-dial-opening: "Các điểm ở các chỗ từ 0 đến 6, rồi một khoảng trống, rồi các chỗ 999, 1000 và 1001. Các độ cao là 5, 3, 2 rồi luôn là 2, nhưng tại chỗ 1000 độ cao là 0. Dưới trục có hai mũi tên đi từ 0 đến 1 và từ 1 đến 2, với dòng chữ: chứng minh thứ hai, đi từ bên trái, dừng tại 2. Một mũi tên từ phía trên chỉ vào chỗ 1000, với dòng chữ: chứng minh thứ nhất, giá trị nhỏ nhất."
