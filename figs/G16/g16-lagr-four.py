@@ -99,7 +99,7 @@ def four(a, b, c, d):
         d.arrow(o, o + v, color="ink", width=1.1)
         d.arrow(o, o + w, color="ink", width=1.1)
         d.label(o + v / 2, nv, pos="below" if o is O else "below left", size="footnotesize")
-        d.label(o + w / 2, nw, pos="left", size="footnotesize")
+        d.label(o + w / 2, nw, pos="left" if o is O else "above left", size="footnotesize", gap=3)
         d.point(o, r=2.0)
     x = np.linspace(0, 1, 30)
     d.path(np.stack([1.5 + 0.95 * x, 0.95 + 0.6 * x * (1 - x)], axis=1), color="accent", width=1.2, arrow="->")

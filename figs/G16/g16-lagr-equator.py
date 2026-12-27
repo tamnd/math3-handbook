@@ -79,7 +79,7 @@ def equator(a, b):
     on = TH[np.abs(TH) <= END]
     a.path(flat(space(on, u(on))), color="series1", width=1.4)
     a.label(flat(space(1.62, 0.0)), "E", pos="right")
-    a.label(flat(space(-0.35, float(u(-0.35)))), r"\varphi(E)", pos="below right", color="series1")
+    a.label(flat(space(-0.35, float(u(-0.35)))), r"\varphi(E)", pos="below right", color="series1", gap=4)
     b.path([(-1.3, 0), (1.3, 0)], color="muted", width=style.CTRL, dash="dashed")
     ring(b, space(TH, 0 * TH + 0.5), "ink", 1.2)
     ring(b, space(TH, 0 * TH - 0.5), "series1", 1.4)

@@ -47,7 +47,7 @@ def graph(a, b):
         b.point((x, 0), r=2.1)
     a.label((0.5, 0), "M", pos="below")
     a.label((0, 0.5), "M", pos="left")
-    a.label((0.93, 0.93), r"\Delta", pos="above left")
+    a.label((0.72, 0.72), r"\Delta", pos="below right")
     a.label((0.36, float(psi(0.36))), r"\operatorname{graph}\psi", pos="below right", color="series1",
             size="footnotesize")
     b.label((0.97, 0), "M", pos="above")

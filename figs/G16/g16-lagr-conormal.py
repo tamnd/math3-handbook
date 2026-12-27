@@ -56,7 +56,7 @@ def conormal(a, b):
         a.arrow(p, p + LEN * n, color="series1", width=0.9)
         a.arrow(p, p - LEN * n, color="series2", width=0.9)
         a.point(p, r=1.3)
-    a.label((0.0, 0.0), "K", pos="center")
+    a.label((0.0, B), "K", pos="above", gap=3)
     b.circle((0, 0), 1.5, color="series1", width=1.0)
     b.circle((0, 0), 0.5, color="series2", width=1.0)
     b.circle((0, 0), 1.0, color="ink", width=1.4)
