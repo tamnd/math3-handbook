@@ -177,6 +177,9 @@ symbols:
       - scope: F9/12-forcing-proof-assistant
         meaning: 'the value of a formula \varphi in a Boolean-valued model, as \lVert \varphi \rVert'
         concept: boolean-valued-model
+      - scope: F8/03-ultraproducts
+        meaning: 'the set of the indices i for which the factor \mathfrak{M}_i satisfies \varphi(a(i)), as \lVert \varphi(a) \rVert'
+        concept: ultraproduct
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -1789,6 +1792,8 @@ symbols:
         meaning: 'the rate of growth of a group, the limit of b(n)^{1/n}'
       - scope: N23/06-steepest-descent
         meaning: 'the unit direction of a path at a saddle point'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the forgetful functor from the representations of a finite group, or from the modules over an algebra, to vector spaces'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2338,6 +2343,9 @@ symbols:
         meaning: is about equal to, as in a \approx b
       - scope: G17/05-ends-of-groups
         meaning: 'two cuts C and D that point at the same vertex of the structure tree, as C \approx D'
+      - scope: F8/03-ultraproducts
+        meaning: 'is infinitely near, as in x \approx y when x - y is infinitely small'
+        concept: nonstandard-reals
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -2672,6 +2680,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the unsat value at which the rounds of the gap amplification stop'
       - scope: P4/04-mixing-first-look
         meaning: 'the spectral gap of a reversible chain; \gamma_* is the absolute spectral gap'
       - scope: C3/12-conjugate-gradients
@@ -3229,6 +3239,8 @@ symbols:
         meaning: the dyadic grid of the mesh 2^{-n}
       - scope: P4/13-donsker
         meaning: 'the largest distance between an empirical distribution function and the true one, as D_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the predicate for the multiples of n'
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -3668,6 +3680,8 @@ symbols:
         concept: universal-theory
       - scope: N24/04-abel-radon
         meaning: 'the Chebyshev polynomial with T_n(\cos \psi) = \cos n\psi, as T_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4179,6 +4193,8 @@ symbols:
         meaning: 'a character of the algebra \mathbb{C}\delta \oplus L^1(0, \infty), as \varphi_z for Re z >= 0 and \varphi_\infty'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the functions of an asymptotic scale, as \varphi_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the form \varphi_{-\infty} of a formula \varphi for values of x below all bounds'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4464,6 +4480,8 @@ symbols:
         meaning: 'the coproduct \Delta : C \to C \otimes C of a comonoid object, a coalgebra or a bialgebra'
       - scope: N24/01-volterra-equations
         meaning: 'the triangle of all (t, s) with 0 <= s <= t <= T'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'a common multiple of the numbers m in the parts D_m of a formula'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4589,6 +4607,8 @@ symbols:
         meaning: 'the end omega_p of the passband, the start omega_s of the stopband, and the cutoff omega_c'
       - scope: G13/10-smooth-morphisms
         meaning: 'the canonical sheaf \omega_{X/S} of a smooth morphism, or \omega_X over a field'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the twisted fibre functor for the group of order 2 with the factor d on the product of two minus parts, as \omega_d'
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -4725,6 +4745,9 @@ symbols:
     local:
       - scope: N7
         meaning: the Hilbert space adjoint of a bounded operator T between Hilbert spaces
+      - scope: F8/04-quantifier-elimination
+        meaning: 'a model companion of a theory T'
+        concept: model-companion
   - latex: 'A^{*}'
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
@@ -5484,6 +5507,8 @@ symbols:
     concept: liouville-function
     volume: T1
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the largest absolute value of an eigenvalue of a regular graph G other than the first one, as \lambda(G)'
       - scope: D14/05-randomized-classes
         meaning: the largest absolute value of an eigenvalue of the adjacency matrix of a regular graph G other than the first, as lambda(G)
       - scope: C4/08-newton-quasi-newton
@@ -5827,6 +5852,8 @@ symbols:
         meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
       - scope: F8/01-structures-theories
         meaning: 'the language \mathcal{L}_K of the vector spaces over a field K'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the language \mathcal{L}_K of the vector spaces over K, and the language \mathcal{L}_{\mathbb{Z}} with +, <, 0, 1 and D_n for n \geq 2'
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -6213,6 +6240,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the long word of a letter a, the table of the linear function x \mapsto a \cdot x, as H(a)'
       - scope: P7/04-optimal-tests
         meaning: 'the Hellinger distance of two laws, the L_2 distance of the roots of their densities, as H(P, Q)'
       - scope: P5/02-divergence-information
@@ -10133,6 +10162,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'the growth of the size in one round of the gap amplification, a factor'
       - scope: P7/05-m-estimators
         meaning: 'the number of the blocks of the median of means'
       - scope: P7/01-models-sufficiency
@@ -10404,6 +10435,8 @@ symbols:
         meaning: the decreasing rearrangement of f
       - scope: F14/06-rigid-categories
         meaning: 'the mate of a morphism f between objects with left duals, a morphism from Y^* to X^*'
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the functor from the representations of G to those of H that a homomorphism f from H to G gives'
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -11313,6 +11346,9 @@ symbols:
     local:
       - scope: F9/10-measurable-cardinals
         meaning: 'the element of the ultrapower of the universe that the function f represents'
+      - scope: F8/03-ultraproducts
+        meaning: 'the element of an ultraproduct that the function f represents'
+        concept: ultraproduct
   - latex: 'f_*'
     meaning: the homomorphism induced by a map f
     concept: induced-homomorphism
@@ -12004,6 +12040,8 @@ symbols:
     concept: dissimilarity-matrix
     volume: C5
     local:
+      - scope: D14/11-pcp-theorem
+        meaning: 'a constraint graph, a graph with an alphabet \Sigma and a constraint for each edge'
       - scope: C5/10-random-projections
         meaning: the k by d matrix of independent standard normal numbers of a random projection
       - scope: C4/11-stochastic-gradient
@@ -15657,6 +15695,9 @@ symbols:
   - latex: '\mathsf{mod}_{.}'
     meaning: 'the category of the finitely generated left modules over a ring'
     volume: A10
+    local:
+      - scope: F14/10-tannaka-finite-groups
+        meaning: 'the category of the finite-dimensional left modules over an algebra or a Hopf algebra, as \mathsf{mod}_A'
   - latex: '\mathcal{T}^{\le 0}'
     meaning: 'the left half of a t-structure on a triangulated category'
     volume: A10
@@ -17573,6 +17614,27 @@ symbols:
     meaning: the sets with interactive proofs with several provers
     concept: multi-prover-interactive-proof
     volume: D14
+  # D14 Computational Complexity, Chapter 11
+  - latex: '\mathrm{PCP}(.)'
+    meaning: 'the sets with a verifier with r coins and q questions to a proof, as \mathrm{PCP}(r, q)'
+    concept: pcp-verifier
+    volume: D14
+  - latex: '\mathrm{val}(.)'
+    meaning: 'the largest part of the constraints of I that one assignment satisfies, as \mathrm{val}(I)'
+    concept: constraint-satisfaction-problem
+    volume: D14
+  - latex: '\mathrm{UNSAT}(.)'
+    meaning: 'the least part of the edges of a constraint graph G that an assignment violates, as \mathrm{UNSAT}(G)'
+    concept: unsat-value
+    volume: D14
+  - latex: 'G^t'
+    meaning: 'the power of a constraint graph G, with one edge for each walk with t steps'
+    concept: graph-powering
+    volume: D14
+  - latex: '\mathrm{dist}(.)'
+    meaning: 'the distance from f to a nearest linear function, the least part of the points at which they differ, as \mathrm{dist}(f)'
+    concept: linearity-test
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -18324,6 +18386,10 @@ symbols:
     meaning: 'the right dual of an object X of a monoidal category'
     concept: dual-object
     volume: F14
+    local:
+      - scope: F8/03-ultraproducts
+        meaning: 'the meaning in the nonstandard real numbers of a set A of real numbers or of a real function f, as {}^*A and {}^*f'
+        concept: nonstandard-reals
   - latex: 'a_X'
     meaning: 'the component from X to X^{**} of a pivotal structure at the object X'
     concept: pivotal-category
@@ -18644,3 +18710,42 @@ symbols:
     meaning: 'the Fourier coefficient of Rf(\varphi, p) in the angle \varphi, as g_l(p), where f_l(r) is the one of f'
     concept: cormack-formula
     volume: N24
+  # F8 Model Theory, Chapter 3
+  - latex: '\mathbb{K}'
+    meaning: 'the ultraproduct of the fields \mathbb{F}_p over a nonprincipal ultrafilter on the set of the primes'
+    concept: ultraproduct
+    volume: F8
+  - latex: '\mathfrak{M}^I / U'
+    meaning: 'the ultrapower of a structure \mathfrak{M} over an ultrafilter U on a set I'
+    concept: ultrapower
+    volume: F8
+  - latex: '\mathbb{F}_p((t))'
+    meaning: 'the field of the formal Laurent series over \mathbb{F}_p'
+    volume: F8
+  - latex: '{}^*\mathbb{R}'
+    meaning: 'the field of the nonstandard real numbers'
+    concept: nonstandard-reals
+    volume: F8
+  - latex: '\operatorname{st}(.)'
+    meaning: 'the standard part of a finite nonstandard real number x, as \operatorname{st}(x)'
+    concept: standard-part
+    volume: F8
+  # F14 Monoidal Categories, Chapter 10
+  - latex: '\operatorname{Aut}^{\otimes}(.)'
+    meaning: 'the group of the tensor automorphisms of a strong monoidal functor F, as \operatorname{Aut}^{\otimes}(F)'
+    concept: tensor-automorphism
+    volume: F14
+  - latex: 'c_\xi'
+    meaning: 'the coefficient map of a linear form \xi on a representation, v \mapsto (x \mapsto \xi(xv))'
+    volume: F14
+  # F8 Model Theory, Chapter 4
+  - latex: '\operatorname{DOAG}'
+    meaning: 'the theory of the ordered divisible abelian groups'
+    concept: ordered-divisible-abelian-group
+    volume: F8
+  - latex: 'T^+'
+    meaning: 'the theory T with a name for each formula'
+    volume: F8
+  - latex: '\mathcal{L}^+'
+    meaning: 'the language \mathcal{L} with a new predicate for each formula'
+    volume: F8

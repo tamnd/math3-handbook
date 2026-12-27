@@ -1,0 +1,9 @@
+key: cooper1972
+type: chapter
+authors: [D. C. Cooper]
+title: Theorem proving in arithmetic without multiplication
+booktitle: "Machine Intelligence 7"
+year: 1972
+pages: 91-99
+open: false
+note: Gives an elimination of quantifiers for the integers with addition that needs no disjunctive normal form.
