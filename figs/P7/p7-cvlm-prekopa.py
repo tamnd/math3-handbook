@@ -44,6 +44,6 @@ def prekopa(c):
     c.curve(part(X, F, -4, 3.4, 4), color="ink", width=0.9)
     c.curve(part(X, G, -4, 3.4, 4), color="ink", width=0.9, dash="dashed")
     c.curve(part(Z, Q, -4, 3.4, 8), width=1.8)
-    c.label((-2.95, 0.36), "f", pos="center")
+    c.label((-3.2, 0.42), "f", pos="center")
     c.label((2.35, 0.75), "g", pos="center")
     c.label((-0.4, 0.87), "q", pos="center", color="accent")

@@ -37,7 +37,8 @@ ALT = ("A graph over h from -7 to 7. The solid line is horizontal at the height 
 
 @figure("p7-cvlm-minimax", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def minimax(c):
-    c.axes(-7, 7, 0, 6, xlabel="h", ylabel="", xticks=[-6, -4, -2, 2, 4, 6], yticks=[1, 2, 3, 4, 5], over=0.0, zero="0")
+    c.axes(-7, 7, 0, 6, xlabel="h", ylabel="", xticks=[-6, -4, -2, 2, 4, 6], yticks=[2, 3, 4, 5], over=0.0, zero="0")
+    c.label((-7, 1), "1", pos="left")
     c.segment((-7, 1), (7, 1), color="ink", width=0.9)
     c.curve([(h, shrunk(h)) for h in HS], color="ink", width=0.9, dash="dashed")
     c.curve([(h, hodges(h)) for h in HS], width=1.8)

@@ -65,7 +65,7 @@ Since $M$ is unique, it is $N(0, \frac\pi2 - 1)$ (@fig:cvlm-convolution). The me
 :::
 
 ::: figure fig:cvlm-convolution {fig=p7-cvlm-convolution width=0.8}
-The best limit law $N(0, 1)$ for a normal mean (solid), the law $M = N(0, 0.571)$ of the added error (dotted), and their convolution $N(0, \frac\pi2)$ (thick, colored), the limit law of the median.
+The limit law $N(0, 1)$ of the mean (solid), the law $M = N(0, 0.571)$ of the added error (dotted), and their convolution $N(0, \frac\pi2)$ (thick, colored), the limit law of the median.
 :::
 
 ::: corollary cor:cvlm-covariance (The covariance bound) {lean="none: rests on thm:cvlm-convolution"}

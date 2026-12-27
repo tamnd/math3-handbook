@@ -36,8 +36,8 @@ def steps(h):
 
 
 ALT = ("Two graphs of distribution functions from -3.5 to 3.5. (a) One smooth curve that rises from 0 to 1 and has the value one half at 0. "
-       "(b) Three curves that are nearly 0, jump almost to 1 at one point and then stay near 1. The solid curve jumps at 0, the dashed "
-       "one at -1 and the dotted one at -2, where the height after the jump is about 0.88.")
+       "(b) Three curves that are nearly 0, jump almost to 1 at one point and then stay near 1. The solid curve jumps at 0, the "
+       "dashed one at -1 and the dotted one at -2, where the height after the jump is about 0.88.")
 
 
 @figure("p7-cvlm-regular", size=(FULL, 2.0), panels=2, aspect="auto", alt=ALT)

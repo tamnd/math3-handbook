@@ -45,7 +45,8 @@ ALT = ("A graph over theta from -1 to 1. A gray horizontal line is at the height
 
 @figure("p7-cvlm-hodges", size=(WIDE, 2.6), aspect="auto", alt=ALT)
 def hodges(c):
-    c.axes(-1, 1, 0, 12, xlabel="\\theta", ylabel="", xticks=[-1, -0.5, 0.5, 1], yticks=[1, 5, 10], over=0.0, zero="0")
+    c.axes(-1, 1, 0, 12, xlabel="\\theta", ylabel="", xticks=[-1, -0.5, 0.5, 1], yticks=[5, 10], over=0.0, zero="0")
+    c.label((-1, 1), "1", pos="left")
     c.segment((-1, 1), (1, 1), color="muted", width=1.0)
     c.curve(CURVES[25], color="ink", width=0.9, dash="dotted")
     c.curve(CURVES[100], color="ink", width=0.9, dash="dashed")

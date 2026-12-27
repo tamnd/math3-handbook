@@ -1,0 +1,3 @@
+# The alt text of figs/P7/p7-cvlm-hodges.py in Vietnamese.
+alt:
+  p7-cvlm-hodges: "Một đồ thị theo theta từ -1 đến 1. Một đường xám nằm ngang ở độ cao 1. Mỗi đường trong ba đường cong đều gần 0 tại theta = 0, có một đỉnh ở mỗi bên, và hạ về đường xám khi xa 0. Với n = 25, các đỉnh cao khoảng 3 và rộng; với n = 100, chúng cao 5.6 tại 0.3; với n = 400, chúng cao 11.4 và hẹp, tại 0.2."

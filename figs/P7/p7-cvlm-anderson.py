@@ -48,8 +48,8 @@ def anderson(a, b):
         for pts in LEVELS:
             c.path(pts, color="muted", width=0.6)
         c.point((0, 0), r=1.4)
-    a.label((-1.05, 0.85), "C", pos="center", color="accent")
+    a.label((0.85, -1.45), "C", pos="center", color="accent")
     b.arrow((0, 0), MOVE, width=0.9)
-    b.label((MOVE[0] - 1.05, MOVE[1] + 0.85), "C - \\theta", pos="center", color="accent")
+    b.label((2.45, -0.7), "C - \\theta", pos="center", color="accent")
     a.caption = "at its place"
     b.caption = "moved"
