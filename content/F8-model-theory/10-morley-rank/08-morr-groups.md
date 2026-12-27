@@ -60,7 +60,7 @@ The fibers of $f$ are cosets of the kernel. So $\operatorname{MR}(f(G)) = \opera
 
    *Inside $G_2$.* Let $c, c' \in G_2 \setminus W$. Then $u = 2v$ and $u' = 2v'$ are not $0$, and $w' - w \in W \cap G_2 = 2W$, say $w' - w = 2t$. As before, some automorphism is the identity on $W$ and maps $v$ to $v' + t$. It maps $c$ to $c'$. So a definable subset of $G_2$ is finite or cofinite in $G_2$, in each $\mathfrak{N}$. So $G_2$ is strongly minimal, and each coset has rank $1$ too.
 
-   *The result.* There are infinitely many cosets of $G_2$, so $\operatorname{MR}(G) \geq 2$. Of two disjoint definable sets, one lies in finitely many cosets, so its rank is at most $1$. So $\operatorname{MR}(G) = 2$ and $\operatorname{MD}(G) = 1$. By part 1 of @thm:morr-chains, $G$ is connected. The same automorphisms with a countable $W$ show that there are countably many $1$-types over a countable set, so $G$ is ω-stable.
+   *The result.* There are infinitely many cosets of $G_2$, so $\operatorname{MR}(G) \geq 2$. Of two disjoint definable sets, one lies in finitely many cosets, so its rank is at most $1$. So $\operatorname{MR}(G) = 2$ and $\operatorname{MD}(G) = 1$. A countable set lies in a countable model $W$, and a basis of $W$ is part of a basis of each elementary extension. The same automorphisms show that $S_1(W)$ is countable: there is one type for each $w \in W$, one for each coset $w + G_2$, and one more. So $G$ is ω-stable, and by part 1 of @thm:morr-chains it is connected.
 :::
 
 ## Types over a model are definable

@@ -18,7 +18,7 @@ are disjoint, since $c = y - x^2$ is fixed by the point. So the plane has size a
 
 Two things can go wrong with the rule, and both have a cure.
 
-*The rule sees only the parameters in the model.* Let $E$ be an equivalence relation on $M$ with exactly one class of size $n$ for each $n \geq 1$ and no other class. Section 10.5 shows that each definable subset of $M$ is finite or cofinite, so the rule does not give $M$ size at least $2$. But some elementary extension of $M$ has an infinite class. This class and its complement are both infinite. So the count of disjoint parts depends on the model that we look at. The cure is to count in a model that has enough elements, an $\aleph_0$-saturated one.
+*The rule sees only the parameters in the model.* Let $E$ be an equivalence relation on $M$ with exactly one class of size $n$ for each $n \geq 1$ and no other class. Section 10.5 shows that each definable subset of $M$ is finite or cofinite, so the rule does not give $M$ size at least $2$. But some elementary extension of $M$ has an infinite class. This class and its complement are both infinite. The cure is to count in a model that has enough elements, an $\aleph_0$-saturated one.
 
 *The rule may have no end.* In $(\mathbb{Q}, <)$ the interval $(0, 1)$ contains the disjoint intervals $(\frac{1}{n+1}, \frac{1}{n})$ for $n \geq 1$. Each of them contains infinitely many disjoint intervals again, and so on. So $(0, 1)$ has size at least $n$ for each $n$. There are also sets that have size at least $n$ for each $n$ and whose parts do come to an end, after more steps than there are natural numbers. The cure is to count with [[ordinal|ordinals]], and to say $\infty$ if no ordinal is enough.
 

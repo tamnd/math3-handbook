@@ -58,7 +58,7 @@ Chapter 12 studies theories that are $\kappa$-stable for some $\kappa$ only.
 To show that a theory is not ω-stable, find a tree, for example from the cosets of a descending chain of definable groups, as @exr:morr-integers shows for $(\mathbb{Z}, +)$.
 
 ::: pitfall pit:morr-unstable-definable (One bad formula is enough)
-Being ω-stable is a property of all definable sets together. The field $\mathbb{C}$ with a predicate for $\mathbb{R}$ is not ω-stable. The order of $\mathbb{R}$ is definable in it: $x < y$ if and only if $y - x$ is a nonzero square of an element of $\mathbb{R}$.
+Being ω-stable is a property of all definable sets together. The field $\mathbb{C}$ with a predicate for $\mathbb{R}$ is not ω-stable. The order of $\mathbb{R}$ is definable in it, and this is enough by @exr:morr-orders: $x < y$ if and only if $y - x$ is a nonzero square of an element of $\mathbb{R}$.
 :::
 
 ::: check chk:morr-omega-stable

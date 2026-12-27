@@ -28,5 +28,5 @@ def degree(c):
     c.label((2.4, H / 2), "X_2", pos="center")
     c.label((5.1, H / 2), "X_3", pos="center")
     c.curve(Y, color="accent", width=1.3)
-    c.label((3.42, 1.55), "Y", pos="right", color="accent")
+    c.label((2.95, 1.55), "Y", pos="right", color="accent")
     c.brace((0, H + 0.12), (6.0, H + 0.12), "X")

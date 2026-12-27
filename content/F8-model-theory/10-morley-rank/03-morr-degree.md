@@ -72,7 +72,7 @@ Let $\mathfrak{M}$ be a structure and $A \subseteq M$.
 :::
 
 ::: example ex:morr-type-degree (Degree 2 over a small set)
-Let $E$ have exactly two classes on $M$, both infinite. Over $\emptyset$ there is only one $1$-type $p$, since for any two elements of $M$ some automorphism moves one to the other. The formula $x = x$ is in $p$, and each formula in $p$ defines all of $M$. So $\operatorname{MR}(p) = 1$ and $\operatorname{MD}(p) = 2$. Over a set $A$ with one element $a$ there are two types of rank $1$, given by $E(x, a)$ with $x \neq a$ and by $\neg E(x, a)$. Both have degree $1$. The number of the types of rank $1$ over $M$ is $2$, as part 3 says.
+Let $E$ have exactly two classes on a countable set $M$, both infinite. Over $\emptyset$ there is only one $1$-type $p$, since for any two elements of $M$ some automorphism moves one to the other. The formula $x = x$ is in $p$, and each formula in $p$ defines all of $M$. So $\operatorname{MR}(p) = 1$ and $\operatorname{MD}(p) = 2$. Over a set $A$ with one element $a$ there are two types of rank $1$, given by $E(x, a)$ with $x \neq a$ and by $\neg E(x, a)$. Both have degree $1$. The number of the types of rank $1$ over $M$ is $2$, as part 3 says.
 :::
 
 ::: check chk:morr-degree

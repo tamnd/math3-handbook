@@ -14,7 +14,7 @@ A finite pregeometry is a *matroid*, an object of combinatorics. The library Mat
 
 The conjecture of Cherlin and Zilber is open. The main theorem of the book of Altınel, Borovik and Cherlin is the case with an infinite elementary abelian $2$-subgroup [@altinelborovikcherlin2008]. The survey of Tent calls the general case "still wide open" [@tent2026].
 
-The *stable fields conjecture* says that each infinite stable field is separably closed. Conant, Freitag, Terry and Ye claim a proof for positive characteristic, in a preprint of 23 November 2026 with a second version of 3 December [@conantfreitagterry2026]. The authors say that they found the proof with ChatGPT and rewrote it themselves. The preprint is not refereed. We read its introduction on 27 December 2026.
+The *stable fields conjecture* says that each infinite stable field is separably closed. Conant, Freitag and Terry claim a proof for positive characteristic in a preprint of 23 November 2026. Ye is an author of its second version of 3 December [@conantfreitagterry2026]. The authors say that they found the proof with ChatGPT and rewrote it themselves. The preprint is not refereed. We read its introduction on 27 December 2026.
 
 ## Where it goes
 

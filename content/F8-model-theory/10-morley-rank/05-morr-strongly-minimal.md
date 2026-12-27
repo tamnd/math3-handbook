@@ -45,7 +45,7 @@ The theory in example 2 is complete: infinite vector spaces over $K$ of the same
 :::
 
 ::: example ex:morr-minimal-not-strongly (Minimal, but not strongly minimal)
-Let $\mathfrak{M}$ have an equivalence relation $E$ with exactly one class of size $n$ for each $n \geq 1$. Suppose that $X \subseteq M$ is definable over a finite set $A$, and that $X$ and $M \setminus X$ are infinite. Each class is finite. So for each $m$ both $X$ and its complement contain elements whose class has more than $m$ elements. By @prop:mtyp-realize some countable elementary extension $\mathfrak{N}$ has elements $c$ and $c'$ in infinite classes such that $c$ satisfies the formula of $X$ and $c'$ does not.
+Let $\mathfrak{M}$ have an equivalence relation $E$ with exactly one class of size $n$ for each $n \geq 1$ and no other class. Suppose that $X \subseteq M$ is definable over a finite set $A$, and that $X$ and $M \setminus X$ are infinite. Each class is finite. So for each $m$ both $X$ and its complement contain elements whose class has more than $m$ elements. By @prop:mtyp-realize some countable elementary extension $\mathfrak{N}$ has elements $c$ and $c'$ in infinite classes such that $c$ satisfies the formula of $X$ and $c'$ does not.
 
 All infinite classes of $\mathfrak{N}$ have size $\aleph_0$, and they do not meet $M$. So an automorphism of $\mathfrak{N}$ fixes $M$ and maps $c$ to $c'$, a contradiction. So $M$ is minimal.
 
@@ -68,10 +68,10 @@ Suppose that $b \notin \operatorname{acl}(A \cup c)$. The set $\{y \in D : \thet
 Choose different solutions $c_0, \dots, c_n$ of $\chi$. All but at most $(n + 1) m$ elements $y \in D$ satisfy all of $\theta(c_0, y), \dots, \theta(c_n, y)$. The set $D$ is infinite, so there is such a $y$. But then $\theta(x, y)$ has at least $n + 1$ solutions, a contradiction.
 :::
 
-@fig:morr-exchange shows the theorem in two of the examples. In a vector space, let $c = \lambda a + \mu b$ be in the span of $a$ and $b$ and not in the span of $a$. Then $\mu \neq 0$, so $b = \mu^{-1}(c - \lambda a)$. In an infinite set without structure, $\operatorname{acl}(A) = A$.
+@fig:morr-exchange shows the theorem in two of the examples. In a vector space, let $c = \lambda a + \mu b$ be in the span of $a$ and $b$ and not in the span of $a$. Then $\mu \neq 0$, so $b = \mu^{-1}(c - \lambda a)$.
 
 ::: figure fig:morr-exchange {fig=f8-morr-exchange width=0.95}
-Left: vectors $a$, $b$ and $c = a + \frac{1}{2} b$. The vector $c$ is not on the line of $a$, so $b = 2c - 2a$ is in the span of $a$ and $c$. Right: a set without structure. Each set is closed, so an element that enters with $b$ is $b$. The left picture shows real scalars only.
+Left: vectors $a$, $b$ and $c = a + \frac{1}{2} b$. The vector $c$ is not on the line of $a$, so $b = 2c - 2a$ is in the span of $a$ and $c$. Right: a set without structure. Here $\operatorname{acl}(A) = A$ for each set $A$, so an element that enters with $b$ is $b$. The left picture shows real scalars only.
 :::
 
 The theorem fails for larger sets. In $\mathbb{C}^2$ let $b = (s, t)$ and $c = (s, 0)$ with $s$ and $t$ algebraically independent. Then $c \in \operatorname{acl}(b)$ and $c \notin \operatorname{acl}(\emptyset)$, but $b \notin \operatorname{acl}(c)$.

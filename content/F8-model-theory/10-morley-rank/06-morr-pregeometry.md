@@ -18,7 +18,7 @@ A set $B \subseteq X$ is *independent* if $b \notin \operatorname{cl}(B \setminu
 A vector space with the span is a pregeometry. So is a strongly minimal set with the algebraic closure.
 
 ::: corollary cor:morr-acl-pregeometry (Algebraic closure on a strongly minimal set)
-Let $D$ be a minimal definable set in $\mathfrak{M}$ that is defined over $A \subseteq M$. For $B \subseteq D$ put $\operatorname{cl}_A(B) = \operatorname{acl}(A \cup B) \cap D$. Then $D$ with $\operatorname{cl}_A$ is a pregeometry.
+Let $D$ be a minimal definable set in $\mathfrak{M}$ that is defined over $A \subseteq M$. For $B \subseteq D$ put $\operatorname{cl}_A(B) = \operatorname{acl}(A \cup B) \cap D$. If $D \subseteq M^n$, we use the entries of the tuples in $B$, and $\operatorname{cl}_A(B)$ consists of the tuples in $D$ with entries in the closure. Then $D$ with $\operatorname{cl}_A$ is a pregeometry.
 :::
 
 ::: proof
@@ -46,14 +46,12 @@ The size of a basis of $Y$ is the *dimension* $\dim(Y)$. For a strongly minimal 
 
 ## Models with a dimension
 
-For each length there is only one type of independent tuples.
-
 ::: lemma lem:morr-independent-type (The type of an independent tuple)
 Let $\varphi$ be a strongly minimal formula over $A \subseteq M$. Let $\mathfrak{M}$ and $\mathfrak{N}$ be structures, and let $f \colon A \to N$ be a partial elementary map from $\mathfrak{M}$ to $\mathfrak{N}$. Let $b_1, \dots, b_n$ be independent over $A$ in $\varphi(\mathfrak{M})$, and $c_1, \dots, c_n$ independent over $f(A)$ in $\varphi(\mathfrak{N})$. Then $f \cup \{(b_i, c_i) : i \leq n\}$ is partial elementary.
 :::
 
 ::: proof
-Here $\varphi(\mathfrak{N})$ is the set that the formula defines after $f$ is applied to its parameters. We use induction on $n$, and we put $b' = (b_1, \dots, b_{n-1})$ and $c' = (c_1, \dots, c_{n-1})$. By induction $f \cup \{(b', c')\}$ is partial elementary. Let $\psi(x, y)$ be over $A$, and let $\psi^f$ be its image under $f$. Suppose that $\psi(b_n, b')$ holds. Since $b_n \notin \operatorname{acl}(A \cup b')$, the solutions of $\varphi(x) \wedge \neg \psi(x, b')$ are finite in number, say there are $m$ of them. The same number is right for $\varphi^f(x) \wedge \neg \psi^f(x, c')$ in $\mathfrak{N}$. Since $c_n \notin \operatorname{acl}(f(A) \cup c')$, the element $c_n$ is not one of them. So $\psi^f(c_n, c')$ holds. The case of $\neg \psi$ is the same.
+Here $\varphi(\mathfrak{N})$ is the set that the formula defines after $f$ is applied to its parameters. It is strongly minimal too, since test 3 of @prop:morr-sm-tests is a set of first-order conditions on the parameters. We use induction on $n$, and we put $b' = (b_1, \dots, b_{n-1})$ and $c' = (c_1, \dots, c_{n-1})$. By induction $f \cup \{(b', c')\}$ is partial elementary. Let $\psi(x, y)$ be over $A$, and let $\psi^f$ be its image under $f$. Suppose that $\psi(b_n, b')$ holds. Since $b_n \notin \operatorname{acl}(A \cup b')$, the solutions of $\varphi(x) \wedge \neg \psi(x, b')$ are finite in number, say there are $m$ of them. The same number is right for $\varphi^f(x) \wedge \neg \psi^f(x, c')$ in $\mathfrak{N}$. Since $c_n \notin \operatorname{acl}(f(A) \cup c')$, the element $c_n$ is not one of them. So $\psi^f(c_n, c')$ holds. The case of $\neg \psi$ is the same.
 :::
 
 ::: theorem thm:morr-dimension-model (A model is determined by its dimension)
@@ -69,7 +67,7 @@ Here $\varphi(\mathfrak{N})$ is the set that the formula defines after $f$ is ap
 
 *Part 2.* An isomorphism carries bases to bases. If the dimensions are equal, take $A = \emptyset$ in part 1 and let $\varphi$ be $x = x$. The empty map is partial elementary, since $T$ is complete. The map of part 1 is a bijection from $M$ to $N$ that keeps all formulas.
 
-*Part 3.* We use the test of Tarski and Vaught (@thm:lsk-tarski-vaught). Let $\psi(x)$ be a formula over $K$ with a solution in $M$. If it has finitely many solutions, then they lie in $\operatorname{acl}(K) = K$. Otherwise its solutions are cofinite in $M$, and one of them is in the infinite set $K$.
+*Part 3.* We use the test of Tarski and Vaught (@thm:lsk-tarski-vaught). The set $K$ is a substructure, since values of terms at elements of $K$ lie in $\operatorname{acl}(K)$. Let $\psi(x)$ be a formula over $K$ with a solution in $M$. If it has finitely many solutions, then they lie in $\operatorname{acl}(K) = K$. Otherwise its solutions are cofinite in $M$, and one of them is in the infinite set $K$.
 
 *Part 4.* Let $\mathfrak{M}$ be a model of size $\kappa$ with a basis $B$. Then $M = \operatorname{acl}(B)$, so $\kappa \leq \lvert B \rvert + \aleph_0$ by part 5 of @prop:mstr-closure-rules. Since $\kappa > \aleph_0$, we get $\lvert B \rvert = \kappa$. So all models of size $\kappa$ have dimension $\kappa$, and part 2 applies.
 :::

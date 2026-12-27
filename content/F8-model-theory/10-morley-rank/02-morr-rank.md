@@ -15,7 +15,7 @@ Let $\mathfrak{M}$ be an $\aleph_0$-saturated structure, and let $X$ be a defina
 
 The **Morley rank** $\operatorname{MR}(X)$ is the ordinal $\alpha$ with $\operatorname{MR}(X) \geq \alpha$ and not $\operatorname{MR}(X) \geq \alpha + 1$. If $\operatorname{MR}(X) \geq \alpha$ for each ordinal $\alpha$, then $\operatorname{MR}(X) = \infty$. For the empty set we put $\operatorname{MR}(\emptyset) = -\infty$.
 
-Let $\varphi(x, a)$ be a formula with parameters $a$ in any structure $\mathfrak{M}$. Its rank $\operatorname{MR}(\varphi(x, a))$ is the rank of the set that it defines in an $\aleph_0$-saturated elementary extension of $\mathfrak{M}$.
+Let $\varphi(x, a)$ be a formula with parameters $a$ in any structure $\mathfrak{M}$. Its rank $\operatorname{MR}(\varphi(x, a))$ is the rank of the set that it defines in an $\aleph_0$-saturated elementary extension of $\mathfrak{M}$ (@cor:mtyp-saturated-size).
 :::
 
 We use the order $-\infty < \alpha < \infty$ for all ordinals $\alpha$. We say that $X$ *has a rank* if $\operatorname{MR}(X) \neq \infty$.
@@ -96,7 +96,7 @@ Let $E$ be an equivalence relation on a countable set $M$ with infinitely many c
 :::
 
 ::: example ex:morr-dense-order (A dense order has no rank)
-Let $\mathfrak{M}$ be an $\aleph_0$-saturated dense linear order without endpoints. We show by induction on $\alpha$ that each interval $(a, b)$ with $a < b$ has rank at least $\alpha$. It is not empty, and limits are direct. The interval contains elements $c_0 < c_1 < c_2 < \cdots$, and by induction the disjoint intervals $(c_i, c_{i+1})$ have rank at least $\alpha$. So $\operatorname{MR}((a, b)) \geq \alpha + 1$. So each interval has rank $\infty$. By part 3 a definable set in $\mathfrak{M}$ is finite or has rank $\infty$, since it is a finite union of points and intervals (@thm:dfn-dlo-qe).
+Let $\mathfrak{M}$ be an $\aleph_0$-saturated dense linear order without endpoints. We show by induction on $\alpha$ that each interval $(a, b)$ with $a < b$ has rank at least $\alpha$. It is not empty, and limits are direct. The interval contains elements $c_0 < c_1 < c_2 < \cdots$, and by induction the disjoint intervals $(c_i, c_{i+1})$ have rank at least $\alpha$. So $\operatorname{MR}((a, b)) \geq \alpha + 1$. So each interval has rank $\infty$. By part 3 a definable subset of $M$ is finite or has rank $\infty$, since it is a finite union of points and intervals (@thm:dfn-dlo-qe).
 :::
 
 ::: check chk:morr-rank

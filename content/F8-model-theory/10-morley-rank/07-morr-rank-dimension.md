@@ -2,7 +2,7 @@
 title: Rank is dimension
 ---
 
-On a strongly minimal set we now have two measures of size: the Morley rank and the dimension. This section proves that they agree, and that the rank can be computed in families.
+This section proves that on a strongly minimal set the Morley rank is the dimension, and that it can be computed in families.
 
 ::: lemma lem:morr-algebraic-rank (Algebraic entries)
 Let $b$ and $c$ be tuples in $\mathfrak{M}$ with $c \in \operatorname{acl}(A \cup b)$. Then $\operatorname{MR}(b, c / A) = \operatorname{MR}(b / A)$.
@@ -65,7 +65,7 @@ Let $X = \{(x, y) \in \mathbb{C}^2 : y^2 = x^3 - x\}$. The projection to $x$ is 
 The real points of $y^2 = x^3 - x$ over the real line. In $\mathbb{C}$ each $x$ has one or two points of the curve above it. The real picture has empty fibers, for example over $x = \frac{1}{2}$, where the two values of $y$ are not real.
 :::
 
-For an irreducible closed set $V$ over $k$, the largest transcendence degree of a point is the dimension of $V$ in algebraic geometry. So here Morley's definition finds the dimension of geometry by counting disjoint sets.
+For an irreducible closed set $V$ over $k$, the largest transcendence degree of a point is the dimension of $V$ in algebraic geometry.
 
 ::: check chk:morr-rank-dimension
 

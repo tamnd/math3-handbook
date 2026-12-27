@@ -19,7 +19,7 @@ In $\mathbb{R}^3$ with the span let $u = (1, 2, 0)$, $v = (0, 1, 1)$ and $w = (1
 :::
 
 ::: exercise exr:morr-orders {level=2}
-Let $\mathfrak{M}$ be a structure and $\varphi(x, y)$ a formula that defines a linear order on an infinite definable subset of $M$. Show that $\operatorname{Th}(\mathfrak{M})$ is not ω-stable. So a dense order is not ω-stable, and neither is an infinite ordered field.
+Let $\mathfrak{M}$ be a structure and $\varphi(x, y)$ a formula that defines a strict linear order on an infinite definable subset of $M$. Show that $\operatorname{Th}(\mathfrak{M})$ is not ω-stable. So a dense order is not ω-stable, and neither is an infinite ordered field.
 :::
 
 ::: exercise exr:morr-integers {level=2}
@@ -30,7 +30,7 @@ Consider $(\mathbb{Z}, +)$.
 :::
 
 ::: exercise exr:morr-predicates {level=2}
-Let $\mathfrak{M}$ be a structure with unary relations $P_0, P_1, P_2, \dots$ such that for all disjoint finite sets $I, J \subseteq \mathbb{N}$ some element lies in each $P_i$ with $i \in I$ and in no $P_j$ with $j \in J$. Show that $\operatorname{MR}(M) = \infty$ and that $S_1(\emptyset)$ has $2^{\aleph_0}$ elements.
+Let $\mathfrak{M}$ be a structure whose language consists of the unary relations $P_0, P_1, P_2, \dots$, such that for all disjoint finite sets $I, J \subseteq \mathbb{N}$ some element lies in each $P_i$ with $i \in I$ and in no $P_j$ with $j \in J$. Show that $\operatorname{MR}(M) = \infty$ and that $S_1(\emptyset)$ has $2^{\aleph_0}$ elements.
 :::
 
 ::: exercise exr:morr-rank-omega {level=2}
