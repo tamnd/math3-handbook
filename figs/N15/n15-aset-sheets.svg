@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.17pt" height="139.47pt" viewBox="0 0 372.17 139.47">
 <!-- figure n15-aset-sheets from figs/N15/n15-aset-sheets.py, function draw; fig:aset-sheets -->
-<metadata id="m3-figure">{"name": "n15-aset-sheets", "source": "figs/N15/n15-aset-sheets.py", "function": "draw", "labels": ["fig:aset-sheets"], "sha256": "6412ba92ae47870726c93d7a407d3701c06be56a576d556a706d52c588bd4021", "alt": "Three panels with the axes x and y. For z = 1 a solid line rises to the right and a dashed line falls, both through 0 with the slope 1. For z = 1/4 both lines are steeper. For z = 0 there is one vertical line."}</metadata>
+<metadata id="m3-figure">{"name": "n15-aset-sheets", "source": "figs/N15/n15-aset-sheets.py", "function": "draw", "labels": ["fig:aset-sheets"], "sha256": "3c4de52a58c786a4b8b67a92f316669b6a2a740a50ebc6fcea62283dc59343c8", "alt": "Three panels with the axes x and y. For z = 1 a solid line rises to the right and a dashed line falls, both through 0, with the slopes 1 and minus 1. For z = 1/4 both lines are steeper. For z = 0 there is one vertical line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
