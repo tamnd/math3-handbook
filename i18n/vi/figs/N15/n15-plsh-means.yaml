@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-plsh-means.py in Vietnamese.
+'(a)~values on circles': '(a)~giá trị trên đường tròn'
+'(b)~means': '(b)~trung bình'
+alt:
+  n15-plsh-means: "Hai hình. Bên trái: ba đường cong theo góc từ 0 đến 2 pi. Đường cong ứng với bán kính 0.3 đi lên từ khoảng -1.6 ở hai đầu đến khoảng -0.2 ở giữa. Đường cong ứng với 0.5 đi xuống dưới khung hình tại 0 và tại 2 pi. Đường cong ứng với 0.8 có giá trị -1.2 ở hai đầu và cao nhất ở giữa. Bên phải: trung bình theo r từ 0 đến 1.2. Các chấm nằm trên một đường không đổi ở mức -0.69 cho đến r = 0.5 rồi đi lên đến 0.18."

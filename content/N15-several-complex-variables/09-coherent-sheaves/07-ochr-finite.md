@@ -62,7 +62,7 @@ All three sheaves live on the set $\{W = 0\}$, which is finite over $E$. By part
 *The projection.* A point $(0, x)$ in the support of $\mathcal{G}$ has $x \in X$ and $F(x) = 0$, so $x = 0$. Let $E \times B$ be as in part 2 of @lem:ochr-projection. By @eq:ochr-tube there is an open neighborhood $E' \subseteq E$ of $0$ with $F^{-1}(E') \subseteq B$. Over $E'$ the direct image of $\mathcal{G}$ is the direct image of $\mathcal{G}|_{E' \times B}$, and this is coherent. So $F_\ast\mathcal{F}$ is coherent near $0$.
 :::
 
-Since $1 \ne 0$ in $\mathcal{O}_{X, x}$, the stalk $(F_\ast\mathcal{O}_X)_y$ is $0$ exactly if the fiber over $y$ is empty. For a complex manifold $Y$ the image $F(X)$ is so the support of a coherent sheaf, and it is analytic by @prop:ochr-support. This is a second proof that the image is analytic (@thm:aset-finite).
+Since $1 \ne 0$ in $\mathcal{O}_{X, x}$, the stalk $(F_\ast\mathcal{O}_X)_y$ is $0$ exactly if the fiber over $y$ is empty. So for a complex manifold $Y$ the image $F(X)$ is the support of a coherent sheaf, and it is analytic by @prop:ochr-support. This is a second proof that the image is analytic (@thm:aset-finite).
 
 ## The numbers of the fibers
 

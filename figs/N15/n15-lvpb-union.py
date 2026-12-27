@@ -26,7 +26,7 @@ def distance(r, k):
 assert np.allclose([distance(0, k) for k in KS], (0.200, 0.769, 0.882, 0.917), atol=5e-4)
 assert np.isclose(edge(0.75, 1), W0) and all(edge(END, k) > W0 for k in KS[1:])
 x = np.linspace(0, END, 111)
-D = {k: np.array([distance(r, k) if edge(r, k) > W0 else 0 for r in x]) for k in KS}
+D = {k: np.array([distance(r, k) if W0 * np.sqrt(r ** 2 + 1 / k) < 1 else 0 for r in x]) for k in KS}
 assert all(np.all(D[k] <= D[l] + 1e-9) for k, l in zip(KS, KS[1:]))
 
 ALT = ("Two charts. Left: the axes |z| and |w|. Three curves start on the vertical axis at the heights 1, 2 and 4 and "

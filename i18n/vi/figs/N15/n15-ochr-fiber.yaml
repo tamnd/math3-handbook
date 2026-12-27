@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-ochr-fiber.py in Vietnamese.
+'(a)~four simple points': '(a)~bốn điểm đơn'
+'(b)~one point counts twice': '(b)~một điểm được tính hai lần'
+alt:
+  n15-ochr-fiber: "Hai hình, mỗi hình có một mặt phẳng với hai trục của nó. Bên trái có bốn điểm: 0, 1 và hai điểm ở phía trái, một điểm ở trên và một điểm ở dưới. Bên phải có ba điểm: một điểm trên trục hoành với một vòng tròn nhỏ bao quanh và số 2, và hai điểm ở phía trái với số 1."

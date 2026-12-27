@@ -10,7 +10,7 @@ Let $\Omega \subset \mathbb{C}$ be open and let $p$ be a point of its boundary. 
 
 In $\mathbb{C}^n$ the ball $B_n$ is a good first test. Write $\langle z, p \rangle = \sum_j z_j \bar p_j$, and let $\lvert p \rvert = 1$. By the inequality of Cauchy and Schwarz $\lvert \langle z, p \rangle \rvert < 1$ for $z \in B_n$, so
 $$ f_p(z) = \frac{1}{1 - \langle z, p \rangle} $$ {#eq:dhol-pole}
-is holomorphic on the ball. At $z = tp$ with $t < 1$ its value is $\frac{1}{1 - t}$. So $f_p$ does not extend to $p$. The poles of $f_p$ fill the complex hyperplane $\langle z, p \rangle = 1$. This hyperplane touches the ball at $p$ only: for $\lvert z \rvert \le 1$ equality in the inequality of Cauchy and Schwarz means that $z = p$.
+is holomorphic on the ball. At $z = tp$ with $t < 1$ its value is $\frac{1}{1 - t}$. So $f_p$ does not extend to $p$. The poles of $f_p$ fill the complex hyperplane $\langle z, p \rangle = 1$. This hyperplane touches the ball at $p$ only: for $\lvert z \rvert \le 1$ the equation $\langle z, p \rangle = 1$ gives equality in the inequality of Cauchy and Schwarz, and so $z = p$.
 
 Two questions stay open. Is there one function on the ball that stops at all points of the sphere? And for which other sets does each boundary point have a function like $f_p$?
 

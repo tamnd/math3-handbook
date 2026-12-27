@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.72pt" height="177.05pt" viewBox="0 0 328.72 177.05">
 <!-- figure n15-lvpb-union from figs/N15/n15-lvpb-union.py, function union; fig:lvpb-union -->
-<metadata id="m3-figure">{"name": "n15-lvpb-union", "source": "figs/N15/n15-lvpb-union.py", "function": "union", "labels": ["fig:lvpb-union"], "sha256": "8ea9a8b4563da70043aa1607bc59cb148728a78a5f2e33eb25e884868682d478", "alt": "Two charts. Left: the axes |z| and |w|. Three curves start on the vertical axis at the heights 1, 2 and 4 and fall to the right. A fourth curve lies above them and has the vertical axis as an asymptote. The region under it is shaded. A thick horizontal segment starts at the height 0.8 on the vertical axis. Right: four curves of the function -log d over the points of the segment, one below the other. The first goes up without bound at 0.75. The other three go up to the right."}</metadata>
+<metadata id="m3-figure">{"name": "n15-lvpb-union", "source": "figs/N15/n15-lvpb-union.py", "function": "union", "labels": ["fig:lvpb-union"], "sha256": "ce90291661a7cb2d05519faa0b57beba1d60ff6e95a9a343dcaf876f32d9a2a4", "alt": "Two charts. Left: the axes |z| and |w|. Three curves start on the vertical axis at the heights 1, 2 and 4 and fall to the right. A fourth curve lies above them and has the vertical axis as an asymptote. The region under it is shaded. A thick horizontal segment starts at the height 0.8 on the vertical axis. Right: four curves of the function -log d over the points of the segment, one below the other. The first goes up without bound at 0.75. The other three go up to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

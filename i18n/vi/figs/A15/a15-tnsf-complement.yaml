@@ -1,0 +1,3 @@
+# The figure a15-tnsf-complement has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-tnsf-complement: 'Mười hai phần tử của D6 trong bốn cột, mỗi cột có ba phần tử. Các cột là 1, r bình phương, r mũ 4; rồi r mũ 3, r mũ 5, r; rồi s, r bình phương nhân s, r mũ 4 nhân s; rồi r mũ 3 nhân s, r mũ 5 nhân s, rs. Phần tử thấp nhất của mỗi cột nằm trong một ô được tô màu, và bốn phần tử này tạo thành P. Cột thứ nhất là K. Bên dưới, bốn mũi tên dẫn đến bốn lớp kề K, r mũ 3 nhân K, sK và r mũ 3 nhân sK trong một hàng, đó là thương G/K.'
