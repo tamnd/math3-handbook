@@ -1,0 +1,12 @@
+key: fortnowsipser1988
+type: article
+authors: [Lance Fortnow, Michael Sipser]
+title: "Are there interactive protocols for co-NP languages?"
+journal: Information Processing Letters
+volume: 28
+number: 5
+year: 1988
+pages: 249-251
+doi: 10.1016/0020-0190(88)90199-8
+open: false
+note: Gives an oracle for which some set in coNP has no interactive proof.
