@@ -6876,7 +6876,7 @@
 - id: metric-closure-of-a-graph
   term:
     en: metric closure of a graph
-    vi: bao đóng metric của đồ thị
+    vi: bao đóng mêtric của đồ thị
   forms:
     en: [metric closure]
   home: C7/01-graph-problems/07-gopt-transform
