@@ -41,12 +41,13 @@ We need two operations on proofs. One joins a proof of $A \rightarrow B$ and a p
 ::: lemma lem:hilp-operations (Two operations on proofs) {lean="none: Mathlib has no arithmetization of proofs"}
 Let $T$ be a theory with a primitive recursive list of axioms, in a language that contains $0$ and $S$.
 
-1. There is a function $\operatorname{mp}$ such that $\mathsf{PRA}$ proves: if $p$ is a proof in $T$ of an implication with premise $a$ and conclusion $b$, and $q$ is a proof in $T$ of $a$, then $\operatorname{mp}(p, q)$ is a proof in $T$ of $b$.
+1. There is a function $\operatorname{mp}$ with this property, and $\mathsf{PRA}$ proves it. Let $p$ be a proof in $T$ of an implication with premise $a$ and conclusion $b$, and let $q$ be a proof in $T$ of $a$. Then $\operatorname{mp}(p, q)$ is a proof in $T$ of $b$.
 2. For each theorem $A(x_1, \dots, x_k)$ of $T$ there is a function $\operatorname{inst}_A$ with
 $$ \mathsf{PRA} \vdash \mathrm{Prf}_T \bigl( \operatorname{inst}_A(\vec{x}), \ulcorner A(\dot{x}_1, \dots, \dot{x}_k) \urcorner \bigr) . $$
 :::
 
 ::: proof
+
 1. $\operatorname{mp}(p, q)$ puts the two trees side by side, writes the conclusion under them by the rule ${\to}\mathrm{E}$, and takes the larger of the two bounds for the axioms. The check of the new tree asks if the last step is an instance of the rule and if the two smaller trees pass the check. This is the recursion that defines $\mathrm{Prf}_T$, so $\mathsf{PRA}$ proves it. A larger bound for the axioms does no harm.
 2. Take a proof of $\forall x_1 \cdots \forall x_k \, A$ in $T$. It is one fixed object. Let $\operatorname{inst}_A(\vec{x})$ be the code of this proof with $k$ more steps by the rule ${\forall}\mathrm{E}$, for the terms $\operatorname{num}(x_1), \dots, \operatorname{num}(x_k)$. The check of the fixed part has the value 1 by @lem:hilp-computes. The check of the last $k$ steps compares strings that differ in the numerals only, and $\mathsf{PRA}$ proves by induction on $x$ that $\operatorname{num}(x)$ is the code of a closed term.
 :::
@@ -105,6 +106,7 @@ $$ \mathsf{PRA} \vdash C(\vec{x}) \rightarrow \exists p \; \mathrm{Prf}_T \bigl(
 :::
 
 ::: proof
+
 1. A proof of $A^{\circ}$ in $T$ has a code $m$, and $\mathrm{Prf}_T(\bar{m}, \overline{\ulcorner A^{\circ} \urcorner})$ is a true closed equation. $\mathsf{PRA}$ proves it by @lem:hilp-computes.
 
 2. This is part 1 of @lem:hilp-operations, since $(A \rightarrow B)^{\circ}$ is $A^{\circ} \rightarrow B^{\circ}$.
@@ -121,6 +123,7 @@ The converse of the third condition is not on the list, and neither is $\Box_T A
 :::
 
 ::: check chk:hilp-arithmetization
+
 1. What is the difference between $\overline{\ulcorner A(x) \urcorner}$ and $\ulcorner A(\dot{x}) \urcorner$?
 2. The induction formula $E(y)$ in the proof of @thm:hilp-provable-completeness speaks of proofs. Why has it no quantifier?
 3. Which of the three conditions needs @thm:hilp-provable-completeness, and which one needs only @lem:hilp-computes?

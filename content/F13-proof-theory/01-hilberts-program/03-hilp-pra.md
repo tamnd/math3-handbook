@@ -79,6 +79,7 @@ The function of Ackermann is computable, and it is not primitive recursive (@thm
 :::
 
 ::: check chk:hilp-pra
+
 1. Which defining equations does the sign for $x \cdot y$ need, if you count those of all its parts except the initial functions?
 2. Is $\forall y < x \; \neg (y \cdot y = \bar{2})$ allowed as an induction formula?
 3. Why does one function have more than one sign in $\mathsf{PRA}$?

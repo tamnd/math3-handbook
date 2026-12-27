@@ -19,7 +19,7 @@ The variable $x$ can be missing, and then $\sigma$ is a sentence with $\mathsf{P
 :::
 
 ::: proof
-Let $d(u, x)$ be the function that takes the code $u$ of a formula with the free variables $z$ and $x$ and gives the code of the formula with the numeral of $u$ in place of $z$ and the numeral of $x$ in place of $x$. It is primitive recursive. Let $m$ be the code of the formula $\psi(d(z, x), x)$, and let $\sigma(x)$ be $\psi(d(\bar{m}, x), x)$. By the definition of $d$, the value $d(m, x)$ is the code of the formula $\psi(d(\bar{m}, x), x)$ with the numeral of $x$ in place of $x$. This is $\ulcorner \sigma(\dot{x}) \urcorner$. $\mathsf{PRA}$ proves $d(\bar{m}, x) = \ulcorner \sigma(\dot{x}) \urcorner$, since both sides put $\operatorname{num}(x)$ into the same fixed string. So $\sigma(x)$ is equivalent to $\psi(\ulcorner \sigma(\dot{x}) \urcorner, x)$.
+Let $u$ be the code of a formula with the free variables $z$ and $x$. Put the numeral of $u$ in place of $z$ and the numeral of $x$ in place of the variable $x$, and let $d(u, x)$ be the code of the result. It is primitive recursive. Let $m$ be the code of the formula $\psi(d(z, x), x)$, and let $\sigma(x)$ be $\psi(d(\bar{m}, x), x)$. By the definition of $d$, the value $d(m, x)$ is the code of the formula $\psi(d(\bar{m}, x), x)$ with the numeral of $x$ in place of $x$. This is $\ulcorner \sigma(\dot{x}) \urcorner$. $\mathsf{PRA}$ proves $d(\bar{m}, x) = \ulcorner \sigma(\dot{x}) \urcorner$, since both sides put $\operatorname{num}(x)$ into the same fixed string. So $\sigma(x)$ is equivalent to $\psi(\ulcorner \sigma(\dot{x}) \urcorner, x)$.
 :::
 
 ::: theorem thm:hilp-second (Second incompleteness theorem) {lean="none: Mathlib has no arithmetization of proofs"}
@@ -48,7 +48,7 @@ The proof of the second theorem. The upper box is $\mathsf{PRA}$. From $\Box G$ 
 
 ## What it means for the program
 
-Apply the theorem to $T = \mathsf{PRA}$, to $\mathsf{PA}$, and to a system of set theory in which numbers are defined. If these theories are consistent, none of them proves its own consistency. So $\mathsf{PRA}$ does not prove $\mathrm{Con}_{\mathsf{PA}}$: otherwise $\mathsf{PA}$ would prove it too. If the thesis of Tait is right, there is no finitary proof that $\mathsf{PA}$ is consistent, and none for any theory that contains $\mathsf{PA}$. This ends the program in its first form.
+Apply the theorem to $T = \mathsf{PRA}$, to $\mathsf{PA}$, and to a system of set theory with names for $0$ and for the next number. If these theories are consistent, none of them proves its own consistency. So $\mathsf{PRA}$ does not prove $\mathrm{Con}_{\mathsf{PA}}$: otherwise $\mathsf{PA}$ would prove it too. If the thesis of Tait is right, there is no finitary proof that $\mathsf{PA}$ is consistent, and none for any theory that contains $\mathsf{PA}$. This ends the program in its first form.
 
 Three things are not claimed.
 
@@ -83,6 +83,7 @@ This does not contradict @thm:hilp-second. It shows that the derivability condit
 The lesson is that a consistency statement is more than a true fact about numbers. It is a formula, and the formula has to say what we mean. "$p$ is a proof" is checked step by step along the list of the axioms, and $\mathsf{PRA}$ can follow this check. "$p$ is a proof, and it was not disturbed" is another notion. That it has the same extension is a consequence of consistency, which is what we wanted to prove. @exr:hilp-strange-axioms has a second example, where the trick is in the list of the axioms. It goes back to Feferman [@feferman1960].
 
 ::: check chk:hilp-second
+
 1. Which step of the proof of @thm:hilp-second uses that $T$ is consistent?
 2. Assume that $\mathsf{PA}$ is consistent. Is $\mathsf{PA}$ plus the new axiom $\neg \mathrm{Con}_{\mathsf{PA}}$ consistent?
 3. In the proof of @prop:hilp-rosser-consistency, which fact about $\mathsf{PA}$ do we use that $\mathsf{PA}$ itself does not prove?

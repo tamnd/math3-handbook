@@ -1,0 +1,13 @@
+key: feferman1960
+type: article
+authors: [Solomon Feferman]
+last_names: [Feferman]
+title: Arithmetization of metamathematics in a general setting
+venue: Fundamenta Mathematicae
+volume: 49
+issue: 1
+pages: 35-92
+year: 1960
+doi: 10.4064/fm-49-1-35-92
+open: false
+note: Studies how the consistency statement of a theory depends on the formula that defines its axioms, and gives a formula for which Peano arithmetic proves the statement.

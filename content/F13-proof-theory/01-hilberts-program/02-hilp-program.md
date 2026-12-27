@@ -50,6 +50,7 @@ The program as a map. Ideal mathematics is above, and real statements are below,
 Hilbert first believed that the consistency of arithmetic and analysis was near. In 1930 Gödel found the obstacle. To see what exactly he found, we need a precise version of the word "finitary". That is the task of the next section.
 
 ::: check chk:hilp-program
+
 1. Is "$2^{61} - 1$ is a prime number" a real statement? How many cases does one check?
 2. Is the negation of a $\Pi_1$ sentence a real statement?
 3. Where does the proof of @prop:hilp-real-statements use that $T$ is consistent?

@@ -30,11 +30,7 @@ This list has seven lines. The right column names the rule and the lines that it
 | 7 | $SS0 + SS0 = SSSS0$ | chain of 1 and 6 |
 :::
 
-You do not need to know what a number is to check this list. You compare strings. @fig:hilp-opening draws the same derivation as a tree. A line that is used twice in a list appears twice in the tree, but here each line is used once.
-
-::: figure fig:hilp-opening {fig=f13-hilp-opening width=1.0}
-The derivation of $SS0 + SS0 = SSSS0$ as a tree. The conclusion stands at the bottom. Over each horizontal line are the equations that a rule uses, and the name of the rule is on the right. The three leaves are the instances of the two rules for sums.
-:::
+You do not need to know what a number is to check this list. You compare strings. @fig:hilp-opening at the start of the chapter draws the same derivation as a tree. Here each line is used once. A line that is used twice would appear twice in the tree.
 
 ## Can the game reach $0 = S0$?
 
@@ -71,6 +67,7 @@ One can also ask a machine that knows the rules and nothing about counting. It s
 This small game is a model for the whole chapter. In place of sums we want to treat arithmetic, analysis or set theory. In place of eight rules there will be the rules of logic and a list of axioms. The question stays the same: can one see by such simple means that the game never reaches $0 = 1$?
 
 ::: check chk:hilp-opening
+
 1. Why does the derivation of $2 + 2 = 4$ end after finitely many uses of the last rule for sums?
 2. Does the equation $(S0 + 0) + S0 = SS0$ have a derivation? Answer without writing one.
 3. Which part of the proof of @prop:hilp-toy-consistent would fail if we added the rule $t + u = t$?

@@ -7493,3 +7493,43 @@
     vi: [các R-ma trận phổ dụng]
   home: F14/09-representation-categories/07-rphf-r-matrices
   prerequisites: [bialgebra, braided-monoidal-category]
+- id: hilberts-program
+  term:
+    en: Hilbert's program
+    vi: chương trình Hilbert
+  forms:
+    en: []
+  home: F13/01-hilberts-program/02-hilp-program
+  prerequisites: [consistent-theory]
+- id: finitary-proof
+  term:
+    en: finitary proof
+    vi: chứng minh hữu hạn
+  forms:
+    en: [finitary proofs]
+  home: F13/01-hilberts-program/02-hilp-program
+  prerequisites: [hilberts-program]
+- id: primitive-recursive-arithmetic
+  term:
+    en: primitive recursive arithmetic
+    vi: số học đệ quy nguyên thủy
+  forms:
+    en: []
+  home: F13/01-hilberts-program/03-hilp-pra
+  prerequisites: [primitive-recursive-function, induction-schema]
+- id: conservative-extension
+  term:
+    en: conservative extension
+    vi: mở rộng bảo toàn
+  forms:
+    en: [conservative extensions]
+  home: F13/01-hilberts-program/06-hilp-relative
+  prerequisites: [first-order-derivation]
+- id: proof-speed-up
+  term:
+    en: speed-up of proofs
+    vi: sự rút ngắn chứng minh
+  forms:
+    en: []
+  home: F13/01-hilberts-program/07-hilp-speedup
+  prerequisites: [godel-numbering, peano-arithmetic]
