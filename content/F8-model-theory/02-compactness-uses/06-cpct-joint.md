@@ -16,11 +16,11 @@ for each $\mathcal{L}$-formula $\varphi(x)$ and each finite tuple $a$ in $A$. Th
 The assumption says that the inclusion of $A$ in $N$ is a partial elementary map from $\mathfrak{M}$ to $\mathfrak{N}$ (@def:mstr-partial-elementary). So @thm:mstr-extend-map gives $\mathfrak{K}$ and $g$. The four steps of the method are in the proof of that theorem. If $\mathfrak{A} \preccurlyeq \mathfrak{M}$ and $\mathfrak{A} \preccurlyeq \mathfrak{N}$, then both sides of the equivalence say $\mathfrak{A} \models \varphi(a)$.
 :::
 
+@fig:cpct-amalgam shows the form in which we use the theorem most. If embeddings of $\mathfrak{A}$ are given in place of inclusions, rename the elements.
+
 ::: figure fig:cpct-amalgam {fig=f8-cpct-amalgam width=0.6}
 The square for a common elementary substructure $\mathfrak{A}$. All four arrows are elementary embeddings, and the two ways from $\mathfrak{A}$ to $\mathfrak{K}$ are the same map. The picture does not say which elements of $\mathfrak{M}$ and $\mathfrak{N}$ outside $\mathfrak{A}$ get the same image.
 :::
-
-@fig:cpct-amalgam shows the form in which we use the theorem most. If embeddings of $\mathfrak{A}$ are given in place of inclusions, rename the elements.
 
 ::: example ex:cpct-amalgams (One gap, three amalgams)
 Let $\mathfrak{A} = (\mathbb{Q}, <)$. Let $\mathfrak{M}$ be the order on $\mathbb{Q} \cup \{s\}$ and $\mathfrak{N}$ the order on $\mathbb{Q} \cup \{t\}$, where both $s$ and $t$ lie above the rational numbers $q$ with $q \leq 0$ or $q^2 < 2$, and below all others. All three are models of $\operatorname{DLO}$, and by @thm:dfn-dlo-qe they are elementary extensions of $\mathfrak{A}$. In an amalgam $\mathfrak{K}$ we can have $g(s) = t$. But $g(s) < t$ and $t < g(s)$ are possible too, for example in $\mathbb{Q} \cup \{s\} \cup \{t\}$ with more points between $s$ and $t$. So $\mathfrak{K}$ is not unique.
@@ -41,7 +41,7 @@ We repeat the proof of @thm:mstr-extend-map and look at the languages.
 
 *Step 2.* Let $\Sigma$ contain the elementary diagram of $\mathfrak{N}$ in $\mathcal{L}_2$, and all sentences $\varphi(d_m)$ with an $\mathcal{L}_0$-formula $\varphi(x)$ and a tuple $m$ in $M$ with $\mathfrak{M} \models \varphi(m)$.
 
-*Step 3.* The sentences of the second kind in a finite part have a conjunction $\psi(d_a, d_e)$, where $a$ is in $A$, the entries of $e$ are different elements outside $A$, and $\psi$ is an $\mathcal{L}_0$-formula.
+*Step 3.* The sentences of the second kind in a finite part have a conjunction $\psi(d_a, d_e)$ with an $\mathcal{L}_0$-formula $\psi$. Here $a$ is in $A$, and the entries of $e$ are different elements outside $A$.
 
 *Step 4.* We have $\mathfrak{M} \models \exists y \, \psi(a, y)$. This is a formula of $\mathcal{L}_0$, so $\mathfrak{N} \models \exists y \, \psi(f(a), y)$. A witness in $N$ gives the values for the constants $d_e$, and $\mathfrak{N}_N$ with these values satisfies the finite part.
 

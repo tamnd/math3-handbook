@@ -24,7 +24,7 @@ For an $\mathcal{L}$-theory $T$ the following are equivalent.
 
 The members of the chains are only substructures of each other. If they were elementary substructures, the union would be a model of each theory $T$ (@thm:mstr-elementary-chain).
 
-The proof of the hard direction needs two extensions, one after the other. Let $T_{\forall\exists}$ be the set of all $\forall\exists$-sentences that follow from $T$.
+The proof of the hard direction needs two extensions, one after the other, as in @fig:cpct-sandwich. Let $T_{\forall\exists}$ be the set of all $\forall\exists$-sentences that follow from $T$.
 
 ::: lemma lem:cpct-sandwich (Between two copies)
 Let $\mathfrak{M}$ be a model of $T_{\forall\exists}$. Then there are a model $\mathfrak{N}$ of $T$ and a structure $\mathfrak{M}'$ with $\mathfrak{M} \subseteq \mathfrak{N} \subseteq \mathfrak{M}'$ and $\mathfrak{M} \preccurlyeq \mathfrak{M}'$.
@@ -45,7 +45,7 @@ The two chains in the proof. The inclusions in the zigzag are ordinary ones. In 
 
 *From 2 to 3.* This is the case $I = \mathbb{N}$.
 
-*From 3 to 1.* We show that each model $\mathfrak{M}$ of $T_{\forall\exists}$ is a model of $T$. Let $\mathfrak{M}_0 = \mathfrak{M}$. Given a model $\mathfrak{M}_i$ of $T_{\forall\exists}$, take $\mathfrak{M}_i \subseteq \mathfrak{N}_i \subseteq \mathfrak{M}_{i + 1}$ from @lem:cpct-sandwich, with $\mathfrak{N}_i \models T$ and $\mathfrak{M}_i \preccurlyeq \mathfrak{M}_{i + 1}$. Then $\mathfrak{M}_{i + 1}$ is a model of $T_{\forall\exists}$ too, and we can go on. @fig:cpct-sandwich shows the result. The two chains have the same union $\mathfrak{K}$. By 3, $\mathfrak{K}$ is a model of $T$, because it is the union of the $\mathfrak{N}_i$. By @thm:mstr-elementary-chain we have $\mathfrak{M} \preccurlyeq \mathfrak{K}$, because $\mathfrak{K}$ is the union of the $\mathfrak{M}_i$. So $\mathfrak{M}$ is a model of $T$.
+*From 3 to 1.* We show that each model $\mathfrak{M}$ of $T_{\forall\exists}$ is a model of $T$. Let $\mathfrak{M}_0 = \mathfrak{M}$. Given a model $\mathfrak{M}_i$ of $T_{\forall\exists}$, take $\mathfrak{M}_i \subseteq \mathfrak{N}_i \subseteq \mathfrak{M}_{i + 1}$ from @lem:cpct-sandwich, with $\mathfrak{N}_i \models T$ and $\mathfrak{M}_i \preccurlyeq \mathfrak{M}_{i + 1}$. Then $\mathfrak{M}_{i + 1}$ is a model of $T_{\forall\exists}$ too, and we can go on. The two chains have the same union $\mathfrak{K}$. By 3, $\mathfrak{K}$ is a model of $T$, because it is the union of the $\mathfrak{N}_i$. By @thm:mstr-elementary-chain we have $\mathfrak{M} \preccurlyeq \mathfrak{K}$, because $\mathfrak{K}$ is the union of the $\mathfrak{M}_i$. So $\mathfrak{M}$ is a model of $T$.
 :::
 
 ## Two kinds of orders
