@@ -1,7 +1,7 @@
 ---
 title: "Đa diện xác định đa tạp"
 source: content/G16-symplectic-geometry/07-convexity-toric/07-delz-uniqueness.md
-source_hash: "00000000"
+source_hash: "983d536b"
 translator: agent
 reviewed_by: ""
 ---

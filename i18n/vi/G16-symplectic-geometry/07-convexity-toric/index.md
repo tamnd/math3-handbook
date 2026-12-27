@@ -1,7 +1,7 @@
 ---
 title: "Định lý lồi và các đa tạp toric của Delzant"
 source: content/G16-symplectic-geometry/07-convexity-toric/index.md
-source_hash: "00000000"
+source_hash: "4572103c"
 translator: agent
 reviewed_by: ""
 ---

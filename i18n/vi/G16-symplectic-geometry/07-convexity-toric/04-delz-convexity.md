@@ -1,7 +1,7 @@
 ---
 title: "Định lý lồi"
 source: content/G16-symplectic-geometry/07-convexity-toric/04-delz-convexity.md
-source_hash: "00000000"
+source_hash: "5a6a3949"
 translator: agent
 reviewed_by: ""
 ---

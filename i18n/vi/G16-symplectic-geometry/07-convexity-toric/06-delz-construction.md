@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp toric và các đa diện Delzant"
 source: content/G16-symplectic-geometry/07-convexity-toric/06-delz-construction.md
-source_hash: "00000000"
+source_hash: "461580b5"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Mối liên hệ với hình học đại số"
 source: content/G16-symplectic-geometry/07-convexity-toric/09-delz-link-toric-varieties.md
-source_hash: "00000000"
+source_hash: "b4d80771"
 translator: agent
 reviewed_by: ""
 ---

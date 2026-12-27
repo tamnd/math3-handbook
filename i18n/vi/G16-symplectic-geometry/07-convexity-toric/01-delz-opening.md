@@ -1,7 +1,7 @@
 ---
 title: "Các đường chéo của ma trận"
 source: content/G16-symplectic-geometry/07-convexity-toric/01-delz-opening.md
-source_hash: "00000000"
+source_hash: "c534d899"
 translator: agent
 reviewed_by: ""
 ---

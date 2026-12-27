@@ -1,7 +1,7 @@
 ---
 title: "Từ tính lồi địa phương đến tính lồi toàn cục"
 source: content/G16-symplectic-geometry/07-convexity-toric/03-delz-local-global.md
-source_hash: "00000000"
+source_hash: "2c048e4c"
 translator: agent
 reviewed_by: ""
 ---

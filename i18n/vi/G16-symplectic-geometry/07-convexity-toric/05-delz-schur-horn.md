@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Schur và Horn"
 source: content/G16-symplectic-geometry/07-convexity-toric/05-delz-schur-horn.md
-source_hash: "00000000"
+source_hash: "f14727b8"
 translator: agent
 reviewed_by: ""
 ---

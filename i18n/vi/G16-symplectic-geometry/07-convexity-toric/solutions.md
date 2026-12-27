@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/07-convexity-toric/solutions.md
-source_hash: "00000000"
+source_hash: "0dc147e5"
 translator: agent
 reviewed_by: ""
 ---

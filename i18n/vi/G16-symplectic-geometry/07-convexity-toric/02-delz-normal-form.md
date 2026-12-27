@@ -1,7 +1,7 @@
 ---
 title: "Dạng chuẩn địa phương"
 source: content/G16-symplectic-geometry/07-convexity-toric/02-delz-normal-form.md
-source_hash: "00000000"
+source_hash: "ddbfc904"
 translator: agent
 reviewed_by: ""
 ---
