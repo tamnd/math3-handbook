@@ -73,7 +73,7 @@ Second, $s$ can be equal to $s'_i$ with $i \leq k'$. Different positions have di
 So each step is correct. The levels go down, and at the end all formulas are in $\Gamma$. Weakening adds the formulas of $\Gamma$ that are missing.
 :::
 
-With the sign $=$ the replacement of terms by variables can fail. For example, let $f$ be a new symbol. Then $c \neq d, f(c) = f(d)$ is an axiom, but $c \neq d, a = b$ is not. So a finite proof needs more work; see [@avigad2022, Section 7.5].
+With the sign $=$ the replacement of terms by variables can fail. For example, let $f$ be a new symbol. Then $c \neq d, f(c) = f(d)$ is an axiom, but $c \neq d, a = b$ is not. So a finite proof needs more work. For Skolemization in classical theories see [@avigad2022, Section 7.5].
 
 ## The search has no computable bound
 

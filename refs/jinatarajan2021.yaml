@@ -1,0 +1,12 @@
+key: jinatarajan2021
+type: article
+authors: [Zhengfeng Ji, Anand Natarajan, Thomas Vidick, John Wright, Henry Yuen]
+title: "MIP* = RE"
+journal: Communications of the ACM
+volume: 64
+number: 11
+year: 2021
+pages: 131-138
+doi: 10.1145/3485628
+open: false
+note: States that provers who share an entangled state can prove each computably enumerable set to a verifier in polynomial time, and explains the proof.
