@@ -6504,3 +6504,73 @@ Terms that the plan homes, by chapter:
 | 12 | ordinal collapsing function; Bachmann-Howard ordinal; Π¹₁ comprehension | hàm thu gọn số thứ tự; số thứ tự Bachmann-Howard; tiên đề nội hàm Π¹₁ |
 
 Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợp; F5 Tính toán được; F7 Lý thuyết kiểu; F8 Lý thuyết mô hình; F9 Phương pháp forcing; F16 Bản số lớn và các mô hình trong; F20 Toán học đảo ngược; F22 Khai thác chứng minh; D17 Lý thuyết Ramsey; D24 Độ phức tạp mạch và chứng minh.
+
+### 5.50 Finite Group Theory (A15)
+
+These words were decided from the plan (docs/plan/87_a15.md) and compared with the registry and with the Vietnamese pages of A3, A8 and D5. They hold for the whole volume. The words of A3 and A8 stay: nhóm con chuẩn tắc (normal subgroup), hoán tử (commutator), nhóm con ổn định (stabilizer), tâm hóa tử (centralizer), chuẩn hóa tử (normalizer), phần bù (complement), nhân tử hợp thành (composition factor), tích nửa trực tiếp (semidirect product), tích vòng hoa (wreath product), hạt nhân Frobenius (Frobenius kernel), lớp kép (double coset), phép đối hợp (involution) and thiết kế Witt (Witt design). When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Lý thuyết nhóm hữu hạn.
+
+These words have no firm source and wait for a native reader (#2560): holomorph, layer of a group, quasisimple, almost simple, extraspecial, coclass, focal subgroup, weakly closed, essential subgroup, transvection, twisted wreath product, quasithin and synthematic total. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| local subgroup; local method | nhóm con địa phương; phương pháp địa phương |
+| fusion | fusion, kept as in A8 |
+| transfer; transposition | phép chuyển; chuyển vị |
+| perfect group; complete group | nhóm hoàn hảo; nhóm đầy đủ |
+| centre; central; centralizes | tâm; nằm trong tâm; giao hoán với mọi phần tử của |
+| core of a subgroup; p-core | lõi của nhóm con; p-lõi |
+| socle | đế |
+| layer; component | tầng; thành phần |
+| block of a permutation group; block of characters | khối; p-khối, where both can occur |
+| primitive; quasiprimitive | nguyên thủy; tựa nguyên thủy |
+| 2-transitive; k-transitive; sharply k-transitive | bắc cầu kép or 2-bắc cầu; k-bắc cầu; k-bắc cầu chính xác |
+| degree of a permutation group; order | bậc của nhóm hoán vị; cấp |
+| shuffle (of cards) | cách tráo; phép tráo bài |
+| isotropic; totally isotropic; singular vector | đẳng hướng; hoàn toàn đẳng hướng; vectơ kỳ dị |
+| polar form of a quadratic form | dạng cực. Dạng lượng giác is the polar form of a complex number |
+| transvection (of a vector space) | phép co dịch. Phép tịnh tiến trắc địa is the transvection of a symmetric space in G8 |
+| double cover; covering group | phủ kép; nhóm phủ |
+| affine, almost simple, diagonal, product and twisted wreath type | kiểu affine; kiểu hầu đơn; kiểu đường chéo; kiểu tích; kiểu tích vòng hoa xoắn |
+| classification (of the finite simple groups) | định lý phân loại for the theorem; sự phân loại for the work |
+| claim (a result that has only a preprint) | tuyên bố |
+| building; signalizer | building; signalizer, both kept |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | semiregular action; regular action; holomorph | tác động nửa chính quy; tác động chính quy; nhóm toàn hình (holomorph) |
+| 1 | block of imprimitivity; block system; primitive permutation group | khối của nhóm hoán vị; hệ khối; nhóm hoán vị nguyên thủy |
+| 1 | orbital graph; suborbit | đồ thị quỹ đạo; quỹ đạo con |
+| 1 | characteristic subgroup; minimal normal subgroup; socle of a group; elementary abelian group | nhóm con đặc trưng; nhóm con chuẩn tắc tối tiểu; đế của nhóm; nhóm abel sơ cấp |
+| 1 | multiply transitive action; sharply k-transitive action; theorem of Jordan on primitive groups | tác động bắc cầu bội; tác động k-bắc cầu chính xác; định lý Jordan về nhóm nguyên thủy |
+| 2 | Frattini subgroup; Burnside basis theorem; three subgroups lemma; Thompson subgroup | nhóm con Frattini; định lý cơ sở Burnside; bổ đề ba nhóm con; nhóm con Thompson |
+| 2 | generalized quaternion group; semidihedral group; central product | nhóm quaternion suy rộng; nhóm nửa nhị diện; tích tâm |
+| 2 | extraspecial group; p-group of maximal class; coclass | nhóm siêu đặc biệt; p-nhóm có lớp cực đại; đối lớp |
+| 3 | Schur-Zassenhaus theorem; coprime action; Glauberman's lemma | định lý Schur-Zassenhaus; tác động nguyên tố cùng nhau; bổ đề Glauberman |
+| 3 | Hall subgroup; Sylow system; Carter subgroup; chief series; supersolvable group | nhóm con Hall; hệ Sylow; nhóm con Carter; dãy chính; nhóm siêu giải được |
+| 4 | transfer homomorphism; normal p-complement; metacyclic group | đồng cấu chuyển; p-phần bù chuẩn tắc; nhóm metacyclic |
+| 4 | perfect group; central extension; universal central extension; Schur multiplier | nhóm hoàn hảo; mở rộng tâm; mở rộng tâm phổ dụng; nhân tử Schur |
+| 5 | fusion; control of fusion; weakly closed subgroup; focal subgroup | fusion; sự kiểm soát fusion; nhóm con đóng yếu; nhóm con tiêu điểm |
+| 5 | Alperin's fusion theorem; strongly p-embedded subgroup; essential subgroup | định lý fusion Alperin; nhóm con p-nhúng mạnh; nhóm con cốt yếu |
+| 5 | p-local subgroup; p-nilpotent group; fusion system | nhóm con p-địa phương; nhóm p-lũy linh; hệ fusion |
+| 6 | theorem of Frobenius and Wielandt; fixed-point-free automorphism; near-field | định lý Frobenius-Wielandt; tự đẳng cấu không có điểm bất động; gần trường |
+| 6 | trivial intersection subgroup; exceptional characters; odd order theorem | nhóm con giao tầm thường; các đặc trưng ngoại lệ; định lý cấp lẻ |
+| 7 | p-core; Fitting subgroup; subnormal subgroup; solvable radical | p-lõi; nhóm con Fitting; nhóm con á chuẩn tắc; căn giải được |
+| 7 | quasisimple group; component of a group; layer of a group; generalized Fitting subgroup | nhóm tựa đơn; thành phần của nhóm; tầng của nhóm; nhóm con Fitting suy rộng |
+| 7 | p-solvable group; almost simple group; outer automorphism group | nhóm p-giải được; nhóm hầu đơn; nhóm tự đẳng cấu ngoài |
+| 7 | synthematic total; Schreier's conjecture | hệ năm bộ ghép cặp (synthematic total); giả thuyết Schreier |
+| 8 | special linear group; projective special linear group; transvection; Iwasawa's lemma | nhóm tuyến tính đặc biệt; nhóm tuyến tính đặc biệt xạ ảnh; phép co dịch (transvection); bổ đề Iwasawa |
+| 8 | flag of subspaces; Bruhat decomposition of GLₙ(q); field automorphism; graph automorphism | cờ các không gian con; phân tích Bruhat của GLₙ(q); tự đẳng cấu trường; tự đẳng cấu đồ thị |
+| 9 | finite classical group; finite symplectic group; finite unitary group; finite orthogonal group | nhóm cổ điển hữu hạn; nhóm symplectic hữu hạn; nhóm unita hữu hạn; nhóm trực giao hữu hạn |
+| 9 | Witt's extension theorem; symplectic transvection; unitary transvection; polar space; group of Lie type | định lý mở rộng Witt; phép co dịch symplectic; phép co dịch unita; không gian cực; nhóm kiểu Lie |
+| 10 | subdirect product of groups; Goursat's lemma; full diagonal subgroup | tích trực tiếp con của các nhóm; bổ đề Goursat; nhóm con chéo đầy đủ |
+| 10 | primitive group of diagonal type; product action; twisted wreath product | nhóm nguyên thủy kiểu đường chéo; tác động tích; tích vòng hoa xoắn |
+| 10 | O'Nan-Scott theorem; quasiprimitive group | định lý O'Nan-Scott; nhóm tựa nguyên thủy |
+| 11 | classification of the finite simple groups; sporadic group; transitive extension; Mathieu group | định lý phân loại các nhóm đơn hữu hạn; nhóm sporadic; mở rộng bắc cầu; nhóm Mathieu |
+| 11 | theorem of Brauer and Fowler; centralizer of an involution | định lý Brauer-Fowler; tâm hóa tử của một phép đối hợp |
+| 11 | group of component type; group of characteristic 2 type; quasithin group | nhóm kiểu thành phần; nhóm kiểu đặc số 2; nhóm tựa mảnh |
+
+Volumes named in the front and back matter: A1 Đại số tuyến tính; A2 Đại số tuyến tính nâng cao; A3 Nhóm; A4 Vành; A6 Môđun; A8 Biểu diễn của nhóm hữu hạn; A10 Đại số đồng điều; A11 Nhóm đại số; A24 Lý thuyết nhóm tiệm cận; A26 Biểu diễn của nhóm hữu hạn kiểu Lie; D5 Lý thuyết mã; F1 Chứng minh; G19 Đối đồng điều étale; G25 Hình học liên thuộc và building; X15 Đại số đỉnh và Moonshine.
