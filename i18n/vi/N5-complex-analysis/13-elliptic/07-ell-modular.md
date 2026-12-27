@@ -1,7 +1,7 @@
 ---
 title: Dàn sai khác phép co giãn và nhóm modula
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "5c1c4f8c"
+source_hash: "9d89f391"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hai dàn $\Lambda$ và $c\Lambda$ với $c \ne 0$ cho cùng một lý thuyết: 
 ## Phép co giãn
 
 Mỗi số hạng của @eq:ell-wp và @eq:ell-eisenstein thay đổi theo phép co giãn một cách đơn giản. Với $c \ne 0$,
-$$ \wp(cz; c\Lambda) = c^{-2} \wp(z; \Lambda) , \qquad G_k(c\Lambda) = c^{-k} G_k(\Lambda) , \qquad g_2(c\Lambda) = c^{-4} g_2(\Lambda) , \qquad g_3(c\Lambda) = c^{-6} g_3(\Lambda) . $$ {#eq:ell-scaling}
+$$ \begin{gathered} \wp(cz; c\Lambda) = c^{-2} \wp(z; \Lambda) , \qquad G_k(c\Lambda) = c^{-k} G_k(\Lambda) , \\ g_2(c\Lambda) = c^{-4} g_2(\Lambda) , \qquad g_3(c\Lambda) = c^{-6} g_3(\Lambda) . \end{gathered} $$ {#eq:ell-scaling}
 Ta gọi $\Lambda$ và $c\Lambda$ là *đồng dạng*. Mọi dàn $\mathbb{Z}\omega_1 + \mathbb{Z}\omega_2$ đồng dạng với $\omega_1^{-1} \Lambda = \mathbb{Z} + \mathbb{Z} \tau$ với $\tau = \omega_2/\omega_1$. Nếu $\operatorname{Im} \tau < 0$, ta đổi chỗ $\omega_1$ và $\omega_2$. Vậy có thể lấy $\tau$ trong nửa mặt phẳng trên $\mathbb{H} = \{ \tau : \operatorname{Im} \tau > 0 \}$, và ta viết $\Lambda_\tau = \mathbb{Z} + \mathbb{Z}\tau$.
 
 Các $\tau$ khác nhau có thể cho các dàn đồng dạng, vì một dàn có nhiều cơ sở. Chẳng hạn $\Lambda_{\tau + 1} = \Lambda_\tau$ và $\Lambda_{-1/\tau} = \tau^{-1} \Lambda_\tau$.

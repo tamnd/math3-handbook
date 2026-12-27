@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-hmsg-sponge.py in Vietnamese.
+'absorbing': 'hấp thụ'
+'squeezing': 'vắt'
+alt:
+  c9-hmsg-sponge: "Hai làn nằm ngang, làn trên có ghi r và làn dưới có ghi c, cả hai đều bắt đầu từ không. Ba khối P_0, P_1 và P_2 đến từ phía trên và được cộng vào làn trên tại các hình tròn có dấu cộng; sau mỗi phép cộng có một hộp cao f phủ cả hai làn. Sau hộp thứ ba, làn trên cho đầu ra Z_0, tiếp theo là một hộp f thứ tư, và làn trên cho Z_1. Một đường nét đứt tách giai đoạn hấp thụ ở bên trái khỏi giai đoạn vắt ở bên phải."

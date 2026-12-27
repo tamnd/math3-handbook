@@ -49,10 +49,10 @@ assert abs(FIRST[2] - 11.11) < 0.02 and abs(FIRST[4] - 23.74) < 0.02 and FIRST[6
 assert max(abs(approx(t, 6) - exact(t)) for t in TS) < 0.03
 TOP = 3.4
 
-ALT = ("The solid curve |zeta(1/2 + it)| for t from 0 to 30 starts near 1.46, falls to about 0.5 and makes growing "
-       "waves with zeros at 14.13, 21.02 and 25.01. The dashed curve for N = 2 follows it to about t = 11 and then "
-       "climbs out of the picture. The curve for N = 4 with dashes and dots follows it to about t = 23. Its last wave "
-       "comes too late and is too high. The dotted curve for N = 6 lies almost on the solid one.")
+ALT = ("The solid curve |zeta(1/2 + it)| for t from 0 to 30 starts near 1.46, falls to about 0.5 and makes waves of "
+       "different heights with zeros at 14.13, 21.02 and 25.01. The dashed curve for N = 2 follows it to about t = "
+       "11 and then climbs out of the picture. The curve for N = 4 with dashes and dots follows it to about t = 23. "
+       "Its last wave comes too late and is too high. The dotted curve for N = 6 lies almost on the solid one.")
 
 
 @figure("n23-eums-zeta", size=(FULL, 2.5), aspect="auto", alt=ALT)
