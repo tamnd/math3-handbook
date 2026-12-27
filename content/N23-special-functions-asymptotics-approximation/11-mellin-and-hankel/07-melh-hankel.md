@@ -66,7 +66,7 @@ Again by @thm:opol-complete, $H = 0$ almost everywhere. So $\mathcal{H}_\nu f = 
 For part 3 let $f$ first have its support in $[\frac1N, N]$. There are continuous $f_j$ with support in $[\frac{1}{2N}, 2N]$ and $f_j \to f$ in $L^2(x \, dx)$. For fixed $y$ the function $J_\nu(xy)$ is bounded on $[\frac{1}{2N}, 2N]$. So by the Cauchy-Schwarz inequality the integrals of $f_j(x) J_\nu(xy) x$ tend to the integral for $f$. They also tend to $U f$ in $L^2$, so the integral is $U f(y)$ for almost all $y$. For general $f$ the functions $f \cdot 1_{[1/N, N]}$ tend to $f$ in $L^2(x \, dx)$, and $U$ is continuous. If the integral for $f$ converges absolutely at $y$, it is the limit of the integrals over $[\frac1N, N]$. A sequence that converges in $L^2$ has a subsequence that converges almost everywhere to the same function. So the two limits agree.
 :::
 
-@fig:melh-eigen shows the first eigenfunctions for $\nu = 0$. The norms are $\int_0^\infty \phi_n(x)^2 \, x \, dx = \frac{\Gamma(n + \nu + 1)}{2 \, n!}$, by @prop:opol-norms.
+@fig:melh-eigen shows the first eigenfunctions for $\nu = 0$. The squares of the norms are $\int_0^\infty \phi_n(x)^2 \, x \, dx = \frac{\Gamma(n + \nu + 1)}{2 \, n!}$, by @prop:opol-norms.
 
 ::: figure fig:melh-eigen {fig=n23-melh-eigen width=0.85}
 The eigenfunctions $\phi_n(x) = e^{-x^2/2} L_n(x^2)$ of $\mathcal{H}_0$ for $n = 0, 1, 2, 3$ and $0 \le x \le 5$. All have the value 1 at 0, and $\phi_n$ has $n$ zeros. The transform leaves $\phi_0$ and $\phi_2$ fixed (solid) and changes the sign of $\phi_1$ and $\phi_3$ (dashed).
