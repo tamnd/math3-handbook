@@ -9,8 +9,8 @@ IMG = [(t + 1) % 12 for t in REP]     # g t_i
 assert [t % 3 for t in REP] == [0, 1, 2] and [t % 3 for t in IMG] == [1, 2, 0]
 assert all((IMG[i] - REP[(i + 1) % 3]) % 3 == 0 and IMG[i] != REP[(i + 1) % 3] for i in range(3))
 ALT = ("Four tall boxes in a row, for the cosets of t1, t2 and t3, and the coset of t1 again with a dashed frame. Each box has four "
-       "places for elements. In the first three boxes a filled dot is the representative. An arrow with the letter g goes from each filled "
-       "dot to a hollow dot in the next box. In that box a vertical arrow goes from the representative to the hollow dot, with the label h1, h2 or h3 of g.")
+       "places for elements. In each box a filled dot is the representative. An arrow with the letter g goes from the filled dot of each "
+       "of the first three boxes to a hollow dot in the next box. In that box a vertical arrow goes from the representative to the hollow dot, with the label h1, h2 or h3 of g.")
 
 
 @figure("a15-tnsf-definition", size=(FULL, 2.7), alt=ALT)

@@ -14,11 +14,11 @@ The theorem is from [@remmertstein1953]. Equal dimensions are not enough. Let $B
 
 With this theorem the proof of Chow's theorem is short.
 
-*Second proof of @thm:aset-chow, from @thm:aset-remmert-stein.* Let $V \ne \emptyset$ and let $C \subseteq \mathbb{C}^{n + 1} \setminus \{0\}$ be its cone. At each point its dimension is at least 1, and $\{0\}$ has dimension $0$. So $C \cup \{0\}$ is analytic in $\mathbb{C}^{n + 1}$. Let $f_1 = \dots = f_m = 0$ be its equations in a ball around $0$, and let $f_i = \sum_j f_{ij}$ with homogeneous polynomials $f_{ij}$ of degree $j$. For $z \in C$ and all small $\lambda$ we have $\lambda z \in C$, so
+*Second proof of @thm:aset-chow, from @thm:aset-remmert-stein.* Let $V \ne \emptyset$ and let $C \subseteq \mathbb{C}^{n + 1} \setminus \{0\}$ be its cone. At each point its dimension is at least 1, and $\{0\}$ has dimension $0$. So $C \cup \{0\}$ is analytic in $\mathbb{C}^{n + 1}$. Let $f_1 = \dots = f_m = 0$ be its equations in a ball around $0$, and let $f_i = \sum_j f_{ij}$ with homogeneous polynomials $f_{ij}$ of degree $j$. For $z \in C$ and all small $\lambda \ne 0$ we have $\lambda z \in C$, so
 
 $$ 0 = f_i(\lambda z) = \sum_j \lambda^j f_{ij}(z) . $$ {#eq:aset-homogeneous-parts}
 
-Hence $f_{ij}(z) = 0$ for all $i$ and $j$. Conversely, if all $f_{ij}(z)$ are $0$, then $\lambda z \in C$ for small $\lambda \ne 0$, and so $z \in C$. By @thm:noeth-hilbert-basis finitely many of the $f_{ij}$ are enough.
+Hence $f_{ij}(z) = 0$ for all $i$ and $j$. Conversely, if $z \ne 0$ and all $f_{ij}(z)$ are $0$, then $\lambda z \in C$ for small $\lambda \ne 0$, and so $z \in C$. By @thm:noeth-hilbert-basis finitely many of the $f_{ij}$ are enough.
 
 This proof is shorter, but it uses a theorem that is harder than all of @sec:aset-chow. The first proof also gives equations that we can compute.
 

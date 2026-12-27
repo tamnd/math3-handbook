@@ -1,0 +1,14 @@
+# The labels of figs/F13/f13-dial-friedman.py in Vietnamese.
+'before': 'trước'
+'Suppose: no $d$ satisfies $P$.': 'Giả sử: không có $d$ nào thỏa mãn $P$.'
+'No $d$ with $2 \leq d \leq k$ divides $n$,': 'Không có $d$ nào với $2 \leq d \leq k$ là ước của $n$,'
+'by induction on $k$.': 'bằng quy nạp theo $k$.'
+'But $n$ divides $n$:': 'Nhưng $n$ là ước của $n$:'
+'after': 'sau'
+'Theorem: if $P(d)$, then $C$.': 'Định lý: nếu $P(d)$ thì $C$.'
+'Each $d$ with $2 \leq d \leq k$ that divides $n$': 'Mỗi ước $d$ của $n$ với $2 \leq d \leq k$'
+'gives $C$, by induction on $k$.': 'dẫn đến $C$, bằng quy nạp theo $k$.'
+'And $n$ divides $n$:': 'Và $n$ là ước của $n$:'
+'The program for 60:': 'Chương trình cho 60:'
+alt:
+  f13-dial-friedman: "Hai cột. Cột bên trái có tiêu đề: trước. Các dòng của cột là: giả sử không có d nào thỏa mãn P; không có d nào với 2 nhỏ hơn hoặc bằng d và d nhỏ hơn hoặc bằng k là ước của n, bằng quy nạp theo k; nhưng n là ước của n; và ở cuối là một khung tô đậm có ký hiệu của mệnh đề sai. Cột bên phải có tiêu đề: sau. Các dòng của cột là: định lý, nếu P(d) thì C; mỗi ước d của n với 2 nhỏ hơn hoặc bằng d và d nhỏ hơn hoặc bằng k dẫn đến C, bằng quy nạp theo k; và n là ước của n; và ở cuối là một khung tô đậm có chữ C. Ở dưới hai cột là dòng chữ “Chương trình cho 60:” và chuỗi 60, 30, 15, 5 nối bằng các mũi tên. Dưới số 5 là nhãn P(5)."

@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-haar.py in Vietnamese.
+alt:
+  n23-chba-haar: "Trái: một đường nằm ngang nét liền ở độ cao 1 theo x từ 0 đến 1, và bốn đường thẳng nét đứt từ gốc tọa độ, kết thúc ở các độ cao 0.5, 1, 1.5 và 2. Phải: một đường cong nét liền theo x từ -1 đến 1 với một đáy nhọn có độ sâu -1 tại -1/2 và một đỉnh nhọn có độ cao 1 tại 1/2, cả hai đều được đánh dấu bằng một chấm. Ở gần 0, đường cong này phẳng. Hai đường côsin nét đứt trái dấu nhau cắt trục tại -1/2 và 1/2."

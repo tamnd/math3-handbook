@@ -21,7 +21,7 @@ Two subsets of $\mathbb{C}^n$ have the same *germ* at $x$ if they agree in a nei
 
 $$ \mathcal{I}(A_x) = \{f \in \mathcal{O}_{n, x} : f = 0 \text{ on } A \text{ near } x\} . $$ {#eq:aset-ideal}
 
-This is an ideal. It is the whole ring exactly if $A_x$ is empty. In the other direction, let $I \subseteq \mathcal{O}_{n, x}$ be an ideal. By @thm:wprp-noetherian it has finitely many generators $f_1, \dots, f_m$. Let $\mathcal{V}(I)$ be the germ at $x$ of the set $f_1 = \dots = f_m = 0$. Other generators are combinations of these near $x$, so they give the same germ. All other elements of $I$ vanish on this germ.
+This is an ideal. It is the whole ring exactly if $A_x$ is empty. In the other direction, let $I \subseteq \mathcal{O}_{n, x}$ be an ideal. By @thm:wprp-noetherian it has finitely many generators $f_1, \dots, f_m$. Let $\mathcal{V}(I)$ be the germ at $x$ of the set $f_1 = \dots = f_m = 0$. Other generators are combinations of these near $x$, and conversely, so they give the same germ. All other elements of $I$ vanish on this germ.
 
 ::: lemma lem:aset-dictionary (Germs and ideals) {lean="none: rests on thm:wprp-noetherian"}
 Let $A_x, B_x$ be germs of analytic sets, and let $I, J \subseteq \mathcal{O}_{n, x}$ be ideals.

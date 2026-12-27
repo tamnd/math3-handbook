@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-gkrn-corner.py in Vietnamese.
+alt:
+  n24-gkrn-corner: "Hai hình vuông, mỗi hình có 16 nhân 16 ô. Bên trái: chỉ các ô ở gần góc trên bên trái có màu đậm. Sắc độ không đổi dọc theo mỗi đường từ phía dưới bên trái lên phía trên bên phải, và nhạt dần từ đường này sang đường tiếp theo, cho đến khi các ô có màu trắng từ đường thứ mười trở đi. Bên phải: một mẫu hình như bàn cờ với các ô trắng ở những chỗ có tổng hai chỉ số lẻ. Các ô khác có màu đậm ở phía trên bên trái và vẫn còn màu rõ ở phía dưới bên phải. Một thanh ở bên phải cho thang màu từ 1 đến 0.0001."

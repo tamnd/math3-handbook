@@ -44,7 +44,7 @@ $$ \hat u(\omega) = \frac{1}{\sigma_-(-ia)} \cdot \frac{i}{(\omega + ia) \, \sig
 Let $\sigma = \alpha + \hat f$ and $\tau = \beta + \hat g$ be in $\mathcal{W}$.
 
 1. Let $f = 0$ on $(0, \infty)$. Write $W_\sigma W_\tau u$ with a double integral, and prove $W_\sigma W_\tau = W_{\sigma\tau}$ without the operators $E$, $R$ and $Q$ of @lem:whop-product.
-2. Let $S = W_t$ and $S' = W_{1/t}$. Compute $S S' u$ for $u \in L^p(0, \infty)$, and show that $I - SS'$ is a projection on the multiples of $e^{-x}$.
+2. Let $S = W_t$ and $S' = W_{1/t}$. Compute $S S' u$ for $u \in L^p(0, \infty)$, and show that $I - SS'$ is a projection onto the space of the multiples of $e^{-x}$.
 :::
 
 ::: exercise exr:whop-one-sided-kernel {level=2}

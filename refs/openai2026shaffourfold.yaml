@@ -1,0 +1,11 @@
+key: openai2026shaffourfold
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A projective fourfold with large fundamental group and non-Stein universal cover
+series: Preprint of October 5, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-projective-fourfold-with-large-fundamental-group-and-non-Stein-universal-cover-October-5-2026/large-fundamental-group-non-stein.pdf
+open: true
+note: Claims a projective manifold of dimension 4 with a large fundamental group whose universal cover is not a Stein manifold. Not refereed.

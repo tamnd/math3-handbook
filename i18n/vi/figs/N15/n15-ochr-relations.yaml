@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-ochr-relations.py in Vietnamese.
+'(a)~one relation at all points': '(a)~một quan hệ tại mọi điểm'
+'(b)~two functions with product 0': '(b)~hai hàm có tích bằng 0'
+alt:
+  n15-ochr-relations: "Hai hình. Bên trái, các mũi tên tại một lưới điểm quanh 0. Mỗi mũi tên vuông góc với đường thẳng nối 0 với điểm của nó, và càng xa 0 thì các mũi tên càng dài. Bên phải, hai đường cong trên một đường thẳng. Một đường bằng 0 ở bên trái điểm 0 rồi đi lên, đường kia đi xuống rồi bằng 0 ở bên phải điểm 0."

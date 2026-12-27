@@ -61,4 +61,4 @@ def cutoffs(a, b):
     b.label((0.34, 21), r"e^\psi", pos="above left", color="accent", gap=2)
     b.path([(0, 0), (KEND, 0)], color="ink", width=2.2)
     b.label((KEND / 2 + 0.03, 0), "K", pos="below", size="footnotesize", gap=4)
-    a.caption, b.caption = "the functions", "their slopes and a bound"
+    a.caption, b.caption = "the functions", "the squares of their slopes and a bound"

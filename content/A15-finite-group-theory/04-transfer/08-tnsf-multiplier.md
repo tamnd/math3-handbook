@@ -51,7 +51,7 @@ Let $\pi : E \to G$ be a central extension.
 A **universal central extension** of $G$ is a central extension $\pi : \hat G \to G$ such that for each central extension $\varepsilon : E \to G$ there is exactly one homomorphism $\varphi : \hat G \to E$ with $\varepsilon\varphi = \pi$. For a perfect group $G$ the **Schur multiplier** $M(G)$ is the kernel of its universal central extension.
 :::
 
-As always with such a definition, two universal central extensions of $G$ are isomorphic by exactly one isomorphism over $G$. So $M(G)$ is determined up to isomorphism. That it exists is a theorem.
+As always with such a definition, two universal central extensions of $G$ are isomorphic by exactly one isomorphism over $G$, that is, one that is compatible with the two maps to $G$. So $M(G)$ is determined up to isomorphism. That it exists is a theorem.
 
 ::: theorem thm:tnsf-universal (Universal central extension of a perfect group) {lean="none: not in Mathlib"}
 Let $G$ be a perfect group, and let $G \cong F/R$ with a free group $F$ and a normal subgroup $R$ of $F$. Then:

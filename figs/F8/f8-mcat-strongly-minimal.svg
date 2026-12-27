@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.17pt" height="144.05pt" viewBox="0 0 340.17 144.05">
 <!-- figure f8-mcat-strongly-minimal from figs/F8/f8-mcat-strongly-minimal.py, function fibers; fig:mcat-strongly-minimal -->
-<metadata id="m3-figure">{"name": "f8-mcat-strongly-minimal", "source": "figs/F8/f8-mcat-strongly-minimal.py", "function": "fibers", "labels": ["fig:mcat-strongly-minimal"], "sha256": "e9fc6bfb4047ebd9a826eade59cb8f26a2ed796c3324152929728e244d9d30b0", "alt": "Four columns of four elements each, over a colored band with the four elements 00, 02, 20, 22 of the subgroup. Over 00 stand 00, 02, 20, 22 in color. Over 02 stand 01, 03, 21, 23. Over 20 stand 10, 12, 30, 32. Over 22 stand 11, 13, 31, 33. An arrow with the label 2x points from each column to its element in the band."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mcat-strongly-minimal", "source": "figs/F8/f8-mcat-strongly-minimal.py", "function": "fibers", "labels": ["fig:mcat-strongly-minimal"], "sha256": "52717b3b060bbe68b8e67233c1135d379d18f502aef5ade2f2f73b8ff7947e27", "alt": "Four columns of four elements each, over a colored band with the four elements 00, 02, 20, 22 of the subgroup. Over 00 stand 00, 02, 20, 22 in color. Over 02 stand 01, 03, 21, 23. Over 20 stand 10, 12, 30, 32. Over 22 stand 11, 13, 31, 33. An arrow points from each column to its element in the band, and the first arrow has the label 2x. The band has the label 2b = 0, and the columns have the label 2x = b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

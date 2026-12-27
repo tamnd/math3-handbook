@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-plsh-ellipsoid.py in Vietnamese.
+'(a)~the domain': '(a)~miền'
+'(b)~the Levi form': '(b)~dạng Levi'
+alt:
+  n15-plsh-ellipsoid: "Hai hình. Bên trái: với các trục |z| và |w|, một miền được tô màu, giới hạn bởi hai trục và một đường cong từ (0, 1) đến (1, 0). Một chấm rỗng đánh dấu điểm (1, 0). Bên phải: một đường cong theo x từ 0 đến 1 bắt đầu tại 0, đi lên đến giá trị lớn nhất 1.61 được đánh dấu ở gần x = 0.545, rồi đi xuống đến 1 tại x = 1."

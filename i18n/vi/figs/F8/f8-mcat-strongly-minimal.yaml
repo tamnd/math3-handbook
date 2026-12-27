@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-mcat-strongly-minimal.py in Vietnamese.
+alt:
+  f8-mcat-strongly-minimal: "Bốn cột, mỗi cột có bốn phần tử, ở phía trên một dải tô màu chứa bốn phần tử 00, 02, 20, 22 của nhóm con. Trên 00 là 00, 02, 20, 22, được tô màu. Trên 02 là 01, 03, 21, 23. Trên 20 là 10, 12, 30, 32. Trên 22 là 11, 13, 31, 33. Từ mỗi cột, một mũi tên chỉ đến phần tử tương ứng trong dải, và mũi tên đầu tiên mang nhãn 2x. Cạnh dải có nhãn 2b = 0, và cạnh các cột có nhãn 2x = b."

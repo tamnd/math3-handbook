@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.81pt" height="167.81pt" viewBox="0 0 375.81 167.81">
 <!-- figure a15-tnsf-sieve from figs/A15/a15-tnsf-sieve.py, function draw; fig:tnsf-sieve -->
-<metadata id="m3-figure">{"name": "a15-tnsf-sieve", "source": "figs/A15/a15-tnsf-sieve.py", "function": "draw", "labels": ["fig:tnsf-sieve"], "sha256": "1762d4e0f4ebc816ae0b9034dd6be5bb9763e6b2a052dcfa2e802843d2bd7c6d", "alt": "Bảng các ô nhỏ gồm 20 hàng và 50 cột cho các số từ 1 đến 1000. Các hàng kết thúc ở 50, 100, và cứ thế đến 1000. Phần lớn các ô có màu nhạt, ứng với phép thử Sylow. Gần 200 ô để trống, và các hàng trên có nhiều ô trống hơn. Các vòng tròn nhỏ, chấm và dấu chéo đánh dấu 71 ô, và 21 ô được tô màu đậm. Nhiều dấu trong số này nằm ở các cột có số 10, 12, 20, 24, 30 và 40."}</metadata>
+<metadata id="m3-figure">{"name": "a15-tnsf-sieve", "source": "figs/A15/a15-tnsf-sieve.py", "function": "draw", "labels": ["fig:tnsf-sieve"], "sha256": "2978df2a3d308fdc5cb8f351c4223b4fe4f9854c207b16325687210d0c61a837", "alt": "Bảng các ô nhỏ gồm 20 hàng và 50 cột cho các số từ 1 đến 1000. Các hàng kết thúc ở 50, 100, và cứ thế đến 1000. Phần lớn các ô có màu nhạt, ứng với phép thử Sylow. Gần 200 ô để trống, và các hàng trên có nhiều ô trống hơn. Các vòng tròn nhỏ, chấm và dấu chéo đánh dấu 71 ô, và 21 ô được tô màu đậm. Nhiều dấu trong số này nằm ở các cột có số 10, 20, 30, 40 và 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

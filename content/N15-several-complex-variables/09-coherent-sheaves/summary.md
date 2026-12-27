@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - A sheaf of modules is coherent if it has finitely many generators near each point and if the relations between finitely many sections have the same property (@def:ochr-coherent). Generators at a point generate near it (@lem:ochr-near).
-- The sheaf $\mathcal{O}$ and its powers $\mathcal{O}^p$ are coherent (@thm:ochr-oka). The proof divides by Weierstrass polynomials and solves a linear system with one variable less.
+- The sheaf $\mathcal{O}$ and its powers $\mathcal{O}^p$ are coherent (@thm:ochr-oka). The proof divides by Weierstrass polynomials and solves a linear system with one variable fewer.
 - If two of three sheaves in a short exact sequence are coherent, so is the third (@thm:ochr-serre). Kernels, images, cokernels, sums, intersections, tensor products, $\mathcal{H}om$, annihilators and $(\mathcal{F} : g)$ are coherent (@cor:ochr-calculus).
 - The support of a coherent sheaf is analytic (@prop:ochr-support). Off an analytic set without interior points the sheaf is locally free (@prop:ochr-free).
 - The ideal sheaf of an analytic set is coherent (@thm:ochr-cartan). So the singular points form an analytic set of smaller dimension (@thm:ochr-singular).

@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dhol-hull.py in Vietnamese.
+'(a)~in the whole space': '(a)~trong toàn bộ không gian'
+'(b)~without the line': '(b)~bỏ đi đường thẳng'
+alt:
+  n15-dhol-hull: "Hai đồ thị với các trục |z| và |w|. Trong cả hai, điểm K có tọa độ (1, 2). Bên trái: hình chữ nhật được tô màu từ gốc tọa độ đến K là bao. Bên phải: bao là đoạn thẳng nằm ngang từ (0, 2) đến K. Trong đồ thị này, trục |w| = 0 được vẽ bằng nét đứt và có nhãn w = 0."

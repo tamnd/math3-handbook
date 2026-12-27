@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="147.88pt" viewBox="0 0 377.76 147.88">
 <!-- figure a15-tnsf-definition from figs/A15/a15-tnsf-definition.py, function definition; fig:tnsf-definition -->
-<metadata id="m3-figure">{"name": "a15-tnsf-definition", "source": "figs/A15/a15-tnsf-definition.py", "function": "definition", "labels": ["fig:tnsf-definition"], "sha256": "b9fc56f3aaa071f4344eefab2b74fe3633f781c3d5b6c8f181d133c915e46972", "alt": "Four tall boxes in a row, for the cosets of t1, t2 and t3, and the coset of t1 again with a dashed frame. Each box has four places for elements. In the first three boxes a filled dot is the representative. An arrow with the letter g goes from each filled dot to a hollow dot in the next box. In that box a vertical arrow goes from the representative to the hollow dot, with the label h1, h2 or h3 of g."}</metadata>
+<metadata id="m3-figure">{"name": "a15-tnsf-definition", "source": "figs/A15/a15-tnsf-definition.py", "function": "definition", "labels": ["fig:tnsf-definition"], "sha256": "9edf43e59a7acf03c90a475b7df556449d6f40bc7c48c6da7407fa367549808a", "alt": "Four tall boxes in a row, for the cosets of t1, t2 and t3, and the coset of t1 again with a dashed frame. Each box has four places for elements. In each box a filled dot is the representative. An arrow with the letter g goes from the filled dot of each of the first three boxes to a hollow dot in the next box. In that box a vertical arrow goes from the representative to the hollow dot, with the label h1, h2 or h3 of g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

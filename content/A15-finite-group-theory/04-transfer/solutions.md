@@ -154,7 +154,7 @@ This is $xy$ only for $x = 1$. So $u$ has two fixed points and 5 transpositions,
 :::
 
 ::: solution exr:tnsf-756
-Suppose that $G$ is simple of order 756. The plan is to show that two Sylow 3-subgroups have a small intersection, and that each such intersection produces enough elements of order 6. Then there are too many elements. As in Section 4.7, $|G|$ divides $d!/2$ if $G$ has a subgroup of index $d > 1$. So there are no subgroups of index 2, 4 or 7, because $2!/2 = 1$, $4!/2 = 12$ and $7!/2 = 2520$.
+Suppose that $G$ is simple of order 756. The plan is to show that any two different Sylow 3-subgroups have a small intersection, and that each such intersection produces enough elements of order 6. Then there are too many elements. As in Section 4.7, $|G|$ divides $d!/2$ if $G$ has a subgroup of index $d > 1$. So there are no subgroups of index 2, 4 or 7, because $2!/2 = 1$, $4!/2 = 12$ and $7!/2 = 2520$.
 
 *Elements of order 7.* The divisors of 108 that are 1 modulo 7 are 1 and 36. So there are 36 Sylow 7-subgroups, and they contain $36 \cdot 6 = 216$ elements of order 7. For one of them, $S$, we have $|N_G(S)| = 21$. By @thm:tnsf-burnside $N_G(S) \ne C_G(S)$, so $C_G(S) = S$. In particular no element of order 3 commutes with an element of order 7.
 
