@@ -1,0 +1,12 @@
+key: williams2014
+type: article
+authors: [Ryan Williams]
+title: "Nonuniform ACC Circuit Lower Bounds"
+journal: Journal of the ACM
+volume: 61
+number: 1
+year: 2014
+pages: 1-32
+doi: 10.1145/2559903
+open: false
+note: NEXP has no circuits of constant depth and polynomial size with AND, OR, NOT and MOD m gates.
