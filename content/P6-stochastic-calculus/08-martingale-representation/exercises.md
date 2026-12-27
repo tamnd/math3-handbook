@@ -67,7 +67,7 @@ Let $F$ and $G$ be cylindrical variables. Show that $F G$ is cylindrical and $D_
 :::
 
 ::: exercise exr:mrep-ou {level=4}
-For $F = g(B_1)$ with $g$ of polynomial growth and $u \ge 0$, let $P_u F = \int_{\mathbb{R}} g(e^{-u} B_1 + \sqrt{1 - e^{-2u}} \, y) \, \varphi(y) \, dy$, the semigroup of Ornstein and Uhlenbeck. Show that $P_u \mathrm{He}_n(B_1) = e^{-n u} \mathrm{He}_n(B_1)$, with the generating function of the Hermite polynomials. Then let $B'$ be a Brownian motion independent of $B$, and for $F = \exp(X_T - V_T/2)$ with $X = \int f \, dB$ for a step function $f$, let $P_u F$ be the mean over $B'$ of $F$ computed from the path $e^{-u} B + \sqrt{1 - e^{-2u}} \, B'$ in place of $B$. Show that $P_u F = \sum_n e^{-n u} I_n(f^{\otimes n})/n!$, so that $P_u$ multiplies the chaos of order $n$ by $e^{-n u}$.
+For $F = g(B_1)$ with $g$ of polynomial growth and $u \ge 0$, let $P_u F = \int_{\mathbb{R}} g(e^{-u} B_1 + \sqrt{1 - e^{-2u}} \, y) \, \varphi(y) \, dy$, the semigroup of Ornstein and Uhlenbeck. Show that $P_u \mathrm{He}_n(B_1) = e^{-n u} \mathrm{He}_n(B_1)$, with the generating function of the Hermite polynomials. Then let $B'$ be a Brownian motion independent of $B$. Let $F = \exp(X_T - V_T/2)$ with $X = \int f \, dB$ for a step function $f$. Let $P_u F$ be the mean over $B'$ of $F$ computed from the path $e^{-u} B + \sqrt{1 - e^{-2u}} \, B'$ in place of $B$. Show that $P_u F = \sum_n e^{-n u} I_n(f^{\otimes n})/n!$, so that $P_u$ multiplies the chaos of order $n$ by $e^{-n u}$.
 :::
 
 ::: exercise exr:mrep-compute {level=2 compute=true}
@@ -80,7 +80,7 @@ Mathlib's `Polynomial.hermite n` is the Hermite polynomial of probability $\math
 
 ## Talk about it
 
-- @thm:mrep-ito gives an integrand for every $F$, but the proof gives no way to find it. Which proofs in this chapter construct the integrand, and which only show that it exists?
-- In a market driven by one Brownian motion, a claim $F$ that is a constant plus an integral can be copied by trading. What does @ex:mrep-larger say about a claim on an event that the price does not see?
-- The chaos expansion is an orthogonal expansion like a Fourier series. What plays the role of the frequency, and why do smooth functionals have fast decaying chaoses?
-- Project: use `Conditional` in `examples/P6/representation` to estimate the integrand of the formula of Clark and Ocone for $F = \cos(B_1)$ along one path, and compare its left sums with $\cos(B_1) - e^{-1/2}$.
+- The proof of @thm:mrep-ito gives no way to find the integrand. Which proofs in this chapter construct it?
+- In a market driven by one Brownian motion, a claim that is a constant plus an integral can be copied by trading. What does @ex:mrep-larger say about a claim the price does not see?
+- The chaos expansion is like a Fourier series. What plays the role of the frequency?
+- Project: use `Conditional` in `examples/P6/representation` to estimate the integrand of $F = \cos(B_1)$ along one path, and compare its left sums with $\cos(B_1) - e^{-1/2}$.

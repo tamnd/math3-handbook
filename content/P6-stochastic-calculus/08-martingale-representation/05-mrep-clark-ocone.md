@@ -2,16 +2,16 @@
 title: "The formula of Clark and Ocone"
 ---
 
-@thm:mrep-ito proves that an integrand exists but does not name it. In Section 8.1 the integrand of $B_1^3$ was $3 (B_s^2 + 1 - s)$, the conditional mean at the time $s$ of $3 B_1^2$, which is the derivative of $B_1^3$ in its end point. This section makes that observation a theorem, for functionals of finitely many values of the path.
+@thm:mrep-ito does not name the integrand. In Section 8.1 the integrand of $B_1^3$ was $3 (B_s^2 + 1 - s)$, the conditional mean at the time $s$ of $3 B_1^2$, the derivative of $B_1^3$ in its end point. This section makes that a theorem, for functionals of finitely many values of the path.
 
 ::: definition def:mrep-malliavin (Malliavin derivative)
 A cylindrical variable is $F = f(B_{t_1}, \dots, B_{t_n})$ with times $0 < t_1 < \dots < t_n \le T$ and $f \in C^1(\mathbb{R}^n)$ with $\lvert f(x) \rvert + \lvert \nabla f(x) \rvert \le C e^{C \lvert x \rvert}$ for a constant $C$. Its **Malliavin derivative** is the process
 $$ D_t F = \sum_{i=1}^n \partial_i f(B_{t_1}, \dots, B_{t_n}) \, \mathbf{1}_{[0, t_i]}(t) \qquad (0 \le t \le T) . $$ {#eq:mrep-malliavin}
 :::
 
-The derivative does not depend on the way $F$ is written. If $F = g(B_{s_1}, \dots, B_{s_p})$ too, write both as functions of the values at the union $u_1 < \dots < u_q$ of the two sets of times. The vector $(B_{u_1}, \dots, B_{u_q})$ is an invertible linear image of independent normal increments of positive variance, so it has a positive density on $\mathbb{R}^q$. Two continuous functions that agree almost surely at it agree everywhere, since they would otherwise differ on an open set of positive probability. So the two functions of $(B_{u_1}, \dots, B_{u_q})$ are equal, they have the same gradient, and each form of @eq:mrep-malliavin is the sum of $\partial_l \hat f \, \mathbf{1}_{[0, u_l]}(t)$ for this common function $\hat f$. The times are positive because $B_0 = 0$ has no density.
+The derivative does not depend on the way $F$ is written. If $F = g(B_{s_1}, \dots, B_{s_p})$ too, write both as functions of the values at the union $u_1 < \dots < u_q$ of the two sets of times. The vector $(B_{u_1}, \dots, B_{u_q})$ is an invertible linear image of independent normal increments of positive variance, so it has a positive density on $\mathbb{R}^q$. Two continuous functions that agree almost surely at it agree everywhere, else they differ on an open set of positive probability. So both forms are one function $\hat f$ of $(B_{u_1}, \dots, B_{u_q})$, and each form of @eq:mrep-malliavin is $\sum_l \partial_l \hat f \, \mathbf{1}_{[0, u_l]}(t)$. The times are positive because $B_0 = 0$ has no density.
 
-The derivative is the response of $F$ to a kick of the path. Raise the path by $\varepsilon$ from the time $t$ on, that is, replace $B_s$ by $B_s + \varepsilon \mathbf{1}_{\{s \ge t\}}$. Then $B_{t_i}$ moves by $\varepsilon$ exactly when $t \le t_i$, so $F$ changes by $\varepsilon D_t F + o(\varepsilon)$. For $F = B_1^3$ the derivative is $D_t F = 3 B_1^2$ for every $t \le 1$. It is not adapted: at the time $t$ nobody knows $B_1$. The integrand has to be adapted, and the best adapted guess is the conditional mean.
+The derivative is the response of $F$ to a kick of the path: replace $B_s$ by $B_s + \varepsilon \mathbf{1}_{\{s \ge t\}}$. Then $B_{t_i}$ moves by $\varepsilon$ exactly when $t \le t_i$, so $F$ changes by $\varepsilon D_t F + o(\varepsilon)$. For $F = B_1^3$, $D_t F = 3 B_1^2$ for every $t \le 1$, which is not adapted. The integrand has to be adapted, and the best adapted guess is the conditional mean.
 
 ::: theorem thm:mrep-clark-ocone (The formula of Clark and Ocone)
 Let $F$ be a cylindrical variable. The process $\mathbb{E}[D_t F \mid \mathcal{F}_t]$ has a version in $L^2(B^T)$, and
@@ -45,7 +45,7 @@ Step 2: $f \in C^1$. Let $\rho$ be a smooth probability density on the unit ball
 :::
 
 ::: example ex:mrep-cube-clark-ocone (The cube once more)
-For $F = B_1^3$, $D_t F = 3 B_1^2$, and as in Section 8.1, $\mathbb{E}[3 B_1^2 \mid \mathcal{F}_t] = 3 (B_t^2 + 1 - t)$. So @eq:mrep-clark-ocone is @eq:mrep-cube, now found without guessing a martingale. For $F = e^{B_1}$, $D_t F = e^{B_1}$ and $\mathbb{E}[e^{B_1} \mid \mathcal{F}_t] = e^{B_t + (1 - t)/2}$, the integrand of @ex:mrep-exp. The conditional mean can also be simulated: given $B_t = b$, $B_1 = b + \sqrt{1 - t} \, Z$ with $Z$ standard normal. With $20000$ samples from the seed $82$, the package gives
+For $F = B_1^3$, $D_t F = 3 B_1^2$, and as in Section 8.1, $\mathbb{E}[3 B_1^2 \mid \mathcal{F}_t] = 3 (B_t^2 + 1 - t)$. So @eq:mrep-clark-ocone is @eq:mrep-cube, found without guessing a martingale. For $F = e^{B_1}$ it gives the integrand of @ex:mrep-exp. The conditional mean can also be simulated, since given $B_t = b$, $B_1 = b + \sqrt{1 - t} \, Z$ with $Z$ normal. With $20000$ samples from the seed $82$:
 
 | $(t, b)$ | simulated | standard error | $3 (b^2 + 1 - t)$ |
 | --- | --- | --- | --- |
@@ -53,15 +53,15 @@ For $F = B_1^3$, $D_t F = 3 B_1^2$, and as in Section 8.1, $\mathbb{E}[3 B_1^2 \
 | $(0.5, 0.3)$ | $1.7587$ | $0.0173$ | $1.77$ |
 | $(0.9, -1.1)$ | $3.9213$ | $0.0150$ | $3.93$ |
 
-On the path of @ex:mrep-cube the derivative is the constant $3 B_1^2 = 3.9314$, while its conditional mean moves with the path and reaches it at $t = 1$ (@fig:mrep-malliavin).
+On a path the derivative is constant, while its conditional mean moves with the path and reaches it at $t = 1$ (@fig:mrep-malliavin).
 :::
 
 ::: figure fig:mrep-malliavin {fig=p6-mrep-malliavin width=0.95 panels=2}
-(a) On the path of @ex:mrep-cube, the derivative $D_t F = 3 B_1^2 = 3.9314$ of $F = B_1^3$, dashed, and its conditional mean $3 (B_t^2 + 1 - t)$, the integrand. The dots are simulated conditional means at $t = 0.1, \dots, 0.9$, with $2000$ inner samples each from the seed $82$. (b) The martingale $B_t^3 + 3 (1 - t) B_t$ and the left sums of the integrand, dashed, which end at $1.5335$ against $F = 1.5002$.
+(a) On the path of @ex:mrep-cube, $D_t F = 3.9314$ for $F = B_1^3$, dashed, and the integrand $3 (B_t^2 + 1 - t)$, with dots for simulated conditional means at $t = 0.1, \dots, 0.9$. (b) The martingale $B_t^3 + 3 (1 - t) B_t$ and the left sums of the integrand, dashed.
 :::
 
 ::: algorithm alg:mrep-conditional (A conditional mean by simulation)
-The function `Conditional` estimates $\mathbb{E}[g(B_1) \mid B_t = b]$ as the mean of $g(b + \sqrt{1 - t} \, Z)$ over $n$ standard normal $Z$, drawn in pairs, and returns the mean with its standard error. With $g = f'$ it is the integrand $\mathbb{E}[D_t F \mid \mathcal{F}_t]$ of $F = f(B_1)$.
+The function `Conditional` estimates $\mathbb{E}[g(B_1) \mid B_t = b]$ as the mean of $g(b + \sqrt{1 - t} \, Z)$ over $n$ normal $Z$, with its standard error. With $g = f'$ it is the integrand of $F = f(B_1)$.
 
 ```go file=examples/P6/representation/representation.go region=conditional
 for k := 0; k < n; k += 2 {
@@ -75,9 +75,9 @@ for k := 0; k < n; k += 2 {
 ```
 :::
 
-The cylindrical variables are dense in $L^2(\mathcal{F}_T)$, by @lem:mrep-dense and Step 3 of the proof of @thm:mrep-ito, since the exponentials are among them, but the derivative is not continuous in $L^2$, so the formula does not extend to all of $L^2(\mathcal{F}_T)$ by a limit alone. The operator $D$ is closable for the norm $(\mathbb{E} F^2 + \mathbb{E} \int_0^T (D_t F)^2 \, dt)^{1/2}$, and @eq:mrep-clark-ocone holds on the closure $\mathbb{D}^{1,2}$ of the cylindrical variables. On the chaoses, $D_t I_n(f) = n I_{n-1}(f(\cdot, t))$ for symmetric $f$, and $F = \sum_n I_n(f_n)$ lies in $\mathbb{D}^{1,2}$ exactly when $\sum_n n \cdot n! \lVert f_n \rVert^2 < \infty$ [@nualart2006, Sections 1.2 and 1.3; @ocone1984]. We state these facts and do not prove them.
+The cylindrical variables are dense in $L^2(\mathcal{F}_T)$, since the exponentials are among them (Step 3 of the proof of @thm:mrep-ito), but $D$ is not continuous in $L^2$. It is closable for the norm $(\mathbb{E} F^2 + \mathbb{E} \int_0^T (D_t F)^2 \, dt)^{1/2}$, and @eq:mrep-clark-ocone holds on the closure $\mathbb{D}^{1,2}$ of the cylindrical variables. On the chaoses, $D_t I_n(f) = n I_{n-1}(f(\cdot, t))$ for symmetric $f$, and $\sum_n I_n(f_n)$ lies in $\mathbb{D}^{1,2}$ exactly when $\sum_n n \cdot n! \lVert f_n \rVert^2 < \infty$ [@nualart2006, Sections 1.2 and 1.3; @ocone1984]. We state these facts and do not prove them.
 
-The indicator $F = \mathbf{1}_{\{B_1 > 0\}}$ of @ex:mrep-digital is not in $\mathbb{D}^{1,2}$; no indicator of an event of probability strictly between $0$ and $1$ is [@nualart2006, Section 1.2]. Formally, $D_t F = \delta_0(B_1)$, the point mass at $0$ evaluated at $B_1$, and $\mathbb{E}[\delta_0(B_1) \mid \mathcal{F}_t]$ is the density of $N(B_t, 1 - t)$ at $0$, which is $\varphi(B_t/\sqrt{1 - t})/\sqrt{1 - t}$. This is the integrand of @eq:mrep-digital. The integrand of the representation exists for every $F$, and the formula of Clark and Ocone survives as a recipe even where the derivative does not exist as a function. Clark first proved a formula of this kind for functionals that are differentiable along the paths [@clark1970].
+No indicator of an event of probability strictly between $0$ and $1$ lies in $\mathbb{D}^{1,2}$ [@nualart2006, Section 1.2]. For $F = \mathbf{1}_{\{B_1 > 0\}}$, formally $D_t F = \delta_0(B_1)$, and $\mathbb{E}[\delta_0(B_1) \mid \mathcal{F}_t]$ is the density of $N(B_t, 1 - t)$ at $0$, the integrand of @eq:mrep-digital. So the formula survives as a recipe where the derivative is not a function.
 
 ::: check chk:mrep-clark-ocone
 1. Find $D_t F$ and the integrand of @eq:mrep-clark-ocone for $F = \sin(B_{1/2}) + B_1^2$.

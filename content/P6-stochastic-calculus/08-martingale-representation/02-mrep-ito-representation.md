@@ -2,7 +2,7 @@
 title: "Itô's representation theorem"
 ---
 
-The answer to the question of Section 8.1 depends on the filtration, so we fix it first. Let $\mathcal{F}^0_t = \sigma(B_s : s \le t)$ be the natural filtration of $B$, and let $\mathcal{N}$ be the family of the null sets of $\mathcal{F}$.
+The answer to the question of Section 8.1 depends on the filtration. Let $\mathcal{F}^0_t = \sigma(B_s : s \le t)$ be the natural filtration of $B$, and let $\mathcal{N}$ be the family of the null sets of $\mathcal{F}$.
 
 ::: definition def:mrep-brownian-filtration (Brownian filtration)
 The **Brownian filtration** of $B$ is
@@ -28,7 +28,7 @@ Fix the times, let $Y = (B_{t_1}, \dots, B_{t_n})$ and $u \in \mathbb{R}^n$. For
 $$ 0 = \mathbb{E}[Z e^{s u \cdot Y}] = \sum_{k \ge 0} \frac{s^k}{k!} \mathbb{E}[Z (u \cdot Y)^k] \qquad (s \in \mathbb{R}) . $$
 A power series that vanishes on $\mathbb{R}$ has all its coefficients $0$, so $\mathbb{E}[Z (u \cdot Y)^k] = 0$ for every $k$. The same domination with $i$ in place of $s$ gives $\mathbb{E}[Z e^{i u \cdot Y}] = \sum_k i^k \mathbb{E}[Z (u \cdot Y)^k]/k! = 0$.
 
-Let $\nu^\pm(A) = \mathbb{E}[Z^\pm \mathbf{1}_A(Y)]$ for Borel sets $A \subseteq \mathbb{R}^n$, where $Z^+$ and $Z^-$ are the positive and the negative part of $Z$. These finite measures have the same Fourier transform, $\int e^{i u \cdot y} \, \nu^+(dy) = \int e^{i u \cdot y} \, \nu^-(dy)$ for all $u$. At $u = 0$ this says $\nu^+(\mathbb{R}^n) = \nu^-(\mathbb{R}^n) = c$. If $c > 0$, then $\nu^+/c$ and $\nu^-/c$ are laws of random vectors with the same characteristic function, so they are equal by @prop:chf-vector-uniqueness. So $\nu^+ = \nu^-$ in both cases, that is, $\mathbb{E}[Z \mathbf{1}_G] = 0$ for every $G \in \sigma(Y)$.
+Let $\nu^\pm(A) = \mathbb{E}[Z^\pm \mathbf{1}_A(Y)]$ for Borel sets $A \subseteq \mathbb{R}^n$, where $Z^+$ and $Z^-$ are the positive and the negative part of $Z$. These finite measures have the same Fourier transform, and at $u = 0$ the same mass $c$. If $c > 0$, then $\nu^+/c$ and $\nu^-/c$ are laws with the same characteristic function, equal by @prop:chf-vector-uniqueness. So $\nu^+ = \nu^-$, that is, $\mathbb{E}[Z \mathbf{1}_G] = 0$ for every $G \in \sigma(Y)$.
 
 Let $\mathcal{P}$ consist of the null sets and of the sets of $\sigma(B_{t_1}, \dots, B_{t_n})$ for all finite sets of times in $[0, S]$. Two sets of the second kind lie in one such σ-algebra, for the union of their times, and a set meets a null set in a null set, so $\mathcal{P}$ is a π-system. The sets $G \in \mathcal{F}$ with $\mathbb{E}[Z \mathbf{1}_G] = 0$ form a Dynkin system, by dominated convergence for increasing unions, and it contains $\mathcal{P}$. By @thm:salg-pi-lambda it contains $\sigma(\mathcal{P}) = \sigma(\mathcal{F}^0_S \cup \mathcal{N})$.
 :::
@@ -51,16 +51,12 @@ Step 4: the theorem. Let $F \in L^2(\mathcal{F}_T)$ and $S = T + 1$. By the defi
 Step 5: the filtration. The paths of $H \cdot B$ are continuous, so $\int_0^T H \, dB = \lim_k \int_0^{T - 1/k} H \, dB$ almost surely. Each term is measurable for $\mathcal{F}_{T - 1/k} \subseteq \mathcal{G}_T$, and $\mathcal{G}_T$ contains the null sets, so $F$ agrees almost surely with a variable measurable for $\mathcal{G}_T$. For $G \in \mathcal{F}_T$ and $F = \mathbf{1}_G$ this makes $G$ differ from a set of $\mathcal{G}_T$ by a null set, so $G \in \mathcal{G}_T$. Last, let $G \in \mathcal{F}_0 \subseteq \mathcal{F}_T$, and write $\mathbf{1}_G = \mathbb{P}(G) + \int_0^T H \, dB$. Conditioning on $\mathcal{F}_0$ gives $\mathbf{1}_G = \mathbb{P}(G)$ almost surely, so $\mathbb{P}(G)$ is $0$ or $1$.
 :::
 
-The proof has the shape of @fig:mrep-dense. The represented variables form a closed subspace, it contains the exponentials, and a variable orthogonal to it is $0$. The last statement of the theorem is the zero-one law of Blumenthal for $B$: an event that is decided by the path on every interval $[0, \varepsilon]$ has probability $0$ or $1$.
-
-::: figure fig:mrep-dense {fig=p6-mrep-dense width=0.95 panels=2}
-(a) The represented variables $R$ form a closed subspace of $L^2(\mathcal{F}_T)$, here a plane, and the exponentials of step functions lie in it. A variable $Z$ orthogonal to $R$ stands at a right angle to the plane. (b) The steps of the proof: the exponentials lie in $R$ by Itô's formula, $R$ is closed by the isometry, a $Z$ orthogonal to the exponentials has $\mathbb{E}[Z e^{\lambda \cdot Y}] = 0$ for every vector $Y$ of values of $B$, and so $Z = 0$.
-:::
+The proof has the shape of @fig:mrep-dense. The last statement of the theorem is the zero-one law of Blumenthal: an event decided by the path on every interval $[0, \varepsilon]$ has probability $0$ or $1$.
 
 ::: example ex:mrep-exp (The integrand of $e^{B_1}$)
 Take $S = 1$ and $f = 1$ in @eq:mrep-exponential: $e^{B_1 - 1/2} = 1 + \int_0^1 e^{B_s - s/2} \, dB_s$. Multiplied by $e^{1/2}$ this is
 $$ e^{B_1} = e^{1/2} + \int_0^1 e^{B_s + (1 - s)/2} \, dB_s . $$
-The constant is $\mathbb{E} e^{B_1} = e^{1/2}$, and the integrand is again the slope of the best guess: $\mathbb{E}[e^{B_1} \mid \mathcal{F}_s] = e^{B_s + (1 - s)/2}$, a function of $B_s$ that is its own derivative. On the path of @ex:mrep-cube, $e^{B_1} = 3.1417$ and $e^{B_1} - e^{1/2} = 1.4930$, and the left sums of the integrand end at $1.5189$.
+The integrand is again the slope of the best guess $\mathbb{E}[e^{B_1} \mid \mathcal{F}_s] = e^{B_s + (1 - s)/2}$ in $B_s$. On the path of @ex:mrep-cube, $e^{B_1} = 3.1417$ and $e^{B_1} - e^{1/2} = 1.4930$, and the left sums of the integrand end at $1.5189$.
 :::
 
 The theorem and its proof hold for a Brownian motion in $\mathbb{R}^d$ with its Brownian filtration, with $H$ a vector of $d$ progressive processes and $\int H \cdot dB = \sum_i \int H^i \, dB^i$. Only the exponentials change: $f$ is a step function with values in $\mathbb{R}^d$.

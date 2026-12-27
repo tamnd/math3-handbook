@@ -8,7 +8,7 @@ Wiener introduced the homogeneous chaos, the closed spans of the polynomials of 
 
 ## Where it goes
 
-Chapter 11 applies @thm:mrep-martingale under a new measure to show that every square integrable claim in the model of Black and Scholes can be hedged. Volume P8 High-Dimensional Probability develops the bounds on chaos named in Section 8.4. The products of chaoses, the Wick products, belong to the planned volume P11 Stochastic PDE. Section 9.7 returns to Tanaka's equation: no solution is adapted to the completed filtration of $B$, and so the filtration of the solution is larger than that of the Brownian motion it drives, as in Section 8.6.
+Chapter 11 applies @thm:mrep-martingale under a new measure to show that every square integrable claim in the model of Black and Scholes can be hedged. Volume P8 High-Dimensional Probability develops the bounds on chaos named in Section 8.4. The products of chaoses, the Wick products, belong to the planned volume P11 Stochastic PDE. Section 9.7 returns to Tanaka's equation, where no solution is adapted to the completed filtration of $B$. The filtration of the solution is larger than that of the Brownian motion it drives, as in Section 8.6.
 
 ## Other books
 

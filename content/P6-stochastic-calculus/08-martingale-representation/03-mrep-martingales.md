@@ -2,7 +2,7 @@
 title: "Martingales of the Brownian filtration"
 ---
 
-A variable $F \in L^2(\mathcal{F}_T)$ and its martingale $\mathbb{E}[F \mid \mathcal{F}_t]$ carry the same information, so @thm:mrep-ito is also a statement about martingales. It reaches every martingale, and every continuous local martingale, of the Brownian filtration.
+A variable $F \in L^2(\mathcal{F}_T)$ and its martingale $\mathbb{E}[F \mid \mathcal{F}_t]$ carry the same information, so @thm:mrep-ito is also a statement about martingales.
 
 ::: theorem thm:mrep-martingale (Martingales are integrals)
 Let $M$ be a martingale of $(\mathcal{F}_t)$ with càdlàg paths, or a continuous local martingale of $(\mathcal{F}_t)$. Then $M_0$ is constant almost surely, the paths of $M$ are continuous, and there is a progressive process $H$ with $\int_0^t H_s^2 \, ds < \infty$ for all $t$, almost surely, such that
@@ -24,7 +24,7 @@ which tends to $0$ as $k \to \infty$ by dominated convergence. Choose $k_j$ with
 Step 3: continuous local martingales. Let $(T_n)$ localize $M$, let $\tau_n = \inf \{ t : \lvert M_t - M_0 \rvert \ge n \}$ and $\sigma_n = T_n \wedge \tau_n$. Then $\sigma_n \uparrow \infty$, and $N^n = M^{\sigma_n} - M_0$ is a martingale bounded by $n$. By Step 1, $N^n = K^n \cdot B$ with $\mathbb{E} \int_0^t (K^n)^2 \, ds < \infty$ for all $t$. By @prop:itoi-stopping, $(N^{n+1})^{\sigma_n} = (K^{n+1} \mathbf{1}_{[0, \sigma_n]}) \cdot B$, and this is $N^n$. So $K^{n+1} \mathbf{1}_{[0, \sigma_n]} = K^n$ by uniqueness, and in the same way $K^n \mathbf{1}_{[0, \sigma_n]} = K^n$. Let $H = K^n$ on $(\sigma_{n-1}, \sigma_n]$, with $\sigma_0 = 0$ and $H_0 = K^1_0$. Then $H \mathbf{1}_{[0, \sigma_n]} = K^n$, so $\int_0^t H^2 \, ds < \infty$ for all $t$, and the integral of @eq:itoi-localization has $(H \cdot B)^{\sigma_n} = K^n \cdot B = M^{\sigma_n} - M_0$ for every $n$. This is @eq:mrep-martingale. If $H'$ is a second integrand, then $(H - H') \cdot B = 0$, and its bracket $\int_0^t (H_s - H'_s)^2 \, ds$ is $0$ for all $t$.
 :::
 
-The theorem gives integrands but no formula for them. For a function of $B_1$ the best guess is often explicit, and then Itô's formula gives the integrand, as in Section 8.1.
+For a function of $B_1$ the best guess is often explicit, and Itô's formula gives the integrand.
 
 ::: example ex:mrep-digital (The sign of $B_1$)
 Let $F = \mathbf{1}_{\{B_1 > 0\}}$. For $t < 1$ write $B_1 = B_t + W$ as in Section 8.1. Then $M_t = \mathbb{E}[F \mid \mathcal{F}_t] = \mathbb{P}(W > -x)$ at $x = B_t$, that is,
@@ -35,15 +35,15 @@ As $t \uparrow 1$, $M_t \to F$ almost surely, since $B_1 \ne 0$ almost surely, a
 :::
 
 ::: figure fig:mrep-martingale {fig=p6-mrep-martingale width=0.95 panels=2}
-(a) Six paths of $B$ on $[0, 1]$ from the seed $81$; four end above $0$ and two below. (b) The martingale $M_t = \Phi(B_t/\sqrt{1 - t})$ of @ex:mrep-digital on each path. Each curve starts at $\frac12$ and is pushed to $1$ or to $0$ as $t \to 1$, by the sign of $B_1$.
+(a) Six paths of $B$ from the seed $81$; four end above $0$. (b) The martingale $\Phi(B_t/\sqrt{1 - t})$ on each path, from $\frac12$ to $1$ or $0$ by the sign of $B_1$.
 :::
 
-The integrand is large only late and near $0$. At $B_t = 0$ it is $1/\sqrt{2 \pi (1 - t)}$, which is $1.2616$ at $t = 0.9$, $3.9894$ at $t = 0.99$ and $12.6157$ at $t = 0.999$. Its mean square stays integrable. Since $\mathbb{E} e^{-B_t^2/(1 - t)} = (1 + 2t/(1 - t))^{-1/2} = \sqrt{(1 - t)/(1 + t)}$,
+The integrand is large only late and near $0$: at $B_t = 0$ it is $1/\sqrt{2 \pi (1 - t)}$, which is $3.9894$ at $t = 0.99$. Since $\mathbb{E} e^{-B_t^2/(1 - t)} = \sqrt{(1 - t)/(1 + t)}$,
 $$ \mathbb{E} H_t^2 = \frac{1}{2 \pi (1 - t)} \, \mathbb{E} e^{-B_t^2/(1 - t)} = \frac{1}{2 \pi \sqrt{1 - t^2}} , $$
-and $\int_0^1 dt / (2 \pi \sqrt{1 - t^2}) = \frac{1}{2\pi} \cdot \frac{\pi}{2} = \frac14$, as found above. With $200000$ values of $B_t$ from the seed $181$, the package gives $\mathbb{E} H_t^2 = 0.16683$ at $t = 0.3$, against $0.16684$, and $0.26539$ at $t = 0.8$, against $0.26526$ (@fig:mrep-digital).
+and $\int_0^1 dt / (2 \pi \sqrt{1 - t^2}) = \frac14$, as found above. With $200000$ values of $B_t$ from the seed $181$, the package gives $\mathbb{E} H_t^2 = 0.26539$ at $t = 0.8$, against $0.26526$ (@fig:mrep-digital).
 
 ::: figure fig:mrep-digital {fig=p6-mrep-digital width=0.95 panels=2}
-(a) The integrand $\varphi(x/\sqrt{1 - t})/\sqrt{1 - t}$ of @eq:mrep-digital as a function of the position $x$, for $t = 0.5$, $0.9$ and $0.99$: a bump at $0$ that grows taller and thinner. (b) Its mean square $\mathbb{E} H_t^2 = 1/(2 \pi \sqrt{1 - t^2})$, which blows up at $t = 1$ but has the area $\frac14 = \operatorname{Var} F$ under it.
+(a) The integrand of @eq:mrep-digital as a function of $x = B_t$, for $t = 0.5$, $0.9$ and $0.99$: a bump at $0$ that grows taller and thinner. (b) Its mean square $1/(2 \pi \sqrt{1 - t^2})$, which blows up at $t = 1$ but has the area $\frac14$.
 :::
 
 ::: check chk:mrep-martingales

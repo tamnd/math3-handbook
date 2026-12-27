@@ -2,7 +2,7 @@
 title: "Wiener chaos"
 ---
 
-@thm:mrep-ito says that each $F \in L^2(\mathcal{F}_T)$ is $\mathbb{E} F + \int_0^T H \, dB$. The integrand $H_s$ is again a square-integrable variable, measurable for $\mathcal{F}_s$, so it has a representation of its own, and its integrand has one too. Unrolled, this writes $F$ as a sum of integrals over $n$ times, one for each $n$. This section builds these integrals directly, by products of increments over disjoint cells, and proves that they exhaust $L^2(\mathcal{F}_T)$.
+In @thm:mrep-ito the integrand $H_s$ is again a square-integrable variable, measurable for $\mathcal{F}_s$, so it has a representation of its own, and so on. Unrolled, this writes $F$ as a sum of integrals over $n$ times, one for each $n$. This section builds these integrals directly, by products of increments over disjoint cells.
 
 Write $\langle f, g \rangle$ and $\lVert f \rVert$ for the inner product and the norm of $L^2([0, T]^n)$ with the Lebesgue measure. The symmetrization of $f$ is
 $$ \tilde f (s_1, \dots, s_n) = \frac{1}{n!} \sum_{\pi} f(s_{\pi(1)}, \dots, s_{\pi(n)}) , $$
@@ -53,16 +53,16 @@ with $D_k = G^{n-1}_{k-1} - Z_{r_{k-1}}$. By the hypothesis for $n - 1$ at the t
 For $T = 1$ and $f = 1$, $V_1 = 1$ and $X_1 = B_1$. The last claim is @eq:mrep-chaos-isometry with $\lVert \mathbf{1}_{[0, 1]^n} \rVert = 1$.
 :::
 
-The proposition gives the Hermite polynomials and their orthogonality for the standard normal law without a single integral against $\varphi$. They obey a recurrence. Differentiate $e^{\theta x - \theta^2/2} = \sum_n \theta^n \mathrm{He}_n(x)/n!$ in $\theta$: the left side becomes $(x - \theta) e^{\theta x - \theta^2/2}$, and comparing the coefficients of $\theta^n/n!$ gives
+The proposition gives the orthogonality of the Hermite polynomials for the normal law without an integral against $\varphi$. For a recurrence, differentiate $e^{\theta x - \theta^2/2} = \sum_n \theta^n \mathrm{He}_n(x)/n!$ in $\theta$: the left side becomes $(x - \theta) e^{\theta x - \theta^2/2}$, and comparing the coefficients of $\theta^n/n!$ gives
 $$ \mathrm{He}_0 = 1 , \quad \mathrm{He}_1 = x , \quad \mathrm{He}_{n+1}(x) = x \, \mathrm{He}_n(x) - n \, \mathrm{He}_{n-1}(x) . $$ {#eq:mrep-hermite-recurrence}
 So $\mathrm{He}_2 = x^2 - 1$, $\mathrm{He}_3 = x^3 - 3x$ and $\mathrm{He}_4 = x^4 - 6x^2 + 3$ (@fig:mrep-hermite).
 
 ::: figure fig:mrep-hermite {fig=p6-mrep-hermite width=0.95 panels=2}
-(a) The Hermite polynomials $\mathrm{He}_0 = 1$, $\mathrm{He}_1 = x$ and $\mathrm{He}_2 = x^2 - 1$ on $[-3, 3]$. (b) $\mathrm{He}_3 = x^3 - 3x$, with its zeros $0$ and $\pm \sqrt 3$ filled, and $\mathrm{He}_4 = x^4 - 6x^2 + 3$, with its zeros $\pm 0.74$ and $\pm 2.33$ hollow. The polynomial $\mathrm{He}_n$ has $n$ real zeros.
+(a) $\mathrm{He}_0$, $\mathrm{He}_1$ and $\mathrm{He}_2$ on $[-3, 3]$. (b) $\mathrm{He}_3$, with its zeros $0$ and $\pm \sqrt 3$ filled, and $\mathrm{He}_4$, with its zeros $\pm 0.74$ and $\pm 2.33$ hollow.
 :::
 
 ::: algorithm alg:mrep-hermite (Hermite polynomials by the recurrence)
-The function `Hermite` returns $\mathrm{He}_n(x)$ by @eq:mrep-hermite-recurrence, keeping two values. It takes $n$ steps and never forms the coefficients, which grow like $n!$ in size.
+The function `Hermite` returns $\mathrm{He}_n(x)$ by @eq:mrep-hermite-recurrence, keeping two values and never forming the coefficients.
 
 ```go file=examples/P6/representation/representation.go region=hermite
 prev, cur := 1.0, x
@@ -72,18 +72,16 @@ for k := 1; k < n; k++ {
 ```
 :::
 
-The package checks `Hermite` against the coefficients for $n \le 8$, and $\mathbb{E} \mathrm{He}_n(Z) \mathrm{He}_{n'}(Z) = \delta_{n n'} n!$ for $n, n' \le 5$ by the midpoint rule on $[-12, 12]$, within $10^{-8}$.
-
 ::: example ex:mrep-hermite-three (The third chaos of $B_1$)
 By @prop:mrep-hermite with $T = 1$, $f = 1$ and $n = 3$,
 $$ \mathrm{He}_3(B_1) = B_1^3 - 3 B_1 = I_3(\mathbf{1}_{[0, 1]^3}) = 3 \int_0^1 (B_s^2 - s) \, dB_s . $$
-This agrees with @eq:mrep-cube: there $B_1^3 = \int_0^1 3 (B_s^2 + 1 - s) \, dB_s$, and $3 B_1 = \int_0^1 3 \, dB_s$, so the difference has the integrand $3 (B_s^2 - s)$. The variance is $3! = 6$, which is also $\mathbb{E} B_1^6 - 6 \mathbb{E} B_1^4 + 9 \mathbb{E} B_1^2 = 15 - 18 + 9$. At $B_1 = 1.5$, $\mathrm{He}_3(1.5) = 3.375 - 4.5 = -1.125$. The integral form shows why the chaoses are orthogonal: the integrand $3 (B_s^2 - s)$ is itself $3 I_2$ of $\mathbf{1}_{[0, s]^2}$, which lies in the second chaos at the time $s$.
+This agrees with @eq:mrep-cube: there $B_1^3 = \int_0^1 3 (B_s^2 + 1 - s) \, dB_s$, and $3 B_1 = \int_0^1 3 \, dB_s$, so the difference has the integrand $3 (B_s^2 - s)$. The variance is $3! = 6 = \mathbb{E} B_1^6 - 6 \mathbb{E} B_1^4 + 9 \mathbb{E} B_1^2$. The integrand $3 (B_s^2 - s)$ is itself $3 I_2(\mathbf{1}_{[0, s]^2})$, in the second chaos at the time $s$.
 :::
 
 Unrolling @eq:mrep-hermite writes $\mathrm{He}_n(B_1)$ as $n!$ times the iterated integral $\int_0^1 \int_0^{s_n} \cdots \int_0^{s_2} dB_{s_1} \cdots dB_{s_n}$ over the simplex $0 < s_1 < \dots < s_n < 1$. The cube $[0, 1]^n$ is the union of $n!$ such simplices, one for each order of the coordinates, each of the volume $1/n!$, up to the diagonals (@fig:mrep-simplex). The elementary sums of @def:mrep-multiple-integral run over all of them, and that is where the factor $n!$ comes from.
 
 ::: figure fig:mrep-simplex {fig=p6-mrep-simplex width=0.95 panels=2}
-(a) The triangle $0 < s_1 < s_2 < 1$, of the area $\frac12$, in the unit square. A double integral $I_2$ is twice the iterated integral over it. (b) The simplex $0 < s_1 < s_2 < s_3 < 1$, of the volume $\frac16$, with the corners $(0, 0, 0)$, $(0, 0, 1)$, $(0, 1, 1)$ and $(1, 1, 1)$ in the unit cube. Six such simplices fill the cube.
+(a) The triangle $0 < s_1 < s_2 < 1$, of the area $\frac12$, in the unit square. (b) The simplex $0 < s_1 < s_2 < s_3 < 1$ in the unit cube, with the corners $(0, 0, 0)$, $(0, 0, 1)$, $(0, 1, 1)$ and $(1, 1, 1)$; six such simplices fill the cube.
 :::
 
 ::: theorem thm:mrep-chaos (Wiener chaos expansion)
@@ -100,7 +98,7 @@ The orthogonality and the closedness were shown after @def:mrep-multiple-integra
 Let $F \in L^2(\mathcal{F}_T)$ and let $P_n F$ be its orthogonal projection on $\mathcal{H}_n$ (@thm:hilb-decomposition). The projections are orthogonal, so $\sum_{n \le N} \mathbb{E} (P_n F)^2 \le \mathbb{E} F^2$ for every $N$, and the partial sums $\sum_{n \le N} P_n F$ form a Cauchy sequence. Their limit $G$ has $P_n G = P_n F$, so $F - G$ is orthogonal to every chaos, and $F = G$ by the first part. Write $P_n F = I_n(f_n)$ with $f_n$ symmetric. Then $\mathbb{E} F^2 = \sum_n \mathbb{E} I_n(f_n)^2 = \sum_n n! \lVert f_n \rVert^2$. If $\sum_n I_n(g_n)$ is a second expansion, projecting on $\mathcal{H}_n$ gives $I_n(g_n) = I_n(f_n)$, and @eq:mrep-chaos-isometry gives $\lVert g_n - f_n \rVert = 0$.
 :::
 
-The theorem and @thm:mrep-ito are two views of one fact. For a symmetric $f_n$ the integrand of $I_n(f_n)$ is $H_s = n I_{n-1}(f_n(\cdot, s) \mathbf{1}_{[0, s]^{n-1}})$, an element of the chaos of order $n - 1$ at the time $s$. For a product $f_n = f^{\otimes n}$ this is @eq:mrep-hermite, since $I_{n-1}((f \mathbf{1}_{[0, s]})^{\otimes (n-1)}) = H_{n-1}(V_s, X_s)$. For other $f_n$ it follows by linear combinations and limits, which we do not carry out.
+The theorem and @thm:mrep-ito are two views of one fact: the integrand of $I_n(f_n)$ is $H_s = n I_{n-1}(f_n(\cdot, s) \mathbf{1}_{[0, s]^{n-1}})$, in the chaos of order $n - 1$. For $f_n = f^{\otimes n}$ this is @eq:mrep-hermite; for other $f_n$ it follows by linear combinations and limits, which we do not carry out.
 
 ::: example ex:mrep-exp-chaos (The chaos of an exponential)
 Take $T = 1$ and $F = e^{B_1 - 1/2}$. The proof above, with $f = 1$, gives
@@ -110,37 +108,18 @@ The chaos of order $n$ has the variance $n! \lVert f_n \rVert^2 = 1/n!$, and @eq
 | order $n$ | $\sum_{k \le n} 1/k!$ | error in $L^2$ |
 | --- | --- | --- |
 | $0$ | $1$ | $1.310832$ |
-| $1$ | $2$ | $0.847515$ |
 | $2$ | $2.5$ | $0.467206$ |
-| $3$ | $2.6666666667$ | $0.227190$ |
 | $4$ | $2.7083333333$ | $0.099742$ |
-| $6$ | $2.7180555556$ | $0.015042$ |
 | $8$ | $2.7182787698$ | $0.001749$ |
 
-The variances fall like $1/n!$, so a few chaoses carry almost all of $F$ (@fig:mrep-chaos). The error at the order $0$ is the standard deviation $\sqrt{e - 1}$.
+A few chaoses carry almost all of $F$ (@fig:mrep-chaos). The error at the order $0$ is the standard deviation $\sqrt{e - 1}$.
 :::
 
 ::: figure fig:mrep-chaos {fig=p6-mrep-chaos width=0.95 panels=2}
 (a) The variance $1/n!$ of the chaos of order $n$ of $e^{B_1 - 1/2}$, for $n = 0, \dots, 6$. (b) The partial sums $\sum_{k \le n} 1/k!$ for $n = 0, \dots, 8$, rising to $\mathbb{E} F^2 = e$, the dashed line.
 :::
 
-::: algorithm alg:mrep-chaoscut (The expansion cut at the order n)
-The function `ChaosCut` returns $\sum_{k \le n} \mathrm{He}_k(x)/k!$, the expansion of @ex:mrep-exp-chaos cut after the order $n$, at $x = B_1$. It runs the recurrence of @alg:mrep-hermite and adds each new polynomial with its weight.
-
-```go file=examples/P6/representation/representation.go region=chaoscut
-prev, cur := 1.0, x
-s = 1
-if n >= 1 {
-    s += x
-}
-for k := 1; k < n; k++ {
-    prev, cur = cur, x*cur-float64(k)*prev
-    s += cur / Factorial(k+1)
-}
-```
-:::
-
-The chaoses have more structure than this chapter uses, and volume P8 High-Dimensional Probability develops it. A variable in a fixed chaos has all its moments controlled by its variance: for $q \ge 2$, $\lVert I_n(f) \rVert_q \le (q - 1)^{n/2} \lVert I_n(f) \rVert_2$ [@nualart2006, Chapter 1]. This is the hypercontractivity of Gauss space, which follows from the logarithmic Sobolev inequality of @thm:lsi-gauss, and @exr:lsi-hypercontractive asks for its version on the hypercube. For an elementary $f$, $I_2(f) = \sum_{k \ne l} a_{kl} \Delta B_k \Delta B_l$ is a quadratic form $\langle Y, A Y \rangle$ in the independent standard normal variables $Y_k = \Delta B_k / \sqrt{\lvert A_k \rvert}$, with a matrix $A$ whose diagonal is $0$, so @thm:rmn-hanson-wright bounds its tails. This chapter proves none of these bounds.
+Volume P8 High-Dimensional Probability bounds the variables of a fixed chaos. Their moments are controlled by the variance: for $q \ge 2$, $\lVert I_n(f) \rVert_q \le (q - 1)^{n/2} \lVert I_n(f) \rVert_2$ [@nualart2006, Chapter 1]. This hypercontractivity follows from the logarithmic Sobolev inequality of @thm:lsi-gauss, and @exr:lsi-hypercontractive treats it on the hypercube. An elementary $I_2(f)$ is a quadratic form with zero diagonal in the normal variables $\Delta B_k / \sqrt{\lvert A_k \rvert}$, so @thm:rmn-hanson-wright bounds its tails. This chapter proves none of these bounds.
 
 ::: check chk:mrep-chaos
 1. Why does the definition of $I_n$ on elementary functions leave out the cells on the diagonals? Compute $\sum_k \Delta B_k^2$ for a partition of $[0, 1]$ and compare it with $I_2(\mathbf{1}_{[0, 1]^2})$.
