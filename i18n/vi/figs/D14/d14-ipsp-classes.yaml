@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-ipsp-classes.py in Vietnamese.
+alt:
+  d14-ipsp-classes: "Các lớp được vẽ dưới dạng các hộp, với các đoạn thẳng đi từ một lớp lên một lớp lớn hơn. NP và BPP ở dưới cùng, và cả hai đều có một đoạn thẳng tới MA. Từ MA, một đoạn thẳng đi lên bên phải tới AM và một đoạn thẳng đi lên bên trái tới Sigma 2 p. Một đoạn thẳng đi từ AM tới Pi 2 p. Cả Sigma 2 p và Pi 2 p đều có một đoạn thẳng tới hộp trên cùng, trong đó ghi IP = PSPACE. Các hộp MA, AM và IP = PSPACE được tô."
