@@ -5458,6 +5458,8 @@ Words that need a choice:
 | shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
 | wrong model; good center (of a posterior); inner point | mô hình sai; tâm tốt; điểm trong |
 | Bayes factor; random walk; proportion of accepted steps | hệ số Bayes; bước ngẫu nhiên; tỉ lệ bước được chấp nhận |
+| common limit law; error times $\sqrt n$; lower envelope of a loss | phân phối giới hạn chung; sai số đã nhân với $\sqrt n$; bao dưới của hàm tổn thất |
+| normal shift; curve of laws; real-valued target | phép dịch chuyển chuẩn; đường cong gồm các phân phối; đích nhận giá trị thực |
 
 Terms that the plan homes, by chapter:
 

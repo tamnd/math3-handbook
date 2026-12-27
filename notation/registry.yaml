@@ -2260,6 +2260,8 @@ symbols:
         meaning: 'the container that belongs to the fingerprint S, as f(S)'
       - scope: F8/09-fraisse-limits
         meaning: 'the bound \binom{n}{m} 2^m (1 - 2^{-m})^{n - m}, as f(n, m)'
+      - scope: A15/04-transfer
+        meaning: 'the number of groups of the squarefree order n, as f(n)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -6577,6 +6579,9 @@ symbols:
         meaning: 'the sum of the Möbius function \mu(n) over n at most x, as M(x)'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the arithmetic-geometric mean of two positive numbers, as M(\alpha, \beta); with three arguments, the confluent function of Kummer, as M(a, c, z)'
+      - scope: A15/04-transfer
+        meaning: 'the Schur multiplier of a perfect group G, as M(G)'
+        concept: schur-multiplier
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -11097,6 +11102,9 @@ symbols:
       - scope: N15/04-pseudoconvexity
         meaning: 'the plurisubharmonic hull of a compact set K in \Omega, as \hat K_\Omega^{\mathrm{psh}}'
         concept: plurisubharmonic-hull
+      - scope: A15/04-transfer
+        meaning: 'the group of the universal central extension of a perfect group G, as \hat G'
+        concept: universal-central-extension
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -20780,3 +20788,11 @@ symbols:
   - latex: 'a^{\#}'
     meaning: 'the curve of a symbol a with jumps, closed by a segment at each jump'
     volume: N24
+  # A15 Finite Group Theory, Chapter 4
+  - latex: 'V_{. \to .}'
+    meaning: 'the transfer, a homomorphism from a group G to H/H'' for a subgroup H of finite index, as V_{G \to H}'
+    concept: transfer-homomorphism
+    volume: A15
+  - latex: 'O^p(.)'
+    meaning: 'the subgroup of a finite group G that the elements of order prime to p generate, as O^p(G)'
+    volume: A15
