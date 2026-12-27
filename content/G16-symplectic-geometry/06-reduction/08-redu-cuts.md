@@ -12,7 +12,7 @@ Let $t \in \mathbb{R}/\mathbb{Z}$ act on $\mathbb{C}^2$ by $t \cdot (z_1, z_2) =
 (a) The disc of the $z_1$. Opposite points are one orbit, and the boundary circle is one orbit. (b) The quotient is a sphere with a cone point of angle $\pi$.
 :::
 
-A space that is locally a quotient of $\mathbb{R}^k$ by a finite group is called an *orbifold*. If $0$ is a regular value of $\mu$, all stabilizers on the level are finite, and the reduced space is a symplectic orbifold. If $0$ is a critical value, the level can have singular points. Sjamaar and Lerman proved in 1991 that the quotient is then still a union of symplectic manifolds that fit together [@sjamaarlerman1991]. We state both facts and do not use them.
+A space that is locally a quotient of $\mathbb{R}^k$ by a finite group is called an *orbifold*. We only state what is known. If $0$ is a regular value of $\mu$, all stabilizers on the level are finite, and the reduced space is a symplectic orbifold. If $0$ is a critical value, the level can have singular points. Sjamaar and Lerman proved in 1991 that the quotient is then a union of symplectic manifolds that fit together [@sjamaarlerman1991].
 
 ## Cutting along a level
 

@@ -62,6 +62,18 @@ The levels of the circle action on $\mathbb{C}P^2$. (a) The reduced space at the
 The program tests the density by sampling. If the coordinates of $z \in \mathbb{C}^3$ are independent normal numbers, the squares $\lvert z_j\rvert^2$ are independent and have an exponential distribution. The point $[z]$ is spread evenly over $\mathbb{C}P^2$.
 
 ```go file=examples/G16/reduction/reduction.go region=levels
+// LevelVolumes cuts the image [0, pi] of mu into k equal parts. It returns
+// the volume over each part, divided by its length, from n random points.
+func LevelVolumes(rng *rand.Rand, n, k int) []float64 {
+    v := make([]float64, k)
+    weight := math.Pi * float64(k) / (2 * float64(n))
+    for range n {
+        a, b, c := rng.ExpFloat64(), rng.ExpFloat64(), rng.ExpFloat64()
+        mu := (b + c) / (a + b + c) // the moment map, divided by pi
+        v[min(k-1, int(mu*float64(k)))] += weight
+    }
+    return v
+}
 ```
 
 With $200000$ points and $4$ parts, the four values are within $0.03$ of the values $\frac{\pi}{8}, \frac{3\pi}{8}, \frac{5\pi}{8}, \frac{7\pi}{8}$ in the middle of the parts.

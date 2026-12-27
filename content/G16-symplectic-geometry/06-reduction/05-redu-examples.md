@@ -67,14 +67,14 @@ The flow of @eq:redu-bending is the *bending flow*. It treats the diagonal as a 
 ::: example ex:redu-quadrilateral (A space of quadrilaterals)
 Take the sides $1$, $2$, $2$ and $2.5$ in this order. No choice of signs gives $0$, since $1 \pm 2 \pm 2$ is a whole number and $2.5$ is not. The first triangle allows $1 \le d \le 3$, the second allows $0.5 \le d \le 4.5$. So $d$ fills $[1, 3]$, and the space is a sphere of the area $4\pi$. At $d = 1$ and $d = 3$ the first triangle is flat. @fig:redu-quadrilateral shows the space.
 
-The other diagonal $\lvert u_2 + u_3\rvert$ has the range $[1.5, 3.5]$, from the triangles $2, 2, d$ and $2.5, 1, d$. The range is different, but its length is $2$ again. This must be so, since the area is that of the same space.
+The other diagonal $\lvert u_2 + u_3\rvert$ has the range $[1.5, 3.5]$, from the triangles $2, 2, d$ and $2.5, 1, d$. The length of the range is $2$ again, as it must be, since the space is the same.
 :::
 
 ::: figure fig:redu-quadrilateral {fig=g16-redu-quadrilateral width=1.0}
 (a) Quadrilaterals in space with the sides $1$, $2$, $2$, $2.5$ and the diagonal $d = 2$. The triangle of the sides $u_1$ and $u_2$ is bent around the dashed diagonal by the angles $0$, $\frac{\pi}{2}$, $\pi$ and $\frac{3\pi}{2}$. (b) The sphere of all shapes. The height is $d$, and the four shapes are four points of the circle $d = 2$. At the two poles the triangle with the sides $1$ and $2$ is flat.
 :::
 
-For five sides the space has dimension $4$. The lengths of two diagonals from one corner generate commuting flows where they are not $0$. For five equal sides a diagonal can have the length $0$. We only state what is known: the space is diffeomorphic to $S^2 \times S^2$, blown up at three points, and it admits no symplectic circle action [@hausmannknutson2000, Sections 1 and 2]. @sec:redu-cuts explains blow-ups. The bending flows on polygon spaces were studied by Kapovich and Millson [@kapovichmillson1996].
+For five sides the space has dimension $4$. The lengths of two diagonals from one corner generate commuting flows where they are not $0$. For five equal sides a diagonal can have the length $0$. We only state what is known: the space is diffeomorphic to $S^2 \times S^2$, blown up at three points, and it admits no symplectic circle action [@hausmannknutson2000, Sections 1 and 2]. @sec:redu-cuts explains blow-ups.
 
 ::: check chk:redu-examples
 1. What is the reduced space at the level $-I$ in @ex:redu-grassmannian for $k = n$? And for $k > n$?

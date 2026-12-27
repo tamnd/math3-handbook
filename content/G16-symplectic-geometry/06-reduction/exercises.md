@@ -76,13 +76,12 @@ Let $A$ be the area of the space of the quadrilaterals with the sides $r_j$, and
 :::
 
 ::: exercise exr:redu-lean-quotient {level=2 lean=true}
-Let $\omega$ be alternating on $V$, and let $W$ contain $W^\omega = \{ v : \omega(v, w) = 0 \text{ for all } w \in W \}$. Prove that $\omega$ gives a form on $W/W^\omega$ without a kernel.
+Let $\omega$ be alternating on $V$, and let $K = W^\omega = \{ v : \omega(v, w) = 0 \text{ for all } w \in W \}$. Prove that $\omega$ gives a form without a kernel on $W/(W \cap K)$. For a coisotropic $W$ this is $W/W^\omega$.
 
 ```lean
 example (V : Type*) [AddCommGroup V] [Module ℝ V]
     (B : V →ₗ[ℝ] V →ₗ[ℝ] ℝ) (alt : ∀ v, B v v = 0)
-    (W K : Submodule ℝ V) (hK : ∀ v, v ∈ K ↔ ∀ w ∈ W, B v w = 0)
-    (hKW : K ≤ W) :
+    (W K : Submodule ℝ V) (hK : ∀ v, v ∈ K ↔ ∀ w ∈ W, B v w = 0) :
     ∃ C : (W ⧸ K.comap W.subtype) →ₗ[ℝ]
           (W ⧸ K.comap W.subtype) →ₗ[ℝ] ℝ,
       (∀ v w : W, C (Submodule.Quotient.mk v)
