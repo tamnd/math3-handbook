@@ -76,7 +76,7 @@ def spectra(left, right):
     right.region(xy(OUTER), color="series1", k=0.86)
     right.region(xy(INNER), color="series1", k=0.7)
     for c, a, e, n in zip((left, right), SYMBOLS, (E1, E2), NUMBERS):
-        c.axes(-1.5, 1.6, -1.45, 1.45, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1], yticks=[1],
+        c.axes(-1.5, 1.95, -1.45, 1.45, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=[1], yticks=[1],
                over=0.15, zero="")
         c.polyline(xy(values(a, Z[::2])), color="series1", width=1.2)
         c.points(xy(e), color="series2", r=1.1)
