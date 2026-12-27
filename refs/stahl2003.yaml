@@ -1,0 +1,12 @@
+key: stahl2003
+type: article
+authors: [Herbert R. Stahl]
+title: 'Best uniform rational approximation of x^α on [0, 1]'
+journal: Acta Mathematica
+volume: 190
+number: 2
+year: 2003
+pages: 241-306
+doi: 10.1007/bf02392691
+open: true
+note: The exact constant in the best error of rational functions for a power of x with a positive exponent.

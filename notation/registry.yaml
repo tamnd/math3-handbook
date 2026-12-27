@@ -389,6 +389,9 @@ symbols:
         meaning: 'the Mittag-Leffler function, the sum of z^n / \Gamma(n\beta + 1), as E_\beta(z)'
       - scope: N24/09-wiener-hopf
         meaning: 'the exponential integral, the integral of e^{-xs} s^{-n} over s > 1, as E_n(x)'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the distance from f to the polynomials of degree at most n, as E_n(f)'
+        concept: best-uniform-approximation
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -566,6 +569,8 @@ symbols:
         meaning: 'the number of the rational points of X with height at most T, as N(X, T)'
       - scope: G16/11-capacities-hofer
         meaning: 'the numbers ia + jb with integers i, j at least 0, in increasing order and with repetitions, as N(a, b)'
+      - scope: F8/12-stability-forking
+        meaning: 'the set of the neighbors of a vertex v of a graph, as N(v)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -977,6 +982,8 @@ symbols:
         meaning: 'a lattice in R^n; in Chapter 6, a linear form in logarithms'
       - scope: C9/07-elliptic-curves
         meaning: 'the lattice of the pairs (a, b) with a + b\lambda \equiv 0 \pmod n'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the norm of an interpolation map, a Lebesgue constant'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -2890,6 +2897,9 @@ symbols:
         meaning: 'the parametrization of the closed curve \Gamma, with the period 2\pi'
       - scope: N24/08-riemann-hilbert
         meaning: 'the parametrization of the closed curve \Gamma, with the period 2\pi; in the section on arcs an exponent'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the number in strong uniqueness'
+        concept: strong-uniqueness
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3859,6 +3869,9 @@ symbols:
       - scope: F8/07-types-saturation
         meaning: 'the space of the complete types in n variables over a set A, as S_n(A)'
         concept: type-space
+      - scope: F8/12-stability-forking
+        meaning: 'the set of the φ-types over a set A, as S_\varphi(A)'
+        concept: phi-type
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -3924,6 +3937,9 @@ symbols:
         meaning: 'the theory of the limit of a Fraisse class \mathcal{K}, as T_{\mathcal{K}}'
       - scope: N15/02-hartogs-extension
         meaning: 'the torus with the center 0 and the radii \rho_j > 0, as T_\rho'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the Chebyshev polynomial of degree n, as T_n'
+        concept: chebyshev-polynomial
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4532,6 +4548,9 @@ symbols:
         meaning: 'a contact Hamiltonian, the function \alpha(X) of a field X that keeps the contact structure'
       - scope: N24/07-singular-equations
         meaning: 'the half length of an interval'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the leveled error at the points of the exchange method, with its sign'
+        concept: exchange-method
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -8434,6 +8453,9 @@ symbols:
       - scope: F8/07-types-saturation
         meaning: 'the big model of a complete theory, a saturated model of a size larger than each set in use'
         concept: big-model
+      - scope: F8/12-stability-forking
+        meaning: 'the big model of a complete theory, a saturated model of a size larger than each set in use'
+        concept: big-model
   # G2 Classical Geometry, Chapter 12
   - latex: 'G / H'
     meaning: the set of the left cosets gH of a subgroup H of G, on which G acts by left multiplication
@@ -10168,6 +10190,9 @@ symbols:
         meaning: 'a monoid object, or a monoid'
       - scope: N24/07-singular-equations
         meaning: 'the mean of a function over a period'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the largest error of the current approximation in the exchange method'
+        concept: exchange-method
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -10767,6 +10792,8 @@ symbols:
         concept: weakly-singular-kernel
       - scope: G16/10-non-squeezing
         meaning: 'the function m - H inside { q < 1 } and f(q) outside, whose closed orbits we look for'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'a compact metric space, the domain of the continuous functions'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11711,6 +11738,9 @@ symbols:
         meaning: 'the constant value of the potential of the equilibrium density inside a curve'
       - scope: P7/09-multiple-testing
         meaning: 'the number of the true hypotheses that a rule rejects'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'a linear space of continuous functions of finite dimension n'
+        concept: haar-space
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -12392,6 +12422,8 @@ symbols:
         meaning: 'the largest eigenvalue of an integral operator with a positive kernel'
       - scope: G16/10-non-squeezing
         meaning: 'the size of \Sigma_N, the square root of (\pi + \varepsilon)/\nu'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'a - sqrt(a^2 - 1) for a pole at a > 1'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -12465,6 +12497,8 @@ symbols:
         meaning: 'the integral of f with respect to the law P'
       - scope: P4/03-harmonic-drift
         meaning: the mean of a function after one step of a chain
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the best approximation of f in a Haar space'
   - latex: '\mu P'
     meaning: the law B \mapsto \int P(x, B) \, \mu(dx)
     volume: P3
@@ -13166,6 +13200,8 @@ symbols:
         meaning: 'the union of the intervals with the radius q^(-n) around the fractions p/q with q from 2 on, without their centers, as U_n'
       - scope: P7/03-unbiased-estimation
         meaning: 'the U-statistic of n data, as U_n'
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the Chebyshev polynomial of the second kind of degree n, as U_n'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -14242,6 +14278,9 @@ symbols:
       - scope: G16/08-contact-manifolds
         meaning: 'the contact structure of a contact form \alpha, the field of the hyperplanes \ker\alpha'
         concept: contact-structure
+      - scope: N23/12-best-uniform-approximation
+        meaning: 'the quotient e^{-1/sqrt n} of the points in the function of Newman'
+        concept: newman-rational-theorem
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -14980,6 +15019,10 @@ symbols:
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
     volume: G7
+    local:
+      - scope: F8/12-stability-forking
+        meaning: 'the opposite formula of \varphi, in which objects and parameters change places'
+        concept: stable-formula
   # G7 Algebraic Varieties, Chapter 4
   - latex: '\pi_p'
     meaning: the projection of projective space from the point p to a projective space of one dimension less
@@ -15099,6 +15142,10 @@ symbols:
     meaning: the differential of a morphism phi at a point p, a linear map of Zariski tangent spaces; for a polynomial f, d_p f is its linear part at p
     concept: differential-of-morphism
     volume: G7
+    local:
+      - scope: F8/12-stability-forking
+        meaning: 'the formula that defines the part of the type p that belongs to \varphi'
+        concept: definable-type
   - latex: '\dim_p X'
     meaning: the dimension of a variety X at a point p, the largest dimension of a component through p
     concept: smooth-point-variety
@@ -20364,3 +20411,14 @@ symbols:
   - latex: 'K^\circ'
     meaning: 'the polar body of a convex body K that is symmetric about 0, the y with the scalar product at most 1 on K'
     volume: G16
+  # F8 Model Theory, Chapter 12
+  - latex: 'R_\varphi(.)'
+    meaning: 'the rank of a formula \theta for \varphi, the largest height of a φ-tree for \theta'
+    volume: F8
+  - latex: '. \mathrel{\perp\!\!\!\perp}_{.} .'
+    meaning: 'a is independent of B over a model M, as a \mathrel{\perp\!\!\!\perp}_M B'
+    concept: nonforking-independence
+    volume: F8
+  - latex: '\operatorname{acl}^{\mathrm{eq}}(.)'
+    meaning: 'the set of the elements of \mathbb{U}^{\mathrm{eq}} that are algebraic over a set A'
+    volume: F8
