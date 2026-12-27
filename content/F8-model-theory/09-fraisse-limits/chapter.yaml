@@ -1,0 +1,5 @@
+title: Fraïssé limits and the random graph
+budget: 36
+concepts: [age-of-structure, hereditary-property, joint-embedding-property, amalgamation-property, ultrahomogeneous-structure, fraisse-class, fraisse-limit, countable-random-graph, henson-graph, extension-axiom, first-order-zero-one-law]
+figures: [f8-frai-opening, f8-frai-digits, f8-frai-steps, f8-frai-amalgam, f8-frai-forest, f8-frai-boolean, f8-frai-extension, f8-frai-bound, f8-frai-paley]
+sources: [fraisse1954, rado1964, erdosrenyi1963, henson1971, glebskii1969, fagin1976, gaifman1964a, lachlanwoodrow1980, kechrispestovtodorcevic2005, macpherson2011, cherlin1998, hubicka2019, gurevich2023, carter2026, martinezlockhart2026, hodges1993, tentziegler2012, mathlib2026]

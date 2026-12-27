@@ -6736,3 +6736,103 @@
     vi: []
   home: P7/09-multiple-testing/09-mltp-intervals
   prerequisites: [confidence-interval, false-discovery-rate]
+# P7 Mathematical Statistics, Chapter 10
+- id: statistical-experiment
+  term:
+    en: statistical experiment
+    vi: thí nghiệm thống kê
+  forms:
+    en: [statistical experiments]
+    vi: []
+  home: P7/10-contiguity/02-cgla-experiments
+  prerequisites: []
+- id: contiguous-measures
+  term:
+    en: contiguous
+    vi: liền kề
+  forms:
+    en: [contiguity]
+    vi: [tính liền kề]
+  home: P7/10-contiguity/02-cgla-experiments
+  prerequisites: [statistical-experiment]
+- id: le-cam-first-lemma
+  term:
+    en: Le Cam's first lemma
+    vi: bổ đề thứ nhất của Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/10-contiguity/03-cgla-first-lemma
+  prerequisites: [contiguous-measures, convergence-in-distribution]
+- id: le-cam-third-lemma
+  term:
+    en: Le Cam's third lemma
+    vi: bổ đề thứ ba của Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/10-contiguity/04-cgla-third-lemma
+  prerequisites: [le-cam-first-lemma]
+- id: differentiable-in-quadratic-mean
+  term:
+    en: differentiable in quadratic mean
+    vi: khả vi theo trung bình bình phương
+  forms:
+    en: [differentiability in quadratic mean, derivative in quadratic mean]
+    vi: [đạo hàm theo trung bình bình phương]
+  home: P7/10-contiguity/05-cgla-dqm
+  prerequisites: [score-function, hellinger-distance]
+- id: local-asymptotic-normality
+  term:
+    en: local asymptotic normality
+    vi: tính chuẩn tiệm cận địa phương
+  forms:
+    en: [locally asymptotically normal]
+    vi: [chuẩn tiệm cận địa phương]
+  home: P7/10-contiguity/06-cgla-lan
+  prerequisites: [differentiable-in-quadratic-mean, convergence-in-distribution]
+- id: local-alternative
+  term:
+    en: local alternative
+    vi: giả thuyết đối địa phương
+  forms:
+    en: [local alternatives]
+    vi: []
+  home: P7/10-contiguity/07-cgla-power
+  prerequisites: [power-function, local-asymptotic-normality]
+- id: asymptotic-power-function
+  term:
+    en: asymptotic power function
+    vi: hàm lực tiệm cận
+  forms:
+    en: [asymptotic power functions]
+    vi: []
+  home: P7/10-contiguity/07-cgla-power
+  prerequisites: [local-alternative, power-function]
+- id: gaussian-shift-experiment
+  term:
+    en: Gaussian shift experiment
+    vi: thí nghiệm dịch chuyển Gauss
+  forms:
+    en: [Gaussian shift experiments]
+    vi: []
+  home: P7/10-contiguity/08-cgla-representation
+  prerequisites: [statistical-experiment]
+- id: limit-experiment
+  term:
+    en: limit experiment
+    vi: thí nghiệm giới hạn
+  forms:
+    en: [limit experiments]
+    vi: []
+  home: P7/10-contiguity/08-cgla-representation
+  prerequisites: [statistical-experiment, local-asymptotic-normality]
+- id: asymptotic-representation-theorem
+  term:
+    en: asymptotic representation theorem
+    vi: định lý biểu diễn tiệm cận
+  forms:
+    en: []
+    vi: []
+  home: P7/10-contiguity/08-cgla-representation
+  prerequisites: [limit-experiment, probability-kernel, le-cam-third-lemma]
