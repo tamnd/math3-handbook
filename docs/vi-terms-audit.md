@@ -5815,6 +5815,9 @@ Words that need a choice:
 | kernel that is cut off (at a bound) | nhân được cắt cụt |
 | generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
 | short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
+| ring, outermost ring; onion peeling | vành, vành ngoài cùng; bóc củ hành |
+| interior problem; hole theorem (support theorem) | bài toán miền trong; định lý về lỗ (định lý về giá) |
+| center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
 
 Terms that the plan homes, by chapter:
 
