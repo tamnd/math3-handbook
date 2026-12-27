@@ -1,0 +1,12 @@
+key: catoni2012
+type: article
+authors: [Olivier Catoni]
+title: "Challenging the empirical mean and empirical variance: A deviation study"
+journal: Annales de l'Institut Henri Poincaré, Probabilités et Statistiques
+volume: 48
+number: 4
+year: 2012
+pages: 1148-1185
+doi: 10.1214/11-AIHP454
+open: true
+note: Proposition 2.4 has the bound of the M-estimator with a logarithmic influence function, and Proposition 6.2 a law for which the sample mean has large errors. arXiv 1009.2048.
