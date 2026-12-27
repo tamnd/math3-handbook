@@ -5825,6 +5825,15 @@ Terms that the plan homes, by chapter:
 | 12 | Arnold conjecture; generating function quadratic at infinity | giả thuyết Arnold; hàm sinh toàn phương tại vô cực |
 | 12 | cup length; nondegenerate fixed point; discrete Hamiltonian path | độ dài cup; điểm bất động không suy biến; đường Hamilton rời rạc, which has no link with the đường đi Hamilton of D3 |
 
+Words that the chapters added:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1, 2 | affine (chart, symplectic map) | bản đồ afin; ánh xạ symplectic afin |
+| 2 | mapping torus; foot point (of a covector); handle | xuyến ánh xạ; điểm gốc; quai |
+| 2 | symplectomorphic to; continued by 0 | vi phôi symplectic với; được mở rộng bằng 0 |
+| 2 | total area; total volume | tổng diện tích; tổng thể tích |
+
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
 ### 5.46 Combinatorial optimization (C7)

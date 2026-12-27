@@ -1,18 +1,18 @@
 ---
 title: "Đa tạp symplectic, định lý Darboux và phương pháp Moser"
 source: content/G16-symplectic-geometry/02-darboux-moser/index.md
-source_hash: "65493609"
+source_hash: "7f313725"
 translator: agent
 reviewed_by: ""
 ---
 
-Đẩy mỗi điểm của mặt cầu đơn vị ra xa trục, ở đúng độ cao của nó, tới hình trụ tiếp xúc với mặt cầu dọc theo xích đạo. Cắt hình trụ và trải phẳng nó ra. Kết quả là một bản đồ trái đất rất sai ở gần các cực, vậy mà không nước nào có diện tích sai. @fig:darb-cylinder cho thấy hai miền của mặt cầu và ảnh của chúng. Một bản đồ phẳng có thể giữ nguyên mọi diện tích, và không bản đồ phẳng nào có thể giữ nguyên mọi khoảng cách. Vậy một dạng diện tích không có hình dạng địa phương, còn một mêtric thì có. Điều này có đúng cho một dạng symplectic trong số chiều $4$, một đối tượng tinh tế hơn thể tích, hay không?
+Đẩy mỗi điểm của mặt cầu đơn vị ra xa trục, ở đúng độ cao của nó, tới hình trụ tiếp xúc với mặt cầu dọc theo xích đạo. Cắt hình trụ và trải phẳng nó ra. Kết quả là một bản đồ trái đất rất sai ở gần các cực, vậy mà không nước nào có diện tích sai. @fig:darb-cylinder cho thấy hai miền của mặt cầu và ảnh của chúng. Một bản đồ phẳng có thể giữ nguyên mọi diện tích, và không bản đồ phẳng nào có thể giữ nguyên mọi khoảng cách. Vậy một dạng diện tích không có hình dạng địa phương, còn một mêtric thì có. Một dạng symplectic trong số chiều $4$, một đối tượng tinh tế hơn thể tích, có hình dạng địa phương hay không?
 
 ::: figure fig:darb-cylinder {fig=g16-darb-cylinder width=0.95}
 Phép chiếu mặt cầu đơn vị lên hình trụ, đã trải phẳng. Một điểm có kinh độ $\theta$ và độ cao $h$ đi tới điểm $(\theta, h)$. Hai miền tô nền của mặt cầu có cùng diện tích $\frac{\pi}{6}$, và ảnh của chúng cũng vậy.
 :::
 
-Câu trả lời là có, và một phương pháp duy nhất chứng minh điều đó. @sec:darb-opening làm cho câu hỏi trở nên chính xác. @sec:darb-examples tập hợp các ví dụ, trong đó các không gian xạ ảnh là ví dụ chính. @sec:darb-topology chỉ ra rằng dạng của một đa tạp đóng để lại một dấu vết trong đối đồng điều. @sec:darb-moser biến một đường các dạng thành một dòng. Đó là phương pháp Moser. @sec:darb-darboux dùng nó tại một điểm, và @sec:darb-volume dùng nó cho các dạng thể tích trên cả một đa tạp. @sec:darb-tubular dùng nó dọc theo một đa tạp con, kể cả khi có một nhóm compact tác động. @sec:darb-transitive dời một điểm bất kỳ tới một điểm bất kỳ khác.
+Câu trả lời là không, và một phương pháp duy nhất chứng minh điều đó. @sec:darb-opening làm cho câu hỏi trở nên chính xác. @sec:darb-examples tập hợp các ví dụ, trong đó các không gian xạ ảnh là ví dụ chính. @sec:darb-topology chỉ ra rằng dạng của một đa tạp đóng để lại một dấu vết trong đối đồng điều. @sec:darb-moser biến một đường các dạng thành một dòng. Đó là phương pháp Moser. @sec:darb-darboux dùng nó tại một điểm, và @sec:darb-volume dùng nó cho các dạng thể tích trên cả một đa tạp. @sec:darb-tubular dùng nó dọc theo một đa tạp con, kể cả khi có một nhóm compact tác động. @sec:darb-transitive dời một điểm bất kỳ tới một điểm bất kỳ khác.
 
 ## Mục tiêu
 

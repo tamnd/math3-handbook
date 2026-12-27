@@ -38,7 +38,7 @@ Còn phải làm cho $E$ đơn ánh. Giả sử điều này không đúng với
 G4 đã chứng minh điều này cho các đa tạp con của $\mathbb{R}^n$ và các không gian pháp (@thm:vbd-tubular). Trong @fig:darb-tubular, các đường cong của $E$ là thẳng, như trong trường hợp đó.
 
 ::: figure fig:darb-tubular {fig=g16-darb-tubular width=0.95}
-Ánh xạ $E$ ở gần một mảnh của một đường cong $Q$ trong một mặt phẳng. (a) Phân thớ $N(\varepsilon)$, vẽ như một dải quanh lát cắt không. (b) Ảnh của nó, một lân cận của $Q$. Các vectơ ngắn vuông góc với $Q$ trở thành các mảnh ngắn của đường trắc địa. Trong mặt phẳng phẳng, các mảnh này là thẳng.
+Ánh xạ $E$ ở gần một mảnh của một đường cong $Q$ trong một mặt phẳng. (a) Phân thớ $N(\varepsilon)$, vẽ như một dải quanh lát cắt không. (b) Ảnh của nó, một lân cận của $Q$. Các vectơ ngắn vuông góc với $Q$ trở thành các mảnh ngắn của đường trắc địa. Trong mặt phẳng với mêtric phẳng, các mảnh này là thẳng.
 :::
 
 ## Các dạng trùng nhau dọc theo một đa tạp con

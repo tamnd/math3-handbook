@@ -19,12 +19,12 @@ Tìm hai bản đồ Darboux cho $\omega = e^q\,dq \wedge dp$ được xác đ�
 :::
 
 ::: exercise exr:darb-line-area {level=1}
-1. Trong bản đồ afin của $\mathbb{C}P^1$, với $R$ nào thì đĩa $|w| < R$ có một phần ba toàn bộ diện tích đối với $\omega_{\mathrm{FS}}$?
+1. Trong bản đồ afin của $\mathbb{C}P^1$, với $R$ nào thì đĩa $|w| < R$ có một phần ba tổng diện tích đối với $\omega_{\mathrm{FS}}$?
 2. $\Psi$ biến đĩa nào của hình cầu thành đĩa đó? So sánh các diện tích.
 :::
 
 ::: exercise exr:darb-surface-square {level=2}
-Cho $\Sigma$ là một mặt đóng liên thông được định hướng với một dạng diện tích $\omega$ có toàn bộ diện tích là $A$.
+Cho $\Sigma$ là một mặt đóng liên thông được định hướng với một dạng diện tích $\omega$ có tổng diện tích $A$.
 
 1. Chứng tỏ rằng đường chéo của $\Sigma \times \Sigma$ là một đa tạp con symplectic đối với $\omega \oplus \omega$, và tìm diện tích của nó. Hạn chế của $\omega \oplus -\omega$ trên đường chéo là gì?
 2. Chứng tỏ rằng $b_2(\Sigma \times \Sigma) \ge 2$.

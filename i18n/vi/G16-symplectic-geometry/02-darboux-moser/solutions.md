@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:darb-moser
 1. Phương trình là $(1 + t)(X^1dy - X^2dx) = -\frac12(x\,dy - y\,dx)$. Vậy $X_t = -\frac{1}{2(1 + t)}(x, y)$, và $\varphi_t(x, y) = (x, y)/\sqrt{1 + t}$. Tại thời điểm $1$ đây là $(x, y)/\sqrt2$.
-2. Lớp. Toàn bộ diện tích $1 + t$ phụ thuộc vào $t$.
+2. Lớp. Tổng diện tích $1 + t$ phụ thuộc vào $t$.
 3. Trường $X_t$ có nhân tử $\sin 2\pi x$, bằng $0$ trên các đường thẳng này. Vậy các điểm của chúng không di chuyển.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:darb-tubular
 1. Ở đây $H = \frac12|\xi|^2$, nên $\xi$ không đổi và $x' = \xi$. Vậy $\exp_x(v) = x + v$.
-2. Nó cho một $\varepsilon$ duy nhất mà với nó $E$ là một vi phôi địa phương trên $N(\varepsilon)$, và nó cho các dãy con hội tụ. Một ví dụ là đường xoắn ốc $r = e^{-\theta}$, $\theta \in \mathbb{R}$, trong tọa độ cực. Một đường pháp tuyến tại một điểm ở gần $0$ gặp vòng kế tiếp ở một khoảng cách nhỏ, nên $E$ không đơn ánh với $\varepsilon$ nào cả.
+2. Nó cho một $\varepsilon$ chung mà với nó $E$ là một vi phôi địa phương trên $N(\varepsilon)$, và nó cho các dãy con hội tụ. Một ví dụ là đường xoắn ốc $r = e^{-\theta}$, $\theta \in \mathbb{R}$, trong tọa độ cực. Một đường pháp tuyến tại một điểm ở gần $0$ gặp vòng kế tiếp ở một khoảng cách nhỏ, nên $E$ không đơn ánh với $\varepsilon$ nào cả.
 3. Với $g^{-1}$, phép thế trong chứng minh là phép tịnh tiến trái $g \mapsto h^{-1}g$, và $\nu$ bất biến dưới các phép tịnh tiến trái. Với $g$, nó sẽ là $g \mapsto gh$, một phép tịnh tiến phải.
 :::
 
@@ -75,8 +75,8 @@ Với $P = p$ lấy $Q = e^q$, vì $dQ = e^q\,dq$. Ảnh là nửa mặt phẳng
 :::
 
 ::: solution exr:darb-line-area
-1. Theo @ex:darb-fs-chart, đĩa có diện tích $\pi R^2/(1 + R^2)$ và toàn bộ diện tích là $\pi$. Vậy $R^2/(1 + R^2) = \frac13$ và $R = 1/\sqrt2$.
-2. Trong bản đồ, $\Psi$ là $z \mapsto z/\sqrt{1 - |z|^2}$. Nó biến đĩa $|z| < \rho$ thành đĩa bán kính $\rho/\sqrt{1 - \rho^2}$. Bán kính này là $1/\sqrt2$ với $\rho^2 = \frac13$. Diện tích của đĩa $|z| < \rho$ là $\pi\rho^2 = \frac{\pi}{3}$, cùng một số, như phải thế với một phép nhúng symplectic.
+1. Theo @ex:darb-fs-chart, đĩa có diện tích $\pi R^2/(1 + R^2)$ và tổng diện tích là $\pi$. Vậy $R^2/(1 + R^2) = \frac13$ và $R = 1/\sqrt2$.
+2. Trong bản đồ, $\Psi$ là $z \mapsto z/\sqrt{1 - |z|^2}$. Nó biến đĩa $|z| < \rho$ thành đĩa bán kính $\rho/\sqrt{1 - \rho^2}$. Bán kính này là $1/\sqrt2$ với $\rho^2 = \frac13$. Diện tích của đĩa $|z| < \rho$ là $\pi\rho^2 = \frac{\pi}{3}$, cùng một số, đúng như phải có với một phép nhúng symplectic.
 :::
 
 ::: solution exr:darb-surface-square
@@ -104,7 +104,7 @@ Các ánh xạ unita là symplectic theo @prop:slin-unitary. Phép quay $(q, p) 
    và tích phân của $\omega_0$ là vô hạn. Giả sử $\psi^*\omega_1 = \omega_0$ với một vi phôi $\psi$. Cả hai dạng là các bội dương của $dq \wedge dp$, nên $\det d\psi > 0$. Theo phép đổi biến, hai tích phân bằng nhau, một mâu thuẫn. Nếu $\psi^*\omega_0 = \omega_1$, dùng $\psi^{-1}$.
 2. Đĩa bán kính $r$ có diện tích $\pi r^2$ đối với $\omega_0$ và $r^2/(1 + r^2)$ đối với $\omega_1$. Vậy $g(r)\,d\theta$ là một nguyên hàm của $\omega_1 - \omega_0$ với $2\pi g(r) = r^2/(1 + r^2) - \pi r^2$. Diện tích của đĩa này đối với $\omega_t$ là
    $$ A_t(r) = (1 - t)\pi r^2 + t\,\frac{r^2}{1 + r^2} . $$
-   Dòng biến các đĩa quanh $0$ thành các đĩa quanh $0$ và thỏa mãn $\varphi_t^*\omega_t = \omega_0$. Vậy một điểm ở khoảng cách $r_0$ thì tại thời điểm $t$ ở khoảng cách $r_t$ với $A_t(r_t) = \pi r_0^2$. Với $t < 1$, hàm $A_t$ tăng từ $0$ đến $\infty$, nên $r_t$ tồn tại. Nhưng $A_1(r) < 1$ với mọi $r$. Nếu $\pi r_0^2 < 1$, thì $r_t$ tiến tới nghiệm của $A_1(r) = \pi r_0^2$. Nếu $\pi r_0^2 \ge 1$, thì $r_t$ tiến ra vô cực, vì một dãy bị chặn gồm các số này sẽ cho một nghiệm. Vậy đúng các điểm với $q^2 + p^2 \ge \frac{1}{\pi}$ đi ra vô cực.
+   Dòng biến các đĩa quanh $0$ thành các đĩa quanh $0$ và thỏa mãn $\varphi_t^*\omega_t = \omega_0$. Vậy một điểm ở khoảng cách $r_0$ thì tại thời điểm $t$ ở khoảng cách $r_t$ với $A_t(r_t) = \pi r_0^2$. Với $t < 1$, hàm $A_t$ tăng từ $0$ đến $\infty$, nên $r_t$ tồn tại. Nhưng $A_1(r) < 1$ với mọi $r$. Nếu $\pi r_0^2 < 1$, thì $r_t$ tiến tới nghiệm của $A_1(r) = \pi r_0^2$. Nếu $\pi r_0^2 \ge 1$, thì $r_t$ tiến ra vô cực, vì một dãy bị chặn gồm các số này sẽ cho một nghiệm. Vậy các điểm đi ra vô cực chính là các điểm với $q^2 + p^2 \ge \frac{1}{\pi}$.
 :::
 
 ::: solution exr:darb-boundary

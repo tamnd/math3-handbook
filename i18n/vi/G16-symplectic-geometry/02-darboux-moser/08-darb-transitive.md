@@ -1,7 +1,7 @@
 ---
 title: "Dời các điểm"
 source: content/G16-symplectic-geometry/02-darboux-moser/08-darb-transitive.md
-source_hash: "7dd1c9f4"
+source_hash: "16f41968"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Một chuỗi các bản đồ Darboux từ $x$ đến $y$. Trong mỗi bản đ
 Định lý đúng cho các mặt cũng như trong các số chiều cao hơn. Chứng minh của nó chỉ dùng số chiều khi nó bỏ đi các điểm. Một đường tròn bỏ đi hai điểm thì không liên thông.
 
 ::: example ex:darb-two-points (Hai điểm của mặt cầu)
-Trên $(S^2, \sigma)$, các phép quay quanh trục là dòng của độ cao $h$, sai khác dấu của thời gian. Một phép quay dời một điểm bất kỳ tới một điểm bất kỳ khác, nhưng nó giữ nguyên các khoảng cách. Vậy các phép quay không thể dời một cặp điểm gần nhau tới một cặp điểm cách nhau một khoảng lớn. Theo @thm:darb-transitive, một ánh xạ bảo toàn diện tích có thể làm điều này, với $k$ điểm cùng lúc và với $k$ bất kỳ. Vậy không hàm nào của hữu hạn điểm được mọi vi phôi symplectic giữ nguyên, trừ phép thử xem chúng có bằng nhau hay không.
+Trên $(S^2, \sigma)$, các phép quay quanh trục là dòng của độ cao $h$, sai khác dấu của thời gian. Một phép quay quanh một trục thích hợp dời một điểm bất kỳ tới một điểm bất kỳ khác, nhưng nó giữ nguyên các khoảng cách. Vậy các phép quay không thể dời một cặp điểm gần nhau tới một cặp điểm cách nhau một khoảng lớn. Theo @thm:darb-transitive, một ánh xạ bảo toàn diện tích có thể làm điều này, với $k$ điểm cùng lúc và với $k$ bất kỳ. Vậy không hàm nào của hữu hạn điểm được mọi vi phôi symplectic giữ nguyên, trừ phép thử xem chúng có bằng nhau hay không.
 :::
 
 Vậy cái gì có thể là một bất biến? Không phải một điểm, không phải một tập hữu hạn điểm, không phải một lân cận có thể nhỏ tùy ý. Các ứng viên tiếp theo là các tập có kích thước cho trước, chẳng hạn một hình cầu có bán kính cho trước, và các đa tạp con. Các quỹ đạo của một hệ Hamilton là một ứng viên khác. Đó là các chủ đề của phần còn lại của cuốn sách.
