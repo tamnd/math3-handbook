@@ -59,6 +59,7 @@ $$ M_a = \begin{pmatrix} 1 & 0 & 0 & -2 \\ 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 &
 1. $P^{-1}$ is a permutation matrix, so $e P^{-1}$ has the entries of $e$ in other positions. The number of ones does not change.
 2. $y + g_1$, where $g_1$ is the first row of $G'$. It is $(m + (1, 0, \dots, 0)) G' + e$.
 3. @prop:lcod-hard is a statement about the worst case, for a matrix that is part of the input. The scheme needs decoding to be hard for the matrix $G'$ of a hidden Goppa code and for random errors. It also needs $G'$ to look like a random matrix.
+4. $sA = (4, 8, 12) \equiv (4, 1, 5)$, so $b = (5, 1, 4)$ modulo 7. Both rows of $H$ are orthogonal to $(1, 2, 3)$, since $5 + 2 = 7$ and $4 + 3 = 7$, and the last two columns of $H$ form the identity, so $H$ has rank 2. So $H$ is a parity check matrix of the $[3, 1]_7$ code $C_A$. Then $H b^{\mathsf T} = (26, 24)^{\mathsf T} \equiv (5, 3)^{\mathsf T}$, and $H e^{\mathsf T} = (5, 3)^{\mathsf T}$ as well. The error has the Hamming weight 2 out of 3, but its entries are small.
 :::
 
 ## Exercises
