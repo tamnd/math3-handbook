@@ -105,3 +105,25 @@ func TestMinima(t *testing.T) {
 	near(t, "place of the least transform", x, 12.0121995, 1e-6)
 	near(t, "least transform", v, 4.995791e-5, 1e-10)
 }
+
+// The walk of the exercise on the least value of the transform of K.
+func TestAbove(t *testing.T) {
+	transform := func(xi float64) float64 { return cmplx.Abs(Transform(xi)) }
+	steps, ok := Above(transform, 0, 20, 38, 4.99e-5)
+	t.Logf("%d steps", steps)
+	if !ok {
+		t.Errorf("the walk stops after %d steps", steps)
+	}
+	if _, ok := Above(transform, 0, 20, 38, 5.01e-5); ok {
+		t.Error("the walk does not see the least value")
+	}
+	points := Minima(transform, 20, 30, 0.05)
+	x, v := points[0], transform(points[0])
+	for _, p := range points {
+		if transform(p) < v {
+			x, v = p, transform(p)
+		}
+	}
+	near(t, "place of the least value up to 30", x, 28.994949, 1e-5)
+	near(t, "least value up to 30", v, 6.52934e-6, 1e-10)
+}

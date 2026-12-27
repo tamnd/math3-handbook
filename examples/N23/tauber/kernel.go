@@ -75,3 +75,18 @@ func Minima(f func(float64) float64, a, b, step float64) []float64 {
 	// endregion
 	return points
 }
+
+// Above tells if a walk from a to b proves f >= m on [a, b], when L is a
+// bound for the slope of f. It returns also the number of steps.
+func Above(f func(float64) float64, a, b, L, m float64) (steps int, ok bool) {
+	// region above
+	for x := a; x < b; steps++ {
+		next := x + (f(x)-m)/L
+		if next <= x {
+			return steps, false
+		}
+		x = next
+	}
+	return steps, true
+	// endregion
+}
