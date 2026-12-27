@@ -37,7 +37,7 @@ ALT = ("Left: the rising curve of the exponential function from -1 to 1. Squares
 
 @figure("n23-opol-simpson", size=(FULL, 2.2), aspect="auto", alt=ALT, panels=2)
 def simpson_gauss(left, right):
-    left.axes(-1.1, 1.1, 0, 2.9, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1, 2], over=0.1, zero="0")
+    left.axes(-1.1, 1.1, 0, 2.9, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[2], over=0.1, zero="0")
     left.function(math.exp, -1.05, 1.05, n=120, color="muted", width=1.2)
     for x in (-1, 0, 1):
         dx, dy = 0.045, 0.085
@@ -50,7 +50,6 @@ def simpson_gauss(left, right):
             left.segment((x, 0), (x, math.exp(x)), color="series2", width=0.6, dash="dashed")
         left.point((x, math.exp(x)), color="series2", r=1.9)
     left.label((0.5, math.exp(0.5)), "e^x", pos="above left", size="footnotesize")
-    left.label((0, -0.62), r"\text{(a)}", pos="center", size="footnotesize")
     right.axes(0, 5, 0, 0.5, xlabel="m", ylabel="", xticks=[k + 0.5 for k in range(5)], xticklabels=["0", "2", "4", "6", "8"],
                yticks=[0.2, 0.4], over=0.03, zero="")
     for k in range(5):
@@ -60,5 +59,4 @@ def simpson_gauss(left, right):
             else:
                 right.segment((x, 0), (x + 0.3, 0), color=col, width=1.6)
     right.label((3.1, 0.43), r"\text{Simpson}", pos="left", size="scriptsize", color="series1", gap=2)
-    right.label((2.67, 0.05), r"\text{Gauss}", pos="above", size="scriptsize", color="series2", gap=2)
-    right.label((2.5, -0.107), r"\text{(b)}", pos="center", size="footnotesize")
+    right.label((2.83, 0.01), r"\text{Gauss}", pos="above", size="scriptsize", color="series2", gap=2)

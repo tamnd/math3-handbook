@@ -33,7 +33,7 @@ ALT = ("Two curves over the positive half-axis up to 6. The first is a single hu
 @figure("n23-opol-stieltjes", size=(FULL * 0.85, 2.4), aspect="auto", alt=ALT)
 def stieltjes(c):
     c.axes(0, 6, 0, 2, xlabel="x", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[1, 2], over=0.15, zero="0")
-    for w, col, name, x in ((w1, "series2", "w_1", 3.3), (w0, "series1", "w_0", 1.62)):
+    for w, col, name, x in ((w1, "series2", "w_1", 3.3), (w0, "series1", "w_0", 2.0)):
         ts = [-3.6 + (T + 3.6) * k / 500 for k in range(501)]
         c.curve([(math.exp(t), w(t)) for t in ts], color=col, width=1.3)
         c.label((x, w(math.log(x))), name, pos="above right", size="footnotesize", color=col, gap=3)

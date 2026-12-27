@@ -39,7 +39,8 @@ ALT = ("Two curves over the interval from 0 to pi. The first starts with the val
 
 @figure("n23-opol-legendre", size=(FULL * 0.95, 2.2), aspect="auto", alt=ALT)
 def legendre_form(c):
-    c.axes(0, math.pi, -0.45, 1.0, xlabel=r"\theta", ylabel="", xticks=[math.pi / 2, math.pi], xticklabels=[r"\pi/2", r"\pi"],
+    c.axes(0, math.pi, -0.45, 1.0, xlabel="", ylabel="", xticks=[math.pi / 2, math.pi], xticklabels=[r"\pi/2", r"\pi"],
            yticks=[-0.4, 0.4, 1], over=0.09, zero="")
+    c.label((math.pi + 0.09, 0), r"\theta", pos="right", gap=2)
     c.function(exact, 0, math.pi, n=500, color="series1", width=1.3)
     c.function(form, A, math.pi - A, n=500, color="series2", width=1.1, dash="dashed")

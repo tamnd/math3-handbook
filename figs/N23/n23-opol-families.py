@@ -56,18 +56,20 @@ ALT = ("Three panels. Left: a wave from -1 to 1 with five zeros, and a dashed ho
 
 @figure("n23-opol-families", size=(FULL, 2.2), aspect="auto", alt=ALT, panels=3)
 def families(a, b, c):
-    a.axes(-1, 1, -1.1, 1.25, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.12, zero="")
+    a.axes(-1, 1, -1.1, 1.25, xlabel="x", ylabel="", xticks=[-1, 1], xticklabels=["", ""], yticks=[], over=0.3, zero="")
+    a.label((-1, 0), "-1", pos="above left", size="footnotesize")
+    a.label((1, 0), "1", pos="below right", size="footnotesize")
     a.segment((-1, 1), (1, 1), color="series2", width=0.9, dash="dashed")
     a.function(p5, -1, 1, n=160, color="series1", width=1.2)
     a.points([(x, 0) for x in ZP], color="ink", r=1.6)
-    b.axes(0, 13.2, -TOP, TOP, xlabel="x", ylabel="", xticks=[5, 10], yticks=[-3, 3], over=0.6, zero="", origin=(0, 0))
+    b.axes(0, 13.2, -TOP, TOP, xlabel="x", ylabel="", xticks=[5, 10], yticks=[-3, 3], over=1.0, zero="", origin=(0, 0))
     b.function(lambda x: math.exp(-x), 0, 8, n=100, color="series2", width=0.9, dash="dashed")
     b.function(l5, 0, L4, n=160, color="series1", width=1.2)
     b.function(l5, L5, zero(lambda x: l5(x) + TOP, 12.64, 13.5), n=20, color="series1", width=1.2)
     b.points([(x, 0) for x in ZL], color="ink", r=1.6)
-    c.axes(-2.2, 2.2, -1.1, 1.25, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.2, zero="")
+    c.axes(-2.2, 2.2, -1.35, 1.35, xlabel="x", ylabel="", xticks=[-1, 1], xticklabels=["", ""], yticks=[], over=0.4, zero="")
+    for x in (-1, 1):
+        c.label((x, 0), str(x), pos="below left", size="footnotesize")
     c.function(lambda x: math.exp(-x * x), -2.2, 2.2, n=160, color="series2", width=0.9, dash="dashed")
     c.function(h5, -2.12, 2.12, n=160, color="series1", width=1.2)
     c.points([(x, 0) for x in ZH], color="ink", r=1.6)
-    for d, x, y, s in ((a, 0, -1.4, "a"), (b, 6.6, -5.0, "b"), (c, 0, -1.4, "c")):
-        d.label((x, y), rf"\text{{({s})}}", pos="center", size="footnotesize")

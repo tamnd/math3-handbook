@@ -37,7 +37,7 @@ def christoffel(c):
     c.label((0, math.pi), r"\pi", pos="above left", size="footnotesize", gap=8)
     pts = [(math.cos(math.pi * k / 200), limit(math.cos(math.pi * k / 200))) for k in range(201)]
     c.curve(pts, color="ink", width=0.9, dash="dashed")
-    for n, col, x, at in ((5, "series1", 0.27, (0.16, 1.6)), (10, "series2", 0.5, (0.42, 1.1)), (20, "series3", 0.76, (0.66, 0.6))):
+    for n, col, x, at in ((5, "series1", 0.28, (0.34, 3.5)), (10, "series2", 0.57, (0.68, 3.1)), (20, "series3", -0.7, (-0.8, 2.9))):
         c.curve([(math.cos(math.pi * k / 400), scaled(n, math.cos(math.pi * k / 400))) for k in range(401)], color=col, width=1.2)
         c.segment((x, scaled(n, x)), at, color=col, width=0.5)
-        c.label(at, f"n = {n}", pos="below", size="scriptsize", color=col, gap=2)
+        c.label(at, f"n = {n}", pos="above", size="scriptsize", color=col, gap=2)
