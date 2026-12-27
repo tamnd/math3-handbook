@@ -1,0 +1,12 @@
+key: storey2002
+type: article
+authors: [John D. Storey]
+title: "A direct approach to false discovery rates"
+journal: "Journal of the Royal Statistical Society: Series B"
+volume: 64
+number: 3
+year: 2002
+pages: 479-498
+doi: 10.1111/1467-9868.00346
+open: false
+note: "Estimates the share of the true hypotheses from the p-values above a cut, and estimates the false discovery rate for a fixed rejection region."

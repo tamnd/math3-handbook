@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-mltp-chosen-intervals.py in Vietnamese.
+'(a)~level 0.95 for all': '(a)~mức 0.95 cho tất cả'
+'(b)~corrected level, chosen ones only': '(b)~mức đã sửa, chỉ các khoảng được chọn'
+alt:
+  p7-mltp-chosen-intervals: "(a) Hai mươi khoảng thẳng đứng, mỗi khoảng có một chấm ở giá trị thật. Bảy khoảng được vẽ đậm và không cắt đường ở 0. Hai khoảng đậm ở vị trí 4 và 9 không chứa chấm của mình. (b) Cũng bảy khoảng đó, bây giờ dài hơn. Mỗi khoảng chứa chấm của mình. Hai khoảng ở vị trí 4 và 16 bây giờ cắt đường ở 0."
