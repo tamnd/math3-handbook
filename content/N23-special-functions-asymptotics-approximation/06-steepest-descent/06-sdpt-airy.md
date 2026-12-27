@@ -40,8 +40,9 @@ The paths of steepest descent in the plane of $\frac{t}{\sqrt x}$. Shaded: the s
 ::: theorem thm:sdpt-airy (Airy functions for large arguments) {lean="none: the Airy functions are not in Mathlib"}
 Let
 $$ u_k = \frac{(2k + 1)(2k + 3) \cdots (6k - 1)}{216^k \, k!} \quad (k \ge 1) , \qquad u_0 = 1 , $$ {#eq:sdpt-uk}
-so $u_1 = \frac{5}{72}$ and $u_2 = \frac{385}{10368}$. With $\zeta = \frac23 x^{3/2}$, as $x \to +\infty$,
+so $u_1 = \frac{5}{72}$ and $u_2 = \frac{385}{10368}$. Let $\zeta = \frac23 x^{3/2}$ and $x \to +\infty$. Then
 $$ \mathrm{Ai}(x) \sim \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \sum_{k=0}^\infty (-1)^k \frac{u_k}{\zeta^k} , \qquad \mathrm{Bi}(x) \sim \frac{e^{\zeta}}{\sqrt\pi \, x^{1/4}} \sum_{k=0}^\infty \frac{u_k}{\zeta^k} , $$ {#eq:sdpt-airy-plus}
+and
 $$ \mathrm{Ai}(-x) = \frac{1}{\sqrt\pi \, x^{1/4}} \Big( \cos \big( \zeta - \tfrac\pi4 \big) + O \Big( \frac1\zeta \Big) \Big) , \quad \mathrm{Bi}(-x) = \frac{1}{\sqrt\pi \, x^{1/4}} \Big( {-\sin} \big( \zeta - \tfrac\pi4 \big) + O \Big( \frac1\zeta \Big) \Big) . $$ {#eq:sdpt-airy-minus}
 The expansion of $\mathrm{Ai}$ holds for complex $x$ too, uniformly for $|\operatorname{Arg} x| \le \pi - \delta$ with each $\delta > 0$, with the principal powers of $x$.
 :::
@@ -79,7 +80,7 @@ Near a zero of the cosine the quotient of $\mathrm{Ai}(-x)$ and its form does no
 $$ \mathrm{Ai}(-x) = \frac{1}{\sqrt\pi \, x^{1/4}} \Big( \cos\eta + \frac{5}{72\zeta} \sin\eta + O \Big( \frac{1}{\zeta^2} \Big) \Big) , \qquad \eta = \zeta - \frac\pi4 . $$ {#eq:sdpt-airy-next}
 
 The error in @eq:sdpt-airy-minus has an explicit bound. For real $v$ we have $|\cos v - 1| \le \frac{v^2}2$. We use this in @eq:sdpt-airy-watson at $x e^{i\pi/3}$, where $\operatorname{Re} \sqrt{x e^{i\pi/3}} = \frac{\sqrt3}{2} \sqrt x$. With @eq:sdpt-airy-negative we get for all $x > 0$
-$$ \big| \sqrt\pi \, x^{1/4} \, \mathrm{Ai}(-x) - \cos\eta \big| \le 2 \sqrt\pi \, x^{1/4} \cdot \frac{1}{2\pi} \int_0^\infty e^{-\frac{\sqrt3}2 \sqrt x \, u} \, \frac{u^{5/2}}{18} \, du = \frac{5}{72 \zeta} \Big( \frac{2}{\sqrt3} \Big)^{7/2} < \frac{0.115}{\zeta} . $$ {#eq:sdpt-airy-bound}
+$$ \big| \sqrt\pi \, x^{1/4} \, \mathrm{Ai}(-x) - \cos\eta \big| \le \frac{x^{1/4}}{\sqrt\pi} \int_0^\infty e^{-\frac{\sqrt3}2 \sqrt x \, u} \, \frac{u^{5/2}}{18} \, du = \frac{5}{72 \zeta} \Big( \frac{2}{\sqrt3} \Big)^{7/2} < \frac{0.115}{\zeta} . $$ {#eq:sdpt-airy-bound}
 The same bound holds for $\mathrm{Bi}(-x)$ and $-\sin\eta$.
 
 ::: figure fig:sdpt-airy {fig=n23-sdpt-airy width=0.95}

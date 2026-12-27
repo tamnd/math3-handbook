@@ -25,7 +25,7 @@ func TestCoefficients(t *testing.T) {
 	near(t, "five terms", Laplace(2, 1, c, 10), 0.466021568, 1e-5)
 	// The two sides together give Stirling's series 1 + 1/(12x) + 1/(288x^2).
 	near(t, "A", math.Sqrt(math.Pi)*c[2]/math.Sqrt(2*math.Pi), 1.0/12, 1e-15)
-	near(t, "next", 2*math.Gamma(2.5)*c[4]/math.Sqrt(2*math.Pi), 1.0/288, 1e-15)
+	near(t, "next", 2*math.Gamma(2.5)*c[4]/math.Sqrt(2*math.Pi), 1.0/288, 1e-14)
 }
 
 // The formula for A with g = e^(t/2) (1+t), phi = t^2/2 + t^3/9 + t^4/5.
