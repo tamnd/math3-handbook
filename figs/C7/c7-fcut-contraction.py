@@ -41,7 +41,7 @@ ALT = ("Three graphs. Left: the map with the capacities AB 2, AC 4, AH 3, BC 1, 
        "and DFG, joined by one thick edge with 3.")
 P5 = {"AC": (2.7, 0.6), "BE": (3.0, 4.7), "D": (6.0, 5.4), "FG": (8.4, 3.0), "H": (0, 4.2)}
 P2 = {"ABCEH": (2.0, 3.2), "DFG": (7.2, 3.8)}
-POS = {"A": "below", "B": "below right", "C": "below", "D": "right", "E": "above", "F": "below", "G": "above", "H": "above"}
+POS = {"A": "below", "B": "right", "C": "below", "D": "right", "E": "above", "F": "below", "G": "above", "H": "above"}
 
 
 def number(c, p, q, text):

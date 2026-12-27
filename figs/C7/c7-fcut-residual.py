@@ -47,7 +47,7 @@ def vertices(c):
         c.label(p, r"\mathrm{" + v + "}", pos="center", size="footnotesize")
 
 
-@figure("c7-fcut-residual", size=(FULL, 2.4), panels=2, alt=ALT)
+@figure("c7-fcut-residual", size=(FULL, 2.6), panels=2, alt=ALT)
 def residual(a, b):
     lines = {e: ends(P[e[0]], P[e[1]]) for e in COST}
     for e, (p, q) in lines.items():
@@ -58,12 +58,12 @@ def residual(a, b):
     a.caption = "the flow"
     lines = {}
     for e in RES:
-        lines[e] = ends(P[e[0]], P[e[1]], 0.12 if e[::-1] in RES else 0.0)
+        lines[e] = ends(P[e[0]], P[e[1]], 0.14 if e[::-1] in RES else 0.0)
     for e, (p, q) in lines.items():
         thick = e in CYCLE
         b.arrow(p, q, color="accent" if thick else "ink", width=1.8 if thick else 0.8,
                 dash="solid" if e in COST else "dashed")
     for e, (p, q) in lines.items():
-        number(b, p, q, 0.22 if e in COST else 0.6 if e == "YQ" else 0.66, str(RES[e]))
+        number(b, p, q, 0.22 if e in COST else 0.3, str(RES[e]))
     vertices(b)
     b.caption = "residual arcs with their costs"
