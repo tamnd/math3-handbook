@@ -4,7 +4,7 @@ title: Real hypersurfaces
 
 The sphere $\lvert z \rvert^2 + \lvert w \rvert^2 = 1$ in $\mathbb{C}^2$ has real dimension 3. A holomorphic function near it satisfies $\partial f / \partial \bar z = \partial f / \partial \bar w = 0$. The combination
 $$ L f = w \, \frac{\partial f}{\partial \bar z} - z \, \frac{\partial f}{\partial \bar w} $$ {#eq:berg-sphere-field}
-uses only derivatives along the sphere, because $L(\lvert z \rvert^2 + \lvert w \rvert^2) = w z - z w = 0$. So $L f = 0$ is an equation for functions on the sphere alone. In this section $n \ge 2$, and $\rho_j = \partial \rho / \partial z_j$, $\rho_{\bar j} = \partial \rho / \partial \bar z_j$, $\rho_{j \bar k} = \partial^2 \rho / \partial z_j \partial \bar z_k$.
+uses only derivatives along the sphere, because $L(\lvert z \rvert^2 + \lvert w \rvert^2) = w z - z w = 0$. So $L f = 0$ is an equation for functions that are given only on the sphere. In this section $n \ge 2$, and $\rho_j = \partial \rho / \partial z_j$, $\rho_{\bar j} = \partial \rho / \partial \bar z_j$, $\rho_{j \bar k} = \partial^2 \rho / \partial z_j \partial \bar z_k$.
 
 ::: definition def:berg-hypersurface (Real hypersurface, complex tangent space) {lean="none: not in Mathlib"}
 A real hypersurface of class $C^k$ in $\mathbb{C}^n$ is a set $M$ that near each of its points is $\{ \rho = 0 \}$ for a real function $\rho$ of class $C^k$ with $d\rho \ne 0$. Its complex tangent space at $p \in M$ is

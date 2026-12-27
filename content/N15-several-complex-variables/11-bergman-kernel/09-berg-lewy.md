@@ -2,7 +2,7 @@
 title: An equation without solution
 ---
 
-Let $L = \frac{\partial}{\partial \bar z} - i z \frac{\partial}{\partial t}$ on $\mathbb{C} \times \mathbb{R}$. This is the field @eq:berg-heisenberg of the hypersurface $\operatorname{Im} w = \lvert z \rvert^2$, with $t$ for $\operatorname{Re} w$. The equation $L u = f$ is linear, its coefficients are polynomials, and $L$ is nowhere 0. For $\partial u / \partial \bar z = f$ alone there is a local solution for each smooth $f$. We try the right side $f = t$. One finds
+Let $L = \frac{\partial}{\partial \bar z} - i z \frac{\partial}{\partial t}$ on $\mathbb{C} \times \mathbb{R}$. This is the field @eq:berg-heisenberg of the hypersurface $\operatorname{Im} w = \lvert z \rvert^2$, with $t$ for $\operatorname{Re} w$. The equation $L u = f$ is linear, its coefficients are polynomials, and $L$ is nowhere 0. For the simpler equation $\partial u / \partial \bar z = f$ there is a local solution for each smooth $f$. We try the right side $f = t$. One finds
 $$ u = \bar z t + \tfrac i2 z \bar z^2 , \qquad L u = t + i z \bar z - i z \bar z = t . $$ {#eq:berg-lewy-example}
 In 1957 Hans Lewy found that for many smooth functions $f(t)$ there is no solution at all [@lewy1957].
 

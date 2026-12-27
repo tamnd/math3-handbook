@@ -4,7 +4,7 @@ title: The Bergman metric
 
 By @thm:berg-transform a biholomorphic map $F \colon \Omega \to \Omega'$ changes the function $k_\Omega(z) = K_\Omega(z, z)$ only by a factor:
 $$ \log k_\Omega = \log k_{\Omega'} \circ F + \log \lvert \det F' \rvert^2 . $$ {#eq:berg-log}
-The last term is locally the real part of a holomorphic function. So all its derivatives $\partial^2 / \partial z_j \partial \bar z_k$ are 0, and the mixed second derivatives of $\log k_\Omega$ belong to the domain alone.
+The last term is locally the real part of a holomorphic function. So all its derivatives $\partial^2 / \partial z_j \partial \bar z_k$ are 0, and the mixed second derivatives of $\log k_\Omega$ depend only on the domain.
 
 ::: definition def:berg-metric (Bergman metric) {lean="none: not in Mathlib"}
 Let $\Omega \subset \mathbb{C}^n$ be a nonempty bounded open set. The **Bergman metric** of $\Omega$ is given by the matrix and the length

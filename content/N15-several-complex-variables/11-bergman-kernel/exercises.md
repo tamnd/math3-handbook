@@ -102,5 +102,5 @@ Let $H$ be a complex Hilbert space with a finite orthonormal basis $(b_i)$, and 
 ## Talk about it
 
 - The Bergman kernel is defined with integrals over the whole domain. Why does its growth at a boundary point depend only on the boundary near this point? Which tool makes this work?
-- A friend says: "A CR function is only a function on a set of odd real dimension, so it has nothing to do with holomorphic functions." Which theorems of this chapter answer this, and what do they need?
+- A friend says: "A CR function lives on a set of odd real dimension. So it has nothing to do with holomorphic functions." Which theorems of this chapter answer this, and what do they need?
 - Lewy's equation has polynomial coefficients and still has no solution for some smooth right sides. What would you say to a physicist who believes that each linear equation has local solutions?
