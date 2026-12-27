@@ -31,7 +31,7 @@ Let $d = m = 1$ and let $\sigma$ be Borel with $c \le \sigma \le C$ for constant
 :::
 
 ::: exercise exr:wsol-kolmogorov-tightness {level=2}
-Let $b$ and $\sigma$ be bounded and Borel, and let $X^h$ be the continuous scheme from $x$. Prove @eq:wsol-moment for these coefficients, with a constant that does not depend on $h$, and deduce with @thm:bmc-kolmogorov-chentsov and @thm:dnsk-tightness that the laws of $X^h$ on $C[0, 1]$ are tight.
+Let $b$ and $\sigma$ be bounded and Borel, and let $X^h$ be the continuous scheme from $x$. Prove @eq:wsol-moment for these coefficients, with a constant that does not depend on $h$, and deduce with the proof of @thm:bmc-kolmogorov-chentsov and @thm:dnsk-tightness that the laws of $X^h$ on $C[0, 1]$ are tight.
 :::
 
 ::: exercise exr:wsol-ou-laws {level=2}
@@ -51,7 +51,7 @@ Let $d = m = 1$, $\sigma = 1$, and let $b$ be bounded and continuous. Follow the
 :::
 
 ::: exercise exr:wsol-c2 {level=3}
-Let $a$ and $b$ be bounded and let $\mathbb{P}$ solve the martingale problem. Show that $M^f$ is a martingale for every $f \in C^2$ with bounded first and second derivatives. Approximate $f$ by $f \varphi_R$ with cut-off functions $\varphi_R$, and control $\mathbb{E} \sup_{s \le t} \lvert X_s \rvert^2$.
+Let $a$ and $b$ be bounded and let $\mathbb{P}$ solve the martingale problem. Show that $M^f$ is a martingale for every $f \in C^2(\mathbb{R}^d)$ with bounded first and second derivatives. Approximate $f$ by $f \varphi_R$ with cut-off functions $\varphi_R$, and control $\mathbb{E} \sup_{s \le t} \lvert X_s \rvert^2$.
 :::
 
 ::: exercise exr:wsol-power {level=3}

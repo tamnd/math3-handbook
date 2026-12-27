@@ -4,7 +4,7 @@ title: "The martingale problem"
 
 Let $(X, B)$ be a weak solution and put $a = \sigma \sigma^{\mathsf T}$, a symmetric $d \times d$ matrix with $a \ge 0$. Then $\langle X^i, X^j \rangle_t = \int_0^t a_{ij}(X_s) \, ds$, and Itô's formula turns $f(X_t)$ into a stochastic integral plus the integral of
 $$ \mathcal{L} f(x) = \sum_{i=1}^d b_i(x) \, \partial_i f(x) + \frac12 \sum_{i, j = 1}^d a_{ij}(x) \, \partial_{ij} f(x) . $$ {#eq:wsol-generator}
-The stochastic integral is a martingale, and it is the only part that involves $B$. What remains is a statement that involves only the law of $X$.
+For $f \in C_c^\infty$ the stochastic integral is a martingale, and it is the only part that involves $B$. What remains is a statement that involves only the law of $X$.
 
 In this section $b$ and $\sigma$ are bounded on compact sets, so $\mathcal{L} f$ is bounded for $f \in C_c^\infty(\mathbb{R}^d)$. On $C^d$ with the coordinate process $X$ put
 $$ M^f_t = f(X_t) - f(X_0) - \int_0^t \mathcal{L} f(X_s) \, ds , $$ {#eq:wsol-mf}
@@ -30,7 +30,7 @@ $$ f(X_t) - f(x) - \int_0^t \mathcal{L} f(X_s) \, ds = \sum_{i, k} \int_0^t \par
 The integrands vanish outside the support of $f$, where $\sigma$ is bounded, so the right side is a martingale (@prop:qvs-h2-bracket). For $A \in \mathcal{C}_s$ the event $\{X \in A\}$ lies in $\mathcal{F}_s$, so $\mathbb{E}[(M^f_t - M^f_s)(X) \, \mathbf{1}_A(X)] = 0$. This is the martingale property of $M^f$ under the law of $X$.
 
 *Part 2.* Fix $n > \lvert x \rvert$ and let $\tau_n = \inf\{t : \lvert X_t \rvert \ge n\}$, a stopping time (@prop:ctm-hitting-times) with $\tau_n \to \infty$. Take $f, g \in C_c^\infty$ with $f(y) = y_i$ and $g(y) = y_i y_j$ for $\lvert y \rvert \le n$. Up to $\tau_n$, $M^f = M^i$ and $M^g = X^i X^j - x_i x_j - \int (b_i X^j + b_j X^i + a_{ij})(X_s) \, ds$, and the stopped martingales are martingales (@thm:ctm-optional-stopping). So $M^i$ and $N = X^i X^j - \int (b_i X^j + b_j X^i + a_{ij})(X_s) \, ds$ are continuous local martingales. Now $X^i = x_i + M^i + \int b_i(X) \, ds$ is a continuous semimartingale, and the product rule (@thm:itof-product) gives $X^i_t X^j_t = x_i x_j + \int_0^t X^i \, dX^j + \int_0^t X^j \, dX^i + \langle M^i, M^j \rangle_t$. Subtract it from $N$:
-$$ x_i x_j + \int_0^t X^i_s \, dM^j_s + \int_0^t X^j_s \, dM^i_s - N_t = \langle M^i, M^j \rangle_t - \int_0^t a_{ij}(X_s) \, ds . $$
+$$ x_i x_j + \int_0^t X^i_s \, dM^j_s + \int_0^t X^j_s \, dM^i_s - N_t = \int_0^t a_{ij}(X_s) \, ds - \langle M^i, M^j \rangle_t . $$
 The left side is a continuous local martingale and the right side has finite variation, both $0$ at $t = 0$. By @thm:qvs-fv-constant both vanish.
 
 *Part 3.* The process $\sigma^{-1}(X)$ is progressive and bounded up to each $\tau_n$, so $B = \int \sigma^{-1}(X) \, dM$ is a continuous local martingale in $\mathbb{R}^d$. By part 2 and @prop:itoi-stopping,
@@ -45,11 +45,11 @@ Let $d = m = 1$, $b = \mu$ and $\sigma = 1$, so $\mathcal{L} f = \mu f' + \frac1
 :::
 
 ::: example ex:wsol-generator-sample (The martingale problem by simulation)
-Take the Ornstein-Uhlenbeck equation $dX_t = -X_t \, dt + dB_t$ from $1$, with $\mathcal{L} f(y) = -y f'(y) + \frac12 f''(y)$. The function `Generator` of `examples/P6/weaksolutions` runs the scheme with the step $1/256$ on $[0, 1]$ and returns the left-sum version of $M^f_1$ on each path. For $20000$ paths with the seed $64$ the sample means of $M^f_1$ are $-0.0027$ for $f(y) = y^2$ (standard error $0.0118$), $-0.0172$ for $f(y) = y$ (standard error $0.0071$) and $-0.0042$ for $f(y) = \cos y$ (standard error $0.0047$). The functions $y$ and $y^2$ are not in $C_c^\infty$, but here $M^f$ is a martingale all the same, by @prop:qvs-h2-bracket. For $f(y) = y$ the left sums give exactly the sum of the Brownian steps, so the value $2.4$ standard errors from $0$ is chance. @fig:wsol-generator shows the case $f(y) = y^2$.
+Take the Ornstein-Uhlenbeck equation $dX_t = -X_t \, dt + dB_t$ from $1$, with $\mathcal{L} f(y) = -y f'(y) + \frac12 f''(y)$. The function `Generator` of `examples/P6/weaksolutions` runs the scheme with the step $1/256$ on $[0, 1]$ and returns the left-sum version of $M^f_1$ on each path. For $20000$ paths with the seed $65$ the sample means of $M^f_1$ are $0.0100$ for $f(y) = y^2$ (standard error $0.0119$), $0.0053$ for $f(y) = y$ (standard error $0.0071$) and $-0.0070$ for $f(y) = \cos y$ (standard error $0.0047$). The functions $y$ and $y^2$ are not in $C_c^\infty$, but here $M^f$ is a martingale all the same, by @prop:qvs-h2-bracket. For $f(y) = y$ the left sums give exactly the sum of the Brownian steps, $B_1$, so that sample mean has the law $N(0, 1/20000)$. @fig:wsol-generator shows the case $f(y) = y^2$.
 :::
 
 ::: figure fig:wsol-generator {fig=p6-wsol-generator width=0.95 panels=2}
-(a) $30$ paths of the Ornstein-Uhlenbeck process from $1$ of @ex:wsol-generator-sample. (b) The processes $f(X_t) - \int_0^t \mathcal{L} f(X_s) \, ds$ for $f(y) = y^2$ on the same paths, and their mean over $20000$ paths (thick), which stays near $f(1) = 1$ and ends at $0.9973$.
+(a) $30$ paths of the Ornstein-Uhlenbeck process from $1$ of @ex:wsol-generator-sample. (b) The processes $f(X_t) - \int_0^t \mathcal{L} f(X_s) \, ds$ for $f(y) = y^2$ on the same paths, and their mean over $20000$ paths (thick), which stays near $f(1) = 1$ and ends at $1.0100$.
 :::
 
 ::: check chk:wsol-martingale-problem

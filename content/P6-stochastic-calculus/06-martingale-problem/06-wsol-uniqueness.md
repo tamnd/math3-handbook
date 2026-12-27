@@ -26,14 +26,14 @@ Let $d = m = 1$, $b(y) = -y$ and $a = 1$, so $\mathcal{L} f = -y f' + \frac12 f'
 $$ u_f(t, y) = \mathbb{E} f(y e^{-t} + s_t Z) , \qquad Z \sim N(0, 1) . $$
 Differentiation under the mean gives $\partial_y u_f = e^{-t} \, \mathbb{E} f'(\cdot)$ and $\partial_{yy} u_f = e^{-2t} \, \mathbb{E} f''(\cdot)$, both bounded. By Gaussian integration by parts, $\mathbb{E} [Z \varphi(Z)] = \mathbb{E} \varphi'(Z)$,
 $$ \partial_t u_f = -y e^{-t} \, \mathbb{E} f'(\cdot) + s_t s_t' \, \mathbb{E} f''(\cdot) = -y \, \partial_y u_f + \tfrac12 \partial_{yy} u_f , $$
-since $s_t s_t' = \frac12 e^{-2t}$. So @thm:wsol-uniqueness applies, and with the solution of @prop:ssde-ou and part 1 of @thm:wsol-equivalence the problem is well posed. By @eq:wsol-conditional, given $\mathcal{C}_s$ the law of $X_t$ is normal with the mean $X_s e^{-(t - s)}$ and the variance $s_{t-s}^2$. @fig:wsol-marginals shows the densities from $x = 1$. As $t \to \infty$ they tend to $N(0, \frac12)$, the stationary law of @prop:ssde-ou.
+since $s_t s_t' = \frac12 e^{-2t}$. Although $s_t'$ is not defined at $t = 0$, the formula $\partial_t u_f = -y e^{-t} \, \mathbb{E} f'(\cdot) + \frac12 e^{-2t} \, \mathbb{E} f''(\cdot)$ extends continuously to $t = 0$, so $u_f \in C^{1, 2}([0, \infty) \times \mathbb{R})$. So @thm:wsol-uniqueness applies, and with the solution of @prop:ssde-ou and part 1 of @thm:wsol-equivalence the problem is well posed. By @eq:wsol-conditional, given $\mathcal{C}_s$ the law of $X_t$ is normal with the mean $X_s e^{-(t - s)}$ and the variance $s_{t-s}^2$. @fig:wsol-marginals shows the densities from $x = 1$. As $t \to \infty$ they tend to $N(0, \frac12)$, the stationary law of @prop:ssde-ou.
 :::
 
 ::: figure fig:wsol-marginals {fig=p6-wsol-marginals width=0.95}
 The densities of $X_t$ for the Ornstein-Uhlenbeck process from $1$ of @ex:wsol-ou-backward, at $t = 0.1$, $0.3$, $1$ and $3$, and the stationary density of $N(0, \frac12)$ (dashed). The peak falls from $1.32$ at $t = 0.1$ to near $1/\sqrt\pi = 0.564$, and the centre $e^{-t}$ moves to $0$.
 :::
 
-For smooth coefficients the backward equation can be solved by the theory of parabolic equations, and then @thm:wsol-uniqueness applies. For merely measurable coefficients no classical solution is available, and estimates of $u$ in $L^p$ take its place. This is the content of the following theorem, which we state without proof.
+For smooth coefficients the backward equation can be solved by the theory of parabolic equations [@stroockvaradhan1979, Chapter 3], and then @thm:wsol-uniqueness applies. For merely measurable coefficients no classical solution is available, and estimates of $u$ in $L^p$ take its place. This is the content of the following theorem, which we state without proof.
 
 ::: theorem thm:wsol-stroock-varadhan (Stroock and Varadhan, stated)
 Let $a$ be bounded, continuous and uniformly elliptic, and let $b$ be bounded and Borel. Then the martingale problem for $(a, b)$ is well posed. The source is [@stroockvaradhan1969]; the theorem is proved in [@stroockvaradhan1979, Chapter 7].

@@ -6,9 +6,9 @@ title: Summary
 - A weak solution is a space, a Brownian motion $B$ and an adapted $X$ with $X_t = X_0 + \int b(X) \, ds + \int \sigma(X) \, dB$ (@def:wsol-weak-solution). Uniqueness in law compares the laws of solutions on any spaces (@def:wsol-uniqueness-in-law). For $dX_t = \mathbf{1}_{\{X_t \ne 0\}} \, dB_t$ both fail (@ex:wsol-indicator).
 - Being a solution is a property of the law of $(X, B)$ (@lem:wsol-law). Weak existence and pathwise uniqueness give a strong solution $X = F(B)$ and uniqueness in law (@thm:wsol-yamada-watanabe).
 - $\mathbb{P}$ solves the martingale problem if $M^f_t = f(X_t) - f(X_0) - \int_0^t \mathcal{L} f(X_s) \, ds$ is a martingale for all $f \in C_c^\infty$ (@def:wsol-martingale-problem). Its solutions are the laws of weak solutions (@thm:wsol-equivalence).
-- For bounded continuous $b$ and $\sigma$ with $a$ uniformly elliptic, the laws of the scheme are tight and their limits solve the martingale problem (@thm:wsol-existence). On a test equation $\mathbb{E} X_1^2$ settles at $2.8776$ (@ex:wsol-scheme-law).
+- For bounded continuous $b$ and $\sigma$ with $a$ uniformly elliptic, the laws of the scheme are tight and their limits solve the martingale problem (@thm:wsol-existence). On a test equation $\mathbb{E} X_1^2$ settles near $2.88$ (@ex:wsol-scheme-law).
 - Bounded solutions of $\partial_t u = \mathcal{L} u$ give $\mathbb{E}[f(X_t) \mid \mathcal{C}_s] = u_f(t - s, X_s)$ and uniqueness (@thm:wsol-uniqueness). For continuous uniformly elliptic $a$ and bounded Borel $b$ the problem is well posed (@thm:wsol-stroock-varadhan).
-- A well-posed problem gives a strong Markov family: $\mathbb{P}_x(\theta_\tau X \in A \mid \mathcal{C}_\tau) = \mathbb{P}_{X_\tau}(A)$ (@thm:wsol-strong-markov).
+- A well-posed problem gives a strong Markov family: $\mathbb{P}_x(\tau < \infty, \, \theta_\tau X \in A \mid \mathcal{C}_\tau) = \mathbb{P}_{X_\tau}(A)$ on $\{\tau < \infty\}$ (@thm:wsol-strong-markov).
 - Tanaka's equation has weak solutions and uniqueness in law, but $-X$ solves it with the same $B$, so pathwise uniqueness fails (@prop:wsol-tanaka). On $20000$ paths, $B_1$ has the variance $1.0003$.
 
 ## Symbols

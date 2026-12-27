@@ -18,7 +18,7 @@ const (
 	varSeed     = 61   // the variance of B_1 in Section 6.8
 	schemeSeed  = 62   // ex:wsol-scheme-law and fig:wsol-tightness
 	computeSeed = 63   // exr:wsol-compute
-	genSeed     = 64   // ex:wsol-generator-sample and fig:wsol-generator
+	genSeed     = 65   // ex:wsol-generator-sample and fig:wsol-generator
 )
 
 func TestTanakaPath(t *testing.T) {
