@@ -60,7 +60,7 @@ $$ AB - I = eb \big( -[a, S] + [b, S]S \big) - b[e, S](aI - bS) + KB . $$ {#eq:s
 By @lem:siec-commutator and @prop:fred-ideal all terms on the right sides of @eq:siec-ba and @eq:siec-ab are compact. So $B$ is a regularizer, and $A$ is a Fredholm operator. A range of finite codimension is closed (@lem:fred-closed-range). The operator $K$ is compact, so $aI + bS$ and $A$ have the same index by @thm:fred-index-stable.
 :::
 
-For constants $a$ and $b$ all commutators are 0, and with $K = 0$ we get back $BA = AB = I$.
+For constants $a$ and $b$ all commutators are 0, and with $K = 0$ we get back $BA = AB = I$. In general a compact part is left (@fig:siec-regularizer).
 
 ::: figure fig:siec-regularizer {fig=n24-siec-regularizer width=0.72}
 The operator $A$ and its regularizer $B$. The way there and back is not the identity: a compact part $K_1$ is left.

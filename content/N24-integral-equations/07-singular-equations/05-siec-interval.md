@@ -115,6 +115,8 @@ $$ \int_{-1}^1 \bigg( \sqrt{\frac{1 - t}{1 + t}} + \sqrt{\frac{1 + t}{1 - t}} \b
 If it is 0, put $v = \frac{f}{\sqrt{1 - t^2}} \in \mathcal{L}$. From $\frac{1 + t}{t - x} = \frac{1 + x}{t - x} + 1$ and $\int v = 0$ we get $Tu = T((1 + t)v) = (1 + x) \, Tv$, and @eq:siec-bounded-right becomes the formula in part 4.
 :::
 
+The four kinds of behavior at the ends can be seen in @fig:siec-ends.
+
 ::: figure fig:siec-ends {fig=n24-siec-ends width=0.95}
 Left: three solutions of $T\varphi = 1$. One is bounded at the right end, one at the left end, and one at neither end. No solution is bounded at both ends, since $\int \frac{dt}{\sqrt{1 - t^2}} \ne 0$. Right: for $T\varphi = x$ one solution, $-\sqrt{1 - x^2}$, is bounded at both ends, and all others are bounded at neither end.
 :::

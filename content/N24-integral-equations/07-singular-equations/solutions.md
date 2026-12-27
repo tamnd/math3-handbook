@@ -64,7 +64,7 @@ title: Solutions
 1. By @eq:siec-two-integrals the first way gives $\frac1\pi \int_{-1}^1 \frac{dt}{\sqrt{1 - t^2}} + x \cdot 0 = 1$. The second way gives $T \big( \frac{T_1}{\sqrt{1 - t^2}} \big) = U_0 = 1$.
 2. $t^2 = \frac12 (T_0 + T_2)$, so the transform is $\frac12 U_1 = x$. And $t^3 = \frac14 (3T_1 + T_3)$, so the transform is $\frac14 (3U_0 + U_2) = \frac14 (3 + 4x^2 - 1) = x^2 + \frac12$.
 3. By part 2 and part 1, $T \big( \frac{t^3 - t/2}{\sqrt{1 - t^2}} \big) = x^2$. By part 1 of @thm:siec-finite-hilbert all solutions in $\mathcal{L}$ are
-$$ \varphi(x) = \frac{x^3 - \frac12 x + C}{\sqrt{1 - x^2}} , \qquad C \in \mathbb{C} . $$ {#eq:siec-square-solutions}
+$$ \varphi(x) = \frac{x^3 - \frac12 x + C}{\sqrt{1 - x^2}} , \qquad C \in \mathbb{C} . $$
 :::
 
 ::: solution exr:siec-constant-density
@@ -104,7 +104,7 @@ Both terms are products of a bounded and a compact operator, so they are compact
 ::: solution exr:siec-one-end
 1. For $f = 1$ we need $T \big( \sqrt{\frac{1 + t}{1 - t}} \big) = T \big( \frac{1 + t}{\sqrt{1 - t^2}} \big) = U_{-1} + U_0 = 1$. So $\varphi_1(x) = -\sqrt{\frac{1 - x}{1 + x}}$.
 2. In the same way $T \big( \sqrt{\frac{1 - t}{1 + t}} \big) = -1$, and @eq:siec-bounded-left gives $\varphi_2(x) = \sqrt{\frac{1 + x}{1 - x}}$. All solutions are $\frac{x + C}{\sqrt{1 - x^2}}$, with $C = -1$ and $C = 1$ in the two cases. The integral is $\pi C$, so the solution with the integral 0 is $\frac{x}{\sqrt{1 - x^2}}$.
-3. The numerator in @eq:siec-square-solutions must be 0 at $x = 1$. So $C = -\frac12$, and $x^3 - \frac12 x - \frac12 = (x - 1) \big( x^2 + x + \frac12 \big)$. Hence
+3. By part 3 of @exr:siec-first-density the solutions are $\frac{x^3 - \frac12 x + C}{\sqrt{1 - x^2}}$, and the numerator must be 0 at $x = 1$. So $C = -\frac12$, and $x^3 - \frac12 x - \frac12 = (x - 1) \big( x^2 + x + \frac12 \big)$. Hence
 $$ \varphi_1(x) = -\sqrt{\frac{1 - x}{1 + x}} \, \Big( x^2 + x + \frac12 \Big) . $$
 4. The condition @eq:siec-both-ends is $\int_{-1}^1 \frac{t^2 + c}{\sqrt{1 - t^2}} \, dt = \pi \big( \frac12 + c \big) = 0$, so $c = -\frac12$. The solutions for this $c$ are $\frac{x^3 - x + C}{\sqrt{1 - x^2}}$. With $C = 0$ we get $\varphi(x) = -x\sqrt{1 - x^2}$. This agrees with the second formula of @eq:siec-chebyshev for $n = 2$, since $x^2 - \frac12 = \frac12 T_2$ and $x = \frac12 U_1$.
 :::
@@ -128,7 +128,7 @@ $$ C_L = 2\int_0^\pi (1 + \cos\theta) \Big( \alpha - \sum_{n \ge 0} c_n \cos n\t
 2. The element of length is $ds = \sqrt{a^2\sin^2 t + b^2\cos^2 t} \, dt$. So the charge $\psi_0 \, ds$ is $\frac{dt}{2\pi}$, on the upper half ($0 < t < \pi$) and on the lower half. With $|dx| = a\sin t \, dt = \sqrt{a^2 - x^2} \, dt$ the two halves together give the density
 $$ 2 \cdot \frac{1}{2\pi\sqrt{a^2 - x^2}} = \frac{1}{\pi\sqrt{a^2 - x^2}} . $$
 It does not depend on $b$, and it is the equilibrium density of the interval $[-a, a]$.
-3. Here $a = 2$, and the capacity is $\frac{2 + b}{2} = 1 + \frac b2 \ne 1$. So $S_0\psi = 1$ has exactly one solution, for each $b > 0$. With $V = -\frac{1}{2\pi} \log \big( 1 + \frac b2 \big)$ it is $\psi = \frac{\psi_0}{V}$. Its total charge is $\frac1V = -\frac{2\pi}{\log(1 + b/2)}$, which is about $-\frac{4\pi}{b}$ for a small $b$. The equation of the thin strip is uniquely solvable but close to one that is not, and its solution is very large.
+3. Here $a = 2$, and the capacity is $\frac{2 + b}{2} = 1 + \frac b2 \ne 1$. So $S_0\psi = 1$ has exactly one solution, for each $b > 0$. With $V = -\frac{1}{2\pi} \log \big( 1 + \frac b2 \big)$ it is $\psi = \frac{\psi_0}{V}$. Its total charge is $\frac1V = -\frac{2\pi}{\log(1 + b/2)}$, which is about $-\frac{4\pi}{b}$ for a small $b$. The equation of the thin strip is uniquely solvable but close to one that is not, and its solution is large.
 :::
 
 ::: solution exr:siec-finite-end
@@ -178,8 +178,8 @@ Since $a > 0$, the substitution is smooth, and $\chi$ may again grow like an inv
 *Even densities.* By part 3 they are the solutions of Symm's equation on an interval of the length $b^2 - a^2$. For $b^2 - a^2 \ne 4$ there is exactly one for each even $f$ in question, and for $f = 0$ it is 0. For $b^2 - a^2 = 4$ the null space has the dimension 1, and for $f = 1$ there is no solution.
 
 *Odd densities.* The equation is
-$$ \frac1\pi \int_a^b \log\frac{x + t}{|x - t|} \, \varphi(t) \, dt = f(x) \qquad (a \le x \le b) . $$ {#eq:siec-odd-pieces}
-The derivative of the kernel with respect to $x$ is $\frac{1}{x + t} + \frac{1}{t - x} = \frac{2t}{t^2 - x^2}$. With $s = t^2$ and $\omega(s) = \varphi(\sqrt s)$, @eq:siec-log-derivative shows that the derivative of the left side at $x$ is $\frac1\pi \operatorname{PV} \int_{a^2}^{b^2} \frac{\omega(s)}{s - x^2} \, ds$. So for $f = 0$ @thm:siec-finite-hilbert on the interval $[a^2, b^2]$ gives $\omega(s) = C\omega_0(s)$ with $\omega_0(s) = \frac{1}{\sqrt{(s - a^2)(b^2 - s)}}$. For this density the left side of @eq:siec-odd-pieces is a constant. It is $C$ times a positive number, since $\frac{x + t}{|x - t|} > 1$. So $C = 0$, and there is at most one odd solution for each size. For $f(x) = x$ the derivative is 1, and $\omega(s) = \big( s - \frac{a^2 + b^2}{2} + C \big) \omega_0(s)$ gives it for each $C$. The left side is then $x$ plus a constant, and one $C$ makes the constant 0. So there is an odd solution for each size.
+$$ \frac1\pi \int_a^b \log\frac{x + t}{|x - t|} \, \varphi(t) \, dt = f(x) \qquad (a \le x \le b) . $$
+The derivative of the kernel with respect to $x$ is $\frac{1}{x + t} + \frac{1}{t - x} = \frac{2t}{t^2 - x^2}$. With $s = t^2$ and $\omega(s) = \varphi(\sqrt s)$, @eq:siec-log-derivative shows that the derivative of the left side at $x$ is $\frac1\pi \operatorname{PV} \int_{a^2}^{b^2} \frac{\omega(s)}{s - x^2} \, ds$. So for $f = 0$ @thm:siec-finite-hilbert on the interval $[a^2, b^2]$ gives $\omega(s) = C\omega_0(s)$ with $\omega_0(s) = \frac{1}{\sqrt{(s - a^2)(b^2 - s)}}$. For this density the left side of the equation is a constant. It is $C$ times a positive number, since $\frac{x + t}{|x - t|} > 1$. So $C = 0$, and there is at most one odd solution for each size. For $f(x) = x$ the derivative is 1, and $\omega(s) = \big( s - \frac{a^2 + b^2}{2} + C \big) \omega_0(s)$ gives it for each $C$. The left side is then $x$ plus a constant, and one $C$ makes the constant 0. So there is an odd solution for each size.
 
 Together: for $b^2 - a^2 \ne 4$ both equations have exactly one solution. For $b^2 - a^2 = 4$ the equation with $f = 1$ has none. The equation with $f(x) = x$ still has solutions, and we can add each multiple of the even density in the null space. For $a = q$ and $b = q\sqrt5$ the program gives the total charge for $f = 1$:
 

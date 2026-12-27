@@ -60,7 +60,7 @@ In contrast to the logarithm there is no exceptional length here, and in contras
 
 ## Three operators
 
-The three kernels of the last sections belong together. Write $N\varphi$ for the left side of @eq:siec-hypersingular-equation. For functions in $\mathcal{D}$ we have
+The three kernels of the last sections belong together (@fig:siec-map). Write $N\varphi$ for the left side of @eq:siec-hypersingular-equation. For functions in $\mathcal{D}$ we have
 $$ \frac{d}{dx} L = T , \qquad \frac{d}{dx} T = N , \qquad T = L \, \frac{d}{dx} , \qquad N = T \, \frac{d}{dx} . $$ {#eq:siec-three}
 The first equation is part 2 of @prop:siec-log-chebyshev, and the second and the fourth are part 1 above. For the third one integrate $\frac{\varphi(t)}{t - x}$ by parts, with the antiderivative $\log|t - x|$.
 
@@ -81,7 +81,7 @@ The operators $L$, $T$ and $N$. The derivative $\frac{d}{dx}$ joins them on the 
 ::: example ex:siec-crack (Constant pressure)
 The stress on the faces is $-p$. By @eq:siec-stress and @eq:siec-finite-part-derivative the opening $\delta$ solves $\kappa N\delta = -p$. For a constant $p$ we use $U_0 = 1$ and $N\sqrt{1 - x^2} = -1$:
 $$ \delta(x) = \frac p\kappa \sqrt{1 - x^2} . $$ {#eq:siec-opening-shape}
-The crack opens to an ellipse. For $x > 1$ the formula @eq:siec-stress has no singularity. By @eq:plem-root the integral $\frac1\pi \int_{-1}^1 \frac{\sqrt{1 - t^2}}{t - x} \, dt$ is $\sqrt{x^2 - 1} - x$ there. Its derivative is $\frac1\pi \int \frac{\sqrt{1 - t^2}}{(t - x)^2} \, dt$. So
+The crack opens to an ellipse (@fig:siec-crack). For $x > 1$ the formula @eq:siec-stress has no singularity. By @eq:plem-root the integral $\frac1\pi \int_{-1}^1 \frac{\sqrt{1 - t^2}}{t - x} \, dt$ is $\sqrt{x^2 - 1} - x$ there. Its derivative is $\frac1\pi \int \frac{\sqrt{1 - t^2}}{(t - x)^2} \, dt$. So
 $$ \sigma(x) = p \, \Big( \frac{x}{\sqrt{x^2 - 1}} - 1 \Big) , \qquad \sigma(1 + d) = \frac{p}{\sqrt{2d}} + O(1) \quad (d \to 0+) . $$ {#eq:siec-stress-ahead}
 :::
 

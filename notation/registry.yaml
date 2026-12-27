@@ -19246,3 +19246,7 @@ symbols:
     meaning: 'the finite part of a divergent integral with the kernel 1/(t - x)^2'
     concept: finite-part-integral
     volume: N24
+  - latex: '\mathcal{H}h'
+    meaning: 'the operator with the Hilbert kernel 1/(2\pi) \cot((\sigma - s)/2), applied to a periodic function h'
+    concept: hilbert-kernel-circle
+    volume: N24

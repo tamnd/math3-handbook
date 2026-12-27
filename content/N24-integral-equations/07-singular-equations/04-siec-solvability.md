@@ -64,7 +64,7 @@ Let $0 < \alpha < 1$, let $a, b, f \in C^\alpha(\Gamma)$ with $a(t)^2 \ne b(t)^2
 :::
 
 ::: proof
-The regularizer turns the equation into $\varphi = Bf - E\varphi$, where $E$ is an integral operator. The plan has four steps: the kernel of $E$ has a weak singularity; so $\varphi$ is bounded; so $\varphi$ is Hölder continuous with a small exponent; and then the exponent increases to the one in the proposition. In this proof $M$ is a number that does not depend on $t$, $\tau$ and $\varphi$, and may be another one at each place.
+The regularizer turns the equation into $\varphi = Bf - E\varphi$, where $E$ is an integral operator. The plan has four steps. The kernel of $E$ has a weak singularity. So $\varphi$ is bounded, and then it is Hölder continuous with a small exponent. At the end the exponent increases to the one in the proposition. In this proof $M$ is a number that does not depend on $t$, $\tau$ and $\varphi$. It may be another one at each place.
 
 *Step 1. The equation.* By @eq:siec-ba, $\varphi = Bf - eb \big( [a, S] + [b, S]S \big)\varphi - BK\varphi$. Since $S^2 = I$, we have $[b, S]S = b - SbS = -S[b, S]$. With $B = e(aI - bS)$ this gives
 $$ \varphi = Bf - E\varphi , \qquad E = eb \, [a, S] + ea K - eb \, SL , \qquad L = [b, S] + K . $$ {#eq:siec-improve}

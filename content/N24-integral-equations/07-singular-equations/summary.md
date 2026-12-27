@@ -28,11 +28,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\alpha$, $U$ | in the wing problem, the angle of the plate and the speed of the stream; $\alpha$ is a Hölder exponent elsewhere | @sec:siec-opening |
+| $\alpha$ | in the wing problem, the angle between the plate and the stream, which has the speed $U$; elsewhere a Hölder exponent | @sec:siec-opening |
 | $\gamma(x)$ | the strength of the vortex sheet on the wing | @sec:siec-opening |
 | $C_L$ | the lift coefficient | @sec:siec-opening |
 | $S$ | the singular Cauchy operator of Chapter 6, with $S^2 = I$ on a closed curve | @sec:siec-constant |
-| $\mathcal{H}$, $M$ | the operator with the kernel $\frac{1}{2\pi}\cot\frac{\sigma - s}{2}$, and the mean over a period | @sec:siec-constant |
+| $\mathcal{H}h$, $M$ | the operator with the kernel $\frac{1}{2\pi}\cot\frac{\sigma - s}{2}$ applied to $h$, and the mean of a function over a period | @sec:siec-constant |
 | $[a, S]$ | the commutator $aS - Sa$ | @sec:siec-regularizer |
 | $K$, $k$ | an integral operator and its kernel with a weak singularity | @sec:siec-regularizer |
 | $A$, $B$ | the operator $aI + bS + K$ and its regularizer | @sec:siec-regularizer |
