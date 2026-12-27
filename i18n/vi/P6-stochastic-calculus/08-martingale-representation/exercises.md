@@ -19,7 +19,7 @@ Cho $f$ là một hàm sơ cấp đối xứng bậc $2$ như trong @eq:mrep-ele
 :::
 
 ::: exercise exr:mrep-hermite-four {level=1}
-Tìm $\mathrm{He}_4$ từ @eq:mrep-hermite-recurrence, kiểm tra rằng $\mathbb{E} \mathrm{He}_4(B_1)^2 = 24$ bằng các mômen $\mathbb{E} B_1^{2k} = (2k - 1)!!$, và chứng tỏ rằng các không điểm của $\mathrm{He}_4$ là $\pm \sqrt{3 \pm \sqrt 6}$.
+Tìm $\mathrm{He}_4$ từ @eq:mrep-hermite-recurrence, kiểm tra đẳng thức $\mathbb{E} \mathrm{He}_4(B_1)^2 = 24$ nhờ các mômen $\mathbb{E} B_1^{2k} = (2k - 1)!!$, và chứng tỏ rằng các không điểm của $\mathrm{He}_4$ là $\pm \sqrt{3 \pm \sqrt 6}$.
 :::
 
 ::: exercise exr:mrep-fourth {level=2}
@@ -59,11 +59,11 @@ Trong @ex:mrep-larger, hãy chứng tỏ rằng mọi $F \in L^2(\mathcal{G}_2)$
 ::: exercise exr:mrep-maximum {level=3}
 Đặt $S_t = \max_{u \le t} B_u$. Theo nguyên lý phản xạ, $\mathbb{P}(\max_{u \le r} W_u > y) = 2 \mathbb{P}(W_r > y)$ với một chuyển động Brown $W$ và $y \ge 0$. Hãy chứng tỏ rằng
 $$ \mathbb{E}[S_1 \mid \mathcal{F}_t] = S_t + \int_{S_t - B_t}^\infty 2 \Big( 1 - \Phi \Big( \frac{y}{\sqrt{1 - t}} \Big) \Big) \, dy , $$
-và hàm dưới dấu tích phân của $S_1$ trong @eq:mrep-ito là $H_t = 2 (1 - \Phi((S_t - B_t)/\sqrt{1 - t}))$. Vì sao quá trình tăng $S$ không để lại số hạng nào?
+và rằng hàm dưới dấu tích phân của $S_1$ trong @eq:mrep-ito là $H_t = 2 (1 - \Phi((S_t - B_t)/\sqrt{1 - t}))$. Vì sao quá trình tăng $S$ không để lại số hạng nào?
 :::
 
 ::: exercise exr:mrep-cube-chaos {level=3}
-Tìm các khai triển hỗn loạn Wiener của $B_1^3$ và $B_1^4$ trên $[0, 1]$, và kiểm tra $\mathbb{E} B_1^6 = 15$ và $\operatorname{Var} B_1^4 = 96$ bằng @eq:mrep-chaos. Tìm lại hàm dưới dấu tích phân của @eq:mrep-cube từ khai triển của $B_1^3$.
+Tìm các khai triển hỗn loạn Wiener của $B_1^3$ và $B_1^4$ trên $[0, 1]$, và kiểm tra $\mathbb{E} B_1^6 = 15$ và $\operatorname{Var} B_1^4 = 96$ nhờ @eq:mrep-chaos. Tìm lại hàm dưới dấu tích phân của @eq:mrep-cube từ khai triển của $B_1^3$.
 :::
 
 ::: exercise exr:mrep-product-rule {level=3}
@@ -71,7 +71,7 @@ Cho $F$ và $G$ là các biến trụ. Chứng tỏ rằng $F G$ là biến tr�
 :::
 
 ::: exercise exr:mrep-ou {level=4}
-Với $F = g(B_1)$, trong đó $g$ tăng không quá mức đa thức, và $u \ge 0$, đặt $P_u F = \int_{\mathbb{R}} g(e^{-u} B_1 + \sqrt{1 - e^{-2u}} \, y) \, \varphi(y) \, dy$, là nửa nhóm Ornstein-Uhlenbeck. Hãy chứng tỏ rằng $P_u \mathrm{He}_n(B_1) = e^{-n u} \mathrm{He}_n(B_1)$, bằng hàm sinh của các đa thức Hermite. Tiếp theo, cho $B'$ là một chuyển động Brown độc lập với $B$. Cho $F = \exp(X_T - V_T/2)$ với $X = \int f \, dB$ và $f$ là một hàm bậc thang. Gọi $P_u F$ là trung bình theo $B'$ của $F$ được tính từ quỹ đạo $e^{-u} B + \sqrt{1 - e^{-2u}} \, B'$ thay cho $B$. Hãy chứng tỏ rằng $P_u F = \sum_n e^{-n u} I_n(f^{\otimes n})/n!$, tức là $P_u$ nhân hỗn loạn Wiener bậc $n$ với $e^{-n u}$.
+Với $F = g(B_1)$, trong đó $g$ tăng không quá mức đa thức, và $u \ge 0$, đặt $P_u F = \int_{\mathbb{R}} g(e^{-u} B_1 + \sqrt{1 - e^{-2u}} \, y) \, \varphi(y) \, dy$, là nửa nhóm Ornstein-Uhlenbeck. Hãy chứng tỏ rằng $P_u \mathrm{He}_n(B_1) = e^{-n u} \mathrm{He}_n(B_1)$, nhờ hàm sinh của các đa thức Hermite. Tiếp theo, cho $B'$ là một chuyển động Brown độc lập với $B$. Cho $F = \exp(X_T - V_T/2)$ với $X = \int f \, dB$ và $f$ là một hàm bậc thang. Gọi $P_u F$ là trung bình theo $B'$ của $F$ được tính từ quỹ đạo $e^{-u} B + \sqrt{1 - e^{-2u}} \, B'$ thay cho $B$. Hãy chứng tỏ rằng $P_u F = \sum_n e^{-n u} I_n(f^{\otimes n})/n!$, tức là $P_u$ nhân hỗn loạn Wiener bậc $n$ với $e^{-n u}$.
 :::
 
 ::: exercise exr:mrep-compute {level=2 compute=true}
@@ -85,6 +85,6 @@ Trong Mathlib, `Polynomial.hermite n` là đa thức Hermite của xác suất $
 ## Cùng trao đổi
 
 - Chứng minh của @thm:mrep-ito không cho cách nào để tìm hàm dưới dấu tích phân. Những chứng minh nào trong chương này dựng được nó?
-- Trong một thị trường được dẫn dắt bởi một chuyển động Brown, một quyền lợi tài chính bằng một hằng số cộng với một tích phân có thể được sao chép bằng giao dịch. @ex:mrep-larger nói gì về một quyền lợi mà giá không nhìn thấy?
+- Trong một thị trường được dẫn động bởi một chuyển động Brown, một quyền lợi tài chính bằng một hằng số cộng với một tích phân có thể được sao chép bằng giao dịch. @ex:mrep-larger nói gì về một quyền lợi tài chính mà giá không phản ánh?
 - Khai triển hỗn loạn Wiener giống như một chuỗi Fourier. Cái gì đóng vai trò của tần số?
 - Dự án: dùng `Conditional` trong `examples/P6/representation` để ước lượng hàm dưới dấu tích phân của $F = \cos(B_1)$ dọc theo một quỹ đạo, và so sánh các tổng trái của nó với $\cos(B_1) - e^{-1/2}$.
