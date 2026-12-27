@@ -40,7 +40,7 @@ $$ W_\sigma = \Phi \, T(a) \, \Phi^{-1} . $$ {#eq:gkrn-equivalence}
 
 Let $n \ge 0$. Then
 $$ (U z^n)(\omega) = \frac{1}{\sqrt\pi} \, \frac{1}{\omega + i} \, \Big( \frac{\omega - i}{\omega + i} \Big)^n . $$ {#eq:gkrn-laguerre}
-For $n = 0$ this is a multiple of the transform of the function $e^{-x}$ on $(0, \infty)$, because $\int_0^\infty e^{-x + i\omega x} \, dx = \frac{1}{1 - i\omega} = \frac{i}{\omega + i}$. Multiplication by $t(\omega)$ on the side of the transforms is the operator $u \mapsto u - 2\int_0^x e^{-(x-y)} u(y) \, dy$ on $L^2(0, \infty)$, see @eq:whop-shifts. The result is again 0 on $(-\infty, 0)$. So $U z^n \in \mathcal{F} L^2(0, \infty)$ for all $n \ge 0$. This space is closed and the powers $z^n$, $n \ge 0$, span $H^2$, so $U H^2 \subseteq \mathcal{F} L^2(0, \infty)$.
+For $n = 0$ this is a multiple of the transform of the function $e^{-x}$ on $(0, \infty)$, because $\int_0^\infty e^{-x + i\omega x} \, dx = \frac{1}{1 - i\omega} = \frac{i}{\omega + i}$. Now $t(\omega) = 1 - 2 \, \frac{i}{\omega + i}$, and the transform of a convolution is a product. So for $u \in L^2(0, \infty)$ the product of $t$ and $\mathcal{F}u$ is the transform of the function $u(x) - 2\int_0^x e^{-(x-y)} u(y) \, dy$. This is the first operator of @eq:whop-shifts. The new function is again 0 on $(-\infty, 0)$. So $U z^n \in \mathcal{F} L^2(0, \infty)$ for all $n \ge 0$. This space is closed and the powers $z^n$, $n \ge 0$, span $H^2$, so $U H^2 \subseteq \mathcal{F} L^2(0, \infty)$.
 
 Let $n \ge 1$. On the real line
 $$ (U z^{-n})(\omega) = \frac{1}{\sqrt\pi} \, \frac{(\omega + i)^{n-1}}{(\omega - i)^n} = \overline{(U z^{n-1})(\omega)} . $$

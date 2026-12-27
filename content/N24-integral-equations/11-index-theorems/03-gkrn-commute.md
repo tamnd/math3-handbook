@@ -6,7 +6,7 @@ By @prop:tplz-product the operators $T(ab)$ and $T(a) T(b)$ are in general diffe
 
 ## The error is compact
 
-Recall $T(a) f = P(af)$ and $H(a) f = P(a \cdot Jf)$ for $f \in H^2$, where $P$ is the projection of $L^2(\mathbb{T})$ onto $H^2$ and $(Jf)(z) = z^{-1} f(z^{-1})$. The operator $J$ sends $z^k$ to $z^{-1-k}$. So $J^2 = I$ and $I - P = JPJ$. On the unit circle the singular Cauchy operator $S$ is $+1$ on $H^2$ and $-1$ on the span of the negative powers (@eq:plem-circle). So $S = 2P - I$.
+Recall $T(a) f = P(af)$ and $H(a) f = P(a \cdot Jf)$ for $f \in H^2$, where $P$ is the projection of $L^2(\mathbb{T})$ onto $H^2$ and $(Jf)(z) = z^{-1} f(z^{-1})$. The operator $J$ sends $z^k$ to $z^{-1-k}$. So $J^2 = I$ and $I - P = JPJ$. Let $S = 2P - I$. This operator is $+1$ on $H^2$ and $-1$ on the negative powers of $z$. By @eq:plem-circle it is the singular Cauchy operator of the unit circle.
 
 ::: proposition prop:gkrn-semicommutator (Products up to compact operators) {lean="none: the library has no Toeplitz and no Hankel operators"}
 Let $a, b \in L^\infty(\mathbb{T})$.
