@@ -22,12 +22,12 @@ Các dung lượng của @sec:hofr-capacities chỉ thấy trục nhỏ hơn, n�
 
 ## Các danh sách dung lượng
 
-Với $a, b > 0$ cho $N(a, b) = (N_0, N_1, N_2, \dots)$ là các số $ia + jb$ với các số nguyên $i, j \ge 0$, theo thứ tự tăng dần và có lặp lại. Vậy $N(1, 1) = (0, 1, 1, 2, 2, 2, 3, \dots)$, trong đó mỗi $d$ xuất hiện $d + 1$ lần. Hutchings định nghĩa một dãy các bất biến symplectic của các miền trong $\mathbb{R}^4$, gọi là các dung lượng ECH, chúng đơn điệu dưới các phép nhúng. Với ellipsoid $E(a, b)$ chúng là các số $N_k(a, b)$ [@hutchings2011]. McDuff chứng minh rằng các số này quyết định câu hỏi đối với các ellipsoid [@mcduff2011]. Theo ký hiệu của ta, hai kết quả này cho
+Với $a, b > 0$ cho $N(a, b) = (N_0, N_1, N_2, \dots)$ là các số $ia + jb$ với các số nguyên $i, j \ge 0$, theo thứ tự tăng dần và có lặp lại. Vậy $N(1, 1) = (0, 1, 1, 2, 2, 2, 3, \dots)$, trong đó mỗi $d$ xuất hiện $d + 1$ lần. Hutchings định nghĩa một dãy các bất biến symplectic của các miền trong $\mathbb{R}^4$, gọi là các dung lượng ECH, vốn đơn điệu dưới các phép nhúng. Với ellipsoid $E(a, b)$ chúng là các số $N_k(a, b)$ [@hutchings2011]. McDuff chứng minh rằng các số này quyết định câu hỏi đối với các ellipsoid [@mcduff2011]. Theo ký hiệu của ta, hai kết quả này cho
 $$ s(a) = \sup_{k \ge 1} \frac{N_k(1, a)}{N_k(1, 1)} . $$ {#eq:hofr-ech}
 Ta chỉ dùng bất đẳng thức $\ge$. Đó là tính đơn điệu của các dung lượng ECH, cùng với $N_k(\mu, \mu) = \mu N_k(1, 1)$.
 
 ::: example ex:hofr-first-step (Bậc đầu tiên)
-Cho $1 \le a \le 2$. Danh sách $N(1, a)$ bắt đầu bằng $0, 1, a$, nên $N_2(1, a) = a$, trong khi $N_2(1, 1) = 1$. Vậy $s(a) \ge a$, và phép bao hàm cho $s(a) = a$. Với $2 \le a \le 4$ số hạng $k = 2$ cho $s(a) \ge 2$. Vậy $E(1, 3)$ không nhúng được vào một hình cầu có dung lượng nhỏ hơn $2$, mặc dù thể tích cho phép $\sqrt3 = 1.732$. Hình cầu $E(2, 2)$ không chứa $E(1, 3)$. Việc có một phép nhúng vào hình cầu này với $a \le 4$ là một phần của định lý dưới đây.
+Cho $1 \le a \le 2$. Danh sách $N(1, a)$ bắt đầu bằng $0, 1, a$, nên $N_2(1, a) = a$, trong khi $N_2(1, 1) = 1$. Vậy $s(a) \ge a$, và quan hệ bao hàm cho $s(a) = a$. Với $2 \le a \le 4$ số hạng $k = 2$ cho $s(a) \ge 2$. Vậy $E(1, 3)$ không nhúng được vào một hình cầu có dung lượng nhỏ hơn $2$, mặc dù thể tích cho phép $\sqrt3 = 1.732$. Hình cầu $E(2, 2)$ không chứa $E(1, 3)$. Việc có một phép nhúng vào hình cầu này với $a \le 4$ là một phần của định lý dưới đây.
 :::
 
 ## Cầu thang
@@ -90,10 +90,10 @@ Trên máy thử nghiệm của chúng tôi, $K = 4000$ cho các giá trị chí
 (a) Hàm $s$ trên $[1, 7]$ theo @thm:hofr-staircase, nét liền, cận theo thể tích $\sqrt a$, nét đứt, và các cận dưới từ @eq:hofr-ech với $K = 4000$ trên $[7, 9]$, các chấm. Một số chấm nằm dưới đường cong nét đứt, ở đó thể tích cho cận tốt hơn. (b) Phần $6 \le a \le 7$, với các góc $a_2 = 6.25$, $a_3 = 6.76$ và $a_4 = 6.84$ và một đường thẳng đứng chấm chấm tại $\tau^4$.
 :::
 
-Trong @sec:hofr-capacities, @ex:hofr-ellipsoid-2-12 cho giá trị $5$ với $E(2, 12) = \sqrt2\,E(1, 6)$. Hệ số $\sqrt2$ làm mọi diện tích tăng gấp đôi, nên giá trị này là $2s(6) = 2 \cdot \frac52$. Ở các số chiều cao hơn người ta biết ít hơn nhiều, và @sec:hofr-viterbo trở lại câu hỏi tổng quát về việc một dung lượng so với thể tích thì như thế nào.
+Trong @sec:hofr-capacities, @ex:hofr-ellipsoid-2-12 cho giá trị $5$ với $E(2, 12) = \sqrt2\,E(1, 6)$. Hệ số $\sqrt2$ làm mọi diện tích tăng gấp đôi, nên giá trị này là $2s(6) = 2 \cdot \frac52$. Ở các số chiều cao hơn người ta biết ít hơn nhiều, và @sec:hofr-viterbo trở lại câu hỏi tổng quát về việc so sánh một dung lượng với thể tích.
 
 ::: check chk:hofr-staircase
 1. Viết $N(1, 4)$ đến $N_6$, và tìm $N_5(1, a)/N_5(1, 1)$ với $4 \le a \le 5$.
 2. Kiểm tra rằng $\frac13(\tau^4 + 1) = \tau^2 = \sqrt{a_\infty}$, trong đó $a_\infty = \lim a_n$.
-3. $s$ có liên tục tại $a = 2$ không? Nó có khả vi tại đó không?
+3. Hàm $s$ có liên tục tại $a = 2$ không? Nó có khả vi tại đó không?
 :::

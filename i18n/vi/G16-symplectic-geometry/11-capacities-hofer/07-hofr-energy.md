@@ -43,7 +43,7 @@ Một điểm của hình cầu với tọa độ $p_1$ có $|q_1| < c$. Vậy $
 @fig:hofr-displace cho thấy phép trượt trong mặt phẳng của $(q_1, p_1)$. Đĩa di chuyển sang phải, và mỗi dây cung nằm ngang di chuyển một đoạn bằng hai lần nửa dây cung của một đĩa hơi lớn hơn.
 
 ::: figure fig:hofr-displace {fig=g16-hofr-displace width=0.95}
-(a) Đĩa $q^2 + p^2 < 1$, màu xám, và ảnh của nó dưới phép trượt $(q, p) \mapsto (q + f'(p), p)$ với $r_1 = 1.1$, được vẽ đường viền. Ảnh nằm ở bên phải đĩa. (b) Các hàm $f'$, nét đứt, và $f$, nét liền, trên khoảng $-1.2 \le p \le 1.2$. Giá trị lớn nhất của $f$ nhỏ hơn $\pi r_1^2$ một chút.
+(a) Đĩa $q^2 + p^2 < 1$, màu xám, và ảnh của nó dưới phép trượt $(q, p) \mapsto (q + f'(p), p)$ với $r_1 = 1.1$, được vẽ bằng đường viền. Ảnh nằm ở bên phải đĩa. (b) Các hàm $f'$, nét đứt, và $f$, nét liền, trên khoảng $-1.2 \le p \le 1.2$. Giá trị lớn nhất của $f$ nhỏ hơn $\pi r_1^2$ một chút.
 :::
 
 ## Hai diện tích bằng nhau

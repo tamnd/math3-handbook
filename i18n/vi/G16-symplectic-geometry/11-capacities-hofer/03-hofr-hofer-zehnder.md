@@ -18,7 +18,7 @@ Cho $U \subseteq M$ là tập mở. Một hàm trơn $H \colon M \to \mathbb{R}$
 1. Giá của $H$ là compact và nằm trong $U$.
 2. $0 \le H \le m(H)$, trong đó $m(H) = \max H$.
 3. $H = m(H)$ trên một tập mở khác rỗng, và $H = 0$ trên một tập con mở khác rỗng của $U$.
-4. Mỗi nghiệm $x$ của $x' = X_H(x)$ với $x(T) = x(0)$ cho một $T \in (0, 1]$ nào đó là hằng.
+4. Nếu một nghiệm $x$ của $x' = X_H(x)$ có $x(T) = x(0)$ với một $T \in (0, 1]$ nào đó, thì nghiệm đó là hằng.
 
 **Dung lượng Hofer-Zehnder** của $U$ là $c_{HZ}(U) = \sup\{ m(H) : H \text{ chấp nhận được đối với } U \}$, với $\sup \emptyset = 0$. Với một tập tùy ý $A \subseteq M$, cho $c_{HZ}(A)$ là cận dưới đúng của $c_{HZ}(U)$ trên mọi tập mở $U \supseteq A$.
 :::
@@ -28,7 +28,7 @@ Cho $U \subseteq M$ là tập mở. Một hàm trơn $H \colon M \to \mathbb{R}$
 Vậy một dung lượng lớn có nghĩa là các hàm có dao độ lớn vẫn có thể có các quỹ đạo chậm. Ngược lại, mọi hàm vượt quá dung lượng đều có một quỹ đạo nhanh:
 
 ::: corollary cor:hofr-fast-orbit (Các hàm vượt quá dung lượng) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
-Cho $U \subseteq M$ là tập mở, và cho $H$ thỏa mãn các điều kiện từ 1 đến 3 của @def:hofr-hz-capacity với $m(H) > c_{HZ}(U)$. Khi đó $H$ có một nghiệm $x$ với $x(T) = x(0)$ cho một $T \in (0, 1]$ nào đó mà không phải là hằng.
+Cho $U \subseteq M$ là tập mở, và cho $H$ thỏa mãn các điều kiện từ 1 đến 3 của @def:hofr-hz-capacity với $m(H) > c_{HZ}(U)$. Khi đó $H$ có một nghiệm $x$ không phải là hằng với $x(T) = x(0)$ cho một $T \in (0, 1]$ nào đó.
 :::
 
 ::: proof
@@ -44,7 +44,7 @@ Cho $(M, \omega)$ và $(N, \sigma)$ là các đa tạp symplectic có số chi�
 ::: proof
 Cho $H$ chấp nhận được đối với $U$, với giá compact $S \subseteq U$. Đạo hàm của $\varphi$ khả nghịch, vì $\varphi^*\sigma = \omega$ không suy biến. Vậy $\varphi(U)$ là mở, và $\varphi^{-1} \colon \varphi(U) \to U$ là trơn. Đặt $K = H \circ \varphi^{-1}$ trên $\varphi(U)$ và $K = 0$ trên $N \setminus \varphi(S)$. Tập $\varphi(S)$ là compact và do đó đóng. Hai tập mở này phủ $N$, và trên giao của chúng cả hai định nghĩa đều cho $0$. Vậy $K$ là trơn.
 
-Các điều kiện từ 1 đến 3 đúng với $K$ và $V$. Giá của $K$ là $\varphi(S) \subseteq V$. Các giá trị và giá trị lớn nhất là của $H$, và các tập mở mà trên đó $H = m(H)$ và $H = 0$ có ảnh là các tập mở. Với điều kiện 4, cho $y$ là một nghiệm của $y' = X_K(y)$ với $y(T) = y(0)$, $0 < T \le 1$, và giả sử $y$ không phải là hằng. Trường $X_K$ bằng $0$ trên tập mở $N \setminus \varphi(S)$. Vậy một nghiệm đi qua một điểm của tập này là hằng, và $y$ ở lại trong $\varphi(S)$. Phép tính ở @eq:hflw-transport trên $\varphi(U)$ cho $\varphi_*X_H = X_K$. Vậy $x = \varphi^{-1} \circ y$ là nghiệm của $x' = X_H(x)$, với $x(T) = x(0)$, và nó không phải là hằng. Điều này không thể xảy ra, vì $H$ chấp nhận được. Vậy $K$ chấp nhận được đối với $V$ với $m(K) = m(H)$.
+Các điều kiện từ 1 đến 3 đúng với $K$ và $V$. Giá của $K$ là $\varphi(S) \subseteq V$. Hàm này có cùng các giá trị và cùng giá trị lớn nhất với $H$, và các tập mở mà trên đó $H = m(H)$ và $H = 0$ có ảnh là các tập mở. Với điều kiện 4, cho $y$ là một nghiệm của $y' = X_K(y)$ với $y(T) = y(0)$, $0 < T \le 1$, và giả sử $y$ không phải là hằng. Trường $X_K$ bằng $0$ trên tập mở $N \setminus \varphi(S)$. Vậy một nghiệm đi qua một điểm của tập này là hằng, và $y$ ở lại trong $\varphi(S)$. Phép tính ở @eq:hflw-transport trên $\varphi(U)$ cho $\varphi_*X_H = X_K$. Vậy $x = \varphi^{-1} \circ y$ là nghiệm của $x' = X_H(x)$, với $x(T) = x(0)$, và nó không phải là hằng. Điều này không thể xảy ra, vì $H$ chấp nhận được. Vậy $K$ chấp nhận được đối với $V$ với $m(K) = m(H)$.
 :::
 
 Nói riêng $c_{HZ}(U) \le c_{HZ}(V)$ nếu $U \subseteq V$. Vậy với một tập mở $A$, cận dưới đúng của @def:hofr-hz-capacity đạt được tại $U = A$, và hai định nghĩa trùng nhau.
@@ -79,5 +79,5 @@ Theo @prop:hofr-ellipsoid dung lượng của Hofer và Zehnder của $E(a, b)$ 
 ::: check chk:hofr-hofer-zehnder
 1. Cho $n = 1$ và $H(z) = g(\pi|z|^2)$ với $g(u) = \frac12(2 - u)$ với $u$ gần $1$. Tìm chu kỳ nhỏ nhất của quỹ đạo của $H$ trên đường tròn $\pi|z|^2 = 1$.
 2. Chứng tỏ rằng $c_{HZ}(U) \ge c_{HZ}(V)$ sai với $U = B^2(1)$ và $V = B^2(2)$, và tìm cả hai số.
-3. Điều kiện nào của @def:hofr-hz-capacity sai với hàm $H = 1$ trên một mặt đóng?
+3. Điều kiện nào của @def:hofr-hz-capacity không được thỏa mãn với hàm $H = 1$ trên một mặt đóng?
 :::

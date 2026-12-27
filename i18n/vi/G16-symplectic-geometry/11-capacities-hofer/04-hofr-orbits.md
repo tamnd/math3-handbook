@@ -8,11 +8,11 @@ reviewed_by: ""
 
 Một dung lượng chặn giá trị lớn nhất của các hàm không có quỹ đạo nhanh. Bây giờ ta lật ngược điều này. Nếu một họ các mức của một hàm nằm trong một tập có dung lượng hữu hạn, thì nhiều mức trong số đó mang các quỹ đạo đóng. Điều này chứng minh giả thuyết Weinstein cho các siêu mặt kiểu tiếp xúc trong $\mathbb{R}^{2n}$, như Chương 8 đã hứa.
 
-## Một tập mức trù mật
+## Một tập trù mật các mức
 
 Một *quỹ đạo đóng* của một trường $X$ là một nghiệm $x$ của $x' = X(x)$ không phải là hằng và có $x(T) = x(0)$ với một $T > 0$ nào đó. Trên một mức chính quy của $F$ các quỹ đạo của $X_F$ là các đường đặc trưng (@prop:hflw-characteristics). Vậy một quỹ đạo đóng của $X_F$ trên mức đó vạch ra một đường đặc trưng đóng.
 
-::: theorem thm:hofr-dense-orbits (Quỹ đạo đóng trên một tập mức trù mật) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
+::: theorem thm:hofr-dense-orbits (Quỹ đạo đóng trên một tập trù mật các mức) {lean="none: Mathlib has no flows of Hamiltonian fields on manifolds"}
 Cho $(M, \omega)$ là một đa tạp symplectic, cho $F \colon M \to \mathbb{R}$ là trơn, và cho $e > 0$. Giả sử $F^{-1}([-e, e])$ là compact và không chứa điểm tới hạn nào của $F$, $F^{-1}(0)$ khác rỗng, và $c_{HZ}(F^{-1}((-e, e))) < \infty$. Khi đó các số $t \in (-e, e)$ mà $F^{-1}(t)$ mang một quỹ đạo đóng của $X_F$ lập thành một tập con trù mật của $(-e, e)$.
 :::
 
@@ -30,7 +30,7 @@ Giá của $H$ nằm trong $F^{-1}(\operatorname{supp} f)$, một tập con đó
 Vậy mọi khoảng $(\alpha, \beta) \subseteq (-e, e)$ chứa một mức có một quỹ đạo đóng.
 :::
 
-Các mức không nhất thiết liên thông, và chúng không nhất thiết là biên của một miền. Quỹ đạo trên mức của $t_1$ có chu kỳ $|f'(t_1)|T$, và chứng minh không cho cận nào cho chu kỳ này, vì độ dốc của $f$ không được kiểm soát. @fig:hofr-levels cho thấy hàm $f$ và dải các mức mà nó sống trên đó.
+Các mức không nhất thiết liên thông, và chúng không nhất thiết là biên của một miền. Quỹ đạo trên mức của $t_1$ có chu kỳ $|f'(t_1)|T$, và chứng minh không cho cận nào cho chu kỳ này, vì độ dốc của $f$ không được kiểm soát. @fig:hofr-levels cho thấy hàm $f$ và dải các mức nơi nó sống.
 
 ::: figure fig:hofr-levels {fig=g16-hofr-levels width=0.95}
 (a) Hàm $f$ của chứng minh, với giá trong $(\alpha, \beta)$ và phần phẳng ở độ cao $m$. Đường nét đứt là mức $m$. (b) Các mức $F = t$ gần đường elip $S = \{ F = 0 \}$ với $F = \frac14q^2 + p^2 - 1$. Dải màu xám là giá của $H = f \circ F$, và bốn đường cong là các mức với $t = -.4, -.2, .2, .4$.
@@ -83,7 +83,7 @@ Vậy trường của hàm $s$ đối với $\Omega$ là $-e^{-s}R$. Trên mỗi
 Dòng Liouville giải thích bước cuối mà không cần công thức. Ánh xạ tại thời điểm $s$ của nó nhân $\omega_0$ với $e^s$, nên nó đưa các đường thẳng hạt nhân của $\omega_0$ trên một mức đến các đường thẳng hạt nhân trên một mức khác, và các đường đặc trưng đóng đến các đường đặc trưng đóng. Chương 8 liệt kê những gì đã biết về giả thuyết Weinstein trong trường hợp tổng quát (@sec:cntc-weinstein).
 
 ::: check chk:hofr-orbits
-1. Cho $F = \pi|z|^2 - 1$ trên $\mathbb{R}^{2n}$. Những mức nào mang các quỹ đạo đóng, và chu kỳ của chúng là gì?
+1. Cho $F = \pi|z|^2 - 1$ trên $\mathbb{R}^{2n}$. Những mức nào mang các quỹ đạo đóng, và chu kỳ của chúng là bao nhiêu?
 2. Chứng minh của @thm:hofr-dense-orbits dùng việc $F^{-1}(0)$ khác rỗng ở đâu?
 3. Chứng tỏ rằng một siêu mặt compact lồi $S \subset \mathbb{R}^{2n}$ bao quanh $0$, với các mặt phẳng tiếp xúc không đi qua $0$, là siêu mặt kiểu tiếp xúc với $Z(z) = \frac12z$.
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các đạo hàm của một dãy ánh xạ hội tụ đều không nhất thiết hội tụ. Mục này chứng minh rằng dù vậy điều kiện symplectic vẫn còn lại sau khi qua giới hạn: một vi phôi là giới hạn đều của các vi phôi symplectic thì là symplectic. Chứng minh thay đạo hàm bằng dung lượng của các ellipsoid nhỏ, thứ mà một giới hạn đều thấy được.
+Các đạo hàm của một dãy ánh xạ hội tụ đều không nhất thiết hội tụ. Mục này chứng minh rằng dù vậy điều kiện symplectic vẫn còn lại sau khi qua giới hạn: một vi phôi là giới hạn đều của các vi phôi symplectic thì là symplectic. Chứng minh thay đạo hàm bằng dung lượng của các ellipsoid nhỏ, đại lượng mà ta thấy được qua một giới hạn đều.
 
 ## Các phép đồng phôi symplectic
 
@@ -16,7 +16,7 @@ $$ \sup_{x \in C} d(\varphi_k(x), \varphi(x)) \to 0 \qquad \text{với mỗi t�
 Điều này không phụ thuộc vào cách chọn $d$, nếu $\varphi$ liên tục. Cho $d'$ là một khoảng cách khác như vậy. Tập $\varphi(C)$ là compact, nên nó có một lân cận compact $C'$. Khoảng cách theo $d$ từ nó đến phần bù của phần trong của $C'$ là một số $r > 0$ nào đó, nên $\varphi_k(C) \subseteq C'$ với $k$ lớn. Ánh xạ đồng nhất từ $(C', d)$ đến $(C', d')$ liên tục đều, vì $C'$ là compact. Vậy sự hội tụ theo $d$ trên $C$ cho sự hội tụ theo $d'$.
 
 ::: definition def:hofr-symplectic-homeomorphism (Phép đồng phôi symplectic) {lean="none: Mathlib has no symplectic manifolds"}
-Cho $(M, \omega)$ là một đa tạp symplectic. Một phép đồng phôi $\varphi$ của $M$ là một **phép đồng phôi symplectic** nếu có các vi phôi symplectic $\varphi_k$ của $M$ hội tụ đến $\varphi$ đều trên các tập compact.
+Cho $(M, \omega)$ là một đa tạp symplectic. Một phép đồng phôi $\varphi$ của $M$ là một **phép đồng phôi symplectic** nếu có các vi phôi symplectic $\varphi_k$ của $M$ hội tụ đều đến $\varphi$ trên các tập compact.
 :::
 
 Các phép trượt của @fig:hofr-limit cho thấy ánh xạ đồng nhất là giới hạn của những ánh xạ có đạo hàm không hội tụ. @exr:hofr-twist cho một phép đồng phôi symplectic của mặt phẳng không khả vi tại một điểm. Định lý của mục này là về các phép đồng phôi symplectic mà là vi phôi.
@@ -85,9 +85,9 @@ $$ (\varphi \times \mathrm{id})^*\hat\omega = -\omega_x + dq \wedge dp . $$ {#eq
 Đây không phải là $\hat\omega$, vì $\omega_x \ne 0$, và cũng không phải là $-\hat\omega$, vì $dq \wedge dp \ne 0$. Điều này mâu thuẫn với Bước 1 cho $\hat M$. Vậy $M_- = \emptyset$, và $\varphi^*\omega = \omega$.
 :::
 
-Mẹo dùng tích có tác dụng vì một dấu phải đúng cùng một lúc trên toàn bộ $T_x M \oplus \mathbb{R}^2$. Một ánh xạ đổi dấu $\omega$ không là giới hạn của thứ gì symplectic, và $\varphi \times \mathrm{id}$ đổi dấu một nhân tử và giữ nguyên nhân tử kia.
+Mẹo dùng tích có tác dụng vì một dấu phải đúng cùng một lúc trên toàn bộ $T_x M \oplus \mathbb{R}^2$. Một ánh xạ đổi dấu $\omega$ không phải là giới hạn của bất kỳ ánh xạ symplectic nào, và $\varphi \times \mathrm{id}$ đổi dấu một nhân tử và giữ nguyên nhân tử kia.
 
-Eliashberg công bố một lập luận năm 1987. Lập luận này dựa trên một định lý cấu trúc cho các mặt sóng, mà bài báo phát biểu không kèm chứng minh đầy đủ [@eliashberg1987]. Chứng minh của ta theo con đường dùng dung lượng của Ekeland và Hofer [@ekelandhofer1989], cũng là chứng minh trong cuốn sách của Hofer và Zehnder [@hoferzehnder1994]. Định lý làm cho các phép đồng phôi symplectic trở thành một lớp tự nhiên. Chúng có cư xử giống các vi phôi symplectic theo những cách khác hay không là chủ đề của tôpô symplectic $C^0$, mà chương này không trình bày.
+Eliashberg công bố một lập luận năm 1987. Lập luận này dựa trên một định lý cấu trúc cho các mặt sóng, mà bài báo phát biểu không kèm chứng minh đầy đủ [@eliashberg1987]. Chứng minh của ta theo con đường dùng dung lượng của Ekeland và Hofer [@ekelandhofer1989], cũng là chứng minh trong cuốn sách của Hofer và Zehnder [@hoferzehnder1994]. Định lý làm cho các phép đồng phôi symplectic trở thành một lớp tự nhiên. Chúng có cư xử giống các vi phôi symplectic ở những khía cạnh khác hay không là chủ đề của tôpô symplectic $C^0$, mà chương này không trình bày.
 
 ::: check chk:hofr-rigidity
 1. Cho $A = \operatorname{diag}(2, \frac12, 1, 1)$ trong các tọa độ $(q_1, p_1, q_2, p_2)$. Có đúng là $A^*\omega_0 = \pm\omega_0$ không? Tính $w_L(A(B^4(1)))$.

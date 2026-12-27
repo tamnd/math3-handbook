@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Chương 10 đã chứng minh rằng một hình cầu chỉ đặt vừa vào một hình trụ nếu bán kính của nó nhiều nhất là bằng bán kính của hình trụ. Chương này biến định lý đó thành một cách đo. Một dung lượng symplectic gán một kích thước cho mỗi tập con của $\mathbb{R}^{2n}$, và các ánh xạ symplectic không thể làm cho kích thước này lớn hơn. Với những kích thước như vậy ta chứng minh được các kết quả về những ánh xạ không trơn, và về những quỹ đạo mà ta không tính được.
 
-@fig:hofr-limit cho thấy ứng dụng đầu tiên. Các ánh xạ $(q, p) \mapsto (q + \frac1k\sin kp, p)$ giữ nguyên diện tích, và chúng hội tụ đều đến ánh xạ đồng nhất. Các đạo hàm của chúng không hội tụ. Vậy một giới hạn đều không mang thông tin nào về các đạo hàm, và ta không thể nhìn vào một công thức mà thấy được giới hạn đều của các ánh xạ symplectic có là symplectic hay không.
+@fig:hofr-limit cho thấy ứng dụng đầu tiên. Các ánh xạ $(q, p) \mapsto (q + \frac1k\sin kp, p)$ giữ nguyên diện tích, và chúng hội tụ đều đến ánh xạ đồng nhất. Các đạo hàm của chúng không hội tụ. Vậy từ một giới hạn đều ta không biết được gì về các đạo hàm, và ta không thể nhìn vào một công thức mà thấy được giới hạn đều của các ánh xạ symplectic có là symplectic hay không.
 
 ::: figure fig:hofr-limit {fig=g16-hofr-limit width=0.95}
 Phép trượt $\varphi_k(q, p) = (q + \frac1k\sin kp, p)$ với $k = 12$. (a) Ảnh của mười một đường thẳng đứng. Mỗi ảnh luôn cách đường thẳng của nó một khoảng nhiều nhất là $\frac1{12}$. (b) Phần tử $\cos kp$ trong đạo hàm của $\varphi_k$, với $k = 4$, nét đứt, và với $k = 12$, nét liền. Nó nhận các giá trị $1$ và $-1$ với mọi $k$.
@@ -33,10 +33,10 @@ Sau chương này bạn có thể:
 - định nghĩa một dung lượng symplectic, và tính mọi dung lượng của một ellipsoid và của một đa đĩa;
 - chứng minh rằng bề rộng Gromov và dung lượng trụ là dung lượng nhỏ nhất và dung lượng lớn nhất;
 - chứng tỏ rằng một hàm có giá compact có một quỹ đạo đóng nhanh nếu giá trị lớn nhất của nó lớn hơn dung lượng của giá;
-- tìm các quỹ đạo đóng trên một tập mức trù mật gần một mức chính quy compact;
+- tìm các quỹ đạo đóng trên một tập trù mật các mức gần một mức chính quy compact;
 - chứng minh rằng một vi phôi là giới hạn đều của các ánh xạ symplectic thì là symplectic;
 - tính các cận cho chuẩn Hofer và cho năng lượng dời một tập khỏi chính nó;
-- quyết định với một ellipsoid của $\mathbb{R}^4$ xem đã biết cận nào cho hình cầu nhỏ nhất của nó.
+- với một ellipsoid của $\mathbb{R}^4$, xác định xem đã biết cận nào cho hình cầu nhỏ nhất của nó.
 
 ## Kiến thức cần có
 

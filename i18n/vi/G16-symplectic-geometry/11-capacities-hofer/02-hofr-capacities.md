@@ -16,7 +16,7 @@ Các ánh xạ symplectic trong mục này được xác định trên các tậ
 Cho $A, B \subseteq \mathbb{R}^{2n}$. Tập $A$ *nhúng symplectic được* vào $B$ nếu có một tập mở $U \supseteq A$ và một phép nhúng symplectic $\varphi \colon U \to \mathbb{R}^{2n}$, như trong @def:nsqz-embedding, với $\varphi(A) \subseteq B$.
 :::
 
-Nếu $A \subseteq B$, thì $A$ nhúng được vào $B$ bằng ánh xạ đồng nhất của $\mathbb{R}^{2n}$. Quan hệ này có tính bắc cầu. Cho $\varphi \colon U \to \mathbb{R}^{2n}$ đặt $A$ vào $B$, và cho $\psi \colon V \to \mathbb{R}^{2n}$ đặt $B$ vào $C$. Khi đó $\psi \circ \varphi$ xác định trên tập mở $U \cap \varphi^{-1}(V)$, tập này chứa $A$, và nó là đơn ánh và symplectic. Với một tập mở $A$ ta có thể lấy $U = A$.
+Nếu $A \subseteq B$, thì $A$ nhúng được vào $B$ bằng ánh xạ đồng nhất của $\mathbb{R}^{2n}$. Quan hệ này có tính bắc cầu. Cho $\varphi \colon U \to \mathbb{R}^{2n}$ đặt $A$ vào $B$, và cho $\psi \colon V \to \mathbb{R}^{2n}$ đặt $B$ vào $C$. Khi đó $\psi \circ \varphi$ xác định trên tập mở $U \cap \varphi^{-1}(V)$, tập này chứa $A$, và ánh xạ hợp này là đơn ánh và symplectic. Với một tập mở $A$ ta có thể lấy $U = A$.
 
 ::: definition def:hofr-capacity (Dung lượng symplectic) {lean="none: Mathlib has no symplectic embeddings"}
 Một **dung lượng symplectic** trên $\mathbb{R}^{2n}$ là một ánh xạ $c$ từ các tập con của $\mathbb{R}^{2n}$ vào $[0, \infty]$ với ba tính chất sau.

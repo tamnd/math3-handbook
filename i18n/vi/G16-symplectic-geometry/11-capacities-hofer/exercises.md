@@ -11,7 +11,7 @@ Cho $Q$ là một hình vuông mở có diện tích $3$ trong mặt phẳng c�
 :::
 
 ::: exercise exr:hofr-bounded {level=1}
-Chứng tỏ rằng mỗi tập bị chặn $A \subseteq \mathbb{R}^{2n}$ có dung lượng hữu hạn. Cho một tập mở không bị chặn có dung lượng hữu hạn.
+Chứng tỏ rằng mỗi tập bị chặn $A \subseteq \mathbb{R}^{2n}$ có dung lượng hữu hạn. Hãy nêu một tập mở không bị chặn có dung lượng hữu hạn.
 :::
 
 ::: exercise exr:hofr-volume-root {level=1}
@@ -59,7 +59,7 @@ Tính cận dưới của @eq:hofr-ech với $K = 4000$ cho $a = m/100$, $m = 10
 :::
 
 ::: exercise exr:hofr-lean {level=2 lean=true}
-Chứng minh hai sự kiện sau trong Lean. Sự kiện thứ nhất nói rằng một dung lượng được xác định khi tập nằm giữa một hình cầu và một hình trụ có cùng dung lượng. Sự kiện thứ hai là tính đơn điệu của một cận trên đúng như $w_G$.
+Chứng minh hai sự kiện sau trong Lean. Sự kiện thứ nhất nói rằng một dung lượng được xác định khi tập nằm giữa một hình cầu và một hình trụ có cùng dung lượng. Sự kiện thứ hai là tính đơn điệu của một cận trên đúng, chẳng hạn $w_G$.
 
 ```lean
 example {X : Type*} (c : Set X → ENNReal) (hc : Monotone c) {B E Z : Set X}

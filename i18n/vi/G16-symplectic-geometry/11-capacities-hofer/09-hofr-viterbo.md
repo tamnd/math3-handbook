@@ -25,7 +25,7 @@ Cho $K \subset \mathbb{R}^2_q$ là ngũ giác đều với các đỉnh $v_k = (
 Với một tích như vậy, $c_{EHZ}(K \times T)$ là độ dài nhỏ nhất của một đường gấp khúc đóng mà không phép tịnh tiến nào đưa được vào phần trong của $K$ [@haimkislevostrover2026]. Ở đây một bước $u$ có độ dài $h_T(u) = \max_{y \in T} \langle u, y \rangle$. Đường gấp khúc với các đỉnh $x_1, \dots, x_m$ có độ dài $\sum_i h_T(x_{i+1} - x_i)$, với $x_{m+1} = x_1$. Độ dài nhỏ nhất đạt được tại một đường bi-a đóng trong $K$, với luật phản xạ ứng với $h_T$.
 
 ::: theorem thm:hofr-pentagon (Haim-Kislev và Ostrover) {lean="none: rests on the billiard formula for the capacity"}
-Một đường đi tới rồi đi lui dọc theo một đường chéo là một đường bi-a đóng ngắn nhất trong $K$, và
+Một đường đi tới rồi quay về dọc theo một đường chéo là một đường bi-a đóng ngắn nhất trong $K$, và
 $$ c_{EHZ}(K \times T) = 2\cos\tfrac{\pi}{10}\bigl( 1 + \cos\tfrac{\pi}{5} \bigr) = 3.44095\ldots . $$ {#eq:hofr-pentagon}
 :::
 
@@ -38,7 +38,7 @@ Số này là $1.0472 > 1$. Vậy @eq:hofr-viterbo sai với $c_{EHZ}$ và $n = 
 @fig:hofr-pentagons cho thấy đường đi và hàm tựa.
 
 ::: figure fig:hofr-pentagons {fig=g16-hofr-pentagons width=0.95}
-(a) Ngũ giác $K$ với đường chéo từ $v_0$ đến $v_2$, mà một đường bi-a đóng chạy dọc theo nó theo cả hai chiều. (b) Ngũ giác $T$ đã quay, với các mũi tên chỉ các hướng $d$ và $-d$. Các giá trị $h_T(d)$ và $h_T(-d)$ đạt được trên cạnh từ $w_3$ đến $w_4$ và tại đỉnh $w_1$, cả hai được đánh dấu.
+(a) Ngũ giác $K$ với đường chéo từ $v_0$ đến $v_2$; một đường bi-a đóng chạy dọc theo đường chéo này theo cả hai chiều. (b) Ngũ giác $T$ đã quay, với các mũi tên chỉ các hướng $d$ và $-d$. Các giá trị $h_T(d)$ và $h_T(-d)$ đạt được trên cạnh từ $w_3$ đến $w_4$ và tại đỉnh $w_1$, cả hai được đánh dấu.
 :::
 
 Ví dụ này cũng cho thấy hai dung lượng có thể khác nhau trên một miền lồi. Cận theo thể tích cho $w_G(K \times T) \le \sqrt2 A = 3.36249$, nhỏ hơn $c_{EHZ}(K \times T)$.
@@ -47,7 +47,7 @@ Ví dụ này cũng cho thấy hai dung lượng có thể khác nhau trên mộ
 
 Với một vật thể lồi $K \subset \mathbb{R}^n$ đối xứng qua $0$, vật đối cực là $K^\circ = \{ y : \langle x, y \rangle \le 1 \text{ với mọi } x \in K \}$. Giả thuyết Mahler cho các vật thể đối xứng nói rằng $\operatorname{vol}(K)\operatorname{vol}(K^\circ) \ge 4^n/n!$, với đẳng thức cho hình lập phương. Artstein-Avidan, Karasev và Ostrover chứng minh rằng nó tương đương với @eq:hofr-viterbo cho $c_{EHZ}$ trên các tích $K \times K^\circ \subset \mathbb{R}^n_q \times \mathbb{R}^n_p$ [@artsteinkarasevostrover2014]. Với $n = 3$ nó đã được chứng minh, như Haim-Kislev và Ostrover nhắc lại [@haimkislevostrover2026]. Ngũ giác không đối xứng qua tâm của nó, nên nó không nói gì về trường hợp này.
 
-Ngày 22 tháng 9 năm 2026 OpenAI đăng một bản thảo tuyên bố rằng $w_G(\operatorname{int} K \times \operatorname{int} K^\circ) = 4$ với mỗi $K$ như vậy có $n \ge 2$ [@openai2026cd]. Theo cận theo thể tích, điều này sẽ chứng minh giả thuyết Mahler cho các vật thể đối xứng. Một bản thảo của Tang và Zhang ngày 11 tháng 12 năm 2026 kết hợp tuyên bố này với một cận đã biết cho $c_Z$. Nó kết luận rằng mọi dung lượng bằng nhau trên các tích Lagrange của các vật thể lồi đối xứng qua $0$ [@tangzhang2026]. Khi chương này được viết, cả hai bản thảo đều chưa được bình duyệt, và không kết quả nào của cuốn sách này dựa trên chúng.
+Ngày 22 tháng 9 năm 2026 OpenAI đăng một bản thảo tuyên bố rằng $w_G(\operatorname{int} K \times \operatorname{int} K^\circ) = 4$ với mỗi $K$ như vậy có $n \ge 2$ [@openai2026cd]. Nhờ cận theo thể tích, tuyên bố này nếu đúng sẽ chứng minh được giả thuyết Mahler cho các vật thể đối xứng. Một bản thảo của Tang và Zhang ngày 11 tháng 12 năm 2026 kết hợp tuyên bố này với một cận đã biết cho $c_Z$. Nó kết luận rằng mọi dung lượng bằng nhau trên các tích Lagrange của các vật thể lồi đối xứng qua $0$ [@tangzhang2026]. Khi chương này được viết, cả hai bản thảo đều chưa được bình duyệt, và không kết quả nào của cuốn sách này dựa trên chúng.
 
 Còn lại hai câu hỏi. @eq:hofr-viterbo có đúng với các miền lồi đối xứng qua $0$ không? Và một dung lượng của một miền lồi có thể tích $1$ trong $\mathbb{R}^{2n}$ có thể lớn đến đâu? Giá trị lớn nhất đã biết của thương $c(K)^n/(n!\operatorname{vol} K)$ là $((3 + \sqrt5)/5)^{\lfloor n/2 \rfloor}$, từ một cách dựng với các bản sao của $K \times T$ [@haimkislevostrover2026].
 
