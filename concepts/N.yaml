@@ -15762,6 +15762,85 @@
   home: N24/05-boundary-integral-equations/08-layr-neumann-poincare
   prerequisites: [neumann-poincare-operator, single-layer-potential, inner-product]
   mathlib: none
+- id: polydisc
+  term:
+    en: polydisc
+    vi: đa đĩa
+  forms:
+    en: [polydiscs, bidisc, bidiscs]
+    vi: [các đa đĩa]
+  home: N15/01-holomorphic-functions/02-hsev-space
+  prerequisites: [metric-open-set]
+  mathlib: none
+- id: distinguished-boundary
+  term:
+    en: distinguished boundary
+    vi: biên đặc biệt
+  forms:
+    en: [distinguished boundaries]
+    vi: []
+  home: N15/01-holomorphic-functions/02-hsev-space
+  prerequisites: [polydisc]
+  mathlib: none
+- id: holomorphic-function-several
+  term:
+    en: holomorphic function of several variables
+    vi: hàm chỉnh hình nhiều biến
+  forms:
+    en: [holomorphic functions of several variables]
+    vi: [các hàm chỉnh hình nhiều biến]
+  home: N15/01-holomorphic-functions/03-hsev-cauchy
+  prerequisites: [holomorphic-function, wirtinger-derivatives, total-derivative]
+  mathlib: none
+- id: biholomorphic-domains
+  term:
+    en: biholomorphic domains
+    vi: các miền song chỉnh hình với nhau
+  forms:
+    en: []
+    vi: []
+  home: N15/01-holomorphic-functions/06-hsev-maps
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: form-of-type-pq
+  term:
+    en: 'form of type $(p, q)$'
+    vi: 'dạng kiểu $(p, q)$'
+  forms:
+    en: ["forms of type $(p, q)$"]
+    vi: ["các dạng kiểu $(p, q)$"]
+  home: N15/01-holomorphic-functions/07-hsev-forms
+  prerequisites: [wedge-product, exterior-derivative, holomorphic-function-several]
+  mathlib: none
+- id: dbar-equation
+  term:
+    en: '$\bar\partial$-equation'
+    vi: 'phương trình $\bar\partial$'
+  forms:
+    en: ['$\bar\partial$-equations']
+    vi: []
+  home: N15/01-holomorphic-functions/07-hsev-forms
+  prerequisites: [form-of-type-pq, closed-form]
+  mathlib: none
+- id: cartan-uniqueness-theorem
+  term:
+    en: "Cartan's uniqueness theorem"
+    vi: định lý duy nhất Cartan
+  forms:
+    en: [uniqueness theorem of Cartan]
+    vi: [định lý duy nhất của Cartan]
+  home: N15/01-holomorphic-functions/08-hsev-ball
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: circular-domain
+  term:
+    en: circular domain
+    vi: miền tròn
+  forms:
+    en: [circular domains]
+    vi: [các miền tròn]
+  home: N15/01-holomorphic-functions/08-hsev-ball
+  prerequisites: [holomorphic-function-several]
 # N15 Several Complex Variables, Chapter 7
 - id: ring-of-holomorphic-germs
   term:

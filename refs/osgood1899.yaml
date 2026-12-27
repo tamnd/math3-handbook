@@ -1,0 +1,15 @@
+key: osgood1899
+type: article
+authors: [William Fogg Osgood]
+title: Note über analytische Functionen mehrerer Veränderlichen
+journal: Mathematische Annalen
+volume: 52
+number: 2-3
+year: 1899
+pages: 462-464
+doi: 10.1007/BF01476172
+url: https://zenodo.org/record/1672740
+publisher: Springer
+language: German
+open: true
+note: Osgood proves that a bounded function of two complex variables is analytic if it is analytic in each variable. A footnote says that it is not yet decided if the bound follows from the other condition.

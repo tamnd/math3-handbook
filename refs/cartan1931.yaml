@@ -1,0 +1,13 @@
+key: cartan1931
+type: article
+authors: [Henri Cartan]
+title: Les fonctions de deux variables complexes et le problème de la représentation analytique
+journal: Journal de Mathématiques Pures et Appliquées
+volume: 10
+year: 1931
+pages: 1-114
+url: http://www.numdam.org/item/JMPA_1931_9_10__1_0/
+publisher: Gauthier-Villars
+language: French
+open: true
+note: Cartan proves for bounded domains in two variables that a map of the domain into itself with a fixed point and the identity as linear part is the identity. From this he gets that a one-to-one analytic map between bounded circular domains that keeps the centre is linear.
