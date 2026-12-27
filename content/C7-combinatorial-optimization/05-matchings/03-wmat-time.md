@@ -96,8 +96,6 @@ When an edge $uv$ joins two trees, the reverse of $P(u)$, the edge $uv$ and $P(v
 
 D3 has a short form of this count for its own program. The proof here adds the paths through nested blossoms.
 
-What happens if the last phase finds no path, but free vertices are left? Then the inner vertices of the last forest form a set $A$ such that $G - A$ has more than $\lvert A \rvert$ components with an odd number of vertices. Each of these components needs a partner in $A$ in a perfect matching. We shall meet this set again in Section 5.6.
-
 ::: pitfall pit:wmat-bridge (The parent is not enough)
 A program that goes from $c$ to its partner $d$ and then to the parent of $d$ fails in the example: $d$ was never inner, and it has no parent. A vertex that was inner has its own parent, but the way over this parent does not start with an edge of the matching.
 :::

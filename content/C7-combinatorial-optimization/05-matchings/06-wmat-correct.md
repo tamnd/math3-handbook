@@ -2,7 +2,7 @@
 title: Why it works
 ---
 
-In the last example the algorithm stopped with a matching of cost 17 and a dual solution of value 17. Now we prove that this always happens when a perfect matching exists. There are three questions. Can the algorithm run forever? Is the last matching tight, also inside the blossoms? What does it mean when nothing limits $\varepsilon$?
+Now we prove that the algorithm always finds a matching and a dual solution of the same value when a perfect matching exists. There are three questions. Can the algorithm run forever? Is the last matching tight, also inside the blossoms? What does it mean when nothing limits $\varepsilon$?
 
 The first question needs care. The costs are real numbers, and $\varepsilon$ can be 0 or tiny. So we cannot say that the dual value grows by a fixed amount in each round. We need something else that never goes back.
 
@@ -65,7 +65,7 @@ The theorem also says that the matching program @eq:wmat-primal has an optimal s
 
 ## Halves
 
-In the example with the two valleys all radii were $1/2$. In the run by hand all numbers were multiples of $1/2$. This is no accident.
+In the run by hand all numbers were multiples of $1/2$. This is no accident.
 
 ::: proposition prop:wmat-half-integral (Half-integral dual solutions) {lean="none: the proof follows the steps of the algorithm"}
 Let all costs be integers. Then all variables $y_v$ and $y_S$ are multiples of $\frac12$ at each step of @alg:wmat-weighted-blossom. So if $G$ has a perfect matching, there is an optimal dual solution in which each $y_v$ and each $y_S$ is a multiple of $\frac12$.

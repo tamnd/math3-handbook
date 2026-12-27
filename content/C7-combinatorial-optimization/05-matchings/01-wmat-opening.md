@@ -45,7 +45,7 @@ We write $n$ for the number of vertices and $m$ for the number of edges. In the 
 It is tempting to join the two nearest towns, then the two nearest ones that are left, and so on. Take four towns on a straight road at the kilometers 0, 3, 5 and 8. The nearest pair is 3 and 5 with 2 km. Then 0 and 8 are left with 8 km, and the sum is 10. The pairs 0, 3 and 5, 8 have the sum 6. The first choice looked cheap and made the second one expensive.
 :::
 
-Is there always a proof with circles? For the towns on a line there is: the radii 2, 1, 1 and 2 fulfill the rule and have the sum 6. In @exr:wmat-four-towns you find circles for four other towns. But look at two groups of three towns, far away from each other. Within a group the towns are close, so their circles are small. One pair must cross the large gap between the groups, and small circles do not see the gap. We return to this in @sec:wmat-dual.
+Is there always a proof with circles? For the towns on a line there is: the radii 2, 1, 1 and 2 fulfill the rule and have the sum 6. In @exr:wmat-four-towns you find circles for four other towns. But look at two groups of three towns, far away from each other. One pair must cross the large gap between the groups, and small circles do not see the gap. We return to this in @sec:wmat-dual.
 
 ::: check chk:wmat-opening
 1. Give A the radius 4 and all other towns 2, except F with 3. Which rules fail?

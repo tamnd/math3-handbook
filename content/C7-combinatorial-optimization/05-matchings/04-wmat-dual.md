@@ -13,7 +13,7 @@ Add the three rules: the sum of the three radii is at most $3/2$. So all six cir
 The linear program sees the same gap. Give each edge inside a valley the value $1/2$ and each edge across the value 0, as in the left part of @fig:wmat-triangles. At each village the values have the sum 1. So this $x$ satisfies all equations of a perfect matching, and it costs $6 \cdot \frac12 = 3$.
 
 ::: figure fig:wmat-triangles {fig=c7-wmat-triangles width=0.95}
-Left: each solid edge has the value 1/2, and the cost is 3. The dotted edges between the triangles cost 10 each. Right: each village has a circle with the radius 1/2, and a moat with the width 9 surrounds one triangle. The thick edges are a matching with the cost 12.
+Left: each solid edge has the value 1/2, and the cost is 3. The dotted edges between the triangles cost 10 each. Right: each village has a circle with the radius 1/2, and a moat with the width 9 surrounds one triangle. The thick edges are a matching with the cost 12. The figure is not to scale.
 :::
 
 What does the solution with the halves do wrong? No pair leaves the valley $S = \{a, b, c\}$. A perfect matching cannot do this. It covers the three villages of $S$, and each pair inside $S$ covers two of them. So the number of its edges between $S$ and the rest is odd, and thus it is at least 1. In general, for a set $S$ of vertices we write $\delta(S)$ for the set of the edges with exactly one end in $S$. This set is the *cut* of $S$. If $\lvert S \rvert$ is odd, then $\delta(S)$ is an **odd cut**. Each perfect matching $M$ satisfies

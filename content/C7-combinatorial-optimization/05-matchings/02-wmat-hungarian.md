@@ -34,7 +34,7 @@ Again we call a pair *tight* if @eq:wmat-prices is an equality for it. The numbe
 We start with the prices $v_j = 0$ and $u_i = \min_j c_{ij}$. In the table this is $u = (1, 1, 1, 1)$, and the tight pairs are 1b, 2c, 3d and 4b. The first three persons take 1b, 2c and 3d. Person 4 is still free. @fig:wmat-hungarian shows what happens now.
 
 ::: figure fig:wmat-hungarian {fig=c7-wmat-hungarian width=1.0}
-The phase of person 4. Matched pairs are thick, other tight pairs are thin, and the pair that becomes tight next is dashed. The persons and jobs in the tree are filled, and the numbers are the prices. In the last panel job a is free, and the matching changes along the path 4, b, 1, a.
+The phase of person 4. Matched pairs are thick, other tight pairs are thin, and the pair that becomes tight next is dashed. The persons and jobs in the tree are filled, and the numbers are the prices. The last panel shows the matching after the change along the path 4, b, 1, a.
 :::
 
 1. Person 4 has only one tight pair, 4b, and b belongs to person 1. So the tree has the persons $P = \{4, 1\}$ and the job $J = \{b\}$. No other pair at 4 or 1 is tight.
@@ -84,8 +84,6 @@ If all costs are integers, then all prices are integers at each step. The method
 
 *The time.* For each job $j \notin J$ we keep the smallest slack of a pair between $P$ and $j$, and the person that has it. When a person comes into $P$, we compare $n$ new slacks with the stored ones. We find $\varepsilon$ among at most $n$ numbers. After a change we subtract $\varepsilon$ from the stored numbers. So each round takes $O(n)$ steps, a phase $O(n^2)$, and all phases $O(n^3)$.
 :::
-
-Without the stored slacks each round would look at all pairs between $P$ and the other jobs. That gives $O(n^4)$ steps.
 
 What do the prices say when there is no assignment? In that case step 4 is allowed for *each* $\varepsilon > 0$. The sum of the prices grows by $\varepsilon \lvert P \rvert - \varepsilon \lvert J \rvert = \varepsilon$. So the prices have no largest sum. This is how a dual program says that the other program has no solution.
 
