@@ -28,7 +28,7 @@ For each estimator the supremum is at least $\frac{r}{13}$.
 *Lower bound.* Take the $2^N$ points with $\theta_j = \pm \varepsilon$ for $j \le N$ and $\theta_j = 0$ for $j > N$. They lie in the ellipsoid, since $\sum_{j \le N} j^{2\beta} \varepsilon^2 \le N^{2\beta + 1} \varepsilon^2 \le Q$. The squared distance of two of them is $4 \varepsilon^2$ times the number of different signs. The laws of two neighbours differ only in one coordinate, $N(\varepsilon, \varepsilon^2)$ against $N(-\varepsilon, \varepsilon^2)$, so $1 - d_{TV} = 2 \Phi(-1) = 0.3173$. By @thm:mnlb-assouad with $s = \varepsilon$ the worst risk is at least $\frac N2 \varepsilon^2 \cdot 0.3173$. For a number $t \ge 1$ the integer part is at least $\frac t2$. So the bound is at least $0.0793 \, r > \frac{r}{13}$.
 :::
 
-With $\varepsilon^2 = \frac{\sigma^2}{n}$ the rate is $n^{-2\beta/(2\beta + 1)}$ once more. Here the upper and the lower bound differ by a factor of $26$. Can we find the exact constant?
+With $\varepsilon^2 = \frac{\sigma^2}{n}$ the rate is $n^{-2\beta/(2\beta + 1)}$ once more. The two bounds differ by a factor of $26$. Can we find the exact constant?
 
 ## The best linear rule
 
@@ -61,9 +61,7 @@ $$ P_\beta = \Big( \frac{\beta}{\beta + 1} \Big)^{2\beta/(2\beta + 1)} (2\beta +
 In the model @eq:mnlb-sequence let $a_j$, $\Theta$ and $\mu$ be as in @prop:mnlb-linear-minimax. For $\varepsilon \to 0$ the minimax risk over $\Theta$ among all estimators is $(1 + o(1)) \, \varepsilon^2 \sum_j (1 - \mu a_j)_+$. So for $\Theta(\beta, Q)$ it is $(1 + o(1)) P_\beta \, r$.
 :::
 
-The number $P_\beta$ is **Pinsker's constant** for this ellipsoid [@pinsker1980; @nussbaum1999]. We have $P_1 = \big( \frac34 \big)^{1/3} = 0.9086$, $P_2 = 0.9975$ and $P_3 = 1.0319$. The limit comes fast. For $\beta = Q = 1$ the risk of the best linear rule divided by $r$ is $0.8856$ for $\varepsilon = 0.01$ and $0.9036$ for $\varepsilon = 0.001$. The best projection has the limit $3 \cdot 2^{-2/3} = 1.890$ for $\beta = 1$, so it loses a factor of $2.08$.
-
-Such an exact constant is rare. For the densities of @thm:mnlb-point-lower we know the rate, and constants on both sides that are far apart.
+The number $P_\beta$ is **Pinsker's constant** for this ellipsoid [@pinsker1980; @nussbaum1999]. We have $P_1 = \big( \frac34 \big)^{1/3} = 0.9086$, $P_2 = 0.9975$ and $P_3 = 1.0319$. The limit comes fast. For $\beta = Q = 1$ the risk of the best linear rule divided by $r$ is $0.8855$ for $\varepsilon = 0.01$ and $0.9036$ for $\varepsilon = 0.001$. The best projection has the limit $3 \cdot 2^{-2/3} = 1.890$ for $\beta = 1$, so it loses a factor of $2.08$.
 
 ::: check chk:mnlb-series
 1. Let $\varepsilon = 0.01$, $Q = 1$ and $\beta = 1$. Find $N$ and the two bounds of @thm:mnlb-projection.

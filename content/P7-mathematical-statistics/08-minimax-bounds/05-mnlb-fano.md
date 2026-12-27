@@ -2,7 +2,7 @@
 title: Many hypotheses
 ---
 
-Two densities with one bump differ at a point, but hardly in the integral of the squared difference. For the integrated error the bumps must be everywhere, and there are many ways to choose them.
+One bump changes a density at a point, but hardly in the integral of the square. For the integrated error the bumps must be everywhere, and there are many ways to choose them.
 
 ## A finite form of Fano's inequality
 
@@ -21,7 +21,7 @@ $$ 1 + (M - 1) \frac{1}{M^2} \sum_{j=1}^M \sum_{i=1}^M P_j(\psi = i) = 1 + \frac
 Hence $\ln M \cdot \frac1M \sum_i P_i(\psi = i) \le \frac{1}{M^2} \sum_{i, j} D(P_i \Vert P_j) + \ln 2$. Divide by $\ln M$, and pass to the events $\{\psi \ne i\}$.
 :::
 
-As before, a random number in the rule changes nothing. A guess without data has the mean error $1 - \frac1M$. The lemma says that data help only if the mean relative entropy is comparable with $\ln M$. So many hypotheses allow laws that are further apart: with $M = 2^m$ the relative entropy may grow like $m$.
+As before, a random number in the rule changes nothing. Many hypotheses allow laws that are further apart: with $M = 2^m$ the relative entropy may grow like $m$.
 
 ## Words that are far apart
 
@@ -72,7 +72,7 @@ $$ n \int \frac{(f_w - f_{w'})^2}{f_{w'}} \, dx \le \frac{2n}{b} L_1^2 \kappa \,
 *Regression.* Take $g_w = G_w$. The relative entropy of two normal laws with the variance $\sigma^2$ is the squared difference of the means, divided by $2 \sigma^2$. So for the sample it is $\frac{1}{2\sigma^2} \sum_i (g_w - g_{w'})(x_i)^2 \le \frac{n}{2\sigma^2} L_1^2 m^{-2\beta}$. This has the form $n C' m^{-2\beta}$, and the rest of the proof does not change.
 :::
 
-By @thm:mnlb-kernel-upper and @thm:mnlb-local-polynomial the integrated error over $[0, 1]$ of a good method has the order $n^{-2\beta/(2\beta + 1)}$ uniformly over the class. So this is the minimax rate also here. The number of bumps is about $n^{1/(2\beta + 1)}$. It is the number of parameters that $n$ observations can estimate.
+By @thm:mnlb-kernel-upper and @thm:mnlb-local-polynomial the integrated error over $[0, 1]$ of a good method has the order $n^{-2\beta/(2\beta + 1)}$ uniformly over the class. So this is the minimax rate also here. The number of bumps has the order $n^{1/(2\beta + 1)}$.
 
 ::: check chk:mnlb-fano
 1. What does @lem:mnlb-fano say for $M = 2$? Is it useful?

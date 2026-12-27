@@ -93,7 +93,6 @@ func NormalISE(x []float64, h float64) float64 {
 // Weights returns the weights of the local polynomial estimate of the given
 // degree at t, for the design x and the kernel 3(1 - u^2)/4 on [-1, 1].
 func Weights(x []float64, t, h float64, degree int) []float64 {
-	// region weights
 	k := degree + 1
 	a := make([][]float64, k) // the moments of the design, and the right side e_0
 	for r := range a {
@@ -117,7 +116,6 @@ func Weights(x []float64, t, h float64, degree int) []float64 {
 			w[i] += b[r] * math.Pow(u, float64(r)) * kernel(u)
 		}
 	}
-	// endregion
 	return w
 }
 

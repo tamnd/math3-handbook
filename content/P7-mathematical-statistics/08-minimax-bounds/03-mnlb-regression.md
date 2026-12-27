@@ -10,7 +10,7 @@ The errors $e_i$ are independent with the mean $0$ and a variance of at most $\s
 
 Let $K$ be a kernel with $0 \le K \le k_1$ that is $0$ outside $[-1, 1]$, and let $K(u) \ge k_0 > 0$ for $\lvert u \rvert \le \frac12$. Fix a degree $l$, a point $x \in [0, 1]$ and a bandwidth $h$. Let $u_i = (x_i - x)/h$. We fit a polynomial $p$ of a degree at most $l$ by weighted least squares:
 $$ \text{make} \quad \sum_{i=1}^n \big( Y_i - p(u_i) \big)^2 K(u_i) \quad \text{as small as possible.} $$ {#eq:mnlb-local-fit}
-The **local polynomial estimator** is $\hat g(x) = p(0)$. For each point $x$ there is a new fit. For $l = 0$ it is a weighted mean of the observations near $x$, and for $l = 1$ it is a local line.
+The **local polynomial estimator** is $\hat g(x) = p(0)$. For $l = 0$ it is a weighted mean of the observations near $x$, and for $l = 1$ it comes from a local line.
 
 Let $U(u) = (1, u, \ldots, u^l)^{\mathsf T}$, and let
 $$ B_x = \frac{1}{nh} \sum_{i=1}^n U(u_i) U(u_i)^{\mathsf T} K(u_i) . $$
@@ -26,7 +26,7 @@ There are positive numbers $\lambda_0$, $c_0$ and $C$ that depend only on $l$ an
 :::
 
 ::: proof
-*Part 1.* Let $J = [0, \frac12]$ if $x \le \frac12$, and $J = [-\frac12, 0]$ otherwise. Since $h \le 1$, the points $x + hu$ with $u \in J$ lie in $[0, 1]$. So also near an end the design has points on one side of $x$. For a unit vector $v$ let $p_v(u) = v^{\mathsf T} U(u)$. This is a polynomial and not $0$. The number $\int_J p_v^2$ is continuous in $v$ and positive. So it has a minimum $\lambda_* > 0$ over all unit vectors $v$ and both intervals $J$.
+*Part 1.* Let $J = [0, \frac12]$ if $x \le \frac12$, and $J = [-\frac12, 0]$ otherwise. Since $h \le 1$, the points $x + hu$ with $u \in J$ lie in $[0, 1]$. For a unit vector $v$ let $p_v(u) = v^{\mathsf T} U(u)$. This is a polynomial and not $0$. The number $\int_J p_v^2$ is continuous in $v$ and positive. So it has a minimum $\lambda_* > 0$ over all unit vectors $v$ and both intervals $J$.
 
 Now we compare the integral with a sum. The numbers $u_i$ have the step $\delta = \frac{1}{nh}$. The intervals $[u_i - \delta, u_i]$ with $u_i \in J$ cover $J$, up to a piece at its right end that is shorter than $\delta$. For $\lvert u \rvert \le 1$ we have $\lvert U(u) \rvert^2 \le l + 1$ and $\lvert U'(u) \rvert^2 \le (l + 1)^3$. So $p_v^2 \le l + 1$, and the derivative of $p_v^2$ is at most $2 (l + 1)^2$ in absolute value. There are at most $\frac{1}{2\delta} + 1$ intervals. For $\delta \le 1$ this gives
 $$ \begin{aligned} \int_J p_v^2 &\le \sum_{u_i \in J} \big( \delta p_v(u_i)^2 + 2 (l + 1)^2 \delta^2 \big) + (l + 1) \delta \\ &\le \delta \sum_{u_i \in J} p_v(u_i)^2 + 4 (l + 1)^2 \delta . \end{aligned} $$
@@ -62,11 +62,11 @@ Two estimates of $g(x) = (1 + x)^2$ (dashed) without errors in the observations,
 
 ## The bandwidth from the data
 
-The best $h$ depends on $g$. The method of [[cross-validation]] predicts each observation from the others and takes the bandwidth with the least sum of squares
+The method of [[cross-validation]] predicts each observation from the others and takes the bandwidth with the least sum of squares
 $$ \sum_{i=1}^n \big( Y_i - \hat g_{-i}(x_i) \big)^2 . $$ {#eq:mnlb-leave-one}
-Here $\hat g_{-i}$ is the estimate without the observation $i$. We do not need $n$ new fits, because
+Here $\hat g_{-i}$ is the estimate without the observation $i$. No new fits are needed, because
 $$ Y_i - \hat g_{-i}(x_i) = \frac{Y_i - \hat g(x_i)}{1 - w_i(x_i)} , $$ {#eq:mnlb-shortcut}
-where $w_i(x_i)$ is the weight of $Y_i$ in $\hat g(x_i)$, if both fits are unique. To see this, add the observation $\hat g_{-i}(x_i)$ at $x_i$ to the others. The fit without $i$ has no error there, so it stays the best fit. This means $\hat g(x_i) - w_i(x_i) Y_i + w_i(x_i) \hat g_{-i}(x_i) = \hat g_{-i}(x_i)$, and @eq:mnlb-shortcut follows. For $n = 100$, $h = 0.2$ and the local line of @fig:mnlb-endpoint the weight $w_i(x_i)$ is $0.038$ at $x_i = \frac12$, and $0.224$ at $x_i = 1$.
+where $w_i(x_i)$ is the weight of $Y_i$ in $\hat g(x_i)$, if both fits are unique. Indeed, add the observation $\hat g_{-i}(x_i)$ at $x_i$ to the others. The fit without $i$ has no error there, so it stays the best fit. Hence $\hat g(x_i) - w_i(x_i) Y_i + w_i(x_i) \hat g_{-i}(x_i) = \hat g_{-i}(x_i)$.
 
 ::: check chk:mnlb-regression
 1. Which weights does @eq:mnlb-weights give for $l = 0$?

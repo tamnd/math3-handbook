@@ -2,7 +2,7 @@
 title: A rule that does not know the smoothness
 ---
 
-The projection of Section 8.7 needs $\beta$ and $Q$, and nobody knows them. An estimator is **adaptive** for a family of classes if it does not use the class and its worst risk over each of them has the minimax rate. We build a rule that comes near to this aim. It decides for each coefficient by itself.
+The projection of Section 8.7 needs $\beta$ and $Q$, and nobody knows them. An **adaptive estimator** for a family of classes does not use the class, and its worst risk over each of them has the minimax rate. We build a rule that comes near to this aim.
 
 ## Soft thresholds
 
@@ -30,7 +30,7 @@ $$ r(0) = 2 \int_0^\infty t^2 \varphi(\lambda + t) \, dt \le 2 e^{-\lambda^2/2} 
 So for $\theta^2 \le 1$ we have $r(\theta) \le \frac1d + \theta^2$, and for $\theta^2 > 1$ we have $r(\theta) \le 1 + \lambda^2$. Both are at most $(\lambda^2 + 1) \big( \frac1d + \min(\theta^2, 1) \big)$.
 :::
 
-For $d = 1024$ the threshold is $\lambda = 3.723$ (@fig:mnlb-threshold). Of $1024$ values of pure noise only one in five samples has a value beyond it.
+For $d = 1024$ the threshold is $\lambda = 3.723$ (@fig:mnlb-threshold). Among $1024$ values of pure noise there is one beyond it with a chance of $0.18$.
 
 ::: figure fig:mnlb-threshold {fig=p7-mnlb-threshold width=0.95 panels=2}
 The soft threshold for $d = 1024$, with $\lambda = 3.723$. (a) The function $s_\lambda(y)$ (solid) and the line $y$ (dotted). (b) The exact risk $r(\theta)$ for one coordinate (solid) and the risk $\min(\theta^2, 1)$ of the oracle (dashed). The risk goes to the limit $1 + \lambda^2 = 14.86$ (dotted).
@@ -51,7 +51,7 @@ For $j > d$ the loss is $\sum_{j > d} \theta_j^2 \le d^{-2\beta} Q \le Q \vareps
 The rule uses neither $\beta$ nor $Q$. For fixed $\beta$ and $Q$ the last term is small against $r$. So the rule has the minimax rate up to the factor $2 \ln d + 1$, which is about $4 \ln \frac1\varepsilon$. This is what "nearly" means here. The projection with a random $N$ from the data avoids the logarithm for these classes (@exr:mnlb-unbiased-risk).
 
 ::: example ex:mnlb-two-signals (Two signals)
-Let $\varepsilon = 0.001$ and $d = 10^6$, so $\lambda = 5.257$. The smooth signal is $\theta_j = j^{-3/2}$. The other signal has $\theta_j = j^{-1/2}$ if $j$ is a power of $2$, and $\theta_j = 0$ otherwise. The table has exact risks, divided by $\varepsilon^2$. The projection uses the best $N$ for the signal.
+Let $\varepsilon = 0.001$ and $d = 10^6$, so $\lambda = 5.257$. Both signals are $0$ for $j > d$. The smooth one is $\theta_j = j^{-3/2}$. The other one has $\theta_j = j^{-1/2}$ if $j$ is a power of $2$, and $\theta_j = 0$ otherwise. The table has exact risks, divided by $\varepsilon^2$. The projection uses the best $N$ for the signal.
 
 | Signal | Best projection | Soft threshold | Oracle |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Let $\varepsilon = 0.001$ and $d = 10^6$, so $\lambda = 5.257$. The smooth signa
 For the smooth signal the threshold pays for its ignorance. For the second signal, with only $20$ coefficients that are not $0$, it is better than every projection.
 :::
 
-For the value of a function at one point the price is real. Consider two Hölder classes with different exponents, and an estimator that must be good for both. At one point its risk must miss the minimax rate of one of the classes by a power of $\ln n$. This goes back to Oleg Lepskii [@lepskii1991] and to Lawrence Brown and Mark Low [@brownlow1996]. We state it without a proof.
+For the value of a function at one point the price is real. Take two Hölder classes with different exponents. For each estimator the worst risk at a point misses the minimax rate of one of them by a power of $\ln n$. Lepskii [@lepskii1991], and Brown and Low [@brownlow1996], proved this. We state it without a proof.
 
 ::: check chk:mnlb-adaptation
 1. Which bound does @thm:mnlb-oracle give for $\theta = 0$, and which one does its proof give?

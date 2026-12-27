@@ -14,7 +14,7 @@ Let $\mathcal{P}(\beta, L)$ be the set of all probability densities on $\mathbb{
 
 For $\beta = 1$ we have $l = 0$, and the class has the functions with the Lipschitz constant $L$. For $\beta = 2$ we have $l = 1$, and the derivative $g'$ has the Lipschitz constant $L$. Each function with $\lvert g'' \rvert \le L$ belongs to it. Here $g^{(0)} = g$.
 
-The class controls the error of Taylor's formula. For $x, x + u \in I$
+For $x, x + u \in I$ the error of Taylor's formula satisfies
 $$ \Big\lvert g(x + u) - \sum_{j=0}^{l} \frac{g^{(j)}(x)}{j!} u^j \Big\rvert \le \frac{L}{l!} \lvert u \rvert^\beta . $$ {#eq:mnlb-taylor}
 For $l = 0$ this is the definition. For $l \ge 1$ the last term of Taylor's formula with the terms up to the order $l - 1$ is $g^{(l)}(\xi) u^l / l!$ with a point $\xi$ between $x$ and $x + u$, and $\lvert g^{(l)}(\xi) - g^{(l)}(x) \rvert \le L \lvert u \rvert^{\beta - l}$.
 
@@ -26,7 +26,7 @@ For a symmetric kernel this is the formula of P2.
 
 The kernel $K$ is a **kernel of order $m$** if $\int \lvert u \rvert^m \lvert K(u) \rvert \, du < \infty$ and
 $$ \int u^j K(u) \, du = 0 , \qquad j = 1, \ldots, m - 1 . $$ {#eq:mnlb-order}
-Books differ here by one: some call this the order $m - 1$. A symmetric density with a finite variance has the order $2$.
+Some books call this the order $m - 1$. A symmetric density with a finite variance has the order $2$.
 
 ::: proposition prop:mnlb-kernels (Kernels of each order) {lean="none: Mathlib has no kernels with vanishing moments"}
 For each $m \ge 1$ there is a bounded kernel of order $m$ that vanishes outside $[-1, 1]$. For $m \ge 3$ each kernel of order $m$ is negative on a set of positive length.
@@ -43,14 +43,14 @@ Let $m \ge 3$. Then $\int u^2 K(u) \, du = 0$. If $K \ge 0$ almost everywhere, t
 ::: example ex:mnlb-order-four (A kernel of order 4)
 For $m = 3$ the polynomials $\varphi_0^2 = \frac12$ and $\varphi_2(u) = \sqrt{\frac52} \cdot \frac{3 u^2 - 1}{2}$ give, with $\varphi_1(0) = 0$,
 $$ K(u) = \frac12 - \frac58 (3 u^2 - 1) = \frac{9 - 15 u^2}{8} , \qquad \lvert u \rvert \le 1 . $$
-By symmetry the third moment is $0$ as well, so the order is $4$. The kernel is negative for $\lvert u \rvert > \sqrt{0.6} = 0.775$. The kernel $\frac{15}{32} (1 - u^2)(3 - 7 u^2)$ also has the order $4$, and it has no jumps (@fig:mnlb-kernels). For $1000$ normal observations and its best bandwidth $1.53$, its mean integrated squared error is $0.00066$. The kernel $\frac34 (1 - u^2)$ of the order $2$ has $0.00098$ at its best bandwidth $0.60$.
+By symmetry the third moment is $0$ as well, so the order is $4$. The kernel $\frac{15}{32} (1 - u^2)(3 - 7 u^2)$ also has the order $4$, and it has no jumps (@fig:mnlb-kernels). For $1000$ normal observations and its best bandwidth $1.53$, its mean integrated squared error is $0.00066$. The kernel $\frac34 (1 - u^2)$ of the order $2$ has $0.00098$ at best.
 :::
 
 ::: figure fig:mnlb-kernels {fig=p7-mnlb-kernels width=0.95 panels=2}
 Two kernels and their estimates. (a) The kernel $\frac34 (1 - u^2)$ of the order $2$ (dashed) and the kernel $\frac{15}{32}(1 - u^2)(3 - 7u^2)$ of the order $4$ (solid), which is negative near the ends of its interval. (b) The mean $E \hat f_h$ of both estimates for the bandwidth $h = 1$, and the normal density (dotted). The mean of the kernel of the order $4$ (solid) is nearer to the density than the other one (dashed).
 :::
 
-An estimate with such a kernel can be negative at some points. Then we take its positive part. Since $f \ge 0$, the positive part is at least as near to $f(x)$.
+An estimate with such a kernel can be negative at some points. Since $f \ge 0$, its positive part is then nearer to $f(x)$.
 
 ::: lemma lem:mnlb-bounded (Densities of the class are bounded) {lean="none: Mathlib has no kernel estimates of densities"}
 There is a number $F$ that depends only on $\beta$ and $L$, with $f(x) \le F$ for all $f \in \mathcal{P}(\beta, L)$ and all $x$.
@@ -65,14 +65,11 @@ Let $K$ be the kernel of @prop:mnlb-kernels with the order $l + 1$. By @eq:mnlb-
 ::: theorem thm:mnlb-kernel-upper (Upper bound at a point) {lean="none: Mathlib has no kernel estimates of densities"}
 Let $K$ be a kernel of an order $m \ge \beta$ with $\int K^2 < \infty$, and let $X_1, \ldots, X_n$ be independent with the density $f \in \mathcal{P}(\beta, L)$. Then for each $h > 0$ and each $x$
 $$ E \big( \hat f_h(x) - f(x) \big)^2 \le A^2 h^{2\beta} + \frac{B}{nh} , $$ {#eq:mnlb-bias-variance}
-with $A = \frac{L}{l!} \int \lvert u \rvert^\beta \lvert K \rvert$ and $B = F \int K^2$. For $h = n^{-1/(2\beta + 1)}$ we get
+with $A = \frac{L}{l!} \int \lvert u \rvert^\beta \lvert K \rvert$ and $B = F \int K^2$, which depend only on $\beta$, $L$ and $K$. For $h = n^{-1/(2\beta + 1)}$ we get
 $$ \sup_{f \in \mathcal{P}(\beta, L)} \, \sup_{x \in \mathbb{R}} \, E \big( \hat f_h(x) - f(x) \big)^2 \le (A^2 + B) \, n^{-2\beta/(2\beta + 1)} . $$ {#eq:mnlb-upper-rate}
-The numbers $A$ and $B$ depend only on $\beta$, $L$ and $K$.
 :::
 
 ::: proof
-The error is the sum of the squared bias and the variance.
-
 *Bias.* The substitution $z = x + h u$ gives $E \hat f_h(x) = \frac1h \int K \big( \frac{z - x}{h} \big) f(z) \, dz = \int K(u) f(x + hu) \, du$. Since $l \le m - 1$, the moments $1, \ldots, l$ of $K$ are $0$. So we may subtract Taylor's polynomial, whose integral against $K$ is $f(x)$. By @eq:mnlb-taylor
 $$ \lvert E \hat f_h(x) - f(x) \rvert \le \int \lvert K(u) \rvert \, \frac{L}{l!} \lvert h u \rvert^\beta \, du = A h^\beta . $$
 The integral is finite because $\lvert u \rvert^\beta \le 1 + \lvert u \rvert^m$.
@@ -90,7 +87,7 @@ Three estimates from one sample with $n = 200$ and the normal kernel (solid), wi
 
 ## The constant for one density
 
-The theorem holds for all densities of a class. For a single density we can say more in the limit.
+For a single density we can say more in the limit.
 
 ::: proposition prop:mnlb-mise (The integrated error of one density) {lean="none: Mathlib has no kernel estimates of densities"}
 Let $K$ be a kernel of order $2$ with $\int K^2 < \infty$ and $\kappa = \int u^2 K(u) \, du \neq 0$. Let $f$ be a density with $\int f^2 < \infty$ whose derivative $f'$ is absolutely continuous with $0 < \int (f'')^2 < \infty$. If $h \to 0$ and $nh \to \infty$, then
@@ -98,11 +95,11 @@ $$ E \int (\hat f_h - f)^2 \, dx = \frac{\int K^2}{nh} + \frac{h^4}{4} \kappa^2 
 :::
 
 ::: proof
-As above, the integral of the variance is $\frac{1}{nh} \int K^2 - \frac1n \int (E \hat f_h)^2$. The function $E \hat f_h = \int K(u) f(\cdot + hu) \, du$ is a mean of shifts of $f$, so its norm in $L^2$ is at most $\int \lvert K \rvert \cdot \big( \int f^2 \big)^{1/2}$. The second term is therefore $O(\frac1n) = o(\frac{1}{nh})$.
+The integral of the variance is $\frac{1}{nh} \int K^2 - \frac1n \int (E \hat f_h)^2$. The norm of $E \hat f_h = \int K(u) f(\cdot + hu) \, du$ in $L^2$ is at most $\int \lvert K \rvert$ times that of $f$, so the second term is $O(\frac1n) = o(\frac{1}{nh})$.
 
 Taylor's formula with the integral remainder, and $\int u K = 0$, give for the bias
 $$ E \hat f_h(x) - f(x) = h^2 \int \!\! \int_0^1 K(u) u^2 (1 - t) f''(x + t h u) \, dt \, du . $$
-Shifts are continuous in $L^2$, so $f''(\cdot + thu) \to f''$ in $L^2$ for each $u$ and $t$. The norms are bounded, and $K(u) u^2$ is integrable. By dominated convergence the double integral tends to $\frac{\kappa}{2} f''$ in $L^2$. This gives the second term.
+Shifts are continuous in $L^2$, so by dominated convergence the double integral tends to $\frac{\kappa}{2} f''$ in $L^2$. This gives the second term.
 :::
 
 The sum of the two main terms $\frac{R}{nh} + \frac{h^4 S}{4}$, with $R = \int K^2$ and $S = \kappa^2 \int (f'')^2$, is least at
@@ -110,7 +107,7 @@ $$ h = \Big( \frac{R}{S n} \Big)^{1/5} , \qquad \text{with the value } \; \tfrac
 For the normal kernel and the law $N(\mu, \sigma^2)$ we have $R = \frac{1}{2 \sqrt\pi}$ and $S = \frac{3}{8 \sqrt\pi \, \sigma^5}$. So $h = \big( \frac43 \big)^{1/5} \sigma n^{-1/5}$, and $\big( \frac43 \big)^{1/5} = 1.0592$ is the factor $1.06$ of the rule in P2.
 
 ::: example ex:mnlb-exact-errors (How soon is the limit reached?)
-For $\sigma = 1$ the constant in @eq:mnlb-best-bandwidth is $0.3329$. The exact errors of the first table, times $n^{4/5}$, are $0.2154$, $0.2586$ and $0.2865$ for $n = 100$, $1000$ and $10000$, and $0.3215$ for $n = 10^7$. So the limit comes slowly. But already for $n = 100$ the bandwidth $1.06 \, n^{-1/5}$ gives the error $0.00545$, and the best one is $0.00541$.
+For $\sigma = 1$ the constant in @eq:mnlb-best-bandwidth is $0.3329$. The exact errors of the first table, times $n^{4/5}$, are $0.2154$, $0.2586$ and $0.2865$ for $n = 100$, $1000$ and $10000$, and $0.3215$ for $n = 10^7$. So the limit comes slowly. But for $n = 100$ the bandwidth $1.06 \, n^{-1/5}$ gives $0.00545$, and the best one gives $0.00541$.
 :::
 
 ::: check chk:mnlb-kernel

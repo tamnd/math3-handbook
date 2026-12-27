@@ -2,11 +2,11 @@
 title: Lower bounds from two points
 ---
 
-Every method has a worst case. How small can the error in the worst case be? A bound from below must hold for all methods, also for those that nobody has found yet.
+How small can the error in the worst case be? A bound from below must hold for all methods, also for those that nobody has found yet.
 
 Let $P_\theta$, $\theta \in \Theta$, be the possible laws of the whole sample. We estimate $q(\theta)$, a point of a metric space with the distance $d$. An estimator $T$ is a function of the sample with values in this space, such that all $d(T, q(\theta))$ are measurable. The **minimax risk** for the squared distance is
 $$ \inf_T \, \sup_{\theta \in \Theta} \, E_\theta \, d \big( T, q(\theta) \big)^2 . $$ {#eq:mnlb-minimax-risk}
-A [[minimax-rule|minimax rule]] reaches the infimum. In this chapter we ask only for the order in $n$. A sequence $r_n$ is the **minimax rate** if the minimax risk for $n$ observations lies between $c \, r_n$ and $C r_n$ with constants $0 < c \le C$ that do not depend on $n$. An upper bound comes from one method. The lower bound is the subject of the next three sections.
+A [[minimax-rule|minimax rule]] reaches the infimum. In this chapter we ask only for the order in $n$. A sequence $r_n$ is the **minimax rate** if the minimax risk for $n$ observations lies between $c \, r_n$ and $C r_n$ with constants $0 < c \le C$ that do not depend on $n$.
 
 ## From estimates to tests
 
@@ -32,7 +32,7 @@ The maximum is at least the mean of the two risks. By @lem:mnlb-reduction this m
 
 The bound covers randomized estimators. Such a rule is a function of the sample and of a random number whose law does not depend on $\theta$, and this number does not change $d_{TV}$.
 
-Two things must hold at the same time. The points must be far apart, and the laws of the *whole* sample must be near. For $n$ independent observations we can use the affinity, which is a product (@eq:umpt-affinity-bounds), or [[pinsker-inequality|Pinsker's inequality]] (@eq:lsi-pinsker). In the second case the relative entropy of the sample is the sum of those of the observations.
+The points must be far apart, but the laws of the *whole* sample must be near. For $n$ independent observations we can use the affinity, which is a product (@eq:umpt-affinity-bounds), or [[pinsker-inequality|Pinsker's inequality]] (@eq:lsi-pinsker). In the second case the relative entropy of the sample is the sum of those of the observations.
 
 ::: example ex:mnlb-normal-mean (The mean of a normal law)
 The sample has $n$ independent values from $N(\theta, 1)$. Take the two points $\theta = \pm \frac{s}{\sqrt n}$. The sample mean is sufficient, with the law $N \big( \theta, \frac1n \big)$. So $1 - d_{TV} = 2 \Phi(-s)$, and the bound is $\frac{s^2 \Phi(-s)}{n}$. Its largest value is $\frac{0.1657}{n}$, for $s = 1.19$.
@@ -44,7 +44,7 @@ The true minimax risk is $\frac1n$ (@prop:dcsn-mean-minimax). So two points find
 
 For the squared distance one factor $2$ is lost in the test. Indeed $d(T, q_0)^2 + d(T, q_1)^2 \ge \frac12 (2s)^2$ at each sample. If $p_0$ and $p_1$ are densities of the two laws, then the sum of the risks is at least $\int 2s^2 \min(p_0, p_1) \, d\mu$. So
 $$ \max_{i = 0, 1} E_{\theta_i} \, d \big( T, q(\theta_i) \big)^2 \ge s^2 \Big( 1 - d_{TV} \big( P_{\theta_0}, P_{\theta_1} \big) \Big) . $$ {#eq:mnlb-direct}
-For the normal mean this gives $\frac{0.331}{n}$. The way through tests is the one that we can extend to many hypotheses.
+For the normal mean this gives $\frac{0.331}{n}$. But the way through tests extends to many hypotheses.
 
 ## A density at a point
 
@@ -78,13 +78,13 @@ Let $C = \max \big( \frac12, \frac{L_1^2}{b} \int K^2 \big)$. The relative entro
 Two densities that are hard to tell apart. The solid curve is $f_0$, a normal density. The dashed curve is $f_1$, with a small bump at $x_0$ and an equal hollow beside it. The values at $x_0$ differ by $2s$. The total variation distance for one observation is half the area between the curves.
 :::
 
-The height of the bump is $h^\beta$ and its area has the order $h^{\beta + 1}$. But the relative entropy has the order $h^{2\beta + 1}$. So a bump with $n h^{2\beta + 1} \approx 1$ stays hidden, and this is the same equation as for the best bandwidth.
+A bump with $n h^{2\beta + 1} \approx 1$ stays hidden, and this is the same equation as for the best bandwidth.
 
 ## Which numbers have the rate of a mean?
 
-The value $f(x_0)$ is a linear functional of the density $f$. So is $\int a f \, dx$ with a known function $a$. If $\lvert a \rvert \le 1$, then the mean of the $a(X_i)$ has a squared error of at most $\frac1n$ for every density. An example is the distribution function at a point, with $a = \mathbf{1}_{(-\infty, x_0]}$. No smoothness is needed.
+The value $f(x_0)$ is a linear functional of the density $f$. So is $\int a f \, dx$ with a known function $a$. If $\lvert a \rvert \le 1$, the mean of the $a(X_i)$ has a squared error of at most $\frac1n$ for every density. An example is the distribution function at a point, with $a = \mathbf{1}_{(-\infty, x_0]}$.
 
-At a point the rate is slower, because $f(x_0)$ is no mean of a bounded function of $X_i$. A bump of the height $h^\beta$ changes $f(x_0)$ by $h^\beta$, but it changes $\int a f \, dx$ by at most $h^{\beta + 1} \int \lvert K \rvert$ times a constant. For the derivative $f'(x_0)$ with $\beta > 1$ the change is $h^{\beta - 1}$, and the rate is slower again (@exr:mnlb-derivative).
+At a point the rate is slower (@thm:mnlb-point-lower). The bump changes $f(x_0)$ by the order $h^\beta$, but $\int a f \, dx$ by at most the order $h^{\beta + 1}$. For the derivative $f'(x_0)$ with $\beta > 1$ the order is $h^{\beta - 1}$, and the rate is slower again (@exr:mnlb-derivative).
 
 ::: check chk:mnlb-two-points
 1. What does @thm:mnlb-le-cam give if the two laws are equal and $q(\theta_0) \ne q(\theta_1)$?

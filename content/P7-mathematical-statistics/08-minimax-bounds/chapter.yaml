@@ -1,0 +1,5 @@
+title: "Nonparametric estimation and minimax lower bounds by Le Cam, Fano and Assouad"
+budget: 35
+concepts: [minimax-risk, rate-of-convergence-minimax, holder-class, higher-order-kernel, local-polynomial-estimator, le-cam-two-point-method, varshamov-gilbert-lemma, assouad-lemma, sobolev-ellipsoid, orthogonal-series-estimator, pinsker-constant, oracle-inequality, adaptive-estimator, local-differential-privacy, randomized-response]
+figures: [p7-mnlb-price, p7-mnlb-kernels, p7-mnlb-bandwidths, p7-mnlb-endpoint, p7-mnlb-two-points, p7-mnlb-packing, p7-mnlb-cube, p7-mnlb-threshold, p7-mnlb-privacy]
+sources: [tsybakov2009, yu1997, vandervaart1998, duchi2018, rosenblatt1956, parzen1962, lecam1973, stone1974, ibragimovhasminskii1981, stone1980, pinsker1980, nussbaum1999, assouad1983, donohojohnstone1994, lepskii1991, brownlow1996, warner1965, mathlib2026]
