@@ -109,6 +109,7 @@ The bound $w$ is carried along in the induction. So the collection is done by ha
 
 1. The part $\exists u \le b \, \exists y \, \theta$ is equivalent to $\exists y \, \exists u \le b \, \theta$. The formula after $\exists y$ is bounded. By collection for $\Sigma_1$ the whole is equivalent to
 $$ \exists w \; \forall x \le a \; \exists y \le w \; \exists u \le b \; \theta(x, u, y) . $$
+
 2. We can choose $u \le 2$ as large as possible. The least witnesses are $y = 0$ for $x = 0$, $y = 0$ for $x = 1$ with $u = 1$, $y = 2$ for $x = 2$ and $y = 7$ for $x = 3$. So $w = 7$.
 :::
 
@@ -125,6 +126,7 @@ For $m = a$ it follows that $c, d$ is not one-to-one. So two numbers have the sa
 1. The formula $\exists y \, P(x, y)$ is $\Sigma_1$ after joining the three quantifiers in front. For $x = 0$ code the sequence with the one member 1. Let $c, d$ be codes for $x$, with the value $y$. We apply @lem:frag-coding to the $\Sigma_1$ formula
 $$ \bigl( i \le x \wedge z = \beta(c, d, i) \bigr) \vee \bigl( i = S(x) \wedge z = y + y \bigr) $$
 for $i \le S(x)$. It gives $c', d'$ whose sequence has the same members up to $x$ and then $y + y$. So $P(S(x), y + y)$.
+
 2. Yes. $T$ is primitive recursive, so this is @cor:frag-primitive-recursive. Directly: by part 1 the function $2^z$ is defined in $\mathsf{I}\Sigma_1$, and @lem:frag-recursion applies with $h(i, z) = 2^z$. The induction is for "there is a code of the sequence $T(0), \dots, T(x)$", a $\Sigma_1$ formula. The tower grows much faster than $2^x$, but it needs no more quantifiers.
 :::
 

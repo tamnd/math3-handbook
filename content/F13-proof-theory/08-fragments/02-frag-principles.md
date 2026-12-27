@@ -29,7 +29,7 @@ $$ A(0) \wedge \forall x \, \bigl( A(x) \rightarrow A(S(x)) \bigr) \rightarrow \
 for each bounded formula $A(x)$, which can have more free variables. For a class $\Gamma$ of formulas:
 
 1. **Σₙ induction** is the schema @eq:frag-induction for all $A$ in $\Sigma_n$. The theory $\mathsf{I}\Sigma_n$ is $\mathsf{I}\Sigma_0$ with this schema, and $\mathsf{I}\Pi_n$ is $\mathsf{I}\Sigma_0$ with the schema for $\Pi_n$.
-2. The **least number principle for a class of formulas** $\Gamma$ is the schema
+2. The **least number principle for a class** $\Gamma$ of formulas is the schema
 $$ \exists x \, A(x) \rightarrow \exists x \, \bigl( A(x) \wedge \forall y < x \; \neg A(y) \bigr) $$ {#eq:frag-least}
 for all $A$ in $\Gamma$. The theories $\mathsf{L}\Sigma_n$ and $\mathsf{L}\Pi_n$ are $\mathsf{I}\Sigma_0$ with this schema for $\Sigma_n$ and for $\Pi_n$.
 :::

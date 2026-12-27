@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The theory $\mathsf{I}\Sigma_n$ allows induction for formulas with $n$ changes of unbounded quantifiers (@def:frag-sigma-induction). Induction for $\Sigma_n$, induction for $\Pi_n$ and the least number principle for either class prove the same formulas (@thm:frag-induction-least).
+- The theory $\mathsf{I}\Sigma_n$ allows induction for formulas with $n$ alternating blocks of unbounded quantifiers, the first one of type $\exists$ (@def:frag-sigma-induction). Induction for $\Sigma_n$, induction for $\Pi_n$ and the least number principle for either class prove the same formulas (@thm:frag-induction-least).
 - Collection finds one bound for the witnesses of finitely many numbers. It lies between two steps of induction (@thm:frag-collection), and no two steps are equal (@thm:frag-strict).
 - $\mathsf{I}\Sigma_1$ codes finite sequences and defines functions by recursion (@lem:frag-coding, @lem:frag-recursion). So it proves everything that $\mathsf{PRA}$ proves (@thm:frag-pra-in-isigma).
 - As a rule of the sequent calculus, induction stops the elimination of some cuts. These cuts have a formula of the class of the induction, and all others can be removed (@thm:frag-free-cut).
