@@ -21,7 +21,7 @@ title: Summary
 | $k\binom{x_1, \dots, x_n}{y_1, \dots, y_n}$ | the determinant of the matrix with the entries $k(x_i, y_j)$ | @sec:fdet-series |
 | $D(\lambda)$, $D_k(\lambda)$ | the Fredholm determinant of the kernel $k$ | @sec:fdet-series |
 | $D(x, y; \lambda)$ | the first minor of the kernel $k$ | @sec:fdet-minor |
-| $k_n$ | in @sec:fdet-traces, the kernel of the operator $K^n$ | @sec:fdet-traces |
+| $k_n(x, y)$ | the kernel of the operator $K^n$ | @sec:fdet-traces |
 | $\mu_j$ | the nonzero eigenvalues of $K$, each repeated by its multiplicity | @sec:fdet-traces |
 | $\det_2(I - A)$ | the regularized determinant of a Hilbert-Schmidt operator $A$ | @sec:fdet-regularized |
 | $\operatorname{tr} T$ | the trace of a product $T$ of two Hilbert-Schmidt operators | @sec:fdet-trace-class |
