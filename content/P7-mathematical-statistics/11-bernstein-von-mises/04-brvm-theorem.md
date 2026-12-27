@@ -65,11 +65,11 @@ Take $C = B_{M_n}$ with the sequence of step 2. For $\tilde\Pi_n$ the mass outsi
 Let $0 < \theta_0 < 1$. The coin is differentiable in quadratic mean (@prop:cgla-dqm-sufficient) with $I = \frac{1}{\theta_0 (1 - \theta_0)}$, and @ex:brvm-schwartz-coin has the tests. So the theorem holds for Ann and for Carl. With $T_n = \bar X$ and $\hat I_n = \frac{1}{\bar X (1 - \bar X)}$ the normal law is that of Bob. This proves the statement of @sec:conj-large-samples for a coin.
 :::
 
+The theorem has no speed in it, and Carl needs many more data than Ann (@fig:brvm-distance).
+
 ::: figure fig:brvm-distance {fig=p7-brvm-distance width=0.8}
 The total variation distance between the posterior law of a coin with $30$ percent heads and $N(0.3, 0.21/n)$, on logarithmic axes: for the uniform prior (solid) and for the prior $\operatorname{Beta}(20, 5)$ (dashed). The dotted line is $0.233/\sqrt n$.
 :::
-
-The theorem has no speed in it, and Carl needs many more data than Ann (@fig:brvm-distance).
 
 ::: check chk:brvm-theorem
 1. Which step fails if the prior density is $0$ at $\theta_0$? What happens for the density $\frac32 \theta^2$ on $(-1, 1)$ and $\theta_0 = 0$?

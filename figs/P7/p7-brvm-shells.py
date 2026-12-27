@@ -58,7 +58,7 @@ def shells(a, b):
     a.label((DELTA * math.cos(-0.75), DELTA * math.sin(-0.75)), "\\delta", pos="below right", size="footnotesize")
     a.label((-2.15, 0.0), "\\Theta", pos="center")
     a.caption = "the parts of the parameter set"
-    b.axes(0, 1.4, LOW, 0, xlabel="\\theta", ylabel="", xticks=[0.29, 1], yticks=[-30, -20, -12.5, 0], over=0.25, zero="",
+    b.axes(0, 1.4, LOW, 1.8, xlabel="\\theta", ylabel="", xticks=[0.29, 1], yticks=[-30, -20, -12.5, 0], over=0.1, zero="",
            origin=(0, LOW))
     b.helper((START, LOW), (START, bound(START)))
     b.curve(EXACT)

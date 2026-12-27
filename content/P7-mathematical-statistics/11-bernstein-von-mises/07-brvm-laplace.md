@@ -16,7 +16,7 @@ Then
 $$ \int_\Theta L_n \, d\pi = \Big( \frac{2\pi}{n} \Big)^{k/2} \, \frac{L_n(\hat\theta_n) \, \pi(\hat\theta_n)}{\sqrt{\det I}} \, ( 1 + o_P(1) ) . $$ {#eq:brvm-laplace}
 :::
 
-In the first factor $\pi$ is the number. The right side without its last factor is the **Laplace approximation of the evidence**. In practice $J_n(\hat\theta_n)$ takes the place of $I$, and by @eq:brvm-curvature this is allowed.
+In the first factor $\pi$ is the number. The right side without its last factor is the **Laplace approximation of the evidence** (@fig:brvm-laplace). In practice $J_n(\hat\theta_n)$ takes the place of $I$, and by @eq:brvm-curvature this is allowed.
 
 ::: proof
 By condition 3 $\hat\theta_n \to \theta_0$ in probability. Let $0 < \tau < \frac12$. We write $A \le B$ for symmetric matrices if $B - A$ has no negative eigenvalue.

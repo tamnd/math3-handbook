@@ -23,7 +23,7 @@ ALT = ("Twenty horizontal intervals in each panel, one above the other, with a d
 @figure("p7-brvm-wrong-model", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def wrong_model(a, b):
     for p, r, words in ((a, SHORT, "the intervals of the model"), (b, LONG, "with the true standard error")):
-        p.axes(-2, 2, 0, SAMPLES + 0.5, xlabel="", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=(), over=0.25, zero="", origin=(0, 0))
+        p.axes(-2, 2, 0, SAMPLES + 1.2, xlabel="", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=(), over=0.25, zero="", origin=(0, 0))
         for i, m in enumerate(MEANS):
             y = i + 1
             dash = "dashed" if abs(m) > r else "solid"

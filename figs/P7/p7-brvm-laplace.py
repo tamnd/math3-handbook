@@ -29,7 +29,7 @@ ALT = ("(a) For 3 of 10 a skew solid curve with its top 1 at 0.3 and a symmetric
 @figure("p7-brvm-laplace", size=(FULL, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def laplace(a, b):
     for p, n, k, x0, xt in ((a, 10, 3, -0.2, [0.3, 1]), (b, 100, 36, -0.2, [0.36, 1])):
-        p.axes(x0, 1, 0, 1, xlabel="\\theta", ylabel="", xticks=[0] + xt, yticks=[0.5, 1], over=0.25, zero="", origin=(x0, 0))
+        p.axes(x0, 1, 0, 1.03, xlabel="\\theta", ylabel="", xticks=[0] + xt, yticks=[0.5, 1], over=0.08, zero="", origin=(x0, 0))
         f, g = likelihood(n, k), curve(n, k)
         p.curve([(i / 200, f(i / 200)) for i in range(201)])
         p.curve([(x0 + (1 - x0) * i / 240, g(x0 + (1 - x0) * i / 240)) for i in range(241)], color="ink", dash="dashed", width=0.9)

@@ -38,7 +38,7 @@ def coin(a, b, c):
                                       (c, 1000, 0.24, 0.36, 28, [0.24, 0.3, 0.36], [10, 20])):
         f, g = posterior(n), normal(n)
         assert max(f(x0 + (x1 - x0) * i / 500) for i in range(1, 500)) < top * 1.02
-        p.axes(x0, x1, 0, top, xlabel="\\theta", ylabel="", xticks=xt, yticks=yt, over=0.25, zero="", origin=(x0, 0))
+        p.axes(x0, x1, 0, 1.08 * top, xlabel="\\theta", ylabel="", xticks=xt, yticks=yt, over=0.07 * (x1 - x0), zero="", origin=(x0, 0))
         xs = [x0 + (x1 - x0) * i / 120 for i in range(121)]
         p.curve([(x, f(x)) for x in xs])
         p.curve([(x, g(x)) for x in xs], color="ink", dash="dashed", width=0.9)
