@@ -21,4 +21,4 @@ title: Summary
 | $\mathcal{L}_{\mathbb{Z}}$ | the language with $+$, $<$, $0$, $1$ and $D_n$ for $n \geq 2$ | 4.6 |
 | $T_{\mathbb{Z}}$ | the theory of the integers with addition, order and divisibility by each $n$ | 4.6 |
 | $\varphi_{-\infty}$ | the form of $\varphi$ for values of $x$ below all bounds | 4.6 |
-| $T^*$ | a model companion of $T$ | 4.8 |
+| $T^{*}$ | a model companion of $T$ | 4.8 |

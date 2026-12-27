@@ -69,7 +69,7 @@ By @lem:dfn-qe-one we eliminate $\exists x$ from a formula $\exists x \, \psi$, 
 
 *Negations.* Since $1$ is the least positive element, $\neg (s < t)$ is equivalent to $t < s + 1$. The formula $s = t$ is equivalent to $s < t + 1 \wedge t < s + 1$, and $\neg (s = t)$ to $s < t \vee t < s$. After this step only formulas $D_m(s)$ can have a negation in front.
 
-*One coefficient.* Collect $x$. Each atomic formula with $x$ now has the form $t < kx$, $kx < t$ or $D_m(kx + t)$ with an integer $k \geq 1$. For the last form note that $D_m(-s)$ is equivalent to $D_m(s)$. Let $l$ be the least common multiple of all $k$. In an ordered group, $s < t$ holds if and only if $js < jt$, for $j \geq 1$. In the same way $D_m(s)$ holds if and only if $D_{jm}(js)$ holds, since $js = jmz$ implies $s = mz$. With $j = l / k$ each formula gets the coefficient $l$.
+*One coefficient.* Collect $x$. Each atomic formula with $x$ now has the form $t < kx$, $kx < t$ or $D_m(kx + t)$ with an integer $k \geq 1$. For the last form we use that $D_m(-s)$ is equivalent to $D_m(s)$. Let $l$ be the least common multiple of all $k$. In an ordered group, $s < t$ holds if and only if $js < jt$, for $j \geq 1$. In the same way $D_m(s)$ holds if and only if $D_{jm}(js)$ holds, since $js = jmz$ implies $s = mz$. With $j = l / k$ each formula gets the coefficient $l$.
 
 *No coefficient.* Now $x$ occurs only in $lx$. So $\exists x \, \psi$ is equivalent to $\exists x \, (\psi' \wedge D_l(x))$, where $\psi'$ has $x$ in the place of $lx$. For $l = 1$ leave out $D_l(x)$.
 
@@ -87,11 +87,11 @@ Let $\mathfrak{G}$ be a model. The map $k \mapsto k \cdot 1$ from $\mathbb{Z}$ t
 ## Definable sets of integers
 
 ::: proposition prop:qelm-integer-sets (Definable subsets of the integers)
-A set $X \subseteq \mathbb{Z}$ is definable in $\mathbb{Z}$ with parameters, in $\mathcal{L}_{\mathbb{Z}}$, if and only if there are $N \geq 0$ and $p \geq 1$ such that for all $x > N$ and for all $x < -N - p$ we have $x \in X$ if and only if $x + p \in X$.
+A set $X \subseteq \mathbb{Z}$ is *periodic at both ends* if there are $N \geq 0$ and $p \geq 1$ such that $x \in X \iff x + p \in X$ for all $x > N$ and for all $x < -N - p$. The sets that are definable in $\mathbb{Z}$ with parameters, in the language $\mathcal{L}_{\mathbb{Z}}$, are exactly the sets that are periodic at both ends.
 :::
 
 ::: proof
-Let $\theta(x)$ be a quantifier-free formula with parameters that defines $X$. An atomic formula without divisibility has a constant truth value on $x > N$ and on $x < -N$ for some $N$. An atomic formula $D_m(kx + b)$ has the period $m$. Take a common $N$, and let $p$ be the product of all $m$. Conversely, a set with this property is the union of a finite set, of finitely many sets $\{x > N : x \equiv r \pmod p\}$, and of finitely many sets $\{x < -N : x \equiv r \pmod p\}$. Each of them is definable.
+Let $\theta(x)$ be a quantifier-free formula with parameters that defines $X$. An atomic formula without divisibility has a constant truth value on $x > N$ and on $x < -N$ for some $N$. An atomic formula $D_m(kx + b)$ has the period $m$. Take a common $N$, and let $p$ be the product of all $m$. Conversely, a set that is periodic at both ends is the union of a finite set, of finitely many sets $\{x > N : x \equiv r \pmod p\}$, and of finitely many sets $\{x < -N : x \equiv r \pmod p\}$. Each of them is definable.
 :::
 
 @fig:qelm-periodic shows such a set.

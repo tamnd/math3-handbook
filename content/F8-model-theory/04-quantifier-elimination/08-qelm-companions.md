@@ -7,10 +7,10 @@ The existentially closed linear orders are the models of $\operatorname{DLO}$. S
 ## Companions
 
 ::: definition def:qelm-model-companion (Model companion)
-Let $T$ be an $\mathcal{L}$-theory. A **model companion** of $T$ is a model complete $\mathcal{L}$-theory $T^*$ such that each model of $T$ is a substructure of a model of $T^*$, and each model of $T^*$ is a substructure of a model of $T$.
+Let $T$ be an $\mathcal{L}$-theory. A **model companion** of $T$ is a model complete $\mathcal{L}$-theory $T^*$ with two properties. Each model of $T$ is a substructure of a model of $T^*$. Each model of $T^*$ is a substructure of a model of $T$.
 :::
 
-By @thm:cpct-universal-part the condition on substructures says that $T$ and $T^*$ have the same universal consequences, $T_\forall = T^*_\forall$. So the companion adds no new universal statement. It adds solutions.
+By @thm:cpct-universal-part the two properties say that $T$ and $T^*$ have the same universal consequences, $T_\forall = T^*_\forall$. So the companion adds no new universal statement. It adds solutions.
 
 ::: example ex:qelm-companions (Three companions)
 1. $T_\infty$ is a model companion of the empty theory in the language without symbols. Each set lies in an infinite set.
