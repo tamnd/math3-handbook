@@ -2,7 +2,7 @@
 title: Huber's theorem
 ---
 
-For exactly normal data the mean is the best estimate of the center, and for contaminated data it can be very poor. Which equation is best if a share $\varepsilon$ of the data is wrong? Peter Huber answered this in 1964 [@huber1964]. Again $k$ is a cut, not a dimension.
+Which equation is best if a share $\varepsilon$ of the data is wrong? Peter Huber answered this in 1964 [@huber1964]. Again $k$ is a cut, not a dimension.
 
 ## The game
 
@@ -37,21 +37,19 @@ because the terms with $k^2$ cancel: $(1 - \varepsilon) (2 k \varphi_0(k) - 2 k^
 
 *Step 3.* Let $E_{F_0} \psi^2 < \infty$, since otherwise the price is $\infty$. We have $\lambda_{F_0}(s) = \int \psi(y) f_0(y + s) \, dy$. The function $\ln f_0$ has slopes between $-k$ and $k$, so $\lvert f_0(y + s) - f_0(y) \rvert \le (e^{k \lvert s \rvert} - 1) f_0(y)$. By dominated convergence $\lambda_{F_0}'(0) = \int \psi f_0' \, dy = - E_{F_0} (\psi \psi_k)$. By the Cauchy-Schwarz inequality $\lambda_{F_0}'(0)^2 \le E_{F_0} \psi^2 \cdot I_0$. So $v(\psi, F_0) \ge 1/I_0$, with equality for $\psi = \psi_k$.
 
-*Step 4.* Let $F = (1 - \varepsilon) \Phi + \varepsilon G$. The function $\psi_k$ has corners at $\pm k$. If $F$ has mass there, the right and the left derivative of $\lambda_F$ at $0$ are $-F((-k, k])$ and $-F([-k, k))$. By symmetry they are equal, so
-$$ - \lambda_F'(0) = F((-k, k)) + F(\{k\}) \ge (1 - \varepsilon)(2 \Phi(k) - 1) = I_0 . $$
-Also $E_F \psi_k^2 \le (1 - \varepsilon) E \min(Z^2, k^2) + \varepsilon k^2 = I_0$. Hence $v(\psi_k, F) \le I_0 / I_0^2 = 1/I_0$.
+*Step 4.* Let $F = (1 - \varepsilon) \Phi + \varepsilon G$. The function $\psi_k$ has corners at $\pm k$. If $F$ has mass there, the right and the left derivative of $\lambda_F$ at $0$ are $-F((-k, k])$ and $-F([-k, k))$. By symmetry they are equal, so $-\lambda_F'(0) \ge F((-k, k)) \ge (1 - \varepsilon)(2 \Phi(k) - 1) = I_0$. Also $E_F \psi_k^2 \le (1 - \varepsilon) E \min(Z^2, k^2) + \varepsilon k^2 = I_0$. Hence $v(\psi_k, F) \le I_0 / I_0^2 = 1/I_0$.
 
 *The conclusion.* For every $\psi$ we get $\sup_F v(\psi, F) \ge v(\psi, F_0) \ge 1/I_0 = \sup_F v(\psi_k, F)$.
 :::
 
-In step 4 both inequalities are equalities if and only if $G([-k, k]) = 0$. So for Huber's estimator all contaminations outside $[-k, k]$ are equally bad: it does not matter how far away the wrong values are.
+In step 4 both bounds are reached if $G([-k, k]) = 0$. So for Huber's estimator all contaminations outside $[-k, k]$ are equally bad, however far away the wrong values are.
 
 ::: figure fig:mzes-least-favorable {fig=p7-mzes-least-favorable width=0.8}
-The least favorable density $f_0$ for $\varepsilon = 0.1$ (solid) and the density of $N(0, 1)$ (dashed), with a logarithmic scale. Between the marks at $\pm k = \pm 1.140$ the solid curve is $0.9$ times the dashed one. Outside it is a straight line in this scale, so the law has exponential tails.
+The least favorable density $f_0$ for $\varepsilon = 0.1$ (solid) and the density of $N(0, 1)$ (dashed), with a logarithmic scale. Between the marks at $\pm k = \pm 1.140$ the solid curve is $0.9$ times the dashed one. Outside it is a straight line in this scale.
 :::
 
 ::: example ex:mzes-huber-table (What the protection costs)
-The table gives $k$ and the largest variance $1/I_0$. For the median the price is $1/(4 f(0)^2)$ if $F$ has a density $f$ at $0$. Its largest value is $\frac{\pi}{2 (1 - \varepsilon)^2}$.
+The table gives $k$ and the largest variance $1/I_0$. The price of the median is $1/(4 f(0)^2)$ if $F$ has a density $f$ that is continuous at $0$, and this is at most $\frac{\pi}{2 (1 - \varepsilon)^2}$.
 
 | $\varepsilon$ | $k$ | Huber | Median |
 | --- | --- | --- | --- |
@@ -60,11 +58,11 @@ The table gives $k$ and the largest variance $1/I_0$. For the median the price i
 | $0.1$ | $1.140$ | $1.490$ | $1.939$ |
 | $0.2$ | $0.862$ | $2.046$ | $2.454$ |
 
-For the mean the largest variance is $\infty$ for each $\varepsilon > 0$. The usual cut $k = 1.345$ has the variance $1/0.950 = 1.053$ at the normal law, and at $\varepsilon = 0.1$ its largest variance is $1.501$. So the exact value of $k$ matters little.
+For the mean the largest variance is $\infty$. The usual cut $k = 1.345$ has the variance $1/0.950 = 1.053$ at the normal law, and for $\varepsilon = 0.1$ its largest variance is $1.501$, close to the least value $1.490$.
 :::
 
 ::: pitfall pit:mzes-symmetric (The theorem needs symmetry)
-If all wrong values lie on one side, the target itself moves, and no choice of $\psi$ prevents this. For large $n$ this bias is worse than any variance. In the neighbourhood with every $G$ the median has the least largest bias. For $\varepsilon = 0.1$ this bias is $0.140$ (@exr:mzes-median-bias).
+If the wrong values lie on one side, the target itself moves, and for large $n$ this bias is worse than any variance. In the neighbourhood with every $G$ the median has the least largest bias. For $\varepsilon = 0.1$ it is $0.140$ (@exr:mzes-median-bias).
 :::
 
 ::: check chk:mzes-huber

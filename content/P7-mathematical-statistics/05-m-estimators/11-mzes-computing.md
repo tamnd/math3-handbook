@@ -5,7 +5,7 @@ title: Computing
 Huber's estimate is a weighted mean: its equation is $\sum_i w_i (x_i - \theta) = 0$ with $w_i = \psi(x_i - \theta)/(x_i - \theta)$. The weights depend on $\theta$, so we compute the two in turn. This method is called iteratively reweighted least squares. Let $w(r) = \min(1, \frac{c}{\lvert r \rvert})$ for a fixed cut $c > 0$, with $w(0) = 1$.
 
 ::: algorithm alg:mzes-irls (Huber's estimate by weighted means)
-Input: data $x_1, \ldots, x_n$, a cut $c$, a start $\theta_0$. Output: an approximate lowest point of $L(\theta) = \sum_i \rho(x_i - \theta)$.
+Input: data $x_1, \ldots, x_n$, a cut $c$, a start $\theta_0$. Output: a point near a lowest point of $L(\theta) = \sum_i \rho(x_i - \theta)$.
 
 1. For the present value $\theta_j$ compute the weights $w_i = w(x_i - \theta_j)$.
 2. Let $\theta_{j+1} = \sum_i w_i x_i \big/ \sum_i w_i$.
@@ -54,7 +54,7 @@ We start at the median $27$ with the cut $c = 1.345 \cdot 4.448 = 5.982$.
 In the end the value $-44$ has the weight $0.084$ and $-2$ has $0.204$. For the standard error use @eq:mzes-hats. The matrix $\hat V$ is the share of the data inside the cut, here $\frac{50}{66}$, and $\hat S$ is the mean of the squares of the clipped distances. The result $\sqrt{\hat S / n} \big/ \hat V$ is $0.64$, half of the $1.32$ of the mean. It treats the scale as known. For symmetric laws this makes no difference in the limit (@exr:mzes-huber-scale).
 :::
 
-In regression $\theta$ is a vector, and step 2 is a weighted least squares fit. The proof of part 1 is the same. The program also solves general estimating equations by Newton's method and computes the sandwich. If $\psi$ is not monotone, the equation can have several zeros, and the start decides which one we get. Then use a good start and few steps, as in @thm:mzes-one-step.
+In regression $\theta$ is a vector, and step 2 is a weighted least squares fit. If $\psi$ is not monotone, the equation can have several zeros. Then use a good start and few steps, as in @thm:mzes-one-step.
 
 ::: check chk:mzes-computing
 1. What does @alg:mzes-irls return after one round if $c$ is larger than all distances?
