@@ -1,0 +1,13 @@
+key: los1954
+type: article
+authors: [Jerzy Łoś]
+last_names: [Łoś]
+title: On the categoricity in power of elementary deductive systems and some related problems
+venue: Colloquium Mathematicum
+volume: 3
+issue: 1
+pages: 58-62
+year: 1954
+doi: 10.4064/cm-3-1-58-62
+open: true
+note: Defines categoricity in a power, shows that a system with no finite models that is categorical in one infinite power is complete, and asks if categoricity passes from one uncountable power to the others.
