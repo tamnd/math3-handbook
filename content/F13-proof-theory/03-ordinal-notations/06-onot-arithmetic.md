@@ -8,7 +8,7 @@ A code is a finite object, so it can have a number, and a theory of numbers can 
 
 F5 codes a finite sequence by one number: $\operatorname{code}() = 0$ and $\operatorname{code}(a_1, \dots, a_k) = \operatorname{cons}(a_1, \operatorname{code}(a_2, \dots, a_k))$, with $\operatorname{cons}(a, z) = 1 + \pi(a, z)$ and the pairing $\pi$ of @eq:rgm-pairing. An expression is the list of its exponents, so we use this coding again and again, from the inside to the outside. The *number* of an expression is
 $$ \# 0 = 0, \qquad \#(\omega^{a_1} + \dots + \omega^{a_k}) = \operatorname{code}(\# a_1, \dots, \# a_k) . $$ {#eq:onot-number}
-So $\operatorname{cons}(a, u)$ is the number of the expression with $\omega^a$ in front and then the terms of $u$. Each number $x \ge 1$ is $\operatorname{cons}(a, u)$ for exactly one pair, and $a$ and $u$ are smaller than $x$ (@prop:prec-coding). So each number is the number of exactly one expression. The first ones are
+So $\operatorname{cons}(a, u)$ is the number of the expression with $\omega^a$ in front and then the terms of $u$. Each number $x \ge 1$ is $\operatorname{cons}(a, u)$ for exactly one pair, and $a$ and $u$ are smaller than $x$ (@eq:rgm-pairing and the proof of @prop:prec-coding). So each number is the number of exactly one expression. The first ones are
 
 | Number | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ So two codes with equal counts are equal, since otherwise one of them is smaller
 
 For two given codes there is more: if $a < b$ is true, then $\mathsf{PRA}$ proves the closed formula $\overline{\# a} \prec \overline{\# b}$, by @lem:hilp-computes. The proposition is about all codes at once.
 
-The proof of part 3 of @lem:onot-norm-step is missing in the list. It says that each walk ends, and for this we used that the codes are well-ordered.
+Part 3 of @lem:onot-norm-step is not in the list. Our proof used that the codes are well-ordered. For a walk with one fixed number $n$ this is not needed. Read $\omega$ as the number $n + 2$ in each code. Then each code has a number as its value, and each step with the number $n$ makes this value smaller. $\mathsf{PRA}$ can carry this out. The method does not work for all descending sequences of codes, for example if the number may change at each step.
 
 ## Saying that the order is a well-order
 

@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:onot-level-three {level=1}
-In the game of @fig:onot-opening put two new boxes in the place of three. How many moves does one box of level 3 cause? Write the ordinal of each state, if the player always takes a box of the smallest level, until the first state without a box of level 2.
+In the game of @fig:onot-opening put two new boxes in the place of three. How many moves does one box of level 3 cause? Write the ordinal of each state, if the player always takes a box of the smallest level, until the first state in which no box has a level above 1.
 :::
 
 ::: exercise exr:onot-sort {level=1}
@@ -98,7 +98,7 @@ A *computable well-order* is a decidable set $D \subseteq \mathbb{N}$ with a dec
 :::
 
 ::: exercise exr:onot-descent-back {level=4 source=hirst1994}
-Let $L$ be a linear order on a set of natural numbers. We write a finite multiset on $L$ as a list $x_1 \ge x_2 \ge \dots \ge x_l$, and we compare lists as in part 2 of @def:onot-code. By the proof of @prop:onot-multiset-type this is the multiset order over $L$. Let $M_0, M_1, M_2, \dots$ be an infinite sequence of lists that goes down strictly. The goal is an infinite sequence in $L$ that goes down strictly. The proof should name each set that it uses.
+Let $L$ be a linear order on a set of natural numbers. We write a finite multiset on $L$ as a list $x_1 \ge x_2 \ge \dots \ge x_l$, and we compare lists as in part 2 of @def:onot-code. By the proof of @prop:onot-multiset-type this is the multiset order over $L$. Let $M_0, M_1, M_2, \dots$ be an infinite sequence of lists that goes down strictly. The goal is an infinite sequence in $L$ that goes down strictly. The proof should name each set that it uses. *Arithmetical comprehension* is the axiom schema that says: each formula of arithmetic, which may also speak about given sets, defines a set of numbers.
 
 1. Let $p \ge 1$ be a place and $s$ a stage. Suppose that the first $p - 1$ entries do not change from the stage $s$ on, and that the entries at the place $p$ change again and again. Show that each $M_i$ with $i \ge s$ has at least $p$ entries, and find the sequence in $L$.
 2. Suppose now that there is no such place. Show that for each $p$ all lists from some stage on have at least $p$ entries, and that the entry at the place $p$ is the same number $c_p$ from some stage on. Which formula defines the sequence $c_1, c_2, \dots$?

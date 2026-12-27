@@ -14,7 +14,7 @@ $$ \lambda[n] = \gamma + \omega^\delta[n], \qquad \omega^{\eta + 1}[n] = \omega^
 A *step with the number* $n$ goes from $\alpha + 1$ to $\alpha$, and from a limit $\lambda$ to $\lambda[n]$. There is no step from $0$. The *walk* from $\alpha$ with the number $n$ is the sequence of codes that begins with $\alpha$ and goes on by steps with the number $n$.
 :::
 
-The third rule is a recursion on the exponent, which has fewer signs $\omega$. The sums in the definition are codes: each exponent of $\gamma$ is at least $\delta$, and the exponents in $\omega^\delta[n]$ are below $\delta$. We also write $(\alpha + 1)[n] = \alpha$ and $0[n] = 0$, so that $\alpha[n]$ has a meaning for each code. @fig:onot-fundamental has four examples.
+The third rule is a recursion on the exponent, which has fewer signs $\omega$. The sums in the definition are codes: each exponent of $\gamma$ is at least $\delta$, and the exponents in $\omega^\delta[n]$ are below $\delta$, as part 1 of @lem:onot-norm-step shows. We also write $(\alpha + 1)[n] = \alpha$ and $0[n] = 0$, so that $\alpha[n]$ has a meaning for each code. @fig:onot-fundamental has four examples.
 
 ::: figure fig:onot-fundamental {fig=f13-onot-fundamental width=1.0}
 The first members of four fundamental sequences, for $\omega^2$, $\omega^2 + \omega$, $\omega^\omega$ and $\omega^{\omega + 1}$. Only the last term of a code changes. If its exponent is a successor, the sequence repeats one smaller power. If its exponent is a limit, the sequence goes on inside the exponent.
@@ -57,9 +57,9 @@ In both cases $\beta = \gamma + \rho < \gamma + \omega^\delta[n] = \lambda[n]$.
 *Part 3.* Each step goes to a smaller code, by part 1. There is no infinite descending sequence of codes (@thm:onot-order-type), so the walk ends, and it can end only at $0$. Let $\beta < \alpha$ and $N(\beta) \le n$. If the walk is at a code $\zeta > \beta$, the next code is still at least $\beta$. For $\zeta = \zeta' + 1$ this holds since $\beta \le \zeta'$. For a limit $\zeta$ it holds by part 2. So the walk never jumps from above $\beta$ to below $\beta$. It begins above $\beta$ and ends at $0 \le \beta$, so it meets $\beta$.
 :::
 
-Part 2 says that the $\lambda[n]$ come as near to $\lambda$ as we want: each $\beta < \lambda$ is below $\lambda[N(\beta)]$. So $\lambda$ is the supremum of its fundamental sequence. The bound in the lemma is almost the best one. If $N(\beta) \le n + 1$, then $\rho$ has at most $n + 1$ terms, and $N(\xi) \le n$. The same proof gives $\beta \le \lambda[n]$, and the walk still meets $\beta$. With $N(\beta) = n + 2$ it can fail: the walk from $\omega$ goes to $n + 1$ and never meets $n + 2$. A program tested part 2 for all 666 pairs $\beta < \alpha$ of codes of norm at most 5, of which 447 have a limit $\alpha$, for each $n$ from $N(\beta)$ to 8.
+Part 2 says that the $\lambda[n]$ come as near to $\lambda$ as we want: each $\beta < \lambda$ is below $\lambda[N(\beta)]$. So $\lambda$ is the supremum of its fundamental sequence. The bound in the lemma is almost the best one. If $N(\beta) \le n + 1$, then $\rho$ has at most $n + 1$ terms, and $N(\xi) \le n$. The same proof gives $\beta \le \lambda[n]$, and the walk still meets $\beta$. With $N(\beta) = n + 2$ it can fail: the walk from $\omega$ goes to $n + 1$ and never meets $n + 2$. A program tested part 2 for all 447 pairs $\beta < \lambda$ of codes of norm at most 5 with a limit $\lambda$, for each $n$ from $N(\beta)$ to 8.
 
-A larger number gives a longer walk, and it meets more. The walk from $\alpha$ with the number $n + 1$ meets each code that the walk with the number $n$ meets. This does not follow from the lemma, since the codes on a walk can be long. @exr:onot-walks proves it, and Chapter 5 uses it.
+A larger number gives a walk that is at least as long, and it meets at least as much. The walk from $\alpha$ with the number $n + 1$ meets each code that the walk with the number $n$ meets. This does not follow from the lemma, since the codes on a walk can be long. @exr:onot-walks proves it, and Chapter 5 uses it.
 
 ## The walk from $\omega^\omega$
 

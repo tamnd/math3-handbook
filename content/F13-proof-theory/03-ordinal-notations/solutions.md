@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:onot-arithmetic
 
 1. The first entry is 3, the number of the code $2$. The rest is 1, the number of the code $1$. So the expression is $\omega^2 + 1$.
-2. It has $\forall x$, $\forall y$ and $\forall z$ with the bound $k$. A formula with bounded quantifiers is equivalent in $\mathsf{PRA}$ to an equation with a function sign (@lem:hilp-indicator), and $\mathsf{PRA}$ has induction for equations.
+2. It has $\forall x$, $\forall y$ and $\forall z$ with the bound $k$. A formula with bounded quantifiers is equivalent in $\mathsf{PRA}$ to an equation with a function sign (@lem:hilp-indicator and the text after it), and $\mathsf{PRA}$ has induction for equations.
 3. No. It has the quantifiers $\forall i$ and $\exists j$ without a bound. In the lemma no induction of $\mathsf{PRA}$ is used for $D$. The theory $T$ gets the axiom $\mathrm{TI}(\varepsilon_0, D)$.
 4. For each $\alpha$ there is another proof, and the proofs become longer. A proof of $\mathrm{TI}(\varepsilon_0, A)$ would be one finite proof for all codes at once.
 :::
@@ -57,7 +57,7 @@ title: Solutions
 
 ::: answer chk:onot-multisets
 
-1. The box $6$ can be replaced by $\{2, 3\}$, $\{2, 2\}$ or $\{3, 3\}$. A box $2$ or $3$ can be replaced by $\{1, 1\}$, and a box $1$ by nothing. So $2$ and $3$ cause at most $1 + 2 = 3$ moves each, and $6$ causes at most $1 + 3 + 3 = 7$ moves.
+1. The box $6$ can be replaced by $\{2, 3\}$, $\{2, 2\}$ or $\{3, 3\}$. A box $2$ or $3$ can be replaced by $\{1, 1\}$, and a box $1$ by nothing. So $2$ and $3$ cause at most $1 + 2 = 3$ moves each, and $6$ causes at most $1 + 3 + 3 = 7$ moves. One such game is $\{6\}$, $\{2, 3\}$, $\{1, 1, 3\}$, $\{1, 3\}$, $\{3\}$, $\{1, 1\}$, $\{1\}$, $\emptyset$.
 2. The integers are not well-founded. The game $\{0\}, \{-1\}, \{-2\}, \dots$ does not end.
 3. In the second case of step 1. The new elements are added one at a time, and after finitely many steps all of them are there. With infinitely many new elements the theorem is false: replace $1$ by infinitely many copies of $0$.
 :::
@@ -93,7 +93,7 @@ Here is the reason for the general claim, by induction on $n$. A code of norm $n
 ::: solution exr:onot-sum-below
 Compare the counts in $\alpha + \beta$ and $\alpha \oplus \beta$. By @eq:onot-ordinary-sum the sum $\alpha + \beta$ has all terms of $\beta$ and some terms of $\alpha$. So $m_{\alpha + \beta}(\xi) \le m_{\alpha \oplus \beta}(\xi)$ for each $\xi$. If all counts agree, the codes are equal. If not, then at the largest $\xi$ with different counts $\alpha + \beta$ has the smaller one, and $\alpha + \beta < \alpha \oplus \beta$ by @lem:onot-count.
 
-For the second claim let $\beta \ne 0$, and let $\gamma$ be the part of $\alpha$ that is not swallowed. So the exponents of $\alpha + \beta$ are $\gamma_1, \dots, \gamma_i, \beta_1, \dots, \beta_l$ with $\gamma_j \ge \beta_1$. At each place $j \le l$ this list has an entry that is at least $\beta_j$: it is some $\gamma_j \ge \beta_1 \ge \beta_j$, or it is $\beta_{j - i} \ge \beta_j$. The list is at least as long as the list of $\beta$. So $\beta \le \alpha + \beta$ by @def:onot-code.
+The second claim is clear for $\beta = 0$. Let $\beta \ne 0$, and let $\gamma$ be the part of $\alpha$ that is not swallowed. So the exponents of $\alpha + \beta$ are $\gamma_1, \dots, \gamma_i, \beta_1, \dots, \beta_l$ with $\gamma_j \ge \beta_1$. At each place $j \le l$ this list has an entry that is at least $\beta_j$: it is some $\gamma_j \ge \beta_1 \ge \beta_j$, or it is $\beta_{j - i} \ge \beta_j$. The list is at least as long as the list of $\beta$. So $\beta \le \alpha + \beta$ by @def:onot-code.
 :::
 
 ::: solution exr:onot-sums-equal

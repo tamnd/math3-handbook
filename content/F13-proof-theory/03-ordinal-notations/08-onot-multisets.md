@@ -13,7 +13,7 @@ Let $<$ be a relation on $A$. A *move* takes one element $x$ out of a finite mul
 :::
 
 ::: example ex:onot-moves (Moves without a linear order)
-Let $A$ be the set of the numbers $1, 2, 3, \dots$, and let $y < x$ mean that $y$ divides $x$ and $y \ne x$. From $\{12\}$ a move goes to $\{4, 4, 6\}$, and the next move goes to $\{4, 6, 2, 1, 1\}$. No move leads from $\{12\}$ to $\{5\}$, although $5$ is a smaller number. The multisets $\{4\}$ and $\{6\}$ cannot be compared.
+Let $A$ be the set of the numbers $1, 2, 3, \dots$, and let $y < x$ mean that $y$ divides $x$ and $y \ne x$. From $\{12\}$ a move goes to $\{4, 4, 6\}$, and the next move goes to $\{4, 6, 2, 1, 1\}$. No game leads from $\{12\}$ to $\{5\}$, although $5$ is a smaller number. The multisets $\{4\}$ and $\{6\}$ cannot be compared.
 :::
 
 ## Each game ends

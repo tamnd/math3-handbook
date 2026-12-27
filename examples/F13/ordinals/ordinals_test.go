@@ -2,6 +2,7 @@ package ordinals
 
 import (
 	"fmt"
+	"math/big"
 	"slices"
 	"testing"
 )
@@ -244,6 +245,29 @@ func TestNormStep(t *testing.T) {
 	want(t, []int{walks, short}, "[1962 583]")
 	meets, _ := Reaches(Omega, Nat(3), 1, limit)
 	want(t, meets, "false")
+}
+
+// value reads w as the number n+2 in the code a. This is the measure of Section 3.6 for a walk with the fixed number n.
+func value(a Code, n int) *big.Int {
+	v := new(big.Int)
+	for _, x := range a {
+		v.Add(v, new(big.Int).Exp(big.NewInt(int64(n+2)), value(x, n), nil))
+	}
+	return v
+}
+
+// TestFixedNumber checks that each step with the number n makes the value smaller, on the first steps of each walk.
+func TestFixedNumber(t *testing.T) {
+	for _, a := range CodesUpTo(4) {
+		for n := range 3 {
+			k := Walk(a, n, 200)
+			for i := 1; i < len(k); i++ {
+				if value(k[i], n).Cmp(value(k[i-1], n)) >= 0 {
+					t.Fatal(a, n, k[i-1], k[i])
+				}
+			}
+		}
+	}
 }
 
 // TestMonotone checks that the walk from a[n+1] with the number n+1 meets a[n], so that a walk with the number n is a part

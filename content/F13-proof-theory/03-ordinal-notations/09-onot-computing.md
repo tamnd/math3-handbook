@@ -20,7 +20,7 @@ func Compare(a, b Code) int {
 }
 ```
 
-The type also has values that are no codes, such as $1 + \omega$. The function `IsCode` finds them. All other functions expect codes, and they return codes.
+The type also has values that are no codes, such as $1 + \omega$. The function `IsCode` finds them. The functions for the operations expect codes, and they return codes.
 
 ## The operations
 
@@ -77,7 +77,7 @@ The package has more: `Exp2` for the powers $2^\alpha$ of @exr:onot-two-power, `
 
 A code of norm $n \ge 1$ has a first term $\omega^\xi$ and a rest $\rho$, with $N(\xi) + N(\rho) = n - 1$. So the lists for the norms $0, \dots, n - 1$ give the list for $n$: take each pair $\xi, \rho$ with the right norms, and keep it if $\rho = 0$ or $\xi$ is at least the first exponent of $\rho$. The function `Codes` does this and sorts the result. It gives the counts of @sec:onot-norm. A test compares them with a formula for rooted trees that does not use codes.
 
-The tests take these lists as the supply of examples. For all triples of codes of norm at most 4 they check the laws of @prop:onot-natural-sum. For all pairs of norm at most 5 they check @lem:onot-norm-step. A test like this is a good habit before one begins a proof. It shows at once that a bound is too weak: with $N(\beta) \le n + 2$ in the place of $N(\beta) \le n$, part 2 of the lemma fails already for $\beta = 2$, $\lambda = \omega$ and $n = 0$, since $\omega[0] = 1$.
+The tests take these lists as the supply of examples. For all triples of codes of norm at most 4 they check the laws in parts 1 to 3 of @prop:onot-natural-sum. For all pairs of norm at most 5 they check part 2 of @lem:onot-norm-step, and they check part 3 for the walks of at most 200 steps. A test like this is a good habit before one begins a proof. It shows at once that a bound is too weak: with $N(\beta) \le n + 2$ in the place of $N(\beta) \le n$, part 2 of the lemma fails already for $\beta = 2$, $\lambda = \omega$ and $n = 0$, since $\omega[0] = 1$.
 
 ::: check chk:onot-computing
 

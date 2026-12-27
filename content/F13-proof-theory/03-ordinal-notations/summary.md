@@ -8,7 +8,7 @@ title: Summary
 - Each limit $\lambda$ has a fundamental sequence $\lambda[n]$ (@def:onot-fundamental-sequence). A walk from $\alpha$ with the number $n$ is finite, and it meets each $\beta < \alpha$ with $N(\beta) \le n$ (@lem:onot-norm-step).
 - $\mathsf{PRA}$ can compute with codes and proves the laws of the order and of the operations (@prop:onot-arithmetization). It does not prove that the codes are well-ordered.
 - A theory can say this in two ways: by the schema of transfinite induction (@def:onot-ti-schema) and by the descent principle for sequences with a function sign (@def:onot-descent). The first implies the second (@lem:onot-ti-descent).
-- There is a primitive recursive order of the type $\omega$ whose descent principle implies $\mathrm{Con}_{\mathsf{PA}}$ over $\mathsf{PRA}$ (@prop:onot-pathological). So the type of an order says nothing about a theory if we do not say how the order is given.
+- If $\mathsf{PA}$ is consistent, there is a primitive recursive order of the type $\omega$ whose descent principle implies $\mathrm{Con}_{\mathsf{PA}}$ over $\mathsf{PRA}$ (@prop:onot-pathological). So the type of an order says nothing about a theory if we do not say how the order is given.
 - If a relation is well-founded, then so is its multiset order (@thm:onot-multiset). Over an ordinal $\alpha$ the type is $\omega^\alpha$ (@prop:onot-multiset-type). A program that replaces a waiting call by finitely many simpler calls stops.
 
 ## Symbols
