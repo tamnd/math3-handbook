@@ -18,9 +18,9 @@ THIRD = [z if i <= TWO else 6 * K - z for i, z in enumerate(SECOND)]
 assert SECOND[TWO] == 3 * K and SECOND[-1] == 2 * K and THIRD[-1] == 4 * K
 assert SECOND.index(3 * K) == TWO
 
-ALT = ("A thick path starts at 0, touches the line at 3, then the line at -3, and ends at 0. A thin path leaves it at the first "
-       "touch as its mirror image, rises to the line at 9 and ends at 6. A dashed path leaves the thin one there as its mirror "
-       "image and ends at 12.")
+ALT = ("A thick path starts at 0, touches the line at k, then the line at -k, and ends at 0. A thin path leaves it at the first "
+       "touch as its mirror image, rises to the line at 3k and ends at 2k. A dashed path leaves the thin one there as its mirror "
+       "image and ends at 4k.")
 
 
 @figure("p7-dnkc-reflections", size=(FULL * 0.95, 2.5), aspect="auto", alt=ALT)

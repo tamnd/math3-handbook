@@ -1,0 +1,11 @@
+key: blikstad2021
+type: inproceedings
+authors: [Joakim Blikstad, Jan van den Brand, Sagnik Mukhopadhyay, Danupon Nanongkai]
+title: Breaking the quadratic barrier for matroid intersection
+booktitle: 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2021
+pages: 421-432
+doi: 10.1145/3406325.3451092
+open: false
+note: The first exact algorithm with fewer than quadratically many independence tests.

@@ -16,8 +16,8 @@ Chapter 5 eliminates quantifiers for algebraically closed fields, and Chapter 6 
 
 ## Other books
 
-- [@marker2000]: lectures that treat elimination and model completeness in a few pages, free to read.
-- [@marker2002, Section 3.1]: quantifier elimination in a graduate text.
-- [@tentziegler2012, Chapter 3]: preservation theorems, elimination and examples in a short form.
-- [@hodges1993, Sections 2.7 and 3.3]: elimination by formulas and by games; Chapter 8 has existentially closed models and model completeness.
-- [@mathlib2026]: the theorem `dlo_isComplete` on dense orders, and `definable_iff_isSemilinearSet` on the natural numbers with addition.
+- Lectures that treat elimination and model completeness in a few pages, free to read [@marker2000].
+- Quantifier elimination in a graduate text [@marker2002, Section 3.1].
+- Preservation theorems, elimination and examples in a short form [@tentziegler2012, Chapter 3].
+- Elimination by formulas and by games [@hodges1993, Sections 2.7 and 3.3]; Chapter 8 has existentially closed models and model completeness.
+- The theorem `dlo_isComplete` on dense orders, and `definable_iff_isSemilinearSet` on the natural numbers with addition [@mathlib2026].
