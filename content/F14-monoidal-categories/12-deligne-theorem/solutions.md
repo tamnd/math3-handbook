@@ -151,7 +151,7 @@ In the quotient all diagrams from $n$ to $m$ are equal. So $\operatorname{Hom}(n
 ::: solution exr:dlgn-verlinde-products
 *The product with $J_p$.* Here $J_p = K[\mathbb{Z}/p]$ is the regular representation. For a representation $V$ the map $v \otimes h \mapsto h^{-1} v \otimes h$ is an isomorphism from $V \otimes K[\mathbb{Z}/p]$ to the same space where $\mathbb{Z}/p$ acts only on the second factor: $g v \otimes g h$ goes to $h^{-1} v \otimes g h$. So $J_2 \otimes J_p$ is a sum of two copies of $J_p$.
 
-*The recursion.* In the free abelian group with the basis $[L_1], \dots, [L_{p - 1}]$ we define $[L_k]$ for all $k \in \mathbb{Z}$ by $[L_0] = [L_p] = 0$, $[L_{-k}] = - [L_k]$ and $[L_{k + 2p}] = [L_k]$. So $[L_{2p - k}] = - [L_k]$. The product is commutative. By @lem:dlgn-jordan-two
+*The recursion.* In the free abelian group with the basis $[L_1], \dots, [L_{p - 1}]$ we define $[L_k]$ for all $k \in \mathbb{Z}$ by $[L_0] = [L_p] = 0$, $[L_{-k}] = - [L_k]$ and $[L_{k + 2p}] = [L_k]$. So $[L_{2p - k}] = - [L_k]$. The product of classes, given by $\otimes$, is commutative. By @lem:dlgn-jordan-two
 $$ [L_2][L_k] = [L_{k - 1}] + [L_{k + 1}] $$
 for $1 \leq k < p$. For $k = 0$ and $k = p$ both sides are $0$, and the other $k$ follow from the two rules of sign and period. We claim that for $1 \leq r < p$ and all $s$
 $$ [L_r][L_s] = \sum_{j = 0}^{r - 1} [L_{s - r + 1 + 2j}] . $$

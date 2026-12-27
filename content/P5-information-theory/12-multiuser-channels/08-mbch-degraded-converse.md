@@ -73,7 +73,7 @@ Let the channels to $Y$ and $Z$ be binary symmetric with the noises $0 \le p_1 <
 $$ R_1 \le h(\beta * p_1) - h(p_1) , \qquad R_2 \le 1 - h(\beta * p_2) . $$ {#eq:mbch-bsc-region}
 :::
 
-The plan has four lines. The clouds of @ex:mbch-bsc-clouds reach all these pairs. For any other $U$ measure the size of the cloud by $H(Y \mid U)$, and call it $h(\beta * p_1)$. Mrs. Gerber's lemma then bounds $H(Z \mid U)$ from below. A closed set stays closed, so no limit point is lost.
+The plan has four lines. The clouds of @ex:mbch-bsc-clouds reach all these pairs. For any other $U$ measure the size of the cloud by $H(Y \mid U)$, and call it $h(\beta * p_1)$. Mrs. Gerber's lemma then bounds $H(Z \mid U)$ from below. The set in the theorem is closed, so taking the closure adds no point.
 
 ::: proof
 Let $\mathcal{S}$ be the set in the theorem. By @ex:mbch-bsc-clouds and @thm:mbch-degraded-coding it lies in the region.

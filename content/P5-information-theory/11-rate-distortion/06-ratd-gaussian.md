@@ -7,7 +7,7 @@ A temperature or the pressure of a sound is a real number, and we store it with 
 @fig:ratd-gaussian shows the result of this section. The curve has a short formula: each extra bit for each number divides the squared error by 4.
 
 ::: figure fig:ratd-gaussian {fig=p5-ratd-gaussian width=1.0}
-The bound $\frac12 \log \frac1D$ in bits for a normal variable with the variance 1. The full points are quantizers with 2, 3, 4 and 8 cells, found with the steps of Lloyd in @sec:ratd-quantizers; each cell number has a fixed length. The hollow points are grids of the widths 2 and 1 with an ideal code for the cell numbers.
+The bound $\frac12 \log \frac1D$ in bits for a normal variable with the variance 1. The full points are quantizers with 2, 3, 4 and 8 cells, found with the steps of Lloyd in @sec:ratd-quantizers; all cell numbers have the same fixed length. The hollow points are grids of the widths 2 and 1 with an ideal code for the cell numbers.
 :::
 
 The alphabet is now $\mathbb{R}$, so @def:ratd-code needs new words. A *code with $M$ words* has a table $c_1, \ldots, c_M$ of points of $\mathbb{R}^n$ and a map that chooses a row $c(x)$ for each $x \in \mathbb{R}^n$. We suppose that the cells of this map are such that the mean of the squared error exists. The mean distortion is $\frac1n \mathbb{E} \sum_i (X_i - c(X)_i)^2$.
@@ -45,7 +45,7 @@ Take the mean. The right side becomes $\log M$. Let $D'$ be the mean distortion 
 $$ \frac n2 \log \frac{\sigma^2}D + \frac{n \log e}2 \Big( 1 - \frac{D'}D \Big) , $$
 and $D' \le D$ makes the last term nonnegative. This proves part 1.
 
-*Part 2.* First let $D < \sigma^2$. We prove that for each $\delta > 0$ and each $R > R_0 = \frac12 \log \frac{\sigma^2}D$ codes with a mean distortion of at most $D + \delta$ exist for all large $n$. Then we use this for a slightly smaller $D$, as in @cor:ratd-achievable, and $\delta$ disappears. For $D = \sigma^2$ the word of zeros works.
+*Part 2.* First let $D < \sigma^2$. We prove that for each $\delta > 0$ and each $R > R_0 = \frac12 \log \frac{\sigma^2}D$ codes with $M \le 2^{nR}$ words and a mean distortion of at most $D + \delta$ exist for all large $n$. Then we use this for a slightly smaller $D$, as in @cor:ratd-achievable, and $\delta$ disappears. For $D = \sigma^2$ the word of zeros works.
 
 *The backward channel.* Let $a = 1 - \frac D{\sigma^2}$, so $0 < a < 1$. Let $Z$ have the law $\mathcal{N}(0, aD)$, independent of $X$, and let $V = aX + Z$. By @ex:jd-normal-sum, $V$ is normal with the variance $a^2 \sigma^2 + aD = a(\sigma^2 - D) + aD = a \sigma^2$. And
 $$ \mathbb{E} (X - V)^2 = (1 - a)^2 \sigma^2 + aD = \frac{D}{\sigma^2} D + aD = D . $$
