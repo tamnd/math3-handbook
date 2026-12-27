@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="69.55pt" viewBox="0 0 378.1 69.55">
 <!-- figure c7-gopt-self-reduction from figs/C7/c7-gopt-self-reduction.py, function self_reduction; fig:gopt-self-reduction -->
-<metadata id="m3-figure">{"name": "c7-gopt-self-reduction", "source": "figs/C7/c7-gopt-self-reduction.py", "function": "self_reduction", "labels": ["fig:gopt-self-reduction"], "sha256": "181423c742462518d538c3c2774e8024996e288b19b2c011633559a31611df79", "alt": "A chart with 28 columns, one for each pair of towns in alphabetical order from AB to GH, and two rows for the answers 18 and 19. The columns AH, BE, CF and DG have a filled square in the row 19. All other columns have a dot in the row 18."}</metadata>
+<metadata id="m3-figure">{"name": "c7-gopt-self-reduction", "source": "figs/C7/c7-gopt-self-reduction.py", "function": "self_reduction", "labels": ["fig:gopt-self-reduction"], "sha256": "95d1ffff0522cb09406207325e7d4ae0790e03f512514064b6c4530dc529ad4c", "alt": "A chart with 28 columns, one for each pair of towns in alphabetical order from AB to GH, and two rows for the answers 18 and 19. The columns AH, BE, CF and DG have a filled square in the row 19. All other columns have a dot in the row 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,10 +86,8 @@
 <use xlink:href="#glyph-1-1" x="26.981" y="58.326"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="35.789" y="58.306"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="39.066" y="58.306"/>
+<use xlink:href="#glyph-1-0" x="35.705" y="58.306"/>
+<use xlink:href="#glyph-1-2" x="39.145" y="58.306"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="47.877" y="58.326"/>
@@ -104,10 +102,8 @@
 <use xlink:href="#glyph-1-5" x="76.467" y="58.326"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="84.953" y="58.306"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="88.229" y="58.306"/>
+<use xlink:href="#glyph-1-0" x="84.869" y="58.306"/>
+<use xlink:href="#glyph-1-6" x="88.309" y="58.306"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-1-0" x="97.065" y="58.326"/>

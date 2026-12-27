@@ -1,0 +1,9 @@
+key: brycegore2026
+type: preprint
+authors: [Aaron Bryce, Rajeev Goré]
+title: "DRAFT: A Formally Verified Constructive Proof of the Consistency of Peano Arithmetic Using Ordinal Assignments"
+year: 2026
+arxiv: "2603.00487"
+url: https://arxiv.org/abs/2603.00487
+open: true
+note: A draft of 28 February 2026. A version of Gentzen's consistency proof with ordinals for derivations, checked by the Coq theorem prover, now named the Rocq Prover.
