@@ -11,7 +11,7 @@ Let $R$ be a real closed field. Each subset of $R$ that is definable with parame
 :::
 
 ::: proof
-By @cor:rcfm-tarski-seidenberg the set is built from sets $\{x : f(x) = 0\}$ and $\{x : f(x) > 0\}$ with $f \in R[x]$, by finite unions, intersections and complements. Let $c_1 < \dots < c_s$ be the roots of all polynomials $f \neq 0$ that occur. They cut $R$ into the points $c_l$ and the open intervals $(-\infty, c_1)$, $(c_l, c_{l+1})$, $(c_s, \infty)$. On each of these pieces each $f$ has a constant sign, by part 3 of @cor:rcfm-intermediate. So each of the sets is a union of pieces, and unions, intersections and complements of unions of pieces are again unions of pieces.
+By @cor:rcfm-tarski-seidenberg the set is built from sets $\{x : f(x) = 0\}$ and $\{x : f(x) > 0\}$ with $f \in R[x]$, by finite unions, intersections and complements. Let $c_1 < \dots < c_s$ be the roots of all polynomials $f \neq 0$ that occur. They cut $R$ into the points $c_l$ and the open intervals $(-\infty, c_1)$, $(c_l, c_{l+1})$, $(c_s, \infty)$. By part 3 of @cor:rcfm-intermediate, each $f$ has a constant sign on each of these pieces. So each of the sets is a union of pieces, and unions, intersections and complements of unions of pieces are again unions of pieces.
 :::
 
 Chapter 13 studies the ordered structures whose definable subsets of the line are of this kind.
