@@ -47,7 +47,7 @@ $$ v(t) = \frac{1}{m!}\int_B \bigl( \omega_c - (t - c)\beta \bigr)^m . $$ {#eq:r
 
 The function $v$ also gives volumes in $M$. By @eq:redu-corrected-form the form $\Omega^{m+1}/(m+1)!$ is, up to sign, $dt \wedge \alpha \wedge (\kappa - (t-c)\beta)^m/m!$. The integral of $\alpha$ over each orbit is $1$. So
 $$ \operatorname{vol}\bigl( \mu^{-1}(J) \bigr) = \int_J v(t)\,dt $$ {#eq:redu-pushforward}
-for each interval $J \subset I$. For $m = 0$ the number $v$ is the count of the orbits in a level, and we are back at the theorem of Archimedes @eq:momt-zone. This is the content of the **[[duistermaat-heckman-theorem|Duistermaat-Heckman theorem]]**: the volume that $\mu$ carries to the line has a density which is a polynomial between critical values.
+for each interval $J \subset I$. For $m = 0$ the number $v$ is the count of the orbits in a level, and we are back at the theorem of Archimedes @eq:momt-zone. This is the content of the **Duistermaat-Heckman theorem**: the volume that $\mu$ carries to the line has a density which is a polynomial between critical values.
 
 ::: example ex:redu-projective-levels (Spheres that grow)
 On $\mathbb{C}P^2$ let the circle act by $t \cdot [z_0 : z_1 : z_2] = [z_0 : e^{-2\pi it}z_1 : e^{-2\pi it}z_2]$. For $\lvert z\rvert = 1$ the moment map is $\mu = \pi(\lvert z_1\rvert^2 + \lvert z_2\rvert^2)$, with the image $[0, \pi]$. The value $0$ belongs to the fixed point $[1 : 0 : 0]$ and the value $\pi$ to a fixed line. Between them the action is free, and $M_t$ is $\mathbb{C}P^1$ with the area $t$ (@exr:redu-scaled-fs). The area is linear in $t$, and $\int_0^\pi t\,dt = \frac{\pi^2}{2}$ is the volume of $\mathbb{C}P^2$ (@fig:redu-levels).
