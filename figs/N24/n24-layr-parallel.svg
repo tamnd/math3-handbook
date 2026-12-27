@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.63pt" height="181.65pt" viewBox="0 0 301.63 181.65">
 <!-- figure n24-layr-parallel from figs/N24/n24-layr-parallel.py, function parallel; fig:layr-parallel -->
-<metadata id="m3-figure">{"name": "n24-layr-parallel", "source": "figs/N24/n24-layr-parallel.py", "function": "parallel", "labels": ["fig:layr-parallel"], "sha256": "ef4bbf863bfff9747cf524cf61ee6d7b4658b133596e8b04be7155ae596fbd47", "alt": "An ellipse as a thick curve. One curve runs outside it at a constant distance. One runs inside it and is flatter at the ends. A third curve, in the middle, has four sharp points. It crosses itself on the long axis at two places, near the left and the right end. Sixteen short segments cross the outer curve, the ellipse and the first inner curve at right angles and end on the third curve."}</metadata>
+<metadata id="m3-figure">{"name": "n24-layr-parallel", "source": "figs/N24/n24-layr-parallel.py", "function": "parallel", "labels": ["fig:layr-parallel"], "sha256": "e1398726b1770f9d8937e1af4405182f453ed4c80a2c44f564a2ecd89bc865ba", "alt": "An ellipse as a thick curve. One curve runs outside it at a constant distance. One runs inside it and bends more sharply at the ends. A third curve, in the middle, has four sharp points. It crosses itself on the long axis at two places, near the left and the right end. Sixteen short segments start on the outer curve, cross the ellipse and the first inner curve at right angles and end on the third curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
