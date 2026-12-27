@@ -43,7 +43,7 @@ The ring $\mathcal{O}_n$ is a [[regular-local-ring|regular local ring]] of dimen
 :::
 
 ::: proof
-Let $0 \le j \le n$. The map $f \mapsto f(0, \dots, 0, z_{j + 1}, \dots, z_n)$ from $\mathcal{O}_n$ onto the ring of germs in the last $n - j$ variables has the kernel $(z_1, \dots, z_j)$: each term of a series in the kernel contains one of the first $j$ variables, and we collect the terms as in the proof of @prop:wprp-ring. So $(z_1, \dots, z_j)$ is a prime ideal, and
+Let $0 \le j \le n$. The map $f \mapsto f(0, \dots, 0, z_{j + 1}, \dots, z_n)$ from $\mathcal{O}_n$ onto the ring of germs in the last $n - j$ variables has the kernel $(z_1, \dots, z_j)$. Indeed, each term of a series in the kernel contains one of the first $j$ variables, and we collect the terms as in the proof of @prop:wprp-ring. So $(z_1, \dots, z_j)$ is a prime ideal, and
 $$ 0 \subset (z_1) \subset (z_1, z_2) \subset \dots \subset (z_1, \dots, z_n) = \mathfrak{m}_n $$
 is a chain of $n + 1$ different prime ideals. So $\dim \mathcal{O}_n \ge n$. The ideal $\mathfrak{m}_n$ has $n$ generators, so $\dim \mathcal{O}_n \le n$ by @thm:kpit-height. This is the condition of @def:rlr-regular-local and @def:rlr-regular-parameters. A unique factorization domain is integrally closed by @prop:intx-ufd-normal.
 :::
