@@ -52,7 +52,7 @@ Let $r \ne t$ be vertices of a digraph. Derive from @thm:spst-disjoint-arboresce
 :::
 
 ::: exercise exr:spst-path-polyhedron {level=2}
-Let $t \ne s$ be reachable from $s$, and let $P$ be the convex hull of the incidence vectors of the paths from $s$ to $t$ without repeated vertices. Show that the constraints in @eq:spst-cut-program describe the set of all vectors $p + q$ with $p \in P$ and $q \ge 0$. What are its corners?
+Let $t \ne s$ be reachable from $s$, and let $H$ be the convex hull of the incidence vectors of the paths from $s$ to $t$ without repeated vertices. Show that the constraints in @eq:spst-cut-program describe the set of all vectors $p + q$ with $p \in H$ and $q \ge 0$. What are its corners?
 :::
 
 ::: exercise exr:spst-few-cuts {level=3}

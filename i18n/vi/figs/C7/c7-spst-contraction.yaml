@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-spst-contraction.py in Vietnamese.
+'(a)~cheapest arcs': '(a)~các cung rẻ nhất'
+'(b)~contracted, reduced costs': '(b)~sau khi co, chi phí rút gọn'
+'(c)~expanded: cost 14': '(c)~sau khi mở ra: chi phí 14'
+alt:
+  c7-spst-contraction: 'Ba đồ thị có hướng. (a) Gốc r và các đỉnh 1, 2, 3, 4 với các cung r đến 1 chi phí 8, r đến 2 chi phí 6, r đến 4 chi phí 6, 1 đến 2 chi phí 2, 2 đến 3 chi phí 1, 3 đến 1 chi phí 3, 3 đến 4 chi phí 4, 4 đến 2 chi phí 8. Các cung 1 đến 2, 2 đến 3, 3 đến 1 và 3 đến 4 được vẽ đậm. (b) Các đỉnh r, w và 4, trong đó w lớn. Hai cung đi từ r đến w với các chi phí 5 và 4, một cung từ r đến 4 với 2, một cung từ w đến 4 với 0 và một cung từ 4 đến w với 6. Cung r đến w với 4 và cung w đến 4 được vẽ đậm. (c) Đồ thị có hướng của (a) với các cung r đến 2, 2 đến 3, 3 đến 1 và 3 đến 4 được vẽ đậm, các cung khác là nét đứt mảnh.'
