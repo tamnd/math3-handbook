@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.72pt" height="191.43pt" viewBox="0 0 336.72 191.43">
 <!-- figure g16-redu-cut from figs/G16/g16-redu-cut.py, function draw; fig:redu-cut -->
-<metadata id="m3-figure">{"name": "g16-redu-cut", "source": "figs/G16/g16-redu-cut.py", "function": "draw", "labels": ["fig:redu-cut"], "sha256": "a765d6254ff45b2e84c15dea5abfa511f057813a3cafae3408119252f1bbe73c", "alt": "Two panels. On the left a shaded ring with circles around a white disc whose boundary is an orange circle. On the right the same circles, smaller, around an orange dot in a shaded disc. Below each picture there is an axis. On the left it is a half line from 0 with a mark at c, on the right the part after c is thick."}</metadata>
+<metadata id="m3-figure">{"name": "g16-redu-cut", "source": "figs/G16/g16-redu-cut.py", "function": "draw", "labels": ["fig:redu-cut"], "sha256": "9a2a5840e8cfed7907bd70ba0a46bf8f735ecea45d2cf0f1b54f40c6570799c8", "alt": "Two panels. On the left a shaded ring with circles around a white disc whose boundary is an orange circle. On the right the same circles, smaller, around an orange dot in a shaded disc. Below each picture there is a half line from 0 with a mark at c, and the part after c is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

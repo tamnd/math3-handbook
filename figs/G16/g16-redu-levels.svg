@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="139.68pt" viewBox="0 0 378.1 139.68">
 <!-- figure g16-redu-levels from figs/G16/g16-redu-levels.py, function draw; fig:redu-levels -->
-<metadata id="m3-figure">{"name": "g16-redu-levels", "source": "figs/G16/g16-redu-levels.py", "function": "draw", "labels": ["fig:redu-levels"], "sha256": "83cfb9e3eb51e25641d5866eeb28ad6b64c70da58de39826925ab2b911dba1af", "alt": "Two panels. On the left a horizontal axis from 0 to pi with a dot at 0 and four spheres above it that grow from left to right. On the right the line v = t over the same axis, with a shaded triangle below it up to a value t."}</metadata>
+<metadata id="m3-figure">{"name": "g16-redu-levels", "source": "figs/G16/g16-redu-levels.py", "function": "draw", "labels": ["fig:redu-levels"], "sha256": "0055f8f36fcfcc09ef6085403967651b340114f6c09e3961538158e48719799c", "alt": "Two panels. On the left a horizontal axis from 0 to pi with a dot at 0 and four spheres above it that grow from left to right. On the right the line v = t over the same axis, with a shaded triangle below it up to a value t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
