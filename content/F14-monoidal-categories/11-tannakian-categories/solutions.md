@@ -38,7 +38,7 @@ title: Solutions
 
 ::: answer chk:tnag-examples
 1. $T_s = 3$, $T_u = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ and $\log T_u = \begin{pmatrix} 0 & 2 \\ 0 & 0 \end{pmatrix}$.
-2. In $M_i = M^i / i!$ and in the series for $\exp$ and $\log$, where one divides by all integers. In characteristic $p$ we have $T^{p^k} = 1 + (T - 1)^{p^k}$, and this is $1$ if $p^k \geq \dim V$.
+2. In $M_i = M^i / i!$ and in the series for $\exp$ and $\log$, where one divides by all positive integers. In characteristic $p$ we have $T^{p^k} = 1 + (T - 1)^{p^k}$, and this is $1$ if $p^k \geq \dim V$.
 3. The group $D(\mathbb{Z}/2) = \mu_2$. It has one point over each field of characteristic 2, and its algebra has dimension 2.
 :::
 
@@ -63,7 +63,7 @@ Over $\mathbb{R}$ the points are the real $r$ with $r^n = 1$: only $1$ for odd $
 :::
 
 ::: solution exr:tnag-ga-gm
-A group-like element $f$ satisfies $S(f) f = \varepsilon(f) = 1$, so it is a unit of $K[x]$. The units of $K[x]$ are the constants, and $\varepsilon(f) = 1$ gives $f = 1$. A homomorphism $\mathbb{G}_a \to \mathbb{G}_m$ is given by the image of $x \in K[x, x^{-1}]$, which is group-like. So only the trivial homomorphism exists.
+A group-like element $f$ satisfies $S(f) f = \varepsilon(f) = 1$, so it is a unit of $K[x]$. The units of $K[x]$ are the nonzero constants, and $\varepsilon(f) = 1$ gives $f = 1$. A homomorphism $\mathbb{G}_a \to \mathbb{G}_m$ is given by the image of $x \in K[x, x^{-1}]$, which is group-like. So only the trivial homomorphism exists.
 :::
 
 ::: solution exr:tnag-mu-reps

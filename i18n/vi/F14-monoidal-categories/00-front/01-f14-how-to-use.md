@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F14-monoidal-categories/00-front/01-f14-how-to-use.md
-source_hash: "0e10f213"
+source_hash: "0e883290"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,5 +120,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Hình vẽ: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.8, 5.2 đến 5.5 và 6.2 đến 6.7.
 - Đại số Hopf: các Mục 1.2, 1.3, 1.5, 1.6, 2.2 đến 2.5 và 3.2 đến 3.4. Sau đó đọc Chương 4 và các Mục 6.2, 9.2, 9.3 và 9.6.
 - Làm giàu và đối mút, một lộ trình bạn có thể đọc trước tiên: các Mục 1.2 và 1.5, và các Chương 7 và 8.
-- Lộ trình tới F25 Phạm trù tensor: các Chương 1 đến 6, và các Mục 8.2 đến 8.6, 9.2 đến 9.7, 11.4 và 12.7.
+- Lộ trình tới F25 Phạm trù tensor: các Chương 1 đến 6, và các Mục 8.2 đến 8.6, 9.2 đến 9.7, 11.4, 12.2 và 12.7.
 - Một khóa học một học kỳ: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.4, 4.2 đến 4.5 và 4.8. Sau đó đọc các Mục 5.2 đến 5.6, 6.2 đến 6.6, 9.2, 9.3 và 10.2 đến 10.6.

@@ -1,3 +1,5 @@
 # The labels of figs/F14/f14-rgpv-teleportation.py in Vietnamese.
+'Alice': 'Alice'
+'Bob': 'Bob'
 alt:
   f14-rgpv-teleportation: "Một đẳng thức gồm ba hình. Trong hình thứ nhất, một hộp v đứng ở phía trên bên trái. Sợi của nó đi xuống, quay lên ở phía dưới, đi lên xuyên qua một hộp U k dagger, quay xuống ở phía trên và đi xuống ở bên phải xuyên qua một hộp U k. Một đường đứt nét ngăn cách Alice, có hai đoạn bên trái, với Bob, có đoạn bên phải. Trong hình thứ hai, sợi là thẳng, với các hộp v, U k dagger và U k từ trên xuống dưới. Trong hình thứ ba, sợi là thẳng và chỉ có hộp v."
