@@ -22,15 +22,15 @@ Find a cheapest one-tree of the eight towns with the special town D, without pri
 :::
 
 ::: exercise exr:trsp-two-triangles {level=1}
-Six towns form two groups of three. The cost inside a group is 1, and between the groups it is 10. Find a vector with whole entries that satisfies all degree equations and has the smallest cost. Find the best tour. Which cut inequality is violated by your vector?
+Six towns form two groups of three. The cost inside a group is 1, and between the groups it is 10. Find a vector with nonnegative whole entries that satisfies all degree equations and has the smallest cost. Find the best tour. Which cut inequality is violated by your vector?
 :::
 
 ::: exercise exr:trsp-crossing {level=2}
 The towns are points of the plane that do not all lie on one line, and the costs are the straight distances.
 
 1. Two edges $ab$ and $cd$ of a tour have no common end, and the segments $ab$ and $cd$ meet in a point. The four points are not all on one line. Show that the tour is not a shortest one.
-2. Show that some shortest tour has no two edges without a common end that meet.
-3. All towns lie on one line. Give a shortest tour with two segments that overlap.
+2. Show that the same is true if the four points are on one line. *Hint:* Then some town lies inside the segment of another edge. Where are its two neighbors in the tour?
+3. Now all towns lie on one line. Give a shortest tour with two segments that overlap and have no common end.
 :::
 
 ::: exercise exr:trsp-double-tight {level=2}
@@ -38,7 +38,7 @@ Let $n \ge 6$. The town 0 is the hub, and the towns $1, \dots, n - 1$ lie on a c
 :::
 
 ::: exercise exr:trsp-upper-bound {level=2}
-Let $n \ge 3$, and let $x$ be a solution of the subtour relaxation. Show that $x_e \le 1$ for each edge $e$. Which inequality of a cut do you need? Which sets $U$ with $\lvert U \rvert = 3$ give a new condition for $n = 5$?
+Let $n \ge 3$, and let $x$ be a solution of the subtour relaxation. Show that $x_e \le 1$ for each edge $e$. Then let $n = 5$. Show that the degree equations and $0 \le x_e \le 1$ imply all cut inequalities.
 :::
 
 ::: exercise exr:trsp-half-matching {level=2}
@@ -82,7 +82,10 @@ $$ x(\delta(H)) + \sum_{i=1}^{s} x(\delta(T_i)) \ \ge \ 3s + 1 . $$
 :::
 
 ::: exercise exr:trsp-one-end {level=3 source=hoogeveen1991}
-Only the start $s$ of a path through all vertices is given, and the end is free. Change the algorithm of @thm:trsp-path so that it has the ratio $\frac32$, and prove this. *Hint:* The set of the wrong vertices is now odd, and one vertex can stay without a partner.
+Look for a cheap path through all vertices of a metric instance.
+
+1. Only the start $s$ is given, and the end is free. Change the algorithm of @thm:trsp-path so that it has the ratio $\frac32$, and prove this. *Hint:* The number of vertices to repair is now odd, and one of them can stay without a partner.
+2. No end is given. Find an algorithm with the ratio $\frac32$.
 :::
 
 ::: exercise exr:trsp-assignment {level=3}

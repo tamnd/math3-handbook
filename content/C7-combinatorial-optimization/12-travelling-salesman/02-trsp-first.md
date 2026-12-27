@@ -83,7 +83,7 @@ The first visits have the order A, B, E, D, G, H, C, F. This tour has $5 + 4 + 4
 :::
 
 ::: figure fig:trsp-double-tree {fig=c7-trsp-double-tree width=0.98}
-The eight towns. (a) A cheapest spanning tree with 31 km. (b) The closed walk around the tree, which uses each road twice and has 62 km. (c) The tour A, B, E, D, G, H, C, F with 54 km. The dashed lines are the pairs that replace two or more steps of the walk.
+The eight towns. (a) A cheapest spanning tree with 31 km. (b) The closed walk along the tree, which uses each road twice and has 62 km. The numbers give the order of its steps. (c) The tour A, B, E, D, G, H, C, F with 54 km. The dashed lines are the pairs that replace two or more steps of the walk.
 :::
 
 The number 2 is the best one for this method. In @exr:trsp-double-tight a star with a rim makes the tour almost twice as long as the best one.

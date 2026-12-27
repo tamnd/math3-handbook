@@ -5,6 +5,7 @@ import (
 	"math/big"
 	"math/rand/v2"
 	"slices"
+	"strings"
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/C7/matching"
@@ -134,6 +135,30 @@ func TestRelaxationOfEightTowns(t *testing.T) {
 			isRat(t, e, x, 2, 1)
 		default:
 			isRat(t, e, x, 0, 1)
+		}
+	}
+	last := ""
+	for i, x := range r.X {
+		if x.Sign() != 0 {
+			isRat(t, "the last solution", x, 1, 1)
+			last += Name(r.Pairs[i][:]) + " "
+		}
+	}
+	same(t, "the tour ACFGDEBH", len(strings.Fields(last)), 8)
+	for _, e := range []string{"AC", "CF", "FG", "DG", "DE", "BE", "BH", "AH"} {
+		if !strings.Contains(last, e) {
+			t.Errorf("the pair %s is not in %s", e, last)
+		}
+	}
+	// The dual solution of the program: the prices 3, 2, 3, 1, 2, 2, 3, 2 and the width 1 for the set of D and G.
+	for v, want := range []int64{3, 2, 3, 1, 2, 2, 3, 2} {
+		isRat(t, "price", r.Prices[v], want, 1)
+	}
+	same(t, "sets", len(r.Sets), 1)
+	isRat(t, "width", r.Widths[0], 1, 1)
+	for v, in := range r.Sets[0] {
+		if (in == r.Sets[0][3]) != (v == 3 || v == 6) {
+			t.Errorf("the set %v is not that of D and G", r.Sets[0])
 		}
 	}
 	// The dual solution of the text: radii 3 at A and F, 2 at the other towns, and a ring of width 1 around C and F.
@@ -432,6 +457,8 @@ func TestFortyTowns(t *testing.T) {
 	same(t, "algorithm", Length(d, s.Tour), 5469)
 	start := Improve(d, s.Tour)
 	same(t, "improved", Length(d, start), 5339)
+	_, bound := Ascent(d, 0, 150, Shrinking(16))
+	isRat(t, "ascent", bound, 5075*64+9, 64)
 	run, err := BranchAndCut(d, start, 6)
 	if err != nil {
 		t.Fatal(err)
