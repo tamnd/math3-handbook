@@ -8,9 +8,9 @@ import numpy as np
 
 from mhb.figlib import WIDE, figure
 
-IN, OUT, GAP = 0.55, 1.2, np.radians(28)
+IN, OUT, GAP = 0.55, 1.2, np.radians(15)
 V, RV = np.array([0.87, 0.0]), 0.75
-W, RW = 0.86 * np.array([np.cos(np.radians(44)), np.sin(np.radians(44))]), 0.1
+W, RW = np.array([np.cos(np.radians(27)), np.sin(np.radians(27))]), 0.11
 
 
 def in_ring(p):
@@ -28,7 +28,7 @@ assert np.all(in_ring(RIM) & in_v(RIM))
 # the middle line and the left half of the ring are outside V, so the two arms meet V in separate pieces
 g = np.stack(np.meshgrid(np.linspace(-1.3, 1.7, 301), np.linspace(-1.3, 1.3, 261)), axis=-1)
 both = in_ring(g) & in_v(g)
-assert np.all(np.abs(g[both][:, 1]) > 0.2) and np.any(g[both][:, 1] > 0) and np.any(g[both][:, 1] < 0)
+assert np.all(np.abs(g[both][:, 1]) > 0.1) and np.any(g[both][:, 1] > 0) and np.any(g[both][:, 1] < 0)
 
 
 def upper_piece(n=60):
@@ -65,9 +65,9 @@ def definition(a, b):
     a.circle(V, RV, color="ink", width=1.0, dash="dashed")
     a.region(list(map(tuple, RIM[:-1])), color="white", k=0, edge="ink", width=0.8)
     a.label((-0.87, 0), r"\Omega", pos="center")
-    a.label((1.3, 0.2), "V", pos="center")
+    a.label((1.42, 0), "V", pos="center")
     a.label(W, "W", pos="center", size="tiny")
-    a.label((0.42, 0.72), "C", pos="center", size="footnotesize")
+    a.label((0.57, 0.55), "C", pos="center", size="footnotesize")
     b.view(-1.15, 1.3, -1.15, 1.15)
     c = np.linspace(0, 2 * np.pi, 145)
     b.region([(np.cos(s), np.sin(s)) for s in c[:-1]], k=0.86, edge="accent", width=0.8)

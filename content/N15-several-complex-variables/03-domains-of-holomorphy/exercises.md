@@ -19,7 +19,7 @@ Describe $\log \lvert B_2 \rvert$ by an inequality $t < \psi(s)$ with $s < 0$. S
 :::
 
 ::: exercise exr:dhol-hull-twice {level=2}
-For an arbitrary set $A \subseteq \Omega$ let $\hat A$ be the set of all $z \in \Omega$ with $\lvert f(z) \rvert \le \sup_A \lvert f \rvert$ for all $f \in \mathcal{O}(\Omega)$. The value $\infty$ is allowed for the supremum.
+For a nonempty set $A \subseteq \Omega$ let $\hat A$ be the set of all $z \in \Omega$ with $\lvert f(z) \rvert \le \sup_A \lvert f \rvert$ for all $f \in \mathcal{O}(\Omega)$. The value $\infty$ is allowed for the supremum.
 
 1. Show that the hull of $\hat A$ is $\hat A$.
 2. Show that $\hat K_\Omega \cup \hat L_\Omega$ lies in the hull of $K \cup L$. Let $S_1, S_2, S_3$ be the sides of a triangle in $\mathbb{C}$. Show that the hull of $S_1 \cup S_2 \cup S_3$ in $\mathbb{C}$ is larger than the union of the three hulls.
@@ -107,7 +107,7 @@ Let $\Omega = A_0 \cup A_1 \cup A_2$.
 :::
 
 ::: exercise exr:dhol-lean {level=2 lean=true}
-Prove in Lean part 2 of @prop:dhol-hull for $\Omega = \mathbb{C}^n$: if each entire function has at $z$ a modulus that is not larger than its modulus at some point of $K$, then $z$ is in the closed convex hull of $K$. The space $E$ is any complex normed space, and $K$ is any set. The theorem `RCLike.geometric_hahn_banach_closed_point` of Mathlib gives a complex linear function whose real part separates.
+Prove in Lean part 2 of @prop:dhol-hull for $\Omega = \mathbb{C}^n$. The hypothesis: for each entire function $f$ there is a point $w \in K$ with $\lvert f(z) \rvert \le \lvert f(w) \rvert$. The claim: $z$ is in the closed convex hull of $K$. The space $E$ is any complex normed space, and $K$ is any set. The theorem `RCLike.geometric_hahn_banach_closed_point` of Mathlib gives a complex linear function whose real part separates.
 
 ```lean
 import Mathlib.Analysis.Complex.Basic

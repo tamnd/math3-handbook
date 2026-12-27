@@ -23,9 +23,7 @@ Let $\Omega \subseteq \mathbb{C}^n$ be open, and let $K \subseteq \Omega$ be com
 ::: proof
 *Part 1.* The first two claims follow from the definition. The hull is the intersection of the sets $\{ z \in \Omega : \lvert f(z) \rvert \le \max_K \lvert f \rvert \}$, and each of them is closed in $\Omega$. A larger compact set has larger maxima, so $\hat K_\Omega \subseteq \hat L_\Omega$ for $K \subseteq L$. For $K \subseteq L \subseteq \hat K_\Omega$ we have $\max_K \lvert f \rvert \le \max_L \lvert f \rvert \le \sup_{\hat K_\Omega} \lvert f \rvert = \max_K \lvert f \rvert$. So $K$ and $L$ give the same conditions in @eq:dhol-hull.
 
-*Part 2.* Let $K \ne \emptyset$, let $A$ be the closed convex hull of $K$ (@def:wtop-closed-convex-hull), and let $a \in \Omega \setminus A$. Use @cor:hahn-closed-convex for the real normed space $\mathbb{C}^n = \mathbb{R}^{2n}$. It gives a real linear function $u$ with $\sup_A u < u(a)$. The function
-$$ \ell(z) = u(z) - i \, u(iz) $$
-is real linear, and $\ell(iz) = u(iz) + i \, u(z) = i \ell(z)$. So it is complex linear, with real part $u$. Then $f = e^\ell$ is holomorphic, and $\lvert f \rvert = e^u$. It follows that $\lvert f(a) \rvert > \max_K \lvert f \rvert$, so $a \notin \hat K_\Omega$. The set $K$ lies in a closed ball. A closed ball is convex and closed, so it contains $A$, and $\hat K_\Omega$ is bounded.
+*Part 2.* Let $K \ne \emptyset$, let $A$ be the closed convex hull of $K$ (@def:wtop-closed-convex-hull), and let $a \in \Omega \setminus A$. Use @cor:hahn-closed-convex for the real normed space $\mathbb{C}^n = \mathbb{R}^{2n}$. It gives a real linear function $u$ with $\sup_A u < u(a)$. The function $\ell(z) = u(z) - i \, u(iz)$ is real linear, and $\ell(iz) = u(iz) + i \, u(z) = i \ell(z)$. So it is complex linear, with real part $u$. Then $f = e^\ell$ is holomorphic, and $\lvert f \rvert = e^u$. It follows that $\lvert f(a) \rvert > \max_K \lvert f \rvert$, so $a \notin \hat K_\Omega$. The set $K$ lies in a closed ball. A closed ball is convex and closed, so it contains $A$, and $\hat K_\Omega$ is bounded.
 
 *Part 3.* If the hull is compact, it is itself such a subset. Suppose that $\hat K_\Omega \subseteq L$ with $L \subset \Omega$ compact. The hull is closed in $\Omega$, so $\hat K_\Omega = \hat K_\Omega \cap L$ is closed in $L$. A closed subset of a compact set is compact.
 :::
@@ -48,17 +46,13 @@ The torus $\lvert z \rvert = 1$, $\lvert w \rvert = 2$ is one point in the plane
 :::
 
 ::: example ex:dhol-circle (A circle in a Hartogs figure)
-Let $H$ be the Hartogs figure @eq:dhol-figure. Fix $z_0$ with $a \le \lvert z_0 \rvert < 1$ and $c$ with $b < c < 1$, and let
-$$ K = \{ (z_0, w) : \lvert w \rvert = c \} . $$
-Let $f \in \mathcal{O}(H)$, and let $F \in \mathcal{O}(\Delta^2)$ be its extension from @thm:hart-figure. By the maximum principle for $F(z_0, \cdot)$ we have $\lvert f(z_0, w) \rvert \le \max_K \lvert f \rvert$ for all $w$ with $b < \lvert w \rvert \le c$. So these points belong to $\hat K_H$. The functions $z - z_0$ and $w$ show that there are no others:
+Let $H$ be the Hartogs figure @eq:dhol-figure. Fix $z_0$ with $a \le \lvert z_0 \rvert < 1$ and $c$ with $b < c < 1$, and let $K = \{ (z_0, w) : \lvert w \rvert = c \}$. Let $f \in \mathcal{O}(H)$, and let $F \in \mathcal{O}(\Delta^2)$ be its extension from @thm:hart-figure. By the maximum principle for $F(z_0, \cdot)$ we have $\lvert f(z_0, w) \rvert \le \max_K \lvert f \rvert$ for all $w$ with $b < \lvert w \rvert \le c$. So these points belong to $\hat K_H$. The functions $z - z_0$ and $w$ show that there are no others:
 $$ \hat K_H = \{ (z_0, w) : b < \lvert w \rvert \le c \} . $$
 This set is not compact. It comes arbitrarily close to the points $(z_0, w)$ with $\lvert w \rvert = b$, which are not in $H$. So $H$ is not holomorphically convex.
 :::
 
 ::: example ex:dhol-center (The bidisc without its center)
-Let $\Omega = \Delta^2 \setminus \{0\}$, and let $K$ be the sphere of radius $\frac12$. Each $f \in \mathcal{O}(\Omega)$ extends to $F \in \mathcal{O}(\Delta^2)$ by part 2 of @cor:hart-isolated. By @thm:hsev-maximum $\lvert F \rvert$ takes its maximum over the closed ball $\overline{B}(0, \frac12)$ on the sphere. So the hull contains the closed ball without 0. It is not larger, by part 2 of @prop:dhol-hull. We get
-$$ \hat K_\Omega = \overline{B}(0, \tfrac12) \setminus \{0\} , $$
-and this is not compact. The set $\Omega$ is not holomorphically convex.
+Let $\Omega = \Delta^2 \setminus \{0\}$, and let $K$ be the sphere of radius $\frac12$. Each $f \in \mathcal{O}(\Omega)$ extends to $F \in \mathcal{O}(\Delta^2)$ by part 2 of @cor:hart-isolated. By @thm:hsev-maximum $\lvert F \rvert$ takes its maximum over the closed ball $\overline{B}(0, \frac12)$ on the sphere. So the hull contains the closed ball without 0. It is not larger, by part 2 of @prop:dhol-hull. So $\hat K_\Omega = \overline{B}(0, \frac12) \setminus \{0\}$, and this is not compact. The set $\Omega$ is not holomorphically convex.
 :::
 
 For $n = 1$ each open set is holomorphically convex. If $K \subset \Omega \subseteq \mathbb{C}$ and $p \notin \Omega$, then $\frac{1}{z - p}$ gives $\lvert z - p \rvert \ge \operatorname{dist}(p, K)$ for all $z \in \hat K_\Omega$. So the hull has the same distance to the complement of $\Omega$ as $K$, and it is compact by parts 2 and 3 of the proposition. The next section proves this equality in $\mathbb{C}^n$ for each domain of holomorphy. No single function like $\frac{1}{z - p}$ is there to help, and the proof uses all functions together.

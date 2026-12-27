@@ -6115,6 +6115,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the function \frac12 \log(1 + t), the capacity for the ratio t of the powers'
         concept: gaussian-channel
+      - scope: N15/03-domains-of-holomorphy
+        meaning: 'a component of V \cap \Omega, for the sets V and W in the definition of a domain of holomorphy'
       - scope: N24/08-riemann-hilbert
         meaning: 'the Cauchy integral as an operator, C\varphi = \Phi'
         concept: cauchy-type-integral
@@ -7314,6 +7316,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the finite Hilbert transform, 1/\pi times the principal value of the integral of \varphi(t)/(t - x) over (-1, 1)'
         concept: finite-hilbert-transform
+      - scope: N15/03-domains-of-holomorphy
+        meaning: 'the Hartogs triangle, the points (z, w) with \lvert z \rvert < \lvert w \rvert < 1'
       - scope: N24/08-riemann-hilbert
         meaning: 'the operator F \mapsto -P_-(\Delta F) on the matrix functions on the circle'
   - latex: 'c'

@@ -7,7 +7,7 @@ $$ h(z) = \sum_{k \ge 0} z^{2^k} , \qquad \lvert z \rvert < 1 , $$ {#eq:dhol-gap
 @prop:gz-lacunary shows that no point of the unit circle has a neighborhood into which $h$ extends. For the angles $\pi \cdot \frac{j}{2^m}$ all terms with $k > m$ are positive on the radius, so the modulus grows without bound there (@fig:dhol-gap). These angles are dense in the circle.
 
 ::: figure fig:dhol-gap {fig=n15-dhol-gap width=0.95 panels=2}
-The sum of the first 13 terms of $\sum z^{2^k}$. Left: the modulus on the circles of radius 0.9 and 0.99, over the angle. It has peaks at the angles $\pi \cdot \frac{j}{2^m}$. Right: the modulus on the radii at the angles 0, $\frac{\pi}2$ and $\frac{3\pi}4$, against the number $m$ in $\lvert z \rvert = 1 - 2^{-m}$. For large $m$ it grows by about 1 in each step.
+The sum of the first 13 terms of $\sum z^{2^k}$. Left: the modulus on the circles of radius 0.9 and 0.99, over the angle. The curve for 0.99 has the higher peaks, the highest at 0 and a large one at $\pi$. Right: the modulus on the radii at the angles 0, $\frac{\pi}2$ and $\frac{3\pi}4$, against the number $m$ in $\lvert z \rvert = 1 - 2^{-m}$. From $m = 6$ to 10 it grows by about 1 in each step.
 :::
 
 So the disc is the exact place where $h$ lives. The same is true for each open set of the plane: some function on it cannot go further. For two variables it is false. By @thm:hart-figure each holomorphic function on a Hartogs figure extends to the bidisc, so the Hartogs figure is the exact place of no function at all.
@@ -40,7 +40,7 @@ From Chapter 2 we use:
 
 - @def:hart-figure, @thm:hart-figure and @cor:hart-isolated;
 - Reinhardt domains, @def:hart-reinhardt, with @lem:hart-tori, @thm:hart-laurent, @def:hart-log-convex, @prop:hart-log-convex and @thm:hart-reinhardt;
-- in the exercises @exr:hart-triangle.
+- @ex:hart-bidiscs and, for the exercises, @lem:hart-abel and the triangle in @exr:hart-triangle.
 
 N5 gives the theory for one variable: @prop:gz-lacunary, @thm:cif-maximum-modulus with @cor:cif-maximum-boundary, @thm:argp-open-mapping, @thm:laur-riemann-removable and, for infinite products, @thm:ent-product-convergence and the estimate @eq:ent-product-bound. From N7 we use closed convex sets, @cor:hahn-closed-convex, and the closed convex hull, @def:wtop-closed-convex-hull.
 
