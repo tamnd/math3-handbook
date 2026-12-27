@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-taub-abel-kernel.py in Vietnamese.
+alt:
+  n23-taub-abel-kernel: "Bên trái: một đường cong có một cực đại duy nhất với độ cao 1/e tại v = 0. Đường cong giảm nhanh về 0 ở phía bên trái và chậm hơn ở phía bên phải. Bên phải: một đường cong đối xứng có độ cao 1 tại 0. Đường cong này giảm đến gần 0 tại -1 và 1, nhưng nằm trên 0 ở mọi điểm."

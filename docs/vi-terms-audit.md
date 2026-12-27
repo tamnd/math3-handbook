@@ -5684,6 +5684,11 @@ Words that need a choice:
 | integral form, exponential form (of Borel's method); Euler transform | dạng tích phân, dạng mũ; biến đổi Euler |
 | logarithmic mean; time average; weighted mean | trung bình lôgarit; trung bình theo thời gian; trung bình có trọng số |
 | two methods agree (on a series) | hai phương pháp cho cùng một tổng |
+| shift (the number by which a function is translated) | độ dời. The translated function is tịnh tiến or bản tịnh tiến |
+| dominated, monotone convergence theorem; supremum, infimum | định lý hội tụ bị trội, đơn điệu, as in N6; cận trên đúng, cận dưới đúng, as in N1 |
+| squarefree | không có ước chính phương, as in T1 |
+| zero-free region; free of poles | miền không chứa không điểm, as in T3; không chứa cực điểm |
+| jump (of a function); to put a function between two polynomials | bước nhảy; kẹp một hàm giữa hai đa thức |
 
 Terms that the plan homes, by chapter:
 
@@ -5775,6 +5780,17 @@ Words that need a choice:
 | source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
 | bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
 | stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+| rate of failure, rate of an exponential law; rate of replacements | cường độ, as in P1; tốc độ thay thế |
+| comparison test; argument principle; pairing | tiêu chuẩn so sánh; nguyên lý acgumen, as in N5; phép ghép cặp |
+| slide (of Abel's problem); flux | máng trượt; thông lượng |
+| normed ring; trace ideal; sine kernel | vành định chuẩn; iđêan vết; nhân sin |
+| random walk; waveguide; photonic crystal; conductivity | bước đi ngẫu nhiên; ống dẫn sóng; tinh thể quang tử; độ dẫn điện |
+| trapezoid rule; Gauss rule | công thức hình thang; công thức Gauss, as in C1 |
+| pure tone; string | âm đơn; sợi dây |
+| convergent sequence of rules; rectangle rule | dãy công thức cầu phương hội tụ; công thức hình chữ nhật |
+| kernel that is cut off (at a bound) | nhân được cắt cụt |
+| generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
+| short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
 
 Terms that the plan homes, by chapter:
 
@@ -6104,6 +6120,12 @@ Words that need a choice:
 | cell; cell decomposition | ô, as in dán một ô of G5; phân tích ô |
 | sentence; formula without quantifiers; witness; parameter | câu; công thức không có lượng từ; nhân chứng; tham số |
 | claim (a result that is only a preprint) | tuyên bố |
+| spectrum (of a theory) | phổ. Phổ of an operator or of a ring never occurs near it |
+| closure operator; finite character | toán tử bao đóng; tính hữu hạn |
+| sort; real element; code | loại; phần tử thực, and the text says once that it has no link with số thực; mã |
+| next element (in a discrete order); neighbors | điểm kề sau; hai điểm kề nhau |
+| dyadic rational number; end point | số nhị phân hữu hạn; điểm biên |
+| suborder; directed family; extension of arithmetic | thứ tự con; họ có hướng; mở rộng số học |
 
 Terms that the plan homes, by chapter:
 

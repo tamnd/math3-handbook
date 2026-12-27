@@ -72,9 +72,9 @@ def through(c, *pts, dash="solid", pad=0.35):
     return a, b
 
 
-ALT = ("A curve in one piece that opens to the right, with nine marked points: P, Q, R, P * Q, P + Q, Q * R, "
-       "Q + R and X, and the point O at infinity. Three solid lines and three dashed lines pass through them. Two of "
-       "the lines are vertical, one solid and one dashed, and they meet at O.")
+ALT = ("A curve in one piece that opens to the right, with eight marked points: P, Q, R, P * Q, P + Q, Q * R, Q + R "
+       "and X. The ninth point O lies at infinity. Three solid lines and three dashed lines pass through them. Two "
+       "of the lines are vertical, one solid and one dashed, and they meet at O.")
 
 
 @figure("t4-glaw-nine-points", size=(FULL * 0.8, 3.2), alt=ALT)

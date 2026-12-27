@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.93pt" height="185.22pt" viewBox="0 0 203.93 185.22">
 <!-- figure t2-unth-cm from figs/T2/t2-unth-cm.py, function plot; fig:unth-cm -->
-<metadata id="m3-figure">{"name": "t2-unth-cm", "source": "figs/T2/t2-unth-cm.py", "function": "plot", "labels": ["fig:unth-cm"], "sha256": "a277cc0deb6dd3a45b8f693db19afab3394d9d45623688fe8975b397e482ed54", "alt": "Four circles around the origin of the complex plane, with radii 0.61, 1, 1.61 and 2.61. Each carries ten points at multiples of 36 degrees. The points on the positive real axis are marked, and an arc shows one turn by 36 degrees from the golden ratio to the unit 1 + zeta."}</metadata>
+<metadata id="m3-figure">{"name": "t2-unth-cm", "source": "figs/T2/t2-unth-cm.py", "function": "plot", "labels": ["fig:unth-cm"], "sha256": "eaec78541f8de2fa59a60c1f883bea73aebeced851243d5abc0a3fc31a43a885", "alt": "Four circles around the origin of the complex plane, with radii 0.62, 1, 1.62 and 2.62. Each carries ten points at multiples of 36 degrees. The points on the positive real axis are marked, and an arc shows one turn by 36 degrees from the golden ratio to the unit 1 + zeta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
