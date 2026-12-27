@@ -17,7 +17,7 @@ A circulation on four vertices starts with $f = 0$.
 
 There are two cycles. The cycle 1, 2, 3 has the cost $-2$ and the mean $-\frac23$. The cycle 1, 2, 3, 4 has the cost $-3$ and the mean $-\frac34$. The second mean is smaller, so we send 2 units around it, and then $3 \to 4$ and $4 \to 1$ are full. Now 1 unit still fits around 1, 2, 3. Then $1 \to 2$ and $2 \to 3$ are full. The flow is $3, 3, 1, 2, 2$, with the cost $2 \cdot (-3) + 1 \cdot (-2) = -8$.
 
-The residual network now has the reverse arcs of all five arcs, and $3 \to 1$ in the forward direction with room 1. The only cycle, apart from an arc with its own reverse arc, would need $2 \to 3$ or $1 \to 2$ forward. The reverse cycles have the costs $+2$ and $+3$. So the flow is cheapest.
+The residual network now has the reverse arcs of all five arcs, and $3 \to 1$ in the forward direction with room 1. Its cycles with at least three arcs are 1, 3, 2 with the cost 2 and 1, 4, 3, 2 with the cost 3 and 1, 4, 3 with the cost 1. An arc and its own reverse arc form a cycle of cost 0. No cycle is negative, so the flow is cheapest.
 
 ## The theorem
 
@@ -47,9 +47,7 @@ $$ \Bigl(1 - \frac1n\Bigr)^{n \ln(2n)} \le e^{-\ln(2n)} = \frac{1}{2n} , $$
 if the algorithm does not stop before. Cut the run into blocks of $K$ rounds. Let $f$ be the flow at the start of a block, $C$ the first cycle of the block, and $f'$ the flow at its end, with $\varepsilon' > 0$ and $\pi'$ as in step 3. The mean of $c_{\pi'}$ on $C$ is $-\varepsilon(f) \le -2n\varepsilon'$. So some arc $e$ of $C$ has $c_{\pi'}(e) \le -2n\varepsilon'$. By step 3 its flow is fixed from the end of the block on. It was not fixed before the block, because the first round changed it. So each block fixes a new arc. After $m$ blocks all arcs are fixed. But a round changes some arcs. So the run ends after at most $mK$ rounds. At the end there is no negative cycle, and the flow is cheapest.
 :::
 
-The factor in step 2 is an equation in the worst case, and real runs are far faster. The test of the Go package counts the rounds on 200 random networks and compares them with the bound.
-
-A round needs the smallest mean of a cycle. By @thm:spst-karp this takes $O(nm)$ steps. So the algorithm needs $O(n^2 m^3 \log n)$ additions, comparisons and divisions, for all real costs and capacities. It is [[strongly-polynomial-algorithm|strongly polynomial]] in the sense of @def:gopt-strongly-polynomial. The first algorithm of this kind is due to Tardos [@tardos1985]. For integral costs with $\lvert c(a) \rvert \le C$ there is a second bound, with a short proof. At the start $\varepsilon \le C$, with $\pi = 0$. If $0 < \varepsilon(f)$, then a cycle has an integral negative cost and at most $n$ arcs, so $\varepsilon(f) \ge \frac1n$. By step 2 this is over after $O(nm \log(nC))$ rounds.
+A round needs the smallest mean of a cycle. By @thm:spst-karp this takes $O(nm)$ steps. So the algorithm needs $O(n^2 m^3 \log n)$ additions, comparisons and divisions, for all real costs and capacities. For rational data all flows are multiples of one fraction, so the numbers stay short. The algorithm is [[strongly-polynomial-algorithm|strongly polynomial]] in the sense of @def:gopt-strongly-polynomial. The first algorithm of this kind is due to Tardos [@tardos1985]. For integral costs with $\lvert c(a) \rvert \le C$ there is a second bound, with a short proof. At the start $\varepsilon \le C$, with $\pi = 0$. If $0 < \varepsilon(f)$, then a cycle has an integral negative cost and at most $n$ arcs, so $\varepsilon(f) \ge \frac1n$. By step 2 this is over after $O(nm \log(nC))$ rounds.
 
 Three facts follow at once.
 
