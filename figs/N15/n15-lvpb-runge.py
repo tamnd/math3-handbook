@@ -9,7 +9,7 @@ from mhb.figlib import WIDE, figure
 
 ALPHA = 3 * np.pi / 4
 CHAIN = (-1.9, -1.1, -0.5, 0.0)
-OUTER = (-1.9, -1.25, -1.07)
+OUTER = (-1.9, -1.3, -1.12)
 t = np.linspace(-ALPHA, ALPHA, 2001)
 ARC = np.column_stack([np.cos(t), np.sin(t)])
 
@@ -35,11 +35,11 @@ def runge(a, b):
     for c, cs, rs in ((a, CHAIN[:3], RAD), (b, OUTER, ROUT)):
         c.view(-3.4, 1.35, -1.5, 1.5)
         for p, r in zip(cs, rs):
-            c.circle((p, 0), r, color="accent", width=0.8, fill="accent!12" if c is b else None)
+            c.circle((p, 0), r, color="accent", width=0.8)
         for p in cs:
-            c.point((p, 0), color="accent", r=1.6)
+            c.point((p, 0), color="accent", r=1.4)
         c.point((0, 0), r=2.0)
-        c.label((0, 0), "0", pos="below right", size="footnotesize")
+        c.label((0, 0), "0", pos="above", size="footnotesize")
     a.path(ARC[::20], color="ink", width=2.2)
     b.circle((0, 0), 1, color="ink", width=2.2)
     a.label((np.cos(0.6), np.sin(0.6)), "K", pos="above right", size="footnotesize", gap=4)

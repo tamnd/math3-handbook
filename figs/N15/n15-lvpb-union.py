@@ -56,10 +56,10 @@ def union(a, b):
         ok = -np.log(d) <= TOP
         b.path(np.column_stack([t[ok], -np.log(d[ok])]), color=col, width=1.2, dash=dash)
     a.path([(0, W0), (END, W0)], color="ink", width=2.4)
-    a.label((0.13, 1.0), "k = 1", pos="above right", size="footnotesize", gap=1)
+    a.label((1.75, 0.22), "k = 1", pos="center", size="footnotesize")
     a.label((1.3, 3.0), r"\Omega", pos="center", color="accent")
     a.path([(1.12, 2.75), (0.47, 2.1)], color="muted", width=0.5)
-    b.label((0.62, 3.3), "k = 1", pos="left", size="footnotesize")
+    b.label((0.6, 3.3), "k = 1", pos="left", size="footnotesize")
     for k, s in ((4, "k = 4"), (16, "k = 16"), (np.inf, r"\Omega")):
         b.label((END, -np.log(D[k][-1]) + (0.12 if k == 16 else -0.12 if k > 16 else 0)), s, pos="right",
                 size="footnotesize", color=LINES[k][1], gap=3)

@@ -42,12 +42,12 @@ def cover(a, b):
         rad.append(min(m @ d + np.sqrt((m @ d) ** 2 - m @ m + R ** 2) for m in CENTERS))
     a.region(np.column_stack([rad * np.cos(grid), rad * np.sin(grid)]), k=0.55)
     for m, s in zip(CENTERS, "123"):
-        a.label(1.75 * m, f"U_{s}", pos="center", size="footnotesize")
+        a.label((-0.6, -1.5) if s == "3" else 1.75 * m, f"U_{s}", pos="center", size="footnotesize")
     for i, j in ((0, 1), (1, 2), (2, 0)):
         m = CENTERS[i] + CENTERS[j]
         a.label(0.8 * m, f"g_{{{i + 1}{j + 1}}}", pos="center", size="footnotesize")
-    a.path([(0.1, -0.1), (1.75, -2.4)], color="muted", width=0.5)
-    a.label((0.75, -2.75), r"g_{12} + g_{23} + g_{31} = 0", pos="center", size="footnotesize")
+    a.path([(0.05, -0.2), (0.05, -2.5)], color="muted", width=0.5)
+    a.label((0.05, -2.8), r"g_{12} + g_{23} + g_{31} = 0", pos="center", size="footnotesize")
     b.view(-2.9, 2.9, -2.6, 1.75)
     b.path([(-2.45, 0), (2.6, 0)], color="muted", width=0.5, arrow="->")
     b.path([(-2.2, -2.0), (OVER, -2.0)], color="ink", width=1.4)

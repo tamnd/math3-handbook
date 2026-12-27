@@ -20,7 +20,8 @@ ROOT = np.sqrt(C / 2 + 1.2)
 
 
 def chi(x):
-    return np.interp(x, FALL, (0, 1, 1, 0))
+    u = np.interp(x, FALL, (0, 1, 1, 0))
+    return u * u * (3 - 2 * u)
 
 
 def weight(x, t):
@@ -53,11 +54,12 @@ def separate(a, b):
         a.label((X0, y + (0.12 if s == "c" else -0.12)), s, pos="left", size="footnotesize")
     a.label((-1.95, p(1.95)), "p", pos="right", color="accent", gap=6)
     a.path([(X0, base), (X1 + 0.2, base)], color="ink", width=0.5, arrow="->")
-    a.path([(X0, base), *[(q, base + 1.9 * chi(q)) for q in FALL], (X1, base)], color="ink", width=1.2)
+    q = np.concatenate([[X0], np.linspace(FALL[0], FALL[1], 15), np.linspace(FALL[2], FALL[3], 15), [X1]])
+    a.path(np.column_stack([q, base + 1.9 * chi(q)]), color="ink", width=1.2)
     a.label((1.55, base + 1.3), r"\chi", pos="left", size="footnotesize")
     for c, y in ((a, 0), (b, 0)):
         c.path([(-1, y), (1, y)], color="ink", width=2.4)
-    a.label((-0.55, 0), "K", pos="above", size="footnotesize", gap=3)
+    a.label((-0.28, 0), "K", pos="below", size="footnotesize", gap=4)
     a.point((A, base), r=1.8)
     a.label((A, base), "a", pos="below", size="footnotesize", gap=4)
     top, low = 9.0, -5.0
@@ -67,13 +69,13 @@ def separate(a, b):
     b.path([(A, low), (A, top)], color="muted", width=0.6, dash="dashed")
     b.label((A, low), "a", pos="below", size="footnotesize")
     for t, dash, col in ((1, "dashed", "ink"), (3, "solid", "accent")):
-        for u, v in ((X0, A - 1e-4), (A + 1e-4, X1)):
-            near = np.geomspace(0.02, 0.4, 40) * (1 if u > A else -1)
+        for u, v in ((X0, A - 1e-3), (A + 1e-3, X1)):
+            near = np.geomspace(1e-3, 0.4, 60) * (1 if u > A else -1)
             x = np.concatenate([np.linspace(u, v, 160), A + near])
             x = np.sort(x[(x >= u) & (x <= v)])
             y = weight(x, t)
             ok = (y >= low) & (y <= top)
             b.path(np.column_stack([x[ok], y[ok]]), color=col, width=1.2, dash=dash)
     b.label((-1.75, weight(-1.75, 3)), "t = 3", pos="right", size="footnotesize", color="accent", gap=5)
-    b.label((-1.62, 1.35), "t = 1", pos="center", size="footnotesize")
+    b.label((-1.88, 2.0), "t = 1", pos="center", size="footnotesize")
     a.caption, b.caption = "the choice of the cut-off", "the weights"

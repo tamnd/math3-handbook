@@ -68,6 +68,6 @@ def torus(a, b):
         assert np.allclose(abs(h - m), 1)
     b.point((0, 0), r=2.2)
     b.label((0, 0), "0", pos="above right", size="footnotesize")
-    b.label((-1.75, -1.72), r"\theta = \frac{\pi}2", pos="below", size="footnotesize", gap=3)
+    b.label((-2.08, -2.0), r"\theta = \frac{\pi}2", pos="center", size="footnotesize")
     b.label((0.62, -1.18), r"\theta = \frac{5\pi}6", pos="below right", size="footnotesize", color="accent", gap=2)
     a.caption, b.caption = "the torus", "two of the curves"
