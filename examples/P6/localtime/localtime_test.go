@@ -14,7 +14,7 @@ func near(t *testing.T, what string, got, want, tol float64) {
 
 // The seeds of the worked examples of Chapter 9 and of its figures.
 const (
-	pathSeed    = 2029 // ex:ltim-one-path, fig:ltim-occupation, fig:ltim-tanaka, fig:ltim-density, fig:ltim-surface
+	pathSeed    = 2110 // ex:ltim-one-path, fig:ltim-occupation, fig:ltim-tanaka, fig:ltim-density, fig:ltim-surface
 	computeSeed = 91   // exr:ltim-compute
 	probSeed    = 92   // ex:ltim-levy-probability
 	mapSeed     = 93   // the random input of the map of Skorokhod
