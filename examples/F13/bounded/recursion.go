@@ -10,7 +10,8 @@ import (
 )
 
 // N is a natural number of any size. The functions do not change their
-// arguments.
+// arguments. A value can be the same pointer as an argument, so do not change
+// a value either.
 type N = *big.Int
 
 // Meter counts what a run costs. A step is one digit that is read or written
@@ -28,7 +29,8 @@ func NewMeter(limit int) *Meter {
 	return &Meter{limit: limit}
 }
 
-// pay adds n steps and one for the call.
+// pay adds n steps and one more. A basic function pays twice, for reading and
+// for writing.
 func (m *Meter) pay(n int) {
 	must(n >= 0 && n < m.limit-m.Steps, "more than %d steps", m.limit)
 	m.Steps += n + 1
@@ -42,9 +44,10 @@ type Fn struct {
 
 // At gives the value of f for the arguments x.
 func (f Fn) At(m *Meter, x ...N) N {
+	must(f.do != nil && m != nil, "no function or no meter")
 	must(len(x) == f.Args, "%d arguments for a function of %d", len(x), f.Args)
 	for _, a := range x {
-		must(a.Sign() >= 0, "%v is not a natural number", a)
+		must(a != nil && a.Sign() >= 0, "%v is not a natural number", a)
 	}
 	return f.do(m, x)
 }
@@ -102,6 +105,7 @@ func Comp(h Fn, g ...Fn) Fn {
 	for _, f := range g {
 		must(f.Args == g[0].Args, "functions of %d and of %d numbers", g[0].Args, f.Args)
 	}
+	g = append([]Fn(nil), g...) // a later change of the slice does nothing
 	return Fn{g[0].Args, func(m *Meter, x []N) N {
 		y := make([]N, len(g))
 		for i, f := range g {

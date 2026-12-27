@@ -13,7 +13,7 @@ Input: functions $g$, $h$, $k$, numbers $\vec{x}$ and $z$, and a limit. Output: 
 2. For $j = 1, \dots, |z|$ let $z_j$ be the number that the first $j$ digits of $z$ form. Compute $h(\vec{x}, z_j, v)$ and $k(\vec{x}, z_j)$. The smaller one is the new $v$.
 3. Give the value $v$. If the counter goes over the limit, stop with an error.
 
-A *step* is one digit that is read or written by a basic function, or by the choice of the smaller number in line 2. Each call of a function costs one step more.
+A *step* is one digit that is read or written by a basic function, or by the choice of the smaller number in line 2. A basic function pays two steps more in each call, one for reading and one for writing. Each choice in line 2 pays one step more.
 :::
 
 This is the loop from the first half of the proof of @thm:barm-cobham. In the program a function `Fn` has a method `At`, which computes a value and pays the steps to a meter `m`.
@@ -48,7 +48,7 @@ With `Comp` for the composition we can type in @ex:barm-addition as it stands. T
 
 ## Two witness functions
 
-For the programs from proofs we take larger building blocks. Sums, products and quotients of numbers with $a$ and $b$ digits now pay $a + b$ and $a \cdot b$ steps, as with the methods from school. Here is the function of @ex:barm-root-program.
+For the programs from proofs we take larger building blocks. Sums, products and quotients of numbers with $a$ and $b$ digits now pay $a + b$ and $a \cdot b$ steps, as with the methods from school, and one step more for each operation. To put numbers side by side, or to read them again, costs their digits and one step more. Here is the function of @ex:barm-root-program.
 
 ```go file=examples/F13/bounded/witness.go region=root
 // rootStep is the step g(x, (a, b)) of the text. Here a is the root of x/2

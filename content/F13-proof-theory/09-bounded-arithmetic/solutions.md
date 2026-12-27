@@ -180,7 +180,7 @@ The induction goes through the possible lengths, and there are only $|t| + 1$ of
 ::: solution exr:barm-gcd-steps
 
 1. The pairs are $(99, 37)$, $(37, 25)$, $(25, 12)$, $(12, 1)$, $(1, 0)$, with the quotients $2, 1, 2, 12$. So $g = 1$. The step replaces $(p, q)$ by $(p k + q, p)$. From $(1, 0)$ we get $(2, 1)$, $(3, 2)$, $(8, 3)$, $(99, 8)$, and for $(p', q')$ from $(0, 1)$ the pairs $(1, 0)$, $(1, 1)$, $(3, 1)$, $(37, 3)$. The equation is $3 \cdot 99 = 8 \cdot 37 + 1$.
-2. With `GCD` and a meter we get this table. The rounds after the last division only keep the numbers.
+2. With `GCD` and a meter we get this table. The rounds after the last division only keep the numbers. So 4 divisions stand against the bound 12, and 17 against 24.
 
 | $a, b$ | Rounds | Divisions | Steps |
 | --- | --- | --- | --- |

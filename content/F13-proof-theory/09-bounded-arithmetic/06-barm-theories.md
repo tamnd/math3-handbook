@@ -9,7 +9,7 @@ An ordinary induction from 0 to $x$ is a chain of $x$ steps. For a number with 1
 Both kinds of theories have the same base, a theory $\mathsf{BFP}$ in the language of @sec:barm-formulas. All its axioms are open formulas:
 
 1. the defining equations of all signs: for the projections, $2x$ and $c$ the usual ones, and for a composition $f(\vec{x}) = h(g_1(\vec{x}), \dots, g_m(\vec{x}))$. For bounded recursion on notation they are $f(\vec{x}, 0) = g(\vec{x})$ and, for $z \ne 0$ and $v = h(\vec{x}, z, f(\vec{x}, \lfloor z / 2 \rfloor))$, the two cases $f(\vec{x}, z) = v$ if $v \le k(\vec{x}, z)$, and $f(\vec{x}, z) = k(\vec{x}, z)$ if not. For the other basic functions we take the laws in 2 and 3;
-2. the laws of $0, S, +, \cdot, \le$ in $\mathbb{N}$, that is the laws of an ordered semiring, with $x < S(y) \leftrightarrow x \le y$; $x + (y \mathbin{\dot{-}} x) = y$ for $x \le y$, and $y \mathbin{\dot{-}} x = 0$ for $y \le x$; $x = 2 \lfloor x / 2 \rfloor + (x \bmod 2)$ with $x \bmod 2 \le 1$; and $x = \mathrm{div}(x, y) \cdot y + \mathrm{rem}(x, y)$ with $\mathrm{rem}(x, y) < y$ for $y \ne 0$;
+2. the laws of $0, S, +, \cdot, \le$ in $\mathbb{N}$: the laws of an ordered semiring with a total order and the smallest element $0$, and $S(x) = x + 1$ and $x < S(y) \leftrightarrow x \le y$. Then $x + (y \mathbin{\dot{-}} x) = y$ for $x \le y$, and $y \mathbin{\dot{-}} x = 0$ for $y \le x$; $x = 2 \lfloor x / 2 \rfloor + (x \bmod 2)$ with $x \bmod 2 \le 1$; and $x = \mathrm{div}(x, y) \cdot y + \mathrm{rem}(x, y)$ with $\mathrm{rem}(x, y) < y$ for $y \ne 0$;
 3. for lengths: $|0| = 0$, and $|z| = S(|\lfloor z / 2 \rfloor|)$ for $z \ne 0$; $0 \mathbin{\#} 1 = 1$, and $x \mathbin{\#} 1 = 2 \cdot (\lfloor x / 2 \rfloor \mathbin{\#} 1)$ for $x \ne 0$; $x < x \mathbin{\#} 1$; $x \mathbin{\#} 0 = 1$, and $x \mathbin{\#} y = (x \mathbin{\#} \lfloor y / 2 \rfloor) \cdot (x \mathbin{\#} 1)$ for $y \ne 0$; $|x|$ and $x \mathbin{\#} y$ do not fall when $x$ or $y$ grows;
 4. for cutting numbers: $\mathrm{sh}(x, x) = 0$; for the number $\mathrm{top}(x, u)$ that the first $u$ digits of $x$ form, $\mathrm{top}(x, 0) = 0$, $\mathrm{top}(x, u) = x$ for $u \ge |x|$, and $\lfloor \mathrm{top}(x, S(u)) / 2 \rfloor = \mathrm{top}(x, u)$ for $u < |x|$;
 5. for pairs: $\langle y, z \rangle = (y + z) \cdot (y + z) + y$ does not fall when $y$ or $z$ grows; $\ell(\langle y, z \rangle) = y$ and $r(\langle y, z \rangle) = z$.
@@ -41,7 +41,7 @@ The part in brackets is in $\Pi^b_{i - 1}$, for $i = 1$ because it is open, and 
 $$ A(0) \; \wedge \; \forall x \, \bigl( A(\lfloor x / 2 \rfloor) \rightarrow A(x) \bigr) \; \rightarrow \; \forall x \, A(x) . $$ {#eq:barm-pind}
 :::
 
-It is true for the natural numbers, by strong induction, since $\lfloor x / 2 \rfloor < x$ for $x > 0$. To reach 37 we go through the numbers that the first digits of 37 form: $0, 1, 2, 4, 9, 18, 37$. These are 6 steps, where the ordinary induction has 37. @fig:barm-induction shows both.
+It is true for the natural numbers, by strong induction, since $\lfloor x / 2 \rfloor < x$ for $x > 0$. To reach 37 we go through the numbers that the first digits of 37 form: $0, 1, 2, 4, 9, 18, 37$. These are 6 steps, and not 37 (@fig:barm-induction).
 
 ::: figure fig:barm-induction {fig=f13-barm-induction width=0.95}
 Two ways from 0 to 37. The upper row has 37 steps of length one. The lower row has six steps, one for each binary digit of 37, which is 100101 in binary. Each step doubles the number, and adds one if the new digit is 1.
@@ -108,7 +108,7 @@ Let $A$ be in $\Sigma^b_i$, with $A(0)$ and $A(x) \rightarrow A(S(x))$ for all $
 $$ C(u) \; := \; \forall x \le a \; \bigl( x + u \le a \wedge A(x) \; \rightarrow \; A(x + u) \bigr) . $$ {#eq:barm-jump}
 By part 2 of @lem:barm-closure the formula in brackets is in $\Pi^b_{i + 1}$, and by part 1 so is $C(u)$. Hence by @lem:barm-pi-induction we may use polynomial induction for $C$.
 
-$C(0)$ holds. Now let $u > 0$ and $e = \lfloor u / 2 \rfloor$, and suppose $C(e)$. Let $x + u \le a$ and $A(x)$. Since $x + e \le a$, we have $A(x + e)$ by $C(e)$. We also have $(x + e) + e \le a$, so we may use $C(e)$ a second time, now for the start $x + e$, and get $A(x + 2e)$. If $u$ is even, then $u = 2e$ and we are done. If $u$ is odd, then $u = 2e + 1$, and one step of the assumption on $A$ leads from $x + 2e$ to $x + u$. So $C(u)$ holds.
+$C(0)$ holds. Now let $u > 0$ and $e = \lfloor u / 2 \rfloor$, and suppose $C(e)$. Let $x + u \le a$ and $A(x)$. Since $x + e \le a$, we have $A(x + e)$ by $C(e)$. We also have $(x + e) + e \le a$, so $C(e)$ for the start $x + e$ gives $A(x + 2e)$. If $u$ is even, then $u = 2e$ and we are done. If $u$ is odd, then $u = 2e + 1$, and one step of the assumption on $A$ leads from $x + 2e$ to $x + u$. So $C(u)$ holds.
 
 By polynomial induction $C(a)$ holds. For $x = 0$ it says that $A(0)$ implies $A(a)$.
 :::
@@ -121,7 +121,7 @@ Their union is called $\mathsf{S}_2$ or $\mathsf{T}_2$. It has induction for all
 The ladder of the theories. Each step from $\mathsf{S}^i_2$ to $\mathsf{T}^i_2$ keeps the formulas and makes the induction longer. Each step from $\mathsf{T}^i_2$ to $\mathsf{S}^{i + 1}_2$ adds one quantifier and makes the induction short again. For no step is it known whether it adds a theorem.
 :::
 
-Compare this with the ladder of $\mathsf{I}\Sigma_n$ in Chapter 8. There each step is strict (@thm:frag-strict). Here nobody knows this for any step, and @sec:barm-complexity explains what depends on it.
+In the ladder of $\mathsf{I}\Sigma_n$ in Chapter 8 each step is strict (@thm:frag-strict). Here nobody knows this for any step, and @sec:barm-complexity explains what depends on it.
 
 ::: check chk:barm-theories
 

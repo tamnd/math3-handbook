@@ -36,7 +36,7 @@ Here every $x$ has a witness, and exactly one. For 99999 it is 316, since $316^2
 ::: remark rem:barm-buss-language (The language of Buss)
 S. Buss works with few signs: $0$, $S$, $+$, $\cdot$, $\lfloor x / 2 \rfloor$, $|x|$, $\#$ and $\le$. There a graph such as $y = \mathrm{rem}(x, z)$ needs a formula with quantifiers. For this reason he has a second kind of quantifier, with a bound of the form $|t|$. It runs over at most $|t| + 1$ numbers, and one does not count it. We do not need this kind: by part 3 of @cor:barm-tools the truth of $\exists u \le |t| \, B$ with an open $B$ is computed by a function that has a sign.
 
-As sets of formulas our classes are larger, since our terms can say more. But for $i \ge 1$ the sets of numbers that one can define are the same in both languages [@buss1998fragments, Sections 1.3.3 and 3.2]. For $i = 0$ we claim nothing about his language.
+As sets of formulas our classes are larger, since our terms can say more. But for $i \ge 1$ the sets of numbers that one can define are the same in both languages [@buss1998fragments, Section 1.3.6]. For $i = 0$ we claim nothing about his language.
 :::
 
 ## The sets in NP

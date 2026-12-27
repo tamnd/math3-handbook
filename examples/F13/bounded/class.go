@@ -29,10 +29,22 @@ type Formula struct {
 
 // F makes a formula with the outermost sign op.
 func F(op Op, text string, p ...*Formula) *Formula {
+	f := &Formula{op, text, p}
+	f.check()
+	return f
+}
+
+// check refuses a missing formula, a wrong sign, a wrong number of parts, and
+// an atom or a quantifier without text.
+func (f *Formula) check() {
+	must(f != nil, "a missing formula")
 	n := map[Op]int{Atom: 0, And: 2, Or: 2, Imp: 2, Not: 1, All: 1, Ex: 1, ShortAll: 1, ShortEx: 1}
-	k, known := n[op]
-	must(known && len(p) == k, "a sign with %d parts", len(p))
-	return &Formula{op, text, p}
+	k, known := n[f.Op]
+	must(known && len(f.P) == k, "a sign with %d parts", len(f.P))
+	must(f.Text != "" || f.Op != Atom && f.Op < All, "an atom or a quantifier without text")
+	for _, q := range f.P {
+		must(q != nil, "a missing part")
+	}
 }
 
 // Class says that a formula is equivalent to one in Sigma^b_S and to one in
@@ -43,6 +55,7 @@ type Class struct{ S, P int }
 
 // Classify finds a class by the form of the formula.
 func Classify(f *Formula) Class {
+	f.check()
 	if f.Op == Atom {
 		return Class{0, 0}
 	}

@@ -69,7 +69,7 @@ The formula $\psi$ has the form $\exists z_1 \cdots \exists z_k \, \theta(x, y, 
 $$ \forall x \, \exists w \;\; \exists y \le w \, \exists z_1 \le w \cdots \exists z_k \le w \;\; \theta(x, y, \vec{z}) . $$
 The formula after $\exists w$ is bounded. By @thm:barm-parikh there is a term $t(x)$ that bounds $w$. The natural numbers are a model of $\mathsf{I}\Delta_0$, so this holds for them: for each $a$ there are $b \le t(a)$ and $\vec{z}$ with $\theta(a, b, \vec{z})$. Then $b = 2^a$, and so $2^a \le t(a)$ for all $a$.
 
-But terms do not grow so fast. For each term $t(x)$ there is a $k$ with $t(a) \le (a + 2)^k$ for all $a$. This holds for $0$ and $x$. If it holds for $t$ and $s$ with $k$ and $l$, then $S(t)$ and $t + s$ satisfy it with $k + l + 1$, and $t \cdot s$ with $k + l$. And for large $a$ the number $2^a$ is larger than $(a + 2)^k$. This is a contradiction.
+But terms do not grow so fast. For each term $t(x)$ there is a $k$ with $t(a) \le (a + 2)^k$ for all $a$. This holds for $0$ and $x$. If it holds for $t$ and $s$ with $k$ and $l$, then $S(t)$ satisfies it with $k + 1$, $t + s$ with $k + l + 1$, and $t \cdot s$ with $k + l$. And for large $a$ the number $2^a$ is larger than $(a + 2)^k$. This is a contradiction.
 :::
 
 The corollary speaks of every $\Sigma_1$ formula that defines $2^x$. So it does not matter how one writes the function: no other definition changes the answer. This is also what the proof of @thm:frag-strict needs for $n = 0$. $\mathsf{I}\Sigma_1$ proves that $2^x$ exists, and $\mathsf{I}\Delta_0$ does not.

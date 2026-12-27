@@ -41,7 +41,7 @@ The set $\mathcal{C}$ is the smallest set of functions that contains the basic f
 "Notation" is an old word for the digits of a number. In the form of A. Cobham the bound is a condition: the recursion is allowed only if its values are at most $k(\vec{x}, z)$. Then one has to know a fact before one may write down the function. With our cut-off all $g$, $h$, $k$ give a function. The form of Cobham is the case in which the cut-off never acts.
 
 ::: example ex:barm-base-three (With and without the cut-off)
-Read the binary digits of $z$ as digits in base 3. This is the recursion $f(0) = 0$ and $f(z) = 3 \cdot f(z') + (z \bmod 2)$. For $z = 6$, in binary 110, we get $9 + 3 + 0 = 12$. With the bound $z \mathbin{\#} z$ the cut-off never acts, since $3^n \le 2^{n \cdot n}$ for $n \ge 2$.
+Read the binary digits of $z$ as digits in base 3. This is the recursion $f(0) = 0$ and $f(z) = 3 \cdot f(z') + (z \bmod 2)$. For $z = 6$, in binary 110, we get $9 + 3 + 0 = 12$. With the bound $z \mathbin{\#} z$ the cut-off never acts, since $3^n \le 2^{n \cdot n}$ for $n \ge 2$, and for $z = 1$ the value is 1.
 
 Now take the bound $2z$ instead. @fig:barm-bounded shows what happens. For $z = 4$ the step gives 9, and the bound changes it to 8. Then $f(8)$ and $f(9)$ are computed from 8 and not from 9. The result is still a function, but not the one that we wanted. So one has to prove that a bound is large enough.
 :::
@@ -94,7 +94,7 @@ $$ \mathrm{in}(x, r, 0) = r , \qquad \mathrm{in}(x, r, z) = d \cdot \mathrm{in}(
 puts the digits of $x$ before the word $r$, one after the other, beginning with the last digit of $x$. For $z = x$ all digits are done. We begin with $r = 0$, use this function for $x_k$, put a comma before the result, go on with $x_{k - 1}$, and so on. A term as in (3) is a bound.
 
 *(5) The output.* At the end the digits of $R$ in base $d$ are the symbols of the result $y$, the first digit of $y$ last. Let $\mathrm{rest}(z)$ be $R$ without its last $|z|$ digits in base $d$, by a recursion like $\mathrm{sh}$. Then we read $y$ from its first digit on:
-$$ \mathrm{out}(0) = 0 , \qquad \mathrm{out}(z) = \begin{cases} 2v & \text{if the last symbol of } \mathrm{rest}(z') \text{ is } \sigma_0 , \\ 2v + 1 & \text{if it is } \sigma_1 , \\ v & \text{if it is the blank,} \end{cases} \qquad v = \mathrm{out}(z') . $$
+$$ \mathrm{out}(0) = 0 , \qquad \mathrm{out}(z) = \begin{cases} 2v & \text{if the last symbol of } \mathrm{rest}(z') \text{ is } \sigma_0 , \\ 2v + 1 & \text{if it is } \sigma_1 , \\ v & \text{in all other cases,} \end{cases} \qquad v = \mathrm{out}(z') . $$
 If $y$ has $m \ge 1$ digits, then all values are below $2^m$, and $R \ge d^{m - 1} \ge 2^{m - 1}$. So $2R$ is a bound. Since $|w| \ge m$, the value $\mathrm{out}(w)$ is $y = f(\vec{x})$. So $f$ is in $\mathcal{C}$.
 :::
 

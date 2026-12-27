@@ -62,7 +62,7 @@ For example, take the polynomial $n \cdot n + 3$, with $n = |x|$. The proof give
 The length of four numbers, for the largest $x$ with $n$ digits. Both axes have a scale in which each step multiplies by a constant. In this scale a polynomial becomes nearly a straight line, and the length of $2^x$ bends upward and leaves each line behind.
 :::
 
-The sign $\#$ was introduced by E. Nelson. In a theory that has only $+$ and $\cdot$ one can instead add the axiom that the number $x \mathbin{\#} y$ exists for all $x$ and $y$. J. Paris and A. Wilkie worked with an axiom of this kind [@buss1998fragments, Section 1.3]. We take the sign, because then our terms have the right size from the start.
+The sign $\#$ was introduced by E. Nelson [@buss1998fragments, Section 1.3.3]. In a theory that has only $+$ and $\cdot$ one can instead add the axiom that the number $x \mathbin{\#} y$ exists for all $x$ and $y$. J. Paris and A. Wilkie worked with an axiom of this kind [@buss1995a]. We take the sign, because then our terms have the right size from the start.
 
 ::: check chk:barm-smash
 

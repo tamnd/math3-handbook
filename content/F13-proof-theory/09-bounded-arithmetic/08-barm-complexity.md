@@ -64,7 +64,7 @@ This is the state in December 2026. We know no refereed answer to any of these q
 
 - Is $\mathrm{P} = \mathrm{NP}$? Does the polynomial hierarchy collapse?
 - Is $\mathsf{S}^i_2 = \mathsf{T}^i_2$ for some $i \ge 1$? Is $\mathsf{T}^i_2 = \mathsf{S}^{i + 1}_2$ for some $i \ge 1$?
-- Can finitely many axioms give the union $\mathsf{S}_2$? This holds if and only if $\mathsf{S}_2$ proves that the hierarchy collapses [@buss1995a].
+- Can finitely many axioms give the union $\mathsf{S}_2$ in the language of Buss, which has only a few signs? This holds if and only if this $\mathsf{S}_2$ proves that the hierarchy collapses [@buss1995a]. (In our language the answer is no for a simple reason: there are infinitely many signs, and each one needs an axiom.)
 - Does $\mathsf{I}\Delta_0$ prove that there are infinitely many prime numbers? J. Paris, A. Wilkie and A. Woods proved it with the additional axiom that $x^{\log x}$ exists for all $x$, which is as strong as the sign $\#$ [@pariswilkiewoods1988].
 
 ::: check chk:barm-complexity

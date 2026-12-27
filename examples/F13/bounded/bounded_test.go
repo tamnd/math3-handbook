@@ -116,6 +116,24 @@ func TestRefuse(t *testing.T) {
 	refuse(t, "pack", "more than 2 digits", func() { m.pack(2, n(4)) })
 	refuse(t, "formula", "parts", func() { F(And, "", F(Atom, "x = 0")) })
 	refuse(t, "sign", "parts", func() { F(Op(99), "") })
+	refuse(t, "no function", "no function", func() { Fn{}.At(m) })
+	refuse(t, "no meter", "no meter", func() { Succ.At(nil, n(1)) })
+	refuse(t, "no number", "not a natural number", func() { Succ.At(m, nil) })
+	a := F(Atom, "x = 0")
+	refuse(t, "quantifier without text", "without text", func() { F(Ex, "", a) })
+	refuse(t, "missing part", "missing part", func() { F(Not, "", nil) })
+	refuse(t, "missing formula", "missing formula", func() { Classify(nil) })
+	for _, f := range []*Formula{
+		{Op: Op(99), Text: "x"},
+		{Op: Op(-1), Text: "x"},
+		{Op: Not, P: []*Formula{a, a}},
+		{Op: Atom, Text: "x = 0", P: []*Formula{a}},
+		{Op: And, P: []*Formula{a}},
+	} {
+		refuse(t, "formula by hand", "parts", func() { Classify(f) })
+		refuse(t, "part by hand", "parts", func() { Classify(F(Not, "", f)) })
+	}
+	refuse(t, "atom by hand", "without text", func() { Classify(&Formula{}) })
 }
 
 func TestAdd(t *testing.T) {
