@@ -2,15 +2,15 @@
 title: "Bessel functions"
 ---
 
-Heat in a cylinder, light behind a round hole, the sound of a drum, a wave that a ball scatters: in each of these problems the distance $r$ to a point or to an axis is the natural variable. In each of them the same functions of $r$ come up. They are the Bessel functions $J_\nu$ and their relatives, and they have for circles the place that the sine and the cosine have for a string. @fig:bsfn-drum shows them at work.
+Think of heat in a cylinder, light behind a round hole, the sound of a drum, or a wave that a ball scatters. In each of these problems the distance $r$ to a point or to an axis is the natural variable, and the same functions of $r$ come up. They are the Bessel functions $J_\nu$ and their relatives, and they have for circles the place that the sine and the cosine have for a string. @fig:bsfn-drum shows them at work.
 
-::: figure fig:bsfn-drum {fig=n23-bsfn-drum width=1}
+::: figure fig:bsfn-drum {fig=n23-bsfn-drum width=0.9}
 The first six modes of a round drum, from the lowest frequency to higher ones. The membrane is at rest on the dashed lines, and at each moment the two shades mark the parts that move in opposite directions. Under each mode is $(n, k)$ and the frequency divided by the lowest one.
 :::
 
 The first volume on differential equations met $J_\nu$ as a power series. A power series at 0 does not show what the function does far away. For large $x$ the series of $J_0(x)$ is a sum of huge numbers that cancel, and nothing in its terms shows that $J_0$ has infinitely many zeros at distances close to $\pi$.
 
-This chapter gives $J_\nu(z)$ in other forms: as integrals over a segment, over a circle and over a path to infinity, and as an infinite product over the zeros. Each form shows one side of the function. The integrals give the expansion for large $z$, with a bound of the error that is as simple as one can hope for. The expansion gives the zeros, first roughly and then with an asymptotic series. The zeros give the product, and the sums $\sum j_{\nu,k}^{-2}$ without the value of a single zero. With the zeros we can expand a function on a disc into the modes of the drum. Two families come from $J_\nu$ by a change of the argument or the order: the modified functions $I_\nu$ and $K_\nu$, which grow and decay instead of oscillating, and the spherical functions $j_n$ for waves in space.
+This chapter gives $J_\nu(z)$ in other forms: as integrals over a segment, over a circle and over a path to infinity, and as an infinite product over the zeros. Each form shows one side of the function. The integrals give the expansion for large $z$, with a bound of the error that is as simple as one can hope for. The expansion gives the zeros, first roughly and then with an asymptotic series. The zeros give the product, and the sums $\sum j_{\nu,k}^{-2}$ without the value of a single zero. With the zeros we can expand a function on a disc into the modes of the drum. Two families come from $J_\nu$ by a change of the argument or the order. The modified functions $I_\nu$ and $K_\nu$ grow and decay instead of oscillating, and the spherical functions $j_n$ are for waves in space.
 
 ## Goals
 
@@ -31,7 +31,7 @@ After this chapter you can:
 
 From N2 you need the implicit function theorem (@thm:implicit-function-two-variables). From N3 you need the theorem that the moments determine a continuous function (@prop:sw-moments). From N4 you need the series and the recurrences of $J_\nu$ (@def:frob-bessel, @prop:frob-bessel-recurrence), the Legendre polynomials (@def:frob-legendre-poly) and the Airy functions (@eq:frob-ai-bi). One exercise uses the comparison theorem of Sturm (@thm:strm-comparison).
 
-From N5 you need Cauchy's theorem (@thm:cint-simply-connected), the [[identity-theorem]] (@thm:cif-identity), the theorems of Weierstrass and Liouville (@thm:cif-weierstrass, @thm:cif-liouville), the theorem of Hurwitz (@thm:argp-hurwitz), the reflection formula and the Beta integral (@thm:gz-reflection, @prop:gz-beta-gamma), and the factorization theorem of Hadamard (@thm:ent-hadamard). From N6 you need dominated convergence (@thm:mct-dominated), Fubini's theorem (@thm:fub-fubini) and polar coordinates in $\mathbb{R}^d$ (@thm:cvar-polar). From N7 you need orthonormal families (@thm:hilb-parseval), and from N8 the Fourier transform.
+From N5 you need Cauchy's theorem (@thm:cint-simply-connected), the [[identity-theorem]] (@thm:cif-identity), the theorems of Weierstrass and Liouville (@thm:cif-weierstrass, @thm:cif-liouville), and the theorem of Hurwitz (@thm:argp-hurwitz). You also need the reflection formula and the Beta integral (@thm:gz-reflection, @prop:gz-beta-gamma), and the factorization theorem of Hadamard (@thm:ent-hadamard). From N6 you need dominated convergence (@thm:mct-dominated), Fubini's theorem (@thm:fub-fubini) and polar coordinates in $\mathbb{R}^d$ (@thm:cvar-polar). From N7 you need orthonormal families (@thm:hilb-parseval), and from N8 the Fourier transform.
 
 From Chapter 1 of this volume you need the [[digamma-function]] at the positive integers, holomorphic integrals over a half-line (@lem:gmfn-parameter) and Hankel's integral (@thm:gmfn-hankel). From Chapter 5 you need the notion of an [[asymptotic-expansion]]. No proof uses Chapters 2, 3, 4, 6, 7 or 8.
 
