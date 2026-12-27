@@ -66,8 +66,8 @@ Let $Z \sim N(0, \Sigma)$, and let $C \subseteq \mathbb{R}^m$ be closed and conv
 ::: exercise exr:cvlm-uniform {level=3}
 Let $P_\theta$ be the uniform law on $(0, \theta)$, and let $\theta_0 > 0$. Call $T_n$ regular with the rate $n$ if there is a law $L$ with $n (T_n - \theta_0 + \frac hn) \Rightarrow L$ under $\theta_0 - \frac hn$ for every $h \ge 0$.
 
-1. Let $E$ be exponential with the mean $\theta_0$. Use @prop:cgla-uniform and the third lemma to show that along a subsequence $E \big[ e^{iuS} \mathbf{1}\{E > h\} \big] = e^{-iuh - h/\theta_0} \varphi_L(u)$ for a pair $(S, E)$ with $S \sim L$ and all $h \ge 0$.
-2. Show that $S + E$ and $E$ are independent. So $L$ is the law of $- E$ convolved with a law $M$.
+1. Let $Y$ be exponential with the mean $\theta_0$. Use @prop:cgla-uniform and the third lemma to show that along a subsequence $E \big[ e^{iuS} \mathbf{1}\{Y > h\} \big] = e^{-iuh - h/\theta_0} \varphi_L(u)$ for a pair $(S, Y)$ with $S \sim L$ and all $h \ge 0$.
+2. Show that $S + Y$ and $Y$ are independent. So $L$ is the law of $- Y$ convolved with a law $M$.
 3. Find $M$ for the largest value $\max X_i$ and for $\frac{n + 1}{n} \max X_i$. Which has the smaller mean square of $L$?
 :::
 

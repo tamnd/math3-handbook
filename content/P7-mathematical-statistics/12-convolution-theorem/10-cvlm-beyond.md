@@ -34,7 +34,7 @@ Let $P$ have the mean $\mu_P$ and the variance $\sigma^2 \in (0, \infty)$.
 So without a model no regular estimator of the mean is better than the sample mean. With a model it can be: for a logistic law the bound is $3$ and the variance is $3.290$.
 
 ::: figure fig:cvlm-submodels {fig=p7-cvlm-submodels width=0.98 panels=2}
-Curves of laws through the exponential law $P$ with the mean $1$ and the variance $1$. (a) The density of $P$ (solid) and of $P_{t,g}$ for $t = 0.4$: for $g = \mathrm{sign}(x - \ln 2)$ (dashed) and for $g = g_c$ with $c = 2$ (thick, colored). (b) The bound $v_{g_c}$ of the curves with the direction $g_c$ against $c$. It goes up to the variance $1$ (dashed line). The dot is the bound $0.480$ of the sign.
+Curves of laws through the exponential law $P$ with the mean $1$ and the variance $1$. (a) The density of $P$ (solid) and of $P_{t,g}$ for $t = 0.4$: for $g = \mathrm{sign}(x - \ln 2)$ (dashed) and for $g = g_c$ with $c = 2$ (thick, colored). (b) The bound $v_{g_c}$ of the curves with the direction $g_c$ against $c$. It goes up to the variance $1$ (dashed line). The dotted line is the bound $0.480$ of the sign.
 :::
 
 ## The words of the general theory

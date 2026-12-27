@@ -46,7 +46,7 @@ where the last step is the inequality between the weighted arithmetic and geomet
 @fig:cvlm-prekopa shows a case on the line.
 
 ::: figure fig:cvlm-prekopa {fig=p7-cvlm-prekopa width=0.8}
-Two densities $f$ (solid) and $g$ (dashed) on the line, and the smallest function $q$ (thick, colored) that satisfies @eq:cvlm-pl-condition for $\lambda = \frac12$. At the point $z$ it has the largest value of $\sqrt{f(x) g(y)}$ over all pairs with $\frac{x + y}{2} = z$. The area under $q$ is $1.17$, and the lemma says that it is at least $1$.
+Two densities $f$ (solid) and $g$ (dashed) on the line, and the smallest function $q$ (thick, colored) that satisfies @eq:cvlm-pl-condition for $\lambda = \frac12$. At the point $z$ it has the largest value of $\sqrt{f(x) g(y)}$ over all pairs with $\frac{x + y}{2} = z$. The area under $q$ is $1.19$, and the lemma says that it is at least $1$.
 :::
 
 ## The lemma
@@ -81,7 +81,7 @@ For the losses $x^2$, $\lvert x \rvert$ and $\mathbf{1}\{\lvert x \rvert > 1\}$ 
 :::
 
 ::: figure fig:cvlm-anderson {fig=p7-cvlm-anderson width=0.98 panels=2}
-Level curves of a normal density in the plane, and a convex symmetric set $C$. (a) The set at its place has the mass $0.578$. (b) The set moved by the vector $- \theta$. Its mass, $0.227$, is the chance of $Z + \theta \in C$.
+Level curves of a normal density in the plane (gray), and a convex symmetric set $C$. (a) The set at its place has the mass $0.662$. (b) The set moved by the vector $- \theta$. Its mass, $0.343$, is the chance of $Z + \theta \in C$.
 :::
 
 Let $T_n$ be regular as in @thm:cvlm-convolution, so $L$ is the law of $Z + R$ with $Z \sim N(0, \Sigma)$ and an independent $R$. By @eq:cvlm-lsc and @eq:cvlm-noise, for every bowl-shaped $\ell$ and every $h$,

@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:cvlm-convolution
 1. No. Here $\Sigma = 1$, so $e^{u^2/2} \varphi_L(u)$ must be the characteristic function of $M$, and its absolute value is at most $1$. But $\frac{e^{u^2/2}}{1 + u^2} \to \infty$ as $u \to \infty$.
-2. In the limit $S = \dot\psi I^{-1} \Delta + R$, and the matrix $E [(S - R) \Delta^{\mathsf T}]$ is $\dot\psi$. So $S$ and $\Delta$ are independent only if $\dot\psi = 0$. In that case they are independent for each regular estimator.
+2. In the limit $S = \dot\psi I^{-1} \Delta + R$. So given $\Delta$ the law of $S$ is $M$ shifted by $\dot\psi I^{-1} \Delta$. It is the same for all values of $\Delta$ only if $\dot\psi = 0$. In that case $S = R$, and the two are independent for each regular estimator.
 3. In step 2. There the limit law of $S_n$ under $\theta_0 + h/\sqrt n$ is replaced by a shift of $L$.
 :::
 
@@ -140,25 +140,25 @@ $$ E_P a^2 = 1 + 2 \rho^2 - 6 \rho^2 + \tfrac{\rho^2}{4} (6 + 2 + 4 \rho^2) = (1
 
 ::: solution exr:cvlm-not-symmetric
 1. Let $Z = A U$ and $p$ be as in the proof of @lem:cvlm-anderson. Put $f(x) = p(x) \mathbf{1}\{Ax + \theta \in C\}$, $g(x) = p(x) \mathbf{1}\{Ax + \theta' \in C\}$ and $q(x) = p(x) \mathbf{1}\{Ax + (1 - \lambda) \theta + \lambda \theta' \in C\}$. If $f(x) g(y) \ne 0$, then $C$ contains
-$$ (1 - \lambda)(Ax + \theta) + \lambda (Ay + \theta') = A z + (1 - \lambda) \theta + \lambda \theta' , \qquad z = (1 - \lambda) x + \lambda y . $$
-Since $\lvert z \rvert^2 \le (1 - \lambda) \lvert x \rvert^2 + \lambda \lvert y \rvert^2$, we have $p(z) \ge p(x)^{1 - \lambda} p(y)^\lambda$. So @eq:cvlm-pl gives the claim.
+$$ (1 - \lambda)(Ax + \theta) + \lambda (Ay + \theta') = A z + (1 - \lambda) \theta + \lambda \theta' $$
+with $z = (1 - \lambda) x + \lambda y$. Since $\lvert z \rvert^2 \le (1 - \lambda) \lvert x \rvert^2 + \lambda \lvert y \rvert^2$, we have $p(z) \ge p(x)^{1 - \lambda} p(y)^\lambda$. So @eq:cvlm-pl gives the claim.
 2. The chance of $0 \le Z + \theta \le 2$ is that of $\lvert Z + \theta - 1 \rvert \le 1$. By @eq:cvlm-anderson for $[-1, 1]$ it is largest for $\theta = 1$, where it is $0.683$. But $F(0) = P(0 \le Z \le 2) = 0.477$.
 3. For $0 \le s < t$ let $\lambda = \frac12 (1 - \frac st)$. Then $(1 - \lambda) t \theta + \lambda (- t \theta) = s \theta$. Since $C$ and the law of $Z$ are symmetric, $F(- t \theta) = F(t \theta)$. So part 1 gives $F(s \theta) \ge F(t \theta)^{1 - \lambda} F(- t \theta)^\lambda = F(t \theta)$.
 :::
 
 ::: solution exr:cvlm-uniform
-1. Let $S_n = n (T_n - \theta_0)$ and $E_n = n (\theta_0 - \max X_i)$. Under $\theta_0$ the laws of $S_n$ converge to $L$ and those of $E_n$ to the law of $E$. So the pairs are tight, and along a subsequence $(S_n, E_n) \Rightarrow (S, E)$. The function $x \mapsto \mathbf{1}\{x > h\}$ is continuous off $h$, and $P(E = h) = 0$. So by @prop:cgla-uniform the pair of $S_n$ and the likelihood ratio of $\theta_0 - \frac hn$ converges to $(S, V)$ with $V = e^{h/\theta_0} \mathbf{1}\{E > h\}$.
+1. Let $S_n = n (T_n - \theta_0)$ and $Y_n = n (\theta_0 - \max X_i)$. Under $\theta_0$ the laws of $S_n$ converge to $L$ and those of $Y_n$ to the law of $Y$. So the pairs are tight, and along a subsequence $(S_n, Y_n) \Rightarrow (S, Y)$. The function $x \mapsto \mathbf{1}\{x > h\}$ is continuous off $h$, and $P(Y = h) = 0$. So by @prop:cgla-uniform the pair of $S_n$ and the likelihood ratio of $\theta_0 - \frac hn$ converges to $(S, V)$ with $V = e^{h/\theta_0} \mathbf{1}\{Y > h\}$.
 
    The laws under $\theta_0 - \frac hn$ are contiguous to those under $\theta_0$. By @thm:cgla-third-lemma $S_n$ has under $\theta_0 - \frac hn$ the limit law $B \mapsto E[\mathbf{1}_B(S) V]$. Regularity says that this is the law of $S' - h$ with $S' \sim L$. The means of $e^{iux}$ give
-$$ e^{h/\theta_0} E \big[ e^{iuS} \mathbf{1}\{E > h\} \big] = e^{-iuh} \varphi_L(u) . $$
+$$ e^{h/\theta_0} E \big[ e^{iuS} \mathbf{1}\{Y > h\} \big] = e^{-iuh} \varphi_L(u) . $$
 2. Fix $u$. The right side in part 1 is the integral of the function
 $$ \varphi_L(u) \big( iu + \tfrac{1}{\theta_0} \big) e^{-iux - x/\theta_0} $$
-over $(h, \infty)$. The intervals $(h, \infty)$ with $h \ge 0$ generate the Borel sets of $(0, \infty)$. So for every Borel set $B$ the number $E [e^{iuS} \mathbf{1}\{E \in B\}]$ is the integral over $B$. The density of $E$ is $\frac{1}{\theta_0} e^{-x/\theta_0}$. So for each bounded Borel function $b$
-$$ E \big[ e^{iuS} b(E) \big] = \varphi_L(u) (1 + iu \theta_0) \, E \big[ e^{-iuE} b(E) \big] . $$
+over $(h, \infty)$. The intervals $(h, \infty)$ with $h \ge 0$ generate the Borel sets of $(0, \infty)$. So for every Borel set $B$ the number $E [e^{iuS} \mathbf{1}\{Y \in B\}]$ is the integral over $B$. The density of $Y$ is $\frac{1}{\theta_0} e^{-x/\theta_0}$. So for each bounded Borel function $b$
+$$ E \big[ e^{iuS} b(Y) \big] = \varphi_L(u) (1 + iu \theta_0) \, E \big[ e^{-iuY} b(Y) \big] . $$
 Take $b(x) = e^{i(u + v) x}$. Then
-$$ E \, e^{iu(S + E) + ivE} = \varphi_L(u) (1 + iu \theta_0) \, E \, e^{ivE} . $$
-This is a function of $u$ times a function of $v$. For $v = 0$ the first factor is the characteristic function of $S + E$. By @prop:chf-vector-uniqueness $S + E$ and $E$ are independent. Let $M$ be the law of $S + E$. Then $S = - E + (S + E)$ has the law of $- E$ convolved with $M$.
-3. For the largest value $S_n = - E_n$, so $S + E = 0$ and $M$ is the mass $1$ at $0$. The mean square of $L$ is $E E^2 = 2 \theta_0^2$. For $\frac{n + 1}{n} \max X_i$ we have $S_n = - E_n + \max X_i$, and $\max X_i \to \theta_0$. So $M$ is the mass $1$ at $\theta_0$. The mean square of $L$ is $E (\theta_0 - E)^2 = \theta_0^2$, which is smaller. Here noise that is not centred lowers the mean square, because $- E$ does not have the mean $0$.
+$$ E \, e^{iu(S + Y) + ivY} = \varphi_L(u) (1 + iu \theta_0) \, E \, e^{ivY} . $$
+This is a function of $u$ times a function of $v$. For $v = 0$ the first factor is the characteristic function of $S + Y$. By @prop:chf-vector-uniqueness $S + Y$ and $Y$ are independent. Let $M$ be the law of $S + Y$. Then $S = - Y + (S + Y)$ has the law of $- Y$ convolved with $M$.
+3. For the largest value $S_n = - Y_n$, so $S + Y = 0$ and $M$ is the mass $1$ at $0$. The mean square of $L$ is $E \, Y^2 = 2 \theta_0^2$. For $\frac{n + 1}{n} \max X_i$ we have $S_n = - Y_n + \max X_i$, and $\max X_i \to \theta_0$. So $M$ is the mass $1$ at $\theta_0$. The mean square of $L$ is $E (\theta_0 - Y)^2 = \theta_0^2$, which is smaller. Here noise that is not centred lowers the mean square, because $- Y$ does not have the mean $0$.
 :::
 
 ::: solution exr:cvlm-ball
@@ -173,6 +173,7 @@ $$ \frac{(\dot\psi v)^2}{v^{\mathsf T} I v + \pi^2/c^2} \to \frac{(\dot\psi v)^2
 $$ (\dot\psi v)^2 = (\dot\psi B^{-1} \cdot B v)^2 \le (\dot\psi I^{-1} \dot\psi^{\mathsf T}) \, (v^{\mathsf T} I v) . $$
 For $v = I^{-1} \dot\psi^{\mathsf T}$ equality holds. If $\dot\psi = 0$, both sides are $0$ for every $v$.
 3. The bound is the same number $\Sigma = E Z^2$.
+
    - *Conditions.* This proof needs the information conditions near $\theta_0$ and a continuous derivative of $\psi$. @thm:cvlm-minimax needs local asymptotic normality at $\theta_0$ and a derivative at $\theta_0$ only.
    - *Losses.* This proof is for the squared loss of a real target. The theorem has all bowl-shaped losses and targets in $\mathbb{R}^m$.
    - *Parameters.* Here the supremum is over the points $\theta_0 + tv$ with $\lvert t \rvert \le c/\sqrt n$, and $c \to \infty$ after $n \to \infty$. The theorem has finite sets $J$, which is a sharper statement.
