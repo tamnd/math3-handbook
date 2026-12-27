@@ -19,9 +19,9 @@ ALT = ("Four number lines from 0 to 18 with marks at 0, 6, 12 and 18. For a = 0 
        "interval from 3 to 18 contains 6 and 12. For a = 2 and b = 3 both ends are 6 and there is no interval.")
 
 
-@figure("f8-qelm-divisibility", size=(FULL * 0.95, 2.2), alt=ALT)
+@figure("f8-qelm-divisibility", size=(FULL * 0.95, 2.6), alt=ALT)
 def divisibility(c):
-    s, gap = 0.42, 0.85
+    s, gap = 0.42, 1.15
     for i, ((a, b), sol) in enumerate(zip(ROWS, FOUND)):
         y = -gap * i
         c.arrow((-1.2 * s, y), (20.3 * s, y), color="muted", width=0.5)

@@ -70,9 +70,9 @@ def opening(c):
         part = [GS[j] for j in (*js, js[-1] + 1)]
         for i in range(0, NB, 4):
             c.curve([P(*on(GB[i], s)) for s in part], color="muted", width=0.3)
-        c.curve([P(*on(B, s)) for s in part], width=0.8)
+        c.curve([P(*on(B, s)) for s in part], color="ink", width=0.8)
         end = part[0] if part[0] == -1 else part[-1]
-        c.curve([P(*on(b, end)) for b in GB], width=0.8)
+        c.curve([P(*on(b, end)) for b in GB], color="ink", width=0.8)
     c.curve([P(*on(b, 0)) for b in GB], width=1.3)
     for b in (-B, B):
         c.helper(P(*on(b, 0)), F(b, b * b / 4))
