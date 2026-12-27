@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/notes.md
-source_hash: "00000000"
+source_hash: "622c36b2"
 translator: agent
 reviewed_by: ""
 ---

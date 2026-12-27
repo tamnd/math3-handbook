@@ -1,7 +1,7 @@
 ---
 title: "Các cấu trúc tương thích tồn tại"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/02-jhol-compatible.md
-source_hash: "00000000"
+source_hash: "9b4d8f2f"
 translator: agent
 reviewed_by: ""
 ---

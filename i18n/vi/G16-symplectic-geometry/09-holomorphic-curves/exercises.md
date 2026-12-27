@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/exercises.md
-source_hash: "00000000"
+source_hash: "e07c7fe9"
 translator: agent
 reviewed_by: ""
 ---

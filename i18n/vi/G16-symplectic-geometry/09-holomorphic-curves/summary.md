@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/summary.md
-source_hash: "00000000"
+source_hash: "afff4059"
 translator: agent
 reviewed_by: ""
 ---

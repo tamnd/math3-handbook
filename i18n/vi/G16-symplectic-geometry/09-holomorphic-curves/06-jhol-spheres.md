@@ -1,7 +1,7 @@
 ---
 title: "Các mặt cầu thuộc một lớp"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/06-jhol-spheres.md
-source_hash: "00000000"
+source_hash: "8e3d33f1"
 translator: agent
 reviewed_by: ""
 ---

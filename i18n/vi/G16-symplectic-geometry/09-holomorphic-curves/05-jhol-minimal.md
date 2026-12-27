@@ -1,7 +1,7 @@
 ---
 title: "Diện tích nhỏ nhất và tính đơn điệu"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/05-jhol-minimal.md
-source_hash: "00000000"
+source_hash: "59892d49"
 translator: agent
 reviewed_by: ""
 ---

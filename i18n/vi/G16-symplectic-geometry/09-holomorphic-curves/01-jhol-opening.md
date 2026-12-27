@@ -1,7 +1,7 @@
 ---
 title: "Một mặt có diện tích nhỏ nhất"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/01-jhol-opening.md
-source_hash: "00000000"
+source_hash: "34f19828"
 translator: agent
 reviewed_by: ""
 ---

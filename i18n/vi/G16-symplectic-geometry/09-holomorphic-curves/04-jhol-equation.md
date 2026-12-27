@@ -1,7 +1,7 @@
 ---
 title: "Phương trình"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/04-jhol-equation.md
-source_hash: "00000000"
+source_hash: "82519709"
 translator: agent
 reviewed_by: ""
 ---
