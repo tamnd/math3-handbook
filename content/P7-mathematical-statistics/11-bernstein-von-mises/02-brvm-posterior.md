@@ -36,18 +36,18 @@ Let $\pi(K_\varepsilon) > 0$ for each $\varepsilon > 0$, and let there be tests 
 :::
 
 ::: proof
-Fix $\varepsilon > 0$, let $B = \{ \lvert \theta - \theta_0 \rvert \ge \varepsilon \}$, and take $\phi_n$, $C$ and $c$ from @eq:brvm-exponential. With the chance $1$ all values $p_{\theta_0}(X_i)$ are positive and finite. Let $J_n$ and $I_n$ be the integrals of $L_n(\theta)/L_n(\theta_0)$ for the prior over $B$ and over $\Theta$. Then $\Pi_n(B) = J_n/I_n$ if $0 < I_n < \infty$. Since $E I_n \le 1$, we have $I_n < \infty$ with the chance $1$.
+Fix $\varepsilon > 0$, let $B = \{ \lvert \theta - \theta_0 \rvert \ge \varepsilon \}$, and take $\phi_n$, $C$ and $c$ from @eq:brvm-exponential. With the chance $1$ all values $p_{\theta_0}(X_i)$ are positive and finite. Let $N_n$ and $I_n$ be the integrals of $L_n(\theta)/L_n(\theta_0)$ for the prior over $B$ and over $\Theta$. Then $\Pi_n(B) = N_n/I_n$ if $0 < I_n < \infty$. Since $E I_n \le 1$, we have $I_n < \infty$ with the chance $1$.
 
 *The denominator.* Let $\delta > 0$ and $\theta \in K_\delta$. The variables $Y_i = \ln \frac{p_\theta}{p_{\theta_0}}(X_i)$ have the finite mean $-D(P_{\theta_0} \Vert P_\theta) > -\delta$. By the strong law (@prop:slaw-iid-truncation) $n\delta + \sum_{i \le n} Y_i \to \infty$ with the chance $1$. So by @thm:fub-tonelli for almost all data this limit holds for $\pi$-almost all $\theta \in K_\delta$. For such data Fatou's lemma (@thm:mct-fatou) gives
 $$ \liminf_n \, e^{n\delta} I_n \ge \int_{K_\delta} \liminf_n \, e^{n\delta} \frac{L_n(\theta)}{L_n(\theta_0)} \, \pi(d\theta) = \infty . $$
 Hence with the chance $1$ we have $I_n \ge e^{-n\delta}$ for all large $n$.
 
 *The numerator.* Tonelli's theorem changes a mean under $\theta_0$ into a mean over the parameters $\theta \in B$. By @eq:brvm-exponential
-$$ E [ (1 - \phi_n) J_n ] = \int_B \int_{\{L_n(\theta_0) > 0\}} (1 - \phi_n) L_n(\theta) \, d\mu^n \, \pi(d\theta) \le C e^{-cn} . $$ {#eq:brvm-swap}
-By Markov's inequality $(1 - \phi_n) J_n > e^{-cn/2}$ has a chance of at most $C e^{-cn/2}$. By @thm:borel-cantelli-first this happens only finitely often, with the chance $1$. And $E \sum_n \phi_n < \infty$ gives $\phi_n \to 0$ with the chance $1$.
+$$ E [ (1 - \phi_n) N_n ] = \int_B \int_{\{L_n(\theta_0) > 0\}} (1 - \phi_n) L_n(\theta) \, d\mu^n \, \pi(d\theta) \le C e^{-cn} . $$ {#eq:brvm-swap}
+By Markov's inequality $(1 - \phi_n) N_n > e^{-cn/2}$ has a chance of at most $C e^{-cn/2}$. By @thm:borel-cantelli-first this happens only finitely often, with the chance $1$. And $E \sum_n \phi_n < \infty$ gives $\phi_n \to 0$ with the chance $1$.
 
 *The end.* Take $\delta = c/4$. With the chance $1$ for all large $n$
-$$ \Pi_n(B) \le \phi_n + (1 - \phi_n) \frac{J_n}{I_n} \le \phi_n + e^{-cn/2} e^{cn/4} \to 0 . $$
+$$ \Pi_n(B) \le \phi_n + (1 - \phi_n) \frac{N_n}{I_n} \le \phi_n + e^{-cn/2} e^{cn/4} \to 0 . $$
 This holds for $\varepsilon = 1, \frac12, \frac13, \ldots$ at once, and so for each $\varepsilon > 0$.
 :::
 

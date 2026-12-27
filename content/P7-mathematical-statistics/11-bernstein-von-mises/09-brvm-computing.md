@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-Is the normal law good enough for the data in hand? For one parameter we can check it.
+For one parameter we can check the normal law for the data in hand.
 
 ::: algorithm alg:brvm-distance (Distance of a posterior law from a normal law)
 Input: the function $f = \ell_n + \ln \pi$ up to a constant, an interval $[a, b]$ that contains nearly all posterior mass, a normal law with the density $q$, and a number $m$ of cells. Output: an approximation of the distance $d_{TV}$.
@@ -36,7 +36,7 @@ One coin shows $12$ heads in $20$ tosses, a second one $5$ in $20$. Let $a$ be $
 | $1.7$ | $0.337$ | $1.341$ | $0.006$ |
 | $10$ | $0.019$ | $1.332$ | $0.018$ |
 
-The points of the walk depend on each other, so the standard error comes from the means of $50$ long blocks. For $c = 1.7$ the formula for independent values would give $0.002$, and that is too small. The posterior chance of $b > 0$ is $0.984$ on the grid and $0.982$ by this walk. The normal law without a prior gives $0.985$.
+The points of the walk depend on each other, so the standard error comes from the means of $50$ long blocks. For $c = 1.7$ the formula for independent values would give $0.002$. The posterior chance of $b > 0$ is $0.984$ on the grid and $0.982$ by this walk. The normal law without a prior gives $0.985$.
 :::
 
 ## The coverage for small samples
@@ -50,7 +50,7 @@ For a coin the coverage of an interval is a finite sum over the number of heads.
 | $0.3$ | $0.975$ | $0.947$ | $0.950$ | $0.950$ | $0.296$ | $0.870$ |
 | $0.5$ | $0.959$ | $0.959$ | $0.943$ | $0.943$ | $0.758$ | $0.924$ |
 
-All these numbers go to $0.95$ as $n \to \infty$. Near $0$ the interval of Bob is poor, since it has the length $0$ if there are no heads. For Carl even $1000$ tosses are not enough.
+All these numbers go to $0.95$ as $n \to \infty$. Near $0$ the interval of Bob is poor, since it has the length $0$ if there are no heads.
 
 ::: check chk:brvm-computing
 1. Why does the program for the walk need no evidence $\int L_n \, d\pi$?

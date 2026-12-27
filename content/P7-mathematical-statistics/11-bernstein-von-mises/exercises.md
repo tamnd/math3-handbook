@@ -46,7 +46,7 @@ Let $\Theta = \{ \theta_0, \ldots, \theta_m \}$ with $m + 1$ different laws, and
 :::
 
 ::: exercise exr:brvm-jeffreys {level=2}
-Let the prior density be $\frac1C \sqrt{\det I(\theta)}$ with a finite constant $C$, and let $I(\theta)$ be continuous and invertible.
+Let the conditions of @thm:brvm-laplace hold with the prior density $\frac1C \sqrt{\det I(\theta)}$ and a finite constant $C$, and let $I(\theta)$ be continuous and invertible.
 
 1. Which formula does @eq:brvm-laplace give for the evidence?
 2. For $36$ heads in $100$ tosses compare its $\ln B_{10}$ against a fair coin with the exact value $1.4419$.
@@ -54,7 +54,7 @@ Let the prior density be $\frac1C \sqrt{\det I(\theta)}$ with a finite constant 
 :::
 
 ::: exercise exr:brvm-start {level=3}
-Let $P_\theta$ have the density $e^{\theta - x}$ for $x > \theta$, and let $m_n = \min(X_1, \ldots, X_n)$. The prior is as in @prop:brvm-uniform.
+Let $P_\theta$ have the density $e^{\theta - x}$ for $x > \theta$, and let $m_n = \min(X_1, \ldots, X_n)$. The prior on $\mathbb{R}$ has near $\theta_0$ a density that is continuous and positive at $\theta_0$.
 
 1. Show that with the chance $1$ the law of $n (m_n - \theta)$ under $\Pi_n$ goes to the exponential law with the mean $1$ in total variation.
 2. Find the interval $[m_n - c/n, m_n]$ with the exact coverage $1 - \alpha$, and the limit of its posterior mass.

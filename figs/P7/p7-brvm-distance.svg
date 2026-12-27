@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.54pt" height="145.32pt" viewBox="0 0 300.54 145.32">
 <!-- figure p7-brvm-distance from figs/P7/p7-brvm-distance.py, function distances; no label -->
-<metadata id="m3-figure">{"name": "p7-brvm-distance", "source": "figs/P7/p7-brvm-distance.py", "function": "distances", "labels": [], "sha256": "6c0e4b83ae4ffa2aa49ba0a5cd2dec89e33ae1ad0ebeda5fe6153fbe23119642", "alt": "Two curves on logarithmic axes for n from 10 to 10,000. The solid curve falls from 0.084 to 0.0023 and comes close to a dotted line with the slope minus one half, which lies below it on the right side only by a hair. The dashed curve starts at 0.89, stays high until n is near 100 and ends at 0.11."}</metadata>
+<metadata id="m3-figure">{"name": "p7-brvm-distance", "source": "figs/P7/p7-brvm-distance.py", "function": "distances", "labels": [], "sha256": "a5d0542c9bd98fb6b9653ccd02c5ae5965166a7088b1aa44b2142bbb485b9ac9", "alt": "Two curves on logarithmic axes for n from 10 to 10,000. The solid curve falls from 0.084 to 0.0023 and comes close to a dotted line with the slope minus one half. The dashed curve starts at 0.89, stays high until n is near 100 and ends at 0.11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

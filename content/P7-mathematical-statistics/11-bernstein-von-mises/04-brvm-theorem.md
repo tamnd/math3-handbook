@@ -28,7 +28,7 @@ This is the **Bernstein-von Mises theorem**. The random law $\Pi_n$ is close to 
 4. A law and its restriction to a set of nearly full mass are close.
 
 ::: proof
-All chances and means without an index are under $P_{\theta_0}$. Choose $\varrho \in (0, 1]$ such that on the ball $\lvert \theta - \theta_0 \rvert \le \varrho$ the density exists and is at most $2 \pi(\theta_0)$. Let
+All chances and means without an index are under $P_{\theta_0}$. Choose $\varrho \in (0, 1]$ such that the ball $\lvert \theta - \theta_0 \rvert \le \varrho$ lies in $\Theta$ and on it the density exists and is at most $2 \pi(\theta_0)$. Let
 $$ \begin{gathered} Z_n(h) = \frac{L_n(\theta_0 + h/\sqrt n)}{L_n(\theta_0)} , \qquad w_n(h) = \frac{\pi(\theta_0 + h/\sqrt n)}{\pi(\theta_0)} \, Z_n(h) , \\ v_n(h) = \exp ( h^{\mathsf T} \Delta_n - \tfrac12 h^{\mathsf T} I h ) . \end{gathered} $$
 On $B_R$ with $R \le \varrho \sqrt n$ the law $\tilde\Pi_n$ has a density proportional to $w_n$. The density of $N(I^{-1} \Delta_n, I^{-1})$ is proportional to $v_n$.
 
@@ -44,7 +44,7 @@ The middle term is at most $P^n_{\theta_0 + h/\sqrt n}(F)$. Since $P(F) \to 0$, 
 
 *A bound from below.* Let $b_n = \frac12 \int_{B_1} v_n \, dh$. Since $v_n \ge \exp(-\lvert \Delta_n \rvert - \frac12 \lvert I \rvert)$ on $B_1$, the variable $1/b_n$ is bounded in probability. By @eq:brvm-ball for $R = 1$, $\int_{B_1} w_n \, dh \ge b_n$ with a chance that goes to $1$.
 
-*Step 2.* Let $d_n(R)$ be the distance of the two laws after both are restricted to $B_R$ and normalized. By @eq:brvm-weights $d_n(R) \le D_n(R)/(2 b_n) \to 0$ in probability for each fixed $R \ge 1$. So there are $n_1 < n_2 < \cdots$ with $P(d_n(j) > \frac1j) < \frac1j$ for all $n \ge n_j$. Let $M_n = j$ for $n_j \le n < n_{j + 1}$. Then $M_n \to \infty$ and $d_n(M_n) \to 0$ in probability. We can take the $n_j$ so large that $M_n \le \varrho \sqrt n$.
+*Step 2.* Let $d_n(R)$ be the distance of the two laws after both are restricted to $B_R$ and normalized. If $\int_{B_R} w_n \, dh = 0$, let $d_n(R) = 1$. Then $D_n(R) \ge 2 b_n$. By @eq:brvm-weights $d_n(R) \le D_n(R)/(2 b_n) \to 0$ in probability for each fixed $R \ge 1$. So there are $n_1 < n_2 < \cdots$ with $P(d_n(j) > \frac1j) < \frac1j$ for all $n \ge n_j$. Let $M_n = j$ for $n_j \le n < n_{j + 1}$. Then $M_n \to \infty$ and $d_n(M_n) \to 0$ in probability. We can take the $n_j$ so large that $M_n \le \varrho \sqrt n$.
 
 *Step 3.* Let $M_n \to \infty$ be any sequence. We show that
 $$ \Pi_n \{ \lvert \theta - \theta_0 \rvert \ge M_n/\sqrt n \} \to 0 \quad \text{in probability} . $$ {#eq:brvm-rate}
@@ -62,7 +62,7 @@ Take $C = B_{M_n}$ with the sequence of step 2. For $\tilde\Pi_n$ the mass outsi
 :::
 
 ::: example ex:brvm-coin (The coin again)
-Let $0 < \theta_0 < 1$. The coin is differentiable in quadratic mean (@prop:cgla-dqm-sufficient) with $I = \frac{1}{\theta_0 (1 - \theta_0)}$, and @ex:brvm-schwartz-coin has the tests. So the theorem holds for Ann and for Carl. With $T_n = \bar X$ and $\hat I_n = \frac{1}{\bar X (1 - \bar X)}$ the normal law is that of Bob. This proves the statement of @sec:conj-large-samples for a coin.
+Let $0 < \theta_0 < 1$. The coin is differentiable in quadratic mean (@prop:cgla-dqm-sufficient) with $I = \frac{1}{\theta_0 (1 - \theta_0)}$, and @ex:brvm-schwartz-coin has the tests. So the theorem holds for Ann and for Carl. With $T_n = \bar X$ and $\hat I_n = \frac{1}{\bar X (1 - \bar X)}$ (and $\hat I_n = 1$ if $\bar X \in \{0, 1\}$) the normal law is that of Bob. This proves the statement of @sec:conj-large-samples for a coin.
 :::
 
 The theorem has no speed in it, and Carl needs many more data than Ann (@fig:brvm-distance).

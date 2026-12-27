@@ -17,7 +17,7 @@ $$ E_\theta (1 - \phi_n) \le \exp ( {-c} \, n \min ( r^2, 1 ) ) \quad \text{if }
 Far from $\theta_0$ we use one fixed test on many blocks of data, and near $\theta_0$ the mean of the score (@fig:brvm-shells).
 
 ::: figure fig:brvm-shells {fig=p7-brvm-shells width=0.98 panels=2}
-The mean $\theta$ of a normal law with the variance $1$, $\theta_0 = 0$ and $n = 100$. (a) A parameter set in the plane. The ball with the radius $M_n/\sqrt n$ is shaded. In the ring the test uses the score, and outside the radius $\delta$ it uses blocks. (b) The logarithm of the error of the second kind in one dimension: exact for the test that rejects for $\lvert \bar X \rvert \ge 0.25$ (solid) and the bound $-c \, n \min(\theta^2, 1)$ with $c = \frac18$ (dashed). The bound holds from $0.29$ on.
+The proof and an example. (a) A parameter set in the plane. The ball with the radius $M_n/\sqrt n$ is shaded. In the ring the test uses the score, and outside the radius $\delta$ it uses blocks. (b) The logarithm of the error of the second kind for $N(\theta, 1)$, $\theta_0 = 0$ and $n = 100$: exact for the test that rejects for $\lvert \bar X \rvert \ge 0.25$ (solid) and the bound $-c \, n \min(\theta^2, 1)$ with $c = \frac18$ (dashed). The bound holds from $0.29$ on.
 :::
 
 ::: proof
@@ -39,7 +39,7 @@ Here $n r^2 \ge M_n^2 \to \infty$. So for all large $n$, uniformly in $\theta$, 
 :::
 
 ::: example ex:brvm-exponents (Exponents for a normal mean)
-Let $P_\theta = N(\theta, 1)$, $\theta_0 = 0$ and $\varepsilon = 1$. The test that rejects for $\lvert \bar X \rvert \ge \frac12$ has the errors $2 \Phi(-\frac{\sqrt n}{2})$ at $0$ and less than $\Phi(-\frac{\sqrt n}{2})$ at $\lvert \theta \rvert \ge 1$. For $n = 5$ the first one is $0.2636$, for $n = 6$ it is $0.2207$. So the blocks have the length $k_0 = 6$, and the proof gives the bound $e^{-n/48}$ if $6$ divides $n$. The test itself has the better bound $2 e^{-n/8}$.
+Let $P_\theta = N(\theta, 1)$, $\theta_0 = 0$ and $\varepsilon = 1$. The test that rejects for $\lvert \bar X \rvert \ge \frac12$ has the errors $2 \Phi(-\frac{\sqrt n}{2})$ at $0$ and less than $\Phi(-\frac{\sqrt n}{2})$ at $\lvert \theta \rvert \ge 1$. For $n = 5$ the first one is $0.2636$, for $n = 6$ it is $0.2207$. So the blocks have the length $k_0 = 6$, and the proof gives the bound $e^{-n/48}$ if $6$ divides $n$. The test itself has the better bound $e^{-n/8}$.
 :::
 
 ::: proposition prop:brvm-tests-exist (Two cases with tests) {lean="none: not in Mathlib"}

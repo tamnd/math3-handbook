@@ -29,7 +29,7 @@ for i, u, s in ((0, 0.0843, 0.8890), (10, 0.0243, 0.7365), (20, 0.0074, 0.3237),
 assert abs(100 * 10 ** UNIFORM[-1][1] - 0.233) < 5e-4
 
 ALT = ("Two curves on logarithmic axes for n from 10 to 10,000. The solid curve falls from 0.084 to 0.0023 and comes close to a dotted line with the slope "
-       "minus one half, which lies below it on the right side only by a hair. The dashed curve starts at 0.89, stays high until n is near 100 and "
+       "minus one half. The dashed curve starts at 0.89, stays high until n is near 100 and "
        "ends at 0.11.")
 
 

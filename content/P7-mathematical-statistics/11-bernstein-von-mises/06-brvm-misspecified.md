@@ -12,7 +12,7 @@ The model is $N(\theta, 1)$ with a flat prior, and the data come from $N(\theta^
 Twenty samples of $n = 25$ values from $N(0, 4)$. (a) The $95$ percent credible intervals $\bar X \pm 1.96/5$ of the model. (b) The intervals $\bar X \pm 2 \cdot 1.96/5$ with the true standard error. The intervals that do not contain $0$ are dashed.
 :::
 
-The general theorem says the same: the center is right, and the width is that of the model.
+The general theorem says the same.
 
 ::: theorem thm:brvm-misspecified (Kleijn and van der Vaart, stated) {lean="none: not in Mathlib"}
 Let the inner point $\theta^*$ of $\Theta$ minimize $D(P \Vert P_\theta)$, with a finite least value. Let the prior density be continuous and positive near $\theta^*$, and suppose:

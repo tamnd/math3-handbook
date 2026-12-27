@@ -72,7 +72,7 @@ For fixed $s$ the exponent goes to $-\frac{s^2}{2}$. For $0 < u \le 2$ we have $
 ::: solution exr:brvm-two-normals
 The map $x \mapsto \Sigma^{-1/2} x$ and a rotation do not change the distance. So we can take $\Sigma = \mathbf{1}_k$, $b = 0$ and $a = \delta e_1$ with $\delta = \lvert \Sigma^{-1/2} (a - b) \rvert$. The quotient of the two densities is $\exp(\delta x_1 - \frac{\delta^2}{2})$. It is larger than $1$ for $x_1 > \frac\delta2$. So the distance is the difference of the chances of this set,
 $$ \Phi \big( \tfrac\delta2 \big) - \Phi \big( {-\tfrac\delta2} \big) = 2 \Phi \big( \tfrac\delta2 \big) - 1 . $$
-For $\delta = 0.1$ it is $0.0399$. Let $t_n = \sqrt n \, (T_n - \theta_0) - I^{-1} \Delta_n$. With $\hat I_n = I$ the normal laws in the two parts of @thm:brvm-main have the distance $2 \Phi(\frac12 \lvert I^{1/2} t_n \rvert) - 1$. It goes to $0$ in probability only if $t_n$ does. So the condition on $T_n$ is also necessary.
+For $\delta = 0.1$ it is $0.0399$. Let $t_n = \sqrt n \, (T_n - \theta_0) - I^{-1} \Delta_n$. If both parts of @thm:brvm-main hold, the distance of $N(0, I^{-1})$ and $N(t_n, \hat I_n^{-1})$ goes to $0$ in probability. For $t_n \ne 0$ the half-space $\{ x : t_n^{\mathsf T} I x \le t_n^{\mathsf T} I t_n \}$ has the mass $\Phi(\lvert I^{1/2} t_n \rvert)$ under the first law and $\frac12$ under the second. So $t_n \to 0$ in probability. Hence the condition on $T_n$ is also necessary.
 :::
 
 ::: solution exr:brvm-no-mean
@@ -94,12 +94,12 @@ and $n^2 \bar X^2 = n Z^2$. This is $1/B_{01}$. With prior chances $\frac12$ the
 ::: solution exr:brvm-price-one
 Here $\hat\ell_1 - \hat\ell_0 = \frac n2 \bar X^2$. Under $M_0$ the variable $n \bar X^2$ has the $\chi^2_1$ law for each $n$. For $c_n = 1$ the rule takes $M_1$ if $n \bar X^2 > 2$, and this has the chance $2 \Phi(-\sqrt 2) = 0.1573$.
 
-In general the rule takes $M_1$ if $n \bar X^2 > 2 c_n$. Under $M_0$ this has a chance that goes to $0$ if and only if $c_n \to \infty$. Let $\theta \ne 0$. Then $\bar X^2 \to \theta^2$ in probability. If $\frac{c_n}{n} \to 0$, the rule takes $M_1$ with a chance that goes to $1$. If $\frac{c_n}{n}$ does not go to $0$, it is above some $c > 0$ for infinitely many $n$. For $0 < \theta^2 < 2c$ and these $n$ the chance of $M_1$ goes to $0$. So the rule finds the right model under every law if and only if $c_n \to \infty$ and $\frac{c_n}{n} \to 0$. The price $c_n = \frac12 \ln n$ satisfies both.
+In general the rule takes $M_1$ if $n \bar X^2 > 2 c_n$. Under $M_0$ this has a chance that goes to $0$ if and only if $c_n \to \infty$. Let $\theta \ne 0$. Then $\bar X^2 \to \theta^2$ in probability. If $\frac{c_n}{n} \to 0$, the rule takes $M_1$ with a chance that goes to $1$. Let $c_n \to \infty$, which $M_0$ needs. If $\frac{c_n}{n}$ does not go to $0$, it is above some $c > 0$ for infinitely many $n$. For $0 < \theta^2 < 2c$ and these $n$ the chance of $M_1$ goes to $0$. So the rule finds the right model under every law if and only if $c_n \to \infty$ and $\frac{c_n}{n} \to 0$. The price $c_n = \frac12 \ln n$ satisfies both.
 :::
 
 ::: solution exr:brvm-finite
 Let $S_j = \sum_{i \le n} \ln \frac{p_{\theta_j}(X_i)}{p_{\theta_0}(X_i)}$ and $D_j = D(P_{\theta_0} \Vert P_{\theta_j})$. Then $D_j > 0$ for $j \ge 1$, and
-$$ \Pi_n \{ \theta_j \} = \frac{\pi_j e^{S_j}}{\pi_0 + \sum_{i=1}^m \pi_i e^{S_i}} . $$
+$$ \Pi_n \{ \theta_j \} = \frac{\pi_j e^{S_j}}{\pi_0 + \sum_{l=1}^m \pi_l e^{S_l}} . $$
 If $D_j$ is finite, then $\frac1n S_j \to -D_j$ with the chance $1$ (@prop:slaw-iid-truncation). If $D_j = \infty$, take the variables $\max(Y_i, -K)$ in place of $Y_i = \ln \frac{p_{\theta_j}}{p_{\theta_0}}(X_i)$. Their mean is finite, because $E e^{Y_i} \le 1$, and it goes to $-\infty$ as $K \to \infty$. So $\frac1n S_j \to -\infty$ with the chance $1$. In both cases $S_j \to -\infty$ for $j \ge 1$, so the denominator goes to $\pi_0 > 0$. Hence $\frac1n \ln \Pi_n \{ \theta_j \}$ has the same limit as $\frac1n S_j$. This is $-D_j$, also if $D_j = \infty$.
 :::
 
@@ -120,7 +120,7 @@ and $w_n(t) \to e^{-t}$. By dominated convergence and @eq:brvm-weights the law o
 
 *Part 2.* The variable $n (m_n - \theta_0)$ has exactly the exponential law with the mean $1$. The interval contains $\theta_0$ if this variable is at most $c$, with the chance $1 - e^{-c}$. So $c = \ln \frac1\alpha$. By part 1 the posterior mass goes to $1 - \alpha$ too.
 
-*Part 3.* Now the posterior law of $t$ is exactly the exponential law. The posterior mean is $m_n - \frac1n$ and the median $m_n - \frac{\ln 2}{n}$. For $E = n (m_n - \theta_0)$ the estimator $m_n - \frac cn$ has the mean squared error $\frac{1}{n^2} E (E - c)^2 = \frac{1 + (1 - c)^2}{n^2}$. For $c = 0$, $1$ and $\ln 2$ this is $2$, $1$ and $1.094$ times $\frac{1}{n^2}$.
+*Part 3.* Now the posterior law of $t$ is exactly the exponential law. The posterior mean is $m_n - \frac1n$ and the median $m_n - \frac{\ln 2}{n}$. For $Y = n (m_n - \theta_0)$ the estimator $m_n - \frac cn$ has the mean squared error $\frac{1}{n^2} E (Y - c)^2 = \frac{1 + (1 - c)^2}{n^2}$. For $c = 0$, $1$ and $\ln 2$ this is $2$, $1$ and $1.094$ times $\frac{1}{n^2}$.
 :::
 
 ::: solution exr:brvm-boundary
@@ -167,7 +167,7 @@ For each count $j = 0, \ldots, 50$ we compute the interval, and we add the binom
 | $0.03$ | $0.937$ | $0.983$ | $0.983$ | $0.781$ |
 | $0.05$ | $0.962$ | $0.885$ | $0.988$ | $0.920$ |
 
-There are only $51$ intervals. If $\theta$ passes an end of one of them, the chance of this count enters the sum or leaves it at once. Between two such points the coverage is a polynomial in $\theta$. The interval of Bob is the point $0$ if there are no heads, and for small $\theta$ this happens often.
+There are only $51$ intervals. If $\theta$ passes an end of one of them, the chance of this count enters the sum or leaves it at once. Between two such points the coverage is a polynomial in $\theta$.
 :::
 
 ::: solution exr:brvm-lean

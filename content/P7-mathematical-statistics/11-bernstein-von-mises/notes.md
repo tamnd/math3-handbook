@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Pierre-Simon Laplace found the normal form of the posterior law in 1774 for binomial data and the uniform prior [@laplace1774]. Sergei Bernstein gave a rigorous proof for binomial data in lecture notes of 1917, and Richard von Mises proved such theorems in 1919 and in his book of 1931. Lucien Le Cam's thesis of 1953 has a general theorem for independent data, in total variation. Hans Fischer tells this history [@fischer2025].
+Pierre-Simon Laplace found the normal form of the posterior law in 1774 for binomial data and the uniform prior [@laplace1774]. Sergei Bernstein gave a rigorous proof for binomial data in lecture notes of 1917, and Richard von Mises proved such theorems in 1919 and in his book of 1931. Lucien Le Cam's thesis of 1953 has a general theorem for independent data with one law, in total variation. Hans Fischer tells this history [@fischer2025].
 
 Lorraine Schwartz published her work on Bayes procedures in 1965 [@schwartz1965]. Gideon Schwarz is another person.
 
