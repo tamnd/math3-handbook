@@ -14,10 +14,10 @@ In particular $|\det A| \le M^n n^{n/2}$ if $|a_{ij}| \le M$ for all $i, j$.
 If the rows are linearly dependent, then $\det A = 0$. Otherwise the method of Gram and Schmidt (@alg:cip-gram-schmidt) gives orthonormal vectors $q_1, \dots, q_n$ of $\mathbb{C}^n$ such that the row $i$ of $A$ is $\sum_{j \le i} l_{ij} q_j$. In matrices $A = LQ$, where $L = (l_{ij})$ is lower triangular and $Q$ has the rows $q_j$. The matrix $Q$ is unitary, so $|\det Q| = 1$ and $|\det A| = \prod_i |l_{ii}|$. The squared length of the row $i$ of $A$ is $\sum_{j \le i} |l_{ij}|^2 \ge |l_{ii}|^2$.
 :::
 
-For real numbers this **inequality of Hadamard** has a picture (@fig:fdet-hadamard). The number $|\det A|$ is the volume of the box with the rows of $A$ as edges, and the right side is the volume of a box with edges of the same lengths at right angles.
+For real numbers this **inequality of Hadamard** has a picture (@fig:fdet-hadamard). The number $|\det A|$ is the volume of the parallelepiped with the rows of $A$ as edges, and the right side is the volume of a box with edges of the same lengths at right angles.
 
 ::: figure fig:fdet-hadamard {fig=n24-fdet-hadamard width=0.82}
-Left: the parallelepiped with the edges $(2, 0, 0)$, $(1, 1.6, 0)$, $(0.6, 0.5, 1.3)$. Its volume is the determinant $4.16$. Right: the box with edges of the same lengths at right angles. Its volume is about $5.72$.
+Left: the parallelepiped with the edges $u = (2, 0, 0)$, $v = (1, 1.6, 0)$, $w = (0.6, 0.5, 1.3)$. Its volume is the determinant $4.16$. Right: the box with edges of the same lengths at right angles. Its volume is about $5.72$.
 :::
 
 ## Fredholm's series
@@ -65,7 +65,7 @@ The theorem applies to degenerate kernels and gives the promised link. Let $k(x,
 $$ D(\lambda) = \det(I - \lambda A) \qquad \text{for } k(x, y) = \sum_{i=1}^N a_i(x) \, b_i(y) . $$ {#eq:fdet-degenerate-determinant}
 
 ::: example ex:fdet-zero-corner (A continuous kernel with $D = 1$)
-Let $k$ be continuous on $[0, 1]^2$ with $k(x, y) = 0$ for $y \ge x$, for example $k(x, y) = \max(x - y, 0)$. For $x_1 \le x_2 \le \dots \le x_n$ the matrix $(k(x_i, x_j))$ has zeros on and above the diagonal, so its determinant is 0. For another order of the points the determinant is the same. So $c_n = 0$ for all $n \ge 1$ and $D(\lambda) = 1$. This is a Volterra equation, as in Chapter 1.
+Let $k$ be continuous on $[0, 1]^2$ with $k(x, y) = 0$ for $y \ge x$, for example $k(x, y) = \max(x - y, 0)$. For $x_1 \le x_2 \le \dots \le x_n$ the matrix $(k(x_i, x_j))$ has zeros on and above the diagonal, so its determinant is 0. For another order of the points the determinant is the same. So $c_n = 0$ for all $n \ge 1$ and $D(\lambda) = 1$. This is a Volterra equation (@def:volt-equation). By @thm:volt-resolvent it has one solution for each $\lambda$, and this agrees with $D(\lambda) \ne 0$.
 :::
 
 ::: algorithm alg:fdet-matrix (The determinant of a kernel by a matrix)
@@ -73,6 +73,8 @@ Input: a continuous kernel $k$ on $[a, b]^2$, a number $\lambda$, and a rule wit
 
 1. Form the matrix with the entries $\delta_{ij} - \lambda \, k(x_i, x_j) \, w_j$.
 2. Compute its determinant by elimination with row exchanges: the product of the pivots, with the sign of the exchanges.
+
+This is the body of the function `Det(k, r, lambda)` in the package `examples/N24/fredholm`. The lists `r.X` and `r.W` are the nodes and the weights of the rule, and `k` is the kernel. The function `eliminate` returns the product of the pivots with the sign.
 
 ```go file=examples/N24/fredholm/fredholm.go region=matrix
 n := len(r.X)

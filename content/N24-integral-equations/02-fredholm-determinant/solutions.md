@@ -90,7 +90,7 @@ So $w'(0) = -\lambda\int_0^1 u$ and $w'(1) = \lambda\int_0^1 u$. Also $w(0) + w(
 
 *Odd part.* For $u = \sinh ct$ we have $u(0) + u(1) = 0$ and $u'(0) = u'(1) = c\cosh\frac c2$. Both conditions say $\cosh\frac c2 = 0$, so $c = i(2k + 1)\pi$ and $\lambda = -\frac{(2k+1)^2\pi^2}{2}$ for $k \ge 0$.
 
-*Even part.* For $u = \cosh ct$ the first condition holds. The second one is $2\cosh\frac c2 = c\sinh\frac c2$. The operator is self-adjoint, so $\lambda$ is real, and $c$ is real or purely imaginary. For $c > 0$ the equation is $c\tanh\frac c2 = 2$. The left side increases from 0 to $\infty$, so there is one solution, $c = 2.39936$, and $\lambda = 2.878458$. For $c = i\nu$ with $\nu > 0$ the equation is $\nu\tan\frac\nu2 = -2$. It has one solution in each interval $((2k - 1)\pi, 2k\pi)$, $k \ge 1$, and $\lambda = -\frac{\nu^2}{2}$.
+*Even part.* For $u = \cosh ct$ the first condition holds. The second one is $2\cosh\frac c2 = c\sinh\frac c2$. The operator is self-adjoint, so $\lambda$ is real, and $c$ is real or purely imaginary. For $c > 0$ the equation is $c\tanh\frac c2 = 2$. The left side increases from 0 to $\infty$, so there is one solution, $c = 2.39936$, and $\lambda = 2.878458$. For $c = i\nu$ with $\nu > 0$ the equation is $\nu\tan\frac\nu2 = -2$. The left side has the derivative $\frac{\nu + \sin\nu}{2\cos^2(\nu/2)} > 0$. It is positive in $(2k\pi, (2k + 1)\pi)$, and it increases from $-\infty$ to 0 in $((2k - 1)\pi, 2k\pi)$. So there is one solution in each interval $((2k - 1)\pi, 2k\pi)$, $k \ge 1$, and $\lambda = -\frac{\nu^2}{2}$.
 
 So one characteristic value is positive. The negative ones begin with $-4.9348$, $-15.662$ and $-44.413$, where the first and the third are $-\frac{\pi^2}{2}$ and $-\frac{9\pi^2}{2}$.
 :::
@@ -122,7 +122,7 @@ This gives $\frac12 c_2 = .148707$. So $D(\lambda) = 1 - 1.462652\,\lambda + .14
 :::
 
 ::: solution exr:fdet-two-intervals
-1. Put $u(x) = u_1(x)$ on $[0, 1]$ and $u(x) = u_2(x - 2)$ on $[2, 3]$. Let $k(x, y)$ be $k_{pq}$ at the shifted points if $x$ is in the interval $p$ and $y$ in the interval $q$. This $k$ is continuous on $X \times X$, and the system is $u - \lambda K u = g$. The determinant is the series @eq:fdet-series with integrals over $X$, that is
+1. Put $u(x) = u_1(x)$ on $[0, 1]$ and $u(x) = u_2(x - 2)$ on $[2, 3]$. Let $k(x, y)$ be $k_{pq}$ at the shifted points if $x$ is in the interval $p$ and $y$ in the interval $q$. This $k$ is continuous on $X \times X$, and the system is $u - \lambda K u = g$. The determinant is the series @eq:fdet-series with integrals over $X$:
 $$ D(\lambda) = \sum_{n \ge 0} \frac{(-\lambda)^n}{n!} \sum_{p_1, \dots, p_n = 1}^{2} \int_0^1 \!\! \cdots \! \int_0^1 \det \big( k_{p_i p_j}(x_i, x_j) \big)_{i,j \le n} \, dx_1 \cdots dx_n . $$
 The proof of @thm:fdet-limit uses Hadamard's inequality, a rule for the set (take one on each interval), and the approximation by polynomials on the compact set $X^m \subseteq \mathbb{R}^m$. The proofs of @thm:fdet-resolvent and @thm:fdet-zeros use only determinants and integrals. Nothing depends on the shape of $X$.
 2. With a rule of $n$ nodes and the weight $h = \frac1n$ on each interval, let $B = (h \, k_{12}(x_i, x_j))$ and $C = (h \, k_{21}(x_i, x_j))$. Then
@@ -234,7 +234,7 @@ $$ |\operatorname{tr} A_nB_n - \operatorname{tr} AB| \le \lVert A_n - A \rVert_{
 :::
 
 ::: solution exr:fdet-derivative
-1. By @thm:fdet-multiplicity the space $N$ has dimension 1. It contains $\ker(I - \lambda_0K) \ne 0$, so both are the multiples of $u$, and the exponent $p$ of @thm:fdet-multiplicity can be taken as 1. So $C[a, b] = N \oplus R$ with $R = \operatorname{ran}(I - \lambda_0K)$, and $u \notin R$. By @thm:fdet-alternative the solutions of the transposed equation are the multiples of $v$, and $R$ is the set of all $g$ with $\int gv = 0$. So $\int uv \ne 0$.
+1. By @thm:fdet-multiplicity the space $N$ has dimension 1. It contains $\ker(I - \lambda_0K) \ne 0$, so both are the multiples of $u$. In the proof of @thm:fdet-multiplicity $C[a, b] = N \oplus R$ with $R = \operatorname{ran}(I - \lambda_0K)^p$, so $R$ has the codimension $\dim N = 1$. It lies in $\operatorname{ran}(I - \lambda_0K)$, whose codimension is $\dim\ker(I - \lambda_0K) = 1$ by @prop:fred-solvability. So $R = \operatorname{ran}(I - \lambda_0K)$. Since $u \ne 0$ is in $N$, we have $u \notin R$. By @thm:fdet-alternative the solutions of the transposed equation are the multiples of $v$, and $R$ is the set of all $g$ with $\int gv = 0$. So $\int uv \ne 0$.
 2. Let $F(\lambda, t) = D_{k_t}(\lambda)$. Each term of its series is a polynomial in $\lambda$ and $t$, and by Hadamard's inequality the series converges uniformly for bounded $\lambda$ and $t$. So $F$ is continuous, and it is holomorphic in each variable. Choose a circle $\Gamma$ around $\lambda_0$ such that $\lambda_0$ is the only zero of $F(\cdot, 0)$ on and inside $\Gamma$. For small $|t|$ the function $F(\cdot, t)$ has no zero on $\Gamma$. It has exactly one zero $\lambda(t)$ inside by @thm:argp-hurwitz. The residue theorem gives
 $$ \lambda(t) = \frac{1}{2\pi i}\oint_\Gamma \lambda \, \frac{\partial_\lambda F(\lambda, t)}{F(\lambda, t)} \, d\lambda . $$
 The integrand is continuous in $(\lambda, t)$ and holomorphic in $t$, so $\lambda(t)$ is holomorphic.

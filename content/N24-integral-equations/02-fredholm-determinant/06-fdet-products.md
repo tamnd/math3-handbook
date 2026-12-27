@@ -44,7 +44,7 @@ The plan of the proof has four steps:
 
 *Step 2.* Let $e_1, \dots, e_m$ be a basis of $N$, so $m = \dim N$, and write $Pu = \sum_i f_i(u) \, e_i$ with bounded linear functionals $f_i$ on $C[a, b]$. The function $y \mapsto k(\cdot, y)$ is a continuous map from $[a, b]$ to the space $C[a, b]$. So the integral $Ku = \int_a^b k(\cdot, y) u(y) \, dy$ is a limit of finite sums in the norm of $C[a, b]$, and $f_i$ may be taken inside:
 $$ PKu = \sum_{i=1}^m e_i \int_a^b \beta_i(y) \, u(y) \, dy , \qquad \beta_i(y) = f_i \big( k(\cdot, y) \big) . $$
-The functions $\beta_i$ are continuous. So $A = PK$ has the degenerate kernel $a(x, y) = \sum_i e_i(x) \, \beta_i(y)$ with continuous functions, and $B = K - PK = (I - P)K$ has the continuous kernel $b = k - a$. Since $K$ and $P$ commute, $AB = PK(I - P)K = P(I - P)K^2 = 0$.
+The functions $\beta_i$ are continuous. So $A = PK$ has the degenerate kernel $a(x, y) = \sum_i e_i(x) \, \beta_i(y)$ with continuous functions, and $B = K - PK = (I - P)K$ has the continuous kernel $b = k - a$. Since $K$ and $P$ commute, $AB = PK(I - P)K = P(I - P)K^2 = 0$. The kernel of $AB$ is continuous and its operator is 0. So the kernel is 0.
 
 *Step 3.* For each $\lambda$ we have $(I - \lambda A)(I - \lambda B) = I - \lambda A - \lambda B + \lambda^2 AB = I - \lambda K$. By @thm:fdet-product
 $$ D_k(\lambda) = D_a(\lambda) \, D_b(\lambda) . $$
@@ -55,6 +55,8 @@ Suppose that $D_b(\lambda_0) = 0$. By @thm:fdet-zeros there is a $u \ne 0$ with 
 :::
 
 So the zeros of $D$, each repeated by its order, are the numbers $\frac{1}{\mu_j}$, where the $\mu_j$ are the nonzero eigenvalues of $K$, each repeated by its multiplicity.
+
+The spaces $N$ are the same in $L^2[a, b]$. By the binomial formula $(I - \lambda_0 K)^p = I - \tilde K$, where $\tilde K$ has a continuous kernel. So each $u \in L^2[a, b]$ with $u = \tilde K u$ is continuous. We can speak of the eigenvalues of $K$ and of their multiplicities without a choice of the space.
 
 ::: example ex:fdet-double-zero (A double zero with one solution)
 On $[0, 1]$ let $\varphi_1(x) = 1$ and $\varphi_2(x) = \sqrt2 \cos \pi x$. They are orthonormal: $\int \varphi_i \varphi_j = \delta_{ij}$. For a real number $\varepsilon$ let

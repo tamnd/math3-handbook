@@ -19,7 +19,7 @@ A characteristic value is never 0, and $\lambda$ is a characteristic value exact
 Let $k(x, y) = \sum_{i=1}^N a_i(x) \, b_i(y)$ with continuous $a_i, b_i$ on $[a, b]$, let $g$ be continuous and $\lambda \in \mathbb{C}$. Put
 $$ A = (A_{ij}) , \quad A_{ij} = \int_a^b b_i(y) \, a_j(y) \, dy , \qquad \beta_i = \int_a^b b_i(y) \, g(y) \, dy . $$
 
-1. If $u$ is a continuous solution of $u - \lambda K u = g$, then the vector $c$ with $c_i = \int_a^b b_i u$ solves $(I - \lambda A) c = \beta$. If $c$ solves this system, then $u = g + \lambda \sum_j c_j a_j$ solves the integral equation. For $\lambda \neq 0$ these two maps between the solutions $u$ and the solutions $c$ are inverse to each other.
+1. If $u$ is a continuous solution of $u - \lambda K u = g$, then the vector $c$ with $c_i = \int_a^b b_i u$ solves $(I - \lambda A) c = \beta$. If $c$ solves this system, then $u = g + \lambda \sum_j c_j a_j$ solves the integral equation. These two maps between the solutions $u$ and the solutions $c$ are inverse to each other.
 2. If $\det(I - \lambda A) \ne 0$, then the integral equation has exactly one continuous solution for each $g$.
 3. If $\det(I - \lambda A) = 0$, then $\lambda$ is a characteristic value, and the solutions of $u = \lambda K u$ form a space of the dimension $\dim \ker (I - \lambda A)$.
 :::
@@ -48,7 +48,7 @@ Take $k(x, y) = \sin x \cos y$ on $[0, 2\pi]$. Here $N = 1$ and $A_{11} = \int_0
 @fig:fdet-degenerate shows the reason for the small system. It is an identity for matrices, and we use it often.
 
 ::: figure fig:fdet-degenerate {fig=n24-fdet-degenerate width=0.82}
-After the integral is replaced by a sum with $n$ nodes, a degenerate kernel is a product of a tall matrix with the columns $a_j(x_i)$ and a wide matrix with the rows $b_i(x_j)$. The product in the other order is a small matrix of size $N$, and it is close to $A$.
+After the integral is replaced by a sum with $n$ nodes, a degenerate kernel is a product of a tall matrix with the columns $a_j(x_i)$ and a wide matrix with the rows $b_i(x_j)$. The product in the other order, divided by $n$, is a small matrix of size $N$, and it is close to $A$.
 :::
 
 ::: lemma lem:fdet-sylvester (Two orders of a product)
@@ -62,7 +62,7 @@ The factor has the determinant 1. So $\det M$ equals both $\det(I_n - PQ)$ and $
 :::
 
 ::: pitfall pit:fdet-lambda-side (Where the parameter stands)
-Books on operators write $(\mu I - K) u = g$, and Fredholm's equation is $(I - \lambda K) u = g$. The two are the same for $\mu = \frac1\lambda$, up to a factor on the right side. The eigenvalues $\mu_j$ come close to 0, so the characteristic values $\lambda_j$ go to infinity, as the zeros of an entire function do.
+Books on operators write $(\mu I - K) u = g$, and Fredholm's equation is $(I - \lambda K) u = g$. The two are the same for $\mu = \frac1\lambda$, up to a factor on the right side. If there are infinitely many eigenvalues $\mu_j$, they come close to 0. Then the characteristic values $\lambda_j$ go to infinity, as the zeros of an entire function do.
 :::
 
 ::: check chk:fdet-degenerate

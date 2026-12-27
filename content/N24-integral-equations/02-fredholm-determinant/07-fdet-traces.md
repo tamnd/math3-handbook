@@ -41,7 +41,7 @@ By @prop:fdet-order $\rho \le 2$, so $p \le 2$ and this covers all $n \ge 3$. In
 :::
 
 ::: example ex:fdet-min-kernel (The kernel $\min(x, y)$)
-The kernel $k(x, y) = \min(x, y)$ on $[0, 1]$ is Lipschitz, and by @prop:cst-min-kernel its eigenvalues are $\mu_j = \frac{1}{(j - \frac12)^2 \pi^2}$, each with multiplicity 1. By @eq:fdet-product-eigenvalues
+The kernel $k(x, y) = \min(x, y)$ on $[0, 1]$ is Lipschitz, and by @prop:cst-min-kernel its eigenvalues are $\mu_j = \frac{1}{(j - \frac12)^2 \pi^2}$. Each has multiplicity 1: the eigenfunctions in that proposition are a complete orthonormal system, the numbers $\mu_j$ are distinct, and for a self-adjoint operator $(I - \lambda K)^2u = 0$ with real $\lambda$ gives $(I - \lambda K)u = 0$. By @eq:fdet-product-eigenvalues
 $$ D(\lambda) = \prod_{j=1}^\infty \Big( 1 - \frac{\lambda}{(j - \frac12)^2 \pi^2} \Big) = \cos \sqrt\lambda . $$
 This is the product for the cosine, since $\cos z = \frac{\sin 2z}{2 \sin z}$ and @thm:ent-sine-product leave the factors with odd multiples of $\frac\pi2$. So $D(1) = \cos 1 = .5403\ldots$ The trace formula for $n = 1$ is $\sum_j \frac{1}{(j - \frac12)^2\pi^2} = \int_0^1 x \, dx = \frac12$.
 :::
@@ -61,7 +61,7 @@ Let $T$ be a compact operator on a separable complex Hilbert space with $\sum_n 
 $$ \sum_n \langle e_n, T e_n \rangle = \sum_j \mu_j . $$
 :::
 
-For a proof see [@simon2005, Chapter 3]. For a self-adjoint $T$ this is easy, since the eigenvectors give an orthonormal basis. In general there can be too few eigenvectors, as in @ex:fdet-zero-corner.
+For a proof see [@simon2005, Chapter 3]. For a self-adjoint $T$ there is an orthonormal basis of eigenvectors, and in this basis the two sums are the same. In general there can be too few eigenvectors, as in @ex:fdet-zero-corner.
 
 Lidskii's theorem also gives the case $n = 2$ of @eq:fdet-trace-formula for each continuous kernel. The operator $K^2$ is a product of two Hilbert-Schmidt operators, so its singular values have a finite sum (@sec:fdet-trace-class). Its nonzero eigenvalues are the $\mu_j^2$. We do not use this case.
 

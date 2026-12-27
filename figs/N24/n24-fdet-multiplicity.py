@@ -24,7 +24,6 @@ ALT = ("Three curves near 1, each open upward. The solid curve touches the axis 
 def multiplicity(c):
     c.axes(0.7, 1.3, -0.02, 0.1, xlabel=r"\lambda", ylabel=r"D(\lambda)", xticks=[0.8, 1.2],
            yticks=[0.05, 0.1], over=0.006, zero="", origin=(0.7, 0))
-    c.segment((1.3, 0), (1.33, 0), color="ink", width=0.5)
     for e, col, dash in ((0, "series1", "solid"), (0.01, "series2", "dashed"), (-0.01, "series3", "dotted")):
         c.function(lambda z, e=e: d(z, e), 0.7, 1.3, n=200, color=col, width=1.2, dash=dash)
     c.point((1, 0), color="series1", r=2.0)

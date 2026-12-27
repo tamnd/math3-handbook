@@ -49,7 +49,7 @@ def circle(a, b):
         a.points([(s, 1) for s in ({0.0} if t < 1e-6 else {t, -t})], color=col, r=1.7)
     a.label((-2.6, 0.73), "r = 0.5", pos="center", size="scriptsize", color="series1")
     a.label((-1.93, 0.48), "r = 1", pos="center", size="scriptsize", color="series2")
-    a.label((1.0, f(cmath.rect(2, 1.0))), "r = 2", pos="above right", size="scriptsize", color="series3", gap=2)
+    a.label((1.3, 0.5), "r = 2", pos="center", size="scriptsize", color="series3")
     b.aspect = "equal"
     b.axes(-2, 2.2, -2, 2, xlabel="", ylabel=r"\operatorname{Im} z", xticks=[], yticks=[],
            over=0.35, zero="")

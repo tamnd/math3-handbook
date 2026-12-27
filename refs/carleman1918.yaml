@@ -1,0 +1,11 @@
+key: carleman1918
+type: article
+authors: [Torsten Carleman]
+title: "Über die Fourierkoeffizienten einer stetigen Funktion: Aus einem Brief an Herrn A. Wiman"
+journal: Acta Mathematica
+volume: 41
+year: 1918
+pages: 377-384
+doi: 10.1007/BF02422951
+open: true
+note: In German. A continuous function whose Fourier coefficients are not summable with any power less than 2, and so a continuous kernel whose operator is not in the trace class.

@@ -75,7 +75,11 @@ To prove it, let first $k(x, y) = \sum_{i \le N} a_i(x) b_i(y)$ be degenerate, a
 
 A continuous $k$ is a uniform limit of polynomials $k_n$ (@cor:sw-several-variables), and these are degenerate. Then $D_{k_n}(\lambda) \to D_k(\lambda)$ by @thm:fdet-limit, and the integrals over the diagonal converge. The operators converge in the Hilbert-Schmidt norm, since $\iint |k_n - k|^2 \to 0$. So @eq:fdet-det2-series follows from @thm:fdet-regularized.
 
-The right side of @eq:fdet-det2-series is Fredholm's series with $k(x, x)$ replaced by 0 on the diagonal of each matrix, and this was Hilbert's idea [@hilbert1904]. For $n = 2$ the integrand is $-k(x, y) k(y, x)$, and no value on the diagonal occurs.
+The right side of @eq:fdet-det2-series is Fredholm's series with $k(x, x)$ replaced by 0 on the diagonal of each matrix, and this was Hilbert's idea [@hilbert1904]. To see this, let $c_n$ be the integral of $\det(k(x_i, x_j))$, let $c_n^\circ$ be the integral with 0 on the diagonal, and let $t = \int_a^b k(x, x) \, dx$. A determinant is a linear function of each row. So $\det(k(x_i, x_j))$ is a sum over all sets $J$ of rows. In the term of $J$, each row $i \in J$ keeps only its diagonal entry $k(x_i, x_i)$, and the other rows have 0 on the diagonal. The integral of a term with $j$ elements in $J$ is $t^j c^\circ_{n-j}$. Hence
+$$ c_n = \sum_{j=0}^n \binom nj t^j c^\circ_{n-j} , \qquad D(\lambda) = \sum_{n \ge 0} \frac{(-\lambda)^n}{n!} c_n = e^{-\lambda t} \sum_{n \ge 0} \frac{(-\lambda)^n}{n!} c^\circ_n , $$
+by the product of two power series. The factor $e^{-\lambda t}$ goes to the other side, and this is the claim.
+
+For $n = 2$ the integrand of $c_2^\circ$ is $-k(x, y) k(y, x)$, and no value on the diagonal occurs.
 
 ::: example ex:fdet-det2-min (Two determinants for one kernel)
 For $k(x, y) = \min(x, y)$ on $[0, 1]$ we have $D(\lambda) = \cos \sqrt\lambda$ and $\int_0^1 x \, dx = \frac12$. So $\det_2(I - \lambda K) = e^{\lambda/2} \cos \sqrt\lambda$. For $\lambda = 1$ this is $.8908$. The two functions have the same zeros. Their series are

@@ -18,7 +18,7 @@ Let $H$ be the matrix with the rows $(1, 1, 1, 1)$, $(1, -1, 1, -1)$, $(1, 1, -1
 :::
 
 ::: exercise exr:fdet-volterra-transpose {level=1}
-Let $k$ be continuous on the triangle $0 \le y \le x \le 1$, and consider $u(x) - \int_0^x k(x, y) \, u(y) \, dy = g(x)$ on $[0, 1]$.
+Let $k$ be continuous on the triangle $0 \le y \le x \le 1$, and consider the Volterra equation (@def:volt-equation) $u(x) - \int_0^x k(x, y) \, u(y) \, dy = g(x)$ on $[0, 1]$.
 
 1. Write down the transposed equation $v = K^{\mathsf T} v$, and show that $v = 0$ is its only continuous solution.
 2. What does @thm:fdet-alternative say about the first equation?

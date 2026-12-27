@@ -33,7 +33,7 @@ $$ (I - \lambda K)(I + \lambda R) = I + \lambda (R - K - \lambda K R) = I , \qqu
 Hence $I - \lambda K$ is a bijection of $C[a, b]$ with the inverse $I + \lambda R$, and this is @eq:fdet-solution.
 :::
 
-The kernel $\frac{D(x, y; \lambda)}{D(\lambda)}$ of $R$ is the *resolvent kernel*. It is a meromorphic function of $\lambda$, and here $\lambda$ need not be small.
+The kernel $\frac{D(x, y; \lambda)}{D(\lambda)}$ of $R$ is the *resolvent kernel*. For small $|\lambda|$ it is the series $\sum_{n \ge 1} \lambda^{n-1} k_n(x, y)$, where $k_n$ is the kernel of $K^n$ (see the proof of @prop:fdet-log). This is the series of @def:volt-resolvent for a Volterra kernel. The series can diverge for a large $|\lambda|$, but the quotient is defined for each $\lambda$ with $D(\lambda) \ne 0$. It is a meromorphic function of $\lambda$.
 
 ::: example ex:fdet-resolvent (The string)
 Let $k(x, y) = \min(x, y) - xy$ and $\lambda \ne n^2\pi^2$. With $\omega = \sqrt\lambda$, the resolvent kernel is

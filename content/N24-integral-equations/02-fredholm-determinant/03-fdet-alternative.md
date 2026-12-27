@@ -6,14 +6,14 @@ The kernels of potential theory are not continuous. On a curve we meet $\log|x -
 
 Throughout the section, $X$ is a compact metric space with a finite Borel measure for which each nonempty open set has positive measure. We write $|x - y|$ for the distance and $dy$ for the measure. We also assume that there are numbers $c, d > 0$ with
 $$ \text{measure of } \{ y : |x - y| < \rho \} \le c \, \rho^d \qquad \text{for all } x \in X , \; \rho > 0 . $$ {#eq:fdet-balls}
-For an interval $d = 1$. For a curve with the arc length $d = 1$, and for a smooth closed surface with its area $d = 2$. By @eq:fdet-balls each point has measure 0.
+For an interval $d = 1$. For a smooth closed curve with its arc length $d = 1$, and for a smooth closed surface with its area $d = 2$. By @eq:fdet-balls each point has measure 0.
 
 ::: definition def:fdet-weak (Kernels with a weak singularity)
 A function $k(x, y)$, defined and continuous for $x \ne y$ in $X$, is a **kernel with a weak singularity** if there are numbers $M$ and $0 \le \alpha < d$ with $|k(x, y)| \le \dfrac{M}{|x - y|^\alpha}$ for $x \ne y$. We call $\alpha$ an exponent of $k$. The **transposed kernel** is $k^{\mathsf T}(x, y) = k(y, x)$. The operators are
 $$ (Ku)(x) = \int_X k(x, y) \, u(y) \, dy , \qquad (K^{\mathsf T}u)(x) = \int_X k(y, x) \, u(y) \, dy . $$
 :::
 
-A continuous kernel has the exponent $0$, and $k^{\mathsf T}$ has the same exponents as $k$. The logarithm $\log|x - y|$ has each exponent $\alpha > 0$.
+A continuous kernel has the exponent $0$, and $k^{\mathsf T}$ has the same exponents as $k$. The logarithm $\log|x - y|$ has each exponent $\alpha > 0$. For Volterra equations @def:volt-weak has the same idea, with the exponent $\alpha = 1 - \beta$ on an interval.
 
 One estimate does most of the work. For $0 \le \alpha < d$ there is a constant $C$ with
 $$ \int_{|x - y| < r} \frac{dy}{|x - y|^\alpha} \le C \, r^{d - \alpha} \qquad \text{for all } x \in X , \; r > 0 . $$ {#eq:fdet-ball-integral}
@@ -75,7 +75,7 @@ Let $k$ be a kernel with a weak singularity on $X$.
 :::
 
 ::: proof
-Let $\alpha$ be an exponent of $k$. By @lem:fdet-composition, as long as the exponent $\alpha_j$ of $K^j$ is greater than $d - \alpha$, the operator $K^{j+1}$ has the exponent $\alpha_{j+1} = \alpha_j - (d - \alpha)$. The exponent falls by the same positive amount each time. So after some steps it is less than or equal to $d - \alpha$. If it is equal, we enlarge $\alpha$ a little at the start, so that this does not occur. Then the next power has the exponent 0, and its kernel is bounded.
+Let $\alpha$ be an exponent of $k$. By @lem:fdet-composition, as long as the exponent $\alpha_j$ of $K^j$ is greater than $d - \alpha$, the operator $K^{j+1}$ has the exponent $\alpha_{j+1} = \alpha_j - (d - \alpha)$. The exponent falls by the same positive amount each time. So after some steps it is less than or equal to $d - \alpha$. Equality occurs only if $\alpha = \frac{jd}{j + 1}$ for some integer $j \ge 1$. These numbers go up to $d$, and there are only finitely many below any number less than $d$. So a slightly larger $\alpha < d$ avoids them all. It is again an exponent of $k$, as in the last proof. Then the next power has the exponent 0, and its kernel is bounded.
 
 Let $l$ be this bounded kernel of $K^m$, with $|l| \le M'$, and let $l_n$ be its cut off version. For $u \in L^2(X)$
 $$ \Big| \int (l - l_n)(x, y) \, u(y) \, dy \Big| \le M' \int_{|x - y| < 2/n} |u| \, dy \le M' \, c^{1/2} \Big( \frac2n \Big)^{d/2} \lVert u \rVert_2 , $$
