@@ -34,9 +34,7 @@ Now add these equalities over $M$. A covered vertex gives $Y_v$. An uncovered ve
 For integer weights all $y_v$, $y_S$ and $q$ stay multiples of $\frac12$, by the proof of @prop:wmat-half-integral. So $Y_v$ is a multiple of $\frac12$ and $z_S$ is an integer.
 :::
 
-There is another way that uses the algorithm as a black box. @prop:gopt-matching-transform makes a graph from two copies of $G$ with $2n$ vertices, and a cheapest perfect matching there gives a matching of the largest weight in $G$. This is less work for you and more work for the machine.
-
-What about a matching of the largest weight among all *perfect* matchings? This is @thm:wmat-edmonds-weighted with the costs $-w$. The two questions can have different answers. On a path with three edges and the weights 1, 3, 1, the perfect matching has the weight 2, and the middle edge has 3.
+There is another way that does not change the algorithm. @prop:gopt-matching-transform makes a graph from two copies of $G$ with $2n$ vertices, and a cheapest perfect matching there gives a matching of the largest weight in $G$.
 
 ## Edge covers
 

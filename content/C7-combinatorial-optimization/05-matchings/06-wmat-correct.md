@@ -81,8 +81,6 @@ Suppose that all variables are multiples of $\frac12$ before a round. Let $uv$ b
 Now look at the limits. The slack of an edge is an integer minus a sum of multiples of $\frac12$, so it is a multiple of $\frac12$. For an edge $uv$ between two outer nodes the numbers $p(u)$ and $p(v)$ both differ from $q$ by integers. So $p(u) + p(v)$ differs from the integer $2q$ by an integer. The slack $c_{uv} - p(u) - p(v)$ is an integer, and half of it is a multiple of $\frac12$. The width $y_B$ of an inner blossom is a multiple of $\frac12$. So $\varepsilon$ is one, and after the round all variables are multiples of $\frac12$ again.
 :::
 
-This has a practical use. A program doubles all costs and then calculates only with integers. There are no rounding errors.
-
 ::: example ex:wmat-half (Integers are not enough)
 In the graph with two triangles the costs are integers, and the best cost is 12. Is there an optimal dual solution with integers? Each edge between the triangles is in a perfect matching of cost 12, together with one edge of each triangle. So each of the 15 edges is in some cheapest perfect matching, and by @prop:wmat-weak-duality it is tight. Let $a$, $b$, $c$ be one triangle. A set $S$ with $y_S > 0$ is crossed exactly once by *each* cheapest matching. If $S$ has three vertices and is not one of the triangles, it splits both triangles, and some cheapest matching crosses it three times. A set with five vertices has the same cut as the vertex $v$ that it misses. So we add its variable to $y_v$ and get a number $z_v$. Moats around the triangles do not touch the edge $ab$. So $z_a + z_b = z_b + z_c = z_a + z_c = 1$, and $z_a = 1/2$. This is no integer, so not all variables are integers.
 :::

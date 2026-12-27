@@ -35,7 +35,6 @@ func Hungarian(c [][]int) (job, u, v, hall []int, log []Change) {
 			if j >= 0 {
 				tree = append(tree, person[j])
 			}
-			// region round-of-prices
 			i := tree[len(tree)-1] // the new person makes some slacks smaller
 			next := -1
 			for k := range n {
@@ -64,7 +63,6 @@ func Hungarian(c [][]int) (job, u, v, hall []int, log []Change) {
 				}
 			}
 			j, in[next] = next, true
-			// endregion
 			log = append(log, Change{s, by, j, from[j]})
 		}
 		for i := -1; i != s; { // change the pairs along the path back to s

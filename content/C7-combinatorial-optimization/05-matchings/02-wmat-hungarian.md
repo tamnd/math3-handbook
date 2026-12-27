@@ -85,38 +85,7 @@ If all costs are integers, then all prices are integers at each step. The method
 *The time.* For each job $j \notin J$ we keep the smallest slack of a pair between $P$ and $j$, and the person that has it. When a person comes into $P$, we compare $n$ new slacks with the stored ones. We find $\varepsilon$ among at most $n$ numbers. After a change we subtract $\varepsilon$ from the stored numbers. So each round takes $O(n)$ steps, a phase $O(n^2)$, and all phases $O(n^3)$.
 :::
 
-Without the stored slacks each round would look at all pairs between $P$ and the other jobs. That gives $O(n^4)$ steps. Here is the heart of a round in the program. The number `None` stands for a forbidden pair.
-
-```go file=examples/C7/matching/hungarian.go region=round-of-prices
-i := tree[len(tree)-1] // the new person makes some slacks smaller
-next := -1
-for k := range n {
-    if in[k] {
-        continue
-    }
-    if c[i][k] < None && c[i][k]-u[i]-v[k] < slack[k] {
-        slack[k], from[k] = c[i][k]-u[i]-v[k], i
-    }
-    if slack[k] < None && (next < 0 || slack[k] < slack[next]) {
-        next = k
-    }
-}
-if next < 0 {
-    return nil, nil, nil, tree, log // Hall: the tree knows only the jobs in it
-}
-by := slack[next]
-for _, i := range tree {
-    u[i] += by
-}
-for k := range n {
-    if in[k] {
-        v[k] -= by
-    } else if slack[k] < None {
-        slack[k] -= by
-    }
-}
-j, in[next] = next, true
-```
+Without the stored slacks each round would look at all pairs between $P$ and the other jobs. That gives $O(n^4)$ steps.
 
 What do the prices say when there is no assignment? In that case step 4 is allowed for *each* $\varepsilon > 0$. The sum of the prices grows by $\varepsilon \lvert P \rvert - \varepsilon \lvert J \rvert = \varepsilon$. So the prices have no largest sum. This is how a dual program says that the other program has no solution.
 

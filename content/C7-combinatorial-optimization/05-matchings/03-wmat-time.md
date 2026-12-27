@@ -94,9 +94,7 @@ When an edge $uv$ joins two trees, the reverse of $P(u)$, the edge $uv$ and $P(v
 *One phase.* The search looks at each edge at most twice, once from each end. To add two vertices to the forest takes a constant number of steps, and it happens at most $n/2$ times. One shrink walks along two ways of at most $n$ vertices and then goes once through the table `base`. This is $O(n)$. Each shrink makes at least one inner vertex outer, because $u$ and $v$ have different bases. Inner vertices have different partners, so a phase makes at most $n/2$ vertices inner. So there are at most $n/2$ shrinks, with $O(n^2)$ steps together. The function `path` calls itself at most once for each vertex of the path, and it copies at most $n$ entries in each call. So a path takes $O(n^2)$ steps, and a phase finds two of them at most. Together this is $O(n^2 + m)$. Without parallel edges we have $m \le n(n-1)/2$.
 :::
 
-Parallel edges do not help a matching. You can remove them first with a table of $n^2$ entries.
-
-D3 has a short form of this count for its own program. The proof here adds the paths through nested blossoms. The bound $O(n^3)$ is for the worst case. In the example above the program looks at only a few edges before it finds the path.
+D3 has a short form of this count for its own program. The proof here adds the paths through nested blossoms.
 
 What happens if the last phase finds no path, but free vertices are left? Then the inner vertices of the last forest form a set $A$ such that $G - A$ has more than $\lvert A \rvert$ components with an odd number of vertices. Each of these components needs a partner in $A$ in a perfect matching. We shall meet this set again in Section 5.6.
 
