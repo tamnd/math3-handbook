@@ -14,7 +14,7 @@ A number field is a finite extension of $\mathbb{Q}$, so Chapters 1, 6 and 7 are
 
 ## T4 Elliptic Curves
 
-The points of an elliptic curve over $\mathbb{Q}$ form a group, and the Galois group of $\overline{\mathbb{Q}}/\mathbb{Q}$ acts on its points of finite order. T4 uses this action, and the Kummer theory of Chapter 8, to prove Mordell's theorem that the group of rational points is finitely generated. It needs T1 and N5 as well.
+The points of an elliptic curve over $\mathbb{Q}$ form a group, and the Galois group of $\overline{\mathbb{Q}}/\mathbb{Q}$ acts on its points of finite order. Mordell's theorem says that the group of rational points is finitely generated. T4 proves it for the curves with a rational point of order 2. For the other curves it uses this action and the idea of the Kummer theory of Chapter 8, and it takes one step from algebraic number theory without proof. It needs T1 and N5 as well.
 
 ## D5 Coding Theory
 
