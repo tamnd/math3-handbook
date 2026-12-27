@@ -10,7 +10,7 @@ reviewed_by: ""
 - Một tập độc lập thêm một phần tử chứa nhiều nhất một mạch. Các phần tử của mạch này là những phần tử mà ta có thể trao đổi (@lem:mati-unique-circuit).
 - Các phần bù của các cơ sở là các cơ sở của matroid đối ngẫu (@thm:mati-dual). Với một đồ thị phẳng đã vẽ, liên thông, đó là matroid của đồ thị đối ngẫu (@prop:mati-planar-dual).
 - Các bất đẳng thức $x \ge 0$ và $x(S) \le r(S)$ mô tả đa diện matroid, và thuật toán tham lam cho một nghiệm đối ngẫu nguyên (@thm:mati-polytope).
-- Với hai matroid, kích thước lớn nhất của một tập độc lập chung là giá trị nhỏ nhất của $r_1(S) + r_2(E \setminus S)$ (@thm:mati-intersection). Điều này quyết định có hay không một cây có các màu khác nhau (@cor:mati-rainbow).
+- Với hai matroid, kích thước lớn nhất của một tập độc lập chung là giá trị nhỏ nhất của $r_1(S) + r_2(E \setminus S)$ (@thm:mati-intersection). Điều này cho biết có hay không một cây có các màu khác nhau (@cor:mati-rainbow).
 - Một đường đi ngắn nhất trong đồ thị trao đổi làm cho một tập độc lập chung lớn thêm. Khi không có đường đi nào, lần tìm kiếm cuối cho tập $S$ (@alg:mati-intersection, @thm:mati-algorithm).
 - Các hợp của những tập độc lập của nhiều matroid tạo thành một matroid (@thm:mati-union). Điều này cho ta biết một đồ thị có bao nhiêu cây khung rời nhau (@thm:mati-tree-packing) và cần bao nhiêu rừng để phủ nó (@thm:mati-arboricity).
 - Các bất đẳng thức của hai matroid gộp lại mô tả các tập độc lập chung của chúng (@thm:mati-intersection-polytope). Với ba matroid, điều này sai (@ex:mati-three-polytopes).

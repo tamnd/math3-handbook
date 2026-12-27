@@ -157,9 +157,9 @@ Với $k \ge 2$, lấy đồ thị hai phía đầy đủ có $2k - 1$ đỉnh �
 ::: solution exr:mati-shannon
 *Nối thắng.* Sau mỗi lượt của Nối, hãy co các cạnh đã cố định, sao cho hai đầu của một cạnh đã cố định trở thành một đỉnh. Ta chứng minh: nếu trước một lượt của Cắt, đồ thị có hai cây khung $T_1, T_2$ không có cạnh chung, thì Nối có thể khôi phục điều này. Đồ thị trở nên nhỏ hơn, và cuối cùng nó có một đỉnh. Khi đó các cạnh đã cố định chứa một cây khung.
 
-Giả sử Cắt bỏ $e$. Nếu $e \in T_1$, thì $T_1 - e$ có hai phần, và $T_2$ chứa một cạnh $f$ giữa hai phần này. Nối cố định $f$. Sau khi co $f$, cả $T_1 - e$ và $T_2 - f$ đều là cây khung, và chúng không có cạnh chung. Nếu $e \in T_2$, hãy đổi tên hai cây cho nhau. Nếu $e$ không thuộc cây nào, Nối cố định một cạnh $f \in T_1$. Sau khi co, $T_1 - f$ là một cây khung. Các cạnh của $T_2$ vẫn nối mọi đỉnh, và ta bỏ một cạnh của chu trình mà phép co tạo ra trong $T_2$.
+Giả sử Cắt xóa $e$. Nếu $e \in T_1$, thì $T_1 - e$ có hai phần, và $T_2$ chứa một cạnh $f$ giữa hai phần này. Nối cố định $f$. Sau khi co $f$, cả $T_1 - e$ và $T_2 - f$ đều là cây khung, và chúng không có cạnh chung. Nếu $e \in T_2$, hãy đổi tên hai cây cho nhau. Nếu $e$ không thuộc cây nào, Nối cố định một cạnh $f \in T_1$. Sau khi co, $T_1 - f$ là một cây khung. Các cạnh của $T_2$ vẫn nối mọi đỉnh, và ta bỏ một cạnh của chu trình mà phép co tạo ra trong $T_2$.
 
-*Cắt thắng.* Nếu không có hai cây như vậy, thì theo @thm:mati-tree-packing, có một phân hoạch thành $p$ lớp với nhiều nhất $2(p - 1) - 1 = 2p - 3$ cạnh giữa các lớp. Ở đây $p \ge 2$. Cắt luôn bỏ một cạnh giữa các lớp chưa được cố định. Cắt đi trước, nên Nối cố định được nhiều nhất $p - 2$ cạnh trong số này. Nhưng một cây khung cần ít nhất $p - 1$ cạnh như vậy.
+*Cắt thắng.* Nếu không có hai cây như vậy, thì theo @thm:mati-tree-packing, có một phân hoạch thành $p$ lớp với nhiều nhất $2(p - 1) - 1 = 2p - 3$ cạnh giữa các lớp. Ở đây $p \ge 2$. Cắt luôn xóa một cạnh chưa được cố định nằm giữa các lớp. Cắt đi trước, nên Nối cố định được nhiều nhất $p - 2$ cạnh trong số này. Nhưng một cây khung cần ít nhất $p - 1$ cạnh như vậy.
 
 Lehman nghiên cứu các trò chơi như thế trên các matroid [@lehman1964].
 :::

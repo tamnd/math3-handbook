@@ -74,7 +74,7 @@ Lấy $X = \{1, 2, 3\}$, $Y = \{p, q, s\}$ và các cạnh $1p, 2p, 3p, 3q, 3s$.
 Định lý Hall (@thm:hall) cũng suy ra được, và ta có thể chứng minh nhiều hơn. Rado tìm ra dạng sau đây vào năm 1942 [@rado1942]. Các phần tử mà ta chọn không những phải khác nhau. Chúng còn phải tạo thành một tập độc lập.
 
 ::: proposition prop:mati-rado (Rado: các phần tử đại diện độc lập) {lean="none: Mathlib có định lý Hall, không có định lý Rado"}
-Cho $A_1, \dots, A_n$ là các tập con của $E$, và cho $M$ là một matroid trên $E$ với hàm hạng $r$. Có các phần tử khác nhau $a_1 \in A_1, \dots, a_n \in A_n$ sao cho $\{a_1, \dots, a_n\}$ độc lập khi và chỉ khi
+Cho $A_1, \dots, A_n$ là các tập con của $E$, và cho $M$ là một matroid trên $E$ với hàm hạng $r$. Có các phần tử đôi một khác nhau $a_1 \in A_1, \dots, a_n \in A_n$ sao cho $\{a_1, \dots, a_n\}$ độc lập khi và chỉ khi
 $$ r \Big( \bigcup_{i \in J} A_i \Big) \ge \lvert J \rvert \qquad \text{với mỗi } J \subseteq \{1, \dots, n\} . $$
 :::
 

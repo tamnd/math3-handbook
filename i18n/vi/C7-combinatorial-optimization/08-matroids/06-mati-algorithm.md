@@ -15,7 +15,7 @@ Cho $M_1$ và $M_2$ là hai matroid trên $E$, và cho $I$ là một tập độ
 - cung $y \to x$ nếu $I - y + x$ độc lập trong $M_1$;
 - cung $x \to y$ nếu $I - y + x$ độc lập trong $M_2$.
 
-Các *phần tử xuất phát* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_1$. Các *phần tử đích* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_2$. Vậy một đường đi từ một phần tử xuất phát đến một phần tử đích lần lượt đi vào $I$ rồi ra khỏi $I$. Phần tử đầu và phần tử cuối không thuộc $I$. @fig:mati-exchange cho thấy đồ thị này trong ví dụ mở đầu.
+Các *phần tử xuất phát* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_1$. Các *phần tử đích* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_2$. Vậy một đường đi từ một phần tử xuất phát đến một phần tử đích luân phiên đi vào $I$ và đi ra khỏi $I$. Phần tử đầu và phần tử cuối không thuộc $I$. @fig:mati-exchange cho thấy đồ thị này trong ví dụ mở đầu.
 
 ::: figure fig:mati-exchange {fig=c7-mati-exchange width=0.98}
 Đồ thị trao đổi của $I = \{a, b, c, d\}$ trong đồ thị mở đầu. Hàng trên là $I$. (a) Các cung của matroid thứ nhất: các phép trao đổi này cho một rừng. (b) Các cung của matroid thứ hai: các phép trao đổi này cho các màu khác nhau. Các cung được tô màu là đường đi $g, d, f, a, e, b, h$. Phần tử xuất phát $g$ và phần tử đích $h$ được tô đặc, và phần tử xuất phát còn lại là $i$.
@@ -66,7 +66,7 @@ Bây giờ ta thêm $x_m$. Không $x_i$ nào với $i < m$ là phần tử đíc
 ## Thuật toán và chứng chỉ của nó
 
 ::: algorithm alg:mati-intersection (Giao của hai matroid)
-**Đầu vào.** Hai matroid $M_1$, $M_2$ trên $E$, được cho qua các câu trả lời cho câu hỏi: tập này có độc lập không?
+**Đầu vào.** Hai matroid $M_1$, $M_2$ trên $E$. Ta chỉ biết chúng qua các câu trả lời của câu hỏi: tập này có độc lập không?
 
 **Đầu ra.** Một tập độc lập chung lớn nhất $I$, và một tập $S$ với $\lvert I \rvert = r_1(S) + r_2(E \setminus S)$.
 

@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Sáu ngôi làng muốn có một mạng đường xe đạp. Có thể làm chín con đường, và năm công ty nhận xây chúng. Mỗi con đường thuộc về một công ty. Hội đồng của các làng có hai quy tắc. Các con đường phải nối tất cả các làng, và số con đường phải ít nhất có thể. Và mỗi công ty được xây nhiều nhất một con đường, để không ai nói được rằng một công ty nhận quá nhiều việc. Hai quy tắc này có thể cùng được giữ không? @fig:mati-opening cho thấy các con đường. Số ghi trên một con đường là công ty của nó.
+Sáu ngôi làng muốn có một mạng đường xe đạp. Có thể làm chín con đường, và năm công ty nhận xây chúng. Mỗi con đường thuộc về một công ty. Hội đồng của các làng có hai quy tắc. Các con đường phải nối tất cả các làng, và số con đường phải nhỏ nhất có thể. Và mỗi công ty được xây nhiều nhất một con đường, để không ai nói được rằng một công ty nhận quá nhiều việc. Hai quy tắc này có thể cùng được giữ không? @fig:mati-opening cho thấy các con đường. Số ghi trên một con đường là công ty của nó.
 
 ::: figure fig:mati-opening {fig=c7-mati-opening width=0.95}
 Sáu ngôi làng, chín con đường có thể làm từ a đến i, và công ty của mỗi con đường. Bên trái, các con đường đậm a, b, c, d được chọn lần lượt, và không thêm được con đường thứ năm nào. Bên phải, các con đường đậm c, e, f, g, h nối tất cả các làng, và mỗi công ty trong năm công ty xây một con đường.
 :::
 
-Các tập con đường không có chu trình và các tập con đường của những công ty khác nhau đều là các tập “tốt” thuộc một loại quen thuộc. Mỗi loại tạo thành một *matroid*, và với một matroid thì thuật toán tham lam luôn thành công. Với cả hai quy tắc cùng một lúc, nó có thể bị kẹt, như hình bên trái cho thấy. Đây là chỗ cần một ý tưởng mới: không phải một lựa chọn đầu tiên tốt hơn, mà là một chuỗi các phép trao đổi để sửa lại lựa chọn. Ở đây, chuỗi này trả lại ba con đường và thêm bốn con đường.
+Một tập gồm các con đường không tạo thành chu trình và một tập gồm các con đường của những công ty khác nhau đều là các tập “tốt” thuộc một loại quen thuộc. Mỗi loại tạo thành một *matroid*, và với một matroid thì thuật toán tham lam luôn thành công. Với cả hai quy tắc cùng một lúc, nó có thể bị kẹt, như hình bên trái cho thấy. Đây là chỗ cần một ý tưởng mới: không phải một lựa chọn đầu tiên tốt hơn, mà là một chuỗi các phép trao đổi để sửa lại lựa chọn. Ở đây, chuỗi này trả lại ba con đường và thêm bốn con đường.
 
 Cùng phương pháp ấy giải được những bài toán thoạt nhìn thì khác. Nó tìm các cặp ghép trong một đồ thị hai phía. Nó xếp các cây khung vào một đồ thị, và nó phủ một đồ thị bằng các rừng. Và mỗi lần dừng, nó đưa ra một chứng chỉ nhỏ, chứng minh rằng không có nghiệm nào lớn hơn.
 

@@ -18,7 +18,7 @@ type Matroid interface {
 }
 ```
 
-Với chương trình của chúng ta, một kiểu có hai phương thức này là một matroid. Các câu trả lời có thể đến từ một đồ thị, từ các màu, từ một ma trận hoặc từ một thuật toán khác. Hàm `Intersect` không bao giờ nhìn vào bên trong. Vẫn là một đoạn mã ấy cho các con đường xe đạp, cho một đồ thị hai phía và cho hợp của các matroid. Ta phải bảo đảm rằng các câu trả lời thuộc về một matroid. Nếu không, kết quả có thể sai, và chương trình không nhận ra điều đó.
+Với chương trình của chúng ta, một kiểu có hai phương thức này là một matroid. Các câu trả lời có thể đến từ một đồ thị, từ các màu, từ một ma trận hoặc từ một thuật toán khác. Hàm `Intersect` không bao giờ nhìn vào bên trong. Cùng một đoạn mã ấy dùng được cho các con đường xe đạp, cho một đồ thị hai phía và cho hợp của các matroid. Ta phải bảo đảm rằng các câu trả lời đúng là của một matroid. Nếu không, kết quả có thể sai, và chương trình không nhận ra điều đó.
 
 Thời gian được đo bằng số câu hỏi. Theo @thm:mati-algorithm, số này là $O(r^2 \lvert E \rvert)$, và phần việc còn lại thì nhỏ khi so với nó. Ta đếm xem điều gì xảy ra với các đồ thị ngẫu nhiên. Mỗi đồ thị có $n$ đỉnh, và mỗi cạnh nhận ngẫu nhiên một trong $n - 1$ màu. Các số trong bảng là trung bình trên 20 đồ thị, riêng đường đi dài nhất là giá trị lớn nhất. Ta bắt đầu với tập rỗng.
 
@@ -80,11 +80,11 @@ Ranh giới này cũng hiện ra trong các con số. Giả sử không có tr�
 
 ## Bài toán chẵn lẻ trên matroid
 
-Còn một bài toán nữa nằm ở ranh giới. Trong một đồ thị không có khuyên, một cặp ghép là một tập cạnh, và mỗi cạnh mang theo hai đầu của nó. Trong một bài toán giao, mỗi phần tử phải tốt hai lần. [Bài toán chẵn lẻ trên matroid]{.idx} (matroid parity problem) chứa cả hai. Cho một matroid và một phân hoạch các phần tử của nó thành các cặp. Hãy tìm nhiều cặp nhất có thể sao cho hợp của các cặp độc lập.
+Còn một bài toán nữa nằm ở ranh giới. Trong một đồ thị không có khuyên, một cặp ghép là một tập cạnh, và mỗi cạnh mang theo hai đầu của nó. Trong một bài toán giao, mỗi phần tử phải tốt đối với cả hai matroid. [Bài toán chẵn lẻ trên matroid]{.idx} (matroid parity problem) chứa cả hai loại bài toán này. Cho một matroid và một phân hoạch các phần tử của nó thành các cặp. Hãy tìm nhiều cặp nhất có thể sao cho hợp của các cặp độc lập.
 
 Với hai matroid $M_1$ và $M_2$ trên $E$, lấy hai bản sao $e'$ và $e''$ của mỗi phần tử. Gọi một tập là độc lập nếu các phần tử $e'$ của nó độc lập trong $M_1$ và các phần tử $e''$ của nó độc lập trong $M_2$. Với các cặp $\{e', e''\}$, đây là bài toán giao của hai matroid. Với một cặp ghép trong một đồ thị, lấy cặp $\{(e, u), (e, v)\}$ cho mỗi cạnh $e = uv$, và một matroid phân hoạch trong đó mỗi đỉnh được xuất hiện một lần.
 
-Lovász nghiên cứu bài toán này vào năm 1980 [@lovasz1980]. Trong trường hợp tổng quát, không thuật toán nào giải được nó với số câu hỏi đa thức về tính độc lập. Nhưng nếu matroid được cho bằng các vectơ, ông đã tìm ra một công thức cho giá trị lớn nhất và một thuật toán chạy trong thời gian đa thức. Với dạng có trọng số, cũng cho các vectơ, mãi về sau Iwata và Kobayashi mới đưa ra một thuật toán chạy trong thời gian đa thức [@iwatakobayashi2021]. Chỉ một câu hỏi ấy là quá yếu cho nhiều việc khác. Jensen và Korte đã chứng minh, với nhiều tính chất của matroid, rằng không thuật toán nào quyết định được chúng với số câu hỏi đa thức [@jensenkorte1982].
+Lovász nghiên cứu bài toán này vào năm 1980 [@lovasz1980]. Trong trường hợp tổng quát, không thuật toán nào giải được nó mà số câu hỏi về tính độc lập bị chặn bởi một đa thức. Nhưng nếu matroid được cho bằng các vectơ, ông đã tìm ra một công thức cho giá trị lớn nhất và một thuật toán chạy trong thời gian đa thức. Với dạng có trọng số, cũng cho các vectơ, mãi về sau Iwata và Kobayashi mới đưa ra một thuật toán chạy trong thời gian đa thức [@iwatakobayashi2021]. Chỉ một câu hỏi ấy là quá yếu cho nhiều việc khác. Jensen và Korte đã chứng minh, với nhiều tính chất của matroid, rằng không thuật toán nào quyết định được chúng mà số câu hỏi bị chặn bởi một đa thức [@jensenkorte1982].
 
 ::: check chk:mati-computing
 1. Mô tả bằng lời phương thức `Independent` cho matroid đều $U_{k,n}$. Một câu hỏi cần bao nhiêu bước?

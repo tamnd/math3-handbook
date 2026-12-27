@@ -1,7 +1,7 @@
 ---
 title: "Bài toán giao có trọng số"
 source: content/C7-combinatorial-optimization/08-matroids/08-mati-weighted.md
-source_hash: "06f5e7cb"
+source_hash: "f139040f"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Hệ @eq:mati-two-systems là nguyên đối ngẫu hoàn toàn. Các nghiệm c
 Ý tưởng là thay một nghiệm đối ngẫu bằng một nghiệm chỉ dùng hai xích tập hợp. Khi đó ma trận là unimodular hoàn toàn. @fig:mati-chain cho thấy một phép thay như vậy.
 
 ::: figure fig:mati-chain {fig=c7-mati-chain width=0.95}
-Hai nghiệm đối ngẫu cho đồ thị của bảng và hạng $r_1$ của nó. (a) Các tập $S = \{a, b, c\}$ và $T = \{c, d, e\}$ chồng chéo nhau. Chúng có các hệ số 2 và 3, và giá trị là $2 \cdot 2 + 3 \cdot 2 = 10$. (b) Xích $S \cap T \subset T \subset S \cup T$ với các hệ số 2, 1, 2 cho mỗi cạnh cùng một tổng như trước, và giá trị là $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 = 10$.
+Hai nghiệm đối ngẫu cho đồ thị của bảng và hạng $r_1$ của nó, với các trọng số mới 2, 2, 5, 3, 3 cho $a, b, c, d, e$. (a) Các tập $S = \{a, b, c\}$ và $T = \{c, d, e\}$ chồng chéo nhau. Chúng có các hệ số 2 và 3, và giá trị là $2 \cdot 2 + 3 \cdot 2 = 10$. (b) Xích $S \cap T \subset T \subset S \cup T$ với các hệ số 2, 1, 2 cho mỗi cạnh cùng một tổng như trước, và giá trị là $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 = 10$.
 :::
 
 ::: proof
@@ -66,7 +66,7 @@ Cho $M_1$ và $M_2$ là hai matroid trên $E$ có một cơ sở chung, và cho 
 ::: proof
 Giả sử có phép tách như vậy, và gọi $B'$ là một cơ sở chung. Khi đó $w(B') = w_1(B') + w_2(B') \le w_1(B) + w_2(B) = w(B)$.
 
-Ngược lại, gọi $B$ là một cơ sở chung nặng nhất. Đặt $K = \sum_e \lvert w(e) \rvert$, và cộng vào mọi trọng số số $t = 2K + 1$, được làm tròn lên thành một số nguyên. Gọi $w'$ là các trọng số mới, và gọi $r$ là kích thước của một cơ sở. Bây giờ một cơ sở chung có trọng số ít nhất bằng $rt - K$, và một tập độc lập chung nhỏ hơn có trọng số nhiều nhất bằng $(r - 1)t + K$, nhỏ hơn số trên. Vậy $B$ là một tập độc lập chung nặng nhất đối với $w'$. Theo @thm:mati-intersection-polytope, $\chi^B$ là một nghiệm tối ưu của bài toán $\max w'x$ trên @eq:mati-two-systems. Gọi $(y^1, y^2)$ là một nghiệm đối ngẫu tối ưu, có các giá trị nguyên nếu $w$ có các giá trị nguyên. Đặt
+Ngược lại, gọi $B$ là một cơ sở chung nặng nhất. Đặt $K = \sum_e \lvert w(e) \rvert$, và cộng số $t = 2K + 1$, làm tròn lên thành một số nguyên, vào mọi trọng số. Gọi $w'$ là các trọng số mới, và gọi $r$ là kích thước của một cơ sở. Bây giờ một cơ sở chung có trọng số ít nhất bằng $rt - K$, và một tập độc lập chung nhỏ hơn có trọng số nhiều nhất bằng $(r - 1)t + K$, nhỏ hơn số trên. Vậy $B$ là một tập độc lập chung nặng nhất đối với $w'$. Theo @thm:mati-intersection-polytope, $\chi^B$ là một nghiệm tối ưu của bài toán $\max w'x$ trên @eq:mati-two-systems. Gọi $(y^1, y^2)$ là một nghiệm đối ngẫu tối ưu, có các giá trị nguyên nếu $w$ có các giá trị nguyên. Đặt
 $$ w_1(e) = \sum_{S \ni e} y^1_S , \qquad w_2 = w' - w_1 . $$
 
 *Matroid thứ nhất.* Với mỗi cơ sở $B'$ của $M_1$, ta có $w_1(B') = \sum_S y^1_S \lvert B' \cap S \rvert \le \sum_S y^1_S \, r_1(S)$. Với $B$ thì dấu bằng xảy ra, vì $\lvert B \cap S \rvert = r_1(S)$ với mỗi $S$ có $y^1_S > 0$ (@prop:pldy-slackness).

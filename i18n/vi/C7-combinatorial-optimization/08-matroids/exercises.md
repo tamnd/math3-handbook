@@ -15,7 +15,7 @@ Cho $M$ là matroid của một chu trình có $n \ge 2$ cạnh. Tìm các cơ s
 :::
 
 ::: exercise exr:mati-not-a-matroid {level=1}
-Một đường đi có ba cạnh $a, b, c$ theo thứ tự này. Gọi một tập cạnh là độc lập nếu nó là một cặp ghép. Chứng minh rằng đây không phải là một matroid. Cho các trọng số để thuật toán tham lam thất bại, và viết họ tập này thành các tập độc lập chung của hai matroid phân hoạch.
+Một đường đi có ba cạnh $a, b, c$ theo thứ tự này. Gọi một tập cạnh là độc lập nếu nó là một cặp ghép. Chứng minh rằng đây không phải là một matroid. Tìm các trọng số khiến thuật toán tham lam thất bại, và viết họ tập này thành các tập độc lập chung của hai matroid phân hoạch.
 :::
 
 ::: exercise exr:mati-arboricity-k7 {level=1}
@@ -61,7 +61,7 @@ Cho $G$ là một đồ thị $2k$-liên thông cạnh. Chứng minh rằng $G$ 
 :::
 
 ::: exercise exr:mati-shannon {level=3 source=lehman1964}
-Hai người chơi, Cắt và Nối, chơi trên một đồ thị liên thông có ít nhất hai đỉnh. Họ lần lượt đi, và Cắt đi trước. Cắt bỏ một cạnh chưa được cố định. Nối cố định một cạnh, và về sau không ai được bỏ cạnh đó. Nối thắng nếu cuối cùng các cạnh đã cố định chứa một cây khung. Chứng minh rằng Nối có một chiến lược thắng khi và chỉ khi đồ thị có hai cây khung không có cạnh chung.
+Hai người chơi, Cắt và Nối, chơi trên một đồ thị liên thông có ít nhất hai đỉnh. Họ lần lượt đi, và Cắt đi trước. Cắt xóa một cạnh chưa được cố định. Nối cố định một cạnh, và về sau không ai được xóa cạnh đó. Nối thắng nếu cuối cùng các cạnh đã cố định chứa một cây khung. Chứng minh rằng Nối có một chiến lược thắng khi và chỉ khi đồ thị có hai cây khung không có cạnh chung.
 :::
 
 ::: exercise exr:mati-base-exchange-edges {level=3}
@@ -80,7 +80,7 @@ Bài tập này chứng minh rằng thuật toán của Mục 8.8 là đúng. Ch
 
 1. Chứng minh rằng các độ dài này không âm. Với một đường đi từ một phần tử xuất phát $x_0$ đến một phần tử đích $x_m$, hãy cộng $-w_1(x_0) - w_2(x_m)$ vào tổng độ dài các cung của nó. Chứng minh rằng bạn được độ dài của Mục 8.8.
 2. Gọi $d(e)$ là giá trị nhỏ nhất, trên mọi đường đi từ một phần tử xuất phát $x_0$ đến $e$, của $-w_1(x_0)$ cộng với tổng độ dài các cung. Nếu không có đường đi nào, lấy $d(e)$ là một số lớn. Đặt $w_1' = w_1 + d$ và $w_2' = w_2 - d$. Chứng minh rằng $w_1'(x) \le w_1'(y)$ với mỗi cung $y \to x$ và $w_2'(x) \le w_2'(y)$ với mỗi cung $x \to y$, và dấu bằng xảy ra trên đường đi của thuật toán.
-3. Giả sử tới được một phần tử đích. Chứng minh rằng $w_1'(x) \le 0$ với mỗi phần tử xuất phát $x$, và $w_1'(y) \ge 0$ với mỗi $y \in I$. Từ đó kết luận rằng không có tập độc lập nào của $M_1$ có trọng số $w_1'$ lớn hơn $I$. Phát biểu tương ứng cho $M_2$ là gì?
+3. Giả sử tới được một phần tử đích. Chứng minh rằng $w_1'(x) \le 0$ với mỗi phần tử xuất phát $x$, và $w_1'(y) \ge 0$ với mỗi $y \in I$. Từ đó kết luận rằng không có tập độc lập nào của $M_1$ có trọng số $w_1'$ lớn hơn trọng số $w_1'$ của $I$. Phát biểu tương ứng cho $M_2$ là gì?
 4. Giả sử đường đi có độ dài nhỏ nhất, và có ít cung nhất trong số các đường đi như vậy. Dùng @lem:mati-exchange để chứng minh rằng $I'$ độc lập trong cả hai matroid.
 5. Chứng minh rằng $I'$ là một tập nặng nhất trong các tập độc lập chung có $k + 1$ phần tử, và $w_1'$ cùng $w_2'$ chứng minh điều đó.
 :::

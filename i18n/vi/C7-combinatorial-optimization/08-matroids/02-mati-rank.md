@@ -44,7 +44,7 @@ $$ r(S) + r(T) \ge \lvert B \cap S \rvert + \lvert B \cap T \rvert = \lvert B \r
 Ta cũng đã thấy rằng các tập độc lập là các tập có $r(S) = \lvert S \rvert$. Vậy matroid có hàm hạng này là duy nhất. Chiều ngược lại, tức là ba tính chất này cho một matroid, là @exr:mati-rank-to-independent. Trước đó, ta chỉ dùng chiều được chứng minh ở đây.
 :::
 
-Một hàm có tính chất thứ ba được gọi là *dưới môđun* (submodular). Dấu bằng có thể xảy ra, và bất đẳng thức ngặt cũng vậy. Trong đồ thị mở đầu, lấy $S = \{b, c\}$ và $T = \{b, h\}$. Khi đó $r(S \cup T) + r(S \cap T) = 2 + 1$ và $r(S) + r(T) = 2 + 2$, vì $b, c, h$ tạo thành một chu trình. Đặt cạnh nhau, hai tập này không cho thêm được gì mới.
+Một hàm có tính chất thứ ba được gọi là *dưới môđun* (submodular). Dấu bằng có thể xảy ra, và bất đẳng thức ngặt cũng vậy. Trong đồ thị mở đầu, lấy $S = \{b, c\}$ và $T = \{b, h\}$. Khi đó $r(S \cup T) + r(S \cap T) = 2 + 1$ và $r(S) + r(T) = 2 + 2$, vì $b, c, h$ tạo thành một chu trình. Gộp hai tập này lại cũng không được thêm gì mới.
 
 ::: pitfall pit:mati-maximal (Với hai matroid, tối đại không phải là lớn nhất)
 Trong một matroid, mỗi tập con độc lập tối đại của $S$ là một tập con độc lập lớn nhất. Với hai matroid, điều này sai. Tập $\{a, b, c, d\}$ của Mục 8.1 là một tập độc lập chung tối đại, và $\{c, e, f, g, h\}$ thì lớn hơn.
@@ -79,7 +79,7 @@ Nếu $e$ là một phần tử khuyên, thì $C = \{e\}$, và không thể trao
 @fig:mati-rank cho thấy một matroid thuộc mỗi loại mà ta dùng, cùng với một mạch.
 
 ::: figure fig:mati-rank {fig=c7-mati-rank width=0.98}
-Bốn matroid, và trong mỗi matroid có một mạch được tô màu. (a) Các cạnh của một đồ thị: một chu trình. (b) Các vectơ trong mặt phẳng: ba vectơ, trong đó không có hai vectơ nào song song. (c) Một phân hoạch của năm phần tử thành hai lớp với các giới hạn 2 và 1: ba phần tử của lớp thứ nhất. (d) Một đồ thị hai phía: các đỉnh 1, 2, 3 chỉ có hai đỉnh kề, và có thể ghép cặp hai đỉnh bất kỳ trong ba đỉnh đó.
+Bốn matroid, và trong mỗi matroid có một mạch được tô màu. (a) Các cạnh của một đồ thị: một chu trình. (b) Các vectơ trong mặt phẳng: ba vectơ, trong đó không có hai vectơ nào song song. (c) Một phân hoạch của năm phần tử thành hai lớp với các giới hạn 2 và 1: ba phần tử của lớp thứ nhất. (d) Một đồ thị hai phía: các đỉnh 1, 2, 3 chỉ có hai đỉnh kề, và với hai đỉnh bất kỳ trong ba đỉnh đó, có một cặp ghép phủ cả hai.
 :::
 
 *Đồ thị* và *vectơ* thì ta đã biết từ D12. Với các vectơ, tiên đề trao đổi là bổ đề trao đổi của A1 (@thm:exchange). Các màu của Mục 8.1 cho loại thứ ba.

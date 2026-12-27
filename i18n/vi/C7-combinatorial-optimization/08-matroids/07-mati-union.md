@@ -84,7 +84,7 @@ và $E$ là hợp của $k$ rừng theo @cor:mati-pack-cover.
 Gọi các đỉnh của chu trình ngoài là $1, \dots, 5$ và các đỉnh của ngôi sao trong là $1', \dots, 5'$. Các cạnh là các cạnh ngoài $12, 23, 34, 45, 51$, năm nan hoa $ii'$, và các cạnh trong $1'3', 2'4', 3'5', 4'1', 5'2'$. Tập $U$ gồm mọi đỉnh cho $\lceil 15 / 9 \rceil = 2$, nên một rừng là không đủ. Hai rừng thì đủ. Rừng thứ nhất là một cây khung: năm nan hoa, đường đi $1, 2, 3, 4$ và cạnh $5'2'$. Sáu cạnh còn lại là đường đi $4, 5, 1$ và đường đi $2', 4', 1', 3', 5'$. Vậy số rừng phủ là 2. Theo @thm:mati-tree-packing với mười lớp, không có hai cây khung không có cạnh chung, vì $15 < 18$.
 :::
 
-Số rừng cho biết khá rõ phần dày nhất của một đồ thị dày đến mức nào. Một đồ thị có thể có ít cạnh nói chung mà vẫn có số rừng phủ lớn, nếu một tập $U$ nhỏ chứa phần lớn các cạnh. Mỗi đồ thị phẳng không có khuyên và không có cạnh song song có số rừng phủ không quá 3, vì $\lvert E[U] \rvert \le 3 \lvert U \rvert - 6$ với $\lvert U \rvert \ge 3$.
+Số rừng cho biết khá rõ phần dày nhất của một đồ thị dày đến mức nào. Tổng số cạnh của một đồ thị có thể nhỏ mà số rừng phủ của nó vẫn lớn, nếu một tập $U$ nhỏ chứa phần lớn các cạnh. Mỗi đồ thị phẳng không có khuyên và không có cạnh song song có số rừng phủ không quá 3, vì $\lvert E[U] \rvert \le 3 \lvert U \rvert - 6$ với $\lvert U \rvert \ge 3$.
 
 Chứng minh của định lý về hợp cũng là một thuật toán. Ta chạy @alg:mati-intersection trên $k \lvert E \rvert$ cặp. Kết quả là $k$ tập rời nhau có hợp lớn nhất, và tập $T$ của công thức. Với các đồ thị, $T$ cho phân hoạch loại trừ khả năng có nhiều cây hơn. Mục 8.9 trình bày chương trình.
 

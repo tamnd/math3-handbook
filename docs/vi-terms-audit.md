@@ -6185,7 +6185,7 @@ Words from the pages of Chapter 8, for the later chapters:
 | rank (of a set); rank (of a matrix) | hạng của tập; hạng của ma trận |
 | loop; coloop; parallel elements | phần tử khuyên; phần tử đối khuyên; phần tử song song |
 | co-independent | đối độc lập |
-| maximal, minimal (under inclusion); largest, smallest | tối đại, tối tiểu; lớn nhất, nhỏ nhất |
+| maximal, minimal (under inclusion); largest, smallest. A minimal face stays mặt cực tiểu, as in Chapter 2 | tối đại, tối tiểu; lớn nhất, nhỏ nhất |
 | submodular | dưới môđun, with the English word in brackets at the first use |
 | class, limit (of a partition matroid) | lớp, giới hạn |
 | transversal matroid | matroid ngang, with the English words in brackets at the first use |
