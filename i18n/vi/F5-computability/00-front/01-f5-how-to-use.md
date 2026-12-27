@@ -1,12 +1,12 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F5-computability/00-front/01-f5-how-to-use.md
-source_hash: "b84e3c9e"
+source_hash: "b7c46a86"
 translator: agent
 reviewed_by: ""
 ---
 
-Có chương trình nào đọc một chương trình bất kỳ và cho biết nó có dừng hay không? Có phương pháp nào nhận một phương trình bất kỳ như $x^3 + y^3 + z^3 = 33$ và cho biết nó có nghiệm nguyên hay không? Có máy nào đọc một câu của số học và cho biết nó có đúng hay không? Câu trả lời cho cả ba câu hỏi là không, và cuốn sách này chứng minh điều đó. Để chứng minh rằng không có thuật toán nào, trước hết ta cần một định nghĩa chính xác của thuật toán. F2 Logic đã dùng các từ “tính được”, “quyết định được” và “liệt kê được” với nghĩa thông thường của chúng, và đã phát biểu một số định lý về chúng mà không chứng minh. Cuốn sách này làm cho các từ đó trở nên chính xác, chứng minh các định lý đó, và đi tiếp tới các giới hạn của tính toán. @fig:f5-chapter-graph cho thấy bốn phần của cuốn sách, các chương trong mỗi phần, và cách các phần phụ thuộc vào nhau.
+Có chương trình nào đọc một chương trình bất kỳ và cho biết nó có dừng hay không? Có phương pháp nào nhận một phương trình bất kỳ như $x^3 + y^3 + z^3 = 33$ và cho biết nó có nghiệm nguyên hay không? Có máy nào đọc một câu của số học và cho biết nó có đúng hay không? Câu trả lời cho cả ba câu hỏi là không, và cuốn sách này chứng minh điều đó. Để chứng minh rằng không có thuật toán nào, trước hết ta cần một định nghĩa chính xác của thuật toán. F2 Logic đã dùng các từ “tính được”, “quyết định được” và “liệt kê được” với nghĩa thông thường của chúng, và đã phát biểu một số định lý về chúng mà không chứng minh. Cuốn sách này làm cho các từ đó trở nên chính xác, chứng minh phần lớn các định lý đó, và đi tiếp tới các giới hạn của tính toán. @fig:f5-chapter-graph cho thấy bốn phần của cuốn sách, các chương trong mỗi phần, và cách các phần phụ thuộc vào nhau.
 
 ::: figure fig:f5-chapter-graph {fig=f5-front-chapter-graph width=0.95}
 Bốn phần của cuốn sách này và các chương trong mỗi phần. Một mũi tên từ một phần tới một phần khác nói rằng phần thứ hai dùng phần thứ nhất. Một mũi tên suy ra được từ một chuỗi các mũi tên khác thì không được vẽ, nên các phần tạo thành một chuỗi. Phần I, được tô bóng, chứa các mô hình tính toán mà mọi phần sau đều dùng. Phần cốt lõi của cuốn sách là các Chương 1 đến 4 và 6 đến 8.
@@ -73,9 +73,9 @@ Một hàm bộ phận từ $\mathbb{N}$ tới $\mathbb{N}$ được viết là 
 
 Phần I, các Chương 1 đến 5, nói về các mô hình tính toán. Chương 1 định nghĩa máy thanh ghi, các hàm tính được và các tập quyết định được, và chỉ ra cách các số mã hóa các xâu và các danh sách. Chương 2 định nghĩa máy Turing và chứng minh rằng nó tính cùng các hàm như máy thanh ghi. Chương 3 nghiên cứu các hàm đệ quy nguyên thủy, các hàm luôn dừng, và hàm Ackermann-Péter, hàm tính được nhưng không đệ quy nguyên thủy. Chương 4 thêm phép tìm kiếm không bị chặn, chứng minh rằng các hàm đệ quy bộ phận chính là các hàm tính được, và bàn về luận đề Church-Turing. Chương 5 là phép tính λ, một mô hình tính toán không có máy nào cả.
 
-Phần II, các Chương 6 đến 8, nói về tính không quyết định được. Chương 6 dựng một chương trình vạn năng và chứng minh rằng bài toán dừng là không quyết định được. Chương 7 so sánh các bài toán bằng các phép quy dẫn, chứng minh định lý Rice, và tìm ra các bài toán không quyết định được về quân domino, từ, phép lát và logic bậc nhất. Chương 8 nghiên cứu các tập liệt kê được bằng thuật toán và chứng minh định lý đệ quy Kleene.
+Phần II, các Chương 6 đến 8, nói về tính không quyết định được. Chương 6 dựng một chương trình vạn năng và chứng minh rằng bài toán dừng là không quyết định được. Chương 7 so sánh các bài toán bằng các phép quy dẫn, chứng minh định lý Rice, và tìm ra các bài toán không quyết định được về quân domino, từ và logic bậc nhất. Nó cũng phát biểu, không chứng minh, rằng bài toán lát mặt phẳng không quyết định được. Chương 8 nghiên cứu các tập liệt kê được bằng thuật toán và chứng minh định lý đệ quy Kleene.
 
-Phần III, các Chương 9 đến 11, nói về logic và phân cấp của các bài toán không giải được. Chương 9 chứng minh các định lý bất toàn của Gödel từ bài toán dừng, và cùng với chúng là các định lý mà F2 đã phát biểu không chứng minh. Chương 10 xếp hạng các tập theo các lượng từ định nghĩa chúng và theo các lời sấm quyết định chúng. Chương 11 nghiên cứu các bậc không giải được và giải bài toán Post bằng phương pháp ưu tiên.
+Phần III, các Chương 9 đến 11, nói về logic và phân cấp của các bài toán không giải được. Chương 9 chứng minh các định lý bất toàn của Gödel từ bài toán dừng. Với định lý thứ hai, nó lấy hai trong số các điều kiện suy dẫn được từ tài liệu. Nó cũng chứng minh định lý biểu diễn và định lý Tennenbaum, những định lý mà F2 đã phát biểu không chứng minh. Chương 10 xếp hạng các tập theo các lượng từ định nghĩa chúng và theo các lời sấm quyết định chúng. Chương 11 nghiên cứu các bậc không giải được và giải bài toán Post bằng phương pháp ưu tiên.
 
 Phần IV, các Chương 12 đến 14, áp dụng lý thuyết. Chương 12 đo lượng thông tin trong một xâu bằng mô tả ngắn nhất của nó. Chương 13 chứng minh rằng bài toán thứ mười của Hilbert không có thuật toán, cột mốc của cuốn sách. Chương 14 đếm các bước của một phép tính và xây cây cầu tới các lớp P và NP và tới định lý Cook-Levin.
 

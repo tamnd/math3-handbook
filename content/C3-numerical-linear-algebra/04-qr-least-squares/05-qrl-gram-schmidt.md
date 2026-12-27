@@ -63,6 +63,7 @@ So the $\hat{R}$ of modified Gram-Schmidt is backward stable, by @thm:qrl-househ
 
 ::: theorem thm:qrl-mgs-orthogonality (Loss of orthogonality of Gram-Schmidt) {lean="none: the rounding model is an assumption about the hardware, as in A2, and the constants are only quoted from the literature"}
 Let $A \in \mathbb{R}^{m \times n}$ have full column rank and $\kappa = \kappa_2(A)$, and let $c_1$ and $c_2$ denote constants that depend only on $m$ and $n$. Under @eq:bks-model:
+
 1. If $c_1 u \kappa < 1$, modified Gram-Schmidt computes $\hat{Q}$ with $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa / (1 - c_1 u \kappa)$ [@bjorck1967; @bjorckpaige1992].
 2. If $c_1 u \kappa^{2} < 1$, classical Gram-Schmidt computes $\hat{Q}$ with $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u \kappa^{2}$ [@giraud2005].
 3. If $c_1 u \kappa < 1$, classical Gram-Schmidt run twice computes $\hat{Q}$ with $\lVert I - \hat{Q}^{\mathsf T} \hat{Q} \rVert_2 \le c_2 u$ [@giraud2005b].

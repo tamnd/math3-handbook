@@ -1,0 +1,9 @@
+# The labels of figs/C7/c7-pldy-table.py in Vietnamese.
+'primal (max)': 'gốc (max)'
+'dual (min)': 'đối ngẫu (min)'
+'$y_i \text{ free}$': '$y_i \text{ tự do}$'
+'$x_j \text{ free}$': '$x_j \text{ tự do}$'
+'(a)~rows of the primal': '(a)~các hàng của bài toán gốc'
+'(b)~unknowns of the primal': '(b)~các ẩn của bài toán gốc'
+alt:
+  c7-pldy-table: 'Hai bảng có hai cột, gốc (max) và đối ngẫu (min). Bảng bên trái: hàng a_i x không quá b_i đi với y_i không âm, phương trình a_i x = b_i đi với y_i tự do, hàng a_i x ít nhất b_i đi với y_i không dương. Bảng bên phải: x_j không âm đi với yA_j ít nhất c_j, x_j tự do đi với phương trình yA_j = c_j, x_j không dương đi với yA_j không quá c_j.'

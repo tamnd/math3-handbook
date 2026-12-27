@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/12-matchings/solutions.md
-source_hash: "a2e0c3e6"
+source_hash: "53b70051"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:match-bipartite-compute
-1. và 2. Một lần chạy 2000 đồ thị cho mỗi $c$ cho các tần suất $0.336$, $0.523$, $0.688$ và $0.805$. Các giới hạn $e^{-2 e^{-c}}$ là $0.297$, $0.479$, $0.640$ và $0.763$. Các tần suất lớn hơn một chút, vì $n = 100$ còn xa giới hạn.
+1 và 2. Một lần chạy 2000 đồ thị cho mỗi $c$ cho các tần suất $0.336$, $0.523$, $0.688$ và $0.805$. Các giới hạn $e^{-2 e^{-c}}$ là $0.297$, $0.479$, $0.640$ và $0.763$. Các tần suất lớn hơn một chút, vì $n = 100$ còn xa giới hạn.
+
 3. Tần suất của các đồ thị không có đỉnh bậc 0 là $0.376$, $0.546$, $0.701$ và $0.809$. Một đỉnh bậc 0 làm cho không thể có cặp ghép hoàn hảo, và phần lớn các đồ thị không có cặp ghép hoàn hảo đều có một đỉnh như vậy. Điều này gợi ý rằng các đỉnh cô lập là trở ngại chính trong một đồ thị ngẫu nhiên, và Erdős và Rényi đã chứng minh rằng điều đó đúng khi $n$ lớn.
 :::
 

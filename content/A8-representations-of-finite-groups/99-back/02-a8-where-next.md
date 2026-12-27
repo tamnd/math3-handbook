@@ -22,7 +22,7 @@ The largest sporadic simple group, the Monster, has an irreducible representatio
 
 ## Alongside this book
 
-A5 Galois Theory treats finite fields, cyclotomic fields and the characters of Artin's independence theorem, which the link sections of Chapters 3, 6 and 7 named. Its Galois groups give the usual proof of the lemma on averages of roots of unity of Section 7.4. D2 Combinatorics treats semistandard tableaux and the RSK correspondence, which give a second proof of $\sum (f^\lambda)^2 = n!$ of Chapter 9. Later, A26 Representations of Finite Groups of Lie Type continues the characters of $\mathrm{GL}_2$ over a finite field of Chapter 6 to all groups of Lie type, by the method of Deligne and Lusztig.
+A5 Galois Theory treats finite fields, cyclotomic fields and the characters of Artin's independence theorem, which the link sections of Chapters 3, 6 and 7 named. Its Galois groups give the usual proof of the lemma on averages of roots of unity of Section 7.4. D2 Combinatorics counts the semistandard tableaux of Section 9.8 by a determinant. The RSK correspondence of D6 gives a second proof of $\sum (f^\lambda)^2 = n!$ of Chapter 9. Later, A26 Representations of Finite Groups of Lie Type continues the characters of $\mathrm{GL}_2$ over a finite field of Chapter 6 to all groups of Lie type, by the method of Deligne and Lusztig.
 
 ## Books
 

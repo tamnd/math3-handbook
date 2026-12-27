@@ -1,7 +1,7 @@
 ---
 title: Mã hóa
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: "4cfa18a0"
+source_hash: "dd29ec03"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,7 @@ F2 đã mã hóa dãy $(a_1, \dots, a_k)$ bằng số $p_1^{a_1 + 1} \cdots p_k^
 ::: theorem thm:rgm-sequence-coding (Mã hóa dãy) {lean="none: chứng minh cần phép ghép cặp tính được, mà thư viện này chưa phát biểu"}
 Định nghĩa mã của một dãy hữu hạn các số tự nhiên bởi
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
+
 1. Ánh xạ $\operatorname{code}$ là một song ánh từ tập các dãy hữu hạn các số tự nhiên lên $\mathbb{N}$.
 2. Với mỗi $k$, hàm $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ là tính được.
 3. Độ dài $\operatorname{lh}(z)$ của dãy có mã $z$ là một hàm tính được của $z$, và phần tử thứ $i$ $\operatorname{entry}(z, i)$ của nó cũng vậy, với quy ước nó bằng $0$ khi $i = 0$ hoặc $i > \operatorname{lh}(z)$.
@@ -89,6 +90,7 @@ và xâu rỗng có mã $0$. Chẳng hạn $\operatorname{str}_2(121) = 4 + 4 + 
 
 ::: proposition prop:rgm-strings (Xâu như các số)
 Cho $b \ge 1$.
+
 1. Ánh xạ $\operatorname{str}_b$ là một song ánh từ các xâu trên $\{ 1, \dots, b \}$ lên $\mathbb{N}$.
 2. Chữ cái cuối của xâu có mã $z > 0$ là $c = ((z - 1) \bmod b) + 1$, và phần còn lại của xâu có mã $(z - c)/b$. Việc thêm chữ cái $c$ vào cuối biến mã $z$ thành $bz + c$.
 3. Các hàm này của $z$, độ dài của xâu, và mã của phép ghép nối hai xâu là các hàm tính được của các mã.
@@ -96,6 +98,7 @@ Cho $b \ge 1$.
 
 ::: proof
 1 và 2. Với $z > 0$, chữ cái cuối $c$ của một xâu có mã $z$ thỏa mãn $c \equiv z \pmod b$ và $1 \le c \le b$, và chỉ có $c = ((z - 1) \bmod b) + 1$ thỏa mãn điều đó. Phần còn lại có mã $(z - c)/b < z$. Quy nạp mạnh theo $z$, như trong @thm:rgm-sequence-coding, cho đúng một xâu với mỗi mã. Việc thêm $c$ vào cuối nhân giá trị của các chữ số phía trước với $b$ và cộng thêm $c$.
+
 3. Các hàm của phần 2 dùng $\bmod$, phép chia, phép trừ, phép nhân và phép cộng, các phép này tính được theo @prop:rgm-div và các chương trình trước nó, và @prop:rgm-macro hợp chúng lại. Độ dài đếm số lần có thể bỏ chữ cái cuối trước khi tới $0$. Phép ghép nối của $u$ và $v$ có mã $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$, một tích, một lũy thừa và một tổng.
 :::
 

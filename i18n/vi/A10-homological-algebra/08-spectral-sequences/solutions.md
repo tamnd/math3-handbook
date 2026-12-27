@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/08-spectral-sequences/solutions.md
-source_hash: "f8b110a0"
+source_hash: "a145f523"
 translator: agent
 reviewed_by: ""
 ---
@@ -128,6 +128,7 @@ $$ jD^n/j(\ker i^{r-1}) \cong D^n/(\ell D^n + \ker \ell^{r-1}) $$
 và thương $\operatorname{im} k \cap \ell^{r-1}D^{n+1} = {}_\ell D^{n+1} \cap \ell^{r-1}D^{n+1}$. Cả hai đều tương thích với tổng trực tiếp, nên hãy xem một hạng tử cyclic.
 
 Một hạng tử $\mathbb{Z}$ cho $\mathbb{Z}/\ell$ trong nhóm thứ nhất và $0$ trong nhóm thứ hai. Một hạng tử hữu hạn có cấp nguyên tố cùng nhau với $\ell$ cho $0$ trong cả hai. Cho hạng tử là $\mathbb{Z}/\ell^s$. Nếu $r > s$, thì $\ell^{r-1}$ triệt tiêu nó, và cả hai nhóm bằng $0$. Nếu $r \leq s$, thì $\ker \ell^{r-1}$ được sinh bởi $\ell^{s-r+1}$, vốn là một bội của $\ell$. Vậy nhóm thứ nhất là $\mathbb{Z}/\ell$. Các phần tử có cấp $\ell$ là các bội của $\ell^{s-1}$, vốn là một bội của $\ell^{r-1}$. Vậy nhóm thứ hai là $\mathbb{Z}/\ell$. Tổng trên mọi hạng tử là công thức cần tìm.
+
 2. Cho $\rho_r^n$ là hạng này. Khi đó $\dim E_r^n - \dim E_{r+1}^n = c_r^n + c_r^{n+1} = \rho_r^{n-1} + \rho_r^n$. Một hạng tử $\mathbb{Z}/\ell^r$ của $D^{n+1}$ cho $e$ với $ke = \ell^{r-1}x$, trong đó $x$ sinh ra nó, và $d_r[e] = [jx] \neq 0$. Với các hạng tử khác nhau, các giá trị này độc lập tuyến tính. Vậy $\rho_r^n \geq c_r^{n+1}$ với mọi $n$, và phương trình cho các tổng cho đẳng thức.
 3. Các hạng của mọi $H^n(C)$ và mọi số $c_s^n$ với $s \geq 1$. Vậy chúng xác định $H^n(C)$ sai khác các hạng tử hữu hạn có cấp nguyên tố cùng nhau với $\ell$.
 :::

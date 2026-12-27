@@ -63,7 +63,7 @@ For a countable language, the sizes $\aleph_0$ and $\aleph_1$ can each have one 
 Let $\mathcal{L}$ have a unary predicate $P$ and constants $c_0, c_1, c_2, \dots$. Let $T_P$ say that the $c_n$ are different and lie in $P$, and that infinitely many elements lie outside $P$. A model is given, up to isomorphism, by the number $u$ of the points in $P$ without a name and the number $w \geq \aleph_0$ of the points outside $P$. Its size is $\aleph_0 + u + w$.
 
 - Size $\aleph_0$: $w = \aleph_0$ and $u \in \{0, 1, 2, \dots, \aleph_0\}$. These are $\aleph_0$ models.
-- Size $\aleph_1$: either $w = \aleph_1$ and $u \in \{0, 1, 2, \dots, \aleph_0, \aleph_1\}$, or $w = \aleph_0$ and $u = \aleph_1$. These are again $\aleph_0$ models.
+- Size $\aleph_1$: either $w = \aleph_1$ and $u \in \{0, 1, 2, \dots, \aleph_0, \aleph_1\}$, or $w = \aleph_0$ and $u = \aleph_1$. Again $\aleph_0$ models.
 
 No size has one model, so we cannot apply Vaught's test to $T_P$ itself. But a sentence $\sigma$ contains only finitely many constants, say some of $c_0, \dots, c_{k - 1}$. In the language with $P$ and these $k$ constants, let $T_{P,k}$ say that the $k$ constants are different and lie in $P$, and that infinitely many elements lie in $P$ and infinitely many outside. $T_{P,k}$ follows from $T_P$. It has no finite models and exactly one countable model. So it is complete and decides $\sigma$. Hence $T_P$ is complete.
 :::

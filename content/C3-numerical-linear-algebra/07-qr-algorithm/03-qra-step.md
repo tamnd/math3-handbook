@@ -30,6 +30,9 @@ One QR step on a $6 \times 6$ Hessenberg matrix. The rotations $G_1^{\mathsf T},
 An upper Hessenberg matrix $H$ is an **unreduced Hessenberg matrix** if $h_{j + 1, j} \ne 0$ for $j = 1, \dots, n - 1$.
 :::
 
+::: lean def:qra-unreduced
+:::
+
 An unreduced Hessenberg matrix is the case that matters. If $h_{k + 1, k} = 0$, then $H$ is block upper triangular, and its eigenvalues are those of the two diagonal blocks. The problem splits, and we treat the blocks apart.
 
 An unreduced $H$ has no eigenvalue with two independent eigenvectors. Indeed, the first $n - 1$ columns of $H - \lambda I$ have the nonzero entries $h_{21}, \dots, h_{n, n - 1}$ on a diagonal below a triangle, so they are independent. Hence the rank of $H - \lambda I$ is at least $n - 1$.

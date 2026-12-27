@@ -45,7 +45,7 @@ func Middle(gr Group, a, b, e *big.Int) (E, KA, KB *big.Int) {
 
 ## What a listener learns
 
-A listener sees the transcript $(g^a, g^b)$. What must she not be able to do? The weakest demand is that she cannot compute $g^{ab}$. This is the computational Diffie-Hellman problem of @def:dlgc-cdh, and it is at least as hard as the problem of finding $a$. But the parties want to use $K$ as a key, and a key that is only hard to compute may still leak some bits. The strong demand is that $K$ looks like a uniform element to the listener. This is the decisional problem of @def:dlgc-ddh. Under the computational assumption only, a key can still be made from $K$ with a hash in the random oracle model, as @prop:dlgc-hashed-elgamal does for encryption.
+A listener sees the transcript $(g^a, g^b)$. What must she not be able to do? The weakest demand is that she cannot compute $g^{ab}$. This is the computational Diffie-Hellman problem of @def:dlgc-cdh, and it is at most as hard as the problem of finding $a$: with $a$ she computes $(g^b)^a = g^{ab}$. But the parties want to use $K$ as a key, and a key that is only hard to compute may still leak some bits. The strong demand is that $K$ looks like a uniform element to the listener. This is the decisional problem of @def:dlgc-ddh. Under the computational assumption only, a key can still be made from $K$ with a hash in the random oracle model, as @prop:dlgc-hashed-elgamal does for encryption.
 
 Both demands concern a listener who only reads. They say nothing about an adversary who also writes.
 

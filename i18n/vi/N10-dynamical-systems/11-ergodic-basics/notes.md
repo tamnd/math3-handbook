@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N10-dynamical-systems/11-ergodic-basics/notes.md
-source_hash: "862c081e"
+source_hash: "992dc6bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Von Neumann chứng minh định lý ergodic trung bình [@vonneumann1932a] bằ
 
 ## Đi tiếp đến đâu
 
-Chương 12 nghiên cứu các ánh xạ giữ nguyên diện tích, với chúng tích phân diện tích là bất biến và định lý hồi quy Poincaré áp dụng được. Các định lý ergodic cùng chứng minh của chúng, tính trộn và entropy của độ đo là chủ đề của P3 và N16. Ánh xạ Gauss dẫn tới lý thuyết mêtric của liên phân số trong T1.
+Chương 12 nghiên cứu các ánh xạ giữ nguyên diện tích, với chúng tích phân diện tích là bất biến và định lý hồi quy Poincaré áp dụng được. Các định lý ergodic cùng chứng minh của chúng, tính trộn và entropy của độ đo là chủ đề của N16. Ánh xạ Gauss dẫn tới lý thuyết mêtric của liên phân số, trong Chương 6 của N16.
 
 ## Sách khác
 

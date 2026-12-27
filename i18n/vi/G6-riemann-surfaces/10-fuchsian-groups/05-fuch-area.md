@@ -1,7 +1,7 @@
 ---
 title: "Diện tích và ký hiệu"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "695da11c"
+source_hash: "532f28c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,7 @@ Các $m_i$ là cấp của các điểm eliptic trong $H/\Gamma$. Nếu $P$ comp
 
 ::: theorem thm:fuch-area (Diện tích của một nhóm Fuchs) {lean="none: Mathlib không có diện tích hyperbolic của một miền cơ bản"}
 Cho $\Gamma$ là một nhóm Fuchs.
+
 1. Hai miền cơ bản của $\Gamma$ có biên với diện tích $0$ thì có cùng diện tích. Với một nhóm con có chỉ số hữu hạn $n$ trong $\Gamma$, diện tích này lớn gấp $n$ lần.
 2. Nếu $\Gamma$ có một đa giác cơ bản và ký hiệu $(g; m_1, \dots, m_r; s)$ thì diện tích này là
 $$ 2 \pi \Big( 2g - 2 + s + \sum_{i=1}^r \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:fuch-area}

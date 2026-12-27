@@ -7251,6 +7251,98 @@
   home: F14/05-braided-categories/08-brcr-center
   prerequisites: [braided-monoidal-category]
   mathlib: CategoryTheory.Center
+- id: dual-object
+  term:
+    en: dual object
+    vi: vật đối ngẫu
+  forms:
+    en: [dual objects]
+    vi: [các vật đối ngẫu]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.ExactPairing
+- id: rigid-category
+  term:
+    en: rigid category
+    vi: phạm trù cứng
+  forms:
+    en: [rigid categories]
+    vi: [các phạm trù cứng]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [dual-object]
+  mathlib: CategoryTheory.RigidCategory
+- id: invertible-object
+  term:
+    en: invertible object
+    vi: vật khả nghịch
+  forms:
+    en: [invertible objects]
+    vi: [các vật khả nghịch]
+  home: F14/06-rigid-categories/02-rgpv-duals
+  prerequisites: [monoidal-category]
+- id: tensor-category
+  term:
+    en: tensor category
+    vi: phạm trù tensor
+  forms:
+    en: [tensor categories]
+    vi: [các phạm trù tensor]
+  home: F14/06-rigid-categories/04-rgpv-closed
+  prerequisites: [rigid-category, abelian-category, linear-monoidal-category]
+- id: compact-closed-category
+  term:
+    en: compact closed category
+    vi: phạm trù đóng compact
+  forms:
+    en: [compact closed categories]
+    vi: [các phạm trù đóng compact]
+  home: F14/06-rigid-categories/05-rgpv-compact
+  prerequisites: [dual-object, symmetric-monoidal-category]
+- id: pivotal-category
+  term:
+    en: pivotal category
+    vi: phạm trù pivotal
+  forms:
+    en: [pivotal categories]
+    vi: [các phạm trù pivotal]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [dual-object]
+- id: categorical-trace
+  term:
+    en: categorical trace
+    vi: vết phạm trù
+  forms:
+    en: [categorical traces]
+    vi: [các vết phạm trù]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [pivotal-category]
+- id: categorical-dimension
+  term:
+    en: categorical dimension
+    vi: số chiều phạm trù
+  forms:
+    en: [categorical dimensions]
+    vi: [các số chiều phạm trù]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [categorical-trace]
+- id: spherical-category
+  term:
+    en: spherical category
+    vi: phạm trù cầu
+  forms:
+    en: [spherical categories]
+    vi: [các phạm trù cầu]
+  home: F14/06-rigid-categories/06-rgpv-trace
+  prerequisites: [categorical-trace]
+- id: temperley-lieb-category
+  term:
+    en: Temperley-Lieb category
+    vi: phạm trù Temperley-Lieb
+  forms:
+    en: [Temperley-Lieb categories]
+    vi: [các phạm trù Temperley-Lieb]
+  home: F14/06-rigid-categories/07-rgpv-temperley-lieb
+  prerequisites: [spherical-category, linear-monoidal-category]
 - id: enriched-category
   term:
     en: enriched category

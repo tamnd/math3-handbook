@@ -11,6 +11,9 @@ The **field of values**, or numerical range, of $A$ is the set
 $$ W(A) = \{ x^{*} A x : x \in \mathbb{C}^n, \ \lVert x \rVert = 1 \} . $$
 :::
 
+::: lean def:ept-field-of-values
+:::
+
 ::: proposition prop:ept-spectrum-in-field (Basic properties)
 Let $A$ be an $n \times n$ matrix.
 
@@ -21,6 +24,9 @@ Let $A$ be an $n \times n$ matrix.
 
 ::: proof
 For a unit eigenvector $x$ with $A x = \lambda x$ we get $x^{*} A x = \lambda$, which proves the first claim. The other claims are @exr:ept-field-basic.
+:::
+
+::: lean prop:ept-spectrum-in-field
 :::
 
 For a $2 \times 2$ matrix $W(A)$ has an exact description.

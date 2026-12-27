@@ -1,7 +1,7 @@
 ---
 title: Ba cách tiền điều kiện
 source: content/C3-numerical-linear-algebra/13-preconditioning/02-pcd-forms.md
-source_hash: "9ab984c6"
+source_hash: "4501093e"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Với một ma trận $A$ không đối xứng thì không có $\hat{A}$ nào c�
 
 ::: definition def:pcd-split (Tiền điều kiện trái, phải và tách)
 Cho $A$ và $M = M_1 M_2$ khả nghịch. **Tiền điều kiện trái** áp dụng một phương pháp Krylov cho $M^{-1} A x = M^{-1} b$. **Tiền điều kiện phải** áp dụng nó cho $A M^{-1} u = b$ và trả về $x = M^{-1} u$. **Tiền điều kiện tách** áp dụng nó cho $M_1^{-1} A M_2^{-1} u = M_1^{-1} b$ và trả về $x = M_2^{-1} u$.
+:::
+
+::: lean def:pcd-split
 :::
 
 Trái và phải là các trường hợp $M_2 = I$ và $M_1 = I$ của dạng tách. PCG là dạng tách với $M_1 = C$ và $M_2 = C^{\mathsf T}$. Đó là dạng giữ một ma trận $A$ đối xứng vẫn đối xứng (@exr:pcd-split-symmetric). Cả ba ma trận $M^{-1} A$, $A M^{-1}$ và $M_1^{-1} A M_2^{-1}$ đều đồng dạng, nên chúng có chung các trị riêng. Tuy vậy GMRES trên chúng vẫn không phải cùng một phương pháp.

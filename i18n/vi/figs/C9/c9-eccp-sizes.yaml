@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-eccp-sizes.py in Vietnamese.
+'security strength in bits': 'mức an toàn tính bằng bit'
+'key size in bits': 'cỡ khóa tính bằng bit'
+'RSA': 'RSA'
+'curve': 'đường cong'
+alt:
+  c9-eccp-sizes: "Hai dãy điểm trên năm mức an toàn 80, 112, 128, 192 và 256 bit, theo thang lôgarit của cỡ khóa. Môđun RSA tăng từ 1024 lên 2048, 3072, 7680 và 15360 bit. Cỡ của nhóm của một đường cong tăng từ 160 lên 224, 256, 384 và 512 bit, gấp đôi mức an toàn, và một vạch ngắn tại mỗi điểm này cho thấy khoảng cỡ có cùng mức an toàn. Ở mức 128 bit, hai cỡ là 3072 và 256 bit. Nguồn: NIST SP 800-57 Phần 1, Bản sửa đổi 5, Bảng 2."

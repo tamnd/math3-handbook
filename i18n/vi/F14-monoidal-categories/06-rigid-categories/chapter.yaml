@@ -1,0 +1,9 @@
+title: "Phạm trù đóng, cứng và pivotal"
+budget: 37
+concepts: [dual-object, rigid-category, invertible-object, tensor-category, compact-closed-category, pivotal-category, categorical-trace, categorical-dimension, spherical-category, temperley-lieb-category]
+figures: [f14-rgpv-zigzag, f14-rgpv-mate, f14-rgpv-transformation, f14-rgpv-teleportation, f14-rgpv-traces, f14-rgpv-trace-tensor, f14-rgpv-matchings, f14-rgpv-bracket]
+sources: [etingof2015, delignemilne1982, heunenvicary2019, kellylaplaza1980, freydyetter1989, barrettwestbury1999, temperleylieb1971, jones1983, jones1985, kauffman1987, bennettetal1993, abramskycoecke2004, joyalstreetverity1996, ridoutsaintaubin2014, abramsky2009, mathlib2026]
+source: content/F14-monoidal-categories/06-rigid-categories/chapter.yaml
+source_hash: "2abebb5c"
+translator: agent
+reviewed_by: ""

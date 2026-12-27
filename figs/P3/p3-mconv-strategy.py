@@ -44,9 +44,9 @@ FREQ = COUNTS / RUNS
 GLO, GHI = int(VALS.min()), int(VALS.max())
 FTOP = float(FREQ.max()) * 1.1
 
-ALT = ("Two panels. (a) A histogram of gains. Most of the mass is on small losses and gains between about -10 and 10, "
-       "with a spike near 0 and smaller bars at multiples of 4; a dashed line marks a mean close to 0. (b) A rising "
-       "curve for the bound with dots for the mean count just under it.")
+ALT = ("Two panels. (a) A histogram of gains. The highest bars are at the gains 4, 0, 8 and 12, in this order, with "
+       "low bars between them, and a long tail of low bars goes down to losses of about -30; a dashed line marks a "
+       "mean close to 0. (b) A rising curve for the bound with dots for the mean count just under it.")
 
 
 @figure("p3-mconv-strategy", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

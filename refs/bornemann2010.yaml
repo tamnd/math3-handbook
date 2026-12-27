@@ -1,0 +1,13 @@
+key: bornemann2010
+type: article
+authors: [Folkmar Bornemann]
+title: On the numerical evaluation of Fredholm determinants
+journal: Mathematics of Computation
+volume: 79
+number: 270
+year: 2010
+pages: 871-915
+doi: 10.1090/S0025-5718-09-02280-7
+url: https://arxiv.org/abs/0804.2543
+open: true
+note: Determinants of integral operators from the matrices of a quadrature rule, with error bounds, programs, and a survey of the history and of the equivalent definitions of the determinant.

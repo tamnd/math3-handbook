@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P6-stochastic-calculus/05-strong-solutions/exercises.md
-source_hash: "cb94774e"
+source_hash: "d9841dcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,7 @@ Chứng minh tính Markov của quá trình Ornstein-Uhlenbeck trực tiếp t�
 
 ::: exercise exr:ssde-holder-alpha {level=4}
 Cho $\sigma(x) = \lvert x \rvert^\alpha$ với $0 < \alpha < 1$, và xét $dX = \sigma(X) \, dB$ xuất phát từ $0$.
+
 1. Với $\alpha \ge \frac12$, chứng minh rằng $X = 0$ là nghiệm duy nhất.
 2. Với $\alpha < \frac12$, cho $W$ là một chuyển động Brown xuất phát từ $0$, và đặt $A_t = \int_0^t \lvert W_s \rvert^{-2\alpha} \, ds$ và $X_t = W_{A^{-1}(t)}$. Chứng minh rằng $X$ giải phương trình ứng với chuyển động Brown $\beta = \int \lvert X \rvert^{-\alpha} \mathbf{1}_{X \ne 0} \, dX$, và kết luận rằng tính duy nhất theo quỹ đạo không đúng.
 :::

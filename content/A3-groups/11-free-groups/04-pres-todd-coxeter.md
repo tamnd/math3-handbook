@@ -12,6 +12,7 @@ For a row $i$ of a table and a word $w = x_1 \cdots x_n$, reading $w$ from $i$ m
 
 ::: definition def:pres-coset-table (Coset table)
 A coset table for $H$ in $G = \langle S \mid R \rangle$ is a table with rows $1, \dots, N$ and a column for each letter $x \in S \cup S^{-1}$. Its entries $i \cdot x$ are rows, and
+
 1. $i \cdot x = j$ exactly when $j \cdot x^{-1} = i$;
 2. reading each relator $r \in R$ from each row $i$ returns to $i$;
 3. reading each $w_k$ from row 1 returns to row 1;

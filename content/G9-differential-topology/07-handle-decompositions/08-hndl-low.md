@@ -127,6 +127,7 @@ A framed link with three components and its linking matrix. The neighbours in th
 
 If $h_i$ slides over $h_j$ with the sign $m$, the basis element $e_i$ of $H_2(W_L)$ is replaced by $e_i + m e_j$. So
 $$ Q_L' = P^{\mathsf{T}} Q_L P , \qquad n_i' = n_i + n_j + 2m \operatorname{lk}(K_i, K_j) . $$ {#eq:hndl-slide-form}
+
 ## Examples
 
 ::: example ex:hndl-framed-unknot (The trivial knot with the framing $n$)

@@ -21,6 +21,9 @@ $$ m_k = m_{k - 1} + \frac{d_k}{k} , \qquad S_k = S_{k - 1} + d_k (x_k - m_k) = 
 The formula for $m_k$ follows from $k m_k = (k - 1) m_{k - 1} + x_k$. Then $x_k - m_k = d_k - d_k/k = \frac{k - 1}{k} d_k$, which gives the second form of $S_k$. For any number $a$ and any $k$ numbers with mean $m_k$, $\sum_{i \le k} (x_i - a)^2 = S_k + k (m_k - a)^2$, since the cross term $2 (m_k - a) \sum_{i \le k} (x_i - m_k)$ is 0. Take $a = m_{k - 1}$. The left side is $S_{k - 1} + d_k^2$, because the first $k - 1$ terms have the mean $m_{k - 1}$. So $S_k = S_{k - 1} + d_k^2 - k (d_k/k)^2 = S_{k - 1} + \frac{k - 1}{k} d_k^2$.
 :::
 
+::: lean prop:bks-welford
+:::
+
 The update works with the deviations $d_k$, which are small when the data are close to their mean. It never forms the large numbers $x_i^2$. The three algorithms are in the package `fpa`, and its test `TestVariance` reproduces the numbers above: 30, $29.333\ldots$ and $-170.67$ for one pass, 30 for two passes and for Welford's update.
 
 ::: algorithm alg:bks-variance (Welford's update for the variance)

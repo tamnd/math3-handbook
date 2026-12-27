@@ -125,6 +125,7 @@ $$ \lambda d{:}\neg p \vee \neg q.\lambda c{:}p \wedge q.\operatorname{case} d \
 ```
 
 The first step puts the derivation of the function, the lower ${\to}\mathrm{I}^{3}$, in place of the assumption $[1]$. The second step puts the derivation ${\vee}\mathrm{I1}$ of $(p \to p) \vee q$ in place of the assumption $[3]$, and the rule ${\vee}\mathrm{E}$ now has an introduction as its major premise. The third step takes the left branch, with the derivation of $p \to p$ in place of $[4]$. The normal derivation is the assumption $[2]$ $p$, below it ${\to}\mathrm{I}^{2}$ with the conclusion $p \to p$, and below that ${\vee}\mathrm{I2}$ with the conclusion $q \vee (p \to p)$.
+
 3. The normal form $\operatorname{inr}_q(\lambda y{:}p.y)$ proves the right side, $p \to p$.
 :::
 

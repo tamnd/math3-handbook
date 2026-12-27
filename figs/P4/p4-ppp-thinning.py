@@ -23,7 +23,7 @@ assert all(abs(c - m) < 3 * math.sqrt(m) for c, m in zip(COUNT, MEAN))
 
 ALT = (f"Two panels. (a) {len(P)} points in the unit square. The {int(KEPT.sum())} kept points are filled and lie "
        f"mostly on the right. The others are open circles, mostly on the left. (b) Bars for the kept points in ten "
-       "vertical strips, which grow from left to right and follow the means on the line 20x.")
+       "vertical strips, which on the whole grow from left to right, and dots for the means on the line 20x.")
 
 
 @figure("p4-ppp-thinning", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

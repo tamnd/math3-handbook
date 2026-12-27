@@ -1,7 +1,7 @@
 ---
 title: Phép cộng, phép nhân và thứ tự trên ℕ
 source: content/F1-proofs/11-n-to-q/02-nat-arithmetic.md
-source_hash: "7dbbb3ba"
+source_hash: "d119df5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,11 +92,11 @@ Với mọi $k, m, n \in \mathbb{N}$:
 ::: proof
 Ta chứng minh phần 2 và phần 5. Phần 1 là một phép quy nạp theo $n$ giống chứng minh của @lem:nq-add-left. Phần 3 là @exr:nq-mul-comm. Phần 4 là một phép quy nạp theo $n$ có dùng phần 2.
 
-2. Cố định $k$ và $m$, và dùng quy nạp theo $n$. Với $n = 0$: $k(m + 0) = km = km + 0 = km + k \cdot 0$. Giả sử $k(m + j) = km + kj$. Khi đó
+*Phần 2.* Cố định $k$ và $m$, và dùng quy nạp theo $n$. Với $n = 0$: $k(m + 0) = km = km + 0 = km + k \cdot 0$. Giả sử $k(m + j) = km + kj$. Khi đó
 $$ k(m + s(j)) = k \cdot s(m + j) = k(m + j) + k = km + kj + k = km + k \cdot s(j) . $$
 Các bước dùng @eq:nq-add, @eq:nq-mul, giả thiết quy nạp, và lại @eq:nq-mul.
 
-5. Giả sử $m \neq 0$ và $n \neq 0$. Theo @lem:nq-zero-or-successor, $m = s(a)$ và $n = s(b)$ với các $a, b$ nào đó. Khi đó
+*Phần 5.* Giả sử $m \neq 0$ và $n \neq 0$. Theo @lem:nq-zero-or-successor, $m = s(a)$ và $n = s(b)$ với các $a, b$ nào đó. Khi đó
 $$ mn = m \cdot s(b) = mb + m = mb + s(a) = s(mb + a) \neq 0 . $$
 :::
 

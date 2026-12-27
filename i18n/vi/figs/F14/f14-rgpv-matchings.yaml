@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-rgpv-matchings.py in Vietnamese.
+alt:
+  f14-rgpv-matchings: "Mười bốn hình nhỏ xếp thành hai hàng, mỗi hàng bảy hình. Mỗi hình có bốn điểm ở trên và bốn điểm ở dưới, được nối thành từng cặp bằng các đường cong không cắt nhau, và từ của nó ghi ở bên dưới. Các từ trong hàng thứ nhất là 1, e1, e2, e3, e1 e2, e1 e3, e2 e3. Các từ trong hàng thứ hai là e2 e1, e3 e2, e1 e2 e3, e1 e3 e2, e2 e1 e3, e3 e2 e1, e2 e1 e3 e2."

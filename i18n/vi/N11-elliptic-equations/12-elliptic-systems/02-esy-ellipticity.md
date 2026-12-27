@@ -1,7 +1,7 @@
 ---
 title: "Hai loại điều kiện eliptic"
 source: content/N11-elliptic-equations/12-elliptic-systems/02-esy-ellipticity.md
-source_hash: "eac66ac9"
+source_hash: "9ce0cbab"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Với một phương trình, điều kiện $A \xi \cdot \xi \ge a_0 |\xi|^2$ c�
 
 ::: definition def:esy-legendre (Các điều kiện Legendre và Legendre-Hadamard)
 Cho $a_0 > 0$, và cho $A$ như trong @eq:esy-coefficients.
+
 1. **Điều kiện Legendre** với hằng số $a_0$ là
 $$ A(x) \xi : \xi \ge a_0 |\xi|^2 \qquad \text{với mọi ma trận } \xi \in \mathbb{R}^{N \times n} \text{ và hầu khắp } x \in U . $$ {#eq:esy-legendre}
 2. **Điều kiện Legendre-Hadamard** với hằng số $a_0$ là
@@ -22,6 +23,7 @@ $$ A(x) (p \otimes q) : (p \otimes q) \ge a_0 |p|^2 |q|^2 \qquad \text{với m�
 
 ::: proposition prop:esy-separate (Một ví dụ tách hai điều kiện)
 Cho $n = N = 2$ và $t \in \mathbb{R}$, và gọi $A_t$ là ánh xạ hằng đối xứng có dạng toàn phương $A_t \xi : \xi = |\xi|^2 + t \det \xi$.
+
 1. $A_t$ thỏa mãn điều kiện Legendre khi và chỉ khi $|t| < 2$. Hằng số tốt nhất là $1 - \frac{|t|}{2}$.
 2. $A_t$ thỏa mãn điều kiện Legendre-Hadamard với $a_0 = 1$ cho mọi $t$.
 3. Với mọi $u \in H_0^1(U; \mathbb{R}^2)$ ta có $\int_U \det \nabla u \, dx = 0$, và do đó $\int_U A_t \nabla u : \nabla u \, dx = \int_U |\nabla u|^2 \, dx$.

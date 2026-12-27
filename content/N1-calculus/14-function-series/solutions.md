@@ -143,6 +143,7 @@ There is no contradiction: $0 < u_n < v_n$, so the chords do not straddle 0, and
 | 640 | 0.0157634 | 0.0157696 |
 
 The ratios of consecutive errors are 1.963, 1.991 and 1.998, so four times the degree halves the error.
+
 2. The errors are $x(1 - x)/n$, with the largest value $1/(4n)$ at $x = \tfrac12$: $0.025$, $0.00625$, $0.0015625$ and $0.000390625$. Here four times the degree divides the error by 4.
 3. With $\delta = 0.005$ we have $|f(x) - f(y)| \le |x - y| < 0.005 = \varepsilon/2$ whenever $|x - y| < \delta$. The bound asks for $n > M/(\varepsilon\delta^2) = 0.5/(0.01 \cdot 0.000025) = 2\,000\,000$. The computation shows that $n \ge 1592$ is enough: the error at $\tfrac12$ is $0.0100033$ for $n = 1590$ and $0.0099970$ for $n = 1592$. The bound is valid for all continuous $f$, so it is far from sharp for this one.
 :::

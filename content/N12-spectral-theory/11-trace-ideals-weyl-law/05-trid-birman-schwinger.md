@@ -11,6 +11,7 @@ $$ \lVert K_E \rVert_{\mathcal{S}_2}^2 = \frac{1}{16\pi^2} \int\!\!\int \frac{|V
 
 ::: theorem thm:trid-birman-schwinger (The Birman-Schwinger principle)
 Let $V$ be as above and $E > 0$.
+
 1. $-E$ is an eigenvalue of $H$ of multiplicity $m$ if and only if $1$ is an eigenvalue of $K_E$ of multiplicity $m$.
 2. The number $N(-E, H)$ of eigenvalues of $H$ below $-E$ equals the number of eigenvalues of $K_E$ above $1$, both counted with multiplicity.
 :::

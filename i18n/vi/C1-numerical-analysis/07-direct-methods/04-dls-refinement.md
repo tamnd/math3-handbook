@@ -12,6 +12,7 @@ Nghiệm được tính $\hat{x}$ của một hệ có sai số $e = \hat{x} - x
 
 ::: definition def:dls-refinement (Tinh chỉnh lặp)
 Cho $\hat{L} \hat{U} \approx PA$ là các nhân tử được tính và $x_0$ là một nghiệm được tính của $Ax = b$. Phương pháp **tinh chỉnh lặp** lặp lại, với $k = 0, 1, 2, \dots$:
+
 1. tính phần dư $r_k = b - A x_k$;
 2. giải $A d_k = r_k$ với các nhân tử $\hat{L}$ và $\hat{U}$;
 3. đặt $x_{k + 1} = x_k + d_k$.

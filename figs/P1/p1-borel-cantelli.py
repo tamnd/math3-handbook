@@ -21,7 +21,7 @@ assert HEADS[1][:, 100:].any(axis=1).sum() == 7
 
 ALT = ("Two panels, each with 20 rows and the tosses 1 to 200 across. In the left panel, with probability 1 over n "
        "squared, each row has a dot at toss 1 and at most a few more dots near the start. In the right panel, with "
-       "probability 1 over n, the dots thin out to the right but appear in every row far out.")
+       "probability 1 over n, the dots thin out to the right, but many rows still have dots far out.")
 
 
 @figure("p1-borel-cantelli", size=(FULL, 2.3), panels=2, aspect="auto", alt=ALT)

@@ -33,10 +33,10 @@ assert all(TRAIN[d + 1] <= TRAIN[d] + 1e-12 for d in range(9))
 assert abs(CV[9] - 0.867) < 1e-3
 LO, HI = X.min(), X.max()
 
-ALT = ("Two panels. (a) Fifteen points that follow a sine shape on the interval from -0.7 to 0.9, with a straight line "
-       "that misses the bends, a cubic that follows them, and a degree 9 curve that bends to pass close to each point. "
-       "(b) Against the degree 0 to 9, the training error falls all the way, while the cross-validation error falls to "
-       "its lowest value 0.045 at degree 3 and then rises to 0.87 at degree 9.")
+ALT = ("Two panels. (a) Fifteen points that follow a sine shape on the interval from -0.7 to 0.9, with a straight "
+       "line that misses the bends, a cubic that follows them, and a degree 9 curve that bends to pass close to each "
+       "point. (b) Against the degree 0 to 9, the training error falls all the way, while the cross-validation error "
+       "falls to its lowest value 0.045 at degree 3 and then rises, with a drop at degree 8, to 0.87 at degree 9.")
 
 
 @figure("p2-ols-overfit", size=(FULL, 1.9), panels=2, share=False, aspect="auto", alt=ALT)

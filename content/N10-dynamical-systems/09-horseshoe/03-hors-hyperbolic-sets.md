@@ -10,6 +10,7 @@ Let $f$ be a diffeomorphism from an open set $U \subset \mathbb{R}^n$ onto an op
 
 ::: definition def:hors-hyperbolic-set (Hyperbolic set)
 A compact set $\Lambda \subset U$ with $f(\Lambda) = \Lambda$ is a **hyperbolic set** of $f$ if there are constants $C \ge 1$ and $0 < \lambda < 1$ and, for each $p \in \Lambda$, a splitting $\mathbb{R}^n = E^s_p \oplus E^u_p$ such that
+
 1. $Df(p) E^s_p = E^s_{f(p)}$ and $Df(p) E^u_p = E^u_{f(p)}$,
 2. $\lVert Df^n(p) v \rVert \le C \lambda^n \lVert v \rVert$ for $v \in E^s_p$ and $n \ge 0$,
 3. $\lVert Df^{-n}(p) v \rVert \le C \lambda^n \lVert v \rVert$ for $v \in E^u_p$ and $n \ge 0$.
@@ -21,6 +22,7 @@ For the horseshoe, the derivative at every point of $\Lambda$ is the diagonal ma
 
 ::: theorem thm:hors-hyperbolic (The splitting of a hyperbolic set)
 Let $\Lambda$ be a hyperbolic set of $f$.
+
 1. For each $p \in \Lambda$, $E^s_p$ is the set of the vectors $v$ for which $Df^n(p) v$ stays bounded as $n \to \infty$, and $E^u_p$ the set of those for which $Df^{-n}(p) v$ stays bounded. In particular the splitting is unique.
 2. The subspaces $E^s_p$ and $E^u_p$ depend continuously on $p \in \Lambda$.
 3. There is a constant $K$ with $\lVert v_s \rVert \le K \lVert v \rVert$ and $\lVert v_u \rVert \le K \lVert v \rVert$ whenever $v = v_s + v_u$ with $v_s \in E^s_p$, $v_u \in E^u_p$ and $p \in \Lambda$.

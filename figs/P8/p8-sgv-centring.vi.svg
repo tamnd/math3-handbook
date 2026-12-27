@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.9pt" height="162.33pt" viewBox="0 0 376.9 162.33">
 <!-- figure p8-sgv-centring from figs/P8/p8-sgv-centring.py, function centring; fig:sgv-centring -->
-<metadata id="m3-figure">{"name": "p8-sgv-centring", "source": "figs/P8/p8-sgv-centring.py", "function": "centring", "labels": ["fig:sgv-centring"], "sha256": "6a6e2c0fd4a3cf9d747142cc30d8cd53cbb4245a2295c5981bd3ab83087c5d08", "alt": "Two panels. (a) Three curves with the value 1 at 0: the solid curve of a random sign is the lowest, a dashed bound is close above it, and a dotted bound rises much faster. (b) The solid curve of the shifted variable has a positive slope at 0 and is above the dotted bound up to a marked point."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-centring", "source": "figs/P8/p8-sgv-centring.py", "function": "centring", "labels": ["fig:sgv-centring"], "sha256": "52361872c388741069927902c1031b827da6b80c88253ab5c7177f1cef2ab35f", "alt": "Two panels. (a) Three curves with the value 1 at 0: the solid curve of a random sign is the lowest, a dashed bound is close above it, and a dotted bound rises much faster. (b) The solid curve of the shifted variable has a positive slope at 0 and is above the dotted bound between 0 and a marked point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

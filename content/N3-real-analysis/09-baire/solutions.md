@@ -152,6 +152,7 @@ $$ |f(x + h) - f(x)| \le |f(x + h) - f(x_k + h)| + 2 \lVert f - f_k \rVert_\inft
 Along the subsequence the first, second and fourth terms tend to $0$, by the continuity of $f$. So $f \in R_n$ with the point $x$.
 
 The set $R_n$ has an empty interior. Let $f \in C[0, 1]$ and $\varepsilon > 0$. Choose $p$, $M$ and $g = p + \varepsilon s(mt)$ as in the proof of @thm:baire-nowhere-differentiable, now with $\varepsilon m > n + M$ and $m \ge n$. Let $x \in [0, 1 - \tfrac1n]$, and let $\tfrac{i+1}{2m}$ be the smallest multiple of $\tfrac{1}{2m}$ above $x$. Let $h = \tfrac{i+1}{2m} - x$. Then $0 < h \le \tfrac{1}{2m} \le \tfrac1n$, and $g$ is linear on $[x, x + h]$ with a sawtooth slope $\pm \varepsilon m$. So $|g(x + h) - g(x)| \ge (\varepsilon m - M) h > n h$, and $g \notin R_n$.
+
 2. Let $f$ have the finite right derivative $L$ at $x \in [0, 1)$. There is a $\delta > 0$ with $|f(x + h) - f(x)| \le (|L| + 1) h$ for $0 < h < \delta$. For $h \ge \delta$, $|f(x + h) - f(x)| \le 2 \lVert f \rVert_\infty \le (2 \lVert f \rVert_\infty/\delta) h$. Choose an integer $n$ with $n \ge |L| + 1$, $n \ge 2 \lVert f \rVert_\infty / \delta$ and $n \ge 1/(1 - x)$. Then $x \le 1 - \tfrac1n$, and $f \in R_n$.
 3. By part 1 each $R_n$ is nowhere dense, so $\bigcup_n R_n$ is meagre, and its complement is residual. By part 2 each function outside $\bigcup_n R_n$ has a finite right derivative at no point of $[0, 1)$. A set that contains a residual set is residual.
 :::

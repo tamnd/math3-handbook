@@ -21,7 +21,7 @@ assert F(1) == Fraction(1, 3) + Fraction(1, 3)      # green, or red with s in [2
 assert F(0) - F(-0.001) == Fraction(1, 3)
 
 ALT = ("A graph on axes from -1 to 3. It is 0 left of 0, jumps at 0 to 1/3 (hollow dot below, full dot above), rises "
-       "in a straight line to 1 at w = 2, and stays at 1. A brace at the jump is labelled 1/3.")
+       "in a straight line to 1 at w = 2, and stays at 1. A brace at the jump is labelled P(W = 0).")
 
 H = 2.0
 

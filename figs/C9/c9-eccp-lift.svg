@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.36pt" height="190.87pt" viewBox="0 0 278.36 190.87">
 <!-- figure c9-eccp-lift from figs/C9/c9-eccp-lift.py, function lift; no label -->
-<metadata id="m3-figure">{"name": "c9-eccp-lift", "source": "figs/C9/c9-eccp-lift.py", "function": "lift", "labels": [], "sha256": "5c0f857fab7c092277a7eb17cca9b0fc3aeeb98f23f4caea67dc9b3c51f790e3", "alt": "On the left a box for the curve over F_1019 with the points P, Q and O. An arrow labelled reduction points to it from a large box for the lifted curve. Inside the large box sits a box for the kernel E(p), and inside that a small box for E(p^2). Arrows labelled times p go from P to pP and from Q to pQ, which lie in E(p) but not in E(p^2), with t/p equal to 364 and 50. The point p(Q - 700P) lies in E(p^2)."}</metadata>
+<metadata id="m3-figure">{"name": "c9-eccp-lift", "source": "figs/C9/c9-eccp-lift.py", "function": "lift", "labels": [], "sha256": "3b63c19ee8dd03798a8f3dcb74fa980418f439d434edd5caa1ed07dc9c470fc3", "alt": "On the left a box for the curve over F_1019 with the points P, Q and O. An arrow labelled reduce points to it from a large box for the lifted curve. Inside the large box sits a box for the kernel E(p), and inside that a small box for E(p^2). Arrows labelled times p go from P to pP and from Q to pQ, which lie in E(p) but not in E(p^2), with t/p equal to 364 and 50. The point p(Q - 700P) lies in E(p^2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

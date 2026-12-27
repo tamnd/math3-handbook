@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của các định lý và con đường phía trước
 source: content/F2-logic/11-incompleteness/07-inc-road.md
-source_hash: "9f1c4e7e"
+source_hash: "67d145e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,13 +40,17 @@ Phần 2 là dạng của định lý Church (@thm:henk-church) cho ngôn ngữ 
 
 ## Những gì F5 chứng minh
 
-Hai kết quả của chương này chỉ được phát biểu: định lý biểu diễn (@prop:inc-representability) và các điều kiện suy dẫn được (@prop:inc-derivability-conditions). Cả hai đều cần một định nghĩa chính xác về chương trình. F5 Tính toán được đưa ra định nghĩa đó, và @fig:inc-road cho thấy các phần khớp với nhau thế nào.
+Hai kết quả của chương này chỉ được phát biểu, không có chứng minh: định lý biểu diễn (@prop:inc-representability) và các điều kiện suy dẫn được (@prop:inc-derivability-conditions). Cả hai đều cần một định nghĩa chính xác về chương trình. F5 Tính toán được đưa ra định nghĩa đó, và @fig:inc-road cho thấy các phần khớp với nhau thế nào.
 
 ::: figure fig:inc-road {fig=f2-inc-road width=0.95}
-Các kết quả của chương này. Các hộp có viền nét đứt được phát biểu ở đây và chứng minh trong F5: tính biểu diễn được và các điều kiện suy dẫn được. Các hộp khác được chứng minh trong chương này từ chúng, từ phép mã hóa của @sec:inc-numbering và hàm $\beta$ của @sec:inc-beta.
+Các kết quả của chương này. Các hộp có viền nét đứt chỉ được phát biểu ở đây, không có chứng minh. Đó là tính biểu diễn được, được chứng minh trong F5, và các điều kiện suy dẫn được, trong đó F5 chứng minh điều kiện thứ nhất. Các hộp khác được chứng minh trong chương này từ chúng, từ phép mã hóa của @sec:inc-numbering và hàm $\beta$ của @sec:inc-beta.
 :::
 
-F5 định nghĩa các hàm tính được theo nhiều cách, bằng máy và bằng đệ quy, và chứng minh rằng các định nghĩa trùng nhau. Nó chứng minh rằng một tập quyết định được khi và chỉ khi cả tập đó và phần bù của nó đều liệt kê được, và rằng tập các chương trình dừng là liệt kê được nhưng không quyết định được. Nó chứng minh @prop:inc-representability bằng hàm $\beta$ của @sec:inc-beta. F8 Lý thuyết mô hình quay lại các mô hình không chuẩn của $\mathsf{PA}$, nơi $\neg G_{\mathsf{PA}}$ đúng và phần tử chứng của $\mathrm{Prov}_{\mathsf{PA}}$ là một số không chuẩn. F13 Lý thuyết chứng minh đo sức mạnh của $\mathsf{PA}$ và chứng minh $\mathrm{Con}_{\mathsf{PA}}$ như đã mô tả ở trên.
+F5 định nghĩa các hàm tính được theo nhiều cách, bằng máy và bằng đệ quy, và chứng minh rằng các định nghĩa trùng nhau. Nó chứng minh rằng một tập quyết định được khi và chỉ khi cả tập đó và phần bù của nó đều liệt kê được, và rằng tập các chương trình dừng là liệt kê được nhưng không quyết định được. Nó chứng minh @prop:inc-representability bằng hàm $\beta$ của @sec:inc-beta.
+
+Trong các điều kiện suy dẫn được, F5 chứng minh D1. Tập đó giải thích ý tưởng của D2 và D3, còn về chứng minh của chúng thì dẫn người đọc tới tài liệu [@hilbertbernays1939; @smith2013]. Theo kế hoạch, tập F13 Lý thuyết chứng minh sẽ chứng minh cả ba điều kiện cho số học đệ quy nguyên thủy, một lý thuyết yếu hơn $\mathsf{PA}$.
+
+F8 Lý thuyết mô hình quay lại các mô hình không chuẩn của $\mathsf{PA}$, nơi $\neg G_{\mathsf{PA}}$ đúng và phần tử chứng của $\mathrm{Prov}_{\mathsf{PA}}$ là một số không chuẩn. F13 Lý thuyết chứng minh đo sức mạnh của $\mathsf{PA}$ và chứng minh $\mathrm{Con}_{\mathsf{PA}}$ như đã mô tả ở trên.
 
 ::: check chk:inc-road
 1. Số học Presburger có tập tiên đề quyết định được và phi mâu thuẫn. Giả thiết nào của @thm:inc-first không thỏa mãn với nó?

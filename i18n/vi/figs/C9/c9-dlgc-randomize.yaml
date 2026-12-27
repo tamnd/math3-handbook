@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-dlgc-randomize.py in Vietnamese.
+'(a)~from $(g, g^2, g^2)$': '(a)~từ $(g, g^2, g^2)$'
+'(b)~from $(g, g^2, g^4)$': '(b)~từ $(g, g^2, g^4)$'
+alt:
+  c9-dlgc-randomize: "Hai lưới gồm 5 nhân 5 ô, đánh số theo các số mũ x phẩy và y phẩy của hai phần tử đầu. Mỗi ô chứa năm hộp nhỏ cho năm giá trị của số mũ thứ ba z phẩy. Trong lưới thứ nhất, là ảnh của một bộ ba Diffie-Hellman, ở mỗi ô chỉ hộp có z phẩy bằng x phẩy nhân y phẩy được tô màu, và hộp này được trúng 5 lần. Trong lưới thứ hai, là ảnh của một bộ ba không phải bộ ba Diffie-Hellman, cả 125 hộp đều được tô màu, mỗi hộp được trúng một lần."

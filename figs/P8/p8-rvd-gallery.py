@@ -23,8 +23,9 @@ assert np.allclose(RING.T @ RING / len(RING), np.eye(2))
 CLOUD = np.random.default_rng(8).standard_normal((120, 2))
 
 ALT = ("Five small panels with the same axes. (a) A circle of radius 1.41. (b) The four corners of a square on a "
-       "dashed circle of the same radius. (c) A round cloud of points with two circles. (d) Two points on the dashed "
-       "circle, one on each axis. (e) Three points on the dashed circle with equal angles.")
+       "dashed circle of the same radius. (c) A round cloud of points with the dashed circle between two solid ones. "
+       "(d) Two points on the dashed circle, one on each axis. (e) Three points on the dashed circle with equal "
+       "angles.")
 
 
 @figure("p8-rvd-gallery", size=(FULL, 1.3), panels=5, alt=ALT)

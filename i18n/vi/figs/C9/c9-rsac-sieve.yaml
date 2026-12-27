@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-rsac-sieve.py in Vietnamese.
+'(a)~the values $Q(x)$': '(a)~các giá trị $Q(x)$'
+'(b)~exponents over the factor base': '(b)~số mũ trên cơ sở nhân tử'
+alt:
+  c9-rsac-sieve: "Hai hình. Hình bên trái: hai mươi chấm cho các giá trị x bình phương trừ 1005799 với x từ 1003 đến 1022, theo thang lôgarit từ khoảng 10 mũ 2.3 đến 10 mũ 4.6. Các chấm ở 1003, 1006 và 1007 được tô đặc, các chấm khác là rỗng. Hình bên phải: một bảng có các hàng 1003, 1006 và 1007 và các cột 2, 3, 5, 7 và 11, chứa các số mũ 1 1 1 1 0, 0 4 0 1 1 và 1 1 3 0 1. Các số lẻ được tô màu, và mỗi cột có hai số lẻ."

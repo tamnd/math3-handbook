@@ -1,7 +1,7 @@
 ---
 title: Dịch chuyển kép Francis
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/05-qra-francis.md
-source_hash: "1725d443"
+source_hash: "f28feb2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $M$ là ma trận thực vì $s$ và $t$ là số thực. Cột đầu tiên c�
 Đặt $H - \sigma_1 I = Q_1 R_1$, $H_1 = R_1 Q_1 + \sigma_1 I = Q_1^{*} H Q_1$, và $H_1 - \sigma_2 I = Q_2 R_2$. Khi đó
 $$ Q_1 Q_2 R_2 R_1 = Q_1 (H_1 - \sigma_2 I) R_1 = (H - \sigma_2 I) Q_1 R_1 = (H - \sigma_2 I)(H - \sigma_1 I) = M . $$
 Vậy $Q_1 Q_2$ nhân với $R_2 R_1$ là một phân tích QR của $M$, một ma trận khả nghịch. Phân tích QR của một ma trận khả nghịch là duy nhất, sai khác một thừa số đường chéo unita. Vậy $Q = Q_1 Q_2$ bằng ma trận $Q$ thực của $M$, sai khác một thừa số đường chéo unita, và bằng đúng nó nếu $R_1$, $R_2$ và $R$ có đường chéo dương. Bước thứ hai cho $Q^{*} H Q$.
+:::
+
+::: lean prop:qra-double-shift-real
 :::
 
 Việc lập $M$ tốn cỡ $n^{3}$ flop. Định lý Q ẩn tránh được việc đó: ta chỉ cần $Q e_1$, một bội của $M e_1$.

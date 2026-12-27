@@ -204,6 +204,7 @@ The code was checked with Lean 4.36.0 and Mathlib.
 $$ {*}111, \quad {*}000, \quad 1{*}10, \quad 110{*}, \quad 10{*}1, \quad 0{*}01, \quad 01{*}0, \quad 001{*} . $$
 
 An edge is covered once for each place where one word has 1 and the other has 0. A check of the 28 pairs gives 1 or 3 such places. The edges $12$, $36$, $48$ and $57$ are covered three times, and the others once. As a test, $4 \cdot 9 = 36 = 24 + 3 \cdot 4$.
+
 3. For $n = 3$ the bound is 1. But one biclique has no triangle, so it cannot cover the three edges of $K_3$. Two are enough by @thm:ldim-graham-pollak.
 :::
 
@@ -215,6 +216,7 @@ An edge is covered once for each place where one word has 1 and the other has 0.
 $$ Q_2 = 1 - (1 - E_1)(1 - E_2)(1 - E_4), \qquad Q_3 = 1 - (1 - E_1^2)(1 - E_3^2) . $$
 
 Then $Q_2$ is even exactly when $8 \mid j$. Modulo 3 each factor $1 - E_r^2$ is 0 or 1, so $Q_3$ is divisible by 3 exactly when $9 \mid j$. The degrees are 7 and 8. Put $Q = 3 Q_2 + 4 Q_3$. It is congruent to $Q_2$ modulo 2 and to $Q_3$ modulo 3. So $6 \mid Q(x)$ exactly when $72 \mid j$. Since $0 \le j \le 71$, this means $j = 0$.
+
 4. For values 0 and 1 we can replace $z_i^e$ by $z_i$. So modulo 6 the polynomial is $\sum_I c_I \prod_{i \in I} z_i$, where $I$ runs over the subsets of $[71]$ with at most 8 elements and $c_I \in \{0, \dots, 5\}$. Let $S_w$ be the set of all triples $(I, u, c)$ with $1 \le c \le c_I$, where $u$ is the part of the word $w$ at the places in $I$. The words $w$ and $w'$ have a common triple $(I, u, c)$ exactly when they agree at all places in $I$. So $\lvert S_w \cap S_{w'} \rvert = \sum_I c_I \prod_{i \in I} z_i$.
 5. For $w = w'$ all $z_i$ are 1, so $\lvert S_w \rvert = \sum_I c_I = k$ is the same for all words, and $k \equiv Q(0) \equiv 0 \pmod 6$. For $w \ne w'$ some $1 - z_i$ is 1, so the size of the intersection is not divisible by 6. In particular the sets are different, so $k > 0$. There are $q^{71}$ sets. The number $h$ of all triples is at most $5 \sum_{i \le 8} \binom{71}{i} q^i \le C q^8$ with $C = 5 \cdot 2^{71}$. So $\binom h5 \le h^5 \le C^5 q^{40}$, and this is smaller than $q^{71}$ for large $q$. The source uses higher powers of 2 and 3. Then the number of variables grows faster than the degree, and the number of sets is larger than each fixed power of $h$.
 :::

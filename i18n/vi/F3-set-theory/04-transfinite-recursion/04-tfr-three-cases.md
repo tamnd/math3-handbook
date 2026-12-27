@@ -1,7 +1,7 @@
 ---
 title: Đệ quy với ba trường hợp
 source: content/F3-set-theory/04-transfinite-recursion/04-tfr-three-cases.md
-source_hash: "acbd9aff"
+source_hash: "af141638"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Phần lớn các định nghĩa bằng đệ quy siêu hạn không dùng toàn
 
 ::: proposition prop:tfr-three-cases (Đệ quy với ba trường hợp)
 Cho $a$ là một tập, và $G_1$ và $G_2$ là các hàm lớp trên mọi tập. Có đúng một hàm lớp $F$ trên các số thứ tự sao cho
+
 1. $F(0) = a$;
 2. $F(\alpha + 1) = G_1(F(\alpha))$ với mọi số thứ tự $\alpha$;
 3. $F(\lambda) = G_2(F \restriction \lambda)$ với mọi số thứ tự giới hạn $\lambda$.
