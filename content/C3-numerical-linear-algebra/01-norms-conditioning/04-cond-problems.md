@@ -25,6 +25,9 @@ $$ \frac{\lVert A \Delta x \rVert / \lVert Ax \rVert}{\lVert \Delta x \rVert / \
 Its supremum over $\Delta x \ne 0$ is $\lVert A \rVert \, \lVert x \rVert / \lVert Ax \rVert$, for changes of every size, so the limit in @eq:flp-kappa is this value. Since $\lVert x \rVert = \lVert A^{-1} A x \rVert \le \lVert A^{-1} \rVert \, \lVert Ax \rVert$, it is at most $\kappa(A)$. Equality holds when $\lVert A^{-1} w \rVert = \lVert A^{-1} \rVert \, \lVert w \rVert$ for $w = Ax$, and such a $w \ne 0$ exists because the maximum in @eq:cond-operator-norm is attained. Part 2 is part 1 for the matrix $A^{-1}$, since $\kappa(A^{-1}) = \kappa(A)$.
 :::
 
+::: lean prop:cond-matvec
+:::
+
 So the same number $\kappa(A)$ bounds the condition of the product and of the solution, but for a given $x$ or $b$ the problem can be much better conditioned. For the matrix of @fig:cond-opening and $b = (1, 1)$ the solution is $x = (1, 0)$, and the condition number of part 2 is $\lVert A^{-1} \rVert_\infty = (2 + \delta)/\delta$, half of $\kappa_\infty(A)$, as we found there.
 
 ## The inverse
@@ -69,6 +72,9 @@ $$ (A + \Delta A)(cx) = c \big( w - \varepsilon \lVert A \rVert \, w \, y^* x \b
 This equals $b + \Delta b = (1 + \varepsilon) w$ for $c = (1 + \varepsilon)/(1 - \varepsilon \kappa(A))$. So $\Delta x = (c - 1) x$, and
 $$ \frac{\lVert \Delta x \rVert}{\lVert x \rVert} = c - 1 = \frac{\varepsilon (\kappa(A) + 1)}{1 - \varepsilon \kappa(A)} . $$
 Here $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert = 1$, so this is the first bound of @eq:cond-perturbation.
+:::
+
+::: lean thm:cond-perturbation
 :::
 
 The second bound is A2's bound with $\lVert E \rVert / \lVert A \rVert$ and $\lVert e \rVert / \lVert b \rVert$ both at most $\varepsilon$. The first bound is sharper. Its two terms separate the two sources of error: $\kappa(A)$ comes from the change of $A$, and $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert$, the condition number of part 2 of @prop:cond-matvec, comes from the change of $b$. When only $b$ changes, the first term is absent.

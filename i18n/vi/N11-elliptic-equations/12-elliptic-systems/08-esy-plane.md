@@ -1,7 +1,7 @@
 ---
 title: "Hai chiều, và các ánh xạ vào mặt cầu"
 source: content/N11-elliptic-equations/12-elliptic-systems/08-esy-plane.md
-source_hash: "05981393"
+source_hash: "0701ed9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ reviewed_by: ""
 
 ::: corollary cor:esy-plane (Hệ trong mặt phẳng)
 Lấy $n = 2$, và cho $U \subset \mathbb{R}^2$ là một tập mở.
+
 1. Cho $A$ đo được trên $U$, thỏa mãn điều kiện Legendre, với các hằng số $a_0$, $a_1$, và cho $u \in H^1(U; \mathbb{R}^N)$ là một nghiệm yếu của $\operatorname{div}(A \nabla u) = 0$. Khi đó $u$ liên tục Hölder trên các tập con compact của $U$ với số mũ $1 - \frac2p$, trong đó $p > 2$ là số trong @lem:esy-meyers. Số này chỉ phụ thuộc vào $N$, $a_0$ và $a_1$.
 2. Trong @thm:esy-partial, tập kỳ dị rỗng khi $n = 2$.
 :::

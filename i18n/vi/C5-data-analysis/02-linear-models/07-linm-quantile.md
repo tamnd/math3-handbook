@@ -1,7 +1,7 @@
 ---
 title: "Hồi quy phân vị"
 source: content/C5-data-analysis/02-linear-models/07-linm-quantile.md
-source_hash: "68ed5c07"
+source_hash: "38ad7727"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,7 @@ Với $\tau = 1/2$ nó bằng $\lvert u \rvert / 2$. Với $u^+ = \max(u, 0)$ v�
 
 ::: theorem thm:linm-quantile-minimizer (Các phân vị cực tiểu hóa hàm tổn thất check)
 Cho $y_1, \ldots, y_n$ là các số thực, với các thống kê thứ tự $y_{(1)} \le \cdots \le y_{(n)}$, cho $0 < \tau < 1$, và cho $f(q) = \sum_i \rho_\tau(y_i - q)$.
+
 1. Một số $q$ cực tiểu hóa $f$ khi và chỉ khi $\#\{i : y_i < q\} \le n\tau \le \#\{i : y_i \le q\}$.
 2. [[sample-quantile|Phân vị mẫu]] $y_{(\lceil n\tau \rceil)}$ (@def:desc-sample-quantile) cực tiểu hóa $f$. Nếu $n\tau$ không là số nguyên, nó là điểm cực tiểu duy nhất. Nếu $n\tau = k$ là một số nguyên, các điểm cực tiểu là khoảng $[y_{(k)}, y_{(k+1)}]$.
 :::
@@ -49,6 +50,7 @@ là phân vị hồi quy tại mức $\tau$, và việc khớp nó là **hồi q
 
 ::: theorem thm:linm-quantile-lp (Hồi quy phân vị là một quy hoạch tuyến tính)
 Cho $X$ là ma trận $n \times p$ có hạng $p$, cho $y \in \mathbb{R}^n$, và cho $0 < \tau < 1$.
+
 1. Giá trị nhỏ nhất của $F_\tau$ bằng giá trị nhỏ nhất của [[linear-program|quy hoạch tuyến tính]]
 $$ \min_{\beta, u, v}\ \tau\, \mathbf{1}^{\mathsf T} u + (1 - \tau)\, \mathbf{1}^{\mathsf T} v \quad \text{subject to} \quad X\beta + u - v = y ,\ u \ge 0 ,\ v \ge 0 , $$ {#eq:linm-quantile-lp}
 với $\beta$ tự do. Một vectơ $\beta$ cực tiểu hóa $F_\tau$ khi và chỉ khi $(\beta, r^+, r^-)$ là nghiệm của @eq:linm-quantile-lp, trong đó $r = y - X\beta$ và các phần được lấy theo từng phần tử.

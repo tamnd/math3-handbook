@@ -18,8 +18,8 @@ assert pow(Y, A, P) == pow(X, B, P) == 348
 ALT = ("Three boxes in a row. The first box, discrete logarithm, gives g to the a and asks for a. The second, "
        "computational Diffie-Hellman, gives g to the a and g to the b and asks for g to the ab. The third, decisional "
        "Diffie-Hellman, gives three elements and asks whether the third is g to the ab. An arrow from the first box "
-       "to the second is labelled compute Y to the a, and an arrow from the second to the third is labelled compare "
-       "with Z. A note under the third box says that it is easy in the full group modulo p.")
+       "to the second has the label Y to the a, and an arrow from the second to the third has the label Z prime "
+       "equals Z. A note under the third box says that it is easy in the full group modulo p.")
 
 BOXES = [
     ("discrete logarithm", r"g^a", r"a"),

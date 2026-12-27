@@ -46,6 +46,7 @@ Now the dipole takes the place of the point charge.
 
 ::: proposition prop:unfm-dipole (The dipole function) {lean="none: the proof uses the method of Perron and differentials with given singularities, which Mathlib does not have"}
 Let $X$ be a simply connected Riemann surface, $p \in X$, and $z$ a chart with $z(p) = 0$.
+
 1. There is a meromorphic function $f_p$ on $X$ whose only pole is $p$, such that $f_p - \frac{1}{z}$ is holomorphic near $p$ and $df_p$ has finite norm outside each neighbourhood of $p$.
 2. If $X$ has small cutoffs, then $f_p$ is bounded outside each neighbourhood of $p$.
 :::

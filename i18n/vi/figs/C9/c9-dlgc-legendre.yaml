@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-dlgc-legendre.py in Vietnamese.
+'$a \text{ even},\ b \text{ even}$': '$a \text{ chẵn},\ b \text{ chẵn}$'
+'$a \text{ even},\ b \text{ odd}$': '$a \text{ chẵn},\ b \text{ lẻ}$'
+'$a \text{ odd},\ b \text{ even}$': '$a \text{ lẻ},\ b \text{ chẵn}$'
+'$a \text{ odd},\ b \text{ odd}$': '$a \text{ lẻ},\ b \text{ lẻ}$'
+alt:
+  c9-dlgc-legendre: "Một bảng có bốn hàng, mỗi hàng ứng với một cặp tính chẵn lẻ của a và b, và bốn cột: ký hiệu của g mũ a, của g mũ b, của g mũ ab, và của một phần tử có phân phối đều. Ba cột đầu chứa cộng 1 hoặc trừ 1. Cột thứ ba bằng trừ 1 chỉ ở hàng mà a và b đều lẻ. Cột cuối cùng chứa cộng hoặc trừ 1, ở mỗi hàng với xác suất một nửa cho mỗi giá trị. Hàng “a lẻ, b chẵn” của ví dụ được đánh dấu."

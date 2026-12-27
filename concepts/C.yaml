@@ -5377,6 +5377,15 @@
     vi: tấn công Wiener
   home: C9/05-rsa-encryption/05-rsac-small-exponents
   prerequisites: [rsa, cf-convergent]
+- id: oaep-padding
+  term:
+    en: OAEP
+    vi: OAEP
+  forms:
+    en: [optimal asymmetric encryption padding]
+    vi: [phần đệm mã hóa bất đối xứng tối ưu]
+  home: C9/05-rsa-encryption/06-rsac-padding
+  prerequisites: [rsa-problem, public-key-encryption, random-oracle-model]
 - id: rabin-cryptosystem
   term:
     en: Rabin cryptosystem
@@ -5538,7 +5547,7 @@
 - id: cramer-shoup-cryptosystem
   term:
     en: Cramer-Shoup cryptosystem
-    vi: hệ mã Cramer-Shoup
+    vi: hệ mật Cramer-Shoup
   forms:
     en: [scheme of Cramer and Shoup]
   home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
@@ -5557,12 +5566,13 @@
     vi: mô hình nhóm tổng quát
   forms:
     en: [generic algorithm, generic algorithms]
+    vi: [thuật toán tổng quát, các thuật toán tổng quát]
   home: C9/06-discrete-logarithms/06-dlgc-generic
   prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
 - id: index-calculus
   term:
     en: index calculus
-    vi: phép tính chỉ số
+    vi: phương pháp tính chỉ số
   forms:
     en: [index calculus method]
   home: C9/06-discrete-logarithms/07-dlgc-index-calculus
@@ -6876,7 +6886,7 @@
 - id: metric-closure-of-a-graph
   term:
     en: metric closure of a graph
-    vi: bao đóng metric của đồ thị
+    vi: bao đóng mêtric của đồ thị
   forms:
     en: [metric closure]
   home: C7/01-graph-problems/07-gopt-transform
@@ -6969,3 +6979,131 @@
   home: C7/02-polyhedra-duality/08-pldy-separation
   prerequisites: [separation-problem, positive-definite]
   mathlib: none
+# C7 Chapter 3 Shortest paths and spanning trees
+- id: feasible-potential
+  term:
+    en: feasible potential
+    vi: thế chấp nhận được
+  forms:
+    en: [feasible potentials]
+    vi: [các thế chấp nhận được]
+  home: C7/03-paths-trees/02-spst-potentials
+  prerequisites: [negative-cycle, linear-program]
+  mathlib: none
+- id: a-star-search
+  term:
+    en: A* search
+    vi: tìm kiếm A*
+  forms:
+    en: [A* algorithm]
+    vi: [thuật toán A*]
+  home: C7/03-paths-trees/02-spst-potentials
+  prerequisites: [feasible-potential, shortest-path-weight]
+  mathlib: none
+- id: minimum-mean-cycle
+  term:
+    en: minimum mean cycle
+    vi: chu trình có trung bình nhỏ nhất
+  forms:
+    en: [minimum mean cycles]
+    vi: [các chu trình có trung bình nhỏ nhất]
+  home: C7/03-paths-trees/04-spst-mean-cycle
+  prerequisites: [feasible-potential, negative-cycle]
+  mathlib: none
+- id: spanning-tree-polytope
+  term:
+    en: spanning tree polytope
+    vi: đa diện cây khung
+  forms:
+    en: [spanning tree polytopes]
+    vi: [các đa diện cây khung]
+  home: C7/03-paths-trees/05-spst-tree-polytope
+  prerequisites: [spanning-tree, incidence-vector]
+  mathlib: none
+- id: cut-relaxation
+  term:
+    en: cut relaxation
+    vi: bài toán nới lỏng theo lát cắt
+  forms:
+    en: [cut relaxations]
+    vi: [các bài toán nới lỏng theo lát cắt]
+  home: C7/03-paths-trees/06-spst-cut-relaxation
+  prerequisites: [spanning-tree-polytope, linear-program]
+  mathlib: none
+- id: minimum-cost-arborescence
+  term:
+    en: minimum-cost arborescence
+    vi: cây có hướng từ gốc có chi phí nhỏ nhất
+  forms:
+    en: [minimum-cost arborescences]
+    vi: [các cây có hướng từ gốc có chi phí nhỏ nhất]
+  home: C7/03-paths-trees/07-spst-arborescences
+  prerequisites: [arborescence, minimum-spanning-tree]
+  mathlib: none
+# C9 Chapter 11 The post-quantum standards
+- id: post-quantum-cryptography
+  term:
+    en: post-quantum cryptography
+    vi: mật mã hậu lượng tử
+  home: C9/11-post-quantum/01-pqcs-opening
+  prerequisites: [security-game]
+- id: module-lwe
+  term:
+    en: module learning with errors
+    vi: học với lỗi trên môđun
+  forms:
+    en: [module-LWE]
+  home: C9/11-post-quantum/02-pqcs-module-lwe
+  prerequisites: [learning-with-errors, quotient-ring]
+- id: number-theoretic-transform
+  term:
+    en: number-theoretic transform
+    vi: biến đổi lý thuyết số
+  forms:
+    en: [number-theoretic transforms]
+  home: C9/11-post-quantum/03-pqcs-ntt
+  prerequisites: [discrete-fourier-transform, quotient-ring, primitive-root-of-unity]
+- id: fujisaki-okamoto-transform
+  term:
+    en: Fujisaki-Okamoto transform
+    vi: phép biến đổi Fujisaki-Okamoto
+  home: C9/11-post-quantum/05-pqcs-fo
+  prerequisites: [security-game, hash-function]
+- id: ml-kem
+  term:
+    en: ML-KEM
+    vi: ML-KEM
+  home: C9/11-post-quantum/04-pqcs-ml-kem
+  prerequisites: [module-lwe, key-encapsulation-mechanism]
+- id: fiat-shamir-with-aborts
+  term:
+    en: Fiat-Shamir with aborts
+    vi: Fiat-Shamir có hủy
+  home: C9/11-post-quantum/06-pqcs-ml-dsa
+  prerequisites: [rejection-sampler, hash-function]
+- id: ml-dsa
+  term:
+    en: ML-DSA
+    vi: ML-DSA
+  home: C9/11-post-quantum/06-pqcs-ml-dsa
+  prerequisites: [module-lwe, fiat-shamir-with-aborts]
+- id: few-time-signature
+  term:
+    en: few-time signature
+    vi: chữ ký dùng vài lần
+  forms:
+    en: [few-time signatures]
+  home: C9/11-post-quantum/07-pqcs-slh-dsa
+  prerequisites: [hash-function]
+- id: slh-dsa
+  term:
+    en: SLH-DSA
+    vi: SLH-DSA
+  home: C9/11-post-quantum/07-pqcs-slh-dsa
+  prerequisites: [hash-function, few-time-signature]
+- id: hybrid-key-exchange
+  term:
+    en: hybrid key exchange
+    vi: trao đổi khóa lai
+  home: C9/11-post-quantum/08-pqcs-next
+  prerequisites: [diffie-hellman, post-quantum-cryptography]

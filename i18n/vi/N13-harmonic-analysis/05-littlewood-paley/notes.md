@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N13-harmonic-analysis/05-littlewood-paley/notes.md
-source_hash: "5674f822"
+source_hash: "df88c14c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Littlewood và Paley công bố định lý về các khối nhị phân của c
 
 ## Đi tiếp từ đây
 
-Chương 6 dùng các mảnh để chứng minh rằng một hàm $m$ là một nhân tử trên $L^p$ khi nó trơn trên mỗi quãng tám, đều theo các quãng tám. Trong Chương 7 bình phương của $t \, \partial_t u$ cho một độ đo trên nửa không gian, và độ đo này mô tả các hàm có dao độ trung bình bị chặn. Trong Chương 8 tích phân diện tích mô tả không gian Hardy, là không gian thay cho $L^1$ trong @thm:hlp-g-function. Các hàm Haar (@prop:hilb-haar-complete) cũng chia một hàm theo các tỉ lệ, nhưng chúng có các bước nhảy; C6 dựng các sóng con trơn. N22 dùng các cận như vậy cho các phương trình thay đổi theo thời gian.
+Chương 6 dùng các mảnh để chứng minh rằng một hàm $m$ là một nhân tử trên $L^p$ khi nó trơn trên mỗi quãng tám, đều theo các quãng tám. Trong Chương 7 bình phương của $t \, \partial_t u$ cho một độ đo trên nửa không gian, và độ đo này mô tả các hàm có dao độ trung bình bị chặn. Trong Chương 8 tích phân diện tích mô tả không gian Hardy, là không gian thay cho $L^1$ trong @thm:hlp-g-function. Các hàm Haar (@prop:hilb-haar-complete) cũng chia một hàm theo các tỉ lệ, nhưng chúng có các bước nhảy. C6 dựng các sóng con khác có giá compact, đó là các sóng con Daubechies. N22 dùng các cận như vậy cho các phương trình thay đổi theo thời gian.
 
 ## Sách khác
 

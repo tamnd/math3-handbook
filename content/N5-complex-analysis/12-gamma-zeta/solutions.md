@@ -121,7 +121,8 @@ title: Solutions
 :::
 
 ::: solution exr:gz-lean
-1. and 2. The two proofs below rewrite the instance of the lemma.
+1 and 2. The two proofs below rewrite the instance of the lemma.
+
 3. For $s = -n$, $\Gamma(-n) = 0$ in Mathlib and $\sin(-\pi n) = 0$, so both sides are $0$. For $s = n \ge 1$, $\Gamma(1 - n) = 0$ in the same way. The third example below shows the first case.
 
 ```lean

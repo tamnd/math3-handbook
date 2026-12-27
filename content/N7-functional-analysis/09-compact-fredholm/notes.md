@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Fredholm solved the integral equations of the second kind with a continuous kernel in 1903, by determinants, as limits of finite linear systems [@fredholm1903]. @exr:fred-fredholm1903 follows his determinant. Hilbert treated the symmetric kernels in 1904, and expanded functions in their eigenfunctions [@hilbert1904]. Riesz studied the equation $x - T x = y$ for a compact $T$ on the continuous functions with the maximum norm, with no inner product [@riesz1918]. His lemma on almost orthogonal elements gives the theory of Section 9.4.
+Fredholm solved the integral equations of the second kind with a continuous kernel in 1903, by series of determinants [@fredholm1903]. @exr:fred-fredholm1903 follows his determinant. In 1904 Hilbert derived these series as limits of finite linear systems. He also treated the symmetric kernels, and expanded functions in their eigenfunctions [@hilbert1904]. Riesz studied the equation $x - T x = y$ for a compact $T$ on the continuous functions with the maximum norm, with no inner product [@riesz1918]. His lemma on almost orthogonal elements gives the theory of Section 9.4.
 
 Schauder proved in 1930 that the adjoint of a compact operator is compact [@schauder1930b], and in the same volume he proved his fixed point theorem [@schauder1930]. Nyström replaced the integral by a quadrature rule in the same year [@nystrom1930]. Aronszajn and Smith found the invariant subspaces of compact operators in 1954 [@aronszajnsmith1954], and Lomonosov extended their result in 1973 [@lomonosov1973]. In the same year Enflo built a separable Banach space without the approximation property [@enflo1973]. [@pietsch2007] tells the history of compact and Fredholm operators.
 

@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/A6-modules/99-back/02-a6-where-next.md
-source_hash: "9148e500"
+source_hash: "28f956b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Các Chương 11 đến 14 đã nghiên cứu các vành gần với vành nửa
 
 ## Bên cạnh cuốn sách này
 
-A5 Lý thuyết Galois và F6 Lý thuyết phạm trù cũng là các cuốn sách của năm thứ ba. A5 nghiên cứu các mở rộng trường và nhóm Galois của chúng, và các tích tensor của trường của Chương 5 cùng các tích chéo được nhắc tới trong Chương 13 trở lại ở đó với các nhóm Galois. F6 đưa ra ngôn ngữ của phạm trù, hàm tử và phép biến đổi tự nhiên, trong đó phép liên hợp của Chương 6 và định lý Morita của Chương 14 là các trường hợp riêng của những định lý tổng quát. Có hai cuốn sách trình bày nội dung của cuốn này sâu hơn: các bài giảng của Lam về môđun và vành [@lam1999], và cuốn sách của Anderson và Fuller về vành và phạm trù các môđun [@andersonfuller1992].
+A5 Lý thuyết Galois và F6 Lý thuyết phạm trù cũng là các cuốn sách của năm thứ ba. A5 nghiên cứu các mở rộng trường và nhóm Galois của chúng. Đó là các nhóm trong các tích chéo của Mục 13.8, mà A10 nghiên cứu bằng đối đồng điều nhóm. F6 đưa ra ngôn ngữ của phạm trù, hàm tử và phép biến đổi tự nhiên, trong đó phép liên hợp của Chương 6 và định lý Morita của Chương 14 là các trường hợp riêng của những định lý tổng quát. Có hai cuốn sách trình bày nội dung của cuốn này sâu hơn: các bài giảng của Lam về môđun và vành [@lam1999], và cuốn sách của Anderson và Fuller về vành và phạm trù các môđun [@andersonfuller1992].

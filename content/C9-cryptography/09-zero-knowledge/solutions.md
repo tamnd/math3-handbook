@@ -91,15 +91,15 @@ Completeness: $g^z = g^{k + ew} = a_1 A^e$, and $h^z = h^{k + ew} = a_2 B^e$.
 
 Special soundness: from $(a, e, z)$ and $(a, e', z')$ with $e \ne e'$, divide the checks: $g^{z - z'} = A^{e - e'}$ and $h^{z - z'} = B^{e - e'}$. Put $w = (z - z')(e - e')^{-1} \bmod q$. Then $A = g^w$ and $B = h^w$.
 
-Simulator: given $e$, draw a uniform $z$ and put $a_1 = g^z A^{-e}$ and $a_2 = h^z B^{-e}$. In an honest run with the challenge $e$, $z = k + ew$ is uniform because $k$ is, and $a$ is the same function of $(e, z)$ by the checks. So both laws are equal.
+Simulator: given $e$, draw a uniform $z$ and put $a_1 = g^z A^{-e}$ and $a_2 = h^z B^{-e}$. In an honest run with the challenge $e$, $z = k + ew$ is uniform because $k$ is, and $a$ is the same function of $(e, z)$ by the checks. So both laws are equal. The choice of $a_1$ and $a_2$ solves both checks, so the triple is accepting for every $(h, A, B)$, also when the two logarithms differ.
 :::
 
 ::: solution exr:zkpf-or
-Completeness: the simulated side is accepting, since the output of a simulator has the law of honest runs, which are accepted. The honest side is accepting for the challenge $e_b$, and $e_0 + e_1 = e$ by construction.
+Completeness: the simulated side is accepting by property 3 of @def:zkpf-sigma, also when its statement is false. The honest side is accepting for the challenge $e_b$, and $e_0 + e_1 = e$ by construction.
 
 Special soundness: let $(a_0, a_1)$ have two accepting answers for the challenges $e \ne e'$, with parts $e_0, e_1$ and $e_0', e_1'$. Since $e_0 + e_1 \ne e_0' + e_1'$, some side $i$ has $e_i \ne e_i'$. On that side there are two accepting transcripts with one first message, and the extractor of side $i$ gives a witness for $x_i$.
 
-Simulator: given $e$, draw a uniform $e_0$, put $e_1 = e - e_0$, and run the simulators of both sides on $e_0$ and $e_1$.
+Simulator: given $e$, draw a uniform $e_0$, put $e_1 = e - e_0$, and run the simulators of both sides on $e_0$ and $e_1$. By property 3 on each side both parts are accepting for every $(x_0, x_1)$, and $e_0 + e_1 = e$. So the output is always accepting.
 
 Same law for both $b$: fix $e$. In an honest run with side $b$, the challenge $e_{1-b}$ is uniform, so $e_b = e - e_{1-b}$ is uniform too. Side $1 - b$ comes from its simulator on $e_{1-b}$. Side $b$ is an honest run with the challenge $e_b$, and it has the law of the simulator of side $b$ on $e_b$. So the transcript has the law of the simulator above, and this law does not depend on $b$.
 :::

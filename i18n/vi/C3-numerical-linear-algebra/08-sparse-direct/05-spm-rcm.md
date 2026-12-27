@@ -1,7 +1,7 @@
 ---
 title: Các thứ tự làm giảm dải băng
 source: content/C3-numerical-linear-algebra/08-sparse-direct/05-spm-rcm.md
-source_hash: "a7d3627e"
+source_hash: "b6697b95"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$\operatorname{Env}(A) = \{ (i, j) : f_i \le j < i \}.$$
 Kích thước của nó là $\lvert \operatorname{Env}(A) \rvert = \sum_i (i - f_i)$, và nửa độ rộng băng là $\beta = \max_i (i - f_i)$.
 :::
 
+::: lean def:spm-envelope
+:::
+
 Bao còn được gọi là profile. Vì $i - f_i \le \beta$, $\lvert \operatorname{Env}(A) \rvert \le n \beta$, và bao có thể nhỏ hơn nhiều so với dải băng. Một bộ giải theo bao lưu mỗi hàng của $L$ từ $f_i$ tới $i$ thành một mảnh liền nhau, không có chỉ số cho từng phần tử.
 
 ::: theorem thm:spm-envelope-fill (Phần lấp đầy nằm trong bao)
@@ -24,6 +27,9 @@ Cho $A$ đối xứng xác định dương với $A = LL^{\mathsf T}$. Nếu $l_
 
 ::: proof
 Cho $l_{ij} \ne 0$ với $j < i$. Theo @thm:spm-fill-path, $G(A)$ có một đường đi $i, v_1, \dots, v_t = j$ với $v_s < j$ khi $s < t$. Khi đó $a_{i v_1} \ne 0$ và $v_1 \le j$, nên $f_i \le j$. Với phần thứ hai, $a_{i f_i} \ne 0$, và mọi phần tử khác không của $A$ là một phần tử khác không của $L$.
+:::
+
+::: lean thm:spm-envelope-fill
 :::
 
 Vậy một bộ giải theo bao không cần giai đoạn ký hiệu nào ngoài các số $f_i$. Nhưng nó cũng lưu các số không của bao không bị lấp đầy.

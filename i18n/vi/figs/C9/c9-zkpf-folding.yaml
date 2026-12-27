@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-zkpf-folding.py in Vietnamese.
+alt:
+  c9-zkpf-folding: "Bốn hàng ô. Hàng trên cùng chứa vectơ a = (1, 2, ..., 8) độ dài 8. Bên dưới là các hàng độ dài 4, 2 và 1, mỗi hàng được làm từ hàng ở trên với một câu thách đấu: 516, rồi 467, rồi 91. Ô cuối cùng chứa 753. Ở mỗi bước, bên chứng minh gửi hai số L và R, được ghi ở bên phải: (575, 1022), (1863, 745), (81, 1435)."

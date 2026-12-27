@@ -55,6 +55,9 @@ theorem two_roundings (u d₁ d₂ : ℝ) (h0 : 0 ≤ u) (h1 : 2 * u < 1)
 ```
 :::
 
+::: lean exr:bks-lean-gamma-two
+:::
+
 ::: exercise exr:bks-sum-order {level=2}
 Let $\hat{s}$ be the sum of $x_1, \dots, x_n$ from left to right under the standard model.
 

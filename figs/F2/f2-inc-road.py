@@ -1,5 +1,6 @@
-"""F2, Chapter 11, fig:inc-road. The results of the chapter as a graph. Dashed boxes are stated here and proved in
-F5: representability and the derivability conditions. The other boxes are proved in the chapter.
+"""F2, Chapter 11, fig:inc-road. The results of the chapter as a graph. Dashed boxes are stated without
+proof: representability, which F5 proves, and the derivability conditions, of which F5 proves the first. The other
+boxes are proved in the chapter.
 
 The program checks that each edge joins two boxes, that boxes do not overlap, and that the graph has no cycle.
 """

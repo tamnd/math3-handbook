@@ -88,7 +88,7 @@ All matrices $M^{(n)}$ have determinant $\pm 1$, so $\lVert M^{(n)} \rVert \ge 1
 The numbers $\frac1n \log \lVert M^{(n)} \rVert$ for five random products of the matrices in @ex:bkh-fibonacci, with $n$ on a logarithmic scale. The dashed line is $\lambda = 0.12397\ldots$.
 :::
 
-How do the vectors $M^{(n)}(x) v$ grow for one fixed $v$? This is the question of Oseledets' theorem, which finds all the exponents of the product. The volume N27 proves it.
+How do the vectors $M^{(n)}(x) v$ grow for one fixed $v$? This is the question of Oseledets' theorem, which finds all the exponents of the product. The planned volume N42 on smooth ergodic theory proves it.
 
 ::: check chk:bkh-kingman
 1. Let $a_n = \sqrt n$. Is the sequence subadditive? What is the limit of $\frac{a_n}{n}$?

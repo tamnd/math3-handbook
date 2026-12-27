@@ -63,6 +63,7 @@ Let $U = \{(x, y) \in \mathbb{R}^2 : |y| < e^{-x^2}\}$. Show that $|U| = 2\sqrt\
 ::: exercise exr:trid-polygon {level=4 source=kac1966}
 Kac [@kac1966] reports that for a polygon $U$ with the angles $\alpha_1, \ldots, \alpha_m$,
 $$ \operatorname{tr} e^{t\Delta_U} = \frac{|U|}{4\pi t} - \frac{|\partial U|}{8\sqrt{\pi t}} + \sum_i \frac{\pi^2 - \alpha_i^2}{24\pi\alpha_i} + o(1) . $$
+
 1. Check the constant term for the square of side $\pi$ with @eq:trid-square-trace.
 2. The triangle $0 < y < x < \pi$ has the Dirichlet eigenvalues $j^2 + k^2$ with $j > k \ge 1$. Compute its heat trace up to $o(1)$ from @eq:trid-square-trace, and check all three terms of the formula, with the constant $\frac38$.
 3. Show that among all triangles the constant term is smallest for the equilateral one, where it is $\frac13$.
@@ -70,6 +71,7 @@ $$ \operatorname{tr} e^{t\Delta_U} = \frac{|U|}{4\pi t} - \frac{|\partial U|}{8\
 
 ::: exercise exr:trid-liyau1983 {level=4 source=liyau1983}
 Li and Yau [@liyau1983] proved @eq:trid-li-yau in the form $\frac1N \sum_{k \le N} \lambda_k \ge \frac{n}{n + 2} C_n (N/|U|)^{2/n}$.
+
 1. Find $C_n$, and show that it is the constant of Weyl's law for $\lambda_N$.
 2. Show that @eq:trid-li-yau implies Berezin's inequality $\sum_k (\lambda - \lambda_k)_+ \le \frac{2}{n + 2} \omega_n |U| \lambda^{1 + n/2} / (2\pi)^n$, by writing the left side as $\max_N (N\lambda - \sum_{k \le N} \lambda_k)$.
 3. Show the converse, by choosing $\lambda$ for given $N$.

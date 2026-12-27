@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Birman-Schwinger"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/05-trid-birman-schwinger.md
-source_hash: "8f339dcc"
+source_hash: "5c67948f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,7 @@ $$ \lVert K_E \rVert_{\mathcal{S}_2}^2 = \frac{1}{16\pi^2} \int\!\!\int \frac{|V
 
 ::: theorem thm:trid-birman-schwinger (Nguyên lý Birman-Schwinger)
 Cho $V$ như trên và $E > 0$.
+
 1. Số $-E$ là một trị riêng của $H$ có bội $m$ khi và chỉ khi $1$ là một trị riêng của $K_E$ có bội $m$.
 2. Số $N(-E, H)$ các trị riêng của $H$ nhỏ hơn $-E$ bằng số các trị riêng của $K_E$ lớn hơn $1$, cả hai đều kể cả bội.
 :::

@@ -337,7 +337,7 @@ volumes:
     budget: 450
     prerequisites: [F2, F3, A5]
     msc: ["03C"]
-    status: planned
+    status: writing
   - code: F9
     title: Forcing
     slug: forcing
@@ -382,13 +382,13 @@ volumes:
     budget: 450
     prerequisites: [F3, F5, F7]
     msc: ["03F"]
-    status: planned
+    status: writing
   - code: F14
     title: Monoidal Categories
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 451
+    budget: 459
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing
@@ -2009,7 +2009,7 @@ volumes:
     slug: computational-complexity
     shelf: D
     level: graduate
-    budget: 450
+    budget: 451
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
     status: writing

@@ -1,0 +1,11 @@
+key: fips204
+type: report
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: "Module-Lattice-Based Digital Signature Standard"
+series: Federal Information Processing Standards Publication 204
+publisher: National Institute of Standards and Technology
+year: 2024
+doi: 10.6028/NIST.FIPS.204
+open: true
+note: The standard ML-DSA, published on 13 August 2024, a signature scheme of Fiat-Shamir type over a ring of polynomials, in which the signer starts again when an answer would leak the key. It gives three parameter sets in the security categories 2, 3 and 5.
