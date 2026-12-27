@@ -26,7 +26,7 @@ The definition makes sense. By @thm:opol-recurrence the polynomial is a multiple
 @fig:opol-families shows one polynomial of each family with its weight. The zeros lie where the weight lives.
 
 ::: figure fig:opol-families {fig=n23-opol-families width=1}
-(a) $P_5$ with the weight 1 on $[-1, 1]$. (b) $L_5 = L_5^{(0)}$ with the weight $e^{-x}$. (c) $H_5$ divided by 100, with the weight $e^{-x^2}$. The weights are dashed. The dots are the zeros.
+(a) $P_5$ with the weight 1 on $[-1, 1]$. (b) $L_5 = L_5^{(0)}$ with the weight $e^{-x}$. The part of the curve above 4 is cut off. (c) $H_5$ divided by 100, with the weight $e^{-x^2}$. The weights are dashed. The dots are the zeros.
 :::
 
 The families contain many old friends.
