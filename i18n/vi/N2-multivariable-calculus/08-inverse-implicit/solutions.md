@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/08-inverse-implicit/solutions.md
-source_hash: "918935b2"
+source_hash: "71eb55b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,6 +134,7 @@ Nếu $N\mathbf{h} = \mathbf{0}$ thì $\mathbf{h} = \mathbf{0}$, nên $N$ khả 
 | 6 | $1.446 \cdot 10^{-8}$ | |
 
 Từ $(2, 2, 0)$, bước thứ nhất làm sai số tăng lên: điểm xuất phát quá xa đối với @thm:newton-rn. Từ đó trở đi, số mũ của sai số tăng khoảng gấp đôi sau mỗi bước, và đồ thị của $\log_{10} e_k$ cong xuống giống như đồ thị trong @fig:inv-newton-rn-steps.
+
 3. Tại $(1.5, 1.5, 1.5)$, ma trận Jacobi có các hàng $(3, 3, 3)$, $(1, 1, 1)$ và $(1, 0, -6.75)$. Hai hàng đầu tỉ lệ, nên ma trận suy biến, và hàm Go trả về lỗi của một phần tử trụ bằng không.
 :::
 

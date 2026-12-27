@@ -1,7 +1,7 @@
 ---
 title: "Tấn công lượng tử"
 source: content/C9-cryptography/06-discrete-logarithms/08-dlgc-quantum.md
-source_hash: "498db9ed"
+source_hash: "db26208d"
 translator: agent
 reviewed_by: ""
 ---

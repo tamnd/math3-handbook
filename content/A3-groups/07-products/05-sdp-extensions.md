@@ -60,6 +60,7 @@ We do not prove the theorem in this book. @exr:sdp-schur-zassenhaus-abelian outl
 
 ::: example ex:sdp-order-12 (Groups of order 12 with a normal subgroup of order 3)
 Let $|G| = 12$, and let the Sylow 3-subgroup $N$ be normal. A Sylow 2-subgroup $H$ has order 4 and meets $N$ in $\{e\}$, so it is a complement, as the theorem predicts. So $G \cong \mathbb{Z}/3 \rtimes_\varphi H$ with $H \cong \mathbb{Z}/4$ or $H \cong V_4$, and $\varphi \colon H \to \operatorname{Aut}(\mathbb{Z}/3) \cong \{\pm 1\}$.
+
 1. With $\varphi$ trivial we get $\mathbb{Z}/12$ and $\mathbb{Z}/3 \times V_4 \cong \mathbb{Z}/6 \times \mathbb{Z}/2$.
 2. With $H = V_4$ there are three homomorphisms $\varphi$ that are not trivial, and the automorphisms of $V_4$ permute them, so by @prop:sdp-isomorphic-twists they give one group. It is $D_6 \cong S_3 \times \mathbb{Z}/2$ (@prop:sdp-hexagon), since $D_6$ has the normal subgroup $\langle r^2 \rangle$ of order 3 and the complement $\{e, r^3, s, r^3 s\} \cong V_4$.
 3. With $H = \mathbb{Z}/4$ and $\varphi_1(x) = -x$ we get a group with six elements of order 4 (@exr:sdp-compute). It is not $D_6$, which has no element of order 4.

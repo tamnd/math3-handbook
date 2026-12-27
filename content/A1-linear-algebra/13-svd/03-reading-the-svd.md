@@ -6,6 +6,7 @@ A singular value decomposition holds the answers to most questions of the first 
 
 ::: theorem thm:svd-rank (The SVD and the four subspaces)
 Let $A = U\Sigma V^{\mathsf T}$ be a singular value decomposition of the $m \times n$ matrix $A$, with $r$ positive singular values. Then $r$ is the rank of $A$, and
+
 1. $\mathbf{v}_1, \dots, \mathbf{v}_r$ is an orthonormal basis of the row space $C(A^{\mathsf T})$;
 2. $\mathbf{v}_{r+1}, \dots, \mathbf{v}_n$ is an orthonormal basis of the null space $N(A)$;
 3. $\mathbf{u}_1, \dots, \mathbf{u}_r$ is an orthonormal basis of the column space $C(A)$;

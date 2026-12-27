@@ -8,6 +8,7 @@ Finding an $N$ for every $\varepsilon$ works, but it is slow. In this section we
 
 ::: theorem thm:sql-rules (The rules for limits)
 Let $a_n \to A$ and $b_n \to B$, and let $c$ be a number. Then
+
 1. $a_n + b_n \to A + B$ and $a_n - b_n \to A - B$;
 2. $c\,a_n \to cA$;
 3. $a_n b_n \to AB$;

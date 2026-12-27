@@ -16,6 +16,7 @@ Let $x_n \to x$. By the continuity of the flow, $X^{x_n}_s \to X^x_s$ for every 
 
 ::: theorem thm:ssde-markov (The Markov property)
 Let $x \in \mathbb{R}^d$, let $f$ be bounded and Borel, and let $s \ge 0$.
+
 1. For every $t \ge 0$, $\mathbb{E}[f(X^x_{t + s}) \mid \mathcal{F}_t] = P_s f(X^x_t)$ almost surely.
 2. For every stopping time $\tau$ with $\tau < \infty$ almost surely, $\mathbb{E}[f(X^x_{\tau + s}) \mid \mathcal{F}_\tau] = P_s f(X^x_\tau)$ almost surely.
 :::

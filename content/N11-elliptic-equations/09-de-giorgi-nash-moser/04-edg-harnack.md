@@ -14,6 +14,7 @@ The mean $m_p(u, B)$ against $p$, for the values $1$ to $16$ of a positive funct
 
 ::: proposition prop:edg-moser (Powers of a positive function)
 Let $u \in H^1(B_R)$ with $u \ge \varepsilon$ for some $\varepsilon > 0$. The constants $C$ depend only on $n$, $a_0$ and $a_1$, and on $p$ and $\bar p$ where this is said.
+
 1. If $-\operatorname{div}(A \nabla u) \le 0$ and $p > 1$, then $\sup_{B_{R/2}} u \le C \, m_p(u, B_R)$, where $C$ depends also on $p$.
 2. If $-\operatorname{div}(A \nabla u) \ge 0$ and $p > 0$, then $\sup_{B_{R/2}} u^{-p} \le \frac{C}{|B_R|} \int_{B_R} u^{-p} \, dx$.
 3. If $-\operatorname{div}(A \nabla u) \ge 0$ and $0 < p < \bar p < \chi$, then $m_{\bar p}(u, B_{R/2}) \le C \, m_p(u, B_R)$, where $C$ depends also on $p$ and $\bar p$.

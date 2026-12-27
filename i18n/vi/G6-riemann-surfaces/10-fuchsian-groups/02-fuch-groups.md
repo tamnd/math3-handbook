@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Fuchs"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/02-fuch-groups.md
-source_hash: "6b855ecb"
+source_hash: "297e6c3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,7 @@ Theo @thm:conf-types, một ánh xạ Möbius là parabolic, eliptic, hyperbolic
 
 ::: proposition prop:fuch-trace-types (Các loại trong $H$) {lean="none: Lean chỉ chứng minh rằng vết phân loại các ma trận thành các loại eliptic, parabolic và hyperbolic của Mathlib; thiếu các điểm bất động, phép quay và các dạng chuẩn"}
 Cho $T \neq 1$ trong $\operatorname{PSL}(2, \mathbb{R})$ có vết $\pm \tau$.
+
 1. Nếu $|\tau| < 2$ thì $T$ là eliptic. Nó có đúng một điểm bất động $p$ trong $H$, và trong một tọa độ đĩa $w$ với $w(p) = 0$, nó là một phép quay $w \mapsto e^{i \theta} w$.
 2. Nếu $|\tau| = 2$ thì $T$ là parabolic. Nó có đúng một điểm bất động ở vô cực và không có điểm bất động nào trong $H$, và nó liên hợp trong $\operatorname{PSL}(2, \mathbb{R})$ với $z \mapsto z + 1$ hoặc với $z \mapsto z - 1$.
 3. Nếu $|\tau| > 2$ thì $T$ là hyperbolic. Nó có đúng hai điểm bất động ở vô cực và không có điểm bất động nào trong $H$, và nó liên hợp với $z \mapsto \lambda z$ với $\lambda > 1$ và $\sqrt{\lambda} + 1/\sqrt{\lambda} = |\tau|$.
@@ -47,6 +48,7 @@ Qua $C(z) = \frac{z - i}{z + i}$, các từ này cũng áp dụng cho các nhóm
 
 ::: theorem thm:fuch-discrete (Nhóm rời rạc tác động gián đoạn thực sự) {lean="none: Lean chỉ chứng minh rằng một nhóm rời rạc tác động gián đoạn thực sự; thiếu chiều ngược lại và các khẳng định về nhóm ổn định và các đĩa"}
 Cho $\Gamma$ là một nhóm con của $\operatorname{PSL}(2, \mathbb{R})$. Khi đó $\Gamma$ rời rạc khi và chỉ khi với mỗi tập compact $K \subset H$ chỉ có hữu hạn $g \in \Gamma$ với $gK \cap K \neq \varnothing$. Trong trường hợp này:
+
 1. mỗi nhóm con ổn định $\Gamma_p$ với $p \in H$ là một nhóm cyclic hữu hạn;
 2. mỗi $p \in H$ có các đĩa mở $U$ nhỏ tùy ý với $gU = U$ khi $g \in \Gamma_p$ và $gU \cap U = \varnothing$ với các $g \in \Gamma$ còn lại.
 :::
