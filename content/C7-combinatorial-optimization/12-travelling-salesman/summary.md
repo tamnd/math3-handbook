@@ -17,12 +17,13 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $c(uv)$ | the cost of the pair $uv$ of vertices, with the triangle inequality | @sec:trsp-first |
-| $\operatorname{opt}$ | the smallest cost of a tour | @sec:trsp-first |
+| $\operatorname{opt}$ | the optimal value of an instance, the smallest cost of a tour | @sec:trsp-first |
 | $T$, $M$ | a cheapest spanning tree, and a cheapest perfect matching on its vertices of odd degree | @sec:trsp-christofides |
 | $S$ | the set of the vertices with an odd degree in $T$ | @sec:trsp-christofides |
-| $x(\delta(U))$ | the sum of the $x_e$ over the edges $e$ with one end in $U$ | @sec:trsp-subtour |
+| $x(\delta(U))$ | the sum of the coordinates $x_e$ over the edges $e$ of the cut $\delta(U)$ | @sec:trsp-subtour |
 | $\operatorname{sub}$ | the value of the subtour relaxation | @sec:trsp-subtour |
-| $p_v$, $y_U$ | the price of the vertex $v$, the width of the set $U$ | @sec:trsp-subtour |
+| $p_v$ | the price of the vertex $v$ | @sec:trsp-subtour |
+| $y_U$ | the dual variable of the cut $\delta(U)$, the width of a moat | @sec:trsp-subtour |
 | $L(p)$ | the bound of a cheapest one-tree for the prices $p$ | @sec:trsp-held-karp |
 | $G_k$ | two triangles that are joined by three paths with $k$ edges each | @sec:trsp-gap |
 | $W$ | the set of the vertices with a wrong parity for a path | @sec:trsp-variants |
