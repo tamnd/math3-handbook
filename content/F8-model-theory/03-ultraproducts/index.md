@@ -10,22 +10,21 @@ The fields with $p$ elements for the first eight primes, one field in each row. 
 
 So let us agree which sets of rows are *large*, and count two lists as equal when they agree in a large set of rows. If large sets are the members of an ultrafilter, the classes of lists form a field. This is the ultraproduct of F2, and the theorem of Łoś says which sentences are true in it: those that are true in a large set of rows. If all finite sets of rows are small, the row of 2 does not count, and $1 + 1$ has an inverse. For the same reason no prime is zero in the new field, although each prime is zero in one of the rows.
 
-This chapter uses the construction as a tool. Sections 3.1 and 3.2 treat the field of the picture, recall the theorem, and add definable sets to it. Sections 3.3 and 3.4 show that an ultraproduct is large, and that it has a solution for each countable list of conditions that can be solved part by part. Section 3.5 says which classes of structures have axioms, and Section 3.6 compares two structures through their ultrapowers. The last three sections go to algebra, number theory and analysis: infinite structures that look finite, a theorem on the $p$-adic numbers, and a calculus with infinitely small numbers.
+This chapter uses the construction as a tool. Sections 3.1 and 3.2 treat the field of the picture and add definable sets to the theorem. Sections 3.3 and 3.4 show that an ultraproduct is large, and that it solves countably many conditions at once if each finite part has a solution. Section 3.5 says which classes of structures have axioms, and Section 3.6 compares two structures through their ultrapowers. The last three sections go to infinite structures that look finite, to the $p$-adic numbers, and to infinitely small numbers.
 
 ## Goals
 
 After this chapter you can:
 
 - decide with the theorem of Łoś if a sentence is true in an ultraproduct;
-- see when the answer depends on the ultrafilter, and prove that both answers occur;
-- carry definable sets and functions over to an ultraproduct;
+- prove that an answer depends on the ultrafilter;
 - find the number of elements of an ultraproduct of countable structures;
 - solve countably many conditions at the same time in an ultraproduct;
 - show that a class of structures has no first-order axioms;
 - build an isomorphism between two ultrapowers, if the continuum hypothesis holds;
 - prove that a structure is pseudofinite, or that it is not;
-- say what the theorem of Ax and Kochen says about forms over the $p$-adic numbers, and what it does not say;
-- work with infinitely small numbers and the standard part, and prove a theorem of analysis with them.
+- say what the theorem of Ax and Kochen gives for forms over the $p$-adic numbers;
+- prove a theorem of analysis with infinitely small numbers.
 
 ## Prerequisites
 

@@ -2,14 +2,14 @@
 title: The theorem and its form for expansions
 ---
 
-The theorem of Łoś speaks about formulas. This section moves it to sets and functions that formulas define. For this we add a symbol to the language, and we check that the ultraproduct does not notice the difference.
+The theorem of Łoś speaks about formulas. This section moves it to sets and functions. For this we add symbols to the language, and we check that the ultraproduct does not change.
 
 ## The theorem, in the letters of this volume
 
 Let $I$ be a nonempty set, $U$ an ultrafilter on $I$, and $(\mathfrak{M}_i)_{i \in I}$ a family of $\mathcal{L}$-structures. The language can have any size. The structures $\mathfrak{M}_i$ are the *factors*, and $i$ is an *index*. The universe of the ultraproduct $\prod_{i \in I} \mathfrak{M}_i / U$ is the set of the classes $[a]$ of functions $a \in \prod_{i \in I} M_i$ (@def:lsk-ultraproduct). For a tuple $a = (a_1, \dots, a_n)$ of such functions, let $a(i) = (a_1(i), \dots, a_n(i))$ and $[a] = ([a_1], \dots, [a_n])$. With
-$$ \| \varphi(a) \| = \{i \in I : \mathfrak{M}_i \models \varphi(a(i))\} $$
+$$ \lVert \varphi(a) \rVert = \{i \in I : \mathfrak{M}_i \models \varphi(a(i))\} $$
 the theorem of Łoś says
-$$ \prod_{i \in I} \mathfrak{M}_i / U \models \varphi([a]) \iff \| \varphi(a) \| \in U . $$
+$$ \prod_{i \in I} \mathfrak{M}_i / U \models \varphi([a]) \iff \lVert \varphi(a) \rVert \in U . $$
 
 If $U$ is the principal ultrafilter of $i_0$, then $[a] = [b]$ means $a(i_0) = b(i_0)$, and $[a] \mapsto a(i_0)$ is an isomorphism from the ultraproduct to $\mathfrak{M}_{i_0}$. So a principal ultrafilter gives back one factor, and nothing new. @exr:ulpr-principal asks for the details.
 

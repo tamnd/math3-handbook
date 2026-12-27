@@ -2,7 +2,7 @@
 title: Infinitely small numbers
 ---
 
-F2 ends its section on ultraproducts with a positive number below all $1/n$. This section uses such numbers for analysis: a limit becomes a statement about points that are infinitely near.
+F2 ends its section on ultraproducts with a positive number below all $1/n$. This section uses such numbers for analysis.
 
 ## The extended field
 
@@ -48,10 +48,10 @@ The two conditions differ in one point. In part 1 one of the points is a real nu
 ::: example ex:ulpr-one-over-x (The function $1/x$ on $(0, 1)$)
 Let $f(x) = 1/x$ on $A = (0, 1)$. If $a \in A$ is real and $x \approx a$, then $\operatorname{st}(x) = a \neq 0$ and $f(x) - f(a) = (a - x)/(ax)$ is infinitely small. So $f$ is continuous at each point. Now take $x = \varepsilon$ and $y = \varepsilon + \varepsilon^2$ in ${}^*A$. They are infinitely near, and
 $$ \frac{1}{\varepsilon} - \frac{1}{\varepsilon + \varepsilon^2} = \frac{\varepsilon^2}{\varepsilon^2 (1 + \varepsilon)} = \frac{1}{1 + \varepsilon} , $$
-which has the standard part $1$. So $f$ is not uniformly continuous. In the entry with $\varepsilon = 0.1$ the points are $0.1$ and $0.11$, and their values $10$ and $9.09\dots$ differ by $1/1.1$. The points $\varepsilon$ and $\varepsilon + \varepsilon^2$ are near the real number $0$, which is not in $A$.
+which has the standard part $1$. So $f$ is not uniformly continuous. In the entry with $\varepsilon = 0.1$ the points are $0.1$ and $0.11$, and their values $10$ and $9.09\dots$ differ by $1/1.1$. Both points are near $0$, which is not in $A$.
 :::
 
-If each point of ${}^*A$ is near a point of $A$, this cannot happen. That is the content of the theorem of Heine and Cantor, which N1 proves with subsequences (@thm:heine-cantor).
+If each point of ${}^*A$ is near a point of $A$, this cannot happen. So we get the theorem of Heine and Cantor, which N1 proves with subsequences (@thm:heine-cantor).
 
 ::: corollary cor:ulpr-heine-cantor (Heine and Cantor)
 A continuous function $f \colon [a, b] \to \mathbb{R}$ is uniformly continuous.

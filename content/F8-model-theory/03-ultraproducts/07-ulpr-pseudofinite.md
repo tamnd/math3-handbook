@@ -2,7 +2,7 @@
 title: Pseudofinite structures
 ---
 
-The field $\mathbb{K}$ is infinite, and it satisfies each sentence that all finite fields satisfy. This section studies the structures with this property. A theorem about finite structures then has a meaning for infinite ones, if first-order sentences can express it.
+The field $\mathbb{K}$ is infinite, and it satisfies each sentence that all finite fields satisfy. This section studies the structures with this property.
 
 ## Infinite, and finite for each sentence
 
@@ -32,7 +32,7 @@ Call two elements of $L$ *close* if there are only finitely many elements betwee
 
 ## Injective maps are onto
 
-A map from a finite set into itself is injective if and only if it is onto. A sentence can say this for definable maps.
+A map from a finite set into itself is injective if and only if it is onto.
 
 ::: proposition prop:ulpr-pigeonhole (Definable maps of a pseudofinite structure)
 Let $\mathfrak{M}$ be a pseudofinite structure, let $D \subseteq M^k$ be definable with parameters, and let $f \colon D \to D$ be a map whose graph is definable with parameters. Then $f$ is injective if and only if it is onto.
@@ -50,7 +50,6 @@ In a field of characteristic different from 2, the map $x \mapsto x^2$ on the no
 
 ## Pseudofinite fields
 
-Finite fields are perfect, and have exactly one extension of each degree up to isomorphism. Both facts can be written as sentences.
 
 ::: proposition prop:ulpr-field-extensions (Extensions of a pseudofinite field)
 Let $K$ be a pseudofinite field. Then $K$ is perfect. For each $n \geq 1$, $K$ has an extension of degree $n$, and two extensions of degree $n$ are isomorphic over $K$.
@@ -67,9 +66,9 @@ $$ \forall u \, \forall w \, \bigl( \iota_n(u) \wedge \iota_n(w) \to \exists t \
 *Conclusion.* The sentences $\alpha_n$ and $\beta_n$ are true in $K$. By $\alpha_n$ there is an irreducible $f_u$ of degree $n$, and $K[x] / (f_u)$ is an extension of degree $n$. Let $E$ and $E'$ be extensions of degree $n$. Since $K$ is perfect, both are separable, so $E \cong K[x] / (f_u)$ and $E' \cong K[x] / (f_w)$ over $K$ for irreducible polynomials $f_u$ and $f_w$ of degree $n$ (@thm:sepn-primitive-element). By $\beta_n$ the polynomial $f_w$ has a root in $E$. This gives a homomorphism $E' \to E$ over $K$. It is injective, and both fields have degree $n$ over $K$, so it is an isomorphism.
 :::
 
-So $\mathbb{K}$ has exactly one extension of each degree, as Section 3.1 promised.
+So $\mathbb{K}$ has exactly one extension of each degree.
 
-Do these two properties describe the pseudofinite fields? They do not suffice, and James Ax found the missing one. Finite fields have a third property: a polynomial in several variables has a zero if the field is large and the polynomial does not factor, not even over larger fields. The bounds of Serge Lang and André Weil make this precise [@langweil1954]. In an infinite field with the same sentences no bound is left.
+James Ax found a third property that completes the description. A polynomial in several variables has a zero in a finite field if the field is large and the polynomial does not factor, not even over larger fields. The bounds of Serge Lang and André Weil make this precise [@langweil1954]. In an infinite field with the same sentences no bound is left.
 
 ::: theorem thm:ulpr-ax-pseudofinite (Ax) {lean="none: the theorem is stated without proof, and Mathlib does not have it"}
 A field $K$ is pseudofinite if and only if it has these three properties.

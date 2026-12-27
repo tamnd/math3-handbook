@@ -2,7 +2,7 @@
 title: Two kinds of local fields
 ---
 
-Two families of fields look alike and have different characteristics. This section states a theorem of James Ax and Simon Kochen, which says that a sentence sees no difference between them for large primes. We prove nothing from it, and we describe its most famous use.
+Two families of fields look alike and have different characteristics. This section states a theorem of James Ax and Simon Kochen, which says that a sentence sees no difference between them for large primes. We do not prove it, and we describe its most famous use.
 
 ## Digits with and without carries
 
@@ -35,7 +35,7 @@ For each $d \geq 1$ there is a finite set $P(d)$ of primes such that for each pr
 
 The corollary follows from two theorems that we do not prove. Serge Lang showed that a form of degree $d$ in more than $d^2$ variables over $\mathbb{F}_p((t))$ has a nontrivial zero, for each $p$ [@lang1952]. Now fix $d$. It is enough to look at forms in exactly $d^2 + 1$ variables, because we can put $0$ for the other variables. Such a form has a fixed finite number of coefficients. So a sentence $\sigma_d$ says that each of these forms has a nontrivial zero. By Lang, $\sigma_d$ is true in each $\mathbb{F}_p((t))$, and by the theorem of Ax and Kochen it is true in $\mathbb{Q}_p$ for all but finitely many $p$.
 
-No sentence speaks about all degrees at once, so the finite set $P(d)$ depends on $d$. It cannot be left out. Guy Terjanian found a form of degree 4 in 18 variables over $\mathbb{Q}_2$ with only the trivial zero [@terjanian1966]. Since $18 > 16$, the prime 2 lies in $P(4)$, and the conjecture is false as Artin stated it. The introduction of [@heathbrown2010] tells more of this history.
+No sentence speaks about all degrees at once, so the finite set $P(d)$ depends on $d$. It cannot be left out. Guy Terjanian found a form of degree 4 in 18 variables over $\mathbb{Q}_2$ with only the trivial zero [@terjanian1966]. Since $18 > 16$, the prime 2 lies in $P(4)$, and the conjecture is false as Artin stated it. See the introduction of [@heathbrown2010].
 
 ::: check chk:ulpr-ax-kochen
 1. What is the expansion of $1 + (p - 1)$ in $\mathbb{Q}_p$, and what is the sum $1 + (p - 1)$ in $\mathbb{F}_p((t))$?

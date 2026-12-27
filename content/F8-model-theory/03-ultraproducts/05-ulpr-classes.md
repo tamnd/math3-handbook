@@ -2,7 +2,7 @@
 title: Which classes have axioms
 ---
 
-The groups, the fields of characteristic 0 and the dense linear orders are classes that a set of sentences describes. This section finds out which classes of structures have such a description. The answer mentions no sentence: it uses two operations that lead from structures to structures.
+A set of sentences describes the class of the groups, or of the fields of characteristic 0. Which classes of structures have such a description? The answer mentions no sentence: it uses two operations that lead from structures to structures.
 
 ## Two operations
 
@@ -13,7 +13,7 @@ A class $\mathcal{C}$ of $\mathcal{L}$-structures is axiomatizable if and only i
 :::
 
 ::: figure fig:ulpr-classes {fig=f8-ulpr-classes width=0.9}
-A structure $\mathfrak{M}$ that satisfies all sentences that are true in the whole class $\mathcal{C}$. For each finite set $\Delta$ of sentences that are true in $\mathfrak{M}$ there is a member $\mathfrak{N}_\Delta$ of $\mathcal{C}$ with the same sentences. The first operation leads to an ultraproduct $\mathfrak{N}$ of these members, and the second one to $\mathfrak{M}$. Only three of the members are drawn.
+A structure $\mathfrak{M}$ that satisfies all sentences that are true in the whole class $\mathcal{C}$. For each finite set $\Delta$ of sentences that are true in $\mathfrak{M}$ there is a member $\mathfrak{N}_\Delta$ of $\mathcal{C}$ with the same sentences. The first operation leads to an ultraproduct $\mathfrak{N}$ of these members, and the second one to $\mathfrak{M}$. The picture shows only three of the members.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ If $\mathcal{C}$ is the class of the models of $\sigma$, then $\mathcal{C}'$ is 
 Conversely, let $\mathcal{C}$ be the class of the models of $T$, and $\mathcal{C}'$ the class of the models of $T'$, by the theorem. No structure is a model of $T \cup T'$. By compactness there is a finite $T_0 \subseteq T$ such that $T_0 \cup T'$ has no model. Let $\sigma$ be the conjunction of $T_0$, or $\forall x \, (x = x)$ if $T_0$ is empty. Each member of $\mathcal{C}$ is a model of $\sigma$. A model of $\sigma$ is no model of $T'$, so it is not in $\mathcal{C}'$, and hence it is in $\mathcal{C}$.
 :::
 
-A finite list of axioms can be written as one sentence, their conjunction. For example, the class of all infinite sets has the axioms $\lambda_n$ of @prop:fol-at-least-n, and no finite list. Its complement, the finite sets, is not closed under ultraproducts by @thm:ulpr-size-countable.
+For example, the class of all infinite sets has the axioms $\lambda_n$ of @prop:fol-at-least-n, and no finite list of axioms. Its complement, the finite sets, is not closed under ultraproducts by @thm:ulpr-size-countable.
 
 ## Classes without axioms
 
@@ -50,21 +50,20 @@ In a *torsion group* each element has finite order. The groups $\mathbb{Z}/n$ fo
 Each finite linear order is a well-order. Let $L_n = \{0 < 1 < \dots < n - 1\}$ for $n \geq 1$, and let $L = \prod_{n \geq 1} L_n / U$ with a nonprincipal $U$. For $k \in \mathbb{N}$ let $z_k(n) = n - 1 - k$ if $n > k$, and $z_k(n) = 0$ otherwise. Then $[z_0] > [z_1] > [z_2] > \cdots$ is an infinite descending sequence in $L$. So $L$ is no well-order, and well-orders have no axioms.
 :::
 
-The third example is a graph that we can describe completely.
 
 ::: example ex:ulpr-cycles (An ultraproduct of cycles)
 For $n \geq 3$ let $C_n$ be the cycle with the vertices $0, 1, \dots, n - 1$, in which $x$ and $y$ are joined if $y = x \pm 1$ modulo $n$. Let $G = \prod_{n \geq 3} C_n / U$ with a nonprincipal $U$.
 
-A sentence says that each vertex has exactly two neighbors, and it is true in each $C_n$. For $k \geq 3$ a sentence says that there is no cycle with $k$ vertices, and it is true in $C_n$ for all $n > k$. So in $G$ each vertex has exactly two neighbors, and there is no cycle. If we start at a vertex and walk on in both directions, we never come back. So each connected component of $G$ is a path that is infinite in both directions, as in @fig:ulpr-cycles.
+A sentence says that each vertex has exactly two neighbors, and it is true in each $C_n$. For $k \geq 3$ a sentence says that there is no cycle with $k$ vertices, and it is true in $C_n$ for all $n > k$. So in $G$ each vertex has exactly two neighbors, and there is no cycle. So each connected component of $G$ is a path that is infinite in both directions, as in @fig:ulpr-cycles.
 
-A component is countable, and $G$ has $2^{\aleph_0}$ vertices by @thm:ulpr-size-countable. So $G$ has $2^{\aleph_0}$ components. In particular $G$ is not connected, and connected graphs have no axioms. Note that the description of $G$ does not depend on $U$, up to isomorphism.
+A component is countable, and $G$ has $2^{\aleph_0}$ vertices by @thm:ulpr-size-countable. So $G$ has $2^{\aleph_0}$ components. In particular $G$ is not connected, and connected graphs have no axioms. Up to isomorphism, $G$ does not depend on $U$.
 :::
 
 ::: figure fig:ulpr-cycles {fig=f8-ulpr-cycles width=0.95}
 Cycles with 4, 6, 9 and 13 vertices, and to the right a few of the components of an ultraproduct $G$ of cycles. A small piece of a large cycle looks like a piece of a path. In $G$ each component is a whole path without ends. The picture shows four of the $2^{\aleph_0}$ components, and no edge joins two of them.
 :::
 
-Where does the connection between two vertices of $G$ go? The vertices $[a]$ and $[b]$ with $a(n) = 0$ and $b(n) = \lfloor n/2 \rfloor$ are joined by a path in each $C_n$, but its length $\lfloor n/2 \rfloor$ is not bounded. A sentence can ask for a path of length at most 100, and no sentence can ask for a path of some finite length.
+The vertices $0$ and $\lfloor n/2 \rfloor$ are joined by a path in each $C_n$, but its length is not bounded. A sentence can ask for a path of length at most 100, and no sentence can ask for a path of some finite length.
 
 ::: check chk:ulpr-classes
 1. Is the class of all finite groups closed under elementary equivalence? Is it closed under ultraproducts?

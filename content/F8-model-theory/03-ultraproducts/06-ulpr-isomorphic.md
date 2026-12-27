@@ -2,7 +2,7 @@
 title: Isomorphic ultrapowers
 ---
 
-If $\mathfrak{M}$ and $\mathfrak{N}$ have isomorphic ultrapowers, then $\mathfrak{M} \equiv \mathfrak{N}$, because a structure is elementarily equivalent to each of its ultrapowers. This section studies the converse. It turns a question on sentences into a question on isomorphisms.
+If $\mathfrak{M}$ and $\mathfrak{N}$ have isomorphic ultrapowers, then $\mathfrak{M} \equiv \mathfrak{N}$, because a structure is elementarily equivalent to each of its ultrapowers. This section studies the converse.
 
 ## Under the continuum hypothesis
 
@@ -52,7 +52,7 @@ The orders $(\mathbb{Q}, <)$ and $(\mathbb{R}, <)$ are elementarily equivalent, 
 Let $\mathfrak{M}$ and $\mathfrak{N}$ be $\mathcal{L}$-structures. Then $\mathfrak{M} \equiv \mathfrak{N}$ if and only if there are a set $I$ and an ultrafilter $U$ on $I$ such that $\mathfrak{M}^I / U \cong \mathfrak{N}^I / U$.
 :::
 
-We proved one direction at the start of this section. We state the other direction without proof, and no proof of this volume uses it. H. Jerome Keisler proved it under the generalized continuum hypothesis [@keisler1961], and Saharon Shelah proved it without a hypothesis [@shelah1971]. If both structures have at most $\kappa$ elements, for an infinite $\kappa$, Shelah's set $I$ has $2^\kappa$ elements [@keisler2010, Theorem 10.7]. The survey adds that the index set $\mathbb{N}$ is not always enough: ZFC does not prove that two countable equivalent structures have isomorphic ultrapowers over a countable set.
+We proved one direction at the start of this section, and we do not prove the other one. H. Jerome Keisler proved it under the generalized continuum hypothesis [@keisler1961], and Saharon Shelah proved it without a hypothesis [@shelah1971]. If both structures have at most $\kappa$ elements, for an infinite $\kappa$, Shelah's set $I$ has $2^\kappa$ elements [@keisler2010, Theorem 10.7]. The survey adds that the index set $\mathbb{N}$ is not always enough: ZFC does not prove that two countable equivalent structures have isomorphic ultrapowers over a countable set.
 
 The theorem describes elementary equivalence without formulas, by an algebraic construction and isomorphism. Together with @thm:ulpr-elementary-class it gives an algebraic description of the axiomatizable classes. They are the classes that are closed under ultraproducts and isomorphisms and whose complement is closed under ultrapowers.
 

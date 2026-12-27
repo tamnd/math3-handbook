@@ -59,7 +59,7 @@ The primes below 60. The filled boxes contain the primes $p$ for which $-1$ is a
 3. Let $\mathcal{X}$ contain $S$ and all subsets of $P$ with a finite complement. An intersection of finitely many members of $\mathcal{X}$ contains $S$ without finitely many points, so it is not empty. By @lem:lsk-fip there is an ultrafilter $U \supseteq \mathcal{X}$. It contains the complement of each point, so it is not principal. By the theorem of Łoś and $S \in U$, the sentence $\exists x \, (x \cdot x + 1 = 0)$ is true in the ultraproduct. The same argument with $P \setminus S$ in place of $S$ gives $V$.
 :::
 
-So "the ultraproduct of all $\mathbb{F}_p$" has no meaning without $U$, and the two fields of part 3 are not isomorphic. We cannot say which of the two fields belongs to a given $U$ before we know if $S \in U$. The proof that $U$ exists uses the axiom of choice, and it gives no rule that decides this for each set of primes.
+So "the ultraproduct of all $\mathbb{F}_p$" has no meaning without $U$, and the two fields of part 3 are not isomorphic. The proof that $U$ exists uses the axiom of choice, and it gives no rule that decides for each set of primes if it is in $U$.
 
 ::: pitfall pit:ulpr-infinite-not-large (An infinite set need not be large)
 A sentence that is true in infinitely many $\mathbb{F}_p$ need not be true in $\mathbb{K}$. "All but finitely many $p$" is enough, and "infinitely many $p$" is necessary, for a nonprincipal $U$. Between the two, the ultrafilter decides.

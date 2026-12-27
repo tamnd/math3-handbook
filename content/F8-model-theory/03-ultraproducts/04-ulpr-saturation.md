@@ -10,7 +10,7 @@ An equation, an inequality, a third condition: in an ultraproduct we can solve i
 Is there an element of $\mathbb{K}$ that is a root of no polynomial $f \neq 0$ with integer coefficients? There are countably many such polynomials $f_0, f_1, f_2, \dots$, so the conditions are $f_n(x) \neq 0$ for $n \in \mathbb{N}$. In $\mathbb{F}_p$ we cannot satisfy all of them, because each element is a root of $x^p - x$. But we can satisfy many of them if $p$ is large. For a prime $p$ let $n(p)$ be the largest $n \leq p$ such that some $b \in \mathbb{F}_p$ has $f_j(b) \neq 0$ for each $j < n$, and let $b(p)$ be such an element. For a fixed $n$, the polynomials $f_0, \dots, f_{n - 1}$ have together at most $d$ roots in $\mathbb{F}_p$, where $d$ is the sum of their degrees, if $p$ divides none of their leading coefficients. So $n(p) \geq n$ for all large $p$. Hence $f_n([b]) \neq 0$ in $\mathbb{K}$ for each $n$, and $[b]$ is transcendental over $\mathbb{Q}$.
 :::
 
-The example follows the pattern of the general proof: at each index, satisfy as many conditions as possible, up to a bound that grows. The bound was $n \leq p$. In general it comes from the ultrafilter.
+The general proof does the same: at each index, satisfy as many conditions as possible, up to a bound that grows. The bound was $n \leq p$. In general it comes from the ultrafilter.
 
 ::: definition def:ulpr-countably-incomplete (Countably incomplete ultrafilter)
 A **countably incomplete ultrafilter** on $I$ is an ultrafilter $U$ on $I$ for which there are sets $X_0, X_1, X_2, \dots$ in $U$ with $\bigcap_{n \in \mathbb{N}} X_n = \emptyset$.
@@ -30,7 +30,7 @@ The choice of the solution. The bar over an index $i$ shows the numbers $n$ with
 
 ::: proof
 Since $\mathcal{L}(A)$ is countable, $\Sigma$ is countable. We may suppose that $\Sigma$ is not empty, and write $\Sigma = \{\varphi_0, \varphi_1, \dots\}$, possibly with repetitions. For each parameter in $A$ choose a function that represents it. So $\varphi_n$ is $\varphi_n(x, [a_n])$ with an $\mathcal{L}$-formula $\varphi_n(x, y_n)$ and a tuple $a_n$ of functions. Let $X_0 \supseteq X_1 \supseteq \cdots$ be sets in $U$ with empty intersection. For $n \in \mathbb{N}$ let
-$$ Y_n = X_n \cap \| \exists x \, (\varphi_0(x, a_0) \wedge \dots \wedge \varphi_n(x, a_n)) \| . $$
+$$ Y_n = X_n \cap \lVert \exists x \, (\varphi_0(x, a_0) \wedge \dots \wedge \varphi_n(x, a_n)) \rVert . $$
 By the hypothesis the sentence $\exists x \, (\varphi_0(x, [a_0]) \wedge \dots \wedge \varphi_n(x, [a_n]))$ is true in $\mathfrak{M}$, so $Y_n \in U$ by the theorem of Łoś. Also $Y_0 \supseteq Y_1 \supseteq \cdots$, and the intersection of all $Y_n$ is empty.
 
 So for each $i \in Y_0$ there is a largest $n$ with $i \in Y_n$. Call it $n(i)$, as in @fig:ulpr-saturation. Choose $b(i) \in M_i^k$ with
@@ -38,7 +38,7 @@ $$ \mathfrak{M}_i \models \varphi_0(b(i), a_0(i)) \wedge \dots \wedge \varphi_{n
 For $i \notin Y_0$ let $b(i)$ be any tuple in $M_i^k$. Now fix $j$. If $i \in Y_j$, then $n(i) \geq j$, so $\mathfrak{M}_i \models \varphi_j(b(i), a_j(i))$. The set of these $i$ contains $Y_j$, so it lies in $U$, and $\mathfrak{M} \models \varphi_j([b], [a_j])$. This holds for each $j$, so the tuple $[b]$ satisfies $\Sigma$.
 :::
 
-Chapter 7 gives this property a name and studies it. The index set can have any size, and we do not need to know anything about the factors.
+Chapter 7 gives this property a name and studies it.
 
 ::: example ex:ulpr-cofinal (No countable set reaches the top)
 Let $\mathfrak{M}$ be the ultrapower of $(\mathbb{N}, <)$ over a nonprincipal ultrafilter on $\mathbb{N}$. For a countable $A \subseteq M$ take the formulas $x > c_m$ with $m \in A$. Finitely many of them have a solution, since $\mathfrak{M}$ has no largest element. So some $b \in M$ lies above all of $A$. In $(\mathbb{R}, <)$ the countable set $\mathbb{N}$ has no upper bound. So $(\mathbb{R}, <)$ is not isomorphic to an ultraproduct of linear orders over a countably incomplete ultrafilter.
@@ -50,7 +50,7 @@ The theorem has a condition on the ultrafilter, on the parameters and on the lan
 
 - *The ultrafilter.* Let $U$ be principal. The ultrapower of $(\mathbb{N}, <)$ is isomorphic to $(\mathbb{N}, <)$, and the conditions $x > 0$, $x > 1$, $x > 2$ and so on have no common solution there.
 - *The parameters.* Let $\mathfrak{M}$ be infinite, and let $\Sigma$ contain the formula $x \neq c_m$ for each $m \in M$. Each finite part has a solution, and $\Sigma$ has none.
-- *The language.* Let $\mathcal{L}$ have a constant $c_f$ for each function $f \colon \mathbb{N} \to \mathbb{N}$. For $i \in \mathbb{N}$ let $\mathfrak{M}_i$ be the structure with universe $\mathbb{N}$ in which $c_f$ means $f(i)$. In an ultraproduct of the $\mathfrak{M}_i$ each element is the value $[f]$ of a constant. If $U$ is nonprincipal, the ultraproduct is infinite. So the conditions $x \neq c_f$ are finitely satisfiable and have no common solution, although they have no parameters.
+- *The language.* Let $\mathcal{L}$ have a constant $c_f$ for each function $f \colon \mathbb{N} \to \mathbb{N}$. For $i \in \mathbb{N}$ let $\mathfrak{M}_i$ be the structure with universe $\mathbb{N}$ in which $c_f$ means $f(i)$. In an ultraproduct of the $\mathfrak{M}_i$ over a nonprincipal $U$ each element is the value $[f]$ of a constant. It has infinitely many elements. So the conditions $x \neq c_f$ are finitely satisfiable and have no common solution, although they have no parameters.
 
 In the last case the proof stops at the first step: the conditions cannot be put in a list $\varphi_0, \varphi_1, \dots$, so "the largest $n$" has no meaning.
 
