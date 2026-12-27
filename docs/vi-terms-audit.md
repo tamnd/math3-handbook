@@ -5588,6 +5588,11 @@ Terms that the plan homes, by chapter:
 | 9 | comodule; subcoalgebra; fundamental theorem of coalgebras | đối môđun; đối đại số con; định lý cơ bản về đối đại số |
 | 9 | representation ring; Hopf module; integral in a Hopf algebra | vành biểu diễn; môđun Hopf; tích phân trong đại số Hopf |
 | 9 | quasitriangular Hopf algebra; universal R-matrix | đại số Hopf tựa tam giác; R-ma trận phổ dụng |
+| 9 | subcomodule; dual algebra; coinvariants | đối môđun con; đại số đối ngẫu; phần tử đối bất biến |
+| 9 | left, right integral; unimodular | tích phân trái, phải; unimodula |
+| 9 | opposite coproduct; triangular, quasitriangular; flip | phép đối nhân ngược; tam giác, tựa tam giác; phép đổi chỗ |
+| 9 | fusion rules; isocategorical groups; sign representation | quy tắc hợp nhất; các nhóm đẳng phạm trù; biểu diễn dấu |
+| 9 | loop (of a graph); closed loop (in a string diagram); coherence laws | khuyên; vòng khép kín; luật nhất quán |
 | 10 | fibre functor; Tannaka reconstruction; tensor automorphism | hàm tử thớ; phép dựng lại Tannaka; tự đẳng cấu tensor |
 | 11 | affine group scheme; diagonalizable group scheme | lược đồ nhóm afin; lược đồ nhóm chéo hóa được |
 | 11 | neutral Tannakian category; Tannakian category; tensor generator | phạm trù Tannaka trung hòa; phạm trù Tannaka; vật sinh tensor |
