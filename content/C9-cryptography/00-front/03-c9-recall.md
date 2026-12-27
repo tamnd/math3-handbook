@@ -70,7 +70,7 @@ This book does not define again what T4, P1 and the rest of its closure have def
 
 **Orthogonal vectors and volume.** The Gram-Schmidt process makes a basis orthogonal, one vector at a time (@alg:gram-schmidt, @thm:gram-schmidt). The absolute value of a determinant is the volume of the parallelepiped that the rows span (@thm:det-volume). Chapter 10 builds the LLL algorithm on both.
 
-**The normal law and the theta function.** P1 studied the normal distribution (@def:normal-law). N5 defined the theta function $\sum_n e^{-\pi n^2 t}$ and proved its functional equation (@def:gz-theta, @prop:gz-theta). Chapter 10 puts a normal law on a lattice, and the equation says how smooth it is on $\mathbb{Z}$.
+**The normal law and the theta function.** P1 studied the normal distribution (@def:normal-law). N5 defined the theta function $\sum_n e^{-\pi n^2 t}$ and stated its functional equation, which N8 proves (@def:gz-theta, @prop:gz-theta). Chapter 10 puts a normal law on a lattice, and the equation says how smooth it is on $\mathbb{Z}$.
 
 ## Used from Chapter 11 on
 

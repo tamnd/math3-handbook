@@ -14,7 +14,7 @@ The solution of $Ax = b$ is $x_2 = (b_2 - b_1)/\delta$ and $x_1 = b_1 - x_2$. Fo
 
 A computer cannot even store this problem exactly. In double precision the entry $1 + 10^{-10}$ is rounded with a relative error up to $u = 2^{-53} \approx 1.1 \cdot 10^{-16}$. By the perturbation theorem of A2 (@thm:man-perturbation), this rounding by itself can change $x$ by a relative amount near $\kappa_\infty(A) \, u \approx 4.4 \cdot 10^{-6}$. So no method can promise more than five or six correct digits for this system. A method that gives five digits has done its work. A method that gives none has failed, and the condition number lets us tell the two cases apart.
 
-This is the main use of conditioning in this volume. Each later chapter proves that an algorithm is backward stable: it computes the exact answer of a problem with data changed by a few units of $u$. The condition number then turns the backward error into a bound on the error of the answer:
+This is the main use of conditioning in this volume. Several later chapters prove that an algorithm is backward stable: it computes the exact answer of a problem with data changed by a few units of $u$. The condition number then turns the backward error into a bound on the error of the answer:
 $$ \text{forward error} \lesssim \text{condition number} \times \text{backward error} . $$ {#eq:cond-rule-of-thumb}
 C1 stated this rule for functions of one variable (@def:flp-condition-number). Here we make it precise for linear systems, for products and for inverses. Chapter 6 does the same for eigenvalues.
 

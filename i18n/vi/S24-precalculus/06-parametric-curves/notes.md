@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S24-precalculus/06-parametric-curves/notes.md
-source_hash: "c3da1aab"
+source_hash: "b454236b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nathaniel Bowditch nghiên cứu các đường cong của @sec:pmc-lissajous v�
 
 ## Đi tiếp từ đây
 
-Chương 7 mô tả các đường cong bằng một khoảng cách và một góc, và đường hình tim của @exr:pmc-cardioid sẽ trở lại ở đó. Chương 9 tìm hệ số góc bằng cách thu nhỏ một bước, như @sec:pmc-speed đã tìm vận tốc. Cuốn N1 *Giải tích* biến “tiến gần tới” thành giới hạn, vận tốc thành đạo hàm $\big(x'(t), y'(t)\big)$, và diện tích cùng độ dài của đường xicloit thành tích phân. Trong cơ học, mọi chuyển động của một vật trong mặt phẳng là một đường cong tham số, và vận tốc và gia tốc là hai đạo hàm đầu tiên của nó. Trong D2 và G3, một đường cong được định nghĩa là một ánh xạ từ một khoảng, như trong @def:pmc-curve, và hình dạng của nó được nghiên cứu thông qua vận tốc của nó.
+Chương 7 mô tả các đường cong bằng một khoảng cách và một góc, và đường hình tim của @exr:pmc-cardioid sẽ trở lại ở đó. Chương 9 tìm hệ số góc bằng cách thu nhỏ một bước, như @sec:pmc-speed đã tìm vận tốc. Cuốn N1 *Giải tích* biến “tiến gần tới” thành giới hạn. Cuốn N2 *Giải tích nhiều biến* biến vận tốc thành đạo hàm $\big(x'(t), y'(t)\big)$, và biến diện tích cùng độ dài của đường xicloit thành tích phân. Trong cơ học, mọi chuyển động của một vật trong mặt phẳng là một đường cong tham số, và vận tốc và gia tốc là hai đạo hàm đầu tiên của nó. Trong N2 và G3, một đường cong được định nghĩa là một ánh xạ từ một khoảng, như trong @def:pmc-curve, và hình dạng của nó được nghiên cứu thông qua vận tốc của nó.
 
 ## Sách khác
 
