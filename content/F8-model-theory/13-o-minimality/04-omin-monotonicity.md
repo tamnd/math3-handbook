@@ -54,7 +54,7 @@ The property of being a strict local minimum does not change if we reverse the o
 *Case 4: smaller on both sides.* Reverse the order of the values and use Case 3.
 :::
 
-::: proof (of the monotonicity theorem)
+::: proof (Proof of @thm:omin-monotonicity)
 By the two lemmas each interval $I \subseteq (a, b)$ contains an interval $I'$ on which $f$ is constant or strictly monotone. Suppose that it is strictly increasing on $I'$. The set $f(I')$ is infinite, so it contains an interval, and we take $u < v$ in $I'$ such that $(f(u), f(v)) \subseteq f(I')$. Then $f$ is an increasing bijection from $(u, v)$ to $(f(u), f(v))$. The topology comes from the order, so $f$ is continuous on $(u, v)$. The decreasing case is the same.
 
 Call $x \in (a, b)$ *good* if there is an interval around $x$ on which $f$ is constant, or strictly increasing and continuous, or strictly decreasing and continuous. The set of the good points is definable, because these conditions can be written with quantifiers over $M$. We have seen that its complement contains no interval. So only finitely many points are not good. They are the cuts $a_1 < \dots < a_{k-1}$.
