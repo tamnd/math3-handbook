@@ -1,0 +1,6 @@
+# The labels of figs/N24/n24-rhpr-count.py in Vietnamese.
+'constants': 'hằng số'
+'conditions': 'điều kiện'
+'(a)~bounded at $\infty$': '(a)~bị chặn ở vô cực'
+alt:
+  n24-rhpr-count: "Hai biểu đồ cột theo kappa từ -4 đến 4. Các cột hướng lên cho số hằng số tự do, các cột hướng xuống cho số điều kiện. Bên trái, trường hợp bị chặn ở vô cực: có 3, 2, 1 điều kiện với kappa = -4, -3, -2, không có cột nào với kappa = -1, rồi có 1, 2, 3, 4, 5 hằng số với kappa từ 0 đến 4. Bên phải, trường hợp bằng 0 ở vô cực: có 4, 3, 2, 1 điều kiện với kappa từ -4 đến -1, không có cột nào với kappa = 0, rồi có 1, 2, 3, 4 hằng số với kappa từ 1 đến 4."

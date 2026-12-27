@@ -25,7 +25,7 @@ Let $G$ be continuous on $\Gamma$ without zeros, and let $\ell$ be a continuous 
 $$ \kappa = \operatorname{wind} G = \frac{\ell(s + 2\pi) - \ell(s)}{2\pi i} . $$ {#eq:rhpr-index}
 :::
 
-The letter $\kappa$ will be this integer until the end of the chapter. The word "index" has other meanings in this book, and @sec:rhpr-dominant brings three of them together. In the other direction of $\Gamma$ the sign of $\kappa$ would change. We always have $D$ on the left. @fig:rhpr-winding shows three examples.
+From here to @sec:rhpr-dominant the letter $\kappa$ is always this integer. @sec:rhpr-arcs and @sec:rhpr-hilbert use it for a similar integer, and they define it there. The word "index" has other meanings in this book, and @sec:rhpr-dominant brings three of them together. In the other direction of $\Gamma$ the sign of $\kappa$ would change. We always have $D$ on the left. @fig:rhpr-winding shows three examples.
 
 ::: figure fig:rhpr-winding {fig=n24-rhpr-winding width=0.95}
 The curves $G(\Gamma)$ for three coefficients on the unit circle. Left: $G(t) = \frac{2t - 1}{t + 3}$ goes once around 0, so $\kappa = 1$. Middle: $G(t) = 2 + t$ does not go around 0, so $\kappa = 0$. Right: $G(t) = \frac{1}{t^2} + \frac{2}{5t}$ goes twice around 0 in the other direction, so $\kappa = -2$.
