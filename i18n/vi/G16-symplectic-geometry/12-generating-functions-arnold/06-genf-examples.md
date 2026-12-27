@@ -1,7 +1,7 @@
 ---
 title: "Ba hay bốn"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/06-genf-examples.md
-source_hash: "76e44fd0"
+source_hash: "ce018f95"
 translator: agent
 reviewed_by: ""
 ---

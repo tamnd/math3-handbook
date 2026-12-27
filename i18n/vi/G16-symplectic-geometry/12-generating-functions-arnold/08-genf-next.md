@@ -1,7 +1,7 @@
 ---
 title: "Những gì tiếp theo"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/08-genf-next.md
-source_hash: "6e16a2d7"
+source_hash: "213be80a"
 translator: agent
 reviewed_by: ""
 ---
