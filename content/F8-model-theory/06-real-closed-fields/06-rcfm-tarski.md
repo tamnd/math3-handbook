@@ -55,7 +55,7 @@ This keeps the promise of @ex:qelm-real-field. There the theory of the field $\m
 
 ## Projections
 
-A *semialgebraic set* of $R^n$, for a real closed field $R$, is a finite union of sets
+A **semialgebraic set** of $R^n$, for a real closed field $R$, is a finite union of sets
 $$ \{x \in R^n : f(x) = 0, \; g_1(x) > 0, \dots, g_m(x) > 0\} $$
 with polynomials $f, g_1, \dots, g_m \in R[x_1, \dots, x_n]$.
 

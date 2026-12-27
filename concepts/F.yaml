@@ -7982,3 +7982,67 @@
     vi: [các bạn mô hình]
   home: F8/04-quantifier-elimination/08-qelm-companions
   prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
+# F8 Chapter 6: real closed fields and Tarski's theorem
+- id: formally-real-field
+  term:
+    en: formally real field
+    vi: trường thực hình thức
+  forms:
+    en: [formally real, formally real fields]
+    vi: [thực hình thức, các trường thực hình thức]
+  home: F8/06-real-closed-fields/02-rcfm-formally-real
+  prerequisites: [field, ordered-field]
+  mathlib: IsFormallyReal
+- id: real-closed-field
+  term:
+    en: real closed field
+    vi: trường đóng thực
+  forms:
+    en: [real closed, real closed fields]
+    vi: [đóng thực, các trường đóng thực]
+  home: F8/06-real-closed-fields/03-rcfm-closed
+  prerequisites: [formally-real-field, algebraic-extension]
+  mathlib: IsRealClosed
+- id: real-closure
+  term:
+    en: real closure
+    vi: bao đóng thực
+  forms:
+    en: [real closures]
+    vi: [các bao đóng thực]
+  home: F8/06-real-closed-fields/05-rcfm-real-closure
+  prerequisites: [real-closed-field, ordered-field, algebraic-extension]
+- id: sturm-theorem
+  term:
+    en: Sturm's theorem
+    vi: định lý Sturm
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/04-rcfm-sturm
+  prerequisites: [real-closed-field, polynomial]
+  mathlib: Polynomial.card_roots_Ioo_eq_sturmSignVariations_sub
+- id: semialgebraic-set
+  term:
+    en: semialgebraic set
+    vi: tập nửa đại số
+  forms:
+    en: [semialgebraic sets]
+    vi: [các tập nửa đại số]
+  home: F8/06-real-closed-fields/06-rcfm-tarski
+  prerequisites: [real-closed-field, polynomial]
+- id: tarski-seidenberg
+  term:
+    en: Tarski-Seidenberg theorem
+    vi: định lý Tarski-Seidenberg
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/06-rcfm-tarski
+  prerequisites: [semialgebraic-set, quantifier-elimination]
+- id: hilbert-seventeenth
+  term:
+    en: Hilbert's seventeenth problem
+    vi: bài toán thứ mười bảy của Hilbert
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/08-rcfm-hilbert
+  prerequisites: [real-closed-field, rational-function]
