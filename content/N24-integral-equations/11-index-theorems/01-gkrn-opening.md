@@ -8,10 +8,6 @@ Let $a(z) = z^2 + \frac12 z$ on the unit circle $\mathbb{T}$. The Toeplitz opera
 
 As $z$ goes once around the circle, $a(z)$ runs along the closed curve of @fig:gkrn-regions. The curve goes twice around 0. It goes once around each point of an outer band, and not at all around the points outside.
 
-::: figure fig:gkrn-regions {fig=n24-gkrn-regions width=0.62}
-The curve $a(\mathbb{T})$ for $a(z) = z^2 + \frac12 z$. The large numbers 2, 1 and 0 say how often the curve goes around the points of a region. The five dots are the values of $\lambda$ in @ex:gkrn-opening.
-:::
-
 ::: example ex:gkrn-opening (Null vectors for z² + z/2)
 *No null vector.* If $(a - \lambda) f = 0$ with $f \in H^2$, then $f = 0$ almost everywhere, because the polynomial $a - \lambda$ has at most two zeros. So $T(a) - \lambda$ has no null vector, for each $\lambda$.
 

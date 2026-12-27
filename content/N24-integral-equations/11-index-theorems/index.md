@@ -8,7 +8,11 @@ We met such counts three times. In Chapter 8 the number of solutions of a Rieman
 
 Here we go the other way. We do not solve the equations. We show that the count does not change when the symbol is deformed or when a compact operator is added. Then we deform the symbol to a power of $z$, where the count is known. This needs only that the symbol is continuous. The price is that we get the number and not the solutions.
 
-The chapter starts with a curve and a table that a program makes. Then it joins two facts. An operator has an index exactly when it is invertible up to compact operators, and Toeplitz operators multiply like their symbols up to compact operators. The result is the theorem of Gohberg and Krein. It gives the spectrum, and a formula for the index as a trace. Noether's theorem for singular equations and the theorem for the half-line follow from it. At the end the symbols become matrices, or they get jumps.
+The chapter starts with the curve of @fig:gkrn-regions and a table that a program makes. Then it joins two facts. An operator has an index exactly when it is invertible up to compact operators, and Toeplitz operators multiply like their symbols up to compact operators. The result is the theorem of Gohberg and Krein. It gives the spectrum, and a formula for the index as a trace. Noether's theorem for singular equations and the theorem for the half-line follow from it. At the end the symbols become matrices, or they get jumps.
+
+::: figure fig:gkrn-regions {fig=n24-gkrn-regions width=0.62}
+The curve that $a(z) = z^2 + \frac12 z$ describes when $z$ goes once around the unit circle. The large numbers 2, 1 and 0 say how often the curve goes around the points of a region. The five dots are the values of $\lambda$ in @ex:gkrn-opening.
+:::
 
 ## Goals
 

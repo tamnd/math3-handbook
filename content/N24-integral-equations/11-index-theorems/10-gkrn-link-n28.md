@@ -6,13 +6,13 @@ This section connects the chapter with the planned volume Index Theory. Nothing 
 
 ## Two kinds of numbers {#sec:gkrn-link-numbers}
 
-The theorem $\operatorname{ind} T(a) = -\operatorname{wind} a$ has a number of analysis on its left side. It counts the solutions of an equation and the conditions for the right side. On its right side is a number of topology. It does not change when we bend the curve, and we can find it with a pencil. We can use the equation in both directions. If we know the curve, we know that an equation has solutions. If we know the solutions, we know a fact about a curve.
+The theorem $\operatorname{ind} T(a) = -\operatorname{wind} a$ has a number from analysis on its left side. It counts the solutions of an equation and the conditions for the right side. On its right side is a number from topology. It does not change when we bend the curve, and we can find it with a pencil. We can use the equation in both directions. If we know the curve, we know that an equation has solutions. If we know the solutions, we know a fact about a curve.
 
 The proof showed why such an equation is possible. The left side does not change if the operator is moved a little or changed by a compact operator (@cor:gkrn-calkin). So it can depend only on the part of the operator that survives in the Calkin algebra, and only on the class of this part under deformations. For Toeplitz operators this part is the symbol, a continuous function from the circle to $\mathbb{C} \setminus \{0\}$. The classes of these functions under deformations are the integers.
 
 ## Elliptic operators {#sec:gkrn-link-elliptic}
 
-Differential operators on a closed manifold $M$, a manifold that is compact and has no boundary, have the same structure. The part of highest order of such an operator $D$ gives a function on pairs (a point of $M$, a direction $\xi \ne 0$ at this point), whose values are matrices. It is called the [[principal-symbol]]. The operator is *elliptic* if all these matrices are invertible. This is the condition that $a$ has no zero.
+Differential operators on a closed manifold $M$, a manifold that is compact and has no boundary, have the same structure. The part of highest order of such an operator $D$ gives a function on pairs (a point of $M$, a direction $\xi \ne 0$ at this point), whose values are matrices. It is called the *principal symbol*. The operator is *elliptic* if all these matrices are invertible. This is the condition that $a$ has no zero.
 
 An elliptic operator on a closed manifold is a Fredholm operator between suitable spaces of functions. The reason is the one of @sec:gkrn-gohberg-krein. An operator with the inverse symbol is an inverse of $D$ up to compact operators. So $D$ has an index, and it depends only on the class of the principal symbol under deformations. The question what this number is was answered by Michael Atiyah and Isadore Singer in 1963 [@atiyahsinger1963]. The index of $D$ is a number that topology computes from the principal symbol and from the manifold. In many cases it is an integral over $M$, as $\frac{1}{2\pi i} \int \frac{a'}{a} \, dz$ is an integral over the circle.
 

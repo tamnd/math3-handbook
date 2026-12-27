@@ -23,7 +23,7 @@ $$ aP - Pa = (I - P) a P - P a (I - P) . $$ {#eq:gkrn-two-corners}
 Since $I - P = JPJ$, we have $P a (I - P) = (P a J P) \, J$. The operator $PaJP$ is $H(a)$ on $H^2$ and 0 on the complement, so it is compact (@prop:tplz-hankel-compact). Thus $P a (I - P)$ is compact. The other part $(I - P) a P$ is the adjoint operator of $P \overline{a} (I - P)$, and $\overline{a}$ is continuous. So it is compact by @thm:fred-schauder. Finally $aS - Sa = 2(aP - Pa)$.
 :::
 
-Part 2 is the statement of @lem:siec-commutator for the circle. There a kernel gave the proof, on a general curve. Here the reason is the matrix. The two parts in @eq:gkrn-two-corners are the corners of the two-sided matrix $(a_{j-k})$ where one index is negative and the other is not. For a trigonometric polynomial these corners have only finitely many entries.
+Part 2 is the statement of @lem:siec-commutator for the circle. There a kernel gave the proof, on a general curve. Here the reason is the matrix. The two parts in @eq:gkrn-two-corners are the corners of the two-sided matrix $(a_{j-k})$ where one index is negative and the other is not. For a trigonometric polynomial these corners have only finitely many entries. @fig:gkrn-corner shows the same for the matrix of $T(ab) - T(a)T(b)$.
 
 ::: figure fig:gkrn-corner {fig=n24-gkrn-corner width=0.85}
 The first 16 rows and columns of $T(ab) - T(a) T(b)$ on a logarithmic scale. Left: $a = b = \frac{1}{1.4 - \cos\theta}$, an analytic symbol. Right: $a = b = 1$ on the upper half of the circle and $-1$ on the lower half, as in @ex:gkrn-two-jumps. On the left the entries decrease by a fixed factor from one row to the next. On the right they decrease slowly.

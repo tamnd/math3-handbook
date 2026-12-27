@@ -1300,8 +1300,6 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the factors \sigma_+ and \sigma_- of a symbol, and \sigma_1, the symbol of Milne''s equation without its double zero'
         concept: wiener-hopf-factorization
-      - scope: N24/11-index-theorems
-        meaning: 'the essential spectrum of an operator, as \sigma_{ess}(A)'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -19775,6 +19773,22 @@ symbols:
     meaning: 'the theta functions of q for j = 2, 3, 4: the sums of q^{(n + 1/2)^2}, of q^{n^2} and of (-1)^n q^{n^2} over all integers n'
     concept: theta-function
     volume: N23
+  # N24 Integral Equations, Chapter 11
+  - latex: '[.]'
+    meaning: 'the class of a bounded operator A in the Calkin algebra B(H)/\mathcal{K}, as [A]'
+    concept: calkin-algebra
+    volume: N24
+  - latex: '\sigma_{\mathrm{ess}}(.)'
+    meaning: 'the essential spectrum of a bounded operator, the spectrum of its class in the Calkin algebra'
+    concept: calkin-algebra
+    volume: N24
+  - latex: 'H^2_N'
+    meaning: 'the columns of N functions in the Hardy space H^2'
+    concept: matrix-symbol
+    volume: N24
+  - latex: 'a^{\#}'
+    meaning: 'the curve of a symbol a with jumps, closed by a segment at each jump'
+    volume: N24
   # N24 Integral Equations, Chapter 5
   - latex: 'D\varphi'
     meaning: 'the double layer potential with the density \varphi on a curve or a surface'

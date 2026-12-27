@@ -10,7 +10,7 @@ For a long time only integral equations had an index. John Calkin studied the qu
 
 Israel Gohberg and Mark Krein wrote a long survey of the index of linear operators [@gohbergkrein1960] and a paper on systems of Wiener-Hopf equations [@gohbergkrein1960a]. Both were published in English in 1960. The paper of Krein on one equation was translated in 1962 [@krein1962]. It is the source of Chapter 9.
 
-Lewis Coburn published his lemma in 1966 [@coburn1966]. It was a step in a study of the *Weyl spectrum* of Toeplitz operators [@camara2018]. This is the set of the points that no compact change removes from the spectrum. With the lemma we see that for a Toeplitz operator it is the whole spectrum. If $T(a) - \lambda + K$ is invertible for a compact $K$, then $T(a) - \lambda$ is a Fredholm operator with the index 0, and by the lemma it is invertible (or $a = \lambda$, and then the operator $K$ would be invertible, which is not possible). For continuous symbols this is @exr:gkrn-essential.
+Lewis Coburn published his lemma in 1966 [@coburn1966]. It was a step in a study of the *Weyl spectrum* of Toeplitz operators [@camara2018]. This is the set of the points that no compact change removes from the spectrum. With the lemma we see that for a Toeplitz operator it is the whole spectrum. Suppose that $T(a) - \lambda + K$ is invertible for a compact $K$. Then $T(a) - \lambda$ is a Fredholm operator with the index 0, so $a \ne \lambda$. By the lemma $T(a) - \lambda$ is invertible. For continuous symbols this is @exr:gkrn-essential.
 
 The theorem of Atiyah and Singer of 1963 [@atiyahsinger1963] is about elliptic operators on manifolds (@sec:gkrn-link-elliptic). The survey [@arici2020] calls the index theorem for the circle an ancestor of it.
 

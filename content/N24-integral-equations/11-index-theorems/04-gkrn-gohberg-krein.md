@@ -37,7 +37,7 @@ $$ \lVert T(a_s) - T(a_t) \rVert \le \lVert e^{sb} - e^{tb} \rVert_\infty \longr
 So the index does not change along the path (@cor:gkrn-calkin, part 3), and $\operatorname{ind} T(a) = \operatorname{ind} T(z^\kappa)$. For $\kappa \ge 0$ we have $T(z^\kappa) = T(z)^\kappa$. The index of the right shift is $-1$ (@prop:fred-shift-index), so this power has the index $-\kappa$ (@prop:fred-index-product). For $\kappa < 0$ we have $T(z^\kappa) = T(z^{-1})^{|\kappa|}$. The left shift has the index 1, and the index is $|\kappa| = -\kappa$.
 :::
 
-This is the **Gohberg-Krein index theorem** for Toeplitz operators. The left side of @eq:gkrn-gohberg-krein is a statement about an equation: the free constants minus the conditions. The right side needs only a drawing of the curve. The formula also explains the table of @ex:gkrn-opening, where the symbol is $a - \lambda$.
+This is the **Gohberg-Krein index theorem** for Toeplitz operators. The left side of @eq:gkrn-gohberg-krein is a statement about an equation: the free constants minus the conditions. The right side needs only a drawing of the curve. The formula also explains the table of @ex:gkrn-opening, where the symbol is $a - \lambda$. For the symbol of that example, @fig:gkrn-homotopy shows the path of the proof.
 
 ::: figure fig:gkrn-homotopy {fig=n24-gkrn-homotopy width=0.62}
 The path of Step 3 for $a(z) = z^2 + \frac12 z = z^2 \big( 1 + \frac{1}{2z} \big)$. The curves belong to $a_s(z) = z^2 \big( 1 + \frac{1}{2z} \big)^s$ for $s = 1$, $s = \frac12$ and $s = 0$. The last one is the circle, run twice. No curve of the path meets 0, so the number of turns and the index stay the same.

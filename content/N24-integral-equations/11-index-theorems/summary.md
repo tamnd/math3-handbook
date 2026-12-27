@@ -28,9 +28,9 @@ title: Summary
 | $E_0$, $E_{jk}$ | the projection onto the constants, and the operator $z^k \mapsto z^j$ that sends all other powers to 0 | @sec:gkrn-commute |
 | $T(a)$, $H(a)$, $\tilde a$ | the Toeplitz and the Hankel operator, and $\tilde a(z) = a(z^{-1})$, as in Chapter 10 | @sec:gkrn-commute |
 | $\mathcal{T}$ | the Toeplitz algebra | @sec:gkrn-commute |
-| $c$ | the function $\frac1a$ in Sections 4 to 6 | @sec:gkrn-gohberg-krein |
+| $c$ | the reciprocal $\frac1a$ of a symbol, in Sections 4 to 6 | @sec:gkrn-gohberg-krein |
 | $P$, $Q$ | the projection of $L^2(\mathbb{T})$ onto $H^2$, and $Q = I - P$ | @sec:gkrn-noether |
-| $c$, $d$ | the functions $a + b$ and $a - b$ in Section 7 | @sec:gkrn-noether |
+| $c$, $d$ | the functions $a + b$ and $a - b$ of a singular integral equation, in Section 7 | @sec:gkrn-noether |
 | $t(\omega)$ | the map $\frac{\omega - i}{\omega + i}$ from the line to the circle | @sec:gkrn-half-line |
 | $W_\sigma$ | the operator $u \mapsto P_{>} \mathcal{F}^{-1}(\sigma \mathcal{F} u)$ on $L^2(0, \infty)$ | @sec:gkrn-half-line |
 | $H^2_N$ | the columns of $N$ functions in $H^2$ | @sec:gkrn-systems |

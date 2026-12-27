@@ -53,7 +53,7 @@ The curve is an ellipse with the half-axes $\frac54$ and $\frac34$ and the foci 
 
 The finite matrices $T_n(a)$ have 1 below the diagonal and $\frac14$ above it. With $\Delta = \operatorname{diag}(1, 2, 4, \dots, 2^{n-1})$ the matrix $\Delta^{-1} \, T_n(a) \, \Delta$ has $\frac12$ at both places. So $T_n(a)$ has the eigenvalues of the symmetric matrix with $\frac12$ next to the diagonal. These are
 $$ \lambda_j = \cos \frac{j\pi}{n+1} , \qquad j = 1, \dots, n , $$ {#eq:gkrn-ellipse-eigenvalues}
-with the eigenvectors $\big( \sin \frac{jl\pi}{n+1} \big)_{l = 1}^n$. All eigenvalues of all finite matrices are on the segment from $-1$ to $1$ between the foci. The spectrum of $T(a)$ is a region with an area.
+with the eigenvectors $\big( \sin \frac{jl\pi}{n+1} \big)_{l = 1}^n$. All eigenvalues of all finite matrices are on the segment from $-1$ to $1$ between the foci. The spectrum of $T(a)$ is a region with an area (@fig:gkrn-spectrum, left).
 :::
 
 ::: figure fig:gkrn-spectrum {fig=n24-gkrn-spectrum width=0.95}
@@ -73,7 +73,7 @@ The matrices $T_n(a)$ are the corners of $T(a)$, and $T_n(a) P_n f \to T(a) f$ f
 The table was made with the function `InverseNorm` of `examples/N24/index`. Inside the ellipse the norm grows by the factor 69.4 from $n = 20$ to $n = 40$. The reason is a null vector. The zeros of $a - \frac i2$ are $\frac{1 \pm \sqrt5}{4} i$, with the absolute values 0.809 and 0.309. The adjoint operator has a null vector in $H^2$ whose coefficients decrease like $0.809^j$. Its first $n$ coefficients form a vector $x$ with $\lVert (T_n(a) - \lambda)^* x \rVert$ of the order $0.809^n$. So the norm of the inverse matrix grows at least like $1.236^n$, and $1.236^{20} = 69.3$.
 
 ::: pitfall pit:gkrn-finite-spectrum (Eigenvalues of corners)
-To compute the spectrum of an operator, it is not enough to compute the eigenvalues of large corners of its matrix. For self-adjoint Toeplitz operators this works (@sec:tplz-eigenvalues), but for the symbol $z + \frac{1}{4z}$ it finds a segment in place of a region. The numbers $\lambda$ with a large $\lVert (T_n(a) - \lambda)^{-1} \rVert$ show the region. They form the [[pseudospectrum]] of the matrix.
+To compute the spectrum of an operator, it is not enough to compute the eigenvalues of large corners of its matrix. For self-adjoint Toeplitz operators this works (@sec:tplz-eigenvalues), but for the symbol $z + \frac{1}{4z}$ it finds a segment in place of a region. The numbers $\lambda$ with a large $\lVert (T_n(a) - \lambda)^{-1} \rVert$ show the region. They form the *pseudospectrum* of the matrix.
 :::
 
 For symbols with index 0 the situation is good. If $a$ is continuous and $T(a)$ is invertible, then the matrices $T_n(a)$ are invertible for large $n$, and the norms of the inverses stay bounded (@exr:gkrn-finite-section). This is the finite section method of @sec:whop-finite-section for Toeplitz operators.

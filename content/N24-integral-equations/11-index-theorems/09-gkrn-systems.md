@@ -22,7 +22,7 @@ $$ \operatorname{ind}(T(a) + K) = -\operatorname{wind} \det a . $$ {#eq:gkrn-mat
 The proof of the first statement is the one for $N = 1$ with small changes. The formula for the index needs a new idea, because a matrix is not a power of $z$ times an exponential. The plan has four lines.
 
 - A path of invertible matrix symbols changes neither the index nor the winding number of the determinant.
-- The first column of $a$ is a closed curve in $\mathbb{C}^N$ that does not meet 0. For $N \ge 2$ there is room to turn it into a constant direction. The other columns turn with it.
+- The first column of $a$ is a closed curve in $\mathbb{C}^N$ that does not meet 0. For $N \ge 2$ there is room to turn it into a constant direction (@fig:gkrn-column). The other columns turn with it.
 - Then the symbol has block form with a number and a block $a''$ of size $N - 1$, and the rest of the first row is removed by a path.
 - Induction on $N$ ends at size 1, where the theorem is known.
 
@@ -97,7 +97,7 @@ For $0 \le \beta < \frac32$ let $a_\beta(e^{i\theta}) = e^{i\beta\theta}$ for $0
 
 *The case $\beta = \frac12$.* The symbol $e^{i\theta/2}$ runs over the upper half circle from 1 to $-1$, and then it jumps back to 1. We have $\lVert T(a_\beta) - T(a_{1/2}) \rVert \le \sup_\theta |e^{i\beta\theta} - e^{i\theta/2}| \le 2\pi |\beta - \frac12|$. So near $T(a_{1/2})$ there are Fredholm operators of index 0 and of index $-1$, as near as we like. By @prop:fred-open $T(a_{1/2})$ is not a Fredholm operator, although the symbol has no zero and $|a_{1/2}| = 1$.
 
-The theorem says the same. The segment from $e^{2\pi i\beta}$ to 1 closes the arc. For $\beta < \frac12$ the closed curve does not go around 0. For $\beta = \frac12$ the segment from $-1$ to 1 contains 0, and for $\beta > \frac12$ the curve goes around 0 once. The function `Jump` of `examples/N24/index` finds the winding numbers 0 for $\beta = 0.35$ and $0.45$, and 1 for $\beta = 0.55$, $0.65$ and $1.4$.
+The theorem says the same. The segment from $e^{2\pi i\beta}$ to 1 closes the arc (@fig:gkrn-jump). For $\beta < \frac12$ the closed curve does not go around 0. For $\beta = \frac12$ the segment from $-1$ to 1 contains 0, and for $\beta > \frac12$ the curve goes around 0 once. The function `Jump` of `examples/N24/index` finds the winding numbers 0 for $\beta = 0.35$ and $0.45$, and 1 for $\beta = 0.55$, $0.65$ and $1.4$.
 :::
 
 ::: figure fig:gkrn-jump {fig=n24-gkrn-jump width=0.95}

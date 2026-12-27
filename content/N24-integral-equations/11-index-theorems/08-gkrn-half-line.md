@@ -6,7 +6,7 @@ The function $t(\omega) = \frac{\omega - i}{\omega + i}$ of @sec:whop-krein maps
 
 ## From the circle to the line
 
-The map $t$ sends $-\infty, -1, 0, 1, \infty$ to $1, i, -1, -i, 1$, so $t(\omega)$ goes once around the circle in the positive direction as $\omega$ runs from $-\infty$ to $\infty$. The inverse map is $\omega = i \, \frac{1 + z}{1 - z}$. With $z = e^{i\theta} = t(\omega)$ we have
+The map $t$ sends $-\infty, -1, 0, 1, \infty$ to $1, i, -1, -i, 1$, so $t(\omega)$ goes once around the circle in the positive direction as $\omega$ runs from $-\infty$ to $\infty$ (@fig:gkrn-cayley). The inverse map is $\omega = i \, \frac{1 + z}{1 - z}$. With $z = e^{i\theta} = t(\omega)$ we have
 $$ dm = \frac{d\theta}{2\pi} = \frac{1}{2\pi} \Big| \frac{dt}{d\omega} \Big| \, d\omega = \frac{d\omega}{\pi (1 + \omega^2)} . $$ {#eq:gkrn-cayley-measure}
 
 ::: figure fig:gkrn-cayley {fig=n24-gkrn-cayley width=0.85}
@@ -70,7 +70,7 @@ With $\sigma - \lambda$ in place of $\sigma$ we get the spectrum of $W_\sigma$: 
 ::: example ex:gkrn-slow-symbol (A symbol outside Chapter 9)
 Let
 $$ g(\omega) = \frac{\omega}{(1 + |\omega|) \, \log(e + |\omega|)} , \qquad \sigma(\omega) = \frac{\omega - i}{\omega + i} \, \Big( 1 + \tfrac12 g(\omega) \Big) . $$ {#eq:gkrn-slow-symbol}
-The function $g$ is real, odd and continuous, $|g| < 1$, and $g(\omega) \to 0$ for $\omega \to \pm\infty$, but very slowly. So $\sigma$ is continuous with equal limits, and $\sigma(\infty) = 1$. The factor $1 + \frac12 g$ is positive, so $\operatorname{wind} \sigma = 1$. By the theorem $W_\sigma$ is injective on $L^2(0, \infty)$ with one condition.
+The function $g$ is real, odd and continuous, $|g| < 1$, and $g(\omega) \to 0$ for $\omega \to \pm\infty$, but only as slowly as $\frac{1}{\log |\omega|}$. So $\sigma$ is continuous with equal limits, and $\sigma(\infty) = 1$. The factor $1 + \frac12 g$ is positive, so $\operatorname{wind} \sigma = 1$. By the theorem $W_\sigma$ is injective on $L^2(0, \infty)$ with one condition.
 
 This does not follow from Chapter 9, because $\sigma - 1$ is not the transform of a function in $L^1(\mathbb{R})$. We first show this for $g$. Suppose $g = \hat h$ with $h \in L^1(\mathbb{R})$. Since $g$ is odd, we may replace $h(x)$ by $\frac12(h(x) - h(-x))$. Then $g(\omega) = 2i \int_0^\infty h(x) \sin(\omega x) \, dx$, and for $R > 1$
 $$ \int_1^R \frac{g(\omega)}{\omega} \, d\omega = 2i \int_0^\infty h(x) \int_x^{Rx} \frac{\sin v}{v} \, dv \, dx . $$

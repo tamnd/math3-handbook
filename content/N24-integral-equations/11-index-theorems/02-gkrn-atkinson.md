@@ -59,7 +59,7 @@ Let $A \in B(H)$.
 Condition 3 of @thm:gkrn-atkinson says that $[A]$ has a left inverse $[B_1]$ and a right inverse $[B_2]$. In an algebra they are then equal, and $[A]$ is invertible. This is part 1. Part 2 is @thm:fred-index-stable together with @prop:fred-index-product. For part 3, $\operatorname{ind} A_s$ is locally constant by @prop:fred-open, and $[0, 1]$ is connected.
 :::
 
-Part 3 is the tool of this chapter. To find an index, we join the operator to a simple one by a path of Fredholm operators.
+Part 3 is the tool of this chapter. To find an index, we join the operator to a simple one by a path of Fredholm operators. @fig:gkrn-quotient shows why this can work: the index is constant on each strip, and the strips do not meet.
 
 ::: figure fig:gkrn-quotient {fig=n24-gkrn-quotient width=0.85}
 Above: the bounded operators in a picture where two operators on one vertical line differ by a compact operator. The colored strips are the Fredholm operators with the index $-1$, 0 and 1. Below: the Calkin algebra, where each vertical line is one point. The invertible operators are inside the strip of index 0, and they do not fill it.
