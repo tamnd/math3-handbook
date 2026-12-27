@@ -2009,7 +2009,7 @@ volumes:
     slug: computational-complexity
     shelf: D
     level: graduate
-    budget: 451
+    budget: 452
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
     status: writing
