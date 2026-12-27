@@ -92,7 +92,7 @@ Tổng là $3x + 5y \le 25.5$, và nhát cắt là $3x + 5y \le 25$. Tại góc 
 :::
 
 ::: solution exr:tuni-add-identity
-Gọi $R$ là một tập các hàng của $(A, I)$. Cũng các hàng đó của $A$ có một cách tô màu tốt. Trong một cột của $I$ có nhiều nhất một số 1, nên tổng có dấu của cột là $0$ hoặc $\pm 1$ với mỗi cách tô màu. Vậy cách tô màu ấy cũng tốt cho $(A, I)$. Với câu hỏi thứ hai, lấy $A = (1, -1)$. Khi thêm hàng $(1, 1)$, định thức là $1 + 1 = 2$.
+Gọi $R$ là một tập các hàng của $(A, I)$. Các hàng tương ứng của $A$ có một cách tô màu tốt. Trong một cột của $I$ có nhiều nhất một số 1, nên tổng có dấu của cột là $0$ hoặc $\pm 1$ với mỗi cách tô màu. Vậy cách tô màu ấy cũng tốt cho $(A, I)$. Với câu hỏi thứ hai, lấy $A = (1, -1)$. Khi thêm hàng $(1, 1)$, định thức là $1 + 1 = 2$.
 :::
 
 ::: solution exr:tuni-two-ones
@@ -144,7 +144,7 @@ Giả sử $A$ có $n$ hàng. Khi đó $\det A = \pm 1$, và $(A, I)$ unimodular
 ::: solution exr:tuni-odd-cycles
 Gọi $C$ là một chu trình có $2k + 1$ đỉnh. Mỗi đỉnh thuộc hai cạnh của $C$, nên độ dài của $C$ là $(2k + 1) - 2x(V(C))$. Số này nhỏ hơn 1 khi và chỉ khi $x(V(C)) > k$. Các độ dài không âm nhờ các bất đẳng thức của các cạnh.
 
-Lấy hai đỉnh $v^+$ và $v^-$ cho mỗi đỉnh $v$, và với mỗi cạnh $uv$, lấy các cạnh $u^+v^-$ và $u^-v^+$ có độ dài của $uv$. Một đường đi từ $v^+$ đến $v^-$ là một hành trình khép kín có số cạnh lẻ đi qua $v$. Một hành trình như thế chứa một chu trình lẻ: nếu một đỉnh xuất hiện hai lần, ta tách hành trình thành hai hành trình khép kín, và một trong hai có số cạnh lẻ. Các phần khác có độ dài ít nhất là 0, nên chu trình lẻ này không dài hơn hành trình. Ngược lại, một chu trình lẻ đi qua $v$ cho một đường đi từ $v^+$ đến $v^-$ có cùng độ dài. Vậy với mỗi $v$, hãy tính một đường đi ngắn nhất từ $v^+$ đến $v^-$ bằng thuật toán Dijkstra. Nếu độ dài nhỏ nhất nhỏ hơn 1, thì hành trình của nó chứa một chu trình bị vi phạm. Nếu không, mọi bất đẳng thức chu trình lẻ đều đúng.
+Lấy hai đỉnh $v^+$ và $v^-$ cho mỗi đỉnh $v$, và với mỗi cạnh $uv$, lấy các cạnh $u^+v^-$ và $u^-v^+$ có độ dài của $uv$. Một đường đi từ $v^+$ đến $v^-$ là một hành trình khép kín có số cạnh lẻ đi qua $v$. Một hành trình như thế chứa một chu trình lẻ: nếu một đỉnh xuất hiện hai lần, ta tách hành trình thành hai hành trình khép kín, và một trong hai có số cạnh lẻ. Các phần khác có độ dài ít nhất là 0, nên chu trình lẻ này không dài hơn hành trình. Ngược lại, một chu trình lẻ đi qua $v$ cho một đường đi từ $v^+$ đến $v^-$ có cùng độ dài. Vậy với mỗi $v$, hãy tính một đường đi ngắn nhất từ $v^+$ đến $v^-$ bằng thuật toán Dijkstra. Nếu độ dài nhỏ nhất nhỏ hơn 1, thì hành trình của nó chứa một chu trình bị vi phạm. Nếu độ dài nhỏ nhất ít nhất là 1, thì mọi bất đẳng thức chu trình lẻ đều đúng.
 :::
 
 ::: solution exr:tuni-long-triangle
@@ -156,13 +156,13 @@ Các góc $(0, 0)$ và $(0, 1)$ vẫn nằm trong mọi bao đóng. Vậy $P_k'$
 :::
 
 ::: solution exr:tuni-cube-rounds
-*Phần 1.* Một nhát cắt của $P$ đúng trên $F$ như một nhát cắt của $F$, nên $F' \subseteq P' \cap F$. Giả sử $ux \le \gamma$ đúng trên $F$ với một hàng nguyên $u$. Theo tính đối ngẫu, có một $\lambda$ như trong gợi ý; vì $wx \le \delta$ trên $P$, mọi $\lambda$ lớn hơn cũng dùng được, nên ta chọn được một số nguyên. Nếu $F$ rỗng, hãy chọn $\lambda$ đủ lớn để bất đẳng thức đúng với $\gamma$ bất kỳ. Sau khi làm tròn, $(u + \lambda w)x \le \lfloor \gamma \rfloor + \lambda \delta$ đúng trên $P'$. Trên $P' \cap F$, điều này nói rằng $ux \le \lfloor \gamma \rfloor$.
+*Phần 1.* Một nhát cắt của $P$ đúng trên $F$ như một nhát cắt của $F$, nên $F' \subseteq P' \cap F$. Giả sử $ux \le \gamma$ đúng trên $F$ với một hàng nguyên $u$. Theo tính đối ngẫu, có một $\lambda$ như trong gợi ý; vì $wx \le \delta$ trên $P$, mọi $\lambda$ lớn hơn cũng dùng được, nên ta chọn được một số nguyên. Nếu $F$ rỗng, thì với $\gamma$ bất kỳ, hãy chọn $\lambda$ đủ lớn để bất đẳng thức đúng. Sau khi làm tròn, $(u + \lambda w)x \le \lfloor \gamma \rfloor + \lambda \delta$ đúng trên $P'$. Trên $P' \cap F$, điều này nói rằng $ux \le \lfloor \gamma \rfloor$.
 
 *Phần 2.* Với $n = 1$, ta có $\varepsilon \le x_1 \le 1 - \varepsilon$ trên $P$ với một $\varepsilon > 0$ nào đó, hoặc $P$ rỗng. Một vòng cho $x_1 \ge 1$ và $x_1 \le 0$. Với $n \ge 2$, phần $F$ của $P$ có $x_n = 0$ nằm trong một hình lập phương có số chiều $n - 1$ và không có điểm nguyên nào. Vậy $F^{(n-1)} = \emptyset$, và theo phần 1, dùng $n - 1$ lần, $P^{(n-1)}$ không có điểm nào với $x_n = 0$. Với $x_n = 1$ cũng vậy. Vậy $\varepsilon \le x_n \le 1 - \varepsilon$ trên $P^{(n - 1)}$, và thêm một vòng nữa làm cho nó rỗng.
 
 *Phần 3.* Gọi $F$ là phần của $P^{(s)}$ có $ux = \delta$. Nó không có điểm nguyên nào, vì $\delta > \gamma$. Theo phần 2, bao đóng của nó sau $n$ vòng là rỗng, nên theo phần 1, trong $P^{(s + n)}$ không có điểm nào với $ux = \delta$. Vậy giá trị lớn nhất của $ux$ trên đa diện lồi này nhỏ hơn $\delta$, và thêm một vòng nữa cho $ux \le \delta - 1$.
 
-*Phần 4.* Nếu $P_I = \emptyset$, thì $t = n$ là đủ. Nếu không, $P_I$ có hữu hạn bất đẳng thức $ux \le \gamma$ với dữ liệu nguyên. Trên hình lập phương, $ux$ nhiều nhất là tổng $u^+$ của các phần tử dương của $u$. Vậy $(n + 1)(u^+ - \gamma)$ vòng là đủ cho bất đẳng thức này, và $t$ là số lớn nhất trong các số ấy.
+*Phần 4.* Nếu $P_I = \emptyset$, thì $t = n$ là đủ. Nếu $P_I$ khác rỗng, thì $P_I$ có hữu hạn bất đẳng thức $ux \le \gamma$ với dữ liệu nguyên. Trên hình lập phương, $ux$ nhiều nhất là tổng $u^+$ của các phần tử dương của $u$. Vậy $(n + 1)(u^+ - \gamma)$ vòng là đủ cho bất đẳng thức này, và $t$ là số lớn nhất trong các số ấy.
 :::
 
 ::: solution exr:tuni-random-tests
@@ -170,7 +170,7 @@ Các hàm `ByDeterminants` và `ByColors` của gói `examples/C7/integer` thự
 :::
 
 ::: solution exr:tuni-lean-incidence
-Chứng minh là một phép quy nạp theo cỡ của ma trận con. Nếu có một cột có nhiều nhất một phần tử khác 0, hãy khai triển theo cột này. Nếu không, mỗi cột có một $1$ và một $-1$, nên tổng của các hàng là 0, và định thức là 0.
+Chứng minh là một phép quy nạp theo cỡ của ma trận con. Nếu có một cột có nhiều nhất một phần tử khác 0, hãy khai triển theo cột này. Nếu không có cột nào như thế, thì mỗi cột có một $1$ và một $-1$, nên tổng của các hàng là 0, và định thức là 0.
 
 ```lean
 import Mathlib
