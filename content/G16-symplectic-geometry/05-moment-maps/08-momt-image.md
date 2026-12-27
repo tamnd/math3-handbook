@@ -63,7 +63,7 @@ Let $k = \dim T$, $T = \mathbb{R}^k/\mathbb{Z}^k$. If the stabilizer of some $x$
 
 *Step 2: one circle fixes an open set.* The set $M^v$ of the points that $S_v$ fixes is closed. By Step 1 the countably many sets $M^v$, $v \in \mathbb{Z}^k \setminus \{0\}$, cover $M$. By the theorem of Baire (@thm:cplt-baire-lch) one of them has an interior point.
 
-*Step 3: this circle fixes $M$.* Let $W \ne \emptyset$ be the interior of $M^v$, and let $y$ be in its closure. Then $S_v$ fixes $y$, and by continuity $d(\theta_g)_y = \mathrm{id}$ for each $g \in S_v$, since this holds on $W$. Take a metric that $S_v$ keeps. Its exponential map at $y$ satisfies $\theta_g \circ \exp_y = \exp_y \circ\, d(\theta_g)_y$. So $\theta_g$ is the identity near $y$, and $y \in W$. So $W$ is open and closed, and $W = M$. Then $S_v$ acts as the identity, and the action is not effective.
+*Step 3: this circle fixes $M$.* Let $W \ne \emptyset$ be the interior of $M^v$, and let $y$ be in its closure. Then $S_v$ fixes $y$, and by continuity $d(\theta_g)_y = \mathrm{id}$ for each $g \in S_v$, since this holds on $W$. Take a metric that $S_v$ keeps, a mean as in @eq:darb-mean. Its exponential map @eq:darb-exp at $y$ satisfies $\theta_g \circ \exp_y = \exp_y \circ\, d(\theta_g)_y$. So $\theta_g$ is the identity near $y$, and $y \in W$. So $W$ is open and closed, and $W = M$. Then $S_v$ acts as the identity, and the action is not effective.
 :::
 
 In @ex:momt-torus and @ex:momt-cpn-simplex the bound is reached. Then the orbits over the inner points of the image are Lagrangian tori. Chapter 7 studies this case. The moment map is needed: $T^2$ acts effectively on the surface $T^2$ by translations.

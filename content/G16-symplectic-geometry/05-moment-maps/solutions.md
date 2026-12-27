@@ -161,15 +161,13 @@ This contradicts part 2, so the action is trivial. The moment map was used for t
 ::: solution exr:momt-space-motions
 1. The bracket of the fields gives $[(w, v), (w', v')] = (w \times w', w \times v' - w' \times v)$ in $\mathfrak{g}$. For $g = (R, b)$ we have $\operatorname{Ad}_{g^{-1}}(w, v) = (R^{-1}w, R^{-1}(v + w \times b))$, by @lem:momt-fields for the action on $\mathbb{R}^3$. So
 $$ \langle g \cdot (L, p), (w, v)\rangle = L \cdot R^{-1}w + p \cdot R^{-1}(v + w \times b) = (RL + b \times Rp) \cdot w + Rp \cdot v , $$
-because $Rp \cdot (w \times b) = w \cdot (b \times Rp)$. The functions $\lvert p\rvert$ and $L \cdot p$ are constant on the orbits.
-For $p = 0$ the group acts by $L \mapsto RL$. So the orbits are the point $0$ and the spheres $\lvert L\rvert = r$. Let $\lvert p\rvert = \rho > 0$, $p = \rho u$ and $L = su + \ell$ with $\ell \perp u$. The vectors $b \times p$ are all vectors perpendicular to $u$. So a translation makes $\ell = 0$, and a rotation gives $u$ each direction. So there is one orbit for each $\rho > 0$ and each $s = L \cdot p/\rho \in \mathbb{R}$.
+because $Rp \cdot (w \times b) = w \cdot (b \times Rp)$. The functions $\lvert p\rvert$ and $L \cdot p$ are constant on the orbits. For $p = 0$ the group acts by $L \mapsto RL$. So the orbits are the point $0$ and the spheres $\lvert L\rvert = r$. Let $\lvert p\rvert = \rho > 0$, $p = \rho u$ and $L = su + \ell$ with $\ell \perp u$. The vectors $b \times p$ are all vectors perpendicular to $u$. So a translation makes $\ell = 0$, and a rotation gives $u$ each direction. So there is one orbit for each $\rho > 0$ and each $s = L \cdot p/\rho \in \mathbb{R}$.
 
 2. The map $(u, \ell) \mapsto (su + \ell, \rho u)$ is an embedding of $TS^2$, as the set of the pairs with $\ell \perp u$, into $\mathbb{R}^6$, and its image $N$ is the orbit. The orbit has the dimension $4$: at $\ell = 0$ its tangent vectors are $(sw \times u + \rho v \times u, \rho w \times u)$. So the inclusion of the orbit is a bijective immersion to $N$ between manifolds of the same dimension, and it is a diffeomorphism.
 
 3. Send $(su + \ell, \rho u)$ to the covector $y = \ell \times u$ at $u$. The form of $T^*S^2$ is $du \wedge dy$, that is, $\delta u \cdot \delta'y - \delta'u \cdot \delta y$. We compare the two forms at $\ell = 0$. The vector of $(w, v)$ with $w, v \perp u$ has $\delta u = w \times u$ and $\delta\ell = \rho v \times u$, so $\delta y = -\rho v$. These vectors span the tangent space. By @eq:momt-kks
 $$ \omega = su \cdot (w \times w') + \rho u \cdot (w \times v') - \rho u \cdot (w' \times v) . $$
-The first term is $s\sigma(\delta u, \delta'u)$. The second one is $\delta u \cdot \delta'y$, because $(w \times u) \cdot (-\rho v') = \rho u \cdot (w \times v')$. The third one is $-\delta'u \cdot \delta y$ in the same way. So the forms agree at $\ell = 0$.
-The group keeps $\omega$. A rotation acts on $T^*S^2$ as the lift of a rotation of $S^2$, and it keeps both terms. The translation by $b$ adds $(b \times \rho u) \times u = -\rho(b - (b \cdot u)u)$ to $y$. This is the differential of the function $-\rho b \cdot u$ on $S^2$. By @sec:lagr-cotangent adding an exact $1$-form keeps the form of $T^*S^2$, and it keeps $\pi$. So the group keeps both sides, and it moves each point to a point with $\ell = 0$. The two forms are equal everywhere.
+The first term is $s\sigma(\delta u, \delta'u)$. The second one is $\delta u \cdot \delta'y$, because $(w \times u) \cdot (-\rho v') = \rho u \cdot (w \times v')$. The third one is $-\delta'u \cdot \delta y$ in the same way. So the forms agree at $\ell = 0$. The group keeps $\omega$. A rotation acts on $T^*S^2$ as the lift of a rotation of $S^2$, and it keeps both terms. The translation by $b$ adds $(b \times \rho u) \times u = -\rho(b - (b \cdot u)u)$ to $y$. This is the differential of the function $-\rho b \cdot u$ on $S^2$. By @sec:lagr-cotangent adding an exact $1$-form keeps the form of $T^*S^2$, and it keeps $\pi$. So the group keeps both sides, and it moves each point to a point with $\ell = 0$. The two forms are equal everywhere.
 
 4. The integral of $\omega$ over the zero section is $4\pi s$. An exact form has the integral $0$, so $\omega$ is not exact for $s \ne 0$. For $s = 0$ it is the form of $T^*S^2$, which is exact. The model $T^*S^2$ with $\omega_{T^*S^2} + s\,\pi^*\sigma$ does not contain $\rho$. So all $\mathcal{O}_{\rho, s}$ with the same $s$ are symplectomorphic, although they are different orbits.
 
@@ -190,5 +188,23 @@ The polygon is a hexagon for three different eigenvalues, and a triangle if two 
 ::: solution exr:momt-lean-linear
 The product rule is not needed. In $\omega(\xi z + t\xi v, z + tv)$ the terms with $t$ are $\omega(\xi z, v) + \omega(\xi v, z)$. By the rule for $\xi$ and the skew symmetry $\omega(\xi v, z) = -\omega(v, \xi z) = \omega(\xi z, v)$. So half of the sum is $\omega(\xi z, v)$. The term with $t^2$ is $\frac12\omega(\xi v, v) = f(v)$.
 
-LEANSOL
+```lean
+example (V : Type*) [AddCommGroup V] [Module ℝ V]
+    (B : V →ₗ[ℝ] V →ₗ[ℝ] ℝ) (X : V →ₗ[ℝ] V)
+    (skew : ∀ u w, B u w = -B w u)
+    (sp : ∀ u w, B (X u) w + B u (X w) = 0) (z v : V) :
+    HasDerivAt (fun t : ℝ => B (X (z + t • v)) (z + t • v) / 2)
+      (B (X z) v) 0 := by
+  have e : (fun t : ℝ => B (X (z + t • v)) (z + t • v) / 2) =
+      fun t => B (X z) z / 2 + t * B (X z) v + t ^ 2 * (B (X v) v / 2) := by
+    funext t
+    have h : B (X v) z = B (X z) v := by
+      linarith [sp v z, skew v (X z)]
+    simp only [map_add, map_smul, LinearMap.add_apply, LinearMap.smul_apply, smul_eq_mul, h]
+    ring
+  rw [e]
+  have h1 := ((hasDerivAt_id (0 : ℝ)).mul_const (B (X z) v)).const_add (B (X z) z / 2)
+  have h2 := ((hasDerivAt_id (0 : ℝ)).pow 2).mul_const (B (X v) v / 2)
+  exact (h1.add h2).congr_deriv (by simp)
+```
 :::
