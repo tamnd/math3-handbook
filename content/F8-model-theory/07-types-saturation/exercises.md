@@ -7,7 +7,7 @@ Find all 1-types over $\emptyset$ of an infinite set and of $(\mathbb{Q}, <)$.
 :::
 
 ::: exercise exr:mtyp-naturals {level=1}
-Show that $\{\underline{n} < x : n \in \mathbb{N}\}$ is a partial type over $\mathbb{N}$ in $(\mathbb{N}, <)$ that $\mathbb{N}$ omits.
+Show that $\{n < x : n \in \mathbb{N}\}$ is a partial type over $\mathbb{N}$ in $(\mathbb{N}, <)$ that $\mathbb{N}$ omits.
 :::
 
 ::: exercise exr:mtyp-successor {level=1}
