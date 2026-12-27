@@ -1,4 +1,4 @@
-"""F8 Chapter 7, fig:mtyp-discrete. The model Q . Z: copies of Z in a row, one for each rational number.
+"""F8 Chapter 7, fig:mtyp-discrete. The model Q x Z: copies of Z in a row, one for each rational number.
 
 The program draws the copies for q = -1, -1/2, 0, 1/2, 1, and in each the points (q, k) with -2 <= k <= 2. It checks
 that the drawing keeps the lexicographic order: the x-coordinates go up exactly when (q, k) goes up. It checks that
