@@ -1,0 +1,12 @@
+key: camion1965
+type: article
+authors: [Paul Camion]
+title: Characterization of totally unimodular matrices
+journal: Proceedings of the American Mathematical Society
+volume: 16
+number: 5
+year: 1965
+pages: 1068-1073
+doi: 10.1090/S0002-9939-1965-0180568-2
+open: true
+note: Gives conditions on the square submatrices that decide if a matrix is totally unimodular.

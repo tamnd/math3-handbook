@@ -1,0 +1,12 @@
+key: dilworth1950
+type: article
+authors: [R. P. Dilworth]
+title: A decomposition theorem for partially ordered sets
+journal: Annals of Mathematics
+volume: 51
+number: 1
+year: 1950
+pages: 161-166
+doi: 10.2307/1969503
+open: false
+note: Proves that the largest number of pairwise incomparable elements is the smallest number of chains that cover the order.

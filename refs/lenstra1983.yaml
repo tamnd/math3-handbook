@@ -1,0 +1,12 @@
+key: lenstra1983
+type: article
+authors: [H. W. Lenstra]
+title: Integer programming with a fixed number of variables
+journal: Mathematics of Operations Research
+volume: 8
+number: 4
+year: 1983
+pages: 538-548
+doi: 10.1287/moor.8.4.538
+open: false
+note: Gives an algorithm in polynomial time for integer programs when the number of unknowns is fixed.

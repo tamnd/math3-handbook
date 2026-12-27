@@ -1,0 +1,12 @@
+key: dantzigfulkersonjohnson1954
+type: article
+authors: [G. Dantzig, R. Fulkerson, S. Johnson]
+title: Solution of a Large-Scale Traveling-Salesman Problem
+journal: Journal of the Operations Research Society of America
+volume: 2
+number: 4
+year: 1954
+pages: 393-410
+doi: 10.1287/opre.2.4.393
+open: false
+note: Finds a shortest tour through 49 cities with linear programs to which violated inequalities are added.

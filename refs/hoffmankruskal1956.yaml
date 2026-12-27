@@ -1,0 +1,13 @@
+key: hoffmankruskal1956
+type: inproceedings
+authors: [A. J. Hoffman, J. B. Kruskal]
+title: Integral boundary points of convex polyhedra
+booktitle: Linear Inequalities and Related Systems
+series: Annals of Mathematics Studies
+volume: 38
+publisher: Princeton University Press
+year: 1956
+pages: 223-246
+doi: 10.1515/9781400881987-014
+open: false
+note: Links the integrality of the corners of polyhedra for each integer right side to the determinants of the submatrices.

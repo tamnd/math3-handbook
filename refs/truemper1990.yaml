@@ -1,0 +1,12 @@
+key: truemper1990
+type: article
+authors: [Klaus Truemper]
+title: "A decomposition theory for matroids. V. Testing of matrix total unimodularity"
+journal: Journal of Combinatorial Theory, Series B
+volume: 49
+number: 2
+year: 1990
+pages: 241-281
+doi: 10.1016/0095-8956(90)90030-4
+open: false
+note: A faster test in polynomial time for the total unimodularity of a matrix, based on a decomposition of matroids.
