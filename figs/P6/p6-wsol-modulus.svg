@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.63pt" height="147.63pt" viewBox="0 0 377.63 147.63">
 <!-- figure p6-wsol-modulus from figs/P6/p6-wsol-modulus.py, function modulus_fig; no label -->
-<metadata id="m3-figure">{"name": "p6-wsol-modulus", "source": "figs/P6/p6-wsol-modulus.py", "function": "modulus_fig", "labels": [], "sha256": "d84879bd3bfa3c513b6622582e3d0b53e4bfd3d898ab36a63d022b441e8f99c0", "alt": "Two panels. The first one shows three ragged paths on the time interval from 0 to 1, one dotted, one dashed and one solid, that start at 0 and stay close to each other. The second one shows three increasing curves of the mean modulus against delta from 0 to 0.25, nearly on top of each other, that rise steeply at first and then more slowly."}</metadata>
+<metadata id="m3-figure">{"name": "p6-wsol-modulus", "source": "figs/P6/p6-wsol-modulus.py", "function": "modulus_fig", "labels": [], "sha256": "4e9c9a04efc4a9ccda1f773ac564a112234d80249c8bbb1e1aad3f965c5c2aa8", "alt": "Two panels. The first one shows three ragged paths on the time interval from 0 to 1, one dotted, one dashed and one solid, that start at 0 and stay close to each other. The second one shows three increasing curves of the mean modulus against delta from 0 to 0.25, close together, the dotted one a little lower for the larger delta, that rise steeply at first and then more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

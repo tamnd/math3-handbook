@@ -22,7 +22,7 @@ assert -0.5 < X.min() and X.max() < 1.2 and -0.85 < B.min() and BM.max() < 0.35
 
 ALT = ("Two panels. The first one shows a ragged path X from 0 to about 0.43 and its mirror image -X, dashed, from 0 "
        "to about -0.43. The second one shows two paths that lie almost on top of each other, a solid one and a "
-       "dashed one a little above it, both ending near -0.35.")
+       "dashed one a little above it, ending near -0.38 and -0.33.")
 
 
 @figure("p6-wsol-reflection", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

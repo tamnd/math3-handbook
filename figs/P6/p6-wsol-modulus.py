@@ -48,9 +48,9 @@ assert all(np.diff(W[m]).min() > 0 for m in W) and max(max(w) for w in W.values(
 assert np.abs(X[1][0]).max() < 3.95 and np.abs(X[64][0]).max() < 3.95
 
 ALT = ("Two panels. The first one shows three ragged paths on the time interval from 0 to 1, one dotted, one dashed "
-       "and one solid, that start at 0 and stay close to each other. The second one shows three increasing curves "
-       "of the mean modulus against delta from 0 to 0.25, nearly on top of each other, that rise steeply at first "
-       "and then more slowly.")
+       "and one solid, that start at 0 and stay close to each other. The second one shows three increasing curves of "
+       "the mean modulus against delta from 0 to 0.25, close together, the dotted one a little lower for the larger "
+       "delta, that rise steeply at first and then more slowly.")
 
 
 @figure("p6-wsol-modulus", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
