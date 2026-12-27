@@ -32,14 +32,14 @@ $$ 00100 , \quad 00101 , \quad 00110 , \quad 00111 , \quad 01100 , \quad 01101 ,
 
 Which of them lie on a path? After 7 steps program 3 halts with output 0, and so the digit number 3 must be 1. The four nodes with $\sigma(3) = 0$ have children on level 6 and nothing on level 7. They are dead ends. But on level 5 nothing shows it, and level 6 does not show it either. Program 5 halts with output 4. It puts no condition on its digit.
 
-The other four nodes lie on paths, if no program after number 7 halts with output 0 or 1. The levels 0 to 8 have 1, 2, 4, 2, 4, 8, 16, 16 and 32 nodes. The number falls, or does not grow, where a program has halted.
+The other four nodes lie on paths, if no program after number 7 halts with output 0 or 1. The levels 0 to 8 have 1, 2, 4, 2, 4, 8, 16, 16 and 32 nodes. The number falls, or does not grow, where a program has halted (@fig:soar-kleene-tree).
 :::
 
 ::: figure fig:soar-kleene-tree {fig=f13-soar-kleene-tree width=1.0}
 The tree of the eight programs up to level 7. On the way to level 3 two programs halt, and two of the four nodes of level 2 lose all their children. On level 7 the digit of program 3 is fixed, and each node with the other digit is seen to be a dead end.
 :::
 
-@fig:soar-kleene-tree shows the tree. A dead end is seen only from a higher level, and no program says in advance how much higher. This is the difference between "computable tree" and "computable path".
+A dead end is seen only from a higher level, and no program says in advance how much higher. This is the difference between "computable tree" and "computable path".
 
 ## Weak König's lemma
 
@@ -88,7 +88,7 @@ Let $T$ have the two nodes $\emptyset$ (the empty sequence) and $1$. It is finit
 | --- | --- | --- | --- | --- | --- |
 | interval | $\left( \frac{9}{27}, \frac{18}{27} \right)$ | $\left( \frac{21}{27}, \frac{24}{27} \right)$ | $\left( -\frac{3}{27}, \frac{12}{27} \right)$ | $\left( \frac{17}{27}, \frac{22}{27} \right)$ | $\left( \frac{23}{27}, \frac{28}{27} \right)$ |
 
-These five intervals cover $[0, 1]$. The left end of $J_1$ is $\frac{18}{27}$. Only $U_{10}$ contains it. If we leave out the intervals of all sequences longer than 1, the point $\frac{18}{27}$ is not covered, and this shows that $T$ has a node of length 1.
+These five intervals cover $[0, 1]$ (@fig:soar-heine-borel). The left end of $J_1$ is $\frac{18}{27}$. Only $U_{10}$ contains it. If we leave out the intervals of all sequences longer than 1, the point $\frac{18}{27}$ is not covered, and this shows that $T$ has a node of length 1.
 :::
 
 ::: figure fig:soar-heine-borel {fig=f13-soar-heine-borel width=0.95}
