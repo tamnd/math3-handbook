@@ -6503,6 +6503,7 @@ Words that need a choice:
 |---|---|
 | disc; ball; polydisc | đĩa; hình cầu; đa đĩa |
 | distinguished boundary; torus of a polydisc | biên đặc biệt; hình xuyến của đa đĩa |
+| complex torus | xuyến phức, as in N5 |
 | domain; open set | miền (connected and not empty); tập mở |
 | domain of holomorphy; domain of existence | miền chỉnh hình; miền tồn tại của một hàm |
 | to extend; extension; extension theorem | thác triển, sự thác triển, định lý thác triển, as in N5 and N13. Mở rộng is the extension of a field or of a group |
@@ -6517,7 +6518,7 @@ Words that need a choice:
 | cut-off function; peak function | hàm cắt; hàm đỉnh |
 | ring of germs; order of a germ; germ regular in z_n | vành các mầm; cấp của mầm; mầm chính quy theo z_n |
 | preparation theorem; division theorem | định lý chuẩn bị; định lý chia |
-| unit; factorial ring; Noetherian ring | phần tử khả nghịch; vành phân tích duy nhất; vành Noether, as in A4 and A7 |
+| unit; factorial ring; Noetherian ring | phần tử khả nghịch; miền phân tích duy nhất; vành Noether, as in A4 and A7 |
 | analytic set | tập giải tích phức at the definition, then tập giải tích. The analytic set of F9 is tập giải tích of descriptive set theory, and the text says so once |
 | irreducible; irreducible component | bất khả quy; thành phần bất khả quy |
 | number of sheets | số tờ của phủ |

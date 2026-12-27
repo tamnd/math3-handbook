@@ -47,11 +47,11 @@ The book is for graduate students, and for adults who learn on their own. You kn
 
 You need these parts of earlier books.
 
-- From N5 Complex Analysis: Section 1.6 on the derivatives $\frac{\partial}{\partial z}$ and $\frac{\partial}{\partial \bar z}$, and Chapter 4 on Cauchy's formula and its consequences. Also Sections 5.1 and 5.3 on Laurent series and singularities, and Chapter 7 on the argument principle. From later chapters you need Sections 8.1 to 8.4 on harmonic functions, 9.5 on the lemma of Schwarz and 10.2 on Montel's theorem.
+- From N5 Complex Analysis: Section 1.6 on the derivatives $\frac{\partial}{\partial z}$ and $\frac{\partial}{\partial \bar z}$, and Chapter 4 on Cauchy's formula and its consequences. Also Sections 5.1 and 5.3 on Laurent series and singularities, and Chapter 7 on the argument principle. From later chapters you need Sections 8.1 to 8.4 and 8.6 on harmonic functions, 9.5 on the lemma of Schwarz and 10.2 on Montel's theorem.
 - From N7 Functional Analysis: Sections 2.3 and 2.4 on projections and the theorem of Riesz, 5.5 on closed operators, and 7.2 and 7.5 on weak limits. Also Sections 12.3, 12.5 and 12.6 on Fréchet spaces and distributions.
 - From G4 Smooth Manifolds: Sections 4.1, 4.2 and 4.4 on cutoff functions, partitions of unity and Sard's theorem. Also Sections 8.2, 8.4, 8.6 and 9.5 on differential forms and Stokes's theorem.
 - From A7 Commutative Algebra: Sections 1.7 and 7.4 on dimension, 2.8 and 8.7 on local rings, 5.2 and 5.4 on integral extensions, and 9.6 on the dimension theorem.
-- From A10 Homological Algebra: Sections 4.4 to 4.8 on the cohomology of sheaves, and 10.7 on open covers.
+- From A10 Homological Algebra: Sections 2.7 on filtered colimits, 3.7, 5.2 and 5.6 on free resolutions, 4.4 to 4.8 on the cohomology of sheaves, and 10.7 on open covers.
 
 Only Chapters 7 to 10 and Sections 12.7 and 12.8 need A7 and A10. If you want the milestone, Bergman kernels or the extension theorem of Chapter 12, you can start without them.
 
@@ -120,11 +120,11 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone: Sections 1.2 to 1.7, 2.4, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.2 and 6.3.
 - Extension without estimates: Sections 1.2 to 1.8, 2.2 to 2.7, 2.9, 4.2 and 4.3.
-- The Levi problem and Cousin's problems: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 to 3.5, 4.2 and 4.4 to 4.8. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 6.2 to 6.7.
+- The Levi problem and Cousin's problems: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 to 3.5, 3.8, 4.2 and 4.4 to 4.8. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 6.2 to 6.7.
 - Analytic sets and Chow's theorem: Sections 1.2 to 1.6, 2.2, 2.7, 7.2 to 7.8 and 8.2 to 8.8.
-- Theorems A and B: Sections 1.2 to 1.7, 2.2, 2.4, 2.7, 2.8, 3.2 to 3.5, 4.2, 4.4 to 4.6, 5.2 and 5.4 to 5.8. Then read Sections 7.2 to 7.8, 8.2, 8.4 to 8.8, 9.2 to 9.7 and 10.2 to 10.8.
+- Theorems A and B: Sections 1.2 to 1.7, 2.2 to 2.4, 2.7, 2.8, 3.2 to 3.5, 4.2, 4.4 to 4.6, 5.2 and 5.4 to 5.9. Then read Sections 7.2 to 7.8, 8.2, 8.4 to 8.8, 9.2 to 9.7 and 10.2 to 10.8.
 - Bergman kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 11.2 to 11.5.
 - Functions on the boundary: Sections 1.2 to 1.7, 2.4, 2.5, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 11.6 to 11.9.
-- The extension theorem, Suita's conjecture and moving kernels: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 11.2, 12.2 to 12.6 and 12.9.
+- The extension theorem, Suita's conjecture and moving kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 2.9, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 11.2, 11.3, 12.2 to 12.6 and 12.9.
 - Singular weights, with Siu's theorem and multiplier ideals: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 to 3.5, 4.2 and 4.4 to 4.6. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 7.2 to 7.6, 8.2, 9.2 to 9.4, 11.2, 12.2 to 12.5, 12.7 and 12.8.
-- A course of one semester: Sections 1.2 to 1.8, 2.2 to 2.6, 2.8, 2.9, 3.2 to 3.6 and 4.2 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.2, 6.3, 6.5, 6.6, 7.2 to 7.5 and 11.2 to 11.4.
+- A course of one semester: Sections 1.2 to 1.8, 2.2 to 2.6, 2.8, 2.9, 3.2 to 3.6, 3.8 and 4.2 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.2, 6.3, 6.5, 6.6, 7.2 to 7.5 and 11.2 to 11.4.
