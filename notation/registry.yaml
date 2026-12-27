@@ -1159,6 +1159,8 @@ symbols:
         meaning: a sum of squares of the coordinates with signs
       - scope: C9/09-zero-knowledge
         meaning: the number of queries to H
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'its quadratic form, the form of a function that is quadratic at infinity'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -3601,6 +3603,8 @@ symbols:
         concept: degraded-broadcast-channel
       - scope: N15/09-coherent-sheaves
         meaning: 'the zero set of the sheaf of ideals \mathcal{I}, as V(\mathcal{I})'
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'the generating function of a small map, as V(x'', y)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3850,6 +3854,8 @@ symbols:
         concept: logarithmic-capacity
       - scope: C7/12-travelling-salesman
         meaning: 'the cost of a pair uv of vertices, with the triangle inequality, as c(uv), and the cost of a set of edges'
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'the level where the class v appears, as c(v)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5486,6 +5492,9 @@ symbols:
       - scope: F8/10-morley-rank
         meaning: 'the closure of a set B in a pregeometry, and the closure of A \cup B, as \operatorname{cl}_A(B)'
         concept: pregeometry
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'the cup length with coefficients in F, as cl(X; F)'
+        concept: cup-length
   - latex: 'C_G(.)'
     meaning: the centralizer of an element x in G
     concept: centralizer
@@ -6759,6 +6768,8 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the Hankel operator with the matrix (a_{j+k+1}), as H(a)'
         concept: hankel-operator
+      - scope: F13/07-dialectica
+        meaning: 'the formula that says that program number e halts on the input e, as H(e)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -10932,6 +10943,11 @@ symbols:
         meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and equal signs
+      - scope: F13/07-dialectica
+        meaning: 'the sentence of arithmetic that says that each number is even or odd'
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'a function that is quadratic at infinity, E = Q + g'
+        concept: generating-function-at-infinity
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -11457,6 +11473,8 @@ symbols:
     local:
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and different signs
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'the zero section of T^*T^n'
   - latex: '\nabla F'
     meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
     concept: gradient
@@ -12736,6 +12754,9 @@ symbols:
         meaning: 'an abelian category'
       - scope: N24/01-volterra-equations
         meaning: 'the Banach algebra \mathbb{C}\delta \oplus L^1(0, \infty) with the convolution'
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'the discrete action, a function of the closed paths with N corners'
+        concept: broken-hamiltonian-path
   - latex: '\mu_0'
     meaning: the finitely additive function on the cylinder algebra that a projective family gives
     concept: kolmogorov-extension-theorem
@@ -18920,6 +18941,9 @@ symbols:
     meaning: 'the critical point of an elementary embedding j, the least ordinal that j moves'
     concept: critical-point-of-embedding
     volume: F9
+    local:
+      - scope: G16/12-generating-functions-arnold
+        meaning: 'the least number of critical points of a function, as crit(M)'
   - latex: '0^\#'
     meaning: 'zero sharp, the set of the numbers of the formulas that are true in L for \omega_1, ..., \omega_n'
     concept: zero-sharp
@@ -19793,6 +19817,74 @@ symbols:
     meaning: 'each colouring of the subsets of size k of the numbers from n to N with c colours has a relatively large homogeneous set with at least m members'
     concept: paris-harrington-principle
     volume: F13
+  # F13 Proof Theory, Chapter 7
+  - latex: '\mathsf{HA}'
+    meaning: 'Heyting arithmetic, the axioms of Peano arithmetic with intuitionistic logic'
+    concept: heyting-arithmetic
+    volume: F13
+  - latex: '\mathsf{PA}'
+    meaning: 'Peano arithmetic, with classical logic'
+    concept: peano-arithmetic
+    volume: F13
+  - latex: 'A^N'
+    meaning: 'the negative translation of a formula A of arithmetic'
+    concept: negative-translation
+    volume: F13
+  - latex: '. \mathrel{\mathbf{r}} .'
+    meaning: 'the number e realizes the sentence A, as e \mathrel{\mathbf{r}} A'
+    concept: realizability
+    volume: F13
+  - latex: 'A^C'
+    meaning: 'the Friedman translation of a formula A, with the formula C in the place of falsity'
+    concept: friedman-translation
+    volume: F13
+  - latex: '\mathsf{HA}^\omega'
+    meaning: 'Heyting arithmetic in all finite types, with the terms of System T'
+    concept: heyting-arithmetic
+    volume: F13
+  - latex: '0^\sigma'
+    meaning: 'the constant 0 of the type \sigma, a term of System T'
+    concept: system-t
+    volume: F13
+  - latex: '\operatorname{if}(., ., .)'
+    meaning: 'the case distinction, the second term if the first is 0 and the third if not, as if(z, a, b)'
+    concept: system-t
+    volume: F13
+  - latex: '\chi_P'
+    meaning: 'the indicator function of a predicate P, 1 where P holds and 0 elsewhere'
+    volume: F5
+    local:
+      - scope: F13/07-dialectica
+        meaning: 'the characteristic term of a formula P without quantifiers, 1 if P holds and 0 if not'
+  - latex: '. \mathrel{\mathbf{mr}} .'
+    meaning: 'the terms t modified realize the formula A, as t \mathrel{\mathbf{mr}} A'
+    concept: modified-realizability
+    volume: F13
+  - latex: '\mathsf{AC}'
+    meaning: 'the axiom of choice for all finite types, as a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{IP}_{\mathrm{ef}}'
+    meaning: 'the independence of premises without \exists and \vee, a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{IP}_\forall'
+    meaning: 'the independence of premises that begin with universal quantifiers, a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{MP}^\omega'
+    meaning: 'the principle of Markov for all finite types, a scheme of formulas'
+    concept: markov-principle
+    volume: F13
+  - latex: 'A^D'
+    meaning: 'the Dialectica interpretation of a formula A'
+    concept: dialectica-interpretation
+    volume: F13
+  - latex: 'A_D(., .)'
+    meaning: 'the part without quantifiers of the Dialectica interpretation of A, for a witness and a challenge, as A_D(u, x)'
+    concept: dialectica-interpretation
+    volume: F13
+  - latex: '\mathsf{T}'
+    meaning: 'the equations of System T with induction, a theory without quantifiers'
+    concept: system-t
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -20610,3 +20702,14 @@ symbols:
     meaning: the ideal sheaf of the analytic set A
     concept: ideal-sheaf-analytic-set
     volume: N15
+  # G16 Symplectic Geometry, Chapter 12
+  - latex: '\operatorname{crit}^*(.)'
+    meaning: 'the least number of critical points of a Morse function, as crit^*(M)'
+    volume: G16
+  - latex: 'X_N'
+    meaning: 'the space of closed paths with N corners modulo integer shifts'
+    concept: broken-hamiltonian-path
+    volume: G16
+  - latex: 'X^b'
+    meaning: 'the set \{ E < b \}, the sublevel set of a function E'
+    volume: G16

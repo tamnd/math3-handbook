@@ -93,7 +93,7 @@ The vectors of $(\mathbb{Z}/2)^3$ as the corners of a cube. Left: the map of ord
 :::
 
 ::: example ex:schz-field-automorphism (An action on a group that is not solvable)
-Let $G = \mathrm{SL}_2(\mathbb{F}_{32})$, of order $32 \cdot 31 \cdot 33 = 32736$. It is simple, as Chapter 8 proves, so it is not solvable. The map $x \mapsto x^2$ is an automorphism of the field $\mathbb{F}_{32}$ of order 5. Applied to the entries of the matrices, it gives a group $A$ of order 5 that acts on $G$. The action is coprime, since 5 does not divide 32736, and $A$ is solvable. We have $C_G(A) = \mathrm{SL}_2(2)$, of order 6. The Sylow 2-subgroups of $G$ belong to the 33 lines through 0 in $\mathbb{F}_{32}^2$. The $A$-invariant ones belong to the three lines that contain a vector with entries in $\mathbb{F}_2$. The group $\mathrm{SL}_2(2)$ permutes these three lines transitively, as part 1 says.
+Let $G = \mathrm{SL}_2(\mathbb{F}_{32})$, of order $32 \cdot 31 \cdot 33 = 32736$. It is simple, as Chapter 8 proves, so it is not solvable. The map $x \mapsto x^2$ is an automorphism of the field $\mathbb{F}_{32}$ of order 5. Applied to the entries of the matrices, it gives a group $A$ of order 5 that acts on $G$. The action is coprime, since 5 does not divide 32736, and $A$ is solvable. We have $C_G(A) = \mathrm{SL}_2(2)$, of order 6. The Sylow 2-subgroups of $G$ belong to the 33 lines through 0 in $\mathbb{F}_{32}^2$. The $A$-invariant ones belong to the three lines that contain a vector other than 0 with entries in $\mathbb{F}_2$. The group $\mathrm{SL}_2(2)$ permutes these three lines transitively, as part 1 says.
 :::
 
 ::: check chk:schz-coprime

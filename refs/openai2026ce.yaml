@@ -1,0 +1,11 @@
+key: openai2026ce
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A nondegenerate counterexample to the Morse-number Arnold bound
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/A-nondegenerate-counterexample-to-the-Morse-number-Arnold-bound-September-23-2026
+open: true
+note: Claims a nondegenerate Hamiltonian map of a closed symplectic manifold of dimension twelve with fewer fixed points than each Morse function has critical points. Not refereed.

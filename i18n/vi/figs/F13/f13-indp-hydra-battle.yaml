@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-indp-hydra-battle.py in Vietnamese.
+'stage 1': 'giai đoạn 1'
+alt:
+  f13-indp-hydra-battle: "Tám cây xếp thành một hàng, với gốc ở dưới cùng. Cây thứ nhất là một đường đi có ba cạnh. Trong cây thứ hai, gốc có một con với hai đầu. Trong cây thứ ba, gốc có ba cổ, mỗi cổ có một đầu. Các cây tiếp theo có hai cổ, mỗi cổ có một đầu, và ở bên phải hai cổ ấy có 4, 3, 2, 1 và 0 đầu nằm trên gốc. Dưới các cây là các giai đoạn từ 1 đến 8 và các số thứ tự omega lũy thừa omega, omega bình phương, omega nhân 3, omega nhân 2 + 4, omega nhân 2 + 3, omega nhân 2 + 2, omega nhân 2 + 1, omega nhân 2."
