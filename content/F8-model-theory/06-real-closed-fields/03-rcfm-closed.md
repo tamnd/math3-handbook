@@ -19,7 +19,7 @@ Let $K$ be an ordered field, and let $p = x^n + c_{n-1} x^{n-1} + \dots + c_0$ w
 ::: proof
 Let $\lvert x \rvert \geq M$. Then $\lvert x \rvert \geq 1$, so $\lvert x \rvert^j \leq \lvert x \rvert^{n-1}$ for $j \leq n - 1$. Hence
 $$ \lvert c_{n-1} x^{n-1} + \dots + c_0 \rvert \leq (\lvert c_{n-1} \rvert + \dots + \lvert c_0 \rvert) \, \lvert x \rvert^{n-1} < M \lvert x \rvert^{n-1} \leq \lvert x \rvert^n . $$
-So $p(x) = x^n + (\text{a term smaller than } \lvert x^n \rvert)$ has the sign of $x^n$.
+So $p(x) = x^n + (\text{a term of absolute value smaller than } \lvert x^n \rvert)$ has the sign of $x^n$.
 :::
 
 ## Four equivalent conditions

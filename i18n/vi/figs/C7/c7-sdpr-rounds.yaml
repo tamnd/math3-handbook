@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-sdpr-rounds.py in Vietnamese.
+'promise': 'mức bảo đảm'
+'mean': 'trung bình'
+'bound': 'cận'
+alt:
+  c7-sdpr-rounds: 'Một biểu đồ cột của các lát cắt có từ 124 đến 137 cạnh. Các số đếm là 4, 7, 7, 27, 26, 64, 95, 112, 148, 151, 118, 120, 90 và 31. Cột cao nhất ở 133. Một đường chấm thẳng đứng ở 126.2, một đường nét liền ở 132.4 và một đường nét đứt ở 143.7, bên phải mọi cột.'

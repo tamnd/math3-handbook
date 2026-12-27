@@ -1,0 +1,13 @@
+key: deon2019
+type: article
+authors: ["Eugene d'Eon", Norman J. McCormick]
+title: Radiative Transfer in Half Spaces of Arbitrary Dimension
+journal: Journal of Computational and Theoretical Transport
+volume: 48
+number: 7
+year: 2019
+pages: 280-337
+doi: 10.1080/23324309.2019.1696365
+arxiv: "1905.07825"
+open: true
+note: Solves the equations for the half-space with the technique of Wiener and Hopf in every dimension. Has a table of the extrapolation distance.

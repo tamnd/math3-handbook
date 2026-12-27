@@ -1,0 +1,4 @@
+# The labels of figs/A15/a15-pgrp-opening.py in Vietnamese.
+'$\text{groups}$': '$\text{số nhóm}$'
+alt:
+  a15-pgrp-opening: 'Các vạch đứng cho các cấp từ 1 đến 1000 trên một trục logarit từ 1 đến 10 triệu. Phần lớn các vạch đều ngắn. Vạch của cấp 512 cao nhất, với 10494213 nhóm. Tiếp theo là 768 với 1090235 nhóm và 256 với 56092 nhóm. Các vạch của những lũy thừa của 2 được vẽ đậm, và các cấp 32, 64, 128, 256 và 512 ghi phía trên vạch của chúng.'

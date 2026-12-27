@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N24-integral-equations/00-front/01-n24-how-to-use.md
-source_hash: "37f0606f"
+source_hash: "564e896d"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Trong chủ đề này, dấu gây ra nhiều lỗi hơn ý tưởng. Các quy t
 - Trong Chương 5, chữ $\Phi$ là hàm $\frac{1}{2\pi} \log \frac{1}{|x|}$, còn trong Chương 6 đến 8 chữ này là một hàm chỉnh hình ở ngoài $\Gamma$.
 - Chữ $S_0$ là toán tử của thế vị lớp đơn, còn $S$ không có chỉ số dưới là toán tử kỳ dị có nhân $\frac{1}{\pi i (\tau - t)}$.
 - Chỉ số của một toán tử $A$ là $\dim \ker A - \dim \operatorname{coker} A$. Chữ $\kappa$ là một số vòng quấn, còn trong Chương 5 thì $\kappa(t)$ là một độ cong.
-- Biến đổi Fourier của N8 có $e^{-2\pi i x \xi}$. Chương 9 dùng $e^{i \omega x}$, như các sách về chủ đề này, và khung đầu tiên của chương nói cách đi từ dạng này sang dạng kia.
+- Biến đổi Fourier của N8 có $e^{-2\pi i x \xi}$. Chương 9 dùng $e^{i \omega x}$, như các sách về chủ đề này, và @rem:whop-transform nói cách đi từ dạng này sang dạng kia.
 
 Các cụm từ “toán tử Hankel” và “ma trận Hankel” luôn được viết đầy đủ, vì tên Hankel cũng thuộc về một phép biến đổi và một hàm. Một tham chiếu như “N7, Mục 9.5” chỉ tới một mục của N7.
 

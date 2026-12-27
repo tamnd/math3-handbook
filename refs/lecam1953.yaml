@@ -1,0 +1,11 @@
+key: lecam1953
+type: article
+authors: [Lucien Le Cam]
+last_names: [Le Cam]
+title: On some asymptotic properties of maximum likelihood estimates and related Bayes' estimates
+journal: University of California Publications in Statistics
+volume: 1
+year: 1953
+pages: 277-330
+open: false
+note: Hodges's example of a superefficient estimator, and a proof that superefficiency is possible only on a set of Lebesgue measure zero. zbMATH 3083069.

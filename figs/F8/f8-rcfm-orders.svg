@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.77pt" height="88.35pt" viewBox="0 0 333.77 88.35">
 <!-- figure f8-rcfm-orders from figs/F8/f8-rcfm-orders.py, function orders; fig:rcfm-orders -->
-<metadata id="m3-figure">{"name": "f8-rcfm-orders", "source": "figs/F8/f8-rcfm-orders.py", "function": "orders", "labels": ["fig:rcfm-orders"], "sha256": "4ec1aa2282b7fa9734f6d48657df170dea4083775e569684774b6141008539ab", "alt": "Two horizontal number lines, one above the other, from -2.5 to 2.8. On the upper line, for the first order, the points are -1, 1 - sqrt 2 near -0.41, 0, 1, sqrt 2 near 1.41 and 1 + sqrt 2 near 2.41. On the lower line, for the second order, sqrt 2 stands near -1.41, 1 + sqrt 2 near -0.41, and 1 - sqrt 2 near 2.41. The element 1 - sqrt 2 is marked in the accent colour on both lines."}</metadata>
+<metadata id="m3-figure">{"name": "f8-rcfm-orders", "source": "figs/F8/f8-rcfm-orders.py", "function": "orders", "labels": ["fig:rcfm-orders"], "sha256": "ed063c3dde350442e68bc153194e6d5dc650bdb87fa7a2871206e64eb98429c4", "alt": "Two horizontal number lines, one above the other, from -2.6 to 2.6. On the upper line, for the first order, the points are -1, 1 - sqrt 2 near -0.41, 0, 1, sqrt 2 near 1.41 and 1 + sqrt 2 near 2.41. On the lower line, for the second order, sqrt 2 stands near -1.41, 1 + sqrt 2 near -0.41, and 1 - sqrt 2 near 2.41. The element 1 - sqrt 2 is marked in the accent colour on both lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

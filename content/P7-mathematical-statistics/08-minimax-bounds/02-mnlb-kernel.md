@@ -41,7 +41,7 @@ Let $m \ge 3$. Then $\int u^2 K(u) \, du = 0$. If $K \ge 0$ almost everywhere, t
 :::
 
 ::: example ex:mnlb-order-four (A kernel of order 4)
-For $m = 3$ the polynomials $\varphi_0^2 = \frac12$ and $\varphi_2(u) = \sqrt{\frac52} \cdot \frac{3 u^2 - 1}{2}$ give, with $\varphi_1(0) = 0$,
+For $m = 3$ the constant $\varphi_0^2 = \frac12$ and the polynomial $\varphi_2(u) = \sqrt{\frac52} \cdot \frac{3 u^2 - 1}{2}$ give, with $\varphi_1(0) = 0$,
 $$ K(u) = \frac12 - \frac58 (3 u^2 - 1) = \frac{9 - 15 u^2}{8} , \qquad \lvert u \rvert \le 1 . $$
 By symmetry the third moment is $0$ as well, so the order is $4$. The kernel $\frac{15}{32} (1 - u^2)(3 - 7 u^2)$ also has the order $4$, and it has no jumps (@fig:mnlb-kernels). For $1000$ normal observations and its best bandwidth $1.53$, its mean integrated squared error is $0.00066$. The kernel $\frac34 (1 - u^2)$ of the order $2$ has $0.00098$ at best.
 :::

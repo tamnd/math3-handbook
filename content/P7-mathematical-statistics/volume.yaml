@@ -3,7 +3,7 @@ title: Mathematical Statistics
 slug: mathematical-statistics
 level: graduate
 year: 5
-budget: 450
+budget: 452
 prerequisites: [P2, P8]
 lean_lib: P7
 chapters:

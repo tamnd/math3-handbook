@@ -119,7 +119,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Divergent series: Sections 1.3, 2.2, 2.3, 3.2 to 3.9, 5.1, 5.2 and 5.8.
 - Integrals with a large parameter: Sections 1.3, 1.7, 5.1 to 5.6, 5.8 and 6.2 to 6.6.
 - Special functions: Sections 1.2 to 1.4, 1.7, 2.2, 2.3, 2.5, 5.2, 5.3, 5.5, 5.6, 6.2, 6.3 and 6.5. Then read Chapters 7, 8 and 9.
-- Transforms: Sections 1.2 to 1.4, 1.7, 1.8, 2.2 to 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 and 8.7. Then read Sections 9.2, 9.3, 10.1 to 10.5, 10.8, 10.9 and 11.2 to 11.8.
+- Transforms: Sections 1.2 to 1.4, 1.7, 1.8, 2.2 to 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 and 8.7. Then read Sections 9.2, 9.3, 10.1 to 10.5, 10.8, 10.9 and 11.1 to 11.8.
 - Approximation: Chapters 12 and 13.
 - The path to N25 Differential and Difference Equations in the Complex Domain: Sections 1.2 to 1.4, 1.7, 2.2, 2.3, 2.5 and 5.1 to 5.8. Then Sections 6.2, 6.5, 6.6, 7.2 to 7.5, 7.7 and 9.2 to 9.4.
 - The path to N39 Rational Approximation: Chapter 12, and Sections 13.2 to 13.7 and 13.9.

@@ -14,7 +14,7 @@ H. Glauert's textbook on the theory of thin wings appeared in 1926 [@glauert1983
 
 ## Where it goes
 
-Chapter 8 finds the solutions of $a\varphi + bS\varphi = f$ for functions $a$ and $b$ by a formula. The number $\dim \ker A - \dim \ker A^{\mathsf T}$ is then the winding number of $\frac{a - b}{a + b}$. In @thm:siec-fredholm we know only that it is finite. Chapter 11 finds it again in a new way, from the index of Toeplitz operators, and extends it to systems of equations.
+Chapter 8 finds the solutions of $a\varphi + bS\varphi = f$ for functions $a$ and $b$ by a formula (@thm:rhpr-dominant). The number $\dim \ker A - \dim \ker A^{\mathsf T}$ is then the winding number of $\frac{a - b}{a + b}$. In @thm:siec-fredholm we know only that it is finite. Chapter 11 finds it again in a new way, from the index of Toeplitz operators, and extends it to systems of equations.
 
 Chapter 9 treats equations on the half-line, which has one end. There too the behavior at the end decides how many solutions there are.
 
