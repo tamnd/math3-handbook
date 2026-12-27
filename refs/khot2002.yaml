@@ -1,0 +1,11 @@
+key: khot2002
+type: inproceedings
+authors: [Subhash Khot]
+title: "On the power of unique 2-prover 1-round games"
+booktitle: "Proceedings of the 34th Annual ACM Symposium on Theory of Computing"
+publisher: ACM
+year: 2002
+pages: 767-775
+doi: 10.1145/509907.510017
+open: false
+note: "States the unique games conjecture and draws consequences for approximation problems."

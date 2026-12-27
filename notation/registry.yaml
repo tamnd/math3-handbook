@@ -1631,6 +1631,8 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
         meaning: a root of T^2 - aT + q, the polynomial of the Frobenius endomorphism of a curve over F_q
       - scope: C3/04-qr-least-squares
@@ -2621,6 +2623,9 @@ symbols:
         meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
       - scope: N24/04-abel-radon
         meaning: 'the kernel L(x, s) that is left after the second integration of an equation of Abel type'
+      - scope: C7/07-total-unimodularity
+        meaning: 'the value of the Lagrangian relaxation with the prices \lambda, as L(\lambda)'
+        concept: lagrangian-relaxation
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -11822,6 +11827,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the approximation ratio'
       - scope: P7/05-m-estimators
         meaning: 'the loss of an M-estimator, and its values \rho(x - \theta)'
       - scope: C4/12-nonconvex
@@ -13663,6 +13670,8 @@ symbols:
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
     local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'a label cover instance'
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
       - scope: N16/12-amenable-groups
@@ -17803,6 +17812,9 @@ symbols:
     meaning: 'the largest part of the constraints of I that one assignment satisfies, as \mathrm{val}(I)'
     concept: constraint-satisfaction-problem
     volume: D14
+    local:
+      - scope: D14/12-hardness-of-approximation
+        meaning: 'the largest part of the edges of a label cover instance \Gamma that one labelling satisfies, as \mathrm{val}(\Gamma)'
   - latex: '\mathrm{UNSAT}(.)'
     meaning: 'the least part of the edges of a constraint graph G that an assignment violates, as \mathrm{UNSAT}(G)'
     concept: unsat-value
@@ -17814,6 +17826,27 @@ symbols:
   - latex: '\mathrm{dist}(.)'
     meaning: 'the distance from f to a nearest linear function, the least part of the points at which they differ, as \mathrm{dist}(f)'
     concept: linearity-test
+    volume: D14
+  # D14 Computational Complexity, Chapter 12
+  - latex: '\mathrm{opt}(.)'
+    meaning: 'the best value of a feasible solution of an instance x, as \mathrm{opt}(x)'
+    concept: optimization-problem-np
+    volume: D14
+  - latex: '\varepsilon_0'
+    meaning: 'the part of the clauses that each assignment violates in the no instances of MAX-3SAT'
+    concept: max-three-sat
+    volume: D14
+  - latex: '\mathrm{Gap}_{., .}(.)'
+    meaning: 'the gap problem of an optimization problem P with the bounds c and s, as \mathrm{Gap}_{c, s}(P)'
+    concept: gap-preserving-reduction
+    volume: D14
+  - latex: '\Gamma^k'
+    meaning: 'the label cover game that asks k questions of the game \Gamma at once'
+    concept: parallel-repetition-theorem
+    volume: D14
+  - latex: '\mathrm{sdp}(.)'
+    meaning: 'the largest value of the vector program for the cuts of a graph G, as \mathrm{sdp}(G)'
+    concept: goemans-williamson-algorithm
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
@@ -19077,3 +19110,21 @@ symbols:
     meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
     concept: neumann-poincare-operator
     volume: N24
+  # C7 Combinatorial Optimization, Chapter 7
+  - latex: '\operatorname{lp}'
+    meaning: 'the value of the linear relaxation of an integer program'
+    concept: integer-linear-program
+    volume: C7
+  - latex: 'P'''
+    meaning: 'the first closure of a polyhedron P, given by its Chvátal-Gomory cuts'
+    concept: chvatal-gomory-cut
+    volume: C7
+  - latex: 'N_B'
+    meaning: 'the matrix with a row for each vertex and a column for each arc in B'
+    volume: C7
+  - latex: 'K_J'
+    meaning: 'the 0/1 points of a knapsack with zeros outside J'
+    volume: C7
+    local:
+      - scope: P4/01-kolmogorov-extension
+        meaning: 'a covariance function, with K_J its matrix on J'
