@@ -235,9 +235,10 @@ func rotate(m [][]float64, p, q int) {
 
 // Jump returns the coefficients of the symbol exp(i beta (t - pi)), 0 < t < 2 pi,
 // which jumps at z = 1. The number beta must not be an integer.
-func Jump(beta float64) Coef {
+func Jump(beta complex128) Coef {
+	c := cmplx.Sin(math.Pi*beta) / math.Pi
 	return func(k int) complex128 {
-		return complex(math.Sin(math.Pi*beta)/(math.Pi*(beta-float64(k))), 0)
+		return c / (beta - complex(float64(k), 0))
 	}
 }
 

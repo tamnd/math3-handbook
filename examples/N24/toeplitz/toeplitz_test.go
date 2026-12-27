@@ -90,15 +90,16 @@ func TestBestPolynomial(t *testing.T) {
 }
 
 func TestJump(t *testing.T) {
-	for _, beta := range []float64{0.25, 0.5} {
-		a := Jump(beta)
+	for _, beta := range []complex128{0.25, 0.5, 0.5i} {
+		a, square := Jump(beta), real(beta*beta)
+		q := real(cmplx.Sin(math.Pi*beta) / (math.Pi * beta))
 		d := 1.0
 		for n := 1; n <= 12; n++ {
-			d *= math.Gamma(float64(n)) * math.Gamma(float64(n)) /
-				(math.Gamma(float64(n)+beta) * math.Gamma(float64(n)-beta))
+			d *= q
+			q /= 1 - square/float64(n*n)
 			near(t, "jump", real(Det(a, n)), d, 1e-12)
 		}
-		near(t, "power", Power(a, 64), -beta*beta, 1e-4)
+		near(t, "power", Power(a, 64), -square, 1e-4)
 	}
 }
 

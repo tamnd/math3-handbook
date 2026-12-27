@@ -25,7 +25,7 @@ For $J_1 = J_2$ the formula gives these values:
 | $k$ | 0.1250 | 0.2363 | 0.3814 | 0.5582 | 0.7647 | 0.8789 |
 | $M$ | 0.9980 | 0.9928 | 0.9805 | 0.9544 | 0.8959 | 0.8311 |
 
-The magnetization stays close to 1 for a long time and then falls to 0 with the exponent $\frac18$.
+The magnetization stays above 0.98 up to $T = 0.7 \, T_c$, and then it falls to 0 with the exponent $\frac18$.
 
 *At the critical temperature.* For $k = 1$ the quotient is $\frac{1 - 1/z}{1 - z} = - \frac1z$. So $\varphi = e^{-i(\theta - \pi)/2}$ for $0 < \theta < 2\pi$. This is a jump with $\beta = - \frac12$. By @thm:tplz-fisher-hartwig the correlation decreases like $n^{-1/4}$. Up to $\theta \mapsto -\theta$ it is the symbol of @ex:tplz-jump, and the table there has the correlations at the critical temperature.
 

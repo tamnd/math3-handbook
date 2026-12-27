@@ -77,7 +77,7 @@ The first operator gives $0, 0, f_0, f_1, \dots$. The second one gives $f_1, f_2
 
 ::: solution exr:tplz-self-adjoint
 1. Exactly when $a$ is real almost everywhere. By @eq:tplz-adjoint $T(a)^* = T(\overline{a})$, and by @thm:tplz-brown-halmos the operator determines its symbol. So $T(a) = T(a)^*$ means $a = \overline{a}$.
-2. For $f \in H^2$ we have $\langle f, T(a) f \rangle = \langle f, af \rangle = \int a |f|^2 \, dm$. So the condition holds if $a \ge 0$. Conversely, let $\langle f, T(a) f \rangle \ge 0$ for all $f$. Then this number is real for all $f$ in a complex Hilbert space, so $T(a)$ is self-adjoint, and its spectrum is contained in $[0, \infty)$. By @thm:tplz-hartman-wintner the essential range of $a$ is contained in the spectrum. So $a \ge 0$ almost everywhere.
+2. For $f \in H^2$ we have $\langle f, T(a) f \rangle = \langle f, af \rangle = \int a |f|^2 \, dm$. So the condition holds if $a \ge 0$. Conversely, let $\langle f, T(a) f \rangle \ge 0$ for all $f$. Then this number is real for all $f$ in a complex Hilbert space, so $T(a)$ is self-adjoint, and its spectrum is real. For $\lambda < 0$ we have $\langle f, (T(a) - \lambda) f \rangle \ge |\lambda| \, \lVert f \rVert^2$, so the self-adjoint operator $T(a) - \lambda$ is invertible. Hence the spectrum is contained in $[0, \infty)$. By @thm:tplz-hartman-wintner the essential range of $a$ is contained in the spectrum. So $a \ge 0$ almost everywhere.
 :::
 
 ::: solution exr:tplz-hankel-polynomial
@@ -200,7 +200,7 @@ An example is $c = e^{z + 1/z}$ with $G = 1$. The program gives for $n = 1, \dot
 
 3. Let $m$ be the largest integer with $md \le n$. Then $q^m$ is a polynomial of degree at most $n$ with $q^m(0) = 1$, and $a = 0$ on the arc. By @lem:tplz-least
 $$ \frac{D_{n+1}(a)}{D_n(a)} \le \int |q|^{2m} a \, dm \le \rho^{2m} a_0 . $$
-Since $m \ge \frac nd - 1$, this is at most $C \kappa^n$ with $\kappa = \rho^{2/d}$ and $C = \rho^{-2} a_0$. The product of the first $n$ quotients is $D_n(a) \le C^n \kappa^{n(n-1)/2}$. So $D_n$ tends to 0 like a power $\kappa^{n^2/2}$, faster than each $r^n$ with $r > 0$. For $\delta = \frac\pi2$ and $a = 1$ outside the arc, the program gives the quotients 0.5, 0.2974, 0.1593, 0.0822, 0.0418, 0.0211 and 0.0106 for $n = 0, \dots, 6$. Each is about one half of the one before.
+Since $m \ge \frac nd - 1$, this is at most $C \kappa^n$ with $\kappa = \rho^{2/d}$ and $C = \rho^{-2} a_0$. The product of the first $n$ quotients is $D_n(a) \le C^n \kappa^{n(n-1)/2}$. Since $\kappa < 1$, $D_n$ tends to 0 faster than each $r^n$ with $r > 0$. For $\delta = \frac\pi2$ and $a = 1$ outside the arc, the program gives the quotients 0.5, 0.2974, 0.1593, 0.0822, 0.0418, 0.0211 and 0.0106 for $n = 0, \dots, 6$. Each is about one half of the one before.
 :::
 
 ::: solution exr:tplz-largest-eigenvalue
@@ -250,7 +250,7 @@ The last step is the product for the sine (@thm:ent-sine-product). No factor is 
 $$ - \beta^2 \sum_{m > n} \frac{1}{m^2} + O \Big( \sum_{m > n} \frac{1}{m^4} \Big) = - \frac{\beta^2}{n} + O \Big( \frac{1}{n^2} \Big) . $$
 We add these numbers from a fixed index up to $n - 1$. The sum of the first terms is $- \beta^2 \log n$ plus a sequence that converges, and the sum of the errors converges. So $D_n(a) \, n^{\beta^2}$ is a constant $\ne 0$ times the exponential of a sequence that converges, and its limit is not 0.
 
-4. The function `Det` of the package gives the first four numbers of each row. The last column is $n^{\beta^2} D_n$ for $n = 256$.
+4. The functions `Jump` and `Det` of the package give the first four numbers of each row. The last column is $n^{\beta^2} D_n$ for $n = 256$.
 
 | $\beta$ | $D_4$ | $D_{16}$ | $D_{64}$ | $D_{256}$ | $256^{\beta^2} D_{256}$ |
 | --- | --- | --- | --- | --- | --- |

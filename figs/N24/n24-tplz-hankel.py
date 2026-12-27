@@ -56,7 +56,7 @@ assert abs(CORNERS[2000][8] / 1.02675616e-3 - 1) < 1e-6
 assert abs(SMOOTH[0] - 1.258367) < 1e-6 and 1e-19 < SMOOTH[8] < 1e-18
 assert all(a < b < c < d for a, b, c, d in zip(SMOOTH, *(CORNERS[n] for n in (20, 200, 2000))))
 
-ALT = ("Four sequences of dots for n = 1 to 9 on a logarithmic scale from 10 to the power -20 up to 10. All start between 1.2 and "
+ALT = ("Four sequences of dots for k = 1 to 9 on a logarithmic scale from 10 to the power -20 up to 10. All start between 1.2 and "
        "2.5. The lowest one, for the symbol e^z, falls faster and faster and is near 10 to the power -19 at 9. The three "
        "others, for the Hilbert corners of the sizes 20, 200 and 2000, fall much more slowly. At 9 they are near 10 to the "
        "power -8, 4 times 10 to the power -5, and 10 to the power -3.")

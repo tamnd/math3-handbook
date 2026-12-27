@@ -127,7 +127,7 @@ So $\lVert I - T(tg) \rVert = \lVert T(1 - tg) \rVert \le \lVert 1 - tg \rVert_\
 The curve $a(\mathbb{T})$ in @fig:tplz-hull is the essential range of a symbol, and the dashed lines complete its convex hull.
 
 ::: figure fig:tplz-hull {fig=n24-tplz-hull width=0.6}
-The curve $a(\mathbb{T})$ for $a(z) = z + \frac14 z^4$. The spectrum of $T(a)$ is the region that the curve encloses, together with the curve. The light part is the rest of the convex hull.
+The curve $a(\mathbb{T})$ for $a(z) = z + \frac14 z^4$. The spectrum of $T(a)$ is the region that the curve encloses, together with the curve. The light part is the rest of the convex hull. The dot is the point $-1$. It is in the convex hull, but not in the spectrum (@exr:tplz-analytic-inverse).
 :::
 
 The spectrum lies between the two sets, and it can be different from both. In @fig:tplz-hull the symbol is a polynomial. For such a symbol the spectrum is the image $a(\overline{\mathbb{D}})$ of the closed disc, by @exr:tplz-analytic-inverse. For the shift this gives the closed disc, in agreement with @prop:sptr-shift. A continuous symbol without this special form needs the number of turns of the curve around $\lambda$, and this is a subject of Chapter 11. For a real symbol we can answer the question now.

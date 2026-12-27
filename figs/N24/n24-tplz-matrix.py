@@ -19,7 +19,7 @@ assert min(map(min, HANKEL)) == 1 and max(map(max, HANKEL)) == 2 * N - 1
 def shade(i):
     if i == 0:
         return tint("muted", 0.62)
-    return tint("series1" if i > 0 else "series2", 0.36 + 0.07 * abs(i))
+    return tint("series1" if i > 0 else "series2", 0.36 + 0.045 * abs(i))
 
 
 ALT = ("Two squares with 5 by 5 cells. Left: the entries a_0 stand on the diagonal, a_1 to a_4 below it in shades of "

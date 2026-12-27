@@ -73,7 +73,7 @@ Let $\alpha_1, \alpha_2, \dots$ be complex numbers. The matrix $(\alpha_{j+k+1})
 Let $a \in L^\infty(\mathbb{T})$. The operator $H(a)$ is compact exactly when there is a continuous function $b$ on $\mathbb{T}$ with $b_k = a_k$ for all $k \ge 1$.
 :::
 
-We call the first result **Nehari's theorem**. It says that the example has found the best symbol. No bounded function with the coefficients $\frac1k$ for $k \ge 1$ is smaller than $\pi$ everywhere, because the norm of the Hilbert matrix is $\pi$. The second result is the converse of part 1 of @prop:tplz-hankel-compact, in the best possible form. So no continuous function has the coefficients $\frac1k$ for $k \ge 1$.
+We call the first result **Nehari's theorem**. It says that the example has found the best symbol. Each bounded function $b$ with $b_k = \frac1k$ for all $k \ge 1$ has $\lVert b \rVert_\infty \ge \pi$, because the norm of the Hilbert matrix is $\pi$. The second result is the converse of part 1 of @prop:tplz-hankel-compact, in the best possible form. So no continuous function has the coefficients $\frac1k$ for $k \ge 1$.
 
 ::: pitfall pit:tplz-hankel-symbol (No unique symbol)
 A Toeplitz operator determines its symbol, and $\lVert T(a) \rVert = \lVert a \rVert_\infty$. Neither statement holds for Hankel operators. The operator $H(a)$ is 0 for $a = z^{-1}$, and also for each constant $a$. Do not conclude from a large symbol that the Hankel operator is large, or from a symbol that is not continuous that $H(a)$ is not compact. If $\overline{a} \in H^\infty$, then $H(a) = 0$, also when $a$ is not continuous.

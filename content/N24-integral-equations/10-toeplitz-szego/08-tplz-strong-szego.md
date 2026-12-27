@@ -59,13 +59,13 @@ So $YX - XY = H(b_+) H(\tilde b_-)$. By @prop:tplz-hankel-compact and @eq:tplz-s
 *Step 4: the limit.* By @thm:tplz-exponentials, $A - I$ is a trace class operator, and $\det A = \exp \sum_{k \ge 1} k \, b_k b_{-k}$. By part 1 of @thm:fdet-trace-class-determinant, $\det(\Pi_n A \Pi_n) \to \det A$. With @eq:tplz-corner-det this is the claim.
 :::
 
-This is the **strong limit theorem of Szegő**. Harold Widom was the first to prove it with operators [@widom1976]. The proof above follows a simpler version by Estelle Basor and William Helton, which the survey [@deiftitskrasovsky2013] describes. @fig:tplz-triangular shows why the corner of size $n$ of a product of three factors is a product of corners in step 2.
+This is the **strong limit theorem of Szegő**. Two continuous logarithms of $a$ differ by a constant $2\pi i m$ with an integer $m$. So $G$ and the limit do not depend on the choice of $b$. Harold Widom was the first to prove it with operators [@widom1976]. The proof above follows a simpler version by Estelle Basor and William Helton, which the survey [@deiftitskrasovsky2013] describes. @fig:tplz-triangular shows why the corner of size $n$ of a product of three factors is a product of corners in step 2.
 
 ::: figure fig:tplz-triangular {fig=n24-tplz-triangular width=0.95}
 The three factors in step 2: the lower triangular matrix of $T(a_+^{-1})$, the matrix of $T(a)$, and the upper triangular matrix of $T(a_-^{-1})$. The thick squares are the corners of size $n$. The first $n$ rows on the left and the first $n$ columns on the right meet only the corner of the matrix in the middle.
 :::
 
-The order in @eq:tplz-ul is essential. The upper triangular operator $T(a_-)$ stands on the left. In the product $T(a_+) T(a_-)$, with the lower triangular factor on the left, the corner is the product of the corners, and its determinant is exactly 1 for each $n$. This is the usual factorization of a matrix by elimination. But $G \, T(a_+) T(a_-)$ is not $T(a)$. The difference of the two orders is the commutator, and its trace is the exponent in the theorem.
+The order in @eq:tplz-ul is essential. The upper triangular operator $T(a_-)$ stands on the left. In the product $T(a_+) T(a_-)$, with the lower triangular factor on the left, the corner is the product of the corners, and its determinant is exactly 1 for each $n$. This is the usual factorization of a matrix by elimination. But $G \, T(a_+) T(a_-)$ is not $T(a)$. The exponent in the theorem measures how much the order matters. It is the trace of the commutator $YX - XY$ of the logarithms $X = T(b_+)$ and $Y = T(b_-)$ of the two factors.
 
 ::: algorithm alg:tplz-constants (The constants of the strong limit theorem)
 Input: a function `b` that returns the Fourier coefficient $b_k$ of $b = \log a$, and the number of terms. Output: $G = e^{b_0}$ and the limit in @eq:tplz-strong-szego. It is the function `Constants` of the package `examples/N24/toeplitz`.
@@ -111,7 +111,7 @@ $$ D_n(a) = G^n \, E \, \det \big( I - Q_n H(c) H(\tilde d) Q_n \big) . $$ {#eq:
 
 We do not prove it, but we can see where it comes from. The inverse of $A$ is $e^{Y} e^{-X} \cdot e^{-Y} e^{X} = T(c) \, T(d)$. By @prop:tplz-product and $cd = 1$ this is $I - H(c) H(\tilde d)$. For an invertible matrix $A$ the corner of $A$ and the opposite corner of $A^{-1}$ are connected by the identity $\det \Pi_n A \Pi_n = \det A \cdot \det Q_n A^{-1} Q_n$. If we apply it to our operator $A$, the left side is $D_n / G^n$, and $\det A = E$.
 
-The formula also gives the size of the error. The operator $Q_n H(c) H(\tilde d) Q_n$ contains only the coefficients $c_k$ and $d_{-k}$ with $k > n$. For the symbol $e^{z + 1/z}$ they decrease like $\frac{1}{k!}$. This explains the last row of the table.
+The formula also gives the size of the error. The operator $Q_n H(c) H(\tilde d) Q_n$ contains only the coefficients $c_k$ and $d_{-k}$ with $k > n$. For the symbol $e^{z + 1/z}$ they decrease like $\frac{1}{k!}$. This explains the last row of the table in @ex:tplz-exponential-symbol. The largest term of the trace of $H(c) H(\tilde d)$ on this part is $c_{n+1} d_{-(n+1)}$, so $e - D_n$ is about $\frac{e}{((n+1)!)^2}$. For $n = 5$ this is $5.2 \cdot 10^{-6}$, and the table has $4.1 \cdot 10^{-6}$.
 
 ::: check chk:tplz-strong-szego
 1. What does the theorem say for $a = e^{xz + y/z}$ with $x, y \in \mathbb{C}$? For which $x, y$ is the limit 1?
