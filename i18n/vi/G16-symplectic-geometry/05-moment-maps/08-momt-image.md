@@ -15,7 +15,7 @@ Cho $H$ là một hàm trơn trên $M$. Nếu $H(g \cdot x) = H(x)$ với mọi 
 :::
 
 ::: proof
-Đạo hàm của một hàm $f$ dọc theo dòng của $X_g$ là $\omega(X_f, X_g) = \{f, g\}$. Vậy đạo hàm của $\mu_\xi$ dọc theo dòng của $X_H$ là $\{\mu_\xi, H\}$. Đạo hàm của $H$ dọc theo dòng của $\xi_M = X_{\mu_\xi}$ là $\{H, \mu_\xi\} = -\{\mu_\xi, H\}$. Vậy đạo hàm này là $0$ khi và chỉ khi đạo hàm kia là $0$. Nếu $H$ bất biến, thì đạo hàm thứ hai là $0$ với mỗi $\xi$, và $\mu$ không đổi dọc theo dòng của $X_H$. Ngược lại, nếu $\mu$ không đổi dọc theo dòng, thì $H(\exp(t\xi) \cdot x) = H(x)$ với mọi $\xi$ và $t$. Các phần tử này sinh ra một $G$ liên thông (@lem:lgp-generated).
+Đạo hàm của một hàm $f$ dọc theo dòng của $X_g$ là $\omega(X_f, X_g) = \{f, g\}$. Vậy đạo hàm của $\mu_\xi$ dọc theo dòng của $X_H$ là $\{\mu_\xi, H\}$. Đạo hàm của $H$ dọc theo dòng của $\xi_M = X_{\mu_\xi}$ là $\{H, \mu_\xi\} = -\{\mu_\xi, H\}$. Vậy một đạo hàm là $0$ khi và chỉ khi đạo hàm kia cũng vậy. Nếu $H$ bất biến, thì đạo hàm thứ hai là $0$ với mỗi $\xi$, và $\mu$ không đổi dọc theo dòng của $X_H$. Ngược lại, nếu $\mu$ không đổi dọc theo dòng, thì $H(\exp(t\xi) \cdot x) = H(x)$ với mọi $\xi$ và $t$. Các phần tử này sinh ra một $G$ liên thông (@lem:lgp-generated).
 :::
 
 Chứng minh này ngắn vì cả hai phát biểu đều nói rằng $\{H, \mu_\xi\} = 0$. Trong C8, định lý bắt đầu từ một hàm Lagrange (@thm:symn-momentum-map), và nó cần một không gian cấu hình. Ở đây nó đúng cả trên mặt cầu và trên mỗi quỹ đạo đối phụ hợp. Trong bài toán hai vật của @ex:momt-two-body, nó cho sáu hằng số, là các thành phần của $P$ và của $L$.
