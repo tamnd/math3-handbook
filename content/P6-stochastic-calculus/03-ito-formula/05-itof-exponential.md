@@ -7,6 +7,7 @@ In ordinary calculus the equation $z(t) = 1 + \int_0^t z(s) \, da(s)$, for a con
 ::: theorem thm:itof-exponential (The stochastic exponential)
 Let $X$ be a continuous semimartingale, and put
 $$ \mathcal{E}(X)_t = \exp \Big( X_t - X_0 - \frac12 \langle X \rangle_t \Big) . $$ {#eq:itof-exponential}
+
 1. $Z = \mathcal{E}(X)$ solves $Z_t = 1 + \int_0^t Z_s \, dX_s$, and it is the only continuous semimartingale that does.
 2. If $X$ is a continuous local martingale, then $\mathcal{E}(X)$ is a positive continuous local martingale and a supermartingale, with $\mathbb{E} \, \mathcal{E}(X)_t \le 1$. It is a martingale if and only if $\mathbb{E} \, \mathcal{E}(X)_t = 1$ for all $t$.
 :::

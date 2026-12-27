@@ -26,7 +26,7 @@ assert max(MAXIMA, key=lambda m: m[1])[0] == MAXIMA[1][0]
 
 ALT = ("The Cauchy log-likelihood of the location t from minus 9 to 10 for six values in three pairs. The curve has "
        "three humps, one over each pair. The middle hump, at t about 0.5, is the highest; the humps at minus 4.2 and "
-       "6.3 are local maxima only. The data are ticks on the axis.")
+       "6.3 are local maxima only. The data are dots on the axis.")
 
 
 @figure("p2-mle-cauchy", size=(FULL, 1.9), aspect="auto", alt=ALT)

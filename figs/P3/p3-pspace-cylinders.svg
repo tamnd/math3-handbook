@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.12pt" height="172.47pt" viewBox="0 0 368.12 172.47">
 <!-- figure p3-pspace-cylinders from figs/P3/p3-pspace-cylinders.py, function cylinders; fig:pspace-cylinders -->
-<metadata id="m3-figure">{"name": "p3-pspace-cylinders", "source": "figs/P3/p3-pspace-cylinders.py", "function": "cylinders", "labels": ["fig:pspace-cylinders"], "sha256": "2c2b420659d0e7e34c5fd446643328a119ecb5b0a675d024fca676d9fb8d9aa4", "alt": "A binary tree of three levels with eight leaves labelled 000 to 111, each with probability 1/8. The leaves 100 and 110 are in the accent. Below the tree the unit interval is cut into eighths, and dashed lines join each leaf to its eighth. The intervals from 1/2 to 5/8 and from 3/4 to 7/8 are thick and in the accent."}</metadata>
+<metadata id="m3-figure">{"name": "p3-pspace-cylinders", "source": "figs/P3/p3-pspace-cylinders.py", "function": "cylinders", "labels": ["fig:pspace-cylinders"], "sha256": "94a9b829854c29717976c952929ad6f8345d41202f9f9220728fd895fa3c252c", "alt": "A binary tree of three levels with eight leaves labelled 000 to 111, each with probability 1/8. The leaves 100 and 110 are in the accent. Below the tree the unit interval is cut into eighths, and a short mark under each leaf points to its eighth. The intervals from 1/2 to 5/8 and from 3/4 to 7/8 are thick and in the accent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

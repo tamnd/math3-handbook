@@ -42,7 +42,7 @@ Each chapter has the same parts.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. Each section gives definitions, theorems with full proofs, and examples. A theorem that the book states without proof says so, and names a source. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter gives algorithms with programs in the language Go. Examples are the orbits and cobwebs of a map, the continuation of a fixed point in a parameter and the rotation number of a circle map. Others draw the bifurcation diagram of the logistic family, count the periodic points of a subshift and find the escape time of a Julia set. The programs are in the folder `examples/N10` of the source of the book, with tests that check their numbers against exact values. Most figures of the book are drawn from the output of such a program.
-6. Boxes with the name "In Lean". Some theorems of the book are also proved in Lean, a computer program that checks every step of a proof. The box gives the name of the theorem in Lean and its statement as Lean reads it. You can skip these boxes. F1, Chapter 12 teaches how to read them.
+6. Lean. Lean is a computer program that checks every step of a proof. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.

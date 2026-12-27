@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D4-probabilistic-method/00-front/01-d4-how-to-use.md
-source_hash: "993cfe12"
+source_hash: "69d61662"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có hằng số 6 của Spencer ở Chương 10, giới hạn $2\sqrt{n}$ của dãy con tăng dài nhất ở Chương 7, và bất đẳng thức van den Berg-Kesten ở Chương 8. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ.
 
-Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib định nghĩa đồ thị ngẫu nhiên $G(V, p)$. Nó có các bất đẳng thức Harris và Kleitman, định lý bốn hàm, các bất đẳng thức FKG và Holley, và các bất đẳng thức Hoeffding và Azuma. Nó không có giải đấu, tính chất B, bổ đề địa phương, bất đẳng thức Janson hay Talagrand, ngưỡng hay độ lệch, nên các kết quả này chưa có chứng minh Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib định nghĩa đồ thị ngẫu nhiên $G(V, p)$. Nó có các bất đẳng thức Harris và Kleitman, định lý bốn hàm, các bất đẳng thức FKG và Holley, và các bất đẳng thức Hoeffding và Azuma. Nó không có giải đấu, tính chất B, bổ đề địa phương, bất đẳng thức Janson hay Talagrand, ngưỡng hay độ lệch, nên các định nghĩa cho những chủ đề này nằm trong thư viện của bộ sách.
 
 ## Cách đọc
 

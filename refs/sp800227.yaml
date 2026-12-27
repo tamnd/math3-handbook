@@ -1,0 +1,10 @@
+key: sp800227
+type: report
+authors: [Gorjan Alagic, Elaine Barker, Lily Chen, Dustin Moody, Angela Robinson, Hamilton Silberg, Noah Waller]
+title: Recommendations for Key-Encapsulation Mechanisms
+series: NIST Special Publication 800-227
+publisher: National Institute of Standards and Technology
+year: 2025
+doi: 10.6028/NIST.SP.800-227
+open: true
+note: The recommendation of September 2025 on the use of key-encapsulation mechanisms, with a section on the combination of a post-quantum and a classical scheme.

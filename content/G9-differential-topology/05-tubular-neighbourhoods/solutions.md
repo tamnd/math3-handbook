@@ -168,6 +168,7 @@ Suppose that $\theta$ is not injective on $\partial X \times [0, \varepsilon')$ 
 *Case $d = 1$.* Choose a metric on $M$. The vector field $V$ that belongs to $\alpha$, divided by $|\alpha|^2$, has $\alpha(V) = 1$. Its flow $\theta_s$ exists for all times, and $f(\theta_s(x)) = f(x) + s$. Let $x$ and $x'$ be points of one fibre, and let $\gamma$ be a path in $M$ from $x$ to $x'$. The number $\int_\gamma \alpha$ is an integer $k$, because $f(x) = f(x')$. There is a closed curve with the integral $-k$, and with a path to $x'$ and back it starts at $x'$. Add it to $\gamma$. So we may suppose that $\int_\gamma \alpha = 0$. Let $a(t)$ be the integral of $\alpha$ over $\gamma$ from $0$ to $t$. The path $t \mapsto \theta_{-a(t)}(\gamma(t))$ stays in the fibre, since $f(\gamma(t)) = f(x) + a(t)$. It goes from $x$ to $x'$, since $a(0) = a(1) = 0$. So the fibre is connected.
 
 *General case.* The form $\alpha/d$ gives a map $f_1$ with connected fibres, and $f = m \circ f_1$ with $m(t) = d \cdot t$ on $\mathbb{R}/\mathbb{Z}$. Each point has $d$ preimages under $m$. So a fibre of $f$ is the union of $d$ fibres of $f_1$, which are closed, disjoint and connected.
+
 3. Here $f(x, y) = 2x + 4y$ modulo $1$. A loop of the class $(p, q)$ has the integral $2p + 4q$, so $d = 2$, and $f_1(x, y) = x + 2y$. The fibre of $f$ over $c$ consists of the two closed curves $x + 2y = \frac c2$ and $x + 2y = \frac{c + 1}{2}$ modulo $1$. Both are straight and go in the direction $(-2, 1)$.
 :::
 

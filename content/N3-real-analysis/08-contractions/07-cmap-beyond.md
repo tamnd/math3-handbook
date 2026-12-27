@@ -35,7 +35,7 @@ The interval is the closed unit ball of $\mathbb{R}$. Brouwer proved the same st
 Let $\bar B$ be the closed unit ball of $\mathbb{R}^n$. Each continuous map $f \colon \bar B \to \bar B$ has a fixed point.
 :::
 
-The proof for $n \ge 2$ needs tools that this volume does not build. The volume on topology, G1, proves the case $n = 2$ with the fundamental group, and the general case with homology. The result is a topological property of the ball (@def:mcont-topological-property), so it holds for each set homeomorphic to $\bar B$, such as a closed square or a closed triangle. The volume on functional analysis, N7, extends it to compact convex sets of Banach spaces, which is Schauder's theorem, and uses it for differential equations whose right sides are continuous and not Lipschitz. Brouwer's theorem gives existence only, and its proofs give no method that is fast in general.
+The proof for $n \ge 2$ needs tools that this volume does not build. The volume on algebraic topology, G5, proves the case $n = 2$ with the fundamental group, and the general case with homology. The result is a topological property of the ball (@def:mcont-topological-property), so it holds for each set homeomorphic to $\bar B$, such as a closed square or a closed triangle. The volume on functional analysis, N7, extends it to compact convex sets of Banach spaces, which is Schauder's theorem, and uses it for differential equations whose right sides are continuous and not Lipschitz. Brouwer's theorem gives existence only, and its proofs give no method that is fast in general.
 
 ::: check chk:cmap-beyond
 1. Does $f(x) = \sqrt{x^2 + 1}$ satisfy the condition of @prop:cmap-edelstein on $[0, 10]$? Why does the proposition not apply?

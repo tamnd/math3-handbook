@@ -10,6 +10,7 @@ with the constant $C_p$ of @thm:bdg-bdg. Hölder's inequality gives $\lvert \int
 
 ::: proposition prop:ssde-moments (Moments of the solutions)
 Let $b$ and $\sigma$ satisfy @eq:ssde-lipschitz, and let $p \ge 2$ and $T > 0$. There is a constant $C$, depending on $p$, $T$, $K$, $d$ and $m$, such that for all $x, y \in \mathbb{R}^d$ and $0 \le s \le t \le T$:
+
 1. $\mathbb{E} \sup_{u \le T} \lvert X^x_u \rvert^p \le C (1 + \lvert x \rvert^p)$;
 2. $\mathbb{E} \sup_{u \le T} \lvert X^x_u - X^y_u \rvert^p \le C \lvert x - y \rvert^p$;
 3. $\mathbb{E} \lvert X^x_t - X^x_s \rvert^p \le C (1 + \lvert x \rvert^p) (t - s)^{p/2}$.

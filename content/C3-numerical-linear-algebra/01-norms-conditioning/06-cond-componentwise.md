@@ -23,6 +23,9 @@ and **Skeel's condition number** of $A$ is
 $$ \operatorname{cond}(A) = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty . $$ {#eq:cond-skeel}
 :::
 
+::: lean def:cond-skeel
+:::
+
 With these numbers the inequality above gives $\lVert \Delta x \rVert_\infty \le \varepsilon ( 2 \operatorname{cond}(A, x) \lVert x \rVert_\infty + \operatorname{cond}(A) \lVert \Delta x \rVert_\infty )$, so for $\varepsilon \operatorname{cond}(A) < 1$
 $$ \frac{\lVert \Delta x \rVert_\infty}{\lVert x \rVert_\infty} \le \frac{2 \varepsilon \operatorname{cond}(A, x)}{1 - \varepsilon \operatorname{cond}(A)} . $$ {#eq:cond-componentwise-bound}
 This is the analogue of @eq:cond-perturbation for the changes @eq:cond-componentwise-change, and it is sharp up to the factor 2 [@higham2002, Section 7.2].

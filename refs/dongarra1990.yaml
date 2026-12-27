@@ -1,6 +1,7 @@
 key: dongarra1990
 type: article
 authors: [Jack J. Dongarra, Jeremy Du Croz, Sven Hammarling, Iain S. Duff]
+last_names: [Dongarra, Du Croz, Hammarling, Duff]
 title: A set of level 3 basic linear algebra subprograms
 journal: ACM Transactions on Mathematical Software
 volume: 16

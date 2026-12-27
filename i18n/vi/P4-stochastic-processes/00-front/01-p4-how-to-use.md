@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P4-stochastic-processes/00-front/01-p4-how-to-use.md
-source_hash: "d705a852"
+source_hash: "58c00f79"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý de Finetti trong Chương 1 và định lý của Bayer và Diaconis về phép xáo bài kiểu riffle trong Chương 4 nằm trong số đó. Công thức Lévy-Khintchine trong Chương 5, định lý Blackwell cho các phân phối không có dạng lưới trong Chương 7 và giới hạn của quy mô một đợt bùng phát lớn trong Chương 8 cũng vậy. Văn bản đánh dấu từng định lý đó, nói nơi tìm chứng minh của nó, và kiểm tra nó trên một ví dụ hoặc một mô phỏng.
 
-Thư viện Mathlib của Lean có định lý mở rộng Kolmogorov, định lý Ionescu-Tulcea, và các hạch bất biến, khả nghịch và tối giản. Nó có bộ lọc, thời điểm dừng và martingale trong thời gian rời rạc, biến phân toàn phần, định lý Prokhorov theo cả hai chiều, và các quá trình Gauss. Nó cũng có chuyển động Brown như một tính chất của một quá trình. Nó không có định lý ergodic cho xích, không có thời gian trộn, không có quá trình điểm, không có lý thuyết đổi mới và không có quá trình phân nhánh. Nó cũng không có định lý tồn tại cho chuyển động Brown và không có định lý Donsker, nên các kết quả này chưa có chứng minh trong Lean.
+Thư viện Mathlib của Lean có định lý mở rộng Kolmogorov, định lý Ionescu-Tulcea, và các hạch bất biến, khả nghịch và tối giản. Nó có bộ lọc, thời điểm dừng và martingale trong thời gian rời rạc, biến phân toàn phần, định lý Prokhorov theo cả hai chiều, và các quá trình Gauss. Nó cũng có chuyển động Brown như một tính chất của một quá trình. Nó không có định lý ergodic cho xích, không có thời gian trộn, không có quá trình điểm, không có lý thuyết đổi mới và không có quá trình phân nhánh. Nó cũng không có định lý tồn tại cho chuyển động Brown và không có định lý Donsker.
 
 ## Cách đọc
 

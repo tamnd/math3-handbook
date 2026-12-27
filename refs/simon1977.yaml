@@ -1,0 +1,12 @@
+key: simon1977
+type: article
+authors: [Barry Simon]
+title: Notes on infinite determinants of Hilbert space operators
+journal: Advances in Mathematics
+volume: 24
+number: 3
+year: 1977
+pages: 244-273
+doi: 10.1016/0001-8708(77)90057-3
+open: true
+note: Defines the determinant of the identity plus a trace class operator by exterior powers, and derives the Fredholm theory from it.

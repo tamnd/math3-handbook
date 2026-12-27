@@ -74,6 +74,7 @@ With Girard's theorem of Chapter 6 every closed term has a normal form, and with
 
 ::: proposition prop:sysf-numerals (Arithmetic on numerals)
 For all types $A$, closed terms $f : A \to A$ and $a : A$, and all $m, n \ge 0$:
+
 1. $\overline{n}\,[A]\,f\,a \twoheadrightarrow_\beta f^n a$;
 2. $\mathrm{succ}\,\overline{n} \twoheadrightarrow_\beta \overline{n + 1}$, $\mathrm{add}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \overline{m + n}$ and $\mathrm{mul}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \overline{m n}$;
 3. $\mathrm{iszero}\,\overline{0} \twoheadrightarrow_\beta \mathrm{true}$ and $\mathrm{iszero}\,\overline{n + 1} \twoheadrightarrow_\beta \mathrm{false}$.

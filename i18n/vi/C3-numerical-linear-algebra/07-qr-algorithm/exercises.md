@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/exercises.md
-source_hash: "a025ef6f"
+source_hash: "ba3a891b"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ theorem qra_trace {n : Type*} [Fintype n] [DecidableEq n]
     ((Q : Matrix n n ℝ)ᵀ * A * Q).trace = A.trace := by
   sorry
 ```
+:::
+
+::: lean exr:qra-lean-trace
 :::
 
 ## Cùng trao đổi

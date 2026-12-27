@@ -1,6 +1,7 @@
 key: daubechies2004
 type: article
 authors: [Ingrid Daubechies, Michel Defrise, Christine De Mol]
+last_names: [Daubechies, Defrise, De Mol]
 title: An iterative thresholding algorithm for linear inverse problems with a sparsity constraint
 journal: Communications on Pure and Applied Mathematics
 volume: 57

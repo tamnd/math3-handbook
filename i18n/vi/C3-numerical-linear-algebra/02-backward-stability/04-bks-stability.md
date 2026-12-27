@@ -1,7 +1,7 @@
 ---
 title: Ổn định thuận, ngược và hỗn hợp
 source: content/C3-numerical-linear-algebra/02-backward-stability/04-bks-stability.md
-source_hash: "ccf2c8d0"
+source_hash: "cbc4763d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ Tính ổn định ngược là một đòi hỏi mạnh, và một số thuật
 
 ::: definition def:bks-mixed-stable (Ổn định thuận và ổn định hỗn hợp) {lean="none: the rounding model is an assumption about the hardware, as in A2"}
 Cho một thuật toán tính $\hat{y}$ cho $y = f(x)$, và cho $\kappa_f(x)$ là số điều kiện tương đối của $f$ tại $x$ (@def:flp-condition-number).
+
 1. Thuật toán là **ổn định thuận** nếu $\lVert \hat{y} - y \rVert \le c \, \kappa_f(x) \, u \lVert y \rVert$ với mọi $x$.
 2. Thuật toán là **ổn định hỗn hợp thuận ngược** nếu với mọi $x$
 $$ \hat{y} + \Delta y = f(x + \Delta x) , \qquad \lVert \Delta y \rVert \le c u \lVert y \rVert , \quad \lVert \Delta x \rVert \le c u \lVert x \rVert . $$ {#eq:bks-mixed}

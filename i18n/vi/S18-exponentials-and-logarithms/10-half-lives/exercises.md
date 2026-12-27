@@ -1,13 +1,14 @@
 ---
 title: "Bài tập"
 source: content/S18-exponentials-and-logarithms/10-half-lives/exercises.md
-source_hash: "394d6fca"
+source_hash: "61637aa2"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: exercise exr:hlf-compute {level=1}
 Tìm thời gian nhân đôi hoặc chu kỳ bán rã của mỗi mô hình, với $t$ tính bằng giờ.
+
 1. $Q(t) = 4 \cdot 1.2^t$
 2. $Q(t) = 1.07^t$
 3. $Q(t) = 2 \cdot 3^t$
@@ -34,6 +35,7 @@ Không dùng máy tính, hãy tìm tuổi của các mẫu vật giữ lại $\f
 
 ::: exercise exr:hlf-caffeine {level=1}
 Dùng phần mở đầu của chương, với chu kỳ bán rã 5 giờ của cafein.
+
 1. Khi nào còn lại 1 mg của tách cà phê thứ nhất?
 2. Bạn uống tách cà phê thứ hai 100 mg lúc 13:00. Lúc 23:00 trong cơ thể bạn có bao nhiêu cafein?
 :::

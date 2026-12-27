@@ -11,6 +11,9 @@ Let $1 \le i < k \le m$, and let $c$ and $s$ be real with $c^{2} + s^{2} = 1$. T
 $$ \begin{pmatrix} g_{ii} & g_{ik} \\ g_{ki} & g_{kk} \end{pmatrix} = \begin{pmatrix} c & s \\ -s & c \end{pmatrix} . $$
 :::
 
+::: lean def:qrl-givens
+:::
+
 The product $G(i, k) A$ changes only rows $i$ and $k$ of $A$. Row $i$ becomes $c$ times row $i$ plus $s$ times row $k$, and row $k$ becomes $-s$ times row $i$ plus $c$ times row $k$. This costs $6$ flops per column. The matrix is orthogonal, since its columns $i$ and $k$ are orthonormal and the others are columns of $I$. For a pair of numbers $(a, b) \ne (0, 0)$, the choice
 $$ r = \pm \sqrt{a^{2} + b^{2}} , \qquad c = \frac{a}{r} , \qquad s = \frac{b}{r} $$ {#eq:qrl-givens-cs}
 gives $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, because $c a + s b = (a^{2} + b^{2})/r = r$ and $-s a + c b = (-b a + a b)/r = 0$. For $(a, b) = (3, 4)$ this is $c = \tfrac35$, $s = \tfrac45$ and $r = 5$.

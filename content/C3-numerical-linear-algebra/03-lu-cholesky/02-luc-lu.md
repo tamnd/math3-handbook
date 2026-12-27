@@ -62,6 +62,9 @@ For vectors of length $n$ and matrices of order $n$, count the numbers that an o
 The update $\alpha x + y$ does one multiplication and one addition per entry, reads $x$ and $y$ and writes $y$. The product $A x + y$ does one multiplication and one addition per entry of $A$; it reads $A$, $x$ and $y$ and writes $y$, which are $n^{2} + 3n$ numbers, and $2n^{2}/(n^{2} + 3n) < 2$. The product $A B + C$ does $n$ multiplications and $n$ additions for each of the $n^{2}$ entries of $C$; it reads $A$, $B$ and $C$ and writes $C$.
 :::
 
+::: lean prop:luc-blas-ratio
+:::
+
 Only level 3 has a ratio that grows with $n$. If $A$, $B$ and $C$ are blocks of order $b$ that fit together in a cache, the product does $b/2$ flops per number brought from memory. With $b$ in the tens or hundreds, the processor runs near its peak speed.
 
 How much of blocked LU is level 3? The panels and the triangular solves of the diagonal blocks do about $\frac{1}{2} n^{2} b$ flops each over the whole factorization, and the panel is level 2. The rest, all but $O(n^{2} b)$ of the $\frac{2}{3} n^{3}$ flops, is the update of the trailing blocks. So the fraction outside level 3 is about $3b/(4n)$, which is under 5 percent for $n = 1000$ and $b = 64$ (@exr:luc-blocked-cost). The BLAS of level 3 were defined in 1990 for this purpose [@dongarra1990], and LAPACK builds its LU, Cholesky and QR on them.

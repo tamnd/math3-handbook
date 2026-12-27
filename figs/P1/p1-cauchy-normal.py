@@ -31,7 +31,7 @@ assert abs(tail_c(6) - 0.1051) < 1e-4 and 1.9e-9 < tail_n(6) < 2.0e-9
 
 ALT = ("Two panels. (a) A normal bell and a Cauchy bell; the Cauchy bell is lower in the middle and higher far out. "
        "(b) Two tail curves on a logarithmic scale: the Cauchy tail decreases slowly to about 0.1 at 6, while the "
-       "normal tail falls below one in a billion.")
+       "normal tail falls to about two in a billion.")
 
 
 @figure("p1-cauchy-normal", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

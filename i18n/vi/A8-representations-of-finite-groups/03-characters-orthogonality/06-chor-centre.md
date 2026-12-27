@@ -1,7 +1,7 @@
 ---
 title: "Tâm của đại số nhóm"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/06-chor-centre.md
-source_hash: "77711d2f"
+source_hash: "326c96a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,7 @@ Vậy $Z(\mathbb{C}[G])$ có số chiều $r$, số lớp, giống như $\mathca
 ::: theorem thm:chor-central-idempotents (Các phần tử lũy đẳng tâm) {lean="none: chứng minh cần tâm của đại số nhóm và cơ sở các tổng lớp của nó, điều mà Mathlib chưa mô tả, và được để lại cho một lượt sau"}
 Với $\chi \in \operatorname{Irr}(G)$, đặt
 $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
+
 1. $e_\chi$ nằm trong tâm của $\mathbb{C}[G]$.
 2. Trên mỗi biểu diễn $V$, $e_\chi$ tác động như phép chiếu lên thành phần đẳng hình $V_\chi$, tổng của các biểu diễn con bất khả quy có đặc trưng $\chi$, dọc theo tổng của các thành phần đẳng hình còn lại.
 3. $e_\chi e_\psi = 0$ với $\chi \ne \psi$, $e_\chi^2 = e_\chi$, và $\sum_{\chi \in \operatorname{Irr}(G)}e_\chi = 1$.

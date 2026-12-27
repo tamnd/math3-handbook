@@ -18,7 +18,7 @@ assert len(STRENGTH) == len(RSA) == len(ECC) == 5
 
 ALT = ("Two rows of points over the five security strengths 80, 112, 128, 192 and 256 bits, on a logarithmic scale "
        "of key size. The RSA modulus grows from 1024 to 2048, 3072, 7680 and 15360 bits. The size of a curve group "
-       "grows from 160 to 224, 256, 384 and 512 bits, twice the strength. At 128 bits the two sizes are 3072 and "
+       "grows from 160 to 224, 256, 384 and 512 bits, twice the strength, and a short bar at each of these points shows the range of sizes with this strength. At 128 bits the two sizes are 3072 and "
        "256 bits. Source: NIST SP 800-57 Part 1, Revision 5, Table 2.")
 
 

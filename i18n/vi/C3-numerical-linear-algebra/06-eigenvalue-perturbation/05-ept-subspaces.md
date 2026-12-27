@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến và góc
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/05-ept-subspaces.md
-source_hash: "3859fa98"
+source_hash: "933c934e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{X}$ và $\mathcal{Y}$ là các không gian con số chiều $k$ c�
 
 ::: definition def:ept-canonical-angles (Các góc chính tắc)
 Cho $\cos \theta_1 \ge \dots \ge \cos \theta_k$ là các giá trị kỳ dị của $X^{*} Y$, với $0 \le \theta_1 \le \dots \le \theta_k \le \pi / 2$. Các số $\theta_i$ là **các góc chính tắc** giữa $\mathcal{X}$ và $\mathcal{Y}$. Ta viết $\Theta(\mathcal{X}, \mathcal{Y}) = \operatorname{diag}(\theta_1, \dots, \theta_k)$.
+:::
+
+::: lean def:ept-canonical-angles
 :::
 
 Chúng không phụ thuộc vào cách chọn cơ sở. Với $k = 1$, $\cos \theta_1 = \lvert x^{*} y \rvert$. Nếu $X^{*} Y = P \cos \Theta \, R^{*}$ là một SVD, các cột của $X P$ và $Y R$ là các vectơ chính, từng cặp tạo với nhau các góc $\theta_i$. @fig:ept-angles cho thấy hai mặt phẳng.

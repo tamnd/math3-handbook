@@ -99,7 +99,7 @@ Let $n = 2^k$. Then @alg:zkpf-inner-product has these properties.
 
 1. The honest prover is always accepted.
 2. The prover sends $2k = 2 \log_2 n$ group elements and two numbers, and the verifier makes $O(n)$ exponentiations.
-3. Take accepting conversations that form a tree: at each level, four answers $x$ with four different values of $x^2$. From such a tree, with $4^k = n^2$ leaves, an efficient algorithm computes either an opening $(\mathbf{a}, \mathbf{b})$ of $P$ as in @eq:zkpf-ipa-statement, or a nontrivial relation $\mathbf{g}^{\mathbf{e}} \mathbf{h}^{\mathbf{f}} u^{c} = 1$ among the generators.
+3. Take accepting conversations that form a tree: at each level, four challenges $x$ with four different values of $x^2$. From such a tree, with $4^k = n^2$ leaves, an efficient algorithm computes either an opening $(\mathbf{a}, \mathbf{b})$ of $P$ as in @eq:zkpf-ipa-statement, or a nontrivial relation $\mathbf{g}^{\mathbf{e}} \mathbf{h}^{\mathbf{f}} u^{c} = 1$ among the generators.
 :::
 
 ::: proof

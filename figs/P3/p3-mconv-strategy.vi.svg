@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.21pt" height="147.93pt" viewBox="0 0 378.21 147.93">
 <!-- figure p3-mconv-strategy from figs/P3/p3-mconv-strategy.py, function strategy; fig:mconv-strategy -->
-<metadata id="m3-figure">{"name": "p3-mconv-strategy", "source": "figs/P3/p3-mconv-strategy.py", "function": "strategy", "labels": ["fig:mconv-strategy"], "sha256": "b25bc7228863b351156d0017422c64ca43e36f9105d490fa874f76197154ec38", "alt": "Two panels. (a) A histogram of gains. Most of the mass is on small losses and gains between about -10 and 10, with a spike near 0 and smaller bars at multiples of 4; a dashed line marks a mean close to 0. (b) A rising curve for the bound with dots for the mean count just under it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-mconv-strategy", "source": "figs/P3/p3-mconv-strategy.py", "function": "strategy", "labels": ["fig:mconv-strategy"], "sha256": "2625b59d90916ad98194c7911a0b8037a8fa22e45b7940a768e235ec788f5650", "alt": "Two panels. (a) A histogram of gains. The highest bars are at the gains 4, 0, 8 and 12, in this order, with low bars between them, and a long tail of low bars goes down to losses of about -30; a dashed line marks a mean close to 0. (b) A rising curve for the bound with dots for the mean count just under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

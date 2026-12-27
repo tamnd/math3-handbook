@@ -26,9 +26,9 @@ for _ in range(6):
     GAMES.append([int(t) for t in rng.integers(0, 2, n)])
 assert all(1 <= len(g) <= 6 for g in GAMES)
 
-ALT = ("Two panels. (a) Six rows of small squares, of different lengths from 1 to 6, some filled and some empty; "
-       "at the right of each row, the number of filled squares. (b) Bars over h = 0 to 6, highest at 1, falling to "
-       "almost nothing at 6, with a triangle under the axis at 7/4.")
+ALT = ("Two panels. (a) Six rows of small squares, of lengths from 3 to 6, some filled and some empty; at the right "
+       "of each row, the number of filled squares. (b) Bars over h = 0 to 6, highest at 1, falling to almost nothing "
+       "at 6, with a triangle under the axis at 7/4.")
 
 
 @figure("p1-random-sum", size=(FULL, 2.3), panels=2, share=False, ratios=(1, 1.2), aspect="auto", alt=ALT)

@@ -70,8 +70,8 @@ assert round(MEAN["wald"], 3) == 0.889 and round(MEAN["wilson"], 3) == 0.953 and
 assert round(min(COV["cp"]), 3) == 0.954
 
 ALT = ("Three jagged curves of coverage against p from 0 to 1, with a dashed line at 0.95. The Wald curve drops far "
-       "below 0.95 near both ends, down to about 0.26. The Wilson curve stays close to 0.95. The Clopper-Pearson "
-       "curve stays above 0.95 everywhere.")
+       "below 0.95 near both ends, under 0.7, where the picture ends. The Wilson curve stays close to 0.95. The "
+       "Clopper-Pearson curve stays above 0.95 everywhere.")
 
 
 @figure("p2-cint-coverage", size=(FULL, 2.4), aspect="auto", alt=ALT)

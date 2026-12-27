@@ -109,6 +109,7 @@ So the $K + k + 1$ B-splines span all functions of @eq:linm-truncated-power, whi
 
 ::: solution exr:linm-koenker
 Each statement follows from a change of variables in $F_\tau$.
+
 1. $\rho_\tau(\lambda u) = \lambda \rho_\tau(u)$ for $\lambda > 0$, so $F_\tau(\lambda b; \lambda y) = \lambda F_\tau(b; y)$, and $b$ minimizes for $y$ if and only if $\lambda b$ minimizes for $\lambda y$.
 2. $\rho_\tau(-u) = \rho_{1-\tau}(u)$, since $-u(\tau - \mathbf{1}[-u < 0]) = u(1 - \tau - \mathbf{1}[u < 0])$ for $u \ne 0$. So $F_\tau(-b; -y) = F_{1-\tau}(b; y)$.
 3. $(y + X\gamma) - X(b + \gamma) = y - Xb$, so $F_\tau(b + \gamma; y + X\gamma) = F_\tau(b; y)$.

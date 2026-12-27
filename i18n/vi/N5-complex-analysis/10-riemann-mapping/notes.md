@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N5-complex-analysis/10-riemann-mapping/notes.md
-source_hash: "7173b84f"
+source_hash: "731e9731"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Trong Mathlib [@mathlib2026], sự hội tụ đều địa phương là `Tendst
 
 ## Liên kết
 
-N3, Chapter 10 chứng minh định lý Arzelà-Ascoli được dùng trong định lý Montel. N2, Chapter 13 chứng minh định lý đường cong Jordan được dùng trong @thm:rmt-caratheodory. G1 trình bày các không gian đơn liên trong tôpô. G6 trình bày các mặt Riemann và định lý đơn trị hóa. N7 trình bày $H(U)$ như một không gian Fréchet, một không gian mêtric đầy đủ với một mêtric giống @eq:rmt-metric.
+N3, Chapter 10 chứng minh định lý Arzelà-Ascoli được dùng trong định lý Montel. N2, Chương 13 phát biểu định lý đường cong Jordan, được dùng trong @thm:rmt-caratheodory, và G5, Mục 7.6 chứng minh nó. G1 trình bày các không gian đơn liên trong tôpô. G6 trình bày các mặt Riemann và định lý đơn trị hóa. N7 trình bày $H(U)$ như một không gian Fréchet, một không gian mêtric đầy đủ với một mêtric giống @eq:rmt-metric.

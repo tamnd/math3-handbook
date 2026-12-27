@@ -170,6 +170,7 @@ Here we used $[e, fe] = he$, $[e, h] = -2e$ and $eh = he - 2e$. The antiautomorp
 Let $q_d$ be the number of primitive words of length $d$. We have shown $n^m = \sum_{d \mid m} q_d$ for all $m \ge 1$. By @eq:pbw-witt the numbers $d\,\ell_d$ satisfy the same equations. These equations determine the numbers one after the other. So $q_m = m\,\ell_m$.
 
 If $w$ is primitive, then $d = m$. So its $m$ rotations are different, and they are primitive too. So the primitive words of length $m$ fall into $q_m/m = \ell_m$ classes up to rotation.
+
 2. For $n = 2$ one word from each class is: $x$, $y$ for $m = 1$; $xy$ for $m = 2$; $xxy$, $xyy$ for $m = 3$; $xxxy$, $xxyy$, $xyyy$ for $m = 4$. The word $xyxy$ is not primitive. This gives $2, 1, 2, 3$. For $n \ge 2$ the word $xy^{m-1}$ contains the letter $x$ once, so it is primitive, and $\ell_m > 0$. For a prime $q$ @eq:pbw-witt says $q\,\ell_q + \ell_1 = n^q$ with $\ell_1 = n$. So $n^q - n = q\,\ell_q$ is divisible by $q$.
 :::
 

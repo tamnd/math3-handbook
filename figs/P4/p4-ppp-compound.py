@@ -21,7 +21,8 @@ LOW, HIGH = min(y for _, y in SUR), max(y for _, y in SUR)
 RUIN = LOW < 0
 
 ALT = (f"Two panels over the times 0 to 40. (a) A staircase with {n} jumps of random size that ends at "
-       f"{sum(XI):.1f}, near the dashed line through the origin with the slope 1. (b) The surplus: a path that starts at 5, "
+       f"{sum(XI):.1f}. It stays near the dashed line through the origin with the slope 1 up to about the time 30 and "
+       f"then falls behind it. (b) The surplus: a path that starts at 5, "
        f"rises with the slope 1.25 and drops at each claim. Its lowest value is {LOW:.1f}" +
        (", so the insurer is ruined." if RUIN else ", so the insurer is not ruined in this time."))
 
