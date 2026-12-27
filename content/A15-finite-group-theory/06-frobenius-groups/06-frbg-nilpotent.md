@@ -7,10 +7,10 @@ Section 6.5 showed that a kernel is abelian if $|H|$ is even. A kernel can also 
 ## A fixed vector
 
 ::: lemma lem:frbg-fixed-vector (A fixed vector of the complement) {lean="none: Frobenius groups are not in Mathlib"}
-Let $U$ be a Frobenius group with the kernel $M$ and the complement $K$. Let $V$ be a vector space over a field $F$ whose characteristic does not divide $|M|$, and let $U$ act linearly on $V$. If 0 is the only vector of $V$ that $K$ fixes, then $M$ acts trivially on $V$.
+Let $U$ be a Frobenius group with the kernel $M$ and the complement $K$. Let $V$ be a vector space over a field $F$ whose characteristic does not divide $|M|$, and let $U$ act linearly on $V$. If 0 is the only vector of $V$ that $K$ fixes, then each element of $M$ fixes each vector of $V$.
 :::
 
-In other words, if $M$ does not act trivially, then $K$ fixes a vector other than 0. The plan of the proof is this. We split off the vectors that $M$ fixes. On the rest, neither $M$ nor a conjugate of $K$ fixes a vector other than 0. Then we use the partition of $U$ in @fig:frbg-fixed-vector.
+In other words, if some element of $M$ moves a vector, then $K$ fixes a vector other than 0. The plan of the proof is this. We split off the vectors that $M$ fixes. On the rest, neither $M$ nor a conjugate of $K$ fixes a vector other than 0. Then we use the partition of $U$ in @fig:frbg-fixed-vector.
 
 ::: proof
 Suppose that 0 is the only vector that $K$ fixes. Since $|M|$ is not 0 in $F$, we can define
@@ -29,8 +29,8 @@ The partition that the proof uses, for the group $U = A_4$ with $M = V_4$ and $K
 ::: example ex:frbg-fixed-vector (The hypothesis on the characteristic)
 Let $U = A_4$, $M = V_4$ and $K = \langle (1\ 2\ 3) \rangle$.
 
-1. Let $U$ act on $\mathbb{Q}^4$ by permuting the coordinates, and let $V$ be the subspace of the vectors with the sum of the coordinates equal to 0. The group $M$ does not act trivially on $V$. The lemma promises a vector fixed by $K$, and $(1, 1, 1, -3)$ is one.
-2. Over a field of characteristic 2 the conclusion can fail. Let $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$, and take the group of the matrices $\begin{pmatrix} a & b \\ 0 & a^{-1} \end{pmatrix}$ with $a \ne 0$ and $b$ in $\mathbb{F}_4$. It has order 12. The matrices with $a = 1$ form a normal subgroup $M$ of order 4, and the diagonal ones a subgroup $K$ of order 3. It is a Frobenius group. Now $K$ fixes only 0 in $\mathbb{F}_4^2$, since $\omega \ne 1$ and $\omega^{-1} \ne 1$. But $M$ does not act trivially.
+1. Let $U$ act on $\mathbb{Q}^4$ by permuting the coordinates, and let $V$ be the subspace of the vectors with the sum of the coordinates equal to 0. The elements of $M$ do not all act as the identity. The lemma promises a vector fixed by $K$, and $(1, 1, 1, -3)$ is one.
+2. Over a field of characteristic 2 the conclusion can fail. Let $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$, and take the group of the matrices $\begin{pmatrix} a & b \\ 0 & a^{-1} \end{pmatrix}$ with $a \ne 0$ and $b$ in $\mathbb{F}_4$. It has order 12. The matrices with $a = 1$ form a normal subgroup $M$ of order 4, and the diagonal ones a subgroup $K$ of order 3. It is a Frobenius group. Now $K$ fixes only 0 in $\mathbb{F}_4^2$, since $\omega \ne 1$ and $\omega^{-1} \ne 1$. But the elements of $M$ do not act as the identity.
 :::
 
 ## Thompson's theorem
@@ -54,7 +54,7 @@ Let $\alpha$ be the automorphism and $r$ its prime order. We call a subgroup $S$
 
 First consider the prime $p$. Let $P$ be a Sylow $p$-subgroup of $G$. It contains the normal $p$-subgroup $V$. The group $P/V$ is a Sylow subgroup of the nilpotent group $G/V$, so it is normal (@thm:solv-finite-nilpotent). Hence $P \trianglelefteq G$.
 
-Now let $q \ne p$ be a prime divisor of $|G|$. By part 2 of @prop:frbg-automorphism there is an invariant Sylow $q$-subgroup $Q$ of $G$. The restriction of $\alpha$ to $Q$ has order $r$ and is fixed-point-free. So $U = Q \rtimes \langle \alpha \rangle$ is a Frobenius group with the kernel $Q$ and the complement $\langle \alpha \rangle$. This uses that $r$ is prime. The group $U$ acts on $V$: the element $x \in Q$ sends $v$ to $xvx^{-1}$, and $\alpha$ sends $v$ to $\alpha(v)$. These maps fit together, because $\alpha(xvx^{-1}) = \alpha(x)\alpha(v)\alpha(x)^{-1}$. They are linear over $\mathbb{F}_p$, and $p$ does not divide $|Q|$. Moreover $\langle \alpha \rangle$ fixes only the element 1 of $V$, the zero vector. By @lem:frbg-fixed-vector $Q$ acts trivially on $V$. So each element of $Q$ commutes with each element of $V$.
+Now let $q \ne p$ be a prime divisor of $|G|$. By part 2 of @prop:frbg-automorphism there is an invariant Sylow $q$-subgroup $Q$ of $G$. The restriction of $\alpha$ to $Q$ has order $r$ and is fixed-point-free. So $U = Q \rtimes \langle \alpha \rangle$ is a Frobenius group with the kernel $Q$ and the complement $\langle \alpha \rangle$. This uses that $r$ is prime. The group $U$ acts on $V$: the element $x \in Q$ sends $v$ to $xvx^{-1}$, and $\alpha$ sends $v$ to $\alpha(v)$. These maps fit together, because $\alpha(xvx^{-1}) = \alpha(x)\alpha(v)\alpha(x)^{-1}$. They are linear over $\mathbb{F}_p$, and $p$ does not divide $|Q|$. Moreover $\langle \alpha \rangle$ fixes only the element 1 of $V$, the zero vector. By @lem:frbg-fixed-vector $Q$ acts on $V$ as the identity. So each element of $Q$ commutes with each element of $V$.
 
 The group $QV$ is therefore the direct product $Q \times V$, and $Q$ is its only Sylow $q$-subgroup. So $Q$ is characteristic in $QV$. But $QV/V$ is a Sylow $q$-subgroup of the nilpotent group $G/V$. Hence $QV/V$ is normal in $G/V$, and $QV$ is normal in $G$. By @lem:prim-characteristic $Q \trianglelefteq G$.
 

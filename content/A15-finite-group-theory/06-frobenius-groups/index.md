@@ -2,10 +2,10 @@
 title: Frobenius groups
 ---
 
-Nine points lie in a square. A group of 72 permutations moves them, and it brings any ordered pair of points to any other ordered pair by exactly one element. There are two essentially different groups of this kind. @fig:frbg-opening shows the part of each group that fixes the point in the corner. In one group this part is cyclic. In the other it is the quaternion group.
+A group of 72 permutations moves nine points, and it brings any ordered pair of different points to any other such pair by exactly one element. There are two groups of this kind that are not isomorphic. @fig:frbg-opening shows the part of each group that fixes the point in the middle. In one group this part is cyclic. In the other it is the quaternion group.
 
 ::: figure fig:frbg-opening {fig=a15-frbg-opening width=0.95}
-The nine points $s + ti$ of the field $\mathbb{F}_9$, and permutations that fix 0. Left: the map $x \mapsto (1 + i)x$ has order 8, and its powers are the whole stabilizer. Right: the maps $x \mapsto ix$ (solid arrows) and $x \mapsto (1 + i)x^3$ (dashed arrows) have order 4, and together they generate a quaternion group.
+The nine points $s + ti$ of the field $\mathbb{F}_9$, and permutations that fix 0. The points of the ring are the powers of $1 + i$, clockwise from 1. Left: the map $x \mapsto (1 + i)x$ has order 8, and its powers are the whole stabilizer. Right: the maps $x \mapsto ix$ (solid arrows) and $x \mapsto (1 + i)x^3$ (dashed arrows) have order 4, and together they generate a quaternion group.
 :::
 
 In both groups the elements without a fixed point form a subgroup together with the identity. A theorem of Frobenius from 1901 says that this always happens when only the identity fixes two points. A8 proved it with characters. This chapter studies the groups with this property, the Frobenius groups. Such a group has a normal subgroup $N$, the kernel, and a subgroup $H$, the complement. Each element of $H$ other than 1 acts on $N$ without a fixed point other than 1. What does this say about $H$ and about $N$?

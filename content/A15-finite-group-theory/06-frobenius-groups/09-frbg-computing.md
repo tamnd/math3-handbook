@@ -21,7 +21,7 @@ The complement is the stabilizer of a point. By @prop:frbg-descriptions we must 
 :::
 
 ::: proposition prop:frbg-kernel-correct (The algorithm is correct) {lean="none: a statement about an algorithm"}
-The algorithm @alg:frbg-kernel returns the right answer. Step 4 adds at most $\log_2 n$ generators.
+@alg:frbg-kernel returns the right answer. Step 4 adds at most $\log_2 n$ generators.
 :::
 
 ::: proof

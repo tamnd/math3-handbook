@@ -2,7 +2,7 @@
 title: Exceptional characters and odd order
 ---
 
-The proof of @thm:frbg-frobenius-wielandt induces a class function that is 0 at the element 1 and gets very good control over the result. The same idea works for other subgroups. It became one of the main tools in the study of simple groups.
+The proof of @thm:frbg-frobenius-wielandt induces a class function that is 0 at the element 1 and gets good control over the result. The same idea works for other subgroups. It became one of the main tools in the study of simple groups.
 
 ## Induction without loss
 
@@ -55,6 +55,8 @@ $$
 \chi_1(r) = \varphi - 1, \quad \chi_1(r^2) = -\varphi, \quad \chi_2(r) = -\varphi, \quad \chi_2(r^2) = \varphi - 1 .
 $$
 
+@fig:frbg-isometry shows two class functions of $L$ and what induction makes of them.
+
 *First class function.* Let $\alpha = \chi_1 - \chi_2$. It is $\sqrt5$ at $r^{\pm 1}$, $-\sqrt5$ at $r^{\pm 2}$, and 0 elsewhere. So $\operatorname{Ind}_L^G\alpha$ is $\sqrt5$ on the class of $r$, $-\sqrt5$ on the class of $r^2$, and 0 on the other classes. The table of @thm:ctab-a5 has two characters of degree 3. Let $\Theta_1$ be the one with $\Theta_1(r) = \varphi$, and $\Theta_2$ the one with $\Theta_2(r) = 1 - \varphi$. Then $\operatorname{Ind}_L^G\alpha = \Theta_1 - \Theta_2$. These are the exceptional characters, with $\varepsilon = 1$. Moreover $\Theta_1(r) - \chi_1(r) = 1 = \Theta_2(r) - \chi_2(r)$, as the proposition says.
 
 *Second class function.* Let $\beta = 1_L + \lambda - \chi_1$. At 1 it is $1 + 1 - 2 = 0$, and on the reflections it is $1 - 1 - 0 = 0$. Its values at $r^{\pm 1}$ and $r^{\pm 2}$ are $3 - \varphi$ and $2 + \varphi$. The norm of $\beta$ is 3, and so $\operatorname{Ind}_L^G\beta$ is a sum of three irreducible characters with signs. From the character table one finds $\operatorname{Ind}_L^G\beta = 1_G + \Theta_2 - \chi_4$, where $\chi_4$ has degree 4. At 1 this is $1 + 3 - 4 = 0$.
@@ -88,7 +90,7 @@ Let $A$ be one of them and $L = N_G(A)$. For $a \in A^\#$ we have $C_G(a) = A$. 
 
 *The contradiction.* One shows that the families for different classes have no character in common. Together with $1_G$ they are all irreducible characters of $G$. Now one compares the sum of the squares of the degrees with the sizes of the parts in the partition. For odd order these numbers do not fit together. We refer to [@suzuki1957] for the calculation.
 
-In the odd order theorem the centralizers are not abelian, and the study of the maximal subgroups is very long.
+In the odd order theorem the centralizers are not abelian, and the study of the maximal subgroups takes most of the paper.
 
 ::: check chk:frbg-exceptional
 1. Which of these subgroups of $S_4$ are TI subgroups: $\langle (1\ 2\ 3) \rangle$, $V_4$, a Sylow 2-subgroup?

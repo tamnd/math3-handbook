@@ -18216,6 +18216,10 @@ symbols:
     meaning: the group of homotopy spheres of dimension n up to h-cobordism, as \Theta_n
     concept: group-of-homotopy-spheres
     volume: G9
+    local:
+      - scope: A15/06-frobenius-groups
+        meaning: 'the exceptional characters of a finite group G that belong to a trivial intersection subgroup, as \Theta_i'
+        concept: exceptional-characters
   - latex: 'bP_{.}'
     meaning: the subgroup bP_{n+1} of the group \Theta_n, the classes of the boundaries of parallelizable manifolds
     volume: G9
@@ -20808,8 +20812,4 @@ symbols:
   # A15 Finite Group Theory, Chapter 6
   - latex: 'A^\#'
     meaning: 'the set of the elements of a subgroup A other than 1'
-    volume: A15
-  - latex: '\Theta_{.}'
-    meaning: 'the exceptional characters of a finite group G that belong to a trivial intersection subgroup, as \Theta_i'
-    concept: exceptional-characters
     volume: A15
