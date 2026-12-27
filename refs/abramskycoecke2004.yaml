@@ -1,0 +1,12 @@
+key: abramskycoecke2004
+type: inproceedings
+authors: [Samson Abramsky, Bob Coecke]
+title: A categorical semantics of quantum protocols
+booktitle: Proceedings of the 19th Annual IEEE Symposium on Logic in Computer Science
+publisher: IEEE
+year: 2004
+pages: 415-425
+doi: 10.1109/LICS.2004.1319636
+url: https://arxiv.org/abs/quant-ph/0402130
+open: true
+note: Describes protocols of quantum information such as teleportation in compact closed categories with biproducts.

@@ -16,4 +16,4 @@ The Gauss map $G(x) = 1/x - \lfloor 1/x \rfloor$ of $(0, 1)$ reads continued fra
 (a)~The Gauss map $G(x) = 1/x - \lfloor 1/x \rfloor$, with its branches on $(\frac1{k+1}, \frac1k]$ for $k \le 12$. (b)~The histogram of $10^6$ points of a floating point orbit of $\pi - 3$, in $40$ bins and scaled to area $1$, under the density $1/((1 + x) \log 2)$. Each bar is within $3$ per cent of the density, and the digit $1$ has a frequency within $0.003$ of $0.4150$.
 :::
 
-The proofs of these theorems, the entropy of a measure and mixing are in P3 and N16.
+The proofs of these theorems, the entropy of a measure and mixing are in N16.

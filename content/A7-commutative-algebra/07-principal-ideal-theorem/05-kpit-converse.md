@@ -17,6 +17,7 @@ Let $A$ be a Noetherian ring and $\mathfrak{p}$ a prime of height $n$.
 Let $\mathfrak{q}$ be minimal over $I_i$. It contains $I_{i - 1}$, so it contains some $\mathfrak{q}_j$, by @prop:prsp-minimal-exist. It contains $x_i$ too, so $\mathfrak{q} \neq \mathfrak{q}_j$ and $\operatorname{ht}(\mathfrak{q}) \ge \operatorname{ht}(\mathfrak{q}_j) + 1 = i$. By @thm:kpit-height, $\operatorname{ht}(\mathfrak{q}) \le i$.
 
 At the end $I_n \subseteq \mathfrak{p}$, so $\mathfrak{p}$ contains a prime $\mathfrak{q}$ minimal over $I_n$, of height $n$. If $\mathfrak{q} \neq \mathfrak{p}$, then $\operatorname{ht}(\mathfrak{p}) \ge n + 1$. So $\mathfrak{p} = \mathfrak{q}$ is minimal over $I_n$.
+
 2. By @cor:kpit-local-finite, $d = \operatorname{ht}(\mathfrak{m})$ is finite. Apply part 1 to $\mathfrak{m}$. Every prime lies in $\mathfrak{m}$, so $\mathfrak{m}$ is the only prime that contains $(x_1, \dots, x_d)$, and that ideal has radical $\mathfrak{m}$.
 :::
 

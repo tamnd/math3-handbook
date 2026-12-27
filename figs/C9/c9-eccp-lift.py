@@ -61,7 +61,7 @@ def psi(R):
 
 assert (psi(P), psi(Q)) == (364, 50) and 50 * pow(364, -1, p) % p == 700
 
-ALT = ("On the left a box for the curve over F_1019 with the points P, Q and O. An arrow labelled reduction points to "
+ALT = ("On the left a box for the curve over F_1019 with the points P, Q and O. An arrow labelled reduce points to "
        "it from a large box for the lifted curve. Inside the large box sits a box for the kernel E(p), and inside "
        "that a small box for E(p^2). Arrows labelled times p go from P to pP and from Q to pQ, which lie in E(p) "
        "but not in E(p^2), with t/p equal to 364 and 50. The point p(Q - 700P) lies in E(p^2).")

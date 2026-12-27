@@ -1,6 +1,7 @@
 key: ieee2019
 type: book
 authors: [IEEE Computer Society]
+last_names: [IEEE]
 title: "IEEE Standard for Floating-Point Arithmetic (IEEE Std 754-2019)"
 publisher: IEEE
 year: 2019

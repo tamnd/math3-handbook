@@ -1,7 +1,7 @@
 ---
 title: Quá trình Lanczos
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/04-arn-lanczos.md
-source_hash: "0f101282"
+source_hash: "e90ea05f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $A$ là một ma trận đối xứng cỡ $n \times n$ và $v \ne 0$. **Qu�
 $$ w = A v_j - \beta_{j - 1} v_{j - 1} , \quad \alpha_j = v_j^{\mathsf T} w , \quad w \leftarrow w - \alpha_j v_j , \quad \beta_j = \lVert w \rVert , \quad v_{j + 1} = w / \beta_j . $$
 Nó dừng khi $\beta_j = 0$. Sau $k$ bước, $T_k$ là ma trận ba đường chéo đối xứng cỡ $k \times k$ với đường chéo $\alpha_1, \dots, \alpha_k$ và các phần tử $\beta_1, \dots, \beta_{k - 1}$ bên cạnh nó, và
 $$ A V_k = V_k T_k + \beta_k v_{k + 1} e_k^{\mathsf T} . $$ {#eq:arn-lanczos-relation}
+:::
+
+::: lean def:arn-lanczos
 :::
 
 Quá trình tính $\alpha_j$ sau khi trừ $\beta_{j - 1} v_{j - 1}$. Trong số học chính xác điều này không thay đổi gì, vì $v_j \perp v_{j - 1}$, và trong dấu phẩy động đây là thứ tự chính xác hơn, như Paige đã chỉ ra. Hàm Go `Lanczos` của `examples/C3/krylov` thêm phép trực giao hóa lại của @sec:arn-finite như một tùy chọn.

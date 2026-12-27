@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="157.32pt" viewBox="0 0 373.66 157.32">
 <!-- figure p3-mconv-zero-one from figs/P3/p3-mconv-zero-one.py, function zero_one; fig:mconv-zero-one -->
-<metadata id="m3-figure">{"name": "p3-mconv-zero-one", "source": "figs/P3/p3-mconv-zero-one.py", "function": "zero_one", "labels": ["fig:mconv-zero-one"], "sha256": "ced9bb9a68fd3db85be15d6b30a676c5d761909a8591dc0febfb1834a05814e5", "alt": "Two panels on a logarithmic time axis. (a) Twenty paths that start at one half and drift, more and more slowly, to 0 or to 1. (b) A falling curve for the fraction of urns whose conditional probability is still between 0.01 and 0.99."}</metadata>
+<metadata id="m3-figure">{"name": "p3-mconv-zero-one", "source": "figs/P3/p3-mconv-zero-one.py", "function": "zero_one", "labels": ["fig:mconv-zero-one"], "sha256": "1f4f2a07228da42e1b7894ee3de2d172c5ce84572010394814abfbab6318857f", "alt": "Two panels on a logarithmic time axis. (a) Twenty paths that start at 0.25 or 0.75 for n = 1 and drift, more and more slowly, to 0 or to 1. (b) A falling curve for the fraction of urns whose conditional probability is still between 0.01 and 0.99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

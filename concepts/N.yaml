@@ -14856,4 +14856,94 @@
     vi: [các mật độ đổi mới]
   home: N24/01-volterra-equations/09-volt-renewal
   prerequisites: [volterra-resolvent-kernel]
+# N24 Integral Equations, Chapter 2
+- id: degenerate-kernel
+  term:
+    en: degenerate kernel
+    vi: nhân suy biến
+  forms:
+    en: [degenerate kernels]
+    vi: []
+  home: N24/02-fredholm-determinant/02-fdet-degenerate
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: characteristic-value
+  term:
+    en: characteristic value of a kernel
+    vi: giá trị đặc trưng của một nhân
+  forms:
+    en: [characteristic value, characteristic values]
+    vi: [giá trị đặc trưng]
+  home: N24/02-fredholm-determinant/02-fdet-degenerate
+  prerequisites: [integral-operator, eigenvalue]
+  mathlib: none
+- id: weakly-singular-kernel
+  term:
+    en: kernel with a weak singularity
+    vi: nhân kỳ dị yếu
+  forms:
+    en: [kernels with a weak singularity, weakly singular kernel, weakly singular kernels]
+    vi: []
+  home: N24/02-fredholm-determinant/03-fdet-alternative
+  prerequisites: [integral-operator, compact-operator]
+  mathlib: none
+- id: transposed-kernel
+  term:
+    en: transposed kernel
+    vi: nhân chuyển vị
+  forms:
+    en: [transposed kernels]
+    vi: []
+  home: N24/02-fredholm-determinant/03-fdet-alternative
+  prerequisites: [integral-operator, transpose]
+  mathlib: none
+- id: hadamard-determinant-inequality
+  term:
+    en: "Hadamard's inequality for determinants"
+    vi: bất đẳng thức Hadamard cho định thức
+  forms:
+    en: ["Hadamard's inequality", inequality of Hadamard]
+    vi: [bất đẳng thức Hadamard]
+  home: N24/02-fredholm-determinant/04-fdet-series
+  prerequisites: [determinant]
+  mathlib: none
+- id: fredholm-determinant
+  term:
+    en: Fredholm determinant
+    vi: định thức Fredholm
+  forms:
+    en: [Fredholm determinants]
+    vi: []
+  home: N24/02-fredholm-determinant/04-fdet-series
+  prerequisites: [hadamard-determinant-inequality, integral-operator, entire-function]
+  mathlib: none
+- id: fredholm-minor
+  term:
+    en: "Fredholm's first minor"
+    vi: định thức con thứ nhất của Fredholm
+  forms:
+    en: [first minor]
+    vi: [định thức con thứ nhất]
+  home: N24/02-fredholm-determinant/05-fdet-minor
+  prerequisites: [fredholm-determinant]
+  mathlib: none
+- id: regularized-determinant
+  term:
+    en: regularized determinant
+    vi: định thức chính quy hóa
+  forms:
+    en: [regularized determinants]
+    vi: []
+  home: N24/02-fredholm-determinant/08-fdet-regularized
+  prerequisites: [fredholm-determinant, hilbert-schmidt-operator]
+  mathlib: none
+- id: determinant-trace-class
+  term:
+    en: determinant of the identity plus a trace class operator
+    vi: định thức của toán tử đồng nhất cộng một toán tử lớp vết
+  forms:
+    en: [determinant for trace class operators, determinant of the identity plus the trace class operator]
+    vi: []
+  home: N24/02-fredholm-determinant/09-fdet-trace-class
+  prerequisites: [regularized-determinant, trace-class-operator]
   mathlib: none

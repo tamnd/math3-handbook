@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A5-galois-theory/06-galois-fundamental-theorem/solutions.md
-source_hash: "2f72e41b"
+source_hash: "e5e16bbe"
 translator: agent
 reviewed_by: ""
 ---
@@ -172,6 +172,7 @@ $M$ là trường phân rã trên $K$ của tích các đa thức tối tiểu p
 1. Cho $\sigma \in \operatorname{Gal}(f)$ và $\pi = \pi_\sigma$. Nếu $P(\alpha_1, \dots, \alpha_n) = 0$, hãy áp dụng $\sigma$. Nó giữ cố định các hệ số của $P$, nên $0 = \sigma(P(\alpha_1, \dots, \alpha_n)) = P(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$. Vậy $\pi$ là chấp nhận được.
 
 Ngược lại, cho $\pi$ chấp nhận được. Mọi phần tử của $L = K(\alpha_1, \dots, \alpha_n)$ đều có dạng $Q(\alpha_1, \dots, \alpha_n)$ với một đa thức $Q$ nào đó trên $K$, vì các $\alpha_i$ là đại số. Định nghĩa $\sigma(Q(\alpha_1, \dots, \alpha_n)) = Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$. Nếu $Q(\alpha) = Q'(\alpha)$ thì $P = Q - Q'$ là một hệ thức, nên $Q(\alpha_\pi) = Q'(\alpha_\pi)$, và $\sigma$ được định nghĩa tốt. Nó bảo toàn tổng và tích và giữ cố định $K$, nên nó là một đồng cấu trường $L \to L$ trên $K$. Nó đơn ánh, và $L$ hữu hạn chiều trên $K$, nên nó toàn ánh. Vậy $\sigma \in \operatorname{Gal}(f)$, với $\sigma(\alpha_i) = \alpha_{\pi(i)}$, tức là $\pi = \pi_\sigma$.
+
 2. Cho $a = Q(\alpha_1, \dots, \alpha_n)$, và giả sử $Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)}) = a$ với mọi $\pi$ chấp nhận được. Theo phần 1, $\sigma(a) = a$ với mọi $\sigma \in G = \operatorname{Gal}(f)$. Vì $L$ là trường phân rã của đa thức tách được $f$, điều kiện (d) của @thm:ftgt-galois-equiv cho $L^G = K$, nên $a \in K$.
 :::
 

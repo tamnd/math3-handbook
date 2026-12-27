@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.48pt" height="139.58pt" viewBox="0 0 370.48 139.58">
 <!-- figure p4-mixt-spectrum from figs/P4/p4-mixt-spectrum.py, function spectrum; no label -->
-<metadata id="m3-figure">{"name": "p4-mixt-spectrum", "source": "figs/P4/p4-mixt-spectrum.py", "function": "spectrum", "labels": [], "sha256": "8d3341f909c3c51c3329fa363dbde18d25fd9cf9369dc8a39218c7b73cd3d562", "alt": "Two rows of bars over the interval from 0 to 1. The upper row has the 11 different eigenvalues of the lazy walk on the cycle of 20 states, crowded near 0 and near 1, with the gap 0.0245 at the right end. The lower row has the 9 eigenvalues of the lazy walk on the hypercube of dimension 8, equally spaced with the gap one eighth. The height of a bar shows the multiplicity."}</metadata>
+<metadata id="m3-figure">{"name": "p4-mixt-spectrum", "source": "figs/P4/p4-mixt-spectrum.py", "function": "spectrum", "labels": [], "sha256": "425b6a9f85871992901b165b4787d282a8deda665aef71f919d7f4ae5fa440a9", "alt": "Two panels with bars over the interval from 0 to 1. Panel a has the 11 different eigenvalues of the lazy walk on the cycle of 20 states, crowded near 0 and near 1, with the gap 0.0245 at the right end. Panel b has the 9 eigenvalues of the lazy walk on the hypercube of dimension 8, equally spaced with the gap one eighth. The height of a bar shows the multiplicity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

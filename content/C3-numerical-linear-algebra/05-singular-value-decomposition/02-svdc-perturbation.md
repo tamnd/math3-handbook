@@ -12,6 +12,9 @@ $$ J(A) = \begin{pmatrix} 0 & A \\ A^{\mathsf T} & 0 \end{pmatrix} $$ {#eq:svdc-
 has the eigenvalues $\pm \sigma_1, \dots, \pm \sigma_n$ and $m - n$ zeros. The eigenvectors for $\pm \sigma_i$ are $(u_i, \pm v_i)/\sqrt{2}$, and those for the zeros are $(u_j, 0)$ for $j > n$, with $u_j$ from the full SVD.
 :::
 
+::: lean prop:svdc-jordan-wielandt
+:::
+
 The proof multiplies out (@exr:svdc-jordan-wielandt). The proposition turns questions about singular values into questions about eigenvalues of symmetric matrices, where A2 and C1 have answers.
 
 ## Singular values are well conditioned

@@ -1,7 +1,7 @@
 ---
 title: Ma trận chuẩn tắc và không chuẩn tắc
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/03-ept-normality.md
-source_hash: "a842a4dd"
+source_hash: "d26e7ddd"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Theo định lý Schur (@thm:spec-schur), mọi $A$ có một phân tích $A = Q
 
 ::: definition def:ept-departure (Độ lệch khỏi tính chuẩn tắc)
 **Độ lệch khỏi tính chuẩn tắc** của $A$ là $\operatorname{dep}(A) = \lVert N \rVert_F$, trong đó $A = Q (D + N) Q^{*}$ là một dạng Schur.
+:::
+
+::: lean def:ept-departure
 :::
 
 Chuẩn Frobenius bất biến unita, và $D$ và $N$ có các phần tử khác không ở những vị trí khác nhau, nên $\lVert A \rVert_F^{2} = \lVert D \rVert_F^{2} + \lVert N \rVert_F^{2}$. Do đó

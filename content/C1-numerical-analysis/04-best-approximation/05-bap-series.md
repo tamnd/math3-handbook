@@ -89,6 +89,7 @@ Bernstein ellipses $E_\rho$ for $\rho = 1.22$, $1.5$ and $2$ around the interval
 
 ::: theorem thm:bap-analytic-decay (Decay for analytic functions) {lean="none: the proof needs Chebyshev series and a contour integral on the Bernstein ellipse, which Mathlib does not have"}
 Let $f$ be analytic in the open region bounded by $E_\rho$, with $\lvert f \rvert \le M$ there. Then
+
 1. $\lvert a_k \rvert \le 2M \rho^{-k}$ for $k \ge 1$;
 2. $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$ for the truncation $f_n$;
 3. $\lVert f - p_n \rVert_\infty \le \dfrac{4M \rho^{-n}}{\rho - 1}$ for the interpolant $p_n$ at the Chebyshev points $\cos(j\pi/n)$.

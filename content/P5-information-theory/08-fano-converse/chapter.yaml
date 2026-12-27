@@ -1,0 +1,5 @@
+title: Fano's inequality and the converse
+budget: 29
+concepts: [fano-inequality, channel-code, maximal-error-code, achievable-rate, weak-converse, feedback-code, strong-converse, fano-method]
+figures: [p5-cnvs-fano, p5-cnvs-coupling, p5-cnvs-block, p5-cnvs-weak, p5-cnvs-feedback, p5-cnvs-strong, p5-cnvs-decoder, p5-cnvs-packing]
+sources: [coverthomas2006, polyanskiywu2025, csiszarkorner2011, shannon1956, wolfowitz1957, arimoto1973, yu1997, yangbarron1999, fano2008, verdu1998, mathlib2026]

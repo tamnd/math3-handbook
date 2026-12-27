@@ -1,7 +1,7 @@
 ---
 title: Các luồng
 source: content/P6-stochastic-calculus/05-strong-solutions/04-ssde-flows.md
-source_hash: "1e26e104"
+source_hash: "b4eae9cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ với hằng số $C_p$ của @thm:bdg-bdg. Với độ trôi, bất đẳng th�
 
 ::: proposition prop:ssde-moments (Các mômen của nghiệm)
 Cho $b$ và $\sigma$ thỏa mãn @eq:ssde-lipschitz, và cho $p \ge 2$ và $T > 0$. Có một hằng số $C$, phụ thuộc vào $p$, $T$, $K$, $d$ và $m$, sao cho với mọi $x, y \in \mathbb{R}^d$ và $0 \le s \le t \le T$:
+
 1. $\mathbb{E} \sup_{u \le T} \lvert X^x_u \rvert^p \le C (1 + \lvert x \rvert^p)$;
 2. $\mathbb{E} \sup_{u \le T} \lvert X^x_u - X^y_u \rvert^p \le C \lvert x - y \rvert^p$;
 3. $\mathbb{E} \lvert X^x_t - X^x_s \rvert^p \le C (1 + \lvert x \rvert^p) (t - s)^{p/2}$.

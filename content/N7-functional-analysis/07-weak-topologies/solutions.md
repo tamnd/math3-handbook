@@ -159,6 +159,7 @@ so $|\nu_n(u)| \le (2 \lVert u \rVert_\infty + \lVert u' \rVert_\infty) / (2 \pi
 | $10^4$ | $0.00003$ $(0.00010)$ | $-0.00003$ $(0.00019)$ | $0.00012$ $(0.00014)$ | $0.00011$ $(0.00011)$ | $-0.00013$ $(0.00045)$ |
 
 Each value is within its bound, and the bounds fall like $1/n$.
+
 2. Glue the ends of $[0, 1]$ to a circle. By @prop:wtop-sequential, each subsequence of the empirical measures has a further subsequence that tends weak-star to a probability measure $\mu$. Its integrals of $\cos(2 \pi k x)$ and $\sin(2 \pi k x)$ are $0$ for $k \ge 1$, as for Lebesgue measure $\lambda$. The trigonometric polynomials form an algebra that contains the constants and separates the points of the circle, so they are dense in the continuous functions on the circle by @thm:sw-stone-weierstrass. So $\mu = \lambda$. Each subsequence has a further subsequence that tends to $\lambda$, so the whole sequence tends to $\lambda$ in the metric of @prop:wtop-sequential.
 3. The orbit is $0, \frac25, \frac45, \frac15, \frac35$, with the period $5$. The exact values are $c_1 = c_2 = c_3 = c_4 = 0$ and $c_5 = 1$, since the points $e^{2 \pi i k x_j}$ run through the fifth roots of unity, once each, for $k = 1, \dots, 4$. The program prints $0.00000$ for $c_1$ and $c_2$, $-0.00000$ for $c_3$ and $c_4$, where rounding leaves a tiny negative value, and $1.00000$ for $c_5$. The empirical measures tend to $\frac15 (\delta_0 + \delta_{1/5} + \delta_{2/5} + \delta_{3/5} + \delta_{4/5})$.
 :::

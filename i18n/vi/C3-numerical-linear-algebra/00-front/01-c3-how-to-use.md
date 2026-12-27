@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C3-numerical-linear-algebra/00-front/01-c3-how-to-use.md
-source_hash: "c56fd96a"
+source_hash: "83865fdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các sách kinh điển. Các bài tập có đánh dấu (Tính trên máy) yêu cầu bạn chạy một chương trình của chương, thay đổi nó, và giải thích điều bạn thấy. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có hộp nào chứa mã Lean. Một số định lý của sách cũng được chứng minh bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có chuẩn ma trận, phần bù Schur, phân tích Cholesky, định lý Gershgorin, định lý phổ, giá trị kỳ dị và đa thức Chebyshev. Mathlib không có mô hình của số học dấu phẩy động và không có các thuật toán như QR Householder, thuật toán QR hay gradient liên hợp, nên các định lý về chúng chưa có chứng minh Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Mỗi chương có một bài tập bằng Lean, một chương trình máy tính kiểm tra mọi bước của một chứng minh. F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib có chuẩn ma trận, phần bù Schur, phân tích Cholesky, định lý Gershgorin, định lý phổ, giá trị kỳ dị và đa thức Chebyshev. Mathlib không có mô hình của số học dấu phẩy động và không có các thuật toán như QR Householder, thuật toán QR hay gradient liên hợp, nên nhiều định lý về chúng chưa có chứng minh Lean.
 
 ## Cách đọc
 

@@ -67,6 +67,7 @@ $$ \gamma_n = \frac{nu}{1 - nu} \qquad (nu < 1) $$ {#eq:bks-gamma}
 
 ::: lemma lem:bks-gamma-rules (Rules for $\gamma_n$)
 Let $\lvert \delta_i \rvert \le u$ and $\rho_i = \pm 1$ for $i = 1, \dots, n$, and let $nu < 1$. Then
+
 1. $\prod_{i = 1}^{n} (1 + \delta_i)^{\rho_i} = 1 + \theta_n$ with $\lvert \theta_n \rvert \le \gamma_n$;
 2. $(1 + \theta_k)(1 + \theta_j) = 1 + \theta_{k + j}$ and $(1 + \theta_k)/(1 + \theta_j) = 1 + \theta_{k + j}$;
 3. $\gamma_k + \gamma_j + \gamma_k \gamma_j \le \gamma_{k + j}$;
@@ -80,6 +81,9 @@ where in 2 to 4 all the indices that appear satisfy $(\text{index}) \cdot u < 1$
 2. The product and the quotient of the two products are products of $k + j$ factors $(1 + \delta)^{\pm 1}$, so part 1 applies to them.
 3. Since $1 + \gamma_k = 1/(1 - ku)$, the left side is $(1 + \gamma_k)(1 + \gamma_j) - 1 = 1/((1 - ku)(1 - ju)) - 1$. Now $(1 - ku)(1 - ju) = 1 - (k + j)u + kju^2 \ge 1 - (k + j) u$, so the left side is at most $1/(1 - (k + j)u) - 1 = \gamma_{k + j}$.
 4. First, $j \gamma_k = jku/(1 - ku) \le jku/(1 - jku) = \gamma_{jk}$. Second, $\gamma_k + u = (ku + u - ku^2)/(1 - ku) \le (k + 1)u/(1 - ku) \le (k + 1)u/(1 - (k + 1)u) = \gamma_{k + 1}$.
+:::
+
+::: lean lem:bks-gamma-rules
 :::
 
 The test `TestGammaRules` checks rules 3 and 4 for the four formats of @sec:bks-model and for $k$ and $j$ up to 20. @exr:bks-lean-gamma-two checks the case $n = 2$ of part 1 with both exponents $+1$ in Lean. In practice $nu$ is tiny: in double precision $\gamma_n \le 1.01 \, nu$ for $n \le 10^{13}$. Then $\gamma_n$ is $nu$ to every digit that matters, and the bounds of this volume read as "$n$ roundings of relative size $u$".

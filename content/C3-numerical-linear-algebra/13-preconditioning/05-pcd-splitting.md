@@ -18,6 +18,9 @@ Then the SSOR matrix $M$ of @prop:cit-ssor-split equals $\check{L} \check{L}^{\m
 Multiply: $\check{L} \check{L}^{\mathsf T} = (\omega (2 - \omega))^{-1} (D - \omega L) D^{-1/2} D^{-1/2} (D - \omega L^{\mathsf T})$, which is the $M$ of @prop:cit-ssor-split. The diagonal of $\check{L}$ is $D^{1/2} / \sqrt{\omega(2 - \omega)} > 0$, and its strict lower part is a multiple of $L D^{-1/2}$, which has the pattern of $L$.
 :::
 
+::: lean prop:pcd-ssor-symmetric
+:::
+
 So the **SSOR preconditioner** looks like IC(0) with a factor that needs no computing. By @prop:cit-ssor-split, recalled, $M$ is positive definite and the eigenvalues of $M^{-1} A$ lie in $(0, 1]$. With $\omega$ near the optimum of SOR, $\kappa(M^{-1} A)$ is of order $h^{-1}$ on the model problem, against $h^{-2}$ for $\omega = 1$ [@axelsson1994]. We state this without proof. In @fig:pcd-kappa-h, SSOR at $\omega_{\mathrm{opt}}$ has $\kappa = 16.20$ at $m = 63$ and ratios near 2. In @fig:pcd-opening it needs 34 steps, the fewest of the five.
 
 ## Polynomial preconditioners
@@ -32,6 +35,9 @@ Let $A = I - B$ with $\rho(B) < 1$, and $p_k(A) = I + B + \dots + B^{k - 1}$, a 
 The sum telescopes: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. Since $B = I - A$, $p_k(A)$ is a polynomial in $A$. The eigenvalues of $I - B^{k}$ are $1 - \mu^{k}$, and $\lvert \mu^{k} \rvert \le \rho(B)^{k}$.
 :::
 
+::: lean prop:pcd-neumann
+:::
+
 After Jacobi scaling, $D^{-1/2} A D^{-1/2} = I - B$, and $\rho(B) < 1$ holds for a strictly diagonally dominant $A$ with a positive diagonal (@exr:pcd-neumann). The Neumann polynomial is good near $\lambda = 1$ only. If the spectrum of $A$ lies in a known interval $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$, the best choice makes $1 - \lambda p(\lambda)$ the scaled Chebyshev polynomial of @eq:cit-chebyshev-p, recalled. Then $\lambda p(\lambda)$ lies within $1 / T_k(\sigma)$ of 1 on the interval.
 
 There is a limit. CG already applies the best polynomial for the actual spectrum. A polynomial preconditioner of degree $k - 1$ makes each outer step cost $k$ products, and the total number of products does not fall below that of CG. What it saves is inner products, which on a parallel machine each need a global sum.
@@ -42,6 +48,9 @@ Why approximate $A$ and invert, when one could approximate $A^{-1}$ directly? Th
 
 ::: definition def:pcd-spai (Sparse approximate inverse)
 Let $J$ be a set of positions. The **sparse approximate inverse** of $A$ on $J$, SPAI, is the matrix $M$ that minimizes $\lVert A M - I \rVert_F$ over all $M$ with $m_{ij} = 0$ for $(i, j) \notin J$.
+:::
+
+::: lean def:pcd-spai
 :::
 
 The Frobenius norm makes the problem fall apart into columns, and this is what makes SPAI parallel [@grote1997].

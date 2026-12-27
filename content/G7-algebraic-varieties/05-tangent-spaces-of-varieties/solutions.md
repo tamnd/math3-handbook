@@ -164,6 +164,7 @@ Now let $n = 3$, $a_0 = a_1$ and $b_i = a_i - a_0 \ne 0$ for $i = 2, 3$. On $X$ 
 ::: solution exr:tspc-biduality
 Let $r = \dim X$, let $X_0$ be the set of the smooth points of $X$, and
 $$ C = \{ (p, H) : p \in X_0 , \ \mathbb{T}_pX \subseteq H \} , \qquad C_X = \overline{C} . $$
+
 1. As in the proof of @thm:tspc-bertini, $C$ is closed in $X_0 \times \check{\mathbb{P}}^n$, since $J(a)$ has rank $n - r$ on $X_0$. By @thm:mrat-complete the projection $C \to X_0$ maps closed sets to closed sets. Its fibres are linear spaces of dimension $n - r - 1 \ge 0$. By @thm:vdim-irreducible $C$ is irreducible, and $\dim C = r + (n - r - 1) = n - 1$. The same holds for its closure. The image of $C_X$ in $\check{\mathbb{P}}^n$ is closed, and the image of $C$ is dense in it. So it is $X^*$.
 2. By @lem:tspc-generic-surjective for the dominant morphism $C \to X^*$ there is a nonempty open set $C' \subseteq C$ with three properties at each point $c = (p, H) \in C'$. The point $c$ is smooth on $C$, $H$ is smooth on $X^*$, and $T_cC \to T_HX^*$ is surjective.
 

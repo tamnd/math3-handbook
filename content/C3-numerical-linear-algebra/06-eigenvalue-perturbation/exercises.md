@@ -102,6 +102,9 @@ theorem ept_nonsingular : (!![(4 : ℝ), 1; 2, 5]).det ≠ 0 := by
 ```
 :::
 
+::: lean exr:ept-lean
+:::
+
 ## Talk about it
 
 - A program reports the eigenvalues of a nonnormal matrix to 16 digits. Which of the digits would you believe, and what would you compute to decide?

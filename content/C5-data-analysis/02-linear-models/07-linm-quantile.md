@@ -21,6 +21,7 @@ For $\tau = 1/2$ it is $\lvert u \rvert / 2$. With $u^+ = \max(u, 0)$ and $u^- =
 
 ::: theorem thm:linm-quantile-minimizer (Quantiles minimize the check loss)
 Let $y_1, \ldots, y_n$ be real, with the order statistics $y_{(1)} \le \cdots \le y_{(n)}$, let $0 < \tau < 1$, and let $f(q) = \sum_i \rho_\tau(y_i - q)$.
+
 1. A number $q$ minimizes $f$ if and only if $\#\{i : y_i < q\} \le n\tau \le \#\{i : y_i \le q\}$.
 2. The [[sample-quantile|sample quantile]] $y_{(\lceil n\tau \rceil)}$ (@def:desc-sample-quantile) minimizes $f$. If $n\tau$ is not an integer, it is the only minimizer. If $n\tau = k$ is an integer, the minimizers are the interval $[y_{(k)}, y_{(k+1)}]$.
 :::
@@ -45,6 +46,7 @@ is the regression quantile at the level $\tau$, and to fit it is **quantile regr
 
 ::: theorem thm:linm-quantile-lp (Quantile regression is a linear program)
 Let $X$ be $n \times p$ of rank $p$, let $y \in \mathbb{R}^n$, and let $0 < \tau < 1$.
+
 1. The minimum of $F_\tau$ equals the minimum of the [[linear-program|linear program]]
 $$ \min_{\beta, u, v}\ \tau\, \mathbf{1}^{\mathsf T} u + (1 - \tau)\, \mathbf{1}^{\mathsf T} v \quad \text{subject to} \quad X\beta + u - v = y ,\ u \ge 0 ,\ v \ge 0 , $$ {#eq:linm-quantile-lp}
 with $\beta$ free. A vector $\beta$ minimizes $F_\tau$ if and only if $(\beta, r^+, r^-)$ solves @eq:linm-quantile-lp, where $r = y - X\beta$ and the parts are taken entrywise.

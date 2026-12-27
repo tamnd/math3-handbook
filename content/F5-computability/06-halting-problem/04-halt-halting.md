@@ -20,6 +20,7 @@ $K$ is not decidable.
 
 ::: proof
 Suppose that $K$ is decidable, so that its characteristic function $\chi_K$ is computable (@def:rgm-decidable). Let $D$ be the program that on input $e$ computes $\chi_K(e)$ and then
+
 - if $\chi_K(e) = 1$, runs Loop, which never halts;
 - if $\chi_K(e) = 0$, halts with output $0$.
 

@@ -13,6 +13,7 @@ By part 2 of @prop:pdual-cap-cup, $\langle a \smile b, [M] \rangle = \langle b, 
 ::: theorem thm:pdual-pairing (The cup product pairing) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $M$ be a closed $R$-oriented $n$-manifold, and consider
 $$ H^k(M; R) \times H^{n-k}(M; R) \to R , \qquad (a, b) \mapsto \langle a \smile b, [M] \rangle . $$ {#eq:pdual-pairing}
+
 1. If $R$ is a field, the pairing is nondegenerate. For each $a \ne 0$ there is $b$ with $\langle a \smile b, [M] \rangle \ne 0$, and for each $b \ne 0$ there is $a$ with the same property.
 2. If $R = \mathbb{Z}$, let $\mathcal{T}^k$ be the torsion subgroup of $H^k(M)$. Then the pairing induces a pairing of $H^k(M) / \mathcal{T}^k$ and $H^{n-k}(M) / \mathcal{T}^{n-k}$. Its matrix in any two bases is square with determinant $\pm 1$.
 :::

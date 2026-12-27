@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/exercises.md
-source_hash: "f0108f7e"
+source_hash: "29225b69"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ theorem lu_four_three_pivot :
     !![(0 : ℚ), 1; 1, 0] * !![(4 : ℚ), 3; 6, 3] = !![(1 : ℚ), 0; 2 / 3, 1] * !![(6 : ℚ), 3; 0, 1] := by
   sorry
 ```
+:::
+
+::: lean exr:luc-lean-lu
 :::
 
 ::: exercise exr:luc-refinement-steps {level=2}

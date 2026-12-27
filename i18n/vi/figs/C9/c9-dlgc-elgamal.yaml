@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-dlgc-elgamal.py in Vietnamese.
+'real world': 'thế giới thật'
+'random world': 'thế giới ngẫu nhiên'
+'$\mathcal{A} \text{ gets } pk = X$': '$\mathcal{A} \text{ nhận } pk = X$'
+'$m_b\, g^c \text{ uniform}$': '$m_b\, g^c \text{ phân phối đều}$'
+alt:
+  c9-dlgc-elgamal: "Hai hàng, mỗi hàng ba khung. Hàng trên, thế giới thật: khung thứ nhất chứa bộ ba g mũ a, g mũ b, g mũ ab. Một mũi tên dẫn tới khung thứ hai, ở đó A nhận khóa công khai X và bản mã thách đấu gồm Y và m_b nhân Z. Đây là bản mã ElGamal, nên khung thứ ba nói rằng D trả về 1 với đúng xác suất mà A thắng trò chơi. Hàng dưới, thế giới ngẫu nhiên: bộ ba g mũ a, g mũ b, g mũ c, rồi bản mã thách đấu gồm Y và m_b nhân Z, ở đây m_b nhân Z có phân phối đều với mọi giá trị của b. Khung thứ ba nói rằng D trả về 1 với xác suất một nửa."

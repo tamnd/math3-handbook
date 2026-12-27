@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D7-extremal-combinatorics/04-regularity-lemma/solutions.md
-source_hash: "bff8f05c"
+source_hash: "18fdf30c"
 translator: agent
 reviewed_by: ""
 ---
@@ -269,5 +269,6 @@ Giả sử $\lvert Y_u \rvert \ge \gamma b$. Theo @lem:szrl-degrees với $Y = Y
 Giả sử $\lvert Y_u \rvert < \gamma b$. Khi đó $0 \le c(u, v) \le \lvert Y_u \rvert < \gamma b$ với mọi $v$, và $0 \le d^2 b \le db \le \lvert Y_u \rvert + \gamma b < 2 \gamma b$. Vậy hiệu không quá $2 \gamma b$ với mọi $v$.
 
 Tổng cộng có ít hơn $2 \gamma a^2 + a \cdot 2 \gamma a = 4 \gamma a^2$ ngoại lệ.
+
 4. Gọi $N$ là số các cặp có thứ tự có $c(u, v) > (d^2 + \theta) b$. Nếu $N \le \theta a^2$ thì $(A, B)$ là $\varepsilon$-chính quy theo phần 2. Cho $N > \theta a^2$, và giả sử $(A, B)$ là $\gamma$-chính quy với $\gamma = \frac{\varepsilon^5}{64} = \frac{\theta}{4}$. Theo phần 3, có không quá $4 \gamma a^2 = \theta a^2$ cặp có $c(u, v) > d^2 b + 2 \gamma b = \left( d^2 + \frac{\theta}{2} \right) b$. Vậy $N \le \theta a^2$, mâu thuẫn.
 :::

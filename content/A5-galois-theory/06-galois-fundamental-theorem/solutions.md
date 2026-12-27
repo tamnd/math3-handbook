@@ -168,6 +168,7 @@ $M$ is the splitting field over $K$ of the product of the distinct minimal polyn
 1. Let $\sigma \in \operatorname{Gal}(f)$ and $\pi = \pi_\sigma$. If $P(\alpha_1, \dots, \alpha_n) = 0$, apply $\sigma$. It fixes the coefficients of $P$, so $0 = \sigma(P(\alpha_1, \dots, \alpha_n)) = P(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$. So $\pi$ is admissible.
 
 Conversely, let $\pi$ be admissible. Every element of $L = K(\alpha_1, \dots, \alpha_n)$ is $Q(\alpha_1, \dots, \alpha_n)$ for some polynomial $Q$ over $K$, since the $\alpha_i$ are algebraic. Define $\sigma(Q(\alpha_1, \dots, \alpha_n)) = Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$. If $Q(\alpha) = Q'(\alpha)$, then $P = Q - Q'$ is a relation, so $Q(\alpha_\pi) = Q'(\alpha_\pi)$, and $\sigma$ is well defined. It respects sums and products and fixes $K$, so it is a field homomorphism $L \to L$ over $K$. It is injective, and $L$ is finite dimensional over $K$, so it is onto. So $\sigma \in \operatorname{Gal}(f)$, with $\sigma(\alpha_i) = \alpha_{\pi(i)}$, that is $\pi = \pi_\sigma$.
+
 2. Let $a = Q(\alpha_1, \dots, \alpha_n)$, and suppose $Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)}) = a$ for every admissible $\pi$. By part 1, $\sigma(a) = a$ for every $\sigma \in G = \operatorname{Gal}(f)$. Since $L$ is the splitting field of the separable $f$, condition (d) of @thm:ftgt-galois-equiv gives $L^G = K$, so $a \in K$.
 :::
 

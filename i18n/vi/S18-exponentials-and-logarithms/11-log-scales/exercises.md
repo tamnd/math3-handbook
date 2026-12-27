@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S18-exponentials-and-logarithms/11-log-scales/exercises.md
-source_hash: "4d9a011f"
+source_hash: "ed849a69"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,7 @@ Cho $a, b > 0$. Chứng minh rằng $\sqrt{ab} \le \frac{a + b}{2}$, và dấu b
 
 ::: exercise exr:lsc-quake-law {level=3}
 Dùng các số đếm đã làm tròn của @fig:lsc-count: mỗi năm có khoảng $N = 1500$ trận động đất độ lớn từ 5 đến 5,9, và số trận ít hơn 10 lần cho mỗi bước tăng lên.
+
 1. Ước lượng số trận động đất độ lớn từ 4 đến 4,9 mỗi năm.
 2. Theo @prop:lsc-energy, mỗi trận động đất của hạng kế tiếp có năng lượng gấp khoảng 32 lần. Chứng minh rằng tổng năng lượng của một hạng gấp khoảng 3,2 lần tổng của hạng ngay dưới nó. Hạng nào giải phóng nhiều năng lượng nhất trong một năm?
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N7-functional-analysis/11-banach-algebras/solutions.md
-source_hash: "53fba117"
+source_hash: "b308c70c"
 translator: agent
 reviewed_by: ""
 ---
@@ -158,6 +158,7 @@ Dùng $\ell^1(\mathbb{Z}^2)$, gồm các họ $(x_{m n})$ với $\sum |x_{m n}| 
 | $32$ | $0$ | $5.76 \cdot 10^{-19}$ |
 
 Với $N = 32$, sai số nhỏ hơn sai số làm tròn của độ chính xác kép.
+
 3. Với $a = 1.01$, ta có $s = 0.141774$ và $r = 0.868226$. Sai số là $\frac{2}{s} \frac{r^N}{1 - r^N}$: nó bằng $1.97 \cdot 10^{-7}$ với $N = 128$ và $2.75 \cdot 10^{-15}$ với $N = 256$. Vậy $N = 256$. Các không điểm $-r$ và $-1/r$ giờ nằm gần đường tròn, nên các hệ số giảm chậm, và nhân tử $1/s \approx 7.05$ lớn.
 :::
 

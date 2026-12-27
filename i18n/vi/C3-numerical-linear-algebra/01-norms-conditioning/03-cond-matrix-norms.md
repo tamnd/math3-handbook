@@ -1,7 +1,7 @@
 ---
 title: Chuẩn ma trận
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/03-cond-matrix-norms.md
-source_hash: "abc47ff5"
+source_hash: "dda19191"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $a \in F^m$ và $b \in F^n$, với các chuẩn trên $F^n$ và $F^m$ và ch
 Với mỗi $x$, $ab^* x = (b^* x) a$, nên $\lVert ab^* x \rVert = |b^* x| \, \lVert a \rVert$. Giá trị lớn nhất của $|b^* x|$ trên $\lVert x \rVert = 1$ là $\lVert b \rVert_D$ theo @def:cond-dual-norm.
 :::
 
+::: lean lem:cond-rank-one
+:::
+
 Với chuẩn $\infty$, $\lVert ab^* \rVert_\infty = \lVert a \rVert_\infty \lVert b \rVert_1$, cũng là tổng hàng lớn nhất của $|ab^*|$, đúng như phải thế.
 
 ## Chuẩn tương thích
@@ -28,6 +31,9 @@ Một số chuẩn hữu ích trên ma trận không phải là chuẩn toán t�
 
 ::: definition def:cond-consistent-norm (Chuẩn tương thích)
 Một họ các chuẩn, mỗi chuẩn trên các ma trận $m \times n$ với mỗi $m$ và $n$, là **tương thích** nếu $\lVert AB \rVert \le \lVert A \rVert \, \lVert B \rVert$ mỗi khi tích $AB$ được xác định.
+:::
+
+::: lean def:cond-consistent-norm
 :::
 
 Các chuẩn toán tử của các chuẩn $p$ là tương thích, vì $\lVert ABx \rVert_p \le \lVert A \rVert_p \, \lVert B \rVert_p \, \lVert x \rVert_p$. Một vectơ là một ma trận $n \times 1$, nên một chuẩn tương thích cũng thỏa $\lVert Ax \rVert \le \lVert A \rVert \, \lVert x \rVert$, trong đó chuẩn vectơ là cùng họ đó trên các ma trận $n \times 1$. Chuẩn Frobenius $\lVert A \rVert_F = (\sum_{i,j} |a_{ij}|^2)^{1/2}$ là tương thích. Mỗi phần tử của $AB$ là một hàng của $A$ nhân một cột của $B$, nên theo bất đẳng thức Cauchy-Schwarz
@@ -108,12 +114,18 @@ Chuẩn 2 và chuẩn Frobenius không thay đổi khi $A$ được nhân với 
 Một chuẩn trên các ma trận $m \times n$ là **bất biến unita** nếu $\lVert UAV \rVert = \lVert A \rVert$ với mọi $A$ và mọi ma trận unita $U$ cấp $m$ và $V$ cấp $n$.
 :::
 
+::: lean def:cond-unitarily-invariant
+:::
+
 Nếu $A = U \Sigma V^*$ là phân tích giá trị kỳ dị (@thm:svd), thì $\lVert A \rVert = \lVert \Sigma \rVert$ với một chuẩn bất biến unita. Vậy một chuẩn như vậy là một hàm của các giá trị kỳ dị và không phụ thuộc vào gì khác. Phản ví dụ: chuẩn $\infty$ không bất biến unita. Phép quay $Q$ một góc $\pi/4$ có $\lVert Q \rVert_\infty = \sqrt 2$, trong khi $\lVert I \rVert_\infty = 1$.
 
 ::: definition def:cond-schatten (Chuẩn Schatten và chuẩn Ky Fan)
 Cho $A$ có các giá trị kỳ dị $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_\nu \ge 0$, với $\nu = \min(m, n)$. Với $1 \le p \le \infty$, **chuẩn Schatten $p$** của $A$ là chuẩn $p$ của vectơ các giá trị kỳ dị của nó,
 $$ \lVert A \rVert_{S_p} = \Big( \sum_{i=1}^\nu \sigma_i^p \Big)^{1/p} , \qquad \lVert A \rVert_{S_\infty} = \sigma_1 . $$ {#eq:cond-schatten}
 Với $1 \le k \le \nu$, **chuẩn Ky Fan $k$** là tổng của $k$ giá trị kỳ dị lớn nhất, $\lVert A \rVert_{(k)} = \sigma_1 + \dots + \sigma_k$.
+:::
+
+::: lean def:cond-schatten
 :::
 
 Chuẩn Schatten $\infty$ và chuẩn Ky Fan 1 là chuẩn 2. Chuẩn Schatten 2 là chuẩn Frobenius, theo @thm:norm-sigma. Chuẩn Schatten 1 và chuẩn Ky Fan $\nu$ là một: tổng của mọi giá trị kỳ dị, gọi là chuẩn hạt nhân hay chuẩn vết. Ví dụ: với $A = \operatorname{diag}(3, 2, 1)$, các chuẩn Schatten là $6$, $\sqrt{14} \approx 3.742$ và $3$ với $p = 1, 2, \infty$, và các chuẩn Ky Fan là $3$, $5$ và $6$. @fig:cond-schatten cho thấy chuẩn Schatten của ma trận này với mọi $p$.
