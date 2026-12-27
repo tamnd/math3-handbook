@@ -619,8 +619,6 @@ symbols:
     concept: cofactor
     volume: A1
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the sum of the counts of the letters before a, as C_a'
       - meaning: the cycle graph with n vertices, as C_n
         scope: D1
       - meaning: the Catalan number C_n, the number of binary trees with n nodes
@@ -653,6 +651,8 @@ symbols:
         meaning: 'the conjugation h \mapsto g h g^{-1} by an element g of a group, as C_g'
       - scope: T8/02-continued-fractions-revisited
         meaning: 'the integral of x^n(x-1)^{n+1} e^x/n! over [0, 1]'
+      - scope: P5/05-source-coding
+        meaning: 'the sum of the counts of the letters before a, as C_a'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -754,8 +754,6 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the mean length of a code; L_n is the least one for blocks of n letters'
       - scope: C4/12-nonconvex
         meaning: a Lipschitz constant, of the gradient of f, or of f itself for a global method
       - scope: N1/17-differential-equations
@@ -794,6 +792,8 @@ symbols:
         meaning: 'the matrix with the rows (1, 0) and (1, 1)'
       - scope: T8/03-liouville-e-pi
         meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
+      - scope: P5/05-source-coding
+        meaning: 'the mean length of a code; L_n is the least one for blocks of n letters'
       - scope: C9/10-learning-with-errors
         meaning: 'a lattice, the integer combinations of the rows of a basis B'
       - scope: C9/06-discrete-logarithms
@@ -868,8 +868,6 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
-      - scope: P7/02-decision-theory
-        meaning: 'the risk of a decision rule delta at a parameter theta, as R(\theta, \delta)'
       - scope: N7
         meaning: the resolvent of a bounded operator T at a point z of its resolvent set, R(z) = (z - T)^(-1)
       - meaning: the entry R(k, j) in row k and column j of the Romberg table
@@ -902,6 +900,8 @@ symbols:
         meaning: 'the turn R(n, theta) of R^3 about the unit vector n by the angle theta'
       - scope: G12/08-maximal-tori
         meaning: 'the rotation with the angles \theta_j in the coordinate planes, as R(\theta_1, ..., \theta_n)'
+      - scope: P7/02-decision-theory
+        meaning: 'the risk of a decision rule delta at a parameter theta, as R(\theta, \delta)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1155,8 +1155,6 @@ symbols:
     concept: condition-number
     volume: A1
     local:
-      - scope: P7
-        meaning: 'the kernel of a sufficient statistic, the law of X given T = t, as \kappa(t, B)'
       - scope: N2/03-curves
         meaning: the curvature of a curve at the parameter s
       - scope: D3
@@ -1177,6 +1175,8 @@ symbols:
         meaning: 'the power series of (z/2) coth(z/2), also at a linear map'
       - scope: D7/11-graph-limits
         meaning: 'the density of the end y of a random edge of a graphon W whose other end is x, as \kappa(y \mid x)'
+      - scope: P7
+        meaning: 'the kernel of a sufficient statistic, the law of X given T = t, as \kappa(t, B)'
       - scope: P5/06-universal-coding
         meaning: 'the product of the chances for $a$ zeros and $b$ ones'
         concept: krichevsky-trofimov-estimator
@@ -1193,8 +1193,6 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
-      - scope: P7/02-decision-theory
-        meaning: 'the risk set of a decision problem with finitely many parameters'
       - scope: D14/02-np-revisited
         meaning: the set in the proof of Ladner's theorem
       - scope: P8/10-chaining
@@ -1243,6 +1241,8 @@ symbols:
         meaning: 'a finite set of places of a number field that contains all infinite places'
       - scope: C9/03-symmetric-encryption
         meaning: 'an S-box'
+      - scope: P7/02-decision-theory
+        meaning: 'the risk set of a decision problem with finitely many parameters'
       - scope: F14/04-hopf-algebras
         meaning: 'the antipode of a Hopf algebra'
 
@@ -1712,8 +1712,6 @@ symbols:
     concept: discriminant
     volume: S15
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the number of digits of a code'
       - scope: C4/09-interior-point
         meaning: the diagonal matrix X S^(-1) of the normal equations
       - scope: C5
@@ -1748,6 +1746,8 @@ symbols:
         meaning: a fundamental discriminant, the modulus of chi_D with a sign
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the product of all the numbers D_i'
+      - scope: P5/05-source-coding
+        meaning: 'the number of digits of a code'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2408,8 +2408,6 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
-      - scope: P7/02-decision-theory
-        meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
         meaning: the number of steps in the first r rounds of the simulation, as L(r)
       - scope: T5/10-positive-characteristic
@@ -2452,6 +2450,8 @@ symbols:
         meaning: 'the length of a polynomial P, the sum of the absolute values of its coefficients, as L(P)'
       - scope: G17/08-property-t
         meaning: 'the link graph of a finite set S of generators, as L(S)'
+      - scope: P7/02-decision-theory
+        meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: P5/06-universal-coding
         meaning: 'the length of the Lempel-Ziv code word in bits'
       - scope: C7/01-graph-problems
@@ -2958,7 +2958,7 @@ symbols:
       - scope: G9/10-exotic-spheres
         meaning: 'the signature of a compact oriented 8-manifold W, also with a boundary, as \sigma(W)'
       - scope: P6
-        meaning: 'the diffusion coefficient of a stochastic differential equation, as \sigma(x) or \sigma(t, x)'
+        meaning: 'the diffusion coefficient of a stochastic differential equation, written \sigma(x) when it does not depend on t'
   - latex: '\mathcal{B}(.)'
     meaning: the σ-algebra of the Borel sets, generated by the intervals
     concept: sigma-algebra
@@ -3200,7 +3200,7 @@ symbols:
       - scope: P6/12-feynman-kac
         meaning: 'the potential in the formula of Feynman and Kac, as V(x)'
       - scope: P6/05-strong-solutions
-        meaning: 'a Lyapunov function in the test of Khasminskii for explosion, as V(x)'
+        meaning: 'a Lyapunov function in the test of Khasminskii for explosion'
       - scope: P6/01-quadratic-variation
         meaning: 'the sum of the absolute increments of x along a partition pi, as V(x, pi)'
   - latex: 'E(.)'
@@ -3389,9 +3389,6 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the code word of the letter x, as c(x); its length is \ell_x'
-        concept: uniquely-decodable-code
       - scope: T8/07-siegels-lemma
         meaning: 'the constant in Liouville''s bound for an algebraic number \alpha, as c(\alpha), and the constant in Siegel''s lemma with successive minima, as c(N)'
       - scope: P8/09-vc-dimension
@@ -3408,6 +3405,9 @@ symbols:
         meaning: 'the class of an extension of modules in Ext^1'
       - scope: D7/09-polynomial-method
         meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
+      - scope: P5/05-source-coding
+        meaning: 'the code word of the letter x, as c(x); its length is \ell_x'
+        concept: uniquely-decodable-code
       - scope: P5/06-universal-coding
         meaning: 'the number of phrases of $x^n$'
         concept: lempel-ziv-parsing
@@ -3797,8 +3797,6 @@ symbols:
     concept: correlation
     volume: P1
     local:
-      - scope: P7/02-decision-theory
-        meaning: 'the posterior loss of an action a given the data x, as \rho(a \mid x)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the least total weight of a fractional edge cover of a graph F, as \rho(F)'
       - scope: A2/13-matrix-analysis
@@ -3817,6 +3815,8 @@ symbols:
         meaning: 'the density of Haar measure of SL(n, R) in the coordinates KAN, rho(a), the product of a_i/a_j over i < j'
       - scope: G17/03-growth
         meaning: 'the right translation of functions on a group, (\rho(g)f)(x) = f(xg)'
+      - scope: P7/02-decision-theory
+        meaning: 'the posterior loss of an action a given the data x, as \rho(a \mid x)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -4197,9 +4197,6 @@ symbols:
     concept: hessian-matrix
     volume: N2
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the entropy of X to the base D, equal to H(X)/\log D, as H_D(X)'
-        concept: shannon-entropy
       - scope: A6
         meaning: the k-th homology of a chain complex C
       - scope: G5
@@ -4216,6 +4213,9 @@ symbols:
         meaning: 'the all-pass filter with the pole p, as H_p(z)'
       - scope: A10
         meaning: 'the homology of degree i: of a chain complex as H_i(C), and of a group with values in a module'
+      - scope: P5/05-source-coding
+        meaning: 'the entropy of X to the base D, equal to H(X)/\log D, as H_D(X)'
+        concept: shannon-entropy
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -4954,8 +4954,6 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the interval of the numbers in [0, 1) whose digits start with the word u, as J(u)'
       - scope: C3/09-classical-iteration
         meaning: the matrix alpha D^(-1) L + alpha^(-1) D^(-1) U of a consistent ordering, as J(alpha)
       - scope: C3/05-singular-value-decomposition
@@ -4978,6 +4976,8 @@ symbols:
         meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
       - scope: N16/09-ornstein-theorem
         meaning: 'the set of the joinings of two measures, as J(\mu, \nu)'
+      - scope: P5/05-source-coding
+        meaning: 'the interval of the numbers in [0, 1) whose digits start with the word u, as J(u)'
       - scope: P7/03-unbiased-estimation
         meaning: 'the information of a prior density w, as J(w)'
   # D11 Olympiad Combinatorics, Chapter 9
@@ -5524,8 +5524,6 @@ symbols:
     concept: eulerian-number
     volume: D2
     local:
-      - scope: P7
-        meaning: 'the log-normalizer of an exponential family in natural form, as A(\eta)'
       - scope: F5/03-primitive-recursion
         meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
       - meaning: the number of integer points of x^2 + 2y^2 + 8z^2 = m, Tunnell's first count, as A(m)
@@ -5542,6 +5540,8 @@ symbols:
         meaning: the amplitude of a linear-phase filter, a real function whose size is the gain, as A(omega)
       - scope: D7/12-hypergraph-containers
         meaning: 'the vertices that are still open at the end of the algorithm for the independent set I, as A(I)'
+      - scope: P7
+        meaning: 'the log-normalizer of an exponential family in natural form, as A(\eta)'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -6506,8 +6506,6 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the sum of all counts of a model'
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
       - scope: C8/01-newton-two-body
@@ -6544,6 +6542,8 @@ symbols:
         meaning: 'a maximal torus of a compact Lie group'
       - scope: N12/10-schrodinger-operators
         meaning: the kinetic energy of an eigenvector psi, the square of the norm of grad psi
+      - scope: P5/05-source-coding
+        meaning: 'the sum of all counts of a model'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -6862,8 +6862,6 @@ symbols:
     concept: f-distribution
     volume: P2
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the sum of the chances of the letters before x, as F(x)'
       - scope: T3/12-riemann-hypothesis
         meaning: 'the pair correlation function of Montgomery for the zeros up to T, as F(\alpha, T)'
       - scope: G5
@@ -6886,6 +6884,8 @@ symbols:
         meaning: 'the path group of a graph of groups, as F(\mathcal{G})'
       - scope: P8/12-generic-chaining
         meaning: 'the mean supremum of a process over a set H, or a functional with the growth condition, as F(H)'
+      - scope: P5/05-source-coding
+        meaning: 'the sum of the chances of the letters before x, as F(x)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -6956,9 +6956,6 @@ symbols:
     concept: fisher-information
     volume: P2
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the piece [F(x), F(x) + p(x)) of the letter or text x in [0, 1), as I(x)'
-        concept: arithmetic-code
       - scope: P5/02-divergence-information
         meaning: 'the mutual information of X and Y in bits, as I(X; Y); I(X; Y \mid Z) is its mean under the condition Z, and I(p, W) is the information between input and output of the channel W for the input law p'
         concept: mutual-information
@@ -6992,6 +6989,9 @@ symbols:
         meaning: the oriented intersection number of a map f with a submanifold Z, or of two maps f and g, as I(f, Z) and I(f, g)
       - scope: T8/03-liouville-e-pi
         meaning: 'Hermite''s integral of e^(t-u) f(u) over the segment from 0 to t, as I(t)'
+      - scope: P5/05-source-coding
+        meaning: 'the piece [F(x), F(x) + p(x)) of the letter or text x in [0, 1), as I(x)'
+        concept: arithmetic-code
       - scope: P7
         meaning: 'the information matrix of a model with several parameters, as I(\theta)'
   - latex: 'I_n(.)'
@@ -9140,8 +9140,6 @@ symbols:
     concept: gmres-method
     volume: C3
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the count of the letter a in a model, as c_a'
       - scope: G9/08-cobordism
         meaning: 'the map c_M from a sphere to the Thom space that comes from a closed submanifold M'
       - meaning: the quantities c_4 and c_6 of a Weierstrass equation
@@ -9160,6 +9158,8 @@ symbols:
         meaning: 'the autocovariance of a wide-sense stationary sequence x, as c_x[k]'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the circumcentre of a bounded set Y of a complete CAT(0) space, as c_Y'
+      - scope: P5/05-source-coding
+        meaning: 'the count of the letter a in a model, as c_a'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -9195,8 +9195,6 @@ symbols:
     concept: preconditioner
     volume: C3
     local:
-      - scope: P7/02-decision-theory
-        meaning: 'the law of the data when the parameter is drawn from the prior'
       - scope: C8/01-newton-two-body
         meaning: the length of the angular momentum vector
       - scope: C8/04-small-oscillations
@@ -9227,6 +9225,8 @@ symbols:
         meaning: 'the centralizer of \mathfrak{a} in K'
       - scope: C9/03-symmetric-encryption
         meaning: 'the matrix of MixColumns in AES'
+      - scope: P7/02-decision-theory
+        meaning: 'the law of the data when the parameter is drawn from the prior'
       - scope: F14/04-hopf-algebras
         meaning: 'a monoid object, or a monoid'
   - latex: '\hat{A}'
@@ -9754,8 +9754,6 @@ symbols:
     concept: halting-set
     volume: F5
     local:
-      - scope: P7/01-models-sufficiency
-        meaning: 'the convex support of the statistic T of an exponential family'
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
       - scope: N7
@@ -9800,6 +9798,8 @@ symbols:
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{k}, for a Cartan involution'
       - scope: P8/11-applications
         meaning: 'a bound for the tails of the projections, or for the length, of a random vector X'
+      - scope: P7/01-models-sufficiency
+        meaning: 'the convex support of the statistic T of an exponential family'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -10640,8 +10640,6 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
-      - scope: P7/02-decision-theory
-        meaning: 'the smallest largest risk of all rules, the minimax value'
       - scope: P5/04-equipartition
         meaning: 'the varentropy V(p) of the law p'
         concept: varentropy
@@ -10663,6 +10661,8 @@ symbols:
         meaning: the Verschiebung of Witt vectors, the shift of the components by one place to the right
       - scope: S7/10-volume-of-boxes
         meaning: the volume of a solid
+      - scope: P7/02-decision-theory
+        meaning: 'the smallest largest risk of all rules, the minimax value'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -13074,96 +13074,6 @@ symbols:
         meaning: 'the ten triples in [6] without a sunflower with three petals'
       - scope: F14/05-braided-categories
         meaning: 'the braid category, with the elements of the braid groups as morphisms'
-  # C9 Cryptography, Chapter 2
-  - latex: 'Q_N'
-    macro: 'Q_N'
-    meaning: the set of the squares of the units modulo N
-    concept: quadratic-residue
-    volume: C9
-  - latex: 'F_k'
-    macro: 'F_k'
-    meaning: the keyed function F with the key k, a map from words of n bits to words of m bits
-    concept: pseudorandom-function
-    volume: C9
-    local:
-      - scope: C1/05-trigonometric-fft
-        meaning: 'the unscaled discrete Fourier transform sum_j f_j omega^(-jk) of the samples'
-  - latex: '\Phi_f'
-    macro: '\Phi_f'
-    meaning: the Feistel round (L, R) -> (R, L xor f(R)) with the round function f
-    concept: feistel-network
-    volume: C9
-  # C9 Cryptography, Chapter 10
-  - latex: '\lambda_i(.)'
-    meaning: 'the i-th successive minimum of a lattice, as \lambda_i(L)'
-    concept: shortest-vector-problem
-    volume: C9
-    local:
-      - scope: T8/09-subspace-theorem
-        meaning: 'the successive minima of $\Pi_c(Q)$ for $\mathbb{Z}^n$'
-  - latex: '\mathrm{SVP}_\gamma'
-    macro: '\mathrm{SVP}_\gamma'
-    meaning: 'the shortest vector problem with the approximation factor gamma'
-    concept: shortest-vector-problem
-    volume: C9
-  - latex: '\mathrm{GapSVP}_\gamma'
-    macro: '\mathrm{GapSVP}_\gamma'
-    meaning: 'the decision form of the shortest vector problem with the gap gamma'
-    concept: shortest-vector-problem
-    volume: C9
-  - latex: '\mathrm{SIVP}_\gamma'
-    macro: '\mathrm{SIVP}_\gamma'
-    meaning: 'the problem of finding n independent lattice vectors no longer than gamma lambda_n'
-    concept: shortest-vector-problem
-    volume: C9
-  - latex: '\mathrm{CVP}_\gamma'
-    macro: '\mathrm{CVP}_\gamma'
-    meaning: 'the closest vector problem with the approximation factor gamma'
-    concept: closest-vector-problem
-    volume: C9
-  - latex: '\mathrm{BDD}_d'
-    macro: '\mathrm{BDD}_d'
-    meaning: 'the bounded distance decoding problem with the distance d'
-    concept: bounded-distance-decoding-problem
-    volume: C9
-  - latex: 'b_i^*'
-    meaning: 'the i-th Gram-Schmidt vector of a basis b_1, ..., b_n of a lattice'
-    concept: lll-algorithm
-    volume: C9
-  - latex: '\Lambda_q^{\perp}(.)'
-    meaning: 'the lattice of the integer vectors z with Az = 0 mod q, as \Lambda_q^{\perp}(A)'
-    concept: short-integer-solution
-    volume: C9
-  - latex: '\mathrm{SIS}_{n, q, \beta, m}'
-    meaning: 'the short integer solution problem with the parameters n, q, beta and m'
-    concept: short-integer-solution
-    volume: C9
-  - latex: '\Lambda_q(.)'
-    meaning: 'the lattice of the integer vectors y with y = sA mod q for some s, as \Lambda_q(A)'
-    concept: learning-with-errors
-    volume: C9
-  - latex: '\mathrm{LWE}_{n, q, \chi, m}'
-    meaning: 'learning with errors with the dimension n, the modulus q, the error law chi and m samples'
-    concept: learning-with-errors
-    volume: C9
-  - latex: 'D_{L + c, s}'
-    meaning: 'the discrete Gaussian of width s on the coset L + c of a lattice'
-    concept: discrete-gaussian
-    volume: C9
-  - latex: '\eta_\varepsilon(.)'
-    meaning: 'the smoothing parameter of a lattice for epsilon, as \eta_\varepsilon(L)'
-    concept: smoothing-parameter
-    volume: C9
-  - latex: '\bar\Psi_\alpha'
-    macro: '\bar\Psi_\alpha'
-    meaning: 'the rounded normal law of width alpha q on Z_q, the errors of Regev''s theorem'
-    concept: worst-case-reduction
-    volume: C9
-  - latex: '\mathrm{DGS}_\varphi'
-    macro: '\mathrm{DGS}_\varphi'
-    meaning: 'the problem of sampling the discrete Gaussian D_(L, r) for r above phi(L)'
-    concept: worst-case-reduction
-    volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
@@ -13305,10 +13215,10 @@ symbols:
     concept: bounded-distance-decoding
     volume: D5
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the number of bits of the register of an arithmetic coder'
       - scope: S7/10-volume-of-boxes
         meaning: the width of a box
+      - scope: P5/05-source-coding
+        meaning: 'the number of bits of the register of an arithmetic coder'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -15559,7 +15469,7 @@ symbols:
       - scope: G17/08-property-t
         meaning: 'the cocycle of an affine isometric action, the image of 0 under \alpha(g), as b(g)'
       - scope: P6
-        meaning: 'the drift of a stochastic differential equation, as b(x) or b(t, x)'
+        meaning: 'the drift of a stochastic differential equation, written b(x) when it does not depend on t'
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
@@ -15812,14 +15722,14 @@ symbols:
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
     local:
-      - scope: P5/05-source-coding
-        meaning: 'the width register of an arithmetic coder, a whole number of w bits'
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{a}'
       - scope: F9/06-independence-of-ch
         meaning: 'the set of all rows of the generic table'
       - scope: N20/12-simons-cone-bernstein
         meaning: 'the second fundamental form of a hypersurface, as A(\sigma, \tau) for tangent vectors and as A_{ij} in the coordinates of the space'
+      - scope: P5/05-source-coding
+        meaning: 'the width register of an arithmetic coder, a whole number of w bits'
       - scope: F14/04-hopf-algebras
         meaning: 'an algebra; in Section 7 one of two elements with BA = q AB'
   - latex: 'g_t'
@@ -16770,15 +16680,6 @@ symbols:
     meaning: "the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end"
     concept: tfnp-class
     volume: D14
-  # F14 Monoidal Categories, Chapter 3
-  - latex: 'd_{.}(.)'
-    meaning: 'the value d_{v, w}(X) of a string diagram d from the bracketed word v to the bracketed word w, for an assignment X'
-    concept: string-diagram
-    volume: F14
-  - latex: '\sim_R'
-    meaning: 'the relation between two string diagrams that differ by interchange moves and by the equations in a set R'
-    concept: interchange-move
-    volume: F14
   # F14 Monoidal Categories, Chapter 2
   - latex: '\bar v'
     meaning: 'the plain word of a word v: the sequence of its letters, without brackets and units'
@@ -16890,77 +16791,6 @@ symbols:
   - latex: '\mathrm{UPATH}'
     meaning: the triples of an undirected graph and two vertices that a path joins
     concept: undirected-connectivity-problem
-    volume: D14
-  # D14 Computational Complexity, Chapter 6
-  - latex: '\mathrm{P/poly}'
-    meaning: the sets that circuits of polynomial size decide
-    concept: p-poly-class
-    volume: D14
-  - latex: '\mathrm{CVP}'
-    meaning: the pairs of a circuit C and a word x with C(x) = 1
-    concept: circuit-value-problem
-    volume: D14
-  - latex: 'L_k'
-    meaning: "Kannan's set for the exponent k"
-    volume: D14
-    local:
-      - scope: P4/02-countable-chains
-        meaning: 'the length of the k-th excursion'
-  - latex: '\mathrm{NC}^i'
-    meaning: the sets with log-space uniform circuits of depth O((log n)^i)
-    concept: nc-class
-    volume: D14
-  - latex: '\mathrm{NC}'
-    meaning: the union of the classes \mathrm{NC}^i for i >= 1
-    concept: nc-class
-    volume: D14
-  - latex: '\mathrm{AC}^i'
-    meaning: the sets with log-space uniform circuits of depth O((log n)^i), with gates for and and or with any number of nodes
-    concept: ac-zero-class
-    volume: D14
-  - latex: 'A_5'
-    meaning: the group of the 60 even permutations of five points
-    volume: D14
-
-  # D14 Computational Complexity, Chapter 7
-  - latex: '\operatorname{perm} .'
-    meaning: the permanent of a square matrix
-    concept: matrix-permanent
-    volume: D14
-  - latex: '\mathrm{\#P}'
-    meaning: the functions that count certificates of polynomial length
-    concept: sharp-p-class
-    volume: D14
-  - latex: '\mathrm{\#SAT}'
-    meaning: the number of satisfying assignments of a CNF
-    concept: sharp-p-complete
-    volume: D14
-  - latex: '\mathrm{\#3SAT}'
-    meaning: the number of satisfying assignments of a 3-CNF
-    concept: sharp-p-complete
-    volume: D14
-  - latex: '\mathrm{P}^{\mathrm{\#P}}'
-    meaning: the sets that a machine decides in polynomial time with an oracle for a function that counts certificates
-    concept: sharp-p-class
-    volume: D14
-  - latex: 'M_\varphi'
-    meaning: "Valiant's matrix for the formula \\varphi"
-    concept: valiant-permanent-theorem
-    volume: D14
-    local:
-      - scope: G9/07-handle-decompositions
-        meaning: the result of a surgery on M
-  - latex: '\mathrm{\oplus P}'
-    meaning: the sets on which a function that counts certificates is odd, and even outside
-    concept: parity-p-class
-    volume: D14
-  - latex: '\mathrm{BPP}^{\mathrm{\oplus P}}'
-    meaning: the sets that a machine with coins decides in polynomial time with an oracle in \mathrm{\oplus P} and an error of at most 1/3
-    concept: parity-p-class
-    volume: D14
-  - latex: 'g^{(i)}'
-    meaning: "Toda's polynomial g(t) = 4t^3 + 3t^4, applied i times"
-    concept: toda-theorem
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
@@ -17077,23 +16907,13 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
-  # T8 Diophantine Approximation, Chapter 10
-  - latex: 'M_S'
-    meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
-    concept: place-of-number-field
-    volume: T8
-  - latex: 'A_N(., .)'
-    meaning: 'the form of degree N in a and b that multiplies a^{2N+1} in the identity of Thue between the powers a^{2N+1}, b^{2N+1} and (a+b)^{2N+1}; B_N and C_N multiply the other two powers'
-    concept: hypergeometric-method
-    volume: T8
-  # T8 Diophantine Approximation, Chapter 11
-  - latex: '\mathrm{Bad}'
-    meaning: 'the set of the badly approximable real numbers'
-    concept: schmidt-game
-    volume: T8
-  - latex: '\mathrm{Bad}(., .)'
-    meaning: 'the set of the badly approximable pairs with the weights i and j, as \mathrm{Bad}(i, j)'
-    volume: T8
+  # P6 Stochastic Calculus, Chapter 5
+  - latex: 'X^x_t'
+    meaning: 'the solution of a stochastic differential equation at the time t from the start x'
+    volume: P6
+  - latex: 'X^h_t'
+    meaning: 'the scheme of Euler and Maruyama with the step h at the time t'
+    volume: P6
   # P5 Information Theory, Chapter 3
   - latex: 'X_S'
     meaning: 'the list of the variables X_i with the index i in the set S'
@@ -17107,10 +16927,6 @@ symbols:
   # P5 Information Theory, Chapter 4
   - latex: 'Q^{-1}(.)'
     meaning: 'the number that a standard normal variable exceeds with the chance \delta, as Q^{-1}(\delta)'
-    volume: P5
-  # P5 Information Theory, Chapter 6
-  - latex: '\eta_{.}(.)'
-    meaning: 'the loss for each letter against models of order $k$'
     volume: P5
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'
@@ -17229,6 +17045,196 @@ symbols:
       - scope: N23
         meaning: 'the Pochhammer symbol a(a + 1)...(a + n - 1), as (a)_n'
         concept: pochhammer-symbol
+  # C9 Cryptography, Chapter 2
+  - latex: 'Q_N'
+    macro: 'Q_N'
+    meaning: the set of the squares of the units modulo N
+    concept: quadratic-residue
+    volume: C9
+  - latex: 'F_k'
+    macro: 'F_k'
+    meaning: the keyed function F with the key k, a map from words of n bits to words of m bits
+    concept: pseudorandom-function
+    volume: C9
+    local:
+      - scope: C1/05-trigonometric-fft
+        meaning: 'the unscaled discrete Fourier transform sum_j f_j omega^(-jk) of the samples'
+  - latex: '\Phi_f'
+    macro: '\Phi_f'
+    meaning: the Feistel round (L, R) -> (R, L xor f(R)) with the round function f
+    concept: feistel-network
+    volume: C9
+  # C9 Cryptography, Chapter 10
+  - latex: '\lambda_i(.)'
+    meaning: 'the i-th successive minimum of a lattice, as \lambda_i(L)'
+    concept: shortest-vector-problem
+    volume: C9
+    local:
+      - scope: T8/09-subspace-theorem
+        meaning: 'the successive minima of $\Pi_c(Q)$ for $\mathbb{Z}^n$'
+  - latex: '\mathrm{SVP}_\gamma'
+    macro: '\mathrm{SVP}_\gamma'
+    meaning: 'the shortest vector problem with the approximation factor gamma'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{GapSVP}_\gamma'
+    macro: '\mathrm{GapSVP}_\gamma'
+    meaning: 'the decision form of the shortest vector problem with the gap gamma'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{SIVP}_\gamma'
+    macro: '\mathrm{SIVP}_\gamma'
+    meaning: 'the problem of finding n independent lattice vectors no longer than gamma lambda_n'
+    concept: shortest-vector-problem
+    volume: C9
+  - latex: '\mathrm{CVP}_\gamma'
+    macro: '\mathrm{CVP}_\gamma'
+    meaning: 'the closest vector problem with the approximation factor gamma'
+    concept: closest-vector-problem
+    volume: C9
+  - latex: '\mathrm{BDD}_d'
+    macro: '\mathrm{BDD}_d'
+    meaning: 'the bounded distance decoding problem with the distance d'
+    concept: bounded-distance-decoding-problem
+    volume: C9
+  - latex: 'b_i^*'
+    meaning: 'the i-th Gram-Schmidt vector of a basis b_1, ..., b_n of a lattice'
+    concept: lll-algorithm
+    volume: C9
+  - latex: '\Lambda_q^{\perp}(.)'
+    meaning: 'the lattice of the integer vectors z with Az = 0 mod q, as \Lambda_q^{\perp}(A)'
+    concept: short-integer-solution
+    volume: C9
+  - latex: '\mathrm{SIS}_{n, q, \beta, m}'
+    meaning: 'the short integer solution problem with the parameters n, q, beta and m'
+    concept: short-integer-solution
+    volume: C9
+  - latex: '\Lambda_q(.)'
+    meaning: 'the lattice of the integer vectors y with y = sA mod q for some s, as \Lambda_q(A)'
+    concept: learning-with-errors
+    volume: C9
+  - latex: '\mathrm{LWE}_{n, q, \chi, m}'
+    meaning: 'learning with errors with the dimension n, the modulus q, the error law chi and m samples'
+    concept: learning-with-errors
+    volume: C9
+  - latex: 'D_{L + c, s}'
+    meaning: 'the discrete Gaussian of width s on the coset L + c of a lattice'
+    concept: discrete-gaussian
+    volume: C9
+  - latex: '\eta_\varepsilon(.)'
+    meaning: 'the smoothing parameter of a lattice for epsilon, as \eta_\varepsilon(L)'
+    concept: smoothing-parameter
+    volume: C9
+  - latex: '\bar\Psi_\alpha'
+    macro: '\bar\Psi_\alpha'
+    meaning: 'the rounded normal law of width alpha q on Z_q, the errors of Regev''s theorem'
+    concept: worst-case-reduction
+    volume: C9
+  - latex: '\mathrm{DGS}_\varphi'
+    macro: '\mathrm{DGS}_\varphi'
+    meaning: 'the problem of sampling the discrete Gaussian D_(L, r) for r above phi(L)'
+    concept: worst-case-reduction
+    volume: C9
+  # F14 Monoidal Categories, Chapter 3
+  - latex: 'd_{.}(.)'
+    meaning: 'the value d_{v, w}(X) of a string diagram d from the bracketed word v to the bracketed word w, for an assignment X'
+    concept: string-diagram
+    volume: F14
+  - latex: '\sim_R'
+    meaning: 'the relation between two string diagrams that differ by interchange moves and by the equations in a set R'
+    concept: interchange-move
+    volume: F14
+  # D14 Computational Complexity, Chapter 6
+  - latex: '\mathrm{P/poly}'
+    meaning: the sets that circuits of polynomial size decide
+    concept: p-poly-class
+    volume: D14
+  - latex: '\mathrm{CVP}'
+    meaning: the pairs of a circuit C and a word x with C(x) = 1
+    concept: circuit-value-problem
+    volume: D14
+  - latex: 'L_k'
+    meaning: "Kannan's set for the exponent k"
+    volume: D14
+    local:
+      - scope: P4/02-countable-chains
+        meaning: 'the length of the k-th excursion'
+  - latex: '\mathrm{NC}^i'
+    meaning: the sets with log-space uniform circuits of depth O((log n)^i)
+    concept: nc-class
+    volume: D14
+  - latex: '\mathrm{NC}'
+    meaning: the union of the classes \mathrm{NC}^i for i >= 1
+    concept: nc-class
+    volume: D14
+  - latex: '\mathrm{AC}^i'
+    meaning: the sets with log-space uniform circuits of depth O((log n)^i), with gates for and and or with any number of nodes
+    concept: ac-zero-class
+    volume: D14
+  - latex: 'A_5'
+    meaning: the group of the 60 even permutations of five points
+    volume: D14
+  # D14 Computational Complexity, Chapter 7
+  - latex: '\operatorname{perm} .'
+    meaning: the permanent of a square matrix
+    concept: matrix-permanent
+    volume: D14
+  - latex: '\mathrm{\#P}'
+    meaning: the functions that count certificates of polynomial length
+    concept: sharp-p-class
+    volume: D14
+  - latex: '\mathrm{\#SAT}'
+    meaning: the number of satisfying assignments of a CNF
+    concept: sharp-p-complete
+    volume: D14
+  - latex: '\mathrm{\#3SAT}'
+    meaning: the number of satisfying assignments of a 3-CNF
+    concept: sharp-p-complete
+    volume: D14
+  - latex: '\mathrm{P}^{\mathrm{\#P}}'
+    meaning: the sets that a machine decides in polynomial time with an oracle for a function that counts certificates
+    concept: sharp-p-class
+    volume: D14
+  - latex: 'M_\varphi'
+    meaning: "Valiant's matrix for the formula \\varphi"
+    concept: valiant-permanent-theorem
+    volume: D14
+    local:
+      - scope: G9/07-handle-decompositions
+        meaning: the result of a surgery on M
+  - latex: '\mathrm{\oplus P}'
+    meaning: the sets on which a function that counts certificates is odd, and even outside
+    concept: parity-p-class
+    volume: D14
+  - latex: '\mathrm{BPP}^{\mathrm{\oplus P}}'
+    meaning: the sets that a machine with coins decides in polynomial time with an oracle in \mathrm{\oplus P} and an error of at most 1/3
+    concept: parity-p-class
+    volume: D14
+  - latex: 'g^{(i)}'
+    meaning: "Toda's polynomial g(t) = 4t^3 + 3t^4, applied i times"
+    concept: toda-theorem
+    volume: D14
+  # T8 Diophantine Approximation, Chapter 10
+  - latex: 'M_S'
+    meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
+    concept: place-of-number-field
+    volume: T8
+  - latex: 'A_N(., .)'
+    meaning: 'the form of degree N in a and b that multiplies a^{2N+1} in the identity of Thue between the powers a^{2N+1}, b^{2N+1} and (a+b)^{2N+1}; B_N and C_N multiply the other two powers'
+    concept: hypergeometric-method
+    volume: T8
+  # T8 Diophantine Approximation, Chapter 11
+  - latex: '\mathrm{Bad}'
+    meaning: 'the set of the badly approximable real numbers'
+    concept: schmidt-game
+    volume: T8
+  - latex: '\mathrm{Bad}(., .)'
+    meaning: 'the set of the badly approximable pairs with the weights i and j, as \mathrm{Bad}(i, j)'
+    volume: T8
+  # P5 Information Theory, Chapter 6
+  - latex: '\eta_{.}(.)'
+    meaning: 'the loss for each letter against models of order $k$'
+    volume: P5
   # F9 Forcing, Chapter 12
   - latex: '\mathcal{U}'
     meaning: a universe of types, whose members are the index types of trees
