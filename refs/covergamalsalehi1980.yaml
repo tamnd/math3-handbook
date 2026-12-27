@@ -1,0 +1,12 @@
+key: covergamalsalehi1980
+type: article
+authors: [Thomas M. Cover, Abbas El Gamal, Masoud Salehi]
+title: Multiple access channels with arbitrarily correlated sources
+journal: IEEE Transactions on Information Theory
+volume: 26
+number: 6
+year: 1980
+pages: 648-657
+doi: 10.1109/tit.1980.1056273
+open: false
+note: Shows with an example that for two senders with dependent sources compression and protection cannot be planned apart without a loss.

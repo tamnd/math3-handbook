@@ -1,0 +1,13 @@
+key: hayashi2009
+type: article
+authors: [Masahito Hayashi]
+title: Information spectrum approach to second-order coding rate in channel coding
+journal: IEEE Transactions on Information Theory
+volume: 55
+number: 11
+year: 2009
+pages: 4947-4966
+doi: 10.1109/tit.2009.2030478
+arxiv: "0801.2242"
+open: true
+note: Gives the term of the order of the square root of the length, with Strassen's result for finite alphabets, and extends it to channels with a cost and to Gaussian noise.

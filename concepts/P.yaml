@@ -4974,6 +4974,78 @@
     vi: []
   home: P5/08-fano-converse/07-cnvs-minimax
   prerequisites: [fano-inequality]
+- id: jointly-typical-sequences
+  term:
+    en: jointly typical sequences
+    vi: các dãy điển hình đồng thời
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/02-ccth-joint
+  prerequisites: [typical-set, mutual-information]
+- id: random-coding
+  term:
+    en: random coding
+    vi: mã hóa ngẫu nhiên
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/03-ccth-coding
+  prerequisites: [channel-code, achievable-rate, jointly-typical-sequences]
+- id: expurgation-code
+  term:
+    en: expurgation of a code
+    vi: phép loại bỏ từ mã xấu
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/03-ccth-coding
+  prerequisites: [maximal-error-code]
+- id: information-density
+  term:
+    en: information density
+    vi: mật độ thông tin
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/04-ccth-one-shot
+  prerequisites: [mutual-information, discrete-memoryless-channel]
+- id: channel-dispersion
+  term:
+    en: channel dispersion
+    vi: độ phân tán của kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/04-ccth-one-shot
+  prerequisites: [information-density, channel-capacity]
+- id: random-coding-exponent
+  term:
+    en: random coding exponent
+    vi: số mũ của mã hóa ngẫu nhiên
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/05-ccth-exponent
+  prerequisites: [random-coding, channel-capacity]
+- id: channel-polarization
+  term:
+    en: channel polarization
+    vi: sự phân cực kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/07-ccth-polar
+  prerequisites: [discrete-memoryless-channel, channel-capacity]
+- id: source-channel-separation
+  term:
+    en: source-channel separation
+    vi: sự tách mã nguồn và mã kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/09-channel-coding/08-ccth-separation
+  prerequisites: [random-coding, entropy-rate]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process

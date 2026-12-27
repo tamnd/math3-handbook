@@ -346,6 +346,9 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: P5/09-channel-coding
+        meaning: 'Gallager''s function E_0(\rho, p), and the random coding exponent E_r(R)'
+        concept: random-coding-exponent
       - meaning: the eigenspace E_\lambda(A) of a matrix A for its eigenvalue \lambda
         scope: A1/08-eigenvalues
       - scope: N24/01-volterra-equations
@@ -1643,6 +1646,8 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - scope: P5/09-channel-coding
+        meaning: 'the entropy rate of a stationary source, as \overline H'
       - scope: P5/04-equipartition
         meaning: 'the entropy rate of a stationary source, as \overline H'
         concept: entropy-rate
@@ -3259,6 +3264,9 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: P5/09-channel-coding
+        meaning: 'the variance of the information density for the input law p, as V(p, W)'
+        concept: channel-dispersion
       - scope: P5/04-equipartition
         meaning: 'the varentropy of the law p, the variance of log 1/p(X), as V(p)'
         concept: varentropy
@@ -3530,6 +3538,9 @@ symbols:
     concept: trapezoidal-rule
     volume: N1
     local:
+      - scope: P5/09-channel-coding
+        meaning: 'the polar transform of a word u of 2^n bits, as T_n(u)'
+        concept: channel-polarization
       - scope: D3/08-turan
         meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
       - scope: T4/09-isogenies
@@ -9287,6 +9298,9 @@ symbols:
     concept: index-of-map
     volume: A6
     local:
+      - scope: P5/09-channel-coding
+        meaning: 'the information density log W(y | x) / q(y) of an input x and an output y, as i(x; y)'
+        concept: information-density
       - scope: P5/08-fano-converse
         meaning: 'the logarithm of W(y | x) / q^*(y) for an input x and an output y, as i(x; y)'
       - scope: P5/03-entropy-inequalities
@@ -10925,6 +10939,9 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P5/09-channel-coding
+        meaning: 'the dispersion of a channel, the least variance of the information density over the best input laws'
+        concept: channel-dispersion
       - scope: P5/08-fano-converse
         meaning: 'the largest variance of i(x; Y) over the inputs x of a channel'
       - scope: P7/05-m-estimators
@@ -15792,6 +15809,10 @@ symbols:
     meaning: 'the centralizer of a subset S in a group G, as Z_G(S)'
     concept: centralizer
     volume: G12
+    local:
+      - scope: P5/09-channel-coding
+        meaning: 'the chance that the place i of a polar code of length 2^n is lost, as Z_n(i)'
+        concept: channel-polarization
   - latex: 'V_{.}(.)'
     meaning: 'the Stiefel manifold of the k-tuples of orthonormal vectors in F^n, as V_k(F^n)'
     concept: stiefel-manifold
@@ -17544,6 +17565,14 @@ symbols:
   - latex: 'D_m'
     meaning: 'the set of the output words that a decoder turns into the message m'
     concept: channel-code
+    volume: P5
+  # P5 Information Theory, Chapter 9
+  - latex: 'A_\varepsilon^n'
+    meaning: 'the set of the jointly typical pairs of words of length n with the distance \varepsilon'
+    concept: jointly-typical-sequences
+    volume: P5
+  - latex: 'M^*(.)'
+    meaning: 'the largest size of a code of length n with an average error of at most \delta, as M^*(n, \delta)'
     volume: P5
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'
