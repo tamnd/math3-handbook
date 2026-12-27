@@ -34,7 +34,7 @@ In particular the regular points are dense in $A$.
 :::
 
 ::: example ex:aset-cone (The cone, counted four times)
-Let $A \subseteq \mathbb{C}^3$ be the cone $xy = z^2$, and look at the point $0$.
+Let $A \subseteq \mathbb{C}^3$ be the cone $xy = z^2$, and look at the point $0$. We count its dimension in four ways (@fig:aset-dimension).
 
 1. The polynomial $z^2 - xy$ is irreducible, since $xy$ is no square. So $\mathcal{I}(A_0) = (z^2 - xy)$ by @thm:aset-hypersurface. By @prop:hsam-hypersurface the ring has the dimension $3 - 1 = 2$.
 2. The projection to the $(x, y)$-plane has two sheets, $z = \pm\sqrt{xy}$. The discriminant is $4xy$. Two coordinates are free.
@@ -43,7 +43,7 @@ Let $A \subseteq \mathbb{C}^3$ be the cone $xy = z^2$, and look at the point $0$
 :::
 
 ::: figure fig:aset-dimension {fig=n15-aset-dimension width=1.0 panels=4}
-The four numbers of @ex:aset-cone for the cone $xy = z^2$ at $0$: a chain of prime ideals in the ring, two sheets over the plane, a regular point with its tangent plane, and two equations that leave only $0$.
+The four numbers of @ex:aset-cone for the cone $xy = z^2$ at $0$. Panel (a) is a chain of prime ideals in the ring, and (b) shows two sheets over the plane. Panel (c) has a regular point with its tangent plane, and (d) has two equations that leave only $0$.
 :::
 
 The dimension can depend on the point, but not in all ways.

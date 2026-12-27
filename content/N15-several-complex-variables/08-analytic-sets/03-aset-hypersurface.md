@@ -43,7 +43,7 @@ At a point $(0, 0, c)$ with $c \ne 0$ there is a holomorphic root $s(z)$ of $z$,
 $$ f = (x - s(z)y)(x + s(z)y) . $$ {#eq:aset-umbrella}
 Both factors have a derivative that is not $0$. So $A$ has two components at this point, both regular, and they meet in the $z$-axis. For real $c > 0$ we see them on the right of @fig:aset-three. For $c < 0$ the root $s(c)$ is imaginary, and the two components have only the axis as real points. The complex set looks the same at all points with $c \ne 0$.
 
-At $0$ the set is irreducible, although it has two components at points as near as we like. When $z$ goes once around $0$, the root $s(z)$ changes its sign, and the two sheets change places.
+At $0$ the set is irreducible, although it has two components at points as near as we like. When $z$ goes once around $0$, the root $s(z)$ changes its sign, and the two sheets change places. @fig:aset-sheets shows the set for three real values of $z$.
 :::
 
 ::: figure fig:aset-sheets {fig=n15-aset-sheets width=1.0 panels=3}
@@ -58,7 +58,7 @@ An injective function of one variable has a derivative without zeros. For real f
 Let $\Omega \subseteq \mathbb{C}^n$ be open, and let $F : \Omega \to \mathbb{C}^n$ be holomorphic and injective. Then $\det F'(z) \ne 0$ for all $z \in \Omega$. The image $F(\Omega)$ is open, and $F : \Omega \to F(\Omega)$ is biholomorphic.
 :::
 
-The plan: induction on $n$ shows that the matrix $F'(a)$ is $0$ or invertible. If the determinant had zeros, then $F' = 0$ on a set of dimension $n - 1$, and $F$ would be constant there.
+The plan: induction on $n$ shows that the matrix $F'(a)$ is $0$ or invertible. If the determinant had zeros, then $F' = 0$ on a set of dimension $n - 1$, and $F$ would be constant there. @fig:aset-injective shows the first step for $n = 2$.
 
 ::: figure fig:aset-injective {fig=n15-aset-injective width=1.0 panels=2}
 The first step of the proof for $n = 2$. In the new coordinates $F$ is $(\zeta_1, \zeta_2) \mapsto (\zeta_1, H(\zeta_1, \zeta_2))$. It takes each vertical line to itself, and it is injective on each of them. The picture has $H = \zeta_2 + \frac12\zeta_1 + \frac12\zeta_1\zeta_2$.

@@ -13,7 +13,7 @@ We divide by them, first in $z_3$ and then in $z_2$. So each germ is modulo $I$ 
 $$ a(t^3) + b(t^3) \, t^4 + c(t^3) \, t^5 = 0 . $$
 The exponents in the three terms have different remainders modulo 3, so $a = b = c = 0$. Hence $\mathfrak{p} = I$.
 
-Now look at the curve from the $z_1$-axis. Over $z_1 \ne 0$ there are three points, one for each root $t$ of $t^3 = z_1$. The coordinate $z_2 = t^4$ has different values at the three points. So $z_2$ is a root of $W_2(z_1, \cdot)$, and it determines the point: $z_3 = z_2^2/z_1$.
+Now look at the curve from the $z_1$-axis, as in @fig:aset-cover. Over $z_1 \ne 0$ there are three points, one for each root $t$ of $t^3 = z_1$. The coordinate $z_2 = t^4$ has different values at the three points. So $z_2$ is a root of $W_2(z_1, \cdot)$, and it determines the point: $z_3 = z_2^2/z_1$.
 :::
 
 ::: figure fig:aset-cover {fig=n15-aset-cover width=1.0 panels=2}
@@ -60,7 +60,7 @@ It is a connected complex submanifold of dimension $d$. Each point of $P'_\delta
 4. Let $g \in \mathcal{O}(P')$, not identically $0$. The part of $A_\delta$ over the points with $g(z') \ne 0$ is connected and dense in $A \cap P$ too.
 :::
 
-This is the **local parametrization theorem**. The number $k$ is the *number of sheets*. Part 2 says that $A_\delta \to P'_\delta$ is a [[covering-map|covering map]] with $k$ sheets. For $d = n$ we have $\mathfrak{p} = 0$, and $A$ is a neighborhood of $0$. Then we take $A_\delta = P$, $\delta = 1$ and $k = 1$.
+This is the **local parametrization theorem**. The number $k$ is the *number of sheets*. Part 2 says that $A_\delta \to P'_\delta$ is a covering map with $k$ sheets. For $d = n$ we have $\mathfrak{p} = 0$, and $A$ is a neighborhood of $0$. Then we take $A_\delta = P$, $\delta = 1$ and $k = 1$.
 
 The plan of the proof: over $P'_\delta$ the equations @eq:aset-sheets imply all others, since $\delta^Nf$ is a combination of them for each $f \in \mathfrak{p}$. If $A_\delta$ had two parts, the polynomial $W_{d + 1}$ would be a product. For the density we consider a point of $A$ that is no limit of points of $A_\delta$. A linear form separates it from these limits and gives a function in $\mathfrak{p}$ that is not $0$ at the point.
 

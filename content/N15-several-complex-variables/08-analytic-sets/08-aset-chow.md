@@ -57,7 +57,7 @@ By @thm:aset-finite $p(B)$ is analytic in $E$ of pure dimension $e$. So it conta
 
 ## Chow's theorem
 
-A point of the [[projective-space|projective space]] $\mathbb{P}^n$ is a class $[z_0 : \dots : z_n]$ of vectors $z \in \mathbb{C}^{n + 1} \setminus \{0\}$ up to factors in $\mathbb{C}^* = \mathbb{C} \setminus \{0\}$. The points with $z_i \ne 0$ form a copy of $\mathbb{C}^n$ with the coordinates $z_j/z_i$, $j \ne i$. A subset $V \subseteq \mathbb{P}^n$ is an *analytic set* if its part in each of these $n + 1$ copies is analytic there. The *cone* of $V$ is
+A point of the projective space $\mathbb{P}^n$ is a class $[z_0 : \dots : z_n]$ of vectors $z \in \mathbb{C}^{n + 1} \setminus \{0\}$ up to factors in $\mathbb{C}^* = \mathbb{C} \setminus \{0\}$. The points with $z_i \ne 0$ form a copy of $\mathbb{C}^n$ with the coordinates $z_j/z_i$, $j \ne i$. A subset $V \subseteq \mathbb{P}^n$ is an *analytic set* if its part in each of these $n + 1$ copies is analytic there. The *cone* of $V$ is
 
 $$ C(V) = \{z \in \mathbb{C}^{n + 1} \setminus \{0\} : [z] \in V\} . $$ {#eq:aset-cone}
 
@@ -69,7 +69,7 @@ A homogeneous polynomial $p(z_0, \dots, z_n)$ vanishes on whole classes. So fini
 Each analytic set $V \subseteq \mathbb{P}^n$ is the set of common zeros of finitely many homogeneous polynomials.
 :::
 
-The plan of the proof: a cone of dimension $e$ is projected to $\mathbb{C}^e$ along coordinates in which the projection is proper. One more linear coordinate gives a monic equation. Its coefficients are homogeneous and holomorphic, so they are polynomials. All these equations together have no other zeros.
+The plan of the proof: a cone of dimension $e$ is projected to $\mathbb{C}^e$ along coordinates in which the projection is proper. For a curve in the plane this is the projection from a point (@fig:aset-projection). One more linear coordinate gives a monic equation. Its coefficients are homogeneous and holomorphic, so they are polynomials. All these equations together have no other zeros.
 
 ::: figure fig:aset-projection {fig=n15-aset-projection width=0.9}
 A projection from a point $q$ that is not on the curve $V$. Each line through $q$ meets $V$ in finitely many points, here in two. The two values of a coordinate on the line are the zeros of a polynomial of degree 2, and its coefficients depend on the line.

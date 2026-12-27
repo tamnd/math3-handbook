@@ -8,7 +8,7 @@ So far we looked at one point. Now let $A$ be an analytic set in an open set $\O
 Let $A$ be the curve $w^2 = z^2 + z^3$ in $\mathbb{C}^2$. Its points are $z = t^2 - 1$, $w = t(t^2 - 1)$ with $t \in \mathbb{C}$. The parameters $t = 1$ and $t = -1$ give $0$, and all other points have one parameter $t = w/z$. Let $B_R$ be the ball $|z|^2 + |w|^2 < R^2$. The point with the parameter $t$ is in $B_R$ exactly if
 $$ \varphi(t) = |t^2 - 1|^2 (1 + |t|^2) < R^2 . $$ {#eq:aset-ball}
 
-*For $R \le 1$ the set $A \cap B_R$ is reducible.* On the imaginary axis $t = is$ we have $\varphi = (1 + s^2)^3 \ge 1$. So the axis cuts the set $\varphi < R^2$ into two open parts, one around $1$ and one around $-1$. Each part gives a piece of $A \cap B_R$. The two pieces meet only in $0$, and near $0$ they are the two branches of @ex:wprp-split.
+*For $R \le 1$ the set $A \cap B_R$ is reducible.* On the imaginary axis $t = is$ we have $\varphi = (1 + s^2)^3 \ge 1$. So the axis cuts the set $\varphi < R^2$ into two open parts, one around $1$ and one around $-1$ (@fig:aset-components). Each part gives a piece of $A \cap B_R$. The two pieces meet only in $0$, and near $0$ they are the two branches of @ex:wprp-split.
 
 *For $R > 1$ it is irreducible.* On the segment from $-1$ to $1$ we have $\varphi(t) = (1 - t^2)(1 - t^4) \le 1$. So $1$ and $-1$ are in one connected component of $\{\varphi < R^2\}$. There are no other components: $\varphi$ has a minimum on each component, since $\varphi \to \infty$ for $t \to \infty$. At this point $\partial \log \varphi/\partial t = 0$ or $\varphi = 0$. For $\varphi \ne 0$ the first equation is
 $$ \frac{2t}{t^2 - 1} + \frac{\bar t}{1 + |t|^2} = 0 , \qquad \text{that is,} \qquad t \, (2 + 3|t|^2) = \bar t . $$

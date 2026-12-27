@@ -33,7 +33,7 @@ Here analytic means analytic in each of the coordinate charts, as for $\mathbb{P
 ::: example ex:aset-image (An image that is not analytic)
 Let $F(z, w) = (z, zw)$ on $\mathbb{C}^2$. The image contains each $(x, y)$ with $x \ne 0$, namely $F(x, y/x)$, and it contains $0$. So
 $$ F(\mathbb{C}^2) = \{(x, y) : x \ne 0\} \cup \{(0, 0)\} . $$ {#eq:aset-bad-image}
-This set is not closed, so it is not analytic. The map is not proper: the fiber over $0$ is the whole line $z = 0$. If we make the line compact, the defect disappears. Let $X$ be the set of all $((x, y), [s : t]) \in \mathbb{C}^2 \times \mathbb{P}^1$ with $xt = ys$, the *blow-up* of $\mathbb{C}^2$ at $0$. The projection $X \to \mathbb{C}^2$ is proper, since $\mathbb{P}^1$ is compact. Its image is $\mathbb{C}^2$. The map $F$ is this projection on the part $s \ne 0$, with $z = x$ and $w = t/s$. The missing points $(0, y)$ with $y \ne 0$ come from the one point $s = 0$ of $\mathbb{P}^1$.
+This set is not closed (@fig:aset-image), so it is not analytic. The map is not proper: the fiber over $0$ is the whole line $z = 0$. If we make the line compact, the defect disappears. Let $X$ be the set of all $((x, y), [s : t]) \in \mathbb{C}^2 \times \mathbb{P}^1$ with $xt = ys$, the *blow-up* of $\mathbb{C}^2$ at $0$. The projection $X \to \mathbb{C}^2$ is proper, since $\mathbb{P}^1$ is compact. Its image is $\mathbb{C}^2$. The map $F$ is this projection on the part $s \ne 0$, with $z = x$ and $w = t/s$. The missing points $(0, y)$ with $y \ne 0$ come from the one point $s = 0$ of $\mathbb{P}^1$.
 :::
 
 ::: figure fig:aset-image {fig=n15-aset-image width=1.0 panels=2}

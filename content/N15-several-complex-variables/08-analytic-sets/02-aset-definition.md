@@ -57,7 +57,7 @@ Let $A_x$ be a germ of an analytic set that is not empty.
 2. *Existence.* Suppose that $A_x$ is not a finite union of irreducible germs. Then it is reducible, $A_x = B_x \cup C_x$, and one of the parts is not such a union, and it is smaller. We repeat this and get an infinite sequence of germs, each smaller than the one before. Their ideals form an infinite increasing sequence of ideals, and @thm:wprp-noetherian excludes this. In a finite union we leave out each germ that is in another one. *Uniqueness.* Let $A_x = B^1 \cup \dots \cup B^r$ be a second such union. Then $A^i$ is the union of the germs $A^i \cap B^j$, so $A^i \subseteq B^j$ for some $j$. In the same way $B^j \subseteq A^l$ for some $l$. So $A^i \subseteq A^l$, hence $l = i$ and $A^i = B^j$.
 :::
 
-The $A^i$ are the *irreducible components* of $A_x$.
+The $A^i$ are the *irreducible components* of $A_x$. They depend on the point $x$, as @fig:aset-germs shows.
 
 ::: figure fig:aset-germs {fig=n15-aset-germs width=1.0 panels=2}
 The real points of $(w^2 - z^3)(z - 1) = 0$ and three small discs around points of the set. The germs at the three points are different: a cusp, a cross and a piece of a smooth curve.
