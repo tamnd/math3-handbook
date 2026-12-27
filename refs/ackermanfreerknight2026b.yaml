@@ -1,0 +1,11 @@
+key: ackermanfreerknight2026b
+type: report
+authors: [Nathanael L. Ackerman, Cameron E. Freer, Robin W. Knight]
+title: "A counterexample to Vaught's Conjecture for L_{ω1,ω}"
+series: "arXiv:2610.15217"
+publisher: arXiv
+year: 2026
+url: https://arxiv.org/abs/2610.15217
+doi: 10.48550/arXiv.2610.15217
+open: true
+note: Preprint of October 10, 2026. Claims a sentence of the infinitary logic L_{ω1,ω} with exactly aleph one countable models and no perfect set of nonisomorphic countable models, with a proof formally checked in Lean. Not refereed. We read only the abstract.
