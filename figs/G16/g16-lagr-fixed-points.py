@@ -103,7 +103,7 @@ def contour(level, n=72):
 
 
 ALT = ("Two squares with the same marks: a dot at each of the four corners, two small circles on the diagonal, and"
-       " small squares at the center and at the middle of each side. In the left square three straight lines join "
+       " small squares at the center and at the middle of each side. In the left square straight lines join "
        "the small squares, and gray curves run around the corner dots and around the two circles. In the right "
        "square there are many short blue arrows. They are short near the marks, longer between them, and turn "
        "around the two circles.")

@@ -25,7 +25,7 @@ OX = 5.0
 FILL = tint("accent", 0.8)
 
 
-@figure("s12-cone-profile", size=(WIDE, 1.7), alt="(a) A quarter of a disc of radius r beside a vertical axis, with a horizontal line at the height z from the axis to the curve, and the right triangle with the sides z, the line and the radius r. (b) A square r by r beside the axis with a triangle taken away under the diagonal from the bottom of the axis, and a horizontal line at the height z from the diagonal to the right side.")
+@figure("s12-cone-profile", size=(WIDE, 1.7), alt="(a) A quarter of a disc of radius r beside a vertical axis, with a horizontal line at the height z from the axis to the curve, and the right triangle with the sides z, the line and the radius r. (b) A square r by r beside the axis with the triangle above the diagonal from the bottom of the axis taken away, and a horizontal line at the height z from the diagonal to the right side.")
 def profile(c):
     a = np.linspace(0, math.pi / 2, 60)
     c.polygon([(0.0, 0.0)] + [(R * math.cos(t), R * math.sin(t)) for t in a], fill=FILL, width=0.8)

@@ -25,6 +25,8 @@ def diagonal(c):
         for y in (0, 1):
             square(c, x, y, 1, fill="white")
     c.polygon(TILT, fill=MID, color="accent", width=1.0)
+    c.segment((1, 0), (1, 2), color="ink", width=0.5)
+    c.segment((0, 1), (2, 1), color="ink", width=0.5)
     c.label((1, 1), "2", pos="center", size="large", halo=True)
     c.label((0.5, 0.5), "d", pos="below left", color="accent", gap=1)
     c.label((0.5, 0), "1", pos="below")

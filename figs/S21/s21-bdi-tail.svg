@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.44pt" height="143.57pt" viewBox="0 0 297.44 143.57">
 <!-- figure s21-bdi-tail from figs/S21/s21-bdi-tail.py, function tail; fig:bdi-tail -->
-<metadata id="m3-figure">{"name": "s21-bdi-tail", "source": "figs/S21/s21-bdi-tail.py", "function": "tail", "labels": ["fig:bdi-tail"], "sha256": "9935a84898aa879f55622de5ddd0c6707b430868d7424660bffdb9af8abd0150", "alt": "A bar chart of the number of heads in 20 tosses of a fair coin, symmetric about 10, with the tallest bar about 0.18. The bars from 0 to 4 and from 16 to 20 are dark and so short that they are hard to see. A label says that the dark bars together have the probability 0.012."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bdi-tail", "source": "figs/S21/s21-bdi-tail.py", "function": "tail", "labels": ["fig:bdi-tail"], "sha256": "7ab6088240bad27d26ab42491f0ad03cfbeb20aeb07a3a636265feb51cf75fa2", "alt": "A bar chart of the number of heads in 20 tosses of a fair coin, symmetric about 10, with the tallest bar about 0.18. The bars from 0 to 4 and from 16 to 20 are dark and so short that they are hard to see. An arrow with the label 0.0059 points to the dark bars on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: kwan1962
+type: article
+authors: [Mei-Ko Kwan]
+title: Graphic programming using odd or even points
+journal: Chinese Mathematics
+volume: 1
+year: 1962
+pages: 273-277
+url: https://zbmath.org/3231691
+open: false
+note: Translation of a paper of 1960 in Acta Mathematica Sinica 10, pages 263-266. Doubles edges of smallest total length so that all degrees become even, and gives a test on the cycles for the smallest length.

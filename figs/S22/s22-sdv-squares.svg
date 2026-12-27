@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="102.41pt" viewBox="0 0 377.47 102.41">
 <!-- figure s22-sdv-squares from figs/S22/s22-sdv-squares.py, function squares; fig:sdv-squares -->
-<metadata id="m3-figure">{"name": "s22-sdv-squares", "source": "figs/S22/s22-sdv-squares.py", "function": "squares", "labels": ["fig:sdv-squares"], "sha256": "c2c0d1daa4f046e44a50d73f2cdc46df3ec6c0deebd08b112bb9ef1a8f6fb171", "alt": "Five squares in a row with sides 4, 3, 1, 2 and 6, the sizes of the deviations of the list 1, 2, 4, 7, 11 from its mean 5. Their areas are 16, 9, 1, 4 and 36. A sixth, dashed square has the mean area 13.2 and the side 3.63."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-squares", "source": "figs/S22/s22-sdv-squares.py", "function": "squares", "labels": ["fig:sdv-squares"], "sha256": "af02a1815f5dff46338730fd046ccde29da3f4fd5ec8364b6e6560bec4e639f8", "alt": "Five squares in a row with sides 4, 3, 1, 2 and 6, the sizes of the deviations of the list 1, 2, 4, 7, 11 from its mean 5. Their areas are 16, 9, 1, 4 and 36. A sixth square, white, has the mean area 13.2 and the side 3.63."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

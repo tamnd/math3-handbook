@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-lagr-conormal.py in Vietnamese.
+'(a)~conormal directions of a curve': '(a)~các hướng đối pháp của một đường cong'
+'(b)~the flow of $|p|$ for the time $\frac12$': '(b)~dòng của $|p|$ trong thời gian $\frac12$'
+alt:
+  g16-lagr-conormal: "Bên trái là một elip. Tại mười sáu điểm của nó, một mũi tên màu xanh lam hướng ra ngoài và một mũi tên màu cam hướng vào trong, cả hai vuông góc với elip. Bên phải là ba đường tròn có cùng một tâm. Tại mười hai điểm của đường tròn ở giữa, một mũi tên màu xanh lam đi ra ngoài đến đường tròn lớn màu xanh lam, và một mũi tên màu cam đi vào trong đến đường tròn nhỏ màu cam."

@@ -2497,6 +2497,8 @@ symbols:
         meaning: 'the group of the cochains of degree n, the functions from G^n to A, as C^n(G, A)'
       - scope: P6
         meaning: 'the class of the functions with k continuous derivatives, as C^k, and C^{1,2} for the functions of (t, x) with one continuous derivative in t and two in x'
+      - scope: P6/06-martingale-problem
+        meaning: 'the space C([0, \infty), \mathbb{R}^d) of continuous paths, as C^d; the classes of functions are written with their domain, as C^2(\mathbb{R}^d)'
   # N1 Calculus, Chapter 10
   - latex: 'L(.)'
     meaning: the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums
@@ -3489,6 +3491,8 @@ symbols:
         meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
       - scope: P5/01-entropy-chain-rule
         meaning: 'the law of a random variable X, as p(x), and the conditional law of Y given X = x, as p(y \mid x)'
+      - scope: C7/05-weighted-matchings
+        meaning: 'the sum of y_v and of all y_S with v in S'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -6688,6 +6692,8 @@ symbols:
         meaning: the irreducible character of a Frobenius group made from a character psi of the complement, as \theta_\psi
       - scope: T5/07-ramification-groups
         meaning: the homomorphism of G_i/G_{i+1} given by sigma -> sigma(Pi)/Pi, as \theta_i
+      - scope: P6/06-martingale-problem
+        meaning: 'the path t -> X_{\tau + t} after a stopping time tau, as \theta_\tau X; for a Brownian path the increments w(t + .) - w(t), as \theta_t w'
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -8036,6 +8042,8 @@ symbols:
         meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
       - scope: T5/03-hensels-lemma
         meaning: the valuation ring of K, short for O_K
+      - scope: C7/05-weighted-matchings
+        meaning: 'the family of the sets with an odd number of at least three vertices'
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -9182,6 +9190,8 @@ symbols:
         meaning: 'the counit \varepsilon : C \to I of a comonoid object, a coalgebra or a bialgebra'
       - scope: C9/09-zero-knowledge
         meaning: the soundness error
+      - scope: C7/05-weighted-matchings
+        meaning: 'the change of the dual solution in one round'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -12537,6 +12547,8 @@ symbols:
     local:
       - scope: F14/09-representation-categories
         meaning: 'the coinvariants of a Hopf module M, with the letters co above'
+      - scope: P6/06-martingale-problem
+        meaning: 'the process f(X_t) - f(X_0) - \int_0^t \mathcal{L} f(X_s) ds of the martingale problem for a test function f, as M^f_t'
   - latex: '\xi^{.}'
     meaning: the character of the Young permutation module M^lambda, the number of fixed tabloids, as xi^lambda
     concept: young-permutation-module
@@ -18441,6 +18453,16 @@ symbols:
   - latex: 'f_\alpha^\delta'
     meaning: 'the minimum point of the functional ||K f - g||^2 + \alpha ||f||^2 for data g with an error of at most \delta'
     volume: N24
+  # C7 Combinatorial Optimization, Chapter 5
+  - latex: 'Y_v'
+    meaning: 'the dual variable of the vertex v in the dual program for a matching of the largest weight'
+    volume: C7
+  - latex: 'z_S'
+    meaning: 'the dual variable of the odd set S in the dual program for a matching of the largest weight'
+    volume: C7
+  - latex: 'X \mathbin{\triangle} Y'
+    meaning: 'the set of the elements in exactly one of X and Y'
+    volume: C7
   # N24 Integral Equations, Chapter 4
   - latex: 'J^\beta'
     meaning: 'the integral of order \beta > 0 on (0, 1), with the kernel (t - s)^{\beta - 1}/\Gamma(\beta) for s < t'

@@ -15,6 +15,7 @@ assert V(0) == 0 and V(10) == 0
 
 @figure("s17-pgr-opening", size=(FULL, 2.8), panels=2, share=False, aspect="auto", alt="Left: a rectangular card 30 wide and 20 high with a square of side x marked in each corner and dotted fold lines between the squares. Right: the graph of the volume V for x from 0 to 10, rising from 0 to a top of about 1056 near x = 3.9 and falling back to 0 at x = 10.")
 def opening(a, b):
+    a.aspect = "equal"
     a.view(-4, 34, -4, 23)
     a.polygon([(0, 0), (30, 0), (30, 20), (0, 20)], color="ink")
     s = 5

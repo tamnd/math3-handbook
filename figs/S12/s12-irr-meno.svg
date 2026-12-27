@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.29pt" height="120.95pt" viewBox="0 0 281.29 120.95">
 <!-- figure s12-irr-meno from figs/S12/s12-irr-meno.py, function meno; fig:irr-meno -->
-<metadata id="m3-figure">{"name": "s12-irr-meno", "source": "figs/S12/s12-irr-meno.py", "function": "meno", "labels": ["fig:irr-meno"], "sha256": "779072a7854b0cb710e3aa83d173375aa8f1290337001ddefa1706e555d150ba", "alt": "Three squares at one scale. Left: a square of side 2 cut into four unit squares, area 4. Middle: a square of side 4 made of four squares of side 2, area 16. Right: the same four squares with a tilted square on their four diagonals, area 8."}</metadata>
+<metadata id="m3-figure">{"name": "s12-irr-meno", "source": "figs/S12/s12-irr-meno.py", "function": "meno", "labels": ["fig:irr-meno"], "sha256": "55cde03bb5536dedcbb9cda60829d1dbcb3173f5206dc2cdf94549c00873c107", "alt": "Three squares at one scale. Left: a square of side 2 cut into four unit squares, area 4. Middle: a square of side 4 made of four squares of side 2, area 16. Right: the same four squares with a tilted square on their four diagonals, area 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,12 +119,12 @@
 <use xlink:href="#glyph-2-8" x="144.668" y="113.65"/>
 </g>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 217.9 -83.77 L 301.67 -83.77 L 301.67 0 L 217.9 0 Z M 217.9 -83.77 " transform="matrix(0.997, 0, 0, -0.997, -22.808, 2.612)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 259.8 -83.77 L 259.8 0 " transform="matrix(0.997, 0, 0, -0.997, -22.808, 2.612)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 217.9 -41.9 L 301.67 -41.9 " transform="matrix(0.997, 0, 0, -0.997, -22.808, 2.612)"/>
 <path fill="#d0abd5" d="M 236.34 86.17 L 278.1 44.4 L 236.34 2.61 L 194.55 44.4 Z M 236.34 86.17 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#892c96" stroke-miterlimit="10" d="M 259.8 -83.77 L 301.67 -41.9 L 259.8 0 L 217.9 -41.9 Z M 259.8 -83.77 " transform="matrix(0.997, 0, 0, -0.997, -22.808, 2.612)"/>
 </g>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 259.8 -83.77 L 259.8 0 " transform="matrix(0.997, 0, 0, -0.997, -22.808, 2.612)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 217.9 -41.9 L 301.67 -41.9 " transform="matrix(0.997, 0, 0, -0.997, -22.808, 2.612)"/>
 <path fill="#ffffff" fill-opacity="0.85" d="M 239.61 39.21 L 233.07 39.21 C 232.52 39.21 232.07 39.66 232.07 40.21 L 232.07 48.6 C 232.07 49.14 232.52 49.59 233.07 49.59 L 239.61 49.59 C 240.16 49.59 240.6 49.14 240.6 48.6 L 240.6 40.21 C 240.6 39.66 240.16 39.21 239.61 39.21 Z M 239.61 39.21 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="233.564" y="47.981"/>

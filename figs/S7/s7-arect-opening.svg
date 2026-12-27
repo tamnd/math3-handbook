@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.94pt" height="118.35pt" viewBox="0 0 319.94 118.35">
 <!-- figure s7-arect-opening from figs/S7/s7-arect-opening.py, function arect_opening; fig:arect-opening -->
-<metadata id="m3-figure">{"name": "s7-arect-opening", "source": "figs/S7/s7-arect-opening.py", "function": "arect_opening", "labels": ["fig:arect-opening"], "sha256": "63fbd0f24d6ca0c6d2b6af335a05adbdf356e683be6075a84f623704cd71d290", "alt": "(a) The floor plan of a room 3 m long and 2.5 m wide, covered by 6 rows of 5 square carpet tiles, with a door in the bottom wall and one tile shaded. (b) Four carpet tiles of 50 cm put together make a square of 1 m by 1 m."}</metadata>
+<metadata id="m3-figure">{"name": "s7-arect-opening", "source": "figs/S7/s7-arect-opening.py", "function": "arect_opening", "labels": ["fig:arect-opening"], "sha256": "d91c0846b97d5dbf8b0e3dc72828b5c54677074a4480ac970a9403425d67b476", "alt": "(a) The floor plan of a room 3 m long and 2.5 m wide, covered by 5 rows of 6 square carpet tiles, with a door in the bottom wall and one tile shaded. (b) Four carpet tiles of 50 cm put together make a square of 1 m by 1 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
