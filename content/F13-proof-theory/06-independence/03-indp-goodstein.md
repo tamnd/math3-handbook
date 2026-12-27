@@ -70,6 +70,7 @@ Let $G(b, m, j)$ be the function sign for the term with the number $j$ of the se
 
 1. For each code $\alpha$ below $\varepsilon_0$, $\mathsf{PA}$ proves
 $$ \forall b \ge 2 \; \forall m \, \bigl( \hat{o}(b, m) \prec \alpha \rightarrow \exists j \; G(b, m, j) = 0 \bigr) . $$
+
 2. For each number $m$, $\mathsf{PA}$ proves that the Goodstein sequence from $m$ ends.
 :::
 
