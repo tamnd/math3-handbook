@@ -82,6 +82,6 @@ The proof is the same: the jump of the right side is $\frac i2 \cdot \frac{2}{i 
 
 ::: check chk:plem-arcs
 1. Let $\Gamma = [0, 1]$ and $\varphi(t) = t$. How does $\Phi$ behave near 0 and near 1?
-2. For which $\gamma \in (0, 1)$ do $\Phi^+$ and $\Phi^-$ have the same modulus near the end $a$, to the first order?
+2. For which $\gamma \in (0, 1)$ do $\Phi^+$ and $\Phi^-$ have the same modulus near the end $a$, if we take only the leading term?
 3. Let $\varphi \in C^\alpha(\Gamma)$ satisfy $S\varphi = \varphi$ at all inner points of the arc. Show that $\varphi = 0$.
 :::

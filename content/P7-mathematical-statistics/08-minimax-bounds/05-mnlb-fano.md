@@ -2,7 +2,7 @@
 title: Many hypotheses
 ---
 
-One bump changes a density at a point, but hardly in the integral of the square. For the integrated error the bumps must be everywhere, and there are many ways to choose them.
+One bump changes a density at a point, but the integral of the square of this change is small. For the integrated error the bumps must be everywhere, and there are many ways to choose them.
 
 ## A finite form of Fano's inequality
 

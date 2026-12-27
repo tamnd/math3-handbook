@@ -32,7 +32,7 @@ $$ |\Phi(z) - \Phi^\pm(t)| \le B \, \lVert \varphi \rVert_\alpha \, |z - t|^\alp
 for each $z$ near $\Gamma$ and its nearest point $t$ on $\Gamma$, with the sign $+$ for $z \in D$ and $-$ for $z$ in the outside.
 :::
 
-These are the **Sokhotski-Plemelj formulas**. The idea of the proof is in @eq:plem-subtracted: we take the value $\varphi(t)$ at the nearest point out of the density. The integral of $\frac{1}{\tau - z}$ is known, and it jumps from 1 to 0. The rest has a density that is 0 at $t$, and it does not jump.
+These are the **Sokhotski-Plemelj formulas**. The idea of the proof is in @eq:plem-subtracted: we take the value $\varphi(t)$ at the nearest point out of the density. The integral of $\frac{1}{\tau - z}$, divided by $2 \pi i$, is known, and it jumps from 1 to 0. The rest has a density that is 0 at $t$, and it does not jump.
 
 ::: proof
 Suppose first that $\alpha < 1$. Let $z = z_\rho(s)$ with $0 < |\rho| \le \rho_0$, and $t = \gamma(s)$. By @prop:plem-principal-value
