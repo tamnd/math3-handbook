@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-tplz-projection.py in Vietnamese.
+alt:
+  n24-tplz-projection: "Ba hàng ô theo các chỉ số từ -3 đến 5, với một đường thẳng đứng ở bên trái chỉ số 0. Hàng thứ nhất, f: các số 1, 2, 3, 1 tại 0 đến 3. Hàng thứ hai, af: các số 1, 2 tại -2 và -1, và 3, 2, 2, 3, 1 tại 0 đến 4. Hàng thứ ba, T(a) f: các số 3, 2, 2, 3, 1 tại 0 đến 4, và không có gì ở bên trái đường thẳng đứng. Hai ô bị bỏ đi được vẽ bằng nét đứt."
