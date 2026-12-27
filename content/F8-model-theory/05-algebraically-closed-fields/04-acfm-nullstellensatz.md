@@ -33,7 +33,7 @@ Put $t = 1 / f$ in the field of rational functions $K(x)$. This is a ring homomo
 
 The step with the new variable $t$ is Rabinowitsch's trick. A7 states it for any field as @lem:nlst-rabinowitsch.
 
-The proof of part 1 does not show that $L_0$ is algebraic over $K$. That is the lemma of Zariski, which A7 needs. Here we do not need to know where the zero $\xi$ lies, since model completeness moves the sentence and not the point. The cost is the work of Section 5.2. After the fact, $L_0 = K$ follows: if $a \in K^n$ is a zero of $\mathfrak{m}$, then $\mathfrak{m}$ lies in the proper ideal of the polynomials that are $0$ at $a$, so the two are equal, and each class $x_i + \mathfrak{m}$ is $a_i + \mathfrak{m}$.
+The proof of part 1 does not show that $L_0$ is algebraic over $K$. That is the lemma of Zariski, which A7 needs. Here we do not need to know where the zero $\xi$ lies, since model completeness moves the sentence and not the point. The cost is the work of Section 5.2. After the fact, $L_0 = K$ follows. If $a \in K^n$ is a zero of $\mathfrak{m}$, then $\mathfrak{m}$ lies in the proper ideal of the polynomials that are $0$ at $a$. So the two are equal, and each class $x_i + \mathfrak{m}$ is $a_i + \mathfrak{m}$.
 
 ::: example ex:acfm-nullstellensatz (Two hypotheses that the theorem needs)
 1. In $\mathbb{R}[x]$ the ideal $(x^2 + 1)$ is maximal and has no zero in $\mathbb{R}$. The field $L_0$ is a copy of $\mathbb{C}$, where the class of $x$ is a zero. The step that fails is $\mathbb{R} \preccurlyeq \mathbb{C}$: the sentence $\exists x \, (x^2 + 1 = 0)$ separates them.

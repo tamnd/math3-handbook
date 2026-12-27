@@ -66,7 +66,7 @@ So we ask two questions.
 1. Is each formula about algebraically closed fields equivalent to one without quantifiers, with one answer for all characteristics?
 2. What follows in algebra from such an answer?
 
-Section 5.2 answers the first question with yes. The rest of the chapter answers the second. It finds the definable sets, the theorem of the zeros, the closures, the definable functions and the codes. Then it carries sentences between characteristics.
+Section 5.2 answers the first question with yes, and the rest of the chapter answers the second.
 
 ::: check chk:acfm-opening
 1. Compute $R$ for $f = x^2 - 1$ and $g = x^2 + x$. Which common root do you find?

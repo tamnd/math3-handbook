@@ -18446,3 +18446,16 @@ symbols:
   - latex: 'X \mathbin{\triangle} Y'
     meaning: 'the set of the elements in exactly one of X and Y'
     volume: C7
+  # F8 Model Theory, Chapter 5
+  - latex: '\operatorname{ACF}'
+    meaning: 'the theory of the algebraically closed fields, of any characteristic'
+    volume: F8
+  - latex: '\operatorname{prem}(.)'
+    meaning: 'the pseudo-remainder of a polynomial g by a polynomial p in one variable, as \operatorname{prem}(g, p)'
+    volume: F8
+  - latex: 'P_F'
+    meaning: 'the product of the linear forms t - a \cdot u over the points a of a finite set F'
+    volume: F8
+  - latex: 'd_F'
+    meaning: 'the code of a finite set F of points, the tuple of the coefficients of P_F'
+    volume: F8

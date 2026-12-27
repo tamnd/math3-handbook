@@ -36,7 +36,7 @@ $$ P_F = t^3 - 2 t^2 u_1 - 2 t^2 u_2 + t u_1^2 + 3 t u_1 u_2 + t u_2^2 - u_1^2 u
 The code lists these coefficients, with $0$ at the monomials $u_1^3$ and $u_2^3$. For one variable the code of $\{a_1, \dots, a_k\}$ is the tuple of the coefficients of $\prod_i (t - a_i u_1)$. These are the values of the elementary symmetric polynomials, up to sign, so for $k = 2$ we get back $(a + b, ab)$ of @ex:mstr-codes-field.
 :::
 
-@fig:acfm-code shows the three points of the example and the lines that their factors define.
+@fig:acfm-code shows the example.
 
 ::: figure fig:acfm-code {fig=f8-acfm-code width=0.95}
 Left: the three points of @ex:acfm-code. Right: for each point $a$, the factor $t - a \cdot u$ is $0$ on a plane in the space of $(u_1, u_2, t)$; the picture shows its line at $u_2 = 1$, which is $t = a_1 u_1 + a_2$. The code is the polynomial that is $0$ on the three planes. The picture leaves out the other slices and the complex points.
@@ -51,7 +51,7 @@ Let $K$ be an algebraically closed field, let $B$ be a set of elements of $K^{\m
 :::
 
 ::: proof
-We use induction on $n$. Let $n = 1$. A formula over $B$ uses finitely many imaginary elements $\pi_{E_i}(c_i)$. By @prop:mstr-eq-formulas, $X$ is definable in $K$ with the real tuples $c_i$ as parameters. So $X$ is finite or cofinite by @cor:acfm-line. If $X$ is finite, all its points are in $\operatorname{acl}(B)$. If $X$ is cofinite, we use the set $Q$ of the elements of $K$ that are algebraic over the prime field. It is infinite, since it is an algebraically closed field (@prop:aclo-qbar-closed), and Section 5.2 shows that such a field is infinite. By @thm:acfm-closure, $Q = \operatorname{acl}^{K}(\emptyset)$. An $\mathcal{L}$-formula with its quantifiers restricted to $P$ defines in $K^{\mathrm{eq}}$ the same set as in $K$, so $Q \subseteq \operatorname{acl}(\emptyset) \subseteq \operatorname{acl}(B)$ by rule 2. The cofinite set $X$ meets the infinite set $Q$.
+We use induction on $n$. Let $n = 1$. A formula over $B$ uses finitely many imaginary elements $\pi_{E_i}(c_i)$. By @prop:mstr-eq-formulas, $X$ is definable in $K$ with the real tuples $c_i$ as parameters. So $X$ is finite or cofinite by @cor:acfm-line. If $X$ is finite, all its points are in $\operatorname{acl}(B)$. If $X$ is cofinite, we use the set $Q$ of the elements of $K$ that are algebraic over the prime field. It is an algebraically closed field (@prop:aclo-qbar-closed), so it is infinite by Section 5.2. By @thm:acfm-closure, $Q = \operatorname{acl}^{K}(\emptyset)$. An $\mathcal{L}$-formula with its quantifiers restricted to $P$ defines in $K^{\mathrm{eq}}$ the same set as in $K$, so $Q \subseteq \operatorname{acl}(\emptyset) \subseteq \operatorname{acl}(B)$ by rule 2. The cofinite set $X$ meets the infinite set $Q$.
 
 Let $n \geq 2$. The set $X_1$ of the first entries of the points of $X$ is nonempty and definable over $B$. By the case $n = 1$ it contains some $a_1 \in \operatorname{acl}(B)$. The set $\{ y \in K^{n - 1} : (a_1, y) \in X \}$ is nonempty and definable over $B \cup \{a_1\}$. By induction it has a point $y$ with entries in $\operatorname{acl}(B \cup \{a_1\})$. By rules 2 and 4 this set is contained in $\operatorname{acl}(\operatorname{acl}(B)) = \operatorname{acl}(B)$. So $(a_1, y)$ is the point we need.
 :::

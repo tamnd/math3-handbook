@@ -12,7 +12,7 @@ For two monic quadratic polynomials $x^2 + ax + b$ and $x^2 + cx + d$, Section 5
 $$ a^2 d - abc - acd + b^2 + bc^2 - 2bd + d^2 = 0 . $$
 The quantifier "there is a root" has gone, and the same polynomial works in each characteristic. This chapter proves that each first-order question about algebraically closed fields has an answer of this kind, and it draws consequences in algebra and in geometry.
 
-Section 5.1 treats the two quadratics. Section 5.2 eliminates the quantifiers for all algebraically closed fields at once, with the test of Chapter 4. Section 5.3 reads off the definable sets, and turns the proof into a program. Section 5.4 proves the theorem of the zeros of Hilbert with logic. Section 5.5 computes the two closures of Chapter 1, and Section 5.6 describes the definable functions. Section 5.7 gives codes for all imaginary elements. Section 5.8 carries sentences from the fields of positive characteristic to $\mathbb{C}$, and Section 5.9 proves that an injective definable map of a definable set into itself is onto.
+Section 5.2 eliminates the quantifiers with the test of Chapter 4, and Section 5.3 turns the proof into a program. Sections 5.4 to 5.7 draw consequences: the theorem of the zeros, the closures, the definable functions and the codes. Section 5.8 carries sentences from positive characteristic to $\mathbb{C}$, and Section 5.9 proves the theorem of Ax and Grothendieck.
 
 ## Goals
 
@@ -22,8 +22,7 @@ After this chapter you can:
 - decide which subsets of $K^n$ are definable in an algebraically closed field $K$, and show that a set such as $\mathbb{R}$ is not;
 - prove the theorem of the zeros from the elimination, in the weak and in the strong form;
 - compute the definable closure and the algebraic closure of a set in an algebraically closed field;
-- write a definable function as a list of rational functions on pieces;
-- find the code of a finite set of points;
+- write a definable function by rational functions on pieces, and find the code of a finite set;
 - move a sentence between $\mathbb{C}$ and the algebraically closed fields of large characteristic, and know which statements cannot move;
 - prove the theorem of Ax and Grothendieck, and its form for definable maps.
 

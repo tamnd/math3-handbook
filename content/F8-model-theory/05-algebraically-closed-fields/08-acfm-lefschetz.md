@@ -26,7 +26,7 @@ From 3 to 5. A nonprincipal ultrafilter contains no finite set (@prop:club-finit
 From 5 to 2. Nonprincipal ultrafilters on $\mathcal{P}$ exist (@thm:club-ultrafilter-exists, applied to the filter of the cofinite sets). For one of them, $L_U$ is an algebraically closed field of characteristic $0$, by @thm:lsk-los as in @ex:ulpr-complex. So $L_U \models \operatorname{ACF}_0$ and $L_U \models \sigma$. Since $\operatorname{ACF}_0$ is complete (@cor:acfm-complete), it does not have $\neg \sigma$ as a consequence, so it has $\sigma$.
 :::
 
-The proof from 5 to 2 uses one ultrafilter. So 5 holds for each nonprincipal $U$ if it holds for one. By @ex:ulpr-complex, $L_U$ is isomorphic to $\mathbb{C}$, since it has $2^{\aleph_0}$ elements (@thm:ulpr-size-countable) and the algebraically closed fields of one characteristic and one uncountable size are isomorphic (@prop:aclo-closed-isomorphic). The proof above does not need this isomorphism. @fig:acfm-bridge draws the five forms.
+The proof from 5 to 2 uses one ultrafilter. So 5 holds for each nonprincipal $U$ if it holds for one. By @ex:ulpr-complex, $L_U$ is isomorphic to $\mathbb{C}$, since it has $2^{\aleph_0}$ elements (@thm:ulpr-size-countable) and the algebraically closed fields of one characteristic and one uncountable size are isomorphic (@prop:aclo-closed-isomorphic). @fig:acfm-bridge draws the five forms.
 
 ::: figure fig:acfm-bridge {fig=f8-acfm-bridge width=0.95}
 The fields $\overline{\mathbb{F}_p}$ on a line of primes, and the field $\mathbb{C}$ at the end. A sentence that is true for all $p > N$ is true in the ultraproduct over each nonprincipal $U$, and so in $\mathbb{C}$. The picture leaves out the sizes: each $\overline{\mathbb{F}_p}$ is countable, and $\mathbb{C}$ is not.
@@ -56,7 +56,7 @@ Now let $K$ be any field, and let the $f_i$ have no common zero in $\overline{K}
 2. Let $D_1$ be the number of part 1 for $n + 1$ variables, $r + 1$ polynomials and degree $d + 1$, and let $m = \max(1, D_1)$. The polynomials $f_1, \dots, f_r, 1 - t f$ have no common zero in $\overline{K}^{n + 1}$. So $1 = \sum_i g_i f_i + g_0 (1 - t f)$ with $g_i \in K[x, t]$ of degree at most $D_1$. As in the proof of @thm:acfm-nullstellensatz, $f^m = \sum_i h_i f_i$ with $h_i = f^m g_i(x, 1/f)$. If $g_i = \sum_j g_{ij} t^j$, then $h_i = \sum_j g_{ij} f^{m - j}$ has degree at most $D_1 + m d$. So $D' = (d + 1) m$ works.
 :::
 
-The proof gives no value of $D$. Compactness says that a bound exists and nothing about its size. Explicit bounds come from algebra: A7 states some of them, among them one from Kollár's paper "Sharp effective Nullstellensatz" [@kollar1988]. The second step of the proof also shows that a certificate over $\overline{K}$ gives one over $K$, so part 1 contains the theorem of the zeros for all fields: polynomials over $K$ without a common zero in $\overline{K}^n$ generate the whole ring $K[x]$.
+The second step of the proof shows that a certificate over $\overline{K}$ gives one over $K$. So part 1 contains the theorem of the zeros for all fields: polynomials over $K$ without a common zero in $\overline{K}^n$ generate $K[x]$. Compactness gives no value of $D$. A7 states explicit bounds from algebra, among them one from Kollár's paper "Sharp effective Nullstellensatz" [@kollar1988].
 
 ::: check chk:acfm-lefschetz
 1. Is the sentence $\forall x \, \exists y \, (y^2 = x)$ true in $\overline{\mathbb{F}_2}$? In $\mathbb{C}$? Does this agree with the theorem?

@@ -10,7 +10,7 @@ F2 proved that each one to one polynomial map $\mathbb{C}^n \to \mathbb{C}^n$ is
 Let $K$ be an algebraically closed field, let $X \subseteq K^n$ be definable, and let $f \colon X \to X$ be definable and one to one. Then $f$ is onto $X$.
 :::
 
-The proof follows the plan of F2. A sentence carries the statement, the algebraic closures of the finite fields satisfy it by the pigeonhole principle, and then completeness and the Lefschetz principle carry it to all algebraically closed fields. What is new is the step in the finite fields. F2 used that sums and products of elements of a finite field $F$ lie in $F$. A definable map is not built from sums and products, and we use @thm:acfm-closure in their place.
+The proof follows the plan of F2, and the new part is the step in the finite fields. F2 used that sums and products of elements of a finite field $F$ lie in $F$. A definable map is not built from sums and products, and we use @thm:acfm-closure in their place.
 
 ::: proof
 Let $\varphi(x, z)$ define $X$ and $\gamma(x, y, z)$ define the graph of $f$, with the parameters $b$ for $z$. Let $\tau$ be the sentence that says: for all $z$, if $\gamma(x, y, z)$ is the graph of a one to one map from $\varphi(K, z)$ into $\varphi(K, z)$, then this map is onto $\varphi(K, z)$. If $\tau$ holds in $K$, then it holds for $z = b$, which is the theorem. We show that each algebraically closed field satisfies $\tau$.
@@ -19,8 +19,6 @@ Let $\varphi(x, z)$ define $X$ and $\gamma(x, y, z)$ define the graph of $f$, wi
 
 *All algebraically closed fields.* For each prime $p$, $\overline{\mathbb{F}_p} \models \tau$, and $\operatorname{ACF}_p$ is complete (@cor:acfm-complete). So $\operatorname{ACF}_p \models \tau$ for each $p$, and $\operatorname{ACF}_0 \models \tau$ by @thm:acfm-lefschetz.
 :::
-
-The formulas $\varphi$ and $\gamma$ are fixed in the proof, and only their parameters are quantified. So there is one sentence $\tau$ for each pair of formulas, as there is one sentence $\sigma_{n, d}$ for each $n$ and $d$ in F2.
 
 ::: example ex:acfm-ax-grothendieck (Maps with and without the hypothesis)
 1. The map $(x, y) \mapsto (x, xy)$ of $K^2$ is not one to one, since it sends each $(0, y)$ to $(0, 0)$, and it is not onto: by @ex:acfm-shadows its image is $\{u \neq 0\} \cup \{(0, 0)\}$.

@@ -8,7 +8,7 @@ Elimination says what the definable sets of an algebraically closed field are. T
 
 A set $X \subseteq K^n$ is *constructible* if it is a finite union of sets
 $$ \{ x \in K^n : f_1(x) = \dots = f_r(x) = 0, \ g(x) \neq 0 \} $$
-with $f_1, \dots, f_r, g \in K[x_1, \dots, x_n]$. This is the definition @def:vdim-constructible of G7 for the variety $K^n$. There the closed sets are the zero sets $Z(S)$ of sets $S$ of polynomials, and by @cor:noeth-polynomials each $Z(S)$ is the zero set of finitely many polynomials. An open set is then a finite union of sets $\{h \neq 0\}$. So a set $U \cap Z$ with $U$ open and $Z$ closed is a finite union of sets of the form above, and each set of that form is $Z(f_1, \dots, f_r) \cap \{g \neq 0\}$.
+with $f_1, \dots, f_r, g \in K[x_1, \dots, x_n]$. This is @def:vdim-constructible of G7 for the variety $K^n$. There the closed sets are the zero sets $Z(S)$ of sets $S$ of polynomials, and by @cor:noeth-polynomials each $Z(S)$ is the zero set of finitely many polynomials. An open set is then a finite union of sets $\{h \neq 0\}$. So a set $U \cap Z$ with $U$ open and $Z$ closed is a finite union of sets of the form above, and each set of that form is $Z(f_1, \dots, f_r) \cap \{g \neq 0\}$.
 
 ::: theorem thm:acfm-projection (Definable sets are constructible)
 Let $K$ be an algebraically closed field.
@@ -34,11 +34,11 @@ Let $K$ be algebraically closed. Each definable subset of $K$ is finite or cofin
 By @thm:acfm-projection the set is a finite union of sets $\{f_1 = \dots = f_r = 0, \ g \neq 0\}$ in one variable. If some $f_i$ is a nonzero polynomial, the set is finite by @prop:idom-roots. Otherwise it is $\{g \neq 0\}$, which is cofinite if $g \neq 0$ and empty if $g = 0$. A finite union of finite or cofinite sets is finite or cofinite. The sets $\mathbb{R}$ and $\mathbb{C} \setminus \mathbb{R}$ are both infinite.
 :::
 
-Chapter 10 starts from this property of the line, and it builds a dimension theory on it. The corollary also fails outside algebraically closed fields: in $\mathbb{R}$ the squares form an infinite set with an infinite complement.
+Chapter 10 starts from this property of the line, and it builds a dimension theory on it.
 
 ::: example ex:acfm-shadows (Three shadows)
 1. The hyperbola $\{xy = 1\}$ has the shadow $\{x \neq 0\}$ on the first axis. This is open and not closed, since a closed set in $K$ other than $K$ is finite.
-2. The circle $\{x^2 + y^2 = 1\}$ in $\mathbb{C}^2$ has the shadow $\mathbb{C}$, since $y^2 = 1 - x^2$ has a root for each $x$. Over $\mathbb{R}$ the shadow is $[-1, 1]$, which is no finite union of points and of sets $\{g \neq 0\}$. Compare the check of Section 4.1.
+2. The circle $\{x^2 + y^2 = 1\}$ in $\mathbb{C}^2$ has the shadow $\mathbb{C}$, since $y^2 = 1 - x^2$ has a root for each $x$. Over $\mathbb{R}$ the shadow is $[-1, 1]$, which is no finite union of points and of sets $\{g \neq 0\}$.
 3. The image of $(x, y) \mapsto (x, xy)$ is $Y = \{u \neq 0\} \cup \{(0, 0)\}$ (G7, @ex:vdim-crush). It is not closed: a polynomial that is $0$ on $\{u \neq 0\}$ is $0$ at infinitely many points of each line $\{v = c\}$, so it is $0$ on the whole line. So each closed set that contains $Y$ contains $(0, 1)$, which is not in $Y$. Its complement is not closed: a polynomial that is $0$ at $(0, c)$ for all $c \neq 0$ is $0$ at $(0, 0)$, by @prop:idom-roots in $v$.
 :::
 
@@ -50,7 +50,7 @@ Left: the hyperbola $xy = 1$ and its shadow on the first axis, with the point $0
 
 ## The step of elimination
 
-A program can do the elimination. We describe it for one existential quantifier. Let $y = (y_1, \dots, y_m)$ be the parameter variables, and write the polynomials in $\mathbb{Z}[y][x]$, as polynomials in $x$ whose coefficients are polynomials in $y$. The degree is the degree in $x$. The only operation that needs care is division, since the leading coefficient need not be a unit.
+We now eliminate one existential quantifier by a program. Let $y = (y_1, \dots, y_m)$ be the parameter variables, and write the polynomials in $\mathbb{Z}[y][x]$, as polynomials in $x$ whose coefficients are polynomials in $y$. The degree is the degree in $x$. The only operation that needs care is division, since the leading coefficient need not be a unit.
 
 ::: lemma lem:acfm-pseudo-division (Pseudo-division)
 Let $R$ be a commutative ring, let $p \in R[x]$ have degree $d$ and leading coefficient $c$, and let $g \in R[x]$ have degree $e$. Put $k = \max(e - d + 1, 0)$. Then there are $s, r \in R[x]$ with $c^k g = s p + r$ and $r = 0$ or $\deg r < d$.
@@ -78,7 +78,7 @@ The program stops. For each algebraically closed field $K$ and each $b \in K^m$,
 :::
 
 ::: proof
-Let $\mu(P)$ be the sum of the numbers $1 + \deg p$ over $p \in P$. The calls in steps 3 and 5 have a smaller $\mu$: in step 3 the degree of $p$ falls or $p$ becomes $0$, and in step 5 each $p' \neq p$ has degree at least $d$, and $\operatorname{prem}(p', p)$ has degree less than $d$. So the program stops.
+Let $\mu(P)$ be the sum of the numbers $1 + \deg p$ over $p \in P$. The calls in steps 3 and 5 have a smaller $\mu$. In step 3 the degree of $p$ falls or $p$ becomes $0$. In step 5 each $p' \neq p$ has degree at least $d$, and $\operatorname{prem}(p', p)$ has degree less than $d$. So the program stops.
 
 We use induction on $\mu$. Write $p_b$ for the polynomial in $K[x]$ that we get when we put $b$ for $y$. Step 2 is right: some $x$ has $q_b(x) \neq 0$ if and only if $q_b$ is not the zero polynomial, since $K$ is infinite (@prop:idom-roots). If $c(b) = 0$, then $p_b = (p - c x^d)_b$, and the first disjunct of step 6 is right by induction. Let $c(b) \neq 0$, so $p_b$ has degree $d$.
 
@@ -87,7 +87,7 @@ Step 4. If $d = 0$, then $p_b = c(b)$ has no root, and $\operatorname{prem}(1, p
 Step 5. From $c^k p' = s p + r'$ at $b$: if $p_b(x) = 0$, then $p'_b(x) = 0$ if and only if $r'_b(x) = 0$, since $c(b) \neq 0$. So $P$ and $P_1$ have the same common zeros, and $F$ is right by induction.
 :::
 
-The output is the same formula for all algebraically closed fields, of each characteristic. The test in step 6 is the only place that looks at a value, and it is a test of a polynomial over $\mathbb{Z}$. For a formula with several quantifiers, put it in prenex form, write $\forall$ as $\neg \exists \neg$, and remove the quantifiers from the inside. Each $\exists x$ goes past the disjunctions of a disjunctive normal form. This is a second proof of @thm:acfm-elimination. For a sentence there is no $y$, and the output is a Boolean combination of the sentences $\chi_n$. So $\operatorname{ACF}_p$ is decidable for each $p$: compute the output and evaluate it in $\mathbb{F}_p$ or in $\mathbb{Q}$.
+The output is the same formula for all algebraically closed fields, of each characteristic. For a formula with several quantifiers, put it in prenex form, write $\forall$ as $\neg \exists \neg$, and remove the quantifiers from the inside. Each $\exists x$ goes past the disjunctions of a disjunctive normal form. This is a second proof of @thm:acfm-elimination. For a sentence there is no $y$, and the output is a Boolean combination of the sentences $\chi_n$. So $\operatorname{ACF}_p$ is decidable for each $p$: compute the output and evaluate it in $\mathbb{F}_p$ or in $\mathbb{Q}$.
 
 The tree of calls has depth at most $\mu(P)$, and each call makes at most two calls. So there are at most $2^{\mu(P)}$ leaves. The pseudo-remainders can have high degree in $y$ and large integer coefficients, and we make no claim on their size.
 

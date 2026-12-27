@@ -2,4 +2,4 @@ title: Algebraically closed fields, the Lefschetz principle and the Ax-Grothendi
 budget: 34
 concepts: [lefschetz-principle, ax-grothendieck-theorem]
 figures: [f8-acfm-opening, f8-acfm-test, f8-acfm-hyperbola, f8-acfm-cases, f8-acfm-nullstellensatz, f8-acfm-closures, f8-acfm-code, f8-acfm-bridge, f8-acfm-cubes]
-sources: [tarski1951, robinson1956, rabinowitsch1930, ax1968, ax1969, grothendieck1966, poizat1983, kollar1988, marker2000, poizat2000, marker2002, tentziegler2012, mathlib2026]
+sources: [hilbert1893, rabinowitsch1930, tarski1951, ax1969, poizat1983, kollar1988, poizat2000, marker2002, tentziegler2012, mathlib2026]

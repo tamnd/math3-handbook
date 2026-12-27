@@ -40,7 +40,7 @@ By the lemma we may rename the elements of $C'$ and assume that $C$ is a subfiel
 So condition 2 of @thm:qelm-test holds, and $\operatorname{ACF}$ eliminates quantifiers.
 :::
 
-The proof needs no elementary extension of $N$. The solution in $N$ is $b$ itself in Case 1, and any element outside finitely many roots in Case 2. If there are no literals at all, Case 2 applies with $s = 0$.
+The proof needs no elementary extension of $N$. If there are no literals at all, Case 2 applies with $s = 0$.
 
 ::: example ex:acfm-small-eliminations (Three eliminations)
 In each algebraically closed field these equivalences hold for all $a, b, c, d$.
@@ -63,7 +63,7 @@ The first one holds in each field. The second one fails in $\mathbb{R}$ for $a =
 ::: proof
 1. A model of $\operatorname{ACF}_p$ is a model of $\operatorname{ACF}$. So each equivalence of @thm:acfm-elimination holds modulo $\operatorname{ACF}_p$, and $\operatorname{ACF}_p$ eliminates quantifiers. It has a model, an algebraic closure of $\mathbb{F}_p$ or of $\mathbb{Q}$ (@thm:aclo-existence). For a prime $p$ the field $\mathbb{F}_p$ embeds into each field of characteristic $p$. For $p = 0$ the ring $\mathbb{Z}$, as an $\mathcal{L}_{\mathrm{ring}}$-structure, embeds into each field of characteristic $0$. So $\operatorname{ACF}_p$ is complete by part 1 of @prop:qelm-complete.
 
-2. This is part 2 of @prop:qelm-elementary, with the definition @def:qelm-model-complete.
+2. This is part 2 of @prop:qelm-elementary together with @def:qelm-model-complete.
 
 3. We check @def:qelm-model-companion. $\operatorname{ACF}$ is model complete by part 2. Each field lies in an algebraically closed field (@thm:aclo-existence). Each algebraically closed field is a field. The theory of fields is inductive (@def:cpct-inductive-theory), since its axioms are $\forall\exists$-sentences. So by part 2 of @thm:qelm-companion the models of $\operatorname{ACF}$ are exactly the existentially closed fields.
 :::
