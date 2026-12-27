@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu Legendre và tiêu chuẩn Euler
 source: content/T1-elementary-number-theory/03-quadratic-residues/02-qres-euler.md
-source_hash: "714763fa"
+source_hash: "9a20bae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ và $\left(\frac{a}{p}\right) = \left(\frac{b}{p}\right)$ khi $a \equiv b \pmod 
 
 ::: proof
 Theo tiêu chuẩn Euler, cả hai vế của công thức đều $\equiv (ab)^{(p-1)/2} = a^{(p-1)/2} b^{(p-1)/2}$ modulo $p$. Cả hai đều thuộc $0, 1, -1$, và hai số trong đó đồng dư modulo $p \geq 3$ thì bằng nhau. Khẳng định thứ hai đúng vì ký hiệu phụ thuộc vào lớp của $a$. Tổng có $(p - 1)/2$ số hạng bằng 1 và $(p - 1)/2$ số hạng bằng $-1$, theo @prop:qres-half.
+:::
+
+::: lean prop:qres-multiplicative
 :::
 
 Vậy ký hiệu của một tích là tích các ký hiệu, và chỉ cần biết $\left(\frac{q}{p}\right)$ với $q = -1$ và các số nguyên tố $q$. Chẳng hạn, $\left(\frac{12}{13}\right) = \left(\frac{4}{13}\right) \left(\frac{3}{13}\right) = \left(\frac{3}{13}\right)$, vì $\left(\frac{b^2}{p}\right) = 1$ với $p \nmid b$. Và $\left(\frac{3}{13}\right) = 1$, vì $3^6 = 729 = 56 \cdot 13 + 1$. Chương 4 tính $\left(\frac{q}{p}\right)$ với các số nguyên tố $q$ bằng luật thuận nghịch bậc hai. Theo ngôn ngữ [[unit-mod-n|phần tử khả nghịch]], mệnh đề nói rằng $a \mapsto \left(\frac{a}{p}\right)$ ánh xạ các phần tử khả nghịch modulo $p$ lên $\{1, -1\}$ và bảo toàn tích.

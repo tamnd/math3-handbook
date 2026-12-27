@@ -1,7 +1,7 @@
 ---
 title: Nhóm nhị diện
 source: content/A3-groups/01-symmetries/04-grp-dihedral.md
-source_hash: "cb6f6980"
+source_hash: "bc36f7aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $g$ là một phép đối xứng của $P$. Như trong @sec:grp-symmetries,
 Trong trường hợp thứ nhất $g$ trùng với $r^k$ tại $p_1$ và $p_2$. Nó cũng trùng tại $p_3$: đây là đỉnh kề của $p_2$ khác $p_1$, nên $g(p_3)$ là đỉnh kề của $p_{2+k}$ khác $p_{1+k}$, tức là $p_{3+k}$. Các điểm $p_1$, $p_2$, $p_3$ không nằm trên một đường thẳng, nên $g = r^k$ theo @lem:grp-three-points. Trong trường hợp thứ hai $g$ trùng với $r^k s$ tại $p_1$ và $p_2$, vì $r^k s$ gửi $p_1$ tới $p_{1+k}$ và $p_2$ tới $p_{n+k} = p_k$. Cùng lập luận đó cho $g = r^k s$.
 
 Vậy mọi phép đối xứng đều có trong danh sách. $2n$ phần tử của danh sách là phân biệt, vì chúng gửi cặp $(p_1, p_2)$ tới $2n$ cặp khác nhau. Mỗi $r^k s$ đảo ngược thứ tự các đỉnh quanh tâm, nên nó không phải là một phép quay. Các ma trận ở cuối mục này chỉ ra rằng nó là một phép phản xạ.
+:::
+
+::: lean thm:grp-dihedral-elements
 :::
 
 ## Tính toán trong D_n

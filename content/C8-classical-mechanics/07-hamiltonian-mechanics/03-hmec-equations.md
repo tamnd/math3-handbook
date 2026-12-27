@@ -6,7 +6,7 @@ Lagrange's equations are $n$ equations of second order for $q(t)$. In the variab
 
 ## The Hamiltonian function
 
-::: definition def:hmec-hamiltonian-function (Hamiltonian function)
+::: definition def:hmec-hamiltonian-function (Hamiltonian function) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $L$ be a hyperregular Lagrangian on $Q$ and $E$ its energy function (@def:lagm-energy-function). The **Hamiltonian function** of $L$ is the function $H = E \circ (\mathbb{F}L)^{-1}$ on $T^*Q$. In a natural chart
 $$ H(q, p) = \sum_{i=1}^n p_iv^i - L(q, v) , \qquad \text{where } v \text{ solves } p = \frac{\partial L}{\partial v}(q, v) . $$ {#eq:hmec-hamiltonian}
 If $L$ depends on $t$, so does $H$.
@@ -23,7 +23,7 @@ The formula $\sum p_iv^i - L$ gives $H$ only after $v$ is replaced by its expres
 
 ## The equations
 
-::: theorem thm:hmec-hamilton-equations (Hamilton's equations)
+::: theorem thm:hmec-hamilton-equations (Hamilton's equations) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $L$ be a hyperregular Lagrangian on $Q$, which may depend on $t$, and let $H$ be its Hamiltonian function.
 
 1. A curve $q(t)$ in $Q$ is a motion of $L$ exactly when the curve $(q, p)(t) = \mathbb{F}L(q(t), q'(t))$ in $T^*Q$ satisfies **Hamilton's equations** in natural charts:

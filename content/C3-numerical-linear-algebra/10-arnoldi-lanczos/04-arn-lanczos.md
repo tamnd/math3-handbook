@@ -6,7 +6,7 @@ For a symmetric matrix the Arnoldi process simplifies a great deal. The Hessenbe
 
 ## Three terms
 
-::: proposition prop:arn-lanczos-recurrence (The Lanczos recurrence)
+::: proposition prop:arn-lanczos-recurrence (The Lanczos recurrence) {lean="none: it follows from the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
 Let $A$ be symmetric, and suppose the Arnoldi process runs $k$ steps without stopping. Then $H_k$ is a symmetric tridiagonal matrix $T_k$ with the diagonal $\alpha_j = h_{jj}$ and the entries $\beta_j = h_{j + 1, j} = h_{j, j + 1} > 0$ beside it, and
 $$ \beta_j v_{j + 1} = A v_j - \alpha_j v_j - \beta_{j - 1} v_{j - 1} \qquad (1 \le j \le k) , $$ {#eq:arn-lanczos}
 with $\beta_0 v_0 = 0$.
@@ -56,7 +56,7 @@ So the orthonormality of the Lanczos vectors says that $\langle \pi_i, \pi_j \ra
 
 Write $T_k = S \Theta S^{\mathsf T}$ with $\Theta = \operatorname{diag}(\theta_1, \dots, \theta_k)$ and $S$ orthogonal, and let $s_{1i}$ be the first entry of column $i$ of $S$. The Ritz values $\theta_i$ are the roots of $\pi_k$, which are the nodes of the Gauss rule of C1.
 
-::: theorem thm:arn-gauss-quadrature (Lanczos and Gauss quadrature)
+::: theorem thm:arn-gauss-quadrature (Lanczos and Gauss quadrature) {lean="none: the statement needs the spectral measure of A at v_1 and the Gauss rule for it, and Mathlib has no Gauss quadrature"}
 Let $A$ be symmetric, and suppose the Lanczos process runs $k$ steps from the unit vector $v_1$ with $\beta_1, \dots, \beta_{k - 1} > 0$. Then for every polynomial $p$ of degree at most $2k - 1$,
 $$ v_1^{\mathsf T} p(A) \, v_1 = e_1^{\mathsf T} p(T_k) \, e_1 = \sum_{i = 1}^{k} s_{1i}^{2} \, p(\theta_i) . $$ {#eq:arn-gauss}
 The right side is the Gauss rule with $k$ nodes for the spectral measure @eq:arn-spectral-measure.
@@ -82,7 +82,7 @@ This view gives estimates $e_1^{\mathsf T} f(T_k) e_1$ of quadratic forms $v_1^{
 
 The matrix $T_k$ is $T_{k + 1}$ without its last row and column. So the Cauchy interlacing theorem applies.
 
-::: proposition prop:arn-ritz-interlace (The Ritz values interlace)
+::: proposition prop:arn-ritz-interlace (The Ritz values interlace) {lean="none: the proof is the Cauchy interlacing theorem for T_k inside T_(k+1), and Mathlib has no interlacing theorem for the eigenvalues of symmetric matrices"}
 Let $A$ be symmetric, and let $\theta_1^{(k)} \ge \dots \ge \theta_k^{(k)}$ be the Ritz values after $k$ Lanczos steps. If the process runs $k + 1$ steps, then
 $$ \theta_1^{(k + 1)} \ge \theta_1^{(k)} \ge \theta_2^{(k + 1)} \ge \theta_2^{(k)} \ge \dots \ge \theta_k^{(k)} \ge \theta_{k + 1}^{(k + 1)} . $$
 :::

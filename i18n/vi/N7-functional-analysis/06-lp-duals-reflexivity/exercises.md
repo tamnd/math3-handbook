@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/exercises.md
-source_hash: "6a618779"
+source_hash: "e6968ac9"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Dùng gói của @alg:refl-modulus.
 
 ::: exercise exr:refl-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `E` là một không gian định chuẩn thực. Phép nhúng chính tắc vào song đối ngẫu là `NormedSpace.inclusionInDoubleDual ℝ E`. Chứng minh rằng nó bảo toàn chuẩn của mỗi `x : E`, như trong @prop:hahn-bidual-isometry, và nó là đơn ánh.
+:::
+
+::: lean exr:refl-lean
 :::
 
 ::: exercise exr:refl-hexagon {level=2}

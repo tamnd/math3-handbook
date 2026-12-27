@@ -8,7 +8,7 @@ Lagrange's equations have the form $\frac{d}{dt}(\partial L/\partial v^i) = \par
 
 Let $L$ be a [[lagrangian-function|Lagrangian]] on a manifold $Q$ of dimension $n$ (@def:lagm-lagrangian). On the tangent space $T_qQ$ the function $v \mapsto L(q, v)$ is a smooth function on a vector space. Its derivative at $v$ is a linear map $T_qQ \to \mathbb{R}$, that is, an element of the [[cotangent-bundle|cotangent space]] $T_q^*Q$ of @def:tgt-cotangent-space.
 
-::: definition def:hmec-legendre-map (Legendre map)
+::: definition def:hmec-legendre-map (Legendre map) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 The **Legendre map** of a Lagrangian $L$ on $Q$ is the map $\mathbb{F}L \colon TQ \to T^*Q$ with
 $$ \mathbb{F}L(q, v)(w) = \frac{d}{ds}L(q, v + sw)\Big|_{s = 0} , \qquad v, w \in T_qQ . $$ {#eq:hmec-legendre-map}
 The covector $p = \mathbb{F}L(q, v)$ is the **conjugate momentum** at $(q, v)$. In a natural chart its components are
@@ -27,7 +27,7 @@ For a free point of mass $m$ in the plane, $L = \frac12m(r'^2 + r^2\theta'^2)$. 
 To use $(q, p)$ in place of $(q, v)$ we must be able to go back. In a natural chart let $W = (\partial^2L/\partial v^i\partial v^j)$ be the matrix of @prop:lagm-second-order-field. The derivative of $\mathbb{F}L$ in the coordinates $(q, v)$ and $(q, p)$ is
 $$ \begin{pmatrix} I & 0 \\ * & W \end{pmatrix} , \qquad \text{with the determinant} \quad \det W . $$ {#eq:hmec-fl-derivative}
 
-::: definition def:hmec-hyperregular (Regular and hyperregular Lagrangians)
+::: definition def:hmec-hyperregular (Regular and hyperregular Lagrangians) {lean="none: math3-lean has this definition for a configuration space that is an open set of a vector space, not yet for every manifold"}
 A Lagrangian $L$ on $Q$ is called regular if $W$ is invertible at every point of $TQ$. It is a **hyperregular Lagrangian** if $\mathbb{F}L \colon TQ \to T^*Q$ is a diffeomorphism. If $L$ depends on $t$, this must hold at each time.
 :::
 
@@ -41,7 +41,7 @@ By @eq:hmec-fl-derivative and the inverse function theorem (@thm:inverse-functio
 
 For a system of mechanics the kinetic energy is a [[riemannian-metric|Riemannian metric]], and everything is well behaved.
 
-::: proposition prop:hmec-natural-legendre (The Legendre map of a natural system)
+::: proposition prop:hmec-natural-legendre (The Legendre map of a natural system) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $L = \frac12\langle v, v\rangle_q - U(q)$ be the Lagrangian of a [[natural-mechanical-system|natural mechanical system]]. Then $L$ is hyperregular, and
 $$ \mathbb{F}L(q, v) = \langle v, \cdot\,\rangle_q . $$
 In a natural chart $p = W(q)v$, where $W(q) = (g_{ij}(q))$ is the matrix of the metric. So $\mathbb{F}L$ is on each tangent space the linear isomorphism $T_qQ \to T_q^*Q$ that the metric gives.

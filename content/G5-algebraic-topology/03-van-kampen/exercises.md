@@ -27,6 +27,9 @@ example : (of 0 * of 1 * (of 0)⁻¹ * (of 1)⁻¹ : FreeGroup (Fin 2)) ≠ 1 :=
 ```
 :::
 
+::: lean exr:svk-lean-commutator
+:::
+
 ::: exercise exr:svk-pseudo-projective {level=2}
 Let $n \ge 2$ and let $X_n$ be the quotient of the disc $D^2$ that glues each point $z$ of $S^1$ to $e^{2 \pi i / n} z$. Show that $X_n$ is homeomorphic to the circle with a disc attached along $z \mapsto z^n$, and that $\pi_1(X_n) \cong \mathbb{Z}/n$. Conclude that the spaces $X_n$ for different $n$ have different homotopy types. Which $X_n$ is the projective plane?
 :::

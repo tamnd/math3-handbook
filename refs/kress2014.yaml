@@ -1,0 +1,12 @@
+key: kress2014
+type: book
+authors: [Rainer Kress]
+title: Linear Integral Equations
+edition: "3"
+publisher: Springer
+address: New York
+series: Applied Mathematical Sciences 82
+year: 2014
+doi: 10.1007/978-1-4614-9593-2
+open: false
+note: Integral equations with the Riesz theory, potential theory, singular equations, numerical solution and regularization.

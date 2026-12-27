@@ -21,6 +21,9 @@ Let $n \geq 2$. A class $a$ is a unit modulo $n$ if and only if $\gcd(a, n) = 1$
 The first claim is @prop:inverse-mod-n. The second follows from it and @prop:zn-zero-divisor-gcd, since $\gcd(a, n)$ is either 1 or larger than 1. The classes coprime to $n$ are those of the $\varphi(n)$ numbers counted in @def:euler-phi.
 :::
 
+::: lean prop:zn-unit-iff-coprime
+:::
+
 So $\mathbb{Z}/p\mathbb{Z}$ for a prime $p$ has the $p - 1$ units $1, \dots, p - 1$, and every nonzero class can be divided by. Modulo 20 there are $\varphi(20) = 8$ units. @fig:zn-units-clock joins each to its inverse.
 
 ::: figure fig:zn-units-clock {fig=t1-zn-units-clock width=0.45}

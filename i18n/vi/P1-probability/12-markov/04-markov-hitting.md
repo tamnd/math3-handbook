@@ -1,7 +1,7 @@
 ---
 title: Xác suất chạm và phân tích bước đầu
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "829e22b4"
+source_hash: "abdc07a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Các phương trình cho 3 và 4 đúng với $h_3 = h_4 = c$ với mọi $c$ tr
 
 Lấy con bạc của Mục 1: cô ấy có $i$ đơn vị, thắng mỗi ván với xác suất $p$ và thua với xác suất $q = 1 - p$, và dừng tại 0 hoặc tại $N$. Cho $r_i$ là xác suất phá sản, tức xác suất chạm $\{0\}$ từ $i$, và cho $k_i$ là độ dài trung bình của cuộc chơi, tức thời gian chạm trung bình của $\{0, N\}$.
 
-::: proposition prop:gamblers-ruin (Bài toán phá sản của con bạc)
+::: proposition prop:gamblers-ruin (Bài toán phá sản của con bạc) {lean="none: Lean chỉ chứng minh rằng hai công thức thỏa các phương trình bước đầu, chứ không chứng minh rằng chúng là xác suất phá sản và thời gian trung bình của ván chơi"}
 Cho $\rho = q / p$. Với $0 \le i \le N$,
 $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \\[2ex] 1 - \dfrac{i}{N} , & p = \frac12 , \end{cases} \qquad k_i = \begin{cases} \dfrac{i}{q - p} - \dfrac{N}{q - p} \cdot \dfrac{1 - \rho^i}{1 - \rho^N} , & p \ne \frac12 , \\[2ex] i (N - i) , & p = \frac12 . \end{cases} $$
 :::
@@ -68,9 +68,6 @@ $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \
 Theo @thm:first-step-analysis, $r_0 = 1$, $r_N = 0$, và $r_i = p \, r_{i+1} + q \, r_{i-1}$ với $0 < i < N$. Đây là [[linear-recurrence|hệ thức truy hồi tuyến tính]] $p \, r_{i+1} - r_i + q \, r_{i-1} = 0$ cấp 2 (@def:linear-recurrence). Đa thức đặc trưng $p x^2 - x + q = (x - 1)(p x - q)$ của nó có các nghiệm 1 và $\rho$. Với $p \ne \frac12$ các nghiệm phân biệt, và theo @thm:distinct-roots-solution, $r_i = a + b \rho^i$. Các điều kiện $a + b = 1$ và $a + b \rho^N = 0$ cho $b = \frac{1}{1 - \rho^N}$ và $a = -\frac{\rho^N}{1 - \rho^N}$. Với $p = \frac12$ nghiệm 1 là nghiệm kép, và theo @thm:repeated-roots-solution, $r_i = a + b i$, nên $a = 1$ và $b = -\frac1N$. Trong cả hai trường hợp, hai giá trị biên xác định $a$ và $b$, nên hệ thức truy hồi với các giá trị $r_0 = 1$ và $r_N = 0$ chỉ có một nghiệm. Các xác suất chạm là một nghiệm, nên chúng là nghiệm này.
 
 Với $k_i$, @eq:markov-time-eq với $A = \{0, N\}$ cho $k_0 = k_N = 0$ và $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ với $0 < i < N$. Hệ thức truy hồi này không thuần nhất (@thm:inhomogeneous-solution). Với $p \ne \frac12$, dãy $\frac{i}{q - p}$ là một nghiệm: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. Với $p = \frac12$, dãy $-i^2$ là một nghiệm: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. Cộng nghiệm tổng quát của hệ thức truy hồi thuần nhất từ phần đầu và khớp các giá trị tại 0 và $N$; điều này cho các công thức. Chúng hữu hạn và không âm. Các trung bình thật $k_i$ là nghiệm nhỏ nhất, nên chúng hữu hạn, và khi đó chúng là một nghiệm hữu hạn của hệ thức truy hồi với cùng các giá trị biên. Nghiệm đó là duy nhất, nên các $k_i$ được cho bởi các công thức.
-:::
-
-::: lean prop:gamblers-ruin
 :::
 
 Cuộc chơi kết thúc với xác suất 1, vì $k_i < \infty$. Vậy xác suất để con bạc đạt đến $N$ là $1 - r_i$. Trong một cuộc chơi công bằng từ $i = 5$ với $N = 10$, cô ấy phá sản với xác suất $\frac12$, và cuộc chơi kéo dài trung bình $5 \cdot 5 = 25$ ván. @fig:gamblers-ruin cho thấy một độ lệch nhỏ thay đổi điều này như thế nào. Với $p = 0.45$, gần với một cuộc chơi công bằng, xác suất phá sản từ 5 tăng lên $0.7317$. Mỗi ván làm con bạc mất trung bình $q - p = 0.1$ đơn vị, và qua khoảng 23 ván, các khoản này cộng dồn lại.

@@ -1,7 +1,7 @@
 ---
 title: "Các phép thử cho ánh xạ chính tắc"
 source: content/C8-classical-mechanics/08-canonical-transformations/04-cano-tests.md
-source_hash: "c24cc753"
+source_hash: "356b011e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ ta có ba ngôn ngữ cho một tính chất: các dạng, các móc 
 
 ## Ba phép thử
 
-::: theorem thm:cano-characterization (Các phép thử cho ánh xạ chính tắc)
+::: theorem thm:cano-characterization (Các phép thử cho ánh xạ chính tắc) {lean="none: math3-lean chứng minh điều này cho các đa tạp symplectic là tập mở của không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $\Phi \colon N \to \bar{N}$ là một ánh xạ trơn giữa các đa tạp symplectic có cùng số chiều $2n$. Khi đó $\Phi$ là chính tắc khi và chỉ khi nó giữ nguyên mọi móc,
 $$ \{f \circ \Phi, g \circ \Phi\} = \{f, g\} \circ \Phi \qquad \text{với mọi hàm trơn } f, g \text{ trên } \bar{N} . $$ {#eq:cano-keeps-brackets}
 Cho $N$ và $\bar{N}$ được phủ bởi các tọa độ chính tắc, như các phân thớ đối tiếp xúc. Viết $D$ cho ma trận các đạo hàm riêng của $\Phi$ trong các tọa độ như vậy, và $(Q^1, \dots, Q^n, P_1, \dots, P_n)$ cho các thành phần của $\Phi$. Khi đó mỗi điều sau đây, tại mọi điểm và với các tọa độ của một phủ, cũng là tương đương:
@@ -38,14 +38,14 @@ Không phải mọi ánh xạ chính tắc đều là một ánh xạ của dòn
 
 Một phép đổi các tọa độ $q$ cũng làm thay đổi các động lượng. Quy tắc đối vectơ @eq:tgt-covector-change cho biết thay đổi thế nào.
 
-::: definition def:cano-cotangent-lift (Nâng đối tiếp xúc)
+::: definition def:cano-cotangent-lift (Nâng đối tiếp xúc) {lean="none: math3-lean có định nghĩa này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Cho $h \colon Q \to \bar{Q}$ là một vi phôi. Khi đó **nâng đối tiếp xúc** của nó là ánh xạ $\hat{h} \colon T^*Q \to T^*\bar{Q}$ với
 $$ \hat{h}(q, p) = \bigl( h(q), \; p \circ (dh_q)^{-1} \bigr) . $$ {#eq:cano-lift}
 :::
 
 Trong tọa độ, động lượng mới là $\bigl( Dh(q)^{-1} \bigr)^{\mathsf T}p$. Nghịch đảo là cần thiết, vì một đối vectơ tại $q$ phải tác động lên các vectơ tại $h(q)$. Vậy $h$ ít nhất phải là một vi phôi địa phương.
 
-::: proposition prop:cano-cotangent-lift (Các nâng là chính tắc)
+::: proposition prop:cano-cotangent-lift (Các nâng là chính tắc) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Nâng đối tiếp xúc $\hat{h}$ là một vi phôi. Nó giữ nguyên 1-dạng chính tắc, $\hat{h}^*\bar\lambda = \lambda$, và do đó nó là chính tắc. Hơn nữa $\widehat{h_1 \circ h_2} = \hat{h}_1 \circ \hat{h}_2$.
 :::
 
@@ -67,7 +67,7 @@ Một cú đẩy $(q, p) \mapsto (q, p - U'(q))$ với $U'$ không đồng nhấ
 
 Cho một nhóm Lie $G$ tác động trơn từ bên trái lên $Q$, và cho $\mathfrak{g}$ là đại số Lie của nó. Với $\xi \in \mathfrak{g}$, cho $\xi_Q$ là phần tử sinh trên $Q$ từ @eq:lgp-generator. Các nâng của các ánh xạ $q \mapsto g \cdot q$ lập thành một tác động của $G$ lên $T^*Q$.
 
-::: proposition prop:cano-momentum-map (Ánh xạ động lượng)
+::: proposition prop:cano-momentum-map (Ánh xạ động lượng) {lean="none: math3-lean chứng minh điều này cho không gian cấu hình là một tập mở của một không gian vectơ, chưa cho mọi đa tạp"}
 Với $\xi \in \mathfrak{g}$, đặt
 $$ M_\xi(q, p) = \langle p, \xi_Q(q) \rangle . $$ {#eq:cano-momentum-map}
 Khi đó:

@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel viết theo lối cộng
 source: content/A3-groups/08-abelian-groups/01-fab-additive.md
-source_hash: "e44742d4"
+source_hash: "3acb305c"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Một nhóm abel $G$ được sinh bởi $n$ phần tử khi và chỉ khi $G \c
 
 ::: proof
 Nếu $G$ được sinh bởi $g_1, \dots, g_n$, ánh xạ $\varphi$ ở trên cho $\mathbb{Z}^n / K \cong G$. Ngược lại, $\mathbb{Z}^n / K$ được sinh bởi $n$ lớp kề $e_i + K$, và một đẳng cấu biến phần tử sinh thành phần tử sinh.
+:::
+
+::: lean prop:fab-quotient-of-zn
 :::
 
 Vậy việc nghiên cứu các nhóm abel hữu hạn sinh là việc nghiên cứu các nhóm con $K$ của $\mathbb{Z}^n$. Chẳng hạn, $\mathbb{Z}/2 \times \mathbb{Z}/3$ với các phần tử sinh $(1, 0)$ và $(0, 1)$ có các quan hệ $(2, 0)$ và $(0, 3)$ cùng mọi tổ hợp của chúng, nên $K = 2\mathbb{Z} \times 3\mathbb{Z}$.

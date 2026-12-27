@@ -1,7 +1,7 @@
 ---
 title: "Mặt phẳng hyperbolic"
 source: content/G3-curves-and-surfaces/12-constant-curvature/03-ccs-hyperbolic-plane.md
-source_hash: "aed77945"
+source_hash: "5e7526ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Mỗi ánh xạ là một vi phôi từ $\mathbb{H}$ lên chính nó, nên theo 
 Các ký hiệu Christoffel của $E = G = \lambda$, $F = 0$ là $\Gamma^1_{11} = -\Gamma^1_{22} = \Gamma^2_{12} = \lambda_u/2\lambda$ và $\Gamma^2_{22} = -\Gamma^2_{11} = \Gamma^1_{12} = \lambda_v/2\lambda$. Với $\lambda = v^{-2}$ điều này cho $\Gamma^2_{11} = 1/v$, $\Gamma^1_{12} = \Gamma^2_{22} = -1/v$, và các ký hiệu còn lại bằng $0$. Vậy các phương trình đường trắc địa là
 $$ u'' - \frac{2u'v'}{v} = 0 , \qquad v'' + \frac{u'^2 - v'^2}{v} = 0 . $$ {#eq:ccs-hyperbolic-geodesics}
 
-::: theorem thm:ccs-hyperbolic-geodesics (Các đường trắc địa của mặt phẳng hyperbolic)
+::: theorem thm:ccs-hyperbolic-geodesics (Các đường trắc địa của mặt phẳng hyperbolic) {lean="none: Lean chỉ kiểm tra rằng các đường cong trên các nửa đường tròn thỏa các phương trình trắc địa với tốc độ đơn vị, chứ không chứng minh rằng mỗi đường trắc địa chạy dọc theo một nửa đường thẳng đứng hoặc một nửa đường tròn, cũng không chứng minh rằng qua mỗi điểm theo mỗi hướng có đúng một trong các đường cong này"}
 Các đường trắc địa tốc độ đơn vị của $\mathbb{H}$ chạy dọc theo các nửa đường thẳng đứng $u = a$ và dọc theo các nửa đường tròn $(u - a)^2 + v^2 = r^2$, $v > 0$. Qua mỗi điểm theo mỗi hướng có đúng một trong các đường cong này, và đường trắc địa tốc độ đơn vị trên nó được xác định với mọi $t \in \mathbb{R}$.
 :::
 
@@ -54,9 +54,6 @@ $$ (u - a)^2 + v^2 = \frac{v'^2 + c^2v^4}{c^2v^2} = \frac{v'^2 + u'^2}{c^2v^2} =
 Đường trắc địa chạy dọc theo nửa đường tròn tâm $(a, 0)$ và bán kính $r = 1/\lvert c \rvert$, và $u$ đơn điệu vì $u' \ne 0$.
 
 Qua một điểm $q$ theo hướng thẳng đứng có một nửa đường thẳng đứng. Theo mọi hướng khác, đường thẳng qua $q$ vuông góc với hướng đó gặp trục $u$ tại một điểm $(a, 0)$. Nửa đường tròn có tâm này đi qua $q$ là đường cong duy nhất trong các đường cong trên có tiếp tuyến này tại $q$. Đường trắc địa với các giá trị ban đầu này (@thm:geo-existence) chạy dọc theo một trong các đường cong, nên nó chạy dọc theo đường cong này. Theo góc $\phi$ của $u = a + r\cos\phi$, $v = r\sin\phi$, phần tử độ dài là $d\phi/\sin\phi$, tích phân của nó phân kỳ tại $\phi = 0$ và tại $\phi = \pi$. Vậy một đường trắc địa trên một nửa đường tròn cần thời gian vô hạn để tới một trong hai đầu, và nó được xác định với mọi $t$.
-:::
-
-::: lean thm:ccs-hyperbolic-geodesics
 :::
 
 @fig:ccs-half-plane cho thấy các đường trắc địa qua một điểm. Hai điểm bất kỳ của $\mathbb{H}$ nằm trên đúng một đường trắc địa. Qua một điểm nằm ngoài một đường trắc địa $\gamma$ có vô số đường trắc địa không gặp $\gamma$. Vậy tiên đề song song của Euclid không đúng trong $\mathbb{H}$, còn các tiên đề khác của hình học phẳng vẫn đúng. Đây là mô hình của một hình học phi Euclid mà Beltrami tìm ra vào năm 1868 [@beltrami1868]. Khoảng cách giữa các điểm $(0, v_1)$ và $(0, v_2)$ là $\lvert \log(v_2/v_1) \rvert$ (@exr:ccs-distance).

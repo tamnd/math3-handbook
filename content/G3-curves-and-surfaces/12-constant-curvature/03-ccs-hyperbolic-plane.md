@@ -34,7 +34,7 @@ Each of the maps is a diffeomorphism of $\mathbb{H}$ onto itself, so by @thm:ffm
 The Christoffel symbols of $E = G = \lambda$, $F = 0$ are $\Gamma^1_{11} = -\Gamma^1_{22} = \Gamma^2_{12} = \lambda_u/2\lambda$ and $\Gamma^2_{22} = -\Gamma^2_{11} = \Gamma^1_{12} = \lambda_v/2\lambda$. For $\lambda = v^{-2}$ this gives $\Gamma^2_{11} = 1/v$, $\Gamma^1_{12} = \Gamma^2_{22} = -1/v$, and the others are $0$. So the geodesic equations are
 $$ u'' - \frac{2u'v'}{v} = 0 , \qquad v'' + \frac{u'^2 - v'^2}{v} = 0 . $$ {#eq:ccs-hyperbolic-geodesics}
 
-::: theorem thm:ccs-hyperbolic-geodesics (Geodesics of the hyperbolic plane)
+::: theorem thm:ccs-hyperbolic-geodesics (Geodesics of the hyperbolic plane) {lean="none: Lean checks only that the curves on the half circles solve the geodesic equations with unit speed, not that each geodesic runs along a vertical half line or a half circle, nor that exactly one of these curves passes through each point in each direction"}
 The geodesics of $\mathbb{H}$ with unit speed run along the vertical half-lines $u = a$ and along the half-circles $(u - a)^2 + v^2 = r^2$, $v > 0$. Through each point in each direction passes exactly one of these curves, and the geodesic with unit speed on it is defined for all $t \in \mathbb{R}$.
 :::
 
@@ -50,9 +50,6 @@ $$ (u - a)^2 + v^2 = \frac{v'^2 + c^2v^4}{c^2v^2} = \frac{v'^2 + u'^2}{c^2v^2} =
 The geodesic runs along the half-circle with centre $(a, 0)$ and radius $r = 1/\lvert c \rvert$, and $u$ is monotone since $u' \ne 0$.
 
 Through a point $q$ in a vertical direction passes one vertical half-line. In any other direction, the line through $q$ orthogonal to the direction meets the $u$-axis at one point $(a, 0)$. The half-circle with this centre through $q$ is the only one of the curves with this tangent at $q$. The geodesic with these initial values (@thm:geo-existence) runs along one of the curves, so it runs along this one. In the angle $\phi$ of $u = a + r\cos\phi$, $v = r\sin\phi$, the element of length is $d\phi/\sin\phi$, whose integral diverges at $\phi = 0$ and at $\phi = \pi$. So a geodesic on a half-circle needs infinite time to reach either end, and it is defined for all $t$.
-:::
-
-::: lean thm:ccs-hyperbolic-geodesics
 :::
 
 @fig:ccs-half-plane shows the geodesics through one point. Each two points of $\mathbb{H}$ lie on exactly one geodesic. Through a point off a geodesic $\gamma$ pass infinitely many geodesics that do not meet $\gamma$. So Euclid's axiom of parallels fails in $\mathbb{H}$, and the other axioms of plane geometry hold. This is the model of a non-Euclidean geometry that Beltrami found in 1868 [@beltrami1868]. The distance of the points $(0, v_1)$ and $(0, v_2)$ is $\lvert \log(v_2/v_1) \rvert$ (@exr:ccs-distance).

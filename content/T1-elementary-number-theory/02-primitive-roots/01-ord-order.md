@@ -27,6 +27,9 @@ Let $\gcd(a, n) = 1$ and $d = \operatorname{ord}_n(a)$. Then $a^m \equiv 1 \pmod
 Divide $m$ by $d$: $m = qd + r$ with $0 \leq r < d$. Then $a^m = (a^d)^q a^r \equiv a^r$. If $a^m \equiv 1$, then $a^r \equiv 1$, and $r = 0$, since $d$ is the least positive exponent that gives 1. So $d \mid m$. Conversely, if $m = qd$, then $a^m = (a^d)^q \equiv 1$. For the second claim, let $i \geq j$ and multiply $a^i \equiv a^j$ by the inverse of $a^j$: it holds exactly when $a^{i-j} \equiv 1$, that is, when $d \mid i - j$. Euler's theorem and the first claim give $d \mid \varphi(n)$.
 :::
 
+::: lean prop:ord-divides
+:::
+
 So the powers $1, a, a^2, \dots, a^{d-1}$ are $d$ different units, and after them the list repeats with period $d$. On a clock of the units, the powers of $a$ form a closed cycle of length $d$, as in @fig:ord-opening. The proposition also makes large powers easy. Modulo 11, $3^{1000} \equiv 1$, since $5 \mid 1000$.
 
 @fig:ord-orders-table shows the orders for all moduli up to 20. In some rows an order equal to $\varphi(n)$ appears, and in the rows of 8, 12, 15, 16 and 20 it does not. @sec:ord-which-n explains this pattern.

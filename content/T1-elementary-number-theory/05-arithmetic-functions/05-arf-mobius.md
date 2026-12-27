@@ -54,6 +54,9 @@ $$
 @thm:ord-sum-phi says $\mathrm{id} = \varphi * \mathbf{1}$, so $\varphi = \mathrm{id} * \mu$ by @thm:arf-mobius-inversion. This is the sum. Only the squarefree divisors count, and these are the products of the subsets of the primes of $n$. So the sum is $n$ times the expansion of the product $\prod_{p \mid n} (1 - 1/p)$.
 :::
 
+::: lean prop:arf-phi-mobius
+:::
+
 ::: example ex:arf-mangoldt-inversion (The von Mangoldt function by inversion)
 Let $n = p_1^{a_1} \cdots p_r^{a_r}$. The divisors $d$ with $\Lambda(d) \neq 0$ are the powers $p_i^j$ with $1 \leq j \leq a_i$, and each contributes $\log p_i$. So
 $$

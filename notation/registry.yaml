@@ -344,6 +344,8 @@ symbols:
     local:
       - meaning: the eigenspace E_\lambda(A) of a matrix A for its eigenvalue \lambda
         scope: A1/08-eigenvalues
+      - scope: N24/01-volterra-equations
+        meaning: 'the Mittag-Leffler function, the sum of z^n / \Gamma(n\beta + 1), as E_\beta(z)'
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -1055,6 +1057,8 @@ symbols:
         meaning: 'the number of open vertices at which the algorithm of Kleitman and Winston stops'
       - scope: P5/06-universal-coding
         meaning: 'the time until a letter or a word comes back'
+      - scope: N24/01-volterra-equations
+        meaning: 'the operator with the resolvent kernel r'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1419,6 +1423,8 @@ symbols:
         meaning: 'the coin measure on the Cantor space 2^\omega, which gives the set [s] the value 2^{-len(s)}'
       - scope: F14/04-hopf-algebras
         meaning: 'the product \mu : M \otimes M \to M of a monoid object, an algebra or a Hopf algebra, and \mu_k the product of k factors'
+      - scope: N24/01-volterra-equations
+        meaning: 'the mean of a life'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1469,6 +1475,8 @@ symbols:
         meaning: 'the rate of a sponge'
       - scope: C9/07-elliptic-curves
         meaning: 'the prime order of the large subgroup of a curve of the family BLS12'
+      - scope: N24/01-volterra-equations
+        meaning: 'the resolvent kernel of k, as r(t, s), or the resolvent of a convolution kernel, as r(t)'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -2010,6 +2018,8 @@ symbols:
         scope: F6
       - scope: F14/08-coends-day-convolution
         meaning: 'the composite of two morphisms, or of two profunctors, first the right one and then the left one'
+      - scope: N24/01-volterra-equations
+        meaning: 'the composition of two kernels on the triangle, (a \circ b)(t, s) = \int_s^t a(t, x) b(x, s) dx'
   - latex: '\operatorname{id}_{.}'
     meaning: the identity function of a set
     concept: identity-function
@@ -3824,6 +3834,8 @@ symbols:
         meaning: 'the convolution of two functions on a compact group, as f * h'
       - scope: N16
         meaning: 'the convolution over a factor of a kernel H and a function f, the integral of H(x, x'') f(x'') for the conditional measure at x'
+      - scope: N24/01-volterra-equations
+        meaning: 'the convolution on the half-line, the integral of a(t - s) b(s) over (0, t)'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -4022,6 +4034,8 @@ symbols:
         meaning: 'the derivative of the auxiliary function of order m on the diagonal, with the powers of the logarithms divided out, as \varphi_m'
       - scope: F14
         meaning: 'the map $F(A) \otimes F(B) \to F(A \otimes B)$ of a lax monoidal functor F, as \varphi_{A, B}'
+      - scope: N24/01-volterra-equations
+        meaning: 'a character of the algebra \mathbb{C}\delta \oplus L^1(0, \infty), as \varphi_z for Re z >= 0 and \varphi_\infty'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4069,6 +4083,8 @@ symbols:
         meaning: the height of a box
       - scope: C9/07-elliptic-curves
         meaning: 'the cofactor of a curve of the family BLS12'
+      - scope: N24/01-volterra-equations
+        meaning: 'the renewal density of f, the resolvent of f'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4299,6 +4315,8 @@ symbols:
         meaning: 'the delta of an option, the derivative of its price in the price of the stock'
       - scope: F14/04-hopf-algebras
         meaning: 'the coproduct \Delta : C \to C \otimes C of a comonoid object, a coalgebra or a bialgebra'
+      - scope: N24/01-volterra-equations
+        meaning: 'the triangle of all (t, s) with 0 <= s <= t <= T'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -7557,6 +7575,8 @@ symbols:
         meaning: the Fourier transform of an integrable function f on the real line, the integral of f(x) e^{-2 pi i x xi} dx
       - scope: T3/09-exponential-sums
         meaning: the finite Fourier transform of a function g of period q, the sum of g(n) e(hn/q), as \hat g(h)
+      - scope: N24/01-volterra-equations
+        meaning: 'the Laplace transform of f, as \hat f(z) for complex z'
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -8058,6 +8078,8 @@ symbols:
         meaning: 'the constant 2^{-k(k+1)} of the hypergraph container lemma'
       - scope: C9/10-learning-with-errors
         meaning: 'the parameter of the Lovász condition, here $\frac34$'
+      - scope: N24/01-volterra-equations
+        meaning: 'the unit of the algebra \mathbb{C}\delta \oplus L^1(0, \infty)'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -8631,6 +8653,8 @@ symbols:
         meaning: 'the infinite game with moves in \omega that player I wins if the play is in A, as G(A)'
       - scope: F14/04-hopf-algebras
         meaning: 'the set of the group-like elements of a coalgebra'
+      - scope: N24/01-volterra-equations
+        meaning: 'the probability that a life is longer than t, the integral of f over (t, \infty)'
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -9870,6 +9894,8 @@ symbols:
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{k}, for a Cartan involution'
       - scope: P8/11-applications
         meaning: 'a bound for the tails of the projections, or for the length, of a random vector X'
+      - scope: N24/01-volterra-equations
+        meaning: 'the operator with the Volterra kernel k, (Ku)(t) = \int_0^t k(t, s) u(s) ds'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11540,6 +11566,8 @@ symbols:
         meaning: an adversary
       - scope: A10
         meaning: 'an abelian category'
+      - scope: N24/01-volterra-equations
+        meaning: 'the Banach algebra \mathbb{C}\delta \oplus L^1(0, \infty) with the convolution'
   - latex: '\mu_0'
     meaning: the finitely additive function on the cylinder algebra that a projective family gives
     concept: kolmogorov-extension-theorem
@@ -11770,6 +11798,8 @@ symbols:
         meaning: the smallest size of the shadow of m sets of size k, as partial_k(m)
       - scope: T8/08-roth
         meaning: 'the divided derivative of a polynomial P for a multi-index J, the derivative of order J divided by j_1! \cdots j_m!, as \partial_J P'
+      - scope: N24/01-volterra-equations
+        meaning: 'the derivative of a kernel k(t, s) in t, as \partial_1 k'
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -12688,6 +12718,8 @@ symbols:
         meaning: the generating function of the number of children
       - scope: N9/10-conservation-laws
         meaning: the flux of a conservation law, a function of the value u
+      - scope: N24/01-volterra-equations
+        meaning: 'the density of a life, or the right side of an equation of the first kind'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -17728,6 +17760,15 @@ symbols:
     meaning: 'the number (k + 1)_n/n! for a real k > -1, with k as an upper index and not as an exponent'
     concept: cesaro-mean-of-order
     volume: N23
+  # N24 Integral Equations, Chapter 1
+  - latex: 'k_n'
+    meaning: 'the iterated kernels of a Volterra kernel k, k_1 = k and k_{n+1} = k \circ k_n'
+    concept: iterated-kernel
+    volume: N24
+  - latex: 'L^1_{\mathrm{loc}}'
+    meaning: 'the measurable functions on (0, \infty) that are integrable on (0, T) for each T > 0'
+    concept: volterra-resolvent-kernel
+    volume: N24
   # P7 Mathematical Statistics, Chapter 4
   - latex: '\phi^*'
     meaning: a best test for the problem in question

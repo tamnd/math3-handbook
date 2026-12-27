@@ -1,7 +1,7 @@
 ---
 title: Trụ, nón và phép treo
 source: content/G5-algebraic-topology/01-homotopy/05-htpy-cylinder.md
-source_hash: "b9283cb1"
+source_hash: "2776b223"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Nếu $A$ và $B$ đều là các co rút biến dạng của một không gian 
 
 ::: proof
 Theo @lem:htpy-deformation-equivalence, các phép bao hàm của $A$ và của $B$ vào $Z$ là các tương đương đồng luân. Vậy $A \simeq Z$ và $Z \simeq B$, và $A \simeq B$ vì $\simeq$ là một quan hệ tương đương trên các không gian (@sec:htpy-equivalence).
+:::
+
+::: lean prop:htpy-common-retract
 :::
 
 Chẳng hạn, hình vành khăn đóng $1 \le |x| \le 2$ có các phép co rút biến dạng lên đường tròn trong và lên đường tròn ngoài của nó, qua chuyển động theo tia của @prop:htpy-punctured-space. Một ví dụ ít hiển nhiên hơn là trụ ánh xạ $M_\varphi$ của phép co $\varphi \colon \Theta \to S^1 \vee S^1$ của @prop:htpy-theta. Nó co rút biến dạng lên $S^1 \vee S^1$ theo @thm:htpy-mapping-cylinder, và lên đồ thị theta theo @prop:htpy-hep-retract ở dưới. Chiều ngược lại của @prop:htpy-common-retract cũng đúng, và @sec:htpy-extension phát biểu nó: hai không gian cùng kiểu đồng luân là các co rút biến dạng của một không gian.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/10-liouville-arnold/exercises.md
-source_hash: "31993953"
+source_hash: "2fdc8cb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,4 +91,7 @@ Một nhóm con rời rạc của $\mathbb{R}$ là nhóm cyclic (@prop:larn-disc
 example (G : AddSubgroup ℝ) (h : ¬ IsAddCyclic G) : Dense (G : Set ℝ) := by
   sorry
 ```
+:::
+
+::: lean exr:larn-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: Số nguyên Gauss
 source: content/T1-elementary-number-theory/06-sums-of-squares/04-sqs-gaussian.md
-source_hash: "78810ceb"
+source_hash: "1c316880"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ N(\rho) = |\alpha / \beta - \kappa|^2 \, N(\beta) = \bigl( (s - m)^2 + (t - n)^2
 $$
 :::
 
+::: lean prop:sqs-gaussian-division
+:::
+
 Thương $\kappa$ là điểm lưới gần $\alpha / \beta$ nhất, như trong @fig:sqs-gaussian-division.
 
 ::: figure fig:sqs-gaussian-division {fig=t1-sqs-gaussian-division width=0.6}
@@ -68,7 +71,7 @@ Kết quả $\gamma$ là một ước chung lớn nhất của $\alpha$ và $\be
 
 ## Các số nguyên tố Gauss
 
-::: theorem thm:sqs-gaussian-primes (Các số nguyên tố Gauss)
+::: theorem thm:sqs-gaussian-primes (Các số nguyên tố Gauss) {lean="none: thư viện này có các số nguyên tố hữu tỉ vẫn là số nguyên tố trong các số nguyên Gauss, nhưng không có danh sách tất cả các số nguyên tố Gauss sai khác một đơn vị"}
 Không kể các đơn vị, các số nguyên tố Gauss là:
 
 - $1 + i$, có chuẩn 2;
