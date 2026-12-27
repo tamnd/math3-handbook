@@ -345,6 +345,8 @@ symbols:
         meaning: 'the projection onto the step functions with N equal steps on (0, 1), as P_N'
       - scope: F14/11-tannakian-categories
         meaning: 'the smallest subobject of X^n whose space contains the identity of \omega(X), as P_X, a projective generator of \langle X \rangle'
+      - scope: F14/12-deligne-theorem
+        meaning: 'the action of a permutation w on X^{\otimes n}, as P_w'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -3629,6 +3631,8 @@ symbols:
       - scope: D7/06-set-systems
         meaning: the shift S_ij(F) of a family F of sets, which replaces j by i where the result is new
         concept: compression-set-family
+      - scope: F14/12-deligne-theorem
+        meaning: 'the Schur functor of a partition \lambda, as S_\lambda(X), the image of the idempotent e_\lambda on X^{\otimes n}'
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -7802,6 +7806,8 @@ symbols:
     local:
       - scope: A10/11-triangulated-categories
         meaning: a triangulated subcategory of a triangulated category
+      - scope: F14/12-deligne-theorem
+        meaning: 'the ideal of the negligible morphisms of a spherical category'
   # G1 Topology, Chapter 12
   - latex: '\operatorname{ev}'
     meaning: the evaluation map, ev(f, x) = f(x)
@@ -7913,6 +7919,8 @@ symbols:
         meaning: the squared distance L_p(z) = |z - p|^2 from a point p
       - scope: N16/12-amenable-groups
         meaning: 'the left shift of a function on a group, (L_s\varphi)(g) = \varphi(sg)'
+      - scope: F14/12-deligne-theorem
+        meaning: 'the image of the Jordan block J_j in the Verlinde category, as L_j'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -8297,6 +8305,8 @@ symbols:
         meaning: the absolute ramification index of a field K with a discrete valuation, the valuation of p, as e_K
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the singular functions of an integral operator K, orthonormal with K e_n = s_n \tilde e_n'
+      - scope: F14/12-deligne-theorem
+        meaning: 'an idempotent of K[S_n] of rank 1 on the Specht module of \lambda, as e_\lambda'
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -17132,6 +17142,9 @@ symbols:
     meaning: 'the sum of \beta_k I_i(\alpha_k) over k, for the exponents \alpha_k and the coefficients \beta_k of a formal sum'
     concept: lindemann-weierstrass-theorem
     volume: T8
+    local:
+      - scope: F14/12-deligne-theorem
+        meaning: 'the Jucys-Murphy element in K[S_n], the sum of the transpositions (j \ \ i) with j < i'
   - latex: '[\alpha]'
     meaning: 'the formal exponential with the exponent \alpha, an element of the ring \mathcal{E} of the formal sums'
     concept: exponential-sum-algebraic
@@ -18785,4 +18798,23 @@ symbols:
     volume: F14
   - latex: 'A_X'
     meaning: 'the algebra of the natural endomorphisms of the functor \omega on the subcategory \langle X \rangle'
+    volume: F14
+  # F14 Monoidal Categories, Chapter 12
+  - latex: '\operatorname{cyc}(.)'
+    meaning: 'the number of cycles of a permutation w, with the fixed points, as \operatorname{cyc}(w)'
+    volume: F14
+  - latex: '\operatorname{ptr}_{.}'
+    meaning: 'the partial trace of a morphism Z \otimes X \to Y \otimes X over X, as \operatorname{ptr}_X'
+    volume: F14
+  - latex: '\mathsf{Par}(.)'
+    meaning: 'the partition category with the parameter t, as \mathsf{Par}(t)'
+    concept: deligne-category
+    volume: F14
+  - latex: '\operatorname{Rep}(S_t)'
+    meaning: 'the Deligne category, the envelope of the partition category with the parameter t'
+    concept: deligne-category
+    volume: F14
+  - latex: '\mathsf{Ver}_{.}'
+    meaning: 'the Verlinde category in characteristic p, as \mathsf{Ver}_p'
+    concept: verlinde-category
     volume: F14
