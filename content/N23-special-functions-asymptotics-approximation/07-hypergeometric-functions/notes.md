@@ -6,7 +6,7 @@ title: Notes
 
 Leonhard Euler found two transformations of the series, and Pfaff, Jacobi and Gudermann gave other proofs. Kummer tells this at the start of his paper of 1836 [@kummer1836].
 
-Carl Friedrich Gauss made the series a function of four quantities, in the memoir that he presented in January 1812 [@gauss1813b]. In its fifth section he lists 23 known functions that are cases of $F$. Then he gives the 15 contiguous relations. For the convergence at 1 he promises proofs "with all rigor", for readers who like the methods of the ancient geometers. His value of $F(a, b; c; 1)$ comes from the step from $c$ to $c + 1$, as in @thm:hygf-gauss. The limit of the product there is a new function for him, and he takes this product as the definition of the gamma function.
+Carl Friedrich Gauss made the series a function of four quantities, in the memoir that he presented in January 1812 [@gauss1813b]. In its fifth article he lists 23 known functions that are cases of $F$. Then he gives the 15 contiguous relations. For the convergence at 1 he promises proofs "with all rigor", for readers who like the methods of the ancient geometers. His value of $F(a, b; c; 1)$ comes from the step from $c$ to $c + 1$, as in @thm:hygf-gauss. The limit of the product there is a new function for him, and he takes this product as the definition of the gamma function.
 
 The memoir is only a first part, and Gauss never published the second one. It was found in his papers and printed in 1866 [@gauss1866b]. The manuscript has the date November 1811. It starts from the differential equation. It contains the connection between $z$ and $1 - z$, and Gauss says why he wants it: the series is slow between 0.5 and 1. The case with a logarithm is there too. Equation 101 is our @thm:hygf-quadratic.
 
@@ -14,7 +14,7 @@ Ernst Eduard Kummer did not know this second part, but he knew that it was missi
 
 Ernest William Barnes developed the theory again in 1908, from integrals of gamma functions [@barnes1908]. Hjalmar Mellin had studied such integrals before him, and they have the names of both.
 
-Roger Apéry's proof that $\zeta(3)$ is irrational is from 1979 [@apery1979]. The numbers of @exr:hygf-apery are the denominators in his approximations, and each of them is a ${}_4F_3$ at 1. For $\zeta(5)$ no refereed proof is known on December 27, 2026. Three preprints claim one: Fauzan in September 2026 [@fauzan2026], Davidson on December 4, 2026 [@davidson2026], and OpenAI on December 9, 2026 [@openai2026q]. The last one claims more, namely that $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ are algebraically independent. This chapter uses none of them.
+Roger Apéry announced his proof that $\zeta(3)$ is irrational in June 1978, in a lecture in Marseille. His paper is from 1979 [@apery1979]. The numbers of @exr:hygf-apery are the denominators in his approximations, and each of them is a ${}_4F_3$ at 1. For $\zeta(5)$ no refereed proof is known on December 27, 2026. Three preprints of 2026 claim one: Fauzan in September 2026 [@fauzan2026], Davidson on December 4, 2026 [@davidson2026], and OpenAI on December 9, 2026 [@openai2026q]. The last one claims more, namely that $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ are algebraically independent. This chapter uses none of them.
 
 ## Where it goes
 

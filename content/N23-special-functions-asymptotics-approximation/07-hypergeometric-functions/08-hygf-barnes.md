@@ -32,7 +32,7 @@ On a vertical line, for large $|t|$, this gives
 $$ |\Phi(\sigma + it)| \le C_1 \, |z|^\sigma \, |t|^{\kappa} \, e^{-(\pi - \omega) |t|} , $$ {#eq:hygf-barnes-bound}
 and $C_1$ can be the same for all $\sigma$ in a bounded interval. So the integral converges absolutely. For $z$ in a compact subset of $\mathbb{C} \setminus [0, \infty)$ the bound is uniform, and by @lem:gmfn-parameter the integral along the line is holomorphic in $z$. The integrals along the small circles are holomorphic too.
 
-*The path moves to the right.* Let $0 < |z| < 1$ and $N \ge 0$. By @eq:hygf-barnes-bound the integrals along horizontal segments between $\operatorname{Re} s = -\delta$ and $\operatorname{Re} s = N + \frac12$ tend to 0 as $|t| \to \infty$. The residue theorem gives
+*The path moves to the right.* Let $0 < |z| < 1$, and let $N \ge 0$ be so large that $\operatorname{Re} p < N + \frac12$ for each of the poles $p$ with a circle. By @eq:hygf-barnes-bound the integrals along horizontal segments between $\operatorname{Re} s = -\delta$ and $\operatorname{Re} s = N + \frac12$ tend to 0 as $|t| \to \infty$. The residue theorem gives
 $$ \frac{1}{2\pi i} \int_L \Phi(s) \, ds = -\sum_{n=0}^{N} \operatorname{Res}_{s=n} \Phi + \frac{1}{2\pi i} \int_{N + 1/2 - i\infty}^{N + 1/2 + i\infty} \Phi(s) \, ds , $$
 because the circles around the poles $p$ take away exactly the residues at these $p$. The residue of $\Gamma$ at $-n$ is $\frac{(-1)^n}{n!}$ (@prop:gz-gamma-residues), so the residue of $\Gamma(-s)$ at $s = n$ is $-\frac{(-1)^n}{n!}$, and
 $$ -\operatorname{Res}_{s=n} \Phi = \frac{\Gamma(a + n) \, \Gamma(b + n)}{\Gamma(c + n)} \cdot \frac{(-1)^n}{n!} \, (-z)^n = \frac{\Gamma(a) \, \Gamma(b)}{\Gamma(c)} \cdot \frac{(a)_n (b)_n}{(c)_n \, n!} \, z^n . $$
@@ -58,7 +58,7 @@ $$ \frac{1}{2\pi i} \int_{-i\infty}^{i\infty} \Gamma(a + s) \Gamma(b + s) \Gamma
 ::: proof
 We write one pair of gamma functions as a Beta integral. The other pair then gives a power, by the integral of Barnes. All integrals over $s$ are along the imaginary axis.
 
-*Two gamma functions.* Let $x > 0$. We use @eq:hygf-barnes with the parameters $b + d$, $1$, $1$ and with $z = -x$. There $F(b + d, 1; 1; -x) = (1 + x)^{-b-d}$. The line $\operatorname{Re} s = -\operatorname{Re} d$ separates the poles of $\Gamma(b + d + s)$ from those of $\Gamma(-s)$. We replace $s$ by $s - d$ and get
+*Two gamma functions.* Let $x > 0$. We use @eq:hygf-barnes with the parameters $b + d$, $1$, $1$ and with $z = -x$. There $F(b + d, 1; 1; -x) = (1 + x)^{-b-d}$. The line $\operatorname{Re} s = -\operatorname{Re} d$ separates the poles of $\Gamma(b + d + s)$ from those of $\Gamma(-s)$. The factors $\Gamma(1 + s)$ in the numerator and in the denominator cancel, so their poles do not matter. We replace $s$ by $s - d$ and get
 $$ \frac{1}{2\pi i} \int_{-i\infty}^{i\infty} \Gamma(b + s) \, \Gamma(d - s) \, x^s \, ds = \Gamma(b + d) \, x^d (1 + x)^{-b-d} . $$ {#eq:hygf-barnes-two}
 
 *The other two.* For $\operatorname{Re} s = 0$, the substitution $t = \frac{x}{1 + x}$ in the Beta integral gives

@@ -58,7 +58,7 @@ The speed of a series depends on the absolute value of its argument. So we take 
 The regions of the plane in which each of the six arguments has the least absolute value. The borders are the circles $|z| = 1$ and $|z - 1| = 1$ and the line $\operatorname{Re} z = \frac12$. All six regions meet at the points $e^{i \pi/3}$ and $e^{-i\pi/3}$ (dots).
 :::
 
-The differential equation helps at these points. The function $F$ is holomorphic in the disc with center $\frac z2$ and radius $|1 - \frac z2|$, because its only finite singular point is 1. For $z = e^{i\pi/3}$ this radius is $\frac{\sqrt3}{2}$, and $z$ has the distance $\frac12$ from the center. So the Taylor series at $\frac z2$ converges like a geometric series with the ratio $\frac{1}{\sqrt3} = 0.577$. The equation gives a recurrence for its coefficients. The value and the derivative at $\frac z2$ come from the series at 0.
+The differential equation helps at these points. For $\operatorname{Re} z \le 2$ the function $F$ is holomorphic in the disc with center $\frac z2$ and radius $|1 - \frac z2|$, because its only finite singular point is 1. For $z = e^{i\pi/3}$ this radius is $\frac{\sqrt3}{2}$, and $z$ has the distance $\frac12$ from the center. So the Taylor series at $\frac z2$ converges like a geometric series with the ratio $\frac{1}{\sqrt3} = 0.577$. The equation gives a recurrence for its coefficients. The value and the derivative at $\frac z2$ come from the series at 0.
 
 ::: algorithm alg:hygf-choice (F by the best argument)
 Input: $a$, $b$, $c$ with $c \notin \{0, -1, -2, \dots\}$, and $z \in \mathbb{C} \setminus [1, \infty)$. Output: an approximation of $F(a, b; c; z)$.
