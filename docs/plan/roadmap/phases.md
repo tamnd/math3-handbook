@@ -13,7 +13,7 @@ This file sets the order in which the 302 volumes are written. The phases 0 to 3
 | 4. Year two | v1.x, then v2.0.0 | the 17 year 2 volumes and D11 | 18 | 7,221 |
 | 5. Year three | v2.x, then v3.0.0 | the 17 year 3 volumes | 17 | 7,280 |
 | 6. Year four | v3.x, then v4.0.0 | the 12 year 4 volumes | 12 | 5,022 |
-| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 37,842 |
+| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 37,872 |
 | 8. Research | v5.x, then v6.0.0 | the 137 research volumes, with shelf X | 137 | 55,600 |
 | S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,796 |
 | Total | | | 302 | 122,724 |
