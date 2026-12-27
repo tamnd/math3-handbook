@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-berg-levels.py in Vietnamese.
+'(a)~the ball': '(a)~hình cầu'
+'(b)~the bidisc': '(b)~song đĩa'
+alt:
+  n15-berg-levels: "Hai hình vẽ có các trục |z| và |w| từ 0 đến 1. Bên trái: một phần tư hình tròn, với sáu cung một phần tư đường tròn quanh 0, càng gần biên càng gần nhau hơn. Bên phải: một hình vuông, với sáu đường cong quanh 0. Các đường cong ở trong gần như tròn, và các đường cong ở ngoài đến gần góc của hình vuông."

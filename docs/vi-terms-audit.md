@@ -6523,6 +6523,9 @@ Words that need a choice:
 | to shatter (a set); neighbor (of a vertex); half graph | phá vỡ hoàn toàn; đỉnh kề; nửa đồ thị |
 | staircase (in a picture); small doubling | hình bậc thang; hệ số nhân đôi nhỏ |
 | normality (of forking); distal structure | tính chuẩn tắc; cấu trúc distal |
+| restricted analytic function; algebraic part (of a set) | hàm giải tích hạn chế; phần đại số |
+| cylindrical algebraic decomposition; sample point | phân hoạch đại số hình trụ; điểm mẫu |
+| open core; refinement (of a cell decomposition) | lõi mở; phép làm mịn |
 
 Terms that the plan homes, by chapter:
 
@@ -6933,6 +6936,8 @@ Words that need a choice:
 | colimit; derived limit; flasque sheaf | đối giới hạn; giới hạn dẫn xuất; bó nhão |
 | slice (of a set or a box); obstruction | mặt cắt; trở ngại |
 | Oka manifold; contractible space | đa tạp Oka; không gian co rút được |
+| transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
+| complete orthonormal system | hệ trực chuẩn đầy đủ |
 
 Terms that the plan homes, by chapter:
 

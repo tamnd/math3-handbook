@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-omin-opening.py in Vietnamese.
+alt:
+  f8-omin-opening: "Hai đồ thị đặt cạnh nhau. Bên trái: đồ thị của x lập phương trừ x, cắt trục tại -1, 0 và 1. Trên trục, phần từ -1 đến 0 và phần ở bên phải 1 được vẽ đậm và có màu, với các vòng tròn rỗng ở các đầu mút. Bên phải: đồ thị của hàm sin từ -7 đến 7, với năm không điểm được đánh dấu trên trục."
