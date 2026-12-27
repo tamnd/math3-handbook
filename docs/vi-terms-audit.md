@@ -5882,7 +5882,7 @@ Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ họ
 
 These words were decided from the plan (docs/plan/84_c7.md) and compared with the registry and with the Vietnamese pages of C4, D1, D3, D12, D14 and P5. They hold for the whole volume. The words of C4, D1, D3, D12, A1 and P1 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Tối ưu tổ hợp, as the where-next pages of C4, D3, D12 and D14 have it.
 
-These words have no firm source and wait for a native reader (#2560): submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap and one-tree. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): preflow, excess and active vertex (of a flow), order of largest adjacency, submodular, unimodular (of a matrix), moat, contraction of a set of vertices, blossom inequality, uncrossing, laminar, T-join, polymatroid, circuit of a matroid, extended formulation, dual fitting, integrality gap and one-tree. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -5962,7 +5962,29 @@ Words from the pages of Chapter 3, for the later chapters:
 | star (a tree); ring road | hình sao; đường vành đai |
 | checker; round (of an algorithm) | bộ kiểm tra; vòng |
 
-Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung.
+Words from the pages of Chapter 4, for the later chapters:
+
+| English | Vietnamese |
+|---|---|
+| source; sink; room; residual network | đỉnh phát; đỉnh thu; phần còn trống, or chỗ trống in everyday text; mạng thặng dư, as in D12 |
+| full, empty (arc); flow arc | đầy, rỗng; cung có luồng |
+| excess; preflow; active vertex | lượng dư; tiền luồng; đỉnh hoạt động, each with the English word in brackets at the first use |
+| height function; push; relabel; saturating push | hàm độ cao; phép đẩy; phép gán nhãn lại; phép đẩy làm đầy |
+| gap (of heights); highest vertex; first in, first out | khoảng trống, because khe is the gap between two values; đỉnh cao nhất; vào trước, ra trước |
+| fractional cut; amount | lát cắt phân số; lượng |
+| forward arc, reverse arc | cung thuận, cung ngược |
+| supply; demand; circulation; feasible flow | lượng cung cấp, because cung alone is an arc; nhu cầu; lưu thông; luồng chấp nhận được |
+| to send around a cycle; to cancel a cycle | gửi đi một vòng theo chu trình; triệt tiêu một chu trình |
+| successive shortest paths; minimum mean canceling | các đường đi ngắn nhất liên tiếp; triệt tiêu theo trung bình nhỏ nhất |
+| assignment problem; worker; job | bài toán phân công; người thợ; việc |
+| to cross (two sets); to divide (a branch); to separate | chồng chéo nhau; chia cắt; tách |
+| order of largest adjacency; noted cut; critical | thứ tự kề lớn nhất, with the English word in brackets; lát cắt được ghi lại; tới hạn |
+| contraction at random; to destroy, to survive (a cut) | phép co ngẫu nhiên; phá hỏng, sống sót |
+| goods (two kinds in one network); pass (of a queue) | loại hàng; lượt |
+| grid; random network; with high probability | lưới; mạng ngẫu nhiên; với xác suất cao |
+| sparsest cut; expander | lát cắt thưa nhất; đồ thị giãn nở |
+
+Chapter titles: 1 Các bài toán đồ thị và thế nào là một thuật toán tốt; 2 Tập đa diện và tính đối ngẫu của quy hoạch tuyến tính; 3 Đường đi ngắn nhất và cây khung; 4 Luồng và lát cắt.
 
 Terms that the plan homes, by chapter:
 

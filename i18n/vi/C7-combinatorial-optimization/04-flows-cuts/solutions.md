@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:fcut-computing
 1. Tìm một thế chấp nhận được của $D_f$ bằng thuật toán Bellman-Ford, trong $O(nm)$ bước. Thế này tồn tại khi và chỉ khi luồng là rẻ nhất. Nếu không, thuật toán tìm được một chu trình âm.
-2. Nhiều hơn $933259 / 256831 \approx 3.6$ lần.
+2. Gấp $933259 / 256831 \approx 3.6$ lần.
 3. Giá trị của luồng và khả năng thông qua của lát cắt. Bộ kiểm tra còn phải thử rằng luồng nằm trong giới hạn của các khả năng thông qua và được bảo toàn.
 :::
 
@@ -199,7 +199,7 @@ Hãy dựng một mạng với các đỉnh của $G$ và hai đỉnh mới $s$ 
 $$ \tfrac12 x(\delta(U)) + \sum_{v \in U,\ p(v) \ge 0} p(v) + \sum_{v \notin U,\ p(v) < 0} (-p(v)) = \lvert U \rvert - x(E[U]) + q , $$
 trong đó $q = \sum_{p(v) < 0} (-p(v))$ không phụ thuộc vào $U$.
 
-Tập $U$ không được rỗng. Vậy với mỗi đỉnh $r$, hãy thêm một cung từ $s$ đến $r$ với khả năng thông qua lớn hơn tổng của tất cả các khả năng khác, và tính một lát cắt nhỏ nhất. Lát cắt này có $r$ thuộc $U$, và cung mới không được tính vào. Như vậy là $n$ lần tính. Nếu giá trị nhỏ nhất của $\lvert U \rvert - x(E[U])$ gặp được nhỏ hơn 1, thì tập $U$ của nó cho một bất đẳng thức bị vi phạm. Nếu không, $x$ thuộc đa diện.
+Tập $U$ không được rỗng. Vậy với mỗi đỉnh $r$, hãy thêm một cung từ $s$ đến $r$ với khả năng thông qua lớn hơn tổng của mọi khả năng thông qua khác, và tính một lát cắt nhỏ nhất. Lát cắt này có $r$ thuộc $U$, và cung mới không được tính vào. Như vậy là $n$ lần tính. Nếu giá trị nhỏ nhất của $\lvert U \rvert - x(E[U])$ gặp được nhỏ hơn 1, thì tập $U$ của nó cho một bất đẳng thức bị vi phạm. Nếu không, $x$ thuộc đa diện.
 :::
 
 ::: solution exr:fcut-alpha-cuts
