@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dhol-triangle.py in Vietnamese.
+'(a)~the triangle': '(a)~tam giác'
+'(b)~a neighborhood': '(b)~một lân cận'
+alt:
+  n15-dhol-triangle: "Hai đồ thị với các trục |z| và |w|. Bên trái: tam giác được tô màu với các đỉnh (0, 0), (0, 1) và (1, 1). Gốc tọa độ là một chấm rỗng. Bên phải: cùng tam giác đó và một vùng hình chữ L đậm màu hơn, phủ cả góc tại gốc tọa độ. Vùng này là phần của dải ở bên trái 0.6 mà nằm ở bên trái 0.25 hoặc ở phía trên 0.6. Một đường nét đứt khép kín dải."

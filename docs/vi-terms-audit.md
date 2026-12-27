@@ -6904,6 +6904,7 @@ Words that need a choice:
 | spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
 | cusp of a curve; corner at a cusp; sheet over the base | điểm lùi của đường cong; mũi nhọn; tờ |
 | cone; discriminant; proper map | nón; biệt thức; ánh xạ riêng |
+| compact exhaustion; affine function; spherical shell; slit disc; chronicle | phép vét cạn bằng các bao; hàm affine; vỏ cầu; đĩa bị rạch; bài biên niên sử |
 
 Terms that the plan homes, by chapter:
 
