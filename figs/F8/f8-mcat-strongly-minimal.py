@@ -30,9 +30,10 @@ assert len(fixing) == 16
 for b in sub[1:]:
     assert all({h[x] for h in fixing} == set(fiber[b]) for x in fiber[b])
 
-ALT = ("Four columns of four elements each, over a colored band with the four elements 00, 02, 20, 22 of the subgroup. "
-       "Over 00 stand 00, 02, 20, 22 in color. Over 02 stand 01, 03, 21, 23. Over 20 stand 10, 12, 30, 32. Over 22 "
-       "stand 11, 13, 31, 33. An arrow with the label 2x points from each column to its element in the band.")
+ALT = ("Four columns of four elements each, over a colored band with the four elements 00, 02, 20, 22 of the "
+       "subgroup. Over 00 stand 00, 02, 20, 22 in color. Over 02 stand 01, 03, 21, 23. Over 20 stand 10, 12, 30, "
+       "32. Over 22 stand 11, 13, 31, 33. An arrow points from each column to its element in the band, and the "
+       "first arrow has the label 2x. The band has the label 2b = 0, and the columns have the label 2x = b.")
 
 
 @figure("f8-mcat-strongly-minimal", size=(FULL * 0.9, 2.8), alt=ALT)

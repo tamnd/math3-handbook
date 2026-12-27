@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:dial-soundness
 
-1. Two. The first test chooses between the first challenge and the rest, the second one between the other two challenges.
+1. Two, if we merge the last two challenges first. The first test chooses between the first challenge and the rest, the second one between the other two challenges.
 2. The term $V$ goes down: it turns the witness $a$ of $A$ into the witness $V a$ of $B$. The term $X$ goes up: it turns the challenge $y$ to $V a$ into the challenge $X a y$ to $a$.
 3. The value $S_i(S x, y)$ uses $S_i(x, \cdot)$ at another place than $y$, namely at $p(x, U(x), y)$. So the recursion must keep the whole function $\lambda y . \, S_i(x, y)$ and not only one of its values.
 :::

@@ -12,7 +12,7 @@ Read each row from the second column on. If one entry is $1$, then all are $1$. 
 
 The theorem speaks about counts, but its proof finds a reason. In each model of such a theory there is a strongly minimal set, with bases and a dimension as in Chapter 10. The whole model is built up from this set in only one way. So the dimension of one definable set decides the model. The proof in this chapter follows this path, which is due to Baldwin and Lachlan.
 
-Section 11.1 explains the table and the four steps of the proof. Section 11.2 builds large models with few types, and Section 11.3 concludes that the theory is ω-stable. Section 11.4 builds prime models over sets. Sections 11.5 and 11.6 show that no definable set can stay small while the model grows. Section 11.7 finds a strongly minimal set, and Section 11.8 puts the pieces together. Section 11.9 counts the countable models and looks at the questions that Morley's theorem has raised.
+Section 11.1 explains the table and the four steps of the proof. Section 11.2 builds large models with few types, and Section 11.3 concludes that the theory is ω-stable. Section 11.4 builds prime models over sets. Sections 11.5 and 11.6 show that no infinite definable set can stay small while the model grows. Section 11.7 finds a strongly minimal set, and Section 11.8 puts the pieces together. Section 11.9 counts the countable models and looks at the questions that Morley's theorem has raised.
 
 ## Goals
 

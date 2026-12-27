@@ -90,5 +90,5 @@ What the theorem does not give is a witness. From a proof of $\exists y \, P(y)$
 
 1. Translate $\exists x \, \forall y \, (f(x) \le f(y))$ with @eq:dial-negative. Say in words what the result claims.
 2. Which rule of $\mathsf{PA}$ is the only one that is missing in $\mathsf{HA}$? Where does the proof of @thm:dial-negative treat it?
-3. $\mathsf{HA}$ proves $\neg \neg (A \vee \neg A)$ for each formula $A$. Why does this not contradict the fact that it does not prove $A \vee \neg A$ for each $A$?
+3. $\mathsf{HA}$ proves $\neg \neg (A \vee \neg A)$ for each formula $A$. Why does this not contradict the fact that there are formulas $A$ for which it does not prove $A \vee \neg A$?
 :::
