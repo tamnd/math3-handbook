@@ -21,7 +21,7 @@ In $\mathrm{TL}_4(\delta)$ the strand in $e_1 e_2 e_1$ from the upper to the low
 :::
 
 ::: figure fig:rgpv-matchings {fig=f14-rgpv-matchings width=0.95}
-The $14$ planar matchings from $4$ to $4$, each with its normal word from the proof of @thm:rgpv-temperley-lieb. The parentheses show the blocks of a word. The last letter is the highest one in the picture.
+The $14$ planar matchings from $4$ to $4$, each with its normal word from the proof of @thm:rgpv-temperley-lieb. The parentheses show the blocks of a word that has more than one block. The last letter is the highest one in the picture.
 :::
 
 ## Generators and relations
@@ -49,9 +49,9 @@ Remove the arc of $j$ and $j + 1$ from $d$, and bend the strand at the lower poi
 $$ b_j e_i = \begin{cases} e_i \, b_j & i \leq j - 2 , \\ b_{j-1} & i = j - 1 , \\ \delta \, b_j & i = j , \\ b_{j+1} & i = j + 1 , \\ (e_{i-2} \cdots e_j) \, b_i & i \geq j + 2 . \end{cases} $$
 In the last line $e_i$ moves left up to $e_{i-1}$, and $e_i e_{i-1} e_i = e_i$. Then the letters $e_{i-2}, \dots, e_j$ commute with all letters of $b_i$. In each line the letters before the $b$ are in $A'$.
 
-*Normal words.* A *normal word* is a product of blocks
+*Normal words.* A *block* is a word $e_i e_{i-1} \cdots e_j$ with $j \leq i$, in which each index is one less than the index before it. A *normal word* is a product of blocks
 $$ (e_{i_1} e_{i_1 - 1} \cdots e_{j_1}) (e_{i_2} e_{i_2 - 1} \cdots e_{j_2}) \cdots (e_{i_r} e_{i_r - 1} \cdots e_{j_r}) $$ {#eq:rgpv-normal}
-with $i_1 < i_2 < \dots < i_r$, $j_1 < j_2 < \dots < j_r$ and $j_k \leq i_k$. The empty word is normal. We show by induction on $n$ that the normal words span $A_n$. By induction those in $e_1, \dots, e_{n-2}$ span $A'$. We show by downward induction on $j$ that $A' b_j$ is in the span of the normal words. Let $v$ be a normal word in $A'$ with the last letter $e_q$. If $v$ is empty or $q < j$, then $v b_j$ is normal. This includes the case $j = n - 1$. If $q \geq j$, then
+with $i_1 < i_2 < \dots < i_r$ and $j_1 < j_2 < \dots < j_r$. The empty word is normal. We show by induction on $n$ that the normal words span $A_n$. By induction those in $e_1, \dots, e_{n-2}$ span $A'$. We show by downward induction on $j$ that $A' b_j$ is in the span of the normal words. Let $v$ be a normal word in $A'$ with the last letter $e_q$. If $v$ is empty or $q < j$, then $v b_j$ is normal. This includes the case $j = n - 1$. If $q \geq j$, then
 $$ e_q b_j = (e_{n-1} \cdots e_{q+2}) (e_q e_{q+1} e_q) (e_{q-1} \cdots e_j) = (e_q \cdots e_j) (e_{n-1} \cdots e_{q+2}) . $$
 So $v b_j$ is in $A' b_{q+2}$, or in $A'$ if $q = n - 2$. Since $q + 2 > j$, both are in the span.
 

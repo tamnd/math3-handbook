@@ -23,7 +23,7 @@ After this chapter you can:
 - recognize an abelian category with a projective generator as a category of modules;
 - explain teleportation of a quantum state by one zigzag equation;
 - compute traces and dimensions, with signs and with characters;
-- write planar matchings as words in normal form, and check the braid relation for them.
+- write planar matchings as normal words, and check the braid relation for them.
 
 ## Prerequisites
 
