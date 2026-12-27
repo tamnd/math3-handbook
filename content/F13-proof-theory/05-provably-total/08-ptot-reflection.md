@@ -16,7 +16,7 @@ In words: if $T$ proves that a program stops on an input, then it stops on this 
 
 The dots mean that the numerals of $e$ and $x$ stand in the sentence, as in Chapter 1. The circle is the translation into the language of $T$.
 
-If $e$ stops on $x$, then the implication says nothing new, since $\mathsf{PRA}$ proves by a computation that $e$ stops. It says something when $e$ does not stop: then $T$ has no proof that it does. Already one program that never stops and one input give the consistency of $T$, as we will see. $\mathrm{Rfn}_T$ says this for all programs, inputs and proofs at once. In @exr:ptot-one-program you show that $\mathsf{PA}$ proves the implication for one program and one input only if the program does stop.
+If $e$ stops on $x$, then the implication says nothing new, since $\mathsf{PRA}$ proves by a computation that $e$ stops. It says something when $e$ does not stop: then $T$ has no proof that it does. Already one input and one program that runs in a plain loop for ever give the consistency of $T$, as we will see. $\mathrm{Rfn}_T$ says this for all programs, inputs and proofs at once. In @exr:ptot-one-program you show: $\mathsf{PA}$ proves the implication for a given program and input only if the program stops on this input.
 
 ::: example ex:ptot-bad-reflection (A theory that must not trust itself)
 Let $T$ be $\mathsf{PA}$ with the axiom $\neg \mathrm{Con}_{\mathsf{PA}}$, as in @ex:ptot-unsound. $T$ is consistent, so $\mathrm{Con}_T$ is true. But $T$ proves that the search for a contradiction in $\mathsf{PA}$ stops, and it does not stop. So $\mathrm{Rfn}_T$ is false. A theory can be consistent and still give false guarantees for programs.

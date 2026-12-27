@@ -249,7 +249,7 @@ $$ \mathsf{PA} \vdash \forall x \, \exists s \, \bigl( \mathrm{Run}(\bar{e}, x, 
 
 ::: solution exr:ptot-one-program
 
-1. If $e$ stops on $x$, then the code of the run is a number $s$, and $\mathsf{PRA}$ proves by a computation that it is one. So $\mathsf{PA}$ proves $A$, and with it each implication that ends in $A$. For the other direction suppose that $\mathsf{PA}$ proves $\Box_{\mathsf{PA}} A \rightarrow A$. By the theorem of Löb $\mathsf{PA}$ proves $A$. The theorems of $\mathsf{PA}$ are true, so $e$ stops on $x$.
+1. If $e$ stops on $x$, then the code of the run is a number $s$, and $\mathsf{PRA}$ proves by a computation that it is one. So $\mathsf{PA}$ proves $A$, and with it each implication that ends in $A$. For the other direction suppose that $\mathsf{PA}$ proves $\Box_{\mathsf{PA}} A \rightarrow A$. By the theorem of Löb $\mathsf{PA}$ proves $A$. (F5 has another formula for provability. But the proof there needs only the diagonal lemma and the three derivability conditions. For $\Box_{\mathsf{PA}}$ we have them from @lem:hilp-diagonal and @cor:hilp-derivability.) The theorems of $\mathsf{PA}$ are true, so $e$ stops on $x$.
 2. Take a program that runs for ever and the input 0. By part 1 $\mathsf{PA}$ does not prove the implication for this program. But the implication follows from $\mathrm{Rfn}_{\mathsf{PA}}$. So $\mathsf{PA}$ does not prove $\mathrm{Rfn}_{\mathsf{PA}}$. The theorem of Löb takes the place of the second incompleteness theorem here.
 :::
 

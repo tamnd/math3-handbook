@@ -107,7 +107,7 @@ Let $B = \forall z \, C(z)$ be a true sentence, where $C(z)$ is a formula of $\m
 :::
 
 ::: exercise exr:ptot-one-program {level=3}
-Fix a program $e$ and an input $x$. Let $A$ be the sentence of $\mathsf{PA}$ that says "$e$ stops on $x$". For these two numbers the reflection principle says $\Box_{\mathsf{PA}} A \rightarrow A$. The theorem of Löb (@thm:ginc-lob) says: if $\mathsf{PA} \vdash \Box_{\mathsf{PA}} A \rightarrow A$, then $\mathsf{PA} \vdash A$.
+Fix a program $e$ and an input $x$. Let $A$ be the sentence $\exists s \, \mathrm{Run}(\bar{e}, \bar{x}, s)$ of $\mathsf{PRA}$. It says "$e$ stops on $x$". In $\mathsf{PA}$ it stands for its translation. For these two numbers the reflection principle says $\Box_{\mathsf{PA}} A \rightarrow A$, up to equivalence in $\mathsf{PRA}$. The theorem of Löb (@thm:ginc-lob) says: if $\mathsf{PA} \vdash \Box_{\mathsf{PA}} A \rightarrow A$, then $\mathsf{PA} \vdash A$.
 
 1. Show that $\mathsf{PA}$ proves $\Box_{\mathsf{PA}} A \rightarrow A$ if and only if $e$ stops on $x$.
 2. Conclude part 3 of @prop:ptot-beyond-consistency from part 1.
