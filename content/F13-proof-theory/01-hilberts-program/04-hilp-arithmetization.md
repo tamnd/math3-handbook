@@ -81,7 +81,7 @@ Two inductions are at work here, and they live in different places. The inductio
 
 We want to use the theorem for other theories, such as $\mathsf{PA}$. The language of $\mathsf{PA}$ has no sign for the power function. But it has formulas that define the graphs of all computable functions (@prop:ginc-graph), and so one can translate.
 
-::: definition def:hilp-contains-pra (A theory that contains PRA)
+::: definition def:hilp-contains-pra (A theory that contains PRA) {lean="none: Mathlib has no theory PRA"}
 Let $T$ be a theory whose language contains $0$ and $S$. We say that $T$ *contains* $\mathsf{PRA}$ if there is a translation that gives each formula $A$ of $\mathsf{PRA}$ a formula $A^{\circ}$ of $T$ with the same free variables, such that:
 
 1. $\bot^{\circ}$ is $\bot$, $(A \rightarrow B)^{\circ}$ is $A^{\circ} \rightarrow B^{\circ}$, and $A(\bar{n})^{\circ}$ is $A^{\circ}(\bar{n})$ for each number $n$; the code of $A^{\circ}$ is a primitive recursive function of the code of $A$, and $\mathsf{PRA}$ proves these facts;
