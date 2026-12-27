@@ -39,7 +39,7 @@ $$ M = \left( \frac{x^2 y \, (x^2 + y^2 - 2)}{x^2 + y^2} \right)^2 + \left( \fra
 This agrees with @thm:rcfm-hilbert, and the denominator vanishes only at the origin.
 
 ::: figure fig:rcfm-motzkin {fig=f8-rcfm-motzkin width=0.7}
-The graph of the Motzkin polynomial $M(x, y)$ over the square $-1.5 \leq x, y \leq 1.5$, computed on a grid. It touches the plane $z = 0$ at the four points $(\pm 1, \pm 1)$, and $M(0, 0) = 1$. The surface is cut off at the height $z = 2.5$, so the steep parts near the corners of the square are left out.
+The graph of the Motzkin polynomial $M(x, y)$ over the square $-1.5 \leq x, y \leq 1.5$, computed on a grid. It touches the plane $z = 0$ at the four points $(\pm 1, \pm 1)$, and $M(0, 0) = 1$. Dots mark the point $(0, 0, 1)$ and three of the four zeros. The zero $(1, -1)$ is hidden behind the front corner. The surface is cut off at the height $z = 2.5$, so the steep parts near the corners of the square are left out.
 :::
 
 ## The number of squares
