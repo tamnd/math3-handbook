@@ -116,6 +116,7 @@ $\mathrm{IP} = \mathrm{PSPACE}$. Each set in $\mathrm{PSPACE}$ has a protocol wi
 :::
 
 This is [[shamir-theorem|**Shamir's theorem**]] [@shamir1992].
+
 ::: proof
 The inclusion $\mathrm{IP} \subseteq \mathrm{PSPACE}$ is @prop:ipsp-in-pspace. Let $A \in \mathrm{PSPACE}$. By @cor:spcx-tqbf-cnf a function in polynomial time takes $x$ to a formula $\Phi = Q_1 x_1 \cdots Q_n x_n \, \varphi$ such that $x \in A$ if and only if $\Phi$ is true. Here $\varphi$ is a conjunction of $m$ clauses with at most three literals. Let $N$ be the length of $\Phi$. As in @thm:ipsp-sharp-sat we remove repeated literals and clauses that are always true. Then $n, m \leq N$, and $\hat\varphi$ has degree at most $D = N$ in each variable.
 
@@ -139,7 +140,7 @@ For each set $A$ and each extension $\tilde{A}$ of $A$: $\mathrm{PSPACE}^A \subs
 :::
 
 ::: proof
-*A formula with $A$.* Let $M$ decide $B$ in space $p(n)$ with the oracle $A$, and let $x$ have length $n$. We use the proof of @thm:spcx-tqbf again. The bits of a configuration now also describe the query tape: for each cell the bits "it is blank", "it has the letter $1$" and "the head is here". There are still $O(p(n))$ bits. Only the formula $\operatorname{step}(C, D)$ changes. If $C$ is in the query state, then the next state depends on the word $w$ on the query tape. For $\ell = 0, \dots, p(n)$ let $A_\ell(w_1, \dots, w_\ell)$ be a new kind of atom, which is true if $w_1 \dots w_\ell \in A$. For each $\ell$ we add to $\operatorname{step}(C, D)$ a condition. Suppose that in $C$ the first $\ell$ cells of the query tape are not blank and the next one is blank. Then the state of $D$ is "yes" exactly if $A_\ell(w_1, \dots, w_\ell)$. Here $w_i$ is the bit "cell $i$ has the letter $1$" of $C$. In both cases the query tape of $D$ is empty. This adds $O(p(n)^2)$ symbols.
+*A formula with $A$.* Let $M$ decide $B$ in space $p(n)$ with the oracle $A$, and let $x$ have length $n$. We use the proof of @thm:spcx-tqbf again. The bits of a configuration now also describe the query tape: for each cell the bits "it is blank", "it has the letter $1$" and "the head is here". There are still $O(p(n))$ bits. Only the formula $\operatorname{step}(C, D)$ changes. If $C$ is in the query state, then the next state depends on the word $w$ on the query tape. For $\ell = 0, \dots, p(n)$ let $A_\ell(w_1, \dots, w_\ell)$ be a new kind of atom, which is true if $w_1 \dots w_\ell \in A$. For each $\ell$ we add to $\operatorname{step}(C, D)$ a condition for the case that in $C$ exactly the first $\ell$ cells of the query tape are not blank. It says that the state of $D$ is "yes" exactly if $A_\ell(w_1, \dots, w_\ell)$. Here $w_i$ is the bit "cell $i$ has the letter $1$" of $C$. In both cases the query tape of $D$ is empty. This adds $O(p(n)^2)$ symbols.
 
 As before, this gives in polynomial time a formula $Q_1 z_1 \cdots Q_k z_k \, \theta$ that is true exactly if $x \in B$. Here $\theta$ is built from variables and atoms with $\lnot$, $\land$ and $\lor$.
 
