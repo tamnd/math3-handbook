@@ -10,6 +10,10 @@ The recurrence is a symmetric matrix with three diagonals. So the chapter is als
 
 The second half treats the families of Jacobi, Gegenbauer, Laguerre and Hermite. They have explicit formulas for everything: derivatives, differential equations, norms and generating functions. At the end we ask how these polynomials look for a large degree, and how a program computes their zeros.
 
+::: figure fig:opol-simpson {fig=n23-opol-simpson width=1}
+(a) The function $e^x$ with the nodes of Simpson's rule (squares) and the nodes $0$ and $\pm \sqrt{3/5}$ (dots). (b) The errors of the two rules for the integrals of $x^m$ over $[-1, 1]$, for even $m$. Simpson's rule is right up to the degree 3, and the other rule is right up to the degree 5.
+:::
+
 ## Goals
 
 After this chapter you can:

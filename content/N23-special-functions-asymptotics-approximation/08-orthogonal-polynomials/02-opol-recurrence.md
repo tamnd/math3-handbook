@@ -100,11 +100,11 @@ So $\int |p|^2 \, d\mu \ge \lambda$, with equality if and only if $c_j = \lambda
 
 The function $\lambda_n$ is the **Christoffel function** of $\mu$. It has two simple properties. If $n$ grows, more polynomials are allowed, so $\lambda_{n+1}(x) \le \lambda_n(x)$. And $\int |p|^2 \, d\mu \ge \mu(\{x\}) \, |p(x)|^2$, so $\lambda_n(x) \ge \mu(\{x\})$ for all $n$.
 
+For the Legendre weight @fig:opol-christoffel shows $n \, \lambda_n(x)$. At $x = 0$ the values for $n = 5$, $10$ and $20$ are $2.844$, $3.302$ and $3.221$. They approach $\pi$. For $x$ in $(-1, 1)$ the limit is $\pi \sqrt{1 - x^2}$, and we get it in @sec:opol-asymptotics. At the end $x = 1$ the function is much smaller: $\lambda_n(1) = \frac{2}{n^2}$ (@exr:opol-lambda-end). So a polynomial of degree $n$ can have a peak at the end of the interval with a width of order $\frac{1}{n^2}$, and in the middle only one with a width of order $\frac1n$.
+
 ::: figure fig:opol-christoffel {fig=n23-opol-christoffel width=0.8}
 The functions $n \, \lambda_n(x)$ for the Legendre weight and $n = 5$, $10$ and $20$, and the half ellipse $\pi \sqrt{1 - x^2}$ (dashed).
 :::
-
-For the Legendre weight @fig:opol-christoffel shows $n \, \lambda_n(x)$. At $x = 0$ the values for $n = 5$, $10$ and $20$ are $2.844$, $3.302$ and $3.221$. They approach $\pi$. For $x$ in $(-1, 1)$ the limit is $\pi \sqrt{1 - x^2}$, and we get it in @sec:opol-asymptotics. At the end $x = 1$ the function is much smaller: $\lambda_n(1) = \frac{2}{n^2}$ (@exr:opol-lambda-end). So a polynomial of degree $n$ can have a peak at the end of the interval with a width of order $\frac{1}{n^2}$, and in the middle only one with a width of order $\frac1n$.
 
 ::: check chk:opol-recurrence
 1. What are $p_0$ and $b_0$ in terms of the moments $s_0$ and $s_1$?

@@ -83,11 +83,11 @@ $$ \int_{-\infty}^\infty e^{(n+1)t - t^2} \big( 1 + \varepsilon \sin(2\pi t) \bi
 Now let $t = s + \frac{n+1}{2}$. The exponent becomes $-s^2 + \frac{(n+1)^2}{4}$, and $\sin(2\pi t) = \sin(2\pi s + (n+1)\pi) = (-1)^{n+1} \sin(2\pi s)$. The function $e^{-s^2} \sin(2\pi s)$ is odd, so its integral is 0. The rest is the Gaussian integral (@thm:gaussian-integral).
 :::
 
+@fig:opol-stieltjes shows two of these weights. They look different, but no polynomial can see the difference. All the measures $w_\varepsilon(x) \, dx$ have the same polynomials $p_n$, the same numbers $a_n$ and $b_n$, and the same Gauss rules. Here $a_1 = 1.705$, $a_2 = 5.875$, $a_3 = 17.70$, $a_4 = 50.77$ and $a_5 = 142.2$, and the quotients fall toward $e$. So the sequence is not bounded, and part 2 of @thm:opol-favard does not apply.
+
 ::: figure fig:opol-stieltjes {fig=n23-opol-stieltjes width=0.85}
 The weights $w_0(x) = x^{-\ln x}$ and $w_1(x) = w_0(x) (1 + \sin(2\pi \ln x))$ for $0 < x \le 6$. They have the same moments of all orders.
 :::
-
-@fig:opol-stieltjes shows two of these weights. They look quite different, but no polynomial can see the difference. All the measures $w_\varepsilon(x) \, dx$ have the same polynomials $p_n$, the same numbers $a_n$ and $b_n$, and the same Gauss rules. Here $a_1 = 1.705$, $a_2 = 5.875$, $a_3 = 17.70$, $a_4 = 50.77$ and $a_5 = 142.2$, and the quotients fall toward $e$. So the sequence is not bounded, and part 2 of @thm:opol-favard does not apply.
 
 The **moment problem** asks for all measures with given moments $s_0, s_1, s_2, \dots$. We can now say when there is one with an infinite support. If $\mu$ is such a measure, then
 $$ \sum_{i,j=0}^N s_{i+j} \, c_i \, c_j = \int \Big( \sum_{i=0}^N c_i x^i \Big)^2 d\mu > 0 $$ {#eq:opol-moment-condition}

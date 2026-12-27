@@ -4,7 +4,7 @@ title: Large degree, and computing
 
 ## Legendre polynomials of large degree
 
-The proof of @prop:opol-legendre-spacing compared $\sqrt{\sin\theta} \; P_n(\cos\theta)$ with a sine function of the frequency $n + \frac12$. Now we find the amplitude and the phase.
+The proof of @prop:opol-legendre-spacing compared $\sqrt{\sin\theta} \; P_n(\cos\theta)$ with a sine function of the frequency $n + \frac12$. Now we find the amplitude and the phase. @fig:opol-legendre shows the result for the degree 20.
 
 ::: theorem thm:opol-legendre-asymptotic (Legendre polynomials of large degree) {lean="none: Mathlib has no asymptotic forms of the Legendre polynomials"}
 Let $0 < \varepsilon < \frac\pi2$. There is a number $C$ that depends only on $\varepsilon$ such that for all $n \ge 1$ and all $\theta \in [\varepsilon, \pi - \varepsilon]$

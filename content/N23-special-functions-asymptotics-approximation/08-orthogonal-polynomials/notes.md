@@ -14,7 +14,7 @@ Two results of this century show that the subject is alive. In 2009 Doron Lubins
 
 ## Where it goes
 
-Chapter 9 expands a plane wave in Legendre polynomials, and the coefficients are Bessel functions. Chapter 10 uses the selection lemma @lem:opol-selection for monotone functions on $[0, \infty)$. Chapter 12 uses the zeros of the Chebyshev polynomials $U_n$ as nodes, and Chapter 13 bounds the derivative of a polynomial on an interval by the value $T_n'(1)$.
+Chapter 9 expands a plane wave in Legendre polynomials, and the coefficients are Bessel functions. Chapter 10 uses @lem:opol-selection for monotone functions on $[0, \infty)$. Chapter 12 uses the zeros of the Chebyshev polynomials $U_n$ as nodes, and Chapter 13 bounds the derivative of a polynomial on an interval by the value $T_n'(1)$.
 
 The Jacobi matrix is a discrete version of a differential operator of order two. If we take the infinite matrix with all rows as an operator, the measure is its spectral measure. The moment problem is then determinate if and only if this operator has only one self-adjoint extension. Barry Simon's paper treats the whole problem in this way [@simon1998].
 

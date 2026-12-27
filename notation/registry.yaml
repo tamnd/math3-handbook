@@ -1477,6 +1477,8 @@ symbols:
       - scope: G16/05-moment-maps
         meaning: 'the moment map of an action of G on a symplectic manifold M, a map from M to the dual \mathfrak{g}^* of the Lie algebra'
         concept: moment-map
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'a positive measure on the line with finite moments and an infinite support'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -5520,6 +5522,9 @@ symbols:
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
     concept: partial-quotient
     volume: T1
+    local:
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'the nodes of the Gauss rule of a measure'
   - latex: 'p_n/q_n'
     meaning: the n-th convergent of a continued fraction, in lowest terms
     concept: cf-convergent
@@ -11787,6 +11792,8 @@ symbols:
     local:
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the 2n \times 2n matrix with the blocks 0, I_n in the first row and -I_n, 0 in the second'
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'the Jacobi matrix with n rows of a measure'
   # P3 Probability Theory, Chapter 13, symbol tables
   - latex: 'S_k'
     meaning: the partial sum X_1 + \dots + X_k of a sequence
@@ -12922,6 +12929,9 @@ symbols:
     meaning: the invariant measure of a birth and death chain
     concept: birth-death-chain
     volume: P4
+    local:
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'the weights of the Gauss rule of a measure'
   - latex: '\tilde P'
     meaning: the product chain of two copies of P
     volume: P4
@@ -18542,4 +18552,24 @@ symbols:
     volume: G16
   - latex: 'D_\pm'
     meaning: 'the two paths from -\infty to \infty e^{\pm i\pi/3} of the integral for the Airy function Bi'
+    volume: N23
+  # N23 Special Functions, Chapter 8
+  - latex: '\lambda_n(.)'
+    meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'
+    concept: christoffel-function
+    volume: N23
+  - latex: 'w_\varepsilon'
+    meaning: 'the weights x^{-\ln x} (1 + \varepsilon \sin(2\pi \ln x)) of Stieltjes, which have the same moments'
+    volume: N23
+  - latex: 'P_n^{(\alpha,\beta)}'
+    meaning: 'the Jacobi polynomial for the weight (1 - x)^\alpha (1 + x)^\beta'
+    concept: jacobi-polynomial
+    volume: N23
+  - latex: 'C_n^{(\lambda)}'
+    meaning: 'the Gegenbauer polynomial for the weight (1 - x^2)^{\lambda - 1/2}'
+    concept: gegenbauer-polynomial
+    volume: N23
+  - latex: 'L_n^{(\alpha)}'
+    meaning: 'the Laguerre polynomial for the weight x^\alpha e^{-x}'
+    concept: laguerre-polynomial
     volume: N23

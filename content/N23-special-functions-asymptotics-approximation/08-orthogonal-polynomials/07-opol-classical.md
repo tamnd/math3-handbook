@@ -13,10 +13,12 @@ For $n \ge 0$ the polynomials of the table have the degree $n$. Each of them is 
 
 | Name | Symbol | Weight | Normalization |
 |---|---|---|---|
-| **Jacobi polynomial** | $P_n^{(\alpha,\beta)}$ | $(1 - x)^\alpha (1 + x)^\beta$ on $(-1, 1)$ | $P_n^{(\alpha,\beta)}(1) = \frac{(\alpha + 1)_n}{n!}$ |
-| **Gegenbauer polynomial** | $C_n^{(\lambda)}$, $\lambda > -\frac12$, $\lambda \ne 0$ | $(1 - x^2)^{\lambda - 1/2}$ on $(-1, 1)$ | $C_n^{(\lambda)}(1) = \frac{(2\lambda)_n}{n!}$ |
-| **Laguerre polynomial** | $L_n^{(\alpha)}$ | $x^\alpha e^{-x}$ on $(0, \infty)$ | $L_n^{(\alpha)}(0) = \frac{(\alpha + 1)_n}{n!}$ |
-| Hermite polynomial | $H_n$ | $e^{-x^2}$ on $\mathbb{R}$ | the coefficient of $x^n$ is $2^n$ |
+| Jacobi | $P_n^{(\alpha,\beta)}$ | $(1 - x)^\alpha (1 + x)^\beta$ on $(-1, 1)$ | $P_n^{(\alpha,\beta)}(1) = \frac{(\alpha + 1)_n}{n!}$ |
+| Gegenbauer | $C_n^{(\lambda)}$, $\lambda > -\frac12$, $\lambda \ne 0$ | $(1 - x^2)^{\lambda - 1/2}$ on $(-1, 1)$ | $C_n^{(\lambda)}(1) = \frac{(2\lambda)_n}{n!}$ |
+| Laguerre | $L_n^{(\alpha)}$ | $x^\alpha e^{-x}$ on $(0, \infty)$ | $L_n^{(\alpha)}(0) = \frac{(\alpha + 1)_n}{n!}$ |
+| Hermite | $H_n$ | $e^{-x^2}$ on $\mathbb{R}$ | the coefficient of $x^n$ is $2^n$ |
+
+The first line is a **Jacobi polynomial**, the second a **Gegenbauer polynomial** and the third a **Laguerre polynomial**.
 :::
 
 The definition makes sense. By @thm:opol-recurrence the polynomial is a multiple of $p_n$. By @thm:opol-zeros $p_n$ has no zero at an end of the interval, so exactly one multiple has the given value. The given values are not 0. The Hermite polynomials are the same as in N8, because the formula @eq:plch-rodrigues of N8 has the same first coefficient.

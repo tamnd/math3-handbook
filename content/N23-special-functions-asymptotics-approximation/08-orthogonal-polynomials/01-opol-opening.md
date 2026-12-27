@@ -8,10 +8,6 @@ The error is $1.17 \cdot 10^{-2}$. Now we take three other points and other weig
 $$ \tfrac59 \, e^{-\sqrt{3/5}} + \tfrac89 \, e^0 + \tfrac59 \, e^{\sqrt{3/5}} = 2.350336929 . $$ {#eq:opol-three-point}
 The error is $6.5 \cdot 10^{-5}$. We made the same number of function calls, and the error is 178 times smaller. Part (a) of @fig:opol-simpson shows the nodes of both rules.
 
-::: figure fig:opol-simpson {fig=n23-opol-simpson width=1}
-(a) The function $e^x$ with the nodes of Simpson's rule (squares) and the nodes $0$ and $\pm \sqrt{3/5}$ (dots). (b) The errors of the two rules for the integrals of $x^m$ over $[-1, 1]$, for even $m$. Simpson's rule is right up to the degree 3, and the other rule is right up to the degree 5.
-:::
-
 Part (b) shows the reason. Both rules are exact for low powers of $x$, but the second rule is exact for more of them. For odd $m$ both rules give the right value 0. For $m = 4$ Simpson's rule gives $\frac23$ in place of $\frac25$. The rule of @eq:opol-three-point is exact for all polynomials of degree at most 5. For $e^x$ the first powers carry most of the value.
 
 ## Why these points
