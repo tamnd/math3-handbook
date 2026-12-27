@@ -61,7 +61,7 @@ So a perfect matching with a dual solution of the same value is a complete proof
 
 ## In the plane
 
-Let the vertices be points in the plane, and let the cost of a pair be its distance along a straight line. If no $y_v$ is negative, then a dual solution is a real picture. The circles do not overlap, and a moat goes around the circles of the points in $S$ at a constant width. If one moat lies inside another one, the outer one goes around the inner one.
+Let the vertices be points in the plane, and let the cost of a pair be its distance along a straight line. Suppose that no $y_v$ is negative, and that of any two sets with moats one contains the other or they have no common point. Then the dual solution is a real picture. The circles do not overlap, and a moat goes around the circles of the points in $S$ at a constant width. If one moat lies inside another one, the outer one goes around the inner one.
 
 ::: figure fig:wmat-moats {fig=c7-wmat-moats width=0.9}
 Eight points in the plane, with a disk around each point and one moat, the light region with the dashed border, around three of the disks. The thick lines are the cheapest matching. Each thick line runs only through disks and through the moat, and the moat is crossed once.
