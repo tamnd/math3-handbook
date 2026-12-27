@@ -55,7 +55,7 @@ So $|e - tv| < d$ at each point of $K$, and the maximum is less than $d$.
 :::
 
 ::: theorem thm:chba-haar (Haar) {lean="none: Mathlib has no theorem on the uniqueness of best uniform approximations; the proof comes with the Lean file of the volume"}
-Let $V \subseteq C(K)$ be a linear space of dimension $n \ge 1$, and let $K$ have at least $n$ points. Then each $f \in C(K)$ has exactly one best approximation in $V$ if and only if $V$ is a Haar space.
+Let $V \subseteq C(K)$ be a linear space of dimension $n \ge 1$, and let $K$ have at least $n$ points. Then $V$ is a Haar space if and only if every $f \in C(K)$ has exactly one best approximation in $V$.
 :::
 
 *Plan of the proof.* If a Haar space had two best approximations $p$ and $q$, then their mean would be a best one too, and $p = q$ would hold where its error is extreme. By interpolation there are at least $n + 1$ such points, too many zeros for $p - q$. In the other direction, a function $v$ with $n$ zeros gives a linear relation between the values of the functions of $V$ at these zeros. We build an $f$ that this relation keeps at the distance 1 from $V$, and that leaves room for small multiples of $v$.
