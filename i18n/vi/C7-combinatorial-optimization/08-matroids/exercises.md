@@ -37,15 +37,15 @@ Cho $r$ là một hàm có ba tính chất của @thm:mati-rank-axioms, và gọ
 Cho $A_1, \dots, A_n$ và $B_1, \dots, B_n$ là các tập con của $E$. Ta viết $A(I)$ cho hợp của các $A_i$ với $i \in I$, và viết $B(J)$ theo cùng cách đó. Ta tìm $n$ phần tử khác nhau đại diện cho các tập $A_i$, mỗi $i$ một phần tử, và theo một thứ tự khác nào đó, chúng cũng đại diện cho các tập $B_j$.
 
 1. Dùng @prop:mati-rado và matroid của @exr:mati-transversal để chứng minh rằng các phần tử này tồn tại khi và chỉ khi $\lvert A(I) \cap B(J) \rvert \ge \lvert I \rvert + \lvert J \rvert - n$ với mọi $I, J \subseteq \{1, \dots, n\}$.
-2. Một lớp học có $nd$ em được chia thành $n$ đội, mỗi đội $d$ em, để chơi thể thao, và được chia theo một cách khác thành $n$ đội, mỗi đội $d$ em, để chơi nhạc. Chứng minh rằng có thể chọn $n$ em sao cho mỗi đội thuộc cả hai loại có một em trong số đó.
+2. Một lớp học có $nd$ em được chia thành $n$ đội, mỗi đội $d$ em, để chơi thể thao, và được chia theo một cách khác thành $n$ đội, mỗi đội $d$ em, để chơi nhạc. Chứng minh rằng có thể chọn $n$ em sao cho mỗi đội, ở cả hai cách chia, đều có một em trong số đó.
 :::
 
 ::: exercise exr:mati-arborescence {level=2}
-Cho $D$ là một đồ thị có hướng với $n$ đỉnh và một gốc $r$. Hãy mô tả các cây có hướng từ gốc $r$ như các cơ sở chung của một matroid đồ thị và một matroid phân hoạch. Sau đó, từ @cor:mati-common-base hãy suy ra rằng có một cây có hướng như vậy nếu từ $r$ tới được mỗi đỉnh.
+Cho $D$ là một đồ thị có hướng với $n$ đỉnh và một gốc $r$. Hãy mô tả các cây có hướng từ gốc $r$ như các cơ sở chung của một matroid đồ thị và một matroid phân hoạch. Sau đó dùng @cor:mati-common-base để suy ra rằng có một cây có hướng như vậy nếu từ $r$ tới được mỗi đỉnh.
 :::
 
 ::: exercise exr:mati-greedy-half {level=2}
-Cho $w \ge 0$ là các trọng số, và cho $M_1$, $M_2$ là hai matroid trên $E$. Duyệt các phần tử theo trọng số giảm dần, và lấy một phần tử nếu tập vẫn độc lập trong cả hai matroid. Chứng minh rằng kết quả có trọng số ít nhất bằng một nửa trọng số của một tập độc lập chung nặng nhất. Tìm một ví dụ trong đó nó không hơn một nửa bao nhiêu.
+Cho $w \ge 0$ là các trọng số, và cho $M_1$, $M_2$ là hai matroid trên $E$. Duyệt các phần tử theo trọng số giảm dần, và lấy một phần tử nếu tập vẫn độc lập trong cả hai matroid. Chứng minh rằng kết quả có trọng số ít nhất bằng một nửa trọng số của một tập độc lập chung nặng nhất. Tìm một ví dụ trong đó trọng số này không lớn hơn một nửa bao nhiêu.
 :::
 
 ::: exercise exr:mati-red-edges {level=2}
@@ -79,7 +79,7 @@ Cho $G$ là một đồ thị hai phía với hai phía $X$ và $Y$. Hãy viết
 Bài tập này chứng minh rằng thuật toán của Mục 8.8 là đúng. Cho $I$ là một tập độc lập chung có $k$ phần tử, và cho $w = w_1 + w_2$. Với $i = 1, 2$, giả sử $I$ có trọng số $w_i$ lớn nhất trong các tập độc lập của $M_i$ có $k$ phần tử. Với $I = \emptyset$, lấy $w_1 = w$. Cho mỗi cung $y \to x$ của $M_1$ độ dài $w_1(y) - w_1(x)$, và cho mỗi cung $x \to y$ của $M_2$ độ dài $w_2(y) - w_2(x)$.
 
 1. Chứng minh rằng các độ dài này không âm. Với một đường đi từ một phần tử xuất phát $x_0$ đến một phần tử đích $x_m$, hãy cộng $-w_1(x_0) - w_2(x_m)$ vào tổng độ dài các cung của nó. Chứng minh rằng bạn được độ dài của Mục 8.8.
-2. Gọi $d(e)$ là giá trị nhỏ nhất, trên mọi đường đi từ một phần tử xuất phát $x_0$ đến $e$, của $-w_1(x_0)$ cộng với tổng độ dài các cung. Nếu không có đường đi nào, lấy một số lớn. Đặt $w_1' = w_1 + d$ và $w_2' = w_2 - d$. Chứng minh rằng $w_1'(x) \le w_1'(y)$ với mỗi cung $y \to x$ và $w_2'(x) \le w_2'(y)$ với mỗi cung $x \to y$, và dấu bằng xảy ra trên đường đi của thuật toán.
+2. Gọi $d(e)$ là giá trị nhỏ nhất, trên mọi đường đi từ một phần tử xuất phát $x_0$ đến $e$, của $-w_1(x_0)$ cộng với tổng độ dài các cung. Nếu không có đường đi nào, lấy $d(e)$ là một số lớn. Đặt $w_1' = w_1 + d$ và $w_2' = w_2 - d$. Chứng minh rằng $w_1'(x) \le w_1'(y)$ với mỗi cung $y \to x$ và $w_2'(x) \le w_2'(y)$ với mỗi cung $x \to y$, và dấu bằng xảy ra trên đường đi của thuật toán.
 3. Giả sử tới được một phần tử đích. Chứng minh rằng $w_1'(x) \le 0$ với mỗi phần tử xuất phát $x$, và $w_1'(y) \ge 0$ với mỗi $y \in I$. Từ đó kết luận rằng không có tập độc lập nào của $M_1$ có trọng số $w_1'$ lớn hơn $I$. Phát biểu tương ứng cho $M_2$ là gì?
 4. Giả sử đường đi có độ dài nhỏ nhất, và có ít cung nhất trong số các đường đi như vậy. Dùng @lem:mati-exchange để chứng minh rằng $I'$ độc lập trong cả hai matroid.
 5. Chứng minh rằng $I'$ là một tập nặng nhất trong các tập độc lập chung có $k + 1$ phần tử, và $w_1'$ cùng $w_2'$ chứng minh điều đó.

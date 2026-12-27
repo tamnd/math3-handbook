@@ -30,7 +30,7 @@ Thời gian được đo bằng số câu hỏi. Theo @thm:mati-algorithm, số 
 | 20 | 80 | 18.65 | 5 | 2781 |
 | 20 | 160 | 19.00 | 3 | 4531 |
 
-Với hàng cuối, định lý cho phép $20 \cdot 21 \cdot 160 = 67200$ câu hỏi. Chương trình đã hỏi khoảng 4500 câu, vì phần lớn các lần tìm kiếm kết thúc sau vài bước: nhiều phần tử xuất phát là phần tử đích. Khi có nhiều cạnh hơn, các đường đi ngắn hơn. Các lần tìm kiếm khó là các lần cuối, khi chỉ còn ít phần tử tự do.
+Với hàng cuối, định lý cho phép $20 \cdot 21 \cdot 160 = 67200$ câu hỏi. Chương trình đã hỏi khoảng 4500 câu, vì phần lớn các lần tìm kiếm kết thúc sau vài bước: nhiều phần tử xuất phát cũng là phần tử đích. Khi có nhiều cạnh hơn, các đường đi ngắn hơn. Các lần tìm kiếm khó là các lần cuối, khi chỉ còn ít phần tử tự do.
 
 Các thuật toán nhanh hơn dùng điều này. Cunningham đã chặn tổng độ dài của mọi đường đi ngắn nhất, và xử lý cùng lúc các đường đi có cùng độ dài [@cunningham1986]. Các công trình sau cho thấy $O(\lvert E \rvert \, r \log r)$ câu hỏi là đủ [@chakrabarty2019]. Nếu $r$ gần bằng $\lvert E \rvert$, số này vẫn lớn hơn $\lvert E \rvert^2$, và vào năm 2021, một thuật toán cũng đã xuống dưới ranh giới này [@blikstad2021].
 

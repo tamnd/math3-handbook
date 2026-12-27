@@ -85,7 +85,7 @@ $$ r_{M / S}(I) = r(I \cup S) - r(S) \qquad (I \subseteq E \setminus S) . $$ {#e
 :::
 
 ::: proof
-Lấy $I \subseteq E \setminus S$. Mở rộng $K$ bên trong $I \cup S$ thành một tập độc lập $K \cup I'$ có $r(I \cup S)$ phần tử. Vì $K$ tối đại trong $S$, ta có $I' \subseteq I$ và $\lvert I' \rvert = r(I \cup S) - r(S)$. Tập $I'$ độc lập trong $M / S$. Không tập con lớn hơn $I''$ nào của $I$ độc lập, vì khi đó $K \cup I''$ sẽ là một tập con độc lập của $I \cup S$ có nhiều hơn $r(I \cup S)$ phần tử. Vậy tập con lớn nhất của $I$ độc lập trong $M / S$ có $r(I \cup S) - r(S)$ phần tử. Số này không phụ thuộc vào $K$, và $I$ độc lập khi và chỉ khi số này bằng $\lvert I \rvert$.
+Lấy $I \subseteq E \setminus S$. Mở rộng $K$ bên trong $I \cup S$ thành một tập độc lập $K \cup I'$ có $r(I \cup S)$ phần tử. Vì $K$ tối đại trong $S$, ta có $I' \subseteq I$ và $\lvert I' \rvert = r(I \cup S) - r(S)$. Tập $I'$ độc lập trong $M / S$. Một tập con lớn hơn $I''$ của $I$ không thể độc lập trong $M / S$, vì khi đó $K \cup I''$ sẽ là một tập con độc lập của $I \cup S$ có nhiều hơn $r(I \cup S)$ phần tử. Vậy tập con lớn nhất của $I$ độc lập trong $M / S$ có $r(I \cup S) - r(S)$ phần tử. Số này không phụ thuộc vào $K$, và $I$ độc lập khi và chỉ khi số này bằng $\lvert I \rvert$.
 
 Với tiên đề trao đổi, gọi $I, J$ là hai tập độc lập trong $M / S$ với $\lvert I \rvert < \lvert J \rvert$. Khi đó $I \cup K$ và $J \cup K$ độc lập trong $M$, và có thể thêm vào $I \cup K$ một phần tử $e$ của $J \cup K$ không thuộc $I \cup K$. Phần tử này nằm trong $J \setminus I$. Các tiên đề còn lại là rõ ràng.
 :::

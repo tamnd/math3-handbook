@@ -26,7 +26,7 @@ Học xong chương này, bạn có thể:
 - đọc ra một chứng minh cho tính tối ưu từ thuật toán tham lam;
 - dùng một tập $S$ để chứng minh rằng hai matroid không có tập độc lập chung nào lớn hơn;
 - vẽ đồ thị trao đổi và cải thiện một nghiệm dọc theo một đường đi ngắn nhất;
-- xác định một đồ thị có bao nhiêu cây khung không có cạnh chung, và cần bao nhiêu rừng để phủ nó;
+- xác định một đồ thị có bao nhiêu cây khung đôi một không có cạnh chung, và cần bao nhiêu rừng để phủ nó;
 - tách các trọng số thành hai phần để chứng minh rằng một cơ sở chung là nặng nhất;
 - nhận ra các bài toán về hai matroid, và nói được vì sao ba matroid là quá nhiều.
 

@@ -29,7 +29,7 @@ Bất đẳng thức $\le$ là @eq:mati-weak. Ta chứng minh bằng quy nạp t
 
 Trước hết giả sử mỗi phần tử là một phần tử khuyên trong $M_1$ hoặc trong $M_2$. Gọi $S$ là tập các phần tử khuyên của $M_1$. Khi đó $r_1(S) = 0$, và các phần tử của $E \setminus S$ là phần tử khuyên của $M_2$, nên $r_2(E \setminus S) = 0$. Tập rỗng có kích thước 0.
 
-Bây giờ gọi $e$ là một phần tử không phải là phần tử khuyên trong matroid nào. Gọi $k$ là giá trị nhỏ nhất của $r_1(S) + r_2(E \setminus S)$ trên mọi $S \subseteq E$. Giả sử không có tập độc lập chung nào có $k$ phần tử. Ta tìm một mâu thuẫn. Đặt $E' = E - e$.
+Bây giờ gọi $e$ là một phần tử không phải là phần tử khuyên của cả $M_1$ lẫn $M_2$. Gọi $k$ là giá trị nhỏ nhất của $r_1(S) + r_2(E \setminus S)$ trên mọi $S \subseteq E$. Giả sử không có tập độc lập chung nào có $k$ phần tử. Ta tìm một mâu thuẫn. Đặt $E' = E - e$.
 
 *Phép xóa.* Các matroid $M_1 \setminus e$ và $M_2 \setminus e$ không có tập độc lập chung nào gồm $k$ phần tử. Theo giả thiết quy nạp, có một tập $S \subseteq E'$ với
 $$ r_1(S) + r_2(E' \setminus S) \le k - 1 . $$
@@ -40,13 +40,13 @@ Vì $(E' \setminus T) + e = E \setminus T$, điều này nói rằng $r_1(T + e)
 
 *Kết hợp lại.* Cộng hai kết quả. Tính dưới môđun của $r_1$ với các tập $S$ và $T + e$, và của $r_2$ với các tập $E' \setminus S$ và $E \setminus T$, cho
 $$ \big[ r_1(S \cap T) + r_2(E \setminus (S \cap T)) \big] + \big[ r_1((S \cup T) + e) + r_2(E \setminus ((S \cup T) + e)) \big] \le 2k - 1 . $$
-Thật vậy, $S \cap (T + e) = S \cap T$ và $S \cup (T + e) = (S \cup T) + e$. Hợp của $E' \setminus S$ và $E \setminus T$ là $E \setminus (S \cap T)$, và giao của chúng là $E' \setminus (S \cup T)$. Nhưng mỗi ngoặc trong hai ngoặc vuông ít nhất bằng $k$, do cách chọn $k$. Đây là một mâu thuẫn.
+Thật vậy, $S \cap (T + e) = S \cap T$ và $S \cup (T + e) = (S \cup T) + e$. Hợp của $E' \setminus S$ và $E \setminus T$ là $E \setminus (S \cap T)$, và giao của chúng là $E' \setminus (S \cup T)$. Nhưng giá trị của mỗi ngoặc vuông ít nhất bằng $k$, do cách chọn $k$. Đây là một mâu thuẫn.
 :::
 
 Chứng minh này không cho ta biết cách tìm tập đó. Mục sau làm điều này, và nó cho một chứng minh thứ hai.
 
 ::: corollary cor:mati-common-base (Một cơ sở chung) {lean="none: một trường hợp của định lý"}
-Cho $r_1(E) = r_2(E) = r$. Hai matroid có một cơ sở chung khi và chỉ khi $r_1(S) + r_2(E \setminus S) \ge r$ với mỗi $S \subseteq E$.
+Giả sử $r_1(E) = r_2(E) = r$. Hai matroid có một cơ sở chung khi và chỉ khi $r_1(S) + r_2(E \setminus S) \ge r$ với mỗi $S \subseteq E$.
 :::
 
 ## Trả lời câu hỏi mở đầu
@@ -66,7 +66,7 @@ Gọi $M_1$ là matroid của đồ thị và $M_2$ là matroid phân hoạch c�
 ::: example ex:mati-bipartite (Hai matroid phân hoạch)
 Cho $G$ là một đồ thị hai phía với hai phía $X$ và $Y$. Trên tập cạnh của nó, ta có hai matroid phân hoạch. Trong $M_1$, một tập được dùng mỗi đỉnh của $X$ nhiều nhất một lần, và trong $M_2$, mỗi đỉnh của $Y$ nhiều nhất một lần. Các tập độc lập chung chính là các cặp ghép.
 
-Lấy $X = \{1, 2, 3\}$, $Y = \{p, q, s\}$ và các cạnh $1p, 2p, 3p, 3q, 3s$. Cặp ghép lớn nhất có hai cạnh, chẳng hạn $1p, 3q$. Cho $S = \{3p, 3q, 3s\}$. Các cạnh này có chung đầu 3 trong $X$, nên $r_1(S) = 1$. Hai cạnh còn lại có chung đầu $p$ trong $Y$, nên $r_2(E \setminus S) = 1$. Tổng là 2, và hai đỉnh 3 và $p$ phủ mọi cạnh.
+Lấy $X = \{1, 2, 3\}$, $Y = \{p, q, s\}$ và các cạnh $1p, 2p, 3p, 3q, 3s$. Cặp ghép lớn nhất có hai cạnh, chẳng hạn $1p, 3q$. Lấy $S = \{3p, 3q, 3s\}$. Các cạnh này có chung đầu 3 trong $X$, nên $r_1(S) = 1$. Hai cạnh còn lại có chung đầu $p$ trong $Y$, nên $r_2(E \setminus S) = 1$. Tổng là 2, và hai đỉnh 3 và $p$ phủ mọi cạnh.
 :::
 
 Đây không phải là ngẫu nhiên. Nói chung, gọi $X'$ là tập các đầu trong $X$ của các cạnh thuộc $S$, và $Y'$ là tập các đầu trong $Y$ của các cạnh thuộc $E \setminus S$. Khi đó $r_1(S) + r_2(E \setminus S) = \lvert X' \rvert + \lvert Y' \rvert$, và mỗi cạnh có một đầu thuộc $X' \cup Y'$. Vậy giá trị nhỏ nhất của tổng này ít nhất bằng kích thước $\beta(G)$ của một phủ đỉnh nhỏ nhất. Theo @thm:mati-intersection, có một cặp ghép có kích thước bằng giá trị nhỏ nhất ấy, và một cặp ghép không bao giờ lớn hơn một phủ đỉnh. Vậy $\nu(G) = \beta(G)$, và ta đã chứng minh lại định lý Kőnig (@thm:konig). Như vậy, với hai matroid phân hoạch có các giới hạn 1, ta có thể đọc tập $S$ như một tập đỉnh.
@@ -90,7 +90,7 @@ Nếu mọi tập con của $E$ đều độc lập, thì $r(S) = \lvert S \rver
 
 ::: check chk:mati-intersection
 1. Tìm một tập $S$ chứng minh rằng đồ thị mở đầu không có tập độc lập chung nào gồm sáu phần tử.
-2. Cho $M_1 = M_2$. Định lý nói gì, và $S$ nào cho giá trị nhỏ nhất?
-3. Cho $M_2 = M_1^*$. Chứng minh rằng có một cơ sở chung khi và chỉ khi $E$ là hợp của hai cơ sở rời nhau của $M_1$.
+2. Giả sử $M_1 = M_2$. Định lý nói gì, và $S$ nào cho giá trị nhỏ nhất?
+3. Giả sử $M_2 = M_1^*$. Chứng minh rằng có một cơ sở chung khi và chỉ khi $E$ là hợp của hai cơ sở rời nhau của $M_1$.
 4. Trong đồ thị của @fig:mati-certificate, $k$ nào và những màu nào vi phạm điều kiện của @cor:mati-rainbow?
 :::

@@ -106,9 +106,9 @@ Chúng có $5 + 5 + 5 + 6 = 21$ cạnh. Chúng đến từ bốn đường zigza
 ::: solution exr:mati-rank-to-independent
 *Các bước nhỏ.* Theo tính chất thứ nhất, $r(\emptyset) = 0$. Tính chất thứ ba với $S$ và $\{e\}$, trong đó $e \notin S$, cho $r(S + e) \le r(S) + r(\{e\}) \le r(S) + 1$.
 
-*Không tăng.* Cho $r(S + e) = r(S)$ với mỗi $e \in T$. Ta thêm lần lượt từng phần tử của $T$ vào $S$. Gọi $S'$ là tập ở một thời điểm nào đó, với $r(S') = r(S)$, và lấy $e \in T \setminus S'$. Tính chất thứ ba với $S'$ và $S + e$ cho $r(S' + e) + r(S) \le r(S') + r(S + e)$. Vậy $r(S' + e) \le r(S)$, và theo tính chất thứ hai thì dấu bằng xảy ra.
+*Không tăng.* Giả sử $r(S + e) = r(S)$ với mỗi $e \in T$. Ta thêm lần lượt từng phần tử của $T$ vào $S$. Gọi $S'$ là tập ở một thời điểm nào đó, với $r(S') = r(S)$, và lấy $e \in T \setminus S'$. Tính chất thứ ba với $S'$ và $S + e$ cho $r(S' + e) + r(S) \le r(S') + r(S + e)$. Vậy $r(S' + e) \le r(S)$, và theo tính chất thứ hai thì dấu bằng xảy ra.
 
-*Các tiên đề.* Tập rỗng độc lập. Cho $r(S) = \lvert S \rvert$ và $e \in S$. Theo phần các bước nhỏ, $r(S - e) \ge \lvert S \rvert - 1$, nên $S - e$ độc lập. Lặp lại điều này, ta thấy mỗi tập con của $S$ độc lập. Bây giờ gọi $I$ và $J$ là hai tập độc lập với $\lvert I \rvert < \lvert J \rvert$, và giả sử $I + e$ phụ thuộc với mỗi $e \in J \setminus I$. Khi đó $r(I + e) = \lvert I \rvert = r(I)$ với các $e$ này. Vì hạng không tăng, $r(I \cup J) = \lvert I \rvert < \lvert J \rvert = r(J)$. Điều này mâu thuẫn với tính chất thứ hai.
+*Các tiên đề.* Tập rỗng độc lập. Giả sử $r(S) = \lvert S \rvert$ và $e \in S$. Theo phần các bước nhỏ, $r(S - e) \ge \lvert S \rvert - 1$, nên $S - e$ độc lập. Lặp lại điều này, ta thấy mỗi tập con của $S$ độc lập. Bây giờ gọi $I$ và $J$ là hai tập độc lập với $\lvert I \rvert < \lvert J \rvert$, và giả sử $I + e$ phụ thuộc với mỗi $e \in J \setminus I$. Khi đó $r(I + e) = \lvert I \rvert = r(I)$ với các $e$ này. Vì hạng không tăng, $r(I \cup J) = \lvert I \rvert < \lvert J \rvert = r(J)$. Điều này mâu thuẫn với tính chất thứ hai.
 
 *Hạng.* Gọi $K$ là một tập con độc lập tối đại của $S$. Khi đó $r(K + e) = r(K)$ với mỗi $e \in S \setminus K$, nên $r(S) = r(K) = \lvert K \rvert$. Vậy $r$ là hàm hạng của matroid này.
 :::
@@ -139,11 +139,11 @@ Gọi $R$ là tập các cạnh đỏ. Một rừng lớn nhất gồm các cạ
 :::
 
 ::: solution exr:mati-dual-minors
-Cả hai matroid trong đẳng thức thứ nhất có tập nền $E \setminus S$. Lấy $T \subseteq E \setminus S$. Theo @eq:mati-dual-rank cho $M \setminus S$, trong matroid thứ nhất, $T$ có hạng
+Cả hai matroid trong đẳng thức thứ nhất có tập nền $E \setminus S$. Lấy $T \subseteq E \setminus S$. Theo @eq:mati-dual-rank, áp dụng cho $M \setminus S$, trong matroid thứ nhất, $T$ có hạng
 $$ \lvert T \rvert + r(E \setminus (S \cup T)) - r(E \setminus S) . $$
 Theo @eq:mati-contraction-rank, trong matroid thứ hai, $T$ có hạng $r^*(T \cup S) - r^*(S)$. Đó là
 $$ \big( \lvert T \rvert + \lvert S \rvert + r(E \setminus (S \cup T)) - r(E) \big) - \big( \lvert S \rvert + r(E \setminus S) - r(E) \big) , $$
-cùng một số. Vậy hai matroid bằng nhau. Dùng điều này với $M^*$ thay cho $M$: $(M^* \setminus S)^* = M / S$. Lấy đối ngẫu của cả hai vế, ta được đẳng thức thứ hai.
+tức là cùng một số. Vậy hai matroid bằng nhau. Dùng điều này với $M^*$ thay cho $M$: $(M^* \setminus S)^* = M / S$. Lấy đối ngẫu của cả hai vế, ta được đẳng thức thứ hai.
 
 Với một đồ thị phẳng đã vẽ, liên thông, có cạnh $e$: nếu ta xóa $e$ trong $G$, thì ta co $e^*$ trong $G^*$, vì hai mặt ở hai bên $e$ trở thành một. Nếu ta co $e$ trong $G$, thì ta xóa $e^*$ trong $G^*$.
 :::
@@ -166,7 +166,7 @@ Lehman nghiên cứu các trò chơi như thế trên các matroid [@lehman1964]
 
 ::: solution exr:mati-base-exchange-edges
 1. Gọi $C$ là mạch trong $B' + x$. Giả sử $B - x + y$ phụ thuộc với mỗi $y \in C \setminus B$. Khi đó không phần tử nào của $C - x$ làm tăng hạng của $B - x$, nên $(B - x) \cup (C - x)$ có hạng $\lvert B \rvert - 1$ (@lem:mati-no-gain). Phần tử $x$ không làm tăng hạng của $C - x$. Vậy $(B - x) \cup C$ cũng có hạng $\lvert B \rvert - 1$, nhưng nó chứa $B$. Đây là một mâu thuẫn. Vậy có một $y \in C \setminus B$ sao cho $B - x + y$ là một cơ sở. Khi đó $y \in B'$, và $B' - y + x$ là một cơ sở theo @lem:mati-unique-circuit.
-2. Cho $B' = B - x + y$. Gán cho các phần tử của $B \cap B'$ trọng số 2, cho các phần tử $x$ và $y$ trọng số 1, và cho mọi phần tử khác trọng số 0. Gọi $r$ là kích thước của một cơ sở. Các cơ sở $B$ và $B'$ có trọng số $2r - 1$. Một cơ sở không chứa toàn bộ $B \cap B'$ có trọng số nhiều nhất là $2(r - 2) + 2 = 2r - 2$. Một cơ sở chứa $B \cap B'$ và khác $B$ và $B'$ có trọng số $2r - 2$. Vậy các điểm của đa diện có trọng số lớn nhất tạo thành đoạn thẳng từ $\chi^B$ đến $\chi^{B'}$ (@prop:pldy-linear-over-hull), và đoạn thẳng này là một cạnh.
+2. Giả sử $B' = B - x + y$. Gán cho các phần tử của $B \cap B'$ trọng số 2, cho các phần tử $x$ và $y$ trọng số 1, và cho mọi phần tử khác trọng số 0. Gọi $r$ là kích thước của một cơ sở. Các cơ sở $B$ và $B'$ có trọng số $2r - 1$. Một cơ sở không chứa toàn bộ $B \cap B'$ có trọng số nhiều nhất là $2(r - 2) + 2 = 2r - 2$. Một cơ sở chứa $B \cap B'$ và khác $B$ và $B'$ có trọng số $2r - 2$. Vậy các điểm của đa diện có trọng số lớn nhất tạo thành đoạn thẳng từ $\chi^B$ đến $\chi^{B'}$ (@prop:pldy-linear-over-hull), và đoạn thẳng này là một cạnh.
 
    Bây giờ giả sử $\lvert B \setminus B' \rvert \ge 2$. Lấy $x$ và $y$ từ phần 1, và đặt $B_1 = B - x + y$ và $B_2 = B' - y + x$. Khi đó $\chi^{B_1} + \chi^{B_2} = \chi^B + \chi^{B'}$. Các cơ sở $B_1$ và $B_2$ khác $B$ và $B'$. Nếu đoạn thẳng này là một cạnh, thì nó là một mặt chứa trung điểm của $\chi^{B_1}$ và $\chi^{B_2}$. Một mặt chứa trung điểm của hai điểm thuộc đa diện thì chứa cả hai điểm đó. Nhưng trong đoạn thẳng này, chỉ có $\chi^B$ và $\chi^{B'}$ là góc của đa diện.
 :::

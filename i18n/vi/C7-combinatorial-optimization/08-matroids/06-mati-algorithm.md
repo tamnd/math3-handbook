@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong Mục 8.1, chuỗi $g, d, f, a, e, b, h$ đã sửa lại lựa chọn $I = \{a, b, c, d\}$. Làm sao tìm được một chuỗi như vậy? Với mỗi bước, ta cần biết những phép trao đổi nào giữ quy tắc thứ nhất, và những phép nào giữ quy tắc thứ hai. Chẳng hạn, $I - d + f$ không có chu trình, và $I - a + f$ không có màu nào hai lần. Vậy ta lập một danh sách mọi phép trao đổi tốt. Đó là một đồ thị có hướng, và một chuỗi là một đường đi trong đồ thị này.
+Trong Mục 8.1, chuỗi $g, d, f, a, e, b, h$ đã sửa lại lựa chọn $I = \{a, b, c, d\}$. Làm sao tìm được một chuỗi như vậy? Với mỗi bước, ta cần biết những phép trao đổi nào giữ quy tắc thứ nhất, và những phép nào giữ quy tắc thứ hai. Chẳng hạn, $I - d + f$ không có chu trình, và $I - a + f$ không có màu nào xuất hiện hai lần. Vậy ta lập một danh sách mọi phép trao đổi tốt. Đó là một đồ thị có hướng, và một chuỗi là một đường đi trong đồ thị này.
 
 ## Đồ thị trao đổi
 
@@ -15,7 +15,7 @@ Cho $M_1$ và $M_2$ là hai matroid trên $E$, và cho $I$ là một tập độ
 - cung $y \to x$ nếu $I - y + x$ độc lập trong $M_1$;
 - cung $x \to y$ nếu $I - y + x$ độc lập trong $M_2$.
 
-Các *phần tử xuất phát* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_1$. Các *phần tử đích* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_2$. Vậy một đường đi từ một phần tử xuất phát đến một phần tử đích lần lượt vào và ra khỏi $I$. Phần tử đầu và phần tử cuối không thuộc $I$. @fig:mati-exchange cho thấy đồ thị này trong ví dụ mở đầu.
+Các *phần tử xuất phát* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_1$. Các *phần tử đích* là các phần tử $x \notin I$ sao cho $I + x$ độc lập trong $M_2$. Vậy một đường đi từ một phần tử xuất phát đến một phần tử đích lần lượt đi vào $I$ rồi ra khỏi $I$. Phần tử đầu và phần tử cuối không thuộc $I$. @fig:mati-exchange cho thấy đồ thị này trong ví dụ mở đầu.
 
 ::: figure fig:mati-exchange {fig=c7-mati-exchange width=0.98}
 Đồ thị trao đổi của $I = \{a, b, c, d\}$ trong đồ thị mở đầu. Hàng trên là $I$. (a) Các cung của matroid thứ nhất: các phép trao đổi này cho một rừng. (b) Các cung của matroid thứ hai: các phép trao đổi này cho các màu khác nhau. Các cung được tô màu là đường đi $g, d, f, a, e, b, h$. Phần tử xuất phát $g$ và phần tử đích $h$ được tô đặc, và phần tử xuất phát còn lại là $i$.
@@ -40,7 +40,7 @@ Một đường đi dùng nhiều phép trao đổi cùng một lúc. Mỗi phé
 Vì vậy, ta lấy một đường đi có ít cung nhất. Nó không có lối tắt. Bổ đề sau nói vì sao như vậy là đủ. Khi đọc lần đầu, bạn có thể đọc phát biểu của nó rồi đi tiếp.
 
 ::: lemma lem:mati-exchange (Nhiều phép trao đổi cùng một lúc) {lean="none: không có trong Mathlib"}
-Cho $I$ độc lập trong một matroid. Cho $Y \subseteq I$ và $X \subseteq E \setminus I$ có cùng kích thước. Nối $y \in Y$ với $x \in X$ nếu $I - y + x$ độc lập. Nếu đồ thị hai phía này có đúng một cặp ghép hoàn hảo, thì $(I \setminus Y) \cup X$ độc lập.
+Giả sử $I$ độc lập trong một matroid. Cho $Y \subseteq I$ và $X \subseteq E \setminus I$ có cùng kích thước. Nối $y \in Y$ với $x \in X$ nếu $I - y + x$ độc lập. Nếu đồ thị hai phía này có đúng một cặp ghép hoàn hảo, thì $(I \setminus Y) \cup X$ độc lập.
 :::
 
 ::: proof
@@ -122,14 +122,14 @@ Tương tự, lấy $x \in R \setminus I$. Nó được tới và không phải 
 Đây là một chứng minh thứ hai của @thm:mati-intersection, và nó không dùng chứng minh thứ nhất.
 
 ::: example ex:mati-run (Lần tìm kiếm cuối)
-Cho cạnh $f$ lại có màu 4. Thuật toán thêm $a$, $b$, $c$ và $d$ như trong cách chọn tham lam. Trong lần tìm kiếm thứ năm, các phần tử xuất phát là $g$ và $i$. Cả hai có màu 4, nên từ mỗi phần tử, cung duy nhất của matroid thứ hai đi đến $d$. Từ $d$ ta tới được $f$, $g$ và $i$. Cạnh $f$ cũng có màu 4, và nó chỉ dẫn trở lại $d$. Vậy $R = \{d, f, g, i\}$, và không tới được phần tử đích nào: phần tử đích duy nhất là $h$. Chứng chỉ là $S = \{a, b, c, e, h\}$. Đây là tập của @fig:mati-certificate, và bây giờ ta biết nó đã được tìm ra như thế nào.
+Giả sử cạnh $f$ lại có màu 4. Thuật toán thêm $a$, $b$, $c$ và $d$ như trong cách chọn tham lam. Trong lần tìm kiếm thứ năm, các phần tử xuất phát là $g$ và $i$. Cả hai có màu 4, nên từ mỗi phần tử, cung duy nhất của matroid thứ hai đi đến $d$. Từ $d$ ta tới được $f$, $g$ và $i$. Cạnh $f$ cũng có màu 4, và nó chỉ dẫn trở lại $d$. Vậy $R = \{d, f, g, i\}$, và không tới được phần tử đích nào: phần tử đích duy nhất là $h$. Chứng chỉ là $S = \{a, b, c, e, h\}$. Đây là tập của @fig:mati-certificate, và bây giờ ta biết nó đã được tìm ra như thế nào.
 :::
 
 Với hai matroid phân hoạch của một đồ thị hai phía (@ex:mati-bipartite), đường đi của thuật toán là một đường tăng của cặp ghép, như trong D1.
 
 ::: check chk:mati-algorithm
 1. Trong @fig:mati-exchange, bạn được đường đi nào từ phần tử xuất phát $i$? Nó cho tập nào?
-2. Cho $M_1 = M_2$. Các phần tử xuất phát và các phần tử đích trông như thế nào, và các đường đi dài bao nhiêu?
+2. Giả sử $M_1 = M_2$. Các phần tử xuất phát và các phần tử đích trông như thế nào, và các đường đi dài bao nhiêu?
 3. Phần tử $x$ là một phần tử khuyên của $M_1$ và không thuộc $I$. Những cung nào đi vào nó?
 4. Vì sao thuật toán dừng sau nhiều nhất $\lvert E \rvert + 1$ lần tìm kiếm, nếu ta không biết gì về các matroid?
 :::

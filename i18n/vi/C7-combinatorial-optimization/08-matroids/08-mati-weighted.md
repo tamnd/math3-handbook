@@ -49,7 +49,7 @@ Cho mỗi phần tử một trọng số nguyên $w$. Bài toán $\max wx$ trên
 *Đa diện lồi.* Các vế phải là số nguyên, nên mọi góc là điểm nguyên (@thm:pldy-tdi). Các nghiệm nằm trong $[0, 1]^E$, và các điểm nguyên trong số đó là các vectơ $\chi^F$ với $F$ độc lập trong cả hai matroid. Bây giờ áp dụng @cor:pldy-right-system.
 :::
 
-Với $w = (1, \dots, 1)$, một nghiệm đối ngẫu nguyên cho lại @thm:mati-intersection một lần nữa: hãy lấy $S$ là hợp của mọi tập $T$ có $y^1_T > 0$. Chứng minh đã dùng việc hai xích khớp được với nhau. Ba xích thì không.
+Với $w = (1, \dots, 1)$, một nghiệm đối ngẫu nguyên lại cho @thm:mati-intersection: hãy lấy $S$ là hợp của mọi tập $T$ có $y^1_T > 0$. Chứng minh đã dùng việc hai xích khớp được với nhau. Ba xích thì không.
 
 ::: example ex:mati-three-polytopes (Ba matroid có một góc mới)
 Cho $E = \{a, b, c\}$, và lấy ba matroid phân hoạch. Matroid thứ nhất cho phép nhiều nhất một trong hai phần tử $a, b$, matroid thứ hai nhiều nhất một trong hai phần tử $b, c$, matroid thứ ba nhiều nhất một trong hai phần tử $a, c$. Mỗi tập độc lập chung có nhiều nhất một phần tử. Nhưng $x = (\tfrac12, \tfrac12, \tfrac12)$ thỏa mãn mọi bất đẳng thức của ba đa diện này, và $x(E) = \tfrac32$. Vậy giao của ba đa diện này không phải là bao lồi của các tập độc lập chung.
@@ -80,13 +80,13 @@ Cuối cùng, trừ $t$ khỏi mỗi $w_1(e)$. Trọng số của mỗi cơ sở
 
 ## Một thuật toán
 
-Thuật toán của Mục 8.6 cũng dùng được với các trọng số. Gán độ dài cho các phần tử của đồ thị trao đổi: $-w(x)$ với $x \notin I$ và $w(y)$ với $y \in I$. Khi đó một đường đi từ một phần tử xuất phát đến một phần tử đích có độ dài $w(I) - w(I')$. Lấy một đường đi có độ dài nhỏ nhất, và trong số các đường đi đó, lấy một đường đi có ít cung nhất. Nếu $I$ là một tập nặng nhất trong các tập độc lập chung có $\lvert I \rvert$ phần tử, thì $I'$ là một tập nặng nhất trong các tập độc lập chung có $\lvert I \rvert + 1$ phần tử. Lawler đưa ra các thuật toán cho bài toán này vào năm 1975 [@lawler1975], và Frank đưa ra một thuật toán dùng phép tách trọng số vào năm 1981 [@frank1981]. @exr:mati-weighted-algorithm hướng dẫn bạn chứng minh điều này.
+Thuật toán của Mục 8.6 cũng dùng được với các trọng số. Gán độ dài cho các phần tử của đồ thị trao đổi: $-w(x)$ với $x \notin I$ và $w(y)$ với $y \in I$. Khi đó một đường đi từ một phần tử xuất phát đến một phần tử đích có độ dài $w(I) - w(I')$. Lấy một đường đi có độ dài nhỏ nhất, và trong số các đường đi đó, lấy một đường đi có ít cung nhất. Nếu $I$ là một tập nặng nhất trong các tập độc lập chung có $\lvert I \rvert$ phần tử, thì $I'$ là một tập nặng nhất trong các tập độc lập chung có $\lvert I \rvert + 1$ phần tử. Lawler đưa ra các thuật toán cho bài toán này vào năm 1975 [@lawler1975], và Frank đưa ra một thuật toán dùng phép tách trọng số vào năm 1981 [@frank1981]. @exr:mati-weighted-algorithm hướng dẫn bạn chứng minh rằng thuật toán này đúng.
 
-Với đồ thị của bảng, chương trình tìm được $\emptyset$, $\{b\}$, $\{b, c\}$ và $\{a, b, d\}$ với các trọng số 0, 6, 8, 8. Hãy nhìn bước cuối: $c$ đi ra, còn $a$ và $d$ đi vào. Các tập nặng nhất ứng với các kích thước khác nhau không lồng vào nhau. Vậy không quy tắc tham lam nào chỉ thêm phần tử mà tìm được tất cả các tập này.
+Với đồ thị của bảng, chương trình tìm được $\emptyset$, $\{b\}$, $\{b, c\}$ và $\{a, b, d\}$ với các trọng số 0, 6, 8, 8. Hãy xem bước cuối: $c$ đi ra, còn $a$ và $d$ đi vào. Các tập nặng nhất ứng với các kích thước khác nhau không lồng vào nhau. Vậy không quy tắc tham lam nào chỉ thêm phần tử mà tìm được tất cả các tập này.
 
 ::: check chk:mati-weighted
 1. Dùng bảng để kiểm tra rằng $\{a, b, d\}$ là một cơ sở nặng nhất đối với $w_1$ trong đồ thị và đối với $w_2$ trong matroid phân hoạch.
 2. Với những tập $S$ nào và với các $y^1_S$ nào, bạn được các trọng số $w_1$ của bảng?
 3. Với bài toán cây ba màu của bảng, tìm một nghiệm $x$ của @eq:mati-two-systems không phải là vectơ liên thuộc. Giá trị $wx$ của nó có thể lớn hơn 8 không?
-4. Cho $M_1 = M_2$. Phép tách trọng số nào luôn dùng được?
+4. Giả sử $M_1 = M_2$. Phép tách trọng số nào luôn dùng được?
 :::

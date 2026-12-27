@@ -21,7 +21,7 @@ Vậy một tập $S$ độc lập khi và chỉ khi $r(S) = \lvert S \rvert$. T
 Ta dùng nhiều lần một hệ quả của việc các kích thước bằng nhau: *mỗi tập con độc lập của $S$ có thể mở rộng bên trong $S$ thành một tập độc lập có $r(S)$ phần tử*. Chỉ cần thêm các phần tử của $S$ cho đến khi không thêm được nữa.
 
 ::: lemma lem:mati-no-gain (Không tăng) {lean="none: không có trong Mathlib ở dạng này"}
-Cho $S, T \subseteq E$ với $r(S + e) = r(S)$ với mỗi $e \in T$. Khi đó $r(S \cup T) = r(S)$.
+Cho $S, T \subseteq E$ sao cho $r(S + e) = r(S)$ với mỗi $e \in T$. Khi đó $r(S \cup T) = r(S)$.
 :::
 
 ::: proof
@@ -44,7 +44,7 @@ $$ r(S) + r(T) \ge \lvert B \cap S \rvert + \lvert B \cap T \rvert = \lvert B \r
 Ta cũng đã thấy rằng các tập độc lập là các tập có $r(S) = \lvert S \rvert$. Vậy matroid có hàm hạng này là duy nhất. Chiều ngược lại, tức là ba tính chất này cho một matroid, là @exr:mati-rank-to-independent. Trước đó, ta chỉ dùng chiều được chứng minh ở đây.
 :::
 
-Một hàm có tính chất thứ ba được gọi là *dưới môđun* (submodular). Dấu bằng có thể xảy ra, và bất đẳng thức ngặt cũng vậy. Trong đồ thị mở đầu, cho $S = \{b, c\}$ và $T = \{b, h\}$. Khi đó $r(S \cup T) + r(S \cap T) = 2 + 1$ và $r(S) + r(T) = 2 + 2$, vì $b, c, h$ tạo thành một chu trình. Đặt cạnh nhau, hai tập này không cho thêm được gì mới.
+Một hàm có tính chất thứ ba được gọi là *dưới môđun* (submodular). Dấu bằng có thể xảy ra, và bất đẳng thức ngặt cũng vậy. Trong đồ thị mở đầu, lấy $S = \{b, c\}$ và $T = \{b, h\}$. Khi đó $r(S \cup T) + r(S \cap T) = 2 + 1$ và $r(S) + r(T) = 2 + 2$, vì $b, c, h$ tạo thành một chu trình. Đặt cạnh nhau, hai tập này không cho thêm được gì mới.
 
 ::: pitfall pit:mati-maximal (Với hai matroid, tối đại không phải là lớn nhất)
 Trong một matroid, mỗi tập con độc lập tối đại của $S$ là một tập con độc lập lớn nhất. Với hai matroid, điều này sai. Tập $\{a, b, c, d\}$ của Mục 8.1 là một tập độc lập chung tối đại, và $\{c, e, f, g, h\}$ thì lớn hơn.
@@ -61,7 +61,7 @@ Mỗi tập phụ thuộc chứa một mạch: hãy bỏ dần các phần tử 
 Một cây thêm một cạnh có đúng một chu trình, và ta có thể bỏ bất kỳ cạnh nào của chu trình này (@prop:tree-exchange). Điều tương tự đúng trong mỗi matroid. Thuật toán cho hai matroid dựa trên bổ đề sau.
 
 ::: lemma lem:mati-unique-circuit (Một mạch mới) {lean="none: Mathlib có mạch duy nhất này dưới tên Matroid.fundCircuit"}
-Cho $I$ độc lập và $I + e$ phụ thuộc. Khi đó $I + e$ chứa đúng một mạch $C$. Mạch này chứa $e$. Với $y \in I$, tập $I - y + e$ độc lập khi và chỉ khi $y \in C$.
+Giả sử $I$ độc lập và $I + e$ phụ thuộc. Khi đó $I + e$ chứa đúng một mạch $C$. Mạch này chứa $e$. Với $y \in I$, tập $I - y + e$ độc lập khi và chỉ khi $y \in C$.
 :::
 
 ::: proof
@@ -101,7 +101,7 @@ Lấy đồ thị mở đầu với các cạnh $d, f, g, i$ có màu 4, và g�
 
 ::: check chk:mati-rank
 1. Hàm hạng của matroid đều $U_{k,n}$ là gì, và các mạch của nó là gì?
-2. Trong đồ thị mở đầu, cho $I = \{a, b, c, d\}$. Tìm mạch trong $I + f$, và mọi tập $I - y + f$ là rừng.
-3. Cho $r(S + e) = r(S)$. Chứng minh rằng $r(T + e) = r(T)$ với mỗi $T \supseteq S$.
+2. Trong đồ thị mở đầu, lấy $I = \{a, b, c, d\}$. Tìm mạch trong $I + f$, và mọi tập $I - y + f$ là rừng.
+3. Giả sử $r(S + e) = r(S)$. Chứng minh rằng $r(T + e) = r(T)$ với mỗi $T \supseteq S$.
 4. Một matroid trên $E$ không có mạch nào. Đó là matroid nào?
 :::

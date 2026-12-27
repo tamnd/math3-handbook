@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy nhìn lại @fig:mati-opening. Ta gọi các làng là 1 đến 6 và gọi các công ty là các *màu*. Các con đường là các cạnh của một đồ thị:
+Hãy xem lại @fig:mati-opening. Ta gọi các làng là 1 đến 6 và gọi các công ty là các *màu*. Các con đường là các cạnh của một đồ thị:
 
 | Cạnh | a | b | c | d | e | f | g | h | i |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

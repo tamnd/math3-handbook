@@ -35,7 +35,7 @@ Cho $M$ là một matroid trên $E$ với hàm hạng $r$, và cho $k \ge 1$.
 :::
 
 ::: proof
-Lấy hợp của $k$ bản sao của $M$. Khẳng định thứ nhất nói rằng hạng của nó là $k \, r(E)$, và khẳng định thứ hai nói rằng hạng của nó là $\lvert E \rvert$. Hạng này không bao giờ lớn hơn các số ấy. Theo @eq:mati-union-rank, nó đạt đến các số ấy khi và chỉ khi $\lvert E \setminus T \rvert + k \, r(T)$ ít nhất bằng $k \, r(E)$, hoặc ít nhất bằng $\lvert E \rvert$, với mỗi $T$.
+Lấy hợp của $k$ bản sao của $M$. Khẳng định thứ nhất nói rằng hạng của nó là $k \, r(E)$, và khẳng định thứ hai nói rằng hạng của nó là $\lvert E \rvert$. Hạng này không bao giờ lớn hơn các số ấy. Theo @eq:mati-union-rank, nó bằng các số ấy khi và chỉ khi $\lvert E \setminus T \rvert + k \, r(T)$ ít nhất bằng $k \, r(E)$, hoặc ít nhất bằng $\lvert E \rvert$, với mỗi $T$.
 :::
 
 ## Xếp các cây khung
@@ -81,15 +81,15 @@ và $E$ là hợp của $k$ rừng theo @cor:mati-pack-cover.
 :::
 
 ::: example ex:mati-petersen (Đồ thị Petersen)
-Cho chu trình ngoài có các đỉnh $1, \dots, 5$ và ngôi sao trong có các đỉnh $1', \dots, 5'$. Các cạnh là các cạnh ngoài $12, 23, 34, 45, 51$, năm nan hoa $ii'$, và các cạnh trong $1'3', 2'4', 3'5', 4'1', 5'2'$. Tập $U$ gồm mọi đỉnh cho $\lceil 15 / 9 \rceil = 2$, nên một rừng là không đủ. Hai rừng thì đủ. Rừng thứ nhất là một cây khung: năm nan hoa, đường đi $1, 2, 3, 4$ và cạnh $5'2'$. Sáu cạnh còn lại là đường đi $4, 5, 1$ và đường đi $2', 4', 1', 3', 5'$. Vậy số rừng phủ là 2. Theo @thm:mati-tree-packing với mười lớp, không có hai cây khung không có cạnh chung, vì $15 < 18$.
+Gọi các đỉnh của chu trình ngoài là $1, \dots, 5$ và các đỉnh của ngôi sao trong là $1', \dots, 5'$. Các cạnh là các cạnh ngoài $12, 23, 34, 45, 51$, năm nan hoa $ii'$, và các cạnh trong $1'3', 2'4', 3'5', 4'1', 5'2'$. Tập $U$ gồm mọi đỉnh cho $\lceil 15 / 9 \rceil = 2$, nên một rừng là không đủ. Hai rừng thì đủ. Rừng thứ nhất là một cây khung: năm nan hoa, đường đi $1, 2, 3, 4$ và cạnh $5'2'$. Sáu cạnh còn lại là đường đi $4, 5, 1$ và đường đi $2', 4', 1', 3', 5'$. Vậy số rừng phủ là 2. Theo @thm:mati-tree-packing với mười lớp, không có hai cây khung không có cạnh chung, vì $15 < 18$.
 :::
 
-Số rừng này là một thước đo tốt cho biết phần dày nhất của một đồ thị dày đến mức nào. Một đồ thị có thể có ít cạnh nói chung mà vẫn có số rừng phủ lớn, nếu một tập $U$ nhỏ chứa phần lớn các cạnh. Mỗi đồ thị phẳng không có khuyên và không có cạnh song song có số rừng phủ không quá 3, vì $\lvert E[U] \rvert \le 3 \lvert U \rvert - 6$ với $\lvert U \rvert \ge 3$.
+Số rừng cho biết khá rõ phần dày nhất của một đồ thị dày đến mức nào. Một đồ thị có thể có ít cạnh nói chung mà vẫn có số rừng phủ lớn, nếu một tập $U$ nhỏ chứa phần lớn các cạnh. Mỗi đồ thị phẳng không có khuyên và không có cạnh song song có số rừng phủ không quá 3, vì $\lvert E[U] \rvert \le 3 \lvert U \rvert - 6$ với $\lvert U \rvert \ge 3$.
 
 Chứng minh của định lý về hợp cũng là một thuật toán. Ta chạy @alg:mati-intersection trên $k \lvert E \rvert$ cặp. Kết quả là $k$ tập rời nhau có hợp lớn nhất, và tập $T$ của công thức. Với các đồ thị, $T$ cho phân hoạch loại trừ khả năng có nhiều cây hơn. Mục 8.9 trình bày chương trình.
 
 ::: check chk:mati-union
-1. Cho $M_1 = U_{1,4}$ và $M_2 = U_{2,4}$ trên cùng một tập. $M_1 \vee M_2$ là matroid nào?
+1. Lấy $M_1 = U_{1,4}$ và $M_2 = U_{2,4}$ trên cùng một tập. $M_1 \vee M_2$ là matroid nào?
 2. Phân hoạch nào cho thấy $K_4$ không có ba cây khung đôi một không có cạnh chung?
 3. Một đồ thị có 7 đỉnh và 13 cạnh. Vì sao nó không thể là hợp của hai rừng?
 4. Vì sao @thm:mati-arboricity loại trừ các khuyên, và vì sao @thm:mati-tree-packing không cần làm vậy?

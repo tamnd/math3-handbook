@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho các cạnh $a, b, c$ của một tam giác có các trọng số 5, 3, 2. Ta tìm một rừng nặng nhất. Thuật toán tham lam lấy $a$, rồi lấy $b$, và nó phải từ chối $c$. Giá trị là 8. Vì sao không có rừng nào tốt hơn? D12 đã trả lời bằng một phép trao đổi. Bây giờ ta muốn một câu trả lời bằng số, như trong Chương 2.
+Giả sử các cạnh $a, b, c$ của một tam giác có các trọng số 5, 3, 2. Ta tìm một rừng nặng nhất. Thuật toán tham lam lấy $a$, rồi lấy $b$, và nó phải từ chối $c$. Giá trị là 8. Vì sao không có rừng nào tốt hơn? D12 đã trả lời bằng một phép trao đổi. Bây giờ ta muốn một câu trả lời bằng số, như trong Chương 2.
 
 Mỗi rừng $F$ có nhiều nhất 1 cạnh trong $\{a\}$, nhiều nhất 2 cạnh trong $\{a, b\}$ và nhiều nhất 2 cạnh trong $\{a, b, c\}$. Nhân ba bất đẳng thức này với 2, 1 và 2. Với vectơ liên thuộc $x$ của $F$, vế trái là
 $$ 2 x_a + (x_a + x_b) + 2 (x_a + x_b + x_c) = 5 x_a + 3 x_b + 2 x_c , $$
@@ -29,7 +29,7 @@ $$ y_{S_i} = w(e_i) - w(e_{i+1}) \ \ (i < k), \qquad y_{S_k} = w(e_k) , $$ {#eq:
 và $y_S = 0$ với mọi tập khác. Các số này nguyên và không âm. Với $j \le k$, tổng của các $y_S$ với $e_j \in S$ là $y_{S_j} + \dots + y_{S_k} = w(e_j)$. Vậy
 $$ w(I) = \sum_{j : \, e_j \in I} \ \sum_{i \ge j} y_{S_i} = \sum_{i=1}^{k} y_{S_i} \lvert I \cap S_i \rvert = \sum_{i=1}^{k} y_{S_i} \, r(S_i) . $$
 
-Bây giờ cho $x$ là một nghiệm bất kỳ của @eq:mati-system. Các phần tử đứng sau $e_k$ không thêm gì dương vào $w x$, nên
+Bây giờ gọi $x$ là một nghiệm bất kỳ của @eq:mati-system. Các phần tử đứng sau $e_k$ không thêm gì dương vào $w x$, nên
 $$ w x \le \sum_{j=1}^{k} w(e_j) x_{e_j} = \sum_{i=1}^{k} y_{S_i} \, x(S_i) \le \sum_{i=1}^{k} y_{S_i} \, r(S_i) = w(I) . $$ {#eq:mati-greedy-bound}
 Vậy $\chi^I$ là tối ưu. Các số $y_S$, cùng với $-w(e)$ làm hệ số của $-x_e \le 0$ với mỗi $e$ đứng sau $e_k$, là một nghiệm tối ưu của bài toán đối ngẫu. Chúng là các số nguyên. Vậy hệ này là nguyên đối ngẫu hoàn toàn.
 
@@ -59,7 +59,7 @@ Bất đẳng thức $x(E) \le r(E)$ đúng trên đa diện matroid, nên dấu
 Với matroid của một đồ thị liên thông có $n$ đỉnh, đây là đa diện cây khung của Chương 3 (@thm:spst-tree-polytope). Ở đó các bất đẳng thức là $x(E[U]) \le \lvert U \rvert - 1$ với các tập đỉnh $U$, còn ở đây ta có $x(S) \le r(S)$ với các tập cạnh $S$. Hai hệ này khớp nhau. Gọi $U_1, \dots, U_p$ là các thành phần của đồ thị $(V, S)$. Khi đó $r(S) = \sum_i (\lvert U_i \rvert - 1)$, và $S$ nằm trong hợp của các tập $E[U_i]$. Vậy bất đẳng thức cho $S$ là tổng của các bất đẳng thức cho các $U_i$ và của một số bất đẳng thức $-x_e \le 0$. Bất đẳng thức cho $U$ suy ra từ bất đẳng thức cho $S = E[U]$, vì $r(E[U]) \le \lvert U \rvert - 1$.
 
 ::: example ex:mati-base-weights (Một trọng số âm)
-Cho tam giác có các trọng số $5, -1, -3$. Rừng nặng nhất là $\{a\}$ với giá trị 5. Cơ sở nặng nhất là $\{a, b\}$ với giá trị 4. Trong nghiệm đối ngẫu cho các cơ sở, số $y_E = -3$ của phương trình $x(E) = 2$ được phép âm. Hai số kia là $y_{\{a\}} = 5 - (-1) = 6$ và $y_{\{a, b\}} = -1 - (-3) = 2$. Tổng là $6 \cdot 1 + 2 \cdot 2 - 3 \cdot 2 = 4$.
+Giả sử các cạnh $a, b, c$ của tam giác có các trọng số $5, -1, -3$. Rừng nặng nhất là $\{a\}$ với giá trị 5. Cơ sở nặng nhất là $\{a, b\}$ với giá trị 4. Trong nghiệm đối ngẫu cho các cơ sở, số $y_E = -3$ của phương trình $x(E) = 2$ được phép âm. Hai số kia là $y_{\{a\}} = 5 - (-1) = 6$ và $y_{\{a, b\}} = -1 - (-3) = 2$. Tổng là $6 \cdot 1 + 2 \cdot 2 - 3 \cdot 2 = 4$.
 :::
 
 ::: check chk:mati-polytope
