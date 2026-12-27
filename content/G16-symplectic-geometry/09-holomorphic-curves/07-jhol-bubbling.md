@@ -59,7 +59,7 @@ Let $(M, \omega)$ be a closed symplectic manifold. Let $J_k \to J$ be compatible
 3. If $Z_i$ is not empty, then the energy that concentrates at a point of $Z_i$ is the sum of the energies of some of the $v_j$ with $j \ne i$. At least one of these is not constant.
 :::
 
-This is the **Gromov compactness theorem for holomorphic curves**. The energy that concentrates at $\zeta \in Z_i$ is the limit, for $\delta \to 0$, of the limits of the energies of $u_k \circ \varphi_k^i$ in the disc of the radius $\delta$ around $\zeta$. The theorem is due to Gromov [@gromov1985]. The monograph [@mcduffsalamon2004] treats spheres in detail. We do not prove it. In the example $m = 2$, the maps are $v_1 = u_0$ and $v_2 = v$, and $\varphi^2_\varepsilon(\eta) = \varepsilon\eta$. The sets are $Z_1 = \{0\}$ and $Z_2 = \{\infty\}$, and $\pi$ concentrates at each of the two points.
+This is the **Gromov compactness theorem for holomorphic curves**. The energy that concentrates at $\zeta \in Z_i$ is the limit, for $\delta \to 0$, of the limits of the energies of $u_k \circ \varphi_k^i$ in the disc of the radius $\delta$ around $\zeta$, in the chart $1/\zeta$ for $\zeta = \infty$. The theorem is due to Gromov [@gromov1985]. The monograph [@mcduffsalamon2004] treats spheres in detail. We do not prove it. In the example $m = 2$, the maps are $v_1 = u_0$ and $v_2 = v$, and $\varphi^2_\varepsilon(\eta) = \varepsilon\eta$. The sets are $Z_1 = \{0\}$ and $Z_2 = \{\infty\}$, and $\pi$ concentrates at each of the two points.
 
 The Möbius maps are needed even without bubbles. The spheres $[k\zeta : 1]$ in $\mathbb{C}P^1$ all have the same image, and they converge to a constant outside $\zeta = 0$. The choice $\varphi_k(\zeta) = \zeta/k$ repairs this.
 
@@ -71,7 +71,7 @@ This follows from @thm:jhol-gromov-compactness. Let $(M, \omega)$, $J_k$ and $J$
 The energies are $E(u_k) = \omega(A)$, so the theorem applies. Each $v_i$ that is not constant has the energy $\omega([v_i]) > 0$, hence at least $\omega(A)$. The sum of the energies is $\omega(A)$. So exactly one $v_i$ is not constant, say $v_1$. If $Z_1$ were not empty, a second one would be nonconstant, by part 3. So $Z_1$ is empty, and $u_k \circ \varphi_k^1 \to v_1$ on all of $S^2$. For large $k$ the two maps are close and therefore homotopic, so $[v_1] = A$.
 :::
 
-In $\mathbb{C}P^n$ the class of a line has the least positive area, since each sphere has the area $m\pi$ with an integer $m$. So lines do not bubble, and conics can.
+In $\mathbb{C}P^n$ the class of a line has the least positive area, since $\mathbb{C}P^1$ is the $2$-skeleton of $\mathbb{C}P^n$ and its class generates $H_2(\mathbb{C}P^n)$ (@prop:cell-cpn). So each sphere has the area $m\pi$ with an integer $m$. Hence lines do not bubble, and conics can.
 
 ::: check chk:jhol-bubbling
 1. For which $\tau$ is the energy in @eq:jhol-conic-energy equal to $\frac32\pi$ in the limit $\varepsilon \to 0$?

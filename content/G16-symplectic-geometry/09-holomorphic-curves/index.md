@@ -2,7 +2,7 @@
 title: Almost complex structures and J-holomorphic curves
 ---
 
-The equation $w = z^2$ describes a parabola if $z$ and $w$ are real. For complex $z$ and $w$ it describes a surface in $\mathbb{C}^2$, that is, in a space of four real dimensions. @fig:jhol-parabola shows the real part of $w$ over the disc $|z| \le 1$. Next to it is another surface with the same boundary curve. The second surface has a larger area, and so has each other surface with this boundary that is not made of complex tangent planes. In this chapter we find the reason, and it is a symplectic one.
+The equation $w = z^2$ describes a parabola if $z$ and $w$ are real. For complex $z$ and $w$ it describes a surface in $\mathbb{C}^2$, that is, in a space of four real dimensions. @fig:jhol-parabola shows the real part of $w$ over the disc $|z| \le 1$. Next to it is another surface with the same boundary curve. The second surface has a larger area, and so has each other compact oriented surface with this boundary that is not made of complex tangent planes. In this chapter we find the reason, and it is a symplectic one.
 
 ::: figure fig:jhol-parabola {fig=g16-jhol-parabola width=0.95}
 The height is the real part of $w$, and the imaginary part of $w$ is not visible. (a) The surface $w = z^2$ over the unit disc, with the area $3\pi$ in $\mathbb{C}^2$. (b) The surface $w = z^2 + \frac45(1 - |z|^2)$. It has the same boundary curve, orange, and a larger area.

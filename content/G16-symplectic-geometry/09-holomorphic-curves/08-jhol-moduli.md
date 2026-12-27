@@ -22,7 +22,7 @@ For $M = S^2 \times T$ and $A = [S^2 \times \{c\}]$ we have $c_1(A) = 2$. So the
 Let $n \ge 2$ and $L > 0$, and let $T = \mathbb{R}^{2n - 2}/L\mathbb{Z}^{2n - 2}$ with the form $\omega_T$ that $\omega_0$ induces. Let $\sigma$ be a positive area form on $S^2$ with the area $a$. Let $J$ be any almost complex structure on $M = S^2 \times T$ that is compatible with $\sigma \oplus \omega_T$. Then through each point of $M$ goes a $J$-holomorphic sphere in the class $A = [S^2 \times \{c\}]$. Its energy is $a$.
 :::
 
-The theorem goes back to Gromov [@gromov1985]. The lecture notes [@wendl2010, Section 5.1] carry out the proof for general $J$ and for more manifolds than the torus. The plan has five steps.
+The theorem goes back to Gromov [@gromov1985]. The lecture notes [@wendl2010, Section 5.1] carry out the proof for generic $J$ and for more manifolds than the torus. The plan has five steps.
 
 1. *The start.* For $J_0 = j \oplus J_T$ the spheres are the fibers, and exactly one goes through each point. We proved this.
 2. *Regular structures.* For most $J$ the space $\mathcal{M}(A, J)$ is a manifold of dimension $2n$. The structure $J_0$ is one of the regular ones. By @thm:jhol-compatible there is a path $J_t$ from $J_0$ to a regular $J_1$. For most paths, the union of the spaces $\mathcal{M}(A, J_t)$ over $t$ is a manifold of dimension $2n + 1$. Its boundary consists of $\mathcal{M}(A, J_0)$ and $\mathcal{M}(A, J_1)$. This step is stated.

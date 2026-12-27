@@ -33,7 +33,7 @@ The four extra terms come from the four brackets in this order, and they cancel 
 $$ N_J(X, JX) = [JX, -X] - J[JX, JX] - J[X, -X] - [X, JX] = [X, JX] - [X, JX] = 0 . $$
 :::
 
-The converse of part 2 holds. If $J$ is smooth and $N_J = 0$, then $J$ comes from complex charts. This is the theorem of Newlander and Nirenberg [@newlandernirenberg1957]. It is *stated* here. Its proof solves a system of partial differential equations [@wendl2010, Theorem 2.4]. With part 3 it follows that each almost complex structure on a surface comes from complex charts.
+The converse of part 2 holds. If $J$ is smooth and $N_J = 0$, then $J$ comes from complex charts. This is the theorem of Newlander and Nirenberg [@newlandernirenberg1957]. It is *stated* here, as in [@wendl2010, Theorem 2.4]. With part 3 it follows that each almost complex structure on a surface comes from complex charts.
 
 ::: example ex:jhol-not-integrable (A structure without complex charts)
 On $\mathbb{R}^4$ with the coordinates $(t, x, y, z)$ take the frame

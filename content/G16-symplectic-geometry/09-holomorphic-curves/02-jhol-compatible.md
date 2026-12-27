@@ -63,7 +63,7 @@ Let $k \ge 1$, and let $v \colon [0, 1]^k \to M$ be continuous. Then there is a 
 :::
 
 ::: proof
-Near each point of $M$ there is a frame, by the symplectic bases in the proof of @thm:jhol-compatible. So we can divide the cube into small equal cubes such that a frame exists over each of them. Order the small cubes by their first index, then by the second, and so on. We add them one after the other. The next small cube $Q$ meets the union of the earlier ones in a set $A$, a union of faces of $Q$ that all contain the lowest corner of $Q$. If $A$ is empty, there is nothing to do. Otherwise there is a continuous $r \colon Q \to A$ with $r = \operatorname{id}$ on $A$.
+Near each point of $M$ there is a frame, by the symplectic bases in the proof of @thm:jhol-compatible. So we can divide the cube into small equal cubes such that a frame exists over each of them. Order the small cubes by their first index, then by the second, and so on. We add them one after the other. The next small cube $Q$ meets the union of the earlier ones in a set $A$, a union of faces of $Q$ that all contain the lowest corner of $Q$. If $A$ is empty, there is nothing to do. Otherwise take coordinates in which $Q = [0, 1]^k$ and $A$ is the set where $x_j = 0$ for some $j$ in a set $S$ of indices. The map $r(x) = x - (\min_{j \in S} x_j)\sum_{j \in S} e_j$ is a continuous map $Q \to A$ with $r = \operatorname{id}$ on $A$.
 
 Let $F$ be the frame over the earlier cubes and $G$ a frame over $Q$. On $A$ we have $F = GP$ with a continuous $P \colon A \to \operatorname{Sp}(2n)$. Then $G(\zeta)P(r(\zeta))$ is a frame over $Q$ that equals $F$ on $A$. So $F$ extends to $Q$.
 :::
