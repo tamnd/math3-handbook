@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-exponential.py in Vietnamese.
+alt:
+  n23-chba-exponential: "Hai đường cong sai số theo x từ -1 đến 1. Đường nét đứt gần bằng 0 ở quanh x = 0, đi xuống đến khoảng -0.13 ở đầu bên trái và đi lên đến khoảng 0.22 ở đầu bên phải. Đường nét liền dao động giữa hai đường nằm ngang ở độ cao 0.045 và -0.045. Đường này chạm vào chúng tại bốn chấm: trước hết là đường phía dưới, rồi đường phía trên, đường phía dưới và đường phía trên."

@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-mean.py in Vietnamese.
+alt:
+  n23-chba-mean: "Trái: một đường cong nét liền có giá trị 5 ở hai đầu, hai đáy có độ sâu -1.25 và một đỉnh có độ cao 1 tại 0. Một đường bậc thang nét đứt có giá trị 1 hoặc -1 và đổi giá trị tại bốn không điểm của đường cong. Phải: một đường cong nét liền bằng 0 tại 0 và bằng 1 ở hai đầu, và một parabol nét đứt từ -0.06 tại 0 đến 0.69 ở hai đầu. Hai đường cắt nhau tại bốn chấm."
