@@ -10,7 +10,7 @@ Let $A$ be an analytic set in $\Omega \subseteq \mathbb{C}^n$ and let $D \subset
 A **finite holomorphic map** $F : A \to D$ is a holomorphic map that is [[proper-map|proper]] and has finite fibers.
 :::
 
-Here proper is enough. The fiber over $y$ is an analytic set in $\Omega$. If $F$ is proper, the fiber is compact, and by @prop:aset-compact it is finite. The map $z \mapsto z^2$ from $\mathbb{C}$ to $\mathbb{C}$ is finite. The projection of the cross $zw = 1$ to the $z$-axis has finite fibers, but it is not proper, and its image $\{z \ne 0\}$ is not analytic in $\mathbb{C}$.
+Here proper is enough. The fiber over $y$ is an analytic set in $\Omega$. If $F$ is proper, the fiber is compact, and by @prop:aset-compact it is finite. The map $z \mapsto z^2$ from $\mathbb{C}$ to $\mathbb{C}$ is finite. The projection of the hyperbola $zw = 1$ to the $z$-axis has finite fibers, but it is not proper, and its image $\{z \ne 0\}$ is not analytic in $\mathbb{C}$.
 
 ## Images of finite maps
 
