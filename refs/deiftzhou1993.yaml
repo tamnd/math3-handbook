@@ -1,0 +1,12 @@
+key: deiftzhou1993
+type: article
+authors: [Percy Deift, Xin Zhou]
+title: "A steepest descent method for oscillatory Riemann-Hilbert problems. Asymptotics for the MKdV equation"
+journal: Annals of Mathematics
+volume: 137
+number: 2
+year: 1993
+pages: "295-368"
+doi: 10.2307/2946540
+open: false
+note: Moves the curves of a Riemann-Hilbert problem with a large parameter until all jumps are near the identity.

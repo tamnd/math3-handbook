@@ -40,7 +40,7 @@ In the figure, each disc about the origin pulls back to three pieces of $(-\pi, 
 
 The torus $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ is a manifold of dimension $2$. A line of irrational slope winds around it and never closes, as @fig:sie-dense-line shows.
 
-::: proposition prop:sie-dense-line (The dense line) {lean="none: this library has not stated it yet"}
+::: proposition prop:sie-dense-line (The dense line)
 Let $\alpha$ be an irrational number and let $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$. Then $\gamma$ is an injective immersion, its image is dense in $T^2$, and $\gamma$ is not a smooth embedding.
 :::
 
@@ -52,6 +52,9 @@ Let $\alpha$ be an irrational number and let $\gamma \colon \mathbb{R} \to T^2$,
 *Dense.* For an integer $k$ let $\{k\alpha\}$ be the fractional part of $k\alpha$. The numbers $\{k\alpha\}$ for $k \in \mathbb{Z}$ are distinct, by the same argument. Fix $N \ge 1$. Among the $N + 1$ numbers $\{k\alpha\}$ for $0 \le k \le N$, two lie in the same interval $[j/N, (j+1)/N)$, by the pigeonhole principle. Their difference gives an integer $q$ with $0 < |q| \le N$ and $\{q\alpha\}$ in $(0, 1/N)$ or $(1 - 1/N, 1)$. So the multiples of $q\alpha$ modulo $1$ have steps shorter than $1/N$, and they meet each interval of length $1/N$. Now take a point $(e^{2\pi i a}, e^{2\pi i b})$ of $T^2$. The points $\gamma(a + k)$ for $k \in \mathbb{Z}$ are $(e^{2\pi i a}, e^{2\pi i (\alpha a + \alpha k)})$, and the second angles $\alpha a + \alpha k$ come within $1/N$ of $b$ modulo $1$. As $N$ is arbitrary, the point is a limit of points of $\gamma(\mathbb{R})$.
 
 *Not an embedding.* Let $I = (-1/2, 1/2)$. Then $\gamma(I)$ is not open in the image $\gamma(\mathbb{R})$. Each neighbourhood of $\gamma(0)$ in $T^2$ contains points $\gamma(t)$ with $|t| \ge 1/2$. By the density argument applied with $a = 0$, $b = 0$, there are integers $k \ne 0$ with $\alpha k$ as close to an integer as we like, and then $\gamma(k)$ is close to $\gamma(0)$.
+:::
+
+::: lean prop:sie-dense-line
 :::
 
 ::: figure fig:sie-dense-line {fig=g4-sie-dense-line width=1.0}

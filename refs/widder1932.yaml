@@ -1,0 +1,12 @@
+key: widder1932
+type: article
+authors: [D. V. Widder]
+title: Preliminary Note on the Inversion of the Laplace Integral
+journal: Proceedings of the National Academy of Sciences
+volume: 18
+number: 2
+year: 1932
+pages: 181-184
+doi: 10.1073/pnas.18.2.181
+open: true
+note: Extends the conditions of Post's inversion formula, also to Laplace-Stieltjes integrals, and derives from it a proof of Bernstein's theorem on completely monotone functions.

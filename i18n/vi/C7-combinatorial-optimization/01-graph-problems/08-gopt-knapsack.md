@@ -94,7 +94,7 @@ $$
 Các số trong bảng là tổng các trọng lượng, nên chúng ngắn. Các số $K$ và $v'_i$ cũng ngắn. Do đó thời gian chạy là một đa thức theo kích thước của đầu vào và $1 / \varepsilon$.
 :::
 
-@fig:gopt-knapsack cho thấy ví dụ này. Định lý hứa ít nhất một nửa giá trị tốt nhất, tức là ít nhất 39, còn cả hai tập mà bảng có thể trả về đều đạt hơn 98 phần trăm giá trị đó. Cận tính một khoản mất gần bằng $K$ cho cả năm đồ vật, trong khi các tập tốt nhất chỉ có hai hoặc ba đồ vật. Với $\varepsilon = \frac{1}{100}$, đơn vị là $K = 0.082$, và các giá trị làm tròn lớn hơn các giá trị thật. Khi đó bạn nên dùng các giá trị thật.
+@fig:gopt-knapsack cho thấy ví dụ này. Định lý bảo đảm ít nhất một nửa giá trị tốt nhất, tức là ít nhất 39, còn cả hai tập mà bảng có thể trả về đều đạt hơn 98 phần trăm giá trị đó. Cận tính một khoản mất gần bằng $K$ cho cả năm đồ vật, trong khi các tập tốt nhất chỉ có hai hoặc ba đồ vật. Với $\varepsilon = \frac{1}{100}$, đơn vị là $K = 0.082$, và các giá trị làm tròn lớn hơn các giá trị thật. Khi đó bạn nên dùng các giá trị thật.
 
 ::: figure fig:gopt-knapsack {fig=c7-gopt-knapsack width=0.95}
 Bên trái: các giá trị của năm đồ vật (cột rỗng) và các giá trị làm tròn của chúng nhân với $K = 4.1$ (cột đặc). Với mỗi đồ vật, hiệu nhỏ hơn 4.1. Bên phải: trọng lượng nhỏ nhất cho mỗi giá trị làm tròn xuất hiện, lấy từ hàng cuối của bảng. Đường nét đứt là giới hạn 15. Giá trị làm tròn lớn nhất có điểm không nằm cao hơn đường này là 18, đánh dấu bằng một hình vuông.

@@ -62,7 +62,7 @@ The limits are $\pi i$ and $\pi i - \log 2$, where $\log 2 = 0.69315$.
 ::: example ex:plem-pole (The density with a pole off the curve)
 Let $a \notin \Gamma$ and $\varphi(\tau) = \frac{1}{\tau - a}$. For $\tau \ne t$ we have
 $$ \frac{1}{(\tau - a)(\tau - t)} = \frac{1}{t - a} \left( \frac{1}{\tau - t} - \frac{1}{\tau - a} \right) . $$
-Take the principal value and divide by $\pi i$. The first term gives $\frac{1}{t - a} \, S1 = \frac{1}{t - a}$, and the second one gives $\frac{2 n(\Gamma, a)}{t - a}$. So
+Take the principal value and divide by $\pi i$. The first term gives $\frac{1}{t - a} \, S1 = \frac{1}{t - a}$, and the second one, with its minus sign, gives $-\frac{2 n(\Gamma, a)}{t - a}$. So
 $$ S\varphi = -\varphi \quad \text{if } a \in D , \qquad S\varphi = \varphi \quad \text{if } a \text{ is in the outside} . $$ {#eq:plem-pole}
 So $S$ multiplies such a function by 1 or by $-1$. @sec:plem-involution shows which functions have this property.
 :::

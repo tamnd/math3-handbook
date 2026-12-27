@@ -1,0 +1,12 @@
+key: newman1964
+type: article
+authors: [Donald J. Newman]
+title: Rational approximation to |x|
+journal: Michigan Mathematical Journal
+volume: 11
+number: 1
+year: 1964
+pages: 11-14
+doi: 10.1307/mmj/1028999029
+open: true
+note: An explicit rational function of degree n that approximates |x| on [-1, 1] with an error of at most 3 exp(-√n).

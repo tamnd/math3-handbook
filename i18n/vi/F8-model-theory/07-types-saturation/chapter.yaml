@@ -1,0 +1,9 @@
+title: "Kiểu, tính bão hòa và mô hình thuần nhất"
+budget: 39
+concepts: [partial-type, complete-type, realized-type, type-space, saturated-model, homogeneous-model, universal-model, big-model]
+figures: [f8-mtyp-opening, f8-mtyp-cuts, f8-mtyp-plane, f8-mtyp-space, f8-mtyp-separation, f8-mtyp-chain, f8-mtyp-back-forth, f8-mtyp-orbits, f8-mtyp-discrete]
+sources: [hausdorff1908, svenonius1959, svenonius1959b, vaught1961, morleyvaught1962, morley1965, hodges1993, marker2002, tentziegler2012, mathlib2026]
+source: content/F8-model-theory/07-types-saturation/chapter.yaml
+source_hash: "0a006f25"
+translator: agent
+reviewed_by: ""

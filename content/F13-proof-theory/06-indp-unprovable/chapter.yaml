@@ -1,0 +1,5 @@
+title: True statements that Peano arithmetic cannot prove
+budget: 38
+concepts: [independence-result, hydra-game, relatively-large-set, paris-harrington-principle]
+figures: [f13-indp-opening, f13-indp-hereditary, f13-indp-cichon, f13-indp-hydra-step, f13-indp-hydra-battle, f13-indp-hydra-lengths, f13-indp-relatively-large, f13-indp-first-difference, f13-indp-map]
+sources: [kirby1982, cichon1983, loebl1992, ketonen1981, rathjen2015]

@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-tplz-growth.py in Vietnamese.
+alt:
+  n24-tplz-growth: "Ba hàng chấm theo n = 1, 2, 4, cho đến 256, trên các thang lôgarit. Hàng trên tăng từ 2 đến 257 và trở thành một đường thẳng có hệ số góc 1. Hàng giữa nằm ngang ở 4/3, sau chấm đầu tiên ở 1.25. Hàng dưới giảm từ 0.64 đến 0.16 trên một đường thẳng có hệ số góc -1/4."

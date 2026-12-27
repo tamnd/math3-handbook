@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-cvlm-submodels.py in Vietnamese.
+'(a)~densities': '(a)~các mật độ'
+'(b)~bounds': '(b)~các cận'
+alt:
+  p7-cvlm-submodels: "(a) Các mật độ từ x = 0 đến 5. Đường nét liền hạ từ 1 về phía 0. Đường nét đứt bắt đầu ở 0.6 và nhảy lên tại x = 0.69, từ dưới đường nét liền lên trên nó. Đường đậm có màu bắt đầu ở 0.66, cắt đường nét liền gần x = 0.85, ở lại phía trên nó, và nhảy xuống sát nó tại x = 3. (b) Một đường cong đi lên từ 0 về phía một đường nét đứt ở độ cao 1. Nó cắt một đường nét chấm ở độ cao 0.48."

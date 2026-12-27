@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.48pt" height="107.07pt" viewBox="0 0 339.48 107.07">
 <!-- figure f8-mtyp-chain from figs/F8/f8-mtyp-chain.py, function chain; fig:mtyp-chain -->
-<metadata id="m3-figure">{"name": "f8-mtyp-chain", "source": "figs/F8/f8-mtyp-chain.py", "function": "chain", "labels": ["fig:mtyp-chain"], "sha256": "e1c25c0c445d645fca1fd87fa51cb6372f335bb8d0e7939e999c1c3c9ff9ce65", "alt": "Six nested rounded boxes with a common lower left corner, labeled M_0, M_1, M_2, M_omega, M_alpha and M_alpha+1 at their upper right corners, inside a larger dashed box for the union. Dots between the labels mark the steps that are left out. A small ellipse A lies in M_alpha, and an arrow from A goes to a point b in M_alpha+1 outside M_alpha: b realizes a type over A."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mtyp-chain", "source": "figs/F8/f8-mtyp-chain.py", "function": "chain", "labels": ["fig:mtyp-chain"], "sha256": "a8bc98a5a1c0126a513c0e70aceb4a8c942939abb0c95a8ed8d087947314e5a7", "alt": "Six nested rounded boxes with a common lower left corner, labeled M_0, M_1, M_2, M_omega, M_alpha and M_alpha+1 at their upper right corners, inside a larger dashed box for the union. Dots before M_omega and after M_alpha+1 mark the steps that are left out. A small ellipse A lies in M_alpha, and an arrow from A goes to a point b in M_alpha+1 outside M_alpha: b realizes a type over A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

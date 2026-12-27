@@ -1,0 +1,9 @@
+title: "Quy hoạch nửa xác định và thuật toán Goemans-Williamson"
+budget: 35
+concepts: [vector-program, random-hyperplane-rounding, low-rank-solution, vector-coloring]
+figures: [c7-sdpr-opening, c7-sdpr-elliptope, c7-sdpr-plane, c7-sdpr-constant, c7-sdpr-cycles, c7-sdpr-rank, c7-sdpr-two-sat, c7-sdpr-coloring, c7-sdpr-rounds]
+sources: [alonnaor2006, barvinok1995, boumal2020, boyd2004, burermonteiro2003, charikarguruswamiwirth2005, delormepoljak1993, feigeschechtman2002, garey1979, goemanswilliamson1995, grotschellovaszschrijver1981, hastad2001, kargermotwanisudan1998, karp1972, khot2002, khotkindlermosselodonnell2007, lewinlivnatzwick2002, mahajanramesh1999, mathlib2026, nesterov1994, nesterov1998, openai2026av, openai2026ax, openai2026ay, pataki1998, sahnigonzalez1976, schur1911, trevisanetal2000, vandenberghe1996, vazirani2001, williamsonshmoys2011]
+source: content/C7-combinatorial-optimization/11-semidefinite/chapter.yaml
+source_hash: "85af8fd0"
+translator: agent
+reviewed_by: ""
