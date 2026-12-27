@@ -24,7 +24,7 @@ In the second example there are only two simple objects, $K$ and $L$. But the sp
 
 ## The statement
 
-We say that $X$ is a tensor generator of a rigid symmetric category if each object is a subquotient of a finite direct sum of objects $X^{\otimes m} \otimes (X^*)^{\otimes n}$, as in Chapter 11.
+We say that $X$ is a tensor generator of a rigid symmetric category if each object is a subquotient of a finite direct sum of objects $X^{\otimes m} \otimes (X^*)^{\otimes n}$, as in @def:tnag-tensor-generator.
 
 ::: theorem thm:dlgn-deligne (Deligne)
 Let $K$ be an algebraically closed field of characteristic 0. Let $\mathcal{C}$ be a $K$-linear abelian category with a rigid symmetric monoidal structure such that:
