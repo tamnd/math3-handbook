@@ -125,3 +125,6 @@ example (A M : Type*) [CommRing A] [IsLocalRing A] [AddCommGroup M] [Module A M]
   sorry
 ```
 :::
+
+::: lean exr:flt-lean
+:::

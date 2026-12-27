@@ -78,7 +78,7 @@ and $h_s$ is the flow of $X$. If a Lie group $G$ acts on $Q$ and $\gamma$ is a o
 
 Many fields have a flow that is defined only for short times, or only on a part of $Q$. For these we need the infinitesimal form of the condition. In a chart let $X = \sum_i X^i\,\partial/\partial q^i$.
 
-::: lemma lem:symn-infinitesimal (The infinitesimal condition)
+::: lemma lem:symn-infinitesimal (The infinitesimal condition) {lean="none: math3-lean proves this for a configuration space that is an open set of a vector space, not yet for every manifold"}
 Let $h_s$ be the flow of $X$, defined for the points and times for which it exists. Then $L \circ Th_s = L$ wherever $h_s$ is defined, exactly when in each natural chart
 $$ \sum_i X^i\frac{\partial L}{\partial q^i} + \sum_{i,j}\frac{\partial X^i}{\partial q^j}v^j\frac{\partial L}{\partial v^i} = 0 . $$ {#eq:symn-infinitesimal}
 :::

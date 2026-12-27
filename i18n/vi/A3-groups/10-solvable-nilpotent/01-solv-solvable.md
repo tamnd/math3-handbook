@@ -1,7 +1,7 @@
 ---
 title: Nhóm giải được
 source: content/A3-groups/10-solvable-nilpotent/01-solv-solvable.md
-source_hash: "7e9457da"
+source_hash: "48883412"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ Nhóm đối xứng $S_n$ giải được khi và chỉ khi $n \leq 4$. Với $n
 
 ::: proof
 Với $n \leq 4$ ta đã tìm được ở trên một dãy có các nhân tử abel. Cho $n \geq 5$. Nhóm thương $S_n/A_n$ có cấp 2, nên nó là abel, và $S_n' \subseteq A_n$ theo @prop:hom-abelianization. Nhóm con $S_n'$ chuẩn tắc trong $S_n$, và nó không là $\{e\}$, vì $S_n$ không abel. Theo @cor:alt-normal-sn, $S_n' = A_n$. Tiếp theo, $A_n'$ là một nhóm con chuẩn tắc của $A_n$, và $A_n$ là đơn (@thm:alt-an-simple). Vậy $A_n' = \{e\}$ hoặc $A_n' = A_n$. Trường hợp đầu sẽ làm $A_n$ abel, nhưng $(1\ 2\ 3)$ và $(1\ 2\ 4)$ không giao hoán. Vậy $A_n' = A_n$. Khi đó $S_n^{(i)} = A_n \neq \{e\}$ với mọi $i \geq 1$, và $S_n$ không giải được theo @prop:solv-derived-criterion.
+:::
+
+::: lean thm:solv-sn
 :::
 
 ::: figure fig:solv-s5-stuck {fig=a3-solv-s5-stuck width=0.85}

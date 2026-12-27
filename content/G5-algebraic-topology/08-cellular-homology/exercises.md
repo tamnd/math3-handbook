@@ -89,6 +89,9 @@ example {V W : Type*} [AddCommGroup V] [Module â„š V] [AddCommGroup W] [Module â
 ```
 :::
 
+::: lean exr:cell-lean-rank-nullity
+:::
+
 ::: exercise exr:cell-compute-projective {level=2 compute=true}
 Use the functions `RPn`, `CPn`, `Homology`, `EulerCells` and `EulerBetti` of `examples/G5/cellular/cellular.go`.
 

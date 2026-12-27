@@ -6,7 +6,7 @@ Discs, rings, sectors and other regions with round edges are rectangles in polar
 
 ## Integrals in polar coordinates
 
-::: theorem thm:polar-integral (Integrals in polar coordinates)
+::: theorem thm:polar-integral (Integrals in polar coordinates) {lean="none: Mathlib has the integral in polar coordinates over the whole plane, but not over a region bounded by two polar graphs"}
 Let $\alpha < \beta \le \alpha + 2\pi$, let $g, h \colon [\alpha, \beta] \to \mathbb{R}$ be continuous with $0 \le g \le h$, and let
 $$ E = \{ (r\cos\theta, \, r\sin\theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \} . $$
 Then for each function $f$ that is continuous on $E$,
@@ -16,9 +16,6 @@ $$ \iint_E f \, dA = \int_\alpha^\beta \Big( \int_{g(\theta)}^{h(\theta)} f(r\co
 ::: proof
 Let $D = \{ (r, \theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \}$, a region of the second type of Chapter 10 with $\theta$ in the role of $y$. It is compact and Jordan measurable, and the polar map $\mathbf{P}$, defined by the same formula on all of $\mathbb{R}^2$, maps it onto $E$. A point of the interior of $D$ has $\alpha < \theta < \beta$ and $r > g(\theta) \ge 0$. At such points the Jacobian determinant $r$ is not 0, and $\mathbf{P}$ is one to one there. Suppose that $\mathbf{P}(r, \theta) = \mathbf{P}(r', \theta')$ with $r, r' > 0$. Then $r = r'$ is the distance to the origin. Also $\theta - \theta'$ is a multiple of $2\pi$ that is less than $2\pi$ in absolute value, so $\theta = \theta'$. By @cor:cov-boundary and Fubini's theorem on $D$ (@thm:fubini-region),
 $$ \iint_E f \, dA = \iint_D f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta = \int_\alpha^\beta \int_{g(\theta)}^{h(\theta)} f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta . $$
-:::
-
-::: lean thm:polar-integral
 :::
 
 In short: $dA = r \, dr \, d\theta$. @fig:cov-polar-area-element at the start of this chapter shows where the factor comes from. The lines $r = \text{const}$ and $\theta = \text{const}$ cut the plane into small polar rectangles. One of them has the sides $\Delta r$ in the radial direction and $r \, \Delta\theta$ along the circle, so its area is about $r \, \Delta r \, \Delta\theta$. The exact area is $\frac12 \big( (r + \Delta r)^2 - r^2 \big) \Delta\theta = (r + \frac12 \Delta r) \, \Delta r \, \Delta\theta$.

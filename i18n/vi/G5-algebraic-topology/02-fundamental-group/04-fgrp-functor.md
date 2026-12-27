@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu cảm sinh"
 source: content/G5-algebraic-topology/02-fundamental-group/04-fgrp-functor.md
-source_hash: "3f747fcc"
+source_hash: "d46d7d92"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ánh xạ mang vòng tới vòng và mang đồng luân đường tới đ
 
 ::: definition def:fgrp-induced (Đồng cấu cảm sinh)
 Cho $f \colon X \to Y$ là một ánh xạ và $x_0 \in X$. **Đồng cấu cảm sinh** $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ là $f_*[\gamma] = [f \circ \gamma]$.
+:::
+
+::: lean def:fgrp-induced
 :::
 
 Quy tắc này được định nghĩa tốt: nếu $H$ là một đồng luân đường từ $\gamma$ tới $\gamma'$, thì $f \circ H$ là một đồng luân đường từ $f \circ \gamma$ tới $f \circ \gamma'$. Nó là một đồng cấu, vì $f \circ (\gamma \cdot \delta) = (f \circ \gamma) \cdot (f \circ \delta)$ theo @eq:fgrp-product. Hai quy tắc suy ra ngay từ $(g \circ f) \circ \gamma = g \circ (f \circ \gamma)$ và $\mathrm{id} \circ \gamma = \gamma$:
@@ -42,6 +45,9 @@ Một không gian co rút được là đơn liên.
 
 ::: proof
 Cho $X$ co rút được. Theo @def:htpy-contractible có các ánh xạ $f \colon X \to \{ * \}$ và $g \colon \{ * \} \to X$ với $g f \simeq \mathrm{id}_X$. Cho $H$ là một đồng luân từ $\mathrm{id}_X$ tới $g f$. Với mỗi $x$, đường đi $t \mapsto H(x, t)$ nối $x$ với điểm $g(*)$, nên $X$ liên thông đường. Theo phần 2 của @thm:fgrp-homotopy-invariance, $\pi_1(X, x_0)$ đẳng cấu với nhóm của một điểm, tức nhóm tầm thường.
+:::
+
+::: lean cor:fgrp-contractible
 :::
 
 Vậy giờ mỗi bất biến của Chương 1 đều có một nhóm. Theo @prop:htpy-punctured-space, $\pi_1(\mathbb{R}^n \setminus \{ 0 \}) \cong \pi_1(S^{n-1})$. Theo @ex:htpy-mobius dải Möbius có nhóm của đường tròn, và theo @ex:htpy-letters mỗi chữ cái in hoa có nhóm của một điểm, của đường tròn hoặc của hình số tám.

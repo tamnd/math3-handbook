@@ -1,7 +1,7 @@
 ---
 title: "Các tập mức chung"
 source: content/C8-classical-mechanics/10-liouville-arnold/02-larn-level-sets.md
-source_hash: "83e3885e"
+source_hash: "2f76d98e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ Mọi chuyển động xuất phát trong $M_f$ đều ở lại trong $M_f$.
 
 Một tập mức có thể có nhiều thành phần liên thông, và một số thành phần có thể chứa những điểm không chính quy. Ta làm việc với từng thành phần một.
 
-::: definition def:larn-regular-component (Thành phần chính quy)
+::: definition def:larn-regular-component (Thành phần chính quy) {lean="none: math3-lean có định nghĩa này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Một thành phần chính quy của $M_f$ là một thành phần liên thông $\mathcal{T}$ của $M_f$ sao cho $dF_1, \dots, dF_n$ độc lập tại mỗi điểm của $\mathcal{T}$.
 :::
 
-::: lemma lem:larn-regular-component (Các thành phần chính quy là các đa tạp)
+::: lemma lem:larn-regular-component (Các thành phần chính quy là các đa tạp) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Một thành phần chính quy $\mathcal{T}$ của $M_f$ là một đa tạp con nhúng liên thông của $N$ có số chiều $n$. Nó vừa mở vừa đóng trong $M_f$, và $T_x\mathcal{T} = \ker dF_x$.
 :::
 
@@ -38,7 +38,7 @@ Tập mức $F_1 = \frac14$, $F_2 = \frac14$ của hai dao động tử, nhìn t
 
 ## Các trường giao hoán
 
-::: proposition prop:larn-commuting (Các trường của các tích phân đầu)
+::: proposition prop:larn-commuting (Các trường của các tích phân đầu) {lean="none: math3-lean chứng minh điều này cho không gian pha là một tập mở của một không gian vectơ, chưa cho mọi đa tạp symplectic"}
 Cho $\mathcal{T}$ là một thành phần chính quy của $M_f$.
 
 1. Các trường $X_{F_1}, \dots, X_{F_n}$ tiếp xúc với $\mathcal{T}$, và tại mỗi điểm chúng tạo thành một cơ sở của không gian tiếp xúc của nó.

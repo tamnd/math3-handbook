@@ -47,6 +47,9 @@ Let $n \geq 1$, let $p$ be a prime and let $N = \binom{2n}{n}$.
 (4) Here $1 \leq n/p < 3/2$, so $\lfloor n/p \rfloor = 1$ and $\lfloor 2n/p \rfloor = 2$, and the term for $k = 1$ is 0. Also $p > 2n/3 \geq 2$, so $p \geq 3$ and $p^2 \geq 3p > 2n$. So the other terms are 0 too.
 :::
 
+::: lean prop:cheb-central-primes
+:::
+
 @fig:cheb-central shows these facts for $n = 30$. The primes 31 to 59 appear once each. The primes 23 and 29 lie in $(20, 30]$ and do not appear. The primes up to $\sqrt{60} < 8$ can appear with higher powers, but $2^4 = 16$, the largest of these, is still below 60.
 
 ::: figure fig:cheb-central {fig=t1-cheb-central width=0.9}

@@ -122,3 +122,6 @@ example (A : Type*) [CommRing A] [IsDomain A] [IsPrincipalIdealRing A] :
   sorry
 ```
 :::
+
+::: lean exr:dede-lean
+:::

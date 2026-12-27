@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/exercises.md
-source_hash: "7b786a49"
+source_hash: "f5eabf72"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ example {X : Type*} [TopologicalSpace X] (C : Set X) [CWComplex C] (n : ℕ) (i 
     IsCompact (closedCell n i) := by
   sorry
 ```
+:::
+
+::: lean exr:cw-lean-closed-cell
 :::
 
 ::: exercise exr:cw-sphere-word {level=2}

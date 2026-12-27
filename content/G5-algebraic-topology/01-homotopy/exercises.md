@@ -30,6 +30,9 @@ example (n : ℕ) : ContractibleSpace (EuclideanSpace ℝ (Fin n)) := by
 ```
 :::
 
+::: lean exr:htpy-lean-contractible
+:::
+
 ::: exercise exr:htpy-punctured-explicit {level=2}
 Let $p \in \mathbb{R}^n$ and $\rho > 0$. Write an explicit deformation retraction of $\mathbb{R}^n \setminus \{ p \}$ onto the sphere $|x - p| = \rho$, and check the three conditions of @def:htpy-deformation-retraction.
 :::

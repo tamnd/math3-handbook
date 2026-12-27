@@ -31,7 +31,7 @@ So the same number $\kappa(A)$ bounds the condition of the product and of the so
 
 The map $A \mapsto A^{-1}$ is not linear, but it has the same condition number.
 
-::: proposition prop:cond-inverse-condition (The condition of the inverse)
+::: proposition prop:cond-inverse-condition (The condition of the inverse) {lean="none: Mathlib has no relative condition number of a map, and the norm of the derivative of inversion needs the rank one maps of the text in every operator norm"}
 The relative condition number of $A \mapsto A^{-1}$, with the changes of $A$ and of $A^{-1}$ measured in the operator norm, is $\kappa(A)$.
 :::
 

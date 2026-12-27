@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N7-functional-analysis/04-hahn-banach/exercises.md
-source_hash: "3d295c30"
+source_hash: "be2e7883"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Dùng gói của @alg:hahn-gauge, @alg:hahn-one-step và @alg:hahn-separate.
 
 ::: exercise exr:hahn-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `E` là một không gian định chuẩn thực. Chứng minh rằng mỗi `x : E` với `x ≠ 0` có một phiếm hàm `g : StrongDual ℝ E` với `‖g‖ = 1` và `g x = ‖x‖`, như trong @thm:hahn-norming. Sau đó chứng minh rằng hai điểm khác nhau `x ≠ y` có một phiếm hàm `g` với `g x ≠ g y`, như trong @cor:hahn-separates-points.
+:::
+
+::: lean exr:hahn-lean
 :::
 
 ::: exercise exr:hahn-minimal-sublinear {level=3}
