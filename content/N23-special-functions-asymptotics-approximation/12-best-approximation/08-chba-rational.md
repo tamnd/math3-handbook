@@ -70,7 +70,7 @@ For comparison, $E_{20}(|x|) = 0.0139866$. Newman's function with $n = 9$ is alr
 @fig:chba-newman shows the error for two degrees.
 
 ::: figure fig:chba-newman {fig=n23-chba-newman width=1}
-The error $|x| - r(x)$ of Newman's function on $[0, 1]$. (a) For $n = 9$ the largest error is $0.0106$, at $x = 1$. (b) For $n = 16$ it is $0.00148$, in the first arch at $x = 0.0034$. The vertical scales are different. The error is 0 at the points $\xi^k$ (dots on the axis), and these accumulate at 0.
+The absolute value of the error $|x| - r(x)$ of Newman's function on $[10^{-4}, 1]$. Both axes show logarithms to the base 10. The error is 0 at the points $\xi^k$ (dots on the axis), which have equal distances on this scale. (a) For $n = 9$ the largest error is $0.0106$, at $x = 1$. (b) For $n = 16$ it is $0.00148$, in the first arch at $x = 0.0034$.
 :::
 
 The program needs one loop. The variable `quotient` is $R(|x|)$.
