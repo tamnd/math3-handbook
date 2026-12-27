@@ -2,11 +2,11 @@
 title: Hilbert's program and what remains of it
 ---
 
-Can mathematics prove that it is free of contradictions? In the 1920s Hilbert thought so. He wanted to write mathematics as a game with strings of signs, and then to prove by finite means that the game never ends with $0 = 1$. A few years later Gödel showed that this cannot work in the way that Hilbert had planned.
+Can mathematics prove that it is free of contradictions? In the 1920s Hilbert thought so. He wanted to write mathematics as strings of signs with exact rules, and then to prove by finite means that the rules never lead to $0 = 1$. A few years later Gödel showed that this cannot work in the way that Hilbert had planned.
 
-This chapter tells both parts of the story with exact definitions and full proofs. It then asks what remains. The answer is a list of questions that one can put to any theory, and proof theory is the art of answering them. The rest of this book does so for arithmetic.
+This chapter tells both parts of the story with exact definitions and full proofs. It then asks what remains. The answer is a list of questions that one can put to any theory, and proof theory studies these questions. The rest of this book does so for arithmetic.
 
-@fig:hilp-opening shows a game of this kind that is so small that one can understand it completely.
+@fig:hilp-opening shows a system of this kind that is so small that one can understand it completely.
 
 ::: figure fig:hilp-opening {fig=f13-hilp-opening width=1.0}
 The derivation of $SS0 + SS0 = SSSS0$ as a tree. The conclusion stands at the bottom. Over each horizontal line are the equations that a rule uses, and the name of the rule is on the right. The three leaves are the instances of the two rules for sums.
@@ -30,4 +30,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From F2 you need natural deduction (@def:fnd-derivable), the axioms of $\mathsf{Q}$ and $\mathsf{PA}$ (@def:pa-robinson, @def:pa-peano-arithmetic), the coding of formulas and derivations (@def:inc-godel-number) and the statements of the incompleteness theorems (@thm:inc-first, @thm:inc-second). From F5 you need the primitive recursive functions with their closure properties (@def:prec-primitive-recursive, @thm:prec-closure, @prop:prec-course-of-values), the normal form theorem of Kleene (@thm:murec-normal-form), $\Sigma_1$ formulas (@def:ginc-sigma-one) and the theorem of Löb (@thm:ginc-lob). From F7 it helps to know how theories are compared by strength (@sec:tstr-ways).
+From F2 you need natural deduction (@def:fnd-derivable), the axioms of $\mathsf{Q}$ and $\mathsf{PA}$ (@def:pa-robinson, @def:pa-peano-arithmetic) and the coding of formulas and derivations (@def:inc-godel-number). You also need the statements of the incompleteness theorems (@thm:inc-first, @thm:inc-second). From F5 you need the primitive recursive functions with their closure properties (@def:prec-primitive-recursive, @thm:prec-closure, @prop:prec-course-of-values). You also need the normal form theorem of Kleene (@thm:murec-normal-form), $\Sigma_1$ formulas (@def:ginc-sigma-one) and the theorem of Löb (@thm:ginc-lob). From F7 it helps to know how theories are compared by strength (@sec:tstr-ways).

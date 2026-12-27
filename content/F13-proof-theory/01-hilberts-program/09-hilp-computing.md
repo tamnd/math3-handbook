@@ -61,7 +61,7 @@ func follows(rule string, p []Eq, e Eq) bool {
 }
 ```
 
-The checker reads each line once and compares a fixed number of terms, so its time is at most a constant times the size of the derivation. The first condition of step 1 matters. Without it a line could use itself as a reason, and $0 = S0$ would pass.
+The checker reads each line once and compares a fixed number of terms. So its time is at most a constant times the number of lines times the size of the longest line. The first condition of step 1 matters. Without it a line could use itself as a reason, and $0 = S0$ would pass.
 
 To check is cheap, and to find is harder. The program has two ways to find derivations. `Derive` follows the text after @prop:hilp-toy-consistent and derives $t = \bar{n}$ for the number $n$ of signs $S$ in $t$. For $SS0 + SS0$ it needs 17 lines, while the derivation by hand has 7. The method is general, and it does not see short cuts.
 

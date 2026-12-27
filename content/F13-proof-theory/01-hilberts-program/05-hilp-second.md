@@ -27,7 +27,7 @@ Let $T$ be a consistent theory that contains $\mathsf{PRA}$, with a c.e. set of 
 :::
 
 ::: proof
-We write $\Box$ for $\Box_T$. By @lem:hilp-diagonal there is a sentence $G$ of $\mathsf{PRA}$ with
+We write $\Box$ for $\Box_T$. Let $\operatorname{tr}$ be the function that takes the code of $A$ to the code of $A^{\circ}$. It is primitive recursive by @def:hilp-contains-pra. Apply @lem:hilp-diagonal to the formula $\neg \exists p \, \mathrm{Prf}_T(p, \operatorname{tr}(y))$. Since $\mathsf{PRA}$ computes $\operatorname{tr}$ (@lem:hilp-computes), there is a sentence $G$ of $\mathsf{PRA}$ with
 $$ \mathsf{PRA} \vdash G \leftrightarrow \neg \Box G . $$ {#eq:hilp-godel-sentence}
 The plan is to show in $\mathsf{PRA}$ that $\mathrm{Con}_T$ implies $G$. Then a proof of $\mathrm{Con}_T^{\circ}$ in $T$ would give a proof of $G^{\circ}$ in $T$, and $T$ would refute itself.
 
@@ -40,7 +40,7 @@ $$ \mathsf{PRA} \vdash \mathrm{Con}_T \rightarrow G . $$ {#eq:hilp-con-implies-g
 *Step 3.* Suppose that $T \vdash \mathrm{Con}_T^{\circ}$. By @eq:hilp-con-implies-g and the second condition of @def:hilp-contains-pra, $T \vdash G^{\circ}$. Then $\mathsf{PRA} \vdash \Box G$ by the first derivability condition, and so $\mathsf{PRA} \vdash \neg G$ by @eq:hilp-godel-sentence. So $T \vdash \neg G^{\circ}$, and $T$ is not consistent. This is a contradiction.
 :::
 
-@fig:hilp-second shows the steps. Only the last one leaves $\mathsf{PRA}$. The proof also shows more than the theorem says. By @eq:hilp-con-implies-g, "if $T$ is consistent, then $T$ does not prove $G^{\circ}$" is a theorem of $\mathsf{PRA}$. So Hilbert's own finite methods prove the obstacle.
+@fig:hilp-second shows the steps. Only the last one leaves $\mathsf{PRA}$. The proof also shows more than the theorem says. By @eq:hilp-con-implies-g, "if $T$ is consistent, then $T$ does not prove $G^{\circ}$" is a theorem of $\mathsf{PRA}$. $\mathsf{PRA}$ can also go one step further. It proves $\Box (\mathrm{Con}_T \rightarrow G)$ by the first condition, and so $\Box \mathrm{Con}_T \rightarrow \Box G$ by the second. Together with $\mathrm{Con}_T \rightarrow \neg \Box G$ this gives $\mathsf{PRA} \vdash \mathrm{Con}_T \rightarrow \neg \Box \mathrm{Con}_T$, the theorem itself. So Hilbert's own finite methods prove the obstacle.
 
 ::: figure fig:hilp-second {fig=f13-hilp-second width=1.0}
 The proof of the second theorem. The upper box is $\mathsf{PRA}$. From $\Box G$ one arrow goes to $\Box \Box G$ by the third condition, and another one uses the equivalence for $G$. Together they give $\Box \bot$. Turned around, this says that $\mathrm{Con}_T$ implies $G$. The lower box is $T$. If $T$ proves $\mathrm{Con}_T$, it proves $G$, and then also $\neg G$.
@@ -48,7 +48,7 @@ The proof of the second theorem. The upper box is $\mathsf{PRA}$. From $\Box G$ 
 
 ## What it means for the program
 
-Apply the theorem to $T = \mathsf{PRA}$, to $\mathsf{PA}$, and to a system of set theory with names for $0$ and for the next number. If these theories are consistent, none of them proves its own consistency. So $\mathsf{PRA}$ does not prove $\mathrm{Con}_{\mathsf{PA}}$: otherwise $\mathsf{PA}$ would prove it too. If the thesis of Tait is right, there is no finitary proof that $\mathsf{PA}$ is consistent, and none for any theory that contains $\mathsf{PA}$. This ends the program in its first form.
+Apply the theorem to $T = \mathsf{PRA}$, to $\mathsf{PA}$, and to a system of set theory with signs for $0$ and for the next number. In set theory the variables run over all sets. So let $S(x)$ be the next number if $x$ is a finite ordinal, and $S(0)$ if not. The translation reads each set that is not a finite ordinal as 0, also on the two sides of an equation. Then the laws of $\mathsf{PRA}$ hold for all sets. If these theories are consistent, none of them proves its own consistency. So $\mathsf{PRA}$ does not prove $\mathrm{Con}_{\mathsf{PA}}$: otherwise $\mathsf{PA}$ would prove it too. If the thesis of Tait is right, there is no finitary proof that $\mathsf{PA}$ is consistent, and none for any theory that contains $\mathsf{PA}$. This ends the program in its first form.
 
 Three things are not claimed.
 
@@ -58,7 +58,7 @@ Three things are not claimed.
 
 ## The formula matters
 
-Rosser changed the notion of proof in a clever way [@rosser1936]. A proof of $A$ is *disturbed* if a proof of $\neg A$ with a smaller or equal code exists. Let $\operatorname{neg}(a)$ be the code of $\neg A$ for $a = \ulcorner A \urcorner$, and let
+Rosser changed the notion of proof [@rosser1936]. A proof of $A$ is *disturbed* if a proof of $\neg A$ with a smaller or equal code exists. Let $\operatorname{neg}(a)$ be the code of $\neg A$ for $a = \ulcorner A \urcorner$, and let
 $$ \mathrm{Prf}^{R}(p, a) = \mathrm{Prf}_{\mathsf{PA}}(p, a) \wedge \forall q \le p \; \neg \mathrm{Prf}_{\mathsf{PA}}(q, \operatorname{neg}(a)) , \qquad \mathrm{Prov}^{R}(a) = \exists p \; \mathrm{Prf}^{R}(p, a) . $$ {#eq:hilp-rosser}
 Think of a machine that lists all proofs of $\mathsf{PA}$ in the order of their codes and waits for a proof of $A$ or of $\neg A$. $\mathrm{Prov}^{R}$ holds if $A$ comes first (@fig:hilp-rosser).
 
@@ -78,7 +78,7 @@ $$ \mathrm{Prf}_{\mathsf{PA}}(\bar{k}, \overline{\ulcorner \neg (0 = 1) \urcorne
 Now work in $\mathsf{PRA}$ and suppose that $p$ is a Rosser proof of $0 = 1$. If $p \le \bar{k}$, then $p$ is one of $\bar{0}, \dots, \bar{k}$, and none of these is a proof of $0 = 1$. If $\bar{k} < p$, then $q = \bar{k}$ is a proof of $\neg (0 = 1)$ with $q \le p$, so $p$ is disturbed. Both cases are impossible.
 :::
 
-This does not contradict @thm:hilp-second. It shows that the derivability conditions are real hypotheses. The first condition holds for $\mathrm{Prov}^{R}$: if $m$ is the code of a proof of $A$ in $\mathsf{PA}$, then no $q \le m$ is a proof of $\neg A$, and $\mathsf{PRA}$ checks this. If the second and the third condition held too, then the proof of the theorem would work for $\mathrm{Prov}^{R}$, and $\mathsf{PA}$ would not prove the consistency statement of the proposition. So at least one of the two conditions fails. Our proof does not say which one. The answer can depend on details of the coding, and there are versions of $\mathrm{Prov}^{R}$ for each case [@arai1990].
+This does not contradict @thm:hilp-second. It shows that the derivability conditions are real hypotheses. The first condition holds for $\mathrm{Prov}^{R}$: if $m$ is the code of a proof of $A$ in $\mathsf{PA}$, then no $q \le m$ is a proof of $\neg A$, and $\mathsf{PRA}$ checks this. If the second and the third condition held too, then the proof of the theorem would work for $\mathrm{Prov}^{R}$, and $\mathsf{PA}$ would not prove the consistency statement of the proposition. So at least one of the two conditions fails. Our proof does not say which one. The answer can depend on details of the coding. There are versions of $\mathrm{Prov}^{R}$ for which the second condition holds, and versions for which the third one holds [@arai1990].
 
 The lesson is that a consistency statement is more than a true fact about numbers. It is a formula, and the formula has to say what we mean. "$p$ is a proof" is checked step by step along the list of the axioms, and $\mathsf{PRA}$ can follow this check. "$p$ is a proof, and it was not disturbed" is another notion. That it has the same extension is a consequence of consistency, which is what we wanted to prove. @exr:hilp-strange-axioms has a second example, where the trick is in the list of the axioms. It goes back to Feferman [@feferman1960].
 

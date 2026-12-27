@@ -8,7 +8,7 @@ Hilbert had a first version of the program in a lecture at Heidelberg in 1904 [@
 
 K. Gödel announced his theorems in 1930 and published them in 1931 [@godel1931]. He wrote that the second theorem does not contradict the view of Hilbert, because there could be finitary proofs that cannot be written in the system. The second volume of Hilbert and Bernays has the first full proof of the second theorem, from conditions on the provability formula. The three conditions in our form come from M. Löb, who used them for his theorem [@lob1955].
 
-T. Skolem had built arithmetic from recursion and without quantifiers before $\mathsf{PRA}$ had a name [@skolem1923]. That this theory is the exact form of finitary reasoning is the thesis of W. W. Tait [@tait1981]. J. B. Rosser changed the notion of proof to improve the first theorem [@rosser1936]. S. Feferman studied how consistency statements depend on the formula for the axioms [@feferman1960], and @exr:hilp-strange-axioms follows his idea. T. Arai found formulas of the kind of Rosser for which one of the derivability conditions holds [@arai1990].
+T. Skolem had built arithmetic from recursion and without quantifiers before $\mathsf{PRA}$ had a name [@skolem1923]. That this theory is the exact form of finitary reasoning is the thesis of W. W. Tait [@tait1981]. J. B. Rosser changed the notion of proof to improve the first theorem [@rosser1936]. S. Feferman studied how consistency statements depend on the formula for the axioms [@feferman1960], and @exr:hilp-strange-axioms follows his idea. T. Arai found formulas of the kind of Rosser for which the second or the third derivability condition holds [@arai1990].
 
 ## Where it goes
 

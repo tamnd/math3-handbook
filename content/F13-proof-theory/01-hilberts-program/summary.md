@@ -5,7 +5,7 @@ title: Summary
 - In a calculus of eight rules for sums one can derive $2 + 2 = 4$ (@ex:hilp-two-plus-two, @fig:hilp-opening), and a count of signs shows that $0 = S0$ has no derivation (@prop:hilp-toy-consistent).
 - Hilbert asked for a formal system for all of mathematics and for a finitary proof that it is consistent (@fig:hilp-program). A consistent theory that contains $\mathsf{Q}$ proves only true $\Pi_1$ sentences (@prop:hilp-real-statements).
 - $\mathsf{PRA}$ has a sign for each definition of a primitive recursive function and induction for formulas without quantifiers (@def:hilp-pra). The thesis of Tait says that these are the finitary methods.
-- $\mathsf{PRA}$ proves that each true equation of a primitive recursive function has a proof (@thm:hilp-provable-completeness), and this gives the three derivability conditions in $\mathsf{PRA}$ (@cor:hilp-derivability).
+- For each primitive recursive function, $\mathsf{PRA}$ proves that each of its true equations has a proof (@thm:hilp-provable-completeness), and this gives the three derivability conditions in $\mathsf{PRA}$ (@cor:hilp-derivability).
 - No consistent theory that contains $\mathsf{PRA}$ and has a c.e. set of axioms proves its own consistency (@thm:hilp-second, @fig:hilp-second).
 - The formula matters: for the provability formula of Rosser, even $\mathsf{PRA}$ proves the consistency statement of $\mathsf{PA}$ (@prop:hilp-rosser-consistency).
 - An interpretation of $S$ in $T$ gives a proof of $\mathrm{Con}_T \rightarrow \mathrm{Con}_S$ in $\mathsf{PRA}$, if $S$ has finitely many axioms or $\mathsf{PRA}$ can follow the proofs of the translated axioms (@thm:hilp-relative).

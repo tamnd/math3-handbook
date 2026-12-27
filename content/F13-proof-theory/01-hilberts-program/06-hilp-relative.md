@@ -6,7 +6,7 @@ $\mathsf{PRA}$ cannot prove that $\mathsf{PA}$ is consistent. It can prove many 
 
 ## Interpretations between theories
 
-F2 defined an interpretation of one structure in another one (@def:dfn-interpretation). We need the same idea for theories, where proofs replace truth.
+F2 defined an interpretation of one structure in another one (@def:dfn-interpretation). We need the same idea for theories, where proofs replace truth. Our version is simpler: exactly one object of $T$ plays the part of an object of $S$.
 
 ::: definition def:hilp-theory-interpretation (Interpretation of a theory)
 Let $S$ and $T$ be theories, and let the language of $S$ have finitely many signs. An *interpretation* $\iota$ of $S$ in $T$ consists of formulas of $T$. There is a formula $\delta(x)$ for the *domain*. There is a formula $R^{\iota}(\vec{x})$ for each relation sign $R$ of $S$, and a formula $f^{\iota}(\vec{x}, y)$ for each function sign or constant $f$ of $S$. The translation $A^{\iota}$ of a formula $A$ replaces the signs of $S$ by these formulas and restricts all quantifiers to $\delta$. Equality stays equality. The theory $T$ must prove:
@@ -42,7 +42,7 @@ Then $\mathsf{PRA} \vdash \mathrm{Con}_T \rightarrow \mathrm{Con}_S$.
 The theories $S$ and $T$ need not contain $\mathsf{PRA}$. Here $\mathrm{Con}_T$ says that no $p$ is a proof of $\bot$ in $T$, and $\mathsf{PRA}$ can say this for each primitive recursive list of axioms.
 
 ::: proof
-The plan is to define a primitive recursive function $r$ that turns a proof of $\bot$ in $S$ into a proof of $\bot$ in $T$, and to check in $\mathsf{PRA}$ that it does.
+The plan is to define a primitive recursive function $r$ that turns a proof of $\bot$ in $S$ into a proof of $\bot$ in $T$. Then we check in $\mathsf{PRA}$ that $r$ does this.
 
 *The first condition gives the second.* If $A_1, \dots, A_j$ are the axioms of $S$, then $T$ has fixed proofs of $A_1^{\iota}, \dots, A_j^{\iota}$. Let $g$ choose among these $j$ codes. By @lem:hilp-computes, $\mathsf{PRA}$ proves that each of them passes the check.
 
@@ -51,7 +51,8 @@ The plan is to define a primitive recursive function $r$ that turns a proof of $
 - The rules for the connectives stay the same, since the translation does not change the connectives.
 - For the rule ${\forall}\mathrm{I}$ we have a derivation of $B^{\iota}(y)$ in which $\delta(y)$ can be an open assumption. We close it with ${\to}\mathrm{I}$ and then use ${\forall}\mathrm{I}$. This gives $\forall x \, (\delta(x) \rightarrow B^{\iota}(x))$. The condition on $y$ still holds.
 - Take the rule ${\forall}\mathrm{E}$ with a term $t$. The second condition gives, by recursion on $t$, a derivation of "exactly one $y$ with $\delta(y)$ is the value of $t$". Its assumptions are $\delta(x)$ for the variables $x$ of $t$. The formula $B(t)^{\iota}$ is equivalent to $B^{\iota}(y)$ for this $y$, by recursion on $B$. So $\forall x \, (\delta(x) \rightarrow B^{\iota}(x))$ gives $B(t)^{\iota}$.
-- The rules for $\exists$ and the rules for equality are treated in the same way. They have a term $t$ too, and $y$ takes its place.
+- The rule ${\exists}\mathrm{I}$ and the rules for equality have terms too, and $y$ takes the place of $t$ in the same way.
+- The rule ${\exists}\mathrm{E}$ discharges an assumption $B(y)$. After the translation the discharged assumption is $\delta(y) \wedge B^{\iota}(y)$, and it gives both $\delta(y)$ and $B^{\iota}(y)$.
 
 Each case adds a piece of derivation that one can write down from $B$, $t$ and the finitely many formulas of $\iota$. So $D \mapsto D^{\iota}$ is primitive recursive on the codes, by course-of-values recursion.
 
@@ -60,9 +61,9 @@ Each case adds a piece of derivation that one can write down from $B$, $t$ and t
 *In $\mathsf{PRA}$.* "If $D$ passes the check for derivations, then $D^{\iota}$ does, with the assumptions that were named" is a formula without unbounded quantifiers. $\mathsf{PRA}$ proves it by strong induction on the code of $D$, with one case for each rule. The second condition says that $\mathsf{PRA}$ knows the same for the values of $g$. So $\mathsf{PRA}$ proves: if $p$ is a proof of $\bot$ in $S$, then $r(p)$ is a proof of $\bot$ in $T$. This gives $\neg \mathrm{Con}_S \rightarrow \neg \mathrm{Con}_T$.
 :::
 
-Condition 2 holds for @ex:hilp-even-numbers. A finitary argument cannot use infinitely many separate proofs. It needs one rule that writes them, and a finitary proof that the rule is right. Without one of the two conditions the theorem is false. @exr:hilp-bare-interpretation has a theory $S$ that has the same theorems as $\mathsf{PA}$, so the identity interprets it in $\mathsf{PA}$, and $\mathsf{PRA}$ does not prove that $S$ is consistent if $\mathsf{PA}$ is.
+Condition 2 holds for @ex:hilp-even-numbers. A finitary argument cannot use infinitely many separate proofs. It needs one rule that writes them, and a finitary proof that the rule is right. If neither condition holds, the conclusion can fail. @exr:hilp-bare-interpretation has a theory $S$ with the same theorems as $\mathsf{PA}$, so the identity interprets it in $\mathsf{PA}$. But $\mathsf{PRA}$ does not prove that $S$ is consistent if $\mathsf{PA}$ is.
 
-F7 used relative consistency to compare theories by strength (@sec:tstr-ways), with $\mathsf{PA}$ as the theory that proves the implication. Set theory is a typical case. It interprets $\mathsf{PA}$ with the finite ordinals as numbers, so $\mathsf{PRA}$ proves that $\mathsf{PA}$ is consistent if set theory is. If set theory is consistent, no interpretation of this kind goes in the other direction. Otherwise $\mathsf{PRA}$ would prove that $\mathrm{Con}_{\mathsf{PA}}$ implies the consistency of set theory. But set theory proves $\mathrm{Con}_{\mathsf{PA}}$, so it would prove its own consistency, against @thm:hilp-second.
+F7 used relative consistency to compare theories by strength (@sec:tstr-ways), with $\mathsf{PA}$ as the theory that proves the implication. Set theory is a typical case. It interprets $\mathsf{PA}$ with the finite ordinals as numbers, and one pattern proves the translations of all induction axioms. So $\mathsf{PRA}$ proves that $\mathsf{PA}$ is consistent if set theory is. If set theory is consistent, no interpretation of this kind goes in the other direction. Otherwise $\mathsf{PRA}$ would prove that $\mathrm{Con}_{\mathsf{PA}}$ implies the consistency of set theory. But set theory proves $\mathrm{Con}_{\mathsf{PA}}$, so it would prove its own consistency, against @thm:hilp-second.
 
 ## Conservative extensions
 
@@ -80,7 +81,7 @@ Add to $\mathsf{PA}$ a function sign $q$ and one axiom, $\forall x \, (q(x) \cdo
 $\mathsf{PA}$ with the axiom $\mathrm{Con}_{\mathsf{PA}}$ is not a conservative extension of $\mathsf{PA}$. It proves $\mathrm{Con}_{\mathsf{PA}}$, which is a sentence of $\mathsf{PA}$, and $\mathsf{PA}$ does not prove it.
 :::
 
-Now we can say what Hilbert wanted in another way. If $\mathsf{PRA}$ proved $\mathrm{Con}_T$, as he hoped, then $T$ would be conservative over $\mathsf{PRA}$ for real statements, by @exr:hilp-pi-one-reflection. Conversely, if $T$ is conservative over $\mathsf{PRA}$ for $\Pi_1$ sentences, then $T$ is consistent, since $\mathsf{PRA}$ does not prove $0 = 1$. So conservativity for real statements is the use of a consistency proof without the proof. Gödel's theorem shows that no theory $T$ that proves $\mathrm{Con}_{\mathsf{PRA}}$ has this property. But weaker theories can have it, and some of them contain infinite sets. The question that remains of the program is then:
+Now we can say what Hilbert wanted in another way. If $\mathsf{PRA}$ proved $\mathrm{Con}_T$, as he hoped, then $T$ would be conservative over $\mathsf{PRA}$ for real statements, by @exr:hilp-pi-one-reflection. Conversely, if $T$ is conservative over $\mathsf{PRA}$ for $\Pi_1$ sentences, then $T$ is consistent, since $\mathsf{PRA}$ does not prove $0 = 1$. So conservativity for real statements gives what Hilbert wanted from a consistency proof. Gödel's theorem shows that no theory $T$ that proves $\mathrm{Con}_{\mathsf{PRA}}$ has this property. But weaker theories can have it, and some of them contain infinite sets. The question that remains of the program is then:
 
 $$ \text{Which ideal methods are conservative over which finite methods, and for which real statements?} $$ {#eq:hilp-remaining-question}
 

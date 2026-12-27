@@ -81,8 +81,14 @@ func TestEquations(t *testing.T) {
 				t.Errorf("the search derives %v", e)
 			}
 		}
-		t.Logf("at most %d signs: %d terms, %d equations, %d true, %d found by the search", n, len(Terms(n)),
-			len(Terms(n))*len(Terms(n)), trueEquations(n), len(found))
+		if len(found) != trueEquations(n) {
+			t.Errorf("at most %d signs: the search finds %d equations, and %d are true", n, len(found), trueEquations(n))
+		}
+	}
+	for _, c := range []struct{ signs, terms, equations int }{{6, 38, 384}, {7, 89, 2025}} { // numbers in the text
+		if a, b := len(Terms(c.signs)), trueEquations(c.signs); a != c.terms || b != c.equations {
+			t.Errorf("at most %d signs: %d terms and %d true equations, want %d and %d", c.signs, a, b, c.terms, c.equations)
+		}
 	}
 }
 
@@ -95,7 +101,9 @@ func TestDerive(t *testing.T) {
 		}
 	}
 	u := mustParse(t, "SS0+SS0")
-	t.Logf("the general method needs %d lines for %v", len(Derive(u)), u)
+	if n := len(Derive(u)); n != 17 {
+		t.Errorf("the general method needs %d lines for %v, want 17", n, u)
+	}
 }
 
 func TestProve(t *testing.T) {
@@ -104,13 +112,16 @@ func TestProve(t *testing.T) {
 		f    *Fun
 		x, y int
 		want int
-	}{{"add", Plus, 2, 2, 4}, {"add", Plus, 20, 30, 50}, {"mul", Times, 3, 4, 12}, {"mul", Times, 6, 7, 42},
-		{"pow", Pow, 2, 5, 32}, {"pow", Pow, 2, 10, 1024}} {
+		lines int
+	}{{"add", Plus, 2, 2, 4, 10}, {"add", Plus, 20, 30, 50, 122}, {"mul", Times, 3, 4, 12, 74}, {"mul", Times, 6, 7, 42, 212},
+		{"pow", Pow, 2, 5, 32, 342}, {"pow", Pow, 2, 10, 1024, 8368}} {
 		d := Prove(c.f, c.x, c.y)
 		if err := CheckValues(d); err != nil || d[len(d)-1].Val != c.want {
 			t.Errorf("%s(%d, %d): %v", c.name, c.x, c.y, err)
 		}
-		t.Logf("%s(%d, %d) = %d needs %d lines", c.name, c.x, c.y, c.want, len(d))
+		if len(d) != c.lines {
+			t.Errorf("%s(%d, %d) = %d needs %d lines, want %d", c.name, c.x, c.y, c.want, len(d), c.lines)
+		}
 		if c.want < 100 {
 			for i := range d {
 				d[i].Val++
