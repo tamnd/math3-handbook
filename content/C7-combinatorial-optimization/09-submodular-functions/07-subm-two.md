@@ -28,7 +28,7 @@ For $x \in P(f_1) \cap P(f_2)$ and each $S$ we have $x(E) = x(S) + x(E \setminus
 *Monotone functions.* Let $x$ attain the maximum, and let $x^+$ have the entries $\max(x_e, 0)$. For a set $S$ let $S'$ be the set of the $e \in S$ with $x_e > 0$. Then $x^+(S) = x(S') \le f_i(S') \le f_i(S)$ for $i = 1, 2$. So $x^+$ is allowed too, and $x^+(E) \ge x(E)$.
 :::
 
-Let $f_1$ and $f_2$ be the rank functions of two matroids on $E$. They are integer and monotone. So an integer $x \ge 0$ attains the maximum, and $x_e \le r_1(\{e\}) \le 1$. Hence $x = \chi^I$ for a set $I$. The inequality for $S = I$ says $\lvert I \rvert \le r_i(I)$, so $I$ is independent in both matroids, and we have @thm:mati-intersection again. For three functions the theorem is false, because it is false for three matroids (@ex:mati-three-polytopes).
+Let $f_1$ and $f_2$ be the rank functions of two matroids on $E$. They are integer and monotone. So an integer $x \ge 0$ attains the maximum, and $x_e \le r_1(\{e\}) \le 1$. Hence $x = \chi^I$ for a set $I$. The inequality for $S = I$ says $\lvert I \rvert \le r_i(I)$, so $I$ is independent in both matroids. Conversely $\chi^I$ lies in both polyhedra for each common independent set $I$, so we have @thm:mati-intersection again. For three functions the theorem is false, because it is false for three matroids (@ex:mati-three-polytopes).
 
 The right side of @eq:subm-two is a problem that we know. The function $S \mapsto f_1(S) + f_2(E \setminus S)$ is submodular. So a method for the smallest value also finds the best split.
 

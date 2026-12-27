@@ -61,12 +61,14 @@ Let $\lvert f(S) \rvert \le F$ for all $S$, with an integer $F \ge 1$.
 ::: proof
 *Part 1.* The vector $x$ is a mean of points of $B(f)$, so it is in $B(f)$. The test says $f(S) - x^-(E) < 1$. By @eq:subm-easy-half the smallest value lies between $x^-(E)$ and $f(S)$. It is an integer, so it is $f(S)$.
 
-*A small gap.* The points $x_k = z_k/T_k$ are the points of the method of Section 9.6. Let $\varepsilon_k$ be the gap @eq:subm-gap at $x_k$, let $D$ be the largest distance of two points of $B(f)$, and let $h_k = \tfrac12 \lVert x_k \rVert^2 - \tfrac12 \lVert x^* \rVert^2$. Because $\lVert s_k - x_k \rVert \le D$, one step satisfies
+*The size of the points.* For $x \in B(f)$ and each $S$ we have $x(S) \le F$ and $x(S) = f(E) - x(E \setminus S) \ge -2F$. So the positive entries have a sum of at most $F$ and the negative ones a sum of at least $-2F$. Hence $\lVert x \rVert \le 3F$, and two points of $B(f)$ have at most the distance $D = 6F$.
+
+*A small gap.* The points $x_k = z_k/T_k$ follow the steps of Section 9.6, but $x_1$ is the greedy vector of an arbitrary order. Let $\varepsilon_k$ be the gap @eq:subm-gap at $x_k$, and let $h_k = \tfrac12 \lVert x_k \rVert^2 - \tfrac12 \lVert x^* \rVert^2$. Because $\lVert s_k - x_k \rVert \le D$, one step satisfies
 $$ h_{k+1} \le h_k - \gamma_k \varepsilon_k + \tfrac12 \gamma_k^2 D^2 . $$
-Let $m \ge 1$, and add this for $k = m, \dots, 2m - 1$. The sum of the $\gamma_k$ is at least $\frac{2m}{2m + 1}$. The sum of the $\gamma_k^2$ is at most $\sum_k \frac{4}{(k+1)(k+2)} = \frac{4m}{(m+1)(2m+1)}$. And $h_m \le \frac{2D^2}{m + 1}$ by @eq:subm-fw-rate. So the smallest $\varepsilon_k$ of this range is at most
+For $k = 1$ we have $h_1 \le \tfrac12 \lVert x_1 \rVert^2 \le \tfrac18 D^2$. So the induction in the proof of @prop:gdes-frank-wolfe gives $h_k \le \frac{2D^2}{k + 2}$ for all $k \ge 1$. Let $m \ge 1$, and add the inequality of one step for $k = m, \dots, 2m - 1$. The sum of the $\gamma_k$ is at least $\frac{2m}{2m + 1}$. The sum of the $\gamma_k^2$ is at most $\sum_k \frac{4}{(k+1)(k+2)} = \frac{4m}{(m+1)(2m+1)}$. And $h_m \le \frac{2D^2}{m + 1}$. So the smallest $\varepsilon_k$ of this range is at most
 $$ \frac{2m + 1}{2m} \Bigl( \frac{2D^2}{m + 1} + \frac{2m D^2}{(m + 1)(2m + 1)} \Bigr) = \frac{(3m + 1) D^2}{m (m + 1)} \le \frac{4D^2}{m + 1} . $$
 
-*The size of $D$.* For $x \in B(f)$ and each $S$ we have $x(S) \le F$ and $x(S) = f(E) - x(E \setminus S) \ge -2F$. So the positive entries have a sum of at most $F$ and the negative ones a sum of at least $-2F$. Hence $\lVert x \rVert \le 3F$ and $D \le 6F$. For $m = 72 n F^2$ the smallest gap of the range is at most $144 F^2/(m + 1) < 2/n$.
+For $m = 72 n F^2$ the smallest gap of the range is at most $144 F^2/(m + 1) < 2/n$.
 
 *Part 2.* By @prop:subm-rounding some set of the rising order of this $x_k$ has the smallest value. The round $k + 1 \le 2m$ asks for it. Now take the range from $2m$ to $4m - 1$. It contains an $x_k$ with a gap below $2/n$ as well. By the same proposition $\min f - x_k^-(E) < 1$. In the round $k$ the set $S$ is already a smallest one, so the test in line 6 succeeds. This is at most the round $4m - 1 < 288 n F^2$.
 :::

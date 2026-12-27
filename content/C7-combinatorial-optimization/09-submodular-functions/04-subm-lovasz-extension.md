@@ -10,7 +10,7 @@ Take the path with the vertices 1, 2, 3 and two edges of capacity 1, and let $f(
 The entries of $w = (0.5, 0.2, 0.9)$ as columns. The dashed lines are the levels 0.2, 0.5 and 0.9. Between two lines the elements that reach this level form one set, and the sets $\{1, 2, 3\}$, $\{1, 3\}$, $\{3\}$ form a chain. On the right are the values of $f$ for the path.
 :::
 
-The level $t$ is in the lowest strip with probability 0.2, in the next one with probability 0.3, and in the third one with probability 0.4. Above 0.9 the set is empty. So the mean of $f$ over all levels is
+Choose $t$ at random in $[0, 1]$, with equal chances for equal lengths. It is in the lowest strip with probability 0.2, in the next one with probability 0.3, and in the third one with probability 0.4. Above 0.9 the set is empty. So the mean of $f$ over all levels is
 $$ 0.2 \cdot f(\{1, 2, 3\}) + 0.3 \cdot f(\{1, 3\}) + 0.4 \cdot f(\{3\}) = 0 + 0.6 + 0.4 = 1.0 . $$ {#eq:subm-path-value}
 This mean is the value that we want. The same number appears in the greedy algorithm, and we use that form for the definition, because it works for all vectors.
 

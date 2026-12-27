@@ -5,7 +5,7 @@ title: Summary
 - A function on sets is submodular if the extra value of an element does not grow when the set grows (@def:subm-submodular, @prop:subm-diminishing). Cuts, coverage, ranks and entropy are examples (@ex:subm-families).
 - The greedy algorithm finds the largest $wx$ over the base polytope. Its corners come from the orders of the elements, and they are integer if $f$ is (@thm:subm-greedy).
 - The Lovász extension is convex exactly if $f$ is submodular, and it has the same smallest value on the cube as $f$ on the sets (@thm:subm-convex).
-- The smallest $f(S)$ is the largest $x^-(E)$ over the base polytope. So a point $x$ proves that a set is a smallest one (@thm:subm-min-max). A smallest set can be found in polynomial time (@prop:subm-polynomial).
+- The smallest $f(S)$ is the largest $x^-(E)$ over the base polytope. So a point $x$ proves that a set is a smallest one (@thm:subm-min-max). A smallest set can be found in polynomial time, by a theorem that is stated with its source (@prop:subm-polynomial).
 - The signs of the entries of the minimum norm point give the smallest and the largest one of the smallest sets (@thm:subm-minimum-norm).
 - From a point near it, the sorted entries give a set whose value is at most $\sqrt{2 n \varepsilon}$ above the minimum (@prop:subm-rounding). With integers this gives an exact method (@alg:subm-minimum-norm).
 - For two submodular functions the largest common sum is the smallest $f_1(S) + f_2(E \setminus S)$ (@thm:subm-polymatroid-intersection).

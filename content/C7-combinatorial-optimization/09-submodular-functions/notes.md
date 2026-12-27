@@ -16,6 +16,6 @@ C34 studies goods with submodular values: a buyer gives less for one more thing 
 
 ## Other books
 
-[@schrijver2003, Chapters 44 to 49] covers submodular functions, their minimization, two functions and submodular flows. The book [@fujishige2005] is about the whole subject, with many facts on the base polytope and its nearest point. For the ellipsoid method see [@grotschellovaszschrijver1988, Chapter 10]. [@bach2013] starts from convex analysis and compares algorithms for the minimization.
+[@schrijver2003, Chapters 44 to 49] covers submodular functions, their minimization and two functions. Chapter 60 there has submodular functions on directed graphs. The book [@fujishige2005] is about the whole subject, with many facts on the base polytope and its nearest point. For the ellipsoid method see [@grotschellovaszschrijver1988, Chapter 10]. [@bach2013] starts from convex analysis and compares algorithms for the minimization.
 
 Mathlib has no general definition of a submodular function on sets, as far as we found [@mathlib2026]. It has the equation for the sizes of two sets as `Finset.card_union_add_card_inter`, and the submodular inequality for the rank of a matroid as `Matroid.eRk_inter_add_eRk_union_le`.

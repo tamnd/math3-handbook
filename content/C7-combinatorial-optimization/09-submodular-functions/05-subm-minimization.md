@@ -39,7 +39,7 @@ By @eq:subm-easy-half the maximum is at most the minimum. For the other half cho
 
 Let $x_e < 0$ and $x_a > 0$. If no tight set contained $e$ and not $a$, then by part 3 of @lem:subm-tight we could move an amount $\delta$ from $a$ to $e$, with $\delta \le -x_e$ and $\delta \le x_a$. In the integer case $\delta = 1$ is possible. This would raise $x^-(E)$ by $\delta$. But $x$ was the best choice, so there is a tight set that contains $e$ and not $a$.
 
-Fix $e$ with $x_e < 0$. The intersection of these tight sets for all $a$ with $x_a > 0$ is a tight set $T_e$ that contains $e$ and no positive entry. Let $S$ be the union of the $T_e$, with $S = \emptyset$ if no entry is negative. Then $S$ is tight, it contains all negative entries and no positive one. So $f(S) = x(S) = x^-(E)$, and the minimum is at most the maximum.
+Fix $e$ with $x_e < 0$. The intersection of these tight sets for all $a$ with $x_a > 0$ (or $E$, if no entry is positive) is a tight set $T_e$ that contains $e$ and no positive entry. Let $S$ be the union of the $T_e$, with $S = \emptyset$ if no entry is negative. Then $S$ is tight, it contains all negative entries and no positive one. So $f(S) = x(S) = x^-(E)$, and the minimum is at most the maximum.
 :::
 
 ::: example ex:subm-certificate (Reading a certificate)
@@ -68,7 +68,7 @@ Let $f$ be a submodular function with integer values on the subsets of $E$, with
 *The set.* Go through the elements $e$ of $E$. If the smallest value over the subsets of $E - e$ is still the same, delete $e$ from $E$ for good. At the end no element can be deleted. So each smallest set that is left contains all elements that are left, and the set of these elements is a smallest set.
 :::
 
-So the problem is easy in theory. But the ellipsoid method is slow, and it does not work with sets and exchanges, as the algorithms for flows and matroids do. Schrijver found an algorithm of that kind in 2000 [@schrijver2000], and Iwata, Fleischer and Fujishige found another one [@iwatafleischerfujishige2001]. The number of their steps and questions is bounded by a polynomial in $n$ that does not depend on the values of $f$. We state this without a proof; you find both algorithms in [@schrijver2003, Chapter 45]. The next section shows another way, which is short to program.
+So the problem is easy in theory. But the ellipsoid method is slow, and it does not work with sets and exchanges, as the algorithms for flows and matroids do. Schrijver found an algorithm of that kind in 2000 [@schrijver2000], and Iwata, Fleischer and Fujishige found another one [@iwatafleischerfujishige2001]. The number of their steps and questions is bounded by a polynomial in $n$ that does not depend on the values of $f$. We state this without a proof; for an algorithm of this kind with its proof see [@schrijver2003, Chapter 45]. The next section shows another way, which is short to program.
 
 ::: check chk:subm-minimization
 1. The corner $(2, -5, 1)$ of the workshop also gives a lower bound for all values. Which one? How far is it from the smallest value?

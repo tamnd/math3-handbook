@@ -48,7 +48,7 @@ A function is *symmetric* if $f(S) = f(E \setminus S)$ for all $S$. Show that $f
 :::
 
 ::: exercise exr:subm-pair-order {level=2}
-A graph on the vertices 1, 2, 3, 4 has the edges 12, 23, 34, 14 and 13 with the capacities 3, 2, 4, 1 and 2. Let $f(S)$ be the capacity of the cut of $S$. Order the vertices as follows. Start with $v_1 = 1$ and $W_1 = \{v_1\}$. For $i \ge 2$ let $v_i$ be a vertex $v \notin W_{i-1}$ with the smallest $f(W_{i-1} + v) - f(\{v\})$, and let $W_i = W_{i-1} + v_i$. Find the order. Check that $\{v_4\}$ is a smallest cut between $v_3$ and $v_4$. What is this order in Section 4.7?
+A graph on the vertices 1, 2, 3, 4 has the edges 12, 23, 34, 14 and 13 with the capacities 3, 2, 4, 1 and 2. Let $f(S)$ be the capacity of the cut of $S$. Order the vertices as follows. Start with $v_1 = 1$ and $W_1 = \{v_1\}$. For $i \ge 2$ let $v_i$ be a vertex $v \notin W_{i-1}$ with the smallest $f(W_{i-1} + v) - f(\{v\})$, and let $W_i = W_{i-1} + v_i$. Find the order. Check that $\{v_4\}$ is a smallest cut between $v_3$ and $v_4$. What is this order in Section 4.8?
 :::
 
 ::: exercise exr:subm-costs {level=2}
@@ -79,7 +79,7 @@ Let $f$ be a symmetric submodular function on the subsets of $E$ with $n \ge 2$ 
 1. For disjoint sets put $h(S, T) = f(S) + f(T) - f(S \cup T)$. Show that $h(S, T) \le h(S, T')$ for $T \subseteq T'$.
 2. Prove $f(W_i) + f(\{u\}) \le f(W_i \setminus X) + f(X + u)$ for $1 \le i < n$, $u \notin W_i$ and $X \subseteq W_{i-1}$, with $W_0 = \emptyset$. Use induction on $i$.
 3. Conclude that $\{v_n\}$ has the smallest value of all sets that contain $v_n$ and not $v_{n-1}$. Describe an algorithm for the smallest value with $O(n^3)$ questions.
-4. Compare it with the algorithm of Section 4.7.
+4. Compare it with the algorithm of Section 4.8.
 :::
 
 ::: exercise exr:subm-random-cuts {level=2 compute=true}

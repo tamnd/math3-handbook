@@ -22,7 +22,7 @@ title: Solutions
 1. Project 2 pays 6, then project 1 pays 4, and project 3 pays 5. So $x = (4, 6, 5)$.
 2. The weights rise in the order 2, 3, 1. The greedy vector is $(1, 3, 2)$ with $wx = 5 + 3 + 8 = 16$.
 3. Exactly the modular functions with $f(\emptyset) = 0$. If $B(f)$ is one point $x$, then all orders give $x$. Each set $S$ is the start of some order, so $f(S) = x(S)$.
-4. Take the greedy vector of a falling order, and replace the entries with a negative weight by 0. The elements with a weight of at least 0 come first. So the value is the part of @eq:subm-greedy-value for them, and no point of the polymatroid can have more.
+4. Take the greedy vector of a falling order, and replace the entries with a negative weight by 0. The elements with a weight of at least 0 come first. So the value is the sum of $w_e x_e$ over these elements, and no point of the polymatroid can have more.
 :::
 
 ::: answer chk:subm-lovasz-extension
@@ -123,7 +123,7 @@ Let $O$ be an optimal set. If no element of $O$ is dropped, then $O \subseteq S$
 $$ d_{i-1} \le \sum_{e \in O \setminus S_{i-1}} \bigl( f(S_{i-1} + e) - f(S_{i-1}) \bigr) \le \sum_{e \in O} c_e \cdot \frac{f(S_i) - f(S_{i-1})}{c_{a_i}} \le \frac{b}{c_{a_i}} (d_{i-1} - d_i) . $$
 Hence $d_i \le (1 - c_{a_i}/b) \, d_{i-1} \le e^{-c_{a_i}/b} d_{i-1}$. The element $o$ did not fit, so the costs of $a_1, \dots, a_{l+1}$ have a sum larger than $b$. This gives $d_{l+1} \le e^{-1} \operatorname{opt}$, so $f(S_l + o) \ge (1 - \tfrac1e) \operatorname{opt}$. But $f(S_l + o) \le f(S_l) + f(\{o\})$. One of the two numbers is at least half of the sum, and the returned set is at least as good as both.
 
-The single element is needed: let $f$ be modular with the values 2 and $b$ for two elements with the costs 1 and $b$. The first one has the larger quotient, and then the second one does not fit. The result without the last comparison is 2, and the optimum is $b$.
+The single element is needed: let $f$ be modular with the values 2 and $b$ for two elements with the costs 1 and $b$, where $b > 2$. The first one has the larger quotient, and then the second one does not fit. The result without the last comparison is 2, and the optimum is $b$.
 :::
 
 ::: hint exr:subm-lattice

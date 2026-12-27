@@ -7,7 +7,7 @@ The theorem of the last section asks for a point of $B(f)$ whose negative entrie
 The set $B(f)$ is nonempty, closed and convex. So it has exactly one point $x^*$ with the smallest length $\lVert x^* \rVert$ (@thm:cvxs-projection). We call $x^*$ the **minimum norm point** of $B(f)$. To prove that a point $x^*$ is the one, we need $x^* z \ge \lVert x^* \rVert^2$ for all $z \in B(f)$, by part 2 of that theorem with $y = 0$. It is enough to check the corners. For the workshop $\lVert x^* \rVert^2 = \tfrac94 + \tfrac94 + 1 = \tfrac{11}{2}$, and the four corners give $\tfrac{11}{2}$, $\tfrac{11}{2}$, $\tfrac{31}{2}$ and $\tfrac{31}{2}$. @fig:subm-norm shows the point.
 
 ::: figure fig:subm-norm {fig=c7-subm-norm width=0.85}
-The base polytope of the workshop in its own plane. The point $O$ is the foot of the origin in this plane, and the dashed circle around it touches the polytope at $x^* = (-\tfrac32, -\tfrac32, 1)$. The points 1 to 4 are the first four points of the method below. The dotted lines join them in this order.
+The base polytope of the workshop in its own plane. The point $O$ is the foot of the origin in this plane, and the dashed circle around it touches the polytope at $x^* = (-\tfrac32, -\tfrac32, 1)$. The points 1 to 4 are $x_1, \dots, x_4$ of the method below. The dotted lines join them in this order.
 :::
 
 ::: theorem thm:subm-minimum-norm (Fujishige: the shortest vector knows the smallest sets) {lean="none: Mathlib has no base polytopes; checked by the Go tests"}
@@ -35,9 +35,9 @@ How do we find $x^*$? We minimize $\tfrac12 \lVert x \rVert^2$ over $B(f)$. This
 - sort the elements such that the entries of $x_k$ rise, and let $s_k$ be the greedy vector of this order;
 - put $x_{k+1} = (1 - \gamma_k) x_k + \gamma_k s_k$ with $\gamma_k = 2/(k + 2)$.
 
-The entries that are too large come late in the order, so they get a small extra value. For the workshop we start with the corner $x_1 = (2, -5, 1)$. The rising order of its entries is 2, 3, 1, with the corner $(-8, 1, 5)$, and $x_2 = \tfrac13 x_1 + \tfrac23 (-8, 1, 5) = (-\tfrac{14}{3}, -1, \tfrac{11}{3})$. The next points are $(-\tfrac43, -3, \tfrac73)$ and $(-\tfrac{12}{5}, -\tfrac75, \tfrac95)$.
+The entries that are too large come late in the order, so they get a small extra value. The method starts at some $x_0 \in B(f)$. Since $\gamma_0 = 1$, the first step gives $x_1 = s_0$. For the workshop take $x_0 = (-4, 1, 1)$, with $x_1 = (2, -5, 1)$. The rising order of its entries is 2, 3, 1, with the corner $(-8, 1, 5)$, and $x_2 = \tfrac13 x_1 + \tfrac23 (-8, 1, 5) = (-\tfrac{14}{3}, -1, \tfrac{11}{3})$. The next points are $(-\tfrac43, -3, \tfrac73)$ and $(-\tfrac{12}{5}, -\tfrac75, \tfrac95)$.
 
-The gradient of $\tfrac12 \lVert x \rVert^2$ has the Lipschitz constant 1. Let $D$ be the largest distance of two points of $B(f)$. Then @prop:gdes-frank-wolfe says
+The gradient of $\tfrac12 \lVert x \rVert^2$ has the Lipschitz constant 1. Let $D$ be the largest distance of two points of $B(f)$. For a start $x_0 \in B(f)$, @prop:gdes-frank-wolfe says
 $$ \tfrac12 \lVert x_k \rVert^2 - \tfrac12 \lVert x^* \rVert^2 \le \frac{2 D^2}{k + 2} \qquad (k \ge 1) . $$ {#eq:subm-fw-rate}
 
 ## From a near point to a set
