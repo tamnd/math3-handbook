@@ -66,7 +66,7 @@ def milestone(c):
             if half and v in ODD:
                 h = 0.085
                 c.polygon([(x - h, y - h), (x + h, y - h), (x + h, y + h), (x - h, y + h)], fill="ink", width=0.4)
-                else:
+            else:
                 c.point((x, y), r=1.9)
             if v < 3:
                 c.label((x, y), str(v), pos=OUT[v], size="scriptsize", gap=3.6)
