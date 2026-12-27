@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.61pt" height="113.36pt" viewBox="0 0 358.61 113.36">
 <!-- figure f8-mstr-diagram from figs/F8/f8-mstr-diagram.py, function diagram; fig:mstr-diagram -->
-<metadata id="m3-figure">{"name": "f8-mstr-diagram", "source": "figs/F8/f8-mstr-diagram.py", "function": "diagram", "labels": ["fig:mstr-diagram"], "sha256": "cb8d7ed52be8eb446ee104a276cc37630b2cdb2709b8f75b4c574e4f66fe01a3", "alt": "Left: the addition table of the numbers 0, 1, 2 modulo 3, with the rows 0 1 2, then 1 2 0, then 2 0 1. Right: nine equations in three columns, one for each field of the table, such as c_1 + c_2 = c_0, and below them the three inequalities between c_0, c_1 and c_2."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mstr-diagram", "source": "figs/F8/f8-mstr-diagram.py", "function": "diagram", "labels": ["fig:mstr-diagram"], "sha256": "c2cd3d10afa0fbd027b56bcd60f6516ca5f152dde3a96c14ce2ba8e15f8dd232", "alt": "Left: the addition table of the numbers 0, 1, 2 modulo 3, with the rows 0 1 2, then 1 2 0, then 2 0 1. Right: nine equations in three columns, one for each field of the table, such as c_1 + c_2 = c_0, and below them the three inequalities between c_0, c_1 and c_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.64pt" height="72.66pt" viewBox="0 0 359.64 72.66">
 <!-- figure f8-mstr-opening from figs/F8/f8-mstr-opening.py, function opening; fig:mstr-opening -->
-<metadata id="m3-figure">{"name": "f8-mstr-opening", "source": "figs/F8/f8-mstr-opening.py", "function": "opening", "labels": ["fig:mstr-opening"], "sha256": "999252ec0350b94b77dc16378d74ab81b444812d0a6eab2975b716ea870cb9d7", "alt": "Two horizontal rows of points. The upper row has the even integers from -4 to 6, the lower row has all integers from -4 to 6. Dashed vertical lines join each even number to itself. The part between 0 and 2 is shaded: it is empty in the upper row, and it contains the point 1 in the lower row."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mstr-opening", "source": "figs/F8/f8-mstr-opening.py", "function": "opening", "labels": ["fig:mstr-opening"], "sha256": "57ff4a2f055b382b3e534071c275704d7e282f7e84ed869ca224a6e4c10e72f2", "alt": "Two horizontal rows of points. The upper row has the even integers from -4 to 6, the lower row has all integers from -4 to 6. Dashed vertical lines join each even number to itself. The part between 0 and 2 is shaded: it is empty in the upper row, and it contains the point 1 in the lower row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,7 +33,7 @@
 </g>
 </g>
 </defs>
-<path fill="#f2e6f1" d="M 164.1 67.11 L 212.46 67.11 L 212.46 5.21 L 164.1 5.21 Z M 164.1 67.11 "/>
+<path fill="#f2e6f1" stroke-width="0.121" stroke="#f2e6f1" stroke-miterlimit="10" d="M 165.09 -68.66 L 213.68 -68.66 L 213.68 -6.46 L 165.09 -6.46 Z M 165.09 -68.66 " transform="matrix(0.995, 0, 0, -0.995, -0.223, -1.223)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 20.55 -15.34 L 358.19 -15.34 " transform="matrix(0.995, 0, 0, -0.995, -0.223, -1.223)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 20.55 -59.78 L 358.19 -59.78 " transform="matrix(0.995, 0, 0, -0.995, -0.223, -1.223)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 41.27 -59.78 L 41.27 -15.34 " transform="matrix(0.995, 0, 0, -0.995, -0.223, -1.223)"/>
