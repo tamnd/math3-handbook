@@ -50,4 +50,4 @@ def separation(left, right):
     c.polygon(CORNERS, fill=tint("accent", 0.85), color="ink", width=1.2)
     for p in FIT:
         c.point(p, color="accent" if p == X else "ink", hollow=p != X)
-    c.label(X, "(2,1)", pos="above right", color="accent", size="scriptsize")
+    c.label(X, "(2,1)", pos="below left", color="accent", size="scriptsize")

@@ -27,9 +27,9 @@ ALT = ("Coordinate axes with the region of the points that satisfy x_1 at most 3
        "to the corner (2, 2). The thick segment between the two corners is the base polytope.")
 
 
-@figure("c7-subm-greedy", size=(3.7, 2.35), alt=ALT)
+@figure("c7-subm-greedy", size=(3.7, 2.6), alt=ALT)
 def greedy(c):
-    c.view(-0.75, 4.3, -0.65, 2.95)
+    c.view(-1.0, 4.6, -0.9, 3.3)
     c.polygon([(-0.6, -0.5), (3, -0.5), (3, 1), (2, 2), (-0.6, 2)], fill=tint("ink", 0.92), color=None)
     c.axes(-0.6, 4.0, -0.5, 2.7, xlabel="x_1", ylabel="x_2", xticks=[1, 2, 3], yticks=[1, 2])
     c.segment((3, 1), (2, 2), color="accent", width=2.6)

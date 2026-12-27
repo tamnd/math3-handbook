@@ -55,9 +55,9 @@ ALT = ("A quadrilateral with the corners (2, -5, 1) and (-4, 1, 1) below and (-8
        "points with the numbers 1 to 4 show the averages. The first is the corner (2, -5, 1), and the fourth is near the nearest point.")
 
 
-@figure("c7-subm-norm", size=(FULL, 2.6), alt=ALT)
+@figure("c7-subm-norm", size=(4.25, 2.9), alt=ALT)
 def norm(c):
-    c.view(-7.6, 9.4, -2.0, 5.9)
+    c.view(-7.2, 8.6, -2.4, 8.0)
     c.polygon([flat(x) for x in RING], fill=tint("accent", 0.88), color="ink", width=1.2)
     c.circle(flat(O), R, color="muted", width=0.9, dash="dashed")
     c.point(flat(O), "O", pos="below", color="ink", size="footnotesize")

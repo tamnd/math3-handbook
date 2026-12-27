@@ -52,7 +52,7 @@ def opening(c):
         c.arrow(a, b, color="accent" if on else "muted", width=2.0 if on else 0.9)
         if cap is not None:
             m = ((x0 + x1) / 2, (y0 + y1) / 2)
-            c.circle(m, 0.17, color="white", fill="white", width=0.1)
+            c.circle(m, 0.13, color="white", fill="white", width=0.1)
             c.label(m, str(cap), pos="center", color="accent" if on else "ink", size="footnotesize")
     for v, p in AT.items():
         c.circle(p, 0.22, color="ink", fill=tint("accent", 0.72) if v in BEST else "white", width=0.9)

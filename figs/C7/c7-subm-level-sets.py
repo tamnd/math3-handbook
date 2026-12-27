@@ -7,6 +7,7 @@ from fractions import Fraction as Fr
 
 from mhb.figlib import FULL, figure, tint
 
+UP = 3.0  # the scale of the vertical axis
 W = {1: Fr(5, 10), 2: Fr(2, 10), 3: Fr(9, 10)}
 
 
@@ -28,16 +29,16 @@ ALT = ("Three vertical bars for the elements 1, 2, 3 with the heights 0.5, 0.2 a
        "0.2 to 0.5 the set {1, 3} with the value 2, from 0 to 0.2 the set {1, 2, 3} with the value 0.")
 
 
-@figure("c7-subm-level-sets", size=(FULL * 0.8, 2.3), alt=ALT)
+@figure("c7-subm-level-sets", size=(FULL * 0.8, 1.95), alt=ALT)
 def levels(c):
-    c.view(-0.7, 6.6, -0.2, 1.05)
+    c.view(-0.7, 6.6, -0.45, 2.85)
     for e, w in W.items():
-        c.polygon([(e - 0.3, 0), (e + 0.3, 0), (e + 0.3, float(w)), (e - 0.3, float(w))], fill=tint("accent", 0.7), color="ink", width=0.9)
+        c.polygon([(e - 0.3, 0), (e + 0.3, 0), (e + 0.3, UP * float(w)), (e - 0.3, UP * float(w))], fill=tint("accent", 0.7), color="ink", width=0.9)
         c.label((e, 0), str(e), pos="below", size="footnotesize")
     c.segment((0.2, 0), (6.4, 0), color="ink", width=1.0)
     c.label((0.2, 0), "0", pos="left", size="scriptsize")
     for a, b, S in LEVELS:
-        c.segment((0.2, float(b)), (6.4, float(b)), color="muted", width=0.8, dash="dashed")
-        c.label((0.2, float(b)), str(float(b)), pos="left", size="scriptsize")
+        c.segment((0.2, UP * float(b)), (6.4, UP * float(b)), color="muted", width=0.8, dash="dashed")
+        c.label((0.2, UP * float(b)), str(float(b)), pos="left", size="scriptsize")
         name = r"\{" + ",".join(map(str, S)) + r"\}"
-        c.label((3.7, float(a + b) / 2), name + r"\quad f = " + str(f(S)), pos="right", size="footnotesize")
+        c.label((3.7, UP * float(a + b) / 2), name + r"\quad f = " + str(f(S)), pos="right", size="footnotesize")
