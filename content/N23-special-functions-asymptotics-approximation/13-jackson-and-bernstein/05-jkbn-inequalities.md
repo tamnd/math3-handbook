@@ -98,13 +98,13 @@ Let $p$ be a real or complex polynomial of degree at most $n$. On $[-1, 1]$ we h
 Let $n \ge 1$ and $\lVert p \rVert > 0$. By @cor:jkbn-bernstein-interval the polynomial $q = \frac{p'}{n \lVert p \rVert}$ satisfies the condition of @lem:jkbn-schur. So $|p'| \le n^2 \lVert p \rVert$. For $T_n$ we have $T_n'(1) = n U_{n-1}(1) = n^2$.
 :::
 
-A. A. Markov found this inequality, and his brother V. A. Markov found the best bound for all higher derivatives [@markoff1916]. It is $\lVert p^{(k)} \rVert \le T_n^{(k)}(1) \, \lVert p \rVert$, which we state without a proof. Together they are the **Markov brothers' inequality**. Outside the interval the bound with $T_n^{(k)}$ is a part of @thm:chba-growth.
+A. A. Markov found this inequality, and his brother V. A. Markov found the best bound for all higher derivatives [@markoff1916]. It is $\lVert p^{(k)} \rVert \le T_n^{(k)}(1) \, \lVert p \rVert$, which we state without a proof. Together they are the **Markov brothers' inequality**. Outside the interval the bound with $T_n^{(k)}$ is a part of @thm:chba-growth. @fig:jkbn-markov shows the two bounds for the derivative of $T_6$.
 
 ::: figure fig:jkbn-markov {fig=n23-jkbn-markov width=0.8}
 The absolute value $|T_6'(x)|$ on $[-1, 1]$ (solid), below Bernstein's bound $\frac{6}{\sqrt{1 - x^2}}$ (dashed) and Markov's bound $36$ (dotted). The curve touches the first bound at 6 points, and it reaches the second one only at $\pm 1$.
 :::
 
-@fig:jkbn-markov shows that both inequalities are needed. The smaller of the two bounds is Markov's only for $1 - x^2 < \frac{1}{n^2}$, that is, close to the ends.
+Both inequalities are needed. The smaller of the two bounds is Markov's only for $1 - x^2 < \frac{1}{n^2}$, that is, close to the ends.
 
 ::: check chk:jkbn-inequalities
 1. Let $T \in \mathcal{T}_{10}$ with $|T| \le 3$. How large can $|T'|$ be?

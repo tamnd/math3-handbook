@@ -21,7 +21,7 @@ title: Summary
 | $B_n f$, $b_{n,k}$ | the Bernstein polynomial of $f$, and its weights | @sec:jkbn-opening |
 | $\omega(f, \delta)$ | the modulus of continuity | @sec:jkbn-opening |
 | $\omega_2(f, \delta)$ | the second modulus of continuity | @sec:jkbn-moduli |
-| $f_h$, $f_{hh}$ | the Steklov mean of $f$ over the length $h$, and the mean of the mean | @sec:jkbn-moduli |
+| $f_h$ | the Steklov mean of $f$ over the length $h$; the mean of the mean is $f_{hh}$ | @sec:jkbn-moduli |
 | $\mathcal{T}_n$ | the real trigonometric polynomials of degree at most $n$ | @sec:jkbn-jackson |
 | $E_n^*(f)$, $E_n(f)$ | the distance from $f$ to $\mathcal{T}_n$ on the circle, and to $\mathcal{P}_n$ on $[-1, 1]$ | @sec:jkbn-jackson |
 | $B$, $\tau$ | the kernel $\frac{\pi - t}{2}$ on $(0, 2\pi)$, and its approximation in $\mathcal{T}_n$ | @sec:jkbn-jackson |

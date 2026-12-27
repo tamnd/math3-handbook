@@ -65,13 +65,7 @@ The function $\frac{1}{1 + 25 x^2}$ has the poles $\pm \frac i5$. An ellipse pas
 The ellipses with the foci $\pm 1$ (dots) for $\rho = 1.1$ (dotted), $1.2198$ (solid) and $1.5$ (dashed). The solid one passes through the poles $\pm \frac i5$ of $\frac{1}{1 + 25 x^2}$ (crosses).
 :::
 
-@fig:jkbn-rates puts the results of the chapter together. On two logarithmic scales a power of $n$ is a line, and $\rho^{-n}$ bends down.
-
-::: figure fig:jkbn-rates {fig=n23-jkbn-rates width=0.9}
-The best errors $E_n(f)$ for even $n$ from 2 to 32 on logarithmic scales. The two lines with the rate $n^{-1}$ belong to $|x|$ (upper) and $\sqrt{1 - x}$ (lower), and the steep line with the rate $n^{-3}$ belongs to $|x|^3$. The dashed curve belongs to $\frac{1}{1 + 25x^2}$. It begins above all lines and crosses the first two near $n = 17$ and $n = 20$.
-:::
-
-For moderate $n$ a power can be better than a geometric rate with $\rho$ near 1. The dashed curve falls below the line of $|x|^3$ only near $n = 60$.
+Look again at @fig:jkbn-rates. On two logarithmic scales a power of $n$ is a line, and $\rho^{-n}$ bends down. For moderate $n$ a power can be better than a geometric rate with $\rho$ near 1. The dashed curve falls below the line of $|x|^3$ only near $n = 60$.
 
 ::: check chk:jkbn-analytic
 1. For which $\rho$ is $\frac{1}{x - 2}$ holomorphic in $D_\rho$?
