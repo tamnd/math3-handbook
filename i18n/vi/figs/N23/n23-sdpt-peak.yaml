@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-sdpt-peak.py in Vietnamese.
+alt:
+  n23-sdpt-peak: "Bên trái: ba đường cong trên khoảng từ -1 đến 1, đều có giá trị 1 tại 0. Đường thứ nhất là một hình chuông rộng, đường thứ hai hẹp hơn khoảng ba lần, và đường thứ ba là một đỉnh nhọn rất hẹp. Bên phải: ba hình chuông theo biến s từ -3 đến 3. Đường ứng với n = 10 nằm gần đường giới hạn nét đứt, và đường ứng với n = 2 nằm thấp hơn một chút."

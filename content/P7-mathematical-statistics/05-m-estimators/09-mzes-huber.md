@@ -65,6 +65,6 @@ If the wrong values lie on one side, the target itself moves, and for large $n$ 
 
 ::: check chk:mzes-huber
 1. What happens to $k$ and to $\psi_k / k$ for $\varepsilon \to 0$ and for $\varepsilon \to 1$?
-2. Why must $f_0$ lie above $(1 - \varepsilon) \varphi_0$ everywhere?
+2. Why must $f_0$ lie on or above $(1 - \varepsilon) \varphi_0$ everywhere?
 3. Let $\varepsilon = 0.1$, and let $G$ have the mass $\frac12$ at each of the points $\pm 100$. What are the prices of $\psi_k$ and of the mean?
 :::

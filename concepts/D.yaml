@@ -6920,6 +6920,69 @@
     vi: tương quan Fourier
   home: D14/08-quantum/08-bqpc-beyond
   prerequisites: [quantum-query]
+- id: relativizing-proof
+  term:
+    en: proof that relativizes
+    vi: chứng minh tương đối hóa được
+  forms:
+    en: [proofs that relativize]
+    vi: [các chứng minh tương đối hóa được]
+  home: D14/09-barriers/02-barr-relativizing
+  prerequisites: [oracle-complexity-class]
+- id: relativization-barrier
+  term:
+    en: relativization barrier
+    vi: rào cản tương đối hóa
+  home: D14/09-barriers/02-barr-relativizing
+  prerequisites: [relativizing-proof]
+- id: random-oracle-set
+  term:
+    en: random oracle
+    vi: oracle ngẫu nhiên
+  forms:
+    en: [random oracles]
+    vi: [các oracle ngẫu nhiên]
+  home: D14/09-barriers/03-barr-random-oracle
+  prerequisites: [oracle-complexity-class]
+- id: natural-proof
+  term:
+    en: natural proof
+    vi: chứng minh tự nhiên
+  forms:
+    en: [natural proofs]
+    vi: [các chứng minh tự nhiên]
+  home: D14/09-barriers/04-barr-natural
+  prerequisites: [circuit-size, p-poly-class]
+- id: pseudorandom-circuit-family
+  term:
+    en: pseudorandom function family against circuits
+    vi: họ hàm giả ngẫu nhiên chống mạch
+  forms:
+    en: [pseudorandom function families against circuits]
+    vi: [các họ hàm giả ngẫu nhiên chống mạch]
+  home: D14/09-barriers/05-barr-razborov-rudich
+  prerequisites: [circuit-size, p-poly-class]
+- id: circuit-minimization-problem
+  term:
+    en: minimum circuit size problem
+    vi: bài toán kích thước mạch nhỏ nhất
+  home: D14/09-barriers/06-barr-mcsp
+  prerequisites: [circuit-size]
+- id: low-degree-extension
+  term:
+    en: low-degree extension
+    vi: mở rộng bậc thấp
+  forms:
+    en: [low-degree extensions]
+    vi: [các mở rộng bậc thấp]
+  home: D14/09-barriers/07-barr-algebrization
+  prerequisites: [finite-field]
+- id: algebrization
+  term:
+    en: algebrization
+    vi: đại số hóa
+  home: D14/09-barriers/07-barr-algebrization
+  prerequisites: [low-degree-extension, oracle-complexity-class]
 - id: complexity-class-ip
   term:
     en: class IP

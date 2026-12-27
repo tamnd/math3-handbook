@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-hypg-dehn.py in Vietnamese.
 '(a)~a closed path with $20$ edges': '(a)~đường đóng với $20$ cạnh'
 '(b)~after one step, $14$ edges': '(b)~sau một bước, $14$ cạnh'
+alt:
+  g17-hypg-dehn: 'Hai đĩa với các đường nhạt của một cách lát bằng các hình tám cạnh. Trong đĩa bên trái, một đường đi khép kín nét đậm bao quanh ba hình tám cạnh liên tiếp. Các cạnh giữa hình tám cạnh ở giữa và hai hình ở phía ngoài được tô màu. Trong đĩa bên phải, đường đi chỉ bao quanh hình tám cạnh ở giữa và hình bên trái, và một trong hai cạnh tô màu bây giờ là một phần của đường đi.'

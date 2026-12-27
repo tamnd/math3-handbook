@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.45pt" height="165.79pt" viewBox="0 0 310.45 165.79">
 <!-- figure a1-residuals-squares from figs/A1/a1-residuals-squares.py, function squares; fig:residuals-squares -->
-<metadata id="m3-figure">{"name": "a1-residuals-squares", "source": "figs/A1/a1-residuals-squares.py", "function": "squares", "labels": ["fig:residuals-squares"], "sha256": "de1092b82966c62254bd3ec9a9ac3b5a8907bea70d3be3ec5d99ce0c76267e71", "alt": "Two copies of the four points with a line through each copy. Each point carries a shaded square whose side is its vertical distance to the line. On the left, for the best line, the squares have total area 0.70. On the right, for the line y = 1 + 0.8 t, they have total area 0.76."}</metadata>
+<metadata id="m3-figure">{"name": "a1-residuals-squares", "source": "figs/A1/a1-residuals-squares.py", "function": "squares", "labels": ["fig:residuals-squares"], "sha256": "de1092b82966c62254bd3ec9a9ac3b5a8907bea70d3be3ec5d99ce0c76267e71", "alt": "Hai bản của bốn điểm với một đường thẳng qua mỗi bản. Mỗi điểm mang một hình vuông tô màu có cạnh là khoảng cách theo phương thẳng đứng từ điểm đến đường thẳng. Bên trái, với đường thẳng tốt nhất, các hình vuông có tổng diện tích 0.70. Bên phải, với đường thẳng y = 1 + 0.8 t, chúng có tổng diện tích 0.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

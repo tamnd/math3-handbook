@@ -2,3 +2,5 @@
 relative error: sai số tương đối
 normal equations: hệ phương trình chuẩn
 QR: QR
+alt:
+  a1-normal-vs-qr: 'Một đồ thị trên các thang lũy thừa của 10: theo chiều ngang là số điều kiện của ma trận, từ khoảng 1 đến 10 mũ 10, và theo chiều đứng là sai số tương đối. Các điểm của QR đi lên chậm và luôn ở dưới 10 mũ -6. Các điểm của hệ phương trình chuẩn đi lên nhanh gấp khoảng hai lần và đạt sai số gần 1 và lớn hơn ở phía bên phải.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.62pt" viewBox="0 0 378.1 98.62">
 <!-- figure p8-cms-opening from figs/P8/p8-cms-opening.py, function opening; fig:cms-opening -->
-<metadata id="m3-figure">{"name": "p8-cms-opening", "source": "figs/P8/p8-cms-opening.py", "function": "opening", "labels": ["fig:cms-opening"], "sha256": "998edb0f647d10be89dc62871805af2dd295addd2325363f673450aca89e9a0e", "alt": "Four unit circles with a thin horizontal band around the middle. For n = 3 the 200 points are on the whole circle. For n = 30 and 100 they are nearer to the band, on the left and on the right. For n = 1000 almost all points are inside the band."}</metadata>
+<metadata id="m3-figure">{"name": "p8-cms-opening", "source": "figs/P8/p8-cms-opening.py", "function": "opening", "labels": ["fig:cms-opening"], "sha256": "998edb0f647d10be89dc62871805af2dd295addd2325363f673450aca89e9a0e", "alt": "Bốn đường tròn đơn vị với một dải ngang mảnh quanh phần giữa. Với n = 3, 200 điểm nằm trên cả đường tròn. Với n = 30 và 100, chúng ở gần dải hơn, bên trái và bên phải. Với n = 1000, hầu hết các điểm nằm trong dải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

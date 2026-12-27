@@ -1,0 +1,12 @@
+key: vandermeulen1971
+type: article
+authors: [Edward C. van der Meulen]
+title: "Three-terminal communication channels"
+journal: Advances in Applied Probability
+volume: 3
+number: 1
+year: 1971
+pages: 120-154
+doi: 10.2307/1426331
+open: false
+note: Introduces channels with three partners, the relay channel among them.

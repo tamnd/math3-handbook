@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.51pt" height="184.25pt" viewBox="0 0 359.51 184.25">
 <!-- figure a1-eigenbasis-grid from figs/A1/a1-eigenbasis-grid.py, function eigenbasis; fig:eigenbasis-grid -->
-<metadata id="m3-figure">{"name": "a1-eigenbasis-grid", "source": "figs/A1/a1-eigenbasis-grid.py", "function": "eigenbasis", "labels": ["fig:eigenbasis-grid"], "sha256": "8c7fb5fcd46b9e574971f94dc28f16750ea5c84a33a034f4b2f96d44c3ab72b0", "alt": "Two panels. Left: a slanted grid built on two short arrows along two lines through the origin, one cell tinted. Right: the image grid, with the cells stretched along the same two lines."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigenbasis-grid", "source": "figs/A1/a1-eigenbasis-grid.py", "function": "eigenbasis", "labels": ["fig:eigenbasis-grid"], "sha256": "8c7fb5fcd46b9e574971f94dc28f16750ea5c84a33a034f4b2f96d44c3ab72b0", "alt": "Hai phần. Bên trái: một lưới xiên dựng trên hai mũi tên ngắn dọc theo hai đường thẳng qua gốc tọa độ, với một ô được tô màu. Bên phải: lưới ảnh, với các ô bị kéo giãn dọc theo cùng hai đường thẳng đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

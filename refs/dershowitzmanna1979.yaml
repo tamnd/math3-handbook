@@ -1,0 +1,12 @@
+key: dershowitzmanna1979
+type: article
+authors: [Nachum Dershowitz, Zohar Manna]
+title: Proving termination with multiset orderings
+journal: Communications of the ACM
+volume: 22
+issue: 8
+year: 1979
+pages: 465-476
+doi: 10.1145/359138.359142
+open: false
+note: Defines the order on finite multisets over a partially ordered set, in which one takes elements out and puts smaller elements in. Proves that it is well-founded if the given order is, and uses it to show that programs stop.

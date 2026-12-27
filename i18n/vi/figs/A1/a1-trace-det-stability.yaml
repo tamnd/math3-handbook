@@ -6,3 +6,5 @@ saddles: yên ngựa
 '$\text{node}$': '$\text{nút}$'
 '$\text{spiral}$': '$\text{tiêu điểm}$'
 '$\text{center}$': '$\text{tâm}$'
+alt:
+  a1-trace-det-stability: 'Mặt phẳng của vết và định thức với một parabol hướng lên qua gốc tọa độ. Góc phần tư trên bên trái được tô màu và ghi ổn định. Bốn chấm đánh dấu một điểm yên ngựa ở dưới trục ngang, một nút, một tiêu điểm và một tâm.'

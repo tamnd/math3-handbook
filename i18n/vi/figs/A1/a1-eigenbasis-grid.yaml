@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-eigenbasis-grid.py in Vietnamese.
 (a)~eigenvector coordinates: (a)~tọa độ theo vectơ riêng
 (b)~after $A$: (b)~sau $A$
+alt:
+  a1-eigenbasis-grid: 'Hai phần. Bên trái: một lưới xiên dựng trên hai mũi tên ngắn dọc theo hai đường thẳng qua gốc tọa độ, với một ô được tô màu. Bên phải: lưới ảnh, với các ô bị kéo giãn dọc theo cùng hai đường thẳng đó.'

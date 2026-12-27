@@ -1,0 +1,12 @@
+key: bergmans1974
+type: article
+authors: [Patrick P. Bergmans]
+title: "A simple converse for broadcast channels with additive white Gaussian noise (Corresp.)"
+journal: IEEE Transactions on Information Theory
+volume: 20
+number: 2
+year: 1974
+pages: 279-280
+doi: 10.1109/tit.1974.1055184
+open: false
+note: Proves the converse for receivers with normal noise.

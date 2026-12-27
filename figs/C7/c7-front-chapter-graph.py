@@ -51,9 +51,9 @@ SEC_USES = {
     (4, 6): [(1, 3), (3, 4), (4, 4)], (4, 7): [(4, 1), (4, 2)], (4, 8): [(4, 1)], (4, 9): [(4, 3), (4, 7), (4, 8)],
     (5, 1): [(1, 1)], (5, 2): [(2, 3), (5, 1)], (5, 3): [], (5, 4): [(2, 2), (2, 3), (5, 2)], (5, 5): [(5, 3), (5, 4)],
     (5, 6): [(5, 4), (5, 5)], (5, 7): [(1, 7), (5, 6)], (5, 8): [(1, 7), (5, 6)], (5, 9): [(5, 6), (5, 8)],
-    (6, 1): [(2, 2)], (6, 2): [(2, 2), (2, 3), (2, 6)], (6, 3): [(5, 6), (6, 1), (6, 2)],
+    (6, 1): [(2, 2)], (6, 2): [(2, 2), (2, 3), (2, 6)], (6, 3): [(2, 3), (2, 4), (5, 4), (5, 6), (6, 1), (6, 2)],
     (6, 4): [(2, 7), (5, 6), (6, 3)], (6, 5): [(2, 5), (6, 3)], (6, 6): [(5, 8), (6, 3)],
-    (6, 7): [(2, 8), (4, 7), (6, 3)], (6, 8): [(2, 2), (2, 4), (3, 5), (6, 3)], (6, 9): [(2, 9), (6, 3), (6, 7)],
+    (6, 7): [(2, 8), (4, 7), (6, 3), (6, 4)], (6, 8): [(2, 2), (2, 4), (3, 5), (6, 3)], (6, 9): [(2, 9), (6, 3), (6, 7)],
     (7, 1): [(2, 1)], (7, 2): [(1, 3), (2, 2), (7, 1)], (7, 3): [(2, 6), (7, 1)], (7, 5): [(4, 2), (7, 3)],
     (7, 6): [(6, 4), (7, 2)], (7, 7): [(2, 5), (7, 2)], (7, 8): [(2, 3), (2, 6), (7, 2)],
     (7, 9): [(2, 9), (7, 2), (7, 7)],
@@ -75,7 +75,9 @@ SEC_USES = {
 # Results that a section names only to compare with them, or in a remark that nothing later uses. A reading path can
 # leave these out. Section 3.5 names the totally dual integral systems of Section 2.7 for a second way to its theorem.
 # Chapter 4 names results of Chapter 3 beside its own, and Section 2.3 for another name of its conditions.
-NAMED = {(3, 5): [(2, 7)], (4, 2): [(3, 2), (3, 6)], (4, 4): [(2, 3)], (4, 6): [(4, 5)], (4, 7): [(3, 8)], (4, 9): [(4, 6)]}
+# Chapter 6 names the integer dual solutions of Section 5.7 and compares its loop with the algorithm of Section 5.5.
+NAMED = {(3, 5): [(2, 7)], (4, 2): [(3, 2), (3, 6)], (4, 4): [(2, 3)], (4, 6): [(4, 5)], (4, 7): [(3, 8)], (4, 9): [(4, 6)],
+         (6, 4): [(5, 7)], (6, 9): [(5, 5)]}
 for uses in (SEC_USES, NAMED):   # every section uses and names only sections before it
     assert all(u < x and x[1] <= SECTIONS[x[0]] and u[1] <= SECTIONS[u[0]] for x, us in uses.items() for u in us)
 

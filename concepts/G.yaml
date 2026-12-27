@@ -13108,3 +13108,57 @@
     vi: [các dạng Kirillov-Kostant-Souriau]
   home: G16/05-moment-maps/04-momt-coadjoint
   prerequisites: [coadjoint-orbit, symplectic-form]
+- id: symplectic-reduction
+  term:
+    en: symplectic reduction
+    vi: phép rút gọn symplectic
+  forms:
+    en: [symplectic reductions]
+    vi: [các phép rút gọn symplectic]
+  home: G16/06-reduction/04-redu-mwm
+  prerequisites: [moment-map, symplectic-complement, smooth-group-action]
+- id: reduced-phase-space
+  term:
+    en: reduced space
+    vi: không gian rút gọn
+  forms:
+    en: [reduced spaces]
+    vi: [các không gian rút gọn]
+  home: G16/06-reduction/04-redu-mwm
+  prerequisites: [symplectic-reduction]
+- id: polygon-space
+  term:
+    en: polygon space
+    vi: không gian các đa giác
+  forms:
+    en: [polygon spaces]
+    vi: [các không gian đa giác]
+  home: G16/06-reduction/05-redu-examples
+  prerequisites: [symplectic-reduction, coadjoint-orbit]
+- id: duistermaat-heckman-theorem
+  term:
+    en: Duistermaat-Heckman theorem
+    vi: định lý Duistermaat-Heckman
+  forms:
+    en: [theorem of Duistermaat and Heckman]
+    vi: [định lý của Duistermaat và Heckman]
+  home: G16/06-reduction/07-redu-duistermaat-heckman
+  prerequisites: [symplectic-reduction, de-rham-cohomology]
+- id: symplectic-cut
+  term:
+    en: symplectic cut
+    vi: phép cắt symplectic
+  forms:
+    en: [symplectic cuts]
+    vi: [các phép cắt symplectic]
+  home: G16/06-reduction/08-redu-cuts
+  prerequisites: [symplectic-reduction]
+- id: symplectic-blow-up
+  term:
+    en: symplectic blow-up
+    vi: phép nổ symplectic
+  forms:
+    en: [symplectic blow-ups]
+    vi: [các phép nổ symplectic]
+  home: G16/06-reduction/08-redu-cuts
+  prerequisites: [symplectic-cut]

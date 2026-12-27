@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-ccth-joint.py in Vietnamese.
+alt:
+  p5-ccth-joint: "Bảng vuông có 15 hàng và 15 cột. Mỗi hàng và mỗi cột ứng với một từ gồm 6 bit có hai số một, từ 110000 đến 000011. Mỗi hàng và mỗi cột có 8 chấm. Không có chấm nào trên đường chéo từ góc trên bên trái đến góc dưới bên phải."

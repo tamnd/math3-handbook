@@ -2,3 +2,5 @@
 ellipses: elip
 no points: không có điểm
 hyperbolas: hypebol
+alt:
+  a1-conic-classification: 'Mặt phẳng (a, c) với hypebol ac = 1. Miền phía trên nhánh phải của nó được tô màu và ghi elip; miền phía dưới nhánh trái ghi không có điểm; phần còn lại ghi hypebol.'

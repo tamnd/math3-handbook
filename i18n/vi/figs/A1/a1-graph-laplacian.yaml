@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-graph-laplacian.py in Vietnamese.
 (a)~the graph: (a)~đồ thị
+alt:
+  a1-graph-laplacian: 'Bên trái: bốn đỉnh ở các góc của một hình vuông với các mũi tên dọc theo bốn cạnh và một đường chéo. Bên phải: ma trận Laplace 4 nhân 4 với các bậc 3, 2, 3, 2 trên đường chéo tô màu và -1 hoặc 0 ở các vị trí khác.'

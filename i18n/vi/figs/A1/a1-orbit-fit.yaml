@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-orbit-fit.py in Vietnamese.
 sun: Mặt Trời
 observations: các quan sát
+alt:
+  a1-orbit-fit: 'Một elip vẽ nét đứt, là quỹ đạo thật, với Mặt Trời ở một tiêu điểm tại gốc tọa độ. Mười lăm chấm nằm dọc theo phần bên phải và phần trên của nó, là các quan sát. Một elip nét liền khớp với các chấm đi sát quỹ đạo thật ở nơi có các chấm và lệch ra một ít ở phía bên kia, nơi không có chấm nào.'

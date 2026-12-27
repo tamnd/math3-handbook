@@ -1,0 +1,11 @@
+key: kutoyants2004
+type: book
+authors: [Yury A. Kutoyants]
+title: Statistical Inference for Ergodic Diffusion Processes
+publisher: Springer
+series: Springer Series in Statistics
+year: 2004
+isbn: 978-1-4471-3866-2
+doi: 10.1007/978-1-4471-3866-2
+open: false
+note: Estimation and testing for the drift of an ergodic diffusion seen on a long interval, built on the likelihood ratio of Girsanov's theorem.

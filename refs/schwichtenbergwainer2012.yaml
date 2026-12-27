@@ -1,0 +1,11 @@
+key: schwichtenbergwainer2012
+type: book
+authors: [Helmut Schwichtenberg, Stanley S. Wainer]
+title: Proofs and Computations
+publisher: Cambridge University Press
+series: Perspectives in Logic
+year: 2012
+isbn: 978-0-521-51769-0
+doi: 10.1017/CBO9781139031905
+open: false
+note: A textbook on proof theory and computability. It treats recursive functions with ordinal bounds, Gödel's theorems, and the provably recursive functions of arithmetic by means of ordinals below epsilon-zero.

@@ -1,0 +1,4 @@
+# The labels of figs/C7/c7-wmat-dual-change.py in Vietnamese.
+'$\mathrm{away}$': 'vắng'
+alt:
+  c7-wmat-dual-change: 'Hai cây và một cặp nút đã ghép nằm ngoài hai cây. Cây bên trái có một gốc được tô với dấu cộng. Nó có hai nút trong màu trắng với dấu trừ, một trong hai nút này lớn và có năm điểm nhỏ ở bên trong. Mỗi nút trong được nối bằng một cạnh đậm với một nút được tô có dấu cộng. Cây bên phải có một gốc được tô, một nút trong màu trắng và một nút được tô, với các dấu như thế. Cạnh nét đứt 1 nối một nút được tô của cây bên trái với một nút của cặp nằm ngoài. Cạnh nét đứt 2 nối hai nút được tô của hai cây.'

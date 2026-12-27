@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-qelm-divisibility.py in Vietnamese.
+'no solution': 'vô nghiệm'
+alt:
+  f8-qelm-divisibility: "Bốn trục số từ 0 đến 18 với các vạch tại 0, 6, 12 và 18. Với a = 0 và b = 1, khoảng mở từ 0 đến 2 không chứa vạch nào. Với a = 0 và b = 4, khoảng từ 0 đến 8 chứa 6. Với a = 1 và b = 9, khoảng từ 3 đến 18 chứa 6 và 12. Với a = 2 và b = 3, cả hai đầu mút đều là 6 và không có khoảng nào."

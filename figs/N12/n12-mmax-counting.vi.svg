@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.46pt" height="142.92pt" viewBox="0 0 376.46 142.92">
 <!-- figure n12-mmax-counting from figs/N12/n12-mmax-counting.py, function counting; fig:mmax-counting -->
-<metadata id="m3-figure">{"name": "n12-mmax-counting", "source": "figs/N12/n12-mmax-counting.py", "function": "counting", "labels": ["fig:mmax-counting"], "sha256": "b9bd3b293229fcf7c078aaca14721a8a259ed36e5040a9cb37bffb2bf7072dee", "alt": "Two panels of three increasing staircases against lambda from 0 to 400 with a dashed line lambda/(4 pi) rising to 32. Left, four pieces: the lowest staircase N_D jumps to 4 at 79 and reaches 24, the middle one is the Dirichlet count of the square, below the dashed line and reaches 26, and the highest N_N reaches 52. Right, sixteen pieces: N_D is 0 up to 316 and then 16, and N_N jumps to 16 at 0 and reaches 64."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-counting", "source": "figs/N12/n12-mmax-counting.py", "function": "counting", "labels": ["fig:mmax-counting"], "sha256": "b9bd3b293229fcf7c078aaca14721a8a259ed36e5040a9cb37bffb2bf7072dee", "alt": "Hai phần, mỗi phần có ba hàm bậc thang tăng theo lambda từ 0 đến 400 với một đường nét đứt lambda/(4 pi) đi lên tới 32. Bên trái, bốn mảnh: hàm bậc thang thấp nhất N_D nhảy lên 4 tại 79 và đạt 24, hàm ở giữa là hàm đếm Dirichlet của hình vuông, nằm dưới đường nét đứt và đạt 26, và hàm cao nhất N_N đạt 52. Bên phải, mười sáu mảnh: N_D bằng 0 cho tới 316 rồi bằng 16, và N_N nhảy lên 16 tại 0 và đạt 64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

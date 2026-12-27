@@ -1,0 +1,13 @@
+key: rothvoss2017
+type: article
+authors: [Thomas Rothvoss]
+title: The matching polytope has exponential extension complexity
+journal: Journal of the ACM
+volume: 64
+number: 6
+year: 2017
+pages: 1-19
+doi: 10.1145/3127497
+url: https://arxiv.org/abs/1311.2369
+open: true
+note: Proves that each extended formulation of the perfect matching polytope of the complete graph has exponentially many inequalities.

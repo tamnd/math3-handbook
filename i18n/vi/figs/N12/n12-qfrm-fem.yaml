@@ -3,3 +3,5 @@
 '(b)~error $\lambda_\ell - \lambda_1$': '(b)~sai số $\lambda_\ell - \lambda_1$'
 '$\text{L-shape}$': '$\text{chữ L}$'
 '$\text{square}$': '$\text{hình vuông}$'
+alt:
+  n12-qfrm-fem: 'Hai phần. (a) Hình chữ L được cắt thành các hình vuông nhỏ cạnh 1/4, mỗi hình bị chia bởi một đường chéo từ góc dưới bên trái lên góc trên bên phải, với các chấm tại 33 điểm lưới bên trong. (b) Các trục lôgarit, bước lưới từ 1/128 đến 1/8 theo chiều ngang và sai số từ 0.001 đến 1 theo chiều đứng. Các sai số của hình vuông nằm trên một đường thẳng có hệ số góc 2. Các sai số của hình chữ L bắt đầu thấp hơn của hình vuông nhưng giảm chậm hơn và kết thúc cao hơn, dọc theo một đường hơi cong có hệ số góc giảm từ 1.68 về phía 4/3; một đoạn tham chiếu ngắn có hệ số góc 4/3 và một đoạn có hệ số góc 2 cũng được vẽ.'

@@ -1,0 +1,10 @@
+# The labels of figs/P5/p5-ccth-separation.py in Vietnamese.
+'\shortstack{source\\encoder}': '\shortstack{bộ mã hóa\\nguồn}'
+'\shortstack{channel\\encoder}': '\shortstack{bộ mã hóa\\kênh}'
+'channel': 'kênh'
+'\shortstack{channel\\decoder}': '\shortstack{bộ giải mã\\kênh}'
+'\shortstack{source\\decoder}': '\shortstack{bộ giải mã\\nguồn}'
+'joint encoder': 'bộ mã hóa chung'
+'joint decoder': 'bộ giải mã chung'
+alt:
+  p5-ccth-separation: "Năm hộp xếp thành một hàng, nối với nhau bằng các mũi tên từ trái sang phải: bộ mã hóa nguồn, bộ mã hóa kênh, kênh, bộ giải mã kênh và bộ giải mã nguồn. Từ V mũ n của nguồn đi vào. Số m đi từ hộp thứ nhất đến hộp thứ hai, X mũ n đi vào kênh, Y mũ n đi ra khỏi kênh, m mũ nhọn đi từ hộp thứ tư đến hộp thứ năm, và V mũ nhọn mũ n đi ra. Dấu ngoặc bên dưới hai hộp đầu ghi bộ mã hóa chung, và dấu ngoặc bên dưới hai hộp cuối ghi bộ giải mã chung."

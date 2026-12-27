@@ -6,6 +6,7 @@ We return to the equation of Section 6.1 with the tools of this chapter. It sepa
 
 ::: proposition prop:wsol-tanaka (Tanaka's equation)
 For the equation $dX_t = \operatorname{sgn}(X_t) \, dB_t$ with $X_0 = 0$ of @eq:wsol-tanaka:
+
 1. there is a weak solution;
 2. uniqueness in law holds, and every solution is a Brownian motion;
 3. if $(X, B)$ is a solution, then so is $(-X, B)$, and pathwise uniqueness fails.
@@ -27,7 +28,7 @@ So uniqueness in law does not imply pathwise uniqueness, and the step of @thm:ws
 (a) The path $X$ of @ex:wsol-tanaka-path (solid) and its reflection $-X$ (dashed). (b) The left sums of $\operatorname{sgn}(X) \, dX$ (solid) and of $\operatorname{sgn}(-X) \, d(-X)$ (dashed). They differ only through the first step, by $2 X_h = 0.0474$. In the limit both solutions have the same Brownian motion $B$.
 :::
 
-The Lévy step of Part 1 can be tested on samples. With the generator of `examples/P6/weaksolutions` and the seed $61$, $20000$ paths of $X$ with $500$ steps on $[0, 1]$ give values of $B_1$ with the mean $-0.0041$ (standard error $0.0071$) and the variance $1.0003$ (standard error $0.0100$). The fraction with $B_1 \le 1$ is $0.8444$, against $\Phi(1) = 0.8413$. All three agree with the law $N(0, 1)$ of a Brownian motion at time $1$. Since the signs are taken at the left end of each step, $B_1$ on the grid is exactly $N(0, 1)$, so the test checks the code more than the theorem.
+The Lévy step of Part 1 can be tested on samples. With the generator of `examples/P6/weaksolutions` and the seed $61$, we draw $20000$ paths of $X$ with $500$ steps on $[0, 1]$. The values of $B_1$ have the mean $-0.0041$ (standard error $0.0071$) and the variance $1.0003$ (standard error $0.0100$). The fraction with $B_1 \le 1$ is $0.8444$, against $\Phi(1) = 0.8413$. All three agree with the law $N(0, 1)$ of a Brownian motion at time $1$. Since the signs are taken at the left end of each step, $B_1$ on the grid is exactly $N(0, 1)$, so the test checks the code more than the theorem.
 
 Part 3 shows that $B$ cannot tell $X$ from $-X$. More is true. In Section 9.7, Tanaka's formula for $\lvert X \rvert$ writes $B$ as a function of the path $\lvert X \rvert$. Then the filtration of $B$ is contained in that of $\lvert X \rvert$, and the sign of $X$ cannot be a function of $B$. So no solution of @eq:wsol-tanaka, on any space, is adapted to the completed filtration of $B$. Engelbert and Schmidt found which equations $dX_t = \sigma(X_t) \, dB_t$ in dimension one have weak solutions and which have unique laws, in terms of the zeros of $\sigma$ and the local integrability of $\sigma^{-2}$ [@engelbertschmidt1985]. Tanaka's equation is the simplest case in which a solution exists and is unique in law but is not a function of $B$.
 

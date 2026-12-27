@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.26pt" viewBox="0 0 378.1 140.26">
 <!-- figure g17-catz-strip from figs/G17/g17-catz-strip.py, function strip; fig:catz-strip -->
-<metadata id="m3-figure">{"name": "g17-catz-strip", "source": "figs/G17/g17-catz-strip.py", "function": "strip", "labels": ["fig:catz-strip"], "sha256": "0b350a69eb044b908105a96d6d6ad7d48ef6e31ae892796b8ce8fca63284b86f", "alt": "(a) A shaded strip between the lines c and c'. A coloured segment runs from P on the lower line over p and q to Q on the upper line. (b) Three parallel lines c, c_1 and c_2 in space with shaded strips between them. A coloured path starts on c, touches c_1 and c_2 and comes back to c. Its end lies before a hollow point, at the distance b."}</metadata>
+<metadata id="m3-figure">{"name": "g17-catz-strip", "source": "figs/G17/g17-catz-strip.py", "function": "strip", "labels": ["fig:catz-strip"], "sha256": "0b350a69eb044b908105a96d6d6ad7d48ef6e31ae892796b8ce8fca63284b86f", "alt": "(a) Một dải tô nền giữa hai đường thẳng c và c'. Một đoạn thẳng tô màu chạy từ P trên đường dưới qua p và q đến Q trên đường trên. (b) Ba đường thẳng song song c, c_1 và c_2 trong không gian với các dải tô nền giữa chúng. Một đường đi tô màu bắt đầu trên c, chạm c_1 và c_2 rồi trở lại c. Điểm cuối của nó nằm trước một điểm rỗng, cách điểm đó một khoảng b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

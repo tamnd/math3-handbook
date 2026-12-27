@@ -1,0 +1,12 @@
+key: mulmuley1987
+type: article
+authors: [Ketan Mulmuley, Umesh V. Vazirani, Vijay V. Vazirani]
+title: Matching is as easy as matrix inversion
+journal: Combinatorica
+volume: 7
+number: 1
+year: 1987
+pages: 105-113
+doi: 10.1007/BF02579206
+open: false
+note: States the isolation lemma and finds a perfect matching with one inversion of a matrix.

@@ -1,0 +1,5 @@
+title: Tannakian categories and the reconstruction of affine group schemes
+budget: 33
+concepts: [affine-group-scheme, diagonalizable-group-scheme, neutral-tannakian-category, tannakian-category, tensor-generator]
+figures: [f14-tnag-functor, f14-tnag-hopf-dictionary, f14-tnag-limit, f14-tnag-coalgebra, f14-tnag-main, f14-tnag-jordan, f14-tnag-real]
+sources: [delignemilne1982, waterhouse1979, milne2017, etingof2015, saavedra1972, takeuchi1972, deligne1990, mathlib2026]

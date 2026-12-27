@@ -1,0 +1,3 @@
+# The words of figs/G17/g17-bsth-modular.py in Vietnamese.
+alt:
+  g17-bsth-modular: 'Một cây trong một vùng tròn. Mỗi chấm đặc có ba cạnh, và trên mỗi cạnh có một hình vuông nhỏ. Cây chia mặt phẳng thành các miền có tên là các cặp số. Quanh chấm ở giữa là các miền 1, 0 và 0, 1 và 1, 1. Kề với chúng là các miền 2, 1 và 1, 2 và -1, 1.'

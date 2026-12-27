@@ -1,0 +1,12 @@
+key: svenssontarnawski2017
+type: inproceedings
+authors: [Ola Svensson, Jakub Tarnawski]
+title: The matching problem in general graphs is in quasi-NC
+booktitle: 2017 IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 2017
+pages: 696-707
+doi: 10.1109/FOCS.2017.70
+url: https://arxiv.org/abs/1704.01929
+open: true
+note: Extends the result of Fenner, Gurjar and Thierauf from bipartite graphs to all graphs.

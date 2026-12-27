@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-ston-split-step.py in Vietnamese.
 '(b)~norm and the masses on each side': '(b)~chuẩn và khối lượng ở mỗi bên'
+alt:
+  n12-ston-split-step: 'Hai phần. Bên trái: với x từ -30 đến 30, một bướu nét đứt tại gốc tọa độ là rào thế, một bó sóng có chiều cao 1 ở x = -10 tại t = 0, và các mật độ về sau: bó sóng tới rào thế, rồi tách thành một phần phản xạ chuyển động sang trái và một phần truyền qua chuyển động sang phải, cả hai đều thấp hơn và rộng hơn. Bên phải: theo t từ 0 đến 5, một đường nằm ngang ở 1 là chuẩn, phần trên x < 0 giảm từ 1, và phần trên x > 0 tăng từ 0; chúng cắt nhau ở gần t = 3 và ổn định ở khoảng 0.46 và 0.54.'

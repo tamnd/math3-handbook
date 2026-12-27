@@ -49,7 +49,7 @@ Is there always a proof with circles? For the towns on a line there is: the radi
 
 ::: check chk:wmat-opening
 1. Give A the radius 4 and all other towns 2, except F with 3. Which rules fail?
-2. Suppose the road AB gets 1 km longer. Do the same circles still prove something? Which pairings have 18 km now?
+2. Suppose the road AB gets 1 km longer. Do the circles of the example still prove something? Which pairings have 18 km now?
 3. How many pairings do ten towns have?
 4. Why may a radius be negative in the argument that adds the rule over the pairs of a pairing? Where did the example use that no radius is negative?
 :::

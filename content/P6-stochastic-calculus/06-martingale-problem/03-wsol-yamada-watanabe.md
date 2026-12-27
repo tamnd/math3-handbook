@@ -12,7 +12,7 @@ The space of the proof of @thm:wsol-yamada-watanabe. Each solution $(X^j, B^j)$ 
 Let $X$ be a continuous adapted process in $\mathbb{R}^d$ and $B$ an $(\mathcal{F}_t)$ Brownian motion in $\mathbb{R}^m$, and let $\sigma$ be Borel with $\int_0^t \lvert \sigma(X_s) \rvert^2 \, ds < \infty$ for all $t$, almost surely. There are Borel maps $\Phi_n \colon C^d \times C^m \to C^d$, which depend only on $\sigma$, with $\rho(\Phi_n(X, B), \int_0^\cdot \sigma(X_s) \, dB_s) \to 0$ in probability. In particular:
 
 1. the law of the triple $(X, B, \int_0^\cdot \sigma(X_s) \, dB_s)$ depends only on the law of the pair $(X, B)$;
-2. if $(X, B)$ is a weak solution of @eq:wsol-sde, and $(X', B')$ is a pair of the same kind on another filtered space with the same law, then $(X', B')$ is a weak solution with the same initial law.
+2. Let $(X, B)$ be a weak solution of @eq:wsol-sde, and let $(X', B')$ be a pair of the same kind on another filtered space with the same law. Then $(X', B')$ is a weak solution with the same initial law.
 :::
 
 ::: proof

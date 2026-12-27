@@ -1,0 +1,3 @@
+# The words of figs/P8/p8-rvd-sphere-density.py in Vietnamese.
+alt:
+  p8-rvd-sphere-density: 'Bốn đường cong trên khoảng từ -4 đến 4. Với n = 3, mật độ là một hình chữ nhật cao 0.29 giữa -1.73 và 1.73. Với n = 5, nó là một vòm giữa -2.24 và 2.24 với chiều cao 0.34. Đường cong với n = 20 gần như trùng với đường cong hình chuông nét đứt của phân phối chuẩn.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.87pt" height="164.48pt" viewBox="0 0 316.87 164.48">
 <!-- figure a1-jacobi-sweeps from figs/A1/a1-jacobi-sweeps.py, function sweeps; fig:jacobi-sweeps -->
-<metadata id="m3-figure">{"name": "a1-jacobi-sweeps", "source": "figs/A1/a1-jacobi-sweeps.py", "function": "sweeps", "labels": ["fig:jacobi-sweeps"], "sha256": "3c8afcb5ee895f0b6ea6d3a10f7dd628e2fce1c2c3621c85feb614599db59858", "alt": "Two falling curves of log10 of the off-diagonal size against the sweep number, for orders 10 and 50. Both fall slowly at first and then drop fast: order 10 is near 1e-6 after 5 sweeps and order 50 near 1e-5 after 6, and dotted arrows show that the next sweep goes below 1e-8."}</metadata>
+<metadata id="m3-figure">{"name": "a1-jacobi-sweeps", "source": "figs/A1/a1-jacobi-sweeps.py", "function": "sweeps", "labels": ["fig:jacobi-sweeps"], "sha256": "3c8afcb5ee895f0b6ea6d3a10f7dd628e2fce1c2c3621c85feb614599db59858", "alt": "Hai đường đi xuống của log10 độ lớn phần ngoài đường chéo theo số vòng quét, với các cấp 10 và 50. Cả hai lúc đầu giảm chậm rồi giảm nhanh: cấp 10 ở gần 1e-6 sau 5 vòng quét và cấp 50 ở gần 1e-5 sau 6 vòng, và các mũi tên nét chấm cho thấy vòng quét tiếp theo xuống dưới 1e-8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

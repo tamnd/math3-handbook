@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-esst-opening.py in Vietnamese.
 '(a)~12 edges, the octahedron': '(a)~12 cạnh, khối bát diện'
 '(b)~13 edges, no octahedron': '(b)~13 cạnh, không có khối bát diện'
+alt:
+  d7-esst-opening: 'Hai đồ thị trên các đỉnh của một lục giác. Bên trái: khối bát diện, trong đó mọi cặp đỉnh được nối, trừ ba cặp đỉnh đối nhau, được vẽ bằng nét đứt. Bên phải: mọi cặp đỉnh được nối, trừ hai cặp nét đứt có chung đỉnh trên cùng.'

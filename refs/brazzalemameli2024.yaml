@@ -1,0 +1,12 @@
+key: brazzalemameli2024
+type: article
+authors: [Alessandra R. Brazzale, Valentina Mameli]
+title: "Likelihood Asymptotics in Nonregular Settings: A Review with Emphasis on the Likelihood Ratio"
+journal: Statistical Science
+volume: 39
+number: 2
+year: 2024
+pages: 322-345
+doi: 10.1214/23-STS910
+open: true
+note: "A survey of the likelihood ratio when the usual conditions fail: a parameter on the boundary, parameters that are not identified, mixtures, change points."
