@@ -2,7 +2,7 @@
 title: The definition
 ---
 
-In this chapter $\mathfrak{M}$ is a structure with universe $M$. Its language contains the symbol $<$, and $<$ is a dense linear order without endpoints on $M$ (@def:dfn-dlo). The structure can have more relations and functions. **Definable** always means definable in $\mathfrak{M}$ with parameters from $M$. A function $f \colon X \to M^k$ with $X \subseteq M^n$ is definable if its graph is a definable subset of $M^{n+k}$.
+In this chapter $\mathfrak{M}$ is a structure with universe $M$. Its language contains the symbol $<$, and $<$ is a dense linear order without endpoints on $M$ (@def:dfn-dlo). The structure can have more relations and functions. The word definable always means definable in $\mathfrak{M}$ with parameters from $M$. A function $f \colon X \to M^k$ with $X \subseteq M^n$ is definable if its graph is a definable subset of $M^{n+k}$.
 
 We add two ends to the line and write $M_\infty = M \cup \{-\infty, \infty\}$. An *interval* is a set $(a, b) = \{x \in M : a < x < b\}$ with $a < b$ in $M_\infty$. So intervals are open and never empty, and $M = (-\infty, \infty)$ is one. A *box* in $M^n$ is a product of $n$ intervals. The boxes are a basis of a topology on $M^n$. Words such as open, closed, closure and continuous refer to it. For the real numbers it is the usual topology.
 

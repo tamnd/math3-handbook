@@ -68,14 +68,14 @@ func Decompose(ps []Poly2) []Column {
 ::: example ex:omin-circle-cubic (The circle and the cubic)
 For the circle, $P = y^2 + x^2 - 1$ and $P' = 2y$. The resultant is $4(x^2 - 1)$. The cuts are $-1$ and $1$, and the columns have $1, 3, 5, 3, 1$ cells. These are the $13$ cells of Section 13.1.
 
-For the curve $y^2 = x^3 - x$ we have $P = y^2 - x^3 + x$ and $\rho = -4(x^3 - x)$. The cuts are $-1$, $0$ and $1$. The curve has points over $x$ if and only if $x^3 - x \geq 0$, and this holds on $[-1, 0]$ and $[1, \infty)$. The columns have $1, 3, 5, 3, 1, 3, 5$ cells, $21$ in all.
+For the curve $y^2 = x^3 - x$ we have $P = y^2 - x^3 + x$ and $\rho = -4(x^3 - x)$. The cuts are $-1$, $0$ and $1$. The curve has points over $x$ if and only if $x^3 - x \geq 0$, and this holds on $[-1, 0]$ and $[1, \infty)$. The columns have $1, 3, 5, 3, 1, 3, 5$ cells, $21$ in all. @fig:omin-cubic shows them.
 :::
 
 ::: figure fig:omin-cubic {fig=f8-omin-cubic width=0.8}
 The $21$ cells of the plane for the curve $y^2 = x^3 - x$. The curve consists of three points over the cuts and four arcs. The numbers below count the cells of each column. The picture leaves out the parts of the cells outside the window.
 :::
 
-@fig:omin-cubic shows the cells. The program also adds the signs: the cells on which $y^2 - x^3 + x$ is $0$ give the Euler characteristic $3 - 4 = -1$. For the circle and the closed disc it gives $0$ and $1$.
+The program also adds the signs: the cells on which $y^2 - x^3 + x$ is $0$ give the Euler characteristic $3 - 4 = -1$. For the circle and the closed disc it gives $0$ and $1$.
 
 The decomposition is not always the smallest one. For $p_1 = y^2 + 1$ and $p_2 = y^2 + 1 + x$ the polynomial $P = p_1 p_2$ has the double roots $\pm i$ at $x = 0$. So $0$ is a cut, although no real root changes there. The columns have $5, 3, 1, 1, 1$ cells. Without this cut $9$ cells are sufficient.
 
