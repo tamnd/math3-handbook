@@ -5454,6 +5454,8 @@ Words that need a choice:
 | true share (of the false results); marginal rate, tail rate, local rate; empirical null | tỉ phần thật; tỉ lệ biên, tỉ lệ ở đuôi, tỉ lệ địa phương; phân phối quy chiếu thực nghiệm |
 | simple selection rule; detection boundary; common factor | quy tắc chọn đơn giản; biên phát hiện; nhân tố chung |
 | e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
+| pooled variance; signed square root; compact support | phương sai gộp; căn bậc hai có dấu; giá compact |
+| shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
 
 Terms that the plan homes, by chapter:
 
