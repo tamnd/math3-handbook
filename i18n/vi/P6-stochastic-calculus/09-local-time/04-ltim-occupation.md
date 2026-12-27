@@ -23,7 +23,7 @@ Cố định $\omega \notin N$ và $t$, và so sánh hai độ đo $\nu_1(E) = \
 
 Ta gọi @eq:ltim-occupation là **công thức thời gian lưu trú**. Có ngay hai hệ quả. Với $g = \mathbf{1}_{\{a\}}$, vế phải bằng $0$, nên
 $$ \int_0^t \mathbf{1}\{X_s = a\} \, d\langle X \rangle_s = 0 . $$ {#eq:ltim-level-set}
-Vậy martingale địa phương $\int \mathbf{1}\{X_s = a\} \, dM_s$ có móc bằng $0$ và bằng không, theo @cor:qvs-bracket-zero. Thay đổi giá trị của $\operatorname{sgn}$ tại $0$ chỉ làm $\int \operatorname{sgn}(X - a) \, dX$ thay đổi một bội của $\int \mathbf{1}\{X = a\} \, dA$. Với một martingale địa phương, quy ước này không có ảnh hưởng gì; với một quá trình có độ trôi thì có thể có (Mục 9.5).
+Vậy martingale địa phương $\int \mathbf{1}\{X_s = a\} \, dM_s$ có móc bằng $0$, nên nó đồng nhất bằng không, theo @cor:qvs-bracket-zero. Thay đổi giá trị của $\operatorname{sgn}$ tại $0$ chỉ làm $\int \operatorname{sgn}(X - a) \, dX$ thay đổi một bội của $\int \mathbf{1}\{X = a\} \, dA$. Với một martingale địa phương, quy ước này không có ảnh hưởng gì; với một quá trình có độ trôi thì có thể có ảnh hưởng (Mục 9.5).
 
 Với chuyển động Brown, $\langle B \rangle_t = t$, và @eq:ltim-occupation nói rằng $a \mapsto L^a_t$ là một mật độ của độ đo lưu trú, tức là thời gian ở trong mỗi tập Borel $E$ cho đến $t$:
 $$ \int_0^t \mathbf{1}_E(B_s) \, ds = \int_E L^a_t \, da . $$

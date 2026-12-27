@@ -56,14 +56,14 @@ $$ L^0_t = \sup_{s \le t} (-W_s) , \qquad \lvert B_t \rvert = W_t + \sup_{s \le 
 vì $W_0 = 0$. Đặt $\beta = -W$, một chuyển động Brown có cực đại tích lũy $\sup_{s \le t} \beta_s = L^0_t$. Khi đó $(\lvert B \rvert, L^0) = (\max \beta - \beta, \max \beta)$: đó chính là ánh xạ đo được cho $(S - B, S)$ từ $B$, nay áp dụng cho chuyển động Brown $\beta$. Vậy hai cặp có cùng phân phối. Khẳng định cuối suy ra từ @cor:ctm-maximum, phần 2.
 :::
 
-Chứng minh cho nhiều hơn sự bằng nhau về phân phối: $L^0_t$ là cực đại tích lũy của chuyển động Brown $-\int_0^t \operatorname{sgn}(B_s) \, dB_s$. @fig:ltim-levy so sánh hai cặp trên một quỹ đạo.
+Chứng minh cho thấy nhiều hơn sự bằng nhau về phân phối: $L^0_t$ là cực đại tích lũy của chuyển động Brown $-\int_0^t \operatorname{sgn}(B_s) \, dB_s$. @fig:ltim-levy so sánh hai cặp trên một quỹ đạo.
 
 ::: figure fig:ltim-levy {fig=p6-ltim-levy width=0.95 panels=2}
 (a) Cặp $(\lvert B \rvert, L^0)$ trên quỹ đạo của @ex:ltim-one-path. (b) Cặp $(S' - \beta, S')$, trong đó $\beta = -\int \operatorname{sgn}(B) \, dB$ và $S'$ là cực đại tích lũy của nó. Chứng minh của @thm:ltim-levy cho thấy hai cặp bằng nhau. Trên lưới, chúng khác nhau không quá $0.0085$.
 :::
 
 ::: example ex:ltim-levy-probability (Thời gian địa phương vượt quá $1$)
-Theo @thm:ltim-levy và @cor:ctm-maximum, $\mathbb{P}(L^0_1 > 1) = \mathbb{P}(S_1 > 1) = \mathbb{P}(\lvert B_1 \rvert > 1) = 2 (1 - \Phi(1)) = 0.3173$. Gói Go sinh $20000$ quỹ đạo với $1024$ bước trên $[0, 1]$. Các tổng của @alg:ltim-tanaka vượt quá $1$ trên một tỉ lệ $0.3145$ của các quỹ đạo, và các cực đại trên lưới vượt quá $1$ trên một tỉ lệ $0.3090$, có sai số chuẩn $0.0033$. Tỉ lệ thứ nhất cách $0.3173$ chưa đến một sai số chuẩn. Tỉ lệ thứ hai thấp hơn giá trị này $2.5$ sai số chuẩn: cực đại trên lưới bỏ sót các đỉnh nằm giữa các điểm lưới.
+Theo @thm:ltim-levy và @cor:ctm-maximum, $\mathbb{P}(L^0_1 > 1) = \mathbb{P}(S_1 > 1) = \mathbb{P}(\lvert B_1 \rvert > 1) = 2 (1 - \Phi(1)) = 0.3173$. Gói Go sinh $20000$ quỹ đạo với $1024$ bước trên $[0, 1]$. Các tổng của @alg:ltim-tanaka vượt quá $1$ ở một tỉ lệ $0.3145$ trong số các quỹ đạo, và các cực đại trên lưới vượt quá $1$ ở một tỉ lệ $0.3090$; sai số chuẩn là $0.0033$. Tỉ lệ thứ nhất cách $0.3173$ chưa đến một sai số chuẩn. Tỉ lệ thứ hai thấp hơn giá trị này $2.5$ sai số chuẩn: cực đại trên lưới bỏ sót các đỉnh nằm giữa các điểm lưới.
 :::
 
 ::: definition def:ltim-reflected (Chuyển động Brown phản xạ)

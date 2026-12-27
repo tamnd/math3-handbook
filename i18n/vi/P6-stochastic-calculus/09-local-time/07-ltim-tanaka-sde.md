@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Chương 6 đã nghiên cứu phương trình Tanaka @eq:wsol-tanaka,
 $$ dX_t = \operatorname{sgn}(X_t) \, dB_t , \qquad X_0 = 0 . $$
-Theo @prop:wsol-tanaka, phương trình này có một nghiệm yếu, tính duy nhất theo phân phối đúng, mọi nghiệm $X$ là một chuyển động Brown, và nếu $(X, B)$ là nghiệm thì $(-X, B)$ cũng là nghiệm. Bây giờ thời gian địa phương cho thấy chuyển động dẫn động $B$ xác định được bao nhiêu về $X$: chỉ $\lvert X \rvert$.
+Theo @prop:wsol-tanaka, phương trình này có một nghiệm yếu và có tính duy nhất theo phân phối, mọi nghiệm $X$ là một chuyển động Brown, và nếu $(X, B)$ là nghiệm thì $(-X, B)$ cũng là nghiệm. Bây giờ thời gian địa phương cho thấy chuyển động dẫn động $B$ xác định được bao nhiêu về $X$: chỉ $\lvert X \rvert$.
 
 ::: theorem thm:ltim-no-strong (Phương trình Tanaka và bộ lọc của $B$)
 Cho $(X, B)$ là một nghiệm của phương trình Tanaka trên một không gian xác suất có bộ lọc $(\Omega, \mathcal{F}, (\mathcal{F}_t), \mathbb{P})$. Gọi $\mathcal{F}^B_t$ và $\mathcal{G}_t$ là các đầy đủ hóa của $\sigma(B_s : s \le t)$ và $\sigma(\lvert X_s \rvert : s \le t)$. Khi đó:
@@ -31,10 +31,10 @@ Mỗi tích phân ở vế phải là một hàm đo được của quỹ đạo
 
 *Phần 3.* Cố định $t > 0$, và lấy $A \in \sigma(\lvert X_s \rvert : s \le t)$. Theo định nghĩa của σ-đại số này, $\mathbf{1}_A = h((\lvert X_s \rvert)_{s \le t})$, trong đó $h$ là hàm chỉ thị của một tập quỹ đạo đo được. Quá trình $-X$ cũng là một chuyển động Brown, nên $(X_t, (\lvert X_s \rvert)_{s \le t})$ và $(-X_t, (\lvert X_s \rvert)_{s \le t})$ có cùng phân phối, và
 $$ \mathbb{E}[X_t \mathbf{1}_A] = \mathbb{E}[-X_t \mathbf{1}_A] , \quad \text{nên} \quad \mathbb{E}[X_t \mathbf{1}_A] = 0 . $$
-Điều này mở rộng được cho $A \in \mathcal{G}_t$, vì tập đó chỉ khác một tập như trên một tập có độ đo không. Vậy $\mathbb{E}[X_t \mid \mathcal{G}_t] = 0$. Nếu $X_t$ là $\mathcal{F}^B_t$-đo được thì nó sẽ $\mathcal{G}_t$-đo được theo phần 2, và khi đó $X_t = \mathbb{E}[X_t \mid \mathcal{G}_t] = 0$ hầu chắc chắn. Điều này sai, vì $X_t$ có phân phối $N(0, t)$.
+Điều này mở rộng được cho $A \in \mathcal{G}_t$, vì tập này chỉ sai khác với một tập thuộc σ-đại số trên ở một tập có độ đo không. Vậy $\mathbb{E}[X_t \mid \mathcal{G}_t] = 0$. Nếu $X_t$ là $\mathcal{F}^B_t$-đo được thì nó sẽ $\mathcal{G}_t$-đo được theo phần 2, và khi đó $X_t = \mathbb{E}[X_t \mid \mathcal{G}_t] = 0$ hầu chắc chắn. Điều này sai, vì $X_t$ có phân phối $N(0, t)$.
 :::
 
-Phần 1 đúng với mọi nghiệm, nên cặp $(-X, B)$ cho cùng $B$ từ cùng $\lvert X \rvert$: chuyển động dẫn động không thể phân biệt $X$ với $-X$. @fig:ltim-tanaka-sde cho thấy điều này trên một quỹ đạo. Thật ra hai bộ lọc bằng nhau: bổ đề Skorokhod áp dụng cho phần 1 cho $\lvert X_t \rvert = B_t + \max_{s \le t} (-B_s)$, nên $\mathcal{G}_t \subseteq \mathcal{F}^B_t$ (@exr:ltim-filtration). Dấu của $X$ trên mỗi chuyến đi ra khỏi $0$ là phần ngẫu nhiên mà $B$ không chứa. Mục 6.8 đã báo trước lập luận này.
+Phần 1 đúng với mọi nghiệm, nên cặp $(-X, B)$ cho cùng $B$ từ cùng $\lvert X \rvert$: chuyển động dẫn động không thể phân biệt $X$ với $-X$. @fig:ltim-tanaka-sde cho thấy điều này trên một quỹ đạo. Thật ra hai bộ lọc bằng nhau: áp dụng bổ đề Skorokhod vào phần 1, ta được $\lvert X_t \rvert = B_t + \max_{s \le t} (-B_s)$, nên $\mathcal{G}_t \subseteq \mathcal{F}^B_t$ (@exr:ltim-filtration). Dấu của $X$ trên mỗi chuyến đi rời khỏi $0$ là phần ngẫu nhiên mà $B$ không chứa. Mục 6.8 đã báo trước lập luận này.
 
 ::: figure fig:ltim-tanaka-sde {fig=p6-ltim-tanaka-sde width=0.95 panels=2}
 (a) Một nghiệm $X$ của phương trình Tanaka trên $[0, 1]$ (nét liền) và nghiệm $-X$ (nét đứt), với $n = 2^{14}$ bước. (b) Các thành phần trong phần 1 của @thm:ltim-no-strong: $\lvert X \rvert$ (nét liền), $L^0(X)$ (nét đứt) và $B = \lvert X \rvert - L^0(X)$ (nét chấm). Cả hai đường của (a) đều cho $B$ này, trên lưới thì sai khác một hằng số $2X_{1/n}$ do bước đầu tiên. Tại $t = 1$, $L^0_1(X) = 0.871$.

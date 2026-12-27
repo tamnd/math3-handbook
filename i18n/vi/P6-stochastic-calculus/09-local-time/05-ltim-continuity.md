@@ -26,7 +26,7 @@ $$ \mathbb{E} \sup_{t \le T} \lvert I^a_t - I^b_t \rvert^{2m} \le C \, \lvert b 
 *Bước 3: giới hạn theo dải.* Với mỗi $t$, $\tilde L^a_t$ và phiên bản của @lem:ltim-measurable trùng nhau hầu chắc chắn với mỗi $a$, nên theo định lý Fubini, hầu chắc chắn chúng trùng nhau với hầu hết mọi $a$. Vậy công thức thời gian lưu trú đúng cho $\tilde L$ tại mọi $t$ hữu tỉ. Với $g \ge 0$, cả hai vế của nó tăng theo $t$ và vế trái liên tục, nên nó đúng với mọi $t$. Khi đó @eq:ltim-band-average đúng cho $\tilde L$, với mọi $a$, $t$ và $\varepsilon$. Vế phải của nó dần tới $\tilde L^a_t$ khi $\varepsilon \to 0$ nhờ tính liên tục theo mức.
 :::
 
-Từ đây trở đi, với chuyển động Brown, $L^a_t$ chỉ phiên bản liên tục này. @fig:ltim-surface cho thấy các biên dạng $a \mapsto L^a_t$ của một quỹ đạo tại bốn thời điểm. Mỗi biên dạng liên tục, như định lý khẳng định, và chúng tăng theo $t$.
+Từ đây trở đi, với chuyển động Brown, ta dùng ký hiệu $L^a_t$ cho phiên bản liên tục này. @fig:ltim-surface cho thấy các biên dạng $a \mapsto L^a_t$ của một quỹ đạo tại bốn thời điểm. Mỗi biên dạng liên tục, như định lý khẳng định, và chúng tăng theo $t$.
 
 Với một semimartingale liên tục tổng quát, thời gian địa phương không nhất thiết liên tục theo mức. Có một phiên bản liên tục theo $t$, còn theo $a$ thì liên tục phải và có giới hạn trái, với các bước nhảy
 $$ L^a_t - L^{a-}_t = 2 \int_0^t \mathbf{1}\{X_s = a\} \, dA_s ; $$
