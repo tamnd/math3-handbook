@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-acfm-cubes.py in Vietnamese.
+alt:
+  f8-acfm-cubes: "Ba hình cạnh nhau. Trong mỗi hình có hai cột điểm đánh số từ 0 đến p - 1 và một mũi tên từ mỗi a ở bên trái tới a^3 ở bên phải. Với p = 5 và p = 11, mỗi điểm bên phải nhận đúng một mũi tên. Với p = 7, các mũi tên chỉ đi tới 0, 1 và 6, và các điểm 2, 3, 4 và 5 ở bên phải là các vòng tròn rỗng."

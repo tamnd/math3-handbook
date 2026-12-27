@@ -69,7 +69,7 @@ Let $R$ be a real closed field and $x = (x_1, \dots, x_n)$. A *prime cone* of $R
 ::: exercise exr:mtyp-svenonius {level=4}
 Let $\mathcal{L}' = \mathcal{L} \cup \{R\}$ with a new $k$-ary relation $R$, and $T'$ an $\mathcal{L}'$-theory. Assume that for each model $\mathfrak{M}'$ of $T'$ each automorphism of its reduct $\mathfrak{M}'|_{\mathcal{L}}$ maps $R$ onto itself. Prove the theorem of Svenonius: there are $\mathcal{L}$-formulas $\varphi_1, \dots, \varphi_m$ such that in each model of $T'$ one of them defines $R$.
 
-1. If not, show that $T' \cup \{\neg \forall x \, (R(x) \leftrightarrow \varphi(x))\}$, for all $\mathcal{L}$-formulas $\varphi$ at once, has a model $\mathfrak{M}'$; reduce first to a complete $T'$.
+1. If not, show that $T' \cup \{\neg \forall x \, (R(x) \leftrightarrow \varphi(x))\}$, for all $\mathcal{L}$-formulas $\varphi$ at once, has a model $\mathfrak{M}'$. From then on, the complete theory of $\mathfrak{M}'$ takes the place of $T'$.
 2. Show that the $\mathcal{L}$-reduct of a $\kappa$-saturated $\mathcal{L}'$-structure is $\kappa$-saturated.
 3. Build $\mathfrak{U}' \succcurlyeq \mathfrak{M}'$ by @thm:mtyp-big-model, and show that $\mathfrak{U}'|_{\mathcal{L}}$ has property 2 of that theorem.
 4. Find $a, b$ in $\mathfrak{U}'$ with the same $\mathcal{L}$-type, $R(a)$ and $\neg R(b)$. Reach a contradiction.

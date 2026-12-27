@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-rcfm-orders.py in Vietnamese.
+'first order': 'thứ tự thứ nhất'
+'second order': 'thứ tự thứ hai'
+alt:
+  f8-rcfm-orders: "Hai trục số nằm ngang, trục này ở trên trục kia, từ -2.6 đến 2.6. Trên trục phía trên, ứng với thứ tự thứ nhất, có các điểm -1, 1 - căn bậc hai của 2 gần -0.41, 0, 1, căn bậc hai của 2 gần 1.41 và 1 + căn bậc hai của 2 gần 2.41. Trên trục phía dưới, ứng với thứ tự thứ hai, căn bậc hai của 2 nằm gần -1.41, 1 + căn bậc hai của 2 nằm gần -0.41, và 1 - căn bậc hai của 2 nằm gần 2.41. Phần tử 1 - căn bậc hai của 2 được đánh dấu bằng màu nhấn trên cả hai trục."

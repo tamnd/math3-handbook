@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-rcfm-sturm.py in Vietnamese.
+alt:
+  f8-rcfm-sturm: "Một hàm bậc thang trên trục x từ -2.5 đến 2.5, với các giá trị từ 0 đến 3 trên trục đứng V. Hàm bằng 3 cho tới nghiệm thứ nhất gần -1.88, rồi bằng 2 cho tới nghiệm gần 0.35, rồi bằng 1 cho tới nghiệm gần 1.53, rồi bằng 0. Tại mỗi nghiệm, một vòng tròn rỗng kết thúc bậc cao hơn và một điểm đặc bắt đầu bậc thấp hơn."

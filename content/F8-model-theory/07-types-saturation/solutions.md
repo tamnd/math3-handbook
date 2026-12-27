@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:mtyp-opening
-1. Take the formulas $q < x$ for the rational $q < \pi$, and $x < r$ for the rational $r > \pi$. A finite part has a largest lower bound and a smallest upper bound, and a rational number lies between them. Since $\pi$ is not rational, each rational $s$ fails $s < x$ or $x < s$.
+1. Take the formulas $q < x$ for the rational $q < \pi$, and $x < r$ for the rational $r > \pi$. A finite part has a largest lower bound and a smallest upper bound, and a rational number lies between them. Since $\pi$ is not rational, for each rational $s$, one of the formulas $s < x$ and $x < s$ is in the set, and $s$ fails it.
 2. For example $\{\underline{1} < x, \underline{2} < x, \underline{3} < x\}$, with the solution $4$. A solution of all of $\Pi$ would be a real number larger than each natural number, and the real numbers are Archimedean.
 3. No. The finite part $\{0 < x, x < 1\}$ has no solution in $\mathbb{Z}$.
 :::
@@ -131,7 +131,7 @@ Let $\Sigma(x) = \{0 < x\} \cup \{\underline{n} \cdot x < 1 : n \geq 1\}$, a set
 
 *Continuous.* For a formula $\varphi(x_1, \dots, x_n)$ we have $\pi^{-1}([\varphi]) = \{p : \varphi \in p\}$, the basic set of $\varphi$ in $S_{n+1}(A)$.
 
-*The image of a basic set.* Let $\varphi(x_1, \dots, x_{n+1})$ be a formula. If $\varphi \in p$, then $\exists x_{n+1} \, \varphi \in p$, since $\varphi \wedge \neg \exists x_{n+1} \, \varphi$ has no solution. So $\pi(p) \in [\exists x_{n+1} \, \varphi]$. Conversely, let $r \in S_n(A)$ contain $\exists x_{n+1} \, \varphi$. The set $r \cup \{\varphi\}$ is a partial type in $n + 1$ variables. A finite part lies in $\{\psi, \varphi\}$ with $\psi \in r$. The formula $\psi \wedge \exists x_{n+1} \, \varphi$ is in $r$, so it has a solution $b$, and some $c$ gives $\varphi(b, c)$. Then $(b, c)$ solves the finite part. A complete type $q \supseteq r \cup \{\varphi\}$ exists, as shown after @prop:mtyp-realize. Then $\pi(q) \supseteq r$, and two complete types with $\pi(q) \supseteq r$ are equal: a formula in $\pi(q) \setminus r$ would have its negation in $r \subseteq \pi(q)$. So $r = \pi(q)$ with $q \in [\varphi]$.
+*The image of a basic set.* Let $\varphi(x_1, \dots, x_{n+1})$ be a formula. If $\varphi \in p$, then $\exists x_{n+1} \, \varphi \in p$, since $\varphi \wedge \neg \exists x_{n+1} \, \varphi$ has no solution. So $\pi(p) \in [\exists x_{n+1} \, \varphi]$. Conversely, let $r \in S_n(A)$ contain $\exists x_{n+1} \, \varphi$. The set $r \cup \{\varphi\}$ is a partial type in $n + 1$ variables. A finite part follows from $\{\psi, \varphi\}$ with $\psi \in r$. The formula $\psi \wedge \exists x_{n+1} \, \varphi$ is in $r$, so it has a solution $b$, and some $c$ gives $\varphi(b, c)$. Then $(b, c)$ solves the finite part. A complete type $q \supseteq r \cup \{\varphi\}$ exists, as shown after @prop:mtyp-realize. Then $\pi(q) \supseteq r$, and two complete types with $\pi(q) \supseteq r$ are equal: a formula in $\pi(q) \setminus r$ would have its negation in $r \subseteq \pi(q)$. So $r = \pi(q)$ with $q \in [\varphi]$.
 
 *Onto and open.* With $\varphi$ the formula $x_{n+1} = x_{n+1}$, the image of $S_{n+1}(A)$ is $[\exists x_{n+1} \, \varphi] = S_n(A)$. Each open set is a union of basic sets, and $\pi$ maps it to the union of their images, which are basic sets.
 :::

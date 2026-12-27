@@ -33,7 +33,7 @@ Each finite part has a solution in $\mathbb{R}$, a number larger than the larges
 In each infinite structure $\mathfrak{M}$ each finite part of $\{x \neq a : a \in M\}$ has a solution, and the whole set has none in $M$. So we can ask a structure to fill only the gaps over fewer parameters than it has elements. The rational order fills the gaps over finite sets, and the real order fails over the countable set $\mathbb{Q}$, by $\Sigma_0$. Three questions follow.
 
 1. Which sets of formulas describe an element of some elementary extension? Section 7.2 answers them.
-2. Has each structure an elementary extension that fills all gaps over sets smaller than itself? See Sections 7.5 and 7.7.
+2. Has each structure an elementary extension that fills all gaps over sets smaller than the extension? See Sections 7.5 and 7.7.
 3. Are two such structures of the same size isomorphic? Section 7.6 proves it for elementarily equivalent ones, and this gives Cantor's theorem (@thm:dfn-cantor) again.
 
 ::: check chk:mtyp-opening

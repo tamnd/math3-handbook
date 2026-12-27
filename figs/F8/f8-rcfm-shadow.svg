@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="171.91pt" height="176.62pt" viewBox="0 0 171.91 176.62">
 <!-- figure f8-rcfm-shadow from figs/F8/f8-rcfm-shadow.py, function shadow; fig:rcfm-shadow -->
-<metadata id="m3-figure">{"name": "f8-rcfm-shadow", "source": "figs/F8/f8-rcfm-shadow.py", "function": "shadow", "labels": ["fig:rcfm-shadow"], "sha256": "3caa8ed3aae1c9514af3dd7320a635cd359dfc5442d7f70f7d3d19a4a3882ad1", "alt": "A ball drawn by its outline circle, with three axes x, y, z through its centre. The disc in which the ball meets the plane z = 0 is shaded: this is the shadow. On the edge of the disc, where the positive x axis leaves the ball, an empty circle marks the missing point (1, 0, 0). Two dashed lines drop from points of the ball to their shadows."}</metadata>
+<metadata id="m3-figure">{"name": "f8-rcfm-shadow", "source": "figs/F8/f8-rcfm-shadow.py", "function": "shadow", "labels": ["fig:rcfm-shadow"], "sha256": "27e60afef1121f0e52f6a3f810ff837aaed2669781979084b2b34d21b447cea5", "alt": "A ball drawn by its outline circle, with three axes x, y, z from its centre. The disc in which the ball meets the plane z = 0 is shaded: this is the shadow. On the edge of the disc, where the positive x axis leaves the ball, an empty circle marks the missing point (1, 0, 0). A vertical dashed line drops from a point of the ball to its shadow. A dot on the z axis marks the point (0, 0, 1), and a dot at the centre marks its shadow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

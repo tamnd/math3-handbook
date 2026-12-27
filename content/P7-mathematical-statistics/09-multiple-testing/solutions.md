@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:mltp-two-groups
-1. By Bayes' rule $Q(z) = \frac{\pi_0 (1 - F_0(z))}{P(T_i \ge z)}$, and the denominator is at most $1$.
+1. By Bayes's theorem $Q(z) = \frac{\pi_0 (1 - F_0(z))}{P(T_i \ge z)}$, and the denominator is at most $1$.
 2. It is $\frac{0.95 \, f_0(3)}{0.95 \, f_0(3) + 0.05 \, f_1(3)} = 0.174$.
 3. $E V = E \sum_i \delta_i \, \ell(T_i) \le 0.2 \, E \sum_i \delta_i = 0.2 \, E R$. It is not the best rule for $q = 0.2$: by @thm:mltp-local-fdr that rule has a cut $c > 0.2$ of the local rate.
 :::

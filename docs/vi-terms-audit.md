@@ -5450,6 +5450,10 @@ Words that need a choice:
 | sequence model; soft threshold, hard threshold; median of means | mô hình dãy; ngưỡng mềm, ngưỡng cứng; trung vị của các trung bình |
 | oracle, a person who gives hints; contraction (of a divergence) | người mách nước lý tưởng; sự co |
 | privacy level; private answer, public answer; histogram | mức riêng tư; câu trả lời riêng tư, câu trả lời công khai; biểu đồ tần số ghép nhóm |
+| closure principle; adjusted p-value; test on the maximum; permutation test | nguyên lý bao đóng; giá trị p hiệu chỉnh; kiểm định theo giá trị lớn nhất; kiểm định hoán vị |
+| true share (of the false results); marginal rate, tail rate, local rate; empirical null | tỉ phần thật; tỉ lệ biên, tỉ lệ ở đuôi, tỉ lệ địa phương; phân phối quy chiếu thực nghiệm |
+| simple selection rule; detection boundary; common factor | quy tắc chọn đơn giản; biên phát hiện; nhân tố chung |
+| e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
 
 Terms that the plan homes, by chapter:
 
@@ -5755,6 +5759,9 @@ Words that need a choice:
 | summation by parts | phép lấy tổng từng phần |
 | complementary modulus | môđun bù |
 | q-form (of an identity) | dạng q |
+| dipole; quadrupole; Radau rule; step function | lưỡng cực; tứ cực; quy tắc Radau; hàm bậc thang |
+| choice of a diagonal sequence; square summable sequence; asymptotic form | cách chọn một dãy chéo; dãy bình phương khả tổng; dạng tiệm cận |
+| QR iteration, QL iteration; Mehler kernel; gap (of a support); resolution of the degree n | phép lặp QR, phép lặp QL; nhân Mehler; khe hở; độ phân giải của bậc $n$ |
 
 Terms that the plan homes, by chapter:
 
@@ -6053,6 +6060,12 @@ Words that the chapters added:
 | 10 | resonance; gradient flow; mountain pass theorem | cộng hưởng; dòng gradient; định lý qua núi |
 | 10 | symplectic camel; uncertainty relation | con lạc đà symplectic; hệ thức bất định |
 | 10 | fraction (of a packing); full packing; spherical cap | tỉ lệ; phép xếp đầy; chỏm cầu |
+| 11 | polydisc; cylindrical capacity; extreme capacities | đa đĩa; dung lượng trụ; các dung lượng cực biên |
+| 11 | conformal (axiom of a capacity); admissible function | bảo giác, the name of the axiom and not a claim on angles; hàm chấp nhận được |
+| 11 | oscillation; plateau; dense set of levels | dao độ; phần phẳng; tập trù mật các mức |
+| 11 | to displace a set (move it off itself); suspension; wrap | dời một tập khỏi chính nó; phép treo; phép cuốn |
+| 11 | polar body; support function; billiard path | vật đối cực; hàm tựa; đường bi-a |
+| 11 | Lagrangian product; Fibonacci staircase; preprint | tích Lagrange; cầu thang Fibonacci; bản thảo |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6437,6 +6450,16 @@ Words that need a choice:
 | half-line | nửa đường thẳng |
 | model completion | bổ sung mô hình |
 | to lie strictly between | nằm hẳn giữa |
+| pseudo-division; pseudo-remainder | phép giả chia; giả dư |
+| perfect closure; purely inseparable | bao đóng hoàn chỉnh; thuần túy không tách được |
+| piecewise rational; cofinite | hữu tỉ từng mảnh; có phần bù hữu hạn |
+| shadow (the image of a set under a projection) | cái bóng |
+| Sturm chain; sign table | dãy Sturm; bảng dấu |
+| cone (of an order); ordered domain | nón; miền nguyên sắp thứ tự |
+| clopen; totally disconnected; totally separated | vừa mở vừa đóng; hoàn toàn không liên thông; hoàn toàn tách được |
+| ultrahomogeneous; partial elementary map | siêu thuần nhất; ánh xạ sơ cấp bộ phận |
+| small set; orbit; cofinality | tập nhỏ; quỹ đạo; độ đồng cuối |
+| discrete order; prime cone; back and forth | thứ tự rời rạc; nón nguyên tố; phép tiến lùi |
 
 Terms that the plan homes, by chapter:
 

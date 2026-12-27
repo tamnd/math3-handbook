@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-opol-matrix.py in Vietnamese.
+alt:
+  n23-opol-matrix: "Một bảng vuông có năm hàng và năm cột. Đường chéo có các phần tử từ b0 đến b4, hai đường chéo bên cạnh có các phần tử từ a1 đến a4, và các vị trí còn lại có số 0 màu xám. Các khung lồng nhau ở góc trên bên trái đánh dấu các khối có hai, ba và bốn hàng, và khung ngoài cùng là toàn bộ ma trận."

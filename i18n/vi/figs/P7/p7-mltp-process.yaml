@@ -1,5 +1,5 @@
 # The labels of figs/P7/p7-mltp-process.py in Vietnamese.
 '(a)~two counting processes': '(a)~hai quá trình đếm'
-'(b)~estimated rate and true share': '(b)~tỉ lệ ước lượng và tỉ lệ thật'
+'(b)~estimated rate and true share': '(b)~tỉ lệ ước lượng và tỉ phần thật'
 alt:
-  p7-mltp-process: "(a) Hai đường bậc thang đi lên trên khoảng từ 0 đến 0.05. Đường trên, R, đạt 22 tại đường đứt nét t = 0.022 và kết thúc ở 25. Đường dưới, V, có độ cao 2 ở đó và kết thúc ở 5. (b) Một đường răng cưa đi lên, là tỉ lệ ước lượng, cắt độ cao 0.1 (đường đứt nét) tại t = 0.022, và một đường bậc thang, là tỉ lệ thật, có độ cao 0.09 ở đó. Cả hai kết thúc ở 0.2."
+  p7-mltp-process: "(a) Hai đường bậc thang đi lên trên khoảng từ 0 đến 0.05. Đường trên, R, đạt 22 tại đường đứt nét t = 0.022 và kết thúc ở 25. Đường dưới, V, có độ cao 2 ở đó và kết thúc ở 5. (b) Một đường răng cưa đi lên, là tỉ lệ ước lượng, cắt độ cao 0.1 (đường đứt nét) tại t = 0.022, và một đường bậc thang, là tỉ phần thật, có độ cao 0.09 ở đó. Cả hai kết thúc ở 0.2."
