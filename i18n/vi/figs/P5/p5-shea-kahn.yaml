@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-shea-kahn.py in Vietnamese.
+'(a)~chance $q_v$: $v$ is free': '(a)~xác suất $q_v$: $v$ tự do'
+'(b)~chance $1 - q_v$: $v \notin I$': '(b)~xác suất $1 - q_v$: $v \notin I$'
+alt:
+  p5-shea-kahn: "Hai hình. Mỗi hình có một hình vuông v ở phía dưới và ba hình tròn ở phía trên, nằm trong một khung tròn góc và được nối với v bằng các đường. Hình bên trái: ba hình tròn rỗng, và hình vuông có một dấu hỏi. Hình bên phải: hình tròn thứ hai được tô đặc, và hình vuông rỗng."

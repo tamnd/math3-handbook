@@ -1,7 +1,7 @@
 ---
 title: CG trong dấu phẩy động
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/06-cgm-finite.md
-source_hash: "534afc4f"
+source_hash: "4650c1f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Chạy $k$ bước CG trong dấu phẩy động trên $A x = b$. Khi đó có m
 
 Ta không chứng minh định lý này; @exr:cgm-greenbaum phác thảo chứng minh của [@greenbaum1989]. Trong thực nghiệm, độ rộng là một bội vừa phải của $u \lVert A \rVert$. Nhiều trị riêng của $\hat A$ gần một trị riêng của $A$ tác động như một cụm hẹp. Một cụm hẹp chỉ tác động như một trị riêng khi sai số còn lớn so với $C\delta$ của @prop:cgm-cluster. Ở đây $C$ rất lớn, nên CG đặt một nghiệm gần mỗi bản sao, và mỗi bản sao tốn một bước. Đó là sự chậm trễ. Mô hình này cũng cho thấy các cận bằng min-max của @eq:cgm-minmax trên những khoảng nhỏ vẫn đúng trong dấu phẩy động, với các khoảng thay cho các điểm [@meurantstrakos2006].
 
-@fig:cgm-greenbaum xét các trị riêng của ma trận Lanczos $J_{120}$, được dựng theo @thm:cgm-lanczos-cg từ 120 bước CG trên ma trận Strakoš. Mỗi trị riêng của $A$ có ít nhất một bản sao trong số đó, cách nó không quá $10^{-8}$. 24 trị riêng nhỏ nhất có đúng một bản sao, và số bản sao tăng theo $\lambda_i$ tới 7 cho hai trị riêng lớn nhất. 7 bản sao của $\lambda_{48} = 100$ nằm cách nó không quá $3 \cdot 10^{-13}$, chưa tới 30 đơn vị $u \lVert A \rVert$. Mười một trong 120 trị riêng có khoảng cách lớn hơn $10^{-8}$ tới mọi $\lambda_i$.
+@fig:cgm-greenbaum xét các trị riêng của ma trận Lanczos $J_{120}$, được dựng theo @thm:cgm-lanczos-cg từ 120 bước CG trên ma trận Strakoš. Mỗi trị riêng của $A$ có ít nhất một bản sao trong số đó, cách nó không quá $10^{-8}$. 24 trị riêng nhỏ nhất có đúng một bản sao, và số bản sao tăng theo $\lambda_i$ tới 7 cho hai trị riêng lớn nhất. 7 bản sao của $\lambda_{48} = 100$ nằm cách nó không quá $5 \cdot 10^{-13}$, chưa tới 50 đơn vị $u \lVert A \rVert$. Khoảng mười trong 120 trị riêng có khoảng cách lớn hơn $10^{-8}$ tới mọi $\lambda_i$; con số chính xác phụ thuộc vào cách làm tròn của máy.
 
 ::: figure fig:cgm-greenbaum {fig=c3-cgm-greenbaum width=0.85}
 Các trị riêng của $J_{120}$ từ CG trên ma trận Strakoš. (a) Số trị riêng nằm trong phạm vi $10^{-8}$ của mỗi $\lambda_i$: một với $i \le 24$, tăng tới 7 với $i = 47, 48$. (b) 7 bản sao của $\lambda_{48} = 100$, biểu diễn bằng các hiệu $\theta - 100$ theo đơn vị $10^{-13}$.

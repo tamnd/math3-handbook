@@ -1,7 +1,7 @@
 ---
 title: "Các phép thử lặp lại"
 source: content/S21-counting-and-probability/09-independent-events/03-idp-repeat.md
-source_hash: "4bea5245"
+source_hash: "5030476d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với ba biến cố, kiểm tra từng cặp là chưa đủ. Ví dụ tiếp t
 
 ::: example ex:idp-pairwise (Các cặp là chưa đủ)
 Tung hai đồng xu cân đối. Cho $A$ là “đồng xu thứ nhất ra mặt ngửa”, $B$ là “đồng xu thứ hai ra mặt ngửa”, và $C$ là “hai đồng xu ra hai mặt khác nhau”. Bốn kết quả HH, HT, TH, TT là đồng khả năng, nên
-$$ P(A) = P(B) = P(C) = \tfrac{1}{2}, \quad P(A \cap B) = P(\{\text{HH}\}) = \tfrac{1}{4}, \quad P(A \cap C) = P(\{\text{HT}\}) = \tfrac{1}{4}, \quad P(B \cap C) = P(\{\text{TH}\}) = \tfrac{1}{4}. $$
+$$ \begin{gathered} P(A) = P(B) = P(C) = \tfrac{1}{2}, \\ P(A \cap B) = P(\{\text{HH}\}) = \tfrac{1}{4}, \quad P(A \cap C) = P(\{\text{HT}\}) = \tfrac{1}{4}, \quad P(B \cap C) = P(\{\text{TH}\}) = \tfrac{1}{4}. \end{gathered} $$
 Vì vậy mỗi cặp là độc lập. Nhưng $A \cap B \cap C = \emptyset$: nếu cả hai đồng xu đều ra mặt ngửa, chúng không khác nhau. Vì vậy $P(A \cap B \cap C) = 0$, chứ không phải $\frac{1}{8}$. Nếu ta biết $A$ và $B$, ta biết rằng $C$ đã không xảy ra.
 :::
 
@@ -22,7 +22,7 @@ Vì vậy với ba biến cố, ta yêu cầu quy tắc tích đúng cho mỗi c
 
 ::: definition def:idp-mutual (Các biến cố độc lập toàn phần) {lean="none: the school form of ProbabilityTheory.iIndepSet for finitely many events"}
 Các biến cố $A_1, A_2, \ldots, A_n$ là độc lập toàn phần khi, với mọi cách chọn hai biến cố trở lên trong số đó, xác suất để mọi biến cố được chọn cùng xảy ra bằng tích các xác suất của chúng. Với ba biến cố $A$, $B$, $C$, điều này có nghĩa là bốn đẳng thức:
-$$ P(A \cap B) = P(A) P(B), \quad P(A \cap C) = P(A) P(C), \quad P(B \cap C) = P(B) P(C), \quad P(A \cap B \cap C) = P(A) P(B) P(C). $$
+$$ \begin{gathered} P(A \cap B) = P(A) P(B), \quad P(A \cap C) = P(A) P(C), \quad P(B \cap C) = P(B) P(C), \\ P(A \cap B \cap C) = P(A) P(B) P(C). \end{gathered} $$
 :::
 
 Trong sách này, “độc lập” cho hơn hai biến cố luôn có nghĩa là độc lập toàn phần.

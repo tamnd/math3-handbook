@@ -35,9 +35,9 @@ LPOS = {"v1": "below left", "v2": "below right", "v3": "right", "v4": "above rig
         "vk": "left", "u1": "left", "u2": "above right", "u3": "left", "z": "above right"}
 
 ALT = ("Two panels with a near-triangulation inside a hexagon v1, v2, v3, v4, v(k-1), v(k), with v(k) at the left. "
-       "(a) The outer cycle is thick; v(k) is joined to v1, to three inner dots u1, u2, u3 and to v(k-1), and these "
-       "edges are drawn thick. (b) v(k) and its edges are grey, and the new outer cycle v1, v2, v3, v4, v(k-1), u3, "
-       "u2, u1 is thick; the dots u1, u2, u3 are now on the outer cycle.")
+       "(a) The outer cycle is thick; v(k) is joined to v1 and v(k-1) on it, and by three dashed edges to the inner "
+       "dots u1, u2, u3; one more dot z lies further inside. (b) v(k) and its edges are grey, and the new outer "
+       "cycle v1, v2, v3, v4, v(k-1), u3, u2, u1 is thick; the dots u1, u2, u3 are now on the outer cycle.")
 
 
 def ring_edges(cyc):

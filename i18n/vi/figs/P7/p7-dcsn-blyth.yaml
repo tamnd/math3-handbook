@@ -1,3 +1,5 @@
-# The labels of figs/P7/p7-dcsn-blyth.py in Vietnamese.
+# Labels and alt text of figs/P7/p7-dcsn-blyth.py in Vietnamese.
 '(a)~risks': '(a)~các rủi ro'
 '(b)~difference of the Bayes risks': '(b)~hiệu của các rủi ro Bayes'
+alt:
+  p7-dcsn-blyth: "(a) Một đường đậm nằm ngang ở độ cao 1 và ba parabol có điểm thấp nhất tại 0, ở các độ cao 0.25, 0.64 và 0.89. Các parabol cắt đường nằm ngang, và parabol thoải nhất cắt nó ở xa 0 nhất. (b) Hai đường cong theo j từ 0 đến 64: đường nét đứt tăng về phía độ cao 2 vẽ bằng nét chấm, còn đường nét liền có đỉnh ở độ cao 1/2 tại j = 1 và giảm chậm."

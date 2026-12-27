@@ -24,10 +24,10 @@ OUT = [e for e in G if not set(e) <= S]
 LP = {1: "below left", 2: "below right", 3: "right", 4: "left", 5: "above"}
 LAB = {v: str(v) for v in POS}
 
-ALT = ("Three drawings of five dots 1 to 5, with 1, 2, 3, 4 at the corners of a square and 5 above it as the top of a "
-       "house. Left, G: the four sides of the square, the diagonal 1-3, and the edges 3-5 and 4-5. Middle, H: only the "
-       "edges 1-2, 2-3 and 3-4; vertex 5 and its edges are light. Right, G[S]: the four sides and the diagonal, with "
-       "vertex 5 light.")
+ALT = ("Three drawings of five dots 1 to 5, with 1, 2, 3, 4 at the corners of a square and 5 above it as the top of "
+       "a house. Left, G: the four sides of the square, the diagonal 1-3, and the edges 3-5 and 4-5. Middle, H: only "
+       "the edges 1-2, 2-3 and 3-4; the edges 1-3 and 1-4 are dashed; vertex 5 and its edges are light. Right, G[S]: "
+       "the four sides and the diagonal, with vertex 5 light.")
 
 
 @figure("d1-subgraph-induced", size=(FULL, 1.9), panels=3, alt=ALT)

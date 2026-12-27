@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="182.63pt" viewBox="0 0 320.84 182.63">
 <!-- figure d12-dyp-opening from figs/D12/d12-dyp-opening.py, function opening; fig:dyp-opening -->
-<metadata id="m3-figure">{"name": "d12-dyp-opening", "source": "figs/D12/d12-dyp-opening.py", "function": "opening", "labels": ["fig:dyp-opening"], "sha256": "c315231f1c60e4571658cd91f1441da9bb0005474ad7111ca5592fc45f28817a", "alt": "Two panels. Left: the call tree of fib(6), with 25 nodes labelled by the argument, 6 at the root, then 5 and 4, and so on down to the leaves 1 and 0; the five nodes labelled 2 are in the accent colour. Right: seven nodes labelled 6 down to 0 in a column, with an arc from each node k to k minus 1 and to k minus 2."}</metadata>
+<metadata id="m3-figure">{"name": "d12-dyp-opening", "source": "figs/D12/d12-dyp-opening.py", "function": "opening", "labels": ["fig:dyp-opening"], "sha256": "1c072e5568c0b8c6d7300568e28b6fc6815341b4a07cebef5a123035d0b0844a", "alt": "Two panels. Left: the call tree of fib(6), with 25 nodes labelled by the argument, 6 at the root, then 5 and 4, and so on down to the leaves 1 and 0; the five nodes labelled 2 are in the accent colour. Right: seven nodes labelled 6 down to 0 in a column, with arcs from each of the nodes 6 to 2 to the two nodes below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

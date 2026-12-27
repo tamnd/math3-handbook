@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-aepr-typical.py in Vietnamese.
+'(a)~each word counts the same': '(a)~mỗi từ được tính như nhau'
+'(b)~each word with its probability': '(b)~mỗi từ theo xác suất của nó'
+alt:
+  p5-aepr-typical: "Hai hình với số chữ số 1 từ 0 đến 1000 trên trục hoành. Trong cả hai hình, một dải hẹp được tô màu nằm từ 85 đến 115 chữ số 1. Hình bên trái: phân phối là một ngọn đồi quanh 500 chữ số 1 với đỉnh 0.025, ở xa dải này. Hình bên phải: phân phối là một ngọn đồi quanh 100 chữ số 1 với đỉnh 0.042, và khoảng chín phần mười của ngọn đồi nằm trong dải."

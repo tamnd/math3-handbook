@@ -280,7 +280,7 @@ func TestLanczosFamily(t *testing.T) {
 		}
 	}
 	// The loss of biorthogonality makes the count of QMR depend on the order of the sums: the figure program,
-	// with the sums of numpy, needs 104 products.
+	// with the sums of numpy, needs 104 to 110 products.
 	if q := 2 * firstBelow(rq, 1e-6); q < 100 || q > 110 {
 		t.Fatalf("QMR: %d products", q)
 	}

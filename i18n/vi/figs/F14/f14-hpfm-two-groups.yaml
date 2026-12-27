@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-hpfm-two-groups.py in Vietnamese.
+alt:
+  f14-hpfm-two-groups: "Hai bảng nhân có bốn hàng và bốn cột, và dưới mỗi bảng là bốn vectơ của nó. Bên trái: 1, g, g^2, g^3 với g = (1, i, -1, -i), g^2 = (1, -1, 1, -1) và g^3 = (1, -i, -1, i); mỗi hàng là hàng ở trên nó dời đi một chỗ. Bên phải: 1, a, b, ab với a = (1, -1, 1, -1), b = (1, 1, -1, -1) và ab = (1, -1, -1, 1); đường chéo chỉ có phần tử 1."

@@ -7165,3 +7165,170 @@
     vi: [các đại số Frobenius]
   home: F14/04-hopf-algebras/08-hpfm-frobenius
   prerequisites: [coalgebra, dual-space]
+- id: yang-baxter-equation
+  term:
+    en: Yang-Baxter equation
+    vi: phương trình Yang-Baxter
+  forms:
+    en: [Yang-Baxter equations]
+    vi: [các phương trình Yang-Baxter]
+  home: F14/05-braided-categories/02-brcr-braidings
+  prerequisites: [braided-monoidal-category]
+  mathlib: CategoryTheory.BraidedCategory.yang_baxter
+- id: braided-monoidal-functor
+  term:
+    en: braided monoidal functor
+    vi: hàm tử monoidal bện
+  forms:
+    en: [braided monoidal functors]
+    vi: [các hàm tử monoidal bện]
+  home: F14/05-braided-categories/02-brcr-braidings
+  prerequisites: [braided-monoidal-category, monoidal-functor]
+  mathlib: CategoryTheory.Functor.Braided
+- id: bicharacter
+  term:
+    en: bicharacter
+    vi: song đặc trưng
+  forms:
+    en: [bicharacters, bicharacter of an abelian group]
+    vi: [các song đặc trưng, song đặc trưng của nhóm abel]
+  home: F14/05-braided-categories/02-brcr-braidings
+  prerequisites: [abelian-group, group-homomorphism]
+- id: braid-group
+  term:
+    en: braid group
+    vi: nhóm bện
+  forms:
+    en: [braid groups]
+    vi: [các nhóm bện]
+  home: F14/05-braided-categories/03-brcr-braid-group
+  prerequisites: [group-presentation, symmetric-group]
+- id: braid-category
+  term:
+    en: braid category
+    vi: phạm trù các bện
+  forms:
+    en: [braid categories]
+    vi: [các phạm trù các bện]
+  home: F14/05-braided-categories/05-brcr-coherence
+  prerequisites: [braid-group, braided-monoidal-category]
+- id: super-vector-space
+  term:
+    en: super vector space
+    vi: siêu không gian vectơ
+  forms:
+    en: [super vector spaces]
+    vi: [các siêu không gian vectơ]
+  home: F14/05-braided-categories/06-brcr-symmetric
+  prerequisites: [symmetric-monoidal-category, tensor-product]
+- id: commutative-monoid-object
+  term:
+    en: commutative monoid object
+    vi: vật vị nhóm giao hoán
+  forms:
+    en: [commutative monoid objects]
+    vi: [các vật vị nhóm giao hoán]
+  home: F14/05-braided-categories/06-brcr-symmetric
+  prerequisites: [monoid-object, braided-monoidal-category]
+  mathlib: CategoryTheory.CommMon
+- id: markov-category
+  term:
+    en: Markov category
+    vi: phạm trù Markov
+  forms:
+    en: [Markov categories]
+    vi: [các phạm trù Markov]
+  home: F14/05-braided-categories/07-brcr-copy
+  prerequisites: [comonoid-object, symmetric-monoidal-category]
+  mathlib: CategoryTheory.MarkovCategory
+- id: drinfeld-center
+  term:
+    en: Drinfeld center
+    vi: tâm Drinfeld
+  forms:
+    en: [Drinfeld centers]
+    vi: [các tâm Drinfeld]
+  home: F14/05-braided-categories/08-brcr-center
+  prerequisites: [braided-monoidal-category]
+  mathlib: CategoryTheory.Center
+- id: enriched-category
+  term:
+    en: enriched category
+    vi: phạm trù làm giàu
+  forms:
+    en: [enriched categories]
+    vi: [các phạm trù làm giàu]
+  home: F14/07-enriched-categories/02-enrc-categories
+  prerequisites: [category, monoidal-category]
+  mathlib: CategoryTheory.EnrichedCategory
+- id: enriched-functor
+  term:
+    en: enriched functor
+    vi: hàm tử làm giàu
+  forms:
+    en: [enriched functors]
+    vi: [các hàm tử làm giàu]
+  home: F14/07-enriched-categories/02-enrc-categories
+  prerequisites: [enriched-category, functor]
+  mathlib: CategoryTheory.EnrichedFunctor
+- id: enriched-natural-transformation
+  term:
+    en: enriched natural transformation
+    vi: phép biến đổi tự nhiên làm giàu
+  forms:
+    en: [enriched natural transformations]
+    vi: [các phép biến đổi tự nhiên làm giàu]
+  home: F14/07-enriched-categories/02-enrc-categories
+  prerequisites: [enriched-functor, natural-transformation]
+- id: lawvere-metric-space
+  term:
+    en: Lawvere metric space
+    vi: không gian mêtric Lawvere
+  forms:
+    en: [Lawvere metric spaces]
+    vi: [các không gian mêtric Lawvere]
+  home: F14/07-enriched-categories/03-enrc-lawvere
+  prerequisites: [enriched-category, metric-space]
+- id: change-of-enrichment
+  term:
+    en: change of enrichment
+    vi: phép đổi phạm trù làm giàu
+  home: F14/07-enriched-categories/04-enrc-base
+  prerequisites: [enriched-category, monoidal-functor]
+  mathlib: CategoryTheory.TransportEnrichment
+- id: tensored-category
+  term:
+    en: tensored category
+    vi: phạm trù có tensor
+  forms:
+    en: [tensored categories]
+    vi: [các phạm trù có tensor]
+  home: F14/07-enriched-categories/05-enrc-self
+  prerequisites: [enriched-category, closed-monoidal-category]
+- id: cotensored-category
+  term:
+    en: cotensored category
+    vi: phạm trù có đối tensor
+  forms:
+    en: [cotensored categories]
+    vi: [các phạm trù có đối tensor]
+  home: F14/07-enriched-categories/05-enrc-self
+  prerequisites: [enriched-category, closed-monoidal-category]
+- id: weighted-limit
+  term:
+    en: weighted limit
+    vi: giới hạn có trọng
+  forms:
+    en: [weighted limits]
+    vi: [các giới hạn có trọng]
+  home: F14/07-enriched-categories/07-enrc-weighted
+  prerequisites: [cotensored-category, enriched-natural-transformation]
+- id: cauchy-complete-category
+  term:
+    en: Cauchy complete category
+    vi: phạm trù đầy đủ Cauchy
+  forms:
+    en: [Cauchy complete categories]
+    vi: [các phạm trù đầy đủ Cauchy]
+  home: F14/07-enriched-categories/08-enrc-cauchy
+  prerequisites: [lawvere-metric-space, completion]

@@ -47,10 +47,10 @@ for i in range(4):
         inside = [p for p in PTS if x0 <= p[0] < x0 + D / 2 and y0 <= p[1] < y0 + D / 2]
         assert len(inside) <= 1, (i, j, inside)
 
-ALT = ("Twenty-four dots in a box, cut by a vertical line into a left and a right half of twelve dots each. In each "
+ALT = ("Twenty-four dots, cut by a dashed vertical line into a left and a right half of twelve dots each. In each "
        "half a short segment joins its closest pair. A shaded band of width 2 delta runs along the line. Over the "
-       "lower point of the closest pair, a rectangle of width 2 delta and height delta is cut into eight small squares; "
-       "the closest pair of all points crosses the line inside this rectangle.")
+       "lower point of the closest pair, a rectangle of width 2 delta and height delta is cut into eight small "
+       "squares; the closest pair of all points crosses the line inside this rectangle.")
 
 
 @figure("d12-dac-closest-pair", size=(FULL * 0.85, 2.7), alt=ALT)

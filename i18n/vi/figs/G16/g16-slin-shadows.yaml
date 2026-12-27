@@ -1,0 +1,6 @@
+# The labels of figs/G16/g16-slin-shadows.py in Vietnamese.
+'(a)~area $\pi$': '(a)~diện tích $\pi$'
+'(b)~area $\pi/9$': '(b)~diện tích $\pi/9$'
+'(c)~area $\pi\sqrt2$': '(c)~diện tích $\pi\sqrt2$'
+alt:
+  g16-slin-shadows: "Ba khung với các trục q1 và p1 và một đường tròn đơn vị nét đứt. Các hình chiếu được tô màu là một hình elip cao và hẹp từ -3 đến 3, một đĩa nhỏ bên trong đường tròn, và một hình elip rộng hơn đường tròn một chút và có cùng chiều cao."

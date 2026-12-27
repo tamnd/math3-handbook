@@ -41,8 +41,8 @@ assert E2
 ER, EC = (3, 6) if (3, 6) in E2 else E2[0]
 
 ALT = ("Two chessboards with one dot in each row and each column. Left: a 10 by 10 board. Three consecutive rows are "
-       "shaded, and inside them a 3 by 3 square with no dot is darker. Right: a 9 by 9 board whose dots climb in steps "
-       "of three columns; a 2 by 2 square with no dot is shaded.")
+       "shaded, and inside them a 3 by 3 square with no dot is darker. Right: a 9 by 9 board whose dots go down to "
+       "the right in steps of three columns; a 2 by 2 square with no dot is shaded.")
 
 
 def board(c, n, cols, x0, shade=()):

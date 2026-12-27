@@ -1,7 +1,7 @@
 ---
 title: "Hai cách phân tích số 6"
 source: content/A7-commutative-algebra/10-valuations-dedekind/01-dede-opening.md
-source_hash: "974612a2"
+source_hash: "a478793e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ với bốn nhân tử bất khả quy, và cả $2$ lẫn $3$ đều không li�
 ## Bốn nhân tử iđêan
 
 Cho $P = (2, 1 + \sqrt{-5})$, $Q = (3, 1 + \sqrt{-5})$ và $Q' = (3, 1 - \sqrt{-5})$. Dưới dạng các tập số (A4, @exr:ufd-3-sqrt-minus-five),
-$$ P = \{a + b\sqrt{-5} : a \equiv b \bmod 2\}, \quad Q = \{a + b\sqrt{-5} : a \equiv b \bmod 3\}, \quad Q' = \{a + b\sqrt{-5} : a \equiv -b \bmod 3\} . $$
+$$ P = \{a + b\sqrt{-5} : a \equiv b \bmod 2\}, \;\; Q = \{a + b\sqrt{-5} : a \equiv b \bmod 3\}, \;\; Q' = \{a + b\sqrt{-5} : a \equiv -b \bmod 3\} . $$
 Chúng có chỉ số $2$, $3$ và $3$ trong $A$. Vậy các vành thương là các trường $\mathbb{F}_2$, $\mathbb{F}_3$ và $\mathbb{F}_3$, và ba iđêan này là tối đại. Theo A4, @ex:ufd-ideal-factorization,
 $$ (2) = P^2, \qquad (3) = QQ', \qquad (1 + \sqrt{-5}) = PQ, \qquad (1 - \sqrt{-5}) = PQ' . $$ {#eq:dede-four-products}
 Hai vế của @eq:dede-six cho cùng một tích các iđêan, $(6) = P^2QQ'$. Chúng chỉ nhóm tích này theo hai cách, là $(P^2)(QQ')$ và $(PQ)(PQ')$. Cả ba iđêan $P$, $Q$, $Q'$ đều không phải là iđêan chính. Chuẩn của một phần tử sinh của $P$ sẽ chia hết $N(2) = 4$ và $N(1 + \sqrt{-5}) = 6$. Với $Q$ và $Q'$, nó sẽ chia hết $N(3) = 9$ và $6$. Nó không phải là $1$, vì các iđêan này khác $A$. Vậy nó sẽ là $2$ hoặc $3$, nhưng không phần tử nào của $A$ có chuẩn $a^2 + 5b^2$ bằng $2$ hay $3$. Vậy cả ba iđêan này đều không thể xuất hiện trong một phân tích của các số.

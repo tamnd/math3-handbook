@@ -29,9 +29,10 @@ ROOT = (0.0, 0.0)
 MID = {"R": (2.0, 0.85), "B": (2.0, -0.85)}
 END = {("R", "R"): (4.0, 1.3), ("R", "B"): (4.0, 0.4), ("B", "R"): (4.0, -0.4), ("B", "B"): (4.0, -1.3)}
 
-ALT = ("A tree that grows to the right. From the root, an edge with 3/5 goes to 'red' and an edge with 2/5 to 'blue'. "
-       "From red, edges with 2/4 go to red and blue; from blue, an edge with 3/4 goes to red and one with 1/4 to blue. "
-       "The leaves carry the products 6/20, 6/20, 6/20 and 2/20; the two leaves with a red second ball are marked.")
+ALT = ("A tree that grows to the right. From the root, an edge with 3/5 goes to 'red' and an edge with 2/5 to "
+       "'blue'. From red, two edges with 1/2 go to red and blue; from blue, an edge with 3/4 goes to red and one "
+       "with 1/4 to blue. The leaves carry the products 6/20, 6/20, 6/20 and 2/20; the two leaves with a red second "
+       "ball are marked.")
 
 
 def frac(x):
