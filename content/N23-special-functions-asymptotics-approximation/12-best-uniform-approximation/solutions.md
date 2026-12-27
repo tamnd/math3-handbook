@@ -89,7 +89,7 @@ The chord is $x$, and $x^3 - x$ is 0 at 0 and 1 and has the minimum $-\frac{2}{3
 
 ::: solution exr:chba-exponentials
 1. We use induction on the number $n$ of terms. For $n = 1$ there is no zero. Let $n \ge 2$ and $g = \sum a_i e^{\lambda_i x}$. If some $a_i = 0$, there are fewer terms. If all $a_i \ne 0$, let $h = e^{-\lambda_n x} g$, which has the same zeros. Its derivative $h' = \sum_{i < n} a_i (\lambda_i - \lambda_n) e^{(\lambda_i - \lambda_n) x}$ has $n - 1$ terms with nonzero coefficients and different exponents. So $h'$ has at most $n - 2$ zeros, and by Rolle's theorem $h$ has at most $n - 1$.
-2. With $x = e^t$ we have $x^{\lambda_i} = e^{\lambda_i t}$ on $[\ln a, \ln b]$. By part 1 a sum with nonzero coefficients has at most $n - 1$ zeros, so the functions are linearly independent, and they span a Haar space.
+2. With $x = e^t$ we have $x^{\lambda_i} = e^{\lambda_i t}$ on $[\ln a, \ln b]$. By part 1 a sum whose coefficients are not all 0 has at most $n - 1$ zeros, so the functions are linearly independent, and they span a Haar space.
 :::
 
 ::: solution exr:chba-symmetry
@@ -100,7 +100,7 @@ The chord is $x$, and $x^3 - x$ is 0 at 0 and 1 and has the minimum $-\frac{2}{3
 
 ::: solution exr:chba-convex-line
 1. The function $g(x) = f(x) - sx$ is strictly convex with $g(a) = g(b)$. So it has exactly one minimum point $t$, $a < t < b$, and its maximum is $g(a) = g(b)$. Let $c = \frac12 (g(a) + g(t))$ and $d = \frac12 (g(a) - g(t))$. The error $f - (sx + c) = g - c$ takes the values $d$, $-d$, $d$ at $a$, $t$, $b$ and stays between them. By @thm:chba-alternation the line $sx + c$ is best, with the error $d$.
-2. A strictly convex function is less than $g(a)$ in $(a, b)$ and has only one minimum point. So $|g - c| = d$ only at $a$, $t$, $b$.
+2. The strictly convex function $g$ is less than $g(a) = g(b)$ in $(a, b)$ and has only one minimum point. So $|g - c| = d$ only at $a$, $t$, $b$.
 3. $s = -\frac12$ and $t = \sqrt2$. With $g(1) = \frac32$ and $g(\sqrt2) = \sqrt2$ the line is $\frac34 + \frac{\sqrt2}{2} - \frac x2 = 1.457107 - 0.5 x$, and the error is $\frac34 - \frac{\sqrt2}{2} = 0.0428932$. For $x = \frac{y + 3}{2}$, $-1 \le y \le 1$, we have $\frac1x = \frac{2}{y + 3}$. The proposition with $a = 3$ gives $2 \cdot \frac{3 - 2\sqrt2}{8}$, the same number.
 :::
 

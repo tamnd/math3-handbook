@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.66pt" height="152.86pt" viewBox="0 0 358.66 152.86">
 <!-- figure f8-mcat-vaughtian from figs/F8/f8-mcat-vaughtian.py, function vaughtian; fig:mcat-vaughtian -->
-<metadata id="m3-figure">{"name": "f8-mcat-vaughtian", "source": "figs/F8/f8-mcat-vaughtian.py", "function": "vaughtian", "labels": ["fig:mcat-vaughtian"], "sha256": "deeb63d87005112592ecc86124ba84bec3308f5d171751db8c76e93cc2202d35", "alt": "Left: a box for the model M with two columns of five points, the classes C_0 and C_1. The larger box N also contains one hollow point c below the class C_1. The class C_0 is colored. Right: a box N with the box M inside it, and inside M a colored region with the name phi(M) = phi(N). The part of N outside M is empty of the colored region."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mcat-vaughtian", "source": "figs/F8/f8-mcat-vaughtian.py", "function": "vaughtian", "labels": ["fig:mcat-vaughtian"], "sha256": "e216f5ac97c000cd303ad2198ae7172bd58ca41bc61bb9f3d6ae576a7bc32ce5", "alt": "Left: a box for the model M with two columns of five points, the classes C_0 and C_1. The larger box N also contains one hollow point c. It lies in the box of the class C_1, below the five old points, and this box extends out of M. The class C_0 is colored. Right: a box N with the box M inside it, and inside M a colored region with the name phi(M) = phi(N). The part of N outside M is empty of the colored region, and it has the label: new elements."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

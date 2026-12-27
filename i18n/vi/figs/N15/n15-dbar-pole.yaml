@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dbar-pole.py in Vietnamese.
+'(a)~a weight with a pole': '(a)~một trọng có cực điểm'
+'(b)~two solutions': '(b)~hai nghiệm'
+alt:
+  n15-dbar-pole: "Hai đồ thị trên trục thực. Bên trái: đồ thị của log |z|^2 đi xuống không bị chặn ở hai phía của 0, và đồ thị của |z|^(-2) đi lên không bị chặn ở đó. Bên phải: hai parabol có cùng hình dạng. Parabol thấp hơn có điểm thấp nhất tại 0 với độ cao 0, được đánh dấu bằng một chấm. Parabol kia có điểm thấp nhất ở độ cao 0.25, được đánh dấu bằng một chấm rỗng."

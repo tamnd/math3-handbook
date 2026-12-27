@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-mcat-isomorphism.py in Vietnamese.
+'extends by algebraic closure': 'mở rộng nhờ bao đóng đại số'
+'extends by isolated types': 'mở rộng nhờ kiểu cô lập'
+alt:
+  f8-mcat-isomorphism: "Hai nhóm đặt cạnh nhau, mỗi nhóm gồm ba khung lồng nhau. Bên trái, cơ sở B nằm trong tập cực tiểu mạnh D của M, và tập này nằm trong mô hình M. Bên phải, cơ sở C nằm trong tập cực tiểu mạnh D của N, và tập này nằm trong mô hình N. Ba mũi tên đi từ trái sang phải: g từ B đến C, F từ D đến D, và G từ M đến N."

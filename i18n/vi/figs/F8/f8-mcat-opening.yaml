@@ -1,0 +1,8 @@
+# The labels of figs/F8/f8-mcat-opening.py in Vietnamese.
+'size of the model': 'cỡ của mô hình'
+'infinite sets': 'tập vô hạn'
+'vector spaces over $\mathbb{Q}$': 'không gian vectơ trên $\mathbb{Q}$'
+'two infinite classes': 'hai lớp vô hạn'
+'dense orders': 'thứ tự trù mật'
+alt:
+  f8-mcat-opening: "Một bảng có năm hàng và các cột aleph_0, aleph_1, aleph_2, aleph_3 và aleph_omega. Tập vô hạn: 1 ở mỗi cột. Không gian vectơ trên Q và trường đóng đại số có đặc số 0: aleph_0, rồi 1 ở mỗi cột ứng với cỡ không đếm được. Hai lớp vô hạn: 1, 2, 3, 4, aleph_0. Thứ tự trù mật: 1, rồi 2 lũy thừa cỡ của mô hình. Các ô có số 1 ở những cột ứng với cỡ không đếm được thì được tô màu."
