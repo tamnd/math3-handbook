@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-lopc-heat.py in Vietnamese.
+alt:
+  n23-lopc-heat: "Bốn đường cong đi xuống, cùng bắt đầu ở độ cao 1 tại x = 0. Đường cong ứng với thời điểm 0.1 gần bằng 0 tại x = 1, còn đường cong ứng với thời điểm 8 vẫn ở trên 0 tại x = 6. Một đường nằm ngang nét đứt ở gần độ cao 0.48 gặp mỗi đường cong tại một dấu chấm. Các dấu chấm dịch về bên phải khi thời gian tăng."

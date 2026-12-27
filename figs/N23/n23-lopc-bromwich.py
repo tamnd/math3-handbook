@@ -13,7 +13,7 @@ assert [sum(math.hypot(x - C, y) < r for x, y in POLES) for r in RADII] == [1, 3
 assert all(abs(math.hypot(x - C, y) - r) > 0.15 for x, y in POLES for r in RADII)
 
 ALT = ("Left: a vertical line to the right of the imaginary axis with an arrow up. Two half circles around its point on the real "
-       "axis open to the left. The small one encloses the cross at minus 1, the large one also the crosses at 2i and minus 2i. "
+       "axis lie to the left of it. The small one encloses the cross at minus 1, the large one also the crosses at 2i and minus 2i. "
        "Right: a thick segment from minus i to i on the imaginary axis, a closed loop around it against the clock, and the "
        "vertical line on the right of the loop.")
 

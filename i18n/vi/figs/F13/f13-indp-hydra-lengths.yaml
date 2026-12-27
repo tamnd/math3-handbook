@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-indp-hydra-lengths.py in Vietnamese.
+'first stage': 'giai đoạn đầu tiên'
+'steps': 'số bước'
+alt:
+  f13-indp-hydra-lengths: "Bốn đường, mỗi đường có năm điểm. Trục ngang ghi giai đoạn đầu tiên từ 1 đến 5. Trục dọc ghi số bước theo thang lôgarit với các vạch chia 1, 10, 100 và 1000. Đường của omega đi từ 3 đến 7, đường của omega nhân 2 đi từ 9 đến 21, và đường của omega nhân 3 đi từ 21 đến 49. Đường của omega bình phương bắt đầu ở 13, cắt đường của omega nhân 3 trước giai đoạn 2, và kết thúc ở 505, cao hơn hẳn các đường khác."

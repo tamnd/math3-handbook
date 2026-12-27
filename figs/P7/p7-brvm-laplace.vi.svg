@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.52pt" height="133.53pt" viewBox="0 0 373.52 133.53">
-<!-- figure p7-brvm-laplace from figs/P7/p7-brvm-laplace.py, function laplace; no label -->
-<metadata id="m3-figure">{"name": "p7-brvm-laplace", "source": "figs/P7/p7-brvm-laplace.py", "function": "laplace", "labels": [], "sha256": "1a51c138d1a89400e7b4233de8740a2837b2f1091b1b1d90c0519c63124a955c", "alt": "(a) Với 3 trên 10, một đường cong lệch nét liền có đỉnh 1 tại 0.3 và một đường cong đối xứng nét đứt có cùng đỉnh. Ở bên trái đường nét đứt cao hơn và kéo dài qua 0, ở bên phải nó thấp hơn. (b) Với 36 trên 100, hai đường cong hẹp và gần như trùng nhau."}</metadata>
+<!-- figure p7-brvm-laplace from figs/P7/p7-brvm-laplace.py, function laplace; fig:brvm-laplace -->
+<metadata id="m3-figure">{"name": "p7-brvm-laplace", "source": "figs/P7/p7-brvm-laplace.py", "function": "laplace", "labels": ["fig:brvm-laplace"], "sha256": "1a51c138d1a89400e7b4233de8740a2837b2f1091b1b1d90c0519c63124a955c", "alt": "(a) Với 3 trên 10, một đường cong lệch nét liền có đỉnh 1 tại 0.3 và một đường cong đối xứng nét đứt có cùng đỉnh. Ở bên trái đường nét đứt cao hơn và kéo dài qua 0, ở bên phải nó thấp hơn. (b) Với 36 trên 100, hai đường cong hẹp và gần như trùng nhau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

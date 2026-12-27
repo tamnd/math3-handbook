@@ -9,7 +9,7 @@ A tour uses exactly two edges at each vertex. This is easy to write with numbers
 It returns the cost 36 with $x_e = 2$ for the four pairs AH, BE, CF and DG, and $x_e = 0$ for the rest. The driver goes from A to H and back, from B to E and back, and so on. All equations hold, but this is not a tour. There are other solutions with whole numbers that are no tours. The two round trips A, B, E, H and C, D, G, F in @fig:trsp-subtours also satisfy each equation.
 
 ::: figure fig:trsp-subtours {fig=c7-trsp-subtours width=0.9}
-Two round trips, A, B, E, H with 18 km and C, D, G, F with 20 km. Each town has two edges. The dashed curve is the cut of the set $\{A, B, E, H\}$. The roads AC, BC, DE, DH and all other pairs between the two sides are not used, so the cut has the value 0. A tour crosses it at least twice.
+Two round trips, A, B, E, H with 18 km and C, D, G, F with 20 km. Each town has two edges. The dashed curve is the cut of the set $\{A, B, E, H\}$. The roads AC, BC, DE and all other pairs between the two sides are not used, so the cut has the value 0. A tour crosses it at least twice.
 :::
 
 What is wrong with them? Nobody ever leaves the set $U = \{A, B, E, H\}$. A tour has to leave it and to come back, so it uses at least two edges of the cut $\delta(U)$. This is one more linear inequality, and there is one for each set of towns.
