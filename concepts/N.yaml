@@ -15288,6 +15288,67 @@
   home: N24/06-cauchy-plemelj/06-plem-circle
   prerequisites: [singular-cauchy-operator]
   mathlib: none
+# N24 Integral Equations, Chapter 8
+- id: riemann-hilbert-problem
+  term:
+    en: Riemann-Hilbert problem
+    vi: bài toán Riemann-Hilbert
+  forms:
+    en: [Riemann-Hilbert problems]
+    vi: [các bài toán Riemann-Hilbert]
+  home: N24/08-riemann-hilbert/01-rhpr-opening
+  prerequisites: [cauchy-type-integral, sokhotski-plemelj-formulas, holder-continuous]
+  mathlib: none
+- id: index-of-coefficient
+  term:
+    en: index of the coefficient of a Riemann-Hilbert problem
+    vi: chỉ số của hệ số trong bài toán Riemann-Hilbert
+  forms:
+    en: [index of the coefficient]
+    vi: [chỉ số của hệ số]
+  home: N24/08-riemann-hilbert/02-rhpr-index
+  prerequisites: [riemann-hilbert-problem, winding-number]
+  mathlib: none
+- id: canonical-solution-rh
+  term:
+    en: canonical solution of a Riemann-Hilbert problem
+    vi: nghiệm chính tắc của bài toán Riemann-Hilbert
+  forms:
+    en: [canonical solution of the Riemann-Hilbert problem]
+    vi: []
+  home: N24/08-riemann-hilbert/03-rhpr-homogeneous
+  prerequisites: [riemann-hilbert-problem, index-of-coefficient, cauchy-type-integral]
+  mathlib: none
+- id: hilbert-boundary-problem
+  term:
+    en: "Hilbert's boundary value problem"
+    vi: bài toán biên Hilbert
+  forms:
+    en: ["Hilbert's boundary value problems"]
+    vi: []
+  home: N24/08-riemann-hilbert/07-rhpr-hilbert
+  prerequisites: [riemann-hilbert-problem, index-of-coefficient, harmonic-function]
+  mathlib: none
+- id: birkhoff-factorization
+  term:
+    en: Birkhoff factorization
+    vi: phân tích Birkhoff
+  forms:
+    en: [Birkhoff factorizations]
+    vi: []
+  home: N24/08-riemann-hilbert/08-rhpr-matrix
+  prerequisites: [riemann-hilbert-problem, canonical-solution-rh]
+  mathlib: none
+- id: partial-indices
+  term:
+    en: partial indices
+    vi: các chỉ số riêng
+  forms:
+    en: []
+    vi: [chỉ số riêng]
+  home: N24/08-riemann-hilbert/08-rhpr-matrix
+  prerequisites: [birkhoff-factorization, index-of-coefficient]
+  mathlib: none
 # N24 Integral Equations, Chapter 10
 - id: toeplitz-determinant
   term:
