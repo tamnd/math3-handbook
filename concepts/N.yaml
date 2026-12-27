@@ -15349,6 +15349,87 @@
   home: N24/08-riemann-hilbert/08-rhpr-matrix
   prerequisites: [birkhoff-factorization, index-of-coefficient]
   mathlib: none
+# N24 Integral Equations, Chapter 9
+- id: wiener-hopf-operator
+  term:
+    en: Wiener-Hopf operator
+    vi: toán tử Wiener-Hopf
+  forms:
+    en: [Wiener-Hopf operators]
+    vi: [các toán tử Wiener-Hopf]
+  home: N24/09-wiener-hopf/02-whop-symbol
+  prerequisites: [convolution-of-functions, lp-space, bounded-operator]
+  mathlib: none
+- id: wiener-hopf-symbol
+  term:
+    en: symbol of a Wiener-Hopf operator
+    vi: ký hiệu của toán tử Wiener-Hopf
+  forms:
+    en: [symbols of Wiener-Hopf operators]
+    vi: []
+  home: N24/09-wiener-hopf/02-whop-symbol
+  prerequisites: [wiener-hopf-operator, fourier-transform]
+  mathlib: none
+- id: wiener-hopf-factorization
+  term:
+    en: Wiener-Hopf factorization
+    vi: phân tích Wiener-Hopf
+  forms:
+    en: [Wiener-Hopf factorizations]
+    vi: []
+  home: N24/09-wiener-hopf/03-whop-factorization
+  prerequisites: [wiener-hopf-symbol, winding-number, canonical-solution-rh]
+  mathlib: none
+- id: krein-theorem-half-line
+  term:
+    en: "Krein's theorem on the half-line"
+    vi: định lý Krein trên nửa đường thẳng
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/04-whop-krein
+  prerequisites: [wiener-hopf-factorization, fredholm-index]
+  mathlib: none
+- id: wiener-hopf-technique
+  term:
+    en: Wiener-Hopf technique
+    vi: kỹ thuật Wiener-Hopf
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/06-whop-technique
+  prerequisites: [wiener-hopf-factorization, fourier-transform]
+  mathlib: none
+- id: milne-problem
+  term:
+    en: Milne problem
+    vi: bài toán Milne
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/07-whop-milne
+  prerequisites: [wiener-hopf-operator, wiener-hopf-factorization]
+  mathlib: none
+- id: hopf-constant
+  term:
+    en: "Hopf's constant"
+    vi: hằng số Hopf
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/07-whop-milne
+  prerequisites: [milne-problem]
+  mathlib: none
+- id: finite-section-method
+  term:
+    en: finite section method
+    vi: phương pháp cắt hữu hạn
+  forms:
+    en: []
+    vi: []
+  home: N24/09-wiener-hopf/08-whop-finite-section
+  prerequisites: [krein-theorem-half-line, fredholm-index]
+  mathlib: none
 # N24 Integral Equations, Chapter 10
 - id: toeplitz-determinant
   term:
