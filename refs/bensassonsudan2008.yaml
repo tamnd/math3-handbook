@@ -1,0 +1,12 @@
+key: bensassonsudan2008
+type: article
+authors: [Eli Ben-Sasson, Madhu Sudan]
+title: "Short PCPs with polylog query complexity"
+journal: SIAM Journal on Computing
+volume: 38
+number: 2
+year: 2008
+pages: 551-607
+doi: 10.1137/050646445
+open: false
+note: Builds proofs for the satisfiability of circuits of size n that have length n times a polylogarithmic factor and are checked with a polylogarithmic number of queries.
