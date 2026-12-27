@@ -19,7 +19,7 @@ for _n in (1, 2, 3):
 assert abs(sum(k(_n, 1.5) for _n in range(1, 25)) - math.exp(1.5)) < 1e-12
 
 ALT = ("Four graphs over the difference t minus s from 0 to 1.6. The first kernel is the horizontal line at the height 1. "
-       "The second is the straight line through the origin with the slope 1. The third is half of the square, below both. "
+       "The second is the straight line through the origin with the slope 1. The third is half of the square. It is below the second, and it crosses the first at about 1.41. "
        "The dashed sum of all kernels starts at 1 and rises to about 4.95.")
 
 

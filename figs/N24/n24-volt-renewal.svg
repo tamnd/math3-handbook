@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.82pt" height="165.17pt" viewBox="0 0 291.82 165.17">
-<!-- figure n24-volt-renewal from figs/N24/n24-volt-renewal.py, function renewal; no label -->
-<metadata id="m3-figure">{"name": "n24-volt-renewal", "source": "figs/N24/n24-volt-renewal.py", "function": "renewal", "labels": [], "sha256": "17b47cd93f5fb972d00050e7c0f1f994a21c83884c3b27e0f6012596ed85f3b7", "alt": "Three curves for times from 0 to 12 and a dashed line at the height 1/2. For n = 1 the function is the constant one half. For n = 2 it rises from 0 to one half without a wave. For n = 12 it is almost 0 at first, has a peak of about 0.7 near the time 2, and then goes around the line one half in waves that become smaller."}</metadata>
+<!-- figure n24-volt-renewal from figs/N24/n24-volt-renewal.py, function renewal; fig:volt-renewal -->
+<metadata id="m3-figure">{"name": "n24-volt-renewal", "source": "figs/N24/n24-volt-renewal.py", "function": "renewal", "labels": ["fig:volt-renewal"], "sha256": "8687cb30c8d4ba4c3f4a26e8a537c1c607c8490f8a094048aa01410cdea89e3e", "alt": "Three graphs for times from 0 to 12. For n = 1 the graph is the dashed horizontal line at the height one half. For n = 2 it rises from 0 to one half without a wave. For n = 12 it is almost 0 at first, has a peak of about 0.7 near the time 2, and then goes around the line one half in waves that become smaller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

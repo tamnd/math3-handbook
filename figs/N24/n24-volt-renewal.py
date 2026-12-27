@@ -32,7 +32,7 @@ for _n in (1, 2, 12):
         assert abs(h(_n, _t) - f(_n, _t) - simpson(lambda s: f(_n, _t - s) * h(_n, s), _t)) < 1e-6
     assert abs(h(_n, 40) - 0.5) < 1e-3
 
-ALT = ("Three curves for times from 0 to 12 and a dashed line at the height 1/2. For n = 1 the function is the constant one "
+ALT = ("Three graphs for times from 0 to 12. For n = 1 the graph is the dashed horizontal line at the height one "
        "half. For n = 2 it rises from 0 to one half without a wave. For n = 12 it is almost 0 at first, has a peak of about "
        "0.7 near the time 2, and then goes around the line one half in waves that become smaller.")
 

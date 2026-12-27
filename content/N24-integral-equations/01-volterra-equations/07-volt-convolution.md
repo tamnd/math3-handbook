@@ -9,7 +9,7 @@ $$ (a * b)(t) = \int_0^t a(t - s) \, b(s) \, ds . $$ {#eq:volt-convolution}
 If we extend $a$ and $b$ by 0 to $t < 0$, this is the convolution of N6. For $t < T$ it needs the values on $(0, T)$ only. So @prop:fub-convolution-l1 shows that the integral exists for almost every $t$ and that $a * b \in L^1_{\mathrm{loc}}$. The product is commutative and associative.
 
 ::: definition def:volt-laplace (Laplace transform) {lean="none: Mathlib has no Laplace transform on a half-line as a function of a complex number"}
-Let $c \in \mathbb{R}$, and let $e^{-ct} a(t)$ be integrable on $(0, \infty)$. The [[laplace-transform]] of $a$ is
+Let $c \in \mathbb{R}$, and let $e^{-ct} a(t)$ be integrable on $(0, \infty)$. The *Laplace transform* of $a$ is
 $$ \hat a(z) = \int_0^\infty e^{-zt} \, a(t) \, dt , \qquad \operatorname{Re} z \ge c . $$ {#eq:volt-laplace}
 :::
 

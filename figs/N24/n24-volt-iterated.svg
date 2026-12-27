@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.59pt" height="165.17pt" viewBox="0 0 267.59 165.17">
-<!-- figure n24-volt-iterated from figs/N24/n24-volt-iterated.py, function iterated; no label -->
-<metadata id="m3-figure">{"name": "n24-volt-iterated", "source": "figs/N24/n24-volt-iterated.py", "function": "iterated", "labels": [], "sha256": "fdadcfa3661ee3b247ed671c87cd5c4a72050b10d7502ebb9da5c428047a5aaa", "alt": "Four graphs over the difference t minus s from 0 to 1.6. The first kernel is the horizontal line at the height 1. The second is the straight line through the origin with the slope 1. The third is half of the square, below both. The dashed sum of all kernels starts at 1 and rises to about 4.95."}</metadata>
+<!-- figure n24-volt-iterated from figs/N24/n24-volt-iterated.py, function iterated; fig:volt-iterated -->
+<metadata id="m3-figure">{"name": "n24-volt-iterated", "source": "figs/N24/n24-volt-iterated.py", "function": "iterated", "labels": ["fig:volt-iterated"], "sha256": "c279bdfe22376ba46e019a296020c31caa9ca7e90d1786c3ff3787c69c07ee2e", "alt": "Four graphs over the difference t minus s from 0 to 1.6. The first kernel is the horizontal line at the height 1. The second is the straight line through the origin with the slope 1. The third is half of the square. It is below the second, and it crosses the first at about 1.41. The dashed sum of all kernels starts at 1 and rises to about 4.95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -45,7 +45,7 @@ ALT = ("Two panels with the same part of the complex plane and a curve that is s
 @figure("n24-volt-half-plane", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
 def half_plane(left, right):
     for p, c in ((left, 4), (right, 16)):
-        p.axes(-4.4, 3.4, -3.1, 3.1, xlabel="", ylabel="", xticks=[-2, 1], yticks=[], over=0.0)
+        p.axes(-4.4, 3.4, -3.1, 3.1, xlabel="", ylabel="", xticks=[-2], yticks=[], over=0.0)
         piece = []
         for q in [0j] + curve(c) + [0j, complex(9, 9)]:
             if -4.4 < q.real < 3.4 and abs(q.imag) < 3.1:
@@ -54,4 +54,5 @@ def half_plane(left, right):
                 p.polyline(piece, color="series1" if c == 4 else "series2", width=1.2)
                 piece = []
         p.point((1, 0), color="ink", r=1.8)
+        p.label((1, -0.35), "1", pos="below right", size="footnotesize", gap=2)
         p.caption = f"$c = {c}$"
