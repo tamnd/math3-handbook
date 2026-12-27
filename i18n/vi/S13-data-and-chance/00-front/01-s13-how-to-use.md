@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S13-data-and-chance/00-front/01-s13-how-to-use.md
-source_hash: "f8b04969"
+source_hash: "567ef35c"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,8 +43,6 @@ Chương nào cũng có cùng các phần, để bạn luôn biết mình đang 
 9. Tóm tắt của chương.
 10. Bài tập theo một chiếc thang ba bậc. Một sao (★) là dùng trực tiếp một mục. Hai sao (★★) cần chọn cách làm. Ba sao (★★★) cần một ý tưởng. Mọi bài tập đều có đáp số hoặc lời giải đầy đủ ở cuối chương.
 11. “Cùng trao đổi”: những câu hỏi để bàn với một người bạn hoặc một nhóm, một ý để giải thích cho người khác, và một dự án nhỏ để trình bày cho mọi người.
-
-Một số chương còn có một khung tên là “Máy tính đã kiểm tra điều này”. Khung đó cho thấy một quy tắc của cuốn sách đã được kiểm tra bằng một chương trình máy tính chuyên kiểm tra chứng minh. Bạn không cần đọc chương trình. Khung đó cho bạn biết lý lẽ trong bài là đầy đủ.
 
 ## Đọc với bút chì, đồng xu và xúc xắc
 

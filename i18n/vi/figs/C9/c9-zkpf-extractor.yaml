@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-zkpf-extractor.py in Vietnamese.
+'$\text{challenges}$': '$\text{câu thách đấu}$'
+'$\text{coins}$': '$\text{lựa chọn ngẫu nhiên}$'
+alt:
+  c9-zkpf-extractor: "Hình bên trái: một cây. Một bên chứng minh gửi a = 360; từ cùng một trạng thái, bên chứng minh trả lời câu thách đấu 5 bằng 692 và câu thách đấu 9 bằng 165, và hai câu trả lời cho khóa 123. Hình bên phải: một lưới gồm 16 hàng và 8 cột, các ô được chấp nhận được tô đặc. Năm hàng được tô đầy, không có hàng nào rỗng, và mỗi hàng còn lại có từ 1 đến 6 ô được tô."

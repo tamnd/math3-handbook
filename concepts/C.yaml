@@ -5547,7 +5547,7 @@
 - id: cramer-shoup-cryptosystem
   term:
     en: Cramer-Shoup cryptosystem
-    vi: hệ mã Cramer-Shoup
+    vi: hệ mật Cramer-Shoup
   forms:
     en: [scheme of Cramer and Shoup]
   home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
@@ -5566,12 +5566,13 @@
     vi: mô hình nhóm tổng quát
   forms:
     en: [generic algorithm, generic algorithms]
+    vi: [thuật toán tổng quát, các thuật toán tổng quát]
   home: C9/06-discrete-logarithms/06-dlgc-generic
   prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
 - id: index-calculus
   term:
     en: index calculus
-    vi: phép tính chỉ số
+    vi: phương pháp tính chỉ số
   forms:
     en: [index calculus method]
   home: C9/06-discrete-logarithms/07-dlgc-index-calculus

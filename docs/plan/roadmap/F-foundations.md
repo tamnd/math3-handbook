@@ -341,7 +341,7 @@ level: graduate
 prereqs: [F3, F5, F7]
 pages: 450
 msc: [03F]
-status: planned
+status: writing
 ```
 
 **Why read it.** Gödel showed that arithmetic cannot prove its own consistency; Gentzen then measured exactly what it lacks, an induction up to the ordinal $\varepsilon_0$. Proof theory turns proofs into objects you can transform and measure, and from that finds the true strength of a theory, the functions it can prove total, and the bounds hidden in its proofs. It opens F20 and F22.
