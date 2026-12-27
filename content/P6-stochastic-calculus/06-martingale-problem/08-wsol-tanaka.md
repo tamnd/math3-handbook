@@ -2,7 +2,7 @@
 title: "Tanaka's example"
 ---
 
-We return to the equation of Section 6.1 with the tools of this chapter. It separates the notions of Sections 6.2 and 6.3: a weak solution exists and its law is unique, but two solutions on one space with one Brownian motion can differ. By @thm:wsol-yamada-watanabe, pathwise uniqueness must then fail, and here it fails in the simplest way.
+We return to the equation of Section 6.1 with the tools of this chapter. It separates the notions of Sections 6.2 and 6.3: a weak solution exists and its law is unique, but two solutions on one space with one Brownian motion can differ. Pathwise uniqueness fails, and here it fails in the simplest way.
 
 ::: proposition prop:wsol-tanaka (Tanaka's equation)
 For the equation $dX_t = \operatorname{sgn}(X_t) \, dB_t$ with $X_0 = 0$ of @eq:wsol-tanaka:
@@ -21,7 +21,7 @@ $$ \int_0^t \operatorname{sgn}(-X_s) \, dB_s = -X_t - 2 \int_0^t \mathbf{1}_{\{X
 The last integral is a continuous local martingale with the bracket $\int_0^t \mathbf{1}_{\{X_s = 0\}} \, ds$. By Part 2, $X_s$ is normal with the variance $s$, so $\mathbb{P}(X_s = 0) = 0$ for $s > 0$, and by @thm:fub-fubini the bracket has mean $0$. So the bracket is $0$, and the integral is $0$ by @cor:qvs-bracket-zero. Hence $-X_t = \int_0^t \operatorname{sgn}(-X_s) \, dB_s$, and $(-X, B)$ is a solution on the same space with the same Brownian motion. Since $\mathbb{P}(X_1 = 0) = 0$, the two solutions differ, and pathwise uniqueness fails.
 :::
 
-So uniqueness in law does not imply pathwise uniqueness, and the step of @thm:wsol-yamada-watanabe from pathwise uniqueness to uniqueness in law cannot be reversed. On the grid the reflection is visible. For the path of @ex:wsol-tanaka-path, the left sums of $\operatorname{sgn}(X) \, dX$ and of $\operatorname{sgn}(-X) \, d(-X)$ agree at every step with $X_{t_k} \ne 0$. At the first step $X_0 = 0$, where both signs are $-1$, the steps are $-X_h$ and $X_h$. So the two grid paths of $B$ differ by the constant $2 X_h = 0.0474$ after the first step, and this gap tends to $0$ with the step. @fig:wsol-reflection shows both pictures.
+So uniqueness in law does not imply pathwise uniqueness, and the step of @thm:wsol-yamada-watanabe from pathwise uniqueness to uniqueness in law cannot be reversed. On the grid the reflection is visible. For the path of @ex:wsol-tanaka-path, the left sums of $\operatorname{sgn}(X) \, dX$ and of $\operatorname{sgn}(-X) \, d(-X)$ agree at every step with $X_{t_k} \ne 0$. At the first step $X_0 = 0$, where both signs are $-1$, the steps are $-X_h$ and $X_h$. So the two grid paths of $B$ differ by the constant $2 X_h = 0.0474$ after the first step, and this gap tends to $0$ with the step. @fig:wsol-reflection shows both pairs of paths.
 
 ::: figure fig:wsol-reflection {fig=p6-wsol-reflection width=0.95 panels=2}
 (a) The path $X$ of @ex:wsol-tanaka-path (solid) and its reflection $-X$ (dashed). (b) The left sums of $\operatorname{sgn}(X) \, dX$ (solid) and of $\operatorname{sgn}(-X) \, d(-X)$ (dashed). They differ only through the first step, by $2 X_h = 0.0474$. In the limit both solutions have the same Brownian motion $B$.

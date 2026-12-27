@@ -1,12 +1,12 @@
 ---
 title: Ví dụ Tanaka
 source: content/P6-stochastic-calculus/06-martingale-problem/08-wsol-tanaka.md
-source_hash: "015e6a53"
+source_hash: "5f6ab2be"
 translator: agent
 reviewed_by: ""
 ---
 
-Ta trở lại phương trình của Mục 6.1 với các công cụ của chương này. Nó tách các khái niệm của các Mục 6.2 và 6.3: có một nghiệm yếu và phân phối của nó là duy nhất, nhưng hai nghiệm trên cùng một không gian với cùng một chuyển động Brown có thể khác nhau. Theo @thm:wsol-yamada-watanabe, khi đó tính duy nhất theo quỹ đạo phải không đúng, và ở đây nó không đúng theo cách đơn giản nhất.
+Ta trở lại phương trình của Mục 6.1 với các công cụ của chương này. Nó tách các khái niệm của các Mục 6.2 và 6.3: có một nghiệm yếu và phân phối của nó là duy nhất, nhưng hai nghiệm trên cùng một không gian với cùng một chuyển động Brown có thể khác nhau. Tính duy nhất theo quỹ đạo không đúng, và ở đây nó không đúng theo cách đơn giản nhất.
 
 ::: proposition prop:wsol-tanaka (Phương trình Tanaka)
 Với phương trình $dX_t = \operatorname{sgn}(X_t) \, dB_t$ có $X_0 = 0$ của @eq:wsol-tanaka:
@@ -25,7 +25,7 @@ $$ \int_0^t \operatorname{sgn}(-X_s) \, dB_s = -X_t - 2 \int_0^t \mathbf{1}_{\{X
 Tích phân cuối cùng là một martingale địa phương liên tục với móc $\int_0^t \mathbf{1}_{\{X_s = 0\}} \, ds$. Theo Phần 2, $X_s$ có phân phối chuẩn với phương sai $s$, nên $\mathbb{P}(X_s = 0) = 0$ với $s > 0$, và theo @thm:fub-fubini, móc có trung bình $0$. Vậy móc bằng $0$, và tích phân bằng $0$ theo @cor:qvs-bracket-zero. Do đó $-X_t = \int_0^t \operatorname{sgn}(-X_s) \, dB_s$, và $(-X, B)$ là một nghiệm trên cùng một không gian với cùng một chuyển động Brown. Vì $\mathbb{P}(X_1 = 0) = 0$, hai nghiệm này khác nhau, và không có tính duy nhất theo quỹ đạo.
 :::
 
-Vậy tính duy nhất theo phân phối không kéo theo tính duy nhất theo quỹ đạo, và không thể đảo ngược bước của @thm:wsol-yamada-watanabe đi từ tính duy nhất theo quỹ đạo đến tính duy nhất theo phân phối. Trên lưới, ta nhìn thấy được phép phản xạ. Với quỹ đạo của @ex:wsol-tanaka-path, các tổng trái của $\operatorname{sgn}(X) \, dX$ và của $\operatorname{sgn}(-X) \, d(-X)$ trùng nhau ở mọi bước có $X_{t_k} \ne 0$. Ở bước đầu tiên $X_0 = 0$, nơi cả hai dấu đều là $-1$, các bước là $-X_h$ và $X_h$. Vậy hai quỹ đạo của $B$ trên lưới lệch nhau một hằng số $2 X_h = 0.0474$ sau bước đầu tiên, và khoảng lệch này dần tới $0$ cùng với bước lưới. @fig:wsol-reflection cho thấy cả hai hình.
+Vậy tính duy nhất theo phân phối không kéo theo tính duy nhất theo quỹ đạo, và không thể đảo ngược bước của @thm:wsol-yamada-watanabe đi từ tính duy nhất theo quỹ đạo đến tính duy nhất theo phân phối. Trên lưới, ta nhìn thấy được phép phản xạ. Với quỹ đạo của @ex:wsol-tanaka-path, các tổng trái của $\operatorname{sgn}(X) \, dX$ và của $\operatorname{sgn}(-X) \, d(-X)$ trùng nhau ở mọi bước có $X_{t_k} \ne 0$. Ở bước đầu tiên $X_0 = 0$, nơi cả hai dấu đều là $-1$, các bước là $-X_h$ và $X_h$. Vậy hai quỹ đạo của $B$ trên lưới lệch nhau một hằng số $2 X_h = 0.0474$ sau bước đầu tiên, và khoảng lệch này dần tới $0$ cùng với bước lưới. @fig:wsol-reflection cho thấy cả hai cặp quỹ đạo.
 
 ::: figure fig:wsol-reflection {fig=p6-wsol-reflection width=0.95 panels=2}
 (a) Quỹ đạo $X$ của @ex:wsol-tanaka-path (nét liền) và ảnh phản xạ $-X$ của nó (nét đứt). (b) Các tổng trái của $\operatorname{sgn}(X) \, dX$ (nét liền) và của $\operatorname{sgn}(-X) \, d(-X)$ (nét đứt). Chúng chỉ khác nhau do bước đầu tiên, với độ lệch $2 X_h = 0.0474$. Trong giới hạn, cả hai nghiệm có cùng một chuyển động Brown $B$.

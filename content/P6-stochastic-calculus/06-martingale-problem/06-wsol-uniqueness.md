@@ -18,7 +18,7 @@ The last integrand is $-\partial_t u_f + \mathcal{L} u_f = 0$. The stochastic in
 
 Let $\mathbb{P}'$ be a second solution, and let $0 \le t_1 < \dots < t_n$ and $f_1, \dots, f_n \in C_c^\infty$. By @eq:wsol-conditional with $s = t_{n-1}$,
 $$ \mathbb{E}^{\mathbb{P}} \prod_{k=1}^n f_k(X_{t_k}) = \mathbb{E}^{\mathbb{P}} \Bigl[ \prod_{k=1}^{n-1} f_k(X_{t_k}) \; u_{f_n}(t_n - t_{n-1}, X_{t_{n-1}}) \Bigr] , $$
-and the same for $\mathbb{P}'$. The function inside is bounded and continuous in $(X_{t_1}, \dots, X_{t_{n-1}})$. So if the laws of this vector under $\mathbb{P}$ and $\mathbb{P}'$ agree, the two sides agree for $\mathbb{P}$ and $\mathbb{P}'$. For $n = 1$ both sides are $u_{f_1}(t_1, x)$. The indicator of a product of open boxes is an increasing limit of products $f_1(y_1) \cdots f_n(y_n)$ with $f_k \in C_c^\infty$, and these boxes form a π-system that generates the Borel sets of $(\mathbb{R}^d)^n$. So by induction on $n$ and @thm:salg-pi-lambda, $\mathbb{P}$ and $\mathbb{P}'$ have the same finite-dimensional laws. These generate $\mathcal{C}$, so $\mathbb{P} = \mathbb{P}'$.
+and the same for $\mathbb{P}'$. The function inside is bounded and continuous in $(X_{t_1}, \dots, X_{t_{n-1}})$. So if the laws of this vector under $\mathbb{P}$ and $\mathbb{P}'$ agree, the two sides agree for $\mathbb{P}$ and $\mathbb{P}'$. For $n = 1$ both sides are $u_{f_1}(t_1, x)$. The indicator of a product of open boxes is an increasing limit of products $f_1(y_1) \cdots f_n(y_n)$ with $f_k \in C_c^\infty$, and these boxes form a π-system that generates the Borel sets of $(\mathbb{R}^d)^n$. So by induction on $n$ and @thm:salg-pi-lambda, $\mathbb{P}$ and $\mathbb{P}'$ have the same finite-dimensional laws. The finite-dimensional laws determine a law on $\mathcal{C}$, since the cylinder sets form a π-system that generates $\mathcal{C}$, so $\mathbb{P} = \mathbb{P}'$.
 :::
 
 ::: example ex:wsol-ou-backward (The Ornstein-Uhlenbeck process)
@@ -30,7 +30,7 @@ since $s_t s_t' = \frac12 e^{-2t}$. Although $s_t'$ is not defined at $t = 0$, t
 :::
 
 ::: figure fig:wsol-marginals {fig=p6-wsol-marginals width=0.95}
-The densities of $X_t$ for the Ornstein-Uhlenbeck process from $1$ of @ex:wsol-ou-backward, at $t = 0.1$, $0.3$, $1$ and $3$, and the stationary density of $N(0, \frac12)$ (dashed). The peak falls from $1.32$ at $t = 0.1$ to near $1/\sqrt\pi = 0.564$, and the centre $e^{-t}$ moves to $0$.
+The densities of $X_t$ for the Ornstein-Uhlenbeck process from $1$ of @ex:wsol-ou-backward, at $t = 0.1$, $0.3$, $1$ and $3$, and the stationary density of $N(0, \frac12)$ (dashed). The peak falls from $1.33$ at $t = 0.1$ to near $1/\sqrt\pi = 0.564$, and the centre $e^{-t}$ moves to $0$.
 :::
 
 For smooth coefficients the backward equation can be solved by the theory of parabolic equations [@stroockvaradhan1979, Chapter 3], and then @thm:wsol-uniqueness applies. For merely measurable coefficients no classical solution is available, and estimates of $u$ in $L^p$ take its place. This is the content of the following theorem, which we state without proof.

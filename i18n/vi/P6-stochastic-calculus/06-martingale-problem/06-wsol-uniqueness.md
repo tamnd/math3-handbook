@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất
 source: content/P6-stochastic-calculus/06-martingale-problem/06-wsol-uniqueness.md
-source_hash: "023e0770"
+source_hash: "ce957ae0"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Hàm dưới dấu tích phân cuối cùng là $-\partial_t u_f + \mathcal{L} u
 
 Cho $\mathbb{P}'$ là một nghiệm thứ hai, và cho $0 \le t_1 < \dots < t_n$ và $f_1, \dots, f_n \in C_c^\infty$. Theo @eq:wsol-conditional với $s = t_{n-1}$,
 $$ \mathbb{E}^{\mathbb{P}} \prod_{k=1}^n f_k(X_{t_k}) = \mathbb{E}^{\mathbb{P}} \Bigl[ \prod_{k=1}^{n-1} f_k(X_{t_k}) \; u_{f_n}(t_n - t_{n-1}, X_{t_{n-1}}) \Bigr] , $$
-và điều tương tự đúng với $\mathbb{P}'$. Hàm ở bên trong bị chặn và liên tục theo $(X_{t_1}, \dots, X_{t_{n-1}})$. Vậy nếu các phân phối của vectơ này dưới $\mathbb{P}$ và dưới $\mathbb{P}'$ trùng nhau, thì các giá trị của hai vế dưới $\mathbb{P}$ và dưới $\mathbb{P}'$ cũng trùng nhau. Với $n = 1$, cả hai vế là $u_{f_1}(t_1, x)$. Hàm chỉ tiêu của một tích các hộp mở là giới hạn tăng của các tích $f_1(y_1) \cdots f_n(y_n)$ với $f_k \in C_c^\infty$, và các hộp này lập thành một π-hệ sinh ra các tập Borel của $(\mathbb{R}^d)^n$. Vậy theo quy nạp theo $n$ và @thm:salg-pi-lambda, $\mathbb{P}$ và $\mathbb{P}'$ có cùng các phân phối hữu hạn chiều. Các phân phối này xác định phân phối trên $\mathcal{C}$, nên $\mathbb{P} = \mathbb{P}'$.
+và điều tương tự đúng với $\mathbb{P}'$. Hàm ở bên trong bị chặn và liên tục theo $(X_{t_1}, \dots, X_{t_{n-1}})$. Vậy nếu các phân phối của vectơ này dưới $\mathbb{P}$ và dưới $\mathbb{P}'$ trùng nhau, thì các giá trị của hai vế dưới $\mathbb{P}$ và dưới $\mathbb{P}'$ cũng trùng nhau. Với $n = 1$, cả hai vế là $u_{f_1}(t_1, x)$. Hàm chỉ tiêu của một tích các hộp mở là giới hạn tăng của các tích $f_1(y_1) \cdots f_n(y_n)$ với $f_k \in C_c^\infty$, và các hộp này lập thành một π-hệ sinh ra các tập Borel của $(\mathbb{R}^d)^n$. Vậy theo quy nạp theo $n$ và @thm:salg-pi-lambda, $\mathbb{P}$ và $\mathbb{P}'$ có cùng các phân phối hữu hạn chiều. Các phân phối hữu hạn chiều xác định phân phối trên $\mathcal{C}$, vì các tập trụ tạo thành một π-hệ sinh ra $\mathcal{C}$, nên $\mathbb{P} = \mathbb{P}'$.
 :::
 
 ::: example ex:wsol-ou-backward (Quá trình Ornstein-Uhlenbeck)
@@ -34,7 +34,7 @@ vì $s_t s_t' = \frac12 e^{-2t}$. Dù $s_t'$ không xác định tại $t = 0$, 
 :::
 
 ::: figure fig:wsol-marginals {fig=p6-wsol-marginals width=0.95}
-Các hàm mật độ của $X_t$ với quá trình Ornstein-Uhlenbeck xuất phát từ $1$ của @ex:wsol-ou-backward, tại $t = 0.1$, $0.3$, $1$ và $3$, và mật độ dừng của $N(0, \frac12)$ (nét đứt). Đỉnh hạ từ $1.32$ tại $t = 0.1$ xuống gần $1/\sqrt\pi = 0.564$, và tâm $e^{-t}$ di chuyển về $0$.
+Các hàm mật độ của $X_t$ với quá trình Ornstein-Uhlenbeck xuất phát từ $1$ của @ex:wsol-ou-backward, tại $t = 0.1$, $0.3$, $1$ và $3$, và mật độ dừng của $N(0, \frac12)$ (nét đứt). Đỉnh hạ từ $1.33$ tại $t = 0.1$ xuống gần $1/\sqrt\pi = 0.564$, và tâm $e^{-t}$ di chuyển về $0$.
 :::
 
 Với các hệ số trơn, có thể giải phương trình lùi bằng lý thuyết phương trình parabolic [@stroockvaradhan1979, Chapter 3], và khi đó @thm:wsol-uniqueness áp dụng được. Với các hệ số chỉ đo được, không có sẵn nghiệm cổ điển nào, và các ước lượng của $u$ trong $L^p$ thay thế cho nó. Đây là nội dung của định lý sau, được phát biểu ở đây mà không chứng minh.

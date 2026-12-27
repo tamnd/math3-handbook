@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/06-martingale-problem/solutions.md
-source_hash: "6b4e1b95"
+source_hash: "a4ff8cd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wsol-existence
-1. Hai lần. Phiếm hàm $\Phi$ liên tục trên $C^d$ chỉ khi $\mathcal{L} f$ liên tục, và sai số $\mathcal{L} f(X^h_{\eta(r)}) - \mathcal{L} f(X^h_r)$ nhỏ chỉ nhờ tính liên tục đều của $a$ và $b$ trên các tập compact.
+1. Hai lần. Phiếm hàm $\Phi$ liên tục trên $C^d$ chỉ khi $\mathcal{L} f$ liên tục, và sai số $\mathcal{L}^h_r - \mathcal{L} f(X^h_r)$ nhỏ chỉ nhờ tính liên tục đều của $a$ và $b$ trên các tập compact.
 2. @thm:bmc-kolmogorov-chentsov cần một lũy thừa của $t - s$ lớn hơn $1$. Quá trình Poisson bù $N_t - t$ cũng có $\mathbb{E} \lvert (N_t - t) - (N_s - s) \rvert^2 = t - s$, và các quỹ đạo của nó có bước nhảy.
 :::
 
@@ -75,7 +75,7 @@ Cho $f_R \in C_c^\infty$ trùng với $y$ trên $[-R, R]$, và cho $\tau_R$ là 
 :::
 
 ::: solution exr:wsol-time-change
-$M = X - x$ là một martingale địa phương liên tục với $\langle M \rangle_t = \int_0^t \sigma(X_s)^2 \, ds \ge c^2 t$, nên $\langle M \rangle_\infty = \infty$, và @thm:bdg-dds cho $M_t = W_{\langle M \rangle_t}$. Móc $A = \langle M \rangle$ tăng ngặt với $A'(t) = \sigma(x + W_{A_t})^2$, nên hàm ngược $T$ của nó có $T'(u) = \sigma(x + W_u)^{-2}$; hàm $T$ này là đồng hồ. Do đó $T = \int \sigma(x + W)^{-2} \, dr$, một phiếm hàm Borel của $W$, và $X_t = x + W_{T^{-1}(t)}$ là một phiếm hàm Borel $G(W)$. Vì $W$ có phân phối $\mathbb{W}$ với mọi nghiệm, phân phối của $X$ là ảnh của $\mathbb{W}$ qua $G$.
+$M = X - x$ là một martingale địa phương liên tục với $\langle M \rangle_t = \int_0^t \sigma(X_s)^2 \, ds \ge c^2 t$, nên $\langle M \rangle_\infty = \infty$, và @thm:bdg-dds cho $M_t = W_{\langle M \rangle_t}$. Móc $A = \langle M \rangle$ tăng ngặt, có $A'(t) = \sigma(x + W_{A_t})^2$ với hầu hết mọi $t$, nên hàm ngược $T$ của nó có $T'(u) = \sigma(x + W_u)^{-2}$ với hầu hết mọi $u$; hàm $T$ này là đồng hồ. Do đó $T = \int \sigma(x + W)^{-2} \, dr$, một phiếm hàm Borel của $W$, và $X_t = x + W_{T^{-1}(t)}$ là một phiếm hàm Borel $G(W)$. Vì $W$ có phân phối $\mathbb{W}$ với mọi nghiệm, phân phối của $X$ là ảnh của $\mathbb{W}$ qua $G$.
 :::
 
 ::: solution exr:wsol-kolmogorov-tightness
@@ -109,7 +109,7 @@ Cho $\varphi_R(y) = \varphi(y / R)$ với $\varphi \in C_c^\infty$, $0 \le \varp
 :::
 
 ::: solution exr:wsol-power
-Hàm dưới dấu tích phân tại $0$ là $\lvert 0 \rvert^\alpha = 0$, nên $X = 0$ là một nghiệm. $\mathbb{E} \lvert W_r \rvert^{-2\alpha} = r^{-\alpha} \mathbb{E} \lvert Z \rvert^{-2\alpha}$, hữu hạn vì $2\alpha < 1$, và khả tích theo $r$ gần $0$ vì $\alpha < 1$. Vậy $\mathbb{E} T_u < \infty$. Hàm dưới dấu tích phân dương ở ngoài tập không điểm của $W$, một tập có độ đo Lebesgue bằng không, nên $T$ tăng ngặt và liên tục tuyệt đối, và $T_u \to \infty$ vì tổng thời gian $W$ ở trong $[-1, 1]$ là vô hạn. Với $A = T^{-1}$, ta được $A_t = \int_0^t \lvert W_{A_s} \rvert^{2\alpha} \, ds$. Mỗi $A_t$ là một thời điểm dừng của $(\mathcal{F}^W_u)$, vì $\{A_t \le u\} = \{T_u \ge t\}$. Đặt $\mathcal{G}_t = \mathcal{F}^W_{A_t}$; vì $A$ liên tục và tăng, $(\mathcal{G}_t)$ thỏa mãn các điều kiện thông thường giống như $(\mathcal{F}^W_u)$. Cho $s < t$, $n \in \mathbb{N}$ và $G \in \mathcal{G}_s$. Tập $G \cap \{A_s \le n\}$ thuộc $\mathcal{F}^W_{A_s \wedge n}$, và trên $\{A_s > n\}$ cả $A_s \wedge n$ và $A_t \wedge n$ đều bằng $n$. Vậy @thm:ctm-optional-stopping, áp dụng cho các thời điểm bị chặn $A_s \wedge n \le A_t \wedge n$, cho thấy $W_{A_t \wedge n}$ và $W_{A_t \wedge n}^2 - A_t \wedge n$ là các martingale đối với $(\mathcal{G}_t)$. Với các thời điểm dừng $\rho_n = \inf\{t : A_t \ge n\}$ của $(\mathcal{G}_t)$, ta có $A_{t \wedge \rho_n} = A_t \wedge n$ và $\rho_n \to \infty$. Vậy $X = W_A$ là một martingale địa phương liên tục đối với $(\mathcal{G}_t)$ với $\langle X \rangle_t = A_t = \int_0^t \lvert X_s \rvert^{2\alpha} \, ds$. Tập $\{t : X_t = 0\}$ có độ đo $\int \mathbf{1}_{\{W_u = 0\}} \, dT_u = 0$. Vậy $B = \int \lvert X \rvert^{-\alpha} \, dX$ có móc $t$, là một chuyển động Brown, và $X = \int \lvert X \rvert^\alpha \, dB$. Nghiệm $X$ này khác $0$, nên có hai phân phối.
+Hàm dưới dấu tích phân tại $0$ là $\lvert 0 \rvert^\alpha = 0$, nên $X = 0$ là một nghiệm. $\mathbb{E} \lvert W_r \rvert^{-2\alpha} = r^{-\alpha} \mathbb{E} \lvert Z \rvert^{-2\alpha}$, hữu hạn vì $2\alpha < 1$, và khả tích theo $r$ gần $0$ vì $\alpha < 1$. Vậy $\mathbb{E} T_u < \infty$. Hàm dưới dấu tích phân dương ở ngoài tập không điểm của $W$, một tập có độ đo Lebesgue bằng không, nên $T$ tăng ngặt và liên tục tuyệt đối, và $T_u \to \infty$ vì tổng thời gian $W$ ở trong $[-1, 1]$ là vô hạn. Với $A = T^{-1}$, ta được $A_t = \int_0^t \lvert W_{A_s} \rvert^{2\alpha} \, ds$. Mỗi $A_t$ là một thời điểm dừng của $(\mathcal{F}^W_u)$, vì $\{A_t \le u\} = \{T_u \ge t\}$. Đặt $\mathcal{G}_t = \mathcal{F}^W_{A_t}$; vì $A$ liên tục và tăng, $(\mathcal{G}_t)$ thỏa mãn các điều kiện thông thường, vì $(\mathcal{F}^W_u)$ thỏa mãn chúng. Cho $s < t$, $n \in \mathbb{N}$ và $G \in \mathcal{G}_s$. Tập $G \cap \{A_s \le n\}$ thuộc $\mathcal{F}^W_{A_s \wedge n}$, và trên $\{A_s > n\}$ cả $A_s \wedge n$ và $A_t \wedge n$ đều bằng $n$. Vậy @thm:ctm-optional-stopping, áp dụng cho các thời điểm bị chặn $A_s \wedge n \le A_t \wedge n$, cho thấy $W_{A_t \wedge n}$ và $W_{A_t \wedge n}^2 - A_t \wedge n$ là các martingale đối với $(\mathcal{G}_t)$. Với các thời điểm dừng $\rho_n = \inf\{t : A_t \ge n\}$ của $(\mathcal{G}_t)$, ta có $A_{t \wedge \rho_n} = A_t \wedge n$ và $\rho_n \to \infty$. Vậy $X = W_A$ là một martingale địa phương liên tục đối với $(\mathcal{G}_t)$ với $\langle X \rangle_t = A_t = \int_0^t \lvert X_s \rvert^{2\alpha} \, ds$. Tập $\{t : X_t = 0\}$ có độ đo $\int \mathbf{1}_{\{W_u = 0\}} \, dT_u = 0$. Vậy $B = \int \lvert X \rvert^{-\alpha} \, dX$ có móc $t$, là một chuyển động Brown, và $X = \int \lvert X \rvert^\alpha \, dB$. Nghiệm $X$ này khác $0$, nên có hai phân phối.
 :::
 
 ::: solution exr:wsol-cir-law
@@ -139,7 +139,7 @@ Sai số chuẩn của $\mathbb{E} X_1$ khoảng $0.0071$, nên thay đổi gi�
 :::
 
 ::: solution exr:wsol-peano-lean
-Với $t \ge 0$, $\sqrt{\lvert t^2/4 \rvert} = t/2$, đạo hàm của $t^2/4$. Hàm đồng nhất bằng không có đạo hàm là $0 = \sqrt{\lvert 0 \rvert}$. Hai hàm khác nhau tại $t = 2$. `ODE_solution_unique` cần một vế phải Lipschitz, và $\sqrt{\lvert x \rvert}$ không Lipschitz gần $0$: độ dốc $1/(2\sqrt x)$ của nó không bị chặn. Đây là trường hợp tất định của @ex:wsol-indicator và của @exr:wsol-power: một hệ số quá phẳng tại $0$ cho phép nghiệm ở lại $0$ hoặc rời khỏi đó.
+Với $t \ge 0$, $\sqrt{\lvert t^2/4 \rvert} = t/2$, đạo hàm của $t^2/4$. Hàm đồng nhất bằng không có đạo hàm là $0 = \sqrt{\lvert 0 \rvert}$. Hai hàm khác nhau tại $t = 2$. `ODE_solution_unique` cần một vế phải Lipschitz, và $\sqrt{\lvert x \rvert}$ không Lipschitz gần $0$: độ dốc $1/(2\sqrt x)$ của nó không bị chặn. Đây là trường hợp tất định của @ex:wsol-indicator và của @exr:wsol-power: một hệ số triệt tiêu tại $0$ nhưng không Lipschitz ở đó cho phép nghiệm ở lại $0$ hoặc rời khỏi đó.
 
 ```lean
 import Mathlib
