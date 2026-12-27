@@ -2,7 +2,7 @@
 title: Every curve over the complex numbers is a torus
 ---
 
-N5 proved that every pair $g_2, g_3$ with $g_2^3 - 27g_3^2 \neq 0$ comes from a lattice (@thm:ell-uniformization). This section applies it to any Weierstrass equation.
+Every pair $g_2, g_3$ with $g_2^3 - 27g_3^2 \neq 0$ comes from a lattice (@thm:ell-uniformization). N5 states this theorem, and G6, Section 10.6 proves it. This section applies it to any Weierstrass equation.
 
 ## The lattice form of a Weierstrass equation
 

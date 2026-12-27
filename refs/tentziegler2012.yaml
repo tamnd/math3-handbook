@@ -1,0 +1,12 @@
+key: tentziegler2012
+type: book
+authors: [Katrin Tent, Martin Ziegler]
+last_names: [Tent, Ziegler]
+title: A Course in Model Theory
+publisher: Cambridge University Press
+series: Lecture Notes in Logic
+year: 2012
+isbn: 978-0-521-76324-0
+doi: 10.1017/CBO9781139015417
+open: false
+note: A short graduate text from the basic notions to categoricity, Morley rank and stability. Section 8.4 treats elimination of imaginaries.

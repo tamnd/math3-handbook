@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cpty-radius.py in Vietnamese.
+'(a)~all rows on the curve': '(a)~mọi hàng nằm trên đường cong'
+'(b)~the third row is inside': '(b)~hàng thứ ba nằm bên trong'
+alt:
+  p5-cpty-radius: "Hai tam giác với các đầu ra 1, 2 và 3 ở các đỉnh. Trong mỗi tam giác, một cung đi từ cạnh dưới, vòng quanh một vòng tròn nhỏ, là tâm q*, rồi trở lại cạnh này. Các đoạn nét đứt nối tâm với các hàng. Hình bên trái: ba hàng nằm trên cung. Hình bên phải: hàng 1 và hàng 2 nằm trên cung, còn hàng 3 là một chấm nằm bên trong vòng tròn nhỏ."

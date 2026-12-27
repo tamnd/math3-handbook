@@ -14947,6 +14947,215 @@
   home: N24/02-fredholm-determinant/09-fdet-trace-class
   prerequisites: [regularized-determinant, trace-class-operator]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 4
+- id: tauberian-theorem
+  term:
+    en: Tauberian theorem
+    vi: định lý Tauber
+  forms:
+    en: [Tauberian theorems]
+    vi: [các định lý Tauber]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [abel-mean, cesaro-mean]
+  mathlib: none
+- id: slowly-decreasing-function
+  term:
+    en: slowly decreasing function
+    vi: hàm giảm chậm
+  forms:
+    en: [slowly decreasing functions]
+    vi: [các hàm giảm chậm]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: hardy-littlewood-tauberian-theorem
+  term:
+    en: Hardy-Littlewood Tauberian theorem
+    vi: định lý Tauber của Hardy-Littlewood
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/03-taub-karamata
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: wiener-division-lemma
+  term:
+    en: "Wiener's division lemma"
+    vi: bổ đề chia của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/04-taub-division
+  prerequisites: [fourier-transform, fejer-kernel]
+  mathlib: none
+- id: wiener-tauberian-theorem
+  term:
+    en: "Wiener's Tauberian theorem"
+    vi: định lý Tauber của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [tauberian-theorem, wiener-division-lemma]
+  mathlib: none
+- id: pitt-theorem
+  term:
+    en: "Pitt's theorem"
+    vi: định lý Pitt
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [wiener-tauberian-theorem, slowly-decreasing-function]
+  mathlib: none
+- id: wiener-ikehara-boundary
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/08-taub-ikehara
+  prerequisites: [pitt-theorem, riemann-lebesgue-lemma]
+- id: asymptotic-scale
+  term:
+    en: asymptotic scale
+    vi: thang tiệm cận
+  forms:
+    en: [asymptotic scales]
+    vi: [các thang tiệm cận]
+  home: N23/05-asymptotic-expansions/02-asxp-definition
+  prerequisites: [limit-point]
+  mathlib: none
+- id: asymptotic-expansion
+  term:
+    en: asymptotic expansion
+    vi: khai triển tiệm cận
+  forms:
+    en: [asymptotic expansions]
+    vi: [các khai triển tiệm cận]
+  home: N23/05-asymptotic-expansions/02-asxp-definition
+  prerequisites: [asymptotic-scale]
+  mathlib: none
+- id: borel-ritt-theorem
+  term:
+    en: Borel-Ritt theorem
+    vi: định lý Borel-Ritt
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/04-asxp-borel-ritt
+  prerequisites: [asymptotic-expansion, holomorphic-function]
+  mathlib: none
+- id: watson-lemma
+  term:
+    en: "Watson's lemma"
+    vi: bổ đề Watson
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/05-asxp-watson
+  prerequisites: [asymptotic-expansion, gamma-function]
+  mathlib: none
+- id: optimal-truncation
+  term:
+    en: optimal truncation
+    vi: ngắt tối ưu
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/08-asxp-stokes
+  prerequisites: [asymptotic-expansion]
+  mathlib: none
+- id: stokes-phenomenon
+  term:
+    en: Stokes phenomenon
+    vi: hiện tượng Stokes
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/08-asxp-stokes
+  prerequisites: [asymptotic-expansion, identity-theorem]
+# N24 Integral Equations, Chapter 3
+- id: singular-expansion-kernel
+  term:
+    en: singular value expansion of a kernel
+    vi: khai triển của một nhân theo giá trị kỳ dị
+  forms:
+    en: [singular value expansion, singular value expansions]
+    vi: [khai triển theo giá trị kỳ dị]
+  home: N24/03-hilbert-schmidt-kernels/02-hske-expansion
+  prerequisites: [singular-value, hilbert-schmidt-operator, integral-operator]
+  mathlib: none
+- id: best-degenerate-approximation
+  term:
+    en: best degenerate approximation
+    vi: xấp xỉ suy biến tốt nhất
+  forms:
+    en: [best degenerate approximations]
+    vi: [các xấp xỉ suy biến tốt nhất]
+  home: N24/03-hilbert-schmidt-kernels/03-hske-schmidt
+  prerequisites: [singular-expansion-kernel, degenerate-kernel]
+  mathlib: none
+- id: approximation-number
+  term:
+    en: approximation number
+    vi: số xấp xỉ
+  forms:
+    en: [approximation numbers, approximation number of an operator]
+    vi: [các số xấp xỉ, số xấp xỉ của một toán tử]
+  home: N24/03-hilbert-schmidt-kernels/03-hske-schmidt
+  prerequisites: [operator-norm, rank-of-map, compact-operator]
+  mathlib: none
+- id: weyl-multiplicative-inequality
+  term:
+    en: "Weyl's multiplicative inequality"
+    vi: bất đẳng thức Weyl dạng tích
+  forms:
+    en: ["Weyl's inequality between eigenvalues and singular values", "Weyl's inequality for the products"]
+    vi: [bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị]
+  home: N24/03-hilbert-schmidt-kernels/06-hske-weyl
+  prerequisites: [singular-value, algebraic-multiplicity, compact-operator]
+  mathlib: none
+- id: first-kind-equation
+  term:
+    en: integral equation of the first kind
+    vi: phương trình tích phân loại một
+  forms:
+    en: [integral equations of the first kind, equation of the first kind, equations of the first kind]
+    vi: [các phương trình tích phân loại một, phương trình loại một]
+  home: N24/03-hilbert-schmidt-kernels/07-hske-picard
+  prerequisites: [integral-operator, compact-operator]
+  mathlib: none
+- id: picard-criterion
+  term:
+    en: "Picard's criterion"
+    vi: tiêu chuẩn Picard
+  forms:
+    en: [criterion of Picard]
+    vi: []
+  home: N24/03-hilbert-schmidt-kernels/07-hske-picard
+  prerequisites: [first-kind-equation, singular-expansion-kernel]
+  mathlib: none
+- id: source-condition
+  term:
+    en: source condition
+    vi: điều kiện nguồn
+  forms:
+    en: [source conditions]
+    vi: [các điều kiện nguồn]
+  home: N24/03-hilbert-schmidt-kernels/08-hske-tikhonov
+  prerequisites: [picard-criterion, adjoint-operator]
+  mathlib: none
+- id: jentzsch-theorem
+  term:
+    en: "Jentzsch's theorem"
+    vi: định lý Jentzsch
+  forms:
+    en: [theorem of Jentzsch]
+    vi: []
+  home: N24/03-hilbert-schmidt-kernels/09-hske-jentzsch
+  prerequisites: [integral-operator, algebraic-multiplicity, transposed-kernel]
 # N24 Integral Equations, Chapter 4
 - id: generalized-abel-equation
   term:

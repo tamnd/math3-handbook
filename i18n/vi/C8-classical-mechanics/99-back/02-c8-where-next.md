@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C8-classical-mechanics/99-back/02-c8-where-next.md
-source_hash: "0acd48f4"
+source_hash: "4e7c08ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Chương 3 đã tìm ra các chuyển động như các đường cong dừng c�
 
 ## G16 Hình học symplectic
 
-Chương 7 đã đặt dạng chính tắc $\omega$ lên phân thớ đối tiếp xúc, và Chương 8 đã phát biểu định lý Darboux chỉ với chứng minh của trường hợp tuyến tính và trường hợp phẳng. G16 Hình học symplectic, cuốn sách chưa được viết, chứng minh định lý Darboux và nghiên cứu các đa tạp symplectic nói chung. Chương 5 đã dựng ánh xạ động lượng của một nhóm tác động lên các cấu hình, và Chương 6 đã dùng tính đối xứng của vật rắn tự do để rút chuyển động của nó về các phương trình Euler. G16 xét các ánh xạ mômen và phép rút gọn bằng một phép đối xứng cho mọi đa tạp symplectic. Kế hoạch của nó cũng nghiên cứu các đa tạp con Lagrange, chẳng hạn các xuyến mức của Chương 10, và các hàm sinh, mà Chương 9 đã dùng để dựng các ánh xạ chính tắc. Cột mốc của nó là định lý không nén được của Gromov. Định lý này nói rằng một hình cầu không thể chui qua một hình trụ hẹp bằng một ánh xạ chính tắc, dù hình trụ có thể tích vô hạn. Vì vậy các ánh xạ chính tắc cứng nhắc hơn các ánh xạ chỉ giữ nguyên thể tích. G16 cũng cần G5.
+Chương 7 đã đặt dạng chính tắc $\omega$ lên phân thớ đối tiếp xúc, và Chương 8 đã phát biểu định lý Darboux chỉ với chứng minh của trường hợp tuyến tính và trường hợp phẳng. G16 Hình học symplectic chứng minh định lý Darboux trong Chương 2 của nó (@thm:darb-darboux) và nghiên cứu các đa tạp symplectic nói chung. Chương 5 đã dựng ánh xạ động lượng của một nhóm tác động lên các cấu hình, và Chương 6 đã dùng tính đối xứng của vật rắn tự do để rút chuyển động của nó về các phương trình Euler. G16 xét các ánh xạ mômen và phép rút gọn bằng một phép đối xứng cho mọi đa tạp symplectic. Kế hoạch của nó cũng nghiên cứu các đa tạp con Lagrange, chẳng hạn các xuyến mức của Chương 10, và các hàm sinh, mà Chương 9 đã dùng để dựng các ánh xạ chính tắc. Cột mốc của nó là định lý không nén được của Gromov. Định lý này nói rằng một hình cầu không thể chui qua một hình trụ hẹp bằng một ánh xạ chính tắc, dù hình trụ có thể tích vô hạn. Vì vậy các ánh xạ chính tắc cứng nhắc hơn các ánh xạ chỉ giữ nguyên thể tích. G16 cũng cần G5.
 
 ## N10 Hệ động lực
 
