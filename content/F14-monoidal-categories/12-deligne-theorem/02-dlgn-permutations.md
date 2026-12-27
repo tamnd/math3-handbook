@@ -29,7 +29,7 @@ $$ \operatorname{ptr}_X(\sigma_{X, X}) = (1_X \otimes \operatorname{ev}_X) \circ
 The second step is the naturality of $\sigma$, and the last one is @eq:rgpv-zigzag.
 :::
 
-A loop on a strand that crosses itself can be pulled straight. This is all that we need.
+A loop on a strand that crosses itself can be pulled straight.
 
 ::: proposition prop:dlgn-cycles (The trace of a permutation counts cycles)
 Let $\mathcal{C}$ be a compact closed category, $X$ an object and $t = \dim X \in \operatorname{End}(I)$. For $w \in S_n$ let $\operatorname{cyc}(w)$ be the number of cycles of $w$, where the fixed points count as cycles. Then
@@ -43,8 +43,6 @@ By part 2, $\operatorname{tr}(P_w) = \operatorname{tr}(P_v)$. We repeat this unt
 
 *Step 2: all permutations.* Let $w$ have the cycle lengths $n_1, \dots, n_r$. It is conjugate to the permutation $w'$ that is the cycle of step 1 on the first $n_1$ places, then the cycle of step 1 on the next $n_2$ places, and so on. If $w = v w' v^{-1}$, then $\operatorname{tr}(P_w) = \operatorname{tr}(P_v P_{w'} P_v^{-1}) = \operatorname{tr}(P_{w'})$, by part 1 of @prop:rgpv-trace-rules. The category is spherical by @thm:rgpv-symmetric-pivotal, so by part 2 of the same proposition the trace of a tensor product is the product of the traces. By step 1 each of the $r$ factors is $t$.
 :::
-
-In the first picture of @fig:dlgn-cycles the permutation is $(1 \ 2 \ 4)(3)$. One loop runs through three strands, the other one through one strand.
 
 ::: example ex:dlgn-four-factors (The 24 permutations of four factors)
 In $S_4$ there is one permutation with 4 cycles, 6 transpositions have 3 cycles, 11 permutations have 2 cycles (8 of type $(3, 1)$ and 3 of type $(2, 2)$), and 6 have one cycle. The sum of the traces is
@@ -70,7 +68,7 @@ $$ \sum_{w \in S_n} t^{\operatorname{cyc}(w)} \, w = \sum_{v \in S_{n - 1}} t^{\
 
 The homomorphisms $w \mapsto 1$ and $w \mapsto \operatorname{sgn}(w) = (-1)^{n - \operatorname{cyc}(w)}$ from $K[S_n]$ to $K$ send $J_i$ to $i - 1$ and to $1 - i$. So @eq:dlgn-product gives
 $$ \sum_w t^{\operatorname{cyc}(w)} = \prod_{i = 1}^{n} (t + i - 1) , \qquad \sum_w \operatorname{sgn}(w) \, t^{\operatorname{cyc}(w)} = \prod_{i = 1}^{n} (t - i + 1) . $$ {#eq:dlgn-two-characters}
-Divided by $n!$ these are the dimensions of the $n$-th symmetric and exterior power, as in @eq:dlgn-half-powers. The next section does the same for all irreducible characters of $S_n$.
+Divided by $n!$ these are the dimensions of the $n$-th symmetric and exterior power, as in @eq:dlgn-half-powers.
 
 ::: check chk:dlgn-permutations
 1. Find $\operatorname{tr}(P_w)$ for $w = (1 \ 3)(2 \ 5 \ 4)$ in $S_6$.

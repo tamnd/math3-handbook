@@ -6,11 +6,11 @@ The square $X \otimes X$ splits into two parts, one for each irreducible represe
 
 In this section $K$ has characteristic 0. Let $\mathcal{C}$ be a symmetric monoidal category that is linear over $K$, with finite direct sums and split idempotents. We extend $w \mapsto P_w$ linearly to an algebra homomorphism $P \colon K[S_n] \to \operatorname{End}(X^{\otimes n})$.
 
-Let $\lambda \vdash n$ be a [[integer-partition|partition]] of $n$. The [[specht-module|Specht module]] $S^\lambda$ has a basis in which $S_n$ acts by matrices of integers (@cor:ytab-dimension). So it is defined over $K$. Its dimension is the number $f^\lambda$ of standard tableaux. The actions on all $S^\lambda$ give a homomorphism of algebras
+Let $\lambda \vdash n$ be a partition of $n$. The [[specht-module|Specht module]] $S^\lambda$ has a basis in which $S_n$ acts by matrices of integers (@cor:ytab-dimension). So it is defined over $K$. Its dimension is the number $f^\lambda$ of standard tableaux. The actions on all $S^\lambda$ give a homomorphism of algebras
 $$ K[S_n] \to \prod_{\lambda \vdash n} \operatorname{End}_K(S^\lambda) . $$ {#eq:dlgn-group-algebra}
 It is an isomorphism. For $K = \mathbb{C}$ this is @cor:artw-closed with @thm:ytab-irreducible. A matrix of rational numbers that is invertible over $\mathbb{C}$ is invertible over $\mathbb{Q}$, so the claim holds for $K = \mathbb{Q}$, and then for each field $K \supseteq \mathbb{Q}$.
 
-Choose a basis of each $S^\lambda$, and let $E^\lambda_{ij} \in K[S_n]$ be the element that acts on $S^\lambda$ as the matrix unit with entry 1 in row $i$ and column $j$, and as $0$ on $S^\mu$ for $\mu \neq \lambda$. Then $e_\lambda = E^\lambda_{11}$ is an idempotent.
+Choose a basis of each $S^\lambda$, and let $E^\lambda_{ij} \in K[S_n]$ be the element that acts as $0$ on $S^\mu$ for $\mu \neq \lambda$ and as a matrix unit on $S^\lambda$, with the entry 1 in row $i$ and column $j$. Then $e_\lambda = E^\lambda_{11}$ is an idempotent.
 
 ::: definition def:dlgn-schur-functor (Schur functor)
 Let $\lambda \vdash n$. The **Schur functor** $S_\lambda \colon \mathcal{C} \to \mathcal{C}$ sends $X$ to the image $S_\lambda(X)$ of the idempotent $P(e_\lambda)$ on $X^{\otimes n}$. It sends $f \colon X \to Y$ to the restriction of $f^{\otimes n}$, which commutes with all $P_w$. For the empty partition $S_\varnothing(X) = I$.
@@ -18,7 +18,7 @@ Let $\lambda \vdash n$. The **Schur functor** $S_\lambda \colon \mathcal{C} \to 
 
 For $\lambda = (n)$ the idempotent is $\frac{1}{n!} \sum_w w$, and $S_\lambda(X)$ is the symmetric power. For $\lambda = (1^n)$ it is $\frac{1}{n!} \sum_w \operatorname{sgn}(w) w$, and we get the exterior power $\Lambda^n X$ of @eq:tnag-antisymmetrizer. Another basis of $S^\lambda$ gives an idempotent $a e_\lambda a^{-1}$ with $a$ invertible in $K[S_n]$, and $P(a)$ is an isomorphism between the two images.
 
-A functor $F$ that is strong monoidal, symmetric and $K$-linear keeps this construction: $F(S_\lambda(X)) \cong S_\lambda(F(X))$. We use this often.
+A functor $F$ that is strong monoidal, symmetric and $K$-linear keeps this construction: $F(S_\lambda(X)) \cong S_\lambda(F(X))$.
 
 ::: theorem thm:dlgn-schur-decomposition (Tensor powers split into Schur functors)
 Let $K$ have characteristic 0, let $\mathcal{C}$ be as above, and let $X$ be an object. Then
@@ -40,7 +40,7 @@ On $L^{\otimes n}$ each $w$ acts as $\operatorname{sgn}(w)$. So $P(e_\lambda)$ i
 
 ## The dimension formula
 
-Let $(i, j)$ be the box in row $i$ and column $j$ of the diagram of $\lambda$. Its *content* is $c(i, j) = j - i$, and its [[hook-length|hook length]] $h(i, j)$ is the number of boxes to the right of it in its row and below it in its column, with the box counted once.
+Let $(i, j)$ be the box in row $i$ and column $j$ of the diagram of $\lambda$. Its *content* is $c(i, j) = j - i$, and its [[hook-length|hook length]] $h(i, j)$ is the number of boxes to the right of it in its row and below it in its column, with the box counted once (@fig:dlgn-contents).
 
 ::: figure fig:dlgn-contents {fig=f14-dlgn-contents width=0.85}
 The diagram of $\lambda = (4, 2, 1)$. Left: the contents, constant on the diagonals, with the main diagonal shaded. Right: the hook lengths, with the hook of the first box shaded. The dimension of $S_\lambda(X)$ is the product of the numbers $t + c$ on the left, divided by the product of the numbers on the right, which is $6 \cdot 4 \cdot 2 \cdot 3 = 144$.

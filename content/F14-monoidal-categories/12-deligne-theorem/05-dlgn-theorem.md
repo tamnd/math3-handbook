@@ -12,7 +12,7 @@ Let $K$ be a field of characteristic different from 2. An **affine super group s
 The *parity automorphism* of a super space is $1$ on the even part and $-1$ on the odd part. Let $\varepsilon \in G(K)$ satisfy $\varepsilon^2 = 1$, and let the conjugation by $\varepsilon$ be the parity automorphism of $\mathcal{O}(G)$. Then $\operatorname{Rep}_K(G, \varepsilon)$ is the category of the representations of $G$ on which $\varepsilon$ acts as the parity automorphism.
 :::
 
-The element $\varepsilon$ ties the sign rule to the group. With the symmetry of super spaces, $\operatorname{Rep}_K(G, \varepsilon)$ is a symmetric monoidal category with duals.
+With the symmetry of super spaces, $\operatorname{Rep}_K(G, \varepsilon)$ is a symmetric monoidal category with duals.
 
 ::: example ex:dlgn-super-groups (Three kinds of super groups)
 1. *Ordinary groups.* Let $\mathcal{O}(G)$ be even. Its parity automorphism is $1$, so $\varepsilon$ is a central element of order at most 2. A representation of $G$ gets a degree from $\varepsilon$: the even part is the eigenspace of $1$, the odd part that of $-1$. So $\operatorname{Rep}_K(G, \varepsilon)$ is $\operatorname{Rep}_K(G)$ with a new symmetry, which has the sign $-1$ between two odd vectors. For $\varepsilon = 1$ nothing changes. For $G = \mathbb{Z}/2$ and $\varepsilon \neq 1$ we get $\mathsf{sVect}_K$.
@@ -44,7 +44,7 @@ This is stated here without proof [@deligne2002, Proposition 0.5 and Theorem 0.6
 We know two of the implications. If 1 holds, then the forgetful functor to super spaces gives condition 2, as we saw after @def:dlgn-growth. If 2 holds, then 3 holds by part 2 of @prop:dlgn-growth-schur. The real work is the way from 3 to 1. It has these steps.
 
 1. *From growth to Schur functors.* If tensor powers of $X$ grow slowly, then some $S_\lambda$ kills $X$. The class of these objects is closed under sums, tensor products, duals, extensions and subquotients [@deligne2002, Proposition 0.5 and Section 1].
-2. *A functor over a large algebra.* There is a commutative super algebra $R \neq 0$ and an exact symmetric strong monoidal functor from $\mathcal{C}$ to modules over $R$, such that the image of each $X$ is a free module with $p$ even and $q$ odd generators [@deligne2002, Section 2].
+2. *A functor over a large algebra.* There is a commutative super algebra $R \neq 0$ and an exact symmetric strong monoidal functor from $\mathcal{C}$ to modules over $R$. The image of each $X$ is a free module with $p$ even and $q$ odd generators [@deligne2002, Section 2].
 3. *A functor over the field.* The algebra $R$ can be replaced by a finitely generated one. Since $K$ is algebraically closed, this one has a homomorphism to $K$, and we get a functor to super spaces over $K$ [@deligne2002, Sections 3 and 4].
 4. *Reconstruction.* The functor gives $G$, in the same way as in @thm:tnag-deligne-milne [@deligne1990, Section 8].
 
@@ -60,7 +60,7 @@ Let $K$ be algebraically closed of characteristic 0. Each symmetric fusion categ
 
 We state it without proof [@deligne2002, Corollary 0.8], see also [@etingof2015, Section 9.9]. One part is easy: such a category has moderate growth. Let $X_1, \dots, X_r$ be the simple objects, and let $N$ be the largest length of an $X \otimes X_i$. Then $X^{\otimes n}$ has length at most $N^n$, by induction on $n$.
 
-So in characteristic 0 a fusion category with a symmetry is nothing but a finite group with a chosen $\varepsilon$. Without a symmetry this is far from true (volume F25). Without semisimplicity it is false too: the second item of @ex:dlgn-super-groups has two simple objects, and its super group is not a finite group, since $\mathcal{O}(G)$ has odd elements.
+So in characteristic 0 a fusion category with a symmetry is nothing but a finite group with a chosen $\varepsilon$. Without a symmetry this is far from true (volume F25). Without semisimplicity it is false too, by the second item of @ex:dlgn-super-groups.
 
 ::: check chk:dlgn-theorem
 1. Which category is $\operatorname{Rep}_K(G, \varepsilon)$ for the trivial group? For $G = \mathbb{Z}/4$ with its element of order 2, which of the four lines are odd?

@@ -4,7 +4,7 @@ title: Growth
 
 The power $(K^d)^{\otimes n}$ has the dimension $d^n$. In a general abelian category there are no dimensions of spaces, but we can count simple pieces. How many pieces must $X^{\otimes n}$ have if no Schur functor kills $X$?
 
-For $n = 3$ the decomposition $X^{\otimes 3} \cong S_{(3)}(X) \oplus S_{(2, 1)}(X)^2 \oplus S_{(1^3)}(X)$ has $1 + 2 + 1 = 4$ parts. For general $n$ it has $\sum_\lambda f^\lambda$ parts. For $n = 1, \dots, 9$ these numbers are $1, 2, 4, 10, 26, 76, 232, 764, 2620$. They grow faster than each power $N^n$.
+For $n = 3$ the decomposition $X^{\otimes 3} \cong S_{(3)}(X) \oplus S_{(2, 1)}(X)^2 \oplus S_{(1^3)}(X)$ has $1 + 2 + 1 = 4$ parts. For general $n$ it has $\sum_\lambda f^\lambda$ parts. For $n = 1, \dots, 9$ these numbers are $1, 2, 4, 10, 26, 76, 232, 764, 2620$. They grow faster than each power $N^n$ (@fig:dlgn-growth).
 
 ::: definition def:dlgn-growth (Moderate growth)
 Let $\mathcal{C}$ be a monoidal abelian category. An object $X$ has **moderate growth** if there is a natural number $N$ such that for all $n \geq 0$ the object $X^{\otimes n}$ has finite length and
@@ -30,16 +30,14 @@ Let $K$ have characteristic 0. Let $\mathcal{C}$ be a symmetric monoidal abelian
 :::
 
 ::: figure fig:dlgn-growth {fig=f14-dlgn-growth width=0.95}
-The number $\sum_\lambda f^\lambda$ (points) and the lower bound $\sqrt{n!}$ (curve), with the lines $2^n$ and $3^n$. The vertical scale is logarithmic. An object that no Schur functor kills has a length above the points. The curve passes $2^n$ at $n = 9$ and $3^n$ at $n = 22$.
+The number $\sum_\lambda f^\lambda$ (points) and the lower bound $\sqrt{n!}$ (curve), with the lines $2^n$ and $3^n$. The vertical scale is logarithmic. An object that no Schur functor kills has a length above the points.
 :::
 
-The two crossings are where $n! > N^{2n}$ holds for the first time: $9! = 362880 > 4^9 = 262144$, and $22! > 9^{22}$.
+The curve passes $2^n$ at $n = 9$, since $9! = 362880 > 4^9 = 262144$, and it passes $3^n$ at $n = 22$.
 
 Part 3 explains the shape in @fig:dlgn-hook-shape. The diagrams with $S_\lambda(X) \neq 0$ are closed under removing boxes. If one box $(p + 1, q + 1)$ is missing in all of them, then they fill at most $p$ rows and $q$ columns.
 
 ## Dimensions are integers
-
-The dimension formula gives a test that needs only one number.
 
 ::: corollary cor:dlgn-integer (Moderate growth makes the dimension an integer)
 Let $K$ have characteristic 0. Let $\mathcal{C}$ be an abelian category that is a compact closed linear monoidal category over $K$ with $\operatorname{End}(I) = K$. If $\dim X$ is not an integer, then $\operatorname{length}(X^{\otimes n}) \geq \sqrt{n!}$ for all $n$, and $X$ does not have moderate growth.

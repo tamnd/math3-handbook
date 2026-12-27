@@ -10,7 +10,7 @@ In characteristic $p$ the category $\mathsf{Ver}_p$ has no functor to super spac
 Let $K$ be an algebraically closed field of characteristic $p > 0$ and $\mathcal{C}$ a symmetric fusion category over $K$. There is a $K$-linear symmetric strong monoidal functor $\mathcal{C} \to \mathsf{Ver}_p$.
 :::
 
-This is [@ostrik2020, Theorem 1.5]. For $p = 2$ the target is $\mathsf{Vect}_K$, and for $p = 3$ it is $\mathsf{sVect}_K$ (@prop:dlgn-verlinde-small). So the Verlinde category is the right target for all semisimple categories with finitely many simple objects.
+This is [@ostrik2020, Theorem 1.5]. For $p = 2$ the target is $\mathsf{Vect}_K$, and for $p = 3$ it is $\mathsf{sVect}_K$ (@prop:dlgn-verlinde-small).
 
 ## The Frobenius condition
 

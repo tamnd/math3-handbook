@@ -16,7 +16,7 @@ The *quotient* $\mathcal{C} / \mathcal{J}$ has the objects of $\mathcal{C}$ and 
 Composition and $\otimes$ are well defined on classes, since $f \otimes g = (f \otimes 1)(1 \otimes g)$. The associator, the duals, a pivotal structure and a symmetry of $\mathcal{C}$ give those of the quotient, and their equations stay true. The kernel of a $K$-linear strong monoidal functor is a tensor ideal. If $1_I \in \mathcal{J}$, then all $1_X = 1_I \otimes 1_X$ are in $\mathcal{J}$, and $\mathcal{J}$ contains every morphism. If $1_I \notin \mathcal{J}$, then $\mathcal{J}$ is *proper*.
 
 ::: definition def:dlgn-negligible (Negligible morphism)
-A morphism $f \colon X \to Y$ of a spherical category is **negligible** if $\operatorname{tr}(g f) = 0$ for all $g \colon Y \to X$.
+A morphism $f \colon X \to Y$ of a spherical category is a **negligible morphism** if $\operatorname{tr}(g f) = 0$ for all $g \colon Y \to X$.
 :::
 
 ::: theorem thm:dlgn-negligible (The largest proper tensor ideal)
@@ -34,7 +34,7 @@ For $1_Z \otimes f$ we close $Z$ on the left. The mirror image of the lemma hold
 :::
 
 ::: example ex:dlgn-natural-quotient (The Deligne category at a natural number)
-Let $K$ have characteristic 0 and $t = n$. The functor $F \colon \operatorname{Rep}(S_t) \to \operatorname{Rep}_K(S_n)$ of @cor:dlgn-interpolation is full and keeps traces. So $f$ is negligible exactly if $F(f)$ is negligible. In $\operatorname{Rep}_K(S_n)$ this holds only for $0$: if $a \colon V \to W$ is not $0$, then by @thm:rphf-maschke there is $b \colon W \to V$ such that $b a$ is a projection onto a complement of $\ker a$. Its trace is the rank of $a$, and this is not $0$ in $K$. So the kernel of $F$ is $\mathcal{N}$, and $F$ gives an equivalence $\operatorname{Rep}(S_t) / \mathcal{N} \simeq \operatorname{Rep}_K(S_n)$. So the diagrams and their traces know the representations of $S_n$.
+Let $K$ have characteristic 0 and $t = n$. The functor $F \colon \operatorname{Rep}(S_t) \to \operatorname{Rep}_K(S_n)$ of @cor:dlgn-interpolation is full and keeps traces. So $f$ is negligible exactly if $F(f)$ is negligible. In $\operatorname{Rep}_K(S_n)$ this holds only for $0$: if $a \colon V \to W$ is not $0$, then by @thm:rphf-maschke there is $b \colon W \to V$ such that $b a$ is a projection onto a complement of $\ker a$. Its trace is the rank of $a$, and this is not $0$ in $K$. So the kernel of $F$ is $\mathcal{N}$, and $F$ gives an equivalence $\operatorname{Rep}(S_t) / \mathcal{N} \simeq \operatorname{Rep}_K(S_n)$.
 :::
 
 ## The quotient is semisimple
@@ -58,7 +58,7 @@ Let $A = \operatorname{End}_{\mathcal{C}}(X)$ with the radical $R$, the largest 
 
 *Step 2: morphisms between them.* Let $X$ and $Y$ be indecomposable in $\mathcal{C}$, with $1_X, 1_Y \notin \mathcal{N}$, and let $f \colon X \to Y$ be not negligible. There is $g$ with $\operatorname{tr}(g f) = \operatorname{tr}(f g) \neq 0$. So $g f \notin R$. An element of $A$ that is not in $R$ is invertible modulo $R$, and then it is invertible. The same holds for $f g$ in $\operatorname{End}(Y)$. So $f$ is an isomorphism, already in $\mathcal{C}$.
 
-*Step 3: the quotient.* By steps 1 and 2 each object of $\mathcal{C} / \mathcal{N}$ is a sum of objects $S_i^{m_i}$, where $D_i = \operatorname{End}(S_i)$ is a division algebra and there is no nonzero morphism between $S_i$ and $S_j$ for $i \neq j$. So a morphism is a finite family of matrices over the $D_i$. Row reduction gives a kernel and a cokernel, and each injective matrix is a kernel and each surjective one a cokernel. The $S_i$ are simple. This is part 1, and part 2 is contained in steps 1 and 2.
+*Step 3: the quotient.* By steps 1 and 2 each object of $\mathcal{C} / \mathcal{N}$ is a sum of objects $S_i^{m_i}$, where $D_i = \operatorname{End}(S_i)$ is a division algebra. For $i \neq j$ there is no nonzero morphism between $S_i$ and $S_j$. So a morphism is a finite family of matrices over the $D_i$. Row reduction gives a kernel and a cokernel, and each injective matrix is a kernel and each surjective one a cokernel. The $S_i$ are simple. This is part 1, and part 2 is contained in steps 1 and 2.
 
 *Part 3.* Write $g \in \operatorname{End}(X)$ as $c + r$ with $c \in K$ and $r$ nilpotent. Then $\operatorname{tr}(g) = c \dim X$.
 :::
@@ -73,7 +73,7 @@ Let $K$ be a field of characteristic $p > 0$ and $\mathbb{Z}/p = \langle g \rang
 Let $K$ be a field of characteristic $p > 0$. The **Verlinde category** $\mathsf{Ver}_p$ is the semisimplification of $\operatorname{Rep}_K(\mathbb{Z}/p)$. We write $L_j$ for the image of $J_j$.
 :::
 
-So $\mathsf{Ver}_p$ is a symmetric fusion category with the simple objects $I = L_1, \dots, L_{p - 1}$, and $L_p = 0$. We need the products of Jordan blocks.
+So $\mathsf{Ver}_p$ is a symmetric fusion category with the simple objects $I = L_1, \dots, L_{p - 1}$, and $L_p = 0$. We need the products of Jordan blocks, as in @fig:dlgn-jordan.
 
 ::: lemma lem:dlgn-jordan-two (Products with the block of size 2)
 For $1 \leq k < p$ we have $J_2 \otimes J_k \cong J_{k - 1} \oplus J_{k + 1}$, where $J_0 = 0$.

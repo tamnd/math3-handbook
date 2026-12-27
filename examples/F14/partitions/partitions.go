@@ -78,7 +78,6 @@ func Mul(a, b Diagram) (Diagram, int) {
 	if b.Down != a.Up {
 		panic("partitions: the ends do not fit")
 	}
-	// region mul
 	// The blocks of b have the names 0, 1, … and those of a follow them.
 	parent := make([]int, b.Blocks()+a.Blocks())
 	for i := range parent {
@@ -90,10 +89,13 @@ func Mul(a, b Diagram) (Diagram, int) {
 		}
 		return i
 	}
+	// The middle point m joins a block of b to one of a.
+	// region mul
 	low := b.Blocks()
-	for m := range b.Down { // the middle point m joins a block of b to one of a
+	for m := range b.Down {
 		parent[find(b.Block[b.Up+m])] = find(low + a.Block[m])
 	}
+	// endregion mul
 	var label []int
 	outer := map[int]bool{}
 	for p := range b.Up {
@@ -111,7 +113,6 @@ func Mul(a, b Diagram) (Diagram, int) {
 			lost++ // a component without an outer point
 		}
 	}
-	// endregion mul
 	return New(b.Up, a.Down, label...), lost
 }
 

@@ -65,7 +65,7 @@ Show that in $\mathsf{sVect}_K$ only $0$ is negligible. Then let $F \colon \math
 :::
 
 ::: exercise exr:dlgn-killed-powers {level=3}
-Let $K$ have characteristic 0. Show that no Schur functor kills the object $X$ of $\operatorname{Rep}(S_t)$, for each $t \in K$. For $t = n$, which $S_\lambda(X)$ become $0$ in the quotient by $\mathcal{N}$? Why does this not contradict @prop:dlgn-growth-schur?
+Let $K$ have characteristic 0 and $t = n$. Which $S_\lambda(X)$ are $0$ in $\operatorname{Rep}(S_t)$, and which become $0$ in the quotient by $\mathcal{N}$? Why does this not contradict @prop:dlgn-growth-schur?
 :::
 
 ::: exercise exr:dlgn-temperley-lieb-one {level=3}

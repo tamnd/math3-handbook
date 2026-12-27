@@ -4,11 +4,11 @@ title: Representations of a symmetric group with t points
 
 Let $S_n$ act on $V = K^n$ by permuting the basis $v_1, \dots, v_n$. Which linear maps $V \otimes V \to V$ commute with the action? The entries $a_{ij, k}$ of such a map are constant on the orbits of $S_n$ on the triples $(i, j, k)$. An orbit is determined by the places where the triple has equal numbers. For three places there are 5 cases: all equal, two equal in 3 ways, no two equal. The last case needs $n \geq 3$.
 
-So the maps between tensor powers of $V$ are described by partitions of finite sets, and $n$ enters in two ways only: as a number of colors, and as a bound for the number of blocks. We keep the partitions and replace $n$ by a scalar.
+So the maps between tensor powers of $V$ are described by partitions of finite sets, and $n$ enters in two ways only. It counts colors, and it bounds the number of blocks. We keep the partitions and replace $n$ by a scalar.
 
 ## Partition diagrams
 
-A *partition diagram* $\pi$ from $k$ to $l$ is a partition of a set with $k$ upper and $l$ lower points into blocks. A picture joins points of one block by strands, and it does not matter which points of a block we join. Let $\sigma$ be a diagram from $l$ to $m$. We put $\sigma$ below $\pi$ and join them at the $l$ middle points. The components that have an outer point give a diagram $\sigma \cdot \pi$ from $k$ to $m$. The other components have only middle points. They are *lost*, and $\operatorname{lost}(\sigma, \pi)$ is their number.
+A *partition diagram* $\pi$ from $k$ to $l$ is a partition of a set with $k$ upper and $l$ lower points into blocks. A picture joins points of one block by strands, and it does not matter which points of a block we join. Let $\sigma$ be a diagram from $l$ to $m$. We put $\sigma$ below $\pi$ and join them at the $l$ middle points. The components that have an outer point give a diagram $\sigma \cdot \pi$ from $k$ to $m$. The other components have only middle points. They are *lost*, and $\operatorname{lost}(\sigma, \pi)$ is their number (@fig:dlgn-partitions).
 
 ::: figure fig:dlgn-partitions {fig=f14-dlgn-partitions width=0.95}
 The composite of $\pi$ from 3 to 4 and $\sigma$ from 4 to 2. The dashed component has no outer point. It is lost and gives the factor $t$.
@@ -20,9 +20,13 @@ $$ \sigma \circ \pi = t^{\operatorname{lost}(\sigma, \pi)} \; \sigma \cdot \pi .
 The tensor product is $k \otimes l = k + l$, with diagrams side by side.
 :::
 
-In a stack of three diagrams both ways to compose give the same outer diagram, and both count each component without an outer point once. So the composition is associative. A permutation of $n$ points is a diagram with $n$ blocks, and these diagrams give a symmetry. The two diagrams with one block on two points, both above or both below, satisfy the zigzag identities, so each object is its own dual. The closed diagram of the object $1$ is one lost component, and so $\dim 1 = t$. The program finds the composite by joining blocks:
+In a stack of three diagrams both ways to compose give the same outer diagram, and both count each component without an outer point once. So the composition is associative. A permutation of $n$ points is a diagram with $n$ blocks, and these diagrams give a symmetry. The two diagrams with one block on two points, both above or both below, satisfy the zigzag identities, so each object is its own dual. The closed diagram of the object $1$ is one lost component, and so $\dim 1 = t$. The program finds the components: for each middle point $m$ it joins a block of `b` to one of `a`.
 
 ```go file=examples/F14/partitions/partitions.go region=mul
+low := b.Blocks()
+for m := range b.Down {
+    parent[find(b.Block[b.Up+m])] = find(low + a.Block[m])
+}
 ```
 
 ::: definition def:dlgn-deligne-category (Deligne category)
@@ -58,6 +62,8 @@ In $\operatorname{Hom}(k, l)$ we define $x_\pi$ by $x_\pi = \pi - \sum_{\mu > \p
 
 *Part 3.* The map $F$ sends the $x_\pi$ with at most $n$ blocks to a basis of its image, and the others to $0$. So the others are a basis of the kernel. There is a partition of $k + l$ points with more than $n$ blocks exactly if $k + l > n$.
 :::
+
+For $k = l = 2$ the diagrams with at most $n$ blocks are counted in @fig:dlgn-ranks.
 
 ::: figure fig:dlgn-ranks {fig=f14-dlgn-ranks width=0.95}
 The 15 partition diagrams from 2 to 2, in groups with 1, 2, 3 and 4 blocks. The bracket for $n$ ends after the last diagram with at most $n$ blocks. Its number is the dimension of the space of endomorphisms of $V \otimes V$ that commute with $S_n$.
@@ -103,7 +109,7 @@ The left side is the number of partitions of $2n$ points. The diagrams of permut
 $$ n! \leq \dim \operatorname{End}(X^{\otimes n}) = \sum_i m_i^2 \leq \Bigl( \sum_i m_i \Bigr)^2 = \operatorname{length}(X^{\otimes n})^2 . $$
 :::
 
-For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric square of the odd line is $0$, and no Schur functor kills $X$ for the reason that the diagrams of the permutations of $X^{\otimes n}$ are linearly independent. So the category knows more than the number $t$. By @thm:dlgn-deligne these categories do not come from super groups. In characteristic 0 this is the typical obstruction: too many morphisms between tensor powers.
+For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric square of the odd line is $0$, and no Schur functor kills $X$ for the reason that the diagrams of the permutations of $X^{\otimes n}$ are linearly independent. By @thm:dlgn-deligne these categories do not come from super groups.
 
 ::: check chk:dlgn-partitions
 1. How many partition diagrams from 2 to 1 are there? Which $x_\pi$ among them does $F$ kill for $n = 2$?

@@ -6,7 +6,7 @@ A vector space of dimension $d$ has a symmetric square of dimension $\frac{1}{2}
 
 There is, and it is in Chapter 11. Let $K$ be a field of characteristic 0, and $L$ the odd line of $\mathsf{sVect}_K$ (@ex:tnag-super-line). The [[categorical-dimension|dimension]] of a super space with $p$ even and $q$ odd basis vectors is $p - q$ (@eq:rgpv-super), so $\dim L = -1$. The symmetry of $L \otimes L$ is $-1$. So the symmetric square of $L$, the part where the symmetry is $1$, is $0$. The exterior square is all of $L \otimes L$, and this is a line of even degree. Its dimension is $1$.
 
-So the formulas for symmetric and exterior powers hold for $d = -1$ also. The dimension is not a number of basis vectors. It is a scalar that knows how the symmetric groups act.
+So the formulas for symmetric and exterior powers hold for $d = -1$ also. The dimension does not count basis vectors. It is a scalar that knows how the symmetric groups act.
 
 ## A permutation representation of half a point
 
@@ -18,13 +18,13 @@ We compose them and look for the number $n$. The composite $c \circ u$ is $n$. L
 
 Deligne made a category from this observation. It has an object $X$ of dimension $t$ for each $t \in K$, and it is the subject of @sec:dlgn-partitions. For $t = \frac{1}{2}$ the exterior powers of $X$ have the dimensions
 $$ t = \tfrac{1}{2} , \qquad \tfrac{1}{2} t(t - 1) = -\tfrac{1}{8} , \qquad \tfrac{1}{6} t(t - 1)(t - 2) = \tfrac{1}{16} , \qquad \dots $$ {#eq:dlgn-half-powers}
-No one is $0$, since $t - k \neq 0$ for each integer $k$. For the odd line no exterior power vanishes, but the symmetric square does. For $t = \frac{1}{2}$ no symmetric power vanishes either.
+None of them is $0$, since $t - k \neq 0$ for each integer $k$. For the odd line no exterior power vanishes, but the symmetric square does. For $t = \frac{1}{2}$ no symmetric power vanishes either.
 
 ## The question of the chapter
 
 By @thm:tnag-exterior, a category in characteristic 0 is close to the representations of a group if for each object some exterior power is $0$. The odd line fails this test, and its category is still easy to describe. The object with $t = \frac{1}{2}$ fails it too, and we will see that it has no functor to super spaces at all. What separates the two?
 
-Exterior and symmetric powers are the two simplest cases of a family of constructions, the Schur functors. There is one for each Young diagram. The answer of Deligne is: the category comes from a super group exactly if for each object at least one Schur functor gives $0$. The next three sections define these functors, compute their dimensions, and link them to the growth of the tensor powers.
+Exterior and symmetric powers are the two simplest cases of a family of constructions, the Schur functors. There is one for each Young diagram. The answer of Deligne is: the category comes from a super group exactly if for each object at least one Schur functor gives $0$.
 
 In this chapter $K$ is a field. We write $t = \dim X$ for the dimension of an object, and $S_n$ for the symmetric group with the product $vw$, first $w$ and then $v$.
 

@@ -20,6 +20,8 @@ title: Summary
 | $J_i$ | the Jucys-Murphy element in $K[S_n]$ | @sec:dlgn-permutations |
 | $S_\lambda(X)$ | the Schur functor of $\lambda$ | @sec:dlgn-schur |
 | $\operatorname{Rep}_K(G, \varepsilon)$ | the representations on which $\varepsilon$ is the parity | @sec:dlgn-theorem |
-| $\mathsf{Par}(t)$, $\operatorname{Rep}(S_t)$ | the partition category and the Deligne category | @sec:dlgn-partitions |
+| $\mathsf{Par}(t)$ | the partition category | @sec:dlgn-partitions |
+| $\operatorname{Rep}(S_t)$ | the Deligne category | @sec:dlgn-partitions |
 | $\mathcal{N}$ | the ideal of the negligible morphisms | @sec:dlgn-negligible |
-| $J_j$, $L_j$ | the Jordan block of size $j$ and its image in $\mathsf{Ver}_p$ | @sec:dlgn-negligible |
+| $\mathsf{Ver}_p$ | the Verlinde category | @sec:dlgn-negligible |
+| $L_j$ | the image of the Jordan block $J_j$ in $\mathsf{Ver}_p$ | @sec:dlgn-negligible |
