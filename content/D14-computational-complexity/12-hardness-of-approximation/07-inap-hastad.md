@@ -69,5 +69,5 @@ For the first two problems the numbers meet: with the method of conditional prob
 ::: check chk:inap-hastad
 1. Write the four clauses of part 1 for the equation $x + y + z = 1$.
 2. In part 3, what ratio would follow if all equations had $b = 1$?
-3. A list of equations has only two variables in each equation, $x + y = b$. Which part of the proof of part 3 turns the best assignment into a largest cut directly?
+3. A list has only equations $x + y = 1$ with two variables. For which graph is the largest number of satisfied equations equal to the largest cut?
 :::
