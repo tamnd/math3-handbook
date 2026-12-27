@@ -1,7 +1,7 @@
 ---
 title: "Tôpô phải cho phép điều gì"
 source: content/G16-symplectic-geometry/02-darboux-moser/03-darb-topology.md
-source_hash: "00000000"
+source_hash: "abeef112"
 translator: agent
 reviewed_by: ""
 ---

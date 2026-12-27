@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Moser"
 source: content/G16-symplectic-geometry/02-darboux-moser/04-darb-moser.md
-source_hash: "00000000"
+source_hash: "7554fa9f"
 translator: agent
 reviewed_by: ""
 ---

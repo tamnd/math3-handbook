@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G16-symplectic-geometry/02-darboux-moser/summary.md
-source_hash: "00000000"
+source_hash: "063298cf"
 translator: agent
 reviewed_by: ""
 ---

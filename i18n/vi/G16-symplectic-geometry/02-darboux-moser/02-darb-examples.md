@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G16-symplectic-geometry/02-darboux-moser/02-darb-examples.md
-source_hash: "00000000"
+source_hash: "c64faa4d"
 translator: agent
 reviewed_by: ""
 ---

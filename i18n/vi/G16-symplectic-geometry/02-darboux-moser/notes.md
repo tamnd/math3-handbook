@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/02-darboux-moser/notes.md
-source_hash: "00000000"
+source_hash: "3eb8fea2"
 translator: agent
 reviewed_by: ""
 ---

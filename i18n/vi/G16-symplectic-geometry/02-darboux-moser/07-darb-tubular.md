@@ -1,7 +1,7 @@
 ---
 title: "Lân cận của một đa tạp con"
 source: content/G16-symplectic-geometry/02-darboux-moser/07-darb-tubular.md
-source_hash: "00000000"
+source_hash: "04def4fb"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Dạng diện tích và dạng thể tích"
 source: content/G16-symplectic-geometry/02-darboux-moser/06-darb-volume.md
-source_hash: "00000000"
+source_hash: "f3a1d26b"
 translator: agent
 reviewed_by: ""
 ---

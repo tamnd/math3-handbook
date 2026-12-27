@@ -1,7 +1,7 @@
 ---
 title: "Một bản đồ trái đất có thể giữ nguyên điều gì"
 source: content/G16-symplectic-geometry/02-darboux-moser/01-darb-opening.md
-source_hash: "00000000"
+source_hash: "3f598cf9"
 translator: agent
 reviewed_by: ""
 ---

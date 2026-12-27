@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/02-darboux-moser/solutions.md
-source_hash: "00000000"
+source_hash: "9efb2699"
 translator: agent
 reviewed_by: ""
 ---

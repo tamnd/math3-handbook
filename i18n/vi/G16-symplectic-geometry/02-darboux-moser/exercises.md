@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G16-symplectic-geometry/02-darboux-moser/exercises.md
-source_hash: "00000000"
+source_hash: "57b9b26d"
 translator: agent
 reviewed_by: ""
 ---

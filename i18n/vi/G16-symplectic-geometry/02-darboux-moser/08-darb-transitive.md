@@ -1,7 +1,7 @@
 ---
 title: "Dời các điểm"
 source: content/G16-symplectic-geometry/02-darboux-moser/08-darb-transitive.md
-source_hash: "00000000"
+source_hash: "7dd1c9f4"
 translator: agent
 reviewed_by: ""
 ---

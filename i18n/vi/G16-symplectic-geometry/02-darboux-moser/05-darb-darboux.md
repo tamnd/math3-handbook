@@ -1,7 +1,7 @@
 ---
 title: "Định lý Darboux"
 source: content/G16-symplectic-geometry/02-darboux-moser/05-darb-darboux.md
-source_hash: "00000000"
+source_hash: "492c79ce"
 translator: agent
 reviewed_by: ""
 ---
