@@ -6694,6 +6694,9 @@ Words that need a choice:
 | tooth, comb (of infinitely many premises in a picture) | răng, cái lược |
 | value form; place of a code (in a tower) | dạng giá trị; chỗ |
 | repetition rule; name of a derivation; stuck | phép lặp; tên của phép suy dẫn; bị kẹt |
+| budget (of a sequence of codes); dominate (of functions); sum law | hạn mức; trội hơn; luật tổng |
+| slow-growing hierarchy; to diagonalize over a list | hệ thống phân cấp tăng chậm; lấy đường chéo của một danh sách |
+| false path | đường đi qua các công thức sai, in short "đường đi sai" |
 
 Terms that the plan homes, by chapter:
 
