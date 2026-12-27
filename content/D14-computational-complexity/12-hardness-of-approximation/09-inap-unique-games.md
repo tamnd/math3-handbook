@@ -14,6 +14,8 @@ A *unique game* with $k$ labels is a label cover instance with $|\Sigma_U| = |\S
 The [[unique-games-conjecture|**unique games conjecture**]] says: for all $\varepsilon > 0$ and $\delta > 0$ there is a number $k$ such that it is $\mathrm{NP}$-hard to distinguish unique games $\Gamma$ with $k$ labels and $\mathrm{val}(\Gamma) \geq 1 - \varepsilon$ from those with $\mathrm{val}(\Gamma) \leq \delta$.
 :::
 
+The second part of the box is a conjecture, not a theorem. This book does not prove it, and each result that needs it says so.
+
 The second game of @ex:inap-label-cover is a unique game with two labels and the value $\frac34$. A larger family are linear equations with two variables: the edge $(u, v)$ demands $\ell(v) = \ell(u) + c$ modulo $k$ with a number $c$ for each edge.
 
 The number $1 - \varepsilon$ cannot be replaced by $1$, if $\mathrm{P} \neq \mathrm{NP}$. If a unique game has a labelling that satisfies all edges, then we find it in polynomial time: in each connected part one label fixes all others (@exr:inap-unique-perfect). In the conjecture a few edges are wrong, and nobody says which ones.
