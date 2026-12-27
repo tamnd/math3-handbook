@@ -8,7 +8,7 @@ Is 99999 a composite number? If somebody gives you the numbers 123 and 813, you 
 
 From now on our language has a sign for each definition in $\mathcal{C}$ of @def:barm-bounded-recursion. So there is a sign for each basic function, and when we have the signs of $g$, $h$ and $k$, there is a sign for the function that comes from them. The two relation signs are $=$ and $\le$, and $x < y$ means $\neg \, y \le x$. By the theorem of Cobham there are signs for $+$, for $\cdot$ and for the remainder $\mathrm{rem}(x, y)$ of $x$ by $y$, with $\mathrm{rem}(x, 0) = x$. The value of each term is a function in $\mathsf{FP}$, since $\mathsf{FP}$ is closed under composition.
 
-This language is large, and it makes short work of all that is easy to compute. The graph $y = f(x)$ of *each* function in $\mathsf{FP}$ is an atomic formula. An open formula, that is a formula without quantifiers, defines a set in P, by part 2 of @cor:barm-tools. And each set in P is defined by an open formula $f(x) = \bar{1}$.
+This language is large. What is easy to compute needs no quantifiers in it. The graph $y = f(x)$ of *each* function in $\mathsf{FP}$ is an atomic formula. An open formula, that is a formula without quantifiers, defines a set in P, by part 2 of @cor:barm-tools. And each set in P is defined by an open formula $f(x) = \bar{1}$.
 
 ## Counting bounded quantifiers
 
@@ -54,7 +54,7 @@ The sets that are defined by a $\Sigma^b_1$ formula with one free variable are t
 $$ x \in A \quad \text{if and only if} \quad \exists y \le t(x) \; \bigl( f(x, y) = \bar{1} \wedge |y| \le p(|x|) + \bar{1} \bigr) . $$
 :::
 
-So @eq:barm-composite puts the composite numbers in NP. In fact they are in P, by the test of M. Agrawal, N. Kayal and N. Saxena, but the formula does not show this. It gives an upper bound only.
+So @eq:barm-composite puts the composite numbers in NP. In fact they are in P, by the test of M. Agrawal, N. Kayal and N. Saxena [@agrawal2004], but the formula does not show this. It gives an upper bound only.
 
 The next classes behave in the same way. The polynomial hierarchy has levels $\Sigma_i^p$ and $\Pi_i^p$, with $i$ alternating quantifiers over words of polynomial length before a set in P (@def:phie-hierarchy). With the coding of the proof, a formula in $\Sigma^b_i$ with one free variable defines a set in $\Sigma_i^p$, and all these sets are defined in this way, for each $i \ge 1$. This link between bounded quantifiers and the hierarchy goes back to L. Stockmeyer and C. Wrathall [@stockmeyer1976; @wrathall1976]. @fig:barm-formulas puts the two ladders side by side.
 
