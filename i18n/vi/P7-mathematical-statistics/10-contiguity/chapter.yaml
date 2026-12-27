@@ -1,0 +1,9 @@
+title: "Tính liền kề và tính chuẩn tiệm cận địa phương"
+budget: 35
+concepts: [statistical-experiment, contiguous-measures, le-cam-first-lemma, le-cam-third-lemma, differentiable-in-quadratic-mean, local-asymptotic-normality, local-alternative, asymptotic-power-function, gaussian-shift-experiment, limit-experiment, asymptotic-representation-theorem]
+figures: [p7-cgla-coin, p7-cgla-contiguity, p7-cgla-first-lemma, p7-cgla-third-lemma, p7-cgla-root-density, p7-cgla-parabola, p7-cgla-slopes, p7-cgla-limit-experiment, p7-cgla-envelope]
+sources: [vandervaart1998, lecam1960a, hajeksidak1967, lecam1972, lecam1986, vandervaart1991, vandervaart1997, vandervaart2002, mathlib2026]
+source: content/P7-mathematical-statistics/10-contiguity/chapter.yaml
+source_hash: "18ebdd6b"
+translator: agent
+reviewed_by: ""

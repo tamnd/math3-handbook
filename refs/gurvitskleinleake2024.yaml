@@ -1,0 +1,12 @@
+key: gurvitskleinleake2024
+type: inproceedings
+authors: [Leonid Gurvits, Nathan Klein, Jonathan Leake]
+title: "From Trees to Polynomials and Back Again: New Capacity Bounds with Applications to TSP"
+venue: "51st International Colloquium on Automata, Languages, and Programming (ICALP 2024), LIPIcs 297"
+publisher: Schloss Dagstuhl, Leibniz-Zentrum für Informatik
+year: 2024
+pages: "79:1-79:20"
+doi: 10.4230/LIPIcs.ICALP.2024.79
+arxiv: "2311.09072"
+open: true
+note: "A shorter analysis of the algorithm of 2021 with the larger gain 2.18 times 10^(-34)."

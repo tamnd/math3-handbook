@@ -23,7 +23,7 @@ Let $n \ge 0$ and $p \ge 1$, and let $M \subseteq \mathcal{O}_n^p$ be a submodul
 $$ F = \sum_{j = 1}^{m} c_jG_j \text{ on } P_1 , \qquad \sup_{P_1} |c_j| \le C \sup_P |F| . $$ {#eq:wprp-bounds}
 :::
 
-The numbers $C$ and the polydisc $P_1$ depend on $P$ and on $G_1, \dots, G_m$, and not on $F$. If the property holds for $P_1$, then it holds for each smaller polydisc.
+The number $C$ and the polydisc $P_1$ depend on $P$ and on $G_1, \dots, G_m$, and not on $F$. If the property holds for $P_1$, then it holds for each smaller polydisc.
 
 The plan of the proof: for $p = 1$ we divide by a Weierstrass polynomial of the ideal. The remainder is a vector of functions of $z'$ in a module over $\mathcal{O}_{n - 1}$, and there we use induction on $n$. For $p > 1$ we split off the first component.
 

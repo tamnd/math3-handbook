@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C7-combinatorial-optimization/00-front/01-c7-how-to-use.md
-source_hash: "1655ab99"
+source_hash: "4fcc5649"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Các kết quả về độ khó ở Chương 10 đến 12 và các cận dưới ở Mục 6.8 là ví dụ. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó, và không chứng minh nào của cuốn sách này dùng chúng.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Các kết quả về độ khó ở Chương 10 đến 12 và các cận dưới ở Mục 6.8 là ví dụ. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó. Một vài chứng minh của cuốn sách này có dùng một định lý như thế, phần lớn để có một cận về thời gian, và lần nào văn bản cũng nói rõ điều đó. Ví dụ là định lý về bài toán tách ở Mục 2.8 và các phương pháp cho bài toán quy hoạch nửa xác định ở Mục 11.5.
 
 Môn học này tiến rất nhanh, và một số kết quả còn mới hơn cuốn sách này. Ở đây, một kết quả mới chỉ có dưới dạng bản thảo được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
 

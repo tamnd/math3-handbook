@@ -1,0 +1,12 @@
+key: kleene1945
+type: article
+authors: [Stephen C. Kleene]
+title: On the interpretation of intuitionistic number theory
+journal: The Journal of Symbolic Logic
+volume: 10
+issue: 4
+year: 1945
+pages: 109-124
+doi: 10.2307/2269016
+open: false
+note: Introduces realizability by numbers of programs.
