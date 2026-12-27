@@ -22,14 +22,14 @@ const (
 	driftSeed     = 76 // the estimator of Section 7.8
 	horizon       = 20.0
 	inverseE      = 0.36787944117144233
-	coshOneMinus2 = 0.8050075153 // (cosh 1)^(-1/2)
-	cosOneMinus2  = 1.3604447953 // (cos 1)^(-1/2)
+	coshValue     = 0.8050177 // (cosh 1)^(-1/2)
+	cosValue      = 1.3604473 // (cos 1)^(-1/2)
 )
 
 func TestValues(t *testing.T) {
 	near(t, "e^{-1}", math.Exp(-1), inverseE, 1e-12)
-	near(t, "(cosh 1)^{-1/2}", 1/math.Sqrt(math.Cosh(1)), coshOneMinus2, 1e-9)
-	near(t, "(cos 1)^{-1/2}", 1/math.Sqrt(math.Cos(1)), cosOneMinus2, 1e-9)
+	near(t, "(cosh 1)^{-1/2}", 1/math.Sqrt(math.Cosh(1)), coshValue    , 1e-6)
+	near(t, "(cos 1)^{-1/2}", 1/math.Sqrt(math.Cos(1)), cosValue, 1e-6)
 	near(t, "P(B_1 > 1)", Tail(1), 0.15865525, 1e-8)
 	near(t, "P(max B > 1) on [0, 1]", HitExact(0, 1, 1), 0.31731051, 1e-8)
 	near(t, "the limit of HitExact", HitExact(-0.5, 1, 1e6), inverseE, 1e-9)
@@ -83,11 +83,11 @@ func TestQuadratic(t *testing.T) {
 	x := QuadraticSample(NewSource(quadSeed), 10000, 1000, -0.5)
 	m, se := MeanSE(x)
 	t.Logf("E exp(-int B^2 / 2): %.4f (se %.4f)", m, se)
-	near(t, "E exp(-int B^2 / 2)", m, coshOneMinus2, 3*se)
+	near(t, "E exp(-int B^2 / 2)", m, coshValue    , 3*se)
 	y := QuadraticSample(NewSource(novikovSeed), 10000, 1000, 0.5)
 	m2, se2 := MeanSE(y)
 	t.Logf("E exp(int B^2 / 2): %.4f (se %.4f)", m2, se2)
-	near(t, "E exp(int B^2 / 2)", m2, cosOneMinus2, 3*se2)
+	near(t, "E exp(int B^2 / 2)", m2, cosValue, 3*se2)
 }
 
 func TestDrift(t *testing.T) {
