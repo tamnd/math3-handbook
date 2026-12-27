@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S21-counting-and-probability/12-binomial-distribution/solutions.md
-source_hash: "97fba7e9"
+source_hash: "765ff427"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Với trung bình, đưa thừa số $np$ ra ngoài tổng, và đặt $j = k - 
 
 ::: solution exr:bdi-mean-direct
 Theo @prop:cmb-chair và @thm:bnt-binomial,
-$$ E(X) = \sum_{k=1}^{n} k \binom{n}{k} p^k q^{n-k} = np \sum_{k=1}^{n} \binom{n-1}{k-1} p^{k-1} q^{n-k} = np \sum_{j=0}^{n-1} \binom{n-1}{j} p^{j} q^{n-1-j} = np\,(p + q)^{n-1} = np. $$
+$$ \begin{aligned} E(X) &= \sum_{k=1}^{n} k \binom{n}{k} p^k q^{n-k} = np \sum_{k=1}^{n} \binom{n-1}{k-1} p^{k-1} q^{n-k} \\ &= np \sum_{j=0}^{n-1} \binom{n-1}{j} p^{j} q^{n-1-j} = np\,(p + q)^{n-1} = np. \end{aligned} $$
 :::
 
 ::: hint exr:bdi-sum

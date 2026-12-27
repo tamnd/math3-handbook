@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng và mặt phẳng
 source: content/A1-linear-algebra/01-vectors/05-lines-and-planes.md
-source_hash: "18455ffc"
+source_hash: "65621d90"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \{\, \mathbf{p} + t\mathbf{d} : t \in \mathbb{R} \,\} . $$
 Công thức $\mathbf{x} = \mathbf{p} + t\mathbf{d}$ là một [phương trình tham số]{.idx} của đường thẳng, với [tham số]{.idx} $t$.
 :::
 
+::: lean def:line
+:::
+
 Đường thẳng qua gốc tọa độ theo hướng $\mathbf{d}$ là $\operatorname{span}(\mathbf{d})$, như ở @sec:linear-combinations. Mọi đường thẳng khác là một bao tuyến tính được dời khỏi gốc tọa độ một đoạn $\mathbf{p}$. Một đường thẳng có nhiều phương trình tham số: điểm nào của nó cũng có thể đóng vai trò $\mathbf{p}$, và bội khác không nào của $\mathbf{d}$ cũng có thể làm hướng.
 
 Ở phổ thông, đường thẳng của chiếc thuyền được viết bằng một phương trình. Điểm $(x, y) = (1 + 2t, 3 - t)$ thỏa mãn $x + 2y = 1 + 2t + 6 - 2t = 7$ với mọi $t$. Hãy đọc vế trái như một tích vô hướng: $x + 2y = (1, 2) \cdot (x, y)$. Vectơ $(1, 2)$ trực giao với hướng $(2, -1)$, vì $2 - 2 = 0$. Vậy phương trình nói rằng đường thẳng là tập hợp các điểm $\mathbf{x}$ thỏa mãn $(1, 2) \cdot \mathbf{x} = 7$.
@@ -30,6 +33,9 @@ Trong không gian, một phương trình dạng này cho một mặt phẳng. H�
 Cho $\mathbf{n}$ là một vectơ trong $\mathbb{R}^3$ với $\mathbf{n} \neq \mathbf{0}$ và $c$ là một số thực. **Mặt phẳng** có phương trình $\mathbf{n} \cdot \mathbf{x} = c$ là tập hợp
 $$ \{\, \mathbf{x} \in \mathbb{R}^3 : \mathbf{n} \cdot \mathbf{x} = c \,\} . $$
 Vectơ $\mathbf{n}$ là một **vectơ pháp tuyến** của mặt phẳng, và $\mathbf{n} \cdot \mathbf{x} = c$ là một [phương trình pháp tuyến]{.idx} của mặt phẳng.
+:::
+
+::: lean def:plane
 :::
 
 Theo tọa độ, với $\mathbf{n} = (a, b, d)$, phương trình có dạng $ax + by + dz = c$. Hai điểm $\mathbf{x}$ và $\mathbf{y}$ của mặt phẳng cho $\mathbf{n} \cdot (\mathbf{x} - \mathbf{y}) = c - c = 0$: mọi mũi tên nối hai điểm của mặt phẳng đều trực giao với $\mathbf{n}$.

@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của hàm số
 source: content/N1-calculus/05-continuity/01-cont-function-limits.md
-source_hash: "406f625c"
+source_hash: "95e67385"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Một $\varepsilon$ nhỏ hơn đòi một $\delta$ nhỏ hơn. Giới hạn là
 ::: definition def:function-limit (Giới hạn của hàm số)
 Cho $D$ là một tập hợp số thực, $f : D \to \mathbb{R}$ là một hàm, và $a$ là một số thực sao cho mỗi khoảng $(a - r, a + r)$ với $r > 0$ chứa một điểm của $D$ khác $a$. Số $L$ là **giới hạn của hàm số** $f$ tại $a$, viết là $\lim_{x \to a} f(x) = L$ hay $f(x) \to L$ khi $x \to a$, nếu với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho
 $$ |f(x) - L| < \varepsilon \quad\text{với mọi } x \in D \text{ mà } 0 < |x - a| < \delta . $$ {#eq:cont-limit-def}
+:::
+
+::: lean def:function-limit
 :::
 
 Điều kiện $0 < |x - a|$ loại bỏ chính điểm $a$. Điều kiện về $a$ đúng với mọi điểm của một khoảng có nhiều hơn một điểm, và với mọi đầu mút của khoảng đó. Vậy với các hàm trên khoảng, nó không phải là một hạn chế. Nhờ điều kiện này, một hàm có nhiều nhất một giới hạn tại $a$.
@@ -63,6 +66,9 @@ Hàm $f(x) = 1 + x^2/2$ với $x < 1$ và $f(x) = x - \tfrac12$ với $x \ge 1$.
 Cho $f : D \to \mathbb{R}$, và cho $a$ là một số sao cho mỗi khoảng $(a, a + r)$ với $r > 0$ chứa một điểm của $D$. Số $L$ là **giới hạn một phía** bên phải của $f$ tại $a$, viết là $\lim_{x \to a^+} f(x) = L$, nếu với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho $|f(x) - L| < \varepsilon$ với mọi $x \in D$ mà $a < x < a + \delta$. Giới hạn bên trái, $\lim_{x \to a^-} f(x)$, định nghĩa tương tự với $a - \delta < x < a$.
 :::
 
+::: lean def:one-sided-limit
+:::
+
 Với hàm $H$ ở trên, $\lim_{x \to 0^-} H(x) = 0$ và $\lim_{x \to 0^+} H(x) = 1$: ở mỗi phía hàm là hằng số, và mọi $\delta$ đều thỏa mãn. Tại một đầu mút của một khoảng chỉ có một phía. Chẳng hạn $\lim_{x \to 0^+} \sqrt x = 0$, vì $\sqrt x < \varepsilon$ khi $0 < x < \varepsilon^2$.
 
 ::: proposition prop:cont-two-sides (Giới hạn là hai giới hạn một phía bằng nhau)
@@ -73,6 +79,9 @@ Giả sử mỗi khoảng $(a - r, a + r)$ chứa các điểm của $D$ ở c�
 Nếu $\lim_{x \to a} f(x) = L$ thì $\delta$ ứng với một $\varepsilon$ dùng được cho mỗi phía, vì $a < x < a + \delta$ và $a - \delta < x < a$ đều kéo theo $0 < |x - a| < \delta$. Ngược lại, giả sử hai giới hạn một phía đều bằng $L$, và cho $\varepsilon > 0$. Hai phía cho $\delta_1$ và $\delta_2$. Với $\delta = \min(\delta_1, \delta_2)$, mỗi $x$ mà $0 < |x - a| < \delta$ nằm ở một trong hai phía, nên $|f(x) - L| < \varepsilon$.
 :::
 
+::: lean prop:cont-two-sides
+:::
+
 Loại giới hạn cuối cùng cho $x$ tăng không bị chặn. Hàm $f(x) = \dfrac{2x + 1}{x + 1}$ có các giá trị $1.5$, $1.833\dots$, $1.990\dots$ tại $x = 1, 5, 100$. Chúng tiến đến 2, và @fig:cont-limit-at-infinity cho thấy đồ thị đi vào một dải quanh mức 2 và ở lại trong dải đó. Bây giờ câu hỏi không còn là “gần $a$ đến mức nào” mà là “lớn đến mức nào”.
 
 ::: figure fig:cont-limit-at-infinity {fig=n1-limit-at-infinity width=0.8}
@@ -81,6 +90,9 @@ Loại giới hạn cuối cùng cho $x$ tăng không bị chặn. Hàm $f(x) = 
 
 ::: definition def:limit-at-infinity (Giới hạn tại vô cùng)
 Cho $f : D \to \mathbb{R}$, trong đó $D$ không bị chặn trên. Số $L$ là **giới hạn tại vô cùng** của $f$, viết là $\lim_{x \to \infty} f(x) = L$, nếu với mỗi $\varepsilon > 0$ có một số $M$ sao cho $|f(x) - L| < \varepsilon$ với mọi $x \in D$ mà $x > M$. Giới hạn $\lim_{x \to -\infty} f(x)$ định nghĩa tương tự với $x < M$, cho một tập $D$ không bị chặn dưới.
+:::
+
+::: lean def:limit-at-infinity
 :::
 
 Với ví dụ trên, $|f(x) - 2| = \dfrac{1}{x + 1}$, và số này nhỏ hơn $\varepsilon$ khi $x > 1/\varepsilon - 1$. Vậy $M = 1/\varepsilon - 1$ thỏa mãn, và $\varepsilon = 0.2$ cho $M = 4$ như trong hình. Một dãy $(a_n)$ là một hàm trên tập $D = \{1, 2, 3, \dots\}$, và với dãy, @def:limit-at-infinity chính là @def:sequence-limit.

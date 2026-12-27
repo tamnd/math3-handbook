@@ -54,10 +54,10 @@ STEP = ["notation", "search", "unfold"]
 SEARCH = [("HAdd ℕ ℕ ℕ", "instHAdd"), ("Add ℕ", "instAddNat")]
 assert "instAddNat" in text and "instHAdd" in text
 
-ALT = ("Top row of four boxes joined by arrows: a + b, then HAdd.hAdd a b (the step is notation), then "
-       "@HAdd.hAdd ℕ ℕ ℕ (instHAdd) a b (the step is instance search), then Nat.add a b (the step is unfolding). "
-       "Below the search step, a row shows the search: the goal HAdd ℕ ℕ ℕ is solved by instHAdd, which needs the "
-       "goal Add ℕ, solved by instAddNat.")
+ALT = ("A column of four boxes joined by arrows down: a + b, then HAdd.hAdd a b (the step is notation), then "
+       "@HAdd.hAdd ℕ ℕ ℕ (instHAdd) a b (the step is the search for an instance), then Nat.add a b (the step is to "
+       "unfold). To the right of the third box, a row shows the search: the goal HAdd ℕ ℕ ℕ is solved by instHAdd, "
+       "which needs the goal Add ℕ, and an arrow down from it leads to instAddNat, which solves it.")
 
 
 @figure("f4-cls-notation", size=(4.8, 2.4), alt=ALT)

@@ -8,6 +8,9 @@ When $g$ is a primitive root modulo $n$, every unit is a power of $g$. The expon
 Let $g$ be a primitive root modulo $n$ and $a$ a unit. The **index** of $a$ to the base $g$ is the unique $k$ with $0 \leq k < \varphi(n)$ and $g^k \equiv a \pmod n$. We write it $\operatorname{ind}_g(a)$. It is also called the discrete logarithm of $a$.
 :::
 
+::: lean def:ord-index
+:::
+
 ::: proposition prop:ord-index-rules (Rules for indices)
 Let $g$ be a primitive root modulo $n$, and $a$, $b$ units. Then $g^i \equiv g^j$ exactly when $i \equiv j \pmod{\varphi(n)}$, and
 $$
@@ -39,6 +42,9 @@ The example shows a general pattern. A congruence $x^k \equiv a$ becomes the lin
 
 ::: definition def:ord-power-residue (Power residue)
 Let $n \geq 2$ and $k \geq 1$. A unit $a$ is a **k-th power residue** modulo $n$ if $x^k \equiv a \pmod n$ has a solution, and a $k$-th power nonresidue otherwise.
+:::
+
+::: lean def:ord-power-residue
 :::
 
 ::: theorem thm:ord-power-residue (Power residues and the test)

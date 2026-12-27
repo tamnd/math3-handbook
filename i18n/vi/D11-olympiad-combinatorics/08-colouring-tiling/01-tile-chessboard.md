@@ -1,7 +1,7 @@
 ---
 title: "Cách tô màu bàn cờ vua"
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/01-tile-chessboard.md
-source_hash: "98654f0e"
+source_hash: "ad56346b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một bảng trong chương này được vẽ trên giấy kẻ ô. Các ô vu�
 
 ::: definition def:tile-tiling (Cách lát)
 Một bảng là một tập hữu hạn các ô. Một hình là một tập hữu hạn các ô, và một mảnh lát của một hình là một bản sao của nó được dời đến chỗ khác, và được xoay hoặc lật nếu bài toán cho phép. Một **cách lát** một bảng $B$ bằng một tập các hình là một tập các mảnh lát của các hình này là tập con của $B$, đôi một rời nhau, và cùng nhau phủ $B$.
+:::
+
+::: lean def:tile-tiling
 :::
 
 Vậy các mảnh lát của một cách lát tạo thành một [[partition|phân hoạch]] của bảng. Một quân domino là một hình gồm hai ô có chung một cạnh, và một cách lát bằng domino là một cách lát bằng các quân domino, theo cả hai hướng. Đồ thị lưới của một bảng $B$ có các ô của $B$ làm đỉnh và một cạnh giữa hai ô có chung một cạnh. Một cách lát $B$ bằng domino chính là một [[perfect-matching|cặp ghép hoàn hảo]] của đồ thị này. Mỗi quân domino là một cạnh của cặp ghép.

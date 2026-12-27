@@ -21,9 +21,10 @@ assert SWAPS == [(9, 10), (20, 21), (27, 28)]
 CROSS = {x for p in SWAPS for x in p}
 
 ALT = ("Two rows of numbers. The top row holds 0 to 29 in order; the bottom row holds the 29 members of K in the "
-       "order in which dovetailing lists them in the stages 0 to 30. Lines join each number to its place below. "
-       "They are vertical except at 9 and 10, 20 and 21, and 27 and 28, where they cross. 22 has no line and is "
-       "marked as never halting.")
+       "order in which dovetailing lists them in the stages 0 to 30. Lines join each number to its place below. They "
+       "are vertical up to 21, except that the lines of 9 and 10 cross and those of 20 and 21 cross. 22 has no line "
+       "and is marked as never halting. After it the lines lean one place to the left, but the lines of 27 and 28 "
+       "cross.")
 
 DX = 0.45
 

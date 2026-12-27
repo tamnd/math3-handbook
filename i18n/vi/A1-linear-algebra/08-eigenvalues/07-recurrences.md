@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi tuyến tính
 source: content/A1-linear-algebra/08-eigenvalues/07-recurrences.md
-source_hash: "37da8594"
+source_hash: "59d41c52"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ trong đó các số $c_1, c_2$ được xác định bởi $a_0$ và $a_1$.
 
 ::: proof
 Các trị riêng $r_1 \neq r_2$ phân biệt, nên theo @cor:distinct-eigenvalues, $(r_1, 1)$ và $(r_2, 1)$ lập thành một cơ sở gồm các vectơ riêng. Theo @prop:eig-recurrence, $\mathbf{u}_k = c_1 r_1^k(r_1, 1) + c_2 r_2^k(r_2, 1)$ với các số $c_1, c_2$ nào đó. Thành phần thứ hai là $a_k$. Với $k = 0$ và $k = 1$, công thức cho $c_1 + c_2 = a_0$ và $c_1 r_1 + c_2 r_2 = a_1$, một hệ có nghiệm duy nhất vì $r_1 \neq r_2$.
+:::
+
+::: lean cor:eig-two-term
 :::
 
 Nếu các nghiệm là số phức, công thức vẫn đúng với $c_1, c_2$ phức, và @sec:complex-eigenvalues biến nó thành một công thức thực với sin và côsin.

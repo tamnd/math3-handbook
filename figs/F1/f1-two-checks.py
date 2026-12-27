@@ -11,8 +11,8 @@ from mhb.figlib import FULL, figure, tint
 ALT = ("Three boxes in a row, from left to right: 'what you mean', 'the statement' and 'the proof'. A dashed arrow "
        "marked 'you write it' goes from 'what you mean' to 'the statement', with the words 'only you check this' "
        "below it. A solid arrow marked 'proves' goes from 'the proof' to 'the statement'. Under the proof are two "
-       "shaded boxes, 'a reader: each step, with some trust' and 'Lean: each step, with no trust', each with an "
-       "arrow up to the proof.")
+       "shaded boxes, 'a reader checks, with some trust' and 'Lean checks, with no trust', each with an arrow up to "
+       "the proof.")
 
 H = 0.46
 BOXES = {"mean": (0.65, 0.0, 1.3), "stmt": (2.85, 0.0, 1.4), "proof": (4.75, 0.0, 1.1)}

@@ -1,7 +1,7 @@
 ---
 title: Nghiệm và điểm bất động
 source: content/N1-calculus/06-intervals/02-int-roots-fixed-points.md
-source_hash: "652e6153"
+source_hash: "6ed84446"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Với $x^3 - 10x^2 - 5$, chứng minh cho $S = 15$ và $M = 30$. Khi đó $p(30)
 Cho $f : D \to \mathbb{R}$. Một điểm $p \in D$ với $f(p) = p$ là một **điểm bất động** của $f$.
 :::
 
+::: lean def:int-fixed-point
+:::
+
 Trên đồ thị, một điểm bất động là một điểm mà tại đó đồ thị gặp đường chéo $y = x$. @fig:int-fixed-point vẽ hai ánh xạ từ $[0, 1]$ vào $[0, 1]$. Một đồ thị trong hình vuông đơn vị bắt đầu ở cạnh trái, tại hoặc phía trên đường chéo, và kết thúc ở cạnh phải, tại hoặc phía dưới đường chéo. Nếu ta vẽ nó mà không nhấc bút, nó phải gặp đường chéo.
 
 ::: figure fig:int-fixed-point {fig=n1-fixed-point-diagonal width=0.9}
@@ -43,6 +46,9 @@ Cho $f : [a, b] \to [a, b]$ liên tục. Khi đó $f$ có một điểm bất đ
 
 ::: proof
 Đặt $g(x) = f(x) - x$, đây là một hàm liên tục trên $[a, b]$. Vì $f(a) \ge a$ và $f(b) \le b$, ta có $g(a) \ge 0 \ge g(b)$. Theo @thm:intermediate-value, có một $p \in [a, b]$ với $g(p) = 0$, tức là $f(p) = p$.
+:::
+
+::: lean prop:fixed-point-interval
 :::
 
 ::: example ex:int-fixed-points (Điểm bất động)
@@ -65,6 +71,9 @@ Cho $f$ liên tục trên $[0, 1]$ với $f(0) = f(1)$. Khi đó có một $x \i
 Đặt $g(x) = f(x + \tfrac12) - f(x)$ với $x \in [0, \tfrac12]$. Hàm này liên tục, và
 $$ g(0) + g(\tfrac12) = \big(f(\tfrac12) - f(0)\big) + \big(f(1) - f(\tfrac12)\big) = f(1) - f(0) = 0 . $$
 Vậy $g(0)$ và $g(\tfrac12)$ hoặc có một số bằng $0$, hoặc trái dấu. Trong cả hai trường hợp, @thm:intermediate-value cho một $x \in [0, \tfrac12]$ với $g(x) = 0$.
+:::
+
+::: lean prop:int-half-chord
 :::
 
 Cùng ý tưởng đó với $g(x) = f(x + \tfrac1n) - f(x)$ cho một dây cung dài $1/n$ với mỗi $n \ge 1$. Với những độ dài không có dạng $1/n$, khẳng định có thể sai; @exr:int-universal-chord trình bày cả hai phần.

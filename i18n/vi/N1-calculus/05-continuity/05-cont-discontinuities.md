@@ -1,7 +1,7 @@
 ---
 title: Các loại điểm gián đoạn
 source: content/N1-calculus/05-continuity/05-cont-discontinuities.md
-source_hash: "7a9eb159"
+source_hash: "58fbf3d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một bãi đỗ xe thu 2 euro cho mỗi giờ đã bắt đầu. Đỗ $t$ gi�
 Cho $f$ xác định trên một khoảng quanh $a$. Nếu cả hai giới hạn một phía $f(a^-) = \lim_{x \to a^-} f(x)$ và $f(a^+) = \lim_{x \to a^+} f(x)$ tồn tại và khác nhau thì $f$ có một **gián đoạn bước nhảy** tại $a$, và số $f(a^+) - f(a^-)$ là bước nhảy của $f$ tại $a$.
 :::
 
+::: lean def:jump-discontinuity
+:::
+
 ::: definition def:cont-removable (Gián đoạn bỏ được)
 Nếu $\lim_{x \to a} f(x) = L$ tồn tại nhưng $f(a) \ne L$ thì $f$ có một **gián đoạn bỏ được** tại $a$.
+:::
+
+::: lean def:cont-removable
 :::
 
 Cái tên nói lên điều ta làm được: đổi giá trị duy nhất $f(a)$ thành $L$, và hàm mới liên tục tại $a$. Tương tự, một hàm không xác định tại $a$ nhưng có giới hạn tại đó có thể được mở rộng thành một hàm liên tục tại $a$. Hàm $(x^2 - 1)/(x - 1)$ trở thành $x + 1$, với giá trị 2 tại 1. Không thể bỏ một bước nhảy theo cách này: không có giá trị nào tại $a$ gần cả $f(a^-)$ lẫn $f(a^+)$.

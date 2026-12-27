@@ -1,7 +1,7 @@
 ---
 title: Bội
 source: content/A1-linear-algebra/08-eigenvalues/05-multiplicities.md
-source_hash: "05fa61dc"
+source_hash: "03469e60"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,14 @@ Các mũi tên đi từ các điểm $\mathbf{x}$ trên đường tròn đơn v�
 Cho $\lambda$ là một trị riêng của ma trận $A$ cỡ $n \times n$. **Bội đại số** của $\lambda$ là số $m$ lớn nhất sao cho $(t - \lambda)^m$ chia hết $p_A(t)$. Đó là số lần $\lambda$ xuất hiện như một nghiệm của đa thức đặc trưng.
 :::
 
+::: lean def:algebraic-multiplicity
+:::
+
 ::: definition def:geometric-multiplicity (Bội hình học)
 **Bội hình học** của một trị riêng $\lambda$ của $A$ là số chiều của không gian riêng của nó, $\dim E_\lambda = n - \operatorname{rank}(A - \lambda I)$.
+:::
+
+::: lean def:geometric-multiplicity
 :::
 
 Trong mục này, ta viết $t$ cho biến của $p_A$, để $\lambda$ vẫn là một trị riêng cố định.
@@ -67,6 +73,9 @@ Cho $A$ là ma trận cỡ $n \times n$ có đa thức đặc trưng là tích c
 So sánh bậc, ta có $m_1 + \dots + m_k = n$. Theo @thm:multiplicity-bound, $\dim E_{\lambda_i} \le m_i$ với mọi $i$, nên
 $$ \sum_i \dim E_{\lambda_i} \le \sum_i m_i = n , $$
 và dấu bằng xảy ra khi và chỉ khi mọi đẳng thức $\dim E_{\lambda_i} = m_i$ đều đúng. Theo @thm:diagonalizable-criterion, dấu bằng chính là điều kiện để $A$ chéo hóa được.
+:::
+
+::: lean cor:eig-diagonalizable-multiplicities
 :::
 
 Một ma trận không chéo hóa được gọi là [khiếm khuyết]{.idx}. Theo hệ quả trên, một ma trận khiếm khuyết có các trị riêng thực thì có một trị riêng lặp mà không gian riêng của nó quá nhỏ. Một trị riêng có bội đại số 1 không bao giờ gây rắc rối, vì khi đó $1 \le \dim E_\lambda \le 1$.

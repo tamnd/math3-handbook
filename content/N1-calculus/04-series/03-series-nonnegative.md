@@ -36,6 +36,9 @@ Let $0 \le a_n \le b_n$ for all $n \ge N$.
 By @prop:ser-tail we may drop the terms before $N$ and assume $N = 1$. The partial sums satisfy $a_1 + \dots + a_n \le b_1 + \dots + b_n \le B$, where $B = \sum b_n$, because each term of the increasing sequence of partial sums of $\sum b_n$ is at most its limit. So the partial sums of $\sum a_n$ are bounded by $B$, and $\sum a_n$ converges by @prop:ser-nonneg-bounded. Its sum is at most $B$ by @prop:limit-preserves-le. Part 2 is part 1 read backward: if $\sum b_n$ converged, $\sum a_n$ would converge.
 :::
 
+::: lean thm:comparison-test
+:::
+
 To use the test, guess the size of $a_n$ for large $n$ and compare with a series that you know. The geometric series, the harmonic series and $\sum 1/n^2$ are the first ones to try.
 
 ::: example ex:ser-comparison (Three comparisons)
@@ -56,6 +59,9 @@ Let $a_n > 0$ and $b_n > 0$, and let $a_n / b_n \to c$ with $0 < c < \infty$. Th
 
 ::: proof
 Take $\varepsilon = c/2$ in the definition of the limit. There is an $N$ with $|a_n/b_n - c| < c/2$, so $\tfrac{c}{2} b_n < a_n < \tfrac{3c}{2} b_n$, for $n \ge N$. If $\sum b_n$ converges, so does $\sum \tfrac{3c}{2} b_n$ (@prop:ser-linear), and the right inequality with @thm:comparison-test shows that $\sum a_n$ converges. If $\sum a_n$ converges, the left inequality shows in the same way that $\sum b_n$ converges.
+:::
+
+::: lean prop:ser-limit-comparison
 :::
 
 ::: example ex:ser-limit-comparison (Leading terms decide)
@@ -82,6 +88,9 @@ $$ s_{2^k} \ge a_1 + \sum_{j=1}^{k} 2^{j-1} a_{2^j} \ge \frac12 t_k . $$
 If $(t_k)$ is bounded, the first inequality bounds $s_n$ for $n \le 2^{k+1} - 1$, and so for all $n$. If $(s_n)$ is bounded, the second inequality bounds $(t_k)$. By @prop:ser-nonneg-bounded both series converge or both diverge.
 :::
 
+::: lean prop:ser-condensation
+:::
+
 The condensed series $\sum 2^j a_{2^j}$ samples only the terms at powers of 2, but each sample counts $2^j$ times. For $a_n = 1/n$ it is $\sum 1$, which diverges: this is the harmonic series again. For $a_n = 1/n^p$ it is a geometric series.
 
 ::: proposition prop:p-series (The p-series)
@@ -92,6 +101,9 @@ Let $p$ be a rational number. The series $\sum_{n=1}^\infty \frac{1}{n^p}$ conve
 If $p \le 0$, then $1/n^p = n^{-p} \ge 1$, so the terms do not tend to 0 and the series diverges by @prop:ser-terms-to-zero. Let $p > 0$. Then $n^p$ increases with $n$, so $a_n = 1/n^p$ decreases, and condensation applies. The condensed series is
 $$ \sum_{j=0}^\infty 2^j \frac{1}{(2^j)^p} = \sum_{j=0}^\infty \bigl(2^{1-p}\bigr)^j , $$
 a geometric series with the ratio $r = 2^{1-p}$. It converges exactly when $r < 1$, that is, when $1 - p < 0$. By @prop:ser-condensation the $p$-series converges exactly when $p > 1$.
+:::
+
+::: lean prop:p-series
 :::
 
 The proposition asks for rational $p$ only because powers $x^p$ with real exponents come in Chapter 16. The proof does not change for real $p$. @fig:ser-p-series-map shows the three cases that matter most.

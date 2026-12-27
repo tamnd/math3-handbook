@@ -16,12 +16,18 @@ $$ G \cdot x = \{ g \cdot x : g \in G \} $$
 of the points to which an element of $G$ moves $x$.
 :::
 
+::: lean def:act-orbit
+:::
+
 ::: proposition prop:act-orbits-partition (Orbits form a partition)
 Let $G$ act on $X$. The relation $x \sim y$ when $y = g \cdot x$ for some $g \in G$ is an [[equivalence-relation|equivalence relation]], and its classes are the orbits. So the orbits form a [[partition]] of $X$: each point lies in exactly one orbit.
 :::
 
 ::: proof
 The relation is reflexive, since $x = e \cdot x$. It is symmetric: if $y = g \cdot x$, then $x = g^{-1} \cdot y$. It is transitive: if $y = g \cdot x$ and $z = h \cdot y$, then $z = (hg) \cdot x$. The class of $x$ is the set of all $g \cdot x$, the orbit $G \cdot x$. The classes of an equivalence relation form a partition (@thm:equivalence-partition).
+:::
+
+::: lean prop:act-orbits-partition
 :::
 
 The proof uses each rule of a group once: the identity for reflexive, inverses for symmetric and products for transitive. The cosets of a subgroup are a special case. The subgroup $H$ acts on $G$ by $h \cdot x = xh^{-1}$ (@pit:act-right-multiplication), and the orbit of $x$ is the left coset $xH$. So @prop:act-orbits-partition proves @prop:cos-cosets-partition again.
@@ -32,6 +38,9 @@ The proof uses each rule of a group once: the identity for reflexive, inverses f
 Let $G$ act on $X$ and let $x \in X$. The **stabilizer** of $x$ is the set
 $$ G_x = \{ g \in G : g \cdot x = x \} $$
 of the elements that fix $x$.
+:::
+
+::: lean def:act-stabilizer
 :::
 
 ::: proposition prop:act-stabilizer-subgroup (Stabilizers are subgroups)
@@ -46,6 +55,9 @@ Let $G$ act on $X$. Then:
 2. @exr:act-stabilizer-conjugate asks you to prove this part.
 :::
 
+::: lean prop:act-stabilizer-subgroup
+:::
+
 So the points of one orbit have conjugate stabilizers. The stabilizers of the points of different orbits can be different groups, as the next examples show.
 
 ::: definition def:act-fixed-points (Fixed points and transitive actions)
@@ -53,6 +65,9 @@ Let $G$ act on $X$.
 
 1. For $g \in G$, the **fixed-point set** of $g$ is $X^g = \{ x \in X : g \cdot x = x \}$. The set of the points fixed by every element of $G$ is $X^G$.
 2. The action is **transitive** when there is only one orbit, that is, when for all $x, y \in X$ there is a $g \in G$ with $g \cdot x = y$.
+:::
+
+::: lean def:act-fixed-points
 :::
 
 A point $x$ lies in $X^G$ exactly when its orbit is $\{x\}$, or when $G_x = G$. The kernel of the action is the intersection of all the stabilizers.

@@ -24,9 +24,9 @@ S = scores(ARCS, V)
 assert S["v"] == 3 == max(S.values()) and "v" in kings(ARCS, V)
 POS = {"v": (0.0, 0.0), "a": (1.0, 1.0), "b": (1.5, 0.0), "c": (1.0, -1.0), "d": (2.5, 0.9), "e": (2.5, -0.7)}
 
-ALT = ("Six dots. The dot v on the left has thick colored arrows to a, b and c in a column to its right. Dashed "
-       "colored arrows go from a to d and from b to e, two dots further right. Thin arrows join the other pairs, "
-       "among them arrows from d and from e back to v.")
+ALT = ("Six dots. The dot v on the left has thick colored arrows to a, b and c to its right. Dashed colored arrows "
+       "go from a to d and from b to e, two dots further right. Thin arrows join the other pairs, among them arrows "
+       "from d and from e back to v.")
 
 
 @figure("d3-dig-king", size=(3.0, 2.2), alt=ALT)

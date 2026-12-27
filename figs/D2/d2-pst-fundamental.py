@@ -38,7 +38,7 @@ assert len(DES) == sum(W[i] < i + 1 for i in range(N)) == 3
 
 ALT = ("Left: three cycles of arrows. The first joins 3 and 1, the second is a loop at 5, the third goes 7, 4, 2, 6 "
        "and back to 7. Right: the word 3 1 5 7 4 2 6, with the records 3, 5 and 7 in boxes and vertical bars before "
-       "them; brackets under the word group 3 1, 5 and 7 4 2 6.")
+       "5 and 7; brackets under the word group 3 1, 5 and 7 4 2 6.")
 
 
 def cycle(c, centre, cyc, r):

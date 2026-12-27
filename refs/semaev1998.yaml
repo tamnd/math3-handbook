@@ -1,0 +1,12 @@
+key: semaev1998
+type: article
+authors: [Igor A. Semaev]
+title: "Evaluation of discrete logarithms in a group of p-torsion points of an elliptic curve in characteristic p"
+journal: Mathematics of Computation
+volume: 67
+number: 221
+year: 1998
+pages: 353-356
+doi: 10.1090/S0025-5718-98-00887-4
+open: true
+note: A polynomial-time algorithm for the discrete logarithm in a group of order p on a curve in characteristic p, found at the same time as the attacks of Satoh and Araki and of Smart.

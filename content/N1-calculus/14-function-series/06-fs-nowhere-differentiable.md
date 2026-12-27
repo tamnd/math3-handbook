@@ -15,6 +15,9 @@ The M-test with $M_k = 2^{-k}$ shows at once that $W$ is continuous. The proof t
 $$ T(x) = \sum_{k=0}^\infty \frac{s(2^k x)}{2^k} , \qquad x \in \mathbb{R} . $$ {#eq:fs-takagi}
 :::
 
+::: lean def:fs-takagi
+:::
+
 The terms satisfy $0 \le s(2^k x)/2^k \le 2^{-k-1}$, and $\sum_{k \ge 0} 2^{-k-1} = 1$, so the series converges at each $x$ and $0 \le T(x) \le 1$. Each term is continuous, since $|s(x) - s(y)| \le |x - y|$: for each integer $m$, $|x - m| \le |x - y| + |y - m|$, so $s(x) \le |x - y| + s(y)$, and the same with $x$ and $y$ exchanged. By @cor:fs-termwise, $T$ is continuous on each $[a, b]$, so on $\mathbb{R}$. Its graph is in @fig:fs-blancmange.
 
 ::: example ex:fs-takagi-values (Values of Takagi's function)
@@ -53,6 +56,9 @@ $$ D_n = \frac{T(v_n) - T(u_n)}{2^{-n}} = \sum_{k=0}^\infty 2^{n-k} \big( s(2^k 
 For $k \ge n$ the numbers $2^k u_n$ and $2^k v_n$ are integers, so the term is 0. For $k < n$ the points $2^k u_n$ and $2^k v_n$ are neighbouring multiples of $2^{k-n}$. Each half-integer $\tfrac m2$ is a multiple of $2^{k-n}$, since $n - k \ge 1$, so no half-integer lies strictly between the two points. Hence $s$ is linear on the interval between them, with slope $\pm 1$, and $s(2^k v_n) - s(2^k u_n) = \pm 2^{k-n}$. So
 $$ D_n = \sum_{k=0}^{n-1} (\pm 1) , $$
 a sum of $n$ terms, each $1$ or $-1$. Such a sum is an even integer when $n$ is even and an odd integer when $n$ is odd. So $D_{n+1} - D_n$ is an odd integer, and $|D_{n+1} - D_n| \ge 1$ for all $n$. The sequence $(D_n)$ is not a Cauchy sequence, so it has no limit. If $T$ had a derivative at $x$, @lem:fs-straddle would give $D_n \to T'(x)$. Hence $T$ has no derivative at $x$.
+:::
+
+::: lean thm:fs-takagi-nowhere
 :::
 
 For $x = \tfrac13$ the first slopes are $D_1, \dots, D_6 = 1, 0, 1, 0, 1, 0$, and for $x = 0$ they are $D_n = n$. In both cases the chords near $x$ do not settle to one slope. Each window of the graph contains a copy of the whole graph, as in @fig:fs-blancmange (b), so the corners repeat at every scale.

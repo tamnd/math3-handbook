@@ -8,6 +8,9 @@ The proof of @thm:jh-jordan-holder uses induction on $|G|$, so it needs a finite
 A **refinement** of a subnormal series is a subnormal series that contains all the terms of the first one, in the same order, and possibly more terms between them.
 :::
 
+::: lean def:jh-refinement
+:::
+
 The series $\mathbb{Z}/12 \supseteq \langle 2 \rangle \supseteq \langle 4 \rangle \supseteq \{0\}$ is a refinement of $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$. A refinement may repeat a term, and then it has a trivial factor. Every series is a refinement of itself.
 
 ## The Zassenhaus lemma

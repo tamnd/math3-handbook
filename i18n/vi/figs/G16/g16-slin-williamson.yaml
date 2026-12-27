@@ -1,0 +1,7 @@
+# The labels of figs/G16/g16-slin-williamson.py in Vietnamese.
+'(a)~area 1.814': '(a)~diện tích 1.814'
+'(b)~area 2.221': '(b)~diện tích 2.221'
+'(c)~area 1.814': '(c)~diện tích 1.814'
+'(d)~area 3.142': '(d)~diện tích 3.142'
+alt:
+  g16-slin-williamson: "Bốn khung. Khung thứ nhất có một hình elip nghiêng trong mặt phẳng của q1 và q2, khung thứ hai có một hình elip đứng trong mặt phẳng của q1 và p1. Khung thứ ba và khung thứ tư có các đĩa, đĩa thứ hai lớn hơn đĩa thứ nhất."

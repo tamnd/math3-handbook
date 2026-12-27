@@ -197,7 +197,7 @@ This is a theorem of Gromoll and Meyer [@gromollmeyer1974]. We show that the quo
 We call `BoundaryOrders(25)`, since $4 \cdot 25 - 1 = 99$. The list has $24$ entries. The first nine are in the table of @sec:exot-computing. Some of the others are:
 
 | $k$ | dimension | order of $bP_{4k}$ | digits |
-| --- | --- | --- | --- |
+| --- | ------- | ------------------------------------ | ----- |
 | 11 | 43 | 341653284209033216 | 18 |
 | 12 | 47 | 8316321134799694594048 | 22 |
 | 13 | 51 | 740764429532373450752 | 21 |

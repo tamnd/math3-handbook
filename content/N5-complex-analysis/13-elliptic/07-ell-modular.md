@@ -7,7 +7,7 @@ Two lattices $\Lambda$ and $c\Lambda$ with $c \ne 0$ give the same theory: $z \m
 ## Scaling
 
 Each term of @eq:ell-wp and @eq:ell-eisenstein scales in a simple way. For $c \ne 0$,
-$$ \wp(cz; c\Lambda) = c^{-2} \wp(z; \Lambda) , \qquad G_k(c\Lambda) = c^{-k} G_k(\Lambda) , \qquad g_2(c\Lambda) = c^{-4} g_2(\Lambda) , \qquad g_3(c\Lambda) = c^{-6} g_3(\Lambda) . $$ {#eq:ell-scaling}
+$$ \begin{gathered} \wp(cz; c\Lambda) = c^{-2} \wp(z; \Lambda) , \qquad G_k(c\Lambda) = c^{-k} G_k(\Lambda) , \\ g_2(c\Lambda) = c^{-4} g_2(\Lambda) , \qquad g_3(c\Lambda) = c^{-6} g_3(\Lambda) . \end{gathered} $$ {#eq:ell-scaling}
 We call $\Lambda$ and $c\Lambda$ *similar*. Every lattice $\mathbb{Z}\omega_1 + \mathbb{Z}\omega_2$ is similar to $\omega_1^{-1} \Lambda = \mathbb{Z} + \mathbb{Z} \tau$ with $\tau = \omega_2/\omega_1$. If $\operatorname{Im} \tau < 0$, we exchange $\omega_1$ and $\omega_2$. So we may take $\tau$ in the upper half plane $\mathbb{H} = \{ \tau : \operatorname{Im} \tau > 0 \}$, and we write $\Lambda_\tau = \mathbb{Z} + \mathbb{Z}\tau$.
 
 Different $\tau$ can give similar lattices, because a lattice has many bases. For example $\Lambda_{\tau + 1} = \Lambda_\tau$ and $\Lambda_{-1/\tau} = \tau^{-1} \Lambda_\tau$.

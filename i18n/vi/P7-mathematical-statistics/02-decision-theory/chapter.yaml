@@ -1,0 +1,9 @@
+title: "Lý thuyết quyết định: rủi ro, tính chấp nhận được, quy tắc Bayes và quy tắc minimax"
+budget: 34
+concepts: [decision-problem-statistical, decision-rule, randomized-decision-rule, risk-function, admissible-rule, bayes-rule, generalized-bayes-rule, minimax-rule, least-favorable-prior, blyth-method, stein-identity, james-stein-estimator, shrinkage-estimator, risk-set, complete-class, equivariant-estimator, pitman-estimator]
+figures: [p7-dcsn-two-risks, p7-dcsn-posterior-loss, p7-dcsn-beta-priors, p7-dcsn-blyth, p7-dcsn-stein-risk, p7-dcsn-players, p7-dcsn-risk-set, p7-dcsn-shifts, p7-dcsn-bounded-mean]
+sources: [lehmann1998, efronmorris1975, efronmorris1977, wald1949a, hodgeslehmann1950, hodgeslehmann1951, blyth1951, stein1955, stein1956a, stein1981, pitman1939, brown1971a, casellastrawderman1981, arorahazankale2012, mathlib2026]
+source: content/P7-mathematical-statistics/02-decision-theory/chapter.yaml
+source_hash: "badd9ba9"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,11 @@
+# The labels of figs/D14/d14-shrp-scale.py in Vietnamese.
+'approximate counting': 'đếm gần đúng'
+'exact counting': 'đếm chính xác'
+'levels of the hierarchy': 'các mức của hệ phân cấp'
+'$\mathrm{P}$': '$\mathrm{P}$'
+'$\mathrm{NP}$': '$\mathrm{NP}$'
+'$\mathrm{PH}$': '$\mathrm{PH}$'
+'$\mathrm{P}^{\mathrm{\#P}}$': '$\mathrm{P}^{\mathrm{\#P}}$'
+'$\mathrm{PSPACE}$': '$\mathrm{PSPACE}$'
+alt:
+  d14-shrp-scale: "Một hàng các lớp từ trái sang phải, được nối bằng các mũi tên: P, NP, Delta 2, Sigma 2, Delta 3, Sigma 3, dấu ba chấm, PH, P với một lời sấm trong #P, và PSPACE. Một dấu ngoặc phía trên các lớp từ P đến PH có dòng chữ “các mức của hệ phân cấp”. Hộp của Delta 3 được tô, và một mũi tên từ bên dưới có dòng chữ “đếm gần đúng” chỉ vào hộp này. Hộp của P với một lời sấm trong #P cũng được tô, và một mũi tên có dòng chữ “đếm chính xác” chỉ vào hộp này."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.1pt" height="97.32pt" viewBox="0 0 281.1 97.32">
 <!-- figure f3-cho-zorn-proof from figs/F3/f3-cho-zorn-proof.py, function zorn_proof; fig:cho-zorn-proof -->
-<metadata id="m3-figure">{"name": "f3-cho-zorn-proof", "source": "figs/F3/f3-cho-zorn-proof.py", "function": "zorn_proof", "labels": ["fig:cho-zorn-proof"], "sha256": "8cfd5385e69aafe224c6c16f149e2d3adb3a9ecd3dfd8a8b1fa070c50daa075c", "alt": "Points on a rising path from left to right: x_0, x_1, x_2, x_3, x_4 close together, a gap, then x_omega and x_omega+1. Each point lies above the ones before it. A dashed line marks that x_omega is an upper bound of all the x_n, and the caption under the path says each step picks a strict upper bound with the choice function."}</metadata>
+<metadata id="m3-figure">{"name": "f3-cho-zorn-proof", "source": "figs/F3/f3-cho-zorn-proof.py", "function": "zorn_proof", "labels": ["fig:cho-zorn-proof"], "sha256": "c4f6ec463603736892732cb7fabc636012bef5a442eef52f643d95578b651460", "alt": "Points on a rising path from left to right: x_0, x_1, x_2, x_3, x_4 close together, a gap, then x_omega and x_omega+1. Each point lies above the ones before it. A dashed line marks that x_omega is an upper bound of all the x_n, and the caption under the path says each step picks a strict upper bound of the points before it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

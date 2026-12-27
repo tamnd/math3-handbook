@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-hmsg-cbc-forgery.py in Vietnamese.
+'queries': 'truy vấn'
+'forgery': 'giả mạo'
+alt:
+  c9-hmsg-cbc-forgery: "Hàng trên: hai truy vấn. Khối 41 đi vào một hộp E_k và cho thẻ aa; khối 42 đi vào một hộp E_k khác và cho thẻ b5. Hàng dưới: thông điệp giả mạo. Khối 41 đi vào E_k và cho aa; tại một hình tròn có dấu cộng, khối thứ hai e8 được cộng vào, và kết quả là 42; một hộp E_k thứ hai, được tô màu, cho b5, là thẻ của truy vấn thứ hai."

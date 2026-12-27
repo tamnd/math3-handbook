@@ -55,6 +55,9 @@ Let `f : α → β` be constant on the classes of `s`. Then there is exactly one
 Existence: `g = Quotient.lift f h`, and `g ⟦a⟧ = f a` holds by the rule of computation of the lift. Uniqueness: let `g` have the property. By function extensionality it is enough to show that `g q` and the lift agree at each `q`, and by `Quot.ind` it is enough to show it at each `⟦a⟧`. There both are `f a`. ∎
 :::
 
+::: lean thm:sfq-lift
+:::
+
 The proof of uniqueness in Lean is three lines:
 
 ```lean

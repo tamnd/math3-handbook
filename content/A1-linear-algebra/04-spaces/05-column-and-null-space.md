@@ -10,10 +10,16 @@ $$ C(A) = \operatorname{span}(\mathbf{a}_1, \dots, \mathbf{a}_n), $$
 a subset of $\mathbb{R}^m$.
 :::
 
+::: lean def:column-space
+:::
+
 ::: definition def:null-space (Null space)
 Let $A$ be an $m \times n$ matrix. The **null space** of $A$ is the set of the solutions of $A\mathbf{x} = \mathbf{0}$,
 $$ N(A) = \{\, \mathbf{x} \in \mathbb{R}^n : A\mathbf{x} = \mathbf{0} \,\}, $$
 a subset of $\mathbb{R}^n$.
+:::
+
+::: lean def:null-space
 :::
 
 By @eq:matrix-vector, $A\mathbf{x} = x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n$ is the linear combination of the columns with the entries of $\mathbf{x}$ as weights. As $\mathbf{x}$ runs over $\mathbb{R}^n$, the weights run over all lists of $n$ numbers, so

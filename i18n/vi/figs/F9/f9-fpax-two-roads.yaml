@@ -1,0 +1,7 @@
+# The labels of figs/F9/f9-fpax-two-roads.py in Vietnamese.
+'$M \text{ and } G$': '$M \text{ và } G$'
+'no proof of CH': 'không suy được CH'
+'Boolean values, Lean 3': 'giá trị Boole, Lean 3'
+'countable models, Isabelle/ZF': 'mô hình đếm được, Isabelle/ZF'
+alt:
+  f9-fpax-two-roads: "Hai con đường từ một hộp ở bên trái, poset Fn(omega_2 nhân omega, 2), đến một hộp ở bên phải, “không suy được CH”, tức là không có chứng minh nào của CH. Con đường phía trên đi qua đại số các tập mở chính quy của 2 mũ omega_2 nhân omega, qua lớp V^B, và qua “giá trị của CH là 0”. Phía trên nó có chữ “giá trị Boole, Lean 3”. Con đường phía dưới đi qua M và G, qua M[G], và qua “phủ định của CH đúng trong M[G]”. Phía dưới nó có chữ “mô hình đếm được, Isabelle/ZF”. Mũi tên cuối cùng của con đường phía dưới là nét đứt."

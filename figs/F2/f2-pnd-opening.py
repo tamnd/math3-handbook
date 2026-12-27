@@ -211,8 +211,8 @@ ALT = ("Left: a derivation tree. At the top are the assumptions p implies q, lab
        "implication elimination they give q. With the assumption not q, labelled 2, implication elimination gives "
        "falsum. Implication introduction with label 1 gives not p, with label 2 gives not q implies not p, and with "
        "label 3 gives the conclusion: p implies q implies (not q implies not p). The three assumptions are in "
-       "brackets, since they are discharged. Right: the same proof as a paragraph of seven sentences, each with the "
-       "name of the rule that it uses.")
+       "brackets, since they are discharged. Right: the same proof in seven numbered lines, the last five with the "
+       "names of the rules that they use.")
 
 
 @figure("f2-pnd-opening", size=(FULL, 2.2), alt=ALT)

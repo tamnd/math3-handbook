@@ -1,7 +1,7 @@
 ---
 title: Nghịch đảo Möbius
 source: content/T1-elementary-number-theory/05-arithmetic-functions/05-arf-mobius.md
-source_hash: "4505c771"
+source_hash: "9d8ec056"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Nói cách khác, $\mu * \mathbf{1} = \varepsilon$.
 Cả hai vế đều nhân tính, vế trái theo @thm:arf-multiplicative-sum. Tại một lũy thừa nguyên tố $p^a$ với $a \geq 1$, vế trái bằng $\mu(1) + \mu(p) = 1 - 1 = 0$, vì $\mu(p^j) = 0$ với $j \geq 2$. Giá trị này trùng với $\varepsilon(p^a) = 0$.
 :::
 
+::: lean prop:arf-mobius-sum
+:::
+
 Để thấy trực tiếp, cho $n > 1$ có $r \geq 1$ ước nguyên tố phân biệt. Các ước không có ước chính phương của $n$ là tích các tập con của các số nguyên tố này, và $\binom{r}{j}$ ước trong số đó có $j$ thừa số. Vậy tổng bằng $\sum_j (-1)^j \binom{r}{j} = (1 - 1)^r = 0$.
 
 ::: theorem thm:arf-mobius-inversion (Nghịch đảo Möbius)
@@ -31,6 +34,9 @@ $$
 
 ::: proof
 Mệnh đề bên trái nói $g = f * \mathbf{1}$, và mệnh đề bên phải nói $f = g * \mu$. Nếu $g = f * \mathbf{1}$, thì $g * \mu = f * (\mathbf{1} * \mu) = f * \varepsilon = f$ theo @prop:arf-convolution-rules và @prop:arf-mobius-sum. Nếu $f = g * \mu$, thì $f * \mathbf{1} = g * (\mu * \mathbf{1}) = g$ theo cùng cách.
+:::
+
+::: lean thm:arf-mobius-inversion
 :::
 
 Sự tương đương này là **công thức nghịch đảo Möbius**. Möbius tìm ra nó năm 1832, trong một bài báo về phép nghịch đảo chuỗi [@mobius1832]. Mỗi khi một đại lượng $g(n)$ là tổng của một đại lượng đơn giản hơn $f(d)$ trên các ước $d$ của $n$, công thức này khôi phục được $f$. @fig:arf-mobius cho thấy các giá trị của $\mu$ mà nó dùng.

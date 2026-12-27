@@ -1,0 +1,10 @@
+key: lamport1979
+type: report
+authors: [Leslie Lamport]
+title: Constructing digital signatures from a one way function
+series: Technical Report CSL-98
+publisher: SRI International
+year: 1979
+open: true
+url: https://lamport.azurewebsites.net/pubs/pubs.html
+note: Signs one message with a one-way function, by revealing one of two secret preimages for each bit of the message.

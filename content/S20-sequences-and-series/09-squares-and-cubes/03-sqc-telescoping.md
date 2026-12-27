@@ -26,7 +26,7 @@ For every whole number $n \ge 1$, $3P_n = (n + 1)^3 - (n + 1) - 3T_n$, and so $P
 
 ::: proof
 The first equation is the computation above, with $1 + n = n + 1$. Each part of its right side has the factor $n + 1$:
-$$ (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} = (n + 1)\left((n + 1)^2 - 1 - \frac{3n}{2}\right) = (n + 1)\,\frac{2n^2 + 4n - 3n}{2} = \frac{(n + 1)\,n\,(2n + 1)}{2}. $$
+$$ \begin{aligned} (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} &= (n + 1)\left((n + 1)^2 - 1 - \frac{3n}{2}\right) \\ &= (n + 1)\,\frac{2n^2 + 4n - 3n}{2} = \frac{(n + 1)\,n\,(2n + 1)}{2}. \end{aligned} $$
 Divide by 3.
 :::
 

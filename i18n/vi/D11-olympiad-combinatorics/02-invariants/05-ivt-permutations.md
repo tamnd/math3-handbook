@@ -1,7 +1,7 @@
 ---
 title: "Tính chẵn lẻ của một hoán vị"
 source: content/D11-olympiad-combinatorics/02-invariants/05-ivt-permutations.md
-source_hash: "fb2d0d53"
+source_hash: "b450399a"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Có hai điều suy ra từ đây. Mọi hoán vị đều có thể được s�
 
 ::: corollary cor:ivt-swap-count (Số phép đổi chỗ có tính chẵn lẻ cố định)
 Nếu một hoán vị $p$ được viết thành tích của $k$ phép đổi chỗ theo một cách và của $l$ phép đổi chỗ theo một cách khác, thì $k \equiv l \equiv \operatorname{inv}(p) \pmod 2$.
+:::
+
+::: lean cor:ivt-swap-count
 :::
 
 Một hoán vị là chẵn nếu $\operatorname{inv}(p)$ chẵn và là lẻ trong trường hợp ngược lại. Dấu của một hoán vị trong đại số tuyến tính, $+1$ cho hoán vị chẵn và $-1$ cho hoán vị lẻ, dựa trên hệ quả này. Theo ngôn ngữ [[cycle-decomposition|phân tích chu trình]], một chu trình độ dài $m$ là tích của $m - 1$ phép đổi chỗ, nên một hoán vị của $n$ phần tử với $c$ chu trình, kể cả các điểm bất động, là tích của $n - c$ phép đổi chỗ.

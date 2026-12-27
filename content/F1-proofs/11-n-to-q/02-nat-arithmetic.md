@@ -46,6 +46,9 @@ $$ m + s(k) = s(m + k) = s(k + m) = s(k) + m , $$
 by @eq:nq-add, the induction hypothesis, and part 2 of @lem:nq-add-left.
 :::
 
+::: lean prop:nat-add-comm
+:::
+
 Addition is also associative: $(k + m) + n = k + (m + n)$. The proof is a short induction on $n$, and it is @exr:nq-add-assoc. From now on we use associativity and commutativity freely, and we drop brackets in sums.
 
 ::: proposition prop:nq-add-cancel (Cancellation)
@@ -59,6 +62,9 @@ For all $k, m, n \in \mathbb{N}$:
 1. By induction on $k$. For $k = 0$, the claim is $m = n$ by part 1 of @lem:nq-add-left. Assume the claim for $k$, and let $s(k) + m = s(k) + n$. By @lem:nq-add-left, $s(k + m) = s(k + n)$. Since $s$ is injective, $k + m = k + n$, and the induction hypothesis gives $m = n$.
 
 2. Suppose $n \neq 0$. By @lem:nq-zero-or-successor, $n = s(j)$ for some $j$, and then $m + n = s(m + j) \neq 0$, since 0 is not a successor. So $n = 0$, and then $m = m + 0 = 0$.
+:::
+
+::: lean prop:nq-add-cancel
 :::
 
 Cancellation is the fact that Chapter 6 used to prove that the relation of @def:int-pair is transitive. Now it is proved from the axioms.
@@ -90,10 +96,16 @@ The steps use @eq:nq-add, @eq:nq-mul, the induction hypothesis, and @eq:nq-mul a
 $$ mn = m \cdot s(b) = mb + m = mb + s(a) = s(mb + a) \neq 0 . $$
 :::
 
+::: lean prop:nq-mul-rules
+:::
+
 ## Order
 
 ::: definition def:nq-nat-order (The order on ℕ)
 For $m, n \in \mathbb{N}$, $m \leq n$ means that $n = m + k$ for some $k \in \mathbb{N}$. We write $m < n$ when $m \leq n$ and $m \neq n$.
+:::
+
+::: lean def:nq-nat-order
 :::
 
 This is the definition that Chapter 7 gave in words. Now we prove that it has the properties that you expect.
@@ -117,6 +129,9 @@ Total: fix $m$, and prove by induction on $n$ that $m \leq n$ or $n \leq m$. For
 1. If $m < n$, then $n = m + k$ with $k \neq 0$, so $k = s(j)$ and $n = s(m) + j$, as in the third case. Conversely, if $n = s(m) + j$, then $n = m + s(j)$, so $m \leq n$. And $n \neq m$, since $m + s(j) = m + 0$ would give $s(j) = 0$ by cancellation.
 
 2. If $n = m + j$, then $n + k = (m + k) + j$ and $nk = mk + jk$, by part 2 of @prop:nq-mul-rules.
+:::
+
+::: lean prop:nq-nat-order
 :::
 
 Part 1 says that there is no natural number strictly between $m$ and $s(m)$. In @sec:rationals we meet an order where the opposite holds: between any two numbers there is a third.

@@ -14,8 +14,14 @@ $$ G = G_0 \supseteq G_1 \supseteq \dots \supseteq G_n = \{e\} $$
 in which each $G_{i+1}$ is a normal subgroup of $G_i$. The number $n$ is the length of the series.
 :::
 
+::: lean def:jh-subnormal-series
+:::
+
 ::: definition def:jh-factors (Factors of a series)
 The factors of the subnormal series of @def:jh-subnormal-series are the quotient groups $G_0/G_1, G_1/G_2, \dots, G_{n-1}/G_n$.
+:::
+
+::: lean def:jh-factors
 :::
 
 The last factor is $G_{n-1}/\{e\} \cong G_{n-1}$. The definition allows $G_i = G_{i+1}$, and then the factor $G_i/G_{i+1}$ is trivial. For a finite group, Lagrange's theorem (@thm:cos-lagrange) gives $|G_i| = |G_i/G_{i+1}| \cdot |G_{i+1}|$ for each $i$, and so
@@ -38,10 +44,16 @@ Let $N$ be a normal subgroup of $G$ with $N \neq G$. The quotient $G/N$ is simpl
 By the correspondence theorem (@thm:hom-correspondence), $M \mapsto M/N$ is a bijection from the normal subgroups $M$ of $G$ that contain $N$ to the normal subgroups of $G/N$. The subgroups $N$ and $G$ go to $\{N\}$ and $G/N$, and $G/N \neq \{N\}$ since $N \neq G$. So $G/N$ has no normal subgroups except these two exactly when $G$ has no normal subgroup strictly between $N$ and $G$.
 :::
 
+::: lean lem:jh-maximal-simple
+:::
+
 A normal subgroup $N \neq G$ with this property is a maximal normal subgroup of $G$. In $\mathbb{Z}/12$ the maximal normal subgroups are $\langle 2 \rangle$ and $\langle 3 \rangle$, of prime index.
 
 ::: definition def:jh-composition-series (Composition series)
 A **composition series** of a group $G$ is a subnormal series whose factors are all simple groups. Its factors are the **composition factors** of the series.
+:::
+
+::: lean def:jh-composition-series
 :::
 
 A simple group is not trivial, so the terms of a composition series decrease strictly. By @lem:jh-maximal-simple each $G_{i+1}$ is a maximal normal subgroup of $G_i$, and no subgroup can be put between two terms. The three chains of $\mathbb{Z}/12$ at the start of this section are composition series, with factors of prime order. The chain $\mathbb{Z}/12 \supseteq \langle 4 \rangle \supseteq \{0\}$ is not. A simple group $G$ has the composition series $G \supseteq \{e\}$ of length 1, and the trivial group has the composition series $\{e\}$ of length 0.

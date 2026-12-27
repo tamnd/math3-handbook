@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.4pt" height="130.99pt" viewBox="0 0 316.4 130.99">
 <!-- figure d12-npc-verifier from figs/D12/d12-npc-verifier.py, function verifier; fig:npc-verifier -->
-<metadata id="m3-figure">{"name": "d12-npc-verifier", "source": "figs/D12/d12-npc-verifier.py", "function": "verifier", "labels": ["fig:npc-verifier"], "sha256": "ad31f962e9bba4cbeea37ec43f4b043e4f1a3e07691057d262bb49bf8b095122", "alt": "Left: an instance, a graph on the vertices 0 to 5 with the edges 01, 12, 14, 15, 24, 25, 45, 23, 34, 05, and the number k = 4. Below it, a certificate, the list 1, 2, 4, 5. Arrows lead from both into a box marked verifier, with a clock that allows at most p(n) steps. An arrow leads out to the answer yes, since the four vertices are pairwise adjacent."}</metadata>
+<metadata id="m3-figure">{"name": "d12-npc-verifier", "source": "figs/D12/d12-npc-verifier.py", "function": "verifier", "labels": ["fig:npc-verifier"], "sha256": "d568ecc7db2ef1251d2e73464e7f789b9df77e8e3705e9aae86d52d77ad9d849", "alt": "Left: an instance, a graph on the vertices 0 to 5 with the edges 01, 12, 14, 15, 24, 25, 45, 23, 34, 05, and the number k = 4. Below it, a certificate, the list 1, 2, 4, 5. Arrows lead from both into a box marked verifier V, at most p(n) steps. An arrow leads out to the answer yes, since the four vertices are pairwise adjacent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

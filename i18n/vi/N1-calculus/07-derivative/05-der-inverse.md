@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm của hàm ngược
 source: content/N1-calculus/07-derivative/05-der-inverse.md
-source_hash: "b9f30897"
+source_hash: "75dae06e"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Với mỗi số hữu tỉ $r$, hàm $x^r$ khả vi trên $(0, \infty)$, với 
 Viết $r = p/q$ với các số nguyên $p$ và $q \ge 1$. Với $p \ge 1$, quy tắc dây chuyền với $f(u) = u^p$ và $u = \sqrt[q]{x}$ cho
 $$ (x^{p/q})' = p \big(\sqrt[q]{x}\big)^{p - 1} \cdot \frac1q \, x^{\frac1q - 1} = \frac pq \, x^{\frac{p - 1}{q} + \frac1q - 1} = \frac pq \, x^{\frac pq - 1} . $$
 Với $p = 0$, cả hai vế đều bằng 0. Với $p < 0$, quy tắc thương áp dụng cho $1/x^{-r}$ cho $-(-r)x^{-r - 1}/x^{-2r} = r x^{r - 1}$.
+:::
+
+::: lean cor:der-rational-power
 :::
 
 Vậy quy tắc lũy thừa $(x^r)' = r x^{r - 1}$ đúng với mọi số hữu tỉ $r$ trên $(0, \infty)$. Chương 16 định nghĩa $x^r$ với mọi số thực $r$ và chứng minh cùng quy tắc đó.

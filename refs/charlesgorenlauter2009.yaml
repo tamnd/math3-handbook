@@ -1,0 +1,12 @@
+key: charlesgorenlauter2009
+type: article
+authors: [Denis X. Charles, Kristin E. Lauter, Eyal Z. Goren]
+title: "Cryptographic hash functions from expander graphs"
+journal: Journal of Cryptology
+volume: 22
+number: 1
+year: 2009
+pages: 93-113
+doi: 10.1007/s00145-007-9002-x
+open: false
+note: Hash functions from walks on expander graphs, with the graph of supersingular curves and isogenies of degree 2 as the main example.

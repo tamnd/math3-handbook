@@ -1,7 +1,7 @@
 ---
 title: Giới hạn trên và giới hạn dưới
 source: content/N1-calculus/03-completeness/05-cpl-limsup.md
-source_hash: "234fcb4e"
+source_hash: "58601340"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,9 +21,15 @@ Vậy $(S_n)$ giảm và bị chặn dưới bởi $I_1$, còn $(I_n)$ tăng và
 $$ \limsup_{n \to \infty} a_n = \lim_{n \to \infty} \sup \{ a_k : k \ge n \} = \inf_{n \ge 1} \sup \{ a_k : k \ge n \} . $$
 :::
 
+::: lean def:limsup
+:::
+
 ::: definition def:liminf (Giới hạn dưới)
 **Giới hạn dưới** của một dãy bị chặn $(a_n)$ là
 $$ \liminf_{n \to \infty} a_n = \lim_{n \to \infty} \inf \{ a_k : k \ge n \} = \sup_{n \ge 1} \inf \{ a_k : k \ge n \} . $$
+:::
+
+::: lean def:liminf
 :::
 
 Dạng thứ hai trong mỗi định nghĩa đến từ @thm:monotone-convergence: một dãy giảm dần tới cận dưới đúng của nó, và một dãy tăng dần tới cận trên đúng của nó. Vì $I_n \le S_n$ với mọi $n$, @prop:limit-preserves-le cho $\liminf a_n \le \limsup a_n$.
@@ -80,6 +86,9 @@ Cho $(a_n)$ bị chặn. Khi đó có một dãy con dần tới $\limsup a_n$, 
 Nếu $a_{n_k} \to x$ thì $I_{n_k} \le a_{n_k} \le S_{n_k}$ với mọi $k$. Theo @prop:cpl-subsequence-limit, các dãy con $(S_{n_k})$ và $(I_{n_k})$ dần tới $\limsup a_n$ và $\liminf a_n$, và @prop:limit-preserves-le cho các bất đẳng thức.
 :::
 
+::: lean prop:cpl-limsup-subsequence
+:::
+
 Vậy $\limsup a_n$ là giới hạn lớn nhất của một dãy con hội tụ, và $\liminf a_n$ là giới hạn nhỏ nhất. Mệnh đề này cho chứng minh thứ ba của @thm:bolzano-weierstrass, và chứng minh này chỉ ra được giới hạn.
 
 ::: proposition prop:cpl-converges-iff-equal (Hội tụ qua limsup và liminf)
@@ -88,6 +97,9 @@ Một dãy bị chặn $(a_n)$ hội tụ khi và chỉ khi $\limsup a_n = \limi
 
 ::: proof
 Nếu $\limsup a_n = \liminf a_n = L$ thì $I_n \le a_n \le S_n$, và cả hai dãy ở hai bên đều dần tới $L$. Vậy $a_n \to L$ theo @thm:squeeze. Nếu $a_n \to L$ thì cả dãy là một dãy con của chính nó dần tới $L$, và mọi dãy con đều dần tới $L$ theo @prop:cpl-subsequence-limit. Theo @prop:cpl-limsup-subsequence, các số $\limsup a_n$ và $\liminf a_n$ là giới hạn của các dãy con, nên cả hai đều bằng $L$.
+:::
+
+::: lean prop:cpl-converges-iff-equal
 :::
 
 Với một dãy không bị chặn trên, ta viết $\limsup a_n = \infty$, và với một dãy không bị chặn dưới, ta viết $\liminf a_n = -\infty$. Với các quy ước này, mọi dãy đều có giới hạn trên và giới hạn dưới. Tiêu chuẩn căn ở Chương 4 (@prop:ser-root-test) đòi giới hạn của $\sqrt[n]{a_n}$. Tiêu chuẩn vẫn đúng khi thay giới hạn đó bằng $\limsup \sqrt[n]{a_n}$, nên nó còn kết luận được cả khi các căn không có giới hạn. @exr:cpl-root-test-limsup yêu cầu chứng minh điều này.

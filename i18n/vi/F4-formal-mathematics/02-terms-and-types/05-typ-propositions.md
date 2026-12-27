@@ -1,7 +1,7 @@
 ---
 title: Mệnh đề là kiểu
 source: content/F4-formal-mathematics/02-terms-and-types/05-typ-propositions.md
-source_hash: "0bead131"
+source_hash: "d8b58ae7"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,6 +124,9 @@ example (p : Prop) (h₁ h₂ : p) : h₁ = h₂ := rfl
 ```text
 @proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂
 ```
+:::
+
+::: lean prop:typ-proof-irrelevance
 :::
 
 Quy tắc này có ích. Các hạng thức của `Fin 3` là các cặp gồm một số và một chứng minh rằng số đó nhỏ hơn 3. Theo tính không phân biệt chứng minh, hai cặp như vậy bằng nhau khi các số của chúng bằng nhau, bất kể các chứng minh. Không có quy tắc này, `Fin 3` có thể có nhiều hơn ba hạng thức.

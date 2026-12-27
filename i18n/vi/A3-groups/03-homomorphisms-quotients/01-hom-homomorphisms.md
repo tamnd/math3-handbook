@@ -1,7 +1,7 @@
 ---
 title: Đồng cấu
 source: content/A3-groups/03-homomorphisms-quotients/01-hom-homomorphisms.md
-source_hash: "a2c48101"
+source_hash: "00fa17cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Phép rút gọn $\mathbb{Z}/12 \to \mathbb{Z}/4$, $a \mapsto a \bmod 4$. Mườ
 Cho $G$ và $H$ là các nhóm. Một **đồng cấu** từ $G$ tới $H$ là một ánh xạ $\varphi : G \to H$ với
 $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{với mọi } a, b \in G . $$
 Tích $ab$ ở vế trái là tích của $G$, và tích ở vế phải là tích của $H$.
+:::
+
+::: lean def:hom-homomorphism
 :::
 
 Một [[group-isomorphism|đẳng cấu nhóm]] (@def:grp-isomorphism) là một đồng cấu đồng thời là một song ánh. Một đồng cấu không nhất thiết là đơn ánh hay toàn ánh. Trong một nhóm viết với $+$, quy tắc có dạng $\varphi(a + b) = \varphi(a) + \varphi(b)$, và nó có thể trộn hai cách viết, như trong $\varphi(a + b) = \varphi(a)\varphi(b)$.
@@ -49,6 +52,9 @@ Cho $\varphi : G \to H$ là một đồng cấu. Khi đó:
 4. $\psi(\varphi(ab)) = \psi(\varphi(a)\varphi(b)) = \psi(\varphi(a))\,\psi(\varphi(b))$.
 :::
 
+::: lean prop:hom-basic
+:::
+
 Phần 3 loại bỏ nhiều ánh xạ cùng lúc. Một đồng cấu từ $\mathbb{Z}/3$ tới $\mathbb{Z}/4$ đưa $1$ tới một phần tử có cấp chia hết cả 3 và 4. Vậy nó đưa $1$ tới $0$, và nó là đồng cấu tầm thường.
 
 ## Hạt nhân và ảnh
@@ -57,6 +63,9 @@ Phần 3 loại bỏ nhiều ánh xạ cùng lúc. Một đồng cấu từ $\ma
 Cho $\varphi : G \to H$ là một đồng cấu. **Hạt nhân** của $\varphi$ là tập
 $$ \ker \varphi = \{ g \in G : \varphi(g) = e \} , $$
 và [ảnh]{.idx} của $\varphi$ là tập $\operatorname{im} \varphi = \{ \varphi(g) : g \in G \}$.
+:::
+
+::: lean def:hom-kernel
 :::
 
 Đây chính là [[kernel|hạt nhân]] và [[image|ảnh]] của một ánh xạ tuyến tính trong A1, với phần tử đơn vị $e$ của $H$ thay cho vectơ không.
@@ -69,12 +78,18 @@ Hạt nhân của một đồng cấu $\varphi : G \to H$ là một nhóm con c�
 Ta dùng phép kiểm tra của @prop:cos-subgroup-test. Cả hai tập đều chứa $e$, theo @prop:hom-basic. Nếu $a$ và $b$ nằm trong hạt nhân thì $\varphi(ab^{-1}) = \varphi(a)\varphi(b)^{-1} = e$, nên $ab^{-1}$ nằm trong hạt nhân. Nếu $\varphi(a)$ và $\varphi(b)$ nằm trong ảnh thì $\varphi(a)\varphi(b)^{-1} = \varphi(ab^{-1})$ nằm trong ảnh.
 :::
 
+::: lean prop:hom-kernel-image
+:::
+
 ::: proposition prop:hom-injective-kernel (Đơn ánh khi và chỉ khi hạt nhân tầm thường)
 Cho $\varphi : G \to H$ là một đồng cấu và cho $a, b \in G$. Khi đó $\varphi(a) = \varphi(b)$ khi và chỉ khi $a^{-1}b \in \ker \varphi$. Vậy thớ của $\varphi$ trên $\varphi(a)$ là lớp kề trái $a \ker \varphi$, và $\varphi$ là đơn ánh khi và chỉ khi $\ker \varphi = \{e\}$.
 :::
 
 ::: proof
 $\varphi(a) = \varphi(b)$ đúng khi và chỉ khi $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$. Theo @prop:cos-cosets-partition, các phần tử $b$ với $a^{-1}b$ thuộc $K = \ker \varphi$ là các phần tử của $aK$. Nếu $K = \{e\}$ thì mỗi thớ $aK = \{a\}$ có một phần tử, nên $\varphi$ là đơn ánh. Nếu $\varphi$ là đơn ánh thì chỉ có $e$ đi tới $e$, nên $K = \{e\}$.
+:::
+
+::: lean prop:hom-injective-kernel
 :::
 
 Vậy một đồng cấu dán lại với nhau các phần tử của mỗi lớp kề của hạt nhân của nó, và không dán gì khác. Với một nhóm hữu hạn $G$, mỗi thớ có $|\ker \varphi|$ phần tử (@prop:cos-coset-size), và có một thớ cho mỗi phần tử của ảnh. Vậy

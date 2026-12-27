@@ -42,8 +42,8 @@ assert [r for r in ROWS if r] == [4, 3, 1, 1]
 
 ALT = ("Two panels. Left: a grid 4 cells wide and 5 high with a staircase path from the bottom left to the top right "
        "corner, labelled by the word 010011010. The 9 cells above the path are shaded; their rows have 4, 3, 1 and 1 "
-       "cells. Right: a grid with its top right corner marked; one path arrives by a last step E from the left, "
-       "another by a last step N from below, where the whole top row lies above the path.")
+       "cells. Right: two 3 by 3 grids with the top right corner marked; in the first the path arrives by a last "
+       "step E from the left, in the second by a last step N from below, where the whole top row lies above the path.")
 
 
 def grid(c, ox, w, h):

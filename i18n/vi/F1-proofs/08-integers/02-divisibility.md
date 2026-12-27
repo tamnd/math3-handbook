@@ -1,7 +1,7 @@
 ---
 title: Tính chia hết
 source: content/F1-proofs/08-integers/02-divisibility.md
-source_hash: "379b60a0"
+source_hash: "bf2b270e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một người thợ làm bánh xếp 12 chiếc bánh mì vào các túi, mỗi
 
 ::: definition def:divides (Tính chia hết)
 Cho $a$ và $b$ là các số nguyên. Ta nói $a$ **chia hết** $b$, và viết $a \mid b$, nếu có một số nguyên $k$ với $b = ak$. Khi đó $a$ là một **ước** của $b$, và $b$ là một **bội** của $a$. Nếu $a$ không chia hết $b$, ta viết $a \nmid b$.
+:::
+
+::: lean def:divides
 :::
 
 Để chứng minh $a \mid b$, bạn tìm số nguyên $k$. Để chứng minh $a \nmid b$, bạn chỉ ra rằng không có số nguyên $k$ nào thỏa mãn. Một vài ví dụ:

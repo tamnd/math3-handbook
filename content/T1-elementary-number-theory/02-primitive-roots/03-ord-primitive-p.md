@@ -8,6 +8,9 @@ A unit whose powers give every unit is the most useful kind. This section shows 
 Let $n \geq 2$. An integer $g$ with $\gcd(g, n) = 1$ is a **primitive root** modulo $n$ if $\operatorname{ord}_n(g) = \varphi(n)$.
 :::
 
+::: lean def:ord-primitive-root
+:::
+
 If $g$ is a primitive root modulo $n$, then the $\varphi(n)$ powers $1, g, \dots, g^{\varphi(n)-1}$ are different units by @prop:ord-divides. There are only $\varphi(n)$ units, so every unit is a power of $g$. Modulo 11, 2 is a primitive root, and 3 is not.
 
 ::: theorem thm:ord-primitive-p (Primitive roots modulo a prime)
@@ -16,6 +19,9 @@ Every prime $p$ has a primitive root. There are exactly $\varphi(p - 1)$ primiti
 
 ::: proof
 Take $d = p - 1$ in @prop:ord-count-of-order-d: there are $\varphi(p - 1) \geq 1$ units of order $p - 1$. Each unit is a power $g^k$ with $0 \leq k < p - 1$, and by @prop:ord-order-of-power it has order $p - 1$ exactly when $\gcd(k, p - 1) = 1$.
+:::
+
+::: lean thm:ord-primitive-p
 :::
 
 Modulo 11 there are $\varphi(10) = 4$ primitive roots: $2$, $2^3 = 8$, $2^7 \equiv 7$ and $2^9 \equiv 6$. Modulo 13 there are $\varphi(12) = 4$ of them: 2, 6, 7 and 11. The proof does not tell us how to find one. It counts them, and the count shows that they are common. They make up the fraction $\varphi(p - 1)/(p - 1)$ of all units, which is at least a quarter when $p - 1$ has only the prime factors 2 and 3.

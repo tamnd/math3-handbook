@@ -1,7 +1,7 @@
 ---
 title: Ảnh và nghịch ảnh
 source: content/F4-formal-mathematics/08-sets-functions-quotients/02-sfq-images.md
-source_hash: "379fedf7"
+source_hash: "cfc3e1f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ example (α β : Type) (f : α → β) (s₁ s₂ : Set α) :
 ```
 
 Phần 5 là @exr:sfq-image-laws. ∎
+:::
+
+::: lean thm:sfq-image-preimage
 :::
 
 Trong Mathlib, các phần là `Set.image_preimage_subset`, `Set.subset_preimage_image`, `Set.preimage_union`, `Set.preimage_inter`, `Set.preimage_compl`, `Set.image_union` và `Set.image_inter_subset`. Các tên theo các quy ước của Mục 5.5: tên đọc vế trái của phát biểu, và `subset` đánh dấu một phép bao hàm.

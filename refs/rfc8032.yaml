@@ -1,0 +1,11 @@
+key: rfc8032
+type: report
+authors: [Simon Josefsson, Ilari Liusvaara]
+title: "Edwards-curve Digital Signature Algorithm (EdDSA)"
+series: Request for Comments 8032
+publisher: Internet Research Task Force
+year: 2017
+doi: 10.17487/RFC8032
+url: https://www.rfc-editor.org/rfc/rfc8032
+open: true
+note: Specifies Ed25519 and Ed448, with the curve parameters, the encoding of points, deterministic nonces from a hash of the key and the message, and test vectors.

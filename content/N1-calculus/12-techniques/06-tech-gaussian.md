@@ -59,6 +59,9 @@ with $\arctan 1 = \pi/4$ from Chapter 16.
 Now let $t \to \infty$. Since $e^{-t^2 (1 + x^2)} \le e^{-t^2}$, we have $0 \le H(t) \le e^{-t^2} \cdot \frac\pi4$, which tends to 0. So $G(t) \to \frac\pi4$. The integral $\int_0^t e^{-x^2} \, dx$ is positive for $t > 0$, and it is $\sqrt{G(t)}$, which tends to $\frac{\sqrt \pi}{2}$ by the continuity of the square root. Thus $\int_0^\infty e^{-x^2} \, dx = \frac{\sqrt \pi}{2}$. By symmetry the integral over $(-\infty, 0]$ has the same value, and the sum is $\sqrt \pi$.
 :::
 
+::: lean thm:gaussian-integral
+:::
+
 The volume on calculus in several variables gives the usual proof with polar coordinates, where $\big( \int e^{-x^2} \, dx \big)^2$ becomes the integral of $e^{-(x^2 + y^2)}$ over the plane.
 
 ::: example ex:tech-normal-density (The normal density)

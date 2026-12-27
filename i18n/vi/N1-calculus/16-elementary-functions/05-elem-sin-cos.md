@@ -1,7 +1,7 @@
 ---
 title: Sin và côsin
 source: content/N1-calculus/16-elementary-functions/05-elem-sin-cos.md
-source_hash: "80a08709"
+source_hash: "eacaef6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,9 +13,15 @@ reviewed_by: ""
 $$ \sin x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k+1}}{(2k + 1)!} = x - \frac{x^3}{6} + \frac{x^5}{120} - \frac{x^7}{5040} + \cdots . $$ {#eq:elem-sin-series}
 :::
 
+::: lean def:sin
+:::
+
 ::: definition def:cos (Hàm côsin)
 **Hàm côsin** là hàm $\cos : \mathbb{R} \to \mathbb{R}$ với
 $$ \cos x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k}}{(2k)!} = 1 - \frac{x^2}{2} + \frac{x^4}{24} - \frac{x^6}{720} + \cdots . $$ {#eq:elem-cos-series}
+:::
+
+::: lean def:cos
 :::
 
 Cả hai chuỗi đều hội tụ tuyệt đối với mọi $x$: nếu không kể dấu, các số hạng của chúng là các số hạng của chuỗi của $\exp |x|$, nên @thm:comparison-test áp dụng được. Chuỗi của sin chỉ có lũy thừa bậc lẻ, nên $\sin(-x) = -\sin x$; chuỗi của côsin chỉ có lũy thừa bậc chẵn, nên $\cos(-x) = \cos x$. Tại 0, $\sin 0 = 0$ và $\cos 0 = 1$. Chuỗi của $\exp$ tách thành các số hạng bậc chẵn và các số hạng bậc lẻ, và khi đổi dấu xen kẽ, chúng trở thành chuỗi của $\cos$ và $\sin$. Với số phức, mà tập sách này không dùng, điều này trở thành công thức Euler $e^{ix} = \cos x + i \sin x$; phần ghi chú của chương nói thêm về nó.
@@ -48,6 +54,9 @@ Với mọi số thực $x$, $\sin^2 x + \cos^2 x = 1$. Nói riêng, $|\sin x| \
 Đặt $f = \sin^2 + \cos^2$. Theo @thm:sin-cos-derivatives và quy tắc tích, $f' = 2 \sin \cos + 2 \cos \cdot (-\sin) = 0$. Theo @prop:zero-derivative-constant, $f$ là hằng số, và $f(0) = 0 + 1 = 1$.
 :::
 
+::: lean prop:sin-sq-add-cos-sq
+:::
+
 Cận $|\sin x| \le 1$ không hề hiển nhiên khi nhìn vào chuỗi. Với $x = 10$, các số hạng tăng đến $10^9/9! = 2756$ rồi mới giảm, và chúng triệt tiêu lẫn nhau để còn lại $\sin 10 = -0.544$.
 
 ## Các công thức cộng
@@ -61,6 +70,9 @@ $$ \sin(x + y) = \sin x \cos y + \cos x \sin y , \qquad \cos(x + y) = \cos x \co
 Cố định $y$ và đặt
 $$ f(x) = \sin(x + y) - \sin x \cos y - \cos x \sin y , \qquad g(x) = \cos(x + y) - \cos x \cos y + \sin x \sin y . $$
 Theo @thm:sin-cos-derivatives và quy tắc dây chuyền, $f' = g$ và $g' = -f$. Vậy $(f^2 + g^2)' = 2 f g - 2 g f = 0$, và $f^2 + g^2$ là hằng số. Tại $x = 0$, $f(0) = \sin y - \sin y = 0$ và $g(0) = \cos y - \cos y = 0$. Vậy $f^2 + g^2 = 0$ tại mọi điểm, và $f = g = 0$.
+:::
+
+::: lean prop:elem-addition
 :::
 
 Với $y = x$, ta có các công thức nhân đôi $\sin 2x = 2 \sin x \cos x$ và $\cos 2x = \cos^2 x - \sin^2 x = 1 - 2 \sin^2 x$. Thay $y$ bằng $-y$, ta có $\cos(x - y) = \cos x \cos y + \sin x \sin y$. @exr:elem-addition-series yêu cầu một chứng minh thứ hai của @eq:elem-addition trực tiếp từ chuỗi, bằng tích Cauchy, như đã làm với $\exp$.

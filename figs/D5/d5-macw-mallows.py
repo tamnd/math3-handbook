@@ -11,9 +11,9 @@ BEST = {8: 4, 16: 4, 24: 8, 32: 8, 40: 8, 48: 12, 56: 12, 64: 12, 72: 12}
 BOUND = {n: 4 * (n // 24) + 4 for n in BEST}
 assert all(BEST[n] == BOUND[n] for n in BEST if n < 72) and BOUND[72] == 16
 
-ALT = ("A step line over the lengths 8 to 72: height 4 up to 16, height 8 from 24 to 40, height 12 from 48 to 64, and height "
-       "16 at 72. A filled point stands on the line for each length from 8 to 64. For 72 the filled point is at 12 and a "
-       "hollow point with a question mark is at 16.")
+ALT = ("A step line over the lengths 8 to 72: height 4 up to 16, height 8 from 24 to 40, height 12 from 48 to 64, "
+       "and height 16 at 72. A filled point stands on the line for each length from 8 to 64. For 72 the filled point "
+       "is at 12 and a hollow point with the word open is at 16.")
 
 
 @figure("d5-macw-mallows", size=(FULL * 0.9, 2.5), aspect="auto", alt=ALT)

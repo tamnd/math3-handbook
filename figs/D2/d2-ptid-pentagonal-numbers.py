@@ -43,7 +43,7 @@ for k in range(1, 5):
 assert [len(layer) for layer in LAYERS] == [1, 4, 7, 10]
 COLS = ["series1", "series2", "series3", "series4"]
 
-ALT = ("Four nested regular pentagons that share their bottom left corner. The dots on their sides are coloured by "
+ALT = ("Four nested regular pentagons that share their left corner. The dots on their sides are coloured by "
        "pentagon: 1 dot, then 4 more, then 7 more, then 10 more, for totals of 1, 5, 12 and 22.")
 
 

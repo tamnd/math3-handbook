@@ -64,6 +64,9 @@ where the numbers $c_1, c_2$ are fixed by $a_0$ and $a_1$.
 The eigenvalues $r_1 \neq r_2$ are distinct, so $(r_1, 1)$ and $(r_2, 1)$ form a basis of eigenvectors by @cor:distinct-eigenvalues. By @prop:eig-recurrence, $\mathbf{u}_k = c_1 r_1^k(r_1, 1) + c_2 r_2^k(r_2, 1)$ for some $c_1, c_2$. The second entry is $a_k$. For $k = 0$ and $k = 1$ the formula gives $c_1 + c_2 = a_0$ and $c_1 r_1 + c_2 r_2 = a_1$, a system with a unique solution since $r_1 \neq r_2$.
 :::
 
+::: lean cor:eig-two-term
+:::
+
 If the roots are complex, the formula holds with complex $c_1, c_2$, and @sec:complex-eigenvalues turns it into a real formula with sines and cosines.
 
 ::: example ex:eig-two-term (Another recurrence)

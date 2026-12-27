@@ -1,7 +1,7 @@
 ---
 title: Đa thức đặc trưng
 source: content/A1-linear-algebra/08-eigenvalues/02-characteristic-polynomial.md
-source_hash: "9047c896"
+source_hash: "1126b074"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \det(\lambda I - A) = \begin{vmatrix} \lambda - 4 & -1 \\ -2 & \lambda - 3 \e
 Cho $A$ là ma trận cỡ $n \times n$. **Đa thức đặc trưng** của $A$ là
 $$ p_A(\lambda) = \det(\lambda I - A) . $$ {#eq:eig-charpoly}
 Phương trình $p_A(\lambda) = 0$ là [phương trình đặc trưng]{.idx} của $A$.
+:::
+
+::: lean def:characteristic-polynomial
 :::
 
 Nhiều sách dùng $\det(A - \lambda I)$ thay vào đó. Hai đa thức sai khác nhau hệ số $(-1)^n$, vì $A - \lambda I = -(\lambda I - A)$ và $\det(-M) = (-1)^n \det M$ với mọi ma trận $M$ cỡ $n \times n$. Vậy chúng có cùng các nghiệm. Ta dùng $\det(\lambda I - A)$ vì hệ số đầu tiên của nó bằng 1, như mệnh đề sau chỉ ra, và vì Lean và Mathlib cũng dùng nó.
@@ -38,6 +41,9 @@ Vậy việc tìm trị riêng là việc tìm nghiệm của một đa thức. 
 $$ \operatorname{tr} A = a_{11} + a_{22} + \dots + a_{nn} . $$
 :::
 
+::: lean def:trace
+:::
+
 Vết của $\begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ bằng 7, và định thức của nó bằng 10. Đó là các số có mặt trong $\lambda^2 - 7\lambda + 10$. Mệnh đề sau nói rằng đây không phải là ngẫu nhiên, và cho biết các hệ số còn lại với mọi $n$. Một [định thức con chính]{.idx} cấp $k$ của $A$ là định thức của ma trận $A_T$ cỡ $k \times k$ giữ lại các hàng và các cột có số thứ tự thuộc một tập $T$ gồm $k$ chỉ số. Với một ma trận $3 \times 3$, các định thức con chính cấp 2 là các định thức con $M_{11}$, $M_{22}$ và $M_{33}$ của Chương 7, còn các định thức con chính cấp 1 là các phần tử trên đường chéo.
 
 ::: proposition prop:eig-charpoly-coefficients (Các hệ số)
@@ -56,10 +62,16 @@ $$ \det(\lambda I - A) = \sum_{k=0}^{n} (-1)^k \Big( \sum_{|T| = k} \det A_T \Bi
 và đó chính là công thức cần chứng minh. Với $k = 1$, các định thức con chính cấp 1 là các phần tử trên đường chéo, và tổng của chúng là $\operatorname{tr} A$. Với $k = n$, tập duy nhất là $T = \{1, \dots, n\}$, với $\det A_T = \det A$.
 :::
 
+::: lean prop:eig-charpoly-coefficients
+:::
+
 Một đa thức bậc $n$ có nhiều nhất $n$ nghiệm. Cùng với @thm:eigenvalue-root, điều này cho ta phép đếm đầu tiên.
 
 ::: corollary cor:eig-at-most-n (Nhiều nhất $n$ trị riêng)
 Một ma trận cỡ $n \times n$ có nhiều nhất $n$ trị riêng phân biệt.
+:::
+
+::: lean cor:eig-at-most-n
 :::
 
 Với các ma trận nhỏ, mệnh đề trên cho ta đa thức từ vài định thức con, không cần khai triển $\det(\lambda I - A)$:
@@ -106,6 +118,9 @@ Các trị riêng của một ma trận tam giác trên hay tam giác dưới l�
 Nếu $A$ là ma trận tam giác thì $\lambda I - A$ cũng vậy, với các phần tử trên đường chéo là $\lambda - a_{ii}$. Theo @prop:triangular-det, $p_A(\lambda) = (\lambda - a_{11})(\lambda - a_{22}) \cdots (\lambda - a_{nn})$, và các nghiệm của nó là $a_{11}, \dots, a_{nn}$. Áp dụng @thm:eigenvalue-root.
 :::
 
+::: lean prop:eig-triangular
+:::
+
 Đây là lý do @pit:eig-row-operations quan trọng. Phép khử đưa $A$ về dạng tam giác, và đường chéo của kết quả dễ đọc, nhưng đó là đường chéo của một ma trận khác, với các trị riêng khác.
 
 ## Vết và định thức của một ma trận $2 \times 2$
@@ -130,6 +145,9 @@ Cho $A$ là ma trận cỡ $n \times n$ và $P$ là ma trận khả nghịch c�
 Vì $P^{-1}(\lambda I)P = \lambda I$, ta có $\lambda I - P^{-1}AP = P^{-1}(\lambda I - A)P$. Theo quy tắc tích @thm:det-product,
 $$ \det(\lambda I - P^{-1}AP) = \det P^{-1} \det(\lambda I - A) \det P = \det(\lambda I - A) , $$
 vì $\det P^{-1} \det P = \det I = 1$. Các trị riêng là các nghiệm (@thm:eigenvalue-root), còn vết và định thức là các hệ số (@prop:eig-charpoly-coefficients).
+:::
+
+::: lean prop:similar-charpoly
 :::
 
 Điều ngược lại không đúng, như trong @pit:similar-invariants. Ma trận đơn vị $I$ và phép trượt $S$ đều có đa thức $(\lambda - 1)^2$, nhưng $P^{-1}IP = I$ với mọi $P$, nên không có phép đổi cơ sở nào biến $I$ thành $S$.

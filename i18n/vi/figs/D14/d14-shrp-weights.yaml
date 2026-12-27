@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-shrp-weights.py in Vietnamese.
+alt:
+  d14-shrp-weights: "Một đồ thị vẽ từ trái sang phải: chấm u, các vòng tròn a2, a1 và a0 trên một hàng, và chấm v. Giữa a2 và a1 có vòng tròn b2 nằm phía trên hàng, và giữa a1 và a0 có vòng tròn b1 cũng nằm phía trên. Các mũi tên màu đen đi từ a2 tới a1, từ a2 tới b2 và từ b2 tới a1, tương tự từ a1 tới a0 với b1, và từ a0 tới v. Hai mũi tên được tô màu xuất phát từ u: một mũi tên thẳng tới a2 và một mũi tên tới a1 uốn cong phía dưới a2. Mỗi vòng tròn có một khuyên nhỏ màu xám. Các số được tô màu 4, 2 và 1 nằm phía trên a2, a1 và a0."

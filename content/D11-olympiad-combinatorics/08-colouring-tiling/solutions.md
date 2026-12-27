@@ -99,7 +99,11 @@ Let $a$ tiles cover three dark cells and $b$ tiles cover one. The board has $3a 
 :::
 
 ::: solution exr:tile-four-by-n
-The program gives $T(4, n) = 1, 1, 5, 11, 36, 95, 281, 781, 2245, 6336, 18061$ for $n = 0, \dots, 10$. For example $11 + 5 \cdot 5 + 1 - 1 = 36$ and $6336 + 5 \cdot 2245 + 781 - 281 = 18061$. It also gives $T(5, 10) = 185921$, $T(6, 6) = 6728$ and $T(8, 8) = 12988816$, and the product @eq:tile-kasteleyn, computed in floating point and rounded, gives the same last two numbers.
+For $n = 0, \dots, 10$ the program gives these values of $T(4, n)$:
+
+$$ 1, 1, 5, 11, 36, 95, 281, 781, 2245, 6336, 18061 . $$
+
+For example $11 + 5 \cdot 5 + 1 - 1 = 36$ and $6336 + 5 \cdot 2245 + 781 - 281 = 18061$. It also gives $T(5, 10) = 185921$, $T(6, 6) = 6728$ and $T(8, 8) = 12988816$, and the product @eq:tile-kasteleyn, computed in floating point and rounded, gives the same last two numbers.
 :::
 
 ::: solution exr:tile-three-closed

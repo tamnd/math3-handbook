@@ -1,7 +1,7 @@
 ---
 title: Tích phân suy rộng
 source: content/N1-calculus/12-techniques/04-tech-improper.md
-source_hash: "191eeca2"
+source_hash: "f544b2c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,10 +31,16 @@ khi giới hạn này tồn tại trong $\mathbb{R}$.
 Các tích phân $\int_{-\infty}^b f$ và $\int_a^b f$ với một hàm trên $[a, b)$ được định nghĩa tương tự, với $a \to -\infty$ và với $c \to b^-$.
 :::
 
+::: lean def:improper-integral
+:::
+
 Các giới hạn này là giới hạn của các hàm theo $b$ và theo $c$, như trong @def:limit-at-infinity và @def:one-sided-limit. Nếu $f$ khả tích trên $[a, b]$ theo nghĩa của Chương 10 thì @eq:tech-improper-singular cho cùng một số với tích phân Riemann. Thật vậy, $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ với $B$ là một cận của $\lvert f \rvert$.
 
 ::: definition def:improper-converges (Sự hội tụ của tích phân suy rộng)
 Một tích phân suy rộng *hội tụ* khi giới hạn trong @def:improper-integral tồn tại trong $\mathbb{R}$, và *phân kỳ* trong trường hợp ngược lại. Nếu tích phân của $\lvert f \rvert$ hội tụ thì tích phân của $f$ hội tụ *tuyệt đối*. Nếu $f$ suy rộng tại cả hai đầu của một khoảng $(a, b)$, trong đó $a$ có thể là $-\infty$ và $b$ có thể là $\infty$, hãy chọn một điểm $m \in (a, b)$. Khi đó $\int_a^b f$ hội tụ khi cả $\int_a^m f$ và $\int_m^b f$ đều hội tụ, và giá trị của nó là tổng của chúng.
+:::
+
+::: lean def:improper-converges
 :::
 
 Giá trị trong phần cuối không phụ thuộc vào $m$, theo tính cộng tính của tích phân (@thm:integral-properties). Cùng quy tắc đó tách một khoảng tại một điểm bên trong nơi $f$ không bị chặn.
@@ -85,6 +91,9 @@ Cho $f$ khả tích trên $[a, b]$ với mọi $b > a$. Nếu $\int_a^\infty \lv
 
 ::: proof
 Hàm $\lvert f \rvert$ khả tích trên mọi $[a, b]$ theo @thm:integral-properties, và $f + \lvert f \rvert$ cũng vậy. Ta có $0 \le f + \lvert f \rvert \le 2 \lvert f \rvert$. Theo @prop:improper-comparison, $\int_a^\infty (f + \lvert f \rvert)$ hội tụ. Khi đó $\int_a^b f = \int_a^b (f + \lvert f \rvert) - \int_a^b \lvert f \rvert$ có giới hạn khi $b \to \infty$. Bất đẳng thức suy ra từ $-\lvert f \rvert \le f \le \lvert f \rvert$ và tính thứ tự, khi qua giới hạn.
+:::
+
+::: lean prop:tech-absolute-convergence
 :::
 
 ::: example ex:tech-comparisons (Các phép so sánh)

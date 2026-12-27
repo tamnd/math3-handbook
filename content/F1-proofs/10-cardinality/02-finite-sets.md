@@ -10,6 +10,9 @@ When you count the elements of a set, you point at them one after the other and 
 A set $A$ is **finite** if $A \approx \{1, 2, \dots, n\}$ for some $n \in \mathbb{N}$. For $n = 0$ the set $\{1, \dots, n\}$ is the empty set. A set that is not finite is **infinite**.
 :::
 
+::: lean def:finite-set
+:::
+
 So $\{a, e, i, o, u\}$ is finite, since it is equinumerous to $\{1, 2, 3, 4, 5\}$, and the empty set is finite. To show that a set is infinite, you must show that it is equinumerous to none of the sets $\{1, \dots, n\}$. We do this for $\mathbb{N}$ at the end of the section.
 
 ## No injection from n + 1 elements into n
@@ -45,6 +48,9 @@ If $m > n$, there is no injective function from $\{1, \dots, m\}$ to $\{1, \dots
 If $f$ were such a function, then $f$ restricted to $\{1, \dots, n + 1\}$ would be injective, since $n + 1 \leq m$. This contradicts @thm:no-injection-succ.
 :::
 
+::: lean cor:card-no-injection
+:::
+
 ## The number of elements
 
 ::: corollary cor:card-well-defined (The size of a finite set is well defined)
@@ -55,8 +61,14 @@ If $A \approx \{1, \dots, m\}$ and $A \approx \{1, \dots, n\}$, then $m = n$.
 By @prop:card-equinumerous-equivalence, $\{1, \dots, m\} \approx \{1, \dots, n\}$. Suppose $m \neq n$, say $m > n$. Then a bijection from $\{1, \dots, m\}$ to $\{1, \dots, n\}$ is injective, which contradicts @cor:card-no-injection. The case $m < n$ is the same, with the inverse bijection.
 :::
 
+::: lean cor:card-well-defined
+:::
+
 ::: definition def:cardinality-finite (Number of elements of a finite set)
 Let $A$ be a finite set. The unique $n \in \mathbb{N}$ with $A \approx \{1, \dots, n\}$ is the number of elements, or the **cardinality**, of $A$. We write $\lvert A \rvert = n$.
+:::
+
+::: lean def:cardinality-finite
 :::
 
 This is the $\lvert A \rvert$ of Chapter 4, now with a definition. Counting a set is building a bijection from $\{1, \dots, n\}$ to it, and @cor:card-well-defined says that every count of the same set gives the same $n$. Two finite sets are equinumerous exactly when they have the same number of elements, by @prop:card-equinumerous-equivalence.
@@ -69,6 +81,9 @@ Let $A$ and $B$ be finite sets with $\lvert A \rvert > \lvert B \rvert$. Then ea
 
 ::: proof
 Let $m = \lvert A \rvert$ and $n = \lvert B \rvert$, and take bijections $u \colon \{1, \dots, m\} \to A$ and $v \colon B \to \{1, \dots, n\}$. If $f$ were injective, then $v \circ f \circ u$ would be an injective function from $\{1, \dots, m\}$ to $\{1, \dots, n\}$ by @prop:comp-injective, with $m > n$. This contradicts @cor:card-no-injection.
+:::
+
+::: lean cor:card-pigeonhole
 :::
 
 The statement is the **pigeonhole principle**. It is the version for finite sets of "no injection from a larger set", and it has many uses that look surprising.
@@ -101,6 +116,9 @@ Suppose the statement holds for $\{1, \dots, n\}$, and let $S \subseteq \{1, \do
 Now let $A$ be any finite set with $\lvert A \rvert = n$, and let $u \colon A \to \{1, \dots, n\}$ be a bijection. Then $u$ gives a bijection from $S$ to the subset $u(S)$ of $\{1, \dots, n\}$. By the first part $u(S)$ is finite with at most $n$ elements, so $S$ is too. If $\lvert S \rvert = n$, then $u(S) = \{1, \dots, n\}$, and since $u$ is a bijection, $S = A$.
 :::
 
+::: lean prop:card-subset-finite
+:::
+
 ::: proposition prop:card-finite-proper-subset (A finite set is larger than its proper subsets)
 A finite set is not equinumerous to any proper subset of itself.
 :::
@@ -109,12 +127,18 @@ A finite set is not equinumerous to any proper subset of itself.
 Let $A$ be finite and $S \subsetneq A$. By @prop:card-subset-finite, $S$ is finite and $\lvert S \rvert \leq \lvert A \rvert$, and equality would give $S = A$. So $\lvert S \rvert < \lvert A \rvert$, and $S \not\approx A$, by @cor:card-well-defined.
 :::
 
+::: lean prop:card-finite-proper-subset
+:::
+
 ::: proposition prop:card-nat-infinite (The natural numbers form an infinite set)
 The set $\mathbb{N}$ is infinite. More generally, a set $A$ is infinite if there is an injective function $f \colon \mathbb{N} \to A$.
 :::
 
 ::: proof
 The function $n \mapsto n + 1$ is a bijection from $\mathbb{N}$ onto its proper subset $\mathbb{N} \setminus \{0\}$, as in @ex:card-hilbert-hotel. If $\mathbb{N}$ were finite, this would contradict @prop:card-finite-proper-subset. For the second statement, $f$ is a bijection from $\mathbb{N}$ to the subset $f(\mathbb{N})$ of $A$. If $A$ were finite, then $f(\mathbb{N})$ would be finite by @prop:card-subset-finite, and so would $\mathbb{N}$.
+:::
+
+::: lean prop:card-nat-infinite
 :::
 
 So $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$ are infinite, since each of them contains $\mathbb{N}$. In 1888 Richard Dedekind turned @prop:card-finite-proper-subset around and used it as a definition: a set is infinite when it is equinumerous to a proper subset of itself. The two definitions agree, but the proof that each infinite set in our sense contains a copy of $\mathbb{N}$ needs a form of the axiom of choice (@exr:card-infinite-countable-subset).

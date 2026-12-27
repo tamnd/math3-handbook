@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.17pt" height="128.23pt" viewBox="0 0 369.17 128.23">
 <!-- figure f4-cls-decidable from figs/F4/f4-cls-decidable.py, function decidable; fig:cls-decidable -->
-<metadata id="m3-figure">{"name": "f4-cls-decidable", "source": "figs/F4/f4-cls-decidable.py", "function": "decidable", "labels": ["fig:cls-decidable"], "sha256": "2c22db927132cca122f0d3a7eb5d57febe7bf70c8d5a731ca6839835258c97f5", "alt": "Top row: the proposition Nat.Prime 97, an arrow marked instance search to the instance Nat.decidablePrime 97, an arrow marked decide to the Boolean true. From true, an arrow marked if goes to the then branch, and an arrow marked of_decide_eq_true goes down to a proof of Nat.Prime 97. Bottom row: the proposition ∀ x : ℝ, x = x, with a dashed arrow marked instance search to a dashed box: no instance."}</metadata>
+<metadata id="m3-figure">{"name": "f4-cls-decidable", "source": "figs/F4/f4-cls-decidable.py", "function": "decidable", "labels": ["fig:cls-decidable"], "sha256": "677e04cbeeeeeea0212ab33424f1e07921222d7bc29bf3a04725c1a6c5157ead", "alt": "Top row: the proposition Nat.Prime 97, an arrow marked search to the instance Nat.decidablePrime 97, an arrow marked decide to the Boolean true. From true, an arrow marked if goes to the then branch, and an arrow marked of_decide_eq_true goes down to a proof of Nat.Prime 97. Bottom row: the proposition ∀ x : ℝ, x = x, with a dashed arrow marked search to a dashed box: no instance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

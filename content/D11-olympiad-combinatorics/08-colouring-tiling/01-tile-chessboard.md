@@ -10,6 +10,9 @@ A board in this chapter is drawn on squared paper. The squares of the paper are 
 A board is a finite set of cells. A shape is a finite set of cells, and a tile of a shape is a copy of it moved to another place, and rotated or reflected if the problem allows. A **tiling** of a board $B$ by a set of shapes is a set of tiles of these shapes that are subsets of $B$, pairwise disjoint, and together cover $B$.
 :::
 
+::: lean def:tile-tiling
+:::
+
 So the tiles of a tiling form a [[partition|partition]] of the board. A domino is a shape of two cells with a common side, and a domino tiling is a tiling by dominoes, in either direction. The grid graph of a board $B$ has the cells of $B$ as vertices and an edge between two cells with a common side. A domino tiling of $B$ is the same thing as a [[perfect-matching|perfect matching]] of this graph. Each domino is an edge of the matching.
 
 Colour the cell $(x, y)$ dark when $x + y$ is even and light when $x + y$ is odd. This is the chessboard colouring, and the corner $(0, 0)$ is dark. Two cells with a common side differ by 1 in one coordinate, so they have different colours. In the language of graphs, the colours split the grid graph into two parts, and the graph is [[bipartite-graph|bipartite]].

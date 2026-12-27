@@ -1,0 +1,12 @@
+key: cramer1997
+type: inproceedings
+authors: [Ronald Cramer, Rosario Gennaro, Berry Schoenmakers]
+title: A secure and optimally efficient multi-authority election scheme
+booktitle: Advances in Cryptology, EUROCRYPT '97
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 1997
+pages: 103-118
+doi: 10.1007/3-540-69053-0_9
+open: false
+note: Votes encrypted with ElGamal in the exponent, each with a proof that it is 0 or 1, added up before one decryption.

@@ -24,6 +24,9 @@ There are infinitely many primes $p \equiv 1 \pmod 4$.
 Let $p_1, \dots, p_r$ be any finite list of primes $\equiv 1 \pmod 4$, and let $N = (2 p_1 \cdots p_r)^2 + 1$. Then $N > 1$ is odd, so it has an odd prime factor $q$. Since $(2 p_1 \cdots p_r)^2 \equiv -1 \pmod q$, $-1$ is a residue modulo $q$, and so $q \equiv 1 \pmod 4$. If $q$ were one of the $p_i$, it would divide $N - (2 p_1 \cdots p_r)^2 = 1$. So $q$ is a new prime $\equiv 1 \pmod 4$, and no finite list contains them all.
 :::
 
+::: lean prop:qres-primes-4k1
+:::
+
 For primes $\equiv 3 \pmod 4$ a simpler argument works, with the number $4 p_1 \cdots p_r - 1$: it is $\equiv 3 \pmod 4$, so one of its prime factors is $\equiv 3 \pmod 4$. For $1 \pmod 4$ this fails, since a product of primes $\equiv 3 \pmod 4$ can be $\equiv 1$, and we need the residue $-1$.
 
 ## Gauss's lemma
@@ -43,6 +46,9 @@ $$
 a^h \cdot h! \equiv (-1)^{\mu} \cdot h! \pmod p.
 $$
 Cancel the unit $h!$ to get $a^h \equiv (-1)^{\mu}$, and apply Euler's criterion.
+:::
+
+::: lean thm:qres-gauss-lemma
 :::
 
 The proof is the same idea as Fermat's theorem, where the multiples $a, 2a, \dots, (p - 1)a$ are the units in another order. Here only half of the multiples are used, and the signs are kept. @fig:qres-gauss-lemma shows $p = 13$ and $a = 5$: three of the six remainders lie above $13/2$, so $\left(\frac{5}{13}\right) = -1$.
@@ -72,6 +78,9 @@ The first formula was proved above. For the second, $2k > p/2$ exactly when $k >
 4. $r = 7$: $\mu = (4m + 3) - (2m + 1)$, even.
 
 So $\left(\frac{2}{p}\right) = 1$ exactly when $p \equiv \pm 1 \pmod 8$. The exponent $(p^2 - 1)/8$ has the same parity: it is $8m^2 \pm 2m$ for $p = 8m \pm 1$, which is even, and $8m^2 \pm 6m + 1$ for $p = 8m \pm 3$, which is odd.
+:::
+
+::: lean thm:qres-supplements
 :::
 
 Multiplying the two laws gives $\left(\frac{-2}{p}\right) = 1$ exactly when $p \equiv 1$ or $3 \pmod 8$. @fig:qres-two collects the three symbols. For example, 2 is a square modulo 7, 17, 23 and 31: $3^2 \equiv 2 \pmod 7$ and $6^2 = 36 \equiv 2 \pmod{17}$.

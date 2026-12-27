@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa đệ quy
 source: content/F1-proofs/07-induction/05-recursive-definitions.md
-source_hash: "8b042b21"
+source_hash: "04f2d2f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \sum_{i=1}^{0} a_i = 0, \qquad \sum_{i=1}^{k+1} a_i = \left( \sum_{i=1}^{k} a
 Ta đọc nó là “tổng các $a_i$ với $i$ từ 1 đến $n$”.
 :::
 
+::: lean def:sum-notation
+:::
+
 Vậy $\sum_{i=1}^{3} a_i = ((0 + a_1) + a_2) + a_3$, tức là $a_1 + a_2 + a_3$. Tổng không có số hạng nào bằng 0, gọi là tổng rỗng. Với tổng rỗng, đẳng thức $\sum_{i=1}^{n} i = n(n + 1)/2$ cũng đúng với $n = 0$. Chữ $i$ là một biến ràng buộc, giống như biến của một lượng từ: $\sum_{i=1}^{n} i^2$ và $\sum_{j=1}^{n} j^2$ là cùng một số. Cùng định nghĩa đó dùng được với các cận khác, chẳng hạn $\sum_{i=0}^{n}$ hay $\sum_{i=m}^{n}$. Với ký hiệu này, @prop:finite-geometric-sum được viết là $\sum_{i=0}^{n} r^i = (r^{n+1} - 1)/(r - 1)$.
 
 ::: definition def:product-notation
@@ -53,10 +56,16 @@ Vậy $\sum_{i=1}^{3} a_i = ((0 + a_1) + a_2) + a_3$, tức là $a_1 + a_2 + a_3
 $$ \prod_{i=1}^{0} a_i = 1, \qquad \prod_{i=1}^{k+1} a_i = \left( \prod_{i=1}^{k} a_i \right) \cdot a_{k+1} . $$
 :::
 
+::: lean def:product-notation
+:::
+
 Tích rỗng bằng 1, không phải 0, vì cùng lý do mà tổng rỗng bằng 0: nhân với 1 không thay đổi gì, cũng như cộng với 0 không thay đổi gì. Lũy thừa cũng theo cùng khuôn mẫu: $x^0 = 1$ và $x^{k+1} = x^k \cdot x$. Các quy tắc $x^{m+n} = x^m x^n$ và $(x^m)^n = x^{mn}$ suy ra bằng quy nạp theo $n$ (@exr:ind-power-laws).
 
 ::: definition def:factorial
 **Giai thừa** của $n \in \mathbb{N}$ được định nghĩa bởi $0! = 1$ và $(k + 1)! = (k + 1) \cdot k!$. Vậy $n! = \prod_{i=1}^{n} i$.
+:::
+
+::: lean def:factorial
 :::
 
 Các giá trị đầu tiên là $1, 1, 2, 6, 24, 120, 720$. Chúng tăng nhanh: $10! = 3628800$, và $20!$ xấp xỉ $2.4 \cdot 10^{18}$. Một từ máy 64 bit chứa được $20!$ nhưng không chứa được $21!$. Trong Go, định nghĩa trở thành một vòng lặp giữ giá trị $k!$ và nhân nó với $k$ tiếp theo:
@@ -78,6 +87,9 @@ Các **số Fibonacci** $F_n$ được định nghĩa bởi
 $$ F_0 = 0, \qquad F_1 = 1, \qquad F_{k+2} = F_{k+1} + F_k \text{ với mỗi } k \in \mathbb{N} . $$
 :::
 
+::: lean def:fibonacci
+:::
+
 Quy tắc lùi lại hai vị trí, nên định nghĩa cho hai giá trị ban đầu. Các giá trị đầu tiên là
 
 | $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
@@ -97,6 +109,9 @@ $$ \sum_{i=1}^{k+1} F_i^2 = F_k F_{k+1} + F_{k+1}^2 = F_{k+1} (F_k + F_{k+1}) = 
 và đó là khẳng định với $k + 1$.
 :::
 
+::: lean prop:fibonacci-squares
+:::
+
 ::: figure fig:fibonacci-squares {fig=f1-fibonacci-squares width=0.56}
 Các hình vuông có cạnh $1, 1, 2, 3, 5, 8$ lấp đầy một hình chữ nhật 8 nhân 13, nên $1 + 1 + 4 + 9 + 25 + 64 = 8 \cdot 13 = 104$. Mỗi hình vuông mới đặt lên cạnh dài của hình chữ nhật trước nó.
 :::
@@ -113,6 +128,9 @@ Với mỗi $n \in \mathbb{N}$, $F_n < 2^n$.
 Bằng quy nạp mạnh. Các bước cơ sở: $F_0 = 0 < 1 = 2^0$ và $F_1 = 1 < 2 = 2^1$. Bước quy nạp: cho $k \geq 1$ và giả sử $F_j < 2^j$ với mỗi $j \leq k$. Khi đó
 $$ F_{k+1} = F_k + F_{k-1} < 2^k + 2^{k-1} < 2^k + 2^k = 2^{k+1} . $$
 Bước này dùng $k - 1$, và $k - 1$ nằm trong phạm vi vì $k \geq 1$. Vậy nó bao quát mỗi $n \geq 2$, còn các bước cơ sở bao quát 0 và 1.
+:::
+
+::: lean prop:fibonacci-bound
 :::
 
 ## Tính toán bằng đệ quy
@@ -138,6 +156,9 @@ Bằng quy nạp mạnh. Với $n = 0$ và $n = 1$: $2F_1 - 1 = 1$ và $2F_2 - 1
 $$ c_{k+2} = 1 + (2F_{k+2} - 1) + (2F_{k+1} - 1) = 2(F_{k+2} + F_{k+1}) - 1 = 2F_{k+3} - 1 . $$
 :::
 
+::: lean prop:ind-fib-calls
+:::
+
 Vậy hàm này thực hiện nhiều lời gọi hơn cả độ lớn của đáp số: với $F_{30} = 832040$, nó thực hiện $2F_{31} - 1 = 2692537$ lời gọi. Một phương pháp tốt hơn giữ hai giá trị cuối cùng và đi dọc theo dãy.
 
 ::: algorithm alg:fib-iter (Tính số Fibonacci bằng phép lặp)
@@ -146,6 +167,9 @@ Vậy hàm này thực hiện nhiều lời gọi hơn cả độ lớn của đ
 3. lặp lại $n$ lần
 4. | đặt $(a, b) = (b, a + b)$
 5. trả về $a$
+:::
+
+::: lean alg:fib-iter
 :::
 
 Sau $k$ vòng lặp, $(a, b) = (F_k, F_{k+1})$. Đây là một khẳng định về mỗi $k$, và quy nạp theo $k$ chứng minh nó: nó đúng với $k = 0$, và một vòng lặp biến $(F_k, F_{k+1})$ thành $(F_{k+1}, F_k + F_{k+1}) = (F_{k+1}, F_{k+2})$. Một mệnh đề luôn đúng ở mỗi vòng của một vòng lặp là một bất biến vòng lặp, và quy nạp là cách chứng minh một bất biến như vậy. Trong Go:

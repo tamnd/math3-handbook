@@ -24,10 +24,10 @@ assert all(v <= X for v in LOW) and all(v >= X for v in HIGH)
 RANK = sorted(KEYS).index(X) + 1
 assert 15 <= RANK <= 31
 
-ALT = ("Nine columns of five dots, each column sorted upward, and the columns ordered by their middle dots. The middle "
-       "dot of the middle column is ringed and marked x. A shaded box covers the lower three dots of the five "
+ALT = ("Nine columns of five dots, each column sorted upward, and the columns ordered by their middle dots. The "
+       "middle dot of the middle column is ringed and marked x. A shaded box covers the lower three dots of the five "
        "left columns, marked at most x; another shaded box covers the upper three dots of the five right columns, "
-       "marked at least x. An arrow in each column points upward, to larger keys.")
+       "marked at least x. One arrow at the right side points upward, to larger keys.")
 
 D = 0.42
 

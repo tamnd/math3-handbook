@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.11pt" height="147.92pt" viewBox="0 0 376.11 147.92">
 <!-- figure d2-pst-foata from figs/D2/d2-pst-foata.py, function foata_fig; fig:pst-foata -->
-<metadata id="m3-figure">{"name": "d2-pst-foata", "source": "figs/D2/d2-pst-foata.py", "function": "foata_fig", "labels": ["fig:pst-foata"], "sha256": "a16e6be006f6296a2346c7f6424b6c7d86a8ed720cbf0bc75102d1a3bb16ebf4", "alt": "Five rows. Each row starts with the next letter x, then the current word cut into blocks drawn as boxes, an arrow, and the word after the last letter of each block moved to its front, with that letter shaded and x added at the end. The rows end with the words 31, 315, 5314, 53412 and 534126, and the numbers 1, 1, 4, 4 and 8 for inv and maj."}</metadata>
+<metadata id="m3-figure">{"name": "d2-pst-foata", "source": "figs/D2/d2-pst-foata.py", "function": "foata_fig", "labels": ["fig:pst-foata"], "sha256": "b9cfb19bab16d4af9f431f200ca0f31af7aab01ef3dbad7cfd605e61c0b14774", "alt": "Five rows. Each row starts with the next letter x, then the current word cut into blocks drawn as boxes, an arrow, and the word after the last letter of each block moved to its front, with that letter shaded and x added at the end. The rows end with the words 31, 315, 5314, 53412 and 534126, and the numbers 1, 1, 4, 8 and 8 for inv and maj."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,9 +17,15 @@ The **limit superior** of a bounded sequence $(a_n)$ is
 $$ \limsup_{n \to \infty} a_n = \lim_{n \to \infty} \sup \{ a_k : k \ge n \} = \inf_{n \ge 1} \sup \{ a_k : k \ge n \} . $$
 :::
 
+::: lean def:limsup
+:::
+
 ::: definition def:liminf (Limit inferior)
 The **limit inferior** of a bounded sequence $(a_n)$ is
 $$ \liminf_{n \to \infty} a_n = \lim_{n \to \infty} \inf \{ a_k : k \ge n \} = \sup_{n \ge 1} \inf \{ a_k : k \ge n \} . $$
+:::
+
+::: lean def:liminf
 :::
 
 The second form in each definition comes from @thm:monotone-convergence: a decreasing sequence tends to its infimum, and an increasing one to its supremum. Since $I_n \le S_n$ for every $n$, @prop:limit-preserves-le gives $\liminf a_n \le \limsup a_n$.
@@ -76,6 +82,9 @@ Let $L = \limsup a_n$. We choose $n_1 < n_2 < \dots$ step by step. For $\varepsi
 If $a_{n_k} \to x$, then $I_{n_k} \le a_{n_k} \le S_{n_k}$ for every $k$. The subsequences $(S_{n_k})$ and $(I_{n_k})$ tend to $\limsup a_n$ and $\liminf a_n$ by @prop:cpl-subsequence-limit, and @prop:limit-preserves-le gives the inequalities.
 :::
 
+::: lean prop:cpl-limsup-subsequence
+:::
+
 So $\limsup a_n$ is the largest limit of a convergent subsequence, and $\liminf a_n$ is the smallest. The proposition gives a third proof of @thm:bolzano-weierstrass, and this proof names the limit.
 
 ::: proposition prop:cpl-converges-iff-equal (Convergence through limsup and liminf)
@@ -84,6 +93,9 @@ A bounded sequence $(a_n)$ converges if and only if $\limsup a_n = \liminf a_n$.
 
 ::: proof
 If $\limsup a_n = \liminf a_n = L$, then $I_n \le a_n \le S_n$, and both outer sequences tend to $L$. So $a_n \to L$ by @thm:squeeze. If $a_n \to L$, then the whole sequence is a subsequence of itself that tends to $L$, and every subsequence tends to $L$ by @prop:cpl-subsequence-limit. By @prop:cpl-limsup-subsequence the numbers $\limsup a_n$ and $\liminf a_n$ are limits of subsequences, so both equal $L$.
+:::
+
+::: lean prop:cpl-converges-iff-equal
 :::
 
 For a sequence that is not bounded above, we write $\limsup a_n = \infty$, and for one that is not bounded below, $\liminf a_n = -\infty$. With these conventions every sequence has a limit superior and a limit inferior. The root test of Chapter 4 (@prop:ser-root-test) asks for the limit of $\sqrt[n]{a_n}$. It holds with $\limsup \sqrt[n]{a_n}$ in place of that limit, and so it decides also when the roots have no limit. @exr:cpl-root-test-limsup asks for the proof.
