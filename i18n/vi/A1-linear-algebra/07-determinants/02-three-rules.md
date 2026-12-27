@@ -1,7 +1,7 @@
 ---
 title: Ba quy tắc
 source: content/A1-linear-algebra/07-determinants/02-three-rules.md
-source_hash: "59876f0c"
+source_hash: "7782a1f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,11 +48,11 @@ Cho $D$ là một hàm định thức, và $A$ là một ma trận cỡ $n \time
 :::
 
 ::: proof
-1. Một hàng bằng không thì bằng $0$ nhân với chính nó, nên theo quy tắc 1, $D(A) = 0 \cdot D(A) = 0$.
+*Phần 1.* Một hàng bằng không thì bằng $0$ nhân với chính nó, nên theo quy tắc 1, $D(A) = 0 \cdot D(A) = 0$.
 
-3. Theo quy tắc 1 cho hàng $i$, $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$. Ma trận cuối cùng có hàng $j$ ở hai vị trí, nên theo quy tắc 2, giá trị của nó bằng 0.
+*Phần 3.* Theo quy tắc 1 cho hàng $i$, $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$. Ma trận cuối cùng có hàng $j$ ở hai vị trí, nên theo quy tắc 2, giá trị của nó bằng 0.
 
-2. Ta chỉ viết hàng $i$ và hàng $j$, vì các hàng khác giữ cố định. Ma trận có $\mathbf{r}_i + \mathbf{r}_j$ ở cả hai vị trí có hai hàng bằng nhau. Theo quy tắc 2, rồi theo quy tắc 1 ở cả hai vị trí,
+*Phần 2.* Ta chỉ viết hàng $i$ và hàng $j$, vì các hàng khác giữ cố định. Ma trận có $\mathbf{r}_i + \mathbf{r}_j$ ở cả hai vị trí có hai hàng bằng nhau. Theo quy tắc 2, rồi theo quy tắc 1 ở cả hai vị trí,
 $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r}_i, \mathbf{r}_i) + D(\mathbf{r}_i, \mathbf{r}_j) + D(\mathbf{r}_j, \mathbf{r}_i) + D(\mathbf{r}_j, \mathbf{r}_j) . $$
 Số hạng đầu và số hạng cuối bằng 0 theo quy tắc 2. Vậy $D(\mathbf{r}_j, \mathbf{r}_i) = -D(\mathbf{r}_i, \mathbf{r}_j)$.
 :::

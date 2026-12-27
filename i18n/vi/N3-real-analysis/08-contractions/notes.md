@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N3-real-analysis/08-contractions/notes.md
-source_hash: "c258d46c"
+source_hash: "4608a51e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Michael Edelstein chứng minh @prop:cmap-edelstein vào năm 1962 [@edelstein19
 
 ## Đi tiếp từ đây
 
-N4, Chương 3 nhắc lại chương này cho các dòng của phương trình vi phân và cho sự phụ thuộc của nghiệm vào dữ liệu. Chương 11 chứng minh định lý hàm ngược trong không gian Banach bằng một ánh xạ co, như N2 đã làm trong $\mathbb{R}^n$, và dùng @cor:cmap-invertible-open. C1 dùng nguyên lý ánh xạ co cho phép lặp điểm bất động, và C3 dùng nó cho các phương pháp lặp giải hệ tuyến tính. N7 xét các phương trình tích phân với nhân compact, nơi lý thuyết Fredholm đúng với mỗi $\lambda$, và chứng minh định lý điểm bất động Schauder. G1 chứng minh định lý Brouwer bằng bậc, và trình bày các ứng dụng của nó trong tôpô.
+N4, Chương 3 nhắc lại chương này cho các dòng của phương trình vi phân và cho sự phụ thuộc của nghiệm vào dữ liệu. Chương 11 chứng minh định lý hàm ngược trong không gian Banach bằng một ánh xạ co, như N2 đã làm trong $\mathbb{R}^n$, và dùng @cor:cmap-invertible-open. C1 dùng nguyên lý ánh xạ co cho phép lặp điểm bất động, và C3 dùng nó cho các phương pháp lặp giải hệ tuyến tính. N7 xét các phương trình tích phân với nhân compact, nơi lý thuyết Fredholm đúng với mỗi $\lambda$, và chứng minh định lý điểm bất động Schauder. G4 chứng minh định lý Brouwer bằng bậc modulo 2, còn G5 chứng minh nó bằng đồng điều và trình bày các ứng dụng của nó trong tôpô.
 
 ## Sách khác
 

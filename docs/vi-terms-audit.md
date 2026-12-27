@@ -5030,6 +5030,17 @@ Words that need a choice:
 | term (of a DNF); disjunctive normal form; hit (of a sample) | số hạng; dạng chuẩn tuyển; lần trúng |
 | cycle cover; variable graph, clause graph; true cycle, false cycle | phủ chu trình; đồ thị của biến, đồ thị của mệnh đề tuyển; chu trình đúng, chu trình sai |
 | random equation; approximate counting, exact counting | phương trình ngẫu nhiên; đếm gần đúng, đếm chính xác |
+| path (of a coin or a circuit, Chapter 8); end (of a path); to cancel | đường đi; điểm cuối; triệt tiêu. Nhánh stays for a run of a nondeterministic machine |
+| quantum coin; product state; entangled | đồng xu lượng tử; trạng thái tích; vướng víu |
+| Hadamard gate; Toffoli gate; controlled NOT; Pauli gates | cổng Hadamard; cổng Toffoli; cổng NOT có điều khiển; các cổng Pauli |
+| controlled sign; sign question | cổng đổi dấu có điều khiển; câu hỏi đổi dấu |
+| work qubit; output qubit; target (of a gate) | qubit làm việc; qubit đầu ra; đích |
+| garbage; to compute backwards; to clear (work qubits); reversible computation | rác; tính ngược lại; xóa; tính toán khả nghịch |
+| reflection at the mean; marked place; mark | phép phản xạ qua giá trị trung bình; vị trí được đánh dấu; dấu |
+| hybrid (state of the proof of Bennett and others) | trạng thái lai |
+| hidden word; promise (in Simon's problem); birthday problem | từ ẩn; lời hứa; bài toán ngày sinh |
+| holds with every oracle; advantage; quasi-polynomial size | đúng với mọi lời sấm; lợi thế; cỡ tựa đa thức |
+| orthogonal matrix; unit matrix; scalar product; pure tensor; Kronecker product | ma trận trực giao; ma trận đơn vị; tích vô hướng; tensor thuần; tích Kronecker, as in A2 |
 
 Terms that the plan homes, by chapter:
 
@@ -5875,6 +5886,10 @@ Words that the chapters added:
 | 2 | mapping torus; foot point (of a covector); handle | xuyến ánh xạ; điểm gốc; quai |
 | 2 | symplectomorphic to; continued by 0 | vi phôi symplectic với; được mở rộng bằng 0 |
 | 2 | total area; total volume | tổng diện tích; tổng thể tích |
+| 3 | Casimir function; bivector; symplectic leaf | hàm Casimir; song vectơ; lá symplectic |
+| 3 | Weinstein's splitting theorem; flux conjecture; Alexander trick | định lý tách Weinstein; giả thuyết thông lượng; thủ thuật Alexander |
+| 3 | regular level; swept area; last map (of a flow); proper map | mức chính quy; diện tích quét được; ánh xạ cuối; ánh xạ riêng |
+| 3 | Dehn twist; implicit midpoint rule; ring | phép xoắn Dehn; công thức trung điểm ẩn; hình vành khăn |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6051,7 +6066,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1, 3, 4 and 5 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1 and 3 to 9 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6090,6 +6105,27 @@ Words that need a choice:
 | plaintext awareness; partial-domain one-way | tính nhận biết bản rõ; một chiều trên một phần miền. The English stays in brackets at the first place |
 | rail (of a Feistel picture); entry (of a lazy table) | nhánh; ô |
 | fact (of the random oracle model) | sự kiện. Biến cố stays the event of a probability space |
+| real world; random world | thế giới thật; thế giới ngẫu nhiên |
+| transcript | bản ghi |
+| description of a group; encoding of a group | bộ mô tả; phép gán mã |
+| pairing | cặp ghép |
+| heuristic argument | lập luận kinh nghiệm |
+| tame kangaroo; wild kangaroo; trap | con chuột túi thuần; con chuột túi hoang; bẫy |
+| validation of a public key | kiểm tra tính hợp lệ của khóa công khai. The word xác thực is kept for authentication |
+| filter sequence; signed window | dãy lọc; cửa sổ có dấu |
+| twisted Edwards curve; Edwards sum | đường cong Edwards xoắn; tổng Edwards |
+| masking vector | vectơ che |
+| tower number field sieve | sàng trường số tháp mở rộng |
+| signer; checker (of a signature) | người ký; bên kiểm tra |
+| prover; verifier; challenger | bên chứng minh; bên kiểm chứng; người thách đấu |
+| commitment, challenge, answer (in a protocol) | cam kết; câu thách đấu; câu trả lời |
+| salt; seed; stateful scheme | muối; hạt giống; lược đồ có trạng thái |
+| rogue key; misbinding attack | khóa gian lận; tấn công gắn sai danh tính |
+| key share (in TLS) | phần chia sẻ |
+| statistical distance; view | khoảng cách thống kê; khung nhìn |
+| knowledge error; rewinding access | sai số tri thức; quyền truy cập tua lại |
+| argument; succinct argument; range proof | lập luận; lập luận cô đọng; chứng minh khoảng |
+| algebraic group model | mô hình nhóm đại số |
 
 Terms that the plan homes, by chapter:
 
@@ -6111,3 +6147,79 @@ Terms that the plan homes, by chapter:
 | 5 | Rabin cryptosystem; Goldwasser-Micali cryptosystem | hệ mật Rabin; hệ mật Goldwasser-Micali |
 | 5 | quadratic residuosity assumption | giả thiết thặng dư bậc hai |
 | 5 | OAEP (optimal asymmetric encryption padding) | OAEP (phần đệm mã hóa bất đối xứng tối ưu) |
+| 6 | computational Diffie-Hellman problem; decisional Diffie-Hellman problem | bài toán Diffie-Hellman tính toán; bài toán Diffie-Hellman quyết định |
+| 6 | man-in-the-middle attack; random self-reduction | tấn công người đứng giữa; phép tự quy dẫn ngẫu nhiên |
+| 6 | ElGamal encryption; Cramer-Shoup cryptosystem | mã hóa ElGamal; hệ mật Cramer-Shoup |
+| 6 | generic group model; kangaroo method; index calculus | mô hình nhóm tổng quát; phương pháp chuột túi; phương pháp tính chỉ số |
+| 7 | Edwards curve; Montgomery form of a curve | đường cong Edwards; dạng Montgomery của đường cong |
+| 7 | invalid curve attack; anomalous curve; MOV attack | tấn công đường cong không hợp lệ; đường cong dị thường; tấn công MOV |
+| 7 | embedding degree; distortion map; pairing-friendly curve | bậc nhúng; ánh xạ biến dạng; đường cong thân thiện với cặp ghép |
+| 7 | bilinear Diffie-Hellman problem; identity-based encryption | bài toán Diffie-Hellman song tuyến tính; mã hóa dựa trên định danh |
+| 7 | supersingular isogeny graph | đồ thị đẳng giống siêu kỳ dị |
+| 8 | digital signature; Lamport signature; Winternitz signature | chữ ký số; chữ ký Lamport; chữ ký Winternitz |
+| 8 | full-domain hash; identification scheme; forking lemma | băm toàn miền; lược đồ định danh; bổ đề rẽ nhánh |
+| 8 | Schnorr signature; EdDSA; BLS signature; aggregate signature | chữ ký Schnorr; chữ ký EdDSA; chữ ký BLS; chữ ký gộp |
+| 8 | public-key certificate; forward secrecy | chứng chỉ khóa công khai; bí mật chuyển tiếp |
+| 9 | interactive proof; soundness error; simulator | chứng minh tương tác; sai số đúng đắn; bộ mô phỏng |
+| 9 | zero-knowledge proof; proof of knowledge; knowledge extractor | chứng minh không tiết lộ tri thức; chứng minh tri thức; bộ trích xuất tri thức |
+| 9 | commitment scheme; Pedersen commitment; polynomial commitment | lược đồ cam kết; cam kết Pedersen; cam kết đa thức |
+| 9 | Sigma protocol; Fiat-Shamir transform; inner-product argument | giao thức Sigma; phép biến đổi Fiat-Shamir; lập luận tích trong |
+
+### 5.49 Proof Theory (F13)
+
+These words were decided from the plan (docs/plan/86_f13.md) and compared with the registry and with the Vietnamese pages of F2, F3, F5 and F7. They hold for the whole volume. The words of F2, F3, F5 and F7 stay: phép suy dẫn (derivation), nhân chứng (witness), dãy suy diễn (sequent), quy tắc cắt (cut rule), khử cắt (cut elimination), điều kiện biến riêng (eigenvariable condition), phép dịch âm (negative translation), hàm đệ quy nguyên thủy (primitive recursive function), tính phi mâu thuẫn (consistency) and phi vị từ (impredicative). When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Lý thuyết chứng minh.
+
+These words have no firm source and wait for a native reader (#2560): finitary, cut rank, midsequent, realizability, modified realizability, free cut, witnessing method, smash function, comprehension, predicativity, accessible part, collapsing function, norm of a notation and boundedness theorem. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| proof (as an object); derivation | chứng minh; phép suy dẫn |
+| finitary; finitary proof | hữu hạn luận; chứng minh hữu hạn luận. Hữu hạn alone means finite |
+| real statement; ideal statement (Hilbert) | mệnh đề thực; mệnh đề lý tưởng |
+| height of a derivation; rank of a cut | chiều cao của phép suy dẫn; hạng của phép cắt |
+| witness; witnessing term | nhân chứng; hạng thức làm nhân chứng |
+| ordinal notation; code for an ordinal | hệ ký hiệu số thứ tự; mã của số thứ tự |
+| provable; provably total | chứng minh được; toàn phần một cách chứng minh được |
+| reflection (of a theory) | phản xạ. Nguyên lý phản chiếu is the principle of F3 on the levels of the universe |
+| schema | lược đồ in arithmetic. F3 has sơ đồ tiên đề thay thế |
+| comprehension | nội hàm: tiên đề nội hàm số học. Bao hàm is inclusion |
+| colouring; homogeneous set | phép tô màu; tập thuần nhất |
+| battle of Hercules and the hydra; head | trận đấu giữa Hercules và con hydra; đầu |
+| fragment of arithmetic | mảnh của số học |
+| predicative; impredicative | vị từ; phi vị từ, as in F7 |
+| ordinal analysis | phân tích số thứ tự |
+| collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
+| base theory | lý thuyết nền |
+| the planned volume F20 | cuốn sách dự kiến F20 |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Hilbert's program; finitary proof; primitive recursive arithmetic | chương trình Hilbert; chứng minh hữu hạn luận; số học đệ quy nguyên thủy |
+| 1 | conservative extension; speed-up of proofs | mở rộng bảo toàn; sự rút ngắn chứng minh |
+| 2 | one-sided sequent calculus; negation normal form; cut rank | phép tính dãy suy diễn một phía; dạng chuẩn phủ định; hạng cắt |
+| 2 | Herbrand's theorem; Herbrand normal form; Skolemization; midsequent theorem | định lý Herbrand; dạng chuẩn Herbrand; phép Skolem hóa; định lý dãy suy diễn giữa |
+| 3 | ordinal notation; natural sum; norm of an ordinal notation | hệ ký hiệu số thứ tự; tổng tự nhiên; chuẩn của một ký hiệu số thứ tự |
+| 3 | fundamental sequence; schema of transfinite induction; multiset order | dãy cơ bản; lược đồ quy nạp siêu hạn; thứ tự trên các đa tập |
+| 4 | ω-rule; infinitary derivation; boundedness theorem | quy tắc ω; phép suy dẫn vô hạn; định lý về tính bị chặn |
+| 4 | proof-theoretic ordinal; Gentzen jump | số thứ tự chứng minh; bước nhảy Gentzen |
+| 5 | provably total function; fast-growing hierarchy; Hardy hierarchy | hàm toàn phần chứng minh được; hệ thống phân cấp tăng nhanh; hệ thống phân cấp Hardy |
+| 5 | controlled descending sequence; reflection principle for a theory | dãy giảm có kiểm soát; nguyên lý phản xạ của một lý thuyết |
+| 6 | independence result; hydra game; relatively large set; Paris-Harrington principle | kết quả độc lập; trò chơi hydra; tập lớn tương đối; nguyên lý Paris-Harrington |
+| 7 | Heyting arithmetic; realizability; Friedman translation; Markov's principle | số học Heyting; tính hiện thực hóa được; phép dịch Friedman; nguyên lý Markov |
+| 7 | modified realizability; Dialectica interpretation; no-counterexample interpretation | tính hiện thực hóa được cải biên; phép diễn giải Dialectica; phép diễn giải không phản ví dụ |
+| 8 | Σₙ induction; least number principle for a class of formulas; collection schema | quy nạp Σₙ; nguyên lý số nhỏ nhất cho một lớp công thức; lược đồ thu thập |
+| 8 | free cut; witnessing method | phép cắt tự do; phương pháp nhân chứng |
+| 9 | bounded arithmetic; Parikh's theorem; smash function | số học bị chặn; định lý Parikh; hàm thăng |
+| 9 | bounded recursion on notation; polynomial induction | đệ quy bị chặn theo ký hiệu; quy nạp đa thức |
+| 10 | second-order arithmetic; recursive comprehension; arithmetical comprehension | số học bậc hai; tiên đề nội hàm đệ quy; tiên đề nội hàm số học |
+| 10 | ω-model; Turing ideal; weak Kőnig lemma; low basis theorem; reverse mathematics | ω-mô hình; iđêan Turing; bổ đề Kőnig yếu; định lý cơ sở bậc thấp; toán học đảo ngược |
+| 11 | Veblen function; Γ₀; well-ordering principle for an ordinal function | hàm Veblen; Γ₀; nguyên lý thứ tự tốt cho một hàm số thứ tự |
+| 11 | ramified analysis; predicativity; well-quasi-order; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; định lý cây Kruskal |
+| 12 | inductive definition; theory of one inductive definition; accessible part | định nghĩa quy nạp; lý thuyết một định nghĩa quy nạp; phần đạt tới được |
+| 12 | ordinal collapsing function; Bachmann-Howard ordinal; Π¹₁ comprehension | hàm thu gọn số thứ tự; số thứ tự Bachmann-Howard; tiên đề nội hàm Π¹₁ |
+
+Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợp; F5 Tính toán được; F7 Lý thuyết kiểu; F8 Lý thuyết mô hình; F9 Phương pháp forcing; F16 Bản số lớn và các mô hình trong; F20 Toán học đảo ngược; F22 Khai thác chứng minh; D17 Lý thuyết Ramsey; D24 Độ phức tạp mạch và chứng minh.

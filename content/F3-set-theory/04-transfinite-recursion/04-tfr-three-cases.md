@@ -8,6 +8,7 @@ Most definitions by transfinite recursion do not use the whole of $F \restrictio
 
 ::: proposition prop:tfr-three-cases (Recursion with three cases)
 Let $a$ be a set, and let $G_1$ and $G_2$ be class functions on all sets. There is exactly one class function $F$ on the ordinals such that
+
 1. $F(0) = a$;
 2. $F(\alpha + 1) = G_1(F(\alpha))$ for each ordinal $\alpha$;
 3. $F(\lambda) = G_2(F \restriction \lambda)$ for each limit ordinal $\lambda$.

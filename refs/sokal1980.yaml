@@ -1,0 +1,12 @@
+key: sokal1980
+type: article
+authors: [Alan D. Sokal]
+title: An improvement of Watson's theorem on Borel summability
+journal: Journal of Mathematical Physics
+volume: 21
+number: 2
+year: 1980
+pages: 261-263
+doi: 10.1063/1.524408
+open: false
+note: Replaces the sector in Watson's theorem by a disc that touches the imaginary axis at 0.

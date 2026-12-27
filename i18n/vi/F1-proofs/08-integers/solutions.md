@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-proofs/08-integers/solutions.md
-source_hash: "fe6054c3"
+source_hash: "9111a7d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,9 +75,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:int-order-proofs
-1. $c - a = (c - b) + (b - a)$, một tổng của hai số nguyên dương, nên nó dương theo quy tắc 6.
-2. $(b + c) - (a + c) = b - a$, và số này dương.
-4. $b - a$ dương, và $-c$ dương theo quy tắc 7. Theo quy tắc 6, tích của chúng $(b - a)(-c) = ac - bc$ dương, nên $bc < ac$.
+*Phần 1.* $c - a = (c - b) + (b - a)$, một tổng của hai số nguyên dương, nên nó dương theo quy tắc 6.
+
+*Phần 2.* $(b + c) - (a + c) = b - a$, và số này dương.
+
+*Phần 4.* $b - a$ dương, và $-c$ dương theo quy tắc 7. Theo quy tắc 6, tích của chúng $(b - a)(-c) = ac - bc$ dương, nên $bc < ac$.
 :::
 
 ::: solution exr:div-gcd-scaling

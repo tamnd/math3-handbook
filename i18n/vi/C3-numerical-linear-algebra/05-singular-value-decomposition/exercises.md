@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/exercises.md
-source_hash: "c2db9734"
+source_hash: "50f31dee"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ theorem svdc_gram :
       (!![(25 : ℝ), 20; 20, 25]).det = 225 := by
   sorry
 ```
+:::
+
+::: lean exr:svdc-lean
 :::
 
 ## Cùng trao đổi

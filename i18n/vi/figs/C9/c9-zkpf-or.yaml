@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-zkpf-or.py in Vietnamese.
+'$\text{side 0, false: simulated}$': '$\text{phía 0, sai: mô phỏng}$'
+'$\text{choose } e_0, \; z_0 = 344 \text{, then compute } a_0$': '$\text{chọn } e_0, \; z_0 = 344 \text{, rồi tính } a_0$'
+'$\text{side 1, true: real}$': '$\text{phía 1, đúng: thật}$'
+'$a_1 = (g^k, h^k) \text{ first, then get } e_1$': '$a_1 = (g^k, h^k) \text{ trước, rồi nhận } e_1$'
+alt:
+  c9-zkpf-or: "Một đoạn thẳng từ 0 đến 1019 chứa câu thách đấu băm e = 840, được tách thành e0 = 128, do bên chứng minh rút trước cho phía 0 là phía sai, và e1 = 712, phần còn lại, cho phía 1 là phía đúng. Bên dưới, phía 0 được mô phỏng từ e0 và câu trả lời 344 của nó, và phía 1 là một cuộc trao đổi thật với câu trả lời 51."

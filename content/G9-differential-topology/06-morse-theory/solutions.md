@@ -139,6 +139,7 @@ Suppose that $dE$ vanishes on $(\dot x, \dot v) \neq 0$. If $w = \mathbf{0}$, th
 Conversely let $w \neq \mathbf{0}$ and $\operatorname{Hess}(w, \cdot) = 0$. Then $m = \dot x + \dot v$ is orthogonal to $T_xM$ for each curve with $\dot x = w$. The vector $(\mathbf{0}, m)$ is tangent to the fibre of $\nu_M$ at $(x, v)$, and so $(w, \dot v - m)$ is a tangent vector of $\nu_M$. It is not $0$, and $dE$ maps it to $\mathbf{0}$. The dimensions of $\nu_M$ and $\mathbb{R}^N$ are equal, so $(x, v)$ is a critical point of $E$.
 
 So $L_p$ is a Morse function exactly if $p$ is a regular value of $E$. By @thm:msrd-morse-sard almost every $p$ is one.
+
 3. For $p = x(s) + \rho n(s)$ the formula of part 2 with $|x'| = 1$ and $\langle x'', p - x \rangle = \rho\kappa$ gives $\operatorname{Hess}(x', x') = 2(1 - \rho\kappa)$. The point is degenerate exactly for $\rho = 1/\kappa$, when $p$ is the centre of curvature. The index is $1$ for $\rho\kappa > 1$, when $p$ lies beyond the centre of curvature. For all other $\rho \neq 1/\kappa$ it is $0$.
 4. In the coordinate $x$ we have $L_p = x^2 + (x^2 - t)^2$, with the first derivative $2x(1 + 2x^2 - 2t)$ and the second $2 + 12x^2 - 4t$. For $t < \frac12$ the only critical point is $x = 0$, with the index $0$. For $t > \frac12$ the point $x = 0$ has the index $1$, and there are two more points, $x = \pm\sqrt{t - \frac12}$, with the second derivative $8t - 4 > 0$ and the index $0$. For $t = \frac12$ the point $x = 0$ is degenerate, and $(0, \frac12)$ is the centre of curvature at the vertex.
 :::
@@ -167,6 +168,7 @@ The two traces of second order are $\sum j|a_{ji}|^2$ and $\sum i|a_{ji}|^2$. Th
 | Index | $0$ | $2$ | $4$ | $4$ | $6$ | $8$ |
 
 All indices are even. By @cor:mrse-lacunary $H_k(X; \mathbb{Z})$ is $\mathbb{Z}$ for $k = 0, 2, 6, 8$, it is $\mathbb{Z}^2$ for $k = 4$, and it is $0$ in all other degrees. So $\chi(X) = 6$.
+
 4. With skew-symmetric $Y$ and real $A$ the same computation holds, and each pair gives one negative direction. So the indices are $0, 1, 2, 2, 3, 4$, and $\chi(X') = 1 - 1 + 2 - 1 + 1 = 2$. The Betti numbers over each field are at most $1, 1, 2, 1, 1$. The principle of the gap does not apply, and to find the homology we would have to study the boundary maps.
 :::
 
@@ -177,6 +179,7 @@ All indices are even. By @cor:mrse-lacunary $H_k(X; \mathbb{Z})$ is $\mathbb{Z}$
 If $\sigma_i = \sigma_j$ for some $i \neq j$, take a diagonal $X$ with $e_i = 1$ and $e_j = -1$. It is critical, and the coefficient of $a_{ij}^2$ is $0$. So $f$ is not a Morse function.
 
 Let the $\sigma_i$ be different. If $S = \Sigma X$ is symmetric, then $S^2 = SS^T = \Sigma^2$, so $S$ commutes with $\Sigma^2$ and is diagonal. Row $i$ of $\Sigma X$ is $\sigma_i$ times row $i$ of $X$. So for $\sigma_i > 0$ row $i$ of $X$ is $\pm\mathbf{e}_i$. At most one $\sigma_i$ is $0$. The row that belongs to it is a unit vector orthogonal to the other two, so it is $\pm\mathbf{e}_i$ too. Hence $X$ is diagonal. For $i < j$ the number $\sigma_ie_i + \sigma_je_j$ has the sign of $e_j$, since $\sigma_j > \sigma_i \geq 0$. So all coefficients of the Hessian are different from $0$, and $f$ is a Morse function.
+
 3. The critical points are the eight matrices $\operatorname{diag}(e_1, e_2, e_3)$. The index is the number of pairs $i < j$ with $e_j = 1$, so $e_2 = 1$ contributes $1$ and $e_3 = 1$ contributes $2$. The sign $e_1$ does not matter for the index. For each choice of $e_2$ and $e_3$ it is fixed by the determinant. So on each component there is one critical point of each index $0, 1, 2, 3$.
 4. For different singular values $\sigma_1 < \dots < \sigma_n$ the critical points in the case $D = \Sigma$ are the matrices $\operatorname{diag}(e_1, \dots, e_n)$, and the index is the sum of all $j - 1$ with $e_j = 1$. The proof is the same. On each component the sign $e_1$ is determined by the others. So the numbers $c_k$ are the coefficients of
 $$ (1 + t)(1 + t^2) \cdots (1 + t^{n-1}) . $$
@@ -202,11 +205,13 @@ For $n = 4$ this is $1 + t + t^2 + 2t^3 + t^4 + t^5 + t^6$. So $SO(4)$ has two c
 
 By part 1 the closed set $A$ lies in the interior of $W_a$. So @thm:exc-excision, with $Z = A$, gives
 $$ H_k(W, W_a) \cong H_k(W \setminus A, W_a \setminus A) = H_k(V, V^a) = 0 \qquad \text{for } k < n . $$
+
 3. Let $a$ be larger than all critical values. The interior of $W_a$ is a neighbourhood of $A$, so @thm:tubn-tubular gives a tube of $A$ in it. Since $A$ is compact, we can take for $T$ a closed tube of a small radius. It retracts along the fibres to $A$, so $A \to T$ is a homotopy equivalence. By part 1 there is an $a' > a$ with $W_{a'} \subseteq T$.
 
 By part 1 of @thm:mrse-regular-interval for $-L_p$ there is a deformation of $V^a$ onto $V^{a'}$ that does not move the points of $V^{a'}$. Continue it by the identity on $A$. $W_a$ is the union of the closed sets $W_{a'}$ and $\{ x \in V : a \leq L_p(x) \leq a' \}$, and the deformation is continuous on both. So $W_{a'} \to W_a$ is a homotopy equivalence.
 
 In the sequence $H_k(A) \to H_k(W_{a'}) \to H_k(T) \to H_k(W_a)$ let the maps be $\alpha$, $\beta$ and $\gamma$. We know that $\beta\alpha$ and $\gamma\beta$ are isomorphisms. So $\beta$ is surjective and injective, and hence an isomorphism. Then $\alpha$ and $\gamma$ are isomorphisms too, and so is $\gamma\beta\alpha$.
+
 4. By part 3 $H_k(W_a, A) = 0$ for all $k$. The exact sequence of the triple $(W, W_a, A)$ then gives $H_k(W, A) \cong H_k(W, W_a)$, and this is $0$ for $k < n$. The statement about $H_k(A) \to H_k(W)$ is the exact sequence of the pair (@prop:exc-pair-sequence).
 
 For $W = \mathbb{C}P^n$ the set $A$ is a hyperplane $\mathbb{C}P^{n-1}$ in it. The inclusion induces isomorphisms for $k \leq 2n - 2$, and this is more than the theorem says. For the surface take the plane $z_0 = z_3$. The conic $A$ is $z_0^2 = z_1z_2$, and it is diffeomorphic to $\mathbb{C}P^1$. The theorem says that $H_0(A) \to H_0(W)$ is an isomorphism and that $H_1(A) = 0 \to H_1(W)$ is surjective. By @exr:mrse-spheres $H_1(W) = 0$, as it must be, and $H_2(W) \cong \mathbb{Z}^2$. So $H_2(A) \cong \mathbb{Z} \to H_2(W)$ is not surjective, and the bound for $k$ cannot be larger.
@@ -223,6 +228,7 @@ The numbers below come from the test `TestRandomPolynomials` in `examples/G9/mor
 | Functions | 2 | 1 | 2 | 17 | 31 | 50 | 31 | 32 | 13 | 11 | 3 | 4 | 3 |
 
 From $c_1 = c_0 + c_2$ we see that the number is $2c_1$, so it is even. The smallest possible number $4$ does not occur here.
+
 3. The $200$ functions have $971$ minima, $1953$ saddle points and $982$ maxima, so about $4.9$, $9.8$ and $4.9$ for each function. The number of saddle points is exactly the sum of the other two numbers. If we replace $a_{jk}$ by $-a_{jk}$, the distribution does not change, and $f$ becomes $-f$. So the expected numbers of minima and maxima are equal, and the difference in the experiment is due to chance.
 :::
 

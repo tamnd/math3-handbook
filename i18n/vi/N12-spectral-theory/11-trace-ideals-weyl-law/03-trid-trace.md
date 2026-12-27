@@ -1,7 +1,7 @@
 ---
 title: "Vết"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/03-trid-trace.md
-source_hash: "656a0bff"
+source_hash: "a4e4591f"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,7 @@ Mệnh đề này suy ra từ @thm:trid-holder với $r = 1$, @thm:trid-ideal v�
 
 ::: theorem thm:trid-duality (Tính đối ngẫu)
 Với $B$, đặt $\ell_B(A) = \operatorname{tr}(AB)$.
+
 1. Cho $1 < p < \infty$ và $\frac1p + \frac1q = 1$. Khi đó $B \mapsto \ell_B$ là một đẳng cấu đẳng cự từ $\mathcal{S}_q$ lên đối ngẫu của $\mathcal{S}_p$.
 2. Ánh xạ $B \mapsto \ell_B$ là một đẳng cấu đẳng cự từ $B(\mathcal{H})$ lên đối ngẫu của $\mathcal{S}_1$.
 3. Ánh xạ $B \mapsto \ell_B$ là một đẳng cấu đẳng cự từ $\mathcal{S}_1$ lên đối ngẫu của $\mathcal{S}_\infty$.

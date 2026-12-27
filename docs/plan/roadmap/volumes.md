@@ -10,21 +10,21 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,846 |
-| graduate | 86 | 37,534 |
+| graduate | 86 | 37,539 |
 | research | 137 | 55,600 |
-| total | 302 | 122,776 |
+| total | 302 | 122,781 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
-| F Foundations | 25 | 10,284 |
+| F Foundations | 25 | 10,289 |
 | A Algebra | 33 | 13,710 |
 | N Analysis | 52 | 22,133 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,268 |
 | P Probability and statistics | 19 | 7,946 |
-| C Computation and applications | 42 | 17,600 |
+| C Computation and applications | 42 | 17,729 |
 | X Frontiers | 15 | 6,250 |
 
 ## Elementary
@@ -124,7 +124,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [P4](P-probability.md#p4-stochastic-processes) | Stochastic Processes | 4 | P3 | 455 |
 | [C6](C-computation.md#c6-signal-processing) | Signal Processing | 4 | N8, C3, P1, C4 | 350 |
 | [C8](C-computation.md#c8-classical-mechanics) | Classical Mechanics | 4 | N4, G4 | 400 |
-| [C9](C-computation.md#c9-cryptography) | Cryptography | 4 | T4, P1 | 400 |
+| [C9](C-computation.md#c9-cryptography) | Cryptography | 4 | T4, P1 | 529 |
 
 ## Graduate
 
@@ -136,7 +136,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [F11](F-foundations.md#f11-homotopy-type-theory) | Homotopy Type Theory | F7, G5 | 450 |
 | [F12](F-foundations.md#f12-history-of-mathematics) | History of Mathematics | A5, N5, G2 | 450 |
 | [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 450 |
-| [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 459 |
+| [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 464 |
 | [A10](A-algebra.md#a10-homological-algebra) | Homological Algebra | A6, F6 | 450 |
 | [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7, F14 | 450 |
 | [A13](A-algebra.md#a13-algebraic-k-theory) | Algebraic K-Theory | A7, G10 | 450 |

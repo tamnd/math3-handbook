@@ -7,6 +7,7 @@ G1 found a complete metric on the real functions of $C(\mathbb{R})$ from its sem
 ::: theorem thm:lcvx-frechet-metric (A countable family gives a metric)
 Let $X$ be a locally convex space whose family is a sequence $p_1, p_2, \ldots$ of seminorms, and let
 $$ d(x, y) = \sum_{k \ge 1} 2^{-k} \min \big( 1, p_k(x - y) \big) . $$ {#eq:lcvx-metric}
+
 1. $d$ is a metric on $X$ with $d(x + z, y + z) = d(x, y)$.
 2. The metric $d$ gives the topology of the family.
 3. A sequence $(x_j)$ is a Cauchy sequence for $d$ exactly when $p_k(x_i - x_j) \to 0$ as $i, j \to \infty$, for each $k$.

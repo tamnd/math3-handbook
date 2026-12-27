@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-dsig-winternitz.py in Vietnamese.
+alt:
+  c9-dsig-winternitz: "Năm hàng, mỗi hàng bốn chấm nối với nhau bằng các mũi tên hướng sang phải: đó là các dây đi từ giá trị bí mật ở bên trái đến đầu công khai ở bên phải. Ba hàng đầu là các chữ số của thông điệp, hai hàng cuối là các chữ số của tổng kiểm tra, được tách ra bằng một khoảng trống. Trong mỗi hàng có một chấm được đánh dấu: các vị trí 2, 0 và 3 ở các hàng của thông điệp, và 1 và 0 ở các hàng của tổng kiểm tra."

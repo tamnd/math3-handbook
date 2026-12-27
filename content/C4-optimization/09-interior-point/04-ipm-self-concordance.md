@@ -32,6 +32,7 @@ So $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\mathsf T} x)$ is self-conc
 ::: theorem thm:ipm-self-concordant-newton (Damped Newton on a self-concordant function) {lean="none: Mathlib has no convergence results for the Newton method on self concordant functions"}
 Let $f$ be strictly convex and self-concordant, with closed sublevel sets and the least value $p^*$. Run @alg:qnwt-damped-newton with $\alpha \in (0, \frac12)$ and $\beta \in (0, 1)$, and put
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
+
 1. If $\lambda(x_k) > \eta$, then $f(x_{k+1}) \le f(x_k) - \gamma$.
 2. If $\lambda(x_k) \le \eta$, then the line search takes $t = 1$, and $2 \lambda(x_{k+1}) \le \big( 2 \lambda(x_k) \big)^2$.
 

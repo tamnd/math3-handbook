@@ -1,0 +1,11 @@
+key: nistpqcprocess2026
+type: web
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: PQC Standardization Process
+publisher: NIST Computer Security Resource Center
+year: 2026
+url: https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization
+accessed: 2026-12-26
+open: true
+note: The page of the process, updated on 14 December 2026. It says that FALCON "will be published in FIPS 206 (in development)" and that HQC was selected on 11 March 2025.

@@ -265,5 +265,6 @@ Let $\lvert Y_u \rvert \ge \gamma b$. By @lem:szrl-degrees with $Y = Y_u$ for al
 Let $\lvert Y_u \rvert < \gamma b$. Then $0 \le c(u, v) \le \lvert Y_u \rvert < \gamma b$ for all $v$, and $0 \le d^2 b \le db \le \lvert Y_u \rvert + \gamma b < 2 \gamma b$. So the difference is at most $2 \gamma b$ for all $v$.
 
 Together there are fewer than $2 \gamma a^2 + a \cdot 2 \gamma a = 4 \gamma a^2$ exceptions.
+
 4. Let $N$ be the number of the ordered pairs with $c(u, v) > (d^2 + \theta) b$. If $N \le \theta a^2$, then $(A, B)$ is $\varepsilon$-regular by part 2. Let $N > \theta a^2$, and suppose that $(A, B)$ is $\gamma$-regular with $\gamma = \frac{\varepsilon^5}{64} = \frac{\theta}{4}$. By part 3 at most $4 \gamma a^2 = \theta a^2$ pairs have $c(u, v) > d^2 b + 2 \gamma b = \left( d^2 + \frac{\theta}{2} \right) b$. So $N \le \theta a^2$, a contradiction.
 :::

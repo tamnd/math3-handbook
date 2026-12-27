@@ -1,0 +1,12 @@
+# The labels of figs/C9/c9-dlgc-problems.py in Vietnamese.
+'discrete logarithm': 'lôgarit rời rạc'
+'computational DH': 'DH tính toán'
+'decisional DH': 'DH quyết định'
+'$\text{given } g^a$': '$\text{cho } g^a$'
+'$\text{given } g^a,\ g^b$': '$\text{cho } g^a,\ g^b$'
+'$\text{given } g^a,\ g^b,\ Z$': '$\text{cho } g^a,\ g^b,\ Z$'
+'$\text{find } a$': '$\text{tìm } a$'
+'$\text{find } g^{ab}$': '$\text{tìm } g^{ab}$'
+'easy in $(\mathbb{Z}/p\mathbb{Z})^\times$': 'dễ trong $(\mathbb{Z}/p\mathbb{Z})^\times$'
+alt:
+  c9-dlgc-problems: "Ba khung trên một hàng. Khung thứ nhất, lôgarit rời rạc, cho g mũ a và hỏi a. Khung thứ hai, Diffie-Hellman tính toán, cho g mũ a và g mũ b và hỏi g mũ ab. Khung thứ ba, Diffie-Hellman quyết định, cho ba phần tử và hỏi phần tử thứ ba có bằng g mũ ab không. Một mũi tên đi từ khung thứ nhất đến khung thứ hai và có nhãn Y mũ a. Một mũi tên đi từ khung thứ hai đến khung thứ ba và có nhãn Z phẩy bằng Z. Một dòng chú thích dưới khung thứ ba nói rằng bài toán thứ ba dễ trong nhóm đầy đủ (Z/pZ)^× modulo p."

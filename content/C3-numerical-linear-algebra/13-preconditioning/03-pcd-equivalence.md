@@ -11,6 +11,9 @@ Let $A$ and $M$ be symmetric positive definite of order $n$. They are **spectral
 $$ c_1 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le c_2 \, x^{\mathsf T} M x \quad \text{for all } x \in \mathbb{R}^{n} . $$ {#eq:pcd-equivalence}
 :::
 
+::: lean def:pcd-spectral-equivalence
+:::
+
 For a single pair some constants always exist. The definition earns its name for a family $A_h$, $M_h$ indexed by the mesh width, when $c_1$ and $c_2$ do not depend on $h$.
 
 ::: theorem thm:pcd-equivalence (Equivalence bounds the condition number)
@@ -21,6 +24,9 @@ If $A$ and $M$ satisfy @eq:pcd-equivalence, then every eigenvalue of $M^{-1} A$ 
 Factor $M = C C^{\mathsf T}$ and put $\hat{A} = C^{-1} A C^{-\mathsf T}$, which is similar to $M^{-1} A$. For $x \ne 0$ let $y = C^{\mathsf T} x$. Then
 $$ \frac{x^{\mathsf T} A x}{x^{\mathsf T} M x} = \frac{y^{\mathsf T} \hat{A} y}{y^{\mathsf T} y} , $$
 and $y$ runs over all nonzero vectors as $x$ does. The Rayleigh quotient of the symmetric $\hat{A}$ takes its least value $\lambda_{\min}(\hat{A})$ and its greatest value $\lambda_{\max}(\hat{A})$ at eigenvectors. So @eq:pcd-equivalence holds exactly when $c_1 \le \lambda_{\min}(\hat{A})$ and $\lambda_{\max}(\hat{A}) \le c_2$.
+:::
+
+::: lean thm:pcd-equivalence
 :::
 
 Example: let $A$ be $h^{2}$ times the 5-point matrix of $-\nabla \cdot (a \nabla u)$ with $a_{\min} \le a(x, y) \le a_{\max}$, with $a$ taken at the midpoint of each edge. Then $x^{\mathsf T} A x$ is a sum of terms $a_e (x_i - x_j)^{2}$ over the edges $e$, plus boundary terms $a_e x_i^{2}$. With $M$ the matrix for $a = 1$, every term compares, and $\kappa(M^{-1} A) \le a_{\max} / a_{\min}$ for every $h$. A fast solver for the Laplacian is then a preconditioner for every such $A$.

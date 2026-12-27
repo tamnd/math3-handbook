@@ -1,0 +1,7 @@
+# The labels of figs/C9/c9-dlgc-middle.py in Vietnamese.
+'Alice': 'Alice'
+'adversary': 'kẻ tấn công'
+'Bob': 'Bob'
+'$\text{believed shared key } 348$': '$\text{khóa chung tưởng là } 348$'
+alt:
+  c9-dlgc-middle: "Ba khung trên một hàng: Alice ở bên trái, kẻ tấn công ở giữa, Bob ở bên phải. Alice gửi 572 sang phải, và kẻ tấn công giữ lại số này. Kẻ tấn công gửi 1332 cho Bob. Bob gửi 1777 sang trái, và kẻ tấn công giữ lại số này rồi gửi 1332 cho Alice. Dưới khung Alice: khóa 1332 mũ 123 = 386. Dưới khung Bob: khóa 1332 mũ 456 = 360. Dưới khung kẻ tấn công: cả hai khóa, 572 mũ 789 = 386 và 1777 mũ 789 = 360. Một đường nét đứt ở trên cùng chỉ khóa 348 mà Alice và Bob tưởng là khóa chung của họ."

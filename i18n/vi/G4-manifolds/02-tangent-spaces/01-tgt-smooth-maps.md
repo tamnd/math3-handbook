@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ trơn
 source: content/G4-manifolds/02-tangent-spaces/01-tgt-smooth-maps.md
-source_hash: "c85edc78"
+source_hash: "5b6ca019"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,12 +87,15 @@ Sau đây là vài ví dụ đầu tiên. Các phép quay của $S^2$ là các v
 
 Chương 1 để lại một câu hỏi về đường thẳng. Các bản đồ $\varphi(t) = t$ và $\psi(t) = t^3$ cho hai tập bản đồ tối đại khác nhau trên tập $\mathbb{R}$ (@prop:smf-cube-root). Gọi $\mathbb{R}_\psi$ là đường thẳng với tập bản đồ của $\psi$, và $\mathbb{R}$ là đường thẳng với tập bản đồ thông thường.
 
-::: proposition prop:tgt-cube-root (Hai đường thẳng vi phôi với nhau) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: proposition prop:tgt-cube-root (Hai đường thẳng vi phôi với nhau)
 Ánh xạ $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$, là một vi phôi. Vậy hai cấu trúc trơn khác nhau trên cùng một tập có thể cho các đa tạp vi phôi với nhau.
 :::
 
 ::: proof
 Ánh xạ $F$ là một song ánh với nghịch đảo $F^{-1}(t) = t^{1/3}$. Trong các bản đồ $\psi$ và $\mathrm{id}$, biểu diễn địa phương của nó là $\mathrm{id} \circ F \circ \psi^{-1}(s) = (s^{1/3})^3 = s$. Biểu diễn địa phương của $F^{-1}$ trong các bản đồ $\mathrm{id}$ và $\psi$ là $\psi \circ F^{-1}(t) = (t^{1/3})^3 = t$. Cả hai đều là ánh xạ đồng nhất của $\mathbb{R}$, vốn trơn.
+:::
+
+::: lean prop:tgt-cube-root
 :::
 
 Lưu ý rằng $F$ không phải là ánh xạ đồng nhất của tập $\mathbb{R}$. Ánh xạ đồng nhất $\mathbb{R}_\psi \to \mathbb{R}$ có biểu diễn địa phương $s \mapsto s^{1/3}$, không trơn tại $0$. Vậy ánh xạ đồng nhất là một phép đồng phôi nhưng không phải là một vi phôi, trong khi ánh xạ $t \mapsto t^3$ là một vi phôi. Hai tập bản đồ khác nhau, nhưng các đa tạp có cùng các tính chất.

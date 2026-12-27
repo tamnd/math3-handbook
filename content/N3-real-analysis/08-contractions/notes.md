@@ -14,7 +14,7 @@ Michael Edelstein proved @prop:cmap-edelstein in 1962 [@edelstein1962]. The fixe
 
 ## Where it goes
 
-N4, Chapter 3 recalls this chapter for the flows of differential equations and for the dependence of the solutions on the data. Chapter 11 proves the inverse function theorem in Banach spaces with a contraction, as N2 did in $\mathbb{R}^n$, and uses @cor:cmap-invertible-open. C1 uses the contraction principle for fixed point iteration, and C3 for the iterative methods for linear systems. N7 treats integral equations with compact kernels, where the theory of Fredholm holds for each $\lambda$, and proves the fixed point theorem of Schauder. G1 proves the theorem of Brouwer with the degree, and gives its uses in topology.
+N4, Chapter 3 recalls this chapter for the flows of differential equations and for the dependence of the solutions on the data. Chapter 11 proves the inverse function theorem in Banach spaces with a contraction, as N2 did in $\mathbb{R}^n$, and uses @cor:cmap-invertible-open. C1 uses the contraction principle for fixed point iteration, and C3 for the iterative methods for linear systems. N7 treats integral equations with compact kernels, where the theory of Fredholm holds for each $\lambda$, and proves the fixed point theorem of Schauder. G4 proves the theorem of Brouwer with the degree modulo 2, and G5 proves it with homology and gives its uses in topology.
 
 ## Other books
 

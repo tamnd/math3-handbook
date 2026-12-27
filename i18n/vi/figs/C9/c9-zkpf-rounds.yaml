@@ -1,0 +1,6 @@
+# The labels of figs/C9/c9-zkpf-rounds.py in Vietnamese.
+'$\log_2(\text{error})$': '$\log_2(\text{sai số})$'
+'isomorphism, 1/2 per round': 'đẳng cấu, 1/2 mỗi vòng'
+'Petersen coloring, 14/15 per round': 'tô màu Petersen, 14/15 mỗi vòng'
+alt:
+  c9-zkpf-rounds: "Đồ thị của lôgarit cơ số 2 của sai số đúng đắn theo số vòng, từ 0 đến 450 vòng và từ 0 xuống âm 45. Một đường dốc, ứng với chứng minh cho đẳng cấu đồ thị, đạt âm 40 tại 40 vòng. Một đường thoải, ứng với chứng minh tô 3 màu đồ thị Petersen, đạt âm 40 tại 402 vòng. Một đường ngang nét đứt đánh dấu mức âm 40."

@@ -88,6 +88,9 @@ theorem lu_four_three_pivot :
 ```
 :::
 
+::: lean exr:luc-lean-lu
+:::
+
 ::: exercise exr:luc-refinement-steps {level=2}
 Use @thm:luc-mixed-refinement with $c = \eta/(1 - \eta)$ and $\beta = \varphi/(1 - \eta) + \psi$.
 

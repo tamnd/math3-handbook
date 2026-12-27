@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N20-geometric-measure-theory/11-minimizing-hypersurfaces/solutions.md
-source_hash: "4f860821"
+source_hash: "2426239a"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,6 +110,7 @@ $$ 2\pi \int \Big( g \sqrt{1 + \rho'^2} + \frac{\rho \rho' g'}{\sqrt{1 + \rho'^2
 Vậy biểu thức trong ngoặc là $0$. Ta có $\big( \rho' (1 + \rho'^2)^{-1/2} \big)' = \rho'' (1 + \rho'^2)^{-3/2}$. Vậy biểu thức trong ngoặc là $(1 + \rho'^2)^{-3/2} \big( (1 + \rho'^2)^2 - \rho'^2 (1 + \rho'^2) - \rho \rho'' \big)$, và nó bằng $(1 + \rho'^2)^{-3/2} (1 + \rho'^2 - \rho\rho'')$. Từ đó ta có phương trình.
 
 Hàm $q = \rho (1 + \rho'^2)^{-1/2}$ có đạo hàm $\rho' (1 + \rho'^2)^{-3/2} (1 + \rho'^2 - \rho\rho'') = 0$. Vậy $q = a$ với một hằng số $a > 0$, và $\rho \ge a$. Phương trình cho $\rho'' = \frac{1 + \rho'^2}{\rho} = \frac{\rho}{a^2}$. Vậy $\rho(s) = c_1 e^{s/a} + c_2 e^{-s/a}$. Điều kiện $\rho^2 - a^2 \rho'^2 = a^2$ cho $4 c_1 c_2 = a^2$, và $\rho > 0$ cho $c_1, c_2 > 0$. Với $c_1 = \frac a2 e^{-b/a}$, đây là $\rho(s) = a \cosh \frac{s-b}{a}$. Mỗi hàm như vậy là một nghiệm.
+
 2. Không. Theo @cor:mnsr-low, một tập cực tiểu hóa trong $\mathbb{R}^3$ với biên khác rỗng là một nửa không gian.
 :::
 

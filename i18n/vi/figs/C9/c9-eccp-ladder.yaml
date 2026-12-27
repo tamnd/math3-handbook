@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-eccp-ladder.py in Vietnamese.
+'digit 0': 'chữ số 0'
+'digit 1': 'chữ số 1'
+alt:
+  c9-eccp-ladder: "Bốn cột, mỗi cột cho một chữ số nhị phân 1, 0, 1, 1 của 11. Trong mỗi cột, hai chấm trên một trục dọc chia từ 0 tới 1019 cho tọa độ thứ nhất của R0 và R1: 72 và 503, rồi 503 và 310, rồi 962 và 544, rồi 1005 và 47. Dưới mỗi cột có ghi các bội m và m + 1 của P."

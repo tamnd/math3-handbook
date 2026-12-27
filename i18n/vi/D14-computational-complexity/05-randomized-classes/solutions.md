@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D14-computational-complexity/05-randomized-classes/solutions.md
-source_hash: "20821c6e"
+source_hash: "3a19d8cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,6 +125,7 @@ vì $m + 1 < 2m$. Nếu $x \notin A$, thì $N \leq 2^{m - 1}$ và $q' \leq \frac
 1. *Bài toán thuộc $\mathrm{prBPP}$.* Một máy có đồng xu mô phỏng $M$ trên $x$ trong nhiều nhất $t$ bước, và lấy các đồng xu của $M$ từ các đồng xu của chính mình. Máy giữ trạng thái, các đầu đọc và các ô đã đi tới của $M$ dưới dạng một từ. Trong $t$ bước, $M$ đi tới nhiều nhất $t$ ô của mỗi băng, nên từ này có độ dài đa thức theo $|\langle M, x, 1^t \rangle|$. Với mỗi bước, máy tìm trong bảng của $M$ và viết lại từ này, trong thời gian đa thức theo độ dài ấy. Máy chấp nhận nếu $M$ chấp nhận trong thời gian này, và bác bỏ trong mọi trường hợp khác. Xác suất chính là xác suất trong định nghĩa của $Y$ và $N$, và thời gian là đa thức theo độ dài của $\langle M, x, 1^t \rangle$.
 
 *Một phép quy dẫn.* Cho $(Y', N')$ thuộc $\mathrm{prBPP}$ với một máy $M$ dừng trong vòng $p(n)$ bước. Hàm $x \mapsto \langle M, x, 1^{p(|x|)} \rangle$ tính được trong thời gian đa thức, vì $M$ cố định và $p$ là một đa thức. Hàm này đưa $Y'$ vào $Y$ và $N'$ vào $N$.
+
 2. Một máy cho tập $Y$ phải bác bỏ *mọi* từ khác với xác suất ít nhất là $\frac23$, kể cả một từ $\langle M, x, 1^t \rangle$ mà $M$ chấp nhận với xác suất $\frac12$ hoặc $0.6$. Máy mô phỏng chấp nhận những từ như vậy với xác suất $\frac12$ hoặc $0.6$.
 :::
 

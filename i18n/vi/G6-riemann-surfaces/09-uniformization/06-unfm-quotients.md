@@ -1,7 +1,7 @@
 ---
 title: "Thương của ba mô hình"
 source: content/G6-riemann-surfaces/09-uniformization/06-unfm-quotients.md
-source_hash: "6fb8fc97"
+source_hash: "c73086a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,7 @@ Hai điểm của $Y$ có ảnh khác nhau có các lân cận rời nhau, vì $
 
 ::: theorem thm:unfm-quotients (Mặt Riemann như các thương) {lean="none: chứng minh dùng định lý đơn trị hóa và cấu trúc được nâng lên một phủ, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann.
+
 1. Có một ánh xạ phủ chỉnh hình $\pi \colon M \to X$, trong đó $M$ là một trong ba mặt $\mathbb{P}^1$, $\mathbb{C}$ và $\mathbb{D}$. Mô hình $M$ được xác định bởi $X$.
 2. Cho $\Gamma$ là nhóm các tự đẳng cấu $g$ của $M$ với $\pi \circ g = \pi$. Nhóm này tác động bằng một tác động phủ, nên không có $g \neq 1$ nào trong $\Gamma$ có điểm bất động. Ánh xạ $\pi$ cho một phép đồng phôi $M/\Gamma \to X$, và $\Gamma \cong \pi_1(X)$.
 3. Cho $\pi' \colon M' \to X'$ và $\Gamma'$ thuộc về một mặt Riemann thứ hai $X'$. Khi đó $X$ và $X'$ song chỉnh hình khi và chỉ khi $M = M'$ và $\Gamma' = g \Gamma g^{-1}$ với một $g \in \operatorname{Aut}(M)$ nào đó.
@@ -44,6 +45,7 @@ Một **mặt Riemann hyperbolic** là một mặt Riemann có không gian phủ
 
 ::: proposition prop:unfm-list (Danh sách các mặt Riemann) {lean="none: chứng minh dùng sự kiện mỗi mặt Riemann là thương của phủ phổ dụng của nó, điều này dựa trên định lý đơn trị hóa mà Mathlib không có"}
 Cho $X$ là một mặt Riemann.
+
 1. Nếu $X$ không hyperbolic thì nó song chỉnh hình với $\mathbb{P}^1$, với $\mathbb{C}$, với $\mathbb{C} \setminus \{ 0 \}$ hoặc với một xuyến $\mathbb{C}/\Lambda$.
 2. Nếu $X$ hyperbolic và $\pi_1(X)$ abel thì $\pi_1(X)$ tầm thường hoặc là nhóm cyclic vô hạn.
 3. Nếu $X$ compact có giống $g$ thì $X \cong \mathbb{P}^1$ khi $g = 0$, $X$ là một xuyến $\mathbb{C}/\Lambda$ khi $g = 1$, và $X$ hyperbolic khi $g \geq 2$.

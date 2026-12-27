@@ -1,6 +1,7 @@
 key: mceliece1977
 type: article
 authors: [Robert J. McEliece, Eugene R. Rodemich, Howard Rumsey Jr., Lloyd R. Welch]
+last_names: [McEliece, Rodemich, Rumsey, Welch]
 title: New upper bounds on the rate of a code via the Delsarte-MacWilliams inequalities
 journal: IEEE Transactions on Information Theory
 volume: 23

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A6-modules/09-length-krull-schmidt/solutions.md
-source_hash: "a35b178c"
+source_hash: "afbed5a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,8 @@ Một $\mathbb{Z}$-môđun với các nhân tử hợp thành này có một mô
 :::
 
 ::: solution exr:flen-compute
-1. và 2. Tích của các nhân tử bất biến là $n$. Vậy, theo @thm:flen-length-additive và @prop:flen-zn-length, độ dài là số thừa số nguyên tố của $n$, và các nhân tử hợp thành là các $\mathbb{Z}/p$ với các số nguyên tố đó. $n = 128$ có nhiều nhóm nhất, $15$ nhóm, ứng với các phân hoạch của $7$.
+1 và 2. Tích của các nhân tử bất biến là $n$. Vậy, theo @thm:flen-length-additive và @prop:flen-zn-length, độ dài là số thừa số nguyên tố của $n$, và các nhân tử hợp thành là các $\mathbb{Z}/p$ với các số nguyên tố đó. $n = 128$ có nhiều nhóm nhất, $15$ nhóm, ứng với các phân hoạch của $7$.
+
 3. $x^{15} - 1 = (x + 1)(x^2 + x + 1)(x^4 + x + 1)(x^4 + x^3 + 1)(x^4 + x^3 + x^2 + x + 1)$ trên $\mathbb{F}_2$, nên độ dài là $5$. Trên $\mathbb{F}_3$, $x^8 - 1 = (x - 1)(x + 1)(x^2 + 1)(x^2 + x + 2)(x^2 + 2x + 2)$, nên độ dài là $5$.
 :::
 

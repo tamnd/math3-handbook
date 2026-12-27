@@ -18,8 +18,9 @@ assert LEFT == RIGHT == 272
 
 ALT = ("Two boxes, the prover on the left with x = 123 and k = 77, and the checker on the right with y = 572. Three "
        "arrows go between them from top to bottom: R = 360 from the prover to the checker, the challenge e = 5 back "
-       "to the prover, and the answer s = 692 to the checker. Under the checker: 4^692 = 272 = 360 times 572^5 "
-       "modulo 2039, so the checker accepts.")
+       "to the prover, and the answer s = 692 to the checker. In the box of the checker: 4^692 = 272 and 360 times "
+       "572^5 = 272, so the two sides agree. A note below says that all numbers are modulo 2039 and exponents modulo "
+       "1019.")
 
 
 @figure("c9-dsig-schnorr", size=(4.4, 2.4), aspect="auto", alt=ALT)

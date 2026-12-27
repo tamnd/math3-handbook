@@ -1,7 +1,7 @@
 ---
 title: "Định lý đa giác Poincaré"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/04-fuch-polygon.md
-source_hash: "5fe03f57"
+source_hash: "267e2689"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,7 @@ Khi đó $h_k v_k = v_0$. Các đa giác $h_k P$ và $h_{k+1} P$ có chung cạn
 
 ::: theorem thm:fuch-poincare-polygon (Định lý đa giác Poincaré, trường hợp compact) {lean="none: chứng minh cần một lập luận phủ cho phép lát bởi các ảnh của đa giác, mà Mathlib không có"}
 Cho $P$ là một đa giác trắc địa compact với một phép ghép cạnh $s \mapsto g_s$. Giả sử với mỗi chu trình đỉnh, tổng các góc bằng $\frac{2 \pi}{m}$ với một số nguyên $m \geq 1$. Cho $\Gamma$ là nhóm sinh bởi các $g_s$.
+
 1. Nhóm $\Gamma$ là một nhóm Fuchs, $P$ là một miền cơ bản của nó, và $H/\Gamma$ là không gian thu được từ $P$ bằng cách dán $s$ với $s'$ qua $g_s$ với mỗi $s$.
 2. Nhóm con ổn định $\Gamma_v$ của một đỉnh $v$ có $m$ phần tử, trong đó $\frac{2 \pi}{m}$ là tổng các góc của chu trình của nó. Mỗi điểm của $P$ không phải là đỉnh có nhóm con ổn định tầm thường.
 3. Mọi quan hệ giữa các $g_s$ đều suy ra từ $g_{s'} = g_s^{-1}$ và các quan hệ $h_n^m = 1$, mỗi chu trình một quan hệ.

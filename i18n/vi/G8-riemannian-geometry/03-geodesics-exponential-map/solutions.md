@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/03-geodesics-exponential-map/solutions.md
-source_hash: "3fd479e3"
+source_hash: "67e33c57"
 translator: agent
 reviewed_by: ""
 ---
@@ -192,6 +192,7 @@ Tại xích đạo, $x = 0$ và $K = 1$. Tại cực $x = 1$ ta có $h = 0$ và 
 | $16$ đến $20$ | $3.1721$ | $2.0668$ | $0.5803$ | $3.1843$ | $1.8386$ |
 
 Các tọa độ $\theta$ và $\theta - 2\pi$ thuộc về cùng một điểm. Phương pháp Newton trong các tọa độ chỉ tìm một trong hai, nên chương trình cần cả hai để đi vòng qua mỗi phía của ellipsoid. Trong cả hai mươi trường hợp, đường ngắn nhất mà nó tìm được đi đến $\theta$.
+
 2. Đường cong mà nó tìm được là một đường trắc địa, sai khác sai số của các bước, nên độ dài của đường cong này là một cận trên của $d(p, q)$. Trong cả hai mươi trường hợp, nó ngắn hơn ảnh của đoạn thẳng trong các tọa độ. Chương trình không chứng minh rằng không có đường trắc địa nào khác ngắn hơn. Khi bắt đầu theo $24$ hướng, với các cặp $1$, $6$, $11$ và $16$, ta được cùng các độ dài đó. Đây là một dấu hiệu ủng hộ, không phải là một chứng minh.
 :::
 

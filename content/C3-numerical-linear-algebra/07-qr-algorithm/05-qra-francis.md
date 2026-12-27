@@ -24,6 +24,9 @@ $$ Q_1 Q_2 R_2 R_1 = Q_1 (H_1 - \sigma_2 I) R_1 = (H - \sigma_2 I) Q_1 R_1 = (H 
 So $Q_1 Q_2$ times $R_2 R_1$ is a QR factorization of $M$, which is invertible. The QR factorization of an invertible matrix is unique up to a unitary diagonal factor. So $Q = Q_1 Q_2$ equals the real $Q$ of $M$ up to a unitary diagonal factor, and exactly if $R_1$, $R_2$ and $R$ have positive diagonals. The second step gives $Q^{*} H Q$.
 :::
 
+::: lean prop:qra-double-shift-real
+:::
+
 Forming $M$ costs of order $n^{3}$ flops. The implicit Q theorem avoids it: only $Q e_1$, a multiple of $M e_1$, is needed.
 
 ::: definition def:qra-francis-step (Francis double shift step) {lean="none: a definition of an algorithm by reflections in pseudocode, and Mathlib has no Householder reflections in given coordinates"}
