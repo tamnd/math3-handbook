@@ -4,7 +4,7 @@ title: What follows
 
 ## The prover as a circuit
 
-The best prover for a set in $\mathrm{PSPACE}$ needs only polynomial space (@prop:ipsp-in-pspace). If such computations have small circuits, the whole prover fits into one message.
+The best prover needs only polynomial space (@prop:ipsp-in-pspace). If such computations have small circuits, the whole prover fits into one message.
 
 ::: theorem thm:ipsp-pspace-ma (Small circuits for PSPACE) {lean="none: Mathlib has no circuits of polynomial size and no such classes"}
 If $\mathrm{PSPACE} \subseteq \mathrm{P/poly}$, then $\mathrm{PSPACE} = \mathrm{MA}$.
@@ -20,17 +20,17 @@ By assumption $B$ has circuits of polynomial size. Merlin sends a circuit $C$ fo
 If $x \in A$, the right circuit plays $P$, and Arthur accepts with probability $1$. If $x \notin A$, let Merlin send any circuit. It is fixed before the coins are tossed, so with it Arthur plays some function of the questions. That is a prover for $V$. So Arthur accepts with probability at most $\frac13$.
 :::
 
-By @thm:ckts-karp-lipton the assumption already gives $\mathrm{PH} = \Sigma_2^p$. The new conclusion says more: all of $\mathrm{PSPACE}$ then has proofs that are written down once and checked with coins. The power of the prover matters here. In Karp and Lipton's theorem a circuit for $\mathrm{SAT}$ can be checked, because it can be made to show an assignment. For $\mathrm{PSPACE}$ the interactive proof is the check.
+By @thm:ckts-karp-lipton the assumption already gives $\mathrm{PH} = \Sigma_2^p$. There a circuit for $\mathrm{SAT}$ can be checked, because it can be made to show an assignment. For $\mathrm{PSPACE}$ the interactive proof is the check.
 
 ## An oracle without interactive proofs
 
-In 1988 L. Fortnow and M. Sipser published an oracle for which $\mathrm{coNP}$ has no interactive proofs [@fortnowsipser1988]. For an oracle $A$ the verifiers for $\mathrm{IP}^A$ are the machines of @def:ipsp-protocol with a query tape for $A$. A prover is any function, so it may know all of $A$.
+For an oracle $A$ the verifiers for $\mathrm{IP}^A$ are the machines of @def:ipsp-protocol with a query tape for $A$. A prover is any function, so it may know all of $A$.
 
 ::: theorem thm:ipsp-fortnow-sipser (Fortnow, Sipser) {lean="none: Mathlib has no oracle machines with clocks"}
 There is a set $A$ with $\mathrm{coNP}^A \not\subseteq \mathrm{IP}^A$.
 :::
 
-The idea: a prover says that $A$ has no word of length $n$. It may know everything, but the verifier sees only the few words that it asks itself. If we add one word that is almost never asked, the conversation is almost always the same.
+The theorem is from 1988 [@fortnowsipser1988]. The idea: a prover says that $A$ has no word of length $n$. It may know everything, but the verifier sees only the few words that it asks itself. If we add one word that is almost never asked, the conversation is almost always the same.
 
 ::: proof
 For each set $A$ let $L_A = \{ 1^n : A \text{ has no word of length } n \}$. Then $L_A \in \mathrm{coNP}^A$, since a word of length $n$ in $A$ is a certificate for $1^n \notin L_A$. We build $A$ such that no verifier with the oracle $A$ is a verifier for $L_A$.
@@ -51,10 +51,10 @@ In case 1, $A$ has no word of length $n_i$. So $1^{n_i} \in L_A$, but no prover 
 
 In case 2, $A$ has the word $w$, so $1^{n_i} \notin L_A$. Take the same prover $P$, and any coin word for which $w$ is not asked with the oracle $A_{i-1}$. With $A_i$ each oracle answer is the same, so each question to $P$ is the same, and the result too. So $V_i$ accepts $1^{n_i}$ with probability more than $\frac23 - \frac13 = \frac13$. Soundness fails.
 
-No verifier with the oracle $A$ is right for $L_A$, so $L_A \notin \mathrm{IP}^A$.
+So $L_A \notin \mathrm{IP}^A$.
 :::
 
-A proof of $\mathrm{coNP} \subseteq \mathrm{IP}$ that relativizes would hold for this $A$ too. So the proofs in @sec:ipsp-sum-check and @sec:ipsp-shamir do not relativize, and no change of wording will make them do so. There is no contradiction to @prop:ipsp-algebrizes. For this $A$ and an extension $\tilde{A}$, a verifier with $\tilde{A}$ has a protocol for $L_A$. The value of $\tilde{A}$ at one point outside $\{0, 1\}^n$ can depend on all $2^n$ words of the length $n$.
+A proof of $\mathrm{coNP} \subseteq \mathrm{IP}$ that relativizes would hold for this $A$ too. So the proofs in @sec:ipsp-sum-check and @sec:ipsp-shamir do not relativize. There is no contradiction to @prop:ipsp-algebrizes. For this $A$ and an extension $\tilde{A}$, a verifier with $\tilde{A}$ has a protocol for $L_A$. The value of $\tilde{A}$ at one point outside $\{0, 1\}^n$ can depend on all $2^n$ words of the length $n$.
 
 ::: check chk:ipsp-consequences
 1. In the proof of @thm:ipsp-pspace-ma, why must Merlin send the circuit before the coins are tossed?

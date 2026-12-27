@@ -4,7 +4,7 @@ title: Public coins
 
 ## Arthur and Merlin
 
-L. Babai gave names to the two players when the coins are open [@babai1985]. King Arthur can toss coins and has polynomial time. The wizard Merlin can compute everything, and he can lie. In a [[public-coin-protocol|**protocol with public coins**]] each message of Arthur consists of all the coins that he has just tossed. After the last message a deterministic machine reads the input and all messages and decides in polynomial time. So Merlin knows all of Arthur's coins of the past, and none of the future.
+L. Babai gave names to the two players when the coins are open [@babai1985]. King Arthur tosses coins and has polynomial time. The wizard Merlin can compute everything, and can lie. In a [[public-coin-protocol|**protocol with public coins**]] each message of Arthur consists of all the coins that he has just tossed. After the last message a deterministic machine reads the input and all messages and decides in polynomial time. So Merlin knows all of Arthur's coins of the past, and none of the future.
 
 Two orders of two messages give two classes.
 
@@ -31,7 +31,7 @@ Arthur uses $t = 18 s(n)$ independent coin words $r_1, \dots, r_t$ and counts vo
 $\mathrm{MA} \subseteq \mathrm{AM} \subseteq \Pi_2^p$.
 :::
 
-The idea for the first inclusion: a message $y$ that is good for nearly all $r$ is still good if Merlin sees $r$ first. A liar gains something from the exchange, but there are only $2^{q}$ messages, and an error below $2^{-q}$ pays for all of them. For the second inclusion we use shifts of a set, as in @thm:bppr-sigma-two.
+The idea for the first inclusion: a liar gains something if he sees $r$ first, but there are only $2^{q}$ messages, and an error below $2^{-q}$ pays for all of them. For the second inclusion we use shifts of a set, as in @thm:bppr-sigma-two.
 
 ::: proof
 *MA is in AM.* Let $A \in \mathrm{MA}$, and let $q = q(n)$ be the length of $y$. By @lem:ipsp-votes we may assume an error of at most $2^{-q-2}$. Now Arthur sends the coins $r$ first. For $x \in A$, the word $y$ of the old protocol is good for $r$ with probability at least $1 - 2^{-q-2} \geq \frac34$. For $x \notin A$, each fixed $y$ is good for $r$ with probability at most $2^{-q-2}$. The union bound over all $2^q$ words says that some $y$ is good for $r$ with probability at most $\frac14$.
@@ -45,7 +45,7 @@ Let $x \in A$, and let $u_1, \dots, u_m$ be given. For a random $r$ each word $r
 Let $x \notin A$. Then $S_x$ has fewer than $\frac{2^m}{m}$ elements. Choose $u_1, \dots, u_m$ at random. For a fixed $r$ all $m$ words $r \oplus u_i$ are in $S_x$ with probability less than $m^{-m}$. There are $2^m$ words $r$, and $2^m m^{-m} < 1$. So for some $u_1, \dots, u_m$ no $r$ has all its shifted words in $S_x$, and the right side of @eq:ipsp-pi-two is false.
 :::
 
-@fig:ipsp-classes shows these classes together with $\mathrm{IP}$. Our protocols for $\mathrm{AM}$ can be wrong also for members. For $\mathrm{MA}$ a change of the protocol gives completeness $1$ (@exr:ipsp-perfect), and then $\mathrm{MA} \subseteq \Sigma_2^p$ follows too.
+@fig:ipsp-classes shows these classes together with $\mathrm{IP}$. A change of the protocol gives completeness $1$ for $\mathrm{MA}$ (@exr:ipsp-perfect), and then $\mathrm{MA} \subseteq \Sigma_2^p$ follows too.
 
 ::: figure fig:ipsp-classes {fig=d14-ipsp-classes width=0.9}
 The classes of this chapter. A line goes from a class up to a class that contains it. All these inclusions have proofs in this book.
@@ -53,13 +53,13 @@ The classes of this chapter. A line goes from a class up to a class that contain
 
 ## A constant number of rounds
 
-Suppose that Arthur and Merlin exchange more messages, for example in the order AMAM. Babai and S. Moran proved that this does not lead to more sets [@babaimoran1988].
+More messages, for example in the order AMAM, do not lead to more sets. Babai and S. Moran proved this [@babaimoran1988].
 
 ::: theorem thm:ipsp-babai-moran (Babai, Moran) {lean="none: a statement about games with coins"}
 Let $k$ be a constant. If a set has a protocol with public coins and $k$ messages, with completeness $\frac23$ and soundness error $\frac13$, then it is in $\mathrm{AM}$.
 :::
 
-The idea is the exchange of MA and AM, used inside a longer game (@fig:ipsp-swap). The rest of the game after an exchange has to be played in many copies. It is hard to say what an error means in the middle of a game. So we work with the mean of a score instead.
+The idea is the exchange of MA and AM, used inside a longer game (@fig:ipsp-swap). The rest of the game after an exchange has to be played in many copies. In the middle of a game we cannot speak of an error, so we work with the mean of a score.
 
 ::: figure fig:ipsp-swap {fig=d14-ipsp-swap width=1}
 One exchange. In the order AMAM the messages two and three change places. Arthur sends $l$ words in the place of one, and Merlin plays the end $l$ times. Neighbours of the same player become one message.
@@ -91,7 +91,7 @@ In each exchange let $q$ be the present length of message $2$, and let $\delta =
 *From scores to acceptance.* Play $80$ copies of the last game at the same time, and accept if the mean score is at least $\frac12$. The best score of copy $i$ depends only on Arthur's word for this copy. So these are $80$ independent numbers in $[0, 1]$ with the mean $v$. Here $v$ differs from $\frac12$ by at least $\frac1{12}$. By @thm:hoeffding the error is at most $e^{-160/144} = 0.329\ldots < \frac13$.
 :::
 
-The number of exchanges must be a constant here. An exchange can square the length of the messages. After $\log n$ exchanges the length could be $n^{n}$, and Arthur could not read it. So this proof says nothing about a polynomial number of rounds.
+The number of exchanges must be a constant here. An exchange can square the length of the messages. After $\log n$ exchanges the length could be $n^{n}$, and Arthur could not read it.
 
 The proofs of this section relativize: put the same oracle into each machine.
 

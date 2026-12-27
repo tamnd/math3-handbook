@@ -4,9 +4,9 @@ title: Shamir's theorem
 
 ## Quantifiers as operators
 
-A quantified formula $\forall x_1 \exists x_2 \cdots \varphi$ is a game with $2^n$ ends, as the sum in the last section was a sum of $2^n$ terms. We replace the sums by other operations. For a polynomial $g$ and a variable $x_i$ let $g|_{x_i = 0}$ and $g|_{x_i = 1}$ be the polynomials with a number put in for $x_i$. Define
+A quantified formula $\forall x_1 \exists x_2 \cdots \varphi$ is a game with $2^n$ ends. We replace the sums of the last section by other operations. For a polynomial $g$ and a variable $x_i$ let $g|_{x_i = 0}$ and $g|_{x_i = 1}$ be the polynomials with a number put in for $x_i$. Define
 $$ \forall_i \, g = g|_{x_i = 0} \cdot g|_{x_i = 1} , \qquad \exists_i \, g = g|_{x_i = 0} + g|_{x_i = 1} - g|_{x_i = 0} \cdot g|_{x_i = 1} . $$ {#eq:ipsp-quantifiers}
-On the numbers $0$ and $1$ these are "and" and "or". So we could ask the prover for one variable after the other, as before. But there is a fault. Each operator is a product, and it can double the degree in each variable that is left. After $n$ operators the degree in $x_1$ can be $2^{n-1}$ times the degree in $\hat\varphi$. The prover would have to send a polynomial with exponentially many coefficients.
+On the numbers $0$ and $1$ these are "and" and "or". So we could ask the prover for one variable after the other, as before. But each operator has a product, and it can double the degree in each variable that is left. After $n$ operators the degree in $x_1$ can be $2^{n-1}$ times the degree in $\hat\varphi$.
 
 The way out uses that only the values at $0$ and $1$ matter, and there $x^2 = x$. Define the [[linearization-operator|**linearization operator**]]
 $$ \Lambda_i \, g = (1 - x_i) \cdot g|_{x_i = 0} + x_i \cdot g|_{x_i = 1} $$ {#eq:ipsp-linearize}
@@ -47,13 +47,11 @@ Let the formula be $\forall x \exists y \; (x \lor y) \land (\lnot x \lor \lnot 
 | $\exists_y$ | $x + (1 - x) - x(1 - x) = 1 - x + x^2$ |
 | $\Lambda_x$ | $1$ |
 | $\forall_x$ | $1$ |
-
-Without $\Lambda_x$ in the fourth line, the last value would still be $1 \cdot 1 = 1$. Linearization changes the degrees and leaves the values at $0$ and $1$ alone.
 :::
 
 ## Shen's protocol
 
-The operators are peeled off from the left. At each moment there is a point $r = (r_1, \dots, r_n)$ and a claim about the value there of the polynomial that the rest of the row defines.
+The operators are taken off from the left. At each moment there is a claim about the value at a point $r = (r_1, \dots, r_n)$ of the polynomial that the rest of the row defines.
 
 ::: lemma lem:ipsp-shen (One row of operators) {lean="none: a statement about protocols"}
 Let $\hat\varphi$, $n$, $D$, $p$ and the row be as in @lem:ipsp-row. There is a protocol with $J$ rounds and public coins for the claim that the row has the value $1$. The verifier computes $\hat\varphi$ at one point, and its other work is polynomial in $n$, $D$ and $\log p$. If the claim is true, the honest prover makes it accept with probability $1$. If the claim is false, it accepts with probability at most $\frac{n(n + D)}{p}$ for each prover.
@@ -109,7 +107,7 @@ func Shen(p Field, steps []Step, g Poly, prove func(j int, r []int64, c int64) [
 }
 ```
 
-The argument `prove` is the prover. It gets the number `j` of the operator, the point and the claim, and it returns the values of its polynomial at $0, \dots, d_j$. The function `Steps` in the same file writes the row @eq:ipsp-row for a word such as `"AE"` for $\forall \exists$. In a test with $60$ random formulas in three variables, the verifier with the honest prover accepts exactly the true ones.
+The argument `prove` is the prover. It gets the number `j` of the operator, the point and the claim, and it returns the values of its polynomial at $0, \dots, d_j$. The function `Steps` in the same file writes the row @eq:ipsp-row for a word such as `"AE"` for $\forall \exists$.
 
 ## The theorem
 
@@ -117,15 +115,9 @@ The argument `prove` is the prover. It gets the number `j` of the operator, the 
 $\mathrm{IP} = \mathrm{PSPACE}$. Each set in $\mathrm{PSPACE}$ has a protocol with public coins and completeness $1$.
 :::
 
-This is [[shamir-theorem|**Shamir's theorem**]] [@shamir1992]. The plan of the proof has four lines:
-
-- $\mathrm{IP} \subseteq \mathrm{PSPACE}$ is @prop:ipsp-in-pspace.
-- Reduce a set in $\mathrm{PSPACE}$ to true quantified formulas.
-- Turn the formula into a row of operators, whose value is $0$ or $1$.
-- Check the row with Shen's protocol modulo one prime of polynomial size.
-
+This is [[shamir-theorem|**Shamir's theorem**]] [@shamir1992]. 
 ::: proof
-Let $A \in \mathrm{PSPACE}$. By @cor:spcx-tqbf-cnf a function in polynomial time takes $x$ to a formula $\Phi = Q_1 x_1 \cdots Q_n x_n \, \varphi$ such that $x \in A$ if and only if $\Phi$ is true. Here $\varphi$ is a conjunction of $m$ clauses with at most three literals. Let $N$ be the length of $\Phi$. As in @thm:ipsp-sharp-sat we remove repeated literals and clauses that are always true. Then $n, m \leq N$, and $\hat\varphi$ has degree at most $D = N$ in each variable.
+The inclusion $\mathrm{IP} \subseteq \mathrm{PSPACE}$ is @prop:ipsp-in-pspace. Let $A \in \mathrm{PSPACE}$. By @cor:spcx-tqbf-cnf a function in polynomial time takes $x$ to a formula $\Phi = Q_1 x_1 \cdots Q_n x_n \, \varphi$ such that $x \in A$ if and only if $\Phi$ is true. Here $\varphi$ is a conjunction of $m$ clauses with at most three literals. Let $N$ be the length of $\Phi$. As in @thm:ipsp-sharp-sat we remove repeated literals and clauses that are always true. Then $n, m \leq N$, and $\hat\varphi$ has degree at most $D = N$ in each variable.
 
 The verifier computes $\Phi$ and finds by trial division the smallest prime $p > 12 N^2$. Let $K = 12 N^2$. By @lem:spcx-primes there are at least $K^2 / (1 + 2 \log K)$ primes up to $2K^2$, and this is more than $K$ for $K \geq 12$. So $p \leq 2K^2 = 288 N^4$, and the search takes polynomial time. The players then run the protocol of @lem:ipsp-shen.
 
@@ -134,11 +126,11 @@ $$ 2 \cdot \frac{n (n + D)}{p} \leq \frac{4 N^2}{12 N^2} = \frac13 . $$
 All messages have polynomial length. So $A \in \mathrm{IP}$.
 :::
 
-So a prover without any bound convinces us of exactly those facts that a machine finds in polynomial space. The class is closed under complement, which the definition of $\mathrm{IP}$ does not show.
+So the class $\mathrm{IP}$ is closed under complement, which its definition does not show.
 
 ## With an oracle
 
-The proof looks at a formula from the inside: it puts numbers other than $0$ and $1$ into $\hat\varphi$. This is why it does not relativize, as the next section shows. But it survives if the verifier may treat the oracle as a polynomial too. We say then that the result *algebrizes*. Chapter 9 studies this word. Here is all that we need.
+The proof puts numbers other than $0$ and $1$ into $\hat\varphi$. It does not relativize, as the next section shows. But it survives if the verifier may treat the oracle as a polynomial too. We say then that the result *algebrizes*. Chapter 9 studies this word.
 
 An *extension* $\tilde{A}$ of a set $A$ gives for each length $\ell$ and each finite field $\mathbb{F}$ a polynomial over $\mathbb{F}$ in $\ell$ variables, of degree at most $2$ in each variable. It has the value $1$ at each word $w \in \{0, 1\}^\ell$ with $w \in A$, and the value $0$ at the other words of this length. A machine with the oracle $\tilde{A}$ asks for a field, a length and a point, and it gets the value in one step. For $\mathrm{PSPACE}^A$ we count the cells of the query tape as space. So a machine in space $p(n)$ asks words of length at most $p(n)$.
 
@@ -149,14 +141,12 @@ For each set $A$ and each extension $\tilde{A}$ of $A$: $\mathrm{PSPACE}^A \subs
 ::: proof
 *A formula with $A$.* Let $M$ decide $B$ in space $p(n)$ with the oracle $A$, and let $x$ have length $n$. We use the proof of @thm:spcx-tqbf again. The bits of a configuration now also describe the query tape: for each cell the bits "it is blank", "it has the letter $1$" and "the head is here". There are still $O(p(n))$ bits. Only the formula $\operatorname{step}(C, D)$ changes. If $C$ is in the query state, then the next state depends on the word $w$ on the query tape. For $\ell = 0, \dots, p(n)$ let $A_\ell(w_1, \dots, w_\ell)$ be a new kind of atom, which is true if $w_1 \dots w_\ell \in A$. For each $\ell$ we add to $\operatorname{step}(C, D)$ the condition: if in $C$ the first $\ell$ cells of the query tape are not blank and the next one is blank, then the state of $D$ is "yes" exactly if $A_\ell(w_1, \dots, w_\ell)$. Here $w_i$ is the bit "cell $i$ has the letter $1$" of $C$. In both cases the query tape of $D$ is empty. This adds $O(p(n)^2)$ symbols.
 
-As before, this gives in polynomial time a formula $Q_1 z_1 \cdots Q_n z_n \, \theta$, now with another number $n$, that is true exactly if $x \in B$. Here $\theta$ is built from variables and atoms with $\lnot$, $\land$ and $\lor$.
+As before, this gives in polynomial time a formula $Q_1 z_1 \cdots Q_k z_k \, \theta$ that is true exactly if $x \in B$. Here $\theta$ is built from variables and atoms with $\lnot$, $\land$ and $\lor$.
 
-*A polynomial with $\tilde{A}$.* Fix a prime $p$. Replace the connectives by @eq:ipsp-arithmetic, and each atom $A_\ell(z_{i_1}, \dots, z_{i_\ell})$ by the polynomial of $\tilde{A}$ for $\mathbb{F}_p$ and $\ell$ at $(z_{i_1}, \dots, z_{i_\ell})$. The result $\hat\theta$ has the value of $\theta$ at each point of $\{0, 1\}^n$, because $\tilde{A}$ has the right values there. The degree of a product is at most the sum of the degrees. So each place where a variable stands in $\theta$ adds at most $2$ to its degree. If $\theta$ has $N$ symbols, then $\hat\theta$ has degree at most $D = 2N$ in each variable, and $n \leq N$ if we leave out variables that do not occur.
+*A polynomial with $\tilde{A}$.* Fix a prime $p$. Replace the connectives by @eq:ipsp-arithmetic, and each atom $A_\ell(z_{i_1}, \dots, z_{i_\ell})$ by the polynomial of $\tilde{A}$ for $\mathbb{F}_p$ and $\ell$ at $(z_{i_1}, \dots, z_{i_\ell})$. The result $\hat\theta$ has the value of $\theta$ at each point of $\{0, 1\}^k$, because $\tilde{A}$ has the right values there. The degree of a product is at most the sum of the degrees. So each place where a variable stands in $\theta$ adds at most $2$ to its degree. If $\theta$ has $N$ symbols, then $\hat\theta$ has degree at most $D = 2N$ in each variable, and $k \leq N$ if we leave out variables that do not occur.
 
-*The protocol.* The lemmas @lem:ipsp-row and @lem:ipsp-shen use only the values at $\{0, 1\}^n$ and the degree, so they hold for $\hat\theta$. The verifier takes the smallest prime $p > 18 N^2$ and finds it as before. The error is at most $2 \cdot \frac{n(n + 2N)}{p} \leq \frac{6 N^2}{18 N^2} = \frac13$. The verifier needs $\hat\theta$ at one point only, at the end. It computes this value from the inside to the outside, and for each atom it asks $\tilde{A}$ for the field $\mathbb{F}_p$, the length $\ell$ and one point.
+*The protocol.* The lemmas @lem:ipsp-row and @lem:ipsp-shen use only the values at $\{0, 1\}^k$ and the degree, so they hold for $\hat\theta$, with $k$ in the place of $n$. The verifier takes the smallest prime $p > 18 N^2$ and finds it as before. The error is at most $2 \cdot \frac{k(k + 2N)}{p} \leq \frac{6 N^2}{18 N^2} = \frac13$. The verifier needs $\hat\theta$ at one point only, at the end. It computes this value from the inside to the outside, and for each atom it asks $\tilde{A}$ for the field $\mathbb{F}_p$, the length $\ell$ and one point.
 :::
-
-The verifier uses $\tilde{A}$ at points outside $\{0, 1\}^\ell$. Without them this protocol breaks off in its last step.
 
 ::: check chk:ipsp-shamir
 1. Why does one prime suffice here, although @thm:ipsp-sharp-sat needs many?

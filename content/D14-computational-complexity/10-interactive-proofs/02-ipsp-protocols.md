@@ -18,7 +18,7 @@ The bound on the steps is a clock as in @lem:tihi-clock. A verifier that has not
 A conversation with two rounds, read from top to bottom. The coins stay on the side of the verifier.
 :::
 
-Three points of the definition matter. The coins are *private*: the prover sees the questions, but not $r$. The prover remembers all earlier questions, and also its own answers, since it can compute them again. And there is no bound on the time for $P$. A prover may even be a function that no machine computes. A prover that tosses coins of its own does not do better than the best function, because its chance is an average over functions.
+The coins are *private*: the prover sees the questions, but not $r$. The prover remembers all earlier questions, and also its own answers, since it can compute them again. And there is no bound on the time for $P$. A prover that tosses coins of its own does not do better than the best function, because its chance is an average over functions.
 
 For fixed $V$, $P$ and $x$ the probability that $V$ accepts is a count: the number of $r \in \{0, 1\}^{p(n)}$ with an accepting conversation, divided by $2^{p(n)}$.
 
@@ -32,7 +32,7 @@ A set $A$ is in the [[complexity-class-ip|**class IP**]], written $\mathrm{IP}$,
 The prover in Part 1 is called the *honest prover*. C9 Cryptography, Chapter 9, uses the same kind of conversation for another aim. There completeness has probability $1$, and the soundness error is a function of $n$.
 
 ::: pitfall pit:ipsp-soundness (Test the verifier against liars)
-A program that plays $V$ against the honest prover tests completeness only. Soundness speaks about each function $P^*$. A liar does not have to send polynomials, permutations or numbers of the form that the text describes. So a verifier must check the form of each answer before it uses it.
+A program that plays $V$ against the honest prover tests completeness only. Soundness speaks about each function $P^*$. A liar can send any word. So a verifier must check the form of each answer before it uses it.
 :::
 
 ## Conversations without coins
@@ -46,8 +46,6 @@ Let $A \in \mathrm{NP}$. The verifier asks one empty question, takes the answer 
 
 Conversely, let $V$ ignore its coins. Then each conversation is accepted with probability $0$ or $1$. So $x \in A$ if and only if there is a list of answers $a_1, a_2, \dots$ with which $V$ accepts. The list is a certificate: it has at most $p(n)$ words of length at most $p(n)$, and a deterministic machine plays $V$ with these answers.
 :::
-
-So questions are of no use to a verifier whose questions can be computed in advance. The power comes from the coins.
 
 ## Repeated runs
 
@@ -69,12 +67,10 @@ since $\bigl( \frac89 \bigr)^6 = 0.493\ldots < \frac12$.
 
 ## The best prover
 
-How well can a prover do? This is a game between chance and one player. A small case shows how to compute its value.
-
 ::: example ex:ipsp-game (A verifier with two coins)
 The verifier has the coins $b$ and $c$. It sends the question $q = bc$, the product. It accepts if the answer is $b$.
 
-The question $1$ comes only from the coins $11$, and the answer $1$ is right. The question $0$ comes from $00$, $01$ and $10$. The answer $0$ is right for two of these words, and the answer $1$ for one of them. So the best prover is right for $1 + 2 = 3$ words out of $4$. @fig:ipsp-game-tree shows the tree. At a question the numbers of the branches are added, since chance selects the branch. At an answer the prover takes the maximum.
+This is a game between chance and one player. The question $1$ comes only from the coins $11$, and the answer $1$ is right. The question $0$ comes from $00$, $01$ and $10$. The answer $0$ is right for two of these words, and the answer $1$ for one of them. So the best prover is right for $1 + 2 = 3$ words out of $4$. @fig:ipsp-game-tree shows the tree. At a question the numbers of the branches are added, since chance selects the branch. At an answer the prover takes the maximum.
 :::
 
 ::: figure fig:ipsp-game-tree {fig=d14-ipsp-game-tree width=0.95}
@@ -99,7 +95,7 @@ where $q$ and $a$ run through all words of length at most $p$. Each coin word th
 *The prover.* After the history $h$ and the question $q$ the prover answers with the first word $a$ for which $N(h, q, a)$ is largest. By @eq:ipsp-tree and induction it reaches $N(h_0)$. It computes its own earlier answers again to know $h$.
 :::
 
-Chance and the prover alternate as the quantifiers $\forall$ and $\exists$ do in a formula of $\mathrm{TQBF}$ (@sec:spcx-tqbf). Only here $\forall$ becomes a sum. In @sec:ipsp-shamir we go the other way, from quantifiers to a conversation.
+Chance and the prover alternate as $\forall$ and $\exists$ do in a formula of $\mathrm{TQBF}$ (@sec:spcx-tqbf), with a sum in the place of $\forall$.
 
 The proofs of this section relativize (@def:phie-relativized). If $V$ has an oracle $A$, then @prop:ipsp-in-pspace gives $\mathrm{IP}^A \subseteq \mathrm{PSPACE}^A$, since a machine in polynomial space with the oracle $A$ can play $V$.
 

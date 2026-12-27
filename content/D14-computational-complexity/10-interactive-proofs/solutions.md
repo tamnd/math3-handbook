@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:ipsp-many-provers
 1. The verifier can ignore all provers but one.
 2. That at least one of them did not follow the common function for this question. So a verifier rejects then.
-3. $2^6 = 64$, one for each graph on four given vertices, if the list is for one round.
+3. $12 + 4 = 16$, one for each copy of the path and one for each copy of the star.
 :::
 
 ::: answer chk:ipsp-link-zero-knowledge

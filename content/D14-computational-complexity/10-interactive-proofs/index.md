@@ -2,10 +2,10 @@
 title: Interactive proofs and IP = PSPACE
 ---
 
-A stranger tells you that two networks with $1000$ nodes have different shapes: no change of names turns one into the other. A list that showed this for each change of names would have $1000!$ entries. You do not want a list. You want to ask questions and to be convinced, even if the stranger may lie. @fig:ipsp-graphs shows two small networks and a third one that you can use for a question.
+A stranger tells you that two networks with $1000$ nodes have different shapes: no change of names turns one into the other. A list that showed this for each change of names would have $1000!$ entries. You want to ask questions instead, and to be convinced even if the stranger may lie. @fig:ipsp-graphs shows two small networks and a third one that you can use for a question.
 
 ::: figure fig:ipsp-graphs {fig=d14-ipsp-graphs width=1}
-Two graphs with four vertices, and a copy of one of them with new names. The person who drew the copy knows from which graph it comes.
+Two graphs with four vertices, and a copy of one of them with new names.
 :::
 
 A certificate for a set in $\mathrm{NP}$ is a proof that is written down once. This chapter lets the reader of a proof toss coins and ask back. If the coins stay secret, two short messages show that two graphs are different. If the coins are public, a constant number of messages takes us not far above $\mathrm{NP}$. But with a polynomial number of messages, coins and questions reach each set in $\mathrm{PSPACE}$.

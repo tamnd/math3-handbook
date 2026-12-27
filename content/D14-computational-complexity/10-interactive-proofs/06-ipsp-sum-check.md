@@ -6,11 +6,11 @@ title: The sum-check protocol
 
 Let $p$ be a prime, let $g$ be a polynomial over $\mathbb{F}_p$ in $x_1, \dots, x_n$, and consider the sum of its values at the corners of a cube,
 $$ \sum_{x_1 \in \{0,1\}} \sum_{x_2 \in \{0,1\}} \cdots \sum_{x_n \in \{0,1\}} g(x_1, \dots, x_n) . $$ {#eq:ipsp-sum}
-It has $2^n$ terms. A prover claims that the sum is $c$. The verifier can compute $g$ at a point, and it has time for a few points only.
+A prover claims that the sum is $c$. The verifier has time to compute $g$ at a few points only.
 
 Keep the first variable and sum over the others. This gives a polynomial in one variable,
 $$ s_1(X) = \sum_{x_2, \dots, x_n \in \{0,1\}} g(X, x_2, \dots, x_n) . $$
-The sum in @eq:ipsp-sum is $s_1(0) + s_1(1)$. If $g$ has a small degree in $x_1$, then $s_1$ is given by few coefficients, and the prover can send them. The verifier checks $s_1(0) + s_1(1) = c$. But is this polynomial the true one? Two different polynomials of degree at most $d$ agree at no more than $d$ points. So the verifier selects a random point $r_1$ and asks for a proof that $s_1(r_1)$ is right. This is again a sum of the form @eq:ipsp-sum, for $g(r_1, x_2, \dots, x_n)$ and with half as many terms. @fig:ipsp-sum-check shows the first steps.
+The sum in @eq:ipsp-sum is $s_1(0) + s_1(1)$. If $g$ has a small degree in $x_1$, then $s_1$ is given by few coefficients, and the prover can send them. The verifier checks $s_1(0) + s_1(1) = c$. But two different polynomials of degree at most $d$ agree at no more than $d$ points. So to see if this is the true $s_1$, the verifier selects a random point $r_1$ and asks for a proof that $s_1(r_1)$ is right. This is again a sum of the form @eq:ipsp-sum, for $g(r_1, x_2, \dots, x_n)$ and with half as many terms. @fig:ipsp-sum-check shows the first steps.
 
 ::: figure fig:ipsp-sum-check {fig=d14-ipsp-sum-check width=1}
 The values of a polynomial at the corners of a cube for @ex:ipsp-sum, summed in one direction after the other. The verifier replaces the direction $x_1$ by a random point $r_1$.
@@ -43,7 +43,7 @@ The first part shows that $\tilde{s}_i - s_i$ is not the zero polynomial. It has
 
 The [[arithmetization|**arithmetization**]] of a formula replaces truth values by numbers, with $1$ for true and $0$ for false. The variable $x_i$ stays $x_i$, and
 $$ \lnot a \mapsto 1 - a , \qquad a \land b \mapsto a b , \qquad a \lor b \mapsto a + b - ab = 1 - (1-a)(1-b) . $$ {#eq:ipsp-arithmetic}
-The result $\hat\varphi$ is a polynomial that has the value of $\varphi$ at each point of $\{0, 1\}^n$. It also has values at all other points of $\mathbb{F}_p^n$, where $\varphi$ has no meaning. A clause contributes the degree $1$ to each of its variables, if no variable occurs twice in it. So for a CNF with $m$ clauses, $\hat\varphi$ has degree at most $m$ in each variable. Nobody has to multiply it out: the verifier puts numbers in and computes.
+The result $\hat\varphi$ is a polynomial that has the value of $\varphi$ at each point of $\{0, 1\}^n$. It also has values at all other points of $\mathbb{F}_p^n$. A clause contributes the degree $1$ to each of its variables, if no variable occurs twice in it. So for a CNF with $m$ clauses, $\hat\varphi$ has degree at most $m$ in each variable. The verifier puts numbers in and computes, and does not multiply it out.
 
 The number of the satisfying assignments of $\varphi$ is the sum @eq:ipsp-sum for $g = \hat\varphi$, taken modulo $p$.
 
@@ -62,7 +62,7 @@ At the end the verifier computes
 $$ \hat\varphi(7, 20, 55) = (7 + 20 - 140)(1 - 7 + 385) = (-113) \cdot 379 = 98 $$
 modulo $101$, and accepts.
 
-Now a liar claims the sum $5$. The message $2 + x - x^2$ would fail the first check, so it sends for example $2 + 3x - 2x^2$, with the values $2$ and $3$ (@fig:ipsp-cheat). This agrees with the true polynomial only at $x = 0$ and $x = 2$. The point $7$ gives the claim $26$ in the place of $61$. So the liar has to defend a false claim again, with one variable less. After the last round there is nothing left to choose, and the verifier computes the true value itself.
+Now a liar claims the sum $5$. The message $2 + x - x^2$ would fail the first check, so it sends for example $2 + 3x - 2x^2$, with the values $2$ and $3$ (@fig:ipsp-cheat). This agrees with the true polynomial only at $x = 0$ and $x = 2$. The point $7$ gives the false claim $26$ in the place of $61$.
 :::
 
 ::: figure fig:ipsp-cheat {fig=d14-ipsp-cheat width=0.9}
@@ -101,11 +101,11 @@ func SumCheck(p Field, g Poly, c int64, prove Prover, rng *rand.Rand) (ok bool, 
 }
 ```
 
-The result has the answer of the verifier, its points and all claims. The function `Honest` in the same package makes the honest prover, which adds up the $2^{n-i}$ terms of @eq:ipsp-partial. The function `Liar` makes a prover whose messages pass each check and agree with the true polynomial at as many points as possible. In $100$ runs with the claim $5$ and a fixed seed, the liar was found $95$ times. The theorem allows it to win with probability at most $\frac{3 \cdot 2}{101} < 0.06$. In @exr:ipsp-liar you compute the largest chance of a liar.
+The function `Honest` in the same package makes the honest prover, which adds up the $2^{n-i}$ terms of @eq:ipsp-partial. The function `Liar` makes a prover whose messages pass each check and agree with the true polynomial at as many points as possible. In $100$ runs with the claim $5$ and a fixed seed, the liar was found $95$ times. The theorem allows it to win with probability at most $\frac{3 \cdot 2}{101} < 0.06$. In @exr:ipsp-liar you compute the largest chance of a liar.
 
 ## Counting assignments
 
-Modulo $p$, the counts $0$ and $p$ look the same. So one small prime does not prove a count. Several primes together do.
+Modulo $p$, the counts $0$ and $p$ look the same. Several primes together prove a count.
 
 ::: theorem thm:ipsp-sharp-sat (Lund, Fortnow, Karloff, Nisan) {lean="none: a statement about formulas and protocols"}
 The set of all pairs $\langle \varphi, c \rangle$ of a 3-CNF $\varphi$ and its exact number $c$ of satisfying assignments is in $\mathrm{IP}$, with public coins and completeness $1$.
@@ -128,7 +128,7 @@ with the factor $2$ for random points from coins.
 :::
 
 ::: pitfall pit:ipsp-small-prime (A field that is too small)
-The bound $\frac{nd}{p}$ is worth nothing if $p \leq nd$. A formula with many clauses modulo $101$ has a run that proves nothing, although each step is correct. Compute $nd$ first and choose $p$ after that.
+The bound $\frac{nd}{p}$ is worth nothing if $p \leq nd$. Compute $nd$ first and choose $p$ after that.
 :::
 
 ::: corollary cor:ipsp-ph (The hierarchy has interactive proofs) {lean="none: Mathlib has no such classes"}
@@ -143,7 +143,7 @@ The honest prover always convinces the verifier for $x \in A$. Let $x \notin A$.
 By @thm:shrp-toda, $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{\#P}}$, and $\mathrm{coNP} \subseteq \mathrm{PH}$.
 :::
 
-For a set in $\mathrm{coNP}$ no theorem of Toda is needed: a formula is not satisfiable exactly if its count is $0$. The steps of this section do not relativize as they stand. The verifier needs $\hat\varphi$ at a point outside $\{0, 1\}^n$, and an oracle answers only questions about words. The next two sections return to this.
+For $\mathrm{coNP}$ the theorem of Toda is not needed: a formula is not satisfiable exactly if its count is $0$. The steps of this section do not relativize as they stand. The verifier needs $\hat\varphi$ at a point outside $\{0, 1\}^n$, and an oracle answers only questions about words.
 
 ::: check chk:ipsp-sum-check
 1. In @ex:ipsp-sum the liar with the claim $5$ sends the constant polynomial $\frac52 = 53$ modulo $101$. At how many points does it agree with the true one?

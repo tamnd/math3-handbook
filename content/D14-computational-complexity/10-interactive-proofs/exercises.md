@@ -35,7 +35,7 @@ Suppose that the set of the 3-CNFs without a satisfying assignment has a protoco
 :::
 
 ::: exercise exr:ipsp-triangles {level=2}
-A graph has $n = 2^l$ vertices with $l \geq 1$, named by the words of length $l$. Write the number of its triangles as a sum over $\{0, 1\}^{3l}$ of a polynomial of degree at most $2$ in each variable. Give a protocol with $3l$ rounds and error at most $\frac13$ in which the honest prover takes polynomial time in $n$ and the verifier multiplies and adds $O(n^2 l)$ times.
+A graph has $n = 2^l$ vertices with $l \geq 1$, named by the words of length $l$. Write the number of its triangles as a sum over $\{0, 1\}^{3l}$ of a polynomial of degree at most $2$ in each variable. Give a protocol with $3l$ rounds and error at most $\frac13$ in which the honest prover takes polynomial time in $n$ and the verifier multiplies and adds $O(n^2 l)$ times, besides the search for a prime.
 :::
 
 ::: exercise exr:ipsp-three-values {level=2}

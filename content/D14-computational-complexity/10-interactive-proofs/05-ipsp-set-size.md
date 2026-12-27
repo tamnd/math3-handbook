@@ -4,9 +4,9 @@ title: How large is this set?
 
 ## A prover that wants a large set
 
-You cannot count the grains of sand in a box, but you can test a claim about them. Paint a random part of the box and ask the owner for a grain in this part. If there are many grains, he finds one. If there are few, he often fails.
+You cannot count the grains of sand in a box. But you can mark a random part of the box and ask the owner for a grain in this part. If there are few grains, he often fails.
 
-The random part is given by random equations. Let $S \subseteq \{0, 1\}^m$ be a set for which membership has certificates. The prover claims $|S| \geq K$. We want to reject if in fact $|S| \leq \frac K2$. Between these numbers nothing is promised. Arthur chooses $k$ random equations $a \cdot y = b$ modulo $2$ (@sec:shrp-unique), and Merlin has to send a word $y \in S$ that solves all of them, with its certificate. In other words, the random affine map $h$ from $\{0, 1\}^m$ to $\{0, 1\}^k$ must take $y$ to $0$. The bits $b$ make the target random too. In @fig:ipsp-hash the map throws the words of $S$ into $2^k$ cells, and one fixed cell is asked.
+Here random equations give the random part. Let $S \subseteq \{0, 1\}^m$ be a set for which membership has certificates. The prover claims $|S| \geq K$. We want to reject if in fact $|S| \leq \frac K2$. Between these numbers nothing is promised. Arthur chooses $k$ random equations $a \cdot y = b$ modulo $2$ (@sec:shrp-unique), and Merlin has to send a word $y \in S$ that solves all of them, with its certificate. The bits $a \cdot y + b$ form a random affine map from $\{0, 1\}^m$ to $\{0, 1\}^k$, and $y$ must go to $0$. In @fig:ipsp-hash the map throws the words of $S$ into $2^k$ cells, and one fixed cell is asked.
 
 ::: figure fig:ipsp-hash {fig=d14-ipsp-hash width=0.95}
 The sets of @ex:ipsp-four-words under the same three random equations. The words fall into $2^3 = 8$ cells. The large set hits the heavy cell and the small set does not.
@@ -99,7 +99,7 @@ If the gap between the two sizes is smaller than a factor $2$, use the set $S^s$
 
 ## Counting copies with their symmetries
 
-For two graphs $G_0, G_1$ with $n$ vertices, consider all graphs $H$ on $\{1, \dots, n\}$ that are isomorphic to $G_0$ or to $G_1$. If $G_0 \not\cong G_1$, there are two families of such copies, and otherwise one. So the set should be twice as large in the first case. But the number of copies depends on the symmetries: the path has $12$ copies and the star has $4$. A second count repairs this.
+Consider all graphs $H$ on $\{1, \dots, n\}$ that are isomorphic to $G_0$ or to $G_1$. If $G_0 \not\cong G_1$, there are two families of such copies, and otherwise one. But their sizes depend on the symmetries: the path has $12$ copies and the star has $4$. So we count each copy together with its symmetries.
 
 ::: corollary cor:ipsp-gni-am (GNI with public coins) {lean="none: Mathlib has no such classes"}
 $\mathrm{GNI} \in \mathrm{AM}$.
@@ -117,7 +117,7 @@ This gives $|S| = 2 \cdot n!$ if $G_0 \not\cong G_1$, and $|S| = n!$ if $G_0 \co
 For the path and the star there are $12 \cdot 2 = 24$ pairs with a path and $4 \cdot 6 = 24$ pairs with a star, together $48$. For two paths there are $24$ pairs. Without the symmetries the numbers would be $12 + 4 = 16$ against $12$. With $K = 48$ we have $k = 7$, since $2^5 < 48 \leq 2^6$, and $p = \frac{48}{128} = \frac38$. One run gives a hit with probability at least $\frac{9}{32}$ against at most $\frac{3}{16}$.
 :::
 
-Goldwasser and Sipser use the lower bound for much more: each interactive proof can be turned into one with public coins and nearly the same number of rounds [@goldwassersipser1986]. We do not prove this. The protocols of the next two sections have public coins from the start.
+Goldwasser and Sipser use the lower bound for much more: each interactive proof can be turned into one with public coins and nearly the same number of rounds [@goldwassersipser1986]. We do not prove this.
 
 ## Is graph isomorphism NP-complete?
 
@@ -133,9 +133,7 @@ If $\mathrm{GI}$ is $\mathrm{NP}$-complete, then $\mathrm{PH} = \Sigma_2^p$.
 *The collapse.* By @thm:ipsp-am-pi-two, $\Sigma_2^p \subseteq \mathrm{AM} \subseteq \Pi_2^p$. By @thm:phie-collapse with $k = 2$, $\mathrm{PH} = \Sigma_2^p$.
 :::
 
-The second and the third step use only $\mathrm{coNP} \subseteq \mathrm{AM}$, and in this form R. B. Boppana, J. Håstad and S. Zachos proved the theorem [@boppanahastadzachos1987]. So if the hierarchy does not stop at its second level, then $\mathrm{GI}$ is a problem in $\mathrm{NP}$ that is not complete. This book proves neither $\mathrm{GI} \in \mathrm{P}$ nor the opposite. In 2016 Babai published an algorithm for $\mathrm{GI}$ that takes $2^{(\log n)^{c}}$ steps for a constant $c$ [@babai2016].
-
-The proofs of the lemma, the theorem and the last two steps relativize. The protocol for graphs itself asks no oracle.
+The second and the third step use only $\mathrm{coNP} \subseteq \mathrm{AM}$, and in this form R. B. Boppana, J. Håstad and S. Zachos proved the theorem [@boppanahastadzachos1987]. This book proves neither $\mathrm{GI} \in \mathrm{P}$ nor the opposite. In 2016 Babai published an algorithm for $\mathrm{GI}$ that takes at most $2^{(\log n)^{c}}$ steps for a constant $c$ and large $n$ [@babai2016].
 
 ::: check chk:ipsp-set-size
 1. The set $S$ in the proof of @cor:ipsp-gni-am has pairs $(H, \sigma)$. Why does Merlin have to prove $H \cong G_0$ or $H \cong G_1$, but not that $\sigma$ is a symmetry?
