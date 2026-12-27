@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm cấp cao
 source: content/N1-calculus/07-derivative/06-der-higher.md
-source_hash: "689f433d"
+source_hash: "bc3ea908"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Một hàm có thể khả vi trên một khoảng trong khi đạo hàm của n
 
 ::: definition def:class-ck (Các lớp $C^k$)
 Cho $I$ là một khoảng mở và $k \ge 0$ là một số nguyên. Một hàm $f$ trên $I$ thuộc lớp $C^k$ trên $I$ khi $f$ khả vi $k$ lần trên $I$ và $f^{(k)}$ liên tục trên $I$. Lớp $C^0$ gồm các hàm liên tục. Một hàm thuộc lớp $C^1$ được gọi là **khả vi liên tục**. Một hàm thuộc lớp $C^k$ với mọi $k$ là hàm thuộc lớp $C^\infty$, hay hàm **trơn**.
+:::
+
+::: lean def:class-ck
 :::
 
 Nếu $f$ thuộc lớp $C^{k+1}$ thì $f^{(k)}$ khả vi, do đó liên tục theo @thm:differentiable-continuous, nên $f$ thuộc lớp $C^k$. Cũng theo định lý đó, mỗi $f^{(j)}$ với $j < k$ đều liên tục. Vậy các lớp tạo thành một bậc thang

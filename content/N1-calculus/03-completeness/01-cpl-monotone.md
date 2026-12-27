@@ -8,6 +8,9 @@ A sequence that only moves in one direction cannot oscillate. If it also stays b
 A sequence $(a_n)$ is **increasing** if $a_n \le a_{n+1}$ for all $n$, and **decreasing** if $a_n \ge a_{n+1}$ for all $n$. It is **monotone** if it is increasing or decreasing. With strict inequalities we say strictly increasing and strictly decreasing.
 :::
 
+::: lean def:monotone-sequence
+:::
+
 Some books say "nondecreasing" where we say increasing. A constant sequence is both increasing and decreasing. The sequence $1/n$ is strictly decreasing, $2n/(n + 1)$ is strictly increasing, and $(-1)^n$ is not monotone.
 
 ## The monotone convergence theorem
@@ -37,6 +40,9 @@ An increasing sequence that is not bounded above tends to $\infty$. So a monoton
 
 ::: proof
 Let $M$ be given. Since $M$ is not an upper bound, some $a_N > M$, and then $a_n \ge a_N > M$ for all $n \ge N$. The second claim follows with @prop:convergent-bounded and its mirror for decreasing sequences.
+:::
+
+::: lean cor:cpl-monotone-infinity
 :::
 
 ## Sequences given by a recursion
@@ -74,6 +80,9 @@ $$ x_{n+1} - \sqrt{c} = \frac{(x_n - \sqrt{c})^2}{2 x_n} . $$ {#eq:cpl-heron-err
 All terms are positive, by induction. Expand the square:
 $$ x_{n+1}^2 - c = \frac{1}{4} \Bigl( x_n^2 + 2c + \frac{c^2}{x_n^2} \Bigr) - c = \frac{1}{4} \Bigl( x_n - \frac{c}{x_n} \Bigr)^2 \ge 0 . $$
 So $x_n^2 \ge c$ for $n \ge 2$. Then $c/x_n \le x_n$, and the mean $x_{n+1}$ of the two numbers is at most $x_n$. From $n = 2$ on the sequence decreases and is bounded below by 0, so it has a limit $L$ by @thm:monotone-convergence. From $x_n^2 \ge c$ we get $L^2 \ge c$, so $L > 0$. The algebra of limits applied to $2 x_n x_{n+1} = x_n^2 + c$ gives $2L^2 = L^2 + c$, so $L^2 = c$ and $L = \sqrt{c}$. For @eq:cpl-heron-error, $2 x_n (x_{n+1} - \sqrt{c}) = x_n^2 + c - 2 x_n \sqrt{c} = (x_n - \sqrt{c})^2$.
+:::
+
+::: lean prop:cpl-heron
 :::
 
 By @eq:cpl-heron-error the error is squared at each step, up to a factor $1/(2x_n) \approx 0.35$. In practice the number of correct digits doubles at each step. For $c = 2$ and $x_1 = 2$:

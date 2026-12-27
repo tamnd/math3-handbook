@@ -1,0 +1,10 @@
+key: jerrumsinclairvigoda2004
+type: article
+authors: [Mark Jerrum, Alistair Sinclair, Eric Vigoda]
+title: "A polynomial-time approximation algorithm for the permanent of a matrix with nonnegative entries"
+venue: "Journal of the ACM, 51(4)"
+year: 2004
+pages: 671-697
+doi: 10.1145/1008731.1008738
+open: false
+note: A fully polynomial randomized approximation scheme for the permanent, by a Markov chain on matchings.

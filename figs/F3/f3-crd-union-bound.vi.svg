@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.25pt" height="152.71pt" viewBox="0 0 194.25 152.71">
 <!-- figure f3-crd-union-bound from figs/F3/f3-crd-union-bound.py, function union_bound; fig:crd-union-bound -->
-<metadata id="m3-figure">{"name": "f3-crd-union-bound", "source": "figs/F3/f3-crd-union-bound.py", "function": "union_bound", "labels": ["fig:crd-union-bound"], "sha256": "c9a0cd4fde8912744a72e306a896003163906e3e1f8d92cf76b7d76413d9fee7", "alt": "A grid of dots with five rows labelled A_0 to A_4 and six columns. The dot in row n and column k is f_n(k), the k-th element of A_n in the chosen enumeration f_n. At the left end of each row a ring in the accent colour marks the choice of the enumeration f_n. Dots and dashes to the right and upward show that the grid goes on."}</metadata>
+<metadata id="m3-figure">{"name": "f3-crd-union-bound", "source": "figs/F3/f3-crd-union-bound.py", "function": "union_bound", "labels": ["fig:crd-union-bound"], "sha256": "8548685457a478cbd838906e02c3713bd9d846c7d8c443c1858cc564aa2912bc", "alt": "A grid of dots with five rows labelled A_0 to A_4 and six columns. The dot in row n and column k is f_n(k), the k-th element of A_n in the chosen enumeration f_n. At the left end of each row a ring in the accent colour marks the start of the chosen enumeration f_n. Dots and dashes to the right and upward show that the grid goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

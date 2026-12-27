@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-enrc-cauchy.py in Vietnamese.
+'(a)~the pair at the root of 2': '(a)~cặp tại căn bậc hai của 2'
+'(b)~enlarged': '(b)~phóng to'
+alt:
+  f14-enrc-cauchy: "Hai đồ thị gồm các chấm. Bên trái: x từ 1 đến 1.8. Các chấm nằm trên hai đường thẳng, một đường đi xuống và một đường đi lên, sẽ gặp nhau trên trục tại căn bậc hai của 2, nơi có một vòng tròn và không có chấm nào. Các chấm tại 1 và 1.5 có ghi số. Bên phải: phần từ 1.4 đến 1.43, được phóng to, với các số ghi tại 1.4, 1.41 và 1.42. Trong ba chấm này, chấm tại 1.41 gần vòng tròn nhất."

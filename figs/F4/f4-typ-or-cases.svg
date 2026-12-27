@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.37pt" height="95.21pt" viewBox="0 0 381.37 95.21">
 <!-- figure f4-typ-or-cases from figs/F4/f4-typ-or-cases.py, function or_cases; fig:typ-or-cases -->
-<metadata id="m3-figure">{"name": "f4-typ-or-cases", "source": "figs/F4/f4-typ-or-cases.py", "function": "or_cases", "labels": ["fig:typ-or-cases"], "sha256": "ffcd9fd7a2911dac0521daf1c43db80800a388966c447b4f3cfef98eb40d1031", "alt": "On the left, a box h : a ∨ b splits into two boxes: Or.inl ha, with ha : a, and Or.inr hb, with hb : b. From each box an arrow goes to the right, labelled f : a → c and g : b → c. The two arrows meet at the box c. Below: Or.elim h f g : c."}</metadata>
+<metadata id="m3-figure">{"name": "f4-typ-or-cases", "source": "figs/F4/f4-typ-or-cases.py", "function": "or_cases", "labels": ["fig:typ-or-cases"], "sha256": "0ca19af9bc99f08ad220ebd73ea04273f93b7e55174d6753c89c2c630de0f84c", "alt": "On the left, a box h : a ∨ b splits into two boxes: Or.inl ha, with ha : a, and Or.inr hb, with hb : b. From each box an arrow goes to the right, labelled f : a → c and g : b → c. The two arrows meet at the box c. Under the box c: Or.elim h f g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

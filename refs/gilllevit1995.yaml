@@ -1,0 +1,12 @@
+key: gilllevit1995
+type: article
+authors: [Richard D. Gill, Boris Y. Levit]
+title: "Applications of the van Trees inequality: a Bayesian Cramér-Rao bound"
+journal: Bernoulli
+volume: 1
+number: 1-2
+year: 1995
+pages: 59-79
+doi: 10.2307/3318681
+open: true
+note: Uses the inequality of van Trees for lower bounds in large samples, also for vectors of parameters.

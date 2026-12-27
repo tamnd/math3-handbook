@@ -1,7 +1,7 @@
 ---
 title: Dần tới vô cùng
 source: content/N1-calculus/02-sequences/07-seq-infinity.md
-source_hash: "66c009a9"
+source_hash: "a12ed0ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ba dãy phân kỳ với $n = 1$ đến 20. (a) $(-1)^n$ bị chặn và không 
 
 ::: definition def:tends-to-infinity (Dần tới vô cùng)
 Dãy $(a_n)$ **dần tới vô cùng** nếu với mọi $M \in \mathbb{R}$ có một $N$ sao cho $a_n > M$ với mọi $n \ge N$. Ta viết $a_n \to \infty$ hoặc $\lim_{n \to \infty} a_n = \infty$. Dãy dần tới $-\infty$ nếu $-a_n \to \infty$.
+:::
+
+::: lean def:tends-to-infinity
 :::
 
 Định nghĩa này có cùng dạng với @def:sequence-limit. Dải $\lvert a_n - L \rvert < \varepsilon$ trở thành nửa đường thẳng $a_n > M$, và người thách đấu giờ chọn một độ cao $M$ thay cho một bề rộng $\varepsilon$. Một dãy dần tới vô cùng thì không bị chặn, nên nó phân kỳ theo @prop:convergent-bounded. Ký hiệu $\lim a_n = \infty$ không biến $\infty$ thành một số thực; nó chỉ là một cách nói ngắn gọn để chỉ ra dãy phân kỳ theo kiểu nào.
@@ -59,6 +62,9 @@ Cho $a_n \to \infty$.
 1. Cho $b_n \ge K$ với mọi $n$. Cho $M$, lấy $N$ sao cho $a_n > M - K$ với $n \ge N$. Khi đó $a_n + b_n > M$ với $n \ge N$. Một dãy hội tụ thì bị chặn (@prop:convergent-bounded), và một dãy dần tới vô cùng chỉ có hữu hạn số hạng nhỏ hơn 0, nên trong cả hai trường hợp $(b_n)$ bị chặn dưới.
 2. Cho $M > 0$, lấy $N \ge N_0$ sao cho $a_n > M/c$ với $n \ge N$. Khi đó $a_n b_n > (M/c) c = M$. Nếu $b_n \to b > 0$, lấy $\varepsilon = b/2$; kể từ một $N_0$ nào đó ta có $b_n > b/2 = c$.
 3. Cho $M$, chỉ số $N$ đúng với $(a_n)$ cũng đúng với $(b_n)$.
+:::
+
+::: lean prop:seq-infinity-rules
 :::
 
 Không có quy tắc nào cho $\infty - \infty$ hay $0 \cdot \infty$. Với $a_n = n$, các hiệu $(n + c) - n = c$, $n^2 - n$ và $n - n^2$ lần lượt dần tới $c$, tới $\infty$ và tới $-\infty$. Các tích $(1/n) \cdot n^2$, $(1/n^2) \cdot n$ và $(c/n) \cdot n$ lần lượt dần tới $\infty$, tới 0 và tới $c$. Những dạng như vậy gọi là dạng vô định: giới hạn của các thành phần không quyết định giới hạn của kết quả.

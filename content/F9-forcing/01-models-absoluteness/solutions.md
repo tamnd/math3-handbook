@@ -88,7 +88,7 @@ Such a set cannot be finite and nonempty. Let $a$ be an element of the largest r
 
 ::: solution exr:absm-onto
 "$f$ is a function" is $\Delta_0$ by @prop:absm-basic-notions. In general, a coordinate of a pair in $f$ needs three bounds. The rest of the formula says that each pair in $f$ goes from $a$ to $b$, that each $x \in a$ has a value, and that each $y \in b$ is a value:
-$$ \forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . $$
+$$ \begin{aligned} &\forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \\ &\wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \\ &\wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . \end{aligned} $$
 Here the bounds are $a$ and $b$, since all three sets are given.
 
 For the example, let $a = b = 1$ and $f = \{(0, 0)\}$, which maps $1$ onto $1$. Let $M' = \{0, 1, f\}$. The only element of $f$ is the pair $(0, 0) = \{1\}$, and it is not in $M'$. So from inside $M'$ the set $f$ is empty. For $y = 0 \in b$ there is no $p \in f$ in $M'$, and the last part is false.

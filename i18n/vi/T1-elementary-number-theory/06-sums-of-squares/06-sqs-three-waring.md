@@ -1,7 +1,7 @@
 ---
 title: Ba bình phương và bài toán Waring
 source: content/T1-elementary-number-theory/06-sums-of-squares/06-sqs-three-waring.md
-source_hash: "99b6df70"
+source_hash: "e21087cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nếu $n = 4^a (8b + 7)$ với các số nguyên $a, b \geq 0$, thì $n$ không 
 
 ::: proof
 Ta dùng quy nạp theo $a$. Một số chính phương đồng dư $0$, $1$ hoặc $4$ modulo 8, nên một tổng của ba bình phương đồng dư một trong các số $0, 1, 2, 3, 4, 5, 6$ modulo 8, và không bao giờ đồng dư 7. Điều này giải quyết trường hợp $a = 0$. Cho $a \geq 1$ và giả sử $n = x^2 + y^2 + z^2$. Khi đó $4 \mid n$. Một số chính phương đồng dư $0$ hoặc $1$ modulo 4, nên cả ba bình phương đều đồng dư $0$ modulo 4, và $x, y, z$ chẵn. Khi đó $n/4 = (x/2)^2 + (y/2)^2 + (z/2)^2$ với $n/4 = 4^{a-1}(8b + 7)$, mâu thuẫn với giả thiết quy nạp.
+:::
+
+::: lean prop:sqs-three-squares-obstruction
 :::
 
 Chiều ngược lại là **định lý ba bình phương**. Legendre phát biểu nó vào năm 1798 với một chứng minh chưa đầy đủ [@legendre1798], và Gauss đưa ra một chứng minh đầy đủ vào năm 1801 bằng lý thuyết dạng toàn phương của ông [@gauss1801]. Ta phát biểu nó mà không chứng minh.

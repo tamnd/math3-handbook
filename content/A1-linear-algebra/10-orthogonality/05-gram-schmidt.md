@@ -68,6 +68,9 @@ Each finite-dimensional inner product space $V$ has an orthonormal basis. Each o
 Apply the process to a basis of $V$. By @thm:gram-schmidt the result is an orthonormal list with the same span $V$, so it is an orthonormal basis. For the second claim, let $\mathbf{q}_1, \dots, \mathbf{q}_k$ be orthonormal. By @thm:orthogonal-independent the list is independent, and by @thm:basis-exists it extends to a basis $\mathbf{q}_1, \dots, \mathbf{q}_k, \mathbf{a}_{k+1}, \dots, \mathbf{a}_n$ of $V$. Apply the process. For $j \le k$, the vector $\mathbf{q}_j$ is orthogonal to the ones before it, so $\mathbf{v}_j = \mathbf{q}_j$ and the process keeps it. The result is an orthonormal basis that starts with $\mathbf{q}_1, \dots, \mathbf{q}_k$.
 :::
 
+::: lean cor:orth-basis-exists
+:::
+
 Now @thm:complement extends from $\mathbb{R}^n$ to each finite-dimensional inner product space.
 
 ::: corollary cor:orth-complement-any (Complements in any finite-dimensional space)
@@ -79,6 +82,9 @@ $$ V = W \oplus W^{\perp}, \qquad \dim W + \dim W^{\perp} = \dim V, \qquad (W^{\
 The subspace $W$ is finite-dimensional by @prop:subspace-dimension, and the inner product of $V$ is an inner product on $W$. By @cor:orth-basis-exists, $W$ has an orthonormal basis, and @prop:orth-projection-formula gives the projection $\mathbf{p}$ of each $\mathbf{b}$. Then $\mathbf{b} = \mathbf{p} + (\mathbf{b} - \mathbf{p})$ with $\mathbf{p}$ in $W$ and $\mathbf{b} - \mathbf{p}$ in $W^{\perp}$, so $W + W^{\perp} = V$. The sum is direct by @thm:direct-sum-criterion, since $W \cap W^{\perp} = \{\mathbf{0}\}$, and @thm:dimension-of-sum gives $\dim W + \dim W^{\perp} = \dim V$. The last claim follows from the second as in the proof of @thm:complement.
 :::
 
+::: lean cor:orth-complement-any
+:::
+
 ## The factorization $A = QR$
 
 Let the vectors $\mathbf{a}_j$ be the columns of an $m \times n$ matrix $A$, with the dot product. The last line of the proof of @thm:gram-schmidt says that column $j$ of $A$ is a combination of the first $j$ columns $\mathbf{q}_i$:
@@ -87,6 +93,9 @@ In matrix form, this is $A = QR$, where $Q$ has the columns $\mathbf{q}_j$ and t
 
 ::: definition def:qr-factorization (QR factorization)
 A **QR factorization** of an $m \times n$ matrix $A$ is a product $A = QR$ in which the $m \times n$ matrix $Q$ has orthonormal columns and the $n \times n$ matrix $R$ is upper triangular.
+:::
+
+::: lean def:qr-factorization
 :::
 
 ::: figure fig:qr-columns {fig=a1-qr-columns width=0.8}

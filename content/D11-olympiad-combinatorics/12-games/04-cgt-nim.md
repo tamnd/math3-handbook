@@ -10,6 +10,9 @@ In **Nim** there are several heaps of stones. A move chooses one heap and takes 
 Let $a$ and $b$ be natural numbers, written in binary. Their **nim-sum** $a \oplus b$ is the number whose binary digit in each place is 1 when exactly one of $a$ and $b$ has the digit 1 there, and 0 otherwise.
 :::
 
+::: lean def:cgt-nim-sum
+:::
+
 The nim-sum adds the digits in each place modulo 2 and carries nothing. For example, $7 = 0111$ and $9 = 1001$ in binary, so $7 \oplus 9 = 1110 = 14$. In each place the digit of $a \oplus b$ is the sum of the two digits modulo 2. So the rules of the sum modulo 2 carry over, place by place:
 
 - $a \oplus b = b \oplus a$ and $(a \oplus b) \oplus c = a \oplus (b \oplus c)$;

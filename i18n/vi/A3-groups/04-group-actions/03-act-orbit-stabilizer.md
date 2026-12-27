@@ -1,7 +1,7 @@
 ---
 title: Định lý quỹ đạo-nhóm con ổn định
 source: content/A3-groups/04-group-actions/03-act-orbit-stabilizer.md
-source_hash: "bbead7e8"
+source_hash: "db73a795"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,8 +27,14 @@ $$ g \cdot x = h \cdot x \iff (h^{-1}g) \cdot x = x \iff h^{-1}g \in G_x \iff gG
 Đọc từ phải sang trái, điều này nói rằng ánh xạ xác định tốt: hai tên của cùng một lớp kề cho cùng một điểm. Đọc từ trái sang phải, nó nói rằng ánh xạ là đơn ánh. Nó là toàn ánh theo định nghĩa của quỹ đạo. Vậy quỹ đạo có số điểm bằng số lớp kề trái của $G_x$, tức là chỉ số $[G : G_x]$ (@def:cos-index). Với $G$ hữu hạn, định lý Lagrange (@thm:cos-lagrange) cho $|G| = [G : G_x] \cdot |G_x|$.
 :::
 
+::: lean thm:act-orbit-stabilizer
+:::
+
 ::: corollary cor:act-orbit-divides (Kích thước quỹ đạo chia hết cấp)
 Nếu một nhóm hữu hạn $G$ tác động lên một tập thì kích thước của mọi quỹ đạo đều chia hết $|G|$.
+:::
+
+::: lean cor:act-orbit-divides
 :::
 
 Vậy $S_4$, có cấp 24, không có quỹ đạo nào kích thước 5 trên bất kỳ tập nào. Một nhóm cấp 15 tác động lên một tập 7 điểm chỉ có các quỹ đạo kích thước 1, 3 và 5. Vì 7 không phải là một tổng của các số 3 và 5, tác động giữ cố định ít nhất một điểm.

@@ -21,10 +21,10 @@ assert len(OWNER) == 56 and 64 // 7 == 9
 SHADES = [tint("series1", 0.62), tint("series2", 0.62), tint("series3", 0.62), tint("series4", 0.62),
           tint("series1", 0.85), tint("series2", 0.85), tint("series3", 0.85), tint("series4", 0.85)]
 
-ALT = ("A square grid of 8 by 8 cells, one for each binary word of length 6. Rows are named by the first three bits and "
-       "columns by the last three. Eight codewords, one in each row and one in each column, have a thick frame. Each "
-       "has six more cells of its shade and number, three in its row and three in its column. No cell belongs to two "
-       "balls, and 8 white cells belong to none.")
+ALT = ("A square grid of 8 by 8 cells, one for each binary word of length 6. Rows are named by the first three bits "
+       "and columns by the last three. Eight codewords, one in each row and two in each of the columns 000, 011, 101 "
+       "and 110, have a thick frame. Each has six more cells of its shade and number, three in its row and three in "
+       "its column. No cell belongs to two balls, and 8 white cells belong to none.")
 
 
 @figure("d5-cbd-hamming", size=(3.6, 3.0), alt=ALT)

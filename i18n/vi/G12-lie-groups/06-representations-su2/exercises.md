@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/06-representations-su2/exercises.md
-source_hash: "99aab3e5"
+source_hash: "5226342b"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Chứng minh rằng $\operatorname{Sym}^n V_m \cong \operatorname{Sym}^m V_n$. �
 
 ::: exercise exr:sutw-coefficients {level=4 source=racah1942}
 Cho $M = a + b - 2r$ và $k = j + r - i$. Chứng minh rằng hệ số của $p_i \otimes p_k$ trong vectơ $q_j$ của @alg:sutw-cg-coefficient là
-$$ \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!\,\nu} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} , \qquad \nu^2 = \frac{(r!)^2(a-r)!\,(b-r)!}{M!}\binom{a+b-r+1}{r} . $$
+$$ \begin{gathered} \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!\,\nu} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} , \\ \nu^2 = \frac{(r!)^2(a-r)!\,(b-r)!}{M!}\binom{a+b-r+1}{r} . \end{gathered} $$
 Gợi ý: tìm một $G$-ánh xạ $V_M \to V_a \otimes V_b$ đưa $\ell(z)^M$ đến $(z_1w_2 - z_2w_1)^r\,\ell(z)^{a-r}\ell(w)^{b-r}$ với mỗi dạng tuyến tính $\ell$.
 :::
 

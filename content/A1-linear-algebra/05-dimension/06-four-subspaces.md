@@ -8,8 +8,14 @@ Chapter 4 gave each $m \times n$ matrix $A$ two subspaces: the column space $C(A
 The **row space** of an $m \times n$ matrix $A$ is the span of its rows, a subspace of $\mathbb{R}^n$. It is the column space $C(A^{\mathsf T})$ of the transpose.
 :::
 
+::: lean def:row-space
+:::
+
 ::: definition def:left-null-space (Left null space)
 The **left null space** of an $m \times n$ matrix $A$ is the null space $N(A^{\mathsf T})$ of the transpose, a subspace of $\mathbb{R}^m$. It holds the vectors $\mathbf{y}$ with $A^{\mathsf T}\mathbf{y} = \mathbf{0}$, that is, with $\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}$.
+:::
+
+::: lean def:left-null-space
 :::
 
 The name "left" comes from the second form: $\mathbf{y}^{\mathsf T}$ multiplies $A$ from the left. The entries of $\mathbf{y}^{\mathsf T}A$ are $\mathbf{y} \cdot \mathbf{a}_j$ for the columns $\mathbf{a}_j$, so $\mathbf{y}$ is in $N(A^{\mathsf T})$ exactly when it is orthogonal to each column of $A$. And $\mathbf{y}^{\mathsf T}A$ is the combination of the rows of $A$ with the weights $y_1, \dots, y_m$. So a nonzero $\mathbf{y}$ in the left null space is a dependence among the rows of $A$.

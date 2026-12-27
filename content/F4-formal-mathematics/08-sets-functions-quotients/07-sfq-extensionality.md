@@ -61,6 +61,9 @@ fun {α} {β} {f g} h =>
 Let `f` and `g` agree at each point. Let `r` be the relation "agree at each point" on the type of functions, and form the quotient `Quot r`. Define `app : Quot r → (x : α) → β x` by `app q x = Quot.lift (fun h => h x) _ q`. The lift is allowed, since related functions have the same value at `x`. By the rule of computation, `app (Quot.mk r f) = fun x => f x`, and Lean treats this term and `f` as equal by computation (the rule η). In the same way, `app (Quot.mk r g)` is `g`. Now `Quot.sound` gives `Quot.mk r f = Quot.mk r g`, since `f` and `g` are related, so `app` of the two sides gives `f = g`. ∎
 :::
 
+::: lean prop:sfq-funext-from-quot
+:::
+
 The proof uses `Quot.sound` and no other axiom. So `#print axioms` of a theorem that uses `funext` lists `Quot.sound`, as for `F4.lift_unique` in Section 8.6. @exr:sfq-funext asks for the proof in Lean.
 
 ## Propositional extensionality

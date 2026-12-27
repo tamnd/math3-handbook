@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.21pt" height="182.08pt" viewBox="0 0 271.21 182.08">
 <!-- figure d2-mob-subspace from figs/D2/d2-mob-subspace.py, function subspace; fig:mob-subspace -->
-<metadata id="m3-figure">{"name": "d2-mob-subspace", "source": "figs/D2/d2-mob-subspace.py", "function": "subspace", "labels": ["fig:mob-subspace"], "sha256": "074ba579b512f35de2bfb8be078894c660f48ce69a9fc72bb2147d3db8570ea2", "alt": "A Hasse diagram in four rows: the zero space at the bottom, the seven lines named 001, 010, 011, 100, 101, 110, 111 above it, the seven planes above those, each named by its three nonzero vectors, and the whole space at the top. Each line is joined to the three planes that hold it. The plane 001, 010, 011, the three lines 001, 010, 011 and the edges between them are coloured."}</metadata>
+<metadata id="m3-figure">{"name": "d2-mob-subspace", "source": "figs/D2/d2-mob-subspace.py", "function": "subspace", "labels": ["fig:mob-subspace"], "sha256": "3312c2cedcd281756e260f4d3a457ff79c4cc1eeadaa70eb7c27b23e6669fb08", "alt": "A Hasse diagram in four rows: the zero space at the bottom, the seven lines named 001, 010, 011, 100, 101, 110, 111 above it, the seven planes above those, each named by its three nonzero vectors, and the whole space at the top. Each line is joined to the three planes that hold it. The plane 001, 010, 011, the three lines 001, 010, 011 and the edges that join them to each other, to the zero space and to the whole space are coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

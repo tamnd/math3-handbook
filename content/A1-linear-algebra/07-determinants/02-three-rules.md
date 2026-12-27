@@ -20,6 +20,9 @@ A determinant function for $n \times n$ matrices is a rule $D$ that gives a numb
 By @thm:det-unique there is exactly one determinant function for each $n$. Its value at $A$ is the **determinant** of $A$, written $\det A$ or $|A|$.
 :::
 
+::: lean def:determinant
+:::
+
 In the notation with bars, the rows stand between two vertical lines: $\begin{vmatrix} a & b \\ c & d \end{vmatrix} = \det \begin{bmatrix} a & b \\ c & d \end{bmatrix}$. For $n = 1$ the only determinant function is $D([a]) = a$, since $D([a]) = a\,D([1]) = a$ by rules 1 and 3.
 
 The three rules are enough to compute. Here is the $2 \times 2$ case. Write the rows as $(a, b) = a\mathbf{e}_1 + b\mathbf{e}_2$ and $(c, d) = c\mathbf{e}_1 + d\mathbf{e}_2$, and use rule 1 in row 1 and then in row 2:
@@ -48,6 +51,9 @@ Let $D$ be a determinant function, and let $A$ be an $n \times n$ matrix.
 2. We write only rows $i$ and $j$, since the other rows stay fixed. The matrix with $\mathbf{r}_i + \mathbf{r}_j$ in both places has two equal rows. By rule 2 and then by rule 1 in both places,
 $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r}_i, \mathbf{r}_i) + D(\mathbf{r}_i, \mathbf{r}_j) + D(\mathbf{r}_j, \mathbf{r}_i) + D(\mathbf{r}_j, \mathbf{r}_j) . $$
 The first and the last term are 0 by rule 2. So $D(\mathbf{r}_j, \mathbf{r}_i) = -D(\mathbf{r}_i, \mathbf{r}_j)$.
+:::
+
+::: lean prop:axiom-consequences
 :::
 
 The third row operation of Chapter 2, $R_i \to cR_i$ with $c \neq 0$, multiplies $D$ by $c$; this is rule 1. So each row operation multiplies the value of $D$ by a number that does not depend on $D$: by $-1$, by $c$, or by $1$. Part 3 is the shear of @fig:shear-preserves-area, now in each size.

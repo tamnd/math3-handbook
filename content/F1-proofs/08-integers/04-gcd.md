@@ -10,6 +10,9 @@ You want to cover a floor of 30 by 12 units with square tiles, all of one size, 
 Let $a$ and $b$ be integers. An integer $d$ with $d \mid a$ and $d \mid b$ is a **common divisor** of $a$ and $b$. If $a$ and $b$ are not both 0, the **greatest common divisor** $\gcd(a, b)$ is the largest of their common divisors. We also set $\gcd(0, 0) = 0$.
 :::
 
+::: lean def:gcd
+:::
+
 The largest common divisor exists. The number 1 is a common divisor, so the set of common divisors is not empty. If, say, $a \neq 0$, each common divisor $d$ has $d \leq \lvert a \rvert$ by @prop:divides-rules, part 4, so the set is finite, and a finite nonempty set of integers has a largest element. Since 1 is a common divisor, $\gcd(a, b) \geq 1$ when $a$ and $b$ are not both 0. Every integer divides 0, so $0$ and $0$ have no largest common divisor; the value $\gcd(0, 0) = 0$ is a convention that makes the later theorems hold without exceptions.
 
 ::: example ex:div-gcd-small (Some greatest common divisors)
@@ -48,6 +51,9 @@ Repeat the step: replace the pair $(a, b)$ by the pair $(b, a \bmod b)$, until t
 4. return $a$
 :::
 
+::: lean alg:euclid
+:::
+
 @fig:euclid-table shows the algorithm for $a = 252$ and $b = 198$. It makes four divisions, and the last nonzero remainder, 18, is $\gcd(252, 198)$.
 
 ::: figure fig:euclid-table {fig=f1-euclid-table width=0.5}
@@ -58,6 +64,9 @@ Check the answer: $252 = 18 \cdot 14$ and $198 = 18 \cdot 11$, so 18 is a common
 
 ::: theorem thm:euclid-algorithm (Euclid's algorithm is correct)
 Let $a, b \in \mathbb{N}$. @alg:euclid stops after at most $b$ divisions, and it returns $\gcd(a, b)$.
+:::
+
+::: lean thm:euclid-algorithm
 :::
 
 A proof that an algorithm is correct has two parts. The first part shows that the algorithm stops. The second shows that the answer is right when it stops. For the second part we use a loop invariant, as in Chapter 7: a statement that is true before the loop and stays true at each round.
@@ -96,6 +105,9 @@ Let $a \geq b \geq 1$. Then $a \bmod b < a / 2$. So, in @alg:euclid, the first n
 
 ::: proof
 Let $r = a \bmod b$. If $b \leq a/2$, then $r < b \leq a/2$. If $b > a/2$, then $a < 2b$, so the quotient is 1 and $r = a - b < a - a/2 = a/2$. For the second claim: after one round the pair is $(b, r)$ and after two rounds it is $(r, s)$, and $r < a/2$.
+:::
+
+::: lean prop:div-euclid-halving
 :::
 
 After $2k$ rounds the first number is less than $a / 2^k$, and a natural number less than 1 is 0. So the number of divisions is at most about $2 \log_2 a$. For $a$ with 50 digits, $a < 10^{50} < 2^{167}$, and the algorithm makes at most about 334 divisions. @fig:gcd-steps-cost shows the true counts for small numbers.

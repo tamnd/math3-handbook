@@ -1,7 +1,7 @@
 ---
 title: Dạng toàn phương và trục chính
 source: content/A1-linear-algebra/12-symmetric/03-principal-axes.md
-source_hash: "fd445519"
+source_hash: "8a3b5cac"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hệ số 4 của $xy$ được chia thành hai nửa, một nửa ở vị trí
 Một **dạng toàn phương** trên $\mathbb{R}^n$ là một hàm số
 $$ q(\mathbf{x}) = \mathbf{x}^{\mathsf T}A\mathbf{x} = \sum_{i=1}^n \sum_{j=1}^n a_{ij}x_ix_j $$
 với $A$ là một ma trận đối xứng cỡ $n \times n$, gọi là ma trận của dạng.
+:::
+
+::: lean def:quadratic-form
 :::
 
 Mọi đa thức theo $x_1, \dots, x_n$ chỉ gồm các số hạng bậc 2 đều là một dạng toàn phương theo đúng một cách. Hệ số của $x_i^2$ đặt vào $a_{ii}$, còn hệ số của $x_ix_j$ với $i \neq j$ được chia đều cho $a_{ij}$ và $a_{ji}$. Một ma trận không đối xứng cũng cho một dạng toàn phương, nhưng $\mathbf{x}^{\mathsf T}B\mathbf{x} = \mathbf{x}^{\mathsf T}\tfrac12(B + B^{\mathsf T})\mathbf{x}$, nên chỉ phần đối xứng của $B$ có tác dụng. Vì vậy định nghĩa đòi hỏi một ma trận đối xứng.

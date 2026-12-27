@@ -10,7 +10,7 @@ For three events it is not enough to test each pair. The next example shows why.
 
 ::: example ex:idp-pairwise (Pairs are not enough)
 Toss two fair coins. Let $A$ be "the first coin shows heads", $B$ "the second coin shows heads", and $C$ "the two coins show different faces". The four outcomes HH, HT, TH, TT are equally likely, so
-$$ P(A) = P(B) = P(C) = \tfrac{1}{2}, \quad P(A \cap B) = P(\{\text{HH}\}) = \tfrac{1}{4}, \quad P(A \cap C) = P(\{\text{HT}\}) = \tfrac{1}{4}, \quad P(B \cap C) = P(\{\text{TH}\}) = \tfrac{1}{4}. $$
+$$ \begin{gathered} P(A) = P(B) = P(C) = \tfrac{1}{2}, \\ P(A \cap B) = P(\{\text{HH}\}) = \tfrac{1}{4}, \quad P(A \cap C) = P(\{\text{HT}\}) = \tfrac{1}{4}, \quad P(B \cap C) = P(\{\text{TH}\}) = \tfrac{1}{4}. \end{gathered} $$
 So each pair is independent. But $A \cap B \cap C = \emptyset$: if both coins show heads, they do not differ. So $P(A \cap B \cap C) = 0$, not $\frac{1}{8}$. If we know $A$ and $B$, we know that $C$ has not happened.
 :::
 
@@ -18,7 +18,7 @@ So for three events we ask for the product rule for each pair and also for all t
 
 ::: definition def:idp-mutual (Mutually independent events) {lean="none: the school form of ProbabilityTheory.iIndepSet for finitely many events"}
 Events $A_1, A_2, \ldots, A_n$ are mutually independent when, for every choice of two or more of them, the probability that all the chosen events happen is the product of their probabilities. For three events $A$, $B$, $C$ this means four equations:
-$$ P(A \cap B) = P(A) P(B), \quad P(A \cap C) = P(A) P(C), \quad P(B \cap C) = P(B) P(C), \quad P(A \cap B \cap C) = P(A) P(B) P(C). $$
+$$ \begin{gathered} P(A \cap B) = P(A) P(B), \quad P(A \cap C) = P(A) P(C), \quad P(B \cap C) = P(B) P(C), \\ P(A \cap B \cap C) = P(A) P(B) P(C). \end{gathered} $$
 :::
 
 In this book, "independent" for more than two events always means mutually independent.

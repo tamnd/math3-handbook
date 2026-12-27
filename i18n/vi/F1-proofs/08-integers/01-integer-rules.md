@@ -1,7 +1,7 @@
 ---
 title: Các số nguyên
 source: content/F1-proofs/08-integers/01-integer-rules.md
-source_hash: "c02211c3"
+source_hash: "aa6e6e25"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Các **số nguyên** là các số $\dots, -3, -2, -1, 0, 1, 2, 3, \dots$, và 
 3. Phép nhân phân phối với phép cộng: $a(b + c) = ab + ac$.
 4. Số không và số một: $a + 0 = a$ và $a \cdot 1 = a$, và $0 \neq 1$.
 5. Số đối: có một số nguyên $-a$ với $a + (-a) = 0$.
+:::
+
+::: lean def:integers
 :::
 
 Chữ $\mathbb{Z}$ lấy từ từ tiếng Đức “Zahlen”, nghĩa là các số. Ta viết $a - b$ thay cho $a + (-b)$. Các số tự nhiên $0, 1, 2, \dots$ là các số nguyên không âm, nên $\mathbb{N} \subseteq \mathbb{Z}$.
@@ -59,6 +62,9 @@ Các số nguyên dương là các số tự nhiên $1, 2, 3, \dots$. Chúng tu�
 Ta viết $a < b$ khi $b - a$ dương, và $a \leq b$ khi $a < b$ hoặc $a = b$.
 :::
 
+::: lean def:int-order
+:::
+
 Quy tắc 8 là nguyên lý sắp thứ tự tốt ở Chương 7. Các số hữu tỉ tuân theo các quy tắc 6 và 7, với các số hữu tỉ dương thay cho các số nguyên dương, nhưng không tuân theo quy tắc 8: tập các số hữu tỉ dương không có phần tử nhỏ nhất (@fig:least-element). Các quy tắc 1 đến 8 cùng nhau mô tả các số nguyên, và ta không dùng sự kiện nào khác về chúng. Chương 11 xây dựng các số nguyên từ các số tự nhiên và chứng minh các quy tắc này. Mọi quy tắc về bất đẳng thức mà bạn biết đều suy ra từ 6 và 7. Sau đây là những quy tắc ta cần, cùng với chứng minh của hai trong số đó.
 
 ::: proposition prop:int-order-rules (Các quy tắc về bất đẳng thức)
@@ -76,6 +82,9 @@ Ta chứng minh các phần 3 và 5. Các phần còn lại có chứng minh cù
 
 3. Các số $b - a$ và $c$ đều dương, nên theo quy tắc 6, tích của chúng $(b - a) c = bc - ac$ là số dương. Tức là $ac < bc$.
 5. Theo quy tắc 7, hoặc $a$ dương, hoặc $-a$ dương. Trong trường hợp thứ nhất, $a^2 = a \cdot a$ dương theo quy tắc 6. Trong trường hợp thứ hai, $a^2 = (-a)(-a)$ theo @prop:int-arith-rules, và số này dương theo quy tắc 6.
+:::
+
+::: lean prop:int-order-rules
 :::
 
 Phần 4 là quy tắc bạn phải đổi chiều bất đẳng thức khi nhân với một số âm: $2 < 3$, nhưng $(-1) \cdot 2 > (-1) \cdot 3$, tức là $-2 > -3$.
@@ -96,6 +105,9 @@ Cho $a$ và $b$ là các số nguyên.
 ::: proof
 1. Ta chứng minh mệnh đề phản đảo. Giả sử $a \neq 0$ và $b \neq 0$. Khi đó $\lvert a \rvert$ và $\lvert b \rvert$ dương, nên $\lvert ab \rvert = \lvert a \rvert \lvert b \rvert$ dương theo quy tắc 6. Vì $\lvert 0 \rvert = 0$ không dương, nên $ab \neq 0$.
 2. Từ $ab = ac$ ta được $a(b - c) = ab - ac = 0$. Vì $a \neq 0$, phần 1 cho $b - c = 0$, tức là $b = c$.
+:::
+
+::: lean prop:int-no-zero-divisors
 :::
 
 Phần 2 là quy tắc giản ước. Nhờ nó, bạn giải được $3x = 12$ bằng cách “chia cho 3”, dù nói chung các số nguyên không có phép chia. Không có giả thiết $a \neq 0$ thì quy tắc sai: $0 \cdot 2 = 0 \cdot 5$, nhưng $2 \neq 5$.

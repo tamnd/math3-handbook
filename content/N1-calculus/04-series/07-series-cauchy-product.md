@@ -13,6 +13,9 @@ The **Cauchy product** of the series $\sum_{n=0}^\infty a_n$ and $\sum_{n=0}^\in
 $$ c_n = \sum_{k=0}^{n} a_k b_{n-k} = a_0 b_n + a_1 b_{n-1} + \dots + a_n b_0 . $$
 :::
 
+::: lean def:cauchy-product
+:::
+
 The series start at $n = 0$ here, as for power series. @fig:ser-cauchy-grid shows the products $a_i b_j$ as points of a grid. The term $c_n$ collects the points on the diagonal $i + j = n$, and the partial sum $c_0 + \dots + c_N$ collects the triangle $i + j \le N$.
 
 ::: figure fig:ser-cauchy-grid {fig=n1-cauchy-product-grid width=0.5}

@@ -191,7 +191,7 @@ Let $V = \{ v_1, \dots, v_k \}$. The theorem for the maps $T_{v_1}, \dots, T_{v_
 The program for @alg:fmr-r3 finds these values and sets. The table shows the $N$ with $r_3(N) > r_3(N - 1)$. For all other $N \le 40$ the value and the set are those of the last $N$ in the table.
 
 | $N$ | $r_3(N)$ | a largest set |
-| --- | --- | --- |
+| --- | --- | --------------- |
 | $1$ | $1$ | $1$ |
 | $2$ | $2$ | $1, 2$ |
 | $4$ | $3$ | $1, 3, 4$ |

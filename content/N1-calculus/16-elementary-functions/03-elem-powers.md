@@ -9,6 +9,9 @@ Let $a > 0$ and $x \in \mathbb{R}$. The **real power** $a^x$ is
 $$ a^x = \exp(x \ln a) . $$ {#eq:elem-real-power}
 :::
 
+::: lean def:real-power
+:::
+
 So $2^{\sqrt 2} = \exp(\sqrt 2 \cdot 0.693147\dots) = 2.665144\dots$. The definition agrees with the old one where the old one applies. For an integer $n$, part 4 of @prop:elem-exp-positive gives $\exp(n \ln a) = (\exp \ln a)^n = a^n$. For a rational $p/q$ with $q \ge 1$, $(\exp(\tfrac pq \ln a))^q = \exp(p \ln a) = a^p$, so $\exp(\tfrac pq \ln a)$ is the positive $q$-th root of $a^p$. For $a = e$, $\ln e = 1$ gives $e^x = \exp x$, as in Section 1.
 
 ::: proposition prop:power-rules (Rules of exponents)
@@ -64,6 +67,9 @@ Multiplying by $2^k$ is exact in binary floating point, and the series for $\exp
 3. compute the terms $t_0 = 1$, $t_n = t_{n-1} \cdot r/n$ until $|t_n| < 2^{-60}$
 4. add the terms from the last to the first, and call the sum $s$
 5. return $2^k s$
+:::
+
+::: lean alg:exp-series
 :::
 
 The terms left out add up to less than $|t_n| < 2^{-60}$, since each of them is at most $\tfrac12$ of the one before: the factor is $|r|/(j + 1) < \tfrac12$. This is less than one unit in the last place of $s$, which is at least $0.7$. With $|r| \le 0.3466$, step 3 stops after at most 16 terms. The step $r = x - k \ln 2$ needs care: $\ln 2$ is stored as the sum of two `float64` numbers, `ln2Hi + ln2Lo`, where `ln2Hi` has only 32 significant bits, so that `k*ln2Hi` is exact. The terms are added from the smallest to the largest, which loses less to rounding than the other order.

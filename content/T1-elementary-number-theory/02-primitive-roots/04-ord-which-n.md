@@ -74,6 +74,9 @@ For 2 and 4 we have the primitive roots 1 and 3, and for $p^k$ and $2p^k$ we hav
 In the second case $\varphi(m_1)$ and $\varphi(m_2)$ are both even, since $\varphi(m)$ is even for every $m > 2$. Let $L = \operatorname{lcm}(\varphi(m_1), \varphi(m_2))$. Both $\varphi(m_i)$ are even, so $L \leq \varphi(m_1)\varphi(m_2)/2 < \varphi(n)$. For each unit $a$ modulo $n$, Euler's theorem gives $a^L \equiv 1$ modulo $m_1$ and modulo $m_2$, so modulo $n$. So every order is at most $L < \varphi(n)$.
 :::
 
+::: lean thm:ord-which-n
+:::
+
 The moduli up to 20 with no primitive root are 8, 12, 15, 16 and 20, as @fig:ord-orders-table shows. Modulo 15, for example, $L = \operatorname{lcm}(2, 4) = 4$, and every unit has $a^4 \equiv 1$.
 
 ::: check chk:ord-which-n

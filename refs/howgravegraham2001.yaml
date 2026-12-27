@@ -1,0 +1,12 @@
+key: howgravegraham2001
+type: article
+authors: [Nick A. Howgrave-Graham, Nigel P. Smart]
+title: Lattice attacks on digital signature schemes
+journal: Designs, Codes and Cryptography
+volume: 23
+number: 3
+year: 2001
+pages: 283-290
+doi: 10.1023/A:1011214926272
+open: false
+note: Recovers the secret key of DSA from a few signatures when a few bits of each nonce are known, by a closest vector problem in a lattice.

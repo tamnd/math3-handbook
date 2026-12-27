@@ -14,6 +14,9 @@ $$ \{\, \mathbf{p} + t\mathbf{d} : t \in \mathbb{R} \,\} . $$
 The formula $\mathbf{x} = \mathbf{p} + t\mathbf{d}$ is a [parametric equation]{.idx} of the line, with the [parameter]{.idx} $t$.
 :::
 
+::: lean def:line
+:::
+
 The line through the origin in the direction $\mathbf{d}$ is $\operatorname{span}(\mathbf{d})$, as in @sec:linear-combinations. Each other line is a span moved away from the origin by $\mathbf{p}$. A line has many parametric equations: any point of it can serve as $\mathbf{p}$, and any nonzero multiple of $\mathbf{d}$ as the direction.
 
 The school form of the boat line is one equation. The point $(x, y) = (1 + 2t, 3 - t)$ satisfies $x + 2y = 1 + 2t + 6 - 2t = 7$ for each $t$. Read the left side as a dot product: $x + 2y = (1, 2) \cdot (x, y)$. The vector $(1, 2)$ is orthogonal to the direction $(2, -1)$, since $2 - 2 = 0$. So the equation says that the line is the set of points $\mathbf{x}$ with $(1, 2) \cdot \mathbf{x} = 7$.
@@ -26,6 +29,9 @@ In space one equation of this kind gives a plane. Think of a table top and a pen
 Let $\mathbf{n}$ be a vector in $\mathbb{R}^3$ with $\mathbf{n} \neq \mathbf{0}$ and let $c$ be a real number. The **plane** with the equation $\mathbf{n} \cdot \mathbf{x} = c$ is the set
 $$ \{\, \mathbf{x} \in \mathbb{R}^3 : \mathbf{n} \cdot \mathbf{x} = c \,\} . $$
 The vector $\mathbf{n}$ is a **normal vector** of the plane, and $\mathbf{n} \cdot \mathbf{x} = c$ is a [normal equation]{.idx} of the plane.
+:::
+
+::: lean def:plane
 :::
 
 In coordinates, with $\mathbf{n} = (a, b, d)$, the equation reads $ax + by + dz = c$. Two points $\mathbf{x}$ and $\mathbf{y}$ of the plane give $\mathbf{n} \cdot (\mathbf{x} - \mathbf{y}) = c - c = 0$: each arrow between two points of the plane is orthogonal to $\mathbf{n}$.

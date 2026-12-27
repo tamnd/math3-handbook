@@ -10,10 +10,16 @@ $$ y_{k+1} = y_k + h\, f(x_k, y_k), \qquad k = 0, 1, 2, \dots , $$ {#eq:ode-eule
 as long as $(x_k, y_k) \in D$. The value $y_k$ is the approximation to $y(x_k)$, and the broken line through the points $(x_k, y_k)$ is the Euler polygon.
 :::
 
+::: lean def:euler-method
+:::
+
 ::: algorithm alg:euler-method (Euler's method)
 1. input: the function $f$, the start $(x_0, y_0)$, the step $h > 0$ and the number of steps $n$
 2. for $k = 0, 1, \dots, n - 1$: set $x_k = x_0 + kh$ and $y_{k+1} = y_k + h f(x_k, y_k)$
 3. return $y_0, y_1, \dots, y_n$
+:::
+
+::: lean alg:euler-method
 :::
 
 The Go program of this chapter does exactly this.
@@ -65,6 +71,9 @@ Euler's method uses only the slope at the left end of each step. Heun's method f
 3. $\quad$ set $s_1 = f(x_k, y_k)$ and $s_2 = f(x_k + h, y_k + h s_1)$
 4. $\quad$ set $y_{k+1} = y_k + \tfrac12 h (s_1 + s_2)$
 5. return $y_0, y_1, \dots, y_n$
+:::
+
+::: lean alg:heun-method
 :::
 
 ```go file=examples/N1/euler/euler.go region=heun

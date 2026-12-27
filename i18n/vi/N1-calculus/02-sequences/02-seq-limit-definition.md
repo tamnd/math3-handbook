@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa giới hạn
 source: content/N1-calculus/02-sequences/02-seq-limit-definition.md
-source_hash: "2faeb2ca"
+source_hash: "6a5dc1d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Dãy $a_n = (2n + 1)/(n + 1)$ và dải nửa bề rộng $\varepsilon$ quanh gi
 
 ::: definition def:convergent-sequence (Dãy hội tụ và dãy phân kỳ)
 Một dãy **hội tụ** nếu nó có một giới hạn $L \in \mathbb{R}$; khi đó ta gọi nó là một **dãy hội tụ**. Một dãy không có giới hạn thì **phân kỳ**, và ta gọi nó là một **dãy phân kỳ**.
+:::
+
+::: lean def:convergent-sequence
 :::
 
 ## Định nghĩa như một trò chơi

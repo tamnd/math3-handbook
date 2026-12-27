@@ -10,6 +10,9 @@ $$ A\mathbf{v} = \sigma\mathbf{u} \qquad\text{and}\qquad A^{\mathsf T}\mathbf{u}
 are a **right singular vector** $\mathbf{v}$ and a **left singular vector** $\mathbf{u}$ of $A$ for $\sigma$.
 :::
 
+::: lean def:singular-vectors
+:::
+
 The two equations together give $A^{\mathsf T}A\mathbf{v} = \sigma A^{\mathsf T}\mathbf{u} = \sigma^2\mathbf{v}$ and $AA^{\mathsf T}\mathbf{u} = \sigma^2\mathbf{u}$. So right singular vectors are eigenvectors of $A^{\mathsf T}A$, and left singular vectors are eigenvectors of $AA^{\mathsf T}$, both for the eigenvalue $\sigma^2$. In the example of @sec:circle-to-ellipse, $A^{\mathsf T}\mathbf{u}_1 = (3 + 12, 15)/\sqrt{10} = 15(1, 1)/\sqrt{10} = 3\sqrt5\,\mathbf{v}_1$, as the definition asks.
 
 ::: theorem thm:svd (Singular value decomposition)
@@ -33,6 +36,9 @@ It remains to show $s = r$. The vectors $A\mathbf{v}_1, \dots, A\mathbf{v}_n$ sp
 A factorization @eq:svd of $A$ is a **singular value decomposition** of $A$, and the columns of $U$ and $V$ are its left and right singular vectors. Keeping only the first $r$ columns of $U$ and of $V$ gives the **reduced singular value decomposition**
 $$ A = U_r\Sigma_rV_r^{\mathsf T} = \sigma_1\mathbf{u}_1\mathbf{v}_1^{\mathsf T} + \sigma_2\mathbf{u}_2\mathbf{v}_2^{\mathsf T} + \dots + \sigma_r\mathbf{u}_r\mathbf{v}_r^{\mathsf T} , $$ {#eq:svd-reduced}
 with $U_r$ of size $m \times r$, $\Sigma_r = \operatorname{diag}(\sigma_1, \dots, \sigma_r)$ and $V_r$ of size $n \times r$.
+:::
+
+::: lean def:svd
 :::
 
 The decomposition is often called the SVD. The reduced form drops the columns of $U$ and $V$ that multiply zeros of $\Sigma$. These columns do not change the product, but they complete the bases, and @sec:reading-the-svd puts them to work. @fig:svd-factors shows the shapes of the factors. Programs also use the thin form, with $p = \min(m, n)$ columns in $U$ and $V$ and $\Sigma$ of order $p$; it lies between the full and the reduced form.

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi lũy thừa và bán kính hội tụ
 source: content/N1-calculus/15-power-series/01-ps-radius.md
-source_hash: "149929e6"
+source_hash: "65720cd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ba chuỗi sau cho thấy các kiểu hành vi có thể xảy ra. Chuỗi hình
 Cho $c_0, c_1, c_2, \dots$ là các số thực và $a \in \mathbb{R}$. **Chuỗi lũy thừa** với các hệ số $c_n$ và tâm $a$ là chuỗi
 $$ \sum_{n=0}^\infty c_n (x - a)^n = c_0 + c_1 (x - a) + c_2 (x - a)^2 + \cdots , $$
 với $x \in \mathbb{R}$, trong đó $(x - a)^0 = 1$ cả tại $x = a$. Tổng $f(x)$ của nó được xác định tại mỗi $x$ mà chuỗi hội tụ.
+:::
+
+::: lean def:power-series
 :::
 
 Một chuỗi lũy thừa hội tụ tại tâm của nó, với tổng $c_0$. Phép thế $y = x - a$ đưa tâm về 0, nên ta phát biểu các định lý với $a = 0$. Một đa thức là một chuỗi lũy thừa chỉ có hữu hạn hệ số $\ne 0$.
@@ -45,12 +48,18 @@ $$ R = \sup \Bigl\{ |x| : \sum c_n x^n \text{ hội tụ} \Bigr\} , $$
 với $R = \infty$ khi tập này không bị chặn trên. Tập này không bao giờ rỗng, vì nó chứa 0, nên $0 \le R \le \infty$.
 :::
 
+::: lean def:radius-of-convergence
+:::
+
 ::: proposition prop:ps-radius (Bên trong và bên ngoài bán kính)
 Cho $R$ là bán kính hội tụ của $\sum c_n x^n$. Chuỗi hội tụ tuyệt đối khi $|x| < R$, và phân kỳ khi $|x| > R$.
 :::
 
 ::: proof
 Cho $|x| < R$. Theo @prop:reals-sup-approx, hoặc vì tập đó không bị chặn khi $R = \infty$, tồn tại một điểm hội tụ $x_0$ với $|x_0| > |x|$. Theo @lem:ps-domination, chuỗi hội tụ tuyệt đối tại $x$. Cho $|x| > R$. Nếu chuỗi hội tụ tại $x$ thì $|x|$ thuộc tập trong định nghĩa, và $|x| \le R$. Vậy chuỗi phân kỳ.
+:::
+
+::: lean prop:ps-radius
 :::
 
 Mệnh đề không nói gì về hai điểm $x = \pm R$. Do đó tập hội tụ là một trong các khoảng $(-R, R)$, $[-R, R)$, $(-R, R]$ và $[-R, R]$ khi $0 < R < \infty$. Tập này là **khoảng hội tụ**. Với $R = 0$ nó là $\{0\}$, và với $R = \infty$ nó là $\mathbb{R}$. Cả bốn trường hợp đều xảy ra, ngay cả với $R = 1$, như @fig:ps-radius cho thấy.
@@ -78,6 +87,9 @@ Cho $c_n \ne 0$ với mọi $n$, và giả sử $|c_{n+1}|/|c_n| \to L$, trong �
 Với $x \ne 0$, đặt $a_n = |c_n x^n| > 0$. Khi đó $a_{n+1}/a_n \to L|x|$. Nếu $L|x| < 1$ thì $\sum a_n$ hội tụ theo @thm:ratio-test. Nếu $L|x| > 1$ thì $a_{n+1} > a_n$ kể từ một chỉ số nào đó, nên các số hạng không dần tới 0, và chuỗi phân kỳ theo @prop:ser-terms-to-zero. Vậy $R = 1/L$.
 :::
 
+::: lean prop:ps-ratio-radius
+:::
+
 Công thức tỉ số không dùng được khi có vô hạn hệ số bằng 0, như trong $\sum (-1)^n x^{2n}$. Tiêu chuẩn căn với giới hạn trên của Chương 3 thì luôn dùng được, với $\limsup b_n = \infty$ khi $(b_n)$ không bị chặn trên.
 
 ::: theorem thm:cauchy-hadamard (Công thức Cauchy-Hadamard)
@@ -93,6 +105,9 @@ Giả sử $\rho |x| < 1$, và chọn $q$ với $\rho |x| < q < 1$. Theo điều
 Giả sử $\rho |x| > 1$. Nếu $\rho < \infty$, điều kiện 2 của @prop:limsup-characterization với $\varepsilon = \rho |x| - 1$ cho $b_n > 1$ với vô hạn $n$. Nếu $\rho = \infty$, dãy $(b_n)$ không bị chặn trên, và một lần nữa $b_n > 1$ với vô hạn $n$. Với các $n$ này, $|c_n x^n| > 1$, nên các số hạng không dần tới 0, và chuỗi phân kỳ theo @prop:ser-terms-to-zero.
 
 Vậy chuỗi hội tụ khi $|x| < 1/\rho$ và phân kỳ khi $|x| > 1/\rho$. Theo @def:radius-of-convergence, $R = 1/\rho$.
+:::
+
+::: lean thm:cauchy-hadamard
 :::
 
 Khi các tỉ số có giới hạn $L$ với $0 < L < \infty$, các căn $\sqrt[n]{|c_n|}$ cũng dần tới $L$ (@exr:ser-root-stronger), nên hai công thức cho cùng kết quả.

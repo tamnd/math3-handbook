@@ -1,7 +1,7 @@
 ---
 title: Nhóm tự do
 source: content/A3-groups/11-free-groups/02-pres-free-group.md
-source_hash: "39c00932"
+source_hash: "435e491a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Các từ rút gọn theo $a$ và $b$ tạo thành một nhóm: để nhân hai 
 Cho $S$ là một tập. **Nhóm tự do** $F(S)$ trên $S$ là tập các từ rút gọn trong $S$, với phép nhân $u \cdot v = \operatorname{red}(u v)$. Khi $S = \{a_1, \dots, a_k\}$, ta cũng viết $F_k$, và $k$ là hạng của $F_k$.
 :::
 
+::: lean def:pres-free-group
+:::
+
 ::: proposition prop:pres-free-is-group (Nhóm tự do là một nhóm)
 $F(S)$ là một nhóm. Phần tử đơn vị của nó là từ rỗng, và nghịch đảo của $x_1 \cdots x_n$ là $x_n^{-1} \cdots x_1^{-1}$.
 :::
 
 ::: proof
 Với các từ rút gọn $u, v, w$, cả $(u \cdot v) \cdot w = \operatorname{red}(\operatorname{red}(u v) w)$ và $u \cdot (v \cdot w) = \operatorname{red}(u \operatorname{red}(v w))$ đều là dạng rút gọn của từ $u v w$. Theo @thm:pres-reduced-unique, chúng bằng nhau. Từ rỗng $1$ thỏa $1 \cdot u = u \cdot 1 = u$. Với $u = x_1 \cdots x_n$, từ $x_1 \cdots x_n x_n^{-1} \cdots x_1^{-1}$ rút gọn về $1$ từ giữa ra ngoài, và từ theo thứ tự kia cũng vậy.
+:::
+
+::: lean prop:pres-free-is-group
 :::
 
 Ta đồng nhất $s \in S$ với từ $s$ có độ dài 1, để $S \subseteq F(S)$. Khi đó một từ rút gọn $x_1 \cdots x_n$ là tích $x_1 \cdot x_2 \cdots x_n$ trong $F(S)$, nên $S$ sinh ra $F(S)$. Từ đây trở đi, ta bỏ dấu chấm và viết $uv$ cho tích trong $F(S)$.
@@ -44,6 +50,9 @@ $$ \varphi(u v) = \Phi(\operatorname{red}(u v)) = \Phi(u v) = \Phi(u) \Phi(v) = 
 nên $\varphi$ là một đồng cấu với $\varphi(s) = f(s)$. Hai đồng cấu trùng nhau trên $S$ thì trùng nhau trên nhóm sinh bởi $S$, tức là trên $F(S)$.
 :::
 
+::: lean thm:pres-universal
+:::
+
 Định lý nói rằng $F(S)$ không thỏa một hệ thức nào giữa các phần tử của $S$ mà hệ thức đó sai trong một nhóm nào đó. Ví dụ, $a b a^{-1} b^{-1} \neq 1$ trong $F_2$, và nó được gửi tới $(1\ 2)(1\ 3)(1\ 2)(1\ 3) \neq e$ trong $S_3$ khi $a \mapsto (1\ 2)$ và $b \mapsto (1\ 3)$.
 
 ::: proposition prop:pres-every-group (Mọi nhóm là nhóm thương của một nhóm tự do)
@@ -52,6 +61,9 @@ Cho $G$ là một nhóm sinh bởi một tập con $T$. Khi đó $G \cong F(T)/N
 
 ::: proof
 Theo @thm:pres-universal, có một đồng cấu $\varphi : F(T) \to G$ với $\varphi(t) = t$. Ảnh của nó là một nhóm con chứa $T$, nên nó là $G$. Theo định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism), $G \cong F(T)/\ker \varphi$.
+:::
+
+::: lean prop:pres-every-group
 :::
 
 ## Hạng
@@ -64,6 +76,9 @@ Nếu $F(S) \cong F(T)$ với các tập hữu hạn $S$ và $T$, thì $|S| = |T
 
 ::: proof
 Theo @thm:pres-universal, các đồng cấu $F(S) \to \mathbb{Z}/2$ tương ứng với các ánh xạ $S \to \mathbb{Z}/2$, và có $2^{|S|}$ ánh xạ như vậy. Một đẳng cấu $\alpha : F(S) \to F(T)$ cho một song ánh $\psi \mapsto \psi \circ \alpha$ từ các đồng cấu $F(T) \to \mathbb{Z}/2$ tới các đồng cấu $F(S) \to \mathbb{Z}/2$. Vậy $2^{|S|} = 2^{|T|}$ và $|S| = |T|$.
+:::
+
+::: lean prop:pres-rank
 :::
 
 Một chứng minh thứ hai dùng nhóm abel hóa. Nhóm abel hóa của $F(S)$ là nhóm abel tự do $\mathbb{Z}^{|S|}$ (@exr:pres-abelianize-free), và các nhóm đẳng cấu có các nhóm abel hóa đẳng cấu. Hạng của $\mathbb{Z}^n$ được xác định tốt theo @thm:fab-rank-invariant. Cùng ý tưởng đó chứng tỏ rằng $F_k$ không sinh được bởi ít hơn $k$ phần tử: một nhóm có $m$ phần tử sinh có nhiều nhất $2^m$ đồng cấu tới $\mathbb{Z}/2$.

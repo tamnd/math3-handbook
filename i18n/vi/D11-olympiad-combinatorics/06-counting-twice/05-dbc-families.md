@@ -1,7 +1,7 @@
 ---
 title: "Họ các tập"
 source: content/D11-olympiad-combinatorics/06-counting-twice/05-dbc-families.md
-source_hash: "6f7828e4"
+source_hash: "5d0d6c32"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Theo xích: hai tập của cùng một xích so sánh được, vì tập này 
 Theo tập: một tập $A$ kích thước $k$ nằm trong $k! \, (n - k)!$ xích. Vậy số cặp là $\sum_{A \in \mathcal{F}} \lvert A \rvert! \, (n - \lvert A \rvert)!$. Gộp lại,
 $$ \sum_{A \in \mathcal{F}} \lvert A \rvert! \, (n - \lvert A \rvert)! \le n! . $$
 Chia cho $n!$, và dùng $\frac{k! \, (n - k)!}{n!} = 1 / \binom{n}{k}$.
+:::
+
+::: lean thm:dbc-lym
 :::
 
 Mỗi số hạng ở vế trái ít nhất là $1 / \binom{n}{\lfloor n/2 \rfloor}$, vì hệ số nhị thức ở giữa là lớn nhất. Vậy định lý cho cận Sperner: một phản xích các tập con của $\{1, \dots, n\}$ có nhiều nhất $\binom{n}{\lfloor n/2 \rfloor}$ tập. @exr:dbc-sperner làm rõ các chi tiết và trường hợp dấu bằng.

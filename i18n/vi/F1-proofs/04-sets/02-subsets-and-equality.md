@@ -1,7 +1,7 @@
 ---
 title: Tập con và sự bằng nhau
 source: content/F1-proofs/04-sets/02-subsets-and-equality.md
-source_hash: "64dfa15e"
+source_hash: "25c607fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi ước của 6 đều là một ước của 12. Vậy tập hợp $\{1, 2
 Cho $A$ và $B$ là các tập hợp. Tập hợp $A$ là một **tập con** của $B$, ký hiệu $A \subseteq B$, khi mỗi phần tử của $A$ là một phần tử của $B$:
 $$ \text{với mọi } x, \quad x \in A \implies x \in B . $$
 Tập hợp $A$ là một **tập con thực sự** của $B$, ký hiệu $A \subsetneq B$, khi $A \subseteq B$ và $A \neq B$.
+:::
+
+::: lean def:subset
 :::
 
 Ta cũng nói $A$ được chứa trong $B$, hay $B$ chứa $A$. Khi $A$ không là tập con của $B$, ta viết $A \not\subseteq B$. Sau đây là vài tập con. $\{1, 2\} \subseteq \{1, 2, 3\}$, và bao hàm này là thực sự. Các số nguyên chẵn tạo thành một tập con của $\mathbb{Z}$. Khoảng $[1, 2]$ là một tập con của $[0, 3]$. Các tập hợp số của @sec:sets-and-elements tạo thành một dãy bao hàm,
@@ -46,6 +49,9 @@ Cho $A$, $B$ và $C$ là các tập hợp.
 1. Ta phải chỉ ra: với mọi $x$, nếu $x \in \varnothing$ thì $x \in A$. Giả thiết $x \in \varnothing$ sai với mọi $x$. Một phép kéo theo có giả thiết sai thì đúng (Chương 1). Vậy mệnh đề được thỏa mãn. Ta nói rằng nó đúng một cách trống rỗng.
 2. Nếu $x \in A$, thì $x \in A$.
 3. Lấy $x \in A$. Vì $A \subseteq B$, nên $x \in B$. Vì $B \subseteq C$, nên $x \in C$. Vậy $A \subseteq C$.
+:::
+
+::: lean prop:sets-subset-basics
 :::
 
 ::: pitfall pit:sets-in-versus-subset

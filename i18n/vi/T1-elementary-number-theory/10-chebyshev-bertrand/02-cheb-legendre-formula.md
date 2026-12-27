@@ -1,7 +1,7 @@
 ---
 title: Công thức Legendre
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/02-cheb-legendre-formula.md
-source_hash: "f654f27b"
+source_hash: "9abc519a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các cận của chương này đến từ phân tích thành thừa số nguyê
 
 ::: definition def:cheb-valuation (Định giá p-adic)
 Cho $p$ là một số nguyên tố và $n$ là một số nguyên khác không. **Định giá $p$-adic** $v_p(n)$ là số nguyên $k \geq 0$ lớn nhất với $p^k \mid n$.
+:::
+
+::: lean def:cheb-valuation
 :::
 
 Vậy $v_2(24) = 3$ và $v_3(24) = 1$, và $v_p(n) = 0$ khi $p \nmid n$. Theo định lý cơ bản của số học (@thm:fundamental-theorem-arithmetic), $n = \pm \prod_p p^{v_p(n)}$, và $v_p(mn) = v_p(m) + v_p(n)$. Ngoài ra $m \mid n$ khi và chỉ khi $v_p(m) \leq v_p(n)$ với mọi số nguyên tố $p$.
@@ -40,6 +43,9 @@ $$
 $$
 :::
 
+::: lean thm:cheb-legendre-formula
+:::
+
 Định lý này là **công thức Legendre**, trong lần xuất bản thứ hai của cuốn Essai của ông [@legendre1808]. Kiểm tra: $(30 - 4)/(2 - 1) = 26$. Một số tận cùng bằng số chữ số 0 bằng giá trị nhỏ hơn trong hai số $v_2$ và $v_5$. Vì $v_5(100!) = 20 + 4 = 24$, số $100!$ tận cùng bằng 24 chữ số 0. Dạng thứ hai cho cận $v_p(n!) < n/(p - 1)$. Hàm Go tính theo dạng thứ hai:
 
 ```go file=examples/T1/primes/primes.go region=legendre
@@ -65,6 +71,9 @@ Cộng $m$ và $n$ trong cơ số $p$ theo cách ở trường học. Một tổ
 
 ::: proposition prop:cheb-kummer (Định lý Kummer)
 Cho $p$ là một số nguyên tố và $m, n \geq 0$. Khi đó $v_p \binom{m + n}{m}$ là số lần nhớ trong phép cộng $m$ và $n$ trong cơ số $p$.
+:::
+
+::: lean prop:cheb-kummer
 :::
 
 Đây là **định lý Kummer**, trong bài báo năm 1852 của ông về các luật thuận nghịch [@kummer1852]. Chẳng hạn với $\binom{30}{10}$: trong cơ số 2, $10 = 01010_2$ và $20 = 10100_2$ cộng lại không có lần nhớ nào, nên $\binom{30}{10}$ lẻ. Mặt khác, $10 + 10 = 20$ trong cơ số 3 là $101_3 + 101_3 = 202_3$, không có lần nhớ nào, nên $3 \nmid \binom{20}{10}$.

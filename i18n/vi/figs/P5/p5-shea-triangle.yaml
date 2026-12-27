@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-shea-triangle.py in Vietnamese.
+alt:
+  p5-shea-triangle: "Hình bên trái: một tam giác với các đỉnh x, y và z và các mũi tên từ x đến y, từ x đến z và từ y đến z. Hình bên phải: một hộp ghi điểm (x, y, z), và các đường nối từ hộp này đến ba hộp ghi các cặp (x, y), (x, z) và (y, z). Bên cạnh mỗi hộp trong ba hộp này có ghi chú: không vượt quá 2m."

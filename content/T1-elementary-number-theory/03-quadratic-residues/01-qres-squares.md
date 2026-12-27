@@ -8,6 +8,9 @@ Throughout the chapter, $p$ is an odd prime. The prime 2 is simple, since every 
 Let $p$ be an odd prime and $a$ an integer with $p \nmid a$. Then $a$ is a **quadratic residue** modulo $p$ if the congruence $x^2 \equiv a \pmod p$ has a solution, and a **quadratic nonresidue** modulo $p$ if it has none.
 :::
 
+::: lean def:qres-residue
+:::
+
 The multiples of $p$ are neither residues nor nonresidues. Whether $a$ is a residue depends only on its class modulo $p$, so we list the classes $1, \dots, p - 1$. Modulo 13 the residues are 1, 3, 4, 9, 10, 12, as in @fig:qres-opening. Modulo 17 the squares of $1, \dots, 8$ are $1, 4, 9, 16, 8, 2, 15, 13$, so the residues are
 $$
 1, 2, 4, 8, 9, 13, 15, 16,

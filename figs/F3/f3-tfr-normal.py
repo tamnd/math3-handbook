@@ -20,8 +20,8 @@ assert all(f(x) >= x for x in XS)
 FIX = [x for x in XS if abs(f(x) - x) < 1e-12]
 assert [round(x, 6) for x in FIX] == [0.0, 3.0, 6.0]
 
-ALT = ("Axes with a dashed diagonal line y = x and, in the accent colour, a rising wavy curve that lies on or above "
-       "the diagonal. The curve touches the diagonal at three points, marked as dots, where f(beta) = beta.")
+ALT = ("Axes with a dashed diagonal line y = alpha and, in the accent colour, a rising wavy curve that lies on or "
+       "above the diagonal. The curve touches the diagonal at three points, marked as dots, where f(beta) = beta.")
 
 
 @figure("f3-tfr-normal", size=(FULL * 0.6, 2.2), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: Đa thức Taylor
 source: content/N1-calculus/09-taylor/01-tay-polynomial.md
-source_hash: "271d3a5f"
+source_hash: "9c167899"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,10 +26,16 @@ Cho $f$ có các đạo hàm tới cấp $n$ tại $a$. **Đa thức Taylor** b�
 $$ T_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!} (x - a)^k = f(a) + f'(a)(x - a) + \frac{f''(a)}{2} (x - a)^2 + \dots + \frac{f^{(n)}(a)}{n!} (x - a)^n . $$ {#eq:tay-polynomial}
 :::
 
+::: lean def:taylor-polynomial
+:::
+
 Ta viết $T_n f$ hoặc $T_{n, a} f$ khi hàm số hoặc điểm không rõ từ ngữ cảnh. Theo @lem:tay-coefficients, $T_n$ là đa thức $p$ duy nhất có bậc không quá $n$ với $p^{(k)}(a) = f^{(k)}(a)$ với $k = 0, 1, \dots, n$. Đa thức $T_1$ là tiếp tuyến, và $T_{n+1} = T_n + \frac{f^{(n+1)}(a)}{(n+1)!}(x - a)^{n+1}$: mỗi bậc thêm một số hạng. Bậc của $T_n$ nhỏ hơn $n$ khi $f^{(n)}(a) = 0$.
 
 ::: definition def:taylor-remainder (Phần dư Taylor)
 **Phần dư Taylor** cấp $n$ của $f$ tại $a$ là sai số $R_n(x) = f(x) - T_n(x)$.
+:::
+
+::: lean def:taylor-remainder
 :::
 
 Phần còn lại của chương nói về độ lớn của $R_n(x)$. Trước hết, một vài đa thức Taylor.

@@ -1,7 +1,7 @@
 ---
 title: Các số tự nhiên và quy nạp
 source: content/F1-proofs/07-induction/01-natural-numbers.md
-source_hash: "fc6377e0"
+source_hash: "fe9852dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Các **số tự nhiên** là các số $0, 1, 2, 3, \dots$, và $\mathbb{N}$ l�
 2. $0$ không là số liền sau của một số tự nhiên nào: $n + 1 \neq 0$ với mỗi $n \in \mathbb{N}$.
 3. Các số khác nhau có các số liền sau khác nhau: nếu $n + 1 = m + 1$ thì $n = m$.
 4. Nếu một tập $S \subseteq \mathbb{N}$ chứa 0 và chứa $n + 1$ mỗi khi nó chứa $n$, thì $S = \mathbb{N}$.
+:::
+
+::: lean def:natural-numbers
 :::
 
 Trong cuốn sách này, và trong mọi tập của bộ sách, các số tự nhiên bắt đầu từ 0. Nhiều sách khác cho chúng bắt đầu từ 1. Lean và thư viện Mathlib của nó cho chúng bắt đầu từ 0, như chúng ta. Khi một mệnh đề cần các số dương, ta viết $n \geq 1$.
@@ -73,6 +76,9 @@ Cho $m \in \mathbb{N}$, và cho $P(n)$ là một mệnh đề về một số t�
 
 ::: proof
 Với $j \in \mathbb{N}$, gọi $Q(j)$ là mệnh đề $P(m + j)$. Khi đó $Q(0)$ là $P(m)$, và nó đúng. Nếu $Q(j)$ đúng thì $P(m + j)$ đúng với $m + j \geq m$, nên $P(m + j + 1)$ đúng theo giả thiết, và đây là $Q(j + 1)$. Theo @thm:induction, $Q(j)$ đúng với mỗi $j \in \mathbb{N}$. Mỗi $n \geq m$ có dạng $n = m + j$ với $j \in \mathbb{N}$, nên $P(n)$ đúng.
+:::
+
+::: lean cor:ind-start-at-m
 :::
 
 ::: example ex:ind-start-at-three (Một bất đẳng thức từ 3 trở đi)

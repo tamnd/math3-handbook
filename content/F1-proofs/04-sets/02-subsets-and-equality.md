@@ -10,6 +10,9 @@ $$ \text{for all } x, \quad x \in A \implies x \in B . $$
 The set $A$ is a **proper subset** of $B$, written $A \subsetneq B$, when $A \subseteq B$ and $A \neq B$.
 :::
 
+::: lean def:subset
+:::
+
 We also say that $A$ is contained in $B$, or that $B$ contains $A$. When $A$ is not a subset of $B$ we write $A \not\subseteq B$. Here are some subsets. $\{1, 2\} \subseteq \{1, 2, 3\}$, and the inclusion is proper. The even integers form a subset of $\mathbb{Z}$. The interval $[1, 2]$ is a subset of $[0, 3]$. The number sets of @sec:sets-and-elements form a chain,
 $$ \mathbb{N} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R} , $$
 and each inclusion is proper: $-2 \in \mathbb{Z}$ but $-2 \notin \mathbb{N}$, and so on. @fig:subset-chain draws the chain.
@@ -42,6 +45,9 @@ Let $A$, $B$ and $C$ be sets.
 1. We must show: for all $x$, if $x \in \varnothing$ then $x \in A$. The hypothesis $x \in \varnothing$ is false for each $x$. An implication with a false hypothesis is true (Chapter 1). So the statement holds. We say that it holds vacuously.
 2. If $x \in A$, then $x \in A$.
 3. Let $x \in A$. Since $A \subseteq B$, $x \in B$. Since $B \subseteq C$, $x \in C$. So $A \subseteq C$.
+:::
+
+::: lean prop:sets-subset-basics
 :::
 
 ::: pitfall pit:sets-in-versus-subset

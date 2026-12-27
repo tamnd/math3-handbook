@@ -1,7 +1,7 @@
 ---
 title: Quy tắc Cramer và ma trận nghịch đảo
 source: content/A1-linear-algebra/07-determinants/07-cramer.md
-source_hash: "d40c9307"
+source_hash: "5fe8423f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Với ma trận $2 \times 2$, Chương 3 đã tìm ra nghịch đảo bằng m�
 
 ::: definition def:adjugate (Ma trận phụ hợp)
 **Ma trận phụ hợp** của ma trận $A$ cỡ $n \times n$ là ma trận $\operatorname{adj} A$ cỡ $n \times n$ có phần tử $(i, j)$ là phần bù đại số $C_{ji}$. Đó là ma trận chuyển vị của ma trận các phần bù đại số.
+:::
+
+::: lean def:adjugate
 :::
 
 Hãy chú ý thứ tự các chỉ số: phần bù đại số của phần tử $(j, i)$ của $A$ được đặt vào vị trí $(i, j)$. Với $A = \begin{bmatrix} a & b \\ c & d \end{bmatrix}$, các phần bù đại số là $C_{11} = d$, $C_{12} = -c$, $C_{21} = -b$ và $C_{22} = a$, nên
@@ -24,6 +27,9 @@ $$ A^{-1} = \frac{1}{\det A} \operatorname{adj} A . $$ {#eq:inverse-adjugate}
 
 ::: proof
 Phần tử $(i, k)$ của $A \operatorname{adj} A$ là $a_{i1}C_{k1} + a_{i2}C_{k2} + \dots + a_{in}C_{kn}$. Với $k = i$, đây là khai triển của $\det A$ theo hàng $i$, theo @prop:cofactor-expansion. Với $k \neq i$, gọi $A'$ là ma trận $A$ với hàng $k$ được thay bằng hàng $i$. Các phần bù đại số $C_{k1}, \dots, C_{kn}$ không dùng đến hàng $k$, nên chúng như nhau đối với $A$ và $A'$, và tổng trên là khai triển của $\det A'$ theo hàng $k$. Nhưng $A'$ có hai hàng bằng nhau, nên tổng bằng 0. Điều này chứng minh $A \operatorname{adj} A = (\det A) I$. Lập luận tương tự với các cột và @eq:cofactor-column cho $(\operatorname{adj} A) A = (\det A) I$. Nếu $\det A \neq 0$, chia cho $\det A$.
+:::
+
+::: lean prop:adjugate
 :::
 
 Trên đường đi, chứng minh còn cho thấy một sự kiện hữu ích: một hàng của $A$ nhân với các phần bù đại số của một hàng khác cho 0, đó là [khai triển theo phần bù đại số lạ]{.idx}.

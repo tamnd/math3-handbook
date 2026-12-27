@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch, tổng dưới và tổng trên
 source: content/N1-calculus/10-riemann-integral/02-ri-darboux.md
-source_hash: "685bca9f"
+source_hash: "2febd21a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này làm chính xác các bậc thang của @sec:ri-area. Trong toàn m�
 Một **phân hoạch** của khoảng $[a, b]$ là một tập hữu hạn $P = \{x_0, x_1, \dots, x_n\}$ gồm các điểm thỏa mãn
 $$ a = x_0 < x_1 < x_2 < \dots < x_n = b . $$
 Các khoảng $[x_{k-1}, x_k]$ với $k = 1, \dots, n$ là các đoạn con của $P$, và $\Delta x_k = x_k - x_{k-1}$ là độ rộng của đoạn con thứ $k$.
+:::
+
+::: lean def:ri-partition
 :::
 
 Các độ rộng đều dương và có tổng bằng độ dài của khoảng: $\Delta x_1 + \dots + \Delta x_n = b - a$, vì tổng này rút gọn. Các đoạn con phủ $[a, b]$, và hai đoạn con kề nhau có chung một đầu mút.
@@ -25,9 +28,15 @@ Khi đó $-B \le m_k \le M_k \le B$.
 $$ L(f, P) = \sum_{k=1}^{n} m_k \, \Delta x_k . $$
 :::
 
+::: lean def:lower-sum
+:::
+
 ::: definition def:upper-sum (Tổng trên)
 **Tổng trên** của $f$ ứng với phân hoạch $P$ là
 $$ U(f, P) = \sum_{k=1}^{n} M_k \, \Delta x_k . $$
+:::
+
+::: lean def:upper-sum
 :::
 
 Với một hàm dương, $m_k \Delta x_k$ là diện tích của một hình chữ nhật nằm dưới đồ thị trên đoạn con thứ $k$, và $M_k \Delta x_k$ là diện tích của một hình chữ nhật chứa phần miền nằm trên đoạn con đó. @fig:ri-lower-upper-sums vẽ cả hai bậc thang ứng với một phân hoạch.
@@ -52,6 +61,9 @@ Các tổng của @ex:ri-sums-parabola cách nhau xa. Thêm điểm thì hai t�
 
 ::: definition def:refinement (Phân hoạch mịn hơn)
 Một phân hoạch $P'$ của $[a, b]$ là một **phân hoạch mịn hơn** phân hoạch $P$ khi $P \subseteq P'$: mỗi điểm của $P$ là một điểm của $P'$. Với hai phân hoạch bất kỳ $P$ và $Q$, hợp $P \cup Q$ mịn hơn cả hai. Ta gọi nó là phân hoạch mịn chung.
+:::
+
+::: lean def:refinement
 :::
 
 ::: lemma lem:ri-refinement (Làm mịn kéo hai tổng lại gần nhau)
@@ -86,6 +98,9 @@ $$ L(f, P) \le U(f, Q) . $$
 ::: proof
 Gọi $R = P \cup Q$ là phân hoạch mịn chung. Áp dụng @lem:ri-refinement cho $P$ và $R$, rồi cho $Q$ và $R$, ta có
 $$ L(f, P) \le L(f, R) \le U(f, R) \le U(f, Q) . $$
+:::
+
+::: lean lem:ri-lower-upper
 :::
 
 Bổ đề này không hiển nhiên từ các định nghĩa. Với một hàm dương, nó nói rằng mỗi bậc thang trong có diện tích nhỏ hơn mỗi bậc thang ngoài, ngay cả khi hai bậc thang đến từ hai cách chia $[a, b]$ không liên quan gì đến nhau. Chứng minh đi qua một bậc thang thứ ba, mịn hơn cả hai.

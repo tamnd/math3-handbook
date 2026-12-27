@@ -65,9 +65,9 @@ assert PEAK == (7, 193)
 LEMMAS = 85
 
 ALT = ("A histogram with the depth from 0 to 180 across and the number of files up. A spike of 193 files sits at "
-       "depth 7. After a low stretch the bars rise to a broad hill between depths 50 and 100, with about 100 to "
-       "140 files at each depth, then fall, with a second small hill near depth 160, and end at depth 178. A "
-       "dashed line marks the mean depth 77.7, and the bar at depth 85 is coloured.")
+       "depth 7. After a low stretch the bars rise to a broad hill between depths 50 and 100, with about 65 to 140 "
+       "files at each depth, then fall, with a second small hill near depth 160, and end at depth 178. A dashed line "
+       "marks the mean depth 77.7, and the bar at depth 85 is coloured.")
 
 
 @figure("f4-mlib-import-depth", size=(FULL, 2.3), aspect="auto", alt=ALT)

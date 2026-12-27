@@ -8,8 +8,14 @@ A parking garage charges 2 euros for each started hour. A stay of $t$ hours cost
 Let $f$ be defined on an interval around $a$. If both one-sided limits $f(a^-) = \lim_{x \to a^-} f(x)$ and $f(a^+) = \lim_{x \to a^+} f(x)$ exist and differ, then $f$ has a **jump discontinuity** at $a$, and the number $f(a^+) - f(a^-)$ is the jump of $f$ at $a$.
 :::
 
+::: lean def:jump-discontinuity
+:::
+
 ::: definition def:cont-removable (Removable discontinuity)
 If $\lim_{x \to a} f(x) = L$ exists but $f(a) \ne L$, then $f$ has a **removable discontinuity** at $a$.
+:::
+
+::: lean def:cont-removable
 :::
 
 The name says what we can do: change the one value $f(a)$ to $L$, and the new function is continuous at $a$. In the same way a function that is not defined at $a$, but has a limit there, can be extended to a function continuous at $a$. The function $(x^2 - 1)/(x - 1)$ becomes $x + 1$ with the value 2 at 1. A jump cannot be removed in this way: no value at $a$ is close to both $f(a^-)$ and $f(a^+)$.

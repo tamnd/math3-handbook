@@ -1,0 +1,12 @@
+key: fuchsbauerkiltzloss2018
+type: inproceedings
+authors: [Georg Fuchsbauer, Eike Kiltz, Julian Loss]
+title: The algebraic group model and its applications
+booktitle: Advances in Cryptology, CRYPTO 2018
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2018
+pages: 33-62
+doi: 10.1007/978-3-319-96881-0_2
+open: false
+note: A model in which each group element that an adversary outputs comes with its representation in the elements it was given; used to prove the soundness of short proofs.

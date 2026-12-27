@@ -1,7 +1,7 @@
 ---
 title: Những môđun nào có căn nguyên thủy
 source: content/T1-elementary-number-theory/02-primitive-roots/04-ord-which-n.md
-source_hash: "a1813754"
+source_hash: "e46d27e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Vậy $p^k$ có một căn nguyên thủy với mọi $k \geq 1$.
 2. Theo định lý nhị thức, $(g + p)^{p-1} \equiv g^{p-1} + (p - 1) g^{p-2} p \equiv 1 - p g^{p-2} \pmod{p^2}$, và $p g^{p-2} \not\equiv 0 \pmod{p^2}$, vì $p \nmid g$. Lớp của $g + p$ modulo $p$ là lớp của $g$, nên nó là một căn nguyên thủy modulo $p$.
 :::
 
-::: pitfall pit:ord-lift-fails (Một căn nguyên thủy modulo p có thể không còn là căn nguyên thủy modulo p bình phương)
+::: pitfall pit:ord-lift-fails (Căn nguyên thủy modulo p có thể không nâng lên modulo p bình phương)
 Trường hợp của phần 2 có xảy ra, nhưng hiếm. Số 10 là một căn nguyên thủy modulo 487, và đồng thời $10^{486} \equiv 1 \pmod{487^2}$. Vậy 10 có cấp 486 modulo $487^2$, không phải $\varphi(487^2) = 486 \cdot 487$, và $10 + 487 = 497$ là một căn nguyên thủy modulo mọi lũy thừa của 487. Với cơ số 2, các số nguyên tố duy nhất nhỏ hơn $10^{15}$ với $2^{p-1} \equiv 1 \pmod{p^2}$ là 1093 và 3511.
 :::
 
@@ -76,6 +76,9 @@ Cho $n \geq 2$. Có một căn nguyên thủy modulo $n$ khi và chỉ khi $n$ l
 Với 2 và 4 ta có các căn nguyên thủy 1 và 3, và với $p^k$ và $2p^k$ ta đã chỉ ra rằng một căn nguyên thủy tồn tại. Mọi $n \geq 2$ khác hoặc là $2^k$ với $k \geq 3$, không có căn nguyên thủy theo @prop:ord-two-power, hoặc là một tích $n = m_1 m_2$ với $\gcd(m_1, m_2) = 1$, $m_1 > 2$ và $m_2 > 2$. Thật vậy, một cách tách như vậy tồn tại khi $n$ có hai thừa số nguyên tố lẻ, hoặc khi $4 \mid n$ và $n$ có một thừa số nguyên tố lẻ.
 
 Trong trường hợp thứ hai $\varphi(m_1)$ và $\varphi(m_2)$ đều chẵn, vì $\varphi(m)$ chẵn với mọi $m > 2$. Cho $L = \operatorname{lcm}(\varphi(m_1), \varphi(m_2))$. Cả hai $\varphi(m_i)$ đều chẵn, nên $L \leq \varphi(m_1)\varphi(m_2)/2 < \varphi(n)$. Với mỗi phần tử khả nghịch $a$ modulo $n$, định lý Euler cho $a^L \equiv 1$ modulo $m_1$ và modulo $m_2$, nên modulo $n$. Vậy mọi cấp đều nhiều nhất là $L < \varphi(n)$.
+:::
+
+::: lean thm:ord-which-n
 :::
 
 Các môđun đến 20 không có căn nguyên thủy là 8, 12, 15, 16 và 20, như @fig:ord-orders-table cho thấy. Chẳng hạn modulo 15, $L = \operatorname{lcm}(2, 4) = 4$, và mọi phần tử khả nghịch đều có $a^4 \equiv 1$.

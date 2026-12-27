@@ -44,6 +44,9 @@ $$ (x^{p/q})' = p \big(\sqrt[q]{x}\big)^{p - 1} \cdot \frac1q \, x^{\frac1q - 1}
 For $p = 0$ both sides are 0. For $p < 0$ the quotient rule applied to $1/x^{-r}$ gives $-(-r)x^{-r - 1}/x^{-2r} = r x^{r - 1}$.
 :::
 
+::: lean cor:der-rational-power
+:::
+
 So the power rule $(x^r)' = r x^{r - 1}$ holds for each rational $r$ on $(0, \infty)$. Chapter 16 defines $x^r$ for each real $r$ and proves the same rule.
 
 ::: example ex:der-inverse (Inverses without a formula)

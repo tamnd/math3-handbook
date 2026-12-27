@@ -16,12 +16,18 @@ We work with formal symbols, not with elements of a group. Let $S$ be a set. For
 Let $S$ be a set. A word in $S$ is a finite sequence $x_1 x_2 \cdots x_n$ of letters from $S \cup S^{-1}$. The number $n$ is its length. The word of length 0 is the empty word, written $1$. The product of two words is the word obtained by writing one after the other.
 :::
 
+::: lean def:pres-word
+:::
+
 So $a b^{-1} a$ and $a a b^{-1}$ are different words of length 3, and the product of $a b$ and $b^{-1} a$ is $a b b^{-1} a$. We write $a^3$ for $a a a$ and $a^{-2}$ for $a^{-1} a^{-1}$. The inverse of the word $w = x_1 \cdots x_n$ is the word $w^{-1} = x_n^{-1} \cdots x_1^{-1}$.
 
 ## Reduction
 
 ::: definition def:pres-reduced (Reduced word)
 A word is a **reduced word** when no letter in it stands next to its partner, that is, when it contains no $x x^{-1}$. An elementary reduction deletes one such pair $x x^{-1}$ from a word. A reduced form of a word $w$ is a reduced word that you reach from $w$ by elementary reductions.
+:::
+
+::: lean def:pres-reduced
 :::
 
 Each elementary reduction shortens a word by 2, so after at most $n/2$ steps you reach a reduced word. Different choices of pairs give different paths, as in @fig:pres-reduction. The theorem says that all paths end at the same place.
@@ -40,6 +46,9 @@ The maps $L_x$ and $L_{x^{-1}}$ are inverse to each other. Take $w \in R$. If $w
 For a word $w = x_1 \cdots x_n$ put $L_w = L_{x_1} \circ \cdots \circ L_{x_n}$, with $L_1 = \mathrm{id}$. An elementary reduction deletes some $x x^{-1}$, and $L_x \circ L_{x^{-1}} = \mathrm{id}$, so it does not change $L_w$. Hence $L_w = L_r$ for every reduced form $r$ of $w$.
 
 Finally $L_r(1) = r$ for a reduced word $r = y_1 \cdots y_m$. Indeed, apply the maps from the right. $L_{y_m}(1) = y_m$. If $L_{y_{k+1}} \circ \cdots \circ L_{y_m}(1) = y_{k+1} \cdots y_m$, then $y_{k+1} \neq y_k^{-1}$ because $r$ is reduced, so $L_{y_k}$ puts $y_k$ in front. So every reduced form $r$ of $w$ equals $L_w(1)$, and $w$ has only one reduced form.
+:::
+
+::: lean thm:pres-reduced-unique
 :::
 
 We write $\operatorname{red}(w)$ for the reduced form of $w$. Two consequences follow at once. If $w$ reduces to $w'$ by elementary reductions, then $\operatorname{red}(w) = \operatorname{red}(w')$. And $\operatorname{red}(u v) = \operatorname{red}(\operatorname{red}(u) \operatorname{red}(v))$, since you may first reduce the two halves and then go on.

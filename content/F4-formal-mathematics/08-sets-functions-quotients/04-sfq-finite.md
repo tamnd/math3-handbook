@@ -110,6 +110,9 @@ Let `s : Finset α` and `t : Finset β` with `t.card < s.card`, and let `f : α 
 If `f` were injective on `s`, then the image of `s` would have `s.card` elements, all in `t`, so `s.card ≤ t.card`. This is @cor:card-pigeonhole of F1. In Mathlib the statement is `Finset.exists_ne_map_eq_of_card_lt_of_maps_to`. ∎
 :::
 
+::: lean prop:sfq-pigeonhole
+:::
+
 Here is the use for remainders. Among five natural numbers, two have the same remainder modulo 4, since there are four remainders:
 
 ```lean

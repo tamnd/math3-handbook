@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-hmsg-aead.py in Vietnamese.
+'open channel': 'kênh mở'
+'$m \text{ or } \bot$': '$m \text{ hoặc } \bot$'
+alt:
+  c9-hmsg-aead: "Hai hộp, Enc ở bên trái và Dec ở bên phải. Từ phía trên, khóa k, một số dùng một lần N, một phần đầu A và thông điệp m đi vào Enc. Một mũi tên có ghi N, A, c, t đi từ Enc qua một kênh mở đến Dec. Cùng khóa k đó đi vào Dec từ phía trên. Từ Dec đi ra hoặc m, hoặc dấu từ chối."

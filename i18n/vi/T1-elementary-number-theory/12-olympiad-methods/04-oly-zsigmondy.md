@@ -1,7 +1,7 @@
 ---
 title: Định lý Zsigmondy
 source: content/T1-elementary-number-theory/12-olympiad-methods/04-oly-zsigmondy.md
-source_hash: "478fc3fc"
+source_hash: "5b5b44a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các số $2^n - 1$ với $n = 1, 2, 3, \dots$ là $1, 3, 7, 15, 31, 63, 127, 25
 
 ::: definition def:oly-primitive-divisor (Ước nguyên tố nguyên thủy)
 Cho $a > b \geq 1$ là các số nguyên nguyên tố cùng nhau và $n \geq 1$. Một số nguyên tố $p$ là một **ước nguyên tố nguyên thủy** của $a^n - b^n$ nếu $p \mid a^n - b^n$ và $p \nmid a^k - b^k$ với $1 \leq k < n$.
+:::
+
+::: lean def:oly-primitive-divisor
 :::
 
 Với $b = 1$, điều này nói rằng $a$ có cấp $n$ modulo $p$. Khi đó $n \mid p - 1$, nên $p \equiv 1 \pmod n$ và $p > n$.

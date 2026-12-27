@@ -1,7 +1,7 @@
 ---
 title: Các phần tử khả nghịch
 source: content/T1-elementary-number-theory/01-integers-mod-n/02-zn-units.md
-source_hash: "8be0a9b1"
+source_hash: "0ebeb65b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các lớp có nghịch đảo là các lớp mà ta có thể chia cho. Chúng 
 
 ::: definition def:zn-unit (Phần tử khả nghịch modulo n)
 Cho $n \geq 2$. Một lớp $a$ của $\mathbb{Z}/n\mathbb{Z}$ là một **phần tử khả nghịch** modulo $n$ nếu $ab = 1$ với một lớp $b$ nào đó. Tập các phần tử khả nghịch là $(\mathbb{Z}/n\mathbb{Z})^{\times}$.
+:::
+
+::: lean def:zn-unit
 :::
 
 Một phần tử khả nghịch có đúng một nghịch đảo, theo @prop:inverse-mod-n, và ta viết nó là $a^{-1}$. F1 đã tìm ra những lớp nào là khả nghịch. Ta phát biểu lại kết quả trong ngôn ngữ mới.
@@ -36,12 +39,18 @@ Cho $n \geq 2$. Nếu $a$ và $b$ là các phần tử khả nghịch modulo $n$
 $(ab)(a^{-1} b^{-1}) = (a a^{-1})(b b^{-1}) = 1$, vì phép nhân có tính giao hoán và kết hợp. Và $a^{-1} a = 1$ nói rằng $a$ là một nghịch đảo của $a^{-1}$.
 :::
 
+::: lean prop:zn-units-closed
+:::
+
 ## Hệ thặng dư thu gọn
 
 Trong chứng minh định lý Euler (@prop:euler-theorem), F1 đã nhân các số nguyên tố cùng nhau với $n$ với $a$. Tập đó có một tên gọi.
 
 ::: definition def:zn-reduced-system (Hệ thặng dư thu gọn)
 Cho $n \geq 2$. Một tập gồm $\varphi(n)$ số nguyên là một **hệ thặng dư thu gọn** modulo $n$ nếu nó chứa đúng một số nguyên từ mỗi lớp khả nghịch modulo $n$.
+:::
+
+::: lean def:zn-reduced-system
 :::
 
 Modulo 12, $\{1, 5, 7, 11\}$ là một hệ thặng dư thu gọn, và $\{1, 5, -5, -1\}$ cũng vậy. Modulo một số nguyên tố $p$, các số $1, 2, \dots, p - 1$ tạo thành một hệ như vậy. Nếu $\{r_1, \dots, r_n\}$ là một hệ thặng dư đầy đủ, thì các phần tử của nó nguyên tố cùng nhau với $n$ tạo thành một hệ thặng dư thu gọn.

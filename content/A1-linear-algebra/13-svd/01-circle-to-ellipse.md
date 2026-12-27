@@ -22,6 +22,9 @@ $$ \sigma_i = \sqrt{\lambda_i} , \qquad i = 1, \dots, p , $$
 in the order $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_p \ge 0$.
 :::
 
+::: lean def:singular-value
+:::
+
 The eigenvalues are real and at least 0 by the spectral theorem and @exr:sym-ata, so the square roots exist. When $n > m$, the matrix $A^{\mathsf T}A$ of order $n$ has rank at most $m$, so its last $n - m$ eigenvalues are 0, and the definition leaves them out. @exr:svd-transpose shows that $A$ and $A^{\mathsf T}$ have the same singular values.
 
 ::: example ex:svd-first-values

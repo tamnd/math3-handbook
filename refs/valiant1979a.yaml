@@ -1,0 +1,10 @@
+key: valiant1979a
+type: article
+authors: [Leslie G. Valiant]
+title: "The complexity of enumeration and reliability problems"
+venue: "SIAM Journal on Computing, 8(3)"
+year: 1979
+pages: 410-421
+doi: 10.1137/0208032
+open: false
+note: Shows that many counting problems are complete for #P, among them some whose decision problem is easy.

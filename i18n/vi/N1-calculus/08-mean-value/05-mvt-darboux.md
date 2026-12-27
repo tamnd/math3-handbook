@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm không thể có bước nhảy
 source: content/N1-calculus/08-mean-value/05-mvt-darboux.md
-source_hash: "31bd3fd0"
+source_hash: "d44bcba5"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \frac{f(c + h) - f(c)}{h} = f'(\xi_h) . $$
 Cho $\varepsilon > 0$, và lấy $\eta \in (0, \delta)$ sao cho $|f'(x) - L| < \varepsilon$ khi $c < x < c + \eta$. Với $0 < h < \eta$, điểm $\xi_h$ nằm trong $(c, c + \eta)$, nên thương sai khác $L$ ít hơn $\varepsilon$. Vậy thương dần tới $L$ khi $h \to 0^+$.
 :::
 
+::: lean prop:mvt-derivative-limit
+:::
+
 Chẳng hạn, cho $f(x) = x^2$ khi $x \le 1$ và $f(x) = 2x - 1$ khi $x > 1$. Hàm $f$ này liên tục tại 1, và $f'(x)$ dần tới 2 từ cả hai phía. Vậy $f'(1) = 2$, mà không cần tính thương nào. Hai mệnh đề trên cùng nhau cho biết loại gián đoạn mà một đạo hàm có thể có.
 
 ::: corollary cor:mvt-no-jump (Đạo hàm không có bước nhảy)
@@ -41,6 +44,9 @@ Cho $f$ khả vi trên một khoảng mở $I$, và cho $c \in I$. Nếu $f'$ c�
 
 ::: proof
 Theo @prop:mvt-derivative-limit, đạo hàm bên phải của $f$ tại $c$ là $L$. Vì $f$ khả vi tại $c$, đạo hàm bên phải của nó là $f'(c)$. Vậy $L = f'(c)$.
+:::
+
+::: lean cor:mvt-no-jump
 :::
 
 Vậy hàm bậc thang $H$ của Chương 5 không là đạo hàm của bất kỳ hàm nào trên $\mathbb{R}$: nó có một bước nhảy tại 0. Các điểm gián đoạn duy nhất của một đạo hàm là những điểm mà tại đó một giới hạn một phía không tồn tại, như với $k'$ tại 0. Với $k$, Chương 16 cho $k'(x) = 2x \sin(1/x) - \cos(1/x)$ khi $x \ne 0$, và hàm này dao động giữa các giá trị gần $-1$ và $1$ khi $x \to 0$. Theo định lý Darboux, $k'$ nhận mọi giá trị nằm giữa $-1$ và $1$ trên mỗi khoảng $(0, \delta)$.

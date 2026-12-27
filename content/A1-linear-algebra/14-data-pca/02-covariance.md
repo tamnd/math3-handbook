@@ -14,6 +14,9 @@ $$ S = \frac{1}{N - 1}X_c^{\mathsf T}X_c . $$ {#eq:pca-covariance}
 Its entry $(j, k)$ is the covariance $s_{jk}$, and its diagonal entries are the variances $s_1^2, \dots, s_d^2$.
 :::
 
+::: lean def:sample-covariance
+:::
+
 ::: example ex:pca-five-covariance
 For the five points of @ex:pca-five-points,
 $$ X_c^{\mathsf T}X_c = \begin{bmatrix} -3 & -1 & 0 & 1 & 3 \\ -3 & -1 & 0 & 3 & 1 \end{bmatrix}\begin{bmatrix} -3 & -3 \\ -1 & -1 \\ 0 & 0 \\ 1 & 3 \\ 3 & 1 \end{bmatrix} = \begin{bmatrix} 20 & 16 \\ 16 & 20 \end{bmatrix} , \qquad S = \begin{bmatrix} 5 & 4 \\ 4 & 5 \end{bmatrix} . $$

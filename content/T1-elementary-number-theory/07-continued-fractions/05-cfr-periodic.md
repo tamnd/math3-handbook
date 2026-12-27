@@ -8,6 +8,9 @@ The expansions of $\varphi$ and $\sqrt 2$ repeat. This section shows that the re
 A **quadratic irrational** is an irrational real number $x$ with $A x^2 + B x + C = 0$ for some integers $A$, $B$, $C$, not all 0. Equivalently, $x = (P + \sqrt d)/Q$ with integers $P$ and $Q \neq 0$ and an integer $d > 0$ that is not a square. Its conjugate is $x' = (P - \sqrt d)/Q$.
 :::
 
+::: lean def:cfr-quadratic-irrational
+:::
+
 The two forms agree by the quadratic formula. The sums, products and quotients of numbers $r + s\sqrt d$ with rational $r$ and $s$ have the same form, and conjugation respects them. So $(ax + b)/(cx + e)$ is a quadratic irrational for each quadratic irrational $x$ and integers with $ae - bc \neq 0$.
 
 An expansion is a **periodic continued fraction** if there are $m \geq 0$ and $k \geq 1$ with $a_{n+k} = a_n$ for all $n \geq m$. We write $[a_0; \dots, a_{m-1}, \overline{a_m, \dots, a_{m+k-1}}]$, and the least such $k$ is the length of the period. The expansion is purely periodic if $m = 0$. For example $\sqrt 2 = [1; \overline{2}]$ and $\varphi = [\overline{1}]$.

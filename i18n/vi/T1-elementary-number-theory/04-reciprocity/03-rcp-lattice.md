@@ -1,7 +1,7 @@
 ---
 title: Chứng minh bằng điểm nguyên
 source: content/T1-elementary-number-theory/04-reciprocity/03-rcp-lattice.md
-source_hash: "e5d70233"
+source_hash: "ef4f6ab2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$
 
 ::: proof
 Đếm $hk$ điểm nguyên $(x, y)$ của hình chữ nhật $1 \leq x \leq h$, $1 \leq y \leq k$. Không điểm nào nằm trên đường chéo $py = qx$, vì $p \mid qx$ sẽ buộc $p \mid x$, mà $0 < x < p$. Một điểm nằm dưới đường chéo khi $y < qx/p$. Với một $x$ cố định, đó là các $y$ với $1 \leq y \leq \lfloor qx/p \rfloor$, và tất cả đều nằm trong hình chữ nhật, vì $qx/p < q/2$ cho $\lfloor qx/p \rfloor \leq k$. Vậy tổng thứ nhất đếm các điểm dưới đường chéo. Tương tự, với vai trò của $x$ và $y$ đổi cho nhau, tổng thứ hai đếm các điểm trên đường chéo.
+:::
+
+::: lean prop:rcp-lattice-count
 :::
 
 @fig:rcp-lattice-counts cho thấy phép đếm với $p = 5$ và $q = 7$: 3 điểm bên dưới, 3 điểm bên trên, và tổng cộng $2 \cdot 3 = 6$ điểm.

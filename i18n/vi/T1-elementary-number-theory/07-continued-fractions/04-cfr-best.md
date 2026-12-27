@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất
 source: content/T1-elementary-number-theory/07-continued-fractions/04-cfr-best.md
-source_hash: "5504cbf3"
+source_hash: "7ab740fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Thước đo chất lượng là $|qx - p|$, tức sai số nhân với mẫu s�
 
 ::: definition def:cfr-best-approximation (Xấp xỉ tốt nhất)
 Cho $x$ là số thực. Một phân số $p/q$ với $q \geq 1$ là một **xấp xỉ tốt nhất** của $x$ nếu $|q' x - p'| > |qx - p|$ với mọi phân số $p'/q' \neq p/q$ có $1 \leq q' \leq q$.
+:::
+
+::: lean def:cfr-best-approximation
 :::
 
 ::: theorem thm:cfr-best-approximation (Phân số hội tụ là xấp xỉ tốt nhất)
@@ -46,6 +49,9 @@ Cho $x$ là số vô tỉ và $N \geq 1$. Có các số nguyên $p$ và $q$ vớ
 $N + 1$ số $kx - \lfloor kx \rfloor$ với $k = 0, \dots, N$ nằm trong $[0, 1)$. Chia $[0, 1)$ thành $N$ khoảng $[j/N, (j + 1)/N)$. Theo nguyên lý chuồng bồ câu (@cor:card-pigeonhole), có hai trong các số đó, ứng với $k < l$, nằm trong cùng một khoảng. Khi đó $q = l - k$ và $p = \lfloor lx \rfloor - \lfloor kx \rfloor$ cho $|qx - p| < 1/N$, và $|x - p/q| < 1/(qN) \leq 1/q^2$. Vì $x$ vô tỉ, $|qx - p| > 0$. Lấy $N > 1/|qx - p|$ thì được một phân số mới, và cứ thế.
 :::
 
+::: lean prop:cfr-dirichlet
+:::
+
 Các phân số hội tụ cho cùng cận đó theo @thm:cfr-error. Một chiều ngược lại một phần cho phép quyết định một phân số cho trước có là phân số hội tụ hay không.
 
 ::: theorem thm:cfr-legendre-criterion (Tiêu chuẩn Legendre)
@@ -60,10 +66,16 @@ $$
 Điều này cho $1/(2 q q_n) < 1/(2q^2)$, nên $q < q_n$, mâu thuẫn.
 :::
 
+::: lean thm:cfr-legendre-criterion
+:::
+
 Trong hai phân số hội tụ liên tiếp, ít nhất một phân số thỏa mãn $|x - p/q| < 1/(2q^2)$ (@exr:cfr-two-consecutive). Vậy tiêu chuẩn này bắt được vô hạn phân số hội tụ. Hurwitz tìm ra hằng số tốt nhất.
 
 ::: proposition prop:cfr-hurwitz (Định lý Hurwitz)
 Mọi số vô tỉ $x$ có vô hạn phân số $p/q$ với $|x - p/q| < 1/(\sqrt 5\, q^2)$. Với $x = \varphi$, không thể thay hằng số $\sqrt 5$ bằng một hằng số lớn hơn.
+:::
+
+::: lean prop:cfr-hurwitz
 :::
 
 Đây là **định lý Hurwitz**, được Hurwitz chứng minh năm 1891 bằng các phân số Farey [@hurwitz1891]. Một chứng minh cho thấy trong mỗi ba phân số hội tụ liên tiếp có một phân số thỏa mãn cận này (@exr:cfr-hurwitz-proof). Với $\varphi$, các phân số hội tụ là $F_{n+2}/F_{n+1}$, và $F_{n+1}^2 |\varphi - F_{n+2}/F_{n+1}| \to 1/\sqrt 5$, nên không có hằng số lớn hơn nào dùng được.

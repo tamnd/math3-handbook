@@ -54,10 +54,10 @@ ys[:, 0] += -1.2 - ys[M, 0]        # turn the surface so that the middle of the 
 ALT = ("(a) A vase-like surface, narrow below the middle and widest above it, with a curve winding from bottom to "
        "top; at a dot on it, an arrow along the parallel marks theta. (b) Against s: r waves between about 0.65 and "
        "1.35, cos theta between about 0.33 and 0.65, and r cos theta is flat near 0.44.")
-VIEW = {"view": (-65, 12), "alt": ALT}
+VIEW = {"view": (-65, 12)}
 
 
-@figure("g3-geo-clairaut", size=(FULL, 2.6), panels=2, ratios=(0.75, 1.4), share=False, **VIEW)
+@figure("g3-geo-clairaut", size=(FULL, 2.6), panels=2, ratios=(0.75, 1.4), share=False, alt=ALT, **VIEW)
 def clairaut(a, b):
     s = Scene(a)
     s.surface(grid(X, 0, 2 * math.pi, -2, 2, 36, 16), color="light", edge="muted", width=0.03, k=(0.15, 0.7))

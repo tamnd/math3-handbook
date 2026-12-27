@@ -1,7 +1,7 @@
 ---
 title: Số dấu phẩy động
 source: content/N1-calculus/13-numerical/01-num-floating.md
-source_hash: "9a189898"
+source_hash: "04600d5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một chương trình Go lưu một số thực trong kiểu `float64`, đó là
 
 ::: definition def:num-float (Số dấu phẩy động)
 Một **số dấu phẩy động** của `float64` là $0$ hoặc một số $x = \pm m \cdot 2^{e}$ với các số nguyên $m$ và $e$, trong đó $2^{52} \le m < 2^{53}$ và $-1074 \le e \le 971$. Số nguyên $m$ có 53 chữ số nhị phân; đó là các chữ số có nghĩa của $x$.
+:::
+
+::: lean def:num-float
 :::
 
 Mỗi lũy thừa của 2 là một số dấu phẩy động, và $3$ cũng vậy. Số $0.1$ thì không: khai triển nhị phân $0.000110011001100\ldots$ của nó không dừng, còn $m \cdot 2^e$ với các số nguyên $m$ và $e$ luôn có khai triển hữu hạn. Số dấu phẩy động lớn nhất là $(2^{53} - 1) \cdot 2^{971} \approx 1.8 \cdot 10^{308}$, và số dương nhỏ nhất trong định nghĩa là $2^{52} \cdot 2^{-1074} = 2^{-1022}$. Định dạng này còn có các số nhỏ hơn với ít chữ số hơn, hai giá trị vô cùng và giá trị NaN (“not a number”, không phải một số), mà chương này không cần đến.

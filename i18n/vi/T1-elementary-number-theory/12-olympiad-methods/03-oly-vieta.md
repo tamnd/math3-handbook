@@ -1,7 +1,7 @@
 ---
 title: Bước nhảy Vi-ét
 source: content/T1-elementary-number-theory/12-olympiad-methods/03-oly-vieta.md
-source_hash: "4eabb34e"
+source_hash: "91f55dd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$
 x' = B(y) - x, \qquad \text{and} \qquad x' = C(y)/x \ \text{ if } x \neq 0 ,
 $$
 là nghiệm còn lại, và $(x', y)$ lại là một nghiệm nguyên. Bước đi từ $(x, y)$ tới $(x', y)$, hay cùng bước đó theo $y$, là một bước nhảy Vi-ét. Một phép xuống thang (@prop:dio-descent) dùng các bước nhảy như vậy được gọi là phương pháp **bước nhảy Vi-ét**.
+:::
+
+::: lean def:oly-vieta-jump
 :::
 
 Dạng thứ nhất của $x'$ cho thấy nó là một số nguyên. Dạng thứ hai chặn độ lớn và dấu của nó. Sau đây là bài toán ở phần mở đầu.

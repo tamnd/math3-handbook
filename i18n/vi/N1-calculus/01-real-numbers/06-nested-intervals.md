@@ -1,7 +1,7 @@
 ---
 title: Khoảng và các khoảng lồng nhau
 source: content/N1-calculus/01-real-numbers/06-nested-intervals.md
-source_hash: "9b7cfcd5"
+source_hash: "0481366a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \begin{gathered} [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < 
 Khoảng thứ nhất là khoảng đóng, khoảng thứ hai là khoảng mở, và độ dài của mỗi khoảng là $b - a$. Các khoảng không bị chặn là các tia
 $$ [a, \infty) = \{ x : x \ge a \}, \quad (a, \infty) = \{ x : x > a \}, \quad (-\infty, b] = \{ x : x \le b \}, \quad (-\infty, b) = \{ x : x < b \}, $$
 và $(-\infty, \infty) = \mathbb{R}$.
+:::
+
+::: lean def:reals-interval
 :::
 
 Ký hiệu $\infty$ không phải là một số thực. Trong $[a, \infty)$, nó chỉ nói rằng tập không có đầu mút phải. Dấu ngoặc vuông nói rằng đầu mút thuộc tập, còn dấu ngoặc tròn nói rằng nó không thuộc tập. Theo @eq:reals-abs-interval, khoảng mở $(c - r, c + r)$ là tập các $x$ với $\lvert x - c \rvert < r$, và khoảng đóng $[c - r, c + r]$ là tập các $x$ với $\lvert x - c \rvert \le r$.
