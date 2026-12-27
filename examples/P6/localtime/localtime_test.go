@@ -14,12 +14,15 @@ func near(t *testing.T, what string, got, want, tol float64) {
 
 // The seeds of the worked examples of Chapter 9 and of its figures.
 const (
-	pathSeed    = 2110 // ex:ltim-one-path, fig:ltim-occupation, fig:ltim-tanaka, fig:ltim-density, fig:ltim-surface
+	pathSeed    = 2110 // ex:ltim-one-path and the figures occupation, tanaka, density, surface and levy
 	computeSeed = 91   // exr:ltim-compute
 	probSeed    = 92   // ex:ltim-levy-probability
 	mapSeed     = 93   // the random input of the map of Skorokhod
-	raySeed     = 96   // the means of the theorem of Ray and Knight in Section 9.8
+	raySeed     = 96   // the means of the theorem of Ray and Knight in Section 9.8 and fig:ltim-ray-knight
 )
+
+// The figure programs in figs/P6 also use the seed 94 (fig:ltim-skorokhod, 2^12 steps), the seed 102
+// (fig:ltim-tanaka-sde, 2^14 steps) and the seed 97 (the single profile of fig:ltim-ray-knight, n = 100).
 
 // steps is the number of steps of the paths on [0, 1].
 const steps = 1 << 16

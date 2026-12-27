@@ -1495,6 +1495,8 @@ symbols:
         meaning: 'the rate of return of the stock'
       - scope: P6/11-black-scholes
         meaning: 'the rate of return of the stock'
+      - scope: P6/09-local-time
+        meaning: 'the second derivative f'''' of a convex function f, a measure on R'
       - scope: F9/11-descriptive-determinacy
         meaning: 'the coin measure on the Cantor space 2^\omega, which gives the set [s] the value 2^{-len(s)}'
       - scope: F14/04-hopf-algebras
@@ -17835,6 +17837,9 @@ symbols:
     meaning: 'the local time at the level a up to the time t of a continuous semimartingale'
     volume: P6
     concept: local-time
+  - latex: 'L^{\varepsilon}_t'
+    meaning: 'the time that a Brownian motion spends in the band (-\varepsilon, \varepsilon) up to the time t, divided by 2\varepsilon'
+    volume: P6
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
