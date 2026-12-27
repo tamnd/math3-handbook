@@ -83,7 +83,7 @@ The proof of @eq:wsol-conditional uses only that $u_f$ is a bounded solution of 
 :::
 
 ::: solution exr:wsol-indicator-family
-For $t \le s$, $X_t = 0$ and the integrand $\mathbf{1}_{\{0 \ne 0\}}$ is $0$. For $t > s$, $\int_s^t \mathbf{1}_{\{X_r \ne 0\}} \, dB_r = (B_t - B_s) - \int_s^t \mathbf{1}_{\{B_r - B_s = 0\}} \, dB_r$, and the last integral is $0$ by the argument of @ex:wsol-indicator. So $X$ solves the equation. $X_1 = B_1 - B_{1 \wedge s}$ has the law $N(0, (1 - s)^+)$. Different $s$ give different laws, so there are infinitely many.
+For $t \le s$, $X_t = 0$ and the integrand $\mathbf{1}_{\{0 \ne 0\}}$ is $0$. For $t > s$, $\int_s^t \mathbf{1}_{\{X_r \ne 0\}} \, dB_r = (B_t - B_s) - \int_s^t \mathbf{1}_{\{B_r - B_s = 0\}} \, dB_r$, and the last integral is $0$ by the argument of @ex:wsol-indicator. So $X$ solves the equation. $X_1 = B_1 - B_{1 \wedge s}$ has the law $N(0, (1 - s)^+)$. Different $s \in [0, 1]$ give different laws, so there are infinitely many.
 :::
 
 ::: solution exr:wsol-gbm-markov
