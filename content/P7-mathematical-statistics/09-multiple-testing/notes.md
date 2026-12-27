@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Marcus, Peritz and K. R. Gabriel published the closure principle in 1976 [@marcus1976], and Holm his procedure in 1979 [@holm1979]. Benjamini and Yekutieli report that Seeger proved the equality of Simes already in 1968 [@benjaminiyekutieli2001]; Simes published it in 1986 [@simes1986]. In 1988 Hochberg and Hommel published rules for the single hypotheses that reject more than Holm's [@hochberg1988; @hommel1988]. Sarkar proved the inequality for a class of positively dependent variables [@sarkar1998]. Simes also mentioned the step-up rule with the numbers $\frac{q k}{m}$, as a way to explore data. Benjamini and Hochberg showed in 1995 that it controls the false discovery rate [@benjaminihochberg1995].
+Marcus, Peritz and K. R. Gabriel published the closure principle in 1976 [@marcus1976], and Holm his procedure in 1979 [@holm1979]. Benjamini and Yekutieli report that Seeger proved the equality of Simes already in 1968 [@benjaminiyekutieli2001]; Simes published it in 1986 [@simes1986]. In 1988 Hochberg and Hommel published rules for the single hypotheses that reject more than Holm's [@hochberg1988; @hommel1988]. Sarkar proved the inequality for a class of positively dependent variables [@sarkar1998]. Simes also mentioned the step-up rule with the numbers $\frac{q k}{m}$, as a way to explore data. Benjamini and Hochberg showed in 1995 that it controls the false discovery rate [@benjaminihochberg1995]. For tests on two sides Reiner-Benaim gave upper bounds of the rate in 2007 [@reinerbenaim2007].
 
 ## Where it goes
 

@@ -172,3 +172,44 @@ func TestFactor(t *testing.T) {
 	near(t, "rate for 1000 tests", mean, 0.0100, 5e-5)
 	near(t, "standard error", se, 0.0003, 5e-5)
 }
+
+// between returns P(a < X1, X2 <= b) for standard normal variables with the
+// correlation r, by the midpoint rule.
+func between(a, b, r float64) float64 {
+	const n = 4000
+	h, d, sum := (b-a)/n, math.Sqrt(1-r*r), 0.0
+	for i := 0; i < n; i++ {
+		x := a + (float64(i)+0.5)*h
+		sum += h * math.Exp(-x*x/2) / math.Sqrt(2*math.Pi) * (Tail((a-r*x)/d) - Tail((b-r*x)/d))
+	}
+	return sum
+}
+
+func TestSolutions(t *testing.T) {
+	near(t, "tests for one half", math.Log(0.5)/math.Log(0.95), 13.51, 5e-3)
+	near(t, "tests for 0.9", math.Log(0.1)/math.Log(0.95), 44.89, 5e-3)
+	near(t, "level of one of 100 tests", 1-math.Pow(0.95, 0.01), 0.000513, 5e-7)
+	six := []float64{0.002, 0.011, 0.012, 0.021, 0.030, 0.6}
+	for j, want := range []int{1, 3, 5, 1} {
+		if got := Count(five(0.05)[j](six)); got != want {
+			t.Errorf("six p-values, rule %d: %d results, want %d", j, got, want)
+		}
+	}
+	if got := Count(Holm(six, 0.05)); got != 1 {
+		t.Errorf("six p-values, Holm: %d results, want 1", got)
+	}
+	a := math.Sqrt(2 * math.Log(1e6))
+	near(t, "size of the effect", a, 5.257, 5e-4)
+	near(t, "variables above it", 1e6*Tail(a), 0.073, 5e-4)
+	near(t, "the largest, usual interval", math.Pow(0.975, 20)-math.Pow(0.025, 20), 0.603, 5e-4)
+	near(t, "half width for one of twenty", Cut(0.00125), 3.023, 5e-4)
+	near(t, "the largest, wide interval", math.Pow(0.99875, 20), 0.975, 5e-4)
+	near(t, "both far", between(Cut(0.025), 9, -0.5), 0.0000046, 5e-8)
+	near(t, "both between", between(Cut(0.05), Cut(0.025), -0.5), 0.0000302, 5e-8)
+	z := Root(func(z float64) float64 { return TwoGroups{0.95, 3}.TailRate(z) - 0.0475 }, 0, 6)
+	near(t, "cut of the best rule", z, 3.011, 5e-4)
+	near(t, "its share t*", Tail(z), 0.0013, 5e-5)
+	near(t, "its true results", 9500*Tail(z), 12.4, 0.05)
+	near(t, "all its results", 9500*Tail(z)+500*Tail(z-3), 260, 0.5)
+	near(t, "power of the sum of squares", Tail(Cut(0.05)-3/math.Sqrt2), 0.683, 5e-4)
+}

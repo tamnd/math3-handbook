@@ -1093,6 +1093,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: P7/09-multiple-testing
+        meaning: 'the number of the rejected hypotheses'
       - scope: C3/13-preconditioning
         meaning: 'the remainder $L U - A$ of an incomplete factorization'
       - meaning: the resolvent cubic of a quartic
@@ -4041,6 +4043,8 @@ symbols:
     concept: correlation
     volume: P1
     local:
+      - scope: P7/09-multiple-testing
+        meaning: 'the detection boundary for few weak effects, as \rho(\beta)'
       - scope: P7/04-optimal-tests
         meaning: 'the affinity of two laws, the integral of \sqrt{pq} for their densities p and q, as \rho(P, Q)'
       - scope: P7/02-decision-theory
@@ -4365,6 +4369,9 @@ symbols:
     concept: arc-length
     volume: N2
     local:
+      - scope: P7/09-multiple-testing
+        meaning: 'the local false discovery rate, the chance that a hypothesis is true, given its statistic, as \ell(t)'
+        concept: local-false-discovery-rate
       - scope: P5/02-divergence-information
         meaning: 'the logarithm of the quotient of the chances of the word x^n under the laws p and q, as \ell(x^n)'
       - scope: D3/09-directed-graphs
@@ -7197,6 +7204,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: P7/09-multiple-testing
+        meaning: 'the tail rate, the chance that a hypothesis is true if its statistic is at least z, as Q(z)'
       - scope: P5/04-equipartition
         meaning: 'the chance that a standard normal variable exceeds t, as Q(t)'
       - scope: P4/04-mixing-first-look
@@ -11190,6 +11199,8 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P7/09-multiple-testing
+        meaning: 'the number of the true hypotheses that a rule rejects'
       - scope: P5/10-gaussian-channel
         meaning: 'the number in the strong converse of the Gaussian channel; nV bounds the variance of the whole sum'
         concept: gaussian-channel
@@ -11776,6 +11787,8 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
+      - scope: P7/09-multiple-testing
+        meaning: 'the level of a false discovery rate or of a false coverage rate'
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
@@ -18885,6 +18898,28 @@ symbols:
   - latex: 'Q_n^S'
     meaning: 'the score statistic of a hypothesis with r conditions'
     concept: score-test
+    volume: P7
+  # P7 Mathematical Statistics, Chapter 9
+  - latex: 'I_0'
+    meaning: 'the set of the indices of the true hypotheses'
+    volume: P7
+  - latex: 'm_0'
+    meaning: 'the number of the true hypotheses among m'
+    volume: P7
+  - latex: 'p_{(.)}'
+    meaning: 'the k-th smallest of m p-values, as p_{(k)}'
+    volume: P7
+  - latex: 's_m'
+    meaning: 'the sum 1 + 1/2 + ... + 1/m in rules for any dependence'
+    concept: benjamini-yekutieli-procedure
+    volume: P7
+  - latex: '\hat\pi'
+    meaning: 'the estimate of the share of true hypotheses from the p-values above a number \lambda'
+    concept: storey-procedure
+    volume: P7
+  - latex: '\mathrm{HC}^*'
+    meaning: 'the statistic of higher criticism'
+    concept: higher-criticism
     volume: P7
   # N24 Integral Equations, Chapter 4
   - latex: 'J^\beta'
