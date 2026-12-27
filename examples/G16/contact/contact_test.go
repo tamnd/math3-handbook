@@ -102,3 +102,23 @@ func TestClosed(t *testing.T) {
 		near(t, "period", a, want[i], 5e-6)
 	}
 }
+
+// TestClosedOrder halves eps. The difference from the first order must fall to about a quarter.
+func TestClosedOrder(t *testing.T) {
+	diff := func(eps float64, i int, m float64) float64 {
+		h, x := Quartic(eps)
+		w, T, worst := Closed(h, x, starts()[i], 1)
+		if worst > 1e-10 {
+			t.Errorf("eps %g, orbit %d: the error is %g", eps, i, worst)
+		}
+		return Area(x, w, T) - (1 - eps*m)
+	}
+	for _, c := range []struct {
+		i int
+		m float64
+	}{{2, 3.0 / 32}, {4, 1.0 / 32}} {
+		a, b := diff(0.1, c.i, c.m), diff(0.05, c.i, c.m)
+		t.Logf("orbit %d: %.4g and %.4g, quotient %.3f", c.i, a, b, a/b)
+		near(t, "quotient", a/b, 4, 0.1)
+	}
+}
