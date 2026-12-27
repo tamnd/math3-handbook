@@ -18,7 +18,7 @@ Chapter 9 proved that a weak theory gives fast programs. The planned volume D24 
 
 ## F8 Model Theory
 
-This book looked at theories from the side of their derivations. The planned volume F8 Model Theory looks from the side of their models. It asks which sets a formula can define, and how many models of a given size a theory has. Its milestone is Morley's theorem: a countable theory with exactly one model of some uncountable size has exactly one model of each uncountable size. The proof of the theorem of Parikh in Section 9.2 is a first example of its tools.
+This book looked at theories from the side of their derivations. F8 Model Theory looks from the side of their models. It asks which sets a formula can define, and how many models of a given size a theory has. Its milestone is Morley's theorem: a countable theory with exactly one model of some uncountable size has exactly one model of each uncountable size. The proof of the theorem of Parikh in Section 9.2 is a first example of its tools.
 
 ## F9 Forcing
 
