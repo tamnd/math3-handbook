@@ -15711,3 +15711,73 @@
   home: N24/05-boundary-integral-equations/08-layr-neumann-poincare
   prerequisites: [neumann-poincare-operator, single-layer-potential, inner-product]
   mathlib: none
+- id: hartogs-figure
+  term:
+    en: Hartogs figure
+    vi: hình Hartogs
+  forms:
+    en: [Hartogs figures]
+    vi: [các hình Hartogs]
+  home: N15/02-hartogs-extension/02-hart-figure
+  prerequisites: [polydisc]
+  mathlib: none
+- id: reinhardt-domain
+  term:
+    en: Reinhardt domain
+    vi: miền Reinhardt
+  forms:
+    en: [Reinhardt domains]
+    vi: [các miền Reinhardt]
+  home: N15/02-hartogs-extension/03-hart-reinhardt
+  prerequisites: [polydisc]
+  mathlib: none
+- id: logarithmically-convex-domain
+  term:
+    en: logarithmically convex Reinhardt domain
+    vi: miền Reinhardt lồi lôgarit
+  forms:
+    en: [logarithmically convex Reinhardt domains, logarithmically convex]
+    vi: [lồi lôgarit]
+  home: N15/02-hartogs-extension/03-hart-reinhardt
+  prerequisites: [reinhardt-domain]
+  mathlib: none
+- id: cauchy-pompeiu-formula
+  term:
+    en: Cauchy-Pompeiu formula
+    vi: công thức Cauchy-Pompeiu
+  forms:
+    en: [formula of Cauchy and Pompeiu]
+    vi: [công thức Cauchy và Pompeiu]
+  home: N15/02-hartogs-extension/04-hart-pompeiu
+  prerequisites: [dbar-equation]
+  mathlib: none
+- id: cauchy-transform-plane
+  term:
+    en: Cauchy transform of a function on the plane
+    vi: biến đổi Cauchy của hàm trên mặt phẳng
+  forms:
+    en: [Cauchy transform, Cauchy transforms]
+    vi: [biến đổi Cauchy]
+  home: N15/02-hartogs-extension/04-hart-pompeiu
+  prerequisites: [cauchy-pompeiu-formula]
+  mathlib: none
+- id: hartogs-extension-theorem
+  term:
+    en: "Hartogs' extension theorem"
+    vi: định lý thác triển Hartogs
+  forms:
+    en: ["Hartogs' theorem on compact holes"]
+    vi: [định lý Hartogs về lỗ compact]
+  home: N15/02-hartogs-extension/06-hart-extension
+  prerequisites: [holomorphic-function-several, dbar-equation]
+  mathlib: none
+- id: dolbeault-grothendieck-lemma
+  term:
+    en: Dolbeault-Grothendieck lemma
+    vi: bổ đề Dolbeault-Grothendieck
+  forms:
+    en: [lemma of Dolbeault and Grothendieck]
+    vi: [bổ đề của Dolbeault và Grothendieck]
+  home: N15/02-hartogs-extension/08-hart-dolbeault
+  prerequisites: [form-of-type-pq, dbar-equation, cauchy-transform-plane]
+  mathlib: none

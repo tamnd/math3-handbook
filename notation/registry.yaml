@@ -1207,6 +1207,8 @@ symbols:
         meaning: 'the Hessian matrix of the exponent at its minimum'
       - scope: P6/07-girsanov
         meaning: 'the Cameron-Martin space of absolutely continuous h with h(0) = 0 and h'' in L^2[0, 1]'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the Hartogs figure, the points (z, w) of the bidisc with \lvert z \rvert < a or \lvert w \rvert > b, and its general form'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1804,6 +1806,8 @@ symbols:
         meaning: 'the size of a set or of a structure; for a language \mathcal{L}, the number of its formulas, at least \aleph_0'
       - scope: F13/04-gentzen
         meaning: 'the place of a number n in a well-founded relation, an ordinal, as |n|'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the set of all points (\lvert z_1 \rvert, \ldots, \lvert z_n \rvert) with z in a Reinhardt domain \Omega, as \lvert \Omega \rvert; with a star, \lvert \Omega \rvert^*, only the points without a coordinate 0'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1936,6 +1940,8 @@ symbols:
         meaning: 'the inverse of the exponential map near the identity element, and the matching power series'
       - scope: T5/04-complete-dvrs
         meaning: the p-adic logarithm of a principal unit u of a complete field, the sum of its series, as log u
+      - scope: N15/02-hartogs-extension
+        meaning: 'the natural logarithm; for a Reinhardt domain \Omega the set of the points (\log \lvert z_1 \rvert, \ldots, \log \lvert z_n \rvert) with z in \Omega and all z_j not 0, as \log \lvert \Omega \rvert'
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -3785,6 +3791,8 @@ symbols:
         meaning: 'the Chebyshev polynomial with T_n(\cos \psi) = \cos n\psi, as T_n'
       - scope: F8/04-quantifier-elimination
         meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the torus with the center 0 and the radii \rho_j > 0, as T_\rho'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -8420,6 +8428,8 @@ symbols:
         meaning: the transforms of h and g, divided by the root of 2, as m_0 and m_1
       - scope: G12/11-noncompact-groups
         meaning: the multiplicity m_α of a restricted root α, the dimension of its root space
+      - scope: N15/02-hartogs-extension
+        meaning: 'the moment of a function f with compact support in the plane, the integral of \zeta^j f, as m_j'
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -9756,6 +9766,8 @@ symbols:
       - scope: F8/01-structures-theories
         meaning: 'the new constant that names the element a, as c_a'
         concept: constant-symbol
+      - scope: N15/02-hartogs-extension
+        meaning: 'the Laurent coefficient of a function on a Reinhardt domain for \nu \in \mathbb{Z}^n, as c_\nu'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -10571,6 +10583,8 @@ symbols:
         meaning: the completion of a field K with an absolute value, as \hat K
       - scope: N16/07-spectral-theory
         meaning: 'the Fourier coefficient of a measure \sigma on the circle, the integral of e^{2\pi inx} d\sigma, as \hat\sigma(n)'
+      - scope: N15/02-hartogs-extension
+        meaning: 'the least complete, logarithmically convex Reinhardt domain that contains \Omega, as \hat\Omega'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega

@@ -38,9 +38,9 @@ From Chapter 1 we use:
 
 N5 gives the theory for one variable:
 
-- Cauchy's formulas: @prop:cint-green with the orientation of @thm:green-general, @thm:cif-integral-formula, @prop:cif-integral-holomorphic, @prop:cif-mean-value, @prop:cif-trapezoid-error;
+- Cauchy's formulas: @prop:cint-green, @thm:cif-integral-formula, @prop:cif-integral-holomorphic, @prop:cif-mean-value, @prop:cif-trapezoid-error;
 - zeros and singular points: @prop:cif-zeros-isolated, @thm:cif-identity, @thm:laur-laurent, @prop:laur-uniqueness, @thm:laur-riemann-removable, @thm:argp-argument-principle.
 
-From G4 we use smooth cut-off functions, @prop:pou-cutoff. From N3 we use @cor:mcont-nearest-point and @thm:baire-category. From N6 we use @thm:mct-dominated, @thm:mct-parameter-continuity, @thm:mct-parameter-derivative, @thm:fub-fubini, @thm:cvar-polar and @prop:cvar-power-integrable.
+From N2 we use the orientation of a boundary, @thm:green-general. From G4 we use smooth cut-off functions, @prop:pou-cutoff. From N3 we use @cor:mcont-nearest-point and @thm:baire-category. From N6 we use @thm:mct-dominated, @thm:mct-parameter-continuity, @thm:mct-parameter-derivative, @thm:fub-fubini, @thm:cvar-polar and @prop:cvar-power-integrable.
 
 As before, a *domain* is an open set that is connected and not empty, and $D(a, r)$ and $C(a, r)$ are the disc and the circle in the plane. For $z \in \mathbb{C}^n$ with $n \ge 2$ we often write $z = (z', w)$ with $z' \in \mathbb{C}^{n-1}$. The programs are in `examples/N15/hartogs/`.
