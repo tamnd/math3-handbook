@@ -392,6 +392,9 @@ symbols:
       - scope: N23/12-best-uniform-approximation
         meaning: 'the distance from f to the polynomials of degree at most n, as E_n(f)'
         concept: best-uniform-approximation
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the distance from f to the polynomials of degree at most n on [-1, 1], as E_n(f), or on a circle to the trigonometric polynomials, as E_n^*(f)'
+        concept: best-uniform-approximation
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -2311,6 +2314,9 @@ symbols:
         meaning: 'the empirical distribution function of n points on [0, 1]'
       - scope: N16/12-amenable-groups
         meaning: 'the sets of a Følner sequence, finite subsets of a group with small borders'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the Fejér kernel of order n'
+        concept: fejer-kernel
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -5645,6 +5651,8 @@ symbols:
         concept: regularizer
       - scope: N24/08-riemann-hilbert
         meaning: 'the set of the ends of an arc at which a solution must be almost bounded'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the kernel (\pi - t)/2 on (0, 2\pi)'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -5882,6 +5890,9 @@ symbols:
         meaning: 'the exponent of the linear form with the coefficients alpha_1, ..., alpha_n, as omega(alpha)'
       - scope: F14
         meaning: 'the value of a 3-cocycle \omega of a group, a nonzero element of K, as \omega(a, b, c)'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the modulus of continuity of a function f, as \omega(f, \delta)'
+        concept: modulus-of-continuity
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -7244,6 +7255,9 @@ symbols:
         meaning: 'the curvature form of a connection form \alpha, the 2-form on the base whose pullback is d\alpha'
       - scope: G16/10-non-squeezing
         meaning: 'the lower bound \pi^2/(4C) of the action \Phi on \Gamma_N'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the constant of Bernstein, the limit of n E_n(|x|)'
+        concept: bernstein-constant
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -12580,6 +12594,8 @@ symbols:
         meaning: the position of a random walk after k steps
       - scope: P4/13-donsker
         meaning: 'a random walk with i.i.d. steps'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'a best approximation of degree at most 2^k by trigonometric polynomials'
   - latex: '\widetilde{W}_n'
     meaning: the polygon of the rescaled simple random walk on [0, 1]
     volume: P3
@@ -13758,6 +13774,9 @@ symbols:
     local:
       - scope: N23/08-orthogonal-polynomials
         meaning: 'the weights of the Gauss rule of a measure'
+      - scope: N23/13-jackson-and-bernstein
+        meaning: 'the weights in the formula of M. Riesz for the derivative of a trigonometric polynomial'
+        concept: riesz-interpolation-formula
   - latex: '\tilde P'
     meaning: the product chain of two copies of P
     volume: P4
@@ -20383,6 +20402,13 @@ symbols:
   - latex: 'I^\alpha f'
     meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
     concept: fractional-integral
+    volume: N23
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 13
+  - latex: 'f_h'
+    meaning: 'the Steklov mean of f, the mean of f over the interval of length h with the center x'
+    volume: N23
+  - latex: 'D_\rho'
+    meaning: 'the inside of the ellipse with the foci -1 and 1 and the sum \rho of the half axes'
     volume: N23
   # N24 Integral Equations, Chapter 9
   - latex: '\mathcal{W}_{.}'
