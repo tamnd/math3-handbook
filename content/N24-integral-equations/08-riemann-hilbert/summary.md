@@ -18,15 +18,16 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\Gamma$, $D$ | a closed curve of class $C^2$ with its inside $D$ on the left; in @sec:rhpr-arcs $\Gamma$ is an arc | @sec:rhpr-opening |
-| $G$, $g$ | the coefficient and the right side in $\Phi^+ = G\Phi^- + g$ | @sec:rhpr-opening |
+| $G$ | the coefficient in $\Phi^+ = G\Phi^- + g$ | @sec:rhpr-opening |
+| $g$ | the right side in $\Phi^+ = G\Phi^- + g$ | @sec:rhpr-opening |
 | $\kappa$, $\operatorname{wind} G$ | the index of the coefficient | @sec:rhpr-index |
-| $X$, $X^+$, $X^-$ | the canonical solution and its limits on $\Gamma$ | @sec:rhpr-homogeneous |
+| $X$ | the canonical solution, with the limits $X^+$ and $X^-$ on $\Gamma$ | @sec:rhpr-homogeneous |
 | $\Omega$ | the Cauchy integral of $\log(t^{-\kappa}G)$ | @sec:rhpr-homogeneous |
 | $\Psi$, $\mu_m$ | the Cauchy integral of $\frac{g}{X^+}$ and the moments $\int_\Gamma \frac{g}{X^+} \tau^m \, d\tau$ | @sec:rhpr-nonhomogeneous |
 | $Z$ | the function $(a + b)X^+ = (a - b)X^-$ | @sec:rhpr-dominant |
 | $B$ | the set of the ends of an arc at which $\Phi$ is almost bounded | @sec:rhpr-arcs |
 | $\gamma_a$, $\gamma_b$ | the exponents of the canonical solution at the ends of an arc | @sec:rhpr-arcs |
 | $\lambda$ | the direction in Hilbert's problem | @sec:rhpr-hilbert |
-| $Hw$ | the holomorphic function in the disc with the real part $w$ on the circle and $\operatorname{Im}(Hw)(0) = 0$ | @sec:rhpr-hilbert |
+| $H$ | the operator of Schwarz: $Hw$ is the holomorphic function in the disc with the real part $w$ on the circle and $\operatorname{Im}(Hw)(0) = 0$ | @sec:rhpr-hilbert |
 | $\kappa_1, \ldots, \kappa_N$ | the partial indices of a matrix $G$ | @sec:rhpr-matrix |
 | $\Delta$, $\delta$ | the matrix $G - I$ and the largest value of its norm | @sec:rhpr-small-norm |

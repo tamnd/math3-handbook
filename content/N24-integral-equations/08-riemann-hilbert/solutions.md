@@ -199,6 +199,7 @@ This coefficient has the index $-1$ and $X^+ = 1$. By part 4 of @thm:rhpr-nonhom
 Suppose that one of them is positive. By @prop:rhpr-partial-indices with $m = -1$ there is a solution $\Phi \ne 0$ of $\Phi^+ = G\Phi^-$ with $\Phi(\infty) = 0$, a column of $N$ functions that are continuous up to the circle. The power series inside gives $\Phi^+$ the Fourier coefficients with $n \ge 0$ only. The series outside gives $\Phi^-$ those with $n < 0$ only, because $\Phi(\infty) = 0$. So $\Phi^+$ and $\Phi^-$ are orthogonal in the space $L^2$ of columns, and
 $$ \|\Phi^+\|^2 + \|\Phi^-\|^2 = \|\Phi^+ - \Phi^-\|^2 = \|\Delta\Phi^-\|^2 \le \delta^2 \|\Phi^-\|^2 . $$
 Since $\delta < 1$, this gives $\Phi^- = 0$, then $\Phi^+ = G\Phi^- = 0$. So $\Phi = 0$, a contradiction. Therefore all partial indices are at most 0. Their sum is 0, so all are 0.
+
 2. By part 1 the factorization is $G = X^+ X^-$. Let
 $$ \Phi^+ = X^+ \, X^-(\infty) , \qquad \Phi^- = (X^-)^{-1} \, X^-(\infty) . $$
 Then $G\Phi^- = X^+ X^-(\infty) = \Phi^+$. The entries extend to the inside and to the outside as holomorphic functions that are Hölder continuous up to the circle, because $\det X^-$ has no zeros. At $\infty$ the value is $I$. So this is a solution in the sense of $L^2$. By part 1 of @thm:rhpr-small-norm there is only one.

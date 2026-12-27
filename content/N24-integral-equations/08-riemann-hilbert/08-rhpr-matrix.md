@@ -61,6 +61,8 @@ In both cases there are two constants. But for $\varepsilon \ne 0$ only $u = 0$ 
 They agree with @eq:rhpr-count for $\kappa_j = 1, -1$ and for $\kappa_j = 0, 0$.
 :::
 
+The jump is shown in @fig:rhpr-partial. Its right side shows the price for a small $\varepsilon \ne 0$: one factor is large.
+
 ::: figure fig:rhpr-partial {fig=n24-rhpr-partial width=0.95}
 Left: the partial indices of the matrix @eq:rhpr-triangular against $\varepsilon$. They are 1 and $-1$ for $\varepsilon = 0$ and 0 for all other values. Right: the largest absolute value of an entry of the factor $X^-$ in @eq:rhpr-triangular-factors on the circle. It is $\frac{1}{|\varepsilon|}$ for $|\varepsilon| \le 1$.
 :::
@@ -71,7 +73,7 @@ The example has a consequence for equations and programs. Consider the problem $
 
 Let $w > 0$ be a Hölder continuous weight on $\mathbb{R}$ that decreases faster than each power of $\frac{1}{|x|}$, for example $e^{-x^2}$, and let $n \ge 1$. Look for a $2 \times 2$ matrix $Y(z)$, holomorphic off $\mathbb{R}$ and continuous up to $\mathbb{R}$ from both sides, with
 $$ Y^+(x) = Y^-(x) \begin{pmatrix} 1 & w(x) \\ 0 & 1 \end{pmatrix} , \qquad Y(z) \begin{pmatrix} z^{-n} & 0 \\ 0 & z^n \end{pmatrix} \to I \quad (z \to \infty) . $$ {#eq:rhpr-fik}
-Here the plus side is the upper half-plane. The matrix of the jump stands on the right, so the rows of $Y$ are separate problems. Athanassios Fokas, Alexander Its and Alexander Kitaev found that this problem has exactly one solution, and that $Y_{11}$ is the polynomial $\pi_n(x) = x^n + \dots$ that is orthogonal to all polynomials of smaller degree with the weight $w$ [@fokas1992].
+Here the plus side is the upper half-plane. The matrix of the jump stands on the right, so the rows of $Y$ are separate problems. Athanassios Fokas, Alexander Its and Alexander Kitaev found that this problem has exactly one solution. The entry $Y_{11}$ is the polynomial $\pi_n(x) = x^n + \dots$ that is orthogonal to all polynomials of smaller degree with the weight $w$ [@fokas1992].
 
 We state this without a full proof, but we can see where the orthogonality comes from. The first row says that $Y_{11}$ has no jump. It is an entire function with $Y_{11} \sim z^n$, so it is a polynomial $\pi_n$. Then $Y_{12}^+ - Y_{12}^- = \pi_n w$, so
 $$ Y_{12}(z) = \frac{1}{2\pi i} \int_{-\infty}^\infty \frac{\pi_n(x) \, w(x)}{x - z} \, dx . $$

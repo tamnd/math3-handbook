@@ -13327,6 +13327,9 @@ symbols:
         meaning: the high-pass filter of the wavelet
       - scope: G9/01-sard-theorem
         meaning: 'the function of class C^1 with g(C) = K and g'' = 0 on C'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the right side of a Riemann-Hilbert problem \Phi^+ = G\Phi^- + g'
+        concept: riemann-hilbert-problem
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx

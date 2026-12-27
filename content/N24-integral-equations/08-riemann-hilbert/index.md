@@ -14,7 +14,7 @@ The Riemann-Hilbert problem. A holomorphic function lives on each side of the cu
 
 In Chapter 6 the difference $\Phi^+ - \Phi^-$ was given, and the Cauchy integral solved the problem. Now the quotient is given. A logarithm turns the quotient into a difference, but only if $G$ has a continuous logarithm on the curve. The winding number of $G$ says if it has one. If not, a power of $z$ repairs this, and the exponent of the power counts the solutions.
 
-The singular integral equation $a\varphi + bS\varphi = f$ is the same problem in another form, so we can solve it completely. Then we go in four directions: to arcs, to the problem of finding a holomorphic function when a combination of its real and imaginary part is given on the boundary, to systems, and to coefficients that are close to 1.
+The singular integral equation $a\varphi + bS\varphi = f$ is the same problem in another form, so we can solve it completely. Then we go in four directions. The first is to arcs. The second is a problem of Hilbert, where a combination of the real and the imaginary part is given on the boundary. The third is to systems, and the fourth to coefficients that are close to 1.
 
 ## Goals
 

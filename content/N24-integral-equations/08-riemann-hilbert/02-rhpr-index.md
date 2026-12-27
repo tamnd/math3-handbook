@@ -25,7 +25,7 @@ Let $G$ be continuous on $\Gamma$ without zeros, and let $\ell$ be a continuous 
 $$ \kappa = \operatorname{wind} G = \frac{\ell(s + 2\pi) - \ell(s)}{2\pi i} . $$ {#eq:rhpr-index}
 :::
 
-The letter $\kappa$ will be this integer until the end of the chapter. The word "index" has other meanings in this book, and @sec:rhpr-dominant brings three of them together. In the other direction of $\Gamma$ the sign of $\kappa$ would change. We always have $D$ on the left.
+The letter $\kappa$ will be this integer until the end of the chapter. The word "index" has other meanings in this book, and @sec:rhpr-dominant brings three of them together. In the other direction of $\Gamma$ the sign of $\kappa$ would change. We always have $D$ on the left. @fig:rhpr-winding shows three examples.
 
 ::: figure fig:rhpr-winding {fig=n24-rhpr-winding width=0.95}
 The curves $G(\Gamma)$ for three coefficients on the unit circle. Left: $G(t) = \frac{2t - 1}{t + 3}$ goes once around 0, so $\kappa = 1$. Middle: $G(t) = 2 + t$ does not go around 0, so $\kappa = 0$. Right: $G(t) = \frac{1}{t^2} + \frac{2}{5t}$ goes twice around 0 in the other direction, so $\kappa = -2$.
@@ -39,7 +39,7 @@ Let $G$ and $H$ be continuous functions on $\Gamma$ without zeros.
 1. $\operatorname{wind}(GH) = \operatorname{wind} G + \operatorname{wind} H$. In particular $\operatorname{wind} \frac1G = -\operatorname{wind} G$. Also $\operatorname{wind} \overline{G} = -\operatorname{wind} G$.
 2. If $|H(t) - G(t)| < |G(t)|$ for all $t \in \Gamma$, then $\operatorname{wind} H = \operatorname{wind} G$.
 3. If $G_x(t)$ is continuous in $(x, t) \in [0, 1] \times \Gamma$ and is never 0, then $\operatorname{wind} G_x$ does not depend on $x$.
-4. If $G \circ \gamma$ is piecewise smooth, then $\operatorname{wind} G$ is the winding number of the curve $G \circ \gamma$ around 0. If $G$ is the restriction of a function $F$ that is meromorphic on an open set that contains $D \cup \Gamma$, without zeros and poles on $\Gamma$, then $\operatorname{wind} G$ is the number of zeros minus the number of poles of $F$ in $D$, each counted with its order.
+4. If $G \circ \gamma$ is piecewise smooth, then $\operatorname{wind} G$ is the winding number of the curve $G \circ \gamma$ around 0. Let $F$ be meromorphic on an open set that contains $D \cup \Gamma$, without zeros and poles on $\Gamma$. If $G = F$ on $\Gamma$, then $\operatorname{wind} G$ is the number of zeros minus the number of poles of $F$ in $D$, each counted with its order.
 5. $\operatorname{wind} G = 0$ if and only if $G = e^h$ with a continuous function $h$ on $\Gamma$. If then $G \in C^\alpha(\Gamma)$ with $0 < \alpha \le 1$, so $h \in C^\alpha(\Gamma)$.
 :::
 
@@ -66,7 +66,7 @@ By part 4 the function $t - z_0$ has the index 1 if $z_0 \in D$, and 0 if $z_0$ 
 Part 2 says that the index is stable. If we change $G$ by less than its smallest modulus, $\kappa$ stays the same. If the curve $G(\Gamma)$ comes near 0, a small change can move it over 0. Then $\kappa$ jumps by 1, and we will see that a solution is lost or won.
 
 ::: algorithm alg:rhpr-index (The index by a program)
-Input: the closed curve `g`, a function of the parameter $s$, which is $G \circ \gamma$, and a number of steps $n$. Output: the index. The program adds the changes of the argument. Each quotient `next / last` must have an argument between $-\pi$ and $\pi$, and this holds if $n$ is large enough. This is the function `Winding` of the package `examples/N24/rhp`.
+Input: the closed curve `g`, a function of the parameter $s$, which is $G \circ \gamma$, and the count $n$ of the steps. Output: the index. The program adds the changes of the argument. Each quotient `next / last` must have an argument between $-\pi$ and $\pi$, and this holds if $n$ is large enough. This is the function `Winding` of the package `examples/N24/rhp`.
 
 ```go file=examples/N24/rhp/rhp.go region=winding
 sum, last := 0.0, g(0)

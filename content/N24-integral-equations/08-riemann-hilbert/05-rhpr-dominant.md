@@ -83,7 +83,7 @@ return phi, x.Kappa
 ```
 :::
 
-We test it with $a(t) = e^t + t^2$, $b(t) = e^t - t^2$ and $f(t) = \frac{1}{3/2 + \operatorname{Re} t}$. Here $G(t) = t^2 e^{-t}$, so $\kappa = 2$, and there are two free constants. For $Q = 0$ and for $Q(t) = 1 - 2t$ we put the values of $\varphi$ for $n = 128$ into the equation. The quadrature rule of @alg:plem-singular computes $S\varphi$ from these values alone, without the Fourier coefficients. In both cases the largest error of the equation is smaller than $10^{-13}$.
+We test it with $a(t) = e^t + t^2$, $b(t) = e^t - t^2$ and $f(t) = \frac{1}{3/2 + \operatorname{Re} t}$. Here $G(t) = t^2 e^{-t}$, so $\kappa = 2$, and there are two free constants. For $Q = 0$ and for $Q(t) = 1 - 2t$ we put the values of $\varphi$ for $n = 128$ into the equation. The quadrature rule of @alg:plem-singular computes $S\varphi$ from these values, without the Fourier coefficients. In both cases the largest error of the equation is smaller than $10^{-13}$.
 
 ## Three numbers with the name index
 
