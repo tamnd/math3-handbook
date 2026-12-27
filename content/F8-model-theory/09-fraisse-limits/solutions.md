@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:frai-random-graph
 1. Here $m = 3$, and $z = 2^3 + 2^2 = 12$.
 2. No. For $V = \{v\}$ the witness must be a vertex that is not joined to $v$, and each other vertex is joined to $v$.
-3. The odd numbers form a copy of $\mathfrak{R}$. For disjoint finite sets $U, V$ of odd numbers, let $m$ be larger than all their elements, and let $z = 1 + 2^m + \sum_{u \in U} 2^u$. As $0 \notin U$, the binary digits of $z$ are $1$ exactly at the places $2^0$, $2^m$ and $2^u$ for $u \in U$. So $z$ is odd, it is outside $U \cup V$, and it is joined to each $u \in U$ and to no $v \in V$. The even numbers do not form a copy. The vertex $0$ is joined to $j$ exactly when $j$ is odd, so $0$ has no neighbor among the even numbers, and the extension axiom for $U = \{0\}$ and $V$ empty fails there.
+3. The odd numbers form a copy of $\mathfrak{R}$. For disjoint finite sets $U, V$ of odd numbers, let $m \geq 1$ be larger than all their elements, and let $z = 1 + 2^m + \sum_{u \in U} 2^u$. As $0 \notin U$, the binary digits of $z$ are $1$ exactly at the places $2^0$, $2^m$ and $2^u$ for $u \in U$. So $z$ is odd, it is outside $U \cup V$, and it is joined to each $u \in U$ and to no $v \in V$. The even numbers do not form a copy. The vertex $0$ is joined to $j$ exactly when $j$ is odd, so $0$ has no neighbor among the even numbers, and the extension axiom for $U = \{0\}$ and $V$ empty fails there.
 :::
 
 ::: answer chk:frai-zero-one

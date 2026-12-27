@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-frai-opening.py in Vietnamese.
+alt:
+  f8-frai-opening: "Hai đồ thị đặt cạnh nhau, mỗi đồ thị có mười đỉnh trên một đường tròn và các cạnh được chọn bằng cách tung đồng xu. Trong mỗi đồ thị, hai đỉnh được tô kín, hai đỉnh có hình vòng tròn, và một đỉnh là hình vuông. Đỉnh hình vuông được nối với cả hai đỉnh tô kín và không được nối với đỉnh nào có hình vòng tròn. Hai đồ thị có các cạnh khác nhau."
