@@ -2606,6 +2606,8 @@ symbols:
     local:
       - scope: A7/04-primary-decomposition
         meaning: the n-th symbolic power of a prime p, as \mathfrak{p}^{(n)}
+      - scope: F13/05-provably-total
+        meaning: 'the function f repeated k times, as f^{(k)}'
   - latex: 'C^{.}'
     meaning: the class of the functions with k continuous derivatives on an interval, as C^k(I); C^{\infty} for all k
     concept: continuously-differentiable
@@ -2711,6 +2713,8 @@ symbols:
         meaning: the set of the ends that lie in a component C of the graph X without the finite set K, as U(K, C)
       - scope: N23/07-hypergeometric-functions
         meaning: 'the confluent function of Tricomi, as U(a, c, z)'
+      - scope: F13/05-provably-total
+        meaning: 'the output of the run with the code s, as U(s)'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2758,6 +2762,8 @@ symbols:
         meaning: 'the integral of e^{-t}/(1 + xt) over t > 0, as S(x), and its limits S_+ and S_- on the two sides of the cut'
       - scope: N24/04-abel-radon
         meaning: 'the length of a wire from the ground up to the height y, as S(y)'
+      - scope: F8/08-omitting-types
+        meaning: the Stirling number of the second kind, as S(n, k)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3824,6 +3830,8 @@ symbols:
         meaning: 'the Chebyshev polynomial with T_n(\cos \psi) = \cos n\psi, as T_n'
       - scope: F8/04-quantifier-elimination
         meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
+      - scope: F8/08-omitting-types
+        meaning: 'the theory of a structure with new constants for a tuple a, as T_a'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -6192,6 +6200,8 @@ symbols:
         meaning: 'the Pontryagin class p_i of a vector bundle'
       - scope: P6
         meaning: 'the transition density of a diffusion, as p_t(x, y)'
+      - scope: F8/08-omitting-types
+        meaning: 'the one type over 0 of the integers with the successor that is not isolated, as p_\infty'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -7454,6 +7464,9 @@ symbols:
         meaning: 'the sum of f_i and all its derivatives, as F_i'
       - scope: N23/04-tauberian-theorems
         meaning: 'the Fejér kernel on the line whose transform is a triangle on [-\lambda, \lambda], as F_\lambda'
+      - scope: F13/05-provably-total
+        meaning: 'the function with the index \alpha in the fast-growing hierarchy, as F_\alpha'
+        concept: fast-growing-hierarchy
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -7616,6 +7629,8 @@ symbols:
         concept: fredholm-determinant
       - scope: F14/11-tannakian-categories
         meaning: 'the diagonalizable group scheme of an abelian group \Gamma, as D(\Gamma), with the points \operatorname{Hom}(\Gamma, R^\times)'
+      - scope: F13/05-provably-total
+        meaning: 'the formula that says that the walk of Hardy from the code a ends for each number, as D(a)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -9747,6 +9762,8 @@ symbols:
     local:
       - scope: P7/08-minimax-bounds
         meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L, as \Sigma(\beta, L)'
+      - scope: F8/08-omitting-types
+        meaning: a partial type in the variables x, as \Sigma(x)
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -12427,6 +12444,8 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the number e^{b_0}, the exponential of the mean of b = \log a'
         concept: strong-szego-limit-theorem
+      - scope: F8/08-omitting-types
+        meaning: 'the Gödel sentence of PA'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -16763,6 +16782,10 @@ symbols:
     meaning: the point interaction -d^2/dx^2 + alpha delta on the real line
     concept: delta-potential
     volume: N12
+    local:
+      - scope: F13/05-provably-total
+        meaning: 'the function with the index \alpha in the Hardy hierarchy'
+        concept: hardy-hierarchy
   - latex: 'H_L'
     meaning: the Dirichlet Laplacian of the box (-L, L), extended by -1 times the identity on the functions supported outside it
     volume: N12
@@ -17608,6 +17631,9 @@ symbols:
     meaning: the twisted sphere \Sigma_\varphi, two discs glued by a diffeomorphism \varphi of the boundary sphere; also \Sigma_E, the boundary of the plumbing along E_8
     concept: twisted-sphere
     volume: G9
+    local:
+      - scope: F8/08-omitting-types
+        meaning: 'the type of an element below a that is not an element of the old model, as \Sigma_a'
   # D7 Extremal Combinatorics, Chapter 10
   - latex: '\mathcal{F}^\sigma_\ell'
     meaning: 'the flags of size \ell of the type \sigma, up to isomorphism'
@@ -19207,6 +19233,39 @@ symbols:
     meaning: 'the name of the derivation that one step of cut elimination makes from h'
     concept: infinitary-derivation
     volume: F13
+  # F13 Proof Theory, Chapter 5
+  - latex: '\mathrm{Run}(e, x, s)'
+    meaning: 'the formula that says that s is the code of a complete run of the program e on the input x'
+    volume: F13
+  - latex: '\mathrm{Tot}(e)'
+    meaning: 'the formula that says that the program e stops for each input'
+    concept: provably-total-function
+    volume: F13
+  - latex: '. \to_n .'
+    meaning: 'a walk with the number n along fundamental sequences and predecessors leads from the first ordinal to the second, as \alpha \to_n \beta'
+    volume: F13
+  - latex: '\operatorname{cd}(a, n, i)'
+    meaning: 'the code after i steps of the walk of Hardy from the code a and the number n'
+    concept: hardy-hierarchy
+    volume: F13
+  - latex: '\operatorname{nb}(a, n, i)'
+    meaning: 'the number after i steps of the walk of Hardy from the code a and the number n'
+    concept: hardy-hierarchy
+    volume: F13
+  - latex: '\hat{\omega}^a'
+    meaning: 'the code of the power \omega^\alpha, if a is the code of \alpha'
+    volume: F13
+  - latex: 'g^{(i)}(n)'
+    meaning: 'the budget for the norm of the member number i of a controlled descending sequence, g applied i times to n'
+    concept: controlled-descending-sequence
+    volume: F13
+  - latex: '\operatorname{next}(h)'
+    meaning: 'the premise of the name h that the false path takes'
+    volume: F13
+  - latex: '\mathrm{Rfn}_T'
+    meaning: 'the reflection principle for a theory T: a program that stops by a proof in T stops'
+    concept: arithmetic-reflection-principle
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -19744,6 +19803,15 @@ symbols:
   - latex: '\mathrm{PGL}_2(.)'
     meaning: 'the group of the fractional linear maps over the field with q elements, as \mathrm{PGL}_2(q)'
     volume: A15
+  # F8 Model Theory, Chapter 8
+  - latex: '\mathfrak{M}_{\mathrm{pr}}'
+    meaning: 'the prime model of a complete theory, unique up to isomorphism'
+    concept: prime-model
+    volume: F8
+  - latex: '\mathfrak{M}_{\mathrm{sat}}'
+    meaning: 'the countable saturated model of a small complete theory, unique up to isomorphism'
+    concept: small-theory
+    volume: F8
   # N24 Integral Equations, Chapter 7
   - latex: '\operatorname{FP}'
     meaning: 'the finite part of a divergent integral with the kernel 1/(t - x)^2'

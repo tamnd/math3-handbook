@@ -1,7 +1,7 @@
 ---
 title: "PRA và các mã"
 source: content/F13-proof-theory/03-ordinal-notations/06-onot-arithmetic.md
-source_hash: "9a0dd41c"
+source_hash: "22077ca9"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Phần 3 của @lem:onot-norm-step không có trong danh sách. Chứng minh c�
 
 Định nghĩa của thứ tự tốt dùng mọi tập con. Không công thức nào của số học có lượng từ trên các tập con, nên một lý thuyết về các số chỉ có thể nói một điều yếu hơn. Có hai cách thường dùng. Cách thứ nhất là quy nạp dọc theo thứ tự này, mỗi lần cho một công thức.
 
-::: definition def:onot-ti-schema (Quy nạp siêu hạn cho các công thức)
+::: definition def:onot-ti-schema (Quy nạp siêu hạn cho các công thức) {lean="none: Mathlib không có lý thuyết PRA"}
 Cho $T$ là một lý thuyết chứa $\mathsf{PRA}$, và cho $A(x)$ là một công thức của $T$, có thể có thêm các biến tự do khác. Trong định nghĩa này, các lượng từ $\forall x$ và $\forall y$ chạy trên các mã, và một công thức của $\mathsf{PRA}$ đại diện cho bản dịch của nó sang $T$. Ta đặt
 $$ \begin{aligned} \mathrm{Prog}(A) \; &= \; \forall x \, \bigl( \forall y \, (y \prec x \rightarrow A(y)) \rightarrow A(x) \bigr) , \\ \mathrm{TI}(\alpha, A) \; &= \; \mathrm{Prog}(A) \rightarrow \forall x \, (x \prec \alpha \rightarrow A(x)) . \end{aligned} $$ {#eq:onot-ti}
 Nói bằng lời, $\mathrm{Prog}(A)$ nói rằng $A$ là *lũy tiến*: nó đúng với một mã nếu nó đúng với mọi mã nhỏ hơn. Với $\alpha = \varepsilon_0$, bỏ điều kiện $x \prec \alpha$. **Lược đồ quy nạp siêu hạn** đến $\alpha$ trong $T$ là tập tất cả các công thức $\mathrm{TI}(\alpha, A)$, mỗi công thức $A$ của $T$ cho một công thức như vậy.
@@ -80,7 +80,7 @@ Lý thuyết $\mathsf{PRA}$ chứng minh $\mathrm{TI}(\omega, A)$ với mỗi c�
 
 Cách thứ hai nói về các dãy. Nó xét những dãy được cho bởi một ký hiệu hàm.
 
-::: definition def:onot-descent (Nguyên lý giảm)
+::: definition def:onot-descent (Nguyên lý giảm) {lean="none: Mathlib không có lý thuyết PRA"}
 Cho $f(\vec z, i)$ là một ký hiệu hàm của $\mathsf{PRA}$. *Nguyên lý giảm* cho $f$ là câu
 $$ \forall \vec z \; \exists i \; \neg \bigl( \operatorname{Code}(f(\vec z, i)) \wedge \operatorname{Code}(f(\vec z, i + 1)) \wedge f(\vec z, i + 1) \prec f(\vec z, i) \bigr) . $$ {#eq:onot-descent}
 :::
