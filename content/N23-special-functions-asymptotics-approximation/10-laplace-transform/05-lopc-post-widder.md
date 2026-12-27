@@ -66,10 +66,10 @@ and the limit is a well-known one. At $t = 1$:
 
 | $n$ | $L_n f(1)$ | $L_n f(1) - e^{-1}$ | $-\frac{1}{2n} e^{-1}$ |
 | --- | --- | --- | --- |
-| 10 | 0.350494 | -0.017386 | -0.018394 |
-| 100 | 0.366051 | -0.001829 | -0.001839 |
+| 10 | 0.3504939 | -0.0173855 | -0.0183940 |
+| 100 | 0.3660507 | -0.0018287 | -0.0018394 |
 
-The limit is $e^{-1} = 0.367879$. The last column is the first term of the error, $\frac1n (t f' + \frac12 t^2 f'')$. With ten times the order we gain one digit.
+The limit is $e^{-1} = 0.3678794$. The last column is the first term of the error, $\frac1n (t f' + \frac12 t^2 f'')$. With ten times the order we gain one digit.
 :::
 
 An error of the size $\frac1n$ is one difficulty. The other is the derivative of order $n$. If $F$ is known only through its values with some error, then a numerical derivative of high order is useless. The exact value of the derivatives can come from a power series, and this is a way for some functions. For numbers we use the contour of @sec:lopc-talbot.

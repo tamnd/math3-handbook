@@ -71,13 +71,13 @@ $$ \Big| \int_{C_k} e^{st} F(s) \, ds \Big| \le e^{ct} \, \frac\pi t \, \max_{C_
 The first integral tends to the left side of @eq:lopc-residues by @thm:lopc-bromwich.
 :::
 
-::: figure fig:lopc-bromwich {fig=n23-lopc-bromwich width=0.9}
-Left: the line $\operatorname{Re} s = c$ and two arcs $C_1$ and $C_2$ for $F(s) = \frac{s}{(s + 1)(s^2 + 4)}$. Its poles are $-1$ and $\pm 2i$ (crosses). Right: the transform $\frac{1}{\sqrt{s^2 + 1}}$ of $J_0$ has no poles but a cut from $-i$ to $i$. The line can be moved to the loop $\gamma$ around the cut.
-:::
-
 For a rational function $F = \frac PQ$ with $\deg P < \deg Q$ every sequence of large radii will do. @fig:lopc-bromwich shows an example on the left. There
 $$ f(t) = \operatorname{Res}_{s = -1} + 2 \operatorname{Re} \operatorname{Res}_{s = 2i} = -\frac{e^{-t}}{5} + \operatorname{Re} \frac{e^{2it}}{1 + 2i} = \frac{-e^{-t} + \cos 2t + 2 \sin 2t}{5} . $$
 A pole at $a = \alpha + i\beta$ gives a term with the size $e^{\alpha t}$ and the frequency $\beta$. So the poles with the largest real part determine $f(t)$ for large $t$.
+
+::: figure fig:lopc-bromwich {fig=n23-lopc-bromwich width=0.9}
+Left: the line $\operatorname{Re} s = c$ and two arcs $C_1$ and $C_2$ for $F(s) = \frac{s}{(s + 1)(s^2 + 4)}$. Its poles are $-1$ and $\pm 2i$ (crosses). Right: the transform $\frac{1}{\sqrt{s^2 + 1}}$ of $J_0$ has no poles but a cut from $-i$ to $i$. The line can be moved to the loop $\gamma$ around the cut.
+:::
 
 ## A cut in place of poles
 

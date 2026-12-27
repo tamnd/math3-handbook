@@ -24,10 +24,10 @@ assert min(CURVE, key=lambda p: abs(p[1] - 1))[0] > 1
 X0, X1, Y = -24.0, 6.0, 14.5
 STEP = 2 * math.log(10)
 
-ALT = ("The plane of s with vertical bands that get darker from left to right. A curve comes from the lower left, goes around the "
-       "origin on the right side and returns to the upper left. Sixteen dots lie on it. Two crosses near the origin, one above and "
-       "one below the real axis, are inside the curve. The bands have the labels 10 to the power minus 8, minus 6, "
-       "minus 4, minus 2 and 1 at their borders.")
+ALT = ("The plane of s with vertical bands that get darker from left to right. A curve comes from the lower left, goes "
+       "around the origin on the right side and returns to the upper left. Sixteen dots lie on it. Two crosses near the "
+       "origin, one above and one below the real axis, are inside the curve. The borders of the bands have the labels 10 to "
+       "the power minus 8, minus 6, minus 4, minus 2 and 1.")
 
 
 @figure("n23-lopc-talbot", size=(FULL * 0.9, 3.6), aspect="auto", alt=ALT)
@@ -41,9 +41,10 @@ def talbot(c):
     c.segment((X0, 0), (X1, 0), color="muted", width=0.5)
     c.segment((0, -Y), (0, Y), color="muted", width=0.5)
     for k in range(5):
-        c.label((-STEP * k, -Y), "1" if k == 0 else f"10^{{-{2 * k}}}", pos="above", size="scriptsize", gap=3)
+        c.label((-STEP * k, -Y), f"10^{{-{2 * k}}}" if k else "1", pos="above" if k else "above left", size="scriptsize",
+                gap=3)
     c.path(CURVE, color="series2", width=1.3)
-    c.path(CURVE[262:270], color="series2", width=1.3, arrow="->")
+    c.path(CURVE[268:278], color="series2", width=1.3, arrow="->")
     for p in NODES:
         c.point(p, color="ink", r=1.9)
     for y in (1, -1):

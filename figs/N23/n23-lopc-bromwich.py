@@ -36,16 +36,17 @@ def bromwich(left, right):
     c.path([(C, 0.6), (C, 1.1)], color="series1", width=1.4, arrow="->")
     c.label((C, 0), "c", pos="below right", size="footnotesize", gap=3)
     for k, r in enumerate(RADII):
-        arc = [(C + r * math.cos(math.pi / 2 + math.pi * j / 120), r * math.sin(math.pi / 2 + math.pi * j / 120)) for j in range(121)]
+        arc = [(C - r * math.sin(math.pi * j / 120), r * math.cos(math.pi * j / 120)) for j in range(121)]
         c.path(arc, color="series3", width=1.1)
         c.path(arc[24:31], color="series3", width=1.1, arrow="->")
         a = math.radians(222)
-        c.label((C + r * math.cos(a), r * math.sin(a)), f"C_{k + 1}", pos="below left", size="footnotesize", color="series3", gap=2)
+        c.label((C + r * math.cos(a), r * math.sin(a)), f"C_{k + 1}", pos="below left", size="footnotesize",
+                color="series3", gap=2)
     for p in POLES:
         cross(c, p)
-    c.label((-1, 0), "-1", pos="below", size="footnotesize", color="series2", gap=5)
-    c.label((0, 2), "2i", pos="right", size="footnotesize", color="series2", gap=5)
-    c.label((0, -2), "-2i", pos="right", size="footnotesize", color="series2", gap=3)
+    c.label((-1, 0), "-1", pos="below right", size="footnotesize", color="series2", gap=5)
+    c.label((0, 2), "2i", pos="above right", size="footnotesize", color="series2", gap=4)
+    c.label((0, -2), "-2i", pos="below right", size="footnotesize", color="series2", gap=4)
     d = right
     x = 1.15
     d.segment((x, -Y), (x, Y), color="series1", width=1.4)

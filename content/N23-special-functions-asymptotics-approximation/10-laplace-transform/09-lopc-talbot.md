@@ -6,7 +6,7 @@ title: Inversion on a better contour
 
 We want numbers $f(t)$ from a program for $F(s)$. The Bromwich integral is a poor start. On the line $|e^{st}|$ has the constant size $e^{ct}$, so only $F$ makes the integrand small. For $F(s) = \frac{1}{s^2 + 1}$, $t = 1$ and $c = 1$ the integral from $1 - 100i$ to $1 + 100i$ differs from $\sin 1$ by $4 \cdot 10^{-5}$. No rule for the numerical integration can do better on this segment.
 
-By Cauchy's theorem we may bend the line. If its ends go to the left, then $|e^{st}| = e^{t \operatorname{Re} s}$ falls exponentially along the path, as on the loop in @sec:lopc-heat. The bent path must not cross a singular point of $F$. **Talbot's method** is this idea with a smooth contour that winds around the negative axis, together with the trapezoidal rule in its parameter. @fig:lopc-talbot shows a contour of this type.
+By Cauchy's theorem we may bend the line. If its ends go to the left, then $|e^{st}| = e^{t \operatorname{Re} s}$ falls exponentially along the path, as on the loop in @sec:lopc-heat. The bent path must not cross a singular point of $F$. The idea has the name **Talbot's method** if the contour is a smooth curve that winds around the negative axis, and the integral is computed with the trapezoidal rule. @fig:lopc-talbot shows a contour of this type.
 
 ::: figure fig:lopc-talbot {fig=n23-lopc-talbot width=0.9}
 The contour @eq:lopc-talbot-contour for $N = 16$ and $t = 1$ with its 16 nodes. The shades show the size of $e^{st}$, from more than 1 on the right of the imaginary axis down to less than $10^{-8}$ on the left. The nodes at the left ends contribute almost nothing. The crosses are the poles $\pm i$ of $\frac{1}{s^2 + 1}$.
@@ -30,7 +30,7 @@ the first exponent is $-\frac{\pi N}{12} \big( 8a - (1 + a)^2 \big)$, and it ten
 
 Talbot used the curve $\theta \cot\theta + i\theta$ for $-\pi < \theta < \pi$, with a shift and scale factors. A version with good constants is [@trefethenweideman2014, Section 16]
 $$ s(\theta) = \frac Nt \big( -0.6122 + 0.5017 \, \theta \cot(0.6407 \, \theta) + 0.2645 \, i\theta \big) , \qquad -\pi \le \theta \le \pi , $$ {#eq:lopc-talbot-contour}
-with $N$ nodes at the midpoints of $N$ equal parts of $[-\pi, \pi]$:
+with an even number $N$ of nodes at the midpoints of $N$ equal parts of $[-\pi, \pi]$:
 $$ f(t) \approx \frac{1}{iN} \sum_{k=0}^{N-1} e^{s(\theta_k) t} F(s(\theta_k)) \, s'(\theta_k) , \qquad \theta_k = -\pi + \frac{(2k + 1)\pi}{N} . $$ {#eq:lopc-talbot-rule}
 The contour is finite. Its ends have the real part $-1.358 \, \frac Nt$, so the part that is missing is of the size $e^{-1.36 N}$. The authors choose the constants such that the error of the trapezoidal rule has this size too. For a real $f$ the nodes come in conjugate pairs, and $\frac N2$ values of $F$ are enough.
 

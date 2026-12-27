@@ -26,8 +26,8 @@ for _h in HEIGHTS:
     assert abs(bead(_h, 0)[1] - _h) < 1e-12 and abs(bead(_h, 1)[1]) < 1e-12
 
 ALT = ("A curve starts flat at the lowest point on the left, rises to the right and ends vertically at the height 2. Four large "
-       "points of different colors lie on it at the heights 2, 1.4, 0.5 and 0.1. Below each there are three small points of the same "
-       "color, with distances that grow at first and are nearly equal later.")
+       "points of different colors lie on it at the heights 2, 1.4, 0.5 and 0.1. Below each there are three small points of "
+       "the same color. The distances between them grow towards the lowest point.")
 
 
 @figure("n23-lopc-abel", size=(FULL * 0.8, 3.1), alt=ALT)

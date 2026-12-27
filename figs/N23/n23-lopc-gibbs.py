@@ -7,7 +7,7 @@ import math
 
 from mhb.figlib import FULL, figure
 
-A, B = -0.5, 1.6
+A, B = -0.6, 1.6
 
 
 def integral(cut, t):
@@ -26,16 +26,19 @@ for _cut, _n in ((10, 210), (20, 300), (80, 900)):
     GRAPHS[_cut] = [(A + (B - A) * j / _n, integral(_cut, A + (B - A) * j / _n)) for j in range(_n + 1)]
 TOP = {cut: max(p[1] for p in g) for cut, g in GRAPHS.items()}
 assert abs(integral(80, 0) - math.atan(80) / math.pi) < 1e-6
-assert TOP[10] < TOP[20] < TOP[80] < 1.0895 and TOP[80] > 1.04
+assert TOP[10] < TOP[20] < 1 < TOP[80] < 1.0895 and TOP[80] > 1.04
 
-ALT = ("Three waves that rise from about 0 to about 1 near t = 0, go above 1 and then follow a falling grey curve. The wave for "
-       "the largest T has the shortest wavelength and the steepest rise. Its first top lies closest to the jump and nearly on a dashed line "
-       "a little above the height 1.")
+ALT = ("Three waves that rise from about 0 near t = 0, go above a falling grey curve and then follow it. The wave for the "
+       "largest T has the shortest wavelength and the steepest rise. Its first top is the highest and lies closest to the "
+       "jump, a little below a dashed line above the height 1. The tops of the other two are lower than 1.")
 
 
 @figure("n23-lopc-gibbs", size=(FULL * 0.95, 2.9), aspect="auto", alt=ALT)
 def gibbs(c):
-    c.axes(A, B, -0.15, 1.2, xlabel="t", ylabel="", xticks=[-0.5, 0.5, 1, 1.5], yticks=[0.5, 1], over=0.05, zero="", origin=(0, 0))
+    c.axes(A, B, -0.15, 1.2, xlabel="t", ylabel="", xticks=[0.5, 1, 1.5], yticks=[0.5, 1], over=0.05, zero="",
+           origin=(0, 0))
+    c.tick((-0.5, 0), (0, 1))
+    c.label((-0.5, 0), "-0.5", pos="above", size="footnotesize", gap=8)
     c.path([(A, 0), (0, 0)], color="muted", width=2.4)
     c.path([(0, 0), (0, 1)], color="muted", width=0.8, dash="dotted")
     c.path([(B * j / 100, math.exp(-B * j / 100)) for j in range(101)], color="muted", width=2.4)

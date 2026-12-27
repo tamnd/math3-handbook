@@ -5,13 +5,13 @@ import math
 from mhb.figlib import FULL, figure
 
 ELL = 0.8
-S0 = (0.7, 0.6)
+S0 = (0.7, 1.0)
 
-ALT = ("Left: the plane of s with a shaded half-plane that begins a little to the left of the imaginary axis. Seven points lie on "
-       "a horizontal line in it at equal distances. The first is s0. Right: four curves from the lower left corner to the upper "
+ALT = ("Left: the plane of s with a shaded half-plane that begins a little to the left of the imaginary axis. Seven points "
+       "lie on a horizontal line in it at equal distances. The first is s0. Right: four curves from the lower left corner to the upper "
        "right corner of a square. The first is the diagonal, and the others hang lower and lower below it.")
 
-assert abs(math.exp(-ELL * 0) - 1) == 0
+assert all(abs(math.exp(-n * ELL * 0.9) - math.exp(-ELL * 0.9) ** n) < 1e-15 for n in range(1, 7))
 
 
 @figure("n23-lopc-lerch", size=(FULL * 0.95, 2.6), alt=ALT, panels=2, share=False)
@@ -26,7 +26,7 @@ def lerch(left, right):
     for n in range(7):
         c.point((S0[0] + n * ELL, S0[1]), color="series2" if n else "ink", r=2.2)
     c.label(S0, "s_0", pos="above", size="footnotesize", gap=4)
-    c.label((S0[0] + ELL, S0[1]), r"s_0 + \ell", pos="below", size="footnotesize", color="series2", gap=4, halo=True)
+    c.label((S0[0] + ELL, S0[1]), r"s_0 + \ell", pos="below", size="footnotesize", color="series2", gap=4)
     c.label((S0[0] + 6 * ELL, S0[1]), r"s_0 + 6\ell", pos="above", size="footnotesize", color="series2", gap=4)
     c.label((x0 + 0.35, y - 0.35), "s", pos="center", size="small")
     d = right

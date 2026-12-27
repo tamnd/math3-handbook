@@ -12,6 +12,7 @@ def u(x, t):
 
 
 LEVEL = math.erfc(0.5)
+Z = 1.04  # the labels stand where u = erfc(1.04), about 0.14
 for _t, _c in TIMES:
     assert abs(u(math.sqrt(_t), _t) - LEVEL) < 1e-15
     assert abs((u(1e-6, _t) - 1) / 1e-6 + 1 / math.sqrt(math.pi * _t)) < 1e-4
@@ -29,4 +30,5 @@ def heat(c):
         c.path([(6 * j / 400, u(6 * j / 400, t)) for j in range(401)], color=col, width=1.4)
         x = math.sqrt(t)
         c.point((x, LEVEL), color=col, r=2.2)
-        c.label((x, LEVEL), f"t = {t}", pos="above right", size="footnotesize", color=col, gap=3, halo=True)
+        z = 2 * x * Z
+        c.label((z, u(z, t)), f"t = {t}", pos="above right", size="footnotesize", color=col, gap=3)
