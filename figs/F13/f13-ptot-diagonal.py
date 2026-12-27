@@ -10,7 +10,7 @@ D = [f(n) + 1 for n, (_, f) in enumerate(ROWS)]
 assert D == [1, 3, 5, 10, 17]
 assert all(D[n] != f(n) for n, (_, f) in enumerate(ROWS))
 
-HI = 2.65
+HI = 2.35
 ALT = ("A table with the columns 0 to 4. The rows are the programs e 0 to e 4, for the functions 0, n + 1, 2n, n squared and "
        "2 to the n, and a last row of dots. The cells on the diagonal are shaded. They hold 0, 2, 4, 9 and 16. A separate row "
        "at the bottom is the function d, with the values 1, 3, 5, 10 and 17.")

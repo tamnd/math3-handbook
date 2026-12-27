@@ -18,7 +18,7 @@ assert [T.tex(a) for a, _ in WALK] == [r"\omega^{2}", r"\omega \cdot 2", r"\omeg
                                       "2", "1", "0"]
 assert [n for _, n in WALK] == [1, 1, 1, 2, 3, 3, 4, 5, 6, 7]
 
-HI = 1.35
+HI = 1.1
 ALT = ("Ten boxes in a row, joined by arrows. Each box has a code above and a number below. The codes are omega squared, omega "
        "times 2, omega + 2, omega + 1, omega, 4, 3, 2, 1, 0. The numbers are 1, 1, 1, 2, 3, 3, 4, 5, 6, 7. The boxes with a "
        "limit code, the first, the second and the fifth, are shaded, and the arrows after them have the word limit.")

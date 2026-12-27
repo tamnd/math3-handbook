@@ -54,7 +54,7 @@ DARK = [k for k, v in TABLE.items() if v is None]
 assert DARK == [(3, 3), (3, 4), (3, 5)] + [(4, n) for n in range(1, 6)] + [("w", 3), ("w", 4), ("w", 5)] + [
     (W1, n) for n in range(1, 6)]
 
-HI = 2.75
+HI = 2.55
 ALT = ("A table with seven rows for the functions with the indices 0, 1, 2, 3, 4, omega and omega + 1, and six columns for "
        "the arguments 0 to 5. The first three rows are light in all columns. Each row has the value 1 at the argument 0. Row "
        "3 has 2047 at the argument 1, and row omega has 7 there. Both have a shaded cell with the words 121 210 695 digits at "

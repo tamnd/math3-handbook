@@ -25,7 +25,7 @@ UPPER, LEFT, RIGHT = chain(2, 1), chain(1, 1), chain(1, 7)
 assert UPPER == [1, 7, 2047] and LEFT == [1, 3, 7] and RIGHT == [7, 15, 31, 63, 127, 255, 511, 1023, 2047]
 assert f(1, 5) == 11 and f(2, 5) == 383 and f(3, 1) == 2047
 
-HI = 1.75
+HI = 1.45
 ALT = ("Two rows of numbers with arrows. The upper row has 1, 7 and 2047, and its two arrows are applications of F 2. The lower "
        "row has two parts. Under the first arrow stand 1, 3 and 7, with two arrows for F 1. Under the second arrow stand 7, "
        "15, 31, 63, 127, 255, 511, 1023 and 2047, with eight arrows for F 1. Thin lines join equal numbers of the two rows at "

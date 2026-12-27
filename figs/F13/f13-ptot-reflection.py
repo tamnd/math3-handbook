@@ -30,7 +30,6 @@ def reflection(c):
     c.label(((bx + W - 0.15) / 2, y), r"\mathrm{Con}_{\mathsf{PA}}", pos="center", size="small")
     a = x1 + 0.45
     c.arrow((a, y + 0.27), (bx - 0.05, y + 0.27), width=1.0)
-    c.text(((a + bx) / 2, y + 0.6), "over $\\mathsf{PRA}$", size="footnotesize")
     c.arrow((bx - 0.05, y - 0.27), (a, y - 0.27), color="muted", width=0.8, dash="dashed")
     m, r = (a + bx) / 2, 0.2
     c.segment((m - r, y - 0.27 - r), (m + r, y - 0.27 + r), color="accent", width=1.4)
