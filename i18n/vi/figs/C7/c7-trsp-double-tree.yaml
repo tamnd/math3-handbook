@@ -1,0 +1,6 @@
+# The labels of figs/C7/c7-trsp-double-tree.py in Vietnamese.
+'(a)~the tree, 31 km': '(a)~cây khung, 31 km'
+'(b)~the walk, 62 km': '(b)~hành trình, 62 km'
+'(c)~the tour, 54 km': '(c)~lộ trình, 54 km'
+alt:
+  c7-trsp-double-tree: 'Tám thị trấn vẽ ba lần. (a) Cây với các con đường BE, BH, DE, DG, AB, BC và CF, 31 km. (b) Mỗi con đường của cây là một cặp mũi tên ngược chiều nhau. Các số từ 1 đến 14 cho thứ tự của hành trình A, B, E, D, G, D, E, B, H, B, C, F, C, B, A, 62 km. (c) Lộ trình A, B, E, D, G, H, C, F, A, 54 km. Các cặp GH, HC và FA là các đường cong nét đứt, và năm cặp còn lại là các con đường của cây.'

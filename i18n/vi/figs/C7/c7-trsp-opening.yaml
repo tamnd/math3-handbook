@@ -1,0 +1,5 @@
+# The words of figs/C7/c7-trsp-opening.py in Vietnamese. The figure has only names of towns and lengths in km.
+'(a)~42 km': '(a)~42 km'
+'(b)~38 km': '(b)~38 km'
+alt:
+  c7-trsp-opening: 'Bản đồ đường của tám thị trấn từ A đến H với độ dài của 12 con đường, vẽ hai lần. Các con đường BE, BH, DE, DG và EH có độ dài 4, các con đường AB, AH, BC, CD và CF có độ dài 5, còn AC và FG có độ dài 6. (a) Các con đường AB, BE, DE, DG, FG, CF, BC, BH và AH được vẽ đậm, 42 km. (b) Các con đường AB, BC, CF, FG, DG, DE, EH và AH được vẽ đậm, 38 km.'
