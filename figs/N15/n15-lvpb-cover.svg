@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.39pt" height="183.95pt" viewBox="0 0 348.39 183.95">
 <!-- figure n15-lvpb-cover from figs/N15/n15-lvpb-cover.py, function cover; fig:lvpb-cover -->
-<metadata id="m3-figure">{"name": "n15-lvpb-cover", "source": "figs/N15/n15-lvpb-cover.py", "function": "cover", "labels": ["fig:lvpb-cover"], "sha256": "873727ba4f7b982add48b185e45419d305222da7c0ed96eaa2f39a88a7ca265d", "alt": "Two pictures. Left: three discs U_1, U_2 and U_3 that overlap in pairs, with the labels g_12, g_23 and g_31 on the overlaps. The part that lies in all three discs is darker, and a line leads from it to the equation g_12 + g_23 + g_31 = 0. Right: two intervals U_1 and U_2 on a line that overlap in the middle. Over U_1 the curve h_1 goes from 0 up to 1. Over U_2 the curve h_2 goes from -1 up to 0. A double arrow between them in the overlap has the length 1. A dashed curve phi_1 goes from 1 down to 0."}</metadata>
+<metadata id="m3-figure">{"name": "n15-lvpb-cover", "source": "figs/N15/n15-lvpb-cover.py", "function": "cover", "labels": ["fig:lvpb-cover"], "sha256": "acc792a4e3deff0999d5002f568c7e7d4e80910ae3c71fb7452e0c4e0a6e2b21", "alt": "Two pictures. Left: three discs U_1, U_2 and U_3 that overlap in pairs, with the labels g_12, g_23 and g_31 on the overlaps. The part that lies in all three discs is darker, and a line leads from it to the equation g_12 + g_23 + g_31 = 0. Right: two intervals U_1 and U_2 on a line that overlap in the middle. Over U_1 the curve h_1 goes from 0 up to 1. Over U_2 the curve h_2 goes from -1 up to 0. A double arrow between them in the overlap has the length 1. A dashed curve phi_1 goes from 1 down to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -29,7 +29,7 @@
 <path d="M 0.16 0 L 0.19 0.09 L 0.77 -0.09 L 1.22 -2 C 1.84 -2.8 2.31 -3.12 2.59 -3.12 C 2.77 -3.12 2.91 -3.02 2.91 -2.77 C 2.91 -2.62 2.86 -2.44 2.8 -2.19 L 2.47 -0.91 C 2.39 -0.61 2.36 -0.44 2.36 -0.27 C 2.36 -0.03 2.53 0.09 2.7 0.09 C 3 0.09 3.33 -0.11 3.8 -0.66 L 3.62 -0.8 C 3.36 -0.48 3.2 -0.33 3.06 -0.33 C 3.02 -0.33 2.98 -0.39 2.98 -0.47 C 2.98 -0.55 3 -0.69 3.08 -0.97 L 3.41 -2.25 C 3.47 -2.48 3.52 -2.73 3.52 -2.89 C 3.52 -3.38 3.28 -3.52 2.98 -3.52 C 2.56 -3.52 2.05 -3.33 1.33 -2.47 L 2.03 -5.55 L 1.86 -5.55 C 1.69 -5.48 1.56 -5.45 1.41 -5.42 C 1.27 -5.39 0.97 -5.34 0.84 -5.34 L 0.81 -5.14 C 0.81 -5.12 0.83 -5.11 0.84 -5.11 L 1.11 -5.14 C 1.22 -5.14 1.27 -5.06 1.27 -4.91 C 1.27 -4.83 1.25 -4.72 1.22 -4.59 Z M 0.16 0 "/>
 </g>
 <g id="glyph-0-8">
-<path d="M 1.77 -3.3 L 1.67 -3.45 C 1.28 -3.28 0.42 -2.62 0.23 -1.81 C 0.19 -1.58 0.16 -1.38 0.16 -1.17 C 0.16 -0.44 0.55 0.03 1.42 0.08 C 1.25 0.75 1.16 1.27 1.16 1.59 L 1.59 1.88 L 1.72 1.72 C 1.67 1.61 1.66 1.48 1.66 1.31 C 1.66 1.05 1.7 0.67 1.86 0.08 C 2.34 0.03 3.64 -0.33 4 -1.89 C 4.03 -2.08 4.06 -2.27 4.06 -2.44 C 4.06 -3.03 3.8 -3.52 3.16 -3.52 C 2.16 -3.52 1.94 -2.17 1.91 -2.06 L 1.47 -0.16 C 0.91 -0.2 0.72 -0.55 0.72 -1.03 C 0.72 -1.73 1.03 -2.77 1.77 -3.3 Z M 1.89 -0.16 L 2.36 -2.19 C 2.55 -3 2.8 -3.2 3.06 -3.2 C 3.36 -3.2 3.47 -2.94 3.47 -2.53 C 3.47 -1.78 3.12 -0.33 1.89 -0.16 Z M 1.89 -0.16 "/>
+<path d="M 1.48 1.62 C 1.67 1.19 1.78 0.66 1.89 0.09 C 3.25 -0.05 4.06 -1.23 4.06 -2.28 C 4.06 -3.05 3.56 -3.47 2.7 -3.52 C 2.78 -3.83 2.86 -4.11 2.94 -4.31 L 3.36 -5.55 L 2.98 -5.47 L 2.77 -5.48 C 2.64 -4.84 2.5 -4.17 2.38 -3.5 C 0.75 -3.41 0.16 -1.98 0.16 -1.19 C 0.16 -0.42 0.67 0.05 1.5 0.09 C 1.31 0.73 1.08 1.41 0.89 1.72 L 0.94 1.88 Z M 1.92 -0.14 C 2 -0.58 2.08 -1.02 2.17 -1.44 C 2.3 -1.98 2.47 -2.67 2.62 -3.28 C 3.27 -3.2 3.48 -2.73 3.48 -2.19 C 3.48 -2.02 3.47 -1.83 3.42 -1.64 C 3.28 -1.02 2.94 -0.22 1.92 -0.14 Z M 2.33 -3.28 C 2.17 -2.58 2.05 -1.94 1.92 -1.41 C 1.92 -1.41 1.78 -0.81 1.58 -0.14 C 0.95 -0.22 0.72 -0.7 0.72 -1.23 C 0.72 -1.88 1.12 -3.22 2.33 -3.28 Z M 2.33 -3.28 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 1.72 -0.73 L 1.72 -2.8 C 1.72 -3.16 1.72 -3.52 1.73 -3.59 C 1.73 -3.62 1.72 -3.62 1.7 -3.62 C 1.38 -3.42 1.06 -3.28 0.53 -3.03 C 0.55 -2.97 0.56 -2.91 0.62 -2.88 C 0.89 -2.98 1.03 -3.02 1.14 -3.02 C 1.23 -3.02 1.27 -2.88 1.27 -2.67 L 1.27 -0.73 C 1.27 -0.23 1.09 -0.2 0.69 -0.19 C 0.64 -0.16 0.64 -0.03 0.69 0.02 C 0.97 0 1.19 0 1.52 0 C 1.8 0 1.94 0 2.23 0.02 C 2.28 -0.03 2.28 -0.16 2.23 -0.19 C 1.83 -0.2 1.72 -0.23 1.72 -0.73 Z M 1.72 -0.73 "/>
@@ -255,10 +255,10 @@
 <use xlink:href="#glyph-1-1" x="285.925" y="89.681"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-8" x="221.257" y="24.714"/>
+<use xlink:href="#glyph-0-8" x="221.269" y="24.714"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-1-0" x="225.131" y="26.385"/>
+<use xlink:href="#glyph-1-0" x="225.119" y="26.385"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="256.962" y="77.29"/>

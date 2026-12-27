@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.53pt" height="166.44pt" viewBox="0 0 324.53 166.44">
 <!-- figure n15-lvpb-slice from figs/N15/n15-lvpb-slice.py, function slices; fig:lvpb-slice -->
-<metadata id="m3-figure">{"name": "n15-lvpb-slice", "source": "figs/N15/n15-lvpb-slice.py", "function": "slices", "labels": ["fig:lvpb-slice"], "sha256": "1a38ad91e5d40c569d9dbb73c5ef33c5c97227673ea598747c40e055ff05b6e2", "alt": "Two pictures. Left: axes |z| and |w|. An L-shaped region H is filled: the part left of a and the part above b. A thick segment on the horizontal axis goes from 0 to a hollow dot at a. Right: a filled region Omega under a curve that has a dent. A dashed circle B has its center at the point p on the curve. A thin line goes through a point v in Omega and through p. It leaves Omega at b, before p."}</metadata>
+<metadata id="m3-figure">{"name": "n15-lvpb-slice", "source": "figs/N15/n15-lvpb-slice.py", "function": "slices", "labels": ["fig:lvpb-slice"], "sha256": "b00408458f3c6d3bd6ee94433d3bfc659a1656e726c7396393ac72e46947fa86", "alt": "Two pictures. Left: axes |z| and |w|. An L-shaped region H is filled: the part left of a and the part above b. A thick segment on the horizontal axis goes from 0 to a hollow dot at a. Right: a filled region Omega under a curve that has a dent. A dashed circle B has its center at the point p on the curve. A thin line goes through a point v in Omega and through p. It leaves Omega at q, before p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,6 +38,9 @@
 <path d="M 2.42 -3.2 C 2.45 -3.34 2.53 -3.59 2.53 -3.69 C 2.53 -3.81 2.44 -3.89 2.19 -3.89 C 1.89 -3.89 1.89 -3.55 1.83 -3.25 L 1.72 -2.78 C 1.33 -2.5 1.03 -2.25 0.81 -1.97 C 0.84 -1.86 0.91 -1.81 1.06 -1.81 C 1.23 -2.05 1.41 -2.19 1.62 -2.36 L 0.81 1.28 C 0.77 1.5 0.64 1.59 0.39 1.64 L 0.23 1.66 C 0.2 1.67 0.16 1.67 0.16 1.72 L 0.16 1.88 L 0.17 1.89 C 0.17 1.89 0.72 1.84 1 1.84 C 1.31 1.84 1.84 1.86 1.84 1.86 L 1.86 1.84 L 1.86 1.69 C 1.86 1.66 1.84 1.64 1.81 1.62 L 1.67 1.61 C 1.55 1.59 1.34 1.55 1.41 1.28 L 1.75 -0.19 C 1.88 -0.06 2.11 0.08 2.33 0.08 C 2.89 0.08 3.36 -0.23 3.7 -0.66 C 4.14 -1.19 4.34 -1.72 4.34 -2.3 C 4.34 -2.95 4.12 -3.48 3.33 -3.48 C 2.92 -3.48 2.64 -3.33 2.42 -3.2 Z M 3.7 -2.17 C 3.7 -1.78 3.55 -1.23 3.23 -0.77 C 3.03 -0.44 2.72 -0.2 2.41 -0.2 C 2.2 -0.2 2 -0.3 1.83 -0.53 L 2.34 -2.84 C 2.55 -2.97 2.78 -3.12 3.08 -3.12 C 3.62 -3.12 3.7 -2.56 3.7 -2.17 Z M 3.7 -2.17 "/>
 </g>
 <g id="glyph-1-5">
+<path d="M 1.86 1.28 C 1.8 1.5 1.69 1.59 1.44 1.64 L 1.28 1.66 C 1.25 1.67 1.2 1.67 1.2 1.72 L 1.2 1.88 L 1.22 1.89 C 1.22 1.89 1.77 1.84 2.06 1.84 C 2.36 1.84 2.91 1.86 2.91 1.86 L 2.92 1.84 L 2.92 1.69 C 2.92 1.66 2.91 1.64 2.88 1.62 L 2.72 1.61 C 2.61 1.59 2.39 1.55 2.45 1.28 L 3.53 -3.34 C 3.53 -3.38 3.55 -3.42 3.55 -3.45 C 3.55 -3.53 3.48 -3.55 3.45 -3.55 C 3.39 -3.55 3.3 -3.52 3.2 -3.39 L 2.97 -3.06 C 2.8 -3.31 2.55 -3.48 2.22 -3.48 C 1.38 -3.48 0.16 -2.53 0.16 -1.17 C 0.16 -0.58 0.34 0.08 1.09 0.08 C 1.47 0.08 1.86 -0.11 2.36 -0.8 L 2.38 -0.78 Z M 2.73 -2.62 C 2.73 -2.5 2.58 -1.88 2.42 -1.42 C 2.25 -0.91 1.55 -0.25 1.25 -0.25 C 0.94 -0.25 0.83 -0.81 0.83 -1.25 C 0.83 -2.2 1.44 -3.2 2.25 -3.2 C 2.53 -3.2 2.73 -2.94 2.73 -2.62 Z M 2.73 -2.62 "/>
+</g>
+<g id="glyph-1-6">
 <path d="M 0.19 -0.16 L 0.16 0 L 0.17 0.02 C 0.53 0.02 0.84 0 1.14 0 C 1.44 0 1.55 0.02 2.23 0.02 C 3.75 0.02 4.3 -0.78 4.44 -1.45 C 4.45 -1.56 4.47 -1.66 4.47 -1.75 C 4.47 -2.33 4.09 -2.69 3.55 -2.86 L 3.55 -2.88 C 3.97 -3.08 4.38 -3.48 4.45 -3.91 C 4.48 -4.02 4.5 -4.11 4.5 -4.2 C 4.5 -4.67 4.23 -5.14 3.06 -5.14 C 2.8 -5.14 2.44 -5.12 2.14 -5.12 C 1.84 -5.12 1.53 -5.12 1.17 -5.14 L 1.16 -5.12 L 1.12 -4.95 C 1.12 -4.92 1.12 -4.91 1.17 -4.91 L 1.39 -4.89 C 1.66 -4.88 1.73 -4.84 1.73 -4.7 C 1.73 -4.66 1.73 -4.61 1.72 -4.56 L 0.94 -0.56 C 0.89 -0.28 0.81 -0.25 0.48 -0.23 L 0.25 -0.22 C 0.22 -0.22 0.2 -0.19 0.19 -0.16 Z M 1.97 -2.64 L 2.5 -2.64 C 3.39 -2.64 3.77 -2.19 3.77 -1.61 C 3.77 -1.52 3.75 -1.41 3.73 -1.31 C 3.61 -0.73 3.3 -0.25 2.14 -0.25 C 1.69 -0.25 1.56 -0.33 1.56 -0.52 C 1.56 -0.55 1.56 -0.58 1.58 -0.62 Z M 2.33 -4.53 C 2.38 -4.78 2.39 -4.86 3.06 -4.86 C 3.44 -4.86 3.89 -4.69 3.89 -4.09 C 3.89 -4.02 3.88 -3.92 3.86 -3.81 C 3.72 -3.14 3.22 -2.91 2.58 -2.91 L 2.02 -2.91 Z M 2.33 -4.53 "/>
 </g>
 <g id="glyph-2-0">
@@ -184,13 +187,13 @@
 <use xlink:href="#glyph-1-4" x="252.808" y="63.432"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="236.213" y="69.735"/>
+<use xlink:href="#glyph-1-5" x="236.213" y="67.924"/>
 </g>
 <g fill="#962c6a">
 <use xlink:href="#glyph-0-4" x="249.351" y="117.725"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="288.394" y="20.471"/>
+<use xlink:href="#glyph-1-6" x="288.394" y="20.471"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="224.864" y="158.462"/>
