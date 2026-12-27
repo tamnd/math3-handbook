@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-ratd-gaussian.py in Vietnamese.
+alt:
+  p5-ratd-gaussian: "Một đường cong đi xuống theo sai số bình phương D từ 0 đến 1. Đường cong rất cao ở gần 0, có độ cao 1 tại D = 0.25 và kết thúc ở độ cao 0 tại D = 1. Bốn điểm tô đặc cho 2, 3, 4 và 8 ô nằm phía trên đường cong, ở các độ cao 1, 1.58, 2 và 3. Hai điểm rỗng cho các lưới có độ rộng 2 và 1 cũng nằm phía trên đường cong, ở các độ cao 1.27 và 2.10."

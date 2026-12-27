@@ -1,0 +1,12 @@
+key: dixon1969
+type: article
+authors: [John D. Dixon]
+title: The probability of generating the symmetric group
+journal: Mathematische Zeitschrift
+volume: 110
+number: 3
+year: 1969
+pages: 199-205
+doi: 10.1007/BF01110210
+open: false
+note: Proves that two random permutations of n points generate the alternating or the symmetric group with a probability that tends to 1.

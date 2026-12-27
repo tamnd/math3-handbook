@@ -116,5 +116,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Pictures: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.8, 5.2 to 5.5 and 6.2 to 6.7.
 - Hopf algebras: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5 and 3.2 to 3.4. Then read Chapter 4 and Sections 6.2, 9.2, 9.3 and 9.6.
 - Enrichment and coends, a path that you can read first: Sections 1.2 and 1.5, and Chapters 7 and 8.
-- The path to F25 Tensor Categories: Chapters 1 to 6, and Sections 8.2 to 8.6, 9.2 to 9.7, 11.4 and 12.7.
+- The path to F25 Tensor Categories: Chapters 1 to 6, and Sections 8.2 to 8.6, 9.2 to 9.7, 11.4, 12.2 and 12.7.
 - A course of one semester: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.4, 4.2 to 4.5 and 4.8. Then read Sections 5.2 to 5.6, 6.2 to 6.6, 9.2, 9.3 and 10.2 to 10.6.

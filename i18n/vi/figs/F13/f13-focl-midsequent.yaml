@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-focl-midsequent.py in Vietnamese.
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+alt:
+  f13-focl-midsequent: "Hai phép suy dẫn của “H, P(c) và P(d)”. Bên trái: hai nhánh, một nhánh cho c và một nhánh cho d. Mỗi nhánh đi từ một tiên đề, qua một bước cho “hoặc” và một bước cho “tồn tại”, đến “H, P(c)” hoặc đến “H, P(d)”, và quy tắc cho “và” nối hai nhánh ở cuối. Bên phải: hai nhánh kết thúc với “H chỉ số c, P(c)” và “H chỉ số d, P(d)”, quy tắc cho “và” nối chúng thành dãy suy diễn giữa “H chỉ số c, H chỉ số d, P(c) và P(d)”, được đánh dấu trong hình, và hai bước cho “tồn tại”, với các hạng thức c và d, đứng cuối cùng."

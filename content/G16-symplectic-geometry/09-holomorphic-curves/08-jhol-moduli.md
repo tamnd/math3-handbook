@@ -8,7 +8,7 @@ In @sec:jhol-spheres the structure $J$ was special, and we could write down all 
 
 Let $(M, \omega)$ have the dimension $2n$, let $J$ be compatible, and let $A$ be a class of spheres. The space of the $J$-holomorphic maps $u \colon S^2 \to M$ in the class $A$ has the *expected dimension*
 $$ 2n + 2c_1(A) . $$ {#eq:jhol-dimension}
-Here $c_1(A)$ is the number $c_1(u)$ of @def:jhol-chern-number. The formula is *stated*. It is the index of a linear operator, the derivative of the equation $u_t = J(u)u_s$ [@wendl2010, Definition 4.2]. For a general $J$ the space of the maps that do not factor through a map of degree at least $2$ is a manifold of this dimension.
+Here $c_1(A)$ is the number $c_1(u)$ of @def:jhol-chern-number. The formula is *stated*. It is the index of a linear operator, the derivative of the equation $u_t = J(u)u_s$ [@wendl2010, Definition 4.2]. For a generic $J$ the space of the maps that do not factor through a map of degree at least $2$ is a manifold of this dimension.
 
 We can test the formula with lines in $\mathbb{C}P^n$. The maps $[\zeta a + b]$ with independent $a, b \in \mathbb{C}^{n + 1}$ depend on $2n + 2$ complex numbers, up to a common factor. This gives $2(2n + 2) - 2 = 4n + 2$ real parameters. And $2n + 2(n + 1)$ is the same number.
 
@@ -26,29 +26,29 @@ The theorem goes back to Gromov [@gromov1985]. The lecture notes [@wendl2010, Se
 
 1. *The start.* For $J_0 = j \oplus J_T$ the spheres are the fibers, and exactly one goes through each point. We proved this.
 2. *Regular structures.* For most $J$ the space $\mathcal{M}(A, J)$ is a manifold of dimension $2n$. The structure $J_0$ is one of the regular ones. By @thm:jhol-compatible there is a path $J_t$ from $J_0$ to a regular $J_1$. For most paths, the union of the spaces $\mathcal{M}(A, J_t)$ over $t$ is a manifold of dimension $2n + 1$. Its boundary consists of $\mathcal{M}(A, J_0)$ and $\mathcal{M}(A, J_1)$. This step is stated.
-3. *Compactness.* The class $A$ has the least positive area, as we show below. So @cor:jhol-no-bubble says that the union in step 2 is compact. This rests on Gromov's theorem.
+3. *Compactness.* The class $A$ has the least positive symplectic area, as we show below. So @cor:jhol-no-bubble says that the union in step 2 is compact. This rests on Gromov's theorem.
 4. *The count.* The evaluation map on the union is a homotopy between the two evaluation maps, in a wide sense: its domain may change its shape with $t$. The number of the preimages of a regular value, modulo $2$, is the same at both ends. For $J_0$ it is $1$. So for $J_1$ it is odd, and no point of $M$ is missed.
 5. *All structures.* Let $J$ be arbitrary and $x \in M$. There are regular $J_k \to J$, and $J_k$-spheres $u_k$ in the class $A$ with $u_k(\zeta_k) = x$. By @cor:jhol-no-bubble we may assume that they converge on $S^2$ to a $J$-sphere $u$, and that $\zeta_k \to \zeta$. Then $u(\zeta) = x$.
 
 @fig:jhol-moduli shows step 4. If a sphere could disappear without a partner, the count would change. By the compactness in step 3 this cannot happen.
 
 ::: figure fig:jhol-moduli {fig=g16-jhol-moduli width=0.75}
-The spheres through one point $x$ for a path of structures $J_t$, as points over $t$. At the start there is one. New spheres appear in pairs, and they disappear in pairs, so the number over a general $t$ is odd: here it is $1$, then $3$, then $1$.
+The spheres through one point $x$ for a path of structures $J_t$, as points over $t$. At the start there is one. New spheres appear in pairs, and they disappear in pairs, so the number over a generic $t$ is odd: here it is $1$, then $3$, then $1$.
 :::
 
 The least area is a fact that we can prove now.
 
 ::: lemma lem:jhol-least-area (The least area in the product) {lean="none: Mathlib has no integration of forms on surfaces"}
-Let $v = (\varphi, w) \colon S^2 \to S^2 \times T$ be a smooth sphere. Then its area for $\sigma \oplus \omega_T$ is $a\deg\varphi$. So no sphere in $S^2 \times T$ has an area strictly between $0$ and $a$.
+Let $v = (\varphi, w) \colon S^2 \to S^2 \times T$ be a smooth sphere. Then its *symplectic area*, the integral $\int v^*(\sigma \oplus \omega_T)$, is $a\deg\varphi$. So no smooth sphere in $S^2 \times T$ has a symplectic area strictly between $0$ and $a$.
 :::
 
 ::: proof
-The area is $\int\varphi^*\sigma + \int w^*\omega_T$, and the first term is $a\deg\varphi$. Since $S^2$ is simply connected, $w$ lifts to a smooth map $\tilde w \colon S^2 \to \mathbb{R}^{2n - 2}$ (@thm:covr-lifting-criterion). There $\omega_T$ becomes $\omega_0$, which is exact. So the second term is $0$ by the theorem of Stokes.
+The symplectic area is $\int\varphi^*\sigma + \int w^*\omega_T$, and the first term is $a\deg\varphi$. Since $S^2$ is simply connected, $w$ lifts to a smooth map $\tilde w \colon S^2 \to \mathbb{R}^{2n - 2}$ (@thm:covr-lifting-criterion). There $\omega_T$ becomes $\omega_0$, which is exact. So the second term is $0$ by the theorem of Stokes.
 :::
 
 This is the point where the torus is important. In $S^2 \times N$ with a closed manifold $N$ that contains spheres of small area, a sphere of the class $A$ may split into a bubble in $N$ and a rest. Then step 3 fails, and other tools are needed.
 
-In Chapter 10 the theorem meets @thm:jhol-monotonicity. There a ball of the radius $r$ sits in $S^2 \times T$, and $J$ is the image of $J_0$ on it. The theorem gives a sphere of the area $a$ through the center of the ball. By monotonicity the part in the ball has at least the area $\pi r^2$. So $\pi r^2 \le a$.
+In Chapter 10 the theorem meets @thm:jhol-monotonicity. There a ball of the radius $r$ sits in $S^2 \times T$, and $J$ is the image of the standard complex structure of $\mathbb{C}^n$ on it. The theorem gives a sphere of the area $a$ through the center of the ball. By monotonicity the part in the ball has at least the area $\pi r^2$. So $\pi r^2 \le a$.
 
 ::: check chk:jhol-moduli
 1. Find the expected dimension of the space of parametrized conics in $\mathbb{C}P^2$, and compare it with a direct count of coefficients.

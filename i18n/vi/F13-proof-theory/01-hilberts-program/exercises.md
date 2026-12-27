@@ -99,7 +99,7 @@ Gọi $\mathsf{PA}^{+}$ là $\mathsf{PA}$ với tiên đề $\mathrm{Con}_{\math
 Cho $\alpha$ là một danh sách đệ quy nguyên thủy các tiên đề của $\mathsf{PA}$. Cho $\mathrm{Ax}^{*}(y)$ nói rằng: “có một số $n$ sao cho $y = \alpha(n)$ và không phép suy dẫn nào của $0 = 1$ chỉ dùng các tiên đề $\alpha(0), \dots, \alpha(n)$.”
 
 1. Chỉ ra rằng $\mathrm{Ax}^{*}(y)$ đúng khi và chỉ khi $y$ là mã của một tiên đề của $\mathsf{PA}$.
-2. Cho $\mathrm{Con}^{*}$ nói rằng không phép suy dẫn nào có mọi giả thiết mở đều thỏa mãn $\mathrm{Ax}^{*}$ lại kết thúc bằng $0 = 1$. Chỉ ra rằng $\mathsf{PA}$ chứng minh $\mathrm{Con}^{*}$. Bạn có thể dùng sự kiện sau: $\mathsf{PA}$ chứng minh rằng không phép suy dẫn nào không có giả thiết mở lại kết thúc bằng $0 = 1$.
+2. Cho $\mathrm{Con}^{*}$ nói rằng không phép suy dẫn nào có mọi giả thiết mở đều thỏa mãn $\mathrm{Ax}^{*}$ lại kết thúc bằng $0 = 1$. Chỉ ra rằng $\mathsf{PA}$ chứng minh $\mathrm{Con}^{*}$. Bạn có thể dùng kết quả sau: $\mathsf{PA}$ chứng minh rằng không phép suy dẫn nào không có giả thiết mở lại kết thúc bằng $0 = 1$.
 3. Vì sao điều này không trái với @thm:hilp-second?
 :::
 

@@ -1,0 +1,12 @@
+key: gomory1958
+type: article
+authors: [Ralph E. Gomory]
+title: Outline of an algorithm for integer solutions to linear programs
+journal: Bulletin of the American Mathematical Society
+volume: 64
+number: 5
+year: 1958
+pages: 275-278
+doi: 10.1090/S0002-9904-1958-10224-4
+open: true
+note: Announces a method that adds rounded inequalities to a linear program until its solution is integer.

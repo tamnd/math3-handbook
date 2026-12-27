@@ -16,6 +16,6 @@ Chapter 11 builds models from indiscernible sequences. F13 finds interpolants in
 
 ## Other books
 
-- [@marker2002, Sections 2.1 to 2.4]: compactness, chains and first examples; Sections 5.1 and 5.2 have partition theorems and indiscernible sequences.
-- [@tentziegler2012, Chapters 2 and 3]: compactness and preservation theorems in a short form; Section 5.1 has indiscernible sequences.
-- [@hodges1993, Chapter 6]: amalgamation, preservation and interpolation; Chapter 11 has indiscernible sequences.
+- Compactness, chains and first examples [@marker2002, Sections 2.1 to 2.4]; Sections 5.1 and 5.2 have partition theorems and indiscernible sequences.
+- Compactness and preservation theorems in a short form [@tentziegler2012, Chapters 2 and 3]; Section 5.1 has indiscernible sequences.
+- Amalgamation, preservation and interpolation [@hodges1993, Chapter 6]; Chapter 11 has indiscernible sequences.

@@ -1,0 +1,12 @@
+key: wainer1970
+type: article
+authors: [Stanley S. Wainer]
+title: "A classification of the ordinal recursive functions"
+journal: Archiv für Mathematische Logik und Grundlagenforschung
+volume: 13
+issue: 3-4
+year: 1970
+pages: 136-153
+doi: 10.1007/BF01973619
+open: false
+note: Shows that the fast-growing functions below epsilon-zero classify the functions that are defined by recursion along ordinals below epsilon-zero.

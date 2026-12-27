@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-delz-geodesic.py in Vietnamese.
+'(a)~a convex cone': '(a)~một nón lồi'
+'(b)~a set with a dent': '(b)~một tập có một chỗ lõm'
+alt:
+  g16-delz-geodesic: "Hai khung. Bên trái là một nón được tô có đỉnh ở phía dưới bên trái, và trong đó có một đoạn thẳng màu xanh lam giữa hai chấm đen và một đường nét đứt màu cam có một chỗ gấp khúc ở phía trên đoạn thẳng. Bên phải là một tập được tô có một chỗ lõm ở phía trên, và một đường màu xanh lam từ p đến q gấp khúc tại góc e của chỗ lõm."

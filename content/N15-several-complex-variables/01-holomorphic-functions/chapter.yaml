@@ -1,0 +1,5 @@
+title: Holomorphic functions of several variables and Cauchy's formula on polydiscs
+budget: 35
+concepts: [polydisc, distinguished-boundary, holomorphic-function-several, biholomorphic-domains, form-of-type-pq, dbar-equation, cartan-uniqueness-theorem, circular-domain]
+figures: [n15-hsev-real, n15-hsev-polydisc, n15-hsev-torus, n15-hsev-lines, n15-hsev-zero, n15-hsev-types, n15-hsev-iterates, n15-hsev-boundary]
+sources: [hormander1990, range1986, krantz2001, osgood1899, poincare1907a, reinhardt1921, cartan1931, rosayrudin1988, forstnerickutzschebauch2022, mathlib2026]

@@ -1,0 +1,11 @@
+key: edmonds1970
+type: chapter
+authors: [Jack Edmonds]
+title: Submodular Functions, Matroids, and Certain Polyhedra
+booktitle: 'Combinatorial Optimization: Eureka, You Shrink! (Lecture Notes in Computer Science 2570)'
+publisher: Springer
+year: 2003
+pages: 11-26
+doi: 10.1007/3-540-36478-1_2
+open: false
+note: Reprint of the paper of 1970. It has polymatroids, the greedy algorithm and the intersection of two polymatroids.

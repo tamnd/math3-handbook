@@ -1,0 +1,12 @@
+key: lawler1975
+type: article
+authors: [Eugene L. Lawler]
+title: Matroid intersection algorithms
+journal: Mathematical Programming
+volume: 9
+number: 1
+year: 1975
+pages: 31-56
+doi: 10.1007/bf01681329
+open: false
+note: Algorithms for a largest and for a heaviest common independent set of two matroids.

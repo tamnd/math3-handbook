@@ -1,0 +1,5 @@
+# The labels of figs/P6/p6-mrep-filtration.py in Vietnamese.
+'path of $B$': 'quỹ đạo của $B$'
+'$B$ and $\xi$': '$B$ và $\xi$'
+alt:
+  p6-mrep-filtration: "Hai khung. Khung thứ nhất vẽ hai trục thời gian nằm ngang từ 0 đến 2, phía trên mỗi trục là một dải. Dải trên, có nhãn F t, màu xanh nhạt và ghi quỹ đạo của B ở cả trước và sau thời điểm 1. Dải dưới, có nhãn G t, giống như vậy cho đến thời điểm 1, nơi một mũi tên từ một chấm có nhãn xi = cộng hoặc trừ 1 chỉ xuống nó; sau 1 nó có màu cam và ghi B và xi. Khung thứ hai vẽ hai quỹ đạo có thể có của N: cả hai bằng 0 cho đến thời điểm 1, tại đó một quỹ đạo nhảy tới 1 và quỹ đạo kia nhảy tới -1, với một chấm rỗng ở cuối phần nằm ngang và một chấm đặc ở đầu mức mới."
