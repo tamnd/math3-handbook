@@ -78,7 +78,7 @@ With the sign $=$ the replacement of terms by variables can fail. For example, l
 ## The search has no computable bound
 
 ::: proposition prop:focl-no-bound (No computable bound on the terms) {lean="none: this undecidability result is not in Mathlib"}
-No program computes, for each sentence $\exists \vec x \, A$ with $A$ free of quantifiers, a number $N$ with this property: if $\exists \vec x \, A$ is valid, then finitely many closed instances of $A$ with terms of depth at most $N$ are valid together.
+No program computes, for each sentence $\exists \vec x \, A$ with $A$ free of quantifiers, a number $N$ with this property: if the sentence is valid, then so is a finite set of closed instances of $A$ with terms of depth at most $N$.
 :::
 
 ::: proof

@@ -33,11 +33,13 @@ A *sequent* is a finite set $\Gamma$ of formulas in negation normal form. We wri
 A *derivation* is a finite tree of sequents in which each step is an instance of a rule. In rules 2 to 5 the new formula of the conclusion is the *main formula*, and the formulas that it replaces are the *minor formulas*. The variable $y$ in rule 4 is the *eigenvariable*, and $C$ in rule 6 is the *cut formula*.
 :::
 
+@fig:focl-rules shows the rules as small trees.
+
 ::: figure fig:focl-rules {fig=f13-focl-rules width=1.0}
 The six rules of the calculus. The premises stand above the bar and the conclusion below it. The axiom has no premise, and the rule for $\vee$ has two forms, one for each part.
 :::
 
-A sequent stands for the disjunction of its formulas, so a comma means "or". @fig:focl-rules shows the rules. The [[one-sided-sequent-calculus]] has no rule that adds a formula and no rule that joins two copies. The first will be a lemma. The second is part of the definition, because sequents are sets. For the rule for $\exists$ with $\Gamma$ containing $\exists x \, A$ this gives the step
+A sequent stands for the disjunction of its formulas, so a comma means "or". The [[one-sided-sequent-calculus]] has no rule that adds a formula and no rule that joins two copies. The first will be a lemma. The second is part of the definition, because sequents are sets. For the rule for $\exists$ with $\Gamma$ containing $\exists x \, A$ this gives the step
 $$ \dfrac{\Gamma, \exists x \, A, A[t/x]}{\Gamma, \exists x \, A} $$
 which keeps the main formula for later use with another term. We say that the main formula is *kept*. All rules with a main formula may keep it.
 
