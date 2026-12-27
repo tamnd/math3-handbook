@@ -16136,6 +16136,116 @@
   home: N23/12-best-uniform-approximation/08-chba-rational
   prerequisites: [rational-function-type]
   mathlib: none
+- id: second-modulus-of-continuity
+  term:
+    en: second modulus of continuity
+    vi: môđun liên tục bậc hai
+  forms:
+    en: [second moduli of continuity, second modulus]
+    vi: []
+  home: N23/13-jackson-and-bernstein/02-jkbn-moduli
+  prerequisites: [modulus-of-continuity]
+  mathlib: none
+- id: zygmund-class
+  term:
+    en: Zygmund class
+    vi: lớp Zygmund
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/02-jkbn-moduli
+  prerequisites: [second-modulus-of-continuity]
+  mathlib: none
+- id: favard-constant-theorem
+  term:
+    en: Favard's inequality
+    vi: bất đẳng thức Favard
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/03-jkbn-jackson
+  prerequisites: [trigonometric-polynomial]
+  mathlib: none
+- id: jackson-theorem
+  term:
+    en: Jackson's theorem
+    vi: định lý Jackson
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/03-jkbn-jackson
+  prerequisites: [modulus-of-continuity, favard-constant-theorem]
+  mathlib: none
+- id: riesz-interpolation-formula
+  term:
+    en: interpolation formula of M. Riesz
+    vi: công thức nội suy M. Riesz
+  forms:
+    en: [formula of M. Riesz]
+    vi: []
+  home: N23/13-jackson-and-bernstein/05-jkbn-inequalities
+  prerequisites: [trigonometric-polynomial]
+  mathlib: none
+- id: bernstein-derivative-inequality
+  term:
+    en: Bernstein's inequality for trigonometric polynomials
+    vi: bất đẳng thức Bernstein cho đa thức lượng giác
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/05-jkbn-inequalities
+  prerequisites: [riesz-interpolation-formula]
+  mathlib: none
+- id: markov-brothers-inequality
+  term:
+    en: Markov brothers' inequality
+    vi: bất đẳng thức anh em Markov
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/05-jkbn-inequalities
+  prerequisites: [bernstein-derivative-inequality, chebyshev-polynomial]
+  mathlib: none
+- id: inverse-approximation-theorem
+  term:
+    en: inverse theorem of approximation
+    vi: định lý ngược của lý thuyết xấp xỉ
+  forms:
+    en: [inverse theorems of approximation]
+    vi: []
+  home: N23/13-jackson-and-bernstein/06-jkbn-inverse
+  prerequisites: [bernstein-derivative-inequality, zygmund-class]
+  mathlib: none
+- id: saturation-class
+  term:
+    en: saturation class
+    vi: lớp bão hòa
+  forms:
+    en: [saturation classes]
+    vi: []
+  home: N23/13-jackson-and-bernstein/08-jkbn-saturation
+  prerequisites: [fejer-kernel]
+  mathlib: none
+- id: lethargy-theorem
+  term:
+    en: lethargy theorem
+    vi: định lý về sự hội tụ chậm tùy ý
+  forms:
+    en: []
+    vi: []
+  home: N23/13-jackson-and-bernstein/08-jkbn-saturation
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
+- id: bernstein-constant
+  term:
+    en: Bernstein constant
+    vi: hằng số Bernstein
+  forms:
+    en: ["Bernstein's constant"]
+    vi: []
+  home: N23/13-jackson-and-bernstein/09-jkbn-absolute-value
+  prerequisites: [best-uniform-approximation]
+  mathlib: none
 - id: double-layer-potential
   term:
     en: double layer potential

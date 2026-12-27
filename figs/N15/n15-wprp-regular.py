@@ -20,8 +20,8 @@ assert order(lambda z, w: z * w, (0, 1)) is None and order(lambda z, w: z * w, V
 assert order(lambda z, w: z - w * w, U) == 1 and order(lambda z, w: z - w * w, (0, 1)) == 2
 ALT = ("Two panels with a horizontal z-axis and a vertical w-axis. On the left both axes are thick, since they are the "
        "zero set of zw, and an arrow v goes from 0 to the upper right between them. On the right a thick parabola "
-       "opens to the right. The arrow v at 0 crosses it, with the words order 1, and the vertical arrow is its tangent, "
-       "with the words order 2.")
+       "opens to the right. The arrow v starts on it at 0 and runs inside it, with the words order 1, and the vertical "
+       "arrow lies on its tangent at 0, with the words order 2.")
 
 
 @figure("n15-wprp-regular", size=(FULL, 2.3), panels=2, alt=ALT)

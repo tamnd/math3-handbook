@@ -1,0 +1,9 @@
+key: traubvygen2024
+type: book
+authors: [Vera Traub, Jens Vygen]
+title: "Approximation Algorithms for Traveling Salesman Problems"
+publisher: Cambridge University Press
+year: 2024
+doi: 10.1017/9781009445436
+open: false
+note: "A textbook on tours with and without directions and on paths, with the relaxations, the algorithms and the newer theorems. The ratio 17 + ε for costs with a direction is in this book."

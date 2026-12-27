@@ -9,7 +9,7 @@ title: Summary
 - $\mathcal{O}_n$ is Noetherian and factorial (@thm:wprp-noetherian), and it is regular of dimension $n$ (@cor:wprp-dimension). Germs without a common factor have none at near points (@prop:wprp-coprime).
 - An element $F$ of a module of germs is a combination of the generators on a fixed polydisc, with coefficients that are at most $C \sup|F|$ (@thm:wprp-bounds). So modules of germs are closed (@thm:wprp-closure), and finitely many members of a family generate all (@cor:wprp-families).
 - Where the discriminant is not $0$, the zeros are locally holomorphic (@prop:wprp-discriminant). For $n = 2$ the zeros of an irreducible polynomial are the values of one series $h(z^{1/d})$ (@thm:wprp-puiseux), and the Newton polygon gives the first terms (@prop:wprp-newton).
-- Zeros at different points over $z' = 0$ give factors (@lem:wprp-hensel). In general linear coordinates $\mathcal{O}_n/I$ is a finite extension of $\mathcal{O}_d$ with $d = \dim \mathcal{O}_n/I$ (@thm:wprp-noether).
+- Zeros at different points over $z' = 0$ give factors (@lem:wprp-hensel). After a suitable linear change of coordinates $\mathcal{O}_n/I$ is a finite extension of $\mathcal{O}_d$ with $d = \dim \mathcal{O}_n/I$ (@thm:wprp-noether).
 
 ## Symbols
 
