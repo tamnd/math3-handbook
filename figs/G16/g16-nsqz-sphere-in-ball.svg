@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="133.21pt" viewBox="0 0 356.5 133.21">
 <!-- figure g16-nsqz-sphere-in-ball from figs/G16/g16-nsqz-sphere-in-ball.py, function draw; fig:nsqz-sphere-in-ball -->
-<metadata id="m3-figure">{"name": "g16-nsqz-sphere-in-ball", "source": "figs/G16/g16-nsqz-sphere-in-ball.py", "function": "draw", "labels": ["fig:nsqz-sphere-in-ball"], "sha256": "98cdb401ed41fc6df193d7a9994c52050a831a91cd84c0ac163c91c6be0d244e", "alt": "Two panels. On the left a rectangle with thin gray vertical lines, a blue disc in it, and an orange curve from the lower to the upper side through the center of the disc. On the right the blue disc in a larger size with the part of the orange curve in it. A dot marks the center."}</metadata>
+<metadata id="m3-figure">{"name": "g16-nsqz-sphere-in-ball", "source": "figs/G16/g16-nsqz-sphere-in-ball.py", "function": "draw", "labels": ["fig:nsqz-sphere-in-ball"], "sha256": "e7751d0bbe96312a88f052aec669e829823425274aa0fd58798462efec284836", "alt": "Two panels. On the left a rectangle with six thin gray vertical lines, a blue circle in it, and an orange curve from the lower to the upper side through the center of the circle. On the right the blue circle in a larger size with the part of the orange curve in it. A dot marks the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

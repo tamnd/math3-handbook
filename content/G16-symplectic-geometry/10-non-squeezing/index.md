@@ -37,8 +37,8 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 we use the linear theorem (@thm:slin-nonsqueezing), from Chapter 2 the symplectomorphism that moves one point to another (@thm:darb-transitive), and from Chapter 3 the rule that a symplectomorphism carries orbits to orbits (@eq:hflw-transport). Only @sec:nsqz-curves uses Chapter 9 (@thm:jhol-spheres-exist, @thm:jhol-monotonicity).
+From Chapter 1 we use the linear theorem (@thm:slin-nonsqueezing), from Chapter 2 the symplectomorphism that moves one point to another (@thm:darb-transitive), and from Chapter 3 Hamiltonian fields. Only @sec:nsqz-curves uses Chapter 9 (@thm:jhol-spheres-exist, @thm:jhol-monotonicity).
 
-From other volumes we use a smooth step (@lem:pou-step), global solutions and smooth dependence for differential equations (@prop:exu-linear-growth, @cor:dep-ck), the degree of a map of spheres (@thm:cell-degree-properties), the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli) and the density of trigonometric sums (@cor:sw-trigonometric).
+From other volumes we use a smooth step (@lem:pou-step), global solutions and smooth dependence for differential equations (@prop:exu-linear-growth, @cor:dep-ck) and the degree of a map of spheres (@thm:cell-degree-properties). The limit needs the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli) and the density of trigonometric sums (@cor:sw-trigonometric).
 
 The signs are those of the volume. We write $z = q + ip$, $\omega_0 = \sum_j dq_j \wedge dp_j$ and $\lambda = \sum_j p_j \, dq_j$. The field of $H$ is $X_H = -i\nabla H$. So the flow of $\pi|z|^2$ is $e^{-2\pi it}z$, and it runs clockwise in each plane $(q_j, p_j)$. Balls and cylinders are open.

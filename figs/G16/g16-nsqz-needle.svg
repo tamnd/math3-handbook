@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.45pt" height="205.82pt" viewBox="0 0 345.45 205.82">
-<!-- figure g16-nsqz-needle from figs/G16/g16-nsqz-needle.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "g16-nsqz-needle", "source": "figs/G16/g16-nsqz-needle.py", "function": "draw", "labels": [], "sha256": "cb65135d29f823346a4ed331d8cfeb843e83ad348dd0f0604cf7bc2c009589e9", "alt": "Three panels. In the first a blue circle and a narrow gray vertical strip through its middle. In the second a long thin blue ellipse that lies inside the strip. In the third the same long ellipse in blue and a small gray disc in its middle, which the ellipse leaves at the top and at the bottom."}</metadata>
+<!-- figure g16-nsqz-needle from figs/G16/g16-nsqz-needle.py, function draw; fig:nsqz-needle -->
+<metadata id="m3-figure">{"name": "g16-nsqz-needle", "source": "figs/G16/g16-nsqz-needle.py", "function": "draw", "labels": ["fig:nsqz-needle"], "sha256": "cb65135d29f823346a4ed331d8cfeb843e83ad348dd0f0604cf7bc2c009589e9", "alt": "Three panels. In the first a blue circle and a narrow gray vertical strip through its middle. In the second a long thin blue ellipse that lies inside the strip. In the third the same long ellipse in blue and a small gray disc in its middle, which the ellipse leaves at the top and at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

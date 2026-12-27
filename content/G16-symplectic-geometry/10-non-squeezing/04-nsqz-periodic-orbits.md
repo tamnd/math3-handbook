@@ -43,7 +43,9 @@ Then $g$ is smooth and falls from $m$ to $0$, with $g = m$ for $u \le w$ and $g 
 
 *The function in the cylinder.* Let $H = G \circ \varphi^{-1}$ on the open set $\varphi(B^{2n}(r))$, and $H = 0$ on the complement of the compact set $\varphi(A)$. The two open sets cover $\mathbb{R}^{2n}$, and on their intersection both definitions give $0$. So $H$ is smooth, and its support is a compact subset of $\varphi(A) \subset Z(1)$. Also $0 \le H \le m$, and $H = m$ on the open set $\varphi(\{ \pi|z|^2 < w \})$.
 
-*The contradiction.* By @thm:nsqz-periodic there is an orbit $x$ of $H$ with $x(t + 1) = x(t)$ that is not constant. At points outside $\varphi(B^{2n}(r))$ the field $X_H$ is $0$, so the orbits through these points are constant. By uniqueness $x$ stays in $\varphi(B^{2n}(r))$. By @eq:hflw-transport the loop $y = \varphi^{-1} \circ x$ is an orbit of $G$. It has the period $1$ and is not constant. By @eq:nsqz-radial-orbits, $y(1) = e^{-2\pi i g'(u)}y(0)$ with $y(0) \ne 0$. So $g'(u)$ is an integer, and it lies in $(-1, 0]$. This gives $g'(u) = 0$, and then $y$ is constant. This is a contradiction.
+*The contradiction.* By @thm:nsqz-periodic there is an orbit $x$ of $H$ with $x(t + 1) = x(t)$ that is not constant. At points outside $\varphi(B^{2n}(r))$ the field $X_H$ is $0$, so the orbits through these points are constant. By uniqueness $x$ stays in $\varphi(B^{2n}(r))$. Let $y = \varphi^{-1} \circ x$. Since $\varphi$ keeps the form and $G = H \circ \varphi$, for each vector $w$
+$$ \omega_0(\dot y, w) = \omega_0(\dot x, d\varphi_y w) = dH_x(d\varphi_y w) = dG_y(w) . $$ {#eq:nsqz-carry}
+So $y$ is an orbit of $G$. It has the period $1$ and is not constant. By @eq:nsqz-radial-orbits, $y(1) = e^{-2\pi i g'(u)}y(0)$ with $y(0) \ne 0$. So $g'(u)$ is an integer, and it lies in $(-1, 0]$. This gives $g'(u) = 0$, and then $y$ is constant. This is a contradiction.
 :::
 
 ::: example ex:nsqz-slow-ball (A slow function on a ball that is too large)

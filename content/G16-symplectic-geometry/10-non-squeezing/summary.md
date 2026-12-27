@@ -17,12 +17,17 @@ title: Summary
 
 | Symbol | Meaning | Section |
 |---|---|---|
-| $E_N$, $E_N^+$, $E^0$, $E_N^-$ | the loops $\sum_k x_ke^{-2\pi ikt}$ with $\lvert k\rvert \le N$, and their parts with $k > 0$, $k = 0$ and $k < 0$ | @sec:nsqz-loops |
+| $E_N$ | the loops $\sum_k x_ke^{-2\pi ikt}$ with $\lvert k\rvert \le N$ | @sec:nsqz-loops |
+| $E_N^+$, $E^0$, $E_N^-$ | the parts of $E_N$ with $k > 0$, with $k = 0$ and with $k < 0$ | @sec:nsqz-loops |
 | $P_N$ | the projection of continuous loops on $E_N$ | @sec:nsqz-loops |
-| $\lVert x\rVert_2$, $\lVert x\rVert$ | the norm by the integral of $\lvert x\rvert^2$, and the norm with the weights $2\pi\lvert k\rvert$ | @sec:nsqz-loops |
-| $\Phi$, $\Phi_N$ | the action $\int_x\lambda - \int K(x)$ of a loop, and its restriction to $E_N$ | @sec:nsqz-loops |
+| $\lVert . \rVert_2$ | the norm by the integral of $\lvert x\rvert^2$ | @sec:nsqz-loops |
+| $\lVert . \rVert$ | the norm of a loop with the weights $2\pi\lvert k\rvert$ | @sec:nsqz-loops |
+| $\Phi$ | the action $\int_x\lambda - \int K(x)$ of a loop $x$ | @sec:nsqz-loops |
+| $\Phi_N$ | the restriction of $\Phi$ to $E_N$ | @sec:nsqz-loops |
 | $q$ | the quadratic form $\lvert z_1\rvert^2 + M^{-2}\sum_{j \ge 2}\lvert z_j\rvert^2$ | @sec:nsqz-extension |
 | $K$ | the function $m - H$ inside $\{ q < 1 \}$ and $f(q)$ outside | @sec:nsqz-extension |
-| $\Gamma_N$, $\Sigma_N$ | the small sphere in $E_N^+$ and the large half ball | @sec:nsqz-extension |
-| $\beta$, $\rho$ | the lower bound of $\Phi$ on $\Gamma_N$, and the size of $\Sigma_N$ | @sec:nsqz-extension |
+| $\Gamma_N$ | the small sphere in $E_N^+$ | @sec:nsqz-extension |
+| $\Sigma_N$ | the large half ball | @sec:nsqz-extension |
+| $\beta$ | the lower bound of $\Phi$ on $\Gamma_N$ | @sec:nsqz-extension |
+| $\rho$ | the size of $\Sigma_N$ | @sec:nsqz-extension |
 | $\kappa$ | the distance of the frequencies at infinity from resonance | @sec:nsqz-linking |
