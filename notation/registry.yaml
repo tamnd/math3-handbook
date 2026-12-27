@@ -18310,3 +18310,23 @@ symbols:
     meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
     concept: influence-function
     volume: P7
+  # F13 Proof Theory, Chapter 2
+  - latex: '\vdash^{.}_{.} .'
+    meaning: 'the sequent on the right has a derivation of height at most the upper index in which each cut formula has a rank less than the lower index'
+    concept: cut-rank
+    volume: F13
+  - latex: '\operatorname{rk}(.)'
+    meaning: 'the rank of a formula in negation normal form, 0 for a literal and one more than the largest rank of a part otherwise'
+    concept: cut-rank
+    volume: F13
+  - latex: '2_k'
+    meaning: 'the tower of k twos, with 2_0 = 1 and 2_{k+1} = 2^{2_k}; the form 2_k(d) has d on top'
+    volume: F13
+  - latex: 'A^H'
+    meaning: 'the Herbrand normal form of a prenex sentence A'
+    concept: herbrand-normal-form
+    volume: F13
+  - latex: 'T^S'
+    meaning: 'the Skolemization of a theory T, with Skolem function symbols and their axioms'
+    concept: skolemization
+    volume: F13
