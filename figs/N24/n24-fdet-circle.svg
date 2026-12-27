@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.85pt" height="176.43pt" viewBox="0 0 319.85 176.43">
 <!-- figure n24-fdet-circle from figs/N24/n24-fdet-circle.py, function circle; fig:fdet-circle -->
-<metadata id="m3-figure">{"name": "n24-fdet-circle", "source": "figs/N24/n24-fdet-circle.py", "function": "circle", "labels": ["fig:fdet-circle"], "sha256": "e546d4f44a59494d3e6d9ea66b701a6b8dc1a2d50f0fe633ed5a239817af11f2", "alt": "Left: three curves over the angle from -pi to pi, all at most 1. The solid one, for r = 0.5, has a small dip at 0 and touches 1 on both sides. The dashed one, for r = 1, touches 1 at -pi/3 and pi/3 and falls to 0 at the angle 0. The dotted one, for r = 2, is near 0 for large angles and touches 1 at the angle 0. Right: three circles around 0 with the radii 0.5, 1 and 2, and a thick circle with center 1 and radius 1. Dots mark the points where the thick circle meets the others."}</metadata>
+<metadata id="m3-figure">{"name": "n24-fdet-circle", "source": "figs/N24/n24-fdet-circle.py", "function": "circle", "labels": ["fig:fdet-circle"], "sha256": "f37417213d9dab5b4d589b36f3c4ce38cb11fffb652c61e640a237f299461170", "alt": "Left: three curves over the angle from -pi to pi, all at most 1. The solid one, for r = 0.5, has a small dip at 0 and touches 1 on both sides. The dashed one, for r = 1, touches 1 at -pi/3 and pi/3 and falls to 0 at the angle 0. The dotted one, for r = 2, is near 0 for large angles and touches 1 at the angle 0. Right: three circles around 0 with the radii 0.5, 1 and 2, and a thick circle with center 1 and radius 1. Dots mark the points where the thick circle meets the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -178,13 +178,13 @@
 <use xlink:href="#glyph-3-5" x="47.247" y="84.136"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-0" x="109.418" y="54.982"/>
+<use xlink:href="#glyph-3-0" x="122.846" y="104.119"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-1" x="113.985" y="54.982"/>
+<use xlink:href="#glyph-3-1" x="127.413" y="104.119"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-3-6" x="120.422" y="54.982"/>
+<use xlink:href="#glyph-3-6" x="133.85" y="104.119"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="77.308" y="168.745"/>
