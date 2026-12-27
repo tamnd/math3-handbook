@@ -6,7 +6,7 @@ This section writes the logarithmic integral of T1 with the function $S$ of this
 
 ## The logarithmic integral {#sec:asxp-link-li link=T1}
 
-The prime number theorem (@rem:cheb-pnt) says that the number $\pi(x)$ of primes up to $x$ is asymptotic to $\operatorname{li}(x) = \int_2^x \frac{dt}{\ln t}$. By @sec:cheb-limits it is also asymptotic to $\frac{x}{\ln x}$. The two functions are not equally good, and an asymptotic expansion says why. T3 proves by parts, in @prop:anpt-li-expansion, that
+The prime number theorem (@rem:cheb-pnt) says that the number $\pi(x)$ of primes up to $x$ is asymptotic to $\frac{x}{\ln x}$. It is also asymptotic to $\operatorname{li}(x) = \int_2^x \frac{dt}{\ln t}$, because the quotient of the two functions tends to 1. But they are not equally good, and an asymptotic expansion says why. T3 proves by parts, in @prop:anpt-li-expansion, that
 $$ \operatorname{li}(x) \sim \frac{x}{\ln x} \sum_{n=0}^{\infty} \frac{n!}{(\ln x)^n} \qquad (x \to \infty) . $$ {#eq:asxp-li}
 
 This is Euler's series again, now with positive terms. Let $x > 1$ and $L = \ln x$. We take the integral from 0 instead of 2, with a principal value at $t = 1$: we leave out $(1 - \varepsilon, 1 + \varepsilon)$ and let $\varepsilon \to 0$. This adds the constant $\int_0^2 \frac{dt}{\ln t} = 1.0451637801$. With $t = x e^{-s}$ we get
