@@ -18695,6 +18695,9 @@ symbols:
     meaning: 'the function a \mapsto \langle a, \nu_i\rangle - c_i, which is 0 on the facet number i of a Delzant polytope'
     concept: delzant-polytope
     volume: G16
+    local:
+      - scope: A9/08-weyl-group
+        meaning: 'the simple reflection of the simple root \alpha_i'
   - latex: 'M_\Delta'
     meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
     concept: symplectic-toric-manifold

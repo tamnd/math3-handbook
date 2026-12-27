@@ -167,19 +167,19 @@ example {n : ℕ} (U : Matrix (Fin n) (Fin n) ℂ)
   refine ⟨mem_doublyStochastic_iff_sum.mpr ⟨fun i j => ?_, fun i => ?_, fun j => ?_⟩, fun i => ?_⟩
   · exact Complex.normSq_nonneg _
   · have h := congrFun (congrFun h1 i) i
-    simp only [mul_apply, conjTranspose_apply, one_apply_eq, Complex.star_def,
+    simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply_eq, Complex.star_def,
       Complex.mul_conj] at h
     simp only [of_apply]
     exact_mod_cast h
   · have h := congrFun (congrFun h2 j) j
-    simp only [mul_apply, conjTranspose_apply, one_apply_eq, Complex.star_def,
+    simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply_eq, Complex.star_def,
       ← Complex.normSq_eq_conj_mul_self] at h
     simp only [of_apply]
     exact_mod_cast h
-  · rw [mul_apply]
+  · rw [Matrix.mul_apply]
     push_cast
     refine Finset.sum_congr rfl fun j _ => ?_
-    rw [mul_diagonal, conjTranspose_apply, Complex.star_def, ← Complex.mul_conj]
+    rw [Matrix.mul_diagonal, Matrix.conjTranspose_apply, Complex.star_def, ← Complex.mul_conj]
     ring
 ```
 :::
