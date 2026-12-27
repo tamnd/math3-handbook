@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.56pt" height="190.44pt" viewBox="0 0 298.56 190.44">
 <!-- figure n24-tplz-hankel from figs/N24/n24-tplz-hankel.py, function hankel; fig:tplz-hankel -->
-<metadata id="m3-figure">{"name": "n24-tplz-hankel", "source": "figs/N24/n24-tplz-hankel.py", "function": "hankel", "labels": ["fig:tplz-hankel"], "sha256": "4606be040b05a3da962688800166d972da72217a3a374187ffdea02895054e43", "alt": "Four sequences of dots for n = 1 to 9 on a logarithmic scale from 10 to the power -20 up to 10. All start between 1.2 and 2.5. The lowest one, for the symbol e^z, falls faster and faster and is near 10 to the power -19 at 9. The three others, for the Hilbert corners of the sizes 20, 200 and 2000, fall much more slowly. At 9 they are near 10 to the power -8, 4 times 10 to the power -5, and 10 to the power -3."}</metadata>
+<metadata id="m3-figure">{"name": "n24-tplz-hankel", "source": "figs/N24/n24-tplz-hankel.py", "function": "hankel", "labels": ["fig:tplz-hankel"], "sha256": "c702360a16900126f389801de0ca8018ac088b299b30e0ef1dbf44ade855e0e0", "alt": "Four sequences of dots for k = 1 to 9 on a logarithmic scale from 10 to the power -20 up to 10. All start between 1.2 and 2.5. The lowest one, for the symbol e^z, falls faster and faster and is near 10 to the power -19 at 9. The three others, for the Hilbert corners of the sizes 20, 200 and 2000, fall much more slowly. At 9 they are near 10 to the power -8, 4 times 10 to the power -5, and 10 to the power -3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
