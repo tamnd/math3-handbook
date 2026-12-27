@@ -21,7 +21,7 @@ The first map fuses the central element $z$ of $P$ and an element that is not ce
 Can one step be enough? A subgroup $Q \le P$ whose normalizer contains such a $g$ with $x \in Q$ also contains $y$. But $x$ and $y$ generate $P$, so $Q = P$. The normalizer of $P$ is $P$ itself, and $x$ and $y$ are not conjugate in $P$. So we need at least two steps.
 :::
 
-The element $g_2g_1$ normalizes neither $V_1$ nor $V_2$. Still its effect on $\langle x \rangle$ is a product of two maps, and each of them is visible in the normalizer of a subgroup of $P$. The theorem says that this is always so.
+The element $g_2g_1$ normalizes neither $V_1$ nor $V_2$. Still its effect on $\langle x \rangle$ is a product of two maps, and each of them is visible in the normalizer of a subgroup of $P$.
 
 ## Local subgroups
 
@@ -94,7 +94,7 @@ so $w \in N_G(C)$. Since $C$ is fully normalized, $c_w : C \to P$ is good with o
 If $A \ne 1$, then all $Q_i$ contain a conjugate of $A$, so they are not 1. The groups $N_G(Q_i)$ are $p$-local subgroups. So the $p$-local subgroups determine the fusion of all subgroups other than 1. This is the reason for the word *local*: to know which elements of $P$ are conjugate in a large group, one needs only the normalizers of the $p$-subgroups.
 
 ::: example ex:fusn-s4-alperin (The fusion of $S_4$)
-Let $G = S_4$ and $P = D_4$. Which fully normalized subgroups $Q$ give maps that $P$ does not give? For $Q = P$ and $Q = U$ the normalizer in $S_4$ is $P$. The subgroup $\langle r \rangle$ has the normalizer $P$, and so has $\langle r^2 \rangle$. For $Q = \langle s \rangle$ with $s = (1\ 3)$ the normalizer is $U$. The conjugates $\langle rs \rangle$ and $\langle r^3s \rangle$ of $\langle r^2 \rangle$ are not fully normalized. Only $Q = V$ with $N_G(V) = S_4$ remains. So each map $c_g : A \to P$ of $S_4$ is a product of maps from $P$ and maps on $V$.
+Let $G = S_4$ and $P = D_4$. Which fully normalized subgroups $Q$ give maps that $P$ does not give? For $Q = P$ and $Q = U$ the normalizer in $S_4$ is $P$. The subgroup $\langle r \rangle$ has the normalizer $P$, and so has $\langle r^2 \rangle$. For $Q = \langle s \rangle$ with $s = (1\ 3)$ the normalizer is $U$. The same holds for $\langle r^2s \rangle$, a conjugate of $\langle s \rangle$ in $P$. The conjugates $\langle rs \rangle$ and $\langle r^3s \rangle$ of $\langle r^2 \rangle$ are not fully normalized. For $Q = 1$ the only map is the identity. Only $Q = V$ with $N_G(V) = S_4$ remains. So each map $c_g : A \to P$ of $S_4$ is a product of maps from $P$ and maps on $V$.
 
 This explains the parts 3 and 2 in Section 5.1. The part 3 comes from the six permutations of $r^2, rs, r^3s$ in $N_G(V)/C_G(V)$, and the part 2 from the conjugation in $P$.
 :::

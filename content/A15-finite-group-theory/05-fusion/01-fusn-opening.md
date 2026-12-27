@@ -21,7 +21,7 @@ The order of $\mathrm{GL}_3(2)$ is $168 = 8 \cdot 21$. A Sylow 2-subgroup consis
 $$
 x = I + E_{12}, \qquad y = I + E_{23}, \qquad z = I + E_{13} .
 $$ {#eq:fusn-matrices}
-Then $xy$ has order 4 and $(xy)^2 = z$. The elements of order 2 are $z$, $x$, $xz$, $y$, $yz$. Section 2.6 showed that $\mathrm{GL}_3(2)$ has 21 elements of order 2, all conjugate. So we get one class of five elements again.
+Then $xy$ has order 4 and $(xy)^2 = z$. The elements of order 2 are $z$, $x$, $xz$, $y$, $yz$. Let $g \in \mathrm{GL}_3(2)$ have order 2. Then $(g - I)^2 = g^2 - I = 0$ and $g \ne I$, so $g - I$ has rank 1. All such $g$ have the same Jordan form, so they are conjugate. We get one class of five elements again.
 :::
 
 In all five groups the elements $r$ and $r^{-1}$ of order 4 are conjugate already in $P$. So only the elements of order 2 distinguish the groups.
@@ -46,11 +46,9 @@ The quotient $N_G(V)/C_G(V)$ measures this. It is isomorphic to a group of permu
 
 In $S_4$ the group $V$ is normal, and $S_4$ acts on it with all six permutations. The group $U$ contains the transpositions $s$ and $r^2s$ and the element $r^2$ of another cycle type. So no element of $S_4$ or $S_5$ moves $r^2$ within $U$. In $\mathrm{GL}_3(2)$ and $A_6$ both groups have an action of order 6. We verify this for $\mathrm{GL}_3(2)$ in Section 5.5.
 
-The table suggests a rule: the two numbers for $V$ and $U$ determine the parts. Four pairs of numbers are possible. The pairs $(6, 2)$ and $(2, 6)$ differ only by the names of $V$ and $U$, because $D_4$ has an automorphism that exchanges them. So there should be three patterns, and the five groups show all of them.
+The table suggests a rule: the two numbers for $V$ and $U$ determine the parts. Four pairs of numbers are possible. The pairs $(6, 2)$ and $(2, 6)$ differ only by the names of $V$ and $U$, because $D_4$ has an automorphism that exchanges them. So the rule would give three patterns, and the five groups show all of them.
 
 But is the rule true? An element $g$ of a large group can send $s$ to $rs$ without normalizing $U$ or $V$. Such elements could create fusion that the two numbers do not see. The theorem of Alperin in Section 5.4 excludes this. Section 5.5 then shows that among all subgroups of $D_4$ only $V$ and $U$ can contribute more than $P$ itself.
-
-A last remark on the table: $S_5$ is five times as large as $S_4$, but it has no new fusion. The fusion describes only a part of the group, the part that one sees at the prime 2.
 
 ::: check chk:fusn-opening
 1. The group $S_4 \times \mathbb{Z}/3$ also has $D_4$ as a Sylow 2-subgroup. What are the last three entries of its row?

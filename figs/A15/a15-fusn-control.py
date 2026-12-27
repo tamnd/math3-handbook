@@ -32,7 +32,7 @@ P = {mul(a, b) for a in (cyc(), x, mul(x, x)) for b in (cyc(), y, mul(y, y))}
 assert conj(g, x) == y and conj(g, y) == cyc([7, 1, 2]) and conj(c0, y) == y
 assert {conj(n, u) for u in P} == P and conj(n, x) == y and {conj(g, u) for u in P} != P
 ALT = ("Three boxes. On the left P with the elements x = (1 2 3) and y = (4 5 6). On the right, in a large frame with the name C_G(y), above the group "
-       "g P g inverse with the elements y and (7 1 2), and below again P with y and x. An arrow g goes from the left box to the upper right box, an "
+       "g P g inverse with the elements y = g x g inverse and g y g inverse, and below again P with y = n x n inverse and n y n inverse. An arrow g goes from the left box to the upper right box, an "
        "arrow c from there down to the lower right box, and an arrow n = cg from the left box to the lower right box.")
 
 

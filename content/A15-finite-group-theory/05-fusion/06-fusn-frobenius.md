@@ -56,10 +56,8 @@ Now let $x$ and $y = kxk^{-1}$ be elements of $R$ with $k \in K$. By 5 there is 
 The group $R$ is normal in $P$. If $R \ne 1$, then by @lem:pgrp-basic there is a normal subgroup $R_1 < R$ of $P$ such that $P$ acts as the identity on $R/R_1$. So $[R, P] \le R_1 < R$, a contradiction. Hence $R = 1$.
 :::
 
-Compare the last step with the proof of Burnside's theorem. There $P$ was central in $N_G(P)$, and one transfer to $P$ gave the complement. Here one transfer gives only an abelian quotient. The group $O^p(G)$ collects all steps of a chain of such quotients at once.
-
 ::: example ex:fusn-not-nilpotent (Where the condition fails)
-In $S_4$ the subgroup $V$ is normal, and $N_G(V)/C_G(V) \cong S_3$ is not a 2-group. In $\mathrm{SL}_2(3)$ the Sylow subgroup $Q_8$ is normal. The centralizer of $Q_8$ is $\{I, -I\}$, and the quotient has order 12. So neither group is 2-nilpotent. In both cases one subgroup violates 3, and all other subgroups satisfy it. In $S_4$ each other 2-subgroup $Q \ne 1$ has a normalizer that is a 2-group, a conjugate of $P$ or of $U$. For $\mathrm{SL}_2(3)$ a cyclic subgroup of order 4 has the normalizer $Q_8$. So the subgroups in 3 must include the larger ones.
+In $S_4$ the subgroup $V$ is normal, and $N_G(V)/C_G(V) \cong S_3$ is not a 2-group. In $\mathrm{SL}_2(3)$ the Sylow subgroup $Q_8$ is normal. The centralizer of $Q_8$ is $\{I, -I\}$, and the quotient has order 12. So neither group is 2-nilpotent. In both cases one subgroup violates 3, and all other subgroups satisfy it. In $S_4$ each other 2-subgroup $Q \ne 1$ has a normalizer that is a 2-group, a conjugate of $P$ or of $U$. For $\mathrm{SL}_2(3)$ a cyclic subgroup of order 4 has the normalizer $Q_8$. So it is not enough to test condition 3 for the small subgroups $Q$.
 
 The group $\mathrm{SL}_2(3)$ shows one more thing. Its Sylow 2-subgroup has a single element $-I$ of order 2, and this element is fused to no other. The fusion takes place among the elements of order 4: all six of them are conjugate.
 :::
@@ -73,7 +71,7 @@ The group $G$ is $p$-nilpotent if and only if $N_G(P) = PC_G(P)$ and no subgroup
 :::
 
 ::: proof
-Let $G$ be $p$-nilpotent. By 3 of the theorem $N_G(P)/PC_G(P)$ is a $p$-group. Its order is prime to $p$, so it is 1. For each $Q \le P$ the quotient $N_G(Q)/QC_G(Q)$ is a $p$-group. By @lem:fusn-embedded it has no strongly $p$-embedded subgroup, since a $p$-group has only one Sylow $p$-subgroup. So $Q$ is not essential.
+Let $G$ be $p$-nilpotent. By 3 of the theorem $N_G(P)/PC_G(P)$ is a $p$-group. Its order is prime to $p$, so it is 1. For each $Q \le P$ the quotient $N_G(Q)/QC_G(Q)$ is a $p$-group. If it is 1, it has no strongly $p$-embedded subgroup by definition. Otherwise it has none by @lem:fusn-embedded, since a $p$-group has only one Sylow $p$-subgroup. So $Q$ is not essential.
 
 Conversely let the two conditions hold. By @thm:fusn-essential each map $c_g : A \to P$ is a product of maps from $N_G(P) = PC_G(P)$, and these are maps from $P$. So $P$ controls fusion, and $G$ is $p$-nilpotent.
 :::

@@ -42,7 +42,7 @@ $$ {#eq:fusn-extension}
 Then $\varphi$ is the restriction of a morphism $N_\varphi \to P$ of $\mathcal{F}$.
 :::
 
-The group $N_\varphi$ contains $A$. It is the largest subgroup of $N_P(A)$ to which $\varphi$ can extend. For if $\psi : D \to P$ extends $\varphi$ and $u \in D \cap N_P(A)$, then $\varphi c_u\varphi^{-1}$ is conjugation with $\psi(u)$. So 2 says that each extension that is not excluded for this reason exists.
+The group $N_\varphi$ contains $A$. It is the largest subgroup of $N_P(A)$ to which $\varphi$ can extend. For if $\psi : D \to P$ extends $\varphi$ and $u \in D \cap N_P(A)$, then $\varphi c_u\varphi^{-1}$ is conjugation with $\psi(u)$. So 2 says that each extension that is not excluded for this reason exists. Broto, Levi and Oliver use a longer definition [@broto2003], and the two are equivalent [@aschbacher2011, Part I].
 
 ::: theorem thm:fusn-saturated (Groups give saturated systems) {lean="none: not in Mathlib"}
 If $P$ is a Sylow $p$-subgroup of a finite group $G$, then $\mathcal{F}_P(G)$ is saturated.
@@ -55,8 +55,6 @@ Let $\mathcal{F} = \mathcal{F}_P(G)$. By @lem:fusn-fully-normalized each subgrou
 
 2. Let $\varphi = c_g : A \to B$ with $gAg^{-1} = B$. Let $u \in N_\varphi$. Then $gug^{-1} \in N$, and on $B$ it acts like $\varphi c_u\varphi^{-1}$. By the definition of $N_\varphi$ there is a $t \in N_P(B)$ with the same action on $B$, so $gug^{-1} \in tC$. Hence $gN_\varphi g^{-1}$ lies in the subgroup $M = N_P(B)C$ of $N$. The group $N_P(B)$ is a Sylow $p$-subgroup of $M$. So there is an $m \in M$ with $m(gN_\varphi g^{-1})m^{-1} \le N_P(B)$. Write $m = tc$ with $t \in N_P(B)$ and $c \in C$. Conjugation with $t^{-1}$ maps $N_P(B)$ to itself, so $c(gN_\varphi g^{-1})c^{-1} \le N_P(B)$. The map $c_{cg} : N_\varphi \to P$ is a morphism of $\mathcal{F}$. On $A$ it is equal to $c_g = \varphi$, because $c$ centralizes $B$.
 :::
-
-The proof is the proof of @thm:fusn-abelian once more. There $N_\varphi$ was all of $P$.
 
 Many theorems hold for saturated systems without a group. Definitions of fully normalized and essential subgroups can be made with $\operatorname{Aut}_{\mathcal{F}}$ in place of $N_G/C_G$, and Alperin's theorem remains true [@aschbacher2011, Part I]. For $P = D_4$ this gives three saturated systems up to isomorphism, and @cor:fusn-dihedral shows a group for each. So on $D_4$ each saturated system comes from a finite group.
 
@@ -72,7 +70,7 @@ Why do topologists study these objects? A finite group $G$ has a classifying spa
 
 ## Two theorems of Glauberman
 
-Both theorems are used in the classification of the finite simple groups. We state them without proof, and later chapters say it each time when they use them.
+Both theorems are used in the classification of the finite simple groups. We state them without proof, and later chapters say so when they use them.
 
 *Control by one normalizer.* Thompson's theorem uses $J(P)$ and $Z(P)$. For odd $p$ Glauberman showed in 1968 that one characteristic subgroup, the center of $J(P)$, is often enough. Let no quotient of a subgroup of $G$ be isomorphic to $\mathbb{F}_p^2 \rtimes \mathrm{SL}_2(p)$. Then $N_G(Z(J(P)))$ controls fusion in $P$ [@glauberman1968]. The excluded group is itself a counterexample. For $p = 3$ let $G = \mathbb{F}_3^2 \rtimes \mathrm{SL}_2(3)$, of order 216. Here $P$ has order 27, $J(P) = P$, and $Z(P)$ has order 3. The normal subgroup $\mathbb{F}_3^2$ is essential, and its eight elements of order 3 are fused. Only two of them lie in $Z(P)$. The group $N_G(Z(P))$ maps $Z(P)$ to itself, so it does not control the fusion.
 

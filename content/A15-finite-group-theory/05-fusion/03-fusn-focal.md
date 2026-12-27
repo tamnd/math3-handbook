@@ -51,8 +51,6 @@ $$ {#eq:fusn-transfer-power}
 Now let $x \in P \cap G'$. The group $P/F$ is abelian, so $W(x) = F$. By @eq:fusn-transfer-power $x^{|G : P|} \in F$. The order of $xF$ in $P/F$ divides $|G : P|$, and it is a power of $p$. But $|G : P|$ is prime to $p$. So $x \in F$.
 :::
 
-The proof is the proof of @thm:tnsf-burnside with one change. There the factors $s_j^{-1}x^{r_j}s_j$ were equal to $x^{r_j}$. Here they are equal only modulo $F$, and $F$ is the smallest subgroup for which this holds.
-
 ## The largest abelian p-quotient
 
 ::: corollary cor:fusn-abelian-quotient (Abelian quotients from fusion) {lean="none: not in Mathlib in this form"}
@@ -87,7 +85,7 @@ The group $P$ is a Sylow $p$-subgroup of $H$. Two elements of $P$ are fused in $
 Statement 1 is a part of @thm:tnsf-abelian-sylow. The rest of that theorem, the decomposition $P = (P \cap G') \times (P \cap Z(N))$, does not hold for all $P$. In $S_4$ we have $N = P$, and $P \cap Z(N) = \{1, r^2\}$ lies inside $P \cap G' = V$.
 
 ::: example ex:fusn-focal-quaternion (A focal subgroup from a small subgroup)
-Let $G = \mathbb{F}_5^2 \rtimes \mathrm{SL}_2(3)$ and $p = 2$, as in @ex:fusn-quaternion. The subgroup $H = \mathrm{SL}_2(3)$ controls fusion in $P = Q_8$. An element of order 3 permutes the three subgroups of order 4 of $P$ in a cycle. So $H' = Q_8$, and $P \cap G' = P \cap H' = P$. Hence $G$ has no normal subgroup of index 2.
+Let $G = \mathbb{F}_5^2 \rtimes \mathrm{SL}_2(3)$ and $p = 2$, as in @ex:fusn-quaternion. The subgroup $H = \mathrm{SL}_2(3)$ controls fusion in $P = Q_8$. An element of order 3 permutes the three subgroups of order 4 of $P$ in a cycle. So $H'$ contains elements of two different subgroups of order 4, and $H' \ge Q_8$. The quotient $H/Q_8$ has order 3, so $H' = Q_8$, and $P \cap G' = P \cap H' = P$. Hence $G$ has no normal subgroup of index 2.
 :::
 
 ::: check chk:fusn-focal

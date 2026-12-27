@@ -91,21 +91,21 @@ Let $\bar h$ be such an element, and let $h \in N$ be a preimage. We claim that 
 $$
 Y = (Y \cap S)C = (Y \cap hSh^{-1})C .
 $$ {#eq:fusn-two-sylows}
-Both $Y \cap S$ and $Y \cap hSh^{-1}$ are Sylow $p$-subgroups of $Y$: each has the index $|C : Q|$ in $Y$, and this number is prime to $p$ since $Q = S \cap C$ is a Sylow subgroup of $C$. So they are conjugate in $Y$. By @eq:fusn-two-sylows an element of $Y$ is a product of an element of $Y \cap S$ and an element of $C$. The first factor normalizes $Y \cap S$, so we find a $c \in C$ with $Y \cap S = c(Y \cap hSh^{-1})c^{-1}$. Put $k = ch$ and $R = k^{-1}(Y \cap S)k$. Then $R \le S \le P$ and $kRk^{-1} = Y \cap S \le P$. The order of $R$ is $|Y \cap S|$, and this is larger than $|Q|$ because $Y > C$. Also $Q \le R$, because $k$ normalizes $Q$. So the map $c_k : R \to P$ is tame by induction, and its restriction to $Q$ is tame.
+Both $Y \cap S$ and $Y \cap hSh^{-1}$ are Sylow $p$-subgroups of $Y$. Each has the index $|C : Q|$ in $Y$. This number is prime to $p$, since $Q = S \cap C$ is a Sylow subgroup of $C$. So they are conjugate in $Y$. By @eq:fusn-two-sylows an element of $Y$ is a product of an element of $Y \cap S$ and an element of $C$. The first factor normalizes $Y \cap S$, so we find a $c \in C$ with $Y \cap S = c(Y \cap hSh^{-1})c^{-1}$. Put $k = ch$ and $R = k^{-1}(Y \cap S)k$. Then $R \le S \le P$ and $kRk^{-1} = Y \cap S \le P$. The order of $R$ is $|Y \cap S|$, and this is larger than $|Q|$ because $Y > C$. Also $Q \le R$, because $k$ normalizes $Q$. So the map $c_k : R \to P$ is tame by induction, and its restriction to $Q$ is tame.
 
 It follows that $g = d\,k_1^{\pm 1} \cdots k_n^{\pm 1}$ with $d \in C$ and such elements $k_i$, since the elements $\bar k_i = \bar h_i$ generate $\bar N$. Write $d = qe$ with $q \in Q \le P$ and $e \in C_G(Q)$. The map of $e$ on $Q$ is the identity, and the map of $q$ is a step with $Q_1 = P$. By facts 2 and 3 the map $c_g : Q \to Q$ is tame.
 :::
 
-The theorem has a practical side. To know all fusion in $P$, it is enough to know $N_G(P)$ and the normalizers of the essential subgroups. Condition 3 is strong. If $N_G(Q)/QC_G(Q)$ is a $p$-group or has a normal $p$-subgroup other than 1, then $Q$ is not essential.
+The theorem has a practical side. To know all fusion in $P$, it is enough to know $N_G(P)$ and the normalizers of the essential subgroups.
 
 ## The two parabolic subgroups of $\mathrm{GL}_3(2)$
 
 ::: example ex:fusn-gl3 (The essential subgroups of $\mathrm{GL}_3(2)$)
-Let $V_1$ and $V_2$ be the subgroups of $P$ in @eq:fusn-v1-v2. An element $g$ of $G = \mathrm{GL}_3(2)$ normalizes $V_1$ if and only if it fixes the vector $e_1$. The reason is that the image of $v - I$ is $\{0, e_1\}$ for each $v \ne I$ in $V_1$. In the same way $N_G(V_2)$ is the stabilizer of the plane $\langle e_1, e_2 \rangle$, the space of the vectors that $V_2$ fixes. So
+Let $V_1$ and $V_2$ be the subgroups of $P$ in @eq:fusn-v1-v2. An element $g$ of $G = \mathrm{GL}_3(2)$ normalizes $V_1$ if and only if it fixes the vector $e_1$. The reason is that $V_1$ consists of all $v$ with $ve_1 = e_1$ for which the image of $v - I$ lies in $\{0, e_1\}$. In the same way $N_G(V_2)$ is the stabilizer of the plane $\langle e_1, e_2 \rangle$, because $V_2$ consists of all elements that fix each vector of this plane. So
 $$
 N_G(V_1) = \left\{ \begin{pmatrix} 1 & * \\ 0 & B \end{pmatrix} \right\}, \qquad N_G(V_2) = \left\{ \begin{pmatrix} B & * \\ 0 & 1 \end{pmatrix} \right\}, \qquad B \in \mathrm{GL}_2(2) .
 $$ {#eq:fusn-parabolics}
-Both have order $4 \cdot 6 = 24$. Each $V_i$ is its own centralizer. The quotient $N_G(V_i)/V_i \cong \mathrm{GL}_2(2) \cong S_3$ has a strongly 2-embedded subgroup. Thus $V_1$ and $V_2$ are essential. The action on the three elements of order 2 of $V_i$ is faithful, and by @thm:schz-abelian the group $V_i$ has a complement. So $N_G(V_i) \cong S_4$.
+Both have order $4 \cdot 6 = 24$. Each $V_i$ is its own centralizer. The quotient $N_G(V_i)/V_i \cong \mathrm{GL}_2(2) \cong S_3$ has a strongly 2-embedded subgroup. Thus $V_1$ and $V_2$ are essential. In @eq:fusn-parabolics the matrices with zeros in place of the stars form a complement of $V_i$ that is isomorphic to $S_3$. It permutes the three elements of order 2 of $V_i$ in all six ways. So $N_G(V_i) \cong S_4$.
 
 There are no others. A subgroup $Q$ of order 2 has $C_P(Q) \not\le Q$, and the cyclic subgroup of order 4 has an automorphism group of order 2. So the essential subgroups are $V_1$ and $V_2$. In the Fano plane, $N_G(V_1)$ is the stabilizer of a point and $N_G(V_2)$ the stabilizer of a line through it, see @fig:fusn-gl3. These are the two classes of subgroups of order 24 in @ex:schz-two-classes.
 
@@ -116,7 +116,7 @@ A subgroup $H$ that controls fusion in $P$ contains $P$ and both normalizers, be
 Left: the Fano plane, with the point $e_1$ and the line $\{e_1, e_2, e_1 + e_2\}$ marked. Right: the stabilizer $N_G(V_1)$ of the point and the stabilizer $N_G(V_2)$ of the line have order 24. They meet in the stabilizer of both, the Sylow 2-subgroup $P$ of order 8.
 :::
 
-By the theorem every map in the fusion of $\mathrm{GL}_3(2)$ is a product of maps from these two stabilizers. In the opening we asked which subgroups cause the fusion in $D_4$. For any group $G$ with $P = D_4$ the same argument applies: only $V$ and $U$ can be essential, and each of them is essential exactly when $N_G(Q)/C_G(Q)$ has order 6. This proves that the table in Section 5.1 shows all patterns.
+By the theorem every map in the fusion of $\mathrm{GL}_3(2)$ is a product of maps from these two stabilizers.
 
 ::: corollary cor:fusn-dihedral (Three patterns) {lean="none: checked by the Go tests"}
 Let $P = D_4$ be a Sylow 2-subgroup of $G$, with the subgroups $V$ and $U$ of @eq:fusn-two-four-groups. The fusion of $G$ in $P$ is determined by the two numbers $|N_G(V)/C_G(V)|$ and $|N_G(U)/C_G(U)|$, and each of them is 2 or 6. The five elements of order 2 form three, two or one fused classes if none, one or both of the numbers are 6.

@@ -35,7 +35,7 @@ W = \{ v \in C_V(A_1) : v^p = 1 \} .
 $$
 This is a vector space over $\mathbb{F}_p$. We claim that $E_1$ acts faithfully on it. Let $x \in E_1$ fix $W$, and put $Y = C_V(A_1)$. Again $Y = [Y, x] \times C_Y(x)$. If $[Y, x] \ne 1$, it contains an element of order $p$. This element lies in $W$, but $x$ does not fix it, a contradiction. So $x$ fixes $Y = C_V(A_1)$, and Step 1 with $B = A_1$ gives $x = 1$.
 
-*Step 4. Eigenspaces.* Let $F$ be a finite extension of $\mathbb{F}_p$ that contains an element of order $q$, and let $W_F = F \otimes W$. The vectors fixed by $A$ are the solutions of a system of linear equations with coefficients in $\mathbb{F}_p$. So the dimension of this space is the same for $W$ over $\mathbb{F}_p$ and for $W_F$ over $F$. The elements of $E_1$ commute, and they satisfy $x^q = 1$. The polynomial $T^q - 1$ has $q$ different roots in $F$. So $W_F$ is the direct sum of the common eigenspaces
+*Step 4. Eigenspaces.* Let $F$ be a field that contains $\mathbb{F}_p$ and a root $\zeta$ of $1 + T + \cdots + T^{q-1}$ (@cor:rquo-root-exists). Since $q \ne 0$ in $F$, we have $\zeta \ne 1$, so $\zeta$ has order $q$. Let $W_F = F \otimes W$. The vectors fixed by $A$ are the solutions of a system of linear equations with coefficients in $\mathbb{F}_p$. So the dimension of this space is the same for $W$ over $\mathbb{F}_p$ and for $W_F$ over $F$. The elements of $E_1$ commute, and they satisfy $x^q = 1$. The polynomial $T^q - 1$ has $q$ different roots in $F$, so each $x \in E_1$ is diagonalizable on $W_F$. As in @thm:inv-simultaneous-diagonal, $W_F$ is the direct sum of the common eigenspaces
 $$
 W_\chi = \{ w \in W_F : xw = \chi(x)w \text{ for all } x \in E_1 \}, \qquad \chi : E_1 \to F^\times \text{ a homomorphism} .
 $$
@@ -102,7 +102,7 @@ Let $K/Q$ be the normal $p$-complement of $G/Q$. Then $G = KP$ and $K \cap P = Q
 
 *Step 5. $C_G(Q) \le Q$.* Let $C = C_G(Q)$. The group $Q$ is a Sylow $p$-subgroup of $K$, and $C \cap K$ is normal in $K$. So $Q \cap C = Z(Q)$ is a Sylow $p$-subgroup of $C \cap K$. It is central in $C \cap K$. By @thm:schz-abelian it has a complement $L$, and $C \cap K = Z(Q) \times L$. Here $L$ is the set of the elements of an order prime to $p$ in $C \cap K$. So $L$ is characteristic in $C \cap K$ and normal in $G$. By Step 3 $L = 1$. Thus $C \cap K = Z(Q)$ is a $p$-group. The quotient $C/(C \cap K)$ embeds in the $p$-group $G/K$. So $C$ is a normal $p$-subgroup of $G$, and $C \le Q$.
 
-*Step 6. If $P$ normalizes a subgroup $X$ with $Q < X \le K$, then $X = K$.* The product $PX$ is a subgroup. Suppose $PX < G$. By Step 1 it has a normal $p$-complement $L$. Both $L$ and $Q$ are normal in $PX$, and $L \cap Q = 1$. So $L \le C_G(Q) \le Q$, and $L = 1$. Then $PX$ is a $p$-group. But $|X : Q|$ is prime to $p$ and larger than 1, a contradiction. So $PX = G$. By Dedekind's rule $K = X(P \cap K) = XQ = X$.
+*Step 6. If $P$ normalizes a subgroup $X$ with $Q < X \le K$, then $X = K$.* The product $PX$ is a subgroup. Suppose $PX < G$. By Step 1 it has a normal $p$-complement $L$. Both $L$ and $Q$ are normal in $PX$, and $L \cap Q = 1$. So $L \le C_G(Q) \le Q$, and $L = 1$. Then $PX$ is a $p$-group. But $|X : Q|$ is prime to $p$ and larger than 1, a contradiction. So $PX = G$. By Dedekind's identity (@lem:schz-dedekind) $K = X(P \cap K) = XQ = X$.
 
 *Step 7. $K/Q$ is an elementary abelian $q$-group for a prime $q \ne p$.* The $p$-group $P$ acts on $K/Q$ by conjugation. This action is coprime, and a $p$-group is solvable. Let $q$ be a prime divisor of $|K/Q|$. By @thm:schz-coprime-action there is a Sylow $q$-subgroup $X/Q$ of $K/Q$ that $P$ normalizes. By Step 6 $X = K$, so $K/Q$ is a $q$-group. The elements $x$ with $x^q = 1$ in its center form a characteristic subgroup different from 1. By Step 6 again, this subgroup is $K/Q$.
 
@@ -120,7 +120,7 @@ $$ {#eq:fusn-many-fixed}
 The group $E\bar A = KA/Q$ is a semidirect product. It acts on $V$ by conjugation, since $Q$ centralizes $V$, and $E$ acts faithfully by Step 8. All assumptions of @lem:fusn-fixed-vectors hold. As $p$ is odd, $|V : C_V(A)| > |\bar A| = |A : A \cap Q|$. This contradicts @eq:fusn-many-fixed.
 :::
 
-The smallest counterexample is used in Steps 1 to 4, and the later steps use these four. That $p$ is odd is used only in the last lines. For $G = S_4$ and $p = 2$ all ten steps are correct up to that point. There $Q = V$, $K = A_4$ and $E$ has order 3. With $A = U$ we get $|V : C_V(A)| = 2 = |A : A \cap Q|$, and the two estimates agree.
+That the counterexample is a smallest one is used in Steps 1 to 4, and the later steps use these four. That $p$ is odd is used only in the last lines. For $G = S_4$ and $p = 2$ all ten steps are correct up to that point.
 
 ::: corollary cor:fusn-characteristic (Characteristic subgroups) {lean="none: not in Mathlib"}
 Let $p$ be odd, and let $P \ne 1$ be a Sylow $p$-subgroup of $G$. If $N_G(T)$ is $p$-nilpotent for each characteristic subgroup $T \ne 1$ of $P$, then $G$ is $p$-nilpotent.
