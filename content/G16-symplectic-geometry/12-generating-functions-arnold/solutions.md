@@ -63,7 +63,7 @@ title: Solutions
 ::: solution exr:genf-shear
 In the plane the displacement is $(a\sin 2\pi y, 0)$. The contractible fixed points have the displacement $0$ (@prop:genf-lift), so they are the points of the circles $y = 0$ and $y = \frac12$. All fixed points are the points where $a\sin 2\pi y$ is an integer. For $a < 1$ these are the same two circles. For each integer $k$ with $0 < |k| < a$ there are two more circles, and for $|k| = a$ there is one.
 
-The matrix $d\varphi - 1$ has the only nonzero entry $2\pi a\cos 2\pi y$ in the upper right corner. It is not invertible, so no fixed point is nondegenerate, and $\varphi$ is degenerate.
+The matrix $d\varphi - 1$ has at most one nonzero entry, $2\pi a\cos 2\pi y$ in the upper right corner. It is not invertible, so no fixed point is nondegenerate, and $\varphi$ is degenerate.
 :::
 
 ::: solution exr:genf-circle

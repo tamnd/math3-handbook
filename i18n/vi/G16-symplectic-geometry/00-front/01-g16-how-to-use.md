@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G16-symplectic-geometry/00-front/01-g16-how-to-use.md
-source_hash: "429914b1"
+source_hash: "945d44aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,9 +67,9 @@ Mỗi chương có cùng các phần.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.
-10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng. Bốn sao (★★★★) là các bài khó hơn, và mỗi bài như vậy lấy từ một bài báo hoặc một cuốn sách mà nó nêu tên. Không phải chương nào cũng có bài bốn sao. Mỗi bài tập có lời giải ở cuối chương của nó.
+10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng. Bốn sao (★★★★) là các bài khó hơn, và mỗi bài như vậy lấy từ một bài báo, một cuốn sách hoặc một tập bài giảng mà nó nêu tên. Không phải chương nào cũng có bài bốn sao. Mỗi bài tập có lời giải ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ mà cuốn sách này không có. Hai trong số đó là định lý compact cho các đường cong chỉnh hình và định lý nói rằng qua mỗi điểm của một số đa tạp có một mặt cầu chỉnh hình. Với mỗi định lý như vậy, văn bản nói rằng nó chỉ được phát biểu và nêu nguồn của nó. Một vài kết quả dựa trên một định lý được phát biểu, chẳng hạn chứng minh của chính Gromov trong Mục 10.3. Mỗi kết quả như vậy nêu tên định lý được phát biểu ngay trong những từ đầu tiên. Không chứng minh nào khác dựa trên một định lý như vậy.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ mà cuốn sách này không có. Hai trong số đó là định lý compact cho các đường cong chỉnh hình và định lý nói rằng qua mỗi điểm của một số đa tạp có một mặt cầu chỉnh hình. Với gần như mọi định lý như vậy, văn bản nêu nguồn, và trong phần lớn trường hợp, văn bản nói rằng định lý chỉ được phát biểu. Một vài kết quả dựa trên một định lý được phát biểu, chẳng hạn chứng minh của chính Gromov trong Mục 10.3. Mỗi kết quả như vậy nêu tên định lý được phát biểu ngay trong những từ đầu tiên. Không chứng minh nào khác dựa trên một định lý như vậy.
 
 Khi văn bản nói rằng một câu hỏi còn mở, nó cho ngày tháng. Năm 2026 một số bản thảo tuyên bố đã trả lời các câu hỏi của lĩnh vực này. Một bản thảo mà chưa có người phản biện nào đọc được nêu tên cùng ngày tháng của nó, và không chứng minh nào của cuốn sách dùng nó.
 

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/solutions.md
-source_hash: "4a4194cd"
+source_hash: "1ebac11f"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: solution exr:genf-shear
 Trong mặt phẳng, độ dịch chuyển là $(a\sin 2\pi y, 0)$. Các điểm bất động co rút được có độ dịch chuyển $0$ (@prop:genf-lift), nên chúng là các điểm của các đường tròn $y = 0$ và $y = \frac12$. Mọi điểm bất động là các điểm mà tại đó $a\sin 2\pi y$ là một số nguyên. Với $a < 1$ đó cũng là hai đường tròn này. Với mỗi số nguyên $k$ mà $0 < |k| < a$ có thêm hai đường tròn, và với $|k| = a$ có thêm một.
 
-Ma trận $d\varphi - 1$ có phần tử khác không duy nhất là $2\pi a\cos 2\pi y$ ở góc trên bên phải. Nó không khả nghịch, nên không điểm bất động nào là không suy biến, và $\varphi$ là suy biến.
+Ma trận $d\varphi - 1$ có nhiều nhất một phần tử khác không, đó là $2\pi a\cos 2\pi y$ ở góc trên bên phải. Nó không khả nghịch, nên không điểm bất động nào là không suy biến, và $\varphi$ là suy biến.
 :::
 
 ::: solution exr:genf-circle
