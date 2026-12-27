@@ -39,7 +39,7 @@ assert abs(Y.mean()) < 3 * math.sqrt(0.5 / 5000) and abs(Y.var() - 0.5) < 3 * ma
 assert -1.4 < X.min() and X.max() < 3.7 and HEIGHTS.max() < 0.8
 
 ALT = ("Two panels. The first one shows five random paths that start at the height 2 at the time 0. Two of them first "
-       "rise to about 3.5. All of them come down to 0 by about the time 4 and then wander around a dotted line at 0, "
+       "rise above 3. All of them come down to 0 by about the time 4 and then wander around a dotted line at 0, "
        "between about -1.2 and 2, up to the time 8. The "
        "second one shows a histogram of bars over the interval from -3 to 3, highest near 0 at about 0.75 and falling "
        "off on both sides, with a dashed tent-shaped curve with a sharp peak at the height 1 at 0 that follows the "

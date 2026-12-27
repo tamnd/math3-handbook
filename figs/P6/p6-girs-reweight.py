@@ -28,10 +28,10 @@ assert int(HIT.sum()) == 17 and -12 < B.min() and B.max() < 13
 assert abs(weight(0) - 0.6065) < 5e-5 and min(t for t in TAU if t is not None) > 0
 
 ALT = ("Two panels. The first one shows twenty random paths from 0 on the time interval from 0 to 20, spreading out to "
-       "between about -10 and 9, with a horizontal line at the height 1. Most paths cross the line, and the ones that "
-       "cross it early are drawn dark while the ones that cross it late are pale; three paths that stay below the "
-       "line are light grey. The second one shows a falling curve from about 0.61 at 0 to about 0.05 at 20, with "
-       "seventeen dots on it, crowded near the left end and a few spread to the right.")
+       "between about -11 and 12, with a horizontal line at the height 1. Seventeen paths cross the line, most of them "
+       "early, and these are drawn dark and thick, while the few that cross it late are paler and thinner; three paths "
+       "that stay below the line are light grey. The second one shows a falling curve from about 0.61 at 0 to about "
+       "0.05 at 20, with seventeen dots on it, crowded near the left end and a few spread to the right.")
 
 
 @figure("p6-girs-reweight", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
@@ -43,8 +43,9 @@ def reweight(a, b):
             a.path(thin(TIMES, row, 200), color="light", width=0.4)
     for row, tau in sorted(zip(B, TAU), key=lambda p: -1 if p[1] is None else -p[1]):
         if tau is not None:
-            a.path(thin(TIMES, row, 200), color="series1", width=0.45,
-                   opacity=round(0.1 + 0.9 * (weight(tau) - weight(20)) / (weight(0) - weight(20)), 3))
+            share = (weight(tau) - weight(20)) / (weight(0) - weight(20))
+            a.path(thin(TIMES, row, 200), color="series1", width=round(0.2 + 0.5 * share, 3),
+                   opacity=round(0.15 + 0.85 * share, 3))
     a.path([(0, 1), (20, 1)], color="ink", width=0.5, dash="dashed")
     b.axes(0, 20, 0, 0.7, xlabel=r"\tau", ylabel="", xticks=[5, 10, 15, 20], yticks=[0.2, 0.4, 0.6065],
            yticklabels=["0.2", "0.4", "0.61"], over=0.05)
