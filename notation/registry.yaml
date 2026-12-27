@@ -1284,6 +1284,9 @@ symbols:
         meaning: 'the operator of Schwarz on the circle: Hw is holomorphic in the disc, has the real part w on the circle, and \operatorname{Im}(Hw)(0) = 0'
       - scope: N24/09-wiener-hopf
         meaning: 'the transform of the flux on the half-line x > 0, as H(\omega), and in the section on Milne''s problem the function (1 + \mu)/\tau_+(i/\mu), as H(\mu)'
+      - scope: A15/06-frobenius-groups
+        meaning: 'a complement of a Frobenius group'
+        concept: frobenius-complement
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -2288,6 +2291,9 @@ symbols:
         meaning: 'the composition of two kernels on the triangle, (a \circ b)(t, s) = \int_s^t a(t, x) b(x, s) dx'
       - scope: A15/02-p-groups
         meaning: 'the central product of two groups H and K'
+      - scope: A15/06-frobenius-groups
+        meaning: 'the multiplication of a near-field, as a \circ b'
+        concept: near-field
   - latex: '\operatorname{id}_{.}'
     meaning: the identity function of a set
     concept: identity-function
@@ -11744,6 +11750,9 @@ symbols:
         concept: finite-part-integral
       - scope: N23/10-laplace-transform
         meaning: 'the number of nodes of Talbot''s rule'
+      - scope: A15/06-frobenius-groups
+        meaning: 'the kernel of a Frobenius group, or the normal subgroup in the theorem of Frobenius and Wielandt'
+        concept: frobenius-kernel
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -20795,4 +20804,12 @@ symbols:
     volume: A15
   - latex: 'O^p(.)'
     meaning: 'the subgroup of a finite group G that the elements of order prime to p generate, as O^p(G)'
+    volume: A15
+  # A15 Finite Group Theory, Chapter 6
+  - latex: 'A^\#'
+    meaning: 'the set of the elements of a subgroup A other than 1'
+    volume: A15
+  - latex: '\Theta_{.}'
+    meaning: 'the exceptional characters of a finite group G that belong to a trivial intersection subgroup, as \Theta_i'
+    concept: exceptional-characters
     volume: A15
