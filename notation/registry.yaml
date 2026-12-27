@@ -1520,9 +1520,9 @@ symbols:
         meaning: 'the prime order of the large subgroup of a curve of the family BLS12'
       - scope: N24/01-volterra-equations
         meaning: 'the resolvent kernel of k, as r(t, s), or the resolvent of a convolution kernel, as r(t)'
-
       - scope: P7/06-delta-method
         meaning: 'the sample correlation, the order of a kernel or the number of conditions of a hypothesis'
+
   # S22 Chapter 7
   - latex: '\hat{y}'
     meaning: the value of y that a line predicts
