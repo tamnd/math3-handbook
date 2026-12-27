@@ -1,0 +1,11 @@
+key: kohlenbach2008
+type: book
+authors: [Ulrich Kohlenbach]
+title: "Applied Proof Theory: Proof Interpretations and Their Use in Mathematics"
+series: Springer Monographs in Mathematics
+publisher: Springer
+year: 2008
+isbn: 978-3-540-77532-4
+doi: 10.1007/978-3-540-77533-1
+open: false
+note: The textbook on proof mining. It treats realizability, the functional interpretation and its monotone form, with applications in analysis.

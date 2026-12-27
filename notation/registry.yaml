@@ -6759,6 +6759,8 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the Hankel operator with the matrix (a_{j+k+1}), as H(a)'
         concept: hankel-operator
+      - scope: F13/07-dialectica
+        meaning: 'the formula that says that program number e halts on the input e, as H(e)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -10932,6 +10934,8 @@ symbols:
         meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and equal signs
+      - scope: F13/07-dialectica
+        meaning: 'the sentence of arithmetic that says that each number is even or odd'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -19792,6 +19796,74 @@ symbols:
   - latex: '[n, N] \to_* (m)^k_c'
     meaning: 'each colouring of the subsets of size k of the numbers from n to N with c colours has a relatively large homogeneous set with at least m members'
     concept: paris-harrington-principle
+    volume: F13
+  # F13 Proof Theory, Chapter 7
+  - latex: '\mathsf{HA}'
+    meaning: 'Heyting arithmetic, the axioms of Peano arithmetic with intuitionistic logic'
+    concept: heyting-arithmetic
+    volume: F13
+  - latex: '\mathsf{PA}'
+    meaning: 'Peano arithmetic, with classical logic'
+    concept: peano-arithmetic
+    volume: F13
+  - latex: 'A^N'
+    meaning: 'the negative translation of a formula A of arithmetic'
+    concept: negative-translation
+    volume: F13
+  - latex: '. \mathrel{\mathbf{r}} .'
+    meaning: 'the number e realizes the sentence A, as e \mathrel{\mathbf{r}} A'
+    concept: realizability
+    volume: F13
+  - latex: 'A^C'
+    meaning: 'the Friedman translation of a formula A, with the formula C in the place of falsity'
+    concept: friedman-translation
+    volume: F13
+  - latex: '\mathsf{HA}^\omega'
+    meaning: 'Heyting arithmetic in all finite types, with the terms of System T'
+    concept: heyting-arithmetic
+    volume: F13
+  - latex: '0^\sigma'
+    meaning: 'the constant 0 of the type \sigma, a term of System T'
+    concept: system-t
+    volume: F13
+  - latex: '\operatorname{if}(., ., .)'
+    meaning: 'the case distinction, the second term if the first is 0 and the third if not, as if(z, a, b)'
+    concept: system-t
+    volume: F13
+  - latex: '\chi_P'
+    meaning: 'the indicator function of a predicate P, 1 where P holds and 0 elsewhere'
+    volume: F5
+    local:
+      - scope: F13/07-dialectica
+        meaning: 'the characteristic term of a formula P without quantifiers, 1 if P holds and 0 if not'
+  - latex: '. \mathrel{\mathbf{mr}} .'
+    meaning: 'the terms t modified realize the formula A, as t \mathrel{\mathbf{mr}} A'
+    concept: modified-realizability
+    volume: F13
+  - latex: '\mathsf{AC}'
+    meaning: 'the axiom of choice for all finite types, as a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{IP}_{\mathrm{ef}}'
+    meaning: 'the independence of premises without \exists and \vee, a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{IP}_\forall'
+    meaning: 'the independence of premises that begin with universal quantifiers, a scheme of formulas'
+    volume: F13
+  - latex: '\mathsf{MP}^\omega'
+    meaning: 'the principle of Markov for all finite types, a scheme of formulas'
+    concept: markov-principle
+    volume: F13
+  - latex: 'A^D'
+    meaning: 'the Dialectica interpretation of a formula A'
+    concept: dialectica-interpretation
+    volume: F13
+  - latex: 'A_D(., .)'
+    meaning: 'the part without quantifiers of the Dialectica interpretation of A, for a witness and a challenge, as A_D(u, x)'
+    concept: dialectica-interpretation
+    volume: F13
+  - latex: '\mathsf{T}'
+    meaning: 'the equations of System T with induction, a theory without quantifiers'
+    concept: system-t
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
