@@ -34,10 +34,11 @@ for k in range(1, 72):
     a = 2 * math.pi * k / 72
     assert above(math.cos(a), math.sin(a)) is not None
 
-ALT = ("A ball drawn by its outline circle, with three axes x, y, z through its centre. The disc in which the ball "
+ALT = ("A ball drawn by its outline circle, with three axes x, y, z from its centre. The disc in which the ball "
        "meets the plane z = 0 is shaded: this is the shadow. On the edge of the disc, where the positive x axis "
-       "leaves the ball, an empty circle marks the missing point (1, 0, 0). Two dashed lines drop from points of "
-       "the ball to their shadows.")
+       "leaves the ball, an empty circle marks the missing point (1, 0, 0). A vertical dashed line drops "
+       "from a point of the ball to its shadow. A dot on the z axis marks the point (0, 0, 1), and a dot at the "
+       "centre marks its shadow.")
 
 
 @figure("f8-rcfm-shadow", size=(FULL * 0.72, 2.6), view=(-55, 22), alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="115.43pt" viewBox="0 0 356.5 115.43">
 <!-- figure g16-hofr-derivative from figs/G16/g16-hofr-derivative.py, function draw; fig:hofr-derivative -->
-<metadata id="m3-figure">{"name": "g16-hofr-derivative", "source": "figs/G16/g16-hofr-derivative.py", "function": "draw", "labels": ["fig:hofr-derivative"], "sha256": "0df2c9de4960bfa4bb31524bece4b8cbd5bfa7abfe9de9a4f13d80067f40938b", "alt": "Two panels. In the first, a solid blue slanted ellipse, the image of the circle under A, and three dashed closed curves around it. The dashed curve for lambda = 1 is pushed far to one side, and the curves for one half and one eighth come closer and closer to the solid ellipse. In the second, two dashed slanted ellipses, one inside the other, and between them a solid orange closed curve with small waves."}</metadata>
+<metadata id="m3-figure">{"name": "g16-hofr-derivative", "source": "figs/G16/g16-hofr-derivative.py", "function": "draw", "labels": ["fig:hofr-derivative"], "sha256": "f3371a9303a1f3dfd1e7d492aab139bda07ec149e5bb3d099b68aa6d15cff8ec", "alt": "Two panels. In the first, a solid blue slanted ellipse, the image of the circle under A, and three dashed closed curves. The dashed curve for lambda = 1 is pushed far to one side, and the curves for one half and one eighth come closer and closer to the solid ellipse. In the second, two dashed slanted ellipses, one inside the other, and between them a solid orange closed curve with small waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

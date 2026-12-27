@@ -8,7 +8,7 @@ Section 6.1 counted the roots of $x^3 - 3x + 1$ by changes of sign. This section
 
 Let $K$ be a field of characteristic $0$, and let $p \in K[x]$ have degree $\geq 1$. The *Sturm chain* of $p$ is the list $p_0, p_1, \dots, p_k$ with
 $$ p_0 = p , \qquad p_1 = p' , \qquad p_{i+1} = -(\text{the remainder of } p_{i-1} \text{ divided by } p_i) , $$
-where $p_k \neq 0$ is the last member whose remainder is $0$. The degrees go down, so the list is finite. Division with remainder uses only the field operations on the coefficients. So all $p_i$ have their coefficients in the subfield of $K$ that the coefficients of $p$ generate.
+where $p_k \neq 0$ is the last member; the next remainder is $0$. The degrees go down, so the list is finite. Division with remainder uses only the field operations on the coefficients. So all $p_i$ have their coefficients in the subfield of $K$ that the coefficients of $p$ generate.
 
 For $a$ in an ordered field that contains $K$, let $V(a)$ be the number of changes of sign in the list $p_0(a), \dots, p_k(a)$, after the members with the value $0$ are removed.
 
@@ -54,7 +54,7 @@ The number $V(x)$ of changes of sign in the Sturm chain of $x^3 - 3x + 1$, for $
 
 For large $\lvert x \rvert$ each $p_i(x)$ has the sign of its leading term, by @lem:rcfm-root-bound. Let $V(+\infty)$ be the number of changes of sign in the list of the leading coefficients of $p_0, \dots, p_k$. For $V(-\infty)$ multiply the leading coefficient of each $p_i$ by $(-1)^{\deg p_i}$ first.
 
-::: corollary cor:rcfm-sturm-line (All roots, and the roots in a subfield)
+::: corollary cor:rcfm-sturm-line (All roots, and counting over a subfield)
 Let $p \in R[x]$ have degree $\geq 1$, where $R$ is real closed.
 
 1. The number of different roots of $p$ in $R$ is $V(-\infty) - V(+\infty)$.

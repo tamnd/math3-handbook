@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-rcfm-closure.py in Vietnamese.
+'algebraic': 'đại số'
+alt:
+  f8-rcfm-closure: "Một sơ đồ. Ở dưới cùng là một ô K. Phía trên bên trái là một ô R và phía trên bên phải là một ô R', mỗi ô được nối với K bằng một đường có nhãn “đại số”. Một mũi tên phi đi từ R tới R'. Phía trên R ghi r1 < r2 < r3, phía trên R' ghi r1' < r2' < r3', và một mũi tên nét đứt giữa hai dãy cho biết rj được đưa tới rj'."

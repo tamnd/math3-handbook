@@ -1,0 +1,9 @@
+title: "Kiểm định nhiều giả thuyết và thủ tục Benjamini-Hochberg"
+budget: 28
+concepts: [closed-testing-principle, simes-inequality, step-up-procedure, hochberg-procedure, false-discovery-proportion, false-discovery-rate, benjamini-hochberg-procedure, positive-regression-dependence, benjamini-yekutieli-procedure, storey-procedure, two-groups-model, local-false-discovery-rate, higher-criticism, false-coverage-rate]
+figures: [p7-mltp-fifteen, p7-mltp-closure, p7-mltp-simes, p7-mltp-process, p7-mltp-dependence, p7-mltp-two-groups, p7-mltp-boundary, p7-mltp-chosen-intervals]
+sources: [barbercandes2015, benjaminihochberg1995, benjaminiyekutieli2001, benjaminiyekutieli2005, blanchardroquain2009, dobriban2026, donohojin2004, efron2001, efron2004c, fithianlei2022, hochberg1988, holm1979, hommel1988, lehmannromano2022, lei2026, marcus1976, mathlib2026, reinerbenaim2007, sarkar1998, simes1986, storey2002, storey2004, wei2026]
+source: content/P7-mathematical-statistics/09-multiple-testing/chapter.yaml
+source_hash: "4ee68f30"
+translator: agent
+reviewed_by: ""

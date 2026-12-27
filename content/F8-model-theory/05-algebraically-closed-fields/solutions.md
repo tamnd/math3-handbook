@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:acfm-opening
 1. Here $a = 0$, $b = -1$, $c = 1$ and $d = 0$. So $b - d = -1$, $a - c = -1$ and $bc - ad = -1$, and $R = 1 - (-1)(-1) = 0$. Since $a \neq c$, the proof gives $r_0 = (d - b)/(a - c) = -1$. Indeed $f(-1) = g(-1) = 0$.
 2. Take $f = g = x^2 - 2$. Then $R = 0$, and $f$ has no root in $\mathbb{Q}$. This is the second case of part 2.
-3. The language has the symbols $+$, $-$, $\cdot$, $0$ and $1$. The term $-((1 + 1) \cdot t)$ stands for $-2 t$. So each polynomial with integer coefficients is a term.
+3. The language has the symbols $+$, $-$, $\cdot$, $0$ and $1$. The term $-((1 + 1) \cdot t)$ stands for $-2 t$. So each polynomial with integer coefficients is the value of a term.
 :::
 
 ::: answer chk:acfm-elimination
@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:acfm-lefschetz
-1. It is true in both, since each algebraically closed field satisfies it. This agrees with the theorem: it holds in $\operatorname{ACF}_p$ for all $p$.
+1. It is true in both, since each algebraically closed field satisfies it. This agrees with the theorem: it is a consequence of $\operatorname{ACF}_p$ for all $p$.
 2. In $\mathbb{R}$ the polynomial $x^2 + 1$ has no zero, but $1 \notin (x^2 + 1)$. So the corollary is false with "no common zero in $K$".
 3. $D = 0$. If some $f_i$ is a nonzero constant $c$, take $g_i = 1/c$ and the other one $0$. If some $f_i = 0$, the other one has no zero, so it is such a constant. Otherwise $f_1 = a x + b$ and $f_2 = c x + d$ have degree $1$ and different roots, so $a d - b c \neq 0$. Then the linear system $\alpha a + \beta c = 0$, $\alpha b + \beta d = 1$ has a solution, and $\alpha f_1 + \beta f_2 = 1$.
 :::

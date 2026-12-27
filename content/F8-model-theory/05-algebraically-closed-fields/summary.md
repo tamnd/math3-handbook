@@ -8,7 +8,7 @@ title: Summary
 - Model completeness gives the theorem of zeros without the lemma of Zariski (@thm:acfm-nullstellensatz).
 - $\operatorname{acl}(A)$ is the field of the elements algebraic over $A$, and $\operatorname{dcl}(A)$ is the perfect closure of the field that $A$ generates (@thm:acfm-closure). Definable functions are piecewise rational, up to a power $p^e$ (@thm:acfm-functions).
 - A finite set of points has a code, the coefficients of a product of linear forms (@lem:acfm-finite-sets). $\operatorname{ACF}$ eliminates imaginaries (@thm:acfm-imaginaries).
-- A sentence is true in $\mathbb{C}$ if and only if it is true in $\operatorname{ACF}_p$ for all large $p$, and if and only if it is true in an ultraproduct of the fields $\overline{\mathbb{F}_p}$. Compactness gives degree bounds in the theorem of zeros. See @thm:acfm-lefschetz and @cor:acfm-degree-bound.
+- A sentence is true in $\mathbb{C}$ if and only if it is a consequence of $\operatorname{ACF}_p$ for all large $p$. It is also true in $\mathbb{C}$ if and only if it is true in an ultraproduct of the fields $\overline{\mathbb{F}_p}$ over a nonprincipal ultrafilter. Compactness gives degree bounds in the theorem of zeros. See @thm:acfm-lefschetz and @cor:acfm-degree-bound.
 - A one to one definable map of a definable set into itself is onto (@thm:acfm-ax-grothendieck). In characteristic $0$ the inverse of a one to one polynomial map is a polynomial map (@thm:acfm-inverse).
 
 ## Symbols
