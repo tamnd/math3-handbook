@@ -43,6 +43,7 @@ Near 0 the function $\varphi_m$ is $\frac2m \lfloor mc/2 \rfloor \log \lvert z \
 ## Lelong numbers
 
 Let $\varphi$ be plurisubharmonic near $\overline{B}(x, r_0) \subset \mathbb{C}^n$ and not $-\infty$ near $x$. For $0 < r \le r_0$ put $S(r) = \max_{\lvert z - x \rvert \le r} \varphi(z)$.
+
 ::: lemma lem:otex-lelong (Growth at a point) {lean="none: not in Mathlib"}
 1. $S$ is a convex function of $\log r$ that does not decrease. The limit $\nu = \lim_{r \to 0} S(r) / \log r$ exists, and $0 \le \nu < \infty$.
 2. For $0 < \lvert z - x \rvert \le r_0$ we have $\varphi(z) \le S(r_0) + \nu \log \frac{\lvert z - x \rvert}{r_0}$.
