@@ -19,7 +19,7 @@ and $E_n^*(f^{(r-1)}) \le q \, \lVert f^{(r)} \rVert$ by part 1 of @thm:jkbn-fav
 
 The power of $n + 1$ is right, but for $r \ge 2$ the constant $(\frac\pi2)^r$ is not the best. The best one is the number of Favard, Akhiezer and Krein
 $$ K_r = \frac4\pi \sum_{j=0}^\infty \frac{(-1)^{j(r+1)}}{(2j+1)^{r+1}} , \qquad K_1 = \frac\pi2 , \quad K_2 = \frac{\pi^2}{8} , \quad K_3 = \frac{\pi^3}{24} . $$
-This is stated without a proof; see [@devorelorentz1993, Chapter 7]. All $K_r$ are less than $\frac\pi2$ for $r \ge 2$, and $K_r \to \frac4\pi$. For $r = 3$ the theorem has $3.88$ in place of $K_3 = 1.29$. We need only the power of $n$ here.
+We state this without a proof; see the book [@devorelorentz1993]. All $K_r$ are less than $\frac\pi2$ for $r \ge 2$, and $K_r \to \frac4\pi$. For $r = 3$ the theorem has $3.88$ in place of $K_3 = 1.29$. We need only the power of $n$ here.
 
 ## The interval
 
