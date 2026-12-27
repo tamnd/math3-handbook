@@ -633,6 +633,8 @@ symbols:
     concept: permutation-sign
     volume: A1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the sign -1, 0 or 1 of an element of an ordered field'
       - scope: N8/08-tempered-distributions
         meaning: the sign function on R, with the value -1 for x < 0, 0 for x = 0 and 1 for x > 0
       - scope: P6
@@ -950,6 +952,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the field R[x]/(x^2 + 1) for a field R in which -1 is not a square, with i the class of x, as R(i)'
       - scope: P5/07-channel-capacity
         meaning: 'the price for not knowing which source of a finite family is at work, as R(\Theta)'
         concept: redundancy-capacity
@@ -1528,6 +1532,8 @@ symbols:
       - scope: G16/05-moment-maps
         meaning: 'the moment map of an action of G on a symplectic manifold M, a map from M to the dual \mathfrak{g}^* of the Lie algebra'
         concept: moment-map
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'a positive measure on the line with finite moments and an infinite support'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1843,6 +1849,8 @@ symbols:
         meaning: 'the forgetful functor from the representations of a finite group, or from the modules over an algebra, to vector spaces'
       - scope: F14/11-tannakian-categories
         meaning: 'the fibre functor, or the exact faithful functor to vector spaces; \omega_R is \omega with values tensored with R'
+      - scope: N23/09-bessel-functions
+        meaning: 'the number z - \nu\pi/2 - \pi/4 in the expansions of the Bessel functions for large z'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -3397,6 +3405,9 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the number of changes of sign in a Sturm chain at a point a, as V(a), and at the two ends of the line, as V(\pm\infty)'
+        concept: sturm-theorem
       - scope: P5/09-channel-coding
         meaning: 'the variance of the information density for the input law p, as V(p, W)'
         concept: channel-dispersion
@@ -3716,6 +3727,9 @@ symbols:
         concept: compression-set-family
       - scope: F14/12-deligne-theorem
         meaning: 'the Schur functor of a partition \lambda, as S_\lambda(X), the image of the idempotent e_\lambda on X^{\otimes n}'
+      - scope: F8/07-types-saturation
+        meaning: 'the space of the complete types in n variables over a set A, as S_n(A)'
+        concept: type-space
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -4396,6 +4410,8 @@ symbols:
     concept: interior
     volume: N2
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the interior of a set A of R^n for a real closed field R, in the topology of the open boxes'
       - meaning: the interior of a set A of a metric space
         scope: N3
       - meaning: the interior of a set A of a topological space
@@ -5692,6 +5708,9 @@ symbols:
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
     concept: partial-quotient
     volume: T1
+    local:
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'the nodes of the Gauss rule of a measure'
   - latex: 'p_n/q_n'
     meaning: the n-th convergent of a continued fraction, in lowest terms
     concept: cf-convergent
@@ -6158,6 +6177,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'a channel with two senders, as W(y \mid x_1, x_2), or a broadcast channel, as W(y, z \mid x)'
         concept: multiple-access-channel
+      - scope: N23/09-bessel-functions
+        meaning: 'the Wronskian f g'' - f'' g of two functions, as W(f, g)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -8124,6 +8145,10 @@ symbols:
     meaning: the upper half-plane Im z > 0 with the hyperbolic distance
     concept: half-plane-model
     volume: G2
+    local:
+      - scope: F8/07-types-saturation
+        meaning: 'the big model of a complete theory, a saturated model of a size larger than each set in use'
+        concept: big-model
   # G2 Classical Geometry, Chapter 12
   - latex: 'G / H'
     meaning: the set of the left cosets gH of a subgroup H of G, on which G acts by left multiplication
@@ -12090,6 +12115,8 @@ symbols:
     local:
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the 2n \times 2n matrix with the blocks 0, I_n in the first row and -I_n, 0 in the second'
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'the Jacobi matrix with n rows of a measure'
   # P3 Probability Theory, Chapter 13, symbol tables
   - latex: 'S_k'
     meaning: the partial sum X_1 + \dots + X_k of a sequence
@@ -13236,6 +13263,9 @@ symbols:
     meaning: the invariant measure of a birth and death chain
     concept: birth-death-chain
     volume: P4
+    local:
+      - scope: N23/08-orthogonal-polynomials
+        meaning: 'the weights of the Gauss rule of a measure'
   - latex: '\tilde P'
     meaning: the product chain of two copies of P
     volume: P4
@@ -13486,6 +13516,9 @@ symbols:
     meaning: the Sylvester matrix of order 2^m, with the entry (-1)^(a.x) in row a and column x
     concept: hadamard-code
     volume: D5
+    local:
+      - scope: N23/09-bessel-functions
+        meaning: 'the harmonic number 1 + 1/2 + ... + 1/m'
   - latex: '\widehat{F}'
     meaning: the Walsh-Hadamard transform of a function F on F_2^m
     volume: D5
@@ -14929,6 +14962,8 @@ symbols:
         meaning: the cosine of the Givens rotation G_k
       - scope: N16/06-continued-fraction-digits
         meaning: 'the Gauss measure of the set of the points with the first digit k'
+      - scope: N23/09-bessel-functions
+        meaning: 'the coefficients of the Fourier-Bessel series of a function'
   - latex: 'Rf'
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
@@ -19188,6 +19223,18 @@ symbols:
   - latex: '\mathcal{L}^+'
     meaning: 'the language \mathcal{L} with a new predicate for each formula'
     volume: F8
+  # F8 Model Theory, Chapter 6
+  - latex: '\mathcal{L}_{\mathrm{or}}'
+    meaning: 'the language \{0, 1, +, -, \cdot, <\} of ordered rings'
+    volume: F8
+  - latex: '\operatorname{RCF}'
+    meaning: 'the theory of the real closed ordered fields'
+    concept: real-closed-field
+    volume: F8
+  - latex: 'K^{\mathrm{a}}'
+    meaning: 'the elements of a real closed field R that are algebraic over a subfield K, a real closure of K'
+    concept: real-closure
+    volume: F8
   # G16 Symplectic Geometry, Chapter 6
   - latex: 'P/G'
     meaning: 'the space of the orbits of an action of a group G on a manifold P'
@@ -19347,6 +19394,50 @@ symbols:
   - latex: 'd_F'
     meaning: 'the code of a finite set F of points, the tuple of the coefficients of G_F'
     volume: F8
+  # F8 Model Theory, Chapter 7
+  - latex: '\operatorname{tp}(.)'
+    meaning: 'the complete type of a tuple b over a set A, as \operatorname{tp}(b/A)'
+    concept: complete-type
+    volume: F8
+  - latex: '\operatorname{qftp}(.)'
+    meaning: 'the quantifier-free type of a tuple b, the set of the quantifier-free formulas that b satisfies'
+    volume: F8
+  - latex: '[\varphi]'
+    meaning: 'the set of the complete types that contain the formula \varphi, a basic open set of a space of types'
+    concept: type-space
+    volume: F8
+  # N23 Special Functions, Chapter 8
+  - latex: '\lambda_n(.)'
+    meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'
+    concept: christoffel-function
+    volume: N23
+  - latex: 'w_\varepsilon'
+    meaning: 'the weights x^{-\ln x} (1 + \varepsilon \sin(2\pi \ln x)) of Stieltjes, which have the same moments'
+    volume: N23
+  - latex: 'P_n^{(\alpha,\beta)}'
+    meaning: 'the Jacobi polynomial for the weight (1 - x)^\alpha (1 + x)^\beta'
+    concept: jacobi-polynomial
+    volume: N23
+  - latex: 'C_n^{(\lambda)}'
+    meaning: 'the Gegenbauer polynomial for the weight (1 - x^2)^{\lambda - 1/2}'
+    concept: gegenbauer-polynomial
+    volume: N23
+  - latex: 'L_n^{(\alpha)}'
+    meaning: 'the Laguerre polynomial for the weight x^\alpha e^{-x}'
+    concept: laguerre-polynomial
+    volume: N23
+  # N23 Special Functions, Asymptotics and Approximation, Chapter 9
+  - latex: 'Y_\nu(.)'
+    meaning: 'the Bessel function of the second kind, as Y_\nu(z)'
+    volume: N23
+  - latex: '\beta_{\nu,k}'
+    meaning: 'the first approximation (k + \nu/2 - 1/4)\pi of the positive zero number k of J_\nu'
+    concept: mcmahon-expansion
+    volume: N23
+  - latex: 'j_n(.)'
+    meaning: 'the spherical Bessel function \sqrt{\pi/(2z)} J_{n+1/2}(z), as j_n(z)'
+    concept: spherical-bessel-function
+    volume: N23
   # P7 Mathematical Statistics, Chapter 9
   - latex: 'I_0'
     meaning: 'the set of the indices of the true hypotheses'

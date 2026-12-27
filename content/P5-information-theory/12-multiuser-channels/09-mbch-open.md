@@ -62,7 +62,7 @@ The feedback does not make the channel better. It lets the senders work together
 
 All sentences here describe the state on 27 December 2026. The preprints named below are not refereed, and we do not use them.
 
-*Two receivers in general.* No proved formula for the region of an arbitrary broadcast channel is in the books. Katalin Marton gave in 1979 a set of achievable pairs that contains the clouds [@marton1979], and a book of 2011 leaves open whether it is the whole region [@elgamalkim2011]. A preprint of August 2026 claims that for some channels the region is strictly larger [@huangliu2026]. A preprint of December 2026 claims a formula for the region of each such channel [@saleksmith2026].
+*Two receivers in general.* No proved formula for the region of an arbitrary broadcast channel is in the books. Katalin Marton gave in 1979 a set of achievable pairs that contains the clouds [@marton1979], and a book of 2011 leaves open whether it is the whole region [@elgamalkim2011]. A preprint of August 2026 claims that for some channels the region is strictly larger [@huangliu2026]. A preprint of December 2026 claims a formula for the region of an arbitrary broadcast channel [@saleksmith2026].
 
 *A helper on the way.* In the relay channel a third station hears the sender and helps the receiver. Edward van der Meulen introduced it in 1971 [@vandermeulen1971]. Thomas Cover and Abbas El Gamal found the capacity in 1979 for degraded relays and gave general bounds [@covergamal1979]. The capacity is not known in general. A preprint of September 2026 gives a counterexample to one proposed formula [@shiu2026].
 
