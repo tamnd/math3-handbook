@@ -3189,6 +3189,8 @@ symbols:
         meaning: the dyadic grid of the mesh 2^{-n}
       - scope: P4/13-donsker
         meaning: 'the largest distance between an empirical distribution function and the true one, as D_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the predicate for the multiples of n'
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -3622,6 +3624,8 @@ symbols:
       - scope: F8
         meaning: 'the set of the sentences of one form that follow from a theory T: the universal sentences, as T_\forall, or the \forall\exists-sentences, as T_{\forall\exists}'
         concept: universal-theory
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -4126,6 +4130,8 @@ symbols:
         meaning: 'a character of the algebra \mathbb{C}\delta \oplus L^1(0, \infty), as \varphi_z for Re z >= 0 and \varphi_\infty'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the functions of an asymptotic scale, as \varphi_n'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the form \varphi_{-\infty} of a formula \varphi for values of x below all bounds'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4411,6 +4417,8 @@ symbols:
         meaning: 'the coproduct \Delta : C \to C \otimes C of a comonoid object, a coalgebra or a bialgebra'
       - scope: N24/01-volterra-equations
         meaning: 'the triangle of all (t, s) with 0 <= s <= t <= T'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'a common multiple of the numbers m in the parts D_m of a formula'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -4672,6 +4680,9 @@ symbols:
     local:
       - scope: N7
         meaning: the Hilbert space adjoint of a bounded operator T between Hilbert spaces
+      - scope: F8/04-quantifier-elimination
+        meaning: 'a model companion of a theory T'
+        concept: model-companion
   - latex: 'A^{*}'
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
@@ -5765,6 +5776,8 @@ symbols:
         meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
       - scope: F8/01-structures-theories
         meaning: 'the language \mathcal{L}_K of the vector spaces over a field K'
+      - scope: F8/04-quantifier-elimination
+        meaning: 'the language \mathcal{L}_K of the vector spaces over K, and the language \mathcal{L}_{\mathbb{Z}} with +, <, 0, 1 and D_n for n \geq 2'
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -18383,4 +18396,15 @@ symbols:
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
     concept: infinite-ramsey-theorem
+    volume: F8
+  # F8 Model Theory, Chapter 4
+  - latex: '\operatorname{DOAG}'
+    meaning: 'the theory of the ordered divisible abelian groups'
+    concept: ordered-divisible-abelian-group
+    volume: F8
+  - latex: 'T^+'
+    meaning: 'the theory T with a name for each formula'
+    volume: F8
+  - latex: '\mathcal{L}^+'
+    meaning: 'the language \mathcal{L} with a new predicate for each formula'
     volume: F8

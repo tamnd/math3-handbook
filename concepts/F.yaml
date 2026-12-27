@@ -7688,3 +7688,48 @@
     vi: [các dãy không phân biệt được]
   home: F8/02-compactness-uses/09-cpct-indiscernibles
   prerequisites: [first-order-structure, elementary-embedding, infinite-ramsey-theorem]
+- id: model-complete-theory
+  term:
+    en: model complete theory
+    vi: lý thuyết đầy đủ theo mô hình
+  forms:
+    en: [model complete theories]
+    vi: [các lý thuyết đầy đủ theo mô hình]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [elementary-embedding, elementary-substructure, model-of-theory]
+- id: primitive-formula
+  term:
+    en: primitive formula
+    vi: công thức nguyên thủy
+  forms:
+    en: [primitive formulas]
+    vi: [các công thức nguyên thủy]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [quantifier-elimination]
+- id: existentially-closed-structure
+  term:
+    en: existentially closed structure
+    vi: cấu trúc đóng tồn tại
+  forms:
+    en: [existentially closed structures]
+    vi: [các cấu trúc đóng tồn tại]
+  home: F8/04-quantifier-elimination/04-qelm-model-complete
+  prerequisites: [primitive-formula, first-order-substructure, model-of-theory]
+- id: ordered-divisible-abelian-group
+  term:
+    en: ordered divisible abelian group
+    vi: nhóm abel chia được có thứ tự
+  forms:
+    en: [ordered divisible abelian groups]
+    vi: [các nhóm abel chia được có thứ tự]
+  home: F8/04-quantifier-elimination/05-qelm-examples
+  prerequisites: [group, total-order]
+- id: model-companion
+  term:
+    en: model companion
+    vi: bạn mô hình
+  forms:
+    en: [model companions]
+    vi: [các bạn mô hình]
+  home: F8/04-quantifier-elimination/08-qelm-companions
+  prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
