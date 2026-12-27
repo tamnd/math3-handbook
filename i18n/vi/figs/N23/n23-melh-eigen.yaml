@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-melh-eigen.py in Vietnamese.
+alt:
+  n23-melh-eigen: "Bốn đường cong với x từ 0 đến 5, đều bắt đầu ở độ cao 1. Đường số 0 có dạng hình chuông, giảm về 0 mà không đổi dấu. Đường số 1 là nét đứt, cắt trục tại 1 và có một điểm thấp nhất ở gần -0.45. Đường số 2 là nét liền và cắt trục hai lần. Đường số 3 là nét đứt và cắt trục ba lần. Tại x = 5, cả bốn đường đều gần 0."

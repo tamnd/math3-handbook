@@ -5458,6 +5458,8 @@ Words that need a choice:
 | shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
 | wrong model; good center (of a posterior); inner point | mô hình sai; tâm tốt; điểm trong |
 | Bayes factor; random walk; proportion of accepted steps | hệ số Bayes; bước ngẫu nhiên; tỉ lệ bước được chấp nhận |
+| common limit law; error times $\sqrt n$; lower envelope of a loss | phân phối giới hạn chung; sai số đã nhân với $\sqrt n$; bao dưới của hàm tổn thất |
+| normal shift; curve of laws; real-valued target | phép dịch chuyển chuẩn; đường cong gồm các phân phối; đích nhận giá trị thực |
 
 Terms that the plan homes, by chapter:
 
@@ -5770,6 +5772,8 @@ Words that need a choice:
 | forward, backward recurrence; second of arc; eccentricity | truy hồi tiến, truy hồi lùi; giây cung; tâm sai |
 | Talbot contour; to sweep across a singular point; slide | đường Talbot; vượt qua một điểm kỳ dị; đường trượt |
 | impulse response; unit element; sampling | đáp ứng xung; phần tử đơn vị; lấy mẫu |
+| mode; majorant (of a series); divisor function; factor for damping | dạng cơ sở; chuỗi trội; hàm ước số; thừa số làm tắt dần |
+| rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
 
 Terms that the plan homes, by chapter:
 
@@ -5894,6 +5898,7 @@ Words that need a choice:
 | crack (in a solid), crack opening; thin screen | vết nứt, độ mở của vết nứt; màn chắn mỏng |
 | almost bounded; class (of an end of an arc); matrix function | gần như bị chặn; lớp (tại đầu mút); hàm ma trận |
 | oblique derivative problem; operator of Schwarz; Hardy projection | bài toán đạo hàm theo phương xiên; toán tử Schwarz; phép chiếu Hardy |
+| flux; gray atmosphere; half-line; winding number | thông lượng; khí quyển xám; nửa đường thẳng; số vòng quấn |
 
 Terms that the plan homes, by chapter:
 

@@ -14,7 +14,7 @@ On the whole line an equation with a kernel $k(x - y)$ is easy: the Fourier tran
 
 As in Chapter 8, a winding number decides. If the curve of the symbol does not go around 0, the equation has exactly one solution for each right side, in every space $L^p$. If it goes around 0, there are null functions or conditions, and their number is the number of turns.
 
-The same idea solves problems that do not look like integral equations at first. We compute the flux of heat at a point where two boundary conditions meet, and the light at the edge of a star. In the last section we cut the half-line at a point $T$, as a computer must do, and ask when this is safe.
+The same idea solves problems that do not look like integral equations at first. We compute the flux of heat at a point where two boundary conditions meet, and the light at the edge of a star. In @sec:whop-finite-section we cut the half-line at a point $T$, as a computer must do, and ask when this is safe.
 
 ## Goals
 

@@ -59,7 +59,7 @@ Let $f$ be continuous on $(0, \infty)$, and let $f^*(s)$ converge absolutely for
 
 Then for every $x > 0$
 $$ f(x) = \sum_{p} \operatorname{Res}_{s = p} \big( f^*(s) \, x^{-s} \big) + \frac{1}{2\pi i} \int_{-M - i\infty}^{-M + i\infty} f^*(s) \, x^{-s} \, ds , $$ {#eq:melh-converse}
-where $p$ runs over the poles with $-M < \operatorname{Re} p \le a$. The integral is at most $C_M \, x^M$ in modulus, with $C_M = \frac{1}{2\pi} \int_{-\infty}^\infty |f^*(-M + it)| \, dt < \infty$. In particular $f(x)$ is the sum of the residues plus $O(x^M)$ as $x \to 0+$.
+where $p$ runs over the poles with $-M < \operatorname{Re} p \le a$. The term with the integral is at most $C_M \, x^M$ in modulus, with $C_M = \frac{1}{2\pi} \int_{-\infty}^\infty |f^*(-M + it)| \, dt < \infty$. In particular $f(x)$ is the sum of the residues plus $O(x^M)$ as $x \to 0+$.
 :::
 
 ::: proof

@@ -188,7 +188,7 @@ level: graduate
 prereqs: [P2, P8]
 pages: 452
 msc: [62F, 62C, 62G, 62E]
-status: writing
+status: released
 ```
 
 **Why read it.** Which estimator is best, and best in what sense? Mathematical statistics answers with decision theory and asymptotics: it gives lower bounds that no method can beat and shows which methods reach them. This volume is the base of every research volume on statistics in this shelf.
