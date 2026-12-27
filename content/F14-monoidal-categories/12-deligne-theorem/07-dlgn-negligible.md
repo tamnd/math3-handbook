@@ -2,7 +2,7 @@
 title: Negligible morphisms
 ---
 
-Let $t = 1$, and let $e \colon X \to X$ be the diagram with two blocks of @ex:dlgn-standard. Then $e - 1 \neq 0$. Can a trace see this morphism? We have $e^2 = e$ and $\operatorname{tr}(e) = \operatorname{tr}(1) = 1$, so $\operatorname{tr}(g(e - 1)) = 0$ for $g = 1$ and for $g = e$, and these two are a basis of $\operatorname{End}(X)$. No trace sees it. The functor to the representations of $S_1$ sends it to $0$. What do we get if we send all such morphisms to $0$?
+Let $t = 1$, and let $e \colon X \to X$ be the diagram with two blocks of @ex:dlgn-standard. Then $e - 1 \neq 0$. Can a trace see this morphism? We have $e^2 = e$ and $\operatorname{tr}(e) = \operatorname{tr}(1) = 1$, so $\operatorname{tr}(g(e - 1)) = 0$ for $g = 1$ and for $g = e$, and these two are a basis of $\operatorname{End}(X)$. The functor to the representations of $S_1$ sends it to $0$. What do we get if we send all such morphisms to $0$?
 
 ::: definition def:dlgn-tensor-ideal (Tensor ideal)
 Let $\mathcal{C}$ be a linear monoidal category over a field $K$. A **tensor ideal** $\mathcal{J}$ of $\mathcal{C}$ consists of a subspace $\mathcal{J}(X, Y) \subseteq \operatorname{Hom}(X, Y)$ for all objects $X, Y$ such that for each $f \in \mathcal{J}(X, Y)$
