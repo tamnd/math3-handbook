@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-gkrn-trace.py in Vietnamese.
+'$k \geq 1$: sum 1.0944': '$k \geq 1$: tổng 1.0944'
+'$k \leq -1$: sum $-0.0944$': '$k \leq -1$: tổng $-0.0944$'
+alt:
+  n24-gkrn-trace: "Một biểu đồ cột theo k từ -6 đến 6. Các cột ứng với k = 1, 2, 3 là 0.160, 0.667 và 0.237, và cột ứng với k = 4 là 0.029. Các cột ứng với k = -1 và -2 hướng xuống dưới, với các giá trị -0.079 và -0.014. Các cột khác quá nhỏ, hầu như không nhìn thấy được."

@@ -1,0 +1,9 @@
+title: 'Phương trình $\bar\partial$ và các đánh giá $L^2$ của Hörmander'
+budget: 41
+concepts: [weighted-l2-form, minimal-solution-dbar, friedrichs-commutator-lemma, bochner-kodaira-identity-flat, hormander-l2-theorem]
+figures: [n15-dbar-weights, n15-dbar-spaces, n15-dbar-constant, n15-dbar-cutoffs, n15-dbar-identity, n15-dbar-layers, n15-dbar-limit, n15-dbar-pole]
+sources: [hormander1990, hormander1965, demailly2012, krantz2001, friedrichs1944, kohn1963, kohn1964, donnellyfefferman1983, berndtssoncharpentier2000, mcnealvarolin2015, mathlib2026]
+source: content/N15-several-complex-variables/05-l2-estimates/chapter.yaml
+source_hash: "8e72bba2"
+translator: agent
+reviewed_by: ""

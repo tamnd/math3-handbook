@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-newman.py in Vietnamese.
+alt:
+  n23-chba-newman: "Hai đường cong theo lôgarit của x từ -4 đến 0, cho lôgarit của giá trị tuyệt đối của sai số. Mỗi đường đi lên theo một đường thẳng từ bên trái đến đỉnh đầu tiên, rồi rơi xuống sâu ở những khoảng cách đều nhau, với các đỉnh thấp hơn ở giữa các chỗ rơi, và đi lên lại ở đầu bên phải. Các chấm trên trục nằm ngang đánh dấu các chỗ rơi. Trái, n = 9: 8 chỗ rơi, các đỉnh từ -2.2 đến -5.2. Phải, n = 16: 15 chỗ rơi, các đỉnh từ -2.8 đến -7.9."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.13pt" height="154.87pt" viewBox="0 0 301.13 154.87">
 <!-- figure n24-gkrn-trace from figs/N24/n24-gkrn-trace.py, function bars; fig:gkrn-trace -->
-<metadata id="m3-figure">{"name": "n24-gkrn-trace", "source": "figs/N24/n24-gkrn-trace.py", "function": "bars", "labels": ["fig:gkrn-trace"], "sha256": "2718443ada60f950f1f0933762e0379774fa6d0565d1ec85452ea9692fa1005f", "alt": "A bar chart over k from -6 to 6. The bars for k = 1, 2, 3 are 0.160, 0.667 and 0.237, and the bar for k = 4 is 0.029. The bars for k = -1 and -2 go down, with the values -0.079 and -0.014. The other bars are too small to see."}</metadata>
+<metadata id="m3-figure">{"name": "n24-gkrn-trace", "source": "figs/N24/n24-gkrn-trace.py", "function": "bars", "labels": ["fig:gkrn-trace"], "sha256": "e6fb13e31b4308e0ee2d27ee7b51b6d0c906f59870b76d9ee9d2123d576c2f56", "alt": "A bar chart over k from -6 to 6. The bars for k = 1, 2, 3 are 0.160, 0.667 and 0.237, and the bar for k = 4 is 0.029. The bars for k = -1 and -2 go down, with the values -0.079 and -0.014. The other bars are almost too small to see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
