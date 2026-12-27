@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-inap-gap.py in Vietnamese.
+'$\text{MAX-3SAT}$': '$\text{MAX-3SAT}$'
+'$\text{independent set}$': '$\text{tập độc lập}$'
+'$\text{vertex cover}$': '$\text{phủ đỉnh}$'
+alt:
+  d14-inap-gap: "Bốn phần từ trái sang phải, được nối bằng các mũi tên. Đầu tiên là một hộp ứng với mọi từ, được chia thành một phần trên, x thuộc A, và một phần dưới, x không thuộc A. Tiếp theo là một đường thẳng đứng cho MAX-3SAT với một điểm lớn ở phía trên, tại độ cao m, và một thanh màu xám từ 0 lên tới (1 - epsilon 0) nhân m. Phần ở giữa điểm và thanh để trống. Đường cho tập độc lập trông giống như vậy. Trên đường cho phủ đỉnh, điểm lớn ở 2m, bên dưới thanh màu xám, và thanh này đi từ (2 + epsilon 0) nhân m lên tới 3m. Các mũi tên được tô màu nối các thể hiện “có” và các mũi tên màu xám nối các thể hiện “không”. Hai mũi tên cuối cùng cắt nhau."

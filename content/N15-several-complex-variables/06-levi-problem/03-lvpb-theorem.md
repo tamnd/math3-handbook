@@ -26,7 +26,7 @@ Now let $\Omega \subsetneq \mathbb{C}^n$ be open, bounded or not, with a boundar
 
 The three statements are true for $\mathbb{C}^n$ and for the empty set. The set $\Omega$ need not be connected. By part 1 of @prop:plsh-operations it has the three properties exactly if each of its components has them.
 
-In @fig:lvpb-implications at the start of this chapter we can now follow each step. The arrows at the top are from Chapter 3 and rest on power series. The arrow from left to right uses the maximum principle. The arrow that comes back is the hard one, and it is the only one for which we had to produce holomorphic functions from real data.
+In @fig:lvpb-implications at the start of this chapter we can now follow each step. The arrows at the top are from Chapter 3 and rest on power series. The arrow down to pseudoconvexity uses the maximum principle. The thick arrow up is the hard one, and it is the only one for which we had to produce holomorphic functions from real data.
 
 ## What the theorem gives
 

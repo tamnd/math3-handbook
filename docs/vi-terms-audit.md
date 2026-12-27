@@ -5052,6 +5052,8 @@ Words that need a choice:
 | conversation; honest prover; prover that cheats | cuộc trao đổi; bên chứng minh trung thực; bên chứng minh gian dối |
 | popular letter; idle step; polylogarithmic | chữ cái phổ biến; bước nghỉ; đa lôgarit |
 | local test; local decoding; spoiled variable | phép kiểm tra cục bộ; giải mã cục bộ; biến hỏng |
+| tour (travelling salesman); closed walk; terminal | lộ trình; hành trình khép kín; đỉnh đầu cuối |
+| semidefinite program; 2-to-2 game | bài toán quy hoạch nửa xác định; trò chơi hai đối hai |
 
 Terms that the plan homes, by chapter:
 
@@ -6942,6 +6944,10 @@ Words that need a choice:
 | transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
 | complete orthonormal system | hệ trực chuẩn đầy đủ |
 | punctured disc; best constant; strong openness property | đĩa thủng; hằng số tốt nhất; tính mở mạnh |
+| overlap (of two sets of a cover); cocycle; pullback of a form | phần giao; đối chu trình; phép kéo lùi |
+| winding number; solvable with continuous functions; symbol of an operator | số vòng quay; giải được bằng các hàm liên tục; biểu trưng của toán tử |
+| pole of a weight (a point where it is −∞) | cực điểm của trọng, the same word as for a function |
+| Lebesgue's covering lemma; Lagrange's identity; weighted least squares | bổ đề phủ Lebesgue; đồng nhất thức Lagrange; bình phương tối thiểu có trọng số |
 
 Terms that the plan homes, by chapter:
 

@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-inap-clique.py in Vietnamese.
+alt:
+  d14-inap-clique: "Chín điểm chia thành ba nhóm, mỗi nhóm ba điểm, mỗi mệnh đề tuyển một nhóm: “x hoặc y” ở trên cùng, “không y hoặc z” ở phía dưới bên phải, “không x hoặc z” ở phía dưới bên trái. Mỗi điểm có hai bit, là giá trị của hai biến trong mệnh đề tuyển của điểm đó. Phía sau mỗi nhóm có một hình chữ nhật màu nhạt. Mười ba đường nối các điểm thuộc các nhóm khác nhau. Một tam giác đậm được tô màu nối các điểm xy = 10, yz = 01 và xz = 11."

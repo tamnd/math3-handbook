@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-slice.py in Vietnamese.
+'(a)~the slice of $H$': '(a)~lát cắt của $H$'
+'(b)~a line near $p$': '(b)~một đường thẳng gần $p$'
+alt:
+  n15-lvpb-slice: "Hai hình. Bên trái: các trục |z| và |w|. Một miền hình chữ L ký hiệu H được tô: phần ở bên trái a và phần ở phía trên b. Một đoạn đậm trên trục nằm ngang đi từ 0 đến một chấm rỗng tại a. Bên phải: một miền Omega được tô ở phía dưới một đường cong có một chỗ lõm. Một đường tròn nét đứt B có tâm tại điểm p trên đường cong. Một đường thẳng mảnh đi qua một điểm v thuộc Omega và qua p. Đường thẳng này ra khỏi Omega tại q, trước p."
