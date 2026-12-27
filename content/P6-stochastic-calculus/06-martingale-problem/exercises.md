@@ -76,7 +76,7 @@ Prove in Lean with Mathlib that $x(t) = 0$ and $x(t) = t^2/4$ both satisfy $x'(t
 
 ## Talk about it
 
-- A strong solution is a recipe that turns noise into a path. A weak solution is only a law. Which questions about a model, such as prices of options or long-run averages, need only the law?
-- Tanaka's equation has one law but no strong solution. What does this say about simulating it with the scheme from a given path of $B$?
+- A solution that is a function of $B$ is a recipe that turns noise into a path. A weak solution is only a law. Which questions about a model, such as prices of options or long-run averages, need only the law?
+- Tanaka's equation has one law, but no solution is adapted to the completed filtration of $B$. What does this say about simulating it with the scheme from a given path of $B$?
 - The martingale problem replaces the equation by a family of martingales. Which other processes, such as Markov chains or jump processes, can be described in the same way?
 - Project: change `Euler` in `examples/P6/weaksolutions` to $dX_t = -\operatorname{sgn}(X_t) \, dt + dB_t$, and compare the law of $X_1$ for several steps with the stationary density $e^{-2 \lvert y \rvert}$.

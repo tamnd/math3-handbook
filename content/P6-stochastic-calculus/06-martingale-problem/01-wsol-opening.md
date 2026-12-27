@@ -1,5 +1,5 @@
 ---
-title: "An equation without a strong solution"
+title: "A solution that is not a function of the noise"
 ---
 
 Tanaka's equation in dimension one is

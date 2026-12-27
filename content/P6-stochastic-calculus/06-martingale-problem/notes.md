@@ -8,7 +8,7 @@ Skorokhod built solutions of stochastic equations with continuous coefficients a
 
 ## Where it goes
 
-Chapter 7 builds weak solutions of $dX_t = b(X_t) \, dt + dB_t$ for bounded Borel $b$ by a change of measure, with no continuity of $b$. Chapter 9 proves Tanaka's formula, and Section 9.7 uses it to show that @eq:wsol-tanaka has no strong solution. Chapter 12 studies the generator $\mathcal{L}$ and the semigroup of a diffusion, and joins the martingale problem of Section 6.4 with the backward equation of Section 6.6.
+Chapter 7 builds weak solutions of $dX_t = b(X_t) \, dt + dB_t$ for bounded Borel $b$ by a change of measure, with no continuity of $b$. Chapter 9 proves Tanaka's formula, and Section 9.7 uses it to show that no solution of @eq:wsol-tanaka is adapted to the completed filtration of $B$. Chapter 12 studies the generator $\mathcal{L}$ and the semigroup of a diffusion, and joins the martingale problem of Section 6.4 with the backward equation of Section 6.6.
 
 ## Other books
 
