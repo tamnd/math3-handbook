@@ -5774,6 +5774,8 @@ Words that need a choice:
 | impulse response; unit element; sampling | đáp ứng xung; phần tử đơn vị; lấy mẫu |
 | mode; majorant (of a series); divisor function; factor for damping | dạng cơ sở; chuỗi trội; hàm ước số; thừa số làm tắt dần |
 | rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
+| leveled error; alternation (the points, the property) | sai số san bằng; bộ điểm luân phiên, sự luân phiên |
+| defect; barycentric formula; best in the mean; linkage | số khuyết; công thức trọng tâm; xấp xỉ trung bình tốt nhất; cơ cấu thanh truyền |
 
 Terms that the plan homes, by chapter:
 
