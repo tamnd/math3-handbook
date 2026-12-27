@@ -5557,6 +5557,11 @@ Words that need a choice:
 | unipotent map; unipotent part; semisimple part | ánh xạ lũy đơn; phần lũy đơn; phần nửa đơn |
 | antisymmetrizer; exterior square; odd line | toán tử phản đối xứng hóa; bình phương ngoài; đường thẳng lẻ |
 | complex conjugation; complexification; trivial homomorphism | phép liên hợp phức; phức hóa; đồng cấu tầm thường |
+| partition diagram; coloring and pattern (of points) | biểu đồ phân hoạch; cách tô màu và mẫu |
+| strand (of a permutation diagram); to close a strand; closed loop | sợi; khép sợi; vòng khép kín |
+| content (of a box); hook length; Jucys-Murphy element | nội dung của ô; độ dài móc; phần tử Jucys-Murphy |
+| super space; super group; to kill (of a functor) | siêu không gian; siêu nhóm; triệt tiêu |
+| symmetric fusion category; Frobenius condition | phạm trù hợp nhất đối xứng; điều kiện Frobenius |
 
 Terms that the plan homes, by chapter:
 
