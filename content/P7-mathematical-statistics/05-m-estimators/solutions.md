@@ -260,6 +260,8 @@ The usual interval is too long and contains $\theta_0$ too often. The interval w
 As in the text, an error of at least $\varepsilon$ forces $2 \Delta_n \ge \eta$. So the event lies in $\{\Delta_n \ge \frac\eta2\}$, and its measure goes to $0$.
 
 ```lean
+open MeasureTheory Filter
+
 example {Ω Θ : Type*} [MeasurableSpace Ω] [PseudoMetricSpace Θ] {μ : Measure Ω}
     (M : Θ → ℝ) (Mn : ℕ → Ω → Θ → ℝ) (θ₀ : Θ) (est : ℕ → Ω → Θ) (Δ : ℕ → Ω → ℝ)
     (hΔ : ∀ n ω θ, |Mn n ω θ - M θ| ≤ Δ n ω)

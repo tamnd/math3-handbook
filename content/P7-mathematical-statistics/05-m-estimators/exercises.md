@@ -77,6 +77,8 @@ Simulate the data of @ex:mzes-gamma with $\theta_0 = 1$ for $n = 20$, $50$ and $
 Prove @thm:mzes-argmax in Lean for exact highest points. Useful names are `tendstoInMeasure_iff_dist` and `measure_mono`.
 
 ```lean
+open MeasureTheory Filter
+
 example {Ω Θ : Type*} [MeasurableSpace Ω] [PseudoMetricSpace Θ] {μ : Measure Ω}
     (M : Θ → ℝ) (Mn : ℕ → Ω → Θ → ℝ) (θ₀ : Θ) (est : ℕ → Ω → Θ) (Δ : ℕ → Ω → ℝ)
     (hΔ : ∀ n ω θ, |Mn n ω θ - M θ| ≤ Δ n ω)

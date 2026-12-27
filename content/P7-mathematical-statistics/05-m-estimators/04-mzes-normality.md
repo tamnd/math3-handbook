@@ -18,8 +18,8 @@ Let $\Theta \subseteq \mathbb{R}^k$. The functions $\psi_\theta$ satisfy the *cl
 We write $S = P \psi_{\theta_0} \psi_{\theta_0}^{\mathsf T}$, and $V^{-\mathsf T}$ for the transpose of $V^{-1}$.
 :::
 
-The following fact is used several times. Let $f_\theta(x)$ be a number, a vector or a matrix that is continuous in $\theta \in U$, with $\lvert f_\theta \rvert \le M$ and $PM < \infty$. Then for measurable $\tilde\theta_n$
-$$ \tilde\theta_n \to \theta_0 \text{ in probability} \quad \Rightarrow \quad P_n f_{\tilde\theta_n} \to P f_{\theta_0} \text{ in probability.} $$ {#eq:mzes-local-lln}
+The following fact is used several times. Let $f_\theta(x)$ be a number, a vector or a matrix that is continuous in $\theta \in U$, with $\lvert f_\theta \rvert \le M$ and $PM < \infty$. If the measurable $\tilde\theta_n$ converge to $\theta_0$ in probability, then
+$$ P_n f_{\tilde\theta_n} \to P f_{\theta_0} \quad \text{in probability.} $$ {#eq:mzes-local-lln}
 For the proof let $q_\delta = \sup \{ \lvert f_\theta - f_{\theta_0} \rvert : \lvert \theta - \theta_0 \rvert \le \delta \}$. It is at most $2M$ and goes to $0$ with $\delta$, so $P q_\delta \to 0$ by dominated convergence (@thm:mct-dominated). For $\lvert \tilde\theta_n - \theta_0 \rvert \le \delta$ we have $\lvert P_n f_{\tilde\theta_n} - P_n f_{\theta_0} \rvert \le P_n q_\delta$. By Markov's inequality this exceeds $\varepsilon$ with a chance of at most $P q_\delta / \varepsilon$. The rest is the law of large numbers for $f_{\theta_0}$.
 
 ::: theorem thm:mzes-asymptotic-normal (Asymptotic normality of Z-estimators) {lean="none: Mathlib has no asymptotic theory of estimators"}
@@ -29,7 +29,7 @@ $$ \sqrt n \, (\hat\theta_n - \theta_0) = V^{-1} G_n \psi_{\theta_0} + o_P(1) \R
 
 ::: proof
 With a chance that goes to $1$ the segment from $\theta_0$ to $\hat\theta_n$ lies in $U$. The mean value theorem with one point is false for maps into $\mathbb{R}^k$ with $k \ge 2$. So we integrate the derivative along the segment:
-$$ P_n \psi_{\hat\theta_n} - P_n \psi_{\theta_0} = - W_n (\hat\theta_n - \theta_0) , \quad W_n = - \int_0^1 P_n \dot\psi_{\theta_0 + u (\hat\theta_n - \theta_0)} \, du . $$ {#eq:mzes-segment}
+$$ \begin{aligned} P_n \psi_{\hat\theta_n} - P_n \psi_{\theta_0} &= - W_n (\hat\theta_n - \theta_0) , \\ W_n &= - \int_0^1 P_n \dot\psi_{\theta_0 + u (\hat\theta_n - \theta_0)} \, du . \end{aligned} $$ {#eq:mzes-segment}
 The proof of @eq:mzes-local-lln for $f = \dot\psi$ covers this mean along the segment too. So $W_n \to V$ in probability. Hence $W_n$ is invertible with a chance that goes to $1$, and $W_n^{-1} \to V^{-1}$. We multiply @eq:mzes-segment by $\sqrt n$. Since $P \psi_{\theta_0} = 0$, we get $\sqrt n \, (\hat\theta_n - \theta_0) = W_n^{-1} (G_n \psi_{\theta_0} + o_P(1))$. By the central limit theorem $G_n \psi_{\theta_0} \Rightarrow N(0, S)$, so this sequence is $O_P(1)$, and we may replace $W_n^{-1}$ by $V^{-1}$ with an error $o_P(1)$. This error does not change the limit law, by @thm:wconv-slutsky for each linear form and @thm:chf-cramer-wold. The map $V^{-1}$ takes $N(0, S)$ to $N(0, V^{-1} S V^{-\mathsf T})$.
 :::
 
