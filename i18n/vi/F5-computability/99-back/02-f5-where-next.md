@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/F5-computability/99-back/02-f5-where-next.md
-source_hash: "685b020f"
+source_hash: "062f387c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chương 14 đã đếm các bước của một phép tính và đọc định 
 
 ## F13 Lý thuyết chứng minh
 
-Chương 9 đã chứng minh rằng số học Peano không thể chứng minh tính phi mâu thuẫn của chính nó. Chương 10 đã chỉ ra rằng PA chứng minh được một câu $\Pi_1$ đúng mà số học Robinson không chứng minh được, và chứng minh được tính toàn phần của hàm Ackermann, một câu $\Pi_2$. F13 đo sức mạnh của một lý thuyết bằng các số thứ tự mà nó chứng minh được là được sắp tốt và bằng các hàm mà nó chứng minh được là toàn phần. Nó chứng minh định lý Gentzen về tính phi mâu thuẫn của PA. Nó cũng cần F3 và F7.
+Chương 9 đã chứng minh rằng số học Peano không thể chứng minh tính phi mâu thuẫn của chính nó, với hai điều kiện suy dẫn được lấy từ tài liệu. Chương 10 đã chỉ ra rằng PA chứng minh được một câu $\Pi_1$ đúng mà số học Robinson không chứng minh được. Nó cũng nhắc, không kèm chứng minh, rằng PA chứng minh được tính toàn phần của hàm Ackermann, một câu $\Pi_2$. F13 đo sức mạnh của một lý thuyết bằng các số thứ tự mà nó chứng minh được là được sắp tốt và bằng các hàm mà nó chứng minh được là toàn phần. Nó chứng minh định lý Gentzen về tính phi mâu thuẫn của PA. Nó cũng cần F3 và F7.
 
 ## F21 Tính ngẫu nhiên thuật toán
 

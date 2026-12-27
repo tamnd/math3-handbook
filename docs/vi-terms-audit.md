@@ -5946,6 +5946,80 @@ Terms that the plan homes, by chapter:
 
 Volumes named in the front and back matter: C4 Tối ưu hóa; D3 Lý thuyết đồ thị; D1 Toán rời rạc; D12 Thuật toán; A1 Đại số tuyến tính; P1 Xác suất; C32 Quy hoạch nửa xác định và tổng bình phương; C33 Quy hoạch nguyên; C34 Thiết kế cơ chế; D13 Tập sắp thứ tự, dàn và matroid; D14 Độ phức tạp tính toán; D15 Thuật toán ngẫu nhiên hóa; P8 Xác suất nhiều chiều.
 
+### 5.47 Model theory (F8)
+
+These words were decided from the plan (docs/plan/85_f8.md) and compared with the registry and with the Vietnamese pages of F2, F3, F9 and A5. They hold for the whole volume. The words of F2, F3 and A5 stay. When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Lý thuyết mô hình, as the where-next page of A5 has it.
+
+These words have no firm source and wait for a native reader (#2560): expansion of a structure, indiscernible, imaginary element, omitted type, isolated type, heir and coheir, dividing, forking, totally transcendental, age of a structure, ultrahomogeneous, pregeometry, pseudofinite, existentially closed, model companion and o-minimal. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| universe (of a structure); size; element; tuple | miền, as in F2; cỡ; phần tử; bộ. Lực lượng stays for the cardinality of a plain set |
+| extension; expansion; reduct | mở rộng, which adds elements; mở rộng ngôn ngữ, which adds symbols; thu hẹp, as in F2. Mở rộng alone is always an extension |
+| type (of an element, over a set) | kiểu; kiểu trên $A$. F7 has the same word for the types of type theory, and F8 never uses it in that sense. Kiểu chính is the principal type of F7 |
+| to realize; to omit (a type) | thực hiện; bỏ qua: mô hình thực hiện kiểu $p$, mô hình bỏ qua kiểu $p$ |
+| isolated type; to isolate | kiểu cô lập; cô lập. A type is a point of the space of types, and this is the isolated point of topology, điểm cô lập |
+| saturated; homogeneous; universal (model) | bão hòa; thuần nhất; phổ dụng |
+| universal theory; inductive theory | lý thuyết phổ dụng, from lượng từ phổ dụng; lý thuyết quy nạp. A universal model is mô hình phổ dụng, and the noun shows which one it is |
+| prime model; atomic model; atomic formula | mô hình nguyên tố; mô hình nguyên tử; công thức nguyên tử |
+| categorical (in a size) | lý thuyết phạm trù ở cỡ $\kappa$, as in F2: có đúng một mô hình cỡ $\kappa$, sai khác một đẳng cấu |
+| algebraic closure; definable closure (in a structure) | bao đóng đại số; bao đóng định nghĩa được. The text adds trong một cấu trúc where the algebraic closure of a field is near |
+| imaginary element; elimination of imaginaries | phần tử ảo; khử phần tử ảo. The imaginary unit of $\mathbb{C}$ does not occur in the same sentence |
+| indiscernible | không phân biệt được: dãy không phân biệt được |
+| random graph | đồ thị ngẫu nhiên. D4 has đồ thị Rado for the same graph, and the text says so once. The random graphs of D4 have an adjective: nhị thức, đều |
+| amalgamation; joint embedding; age | tính chất hợp nhất; tính chất nhúng chung; tuổi |
+| rank; degree (of Morley) | hạng Morley; bậc Morley. Hạng lượng từ is the quantifier rank of F2 |
+| strongly minimal; minimal; o-minimal | cực tiểu mạnh; cực tiểu; o-cực tiểu |
+| dimension; basis; independent | số chiều; cơ sở; độc lập |
+| pregeometry; matroid | tiền hình học; matroid. A finite pregeometry is a matroid of D12 |
+| stable; order property; strict order property | ổn định; tính chất thứ tự; tính chất thứ tự chặt |
+| to divide; to fork; to be independent over | chia trên $A$; rẽ nhánh trên $A$; độc lập trên $\mathfrak{M}$. Chia hết stays for numbers. Phân nhánh stays for the ramification of a map or an extension |
+| real closed; formally real | đóng thực: trường đóng thực; thực hình thức: trường thực hình thức |
+| nonstandard; standard part; infinitesimal | không chuẩn; phần chuẩn; vô cùng bé |
+| cell; cell decomposition | ô, as in dán một ô of G5; phân tích ô |
+| sentence; formula without quantifiers; witness; parameter | câu; công thức không có lượng từ; nhân chứng; tham số |
+| claim (a result that is only a preprint) | tuyên bố |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | expansion of a structure; reduct of a structure; atomic diagram; elementary diagram | mở rộng ngôn ngữ của một cấu trúc; thu hẹp của một cấu trúc; sơ đồ nguyên tử; sơ đồ sơ cấp |
+| 1 | partial elementary map; elementary chain; definable closure; algebraic closure in a structure | ánh xạ sơ cấp bộ phận; xích sơ cấp; bao đóng định nghĩa được; bao đóng đại số trong một cấu trúc |
+| 1 | imaginary element; elimination of imaginaries | phần tử ảo; khử phần tử ảo |
+| 2 | universal theory; inductive theory; orderable group | lý thuyết phổ dụng; lý thuyết quy nạp; nhóm sắp thứ tự được |
+| 2 | explicit definition; implicit definition; Beth definability theorem | định nghĩa tường minh; định nghĩa ẩn; định lý Beth về tính định nghĩa được |
+| 2 | infinite Ramsey theorem; indiscernible sequence | định lý Ramsey vô hạn; dãy không phân biệt được |
+| 3 | ultrapower; regular ultrafilter; countably incomplete ultrafilter | siêu lũy thừa; siêu lọc chính quy; siêu lọc không đầy đủ đếm được |
+| 3 | pseudofinite structure; pseudofinite field; nonstandard real numbers; standard part | cấu trúc giả hữu hạn; trường giả hữu hạn; số thực không chuẩn; phần chuẩn |
+| 4 | model complete theory; existentially closed structure; model companion | lý thuyết đầy đủ theo mô hình; cấu trúc đóng tồn tại; bạn mô hình |
+| 4 | ordered divisible abelian group; primitive formula | nhóm abel chia được có thứ tự; công thức nguyên thủy |
+| 5 | Lefschetz principle; Ax-Grothendieck theorem | nguyên lý Lefschetz; định lý Ax-Grothendieck |
+| 6 | formally real field; real closed field; real closure; Sturm's theorem | trường thực hình thức; trường đóng thực; bao đóng thực; định lý Sturm |
+| 6 | semialgebraic set; Tarski-Seidenberg theorem; Hilbert's seventeenth problem | tập nửa đại số; định lý Tarski-Seidenberg; bài toán thứ mười bảy của Hilbert |
+| 7 | partial type; complete type; realized type; space of types | kiểu bộ phận; kiểu đầy đủ; kiểu được thực hiện; không gian kiểu |
+| 7 | saturated model; homogeneous model; universal model; big model | mô hình bão hòa; mô hình thuần nhất; mô hình phổ dụng; mô hình lớn |
+| 8 | isolated type; omitted type; omitting types theorem | kiểu cô lập; kiểu bị bỏ qua; định lý bỏ qua kiểu |
+| 8 | prime model; atomic model; small theory | mô hình nguyên tố; mô hình nguyên tử; lý thuyết nhỏ |
+| 8 | Ryll-Nardzewski theorem; Vaught's conjecture; end extension | định lý Ryll-Nardzewski; giả thuyết Vaught; mở rộng về cuối |
+| 9 | age of a structure; hereditary property; joint embedding property; amalgamation property | tuổi của một cấu trúc; tính chất di truyền; tính chất nhúng chung; tính chất hợp nhất |
+| 9 | ultrahomogeneous structure; Fraïssé class; Fraïssé limit | cấu trúc siêu thuần nhất; lớp Fraïssé; giới hạn Fraïssé |
+| 9 | random graph; Henson graph; extension axiom; zero-one law for first-order logic | đồ thị ngẫu nhiên; đồ thị Henson; tiên đề mở rộng; luật 0-1 của logic bậc nhất |
+| 10 | Morley rank; Morley degree; ω-stable theory; totally transcendental theory | hạng Morley; bậc Morley; lý thuyết ω-ổn định; lý thuyết siêu việt hoàn toàn |
+| 10 | minimal definable set; strongly minimal set; pregeometry; connected component of a definable group | tập định nghĩa được cực tiểu; tập cực tiểu mạnh; tiền hình học; thành phần liên thông của một nhóm định nghĩa được |
+| 11 | Skolem expansion; Ehrenfeucht-Mostowski model; Vaughtian pair | mở rộng Skolem; mô hình Ehrenfeucht-Mostowski; cặp Vaught |
+| 11 | prime model over a set; uncountably categorical theory; Morley's categoricity theorem | mô hình nguyên tố trên một tập; lý thuyết phạm trù ở các cỡ không đếm được; định lý phạm trù của Morley |
+| 12 | order property; stable formula; stable theory; φ-type | tính chất thứ tự; công thức ổn định; lý thuyết ổn định; φ-kiểu |
+| 12 | definable type; heir; coheir; dividing; forking | kiểu định nghĩa được; kiểu thừa kế; kiểu đối thừa kế; sự chia; sự rẽ nhánh |
+| 12 | independence over a model; independence property; strict order property | tính độc lập trên một mô hình; tính chất độc lập; tính chất thứ tự chặt |
+| 13 | o-minimal structure; definable choice; monotonicity theorem | cấu trúc o-cực tiểu; phép chọn định nghĩa được; định lý đơn điệu |
+| 13 | cell in an o-minimal structure; cell decomposition; definably connected set | ô trong một cấu trúc o-cực tiểu; phân tích ô; tập liên thông định nghĩa được |
+| 13 | dimension of a definable set; Euler characteristic of a definable set | số chiều của một tập định nghĩa được; đặc trưng Euler của một tập định nghĩa được |
+
+Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợp; A5 Lý thuyết Galois; F5 Tính toán được; F7 Lý thuyết kiểu; F9 Phương pháp forcing; F13 Lý thuyết chứng minh; F18 Tính o-cực tiểu và hình học Diophantus; F19 Tính ổn định và tân ổn định; A7 Đại số giao hoán; G7 Đa tạp đại số; T7 Dạng modula; D7 Tổ hợp cực trị.
+
 ### 5.48 Cryptography (C9)
 
 These words come from Chapters 1, 3 and 4 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.

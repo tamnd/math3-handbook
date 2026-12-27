@@ -36,13 +36,17 @@ Part 2 is the form of Church's theorem (@thm:henk-church) for the language $\mat
 
 ## What F5 proves
 
-Two results of this chapter are stated: the representability theorem (@prop:inc-representability) and the derivability conditions (@prop:inc-derivability-conditions). Both need an exact definition of a program. F5 Computability gives it, and @fig:inc-road shows how the parts fit.
+Two results of this chapter are stated without proof: the representability theorem (@prop:inc-representability) and the derivability conditions (@prop:inc-derivability-conditions). Both need an exact definition of a program. F5 Computability gives it, and @fig:inc-road shows how the parts fit.
 
 ::: figure fig:inc-road {fig=f2-inc-road width=0.95}
-The results of this chapter. The boxes with dashed edges are stated here and proved in F5: representability and the derivability conditions. The other boxes are proved in this chapter from them, the coding of @sec:inc-numbering and the $\beta$ function of @sec:inc-beta.
+The results of this chapter. The boxes with dashed edges are stated here without proof. They are representability, which F5 proves, and the derivability conditions, of which F5 proves the first. The other boxes are proved in this chapter from them, the coding of @sec:inc-numbering and the $\beta$ function of @sec:inc-beta.
 :::
 
-F5 defines the computable functions in several ways, by machines and by recursion, and proves that the definitions agree. It proves that a set is decidable if and only if both the set and its complement are listable, and that the set of programs that stop is listable but not decidable. It proves @prop:inc-representability with the $\beta$ function of @sec:inc-beta. F8 Model Theory returns to the nonstandard models of $\mathsf{PA}$, where $\neg G_{\mathsf{PA}}$ is true and the witness of $\mathrm{Prov}_{\mathsf{PA}}$ is a nonstandard number. F13 Proof Theory measures the strength of $\mathsf{PA}$ and proves $\mathrm{Con}_{\mathsf{PA}}$ as described above.
+F5 defines the computable functions in several ways, by machines and by recursion, and proves that the definitions agree. It proves that a set is decidable if and only if both the set and its complement are listable, and that the set of programs that stop is listable but not decidable. It proves @prop:inc-representability with the $\beta$ function of @sec:inc-beta.
+
+Of the derivability conditions, F5 proves D1. It explains the ideas behind D2 and D3, and for their proofs it refers to the literature [@hilbertbernays1939; @smith2013]. The planned volume F13 Proof Theory is to prove all three conditions for primitive recursive arithmetic, a theory that is weaker than $\mathsf{PA}$.
+
+F8 Model Theory returns to the nonstandard models of $\mathsf{PA}$, where $\neg G_{\mathsf{PA}}$ is true and the witness of $\mathrm{Prov}_{\mathsf{PA}}$ is a nonstandard number. F13 Proof Theory measures the strength of $\mathsf{PA}$ and proves $\mathrm{Con}_{\mathsf{PA}}$ as described above.
 
 ::: check chk:inc-road
 1. Presburger arithmetic has a decidable set of axioms and is consistent. Which hypothesis of @thm:inc-first fails for it?
