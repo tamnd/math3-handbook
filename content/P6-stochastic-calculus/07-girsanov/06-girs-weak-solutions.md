@@ -40,5 +40,5 @@ Let $d = 1$ and $b(y) = -\operatorname{sgn}(y)$, with the P6 convention $\operat
 
 ::: check chk:girs-weak-solutions
 1. Where does the proof of existence use that $b$ is bounded, and not only that $\int_0^t \lvert b(X_s) \rvert^2 \, ds < \infty$?
-2. For a constant $b = \mu$, what does @eq:girs-bounded-drift-law say for $F(x) = \mathbf{1}\{x(1) \le c\}$ with $n = 1$ and $x = 0$?
+2. For a constant $b = \mu$, what does @eq:girs-bounded-drift-law say for $F(w) = \mathbf{1}\{w(1) \le c\}$ with $n = 1$ and $x = 0$?
 :::

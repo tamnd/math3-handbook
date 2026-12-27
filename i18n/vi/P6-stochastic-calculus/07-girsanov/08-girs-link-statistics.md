@@ -1,7 +1,7 @@
 ---
 title: "Liên hệ: hàm hợp lý của một độ trôi"
 source: content/P6-stochastic-calculus/07-girsanov/08-girs-link-statistics.md
-source_hash: "4d69d5bd"
+source_hash: "380fad42"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Hàm `DriftEstimates` của `examples/P6/girsanov` rút $10000$ giá trị của
 
 Ba dòng này đổi thang cùng $10000$ giá trị chuẩn tắc theo hệ số $1/\sqrt T$, nên chúng không phải là ba lần kiểm tra độc lập.
 
-Chỉ độ dài $T$ có ích. Quan sát cùng một khoảng ở thang mịn hơn không thêm được gì, vì hàm hợp lý chỉ dùng $X_T$. Phương sai của nhiễu có hành vi ngược lại. Nếu $X = \theta t + \sigma B$ thì các phân phối ứng với hai giá trị khác nhau của $\sigma$ kỳ dị lẫn nhau, như với $B$ và $2B$ trong Mục 7.3. Các tổng bình phương số gia theo một lưới mịn cho đúng $\sigma^2 T$, không có sai số. Vậy trên một khoảng hữu hạn, hệ số khuếch tán được biết chính xác từ một quỹ đạo, còn độ trôi chỉ được biết với sai số cỡ $T^{-1/2}$.
+Chỉ độ dài $T$ có ích. Quan sát cùng một khoảng ở thang mịn hơn không thêm được gì, vì hàm hợp lý chỉ dùng $X_T$. Phương sai của nhiễu có hành vi ngược lại. Nếu $X = \theta t + \sigma B$ thì các phân phối ứng với hai giá trị khác nhau của $\sigma$ kỳ dị lẫn nhau, như với $B$ và $2B$ trong Mục 7.3. Các tổng bình phương số gia dần tới $\sigma^2 T$ khi lưới mịn dần. Vậy trên một khoảng hữu hạn, hệ số khuếch tán được biết chính xác từ một quỹ đạo, còn độ trôi chỉ được biết với sai số cỡ $T^{-1/2}$.
 
 Độ phân kỳ Kullback-Leibler của @def:mle-kl giữa hai độ trôi là trung bình của log tỉ số hợp lý,
 $$ \mathbb{E}_\theta \log \frac{d\mathbb{P}_\theta}{d\mathbb{P}_{\theta'}} = (\theta - \theta') \, \mathbb{E}_\theta X_T - \frac{(\theta^2 - \theta'^2) T}{2} = \frac{(\theta - \theta')^2 T}{2} . $$

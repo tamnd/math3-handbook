@@ -28,7 +28,7 @@ The function `DriftEstimates` of `examples/P6/girsanov` draws $10000$ values of 
 
 The three rows rescale the same $10000$ standard normal draws by $1/\sqrt T$, so they are not three independent checks.
 
-Only the length $T$ helps. Watching the same interval more finely adds nothing, since $X_T$ is all the likelihood uses. The variance of the noise behaves in the opposite way. If $X = \theta t + \sigma B$, the laws for two values of $\sigma$ are singular, as for $B$ and $2B$ in Section 7.3. The sums of squared increments along a fine grid give $\sigma^2 T$ without error. So on a finite interval the diffusion coefficient is known exactly from one path, while the drift is known only up to an error of order $T^{-1/2}$.
+Only the length $T$ helps. Watching the same interval more finely adds nothing, since $X_T$ is all the likelihood uses. The variance of the noise behaves in the opposite way. If $X = \theta t + \sigma B$, the laws for two values of $\sigma$ are singular, as for $B$ and $2B$ in Section 7.3. The sums of squared increments tend to $\sigma^2 T$ as the grid gets finer. So on a finite interval the diffusion coefficient is known exactly from one path, while the drift is known only up to an error of order $T^{-1/2}$.
 
 The Kullback-Leibler divergence of @def:mle-kl between two drifts is the mean of the log-likelihood ratio,
 $$ \mathbb{E}_\theta \log \frac{d\mathbb{P}_\theta}{d\mathbb{P}_{\theta'}} = (\theta - \theta') \, \mathbb{E}_\theta X_T - \frac{(\theta^2 - \theta'^2) T}{2} = \frac{(\theta - \theta')^2 T}{2} . $$

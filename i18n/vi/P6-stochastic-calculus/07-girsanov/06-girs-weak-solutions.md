@@ -1,7 +1,7 @@
 ---
 title: Nghiệm yếu nhờ một phép đổi độ đo
 source: content/P6-stochastic-calculus/07-girsanov/06-girs-weak-solutions.md
-source_hash: "c56857c5"
+source_hash: "68f8e6da"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,5 +44,5 @@ Cho $d = 1$ và $b(y) = -\operatorname{sgn}(y)$, với quy ước $\operatorname
 
 ::: check chk:girs-weak-solutions
 1. Trong chứng minh sự tồn tại, giả thiết $b$ bị chặn, chứ không chỉ $\int_0^t \lvert b(X_s) \rvert^2 \, ds < \infty$, được dùng ở đâu?
-2. Với $b = \mu$ là hằng số, @eq:girs-bounded-drift-law nói gì khi lấy $F(x) = \mathbf{1}\{x(1) \le c\}$ với $n = 1$ và $x = 0$?
+2. Với $b = \mu$ là hằng số, @eq:girs-bounded-drift-law nói gì khi lấy $F(w) = \mathbf{1}\{w(1) \le c\}$ với $n = 1$ và $x = 0$?
 :::

@@ -130,7 +130,7 @@ For $h(t) = (\theta - \theta') t$ on $[0, 1]$ this is $(\theta - \theta')^2/2$. 
 :::
 
 ::: solution exr:girs-benes
-Let $L = \int b(s, B_s) \, dB_s$, $Z = \mathcal{E}(L)$ and $B^*_T = \sup_{s \le T} \lvert B_s \rvert$. By @cor:ctm-maximum applied to $B$ and $-B$, $\mathbb{P}(B^*_T > r) \le 4 \, \mathbb{P}(B_T > r) \le 4 e^{-r^2/(2T)}$, so $\mathbb{E} \, e^{c (B^*_T)^2} < \infty$ for $c < 1/(2T)$. Choose $\delta$ with $K^2 \delta < 1/(2T)$ and cut $[0, T]$ at $t_k = k \delta$. For an interval $[u, v]$ of the cut, the process $L^{(u)}_t = L_{t \wedge v} - L_{t \wedge u}$ is a continuous local martingale with
+Let $L = \int b(s, B_s) \, dB_s$, $Z = \mathcal{E}(L)$ and $B^*_T = \sup_{s \le T} \lvert B_s \rvert$. By @cor:ctm-maximum applied to $B$ and $-B$, $\mathbb{P}(B^*_T > r) \le 4 \, \mathbb{P}(B_T > r) \le 4 e^{-r^2/(2T)}$, so $\mathbb{E} \, e^{c (B^*_T)^2} < \infty$ for $c < 1/(2T)$. Choose $\delta$ with $K^2 \delta < 1/(2T)$ and $T/\delta$ an integer, and cut $[0, T]$ at $t_k = k \delta$. For an interval $[u, v]$ of the cut, the process $L^{(u)}_t = L_{t \wedge v} - L_{t \wedge u}$ is a continuous local martingale with
 $$ \frac12 \langle L^{(u)} \rangle_T = \frac12 \int_u^v b(s, B_s)^2 \, ds \le K^2 \delta \big( 1 + (B^*_T)^2 \big) , $$
 so Novikov's condition holds, and $\mathcal{E}(L^{(u)})$ is a martingale. Since $\mathcal{E}(L^{(u)})_T = Z_v/Z_u$, this gives $\mathbb{E}[Z_v/Z_u \mid \mathcal{F}_u] = 1$. By the tower rule, $\mathbb{E} \, Z_{t_k} = \mathbb{E}[Z_{t_{k-1}} \, \mathbb{E}[Z_{t_k}/Z_{t_{k-1}} \mid \mathcal{F}_{t_{k-1}}]] = \mathbb{E} \, Z_{t_{k-1}}$, so $\mathbb{E} \, Z_T = 1$ by induction. A supermartingale with constant mean is a martingale, as at the start of @sec:girs-girsanov.
 :::

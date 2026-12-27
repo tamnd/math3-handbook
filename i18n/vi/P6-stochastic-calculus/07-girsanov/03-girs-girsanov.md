@@ -1,7 +1,7 @@
 ---
 title: "Định lý Girsanov"
 source: content/P6-stochastic-calculus/07-girsanov/03-girs-girsanov.md
-source_hash: "ee4e0143"
+source_hash: "3ffabeed"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bây giờ cho $M$ bất kỳ; trừ đi $M_0$, ta có thể coi $M_0 = 0$. Theo
 $$ \widetilde M_t Z_t = \int_0^t \widetilde M_s \, dZ_s + \int_0^t Z_s \, dM_s - \int_0^t Z_s \, d\langle M, L \rangle^T_s + \langle \widetilde M, Z \rangle_t = \int_0^t \widetilde M_s \, dZ_s + \int_0^t Z_s \, dM_s , $$
 và đây là một $\mathbb{P}$-martingale địa phương. Theo bổ đề, $\widetilde M$ là một $\mathbb{Q}$-martingale địa phương.
 
-3. Cố định $t$ và các phân hoạch của $[0, t]$ có đường kính dần tới $0$. Dưới $\mathbb{P}$, $\widetilde M$ và $\widetilde N$ là các semimartingale có phần martingale là $M$ và $N$, nên tổng các tích của số gia của chúng dần tới $\langle M, N \rangle_t$ theo $\mathbb{P}$-xác suất (@thm:qvs-semimartingale-bracket). Dưới $\mathbb{Q}$ chúng là các martingale địa phương, và chính các tổng đó dần tới $\mathbb{Q}$-biến phân bậc hai chéo của chúng theo $\mathbb{Q}$-xác suất (@prop:qvs-covariation-properties). Một dãy hội tụ theo xác suất khi và chỉ khi mỗi dãy con của nó lại có một dãy con hội tụ hầu chắc chắn, và các tập có độ đo không của $\mathbb{P}$ và $\mathbb{Q}$ là như nhau. Vậy hai giới hạn bằng nhau hầu chắc chắn với mỗi $t$, và với mọi $t$ cùng lúc do tính liên tục.
+3. Cố định $t$ và các phân hoạch của $[0, t]$ có đường kính dần tới $0$. Dưới $\mathbb{P}$, $\widetilde M$ và $\widetilde N$ là các semimartingale có phần martingale là $M$ và $N$, nên tổng các tích của số gia của chúng dần tới $\langle M, N \rangle_t$ theo $\mathbb{P}$-xác suất (@thm:qvs-semimartingale-bracket). Dưới $\mathbb{Q}$ chúng là các martingale địa phương, và chính các tổng đó dần tới $\mathbb{Q}$-biến phân bậc hai chéo của chúng theo $\mathbb{Q}$-xác suất (@prop:qvs-covariation-properties). Một dãy hội tụ theo xác suất tới $X$ khi và chỉ khi mỗi dãy con của nó lại có một dãy con hội tụ hầu chắc chắn tới $X$, và các tập có độ đo không của $\mathbb{P}$ và $\mathbb{Q}$ là như nhau. Vậy hai giới hạn bằng nhau hầu chắc chắn với mỗi $t$, và với mọi $t$ cùng lúc do tính liên tục.
 
 4. Bằng cùng lập luận, các tổng trái của @prop:itoi-riemann cho cùng một giới hạn dưới cả hai độ đo khi $H$ liên tục và thích nghi. Gọi $\mathcal{D}$ là lớp các tập Borel $A \subseteq \mathbb{R}^d$ sao cho khẳng định đúng với $f = \mathbf{1}_A$. Một tập mở $A$ thuộc $\mathcal{D}$: hàm $f_k(y) = \min(1, k \operatorname{dist}(y, A^c))$ liên tục và tăng tới $\mathbf{1}_A$, và @thm:itoi-dominated cho phép chuyển qua giới hạn theo xác suất dưới mỗi độ đo. Vì $\mathbf{1}_{A^c} = 1 - \mathbf{1}_A$ và các hợp tăng cũng chuyển qua giới hạn theo cách đó, $\mathcal{D}$ là một hệ Dynkin, và nó chứa mọi tập Borel theo định lý π-λ (@thm:salg-pi-lambda). Các tổ hợp tuyến tính và các giới hạn đều của hàm đơn giản cho mọi hàm Borel bị chặn $f$.
 :::

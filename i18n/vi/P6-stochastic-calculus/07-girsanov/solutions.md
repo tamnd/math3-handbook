@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/07-girsanov/solutions.md
-source_hash: "a4c875d8"
+source_hash: "6fa1dfde"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,7 @@ Với $h(t) = (\theta - \theta') t$ trên $[0, 1]$, giá trị này là $(\theta
 :::
 
 ::: solution exr:girs-benes
-Đặt $L = \int b(s, B_s) \, dB_s$, $Z = \mathcal{E}(L)$ và $B^*_T = \sup_{s \le T} \lvert B_s \rvert$. Áp dụng @cor:ctm-maximum cho $B$ và $-B$, ta có $\mathbb{P}(B^*_T > r) \le 4 \, \mathbb{P}(B_T > r) \le 4 e^{-r^2/(2T)}$, nên $\mathbb{E} \, e^{c (B^*_T)^2} < \infty$ với $c < 1/(2T)$. Chọn $\delta$ sao cho $K^2 \delta < 1/(2T)$ và cắt $[0, T]$ tại $t_k = k \delta$. Với một khoảng $[u, v]$ của phép cắt, quá trình $L^{(u)}_t = L_{t \wedge v} - L_{t \wedge u}$ là một martingale địa phương liên tục với
+Đặt $L = \int b(s, B_s) \, dB_s$, $Z = \mathcal{E}(L)$ và $B^*_T = \sup_{s \le T} \lvert B_s \rvert$. Áp dụng @cor:ctm-maximum cho $B$ và $-B$, ta có $\mathbb{P}(B^*_T > r) \le 4 \, \mathbb{P}(B_T > r) \le 4 e^{-r^2/(2T)}$, nên $\mathbb{E} \, e^{c (B^*_T)^2} < \infty$ với $c < 1/(2T)$. Chọn $\delta$ sao cho $K^2 \delta < 1/(2T)$ và $T/\delta$ là số nguyên, rồi cắt $[0, T]$ tại $t_k = k \delta$. Với một khoảng $[u, v]$ của phép cắt, quá trình $L^{(u)}_t = L_{t \wedge v} - L_{t \wedge u}$ là một martingale địa phương liên tục với
 $$ \frac12 \langle L^{(u)} \rangle_T = \frac12 \int_u^v b(s, B_s)^2 \, ds \le K^2 \delta \big( 1 + (B^*_T)^2 \big) , $$
 nên điều kiện Novikov đúng, và $\mathcal{E}(L^{(u)})$ là một martingale. Vì $\mathcal{E}(L^{(u)})_T = Z_v/Z_u$, ta được $\mathbb{E}[Z_v/Z_u \mid \mathcal{F}_u] = 1$. Theo quy tắc tháp, $\mathbb{E} \, Z_{t_k} = \mathbb{E}[Z_{t_{k-1}} \, \mathbb{E}[Z_{t_k}/Z_{t_{k-1}} \mid \mathcal{F}_{t_{k-1}}]] = \mathbb{E} \, Z_{t_{k-1}}$, nên $\mathbb{E} \, Z_T = 1$ bằng quy nạp. Một martingale trên có trung bình không đổi là một martingale, như ở đầu @sec:girs-girsanov.
 :::
