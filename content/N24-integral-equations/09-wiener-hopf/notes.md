@@ -16,7 +16,7 @@ Chapter 10 has the discrete form. The function $k(x - y)$ becomes a matrix $(a_{
 
 Chapter 11 finds the index $-\kappa$ again, for symbols that are only continuous. There the approximation of @lem:whop-approximation is not necessary, because on $L^2$ the norm of an operator with a small symbol is small. In the last sections of that chapter the index takes its place among the index theorems.
 
-If the symbol is a matrix, the factorization has partial indices as in @sec:rhpr-systems, and in general no formula with a logarithm is known to give the factors. The survey [@kisil2021] describes approximate methods for this case and many applications.
+If the symbol is a matrix, the factorization has partial indices as in @sec:rhpr-matrix, and in general no formula with a logarithm is known to give the factors. The survey [@kisil2021] describes approximate methods for this case and many applications.
 
 ## Other books
 
