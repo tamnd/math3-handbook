@@ -14,7 +14,7 @@ Cũng trong bài báo ấy, Vaught trình bày định lý bỏ qua kiểu cho �
 
 Năm 1970, Morley chứng minh rằng số các mô hình đếm được nhiều nhất là $\aleph_1$ hoặc bằng đúng $2^{\aleph_0}$ [@morley1970]. Shelah, Harrington và Makkai chứng minh giả thuyết Vaught cho các lý thuyết $\omega$-ổn định năm 1984 [@harringtonmakkaishelah1984].
 
-MacDowell và Specker công bố định lý về mở rộng về cuối năm 1961, trong cùng tập sách với bài báo của Vaught [@macdowellspecker1961]. Bài báo dài của Gaifman về các mô hình và các kiểu của $\mathsf{PA}$ đi xa hơn nhiều [@gaifman1976].
+MacDowell và Specker công bố định lý về mở rộng cuối năm 1961, trong cùng tập sách với bài báo của Vaught [@macdowellspecker1961]. Bài báo dài của Gaifman về các mô hình và các kiểu của $\mathsf{PA}$ đi xa hơn nhiều [@gaifman1976].
 
 ## Tình trạng của giả thuyết Vaught
 

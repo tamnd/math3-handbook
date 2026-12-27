@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-lopc-gibbs.py in Vietnamese.
+alt:
+  n23-lopc-gibbs: "Ba sóng dao động quanh 0 với t < 0, đi lên qua khoảng một nửa tại t = 0, vượt lên trên một đường cong màu xám đi xuống rồi chạy theo đường này. Sóng ứng với T lớn nhất có bước sóng ngắn nhất và đi lên dốc nhất. Đỉnh đầu tiên của sóng ấy cao nhất và gần bước nhảy nhất, thấp hơn một chút so với một đường nét đứt ở phía trên độ cao 1. Đỉnh của hai sóng còn lại thấp hơn 1."

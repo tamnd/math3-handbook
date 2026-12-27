@@ -1,0 +1,5 @@
+title: The Levi problem
+budget: 33
+concepts: [levi-problem, behnke-stein-theorem-union, oka-weil-theorem, runge-pair, cousin-problem-first, cousin-problem-second]
+figures: [n15-lvpb-implications, n15-lvpb-separate, n15-lvpb-union, n15-lvpb-runge, n15-lvpb-slice, n15-lvpb-cover, n15-lvpb-oka, n15-lvpb-torus]
+sources: [hormander1990, hormander1965, range1986, krantz2001, demailly2012, noguchi2018, levi1910, cousin1895, oka1936, oka1937, oka1953, bremermann1954, norguet1954, skoda1972, catlin1980, hakimsibony1980, fornaess1976, mathlib2026]

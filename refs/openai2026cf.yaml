@@ -1,0 +1,11 @@
+key: openai2026cf
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Three fixed points on the symplectic quadric threefold
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026
+open: true
+note: Claims a Hamiltonian map of the quadric threefold with exactly three fixed points, while each function has at least four critical points. Not refereed.

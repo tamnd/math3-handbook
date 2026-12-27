@@ -1,0 +1,7 @@
+# The labels of figs/C7/c7-trsp-christofides.py in Vietnamese.
+'(a)~the tree': '(a)~cây khung'
+'(b)~the matching': '(b)~cặp ghép'
+'(c)~the Euler circuit': '(c)~chu trình Euler'
+'(d)~the tour': '(d)~lộ trình'
+alt:
+  c7-trsp-christofides: 'Tám thị trấn vẽ bốn lần. (a) Cây BE, BH, DE, DG, AB, BC, CF. Các thị trấn A, F, G, H là các hình vuông, các thị trấn khác là các chấm. (b) Cũng cây đó vẽ bằng nét mảnh, và các cặp AH và FG là các đoạn đậm nét đứt. (c) Chín mũi tên với các số từ 1 đến 9 dọc theo A, B, E, D, G, F, C, B, H, A. (d) Lộ trình A, B, E, D, G, F, C, H, A. Cặp CH là một đường cong nét đứt đi vòng qua thị trấn B.'

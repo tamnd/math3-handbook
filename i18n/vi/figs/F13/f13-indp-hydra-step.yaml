@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-indp-hydra-step.py in Vietnamese.
+'cut': 'chặt'
+'root': 'gốc'
+'two new copies': 'hai bản sao mới'
+'cut at stage 2': 'chặt ở giai đoạn 2'
+alt:
+  f13-indp-hydra-step: "Hai cây với gốc ở dưới cùng, và một mũi tên mang dòng chữ chặt ở giai đoạn 2 đi từ cây bên trái đến cây bên phải. Trong cây bên trái, gốc có hai nhánh. Nhánh thứ nhất đi qua nút q đến nút p, và p có hai đầu. Đầu bên phải trong hai đầu này có một dấu chéo. Nhánh thứ hai là một cổ với một đầu. Trong cây bên phải, q có ba con, và mỗi con có một đầu. Con thứ nhất là p, và hai con kia được đánh dấu là mới. Nhánh thứ hai vẫn là cổ ấy với một đầu."

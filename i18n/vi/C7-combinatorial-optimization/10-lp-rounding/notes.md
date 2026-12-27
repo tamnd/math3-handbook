@@ -16,7 +16,7 @@ Agrawal, Klein và Ravi tìm ra các hào lớn lên cho rừng Steiner [@agrawa
 
 ## Đi tiếp từ đây
 
-Chương 11 của tập này thay bài toán quy hoạch tuyến tính bằng một bài toán quy hoạch với các vectơ, và làm tròn bằng một mặt phẳng ngẫu nhiên thay cho các đồng xu. Chương 12 dùng các lát cắt của Mục 10.6 với vế phải là 2 cho bài toán người bán hàng. Tập D14 có lý thuyết về các giới hạn. Hai bài viết của OpenAI từ tháng 9 năm 2026 thuộc chủ đề này, và cả hai đều là các tuyên bố chưa qua bình duyệt. Một bài tuyên bố rằng bài toán phủ đỉnh không có tỉ số nào dưới 2 nếu P và NP khác nhau [@openai2026az]. Bài kia tuyên bố ngưỡng chính xác $1 + \frac2e$ cho bài toán $k$-median mêtric, một bài toán gần với bài toán đặt cơ sở phục vụ [@openai2026median].
+Chương 11 của tập này thay bài toán quy hoạch tuyến tính bằng một bài toán quy hoạch với các vectơ, và làm tròn bằng một mặt phẳng ngẫu nhiên thay cho các đồng xu. Chương 12 dùng các lát cắt của Mục 10.6 với vế phải là 2 cho bài toán người du lịch. Tập D14 có lý thuyết về các giới hạn. Hai bài viết của OpenAI từ tháng 9 năm 2026 thuộc chủ đề này, và cả hai đều là các tuyên bố chưa qua bình duyệt. Một bài tuyên bố rằng bài toán phủ đỉnh không có tỉ số nào dưới 2 nếu P và NP khác nhau [@openai2026az]. Bài kia tuyên bố ngưỡng chính xác $1 + \frac2e$ cho bài toán $k$-median mêtric, một bài toán gần với bài toán đặt cơ sở phục vụ [@openai2026median].
 
 ## Sách khác
 

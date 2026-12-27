@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-hart-poles.py in Vietnamese.
+'(a)~one variable': '(a)~một biến'
+'(b)~two variables': '(b)~hai biến'
+alt:
+  n15-hart-poles: "Hai hình, mỗi hình có một đường tròn nét đứt quanh gốc tọa độ. Bên trái: một mặt phẳng với các trục Re z và Im z và một chấm ở giữa đường tròn. Bên phải: các trục z và w. Một đường thẳng đứng, một đường chéo và một parabol mở về bên phải đi qua gốc tọa độ, ra khỏi đường tròn và kéo dài đến mép hình."
