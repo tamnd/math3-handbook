@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết"
 source: content/T4-elliptic-curves/12-bsd-modularity/03-bsdm-conjecture.md
-source_hash: "9fd8659d"
+source_hash: "e1b76da8"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Mệnh đề này là một phép tính, không phải một chứng minh. Các 
 Chương trình cho các số sau, với $r$ là hạng của Mục 12.1, $L^* = L^{(r)}(E, 1)/r!$ và $T = \#E(\mathbb{Q})_{\mathrm{tors}}$.
 
 | Đường cong | $r$ | $w$ | $L^*$ | $\Omega_E$ | $R_E$ | $T$ | $\Omega_E R_E/T^2$ |
-|---|---|---|---|---|---|---|---|
+|-----|---|---|----------|----------|----------|---|----------|
 | 11a3 | 0 | $+1$ | 0.2538418609 | 6.3460465214 | 1 | 5 | 0.2538418609 |
 | 37a | 1 | $-1$ | 0.3059997738 | 5.9869172925 | 0.0511114082 | 1 | 0.3059997738 |
 | 389a | 2 | $+1$ | 0.7593165003 | 4.9804251217 | 0.1524601779 | 1 | 0.7593165003 |

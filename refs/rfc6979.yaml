@@ -1,0 +1,11 @@
+key: rfc6979
+type: report
+authors: [Thomas Pornin]
+title: Deterministic usage of the Digital Signature Algorithm (DSA) and Elliptic Curve Digital Signature Algorithm (ECDSA)
+series: Request for Comments 6979
+publisher: RFC Editor (Independent Submission)
+year: 2013
+doi: 10.17487/RFC6979
+url: https://www.rfc-editor.org/rfc/rfc6979
+open: true
+note: Derives the nonce of DSA and ECDSA from the private key and the hash of the message with HMAC, so that signing needs no random source.

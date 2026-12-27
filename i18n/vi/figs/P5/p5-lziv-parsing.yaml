@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-lziv-parsing.py in Vietnamese.
+alt:
+  p5-lziv-parsing: "Một hàng gồm 47 khối trên trục từ n = 0 đến n = 300. Chiều cao của mỗi khối bằng chiều rộng của nó. Sáu khối đầu tiên có các độ cao 1, 2, 3, 4, 5, 6. Sau đó các khối thấp có từ 1 đến 5 chữ cái xen kẽ với các khối cao có tới 14 chữ cái. Một đường tăng theo từng bậc từ 1 ở bên trái tới 7, và giảm xuống 6 ở khối cuối cùng. Các khối cao hơn thì vượt lên trên đường này."
