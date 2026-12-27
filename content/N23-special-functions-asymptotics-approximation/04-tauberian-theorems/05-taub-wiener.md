@@ -63,7 +63,7 @@ $$ (k * v)(x) - \sum_{j=1}^{n} \frac{b - a}{n} \, k(x - y_j) = \sum_{j=1}^{n} \i
 By @thm:fub-tonelli the norm in $L^1(\mathbb{R})$ is at most $(b - a) \sup \{ \lVert k(\cdot - z) - k \rVert_1 : |z| \le \frac{b - a}{n} \}$. This tends to 0 as $n \to \infty$ by @prop:lsp-translation.
 :::
 
-Chapter 11 of N7 states this theorem without a proof, and it derives the Tauberian theorem from it (@sec:gelf-tauberian). The way there goes through the maximal ideals of a [[banach-algebra]]. In $L^2(\mathbb{R})$ the question is much easier, and the answer is different: $\hat k$ may have zeros, if they form a set of measure 0 (@exr:taub-closure-l2).
+Chapter 11 of N7 states this theorem without a proof, and it derives the Tauberian theorem from it. The way there goes through the maximal ideals of a [[banach-algebra]]. In $L^2(\mathbb{R})$ the question is much easier, and the answer is different: $\hat k$ may have zeros, if they form a set of measure 0 (@exr:taub-closure-l2).
 
 ## Pitt's form
 
