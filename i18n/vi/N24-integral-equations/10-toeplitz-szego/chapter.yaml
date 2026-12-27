@@ -1,0 +1,9 @@
+title: "Toán tử Toeplitz và định lý giới hạn của Szegő"
+budget: 45
+concepts: [toeplitz-determinant, hardy-space-circle, outer-function, toeplitz-operator, toeplitz-symbol, hankel-operator, nehari-theorem, szego-first-limit-theorem, strong-szego-limit-theorem, fisher-hartwig-symbol]
+figures: [n24-tplz-matrix, n24-tplz-ratios, n24-tplz-projection, n24-tplz-hull, n24-tplz-hankel, n24-tplz-minimum, n24-tplz-histogram, n24-tplz-triangular, n24-tplz-growth]
+sources: [bottchersilbermann2006, douglas1998, simon2005b, grenanderszego1958, toeplitz1911a, szego1915, szego1952, kac1954, brownhalmos1964, hartmanwintner1950, hartmanwintner1954, nehari1957, hartman1958, fisherhartwig1969, widom1976, heltonhowe1973, borodinokounkov2000, geronimocase1979, ehrhardt2003, deiftitskrasovsky2011, deiftitskrasovsky2013, mccoywu1973, montrollpottsward1963, yang1952, axler2010, kacmurdockszego1953, mathlib2026]
+source: content/N24-integral-equations/10-toeplitz-szego/chapter.yaml
+source_hash: "abe5167c"
+translator: agent
+reviewed_by: ""

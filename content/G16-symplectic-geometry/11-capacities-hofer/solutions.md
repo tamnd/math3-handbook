@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:hofr-orbits
 1. $X_F = X_{\pi|z|^2}$, and the flow is $e^{-2\pi it}z$. Each level $t > -1$ is the sphere $\pi|z|^2 = 1 + t$. All of its orbits are closed, with the least period $1$. The level $t = -1$ is the point $0$, a critical point.
 2. In the step that every level is nonempty. The image $F(U)$ is open and closed in $(-e, e)$, and $0 \in F(U)$ shows that it is not empty. So $F(U) = (-e, e)$, and $H = m$ on a nonempty open set.
-3. $i_Z\omega_0 = \frac12\sum_j (q_j\,dp_j - p_j\,dq_j)$, so $L_Z\omega_0 = d\,i_Z\omega_0 = \omega_0$. The tangent plane $z + T_zS$ misses $0$, so $-z \notin T_zS$. Hence $Z(z) = \frac12z$ is transverse to $S$.
+3. $i_Z\omega_0 = \frac12\sum_j (q_j\,dp_j - p_j\,dq_j)$, so $L_Z\omega_0 = d\,i_Z\omega_0 = \omega_0$. The tangent plane $z + T_zS$ misses $0$, so $-z \notin T_zS$. Hence $Z(z) = \frac12z$ is transversal to $S$.
 :::
 
 ::: answer chk:hofr-rigidity
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:hofr-norm
 1. $dH_t = dF$ on $M$, so $X_{H_t} = X_F$, and the flows agree. Also $\operatorname{osc} H_t = \operatorname{osc} F$ for each $t$.
 2. For $k \ge 1$ use the product rule $k - 1$ times. For $k < 0$ use $\varphi^k = (\varphi^{-1})^{|k|}$ and $\lVert \varphi^{-1} \rVert = \lVert \varphi \rVert$. For $k = 0$ use $\lVert \mathrm{id} \rVert = 0$.
-3. $\widehat F = -1$ outside a compact set, so it is not $0$ outside a compact set, as @sec:hflw-time requires.
+3. $\widehat F = -1$ outside a compact set, so it does not vanish outside a compact set. But @sec:hflw-time requires this of a Hamiltonian.
 :::
 
 ::: answer chk:hofr-energy
