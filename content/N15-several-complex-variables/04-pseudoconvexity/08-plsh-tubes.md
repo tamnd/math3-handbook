@@ -67,5 +67,5 @@ So each upper semicontinuous function has a set $G_v$ that is pseudoconvex exact
 ::: check chk:plsh-tubes
 1. For which intervals $\omega \subset \mathbb{R}$ is $T_\omega$ pseudoconvex? Compare with the result for open sets in $\mathbb{C}$.
 2. In @thm:plsh-tube leave out that $\omega$ is connected. Is a pseudoconvex tube then always convex?
-3. Let $\alpha > 0$. For which $\alpha$ is $\{ (z, w) : \lvert z \rvert < 1, \ \lvert w \rvert < \lvert z \rvert^{\alpha} \} \cup \{ (0, w) : \lvert w \rvert < 1 \}$ open? Is $\{ (z, w) : 0 < \lvert z \rvert < 1, \ \lvert w \rvert < \lvert z \rvert^{\alpha} \}$ pseudoconvex?
+3. Let $\alpha \in \mathbb{R}$. Is $\{ (z, w) : 0 < \lvert z \rvert < 1, \ \lvert w \rvert < \lvert z \rvert^{\alpha} \}$ pseudoconvex? For which $\alpha$ can we add the point 0 to $G$ and choose a value $v(0)$, so that $v$ stays plurisubharmonic?
 :::
