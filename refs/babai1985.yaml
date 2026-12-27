@@ -1,0 +1,10 @@
+key: babai1985
+type: article
+authors: [László Babai]
+title: "Trading group theory for randomness"
+venue: "Proceedings of the 17th Annual ACM Symposium on Theory of Computing, STOC 1985"
+year: 1985
+pages: 421-429
+doi: 10.1145/22145.22192
+open: false
+note: Defines the classes MA and AM, with public coins, and gives such protocols for problems on matrix groups.

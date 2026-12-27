@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/D1-discrete-mathematics/13-colorings-planar/notes.md
-source_hash: "9294b3cb"
+source_hash: "376f8528"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ J. Mycielski đưa ra cách dựng các đồ thị không có tam giác và có
 
 ## Đi tiếp từ đây
 
-D3 Lý thuyết đồ thị chứng minh định lý Brooks, định lý Vizing và định lý Kuratowski, và nghiên cứu tô màu các đồ thị được vẽ trên các mặt khác, nơi cận Heawood thay cho bốn màu. Phương pháp xác suất của Chương 15 cho các đồ thị có chu trình ngắn nhất dài và đồng thời có sắc số lớn, một kết quả của P. Erdős năm 1959. C2 Thuật toán trở lại câu hỏi vì sao sắc số khó tính. Quyết định xem một đồ thị có tô được bằng 3 màu hay không là NP-đầy đủ, trong khi một phép thử tính phẳng mất thời gian tỉ lệ với cỡ của đồ thị.
+D3 Lý thuyết đồ thị chứng minh định lý Brooks, định lý Vizing và định lý Kuratowski, và nghiên cứu tô màu các đồ thị được vẽ trên các mặt khác, nơi cận Heawood thay cho bốn màu. Phương pháp xác suất của Chương 15 cho các đồ thị có chu trình ngắn nhất dài và đồng thời có sắc số lớn, một kết quả của P. Erdős năm 1959. D12 Thuật toán trở lại câu hỏi vì sao việc tính sắc số lại khó. Quyết định xem một đồ thị có tô được bằng 3 màu hay không là NP-đầy đủ, trong khi một phép thử tính phẳng mất thời gian tỉ lệ với cỡ của đồ thị.
 
 ## Sách khác
 

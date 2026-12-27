@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.56pt" height="173.99pt" viewBox="0 0 210.56 173.99">
 <!-- figure s14-slp-draw from figs/S14/s14-slp-draw.py, function draw; fig:slp-draw -->
-<metadata id="m3-figure">{"name": "s14-slp-draw", "source": "figs/S14/s14-slp-draw.py", "function": "draw", "labels": ["fig:slp-draw"], "sha256": "2880ff17a5fbde471d9d3ef91fffe6a73d97e3381d7baaccfb266ef1f478953b", "alt": "A coordinate plane from -5 to 7 across and -3 to 6 up. Starting at (-3, 4), three dashed walks each go 3 to the right and 2 down, reaching (0, 2), (3, 0) and (6, -2). A line passes through all four points."}</metadata>
+<metadata id="m3-figure">{"name": "s14-slp-draw", "source": "figs/S14/s14-slp-draw.py", "function": "draw", "labels": ["fig:slp-draw"], "sha256": "5ec8f7b0bba30d58f1d66887942ffef0c02975d50928f894a928e8df8a1bde7b", "alt": "A coordinate plane from -6 to 7 across and -4 to 6 up. Starting at (-3, 4), three dashed walks each go 3 to the right and 2 down, reaching (0, 2), (3, 0) and (6, -2). A line passes through all four points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

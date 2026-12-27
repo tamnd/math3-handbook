@@ -55,9 +55,9 @@ def name(k):
 
 
 ALT = ("A five by five grid of dots for the residues x and y from 0 to 4. Eight of the dots are marked as points of "
-       "the curve and labelled P, 2P, ..., 8P; they come in pairs above and below the middle row, symmetric under "
-       "y -> -y. Parallel line pieces of slope 4 run up through the grid, wrapping from the top back to the bottom, "
-       "and pass through P, 2P and 6P.")
+       "the curve and labelled P, 2P, ..., 8P; they come in pairs at the heights 1 and 4 or 2 and 3, symmetric under "
+       "y -> -y modulo 5. Parallel line pieces of slope 4 run up through the grid, wrapping from the top back to the "
+       "bottom, and pass through P, 2P and 6P.")
 
 
 @figure("t4-glaw-fp-grid", size=(FULL * 0.62, 3.0), alt=ALT)

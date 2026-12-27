@@ -1,0 +1,12 @@
+key: lund1992
+type: article
+authors: [Carsten Lund, Lance Fortnow, Howard Karloff, Noam Nisan]
+title: "Algebraic methods for interactive proof systems"
+journal: Journal of the ACM
+volume: 39
+number: 4
+year: 1992
+pages: 859-868
+doi: 10.1145/146585.146605
+open: false
+note: Proves the value of a sum of a polynomial by an interactive proof, and concludes that each set of the polynomial hierarchy has an interactive proof.

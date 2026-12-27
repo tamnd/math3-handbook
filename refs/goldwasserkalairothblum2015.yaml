@@ -1,0 +1,12 @@
+key: goldwasserkalairothblum2015
+type: article
+authors: [Shafi Goldwasser, Yael Tauman Kalai, Guy N. Rothblum]
+title: "Delegating computation: interactive proofs for muggles"
+journal: Journal of the ACM
+volume: 62
+number: 4
+year: 2015
+pages: 1-64
+doi: 10.1145/2699436
+open: false
+note: Gives interactive proofs for computations by uniform circuits of small depth, with a prover in polynomial time and a verifier in almost linear time.

@@ -10,7 +10,7 @@ For twenty years CG was seen as a direct method that failed in floating point. I
 
 ## Where it goes
 
-Chapter 13 changes $\kappa$ by preconditioning, which is how CG is used in practice. @prop:cgm-steps then counts the steps for the preconditioned matrix. In C4 Optimization, accelerated gradient methods reach the same rate $\sqrt{\kappa}$ for smooth convex functions, and nonlinear CG extends the method beyond quadratics. In C10, CG and LSQR solve the large least squares and regularized problems of data fitting, where the stopping step acts as a regularization parameter.
+Chapter 13 changes $\kappa$ by preconditioning, which is how CG is used in practice. @prop:cgm-steps then counts the steps for the preconditioned matrix. In C4 Optimization, accelerated gradient methods reach the same rate $\sqrt{\kappa}$ for smooth convex functions, and nonlinear CG extends the method beyond quadratics. C10 uses CG and multigrid to solve the linear systems that come from partial differential equations. C26 solves large least squares problems with random sketches as preconditioners.
 
 ## Other books
 

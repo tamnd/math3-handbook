@@ -1,7 +1,7 @@
 ---
 title: "Đường xicloit"
 source: content/S24-precalculus/06-parametric-curves/03-pmc-cycloid.md
-source_hash: "f5707c95"
+source_hash: "a9074c6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $$ \left(0.35\left(\frac{\pi}{2} - 1\right),\ 0.35\right) \approx (0.20,\ 0.35),
 mới chỉ tiến lên 20 xentimét nhưng đã lên cao 35 xentimét. Vòm dốc ở gần mặt đường và thoải ở gần đỉnh.
 :::
 
-Đường xicloit có hai số đo nổi tiếng. Diện tích dưới một vòm là $3\pi r^2$, gấp ba lần diện tích bánh xe, và độ dài của một vòm là $8r$, gấp bốn lần đường kính. Chúng được tìm ra vào thế kỷ 17; cuốn N1 *Giải tích* chứng minh cả hai bằng tích phân, và phần ghi chú kể lại câu chuyện đó.
+Đường xicloit có hai số đo nổi tiếng. Diện tích dưới một vòm là $3\pi r^2$, gấp ba lần diện tích bánh xe, và độ dài của một vòm là $8r$, gấp bốn lần đường kính. Chúng được tìm ra vào thế kỷ 17; cuốn N2 *Giải tích nhiều biến* tìm cả hai bằng tích phân, độ dài trong Chương 3 và diện tích trong một bài tập của Chương 13. Phần ghi chú kể lại câu chuyện đó.
 
 ::: pitfall pit:pmc-radians (Góc $t$ tính bằng radian, và nó không nằm trên hình vẽ)
 Điều kiện lăn $OT = rt$ chỉ đúng khi $t$ tính bằng radian. Hơn nữa, $t$ là góc mà bánh xe đã quay được, tức là góc tại $C$ trong @fig:pmc-cycloid-derive. Nó không phải là góc của tia từ $O$ tới $P$, và cũng không phải là một góc mà bạn đọc được trên quỹ đạo.

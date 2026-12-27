@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.49pt" height="169.11pt" viewBox="0 0 218.49 169.11">
 <!-- figure s14-trd-groups from figs/S14/s14-trd-groups.py, function groups; fig:trd-groups -->
-<metadata id="m3-figure">{"name": "s14-trd-groups", "source": "figs/S14/s14-trd-groups.py", "function": "groups", "labels": ["fig:trd-groups"], "sha256": "aec7482b1593f5c27b3b0aaa51665ef8603439c17a2d258586bf4eccb409bb02", "alt": "The scatter plot of the eight students. A dotted vertical line at arm span 163 splits the dots into a left group of four, drawn hollow, and a right group of four, drawn filled. A square mark A at (156, 156) is the point of the means of the left group, and B at (168, 168) of the right group. The line through A and B is y = x. A third mark M at (162, 162) lies on it, between A and B."}</metadata>
+<metadata id="m3-figure">{"name": "s14-trd-groups", "source": "figs/S14/s14-trd-groups.py", "function": "groups", "labels": ["fig:trd-groups"], "sha256": "22c0249ad17bdfc96d2a95e4b414b805935db3d20767894a7fb7bb86f2a6de01", "alt": "The scatter plot of the eight students. A dotted vertical line at arm span 163 splits the dots into a left group of four, drawn hollow, and a right group of four, drawn filled. A large dot A at (156, 156) is the point of the means of the left group, and a large dot B at (168, 168) is that of the right group. The line through A and B is y = x. A third large dot M at (162, 162) lies on it, between A and B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

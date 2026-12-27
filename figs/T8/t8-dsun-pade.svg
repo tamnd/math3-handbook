@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.3pt" height="212.47pt" viewBox="0 0 349.3 212.47">
 <!-- figure t8-dsun-pade from figs/T8/t8-dsun-pade.py, function plot; fig:dsun-pade -->
-<metadata id="m3-figure">{"name": "t8-dsun-pade", "source": "figs/T8/t8-dsun-pade.py", "function": "plot", "labels": ["fig:dsun-pade"], "sha256": "fa22644b12b049d2d8260a4ae7a95eb10f77be665684e762bc1b9b262f7215db", "alt": "A plot with r from 0 to 12 on the horizontal axis and powers of ten on the vertical axis. One row of points, the numbers a_r, goes up almost along a line to about 10^35. A second row, the errors, goes down along a line to about 10^-20."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dsun-pade", "source": "figs/T8/t8-dsun-pade.py", "function": "plot", "labels": ["fig:dsun-pade"], "sha256": "9ff3654e4931032b48931112b2f79a600d286b67590cadab9cfb4b5c14fd3cde", "alt": "A plot with r from 0 to 12 on the horizontal axis and powers of ten on the vertical axis. One row of points, the numbers a_r, goes up to about 10^35, close to the line k_0 Q^r and below it. A second row, the errors, goes down to about 10^-20, close to the line l_0 E^r and below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

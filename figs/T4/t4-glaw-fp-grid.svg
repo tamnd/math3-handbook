@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.74pt" height="209.67pt" viewBox="0 0 214.74 209.67">
 <!-- figure t4-glaw-fp-grid from figs/T4/t4-glaw-fp-grid.py, function grid; fig:glaw-fp-grid -->
-<metadata id="m3-figure">{"name": "t4-glaw-fp-grid", "source": "figs/T4/t4-glaw-fp-grid.py", "function": "grid", "labels": ["fig:glaw-fp-grid"], "sha256": "fd8dc2ac0056fc157ac1e8af94f751570cf528de676e3559ab0fef567ac3b556", "alt": "A five by five grid of dots for the residues x and y from 0 to 4. Eight of the dots are marked as points of the curve and labelled P, 2P, ..., 8P; they come in pairs above and below the middle row, symmetric under y -&gt; -y. Parallel line pieces of slope 4 run up through the grid, wrapping from the top back to the bottom, and pass through P, 2P and 6P."}</metadata>
+<metadata id="m3-figure">{"name": "t4-glaw-fp-grid", "source": "figs/T4/t4-glaw-fp-grid.py", "function": "grid", "labels": ["fig:glaw-fp-grid"], "sha256": "9e9ce6ff04effe47c6f06884479714d9273195bc077f318a6fcfe5c22a23173a", "alt": "A five by five grid of dots for the residues x and y from 0 to 4. Eight of the dots are marked as points of the curve and labelled P, 2P, ..., 8P; they come in pairs at the heights 1 and 4 or 2 and 3, symmetric under y -&gt; -y modulo 5. Parallel line pieces of slope 4 run up through the grid, wrapping from the top back to the bottom, and pass through P, 2P and 6P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

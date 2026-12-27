@@ -11,7 +11,7 @@ chapters:
   - 02-polyhedra-duality
   - 03-paths-trees
   - 04-flows-cuts
-  - 05-matchings
+  - 05-weighted-matchings
   - 06-matching-polytope
   - 07-total-unimodularity
   - 08-matroids
@@ -20,6 +20,6 @@ chapters:
   - 11-semidefinite
   - 12-travelling-salesman
 source: content/C7-combinatorial-optimization/volume.yaml
-source_hash: "043f668c"
+source_hash: "417b3704"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,5 @@
+title: Structures, theories and elementary maps
+budget: 34
+concepts: [expansion-of-structure, reduct-of-structure, atomic-diagram, elementary-diagram, partial-elementary-map, elementary-chain, definable-closure, model-theoretic-algebraic-closure, imaginary-element, elimination-of-imaginaries]
+figures: [f8-mstr-opening, f8-mstr-names, f8-mstr-diagram, f8-mstr-extend-map, f8-mstr-chain, f8-mstr-skolem, f8-mstr-spectra, f8-mstr-closure, f8-mstr-imaginary]
+sources: [lowenheim1915, skolem1934, tarski1953, los1954, vaught1954, tarski1957, ehrenfeucht1961, morley1965, poizat1983, shelah1990, hodges1993, marker2002, tentziegler2012, kirby2019, mathlib2026]

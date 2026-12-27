@@ -9,7 +9,7 @@ Let $W$ be a channel from $\mathcal{X}$ to $\mathcal{Y}$, where both alphabets a
 $$ W^n(y^n \mid x^n) = \prod_{i=1}^n W(y_i \mid x_i) , \qquad n \ge 1 . $$ {#eq:cpty-memoryless}
 :::
 
-The word "discrete" says that the alphabets are finite, and "memoryless" says that the noise treats each letter for itself. For a fixed word $x^n$ the products in @eq:cpty-memoryless have the sum 1 over all $y^n$, because the sum splits into $n$ sums over one letter. So $W^n$ is again a channel, from $\mathcal{X}^n$ to $\mathcal{Y}^n$.
+The word "discrete" says that the alphabets are finite, and "memoryless" says that the noise treats each letter for itself. For a fixed word $x^n$ the products in @eq:cpty-memoryless have the sum 1 over all $y^n$, because the sum is a product of $n$ sums over one letter. So $W^n$ is again a channel, from $\mathcal{X}^n$ to $\mathcal{Y}^n$.
 
 ::: example ex:cpty-four (Four channels)
 1. *The binary symmetric channel* with the noise $\varepsilon$ flips a bit with the chance $\varepsilon$.

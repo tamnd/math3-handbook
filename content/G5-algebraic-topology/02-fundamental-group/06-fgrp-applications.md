@@ -64,7 +64,7 @@ so $g_t$ has no root on the circle $|z| = R$. By @lem:fgrp-degree-homotopy again
 ::: lean cor:fgrp-algebra
 :::
 
-The proof counts how often the image of a large circle winds round $0$. S23 proves the theorem with the least value of $|g|$ (@thm:fta-fundamental), and N5 proves it with Liouville's theorem.
+The proof counts how often the image of a large circle winds round $0$. S23 explains the theorem in the same way, but it does not prove all the steps (@thm:fta-fundamental). N5 proves it with Liouville's theorem.
 
 ## Spheres and the dimension of space
 

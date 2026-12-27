@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.27pt" height="181.19pt" viewBox="0 0 229.27 181.19">
 <!-- figure s14-slp-graph-line from figs/S14/s14-slp-graph-line.py, function graph_line; fig:slp-graph-line -->
-<metadata id="m3-figure">{"name": "s14-slp-graph-line", "source": "figs/S14/s14-slp-graph-line.py", "function": "graph_line", "labels": ["fig:slp-graph-line"], "sha256": "f10143eecd7034c9dd534499ed81ccce4cb7a68650e6136abe5193125ee36be1", "alt": "A coordinate plane from -3 to 6 across and -1 to 5 up, with the line y = 1/2 x + 1. From A = (0, 1) a small tinted triangle reaches B = (1, 3/2) with the run 1 and the rise 1/2, and a larger tinted triangle below it reaches C = (4, 3) with the run 4 and the rise 2."}</metadata>
+<metadata id="m3-figure">{"name": "s14-slp-graph-line", "source": "figs/S14/s14-slp-graph-line.py", "function": "graph_line", "labels": ["fig:slp-graph-line"], "sha256": "ba8002e0a9dc2b0fccb008c755907ef9b54b018744734bfb16618eb36a6e4a1a", "alt": "A coordinate plane from -2 to 5 across and -1 to 4 up, with the line y = 1/2 x + 1. From A = (0, 1) a small tinted triangle reaches B = (1, 3/2) with the run 1 and the rise 1/2, and a larger tinted triangle with the same corner A reaches C = (4, 3) with the run 4 and the rise 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

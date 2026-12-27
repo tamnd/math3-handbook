@@ -1,0 +1,12 @@
+key: tarski1957
+type: article
+authors: [Alfred Tarski, Robert L. Vaught]
+last_names: [Tarski, Vaught]
+title: Arithmetical extensions of relational systems
+venue: Compositio Mathematica
+volume: 13
+pages: 81-102
+year: 1957
+url: http://www.numdam.org/item?id=CM_1956-1958__13__81_0
+open: true
+note: Introduces elementary extensions under the name arithmetical extensions, and proves the test for them, the theorem on unions of directed families, and the downward and upward theorems for given sizes.

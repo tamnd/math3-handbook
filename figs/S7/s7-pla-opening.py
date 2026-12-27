@@ -2,7 +2,7 @@
 lighthouse sends its beam up into the sky over the sea.
 
 Method: the stars are fixed points; the beam starts at the lamp and stops at the edge of the picture with an arrow
-head, and an assert checks that it passes above the stars.
+head, and an assert checks that it passes above the stars. Two asserts check that ABCD is a kite: AB = AD and CB = CD.
 """
 
 import math
@@ -14,11 +14,13 @@ from s7_pla import LIGHT, SHADE, kid, rect, ray, star  # noqa: E402
 
 from mhb.figlib import FULL, figure  # noqa: E402
 
-STARS = {"A": (7.6, 4.9), "B": (9.8, 3.9), "C": (8.7, 2.1), "D": (6.4, 3.1)}
+STARS = {"A": (7.8, 4.9), "B": (9.35, 4.31), "C": (8.3, 2.1), "D": (6.55, 3.81)}
 EXTRA = [(11.9, 4.7), (12.8, 2.6), (3.0, 4.9), (10.9, 1.6)]
 LAMP = (1.5, 2.6)
 AIM = (4.4, 4.3)
 SLOPE = (AIM[1] - LAMP[1]) / (AIM[0] - LAMP[0])
+assert abs(math.dist(STARS["A"], STARS["B"]) - math.dist(STARS["A"], STARS["D"])) < 1e-9    # a true kite
+assert abs(math.dist(STARS["C"], STARS["B"]) - math.dist(STARS["C"], STARS["D"])) < 1e-9
 for p in STARS.values():                      # the beam runs above every star it passes
     assert LAMP[1] + SLOPE * (p[0] - LAMP[0]) > p[1] + 0.5 or p[0] > 6.0
 

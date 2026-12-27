@@ -11,7 +11,7 @@ assert sum(POLL.values()) <= 100 and sum(VOTE.values()) <= 100
 assert POLL["Landon"] > POLL["Roosevelt"] and VOTE["Roosevelt"] > VOTE["Landon"]
 
 
-@figure("s22-sty-opening", size=(FULL, 1.35), alt="Two bars of length 100 percent. The top bar, the poll of the Literary Digest, gives 41 percent to Roosevelt and 54 percent to Landon. The bottom bar, the election, gives 61 percent to Roosevelt and 36.5 percent to Landon. The rest of each bar is other candidates.")
+@figure("s22-sty-opening", size=(FULL, 1.35), alt="Two bars of length 100 percent. The top bar, the poll of the Literary Digest, gives 41 percent to Roosevelt and 54 percent to Landon. The bottom bar, the election, gives 60.8 percent to Roosevelt and 36.5 percent to Landon. The rest of each bar is other candidates.")
 def opening(c):
     s = 0.1   # units per percent
     for y, name, d in ((1.0, "Digest poll", POLL), (0.0, "election", VOTE)):

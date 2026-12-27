@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="104.83pt" viewBox="0 0 371.44 104.83">
 <!-- figure t1-cheb-legendre-formula from figs/T1/t1-cheb-legendre-formula.py, function plot; fig:cheb-legendre-formula -->
-<metadata id="m3-figure">{"name": "t1-cheb-legendre-formula", "source": "figs/T1/t1-cheb-legendre-formula.py", "function": "plot", "labels": ["fig:cheb-legendre-formula"], "sha256": "03513a1f527606fbb38aa518b913f57ce45a34235385ad432ac1bb5fd66ae786", "alt": "Thirty columns, one for each n from 1 to 30. Column n has a stack of boxes, one for each power of 2 that divides n. The bottom row has 15 boxes (the even numbers), the next 7 (multiples of 4), then 3 (multiples of 8) and 1 (16). Labels at the right give 15, 7, 3, 1, total 26."}</metadata>
+<metadata id="m3-figure">{"name": "t1-cheb-legendre-formula", "source": "figs/T1/t1-cheb-legendre-formula.py", "function": "plot", "labels": ["fig:cheb-legendre-formula"], "sha256": "2832a0b6c03bb604642af205d428982416e12a48de590b1e2c8772240faa8152", "alt": "Thirty columns, one for each n from 1 to 30. Column n has a stack of boxes, one for each power of 2 that divides n. The bottom row has 15 boxes (the even numbers), the next 7 (multiples of 4), then 3 (multiples of 8) and 1 (16). Labels at the right give the counts 15, 7, 3 and 1, which add up to 26."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,7 +42,7 @@ $$ \left(0.35\left(\frac{\pi}{2} - 1\right),\ 0.35\right) \approx (0.20,\ 0.35),
 only 20 centimetres forward but already 35 centimetres up. The arch is steep near the road and flat near the top.
 :::
 
-The cycloid has two famous measurements. The area under one arch is $3\pi r^2$, three times the area of the wheel, and the length of one arch is $8r$, four times the diameter. They were found in the 1600s; N1 proves both with integrals, and the notes tell the story.
+The cycloid has two famous measurements. The area under one arch is $3\pi r^2$, three times the area of the wheel, and the length of one arch is $8r$, four times the diameter. They were found in the 1600s; N2 Multivariable Calculus finds both with integrals, the length in its Chapter 3 and the area in an exercise of its Chapter 13. The notes tell the story.
 
 ::: pitfall pit:pmc-radians (The angle $t$ is in radians, and it is not on the picture)
 The rolling condition $OT = rt$ holds only when $t$ is in radians. And $t$ is the angle through which the wheel has turned, the angle at $C$ in @fig:pmc-cycloid-derive. It is not the angle of the ray from $O$ to $P$, and not an angle that you can read off the path.

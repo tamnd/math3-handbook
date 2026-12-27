@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S18-exponentials-and-logarithms/07-logarithms/notes.md
-source_hash: "ed95d65a"
+source_hash: "517d1d72"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Napier và Briggs không xem lôgarit là một số mũ, vì số mũ phân s�
 
 Chương 8 chứng minh các quy tắc lôgarit, chẳng hạn $\log_b (xy) = \log_b x + \log_b y$. Quy tắc này là lý do Napier phát minh ra lôgarit: nó biến một tích thành một tổng. Chương 8 cũng chứng minh quy tắc $\log_b y = \frac{\log y}{\log b}$, giúp tìm mọi lôgarit chỉ với nút $\log$. Chương 9 giải phương trình mũ bằng lôgarit, Chương 10 tính chu kỳ bán rã và thời gian nhân đôi, và Chương 11 nghiên cứu các thang lôgarit thập phân cho âm thanh, động đất và độ axit.
 
-N1 Giải tích định nghĩa lôgarit tự nhiên theo một cách khác, như diện tích dưới đường cong $y = \frac{1}{t}$ từ 1 đến $x$, và chứng minh rằng hệ số góc của $\ln x$ tại $x$ là $\frac{1}{x}$. Với điều này, hệ số góc của $b^x$ tại $(0, 1)$ là $\ln b$ với mọi dây cung, không chỉ với dãy của @prop:logd-slope. Các phân số kẹp $\log_2 3$ trong @sec:logd-estimate đến từ liên phân số của $\log_2 3$, một chủ đề của lý thuyết số.
+N1 Giải tích định nghĩa lôgarit tự nhiên là hàm ngược của $e^x$. Cuốn đó chỉ ra rằng $\ln x$ cũng là diện tích dưới đường cong $y = \frac{1}{t}$ từ 1 đến $x$, và chứng minh rằng hệ số góc của $\ln x$ tại $x$ là $\frac{1}{x}$. Với điều này, hệ số góc của $b^x$ tại $(0, 1)$ là $\ln b$ với mọi dây cung, không chỉ với dãy của @prop:logd-slope. Các phân số kẹp $\log_2 3$ trong @sec:logd-estimate đến từ liên phân số của $\log_2 3$, một chủ đề của lý thuyết số.
 
 ## Sách tham khảo
 

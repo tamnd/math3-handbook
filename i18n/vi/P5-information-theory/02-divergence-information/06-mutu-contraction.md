@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bất đẳng thức xử lý dữ liệu nói rằng nhiễu không thể thêm thông tin. Trong xích gồm mười bản sao, mỗi bước còn làm nhiều hơn thế: ít nhất $36$ phần trăm thông tin bị mất đi. Khẳng định này có đúng với mọi biến gửi một bit qua nhiễu, hay chỉ đúng với xích này?
 
-Trong cả mục này, $p \in [0, 1]$ là nhiễu của một kênh đối xứng nhị phân, và
+Trong cả mục này, $p \in [0, 1]$ là nhiễu của một kênh nhị phân đối xứng, và
 $$ \eta = (1 - 2p)^2 . $$ {#eq:mutu-eta}
 Với $p = 0.1$, hệ số này là $0.64$. Với $p = \frac12$, đầu ra không phụ thuộc vào đầu vào, và $\eta = 0$.
 
@@ -37,7 +37,7 @@ Bước với $s(1 - s)$ là lý do của sự mất mát: nhiễu đẩy một 
 ## Một bit
 
 ::: theorem thm:mutu-contraction (Nhiễu trên một bit) {lean="none: chưa có trong Mathlib"}
-Cho $U \to X \to Y$ là một bộ ba Markov, trong đó $U$ chỉ nhận hữu hạn giá trị, $X$ là một bit, và $Y$ là đầu ra của kênh đối xứng nhị phân với nhiễu $p$ khi đầu vào là $X$. **Bất đẳng thức xử lý dữ liệu mạnh** cho kênh này là
+Cho $U \to X \to Y$ là một bộ ba Markov, trong đó $U$ chỉ nhận hữu hạn giá trị, $X$ là một bit, và $Y$ là đầu ra của kênh nhị phân đối xứng với nhiễu $p$ khi đầu vào là $X$. **Bất đẳng thức xử lý dữ liệu mạnh** cho kênh này là
 $$ I(U; Y) \le (1 - 2p)^2 \, I(U; X) . $$ {#eq:mutu-contraction}
 :::
 
@@ -115,7 +115,7 @@ Hệ số $(1 - 2p)^2$ của bất đẳng thức xử lý dữ liệu mạnh v�
 :::
 
 ::: check chk:mutu-contraction
-1. Một bit đi qua hai kênh đối xứng nhị phân, trước hết với nhiễu $0.1$ rồi với nhiễu $0.2$. Kênh đơn nào làm cùng việc đó? Kiểm tra rằng $\eta$ của kênh này là tích của hai hệ số kia.
+1. Một bit đi qua hai kênh nhị phân đối xứng, trước hết với nhiễu $0.1$ rồi với nhiễu $0.2$. Kênh đơn nào làm cùng việc đó? Kiểm tra rằng $\eta$ của kênh này là tích của hai hệ số kia.
 2. Cho $X_1, \ldots, X_n$ là các bit cân đối độc lập và cho $U = X_1 + \cdots + X_n$ modulo $2$. Tính $I(U; Y^n)$ và so sánh với @thm:mutu-contraction-many.
 3. Bước nào trong chứng minh của @thm:mutu-contraction-many không còn đúng khi $X_1 = X_2$?
 :::

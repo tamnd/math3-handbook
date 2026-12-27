@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="120.96pt" viewBox="0 0 376.04 120.96">
 <!-- figure t1-sqs-r2 from figs/T1/t1-sqs-r2.py, function bars; fig:sqs-r2 -->
-<metadata id="m3-figure">{"name": "t1-sqs-r2", "source": "figs/T1/t1-sqs-r2.py", "function": "bars", "labels": ["fig:sqs-r2"], "sha256": "2239da99d3b021c5689981e28939f883b9cf8b3de3d43ce6abd9356e05470426", "alt": "Bars of r2(n), the number of integer pairs (x, y) with x squared plus y squared equal to n, for n from 1 to 100. Most bars are 0, 4 or 8, and 57 of the n have no bar at all. The tallest bars, of height 16, are at 65 and 85. The bars at the squares 25 and 100 have height 12."}</metadata>
+<metadata id="m3-figure">{"name": "t1-sqs-r2", "source": "figs/T1/t1-sqs-r2.py", "function": "bars", "labels": ["fig:sqs-r2"], "sha256": "a21e8b3deaeb4d5cd2b7d6ff5cc6ab2e64da263b9bc05c7d70124fdea7b24f0d", "alt": "Bars of r2(n), the number of integer pairs (x, y) with x squared plus y squared equal to n, for n from 1 to 100. Most bars are 0, 4 or 8, and 57 of the n have no bar at all. The tallest bars, of height 16, are at 65 and 85. The bars at 25, 50 and 100 have height 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
