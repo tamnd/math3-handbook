@@ -5282,6 +5282,10 @@ Words that need a choice:
 | product channel; channels in parallel; choice between two channels (sum) | kênh tích; các kênh song song; lựa chọn giữa hai kênh (tổng) |
 | without feedback; to be confused (two letters) | không có phản hồi; có thể nhầm lẫn với nhau |
 | mixture; to hedge; semidefinite program | hỗn hợp; phòng xa; quy hoạch nửa xác định |
+| blind guess; estimator; bit error; block error | phép đoán mò; hàm ước lượng, and giá trị ước lượng for its value; sai số bit; sai số khối |
+| list of answers; error pattern; channel with memory; maximum likelihood decoder | danh sách câu trả lời; mẫu lỗi; kênh có nhớ; bộ giải mã hợp lý cực đại |
+| encoder; decoder; gap (between a rate and the capacity) | bộ mã hóa; bộ giải mã; khe hở |
+| coupling; total variation | ghép cặp; biến phân toàn phần |
 
 Terms that the plan homes, by chapter:
 

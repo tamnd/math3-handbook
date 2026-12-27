@@ -1,0 +1,11 @@
+key: etsi2018
+type: report
+authors: [ETSI]
+last_names: [ETSI]
+title: "5G; NR; Multiplexing and channel coding (3GPP TS 38.212 version 15.2.0 Release 15)"
+series: Technical Specification ETSI TS 138 212 V15.2.0
+publisher: ETSI
+year: 2018
+url: https://www.etsi.org/deliver/etsi_ts/138200_138299/138212/15.02.00_60/ts_138212v150200p.pdf
+open: true
+note: The rules for the channel codes of the mobile networks of the fifth generation. Section 5.3.1 describes the polar codes.

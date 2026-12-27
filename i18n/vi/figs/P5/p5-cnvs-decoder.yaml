@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-cnvs-decoder.py in Vietnamese.
+'(a)~few messages': '(a)~ít thông điệp'
+'(b)~too many messages': '(b)~quá nhiều thông điệp'
+alt:
+  p5-cnvs-decoder: "Hai hình chữ nhật bằng nhau, mỗi hình được chia thành các ô với một chấm trong mỗi ô. Hình bên trái có sáu ô, và quanh mỗi chấm có một hình tròn tô màu nằm bên trong ô. Hình bên phải có 48 ô nhỏ với các hình tròn cùng cỡ quanh các chấm. Các hình tròn chồng lên nhau rất nhiều. Một ô ở giữa được tô đậm, và hình tròn nét đậm quanh chấm của ô này còn phủ lên nhiều ô khác."
