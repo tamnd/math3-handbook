@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Chương này đã bắt đầu với số học đúng. Mục này trở lại với các mô hình của $\mathsf{PA}$ (@def:pa-peano-arithmetic) và dùng định lý bỏ qua kiểu để dựng các mở rộng có một hình dạng định trước. Sau đó, mục này xét một mô hình trong đó câu Gödel là sai.
 
-## Mở rộng về cuối
+## Mở rộng cuối
 
-Cho $\mathfrak{M} \preccurlyeq \mathfrak{N}$ là các mô hình của $\mathsf{PA}$. Khi đó $\mathfrak{N}$ là một **mở rộng về cuối** của $\mathfrak{M}$ nếu mỗi phần tử của $N \setminus M$ nằm trên mỗi phần tử của $M$. Một cách tương đương, nếu $b \in N$, $a \in M$ và $b < a$, thì $b \in M$. Theo phần 2 của @prop:pa-standard-initial, mỗi mô hình của số học đúng là một mở rộng về cuối của mô hình chuẩn, nếu ta đồng nhất mô hình chuẩn với phần chuẩn như trong Mục 8.1.
+Cho $\mathfrak{M} \preccurlyeq \mathfrak{N}$ là các mô hình của $\mathsf{PA}$. Khi đó $\mathfrak{N}$ là một **mở rộng cuối** của $\mathfrak{M}$ nếu mỗi phần tử của $N \setminus M$ nằm trên mỗi phần tử của $M$. Một cách tương đương, nếu $b \in N$, $a \in M$ và $b < a$, thì $b \in M$. Theo phần 2 của @prop:pa-standard-initial, mỗi mô hình của số học đúng là một mở rộng cuối của mô hình chuẩn, nếu ta đồng nhất mô hình chuẩn với phần chuẩn như trong Mục 8.1.
 
 Chứng minh của định lý cần một nguyên lý chuồng bồ câu bên trong một mô hình. Trong nguyên lý này, $\psi(x, y)$ là một $\mathcal{L}_A$-công thức có tham số từ $M$. Vì các tiên đề quy nạp trong @def:pa-induction-schema bắt đầu bằng $\forall y_1 \cdots \forall y_m$, các tiên đề ấy cũng đúng trong $\mathfrak{M}$ đối với các công thức có tham số.
 
@@ -27,7 +27,7 @@ Gọi $\theta(z)$ là công thức $\forall b \, \exists y > b \, \exists x < z 
 :::
 
 ::: theorem thm:omty-end-extension (MacDowell và Specker)
-Mỗi mô hình đếm được $\mathfrak{M}$ của $\mathsf{PA}$ có một mở rộng sơ cấp về cuối thực sự và đếm được [@macdowellspecker1961].
+Mỗi mô hình đếm được $\mathfrak{M}$ của $\mathsf{PA}$ có một mở rộng cuối sơ cấp thực sự và đếm được [@macdowellspecker1961].
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ Có đếm được phần tử $a \in M$. Theo @thm:omty-omitting-types, áp d�
 Hãy so sánh với @ex:omty-arithmetic-omit. Ở đó, kiểu của một phần tử mới nằm dưới hằng mới $c$ là cô lập, nhờ công thức $S(x) = c$. Ở đây cận $a$ là một phần tử cũ, và không công thức nào có thể cô lập kiểu này. @fig:omty-end-extension cho thấy mở rộng ấy.
 
 ::: figure fig:omty-end-extension {fig=f8-omty-end-extension width=0.85}
-Một mở rộng sơ cấp về cuối thực sự. Mô hình cũ $\mathfrak{M}$ là một đoạn đầu của $\mathfrak{N}$. Các phần tử mới, trong đó có giá trị của $c$, đều nằm trên $M$. Không phần tử mới nào rơi vào một khoảng trống dưới một phần tử cũ $a$, vì $\mathfrak{N}$ bỏ qua mỗi kiểu $\Sigma_a$.
+Một mở rộng cuối sơ cấp thực sự. Mô hình cũ $\mathfrak{M}$ là một đoạn đầu của $\mathfrak{N}$. Các phần tử mới, trong đó có giá trị của $c$, đều nằm trên $M$. Không phần tử mới nào rơi vào một khoảng trống dưới một phần tử cũ $a$, vì $\mathfrak{N}$ bỏ qua mỗi kiểu $\Sigma_a$.
 :::
 
 Ta có thể dùng định lý này lặp đi lặp lại dọc theo các số thứ tự đếm được.
@@ -57,7 +57,7 @@ Có một mô hình của $\mathsf{PA}$ có cỡ $\aleph_1$ trong đó dưới m
 :::
 
 ::: proof
-Đặt $\mathfrak{M}_0 = \mathfrak{N}$. Với một số thứ tự đếm được $\alpha$, cho $\mathfrak{M}_{\alpha+1}$ là một mở rộng sơ cấp về cuối thực sự và đếm được của $\mathfrak{M}_\alpha$ (@thm:omty-end-extension). Với một số thứ tự giới hạn $\lambda < \omega_1$, gọi $\mathfrak{M}_\lambda$ là hợp của các $\mathfrak{M}_\alpha$ với $\alpha < \lambda$. Hợp này đếm được theo @thm:crd-union-bound. Bằng quy nạp theo $\beta$, $\mathfrak{M}_\beta$ là một mở rộng sơ cấp về cuối của $\mathfrak{M}_\alpha$ với mọi $\alpha < \beta$. Tại các số thứ tự giới hạn, @thm:mstr-elementary-chain cho ta phần về tính sơ cấp. Một phần tử của $\mathfrak{M}_\lambda$ nằm dưới $a \in M_\alpha$ thì thuộc một $M_\gamma$ nào đó với $\alpha \leq \gamma < \lambda$, nên thuộc $M_\alpha$ theo giả thiết quy nạp.
+Đặt $\mathfrak{M}_0 = \mathfrak{N}$. Với một số thứ tự đếm được $\alpha$, cho $\mathfrak{M}_{\alpha+1}$ là một mở rộng cuối sơ cấp thực sự và đếm được của $\mathfrak{M}_\alpha$ (@thm:omty-end-extension). Với một số thứ tự giới hạn $\lambda < \omega_1$, gọi $\mathfrak{M}_\lambda$ là hợp của các $\mathfrak{M}_\alpha$ với $\alpha < \lambda$. Hợp này đếm được theo @thm:crd-union-bound. Bằng quy nạp theo $\beta$, $\mathfrak{M}_\beta$ là một mở rộng cuối sơ cấp của $\mathfrak{M}_\alpha$ với mọi $\alpha < \beta$. Tại các số thứ tự giới hạn, @thm:mstr-elementary-chain cho ta phần về tính sơ cấp. Một phần tử của $\mathfrak{M}_\lambda$ nằm dưới $a \in M_\alpha$ thì thuộc một $M_\gamma$ nào đó với $\alpha \leq \gamma < \lambda$, nên thuộc $M_\alpha$ theo giả thiết quy nạp.
 
 Gọi $\mathfrak{M}$ là hợp của mọi $\mathfrak{M}_\alpha$, với $\alpha < \omega_1$. Hợp này là một mô hình của $\mathsf{PA}$ theo @thm:mstr-elementary-chain. Mỗi bước thêm một phần tử mới, nên $|M| \geq \aleph_1$. Theo @thm:crd-union-bound và @thm:crd-hessenberg, $|M| \leq \aleph_1 \cdot \aleph_0 = \aleph_1$. Mỗi $a \in M$ thuộc một $M_\alpha$ nào đó, và cùng lập luận như trên chỉ ra rằng mọi phần tử nằm dưới $a$ đều thuộc tập đếm được $M_\alpha$.
 :::
@@ -86,7 +86,7 @@ Nói theo ngôn từ của chương này, đặt $T = \mathsf{PA} \cup \{\neg G\
 
 ::: check chk:omty-arithmetic
 
-1. Có phải các mở rộng sơ cấp về cuối thực sự của $\mathfrak{N}$ chính là các mô hình không chuẩn của số học đúng?
+1. Có phải các mở rộng cuối sơ cấp thực sự của $\mathfrak{N}$ chính là các mô hình không chuẩn của số học đúng?
 2. Trong chứng minh của @thm:omty-end-extension, vì sao $\Sigma_a$ không phải là một kiểu bộ phận của $T$ khi $a$ là phần tử chuẩn?
-3. Mô hình trong @cor:omty-omega-one-like có phải là một mở rộng về cuối của mỗi $\mathfrak{M}_\alpha$ không?
+3. Mô hình trong @cor:omty-omega-one-like có phải là một mở rộng cuối của mỗi $\mathfrak{M}_\alpha$ không?
 :::

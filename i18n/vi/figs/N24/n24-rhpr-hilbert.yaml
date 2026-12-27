@@ -1,0 +1,4 @@
+# The labels of figs/N24/n24-rhpr-hilbert.py in Vietnamese.
+'(a)~$\lambda(t) = t$ and $F(t)$': '(a)~$\lambda(t) = t$ và $F(t)$'
+alt:
+  n24-rhpr-hilbert: "Hai hình của đường tròn đơn vị. Bên trái: tại 16 điểm có một mũi tên ngắn hướng thẳng ra ngoài, và một mũi tên thứ hai nằm dọc theo tiếp tuyến. Các mũi tên tiếp tuyến hướng sang phải ở cả nửa trên và nửa dưới của đường tròn, dài nhất ở điểm cao nhất và điểm thấp nhất, và bằng 0 tại 1 và -1. Bên phải: các mũi tên tại một lưới điểm trong hình tròn. Phần lớn chúng hướng sang phải, và chúng ngắn ở gần 1 và -1."

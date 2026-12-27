@@ -1,0 +1,12 @@
+key: burnside1900
+type: article
+authors: [William Burnside]
+title: On some Properties of Groups of Odd Order (Second Paper)
+journal: Proceedings of the London Mathematical Society
+volume: s1-33
+number: 1
+year: 1900
+pages: 257-268
+doi: 10.1112/plms/s1-33.1.257
+open: false
+note: Continues a paper in the same volume, pages 162-184. Finds a normal subgroup whose index is the smallest prime p, from conditions on the order of the group.

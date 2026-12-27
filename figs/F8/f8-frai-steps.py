@@ -21,8 +21,8 @@ for k, (u, v) in enumerate(TASKS, start=1):
 
 AT = {0: (0, 0), 1: (1, 0), 2: (0.5, 0.85), 3: (1.5, 0.85)}
 ALT = ("Four small graphs in a row, marked D_0, D_1, D_2 and D_3. D_0 is the vertex 0. D_1 adds the vertex 1 joined "
-       "to 0. D_2 adds the vertex 2 with no edge. D_3 adds the vertex 3 joined to 1 and 2 and not to 0. In each graph "
-       "the new vertex and its edges are in the accent colour.")
+       "to 0. D_2 adds the vertex 2 with no edge. D_3 adds the vertex 3 joined to 1 and 2 and not to 0. In D_1, D_2 "
+       "and D_3 the new vertex and its edges are in the accent colour.")
 
 
 @figure("f8-frai-steps", size=(FULL * 0.95, 1.5), alt=ALT)

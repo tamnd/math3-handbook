@@ -16,7 +16,7 @@ Chương 7 mô tả các phần tử bằng các kiểu, và dựng những mô 
 
 Câu trả lời là định lý bỏ qua kiểu. Một kiểu được một công thức cô lập thì được thực hiện trong mỗi mô hình của một lý thuyết đầy đủ. Trong một ngôn ngữ đếm được, một mô hình đếm được có thể bỏ qua từng kiểu mà không công thức nào cô lập, và có thể bỏ qua đồng thời đếm được kiểu như vậy. Từ định lý này ta có mô hình nhỏ nhất của một lý thuyết, tức là mô hình nguyên tố, và có định lý Ryll-Nardzewski. Định lý sau nói rằng một lý thuyết đầy đủ trong một ngôn ngữ đếm được có đúng một mô hình đếm được, sai khác một đẳng cấu, khi và chỉ khi lý thuyết ấy có hữu hạn kiểu theo mỗi số biến. Ta đếm các mô hình đếm được. Số mô hình ấy không bao giờ bằng 2, và nếu tập các kiểu là không đếm được, thì số mô hình ấy bằng $2^{\aleph_0}$. Cuối cùng, ta bỏ qua các kiểu trong các mô hình của số học và thêm các phần tử mới nằm trên mọi phần tử cũ.
 
-Mục 8.1 xét các câu đúng của số học. Mục 8.2 định nghĩa các kiểu cô lập, và Mục 8.3 chứng minh định lý bỏ qua kiểu. Mục 8.4 dựng các mô hình nguyên tố, và Mục 8.5 dựng các mô hình bão hòa đếm được. Mục 8.6 chứng minh định lý Ryll-Nardzewski và đếm các kiểu bằng một chương trình. Mục 8.7 đếm các mô hình đếm được trong các ví dụ và chứng minh rằng số mô hình ấy không bao giờ bằng 2. Mục 8.8 chứng minh rằng số các kiểu là đếm được hoặc bằng $2^{\aleph_0}$. Mục 8.9 dựng các mở rộng về cuối của các mô hình của số học.
+Mục 8.1 xét các câu đúng của số học. Mục 8.2 định nghĩa các kiểu cô lập, và Mục 8.3 chứng minh định lý bỏ qua kiểu. Mục 8.4 dựng các mô hình nguyên tố, và Mục 8.5 dựng các mô hình bão hòa đếm được. Mục 8.6 chứng minh định lý Ryll-Nardzewski và đếm các kiểu bằng một chương trình. Mục 8.7 đếm các mô hình đếm được trong các ví dụ và chứng minh rằng số mô hình ấy không bao giờ bằng 2. Mục 8.8 chứng minh rằng số các kiểu là đếm được hoặc bằng $2^{\aleph_0}$. Mục 8.9 dựng các mở rộng cuối của các mô hình của số học.
 
 ## Mục tiêu
 
@@ -27,7 +27,7 @@ Sau chương này bạn có thể:
 3. tìm mô hình nguyên tố của một lý thuyết, hoặc chứng minh rằng lý thuyết ấy không có mô hình nguyên tố;
 4. quyết định một lý thuyết có đúng một mô hình đếm được hay không, và đếm các kiểu của lý thuyết ấy;
 5. đếm các mô hình đếm được của một lý thuyết trong các ví dụ;
-6. dựng các mở rộng sơ cấp về cuối của các mô hình của số học, và các mô hình của phủ định của câu Gödel.
+6. dựng các mở rộng cuối sơ cấp của các mô hình của số học, và các mô hình của phủ định của câu Gödel.
 
 ## Kiến thức cần có
 

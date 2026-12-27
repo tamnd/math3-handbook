@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-frai-bound.py in Vietnamese.
+alt:
+  f8-frai-bound: "Một đồ thị hàm số với n từ 0 đến 500 trên trục ngang và thang logarit từ 10^-4 đến 10^6 trên trục đứng. Có bốn đường cong, mỗi đường được ghi giá trị 1, 2, 3 hoặc 4 của m. Các đường cong với m = 2, 3, 4 lúc đầu đi lên, và cả bốn đường đều đi xuống. Một đường chấm chấm đánh dấu giá trị 1. Các đường cong cắt đường này ở gần n = 5, 28, 111 và 363, và đường cong với m = 4 vẫn ở trên 10^-4 khi n = 500."
