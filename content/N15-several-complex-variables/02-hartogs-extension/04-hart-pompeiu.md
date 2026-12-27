@@ -37,9 +37,9 @@ The integral does not change on circles $\lvert \zeta \rvert = \rho \ge 1$, and 
 
 For $\lvert z \rvert > 1$ the function $\zeta \mapsto \frac{1}{z - \zeta}$ is holomorphic near the closed disc. The mean over each circle with center 0 is its value $\frac1z$ at 0, by @prop:cif-mean-value. So $u(z) = \frac1\pi \cdot \pi \cdot \frac1z = \frac1z$.
 
-On the unit circle we use that $u$ is continuous on $\mathbb{C}$. Let $z_k \to z$ and $\lvert z_k \rvert \le S$ for all $k$. In the shifted integral
-$$ u(z_k) = \frac1\pi \int_{\mathbb{C}} \frac{f(z_k - \zeta)}{\zeta} \, d\lambda(\zeta) $$
-the integrand has at most the size $\frac{1}{\lvert \zeta \rvert}$, and it is 0 for $\lvert \zeta \rvert > S + 1$. For $k \to \infty$ the values $f(z_k - \zeta)$ tend to $f(z - \zeta)$, except perhaps on the circle $\lvert z - \zeta \rvert = 1$, which has measure 0. So $u(z_k) \to u(z)$ by @thm:mct-dominated. Both formulas agree on the unit circle, and there they give $u$. @fig:hart-transform shows $\lvert u \rvert$.
+On the unit circle we use that $u$ is continuous on $\mathbb{C}$. Let $z_k \to z$ and $\lvert z_k \rvert \le S$ for all $k$. The substitution $\zeta \to z_k - \zeta$ in @eq:hart-transform gives
+$$ u(z_k) = \frac1\pi \int_{\mathbb{C}} \frac{f(z_k - \zeta)}{\zeta} \, d\lambda(\zeta) . $$
+The integrand has at most the size $\frac{1}{\lvert \zeta \rvert}$, and it is 0 for $\lvert \zeta \rvert > S + 1$. For $k \to \infty$ the values $f(z_k - \zeta)$ tend to $f(z - \zeta)$, except perhaps on the circle $\lvert z - \zeta \rvert = 1$, which has measure 0. So $u(z_k) \to u(z)$ by @thm:mct-dominated. Both formulas agree on the unit circle, and there they give $u$. @fig:hart-transform shows $\lvert u \rvert$.
 :::
 
 ::: figure fig:hart-transform {fig=n15-hart-transform width=0.65}
