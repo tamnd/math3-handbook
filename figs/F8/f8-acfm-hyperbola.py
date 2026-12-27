@@ -9,8 +9,9 @@ from fractions import Fraction as Q
 from mhb.figlib import FULL, figure, tint
 
 GRID = [Q(k, 2) for k in range(-6, 7)]
+YS = {Q(n, d) for n in range(-12, 13) for d in range(1, 7)}
 for x in GRID:
-    assert (x != 0) == any(x * y == 1 for y in [1 / x] if x != 0)
+    assert (x != 0) == any(x * y == 1 for y in YS)
 for u in GRID:
     for v in GRID:
         pre = [(u, v / u)] if u != 0 else [(Q(0), y) for y in GRID if 0 * y == v]
