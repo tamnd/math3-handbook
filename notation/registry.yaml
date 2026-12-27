@@ -482,6 +482,8 @@ symbols:
         meaning: 'the covering number of a class of functions for the distance of L_2(Q), as N(\mathcal{F}, L_2(Q), e)'
       - scope: D14/10-interactive-proofs
         meaning: 'the number of coin words that the best prover wins after a history h, as N(h)'
+      - scope: F8/12-stability-forking
+        meaning: 'the set of the neighbors of a vertex v of a graph, as N(v)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the set of the neighbours of a vertex v, as N(v)'
       - scope: T3/12-riemann-hypothesis
@@ -20116,4 +20118,7 @@ symbols:
   - latex: '. \mathrel{\perp\!\!\!\perp}_{.} .'
     meaning: 'a is independent of B over a model M, as a \mathrel{\perp\!\!\!\perp}_M B'
     concept: nonforking-independence
+    volume: F8
+  - latex: '\operatorname{acl}^{\mathrm{eq}}(.)'
+    meaning: 'the set of the elements of \mathbb{U}^{\mathrm{eq}} that are algebraic over a set A'
     volume: F8

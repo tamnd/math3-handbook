@@ -28,7 +28,7 @@ The line $x_2 = b x_1$ does not divide over $M$. It contains the point $(0, 0)$,
 On the left six lines of the first family. Any two of them meet, and no three have a common point. On the right six lines of the second family, with a common point that has algebraic coordinates. The picture shows real lines and only six of infinitely many.
 :::
 
-Dividing has one defect. The definition does not tell us that a disjunction of two formulas that divide is again a formula that divides. The next definition removes this defect.
+Dividing has one defect. The definition does not tell us that a disjunction of two formulas that divide is again a formula that divides.
 
 ::: definition def:stbl-forking (Forking)
 The formula $\varphi(x, b)$ *forks over* $A$ if there are formulas $\psi_1(x, c_1), \dots, \psi_k(x, c_k)$ that divide over $A$, such that

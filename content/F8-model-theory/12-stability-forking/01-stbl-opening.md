@@ -40,7 +40,7 @@ $$ (x_1^2 + x_2^2) - 2 y_1 x_1 - 2 y_2 x_2 + (y_1^2 + y_2^2 - y_3) = 0 . $$
 Here $N = 4$ with the functions $x_1^2 + x_2^2$, $x_1$, $x_2$ and $1$ of the point. So a table of points and circles has no staircase of length $5$. Over $\mathbb{R}$ there is one of length $4$. Take three points that are not on one line. Then take circles through none, one, two and all three of them, with a fourth point on none of the four circles.
 :::
 
-An equation $g(x) = h(y)$ is the case $N = 2$, with $g(x) \cdot 1 - 1 \cdot h(y) = 0$. So it has no staircase of length $3$. For $E$ on $X$ let $g = h$ be the map from an element to its class, and you have the bound of the first example again.
+An equation $g(x) = h(y)$ is the case $N = 2$, with $g(x) \cdot 1 - 1 \cdot h(y) = 0$. So it has no staircase of length $3$.
 
 A bound for equations is not yet a bound for all formulas, since a formula can also use "or", "not" and quantifiers. Quantifiers can do harm. In the field $\mathbb{R}$ the formula
 $$ \exists z \, (z \neq 0 \wedge x + z^2 = y) $$

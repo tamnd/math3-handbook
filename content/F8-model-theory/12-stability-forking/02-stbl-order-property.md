@@ -76,7 +76,7 @@ These theories are complete and eliminate quantifiers (@thm:qelm-examples, @thm:
 For infinite sets an atomic formula is an equation between two variables. For vector spaces it is a linear equation. We can collect the terms, so that $g(x)$ is a combination of the entries of $x$ and $h(y)$ one of the entries of $y$. Both have the form $g(x) = h(y)$ or are a condition on $x$ or on $y$ only. As in @ex:stbl-first-staircases an equation $g(x) = h(y)$ has no staircase of length $3$: from $g(a_1) = h(b_2)$, $g(a_1) = h(b_3)$ and $g(a_2) = h(b_3)$ follows $g(a_2) = h(b_2)$. A condition on $x$ only has no staircase of length $2$, since $a_1$ would have to satisfy it for $b_2$ and not for $b_1$. The same holds for $y$ with $a_1$ and $a_2$ and the tuple $b_2$. For fields an atomic formula is a polynomial equation over the prime ring, and @prop:stbl-polynomial gives the bound.
 :::
 
-So no formula orders an infinite set in the field $\mathbb{C}$. Elimination was needed. Stability of the formulas without quantifiers says nothing about those with quantifiers, as $\exists z \, (z \neq 0 \wedge x + z^2 = y)$ in $\mathbb{R}$ shows.
+So no formula orders an infinite set in the field $\mathbb{C}$. The proof needs elimination, as the formula with a quantifier over $\mathbb{R}$ in Section 12.1 shows.
 
 The splitting into object and parameter matters.
 

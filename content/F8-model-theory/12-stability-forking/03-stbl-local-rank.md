@@ -99,7 +99,7 @@ $$ \{\varphi(x, b_r) : r > \sqrt{2}\} \cup \{\neg \varphi(x, b_r) : r < \sqrt{2}
 is finitely satisfiable: for finitely many $r$, take $a_q$ with a rational $q$ that is less than those $r$ above $\sqrt{2}$ and greater than those below. So the set lies in some $p \in S_\varphi(A)$. Suppose that $\delta(y)$ defines $p$. Its parameters are entries of finitely many tuples $b_{q_1}, \dots, b_{q_m}$. Choose rational numbers $r < \sqrt{2} < s$ such that no $q_i$ lies in the interval from $r$ to $s$. Then $r$ and $s$ have the same position relative to $q_1, \dots, q_m$. The sequence is indiscernible, so $\delta(b_r)$ is true if and only if $\delta(b_s)$ is true. But $\varphi(x, b_s) \in p$ and $\varphi(x, b_r) \notin p$. This is a contradiction.
 :::
 
-The step from 4 to 5 is the proof of @lem:morr-type-definable. There the theory was ω-stable, and the count of all types over a countable set gave the bound on the trees. Here the bound comes from the single formula $\varphi$. So the definition of a type does not need a theory with ranks. It needs only that the formulas are stable, one after the other.
+The step from 4 to 5 is the proof of @lem:morr-type-definable. There the theory was ω-stable, and the count of all types over a countable set gave the bound on the trees. Here the bound comes from the single formula $\varphi$. So the definition of a type does not need a theory with ranks.
 
 ::: check chk:stbl-local-rank
 
