@@ -70,10 +70,6 @@ $$ (u, T^* f) = (g, f) \qquad \text{for all } f \in \operatorname{dom} T^* . $$
 
 The inequality is also necessary. If $T u = g$, then $\lvert (g, f) \rvert = \lvert (T u, f) \rvert = \lvert (u, T^* f) \rvert \le \lVert u \rVert \, \lVert T^* f \rVert$ for all $f \in \operatorname{dom} T^*$. So the least $C$ in @eq:dbar-dual-bound is the least norm of a solution.
 
-::: example ex:dbar-small-matrix (Three small spaces)
-Let $T \colon \mathbb{C} \to \mathbb{C}^2$ and $S \colon \mathbb{C}^2 \to \mathbb{C}$ be $T u = (u, u)$ and $S(a, b) = a - b$. Then $S T = 0$ and $T^*(a, b) = a + b$. Let $g = (3, 3)$. On $\ker S$ the vectors are $f = (a, a)$, with $(g, f) = 6 a$ and $T^* f = 2 a$. So @eq:dbar-dual-bound holds with $C = 3$, and the solution is $u = 3$. For $g = (1, 0)$, which is not in $\ker S$, the vector $f = (1, -1)$ has $T^* f = 0$ and $(g, f) = 1$, and no $C$ is enough.
-:::
-
 The lemma speaks about one $g$ at a time. The range of $T$ need not be closed (@exr:dbar-range-not-closed).
 
 ::: check chk:dbar-operators

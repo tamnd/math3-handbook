@@ -56,14 +56,6 @@ $$ R_\varepsilon v(x) = \int v(y) \Big( \big( a(x) - a(y) \big) \, (D_j \kappa_\
 
 The result is called **Friedrichs' lemma on commutators** [@friedrichs1944]. The single terms of @eq:dbar-commutator need not be bounded in $L^2$. Only the difference is small.
 
-::: corollary cor:dbar-mollify (First order operators) {lean="none: not in Mathlib"}
-Let $\Omega \subseteq \mathbb{R}^N$ be open and $A f = \sum_{i,j} a_{ij} D_j f_i + \sum_i b_i f_i$ with coefficients in $C^\infty(\Omega)$. Let $f_1, \ldots, f_r \in L^2(\Omega)$ be 0 outside a compact subset of $\Omega$, and let $A f \in L^2(\Omega)$. Then $A(f * \kappa_\varepsilon) \to A f$ in $L^2(\Omega)$.
-:::
-
-::: proof
-For small $\varepsilon$ only the coefficients on a compact set matter, and we may multiply them by a cut-off function. By @lem:dbar-friedrichs and @prop:lsp-mollify, $A(f * \kappa_\varepsilon) - (A f) * \kappa_\varepsilon \to 0$ in $L^2$. For the terms of order zero, $b_i (f_i * \kappa_\varepsilon)$ and $(b_i f_i) * \kappa_\varepsilon$ both tend to $b_i f_i$. And $(A f) * \kappa_\varepsilon \to A f$ by @prop:lsp-mollify.
-:::
-
 ## The approximation
 
 ::: proposition prop:dbar-density (Smooth forms are dense) {lean="none: not in Mathlib"}
@@ -81,7 +73,9 @@ $$ \lVert S(\eta_\nu f) - \eta_\nu S f \rVert_{\varphi_3}^2 \le \int_\Omega \lve
 
 Now $\lvert \bar\partial \eta_\nu \rvert^2 e^{-\varphi} \le e^{\psi - \varphi} = e^{-\varphi_2}$. So the integrands in both errors are at most $\lvert f \rvert^2 e^{-\varphi_2}$, which is integrable. At each point they are 0 for large $\nu$. By @thm:mct-dominated both errors tend to 0. In the same way $\eta_\nu f \to f$, $\eta_\nu T^* f \to T^* f$ and $\eta_\nu S f \to S f$ in the three spaces.
 
-**Step 2: mollify.** By Step 1 we may assume that $f$ is 0 outside a compact set $L \subset \Omega$. For small $\varepsilon$ the forms $f * \kappa_\varepsilon$, with the convolution in each coefficient, are smooth, and they are 0 outside one compact subset of $\Omega$. There all weights are bounded, so convergence in the weighted norms is convergence in $L^2$. We have $f * \kappa_\varepsilon \to f$. By @eq:dbar-adjoint-formula $T^*$ is a first order operator with smooth coefficients, and so is each coefficient of $S$. So $T^*(f * \kappa_\varepsilon) \to T^* f$ and $S(f * \kappa_\varepsilon) \to S f$ by @cor:dbar-mollify.
+**Step 2: mollify.** By Step 1 we may assume that $f$ is 0 outside a compact set $L \subset \Omega$. For small $\varepsilon$ the forms $f * \kappa_\varepsilon$, with the convolution in each coefficient, are smooth, and they are 0 outside one compact subset of $\Omega$. There all weights are bounded, so convergence in the weighted norms is convergence in $L^2$. By @prop:lsp-mollify $f * \kappa_\varepsilon \to f$.
+
+By @eq:dbar-adjoint-formula $T^*$ is a first order operator with smooth coefficients, and we may multiply them by a cut-off function. By @lem:dbar-friedrichs for each term with a derivative, $T^*(f * \kappa_\varepsilon) - (T^* f) * \kappa_\varepsilon \to 0$. For the terms $b f_j$ of order zero, $b \, (f_j * \kappa_\varepsilon)$ and $(b f_j) * \kappa_\varepsilon$ both tend to $b f_j$. Since $(T^* f) * \kappa_\varepsilon \to T^* f$, we get $T^*(f * \kappa_\varepsilon) \to T^* f$. The operator $S$ has constant coefficients, so $S(f * \kappa_\varepsilon) = (S f) * \kappa_\varepsilon \to S f$.
 :::
 
 The three weights are made for the two error terms: the factor $\lvert \bar\partial \eta_\nu \rvert^2$ is paid by the difference between $\varphi_2$ and $\varphi$. The price is that $\psi$ stays in the weights.
