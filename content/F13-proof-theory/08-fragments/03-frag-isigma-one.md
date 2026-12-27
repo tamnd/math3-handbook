@@ -17,7 +17,7 @@ A formula is *$\Delta_1$ in $\mathsf{I}\Sigma_1$* if it is $\Sigma_1$ and also $
 
 ::: proof
 
-1. The connectives are clear from @sec:frag-principles, and for the bounded quantifiers use @lem:frag-bounded with $m = 1$. It applies because $\mathsf{I}\Sigma_1$ proves $\mathsf{B}\Sigma_1$.
+1. For the connectives see @sec:frag-principles, and for the bounded quantifiers use @lem:frag-bounded with $m = 1$. It applies because $\mathsf{I}\Sigma_1$ proves $\mathsf{B}\Sigma_1$.
 2. An equivalent formula in $\Sigma_1$ has both.
 3. The formula $F(\vec{x}, y)$ is equivalent to $\forall z \, ( F(\vec{x}, z) \rightarrow z = y )$, and this is $\Pi_1$. The second formula can be written as $\exists y \, ( F(\vec{x}, y) \wedge B(y) )$ and as $\forall y \, ( F(\vec{x}, y) \rightarrow B(y) )$.
 :::
@@ -53,7 +53,7 @@ Now let $j = i + e$ with $e \ge 1$. Then $m_i + e \cdot d = m_j \equiv 0$, so th
 4. *The induction.* Let $E(k)$ say that there are numbers $c$ and $M$ such that
 
    - $M$ is invertible modulo $m_j$ for each $j$ with $k \le j \le n$,
-   - $m_i$ divides $M$ for each $i < k$,
+   - $m_i$ divides $M$ for each $i < k$ with $i \le n$,
    - $F(i, \beta(c, d, i))$ holds for each $i < k$ with $i \le n$.
 
    The first two conditions are bounded formulas. The third one is a bounded quantifier in front of a $\Sigma_1$ formula. So $E(k)$ is $\Sigma_1$ by @lem:frag-bounded. $E(0)$ holds with $c = 0$ and $M = 1$. Suppose $E(k)$ holds with $c$ and $M$, and let $k \le n$. Take $y \le w$ with $F(k, y)$, and $s$ with $s \cdot M \equiv 1 \pmod{m_k}$. We add a multiple of $M$ to $c$:
@@ -146,7 +146,7 @@ Let $n \ge 1$.
 ::: proof
 We begin with part 2. @exr:hilp-least-number removes a bounded quantifier, and @lem:hilp-indicator turns the result into an equation. For the second claim use a pairing function $\langle a, b \rangle$ with its two inverse functions $(c)_0$ and $(c)_1$. The formula $\exists y_1 \, \exists y_2 \, B(y_1, y_2)$ is equivalent to $\exists y \, B((y)_0, (y)_1)$.
 
-Part 1, from the right to the left: $\mathsf{PRA}$ proves the axioms of $\mathsf{Q}$. By part 2 the induction axioms of $\mathsf{I}\Sigma_n$ are among those of $\mathsf{I}\Sigma_n^+$, up to equivalence. From the left to the right we argue as for @thm:frag-pra-in-isigma, with a model of $\mathsf{I}\Sigma_n$. One thing is new: the induction for a formula $A = \exists \vec{y}_1 \, \forall \vec{y}_2 \cdots B$ in $\Sigma_n^+$. Here $B^\circ$ is $\Delta_1$. If the last quantifiers are $\exists$, write $B^\circ$ as a $\Sigma_1$ formula, and if they are $\forall$, as a $\Pi_1$ formula. The new quantifiers join the last list. So $A^\circ$ is $\Sigma_n$ in $\mathsf{I}\Sigma_n$, and the model satisfies induction for it. A formula $A$ of $\mathcal{L}_A$ is its own translation.
+Part 1, from the right to the left: $\mathsf{PRA}$ proves the axioms of $\mathsf{Q}$. By part 2 the induction axioms of $\mathsf{I}\Sigma_n$ are among those of $\mathsf{I}\Sigma_n^+$, up to equivalence. From the left to the right we argue as for @thm:frag-pra-in-isigma, with a model of $\mathsf{I}\Sigma_n$. One thing is new: the induction for a formula $A = \exists \vec{y}_1 \, \forall \vec{y}_2 \cdots B$ in $\Sigma_n^+$. Here $B^\circ$ is $\Delta_1$. If the last quantifiers are $\exists$, write $B^\circ$ as a $\Sigma_1$ formula, and if they are $\forall$, as a $\Pi_1$ formula. The new quantifiers join the last list. So $A^\circ$ is $\Sigma_n$ in $\mathsf{I}\Sigma_n$, and the model satisfies induction for it. A formula $A$ of $\mathcal{L}_A$ is equivalent to its own translation. The two can differ only in how they write $x < y$.
 :::
 
 So the signs are only a matter of comfort for theorems. They are not only that for truth. A computer can evaluate a bounded formula of $\mathcal{L}_A$ by a primitive recursive procedure. For formulas with all primitive recursive signs this is not possible, because the procedure would have to be faster than each of these functions. Sections 8.4, 8.5 and 8.7 use the language with signs, and we write $\mathsf{I}\Sigma_n$, $\Sigma_n$ and $\Pi_n$ without the plus. @sec:frag-consistency needs a definition of truth, and it goes back to $\mathcal{L}_A$.
