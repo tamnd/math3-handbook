@@ -110,7 +110,7 @@ Physicists find the light of a plasma column in this way [@bockasten1961]. We ta
 | exact data | 0.0242 | 0.0092 | 0.0034 | 0.0012 | 0.0004 | 0.0002 |
 | data with errors | 0.0355 | 0.0430 | 0.0619 | 0.0909 | 0.1346 | 0.1994 |
 
-With exact data more lines are better. With errors, more lines are worse: four times as many lines give about twice the error. This is the factor $n^{1/2}$ of @sec:abeq-loss. @fig:abeq-noise shows the case $n = 80$, where the largest error is $0.43$. The best number of lines in the table is the smallest one. The program divides by the chord $2h\sqrt{2i + 1}$ of the line $i$ in its own ring, and this chord is longer for wide rings. It is shortest near the center, so the largest errors are there. @sec:hske-tikhonov looks for the best compromise in general.
+With exact data more lines are better. With errors, more lines are worse: four times as many lines give about twice the error. This is the factor $n^{1/2}$ of @sec:abeq-loss. @fig:abeq-noise shows the case $n = 80$, where the largest error is $0.43$. The best number of lines in the table is the smallest one. The program divides by the chord $2h\sqrt{2i + 1}$ of the line $i$ in its own ring, and this chord is longer for rings with a large radius. It is shortest near the center, so the largest errors are there. @sec:hske-tikhonov looks for the best compromise in general.
 :::
 
 ::: figure fig:abeq-noise {fig=n24-abeq-noise width=0.9}

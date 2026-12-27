@@ -5041,6 +5041,14 @@ Words that need a choice:
 | hidden word; promise (in Simon's problem); birthday problem | từ ẩn; lời hứa; bài toán ngày sinh |
 | holds with every oracle; advantage; quasi-polynomial size | đúng với mọi lời sấm; lợi thế; cỡ tựa đa thức |
 | orthogonal matrix; unit matrix; scalar product; pure tensor; Kronecker product | ma trận trực giao; ma trận đơn vị; tích vô hướng; tensor thuần; tích Kronecker, as in A2 |
+| truth table; closed box (an oracle seen only through its answers) | bảng chân trị, as in the registry; hộp kín |
+| constructive, large, useful against (of a property in a natural proof); counting property | kiến thiết, lớn, hữu ích đối với; tính chất đếm |
+| key (of a function family); test (that tells two families apart); pseudorandom generator | khóa; phép thử; bộ sinh giả ngẫu nhiên, as in Chapter 5 |
+| partial function; randomized reduction | hàm bộ phận, as in F5; phép quy dẫn ngẫu nhiên hóa |
+| subcube; multilinear extension; to algebrize | khối lập phương con, as in D5; mở rộng đa tuyến tính; đại số hóa được |
+| ways around (a barrier) | những con đường vòng |
+| generator; seed; adversary; distinguisher (Section 9.9, the GGM tree) | bộ sinh; hạt giống; kẻ tấn công; bộ phân biệt, as in C9 |
+| parity (the function); accepting path (of a machine with at most one); coset | hàm chẵn lẻ; nhánh chấp nhận, as in Chapter 4; lớp kề |
 
 Terms that the plan homes, by chapter:
 
@@ -5426,6 +5434,9 @@ Words that need a choice:
 | highest point (of a criterion); zero (of a function); solution (of an equation) | điểm cao nhất; không điểm; nghiệm |
 | clipped; iteratively reweighted least squares; check function | bị cắt; bình phương tối thiểu có trọng số lặp; hàm kiểm tra, with the English at the first use of the last two |
 | heavy tails; price of protection; block | đuôi nặng; chi phí của sự bảo vệ; khối, for the median of means |
+| function that gives the rank scores; near maximizer; slope function | hàm tạo điểm số; điểm gần cực đại; hàm hệ số góc |
+| drop (of a statistic from one model to another); null space; divisor | mức giảm; không gian null; số chia |
+| coverage error; equal tails; Cramér's condition | sai số phủ; hai đuôi bằng nhau; điều kiện Cramér |
 
 Terms that the plan homes, by chapter:
 
@@ -5531,6 +5542,9 @@ Words that need a choice:
 | idempotent; split; Karoubi envelope | lũy đẳng; chẻ ra; bao Karoubi |
 | characteristic; character | đặc số; đặc trưng |
 | stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
+| coefficient map; group algebra; adjugate | ánh xạ hệ số; đại số nhóm; ma trận phụ hợp |
+| symmetric fibre functor; twisted fibre functor | hàm tử thớ đối xứng; hàm tử thớ xoắn |
+| conjugate representation; minus part, plus part | biểu diễn liên hợp; phần trừ, phần cộng |
 
 Terms that the plan homes, by chapter:
 
@@ -5819,6 +5833,9 @@ Words that need a choice:
 | kernel that is cut off (at a bound) | nhân được cắt cụt |
 | generalized eigenvector; unitarily similar | vectơ riêng suy rộng; đồng dạng unita |
 | short name of Chapter 9 in the chapter graph (Half-line) | Nửa trục, only in that box; nửa đường thẳng in the text |
+| ring, outermost ring; onion peeling | vành, vành ngoài cùng; bóc củ hành |
+| interior problem; hole theorem (support theorem) | bài toán miền trong; định lý về lỗ (định lý về giá) |
+| center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
 
 Terms that the plan homes, by chapter:
 
