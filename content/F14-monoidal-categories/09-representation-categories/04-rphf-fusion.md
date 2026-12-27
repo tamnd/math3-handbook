@@ -18,7 +18,7 @@ A representation $W$ gives the element $[W] = \sum_l m_l V_l$ of $R(G)$, where $
 ::: example ex:rphf-fusion-s3 (The group of three letters)
 The group $S_3$ has the trivial representation $1$, the sign $s$ and the plane $V$. The characters on the classes of $1$, $(12)$ and $(123)$, with 1, 3 and 2 elements, are
 $$ 1 = (1, 1, 1) , \qquad s = (1, -1, 1) , \qquad V = (2, 0, -1) . $$
-So $s^2 = 1$ and $sV = V$. The character of $V^2$ is $(4, 0, 1)$, and this is the sum of the three rows. Hence
+So $s^2 = 1$ and $sV = V$. The character of $V^2$ is $(4, 0, 1)$, the sum of the three rows. Hence (@fig:rphf-fusion-s3)
 $$ s^2 = 1 , \qquad s V = V , \qquad V^2 = 1 + s + V . $$ {#eq:rphf-s3}
 Now we can compute with the ring only. For instance $V^3 = V + sV + V^2 = 1 + s + 3V$. In general let $V^n = a + b s + c V$. Then $V^{n + 1} = c + c s + (a + b + c) V$. If $c_n$ is the multiplicity of $V$ in $V^n$, this gives $c_{n + 1} = c_n + 2 c_{n - 1}$ for $n \ge 2$. Hence the multiplicities for $n = 1, 2, \dots$ are
 $$ 1, 1, 3, 5, 11, 21, \dots , \qquad c_n = \frac{2^n - (-1)^n}{3} . $$

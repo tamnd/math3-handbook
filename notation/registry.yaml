@@ -2738,6 +2738,8 @@ symbols:
         meaning: the frequency vector as a function of the actions, nu(I) = dE/dI
       - scope: T3/10-large-sieve
         meaning: 'the number of classes modulo p that a set misses, as \nu(p)'
+      - scope: F14/09-representation-categories
+        meaning: 'the Frobenius-Schur indicator \nu(\chi) of a character'
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -13465,6 +13467,8 @@ symbols:
         meaning: 'the number of agreements that a list decoder needs, n minus its radius'
       - scope: C9/07-elliptic-curves
         meaning: 'the parameter x/y of a point of the kernel of reduction'
+      - scope: F14/09-representation-categories
+        meaning: 'a left integral of a Hopf algebra H'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -17869,9 +17873,4 @@ symbols:
   - latex: 'b_j'
     meaning: 'the matching e_{n-1} e_{n-2} \cdots e_j of the Temperley-Lieb algebra'
     concept: temperley-lieb-category
-    volume: F14
-  # F14 Monoidal Categories, Chapter 9
-  - latex: '\rho_W'
-    meaning: 'the coaction of a comodule W, a linear map from W to W \otimes C'
-    concept: comodule
     volume: F14

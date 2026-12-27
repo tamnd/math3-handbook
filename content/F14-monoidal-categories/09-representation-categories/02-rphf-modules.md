@@ -2,7 +2,7 @@
 title: Modules over a bialgebra
 ---
 
-Let $A$ be an algebra over a field $K$ and let $V$ and $W$ be left $A$-modules. The space $V \otimes W$ is a module over $A \otimes A$, since each factor of $A$ can act on its own factor. To make it a module over $A$ we need a way to send $a \in A$ to $A \otimes A$. Which maps $\Delta \colon A \to A \otimes A$ are allowed?
+Let $A$ be an algebra over a field $K$ and let $V$ and $W$ be left $A$-modules. The space $V \otimes W$ is a module over $A \otimes A$, since each factor of $A$ can act on its own factor. To make it a module over $A$ we need a way to send $a \in A$ to $A \otimes A$, as in @fig:rphf-coproduct. Which maps $\Delta \colon A \to A \otimes A$ are allowed?
 
 ## The coproduct gives the tensor product
 

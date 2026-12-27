@@ -14,7 +14,7 @@ $$ (\rho \otimes 1) \circ \rho = (1 \otimes \Delta) \circ \rho , \qquad (1 \otim
 A map of comodules is a linear map $f \colon V \to W$ with $\rho_W \circ f = (f \otimes 1) \circ \rho_V$. A *subcomodule* is a subspace $U$ of $V$ with $\rho(U) \subseteq U \otimes C$. A **subcoalgebra** of $C$ is a subspace $D$ with $\Delta(D) \subseteq D \otimes D$.
 :::
 
-A left comodule has a map $V \to C \otimes V$ instead. In this chapter "comodule" means right comodule. As for coproducts we write $\rho(v) = \sum v_0 \otimes v_1$ with $v_0 \in V$ and $v_1 \in C$. The first law says that $\sum v_0 \otimes v_1 \otimes v_2$ has one meaning, and the second one is $\sum v_0 \, \varepsilon(v_1) = v$.
+A left comodule has a map $V \to C \otimes V$ instead. In this chapter "comodule" means right comodule. As for coproducts we write $\rho(v) = \sum v_0 \otimes v_1$ with $v_0 \in V$ and $v_1 \in C$. The first law says that $\sum v_0 \otimes v_1 \otimes v_2$ has one meaning, and the second one is $\sum v_0 \, \varepsilon(v_1) = v$. @fig:rphf-coaction shows both.
 
 ::: figure fig:rphf-coaction {fig=f14-rphf-coaction width=0.95}
 The two laws of a comodule. The strand of $V$ goes straight down, and each coaction sends a strand of $C$ out to the right. Left: two coactions one after the other are one coaction followed by $\Delta$. Right: a coaction whose strand of $C$ ends in $\varepsilon$ can be removed.

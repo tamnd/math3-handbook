@@ -17,7 +17,7 @@ $$ (\Delta \otimes 1)(R) = R_{13} R_{23} , \qquad (1 \otimes \Delta)(R) = R_{13}
 A **quasitriangular Hopf algebra** is a Hopf algebra with a universal R-matrix. If also $R_{21} R = 1$, then it is *triangular*.
 :::
 
-If $A$ is cocommutative, then $R = 1 \otimes 1$ is a universal R-matrix. The first equation says that $v \otimes w \mapsto \tau(R(v \otimes w))$ is a map of modules. The other two are the hexagons.
+If $A$ is cocommutative, then $R = 1 \otimes 1$ is a universal R-matrix. The first equation says that $v \otimes w \mapsto \tau(R(v \otimes w))$ is a map of modules. The other two are the hexagons (@fig:rphf-r-matrix).
 
 ::: theorem thm:rphf-braidings (Braidings are R-matrices)
 Let $A$ be a bialgebra over $K$. The formula

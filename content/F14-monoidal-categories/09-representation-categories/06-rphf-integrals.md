@@ -43,7 +43,7 @@ The plan: define a projection $P$ of $M$ to the coinvariants with the help of $S
 $$ \rho(P(m)) = \sum m_0 S(m_3) \otimes m_1 S(m_2) = \sum m_0 S(m_1) \otimes 1 = P(m) \otimes 1 . $$
 Here $\sum m_0 \otimes m_1 \otimes m_2 \otimes m_3$ is the result of three coactions, and the second step uses $\sum h_1 S(h_2) = \varepsilon(h) 1$ in the middle. So $P(m) \in M^{\mathrm{co}}$, and $\Psi$ is a map $M \to M^{\mathrm{co}} \otimes H$.
 
-*Both composites.* First $\Phi(\Psi(m)) = \sum m_0 S(m_1) m_2 = \sum m_0 \varepsilon(m_1) = m$. Now let $m$ be coinvariant. Then $\rho(mh) = \sum m h_1 \otimes h_2$. So $P(mh) = \sum m h_1 S(h_2) = \varepsilon(h) m$, and
+*Both composites.* First $\Phi(\Psi(m)) = \sum m_0 S(m_1) m_2 = \sum m_0 \varepsilon(m_1) = m$, as in @fig:rphf-hopf-module. Now let $m$ be coinvariant. Then $\rho(mh) = \sum m h_1 \otimes h_2$. So $P(mh) = \sum m h_1 S(h_2) = \varepsilon(h) m$, and
 $$ \Psi(\Phi(m \otimes h)) = \sum P(m h_1) \otimes h_2 = \sum \varepsilon(h_1) m \otimes h_2 = m \otimes h . $$
 
 *Structure.* The map $\Phi$ respects the action of $H$. The equation $\rho(mh) = \sum m h_1 \otimes h_2$ says that it respects the coactions.

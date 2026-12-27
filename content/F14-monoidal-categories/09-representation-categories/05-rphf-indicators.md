@@ -20,6 +20,8 @@ A morphism $u \colon \mathbb{C} \to V \otimes V$ is given by the invariant vecto
 Let $V$ be irreducible. By @prop:rgal-dual-tensor-hom, $\operatorname{Hom}_G(\mathbb{C}, V \otimes V) \cong \operatorname{Hom}_G(V^*, V)$. By Schur's lemma this is a line if $V^* \cong V$ and 0 if not. On a line the map with the square 1 is multiplication by $1$ or $-1$, and this number is its trace.
 :::
 
+@fig:rphf-invariant shows the two cases.
+
 ::: figure fig:rphf-invariant {fig=f14-rphf-invariant width=0.95}
 The invariant tensor of the plane $V$ as a cup, followed by the flip. For $D_4$ the result is the cup, and for $Q_8$ it is minus the cup. The formula for each cup is written below it.
 :::

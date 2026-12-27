@@ -16,7 +16,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathsf{Mod}_A$ | the category of left $A$-modules | @sec:rphf-modules |
-| $\rho(v) = \sum v_0 \otimes v_1$ | the coaction of a right comodule | @sec:rphf-comodules |
+| $\rho$ | the coaction of a right comodule, with $\rho(v) = \sum v_0 \otimes v_1$ | @sec:rphf-comodules |
 | $c_{ij}$ | the matrix coefficients of a comodule | @sec:rphf-comodules |
 | $R(G)$ | the representation ring | @sec:rphf-fusion |
 | $N_{ij}^l$ | the multiplicity of $V_l$ in $V_i \otimes V_j$ | @sec:rphf-fusion |
