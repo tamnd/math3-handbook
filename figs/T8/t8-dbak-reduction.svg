@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="169.27pt" viewBox="0 0 342.1 169.27">
 <!-- figure t8-dbak-reduction from figs/T8/t8-dbak-reduction.py, function plot; fig:dbak-reduction -->
-<metadata id="m3-figure">{"name": "t8-dbak-reduction", "source": "figs/T8/t8-dbak-reduction.py", "function": "plot", "labels": ["fig:dbak-reduction"], "sha256": "0c5beeb8b4bb5dbc1f7a532b8afe45e44358605f03544b6cefb0e4324657c1c4", "alt": "Axes with n from 0 to 100 and distances from 0 to 0.4. A shaded strip lies between 0.15 and 0.25, with a dashed middle line. A row of points crosses the strip slowly. A curve falls steeply and is below the strip from n = 19 on."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dbak-reduction", "source": "figs/T8/t8-dbak-reduction.py", "function": "plot", "labels": ["fig:dbak-reduction"], "sha256": "b6cf7d2ad842f3073c05e1b4dceb4df2d0b5c9818449a8ffd6d86558130afa6d", "alt": "Axes with n from 0 to 100 and distances from 0 to 0.4. A shaded strip lies between 0.15 and 0.25, with a dashed middle line. A row of points rises slowly from the middle line to the upper edge of the strip. A curve falls steeply and is below the strip from n = 19 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
