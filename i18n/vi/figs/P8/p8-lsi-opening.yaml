@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-lsi-opening.py in Vietnamese.
 '(a)~the values': '(a)~các giá trị'
 '(b)~the means over one coordinate': '(b)~các kỳ vọng theo một tọa độ'
+alt:
+  p8-lsi-opening: 'Hai hình vẽ một hình lập phương. (a) Giá trị 3 tại hai đỉnh đối nhau và 1 tại sáu đỉnh còn lại. (b) Các số ở giữa mười hai cạnh: 2 trên sáu cạnh đậm có một đầu là đỉnh mang giá trị 3, và 1 trên sáu cạnh mảnh.'

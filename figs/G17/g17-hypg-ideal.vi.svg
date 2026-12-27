@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.67pt" height="184.28pt" viewBox="0 0 360.67 184.28">
 <!-- figure g17-hypg-ideal from figs/G17/g17-hypg-ideal.py, function ideal; fig:hypg-ideal -->
-<metadata id="m3-figure">{"name": "g17-hypg-ideal", "source": "figs/G17/g17-hypg-ideal.py", "function": "ideal", "labels": ["fig:hypg-ideal"], "sha256": "8adbf568fab7af2bfb899424c695533ba1253217afeee06621f36c1a767e8eba", "alt": "Two drawings of a triangle whose three corners are at infinity, with a circle inside that touches the three sides. Left: two vertical half-lines and a half-circle on a horizontal line. Right: three arcs in a disc that meet on its edge. In both, two coloured arcs lead from the lowest point of the inner circle to the two other sides and end a little below the points where the circle touches these sides."}</metadata>
+<metadata id="m3-figure">{"name": "g17-hypg-ideal", "source": "figs/G17/g17-hypg-ideal.py", "function": "ideal", "labels": ["fig:hypg-ideal"], "sha256": "8adbf568fab7af2bfb899424c695533ba1253217afeee06621f36c1a767e8eba", "alt": "Hai hình vẽ một tam giác có cả ba góc ở vô cực, với một đường tròn bên trong tiếp xúc với ba cạnh. Bên trái: hai nửa đường thẳng đứng và một nửa đường tròn trên một đường nằm ngang. Bên phải: ba cung trong một đĩa gặp nhau trên rìa của đĩa. Trong cả hai hình, hai cung tô màu dẫn từ điểm thấp nhất của đường tròn bên trong đến hai cạnh kia và kết thúc ở phía dưới một chút so với các điểm mà đường tròn chạm hai cạnh này."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

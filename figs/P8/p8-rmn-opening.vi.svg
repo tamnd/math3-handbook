@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="112.01pt" viewBox="0 0 376.1 112.01">
 <!-- figure p8-rmn-opening from figs/P8/p8-rmn-opening.py, function opening; fig:rmn-opening -->
-<metadata id="m3-figure">{"name": "p8-rmn-opening", "source": "figs/P8/p8-rmn-opening.py", "function": "opening", "labels": ["fig:rmn-opening"], "sha256": "6e5478d23c22cd63475f2fdbc0b2dc3c3ce95fc0a603b512fc1608569f46cf23", "alt": "Two histograms over the same axis from 10 to 52. (a) The 250 lengths are in a few narrow bars near 31.6. (b) The 250 singular values fill the interval from 16 to 47 with a flat arch. Dashed lines mark 15.8 and 47.4, a solid line marks 31.6."}</metadata>
+<metadata id="m3-figure">{"name": "p8-rmn-opening", "source": "figs/P8/p8-rmn-opening.py", "function": "opening", "labels": ["fig:rmn-opening"], "sha256": "6e5478d23c22cd63475f2fdbc0b2dc3c3ce95fc0a603b512fc1608569f46cf23", "alt": "Hai biểu đồ tần số trên cùng một trục từ 10 đến 52. (a) 250 độ dài nằm trong vài cột hẹp ở gần 31.6. (b) 250 giá trị kỳ dị phủ khoảng từ 16 đến 47 thành một vòm phẳng. Các đường nét đứt đánh dấu 15.8 và 47.4, một đường nét liền đánh dấu 31.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

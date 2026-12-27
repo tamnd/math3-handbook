@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-ubd-essential-range.py in Vietnamese.
+alt:
+  n12-ubd-essential-range: 'Hệ trục từ 0 đến 1 theo chiều ngang và từ 0 đến 1.6 theo chiều đứng. Parabol y = x^2 từ (0, 0) đến (1, 1), và các chấm rỗng ở độ cao 3/2 phía trên các điểm x = 1, 1/2, 1/3, ..., dồn về 0. Trên trục đứng, một thanh đậm phủ [0, 1], có nhãn ess ran g; giá trị 3/2 có một vạch chia nhưng không có thanh đậm.'

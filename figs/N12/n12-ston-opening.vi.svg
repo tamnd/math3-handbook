@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="140.73pt" viewBox="0 0 372.15 140.73">
 <!-- figure n12-ston-opening from figs/N12/n12-ston-opening.py, function opening; fig:ston-opening -->
-<metadata id="m3-figure">{"name": "n12-ston-opening", "source": "figs/N12/n12-ston-opening.py", "function": "opening", "labels": ["fig:ston-opening"], "sha256": "a90c2cec77b02a86e9947fdc48fc9812ba1470a9cac6cb490661d49454b3d1b9", "alt": "Two panels. Left: four bell curves centred at x = 0, for t = 0, 0.1, 0.2 and 0.4; the peak falls from 1 to about 0.2 while the curves widen. Right: against t from 0 to 0.4, a flat line at height 0.71 for the squared norm, and the width rising from 1 to about 5.1, close to a straight line after t = 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "n12-ston-opening", "source": "figs/N12/n12-ston-opening.py", "function": "opening", "labels": ["fig:ston-opening"], "sha256": "a90c2cec77b02a86e9947fdc48fc9812ba1470a9cac6cb490661d49454b3d1b9", "alt": "Hai phần. Bên trái: bốn đường cong hình chuông có tâm tại x = 0, với t = 0, 0.1, 0.2 và 0.4; đỉnh hạ từ 1 xuống khoảng 0.2 trong khi các đường cong rộng ra. Bên phải: theo t từ 0 đến 0.4, một đường nằm ngang ở độ cao 0.71 là bình phương của chuẩn, và độ rộng tăng từ 1 đến khoảng 5.1, gần như theo đường thẳng sau t = 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

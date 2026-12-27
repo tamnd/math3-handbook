@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.05pt" height="122.68pt" viewBox="0 0 374.05 122.68">
 <!-- figure n12-spbd-types from figs/N12/n12-spbd-types.py, function types; fig:spbd-types -->
-<metadata id="m3-figure">{"name": "n12-spbd-types", "source": "figs/N12/n12-spbd-types.py", "function": "types", "labels": ["fig:spbd-types"], "sha256": "01aa805598798b3dfa4fd97f9364fffba22289218cf836d531c0547e6a98f22c", "alt": "Three panels, each a rising function from 0 to 1 on [0, 1]. Left: a staircase with jumps 1/4, 1/2, 1/4 at 0.2, 0.5 and 0.8. Middle: a smooth S-shaped curve. Right: the Cantor function, a devil's staircase that rises continuously but is flat on the middle third and on infinitely many smaller intervals."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spbd-types", "source": "figs/N12/n12-spbd-types.py", "function": "types", "labels": ["fig:spbd-types"], "sha256": "01aa805598798b3dfa4fd97f9364fffba22289218cf836d531c0547e6a98f22c", "alt": "Ba phần, mỗi phần là một hàm tăng từ 0 đến 1 trên [0, 1]. Bên trái: một hàm bậc thang với các bước nhảy 1/4, 1/2, 1/4 tại 0.2, 0.5 và 0.8. Ở giữa: một đường cong trơn hình chữ S. Bên phải: hàm Cantor, một cầu thang của quỷ tăng liên tục nhưng nằm ngang trên khoảng một phần ba ở giữa và trên vô hạn khoảng nhỏ hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

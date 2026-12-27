@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="147.88pt" viewBox="0 0 378.07 147.88">
 <!-- figure g17-catz-torus from figs/G17/g17-catz-torus.py, function torus; fig:catz-torus -->
-<metadata id="m3-figure">{"name": "g17-catz-torus", "source": "figs/G17/g17-catz-torus.py", "function": "torus", "labels": ["fig:catz-torus"], "sha256": "53bcbcd33816bfefa690c4eb403637b38e03b9f2991dca024b0bfe593a2defae", "alt": "(a) A tree with four edges at each vertex. The horizontal line and the vertical line through the vertex 1 are coloured. (b) Two coloured planes in space at a right angle meet in a vertical line. (c) A plane with the points of a square lattice and a shaded square between four of them."}</metadata>
+<metadata id="m3-figure">{"name": "g17-catz-torus", "source": "figs/G17/g17-catz-torus.py", "function": "torus", "labels": ["fig:catz-torus"], "sha256": "53bcbcd33816bfefa690c4eb403637b38e03b9f2991dca024b0bfe593a2defae", "alt": "(a) Một cây có bốn cạnh tại mỗi đỉnh. Đường nằm ngang và đường thẳng đứng qua đỉnh 1 được tô màu. (b) Hai mặt phẳng tô màu trong không gian, vuông góc với nhau, cắt nhau theo một đường thẳng đứng. (c) Một mặt phẳng với các điểm của một dàn vuông và một hình vuông tô nền giữa bốn điểm trong số đó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

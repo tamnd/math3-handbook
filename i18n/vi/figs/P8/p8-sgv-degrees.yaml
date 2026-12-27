@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-sgv-degrees.py in Vietnamese.
 '(a)~$D_i/d$ for $d = 499.5$': '(a)~$D_i/d$ với $d = 499.5$'
 '(b)~$D_i/d$ for $d = 5$': '(b)~$D_i/d$ với $d = 5$'
+alt:
+  p8-sgv-degrees: 'Hai phần, mỗi phần có 1000 chấm, mỗi đỉnh một chấm, ở độ cao bằng bậc của đỉnh chia cho kỳ vọng. (a) Các chấm tạo thành một dải hẹp quanh 1. (b) Các chấm nằm trên những hàng ngang từ 0 đến hơn 2.'

@@ -3,3 +3,5 @@ exact: chính xác
 float64: float64
 size $n$ of the Hilbert matrix: cỡ $n$ của ma trận Hilbert
 correct digits: số chữ số đúng
+alt:
+  a1-hilbert-digits: 'Số chữ số đúng theo cỡ n của ma trận Hilbert, từ 2 đến 14. Một đường nét đứt ở mức 16 ghi chính xác. Các điểm của float64 giảm từ khoảng 15 tại n = 2 xuống khoảng 6 tại n = 9 và 3 tại n = 10, và đạt 0 tại n = 13 và 14.'

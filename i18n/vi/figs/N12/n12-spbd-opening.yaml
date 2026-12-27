@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-spbd-opening.py in Vietnamese.
 '(b)~histogram of the values, and the arcsine density': '(b)~biểu đồ tần suất các giá trị, và mật độ arcsin'
+alt:
+  n12-spbd-opening: 'Hai phần. Bên trái: đường cong 2 - 2 cos theta với theta từ -pi đến pi, có hình thung lũng, bằng 0 tại theta = 0 và bằng 4 ở hai đầu. Bên phải: biểu đồ tần suất các giá trị của nó trên [0, 4] gồm 40 cột, cao ở hai đầu và thấp ở giữa, với mật độ arcsin vẽ chồng lên dưới dạng một đường cong hình chữ U đi theo các cột.'

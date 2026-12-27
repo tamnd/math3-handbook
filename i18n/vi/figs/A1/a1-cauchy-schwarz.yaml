@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-cauchy-schwarz.py in Vietnamese.
 (a) $\mathbf{v}$ off the line: (a) $\mathbf{v}$ ngoài đường thẳng
 (b) $\mathbf{v}$ on the line: (b) $\mathbf{v}$ trên đường thẳng
+alt:
+  a1-cauchy-schwarz: '(a) Một mũi tên u trên một đường thẳng nét đứt qua O, và một mũi tên v ngoài đường thẳng. Một đoạn v trừ p gặp đường thẳng dưới một góc vuông tại p, và phần tô màu của đường thẳng từ O đến p ngắn hơn v. (b) Mũi tên v nằm trên đường thẳng chứa u và vượt qua ngọn của u; nó có nhãn v = p.'

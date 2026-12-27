@@ -1,0 +1,3 @@
+# The words of figs/N12/n12-sadj-criterion.py in Vietnamese.
+alt:
+  n12-sadj-criterion: 'Hai phần, mỗi phần là một mặt phẳng thay cho không gian Hilbert. Bên trái: một đường thẳng qua gốc có nhãn ran(A + i), và đường thẳng vuông góc với nó có nhãn ker(A* - i), với một dấu góc vuông. Bên phải: hình tương tự cho ran(A - i) và ker(A* + i). Toán tử là tự liên hợp khi cả hai đường vuông góc thu lại thành 0.'

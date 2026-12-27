@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.86pt" height="149.28pt" viewBox="0 0 357.86 149.28">
 <!-- figure f9-absm-codes from figs/F9/f9-absm-codes.py, function codes; fig:absm-codes -->
-<metadata id="m3-figure">{"name": "f9-absm-codes", "source": "figs/F9/f9-absm-codes.py", "function": "codes", "labels": ["fig:absm-codes"], "sha256": "0521852c17e2f83079ca0ce444631007ef91b818019dad2ca4931cf1f073fa32", "alt": "Four rows of circles with the codes. The rows are the ranks: 0 at the bottom, then 1, then 2 and 3, and at the top the codes 4 to 15. Thirty-two arrows go upward: from 0 to the odd codes, from 1 to 2, 3, 6, 7, 10, 11, 14 and 15, from 2 to 4 to 7 and 12 to 15, and from 3 to 8 to 15. The three arrows into 13, from 0, 2 and 3, are in colour."}</metadata>
+<metadata id="m3-figure">{"name": "f9-absm-codes", "source": "figs/F9/f9-absm-codes.py", "function": "codes", "labels": ["fig:absm-codes"], "sha256": "0521852c17e2f83079ca0ce444631007ef91b818019dad2ca4931cf1f073fa32", "alt": "Bốn hàng vòng tròn ghi các mã. Các hàng là các hạng: 0 ở dưới cùng, rồi 1, rồi 2 và 3, và ở trên cùng là các mã từ 4 đến 15. Ba mươi hai mũi tên đi lên: từ 0 đến các mã lẻ, từ 1 đến 2, 3, 6, 7, 10, 11, 14 và 15, từ 2 đến các mã từ 4 đến 7 và từ 12 đến 15, và từ 3 đến các mã từ 8 đến 15. Ba mũi tên đi vào 13, từ 0, 2 và 3, được tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

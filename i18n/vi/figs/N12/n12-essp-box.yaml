@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-essp-box.py in Vietnamese.
 '(a)~$\sigma\big(-\tfrac{d^2}{dx^2} - 6\,\mathrm{sech}^2 x\big)$ on $(-L, L)$': '(a)~$\sigma\big(-\tfrac{d^2}{dx^2} - 6\,\mathrm{sech}^2 x\big)$ trên $(-L, L)$'
+alt:
+  n12-essp-box: 'Hai phần. Bên trái: theo L từ 0.5 đến 12, sáu đường cong giảm của các trị riêng; hai đường thấp nhất ổn định ở các đường nét đứt -4 và -1, các đường khác đi từ trên xuống và phẳng dần về phía 0. Bên phải: trên thang lôgarit từ 1e-9 đến 10, khoảng cách từ hai trị riêng thấp nhất tới giới hạn của chúng theo L từ 1 đến 8: hai đường thẳng đi xuống, đường dốc hơn ứng với trị riêng thấp nhất, mỗi đường ở cạnh một đường chấm có cùng độ dốc.'

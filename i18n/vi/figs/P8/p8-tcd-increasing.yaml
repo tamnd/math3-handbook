@@ -1,2 +1,4 @@
 # The labels of figs/P8/p8-tcd-increasing.py in Vietnamese.
 '(a)~a longest chain': '(a)~một xích dài nhất'
+alt:
+  p8-tcd-increasing: 'Hai phần. (a) 200 chấm trong một hình vuông và một xích tăng gồm các chấm lớn hơn, được nối bằng một đường gấp khúc từ dưới bên trái lên trên bên phải. (b) Một biểu đồ tần suất hẹp quanh 192 trên một trục từ 120 đến 270. Một thanh ở dưới trục đi từ 134 đến 259 và có một chấm tại 192.'
