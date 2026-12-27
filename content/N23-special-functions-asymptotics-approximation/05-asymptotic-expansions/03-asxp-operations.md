@@ -60,7 +60,7 @@ has no limit, so it has no expansion in powers of $\frac1x$. For real functions 
 
 For holomorphic functions we can. The derivative at $z$ is an integral over a circle around $z$, so a bound for the function gives a bound for the derivative. The circle must stay in the sector, and this is why the sector becomes smaller. @fig:asxp-sectors shows the circle.
 
-::: figure fig:asxp-sectors {fig=n23-asxp-sectors width=0.62}
+::: figure fig:asxp-sectors {fig=n23-asxp-sectors width=0.38}
 The sector $\alpha < \arg z < \beta$ outside the circle $|z| = R$ (light), with $\alpha = -40^\circ$ and $\beta = 65^\circ$, and a smaller closed sector $\alpha' \le \arg z \le \beta'$ with $\alpha' = -15^\circ$ and $\beta' = 40^\circ$ (dark). The circle around a point $z$ on the border of the smaller sector has the radius $\varepsilon |z|$ with $\varepsilon = \frac12 \sin 25^\circ = 0.21$, and it stays in the larger sector.
 :::
 

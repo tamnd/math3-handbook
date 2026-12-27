@@ -32,7 +32,7 @@ ALT = ("A light ring sector between the directions -40 and 65 degrees, outside a
        "is partly in the dark sector and partly in the light one, and it does not reach the border of the light sector.")
 
 
-@figure("n23-asxp-sectors", size=(FULL * 0.62, 2.9), alt=ALT)
+@figure("n23-asxp-sectors", size=(FULL * 0.38, 2.9), alt=ALT)
 def sectors(c):
     c.region(ring(A, B), color="series1", k=0.86)
     c.region(ring(A1, B1), color="series1", k=0.62)
