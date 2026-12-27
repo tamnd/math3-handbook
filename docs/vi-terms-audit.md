@@ -6410,6 +6410,16 @@ Words that need a choice:
 | half-line | nửa đường thẳng |
 | model completion | bổ sung mô hình |
 | to lie strictly between | nằm hẳn giữa |
+| pseudo-division; pseudo-remainder | phép giả chia; giả dư |
+| perfect closure; purely inseparable | bao đóng hoàn chỉnh; thuần túy không tách được |
+| piecewise rational; cofinite | hữu tỉ từng mảnh; có phần bù hữu hạn |
+| shadow (the image of a set under a projection) | cái bóng |
+| Sturm chain; sign table | dãy Sturm; bảng dấu |
+| cone (of an order); ordered domain | nón; miền nguyên sắp thứ tự |
+| clopen; totally disconnected; totally separated | vừa mở vừa đóng; hoàn toàn không liên thông; hoàn toàn tách được |
+| ultrahomogeneous; partial elementary map | siêu thuần nhất; ánh xạ sơ cấp bộ phận |
+| small set; orbit; cofinality | tập nhỏ; quỹ đạo; độ đồng cuối |
+| discrete order; prime cone; back and forth | thứ tự rời rạc; nón nguyên tố; phép tiến lùi |
 
 Terms that the plan homes, by chapter:
 
