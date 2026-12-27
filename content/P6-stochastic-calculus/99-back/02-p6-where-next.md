@@ -44,9 +44,9 @@ The formula of Feynman and Kac in Chapter 12 solves the heat equation with a pot
 
 Six books cover much of the ground of this one, each with its own order and taste.
 
-- I. Karatzas and S. E. Shreve, *Brownian Motion and Stochastic Calculus*, covers our Chapters 1 to 7 and 9, the representation theorem of Chapter 8, the formula of Feynman and Kac and the prices of options, with full proofs and many exercises, and it has a long chapter on local time.
+- I. Karatzas and S. E. Shreve, *Brownian Motion and Stochastic Calculus*, covers our Chapters 1 to 7 and 9, the representation theorem of Chapter 8, the formula of Feynman and Kac and the prices of options. It gives full proofs and many exercises, and it has a long chapter on local time.
 - D. Revuz and M. Yor, *Continuous Martingales and Brownian Motion*, goes further into local time, the theorems of Ray and Knight and excursions, and treats Bessel processes in detail.
-- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, is a short and careful course that covers our Chapters 1 to 5, 7 and 9, the representation theorem of Chapter 8 and the generators of Chapter 12.
+- J.-F. Le Gall, *Brownian Motion, Martingales, and Stochastic Calculus*, is a short and careful course. It covers our Chapters 1 to 5, 7 and 9, the representation theorem of Chapter 8 and the generators of Chapter 12.
 - B. Øksendal, *Stochastic Differential Equations*, starts from the applications and goes fast to filtering, optimal stopping and control.
 - W. H. Fleming and H. M. Soner, *Controlled Markov Processes and Viscosity Solutions*, continues Chapter 10, with proofs of the principle of dynamic programming and of the comparison principle that this book states.
 - D. Nualart, *The Malliavin Calculus and Related Topics*, continues Chapter 8 with the derivative on Wiener space and its use for the densities of diffusions.
