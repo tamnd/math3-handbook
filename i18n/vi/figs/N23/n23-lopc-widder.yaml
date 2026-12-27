@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-lopc-widder.py in Vietnamese.
+alt:
+  n23-lopc-widder: "Ba đường cong hình chuông trên trục v từ 0 đến 3, tất cả có đỉnh tại v = 1. Với n = 5, đường cong thấp và rộng, với sườn phải dài. Với n = 20, đường cong cao khoảng gấp đôi, và với n = 80, đường cong lại cao gấp đôi nữa và hẹp."
