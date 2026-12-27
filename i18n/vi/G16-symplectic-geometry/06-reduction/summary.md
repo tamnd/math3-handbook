@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Các quỹ đạo của một tác động tự do của một nhóm compact tạo thành một đa tạp, và phép chiếu có các bản đồ tích địa phương (@thm:redu-quotient). Một dạng đi xuống được thương nếu nó bất biến và bằng không trên các hướng của các quỹ đạo (@lem:redu-basic-forms).
-- Hạt nhân của $\omega$ trên một đa tạp con đối đẳng hướng tiếp xúc với các lá, và một không gian các lá là một đa tạp thì có cấu trúc symplectic (@thm:redu-leaf-space).
+- Hạt nhân của $\omega$ trên một đa tạp con đối đẳng hướng tiếp xúc với các lá, và nếu không gian các lá là một đa tạp thì nó là symplectic (@thm:redu-leaf-space).
 - Nếu $G$ tác động tự do lên $\mu^{-1}(0)$, thì $M//G = \mu^{-1}(0)/G$ là symplectic, có số chiều $\dim M - 2\dim G$ (@thm:redu-mwm). Một hàm Hamilton bất biến đi xuống được cùng với dòng của nó (@prop:redu-dynamics).
 - Các không gian rút gọn gồm có $\mathbb{C}P^n$ (@ex:redu-cpn), các đa tạp Grassmann (@ex:redu-grassmannian), $T^*(Q/G)$ (@thm:redu-cotangent) và các không gian đa giác (@prop:redu-polygon).
 - Một mức $\eta \ne 0$ là mức $0$ trên $M \times \mathcal{O}^-$ (@prop:redu-shifting). Một tích của các nhóm có thể tác động theo giai đoạn (@thm:redu-stages). Trong $T^*Q$, mức $c$ của một đường tròn thêm vào số hạng từ $-c\,\tau^*\beta$ (@prop:redu-magnetic).

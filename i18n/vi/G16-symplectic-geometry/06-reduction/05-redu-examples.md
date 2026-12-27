@@ -21,7 +21,7 @@ Cho $G$ tác động lên một đa tạp $Q$. Tác động được nâng lên 
 ::: theorem thm:redu-cotangent (Phép rút gọn của một phân thớ đối tiếp xúc) {lean="none: Mathlib has no symplectic form on a cotangent bundle"}
 Cho một nhóm Lie compact $G$ tác động tự do lên $Q$, và cho $\rho \colon Q \to Q/G$ là phép chiếu. Khi đó $T^*Q//G$ vi phôi symplectic với $T^*(Q/G)$ mang dạng chính tắc của nó. Nói chính xác hơn, một đối vectơ $p$ tại $q$ với $\mu(q, p) = 0$ là $p = \bar p \circ d\rho_q$ với đúng một đối vectơ $\bar p$ tại $\rho(q)$. Ánh xạ $\Psi(q, p) = (\rho(q), \bar p)$ từ $\mu^{-1}(0)$ lên $T^*(Q/G)$ cảm sinh vi phôi symplectic này, và nó thỏa mãn
 $$ \Psi^*\bar\lambda = \iota^*\lambda $$ {#eq:redu-cotangent}
-với các dạng chính tắc bậc một $\lambda$ của $Q$ và $\bar\lambda$ của $Q/G$.
+với các 1-dạng chính tắc $\lambda$ của $Q$ và $\bar\lambda$ của $Q/G$.
 :::
 
 ::: proof
@@ -46,7 +46,7 @@ tức là tập các đa giác khép kín với các độ dài cạnh $l_j$, sa
 
 ::: proposition prop:redu-polygon (Các không gian đa giác) {lean="none: Mathlib has no moment maps and no quotient manifolds"}
 1. Nhóm $SO(3)$ tác động tự do lên các đa giác khép kín khi và chỉ khi không có đa giác khép kín nào với các cạnh $l_j$ nằm trên một đường thẳng, tức là nếu $\pm l_1 \pm \dots \pm l_n \ne 0$ với mọi cách chọn các dấu. Khi đó $\operatorname{Pol}(l_1, \dots, l_n)$ là một đa tạp symplectic compact có số chiều $2n - 6$, hoặc nó là rỗng.
-2. Cho $n = 4$, giả sử không có đa giác khép kín nào nằm trên một đường thẳng, và cho $\operatorname{Pol}$ khác rỗng. Độ dài $d = \lvert u_1 + u_2\rvert$ của đường chéo là một hàm trơn trên nó. Dòng của hàm này tuần hoàn với chu kỳ $2\pi$: nó quay các cạnh $u_1$ và $u_2$ quanh đường chéo với tốc độ $1$. Các giá trị của $d$ lấp đầy khoảng
+2. Cho $n = 4$, giả sử không có đa giác khép kín nào nằm trên một đường thẳng, và cho $\operatorname{Pol}$ khác rỗng. Độ dài $d = \lvert u_1 + u_2\rvert$ của đường chéo là một hàm trơn trên nó. Dòng của hàm này tuần hoàn với chu kỳ $2\pi$: nó quay các cạnh $u_1$ và $u_2$ quanh đường chéo với tốc độ $1$. Các giá trị của $d$ lấp đầy đoạn
 $$ [a, b] , \quad a = \max(\lvert l_1 - l_2\rvert, \lvert l_3 - l_4\rvert) , \quad b = \min(l_1 + l_2, l_3 + l_4) . $$ {#eq:redu-diagonal-range}
 Không gian này vi phôi symplectic với một mặt cầu tròn có diện tích $2\pi(b - a)$.
 :::

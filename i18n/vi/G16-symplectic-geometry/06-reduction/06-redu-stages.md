@@ -57,7 +57,7 @@ Nghịch ảnh của $\bar\mu_2^{-1}(0)$ dưới $\pi_1$ là $\mu^{-1}(0)$. Nế
 
 Nếu $G$ tác động tự do lên $\mu^{-1}(0)$, thì không suy ra được rằng $G_1$ tác động tự do lên tập lớn hơn $\mu_1^{-1}(0)$. Vì vậy định lý đòi hỏi cả hai điều.
 
-## Một từ trường từ một mức
+## Từ trường sinh ra từ một mức
 
 Đường tròn $S^1 = \mathbb{R}/\mathbb{Z}$ tác động tự do lên một đa tạp $Q$. Cho $\xi_Q$ là trường của phần tử sinh $1 \in \mathbb{R}$, nên dòng của nó có chu kỳ $1$. Ánh xạ mômen trên $T^*Q$ là $\mu(q, p) = p(\xi_Q(q))$. Tại mức $0$, không gian rút gọn là $T^*B$ với $B = Q/S^1$. Nó là gì tại một mức $c \ne 0$?
 
@@ -72,7 +72,7 @@ trong đó $\omega_B = -d\lambda_B$ là dạng chính tắc và $\tau \colon T^*
 :::
 
 ::: proof
-Ánh xạ $A(q, p) = (q, p + c\,\alpha_q)$ là một vi phôi từ $\mu^{-1}(0)$ đến $\mu^{-1}(c)$, vì $\alpha(\xi_Q) = 1$. Nó giao hoán với đường tròn, vì $\alpha$ bất biến. Cho $\tau_Q \colon T^*Q \to Q$ là phép chiếu. Theo định nghĩa của dạng chính tắc bậc một $A^*\lambda = \lambda + c\,\tau_Q^*\alpha$, nên
+Ánh xạ $A(q, p) = (q, p + c\,\alpha_q)$ là một vi phôi từ $\mu^{-1}(0)$ đến $\mu^{-1}(c)$, vì $\alpha(\xi_Q) = 1$. Nó giao hoán với đường tròn, vì $\alpha$ bất biến. Cho $\tau_Q \colon T^*Q \to Q$ là phép chiếu. Theo định nghĩa của 1-dạng chính tắc, $A^*\lambda = \lambda + c\,\tau_Q^*\alpha$, nên
 $$ A^*\omega = \omega - c\,\tau_Q^*d\alpha = \omega - c\,\tau_Q^*\rho^*\beta $$ {#eq:redu-momentum-shift}
 trên $\mu^{-1}(0)$. Ánh xạ $\Psi$ của @thm:redu-cotangent thỏa mãn $\Psi^*\omega_B = \omega$ trên $\mu^{-1}(0)$ và $\tau \circ \Psi = \rho \circ \tau_Q$. Vậy vế phải là $\Psi^*(\omega_B - c\,\tau^*\beta)$. Do đó $\Psi \circ A^{-1} \colon \mu^{-1}(c) \to T^*B$ có các quỹ đạo làm các thớ, và nó kéo lùi dạng @eq:redu-magnetic về hạn chế của $\omega$.
 :::
