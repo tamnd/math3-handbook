@@ -40,7 +40,7 @@ assert max(abs(one(x) - v) for x, v in zip(X, U)) < 0.03 and 0.2 < two(0) - U[0]
 ALT = ("Five curves on the interval from 0 to 1, each with the maximum 1. The first start is a horizontal line at 1. The "
        "second start falls from 1 to almost 0. The positive eigenfunction u is a thick curve that rises from 0.56 at 0 to "
        "1 at 1. The dashed curve after one step from the constant start is very close to u. The dashed curve after one "
-       "step from the falling start rises from 0.78 to 1.")
+       "step from the falling start rises from 0.77 to 1.")
 
 
 @figure("n24-hske-jentzsch", size=(FULL * 0.72, 2.4), aspect="auto", alt=ALT)

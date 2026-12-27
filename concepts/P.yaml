@@ -5136,6 +5136,78 @@
     vi: []
   home: P5/11-rate-distortion/08-ratd-quantizers
   prerequisites: [rate-distortion-function]
+- id: multiple-access-channel
+  term:
+    en: multiple access channel
+    vi: kênh đa truy nhập
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [channel-code]
+- id: capacity-region
+  term:
+    en: capacity region
+    vi: miền dung lượng
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [multiple-access-channel, channel-capacity]
+- id: time-sharing
+  term:
+    en: time sharing
+    vi: chia sẻ thời gian
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/02-mbch-mac
+  prerequisites: [capacity-region]
+- id: successive-decoding
+  term:
+    en: successive decoding
+    vi: giải mã lần lượt
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/05-mbch-gaussian-mac
+  prerequisites: [multiple-access-channel, gaussian-channel]
+- id: broadcast-channel
+  term:
+    en: broadcast channel
+    vi: kênh quảng bá
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [channel-code, capacity-region]
+- id: degraded-broadcast-channel
+  term:
+    en: degraded broadcast channel
+    vi: kênh quảng bá suy giảm
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/06-mbch-broadcast
+  prerequisites: [broadcast-channel]
+- id: superposition-code
+  term:
+    en: superposition code
+    vi: mã chồng chất
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/07-mbch-superposition
+  prerequisites: [degraded-broadcast-channel, random-coding]
+- id: mrs-gerber-lemma
+  term:
+    en: "Mrs. Gerber's lemma"
+    vi: bổ đề bà Gerber
+  forms:
+    en: []
+    vi: []
+  home: P5/12-multiuser-channels/08-mbch-degraded-converse
+  prerequisites: [shannon-entropy]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process
