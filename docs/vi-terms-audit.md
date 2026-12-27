@@ -6751,6 +6751,11 @@ Words that need a choice:
 | false path | đường đi qua các công thức sai, in short "đường đi sai" |
 | code number; first difference (of two codes); stage of a battle; to cut a head | mã số; chỗ sai khác đầu tiên (của hai mã), in the plural các chỗ sai khác; giai đoạn của trận đấu; chặt một đầu |
 | hereditary base; hereditary representation; copy of a branch | cơ số di truyền; biểu diễn di truyền; bản sao của một nhánh |
+| realizer; modified realizer; recursor (for a type) | vật hiện thực hóa; vật hiện thực hóa cải biên; hàm đệ quy nguyên thủy $R_\sigma$, always with its letter |
+| witness; challenge; to attack, to survive, to fail at | nhân chứng; thách thức; tấn công, đứng vững trước, thất bại tại |
+| level of a type; bar recursion; metastability; proof mining | bậc của một kiểu; đệ quy thanh; tính giả ổn định; khai thác chứng minh |
+| disjunction property; existence property; thesis of Church; open assumption | tính chất tuyển; tính chất tồn tại; luận đề Church; giả thiết mở |
+| intensional; weakly extensional (theory) | có tính nội hàm; có tính ngoại diên yếu. The scheme of comprehension stays tiên đề nội hàm |
 
 Terms that the plan homes, by chapter:
 

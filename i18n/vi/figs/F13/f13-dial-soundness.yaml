@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-dial-soundness.py in Vietnamese.
+'$\mathrm{if}$': '$\mathrm{if}$'
+'thin: witnesses go down': 'nét mảnh: nhân chứng đi xuống'
+'thick: challenges go up': 'nét đậm: thách thức đi lên'
+alt:
+  f13-dial-soundness: "Ở trên cùng là một khung có giả thiết C và nhân chứng u của nó. Ở dưới khung này, bên trái là khung cho chứng minh của A kéo theo B với các hạng thức V và X, bên phải là khung cho chứng minh của A với hạng thức a. Ở dưới cùng là khung cho B với nhân chứng V a. Các mũi tên nét mảnh đi xuống: u đi từ C đến cả hai chứng minh, V và a đi đến B. Các mũi tên nét đậm đi lên: thách thức y đi vào ở dưới cùng. Cặp a, y đi đến chứng minh bên trái, còn X a y đi đến chứng minh bên phải. Chứng minh bên trái gửi s, chứng minh bên phải gửi s phẩy, cả hai đi đến một khung nhỏ có chữ if, và một mũi tên đi từ khung nhỏ này đến C. Ở góc dưới bên trái có hai dòng chữ: nét mảnh, nhân chứng đi xuống; nét đậm, thách thức đi lên."
