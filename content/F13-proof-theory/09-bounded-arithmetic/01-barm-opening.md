@@ -31,7 +31,7 @@ You can do long division or multiplication on numbers with 290 digits on a few s
 
 Now think of a theory whose terms are made only with $+$ and $\cdot$. Can it speak of $2^x$ at all? There are two questions, and their answers differ.
 
-The first one is about *saying*. Is there a formula that is true exactly if $y = 2^x$? Here the answer is yes, even if each quantifier must have a bound (@sec:barm-parikh). If somebody hands you both $x$ and $y$, you can check whether $y$ is the right power, and all numbers that the check needs are smaller than $y$.
+The first one is about *saying*. Is there a formula that is true exactly if $y = 2^x$? Here the answer is yes, even if each quantifier must have a bound (@sec:barm-parikh). If somebody hands you both $x$ and $y$, you can check whether $y$ is the right power, and all numbers that the check needs are bounded by a term in $x$ and $y$.
 
 The second one is about *proving*. Can the theory prove that for each $x$ there is such a $y$? If it has induction for all formulas $\exists y \, \theta$ with a bounded $\theta$, it can, as we saw in @ex:frag-witness-power. Suppose now that each formula in an induction must have a bound for each of its quantifiers. To speak of $2^x$ in an induction we need a bound for it, and we have no term that is large enough. This does not yet show that there is no proof, since another proof could get to $2^x$ by some detour. The theorem of Parikh in the next section excludes all detours at once.
 

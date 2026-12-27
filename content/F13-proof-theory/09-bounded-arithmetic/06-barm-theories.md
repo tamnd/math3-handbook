@@ -8,13 +8,13 @@ An ordinary induction from 0 to $x$ is a chain of $x$ steps. For a number with 1
 
 Both kinds of theories have the same base, a theory $\mathsf{BFP}$ in the language of @sec:barm-formulas. All its axioms are open formulas:
 
-1. the defining equations of all signs; for bounded recursion on notation these are $f(\vec{x}, 0) = g(\vec{x})$ and, for $z \ne 0$ and $v = h(\vec{x}, z, f(\vec{x}, \lfloor z / 2 \rfloor))$, the two cases $f(\vec{x}, z) = v$ if $v \le k(\vec{x}, z)$, and $f(\vec{x}, z) = k(\vec{x}, z)$ if not;
-2. the laws of $0, S, +, \cdot, \le$ in $\mathbb{N}$, that is the laws of an ordered semiring, with $x < S(y) \leftrightarrow x \le y$, and with $x + (y \mathbin{\dot{-}} x) = y$ for $x \le y$; and $x = 2 \lfloor x / 2 \rfloor + (x \bmod 2)$ with $x \bmod 2 \le 1$;
-3. for lengths: $|0| = 0$, and $|z| = S(|\lfloor z / 2 \rfloor|)$ for $z \ne 0$; $x \mathbin{\#} y$ does not fall when $x$ or $y$ grows;
-4. for cutting numbers: $\mathrm{sh}(x, x) = 0$; let $\mathrm{top}(x, u)$ be the number that the first $u$ digits of $x$ form, and $x$ itself if $u \ge |x|$; then $\mathrm{top}(x, 0) = 0$, $\mathrm{top}(x, |x|) = x$, and $\lfloor \mathrm{top}(x, S(u)) / 2 \rfloor = \mathrm{top}(x, u)$ for $u < |x|$;
-5. for pairs: $\langle y, z \rangle = (y + z) \cdot (y + z) + y$ does not fall when $y$ or $z$ grows, and the functions $\ell$ and $r$ give back the parts: $\ell(\langle y, z \rangle) = y$ and $r(\langle y, z \rangle) = z$.
+1. the defining equations of all signs: for the projections, $2x$ and $c$ the usual ones, for a composition $f(\vec{x}) = h(g_1(\vec{x}), \dots, g_m(\vec{x}))$, and for bounded recursion on notation $f(\vec{x}, 0) = g(\vec{x})$ and, for $z \ne 0$ and $v = h(\vec{x}, z, f(\vec{x}, \lfloor z / 2 \rfloor))$, the two cases $f(\vec{x}, z) = v$ if $v \le k(\vec{x}, z)$, and $f(\vec{x}, z) = k(\vec{x}, z)$ if not; for the other basic functions we take the laws in 2 and 3;
+2. the laws of $0, S, +, \cdot, \le$ in $\mathbb{N}$, that is the laws of an ordered semiring, with $x < S(y) \leftrightarrow x \le y$; $x + (y \mathbin{\dot{-}} x) = y$ for $x \le y$, and $y \mathbin{\dot{-}} x = 0$ for $y \le x$; $x = 2 \lfloor x / 2 \rfloor + (x \bmod 2)$ with $x \bmod 2 \le 1$; and $x = \mathrm{div}(x, y) \cdot y + \mathrm{rem}(x, y)$ with $\mathrm{rem}(x, y) < y$ for $y \ne 0$;
+3. for lengths: $|0| = 0$, and $|z| = S(|\lfloor z / 2 \rfloor|)$ for $z \ne 0$; $0 \mathbin{\#} 1 = 1$, and $x \mathbin{\#} 1 = 2 \cdot (\lfloor x / 2 \rfloor \mathbin{\#} 1)$ for $x \ne 0$; $x < x \mathbin{\#} 1$; $x \mathbin{\#} 0 = 1$, and $x \mathbin{\#} y = (x \mathbin{\#} \lfloor y / 2 \rfloor) \cdot (x \mathbin{\#} 1)$ for $y \ne 0$; $|x|$ and $x \mathbin{\#} y$ do not fall when $x$ or $y$ grows;
+4. for cutting numbers: $\mathrm{sh}(x, x) = 0$; for the number $\mathrm{top}(x, u)$ that the first $u$ digits of $x$ form, $\mathrm{top}(x, 0) = 0$, $\mathrm{top}(x, u) = x$ for $u \ge |x|$, and $\lfloor \mathrm{top}(x, S(u)) / 2 \rfloor = \mathrm{top}(x, u)$ for $u < |x|$;
+5. for pairs: $\langle y, z \rangle = (y + z) \cdot (y + z) + y$ does not fall when $y$ or $z$ grows; $\ell(\langle y, z \rangle) = y$ and $r(\langle y, z \rangle) = z$.
 
-All axioms are true for the natural numbers. The list has what the proofs below use, and it is not a minimal one. From the pair $n$ one gets $y + z$ as the square root of $n$, and so $\ell$ and $r$ are in $\mathsf{FP}$.
+All axioms are true for the natural numbers. The list has what the proofs in this chapter use, and it is not a minimal one. From the pair $n$ one gets $y + z$ as the square root of $n$, and so $\ell$ and $r$ are in $\mathsf{FP}$.
 
 Here the cut-off is useful. For each sign $f$ the theory $\mathsf{BFP}$ *proves* $f(\vec{x}) \le b_f(\vec{x})$ for some term $b_f$ with $0, S, +, \cdot, \#$. We see this by induction on the definition of $f$. For a recursion the axioms say $f \le g + k$, so $b_g + b_k$ is good. For a composition put the bounds of the inner functions into the bound of the outer one. The bounds do not fall when their arguments grow.
 
@@ -29,7 +29,7 @@ Let $i \ge 1$. Up to equivalence in $\mathsf{BFP}$ the following hold.
 
 1. We use induction on $i$. The claims for $\Pi^b_i$ follow from those for $\Sigma^b_i$ by negation. With a quantifier that does nothing, such as $\exists y \le 0$, each formula in $\Sigma^b_i$ gets the form $\exists y \le s \, C$ with $C$ in $\Pi^b_{i - 1}$. Now one number holds a pair of witnesses. $\exists y \le s \, C(y) \, \wedge \, \exists z \le t \, D(z)$ is equivalent to
 $$ \exists u \le \langle s, t \rangle \; \bigl( \ell(u) \le s \wedge r(u) \le t \wedge C(\ell(u)) \wedge D(r(u)) \bigr) . $$
-The part in brackets is in $\Pi^b_{i - 1}$, for $i = 1$ because it is open, and for $i > 1$ by the induction hypothesis. For $\vee$ write $(\ell(u) \le s \wedge C(\ell(u))) \vee (r(u) \le t \wedge D(r(u)))$ in the brackets. For $\exists y \le t \, \exists z \le s(y) \, C(y, z)$ we do the same, with the bound $\langle t, b_s(t) \rangle$, since $s(y) \le b_s(y) \le b_s(t)$.
+The part in brackets is in $\Pi^b_{i - 1}$, for $i = 1$ because it is open, and for $i > 1$ by the induction hypothesis. For $\vee$ write $(\ell(u) \le s \wedge C(\ell(u))) \vee (r(u) \le t \wedge D(r(u)))$ in the brackets. The same works for $\exists y \le t \, \exists z \le s(y) \, C(y, z)$, with the bound $\langle t, b_s(t) \rangle$, since $s(y) \le b_s(y) \le b_s(t)$.
 
 2. $\Sigma^b_i$ and $\Pi^b_i$ are both contained in $\Sigma^b_{i + 1}$ and in $\Pi^b_{i + 1}$. Push the negations inside and use part 1 for $i + 1$.
 :::
@@ -56,19 +56,19 @@ The names come from Buss. His theories have only the few signs of @rem:barm-buss
 ## An example: square roots
 
 ::: example ex:barm-square-root (Each number has an integer square root)
-We show in $\mathsf{S}^1_2$ that $\exists y \le x \, R(x, y)$ holds for all $x$, with $R$ of @eq:barm-root. The usual proof goes from $x$ to $x + 1$: the root stays or grows by one. This is an ordinary induction, so it is a proof in $\mathsf{T}^1_2$.
+We show in $\mathsf{S}^1_2$ that $\exists y \le x \, R(x, y)$ holds for all $x$, with $R$ of @eq:barm-root. The usual proof goes from $x$ to $x + 1$: the root stays or grows by one. This is a proof in $\mathsf{T}^1_2$.
 
 For an induction on the digits we need a step from a shorter number. Let us remove *two* digits: let $q = \lfloor x / 4 \rfloor$ and let $s$ be its root, so $s^2 \le q < (s + 1)^2$. Then
 $$ (2s)^2 = 4 s^2 \le 4q \le x < 4 (q + 1) \le 4 (s + 1)^2 = (2s + 2)^2 . $$
 So the root of $x$ is $2s$ or $2s + 1$, and one test decides.
 
-But polynomial induction gives us only $\lfloor x / 2 \rfloor$ and not $\lfloor x / 4 \rfloor$. The way out is to carry two roots along. Let $A(x)$ be $\exists y \le x \, R(x, y)$, and let $B(x)$ be $A(x) \wedge A(\lfloor x / 2 \rfloor)$. It is in $\Sigma^b_1$ by @lem:barm-closure. $B(0)$ holds, since 0 is the root of 0. If $B(\lfloor x / 2 \rfloor)$ holds, then $\lfloor x / 2 \rfloor$ and $\lfloor x / 4 \rfloor$ have roots. The second one gives a root of $x$ as above, and so $B(x)$. For $x = 99$ this is what happens:
+But polynomial induction gives us only $\lfloor x / 2 \rfloor$ and not $\lfloor x / 4 \rfloor$. So we carry two roots along. Let $A(x)$ be $\exists y \le x \, R(x, y)$, and let $B(x)$ be $A(x) \wedge A(\lfloor x / 2 \rfloor)$. It is in $\Sigma^b_1$ by @lem:barm-closure. $B(0)$ holds, since 0 is the root of 0. If $B(\lfloor x / 2 \rfloor)$ holds, then $\lfloor x / 2 \rfloor$ and $\lfloor x / 4 \rfloor$ have roots. The second one gives a root of $x$ as above, and so $B(x)$. For $x = 99$ this is what happens:
 
 | number | 0 | 1 | 3 | 6 | 12 | 24 | 49 | 99 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | root | 0 | 1 | 1 | 2 | 3 | 4 | 7 | 9 |
 
-The root 9 of 99 comes from the root 4 of 24: it is 8 or 9, and $81 \le 99$. For $x = 99999$ there are 17 steps.
+The root 9 of 99 comes from the root 4 of 24: it is 8 or 9, and $81 \le 99$.
 :::
 
 ## Ordinary induction gives polynomial induction
@@ -80,14 +80,12 @@ Let $i \ge 1$. $\mathsf{T}^i_2$ proves polynomial induction for all $\Sigma^b_i$
 ::: proof
 Let $A$ be in $\Sigma^b_i$. Suppose that $A(0)$ holds and that $A(\lfloor x / 2 \rfloor)$ implies $A(x)$ for each $x$. Fix a number $a$. We prove $A(\mathrm{top}(a, u))$ by ordinary induction on $u$. This formula is in $\Sigma^b_i$, since we only put a term for $x$.
 
-For $u = 0$ it is $A(0)$. Suppose that it holds for $u$. If $u < |a|$, then $\mathrm{top}(a, u)$ is the half of $\mathrm{top}(a, S(u))$, and the assumption on $A$ gives $A(\mathrm{top}(a, S(u)))$. If $u \ge |a|$, then both numbers are $a$, and nothing changes. So the formula holds for all $u$. For $u = |a|$ it is $A(a)$.
+For $u = 0$ it is $A(0)$. Suppose that it holds for $u$. If $u < |a|$, then $\mathrm{top}(a, u)$ is the half of $\mathrm{top}(a, S(u))$, and the assumption on $A$ gives $A(\mathrm{top}(a, S(u)))$. If $u \ge |a|$, then both numbers are $a$. So the formula holds for all $u$. For $u = |a|$ it is $A(a)$.
 :::
-
-The induction variable $u$ counts digits. We need ordinary induction only up to $|a|$, so we use only a small part of $\mathsf{T}^i_2$.
 
 ## One more quantifier pays for the long way
 
-In the other direction we have to climb from 0 to $a$ by steps of length one, and have only about $|a|$ steps of polynomial induction. The trick is to speak about *jumps*. If $A$ survives each jump of length $u$, it survives each jump of length $2u$, because this is two jumps of length $u$. So the length doubles in each step.
+In the other direction we have to climb from 0 to $a$ by steps of length one, and have only about $|a|$ steps of polynomial induction. The trick is to speak about *jumps*. If $A$ survives each jump of length $u$, it survives each jump of length $2u$, because this is two jumps of length $u$.
 
 "For each start $x$" is a new quantifier with $\forall$. So we need polynomial induction for $\Pi^b_{i + 1}$ formulas.
 
@@ -96,9 +94,9 @@ Let $j \ge 1$. $\mathsf{S}^j_2$ proves polynomial induction for all $\Pi^b_j$ fo
 :::
 
 ::: proof
-Let $C$ be in $\Pi^b_j$, with $C(0)$ and $C(\lfloor x / 2 \rfloor) \rightarrow C(x)$ for all $x$. Suppose that $C(a)$ is false. Then $C(\lfloor a / 2 \rfloor)$ is false too, and so on down to 0. We write this as an induction for the $\Sigma^b_j$ formula $D(w) := \neg C(\mathrm{sh}(a, w))$, where $\mathrm{sh}(a, w)$ is $a$ without its last $|w|$ digits.
+Let $C$ be in $\Pi^b_j$, with $C(0)$ and $C(\lfloor x / 2 \rfloor) \rightarrow C(x)$ for all $x$. Suppose that $C(a)$ is false. Then $C(\lfloor a / 2 \rfloor)$ is false too, and so on down to 0. This is an induction for the $\Sigma^b_j$ formula $D(w) := \neg C(\mathrm{sh}(a, w))$, where $\mathrm{sh}(a, w)$ is $a$ without its last $|w|$ digits.
 
-$D(0)$ holds, since $\mathrm{sh}(a, 0) = a$. Let $w > 0$, and suppose $D(\lfloor w / 2 \rfloor)$. By the definition of $\mathrm{sh}$ in @ex:barm-addition, $\mathrm{sh}(a, w)$ is the half of $\mathrm{sh}(a, \lfloor w / 2 \rfloor)$. If $C$ is false for a number, it is false for its half. So $D(w)$ holds. By polynomial induction we have $D(a)$. But $\mathrm{sh}(a, a) = 0$, so $C(0)$ is false. This is a contradiction.
+$D(0)$ holds, since $\mathrm{sh}(a, 0) = a$. Let $w > 0$, and suppose $D(\lfloor w / 2 \rfloor)$. By the definition of $\mathrm{sh}$ in @ex:barm-addition, $\mathrm{sh}(a, w)$ is the half of $\mathrm{sh}(a, \lfloor w / 2 \rfloor)$. If $C$ is false for a number, it is false for its half. So $D(w)$ holds. By polynomial induction we have $D(a)$. But $\mathrm{sh}(a, a) = 0$, so $C(0)$ is false, a contradiction.
 :::
 
 ::: theorem thm:barm-t-in-s ($\mathsf{S}^{i + 1}_2$ proves $\mathsf{T}^i_2$) {lean="none: Mathlib has no theories of bounded arithmetic"}
@@ -123,7 +121,7 @@ Their union is called $\mathsf{S}_2$ or $\mathsf{T}_2$. It has induction for all
 The ladder of the theories. Each step from $\mathsf{S}^i_2$ to $\mathsf{T}^i_2$ keeps the formulas and makes the induction longer. Each step from $\mathsf{T}^i_2$ to $\mathsf{S}^{i + 1}_2$ adds one quantifier and makes the induction short again. For no step is it known whether it adds a theorem.
 :::
 
-Compare this with the ladder of $\mathsf{I}\Sigma_n$ in Chapter 8. There we could prove that each step is strict (@thm:frag-strict). Here nobody knows this for any step, and @sec:barm-complexity explains what depends on it.
+Compare this with the ladder of $\mathsf{I}\Sigma_n$ in Chapter 8. There each step is strict (@thm:frag-strict). Here nobody knows this for any step, and @sec:barm-complexity explains what depends on it.
 
 ::: check chk:barm-theories
 

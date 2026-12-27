@@ -73,7 +73,7 @@ Let $\mathcal{C}_0$ be the set of functions that one gets as in @def:barm-bounde
 
 1. Show that for each $f$ in $\mathcal{C}_0$ there is a $c$ with $|f(\vec{x})| \le c \cdot (|x_1| + \dots + |x_k|) + c$.
 2. Conclude that $\mathcal{C}_0 \ne \mathsf{FP}$. Where does your proof use the bound in the recursion?
-3. Is each function in $\mathsf{FP}$ that has only the values 0 and 1 in $\mathcal{C}_0$? Why does part 1 not answer this question?
+3. Why does part 1 not tell us whether each function in $\mathsf{FP}$ with only the values 0 and 1 is in $\mathcal{C}_0$?
 :::
 
 ::: exercise exr:barm-parikh-cuts {level=3}

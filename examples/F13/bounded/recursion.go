@@ -15,7 +15,7 @@ type N = *big.Int
 
 // Meter counts what a run costs. A step is one digit that is read or written
 // by a basic function or by the comparison with a bound. The operations in
-// arith.go pay as many steps as the methods from school. A round is one turn
+// witness.go pay as many steps as the methods from school. A round is one turn
 // of the loop of a recursion, and a cut is a round in which the bound acts.
 type Meter struct {
 	Steps, Rounds, Cuts int

@@ -186,9 +186,10 @@ func TestUnbounded(t *testing.T) {
 // The numbers on the way to z.
 func TestChains(t *testing.T) {
 	for z, w := range map[int64]string{
-		37:  "[0 1 2 4 9 18 37]",
-		99:  "[0 1 3 6 12 24 49 99]",
-		100: "[0 1 3 6 12 25 50 100]",
+		37:   "[0 1 2 4 9 18 37]",
+		99:   "[0 1 3 6 12 24 49 99]",
+		100:  "[0 1 3 6 12 25 50 100]",
+		1000: "[0 1 3 7 15 31 62 125 250 500 1000]",
 	} {
 		chain := []int64{0}
 		for j := n(z).BitLen() - 1; j >= 0; j-- {
@@ -196,6 +197,78 @@ func TestChains(t *testing.T) {
 		}
 		want(t, "chain", chain, w)
 	}
+}
+
+// The laws that the section on the theories takes as axioms, on small numbers.
+func TestAxioms(t *testing.T) {
+	get := func(f Fn, x ...int64) int64 {
+		var y []N
+		for _, a := range x {
+			y = append(y, n(a))
+		}
+		v, _ := value(f, y...)
+		return v.Int64()
+	}
+	length := func(x int64) int64 { return int64(n(x).BitLen()) }
+	top := func(x, u int64) int64 { return x >> max(0, length(x)-u) }
+	minus := func(y, x int64) int64 { return max(0, y-x) }
+	pair := func(y, z int64) int64 { return (y+z)*(y+z) + y }
+	left := func(p int64) int64 {
+		s := new(big.Int).Sqrt(n(p)).Int64()
+		return p - s*s
+	}
+	right := func(p int64) int64 { return new(big.Int).Sqrt(n(p)).Int64() - left(p) }
+	law := func(ok bool, name string, x ...int64) {
+		if !ok {
+			t.Fatalf("%s is false for %v", name, x)
+		}
+	}
+	smash := func(x, y int64) int64 { return get(Smash, x, y) }
+	law(length(0) == 0 && smash(0, 1) == 1, "zero")
+	for x := int64(0); x < 130; x++ {
+		half, last := get(Half, x), get(Last, x)
+		law(x == 2*half+last && last <= 1, "half", x)
+		law(get(Double, x) == x+x && get(Succ, x) == x+1, "double", x)
+		if x > 0 {
+			law(length(x) == length(half)+1, "length", x)
+			law(smash(x, 1) == 2*smash(half, 1), "x#1", x)
+		}
+		law(x < smash(x, 1) && smash(x, 0) == 1, "x < x#1", x)
+		law(get(Shift, x, x) == 0 && get(Shift, x, 0) == x && top(x, 0) == 0, "cut", x)
+		for y := int64(0); y < 130; y++ {
+			law((x < y+1) == (x <= y), "order", x, y)
+			law(length(x) <= length(x+y), "|x| grows", x, y)
+			if x <= y {
+				law(x+minus(y, x) == y, "difference", x, y)
+			}
+			if y <= x {
+				law(minus(y, x) == 0, "no difference", x, y)
+			}
+			if y > 0 {
+				law(x == x/y*y+x%y && x%y < y, "remainder", x, y)
+				law(get(Shift, x, y) == get(Shift, x, y/2)/2, "shift", x, y)
+			}
+			if y < length(x) {
+				law(top(x, y+1)/2 == top(x, y), "top", x, y)
+			} else {
+				law(top(x, y) == x, "all digits", x, y)
+			}
+			p := pair(x, y)
+			law(left(p) == x && right(p) == y && p <= pair(x+1, y) && p <= pair(x, y+1), "pair", x, y)
+			a, b := n(x), n(y)
+			v, _ := value(Smash, a, b)
+			w, _ := value(Smash, a, n(y+1))
+			law(v.Cmp(w) <= 0, "x#y grows", x, y)
+			if y > 0 {
+				u, _ := value(Smash, a, n(y/2))
+				law(v.Cmp(u.Mul(u, n(smash(x, 1)))) == 0, "x#y", x, y)
+			}
+			w, _ = value(Smash, b, a)
+			law(v.Cmp(w) == 0, "both sides", x, y)
+		}
+	}
+	// The codes in the exercise on one quantifier.
+	want(t, "codes", []int64{pair(6, 3), pair(36, 27), pair(0, 3), pair(35, 27), pair(3, 2), pair(35, 35)}, "[87 4005 9 3879 28 4935]")
 }
 
 func TestRoots(t *testing.T) {

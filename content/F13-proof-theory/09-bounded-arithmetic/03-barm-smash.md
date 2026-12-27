@@ -59,7 +59,7 @@ For example, take the polynomial $n \cdot n + 3$, with $n = |x|$. The proof give
 @fig:barm-smash compares the four lengths of the opening as functions of $n$.
 
 ::: figure fig:barm-smash {fig=f13-barm-smash width=0.95}
-The length of four numbers, for an $x$ with $n$ digits. Both axes have a scale in which each step multiplies by a constant. In this scale a polynomial becomes nearly a straight line, and the length of $2^x$ bends upward and leaves each line behind.
+The length of four numbers, for the largest $x$ with $n$ digits. Both axes have a scale in which each step multiplies by a constant. In this scale a polynomial becomes nearly a straight line, and the length of $2^x$ bends upward and leaves each line behind.
 :::
 
 The sign $\#$ was introduced by E. Nelson. In a theory that has only $+$ and $\cdot$ one can instead add the axiom that the number $x \mathbin{\#} y$ exists for all $x$ and $y$. J. Paris and A. Wilkie worked with an axiom of this kind [@buss1998fragments, Section 1.3]. We take the sign, because then our terms have the right size from the start.

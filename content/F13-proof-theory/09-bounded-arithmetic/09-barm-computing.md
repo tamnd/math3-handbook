@@ -44,7 +44,7 @@ func Rec(g, h, k Fn) Fn {
 }
 ```
 
-With `Comp` for the composition we can type in @ex:barm-addition as it stands. The result is right, but look at the price. For $5 + 3$ the program needs 48441 steps, and for $4999 + 4999$ it needs 113127300. The definition computes the shifts again for each digit, and it works with a number $w$ that has about $n^2$ digits. For all sums that we tried, with numbers of at most $n \le 13$ digits, the steps are below $10 (n + 2)^6$. This is a polynomial, as the theorem says. But a definition in $\mathcal{C}$ shows that a function is in $\mathsf{FP}$, and not how one should compute it.
+With `Comp` for the composition we can type in @ex:barm-addition as it stands. The result is right, but look at the price. For $5 + 3$ the program needs 48441 steps, and for $4999 + 4999$ it needs 113127300. The definition computes the shifts again for each digit, and it works with a number $w$ that has about $n^2$ digits. For all sums that we tried, the steps are below $10 (n + 2)^6$, where $n \le 13$ is the number of digits. We tried all $x, y < 32$, and for larger numbers only $4999 + 4999$ and $x + x$ and $(x + 1) + 1$ with $x = 63, 127, \dots, 4095$. The bound is a polynomial, as the theorem says. But a definition in $\mathcal{C}$ shows that a function is in $\mathsf{FP}$, and not how one should compute it.
 
 ## Two witness functions
 
@@ -98,7 +98,7 @@ The tests compare the results with direct computation, for the root of each $x <
 | root | 400 digits | 400 | 6829492 |
 | divisor | 252, 198 | 16 | 5463 |
 
-If the length doubles, the steps for the root grow by a factor between 5 and 7. For a polynomial of degree 3 this factor comes near to 8. For all inputs that we tested, the steps are at most $(n + 3)^3$ for the root and $(n + 5)^3$ for the divisor, where $n$ is the number of digits of the input. The tests show this for these inputs only. For all inputs we have the proofs of @sec:barm-witnessing and @thm:barm-cobham.
+The three long inputs are the numbers $2^n - 1$. If the length doubles, the steps for these numbers grow by a factor between 5 and 7. For a polynomial of degree 3 this factor comes near to 8. For all inputs that we tested, the steps are at most $(n + 3)^3$ for the root and $(n + 5)^3$ for the divisor, where $n$ is the number of digits of the input. The tests show this for these inputs only. For all inputs we have the proofs of @sec:barm-witnessing and @thm:barm-cobham.
 
 ## The class of a bounded formula
 
