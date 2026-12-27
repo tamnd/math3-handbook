@@ -4,9 +4,9 @@ title: The Dialectica interpretation and realizability
 
 A teacher proves in class that some number with a certain property exists. A student raises a hand: "Which number?" Sometimes the teacher can point to a line of the proof. Sometimes the proof is by contradiction, and there is no such line. Does the proof then say nothing about the number?
 
-It says a lot. In the years from 1941 to 1978 logicians found several ways to read a proof as a program. They work for each proof in Peano arithmetic, also for proofs by contradiction. If the theorem says "for all $x$ there is a $y$" and a computer can check the pair, then the proof contains a program that computes $y$ from $x$. This chapter shows how to take it out.
+In many cases it says how to compute it. In the years from 1941 to 1978 logicians found several ways to read a proof as a program. They work for each proof in Peano arithmetic, also for proofs by contradiction. If the theorem says "for all $x$ there is a $y$" and a computer can check the pair, then the proof contains a program that computes $y$ from $x$. This chapter shows how to take it out.
 
-The first example is small. For each function $f$ on the numbers there is a place $i$ with $f(i) \le f(i + 1)$. One proof takes a place where $f$ has its smallest value. Another proof walks from the left until it meets such a place. @fig:dial-opening shows how different the two answers can be. At the end of the chapter a program turns the first proof into the second.
+For each function $f$ on the numbers there is a place $i$ with $f(i) \le f(i + 1)$. One proof takes a place where $f$ has its smallest value. Another proof walks from the left until it meets such a place. In @fig:dial-opening the two answers differ. At the end of the chapter a program turns the first proof into the second.
 
 ::: figure fig:dial-opening {fig=f13-dial-opening width=0.95}
 A function with the values 5, 3, 2, 2 at the start and the value 0 much later. The second proof walks from the left and stops at $i = 2$. The first proof points to the place of the smallest value, which can be as far away as you like.

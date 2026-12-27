@@ -22,7 +22,7 @@ The negative translation has several forms. The one of Kuroda puts one double ne
 
 If two challenges are to be joined, one can also keep both and bound the challenge by a finite set. This is the variant of J. Diller and W. Nahm. It needs no decision about $A_D$. The *monotone* interpretation of Kohlenbach asks only for a bound of the witness and is the main tool of proof mining.
 
-V. de Paiva described the interpretation as a construction of categories. Mathlib has it as `CategoryTheory.Dial` in the file `CategoryTheory/Dialectica/Basic.lean`. It contains no logic and no arithmetic, so it gives no proof of a theorem of this chapter.
+V. de Paiva described the interpretation as a construction of categories. Mathlib has it as `CategoryTheory.Dial` in the file `CategoryTheory/Dialectica/Basic.lean`. It gives no proof of a theorem of this chapter.
 
 ## Where it goes
 
