@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="157.31pt" viewBox="0 0 377.47 157.31">
 <!-- figure f4-blue-timeline from figs/F4/f4-blue-timeline.py, function timeline; fig:blue-timeline -->
-<metadata id="m3-figure">{"name": "f4-blue-timeline", "source": "figs/F4/f4-blue-timeline.py", "function": "timeline", "labels": ["fig:blue-timeline"], "sha256": "93339dd685f1584e2940b9562ce439889774a687888e3ffa73824ca62829d3e0", "alt": "A time axis from 1965 to 2028 with eight rows. Grundlagen in Automath, a dot at 1977. Four colour theorem in Coq, a dot at 2005. Kepler conjecture in HOL Light and Isabelle, a bar from 2003 to 2014. Odd order theorem in Coq, a bar from 2006 to 2012. Liquid Tensor Experiment in Lean 3, a short bar from 2020 to 2022. PFR conjecture in Lean 4, a dot at the end of 2023. FLT project in Lean 4, a bar from 2024 with an open end. FLT by an AI model in Lean 4, a dot at 2026."}</metadata>
+<metadata id="m3-figure">{"name": "f4-blue-timeline", "source": "figs/F4/f4-blue-timeline.py", "function": "timeline", "labels": ["fig:blue-timeline"], "sha256": "595c8592873061fdb6d40b08bf6c147c2d986b93fddbc534545f5b19f47de6d4", "alt": "A time axis from 1965 to 2028 with eight rows. Grundlagen in Automath, a dot at 1977. Four colour theorem in Coq, a dot at 2005. Odd order theorem in Coq, a bar from 2006 to 2012. Kepler conjecture in HOL Light and Isabelle, a bar from 2003 to 2014. Liquid Tensor Experiment in Lean 3, a short bar from 2020 to 2022. PFR conjecture in Lean 4, a dot at the end of 2023. FLT project in Lean 4, a bar from 2024 with an open end. FLT by an AI model in Lean 4, a dot at 2026."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

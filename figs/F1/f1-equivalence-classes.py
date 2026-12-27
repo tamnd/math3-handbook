@@ -36,8 +36,8 @@ def slice_poly(x0, x1, n=40):
     return top + bot
 
 
-ALT = ("An oval cut by three vertical lines into four slices. The slices hold the dots 4, 8, 12; 1, 5, 9; 2, 6, 10; "
-       "and 3, 7, 11. The slice of 1, 5 and 9 is shaded, and 5 is marked as its representative.")
+ALT = ("An oval cut by three vertical lines into four slices. From left to right the slices hold the dots 1, 5, 9; "
+       "2, 6, 10; 3, 7, 11; and 4, 8, 12. The slice of 1, 5 and 9 is shaded, and 5 is marked as its representative.")
 
 
 @figure("f1-equivalence-classes", size=(3.6, 1.9), alt=ALT)

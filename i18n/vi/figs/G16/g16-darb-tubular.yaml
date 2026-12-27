@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-darb-tubular.py in Vietnamese.
+'(a)~the bundle $N(\varepsilon)$': '(a)~phân thớ $N(\varepsilon)$'
+'(b)~its image under $E$': '(b)~ảnh của nó qua $E$'
+alt:
+  g16-darb-tubular: "Hai khung. Bên trái là một dải thẳng nằm ngang với một đường giữa có nhãn 0 và các đoạn thẳng đứng ngắn. Bên phải là một dải lượn sóng quanh một đường cong có nhãn Q, với các đoạn thẳng ngắn cắt đường cong theo góc vuông."

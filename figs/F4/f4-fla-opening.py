@@ -86,11 +86,12 @@ def edge_point(n, other):
     return (x + t * dx, y + t * dy)
 
 
-ALT = ("A directed graph of fifteen boxes in seven rows. At the bottom: linear map, then the rules for linear maps, "
-       "kernel and image, and dimension. In the middle: matrix of a map, composition, subspaces, injective iff "
-       "kernel is zero, rank and nullity, extension of a basis. Above: the rank-nullity theorem, then dimension "
-       "bounds and injective is surjective, and at the top isomorphic iff equal dimension. Arrows point from each "
-       "statement down to the statements its proof uses. Boxes are coloured by section, grey for A1, Chapter 5.")
+ALT = ("A directed graph of fifteen boxes in seven rows. At the bottom: linear map, then composition, the rules for "
+       "linear maps, and kernel and image. In the middle: matrix of a map, injective iff kernel is zero, both are "
+       "subspaces, and dimension, then matrix of a composition, rank and nullity, and the basis theorems. Above: the "
+       "rank-nullity theorem, then injective is surjective and dimension bounds, and at the top isomorphic iff equal "
+       "dimension. Arrows point from each statement down to the statements its proof uses. Boxes are coloured by "
+       "section, grey for A1, Chapter 5.")
 
 
 @figure("f4-fla-opening", size=(FULL, 3.45), alt=ALT)

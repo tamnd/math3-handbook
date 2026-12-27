@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.6pt" height="136.79pt" viewBox="0 0 161.6 136.79">
 <!-- figure f3-stl-set-as-predicate from figs/F3/f3-stl-set-as-predicate.py, function set_as_predicate; fig:stl-set-as-predicate -->
-<metadata id="m3-figure">{"name": "f3-stl-set-as-predicate", "source": "figs/F3/f3-stl-set-as-predicate.py", "function": "set_as_predicate", "labels": ["fig:stl-set-as-predicate"], "sha256": "3ec947321ecc0da4ac65a6235a8c5fcbffefdd03d283cc4d19f88d1bce5cf5a5", "alt": "On the left, the numbers 0 to 5 in a column under the label N. On the right, the two propositions True and False under the label Prop. Arrows go from 0, 2 and 4 to True, in colour, and from 1, 3 and 5 to False. The caption above says evens : Set N is the function n maps to n % 2 = 0."}</metadata>
+<metadata id="m3-figure">{"name": "f3-stl-set-as-predicate", "source": "figs/F3/f3-stl-set-as-predicate.py", "function": "set_as_predicate", "labels": ["fig:stl-set-as-predicate"], "sha256": "f1a375895de5fb78719c4ba8207fd7977ed808aca5b2fb3c5114048473603c88", "alt": "On the left, the numbers 0 to 5 in a column under the label N. On the right, the two propositions True and False under the label Prop. Arrows go from 0, 2 and 4 to True, in colour, and from 1, 3 and 5 to False."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

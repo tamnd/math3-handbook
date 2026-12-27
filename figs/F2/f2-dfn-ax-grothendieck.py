@@ -20,9 +20,10 @@ BOXES = [
 ]
 TOOLS = ["union", "completeness", "compactness"]
 
-ALT = ("Four rounded boxes in a row joined by arrows. Box 1: L satisfies sigma n d, a finite field, by the pigeonhole "
-       "principle. Box 2: K p satisfies sigma n d, the closure of F p. Box 3: ACF p proves sigma n d, for each prime p. "
-       "Box 4: C satisfies sigma n d, characteristic 0. The arrows are labelled union, completeness and compactness.")
+ALT = ("Four rounded boxes in a row joined by arrows. Box 1: L satisfies sigma n d, a finite field, by the "
+       "pigeonhole principle. Box 2: K p satisfies sigma n d, the closure of F p. Box 3: ACF p entails sigma n d, "
+       "for each prime p. Box 4: C satisfies sigma n d, characteristic 0. The arrows are labelled union, "
+       "completeness and compactness.")
 
 H_IN = 1.15
 
