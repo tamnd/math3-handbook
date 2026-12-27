@@ -4022,6 +4022,9 @@ symbols:
     concept: picard-iteration
     volume: N1
     local:
+      - scope: P5/08-fano-converse
+        meaning: 'the bound h(e) + e log(k - 1) of Fano for k letters, as \varphi_k(e)'
+        concept: fano-inequality
       - meaning: the partial function computed by the program with the number e
         scope: F5
       - meaning: the mollifier \varepsilon^{-n} \varphi(x / \varepsilon), as \varphi_\varepsilon
@@ -5945,6 +5948,9 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: P5/08-fano-converse
+        meaning: 'the chance that a code decodes the message m wrongly, as \lambda_m'
+        concept: channel-code
       - scope: A8/08-symmetric-group
         meaning: the i-th part of a partition lambda, as lambda_i
       - scope: C4/12-nonconvex
@@ -9172,6 +9178,8 @@ symbols:
     concept: index-of-map
     volume: A6
     local:
+      - scope: P5/08-fano-converse
+        meaning: 'the logarithm of W(y | x) / q^*(y) for an input x and an output y, as i(x; y)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the number of independent sets of a graph G, as i(G)'
       - scope: G8
@@ -10785,6 +10793,8 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P5/08-fano-converse
+        meaning: 'the largest variance of i(x; Y) over the inputs x of a channel'
       - scope: P7/02-decision-theory
         meaning: 'the smallest largest risk of all rules, the minimax value'
       - scope: P5/04-equipartition
@@ -14150,6 +14160,8 @@ symbols:
     meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
     volume: T2
     local:
+      - scope: P5/08-fano-converse
+        meaning: 'the output law of all best input laws of a channel'
       - scope: P5/06-universal-coding
         meaning: 'the law that chooses the count first, equal to the mean of all $p_\theta$'
       - scope: P5/07-channel-capacity
@@ -17336,6 +17348,11 @@ symbols:
   - latex: 'p_t'
     meaning: 'the input law in step t of the Blahut-Arimoto algorithm'
     concept: blahut-arimoto-algorithm
+    volume: P5
+  # P5 Information Theory, Chapter 8
+  - latex: 'D_m'
+    meaning: 'the set of the output words that a decoder turns into the message m'
+    concept: channel-code
     volume: P5
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'
