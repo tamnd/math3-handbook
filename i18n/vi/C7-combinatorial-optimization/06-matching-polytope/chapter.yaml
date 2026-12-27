@@ -1,0 +1,9 @@
+title: "Đa diện cặp ghép"
+budget: 37
+concepts: [perfect-matching-polytope, doubly-stochastic-matrix, birkhoff-von-neumann-theorem, matching-polytope, blossom-inequality, t-join-polyhedron, extended-formulation, extension-complexity]
+figures: [c7-mpol-opening, c7-mpol-birkhoff, c7-mpol-tight-cut, c7-mpol-two-copies, c7-mpol-triangle, c7-mpol-k6, c7-mpol-t-join, c7-mpol-odd-cut, c7-mpol-extension]
+sources: [birkhoff1946, cunninghammarsh1978, edmonds1965a, edmondsjohnson1973, fennergurjarthierauf2021, fiorini2015, grotschellovaszschrijver1981, kortevygen2018, lovaszplummer1986, martin1991, mathlib2026, mulmuley1987, openai2026matchpsd, padbergrao1982, pulleyblankedmonds1974, rothvoss2017, schrijver2003, svenssontarnawski2017, vonneumann1953, yannakakis1991]
+source: content/C7-combinatorial-optimization/06-matching-polytope/chapter.yaml
+source_hash: "dad53290"
+translator: agent
+reviewed_by: ""
