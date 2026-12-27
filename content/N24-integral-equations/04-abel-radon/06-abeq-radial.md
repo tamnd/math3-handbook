@@ -6,10 +6,10 @@ Look at a glowing gas in a long tube from the side. Each line of sight adds the 
 
 In a section of the tube we have a function $f$ on the plane and its integrals over lines. For an angle $\varphi$ let $\theta = (\cos \varphi, \sin \varphi)$ and $\theta^\perp = (-\sin \varphi, \cos \varphi)$. The line with the points $p\theta + t\theta^\perp$, $t \in \mathbb{R}$, is orthogonal to $\theta$ and has the distance $|p|$ from 0. We write
 $$ Rf(\varphi, p) = \int_{-\infty}^\infty f(p\theta + t\theta^\perp) \, dt $$ {#eq:abeq-line-integral}
-whenever the integral converges absolutely. This is the [[radon-transform|Radon transform]] of $f$. C6, Section 8.8 treats it for the reconstruction of pictures, with the same angle and with the letter $s$ for our $p$. We need nothing from there. The pairs $(\varphi, p)$ and $(\varphi + \pi, -p)$ belong to the same line, so
+whenever the integral converges absolutely. This is the Radon transform of $f$. C6, Section 8.8 treats it for the reconstruction of pictures, with the same angle and with the letter $s$ for our $p$. We need nothing from there. The pairs $(\varphi, p)$ and $(\varphi + \pi, -p)$ belong to the same line, so
 $$ Rf(\varphi + \pi, -p) = Rf(\varphi, p) . $$ {#eq:abeq-even}
 
-This section takes the case of the tube, where $f$ depends only on the distance from the axis. Then $Rf$ does not depend on $\varphi$. On the line at the distance $p \ge 0$ the point $t$ has the distance $r = \sqrt{p^2 + t^2}$ from 0. For $t > 0$ we have $dt = \frac{r \, dr}{\sqrt{r^2 - p^2}}$, and the two halves of the line give the same.
+This section takes the case of the tube, where $f$ depends only on the distance from the axis (@fig:abeq-radial). Then $Rf$ does not depend on $\varphi$. On the line at the distance $p \ge 0$ the point $t$ has the distance $r = \sqrt{p^2 + t^2}$ from 0. For $t > 0$ we have $dt = \frac{r \, dr}{\sqrt{r^2 - p^2}}$, and the two halves of the line give the same.
 
 ::: definition def:abeq-radial-transform (Line transform of a radial function) {lean="none: Mathlib has no Radon transform"}
 Let $f$ be a Borel function on $[0, \infty)$. The **line transform of a radial function** $f(|x|)$ is
@@ -50,7 +50,7 @@ The left side is continuous in $r$. For the right side put $p = \sqrt{r^2 + q^2}
 :::
 
 ::: pitfall pit:abeq-far-lines (The center needs all lines)
-A line at the distance $p$ does not meet the points with $|x| < p$. Still, by @eq:abeq-radial-inversion the value $f(r)$ depends on all $F(p)$ with $p \ge r$. The lines through the center alone do not give $f(0)$, because they also carry the sum of everything outside. The other lines tell how much to subtract.
+A line at the distance $p$ does not meet the points with $|x| < p$. Still, by @eq:abeq-radial-inversion the value $f(r)$ depends on all $F(p)$ with $p \ge r$. The lines through the center are not enough for $f(0)$, because they also carry the sum of everything outside. The other lines tell how much to subtract.
 :::
 
 The disc has $f = 1$ for $r < 1$ and $f = 0$ for $r > 1$, so $f$ is not in $C^1$. But the proof gives a result for it too. Let $f$ be a Borel function with $\int_0^b |f(r)| \, r \, dr < \infty$ and $f(r) = 0$ for $r \ge b$. Let $F$ be absolutely continuous on $[a, b]$ for each $a > 0$, with $F(b) = 0$. Then @eq:abeq-radial-inversion holds for almost every $r > 0$. Indeed, $u$ is in $L^1$ and solves Abel's equation, and $G$ is absolutely continuous on each interval $[0, b^2 - a^2]$ with $G(0) = 0$. So @cor:abeq-smooth-data applies there.

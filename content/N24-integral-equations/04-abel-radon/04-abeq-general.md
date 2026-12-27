@@ -11,7 +11,7 @@ $$ \int_0^t \frac{k(t, s)}{(t - s)^\alpha} \, u(s) \, ds = f(t) , \qquad 0 < t <
 
 The words "$\partial_1 k$ is continuous on $\Delta$" have the same meaning as in @sec:volt-first-kind. For $s < x$ let
 $$ L(x, s) = \int_s^x \frac{k(t, s)}{(x - t)^{1 - \alpha} (t - s)^\alpha} \, dt = \int_0^1 k \big( s + (x - s) \tau, s \big) \, (1 - \tau)^{\alpha - 1} \tau^{-\alpha} \, d\tau . $$ {#eq:abeq-second-kernel}
-The two forms are equal by the substitution $t = s + (x - s)\tau$. For $k = 1$ this is the constant $\frac{\pi}{\sin \pi\alpha}$ of @eq:abeq-reflection. In general it is a function of $x$ and $s$, but it is not singular any more.
+The two forms are equal by the substitution $t = s + (x - s)\tau$. For $k = 1$ this is the constant $\frac{\pi}{\sin \pi\alpha}$ of @eq:abeq-reflection. In general it is a function of $x$ and $s$, but it is not singular any more. @fig:abeq-triangle shows the two integrations.
 
 ::: figure fig:abeq-triangle {fig=n24-abeq-triangle width=0.62}
 The second integration. The left side of @eq:abeq-general at $t$ is an integral over a vertical segment. We multiply by $(x - t)^{\alpha - 1}$ and integrate over $t$ from 0 to $x$. For a fixed $s$ the point $t$ then runs from $s$ to $x$, along the horizontal segment.

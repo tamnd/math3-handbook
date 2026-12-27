@@ -2590,6 +2590,8 @@ symbols:
         meaning: the curve of the points of rank 1 of a map f between surfaces, as S(f)
       - scope: D7/12-hypergraph-containers
         meaning: 'the fingerprint of an independent set I, as S(I)'
+      - scope: N24/04-abel-radon
+        meaning: 'the length of a wire from the ground up to the height y, as S(y)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -14347,6 +14349,8 @@ symbols:
     local:
       - scope: N13/11-restriction
         meaning: the restriction of the Fourier transform of f to a surface
+      - scope: N24/04-abel-radon
+        meaning: 'the integral of f over the line with the points x with x \cdot \theta = p, \theta = (\cos \varphi, \sin \varphi), as Rf(\varphi, p)'
   - latex: '\theta^\perp'
     meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
     concept: radon-transform
@@ -18008,10 +18012,6 @@ symbols:
   # N24 Integral Equations, Chapter 4
   - latex: 'J^\beta'
     meaning: 'the integral of order \beta > 0 on (0, 1), with the kernel (t - s)^{\beta - 1}/\Gamma(\beta) for s < t'
-    volume: N24
-  - latex: 'S(.)'
-    meaning: the length of a wire from the ground up to the height y, as S(y)
-    concept: tautochrone
     volume: N24
   - latex: 'g_l(.)'
     meaning: 'the Fourier coefficient of Rf(\varphi, p) in the angle \varphi, as g_l(p), where f_l(r) is the one of f'

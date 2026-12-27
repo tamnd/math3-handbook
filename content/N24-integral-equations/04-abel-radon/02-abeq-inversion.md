@@ -39,7 +39,7 @@ The number on the right depends on neither $s$ nor $x$. Put $f = \Gamma(1 - \alp
 $$ g = \Gamma(\alpha) \Gamma(1 - \alpha) \, J^\alpha J^{1 - \alpha} u = \frac{\pi}{\sin \pi\alpha} \, J^1 u $$
 almost everywhere. The change of the order of the integrals, with absolute values, is a part of @lem:volt-weak-composition. The function $J^1 u$ is absolutely continuous, it is 0 at 0, and its derivative is $u$ almost everywhere (@thm:ldiff-ftc, for the real and the imaginary part). This is @eq:abeq-inversion, and it determines $u$.
 
-*Part 2.* If a solution exists, then part 1 gives $G = \frac{\pi}{\sin \pi\alpha} J^1 u$. Conversely, let $G$ be absolutely continuous with $G(0) = 0$ and $G = g$ almost everywhere. Then $u = \frac{\sin \pi\alpha}{\pi} G'$ is in $L^1(0, T)$. We must show that $u$ is really a solution. Let $f_1 = \Gamma(1 - \alpha) \, J^{1 - \alpha} u$ be the left side of @eq:abeq-abel for this $u$. Part 1 for $f_1$ in the place of $f$ gives
+*Part 2.* If a solution exists, then part 1 gives $G = \frac{\pi}{\sin \pi\alpha} J^1 u$. Conversely, let $G$ be absolutely continuous with $G(0) = 0$ and $G = g$ almost everywhere. Then $u = \frac{\sin \pi\alpha}{\pi} G'$ is in $L^1(0, T)$. We must show that this $u$ is a solution. Let $f_1 = \Gamma(1 - \alpha) \, J^{1 - \alpha} u$ be the left side of @eq:abeq-abel for this $u$. Part 1 for $f_1$ in the place of $f$ gives
 $$ \Gamma(\alpha) \, J^\alpha f_1 = \frac{\pi}{\sin \pi\alpha} \, J^1 u = J^1 G' = G = \Gamma(\alpha) \, J^\alpha f $$
 almost everywhere. So $J^\alpha (f_1 - f) = 0$. Apply $J^{1 - \alpha}$ to get $J^1 (f_1 - f) = 0$. The derivative of the zero function is 0, so $f_1 = f$ almost everywhere.
 :::

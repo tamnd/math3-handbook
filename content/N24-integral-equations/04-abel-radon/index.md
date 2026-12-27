@@ -8,7 +8,7 @@ A bead slides without friction along a bent wire. Give the time that it needs fr
 Three beads start at rest at different heights on an arc of a cycloid. The four pictures show them at the start and after $\frac13$, $\frac23$ and all of the time of descent. They reach the ground together.
 :::
 
-The same equation is behind a very different question. An X-ray measures the integral of a density over a line. How do we find the density from these integrals? If the density depends only on the distance from one point, this is Abel's equation again. Johann Radon reduced the general case to this one in 1917, and today scanners in hospitals compute pictures from such data.
+The same equation is behind another question. An X-ray measures the integral of a density over a line. How do we find the density from these integrals? If the density depends only on the distance from one point, this is Abel's equation again. Johann Radon reduced the general case to this one in 1917, and today scanners in hospitals compute pictures from such data.
 
 This chapter follows the equation from the wire to the scanner. First we solve it by a formula and see how much the solution loses in smoothness. For a general kernel we have no formula, but still a theorem on existence and uniqueness. Then we turn to functions on the plane. We prove Radon's formula, and we show that the lines that miss a disc determine the function outside the disc. The last section measures how errors in the data grow.
 

@@ -2,24 +2,23 @@
 title: A slide with a given time
 ---
 
-A bead slides without friction on a wire in a vertical plane. It starts at rest at the height $h$ and needs the time $T(h)$ to reach the ground. If we know the wire, we can compute $T$. Niels Henrik Abel asked the converse question in 1823: we know the time $T(h)$ for each height, and we look for the wire.
+A bead slides without friction on a wire in a vertical plane. It starts at rest at the height $h$ and needs the time $T(h)$ to reach the ground (@fig:abeq-slide). If we know the wire, we can compute $T$. Niels Henrik Abel asked the converse question in 1823: we know the time $T(h)$ for each height, and we look for the wire.
 
 ::: figure fig:abeq-slide {fig=n24-abeq-slide width=0.72}
 A bead on a wire. It started at rest at the height $h$ and is now at the height $y$. The thick part of the wire has the length $S(y)$.
 :::
 
-Let $S(y)$ be the length of the wire from the ground up to the height $y$, as in @fig:abeq-slide. We assume that the height always decreases on the way down. Between the heights $h$ and $y$ the bead loses the potential energy $mg(h - y)$, and this is its kinetic energy $\frac12 m v^2$. So its speed at the height $y$ is $v = \sqrt{2g(h - y)}$. A piece of the wire of length $dS = S'(y) \, dy$ takes the time $\frac{dS}{v}$. The sum of these times is
+Let $S(y)$ be the length of the wire from the ground up to the height $y$. We assume that the height always decreases on the way down. Between the heights $h$ and $y$ the bead loses the potential energy $mg(h - y)$, and this is its kinetic energy $\frac12 m v^2$. So its speed at the height $y$ is $v = \sqrt{2g(h - y)}$. A piece of the wire of length $dS = S'(y) \, dy$ takes the time $\frac{dS}{v}$. The sum of these times is
 $$ T(h) = \int_0^h \frac{S'(y)}{\sqrt{2g(h - y)}} \, dy . $$ {#eq:abeq-descent}
 Here $S'$ is the unknown function, and it stands only under the integral. This is a Volterra equation of the first kind (@sec:volt-first-kind). Its kernel is infinite on the diagonal $y = h$, because the bead starts with the speed 0.
 
 A length on the wire is at least the difference of the heights, so $S'(y) \ge 1$. For $S' = 1$ the bead falls straight down, and $T(h) = \sqrt{2h/g}$. No wire is faster than this.
 
-For a given wire the integral is easy to compute, if we first remove the root.
+For a given wire the integral is easy to compute, if we first remove the root. The substitution $y = h \sin^2 x$ in @eq:abeq-descent gives
+$$ T(h) = \sqrt{\frac{2h}{g}} \int_0^{\pi/2} S'(h \sin^2 x) \, \sin x \, dx . $$ {#eq:abeq-descent-sine}
 
 ::: algorithm alg:abeq-descent (The time of descent)
-Input: a function `ds` that returns $S'(y)$, the height $h$, the number $g$ and the number $n$ of steps. Output: an approximation of $T(h)$. The substitution $y = h \sin^2 x$ in @eq:abeq-descent gives
-$$ T(h) = \sqrt{\frac{2h}{g}} \int_0^{\pi/2} S'(h \sin^2 x) \, \sin x \, dx , $$ {#eq:abeq-descent-sine}
-and the program takes the middle point of each step. It is the function `DescentTime` of the package `examples/N24/abel`.
+Input: a function `ds` that returns $S'(y)$, the height $h$, the number $g$ and the number $n$ of steps. Output: an approximation of $T(h)$. The program takes the middle point of each step in @eq:abeq-descent-sine. It is the function `DescentTime` of the package `examples/N24/abel`.
 
 ```go file=examples/N24/abel/abel.go region=descent
 sum := 0.0

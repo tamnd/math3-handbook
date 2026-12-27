@@ -43,7 +43,7 @@ The disc has $r \ge 0.2$, so $f_1(0.1) = f_2(0.1) = 0$. But $g_1(0.1)$ and $g_2(
 Let $f$ be a continuous function on $\mathbb{R}^2$ with compact support, and let $a \ge 0$. If $Rf(\varphi, p) = 0$ for all $\varphi$ and all $p$ with $|p| > a$, then $f(x) = 0$ for all $x$ with $|x| > a$.
 :::
 
-This is the **support theorem for the Radon transform** in the plane. The lines with $|p| > a$ are the lines that miss the closed disc $|x| \le a$. For the open disc we also have the lines with $|p| = a$. This makes no difference, since $Rf$ is continuous.
+This is the **support theorem for the Radon transform** in the plane. The lines with $|p| > a$ are the lines that miss the closed disc $|x| \le a$ (@fig:abeq-hole). For the open disc we also have the lines with $|p| = a$. This makes no difference, since $Rf$ is continuous.
 
 ::: figure fig:abeq-hole {fig=n24-abeq-hole width=0.62}
 A disc and lines that miss it. The function $f$ is not 0 in the light region and unknown in the dark disc. The lines that miss the disc determine $f$ outside the disc.
@@ -90,7 +90,7 @@ If $|x|^k f(x)$ is bounded for every $k$, then the theorem holds again. This was
 
 The second warning concerns errors in the data. For a smooth $f$ with compact support the equation has the solution
 $$ f_l(r) = - \frac1\pi \int_r^\infty g_l'(p) \, T_{|l|} \Big( \frac pr \Big) \frac{dp}{\sqrt{p^2 - r^2}} , \qquad r > 0 , $$ {#eq:abeq-cormack-inverse}
-which Cormack published in 1963 [@cormack1963; @natterer2001]. It shows once more that $f_l(r)$ needs only the lines with $p \ge r$. We do not use it and do not prove it. But look at the polynomial: in @eq:abeq-cormack its argument $\frac pr$ is at most 1, and here it is at least 1. For $p = 2r$ we have $T_{10}(2) = 262087$ and $T_{20}(2) \approx 1.4 \cdot 10^{11}$. So an error in the outer data that turns fast with the angle becomes very large on the way in. The data around the hole determine the function there, but not in a stable way.
+which Cormack published in 1963 [@cormack1963; @natterer2001]. It shows once more that $f_l(r)$ needs only the lines with $p \ge r$. We do not use it and do not prove it. But look at the polynomial: in @eq:abeq-cormack its argument $\frac pr$ is at most 1, and here it is at least 1. For $p = 2r$ we have $T_{10}(2) = 262087$ and $T_{20}(2) \approx 1.4 \cdot 10^{11}$. So an error in the outer data that turns fast with the angle becomes huge on the way in. The data around the hole determine the function there, but not in a stable way.
 
 ::: check chk:abeq-support
 1. Let $f(x) = x_1 e^{-\pi |x|^2}$. Then $f_1(r) = \frac r2 e^{-\pi r^2}$ and $Rf(\varphi, p) = p \cos \varphi \, e^{-\pi p^2}$. Check @eq:abeq-cormack-inverse for $l = 1$ with the substitution $p^2 = r^2 + q^2$.
