@@ -5524,6 +5524,12 @@ Terms that the plan homes, by chapter:
 | 6 | pivotal category; spherical category | phạm trù pivotal; phạm trù cầu |
 | 6 | categorical trace; categorical dimension; Temperley-Lieb category | vết phạm trù; số chiều phạm trù; phạm trù Temperley-Lieb |
 | 6 | planar matching; normal word; block (of a word); dualizable (object, module) | cặp ghép phẳng, with cặp ghép as in C4; từ dạng chuẩn, as dạng chuẩn in Chapter 2, since chuẩn tắc is also canonical; khối; có đối ngẫu, and môđun có đối ngẫu for a dualizable module |
+| 6 | teleportation; quantum bit; shared pair | viễn tải lượng tử, no firm source, waits for a native reader (#2560); qubit; cặp hạt chung |
+| 6 | exact pairing (Mathlib); subfactor | ghép cặp chính xác (exact pairing); nhân tử con (subfactor), both no firm source, the English word stays in brackets (#2560) |
+| 6 | projective generator; generator (of a category, of an algebra) | vật sinh xạ ảnh; vật sinh for an object, phần tử sinh for an element |
+| 6 | closed loop, loop; circle (of a matching); nested | vòng khép kín, vòng; đường tròn; lồng nhau, lồng vào nhau |
+| 6 | converse relation; chain of subobjects; cyclic permutation | quan hệ ngược; xích các vật con, as xích in A2; hoán vị vòng quanh |
+| 6 | upper point, lower point; upper arc, lower arc; partner (of a point) | điểm trên, điểm dưới; cung trên, cung dưới; điểm được ghép với nó |
 | 7 | enriched category; enriched functor; enriched natural transformation | phạm trù làm giàu; hàm tử làm giàu; phép biến đổi tự nhiên làm giàu |
 | 7 | change of enrichment; Lawvere metric space | phép đổi phạm trù làm giàu; không gian mêtric Lawvere |
 | 7 | tensored category; cotensored category | phạm trù có tensor; phạm trù có đối tensor |
