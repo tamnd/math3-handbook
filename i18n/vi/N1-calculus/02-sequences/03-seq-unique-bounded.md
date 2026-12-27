@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất và tính bị chặn
 source: content/N1-calculus/02-sequences/03-seq-unique-bounded.md
-source_hash: "ad8cb8fe"
+source_hash: "7ade1809"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Hai giới hạn ứng viên $L = 1$ và $M = 2$ cùng các dải mở nửa b�
 Dãy $(a_n)$ là một **dãy bị chặn** nếu có một số $M$ sao cho $\lvert a_n \rvert \le M$ với mọi $n$. Dãy bị chặn trên nếu có $B$ sao cho $a_n \le B$ với mọi $n$, và bị chặn dưới nếu có $b$ sao cho $a_n \ge b$ với mọi $n$.
 :::
 
+::: lean def:bounded-sequence
+:::
+
 Vậy $(a_n)$ bị chặn đúng khi tập giá trị của nó là một tập bị chặn theo nghĩa của @def:reals-bounded. Các dãy $1/n$ và $(-1)^n$ bị chặn, với $M = 1$. Dãy $n^2$ bị chặn dưới bởi 0 nhưng không bị chặn trên.
 
 ::: proposition prop:convergent-bounded (Dãy hội tụ thì bị chặn)
@@ -45,6 +48,9 @@ $$ \lvert a_n \rvert = \lvert (a_n - L) + L \rvert \le \lvert a_n - L \rvert + \
 Chỉ còn lại hữu hạn số hạng $a_1, \dots, a_{N-1}$. Đặt
 $$ M = \max \bigl( \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \; 1 + \lvert L \rvert \bigr) . $$
 Khi đó $\lvert a_n \rvert \le M$ với mọi $n$.
+:::
+
+::: lean prop:convergent-bounded
 :::
 
 ::: example ex:seq-bound-numbers (Cận với số cụ thể)

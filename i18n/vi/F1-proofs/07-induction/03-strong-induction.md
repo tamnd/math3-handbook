@@ -1,7 +1,7 @@
 ---
 title: Quy nạp mạnh
 source: content/F1-proofs/07-induction/03-strong-induction.md
-source_hash: "ed7ff0f4"
+source_hash: "93edc2da"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Một số tự nhiên $p \geq 2$ là số nguyên tố nếu các ước của 
 
 ::: proposition prop:ind-prime-product (Tích các số nguyên tố)
 Mỗi số tự nhiên $n \geq 2$ là tích của một hoặc nhiều số nguyên tố.
+:::
+
+::: lean prop:ind-prime-product
 :::
 
 Vài ví dụ: $12 = 2 \cdot 2 \cdot 3$, $35 = 5 \cdot 7$, và $13 = 13$ là tích của một số nguyên tố.

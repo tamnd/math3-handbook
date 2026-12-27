@@ -1,7 +1,7 @@
 ---
 title: Trị riêng phức
 source: content/A1-linear-algebra/08-eigenvalues/06-complex-eigenvalues.md
-source_hash: "7349d820"
+source_hash: "0ead0427"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $A$ là ma trận thực cỡ $n \times n$. Nếu $A\mathbf{v} = \lambda\mat
 Lấy liên hợp hai vế của $A\mathbf{v} = \lambda\mathbf{v}$. Vế trái cho $\overline{A\mathbf{v}} = A\bar{\mathbf{v}}$ vì $A$ là ma trận thực. Vế phải cho $\bar{\lambda}\bar{\mathbf{v}}$. Ngoài ra $\bar{\mathbf{v}} \neq \mathbf{0}$.
 :::
 
+::: lean prop:eig-conjugate
+:::
+
 Theo @thm:fta-conjugate-roots, hai trị riêng trong mỗi cặp cũng có cùng bội đại số. Một ma trận thực $3 \times 3$ hoặc có ba trị riêng thực, hoặc có một trị riêng thực và một cặp liên hợp. Trong cả hai trường hợp, nó có ít nhất một trị riêng thực, nên có một vectơ riêng thực. Một ánh xạ thực của không gian luôn có một trục mà nó giữ nguyên, và một phép quay của không gian quay quanh một trục như vậy.
 
 ## Phép quay và phép co giãn
@@ -67,6 +70,9 @@ $$ A\mathbf{x} + iA\mathbf{y} = (a - bi)(\mathbf{x} + i\mathbf{y}) = (a\mathbf{x
 Vì $A\mathbf{x}$ và $A\mathbf{y}$ là vectơ thực nên $A\mathbf{x} = a\mathbf{x} + b\mathbf{y}$ và $A\mathbf{y} = -b\mathbf{x} + a\mathbf{y}$. Các cột của $PC$ là $a\mathbf{x} + b\mathbf{y}$ và $-b\mathbf{x} + a\mathbf{y}$, nên $AP = PC$.
 
 Còn phải chứng minh $\mathbf{x}$ và $\mathbf{y}$ độc lập. Giả sử ngược lại. Khi đó cả hai là bội của cùng một vectơ thực $\mathbf{u} \neq \mathbf{0}$, chẳng hạn $\mathbf{x} = s\mathbf{u}$ và $\mathbf{y} = t\mathbf{u}$, và $\mathbf{v} = (s + it)\mathbf{u}$ với $s + it \neq 0$. Chia $A\mathbf{v} = \lambda\mathbf{v}$ cho $s + it$, ta được $A\mathbf{u} = \lambda\mathbf{u}$. Vế trái là vectơ thực. Phần ảo của vế phải là $-b\mathbf{u} \neq \mathbf{0}$. Đây là một mâu thuẫn, nên $P$ khả nghịch và $A = PCP^{-1}$.
+:::
+
+::: lean prop:eig-real-form
 :::
 
 ::: example ex:eig-real-form (Một đường xoắn ốc)

@@ -18,6 +18,9 @@ In particular the order of $H$ and the index of $H$ both divide the order of $G$
 By @prop:cos-cosets-partition the left cosets of $H$ partition $G$, and there are $[G : H]$ of them. By @prop:cos-coset-size each has $|H|$ elements. Adding the sizes of the parts gives $|G| = [G : H] \cdot |H|$.
 :::
 
+::: lean thm:cos-lagrange
+:::
+
 So a group of order 12 has no subgroup of order 5, 7, 8, 9, 10 or 11. In $D_4$ the subgroups of @fig:cos-opening have orders 1, 2, 4 and 8, all divisors of 8. The theorem does not say that a subgroup of each divisor exists; @sec:cos-converse shows that it may not.
 
 ## Orders of elements
@@ -28,6 +31,9 @@ Let $G$ be a finite group and $g \in G$. Then $\operatorname{ord}(g)$ divides $|
 
 ::: proof
 By @prop:cos-cyclic-order the subgroup $\langle g \rangle$ has $\operatorname{ord}(g)$ elements, and by @thm:cos-lagrange this number divides $|G|$. Write $|G| = m \operatorname{ord}(g)$. Then $g^{|G|} = (g^{\operatorname{ord}(g)})^m = e$.
+:::
+
+::: lean cor:cos-order-divides
 :::
 
 ::: example ex:cos-orders-s4 (Orders in $S_4$)
@@ -42,6 +48,9 @@ A group $G$ of prime order $p$ is cyclic, and each element other than $e$ genera
 Let $g \neq e$. The order of $\langle g \rangle$ divides $p$ and is not 1, so it is $p$, and $\langle g \rangle = G$. A cyclic group of order $p$ is isomorphic to $\mathbb{Z}/p$ by @sec:cos-cyclic.
 :::
 
+::: lean cor:cos-prime-order
+:::
+
 So there is one group of order 2, one of order 3, one of order 5 and one of order 7, up to isomorphism. With the two groups of order 4 and the two of order 6 found by Cayley (@exr:grp-cayley-1854), this lists the groups of order less than 8. Chapter 12 goes on to order 15.
 
 ## Fermat and Euler
@@ -54,6 +63,9 @@ If $\gcd(a, n) = 1$, then $a^{\varphi(n)} \equiv 1 \pmod{n}$. In particular, if 
 
 ::: proof
 The class of $a$ lies in $U(n)$, a group of order $\varphi(n)$. By @cor:cos-order-divides its power $\varphi(n)$ is the identity class $1$. For a prime $p$, $\varphi(p) = p - 1$, which gives Fermat's little theorem (@thm:fermat-little).
+:::
+
+::: lean cor:cos-euler
 :::
 
 F1 proved these theorems by multiplying out a product of all units in two ways. The group proof hides that computation inside the partition into cosets. The order of $a$ modulo $n$, the least $k \ge 1$ with $a^k \equiv 1$, divides $\varphi(n)$. For example $2$ has order $10$ modulo $11$, a divisor of $\varphi(11) = 10$, and $3$ has order $5$, since $3^5 = 243 = 22 \cdot 11 + 1$.

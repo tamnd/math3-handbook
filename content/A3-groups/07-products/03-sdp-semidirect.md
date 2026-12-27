@@ -12,6 +12,9 @@ Since $N$ is normal, $h_1 n_2 h_1^{-1}$ lies in $N$. So the product is known onc
 Let $N$ be a normal subgroup of a group $G$. A **complement** of $N$ is a subgroup $H$ of $G$ with $N \cap H = \{e\}$ and $NH = G$.
 :::
 
+::: lean def:sdp-complement
+:::
+
 If $H$ is a complement of $N$, then every element of $G$ is a product $nh$ with $n \in N$ and $h \in H$ in exactly one way. If $n_1 h_1 = n_2 h_2$, then $n_2^{-1} n_1 = h_2 h_1^{-1}$ lies in $N \cap H = \{e\}$. The map $G/N \to H$ that sends the coset $nhN = hN$ to $h$ is well defined, and it is an isomorphism. So a complement is a copy of $G/N$ inside $G$.
 
 For each $h \in H$, conjugation by $h$ (@def:hom-conjugation) maps $N$ to $N$, since $N$ is normal. Its restriction
@@ -25,6 +28,9 @@ Now we start from two groups and a homomorphism, and build the group.
 ::: definition def:sdp-semidirect (Semidirect product)
 Let $N$ and $H$ be groups, and let $\varphi \colon H \to \operatorname{Aut}(N)$, $h \mapsto \varphi_h$, be a homomorphism. The **semidirect product** $N \rtimes_\varphi H$ is the set $N \times H$ with the product
 $$ (n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), \ h_1 h_2) . $$ {#eq:sdp-semidirect}
+:::
+
+::: lean def:sdp-semidirect
 :::
 
 If every $\varphi_h$ is the identity, then @eq:sdp-semidirect is the product of @def:sdp-direct-product, and $N \rtimes_\varphi H = N \times H$. The symbol $\rtimes$ joins $\times$ to the triangle of $N \trianglelefteq G$, and the point of the triangle is on the side of the normal factor $N$. When $\varphi$ is clear from the context, we write $N \rtimes H$.
@@ -49,6 +55,9 @@ $$ (e, h)(n, e) = (\varphi_h(n), h) = (\varphi_h(n), e)(e, h) , $$
 which is the third claim.
 :::
 
+::: lean thm:sdp-semidirect-group
+:::
+
 The construction undoes the analysis of the first part of the section.
 
 ::: theorem thm:sdp-internal-semidirect (Groups with a complement)
@@ -57,6 +66,9 @@ Let $N$ be a normal subgroup of $G$ with a complement $H$, and let $\varphi_h(n)
 
 ::: proof
 The map is a bijection, by the unique factorization $g = nh$. It is a homomorphism by @eq:sdp-move: the product $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ maps to $n_1 h_1 n_2 h_1^{-1} h_1 h_2 = (n_1 h_1)(n_2 h_2)$.
+:::
+
+::: lean thm:sdp-internal-semidirect
 :::
 
 So a group with a normal subgroup $N$ and a complement $H$ is known up to isomorphism from $N$, $H$ and the action of $H$ on $N$. The direct product is the case where every $\varphi_h$ is the identity, that is, where $H$ is normal too (@exr:sdp-projection).

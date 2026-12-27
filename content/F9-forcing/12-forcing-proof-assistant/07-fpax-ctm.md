@@ -58,5 +58,5 @@ The three say almost the same. In Isabelle $F$ is a set of sets, and "finite" is
 ::: check chk:fpax-ctm
 1. The forcing theorem does not need the instances for order types and for $\alpha \mapsto \aleph_\alpha$. Where does the proof for $\neg$CH need them?
 2. Why is there no table like this for the project of Section 12.6?
-3. In which of the two roads does the sentence "$\omega_2$ of $M$" occur, and what is there in its place in the other one?
+3. In which of the two roads does the phrase "$\omega_2$ of $M$" occur, and what is there in its place in the other one?
 :::

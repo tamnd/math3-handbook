@@ -38,8 +38,8 @@ ALT = ("A table of eight rows with three columns: the construction, a small pict
        "functions. The neutral class gives 1 and the atom gives x. The sum, a choice of an A box or a B box, gives "
        "A(x) + B(x). The product, an A box beside a B box, gives A(x) B(x). The sequence, a row of B boxes, gives "
        "1/(1 - B(x)). The multiset, boxes with repeats in a bag, gives the product of (1 - x^n) to the power -b_n. "
-       "The set, different boxes in a bag, gives the product of (1 + x^n) to the power b_n. The cycle, boxes "
-       "around a circle, gives the sum of phi(k)/k times log 1/(1 - B(x^k)).")
+       "The set, different boxes in a bag, gives the product of (1 + x^n) to the power b_n. The cycle, a row of "
+       "boxes with an arrow under it that joins its two ends, gives the sum of phi(k)/k times log 1/(1 - B(x^k)).")
 
 H = 0.86
 BOX = 0.42

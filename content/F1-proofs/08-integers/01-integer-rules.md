@@ -16,6 +16,9 @@ The **integers** are the numbers $\dots, -3, -2, -1, 0, 1, 2, 3, \dots$, and $\m
 5. Negatives: there is an integer $-a$ with $a + (-a) = 0$.
 :::
 
+::: lean def:integers
+:::
+
 The letter $\mathbb{Z}$ comes from the German word "Zahlen", numbers. We write $a - b$ for $a + (-b)$. The natural numbers $0, 1, 2, \dots$ are the integers that are not negative, so $\mathbb{N} \subseteq \mathbb{Z}$.
 
 These five rules are not special to the integers. The rational numbers and the real numbers obey them too. So the rules cannot prove a fact that is true for the integers but false for the rationals, such as "there is no number between 0 and 1". For that we need the rules of order, below. First we see that the five rules already prove facts that you used without proof.
@@ -55,6 +58,9 @@ The positive integers are the natural numbers $1, 2, 3, \dots$. They obey these 
 We write $a < b$ when $b - a$ is positive, and $a \leq b$ when $a < b$ or $a = b$.
 :::
 
+::: lean def:int-order
+:::
+
 Rule 8 is the well-ordering principle of Chapter 7. The rationals obey rules 6 and 7, with the positive rationals in place of the positive integers, but not rule 8: the set of the positive rationals has no least element (@fig:least-element). Rules 1 to 8 together describe the integers, and we use no other facts about them. Chapter 11 builds the integers from the natural numbers and proves the rules. All the rules of inequalities that you know follow from 6 and 7. Here are the ones we need, with two of the proofs.
 
 ::: proposition prop:int-order-rules (Rules of inequalities)
@@ -72,6 +78,9 @@ We prove parts 3 and 5. The others have proofs of the same kind, and @exr:int-or
 
 3. The numbers $b - a$ and $c$ are positive, so by rule 6 their product $(b - a) c = bc - ac$ is positive. That is, $ac < bc$.
 5. By rule 7, either $a$ is positive or $-a$ is positive. In the first case $a^2 = a \cdot a$ is positive by rule 6. In the second case $a^2 = (-a)(-a)$ by @prop:int-arith-rules, and this is positive by rule 6.
+:::
+
+::: lean prop:int-order-rules
 :::
 
 Part 4 is the rule that you must turn the inequality round when you multiply by a negative number: $2 < 3$, but $(-1) \cdot 2 > (-1) \cdot 3$, that is, $-2 > -3$.
@@ -92,6 +101,9 @@ Let $a$ and $b$ be integers.
 ::: proof
 1. We prove the contrapositive. Suppose $a \neq 0$ and $b \neq 0$. Then $\lvert a \rvert$ and $\lvert b \rvert$ are positive, so $\lvert ab \rvert = \lvert a \rvert \lvert b \rvert$ is positive by rule 6. Since $\lvert 0 \rvert = 0$ is not positive, $ab \neq 0$.
 2. From $ab = ac$ we get $a(b - c) = ab - ac = 0$. Since $a \neq 0$, part 1 gives $b - c = 0$, that is, $b = c$.
+:::
+
+::: lean prop:int-no-zero-divisors
 :::
 
 Part 2 is the rule of cancellation. It is what lets you solve $3x = 12$ by "dividing by 3", although the integers have no division in general. Without the hypothesis $a \neq 0$ it fails: $0 \cdot 2 = 0 \cdot 5$, but $2 \neq 5$.

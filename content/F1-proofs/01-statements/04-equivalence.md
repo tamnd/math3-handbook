@@ -17,6 +17,9 @@ The fourth and the last column agree in every row. So whatever $p$ and $q$ say, 
 Two formulas $A$ and $B$ are **logically equivalent** when they have the same truth value in each row of the truth table of all the letters that occur in them. We then write $A \equiv B$.
 :::
 
+::: lean def:logical-equivalence
+:::
+
 The sign $\equiv$ is not a connective. $A \Leftrightarrow B$ is a formula, which is true in some rows and maybe false in others; $A \equiv B$ is a claim about the two formulas, which says that $A \Leftrightarrow B$ is true in every row. A logical equivalence is the logic version of an identity in algebra such as $(a + b)^2 = a^2 + 2ab + b^2$, which holds for all numbers $a$ and $b$.
 
 ::: proposition prop:de-morgan-logic (De Morgan's laws)
@@ -78,6 +81,9 @@ For the distributive laws (part 4), the first law has this table, with eight row
 The fifth and the last column agree. The second law has a table of the same size, which @exr:stmt-second-distributive asks you to write.
 :::
 
+::: lean prop:stmt-laws
+:::
+
 The distributive laws look like the law $a(b + c) = ab + ac$ of numbers, with $\wedge$ for the product and $\vee$ for the sum. But logic has two of them, while numbers have only one: $a + bc = (a + b)(a + c)$ is false for most numbers.
 
 Two rules let us use the laws inside larger formulas. Both hold because a law is true in every row, whatever the truth values of its letters are.
@@ -107,6 +113,9 @@ Let $p$ and $q$ be statements. Then $p \Rightarrow q \equiv \neg p \vee q$.
 The third and the last column agree in every row.
 :::
 
+::: lean prop:implication-as-or
+:::
+
 The proposition says what the promise of @sec:if-then claims: "it does not rain, or I take my umbrella". From it and the laws we get the negation of an implication. We write the steps as a chain, with the reason for each step on the right. The first step uses @prop:implication-as-or.
 
 ::: example ex:stmt-negate-implication (The negation of an implication)
@@ -124,6 +133,9 @@ Let $p$ and $q$ be statements. Then $p \Rightarrow q \equiv \neg q \Rightarrow \
 We prove it by a chain of laws, which @fig:stmt-equivalence-chain draws. Here "implication as an or" names @prop:implication-as-or:
 $$ \begin{aligned} p \Rightarrow q &\equiv \neg p \vee q && \text{implication as an or} \\ &\equiv q \vee \neg p && \text{commutative law} \\ &\equiv \neg\neg q \vee \neg p && \text{double negation} \\ &\equiv \neg q \Rightarrow \neg p && \text{implication as an or.} \end{aligned} $$
 The last step uses @prop:implication-as-or from right to left, with $\neg q$ in place of $p$ and $\neg p$ in place of $q$ (@rem:stmt-substitution).
+:::
+
+::: lean prop:contrapositive
 :::
 
 ::: figure fig:stmt-equivalence-chain {fig=f1-equivalence-chain width=1}
@@ -145,6 +157,9 @@ Let $p$ and $q$ be statements. Then $p \Leftrightarrow q \equiv (p \Rightarrow q
 | F | F | T | T | T | T |
 
 The last two columns agree in every row.
+:::
+
+::: lean prop:stmt-iff-two-implications
 :::
 
 This is how we prove a statement "$p$ if and only if $q$" in Chapter 3: we prove $p \Rightarrow q$, and then we prove $q \Rightarrow p$.

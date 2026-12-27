@@ -17,6 +17,9 @@ $$ \sum_{x \in X} \varepsilon(x) = \sum_{x \in X, \ \varphi(x) = x} \varepsilon(
 Let $x$ be an element with $\varphi(x) \ne x$, and let $y = \varphi(x)$. Then $\varphi(y) = x \ne y$, so $y$ is not a fixed point either, and $\varphi$ maps the set $\{x, y\}$ to itself. So the elements that are not fixed points fall into disjoint pairs $\{x, \varphi(x)\}$ of two different elements. The two elements of a pair have opposite signs, so each pair adds 0 to the sum. Only the fixed points remain.
 :::
 
+::: lean lem:bij-involution
+:::
+
 In practice the involution changes one small feature of an object, and the sign records the parity of a size. The work is to choose the feature so that the change is always possible, except on a small set of objects that we can count.
 
 ::: example ex:bij-partial-alternating (Partial alternating sums)

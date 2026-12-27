@@ -22,10 +22,10 @@ for x, p in P.items():
     left += p
 assert [r[-1] for r in ROWS] == ["001", "1000", "1011", "11011", "11110"]
 
-ALT = ("A staircase from 0 to 1 with five steps, one for each of the letters a to e. The steps go up at the heights 0, 0.4, "
-       "0.6, 0.8 and 0.9, and the last one ends at 1. A dot marks the middle of each step, at 0.2, 0.5, 0.7, 0.85 and "
-       "0.95. A thick bar on each step is the interval of its code word, and the word 001, 1000, 1011, 11011 or 11110 "
-       "stands at its right.")
+ALT = ("A staircase from 0 to 1 with five steps, one for each of the letters a to e. The steps go up at the heights "
+       "0, 0.4, 0.6, 0.8 and 0.9, and the last one ends at 1. A hollow dot marks the middle of each step, at 0.2, "
+       "0.5, 0.7, 0.85 and 0.95. A thick bar on each step is the interval of its code word, and the word 001, 1000, "
+       "1011, 11011 or 11110 stands at its right.")
 
 
 @figure("p5-srcd-elias", size=(0.9 * FULL, 2.9), aspect="auto", alt=ALT)

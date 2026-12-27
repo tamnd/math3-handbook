@@ -1,7 +1,7 @@
 ---
 title: Tích có hướng
 source: content/A1-linear-algebra/01-vectors/06-cross-product.md
-source_hash: "60281e73"
+source_hash: "3f6a817b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Trong @ex:plane-three-points, ta cần một vectơ trực giao với cả $\mat
 ::: definition def:cross-product (Tích có hướng)
 Cho $\mathbf{u} = (u_1, u_2, u_3)$ và $\mathbf{v} = (v_1, v_2, v_3)$ là các vectơ trong $\mathbb{R}^3$. **Tích có hướng** của chúng là vectơ
 $$ \mathbf{u} \times \mathbf{v} = (u_2 v_3 - u_3 v_2,\; u_3 v_1 - u_1 v_3,\; u_1 v_2 - u_2 v_1) . $$
+:::
+
+::: lean def:cross-product
 :::
 
 Có một cách để nhớ công thức. Thành phần thứ 1 dùng các vị trí 2 và 3, thành phần thứ 2 dùng 3 và 1, thành phần thứ 3 dùng 1 và 2, theo thứ tự vòng quanh $1 \to 2 \to 3 \to 1$. Với hai vectơ ở đầu mục,
@@ -37,6 +40,9 @@ Cho $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ là các vectơ trong $\mathbb{R}^3
 
 ::: proof
 Với quy tắc 1, đổi chỗ $\mathbf{u}$ và $\mathbf{v}$ trong định nghĩa: thành phần thứ 1 trở thành $v_2 u_3 - v_3 u_2 = -(u_2 v_3 - u_3 v_2)$, và hai thành phần còn lại cũng đổi dấu theo cách đó. Với $\mathbf{v} = \mathbf{u}$, ta được $\mathbf{u} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{u})$, nên $\mathbf{u} \times \mathbf{u} = \mathbf{0}$. Quy tắc 2 và 3 đúng vì mỗi thành phần của $\mathbf{u} \times \mathbf{v}$ là một tổng các tích $\pm u_i v_j$, và một biểu thức như vậy tuyến tính theo $\mathbf{u}$: chẳng hạn $(u_2 + v_2) w_3 - (u_3 + v_3) w_2 = (u_2 w_3 - u_3 w_2) + (v_2 w_3 - v_3 w_2)$.
+:::
+
+::: lean prop:cross-rules
 :::
 
 ## Tính trực giao và diện tích
@@ -89,6 +95,9 @@ và $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) = \mathbf{v} \cdot (\mathbf
 Theo định nghĩa,
 $$ \mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) = u_1 (v_2 w_3 - v_3 w_2) + u_2 (v_3 w_1 - v_1 w_3) + u_3 (v_1 w_2 - v_2 w_1) , $$
 đây chính là công thức sáu số hạng. Đổi tên các vectơ theo thứ tự vòng quanh $\mathbf{u} \to \mathbf{v} \to \mathbf{w} \to \mathbf{u}$: ba số hạng mang dấu cộng chuyển thành nhau, ba số hạng mang dấu trừ cũng vậy. Vậy công thức, và cùng với nó là giá trị, không thay đổi.
+:::
+
+::: lean prop:triple-product
 :::
 
 Số $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ là **tích hỗn tạp** của $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$. Công thức sáu số hạng là [[determinant>|định thức]] của bảng số 3 hàng 3 cột có các hàng là $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$. Chương 7 định nghĩa định thức với mọi cỡ và chứng minh lại điều này trong bối cảnh đó.

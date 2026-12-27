@@ -26,6 +26,9 @@ $$ |X^{\mathbb{Z}/p}| \equiv |X| = |G|^{p - 1} \equiv 0 \pmod p , $$
 since $p$ divides $|G|$ and $p - 1 \geq 1$. A tuple is fixed by the turn exactly when $a_1 = a_2 = \dots = a_p$, so the fixed points are the tuples $(a, \dots, a)$ with $a^p = e$. The tuple $(e, \dots, e)$ is one of them. Since their number is a multiple of $p$, there are at least $p - 1 \geq 1$ others, and each gives an element $a \neq e$ with $a^p = e$. Its order divides $p$ and is not 1, so it is $p$.
 :::
 
+::: lean thm:act-cauchy
+:::
+
 ::: example ex:act-cauchy-s3 (The count in S3)
 Let $G = S_3$, of order 6.
 
@@ -44,6 +47,9 @@ A finite group $G$ is a $p$-group exactly when the order of every element is a p
 
 ::: proof
 If $|G| = p^k$, then the order of every element divides $p^k$ by @cor:cos-order-divides, so it is a power of $p$. Conversely, if a prime $q \neq p$ divided $|G|$, then by @thm:act-cauchy there would be an element of order $q$, which is not a power of $p$.
+:::
+
+::: lean cor:act-p-group-orders
 :::
 
 Cauchy's theorem gives cyclic subgroups of order $p$. Chapter 5 goes much further. When $p^k$ is the largest power of $p$ that divides $|G|$, the Sylow theorems give subgroups of order $p^k$. They count these subgroups with the same tool, fixed points of a $p$-group modulo $p$.

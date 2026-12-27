@@ -1,7 +1,7 @@
 ---
 title: Dãy con và định lý Bolzano-Weierstrass
 source: content/N1-calculus/03-completeness/03-cpl-subsequences.md
-source_hash: "8f904b26"
+source_hash: "b334b9b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Dãy $a_n = (-1)^n (1 + 1/n)$ phân kỳ, nhưng nó gồm hai phần hội tụ
 
 ::: definition def:subsequence (Dãy con)
 Cho dãy $(a_n)$ và một dãy tăng ngặt các số nguyên dương $n_1 < n_2 < n_3 < \dots$. Dãy $(b_k)$ với $b_k = a_{n_k}$ là một **dãy con** của $(a_n)$.
+:::
+
+::: lean def:subsequence
 :::
 
 Chỉ số của dãy con là $k$, không phải $n$. Số hạng $b_k$ là số hạng thứ $k$ mà ta giữ lại, còn $n_k$ cho biết nó nằm ở vị trí nào trong dãy ban đầu. Với các số hạng chẵn ở trên, $n_k = 2k$ và $b_k = a_{2k} = 1 + 1/(2k)$. Vì các $n_k$ là các số nguyên dương phân biệt xếp theo thứ tự tăng, quy nạp cho
@@ -48,6 +51,9 @@ Một dãy bị chặn không nhất thiết hội tụ. Định lý sau nói r�
 Mọi dãy số thực bị chặn đều có một dãy con hội tụ.
 :::
 
+::: lean thm:bolzano-weierstrass
+:::
+
 Chứng minh thứ nhất chia đôi một khoảng nhiều lần, rồi áp dụng tính chất khoảng lồng nhau (@prop:reals-nested-intervals) của Chương 1. @fig:cpl-bisection-bw vẽ các bước cho một dãy cụ thể.
 
 ::: proof
@@ -76,6 +82,9 @@ Chứng minh thứ hai tìm một dãy con đơn điệu rồi áp dụng @thm:m
 Số hạng $a_m$ là một **đỉnh** của $(a_n)$ nếu $a_m \ge a_n$ với mọi $n > m$.
 :::
 
+::: lean def:cpl-peak
+:::
+
 Hãy hình dung các số hạng như những tòa tháp xếp thành hàng, và một người đứng trên tháp $m$ nhìn sang phải. Số hạng đó là một đỉnh nếu không có tòa tháp nào phía sau cao hơn. @fig:cpl-peak-points vẽ một dãy có vô số đỉnh và một dãy không có đỉnh nào.
 
 ::: figure fig:cpl-peak-points {fig=n1-peak-points width=1}
@@ -90,6 +99,9 @@ Mọi dãy số thực đều có một dãy con đơn điệu.
 Trước hết, giả sử $(a_n)$ có vô số đỉnh, tại các chỉ số $m_1 < m_2 < \dots$. Mỗi $a_{m_k}$ là một đỉnh và $m_{k+1} > m_k$, nên $a_{m_k} \ge a_{m_{k+1}}$. Các đỉnh lập thành một dãy con giảm.
 
 Tiếp theo, giả sử chỉ có hữu hạn đỉnh. Gọi $n_1$ là một chỉ số nằm sau đỉnh cuối cùng, hoặc $n_1 = 1$ nếu không có đỉnh nào. Số hạng $a_{n_1}$ không phải là đỉnh, nên có $n_2 > n_1$ với $a_{n_2} > a_{n_1}$. Số hạng $a_{n_2}$ cũng không phải là đỉnh, nên có $n_3 > n_2$ với $a_{n_3} > a_{n_2}$. Theo quy nạp, ta được một dãy con tăng ngặt.
+:::
+
+::: lean prop:cpl-monotone-subsequence
 :::
 
 Nếu $(a_n)$ bị chặn thì dãy con đơn điệu của @prop:cpl-monotone-subsequence bị chặn, nên hội tụ theo @thm:monotone-convergence. Đây là chứng minh thứ hai của @thm:bolzano-weierstrass. Chứng minh thứ nhất dùng tính chất khoảng lồng nhau, chứng minh thứ hai dùng định lý hội tụ đơn điệu, và cả hai điều này đều dựa vào tính đầy đủ.

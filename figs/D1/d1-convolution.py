@@ -15,10 +15,9 @@ c = [sum(a[i] * b[n - i] for i in range(n + 1)) for n in range(N)]
 assert c == [(n + 1) * (n + 2) // 2 for n in range(N)]
 
 S = 0.42
-ALT = ("A square grid of six by six cells. Column i and row j meet in a cell labelled a i b j. The cells with i plus j "
-       "equal to 4 lie on a diagonal from the top left to the bottom right and are shaded. The cells below "
-       "the diagonal i plus j equal to 5 are tinted. To the right, c 0 to c 5 are written as sums along the "
-       "diagonals.")
+ALT = ("A square grid of six by six cells. Column i and row j meet in a cell labelled a i b j. The cells with i plus "
+       "j equal to 4 lie on a diagonal from the top left to the bottom right and are shaded. The other cells with i "
+       "plus j at most 5 are tinted. To the right, c 0 to c 5 are written as sums along the diagonals.")
 
 
 @figure("d1-convolution", size=(WIDE, 2.6), alt=ALT)

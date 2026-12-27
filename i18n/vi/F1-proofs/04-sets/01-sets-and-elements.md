@@ -1,7 +1,7 @@
 ---
 title: Tập hợp và phần tử
 source: content/F1-proofs/04-sets/01-sets-and-elements.md
-source_hash: "365b82b9"
+source_hash: "219d7709"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Có những tính chất không đúng với đối tượng nào cả. Không c
 
 ::: definition def:sets-empty (Tập rỗng)
 **Tập rỗng** $\varnothing$ là tập hợp không có phần tử nào: $x \notin \varnothing$ với mỗi đối tượng $x$.
+:::
+
+::: lean def:sets-empty
 :::
 
 Ta nói “tập rỗng” như nói về một tập hợp xác định, vì chỉ có một tập rỗng. Mục tiếp theo chứng minh điều này. Vậy $\{x \in \mathbb{R} \mid x^2 = -1\} = \varnothing$ và $\{n \in \mathbb{N} \mid n < 0\} = \varnothing$, và $\lvert \varnothing \rvert = 0$.

@@ -9,6 +9,9 @@ Let $\mathbf{u} = (u_1, u_2, u_3)$ and $\mathbf{v} = (v_1, v_2, v_3)$ be vectors
 $$ \mathbf{u} \times \mathbf{v} = (u_2 v_3 - u_3 v_2,\; u_3 v_1 - u_1 v_3,\; u_1 v_2 - u_2 v_1) . $$
 :::
 
+::: lean def:cross-product
+:::
+
 Here is a way to remember the formula. Entry 1 uses the places 2 and 3, entry 2 uses 3 and 1, and entry 3 uses 1 and 2, in the cyclic order $1 \to 2 \to 3 \to 1$. For the vectors of the opening,
 $$ (-3, 2, 0) \times (-3, 0, 1) = (2 \cdot 1 - 0 \cdot 0,\; 0 \cdot (-3) - (-3) \cdot 1,\; (-3) \cdot 0 - 2 \cdot (-3)) = (2, 3, 6) , $$
 the normal vector of @ex:plane-three-points. For the standard unit vectors, $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{e}_3$, $\mathbf{e}_2 \times \mathbf{e}_3 = \mathbf{e}_1$ and $\mathbf{e}_3 \times \mathbf{e}_1 = \mathbf{e}_2$.
@@ -33,6 +36,9 @@ Let $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$ be vectors in $\mathbb{R}^3$ and le
 
 ::: proof
 For rule 1, swap $\mathbf{u}$ and $\mathbf{v}$ in the definition: entry 1 becomes $v_2 u_3 - v_3 u_2 = -(u_2 v_3 - u_3 v_2)$, and the other two entries change sign in the same way. With $\mathbf{v} = \mathbf{u}$ this gives $\mathbf{u} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{u})$, so $\mathbf{u} \times \mathbf{u} = \mathbf{0}$. Rules 2 and 3 hold because each entry of $\mathbf{u} \times \mathbf{v}$ is a sum of products $\pm u_i v_j$, and such an expression is linear in $\mathbf{u}$: for example $(u_2 + v_2) w_3 - (u_3 + v_3) w_2 = (u_2 w_3 - u_3 w_2) + (v_2 w_3 - v_3 w_2)$.
+:::
+
+::: lean prop:cross-rules
 :::
 
 ## Orthogonality and area
@@ -85,6 +91,9 @@ and $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) = \mathbf{v} \cdot (\mathbf
 By the definition,
 $$ \mathbf{u} \cdot (\mathbf{v} \times \mathbf{w}) = u_1 (v_2 w_3 - v_3 w_2) + u_2 (v_3 w_1 - v_1 w_3) + u_3 (v_1 w_2 - v_2 w_1) , $$
 which is the six-term formula. Rename the vectors in the cyclic order $\mathbf{u} \to \mathbf{v} \to \mathbf{w} \to \mathbf{u}$: the three terms with a plus sign go to each other, and so do the three terms with a minus sign. So the formula, and with it the number, does not change.
+:::
+
+::: lean prop:triple-product
 :::
 
 The number $\mathbf{u} \cdot (\mathbf{v} \times \mathbf{w})$ is the **triple product** of $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$. The six-term formula is the [[determinant>|determinant]] of the 3 by 3 array with rows $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w}$. Chapter 7 defines determinants of each size and proves this again in that setting.

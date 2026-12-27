@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel viết theo lối cộng
 source: content/A3-groups/08-abelian-groups/01-fab-additive.md
-source_hash: "f1baca9c"
+source_hash: "e44742d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tập ở vế phải chứa mỗi $g_i$, và nó đóng với phép cộng và 
 
 ::: definition def:fab-finitely-generated (Nhóm abel hữu hạn sinh)
 Một nhóm abel $G$ là **hữu hạn sinh** khi có hữu hạn phần tử $g_1, \dots, g_n$ của $G$ với $G = \langle g_1, \dots, g_n \rangle$. Khi đó các phần tử $g_i$ là các *phần tử sinh* của $G$.
+:::
+
+::: lean def:fab-finitely-generated
 :::
 
 ::: example ex:fab-fg (Nhóm hữu hạn sinh)
@@ -56,6 +59,9 @@ $$ T(G) = \{ g \in G : ng = 0 \text{ for some integer } n \geq 1 \} $$
 các phần tử xoắn. Nhóm $G$ là *không xoắn* khi $T(G) = \{0\}$.
 :::
 
+::: lean def:fab-torsion
+:::
+
 Tập $T(G)$ là một nhóm con. Nó chứa $0$. Nếu $mg = 0$ và $nh = 0$ với $m, n \geq 1$, thì
 $$ mn(g - h) = n(mg) - m(nh) = 0 , $$
 nên $g - h \in T(G)$. Bước này dùng quy tắc $n(g + h) = ng + nh$, nên nó cần $G$ abel. Trong một nhóm không abel, hai phần tử có cấp hữu hạn có thể có tích cấp vô hạn. Các ánh xạ $s(x) = -x$ và $t(x) = 1 - x$ từ $\mathbb{R}$ vào chính nó có cấp 2, nhưng $t s (x) = 1 + x$ là một phép tịnh tiến có cấp vô hạn.
@@ -73,6 +79,9 @@ Với mọi nhóm abel $G$, nhóm thương $G / T(G)$ là không xoắn.
 
 ::: proof
 Cho $g + T(G)$ có cấp hữu hạn $n$ trong $G / T(G)$. Khi đó $ng \in T(G)$, nên $m(ng) = 0$ với một $m \geq 1$ nào đó. Vậy $(mn) g = 0$, và $g \in T(G)$. Do đó $g + T(G)$ là phần tử đơn vị của nhóm thương.
+:::
+
+::: lean prop:fab-torsion-quotient
 :::
 
 Định lý cấu trúc ở @sec:fab-structure chứng tỏ rằng một nhóm abel hữu hạn sinh là tích của nhóm con xoắn của nó, một nhóm hữu hạn, và một nhóm $\mathbb{Z}^s$. Nhóm con xoắn là phần ta có thể đếm, và $\mathbb{Z}^s$ là phần ta có thể vẽ.

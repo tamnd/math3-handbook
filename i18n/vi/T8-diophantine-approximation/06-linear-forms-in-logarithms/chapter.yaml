@@ -2,8 +2,8 @@ title: "Lý thuyết Baker về các dạng tuyến tính của các lôgarit"
 budget: 33
 concepts: [linear-form-in-logarithms, baker-theorem-logarithms, absolute-weil-height, logarithmic-weil-height, mahler-measure, northcott-theorem, lehmer-problem, baker-wustholz-theorem, matveev-theorem, baker-davenport-reduction]
 figures: [t8-dbak-powers, t8-dbak-small-values, t8-dbak-places, t8-dbak-mahler, t8-dbak-northcott, t8-dbak-extrapolation, t8-dbak-circles, t8-dbak-reduction, t8-dbak-pipeline]
-sources: [catalan1844, lehmer1933, northcott1949, heegner1952, baker1966, baker1967, baker1967b, stark1967, baker1968, bakerdavenport1969, smyth1971, baker1975b, shoreytijdeman1976, tijdeman1976, baker1990, bakerwustholz1993, laurentmignottenesterenko1995, dujellapetho1998, luca2000, matveev2000, mihailescu2004, bombierigubler2006, bugeaudmignottesiksek2006, bakerwustholz2007, yu2007, bugeaud2018, masser2021, mathlib2026]
+sources: [catalan1844, lehmer1933, northcott1949, heegner1952, baker1966, baker1967, baker1967b, stark1967, baker1968, bakerdavenport1969, smyth1971, baker1975b, shoreytijdeman1976, tijdeman1976, baker1990, bakerwustholz1993, laurentmignottenesterenko1995, dujellapetho1998, luca2000, matveev2000, mihailescu2004, bombierigubler2006, bugeaudmignottesiksek2006, bakerwustholz2007, yu2007, bugeaud2018, masser2021, mathlib2026, openai2026db]
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/chapter.yaml
-source_hash: "35b39c0d"
+source_hash: "5f977d6e"
 translator: agent
 reviewed_by: ""

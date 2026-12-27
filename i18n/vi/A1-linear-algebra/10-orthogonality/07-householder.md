@@ -1,7 +1,7 @@
 ---
 title: Phép phản xạ Householder
 source: content/A1-linear-algebra/10-orthogonality/07-householder.md
-source_hash: "282db2d6"
+source_hash: "990ff523"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Gram-Schmidt dựng $Q$ từng cột một từ các cột của $A$, và $R$ xu
 ::: definition def:householder-reflection (Phép phản xạ Householder)
 Cho $\mathbf{v}$ là một vectơ khác không của $\mathbb{R}^m$. **Phép phản xạ Householder** với pháp tuyến $\mathbf{v}$ là ma trận cỡ $m \times m$
 $$ H = I - \frac{2\,\mathbf{v}\mathbf{v}^{\mathsf T}}{\mathbf{v}^{\mathsf T}\mathbf{v}} . $$ {#eq:orth-householder}
+:::
+
+::: lean def:householder-reflection
 :::
 
 Theo @eq:orth-line-matrix, ma trận $\mathbf{v}\mathbf{v}^{\mathsf T}/\mathbf{v}^{\mathsf T}\mathbf{v}$ là phép chiếu lên đường thẳng của $\mathbf{v}$. Vậy $H\mathbf{x}$ bằng $\mathbf{x}$ trừ đi hai lần thành phần của nó theo $\mathbf{v}$: phần nằm trong mặt phẳng $\mathbf{v}^{\perp}$ được giữ nguyên, còn phần theo $\mathbf{v}$ bị lật ngược. Đây là phép đối xứng qua tấm gương $\mathbf{v}^{\perp}$, như @ex:orth-symmetric-reflection đã thấy với một vectơ $\mathbf{v}$ cụ thể trong $\mathbb{R}^3$. Chỉ hướng của $\mathbf{v}$ là quan trọng: $c\mathbf{v}$ cho cùng một $H$ với mọi $c \neq 0$.
@@ -38,6 +41,9 @@ Cho $\mathbf{x} \neq \mathbf{y}$ là các vectơ của $\mathbb{R}^m$ với $\lV
 Vì $\lVert \mathbf{x} \rVert^2 = \lVert \mathbf{y} \rVert^2$,
 $$ \mathbf{v}^{\mathsf T}\mathbf{v} = \lVert \mathbf{x} \rVert^2 - 2\,\mathbf{x}^{\mathsf T}\mathbf{y} + \lVert \mathbf{y} \rVert^2 = 2(\lVert \mathbf{x} \rVert^2 - \mathbf{y}^{\mathsf T}\mathbf{x}) = 2\,\mathbf{v}^{\mathsf T}\mathbf{x} . $$
 Vậy $H\mathbf{x} = \mathbf{x} - \mathbf{v}\,(2\mathbf{v}^{\mathsf T}\mathbf{x})/(\mathbf{v}^{\mathsf T}\mathbf{v}) = \mathbf{x} - \mathbf{v} = \mathbf{y}$.
+:::
+
+::: lean prop:orth-householder-target
 :::
 
 Để khử một cột bên dưới phần tử đầu tiên của nó, lấy $\mathbf{y} = \alpha\mathbf{e}_1$ với $\alpha = \pm\lVert \mathbf{x} \rVert$. Cả hai dấu đều dùng được.

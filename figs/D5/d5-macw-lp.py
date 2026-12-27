@@ -54,10 +54,12 @@ SEC = {**SECOND, 0.0: 1.0, 0.5: 0.0}
 LOW = min(SEC[d] - elias(d) for d in XX)
 assert abs(LOW + 0.071) < 5e-4 and abs(max(first(d) - elias(d) for d in FINE) - 0.030) < 5e-4
 
-ALT = ("Two plots over the relative distance from 0 to 0.5. Left: curves from (0, 1) to 0, from the top at 0.4 Hamming, "
-       "the straight line of Plotkin, Elias-Bassalygo, the second bound, and the Gilbert-Varshamov curve below all. Right: the "
-       "difference to the Elias-Bassalygo bound. The first bound rises to 0.030, is above 0 up to 0.15 and then below 0. The second bound "
-       "is never above 0, and it joins the first at 0.273. Both have the lowest value -0.071 near 0.37 and go back to 0 at 0.5.")
+ALT = ("Two plots over the relative distance from 0 to 0.5. Left: falling curves from (0, 1), from the top at 0.4 "
+       "Hamming, the straight line of Plotkin, Elias-Bassalygo, the second bound, and the Gilbert-Varshamov curve "
+       "below all. The Hamming curve ends at 0.19 and the others end at 0. Right: the difference to the "
+       "Elias-Bassalygo bound. The first bound rises to 0.030, is above 0 up to 0.15 and then below 0. The second "
+       "bound is never above 0, and it joins the first at 0.273. Both have the lowest value -0.071 near 0.37 and go "
+       "back to 0 at 0.5.")
 
 
 @figure("d5-macw-lp", size=(FULL, 2.7), aspect="auto", panels=2, share=False, alt=ALT)

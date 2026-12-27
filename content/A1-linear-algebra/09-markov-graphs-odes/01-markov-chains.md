@@ -14,6 +14,9 @@ The entries of each column of the matrix in @eq:mk-city are at least 0 and add u
 A [probability vector]{.idx} is a vector in $\mathbb{R}^n$ whose entries are at least 0 and add up to 1. A **stochastic matrix**, or Markov matrix, is an $n \times n$ matrix $P$ whose columns are probability vectors: $p_{ij} \ge 0$ for all $i, j$, and $p_{1j} + \dots + p_{nj} = 1$ for each $j$.
 :::
 
+::: lean def:stochastic-matrix
+:::
+
 Think of $n$ states, numbered $1, \dots, n$: places, kinds of weather, pages of the web. The entry $p_{ij}$ is the probability of a move from state $j$ to state $i$ in one step. A **Markov chain** is the sequence of probability vectors $\mathbf{x}_0, \mathbf{x}_1, \mathbf{x}_2, \dots$ with
 $$ \mathbf{x}_{k+1} = P\mathbf{x}_k , \qquad \text{so that} \qquad \mathbf{x}_k = P^k\mathbf{x}_0 . $$ {#eq:mk-chain}
 Entry $i$ of $\mathbf{x}_k$ is the probability that the process is in state $i$ after $k$ steps. It is also the share of a large population in state $i$, when each member moves on its own with the probabilities of $P$.
@@ -53,10 +56,16 @@ $$ |\lambda|\,|v_i| = \Bigl| \sum_j p_{ij}v_j \Bigr| \le \sum_j p_{ij}|v_j| . $$
 Add these inequalities over $i$. The column sums $\sum_i p_{ij}$ are 1, so the right side adds up to $\sum_j |v_j|$, and $|\lambda| \sum_i |v_i| \le \sum_j |v_j|$. The sum $\sum_j |v_j|$ is positive, so $|\lambda| \le 1$.
 :::
 
+::: lean thm:stochastic-eigenvalue
+:::
+
 The proof of the first part finds the eigenvalue 1 without its eigenvector. The eigenvector of $P^{\mathsf T}$ is easy: $P^{\mathsf T}\mathbf{1} = \mathbf{1}$. The eigenvector of $P$ itself is the interesting one.
 
 ::: definition def:steady-state (Steady state)
 A **steady state** of a stochastic matrix $P$ is a probability vector $\mathbf{q}$ with $P\mathbf{q} = \mathbf{q}$.
+:::
+
+::: lean def:steady-state
 :::
 
 A steady state is an eigenvector for the eigenvalue 1, scaled so that its entries add up to 1. If the chain starts at $\mathbf{q}$, it stays there. To find $\mathbf{q}$, solve $(P - I)\mathbf{q} = \mathbf{0}$, and divide the solution by the sum of its entries. This works when the solution has entries of one sign, and the theorem of Perron below says when that happens. Each stochastic matrix has at least one steady state, but the proof needs more than this chapter has, and volume A2 gives it.
@@ -89,6 +98,9 @@ Both chains have zeros that never go away: no power of either matrix has all its
 A stochastic matrix $P$ is regular if some power $P^m$ has all its entries positive. Its Markov chain is then a **regular chain**.
 :::
 
+::: lean def:regular-chain
+:::
+
 In a regular chain, each state can reach each state in exactly $m$ steps with a positive probability. The weather chain is regular with $m = 1$. The chain of $\begin{bmatrix} 0.5 & 1 \\ 0.5 & 0 \end{bmatrix}$ is regular with $m = 2$, since its square $\begin{bmatrix} 0.75 & 0.5 \\ 0.25 & 0.5 \end{bmatrix}$ is positive.
 
 ::: theorem thm:perron-positive (Theorem of Perron for stochastic matrices)
@@ -97,6 +109,9 @@ Let $P$ be a stochastic matrix whose entries are all positive. Then:
 1. $P$ has exactly one steady state $\mathbf{q}$, and all the entries of $\mathbf{q}$ are positive;
 2. each eigenvalue $\lambda \ne 1$ of $P$ has $|\lambda| < 1$, and the eigenvalue 1 has algebraic multiplicity 1;
 3. for each probability vector $\mathbf{x}$, the vectors $P^k\mathbf{x}$ converge to $\mathbf{q}$ as $k \to \infty$.
+:::
+
+::: lean thm:perron-positive
 :::
 
 Oskar Perron proved a stronger theorem for each matrix with positive entries [@perron1907]. We state the theorem here and use it, and volume A2 proves it, in its chapter on nonnegative matrices. It also holds for a regular chain: apply it to $P^m$, which has positive entries. We can prove part 3 for a diagonalizable $P$ from part 2, as in @ex:mk-city. Write $\mathbf{x} = c_1\mathbf{q} + c_2\mathbf{v}_2 + \dots + c_n\mathbf{v}_n$ in a basis of eigenvectors. Then

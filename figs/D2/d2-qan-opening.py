@@ -45,9 +45,9 @@ for u in WORDS:
     assert len(above(u)) == inv(u)
 assert [inv(u) for u in WORDS] == [0, 1, 2, 2, 3, 4]
 
-ALT = ("Six 2 by 2 grids in a row. In each a path of four unit steps goes from the bottom left corner to the top right "
-       "corner, and the cells above the path are shaded. The words under the grids are 0011, 0101, 0110, 1001, 1010 "
-       "and 1100, with 0, 1, 2, 2, 3 and 4 shaded cells.")
+ALT = ("Six 2 by 2 grids in a row. In each a path of four unit steps goes from the bottom left corner to the top "
+       "right corner, and the cells above the path are shaded. The words under the grids are 0011, 0101, 1001, 0110, "
+       "1010 and 1100, with 0, 1, 2, 2, 3 and 4 shaded cells.")
 
 
 @figure("d2-qan-opening", size=(FULL, 1.25), alt=ALT)

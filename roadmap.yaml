@@ -346,7 +346,7 @@ volumes:
     budget: 510
     prerequisites: [F2, G1]
     msc: ["03E"]
-    status: writing
+    status: released
   - code: F10
     title: Topos Theory
     slug: topos-theory
@@ -388,7 +388,7 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 425
+    budget: 451
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing
@@ -1022,7 +1022,7 @@ volumes:
     budget: 400
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
-    status: planned
+    status: writing
   - code: N25
     title: Differential and Difference Equations in the Complex Domain
     slug: differential-difference-equations-complex-domain

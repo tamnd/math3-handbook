@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.81pt" height="183.4pt" viewBox="0 0 371.81 183.4">
 <!-- figure g3-geo-clairaut from figs/G3/g3-geo-clairaut.py, function clairaut; fig:geo-clairaut -->
-<metadata id="m3-figure">{"name": "g3-geo-clairaut", "source": "figs/G3/g3-geo-clairaut.py", "function": "clairaut", "labels": ["fig:geo-clairaut"], "sha256": "5f963c931096f48df36523cdb7cb0c3a54ca26103f082b02762800107d2f0c51"}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-clairaut", "source": "figs/G3/g3-geo-clairaut.py", "function": "clairaut", "labels": ["fig:geo-clairaut"], "sha256": "e6f2ac0efdcfa6bbdec8db3e081df87e20427865188908fb1c24dc67a2ebf440", "alt": "(a) A vase-like surface, narrow below the middle and widest above it, with a curve winding from bottom to top; at a dot on it, an arrow along the parallel marks theta. (b) Against s: r waves between about 0.65 and 1.35, cos theta between about 0.33 and 0.65, and r cos theta is flat near 0.44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

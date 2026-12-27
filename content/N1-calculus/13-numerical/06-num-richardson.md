@@ -46,6 +46,9 @@ Column $j = 1$ is Simpson's rule, and column $j$ removes the term $c_j h^{2j}$.
 7. return the table $R$
 :::
 
+::: lean alg:romberg
+:::
+
 Line 4 uses the values of $T_{2^{k-1}}$ again, so each row costs only the new values of $f$ at the midpoints.
 
 ```go file=examples/N1/quadrature/quadrature.go region=romberg

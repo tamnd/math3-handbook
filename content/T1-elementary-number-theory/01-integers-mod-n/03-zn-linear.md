@@ -8,6 +8,9 @@ A unit $a$ can be divided by, so $ax \equiv b \pmod n$ has the one solution $x \
 Let $n \geq 2$ and let $a$ and $b$ be integers. A **linear congruence** is a congruence $ax \equiv b \pmod n$ in the unknown $x$. Its solutions modulo $n$ are the classes $x$ of $\mathbb{Z}/n\mathbb{Z}$ with $ax = b$.
 :::
 
+::: lean def:zn-linear-congruence
+:::
+
 Look at $6x \equiv 4 \pmod{10}$. Multiplication by 6 sends $0, 1, \dots, 9$ to $0, 6, 2, 8, 4, 0, 6, 2, 8, 4$. The values are the even classes, each taken twice, and @fig:zn-linear shows the two arrows that end at 4. So the congruence has the two solutions 4 and 9, while $6x \equiv 5 \pmod{10}$ has none.
 
 ::: figure fig:zn-linear {fig=t1-zn-linear width=0.5}

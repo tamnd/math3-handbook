@@ -10,6 +10,9 @@ A spring stretches when you hang weights on it. You hang 0, 1, 2 and 3 units of 
 Let $(t_1, y_1), \dots, (t_m, y_m)$ be points of the plane, not all with the same $t_i$. The **regression line** of the points is the line $y = \hat c + \hat d\,t$ for which $(\hat c, \hat d)$ is the least squares solution of the system $c + d\,t_i = y_i$ for $i = 1, \dots, m$.
 :::
 
+::: lean def:regression-line
+:::
+
 The matrix of the system has the columns $\mathbf{1} = (1, \dots, 1)$ and $\mathbf{t} = (t_1, \dots, t_m)$. They are independent because not all $t_i$ are equal, so by @thm:least-squares-unique the regression line is unique. Its slope and intercept have a short formula in terms of the means $\bar t = (t_1 + \dots + t_m)/m$ and $\bar y = (y_1 + \dots + y_m)/m$.
 
 ::: proposition prop:regression-line (Formulas for the regression line)
@@ -57,6 +60,9 @@ If at least $d + 1$ of the numbers $t_1, \dots, t_m$ are different, the $m \time
 
 ::: proof
 Let $A\mathbf{c} = \mathbf{0}$. Then the polynomial $c_0 + c_1 t + \dots + c_d t^d$ has the value 0 at each $t_i$, so it has at least $d + 1$ different roots. A nonzero polynomial of degree at most $d$ has at most $d$ roots, so all $c_j$ are 0. Thus $N(A) = \{\mathbf{0}\}$, and @thm:least-squares-unique gives the rest.
+:::
+
+::: lean prop:lsq-vandermonde
 :::
 
 ::: algorithm alg:polyfit (Polynomial fit)

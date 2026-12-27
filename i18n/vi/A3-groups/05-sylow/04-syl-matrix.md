@@ -1,7 +1,7 @@
 ---
 title: Nhóm con Sylow của các nhóm ma trận
 source: content/A3-groups/05-sylow/04-syl-matrix.md
-source_hash: "e972c47c"
+source_hash: "0f8548cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ |\mathrm{GL}_n(\mathbb{F}_p)| = (p^n - 1)(p^n - p)(p^n - p^2) \cdots (p^n - p
 Một ma trận khả nghịch khi và chỉ khi $n$ cột của nó độc lập tuyến tính. Ta đếm số cách chọn chúng lần lượt từng cột. Giả sử $i$ cột đầu $\mathbf{v}_1, \dots, \mathbf{v}_i$ độc lập. Khi đó các tổ hợp $c_1 \mathbf{v}_1 + \dots + c_i \mathbf{v}_i$ khác nhau với các bộ hệ số khác nhau, nên bao tuyến tính của chúng có đúng $p^i$ vectơ. Các cột $\mathbf{v}_1, \dots, \mathbf{v}_{i+1}$ độc lập khi và chỉ khi $\mathbf{v}_{i+1}$ nằm ngoài bao tuyến tính này. Vậy có $p^n - p^i$ cách chọn cột $i + 1$, với mỗi $i$ từ 0 tới $n - 1$.
 :::
 
+::: lean prop:syl-gl-order
+:::
+
 Chẳng hạn $|\mathrm{GL}_2(\mathbb{F}_2)| = 3 \cdot 2 = 6$, như ở Chương 1, và
 $$ |\mathrm{GL}_2(\mathbb{F}_3)| = 8 \cdot 6 = 48, \qquad |\mathrm{GL}_3(\mathbb{F}_2)| = 7 \cdot 6 \cdot 4 = 168, \qquad |\mathrm{GL}_2(\mathbb{F}_5)| = 24 \cdot 20 = 480 . $$
 
@@ -30,6 +33,9 @@ $$ p^{0 + 1 + \dots + (n - 1)} = p^{n(n-1)/2} . $$
 
 ::: definition def:syl-unitriangular (Ma trận tam giác đơn vị)
 Một ma trận $n \times n$ là tam giác đơn vị trên khi các phần tử phía dưới đường chéo của nó bằng 0 và các phần tử trên đường chéo bằng 1. **Nhóm tam giác đơn vị** $U_n(\mathbb{F})$ là tập các ma trận tam giác đơn vị trên cỡ $n \times n$ trên một trường $\mathbb{F}$, với phép nhân ma trận.
+:::
+
+::: lean def:syl-unitriangular
 :::
 
 ::: proposition prop:syl-unitriangular (Một nhóm con Sylow của $\mathrm{GL}_n$)

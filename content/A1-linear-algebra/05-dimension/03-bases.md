@@ -14,6 +14,9 @@ The order of the vectors does not matter for the definition, but we keep a basis
 The **standard basis** of $\mathbb{R}^n$ is the list $\mathbf{e}_1, \dots, \mathbf{e}_n$, where $\mathbf{e}_i$ has the entry 1 at place $i$ and 0 at the other places.
 :::
 
+::: lean def:standard-basis
+:::
+
 The vectors $\mathbf{e}_i$ are the columns of the identity matrix $I_n$. The combination $x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n$ is the vector $(x_1, \dots, x_n)$, so it is $\mathbf{0}$ only when all the $x_i$ are 0, and each vector of $\mathbb{R}^n$ is such a combination. So the list is a basis. The same holds over any field $\mathbb{F}$, for $\mathbb{F}^n$.
 
 ::: example ex:bases (Bases of the spaces of Chapter 4)
@@ -35,12 +38,18 @@ The list $\mathbf{v}_1, \dots, \mathbf{v}_n$ is a basis of $V$ exactly when each
 Let the list be a basis. Each $\mathbf{x}$ is a combination, since the list spans $V$. If $\mathbf{x} = \sum c_i\mathbf{v}_i = \sum d_i\mathbf{v}_i$, then subtraction gives $\sum (c_i - d_i)\mathbf{v}_i = \mathbf{0}$, and independence gives $c_i = d_i$ for each $i$. Conversely, if each $\mathbf{x}$ is a combination in exactly one way, then the list spans $V$. For $\mathbf{x} = \mathbf{0}$ the one way is the trivial combination, so the list is independent.
 :::
 
+::: lean prop:unique-combination
+:::
+
 ## Spaces with a finite basis
 
 Not every vector space has a finite spanning list. The space $\mathcal{P}$ of all polynomials has none: the third part of @ex:exchange-uses showed that no $n$ polynomials span $\mathcal{P}$. The spaces with a finite spanning list have a name.
 
 ::: definition def:finite-dimensional (Finite-dimensional space)
 A vector space $V$ is **finite-dimensional** when some finite list of vectors spans $V$. Otherwise $V$ is infinite-dimensional.
+:::
+
+::: lean def:finite-dimensional
 :::
 
 The spaces $\mathbb{R}^n$, $\mathcal{P}_n$ and $\mathbb{R}^{m \times n}$ are finite-dimensional. The spaces $\mathcal{P}$ and $\mathcal{F}(\mathbb{R})$ are infinite-dimensional. For $\mathcal{F}(\mathbb{R})$, suppose that $n$ functions span it. The $n + 1$ monomials $1, x, \dots, x^n$ are independent functions in their span, and this contradicts the exchange lemma. This book works almost always in finite-dimensional spaces. The next theorem gives each of them a basis, in two ways.
@@ -56,6 +65,9 @@ Let $V$ be a finite-dimensional vector space.
 For part 1, let $\mathbf{w}_1, \dots, \mathbf{w}_n$ span $V$. Go through the list in order. Keep $\mathbf{w}_j$ when it is not in the span of the vectors kept before it, and drop it when it is. At each step the kept vectors are independent, by @prop:add-vector. A dropped vector is a combination of kept vectors, so by @eq:span-extra the kept vectors span the same space as all the vectors seen so far. At the end the kept vectors are independent and span $V$.
 
 For part 2, let $\mathbf{u}_1, \dots, \mathbf{u}_m$ be independent, and let $\mathbf{w}_1, \dots, \mathbf{w}_n$ span $V$. The list $\mathbf{u}_1, \dots, \mathbf{u}_m, \mathbf{w}_1, \dots, \mathbf{w}_n$ spans $V$. Apply the method of part 1 to it. No $\mathbf{u}_j$ is in the span of $\mathbf{u}_1, \dots, \mathbf{u}_{j-1}$, by @prop:independence-criterion, so all the $\mathbf{u}_j$ are kept. The result is a basis that starts with $\mathbf{u}_1, \dots, \mathbf{u}_m$.
+:::
+
+::: lean thm:basis-exists
 :::
 
 The exchange lemma bounds the independent lists: when $n$ vectors span $V$, each independent list in $V$ has at most $n$ vectors. It follows that each subspace of a finite-dimensional space is finite-dimensional. To see this, extend an independent list in the subspace $W$ by one vector of $W$ outside its span, while there is one. By @prop:add-vector the list stays independent, and by the exchange lemma this stops after at most $n$ steps, with a list that spans $W$.

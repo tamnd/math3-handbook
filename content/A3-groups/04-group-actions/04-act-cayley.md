@@ -18,6 +18,9 @@ Every group $G$ is isomorphic to a subgroup of the symmetric group $S_G$. If $G$
 Let $G$ act on itself by left multiplication. By @prop:act-action-hom this gives a homomorphism $\lambda : G \to S_G$ with $\lambda(g)(x) = gx$. Its kernel is the set of $g$ with $gx = x$ for all $x$; taking $x = e$ gives $g = e$. So $\lambda$ is one to one (@prop:hom-injective-kernel), and $G$ is isomorphic to its image, a subgroup of $S_G$. If $|G| = n$, number the elements of $G$ from 1 to $n$; this identifies $S_G$ with $S_n$.
 :::
 
+::: lean thm:act-cayley
+:::
+
 ::: example ex:act-cayley-examples (Groups as permutation groups)
 1. Number the elements of $\mathbb{Z}/4$ as $0 \mapsto 1$, $1 \mapsto 2$, $2 \mapsto 3$, $3 \mapsto 4$. Adding 1 is the permutation $(1\ 2\ 3\ 4)$, so $\mathbb{Z}/4$ is the subgroup $\langle (1\ 2\ 3\ 4) \rangle$ of $S_4$.
 2. Number the elements $e, a, b, c$ of the Klein four-group $V_4$ (@def:grp-klein-four) from 1 to 4. Then $a$ acts as $(1\ 2)(3\ 4)$, $b$ as $(1\ 3)(2\ 4)$ and $c$ as $(1\ 4)(2\ 3)$. These three with $e$ form the normal subgroup $V$ of $S_4$ of @ex:hom-s4-mod-v.
@@ -40,10 +43,16 @@ a normal subgroup of $G$ that lies in $H$, and $[G : K]$ divides $n!$.
 The kernel of an action is the intersection of the stabilizers, and the stabilizer of $aH$ is $aHa^{-1}$. Taking $a = e$ shows $K \subseteq H$. The kernel of a homomorphism is normal (@prop:hom-kernel-normal). By the first isomorphism theorem, $G/K$ is isomorphic to a subgroup of $S_n$, so $[G : K]$ divides $|S_n| = n!$ by Lagrange's theorem.
 :::
 
+::: lean prop:act-coset-action
+:::
+
 For $n = 2$ this gives $[G : K] \leq 2 = [G : H]$, so $K = H$ and $H$ is normal, as @prop:hom-index-two says. The same argument works for the smallest prime that divides the order of the group.
 
 ::: corollary cor:act-smallest-prime-index (Index the smallest prime)
 Let $G$ be a finite group and $p$ the smallest prime that divides $|G|$. Every subgroup of index $p$ in $G$ is normal.
+:::
+
+::: lean cor:act-smallest-prime-index
 :::
 
 The proof is @exr:act-smallest-prime-proof: compare the primes that divide $[H : K]$ with the primes that divide $(p - 1)!$. The condition on $p$ is needed. In $S_4$ the subgroup $D_4$ of the symmetries of a square has index 3, but it is not normal. $S_4$ has three such subgroups, one for each way to pair the four corners into two diagonals. Here 2 is the smallest prime that divides 24, not 3.

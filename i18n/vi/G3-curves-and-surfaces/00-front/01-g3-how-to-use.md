@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G3-curves-and-surfaces/00-front/01-g3-how-to-use.md
-source_hash: "48873a81"
+source_hash: "23bbcb99"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách này không có khung nào chứa mã Lean. Một phần đại số của nó cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. Cuốn F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib chưa có độ cong của một mặt, nên phần lớn các định lý của cuốn sách này chưa có chứng minh hình thức.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Một số định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách, và mỗi chương có một bài tập bằng Lean. Cuốn F1, Chương 12 dạy cách đọc Lean. Thư viện Lean Mathlib chưa có độ cong của một mặt, nên phần lớn các định lý của cuốn sách này chưa có chứng minh hình thức.
 
 ## Cách đọc
 

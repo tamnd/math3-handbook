@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.42pt" height="172.52pt" viewBox="0 0 301.42 172.52">
 <!-- figure p7-dcsn-players from figs/P7/p7-dcsn-players.py, function players; fig:dcsn-players -->
-<metadata id="m3-figure">{"name": "p7-dcsn-players", "source": "figs/P7/p7-dcsn-players.py", "function": "players", "labels": ["fig:dcsn-players"], "sha256": "0877df2118c3841ef724be6a804cc537c267681fae5ae19b42792422c228cfbe", "alt": "Three horizontal rows of points over the numbers 0.15 to 0.4. In the top row the points spread from 0.156 to 0.4. In the middle row they are close together around 0.265. In the bottom row they spread from 0.2 to 0.346. Lines join the three points of each player. Two of the 18 broken lines are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "p7-dcsn-players", "source": "figs/P7/p7-dcsn-players.py", "function": "players", "labels": ["fig:dcsn-players"], "sha256": "0877df2118c3841ef724be6a804cc537c267681fae5ae19b42792422c228cfbe", "alt": "Ba hàng điểm nằm ngang trên các số từ 0.15 đến 0.4. Ở hàng trên, các điểm trải từ 0.156 đến 0.4. Ở hàng giữa, chúng nằm sát nhau quanh 0.265. Ở hàng dưới, chúng trải từ 0.2 đến 0.346. Các đoạn thẳng nối ba điểm của mỗi cầu thủ. Hai trong 18 đường gấp khúc là nét đứt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

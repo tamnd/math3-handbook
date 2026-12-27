@@ -1,7 +1,7 @@
 ---
 title: Tính đơn
 source: content/A3-groups/06-symmetric-alternating/06-alt-simplicity.md
-source_hash: "25f984ee"
+source_hash: "4b871450"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một nhóm con chuẩn tắc $N$ của $G$ cắt $G$ thành các nhóm nhỏ h�
 
 ::: definition def:alt-simple-group (Nhóm đơn)
 Một nhóm $G \neq \{e\}$ là **đơn** nếu các nhóm con chuẩn tắc duy nhất của nó là $\{e\}$ và $G$.
+:::
+
+::: lean def:alt-simple-group
 :::
 
 Một nhóm có cấp nguyên tố là đơn, vì theo định lý Lagrange các nhóm con duy nhất của nó là $\{e\}$ và toàn bộ nhóm. Ngược lại, trong một nhóm abel mọi nhóm con đều chuẩn tắc. Vậy một nhóm đơn abel không có nhóm con nào ngoài $\{e\}$ và chính nó, và nó là nhóm cyclic cấp nguyên tố. Các nhóm $A_2 = \{e\}$, $A_3$ và $A_4$ không phải là phản ví dụ cho định lý dưới đây: $A_2$ tầm thường, $A_3$ là nhóm cyclic cấp 3 và đơn, và $A_4$ có nhóm con chuẩn tắc $V$ cấp 4 (@ex:alt-classes-a4).
@@ -26,6 +29,9 @@ Nhóm thay phiên $A_5$ cấp 60 là đơn.
 Cho $N$ là một nhóm con chuẩn tắc của $A_5$. Nó là một hợp của các lớp của $A_5$, và nó chứa lớp $\{e\}$. Theo @eq:alt-a5-classes, $|N|$ bằng 1 cộng với tổng của một số trong các số $15$, $20$, $12$, $12$. Các tổng có thể có là
 $$ 1,\ 13,\ 16,\ 21,\ 25,\ 28,\ 33,\ 36,\ 40,\ 45,\ 48,\ 60 . $$
 Theo định lý Lagrange, $|N|$ chia hết 60. Các ước của 60 là $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$. Hai danh sách chỉ có chung $1$ và $60$ (@fig:alt-a5-class-sums). Vậy $N = \{e\}$ hoặc $N = A_5$.
+:::
+
+::: lean thm:alt-a5-simple
 :::
 
 ::: figure fig:alt-a5-class-sums {fig=a3-alt-a5-class-sums width=1.0}
@@ -60,6 +66,9 @@ Cho $n \geq 5$. Hai 3-chu trình bất kỳ liên hợp với nhau trong $A_n$.
 Cho $\tau$ và $\rho$ là các 3-chu trình. Theo @thm:alt-conjugacy có $\sigma \in S_n$ với $\sigma\tau\sigma^{-1} = \rho$. Nếu $\sigma$ chẵn, ta xong. Nếu $\sigma$ lẻ, chọn hai điểm $d, e$ nằm ngoài giá của $\tau$; điều này làm được vì $n \geq 5$. Chuyển vị $(d\ e)$ giao hoán với $\tau$, nên $\sigma' = \sigma(d\ e)$ chẵn và $\sigma'\tau\sigma'^{-1} = \sigma\tau\sigma^{-1} = \rho$.
 :::
 
+::: lean lem:alt-three-cycles-conjugate
+:::
+
 ::: theorem thm:alt-an-simple ($A_n$ là đơn)
 Với $n \geq 5$, nhóm thay phiên $A_n$ là đơn.
 :::
@@ -77,6 +86,9 @@ Ta dùng một công cụ. Nếu $\sigma \in N$ và $\rho \in A_n$, thì $\rho\s
 Trong mọi trường hợp $N$ chứa một 3-chu trình.
 :::
 
+::: lean thm:alt-an-simple
+:::
+
 Các trường hợp 1 và 4 là những phép tính ngắn. Trong trường hợp 1, viết $\sigma = (1\ 2\ 3\ 4\ a_5 \dots a_k)\tau$, trong đó các chu trình khác $\tau$ không chứa các điểm $1, 2, 3, 4$. Khi đó $\rho\sigma\rho^{-1} = (2\ 3\ 1\ 4\ a_5 \dots a_k)\tau$ theo @eq:alt-relabel, và tích với $\sigma^{-1}$ giữ cố định mọi điểm trừ $1, 2, 4$. @exr:alt-compute yêu cầu bạn kiểm tra cả bốn trường hợp bằng một chương trình.
 
 Định lý này cũng cho ta các nhóm con chuẩn tắc của $S_n$.
@@ -89,6 +101,9 @@ Với $n \geq 5$, các nhóm con chuẩn tắc duy nhất của $S_n$ là $\{e\}
 Cho $N$ chuẩn tắc trong $S_n$. Khi đó $N \cap A_n$ chuẩn tắc trong $A_n$, nên nó là $\{e\}$ hoặc $A_n$. Nếu $N \cap A_n = A_n$, thì $A_n \subseteq N$, và vì $A_n$ có chỉ số 2, $N = A_n$ hoặc $N = S_n$.
 
 Nếu $N \cap A_n = \{e\}$, dấu là đơn ánh trên $N$, nên $|N| \leq 2$. Giả sử $N = \{e, t\}$. Khi đó lớp của $t$ là $\{t\}$, nên $t$ nằm trong tâm của $S_n$. Nhưng tâm của $S_n$ tầm thường với $n \geq 3$. Nếu $\sigma \neq e$, chọn $a$ với $b = \sigma(a) \neq a$, và một điểm thứ ba $c \neq a, b$. Khi đó $(b\ c)\sigma(b\ c)^{-1}$ gửi $a$ tới $c$, theo @eq:alt-relabel, nên nó không phải là $\sigma$. Vậy $N = \{e\}$.
+:::
+
+::: lean cor:alt-normal-sn
 :::
 
 ::: check chk:alt-simplicity

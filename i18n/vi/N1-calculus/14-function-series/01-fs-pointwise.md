@@ -1,7 +1,7 @@
 ---
 title: Hội tụ điểm và những gì nó làm mất
 source: content/N1-calculus/14-function-series/01-fs-pointwise.md
-source_hash: "04198a6d"
+source_hash: "15e619d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các tổng riêng của chuỗi hình học là các đa thức $s_n(x) = 1 + x
 Cho $D \subseteq \mathbb{R}$, và cho các hàm $f_n : D \to \mathbb{R}$ với $n = 1, 2, 3, \dots$ và $f : D \to \mathbb{R}$. Dãy $(f_n)$ **hội tụ điểm** về $f$ trên $D$ nếu $f_n(x) \to f(x)$ với mỗi $x \in D$. Viết đầy đủ theo @def:sequence-limit: với mỗi $x \in D$ và mỗi $\varepsilon > 0$, có một $N$ sao cho
 $$ |f_n(x) - f(x)| < \varepsilon \quad\text{với mọi } n \ge N . $$ {#eq:fs-pointwise}
 Khi đó $f$ là giới hạn điểm của $(f_n)$, và ta viết $f_n \to f$ trên $D$.
+:::
+
+::: lean def:pointwise-convergence
 :::
 
 Số $N$ trong @eq:fs-pointwise có thể phụ thuộc vào $\varepsilon$ và vào $x$. Giới hạn điểm là duy nhất, vì giới hạn của mỗi dãy số $f_n(x)$ là duy nhất.

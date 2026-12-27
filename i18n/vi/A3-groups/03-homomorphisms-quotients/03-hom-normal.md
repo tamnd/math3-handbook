@@ -1,7 +1,7 @@
 ---
 title: Nhóm con chuẩn tắc
 source: content/A3-groups/03-homomorphisms-quotients/03-hom-normal.md
-source_hash: "43ca7ce1"
+source_hash: "a2cb96e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @sec:cos-cosets, các lớp kề trái và lớp kề phải của $\langl
 
 ::: definition def:hom-normal (Nhóm con chuẩn tắc)
 Một nhóm con $N$ của một nhóm $G$ là một **nhóm con chuẩn tắc** khi $gNg^{-1} = N$ với mọi $g$ thuộc $G$, trong đó $gNg^{-1} = \{gng^{-1} : n \in N\}$. Ta viết $N \trianglelefteq G$.
+:::
+
+::: lean def:hom-normal
 :::
 
 ::: proposition prop:hom-normal-test (Các phép kiểm tra tính chuẩn tắc)
@@ -33,6 +36,9 @@ Với một nhóm con $N$ của $G$, các điều sau là tương đương:
 ($4 \Rightarrow 1$) Giả sử $gN = Ng'$ với một $g'$ nào đó. Lớp kề $gN$ chứa $g$, và lớp kề phải $Ng$ cũng vậy. Các lớp kề phải lập thành một phân hoạch, nên $Ng' = Ng$, và $gN = Ng$. Khi đó với $n$ thuộc $N$, $gn = n'g$ với một $n'$ nào đó thuộc $N$, và $gng^{-1} = n' \in N$.
 :::
 
+::: lean prop:hom-normal-test
+:::
+
 Phép kiểm tra 1 là phép nên dùng trong thực hành. Nó nói rằng $N$ đóng với phép liên hợp bởi toàn bộ $G$: một nhóm con chuẩn tắc là hợp của các lớp liên hợp trọn vẹn. Trong @fig:hom-conjugation, phép phản xạ $s$ của lục giác có liên hợp $r^2 s$, nên $\langle s \rangle$ không chuẩn tắc trong $D_6$.
 
 ::: proposition prop:hom-kernel-normal (Hạt nhân là chuẩn tắc)
@@ -43,12 +49,18 @@ Hạt nhân của một đồng cấu $\varphi : G \to H$ là một nhóm con ch
 Nếu $\varphi(n) = e$ thì $\varphi(gng^{-1}) = \varphi(g)\,e\,\varphi(g)^{-1} = e$.
 :::
 
+::: lean prop:hom-kernel-normal
+:::
+
 ::: proposition prop:hom-index-two (Chỉ số hai)
 Một nhóm con $N$ có chỉ số 2 trong $G$ là chuẩn tắc.
 :::
 
 ::: proof
 Có hai lớp kề trái, $N$ và phần bù $G \setminus N$ của nó, và tương tự có hai lớp kề phải, $N$ và $G \setminus N$. Vậy với $g$ thuộc $N$, $gN = N = Ng$, và với $g$ không thuộc $N$, $gN = G \setminus N = Ng$. Phép kiểm tra 3 của @prop:hom-normal-test được thỏa mãn.
+:::
+
+::: lean prop:hom-index-two
 :::
 
 ::: example ex:hom-normal-examples (Các nhóm con chuẩn tắc)

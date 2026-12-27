@@ -10,6 +10,9 @@ Turn a sheet of paper on a table, or flip it over. Each point keeps its distance
 An **orthogonal matrix** is a square $n \times n$ matrix $Q$ with $Q^{\mathsf T}Q = I$.
 :::
 
+::: lean def:orthogonal-matrix
+:::
+
 By @eq:orth-qtq the condition says that the columns of $Q$ are orthonormal, so they form an orthonormal basis of $\mathbb{R}^n$. The name is "orthogonal", although the columns are more: they are orthonormal. The name is old and we keep it.
 
 ::: example ex:orth-matrices (Orthogonal matrices)
@@ -41,6 +44,9 @@ $$ (Q\mathbf{x}) \cdot (Q\mathbf{y}) = \tfrac12\left(\lVert Q(\mathbf{x} + \math
 Part 4 gives part 1: the entry $(i, j)$ of $Q^{\mathsf T}Q$ is $(Q\mathbf{e}_i) \cdot (Q\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j$, which is 1 for $i = j$ and 0 otherwise.
 :::
 
+::: lean prop:orthogonal-matrix
+:::
+
 By part 4, an orthogonal matrix also keeps angles, since the cosine of an angle is a quotient of a dot product by lengths. By part 2, the rows of an orthogonal matrix are orthonormal too. This is not easy to see from the entries: for the $3 \times 3$ example above, the rows are the columns again, but for a rotation by $30^\circ$ the rows and columns differ, and both are orthonormal.
 
 ::: proposition prop:orth-matrix-group (Products, inverses and determinants)
@@ -70,6 +76,9 @@ for some angle $\theta$. The first is the rotation by $\theta$. The second is th
 The first column is a unit vector, so it is $(\cos\theta, \sin\theta)$ for some $\theta$. The second column is a unit vector orthogonal to it. The vectors orthogonal to $(\cos\theta, \sin\theta)$ form a line by @thm:complement, the line through $(-\sin\theta, \cos\theta)$, and the two unit vectors on it are $\pm(-\sin\theta, \cos\theta)$. These give the two matrices, with the determinants $\cos^2\theta + \sin^2\theta = 1$ and $-\cos^2\theta - \sin^2\theta = -1$.
 
 For the second matrix $F$, let $\mathbf{u} = (\cos\frac\theta2, \sin\frac\theta2)$ and $\mathbf{u}' = (-\sin\frac\theta2, \cos\frac\theta2)$. The formulas for the cosine and sine of $\theta - \frac\theta2$ give $F\mathbf{u} = \mathbf{u}$ and $F\mathbf{u}' = -\mathbf{u}'$. So $F$ keeps the line of $\mathbf{u}$ and turns over the line orthogonal to it, which is the reflection across the line of $\mathbf{u}$.
+:::
+
+::: lean prop:orth-two-by-two
 :::
 
 ::: figure fig:orthogonal-maps {fig=a1-orthogonal-maps width=0.95}

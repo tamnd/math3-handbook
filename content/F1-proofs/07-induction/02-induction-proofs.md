@@ -57,6 +57,9 @@ $$ 1 + r + \dots + r^k + r^{k+1} = \frac{r^{k+1} - 1}{r - 1} + r^{k+1} = \frac{r
 which is the formula for $k + 1$. By induction, the formula holds for each $n \in \mathbb{N}$.
 :::
 
+::: lean prop:finite-geometric-sum
+:::
+
 For $r = 2$ the proposition gives $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$. For $r = \tfrac12$ it gives $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$, which is less than 2 for every $n$, however large.
 
 ## Inequalities
@@ -74,6 +77,9 @@ Base case. For $n = 0$ both sides are 1.
 Inductive step. Let $k \in \mathbb{N}$, and assume $(1 + x)^k \geq 1 + kx$. Since $x \geq -1$, the number $1 + x$ is at least 0, so we can multiply both sides of the induction hypothesis by it without changing the direction of the inequality:
 $$ (1 + x)^{k+1} = (1 + x)^k (1 + x) \geq (1 + kx)(1 + x) = 1 + (k + 1)x + kx^2 \geq 1 + (k + 1)x . $$
 The last step uses $kx^2 \geq 0$. This is the claim for $k + 1$.
+:::
+
+::: lean prop:bernoulli-inequality
 :::
 
 The proof uses the hypothesis $x \geq -1$ at one place, to multiply an inequality by $1 + x$. Without it the statement can fail: for $x = -3$ and $n = 5$ the left side is $(-2)^5 = -32$ and the right side is $1 - 15 = -14$.
@@ -104,6 +110,9 @@ We use induction on $n$. Let $P(n)$ be the statement "for each square of the $2^
 Base case. A 2 by 2 board without one square is an L-tromino.
 
 Inductive step. Let $k \geq 1$, and assume $P(k)$. Take a board of $2^{k+1}$ by $2^{k+1}$ squares with one square removed. Cut the board into four quarters of $2^k$ by $2^k$ squares. The removed square lies in one quarter. Place one tromino at the centre of the board so that it covers one square of each of the other three quarters, the square at the corner next to the centre. Now each of the four quarters is a $2^k$ by $2^k$ board with one square missing or covered. By the induction hypothesis, each quarter can be tiled. The four tilings and the centre tromino tile the board. This proves $P(k + 1)$.
+:::
+
+::: lean prop:ind-tromino
 :::
 
 @fig:tromino-tiling shows the proof at work. The induction hypothesis is used four times, for holes in four different places. That is why $P(n)$ says "for each square". A weaker statement about a hole in one fixed corner would not give the quarters what they need, since three of their holes are at the centre of the board. Here a stronger statement is easier to prove than a weaker one, because it gives a stronger induction hypothesis.

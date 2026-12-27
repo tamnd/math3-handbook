@@ -11,15 +11,24 @@ The **union** of two sets $A$ and $B$ is the set of the objects that are in $A$ 
 $$ A \cup B = \{x \mid x \in A \text{ or } x \in B\} . $$
 :::
 
+::: lean def:union
+:::
+
 ::: definition def:intersection (Intersection)
 The **intersection** of two sets $A$ and $B$ is the set of the objects that are in both $A$ and $B$:
 $$ A \cap B = \{x \mid x \in A \text{ and } x \in B\} . $$
 Two sets are **disjoint** when they have no element in common, that is, when $A \cap B = \varnothing$.
 :::
 
+::: lean def:intersection
+:::
+
 ::: definition def:set-difference (Difference)
 The **difference** of two sets $A$ and $B$ is the set of the elements of $A$ that are not in $B$:
 $$ A \setminus B = \{x \in A \mid x \notin B\} . $$
+:::
+
+::: lean def:set-difference
 :::
 
 Read $A \cup B$ as "$A$ union $B$", $A \cap B$ as "$A$ intersect $B$", and $A \setminus B$ as "$A$ minus $B$". For the divisors of 12 and 18,

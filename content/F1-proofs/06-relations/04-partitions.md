@@ -14,6 +14,9 @@ A **partition** of a set $A$ is a set $\mathcal{P}$ of subsets of $A$, the block
 3. the union of the blocks is $A$: each $a \in A$ lies in some block.
 :::
 
+::: lean def:partition
+:::
+
 Conditions 2 and 3 together say that each element of $A$ lies in exactly one block.
 
 ::: example ex:rel-partitions-small (The partitions of a set of three elements)
@@ -63,6 +66,9 @@ A set of three elements has exactly five equivalence relations.
 
 ::: proof
 By @thm:equivalence-partition, the equivalence relations on a set correspond one to one to its partitions. A set of three elements has five partitions, by @ex:rel-partitions-small.
+:::
+
+::: lean cor:rel-count-equivalences
 :::
 
 The number of partitions of a set of $n$ elements is the Bell number $B_n$. The first values are $B_1 = 1$, $B_2 = 2$, $B_3 = 5$, $B_4 = 15$ and $B_5 = 52$. @exr:rel-five-equivalences asks you to check $B_4 = 15$.

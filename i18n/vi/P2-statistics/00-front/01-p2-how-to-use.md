@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P2-statistics/00-front/01-p2-how-to-use.md
-source_hash: "7733f77d"
+source_hash: "028037fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu và các cuốn sách kinh điển. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó. Mỗi chương cũng có một bài tập đánh dấu (Compute), yêu cầu viết một chương trình.
 
-Cuốn sách này không có khung chứa mã Lean. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean.
+Sau nhiều phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Nhiều định lý của sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, trong thư viện Lean của bộ sách. F1, Chương 12 dạy cách đọc Lean.
 
 ## Cách đọc
 

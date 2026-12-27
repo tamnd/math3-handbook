@@ -137,6 +137,9 @@ Let `f : α → β` be bijective. Then there is an `e : α ≃ β` with `e a = f
 For each `b`, surjectivity gives a proof of `∃ a, f a = b`. The axiom of choice, as `Classical.choose`, takes an input from this proof. Let `invFun b` be that input. Then `f (invFun b) = b` by `Classical.choose_spec`, which is `right_inv`. For `left_inv`, the input `invFun (f a)` has the same image as `a`, so it is `a` by injectivity. ∎
 :::
 
+::: lean thm:sfq-bijective-equiv
+:::
+
 In Lean the proof is the definition:
 
 ```lean

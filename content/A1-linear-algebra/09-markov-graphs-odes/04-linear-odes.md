@@ -44,6 +44,9 @@ If $A\mathbf{v} = \lambda\mathbf{v}$, then $\mathbf{x}(t) = e^{\lambda t}\mathbf
 Each entry of $\mathbf{x}$ is $v_ie^{\lambda t}$, with the derivative $\lambda v_ie^{\lambda t}$. So $\mathbf{x}'(t) = \lambda e^{\lambda t}\mathbf{v} = e^{\lambda t}A\mathbf{v} = A\mathbf{x}(t)$.
 :::
 
+::: lean prop:dyn-eigen-solution
+:::
+
 The solution $e^{\lambda t}\mathbf{v}$ stays on the line of $\mathbf{v}$, and moves out for $\lambda > 0$ or in for $\lambda < 0$. This is the straight solution of @fig:dynamics-opening. With a basis of eigenvectors we can combine such solutions to meet each start.
 
 ::: proposition prop:dyn-diagonalizable (Solving $\mathbf{x}' = A\mathbf{x}$ by eigenvectors)
@@ -53,6 +56,9 @@ $$ \mathbf{x}(t) = c_1e^{\lambda_1 t}\mathbf{v}_1 + c_2e^{\lambda_2 t}\mathbf{v}
 
 ::: proof
 By @prop:dyn-eigen-solution and the linearity, @eq:dyn-solution is a solution, and at $t = 0$ it is $\sum c_i\mathbf{v}_i = \mathbf{x}_0$. For the uniqueness, let $P = [\mathbf{v}_1 \cdots \mathbf{v}_n]$ and $D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, so that $A = PDP^{-1}$. Let $\mathbf{x}$ be any solution and put $\mathbf{y} = P^{-1}\mathbf{x}$. Then $\mathbf{y}' = P^{-1}\mathbf{x}' = P^{-1}PDP^{-1}\mathbf{x} = D\mathbf{y}$. This system says $y_i' = \lambda_iy_i$ for each $i$ on its own, and $y_i(0) = c_i$, since $\mathbf{y}(0) = P^{-1}\mathbf{x}_0 = (c_1, \dots, c_n)$. By @prop:dyn-scalar, $y_i(t) = c_ie^{\lambda_i t}$. So $\mathbf{x} = P\mathbf{y}$ is @eq:dyn-solution.
+:::
+
+::: lean prop:dyn-diagonalizable
 :::
 
 The change of variables $\mathbf{y} = P^{-1}\mathbf{x}$ is the idea of @sec:diagonalization once more: in the eigenbasis, the system falls into $n$ separate equations, one for each coordinate. Compare @eq:dyn-solution with @eq:eig-recurrence: the powers $\lambda^k$ of a step become the exponentials $e^{\lambda t}$ of a flow.
@@ -79,6 +85,9 @@ solves $\mathbf{y}' = C\mathbf{y}$ with $\mathbf{y}(0) = \mathbf{y}_0$.
 
 ::: proof
 Write $R(t)$ for the rotation matrix, and $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$, so that $C = aI + bJ$. The derivative of $R(t)$, entry by entry, is $b\begin{bmatrix} -\sin bt & -\cos bt \\ \cos bt & -\sin bt \end{bmatrix} = bJR(t)$. By the product rule, $\mathbf{y}' = ae^{at}R(t)\mathbf{y}_0 + e^{at}bJR(t)\mathbf{y}_0 = (aI + bJ)\mathbf{y}$.
+:::
+
+::: lean prop:dyn-rotation
 :::
 
 The solution turns with the angular speed $b$ and its length changes by the factor $e^{at}$. @sec:matrix-exponential shows that it is the only solution. In the coordinates $\mathbf{x} = P\mathbf{y}$, the circles of $\mathbf{y}$ become ellipses, and the curves of $\mathbf{x}$ are ellipses or spirals.

@@ -1,7 +1,7 @@
 ---
 title: Số nguyên tố và bổ đề Euclid
 source: content/F1-proofs/09-primes-congruences/01-primes.md
-source_hash: "2fbfd142"
+source_hash: "13ea0b22"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Lấy 12 viên sỏi và xếp chúng thành một hình chữ nhật. Bạn là
 
 ::: definition def:prime (Số nguyên tố)
 Số tự nhiên $p$ là một **số nguyên tố** nếu $p \geq 2$ và các ước dương duy nhất của $p$ là 1 và $p$. Một số tự nhiên $n \geq 2$ không phải là số nguyên tố là một **hợp số**.
+:::
+
+::: lean def:prime
 :::
 
 Vậy $n \geq 2$ là hợp số khi và chỉ khi $n = ab$ với các số tự nhiên $a$ và $b$ thỏa $1 < a < n$ và $1 < b < n$. Nếu $n$ có một ước dương $a$ khác 1 và khác $n$, thì $n = ab$, và $b = n / a$ cũng nằm hẳn giữa 1 và $n$.
@@ -48,6 +51,9 @@ Với 97, các số nguyên tố thỏa $p^2 \leq 97$ là 2, 3, 5 và 7, vì $11
 3. với $p = 2, 3, \dots, n$
 4. | nếu $p$ chưa bị gạch, thì $p$ là số nguyên tố; gạch bỏ $p^2, p^2 + p, p^2 + 2p, \dots$ cho đến $n$
 5. trả về các số chưa bị gạch
+:::
+
+::: lean alg:sieve
 :::
 
 Vì sao việc gạch bỏ bắt đầu từ $p^2$? Một bội nhỏ hơn $kp$ với $2 \leq k < p$ có một thừa số nguyên tố nhỏ hơn $p$, nên một vòng trước đó đã gạch nó rồi. Cũng vì lý do đó, các vòng với $p^2 > n$ không gạch bỏ gì. Với $n = 100$, công việc kết thúc sau $p = 7$, như @fig:sieve-100 cho thấy. Thuật toán này đúng. Một số chỉ bị gạch khi nó là một bội $kp$ với $k \geq 2$, nên nó là hợp số. Mỗi hợp số $n$ bị gạch ở vòng của ước nguyên tố nhỏ nhất của nó. Viết bằng Go:
@@ -103,6 +109,9 @@ Cho $p$ là một số nguyên tố, và cho $a$ và $b$ là các số nguyên. 
 Giả sử $p \mid ab$ và $p \nmid a$. Số $\gcd(p, a)$ là một ước dương của $p$, nên nó bằng 1 hoặc $p$. Nó không bằng $p$, vì $p \nmid a$. Vậy $\gcd(p, a) = 1$, và @lem:div-coprime-divides cho $p \mid b$.
 :::
 
+::: lean thm:euclid-lemma
+:::
+
 Đây là **bổ đề Euclid**, Mệnh đề 30 của Quyển VII trong bộ Cơ sở. Chứng minh ngắn vì đẳng thức Bézout đã làm phần việc chính ở Chương 8. Một phép thử: $7 \mid 8 \cdot 35$, và 7 chia hết 35. Bổ đề nói rằng một trong hai thừa số phải là bội của 7, và quả đúng như vậy.
 
 Bổ đề Euclid đặc trưng cho các số nguyên tố: một số $n \geq 2$ không phải là số nguyên tố thì không thỏa bổ đề. Viết $n = ab$ với $1 < a, b < n$. Khi đó $n \mid ab$, nhưng $n \nmid a$ và $n \nmid b$, vì $0 < a, b < n$. Đây là ví dụ về 6, 4 và 9 ở dạng tổng quát.
@@ -115,6 +124,9 @@ Cho $p$ là một số nguyên tố. Nếu $p \mid a_1 a_2 \cdots a_k$ thì $p \
 
 ::: proof
 Quy nạp theo $k$. Với $k = 1$ thì không có gì phải chứng minh. Cho $k \geq 1$, và giả sử $p \mid (a_1 \cdots a_k) a_{k+1}$. Theo @thm:euclid-lemma, $p \mid a_1 \cdots a_k$ hoặc $p \mid a_{k+1}$. Trong trường hợp thứ nhất, giả thiết quy nạp cho một $i \leq k$ với $p \mid a_i$. Với phần thứ hai, $p \mid q_i$ với $q_i$ là số nguyên tố, và $p \geq 2$, nên $p = q_i$.
+:::
+
+::: lean cor:pc-euclid-many
 :::
 
 ::: pitfall pit:pc-one-not-prime

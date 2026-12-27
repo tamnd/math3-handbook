@@ -1,7 +1,7 @@
 ---
 title: "Các hàm ban đầu và phép hợp"
 source: content/F5-computability/03-primitive-recursion/01-prec-initial.md
-source_hash: "7711cddf"
+source_hash: "d8fc3f01"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Với $l = 1$ đây là hàm hợp $g \circ f_1$ của F1. Mỗi hàm ban đầu
 ## Phép hợp làm được gì
 
 Các phép chiếu trông như không làm gì, nhưng cùng với phép hợp chúng di chuyển các đối số. Cho $g \colon \mathbb{N}^2 \to \mathbb{N}$. Khi đó
-$$ g \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)(x, y) = g(y, x), \quad g \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)(x) = g(x, x), \quad g \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3)(x, y, z) = g(x, z). $$
+$$ \begin{gathered} g \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)(x, y) = g(y, x), \quad g \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)(x) = g(x, x), \\ g \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3)(x, y, z) = g(x, z). \end{gathered} $$
 Vậy ta có thể đổi chỗ các đối số, lặp lại một đối số, và thêm các đối số mà hàm bỏ qua. Từ nay ta làm điều này mà không viết các phép chiếu, và viết chẳng hạn $h(x, y, z) = g(x, z)$.
 
 Các hằng đến từ hàm không và hàm kế tiếp. Hàm hằng $c$ có $k$ đối số là

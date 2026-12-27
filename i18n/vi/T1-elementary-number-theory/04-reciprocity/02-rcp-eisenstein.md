@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Eisenstein
 source: content/T1-elementary-number-theory/04-reciprocity/02-rcp-eisenstein.md
-source_hash: "0d98b2bb"
+source_hash: "1693d93f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $p$ là một số nguyên tố lẻ, $a$ là một số nguyên lẻ với 
 $$
 \left(\frac{a}{p}\right) = (-1)^{T}, \qquad T = \sum_{k=1}^{h} \left\lfloor \frac{ka}{p} \right\rfloor.
 $$
+:::
+
+::: lean thm:rcp-eisenstein
 :::
 
 Công thức này là **bổ đề Eisenstein**. Ở đây $\lfloor x \rfloor$ là phần nguyên của $x$, số nguyên lớn nhất $\leq x$.

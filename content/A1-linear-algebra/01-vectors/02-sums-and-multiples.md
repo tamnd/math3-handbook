@@ -15,6 +15,9 @@ Let $\mathbf{u} = (u_1, \dots, u_n)$ and $\mathbf{v} = (v_1, \dots, v_n)$ be vec
 $$ \mathbf{u} + \mathbf{v} = (u_1 + v_1, \dots, u_n + v_n), \qquad c\mathbf{v} = (c v_1, \dots, c v_n). $$
 :::
 
+::: lean def:sum-and-multiple
+:::
+
 In linear algebra a real number that multiplies a vector is a [scalar]{.idx}. The vector with all entries 0 is the **zero vector** $\mathbf{0}$; its arrow has no length and no direction. The negative of $\mathbf{v}$ is $-\mathbf{v} = (-1)\mathbf{v}$, and the difference is $\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$.
 
 The difference has a picture too. Since $\mathbf{v} + (\mathbf{u} - \mathbf{v}) = \mathbf{u}$, the vector $\mathbf{u} - \mathbf{v}$ is the move from the tip of $\mathbf{v}$ to the tip of $\mathbf{u}$. This is the rule of @sec:arrows-and-lists again: the arrow from $P$ to $Q$ shows $Q - P$.

@@ -1,7 +1,7 @@
 ---
 title: Đồ thị và ma trận Laplace
 source: content/A1-linear-algebra/09-markov-graphs-odes/03-laplacian.md
-source_hash: "8c874d7b"
+source_hash: "ba62b815"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Gán cho mỗi cạnh một hướng, từ đầu này sang đầu kia, và đá
 Cho một đồ thị có $n$ đỉnh và $m$ cạnh, mỗi cạnh có một hướng. Ta gọi **ma trận liên thuộc** của nó là ma trận $B$ cỡ $m \times n$ có một hàng cho mỗi cạnh. Hàng $k$ có phần tử $-1$ ở cột của điểm đầu cạnh $k$, phần tử $1$ ở cột của điểm cuối của cạnh đó, và 0 ở những chỗ khác.
 :::
 
+::: lean def:lap-incidence
+:::
+
 Với một vectơ $\mathbf{x}$ gồm các số đặt trên các đỉnh, thành phần thứ $k$ của $B\mathbf{x}$ là $x_j - x_i$ khi cạnh $k$ đi từ $i$ tới $j$. Vậy $B\mathbf{x}$ liệt kê các hiệu của $\mathbf{x}$ dọc theo các cạnh. Trong một mạng điện, đó là độ sụt điện áp dọc theo các dây dẫn.
 
 ::: example ex:lap-square (Hình vuông với một đường chéo)
@@ -30,6 +33,9 @@ $$ B = \begin{bmatrix} -1 & 1 & 0 & 0 \\ 0 & -1 & 1 & 0 \\ 0 & 0 & -1 & 1 \\ 1 &
 
 ::: definition def:graph-laplacian (Ma trận Laplace)
 Cho một đồ thị có ma trận kề $A$ và các bậc $d_1, \dots, d_n$, và đặt $D = \operatorname{diag}(d_1, \dots, d_n)$. Ta gọi **ma trận Laplace** của đồ thị là $L = D - A$.
+:::
+
+::: lean def:graph-laplacian
 :::
 
 Mỗi hàng của $L$ có bậc $d_i$ trên đường chéo và $d_i$ phần tử bằng $-1$, nên có tổng bằng 0: $L\mathbf{1} = \mathbf{0}$. Ma trận $L$ đối xứng, vì $A$ đối xứng. Thành phần thứ $i$ của $L\mathbf{x}$ là
@@ -54,6 +60,9 @@ $$ \mathbf{x}^{\mathsf T}L\mathbf{x} = \sum_{\text{cạnh } \{i, j\}} (x_i - x_j
 
 ::: proof
 Theo @prop:lap-incidence, $\mathbf{x}^{\mathsf T}L\mathbf{x} = \mathbf{x}^{\mathsf T}B^{\mathsf T}B\mathbf{x} = (B\mathbf{x}) \cdot (B\mathbf{x})$. Các thành phần của $B\mathbf{x}$ là các hiệu $x_j - x_i$ dọc theo các cạnh, và tích vô hướng cộng bình phương của chúng lại.
+:::
+
+::: lean prop:laplacian-form
 :::
 
 Vậy $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ với mọi $\mathbf{x}$, và $L$ nửa xác định dương, một tính chất được nghiên cứu ở Chương 12. Các trị riêng của nó là số thực theo @thm:symmetric-real-eigenvalues, và chúng không âm: nếu $L\mathbf{x} = \lambda\mathbf{x}$ với một vectơ thực $\mathbf{x} \ne \mathbf{0}$ thì $\lambda\,\mathbf{x} \cdot \mathbf{x} = \mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$. Ta liệt kê chúng là $0 = \lambda_1 \le \lambda_2 \le \dots \le \lambda_n$; trị riêng đầu tiên bằng 0 vì $L\mathbf{1} = \mathbf{0}$. Dạng toàn phương nhỏ khi $\mathbf{x}$ thay đổi ít dọc theo các cạnh, và bằng 0 khi $\mathbf{x}$ là vectơ hằng.
@@ -99,6 +108,9 @@ Không gian null của ma trận Laplace $L$ của một đồ thị có một c
 Giả sử $L\mathbf{x} = \mathbf{0}$. Khi đó $\mathbf{x}^{\mathsf T}L\mathbf{x} = 0$, và theo @prop:laplacian-form, mỗi bình phương $(x_i - x_j)^2$ ứng với một cạnh đều bằng 0. Vậy $x_i = x_j$ với mỗi cạnh $\{i, j\}$, và dọc theo một đường đi, thành phần của $\mathbf{x}$ không đổi. Do đó $\mathbf{x}$ không đổi trên mỗi thành phần, với giá trị $c_C$ trên thành phần $C$, và $\mathbf{x} = \sum_C c_C\mathbf{1}_C$. Các vectơ chỉ thị sinh ra $N(L)$.
 
 Mỗi vectơ chỉ thị đều thuộc $N(L)$: mỗi cạnh có cả hai đầu trong $C$ hoặc không đầu nào trong $C$, nên $B\mathbf{1}_C = \mathbf{0}$ và $L\mathbf{1}_C = B^{\mathsf T}B\mathbf{1}_C = \mathbf{0}$. Các vectơ chỉ thị của những thành phần phân biệt có các số 1 ở những vị trí phân biệt, nên chúng độc lập tuyến tính. Chúng lập thành một cơ sở, và $\dim N(L)$ là số các vectơ đó. Ma trận đối xứng $L$ chéo hóa được theo @thm:spectral-real, nên bội đại số của trị riêng 0 của nó bằng $\dim N(L)$, và $\lambda_2 > 0$ khi và chỉ khi $\dim N(L) = 1$.
+:::
+
+::: lean thm:laplacian-components
 :::
 
 ::: example ex:lap-two-pieces (Một đồ thị gồm hai mảnh)

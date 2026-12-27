@@ -1,7 +1,7 @@
 ---
 title: Tích phân như một hàm của cận trên
 source: content/N1-calculus/11-fundamental-theorem-calculus/01-ftc-integral-function.md
-source_hash: "1bc42f21"
+source_hash: "19c2dfdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Cho $f$ khả tích trên $[a, b]$. **Hàm tích phân** của $f$ với điểm gốc $a$ là hàm $F : [a, b] \to \mathbb{R}$ cho bởi
 $$ F(x) = \int_a^x f(t) \, dt . $$ {#eq:ftc-integral-function}
 Đặc biệt, $F(a) = 0$.
+:::
+
+::: lean def:integral-function
 :::
 
 Chữ $t$ trong @eq:ftc-integral-function là một biến câm, giống như chỉ số $k$ của một tổng $\sum_{k=1}^{n} a_k$. Giá trị $F(x)$ phụ thuộc vào $x$, nhưng không phụ thuộc vào tên của biến lấy tích phân. Một điểm gốc khác $c$ trong $[a, b]$ cho hàm $x \mapsto \int_c^x f$, bằng $F(x) - F(c)$ theo @eq:ri-additivity-any-order. Hàm này sai khác $F$ một hằng số.

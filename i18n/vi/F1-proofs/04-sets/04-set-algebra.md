@@ -1,7 +1,7 @@
 ---
 title: Các luật của đại số tập hợp
 source: content/F1-proofs/04-sets/04-set-algebra.md
-source_hash: "25a96f60"
+source_hash: "b2c01633"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \begin{aligned} x \in (A \cup B) \cup C &\iff (x \in A \text{ hoặc } x \in 
 Bước đầu tiên và bước cuối cùng là định nghĩa của hợp, được dùng hai lần. Bước ở giữa là luật $(P \lor Q) \lor R \iff P \lor (Q \lor R)$ của Chương 1. Vậy hai tập hợp có cùng các phần tử, và chúng bằng nhau.
 :::
 
+::: lean prop:sets-basic-laws
+:::
+
 Chứng minh này là một chuỗi các phép tương đương, và nó chứng minh cả hai bao hàm cùng một lúc. Một chuỗi như vậy là chứng minh ngắn nhất khi mỗi bước là một luật của logic. Khi một bước cần suy nghĩ nhiều hơn, hai bao hàm riêng rẽ sẽ rõ ràng hơn. Chứng minh tiếp theo cho thấy cả hai cách viết.
 
 ::: proposition prop:distributive-sets (Các luật phân phối)
@@ -41,6 +44,9 @@ Bây giờ lấy $x \in (A \cap B) \cup (A \cap C)$. Khi đó $x \in A \cap B$ h
 Với luật thứ hai, ta dùng một chuỗi. Với mỗi $x$,
 $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor R) \iff x \in (A \cup B) \cap (A \cup C), $$
 trong đó $P$, $Q$ và $R$ là các mệnh đề $x \in A$, $x \in B$ và $x \in C$. Bước ở giữa là luật phân phối của “hoặc” đối với “và” ở Chương 1.
+:::
+
+::: lean prop:distributive-sets
 :::
 
 Một biểu đồ Venn giúp bạn đoán một luật và kiểm tra nó. Trong @fig:venn-three, $B \cup C$ là tập các miền từ 2 đến 7, nên $A \cap (B \cup C)$ gồm các miền 4, 5 và 7. Ở vế phải, $A \cap B$ gồm các miền 4 và 7, còn $A \cap C$ gồm các miền 5 và 7, nên hợp của chúng gồm các miền 4, 5 và 7. Hai vế khớp nhau. Phép kiểm tra này thật ra là một chứng minh, vì tám miền phủ hết cả tám khả năng thuộc hay không thuộc. Với bốn tập hợp trở lên, các hình tròn không thể thể hiện hết mọi khả năng, và khi đó logic của chứng minh ở trên an toàn hơn một hình vẽ.
@@ -79,6 +85,9 @@ Với các tập hợp $A$ và $B$, $A \subseteq B$ khi và chỉ khi $A \cap B 
 Giả sử $A \subseteq B$. Theo phần 5 của @prop:sets-basic-laws, $A \cap B \subseteq A$. Với bao hàm còn lại, lấy $x \in A$. Khi đó $x \in B$, vì $A \subseteq B$, nên $x \in A \cap B$. Do đó $A \cap B = A$.
 
 Ngược lại, giả sử $A \cap B = A$, và lấy $x \in A$. Khi đó $x \in A \cap B$, nên $x \in B$. Do đó $A \subseteq B$.
+:::
+
+::: lean prop:sets-subset-intersection
 :::
 
 Tính chất tương tự cũng đúng với hợp: $A \subseteq B$ khi và chỉ khi $A \cup B = B$. Bạn sẽ chứng minh điều này ở @exr:sets-union-subset.

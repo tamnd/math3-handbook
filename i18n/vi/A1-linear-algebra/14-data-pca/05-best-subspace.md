@@ -1,7 +1,7 @@
 ---
 title: Không gian con tốt nhất
 source: content/A1-linear-algebra/14-data-pca/05-best-subspace.md
-source_hash: "3bc89d88"
+source_hash: "2682da05"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Cho $V$ là một không gian con của $\mathbb{R}^d$ và $\mathbf{c}$ là mộ
 Gọi $P$ là phép chiếu lên $V^{\perp}$. Khoảng cách từ $\mathbf{x}$ đến $\mathbf{c} + V$ là $\lVert P(\mathbf{x} - \mathbf{c}) \rVert$. Viết $\mathbf{x}_i - \mathbf{c} = (\mathbf{x}_i - \mathbf{m}) + (\mathbf{m} - \mathbf{c})$. Khi đó
 $$ \sum_i \lVert P(\mathbf{x}_i - \mathbf{c}) \rVert^2 = \sum_i \lVert P(\mathbf{x}_i - \mathbf{m}) \rVert^2 + 2\Bigl(P\sum_i (\mathbf{x}_i - \mathbf{m})\Bigr) \cdot P(\mathbf{m} - \mathbf{c}) + N\lVert P(\mathbf{m} - \mathbf{c}) \rVert^2 . $$
 Số hạng ở giữa bằng 0 vì $\sum_i (\mathbf{x}_i - \mathbf{m}) = \mathbf{0}$. Số hạng cuối không âm, và nó bằng 0 chỉ khi $\mathbf{m} - \mathbf{c}$ thuộc $V$, tức là khi $\mathbf{m}$ thuộc $\mathbf{c} + V$.
+:::
+
+::: lean prop:pca-through-mean
 :::
 
 Vậy không gian con afin tốt nhất có số chiều $k$ là $\mathbf{m} + V_k$. Với $k = 0$, đó là một điểm duy nhất $\mathbf{m}$: trung bình là điểm gần dữ liệu nhất theo tổng bình phương, như @ex:lsq-mean đã chỉ ra đối với các số.

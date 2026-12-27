@@ -22,6 +22,9 @@ $$ \mathbf{v}_i = -\frac{c_1}{c_i}\mathbf{v}_1 - \dots - \frac{c_k}{c_i}\mathbf{
 where the sum leaves out the term with $\mathbf{v}_i$. Conversely, if $\mathbf{v}_i = \sum_{j \neq i} d_j\mathbf{v}_j$, then $\sum_{j \neq i} d_j\mathbf{v}_j - \mathbf{v}_i = \mathbf{0}$ is a dependence, with the weight $-1 \neq 0$ on $\mathbf{v}_i$.
 :::
 
+::: lean prop:independence-criterion
+:::
+
 The proposition does not say that each vector of a dependent list is a combination of the others. In the list $(1, 0)$, $(2, 0)$, $(0, 1)$ of $\mathbb{R}^2$, the first two vectors are multiples of each other, but $(0, 1)$ is not a combination of $(1, 0)$ and $(2, 0)$. @fig:dependent-planar shows three dependent vectors of the plane where each one is a combination of the other two.
 
 ::: figure fig:dependent-planar {fig=a1-dependent-planar width=0.6}
@@ -36,6 +39,9 @@ Let $\mathbf{v}_1, \dots, \mathbf{v}_k$ be linearly independent, and let $\mathb
 
 ::: proof
 Let $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k + d\mathbf{w} = \mathbf{0}$. If $d \neq 0$, then $\mathbf{w} = -(c_1/d)\mathbf{v}_1 - \dots - (c_k/d)\mathbf{v}_k$ lies in the span, which is false. So $d = 0$. Then $c_1\mathbf{v}_1 + \dots + c_k\mathbf{v}_k = \mathbf{0}$, and the independence of the $\mathbf{v}_i$ gives $c_1 = \dots = c_k = 0$.
+:::
+
+::: lean prop:add-vector
 :::
 
 ## The test by elimination
