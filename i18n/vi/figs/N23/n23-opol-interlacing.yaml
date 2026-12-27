@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-opol-interlacing.py in Vietnamese.
+alt:
+  n23-opol-interlacing: "Tám hàng dấu chấm trên khoảng từ -1 đến 1. Hàng đầu tiên có một dấu chấm tại 0, và mỗi hàng có nhiều hơn hàng ở ngay phía trên một dấu chấm. Mỗi dấu chấm của một hàng nằm giữa hai dấu chấm của hàng tiếp theo. Các dấu chấm đối xứng qua 0, và trong các hàng dưới, các dấu chấm dày hơn ở gần hai đầu."

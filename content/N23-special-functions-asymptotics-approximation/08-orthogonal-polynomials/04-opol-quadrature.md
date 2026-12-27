@@ -35,8 +35,8 @@ For the Legendre weight and $n = 5$ the nodes and weights are
 
 | $k$ | $x_k$ | $w_k$ |
 |---|---|---|
-| 1, 5 | $\pm 0.906179845939$ | $0.236926885056$ |
-| 2, 4 | $\pm 0.538469310106$ | $0.478628670499$ |
+| 1, 5 | $\mp 0.906179845939$ | $0.236926885056$ |
+| 2, 4 | $\mp 0.538469310106$ | $0.478628670499$ |
 | 3 | $0$ | $0.568888888889$ |
 
 The weights have the sum 2. For $f(x) = e^x$ the rule gives an error of $8.2 \cdot 10^{-10}$. Two more nodes than in @sec:opol-opening made the error about 80000 times smaller.
