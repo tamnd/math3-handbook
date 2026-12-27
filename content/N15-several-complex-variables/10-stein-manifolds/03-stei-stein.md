@@ -26,7 +26,7 @@ By @thm:hsev-inverse the third property says that the differentials of $f_1, \do
 ::: proof
 1. The coordinates of $\mathbb{C}^n$ give properties 2 and 3 for each $\Omega$. Property 1 is equivalent to being a domain of holomorphy by @thm:dhol-cartan-thullen.
 2. Let $Y \subseteq X$ be closed of dimension $k$, and let $K \subseteq Y$ be compact. Functions on $X$ restrict to $Y$. So $\hat K_Y \subseteq \hat K_X \cap Y$, a compact set, and $\hat K_Y$ is closed in it. The restrictions separate the points of $Y$. At $x \in Y$ the differentials of the functions of $X$ span the dual of the tangent space of $X$. So their restrictions span the dual of the tangent space of $Y$, and $k$ of them are independent there.
-3. Let $K \subseteq X \times Y$ be compact, with the projections $K_1$ and $K_2$. Functions of one variable alone show that the hull of $K$ lies in the product of the hulls of $K_1$ and $K_2$. Two different points differ in one component. Charts from functions on $X$ and on $Y$ together are a chart of the product.
+3. Let $K \subseteq X \times Y$ be compact, with the projections $K_1$ and $K_2$. Functions of only one of the two variables show that the hull of $K$ lies in the product of the hulls of $K_1$ and $K_2$. Two different points differ in one component. Charts from functions on $X$ and on $Y$ together are a chart of the product.
 4. On a compact component all functions are constant by @prop:stei-constant, and for $n \ge 1$ this contradicts property 2.
 :::
 

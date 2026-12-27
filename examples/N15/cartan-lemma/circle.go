@@ -55,6 +55,8 @@ func Step(M []Matrix) []Matrix {
 	return next
 }
 
+// endregion
+
 // Errors returns the largest value of |M_k - I| for k = 0, ..., steps.
 func Errors(M []Matrix, steps int) []float64 {
 	e := []float64{Error(M)}
@@ -64,8 +66,6 @@ func Errors(M []Matrix, steps int) []float64 {
 	}
 	return e
 }
-
-// endregion
 
 // Example is the matrix I + t(zA + B/z) of Section 10.5.
 func Example(t complex128) func(z complex128) Matrix {

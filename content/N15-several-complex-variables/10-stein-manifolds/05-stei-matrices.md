@@ -65,6 +65,18 @@ $$ \varepsilon_0 = 0.4 , \qquad \varepsilon_1 = 0.0557 , \qquad \varepsilon_2 = 
 The function `Step` computes one step from the values of $M$ at 64 points of the circle.
 
 ```go file=examples/N15/cartan-lemma/circle.go region=step
+// Step splits M = I + left + right and divides M by I + left on the left side
+// and by I + right on the right side.
+func Step(M []Matrix) []Matrix {
+    left, right := Split(M)
+    next := make([]Matrix, len(M))
+    for j := range M {
+        x := I.Plus(1, left[j]).Inverse()
+        y := I.Plus(1, right[j]).Inverse()
+        next[j] = x.Times(M[j]).Times(y)
+    }
+    return next
+}
 ```
 
 You see these numbers in @fig:stei-iteration. It also shows the errors for the matrix with the rows $(1, 0.2e^z)$ and $(0.2\cos z, 1 + 0.2z)$ on two rectangles with the common side from $-\frac{i}{2}$ to $\frac{i}{2}$. There the program uses the integrals of @lem:stei-additive.

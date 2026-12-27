@@ -125,7 +125,7 @@ Let $W = U \cap V$. The restrictions of the functions in $\mathcal{O}(U)$ separa
 :::
 
 ::: solution exr:stei-compact-set
-Let $A \subseteq X$ be a compact analytic set. The open sets $P_\nu$ of @prop:stei-polyhedra increase and cover $X$, so $A \subseteq P_\nu$ for some $\nu$. The map $F$ of this proposition takes a neighborhood $P'$ of $A$ biholomorphically onto a closed submanifold $Y$ of a box $B \subseteq \mathbb{C}^N$. So $F(A)$ is a compact set. It is analytic in $B$: near a point of $Y$ it is given by the equations of $Y$ and by extensions of the equations of $A$, and other points of $B$ have a neighborhood without points of $F(A)$. By @prop:aset-compact $F(A)$ is finite. Since $F$ is injective on $P'$, $A$ is finite.
+Let $A \subseteq X$ be a compact analytic set. The open sets $P_\nu$ of @prop:stei-polyhedra increase and cover $X$, so $A \subseteq P_\nu$ for some $\nu$. The map $F$ of this proposition takes a neighborhood $P'$ of $A$ biholomorphically onto a closed submanifold $Y$ of a box $B \subseteq \mathbb{C}^N$. So $F(A)$ is a compact set. It is analytic in $B$. Near a point of $Y$ it is given by the equations of $Y$ and by extensions of the equations of $A$. The other points of $B$ have a neighborhood without points of $F(A)$. By @prop:aset-compact $F(A)$ is finite. Since $F$ is injective on $P'$, $A$ is finite.
 :::
 
 ::: solution exr:stei-iteration
