@@ -1,0 +1,12 @@
+key: diaconis1983
+type: article
+authors: [Persi Diaconis, Ronald L. Graham, William M. Kantor]
+title: The mathematics of perfect shuffles
+journal: Advances in Applied Mathematics
+volume: 4
+number: 2
+year: 1983
+pages: 175-196
+doi: 10.1016/0196-8858(83)90009-X
+open: true
+note: Determines the group that the in-shuffle and the out-shuffle generate, for every even size of the deck.
