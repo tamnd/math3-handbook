@@ -28,7 +28,7 @@ Let $I$ be the set of the finite subsets of $\operatorname{Th}(\mathfrak{M})$. F
 For $\sigma \in \operatorname{Th}(\mathfrak{M})$ let $X_\sigma = \{\Delta \in I : \sigma \in \Delta\}$. Finitely many of these sets have a common element, so by @lem:lsk-fip there is an ultrafilter $U$ on $I$ that contains all of them. Let $\mathfrak{N} = \prod_{\Delta \in I} \mathfrak{N}_\Delta / U$. For $\Delta \in X_\sigma$ the sentence $\sigma$ is true in $\mathfrak{N}_\Delta$, so $\sigma$ is true in $\mathfrak{N}$. Hence $\mathfrak{N}$ satisfies each sentence of $\operatorname{Th}(\mathfrak{M})$, and $\mathfrak{N} \equiv \mathfrak{M}$. Now $\mathfrak{N} \in \mathcal{C}$ by the first closure property, and $\mathfrak{M} \in \mathcal{C}$ by the second.
 :::
 
-The index set $I$ is a set, although $\mathcal{C}$ can be a proper class: its elements are finite sets of sentences. The empty class is allowed too. It is closed under both operations, and $\neg \exists x \, (x = x)$ is an axiom for it.
+The class $\mathcal{C}$ can be proper, but $I$ is a set of finite sets of sentences. By @thm:mstr-downward we can choose each $\mathfrak{N}_\Delta$ with at most $\lvert \mathcal{L} \rvert$ elements, so these structures come from a set too. The empty class is closed under both operations, and $\neg \exists x \, (x = x)$ is an axiom for it.
 
 ::: corollary cor:ulpr-finite-axioms (Finitely many axioms)
 Let $\mathcal{C}$ be a class of $\mathcal{L}$-structures, and let $\mathcal{C}'$ be the class of the $\mathcal{L}$-structures that are not in $\mathcal{C}$. Then $\mathcal{C}$ is the class of the models of one sentence if and only if both $\mathcal{C}$ and $\mathcal{C}'$ are closed under ultraproducts and under elementary equivalence.
@@ -64,7 +64,7 @@ A component is countable, and $G$ has $2^{\aleph_0}$ vertices by @thm:ulpr-size-
 Cycles with 4, 6, 9 and 13 vertices, and to the right a few of the components of an ultraproduct $G$ of cycles. A small piece of a large cycle looks like a piece of a path. In $G$ each component is a whole path without ends. The picture shows four of the $2^{\aleph_0}$ components, and no edge joins two of them.
 :::
 
-The vertices $0$ and $\lfloor n/2 \rfloor$ are joined by a path in each $C_n$, but its length is not bounded. A sentence can ask for a path of length at most 100, and no sentence can ask for a path of some finite length.
+The vertices $0$ and $\lfloor n/2 \rfloor$ are joined by a path in each $C_n$, but its length is not bounded. A sentence can ask for a path of length at most 100, and no sentence can ask for a path of finite length without a bound.
 
 ::: check chk:ulpr-classes
 1. Is the class of all finite groups closed under elementary equivalence? Is it closed under ultraproducts?

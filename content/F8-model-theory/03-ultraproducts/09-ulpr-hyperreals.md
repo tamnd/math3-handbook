@@ -45,7 +45,7 @@ Conversely, suppose that $f$ is not uniformly continuous. Then there are a real 
 The proof of part 1 is the same, with the real number $a$ in place of $v$, $y$ and $y(i)$.
 :::
 
-The two conditions differ in one point. In part 1 one of the points is a real number in $A$. In part 2 both points run through ${}^*A$, and they need not be near any point of $A$.
+In part 1 one of the points is a real number in $A$. In part 2 both points run through ${}^*A$, and they need not be near any point of $A$.
 
 ::: example ex:ulpr-one-over-x (The function $1/x$ on $(0, 1)$)
 Let $f(x) = 1/x$ on $A = (0, 1)$. If $a \in A$ is real and $x \approx a$, then $\operatorname{st}(x) = a \neq 0$ and $f(x) - f(a) = (a - x)/(ax)$ is infinitely small. So $f$ is continuous at each point. Now take $x = \varepsilon$ and $y = \varepsilon + \varepsilon^2$ in ${}^*A$. They are infinitely near, and

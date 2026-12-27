@@ -48,7 +48,7 @@ Let $\mathfrak{M}$ be the ultrapower of $(\mathbb{N}, <)$ over a nonprincipal ul
 
 ## What can go wrong
 
-The theorem has a condition on the ultrafilter, on the parameters and on the language. It fails without any one of them.
+The theorem has a condition on the ultrafilter, on the parameters and on the language. If one of the three conditions is left out, the theorem can fail.
 
 - *The ultrafilter.* Let $U$ be principal. The ultrapower of $(\mathbb{N}, <)$ is isomorphic to $(\mathbb{N}, <)$, and the conditions $x > 0$, $x > 1$, $x > 2$ and so on have no common solution there.
 - *The parameters.* Let $\mathfrak{M}$ be infinite, and let $\Sigma$ contain the formula $x \neq c_m$ for each $m \in M$. Each finite part has a solution, and $\Sigma$ has none.

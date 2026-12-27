@@ -77,7 +77,7 @@ A field $K$ is pseudofinite if and only if it has these three properties.
 3. If polynomials $f_1, \dots, f_m \in K[x_1, \dots, x_r]$ generate a prime ideal of $\overline{K}[x_1, \dots, x_r]$, then they have a common zero in $K^r$.
 :::
 
-We state this without proof. The theorem is due to Ax [@ax1968], and [@chatzidakis2009, Sections 3 and 4] has a proof. For $m = 1$ and $r = 2$ the third property says that a polynomial in $K[x, y]$ has a zero in $K^2$ if it is irreducible in $\overline{K}[x, y]$. A finite field $F$ with $q$ elements does not have it: the polynomial $(x^q - x) y - 1$ is irreducible over $\overline{F}$, and it has no zero in $F^2$. This does not contradict the bounds, because the degree of the polynomial is larger than $q$.
+We state this without proof. The theorem is due to Ax [@ax1968]. [@chatzidakis2009, Sections 3 and 4] derives it from the bounds of Lang and Weil and other quoted results. For $m = 1$ and $r = 2$ the third property says that a polynomial in $K[x, y]$ has a zero in $K^2$ if it is irreducible in $\overline{K}[x, y]$. A finite field $F$ with $q$ elements does not have it: the polynomial $(x^q - x) y - 1$ is irreducible over $\overline{F}$, and it has no zero in $F^2$. This does not contradict the bounds, because the degree of the polynomial is larger than $q$.
 
 ::: check chk:ulpr-pseudofinite
 1. Is $(\mathbb{N}, <)$ pseudofinite? Is an infinite set without structure pseudofinite?

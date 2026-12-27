@@ -7706,7 +7706,7 @@
     en: [regular ultrafilters]
     vi: [các siêu lọc chính quy]
   home: F8/03-ultraproducts/03-ulpr-size
-  prerequisites: [ultrafilter, cardinality]
+  prerequisites: [set-ultrafilter, cardinality]
 - id: countably-incomplete-ultrafilter
   term:
     en: countably incomplete ultrafilter
@@ -7715,7 +7715,7 @@
     en: [countably incomplete ultrafilters]
     vi: [các siêu lọc không đầy đủ đếm được]
   home: F8/03-ultraproducts/04-ulpr-saturation
-  prerequisites: [ultrafilter, countable-set]
+  prerequisites: [set-ultrafilter, countable-set]
 - id: pseudofinite-structure
   term:
     en: pseudofinite structure

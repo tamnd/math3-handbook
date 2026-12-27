@@ -6,9 +6,9 @@ Two families of fields look alike and have different characteristics. This secti
 
 ## Digits with and without carries
 
-The field $\mathbb{Q}_p$ of the *$p$-adic numbers* contains $\mathbb{Q}$. Each of its elements has a unique expansion
-$$ \sum_{k \geq m} c_k p^k , \qquad m \in \mathbb{Z}, \quad c_k \in \{0, 1, \dots, p - 1\} , $$
-with infinitely many digits to the side of the high powers. One adds and multiplies with carries, as with decimal numbers. For example, $-1 = (p - 1) + (p - 1) p + (p - 1) p^2 + \cdots$, because the sum of this expansion and $1$ has only digits 0. The field has characteristic 0. T2 constructs it.
+The field $\mathbb{Q}_p$ of the *$p$-adic numbers* contains $\mathbb{Q}$. Each of its elements has an expansion
+$$ \sum_{k \geq m} c_k p^k , \qquad m \in \mathbb{Z}, \quad c_k \in \{0, 1, \dots, p - 1\} . $$
+It is unique up to zeros at the beginning, and it can go on without end toward the high powers. One adds and multiplies with carries. For example, $-1 = (p - 1) + (p - 1) p + (p - 1) p^2 + \cdots$, because the sum of this expansion and $1$ has only digits 0. The field has characteristic 0. T2 constructs it.
 
 The field $\mathbb{F}_p((t))$ consists of the *formal Laurent series*
 $$ \sum_{k \geq m} c_k t^k , \qquad m \in \mathbb{Z}, \quad c_k \in \mathbb{F}_p . $$
@@ -21,7 +21,7 @@ Let $U$ be a nonprincipal ultrafilter on the set of the prime numbers. Then, as 
 $$ \prod_p \mathbb{Q}_p / U \equiv \prod_p \mathbb{F}_p((t)) / U . $$
 :::
 
-The theorem is from [@axkochen1965], and [@kruckman2013, Section 5.2] has a full proof. Here is a form without ultrafilters: each $\mathcal{L}$-sentence has the same truth value in $\mathbb{Q}_p$ and in $\mathbb{F}_p((t))$ for all but finitely many $p$. Indeed, if a sentence $\sigma$ has different truth values for infinitely many $p$, then $\sigma$ or $\neg \sigma$ is true in $\mathbb{Q}_p$ and false in $\mathbb{F}_p((t))$ for all $p$ in an infinite set $S$. As in @prop:ulpr-minus-one, there is a nonprincipal $U$ with $S \in U$, and the two ultraproducts are not equivalent. The other direction is the theorem of Łoś.
+The theorem is from [@axkochen1965]. [@kruckman2013, Section 5.2] proves it under the continuum hypothesis, with two quoted lemmas, and sketches in Appendix B how to avoid it. Here is a form without ultrafilters: each $\mathcal{L}$-sentence has the same truth value in $\mathbb{Q}_p$ and in $\mathbb{F}_p((t))$ for all but finitely many $p$. Indeed, if a sentence $\sigma$ has different truth values for infinitely many $p$, then $\sigma$ or $\neg \sigma$ is true in $\mathbb{Q}_p$ and false in $\mathbb{F}_p((t))$ for all $p$ in an infinite set $S$. As in @prop:ulpr-minus-one, there is a nonprincipal $U$ with $S \in U$, and the two ultraproducts are not equivalent. The other direction is the theorem of Łoś.
 
 The number of exceptions depends on the sentence. For a prime $q$, the sentence $\chi_q$ of @ex:ulpr-characteristic is true in $\mathbb{F}_q((t))$ and false in $\mathbb{Q}_q$, so $q$ is an exception for it.
 
