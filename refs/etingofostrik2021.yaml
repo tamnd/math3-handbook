@@ -1,0 +1,14 @@
+key: etingofostrik2021
+type: incollection
+authors: [Pavel Etingof, Victor Ostrik]
+title: On Semisimplification of Tensor Categories
+booktitle: Representation Theory and Algebraic Geometry
+publisher: Birkhäuser
+series: Trends in Mathematics
+year: 2021
+pages: 3-35
+doi: 10.1007/978-3-030-82007-7_1
+isbn: 978-3-030-82006-0
+arxiv: "1801.04409"
+open: true
+note: Theorem 2.6 says when the quotient by the negligible morphisms is semisimple. The paper computes it for representations of finite groups in characteristic p.

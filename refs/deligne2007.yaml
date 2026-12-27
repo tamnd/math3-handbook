@@ -1,0 +1,12 @@
+key: deligne2007
+type: incollection
+authors: [Pierre Deligne]
+title: "La catégorie des représentations du groupe symétrique S_t, lorsque t n'est pas un entier naturel"
+booktitle: Algebraic Groups and Homogeneous Spaces
+publisher: Tata Institute of Fundamental Research
+series: Tata Institute of Fundamental Research Studies in Mathematics 19
+year: 2007
+pages: 209-273
+url: https://www.math.ias.edu/files/deligne/Symetrique.pdf
+open: true
+note: In French. Defines the category Rep(S_t) for a parameter t and proves in Theorem 2.18 that it is semisimple if t is not a natural number.
