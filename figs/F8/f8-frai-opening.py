@@ -64,7 +64,7 @@ def opening(a, b):
             c.segment(at[i], at[j], color="accent" if hot else "muted", width=1.0 if hot else 0.5)
         for x in range(N):
             if x == w:
-                p, s = at[x], 0.075
+                p, s = at[x], 0.05
                 c.polygon([(p[0] - s, p[1] - s), (p[0] + s, p[1] - s), (p[0] + s, p[1] + s), (p[0] - s, p[1] + s)],
                           color="accent", fill="accent")
             elif x in u:

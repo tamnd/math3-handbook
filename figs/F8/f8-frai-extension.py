@@ -29,7 +29,7 @@ def extension(c):
         c.point(at[u], r=2.6, color="accent")
     for v in V:
         c.point(at[v], r=2.6, color="ink", hollow=True)
-    s = 0.13
+    s = 0.09
     c.polygon([(z[0] - s, z[1] - s), (z[0] + s, z[1] - s), (z[0] + s, z[1] + s), (z[0] - s, z[1] + s)],
               color="accent", fill="accent")
     c.label(z, "z", pos="above", gap=5)
