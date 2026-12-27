@@ -1,0 +1,12 @@
+key: biehl2000
+type: inproceedings
+authors: [Ingrid Biehl, Bernd Meyer, Volker Müller]
+title: Differential fault attacks on elliptic curve cryptosystems
+booktitle: Advances in Cryptology, CRYPTO 2000
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 2000
+pages: 131-146
+doi: 10.1007/3-540-44598-6_8
+open: false
+note: "Section 4.1 points out attacks with points of small order on curves other than the given one, when public keys are pairs (x, y), and proposes to test the keys; so reports Bernstein in Section 3 of his paper on Curve25519."

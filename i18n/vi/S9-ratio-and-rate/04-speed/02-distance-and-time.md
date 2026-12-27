@@ -1,7 +1,7 @@
 ---
 title: Quãng đường, tốc độ và thời gian
 source: content/S9-ratio-and-rate/04-speed/02-distance-and-time.md
-source_hash: "967dc5aa"
+source_hash: "75f4244a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Thanh cho thấy ba sự thật cùng một lúc. Cả thanh là quãng đườn
 ::: proposition prop:spd-three-facts (Quãng đường, tốc độ và thời gian)
 Với một chuyến đi có tốc độ đều, trong đó các đơn vị của tốc độ khớp với các đơn vị của quãng đường và thời gian:
 
-$$\text{quãng đường} = \text{tốc độ} \times \text{thời gian}, \qquad \text{thời gian} = \text{quãng đường} \div \text{tốc độ}, \qquad \text{tốc độ} = \text{quãng đường} \div \text{thời gian}.$$
+$$ \begin{gathered} \text{quãng đường} = \text{tốc độ} \times \text{thời gian}, \\ \text{thời gian} = \text{quãng đường} \div \text{tốc độ}, \\ \text{tốc độ} = \text{quãng đường} \div \text{thời gian}. \end{gathered} $$
 :::
 
 ::: proof

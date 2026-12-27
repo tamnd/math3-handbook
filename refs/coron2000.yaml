@@ -1,0 +1,12 @@
+key: coron2000
+type: inproceedings
+authors: [Jean-Sébastien Coron]
+title: On the exact security of full domain hash
+booktitle: Advances in Cryptology, CRYPTO 2000
+series: Lecture Notes in Computer Science 1880
+publisher: Springer
+year: 2000
+pages: 229-235
+doi: 10.1007/3-540-44598-6_14
+open: false
+note: Lowers the loss in the proof for the full-domain hash from the number of hash queries to about the number of signature queries.

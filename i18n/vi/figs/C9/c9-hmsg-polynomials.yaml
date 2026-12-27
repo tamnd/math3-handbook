@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-hmsg-polynomials.py in Vietnamese.
+alt:
+  c9-hmsg-polynomials: "Hai đám điểm, mỗi đám có 1019 điểm, trên hình vuông từ 0 đến 1018 theo cả hai chiều: các chấm nhỏ màu xanh lam là các giá trị của P_m, và các chấm lớn hơn màu cam là các giá trị của đa thức kia cộng 912. Cả hai đám điểm trông như nhiễu. Ba vòng tròn có một chấm đen bên trong đánh dấu các điểm duy nhất mà tại đó một chấm xanh lam và một chấm cam trùng nhau, tại x = 345, 490 và 664."

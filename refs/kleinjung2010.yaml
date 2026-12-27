@@ -1,0 +1,12 @@
+key: kleinjung2010
+type: inproceedings
+authors: [Thorsten Kleinjung, Kazumaro Aoki, Jens Franke, Arjen K. Lenstra, Emmanuel Thomé, Joppe W. Bos, Pierrick Gaudry, Alexander Kruppa, Peter L. Montgomery, Dag Arne Osvik, Herman te Riele, Andrey Timofeev, Paul Zimmermann]
+title: "Factorization of a 768-bit RSA modulus"
+booktitle: Advances in Cryptology, CRYPTO 2010
+series: Lecture Notes in Computer Science 6223
+publisher: Springer
+year: 2010
+pages: 333-350
+doi: 10.1007/978-3-642-14623-7_18
+open: false
+note: Reports the factorization of RSA-768, a number of 232 digits, with the number field sieve, completed on 12 December 2009.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T4-elliptic-curves/08-complex-tori/solutions.md
-source_hash: "35fe9a27"
+source_hash: "af4ba27b"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Tử số và mẫu số nguyên tố cùng nhau, có bậc lần lượt là 4 
 
 ::: solution exr:ctor-37a-compute
 `PeriodsBig` cho
-$$ \omega_1 = 2.9934586462319596298\ldots , \quad \omega_2 = 2.4513893819867900609\ldots\,i , \quad \Omega_E = 2\omega_1 = 5.9869172924639192597\ldots . $$
+$$ \begin{gathered} \omega_1 = 2.9934586462319596298\ldots , \quad \omega_2 = 2.4513893819867900609\ldots\,i , \\ \Omega_E = 2\omega_1 = 5.9869172924639192597\ldots . \end{gathered} $$
 Theo @eq:ctor-37a, dạng dàn là $Y^2 = 4X^3 - 4X + 1$, với $g_2 = 4$ và $g_3 = -1$. Theo @eq:ell-roots, các nghiệm của nó là các giá trị của $\wp$ tại các nửa chu kỳ. Tại $e_1 = 0.837565435283323035444$, đa thức bậc ba $4x^3 - 4x + 1$ có độ lớn dưới $10^{-20}$, như phép tính xác nhận. `Wp(w1/2, w1, w2, 4, -1)` trả về $0.8375654352833276$, khớp với $e_1$ đến $10^{-14}$ (`TestWp`).
 :::
 

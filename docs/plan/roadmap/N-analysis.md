@@ -515,7 +515,7 @@ level: graduate
 prereqs: [N11, G4]
 pages: 530
 msc: [28A, 26B, 49Q]
-status: writing
+status: released
 ```
 
 **Why read it.** To find a surface of least area with a given boundary, you must allow surfaces with singularities, and you need a theory of k-dimensional area for rough sets. Geometric measure theory gives it, and it proves that minimizers are smooth except on a small set.

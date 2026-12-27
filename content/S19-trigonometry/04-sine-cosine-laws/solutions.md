@@ -98,7 +98,7 @@ Write $1 - \cos C = \frac{2ab - a^2 - b^2 + c^2}{2ab} = \frac{c^2 - (a - b)^2}{2
 
 ::: solution exr:law-heron
 (a) By @cor:law-cos-angle,
-$$ 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \qquad 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . $$
+$$ \begin{gathered} 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \\ 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . \end{gathered} $$
 The area is $\frac12 ab \sin C$, so $16 \cdot (\text{area})^2 = 4a^2b^2 \sin^2 C = 4a^2b^2 (1 - \cos C)(1 + \cos C)$. The factors $2ab$ cancel, and the product of the four brackets remains.
 
 (b) Divide the four brackets by 2 each: they become $s$, $s - a$, $s - b$ and $s - c$, and $16 \cdot (\text{area})^2 = 16 s(s - a)(s - b)(s - c)$. For 13, 14 and 15, $s = 21$, and the area is $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$.

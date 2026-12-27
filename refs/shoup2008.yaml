@@ -1,0 +1,13 @@
+key: shoup2008
+type: book
+authors: [Victor Shoup]
+title: "A Computational Introduction to Number Theory and Algebra"
+edition: 2
+publisher: Cambridge University Press
+year: 2008
+isbn: 978-0-521-51644-0
+doi: 10.1017/CBO9780511814549
+url: https://shoup.net/ntb/
+accessed: 2026-12-26
+open: true
+note: Chapter 15 treats subexponential factoring. Section 15.4.2 describes the quadratic sieve and derives its heuristic running time exp((1 + o(1))(log n log log n)^(1/2)), and Section 15.5 states the heuristic time of the number field sieve.

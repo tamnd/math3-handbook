@@ -1,0 +1,9 @@
+title: "Phép lấy tổng Euler-Maclaurin và công thức Stirling"
+budget: 48
+concepts: [bernoulli-polynomial, euler-maclaurin-summation, stirling-series, binet-function, abel-plana-formula]
+figures: [n23-eums-staircase, n23-eums-bernoulli, n23-eums-periodic, n23-eums-corrections, n23-eums-sector, n23-eums-terms, n23-eums-trapezoid, n23-eums-contour, n23-eums-zeta]
+sources: [olver1974, andrewsaskeyroy1999, trefethenweideman2014, olver2026, stirling1730, euler1738b, euler1741b, stieltjes1889, milovanovic2017, edwards1974, berndt1989, mathlib2026]
+source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/chapter.yaml
+source_hash: "8a74c11f"
+translator: agent
+reviewed_by: ""

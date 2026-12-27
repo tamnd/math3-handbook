@@ -1,0 +1,12 @@
+key: cramer1994
+type: inproceedings
+authors: [Ronald Cramer, Ivan Damgård, Berry Schoenmakers]
+title: Proofs of partial knowledge and simplified design of witness hiding protocols
+booktitle: Advances in Cryptology, CRYPTO '94
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 1994
+pages: 174-187
+doi: 10.1007/3-540-48658-5_19
+open: false
+note: Proofs that the prover knows a witness for some of several statements, by splitting the challenge and simulating the other statements.

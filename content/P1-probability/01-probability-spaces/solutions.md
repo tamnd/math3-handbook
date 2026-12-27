@@ -17,7 +17,9 @@ title: Solutions
 :::
 
 ::: answer chk:ps-axioms
-1. The atoms are $\{1\}$, $\{2\}$ and $\{3, 4\}$, so the σ-algebra is $\{\varnothing, \{1\}, \{2\}, \{3, 4\}, \{1, 2\}, \{1, 3, 4\}, \{2, 3, 4\}, \Omega\}$, with $2^3 = 8$ members.
+1. The atoms are $\{1\}$, $\{2\}$ and $\{3, 4\}$, so the σ-algebra has $2^3 = 8$ members:
+
+   $$ \{\varnothing, \{1\}, \{2\}, \{3, 4\}, \{1, 2\}, \{1, 3, 4\}, \{2, 3, 4\}, \Omega\} . $$
 2. No. The set $\mathbb{N}$ itself is not finite, so rule 1 fails. Rule 2 fails as well: the complement of a finite set is infinite.
 3. No. The extension by sums gives $\mathbb{P}(\Omega) = 0.5 + 0.3 + 0.3 = 1.1$, not 1.
 :::
