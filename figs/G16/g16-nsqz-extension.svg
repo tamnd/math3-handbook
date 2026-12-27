@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="176.75pt" viewBox="0 0 370.05 176.75">
 <!-- figure g16-nsqz-extension from figs/G16/g16-nsqz-extension.py, function draw; fig:nsqz-extension -->
-<metadata id="m3-figure">{"name": "g16-nsqz-extension", "source": "figs/G16/g16-nsqz-extension.py", "function": "draw", "labels": ["fig:nsqz-extension"], "sha256": "ea3d2b72cc50e9f57d04b8a0c1286b502332e6514d1d16d4a469aac6f495cfb0", "alt": "Two panels. On the left a blue curve that is 0 at first, rises to the height 3.5 and is flat up to q equal to 1. There an orange curve goes on, bends up and rises as a line. A dashed line from the origin crosses the blue curve and runs below the orange one. On the right the part near q equal to 1 in a larger size. The orange curve starts flat above a thin black line and joins it at a dot. The dashed line lies below both."}</metadata>
+<metadata id="m3-figure">{"name": "g16-nsqz-extension", "source": "figs/G16/g16-nsqz-extension.py", "function": "draw", "labels": ["fig:nsqz-extension"], "sha256": "d28ba782141bc154c4c423b9b807ddb8f4d583fe0ff9ca2b6523d7ccf075f52d", "alt": "Two panels. On the left a blue curve that is 0 at first, rises to the height 3.5 and is flat up to q equal to 1. There an orange curve goes on, bends up and rises as a line. A dashed line from the origin crosses the blue curve and runs below the orange one. On the right the part near q equal to 1 in a larger size. The orange curve starts flat above a thin black line and joins it at a dot. The dashed line lies below both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

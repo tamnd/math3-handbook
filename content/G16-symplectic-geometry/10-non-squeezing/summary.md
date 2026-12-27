@@ -18,7 +18,9 @@ title: Summary
 | Symbol | Meaning | Section |
 |---|---|---|
 | $E_N$ | the loops $\sum_k x_ke^{-2\pi ikt}$ with $\lvert k\rvert \le N$ | @sec:nsqz-loops |
-| $E_N^+$, $E^0$, $E_N^-$ | the parts of $E_N$ with $k > 0$, with $k = 0$ and with $k < 0$ | @sec:nsqz-loops |
+| $E_N^+$ | the part of $E_N$ with $k > 0$ | @sec:nsqz-loops |
+| $E^0$ | the constant loops | @sec:nsqz-loops |
+| $E_N^-$ | the part of $E_N$ with $k < 0$ | @sec:nsqz-loops |
 | $P_N$ | the projection of continuous loops on $E_N$ | @sec:nsqz-loops |
 | $\lVert . \rVert_2$ | the norm by the integral of $\lvert x\rvert^2$ | @sec:nsqz-loops |
 | $\lVert . \rVert$ | the norm of a loop with the weights $2\pi\lvert k\rvert$ | @sec:nsqz-loops |

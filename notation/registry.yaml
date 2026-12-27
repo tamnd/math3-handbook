@@ -347,6 +347,8 @@ symbols:
         meaning: 'the projection onto the step functions with N equal steps on (0, 1), as P_N'
       - scope: F14/11-tannakian-categories
         meaning: 'the smallest subobject of X^n whose space contains the identity of \omega(X), as P_X, a projective generator of \langle X \rangle'
+      - scope: G16/10-non-squeezing
+        meaning: 'the orthogonal projection of the continuous loops on E_N, as P_N'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -19196,9 +19198,6 @@ symbols:
     volume: G16
   - latex: 'E_N^-'
     meaning: 'the part of E_N with the terms k < 0'
-    volume: G16
-  - latex: 'P_N'
-    meaning: 'the orthogonal projection of the continuous loops on E_N'
     volume: G16
   - latex: '\Phi_N'
     meaning: 'the restriction of the action \Phi to E_N'
