@@ -3821,6 +3821,9 @@ symbols:
       - scope: F8/07-types-saturation
         meaning: 'the space of the complete types in n variables over a set A, as S_n(A)'
         concept: type-space
+      - scope: F8/12-stability-forking
+        meaning: 'the set of the φ-types over a set A, as S_\varphi(A)'
+        concept: phi-type
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -8320,6 +8323,9 @@ symbols:
     volume: G2
     local:
       - scope: F8/07-types-saturation
+        meaning: 'the big model of a complete theory, a saturated model of a size larger than each set in use'
+        concept: big-model
+      - scope: F8/12-stability-forking
         meaning: 'the big model of a complete theory, a saturated model of a size larger than each set in use'
         concept: big-model
   # G2 Classical Geometry, Chapter 12
@@ -14818,6 +14824,10 @@ symbols:
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
     volume: G7
+    local:
+      - scope: F8/12-stability-forking
+        meaning: 'the opposite formula of \varphi, in which objects and parameters change places'
+        concept: stable-formula
   # G7 Algebraic Varieties, Chapter 4
   - latex: '\pi_p'
     meaning: the projection of projective space from the point p to a projective space of one dimension less
@@ -14937,6 +14947,10 @@ symbols:
     meaning: the differential of a morphism phi at a point p, a linear map of Zariski tangent spaces; for a polynomial f, d_p f is its linear part at p
     concept: differential-of-morphism
     volume: G7
+    local:
+      - scope: F8/12-stability-forking
+        meaning: 'the formula that defines the part of the type p that belongs to \varphi'
+        concept: definable-type
   - latex: '\dim_p X'
     meaning: the dimension of a variety X at a point p, the largest dimension of a component through p
     concept: smooth-point-variety
@@ -20094,4 +20108,12 @@ symbols:
     volume: F8
   - latex: 'X^{\mathrm{alg}}'
     meaning: 'the algebraic part of X, the union of all infinite connected semialgebraic subsets of X'
+    volume: F8
+  # F8 Model Theory, Chapter 12
+  - latex: 'R_\varphi(.)'
+    meaning: 'the rank of a formula \theta for \varphi, the largest height of a φ-tree for \theta'
+    volume: F8
+  - latex: '. \mathrel{\perp\!\!\!\perp}_{.} .'
+    meaning: 'a is independent of B over a model M, as a \mathrel{\perp\!\!\!\perp}_M B'
+    concept: nonforking-independence
     volume: F8
