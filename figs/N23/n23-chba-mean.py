@@ -32,14 +32,18 @@ ALT = ("Left: a solid curve with the value 5 at both ends, two valleys of depth 
 
 @figure("n23-chba-mean", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def mean(left, right):
-    left.axes(-1, 1.02, -1.5, 5.1, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-1, 1, 3, 5], over=0.08, zero="", origin=(0, 0))
+    left.axes(-1.08, 1.02, -1.5, 5.1, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-1, 0, 1, 3, 5],
+           over=0.3, zero="", origin=(-1.08, -1.5))
+    left.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     step = []
     for i, (a, b) in enumerate(zip(CUTS, CUTS[1:])):
         step += [(a, (-1) ** i), (b, (-1) ** i)]
     left.polyline(step, color="series2", width=1.0, dash="dashed")
     left.function(U4, -1, 1, n=300, color="series1", width=1.3)
     left.points([(z, 0) for z in Z], color="series1", r=1.7)
-    right.axes(-1, 1.02, -0.12, 1.03, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[0.5, 1], over=0.05, zero="", origin=(0, 0))
+    right.axes(-1.08, 1.02, -0.12, 1.03, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[0, 0.5, 1],
+           over=0.05, zero="", origin=(-1.08, -0.12))
+    right.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     right.function(p, -1, 1, n=200, color="series2", width=1.0, dash="dashed")
     right.function(lambda x: x ** 4, -1, 1, n=200, color="series1", width=1.3)
     right.points([(z, z ** 4) for z in Z], color="series1", r=1.7)

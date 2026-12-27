@@ -39,11 +39,15 @@ ALT = ("Left: a solid curve that hangs from 0 at x = minus 1 to 0 at x = 1, with
 
 @figure("n23-chba-kolmogorov", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def kolmogorov(left, right):
-    left.axes(-1, 1.02, -1.1, 0.15, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-1, -0.5], over=0.08, zero="", origin=(0, 0))
+    left.axes(-1.08, 1.02, -1.1, 0.1, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-1, -0.5, 0],
+           over=0.08, zero="", origin=(-1.08, -1.1))
+    left.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     left.segment((-1, -1), (1, -1), color="series2", width=1.0, dash="dashed")
     left.function(chord, -1, 1, n=200, color="series1", width=1.3)
     left.point((T, chord(T)), color="series1", r=1.9)
-    right.axes(-1, 1.02, -0.32, 0.32, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-0.2, 0.2], over=0.04, zero="", origin=(0, 0))
+    right.axes(-1.08, 1.02, -0.33, 0.33, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-0.2, 0, 0.2],
+           over=0.04, zero="", origin=(-1.08, -0.33))
+    right.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     for s in (-1, 1):
         right.segment((-1, s * 0.278802), (1, s * 0.278802), color="muted", width=0.4)
     right.segment((-1, q(-1)), (1, q(1)), color="series2", width=1.0, dash="dashed")

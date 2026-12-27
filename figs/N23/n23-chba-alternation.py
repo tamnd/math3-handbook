@@ -31,8 +31,9 @@ ALT = ("A solid curve over x from minus 1 to 1 that swings between two level lin
 
 @figure("n23-chba-alternation", size=(4.77, 2.3), aspect="auto", alt=ALT)
 def alternation(c):
-    c.axes(-1, 1.02, -5.2, 5.2, xlabel="x", ylabel="10^{-5}", xticks=[-1, -0.5, 0.5, 1], yticks=[-4, -2, 2, 4], over=0.03, zero="",
-           origin=(0, 0))
+    c.axes(-1.08, 1.02, -5.4, 5.2, xlabel="x", ylabel="10^{-5}", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-4, -2, 0, 2, 4],
+           over=0.4, zero="", origin=(-1.08, -5.4))
+    c.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     for s in (-1, 1):
         c.segment((-1, s * D * 1e5), (1, s * D * 1e5), color="muted", width=0.4)
     c.function(lambda x: 1e5 * error(x), -1, 1, n=500, color="series1", width=1.3)

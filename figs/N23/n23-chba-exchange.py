@@ -51,7 +51,9 @@ ALT = ("Two error curves over x from minus 1 to 1 with two dashed level lines ea
 @figure("n23-chba-exchange", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def exchange(left, right):
     for c, co, xs, new in ((left, C1, FIRST, X1), (right, C2, SECOND, X2)):
-        c.axes(-1, 1.02, -5.8, 5.8, xlabel="x", ylabel="10^{-2}", xticks=[-1, 1], yticks=[-4, -2, 2, 4], over=0.06, zero="", origin=(0, 0))
+        c.axes(-1.08, 1.02, -5.8, 5.4, xlabel="x", ylabel="10^{-2}", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-4, -2, 0, 2, 4],
+               over=0.5, zero="", origin=(-1.08, -5.8))
+        c.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
         for s in (-1, 1):
             c.segment((-1, 100 * s * co[3]), (1, 100 * s * co[3]), color="muted", width=0.6, dash="dashed")
         c.function(lambda x, co=co: 100 * error(co, x), -1, 1, n=300, color="series1", width=1.3)

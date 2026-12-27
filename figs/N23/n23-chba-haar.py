@@ -33,8 +33,9 @@ def haar(left, right):
     for a in LAMBDAS:
         left.segment((0, 0), (1, a), color="series2", width=0.8, dash="dashed")
     left.segment((0, 1), (1, 1), color="series1", width=1.3)
-    right.axes(-1, 1.02, -1.05, 1.05, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-1, 1], over=0.1, zero="",
-               origin=(0, 0))
+    right.axes(-1.08, 1.02, -1.1, 1.1, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-1, 0, 1],
+           over=0.1, zero="", origin=(-1.08, -1.1))
+    right.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     for s in (-1, 1):
         right.function(lambda x, s=s: s * math.cos(math.pi * x), -1, 1, n=200, color="series2", width=0.8, dash="dashed")
     right.function(f, -1, 1, n=400, color="series1", width=1.3)

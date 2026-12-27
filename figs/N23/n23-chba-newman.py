@@ -37,14 +37,7 @@ def newman(left, right):
         c.axes(-4, 0.05, LOW, -0.5, xlabel="", ylabel="", xticks=[-4, -3, -2, -1, 0], yticks=[-8, -6, -4, -2], over=0.12, zero="",
                origin=(-4, LOW))
         zeros = [-k / math.sqrt(n) / math.log(10) for k in range(n - 1, 0, -1)]
-        part = []
-        for u in sorted(US + [z + d for z in zeros for d in (-1e-3, -1e-4, -1e-5, 0, 1e-5, 1e-4, 1e-3)]):
-            e = abs(error(n, 10 ** u))
-            y = math.log10(e) if e > 0 else LOW - 1
-            if y > LOW + 0.15 and not any(abs(u - z) < 1e-12 for z in zeros):
-                part.append((u, y))
-            elif part:
-                c.polyline(part, color="series1", width=1.0)
-                part = []
-        c.polyline(part, color="series1", width=1.0)
+        us = sorted(US + zeros + [z + s * 10.0 ** -m for z in zeros for m in range(3, 10) for s in (-1, 1)])
+        ys = [max(LOW, math.log10(max(abs(error(n, 10 ** u)), 1e-30))) for u in us]
+        c.polyline(list(zip(us, ys)), color="series1", width=1.0)
         c.points([(z, LOW) for z in zeros], color="series2", r=1.6)

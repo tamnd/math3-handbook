@@ -33,8 +33,9 @@ ALT = ("Two error curves over x from minus 1 to 1. The dashed curve is near 0 ar
 
 @figure("n23-chba-exponential", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def exponential(c):
-    c.axes(-1, 1.02, -0.15, 0.23, xlabel="x", ylabel="", xticks=[-1, -0.5, 0.5, 1], yticks=[-0.1, 0.1, 0.2], over=0.03, zero="",
-           origin=(0, 0))
+    c.axes(-1.08, 1.02, -0.15, 0.23, xlabel="x", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1], yticks=[-0.1, 0, 0.1, 0.2],
+           over=0.03, zero="", origin=(-1.08, -0.15))
+    c.segment((-1.08, 0), (1.02, 0), color="muted", width=0.4)
     for s in (-1, 1):
         c.segment((-1, s * D), (1, s * D), color="muted", width=0.4)
     c.function(taylor, -1, 1, n=200, color="series2", width=1.0, dash="dashed")
