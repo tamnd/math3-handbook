@@ -79,11 +79,13 @@ Each $c \in N^n$ has the form $c = (t_1(a_j), \dots, t_n(a_j))$ with terms $t_1,
 *There are countably many data.* The language $\mathcal{L}^{\mathrm{Sk}}$ is countable, so there are countably many finite lists of terms and countably many $m$. Each $j_k$ has at most $2 \lvert X \rvert + 1$ possible places, and this is countable. So the number of types over $B$ is countable.
 :::
 
+@fig:mcat-few-types shows two tuples with the same data.
+
 ::: figure fig:mcat-few-types {fig=f8-mcat-few-types width=0.95}
 Fourteen neighboring elements of a well-order and three elements of $X$ among them. Two tuples $j$ and $j'$ have the same places against $X$: the first entry is below $x_1$ and above $x_0$, the second is equal to $x_1$, and the third is above all elements of $X$. The picture leaves out the rest of the order.
 :::
 
-In @fig:mcat-few-types the element $x_1$ gives the name to the gap below it. In an order that is not a well-order a gap can have no name of this kind. The countable set $\mathbb{Q}$ has $2^{\aleph_0}$ cuts in $\mathbb{R}$, and then there can be $2^{\aleph_0}$ types (@exr:mcat-continuum-types).
+The element $x_1$ gives the name to the gap below it. In an order that is not a well-order a gap can have no name of this kind. The countable set $\mathbb{Q}$ has $2^{\aleph_0}$ cuts in $\mathbb{R}$, and then there can be $2^{\aleph_0}$ types (@exr:mcat-continuum-types).
 
 ::: check chk:mcat-ehrenfeucht-mostowski
 

@@ -65,11 +65,13 @@ Let $(\mathfrak{N}', M')$ be the union of the chain. It is an elementary extensi
 **Step 4: the union.** Let $\mathfrak{K}$ be the union of the whole chain. It is a model of $T$. Each step adds an element, and each $M_\alpha$ is countable, so $\lvert K \rvert = \aleph_1$. And $\varphi(\mathfrak{K}) = \varphi(\mathfrak{M})$ is countable and infinite.
 :::
 
+@fig:mcat-two-cardinal shows the chain of step 3.
+
 ::: figure fig:mcat-two-cardinal {fig=f8-mcat-two-cardinal width=0.95}
 The chain of length $\omega_1$. Each step puts a copy of the pair on top of the last model, and each model of the chain is isomorphic to the first one. At a limit ordinal the union is again isomorphic to it. The set of $\varphi$ is the same in all of them. The picture leaves out most of the ordinals between $\omega$ and $\omega_1$.
 :::
 
-The proof does not use that $T$ is ω-stable. The limit steps are the reason for step 2: a union of countable homogeneous models with fixed types is again the same model. In @fig:mcat-two-cardinal this lets the chain go on after $\omega$. After $\omega_1$ steps the models are no longer countable, and the argument ends. For larger sizes we need a different idea.
+The proof does not use that $T$ is ω-stable. The limit steps are the reason for step 2: a union of countable homogeneous models with fixed types is again the same model. This lets the chain go on after $\omega$. After $\omega_1$ steps the models are no longer countable, and the argument ends. For larger sizes we need a different idea.
 
 ::: check chk:mcat-vaughtian
 

@@ -17,7 +17,7 @@ Suppose that there is no such $n$. Then for each $n$ there are a model $\mathfra
 
 *New symbols.* A unary predicate $P$ and a tuple $c$ of constants for $y$.
 
-*The sentences.* Let $\Sigma$ contain $T$ and sentences for the following facts, as in step 1 of the proof of @thm:mcat-two-cardinal. The set $P$ is the universe of an elementary substructure and contains the entries of $c$. Some element is not in $P$. Each solution of $\varphi(x, c)$ has its entries in $P$. For each $k \in \mathbb{N}$ the formula $\varphi(x, c)$ has at least $k$ solutions.
+*The sentences.* As in step 1 of the proof of @thm:mcat-two-cardinal let $\Sigma$ contain $T$ and sentences for the following facts. The set $P$ is the universe of an elementary substructure and contains the entries of $c$. Some element is not in $P$. Each solution of $\varphi(x, c)$ has its entries in $P$. For each $k \in \mathbb{N}$ the formula $\varphi(x, c)$ has at least $k$ solutions.
 
 *A finite part.* It speaks of at least $k$ solutions only for $k \leq n$, for some $n$. The model $\mathfrak{M}_n$ is infinite, since $T$ has no finite models. So it has an elementary extension $\mathfrak{N}_n$ with a new element. The set $\varphi(\mathfrak{M}_n, a_n)$ is finite, so $\varphi(\mathfrak{N}_n, a_n)$ has the same number of elements and is the same set. Hence $\mathfrak{N}_n$ with $P = M_n$ and $c = a_n$ satisfies the finite part.
 

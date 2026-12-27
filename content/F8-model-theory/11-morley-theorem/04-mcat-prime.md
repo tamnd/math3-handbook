@@ -58,11 +58,13 @@ Let $T$ be an ω-stable theory in a countable language, $\mathfrak{M} \models T$
 4. Let $\mathfrak{M}$ be prime over $A$. By @thm:mstr-downward there is $\mathfrak{N} \preccurlyeq \mathfrak{M}$ with $A \subseteq N$ and $\lvert N \rvert \leq \lvert A \rvert + \aleph_0$. The inclusion $A \to N$ is partial elementary, so $\mathfrak{M}$ embeds into $\mathfrak{N}$.
 :::
 
+@fig:mcat-prime shows the construction and the extension of a map.
+
 ::: figure fig:mcat-prime {fig=f8-mcat-prime width=0.95}
 The construction of a model over $A$ in steps, and the extension of a map $f$ along the steps. Each new element $a_\alpha$ has an isolated type over the part to its left, so its image can be found in $\mathfrak{N}$. The picture shows three steps. The construction can go on through limit ordinals.
 :::
 
-In @fig:mcat-prime the lower row can miss a part of $\mathfrak{N}$: the map is an embedding, and it need not be onto. Note also that part 1 finds the constructed model *inside* a given model. If no proper elementary substructure of $\mathfrak{M}$ contains $A$, then $\mathfrak{M}$ itself is constructed over $A$. Section 11.8 uses this.
+The lower row of the figure can miss a part of $\mathfrak{N}$: the map is an embedding, and it need not be onto. Note also that part 1 finds the constructed model *inside* a given model. If no proper elementary substructure of $\mathfrak{M}$ contains $A$, then $\mathfrak{M}$ itself is constructed over $A$. Section 11.8 uses this.
 
 ::: example ex:mcat-acf-prime (Independent numbers in a field)
 Let $K$ be an algebraically closed field of characteristic $0$, and let $A = \{t_1, \dots, t_n\} \subseteq K$ be algebraically independent. Let $k = \mathbb{Q}(t_1, \dots, t_n)$, and let $k^{\mathrm{alg}}$ be its algebraic closure in $K$.
