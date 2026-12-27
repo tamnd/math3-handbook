@@ -12,7 +12,7 @@ The same history describes the idea behind @prop:dhol-oka-map: embed a domain in
 
 ## Where it goes
 
-Chapter 4 replaces the functions $\lvert f \rvert$ by a larger class of functions. This gives a condition of convexity that one can test near each boundary point. It uses @cor:dhol-radius with functions $h$ and with polydiscs in all directions. Chapters 5 and 6 prove that this condition is sufficient.
+Chapter 4 replaces the functions $\lvert f \rvert$ by a larger class of functions. This gives a condition of convexity that one can test near each boundary point. More functions give smaller hulls, so by @thm:dhol-cartan-thullen each domain of holomorphy satisfies it. Chapters 5 and 6 prove that this condition is sufficient.
 
 Section 6.5 approximates functions near a compact set that is its own hull. There the analytic polyhedra of @cor:dhol-polyhedra return. In Chapter 10 holomorphic convexity becomes a part of the definition of a class of complex manifolds.
 

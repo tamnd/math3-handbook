@@ -107,7 +107,7 @@ Let $\Omega = A_0 \cup A_1 \cup A_2$.
 :::
 
 ::: exercise exr:dhol-lean {level=2 lean=true}
-Prove in Lean part 2 of @prop:dhol-hull for $\Omega = \mathbb{C}^n$: if each entire function has at $z$ a modulus that is not larger than its modulus at some point of $K$, then $z$ is in the closed convex hull of $K$. The space $E$ is any complex normed space, and $K$ is any set. The theorem `RCLike.geometric_hahn_banach_closed_point` of Mathlib gives a complex linear function whose real part separates.
+Prove in Lean part 2 of @prop:dhol-hull for $\Omega = \mathbb{C}^n$. The hypothesis: for each entire function $f$ there is a point $w \in K$ with $\lvert f(z) \rvert \le \lvert f(w) \rvert$. The claim: $z$ is in the closed convex hull of $K$. The space $E$ is any complex normed space, and $K$ is any set. The theorem `RCLike.geometric_hahn_banach_closed_point` of Mathlib gives a complex linear function whose real part separates.
 
 ```lean
 import Mathlib.Analysis.Complex.Basic

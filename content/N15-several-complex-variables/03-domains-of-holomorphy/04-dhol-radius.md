@@ -18,7 +18,7 @@ So $\delta_r$ is continuous and positive on $\Omega$, and $\delta_r(K) > 0$ for 
 Let $\Omega \subseteq \mathbb{C}^n$ be open and $K \subset \Omega$ compact. Let $h \in \mathcal{O}(\Omega)$ satisfy $\lvert h \rvert \le \delta_r$ on $K$, and let $a \in \hat K_\Omega$ with $h(a) \ne 0$. Then for each $f \in \mathcal{O}(\Omega)$ the Taylor series of $f$ at $a$ converges normally on each compact subset of the polydisc $P(a, \lvert h(a) \rvert r)$.
 :::
 
-For a constant function $h$ this says: if $0 < t < \infty$ and $t \le \delta_r(K)$, then the Taylor series at each point $a$ of the hull converges on $P(a, tr)$. @fig:dhol-radius shows this case. The function $h$ makes the lemma stronger, and the proof is the same. Chapter 4 needs this stronger form.
+For a constant function $h$ this says: if $0 < t < \infty$ and $t \le \delta_r(K)$, then the Taylor series at each point $a$ of the hull converges on $P(a, tr)$. @fig:dhol-radius shows this case. With a function $h$ the lemma is stronger, and the proof is the same. It then compares $\delta_r$ on the hull with the modulus of any holomorphic function, and not only with constants.
 
 ::: figure fig:dhol-radius {fig=n15-dhol-radius width=0.95 panels=2}
 The Hartogs figure with $a = 0.4$ and $b = 0.6$, in the plane of $\lvert z \rvert$ and $\lvert w \rvert$. The compact set $K$ is the circle $z = 0.7$, $\lvert w \rvert = 0.8$. Left: around each point of $K$ there is a bidisc of radius 0.2 in $H$. Right: a point of the hull with $\lvert w \rvert = 0.65$, close to the boundary. All Taylor series at this point converge on the bidisc of the same radius 0.2, which leaves $H$.

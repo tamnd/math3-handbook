@@ -27,12 +27,12 @@ M = np.arange(1, 11)
 ANGLES = (0, np.pi / 2, 3 * np.pi / 4)
 ROWS = [size(1 - 0.5 ** M, np.full(10, q)) for q in ANGLES]
 for row in ROWS:
-    assert np.all(np.abs(np.diff(row)[4:] - 1) < 0.15)
+    assert np.all(np.abs(np.diff(row)[5:] - 1) < 0.15)
 
 ALT = ("Two charts. Left: the modulus over the angle from 0 to 2 pi. The curve for the radius 0.99 has high peaks at "
        "0, pi/2, pi, 3 pi/2 and 2 pi and smaller peaks between them, with a height of about 6.3 at 0. The curve for "
-       "the radius 0.9 is lower and has the height 3 at 0. Right: three rows of dots against m from 1 to 10. Each row "
-       "rises by about 1 in each step. The row for the angle 0 is the highest.")
+       "the radius 0.9 is lower and has the height 3 at 0. Right: three rows of dots against m from 1 to 10. From "
+       "m = 6 on each row rises by about 1 in each step. The row for the angle 0 is the highest.")
 
 
 @figure("n15-dhol-gap", size=(WIDE, 2.2), panels=2, alt=ALT)

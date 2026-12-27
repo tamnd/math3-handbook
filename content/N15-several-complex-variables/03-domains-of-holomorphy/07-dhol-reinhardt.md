@@ -34,7 +34,7 @@ So $\hat K_\Omega \subseteq L$, and $\hat K_\Omega$ is compact by @prop:dhol-hul
 **(3) implies (2).** This is @prop:hart-log-convex.
 :::
 
-Now the first question has an answer. Let $\Omega$ be a Reinhardt domain that meets each plane $z_j = 0$. The domain $\hat\Omega$ of @thm:hart-reinhardt is complete and logarithmically convex. By the theorem it is a domain of holomorphy, and some $F \in \mathcal{O}(\hat\Omega)$ stops at its whole boundary. So the function $F$ on $\Omega$ extends to $\hat\Omega$ and no further. In this sense one cannot go further than $\hat\Omega$.
+Now the first question has an answer. Let $\Omega$ be a Reinhardt domain that meets each plane $z_j = 0$. The domain $\hat\Omega$ of @thm:hart-reinhardt is complete and logarithmically convex. By the theorem it is a domain of holomorphy, and some $F \in \mathcal{O}(\hat\Omega)$ stops at its whole boundary. So the restriction of $F$ to $\Omega$ extends to $\hat\Omega$ and no further.
 
 The proof is also a method. To see that a point is outside a hull, search for a monomial.
 
@@ -66,9 +66,7 @@ The sets $\log \lvert \Omega \rvert$ of four complete Reinhardt domains, with $s
 :::
 
 ::: example ex:dhol-ellipsoid (Ellipsoids)
-Let $p_1, \ldots, p_n > 0$ and $E = \{ z : \sum_j \lvert z_j \rvert^{p_j} < 1 \}$. This is a complete Reinhardt domain, and
-$$ \log \lvert E \rvert = \Bigl\{ s \in \mathbb{R}^n : \sum_j e^{p_j s_j} < 1 \Bigr\} . $$
-The function on the left side of the inequality is convex, so the set is convex. Thus $E$ is a domain of holomorphy for all exponents. For $p_1 = 2$ and $p_2 = 4$ it is the ellipsoid in @fig:dhol-reinhardt. For $p_1 = p_2 = \frac12$ the domain is not convex: the points $(0.9, 0)$ and $(0, 0.9)$ belong to it, but their midpoint does not, since $2 \sqrt{0.45} \approx 1.34$.
+Let $p_1, \ldots, p_n > 0$ and $E = \{ z : \sum_j \lvert z_j \rvert^{p_j} < 1 \}$. This is a complete Reinhardt domain, and $\log \lvert E \rvert$ is the set of all $s \in \mathbb{R}^n$ with $\sum_j e^{p_j s_j} < 1$. The function on the left side of the inequality is convex, so the set is convex. Thus $E$ is a domain of holomorphy for all exponents. For $p_1 = 2$ and $p_2 = 4$ it is the ellipsoid in @fig:dhol-reinhardt. For $p_1 = p_2 = \frac12$ the domain is not convex: the points $(0.9, 0)$ and $(0, 0.9)$ belong to it, but their midpoint does not, since $2 \sqrt{0.45} \approx 1.34$.
 :::
 
 ::: example ex:dhol-corner (A region without a function)
@@ -78,9 +76,7 @@ Let $\Omega = \{ (z, w) : \lvert z \rvert < 1 \text{ or } \lvert w \rvert < 1 \}
 ::: example ex:dhol-series (A power series for the third domain)
 The hull of the two bidiscs in @ex:hart-bidiscs is $G = \{ \lvert z \rvert < 2, \lvert w \rvert < 2, \lvert zw \rvert < 2 \}$. The power series
 $$ \sum_{k \ge 0} \Bigl( \frac z2 \Bigr)^k + \sum_{k \ge 0} \Bigl( \frac w2 \Bigr)^k + \sum_{k \ge 0} \Bigl( \frac{zw}{2} \Bigr)^k $$ {#eq:dhol-three}
-converges exactly on $G$: the sum of the absolute values consists of three geometric series with the ratios $\frac{\lvert z \rvert}2$, $\frac{\lvert w \rvert}2$ and $\frac{\lvert zw \rvert}2$. Its sum is
-$$ \frac{2}{2 - z} + \frac{2}{2 - w} + \frac{2}{2 - zw} , $$
-and it is rational. It extends across most boundary points of $G$. So $G$ is the domain of convergence of this series, but not the domain of existence of its sum. Another series has both properties, by the theorem.
+converges exactly on $G$: the sum of the absolute values consists of three geometric series with the ratios $\frac{\lvert z \rvert}2$, $\frac{\lvert w \rvert}2$ and $\frac{\lvert zw \rvert}2$. Its sum $\frac{2}{2 - z} + \frac{2}{2 - w} + \frac{2}{2 - zw}$ is rational. It extends across most boundary points of $G$. So $G$ is the domain of convergence of this series, but not the domain of existence of its sum. Another series has both properties, by the theorem.
 :::
 
 The theorem needs a complete domain. The set $\Delta^2 \setminus \{0\}$ has the same image in the plane of the logarithms as $\Delta^2$, and this image is convex. But $\Delta^2 \setminus \{0\}$ is not a domain of holomorphy, by @ex:dhol-center.

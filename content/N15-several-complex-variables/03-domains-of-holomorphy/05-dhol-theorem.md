@@ -40,8 +40,7 @@ $$ \lvert f(z_k) \rvert \ge c_k - \sum_{i < k} \lvert f_i(z_k) \rvert - \sum_{i 
 
 **(3) implies (5), the choice of points.** For $\Omega = \emptyset$ and $\Omega = \mathbb{C}^n$ each function will do. Let $\Omega$ be a different set. Use the radii $r = (1, \ldots, 1)$ and write $\delta = \delta_r$ and $\lVert z \rVert = \max_j \lvert z_j \rvert$. For $a \in \Omega$ let $D_a = P(a, \delta(a) r)$ be the largest polydisc of this shape with center $a$ in $\Omega$. Its closure contains a point that is not in $\Omega$. So $D_a$ does not lie in any compact subset of $\Omega$, and in particular in no $K_j$.
 
-The points of $\Omega$ with rational real and imaginary parts form a countable set. Let $a_1, a_2, \ldots$ be a sequence that contains each of them infinitely often. For each $j$ choose a point
-$$ z_j \in D_{a_j} \setminus K_j . $$
+The points of $\Omega$ with rational real and imaginary parts form a countable set. Let $a_1, a_2, \ldots$ be a sequence that contains each of them infinitely often. For each $j$ choose a point $z_j \in D_{a_j} \setminus K_j$.
 
 **The functions.** By @eq:dhol-peak there is $h_j \in \mathcal{O}(\Omega)$ with $h_j(z_j) = 1$ and $\lvert h_j \rvert \le 2^{-j}$ on $K_j$. Let $\Omega_j$ be the component of $\Omega$ that contains $z_j$. Change $h_j$ to 0 on all other components. The function stays holomorphic, and the two properties stay true. If now $h_j = 1$ on all of $\Omega_j$, then $K_j$ does not meet $\Omega_j$, and we replace $h_j$ on $\Omega_j$ by $e^{\zeta_1 - b_1}$, where $\zeta_1$ is the first coordinate and $b_1$ is its value at $z_j$. So we may assume that $h_j$ is not the constant 1 on any component of $\Omega$. Put
 $$ f = \prod_{j \ge 1} (1 - h_j)^j . $$ {#eq:dhol-product}
@@ -69,7 +68,7 @@ The theorem compares a condition on the boundary, with sets $V$ and $W$, and a c
 The theorem also answers the questions of Section 3.1. The ball $B_n$ is convex, and the closed convex hull of a compact $K \subset B_n$ lies in a smaller ball. So $B_n$ is holomorphically convex, and there is one function on it that stops at each point of the sphere. The third kind of set, where each function extends but not all to the same place, does not exist. If no function stops at the whole boundary, then (5) is false, so (1) is false, and there are $V$ and $W$ that serve for all functions.
 
 ::: remark rem:dhol-boundary (What is still missing)
-The hull is defined by all functions in $\mathcal{O}(\Omega)$. So the theorem does not tell us from the shape of the boundary whether $\Omega$ is a domain of holomorphy. This is the problem of Levi. Chapter 4 finds a geometric condition that follows from (2), and Chapter 6 proves that it is sufficient.
+The hull is defined by all functions in $\mathcal{O}(\Omega)$. So the theorem does not tell us from the shape of the boundary whether $\Omega$ is a domain of holomorphy. This is the problem of Levi. Chapter 4 finds a geometric condition that follows from (3), and Chapter 6 proves that it is sufficient.
 :::
 
 ::: check chk:dhol-theorem

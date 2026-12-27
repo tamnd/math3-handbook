@@ -38,9 +38,7 @@ By @thm:dhol-cartan-thullen we may use the hulls. Let $K$ be a nonempty compact 
 
 *Part 5.* Composition with $F$ is a bijection between $\mathcal{O}(\Omega')$ and $\mathcal{O}(\Omega)$. So $F$ maps the hull of $F^{-1}(K)$ onto the hull of $K$. The continuous image of a compact set is compact.
 
-*Part 6.* On $K \subset P$ we have $\lvert f_j \rvert \le q$ for all $j$ with one number $q < 1$. So the hull of $K$ in $P$ lies in
-$$ Q = \{ z \in \overline P : \lvert f_j(z) \rvert \le q \text{ for all } j \} . $$
-The set $Q$ is compact, since $\overline P \subset \Omega$ is compact. We show that $Q \subseteq P$. A point $z \in Q$ belongs to the set $N$ of @eq:dhol-polyhedron. The component of $N$ that contains $z$ is a neighborhood of $z$, and $z \in \overline P$, so this component meets $P$. Since $P$ is a union of components, it contains the whole component. So $z \in P$.
+*Part 6.* On $K \subset P$ we have $\lvert f_j \rvert \le q$ for all $j$ with one number $q < 1$. So the hull of $K$ in $P$ lies in the set $Q$ of all $z \in \overline P$ with $\lvert f_j(z) \rvert \le q$ for all $j$. The set $Q$ is compact, since $\overline P \subset \Omega$ is compact. We show that $Q \subseteq P$. A point $z \in Q$ belongs to the set $N$ of @eq:dhol-polyhedron. The component of $N$ that contains $z$ is a neighborhood of $z$, and $z \in \overline P$, so this component meets $P$. Since $P$ is a union of components, it contains the whole component. So $z \in P$.
 :::
 
 Part 4 gives many sets at once. If $\Omega$ is a domain of holomorphy and $f, f_1, \ldots, f_m \in \mathcal{O}(\Omega)$, then the sets
@@ -61,9 +59,7 @@ The last claim is the case $U = \Omega$ with $\hat K_\Omega$ in place of $K$.
 
 ## Unions and neighborhoods
 
-Unions behave badly. The Hartogs figure @eq:dhol-figure is the union of
-$$ \{ \lvert z \rvert < a , \lvert w \rvert < 1 \} \quad \text{and} \quad \{ \lvert z \rvert < 1 , b < \lvert w \rvert < 1 \} . $$
-Both are products of plane sets, so they are domains of holomorphy. Their union is not. For an increasing sequence of domains of holomorphy the union is again one. This is a theorem of Behnke and Stein, and it is proved in Section 6.4.
+Unions behave badly. The Hartogs figure @eq:dhol-figure is the union of $\{ \lvert z \rvert < a , \lvert w \rvert < 1 \}$ and $\{ \lvert z \rvert < 1 , b < \lvert w \rvert < 1 \}$. Both are products of plane sets, so they are domains of holomorphy. Their union is not. For an increasing sequence of domains of holomorphy the union is again one. This is a theorem of Behnke and Stein, and it is proved in Section 6.4.
 
 A closed ball has small neighborhoods that are domains of holomorphy, namely larger balls. We could expect the same for the closure of each bounded domain of holomorphy. The next example shows that this is false.
 
@@ -74,7 +70,7 @@ In the plane of $\lvert z \rvert$ and $\lvert w \rvert$ it is a triangle (@fig:d
 
 *Claim.* Let $f$ be holomorphic on an open set $U \supseteq \overline T$. Then there is $F \in \mathcal{O}(\Delta^2)$ with $F = f$ on $T$.
 
-The point 0 lies in $\overline T$, so $U$ contains a bidisc $\{ \lvert z \rvert < \varepsilon, \lvert w \rvert < \varepsilon \}$ with $\varepsilon < 1$. For $\varepsilon \le c < 1$ let
+The point 0 lies in $\overline T$, so $U$ contains a bidisc $\{ \lvert z \rvert < \varepsilon, \lvert w \rvert < \varepsilon \}$ with $\varepsilon < 1$. For $\varepsilon < c < 1$ let
 $$ H_c = \{ (z, w) : \lvert z \rvert < c , \ \lvert w \rvert < 1 , \ \lvert z \rvert < \varepsilon \text{ or } \lvert w \rvert > c \} . $$
 Then $H_c \subseteq U$. A point of $H_c$ with $\lvert z \rvert < \lvert w \rvert$ is in $T$. The other points of $H_c$ have $\lvert w \rvert \le \lvert z \rvert < c$. So $\lvert z \rvert < \varepsilon$ and $\lvert w \rvert < \varepsilon$, and they lie in the small bidisc. By @thm:hart-figure there is a function $F_c$, holomorphic for $\lvert z \rvert < c$ and $\lvert w \rvert < 1$, with $F_c = f$ on $H_c$. The set $T_c = \{ (z, w) \in T : \lvert z \rvert < c \}$ is connected: from each of its points $(z, w)$ a segment leads to $(0, w)$, and the points $(0, w)$ with $0 < \lvert w \rvert < 1$ form a connected set. So $F_c = f$ on $T_c$ by @thm:hsev-identity. For $c < c'$ the functions $F_c$ and $F_{c'}$ agree on $T_c$, and so where both are defined. Together they give $F$ on $\Delta^2$.
 
