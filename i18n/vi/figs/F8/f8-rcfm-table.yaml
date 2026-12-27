@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-rcfm-table.py in Vietnamese.
+alt:
+  f8-rcfm-table: "Ba đồ thị theo x từ -0.6 đến 1.6: đường thẳng y = x, đường thẳng y = x - 1 và parabol y = x^2 - x, âm giữa 0 và 1. Phía dưới trục, năm ô được đánh dấu: khoảng bên trái 0, điểm 0, khoảng từ 0 đến 1, điểm 1 và khoảng bên phải 1. Dưới các ô là các dấu của x^2 - x: cộng, 0, trừ, 0, cộng."

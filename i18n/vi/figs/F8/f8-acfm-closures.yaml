@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-acfm-closures.py in Vietnamese.
+alt:
+  f8-acfm-closures: "Bốn khung lồng nhau, kể từ trong ra: F_3(t), dcl(A), acl(A), K. Điểm t nằm trong F_3(t). Căn bậc ba của t nằm trong dcl(A) và ngoài F_3(t). Một căn bậc hai của t nằm trong acl(A) và ngoài dcl(A). Một phần tử siêu việt s nằm trong K và ngoài acl(A)."

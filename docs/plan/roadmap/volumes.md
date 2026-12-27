@@ -10,9 +10,9 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,964 |
-| graduate | 86 | 37,931 |
+| graduate | 86 | 37,933 |
 | research | 137 | 55,600 |
-| total | 302 | 123,291 |
+| total | 302 | 123,293 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,300 |
-| P Probability and statistics | 19 | 7,946 |
+| P Probability and statistics | 19 | 7,948 |
 | C Computation and applications | 42 | 17,718 |
 | X Frontiers | 15 | 6,250 |
 
@@ -200,7 +200,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D16](D-discrete.md#d16-pseudorandomness) | Pseudorandomness | D5, D14 | 400 |
 | [P5](P-probability.md#p5-information-theory) | Information Theory | P1, N3 | 475 |
 | [P6](P-probability.md#p6-stochastic-calculus) | Stochastic Calculus | P4, N7 | 450 |
-| [P7](P-probability.md#p7-mathematical-statistics) | Mathematical Statistics | P2, P8 | 450 |
+| [P7](P-probability.md#p7-mathematical-statistics) | Mathematical Statistics | P2, P8 | 452 |
 | [P8](P-probability.md#p8-high-dimensional-probability) | High-Dimensional Probability | P3, N7 | 400 |
 | [C7](C-computation.md#c7-combinatorial-optimization) | Combinatorial Optimization | C4, D3, D12 | 450 |
 | [C10](C-computation.md#c10-numerical-pde) | Numerical PDE | N11, C3 | 450 |

@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-rcfm-infinite.py in Vietnamese.
+'real numbers': 'các số thực'
+'larger than every real number': 'lớn hơn mọi số thực'
+alt:
+  f8-rcfm-infinite: "Một đường thẳng nằm ngang. Phần bên trái có các số thực -1, 0, 1 và 2, và một điểm 1/t nằm sát bên phải 0. Tiếp theo là một khe chấm chấm. Phần bên phải, sau khe, có các điểm t, t + 1, 2t và t^2. Một dấu ngoặc dưới phần bên trái ghi “các số thực”; một dấu ngoặc dưới phần bên phải ghi “lớn hơn mọi số thực”."

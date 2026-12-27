@@ -14,8 +14,8 @@ CUT = {1: "0.05", 2: "0.025", 3: "0.0167"}
 W, H = 1.12, 0.27
 
 ALT = ("Seven boxes in three rows. The top box is the set of the hypotheses 1, 2, 3. The middle row has the three pairs and the bottom "
-       "row the three single hypotheses. Lines join each set to its subsets. All boxes are tinted except the pair 2, 3, where 0.03 is "
-       "larger than 0.025.")
+       "row the three single hypotheses. Lines join each set to its subsets with one element fewer. "
+       "All boxes are tinted except the pair 2, 3, where 0.03 is larger than 0.025.")
 
 
 @figure("p7-mltp-closure", size=(FULL, 2.5), aspect="auto", alt=ALT)
