@@ -32,7 +32,7 @@ The system @eq:mati-two-systems is totally dual integral. Its solutions form the
 The idea is to replace a dual solution by one that uses only two chains of sets. Then the matrix is totally unimodular. @fig:mati-chain shows one replacement.
 
 ::: figure fig:mati-chain {fig=c7-mati-chain width=0.95}
-Two dual solutions for the graph of the table and its rank $r_1$. (a) The sets $S = \{a, b, c\}$ and $T = \{c, d, e\}$ cross. They have the factors 2 and 3, and the value is $2 \cdot 2 + 3 \cdot 2 = 10$. (b) The chain $S \cap T \subset T \subset S \cup T$ with the factors 2, 1, 2 gives each edge the same sum, and the value is $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 = 10$.
+Two dual solutions for the graph of the table and its rank $r_1$, with the new weights 2, 2, 5, 3, 3 for $a, b, c, d, e$. (a) The sets $S = \{a, b, c\}$ and $T = \{c, d, e\}$ cross. They have the factors 2 and 3, and the value is $2 \cdot 2 + 3 \cdot 2 = 10$. (b) The chain $S \cap T \subset T \subset S \cup T$ with the factors 2, 1, 2 gives each edge the same sum, and the value is $2 \cdot 1 + 1 \cdot 2 + 2 \cdot 3 = 10$.
 :::
 
 ::: proof
