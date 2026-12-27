@@ -27,7 +27,7 @@ This is **Assouad's lemma**. The worst risk is at least the mean, so the right s
 
 Take all functions $f_w$ of @eq:mnlb-many-bumps. By @eq:mnlb-hamming-loss the condition holds with $4 s^2 = L_1^2 \kappa \, m^{-2\beta - 1}$. For neighbours the relative entropy of the samples is at most $\frac{2n}{b} L_1^2 \kappa \, m^{-2\beta - 1}$. Let $m$ be the least integer with $m^{2\beta + 1} \ge \frac4b L_1^2 \kappa \, n$. Then the relative entropy is at most $\frac12$, so $\delta \le \frac12$ by Pinsker's inequality. The lemma gives the lower bound
 $$ \frac m2 \cdot \frac{L_1^2 \kappa}{4} m^{-2\beta - 1} \cdot \frac12 = \frac{L_1^2 \kappa}{16} \, m^{-2\beta} $$ {#eq:mnlb-second-proof}
-for the worst integrated error. We needed neither @lem:mnlb-fano nor @lem:mnlb-varshamov-gilbert.
+for the worst integrated error.
 
 ::: example ex:mnlb-constants (Constants for functions with a Lipschitz bound)
 Let $\beta = 1$ in the regression model with errors from $N(0, \sigma^2)$. We give the bounds for $n \to \infty$, for the integrated error over $[0, 1]$, as multiples of $L^{2/3} (\sigma^2/n)^{2/3}$.

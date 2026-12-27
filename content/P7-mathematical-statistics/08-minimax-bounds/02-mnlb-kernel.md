@@ -87,8 +87,6 @@ Three estimates from one sample with $n = 200$ and the normal kernel (solid), wi
 
 ## The constant for one density
 
-For a single density we can say more in the limit.
-
 ::: proposition prop:mnlb-mise (The integrated error of one density) {lean="none: Mathlib has no kernel estimates of densities"}
 Let $K$ be a kernel of order $2$ with $\int K^2 < \infty$ and $\kappa = \int u^2 K(u) \, du \neq 0$. Let $f$ be a density with $\int f^2 < \infty$ whose derivative $f'$ is absolutely continuous with $0 < \int (f'')^2 < \infty$. If $h \to 0$ and $nh \to \infty$, then
 $$ E \int (\hat f_h - f)^2 \, dx = \frac{\int K^2}{nh} + \frac{h^4}{4} \kappa^2 \int (f'')^2 \, dx + o \Big( \frac{1}{nh} + h^4 \Big) . $$ {#eq:mnlb-mise}

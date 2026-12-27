@@ -2,7 +2,7 @@
 title: A rule that does not know the smoothness
 ---
 
-The projection of Section 8.7 needs $\beta$ and $Q$, and nobody knows them. An **adaptive estimator** for a family of classes does not use the class, and its worst risk over each of them has the minimax rate. We build a rule that comes near to this aim.
+The projection of Section 8.7 needs $\beta$ and $Q$, and nobody knows them. An **adaptive estimator** for a family of classes does not use the class, and its worst risk over each of them has the minimax rate.
 
 ## Soft thresholds
 

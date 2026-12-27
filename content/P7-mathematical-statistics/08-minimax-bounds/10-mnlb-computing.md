@@ -15,7 +15,7 @@ $$ \mathrm{CV}(h) = \int \hat f_h^2 \, dx - \frac2n \sum_{i=1}^n \hat f_{h, -i}(
 
 The integrated squared error is $\int \hat f_h^2 - 2 \int \hat f_h f + \int f^2$. The last term does not depend on $h$. Given the other data, the mean of $\hat f_{h, -i}(X_i)$ is $\int \hat f_{h, -i} f$. And the mean of $\hat f_h(x)$ does not depend on $n$, so $E \int \hat f_{h, -i} f = E \int \hat f_h f$. Hence for square integrable $f$ and $K$
 $$ E \, \mathrm{CV}(h) = E \int (\hat f_h - f)^2 \, dx - \int f^2 \, dx . $$ {#eq:mnlb-cv-mean}
-So for each fixed $h$ the criterion is right in the mean, up to a constant. The integral of the square is a sum over pairs:
+The integral of the square is a sum over pairs:
 
 ```go file=examples/P7/rates/rates.go region=cv
 n := float64(len(x))
@@ -43,7 +43,7 @@ The chosen bandwidth depends on the data, so @eq:mnlb-cv-mean says nothing about
 | $1.06 \, S \, n^{-1/5}$, with the standard deviation $S$ of the sample | $0.0057$ | $0.0002$ |
 | best fixed value $0.445$ | $0.0053$ | $0.0002$ |
 
-The exact value for the last line is $0.00541$. The chosen bandwidths have the mean $0.42$ and the standard deviation $0.13$. So for normal data the rule with $1.06$ is better. But this rule has the shape of the normal law built in, and for a density with two peaks it takes a bandwidth that is too large. Cross-validation does not know the shape.
+The exact value for the last line is $0.00541$. The chosen bandwidths have the mean $0.42$ and the standard deviation $0.13$. So for normal data the rule with $1.06$ is better. But this rule has the shape of the normal law built in, and for a density with two peaks it takes a bandwidth that is too large.
 
 ## The slope
 

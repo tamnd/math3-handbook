@@ -72,7 +72,7 @@ $$ n \int \frac{(f_w - f_{w'})^2}{f_{w'}} \, dx \le \frac{2n}{b} L_1^2 \kappa \,
 *Regression.* Take $g_w = G_w$. The relative entropy of two normal laws with the variance $\sigma^2$ is the squared difference of the means, divided by $2 \sigma^2$. So for the sample it is $\frac{1}{2\sigma^2} \sum_i (g_w - g_{w'})(x_i)^2 \le \frac{n}{2\sigma^2} L_1^2 m^{-2\beta}$. This has the form $n C' m^{-2\beta}$, and the rest of the proof does not change.
 :::
 
-By @thm:mnlb-kernel-upper and @thm:mnlb-local-polynomial the integrated error over $[0, 1]$ of a good method has the order $n^{-2\beta/(2\beta + 1)}$ uniformly over the class. So this is the minimax rate also here. The number of bumps has the order $n^{1/(2\beta + 1)}$.
+By @thm:mnlb-kernel-upper and @thm:mnlb-local-polynomial the integrated error over $[0, 1]$ of a good method has the order $n^{-2\beta/(2\beta + 1)}$ uniformly over the class. So this is the minimax rate also here.
 
 ::: check chk:mnlb-fano
 1. What does @lem:mnlb-fano say for $M = 2$? Is it useful?

@@ -18,7 +18,7 @@ For the density, half the error costs about $2.5$ times the data. The factor fal
 
 ## The method or the problem?
 
-Perhaps a cleverer method has an error of the order $\frac1n$. To decide this we need a statement about all methods, and its first idea is short. Suppose that two densities differ at a point $x_0$ by $2s$, but that no test can tell them apart from $n$ observations. Then no estimate of the value at $x_0$ can be near the true value under both. An estimate with a small error would be such a test.
+Perhaps a cleverer method has an error of the order $\frac1n$. We need a statement about all methods. Suppose that two densities differ at a point $x_0$ by $2s$, but that no test can tell them apart from $n$ observations. Then no estimate of the value at $x_0$ can be near the true value under both. An estimate with a small error would be such a test.
 
 So a bound for all tests, as in Section 4.9, gives a bound for all estimates. The answer will be that the exponent $\frac45$ belongs to the problem: over a class of densities with one bound for the second derivative, no method has a better one.
 

@@ -48,7 +48,7 @@ For $h = n^{-1/(2\beta + 1)}$ the right side has the order $n^{-2\beta/(2\beta +
 Let $q$ be Taylor's polynomial of $g$ at $x$ with the degree $l$, so $q(x) = g(x)$. By part 2 the bias is $\sum_i w_i \big( g(x_i) - q(x_i) \big)$. Only terms with $\lvert x_i - x \rvert \le h$ count. By @eq:mnlb-taylor the bias is at most $\frac{L}{l!} h^\beta \sum_i \lvert w_i \rvert \le \frac{CL}{l!} h^\beta$ in absolute value. The variance is at most $\sigma^2 \sum_i w_i^2 \le \sigma^2 \max_i \lvert w_i \rvert \sum_i \lvert w_i \rvert \le \frac{\sigma^2 C^2}{nh}$.
 :::
 
-The proof has no special case for $x = 0$ or $x = 1$. But a local mean, the case $l = 0$, has a problem there (@fig:mnlb-endpoint).
+The ends need no special case here. But a local mean has a problem there (@fig:mnlb-endpoint).
 
 ::: example ex:mnlb-endpoint (The left end)
 Let $g(x) = (1 + x)^2$, so $g(0) = 1$. Give equal weights to the points in $[0, h]$, and let $n$ be so large that sums are integrals. The mean of the observations at $x = 0$ has the expected value $\frac1h \int_0^h (1 + t)^2 \, dt = 1 + h + \frac{h^2}{3}$. So its bias has the order $h$, although $g$ is smooth. The local line has the weight function $\frac1h (4 - 6u)$ with $u = \frac th$, because $\int_0^1 (4 - 6u) \, du = 1$ and $\int_0^1 (4 - 6u) u \, du = 0$. Its expected value is

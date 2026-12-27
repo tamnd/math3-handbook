@@ -57,7 +57,7 @@ For $\varepsilon \le 1$ this is at most $\frac{3.46}{n (e^\varepsilon - 1)^2}$.
 So for $\varepsilon \le 1$ no private method has a better order than $\frac{1}{n (e^\varepsilon - 1)^2}$, and Warner's method has this order (@fig:mnlb-privacy).
 
 ::: example ex:mnlb-private-survey (What is a private answer worth?)
-Let $\pi = \frac12$. An open answer has the variance $\frac14$, and a private one $\frac14 \big( \frac{e^\varepsilon + 1}{e^\varepsilon - 1} \big)^2$. For $\varepsilon = 1$ the ratio is $4.683$. So $1000$ private answers are worth $214$ open ones, and one private answer is worth $0.21$ of an open one. For $\varepsilon = 0.1$ the chance of a true answer is $0.525$, and the ratio is $400.7$.
+Let $\pi = \frac12$. An open answer has the variance $\frac14$, and a private one $\frac14 \big( \frac{e^\varepsilon + 1}{e^\varepsilon - 1} \big)^2$. For $\varepsilon = 1$ the ratio is $4.683$. So $1000$ private answers are worth $214$ open ones, and one private answer is worth $0.21$ of an open one. For $\varepsilon = 0.1$ the ratio is $400.7$.
 :::
 
 ::: figure fig:mnlb-privacy {fig=p7-mnlb-privacy width=0.8}

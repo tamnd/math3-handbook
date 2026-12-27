@@ -42,7 +42,7 @@ Pinsker's inequality is enough for the order. The relative entropy of the sample
 The true minimax risk is $\frac1n$ (@prop:dcsn-mean-minimax). So two points find the rate, but not the constant. For the constant one needs a prior on the whole line, as in Section 2.4.
 :::
 
-For the squared distance one factor $2$ is lost in the test. Indeed $d(T, q_0)^2 + d(T, q_1)^2 \ge \frac12 (2s)^2$ at each sample. If $p_0$ and $p_1$ are densities of the two laws, then the sum of the risks is at least $\int 2s^2 \min(p_0, p_1) \, d\mu$. So
+For the squared distance the test loses a factor $2$. Indeed $d(T, q_0)^2 + d(T, q_1)^2 \ge \frac12 (2s)^2$ at each sample. If $p_0$ and $p_1$ are densities of the two laws, then the sum of the risks is at least $\int 2s^2 \min(p_0, p_1) \, d\mu$. So
 $$ \max_{i = 0, 1} E_{\theta_i} \, d \big( T, q(\theta_i) \big)^2 \ge s^2 \Big( 1 - d_{TV} \big( P_{\theta_0}, P_{\theta_1} \big) \Big) . $$ {#eq:mnlb-direct}
 For the normal mean this gives $\frac{0.331}{n}$. But the way through tests extends to many hypotheses.
 

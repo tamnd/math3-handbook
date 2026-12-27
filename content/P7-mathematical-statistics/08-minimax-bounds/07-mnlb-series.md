@@ -32,7 +32,7 @@ With $\varepsilon^2 = \frac{\sigma^2}{n}$ the rate is $n^{-2\beta/(2\beta + 1)}$
 
 ## The best linear rule
 
-The projection keeps a coefficient or drops it. It is better to shrink the coefficients step by step. Let $t_+ = \max(t, 0)$.
+It is better to shrink the coefficients step by step than to keep or drop them. Let $t_+ = \max(t, 0)$.
 
 ::: proposition prop:mnlb-linear-minimax (Linear minimax rule for an ellipsoid) {lean="none: Mathlib has no sequence model"}
 Let $0 < a_1 \le a_2 \le \cdots$ with $a_j \to \infty$, and let $\Theta = \{\theta : \sum_j a_j^2 \theta_j^2 \le Q\}$. There is one number $\mu > 0$ with
