@@ -5046,6 +5046,51 @@
     vi: []
   home: P5/09-channel-coding/08-ccth-separation
   prerequisites: [random-coding, entropy-rate]
+- id: differential-entropy
+  term:
+    en: differential entropy
+    vi: entropy vi phân
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/02-gchn-entropy
+  prerequisites: [shannon-entropy, density]
+- id: gaussian-channel
+  term:
+    en: Gaussian channel
+    vi: kênh Gauss
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/04-gchn-channel
+  prerequisites: [channel-code, normal-distribution, differential-entropy]
+- id: power-constraint
+  term:
+    en: power constraint
+    vi: ràng buộc công suất
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/04-gchn-channel
+  prerequisites: [gaussian-channel]
+- id: signal-to-noise-ratio
+  term:
+    en: signal-to-noise ratio
+    vi: tỉ số tín hiệu trên nhiễu
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/04-gchn-channel
+  prerequisites: [gaussian-channel, power-constraint]
+- id: entropy-power-inequality
+  term:
+    en: entropy power inequality
+    vi: bất đẳng thức công suất entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/10-gaussian-channel/08-gchn-epi
+  prerequisites: [differential-entropy]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process

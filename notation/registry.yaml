@@ -654,6 +654,9 @@ symbols:
     concept: cofactor
     volume: A1
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the largest sum of the bits of a channel with a band, in bits for each second, as C_W; with a number as index the bits of one of several channels'
+        concept: gaussian-channel
       - scope: P5/05-source-coding
         meaning: 'the sum of the counts of the letters before a, as C_a'
       - meaning: the cycle graph with n vertices, as C_n
@@ -1002,6 +1005,9 @@ symbols:
     concept: projection-matrix
     volume: A1
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the power of the signal, the limit for the mean square of the letters of a word'
+        concept: power-constraint
       - scope: C3/13-preconditioning
         meaning: 'the block diagonal preconditioner $\operatorname{diag}(A, S)$'
       - scope: G5/06-singular-homology
@@ -4099,6 +4105,8 @@ symbols:
     concept: picard-iteration
     volume: N1
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the density of the normal law with the mean 0 and the variance N, as \varphi_N'
       - scope: P5/08-fano-converse
         meaning: 'the bound h(e) + e log(k - 1) of Fano for k letters, as \varphi_k(e)'
         concept: fano-inequality
@@ -5607,6 +5615,9 @@ symbols:
     concept: cantor-set
     volume: N3
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the capacity of the Gaussian channel, in bits for each use'
+        concept: gaussian-channel
       - scope: P5/07-channel-capacity
         meaning: 'the capacity of a channel, in bits for each use'
         concept: channel-capacity
@@ -6351,6 +6362,9 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the differential entropy of a variable with a density, in bits, as h(X)'
+        concept: differential-entropy
       - scope: P5/02-divergence-information
         meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
       - scope: T4
@@ -10833,6 +10847,9 @@ symbols:
     concept: curve-conductor
     volume: T4
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the power of the noise, the variance of the noise in one use'
+        concept: gaussian-channel
       - scope: P4/05-poisson-processes
         meaning: a point process, a random counting measure; N(A) is its count in A
       - scope: D5/06-cyclic-codes
@@ -10970,6 +10987,9 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the number in the strong converse of the Gaussian channel; nV bounds the variance of the whole sum'
+        concept: gaussian-channel
       - scope: P5/09-channel-coding
         meaning: 'the dispersion of a channel, the least variance of the information density over the best input laws'
         concept: channel-dispersion
@@ -11460,6 +11480,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the width of a band of frequencies, in Hz'
       - scope: T8/07-siegels-lemma
         meaning: 'the determinant P_0P_1'' - P_0''P_1'
       - scope: N12/11-trace-ideals-weyl-law
@@ -13322,6 +13344,8 @@ symbols:
     meaning: the angular frequency of an oscillator
     volume: C8
     local:
+      - scope: P5/10-gaussian-channel
+        meaning: 'the water level of the best shares of a power among several channels'
       - scope: C8/10-liouville-arnold
         meaning: the frequency vector of a quasi-periodic motion
       - scope: P4/05-poisson-processes
@@ -17639,6 +17663,16 @@ symbols:
     volume: P5
   - latex: 'M^*(.)'
     meaning: 'the largest size of a code of length n with an average error of at most \delta, as M^*(n, \delta)'
+    volume: P5
+  # P5 Information Theory, Chapter 10
+  - latex: 'X^\Delta'
+    meaning: 'the cell of the width \Delta in which the variable X lies'
+    volume: P5
+  - latex: 'N_0'
+    meaning: 'the power of the noise in a band of 1 Hz'
+    volume: P5
+  - latex: 'E_b'
+    meaning: 'the energy for one bit, the power divided by the bits in a second'
     volume: P5
   # F9 Forcing, Chapter 9
   - latex: '\mathrm{MA}(.)'
