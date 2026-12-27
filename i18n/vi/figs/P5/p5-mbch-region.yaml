@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-mbch-region.py in Vietnamese.
+alt:
+  p5-mbch-region: "Trục ngang là tốc độ của bên nhận mạnh và trục đứng là tốc độ của bên nhận yếu. Một miền tô màu được giới hạn bởi một đường cong lồi ra phía ngoài, đi từ (0, 0.278) đến (0.714, 0). Bốn điểm trên đường cong có các nhãn 0.05, 0.1, 0.2 và 0.3 từ trái sang phải. Một đường thẳng nét đứt nối hai đầu ở phía dưới đường cong."

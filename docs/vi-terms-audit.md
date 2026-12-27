@@ -5313,6 +5313,10 @@ Words that need a choice:
 | band; water-filling; water level; dry, wet (of a channel) | dải tần; phép rót nước; mực nước; khô, ngập |
 | share of the power; fair signs; decibel | phần công suất; các dấu cân đối; đêxiben |
 | body (in space); entropy power; trapezoidal rule | vật thể; công suất entropy; công thức hình thang |
+| loss (of a quantizer); cell number; fidelity; slope (of a rate distortion function) | phần hao; số hiệu của ô; độ trung thực; độ dốc |
+| generator (of a linear code); excess of a rate; backward channel | từ sinh; phần vượt; kênh ngược |
+| adder (channel); clash (of two bits); relay channel; interference channel | kênh cộng; va chạm; kênh chuyển tiếp; kênh giao thoa |
+| marginal channel (of a broadcast channel); random bin | kênh biên; ngăn ngẫu nhiên |
 
 Terms that the plan homes, by chapter:
 
@@ -5857,6 +5861,8 @@ Words that need a choice:
 | ring, outermost ring; onion peeling | vành, vành ngoài cùng; bóc củ hành |
 | interior problem; hole theorem (support theorem) | bài toán miền trong; định lý về lỗ (định lý về giá) |
 | center of mass; phantom (test object); sharp bound | khối tâm; vật thử (phantom); cận chặt |
+| outgoing solution; parallel curve; bounded rotation; cusp (of a curve) | nghiệm đi ra; đường song song; độ quay bị chặn; điểm lùi |
+| peak (of a kernel); quasiconformal reflection; half axes (of an ellipse) | đỉnh nhọn; phép phản xạ tựa bảo giác; các bán trục |
 
 Terms that the plan homes, by chapter:
 
@@ -6284,6 +6290,11 @@ Words that need a choice:
 | infinitely near (hyperreal numbers) | gần nhau vô hạn |
 | under the continuum hypothesis | dưới giả thuyết continuum |
 | coloured box (in a table) | ô được tô màu |
+| test point (Cooper's algorithm) | điểm thử |
+| gap (between intervals) | khe |
+| half-line | nửa đường thẳng |
+| model completion | bổ sung mô hình |
+| to lie strictly between | nằm hẳn giữa |
 
 Terms that the plan homes, by chapter:
 
