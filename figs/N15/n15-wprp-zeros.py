@@ -36,7 +36,7 @@ ALT = ("Two panels. On the left, 24 points z on the circle of radius 0.25: one l
 def draw(a, b):
     for c, r, name in ((a, 0.25, "z"), (b, 1.0, "w")):
         s = 1.25 * r
-        c.axes(-s, s, -s, s, xlabel=rf"\operatorname{{Re}} {name}", ylabel=rf"\operatorname{{Im}} {name}",
+        c.axes(-s, 1.45 * r, -s, s, xlabel=rf"\operatorname{{Re}} {name}", ylabel=rf"\operatorname{{Im}} {name}",
                xticks=[], yticks=[], over=0.12 * r, zero="")
     a.circle((0, 0), 0.25, color="muted", width=0.5)
     b.circle((0, 0), 1, color="ink", width=0.8)
@@ -48,6 +48,6 @@ def draw(a, b):
             b.point((w.real, w.imag), **big)
     a.label((0.25, 0), "0.25", pos="above right", size="footnotesize", gap=4)
     a.label((-0.25, 0), "-0.25", pos="above left", size="footnotesize", gap=4)
-    b.label((1, 0), "1", pos="below right", size="footnotesize", gap=2)
+    b.label((1, 0), "1", pos="above right", size="footnotesize", gap=2)
     a.caption = "24 values of $z$"
     b.caption = "two zeros $w$ for each $z$"

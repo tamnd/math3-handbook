@@ -9,10 +9,10 @@ H = 0.42
 COLUMNS = ((0.0, 1.35), (1.95, 3.35), (4.05, 5.25))
 
 
-@figure("n15-wprp-induction", size=(FULL, 2.0), alt=ALT)
+@figure("n15-wprp-induction", size=(FULL, 1.8), alt=ALT)
 def draw(c):
     for (x0, x1), head in zip(COLUMNS, (r"\mathcal{O}_{n - 1}", r"\mathcal{O}_{n - 1}[z_n]", r"\mathcal{O}_n")):
-        c.label(((x0 + x1) / 2, 1.88), head, pos="center")
+        c.label(((x0 + x1) / 2, 1.62), head, pos="center")
     for y, word in ((1.2, "Noetherian"), (0.42, "factorial")):
         for k, (x0, x1) in enumerate(COLUMNS):
             c.rounded_rect(x0, y - H / 2, x1, y + H / 2, 0.07, color="accent" if k == 2 else "ink", width=0.8)

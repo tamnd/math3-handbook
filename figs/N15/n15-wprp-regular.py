@@ -41,6 +41,6 @@ def draw(a, b):
     b.text(U, "order 1", pos="right", size="footnotesize", gap=3)
     b.label((0.62, 0.40), "v", pos="below right", gap=2)
     b.text((0, 0.8), "order 2", pos="left", size="footnotesize", gap=4)
-    b.label((0.75, -0.87), "z = w^2", pos="right", color="accent", gap=8)
+    b.label((0.6, -0.42), "z = w^2", pos="right", color="accent")
     a.caption = "both axes are in the zero set"
     b.caption = "two directions at 0"

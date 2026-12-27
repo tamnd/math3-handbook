@@ -31,7 +31,7 @@ def polar(r, degrees):
 @figure("n15-wprp-loop", size=(FULL, 2.5), panels=2, alt=ALT)
 def draw(a, b):
     for c, name in ((a, "z"), (b, "w")):
-        c.axes(-1.75, 1.75, -1.6, 1.6, xlabel=rf"\operatorname{{Re}} {name}", ylabel=rf"\operatorname{{Im}} {name}",
+        c.axes(-1.75, 2.1, -1.6, 1.6, xlabel=rf"\operatorname{{Re}} {name}", ylabel=rf"\operatorname{{Im}} {name}",
                xticks=[], yticks=[], over=0.1, zero="")
         c.circle((0, 0), 1, color="ink", width=0.5)
     a.arc((0, 0), 1.25, 5, 350, color="accent", width=1.0, arrow="->")
@@ -42,6 +42,6 @@ def draw(a, b):
         r = 1.1 + 0.42 * s
         b.curve([polar(p, q) for p, q in zip(r, x)], color=color, width=1.0, dash=dash, arrow="->")
         b.point(polar(1, 120 * k), color=color, r=2.2)
-        b.label(polar(1, 120 * k), rf"w_{k + 1}", pos=120 * k + 180, size="footnotesize", gap=4)
+        b.label(polar(1, 120 * k), rf"w_{k + 1}", pos=215 if k == 0 else 120 * k + 180, size="footnotesize", gap=4)
     a.caption = "$z$ goes once around"
     b.caption = "each zero goes $2/3$ of a turn"
