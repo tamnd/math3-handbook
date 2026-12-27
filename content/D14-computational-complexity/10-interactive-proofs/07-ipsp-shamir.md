@@ -8,9 +8,9 @@ A quantified formula $\forall x_1 \exists x_2 \cdots \varphi$ is a game with $2^
 $$ \forall_i \, g = g|_{x_i = 0} \cdot g|_{x_i = 1} , \qquad \exists_i \, g = g|_{x_i = 0} + g|_{x_i = 1} - g|_{x_i = 0} \cdot g|_{x_i = 1} . $$ {#eq:ipsp-quantifiers}
 On the numbers $0$ and $1$ these are "and" and "or". So we could ask the prover for one variable after the other, as before. But there is a fault. Each operator is a product, and it can double the degree in each variable that is left. After $n$ operators the degree in $x_1$ can be $2^{n-1}$ times the degree in $\hat\varphi$. The prover would have to send a polynomial with exponentially many coefficients.
 
-The way out uses that only the values at $0$ and $1$ matter, and there $x^2 = x$. The *linearization operator*
+The way out uses that only the values at $0$ and $1$ matter, and there $x^2 = x$. Define the [[linearization-operator|**linearization operator**]]
 $$ \Lambda_i \, g = (1 - x_i) \cdot g|_{x_i = 0} + x_i \cdot g|_{x_i = 1} $$ {#eq:ipsp-linearize}
-gives a polynomial that has the same values as $g$ at the points with $x_i \in \{0, 1\}$, and its degree in $x_i$ is at most $1$. The [[linearization-operator|**linearization operator**]] is the invention of A. Shen's version of the proof [@shen1992].
+This polynomial has the same values as $g$ at the points with $x_i \in \{0, 1\}$, and its degree in $x_i$ is at most $1$. The operator comes from A. Shen's proof of the theorem [@shen1992].
 
 ::: example ex:ipsp-linearize (Linearization)
 Let $g = x^3 y + x^2 y^2$. For $x = 0$ it is $0$, and for $x = 1$ it is $y + y^2$. So linearization in $x$ gives $x (y + y^2)$. For $y = 0$ this is $0$ and for $y = 1$ it is $2x$. So linearization in $y$ gives $2xy$. In general, each power $x^a$ with $a \geq 1$ becomes $x$.
@@ -18,7 +18,7 @@ Let $g = x^3 y + x^2 y^2$. For $x = 0$ it is $0$, and for $x = 1$ it is $y + y^2
 
 For a formula $Q_1 x_1 \cdots Q_n x_n \, \varphi$ we linearize after each quantifier all variables that are bound outside of the next one:
 $$ Q_1 \Lambda_1 \; \; Q_2 \Lambda_1 \Lambda_2 \; \; Q_3 \Lambda_1 \Lambda_2 \Lambda_3 \; \; \cdots \; \; Q_n \Lambda_1 \cdots \Lambda_n \; \hat\varphi . $$ {#eq:ipsp-row}
-Here $Q_i$ stands for the operator $\forall_i$ or $\exists_i$. The operator next to $\hat\varphi$ is applied first. There are $M = n + \frac{n(n+1)}2$ operators. @fig:ipsp-operators shows the row for $n = 3$.
+Here $Q_i$ stands for the operator $\forall_i$ or $\exists_i$. The operator next to $\hat\varphi$ is applied first. There are $J = n + \frac{n(n+1)}2$ operators. @fig:ipsp-operators shows the row for $n = 3$.
 
 ::: figure fig:ipsp-operators {fig=d14-ipsp-operators width=1}
 The row @eq:ipsp-row for $n = 3$. Below each operator stands a bound for the degree, in its variable, of the polynomial to which it is applied. $D$ is the largest degree of $\hat\varphi$ in one variable.
@@ -28,7 +28,7 @@ The row @eq:ipsp-row for $n = 3$. Below each operator stands a bound for the deg
 Let $\hat\varphi$ be a polynomial over $\mathbb{F}_p$ in $x_1, \dots, x_n$ that has at each point of $\{0, 1\}^n$ the value $1$ or $0$ of a formula $\varphi$. Let its degree in each variable be at most $D$, with $D \geq 1$.
 
 1. The row @eq:ipsp-row has the value $1$ in $\mathbb{F}_p$ if $Q_1 x_1 \cdots Q_n x_n \, \varphi$ is true, and $0$ if it is false.
-2. Let $d_j$ be the largest degree, in the variable of operator $j$, that the polynomial at the right of operator $j$ can have. Then $d_1 + \dots + d_M \leq n(n + D)$.
+2. Let $d_j$ be the largest degree, in the variable of operator $j$, that the polynomial at the right of operator $j$ can have. Then $d_1 + \dots + d_J \leq n(n + D)$.
 :::
 
 ::: proof
@@ -56,15 +56,15 @@ Without $\Lambda_x$ in the fourth line, the last value would still be $1 \cdot 1
 The operators are peeled off from the left. At each moment there is a point $r = (r_1, \dots, r_n)$ and a claim about the value there of the polynomial that the rest of the row defines.
 
 ::: lemma lem:ipsp-shen (One row of operators) {lean="none: a statement about protocols"}
-Let $\hat\varphi$, $n$, $D$, $p$ and the row be as in @lem:ipsp-row. There is a protocol with $M$ rounds and public coins for the claim that the row has the value $1$. The verifier computes $\hat\varphi$ at one point, and its other work is polynomial in $n$, $D$ and $\log p$. If the claim is true, the honest prover makes it accept with probability $1$. If the claim is false, it accepts with probability at most $\frac{n(n + D)}{p}$ for each prover.
+Let $\hat\varphi$, $n$, $D$, $p$ and the row be as in @lem:ipsp-row. There is a protocol with $J$ rounds and public coins for the claim that the row has the value $1$. The verifier computes $\hat\varphi$ at one point, and its other work is polynomial in $n$, $D$ and $\log p$. If the claim is true, the honest prover makes it accept with probability $1$. If the claim is false, it accepts with probability at most $\frac{n(n + D)}{p}$ for each prover.
 :::
 
 ::: proof
-Let $g_M = \hat\varphi$, and let $g_{j-1}$ be the result of operator $j$ on $g_j$. So $g_0$ is the value of the row. Start with $r = (0, \dots, 0)$ and the claim $c_0 = 1$ for $g_0$.
+Let $g_J = \hat\varphi$, and let $g_{j-1}$ be the result of operator $j$ on $g_j$. So $g_0$ is the value of the row. Start with $r = (0, \dots, 0)$ and the claim $c_0 = 1$ for $g_0$.
 
 *Round $j$.* The claim is $g_{j-1}(r) = c_{j-1}$. (Only the variables that occur in $g_{j-1}$ matter.) Let $x_i$ be the variable of operator $j$, and let $s_j(X)$ be the polynomial $g_j$ at the point $r$ with $X$ in the place of $r_i$. The prover sends a polynomial $\tilde{s}$ of degree at most $d_j$. With $a = \tilde{s}(0)$ and $b = \tilde{s}(1)$ the verifier checks
 $$ c_{j-1} = \begin{cases} ab & \text{for } \forall_i , \\ a + b - ab & \text{for } \exists_i , \\ (1 - r_i) a + r_i b & \text{for } \Lambda_i . \end{cases} $$ {#eq:ipsp-checks}
-Then it chooses a new random value for $r_i$, sends it, and puts $c_j = \tilde{s}(r_i)$. After round $M$ it accepts if $\hat\varphi(r) = c_M$.
+Then it chooses a new random value for $r_i$, sends it, and puts $c_j = \tilde{s}(r_i)$. After round $J$ it accepts if $\hat\varphi(r) = c_J$.
 
 *Completeness.* The honest prover sends $\tilde{s} = s_j$. Then @eq:ipsp-checks holds by the definition of the operators, and the next claim is true.
 
