@@ -33,13 +33,16 @@ Part 3 does not say that each Lie algebra homomorphism comes from a group homomo
 
 The first consequence is a formula that the homomorphism theorem gives at once.
 
-::: proposition prop:lgp-det-exp (Determinant and trace) {lean="none: Mathlib has the matrix exponential, but not this formula"}
+::: proposition prop:lgp-det-exp (Determinant and trace)
 For each $A \in M(n, \mathbb{R})$,
 $$ \det e^A = e^{\operatorname{tr} A} . $$ {#eq:lgp-det-exp}
 :::
 
 ::: proof
 The map $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathrm{GL}_1(\mathbb{R}) = \mathbb{R}^{\times}$ is a Lie group homomorphism with $d\det_I = \operatorname{tr}$ (@sec:sie-level-sets). The exponential map of $\mathbb{R}^{\times}$ is the ordinary $e^x$, by @prop:lgp-exp-local applied to $1 \times 1$ matrices. Part 1 of @thm:lgp-homomorphism gives $\det e^A = e^{\operatorname{tr} A}$.
+:::
+
+::: lean prop:lgp-det-exp
 :::
 
 For a diagonal $A$ the formula is $\prod e^{a_{ii}} = e^{\sum a_{ii}}$, and for a triangular $A$ the diagonal of $e^A$ is $e^{a_{ii}}$. The proof above needs neither. It shows again that $\exp$ maps the matrices of trace $0$ into $SL(n, \mathbb{R})$, and that $\det e^A > 0$, so that $e^A$ always lies in the identity component of $\mathrm{GL}_n(\mathbb{R})$.
