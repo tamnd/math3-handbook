@@ -6470,6 +6470,8 @@ Words that need a choice:
 | pattern, order pattern; piece (of a model); perfect set | mẫu, mẫu thứ tự; mảnh; tập hoàn hảo |
 | infinitary logic; descriptive set theory; inclusion-exclusion principle | logic vô hạn; lý thuyết tập hợp mô tả; nguyên lý bù trừ |
 | proper elementary end extension; standard part; level (of a tree) | mở rộng sơ cấp về cuối thực sự; phần chuẩn; mức |
+| tournament; oriented graph; directed graph; cyclic triangle | giải đấu; đồ thị định hướng; đồ thị có hướng; tam giác vòng |
+| digit graph; flow (of a topological group); extremely amenable | đồ thị chữ số; dòng; cực kỳ amenable |
 
 Terms that the plan homes, by chapter:
 

@@ -52,7 +52,7 @@ For $n = 1, 2, 3, 4, 5$ this gives $1$, $3$, $15$, $127$ and $1895$. For $n = 3$
 ## A finite language is needed
 
 ::: example ex:frai-infinite-language (Infinitely many unary predicates)
-Let $\mathcal{L}$ have unary predicates $P_0, P_1, P_2, \dots$, and let $\mathcal{K}$ be the class of finite structures in which each element lies in exactly one $P_i$. Its members are finite sets with a label in $\mathbb{N}$ on each element. There are countably many types, the hereditary property holds, and the disjoint union over a common part amalgamates. In the limit $\mathfrak{M}$ each element has one label, and by the extension property each label occurs infinitely often.
+Let $\mathcal{L}$ have unary predicates $P_0, P_1, P_2, \dots$, and let $\mathcal{K}$ be the class of finite structures in which each element lies in exactly one $P_i$. Its members are finite sets with a label in $\mathbb{N}$ on each element. There are countably many types, the hereditary property holds, the disjoint union gives joint embedding, and the disjoint union over a common part gives amalgamation. In the limit $\mathfrak{M}$ each element has one label, and by the extension property each label occurs infinitely often.
 
 The set $\{\neg P_i(x) : i \in \mathbb{N}\}$ is finitely satisfiable in $\mathfrak{M}$: finitely many of its formulas hold for an element with a large label. By compactness and @thm:lsk-downward some countable $\mathfrak{N} \equiv \mathfrak{M}$ has an element without a label. Then $\mathfrak{N}$ is not isomorphic to $\mathfrak{M}$. So the theory of this limit has a countable model that is not isomorphic to the limit, and part 2 of @thm:frai-theory fails for it.
 :::
