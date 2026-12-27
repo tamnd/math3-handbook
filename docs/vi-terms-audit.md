@@ -6034,6 +6034,10 @@ Words that the chapters added:
 | 8 | strand (of a knot); branch (of a front); zigzag | sợi; nhánh; đoạn răng cưa |
 | 8 | loose (Legendrian knot); flexible; rigid | lỏng; mềm dẻo; cứng |
 | 8 | contact Hamiltonian; helix; heuristic argument | hàm Hamilton tiếp xúc; đường xoắn ốc; lập luận kinh nghiệm |
+| 9 | $J$-sphere; competitor (of a minimal surface); generic | $J$-mặt cầu; ánh xạ so sánh; điển hình, since tổng quát is "general" |
+| 9 | regular structure; expected dimension; evaluation map | cấu trúc chính quy; số chiều kỳ vọng; ánh xạ lấy giá trị |
+| 9 | monotonicity; positivity of intersections; least area | tính đơn điệu; tính dương của các giao điểm; diện tích nhỏ nhất |
+| 9 | symplectic area; antilinear; vector product | diện tích symplectic; tuyến tính liên hợp; tích có hướng |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
