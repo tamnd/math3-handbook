@@ -1,0 +1,12 @@
+key: bottchersilbermann2006
+type: book
+authors: [Albrecht Böttcher, Bernd Silbermann]
+title: Analysis of Toeplitz Operators
+edition: 2
+publisher: Springer
+address: Berlin
+series: Springer Monographs in Mathematics
+year: 2006
+doi: 10.1007/3-540-32436-4
+open: false
+note: The standard monograph. Chapter 1 has the auxiliary material on operators and function spaces, Chapter 2 the basic theory of Toeplitz and Hankel operators, Chapter 7 the finite section method and Chapter 10 the determinants.

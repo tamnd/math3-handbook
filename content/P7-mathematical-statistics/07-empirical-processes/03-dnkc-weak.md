@@ -36,7 +36,7 @@ Let $X$ be a random element of $\mathbb{D}$. These are equivalent:
 ::: proof
 Part 1 contains part 2. Let part 2 hold, and let $C \ne \emptyset$ be closed. The Lipschitz functions $h_k(z) = \max(0, 1 - k \, d(z, C))$ decrease to $\mathbf{1}_C$. So $\limsup_n P^*(X_n \in C) \le E h_k(X)$ for each $k$, and this goes to $P(X \in C)$.
 
-Let part 3 hold, and let $h$ be continuous. After a shift and a scaling $0 \le h \le 1$. For whole $m \ge 1$ let $C_i = \{h \ge \frac im\}$, a closed set. Then
+Let part 3 hold, and let $h$ be bounded and continuous. After a shift and a scaling $0 \le h \le 1$. For whole $m \ge 1$ let $C_i = \{h \ge \frac im\}$, a closed set. Then
 $$ \frac1m \sum_{i=1}^m \mathbf{1}_{C_i} \le h \le \frac1m + \frac1m \sum_{i=1}^m \mathbf{1}_{C_i} . $$
 So $\limsup_n E^* h(X_n) \le \frac1m + E h(X)$ for each $m$. The same for $1 - h$, with $1 \le E^* h(X_n) + E^* (1 - h(X_n))$, gives $\liminf_n E^* h(X_n) \ge E h(X)$.
 :::

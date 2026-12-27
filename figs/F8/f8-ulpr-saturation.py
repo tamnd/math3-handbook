@@ -17,8 +17,8 @@ assert Y[2] == {2, 5, 6, 7, 8, 9}
 
 ALT = ("Ten indices in a row, with a bar of boxes over each index but the fourth. The boxes of a bar have the numbers "
        "from 0 up to n(i). The numbers of boxes are 2, 1, 3, 0, 2, 4, 3, 5, 4, 6. The dashed line at the height of "
-       "the number 2 meets the bars of the six indices in Y_2. The brace on the last bar says that phi_0 to phi_5 "
-       "have a common solution b(i).")
+       "the number 2 meets the bars of the six indices in Y_2. The brace on the last bar has the label "
+       "n(i) = 5: the formulas phi_0 to phi_5 have a common solution b(i).")
 
 
 @figure("f8-ulpr-saturation", size=(FULL * 0.9, 2.3), alt=ALT)

@@ -1,0 +1,12 @@
+key: morleyvaught1962
+type: article
+authors: [Michael Morley, Robert Vaught]
+last_names: [Morley, Vaught]
+title: Homogeneous universal models
+venue: Mathematica Scandinavica
+volume: 11
+pages: 37-57
+year: 1962
+doi: 10.7146/math.scand.a-10648
+open: true
+note: Proves under the generalized continuum hypothesis that a complete theory has exactly one homogeneous universal model in each successor size, and gives the condition of Keisler that a model of size kappa is homogeneous universal if and only if it realizes each consistent set of formulas in one variable over fewer than kappa parameters.

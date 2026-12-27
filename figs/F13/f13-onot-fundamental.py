@@ -24,10 +24,10 @@ assert TEX == [
     [r"\omega^{\omega}", r"\omega^{\omega} \cdot 2", r"\omega^{\omega} \cdot 3", r"\omega^{\omega} \cdot 4"]]
 
 HI = 2.0
-ALT = ("Four lines, one for each limit. On each line are the members with the numbers 0, 1, 2 and 3 as points that come "
-       "closer to a hollow point at the right end, the limit. For omega squared they are omega times 1, 2, 3 and 4. For "
-       "omega squared + omega they are omega squared + 1, 2, 3 and 4. For omega to the omega they are omega to the "
-       "powers 1, 2, 3 and 4. For omega to the omega + 1 they are omega to the omega times 1, 2, 3 and 4.")
+ALT = ("Four lines, one for each limit. On each line are the members with the numbers 0, 1, 2 and 3 as points that come"
+       " closer to a hollow point at the right end, the limit. For omega squared they are omega times 1, 2, 3 and 4. "
+       "For omega squared + omega they are omega squared + 1, 2, 3 and 4. For omega to the omega they are omega to the "
+       "powers 1, 2, 3 and 4. For omega to the power (omega + 1) they are (omega to the omega) times 1, 2, 3 and 4.")
 
 
 @figure("f13-onot-fundamental", size=(FULL, HI), alt=ALT)

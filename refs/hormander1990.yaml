@@ -1,0 +1,12 @@
+key: hormander1990
+type: book
+authors: [Lars Hörmander]
+title: An Introduction to Complex Analysis in Several Variables
+edition: 3
+publisher: North-Holland
+address: Amsterdam
+series: North-Holland Mathematical Library 7
+year: 1990
+isbn: 978-0-444-88446-6
+open: false
+note: The third edition of a graduate textbook from 1966. It builds the theory on weighted estimates in square mean for the Cauchy-Riemann equations.

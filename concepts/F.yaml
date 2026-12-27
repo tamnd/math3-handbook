@@ -7605,6 +7605,75 @@
     vi: [các phạm trù Tannaka]
   home: F14/11-tannakian-categories/08-tnag-tannakian
   prerequisites: [neutral-tannakian-category]
+- id: schur-functor
+  term:
+    en: Schur functor
+    vi: hàm tử Schur
+  forms:
+    en: [Schur functors]
+    vi: [các hàm tử Schur]
+  home: F14/12-deligne-theorem/03-dlgn-schur
+  prerequisites: [specht-module, symmetric-monoidal-category, karoubi-envelope]
+- id: moderate-growth
+  term:
+    en: moderate growth
+    vi: tăng trưởng vừa phải
+  home: F14/12-deligne-theorem/04-dlgn-growth
+  prerequisites: [tensor-category]
+- id: affine-super-group-scheme
+  term:
+    en: affine super group scheme
+    vi: siêu lược đồ nhóm afin
+  forms:
+    en: [affine super group schemes]
+    vi: [các siêu lược đồ nhóm afin]
+  home: F14/12-deligne-theorem/05-dlgn-theorem
+  prerequisites: [affine-group-scheme, super-vector-space, hopf-monoid]
+- id: deligne-category
+  term:
+    en: Deligne category
+    vi: phạm trù Deligne
+  forms:
+    en: [Deligne categories]
+    vi: [các phạm trù Deligne]
+  home: F14/12-deligne-theorem/06-dlgn-partitions
+  prerequisites: [karoubi-envelope, compact-closed-category, categorical-dimension]
+- id: tensor-ideal
+  term:
+    en: tensor ideal
+    vi: iđêan tensor
+  forms:
+    en: [tensor ideals]
+    vi: [các iđêan tensor]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [linear-monoidal-category]
+- id: negligible-morphism
+  term:
+    en: negligible morphism
+    vi: cấu xạ không đáng kể
+  forms:
+    en: [negligible morphisms]
+    vi: [các cấu xạ không đáng kể]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [categorical-trace, spherical-category]
+- id: semisimplification
+  term:
+    en: semisimplification
+    vi: phép nửa đơn hóa
+  forms:
+    en: [semisimplifications]
+    vi: [các phép nửa đơn hóa]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [tensor-ideal, negligible-morphism]
+- id: verlinde-category
+  term:
+    en: Verlinde category
+    vi: phạm trù Verlinde
+  forms:
+    en: [Verlinde categories]
+    vi: [các phạm trù Verlinde]
+  home: F14/12-deligne-theorem/07-dlgn-negligible
+  prerequisites: [semisimplification, jordan-block]
 - id: expansion-of-structure
   term:
     en: expansion of a structure
@@ -7805,6 +7874,46 @@
     en: [multiset orders]
   home: F13/03-ordinal-notations/08-onot-multisets
   prerequisites: [well-founded-relation]
+- id: omega-rule
+  term:
+    en: ω-rule
+    vi: quy tắc ω
+  forms:
+    en: [ω-rules]
+  home: F13/04-gentzen/03-gent-omega-rule
+  prerequisites: [one-sided-sequent-calculus]
+- id: infinitary-derivation
+  term:
+    en: infinitary derivation
+    vi: phép suy dẫn vô hạn
+  forms:
+    en: [infinitary derivations]
+  home: F13/04-gentzen/03-gent-omega-rule
+  prerequisites: [omega-rule, transfinite-induction]
+- id: boundedness-theorem
+  term:
+    en: boundedness theorem
+    vi: định lý về tính bị chặn
+  forms:
+    en: [boundedness theorems]
+  home: F13/04-gentzen/06-gent-boundedness
+  prerequisites: [infinitary-derivation, cut-elimination]
+- id: proof-theoretic-ordinal
+  term:
+    en: proof-theoretic ordinal
+    vi: số thứ tự chứng minh
+  forms:
+    en: [proof-theoretic ordinals]
+  home: F13/04-gentzen/06-gent-boundedness
+  prerequisites: [peano-arithmetic, epsilon-number, well-order]
+- id: gentzen-jump
+  term:
+    en: Gentzen jump
+    vi: bước nhảy Gentzen
+  forms:
+    en: [Gentzen jumps]
+  home: F13/04-gentzen/07-gent-jump
+  prerequisites: [transfinite-induction-schema]
 - id: orderable-group
   term:
     en: orderable group
@@ -7982,3 +8091,150 @@
     vi: [các bạn mô hình]
   home: F8/04-quantifier-elimination/08-qelm-companions
   prerequisites: [model-complete-theory, existentially-closed-structure, inductive-theory]
+- id: lefschetz-principle
+  term:
+    en: Lefschetz principle
+    vi: nguyên lý Lefschetz
+  home: F8/05-algebraically-closed-fields/08-acfm-lefschetz
+  prerequisites: [algebraically-closed-field, characteristic, complete-theory, ultraproduct]
+- id: ax-grothendieck-theorem
+  term:
+    en: Ax-Grothendieck theorem
+    vi: định lý Ax-Grothendieck
+  home: F8/05-algebraically-closed-fields/09-acfm-ax-grothendieck
+  prerequisites: [algebraically-closed-field, definable-set, finite-field, lefschetz-principle]
+# F8 Chapter 6: real closed fields and Tarski's theorem
+- id: formally-real-field
+  term:
+    en: formally real field
+    vi: trường thực hình thức
+  forms:
+    en: [formally real, formally real fields]
+    vi: [thực hình thức, các trường thực hình thức]
+  home: F8/06-real-closed-fields/02-rcfm-formally-real
+  prerequisites: [field, ordered-field]
+  mathlib: IsFormallyReal
+- id: real-closed-field
+  term:
+    en: real closed field
+    vi: trường đóng thực
+  forms:
+    en: [real closed, real closed fields]
+    vi: [đóng thực, các trường đóng thực]
+  home: F8/06-real-closed-fields/03-rcfm-closed
+  prerequisites: [formally-real-field, algebraic-extension]
+  mathlib: IsRealClosed
+- id: real-closure
+  term:
+    en: real closure
+    vi: bao đóng thực
+  forms:
+    en: [real closures]
+    vi: [các bao đóng thực]
+  home: F8/06-real-closed-fields/05-rcfm-real-closure
+  prerequisites: [real-closed-field, ordered-field, algebraic-extension]
+- id: sturm-theorem
+  term:
+    en: Sturm's theorem
+    vi: định lý Sturm
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/04-rcfm-sturm
+  prerequisites: [real-closed-field, polynomial]
+- id: semialgebraic-set
+  term:
+    en: semialgebraic set
+    vi: tập nửa đại số
+  forms:
+    en: [semialgebraic sets]
+    vi: [các tập nửa đại số]
+  home: F8/06-real-closed-fields/06-rcfm-tarski
+  prerequisites: [real-closed-field, polynomial]
+- id: tarski-seidenberg
+  term:
+    en: Tarski-Seidenberg theorem
+    vi: định lý Tarski-Seidenberg
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/06-rcfm-tarski
+  prerequisites: [semialgebraic-set, quantifier-elimination]
+- id: hilbert-seventeenth
+  term:
+    en: Hilbert's seventeenth problem
+    vi: bài toán thứ mười bảy của Hilbert
+  forms:
+    en: []
+  home: F8/06-real-closed-fields/08-rcfm-hilbert
+  prerequisites: [real-closed-field, rational-function]
+- id: partial-type
+  term:
+    en: partial type
+    vi: kiểu bộ phận
+  forms:
+    en: [partial types]
+    vi: [các kiểu bộ phận]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [first-order-formula, compactness-theorem, first-order-structure]
+- id: complete-type
+  term:
+    en: complete type
+    vi: kiểu đầy đủ
+  forms:
+    en: [complete types]
+    vi: [các kiểu đầy đủ]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [partial-type, elementary-substructure]
+- id: realized-type
+  term:
+    en: realized type
+    vi: kiểu được thực hiện
+  forms:
+    en: [realized types]
+    vi: [các kiểu được thực hiện]
+  home: F8/07-types-saturation/02-mtyp-types
+  prerequisites: [complete-type]
+- id: type-space
+  term:
+    en: space of types
+    vi: không gian kiểu
+  forms:
+    en: [spaces of types]
+    vi: [các không gian kiểu]
+  home: F8/07-types-saturation/03-mtyp-space
+  prerequisites: [complete-type, topological-space, top-compact-space, stone-representation]
+- id: saturated-model
+  term:
+    en: saturated model
+    vi: mô hình bão hòa
+  forms:
+    en: [saturated models]
+    vi: [các mô hình bão hòa]
+  home: F8/07-types-saturation/05-mtyp-saturated
+  prerequisites: [realized-type, cardinal-number, elementary-chain, regular-cardinal]
+- id: homogeneous-model
+  term:
+    en: homogeneous model
+    vi: mô hình thuần nhất
+  forms:
+    en: [homogeneous models]
+    vi: [các mô hình thuần nhất]
+  home: F8/07-types-saturation/06-mtyp-homogeneous
+  prerequisites: [partial-elementary-map, cardinal-number]
+- id: universal-model
+  term:
+    en: universal model
+    vi: mô hình phổ dụng
+  forms:
+    en: [universal models]
+    vi: [các mô hình phổ dụng]
+  home: F8/07-types-saturation/06-mtyp-homogeneous
+  prerequisites: [elementary-embedding, cardinal-number]
+- id: big-model
+  term:
+    en: big model
+    vi: mô hình lớn
+  forms:
+    en: [big models]
+    vi: [các mô hình lớn]
+  home: F8/07-types-saturation/07-mtyp-big-model
+  prerequisites: [saturated-model, homogeneous-model, automorphism, definable-closure, model-theoretic-algebraic-closure]

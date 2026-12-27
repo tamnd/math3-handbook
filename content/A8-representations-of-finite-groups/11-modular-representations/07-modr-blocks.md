@@ -45,10 +45,10 @@ The seven degrees $1, 1, 4, 4, 5, 5, 6$ of $S_5$, with the full powers $8$, $3$ 
 
 ## Where the theory goes
 
-Each block has a defect group, a $p$-subgroup that measures how far it is from defect zero. Green's correspondence matches the indecomposable modules of $G$ with a vertex $Q$, a $p$-subgroup, with those of $N_G(Q)$. Brauer's main theorems match the blocks of $G$ with a given defect group $Q$ with the blocks of $N_G(Q)$ [@alperin1986]. These tools lead to A15 Finite Group Theory (@fig:modr-map).
+Each block has a defect group, a $p$-subgroup that measures how far it is from defect zero. Green's correspondence matches the indecomposable modules of $G$ with a vertex $Q$, a $p$-subgroup, with those of $N_G(Q)$. Brauer's main theorems match the blocks of $G$ with a given defect group $Q$ with the blocks of $N_G(Q)$ [@alperin1986]. These tools lead to A26 Representations of Finite Groups of Lie Type (@fig:modr-map).
 
 ::: figure fig:modr-map {fig=a8-modr-map width=0.9}
-From this chapter to Green's correspondence and Brauer's main theorems, and on to A15 Finite Group Theory.
+From this chapter to Green's correspondence and Brauer's main theorems, and on to A26 Representations of Finite Groups of Lie Type.
 :::
 
 ::: check chk:modr-blocks

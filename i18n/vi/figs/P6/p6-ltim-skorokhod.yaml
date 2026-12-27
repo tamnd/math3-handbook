@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ltim-skorokhod.py in Vietnamese.
+alt:
+  p6-ltim-skorokhod: "Ba đường cong theo thời gian từ 0 đến 1. Một đường gồ ghề nét chấm bắt đầu ở 0.3 và đi dần xuống khoảng -1.19. Một đường nét đứt giữ ở 0 cho đến khoảng t = 0.34, rồi đi lên theo từng bậc tới khoảng 1.19 và nằm ngang ở giữa các bậc. Một đường gồ ghề nét liền bắt đầu ở 0.3 như đường nét chấm, không bao giờ xuống dưới 0, và chạm 0 đúng ở những chỗ đường nét đứt đi lên."

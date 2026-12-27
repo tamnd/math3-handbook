@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-layr-double.py in Vietnamese.
+alt:
+  n24-layr-double: "Đồ thị của một hàm trên đường thẳng từ -3.6 đến 3.6 với hai bước nhảy. Bên ngoài elip, với x nhỏ hơn -2, hàm giảm từ một giá trị gần 0 xuống -0.17 tại -2. Tại đó, hàm nhảy xuống 0.5 đơn vị, đến -0.67. Bên trong elip, đồ thị là một đoạn thẳng đi xuống đến -1.33 tại x = 2. Tại đó, hàm nhảy lên 1.5 đơn vị, đến 0.17, rồi giảm dần về 0. Các vòng tròn nhỏ rỗng đánh dấu các giới hạn. Một chấm ở chính giữa hai giới hạn đánh dấu giá trị của K phi tại -2 và tại 2."

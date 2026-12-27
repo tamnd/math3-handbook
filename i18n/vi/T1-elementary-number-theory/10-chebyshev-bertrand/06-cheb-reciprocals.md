@@ -1,14 +1,14 @@
 ---
 title: Tổng các nghịch đảo của các số nguyên tố
 source: content/T1-elementary-number-theory/10-chebyshev-bertrand/06-cheb-reciprocals.md
-source_hash: "6b582116"
+source_hash: "d01b27a2"
 translator: agent
 reviewed_by: ""
 ---
 
 Các số chính phương thưa thớt trong các số nguyên, và $\sum 1/n^2$ hội tụ. Các số nguyên tố dày hơn nhiều. Năm 1737, Euler chứng tỏ rằng tổng các $1/p$ trên các số nguyên tố là vô hạn, và viết rằng nó hành xử như lôgarit của $\sum 1/n$ [@euler1737]. Chứng minh dưới đây theo ý tưởng của ông, với một cận tường minh.
 
-::: proposition prop:cheb-reciprocals (Sự phân kỳ của Euler) {lean="none: thư viện này có sự phân kỳ của tổng các nghịch đảo của các số nguyên tố, nhưng không có cận dưới log log x trừ 1"}
+::: proposition prop:cheb-reciprocals (Sự phân kỳ của Euler)
 Với mọi số thực $x \geq 2$,
 $$
 \sum_{p \leq x} \frac{1}{p} > \log \log x - 1 .
@@ -30,6 +30,9 @@ $$
 \log \log x < \log P(x) = \sum_{p \leq x} -\log\Big(1 - \frac1p\Big) \leq \sum_{p \leq x} \frac1p + \sum_{p \leq x} \frac{1}{p^2} .
 $$
 Tổng cuối nhỏ hơn $\sum_{n \geq 2} \frac{1}{n(n - 1)} = 1$, điều này chứng minh cận.
+:::
+
+::: lean prop:cheb-reciprocals
 :::
 
 @fig:cheb-reciprocals so sánh tổng với $\log \log x$. Hiệu số ổn định nhanh. Nó bằng $0.342$ tại $x = 10$, $0.276$ tại $x = 100$ và $0.2615$ tại $x = 10^6$.
