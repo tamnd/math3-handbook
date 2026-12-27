@@ -1,0 +1,7 @@
+# The labels of figs/F13/f13-ptot-classes.py in Vietnamese.
+'total and computable': 'toàn phần và tính được'
+'provably total in $\mathsf{PA}$': 'toàn phần chứng minh được trong $\mathsf{PA}$'
+'time bound below $\omega^\omega$': 'cận thời gian nằm dưới $\omega^\omega$'
+'primitive recursive': 'đệ quy nguyên thủy'
+alt:
+  f13-ptot-classes: "Bốn miền bo góc lồng vào nhau, các đầu bên trái nằm sát nhau. Từ trong ra ngoài là: đệ quy nguyên thủy; cận thời gian nằm dưới omega lũy thừa omega; toàn phần chứng minh được trong PA; toàn phần và tính được. Trên mép phải của miền thứ nhất có một điểm mang tên F omega, trên mép của miền thứ hai có điểm F omega lũy thừa omega, và trên mép của miền thứ ba có điểm F epsilon không. Mép của miền ngoài cùng không có điểm nào."

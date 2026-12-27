@@ -1,0 +1,6 @@
+# The labels of figs/N23/n23-bsfn-regions.py in Vietnamese.
+'$\text{series}$': '$\text{chuỗi}$'
+'$\text{Hankel}$': '$\text{Hankel}$'
+'$\text{recurrence}$': '$\text{truy hồi}$'
+alt:
+  n23-bsfn-regions: "Mặt phẳng với x từ 0 đến 60 về bên phải và n từ 0 đến 40 lên phía trên. Miền của chuỗi ở bên trái; biên của miền này đi từ x = 7.7 tại n = 0 đến khoảng 32 tại n = 40. Miền của khai triển Hankel ở bên phải; biên của miền này bắt đầu tại x = 14.4 và đi đến x = 60 tại n = 33. Giữa hai miền là miền của truy hồi, hẹp nhất ở gần n = 17 và rộng ở phía trên. Một đường nét đứt cho thấy n = x."

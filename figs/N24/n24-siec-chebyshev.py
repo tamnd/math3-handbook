@@ -23,8 +23,8 @@ for _k in (3, 17, 40):
     assert abs(_v - transform(_x)) < 1e-10
 
 ALT = ("Two panels over the interval from -1 to 1. Left, a curve with three zeros that falls to minus infinity at the left end, "
-       "has a maximum of about 1 and a minimum of about -1, and rises to plus infinity at the right end. Right, a parabola "
-       "with the values 3 at both ends and -1 in the middle.")
+       "has a maximum of about 1.2 and a minimum of about -1.2, and rises to plus infinity at the right end. Right, a "
+       "parabola with the values 3 at both ends and -1 in the middle.")
 M = 3.2
 
 

@@ -6,7 +6,7 @@ The chapter began with true arithmetic. This section comes back to models of $\m
 
 ## End extensions
 
-Let $\mathfrak{M} \preccurlyeq \mathfrak{N}$ be models of $\mathsf{PA}$. Then $\mathfrak{N}$ is an **end extension** of $\mathfrak{M}$ if each element of $N \setminus M$ lies above each element of $M$. Equivalently, if $b \in N$, $a \in M$ and $b < a$, then $b \in M$. By part 2 of @prop:pa-standard-initial each model of true arithmetic is an end extension of $\mathfrak{N}$, if we identify $\mathfrak{N}$ with the standard part as in Section 8.1.
+Let $\mathfrak{M} \preccurlyeq \mathfrak{N}$ be models of $\mathsf{PA}$. Then $\mathfrak{N}$ is an **end extension** of $\mathfrak{M}$ if each element of $N \setminus M$ lies above each element of $M$. Equivalently, if $b \in N$, $a \in M$ and $b < a$, then $b \in M$. By part 2 of @prop:pa-standard-initial each model of true arithmetic is an end extension of the standard model, if we identify the standard model with the standard part as in Section 8.1.
 
 The proof of the theorem needs a pigeonhole principle inside a model. In it, $\psi(x, y)$ is an $\mathcal{L}_A$-formula with parameters from $M$. Since the induction axioms of @def:pa-induction-schema begin with $\forall y_1 \cdots \forall y_m$, they hold in $\mathfrak{M}$ also for formulas with parameters.
 

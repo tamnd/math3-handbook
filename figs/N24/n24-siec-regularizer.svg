@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.9pt" height="84pt" viewBox="0 0 270.9 84">
 <!-- figure n24-siec-regularizer from figs/N24/n24-siec-regularizer.py, function regularizer; fig:siec-regularizer -->
-<metadata id="m3-figure">{"name": "n24-siec-regularizer", "source": "figs/N24/n24-siec-regularizer.py", "function": "regularizer", "labels": ["fig:siec-regularizer"], "sha256": "bfc28737c430528614a2088607d6a0de1f412d840f2880b3926f0e9a136789c7", "alt": "Two boxes with the space L two of Gamma. An upper arrow with the letter A goes from the left box to the right one, and a lower arrow with the letter B goes back. Below the left box a small box holds the result B A = I + K 1, with the word compact next to K 1."}</metadata>
+<metadata id="m3-figure">{"name": "n24-siec-regularizer", "source": "figs/N24/n24-siec-regularizer.py", "function": "regularizer", "labels": ["fig:siec-regularizer"], "sha256": "18b36db2568e4961fbc256b85121cb7ce8a6b8fd12af0faac4cca502b6c875e5", "alt": "Two boxes with the space L two of Gamma. An upper arrow with the letter A goes from the left box to the right one, and a lower arrow with the letter B goes back. Below the left box stands the result B A = I + K 1, with the word compact below K 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
