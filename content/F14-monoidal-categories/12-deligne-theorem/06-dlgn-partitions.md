@@ -113,5 +113,5 @@ For $t = -1$ the object $X$ has the dimension of the odd line. But the symmetric
 ::: check chk:dlgn-partitions
 1. How many partition diagrams from 2 to 1 are there? Which $x_\pi$ among them does $F$ kill for $n = 2$?
 2. Let $b$ be the diagram from 2 to 2 with the two upper points in one block and the two lower points in the other. Compute $b \circ b$. For which $t$ is some nonzero multiple of $b$ an idempotent?
-3. The object $X$ of $\operatorname{Rep}(S_3)$ has a functor to spaces. Which step of the proof of @prop:dlgn-no-fibre fails for $t = 3$?
+3. At $t = 3$ the category $\operatorname{Rep}(S_t)$ has a functor to spaces. Which step of the proof of @prop:dlgn-no-fibre fails there?
 :::

@@ -1,5 +1,5 @@
 title: The PCP theorem by gap amplification
-budget: 40
+budget: 38
 concepts: [pcp-verifier, pcp-theorem, gap-problem, constraint-satisfaction-problem, constraint-graph, unsat-value, gap-amplification, graph-powering, linearity-test, blr-theorem, assignment-tester, alphabet-reduction]
 figures: [d14-pcpg-spread, d14-pcpg-verifier, d14-pcpg-gap, d14-pcpg-graph, d14-pcpg-degree, d14-pcpg-walk, d14-pcpg-linearity, d14-pcpg-tester, d14-pcpg-composition, d14-pcpg-rounds]
 sources: [dinur2007, radhakrishnansudan2007, arora2009, babaietal1991, blumlubyrubinfeld1993, feigeetal1996, bellareetal1996, arorasafra1998, aroraetal1998, dinurreingold2006, bensassonsudan2008]

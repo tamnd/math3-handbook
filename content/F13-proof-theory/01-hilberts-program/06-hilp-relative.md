@@ -8,7 +8,7 @@ $\mathsf{PRA}$ cannot prove that $\mathsf{PA}$ is consistent. It can prove many 
 
 F2 defined an interpretation of one structure in another one (@def:dfn-interpretation). We need the same idea for theories, where proofs replace truth. Our version is simpler: exactly one object of $T$ plays the part of an object of $S$.
 
-::: definition def:hilp-theory-interpretation (Interpretation of a theory)
+::: definition def:hilp-theory-interpretation (Interpretation of a theory) {lean="none: Mathlib has maps between languages, but no interpretations of theories"}
 Let $S$ and $T$ be theories, and let the language of $S$ have finitely many signs. An *interpretation* $\iota$ of $S$ in $T$ consists of formulas of $T$. There is a formula $\delta(x)$ for the *domain*. There is a formula $R^{\iota}(\vec{x})$ for each relation sign $R$ of $S$, and a formula $f^{\iota}(\vec{x}, y)$ for each function sign or constant $f$ of $S$. The translation $A^{\iota}$ of a formula $A$ replaces the signs of $S$ by these formulas and restricts all quantifiers to $\delta$. Equality stays equality. The theory $T$ must prove:
 
 1. $\exists x \, \delta(x)$;
@@ -69,7 +69,7 @@ F7 used relative consistency to compare theories by strength (@sec:tstr-ways), w
 
 Consistency is about one formula, $\bot$. The same question makes sense for other formulas: does the larger theory prove anything new about the objects of the smaller one?
 
-::: definition def:hilp-conservative (Conservative extension)
+::: definition def:hilp-conservative (Conservative extension) {lean="none: Mathlib has no derivations for first-order logic"}
 Let the language of $S$ be a part of the language of $T$, and let $T$ prove every theorem of $S$. Let $\Phi$ be a set of sentences of $S$. The theory $T$ is *conservative over $S$ for $\Phi$* if $S$ proves each sentence of $\Phi$ that $T$ proves. If $\Phi$ is the set of all sentences of $S$, then $T$ is a **conservative extension** of $S$.
 :::
 

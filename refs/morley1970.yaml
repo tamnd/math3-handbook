@@ -1,0 +1,13 @@
+key: morley1970
+type: article
+authors: [Michael Morley]
+last_names: [Morley]
+title: The number of countable models
+venue: The Journal of Symbolic Logic
+volume: 35
+issue: 1
+pages: 14-18
+year: 1970
+doi: 10.2307/2271150
+open: false
+note: Proves that a complete theory in a countable language has at most aleph one or exactly 2 to the aleph zero countable models up to isomorphism.

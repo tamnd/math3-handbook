@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-ratd-cover.py in Vietnamese.
+'(a)~one ball': '(a)~một hình cầu'
+'(b)~two balls': '(b)~hai hình cầu'
+alt:
+  p5-ratd-cover: "Hai bản của một hình lập phương có các đỉnh là các từ gồm ba bit. (a) Đỉnh 000 là một hình tròn lớn tô đặc. Các cạnh đậm nối đỉnh này với các đỉnh 001, 010 và 100, cũng được tô đặc. Bốn đỉnh còn lại là các hình tròn rỗng. (b) Cùng hình cầu đó, và một hình cầu thứ hai: một hình vuông lớn tại 111 với các cạnh đậm đến các hình vuông tại 011, 101 và 110. Mỗi đỉnh thuộc đúng một trong hai hình cầu."

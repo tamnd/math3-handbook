@@ -62,7 +62,7 @@ Part 3 of @lem:onot-norm-step is not in the list. Our proof used that the codes 
 
 A well-order is defined with all subsets. No formula of arithmetic has a quantifier over subsets, so a theory of numbers can only say something weaker. There are two common ways. The first is induction along the order, for one formula at a time.
 
-::: definition def:onot-ti-schema (Transfinite induction for formulas)
+::: definition def:onot-ti-schema (Transfinite induction for formulas) {lean="none: Mathlib has no theory PRA"}
 Let $T$ be a theory that contains $\mathsf{PRA}$, and let $A(x)$ be a formula of $T$, possibly with more free variables. In this definition the quantifiers $\forall x$ and $\forall y$ run over codes, and a formula of $\mathsf{PRA}$ stands for its translation into $T$. We put
 $$ \begin{aligned} \mathrm{Prog}(A) \; &= \; \forall x \, \bigl( \forall y \, (y \prec x \rightarrow A(y)) \rightarrow A(x) \bigr) , \\ \mathrm{TI}(\alpha, A) \; &= \; \mathrm{Prog}(A) \rightarrow \forall x \, (x \prec \alpha \rightarrow A(x)) . \end{aligned} $$ {#eq:onot-ti}
 In words, $\mathrm{Prog}(A)$ says that $A$ is *progressive*: it holds for a code if it holds for all smaller codes. For $\alpha = \varepsilon_0$ leave out the condition $x \prec \alpha$. The **schema of transfinite induction** up to $\alpha$ in $T$ is the set of all formulas $\mathrm{TI}(\alpha, A)$, one for each formula $A$ of $T$.
@@ -76,7 +76,7 @@ $\mathsf{PRA}$ proves $\mathrm{TI}(\omega, A)$ for each formula $A$ without quan
 
 The second way speaks about sequences. It looks at those sequences that are given by a function sign.
 
-::: definition def:onot-descent (Descent principle)
+::: definition def:onot-descent (Descent principle) {lean="none: Mathlib has no theory PRA"}
 Let $f(\vec z, i)$ be a function sign of $\mathsf{PRA}$. The *descent principle* for $f$ is the sentence
 $$ \forall \vec z \; \exists i \; \neg \bigl( \operatorname{Code}(f(\vec z, i)) \wedge \operatorname{Code}(f(\vec z, i + 1)) \wedge f(\vec z, i + 1) \prec f(\vec z, i) \bigr) . $$ {#eq:onot-descent}
 :::

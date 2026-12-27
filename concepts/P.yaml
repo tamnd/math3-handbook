@@ -6073,6 +6073,70 @@
     vi: công thức Clark-Ocone
   home: P6/08-martingale-representation/05-mrep-clark-ocone
   prerequisites: [malliavin-derivative, ito-representation-theorem, conditional-expectation, ito-formula]
+# P6 Stochastic Calculus, Chapter 9
+- id: local-time
+  term:
+    en: local time
+    vi: thời gian địa phương
+  forms:
+    en: [local times]
+    vi: []
+  home: P6/09-local-time/02-ltim-tanaka
+  prerequisites: [continuous-semimartingale, ito-integral, quadratic-variation-process]
+- id: tanaka-formula
+  term:
+    en: Tanaka's formula
+    vi: công thức Tanaka
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/02-ltim-tanaka
+  prerequisites: [local-time, ito-integral]
+- id: ito-tanaka-formula
+  term:
+    en: Itô-Tanaka formula
+    vi: công thức Itô-Tanaka
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/03-ltim-ito-tanaka
+  prerequisites: [tanaka-formula, convex-function, ito-formula]
+- id: occupation-times-formula
+  term:
+    en: occupation times formula
+    vi: công thức thời gian lưu trú
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/04-ltim-occupation
+  prerequisites: [local-time, quadratic-variation-process]
+- id: skorokhod-reflection-lemma
+  term:
+    en: Skorokhod's reflection lemma
+    vi: bổ đề phản xạ Skorokhod
+  forms:
+    en: []
+    vi: []
+  home: P6/09-local-time/06-ltim-levy
+  prerequisites: [continuous-function]
+- id: reflected-brownian-motion
+  term:
+    en: reflected Brownian motion
+    vi: chuyển động Brown phản xạ
+  forms:
+    en: [reflected Brownian motions]
+    vi: []
+  home: P6/09-local-time/06-ltim-levy
+  prerequisites: [brownian-motion, skorokhod-reflection-lemma, local-time]
+- id: ray-knight-theorem
+  term:
+    en: Ray-Knight theorem
+    vi: định lý Ray-Knight
+  forms:
+    en: [Ray-Knight theorems]
+    vi: []
+  home: P6/09-local-time/08-ltim-ray-knight
+  prerequisites: [local-time, squared-bessel-process, hitting-time]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:
@@ -6545,6 +6609,233 @@
     vi: []
   home: P7/08-minimax-bounds/09-mnlb-privacy
   prerequisites: [local-differential-privacy]
+# P7 Mathematical Statistics, Chapter 9
+- id: closed-testing-principle
+  term:
+    en: closed testing principle
+    vi: nguyên lý kiểm định đóng
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/02-mltp-closed
+  prerequisites: [family-wise-error-rate]
+- id: simes-inequality
+  term:
+    en: Simes inequality
+    vi: bất đẳng thức Simes
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/03-mltp-simes
+  prerequisites: [p-value, bonferroni-correction]
+- id: step-up-procedure
+  term:
+    en: step-up procedure
+    vi: thủ tục bước lên
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/03-mltp-simes
+  prerequisites: [p-value, holm-procedure]
+- id: hochberg-procedure
+  term:
+    en: Hochberg's procedure
+    vi: thủ tục Hochberg
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/03-mltp-simes
+  prerequisites: [step-up-procedure, simes-inequality]
+- id: false-discovery-proportion
+  term:
+    en: false discovery proportion
+    vi: tỉ lệ phát hiện sai
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/04-mltp-bh
+  prerequisites: [p-value]
+- id: false-discovery-rate
+  term:
+    en: false discovery rate
+    vi: tỉ lệ phát hiện sai kỳ vọng
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/04-mltp-bh
+  prerequisites: [false-discovery-proportion]
+- id: benjamini-hochberg-procedure
+  term:
+    en: Benjamini-Hochberg procedure
+    vi: thủ tục Benjamini-Hochberg
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/04-mltp-bh
+  prerequisites: [step-up-procedure, false-discovery-rate]
+- id: positive-regression-dependence
+  term:
+    en: positive regression dependence
+    vi: phụ thuộc hồi quy dương
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/05-mltp-dependence
+  prerequisites: [p-value]
+- id: benjamini-yekutieli-procedure
+  term:
+    en: Benjamini-Yekutieli procedure
+    vi: thủ tục Benjamini-Yekutieli
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/05-mltp-dependence
+  prerequisites: [benjamini-hochberg-procedure]
+- id: storey-procedure
+  term:
+    en: Storey's procedure
+    vi: thủ tục Storey
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/06-mltp-storey
+  prerequisites: [benjamini-hochberg-procedure]
+- id: two-groups-model
+  term:
+    en: two-groups model
+    vi: mô hình hai nhóm
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/07-mltp-two-groups
+  prerequisites: [prior-distribution]
+- id: local-false-discovery-rate
+  term:
+    en: local false discovery rate
+    vi: tỉ lệ phát hiện sai địa phương
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/07-mltp-two-groups
+  prerequisites: [two-groups-model, posterior-distribution]
+- id: higher-criticism
+  term:
+    en: higher criticism
+    vi: thống kê higher criticism
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/08-mltp-sparse
+  prerequisites: [empirical-distribution-function]
+- id: false-coverage-rate
+  term:
+    en: false coverage rate
+    vi: tỉ lệ phủ sai
+  forms:
+    en: []
+    vi: []
+  home: P7/09-multiple-testing/09-mltp-intervals
+  prerequisites: [confidence-interval, false-discovery-rate]
+# P7 Mathematical Statistics, Chapter 10
+- id: statistical-experiment
+  term:
+    en: statistical experiment
+    vi: thí nghiệm thống kê
+  forms:
+    en: [statistical experiments]
+    vi: []
+  home: P7/10-contiguity/02-cgla-experiments
+  prerequisites: []
+- id: contiguous-measures
+  term:
+    en: contiguous
+    vi: liền kề
+  forms:
+    en: [contiguity]
+    vi: [tính liền kề]
+  home: P7/10-contiguity/02-cgla-experiments
+  prerequisites: [statistical-experiment]
+- id: le-cam-first-lemma
+  term:
+    en: Le Cam's first lemma
+    vi: bổ đề thứ nhất của Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/10-contiguity/03-cgla-first-lemma
+  prerequisites: [contiguous-measures, convergence-in-distribution]
+- id: le-cam-third-lemma
+  term:
+    en: Le Cam's third lemma
+    vi: bổ đề thứ ba của Le Cam
+  forms:
+    en: []
+    vi: []
+  home: P7/10-contiguity/04-cgla-third-lemma
+  prerequisites: [le-cam-first-lemma]
+- id: differentiable-in-quadratic-mean
+  term:
+    en: differentiable in quadratic mean
+    vi: khả vi theo trung bình bình phương
+  forms:
+    en: [differentiability in quadratic mean, derivative in quadratic mean]
+    vi: [đạo hàm theo trung bình bình phương]
+  home: P7/10-contiguity/05-cgla-dqm
+  prerequisites: [score-function, hellinger-distance]
+- id: local-asymptotic-normality
+  term:
+    en: local asymptotic normality
+    vi: tính chuẩn tiệm cận địa phương
+  forms:
+    en: [locally asymptotically normal]
+    vi: [chuẩn tiệm cận địa phương]
+  home: P7/10-contiguity/06-cgla-lan
+  prerequisites: [differentiable-in-quadratic-mean, convergence-in-distribution]
+- id: local-alternative
+  term:
+    en: local alternative
+    vi: giả thuyết đối địa phương
+  forms:
+    en: [local alternatives]
+    vi: []
+  home: P7/10-contiguity/07-cgla-power
+  prerequisites: [power-function, local-asymptotic-normality]
+- id: asymptotic-power-function
+  term:
+    en: asymptotic power function
+    vi: hàm lực tiệm cận
+  forms:
+    en: [asymptotic power functions]
+    vi: []
+  home: P7/10-contiguity/07-cgla-power
+  prerequisites: [local-alternative, power-function]
+- id: gaussian-shift-experiment
+  term:
+    en: Gaussian shift experiment
+    vi: thí nghiệm dịch chuyển Gauss
+  forms:
+    en: [Gaussian shift experiments]
+    vi: []
+  home: P7/10-contiguity/08-cgla-representation
+  prerequisites: [statistical-experiment]
+- id: limit-experiment
+  term:
+    en: limit experiment
+    vi: thí nghiệm giới hạn
+  forms:
+    en: [limit experiments]
+    vi: []
+  home: P7/10-contiguity/08-cgla-representation
+  prerequisites: [statistical-experiment, local-asymptotic-normality]
+- id: asymptotic-representation-theorem
+  term:
+    en: asymptotic representation theorem
+    vi: định lý biểu diễn tiệm cận
+  forms:
+    en: []
+    vi: []
+  home: P7/10-contiguity/08-cgla-representation
+  prerequisites: [limit-experiment, probability-kernel, le-cam-third-lemma]
 # P7 Mathematical Statistics, Chapter 11
 - id: posterior-consistency
   term:

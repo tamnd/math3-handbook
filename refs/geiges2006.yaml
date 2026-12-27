@@ -1,0 +1,13 @@
+key: geiges2006
+type: incollection
+authors: [Hansjörg Geiges]
+title: Contact geometry
+booktitle: Handbook of Differential Geometry, Volume 2
+publisher: Elsevier
+year: 2006
+pages: 315-382
+doi: 10.1016/S1874-5741(06)80008-7
+arxiv: math/0307242
+url: https://arxiv.org/abs/math/0307242
+open: true
+note: A survey with proofs of Gray's theorem and of the theorem of Lutz and Martinet, and with the contact structures on the three-torus.

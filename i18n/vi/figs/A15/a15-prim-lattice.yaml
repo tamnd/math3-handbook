@@ -1,0 +1,5 @@
+# The labels of figs/A15/a15-prim-lattice.py in Vietnamese.
+'(a)~subgroups': '(a)~các nhóm con'
+'(b)~blocks that contain 0': '(b)~các khối chứa 0'
+alt:
+  a15-prim-lattice: 'Hai sơ đồ cùng dạng, mỗi sơ đồ có bốn điểm và bốn đoạn thẳng. Bên trái: ở dưới cùng là nhóm con sinh bởi sigma, phía trên là nhóm con sinh bởi rho mũ ba và sigma cùng nhóm con sinh bởi rho bình phương và sigma, trên cùng là D6. Các chỉ số ghi cạnh các đoạn thẳng là 2 và 3 ở hai đoạn dưới, 3 và 2 ở hai đoạn trên. Bên phải: các tập gồm 0, gồm 0 và 3, gồm 0, 2 và 4, và trên cùng là X, với cùng các số cạnh các đoạn thẳng.'

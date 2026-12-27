@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-ltim-ray-knight.py in Vietnamese.
+alt:
+  p6-ltim-ray-knight: "Hai khung. Khung thứ nhất vẽ một đường gồ ghề nét liền theo các mức từ 0 đến 1, bắt đầu gần 2.4, có đỉnh khoảng 2.55 ngay sau 0, xuống khoảng 1 gần mức 0.2, ở phía dưới 1 từ khoảng 0.35, dao động giữa khoảng 0.3 và 0.7 và ở gần 0 từ khoảng 0.85 đến mức 1. Các chấm cách nhau 0.1 nằm trên một đường thẳng nét đứt đi từ 2 tại mức 0 xuống 0 tại mức 1. Khung thứ hai vẽ một đường viền bậc thang của các cột rộng 0.5 trên [0, 10], cao nhất ở bên trái, khoảng 0.44, và giảm dần, sát với một đường cong mũ giảm nét đứt bắt đầu ở 0.5."
