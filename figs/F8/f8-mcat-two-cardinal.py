@@ -14,10 +14,11 @@ for n in range(4):
     assert below(n) < below(n + 1) and (1 + n, 0) in below(n + 1) - below(n)
 assert set().union(*(below(n) for n in range(5))) == set(points)
 
-ALT = ("A horizontal colored band with the name phi(M) runs through the whole picture. On it stand boxes of growing "
-       "height from left to right: M_0, M_1, M_2, dots, M_omega, M_(omega+1), dots, and the union K at the right end. "
-       "Between M_0 and M_1 and between M_1 and M_2 stands the sign for an elementary substructure. Below the boxes: "
-       "all are isomorphic to M_0, for each alpha below omega_1. Below the last box: size aleph_1.")
+ALT = ("A horizontal colored band with the label phi(M_0) = phi(M_alpha) = phi(K) runs through the whole "
+       "picture. On it stand boxes of growing height from left to right: M_0, M_1, M_2, dots, M_omega, "
+       "M_(omega+1), dots, and the union K at the right end. Between M_0 and M_1, between M_1 and M_2, and "
+       "between M_omega and M_(omega+1) stands the sign for an elementary substructure. Below the boxes: all are "
+       "isomorphic to M_0, for each alpha below omega_1. Below the last box: size aleph_1.")
 
 
 @figure("f8-mcat-two-cardinal", size=(FULL * 0.95, 2.6), alt=ALT)

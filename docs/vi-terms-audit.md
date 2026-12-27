@@ -6512,6 +6512,9 @@ Words that need a choice:
 | exchange property; finite character; linear span; transcendence degree | tính chất trao đổi; tính hữu hạn; bao tuyến tính; bậc siêu việt |
 | stabilizer; centralizer; coset; descending chain | nhóm con ổn định; nhóm con tâm hóa; lớp kề; dãy giảm |
 | separably closed; superstable; definable in families | đóng tách được; siêu ổn định; định nghĩa được theo họ |
+| to stretch (a sequence of indiscernibles); careful extension; constructed set | kéo dãn; mở rộng cẩn thận; tập được dựng |
+| division ring; incidence relation; full model; threshold | vành chia; quan hệ liên thuộc; mô hình đầy; ngưỡng |
+| abstract elementary class; copy (of a tuple, a pair or a chain) | lớp sơ cấp trừu tượng; bản sao |
 
 Terms that the plan homes, by chapter:
 
