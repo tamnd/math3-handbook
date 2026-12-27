@@ -1,0 +1,9 @@
+title: "Định lý Bernstein-von Mises"
+budget: 26
+concepts: [posterior-consistency, kullback-leibler-neighbourhood, exponentially-powerful-tests, bernstein-von-mises-theorem, laplace-approximation-posterior]
+figures: [p7-brvm-coin, p7-brvm-two-priors, p7-brvm-shells, p7-brvm-one-likelihood, p7-brvm-distance, p7-brvm-wrong-model, p7-brvm-laplace, p7-brvm-uniform]
+sources: [vandervaart1998, kleijnvandervaart2012, schwartz1965, miller2018, schwarz1978, kassraftery1995, cox1993, freedman1999, katsevich2023, katsevich2024, metropolis1953, laplace1774, fischer2025, mathlib2026]
+source: content/P7-mathematical-statistics/11-bernstein-von-mises/chapter.yaml
+source_hash: "902d7a45"
+translator: agent
+reviewed_by: ""

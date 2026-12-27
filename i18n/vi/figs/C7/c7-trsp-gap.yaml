@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-trsp-gap.py in Vietnamese.
+'(a)~the relaxation, 12': '(a)~bài toán nới lỏng, 12'
+'(b)~a closed walk, 14': '(b)~một hành trình khép kín, 14'
+alt:
+  c7-trsp-gap: 'Một đồ thị có một tam giác ở bên trái, một tam giác ở bên phải và ba đường đi nằm ngang giữa chúng, mỗi đường có ba cạnh, được vẽ hai lần. (a) Chín cạnh của các đường đi là các đoạn đậm với giá trị 1, và sáu cạnh của hai tam giác là các đoạn nét đứt với giá trị 1/2. (b) Đường đi trên và đường đi dưới được vẽ đậm. Trong đường đi ở giữa, cạnh thứ nhất và cạnh thứ ba là các cặp đoạn song song, và cạnh giữa chúng là nét mảnh. Trong mỗi tam giác, hai cạnh ở đường đi giữa được vẽ đậm, và cạnh thứ ba là nét mảnh.'

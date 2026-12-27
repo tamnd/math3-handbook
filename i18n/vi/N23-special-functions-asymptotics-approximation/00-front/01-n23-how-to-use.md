@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N23-special-functions-asymptotics-approximation/00-front/01-n23-how-to-use.md
-source_hash: "86d0b197"
+source_hash: "97db21a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,13 +45,13 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong N4
 
 Về giải tích hàm, bạn chỉ cần vài sự kiện về không gian Hilbert, và bạn không cần lý thuyết số. Các sự kiện về số nguyên tố mà Chương 4 dùng được chứng minh ngay tại đó hoặc trong N5. Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ N4: Mục 2.7 về phép biến đổi Laplace, Mục 5.3 và 5.4 về định thức Wronski, và Mục 6.2 đến 6.7 về nghiệm dạng chuỗi với các hàm Legendre, Hermite, Airy và Bessel. Bạn cũng cần Mục 8.3 về không điểm của các nghiệm.
-- Từ N5: Mục 2.6 và 2.7 về lôgarit và lũy thừa, Chương 4 về công thức tích phân Cauchy, và Chương 6 về thặng dư. Bạn cũng cần Mục 7.2 về nguyên lý acgumen, Mục 11.7 về định lý Hadamard, và Mục 12.4 đến 12.8 về hàm gamma và hàm zeta.
-- Từ N6: Chương 6 về hội tụ bị trội, Chương 7 về các định lý Tonelli và Fubini, và Mục 8.2 đến 8.6 về các không gian $L^p$.
-- Từ N8: Mục 2.4 đến 2.6 về các trung bình của một chuỗi Fourier, Mục 3.7 về các đa thức Bernoulli, Chương 5 về phép biến đổi Fourier, và Mục 7.3 và 7.4 về công thức tổng Poisson.
-- Từ N3: Chương 12 về các hàm có biến phân bị chặn, và Mục 14.6 và 14.7 về xấp xỉ bằng đa thức.
+- Từ N4: Mục 2.7 về phép biến đổi Laplace, Mục 5.1 đến 5.3 về hệ tuyến tính và định thức Wronski, và Mục 6.2 đến 6.7 về nghiệm dạng chuỗi với các hàm Legendre, Hermite, Airy và Bessel. Bạn cũng cần Mục 8.3 về không điểm của các nghiệm.
+- Từ N5: Mục 2.6 và 2.7 về lôgarit và lũy thừa, Mục 3.7 về định lý Cauchy, Chương 4 về công thức tích phân Cauchy, Mục 5.1 đến 5.3 về chuỗi Laurent, và Chương 6 về thặng dư. Bạn cũng cần Mục 7.2 đến 7.5 về không điểm của các hàm chỉnh hình, Mục 11.7 về định lý Hadamard, và Mục 12.4 đến 12.8 về hàm gamma và hàm zeta.
+- Từ N6: Mục 3.6 về các độ đo Lebesgue-Stieltjes, Chương 6 về hội tụ bị trội, Chương 7 về các định lý Tonelli và Fubini, Mục 8.2 đến 8.6 về các không gian $L^p$, và Mục 10.6 về các hàm liên tục tuyệt đối.
+- Từ N8: Mục 1.7 về chuỗi Fourier hội tụ tuyệt đối, Mục 2.4 đến 2.6 về các trung bình của một chuỗi Fourier, Mục 3.7 về các đa thức Bernoulli, Chương 5 về phép biến đổi Fourier, và Mục 7.3 và 7.4 về công thức tổng Poisson.
+- Từ N3: Mục 5.4 và 5.5 về các hàm liên tục trên không gian compact, Chương 12 về các hàm có biến phân bị chặn, và Mục 14.6 và 14.7 về xấp xỉ bằng đa thức.
 - Từ N7: Mục 2.5 về cơ sở trực chuẩn, và Mục 5.2 về định lý Banach-Steinhaus.
-- Từ N1: Mục 12.4 đến 12.7 về tích phân suy rộng và hàm gamma, và Mục 15.6 về định lý Abel.
+- Từ N1: Mục 12.4 đến 12.7 về tích phân suy rộng và hàm gamma, Mục 14.7 về các đa thức Bernstein, và Mục 15.6 về định lý Abel.
 
 Những cuốn sách mà cuốn này dựa vào, trực tiếp hay gián tiếp, còn có N2, A1, A2, G1, F1, F3, và các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:n23-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -70,7 +70,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng dài hoặc cần những công cụ mà cuốn sách này không có. Hai định lý trong số đó là định lý tích chập Titchmarsh và định lý cộng Graf cho các hàm Bessel. Văn bản đánh dấu mỗi định lý như vậy bằng cụm từ “được phát biểu” và nêu tên nguồn. Không kết quả nào có chứng minh đầy đủ lại dựa vào một định lý như vậy.
+Một số định lý được phát biểu mà không chứng minh, vì chứng minh của chúng dài hoặc cần những công cụ mà cuốn sách này không có. Hai định lý trong số đó là định lý tích chập Titchmarsh và định lý cộng Graf cho các hàm Bessel. Mỗi lần như vậy, văn bản nói rõ rằng nó không đưa ra chứng minh, và nêu một nguồn. Không kết quả nào có chứng minh đầy đủ lại dựa vào một định lý như vậy.
 
 Khi văn bản nói rằng một điều chưa ai biết, văn bản ghi rõ ngày. Một bản thảo chưa qua phản biện được nêu tên cùng với ngày của nó, và không chứng minh nào của cuốn sách dùng nó.
 

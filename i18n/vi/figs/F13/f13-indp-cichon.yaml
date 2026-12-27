@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-indp-cichon.py in Vietnamese.
+'limit': 'giới hạn'
+'4 in base 2': '4 trong cơ số 2'
+'26 in base 3': '26 trong cơ số 3'
+'put 3 for 2, then subtract 1': 'thay 2 bằng 3, rồi trừ 1'
+'with 3 for $\omega$': 'với 3 thay cho $\omega$'
+alt:
+  f13-indp-cichon: "Hai hàng khung. Trong hàng trên, khung ở đầu bên trái có số 4 trong cơ số 2, và khung ở đầu bên phải có số 26 trong cơ số 3. Một mũi tên nối hai khung, với dòng chữ: thay 2 bằng 3, rồi trừ 1. Trong hàng dưới, sáu khung có các mã omega lũy thừa omega, omega lập phương, omega bình phương nhân 3, omega bình phương nhân 2 + omega nhân 3, omega bình phương nhân 2 + omega nhân 2 + 3, và omega bình phương nhân 2 + omega nhân 2 + 2. Dưới năm mã đầu là số 27, dưới mã cuối là số 26. Bốn mũi tên được ghi chữ giới hạn, và mũi tên cuối được ghi phép trừ 1."

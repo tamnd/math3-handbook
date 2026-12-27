@@ -1,0 +1,13 @@
+# The labels of figs/F13/f13-indp-map.py in Vietnamese.
+'proved in $\mathsf{PA}$': 'chứng minh được trong $\mathsf{PA}$'
+'the finite theorem of Ramsey': 'định lý Ramsey hữu hạn'
+'each single Goodstein sequence ends': 'từng dãy Goodstein riêng lẻ kết thúc'
+'Hercules wins against each single hydra': 'Hercules thắng từng con hydra riêng lẻ'
+'proved in $\mathsf{ATR}_0$, not in $\mathsf{PA}$': 'chứng minh được trong $\mathsf{ATR}_0$, không trong $\mathsf{PA}$'
+'all Goodstein sequences end': 'mọi dãy Goodstein đều kết thúc'
+'Hercules always wins': 'Hercules luôn thắng'
+'the Paris-Harrington principle': 'nguyên lý Paris-Harrington'
+'true, not proved in $\mathsf{ATR}_0$': 'đúng, không chứng minh được trong $\mathsf{ATR}_0$'
+'the finite form of the theorem on trees': 'dạng hữu hạn của định lý về cây'
+alt:
+  f13-indp-map: "Ba khung lồng vào nhau. Khung trong cùng, ở phía dưới, có tiêu đề: chứng minh được trong PA. Trong khung này có định lý Ramsey hữu hạn, việc từng dãy Goodstein riêng lẻ kết thúc, và chiến thắng trước từng con hydra riêng lẻ. Khung giữa có tiêu đề: chứng minh được trong ATR0, không trong PA. Trong khung này có: mọi dãy Goodstein đều kết thúc, Hercules luôn thắng, và nguyên lý Paris-Harrington. Khung ngoài cùng có tiêu đề: đúng, không chứng minh được trong ATR0. Trong khung này có dạng hữu hạn của định lý về cây."

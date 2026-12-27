@@ -8703,225 +8703,288 @@
 - id: semiregular-action
   term:
     en: semiregular action
+    vi: tác động nửa chính quy
   forms:
     en: [semiregular actions]
+    vi: [các tác động nửa chính quy]
   home: A15/01-permutation-groups/02-prim-actions
   prerequisites: [stabilizer, orbit]
 - id: regular-action
   term:
     en: regular action
+    vi: tác động chính quy
   forms:
     en: [regular actions]
+    vi: [các tác động chính quy]
   home: A15/01-permutation-groups/02-prim-actions
   prerequisites: [semiregular-action]
 - id: holomorph
   term:
     en: holomorph
+    vi: nhóm toàn hình
   forms:
     en: [holomorphs]
+    vi: [các nhóm toàn hình]
   home: A15/01-permutation-groups/02-prim-actions
   prerequisites: [semidirect-product, automorphism, regular-action]
 - id: block-of-imprimitivity
   term:
     en: block of imprimitivity
+    vi: khối của nhóm hoán vị
   forms:
     en: [blocks of imprimitivity]
+    vi: [các khối của nhóm hoán vị]
   home: A15/01-permutation-groups/03-prim-blocks
   prerequisites: [orbit, stabilizer]
 - id: block-system
   term:
     en: block system
+    vi: hệ khối
   forms:
     en: [block systems]
+    vi: [các hệ khối]
   home: A15/01-permutation-groups/03-prim-blocks
   prerequisites: [block-of-imprimitivity]
 - id: primitive-permutation-group
   term:
     en: primitive permutation group
+    vi: nhóm hoán vị nguyên thủy
   forms:
     en: [primitive permutation groups]
+    vi: [các nhóm hoán vị nguyên thủy]
   home: A15/01-permutation-groups/03-prim-blocks
   prerequisites: [block-of-imprimitivity, symmetric-group]
 - id: orbital-graph
   term:
     en: orbital graph
+    vi: đồ thị quỹ đạo
   forms:
     en: [orbital graphs]
+    vi: [các đồ thị quỹ đạo]
   home: A15/01-permutation-groups/05-prim-orbitals
   prerequisites: [orbit]
 - id: suborbit
   term:
     en: suborbit
+    vi: quỹ đạo con
   forms:
     en: [suborbits]
+    vi: [các quỹ đạo con]
   home: A15/01-permutation-groups/05-prim-orbitals
   prerequisites: [orbit, stabilizer]
 - id: characteristic-subgroup
   term:
     en: characteristic subgroup
+    vi: nhóm con đặc trưng
   forms:
     en: [characteristic subgroups]
+    vi: [các nhóm con đặc trưng]
   home: A15/01-permutation-groups/06-prim-minimal-normal
   prerequisites: [automorphism, normal-subgroup]
 - id: minimal-normal-subgroup
   term:
     en: minimal normal subgroup
+    vi: nhóm con chuẩn tắc tối tiểu
   forms:
     en: [minimal normal subgroups]
+    vi: [các nhóm con chuẩn tắc tối tiểu]
   home: A15/01-permutation-groups/06-prim-minimal-normal
   prerequisites: [normal-subgroup]
 - id: elementary-abelian-group
   term:
     en: elementary abelian group
+    vi: nhóm abel sơ cấp
   forms:
     en: [elementary abelian groups]
+    vi: [các nhóm abel sơ cấp]
   home: A15/01-permutation-groups/06-prim-minimal-normal
   prerequisites: [abelian-group]
 - id: socle-of-group
   term:
     en: socle of a group
+    vi: đế của nhóm
   forms:
     en: [socles of groups]
+    vi: [các đế của nhóm]
   home: A15/01-permutation-groups/06-prim-minimal-normal
   prerequisites: [minimal-normal-subgroup]
 - id: multiply-transitive-action
   term:
     en: multiply transitive action
+    vi: tác động bắc cầu bội
   forms:
     en: [multiply transitive actions]
+    vi: [các tác động bắc cầu bội]
   home: A15/01-permutation-groups/07-prim-multiple
   prerequisites: [orbit]
 - id: sharply-transitive-action
   term:
     en: sharply k-transitive action
+    vi: tác động k-bắc cầu chính xác
   forms:
     en: [sharply k-transitive actions]
+    vi: [các tác động k-bắc cầu chính xác]
   home: A15/01-permutation-groups/07-prim-multiple
   prerequisites: [multiply-transitive-action, regular-action]
 - id: jordan-theorem-primitive-groups
   term:
     en: theorem of Jordan on primitive groups
+    vi: định lý Jordan về nhóm nguyên thủy
   forms:
     en: [theorems of Jordan on primitive groups]
+    vi: [các định lý Jordan về nhóm nguyên thủy]
   home: A15/01-permutation-groups/08-prim-jordan
   prerequisites: [primitive-permutation-group, alternating-group]
 - id: three-subgroups-lemma
   term:
     en: three subgroups lemma
+    vi: bổ đề ba nhóm con
   forms:
     en: [three subgroups lemmas]
+    vi: [các bổ đề ba nhóm con]
   home: A15/02-p-groups/02-pgrp-commutators
   prerequisites: [commutator]
 - id: frattini-subgroup
   term:
     en: Frattini subgroup
+    vi: nhóm con Frattini
   forms:
     en: [Frattini subgroups]
+    vi: [các nhóm con Frattini]
   home: A15/02-p-groups/03-pgrp-frattini
   prerequisites: [subgroup]
 - id: burnside-basis-theorem
   term:
     en: Burnside basis theorem
+    vi: định lý cơ sở Burnside
   forms:
     en: [Burnside basis theorems]
+    vi: [các định lý cơ sở Burnside]
   home: A15/02-p-groups/03-pgrp-frattini
   prerequisites: [frattini-subgroup, p-group]
 - id: thompson-subgroup
   term:
     en: Thompson subgroup
+    vi: nhóm con Thompson
   forms:
     en: [Thompson subgroups]
+    vi: [các nhóm con Thompson]
   home: A15/02-p-groups/04-pgrp-abelian
   prerequisites: [p-group, abelian-group]
 - id: generalized-quaternion-group
   term:
     en: generalized quaternion group
+    vi: nhóm quaternion suy rộng
   forms:
     en: [generalized quaternion groups]
+    vi: [các nhóm quaternion suy rộng]
   home: A15/02-p-groups/05-pgrp-cyclic
   prerequisites: [quaternion-group, cyclic-group]
 - id: semidihedral-group
   term:
     en: semidihedral group
+    vi: nhóm nửa nhị diện
   forms:
     en: [semidihedral groups]
+    vi: [các nhóm nửa nhị diện]
   home: A15/02-p-groups/05-pgrp-cyclic
   prerequisites: [dihedral-group, cyclic-group]
 - id: central-product
   term:
     en: central product
+    vi: tích tâm
   forms:
     en: [central products]
+    vi: [các tích tâm]
   home: A15/02-p-groups/06-pgrp-extraspecial
   prerequisites: [direct-product, center-of-group]
 - id: extraspecial-group
   term:
     en: extraspecial group
+    vi: nhóm siêu đặc biệt
   forms:
     en: [extraspecial groups]
+    vi: [các nhóm siêu đặc biệt]
   home: A15/02-p-groups/06-pgrp-extraspecial
   prerequisites: [p-group, center-of-group, commutator-subgroup]
 - id: p-group-of-maximal-class
   term:
     en: p-group of maximal class
+    vi: p-nhóm có lớp cực đại
   forms:
     en: [$p$-group of maximal class, p-groups of maximal class]
+    vi: [$p$-nhóm có lớp cực đại, các p-nhóm có lớp cực đại]
   home: A15/02-p-groups/08-pgrp-maximal-class
   prerequisites: [p-group, lower-central-series]
 - id: coclass
   term:
     en: coclass
+    vi: đối lớp
   forms:
     en: [coclasses]
+    vi: [các đối lớp]
   home: A15/02-p-groups/08-pgrp-maximal-class
   prerequisites: [p-group, lower-central-series]
 - id: schur-zassenhaus-theorem
   term:
     en: Schur-Zassenhaus theorem
+    vi: định lý Schur-Zassenhaus
   home: A15/03-schur-zassenhaus-hall/03-schz-theorem
   prerequisites: [semidirect-product, normal-subgroup]
 - id: coprime-action
   term:
     en: coprime action
+    vi: tác động nguyên tố cùng nhau
   forms:
     en: [coprime actions]
+    vi: [các tác động nguyên tố cùng nhau]
   home: A15/03-schur-zassenhaus-hall/04-schz-coprime
   prerequisites: [schur-zassenhaus-theorem, group-action]
 - id: glauberman-lemma
   term:
     en: Glauberman's lemma
+    vi: bổ đề Glauberman
   home: A15/03-schur-zassenhaus-hall/04-schz-coprime
   prerequisites: [coprime-action]
 - id: hall-subgroup
   term:
     en: Hall subgroup
+    vi: nhóm con Hall
   forms:
     en: [Hall subgroups]
+    vi: [các nhóm con Hall]
   home: A15/03-schur-zassenhaus-hall/05-schz-hall
   prerequisites: [sylow-subgroup, solvable-group]
 - id: sylow-system
   term:
     en: Sylow system
+    vi: hệ Sylow
   forms:
     en: [Sylow systems]
+    vi: [các hệ Sylow]
   home: A15/03-schur-zassenhaus-hall/07-schz-systems
   prerequisites: [hall-subgroup]
 - id: carter-subgroup
   term:
     en: Carter subgroup
+    vi: nhóm con Carter
   forms:
     en: [Carter subgroups]
+    vi: [các nhóm con Carter]
   home: A15/03-schur-zassenhaus-hall/07-schz-systems
   prerequisites: [nilpotent-group, solvable-group]
 - id: chief-series
   term:
     en: chief series
+    vi: dãy chính
   home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
   prerequisites: [minimal-normal-subgroup, composition-series]
 - id: supersolvable-group
   term:
     en: supersolvable group
+    vi: nhóm siêu giải được
   forms:
     en: [supersolvable groups]
+    vi: [các nhóm siêu giải được]
   home: A15/03-schur-zassenhaus-hall/08-schz-supersolvable
   prerequisites: [chief-series, solvable-group]

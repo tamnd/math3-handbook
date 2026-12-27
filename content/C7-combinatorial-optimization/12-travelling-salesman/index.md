@@ -10,7 +10,7 @@ The road map with the eight towns A to H and the lengths of the roads in kilomet
 
 This is the travelling salesman problem, the most famous problem of this volume. It is NP-hard, so we do not expect a fast algorithm that always finds the shortest tour. Two things are possible, and this chapter does both of them.
 
-The first one is a promise. An algorithm of 1976 finds a tour that is never longer than one and a half times the shortest one. It uses three tools that you have: a cheapest spanning tree, a cheapest perfect matching, and an Euler walk. For more than forty years nobody could prove a better number for all distances.
+The first one is a promise. An algorithm of 1976 finds a tour that is never longer than one and a half times the shortest one. It uses three tools that you have: a cheapest spanning tree, a cheapest perfect matching, and an Euler circuit. For more than forty years nobody could prove a better number for all distances.
 
 The second one is a proof for one map. We look for a number, a lower bound, and a tour whose length is this number. Then the tour is the best one, and everybody can check it. Such bounds come from a linear program with one inequality for each set of towns, or from spanning trees with prices on the towns. Both ways lead to the same bound.
 
