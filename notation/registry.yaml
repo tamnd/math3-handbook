@@ -1472,6 +1472,9 @@ symbols:
         meaning: 'the product \mu : M \otimes M \to M of a monoid object, an algebra or a Hopf algebra, and \mu_k the product of k factors'
       - scope: N24/01-volterra-equations
         meaning: 'the mean of a life'
+      - scope: G16/05-moment-maps
+        meaning: 'the moment map of an action of G on a symplectic manifold M, a map from M to the dual \mathfrak{g}^* of the Lie algebra'
+        concept: moment-map
 
   # S22 Chapter 5
   - latex: 'z'
@@ -3544,6 +3547,8 @@ symbols:
         meaning: 'the sum of the costs c(e) of the elements e of a set F, as c(F)'
       - scope: C7/04-flows-cuts
         meaning: 'the cost of a flow f, the sum of the costs c(a) f(a), as c(f)'
+      - scope: G16/05-moment-maps
+        meaning: 'the error \{\mu_\xi, \mu_\zeta\} - \mu_{[\xi, \zeta]} of a moment map \mu, as c(\xi, \zeta)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -6134,6 +6139,9 @@ symbols:
         concept: maslov-class
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the nonzero eigenvalues of a compact operator, repeated by their algebraic multiplicity, with falling modulus'
+      - scope: G16/05-moment-maps
+        meaning: 'the function \langle \mu, \xi \rangle for a moment map \mu, a Hamiltonian of the field \xi_M, as \mu_\xi'
+        concept: moment-map
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -8046,6 +8054,9 @@ symbols:
         meaning: the valuation ring of K, short for O_K
       - scope: C7/05-weighted-matchings
         meaning: 'the family of the sets with an odd number of at least three vertices'
+      - scope: G16/05-moment-maps
+        meaning: 'a coadjoint orbit'
+        concept: coadjoint-orbit
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -10817,6 +10828,9 @@ symbols:
         meaning: 'the structure sheaf of a ringed space X, as \mathcal{O}_X'
       - scope: T8/09-subspace-theorem
         meaning: 'the ring of the x in a number field K with |x|_v \leq 1 for all places v outside a finite set S, as \mathcal{O}_S'
+      - scope: G16/05-moment-maps
+        meaning: 'the coadjoint orbit of U(n) of the Hermitian matrices with the eigenvalues \lambda_1 \geq ... \geq \lambda_n, as \mathcal{O}_\lambda'
+        concept: coadjoint-orbit
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -11212,6 +11226,9 @@ symbols:
         meaning: 'the algebraic intersection number of two oriented curves or homology classes, as x \cdot y'
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the self-intersection number of a closed oriented submanifold L of half dimension, as L \cdot L'
+      - scope: G16/05-moment-maps
+        meaning: 'the coadjoint action of g in G on \eta in the dual of the Lie algebra, \eta \circ \operatorname{Ad}_{g^{-1}}, as g \cdot \eta'
+        concept: coadjoint-orbit
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -15082,6 +15099,9 @@ symbols:
     meaning: the Lie algebra k + i p of the dual of a symmetric pair with the Lie algebra k + p
     concept: duality-symmetric-spaces
     volume: G8
+    local:
+      - scope: G16/05-moment-maps
+        meaning: 'the dual space of the Lie algebra \mathfrak{g}'
   - latex: '\mathcal{P}_n^1'
     meaning: the positive definite symmetric real n x n matrices with determinant 1
     concept: affine-invariant-metric
@@ -18497,3 +18517,10 @@ symbols:
   - latex: 'X \mathbin{\triangle} Y'
     meaning: 'the set of the elements in exactly one of X and Y'
     volume: C7
+  # G16 Symplectic Geometry, Chapter 5
+  - latex: '\xi_M'
+    meaning: 'the vector field on M of an element \xi of the Lie algebra of a group that acts on M, the derivative of \exp(t\xi) \cdot x at t = 0'
+    volume: G16
+  - latex: '\mathfrak{g}_x'
+    meaning: 'the Lie algebra of the stabilizer of a point x, the \xi with \xi_M(x) = 0'
+    volume: G16
