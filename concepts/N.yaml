@@ -15520,6 +15520,116 @@
   home: N23/07-hypergeometric-functions/09-hygf-saalschutz
   prerequisites: [hypergeometric-function]
   mathlib: Complex.regularizedHGFun
+- id: orthonormal-polynomials-of-measure
+  term:
+    en: orthonormal polynomials of a measure
+    vi: đa thức trực chuẩn của một độ đo
+  forms:
+    en: [orthonormal polynomial of a measure]
+    vi: []
+  home: N23/08-orthogonal-polynomials/02-opol-recurrence
+  prerequisites: [lebesgue-stieltjes-measure, gram-schmidt]
+  mathlib: none
+- id: christoffel-darboux-formula
+  term:
+    en: Christoffel-Darboux formula
+    vi: công thức Christoffel-Darboux
+  forms:
+    en: []
+    vi: []
+  home: N23/08-orthogonal-polynomials/02-opol-recurrence
+  prerequisites: [orthonormal-polynomials-of-measure]
+  mathlib: none
+- id: christoffel-function
+  term:
+    en: Christoffel function
+    vi: hàm Christoffel
+  forms:
+    en: [Christoffel functions]
+    vi: []
+  home: N23/08-orthogonal-polynomials/02-opol-recurrence
+  prerequisites: [orthonormal-polynomials-of-measure]
+  mathlib: none
+- id: jacobi-matrix
+  term:
+    en: Jacobi matrix
+    vi: ma trận Jacobi ba đường chéo
+  forms:
+    en: [Jacobi matrices]
+    vi: []
+  home: N23/08-orthogonal-polynomials/03-opol-zeros
+  prerequisites: [orthonormal-polynomials-of-measure, symmetric-matrix]
+  mathlib: none
+- id: gauss-rule-of-measure
+  term:
+    en: Gauss rule of a measure
+    vi: quy tắc Gauss của một độ đo
+  forms:
+    en: [Gauss rules of a measure]
+    vi: []
+  home: N23/08-orthogonal-polynomials/04-opol-quadrature
+  prerequisites: [orthonormal-polynomials-of-measure, christoffel-function]
+  mathlib: none
+- id: favard-theorem
+  term:
+    en: "Favard's theorem"
+    vi: định lý Favard
+  forms:
+    en: [theorem of Favard]
+    vi: []
+  home: N23/08-orthogonal-polynomials/05-opol-favard
+  prerequisites: [jacobi-matrix]
+  mathlib: none
+- id: moment-problem
+  term:
+    en: moment problem
+    vi: bài toán mômen
+  forms:
+    en: [problem of moments]
+    vi: []
+  home: N23/08-orthogonal-polynomials/05-opol-favard
+  prerequisites: [orthonormal-polynomials-of-measure]
+  mathlib: none
+- id: jacobi-polynomial
+  term:
+    en: Jacobi polynomial
+    vi: đa thức Jacobi
+  forms:
+    en: [Jacobi polynomials]
+    vi: []
+  home: N23/08-orthogonal-polynomials/07-opol-classical
+  prerequisites: [orthonormal-polynomials-of-measure, pochhammer-symbol]
+  mathlib: none
+- id: gegenbauer-polynomial
+  term:
+    en: Gegenbauer polynomial
+    vi: đa thức Gegenbauer
+  forms:
+    en: [Gegenbauer polynomials]
+    vi: []
+  home: N23/08-orthogonal-polynomials/07-opol-classical
+  prerequisites: [jacobi-polynomial]
+  mathlib: none
+- id: laguerre-polynomial
+  term:
+    en: Laguerre polynomial
+    vi: đa thức Laguerre
+  forms:
+    en: [Laguerre polynomials]
+    vi: []
+  home: N23/08-orthogonal-polynomials/07-opol-classical
+  prerequisites: [orthonormal-polynomials-of-measure, pochhammer-symbol]
+  mathlib: none
+- id: mehler-heine-formula
+  term:
+    en: Mehler-Heine formula
+    vi: công thức Mehler-Heine
+  forms:
+    en: []
+    vi: []
+  home: N23/08-orthogonal-polynomials/09-opol-asymptotics
+  prerequisites: [jacobi-polynomial, bessel-function]
+  mathlib: none
 # N24 Integral Equations, Chapter 5
 - id: double-layer-potential
   term:
