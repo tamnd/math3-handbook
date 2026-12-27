@@ -36,7 +36,7 @@ The error is smaller than the bound, because the charges have different signs an
 :::
 
 ::: figure fig:nyst-multipole {fig=n24-nyst-multipole width=0.62}
-The 100 charges of @ex:nyst-charges in the unit disc (filled dots for positive and hollow dots for negative charges). The shade shows the error of the multipole expansion with $p = 10$ outside the disc: each darker step stands for a factor 100. On the dashed circle $|z| = 2$ the error is at most $1.4 \cdot 10^{-4}$.
+The 100 charges of @ex:nyst-charges in the unit disc (filled dots for positive and hollow dots for negative charges). The shade shows the error of the multipole expansion with $p = 10$ outside the disc: the darkest part has an error above $10^{-2}$, and each lighter step stands for a factor 100. On the dashed circle $|z| = 2$ the error is at most $1.4 \cdot 10^{-4}$.
 :::
 
 ## Three translations
@@ -81,7 +81,7 @@ Suppose that all points lie in a square with the side $s_0$. We divide it into f
 Two squares of one level are *near* if they touch or are equal. Each square has at most 9 near squares. The *far list* of a square $T$ has the squares of its level that are not near $T$ but whose parents are near the parent of $T$. The children of the near squares of the parent are at most 36 squares, and the near squares of $T$ are among them. So the far list has at most $36 - 9 = 27$ squares. At the edge of the large square there are fewer.
 
 ::: figure fig:nyst-tree {fig=n24-nyst-tree width=0.62}
-The lists of the black square on the level 4. The 9 near squares are the dark ones, and the 27 squares of the far list are light. The thick lines are the squares of the level 3. All white squares were handled at the levels 2 and 3.
+The lists of the black square on the level 4. The 9 near squares are the black one and the 8 dark ones, and the 27 squares of the far list are light. The thick lines are the squares of the level 3. All white squares were handled at the levels 2 and 3.
 :::
 
 Let $T$ and $S$ be two squares of one level that are not near. The distance of their centers is at least $2s = 2\sqrt2 R$. So @lem:nyst-translations applies with $c + 1 = 2\sqrt2$, that is with

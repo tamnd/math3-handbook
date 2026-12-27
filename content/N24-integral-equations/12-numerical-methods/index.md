@@ -11,7 +11,7 @@ Then we look at what can go wrong. If the kernel has a logarithm, the weights mu
 Every table of this chapter comes from two Go packages, `examples/N24/nystrom` and `examples/N24/multipole`. The proofs give the size of the errors, and the tables show that the sizes are right.
 
 ::: figure fig:nyst-errors {fig=n24-nyst-errors width=0.72}
-The largest error on $[0, 1]$ of the method of @sec:nyst-opening, for the trapezoid rule, for Simpson's rule and for the rules of Gauss. The vertical scale is logarithmic. The rules of Gauss reach the accuracy of the computer's numbers with seven nodes.
+The largest error on $[0, 1]$ of the method of @sec:nyst-opening, for the trapezoid rule, for Simpson's rule and for the rules of Gauss, against the number of nodes. The vertical scale is logarithmic. The rules of Gauss reach the accuracy of the computer's numbers with seven nodes.
 :::
 
 ## Goals
