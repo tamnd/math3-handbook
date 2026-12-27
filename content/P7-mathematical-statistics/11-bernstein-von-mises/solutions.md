@@ -6,32 +6,27 @@ title: Solutions
 
 ::: answer chk:brvm-opening
 1. By at most $0.0074$, the distance for $n = 1000$.
-2. About $100{,}000$, since $0.1071/\sqrt{10} = 0.0339$.
-3. For Ann. She gives chances to values of $\theta$, and for her the chance of this interval is near $0.95$. For Bob $\theta$ is a fixed number. The $0.95$ is a property of the method that made the interval.
+2. For Ann. She gives chances to values of $\theta$, and for her the chance of this interval is near $0.95$. For Bob $\theta$ is a fixed number. The $0.95$ is a property of the method that made the interval.
 :::
 
 ::: answer chk:brvm-posterior
 1. The relative entropy can be infinite as near to $\theta_0$ as we like. For the uniform laws on $(\theta, \theta + 1)$ it is infinite for each $\theta \ne \theta_0$. Then $K_\varepsilon = \{ \theta_0 \}$, and each prior with a density gives it the mass $0$.
 2. No. The posterior law gives the mass $1$ to $(0, \frac12)$ for all data, and there $\lvert \theta - 0.6 \rvert \ge 0.1$.
-3. In the denominator, for the strong law and for the product form of $L_n$. The numerator needs only the tests and the joint density of the data.
 :::
 
 ::: answer chk:brvm-tests
 1. @eq:brvm-cut-score holds only as $\theta \to \theta_0$. Far away the mean of the cut score can be near $0$ again.
-2. The error is at most $e^{-cn/4}$, if $0.5 \ge M_n/\sqrt n$ and $n$ is large.
-3. For $\theta$ near $1$ the angle is near the angle $0$, so $P_\theta$ is near $P_{\theta_0}$, but $\lvert \theta - \theta_0 \rvert$ is near $1$. For each $n$ and each test $E_\theta (1 - \psi_n)$ goes to $1 - E_{\theta_0} \psi_n$ as $\theta \to 1$. So the two errors cannot both go to $0$.
+2. For $\theta$ near $1$ the angle is near the angle $0$, so $P_\theta$ is near $P_{\theta_0}$, but $\lvert \theta - \theta_0 \rvert$ is near $1$. For each $n$ and each test $E_\theta (1 - \psi_n)$ goes to $1 - E_{\theta_0} \psi_n$ as $\theta \to 1$. So the two errors cannot both go to $0$.
 :::
 
 ::: answer chk:brvm-theorem
 1. The weights $w_n$ contain $\pi(\theta)/\pi(\theta_0)$, and so does the bound of the denominator in step 3. For the density $\frac32 \theta^2$ the density of $h$ is nearly proportional to $h^2 \exp(h \Delta_n - \frac12 I h^2)$. It is $0$ at $h = 0$ and has two peaks. This is not a normal law.
-2. The laws $P_{\theta_0 + h/\sqrt n}$ can give mass to data with $p_{\theta_0} = 0$. The mean under $P_{\theta_0}$ does not see this mass.
-3. Yes. Near $0.3$ the prior has the constant density $\frac12$, and the tests for the coin exist. The point $0.9$ is far from $\theta_0$, and the prior can be any law there.
+2. Yes. Near $0.3$ the prior has the constant density $\frac12$, and the tests for the coin exist. The point $0.9$ is far from $\theta_0$, and the prior can be any law there.
 :::
 
 ::: answer chk:brvm-consequences
-1. Yes. Let $\beta < \frac\alpha2 < \beta'$. With a chance that goes to $1$ the quantile $q_n(\beta_n)$ lies between $q_n(\beta)$ and $q_n(\beta')$. So @eq:brvm-quantile holds for $\beta_n$ with $\frac\alpha2$ on the right, and in the same way for the upper end.
-2. Part 2. The total variation distance sees only the mass far away and not the distance. A posterior law with a very small mass far away can have an infinite mean.
-3. To $1$. By @eq:brvm-consistent the mass gathers near the true $\theta < \theta_0$.
+1. Part 2. The total variation distance sees only the mass far away and not the distance. A posterior law with a very small mass far away can have an infinite mean.
+2. To $1$. By @eq:brvm-consistent the mass gathers near the true $\theta < \theta_0$.
 :::
 
 ::: answer chk:brvm-misspecified
@@ -42,19 +37,16 @@ title: Solutions
 ::: answer chk:brvm-laplace
 1. The peak has the width $n^{-1/2}$ in each of the $k$ directions. Only this small box counts for the integral.
 2. $\ln B_{10}$ becomes smaller by $\ln 10 = 2.30$. The criterion has no prior in it and does not change.
-3. No. It is bounded in probability, but it does not go to $0$. It contains the prior density and the determinant.
 :::
 
 ::: answer chk:brvm-failures
 1. Differentiability in quadratic mean. For $h > 0$ the law $P_{\theta_0 + h}$ gives the chance $\frac{h}{\theta_0 + h}$ to $\{ p_{\theta_0} = 0 \}$, and by @eq:cgla-new-mass this should be $o(h^2)$.
 2. $0.9^{20} = 0.1216$.
-3. No. Here $k^2 = n$.
 :::
 
 ::: answer chk:brvm-computing
 1. The walk uses only the difference $f(y) - f(x)$, and the logarithm of the evidence is a constant in $f$.
 2. The chance is $0.95^{20} = 0.358$. Then the interval of Bob is the point $0$ and does not contain $0.05$. So the coverage is at most $0.642$.
-3. About $7^2 = 49$ times, since the standard error falls like one over the square root of the number of steps.
 :::
 
 ## Exercises
