@@ -29,7 +29,7 @@ $$ (\delta \alpha, \delta \alpha)_\varphi = - (\alpha, \bar\partial \delta \alph
 The conjugate of @eq:dbar-parts-one, with $\bar\partial \alpha$ in the place of $\alpha$ and $v = \alpha$, is $(\bar\partial \alpha, \bar\partial \alpha)_\varphi = - (\alpha, \delta \bar\partial \alpha)_\varphi$.
 :::
 
-If $\varphi_{z \bar z} > 0$, both terms on the right are $\ge 0$. We drop the first one and get a lower bound for the adjoint.
+If $\varphi_{z \bar z} > 0$, both terms on the right are $\ge 0$.
 
 ## The theorem
 
@@ -66,7 +66,7 @@ It is orthogonal to the entire functions, since $z^2 h(z)$ has the mean 0 over c
 ::: example ex:dbar-disc (The best weight for the disc)
 Now let $D = \Delta$ and $f = 1$, and look for a solution with a small integral $\int_\Delta \lvert u \rvert^2 d\lambda$ without a weight. The theorem needs a weight with $\varphi_{z \bar z} > 0$. We take $\varphi = t \lvert z \rvert^2$ and use $e^{-t} \le e^{-\varphi} \le 1$ on $\Delta$:
 $$ \int_\Delta \lvert u \rvert^2 \, d\lambda \le e^t \int_\Delta \lvert u \rvert^2 e^{-\varphi} \, d\lambda \le e^t \int_\Delta \frac{e^{-t \lvert z \rvert^2}}{t} \, d\lambda = \frac{(e^t - 1) \, \pi}{t^2} . $$ {#eq:dbar-disc-bound}
-@fig:dbar-constant shows the right side. The least value is $4.851$, at $t = 1.594$. The solution of least norm is again $\bar z$, with the integral $\frac{\pi}{2} = 1.571$. So the bound is too large by a factor of about 3. But it holds for each $f$: with $t = 1$ we get $\int_\Delta \lvert u \rvert^2 d\lambda \le e \int_\Delta \lvert f \rvert^2 d\lambda$.
+@fig:dbar-constant shows the right side. The least value is $4.851$, at $t = 1.594$. The solution of least norm is again $\bar z$, with the integral $\frac{\pi}{2} = 1.571$. The bound is too large by a factor of about 3, but it holds for each $f$. With $t = 1$ we get $\int_\Delta \lvert u \rvert^2 d\lambda \le e \int_\Delta \lvert f \rvert^2 d\lambda$.
 :::
 
 ::: figure fig:dbar-constant {fig=n15-dbar-constant width=0.7}
