@@ -1138,7 +1138,7 @@ symbols:
         meaning: a sum of squares of the coordinates with signs
       - scope: C9/09-zero-knowledge
         meaning: the number of queries to H
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'its quadratic form, the form of a function that is quadratic at infinity'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
@@ -3543,7 +3543,7 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the channel that makes the weak output from the strong one, as V(z \mid y)'
         concept: degraded-broadcast-channel
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'the generating function of a small map, as V(x'', y)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
@@ -3790,7 +3790,7 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the logarithmic capacity of a closed curve \Gamma, as c(\Gamma)'
         concept: logarithmic-capacity
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'the level where the class v appears, as c(v)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
@@ -5393,7 +5393,7 @@ symbols:
       - scope: F8/10-morley-rank
         meaning: 'the closure of a set B in a pregeometry, and the closure of A \cup B, as \operatorname{cl}_A(B)'
         concept: pregeometry
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'the cup length with coefficients in F, as cl(X; F)'
         concept: cup-length
   - latex: 'C_G(.)'
@@ -10753,7 +10753,7 @@ symbols:
         meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and equal signs
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'a function that is quadratic at infinity, E = Q + g'
         concept: generating-function-at-infinity
   - latex: '\mathrm{Fin}'
@@ -11267,7 +11267,7 @@ symbols:
     local:
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and different signs
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'the zero section of T^*T^n'
   - latex: '\nabla F'
     meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
@@ -12522,7 +12522,7 @@ symbols:
         meaning: 'an abelian category'
       - scope: N24/01-volterra-equations
         meaning: 'the Banach algebra \mathbb{C}\delta \oplus L^1(0, \infty) with the convolution'
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'the discrete action, a function of the closed paths with N corners'
         concept: broken-hamiltonian-path
   - latex: '\mu_0'
@@ -18666,7 +18666,7 @@ symbols:
     concept: critical-point-of-embedding
     volume: F9
     local:
-      - scope: G16/12-generating-functions
+      - scope: G16/12-generating-functions-arnold
         meaning: 'the least number of critical points of a function, as crit(M)'
   - latex: '0^\#'
     meaning: 'zero sharp, the set of the numbers of the formulas that are true in L for \omega_1, ..., \omega_n'
