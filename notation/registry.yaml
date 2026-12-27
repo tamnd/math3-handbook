@@ -798,6 +798,8 @@ symbols:
         meaning: 'Liouville''s constant, the sum of 10^(-k!) over k from 1 on'
       - scope: C9/10-learning-with-errors
         meaning: 'a lattice, the integer combinations of the rows of a basis B'
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the period lattice of the pairs (s, t) with s = tx modulo q'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -855,6 +857,8 @@ symbols:
         meaning: 'the group of the eigenvalues of an ergodic system'
       - scope: T8
         meaning: 'a lattice in R^n; in Chapter 6, a linear form in logarithms'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the lattice of the pairs (a, b) with a + b\lambda \equiv 0 \pmod n'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -1342,6 +1346,8 @@ symbols:
         meaning: 'the symmetry of the 27 lines of a cubic surface that exchanges a_1 and c_{23}'
       - scope: N11/04-l2-regularity
         meaning: the corner function r^alpha sin(alpha theta) of a sector
+      - scope: C9/07-elliptic-curves
+        meaning: 'the master key of the authority in identity-based encryption'
       - scope: C9/09-zero-knowledge
         meaning: the secret point of the setup, which must be destroyed
 
@@ -1447,6 +1453,8 @@ symbols:
         meaning: 'the interest rate'
       - scope: C9/04-hash-functions
         meaning: 'the rate of a sponge'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the prime order of the large subgroup of a curve of the family BLS12'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -3255,6 +3263,8 @@ symbols:
         meaning: 'the code word of the integer $k$'
       - scope: C7/02-polyhedra-duality
         meaning: 'the ellipsoid with the center z and the matrix M, as E(z, M)'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the kernel of reduction modulo p of a curve E over \mathbb{Q}'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3323,6 +3333,8 @@ symbols:
         meaning: the scalar potential of an electric field
       - scope: N16/08-entropy
         meaning: 'the function -t log t on [0, 1], with the value 0 at 0'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the endomorphism (x, y) \mapsto (\beta x, y) of y^2 = x^3 + b, and in Section 7.6 the distortion map (x, y) \mapsto (-x, iy) of y^2 = x^3 + x'
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
@@ -3659,6 +3671,10 @@ symbols:
         meaning: 'the number of blocks of all messages together'
       - scope: F14/04-hopf-algebras
         meaning: 'the symmetry of a symmetric monoidal category, the exchange of two tensor factors'
+      - scope: C9/06-discrete-logarithms
+        meaning: 'an encoding of Z/qZ by strings in the generic group model'
+      - scope: C9/08-digital-signatures
+        meaning: 'a signature'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -4031,6 +4047,8 @@ symbols:
         meaning: the low-pass filter of the scaling function
       - scope: S7/10-volume-of-boxes
         meaning: the height of a box
+      - scope: C9/07-elliptic-curves
+        meaning: 'the cofactor of a curve of the family BLS12'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -6503,6 +6521,8 @@ symbols:
         meaning: 'the Bockstein homomorphism'
       - scope: F14/04-hopf-algebras
         meaning: 'the shear map x \otimes y \mapsto \sum x_1 \otimes x_2 y of a bialgebra'
+      - scope: C9/07-elliptic-curves
+        meaning: 'an element of order 3 in \mathbb{F}_p'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -7366,6 +7386,8 @@ symbols:
     local:
       - scope: C8/11-perturbation-kam
         meaning: the perturbation of an integrable Hamiltonian function
+      - scope: C9/07-elliptic-curves
+        meaning: 'the hash function from strings to points in the scheme of Boneh and Franklin'
   - latex: '\Theta_0'
     meaning: the set of parameter values of a null hypothesis, a subset of the parameter space Theta
     concept: null-hypothesis
@@ -12426,6 +12448,8 @@ symbols:
         meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
       - scope: G9/10-exotic-spheres
         meaning: the odd number h - j for h + j = 1
+      - scope: C9/07-elliptic-curves
+        meaning: 'the embedding degree of a curve with respect to a prime n'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -12509,6 +12533,8 @@ symbols:
         meaning: 'the universal derivation B -> \Omega_{B/A}'
       - scope: S7/08-around-a-circle
         meaning: the diameter of a circle
+      - scope: C9/06-discrete-logarithms
+        meaning: 'the defect z - xy of a triple (g^x, g^y, g^z)'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -12952,6 +12978,8 @@ symbols:
         meaning: 'the law of the errors of learning with errors'
       - scope: F14/05-braided-categories
         meaning: 'a bicharacter of an abelian group'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the parameter of a curve of the family BLS12'
       - scope: C9/09-zero-knowledge
         meaning: a 3-coloring of a graph
   - latex: 'U_M'
@@ -13316,6 +13344,8 @@ symbols:
     local:
       - scope: D5/13-list-decoding
         meaning: 'the number of agreements that a list decoder needs, n minus its radius'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the parameter x/y of a point of the kernel of reduction'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -13325,6 +13355,8 @@ symbols:
         meaning: 'the number of bits of the register of an arithmetic coder'
       - scope: S7/10-volume-of-boxes
         meaning: the width of a box
+      - scope: C9/08-digital-signatures
+        meaning: 'the base of the Winternitz chains'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -15636,6 +15668,9 @@ symbols:
   - latex: 'j(.)'
     meaning: 'the density of a left Haar measure in coordinates of the first kind, as j(X)'
     volume: G12
+    local:
+      - scope: C9/07-elliptic-curves
+        meaning: 'the j-invariant of a curve, the output of the hash'
   # T5 Local Fields, Chapter 6
   - latex: 'K^{ur}'
     meaning: the maximal unramified extension of K
@@ -15710,6 +15745,9 @@ symbols:
     meaning: the form of a semibounded operator S, the inner product of u and S v on D(S)
     concept: semibounded-operator
     volume: N12
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: 'the number of signing queries of an adversary'
   - latex: '\bar q'
     meaning: the closure of a closable form q
     concept: closed-sesquilinear-form
@@ -16269,6 +16307,8 @@ symbols:
     local:
       - scope: P6
         meaning: 'the solution of a parabolic or elliptic equation, as u(t, x) or u(x)'
+      - scope: C9/07-elliptic-curves
+        meaning: 'the first coordinate of a point P \ne O of a Montgomery curve'
   - latex: 'A^s'
     meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization
@@ -17514,10 +17554,16 @@ symbols:
     meaning: the public key of a public-key encryption scheme
     concept: public-key-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the public key of a signature scheme
   - latex: 'sk'
     meaning: the secret key of a public-key encryption scheme
     concept: public-key-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the secret key of a signature scheme
   - latex: '\mathcal{M}_{pk}'
     meaning: the finite set of messages that the public key pk fixes
     concept: public-key-encryption
@@ -17533,6 +17579,63 @@ symbols:
   - latex: 'QR_N'
     meaning: the set of squares among the units modulo N
     concept: quadratic-residuosity-assumption
+    volume: C9
+  # C9 Cryptography, Chapter 6
+  - latex: '\mathrm{Adv}_{\mathrm{CDH}}'
+    meaning: 'the advantage of an adversary for the computational Diffie-Hellman problem'
+    concept: computational-diffie-hellman
+    volume: C9
+  - latex: '\mathrm{Adv}_{\mathrm{DDH}}'
+    meaning: 'the advantage of a distinguisher for the decisional Diffie-Hellman problem'
+    concept: decisional-diffie-hellman
+    volume: C9
+  # C9 Cryptography, Chapter 7
+  - latex: 'n \operatorname{mods} 2^w'
+    meaning: 'the residue of n modulo 2^w in the interval (-2^{w-1}, 2^{w-1}), the digit of a window form'
+    volume: C9
+  - latex: '\mathbb{G}'
+    meaning: 'the group of prime order q of a pairing group generator, written additively'
+    concept: bilinear-diffie-hellman
+    volume: C9
+  - latex: '\mathbb{G}_T'
+    meaning: 'the target group of a pairing, of prime order q, written multiplicatively'
+    concept: bilinear-diffie-hellman
+    volume: C9
+  - latex: '\mathrm{Adv}_{\mathrm{BDH}}'
+    meaning: 'the advantage of an algorithm for the bilinear Diffie-Hellman problem'
+    concept: bilinear-diffie-hellman
+    volume: C9
+  - latex: 'd_{id}'
+    meaning: 'the secret key sQ_{id} of an identity id in identity-based encryption'
+    concept: identity-based-encryption
+    volume: C9
+  - latex: 'q_E'
+    meaning: 'the number of key requests of an adversary against identity-based encryption'
+    concept: identity-based-encryption
+    volume: C9
+  - latex: 'q_H'
+    meaning: 'the number of queries of an adversary to a random oracle H_2'
+    concept: identity-based-encryption
+    volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the number of hash queries of an adversary
+  # C9 Cryptography, Chapter 8
+  - latex: '(\mathrm{Gen}, \mathrm{Sign}, \mathrm{Vrfy})'
+    meaning: a signature scheme, with its algorithms for keys, signing and checking
+    concept: digital-signature
+    volume: C9
+  - latex: '\mathsf{Forge}'
+    meaning: the game of forgery under chosen messages
+    concept: digital-signature
+    volume: C9
+  - latex: 'g^x'
+    meaning: "the public key y = g^x of Schnorr's protocol, with the secret key x"
+    concept: identification-scheme
+    volume: C9
+  - latex: '\mathit{cert}_A'
+    meaning: the certificate of the party A
+    concept: public-key-certificate
     volume: C9
   # C9 Cryptography, Chapter 9
   - latex: '\mathcal{P}^*'
