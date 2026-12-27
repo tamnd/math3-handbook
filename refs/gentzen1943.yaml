@@ -1,0 +1,12 @@
+key: gentzen1943
+type: article
+authors: [Gerhard Gentzen]
+title: Beweisbarkeit und Unbeweisbarkeit von Anfangsfällen der transfiniten Induktion in der reinen Zahlentheorie
+journal: Mathematische Annalen
+volume: 119
+issue: 1
+year: 1943
+pages: 140-161
+doi: 10.1007/BF01564760
+open: false
+note: In German. Shows directly, with no use of the second incompleteness theorem, that arithmetic proves transfinite induction up to each ordinal below epsilon-zero, and not up to epsilon-zero.

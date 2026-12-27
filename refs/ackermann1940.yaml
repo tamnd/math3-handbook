@@ -1,0 +1,12 @@
+key: ackermann1940
+type: article
+authors: [Wilhelm Ackermann]
+title: Zur Widerspruchsfreiheit der Zahlentheorie
+journal: Mathematische Annalen
+volume: 117
+issue: 1
+year: 1940
+pages: 162-194
+doi: 10.1007/BF01450016
+open: false
+note: In German. A consistency proof for arithmetic by the substitution method of Hilbert, with ordinals below epsilon-zero.

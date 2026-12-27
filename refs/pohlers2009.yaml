@@ -1,0 +1,11 @@
+key: pohlers2009
+type: book
+authors: [Wolfram Pohlers]
+title: "Proof Theory: The First Step into Impredicativity"
+series: Universitext
+publisher: Springer
+year: 2009
+isbn: 978-3-540-69318-5
+doi: 10.1007/978-3-540-69319-2
+open: false
+note: A textbook on ordinal analysis with infinite derivations. It has the ordinal of arithmetic with the boundedness theorem, and goes on to larger ordinals and stronger theories.
