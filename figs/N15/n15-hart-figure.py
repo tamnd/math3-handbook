@@ -26,16 +26,17 @@ ALT = ("Two pictures. Left: axes |z| and |w| from 0 to 1. An L-shaped region is 
 
 @figure("n15-hart-figure", size=(WIDE, 2.15), panels=2, alt=ALT)
 def hartogs(a, b):
-    a.view(-0.2, 1.3, -0.22, 1.25)
-    a.axes(0, 1.06, 0, 1.06, xlabel=r"\lvert z \rvert", ylabel=r"\lvert w \rvert", xticks=(), yticks=(), zero="",
+    # the left panel is drawn twice as large
+    a.view(-0.3, 2.45, -0.35, 2.35)
+    a.axes(0, 2.1, 0, 2.1, xlabel=r"\lvert z \rvert", ylabel=r"\lvert w \rvert", xticks=(), yticks=(), zero="",
            over=0.08)
-    a.region(SHAPE, k=0.8, edge="accent", width=0.8)
-    a.segment((0, C), (1, C), color="ink", width=1.1, dash="dashed")
+    a.region([(2 * x, 2 * y) for x, y in SHAPE], k=0.8, edge="accent", width=0.8)
+    a.segment((0, 2 * C), (2, 2 * C), color="ink", width=1.1, dash="dashed")
     for x, s in ((A, "a"), (1, "1")):
-        a.label((x, 0), s, pos="below", size="footnotesize")
+        a.label((2 * x, 0), s, pos="below", size="footnotesize")
     for y, s in ((B, "b"), (C, "c"), (1, "1")):
-        a.label((0, y), s, pos="left", size="footnotesize")
-    a.label((0.25, 0.3), "H", pos="center", color="accent")
+        a.label((0, 2 * y), s, pos="left", size="footnotesize")
+    a.label((0.5, 0.6), "H", pos="center", color="accent")
     b.view(-1.25, 1.45, -1.3, 1.3)
     t = np.linspace(0, 2 * np.pi, 145)
     ring = np.column_stack([np.cos(t), np.sin(t)])
@@ -47,5 +48,5 @@ def hartogs(a, b):
     u = np.array([np.cos(np.radians(-38)), np.sin(np.radians(-38))])
     b.point(C * u, r=2.2)
     b.segment(C * u, W0, color="muted", width=0.6)
-    b.label(C * u, r"\zeta", pos="above", size="footnotesize")
+    b.label(C * u, r"\zeta", pos="below", size="footnotesize")
     a.caption, b.caption = "the figure", "the plane of w"

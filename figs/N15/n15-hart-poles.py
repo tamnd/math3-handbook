@@ -35,6 +35,6 @@ def poles(a, b):
     for curve in (LINE, PARABOLA, DIAGONAL):
         b.path(curve, color="accent", width=1.4)
     b.label((-0.08, -1.2), "z = 0", pos="left", size="footnotesize", color="accent")
-    b.label((1.02, -0.98), "z = w^2", pos="below", size="footnotesize", color="accent")
+    b.label((0.85, -1.5), "z = w^2", pos="center", size="footnotesize", color="accent")
     b.label((1.12, 1.5), "z = w", pos="above", size="footnotesize", color="accent")
     a.caption, b.caption = "one variable", "two variables"
