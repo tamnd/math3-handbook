@@ -88,7 +88,7 @@ By Hölder's inequality $g \mapsto \int g w_j \, dx$ is a bounded functional on 
 :::
 
 ::: remark rem:whop-index-sign (The sign of the index)
-The index of $W_\sigma$ is *minus* the winding number of $\sigma$. The same sign appears for Toeplitz operators in Section 10.4. In Section 8.5 the index of $aI + bS$ is *plus* the index of the coefficient $\frac{a - b}{a + b}$. The reason is the choice of this quotient. With $\frac{a + b}{a - b}$ the sign would be minus there too.
+The index of $W_\sigma$ is *minus* the winding number of $\sigma$. The operator $S$ shows why: $t$ has the winding number 1, and $S$ is injective with one condition. The Toeplitz operator with the symbol $z$ in Section 10.3 has these properties too, and Chapter 11 finds the same sign for all Toeplitz operators. In Section 8.5 the index of $aI + bS$ is *plus* the index of the coefficient $\frac{a - b}{a + b}$. The reason is the choice of this quotient. With $\frac{a + b}{a - b}$ the sign would be minus there too.
 :::
 
 ::: figure fig:whop-krein {fig=n24-whop-krein width=0.95}
