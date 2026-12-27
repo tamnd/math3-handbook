@@ -8,6 +8,7 @@ The estimate of @sec:ecz-variable and the smooth theory of Chapter 4 give soluti
 
 ::: theorem thm:ecz-solvability (The Dirichlet problem in $W^{2,p}$)
 Let $U$ be bounded with a boundary of class $C^\infty$, and let $1 < p < \infty$.
+
 1. For each $f \in L^p(U)$ there is exactly one $u \in W^{2,p}(U) \cap W_0^{1,p}(U)$ with $-\Delta u = f$ almost everywhere in $U$. It satisfies
 $$ \lVert u \rVert_{W^{2,p}(U)} \le C \, \lVert f \rVert_{L^p(U)} , $$ {#eq:ecz-solvability}
 where $C$ depends only on $U$ and $p$.

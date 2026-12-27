@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A7-commutative-algebra/00-front/01-a7-how-to-use.md
-source_hash: "70fdcb09"
+source_hash: "61103eb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Từ A4 Vành, bạn cần các Chương 1 đến 5, 7, 8 và 11. Các chương 
 
 Từ A5, bạn cần phần cốt lõi của nó, các Chương 1, 2, 4 và 6, cùng các Chương 5 và 11 và các Mục 12.1 và 12.2. Các phần này cho các mở rộng hữu hạn và mở rộng đại số với bậc của chúng, tính tách được, các trường hữu hạn, các cơ sở siêu việt và bậc siêu việt. Chương 6 của cuốn sách này chứng minh rằng số chiều của một miền afin là bậc siêu việt của nó. Mục 12.1 của A5 đặt mọi trường hữu hạn đặc số $p$ vào một bao đóng đại số, và Chương 8 của cuốn sách này dùng các giới hạn ngược của Mục 12.2.
 
-Từ A6, bạn cần các Chương 1 đến 9 và các Mục 12.1 đến 12.5. Các phần này cho các môđun, các dãy khớp, các môđun xạ ảnh, nội xạ và phẳng, tích tensor và môđun địa phương hóa, độ dài, các vành địa phương và bổ đề Nakayama. Lộ trình đọc từ A6 đến cuốn sách này gồm các Chương 1 đến 7 và 9 và các Mục 12.1 đến 12.3. Hãy đọc thêm các Mục 8.3 đến 8.5 và các Mục 12.4 và 12.5 của A6, những mục mà lộ trình đó bỏ qua. Chương 2 của cuốn sách này dùng các iđêan Fitting của A6, Mục 8.5, và Chương 5 dùng định lý Cayley-Hamilton cho môđun của A6, Mục 8.4. Chương 9 dùng chuỗi Hilbert của A6, Mục 8.3, và Chương 3 dùng căn lũy linh và định lý Hopkins-Levitzki của A6, các Mục 12.4 và 12.5. A6, Mục 3.4 đã phát biểu định lý Steinitz về các môđun $I \oplus J$ trên một miền Dedekind, và Mục 10.7 chứng minh nó.
+Từ A6, bạn cần các Chương 1 đến 9 và các Mục 12.1 đến 12.5. Các phần này cho các môđun, các dãy khớp, các môđun xạ ảnh, nội xạ và phẳng, tích tensor và môđun địa phương hóa, độ dài, các vành địa phương và bổ đề Nakayama. Lộ trình đọc từ A6 đến cuốn sách này gồm tất cả các phần đó, trừ Mục 8.6 về các đại số Clifford, mục mà cuốn sách này không dùng. Chương 2 của cuốn sách này dùng các iđêan Fitting của A6, Mục 8.5, và Chương 5 dùng định lý Cayley-Hamilton cho môđun của A6, Mục 8.4. Chương 9 dùng chuỗi Hilbert của A6, Mục 8.3, và Chương 3 dùng căn lũy linh và định lý Hopkins-Levitzki của A6, các Mục 12.4 và 12.5. A6, Mục 3.4 đã phát biểu định lý Steinitz về các môđun $I \oplus J$ trên một miền Dedekind, và Mục 10.7 chứng minh nó.
 
 Bao đóng của cuốn sách này cũng chứa A1, A2, A3, F1, N1 và các tập phổ thông trừ S22. G1 Tôpô, N3 Giải tích thực, T1 Lý thuyết số sơ cấp và A8 Biểu diễn của nhóm hữu hạn không nằm trong bao đóng. Nhiều bạn đọc đã gặp chúng, và bốn mục là các liên kết đến chúng. Mục 1.8 liên kết đến các không gian tôpô của G1, và Mục 5.8 đến các số nguyên đại số của A8. Mục 8.9 liên kết đến phép bổ sung đầy đủ các không gian mêtric của N3, và Mục 10.8 đến định giá $p$-adic của T1. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:a7-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục của A4, A5 hoặc A6 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 

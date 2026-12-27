@@ -26,4 +26,4 @@ In Mathlib [@mathlib2026], locally uniform convergence is `TendstoLocallyUniform
 
 ## Links
 
-N3, Chapter 10 proves the Arzelà-Ascoli theorem used in Montel's theorem. N2, Chapter 13 proves the Jordan curve theorem used in @thm:rmt-caratheodory. G1 treats simply connected spaces in topology. G6 treats Riemann surfaces and the uniformization theorem. N7 treats $H(U)$ as a Fréchet space, a complete metric space with a metric like @eq:rmt-metric.
+N3, Chapter 10 proves the Arzelà-Ascoli theorem used in Montel's theorem. N2, Chapter 13 states the Jordan curve theorem, which @thm:rmt-caratheodory uses, and G5, Section 7.6 proves it. G1 treats simply connected spaces in topology. G6 treats Riemann surfaces and the uniformization theorem. N7 treats $H(U)$ as a Fréchet space, a complete metric space with a metric like @eq:rmt-metric.

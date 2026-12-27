@@ -14947,3 +14947,133 @@
   home: N24/02-fredholm-determinant/09-fdet-trace-class
   prerequisites: [regularized-determinant, trace-class-operator]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 4
+- id: tauberian-theorem
+  term:
+    en: Tauberian theorem
+    vi: định lý Tauber
+  forms:
+    en: [Tauberian theorems]
+    vi: [các định lý Tauber]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [abel-mean, cesaro-mean]
+  mathlib: none
+- id: slowly-decreasing-function
+  term:
+    en: slowly decreasing function
+    vi: hàm giảm chậm
+  forms:
+    en: [slowly decreasing functions]
+    vi: [các hàm giảm chậm]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: hardy-littlewood-tauberian-theorem
+  term:
+    en: Hardy-Littlewood Tauberian theorem
+    vi: định lý Tauber của Hardy-Littlewood
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/03-taub-karamata
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: wiener-division-lemma
+  term:
+    en: "Wiener's division lemma"
+    vi: bổ đề chia của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/04-taub-division
+  prerequisites: [fourier-transform, fejer-kernel]
+  mathlib: none
+- id: wiener-tauberian-theorem
+  term:
+    en: "Wiener's Tauberian theorem"
+    vi: định lý Tauber của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [tauberian-theorem, wiener-division-lemma]
+  mathlib: none
+- id: pitt-theorem
+  term:
+    en: "Pitt's theorem"
+    vi: định lý Pitt
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [wiener-tauberian-theorem, slowly-decreasing-function]
+  mathlib: none
+- id: wiener-ikehara-boundary
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/08-taub-ikehara
+  prerequisites: [pitt-theorem, riemann-lebesgue-lemma]
+- id: asymptotic-scale
+  term:
+    en: asymptotic scale
+    vi: thang tiệm cận
+  forms:
+    en: [asymptotic scales]
+    vi: [các thang tiệm cận]
+  home: N23/05-asymptotic-expansions/02-asxp-definition
+  prerequisites: [limit-point]
+  mathlib: none
+- id: asymptotic-expansion
+  term:
+    en: asymptotic expansion
+    vi: khai triển tiệm cận
+  forms:
+    en: [asymptotic expansions]
+    vi: [các khai triển tiệm cận]
+  home: N23/05-asymptotic-expansions/02-asxp-definition
+  prerequisites: [asymptotic-scale]
+  mathlib: none
+- id: borel-ritt-theorem
+  term:
+    en: Borel-Ritt theorem
+    vi: định lý Borel-Ritt
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/04-asxp-borel-ritt
+  prerequisites: [asymptotic-expansion, holomorphic-function]
+  mathlib: none
+- id: watson-lemma
+  term:
+    en: "Watson's lemma"
+    vi: bổ đề Watson
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/05-asxp-watson
+  prerequisites: [asymptotic-expansion, gamma-function]
+  mathlib: none
+- id: optimal-truncation
+  term:
+    en: optimal truncation
+    vi: ngắt tối ưu
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/08-asxp-stokes
+  prerequisites: [asymptotic-expansion]
+  mathlib: none
+- id: stokes-phenomenon
+  term:
+    en: Stokes phenomenon
+    vi: hiện tượng Stokes
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/08-asxp-stokes
+  prerequisites: [asymptotic-expansion, identity-theorem]
+  mathlib: none

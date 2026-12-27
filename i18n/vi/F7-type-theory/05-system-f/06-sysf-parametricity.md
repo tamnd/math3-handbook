@@ -1,7 +1,7 @@
 ---
 title: "Tính tham số"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "daee767f"
+source_hash: "764a8521"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ Trong mục này, một kiểu đóng không có biến kiểu tự do nào, và
 
 ::: definition def:sysf-relation (Diễn giải quan hệ)
 Một môi trường $\rho$ gán cho mỗi biến kiểu $X$ của một tập hữu hạn $\operatorname{dom}(\rho)$ hai kiểu đóng $\rho_1 X$ và $\rho_2 X$ và một quan hệ $\rho X : \rho_1 X \leftrightarrow \rho_2 X$. Với một kiểu $A$ có $\operatorname{FTV}(A) \subseteq \operatorname{dom}(\rho)$, gọi $\rho_1 A$ và $\rho_2 A$ là $A$ với mỗi $X$ tự do được thay bằng $\rho_1 X$ và bằng $\rho_2 X$. Quan hệ $[\![A]\!]\rho : \rho_1 A \leftrightarrow \rho_2 A$ được định nghĩa bằng đệ quy theo $A$:
+
 1. $[\![X]\!]\rho = \rho X$;
 2. $(f, g) \in [\![A \to B]\!]\rho$ nếu $(f\,a, g\,b) \in [\![B]\!]\rho$ với mọi $(a, b) \in [\![A]\!]\rho$;
 3. $(f, g) \in [\![\forall X.A]\!]\rho$ nếu $(f\,[B], g\,[C]) \in [\![A]\!]\rho[X \mapsto R]$ với mọi kiểu đóng $B$, $C$ và mọi quan hệ $R : B \leftrightarrow C$.
@@ -40,6 +41,7 @@ Quan hệ của $X \to X$. Bên trái, một quan hệ $R : \mathrm{Nat} \leftri
 
 ::: proof
 Mỗi phần được chứng minh bằng quy nạp theo $A$.
+
 1. Với $X$, điều này đúng vì $\rho X$ là một quan hệ. Nếu $(f, g) \in [\![A \to B]\!]\rho$ và $f =_\beta f'$, $g =_\beta g'$, thì $f'\,a =_\beta f\,a$ và $g'\,b =_\beta g\,b$, nên giả thiết quy nạp cho $B$ cho $(f'\,a, g'\,b) \in [\![B]\!]\rho$. Trường hợp của $\forall$ cũng vậy với $f'\,[B] =_\beta f\,[B]$.
 2. Quan hệ của một kiểu chỉ phụ thuộc vào các giá trị của $\rho$ tại các biến tự do của nó.
 3. Với $A = X$, cả hai vế đều là $[\![B]\!]\rho$, và với một biến khác, cả hai vế đều là giá trị của nó. Trường hợp của $\to$ suy ra từ giả thiết quy nạp. Với $A = \forall Y.D$, đổi tên $Y$ để $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ và $Y \notin \operatorname{FTV}(B)$. Khi đó $A[X := B] = \forall Y.D[X := B]$, và với mỗi $R$, giả thiết quy nạp cho $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$. Theo phần 2, $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$, và hai phép cập nhật giao hoán vì $X \ne Y$.

@@ -5875,6 +5875,10 @@ Words that the chapters added:
 | 2 | mapping torus; foot point (of a covector); handle | xuyến ánh xạ; điểm gốc; quai |
 | 2 | symplectomorphic to; continued by 0 | vi phôi symplectic với; được mở rộng bằng 0 |
 | 2 | total area; total volume | tổng diện tích; tổng thể tích |
+| 3 | Casimir function; bivector; symplectic leaf | hàm Casimir; song vectơ; lá symplectic |
+| 3 | Weinstein's splitting theorem; flux conjecture; Alexander trick | định lý tách Weinstein; giả thuyết thông lượng; thủ thuật Alexander |
+| 3 | regular level; swept area; last map (of a flow); proper map | mức chính quy; diện tích quét được; ánh xạ cuối; ánh xạ riêng |
+| 3 | Dehn twist; implicit midpoint rule; ring | phép xoắn Dehn; công thức trung điểm ẩn; hình vành khăn |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 

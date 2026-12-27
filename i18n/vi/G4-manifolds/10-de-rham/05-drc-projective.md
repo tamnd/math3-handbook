@@ -1,7 +1,7 @@
 ---
 title: Không gian xạ ảnh và bậc cao nhất
 source: content/G4-manifolds/10-de-rham/05-drc-projective.md
-source_hash: "d03e39ba"
+source_hash: "d671868c"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,7 @@ Các không gian xạ ảnh cho thấy một quy luật. $\mathbb{R}P^n$ định
 
 ::: theorem thm:drc-top-cohomology (Đối đồng điều bậc cao nhất) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $M$ là một đa tạp compact liên thông có số chiều $n \ge 1$ và không có biên.
+
 1. Nếu $M$ được định hướng thì tích phân cho một đẳng cấu $H^n(M) \to \mathbb{R}$, $[\omega] \mapsto \int_M \omega$.
 2. Nếu $M$ không định hướng được thì $H^n(M) = 0$.
 :::

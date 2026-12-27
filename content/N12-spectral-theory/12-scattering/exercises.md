@@ -40,6 +40,7 @@ On $L^2(\mathbb{R})$ let $H_0 = -i \frac{d}{dx}$ on $H^1(\mathbb{R})$ and $H = H
 
 ::: exercise exr:scat-factorization {level=3}
 Let $A = \frac{d}{dx} + \tanh x$ on $H^1(\mathbb{R})$ and $H = -\frac{d^2}{dx^2} - 2 \operatorname{sech}^2 x$.
+
 1. Show that $A^* A = H + 1$ and $A A^* = H_0 + 1$.
 2. Show that $A^*$ maps solutions of $-u'' = k^2 u$ to solutions of $-u'' - 2 \operatorname{sech}^2 x \, u = k^2 u$, and find $f_\pm$.
 3. Deduce @prop:scat-reflectionless, and show that $\ker A = \mathbb{C} \operatorname{sech} x$ is the bound state.
@@ -51,6 +52,7 @@ Let $\Omega_\pm(A, B)$ and $\Omega_\pm(B, C)$ exist. Show that $\Omega_\pm(A, C)
 
 ::: exercise exr:scat-cook-power {level=3}
 Let $|V(x)| \le C (1 + |x|)^{-\beta}$ on $\mathbb{R}^3$ with $\beta > 1$, $V$ real.
+
 1. For $\varphi_{a, b}(x) = e^{-|x - a|^2/2 + i b \cdot x}$ show that $|e^{-itH_0} \varphi_{a, b}(x)| = s^{-3/2} e^{-|x - a - 2bt|^2/(2s^2)}$ with $s^2 = 1 + 4t^2$.
 2. Show that $\lVert V e^{-itH_0} \varphi_{a, b} \rVert \le C' |t|^{-\gamma}$ for $|t| \ge 1$, with $\gamma = \min(\beta, \frac54) > 1$.
 3. Conclude that $\Omega_\pm(H_0 + V, H_0)$ exist.
@@ -58,6 +60,7 @@ Let $|V(x)| \le C (1 + |x|)^{-\beta}$ on $\mathbb{R}^3$ with $\beta > 1$, $V$ re
 
 ::: exercise exr:scat-step-barrier {level=3}
 Write a solution of $-u'' + Vu = k^2 u$ as $A_j e^{i\kappa_j x} + B_j e^{-i\kappa_j x}$ on the $j$-th piece, where $V = V_j$ and $\kappa_j = \sqrt{k^2 - V_j}$.
+
 1. For a step at $x_0$ from $V_1$ to $V_2$, both below $k^2$, find the matrix that maps $(A_2, B_2)$ to $(A_1, B_1)$.
 2. For the step from $0$ to $V_0 < k^2$ at $x_0 = 0$, find the reflected amplitude $\frac{k - \kappa}{k + \kappa}$ and show that the transmitted current is the fraction $\frac{4k\kappa}{(k + \kappa)^2}$ of the incoming current.
 3. Multiply two steps to get the barrier of @exr:scat-square-barrier.
@@ -69,12 +72,14 @@ For the barriers of @ex:scat-two-barriers show that for each $n \ge 1$ and large
 
 ::: exercise exr:scat-cook1957 {level=4 source=cook1957}
 Cook [@cook1957] proved the existence of the wave operators for $V \in L^2(\mathbb{R}^3)$ by the argument of @thm:scat-cook.
+
 1. Show that the Yukawa potential $e^{-|x|}/|x|$ lies in $L^2(\mathbb{R}^3)$ and the Coulomb potential $1/|x|$ does not lie in $L^2 + L^r$ for any $r \in [2, 3]$.
 2. Let $V \in L^r(\mathbb{R}^3)$ with $2 < r < 3$ and $p = \frac{2r}{r - 2}$. With @eq:scat-dispersive, unitarity and the bound $\lVert u \rVert_p \le \lVert u \rVert_\infty^{2/r} \lVert u \rVert_2^{1 - 2/r}$, which follows from $|u|^p \le \lVert u \rVert_\infty^{p - 2} |u|^2$, show that $\lVert e^{-itH_0} \varphi \rVert_p \le (4\pi |t|)^{-3/r} \lVert \varphi \rVert_1^{2/r} \lVert \varphi \rVert_2^{1 - 2/r}$, and deduce that $\Omega_\pm$ exist.
 :::
 
 ::: exercise exr:scat-enss1978 {level=4 source=enss1978}
 Enss [@enss1978] proved asymptotic completeness by following a packet in time. Carry out his argument for $H = H_0 + V$ on $L^2(\mathbb{R})$ with $V$ bounded, real and zero outside $[-1, 1]$.
+
 1. Let $\psi \in \mathcal{H}_c(H)$. With @thm:ston-rage, find times $t_n \to \infty$ with $\lVert \chi_{[-R, R]} e^{-it_n H} \psi \rVert \to 0$ for each $R$.
 2. Split the far part of $e^{-it_n H} \psi$ by the sign of the momentum $P = -i \frac{d}{dx}$ times the sign of $x$, into an outgoing and an incoming part. Show that under the free motion an outgoing packet that starts outside $[-R, R]$ meets $[-1, 1]$ with a mass that tends to $0$ as $R \to \infty$. Show the same for an incoming packet in the past.
 3. Deduce that $e^{-it_n H} \psi$ is close to $\operatorname{ran} \Omega_+$ for large $n$, and that $\psi \in \operatorname{ran} \Omega_+$.

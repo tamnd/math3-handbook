@@ -32,6 +32,7 @@ The projective spaces show a pattern. $\mathbb{R}P^n$ is orientable exactly when
 
 ::: theorem thm:drc-top-cohomology (Top degree cohomology) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $M$ be a compact connected manifold of dimension $n \ge 1$ without boundary.
+
 1. If $M$ is oriented, the integral gives an isomorphism $H^n(M) \to \mathbb{R}$, $[\omega] \mapsto \int_M \omega$.
 2. If $M$ is not orientable, then $H^n(M) = 0$.
 :::

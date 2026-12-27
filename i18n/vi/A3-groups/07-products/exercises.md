@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A3-groups/07-products/exercises.md
-source_hash: "fb5438ca"
+source_hash: "2af1b7df"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,7 @@ Dùng gói `products` để dựng $G = \mathbb{Z}/3 \rtimes \mathbb{Z}/4$, vớ
 ::: exercise exr:sdp-wreath-action {level=2}
 Cho $G$ tác động lên một tập $X$, và cho $H \leq S_n$. Với $(g, \sigma) \in G \wr H$ và một điểm $x$ trong bản sao thứ $i$ của $X$, đặt
 $$ (g, \sigma) \cdot (i, x) = (\sigma(i), \ g_{\sigma(i)} \cdot x) . $$
+
 1. Chứng minh rằng đây là một tác động của $G \wr H$ lên tập $\{1, \dots, n\} \times X$.
 2. Chứng minh rằng tác động này trung thành khi tác động của $G$ lên $X$ trung thành.
 3. Suy ra $\mathbb{Z}/2 \wr S_n$ nhúng được vào $S_{2n}$, và so sánh với bài kiểm thử `TestHyperoctahedral`.

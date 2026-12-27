@@ -1,7 +1,7 @@
 ---
 title: "Mêtric bảo giác và độ cong"
 source: content/G6-riemann-surfaces/09-uniformization/07-unfm-metrics.md
-source_hash: "8b634e1d"
+source_hash: "80b7ed4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,7 @@ $$ K = - \frac{\Delta \log \lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^
 
 ::: proposition prop:unfm-hyperbolic-metric (Mêtric hyperbolic) {lean="none: Mathlib có khoảng cách hyperbolic trên nửa mặt phẳng trên nhưng không có độ cong của một mêtric bảo giác"}
 Đặt $m_{\mathbb{D}} = \frac{2 |dz|}{1 - |z|^2}$ trên $\mathbb{D}$ và $m_H = \frac{|dz|}{\operatorname{Im} z}$ trên $H$.
+
 1. Ánh xạ $C(z) = \frac{z - i}{z + i}$ từ $H$ vào $\mathbb{D}$ thỏa mãn $C^* m_{\mathbb{D}} = m_H$. Cả hai mêtric đều có độ cong $-1$.
 2. Các tự đẳng cấu của $\mathbb{D}$ và $H$ là các phép đẳng cự của các mêtric này. Với mỗi ánh xạ chỉnh hình $f \colon \mathbb{D} \to \mathbb{D}$ và mỗi đường đi $\gamma$, độ dài của $f \circ \gamma$ không lớn hơn độ dài của $\gamma$.
 3. Độ dài nhỏ nhất của một đường đi từ $z$ tới $w$ trong $\mathbb{D}$ là khoảng cách hyperbolic $d(z, w)$ của @def:conf-hyperbolic-distance. Khoảng cách tương ứng trên $H$ là
@@ -98,6 +99,7 @@ Trong mặt phẳng, diện tích là $\pi R^2$. Diện tích hyperbolic lớn h
 
 ::: theorem thm:unfm-curvature-metric (Các mêtric có độ cong hằng) {lean="none: chứng minh dùng định lý đơn trị hóa và độ cong của mêtric hyperbolic, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann và $\pi \colon M \to X$ là phủ của nó bởi một mô hình.
+
 1. Mặt $X$ có một mêtric bảo giác với độ cong hằng $K$, trong đó $K = 1$ nếu $M = \mathbb{P}^1$, $K = 0$ nếu $M = \mathbb{C}$, và $K = -1$ nếu $M = \mathbb{D}$.
 2. Nếu $X$ hyperbolic thì có đúng một mêtric bảo giác $m$ trên $X$ với $\pi^* m = m_{\mathbb{D}}$. Mêtric này không phụ thuộc vào cách chọn $\pi$, và mỗi tự đẳng cấu của $X$ là một phép đẳng cự của nó.
 :::

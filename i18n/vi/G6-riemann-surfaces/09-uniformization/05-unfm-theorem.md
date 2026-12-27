@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/G6-riemann-surfaces/09-uniformization/05-unfm-theorem.md
-source_hash: "fb66fedc"
+source_hash: "d8f6f75b"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,7 @@ Bây giờ lưỡng cực thay cho điện tích điểm.
 
 ::: proposition prop:unfm-dipole (Hàm lưỡng cực) {lean="none: chứng minh dùng phương pháp Perron và các vi phân có kỳ dị cho trước, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann đơn liên, $p \in X$, và $z$ là một bản đồ với $z(p) = 0$.
+
 1. Có một hàm phân hình $f_p$ trên $X$ có cực điểm duy nhất là $p$, sao cho $f_p - \frac{1}{z}$ chỉnh hình gần $p$ và $df_p$ có chuẩn hữu hạn bên ngoài mỗi lân cận của $p$.
 2. Nếu $X$ có các hàm cắt nhỏ thì $f_p$ bị chặn bên ngoài mỗi lân cận của $p$.
 :::

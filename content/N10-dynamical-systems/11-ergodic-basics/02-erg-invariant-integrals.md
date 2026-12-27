@@ -6,6 +6,7 @@ In @fig:erg-two-integrals the orbit of $0.45$ gives $A_n \varphi(0.45) \to \varp
 
 ::: definition def:erg-invariant-integral (Invariant integral)
 An **invariant integral** of $f$ is a linear map $J \colon C(X) \to \mathbb{R}$ such that
+
 1. $J(\varphi) \ge 0$ whenever $\varphi \ge 0$, and $J(1) = 1$;
 2. $J(\varphi \circ f) = J(\varphi)$ for every $\varphi \in C(X)$.
 :::

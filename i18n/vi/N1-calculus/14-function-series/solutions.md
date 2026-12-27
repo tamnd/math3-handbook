@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N1-calculus/14-function-series/solutions.md
-source_hash: "4746297e"
+source_hash: "843c743c"
 translator: agent
 reviewed_by: ""
 ---
@@ -147,6 +147,7 @@ Không có mâu thuẫn: $0 < u_n < v_n$, nên các dây cung không có hai đ�
 | 640 | 0.0157634 | 0.0157696 |
 
 Tỉ số giữa các sai số liên tiếp là 1.963, 1.991 và 1.998, nên tăng bậc lên bốn lần thì sai số giảm một nửa.
+
 2. Các sai số là $x(1 - x)/n$, với giá trị lớn nhất $1/(4n)$ tại $x = \tfrac12$: $0.025$, $0.00625$, $0.0015625$ và $0.000390625$. Ở đây tăng bậc lên bốn lần thì sai số giảm bốn lần.
 3. Với $\delta = 0.005$, ta có $|f(x) - f(y)| \le |x - y| < 0.005 = \varepsilon/2$ mỗi khi $|x - y| < \delta$. Cận này đòi hỏi $n > M/(\varepsilon\delta^2) = 0.5/(0.01 \cdot 0.000025) = 2\,000\,000$. Phép tính cho thấy $n \ge 1592$ là đủ: sai số tại $\tfrac12$ là $0.0100033$ với $n = 1590$ và $0.0099970$ với $n = 1592$. Cận đúng với mọi hàm liên tục $f$, nên với hàm này nó còn rất xa mới sát.
 :::

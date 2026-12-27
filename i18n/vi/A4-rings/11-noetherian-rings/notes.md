@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A4-rings/11-noetherian-rings/notes.md
-source_hash: "6eb62357"
+source_hash: "c34652fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Noether nhận ra năm 1921 rằng phép phân tích chỉ cần điều kiện 
 
 ## Đi tiếp từ đây
 
-A6 Môđun dùng các điều kiện dây chuyền cho môđun, và A7 Đại số giao hoán quay lại chủ đề của chương này. Ở đó, một vành Artin hóa ra là vành Noether, các căn của một phân tích nguyên sơ ngắn nhất hóa ra chỉ phụ thuộc vào iđêan, và định lý không điểm (Nullstellensatz) mô tả $I(V(J))$ trên $\mathbb{C}$. Kệ hình học đại số xây dựng trên các đa tạp của @sec:noeth-varieties. Kệ tính toán tìm cơ sở Gröbner bằng thuật toán Buchberger, và chứng minh của @prop:noeth-leading-terms trở thành một thuật toán quyết định tính thuộc một iđêan.
+A6 Môđun dùng các điều kiện dây chuyền cho môđun, và A7 Đại số giao hoán quay lại chủ đề của chương này. Ở đó, một vành Artin hóa ra là vành Noether, các căn của một phân tích nguyên sơ ngắn nhất hóa ra chỉ phụ thuộc vào iđêan, và định lý không điểm (Nullstellensatz) mô tả $I(V(J))$ trên $\mathbb{C}$. Kệ hình học đại số xây dựng trên các đa tạp của @sec:noeth-varieties. Chương 13 của A7 tìm cơ sở Gröbner bằng thuật toán Buchberger. Ở đó, chứng minh của @prop:noeth-leading-terms trở thành một thuật toán quyết định tính thuộc một iđêan.
 
 ## Sách khác
 

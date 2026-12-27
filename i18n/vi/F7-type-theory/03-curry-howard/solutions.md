@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/03-curry-howard/solutions.md
-source_hash: "4357b9e7"
+source_hash: "9efaf044"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,6 +129,7 @@ $$ \lambda d{:}\neg p \vee \neg q.\lambda c{:}p \wedge q.\operatorname{case} d \
 ```
 
 Bước thứ nhất đặt phép suy dẫn của hàm, ${\to}\mathrm{I}^{3}$ phía dưới, vào chỗ giả thiết $[1]$. Bước thứ hai đặt phép suy dẫn ${\vee}\mathrm{I1}$ của $(p \to p) \vee q$ vào chỗ giả thiết $[3]$, và quy tắc ${\vee}\mathrm{E}$ bây giờ có một phép đưa vào làm tiền đề chính. Bước thứ ba lấy nhánh trái, với phép suy dẫn của $p \to p$ ở chỗ $[4]$. Phép suy dẫn chuẩn tắc là giả thiết $[2]$ $p$, bên dưới nó là ${\to}\mathrm{I}^{2}$ với kết luận $p \to p$, và bên dưới nữa là ${\vee}\mathrm{I2}$ với kết luận $q \vee (p \to p)$.
+
 3. Dạng chuẩn tắc $\operatorname{inr}_q(\lambda y{:}p.y)$ chứng minh vế phải, $p \to p$.
 :::
 

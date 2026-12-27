@@ -12,6 +12,7 @@ In the simply typed λ-calculus a type can be read as a set: an atom as any set,
 
 ::: theorem thm:sysf-reynolds (Reynolds) {lean="none: the statement is about models of System F in classical set theory, which are not defined in Lean"}
 Let a model of System F in classical set theory give a set to each type and an element of that set to each term, once the free variables are sent to sets and elements. Suppose that the model has these properties:
+
 1. a type variable gives the set it is sent to, and $A \to B$ gives the set of all functions from the set of $A$ to that of $B$;
 2. an element of the set of $\forall X.A$ gives an element of the set of $A$ for each set that $X$ is sent to, and is determined by them;
 3. $A[X := B]$ gives the set of $A$ with $X$ sent to the set of $B$;

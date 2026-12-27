@@ -27,6 +27,7 @@ The $m_i$ are the orders of the elliptic points in $H/\Gamma$. If $P$ is compact
 
 ::: theorem thm:fuch-area (The area of a Fuchsian group) {lean="none: Mathlib has no hyperbolic area of a fundamental domain"}
 Let $\Gamma$ be a Fuchsian group.
+
 1. Two fundamental domains of $\Gamma$ whose boundaries have area $0$ have the same area. For a subgroup of finite index $n$ in $\Gamma$ this area is $n$ times as large.
 2. If $\Gamma$ has a fundamental polygon and the signature $(g; m_1, \dots, m_r; s)$, this area is
 $$ 2 \pi \Big( 2g - 2 + s + \sum_{i=1}^r \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:fuch-area}

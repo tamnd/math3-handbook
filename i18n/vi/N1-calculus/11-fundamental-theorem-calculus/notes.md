@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N1-calculus/11-fundamental-theorem-calculus/notes.md
-source_hash: "b69a87d4"
+source_hash: "1ca7454b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Augustin-Louis Cauchy, trong các bài giảng năm 1823, định nghĩa tích p
 
 ## Đi tiếp từ đây
 
-Chương 12 dùng nguyên hàm, tích phân từng phần và đổi biến để lập một bảng tích phân, và mở rộng tích phân cho các khoảng vô hạn và các hàm không bị chặn. Chương 13 tính các tích phân không có nguyên hàm dạng đóng bằng các quy tắc số, và dạng tích phân của phần dư Taylor trong @exr:ftc-taylor-integral cho các cận sai số của chúng. Chương 14 hỏi khi nào đạo hàm của một giới hạn bằng giới hạn của các đạo hàm, và dạng thứ nhất là một trong các công cụ của chương đó. Chương 16 định nghĩa $\exp$ bằng chuỗi của nó và $\ln$ là hàm ngược của nó, và chứng minh $\ln = \ell$ bằng @prop:antiderivatives-differ-by-constant. N2 chứng minh định lý cơ bản cho tích phân đường và các định lý Green, Stokes và Gauss, là các phiên bản của dạng thứ hai cho nhiều biến. Tập sách về độ đo và tích phân chứng minh dạng thứ hai cho tích phân Lebesgue và nghiên cứu những hàm nào là tích phân của đạo hàm của chúng.
+Chương 12 dùng nguyên hàm, tích phân từng phần và đổi biến để lập một bảng tích phân, và mở rộng tích phân cho các khoảng vô hạn và các hàm không bị chặn. Chương 13 tính các tích phân không có nguyên hàm dạng đóng bằng các quy tắc số, và dạng tích phân của phần dư Taylor trong @exr:ftc-taylor-integral cho các cận sai số của chúng. Chương 14 hỏi khi nào đạo hàm của một giới hạn bằng giới hạn của các đạo hàm, và dạng thứ nhất là một trong các công cụ của chương đó. Chương 16 định nghĩa $\exp$ bằng chuỗi của nó và $\ln$ là hàm ngược của nó, và chứng minh $\ln = \ell$ bằng @prop:antiderivatives-differ-by-constant. N2 chứng minh định lý cơ bản cho tích phân đường. Nó cũng chứng minh các định lý Green, Stokes và Gauss cho các miền, mặt và khối đơn giản, và phát biểu chúng trong trường hợp tổng quát. Đó là các phiên bản của dạng thứ hai cho nhiều biến. Tập sách về độ đo và tích phân chứng minh dạng thứ hai cho tích phân Lebesgue và nghiên cứu những hàm nào là tích phân của đạo hàm của chúng.
 
 ## Sách khác
 

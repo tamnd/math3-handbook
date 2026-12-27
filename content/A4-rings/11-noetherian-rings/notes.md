@@ -12,7 +12,7 @@ Noether saw in 1921 that the decomposition needs only the chain condition [@noet
 
 ## Where it goes
 
-A6 Modules uses the chain conditions for modules, and A7 Commutative Algebra returns to the subject of this chapter. There an Artinian ring turns out to be Noetherian, the radicals of a shortest primary decomposition turn out to depend only on the ideal, and the Nullstellensatz describes $I(V(J))$ over $\mathbb{C}$. The shelf on algebraic geometry builds on the varieties of @sec:noeth-varieties. The computation shelf finds Gröbner bases with Buchberger's algorithm, and the proof of @prop:noeth-leading-terms becomes an algorithm that decides membership in an ideal.
+A6 Modules uses the chain conditions for modules, and A7 Commutative Algebra returns to the subject of this chapter. There an Artinian ring turns out to be Noetherian, the radicals of a shortest primary decomposition turn out to depend only on the ideal, and the Nullstellensatz describes $I(V(J))$ over $\mathbb{C}$. The shelf on algebraic geometry builds on the varieties of @sec:noeth-varieties. Chapter 13 of A7 finds Gröbner bases with Buchberger's algorithm. There the proof of @prop:noeth-leading-terms becomes an algorithm that decides membership in an ideal.
 
 ## Other books
 
