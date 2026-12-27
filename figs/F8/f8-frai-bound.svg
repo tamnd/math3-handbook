@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.88pt" height="178.8pt" viewBox="0 0 318.88 178.8">
 <!-- figure f8-frai-bound from figs/F8/f8-frai-bound.py, function bound; fig:frai-bound -->
-<metadata id="m3-figure">{"name": "f8-frai-bound", "source": "figs/F8/f8-frai-bound.py", "function": "bound", "labels": ["fig:frai-bound"], "sha256": "141c84a0da5b1c0869e5fe63cedc3c0c781a1114422812ed7da5c894ba9529fd", "alt": "A graph with n from 0 to 500 across and a scale of logarithms from 10^-4 to 10^6 up. Four curves, each marked with its value 1, 2, 3 or 4 of m. The curves for m = 2, 3, 4 rise first, and all four fall. A dotted line marks the value 1. The curves cross it near n = 5, 28, 111 and 363, and the curve for m = 4 is still above 10^-4 at n = 500."}</metadata>
+<metadata id="m3-figure">{"name": "f8-frai-bound", "source": "figs/F8/f8-frai-bound.py", "function": "bound", "labels": ["fig:frai-bound"], "sha256": "5fc301b9a74cc348aa2869f05b8cfccabc961bda723fa6581d196cfb9eb54ba9", "alt": "A graph with n from 0 to 500 across and a scale of logarithms from 10^-4 to 10^6 up. Four curves, each marked with its value 1, 2, 3 or 4 of m. The curves for m = 2, 3, 4 rise first, and all four fall. A dotted line marks the value 1. The curves cross it near n = 5, 28, 111 and 363, and the curve for m = 4 is still above 10^-4 at n = 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
