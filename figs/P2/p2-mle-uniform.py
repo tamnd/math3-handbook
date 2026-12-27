@@ -23,9 +23,9 @@ assert max(grid, key=lik) == M
 assert all(lik(u) > lik(v) for u, v in zip(grid, grid[1:]) if u >= M)
 assert abs(SCALE * lik(M) - 0.4357) < 1e-3
 
-ALT = ("The likelihood of theta for five values with the maximum 4.7. The curve is 0 from theta 3 up to 4.7, jumps to "
-       "its largest value at 4.7, marked by a dot, and then falls like theta to the power minus 5. The five data "
-       "values are shown as ticks on the axis.")
+ALT = ("The likelihood of theta for five values with the maximum 4.7. The curve is 0 up to theta 4.7, jumps to its "
+       "largest value at 4.7, marked by a dot, and then falls like theta to the power minus 5. The five data values "
+       "are shown as ticks on the axis.")
 
 
 @figure("p2-mle-uniform", size=(FULL, 1.8), aspect="auto", alt=ALT)

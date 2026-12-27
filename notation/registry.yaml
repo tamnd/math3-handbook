@@ -91,6 +91,8 @@ symbols:
         meaning: the tabloid of a filling t, the filling up to the order inside each row, as {t}
       - scope: C8/08-canonical-transformations
         meaning: 'the Poisson bracket \{f, g\} = omega(X_f, X_g) of two functions on a phase space'
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the bracket \{f, g\} of two functions on a symplectic manifold, \omega(X_f, X_g), or on a Poisson manifold'
   - latex: \le
     macro: \le
     meaning: is less than or equal to
@@ -559,6 +561,8 @@ symbols:
         meaning: the dimension of a variety X, the length of a longest chain of irreducible closed subsets, and -1 for the empty set
       - scope: G13/05-properties-of-morphisms
         meaning: the dimension of a scheme
+      - scope: F14/06-rigid-categories
+        meaning: 'the dimension of an object of a spherical category, the trace of its identity'
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -741,6 +745,8 @@ symbols:
     concept: trace
     volume: A1
     local:
+      - scope: F14/06-rigid-categories
+        meaning: 'the trace of an endomorphism of a spherical category, a morphism from the unit I to itself'
       - scope: N24/02-fredholm-determinant
         meaning: 'the trace of a product T of two Hilbert-Schmidt operators, the sum of the numbers <e_n, T e_n>'
   - latex: 'E_{.}'
@@ -1510,6 +1516,8 @@ symbols:
         meaning: the map that inserts a 1 after i factors of B, in the Amitsur complex
       - scope: D5/09-reed-muller
         meaning: the point of F_2^m with a single 1 in place i
+      - scope: F14/06-rigid-categories
+        meaning: 'the planar matching with an upper and a lower arc at the places i and i + 1, a generator of the Temperley-Lieb algebra'
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -2940,6 +2948,8 @@ symbols:
         meaning: 'the Casimir operator of a compact Lie group with an invariant scalar product, \Omega f = X_1(X_1 f) + ... + X_d(X_d f)'
       - scope: N20/09-federer-fleming
         meaning: 'the 2-form dx^1 \wedge dy^1 + ... + dx^k \wedge dy^k on \mathbb{C}^k'
+      - scope: F14/06-rigid-categories
+        meaning: 'the vector \sum_j e_j \otimes e_j of H \otimes H for an orthonormal basis e_j'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -3091,6 +3101,9 @@ symbols:
         meaning: 'the fraction of the wealth in the stock'
       - scope: F14/05-braided-categories
         meaning: 'the map from the braid group to the symmetric group, the permutation of a braid'
+      - scope: C7
+        meaning: 'a feasible potential, a function on the vertices of a digraph with \pi(w) - \pi(v) \le c(a) for each arc a = (v, w)'
+        concept: feasible-potential
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3322,6 +3335,8 @@ symbols:
         meaning: 'the Dehn function of a finite presentation'
       - scope: C7
         meaning: 'the set of the edges with exactly one end in a set U of vertices, as \delta(U)'
+      - scope: C7/03-paths-trees
+        meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4727,6 +4742,9 @@ symbols:
     meaning: the evaluation at a point or a vector, as a functional
     concept: double-dual
     volume: A2
+    local:
+      - scope: F14/06-rigid-categories
+        meaning: 'the evaluation morphism of a dual object, as \operatorname{ev}_X from X^* \otimes X to the unit I'
   - latex: 'V^{**}'
     meaning: the double dual of a vector space
     concept: double-dual
@@ -7321,6 +7339,8 @@ symbols:
         meaning: the dual variety of an irreducible projective variety X, the closure of the set of its tangent hyperplanes
       - scope: G8/11-symmetric-spaces
         meaning: the Killing field on G/K of an element X of the Lie algebra of G
+      - scope: F14/06-rigid-categories
+        meaning: 'the left dual of an object X of a monoidal category'
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -7563,6 +7583,8 @@ symbols:
         meaning: the evaluation H^n(C; G) -> Hom(H_n(C), G), ev[phi]([z]) = phi(z)
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the value of a formal sum A of exponentials, as \operatorname{ev}(A)'
+      - scope: F14/06-rigid-categories
+        meaning: 'the evaluation morphism of a dual object, from X^* \otimes X to the unit I'
   - latex: '\hat{f}'
     meaning: the map of the exponential law that sends x to the map y to f(x, y)
     concept: evaluation-map
@@ -8097,6 +8119,8 @@ symbols:
         meaning: 'the parameter of the Lovász condition, here $\frac34$'
       - scope: N24/01-volterra-equations
         meaning: 'the unit of the algebra \mathbb{C}\delta \oplus L^1(0, \infty)'
+      - scope: F14/06-rigid-categories
+        meaning: 'the value of a closed circle in the Temperley-Lieb category, an element of the field K'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -8328,6 +8352,8 @@ symbols:
     local:
       - meaning: the n-torsion subgroup E[n] of an elliptic curve, the points P with nP = O
         scope: T4
+      - scope: C7
+        meaning: 'the set of the edges of a graph with both ends in a set U of vertices, as E[U]'
   - latex: '\top'
     meaning: the true formula, written as an abbreviation of bot -> bot in intuitionistic logic
     concept: craig-interpolation
@@ -8714,6 +8740,9 @@ symbols:
   - latex: 'd_k(.)'
     meaning: the k-th binary digit of a number x in [0, 1)
     volume: N6
+    local:
+      - scope: C7/03-paths-trees
+        meaning: 'the smallest cost of a walk with exactly k arcs from s to v, as d_k(v)'
   # N6 Measure, Chapter 12
   - latex: 'C_c(.)'
     meaning: the space of the continuous functions with compact support on a space X
@@ -9414,6 +9443,10 @@ symbols:
     meaning: the vector space of the smooth vector fields on a manifold M
     concept: vector-field-on-manifold
     volume: G4
+    local:
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the space of the symplectic fields of a symplectic manifold (M, \omega), as \mathfrak{X}(M, \omega)'
+        concept: symplectic-vector-field
   - latex: '\theta_t'
     meaning: the flow of a vector field at the time t, a map from M_t to M_{-t}
     concept: flow-of-vector-field
@@ -10130,6 +10163,8 @@ symbols:
         meaning: the function x -> the conjugate of f(-x) on an abelian group
       - scope: N13/02-interpolation-of-operators
         meaning: the decreasing rearrangement of f
+      - scope: F14/06-rigid-categories
+        meaning: 'the mate of a morphism f between objects with left duals, a morphism from Y^* to X^*'
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -10794,6 +10829,9 @@ symbols:
     meaning: the bidual of a normed space X, the dual of its dual
     concept: normed-bidual
     volume: N7
+    local:
+      - scope: F14/06-rigid-categories
+        meaning: 'the left dual of the left dual of an object X of a monoidal category'
   - latex: 'J'
     meaning: the canonical embedding of a normed space X into its bidual, (Jx)(f) = f(x)
     concept: canonical-embedding-bidual
@@ -12780,6 +12818,10 @@ symbols:
     meaning: the Hamming code of redundancy r over the field with q elements
     concept: hamming-code
     volume: D5
+    local:
+      - scope: G16
+        meaning: 'the group of the Hamiltonian diffeomorphisms of a symplectic manifold M, as \operatorname{Ham}(M)'
+        concept: hamiltonian-diffeomorphism-group
   - latex: '\widehat{C}'
     meaning: the extended code of a linear code C, with one more letter that makes the sum of the letters 0
     concept: extended-code
@@ -13143,6 +13185,8 @@ symbols:
         meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
       - scope: F14/05-braided-categories
         meaning: 'the group with the generators and the relations of the symmetric group'
+      - scope: G16/03-hamiltonian-flows
+        meaning: 'the group of the fluxes of the closed paths of symplectomorphisms, a subgroup of H^1(M)'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -17261,6 +17305,9 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  - latex: 'M^*_t'
+    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
+    volume: P6
   # T8 Diophantine Approximation, Chapter 10
   - latex: 'M_S'
     meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
@@ -17577,9 +17624,6 @@ symbols:
     meaning: 'the linear symplectic width of a set A, as w_L(A), the supremum of \pi r^2 over the balls of radius r that an affine symplectic map puts into A'
     concept: linear-symplectic-width
     volume: G16
-  - latex: 'M^*_t'
-    meaning: 'the running maximum \sup_{s \le t} |M_s| of a continuous local martingale M'
-    volume: P6
   # P7 Mathematical Statistics, Chapter 3
   - latex: 'I_T'
     meaning: 'the information matrix of the law of a statistic T'
@@ -17826,6 +17870,88 @@ symbols:
   - latex: 'X^h_t'
     meaning: 'the scheme of Euler and Maruyama with the step h at the time t'
     volume: P6
+  # C7 Combinatorial Optimization, Chapter 3
+  - latex: 'c_\pi(.)'
+    meaning: 'the reduced cost c(a) + \pi(v) - \pi(w) of an arc a = (v, w) for a potential \pi'
+    concept: feasible-potential
+    volume: C7
+  - latex: '\delta^+(.)'
+    meaning: 'the set of the arcs of a digraph that leave a set U of vertices, as \delta^+(U)'
+    volume: C7
+  - latex: '\delta^-(.)'
+    meaning: 'the set of the arcs of a digraph that enter a set U of vertices, as \delta^-(U)'
+    volume: C7
+  - latex: '\mu^*'
+    meaning: 'the smallest mean cost of a cycle of a digraph'
+    concept: minimum-mean-cycle
+    volume: C7
+  # G16 Symplectic Geometry, Chapter 3
+  - latex: '\varphi_H'
+    meaning: 'the map \varphi_H^1 at the time 1 of a Hamiltonian flow'
+    concept: hamiltonian-diffeomorphism
+    volume: G16
+  - latex: '\operatorname{Symp}_0(.)'
+    meaning: 'the group of the last maps of the isotopies of M through symplectomorphisms, as \operatorname{Symp}_0(M)'
+    volume: G16
+  - latex: '\operatorname{Flux}(.)'
+    meaning: 'the flux of an isotopy \varphi_t through symplectomorphisms, a class in H^1(M)'
+    concept: flux-homomorphism
+    volume: G16
+  - latex: '\sigma_S'
+    meaning: 'the invariant volume form of a regular level S of a function H, the restriction to S of a form \sigma with \omega^n = dH \wedge \sigma'
+    volume: G16
+  # F14 Monoidal Categories, Chapter 6
+  - latex: '\operatorname{coev}_{.}'
+    meaning: 'the coevaluation of an object X with a left dual, a morphism from the unit I to X \otimes X^*, as \operatorname{coev}_X'
+    concept: dual-object
+    volume: F14
+  - latex: '{}^*X'
+    meaning: 'the right dual of an object X of a monoidal category'
+    concept: dual-object
+    volume: F14
+  - latex: 'a_X'
+    meaning: 'the component from X to X^{**} of a pivotal structure at the object X'
+    concept: pivotal-category
+    volume: F14
+  - latex: '\widetilde{\operatorname{ev}}_X'
+    meaning: 'the evaluation from X \otimes X^* to the unit I in a pivotal category'
+    concept: pivotal-category
+    volume: F14
+  - latex: '\widetilde{\operatorname{coev}}_X'
+    meaning: 'the coevaluation from the unit I to X^* \otimes X in a pivotal category'
+    concept: pivotal-category
+    volume: F14
+  - latex: '\operatorname{tr}_r'
+    meaning: 'the right trace of an endomorphism in a pivotal category, where the strand returns on the right'
+    concept: categorical-trace
+    volume: F14
+  - latex: '\operatorname{tr}_l'
+    meaning: 'the left trace of an endomorphism in a pivotal category, where the strand returns on the left'
+    concept: categorical-trace
+    volume: F14
+  - latex: '\dim_r'
+    meaning: 'the right dimension of an object of a pivotal category, the right trace of its identity'
+    concept: categorical-dimension
+    volume: F14
+  - latex: '\dim_l'
+    meaning: 'the left dimension of an object of a pivotal category, the left trace of its identity'
+    concept: categorical-dimension
+    volume: F14
+  - latex: '\varepsilon_U'
+    meaning: 'the functional x \mapsto \langle (U \otimes 1) \Omega, x \rangle on H \otimes H for a linear map U of H, in teleportation'
+    volume: F14
+  - latex: '\mathsf{TL}(.)'
+    meaning: 'the Temperley-Lieb category with the value \delta of a circle, as \mathsf{TL}(\delta)'
+    concept: temperley-lieb-category
+    volume: F14
+  - latex: '\mathrm{TL}_n(.)'
+    meaning: 'the Temperley-Lieb algebra of the planar matchings from n to n, as \mathrm{TL}_n(\delta)'
+    concept: temperley-lieb-category
+    volume: F14
+  - latex: 'b_j'
+    meaning: 'the matching e_{n-1} e_{n-2} \cdots e_j of the Temperley-Lieb algebra'
+    concept: temperley-lieb-category
+    volume: F14
   # N24 Integral Equations, Chapter 2
   - latex: 'k\binom{., \dots, .}{., \dots, .}'
     meaning: 'the determinant of the matrix with the entries k(x_i, y_j), for a kernel k and points x_1, ..., x_n, y_1, ..., y_n'

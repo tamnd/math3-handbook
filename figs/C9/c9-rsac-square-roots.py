@@ -16,8 +16,9 @@ assert 695976 ** 2 % N == 687826
 
 ALT = ("A square whose horizontal side holds the residues modulo 1019 and whose vertical side holds the residues "
        "modulo 1013. The four square roots of 1 are dots near the four corners: 1 at the bottom left, 687826 at the "
-       "top left, 344421 at the bottom right and 1032246 at the top right. An arrow goes from the point 695976 near "
-       "the bottom right edge to the root 687826 at the top left.")
+       "top left, 344421 at the bottom right and 1032246 at the top right. An arrow goes from the point 695976 on "
+       "the right edge near the bottom right corner to the root 687826 at the top left. Arrow marks on opposite "
+       "edges show that they are glued.")
 
 
 @figure("c9-rsac-square-roots", size=(4.2, 2.9), aspect="auto", alt=ALT)

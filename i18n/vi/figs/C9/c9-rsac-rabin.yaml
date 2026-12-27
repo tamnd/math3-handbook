@@ -1,0 +1,3 @@
+# The alt text of figs/C9/c9-rsac-rabin.py in Vietnamese.
+alt:
+  c9-rsac-rabin: "Mười hai số trên một cột ở bên trái, là các phần tử khả nghịch theo môđun 21, chia thành ba nhóm bốn số: 1, 8, 13, 20, rồi 2, 5, 16, 19, rồi 4, 10, 11, 17. Ba số trên một cột ở bên phải: 1, 4 và 16. Một mũi tên đi từ mỗi phần tử khả nghịch đến bình phương của nó, nên mỗi số ở bên phải là điểm cuối của bốn mũi tên."

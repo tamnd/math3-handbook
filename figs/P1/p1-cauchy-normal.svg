@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.95pt" height="140.76pt" viewBox="0 0 377.95 140.76">
 <!-- figure p1-cauchy-normal from figs/P1/p1-cauchy-normal.py, function cauchy_normal; fig:cl-cauchy-normal -->
-<metadata id="m3-figure">{"name": "p1-cauchy-normal", "source": "figs/P1/p1-cauchy-normal.py", "function": "cauchy_normal", "labels": ["fig:cl-cauchy-normal"], "sha256": "9f19215c38e4d78601e22dfabbbc3349ac479b7c5f87d0492982eedf0d37183b", "alt": "Two panels. (a) A normal bell and a Cauchy bell; the Cauchy bell is lower in the middle and higher far out. (b) Two tail curves on a logarithmic scale: the Cauchy tail decreases slowly to about 0.1 at 6, while the normal tail falls below one in a billion."}</metadata>
+<metadata id="m3-figure">{"name": "p1-cauchy-normal", "source": "figs/P1/p1-cauchy-normal.py", "function": "cauchy_normal", "labels": ["fig:cl-cauchy-normal"], "sha256": "536b8d583f5399dcaab874d02ba5327262406dd703c893d4867dd85ecc2490c9", "alt": "Two panels. (a) A normal bell and a Cauchy bell; the Cauchy bell is lower in the middle and higher far out. (b) Two tail curves on a logarithmic scale: the Cauchy tail decreases slowly to about 0.1 at 6, while the normal tail falls to about two in a billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

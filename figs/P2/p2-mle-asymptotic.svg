@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.5pt" height="136.35pt" viewBox="0 0 373.5 136.35">
 <!-- figure p2-mle-asymptotic from figs/P2/p2-mle-asymptotic.py, function asymptotic; fig:mle-asymptotic -->
-<metadata id="m3-figure">{"name": "p2-mle-asymptotic", "source": "figs/P2/p2-mle-asymptotic.py", "function": "asymptotic", "labels": ["fig:mle-asymptotic"], "sha256": "a3693c56323213a98e8750c945bf3a6f27f48151190ff9a8d2d339c6de62ee87", "alt": "A histogram of the exact law of the square root of n times lambda hat minus lambda, for n equal to 50, with bins of width 0.5 from minus 3 to 4. A normal density curve with mean 0 and variance 1 lies over it. The bars follow the curve, a little higher on the right and lower on the left."}</metadata>
+<metadata id="m3-figure">{"name": "p2-mle-asymptotic", "source": "figs/P2/p2-mle-asymptotic.py", "function": "asymptotic", "labels": ["fig:mle-asymptotic"], "sha256": "fadfefb72dd9113c85390faf80ef54d691c89c0c7fb528c6eb0ee8b8c8dd7c2e", "alt": "A histogram of the exact law of the square root of n times lambda hat minus lambda, for n equal to 50, with bins of width 0.5 from minus 3 to 4. A normal density curve with mean 0 and variance 1 lies over it. The bars follow the curve, a little higher in the right tail and lower in the left tail."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

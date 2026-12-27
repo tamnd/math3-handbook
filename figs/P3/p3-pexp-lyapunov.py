@@ -29,9 +29,9 @@ for f in (uniform, normal, expo):
     assert all(y1 <= y2 + 1e-12 for y1, y2 in zip(ys, ys[1:]))
 assert abs(uniform(1) - 0.5) < 1e-12 and abs(normal(2) - 1) < 1e-12 and abs(expo(1) - 1) < 1e-12
 
-ALT = ("Three increasing curves against p from 0 to 6. The lowest, for the uniform law, rises from near 0.4 "
-       "towards 1. The middle one, for the standard normal law, passes 1 at p = 2. The top one, for the "
-       "exponential law, passes 1 at p = 1 and climbs to about 3 at p = 6.")
+ALT = ("Three increasing curves against p from 0 to 6. The lowest, for the uniform law, rises from near 0.4 to about "
+       "0.7. The middle one, for the standard normal law, passes 1 at p = 2. The top one, for the exponential law, "
+       "passes 1 at p = 1 and climbs to about 3 at p = 6.")
 
 
 @figure("p3-pexp-lyapunov", size=(4.2, 2.3), aspect="auto", alt=ALT)

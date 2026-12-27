@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="150.19pt" viewBox="0 0 373.66 150.19">
 <!-- figure p3-ldev-sanov from figs/P3/p3-ldev-sanov.py, function sanov; fig:ldev-sanov -->
-<metadata id="m3-figure">{"name": "p3-ldev-sanov", "source": "figs/P3/p3-ldev-sanov.py", "function": "sanov", "labels": ["fig:ldev-sanov"], "sha256": "9669fc4c6b9acbb155b130bc465322765432ea6fe72899db7caec9d3e7e43533", "alt": "Two panels. (a) Sixty broken lines over the faces 1 to 6: the lines for n = 30 swing between about 0.05 and 0.3, the lines for n = 300 stay near 1/6, and the lines for n = 3000 nearly lie on the dashed line 1/6. (b) Dots that fall from about 0.16 at n = 10 to about 0.046 at n = 1000 and approach a horizontal line at 0.043 from above."}</metadata>
+<metadata id="m3-figure">{"name": "p3-ldev-sanov", "source": "figs/P3/p3-ldev-sanov.py", "function": "sanov", "labels": ["fig:ldev-sanov"], "sha256": "d7de64ebe540510d9cf3801f27094a471f786c50347fa44d3afb453168214651", "alt": "Two panels. (a) Sixty broken lines over the faces 1 to 6: the lines for n = 30 swing between 0 and about 0.37, the lines for n = 300 stay near 1/6, and the lines for n = 3000 nearly lie on the dashed line 1/6. (b) Dots that fall from about 0.16 at n = 10 to about 0.046 at n = 1000 and approach a horizontal line at 0.043 from above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

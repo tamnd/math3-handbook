@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="155.11pt" viewBox="0 0 377.1 155.11">
 <!-- figure p3-cexp-kernel from figs/P3/p3-cexp-kernel.py, function kernel; fig:cexp-kernel -->
-<metadata id="m3-figure">{"name": "p3-cexp-kernel", "source": "figs/P3/p3-cexp-kernel.py", "function": "kernel", "labels": ["fig:cexp-kernel"], "sha256": "13aa66084ff5b92ac50eafc246e18638418e0f56f58a2de2093ffd1423c7d59c", "alt": "Two panels. (a) Four decreasing exponential densities that start at heights 0.5, 1, 2 and 4 on the vertical axis; the higher the start, the faster the fall. (b) A histogram that falls from about 2 near 0, with a smooth curve that follows the tops of the bars."}</metadata>
+<metadata id="m3-figure">{"name": "p3-cexp-kernel", "source": "figs/P3/p3-cexp-kernel.py", "function": "kernel", "labels": ["fig:cexp-kernel"], "sha256": "259817735d72ace38d8e6fda58cd5b5eda6aede9a2390e18614261a6d23dca8d", "alt": "Two panels. (a) Four decreasing exponential densities that start at heights 0.5, 1, 2 and 4 on the vertical axis; the higher the start, the faster the fall. (b) A histogram that falls from about 1.5 near 0, with a smooth curve that follows the tops of the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

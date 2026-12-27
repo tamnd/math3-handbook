@@ -34,8 +34,8 @@ for d in DIFF:
 METHODS = ["t", "Bonferroni", "Tukey", "Scheffé"]
 COLORS = ["muted", "series1", "series2", "series3"]
 ALT = ("Six rows, one for each pair of fertilizers, with four horizontal intervals in each row: unadjusted t, "
-       "Bonferroni, Tukey and Scheffe. A vertical line marks 0. The rows B minus A, D minus A and D minus C lie right "
-       "of 0 for all four methods. The row B minus C, at minus 3, misses 0 only for the unadjusted interval.")
+       "Bonferroni, Tukey and Scheffe. A vertical line marks 0. The rows B minus A, D minus A and D minus C lie "
+       "right of 0 for all four methods. The row C minus B, at minus 3, misses 0 only for the unadjusted interval.")
 
 
 @figure("p2-anova-contrasts", size=(FULL, 2.6), aspect="auto", alt=ALT)

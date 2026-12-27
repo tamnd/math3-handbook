@@ -34,9 +34,9 @@ assert (GAIN >= BOUND).all() and U[-1] >= 2
 LO, HI = int(X.min()) - 1, int(X.max()) + 1
 GLO, GHI = int(BOUND.min()) - 1, int(GAIN.max()) + 2
 
-ALT = ("Two panels. (a) A jagged walk with two dashed levels at -2 and 2. Shaded bands mark the stretches from a dip "
-       "below -2 to the next rise to 2. (b) Two step curves that rise together. The thick gain curve stays above the "
-       "thin bound curve.")
+ALT = ("Two panels. (a) A jagged walk with two dashed levels at -2 and 2. Shaded bands mark the stretches from a "
+       "fall to -2 to the next rise to 2. (b) Two step curves that rise together. The thick gain curve stays above "
+       "the thin bound curve.")
 
 
 @figure("p3-mconv-upcrossings", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

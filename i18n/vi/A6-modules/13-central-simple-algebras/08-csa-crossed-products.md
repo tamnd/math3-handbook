@@ -1,14 +1,14 @@
 ---
 title: Tích chéo
 source: content/A6-modules/13-central-simple-algebras/08-csa-crossed-products.md
-source_hash: "4c8560e8"
+source_hash: "4cd796c6"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Tích chéo {#sec:csa-link-a5 link=A5}
 
-Mục tùy chọn này nối với lý thuyết Galois. A5 nghiên cứu một [[galois-extension|mở rộng Galois]] hữu hạn $L/k$ qua [[galois-group|nhóm Galois]] $G$ của nó. Một mở rộng như vậy dựng ra các đại số đơn tâm chứa $L$ làm một trường con tối đại. Theo một định lý của Brauer, Hasse và Noether và của Albert, mỗi đại số chia tâm trên một mở rộng hữu hạn của $\mathbb{Q}$ là một đại số cyclic, nói riêng là một tích chéo [@brauerhassenoether1932]. Mục này phát biểu các sự kiện; A10 chứng minh chúng bằng đối đồng điều Galois.
+Mục tùy chọn này nối với lý thuyết Galois. A5 nghiên cứu một [[galois-extension|mở rộng Galois]] hữu hạn $L/k$ qua [[galois-group|nhóm Galois]] $G$ của nó. Một mở rộng như vậy dựng ra các đại số đơn tâm chứa $L$ làm một trường con tối đại. Theo một định lý của Brauer, Hasse và Noether và của Albert, mỗi đại số chia tâm trên một mở rộng hữu hạn của $\mathbb{Q}$ là một đại số cyclic, nói riêng là một tích chéo [@brauerhassenoether1932]. Mục này phát biểu các sự kiện. A10 chứng minh các sự kiện dưới đây về tích chéo và về $\operatorname{Br}(L/k)$ bằng đối đồng điều Galois. Định lý về các đại số cyclic cần đến lý thuyết số, và A10 không chứng minh nó.
 
 **Tích chéo.** Cho $L/k$ là mở rộng Galois bậc $n$ với nhóm $G$. Cho $c : G \times G \to L^\times$ thỏa
 $$ c(\sigma, \tau)\, c(\sigma\tau, \rho) = \sigma\bigl(c(\tau, \rho)\bigr)\, c(\sigma, \tau\rho) \quad \text{với mọi } \sigma, \tau, \rho \in G . $$ {#eq:csa-cocycle}
