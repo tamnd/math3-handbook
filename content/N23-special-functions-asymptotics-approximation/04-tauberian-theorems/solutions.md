@@ -226,7 +226,7 @@ For $n \le y < n + 1$ the numbers $\cos G(\ln y)$ and $s_n$ differ by at most $G
 2. Since $|e^{i\alpha} - e^{i\beta}| \le |\alpha - \beta|$, the difference is at most $2\pi \, |\xi - \xi'| \int_0^\infty v \, |K(v)| \, dv$. The integral is at most
 $$ \int_0^{\sqrt2} 2v \, dv + \big( e + e^{\sqrt2} \big) \int_{\sqrt2}^\infty v e^{-v} \, dv = 2 + \big( e + e^{\sqrt2} \big) (1 + \sqrt2) \, e^{-\sqrt2} < 6.02 , $$
 and $2\pi \cdot 6.02 < 38$.
-3. By part 2, $|\hat K| \ge m$ on $[\xi, \xi + d]$ with $d = \frac{|\hat K(\xi)| - m}{38}$. So the program goes from $x$ to $x + d$ again and again. The steps are long where $|\hat K|$ is large, and short near a deep minimum.
+3. By part 2, $|\hat K| \ge m$ on $[\xi, \xi + d]$ with $d = \frac{|\hat K(\xi)| - m}{38}$. So the program goes from $x$ to $x + d$ again and again. The steps are long where $|\hat K|$ is large, and short near a minimum that is close to 0.
 
 ```go file=examples/N23/tauber/kernel.go region=above
 for x := a; x < b; steps++ {

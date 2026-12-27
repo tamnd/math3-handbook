@@ -70,7 +70,7 @@ For $|\xi - \xi_0| \le r$ we have $\hat V(\xi) = 1$, so $1 - \hat w(\xi) = \hat 
 
 For $m = -N, \dots, N$ let $G_m = \big( e^{2\pi i x m \eta} F_\eta \big) * g$. Its transform is
 $$ \hat G_m(\xi) = \max \Big( 0, 1 - \frac{|\xi - m \eta|}{\eta} \Big) \, \hat g(\xi) . $$ {#eq:taub-pieces}
-For $|\xi| \le A$ the point $\xi$ lies between two neighbors $m\eta$ and $(m + 1)\eta$. The two triangles there have the sum 1, and all others are 0. So $\sum_m \hat G_m = \hat g$, and $\sum_m G_m = g$ by @cor:ftr-injective.
+For $|\xi| \le A$ the point $\xi$ lies between two neighbors $m\eta$ and $(m + 1)\eta$. The two triangles there have the sum 1, and all others are 0 (@fig:taub-division). So $\sum_m \hat G_m = \hat g$, and $\sum_m G_m = g$ by @cor:ftr-injective.
 
 Each point $m \eta$ lies in one of the chosen intervals, so $|m \eta - c_j| < \frac12 r_{c_j}$ for some $j = j(m)$. Then $\hat G_m$ is 0 outside $[c_j - r_{c_j}, c_j + r_{c_j}]$, because $\eta \le \frac12 r_{c_j}$. By step 1, $G_m = k_{c_j} * v_m$ with $v_m \in L^1(\mathbb{R})$. We add over $m$ and collect the terms with the same $j$. This gives the claim with $k_j = k_{c_j}$ and $u_j = \sum_{j(m) = j} v_m$.
 :::

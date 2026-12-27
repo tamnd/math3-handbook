@@ -4,7 +4,7 @@ title: "Link: prime numbers"
 
 This section compares the proofs of this chapter with the methods of T3 for the prime numbers.
 
-## The prime number theorem by contour integrals {#sec:taub-link-prime-numbers link=T3}
+## The prime number theorem by contour integrals {#sec:taub-link-contour link=T3}
 
 T3 proves the [[prime-number-theorem]] with the Tauberian theorem of Newman (@thm:anpt-newman) [@newman1980]. It is about a bounded function $f$ on $[0, \infty)$. If its Laplace transform $\int_0^\infty f(t) e^{-zt} \, dt$ extends to a holomorphic function near each point of the line $\operatorname{Re} z = 0$, then $\int_0^\infty f(t) \, dt$ converges. The proof is a contour integral, and it takes one page. For $a_n \ge 0$ this gives the mean value of $a_n$ (@thm:anpt-tauberian).
 

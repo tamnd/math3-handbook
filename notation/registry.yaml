@@ -4946,6 +4946,8 @@ symbols:
         meaning: the defect s(D) = deg D + 1 - l(D) of a divisor D on a curve
       - scope: F14/03-string-diagrams
         meaning: 'the source of a box f of a monoidal signature, a word, as s(f)'
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the partial sum of \sum a_n over all n at most t, as s(t); with an index, s_n is the partial sum up to n'
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -15385,6 +15387,8 @@ symbols:
     local:
       - scope: T5/09-witt-vectors
         meaning: the n-th Witt polynomial, and the n-th ghost component of a Witt vector
+      - scope: N23/04-tauberian-theorems
+        meaning: 'the sum of k a_k over k from 1 to n, for a series \sum a_k'
   # T3 Chapter 8 Siegel's theorem and the Siegel-Walfisz theorem
   - latex: 'b(.)'
     meaning: the coefficients of a product of four L-functions, as b(n)
