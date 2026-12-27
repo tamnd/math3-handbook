@@ -17,6 +17,7 @@ func Example_five() {
 		}
 	}
 	// endregion
+
 	// Output:
 	// 3
 	// 5
