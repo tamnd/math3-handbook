@@ -1,7 +1,7 @@
 ---
 title: Các ma trận đối xứng
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/05-luc-symmetric.md
-source_hash: "c84c99b7"
+source_hash: "56061020"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các phép đổi chỗ hàng không kèm các phép đổi chỗ cột tương 
 
 ::: definition def:luc-ldlt (Phân tích LDLᵀ)
 Một **phân tích LDLᵀ** của một ma trận đối xứng $A$ là $P A P^{\mathsf T} = L D L^{\mathsf T}$, trong đó $P$ là một ma trận hoán vị, $L$ là tam giác dưới đơn vị, và $D$ đối xứng và chéo khối với các khối cấp 1 hoặc 2. Khi $D$ có một khối cấp 2 ở các hàng $k$ và $k + 1$, phần tử $l_{k + 1, k}$ của $L$ bằng 0.
+:::
+
+::: lean def:luc-ldlt
 :::
 
 Khi mọi khối đều có cấp 1 và $P = I$, đây là phép phân tích $A = L D L^{\mathsf T}$ của A1 (@eq:ldlt) với một $D$ đường chéo.
@@ -44,6 +47,9 @@ $$ \alpha = \frac{1 + \sqrt{17}}{8} \approx 0.6404 . $$ {#eq:luc-alpha}
 2. nếu không, phần tử trụ $a_{kk}$ cấp 1 nếu $\lvert a_{kk} \rvert \sigma \ge \alpha \lambda^{2}$;
 3. nếu không, phần tử trụ $a_{rr}$ cấp 1, sau phép đổi chỗ đối xứng của $k$ và $r$, nếu $\lvert a_{rr} \rvert \ge \alpha \sigma$;
 4. nếu không, phần tử trụ $\begin{pmatrix} a_{kk} & a_{rk} \\ a_{rk} & a_{rr} \end{pmatrix}$ cấp 2, sau phép đổi chỗ đối xứng của $k + 1$ và $r$.
+:::
+
+::: lean def:luc-bunch-kaufman
 :::
 
 Hàm `BunchKaufman` thực hiện lựa chọn này rồi khử một hoặc hai cột.

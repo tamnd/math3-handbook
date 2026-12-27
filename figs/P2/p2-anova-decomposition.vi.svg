@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.88pt" height="127.81pt" viewBox="0 0 377.88 127.81">
 <!-- figure p2-anova-decomposition from figs/P2/p2-anova-decomposition.py, function decomposition; fig:anova-decomposition -->
-<metadata id="m3-figure">{"name": "p2-anova-decomposition", "source": "figs/P2/p2-anova-decomposition.py", "function": "decomposition", "labels": ["fig:anova-decomposition"], "sha256": "3907e648da675371fa40f55b4d21a3f6255c611c6f4a55abfadb90df13d66f28", "alt": "Twenty vertical bars in four groups of five, A to D, starting from a horizontal line at the grand mean. Each bar ends at a plot's harvest. A dot on each bar marks the group mean: at -2.5 for A, 1.5 for B, -1.5 for C and 2.5 for D. The part from the line to the dot is the same within a group; the part from the dot to the end varies from -3 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "p2-anova-decomposition", "source": "figs/P2/p2-anova-decomposition.py", "function": "decomposition", "labels": ["fig:anova-decomposition"], "sha256": "b62941d0529a086d16b32ba2952aae728d5239ebf7180bdf976001496bf63dbd", "alt": "Twenty vertical bars in four groups of five, A to D, starting from a horizontal line at the grand mean. Each bar ends at a plot's harvest. A dot on each bar marks the group mean: at -2.5 for A, 1.5 for B, -1.5 for C and 2.5 for D. The part from the line to the dot is the same within a group; the part from the dot to the end varies from -2 to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

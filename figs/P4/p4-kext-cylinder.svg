@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="162.3pt" viewBox="0 0 377.99 162.3">
 <!-- figure p4-kext-cylinder from figs/P4/p4-kext-cylinder.py, function cylinder; fig:kext-cylinder -->
-<metadata id="m3-figure">{"name": "p4-kext-cylinder", "source": "figs/P4/p4-kext-cylinder.py", "function": "cylinder", "labels": ["fig:kext-cylinder"], "sha256": "7f1a278f5bd9126735d03550effad48a5d39d8b5795bc13a6381b9a6c1e9c0a2", "alt": "Two panels. (a) Thirty random paths on the times 0 to 4, most in grey; the few that pass through a bar at time 1 and a bar at time 3 are in colour. (b) A cloud of 400 points with a shaded square from 0 to 1 across and 1 to 2 up; the points in the square are in colour."}</metadata>
+<metadata id="m3-figure">{"name": "p4-kext-cylinder", "source": "figs/P4/p4-kext-cylinder.py", "function": "cylinder", "labels": ["fig:kext-cylinder"], "sha256": "2932f6f25fa33559939253d65b39222905a3c6616beb09e850272effa4f23d2b", "alt": "Two panels. (a) Thirty random paths on the times 0 to 4, most in grey; the few that pass through a bar at time 1 and a bar at time 3 are in colour. (b) A cloud of 400 points with a shaded rectangle from 0 to 1 across and 1 to 2 up; the points in the rectangle are in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

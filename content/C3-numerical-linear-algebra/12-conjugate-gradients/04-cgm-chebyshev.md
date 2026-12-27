@@ -30,10 +30,16 @@ and for $x \ge 1$ this is $\cosh(k \operatorname{arccosh} x)$, as in C1 (@eq:bap
 Let $w_{\pm} = x \pm \sqrt{x^{2} - 1}$, the roots of $w^{2} - 2 x w + 1 = 0$. So $w_{\pm}^{k + 1} = 2 x w_{\pm}^{k} - w_{\pm}^{k - 1}$, and the right side of @eq:cgm-cosh satisfies the recurrence $T_{k + 1} = 2 x T_k - T_{k - 1}$. It equals 1 for $k = 0$ and $x$ for $k = 1$, as $T_0$ and $T_1$ do. For $x = \cosh t$ with $t \ge 0$, $w_{\pm} = e^{\pm t}$ and the right side is $\cosh k t$.
 :::
 
+::: lean prop:cgm-cosh-form
+:::
+
 ::: theorem thm:cgm-chebyshev-minmax (The Chebyshev min-max theorem)
 Let $0 < a < b$, $\kappa = b/a$ and $\sigma = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$. Then
 $$ E_k(a, b) = \frac{1}{T_k(\gamma)} = \frac{2}{\sigma^{k} + \sigma^{-k}} , $$ {#eq:cgm-minmax-value}
 and $p^{*}_k$ of @eq:cgm-pstar is the only polynomial of $\mathcal{P}_k^0$ at which the minimum is taken.
+:::
+
+::: lean thm:cgm-chebyshev-minmax
 :::
 
 The proof has four steps. Let $M = 1/T_k(\gamma)$.
@@ -87,6 +93,9 @@ If $k \ge \tfrac12 (\sqrt{\kappa} + 1) \ln(2 / \varepsilon)$, then $2 \sigma^{k}
 
 ::: proof
 Write $\sigma = 1 - t$ with $t = 2/(\sqrt{\kappa} + 1)$. Since $\ln(1 - t) \le -t$, we get $\sigma^{k} \le e^{-k t} \le \varepsilon / 2$.
+:::
+
+::: lean prop:cgm-steps
 :::
 
 For $\kappa = 100$ and $\varepsilon = 10^{-6}$, $\sigma = 9/11$ and the rule asks for 80 steps. The bound $2\sigma^{k}$ itself is below $10^{-6}$ from step 73, since $\ln(11/9) = 0.2007$ exceeds $t = 2/11$. The rule is simple and safe, and its message is that the steps grow like $\sqrt{\kappa}$.

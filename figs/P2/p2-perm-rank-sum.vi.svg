@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="403.56pt" height="114.11pt" viewBox="0 0 403.56 114.11">
 <!-- figure p2-perm-rank-sum from figs/P2/p2-perm-rank-sum.py, function ranks; fig:perm-rank-sum -->
-<metadata id="m3-figure">{"name": "p2-perm-rank-sum", "source": "figs/P2/p2-perm-rank-sum.py", "function": "ranks", "labels": ["fig:perm-rank-sum"], "sha256": "3db802b14aaa6e627e2f83717af3eee43fdcfb307f7ffea573e082bdcfc3f120", "alt": "Two rows. The top row is a scale of waits from 0 to 6.5 with 27 dots, hollow for Lan and filled for Minh; most dots crowd below 1.5, and the far right holds only filled dots at 2.16, 3.20, 3.66 and 6.39, with Lan's hollow 2.66 among them. The bottom row places the ranks 1 to 27 at equal steps, joined to the values by thin lines. The hollow dots fill most of the low ranks and the filled dots most of the high ranks."}</metadata>
+<metadata id="m3-figure">{"name": "p2-perm-rank-sum", "source": "figs/P2/p2-perm-rank-sum.py", "function": "ranks", "labels": ["fig:perm-rank-sum"], "sha256": "53651bc0631c365509dc0d1af486b54caca9bcaba1f69df0a56fff7c2b98f92b", "alt": "Two rows. The top row is a scale of waits from 0 to 6.5 with 27 dots, hollow for Lan and filled for Minh; most dots crowd below 1.5, and the far right holds filled dots at 2.16, 3.20, 3.66 and 6.39, with Lan's hollow 2.66 among them. The bottom row places the ranks 1 to 27 at equal steps, joined to the values by thin lines. The hollow dots fill most of the low ranks and the filled dots most of the high ranks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

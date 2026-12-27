@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/09-incompleteness-theorems/summary.md
-source_hash: "be34aea0"
+source_hash: "578a22b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - Với nhân chứng nhỏ nhất và phép so sánh $\preceq$, mọi hàm toàn phần tính được đều biểu diễn được trong $\mathsf{Q}$, điều này chứng minh kết quả mà F2 đã phát biểu (@lem:ginc-order, @thm:ginc-representability).
 - Phép so sánh của Rosser tách hai tập c.e. rời nhau trong $\mathsf{Q}$. Cùng với các tập không tách được bằng tập quyết định được, nó cho thấy không lý thuyết phi mâu thuẫn $T \supseteq \mathsf{Q}$ nào quyết định được, nên một lý thuyết phi mâu thuẫn $T$ có tập tiên đề c.e. là không đầy đủ. $\operatorname{Th}(\mathfrak{N})$ không là c.e. (@prop:ginc-rosser, @thm:ginc-undecidable, @alg:ginc-rosser, @prop:ginc-th-n-not-ce, @fig:ginc-rosser).
 - $\mathsf{Q}$ không quyết định được một cách cốt yếu, và các phép diễn giải mang tính không quyết định được tới $\mathbb{Z}$, các vành và, nhờ định lý của Robinson, tới $\mathbb{Q}$. Số học Presburger và trường số thực là quyết định được (@prop:ginc-q-essentially, @prop:ginc-interpretation, @prop:ginc-robinson-q, @fig:ginc-interpretations).
-- Các điều kiện suy dẫn được cho định lý Löb: $T \vdash \Box \varphi \to \varphi$ kéo theo $T \vdash \varphi$. Định lý thứ hai là trường hợp $\varphi = \bot$ (@prop:ginc-derivability, @thm:ginc-lob, @fig:ginc-lob).
+- Các điều kiện suy dẫn được cho định lý Löb: $T \vdash \Box \varphi \to \varphi$ kéo theo $T \vdash \varphi$. Định lý thứ hai là trường hợp $\varphi = \bot$. Điều kiện D1 được chứng minh ở đây, còn D2 và D3 được lấy từ tài liệu (@prop:ginc-derivability, @thm:ginc-lob, @fig:ginc-lob).
 - Không mô hình không chuẩn nào của $\mathsf{PA}$ có phép cộng tính được: một phần tử mã hóa một tập tách $A$ khỏi $B$ (@thm:ginc-tennenbaum, @fig:ginc-tennenbaum).
 
 | Ký hiệu | Ý nghĩa | Mục |

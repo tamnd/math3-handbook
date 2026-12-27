@@ -22,9 +22,9 @@ for m in (100, 500, 1000, 2000):
 IDX = np.arange(N0 - 1, N, 5)
 F0 = 100  # the funnel is drawn from n = 100, where its half width is 0.158
 
-ALT = ("Forty thin curves against n from 0 to 2000, with values between 0.2 and 0.8. They start spread out and "
-       "come together near one half as n grows. Two grey curves, one above and one below one half, form a funnel "
-       "that narrows like one over the square root of n, and nearly all paths stay inside it.")
+ALT = ("Forty thin curves against n from 0 to 2000, with values between 0.3 and 0.7. They start spread out and come "
+       "together near one half as n grows. Two grey curves, one above and one below one half, form a funnel that "
+       "narrows like one over the square root of n, and nearly all paths stay inside it.")
 
 
 @figure("p1-many-paths", size=(FULL, 2.3), aspect="auto", alt=ALT)

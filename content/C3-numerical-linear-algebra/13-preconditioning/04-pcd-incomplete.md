@@ -10,6 +10,9 @@ Chapter 8 factored a sparse matrix exactly and fought the fill with good orderin
 Let $\mathcal{S}$ be a set of positions $(i, j)$ that contains the diagonal. An **incomplete LU factorization** of $A$ on $\mathcal{S}$ is a unit lower triangular $L$ and an upper triangular $U$ with $l_{ij} = u_{ij} = 0$ for $(i, j) \notin \mathcal{S}$ and $(L U)_{ij} = a_{ij}$ for $(i, j) \in \mathcal{S}$. For $\mathcal{S}$ the pattern of $A$ with the diagonal it is called ILU(0).
 :::
 
+::: lean def:pcd-ilu0
+:::
+
 So $A = L U - R$, where the remainder $R$ is zero on $\mathcal{S}$. When $A$ and $\mathcal{S}$ are symmetric and the factorization exists with a positive diagonal $D$ of $U$, then $U = D L^{\mathsf T}$ by uniqueness, and $M = (L D^{1/2})(L D^{1/2})^{\mathsf T}$. This is the **incomplete Cholesky factorization**, IC(0) for the pattern of $A$. It stores no more than $A$, and a solve with $M$ is one forward and one back substitution.
 
 The factors come from Gaussian elimination that skips every update outside $\mathcal{S}$. The row form below, the IKJ order, finishes row $i$ of $L$ and $U$ before it starts row $i + 1$.

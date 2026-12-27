@@ -6,9 +6,9 @@ title: Summary
 - Totality, equivalence, halting on $0$, emptiness and being the constant $0$ are undecidable, by one program built with the s-m-n theorem (@prop:rice-totality, @prop:rice-equivalence).
 - Rice's theorem: every index set other than $\emptyset$ and $\mathbb{N}$ is undecidable. Properties of the text of a program or of its running time are not covered (@def:rice-index-set, @thm:rice-rice, @fig:rice-rice).
 - The Post correspondence problem is undecidable: the instance of a machine has a match exactly when the run halts. Over one letter it is decidable (@def:rice-pcp, @lem:rice-pcp-run, @thm:rice-pcp, @prop:rice-pcp-unary, @fig:rice-pcp, @fig:rice-pcp-from-tm).
-- The word problem for semigroups is undecidable, by a deterministic Thue system of a machine. The word problem of some finitely presented group and the tiling problem are undecidable too (@def:rice-thue-system, @thm:rice-word-semigroups, @thm:rice-word-groups, @thm:rice-tiling, @fig:rice-thue, @fig:rice-wang).
+- The word problem for semigroups is undecidable, by a deterministic Thue system of a machine. The word problem of some finitely presented group and the tiling problem are undecidable too, but both facts are stated without proof (@def:rice-thue-system, @thm:rice-word-semigroups, @thm:rice-word-groups, @thm:rice-tiling, @fig:rice-thue, @fig:rice-wang).
 - Church's theorem: the run of a machine is a first-order sentence that is valid exactly when the machine halts, so validity is undecidable (@prop:rice-tableau-sentence, @thm:rice-church, @fig:rice-tableau).
-- The mortality of $3 \times 3$ integer matrices and Hilbert's tenth problem are undecidable. Each single question has an answer, and what fails is a uniform method (@thm:rice-mortality, @fig:rice-mortality).
+- The mortality of $3 \times 3$ integer matrices and Hilbert's tenth problem are undecidable. The first is stated without proof, and Chapter 13 proves the second. Each single question has an answer, and what fails is a uniform method (@thm:rice-mortality, @fig:rice-mortality).
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |

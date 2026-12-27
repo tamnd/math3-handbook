@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.48pt" height="162.33pt" viewBox="0 0 364.48 162.33">
 <!-- figure p1-random-sum from figs/P1/p1-random-sum.py, function random_sum; fig:ce-random-sum -->
-<metadata id="m3-figure">{"name": "p1-random-sum", "source": "figs/P1/p1-random-sum.py", "function": "random_sum", "labels": ["fig:ce-random-sum"], "sha256": "01bf6dd5b23869e10b87156bfcea00a10fb502bdcb086544aaf5baed05cbd6aa", "alt": "Two panels. (a) Six rows of small squares, of different lengths from 1 to 6, some filled and some empty; at the right of each row, the number of filled squares. (b) Bars over h = 0 to 6, highest at 1, falling to almost nothing at 6, with a triangle under the axis at 7/4."}</metadata>
+<metadata id="m3-figure">{"name": "p1-random-sum", "source": "figs/P1/p1-random-sum.py", "function": "random_sum", "labels": ["fig:ce-random-sum"], "sha256": "705d633a54be26a88aace23f6d145a57eeb56da4ee7be420f3fa0caed23acf76", "alt": "Two panels. (a) Six rows of small squares, of lengths from 3 to 6, some filled and some empty; at the right of each row, the number of filled squares. (b) Bars over h = 0 to 6, highest at 1, falling to almost nothing at 6, with a triangle under the axis at 7/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

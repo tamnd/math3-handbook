@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.92pt" height="161.44pt" viewBox="0 0 376.92 161.44">
 <!-- figure p4-ctm-reflection from figs/P4/p4-ctm-reflection.py, function reflection; fig:ctm-reflection -->
-<metadata id="m3-figure">{"name": "p4-ctm-reflection", "source": "figs/P4/p4-ctm-reflection.py", "function": "reflection", "labels": ["fig:ctm-reflection"], "sha256": "bbe6217940003cdea0bc5aec87f7051d901d144e9a2fb31973ef308394ffd1a8", "alt": "A ragged path starts at 0, reaches the height 1 at a marked time before the middle, and ends near the height 0. From the marked time on a second path is the mirror image of the first one in the horizontal line at the height 1. It ends near the height 2."}</metadata>
+<metadata id="m3-figure">{"name": "p4-ctm-reflection", "source": "figs/P4/p4-ctm-reflection.py", "function": "reflection", "labels": ["fig:ctm-reflection"], "sha256": "ed9be5d7099116bd7063a325f0bea42339cc932d114e566ae6240a9e86079399", "alt": "A ragged path starts at 0, reaches the height a at a marked time T_a before the middle, and ends at a point x near the height 0. From the marked time on a second path is the mirror image of the first one in the horizontal line at the height a. It ends at the height 2a - x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

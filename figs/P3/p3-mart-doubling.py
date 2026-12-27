@@ -22,8 +22,8 @@ LOSSES = np.flatnonzero(~WON)
 LO = min(-200, int(TOTAL.min()) - 100)
 HI = int(TOTAL.max()) + 200
 
-ALT = ("One panel. A line that climbs steadily by one unit per round, with one or more sudden drops of about a "
-       "thousand units, at the rare rounds where ten bets in a row are lost.")
+ALT = ("One panel. A line that climbs steadily by one unit per round, with three sudden drops of about a thousand "
+       "units, at the rare rounds where ten bets in a row are lost.")
 
 
 @figure("p3-mart-doubling", size=(FULL, 1.9), panels=1, aspect="auto", alt=ALT)

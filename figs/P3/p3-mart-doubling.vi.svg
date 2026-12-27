@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.98pt" height="128.68pt" viewBox="0 0 375.98 128.68">
 <!-- figure p3-mart-doubling from figs/P3/p3-mart-doubling.py, function doubling; fig:mart-doubling -->
-<metadata id="m3-figure">{"name": "p3-mart-doubling", "source": "figs/P3/p3-mart-doubling.py", "function": "doubling", "labels": ["fig:mart-doubling"], "sha256": "3076ffaacf0282a316e57065c1480ad3db4a6cd2254e4f981c315ddde7f9e77f", "alt": "One panel. A line that climbs steadily by one unit per round, with one or more sudden drops of about a thousand units, at the rare rounds where ten bets in a row are lost."}</metadata>
+<metadata id="m3-figure">{"name": "p3-mart-doubling", "source": "figs/P3/p3-mart-doubling.py", "function": "doubling", "labels": ["fig:mart-doubling"], "sha256": "dbb5f5e09a9b5e54eca467f1642d42e385b3d81101c7ffb09ffa07407c8b2d1a", "alt": "One panel. A line that climbs steadily by one unit per round, with three sudden drops of about a thousand units, at the rare rounds where ten bets in a row are lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

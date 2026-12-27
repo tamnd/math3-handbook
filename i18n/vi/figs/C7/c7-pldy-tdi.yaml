@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-pldy-tdi.py in Vietnamese.
+'(a)~two rows': '(a)~hai hàng'
+'(b)~three rows': '(b)~ba hàng'
+alt:
+  c7-pldy-tdi: 'Hai hình có cùng một nón giữa các hướng (1, 0) và (1, 2) và các vectơ nguyên của nó. (a) Các vectơ có tọa độ thứ hai chẵn là chấm đặc, và các vectơ có tọa độ thứ hai lẻ là hình vuông rỗng. Hai mũi tên nét liền là các hàng (1, 0) và (1, 2). (b) Có thêm mũi tên nét đứt (1, 1), và mọi vectơ đều là chấm đặc.'

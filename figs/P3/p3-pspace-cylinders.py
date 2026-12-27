@@ -18,8 +18,9 @@ IV = {s: (Fr(int(s, 2), 8), Fr(int(s, 2) + 1, 8)) for s in LEAVES}
 assert sum(IV[s][1] - IV[s][0] for s in HIT) == Fr(1, 4)
 
 ALT = ("A binary tree of three levels with eight leaves labelled 000 to 111, each with probability 1/8. The leaves "
-       "100 and 110 are in the accent. Below the tree the unit interval is cut into eighths, and dashed lines join "
-       "each leaf to its eighth. The intervals from 1/2 to 5/8 and from 3/4 to 7/8 are thick and in the accent.")
+       "100 and 110 are in the accent. Below the tree the unit interval is cut into eighths, and a short mark under "
+       "each leaf points to its eighth. The intervals from 1/2 to 5/8 and from 3/4 to 7/8 are thick and in the "
+       "accent.")
 
 W = 8.0      # the leaves sit at the midpoints of the eighths, scaled to [0, W]
 

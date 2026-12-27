@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.56pt" height="127.92pt" viewBox="0 0 375.56 127.92">
 <!-- figure p2-mle-cauchy from figs/P2/p2-mle-cauchy.py, function cauchy; fig:mle-cauchy -->
-<metadata id="m3-figure">{"name": "p2-mle-cauchy", "source": "figs/P2/p2-mle-cauchy.py", "function": "cauchy", "labels": ["fig:mle-cauchy"], "sha256": "d0799a0087bc48078eaf0cf41b0f15f21c52819da2937c285539b5fb004fd3c2", "alt": "The Cauchy log-likelihood of the location t from minus 9 to 10 for six values in three pairs. The curve has three humps, one over each pair. The middle hump, at t about 0.5, is the highest; the humps at minus 4.2 and 6.3 are local maxima only. The data are ticks on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "p2-mle-cauchy", "source": "figs/P2/p2-mle-cauchy.py", "function": "cauchy", "labels": ["fig:mle-cauchy"], "sha256": "e98e8fbfa5e6b43d76a9728f82198f77332456ded41d2cd224298b2cc8a3f9cf", "alt": "The Cauchy log-likelihood of the location t from minus 9 to 10 for six values in three pairs. The curve has three humps, one over each pair. The middle hump, at t about 0.5, is the highest; the humps at minus 4.2 and 6.3 are local maxima only. The data are dots on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

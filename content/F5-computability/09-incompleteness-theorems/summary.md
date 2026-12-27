@@ -7,7 +7,7 @@ title: Summary
 - With the least witness and the comparison $\preceq$, every total computable function is representable in $\mathsf{Q}$, which proves the result that F2 stated (@lem:ginc-order, @thm:ginc-representability).
 - Rosser's comparison separates two disjoint c.e. sets in $\mathsf{Q}$. With recursively inseparable sets it shows that no consistent $T \supseteq \mathsf{Q}$ is decidable, so a consistent $T$ with c.e. axioms is incomplete. $\operatorname{Th}(\mathfrak{N})$ is not c.e. (@prop:ginc-rosser, @thm:ginc-undecidable, @alg:ginc-rosser, @prop:ginc-th-n-not-ce, @fig:ginc-rosser).
 - $\mathsf{Q}$ is essentially undecidable, and interpretations carry undecidability to $\mathbb{Z}$, rings and, by Robinson's theorem, $\mathbb{Q}$. Presburger arithmetic and the real field are decidable (@prop:ginc-q-essentially, @prop:ginc-interpretation, @prop:ginc-robinson-q, @fig:ginc-interpretations).
-- The derivability conditions give Löb's theorem: $T \vdash \Box \varphi \to \varphi$ implies $T \vdash \varphi$. The second theorem is the case $\varphi = \bot$ (@prop:ginc-derivability, @thm:ginc-lob, @fig:ginc-lob).
+- The derivability conditions give Löb's theorem: $T \vdash \Box \varphi \to \varphi$ implies $T \vdash \varphi$. The second theorem is the case $\varphi = \bot$. Condition D1 is proved here, and D2 and D3 are taken from the literature (@prop:ginc-derivability, @thm:ginc-lob, @fig:ginc-lob).
 - No nonstandard model of $\mathsf{PA}$ has a computable addition: one element codes a set that separates $A$ from $B$ (@thm:ginc-tennenbaum, @fig:ginc-tennenbaum).
 
 | Symbol | Meaning | Section |
