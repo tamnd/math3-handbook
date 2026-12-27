@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="113.91pt" viewBox="0 0 366.82 113.91">
 <!-- figure p2-desc-opening from figs/P2/p2-desc-opening.py, function opening; fig:desc-opening -->
-<metadata id="m3-figure">{"name": "p2-desc-opening", "source": "figs/P2/p2-desc-opening.py", "function": "opening", "labels": ["fig:desc-opening"], "sha256": "189d3c36461cda289fac1d73ebc10f03fe196d5b97f3792656480da809234509", "alt": "Ten dots on a line from 0 to 5 hours: nine between 0 and 2.4, two of them stacked at 1.3, and one far out at 4.6. Under the line, marks at the median 1.3 and the mean 1.58. Below, a box plot with the box from 1.0 to 1.8, whiskers to 0 and 2.4, a dashed fence at 3.0 and the point 4.6 beyond it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-desc-opening", "source": "figs/P2/p2-desc-opening.py", "function": "opening", "labels": ["fig:desc-opening"], "sha256": "7ea6562a2727c6d916c44e31ee6877208389b9c50ed3558fab9b4104fc60c911", "alt": "Ten dots on a line from 0 to 5 hours: nine between 0 and 2.4, two of them stacked at 1.3, and one far out at 4.6. Above the dots, marks at the median 1.3 and the mean 1.58. Below, a box plot with the box from 1.0 to 1.8, whiskers to 0 and 2.4, a dashed fence at 3.0 and the point 4.6 beyond it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

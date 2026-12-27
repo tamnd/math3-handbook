@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.48pt" height="157.95pt" viewBox="0 0 375.48 157.95">
 <!-- figure p1-ecdf from figs/P1/p1-ecdf.py, function ecdf; fig:rv-ecdf -->
-<metadata id="m3-figure">{"name": "p1-ecdf", "source": "figs/P1/p1-ecdf.py", "function": "ecdf", "labels": ["fig:rv-ecdf"], "sha256": "81ac03dc28eba63bbd1f35965c0f89887646dfb75e020879e918afc973894434", "alt": "A step function that rises by 1/20 at each of 20 points between 0 and about 4, and the smooth curve 1 - e^(-x) close to it. Small marks on the x axis show the 20 points. A short accent segment marks the place where the steps and the curve are farthest apart."}</metadata>
+<metadata id="m3-figure">{"name": "p1-ecdf", "source": "figs/P1/p1-ecdf.py", "function": "ecdf", "labels": ["fig:rv-ecdf"], "sha256": "a9bef1c6cbb30813a3af5b638ccd9c85c27a6ac625838eca28571ddd97816da1", "alt": "A step function that rises by 1/20 at each of 20 points between 0 and about 2.9, and the smooth curve 1 - e^(-x) close to it. Small marks on the x axis show the 20 points. A short accent segment marks the place where the steps and the curve are farthest apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

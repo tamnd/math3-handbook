@@ -28,7 +28,7 @@ WHERE = {"RSA-129": "above", "RSA-768": "above left", "RSA-240": "below right", 
 
 @figure("c9-rsac-records", size=(4.6, 2.5), aspect="auto", alt=ALT)
 def records(c):
-    c.axes(1990, 2030, 0, 2200, xlabel="year", ylabel="bits", xticks=(1990, 2000, 2010, 2020, 2030),
+    c.axes(1990, 2030, 0, 2200, xlabel=r"\text{year}", ylabel=r"\text{bits}", xticks=(1990, 2000, 2010, 2020, 2030),
            yticks=(0, 500, 1000, 1500, 2048), origin=(1990, 0), zero="", over=1.0)
     c.segment((1990, FLOOR), (2030, FLOOR), color="series2", width=style.CTRL, dash="dashed")
     c.text((1991, FLOOR), "FIPS 186-5", pos="below right", size="scriptsize", color="series2")

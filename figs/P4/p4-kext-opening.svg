@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="155.1pt" viewBox="0 0 373.66 155.1">
 <!-- figure p4-kext-opening from figs/P4/p4-kext-opening.py, function opening; fig:kext-opening -->
-<metadata id="m3-figure">{"name": "p4-kext-opening", "source": "figs/P4/p4-kext-opening.py", "function": "opening", "labels": ["fig:kext-opening"], "sha256": "abfcdea87f7c2c13e5c46f25bf54472675cf4b8e68c4faef19ca7f725907ea2d", "alt": "Two panels over the times 1 to 50. (a) Points at the heights 0 and 1 for the tosses, and a curve for the fraction of heads that wanders near one half. (b) Five wiggly paths of a random walk that spread out, between two dashed curves plus and minus 2 times the root of n."}</metadata>
+<metadata id="m3-figure">{"name": "p4-kext-opening", "source": "figs/P4/p4-kext-opening.py", "function": "opening", "labels": ["fig:kext-opening"], "sha256": "0b54de08f326c2bdf8cacca1d683fc2adcbdf096303b06290b2a1f5ffca393b4", "alt": "Two panels over the times 1 to 50. (a) Points at the heights 0 and 1 for the tosses, and a curve for the fraction of heads that wanders near one half. (b) Five wiggly paths of a random walk that spread out, and two dashed curves plus and minus 2 times the root of n. Four paths stay between the curves, and the fifth goes a little below the lower one near the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

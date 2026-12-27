@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f2-inc-road from figs/F2/f2-inc-road.py, function road; fig:inc-road -->
-<metadata id="m3-figure">{"name": "f2-inc-road", "source": "figs/F2/f2-inc-road.py", "function": "road", "labels": ["fig:inc-road"], "sha256": "b34d716dfb8f3e6b0b62b361e2d06a77e7246862e68fb399b813a55366e3b953", "alt": "A graph of nine boxes with arrows. Gödel numbering and the beta function lead to representability, drawn with a dashed edge as a stated result. Representability leads to the diagonal lemma, which leads to Tarski's theorem, to undecidability and to the first theorem. The first theorem and the derivability conditions, also dashed, lead to the second theorem."}</metadata>
+<metadata id="m3-figure">{"name": "f2-inc-road", "source": "figs/F2/f2-inc-road.py", "function": "road", "labels": ["fig:inc-road"], "sha256": "fe68086d42a2fcfb09c12a8fd107ca29a22a67e1371fc76743eb619b444f9d83", "alt": "A graph of nine boxes with arrows. Gödel numbering and the beta function lead to representability, drawn with a dashed edge as a stated result. Representability leads to the diagonal lemma, which leads to Tarski's theorem, to undecidability and to the first theorem. The first theorem and the derivability conditions, also dashed, lead to the second theorem."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: fulkerson1974
+type: article
+authors: [Delbert R. Fulkerson]
+title: Packing rooted directed cuts in a weighted directed graph
+journal: Mathematical Programming
+volume: 6
+number: 1
+year: 1974
+pages: 1-13
+doi: 10.1007/BF01580218
+open: false
+note: On packings of the cuts around a root in a digraph with weights on the arcs.

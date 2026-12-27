@@ -35,7 +35,7 @@ A number $v_j \ge 0$ with this property exists exactly when rule 2 holds. So the
 
 Both programs can be infeasible. For example, maximize $x$ subject to $0 \cdot x \le -1$. The dual constraint $0 \cdot y = 1$ is impossible too.
 
-@fig:pldy-table has the rules side by side. For a program that minimizes, read the tables from right to left. To check a sign, remember what the multipliers are for: they must give a valid *upper* bound for a maximum. A row with $\ge$ must be turned around before it can help, so its multiplier is negative.
+@fig:pldy-table has the rules side by side. For a program that minimizes, read the tables from right to left. To check a sign, remember what the multipliers are for: they must give a valid *upper* bound for a maximum. A row with $\ge$ must be turned around before it can help, so its multiplier is never positive.
 
 ::: figure fig:pldy-table {fig=c7-pldy-table width=0.95}
 The rules for a primal program that maximizes. Read a row of the left table from left to right: a constraint of the primal decides the sign of a dual unknown. The right table does the same for the unknowns of the primal. The middle row of each table is the case "equation, free".
