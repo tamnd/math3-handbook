@@ -163,7 +163,7 @@ func TestNormalityTable(t *testing.T) {
 	for i := range runs {
 		x := Normal(r, n)
 		known[i], fit[i] = Distance(x, Phi), Fitted(x)
-		if fit[i] > 0.2941 {
+		if fit[i] > 0.2946 {
 			over++
 		}
 	}
@@ -172,22 +172,30 @@ func TestNormalityTable(t *testing.T) {
 	at := runs * 95 / 100
 	h := runs / 100
 	se := math.Sqrt(0.05*0.95/runs) * (fit[at+h] - fit[at-h]) / 0.02
-	t.Logf("known %.5f fitted %.5f se %.5f over %d; K/sqrt n %.4f", known[at], fit[at], se, over, Point(0.05)/math.Sqrt(n))
+	near(t, "known mean and variance", known[at], 0.2946, 5e-5)
+	near(t, "fitted", fit[at], 0.1918, 5e-5)
+	near(t, "standard error", se, 0.0003, 5e-5)
+	if over != 11 {
+		t.Errorf("%d fitted distances above 0.2946", over)
+	}
 }
 
 func TestCenter(t *testing.T) {
 	r := rand.New(rand.NewPCG(3, 7))
 	const runs = 500
-	for _, n := range []int{100, 300, 1000, 3000, 10000} {
+	for _, c := range []struct {
+		n              int
+		center, median float64
+	}{{100, 0.2246, 0.1241}, {300, 0.1547, 0.0715}, {1000, 0.1068, 0.0374}, {3000, 0.0722, 0.0237}, {10000, 0.0492, 0.0128}} {
 		a, b := 0.0, 0.0
 		for range runs {
-			x := Normal(r, n)
-			c, m := Center(x), (x[n/2-1]+x[n/2])/2
-			a += c * c / runs
+			x := Normal(r, c.n)
+			e, m := Center(x), (x[c.n/2-1]+x[c.n/2])/2
+			a += e * e / runs
 			b += m * m / runs
 		}
-		e := math.Sqrt(a)
-		t.Logf("n=%d center %.5f times n^(1/3) %.4f median %.5f times root n %.4f", n, e, e*math.Cbrt(float64(n)), math.Sqrt(b), math.Sqrt(b*float64(n)))
+		near(t, "center", math.Sqrt(a), c.center, 6e-5)
+		near(t, "median", math.Sqrt(b), c.median, 6e-5)
 	}
 }
 

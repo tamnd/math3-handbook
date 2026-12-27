@@ -14,12 +14,11 @@ import (
 	"slices"
 )
 
-// region two-samples
-
 // TwoSamples returns the exact chance that the largest distance of the two
 // empirical distribution functions is at least k/n, for two samples of the
 // size n from one continuous law.
 func TwoSamples(n, k int64) *big.Rat {
+	// region two-samples
 	sum := new(big.Int)
 	for j := int64(1); j*k <= n; j++ {
 		c := new(big.Int).Binomial(2*n, n+j*k)
@@ -30,9 +29,8 @@ func TwoSamples(n, k int64) *big.Rat {
 	}
 	sum.Lsh(sum, 1)
 	return new(big.Rat).SetFrac(sum, new(big.Int).Binomial(2*n, n))
+	// endregion
 }
-
-// endregion
 
 // OneSide returns the exact chance that the first empirical distribution
 // function is somewhere above the second one by at least k/n.
@@ -138,8 +136,6 @@ func Normal(r *rand.Rand, n int) []float64 {
 	return x
 }
 
-// region center
-
 // Center returns the middle of the first range of the points c for which the
 // interval (c-1, c+1] has the most values of the sorted data x.
 func Center(x []float64) float64 {
@@ -161,8 +157,6 @@ func Center(x []float64) float64 {
 	}
 	return (left + right) / 2
 }
-
-// endregion
 
 // Cut returns the maximum of -sum min(|x-c|, cut) over the data points and a
 // grid between the quartiles of the sorted data.
