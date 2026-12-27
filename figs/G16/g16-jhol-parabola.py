@@ -29,6 +29,20 @@ def measures(b, n=80, m=96):
     return float(np.sum(np.sqrt(E * G - F**2) * dA)), float(np.sum((1 + (p.conj() * q).imag) * dA))
 
 
+def hidden(p, cells, camera):
+    """Whether a cell of the surface is between the eye and the point p."""
+    x, d = camera.project(p), camera.depth(p)
+    for c in cells:
+        for tri in (c[:3], [c[0], c[2], c[3]]):
+            (o, u, v), e = camera.project(np.array(tri)), camera.depth(np.array(tri))
+            M = np.array([u - o, v - o]).T
+            if abs(np.linalg.det(M)) > 1e-12:
+                s, t = np.linalg.solve(M, x - o)
+                if min(s, t, 1 - s - t) > 0 and e[0] + s * (e[1] - e[0]) + t * (e[2] - e[0]) > d + 0.05:
+                    return True
+    return False
+
+
 AREAS = {b: measures(b) for b in (0.0, BUMP)}
 assert math.isclose(AREAS[0.0][0], 3 * math.pi, rel_tol=1e-9)
 assert all(math.isclose(form, 3 * math.pi, rel_tol=1e-9) for _, form in AREAS.values())
@@ -50,16 +64,12 @@ def draw(a, b):
             x, y = r * math.cos(th), r * math.sin(th)
             return (x, y, float(graph(x, y, bump)[0].real))
 
-        # The cells from the farthest to the nearest. A piece of the boundary comes after the three cells next to it.
-        cell = lambda i, j: [P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)]
+        cells = [[P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)] for i in range(R) for j in range(T)]
         depth = lambda pts: float(np.mean(c.camera.depth(pts)))
-        items = [(depth(cell(i, j)), cell(i, j), True) for i in range(R) for j in range(T)]
-        items += [(max(depth(cell(R - 1, j + k)) for k in (-1, 0, 1)) + 1e-6, [P(R, j - 0.1), P(R, j + 1.1)], False)
-                  for j in range(T)]
-        for _, pts, filled in sorted(items, key=lambda it: it[0]):
-            if filled:
-                c.path(pts, color="series1", width=0.3, closed=True, fill=tint("series1", 0.75))
-            else:
-                c.path(pts, color="series2", width=1.5)
+        for pts in sorted(cells, key=depth):   # from the farthest to the nearest
+            c.path(pts, color="series1", width=0.3, closed=True, fill=tint("series1", 0.75))
+        for j in range(T):
+            if not hidden(P(R, j + 0.5), cells, c.camera):
+                c.path([P(R, j - 0.1), P(R, j + 1.1)], color="series2", width=1.5)
     a.caption = "the complex curve"
     b.caption = "another surface"
