@@ -50,7 +50,6 @@ In a field of characteristic different from 2, the map $x \mapsto x^2$ on the no
 
 ## Pseudofinite fields
 
-
 ::: proposition prop:ulpr-field-extensions (Extensions of a pseudofinite field)
 Let $K$ be a pseudofinite field. Then $K$ is perfect. For each $n \geq 1$, $K$ has an extension of degree $n$, and two extensions of degree $n$ are isomorphic over $K$.
 :::

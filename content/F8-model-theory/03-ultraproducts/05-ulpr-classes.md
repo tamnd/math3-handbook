@@ -52,7 +52,6 @@ In a *torsion group* each element has finite order. The groups $\mathbb{Z}/n$ fo
 Each finite linear order is a well-order. Let $L_n = \{0 < 1 < \dots < n - 1\}$ for $n \geq 1$, and let $L = \prod_{n \geq 1} L_n / U$ with a nonprincipal $U$. For $k \in \mathbb{N}$ let $z_k(n) = n - 1 - k$ if $n > k$, and $z_k(n) = 0$ otherwise. Then $[z_0] > [z_1] > [z_2] > \cdots$ is an infinite descending sequence in $L$. So $L$ is no well-order, and well-orders have no axioms.
 :::
 
-
 ::: example ex:ulpr-cycles (An ultraproduct of cycles)
 For $n \geq 3$ let $C_n$ be the cycle with the vertices $0, 1, \dots, n - 1$, in which $x$ and $y$ are joined if $y = x \pm 1$ modulo $n$. Let $G = \prod_{n \geq 3} C_n / U$ with a nonprincipal $U$.
 
