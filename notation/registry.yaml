@@ -1888,6 +1888,8 @@ symbols:
         meaning: 'the fibre functor, or the exact faithful functor to vector spaces; \omega_R is \omega with values tensored with R'
       - scope: N23/09-bessel-functions
         meaning: 'the number z - \nu\pi/2 - \pi/4 in the expansions of the Bessel functions for large z'
+      - scope: N15/06-levi-problem
+        meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -19986,4 +19988,8 @@ symbols:
   - latex: '\lvert f \rvert_\varphi^2'
     meaning: 'the square of the size of a (0, 1)-form f for the inverse of the Levi matrix of \varphi'
     concept: hormander-l2-theorem
+    volume: N15
+  # N15 Several Complex Variables, Chapter 6
+  - latex: 'g_{ij}'
+    meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
     volume: N15
