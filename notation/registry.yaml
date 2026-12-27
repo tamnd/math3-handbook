@@ -1186,6 +1186,8 @@ symbols:
         meaning: the Hadamard gate
       - scope: N23/06-steepest-descent
         meaning: 'the Hessian matrix of the exponent at its minimum'
+      - scope: P6/07-girsanov
+        meaning: 'the Cameron-Martin space of absolutely continuous h with h(0) = 0 and h'' in L^2[0, 1]'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -18922,6 +18924,12 @@ symbols:
   - latex: '\operatorname{rk}_+(.)'
     meaning: 'the nonnegative rank of a matrix S with no negative entry, as \operatorname{rk}_+(S)'
     volume: C7
+  - latex: '\mathbb{W}_h'
+    meaning: 'the law of B + h on C[0, 1] for a function h of the Cameron-Martin space'
+    volume: P6
+  - latex: 'I_h'
+    meaning: 'the Wiener integral \int_0^1 h'' \, dB of h in the Cameron-Martin space, as a function of the path'
+    volume: P6
   # N23 Special Functions, Asymptotics and Approximation, Chapter 7
   - latex: 'G_1'
     meaning: 'with G_2, the two solutions of the hypergeometric equation with a simple behavior at 1'

@@ -5929,6 +5929,58 @@
     vi: []
   home: P7/04-optimal-tests/09-umpt-hellinger
   prerequisites: [hellinger-affinity, total-variation-distance]
+# P6 Stochastic Calculus, Chapter 7
+- id: density-process
+  term:
+    en: density process
+    vi: quá trình mật độ
+  forms:
+    en: [density processes]
+    vi: []
+  home: P6/07-girsanov/02-girs-density
+  prerequisites: [radon-nikodym-derivative, conditional-expectation, uniformly-integrable-martingale]
+- id: girsanov-theorem
+  term:
+    en: Girsanov's theorem
+    vi: định lý Girsanov
+  home: P6/07-girsanov/03-girs-girsanov
+  prerequisites: [density-process, stochastic-exponential, local-martingale, quadratic-covariation]
+- id: novikov-criterion
+  term:
+    en: Novikov's criterion
+    vi: tiêu chuẩn Novikov
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [stochastic-exponential, quadratic-variation-process]
+- id: kazamaki-criterion
+  term:
+    en: Kazamaki's criterion
+    vi: tiêu chuẩn Kazamaki
+  home: P6/07-girsanov/04-girs-novikov
+  prerequisites: [novikov-criterion]
+- id: cameron-martin-space
+  term:
+    en: Cameron-Martin space
+    vi: không gian Cameron-Martin
+  forms:
+    en: [Cameron-Martin spaces]
+    vi: []
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [wiener-measure]
+- id: cameron-martin-theorem
+  term:
+    en: Cameron-Martin theorem
+    vi: định lý Cameron-Martin
+  home: P6/07-girsanov/05-girs-cameron-martin
+  prerequisites: [cameron-martin-space, wiener-integral, girsanov-theorem]
+- id: inverse-gaussian-distribution
+  term:
+    en: inverse Gaussian distribution
+    vi: phân phối Gauss nghịch đảo
+  forms:
+    en: [inverse Gaussian distributions]
+    vi: []
+  home: P6/07-girsanov/07-girs-first-passage
+  prerequisites: [hitting-time, girsanov-theorem]
 # P6 Stochastic Calculus, Chapter 6
 - id: weak-solution-sde
   term:
