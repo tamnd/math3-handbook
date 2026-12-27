@@ -26,7 +26,7 @@ The function `DriftEstimates` of `examples/P6/girsanov` draws $10000$ values of 
 | $10$ | $0.5027$ | $0.1011$ | $0.1$ |
 | $100$ | $0.5009$ | $0.0101$ | $0.01$ |
 
-The three rows rescale the same $10000$ standard normal draws by $1/\sqrt T$, so they show how the error scales with $T$, and they are not three independent checks.
+The three rows rescale the same $10000$ standard normal draws by $1/\sqrt T$, so they are not three independent checks.
 
 Only the length $T$ helps. Watching the same interval more finely adds nothing, since $X_T$ is all the likelihood uses. The variance of the noise behaves in the opposite way. If $X = \theta t + \sigma B$, the laws for two values of $\sigma$ are singular, as for $B$ and $2B$ in Section 7.3. The sums of squared increments along a fine grid give $\sigma^2 T$ without error. So on a finite interval the diffusion coefficient is known exactly from one path, while the drift is known only up to an error of order $T^{-1/2}$.
 
