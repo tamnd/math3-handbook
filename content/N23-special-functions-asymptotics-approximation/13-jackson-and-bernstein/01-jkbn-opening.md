@@ -6,7 +6,7 @@ title: How fast does it go?
 
 N1 proves Weierstrass's theorem with the [[bernstein-polynomial|Bernstein polynomials]]. For $f \in C[0, 1]$ and $n \ge 1$,
 $$ B_n f(x) = \sum_{k=0}^n f \Big( \frac kn \Big) \, b_{n,k}(x) , \qquad b_{n,k}(x) = \binom nk x^k (1 - x)^{n-k} . $$
-Then $B_n f \to f$ uniformly (@thm:weierstrass-approximation). How large must $n$ be for a given error? We test $f(x) = |x - \frac12|$ with even $n$, as in @fig:jkbn-bernstein.
+Then $B_n f \to f$ uniformly (@thm:weierstrass-approximation). How large must $n$ be for a given error? As in N1, we test $f(x) = |x - \frac12|$, here with even $n$ (@fig:jkbn-bernstein).
 
 ::: figure fig:jkbn-bernstein {fig=n23-jkbn-bernstein width=0.72}
 The function $f(x) = |x - \frac12|$ on $[0, 1]$ and its Bernstein polynomials $B_n f$ for $n = 4$ (dotted), $16$ (dashed) and $64$ (solid). All of them touch $f$ at the ends, and the error is largest at $\frac12$. Its values there are $0.1875$, $0.0982$ and $0.0497$.
@@ -49,7 +49,7 @@ because $X \le \frac14$.
 
 *Taylor's formula.* Since $f''(x)$ exists, @thm:taylor-peano gives
 $$ f(y) = f(x) + f'(x) (y - x) + \tfrac12 f''(x) (y - x)^2 + r(y) (y - x)^2 , \qquad r(y) \to 0 \ \text{ for } y \to x . $$
-The function $r$ is small near $x$. Away from $x$ it is bounded because $f$ is. So $|r| \le R$ on $[0, 1]$ for some $R$. We put $y = \frac kn$, multiply by $b_{n,k}(x)$ and add:
+We put $r(x) = 0$. The function $r$ is small near $x$. Away from $x$ it is bounded because $f$ is. So $|r| \le R$ on $[0, 1]$ for some $R$. We put $y = \frac kn$, multiply by $b_{n,k}(x)$ and add:
 $$ n \big( B_n f(x) - f(x) \big) = \frac X2 f''(x) + n \sum_{k=0}^n r \Big( \frac kn \Big) \Big( \frac kn - x \Big)^2 b_{n,k}(x) . $$
 
 *The last sum.* Let $\varepsilon > 0$, and choose $\delta > 0$ with $|r(y)| \le \varepsilon$ for $|y - x| \le \delta$. The terms with $|\frac kn - x| \le \delta$ give at most $\varepsilon n \cdot \frac{\mu_2}{n^2} \le \varepsilon$. In the other terms $(\frac kn - x)^2 \le \delta^{-2} (\frac kn - x)^4$. So they give at most $n R \, \delta^{-2} \, \frac{\mu_4}{n^4} \le \frac{R}{n \delta^2}$, which tends to 0.
@@ -68,7 +68,7 @@ The Bernstein polynomials are one method. We now ask what is possible at all, an
 1. *Direct theorems.* If $f$ has some smoothness, how fast must $E_n(f)$ tend to 0?
 2. *Inverse theorems.* If $E_n(f)$ tends to 0 at some rate, how smooth must $f$ be?
 
-For functions of period $2\pi$ and trigonometric polynomials the two answers fit together exactly. The first direct theorems with a rate are due to Jackson [@jackson1912], and the first inverse theorems to Bernstein. We begin with good measures of smoothness.
+For functions of period $2\pi$ and trigonometric polynomials the two answers fit together exactly. The direct theorems have their name from Jackson [@jackson1912], and the inverse theorems from Bernstein. We begin with good measures of smoothness.
 
 ::: check chk:jkbn-opening
 1. The error of $B_n f$ for $|x - \frac12|$ is $0.0249$ at $n = 256$. About which $n$ gives $0.001$?

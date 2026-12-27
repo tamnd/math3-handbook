@@ -77,7 +77,7 @@ For $\sqrt x$ and fixed $h$, let $D(x) = 2\sqrt x - \sqrt{x + h} - \sqrt{x - h}$
 
 ::: solution exr:jkbn-sine-bounds
 1. From $\sin a = \sin(a - b) \cos b + \cos(a - b) \sin b$ we get $|\sin a| \le |\sin(a - b)| + |\sin b|$. The same holds with $a$ and $b$ exchanged. So $\big| |\sin a| - |\sin b| \big| \le |\sin(a - b)| \le \sin \delta$ for $|a - b| \le \delta \le \frac\pi2$. Equality holds for $a = \delta$ and $b = 0$.
-2. Let $q = \frac{\pi}{10} = 0.314159$. Jackson gives $2 \sin q = 0.618034$, and Favard gives $q = 0.314159$, because $\lVert f' \rVert = 1$. For all $n$ we have $q = \frac{\pi}{2(n+1)} \le \frac\pi2$, so $2 \sin q \ge 2 \cdot \frac{2q}{\pi} > q$. So Favard is always better here. The true value is smaller by a factor between 4 and 5.
+2. Let $q = \frac{\pi}{10} = 0.314159$. Jackson gives $2 \sin q = 0.618034$, and Favard gives $q = 0.314159$, because $\lVert f' \rVert = 1$. For all $n$ we have $q = \frac{\pi}{2(n+1)} \le \frac\pi2$, so $2 \sin q \ge 2 \cdot \frac{2q}{\pi} > q$. So Favard is always better here. The true value is smaller than Favard's bound by a factor between 4 and 5.
 :::
 
 ::: solution exr:jkbn-general-interval

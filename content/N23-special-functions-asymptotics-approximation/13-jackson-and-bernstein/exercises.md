@@ -107,4 +107,4 @@ Prove in Lean that $B_n f(x) \ge 0$ for $x \in [0, 1]$ if $f \ge 0$ on $[0, 1]$.
 
 - A program needs a function to an error of $10^{-6}$. For $|x|$, for $\sqrt{1 - x}$ and for $\frac{1}{1 + 25 x^2}$, which degree would a polynomial need? Would you use a polynomial in each case?
 - The inverse theorems say that the errors $E_n^*(f)$ know how smooth $f$ is. Can one use this to find a hidden corner in measured data? What does noise do?
-- Bernstein's constant is known with 50 digits, and nobody knows a formula. When would you say that a number is known?
+- Bernstein's constant is known with 50 digits, and we found no formula for it. When would you say that a number is known?

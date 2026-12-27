@@ -33,7 +33,7 @@ Let $f$ be continuous on $[a, b]$ or on the circle, and let $\delta, \delta', \l
 Part 4 says that no function that is not constant has a modulus smaller than the size of $\delta$. The second modulus goes further, down to $\delta^2$ for smooth functions. It is 0 for linear functions. In @fig:jkbn-moduli the two moduli have different sizes for one of the three functions.
 
 ::: figure fig:jkbn-moduli {fig=n23-jkbn-moduli width=1}
-The moduli $\omega$ (solid) and $\omega_2$ (dashed) near 0 on logarithmic scales. (a) For $\sqrt{|t|}$ they are $\sqrt\delta$ and $2 \sqrt\delta$. (b) For $|t|$ they are $\delta$ and $2\delta$. (c) For $t \ln |t|$ they are $\delta \ln \frac2\delta$ and $1.763 \, \delta$. In (c) the two lines have different slopes, and $\omega / \delta$ is not bounded.
+The moduli $\omega$ (solid) and $\omega_2$ (dashed) near 0 on logarithmic scales. (a) For $\sqrt{|t|}$ they are $\sqrt\delta$ and $2 \sqrt\delta$. (b) For $|t|$ they are $\delta$ and $2\delta$. (c) For $t \ln |t|$ they are $\delta \ln \frac2\delta$ and $1.763 \, \delta$. In (c) the solid curve and the dashed line are not parallel, and $\omega / \delta$ is not bounded.
 :::
 
 ## Means of Steklov
@@ -67,7 +67,7 @@ So $|f_{hh}(x) - f(x)| \le \frac12 \, \omega_2(f, h)$.
 A continuous function $f$ of period $2\pi$ is in the **Zygmund class** if there is a $C$ with $\omega_2(f, h) \le C h$ for all $h > 0$.
 :::
 
-Each Lipschitz function is in this class, by part 3 of @prop:jkbn-moduli-rules. The converse is false. The next function shows how far the class goes.
+Each Lipschitz function is in this class, by part 3 of @prop:jkbn-moduli-rules. The converse is false. The next function shows how far the class goes. It is the case $ab = 1$ of the sums $\sum a^k \cos b^k t$, and @thm:fwrk-nowhere needs $ab > 1$.
 
 ::: example ex:jkbn-lacunary (A function of the class without a derivative)
 Let $f(t) = \sum_{k=0}^\infty 2^{-k} \cos 2^k t$. The series converges uniformly, so $f$ is continuous.

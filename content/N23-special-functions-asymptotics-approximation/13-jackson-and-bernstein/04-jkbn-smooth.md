@@ -42,7 +42,7 @@ Let $f(x) = |x|^3$. Then $f''(x) = 6|x|$ is absolutely continuous and $f''' = \p
 | $n$ | $4$ | $10$ | $20$ | $32$ |
 | --- | --- | --- | --- | --- |
 | $E_n(f)$ | $8.883 \cdot 10^{-3}$ | $5.852 \cdot 10^{-4}$ | $7.369 \cdot 10^{-5}$ | $1.802 \cdot 10^{-5}$ |
-| bound | $3.876 \cdot 10^{-1}$ | $2.349 \cdot 10^{-2}$ | $2.914 \cdot 10^{-3}$ | $7.105 \cdot 10^{-4}$ |
+| bound | $3.876 \cdot 10^{-1}$ | $2.349 \cdot 10^{-2}$ | $2.914 \cdot 10^{-3}$ | $7.104 \cdot 10^{-4}$ |
 
 Both rows fall like $n^{-3}$. The numbers $n^3 E_n(f)$ are $0.569$, $0.585$, $0.590$ and $0.590$. With $r = 1$ or $r = 2$ the theorem gives only the rates $n^{-1}$ and $n^{-2}$.
 :::

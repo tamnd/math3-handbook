@@ -20,7 +20,7 @@ Here $F_n$ is the Fejér kernel (@prop:fejr-fejer-formula). Then $K(\theta) = \s
 $$ \Big| \frac{1}{2\pi} \int_0^{2\pi} |\sin \theta| \, K(\theta) \, d\theta \Big| = \Big| \frac{1}{2\pi} \int_0^{2\pi} \big( |\sin \theta| - T(\theta) \big) K(\theta) \, d\theta \Big| \le \big\lVert |\sin| - T \big\rVert , $$
 because $\frac{1}{2\pi} \int |K| \le \frac{1}{2\pi} \int F_n = 1$. So the left side is a lower bound for $E_n^*(|\sin \theta|)$.
 
-*The left side.* The Fourier series is
+*The left side.* The Fourier series converges uniformly (@exr:fser-abs-sine). It is
 $$ |\sin \theta| = \frac2\pi - \frac4\pi \sum_{j=1}^\infty \frac{\cos 2j\theta}{4j^2 - 1} . $$ {#eq:jkbn-abs-sine}
 The mean of $\cos m\theta \cdot \cos m\theta$ is $\frac12$ for $m \ge 1$. With $m = 2n + 1 + l$, only odd $l$ give an even $m$. So the left side is
 $$ \frac2\pi \sum_{|l| \le n, \ l \text{ odd}} \Big( 1 - \frac{|l|}{n+1} \Big) \frac{1}{(2n + 1 + l)^2 - 1} . $$
@@ -29,7 +29,7 @@ $$ E_n(|x|) \ge \frac2\pi \cdot \frac n2 \cdot \frac{1}{4n(n+1)} = \frac{1}{4\pi
 For $n = 0$ the error is $\frac12$.
 :::
 
-@thm:jkbn-inverse gives a weaker statement without a computation. If $E_n(|x|)$ were $O(n^{-1-\alpha})$ for some $\alpha > 0$, then $|\cos \theta|$ would have a derivative at $\frac\pi2$ by @cor:jkbn-inverse-smooth, and it has none.
+@cor:jkbn-inverse-smooth gives a weaker statement without a computation. If $E_n(|x|)$ were $O(n^{-1-\alpha})$ for some $\alpha > 0$, then $|\cos \theta|$ would have a derivative at $\frac\pi2$, and it has none.
 
 ## Bernstein's constant
 

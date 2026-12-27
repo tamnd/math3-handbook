@@ -9,18 +9,18 @@ For the interval the picture is different. By part 1 of @cor:jkbn-jackson-interv
 ::: example ex:jkbn-square-root (A root at the end)
 Let $f(x) = \sqrt{1 - x}$. This function is Hölder continuous with the exponent $\frac12$ and with no larger one. So $\omega(f, \delta) = \sqrt\delta$, and part 2 of the corollary gives only $E_n(f) = O(n^{-1/2})$. But
 $$ g(\theta) = \sqrt{1 - \cos \theta} = \sqrt2 \, \Big| \sin \frac\theta2 \Big| $$
-is a Lipschitz function with the constant $\frac{\sqrt2}{2}$. So $E_n(f) \le \frac{\pi \sqrt2}{4(n+1)} < \frac{1.12}{n+1}$. The true numbers are $0.0490587$ for $n = 4$ and $0.0123743$ for $n = 16$. The product $n E_n(f)$ is near $0.2$.
+is a Lipschitz function with the constant $\frac{\sqrt2}{2}$. So $E_n(f) \le \frac{\pi \sqrt2}{4(n+1)} < \frac{1.12}{n+1}$. The true numbers are $0.0490587$ for $n = 4$ and $0.0123743$ for $n = 16$. The product $n E_n(f)$ is near $0.2$. With $\theta = 2\varphi$ one gets $E_n(f) = \sqrt2 \, E_{2n}(|x|)$, so the rate $\frac1n$ is exact by @prop:jkbn-absolute.
 
 If the root is inside the interval, there is no such gain. For $\sqrt{|x|}$ the function $g(\theta) = \sqrt{|\cos \theta|}$ is only Hölder continuous with the exponent $\frac12$. By @thm:jkbn-inverse the rate $n^{-1/2}$ cannot be improved to $n^{-\alpha}$ with $\alpha > \frac12$.
 :::
 
 A theorem of Timan makes this visible at each point. There is a number $C$ such that for each $f \in C[-1, 1]$ and each $n \ge 1$ some $p \in \mathcal{P}_n$ satisfies
 $$ |f(x) - p(x)| \le C \, \omega \Big( f, \, \frac{\sqrt{1 - x^2}}{n} + \frac{1}{n^2} \Big) \qquad (-1 \le x \le 1) . $$
-We state it without a proof; see [@devorelorentz1993, Chapter 8]. The distance is $\frac1n$ in the middle and $\frac{1}{n^2}$ at the ends. These are the two sizes of the inequalities of Bernstein and Markov.
+We state it without a proof; see [@kopotun2011, Section 6.1], which is open, or [@devorelorentz1993, Chapter 8]. The distance is $\frac1n$ in the middle and $\frac{1}{n^2}$ at the ends. These are the two sizes of the inequalities of Bernstein and Markov.
 
 ## Holomorphic functions
 
-If $f$ has more than derivatives, then the rate is more than a power. In this subsection the functions and the polynomials may have complex values, and $E_n(f)$ is the distance to the complex polynomials of degree at most $n$. For real $f$ this is the same number, since the real part of a polynomial is a better approximation on $[-1, 1]$.
+If $f$ has more than derivatives, then the rate is more than a power. In this subsection the functions and the polynomials may have complex values, and $E_n(f)$ is the distance to the complex polynomials of degree at most $n$. For real $f$ this is the same number, since the real part of a polynomial is at least as good an approximation on $[-1, 1]$.
 
 For $\rho > 1$ let $D_\rho$ be the open set inside the ellipse with the foci $\pm 1$ and the half axes $\frac12 (\rho + \frac1\rho)$ and $\frac12 (\rho - \frac1\rho)$. This curve is often called the Bernstein ellipse. The map
 $$ z = \tfrac12 \Big( w + \frac1w \Big) $$ {#eq:jkbn-joukowski}

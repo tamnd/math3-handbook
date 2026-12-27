@@ -11,7 +11,7 @@ The minimum exists by @prop:chba-existence. In this section $\lVert f' \rVert$ i
 How well can we approximate $f$ if $|f'| \le 1$? A wave with slope $\pm 1$ has to go up and down. If it does this $n + 1$ times in one period, a polynomial of degree $n$ cannot follow, as @fig:jkbn-favard shows. The theorem says that this is the worst case.
 
 ::: figure fig:jkbn-favard {fig=n23-jkbn-favard width=0.85}
-The triangle wave with slope $\pm 1$ and period $\frac{2\pi}{3}$ on $[0, 2\pi]$. It takes the values $\pm \frac\pi6$ with alternate signs at the 6 marked points of one period. So 0 is a best approximation in $\mathcal{T}_2$, and $E_2^* = \frac\pi6$.
+The triangle wave with slope $\pm 1$ and period $\frac{2\pi}{3}$ on $[0, 2\pi]$. It takes the values $\pm \frac\pi6$ with alternate signs at the 6 marked points of $[0, 2\pi)$. So 0 is a best approximation in $\mathcal{T}_2$, and $E_2^* = \frac\pi6$.
 :::
 
 ::: theorem thm:jkbn-favard (Favard's inequality) {lean="none: Mathlib has no such inequality; the proof comes with the Lean file of the volume"}
@@ -70,7 +70,7 @@ The convolution of an integrable function with a function of $\mathcal{T}_n$ is 
 $$ \frac1\pi \, \lVert f' - T \rVert \int_0^{2\pi} |B - \tau| = \frac{\pi}{2(n+1)} \, \lVert f' - T \rVert . $$
 Part 1 is the case $T = 0$. In part 2 we take the best $T$ for $f'$.
 
-*Part 3.* The wave has the height $\frac{\pi}{2(n+1)}$, because it rises for $\frac{\pi}{n+1}$ with slope 1 from $-\frac{\pi}{2(n+1)}$. It takes its extreme values with alternate signs at $2n + 2$ points of one period. By @prop:chba-lower-bound its distance from $\mathcal{T}_n$ is at least $\frac{\pi}{2(n+1)}$.
+*Part 3.* The wave has the height $\frac{\pi}{2(n+1)}$, because it rises for $\frac{\pi}{n+1}$ with slope 1 from $-\frac{\pi}{2(n+1)}$. It takes its extreme values with alternate signs at $2n + 2$ points of $[0, 2\pi)$. By @prop:chba-lower-bound its distance from $\mathcal{T}_n$ is at least $\frac{\pi}{2(n+1)}$.
 :::
 
 ::: pitfall pit:jkbn-integrate (Do not integrate the best polynomial)
@@ -78,7 +78,7 @@ It is tempting to prove @eq:jkbn-favard-step like this: take the best $T$ for $f
 :::
 
 ::: example ex:jkbn-abs-periodic (The function $|t|$)
-Let $f(t) = |t|$ on $[-\pi, \pi]$, with period $2\pi$. Here $\lVert f' \rVert = 1$. We computed the best errors with the exchange method of @alg:chba-exchange on the circle.
+Let $f(t) = |t|$ on $[-\pi, \pi]$, with period $2\pi$. Here $\lVert f' \rVert = 1$. We computed the best errors with the exchange method of @alg:chba-exchange, used in the same way on the circle.
 
 | $n$ | $1$ | $3$ | $5$ | $10$ |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ Let $h = \frac{\pi}{2(n+1)}$. By @lem:jkbn-steklov and @thm:jkbn-favard,
 $$ E_n^*(f) \le \lVert f - f_h \rVert + E_n^*(f_h) \le \omega \Big( f, \frac h2 \Big) + h \cdot \frac{\omega(f, h)}{h} \le 2 \, \omega(f, h) . $$
 :::
 
-This is **Jackson's theorem**. With another method of approximation Jackson had a larger constant [@jackson1912]. The Bernstein polynomials give $\omega(f, n^{-1/2})$, and the best polynomials give $\omega(f, \frac1n)$ up to a constant.
+This is **Jackson's theorem**. Jackson used another method of approximation [@jackson1912]. The Bernstein polynomials give $\omega(f, n^{-1/2})$, and the best polynomials give $\omega(f, \frac1n)$ up to a constant.
 
 On an interval we use $x = \cos \theta$, as for the [[chebyshev-polynomial|Chebyshev polynomials]]. Let $E_n(f)$ be the distance from $f$ to $\mathcal{P}_n$ on $[-1, 1]$ as in Chapter 12.
 
