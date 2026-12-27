@@ -8,7 +8,7 @@ title: Summary
 - Let $A$ act on $G$ by a coprime action, with $A$ or $G$ solvable. Then $A$ fixes a point in each compatible transitive $G$-set, and there are $A$-invariant Sylow subgroups. Fixed points lift from quotients, and $G = [G, A]\,C_G(A)$ (@lem:schz-glauberman, @thm:schz-coprime-action, @cor:schz-abelian-split).
 - In a solvable group Hall $\pi$-subgroups exist for each $\pi$. They are conjugate, and each $\pi$-subgroup lies in one (@thm:schz-hall).
 - A group with a $p$-complement for each prime $p$ is solvable (@lem:schz-three-subgroups, @thm:schz-converse).
-- A solvable group has Sylow subgroups that permute in pairs, and two such systems are conjugate. It also has one class of nilpotent subgroups that are their own normalizers (@thm:schz-sylow-system, @thm:schz-carter).
+- A solvable group has a system of Sylow subgroups $P_i$ with $P_iP_j = P_jP_i$ for all $i$ and $j$, and two such systems are conjugate. It also has one class of nilpotent subgroups that are their own normalizers (@thm:schz-sylow-system, @thm:schz-carter).
 - A group is supersolvable if and only if its chief factors have prime order, and if and only if its maximal subgroups have prime index (@prop:schz-chief-prime, @thm:schz-huppert).
 - The complements of an elementary abelian normal subgroup are the solutions of a linear system over $\mathbb{F}_p$. Solving one system for each chief factor gives a Hall subgroup (@prop:schz-linear, @alg:schz-hall).
 

@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:schz-systems
-1. The 2-complements are the four Sylow 3-subgroups, and the 3-complements are the three Sylow 2-subgroups. So there are $4 \cdot 3 = 12$ systems. Any two such subgroups permute, because $|P_2P_3| = 24$.
+1. The 2-complements are the four Sylow 3-subgroups, and the 3-complements are the three Sylow 2-subgroups. So there are $4 \cdot 3 = 12$ systems. For any two such subgroups $P_2P_3 = P_3P_2$, because $|P_2P_3| = 24$.
 2. They are the 15 Sylow 2-subgroups. For $P = \langle t \rangle \times \langle s \rangle$ the normalizer is the product of the normalizers of $\langle t \rangle$ in $S_3$ and of $\langle s \rangle$ in $D_5$, so it is $P$. By @thm:schz-carter there are no others.
 3. Let $g \in N_G(H)$. Then $C$ and $gCg^{-1}$ lie in $H$, and both are Carter subgroups of $H$. So there is $h \in H$ with $gCg^{-1} = hCh^{-1}$. Hence $h^{-1}g \in N_G(C) = C \le H$, and $g \in H$.
 :::
@@ -108,7 +108,7 @@ The subgroup $N$ of the solvable group $G$ is solvable, so its derived subgroup 
 ::: solution exr:schz-sylow-tower
 We use induction on $k$. By Step 1 of the proof the Sylow $p_1$-subgroup $T_1$ is normal in $G$. The maximal subgroups of $G/T_1$ have the form $M/T_1$ with a maximal subgroup $M$ of $G$, so they have prime index. The primes that divide $|G/T_1|$ are $p_2, \dots, p_k$. So by induction $G/T_1$ has such a series, and its preimages in $G$ continue the series $1 < T_1$.
 
-Let $G$ be supersolvable. By @thm:schz-huppert its maximal subgroups have prime index. If $|G|$ is odd, all elements have odd order. Otherwise $p_k = 2$, and $T_{k-1}$ has odd order and a 2-group as quotient. An element of odd order has a trivial image in this quotient, so it lies in $T_{k-1}$. So $T_{k-1}$ is the set of the elements of odd order.
+Let $G$ be supersolvable. By @thm:schz-huppert its maximal subgroups have prime index. If $|G|$ is odd, all elements have odd order. Otherwise $p_k = 2$, and $T_{k-1}$ has odd order, and $G/T_{k-1}$ is a 2-group. An element of odd order has a trivial image in this quotient, so it lies in $T_{k-1}$. So $T_{k-1}$ is the set of the elements of odd order.
 
 For the last question let a generator $g$ of $\mathbb{Z}/3$ act on $V = (\mathbb{Z}/5)^2$ by the matrix $\begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}$, which satisfies $g^2 + g + 1 = 0$ and $g^3 = 1$. The polynomial $X^2 + X + 1$ has no root in $\mathbb{F}_5$: its values at 0, 1, 2, 3, 4 are 1, 3, 2, 3, 1. So there is no invariant line, and $V$ is a minimal normal subgroup of $V \rtimes \mathbb{Z}/3$. The group has order 75 and the series $1 < V < G$. But it has a chief factor of order 25, so it is not supersolvable.
 :::
@@ -160,7 +160,7 @@ A subgroup of order 15 contains the normal subgroup $P$, by @lem:schz-hall-quoti
 :::
 
 ::: solution exr:schz-permuting
-Let $I$ be a set of indices. We show by induction on $|I|$ that the product $P_I$ of the $P_i$ with $i \in I$ is a subgroup whose order is the product of the $|P_i|$. For $|I| = 1$ this is clear. Let $I = J \cup \{j\}$. The subgroup $P_j$ permutes with each factor of $P_J$, so $P_JP_j = P_jP_J$. Hence $P_JP_j$ is a subgroup. By @lem:schz-coprime-index its order is $|P_J|\,|P_j|$. Now take for $I$ all indices but $i$. Then $P_I$ has the order $|G|/|P_i|$. So $G$ has a complement for each prime, and it is solvable by @thm:schz-converse.
+Let $I$ be a set of indices. We show by induction on $|I|$ that the product $P_I$ of the $P_i$ with $i \in I$ is a subgroup whose order is the product of the $|P_i|$. For $|I| = 1$ this is clear. Let $I = J \cup \{j\}$. Each factor $P_i$ of $P_J$ has $P_iP_j = P_jP_i$, so $P_JP_j = P_jP_J$. Hence $P_JP_j$ is a subgroup. By @lem:schz-coprime-index its order is $|P_J|\,|P_j|$. Now take for $I$ all indices but $i$. Then $P_I$ has the order $|G|/|P_i|$. So $G$ has a complement for each prime, and it is solvable by @thm:schz-converse.
 
 In $A_5$ two such subgroups have a product of order 12, 15 or 20. The orders 15 and 20 do not occur. For the primes 2 and 3 the subgroup $A_4$ is the product of $V_4$ with any of its subgroups of order 3. So the only pair is 2 and 3.
 :::
