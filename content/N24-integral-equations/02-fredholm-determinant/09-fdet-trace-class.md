@@ -31,7 +31,7 @@ N7 calls a compact operator with $\sum_n s_n(T) < \infty$ a [[trace-class-operat
 ::: definition def:fdet-trace-class-determinant (Determinant of the identity plus a trace class operator)
 Let $T = AB$ be a product of two Hilbert-Schmidt operators. The number
 $$ \det(I + T) = \det\nolimits_2(I + T) \, e^{\operatorname{tr} T} $$
-is the **determinant of the identity plus a trace class operator**. Here $\det_2(I + T)$ is the regularized determinant $\det_2(I - A')$ for the operator $A' = -T$.
+is the determinant of the identity plus a trace class operator, in short the **determinant for trace class operators**. Here $\det_2(I + T)$ is the regularized determinant $\det_2(I - A')$ for the operator $A' = -T$.
 :::
 
 This is the usual determinant if $T$ has finite rank, by the definition of $\det_2$. The two factors on the right depend only on $T$. So the value does not depend on the product $AB$ with which we write $T$.

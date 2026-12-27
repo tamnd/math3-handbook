@@ -14773,7 +14773,7 @@
     en: determinant of the identity plus a trace class operator
     vi: định thức của toán tử đồng nhất cộng một toán tử lớp vết
   forms:
-    en: [determinant of the identity plus the trace class operator]
+    en: [determinant for trace class operators, determinant of the identity plus the trace class operator]
     vi: []
   home: N24/02-fredholm-determinant/09-fdet-trace-class
   prerequisites: [regularized-determinant, trace-class-operator]
