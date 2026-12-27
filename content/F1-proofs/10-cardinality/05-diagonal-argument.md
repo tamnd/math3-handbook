@@ -63,7 +63,7 @@ In the language of sets, the diagonal argument reads: for a list $S_0, S_1, S_2,
 
 ## The real numbers
 
-Each sequence $x \in \{0, 1\}^{\mathbb{N}}$ gives the real number $0.x_0 x_1 x_2 \dots$ in decimal notation, a number in $[0, 1)$ whose digits are all 0 or 1. Two different sequences give different numbers. The only numbers with two decimal expansions have one expansion that ends in a row of 9s, such as $0.0999\dots = 0.1$, and these sequences have no 9s. N1, Chapter 1 proves these facts about decimals. So the function from $\{0, 1\}^{\mathbb{N}}$ to $[0, 1)$ is injective.
+Each sequence $x \in \{0, 1\}^{\mathbb{N}}$ gives the real number $0.x_0 x_1 x_2 \dots$ in decimal notation, a number in $[0, 1)$ whose digits are all 0 or 1. Two different sequences give different numbers. The only numbers with two decimal expansions have one expansion that ends in a row of 9s, such as $0.0999\dots = 0.1$, and these sequences have no 9s. N1, Chapter 1 shows that each list of digits is the decimal expansion of a real number. We use the fact about two expansions without proof. So the function from $\{0, 1\}^{\mathbb{N}}$ to $[0, 1)$ is injective.
 
 ::: example ex:card-reals-uncountable (The real numbers are uncountable)
 If $[0, 1)$ were countable, there would be an injection $g \colon [0, 1) \to \mathbb{N}$. Composed with the injection above, it would give an injection from $\{0, 1\}^{\mathbb{N}}$ to $\mathbb{N}$, so $\{0, 1\}^{\mathbb{N}}$ would be countable, which is false. So $[0, 1)$ is uncountable, and so is $\mathbb{R}$, which contains it. N1, Chapter 1 gives a second proof, by nested intervals.

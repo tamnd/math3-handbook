@@ -1,7 +1,7 @@
 ---
 title: Quy nạp siêu hạn
 source: content/F3-set-theory/04-transfinite-recursion/01-tfr-induction.md
-source_hash: "e8656d7e"
+source_hash: "0c8f870b"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,7 @@ Trong thực hành, bước cho $\alpha$ tách thành ba trường hợp, vì m�
 
 ::: proposition prop:tfr-induction-three (Quy nạp với ba trường hợp)
 Cho $\varphi(x)$ là một công thức. Giả sử
+
 1. $\varphi(0)$ đúng;
 2. với mỗi số thứ tự $\alpha$, $\varphi(\alpha)$ kéo theo $\varphi(\alpha + 1)$;
 3. với mỗi số thứ tự giới hạn $\lambda$, nếu $\varphi(\beta)$ đúng với mọi $\beta < \lambda$, thì $\varphi(\lambda)$ đúng.

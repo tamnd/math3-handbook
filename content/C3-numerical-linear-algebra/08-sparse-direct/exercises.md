@@ -119,6 +119,9 @@ Use the package `examples/C3/sparse` or your own program.
 In Lean with Mathlib, define the 5-point matrix of the $3 \times 3$ grid as `gridA : Matrix (Fin 9) (Fin 9) ℤ`, with the points numbered row by row from 0. Prove that it has exactly 33 nonzero entries and that it is symmetric.
 :::
 
+::: lean exr:spm-lean-count
+:::
+
 ## Talk about it
 
 - A colleague stores a matrix of order $10^{6}$ with 5 nonzeros per row as a dense array "to keep the code simple". What would you say?

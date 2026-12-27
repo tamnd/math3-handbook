@@ -91,6 +91,9 @@ theorem svdc_gram :
 ```
 :::
 
+::: lean exr:svdc-lean
+:::
+
 ## Talk about it
 
 - The numerical rank depends on a tolerance. Who should choose it: the program, the user, or the source of the data?

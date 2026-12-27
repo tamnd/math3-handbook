@@ -1,7 +1,7 @@
 ---
 title: "Các định lý bất toàn của Gödel"
 source: content/F5-computability/09-incompleteness-theorems/index.md
-source_hash: "1d32c2ad"
+source_hash: "26e115e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ F2 đã chứng minh các định lý bất toàn bằng bổ đề đường ch
 Hai con đường dẫn tới tính bất toàn. F2 đi qua hàm $\beta$, tính biểu diễn được và bổ đề đường chéo để tới một câu nói “Tôi không chứng minh được”. Chương này đi qua định nghĩa $\Sigma_1$ của các tập c.e. và tính $\Sigma_1$-đầy đủ để tới các tập không tách được của Chương 8. Cả hai đều kết thúc ở dạng Rosser của định lý thứ nhất.
 :::
 
-Cũng các công cụ đó chứng minh định lý biểu diễn đã phát biểu trong F2, và chúng cho thấy số học, các số nguyên và các số hữu tỉ có lý thuyết không quyết định được. Chúng còn cho định lý Löb về tính khả chứng và định lý Tennenbaum nói rằng không mô hình không chuẩn nào của $\mathsf{PA}$ tính được.
+Cũng các công cụ đó chứng minh định lý biểu diễn đã phát biểu trong F2, và chúng cho thấy số học và các số nguyên có lý thuyết không quyết định được. Với một định lý của Julia Robinson, mà ta phát biểu không chứng minh, điều tương tự đúng với các số hữu tỉ. Các công cụ đó còn cho định lý Löb về tính khả chứng và định lý Tennenbaum nói rằng không mô hình không chuẩn nào của $\mathsf{PA}$ tính được.
 
 Gói Go `examples/F5/arith` biến một chương trình thanh ghi thành công thức $\Sigma_1$ của đồ thị của nó, dựng và kiểm tra một nhân chứng từ một lần chạy, tìm nhân chứng cho các câu $\Sigma_1$ nhỏ và chạy cuộc đua của Rosser.
 

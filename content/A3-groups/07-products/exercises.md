@@ -64,6 +64,7 @@ Use the package `products` to build $G = \mathbb{Z}/3 \rtimes \mathbb{Z}/4$, wit
 ::: exercise exr:sdp-wreath-action {level=2}
 Let $G$ act on a set $X$, and let $H \leq S_n$. For $(g, \sigma) \in G \wr H$ and a point $x$ in copy $i$ of $X$, put
 $$ (g, \sigma) \cdot (i, x) = (\sigma(i), \ g_{\sigma(i)} \cdot x) . $$
+
 1. Show that this is an action of $G \wr H$ on the set $\{1, \dots, n\} \times X$.
 2. Show that the action is faithful when the action of $G$ on $X$ is faithful.
 3. Conclude that $\mathbb{Z}/2 \wr S_n$ embeds in $S_{2n}$, and compare with the test `TestHyperoctahedral`.

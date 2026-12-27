@@ -1,7 +1,7 @@
 ---
 title: Đồ thị của một ma trận
 source: content/C3-numerical-linear-algebra/08-sparse-direct/03-spm-graph.md
-source_hash: "01774129"
+source_hash: "8b32bded"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Từ đây trở đi $A$ là ma trận đối xứng xác định dương cấp 
 
 ::: definition def:spm-matrix-graph (Đồ thị của ma trận)
 Cho $A$ là một ma trận $n \times n$ có mẫu thưa đối xứng. **Đồ thị của ma trận** $A$ là đồ thị $G(A)$ có các đỉnh $1, \dots, n$ và một cạnh $\{i, j\}$ cho mỗi cặp $i \ne j$ với $a_{ij} \ne 0$.
+:::
+
+::: lean def:spm-matrix-graph
 :::
 
 Ma trận kề của $G(A)$ (@def:adjacency-matrix) có số 1 ở chỗ $A$ có một phần tử khác không ngoài đường chéo. Một phép sắp lại thứ tự cho các đỉnh những số mới và giữ nguyên đồ thị. Vậy một thứ tự của các ẩn là một cách đánh số các đỉnh. Đồ thị của ma trận 5 điểm chính là lưới, và ma trận đó là ma trận Laplace của đồ thị (@def:graph-laplacian) cộng với một ma trận đường chéo không âm. @fig:spm-graph cho thấy một ví dụ nhỏ hơn.

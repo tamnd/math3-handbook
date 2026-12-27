@@ -38,7 +38,7 @@ The commitment also binds the polynomial itself. Suppose that $C$ is opened as $
 
 The secret $s$ must be destroyed. Whoever knows it can open $C = f(s)P$ at $z \ne s$ to any value $y'$, with the proof $\pi' = \frac{f(s) - y'}{s - z} P$. The commitment does not hide $f$ either: it is a fixed function of $f$, so a guess of $f$ can be tested. The paper [@kate2010] adds a second generator, as in Pedersen's commitment, and the commitment then hides $f$ perfectly.
 
-::: example ex:zkpf-kzg (A commitment on the curve of order 17)
+::: example ex:zkpf-kzg (A commitment in the group of order 17)
 Take $n = 17$, $P = (568, 136)$, $d = 2$ and the secret $s = 6$. The list is $(P, 6P, 36P) = ((568, 136), (824, 862), (48, 155))$, since $36 \equiv 2 \pmod{17}$. Commit to $f = X^2 + 3X + 2$: $C = 2P + 3 \cdot (6P) + (36P) = f(6)P = 56P = 5P = (969, 555)$.
 
 Open at $z = 4$. Then $y = f(4) = 30 \equiv 13$, and $f - 13 = X^2 + 3X - 11 = (X - 4)(X + 7)$ modulo 17. So $q = X + 7$ and $\pi = q(6)P = 13P = (493, 398)$. In the check, $C - yP = (5 - 13)P = 9P$ and $sP - zP = 2P = (48, 155)$. The left side is $\hat{e}(P, P)^{9}$, and the right side is $\hat{e}(P, P)^{13 \cdot 2} = \hat{e}(P, P)^{9}$, as $26 \equiv 9 \pmod{17}$. A program computed the points by the group law of the curve, and checked $11P = (824, 157)$ of Chapter 7 on the way.

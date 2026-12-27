@@ -1,7 +1,7 @@
 ---
 title: Vành tự đồng cấu
 source: content/T4-elliptic-curves/09-isogenies/05-isog-endomorphisms.md
-source_hash: "cc4d268f"
+source_hash: "7c75674d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,11 +27,11 @@ Cho $E$ là một đường cong eliptic trên $K$, và $\alpha \in \operatornam
 Ở đây một *order* là một vành con đồng thời là một $\mathbb{Z}$-môđun tự do có hạng bằng số chiều của đại số; một order trong một trường bậc hai ảo chính là một vành bậc hai ảo. Một đại số quaternion xác định trên $\mathbb{Q}$ có một cơ sở $1, \beta, \gamma, \beta\gamma$ với $\beta^2 = a$, $\gamma^2 = b$ và $\gamma\beta = -\beta\gamma$, trong đó $a$ và $b$ là các số hữu tỉ âm. Ta chứng minh phần 1 và trường hợp $K \subseteq \mathbb{C}$ của phần 3, và trích dẫn phần còn lại.
 
 ::: proof
-1. Đặt $d = \deg \alpha$. Theo @thm:isog-dual, $\widehat{1 - \alpha}(1 - \alpha) = (1 - \hat{\alpha})(1 - \alpha) = 1 - (\alpha + \hat{\alpha}) + d$. Vậy $\alpha + \hat{\alpha} = 1 + d - \deg(1 - \alpha)$ là một số nguyên $t$, và $\alpha^2 - t\alpha + d = \alpha^2 - (\alpha + \hat{\alpha})\alpha + \hat{\alpha}\alpha = 0$. Theo định nghĩa của $B$ trong @prop:isog-deg-quadratic, $B(1, -\alpha) = \deg(1 - \alpha) - 1 - d = -t$, nên $B(1, \alpha) = t$ theo tính song tuyến tính. Do đó
+*Phần 1.* Đặt $d = \deg \alpha$. Theo @thm:isog-dual, $\widehat{1 - \alpha}(1 - \alpha) = (1 - \hat{\alpha})(1 - \alpha) = 1 - (\alpha + \hat{\alpha}) + d$. Vậy $\alpha + \hat{\alpha} = 1 + d - \deg(1 - \alpha)$ là một số nguyên $t$, và $\alpha^2 - t\alpha + d = \alpha^2 - (\alpha + \hat{\alpha})\alpha + \hat{\alpha}\alpha = 0$. Theo định nghĩa của $B$ trong @prop:isog-deg-quadratic, $B(1, -\alpha) = \deg(1 - \alpha) - 1 - d = -t$, nên $B(1, \alpha) = t$ theo tính song tuyến tính. Do đó
 $$ \deg(m - n\alpha) = m^2 - tmn + dn^2 \geq 0 $$
 với mọi số nguyên $m, n$, và $t^2 \leq 4d$ theo cùng mệnh đề đó. Nếu $t^2 = 4d$ thì $\deg(t - 2\alpha) = t^2 - 2t^2 + 4d = 0$, nên $2\alpha = [t]$. Nếu $t$ lẻ thì $[t]$ sẽ là một song ánh trên $E[2]$, trong khi $2\alpha$ triệt tiêu $E[2]$. Vậy $t$ chẵn, và $2(\alpha - t/2) = 0$ cho $\alpha = t/2 \in \mathbb{Z}$. Như vậy với $\alpha \notin \mathbb{Z}$ ta có $t^2 < 4d$. Khi đó dạng toàn phương này xác định dương, và $m - n\alpha \neq 0$ trừ khi $m = n = 0$. Mọi phần tử của $\mathbb{Z}[T]/(T^2 - tT + d)$ đều có dạng $m - nT$, nên $\mathbb{Z}[\alpha]$ đẳng cấu với vành đó, vành này nhúng được vào $\mathbb{Q}(\sqrt{t^2 - 4d})$.
 
-3. Với $K \subseteq \mathbb{C}$, mọi đẳng giống giữa các đường cong trên $\mathbb{C}$ đều đến từ một ánh xạ chỉnh hình giữa các xuyến của chúng [@silverman2009, Theorem VI.4.1]. Khi đó theo @thm:ctor-maps, $\operatorname{End}(E)$ là vành các $c \in \mathbb{C}$ với $c\Lambda \subseteq \Lambda$, và vành này giao hoán.
+*Phần 3.* Với $K \subseteq \mathbb{C}$, mọi đẳng giống giữa các đường cong trên $\mathbb{C}$ đều đến từ một ánh xạ chỉnh hình giữa các xuyến của chúng [@silverman2009, Theorem VI.4.1]. Khi đó theo @thm:ctor-maps, $\operatorname{End}(E)$ là vành các $c \in \mathbb{C}$ với $c\Lambda \subseteq \Lambda$, và vành này giao hoán.
 
 Các khẳng định còn lại có trong [@silverman2009, Section III.9]. Đó là cận 4 cho hạng, danh sách ba loại vành, và trường hợp một trường tổng quát có đặc số 0. Mối liên hệ với các đường cong siêu kỳ dị là [@silverman2009, Theorem V.3.1], và Deuring đã tìm ra nó [@deuring1941].
 :::

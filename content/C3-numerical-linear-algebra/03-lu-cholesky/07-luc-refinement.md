@@ -39,6 +39,9 @@ The first term tends to 0 and the sum tends to $\beta/(1 - c)$. Since $1 - c = (
 $$ \frac{\beta}{1 - c} = \Bigl( \frac{\varphi}{1 - \eta} + \psi \Bigr) \frac{1 - \eta}{1 - 2 \eta} = \frac{\varphi + (1 - \eta) \psi}{1 - 2 \eta} . $$
 :::
 
+::: lean thm:luc-mixed-refinement
+:::
+
 Now insert the sizes for @alg:luc-mixed-refinement, in the $\infty$-norm.
 
 - **The solve.** The rounding of $A$ to single precision changes each entry by a relative amount of at most $u_f$. By @thm:dls-wilkinson in the precision $u_f$, the solve with the computed factors is exact for a matrix $A + E_k$ with $\lvert E_k \rvert \le u_f \lvert A \rvert + \gamma_{3n}^{f} P^{\mathsf T} \lvert \hat{L} \rvert \lvert \hat{U} \rvert$, where $\gamma^{f}$ is $\gamma$ of @sec:bks-model with $u_f$ in place of $u$. The rounding of $r_k$ to single precision is a relative change of at most $u_f$ in each entry, and it can be moved into $E_k$ in the same way. So $\eta \le c_n u_f \kappa_\infty(A)$, where $c_n$ grows with $n$ and with the growth factor $\rho_n$.

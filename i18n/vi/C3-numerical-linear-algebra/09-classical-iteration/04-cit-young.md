@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết SOR của Young
 source: content/C3-numerical-linear-algebra/09-classical-iteration/04-cit-young.md
-source_hash: "cee9dc8f"
+source_hash: "0f6a5796"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ C1 đã cho tham số SOR tốt nhất với bài toán mẫu (@prop:itm-optimal
 Một ma trận vuông $A$ có **tính chất A** nếu tập các chỉ số của nó tách thành hai tập $S_1$ và $S_2$ sao cho $a_{ij} \ne 0$ với $i \ne j$ kéo theo $i$ và $j$ nằm trong hai tập khác nhau.
 :::
 
+::: lean def:cit-property-a
+:::
+
 Vậy $A$ có tính chất A khi đồ thị của $A$ là đồ thị hai phía (@def:bipartite-graph). Với lưới, tô điểm $(i, j)$ màu đỏ khi $i + j$ chẵn và màu đen khi $i + j$ lẻ, như trên bàn cờ. Mỗi điểm kề của một điểm đỏ là điểm đen, nên ma trận 5 điểm có tính chất A. **Thứ tự đỏ đen** đánh số tất cả các điểm đỏ trước rồi đến tất cả các điểm đen.
 
 ::: definition def:cit-consistently-ordered (Thứ tự nhất quán)
 Cho $A = D - L - U$ với $D$ khả nghịch. Với mọi số phức $\alpha \ne 0$, đặt
 $$ J(\alpha) = \alpha D^{-1} L + \alpha^{-1} D^{-1} U . $$
 Ma trận $A$ được **sắp thứ tự nhất quán** nếu các trị riêng của $J(\alpha)$, kể cả bội, không phụ thuộc vào $\alpha$.
+:::
+
+::: lean def:cit-consistently-ordered
 :::
 
 Ở đây $J(1) = G_J$. Với $\alpha = -1$ ta được $J(-1) = -G_J$, nên các trị riêng của $G_J$ đi theo cặp $\pm \mu$ với một ma trận sắp thứ tự nhất quán. Đó là tính đối xứng của @fig:cit-jacobi-spectrum. Khác với tính chất A, thứ tự nhất quán phụ thuộc vào thứ tự của các ẩn.
@@ -34,6 +40,9 @@ với $D_1$ và $D_2$ là các ma trận đường chéo, và $A$ được sắp
 Một phần tử $a_{ij} \ne 0$ với $i \ne j$ nối $S_1$ với $S_2$, nên hai khối đường chéo là các ma trận đường chéo. Khi đó $D^{-1} L$ là khối $D_2^{-1} E$ dưới đường chéo và $D^{-1} U$ là khối $D_1^{-1} C$ trên đường chéo. Với $P = \operatorname{diag}(I, \alpha I)$,
 $$ P \, G_J \, P^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2^{-1} E & 0 \end{pmatrix} = J(\alpha) , $$
 nên $J(\alpha)$ đồng dạng với $G_J$.
+:::
+
+::: lean prop:cit-red-black
 :::
 
 @fig:cit-red-black cho thấy thứ tự đỏ đen của lưới $7 \times 7$.

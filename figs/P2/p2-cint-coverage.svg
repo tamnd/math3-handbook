@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.07pt" height="165.21pt" viewBox="0 0 374.07 165.21">
 <!-- figure p2-cint-coverage from figs/P2/p2-cint-coverage.py, function coverage_fig; fig:cint-coverage -->
-<metadata id="m3-figure">{"name": "p2-cint-coverage", "source": "figs/P2/p2-cint-coverage.py", "function": "coverage_fig", "labels": ["fig:cint-coverage"], "sha256": "fbf43974bc2e346a657823a8ee6294d0e2258f8e411e4c16197c60bd1bb72d72", "alt": "Three jagged curves of coverage against p from 0 to 1, with a dashed line at 0.95. The Wald curve drops far below 0.95 near both ends, down to about 0.26. The Wilson curve stays close to 0.95. The Clopper-Pearson curve stays above 0.95 everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "p2-cint-coverage", "source": "figs/P2/p2-cint-coverage.py", "function": "coverage_fig", "labels": ["fig:cint-coverage"], "sha256": "f41329e6c5cf98d68007600c756ac4f48e7fff4b1bbcb1a211784699efa51853", "alt": "Three jagged curves of coverage against p from 0 to 1, with a dashed line at 0.95. The Wald curve drops far below 0.95 near both ends, under 0.7, where the picture ends. The Wilson curve stays close to 0.95. The Clopper-Pearson curve stays above 0.95 everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

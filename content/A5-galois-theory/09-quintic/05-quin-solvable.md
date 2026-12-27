@@ -69,6 +69,7 @@ Galois gave a test for prime degree that uses no group names [@galois1846]. We p
 
 ::: theorem thm:quin-galois-prime (The criterion of Galois for degree 5) {lean="none: the statement needs Galois's criterion in both directions, and Mathlib proves only one"}
 Let $f \in \mathbb{Q}[x]$ be irreducible of degree 5, with splitting field $L$. The following are equivalent.
+
 1. $f$ is solvable by radicals over $\mathbb{Q}$.
 2. $L = \mathbb{Q}(\alpha, \beta)$ for any two distinct roots $\alpha$ and $\beta$ of $f$.
 3. $L = \mathbb{Q}(\alpha, \beta)$ for some two distinct roots $\alpha$ and $\beta$ of $f$.

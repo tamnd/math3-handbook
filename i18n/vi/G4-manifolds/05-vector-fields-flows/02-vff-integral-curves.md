@@ -1,7 +1,7 @@
 ---
 title: Đường cong tích phân
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "d26d2b23"
+source_hash: "dc8a6870"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,12 +35,15 @@ nằm trên $S^2$ và có vận tốc $(-r\sin(\alpha + t), r\cos(\alpha + t), 0
 
 Các định lý của N3 cho các nghiệm của @eq:vff-ode. Chúng cần một điều kiện Lipschitz trên toàn $\mathbb{R}^n$, nên trước hết ta cắt trường.
 
-::: lemma lem:vff-cutoff (Cắt một trường) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: lemma lem:vff-cutoff (Cắt một trường)
 Cho $F \colon W \to \mathbb{R}^n$ trơn trên một tập mở $W \subseteq \mathbb{R}^n$, và cho $\bar{B}$ là một quả cầu đóng trong $W$. Có một ánh xạ trơn $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ bằng $F$ trên $\bar{B}$, triệt tiêu bên ngoài một tập con compact của $W$, và là [[lipschitz-map|ánh xạ Lipschitz]] trên $\mathbb{R}^n$.
 :::
 
 ::: proof
 Lấy một quả cầu đóng lớn hơn $\bar{B}'$ trong $W$ có cùng tâm, và một hàm trơn $\beta$ bằng $1$ trên $\bar{B}$ và bằng $0$ bên ngoài $\bar{B}'$, như trong chứng minh của @lem:tgt-bump. Đặt $\tilde{F} = \beta F$ trên $W$ và $\tilde{F} = 0$ bên ngoài $W$. Đạo hàm của nó liên tục và triệt tiêu bên ngoài $\bar{B}'$, nên nó bị chặn bởi một số $L$ nào đó. Theo bất đẳng thức giá trị trung bình của N2, $|\tilde{F}(\mathbf{x}) - \tilde{F}(\mathbf{y})| \le L |\mathbf{x} - \mathbf{y}|$.
+:::
+
+::: lean lem:vff-cutoff
 :::
 
 ::: theorem thm:vff-integral-curves (Đường cong tích phân)

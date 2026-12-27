@@ -18,6 +18,7 @@ Two points of $Y$ with different images have disjoint neighbourhoods, since $X$ 
 
 ::: theorem thm:unfm-quotients (Riemann surfaces as quotients) {lean="none: the proof uses the uniformization theorem and the lifted structure on a covering, which Mathlib does not have"}
 Let $X$ be a Riemann surface.
+
 1. There is a holomorphic covering map $\pi \colon M \to X$, where $M$ is one of $\mathbb{P}^1$, $\mathbb{C}$ and $\mathbb{D}$. The model $M$ is determined by $X$.
 2. Let $\Gamma$ be the group of the automorphisms $g$ of $M$ with $\pi \circ g = \pi$. It acts by a covering space action, so no $g \neq 1$ in $\Gamma$ has a fixed point. The map $\pi$ gives a homeomorphism $M/\Gamma \to X$, and $\Gamma \cong \pi_1(X)$.
 3. Let $\pi' \colon M' \to X'$ and $\Gamma'$ belong to a second Riemann surface $X'$. Then $X$ and $X'$ are biholomorphic if and only if $M = M'$ and $\Gamma' = g \Gamma g^{-1}$ for some $g \in \operatorname{Aut}(M)$.
@@ -40,6 +41,7 @@ A **hyperbolic Riemann surface** is a Riemann surface whose simply connected cov
 
 ::: proposition prop:unfm-list (The list of Riemann surfaces) {lean="none: the proof uses that each Riemann surface is a quotient of its universal cover, which rests on the uniformization theorem that Mathlib does not have"}
 Let $X$ be a Riemann surface.
+
 1. If $X$ is not hyperbolic, then it is biholomorphic to $\mathbb{P}^1$, to $\mathbb{C}$, to $\mathbb{C} \setminus \{ 0 \}$ or to a torus $\mathbb{C}/\Lambda$.
 2. If $X$ is hyperbolic and $\pi_1(X)$ is abelian, then $\pi_1(X)$ is trivial or infinite cyclic.
 3. If $X$ is compact of genus $g$, then $X \cong \mathbb{P}^1$ for $g = 0$, $X$ is a torus $\mathbb{C}/\Lambda$ for $g = 1$, and $X$ is hyperbolic for $g \geq 2$.

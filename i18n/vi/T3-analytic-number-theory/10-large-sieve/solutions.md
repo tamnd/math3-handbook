@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/10-large-sieve/solutions.md
-source_hash: "25b0a7ad"
+source_hash: "02a46514"
 translator: agent
 reviewed_by: ""
 ---
@@ -182,6 +182,7 @@ Thứ nhất, $d_k(n)^2 \le d_{k^2}(n)$. Cho $n = x_1 \cdots x_k = y_1 \cdots y_
 Thứ hai, $\sum_{n \le x} d_j(n) \le x(1 + \log x)^{j - 1}$ với $x \ge 1$. Điều này đúng với $j = 1$. Bước từ $j - 1$ sang $j$ là
 $$ \sum_{n \le x} d_j(n) = \sum_{a \le x} \sum_{b \le x/a} d_{j - 1}(b) \le \sum_{a \le x} \frac xa (1 + \log x)^{j - 2} \le x (1 + \log x)^{j - 1} . $$
 Lấy $j = k^2$ và $x = N^k$.
+
 2. Cận là $2Q^4 Q^{-4\sigma} (1 + 2 \log Q)^{k^2 - 1}$, nên $\mathcal R = O_{k, \varepsilon}(Q^{4(1 - \sigma) + \varepsilon})$. Với $\sigma$ gần 1, hầu như không có đặc trưng nào có tổng lớn cỡ này. Các cận loại này dẫn tới các định lý về mật độ của các không điểm của các hàm L.
 :::
 
@@ -197,6 +198,7 @@ Bước cuối dùng ba điều. Ta có $\log^2 \frac Qd = \log^2 Q + O(\log Q \
 Thừa số của $G$ tại 2 là $\frac14 (1 + 1) = \frac12$. Với $p > 2$, thừa số đó là
 $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(p - 2)} = \Big( 1 - \frac1{(p - 1)^2} \Big)^{-1} . $$
 Vậy $G = \frac1{2C_2}$ và $L \sim \frac{\log^2 Q}{4C_2}$.
+
 2. Đặt $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$. Khi đó $Q^2 = o(x)$ và $\log Q \sim \frac12 \log x$, nên $L \sim \frac{\log^2 x}{16 C_2}$. Số các số nguyên tố sinh đôi không vượt quá
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
 Số hạng đầu đếm các số nguyên tố không vượt quá $Q$, nên có thể thay $Q$ bằng $\pi(Q)$. Khi đó, với $x = 10^6$, giá trị $Q$ tốt nhất cho cận 41868.0, và con số được phỏng đoán là 6917.5. Thương là 6.1. Giới hạn 8 vẫn còn xa, vì $L$ có một số hạng thứ hai cỡ $\log Q$.

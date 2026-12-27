@@ -47,6 +47,7 @@ In the problem of Knuth, the searches that fail have weights too. Give a binary 
 
 ::: exercise exr:dyp-hirschberg {level=3}
 Let $m \ge 2$ and $h = \lfloor m/2 \rfloor$. Let $c^{+}(j) = \operatorname{lcs}(x_{\le h}, y_{\le j})$, and let $c^{-}(j)$ be the lcs of $x_{h+1} \cdots x_m$ and $y_{j+1} \cdots y_n$.
+
 1. Show that $\operatorname{lcs}(x, y) = \max_{0 \le j \le n} \bigl(c^{+}(j) + c^{-}(j)\bigr)$.
 2. Show that both rows take $O(mn)$ steps and $O(n)$ space.
 3. Recurse on the two halves at the best $j$, and show that the whole time is at most a constant times $mn$, while the space stays $O(m + n)$ [@hirschberg1975].

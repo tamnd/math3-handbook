@@ -1,7 +1,7 @@
 ---
 title: Phép đưa về dạng hai đường chéo Golub-Kahan
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/03-svdc-bidiagonal.md
-source_hash: "8da26748"
+source_hash: "808e359f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Thuật toán QR cho một ma trận đối xứng bắt đầu bằng việc đ
 
 ::: definition def:svdc-bidiagonal (Ma trận hai đường chéo)
 Một ma trận vuông $B$ là **hai đường chéo trên** nếu $b_{ij} = 0$ trừ khi $j = i$ hoặc $j = i + 1$. Ta viết $d_i = b_{ii}$ cho đường chéo chính và $f_i = b_{i, i + 1}$ cho đường chéo trên. Ma trận là không suy giảm được nếu mọi $f_i$ đều khác không.
+:::
+
+::: lean def:svdc-bidiagonal
 :::
 
 Một [[bidiagonal-matrix|ma trận hai đường chéo]] cấp $n$ có $2n - 1$ số có thể khác không, và SVD của nó có $n$ giá trị kỳ dị. Nếu có một $f_i = 0$, thì $B$ là chéo khối với hai khối hai đường chéo, và SVD tách thành hai SVD nhỏ hơn.

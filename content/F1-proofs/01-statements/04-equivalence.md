@@ -63,7 +63,8 @@ Let $p$, $q$ and $r$ be statements.
 1. When $p$ is T, $\neg p$ is F and $\neg\neg p$ is T. When $p$ is F, $\neg p$ is T and $\neg\neg p$ is F. In both rows $\neg\neg p$ has the value of $p$.
 2. The definitions of $\wedge$ and $\vee$ treat their two parts in the same way: "both are true" and "at least one is true" do not depend on the order.
 3. Each side of the first law is true exactly when all three of $p$, $q$, $r$ are true. Each side of the second law is false exactly when all three are false.
-5. $p \wedge p$ is true when both parts are true, that is, when $p$ is true. $p \vee p$ is true when at least one part is true, that is, when $p$ is true.
+
+For the idempotent laws (part 5), $p \wedge p$ is true when both parts are true, that is, when $p$ is true. $p \vee p$ is true when at least one part is true, that is, when $p$ is true.
 
 For the distributive laws (part 4), the first law has this table, with eight rows for the three letters:
 

@@ -34,5 +34,5 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Ma trận và ngẫu nhiên
 
-14. Hãy chỉ ra rằng ma trận $\begin{pmatrix} 2 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 2 \end{pmatrix}$ nửa xác định dương, và tìm các giá trị riêng của nó. Hãy tìm ba vectơ trong mặt phẳng có các tích vô hướng là các phần tử của ma trận.
+14. Hãy chỉ ra rằng ma trận $\begin{pmatrix} 2 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 2 \end{pmatrix}$ nửa xác định dương, và tìm các trị riêng của nó. Hãy tìm ba vectơ trong mặt phẳng có các tích vô hướng là các phần tử của ma trận.
 15. Mỗi đỉnh của một đồ thị có $m$ cạnh sang bên trái hoặc bên phải theo một lần tung đồng xu cân đối. Trung bình có bao nhiêu cạnh có hai đầu ở hai bên khác nhau? Vì sao điều này cho thấy có một cách chia các đỉnh tách được ít nhất $m/2$ cạnh?

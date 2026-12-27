@@ -82,6 +82,9 @@ Let $A \in \mathbb{R}^{m \times n}$ and $\alpha > 0$. The **augmented system** o
 $$ K_\alpha \begin{bmatrix} r / \alpha \\ x \end{bmatrix} = \begin{bmatrix} b \\ 0 \end{bmatrix} , \qquad K_\alpha = \begin{bmatrix} \alpha I_m & A \\ A^{\mathsf T} & 0 \end{bmatrix} . $$ {#eq:qrl-augmented}
 :::
 
+::: lean def:qrl-augmented-system
+:::
+
 The first block row is $r + A x = b$, and the second is $A^{\mathsf T} r / \alpha = 0$. So $(r/\alpha, x)$ solves @eq:qrl-augmented exactly when $x$ is a least squares solution with residual $r$ (@thm:normal-equations).
 
 ::: proposition prop:qrl-augmented (The spectrum of the augmented matrix) {lean="none: the eigenvalues need the singular values of a rectangular matrix with their multiplicities, which Mathlib does not have"}

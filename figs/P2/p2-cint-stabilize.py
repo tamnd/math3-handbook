@@ -32,7 +32,8 @@ assert round(sd_phat(0.2), 3) == 0.073
 
 ALT = ("Two curves against p from 0 to 1. The standard deviation of p hat is an arch that is 0 at both ends and "
        "highest, 0.091, at one half. The standard deviation of arcsin of the square root of p hat stays close to a "
-       "dashed horizontal line at 0.091 over most of the range and falls only near the ends.")
+       "dashed horizontal line at 0.091 in the middle of the range, rises to about 0.12 near p equal to 0.04 and "
+       "0.96, and falls steeply at the ends.")
 
 
 @figure("p2-cint-stabilize", size=(FULL, 2.0), aspect="auto", alt=ALT)

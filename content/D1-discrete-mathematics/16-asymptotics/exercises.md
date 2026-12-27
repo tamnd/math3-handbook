@@ -101,6 +101,7 @@ For part 3, the exponent $d = 1/2$ is not an integer; check that the proof of th
 
 ::: exercise exr:asy-growth-proof {level=2}
 Prove @prop:growth-hierarchy.
+
 1. Write $c = 1 + h$ with $h > 0$, and bound $c^n$ from below by the term $\binom{n}{k+1} h^{k+1}$ of the binomial expansion.
 2. For an integer $m \ge 2c$, compare $c^n / n!$ with $(1/2)^{n-m}$.
 3. Put $m = \lfloor \log_2 n \rfloor$ and use part 1 with $c = 2$.
@@ -114,6 +115,7 @@ Prove @cor:asy-master-all-n. Let $g$ be the function of the conclusion, and find
 
 ::: exercise exr:asy-dijkstra-invariant {level=2}
 Complete the proof of @thm:dijkstra-correct.
+
 1. Show that (I3) holds after the round in which $u$ is added to $F$. Take a shortest $(F \cup \{u\})$-walk $W$ from $s$ to $v$, and look at the vertex before $v$ on $W$.
 2. Show that $D(v) = d_w(s, v)$ for every vertex $v$ when the loop stops, and that the walk back from $v$ along $P$ reaches $s$ and gives a shortest path.
 :::

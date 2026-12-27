@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G3-curves-and-surfaces/08-geodesics/solutions.md
-source_hash: "8ec3a4fd"
+source_hash: "eadc0ad2"
 translator: agent
 reviewed_by: ""
 ---
@@ -151,6 +151,7 @@ reviewed_by: ""
 | sai số của $\mathbf{w}$ | $2.35 \cdot 10^{-6}$ | $1.49 \cdot 10^{-7}$ | $9.34 \cdot 10^{-9}$ | $5.83 \cdot 10^{-10}$ | $3.43 \cdot 10^{-11}$ |
 
 Các tỉ số là $15.8$, $15.9$, $16.0$ và $17.0$. Phương pháp Runge-Kutta có cấp $4$, nên điểm cuối có sai số cấp $h^4 = n^{-4}$, và nghiệm $\mathbf{w}$ của $\mathbf{F}$ tính được dịch chuyển cùng cấp đó, vì $\mathbf{F}'$ khả nghịch. Tỉ số cuối bị lệch vì giá trị ứng với $n = 800$ có sai số riêng, vào khoảng $2 \cdot 10^{-12}$.
+
 3. Đường trắc địa có tốc độ $3.346648$, nên hằng số ứng với tốc độ đơn vị là $\varphi^2u'/\lVert \boldsymbol{\gamma}' \rVert = 1.570476$. Tại $401$ điểm, nó thay đổi trong phạm vi $2 \cdot 10^{-11}$, và tốc độ thay đổi trong phạm vi $3 \cdot 10^{-11}$.
 :::
 

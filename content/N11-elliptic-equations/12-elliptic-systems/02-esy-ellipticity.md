@@ -8,6 +8,7 @@ For one equation, $A \xi \cdot \xi \ge a_0 |\xi|^2$ has two roles. It makes the 
 
 ::: definition def:esy-legendre (The conditions of Legendre and of Legendre and Hadamard)
 Let $a_0 > 0$, and let $A$ be as in @eq:esy-coefficients.
+
 1. The **Legendre condition** with the constant $a_0$ is
 $$ A(x) \xi : \xi \ge a_0 |\xi|^2 \qquad \text{for all matrices } \xi \in \mathbb{R}^{N \times n} \text{ and almost all } x \in U . $$ {#eq:esy-legendre}
 2. The **Legendre-Hadamard condition** with the constant $a_0$ is
@@ -18,6 +19,7 @@ The second condition tests only the matrices of rank $1$. So the first condition
 
 ::: proposition prop:esy-separate (An example that separates them)
 Let $n = N = 2$ and $t \in \mathbb{R}$, and let $A_t$ be the constant symmetric map with the form $A_t \xi : \xi = |\xi|^2 + t \det \xi$.
+
 1. $A_t$ satisfies the Legendre condition if and only if $|t| < 2$. The best constant is $1 - \frac{|t|}{2}$.
 2. $A_t$ satisfies the Legendre-Hadamard condition with $a_0 = 1$ for all $t$.
 3. For all $u \in H_0^1(U; \mathbb{R}^2)$ we have $\int_U \det \nabla u \, dx = 0$, and so $\int_U A_t \nabla u : \nabla u \, dx = \int_U |\nabla u|^2 \, dx$.

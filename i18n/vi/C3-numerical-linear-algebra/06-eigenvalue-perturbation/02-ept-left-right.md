@@ -1,7 +1,7 @@
 ---
 title: Vectơ riêng trái và phải
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/02-ept-left-right.md
-source_hash: "93094b83"
+source_hash: "a53cf043"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong chương này, $A$ là một ma trận phức $n \times n$, $x^{*}$ là ch
 
 ::: definition def:ept-left-eigenvector (Vectơ riêng trái)
 Một **vectơ riêng trái** của $A$ ứng với trị riêng $\lambda$ là một $y \in \mathbb{C}^n$ khác không với $y^{*} A = \lambda y^{*}$. Một cách tương đương, $A^{*} y = \bar{\lambda} y$.
+:::
+
+::: lean def:ept-left-eigenvector
 :::
 
 Khi đó một vectơ riêng thông thường được gọi là một vectơ riêng phải. Mọi trị riêng đều có vectơ riêng trái, vì $A^{*}$ có các trị riêng liên hợp.

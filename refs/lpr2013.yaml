@@ -1,0 +1,13 @@
+key: lpr2013
+type: article
+authors: [Vadim Lyubashevsky, Chris Peikert, Oded Regev]
+title: On Ideal Lattices and Learning with Errors over Rings
+venue: Journal of the ACM
+volume: 60
+number: 6
+pages: 1-35
+year: 2013
+doi: 10.1145/2535925
+url: https://web.eecs.umich.edu/~cpeikert/pubs/ideal-lwe.pdf
+open: true
+note: Defines learning with errors over rings of algebraic integers, proves that it is as hard as worst-case problems on ideal lattices for quantum algorithms, and sketches the public-key scheme over Z[x]/(x^n + 1) on which ML-KEM is built. A first version appeared at EUROCRYPT 2010.

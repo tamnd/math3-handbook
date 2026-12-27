@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết
 source: content/F2-logic/09-definability-theories/02-dfn-theories.md
-source_hash: "36078a27"
+source_hash: "904e02b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Trái: các mô hình của một lý thuyết đầy đủ $T$. Chúng không n
 Một lý thuyết đầy đủ có một tính chất thứ hai, mà F5 sẽ làm cho chính xác. Ta nói một tập câu là *liệt kê được* khi có một chương trình in ra các phần tử của nó lần lượt từng cái một. Cho $T$ đầy đủ với một tập tiên đề liệt kê được. Một chương trình có thể liệt kê mọi phép suy dẫn từ các tiên đề, vì mỗi phép suy dẫn là một đối tượng hữu hạn. Với một $\sigma$ cho trước, nó chờ cho tới khi một phép suy dẫn ra $\sigma$ hoặc ra $\neg \sigma$ xuất hiện, và một trong hai thật sự xuất hiện, theo tính đầy đủ của $T$ và @thm:henk-completeness. Vậy một chương trình quyết định được, với mỗi $\sigma$, liệu $T \models \sigma$ hay không.
 
 ::: remark rem:dfn-complete-decidable (Lý thuyết đầy đủ thì quyết định được)
-Một lý thuyết đầy đủ với một tập tiên đề liệt kê được trong một ngôn ngữ đếm được thì quyết định được: một chương trình quyết định được với mỗi câu liệu nó có phải là một hệ quả hay không. F5 chứng minh điều này với một định nghĩa về chương trình.
+Một lý thuyết đầy đủ với một tập tiên đề liệt kê được trong một ngôn ngữ đếm được thì quyết định được: một chương trình quyết định được với mỗi câu liệu nó có phải là một hệ quả hay không. F5 chứng minh điều này cho các ngôn ngữ hữu hạn, với một định nghĩa chính xác về chương trình.
 :::
 
 ::: check chk:dfn-theories
