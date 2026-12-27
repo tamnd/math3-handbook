@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Giá trị $L$ của một bài toán quy hoạch tuyến tính chặn giá trị tối ưu, và mỗi nghiệm chấp nhận được của bài toán đối ngẫu của nó cũng vậy. Một chứng minh của tỉ số $\rho$ so sánh chi phí với một trong các số này (@eq:lpro-pattern).
-- Các góc của bài toán quy hoạch cho phủ đỉnh có các thành phần 0, $\frac12$ và 1. Làm tròn lên cho tỉ số 2 (@thm:lpro-half-integral).
+- Các góc của bài toán quy hoạch cho phủ đỉnh có các tọa độ 0, $\frac12$ và 1. Làm tròn lên cho tỉ số 2 (@thm:lpro-half-integral).
 - Có một phủ rẻ nhất chứa mọi đỉnh có giá trị 1 và không chứa đỉnh nào có giá trị 0. Vậy chỉ còn lại phần có các giá trị một nửa (@thm:lpro-nemhauser-trotter).
 - Thuật toán tham lam cho phủ tập hợp trả nhiều nhất $H_k L$. Các giá của nó chia cho $H_k$ là một nghiệm đối ngẫu chấp nhận được (@thm:lpro-greedy-set-cover).
 - Một đồng xu cân đối thì tốt cho các mệnh đề tuyển dài, và bài toán quy hoạch làm đồng xu thì tốt cho các mệnh đề tuyển ngắn. Kết quả tốt hơn trong hai kết quả đạt $\frac34 L$ (@thm:lpro-max-sat).

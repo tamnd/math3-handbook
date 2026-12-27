@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một định lý nói về trường hợp xấu nhất. Vào một ngày bình thường thì điều gì xảy ra? Mỗi thuật toán của chương này đưa ra một cận cho chính lần chạy của nó, nên ta đo được điều này mà không cần biết giá trị tối ưu.
 
-## Một khu rừng kèm chứng minh
+## Một rừng kèm chứng minh
 
 Hàm `SteinerForest` trả về các cạnh đã mua, các cạnh được giữ và mọi hào, bằng phân số chính xác. Muốn kiểm tra kết quả, ta không cần tin chương trình. Hãy kiểm tra rằng các cạnh được giữ nối mọi cặp, cộng các hào vượt qua mỗi cạnh và so sánh với chi phí của cạnh đó, rồi chia chi phí của rừng cho tổng của mọi hào.
 

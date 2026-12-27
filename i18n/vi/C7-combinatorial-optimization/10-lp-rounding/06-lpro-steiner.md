@@ -68,7 +68,7 @@ Nghiệm đối ngẫu là $y_{\{A\}} = y_{\{G\}} = \frac72$ và $y_{\{C\}} = y_
 Các hào cho hai cặp A, G và C, F ở ba thời điểm. Phần dày có màu của một con đường là phần đã được trả. Các thị trấn được tô nằm trong các thành phần hoạt động. (a) Ở thời điểm $\frac32$, bốn hào đang lớn lên. (b) Ở thời điểm $\frac52$, con đường CF được trả đủ, và C và F dừng lại. (c) Ở thời điểm $\frac72$, các con đường AC và FG được trả đủ.
 :::
 
-Trong lần chạy này, bước cuối không có việc gì để làm. Đó là một sự tình cờ. Hãy lấy riêng cặp A, G. Hai hào lớn lên, và trên đường đi chúng mua cả những con đường khác: DG ở thời điểm 4, AB và AH ở 5, AC và FG ở 6, và CD ở $\frac{15}{2}$. Chúng có chi phí 31. Đường đi trong $F$ từ A đến G có các con đường AC, CD và DG. Bước cuối giữ ba con đường này và bỏ đi những con đường có tổng chi phí 16. Nghiệm đối ngẫu có giá trị 15, nên đường đi này là một đường đi ngắn nhất.
+Trong lần chạy này, bước cuối không có việc gì để làm. Đó là một sự tình cờ. Hãy lấy riêng cặp A, G. Hai hào lớn lên, và trong lúc đó chúng mua cả những con đường khác: DG ở thời điểm 4, AB và AH ở 5, AC và FG ở 6, và CD ở $\frac{15}{2}$. Chúng có chi phí 31. Đường đi trong $F$ từ A đến G có các con đường AC, CD và DG. Bước cuối giữ ba con đường này và bỏ đi những con đường có tổng chi phí 16. Nghiệm đối ngẫu có giá trị 15, nên đường đi này là một đường đi ngắn nhất.
 
 ## Hai cạnh cho mỗi hào
 

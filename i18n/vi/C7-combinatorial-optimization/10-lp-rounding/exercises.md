@@ -44,7 +44,7 @@ Gọi $C$ là phủ trong @thm:lpro-vertex-cover. Đi qua các đỉnh của nó
 :::
 
 ::: exercise exr:lpro-double-tree {level=2}
-Cho $R$ là một tập có $k \ge 2$ đỉnh trong một đồ thị liên thông với các chi phí $c \ge 0$. Lấy một cây khung rẻ nhất của $R$ trong bao đóng mêtric và thay các cạnh của nó bằng các đường đi ngắn nhất. Chứng tỏ rằng cách này cho một tập cạnh liên thông có chi phí nhiều nhất $2 - \frac2k$ lần chi phí của một cây Steiner rẻ nhất. Hãy bắt đầu với một hành trình quanh cây Steiner dùng mỗi cạnh hai lần.
+Cho $R$ là một tập có $k \ge 2$ đỉnh trong một đồ thị liên thông với các chi phí $c \ge 0$. Lấy một cây khung rẻ nhất của $R$ trong bao đóng mêtric và thay các cạnh của nó bằng các đường đi ngắn nhất. Chứng tỏ rằng cách này cho một tập cạnh liên thông có chi phí nhiều nhất bằng $2 - \frac2k$ lần chi phí của một cây Steiner rẻ nhất. Hãy bắt đầu với một hành trình quanh cây Steiner dùng mỗi cạnh hai lần.
 :::
 
 ::: exercise exr:lpro-tight-forest {level=2}
@@ -103,4 +103,4 @@ Phát biểu và chứng minh trong Lean bước chính của @thm:lpro-vertex-c
 - *Dạy lại.* Vẽ đường vành đai với các trọng số 3, 4, 2 và 5 cho một người bạn, và để các con đường trả tiền. Hỏi bạn của bạn vì sao không phương án nào có thể có chi phí dưới 5.
 - Một tỉ số 2 nghe có vẻ tồi với một người quản lý. Bạn sẽ đưa ra những con số nào từ một lần chạy, và chúng chứng minh điều gì?
 - Khi nào thì để một đồng xu quyết định là công bằng? Bạn có nói cho mọi người biết rằng một phương án đến từ một đồng xu không?
-- Dự án: Vẽ một bản đồ các nơi mà bạn đến trong một tuần, chọn ba cặp phải được nối, và cho các hào lớn lên bằng tay. So sánh khu rừng của bạn với khu rừng tốt nhất mà bạn tìm được.
+- Dự án: Vẽ một bản đồ các nơi mà bạn đến trong một tuần, chọn ba cặp phải được nối, và cho các hào lớn lên bằng tay. So sánh rừng của bạn với rừng tốt nhất mà bạn tìm được.
