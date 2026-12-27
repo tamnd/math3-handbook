@@ -91,7 +91,7 @@ A 2-group $P$ with three generators $x$, $y$, $z$. The seven points are the nonz
 
 ## Automorphisms
 
-An automorphism of $P$ maps $\Phi(P)$ to itself, so it acts on the vector space $P/\Phi(P)$. This gives a homomorphism $\operatorname{Aut}(P) \to \mathrm{GL}_d(p)$. It can have a kernel: an inner automorphism acts trivially, because $P' \le \Phi(P)$. But the kernel contains only automorphisms of $p$-power order.
+An automorphism of $P$ maps $\Phi(P)$ to itself, so it acts on the vector space $P/\Phi(P)$. This gives a homomorphism $\operatorname{Aut}(P) \to \mathrm{GL}_d(p)$. It can have a kernel: an inner automorphism acts as the identity, because $P' \le \Phi(P)$. But the kernel contains only automorphisms of $p$-power order.
 
 ::: theorem thm:pgrp-coprime-automorphism (Automorphisms of coprime order) {lean="none: not in Mathlib"}
 Let $\alpha$ be an automorphism of a $p$-group $P$ whose order is prime to $p$. If $\alpha$ acts as the identity on $P/\Phi(P)$, then $\alpha$ is the identity.

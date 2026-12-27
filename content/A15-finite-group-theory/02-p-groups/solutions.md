@@ -95,7 +95,7 @@ For $D_4$ and $Q_8$ we have $n = 3$ and $d = 2$. The bound is $2^2 \cdot 6 = 24$
 :::
 
 ::: solution exr:pgrp-abelian-index-p
-Let $t \in P$ be outside $A$, so $P = A\langle t \rangle$. As $A$ is normal and abelian, $f(a) = [t, a] = (tat^{-1})a^{-1}$ is a homomorphism $A \to A$. Its kernel is $C_A(t)$, and its image $B$ satisfies $tBt^{-1} = B$. So $B$ is normal in $P$. In $P/B$ the class of $t$ commutes with the image of $A$, so $P/B$ is abelian. Hence $P' \le B$, and clearly $B \le P'$.
+Let $t \in P$ be outside $A$, so $P = A\langle t \rangle$. As $A$ is normal and abelian, $f(a) = [t, a] = (tat^{-1})a^{-1}$ is a homomorphism $A \to A$. Its kernel is $C_A(t)$, and its image $B$ satisfies $tBt^{-1} = B$. So $B$ is normal in $P$. In $P/B$ the class of $t$ commutes with the image of $A$, so $P/B$ is abelian. Hence $P' \le B$. Also $B \le P'$, as $B$ consists of commutators.
 
 If there were a central element $x$ outside $A$, then $P = A\langle x \rangle$ would be abelian. So $Z(P) \le A$, and $Z(P) = C_A(t)$. Now $|P| = p|A| = p\,|B|\,|C_A(t)| = p\,|P'|\,|Z(P)|$.
 
@@ -127,7 +127,7 @@ Let $P$ be nonabelian of order $p^3$. By @lem:pgrp-basic the center is not 1, an
 ::: solution exr:pgrp-outer-quaternion
 An automorphism acts on $V = Q_8/\{1, -1\} = \mathbb{F}_2^2$. This gives a homomorphism $f : \operatorname{Aut}(Q_8) \to \mathrm{GL}_2(2)$, and $\mathrm{GL}_2(2) \cong S_3$ permutes the three nonzero vectors, the classes of $i$, $j$ and $k$.
 
-*The kernel.* An automorphism in the kernel sends $i$ to $\pm i$ and $j$ to $\pm j$. So there are at most four. The inner automorphisms act trivially on the abelian group $V$, and there are $|Q_8/Z(Q_8)| = 4$ of them. So the kernel is the group of the inner automorphisms.
+*The kernel.* An automorphism in the kernel sends $i$ to $\pm i$ and $j$ to $\pm j$. So there are at most four. The inner automorphisms act as the identity on the abelian group $V$, and there are $|Q_8/Z(Q_8)| = 4$ of them. So the kernel is the group of the inner automorphisms.
 
 *The image.* By the relations of $Q_8$, $i \mapsto j$, $j \mapsto k$ defines an automorphism, since $j^2 = k^2 = -1$ and $kj k^{-1} = j^{-1}$. It permutes the three classes in a cycle. Also $i \mapsto j$, $j \mapsto i$ defines one, since $iji^{-1} = j^{-1}$. It exchanges two classes. So $f$ is onto.
 
@@ -173,7 +173,7 @@ Both $(x + y) + w$ and $x + (y + w)$ are $xyw\,c(x, y)^{-1}c(x, w)^{-1}c(y, w)^{
 ::: solution exr:pgrp-sylow-p-squared
 Write $B = (\mathbb{Z}/p)^p$ for the base group and let $t$ generate the upper $\mathbb{Z}/p$. The element $t$ permutes the coordinates in a cycle. So $B$ is the additive group of $R = \mathbb{F}_p[t]/(t^p - 1)$, and $t$ acts by multiplication by $t$. In characteristic $p$ we have $t^p - 1 = (t - 1)^p$. So the ideals $(t - 1)^iR$ for $0 \le i \le p$ form a chain in which each step has index $p$.
 
-For $b \in B$, written additively, $[t, b] = tb - b = (t - 1)b$. The group $(t - 1)R$ is normal in $P$, and $P/(t - 1)R$ is abelian, as $t$ acts trivially on $R/(t-1)R$. So $\gamma_2(P) = (t - 1)R$. Suppose that $\gamma_i(P) = (t - 1)^{i-1}R$ for some $i \ge 2$. An element of $P$ is $at^k$ with $a \in B$, and $[at^k, b] = (t^k - 1)b$ is a multiple of $(t - 1)b$. So $\gamma_{i+1}(P) = (t - 1)^iR$. This group is 0 for $i = p$ and not 0 for $i = p - 1$. So the class is $p$. As $|P| = p^{p+1}$, the group has maximal class.
+For $b \in B$, written additively, $[t, b] = tb - b = (t - 1)b$. The group $(t - 1)R$ is normal in $P$, and $P/(t - 1)R$ is abelian, as $t$ acts as the identity on $R/(t-1)R$. So $\gamma_2(P) = (t - 1)R$. Suppose that $\gamma_i(P) = (t - 1)^{i-1}R$ for some $i \ge 2$. An element of $P$ is $at^k$ with $a \in B$, and $[at^k, b] = (t^k - 1)b$ is a multiple of $(t - 1)b$. So $\gamma_{i+1}(P) = (t - 1)^iR$. This group is 0 for $i = p$ and not 0 for $i = p - 1$. So the class is $p$. As $|P| = p^{p+1}$, the group has maximal class.
 :::
 
 ::: solution exr:pgrp-higman-numbers

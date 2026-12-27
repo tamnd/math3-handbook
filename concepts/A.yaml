@@ -8865,7 +8865,7 @@
   term:
     en: p-group of maximal class
   forms:
-    en: [p-groups of maximal class]
+    en: [$p$-group of maximal class, p-groups of maximal class]
   home: A15/02-p-groups/08-pgrp-maximal-class
   prerequisites: [p-group, lower-central-series]
 - id: coclass

@@ -26,7 +26,7 @@ $$
 :::
 
 ::: proof
-By @lem:pgrp-basic there are normal subgroups $1 = A_0 < A_1 < \dots < A_a = A$ of $P$ with $|A_i| = p^i$, and the conjugation $c_g$ by an element $g$ of $P$ acts trivially on each $A_i/A_{i-1}$. Choose $a_i \in A_i$ outside $A_{i-1}$. Then $a_1, \dots, a_a$ generate $A$, so the restriction of $c_g$ to $A$ is determined by the images of the $a_i$. The image of $a_i$ lies in the coset $a_iA_{i-1}$, which has $p^{i-1}$ elements. So there are at most
+By @lem:pgrp-basic there are normal subgroups $1 = A_0 < A_1 < \dots < A_a = A$ of $P$ with $|A_i| = p^i$, and the conjugation $c_g$ by an element $g$ of $P$ acts as the identity on each $A_i/A_{i-1}$. Choose $a_i \in A_i$ outside $A_{i-1}$. Then $a_1, \dots, a_a$ generate $A$, so the restriction of $c_g$ to $A$ is determined by the images of the $a_i$. The image of $a_i$ lies in the coset $a_iA_{i-1}$, which has $p^{i-1}$ elements. So there are at most
 $$
 p^{0 + 1 + \dots + (a - 1)} = p^{a(a-1)/2}
 $$
@@ -36,7 +36,7 @@ different restrictions. By @thm:pgrp-self-centralizing two elements of $P$ have 
 For example, a group of order $p^4$ has an abelian normal subgroup of order $p^3$, since $a = 2$ gives only $n \le 3$. A group of order $p^{11}$ has one of order $p^5$, since $a = 4$ gives $n \le 10$. The bound is of the right kind. By a theorem of Ol'shanskii there is a number $c$ such that, for every $n$, some group of order $p^n$ has no abelian subgroup of order above $p^{c\sqrt n}$. We state this without proof [@olshanskii1978].
 
 ::: example ex:pgrp-extension-of-abelian (A group seen through A)
-In $U = U_3(\mathbb{F}_p)$ the matrices $(a, 0, c)$ form an abelian normal subgroup $A$ of order $p^2$. We have $n = 3 = a(a + 1)/2$ with $a = 2$, so the bound is an equality. The quotient $U/A$ of order $p$ acts on $A = \mathbb{F}_p^2$ by the matrices $\begin{pmatrix} 1 & 0 \\ -b & 1 \end{pmatrix}$, and these are all the matrices that act trivially on the line $\{(0, 0, c)\}$ and on the quotient.
+In $U = U_3(\mathbb{F}_p)$ the matrices $(a, 0, c)$ form an abelian normal subgroup $A$ of order $p^2$. We have $n = 3 = a(a + 1)/2$ with $a = 2$, so the bound is an equality. The quotient $U/A$ of order $p$ acts on $A = \mathbb{F}_p^2$ by the matrices $\begin{pmatrix} 1 & 0 \\ -b & 1 \end{pmatrix}$, and these are all the matrices that act as the identity on the line $\{(0, 0, c)\}$ and on the quotient.
 :::
 
 ## The Thompson subgroup
@@ -79,7 +79,7 @@ Now add the exchange of the two factors. The group $W = D_4 \wr S_2$ of order 12
 
 @thm:pgrp-self-centralizing uses a normal subgroup, and an abelian characteristic subgroup with the same property need not exist. In $Q_8$ the only abelian characteristic subgroups are 1 and the center. The next best thing is a characteristic subgroup of class at most 2.
 
-A theorem of Thompson says that every $p$-group $P$ has a characteristic subgroup $C$ with these properties: $C_P(C) = Z(C)$, the quotient $C/Z(C)$ is elementary abelian, and $[P, C] \le Z(C)$. Moreover, every automorphism of $P$ of order prime to $p$ that acts trivially on $C$ is the identity. One calls $C$ a *critical subgroup*. We state this theorem without proof and do not use it [@aschbacher2000, Chapter 8]. It explains why groups of class 2, and among them the extraspecial groups of @sec:pgrp-extraspecial, are met again and again in the theory of finite groups.
+A theorem of Thompson says that every $p$-group $P$ has a characteristic subgroup $C$ with these properties: $C_P(C) = Z(C)$, the quotient $C/Z(C)$ is elementary abelian, and $[P, C] \le Z(C)$. Moreover, every automorphism of $P$ of order prime to $p$ that fixes each element of $C$ is the identity. One calls $C$ a *critical subgroup*. We state this theorem without proof and do not use it [@aschbacher2000, Chapter 8]. It explains why groups of class 2, and among them the extraspecial groups of @sec:pgrp-extraspecial, are met again and again in the theory of finite groups.
 
 ::: check chk:pgrp-abelian
 1. Find all abelian normal subgroups of $Q_8$ that are maximal among them. Check the bound of @cor:pgrp-abelian-bound.

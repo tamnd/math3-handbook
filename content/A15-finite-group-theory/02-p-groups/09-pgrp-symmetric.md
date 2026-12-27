@@ -40,7 +40,7 @@ The plan is to find these groups as subgroups of $S_n$ and to compare the orders
 *The two statements.* Divide $n$ points into $a_i$ blocks of size $p^i$ for each $i$. The group $\prod_i P_i^{a_i}$ acts faithfully, each factor on its own block. So it is isomorphic to a subgroup of $S_n$. Its order is $p^e$ with $e = \sum_i a_ie_i$, and this is $\nu_p(n!)$ by @eq:pgrp-digits. So the subgroup is a Sylow $p$-subgroup. All others are conjugate to it by @thm:syl-second. Part 1 is the case $n = p^k$.
 :::
 
-::: example ex:pgrp-tree (The tree of S_8)
+::: example ex:pgrp-tree (The tree of eight points)
 The Sylow 2-subgroup $P_3$ of $S_8$ has order $2^{4+2+1} = 2^7$. @fig:pgrp-tree shows it on a binary tree with the leaves $0, \dots, 7$. At each inner node one can exchange the two branches. There are $1 + 2 + 4 = 7$ inner nodes. Every symmetry of the tree is given by the set of nodes where the branches are exchanged, so there are $2^7$ of them. Three permutations, one for each level, generate the group:
 $$
 (0\ 1), \qquad (0\ 2)(1\ 3), \qquad (0\ 4)(1\ 5)(2\ 6)(3\ 7) .
@@ -49,14 +49,14 @@ The exchanges at the other four nodes are conjugates of these. The two subtrees 
 :::
 
 ::: figure fig:pgrp-tree {fig=a15-pgrp-tree width=0.9}
-The Sylow 2-subgroup of $S_8$ as the symmetry group of a binary tree. Each of the seven inner nodes stands for the exchange of its two branches. The three filled nodes are the exchanges that generate the group. The arrows show the exchange at the root.
+The Sylow 2-subgroup of $S_8$ as the symmetry group of a binary tree. Each of the seven inner nodes stands for the exchange of its two branches. The three filled nodes are the exchanges that generate the group. The double arrow is the exchange at the root, of the two framed subtrees.
 :::
 
 For $n = 6 = 4 + 2$ the Sylow 2-subgroup of $S_6$ is $P_2 \times P_1 = D_4 \times \mathbb{Z}/2$, of order 16. One reads the group from the digits of $n$. The digit $a_0$ counts the points that the group fixes.
 
 ## How a computer multiplies
 
-A program can store a $p$-group as permutations, but the number of points may be very large. There is a better way that uses the central series. By @lem:pgrp-basic a group $P$ of order $p^n$ has generators $g_1, \dots, g_n$ such that the subgroups $P_i = \langle g_i, \dots, g_n \rangle$ are normal, $|P_i : P_{i+1}| = p$, and $[P, P_i] \le P_{i+1}$. Every element is $g_1^{e_1} \cdots g_n^{e_n}$ with $0 \le e_i < p$, in exactly one way. So an element is a list of $n$ digits. To multiply, one needs only two kinds of rules:
+A program can store a $p$-group as permutations, but the number of points may be too large. There is a better way that uses the central series. By @lem:pgrp-basic a group $P$ of order $p^n$ has generators $g_1, \dots, g_n$ such that the subgroups $P_i = \langle g_i, \dots, g_n \rangle$ are normal, $|P_i : P_{i+1}| = p$, and $[P, P_i] \le P_{i+1}$. Every element is $g_1^{e_1} \cdots g_n^{e_n}$ with $0 \le e_i < p$, in exactly one way. So an element is a list of $n$ digits. To multiply, one needs only two kinds of rules:
 $$
 g_i^p = w_i, \qquad g_jg_i = g_ig_j\,t_{ji} \quad (i < j) .
 $$ {#eq:pgrp-rules}

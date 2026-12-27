@@ -2,7 +2,7 @@
 title: Counting p-groups
 ---
 
-Why are there 49487367289 groups of order 1024? Most of them are built in the same simple way: a vector space of generators, a central vector space above it, and almost complete freedom in the choice of the commutators and the $p$-th powers. This section makes the idea exact and derives a lower bound for the number of groups of order $p^n$.
+Why are there 49487367289 groups of order 1024? Most of them are built in the same simple way, from a vector space of generators and a central vector space. The commutators and the $p$-th powers can be chosen almost freely. This section makes the idea exact and derives a lower bound for the number of groups of order $p^n$.
 
 ## A bound from above
 
@@ -73,8 +73,10 @@ $$
 So $E \ge \frac{2}{27}n^3 - \frac12(n + 1) - n^2 \ge \frac{2}{27}n^3 - 2n^2$.
 :::
 
+@fig:pgrp-counting shows for $n = 30$ how the exponent depends on $r$.
+
 ::: figure fig:pgrp-counting {fig=a15-pgrp-counting width=0.85}
-The exponent $s(m - s)$ with $m = r(r+1)/2$ and $s = n - r$ for $n = 30$, as a function of the number $r$ of generators. For small $r$ the space $W$ is small. For $r$ near 30 there is no room for a subspace. The maximum 2000 is at $r = 20 = \frac23 \cdot 30$. It is equal to $\frac{2}{27} \cdot 30^3$.
+The exponent $s(m - s)$ with $m = r(r+1)/2$ and $s = n - r$ for $n = 30$, as a function of the number $r$ of generators. The points begin at $r = 7$, since for $r \le 6$ the space $W$ has no subspace of codimension $s$. For $r$ near 30 there is no room for a subspace. The maximum 2000 is at $r = 20 = \frac23 \cdot 30$. It is equal to $\frac{2}{27} \cdot 30^3$.
 :::
 
 The number $2/27$ is the correct one. Higman proved a lower bound of this form in 1960, together with an upper bound that has the factor $2/15$ in the exponent [@higman1960]. Sims proved in 1965 that there are at most $p^{\frac{2}{27}n^3 + O(n^{8/3})}$ groups of order $p^n$ [@sims1965]. We state the two upper bounds without proof. Together with the theorem the bound of Sims shows that $\frac{2}{27}n^3$ is the true leading term of the exponent.

@@ -12,7 +12,7 @@ Let $P$ have order $p^n$ with $n \ge 2$ and class $c$. The quotient $P/P'$ is no
 Let $P$ be a group of order $p^n$ with $n \ge 2$ and class $c$. The number $n - c$ is the **coclass** of $P$. If $n \ge 3$ and $c = n - 1$, then $P$ is a **$p$-group of maximal class**.
 :::
 
-So a group of maximal class has coclass 1, $|P : P'| = p^2$, and all other steps of its lower central series have index $p$. This leaves little freedom. If $N$ is a normal subgroup of index $p^i$ with $i \ge 2$, then $P/N$ has class at most $i - 1$, so $\gamma_i(P) \le N$. Both have index $p^i$, so $N = \gamma_i(P)$. In a group of maximal class there is only one normal subgroup of each order up to $p^{n-2}$.
+So a group of maximal class has coclass 1, $|P : P'| = p^2$, and all other steps of its lower central series have index $p$. This leaves little freedom. If $N$ is a normal subgroup of index $p^i$ with $i \ge 2$, then $P/N$ has class at most $i - 1$, so $\gamma_i(P) \le N$. Both have index $p^i$, so $N = \gamma_i(P)$. In a group of maximal class there is only one normal subgroup of each order up to $p^{n-2}$. @fig:pgrp-class compares three classes for order 32.
 
 ::: figure fig:pgrp-class {fig=a15-pgrp-class width=0.95}
 The lower central series of three groups of order 32. Each level is a factor of 2 in the order. In $D_{16}$, a group of maximal class, the first step has two levels and each other step has one, so the class is 4. The group $D_8 \times \mathbb{Z}/2$ has class 3. The group $M_{32}$ has class 2, and its first step has four levels.
