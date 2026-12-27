@@ -49,8 +49,8 @@ mean = sum(N / g * math.exp((N - 1) * math.log(g) - g - math.lgamma(N)) * 0.01 f
 assert abs(mean - N / (N - 1)) < 1e-4
 
 ALT = ("A histogram of the exact law of the square root of n times lambda hat minus lambda, for n equal to 50, with "
-       "bins of width 0.5 from minus 3 to 4. A normal density curve with mean 0 and variance 1 lies over it. The bars "
-       "follow the curve, a little higher on the right and lower on the left.")
+       "bins of width 0.5 from minus 3 to 4. A normal density curve with mean 0 and variance 1 lies over it. The "
+       "bars follow the curve, a little higher in the right tail and lower in the left tail.")
 
 
 @figure("p2-mle-asymptotic", size=(FULL, 2.0), aspect="auto", alt=ALT)

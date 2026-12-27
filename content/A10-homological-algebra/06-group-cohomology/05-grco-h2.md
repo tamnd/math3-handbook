@@ -123,7 +123,7 @@ Let $G = E/A$. It acts on $A$ by conjugation, and $\lvert G \rvert$ is coprime t
 ::: lean thm:grco-schur-zassenhaus
 :::
 
-A3 proves that there is a complement also when the kernel is not abelian (@thm:sdp-schur-zassenhaus). The new part is that the complements are conjugate, and that both parts come from one mean value. @exr:grco-coprime goes from the abelian case to all kernels for the complement, and to solvable kernels for the conjugacy.
+A3 states without proof that there is a complement for every kernel, abelian or not (@thm:sdp-schur-zassenhaus). For an abelian kernel we now have a proof, and we also know that the complements are conjugate. Both parts come from one mean value. @exr:grco-coprime goes from the abelian case to all kernels for the complement, and to solvable kernels for the conjugacy.
 
 ::: check chk:grco-h2
 1. Find $H^2(C_2, \mathbb{Z}/2)$ and its extensions.

@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp dùng hai không gian Krylov
 source: content/C3-numerical-linear-algebra/11-gmres/07-gmr-bicg.md
-source_hash: "fc396170"
+source_hash: "f49fadd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với $\tilde{T}_k$ ba đường chéo, giờ không đối xứng. Các cột c
 
 ::: definition def:gmr-bicg (BiCG)
 Cho $\tilde{r}_0$ thỏa mãn $\tilde{r}_0^{\mathsf T} r_0 \ne 0$. **Phương pháp gradient song liên hợp**, BiCG, lấy $x_k \in x_0 + \mathcal{K}_k(A, r_0)$ với $r_k \perp \mathcal{K}_k(A^{\mathsf T}, \tilde{r}_0)$.
+:::
+
+::: lean def:gmr-bicg
 :::
 
 Với $A$ đối xứng xác định dương và $\tilde{r}_0 = r_0$, đây là phương pháp gradient liên hợp. Trong trường hợp tổng quát, nó lấy $x_k = x_0 + V_k y$ với $T_k y = \beta e_1$, phương pháp tương tự của FOM. Các hệ thức truy hồi ghép đôi của phương pháp gradient liên hợp vẫn dùng được [@fletcher1976].

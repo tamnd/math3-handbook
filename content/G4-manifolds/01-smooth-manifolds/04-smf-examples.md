@@ -84,12 +84,15 @@ By @prop:smf-graph-charts, each $\gamma_i^\pm$ is a homeomorphism onto $B^n$.
 
 The two atlases have a common feature. Each chart is the restriction to $S^n$ of a smooth map on an open set of $\mathbb{R}^{n+1}$, and each inverse chart is smooth as a map into $\mathbb{R}^{n+1}$. This is enough for compatibility.
 
-::: lemma lem:smf-ambient-charts (Charts that come from the ambient space) {lean="none: this library has not stated it yet"}
+::: lemma lem:smf-ambient-charts (Charts that come from the ambient space)
 Let $M \subseteq \mathbb{R}^N$ be a topological $n$-manifold with the subspace topology. Let $(U, \varphi)$ and $(V, \psi)$ be charts of $M$ such that $\varphi^{-1}$ and $\psi^{-1}$ are smooth as maps into $\mathbb{R}^N$. Suppose also that $\varphi$ and $\psi$ are restrictions of smooth maps $\Phi$ and $\Psi$ defined on open sets $O_\varphi \supseteq U$ and $O_\psi \supseteq V$ of $\mathbb{R}^N$. Then the two charts are smoothly compatible.
 :::
 
 ::: proof
 On the open set $\varphi(U \cap V)$ we have $\psi \circ \varphi^{-1} = \Psi \circ \varphi^{-1}$, since $\varphi^{-1}$ takes its values in $U \cap V \subseteq O_\psi$. This is a composition of smooth maps, so it is smooth. Exchange the two charts for the other transition map.
+:::
+
+::: lean lem:smf-ambient-charts
 :::
 
 ::: theorem thm:smf-sphere (One smooth structure on the sphere) {lean="none: Mathlib has the stereographic atlas of the sphere, but not the graph charts"}

@@ -1,7 +1,7 @@
 ---
 title: Khởi động lại và các hệ thức truy hồi ngắn
 source: content/C3-numerical-linear-algebra/11-gmres/05-gmr-restart.md
-source_hash: "c701c88b"
+source_hash: "232683f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bước $k$ của GMRES cần cả $k$ vectơ cơ sở, và $k$ bước tốn kh
 
 ::: definition def:gmr-restarted (GMRES khởi động lại)
 **GMRES khởi động lại**, hay GMRES($m$), chạy $m$ bước của GMRES từ $x_0$, thay $x_0$ bằng $x_m$, và lặp lại. Mỗi $m$ bước lập thành một chu kỳ.
+:::
+
+::: lean def:gmr-restarted
 :::
 
 Bộ nhớ là $m + 1$ vectơ, và một chu kỳ tốn khoảng $2 n m^2$ phép toán ngoài $m$ phép nhân. Phần dư vẫn không tăng, vì mỗi chu kỳ bắt đầu từ bước lặp cuối. Nhưng mỗi chu kỳ quên không gian Krylov của chu kỳ trước, và phương pháp có thể đình trệ.
@@ -36,6 +39,9 @@ Một cách thứ hai để chọn $x_k \in x_0 + \mathcal{K}_k$ là điều ki�
 
 ::: definition def:gmr-fom (Phương pháp trực giao hóa đầy đủ)
 **Phương pháp trực giao hóa đầy đủ**, FOM, lấy $x_k = x_0 + V_k y_k$ với $H_k y_k = \beta e_1$, khi $H_k$ khả nghịch.
+:::
+
+::: lean def:gmr-fom
 :::
 
 Khi đó $V_k^{\mathsf T} r_k = \beta e_1 - H_k y_k = 0$ theo @eq:gmr-residual. FOM là phương pháp tương tự của phương pháp gradient liên hợp cho Arnoldi, và với $A$ đối xứng xác định dương nó chính là phương pháp gradient liên hợp. Chuẩn phần dư của nó là $h_{k + 1, k} \lvert e_k^{\mathsf T} y_k \rvert$, và nó liên hệ với GMRES qua các côsin của @prop:gmr-givens-residual [@saad2003]:

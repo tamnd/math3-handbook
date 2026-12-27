@@ -12,6 +12,9 @@ The coordinate format, or [triplet format]{.idx}, stores three arrays `Row`, `Co
 Let $A$ be an $n \times n$ matrix, with rows and columns counted from 0. The **compressed sparse row format** of $A$ is three arrays. `Val` holds the stored values row by row, and `Col[p]` is the column of `Val[p]`. `RowPtr` has length $n + 1$, with `RowPtr[0]` $= 0$, and the entries of row $i$ are those with $\mathrm{RowPtr}[i] \le p < \mathrm{RowPtr}[i + 1]$. So `RowPtr[n]` $= \operatorname{nnz}(A)$. In each row the columns are in increasing order.
 :::
 
+::: lean def:spm-csr
+:::
+
 The short name is CSR. @fig:spm-csr shows the arrays of a matrix of order 5.
 
 ::: figure fig:spm-csr {fig=c3-spm-csr width=0.95}

@@ -4902,6 +4902,78 @@
     vi: []
   home: P5/07-channel-capacity/08-cpty-redundancy
   prerequisites: [channel-capacity, divergence-finite-laws]
+- id: fano-inequality
+  term:
+    en: Fano's inequality
+    vi: bất đẳng thức Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/02-cnvs-inequality
+  prerequisites: [conditional-entropy-variable, information-markov-triple]
+- id: channel-code
+  term:
+    en: channel code
+    vi: mã cho kênh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [discrete-memoryless-channel]
+- id: maximal-error-code
+  term:
+    en: maximal error of a code
+    vi: sai số lớn nhất của một mã
+  forms:
+    en: [maximal error of the code]
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code]
+- id: achievable-rate
+  term:
+    en: achievable rate
+    vi: tốc độ đạt được
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/03-cnvs-codes
+  prerequisites: [channel-code, maximal-error-code]
+- id: weak-converse
+  term:
+    en: weak converse
+    vi: phần đảo yếu
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/04-cnvs-converse
+  prerequisites: [fano-inequality, channel-code, channel-capacity]
+- id: feedback-code
+  term:
+    en: feedback code
+    vi: mã có phản hồi
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/05-cnvs-feedback
+  prerequisites: [channel-code]
+- id: strong-converse
+  term:
+    en: strong converse
+    vi: phần đảo mạnh
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/06-cnvs-strong-converse
+  prerequisites: [channel-code, channel-capacity]
+- id: fano-method
+  term:
+    en: Fano's method
+    vi: phương pháp Fano
+  forms:
+    en: []
+    vi: []
+  home: P5/08-fano-converse/07-cnvs-minimax
+  prerequisites: [fano-inequality]
 
 # P6 Stochastic Calculus, Chapter 1
 - id: finite-variation-process

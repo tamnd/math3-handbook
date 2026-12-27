@@ -64,8 +64,8 @@ def steps(x0=-3.5, x1=3.5):
 
 
 ALT = ("Two panels. (a) A staircase with steps a third apart against a dashed S-shaped curve over -3.5 to 3.5, with "
-       "the largest vertical gap marked at a jump just below 0. (b) Two rows of points against log10 n from 1 to 4: "
-       "the row for p = 0.1 rises from 0.75 to 0.84, below a dashed line at 1.30, and the row for p = 0.5 stays near "
+       "the largest vertical gap marked at the jump at 0. (b) Two rows of points against log10 n from 1 to 4: the "
+       "row for p = 0.1 rises from 0.75 to 0.84, below a dashed line at 1.30, and the row for p = 0.5 stays near "
        "0.4, below a dashed line at 0.47.")
 
 

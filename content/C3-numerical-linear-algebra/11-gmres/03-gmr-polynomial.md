@@ -8,6 +8,9 @@ Each vector of $\mathcal{K}_k(A, r_0)$ is $q(A) r_0$ for a polynomial $q$ of deg
 Let $\mathcal{P}_k^0$ be the set of the real polynomials $p$ of degree at most $k$ with $p(0) = 1$. The **residual polynomial** of step $k$ of GMRES is the $p_k \in \mathcal{P}_k^0$ with $r_k = p_k(A) r_0$.
 :::
 
+::: lean def:gmr-residual-polynomial
+:::
+
 So GMRES solves a problem of approximation,
 $$ \lVert r_k \rVert = \min_{p \in \mathcal{P}_k^0} \lVert p(A) r_0 \rVert . $$ {#eq:gmr-minpoly}
 Conjugate gradients solves the same problem in the $A$-norm of the error (@prop:itm-cg-polynomial).
@@ -18,6 +21,9 @@ The residual norms of GMRES do not increase. If $d$ is the degree of the minimal
 
 ::: proof
 $\mathcal{P}_{k - 1}^0 \subseteq \mathcal{P}_k^0$, so the minimum in @eq:gmr-minpoly does not increase with $k$. Let $\mu$ be the monic polynomial of degree $d$ with $\mu(A) r_0 = 0$. If $\mu(0) = 0$, then $\mu(z) = z \nu(z)$, and $A \nu(A) r_0 = 0$ gives $\nu(A) r_0 = 0$ with $\deg \nu < d$, which contradicts the choice of $d$. So $p = \mu / \mu(0)$ lies in $\mathcal{P}_d^0$ and $p(A) r_0 = 0$.
+:::
+
+::: lean prop:gmr-finite
 :::
 
 ## Bounds by the eigenvalues

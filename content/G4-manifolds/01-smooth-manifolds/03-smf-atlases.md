@@ -123,12 +123,15 @@ From now on, a manifold means a smooth manifold, and a chart of a manifold means
 
 ## Two structures on the line
 
-::: proposition prop:smf-cube-root (The chart $t^3$) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-cube-root (The chart $t^3$)
 The maps $\varphi(t) = t$ and $\psi(t) = t^3$ are charts of $\mathbb{R}$ with the domain $\mathbb{R}$. Each one is a smooth atlas by itself, and the two are not smoothly compatible. So they give two different smooth structures on $\mathbb{R}$.
 :::
 
 ::: proof
 The map $\psi$ is a continuous bijection of $\mathbb{R}$ with the continuous inverse $t \mapsto t^{1/3}$, so it is a homeomorphism, and $(\mathbb{R}, \psi)$ is a chart. An atlas with one chart is a smooth atlas, since the transition map of a chart to itself is the identity. The transition map $\varphi \circ \psi^{-1}(t) = t^{1/3}$ has the difference quotient $h^{1/3}/h = h^{-2/3}$ at $0$, which is not bounded as $h \to 0$. So it is not differentiable at $0$, and the charts are not compatible. By @thm:smf-maximal-atlas, the two maximal atlases are different.
+:::
+
+::: lean prop:smf-cube-root
 :::
 
 @fig:smf-cube-root shows the two transition maps. The cube root has a vertical tangent at $0$. The two structures are different sets of charts. Chapter 2 shows that the map $t \mapsto t^{1/3}$ is a diffeomorphism from $\mathbb{R}$ with the chart $\psi$ to $\mathbb{R}$ with the chart $\varphi$, so the two manifolds are the same up to diffeomorphism.

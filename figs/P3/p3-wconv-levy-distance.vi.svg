@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="147.67pt" viewBox="0 0 374.29 147.67">
 <!-- figure p3-wconv-levy-distance from figs/P3/p3-wconv-levy-distance.py, function levy_distance; fig:wconv-levy-distance -->
-<metadata id="m3-figure">{"name": "p3-wconv-levy-distance", "source": "figs/P3/p3-wconv-levy-distance.py", "function": "levy_distance", "labels": ["fig:wconv-levy-distance"], "sha256": "501b1dc679fed32feb03b7cd021ab58b23fb9bb3acbd5f4ec1e3b15dc2f5c70c", "alt": "Two panels of distribution functions over -3 to 4. (a) Two S-shaped curves, one shifted right by 1, with a small shaded square of side about 0.28 that fits between them near the middle. (b) An S-shaped curve with two dashed copies above and below it, and a staircase that stays between the dashed copies."}</metadata>
+<metadata id="m3-figure">{"name": "p3-wconv-levy-distance", "source": "figs/P3/p3-wconv-levy-distance.py", "function": "levy_distance", "labels": ["fig:wconv-levy-distance"], "sha256": "98c75c16cf2c701223efc8d3ad1f7c06b6c3471a675c26e155a9936c4f34faf7", "alt": "Two panels of distribution functions over -3 to 4. (a) Two S-shaped curves, one shifted right by 1, with a small shaded box, about 0.28 wide and 0.28 high in the units of the axes, that fits between them near the middle. (b) An S-shaped curve with two dashed copies above and below it, and a staircase that stays between the dashed copies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

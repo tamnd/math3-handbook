@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.63pt" height="136.41pt" viewBox="0 0 373.63 136.41">
 <!-- figure p2-cint-stabilize from figs/P2/p2-cint-stabilize.py, function stabilize; fig:cint-stabilize -->
-<metadata id="m3-figure">{"name": "p2-cint-stabilize", "source": "figs/P2/p2-cint-stabilize.py", "function": "stabilize", "labels": ["fig:cint-stabilize"], "sha256": "324f8652a9aaf1716a23310b60dc93b92b9e2e2eb2b93ce14e8287182ffee720", "alt": "Two curves against p from 0 to 1. The standard deviation of p hat is an arch that is 0 at both ends and highest, 0.091, at one half. The standard deviation of arcsin of the square root of p hat stays close to a dashed horizontal line at 0.091 over most of the range and falls only near the ends."}</metadata>
+<metadata id="m3-figure">{"name": "p2-cint-stabilize", "source": "figs/P2/p2-cint-stabilize.py", "function": "stabilize", "labels": ["fig:cint-stabilize"], "sha256": "d07c0daa425f939345176c7d2b5f681e7582eed6f21dfdda2eef406d1d21492c", "alt": "Two curves against p from 0 to 1. The standard deviation of p hat is an arch that is 0 at both ends and highest, 0.091, at one half. The standard deviation of arcsin of the square root of p hat stays close to a dashed horizontal line at 0.091 in the middle of the range, rises to about 0.12 near p equal to 0.04 and 0.96, and falls steeply at the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

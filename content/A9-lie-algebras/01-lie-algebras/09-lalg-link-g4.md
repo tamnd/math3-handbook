@@ -14,7 +14,7 @@ For the [[matrix-lie-group|matrix Lie groups]] of G4, @prop:lgp-commutator shows
 
 ## Homomorphisms and subgroups {#sec:lalg-link-g4-subgroups link=G4}
 
-A smooth homomorphism of Lie groups has a derivative at the identity, and @thm:lgp-homomorphism shows that this derivative is a homomorphism of Lie algebras. In the other direction, @prop:lgp-subalgebra builds from each Lie subalgebra of the Lie algebra of $G$ a connected subgroup of $G$ with that Lie algebra. So the subalgebras of Section 1.4 match the connected subgroups.
+A smooth homomorphism of Lie groups has a derivative at the identity, and @thm:lgp-homomorphism shows that this derivative is a homomorphism of Lie algebras. In the other direction, @prop:lgp-subalgebra builds from each Lie subalgebra of the Lie algebra of $G$ a connected subgroup of $G$ with that Lie algebra. G4 gives a sketch of the proof, and Chapter 4 of G12 Lie Groups gives the whole proof. So the subalgebras of Section 1.4 match the connected subgroups.
 
 The match is not perfect, since different groups can have the same Lie algebra. G4 builds a homomorphism from $SU(2)$, the unit quaternions, onto $SO(3)$ with kernel $\{\pm 1\}$ (@thm:lgp-su2-so3). Its derivative is an isomorphism of Lie algebras, and @exr:lalg-su2 finds it by matrices. The two groups differ in their centers and their fundamental groups, but not in their Lie algebras.
 

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/05-rsa-encryption/solutions.md
-source_hash: "1a4540dc"
+source_hash: "39a48ee3"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,12 @@ reviewed_by: ""
 3. Khoảng một phần ba số bit, $2048/3 \approx 682$, ít hơn một chút khi $\epsilon > 0$.
 :::
 
+::: answer chk:rsac-padding
+1. Điểm $4048$ không phải là $2024$, nên trong mô hình, $H(4048)$ là một xâu phân phối đều, độc lập với $H(2024)$. Để dùng hệ thức $4048 = 2 \cdot 2024$, kẻ tấn công phải biết căn $2024$ của $c^*$, và truy vấn $H(2024)$ của kẻ tấn công là biến cố $Q$ của chứng minh.
+2. Thuật toán trả lời $T[c]$, và chọn ô này nếu ô này mới. Một truy vấn $u$ về sau với $u \equiv c^d$ nhận $T[u^e \bmod N] = T[c]$, cùng một ô.
+3. $n = 2048 - 256 - 256 = 1536$ bit. Số hạng bằng $2^{40}/2^{256} = 2^{-216}$.
+:::
+
 ::: answer chk:rsac-rabin
 1. Các phần tử khả nghịch $2$, $5$, $16$ và $19$. Cặp $2, 5$ không có dạng $x, -x$, và $\gcd(5 - 2, 21) = 3$.
 2. Số $1048565 = N - 2024 \equiv -2024$, và $(-x)^2 = x^2$.
@@ -71,6 +77,12 @@ Một căn có dạng $x = b + 1013 h$ với $b = x \bmod 1013$ và $h = 849 (a 
 - Cặp $(-1, -1)$: $x = 1032246$, và $\gcd(1032245, N) = 1$.
 
 Đây là bốn góc của @fig:rsac-square-roots. Các căn $\pm 1$ chỉ cho các ước tầm thường.
+:::
+
+::: solution exr:rsac-oaep-invert
+1. Định nghĩa $\Psi(s, t) = (s \oplus G(t \oplus H(s)),\ t \oplus H(s))$. Bắt đầu từ $(M, r)$, nên $s = M \oplus G(r)$ và $t = r \oplus H(s)$. Khi đó $t \oplus H(s) = r$, và $s \oplus G(r) = M$, nên $\Psi(s, t) = (M, r)$. Bắt đầu từ $(s, t)$ và đặt $(M, r) = \Psi(s, t)$, nên $r = t \oplus H(s)$ và $M = s \oplus G(r)$. Khi đó $M \oplus G(r) = s$, và $r \oplus H(s) = t$, nên ánh xạ biến $(M, r)$ thành $(s, t)$. Hai ánh xạ là ngược của nhau, nên cả hai đều là song ánh. Ta không dùng tính chất nào của $G$ và $H$, như trong @prop:owfn-feistel: mỗi bước cộng thêm một hàm của phần kia, và chính hàm đó xóa phần đã cộng.
+
+2. Một thông điệp có $n = 10 - 4 - 2 = 4$ bit, nên có $16$ thông điệp. Một xâu $s \,\|\, t$ qua được phép kiểm tra khi và chỉ khi $\Psi(s, t) = (M, r)$ có một khối $M$ tận cùng bằng hai số 0. Có $2^4$ khối $M$ như vậy và $2^4$ giá trị của $r$, và song ánh của phần 1 cho $2^8 = 256$ xâu qua được phép kiểm tra. Số xâu này là $256/1024 = 1/4 = 2^{-k_1}$ của tất cả các xâu. Chương trình vẽ @fig:rsac-oaep kiểm tra số đếm này với 20 cặp $G$, $H$ ngẫu nhiên.
 :::
 
 ::: solution exr:rsac-one-message
@@ -129,6 +141,18 @@ Vì $1259 \cdot 1033 = 1300547$, cuộc tấn công trả về $d = 11$, $p = 12
 3. Ta có $N^{1/4} \approx 33.77$, nên $N^{1/4}/3 \approx 11.26 > 11$. Không dùng số thập phân: $d < N^{1/4}/3$ có nghĩa là $81 d^4 < N$, và $81 \cdot 11^4 = 1185921 < 1300547$. Khóa nằm trong cận của @thm:rsac-wiener, gần biên của cận. Khi đó $kN - ed = 9103829 - 9087793 = 16036$, và
 $$ \left| \frac{e}{N} - \frac{k}{d} \right| = \frac{kN - ed}{dN} = \frac{16036}{14306017} \approx 0.00112 , $$
 nhỏ hơn $1/(2 \cdot 11^2) = 1/242 \approx 0.00413$, đúng như chứng minh của @thm:rsac-wiener dự đoán.
+:::
+
+::: solution exr:rsac-kem-plain-hash
+1. Cả $c'$ và $c^*$ đều nằm trong $\{0, \ldots, N - 1\}$. Nếu hai số này bằng nhau, thì $(2x^*)^e \equiv x^{*e}$, và vì phép lũy thừa là một hoán vị (@lem:rsac-carmichael), $2x^* \equiv x^*$, nên $x^* \equiv 0$, và số này không phải là phần tử khả nghịch. Vậy $c' \ne c^*$, và truy vấn được phép. Câu trả lời của truy vấn là $H(c'^d \bmod N)$, và $c'^d \equiv (2x^*)^{ed} \equiv 2x^*$, nên $k' = (2x^* \bmod N) \bmod 2^\ell$. Với khóa mẫu, $c' = 8 \cdot 461920 \bmod N = 598619$, như trong @ex:rsac-rsa-kem, và $k' = 4048 \bmod 256 = 208$.
+
+2. Đặt $w = 2x^* \bmod N$. Nếu $2x^* < N$, thì $w = 2x^*$ là số chẵn. Trong trường hợp ngược lại, $w = 2x^* - N$ là số lẻ, vì $N$ lẻ. Vì $\ell \ge 1$, $k' = w \bmod 2^\ell$ có cùng tính chẵn lẻ với $w$, nên tính chẵn lẻ của $k'$ cho biết trường hợp nào xảy ra. Nếu $k'$ chẵn, thì $k' = 2x^* \bmod 2^\ell = 2(x^* \bmod 2^{\ell - 1})$, và $x^* \bmod 2^{\ell - 1} = k'/2$. Nếu $k'$ lẻ, thì $2x^* = w + N \equiv k' + N \pmod{2^\ell}$, số $(k' + N) \bmod 2^\ell$ là số chẵn, và $x^* \bmod 2^{\ell - 1} = ((k' + N) \bmod 2^\ell)/2$. Trong ví dụ, $k' = 208$ là số chẵn, và $x^* \bmod 128 = 104$. Thật vậy, $2024 = 15 \cdot 128 + 104$.
+
+3. Kẻ tấn công nhận $c^*$ và $k_\beta$, gửi $c'$, và tính $v = x^* \bmod 2^{\ell - 1}$ theo phần 2. Kẻ tấn công trả về $\beta' = 0$ nếu $k_\beta \bmod 2^{\ell - 1} = v$, và trả về $\beta' = 1$ trong trường hợp ngược lại. Nếu $\beta = 0$, thì $k_0 = x^* \bmod 2^\ell$, nên phép thử đúng và $\beta' = 0$. Nếu $\beta = 1$, thì $k_1$ phân phối đều, và phép thử đúng với xác suất $2^{1 - \ell}$. Vậy
+$$ \Pr[\beta' = \beta] = \tfrac12 \cdot 1 + \tfrac12 (1 - 2^{1 - \ell}) = 1 - 2^{-\ell} , $$
+và lợi thế là $\frac12 - 2^{-\ell}$.
+
+4. Bước 1 không đúng. Bước này thay $H(x^*)$ bằng một xâu mới $h^*$ và khẳng định rằng chỉ truy vấn $x^*$ đến $H$ mới có thể cho thấy sự thay đổi. Điều này dùng sự kiện thứ nhất của @sec:hmsg-random-oracle: một giá trị mà không ai hỏi thì phân phối đều và độc lập với mọi thứ khác. Với $x \bmod 2^\ell$, giá trị $H(2x^*)$, mà truy vấn mở gói làm lộ ra, xác định $\ell - 1$ bit của $H(x^*)$. Bước 3 cũng không đúng, vì kẻ tấn công tự tính $H$ và $\mathcal{B}$ không thấy truy vấn nào.
 :::
 
 ::: solution exr:rsac-rabin-redundancy

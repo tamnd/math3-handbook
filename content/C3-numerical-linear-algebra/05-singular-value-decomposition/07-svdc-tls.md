@@ -10,6 +10,9 @@ $$ \min \bigl\lVert [\Delta A, \; \Delta b] \bigr\rVert_F \quad \text{subject to
 A vector $x$ that solves the constraint with a minimal correction is a total least squares solution $x_{\mathrm{TLS}}$.
 :::
 
+::: lean def:svdc-tls
+:::
+
 Write $C = [A, \; b]$, of size $m \times (n + 1)$, and $\Delta C = [\Delta A, \; \Delta b]$. The constraint says $(C + \Delta C) z = 0$ for $z = (x, -1)$. So we look for the nearest matrix to $C$ with a null vector whose last entry is not 0. By @thm:eckart-young the nearest matrix of rank $n$ comes from the last singular triple of $C$.
 
 ::: theorem thm:svdc-tls (Solution of total least squares) {lean="none: the proof needs the Eckart-Young theorem for the matrix [A, b] and the interlacing of the singular values of A and of [A, b], and Mathlib has neither"}

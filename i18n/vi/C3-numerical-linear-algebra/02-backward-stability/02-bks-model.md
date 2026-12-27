@@ -1,7 +1,7 @@
 ---
 title: Mô hình của số học
 source: content/C3-numerical-linear-algebra/02-backward-stability/02-bks-model.md
-source_hash: "f066f346"
+source_hash: "d81c0b58"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ trong đó, ở 2 tới 4, mọi chỉ số xuất hiện đều thỏa $(\text{
 2. Tích và thương của hai tích là các tích của $k + j$ thừa số $(1 + \delta)^{\pm 1}$, nên phần 1 áp dụng cho chúng.
 3. Vì $1 + \gamma_k = 1/(1 - ku)$, vế trái là $(1 + \gamma_k)(1 + \gamma_j) - 1 = 1/((1 - ku)(1 - ju)) - 1$. Mà $(1 - ku)(1 - ju) = 1 - (k + j)u + kju^2 \ge 1 - (k + j) u$, nên vế trái không quá $1/(1 - (k + j)u) - 1 = \gamma_{k + j}$.
 4. Thứ nhất, $j \gamma_k = jku/(1 - ku) \le jku/(1 - jku) = \gamma_{jk}$. Thứ hai, $\gamma_k + u = (ku + u - ku^2)/(1 - ku) \le (k + 1)u/(1 - ku) \le (k + 1)u/(1 - (k + 1)u) = \gamma_{k + 1}$.
+:::
+
+::: lean lem:bks-gamma-rules
 :::
 
 Phép thử `TestGammaRules` kiểm tra các quy tắc 3 và 4 cho bốn định dạng của @sec:bks-model và cho $k$ và $j$ tới 20. @exr:bks-lean-gamma-two kiểm tra trường hợp $n = 2$ của phần 1 với cả hai số mũ bằng $+1$ trong Lean. Trong thực hành, $nu$ rất nhỏ: trong độ chính xác kép, $\gamma_n \le 1.01 \, nu$ với $n \le 10^{13}$. Khi đó $\gamma_n$ bằng $nu$ ở mọi chữ số có ý nghĩa, và các cận của tập sách này được đọc là “$n$ lần làm tròn có cỡ tương đối $u$”.

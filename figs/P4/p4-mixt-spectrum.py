@@ -19,10 +19,10 @@ MULT = [math.comb(M, k) for k in range(M + 1)]
 assert sum(MULT) == 2 ** M
 assert f"{1 - CYCLE[1]:.4f}" == "0.0245"
 
-ALT = ("Two rows of bars over the interval from 0 to 1. The upper row has the 11 different eigenvalues of the lazy "
-       "walk on the cycle of 20 states, crowded near 0 and near 1, with the gap 0.0245 at the right end. The lower "
-       "row has the 9 eigenvalues of the lazy walk on the hypercube of dimension 8, equally spaced with the gap one "
-       "eighth. The height of a bar shows the multiplicity.")
+ALT = ("Two panels with bars over the interval from 0 to 1. Panel a has the 11 different eigenvalues of the lazy "
+       "walk on the cycle of 20 states, crowded near 0 and near 1, with the gap 0.0245 at the right end. Panel b has "
+       "the 9 eigenvalues of the lazy walk on the hypercube of dimension 8, equally spaced with the gap one eighth. "
+       "The height of a bar shows the multiplicity.")
 
 
 @figure("p4-mixt-spectrum", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
