@@ -2,7 +2,7 @@
 title: The equilibrium density
 ---
 
-Take a long metal cylinder with the cross-section $\Gamma$, and put a unit charge on each unit of its length. The charges move until no force along the metal acts on them. Then the potential is constant on $\Gamma$, and so it is constant in $\Omega$. The density of this charge is the function $\psi_0$ of @thm:layr-neumann. It decided for which $g$ the Neumann problem has a solution, and it gave the value at infinity in the outer Dirichlet problem.
+Take a long metal cylinder with the cross-section $\Gamma$, and put a unit charge on each unit of its length. The charges move until no force along the metal acts on them. Then the potential is constant on $\Gamma$, and so it is constant in $\Omega$. The density of this charge is the function $\psi_0$ of @thm:layr-neumann. Two solutions of the equation of the Neumann problem inside differ by a multiple of it, and it gave the value at infinity in the outer Dirichlet problem.
 
 ::: theorem thm:layr-equilibrium (The equilibrium density) {lean="none: the library has no layer potentials and no logarithmic capacity"}
 1. There is exactly one $\psi_0 \in C(\Gamma)$ with $K'\psi_0 = - \frac12 \psi_0$ and $\int_\Gamma \psi_0 \, ds = 1$.

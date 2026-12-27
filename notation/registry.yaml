@@ -633,6 +633,8 @@ symbols:
     concept: permutation-sign
     volume: A1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the sign -1, 0 or 1 of an element of an ordered field'
       - scope: N8/08-tempered-distributions
         meaning: the sign function on R, with the value -1 for x < 0, 0 for x = 0 and 1 for x > 0
       - scope: P6
@@ -950,6 +952,8 @@ symbols:
     concept: rayleigh-quotient
     volume: A1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the field R[x]/(x^2 + 1) for a field R in which -1 is not a square, with i the class of x, as R(i)'
       - scope: P5/07-channel-capacity
         meaning: 'the price for not knowing which source of a finite family is at work, as R(\Theta)'
         concept: redundancy-capacity
@@ -3399,6 +3403,9 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the number of changes of sign in a Sturm chain at a point a, as V(a), and at the two ends of the line, as V(\pm\infty)'
+        concept: sturm-theorem
       - scope: P5/09-channel-coding
         meaning: 'the variance of the information density for the input law p, as V(p, W)'
         concept: channel-dispersion
@@ -3718,6 +3725,9 @@ symbols:
         concept: compression-set-family
       - scope: F14/12-deligne-theorem
         meaning: 'the Schur functor of a partition \lambda, as S_\lambda(X), the image of the idempotent e_\lambda on X^{\otimes n}'
+      - scope: F8/07-types-saturation
+        meaning: 'the space of the complete types in n variables over a set A, as S_n(A)'
+        concept: type-space
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -4396,6 +4406,8 @@ symbols:
     concept: interior
     volume: N2
     local:
+      - scope: F8/06-real-closed-fields
+        meaning: 'the interior of a set A of R^n for a real closed field R, in the topology of the open boxes'
       - meaning: the interior of a set A of a metric space
         scope: N3
       - meaning: the interior of a set A of a topological space
@@ -8124,6 +8136,10 @@ symbols:
     meaning: the upper half-plane Im z > 0 with the hyperbolic distance
     concept: half-plane-model
     volume: G2
+    local:
+      - scope: F8/07-types-saturation
+        meaning: 'the big model of a complete theory, a saturated model of a size larger than each set in use'
+        concept: big-model
   # G2 Classical Geometry, Chapter 12
   - latex: 'G / H'
     meaning: the set of the left cosets gH of a subgroup H of G, on which G acts by left multiplication
@@ -19194,6 +19210,18 @@ symbols:
   - latex: '\mathcal{L}^+'
     meaning: 'the language \mathcal{L} with a new predicate for each formula'
     volume: F8
+  # F8 Model Theory, Chapter 6
+  - latex: '\mathcal{L}_{\mathrm{or}}'
+    meaning: 'the language \{0, 1, +, -, \cdot, <\} of ordered rings'
+    volume: F8
+  - latex: '\operatorname{RCF}'
+    meaning: 'the theory of the real closed ordered fields'
+    concept: real-closed-field
+    volume: F8
+  - latex: 'K^{\mathrm{a}}'
+    meaning: 'the elements of a real closed field R that are algebraic over a subfield K, a real closure of K'
+    concept: real-closure
+    volume: F8
   # G16 Symplectic Geometry, Chapter 6
   - latex: 'P/G'
     meaning: 'the space of the orbits of an action of a group G on a manifold P'
@@ -19340,6 +19368,31 @@ symbols:
     meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
     concept: cross-validation
     volume: P7
+  # F8 Model Theory, Chapter 5
+  - latex: '\operatorname{ACF}'
+    meaning: 'the theory of the algebraically closed fields, of any characteristic'
+    volume: F8
+  - latex: '\operatorname{prem}(.)'
+    meaning: 'the pseudo-remainder of a polynomial g by a polynomial p in one variable, as \operatorname{prem}(g, p)'
+    volume: F8
+  - latex: 'G_F'
+    meaning: 'the product of the linear forms t - a \cdot u over the points a of a finite set F'
+    volume: F8
+  - latex: 'd_F'
+    meaning: 'the code of a finite set F of points, the tuple of the coefficients of G_F'
+    volume: F8
+  # F8 Model Theory, Chapter 7
+  - latex: '\operatorname{tp}(.)'
+    meaning: 'the complete type of a tuple b over a set A, as \operatorname{tp}(b/A)'
+    concept: complete-type
+    volume: F8
+  - latex: '\operatorname{qftp}(.)'
+    meaning: 'the quantifier-free type of a tuple b, the set of the quantifier-free formulas that b satisfies'
+    volume: F8
+  - latex: '[\varphi]'
+    meaning: 'the set of the complete types that contain the formula \varphi, a basic open set of a space of types'
+    concept: type-space
+    volume: F8
   # N23 Special Functions, Chapter 8
   - latex: '\lambda_n(.)'
     meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'

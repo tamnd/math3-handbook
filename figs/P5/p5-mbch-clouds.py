@@ -28,9 +28,9 @@ assert all(math.dist(SENT, w) < WEAK - 0.1 for w in BIG)
 assert all(math.dist(SENT, w) > 2 * STRONG for w in BIG if w != SENT)
 
 ALT = ("Two panels. Left: four circles that do not meet, each with a cross in the centre and six dots around it. A "
-       "thin line joins one cross to the label u(m2), and another one joins a dot to the label x(m1, m2). Right: one such cloud, larger. One dot is the "
-       "sent word. A small disk around it holds no other dot and has the label Y. A large disk around it holds the "
-       "cross and all six dots and has the label Z.")
+       "thin line joins one cross to the label u^n(m2), and another one joins a dot to the label x^n(m1, m2). Right: one such cloud, larger. One dot is the "
+       "sent word. A small disk around it holds no other dot and has the label Y^n. A large disk around it holds the "
+       "cross and all six dots and has the label Z^n.")
 
 
 def cross(c, p, s, color="ink"):
