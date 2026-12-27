@@ -1,115 +1,187 @@
 package posterior
 
 import (
-	"fmt"
 	"math"
 	"math/rand/v2"
 	"testing"
 )
 
-func TestShow(t *testing.T) {
-	for _, n := range []int{10, 100, 1000, 10000} {
-		fmt.Printf("dist %d %.5f %.5f\n", n, CoinDistance(n, 3*n/10, 1, 1), CoinDistance(n, 3*n/10, 20, 5))
+const z975 = 1.959964
+
+// near wants got to round to the printed number: tol is half a unit of its
+// last digit.
+func near(t *testing.T, name string, got, want, tol float64) {
+	t.Helper()
+	if !(math.Abs(got-want) <= tol*(1+1e-9)) {
+		t.Errorf("%s: got %.7g, the text has %g", name, got, want)
 	}
-	fmt.Printf("k0=5 %.4f k0=6 %.4f\n", 2*Phi(-math.Sqrt(5)/2), 2*Phi(-math.Sqrt(6)/2))
-	for _, f := range []Interval{Credible(1, 1), Credible(20, 5), Wald} {
-		lo, hi := f(100, 30)
-		a, b := f(20, 3)
-		c, d := f(10, 3)
-		fmt.Printf("30/100 %.4f %.4f 3/20 %.4f %.4f 3/10 %.4f %.4f\n", lo, hi, a, b, c, d)
+}
+
+// both checks the two ends of an interval.
+func both(t *testing.T, name string, f Interval, n, k int, lo, hi, tol float64) {
+	t.Helper()
+	a, b := f(n, k)
+	near(t, name+", lower end", a, lo, tol)
+	near(t, name+", upper end", b, hi, tol)
+}
+
+// Section 11.1, and the constant of the dotted line of Section 11.4.
+func TestOpening(t *testing.T) {
+	for _, r := range []struct {
+		n             int
+		uniform, carl float64
+	}{{10, 0.0843, 0.8890}, {100, 0.0243, 0.7365}, {1000, 0.0074, 0.3237}, {10000, 0.0023, 0.1071}} {
+		near(t, "distance, uniform prior", CoinDistance(r.n, 3*r.n/10, 1, 1), r.uniform, 0.00005)
+		near(t, "distance, prior Beta(20, 5)", CoinDistance(r.n, 3*r.n/10, 20, 5), r.carl, 0.00005)
 	}
-	fmt.Printf("median 31,71 %.4f mean %.4f\n", BetaQuantile(0.5, 31, 71), 31.0/102)
-	s := 0.0
-	for k := 59; k <= 100; k++ {
-		s += Binomial(100, k, 0.5)
+	near(t, "distance times sqrt n", 100*CoinDistance(10000, 3000, 1, 1), 0.233, 0.0005)
+	both(t, "Ann, 30 of 100", Credible(1, 1), 100, 30, 0.219, 0.396, 0.0005)
+	both(t, "Bob, 30 of 100", Wald, 100, 30, 0.210, 0.390, 0.0005)
+}
+
+// Sections 11.2 and 11.3.
+func TestPriorsAndTests(t *testing.T) {
+	mean := func(a, b, n, k float64) float64 { return (a + k) / (a + b + n) }
+	near(t, "mean, uniform prior, n = 10", mean(1, 1, 10, 3), 0.333, 0.0005)
+	near(t, "mean, prior Beta(20, 5), n = 10", mean(20, 5, 10, 3), 0.657, 0.0005)
+	near(t, "mean, uniform prior, n = 100", mean(1, 1, 100, 30), 0.304, 0.0005)
+	near(t, "mean, prior Beta(20, 5), n = 100", mean(20, 5, 100, 30), 0.400, 0.0005)
+	near(t, "error for n = 5", 2*Phi(-math.Sqrt(5)/2), 0.2636, 0.00005)
+	near(t, "error for n = 6", 2*Phi(-math.Sqrt(6)/2), 0.2207, 0.00005)
+}
+
+// Sections 11.5 and 11.6.
+func TestHypothesisAndWrongModel(t *testing.T) {
+	near(t, "posterior chance of theta <= 1/2", BetaCDF(0.5, 60, 42), 0.0364, 0.00005)
+	near(t, "p-value from the score", Phi(-1.8), 0.0359, 0.00005)
+	near(t, "coverage with the variance 4", 2*Phi(z975/2)-1, 0.6729, 0.00005)
+	near(t, "coverage with the variance 1/4", 2*Phi(2*z975)-1, 0.9999, 0.00005)
+	near(t, "coverage in the regression", 2*Phi(z975*math.Sqrt(1.8/4.5))-1, 0.785, 0.0005)
+}
+
+// Section 11.7 and the exercise on the prior of Jeffreys.
+func TestEvidence(t *testing.T) {
+	e, l, s := LogBayesFair(100, 36)
+	near(t, "ln B_10, exact", e, 1.8481, 0.00005)
+	near(t, "ln B_10, Laplace", l, 1.8553, 0.00005)
+	near(t, "ln B_10, Schwarz", s, 1.6703, 0.00005)
+	near(t, "chance of the fair coin", 1/(1+math.Exp(e)), 0.1361, 0.00005)
+	near(t, "quotient, n = 100", math.Exp(l-e), 1.007, 0.0005)
+	x, y := LogEvidence(10, 3)
+	near(t, "quotient, n = 10", math.Exp(y-x), 1.066, 0.0005)
+	p := 0.0
+	for k := range 37 {
+		p += 2 * Binomial(100, k, 0.5)
 	}
-	fmt.Printf("p<=1/2 given 59: %.4f, pvalue %.4f normal %.4f\n", BetaCDF(0.5, 60, 42), s, Phi(-1.8))
-	fmt.Printf("sandwich %.5f %.5f\n", 2*Phi(0.979982)-1, 2*Phi(1.959964*math.Sqrt(1.8/4.5))-1)
-	for _, c := range [][2]int{{10, 3}, {100, 36}, {1000, 360}} {
-		e, l, w := LogBayesFair(c[0], c[1])
-		x, y := LogEvidence(c[0], c[1])
-		fmt.Printf("%v lnB %.4f %.4f %.4f fair %.4f ratio %.4f evidence %.5g %.5g\n", c, e, l, w, 1/(1+math.Exp(e)), math.Exp(y-x), math.Exp(x), math.Exp(y))
+	near(t, "two-sided p-value", p, 0.0066, 0.00005)
+	x, y = LogBayesJeffreys(100, 36)
+	near(t, "ln B_10, Jeffreys, exact", x, 1.4419, 0.00005)
+	near(t, "ln B_10, Jeffreys, Laplace", y, 1.4445, 0.00005)
+	near(t, "gain of the best coin", 36*math.Log(0.72)+64*math.Log(1.28), 3.9729, 0.00005)
+	near(t, "ln 10", math.Log(10), 2.30, 0.005)
+}
+
+// Section 11.8 and the exercise on the unknown start.
+func TestJump(t *testing.T) {
+	near(t, "exact tail", math.Pow(0.9, 10), 0.3487, 0.00005)
+	near(t, "exponential tail", math.Exp(-10.0/9), 0.3292, 0.00005)
+	near(t, "exact end", 0.9*math.Pow(0.05, -0.1), 1.214, 0.0005)
+	near(t, "exponential end", 0.9-0.09*math.Log(0.05), 1.170, 0.0005)
+	near(t, "tail for n = 20", math.Pow(0.9, 20), 0.1216, 0.00005)
+	near(t, "error of the median", 1+(1-math.Ln2)*(1-math.Ln2), 1.094, 0.0005)
+	near(t, "coverage at the edge", 1/1.05, 0.952, 0.0005)
+}
+
+// The tables of Section 11.9 and of the exercise on a small proportion.
+func TestCoverage(t *testing.T) {
+	ann, carl, jeffreys, few := Credible(1, 1), Credible(20, 5), Credible(0.5, 0.5), Credible(1, 19)
+	for _, r := range [][7]float64{
+		{0.05, 0.925, 0.639, 0.966, 0.877, 0.000, 0.261},
+		{0.1, 0.957, 0.876, 0.936, 0.932, 0.000, 0.609},
+		{0.3, 0.975, 0.947, 0.950, 0.950, 0.296, 0.870},
+		{0.5, 0.959, 0.959, 0.943, 0.943, 0.758, 0.924},
+	} {
+		near(t, "Ann, n = 20", Coverage(ann, 20, r[0]), r[1], 0.0005)
+		near(t, "Bob, n = 20", Coverage(Wald, 20, r[0]), r[2], 0.0005)
+		near(t, "Ann, n = 100", Coverage(ann, 100, r[0]), r[3], 0.0005)
+		near(t, "Bob, n = 100", Coverage(Wald, 100, r[0]), r[4], 0.0005)
+		near(t, "Carl, n = 100", Coverage(carl, 100, r[0]), r[5], 0.0005)
+		near(t, "Carl, n = 1000", Coverage(carl, 1000, r[0]), r[6], 0.0005)
 	}
-	s = 0
-	for k := 0; k <= 36; k++ {
-		s += 2 * Binomial(100, k, 0.5)
+	for _, r := range [][5]float64{
+		{0.005, 0.974, 0.974, 0.974, 0.222},
+		{0.01, 0.911, 0.986, 0.986, 0.395},
+		{0.02, 0.922, 0.982, 0.982, 0.635},
+		{0.03, 0.937, 0.983, 0.983, 0.781},
+		{0.05, 0.962, 0.885, 0.988, 0.920},
+	} {
+		near(t, "uniform, n = 50", Coverage(ann, 50, r[0]), r[1], 0.0005)
+		near(t, "Jeffreys, n = 50", Coverage(jeffreys, 50, r[0]), r[2], 0.0005)
+		near(t, "Beta(1, 19), n = 50", Coverage(few, 50, r[0]), r[3], 0.0005)
+		near(t, "Bob, n = 50", Coverage(Wald, 50, r[0]), r[4], 0.0005)
 	}
-	fmt.Printf("p two sided %.5f\n", s)
-	fmt.Printf("uniform %.4f %.4f %.4f %.4f\n", math.Pow(0.9, 10), math.Exp(-10.0/9), 0.9*math.Pow(0.05, -0.1), 0.9-0.09*math.Log(0.05))
-	for _, n := range []int{10, 100, 1000} {
-		// Pareto posterior against the exponential law, by the largest gap of the two distribution functions
-		N := float64(n)
-		d := 0.0
-		m := 400000
-		h := 40.0 / float64(m)
-		for i := range m {
-			x := (float64(i) + 0.5) * h
-			d += h * math.Abs(math.Pow(1+x/N, -N-1)-math.Exp(-x)) / 2
-		}
-		fmt.Printf("pareto %d %.5f\n", n, d)
+	none := math.Pow(0.95, 20)
+	near(t, "no heads", none, 0.358, 0.0005)
+	near(t, "bound for Bob", 1-none, 0.642, 0.0005)
+	if size := (3000*math.Log(0.3) + 7000*math.Log(0.7)) / math.Ln10; size > -2600 {
+		t.Errorf("the largest likelihood is 10^%.0f", size)
 	}
-	for _, n := range []int{20, 100, 1000} {
-		for _, p := range []float64{0.05, 0.1, 0.3, 0.5} {
-			fmt.Printf("cov n=%d p=%.2f unif %.4f jeff %.4f strong %.4f wald %.4f\n", n, p, Coverage(Credible(1, 1), n, p), Coverage(Credible(0.5, 0.5), n, p), Coverage(Credible(20, 5), n, p), Coverage(Wald, n, p))
-		}
-	}
-	for _, p := range []float64{0.005, 0.01, 0.02, 0.03, 0.05} {
-		fmt.Printf("cov n=50 p=%.3f unif %.4f jeff %.4f b(2,2) %.4f b(1,19) %.4f wald %.4f\n", p, Coverage(Credible(1, 1), 50, p), Coverage(Credible(0.5, 0.5), 50, p), Coverage(Credible(2, 2), 50, p), Coverage(Credible(1, 19), 50, p), Coverage(Wald, 50, p))
-	}
-	// Metropolis
+}
+
+// Example of the two coins in Section 11.9.
+func TestTwoCoins(t *testing.T) {
 	f := TwoCoins(20, 12, 20, 5)
-	var z, m0, m1, v00, v01, v11, pos float64
-	for i := range 1200 {
-		for j := range 1200 {
-			a, b := -5+8*(float64(i)+0.5)/1200, -3+9*(float64(j)+0.5)/1200
-			w := math.Exp(f([2]float64{a, b}) + 25)
-			z += w
-			m0 += w * a
-			m1 += w * b
-			v00 += w * a * a
-			v01 += w * a * b
-			v11 += w * b * b
-			if b > 0 {
-				pos += w
+	mean, sd, positive := Grid(f, 1200)
+	near(t, "grid, mean", mean, 1.350, 0.0005)
+	near(t, "grid, standard deviation", sd, 0.645, 0.0005)
+	near(t, "grid, chance of b > 0", positive, 0.984, 0.0005)
+	// at the maximum the coins have the information 20*0.6*0.4 and 20*0.25*0.75
+	w1, w2 := 4.8, 3.75
+	se := math.Sqrt(1/w1 + 1/w2)
+	top := [2]float64{math.Log(5.0 / 15), math.Log(12.0/8) - math.Log(5.0/15)}
+	near(t, "estimate of b", top[1], 1.504, 0.0005)
+	near(t, "its standard error", se, 0.689, 0.0005)
+	near(t, "normal law, chance of b > 0", Phi(top[1]/se), 0.985, 0.0005)
+	l0 := 1 / math.Sqrt(w2)
+	l := [3]float64{l0, -l0, 1 / math.Sqrt(w1)} // l l^T is the inverse of the information
+	for _, r := range [][4]float64{{0.1, 0.947, 1.393, 0.042}, {1.7, 0.337, 1.341, 0.006}, {10, 0.019, 1.332, 0.018}} {
+		points, share := Walk(f, top, l, r[0], 1000, 100000, rand.New(rand.NewPCG(11, 9)))
+		b, count := make([]float64, len(points)), 0
+		for i, x := range points {
+			b[i] = x[1]
+			if x[1] > 0 {
+				count++
 			}
 		}
-	}
-	m0, m1 = m0/z, m1/z
-	fmt.Printf("grid mean %.4f %.4f sd %.4f %.4f cor %.4f pos %.4f\n", m0, m1, math.Sqrt(v00/z-m0*m0), math.Sqrt(v11/z-m1*m1), (v01/z-m0*m1)/math.Sqrt((v00/z-m0*m0)*(v11/z-m1*m1)), pos/z)
-	// information at the maximum: weights 20*.25*.75=3.75 and 20*.6*.4=4.8
-	w2, w1 := 3.75, 4.8
-	s00, s01, s11 := 1/w2, -1/w2, 1/w1+1/w2
-	l0 := math.Sqrt(s00)
-	l1 := s01 / l0
-	l2 := math.Sqrt(s11 - l1*l1)
-	mle := [2]float64{math.Log(5.0 / 15), math.Log(12.0/8) - math.Log(5.0/15)}
-	fmt.Printf("mle %.4f %.4f sd %.4f %.4f normal pos %.4f\n", mle[0], mle[1], math.Sqrt(s00), math.Sqrt(s11), Phi(mle[1]/math.Sqrt(s11)))
-	for _, c := range []float64{0.1, 0.5, 1, 1.7, 2.4, 5, 10} {
-		pts, acc := Walk(f, mle, [3]float64{l0, l1, l2}, c, 1000, 100000, rand.New(rand.NewPCG(11, 9)))
-		x, y := make([]float64, len(pts)), make([]float64, len(pts))
-		for i, q := range pts {
-			x[i] = q[1]
-			if q[1] > 0 {
-				y[i] = 1
-			}
+		m, blocks := BatchMeans(b, 50)
+		near(t, "walk, share", share, r[1], 0.0005)
+		near(t, "walk, mean", m, r[2], 0.0005)
+		near(t, "walk, standard error", blocks, r[3], 0.0005)
+		if r[0] == 1.7 {
+			_, naive := BatchMeans(b, len(b)) // the formula for independent values
+			near(t, "walk, formula for independent values", naive, 0.002, 0.0005)
+			near(t, "walk, chance of b > 0", float64(count)/float64(len(b)), 0.982, 0.0005)
 		}
-		m, se := BatchMeans(x, 50)
-		mp, sp := BatchMeans(y, 50)
-		v := 0.0
-		for _, q := range x {
-			v += (q - m) * (q - m) / float64(len(x))
-		}
-		fmt.Printf("c %.1f acc %.3f mean %.4f se %.4f naive %.4f pos %.4f se %.4f naive %.4f\n", c, acc, m, se, math.Sqrt(v/float64(len(x))), mp, sp, math.Sqrt(mp*(1-mp)/float64(len(x))))
 	}
-	// exercises
-	g := func(l float64) float64 { return 31*math.Log(l) - 11*l }
-	fmt.Printf("poisson dist %.4f mean %.4f sd %.4f\n", Distance(g, 3, math.Sqrt(0.3), 0, 20, 200000), 32.0/11, math.Sqrt(32)/11)
-	q := func(x float64) float64 { return -(x - 0.8) * (x - 0.8) / 0.4 }
-	fmt.Printf("N(.8,.2) vs N(1,.25) %.4f\n", Distance(q, 1, 0.5, -10, 10, 200000))
-	fmt.Printf("N(.8,.2) in (%.4f, %.4f) and (%.4f, %.4f)\n", 0.8-1.959964*math.Sqrt(0.2), 0.8+1.959964*math.Sqrt(0.2), 1-0.979982, 1+0.979982)
-	for _, n := range []float64{10, 100, 1000, 10000, 1e6} {
-		b := math.Sqrt(1+n) * math.Exp(-1.959964*1.959964*n/(2*(n+1)))
-		fmt.Printf("lindley %g B01 %.4f chance %.4f\n", n, b, b/(1+b))
+}
+
+// The other numbers of the solutions.
+func TestSolutions(t *testing.T) {
+	gamma := func(x float64) float64 { return 31*math.Log(x) - 11*x }
+	near(t, "gamma law, mean", 32.0/11, 2.909, 0.0005)
+	near(t, "gamma law, standard deviation", math.Sqrt(32)/11, 0.514, 0.0005)
+	near(t, "normal law, standard deviation", math.Sqrt(0.3), 0.548, 0.0005)
+	near(t, "distance of the two", Distance(gamma, 3, math.Sqrt(0.3), 0, 20, 200000), 0.101, 0.0005)
+	both(t, "3 of 20, posterior", Credible(1, 1), 20, 3, 0.054, 0.363, 0.0005)
+	both(t, "3 of 20, normal", Wald, 20, 3, -0.006, 0.306, 0.0005)
+	near(t, "3 of 20, standard error", math.Sqrt(0.15*0.85/20), 0.0798, 0.00005)
+	near(t, "f(2) for Stirling", math.Ln2-1, -0.307, 0.0005)
+	near(t, "a tenth of a standard deviation", 2*Phi(0.05)-1, 0.0399, 0.00005)
+	for _, r := range [][2]float64{{10, 0.367}, {1000, 0.823}, {1e6, 0.993}} {
+		n := r[0]
+		b := math.Sqrt(1+n) * math.Exp(-1.96*1.96*n/(2*(n+1)))
+		near(t, "posterior chance of the point", b/(1+b), r[1], 0.0005)
 	}
-	fmt.Printf("chi %.4f\n", 2*Phi(-math.Sqrt2))
+	near(t, "power for h = 5", Phi(5-1.96)+Phi(-5-1.96), 0.999, 0.0005)
+	near(t, "price 1", 2*Phi(-math.Sqrt2), 0.1573, 0.00005)
 }

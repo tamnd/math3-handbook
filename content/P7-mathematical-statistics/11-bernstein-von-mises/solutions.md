@@ -56,7 +56,7 @@ The likelihood is a multiple of $\theta^{30} e^{-10 \theta}$. So the posterior d
 :::
 
 ::: solution exr:brvm-three-of-twenty
-The center is $0.15$ and the standard error $\sqrt{0.15 \cdot 0.85/20} = 0.0798$. So the interval is $0.15 \pm 1.96 \cdot 0.0798 = (-0.007, 0.306)$. It contains negative numbers, which are no chances. The posterior law $\operatorname{Beta}(4, 18)$ is skew and has more mass to the right. For so few data we report the exact interval $(0.054, 0.363)$ with its prior.
+The center is $0.15$ and the standard error $\sqrt{0.15 \cdot 0.85/20} = 0.0798$. So the interval is $0.15 \pm 1.96 \cdot 0.0798 = (-0.006, 0.306)$. It contains negative numbers, which are no chances. The posterior law $\operatorname{Beta}(4, 18)$ is skew and has more mass to the right. For so few data we report the exact interval $(0.054, 0.363)$ with its prior.
 :::
 
 ::: solution exr:brvm-shrink

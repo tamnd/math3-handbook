@@ -17,7 +17,6 @@ func Phi(x float64) float64 { return math.Erfc(-x/math.Sqrt2) / 2 }
 // density is known up to a constant. It uses m cells.
 func Distance(logDensity func(float64) float64, mean, sd, a, b float64, m int) float64 {
 	step := (b - a) / float64(m)
-	// region: distance
 	w := make([]float64, m)
 	top := math.Inf(-1)
 	for i := range w {
@@ -35,7 +34,6 @@ func Distance(logDensity func(float64) float64, mean, sd, a, b float64, m int) f
 		d += math.Abs(w[i]/total - step*math.Exp(-t*t/2)/(sd*math.Sqrt(2*math.Pi)))
 	}
 	return d / 2
-	// endregion
 }
 
 // LogBeta is the logarithm of the beta function.
@@ -128,6 +126,17 @@ func LogEvidence(n, k int) (exact, laplace float64) {
 	return exact, laplace
 }
 
+// LogBayesJeffreys is the logarithm of the Bayes factor of a coin with the
+// prior of Jeffreys, Beta(1/2, 1/2), against a fair coin: exact, and by
+// Laplace's method, where the information leaves only its constant pi.
+func LogBayesJeffreys(n, k int) (exact, laplace float64) {
+	N, K := float64(n), float64(k)
+	p := K / N
+	gain := K*math.Log(2*p) + (N-K)*math.Log(2*(1-p))
+	exact = LogBeta(K+0.5, N-K+0.5) - LogBeta(0.5, 0.5) + N*math.Ln2
+	return exact, gain + math.Log(2*math.Pi/N)/2 - math.Log(math.Pi)
+}
+
 // LogBayesFair returns the logarithm of the Bayes factor of a coin with a
 // uniform chance against a fair coin: exact, by Laplace's method, and by the
 // criterion of Schwarz.
@@ -182,22 +191,20 @@ func Binomial(n, k int, p float64) float64 {
 func Walk(logDensity func([2]float64) float64, start [2]float64, l [3]float64, c float64,
 	burn, steps int, rng *rand.Rand) (points [][2]float64, accepted float64) {
 	x, now, moves := start, logDensity(start), 0
-	points = make([][2]float64, 0, steps)
-	// region: metropolis
-	for i := range burn + steps {
+	points = make([][2]float64, 0, burn+steps)
+	for range burn + steps {
 		u, v := rng.NormFloat64(), rng.NormFloat64()
 		y := [2]float64{x[0] + c*l[0]*u, x[1] + c*(l[1]*u+l[2]*v)}
+		// region: metropolis
 		next := logDensity(y)
 		if math.Log(rng.Float64()) < next-now {
 			x, now = y, next
 			moves++
 		}
-		if i >= burn {
-			points = append(points, x) // a refused step repeats the old point
-		}
+		points = append(points, x) // a refused step repeats the old point
+		// endregion
 	}
-	// endregion
-	return points, float64(moves) / float64(burn+steps)
+	return points[burn:], float64(moves) / float64(burn+steps)
 }
 
 // BatchMeans returns the mean of the values and its standard error from the
@@ -228,4 +235,34 @@ func TwoCoins(n1, k1, n2, k2 int) func([2]float64) float64 {
 	return func(t [2]float64) float64 {
 		return term(n2, k2, t[0]) + term(n1, k1, t[0]+t[1]) - (t[0]*t[0]+t[1]*t[1])/8
 	}
+}
+
+// Grid returns the mean and the standard deviation of b and the chance of
+// b > 0 for the density exp(logDensity) of (a, b), by a grid of m times m
+// cells on [-5, 3] x [-3, 6].
+func Grid(logDensity func([2]float64) float64, m int) (mean, sd, positive float64) {
+	top := math.Inf(-1)
+	at := func(i, j int) [2]float64 {
+		return [2]float64{-5 + 8*(float64(i)+0.5)/float64(m), -3 + 9*(float64(j)+0.5)/float64(m)}
+	}
+	for i := range m {
+		for j := range m {
+			top = math.Max(top, logDensity(at(i, j)))
+		}
+	}
+	total, square := 0.0, 0.0
+	for i := range m {
+		for j := range m {
+			x := at(i, j)
+			w := math.Exp(logDensity(x) - top)
+			total += w
+			mean += w * x[1]
+			square += w * x[1] * x[1]
+			if x[1] > 0 {
+				positive += w
+			}
+		}
+	}
+	mean /= total
+	return mean, math.Sqrt(square/total - mean*mean), positive / total
 }
