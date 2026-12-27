@@ -39,6 +39,6 @@ So $\mathbb{P}(N = 1) = \frac12$, $\mathbb{P}(N = 2) = \frac18$ and $\mathbb{P}(
 
 This explains the edge value of Section 9.1 once more. The particle there starts at $x = 0$ and goes on with the probability $\zeta = \frac34$. The mean number of its visits is $\sum_n \zeta^n \, \mathbb{P}(S_1, \dots, S_n > 0)$. By symmetry this is $\sum_n \zeta^n \, \mathbb{P}(N > n) = \frac{1}{\sigma_-(0)}$, and
 $$ \frac{1}{\sigma_-(0)} = \frac{1 - \mathbb{E}[\zeta^N; \, N < \infty]}{1 - \zeta} = \frac{1}{\sqrt{1 - \zeta}} = 2 . $$
-The jumps can have any even density. In a test with 300 000 particles for each of two laws, the mean number of visits was 1.995 for the density $\frac12 e^{-|t|}$ and 1.996 for normal jumps.
+The jumps can have any even density. In a test with 300 000 particles for each of two laws, the mean number of visits was 1.9951 for the density $\frac12 e^{-|t|}$ and 1.9965 for normal jumps.
 
 Milne's equation is the case $\zeta = 1$ of this picture. A light particle that starts at the depth $x$ and goes from one absorption to the next one makes a random walk with the density $\frac12 E_1(|x|)$. It leaves the star with the probability 1, but the mean number of its steps is infinite. The relation between the equation of the half-line and random walks is the subject of a paper of Spitzer [@spitzer1957].
