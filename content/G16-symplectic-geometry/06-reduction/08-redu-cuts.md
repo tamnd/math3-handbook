@@ -21,8 +21,8 @@ $$ t \cdot (x, w) = (t \cdot x, e^{2\pi it}w) , \qquad \nu(x, w) = \mu(x) - \pi\
 On $\mathbb{C}$ this is the opposite of the action in Chapter 5, so the sign of $\pi\lvert w\rvert^2$ is negative. On the level $\nu = c$ we have $\pi\lvert w\rvert^2 = \mu(x) - c \ge 0$.
 
 ::: theorem thm:redu-cut (The symplectic cut) {lean="none: Mathlib has no symplectic manifolds and no moment maps"}
-The circle acts freely on $\nu^{-1}(c)$. Let $M_{\ge c} = (M \times \mathbb{C})//_cS^1$. The map
-$$ i_+ \colon \{ \mu > c \} \to M_{\ge c} , \quad i_+(x) = \Bigl[ x, \sqrt{(\mu(x) - c)/\pi} \Bigr] , $$ {#eq:redu-cut-map}
+The circle acts freely on $\nu^{-1}(c)$. Let $M_{\geq c} = (M \times \mathbb{C})//_cS^1$. The map
+$$ i_+ \colon \{ \mu > c \} \to M_{\geq c} , \quad i_+(x) = \Bigl[ x, \sqrt{(\mu(x) - c)/\pi} \Bigr] , $$ {#eq:redu-cut-map}
 is a symplectic embedding onto an open set. The complement of the image is an embedded symplectic submanifold of codimension $2$, and it is symplectomorphic to $M//_cS^1$.
 :::
 
@@ -31,10 +31,10 @@ is a symplectic embedding onto an open set. The complement of the image is an em
 
 *The open part.* The map $x \mapsto (x, w(x))$ with $w(x) = \sqrt{(\mu(x) - c)/\pi}$ is smooth on $\{\mu > c\}$. Since $w$ is real, the form of $\mathbb{C}$ pulls back to $0$, and the form of $M \times \mathbb{C}$ pulls back to $\omega$. So $i_+$ pulls the reduced form back to $\omega$. Hence it is an immersion between manifolds of equal dimension. An orbit with $w \ne 0$ has exactly one point with $w > 0$. So $i_+$ is injective, and its image consists of the orbits with $w \ne 0$. An injective local diffeomorphism is a diffeomorphism onto an open set.
 
-*The complement.* It consists of the orbits in $C = \mu^{-1}(c) \times \{0\}$, a closed invariant submanifold of the level. So $C/S^1 = M//_cS^1$ has a smooth injective map $j$ to $M_{\ge c}$. A closed set of $C/S^1$ comes from a closed invariant set, so $j$ is a closed map. Both forms pull back to the restriction of $\omega$ on $C$, so $j^*$ of the reduced form is $\omega_c$. In particular $j$ is an immersion, and so an embedding. The dimension of $M//_cS^1$ is $\dim M - 2$.
+*The complement.* It consists of the orbits in $C = \mu^{-1}(c) \times \{0\}$, a closed invariant submanifold of the level. So $C/S^1 = M//_cS^1$ has a smooth injective map $j$ to $M_{\geq c}$. A closed set of $C/S^1$ comes from a closed invariant set, so $j$ is a closed map. Both forms pull back to the restriction of $\omega$ on $C$, so $j^*$ of the reduced form is $\omega_c$. In particular $j$ is an immersion, and so an embedding. The dimension of $M//_cS^1$ is $\dim M - 2$.
 :::
 
-The manifold $M_{\ge c}$ is the **[[symplectic-cut|symplectic cut]]** of $M$ at $c$ [@lerman1995]. As a set it is $\{\mu \ge c\}$ with each circle of $\mu^{-1}(c)$ shrunk to a point. For $\{\mu \le c\}$ use the usual action on $\mathbb{C}$ and $\mu + \pi\lvert w\rvert^2$. For $M = \mathbb{C}$ and $\mu = \pi\lvert z\rvert^2$ the cut replaces a disc by one point (@fig:redu-cut).
+The manifold $M_{\geq c}$ is the **[[symplectic-cut|symplectic cut]]** of $M$ at $c$ [@lerman1995]. As a set it is $\{\mu \ge c\}$ with each circle of $\mu^{-1}(c)$ shrunk to a point. For $\{\mu \le c\}$ use the usual action on $\mathbb{C}$ and $\mu + \pi\lvert w\rvert^2$. For $M = \mathbb{C}$ and $\mu = \pi\lvert z\rvert^2$ the cut replaces a disc by one point (@fig:redu-cut).
 
 ::: figure fig:redu-cut {fig=g16-redu-cut width=0.95}
 The cut of $\mathbb{C}$ at $c$. (a) The disc $\mu < c$ is taken away, and its boundary is one orbit. (b) The orbit becomes one point. The image of the moment map is now $[c, \infty)$.
@@ -42,10 +42,10 @@ The cut of $\mathbb{C}$ at $c$. (a) The disc $\mu < c$ is taken away, and its bo
 
 ## Blowing up a point
 
-Let $B(R)$ be the open ball of radius $R$ in $\mathbb{C}^n$, and let $\psi \colon B(R) \to M$ be a symplectic embedding into a manifold of dimension $2n$. Let $0 < r < R$. Cut the ball at $c = \pi r^2$ with the moment map $\pi\lvert z\rvert^2$. The cut $B(R)_{\ge c}$ contains the shell $r < \lvert z\rvert < R$ and the reduced space $E$ at the level $c$. By @exr:redu-scaled-fs this is $\mathbb{C}P^{n-1}$ with the form $r^2\omega_{\mathrm{FS}}$.
+Let $B(R)$ be the open ball of radius $R$ in $\mathbb{C}^n$, and let $\psi \colon B(R) \to M$ be a symplectic embedding into a manifold of dimension $2n$. Let $0 < r < R$. Cut the ball at $c = \pi r^2$ with the moment map $\pi\lvert z\rvert^2$. The cut $B(R)_{\geq c}$ contains the shell $r < \lvert z\rvert < R$ and the reduced space $E$ at the level $c$. By @exr:redu-scaled-fs this is $\mathbb{C}P^{n-1}$ with the form $r^2\omega_{\mathrm{FS}}$.
 
 ::: definition def:redu-blow-up (Symplectic blow-up) {lean="none: Mathlib has no symplectic manifolds"}
-The **[[symplectic-blow-up|symplectic blow-up]]** of $M$ of size $\pi r^2$ along $\psi$ is the manifold that we get from $M \setminus \psi(\{\lvert z\rvert \le r\})$ and $B(R)_{\ge c}$ when we identify $\psi(z)$ with $i_+(z)$ for $r < \lvert z\rvert < R$.
+The **[[symplectic-blow-up|symplectic blow-up]]** of $M$ of size $\pi r^2$ along $\psi$ is the manifold that we get from $M \setminus \psi(\{\lvert z\rvert \le r\})$ and $B(R)_{\geq c}$ when we identify $\psi(z)$ with $i_+(z)$ for $r < \lvert z\rvert < R$.
 :::
 
 The identification is a symplectomorphism of open sets, so the forms fit together. The result is Hausdorff. Let points $z_k$ of the shell converge in both parts. In the cut, $\lvert z_k\rvert$ has a limit $r' < R$. If $r' = r$, the limits of the $\psi(z_k)$ lie in the ball that we removed. So $r' > r$, and the two limits are identified. The blow-up depends on $r$ and $\psi$. A smaller $R > r$ gives the same manifold.

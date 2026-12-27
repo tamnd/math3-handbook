@@ -19,4 +19,4 @@ title: Summary
 | $M//_cG$ | the reduced space at $c$ | @sec:redu-mwm |
 | $\mathcal{O}^-$ | a coadjoint orbit with the form $-\omega_{\mathcal{O}}$ | @sec:redu-stages |
 | $\alpha$, $\beta$ | a connection form and the form on the base with $d\alpha = \rho^*\beta$ | @sec:redu-stages |
-| $M_{\ge c}$ | the symplectic cut | @sec:redu-cuts |
+| $M_{\geq c}$ | the symplectic cut | @sec:redu-cuts |

@@ -18167,9 +18167,8 @@ symbols:
     volume: G16
   - latex: '\mathcal{O}^-'
     meaning: 'a coadjoint orbit \mathcal{O} with the opposite symplectic form -\omega_{\mathcal{O}}'
-    concept: coadjoint-orbit
     volume: G16
-  - latex: 'M_{\ge c}'
+  - latex: 'M_{\geq c}'
     meaning: 'the symplectic cut of M at c, which keeps the part \mu > c and adds the reduced space at c'
     concept: symplectic-cut
     volume: G16

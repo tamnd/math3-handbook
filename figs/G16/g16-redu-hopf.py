@@ -49,7 +49,7 @@ def linking(p, q):
 
 CIRCLES = []
 for h, col, n in LATS:
-    for a in 2 * math.pi * np.arange(n) / n:
+    for a in 2 * math.pi * (np.arange(n) + n % 2 / 2) / n:
         z = orbit(h, a)
         base = hopf(z)
         assert np.allclose(base, [math.sqrt(1 - h * h) * math.cos(a), math.sqrt(1 - h * h) * math.sin(a), h])
