@@ -14,7 +14,7 @@ Có $7 \cdot 5 \cdot 3 \cdot 1 = 105$ cách ghép cặp. Thị trấn A có th�
 
 ## Các hình tròn
 
-Lập luận trên phải chia trường hợp, và với tám mươi thị trấn, nó sẽ có nhiều trường hợp hơn hẳn. Ta muốn một chứng minh mà một cái máy hay một người bạn có thể kiểm tra không cần chia trường hợp. Hãy cho mỗi thị trấn $v$ một số $y_v$, là bán kính hình tròn của nó. Quy tắc là
+Lập luận trên phải chia trường hợp, và với tám mươi thị trấn, nó sẽ có nhiều trường hợp hơn hẳn. Ta muốn một chứng minh mà một cái máy hay một người bạn có thể kiểm tra mà không cần chia trường hợp. Hãy cho mỗi thị trấn $v$ một số $y_v$, là bán kính hình tròn của nó. Quy tắc là
 $$ y_u + y_v \le d(u, v) \qquad \text{với mọi cặp thị trấn } u \ne v . $$ {#eq:wmat-circles}
 Bây giờ, lấy một cách ghép cặp bất kỳ và cộng quy tắc này trên bốn cặp của nó. Mỗi thị trấn nằm trong đúng một cặp. Vậy độ dài của cách ghép cặp ít nhất bằng tổng của cả tám số.
 
@@ -53,7 +53,7 @@ Có phải lúc nào cũng có một chứng minh bằng các hình tròn không
 
 ::: check chk:wmat-opening
 1. Cho A bán kính 4 và mọi thị trấn khác bán kính 2, trừ F có bán kính 3. Quy tắc sai ở những cặp nào?
-2. Giả sử con đường AB dài thêm 1 km. Cũng các hình tròn ấy có còn chứng minh được điều gì không? Bây giờ những cách ghép cặp nào dài 18 km?
+2. Giả sử con đường AB dài thêm 1 km. Các hình tròn ấy có còn chứng minh được điều gì không? Bây giờ những cách ghép cặp nào dài 18 km?
 3. Mười thị trấn có bao nhiêu cách ghép cặp?
 4. Vì sao một bán kính có thể âm trong lập luận cộng quy tắc trên các cặp của một cách ghép cặp? Ví dụ đã dùng ở đâu điều kiện rằng không có bán kính nào âm?
 :::

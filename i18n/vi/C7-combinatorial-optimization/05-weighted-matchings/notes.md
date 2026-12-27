@@ -12,11 +12,11 @@ Phương pháp Hungary có tên từ hai bài báo năm 1931. Kőnig chứng min
 
 Edmonds công bố thuật toán bông hoa năm 1965 [@edmonds1965]. Cùng năm ấy, ông thêm các trọng số và mô tả mọi cặp ghép bằng các bất đẳng thức tuyến tính [@edmonds1965a]. Với người đưa thư, Kwan đặt ra câu hỏi và cho một phép thử: một tập các cạnh được nhân đôi là tốt nhất nếu trên mỗi chu trình, nó chiếm nhiều nhất một nửa độ dài [@kwan1962]. Đó là phép thử của @exr:wmat-negative-join. Edmonds và Johnson giải bài toán bằng các cặp ghép trong một bài báo năm 1973 [@edmondsjohnson1973]. Hadlock dùng các cặp ghép cho các lát cắt của đồ thị phẳng năm 1975 [@hadlock1975]. Jünger và Pulleyblank mô tả các nghiệm đối ngẫu hình học cho cặp ghép, cây và lộ trình năm 1993 [@jungerpulleyblank1993].
 
-Việc tìm các thuật toán nhanh hơn vẫn tiếp tục. Các cận trong @sec:wmat-computing lấy từ các bài báo đã qua bình duyệt. Một báo cáo của công ty OpenAI vào tháng 9 năm 2026 tuyên bố có một thuật toán ngẫu nhiên hóa tìm được một cặp ghép lớn nhất của một đơn đồ thị trong $(n + m)^{1 + o(1)}$ bước, với xác suất ít nhất là $\frac23$ [@openai2026matchtime]. Tính đến ngày 27 tháng 12 năm 2026, chúng tôi không tìm thấy bản nào đã qua bình duyệt, và không có gì trong cuốn sách này dùng đến nó.
+Việc tìm các thuật toán nhanh hơn vẫn tiếp tục. Các cận trong @sec:wmat-computing lấy từ các bài báo đã qua bình duyệt. Một báo cáo của công ty OpenAI vào tháng 9 năm 2026 tuyên bố có một thuật toán ngẫu nhiên hóa tìm được một cặp ghép lớn nhất của một đồ thị đơn trong $(n + m)^{1 + o(1)}$ bước, với xác suất ít nhất là $\frac23$ [@openai2026matchtime]. Tính đến ngày 27 tháng 12 năm 2026, chúng tôi không tìm thấy bản nào đã qua bình duyệt, và không có gì trong cuốn sách này dùng đến nó.
 
 ## Đi tiếp từ đây
 
-Chương 6 đi theo chiều ngược lại: từ @thm:wmat-edmonds-weighted, nó đọc ra đa diện lồi của các cặp ghép hoàn hảo, và nó tìm được một kết quả cùng loại cho các $T$-nối. Trong Chương 10, các hình tròn và các hào lớn lên cho những bài toán chưa có thuật toán chính xác nào nhanh, và nghiệm đối ngẫu cho biết câu trả lời cách câu trả lời tốt nhất bao xa. Trong Chương 12, một cặp ghép hoàn hảo rẻ nhất trên các đỉnh bậc lẻ của một cây giúp tìm một lộ trình ngắn qua mọi thành phố.
+Chương 6 đi theo chiều ngược lại: từ @thm:wmat-edmonds-weighted, nó đọc ra đa diện lồi của các cặp ghép hoàn hảo, và nó tìm được một kết quả cùng loại cho các $T$-nối. Trong Chương 10, các hình tròn và các hào lớn lên để giải những bài toán chưa biết thuật toán nào vừa chính xác vừa nhanh, và nghiệm đối ngẫu cho biết câu trả lời cách câu trả lời tốt nhất bao xa. Trong Chương 12, một cặp ghép hoàn hảo rẻ nhất trên các đỉnh bậc lẻ của một cây giúp tìm một lộ trình ngắn qua mọi thành phố.
 
 ## Sách khác
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đồ thị có hai phía không có chu trình lẻ. Trong các đồ thị khác, một phép tìm kiếm đường tăng có thể gặp một chu trình lẻ, và D3 cho thấy khi đó phải làm gì: co chu trình lẻ, được gọi là một [[blossom|bông hoa]], thành một đỉnh. Đó là @alg:gmat-blossom, và @thm:gmat-blossom-correct nói rằng nó tìm được một cặp ghép lớn nhất. Ta cần lại thuật toán này trong Mục 5.5, khi các cạnh có chi phí. Vì vậy bây giờ ta xem một chương trình thực hiện nó thế nào, và việc đó cần bao nhiêu bước.
+Một đồ thị có hai phía không có chu trình lẻ. Trong các đồ thị khác, một phép tìm kiếm đường tăng có thể gặp một chu trình lẻ, và D3 cho thấy khi đó phải làm gì: co chu trình lẻ, được gọi là một [[blossom|bông hoa]], thành một đỉnh. Đó là @alg:gmat-blossom, và @thm:gmat-blossom-correct nói rằng nó tìm được một cặp ghép lớn nhất. Ta sẽ lại cần thuật toán này trong Mục 5.5, khi các cạnh có chi phí. Vì vậy bây giờ ta xem một chương trình thực hiện nó thế nào, và việc đó cần bao nhiêu bước.
 
 Đây là những từ mà ta dùng. Một pha bắt đầu với một cây ở mỗi đỉnh tự do. Một đỉnh ở khoảng cách chẵn tới gốc của nó là đỉnh *ngoài*, và một đỉnh ở khoảng cách lẻ là đỉnh *trong*. D3 gọi chúng là chẵn và lẻ. Một đỉnh trong có một đỉnh cha, là đỉnh ngoài, và bạn cặp của nó trong cặp ghép cũng là đỉnh ngoài. Mọi đỉnh của một bông hoa đã co đều được coi là đỉnh ngoài. Với mỗi đỉnh ngoài, phép tìm kiếm xét từng cạnh ở đó.
 
@@ -26,7 +26,7 @@ Bảng `bridge` giải quyết một vấn đề khác. Giả sử một phép t
 ::: example ex:wmat-bridge (Một đường đi qua một bông hoa)
 Cho đồ thị có các đỉnh $r, a, b, c, d, e, f, g$ và các cạnh $ra$, $ab$, $bc$, $bd$, $cd$, $ce$, $ef$, $fg$. Cặp ghép là $ab$, $cd$, $ef$, còn $r$ và $g$ tự do. Phép tìm kiếm từ $r$ làm cho $a$ thành đỉnh trong và $b$ thành đỉnh ngoài, và phép tìm kiếm từ $g$ làm cho $f$ thành đỉnh trong và $e$ thành đỉnh ngoài. Rồi $b$ làm cho $c$ thành đỉnh trong và $d$ thành đỉnh ngoài. Bây giờ cạnh $bd$ nối hai đỉnh ngoài của một cây. Hai đường đi về gốc gặp nhau tại $b$. Vậy $b$, $c$, $d$ tạo thành một bông hoa có đế $b$, và chương trình ghi ở $c$ cây cầu từ $d$ tới $b$.
 
-Cạnh $ec$ bây giờ nối hai đỉnh ngoài của hai cây. Từ $e$ ta đi $e, f, g$. Từ $c$ ta quay lại cây cầu, tức là $c, d$, rồi qua cầu tới $b$, và rồi $b, a, r$. Đường tăng là
+Cạnh $ec$ bây giờ nối hai đỉnh ngoài của hai cây. Từ $e$ ta đi $e, f, g$. Từ $c$ ta quay lại cây cầu, tức là $c, d$, rồi qua cây cầu tới $b$, và rồi $b, a, r$. Đường tăng là
 $$ g, f, e, c, d, b, a, r . $$
 Cặp ghép mới là $gf$, $ec$, $db$, $ar$. Nó hoàn hảo.
 :::

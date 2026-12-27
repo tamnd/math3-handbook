@@ -10,7 +10,7 @@ Gói `examples/C7/matching` có các chương trình cho chương này: phương
 
 ## Chỉ dùng số nguyên
 
-Theo @prop:wmat-half-integral, mọi biến đều là bội của $\frac12$ nếu các chi phí là số nguyên. Vậy chương trình lưu $2 y_v$, $2 y_S$ và hai lần độ hở của mỗi cạnh. Tất cả các số này đều nguyên. Trong giới hạn 2, chương trình chia cho 2 độ hở đã nhân đôi của một cạnh giữa hai nút ngoài. Chứng minh của mệnh đề nói rằng số này chẵn.
+Theo @prop:wmat-half-integral, mọi biến đều là bội của $\frac12$ nếu các chi phí là số nguyên. Vậy chương trình lưu $2 y_v$, $2 y_S$ và hai lần độ hở của mỗi cạnh. Tất cả các số này đều nguyên. Trong giới hạn 2, chương trình chia độ hở đã nhân đôi của một cạnh giữa hai nút ngoài cho 2. Chứng minh của mệnh đề nói rằng số này chẵn.
 
 ## Bộ kiểm tra
 
@@ -58,7 +58,7 @@ if d.Value() != 2*cost {
 return nil
 ```
 
-Các phép thử của gói dùng bộ kiểm tra trên 4000 đồ thị ngẫu nhiên có nhiều nhất tám đỉnh, và chúng so sánh các chi phí với một phép tìm kiếm qua mọi cặp ghép. Nếu không có cặp ghép hoàn hảo, một hàm ngắn khác bỏ tập $A$ đi và đếm các thành phần lẻ.
+Các phép thử của gói dùng bộ kiểm tra trên 4000 đồ thị ngẫu nhiên có nhiều nhất tám đỉnh, và chúng so sánh các chi phí với kết quả của một phép tìm kiếm qua mọi cặp ghép. Nếu không có cặp ghép hoàn hảo, một hàm ngắn khác bỏ tập $A$ đi và đếm các thành phần lẻ.
 
 ::: example ex:wmat-second-proof (Một chứng minh thứ hai cho các thị trấn)
 Với tám thị trấn, chương trình không tìm ra các hình tròn của Mục 5.1. Nó trả về các cặp AB, CF, DG và EH với các bán kính
@@ -81,10 +81,10 @@ Bảng sau cho các lần chạy với các điểm ngẫu nhiên trong một h�
 
 ## Các thuật toán nhanh hơn
 
-Chương trình của ta xét mọi cạnh trong mỗi vòng. Nó cũng xét cả các bông hoa đã được mở ra, cách này đơn giản hơn nhưng chậm hơn so với phép đếm trong Mục 5.6. Với các cấu trúc dữ liệu tốt, Gabow [@gabow2018] tìm được một cặp ghép có trọng số lớn nhất trong $O(n(m + n \log n))$ bước. Với các trọng số nguyên có giá trị tuyệt đối nhiều nhất là $N$, thuật toán của Duan, Pettie và Su [@duanpettiesu2018] tìm được một cặp ghép hoàn hảo có trọng số lớn nhất hoặc nhỏ nhất trong $O(m \sqrt{n} \log(nN))$ bước. Với cặp ghép lớn nhất không có trọng số, thuật toán của Micali và Vazirani [@micali1980] cần $O(\sqrt{n}\, m)$ bước. Ta nêu các cận này mà không chứng minh.
+Chương trình của ta xét mọi cạnh trong mỗi vòng. Nó cũng xét cả các bông hoa đã được mở ra, cách này đơn giản hơn nhưng chậm hơn so với phép đếm trong Mục 5.6. Với các cấu trúc dữ liệu tốt, Gabow [@gabow2018] tìm được một cặp ghép có trọng số lớn nhất trong $O(n(m + n \log n))$ bước. Với các trọng số nguyên có giá trị tuyệt đối nhiều nhất là $N$, thuật toán của Duan, Pettie và Su [@duanpettiesu2018] tìm được một cặp ghép hoàn hảo có trọng số lớn nhất hoặc nhỏ nhất trong $O(m \sqrt{n} \log(nN))$ bước. Với bài toán tìm một cặp ghép lớn nhất khi không có trọng số, thuật toán của Micali và Vazirani [@micali1980] cần $O(\sqrt{n}\, m)$ bước. Ta nêu các cận này mà không chứng minh.
 
 ::: pitfall pit:wmat-rounding (Các khoảng cách không nguyên)
-Khoảng cách giữa hai điểm trong mặt phẳng thường là một căn bậc hai. Nếu chương trình làm việc với các số thập phân đã làm tròn thì một cạnh chặt có thể có độ hở $10^{-13}$, và thuật toán phát triển sai cây hoặc không bao giờ dừng. Hãy làm tròn các chi phí một lần lúc bắt đầu thành các số nguyên theo một đơn vị cố định, và giải chính xác bài toán mới này. Nếu mỗi chi phí thay đổi nhiều nhất $\delta$ thì cặp ghép mà bạn tìm được đắt hơn cặp ghép tốt nhất đối với các chi phí thật nhiều nhất $n \delta$.
+Khoảng cách giữa hai điểm trong mặt phẳng thường là một căn bậc hai. Nếu chương trình làm việc với các số thập phân đã làm tròn thì một cạnh chặt có thể có độ hở $10^{-13}$, và thuật toán phát triển sai cây hoặc không bao giờ dừng. Hãy làm tròn các chi phí một lần lúc bắt đầu thành các số nguyên theo một đơn vị cố định, và giải chính xác bài toán mới này. Nếu mỗi chi phí thay đổi nhiều nhất $\delta$ thì xét theo các chi phí thật, cặp ghép mà bạn tìm được chỉ đắt hơn cặp ghép tốt nhất nhiều nhất là $n \delta$.
 :::
 
 ::: check chk:wmat-computing

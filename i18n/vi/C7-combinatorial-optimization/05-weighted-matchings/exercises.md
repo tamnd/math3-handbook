@@ -32,7 +32,7 @@ Người $i$ làm việc $j$ với chất lượng $s_{ij}$. Ta tìm một phép
 :::
 
 ::: exercise exr:wmat-greedy-half {level=2}
-Cho mọi trọng số đều không âm. Phương pháp tham lam lấy cạnh nặng nhất không có đỉnh chung với các cạnh đã lấy trước đó, chừng nào còn một cạnh như thế. Chứng minh rằng cặp ghép của nó có ít nhất một nửa trọng số lớn nhất. Chứng minh rằng không có hệ số nào lớn hơn $\frac12$ mà vẫn đúng.
+Cho mọi trọng số đều không âm. Phương pháp tham lam lấy cạnh nặng nhất không có đỉnh chung với các cạnh đã lấy trước đó, chừng nào còn một cạnh như thế. Chứng minh rằng cặp ghép của nó có trọng số ít nhất bằng một nửa trọng số lớn nhất. Chứng minh rằng không có hệ số nào lớn hơn $\frac12$ mà vẫn đúng.
 :::
 
 ::: exercise exr:wmat-concave {level=2}

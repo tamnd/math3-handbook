@@ -10,11 +10,11 @@ Phương pháp Hungary giữ các giá, chỉ xét các cặp chặt, và thay �
 
 ## Thuật toán biết những gì
 
-Một *nút* là một đỉnh hoặc một bông hoa. Một *bông hoa* $B$ là một chu trình lẻ gồm ít nhất ba nút đôi một không có đỉnh chung, với một cạnh chặt của $G$ giữa mỗi hai nút kề nhau trên chu trình. Các nút trên chu trình cũng có thể là bông hoa. Ta viết $V(B)$ cho tập mọi đỉnh trong $B$. Đó là tổng của một số lẻ các số lẻ, nên $\lvert V(B) \rvert$ lẻ. Bông hoa có biến đối ngẫu $y_B = y_{V(B)}$, là bề rộng của hào của nó.
+Một *nút* là một đỉnh hoặc một bông hoa. Một *bông hoa* $B$ là một chu trình lẻ gồm ít nhất ba nút đôi một không có đỉnh chung, với một cạnh chặt của $G$ giữa hai nút kề nhau bất kỳ trên chu trình. Các nút trên chu trình cũng có thể là bông hoa. Ta viết $V(B)$ cho tập mọi đỉnh trong $B$. Đó là tổng của một số lẻ các số lẻ, nên $\lvert V(B) \rvert$ lẻ. Bông hoa có biến đối ngẫu $y_B = y_{V(B)}$, là bề rộng con hào của nó.
 
 Lúc nào mỗi đỉnh cũng nằm trong đúng một nút *ngoài cùng*, tức là một nút không thuộc bông hoa nào lớn hơn. Thuật toán làm việc với đồ thị nhỏ có các đỉnh là các nút ngoài cùng. Nó giữ một cặp ghép $M$ trong đồ thị nhỏ này. Ba bất biến sau lúc nào cũng đúng:
 
-- (I1) $y$ thỏa các ràng buộc của @eq:wmat-dual, và chỉ có $y_S > 0$ với các tập $S = V(B)$ của các bông hoa hiện có;
+- (I1) $y$ thỏa các ràng buộc của @eq:wmat-dual, và $y_S > 0$ chỉ với các tập $S = V(B)$ của các bông hoa hiện có;
 - (I2) các cạnh trên chu trình của mỗi bông hoa đều chặt;
 - (I3) các cạnh của $M$ đều chặt.
 
@@ -46,7 +46,7 @@ Các cạnh của các cây nối nút ngoài với nút trong, nên chúng vẫ
 2. $\varepsilon \le$ một nửa độ hở của mỗi cạnh giữa hai nút ngoài khác nhau;
 3. $\varepsilon \le y_B$ với mỗi bông hoa trong $B$, vì bề rộng của một con hào không âm.
 
-Các đỉnh đơn lẻ không cho giới hạn nào, vì $y_v$ là tự do. Ta lấy $\varepsilon$ lớn nhất được phép. Nó có thể bằng 0. Khi đó một trong các giới hạn đạt tới, và ta làm được một điều mới.
+Các đỉnh đơn lẻ không cho giới hạn nào, vì $y_v$ là tự do. Ta lấy $\varepsilon$ lớn nhất được phép. Nó có thể bằng 0. Khi đó ta gặp một trong các giới hạn, và ta làm được một điều mới.
 
 ## Bốn sự kiện
 
@@ -76,7 +76,7 @@ Phương pháp Hungary không có bông hoa, nên không có sự kiện nào nh
 9. mở mọi bông hoa, bông hoa bên ngoài trước, và ghép các nút trên mỗi chu trình; trả về cặp ghép và $y$
 :::
 
-Đây là **thuật toán bông hoa có trọng số**. Nếu hai giới hạn cùng đạt tới một lúc, hãy lấy một giới hạn bất kỳ. Nếu giới hạn kia vẫn còn thì nó đến ở vòng sau với $\varepsilon = 0$. Không bao giờ ta cần một cạnh chặt giữa một nút ngoài và một nút trong.
+Đây là **thuật toán bông hoa có trọng số**. Nếu ta gặp hai giới hạn cùng một lúc, hãy lấy một giới hạn bất kỳ. Nếu giới hạn kia vẫn còn thì nó đến ở vòng sau với $\varepsilon = 0$. Không bao giờ ta cần một cạnh chặt giữa một nút ngoài và một nút trong.
 
 ## Một lần chạy bằng tay
 

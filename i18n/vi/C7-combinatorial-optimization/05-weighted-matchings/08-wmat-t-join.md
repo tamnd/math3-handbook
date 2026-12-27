@@ -29,7 +29,7 @@ $$ J \text{ là một } T\text{-nối và } J' \text{ là một } T'\text{-nối
 Thật vậy, tại mỗi đỉnh, bậc trong $J \mathbin{\triangle} J'$ bằng tổng hai bậc trừ đi 2 cho mỗi cạnh chung.
 
 ::: lemma lem:wmat-join-paths (Các đường đi trong một T-nối) {lean="none: Mathlib không có T-nối"}
-Cho $J$ là một $T$-nối. Khi đó $\lvert T \rvert$ chẵn trong mỗi thành phần của $G$, và $J$ chứa $\lvert T \rvert / 2$ đường đi không có cạnh chung nối các đỉnh của $T$ thành từng cặp.
+Cho $J$ là một $T$-nối. Khi đó $\lvert T \rvert$ chẵn trong mỗi thành phần của $G$, và $J$ chứa $\lvert T \rvert / 2$ đường đi đôi một không có cạnh chung, và các đường đi này nối các đỉnh của $T$ thành từng cặp.
 :::
 
 ::: proof
@@ -43,23 +43,23 @@ Phần còn lại lúc cuối chỉ có các bậc chẵn. @fig:wmat-t-join cho 
 Người đưa thư cần một $T$-nối rẻ nhất. Bổ đề cho ta biết phải làm gì. Các đường đi nối các đỉnh của $T$ thành từng cặp, và mỗi đường đi dài ít nhất bằng một đường đi ngắn nhất. Vậy ta tìm các cặp tốt nhất, và đó là một cặp ghép hoàn hảo rẻ nhất.
 
 ::: theorem thm:wmat-t-join (T-nối rẻ nhất) {lean="none: Mathlib không có T-nối"}
-Cho $G$ là một đồ thị với các chi phí $c \ge 0$, và cho $T$ là một tập có số đỉnh chẵn trong mỗi thành phần của $G$. Gọi $d(s, t)$ là độ dài của một đường đi ngắn nhất giữa $s$ và $t$. Gọi $K$ là đồ thị trên $T$ có một cạnh $st$ với chi phí $d(s, t)$ cho mỗi hai đỉnh của $T$ nằm trong cùng một thành phần của $G$. Cho $N$ là một cặp ghép hoàn hảo rẻ nhất của $K$, và chọn một đường đi ngắn nhất $P_{st}$ cho mỗi $st \in N$. Khi đó hiệu đối xứng của các tập cạnh của mọi đường đi này là một $T$-nối rẻ nhất, và chi phí của nó là $d(N)$.
+Cho $G$ là một đồ thị với các chi phí $c \ge 0$, và cho $T$ là một tập có số đỉnh chẵn trong mỗi thành phần của $G$. Gọi $d(s, t)$ là độ dài của một đường đi ngắn nhất giữa $s$ và $t$. Gọi $K$ là đồ thị trên $T$ có một cạnh $st$ với chi phí $d(s, t)$ cho hai đỉnh bất kỳ của $T$ nằm trong cùng một thành phần của $G$. Cho $N$ là một cặp ghép hoàn hảo rẻ nhất của $K$, và chọn một đường đi ngắn nhất $P_{st}$ cho mỗi $st \in N$. Khi đó hiệu đối xứng của các tập cạnh của mọi đường đi này là một $T$-nối rẻ nhất, và chi phí của nó là $d(N)$.
 :::
 
 ::: proof
 Đồ thị $K$ có một cặp ghép hoàn hảo, vì $T$ có một số chẵn đỉnh trong mỗi thành phần. Gọi $J$ là hiệu đối xứng của các đường đi. Theo @eq:wmat-join-sum, nó là một $T$-nối. Mỗi cạnh của $J$ nằm trong ít nhất một đường đi, và không có chi phí nào âm, nên $c(J) \le d(N)$.
 
-Cho $J'$ là một $T$-nối bất kỳ. Theo @lem:wmat-join-paths, nó chứa các đường đi không có cạnh chung nối các đỉnh của $T$ thành từng cặp. Các cặp này tạo thành một cặp ghép hoàn hảo $N'$ của $K$, vì hai đầu mút của một đường đi nằm trong cùng một thành phần. Các cạnh khác của $J'$ có chi phí ít nhất là 0. Vậy $c(J') \ge d(N') \ge d(N) \ge c(J)$. Điều này chứng minh rằng $J$ là một $T$-nối rẻ nhất. Với $J' = J$, ta được $c(J) = d(N)$.
+Cho $J'$ là một $T$-nối bất kỳ. Theo @lem:wmat-join-paths, nó chứa các đường đi đôi một không có cạnh chung, và các đường đi này nối các đỉnh của $T$ thành từng cặp. Các cặp này tạo thành một cặp ghép hoàn hảo $N'$ của $K$, vì hai đầu mút của một đường đi nằm trong cùng một thành phần. Các cạnh khác của $J'$ có chi phí ít nhất là 0. Vậy $c(J') \ge d(N') \ge d(N) \ge c(J)$. Điều này chứng minh rằng $J$ là một $T$-nối rẻ nhất. Với $J' = J$, ta được $c(J) = d(N)$.
 :::
 
 Nếu hai trong các đường đi ngắn nhất có chung một cạnh có chi phí dương thì hiệu đối xứng rẻ hơn $d(N)$. Định lý nói rằng điều này không thể xảy ra với một cặp ghép rẻ nhất. Theo @thm:gra-floyd-warshall, việc tính các khoảng cách cần $O(n^3)$ bước. Theo @thm:wmat-edmonds-weighted, việc tìm cặp ghép cần $O(\lvert T \rvert^4)$ bước. Với $T = \{s, t\}$, định lý cho một đường đi ngắn nhất, và với $T = V$ trong một đồ thị đầy đủ có bất đẳng thức tam giác, nó cho một cặp ghép hoàn hảo rẻ nhất.
 
 *Chi phí âm.* Bây giờ cho một số chi phí âm. Gọi $E^-$ là tập mọi cạnh có chi phí âm, và gọi $T^-$ là tập các đỉnh có bậc lẻ trong $(V, E^-)$. Hãy bắt đầu với $E^-$ rồi sửa nó. Theo @eq:wmat-join-sum, tập $J$ là một $T$-nối khi và chỉ khi $J \mathbin{\triangle} E^-$ là một $(T \mathbin{\triangle} T^-)$-nối. Với các chi phí, ta có
 $$ c(J) = c(E^-) + \sum_{e \in J \triangle E^-} \lvert c_e \rvert . $$ {#eq:wmat-join-negative}
-Bạn có thể kiểm tra điều này cho từng cạnh: một cạnh âm không có trong $J$ được tính trong $c(E^-)$, và tổng lấy nó trở lại. Vậy ta giải bài toán cho tập $T \mathbin{\triangle} T^-$ với các chi phí $\lvert c_e \rvert$, rồi lấy hiệu đối xứng của câu trả lời với $E^-$. Trong @exr:wmat-negative-join, bạn sẽ tìm một phép thử cho các $T$-nối tối ưu dùng được với chi phí có dấu bất kỳ.
+Bạn có thể kiểm tra điều này cho từng cạnh: một cạnh âm không có trong $J$ được tính trong $c(E^-)$, và tổng bù lại phần đó. Vậy ta giải bài toán cho tập $T \mathbin{\triangle} T^-$ với các chi phí $\lvert c_e \rvert$, rồi lấy hiệu đối xứng của câu trả lời với $E^-$. Trong @exr:wmat-negative-join, bạn sẽ tìm một phép thử cho các $T$-nối tối ưu dùng được với chi phí có dấu bất kỳ.
 
 ::: pitfall pit:wmat-negative-path (Các cạnh âm không có hướng)
-Các khoảng cách của @thm:gra-floyd-warshall không dùng được cho các cạnh vô hướng có chi phí âm. Một chương trình có thể đi qua đi lại trên một cạnh như thế và xuống thấp bao nhiêu tùy ý. Cách làm với $T \mathbin{\triangle} T^-$ tránh được điều này. Một đường đi ngắn nhất trong một đồ thị vô hướng có cạnh âm nhưng không có chu trình âm là một $T$-nối rẻ nhất.
+Các khoảng cách của @thm:gra-floyd-warshall không dùng được cho các cạnh vô hướng có chi phí âm. Một chương trình có thể đi qua đi lại trên một cạnh như thế và làm chi phí nhỏ bao nhiêu tùy ý. Cách làm với $T \mathbin{\triangle} T^-$ tránh được điều này. Một đường đi ngắn nhất trong một đồ thị vô hướng có cạnh âm nhưng không có chu trình âm là một $T$-nối rẻ nhất.
 :::
 
 ## Hành trình

@@ -1,7 +1,7 @@
 ---
 title: "Hai phía"
 source: content/C7-combinatorial-optimization/05-weighted-matchings/02-wmat-hungarian.md
-source_hash: "0bc4a1d1"
+source_hash: "410b610e"
 translator: agent
 reviewed_by: ""
 ---

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:wmat-opening
 1. Chỉ các quy tắc cho AB và AH, vì $4 + 2 > 5$. Với AC ta được $4 + 2 = 6$, và điều này được phép.
-2. Các quy tắc trở nên yếu hơn, nên các hình tròn vẫn được phép và vẫn chứng minh rằng cần 18 km. Bây giờ AB không chặt. Vậy AH, BE, CF, DG là cách ghép cặp duy nhất có 18 km, còn cách kia có 19.
+2. Các quy tắc trở nên yếu hơn, nên các hình tròn vẫn được phép và vẫn chứng minh rằng cần 18 km. Bây giờ AB không chặt. Vậy AH, BE, CF, DG là cách ghép cặp duy nhất dài 18 km, còn cách kia có 19.
 3. $9 \cdot 7 \cdot 5 \cdot 3 = 945$.
 4. Trong tổng trên các cặp, mỗi thị trấn có mặt đúng một lần, nên dấu của nó không quan trọng. Ta đã dùng việc không có bán kính nào âm khi xét hai thị trấn không có con đường nối nhau: ta bỏ đi bán kính của các thị trấn nằm trên đường.
 :::
@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Các cặp chặt là 1a, 1b, 1d, 2c, 3d và 4b. Việc a chỉ chặt với người 1. Vậy 4 nhận b, 2 nhận c, và 3 nhận d. Không có phép phân công thứ hai.
 2. Lấy $u = (-1, 0, 0)$ và $v = (1, 1, 0)$.
 3. Giá $u_2$ tăng thêm 5, và mọi thứ khác có thể giữ nguyên. Mỗi phép phân công tốn thêm 5, nên phép tốt nhất vẫn như cũ.
-4. Trong các vòng của những người 1, 2 và 3 và trong vòng đầu của người 4. Một vòng như thế đưa một việc mới vào $J$ mà không thay đổi các giá. Nếu việc này còn tự do thì cặp ghép lớn thêm.
+4. Trong các vòng của ba người 1, 2 và 3 và trong vòng đầu của người 4. Một vòng như thế đưa một việc mới vào $J$ mà không thay đổi các giá. Nếu việc này còn tự do thì cặp ghép lớn thêm.
 :::
 
 ::: answer chk:wmat-time
@@ -110,7 +110,7 @@ Trên một đường đi có các trọng số $1, 1 + \delta, 1$ với $\delta
 :::
 
 ::: solution exr:wmat-concave
-Gọi $M$ là một cặp ghép tốt nhất có $k - 1$ cạnh và $M'$ là một cặp ghép tốt nhất có $k + 1$ cạnh. Mỗi đỉnh có bậc nhiều nhất là 2 trong $(V, M \mathbin{\triangle} M')$. Vậy các thành phần là các đường đi và các chu trình, và các cạnh của chúng lần lượt nằm trong $M$ và trong $M'$. Một chu trình có số cạnh của $M'$ bằng số cạnh của $M$, và trên một đường đi, hai số này chênh nhau nhiều nhất 1. Vì $M'$ có thêm hai cạnh, có một đường đi $P$ mà trên đó số cạnh của $M'$ nhiều hơn số cạnh của cặp ghép kia đúng một. Bây giờ $M \mathbin{\triangle} P$ và $M' \mathbin{\triangle} P$ là các cặp ghép, và cả hai có $k$ cạnh. Gộp lại, chúng chứa đúng các cạnh của $M$ và $M'$ gộp lại, với cùng số lần. Vậy $f(k-1) + f(k+1) = w(M) + w(M') \le 2 f(k)$.
+Gọi $M$ là một cặp ghép tốt nhất có $k - 1$ cạnh và $M'$ là một cặp ghép tốt nhất có $k + 1$ cạnh. Mỗi đỉnh có bậc nhiều nhất là 2 trong $(V, M \mathbin{\triangle} M')$. Vậy các thành phần là các đường đi và các chu trình, và các cạnh của chúng nằm xen kẽ trong $M$ và trong $M'$. Một chu trình có số cạnh của $M'$ bằng số cạnh của $M$, và trên một đường đi, hai số này chênh nhau nhiều nhất 1. Vì $M'$ hơn cặp ghép kia hai cạnh, có một đường đi $P$ mà trên đó $M'$ hơn cặp ghép kia đúng một cạnh. Bây giờ $M \mathbin{\triangle} P$ và $M' \mathbin{\triangle} P$ là các cặp ghép, và cả hai có $k$ cạnh. Gộp lại, chúng chứa đúng các cạnh của $M$ và $M'$ gộp lại, với cùng số lần. Vậy $f(k-1) + f(k+1) = w(M) + w(M') \le 2 f(k)$.
 
 Chứng minh không dùng việc đồ thị là hai phía. Khẳng định đúng trong mọi đồ thị.
 :::
@@ -152,7 +152,7 @@ Giả sử $R$ và $S$ có các biến dương, chúng có một đỉnh chung, 
 
 *Trường hợp 1: $\lvert R \cap S \rvert$ lẻ.* Khi đó $\lvert R \cup S \rvert$ cũng lẻ. Cộng $\eta$ vào các biến của $R \cap S$ và của $R \cup S$. Giá trị giữ nguyên. Nếu một cạnh nằm trong $\delta(R \cap S)$ hoặc trong $\delta(R \cup S)$ thì nó nằm trong $\delta(R)$ hoặc $\delta(S)$, và nếu nó nằm trong cả hai lát cắt đầu thì nó nằm trong cả hai lát cắt sau. Vậy không có cạnh nào mang nhiều hơn trước. Tổng hai cỡ vẫn như cũ, nhưng so với trước, cỡ nhỏ thì nhỏ hơn và cỡ lớn thì lớn hơn. Hàm $k \mapsto k(n - k)$ lõm ngặt. Vậy $\Phi$ nhỏ đi. Nếu $R \cap S$ là một đỉnh thì biến của nó không được tính trong $\Phi$, và $\Phi$ càng nhỏ hơn nữa.
 
-*Trường hợp 2: $\lvert R \cap S \rvert$ chẵn.* Khi đó $R \setminus S$ và $S \setminus R$ lẻ. Cộng $\eta$ vào các biến của chúng. Giá trị lại giữ nguyên, và bạn có thể kiểm tra theo cùng cách rằng không có cạnh nào mang nhiều hơn trước. Đặt $\lvert R \rvert = a$, $\lvert S \rvert = b$ và $\lvert R \cap S \rvert = t > 0$. Khi đó $\Phi$ giảm đi ít nhất $\eta$ lần
+*Trường hợp 2: $\lvert R \cap S \rvert$ chẵn.* Khi đó $R \setminus S$ và $S \setminus R$ lẻ. Cộng $\eta$ vào các biến của chúng. Giá trị lại giữ nguyên, và bạn có thể kiểm tra theo cùng cách rằng không có cạnh nào mang nhiều hơn trước. Đặt $\lvert R \rvert = a$, $\lvert S \rvert = b$ và $\lvert R \cap S \rvert = t > 0$. Khi đó $\Phi$ giảm đi ít nhất bằng tích của $\eta$ với
 $$ a(n-a) + b(n-b) - (a-t)(n-a+t) - (b-t)(n-b+t) = 2t(n - a - b + t) = 2t(n - \lvert R \cup S \rvert) . $$
 Số này dương, vì $r \notin R \cup S$.
 
@@ -177,7 +177,7 @@ Nó nối hai nút ngoài, nên giới hạn 2 cho $\varepsilon \le y_v$. Sau v�
 :::
 
 ::: solution exr:wmat-planar-cut
-1. Hãy đi một vòng quanh một chu trình. Mỗi cạnh của $\delta(U)$ đưa bạn từ $U$ ra ngoài hoặc trở vào, và lúc kết thúc bạn ở lại chỗ xuất phát. Vậy số các cạnh này là chẵn. Bây giờ cho mỗi chu trình có một số chẵn cạnh trong $F$. Chọn một cây khung và một gốc. Gọi $U$ là tập các đỉnh mà đường đi từ gốc tới đó trong cây có một số lẻ cạnh trong $F$. Một cạnh của cây nằm trong $F$ khi và chỉ khi hai đầu mút của nó ở hai phía khác nhau. Một cạnh $uv$ ngoài cây khép lại một chu trình với cây. Chu trình này có một số chẵn cạnh trong $F$. Vậy $uv \in F$ khi và chỉ khi hai đường đi tới $u$ và tới $v$ có tính chẵn lẻ khác nhau. Với một khuyên, cả hai mệnh đề đều sai. Do đó $F = \delta(U)$.
+1. Hãy đi một vòng quanh một chu trình. Mỗi cạnh của $\delta(U)$ đưa bạn từ $U$ ra ngoài hoặc trở vào, và lúc kết thúc bạn trở lại chỗ xuất phát. Vậy số các cạnh này là chẵn. Bây giờ cho mỗi chu trình có một số chẵn cạnh trong $F$. Chọn một cây khung và một gốc. Gọi $U$ là tập các đỉnh mà đường đi từ gốc tới đó trong cây có một số lẻ cạnh trong $F$. Một cạnh của cây nằm trong $F$ khi và chỉ khi hai đầu mút của nó ở hai phía khác nhau. Một cạnh $uv$ ngoài cây khép lại một chu trình với cây. Chu trình này có một số chẵn cạnh trong $F$. Vậy $uv \in F$ khi và chỉ khi hai đường đi tới $u$ và tới $v$ có tính chẵn lẻ khác nhau. Với một khuyên, cả hai mệnh đề đều sai. Do đó $F = \delta(U)$.
 
 2. Bậc của một mặt $f$ trong $F^* = \{ e^* : e \in F \}$ là số các phía của các cạnh của $F$ nằm ở $f$. Biên của $f$ là một hành trình khép kín trong $G$, vì $G$ liên thông, và hành trình này dùng mỗi cạnh một lần cho mỗi phía của nó ở $f$. Nếu $F = \delta(U)$ thì hành trình này đổi phía của $U$ một số chẵn lần, nên bậc là chẵn. Bây giờ cho mọi bậc đều chẵn, và cho $C$ là một chu trình. Cộng bậc của mọi mặt bên trong $C$. Mỗi cạnh của $F$ bên trong $C$ được tính hai lần, và mỗi cạnh của $F$ trên $C$ được tính một lần. Tổng là chẵn, nên $\lvert F \cap C \rvert$ chẵn.
 
@@ -191,7 +191,7 @@ Nó nối hai nút ngoài, nên giới hạn 2 cho $\varepsilon \le y_v$. Sau v�
 ::: solution exr:wmat-thirty-points
 Các điểm trong phép thử của chúng tôi lấy từ một bộ sinh số ngẫu nhiên có hạt giống cố định. Một cặp ghép rẻ nhất có chi phí 2274, và chương trình cần 54 vòng. Nghiệm đối ngẫu có cùng giá trị và có 10 hào, và bộ kiểm tra chấp nhận nó. Các khoảng cách làm tròn lên thỏa bất đẳng thức tam giác, vì $\lceil a + b \rceil \le \lceil a \rceil + \lceil b \rceil$. Vậy theo @exr:wmat-triangle-inequality, không có bán kính nào âm. Trong lần chạy của chúng tôi, bán kính nhỏ nhất là $\frac32$. Các điểm khác cho các số khác, nhưng các bán kính vẫn không âm.
 
-Với hình vẽ, trước hết hãy vẽ một hình tròn quanh mỗi điểm, rồi vẽ các hào từ trong ra ngoài. Việc làm tròn khiến các chi phí lớn hơn các khoảng cách một chút, nên hai vùng có thể chồng lên nhau một phần rất nhỏ.
+Với hình vẽ, trước hết hãy vẽ một hình tròn quanh mỗi điểm, rồi vẽ các hào từ trong ra ngoài. Việc làm tròn khiến các chi phí lớn hơn các khoảng cách một chút, nên hai miền có thể chồng lên nhau một phần rất nhỏ.
 :::
 
 ::: solution exr:wmat-lean-duality
