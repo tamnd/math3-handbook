@@ -18,7 +18,8 @@ title: Summary
 |---|---|---|
 | $J$ | an almost complex structure, a field of maps with $J_x^2 = -1$ | @sec:jhol-compatible |
 | $g_J$ | the metric $\omega(v, Jw)$ of a compatible structure $J$ | @sec:jhol-compatible |
-| $\mathcal{J}(M, \omega)$, $\mathcal{J}_\tau(M, \omega)$ | the compatible and the tamed almost complex structures on $M$ | @sec:jhol-compatible |
+| $\mathcal{J}(M, \omega)$ | the set of the almost complex structures on $M$ that are compatible with $\omega$ | @sec:jhol-compatible |
+| $\mathcal{J}_\tau(M, \omega)$ | the set of the almost complex structures on $M$ that $\omega$ tames | @sec:jhol-compatible |
 | $c_1(u)$, $c_1(A)$ | the first Chern number of a sphere $u$ or of its class $A$ | @sec:jhol-compatible |
 | $N_J$ | the Nijenhuis tensor of $J$ | @sec:jhol-integrable |
 | $j$ | the almost complex structure of a Riemann surface | @sec:jhol-equation |

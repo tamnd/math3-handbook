@@ -10,7 +10,7 @@ import numpy as np
 
 from mhb.figlib import figure
 
-v, n = np.array([1, 0], complex), np.array([0, 1], complex)   # n is orthogonal to v and to Jv = iv
+v, n = np.array([1, 0], complex), np.array([0, 1], complex)   # n is orthogonal to v and iv
 real = lambda x, y: float(np.vdot(x, y).real)
 omega = lambda x, y: float(np.vdot(x, y).imag)
 ANGLES = (math.radians(35), math.radians(90), math.radians(140))

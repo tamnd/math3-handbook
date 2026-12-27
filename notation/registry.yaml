@@ -3457,6 +3457,9 @@ symbols:
         meaning: 'the ellipsoid with the center z and the matrix M, as E(z, M)'
       - scope: C9/07-elliptic-curves
         meaning: 'the kernel of reduction modulo p of a curve E over \mathbb{Q}'
+      - scope: G16/09-holomorphic-curves
+        meaning: 'the energy of a map u of a Riemann surface, half the integral of |du|^2, as E(u)'
+        concept: pseudoholomorphic-curve
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -10379,9 +10382,6 @@ symbols:
         meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
       - scope: D14/08-quantum
         meaning: the number of pairs of paths with the same end and equal signs
-      - scope: G16/09-holomorphic-curves
-        meaning: 'the energy of a map u of a Riemann surface, half the integral of |du|^2, as E(u)'
-        concept: pseudoholomorphic-curve
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13979,6 +13979,9 @@ symbols:
         meaning: 'the span of the matrix coefficients of a representation V of a compact group, as M(V)'
       - scope: N16/10-ergodic-decomposition
         meaning: 'the probability measures on a standard space X, as \mathcal{M}(X)'
+      - scope: G16/09-holomorphic-curves
+        meaning: 'the space of the J-holomorphic spheres in the class A with a marked point, up to parametrization, as \mathcal{M}(A, J)'
+        concept: pseudoholomorphic-curve
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -19146,8 +19149,4 @@ symbols:
     volume: G16
   - latex: '\lvert v \wedge w\rvert'
     meaning: 'the area of the parallelogram of two vectors v and w'
-    volume: G16
-  - latex: '\mathcal{M}(A, J)'
-    meaning: 'the space of the J-holomorphic spheres in the class A with a marked point, up to parametrization'
-    concept: pseudoholomorphic-curve
     volume: G16

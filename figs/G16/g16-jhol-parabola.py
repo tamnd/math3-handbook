@@ -8,7 +8,7 @@ import math
 
 import numpy as np
 
-from mhb.figlib import figure
+from mhb.figlib import figure, tint
 
 BUMP = 0.8
 
@@ -41,24 +41,23 @@ ALT = ("Two panels, each with a surface over a disc that is drawn as a net of bl
        "right the middle part is pushed up.")
 
 
-@figure("g16-jhol-parabola", size=(5.0, 2.3), panels=2, view=(-68, 24), target=(0, 0, 0), alt=ALT)
+@figure("g16-jhol-parabola", size=(5.0, 2.3), panels=2, view=(-62, 30), target=(0, 0, 0), alt=ALT)
 def draw(a, b):
-    R, T = 7, 32
+    R, T = 7, 56
     for c, bump in ((a, 0.0), (b, BUMP)):
         def P(i, j):
             r, th = i / R, 2 * math.pi * j / T
             x, y = r * math.cos(th), r * math.sin(th)
             return (x, y, float(graph(x, y, bump)[0].real))
 
-        for i in range(R):
-            for j in range(T):
-                cell = [P(i, j), P(i + 1, j), P(i + 1, j + 1)] + ([P(i, j + 1)] if i else [])
-                for tri in ([cell] if len(cell) == 3 else [cell[:3], [cell[0], cell[2], cell[3]]]):
-                    c.polygon3(tri, fill="series1", k=0.72, opacity=1.0, edge=None)
-                c.segment3(P(i, j), P(i + 1, j), color="series1", width=0.35)
-                if i + 1 < R:
-                    c.segment3(P(i + 1, j), P(i + 1, j + 1), color="series1", width=0.35)
-                else:
-                    c.segment3(P(R, j), P(R, j + 1), color="series2", width=1.6)
+        # The cells and the pieces of the boundary, from the farthest to the nearest.
+        items = [([P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)], True) for i in range(R) for j in range(T)]
+        items += [([P(R, j - 0.1), P(R, j + 1.1)], False) for j in range(T)]
+        items.sort(key=lambda it: float(np.mean(c.camera.depth(it[0]))) + (0.0 if it[1] else 0.02))
+        for pts, cell in items:
+            if cell:
+                c.path(pts, color="series1", width=0.3, closed=True, fill=tint("series1", 0.75))
+            else:
+                c.path(pts, color="series2", width=1.5)
     a.caption = "the complex curve"
     b.caption = "another surface"

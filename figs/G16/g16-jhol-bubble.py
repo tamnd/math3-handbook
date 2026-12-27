@@ -34,9 +34,10 @@ for k in LOGS:
     assert abs(energy(k / 2, e) - 1) < 0.11 and abs(energy(float(k), e) - 0.5) < 0.01
 
 
-def profile(d, n=161):
+def profile(d, n=241):
     end = math.sqrt(2 + 2 * math.sqrt(1 + d * d))   # the zero of y^2
-    x = end * np.sin(np.linspace(-math.pi / 2, math.pi / 2, n))
+    u = np.linspace(-1, 1, n)
+    x = end * np.sin(math.pi / 2 * np.sign(u) * u * u)   # dense near 0 and near the two ends
     y2 = 2 * np.sqrt(x * x + d * d) - x * x
     assert y2.min() > -1e-9
     return x, np.sqrt(np.maximum(y2, 0))
@@ -66,7 +67,7 @@ def draw(a, b):
     a.view(-11.9, 4.3, -0.35, 2.4)
     a.caption = r"the energy divided by $\pi$"
     b.aspect = "equal"
-    for up, d in ((3.3, 0.02), (0.0, 1e-9)):
+    for up, d in ((3.3, 0.04), (0.0, 1e-9)):
         x, y = profile(d)
         rim = np.concatenate([np.stack([x, up + y], axis=-1), np.stack([x[::-1], up - y[::-1]], axis=-1)])
         b.region(rim, color="series1", k=0.82, edge="series1", width=1.1)
