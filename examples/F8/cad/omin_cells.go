@@ -49,9 +49,6 @@ func Cuts(ps []Poly2) (cut rcf.Poly, p Poly2) {
 // left to right. On each cell the sign of each polynomial in ps is constant.
 func Decompose(ps []Poly2) []Column {
 	cut, p := Cuts(ps)
-	if cut.Deg() < 1 {
-		return []Column{column(Rational(new(big.Rat)), 1, ps, p)}
-	}
 	iv := rcf.Isolate(cut)
 	if len(iv) == 0 {
 		return []Column{column(Rational(new(big.Rat)), 1, ps, p)}
