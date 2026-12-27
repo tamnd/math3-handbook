@@ -74,5 +74,5 @@ So the problem is easy in theory. But the ellipsoid method is slow, and it does 
 1. The corner $(2, -5, 1)$ of the workshop also gives a lower bound for all values. Which one? How far is it from the smallest value?
 2. Let $f$ be monotone with $f(\emptyset) = 0$. What is the maximum in @eq:subm-min-max, and which points $x$ attain it?
 3. Let $f(\emptyset) = 4$. How do you use the theorem for this $f$?
-4. In the proof of @prop:subm-polynomial, why is the function $S \mapsto f(S) + q$ with the value $q$ at $\emptyset$ not useful for the test with $y = 0$?
+4. In the proof of @prop:subm-polynomial, why do we put $f_q(\emptyset) = 0$, and not $f_q(\emptyset) = q$?
 :::

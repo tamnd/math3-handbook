@@ -211,7 +211,7 @@ func TestMinimize(t *testing.T) {
 		"[true [0 1] -3 [-24 -14 18] 10 4 12]")
 	rng := rand.New(rand.NewPCG(9, 6))
 	for i := range 200 {
-		n := i % 11
+		n := i % 13
 		g, edges, m := random(n, rng)
 		a, proved := Minimize(g, 1<<20)
 		same(t, "proved", proved, true)
@@ -222,6 +222,28 @@ func TestMinimize(t *testing.T) {
 		same(t, "flow", flow, value)
 		same(t, "set of the flow", g.Value(set), value)
 	}
+}
+
+// TestCertificate checks the numbers of Sections 9.5, 9.6 and 9.9 that are found by hand.
+func TestCertificate(t *testing.T) {
+	path := Plus(Cut(3, []Edge{{U: 0, V: 1, Cap: 1}, {U: 1, V: 2, Cap: 1}}), []int{1, -3, 1})
+	same(t, "path", Table(path), "[0 2 -1 -1 2 4 -1 -1]")
+	same(t, "in the base polytope", InBase(path, []int{0, -1, 0}), true)
+	value, sets := Smallest(path)
+	same(t, "smallest", []any{value, sets}, "[-1 [[1] [0 1] [1 2] [0 1 2]]]")
+	// The gap of the workshop at the corner x = (2, -5, 1): the rising order is 2, 3, 1.
+	f, x := Workshop().Loss(), []int{2, -5, 1}
+	same(t, "corner", Corner(f, []int{0, 1, 2}), x)
+	order := []int{1, 2, 0}
+	same(t, "gap", dot(x, x)-dot(x, Corner(f, order)), 46)
+	in, delta := make([]bool, 3), 0
+	for _, e := range order {
+		in[e] = true
+		delta = min(delta, f.Value(in))
+	}
+	same(t, "delta", delta-Negative(x), 3)
+	a, proved := Minimize(FromTable(0, 1, -1, -1), 9)
+	same(t, "two rounds", []any{proved, flows.Members(a.Set), a.Value, a.Sum, a.Weight, a.Rounds}, "[true [0 1] -1 [1 -4] 3 2]")
 }
 
 // scaled multiplies f by c, so that rational points become integer.
