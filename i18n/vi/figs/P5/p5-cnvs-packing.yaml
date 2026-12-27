@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-cnvs-packing.py in Vietnamese.
+alt:
+  p5-cnvs-packing: "Sáu điểm trong mặt phẳng với các hình tròn cùng bán kính quanh chúng. Có hai hình tròn chạm nhau, và không có hai hình tròn nào chồng lên nhau. Khoảng cách giữa hai điểm có hình tròn chạm nhau được ghi là 2 s. Một bán kính của một hình tròn khác được ghi là s. Giá trị ước lượng T nằm bên trong hình tròn của một điểm, và một đoạn nét đứt nối T với điểm này."
