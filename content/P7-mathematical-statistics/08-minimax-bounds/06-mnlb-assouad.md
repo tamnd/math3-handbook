@@ -2,7 +2,7 @@
 title: "Assouad's lemma"
 ---
 
-With all $2^m$ words as hypotheses, some pairs are very near. But we can use these near pairs. To find a word means to find $m$ bits, and each bit is a problem with two hypotheses (@fig:mnlb-cube).
+With all $2^m$ words as hypotheses, some pairs are near each other. But we can use these near pairs. To find a word means to find $m$ bits, and each bit is a problem with two hypotheses (@fig:mnlb-cube).
 
 ::: figure fig:mnlb-cube {fig=p7-mnlb-cube width=0.55}
 The cube $\{0, 1\}^3$. Each corner is a parameter. Each edge joins two neighbours, which differ in one bit, and is a test between two laws. The four thick edges are the tests for the first bit.

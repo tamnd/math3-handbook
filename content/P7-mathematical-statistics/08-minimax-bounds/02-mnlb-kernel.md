@@ -47,7 +47,7 @@ By symmetry the third moment is $0$ as well, so the order is $4$. The kernel $\f
 :::
 
 ::: figure fig:mnlb-kernels {fig=p7-mnlb-kernels width=0.95 panels=2}
-Two kernels and their estimates. (a) The kernel $\frac34 (1 - u^2)$ of the order $2$ (dashed) and the kernel $\frac{15}{32}(1 - u^2)(3 - 7u^2)$ of the order $4$ (solid), which is negative near the ends of its interval. (b) The mean $E \hat f_h$ of both estimates for the bandwidth $h = 1$, and the normal density (dotted). The mean of the kernel of the order $4$ (solid) is nearer to the density than the other one (dashed).
+Two kernels and their estimates. (a) The kernel $\frac34 (1 - u^2)$ of the order $2$ (dashed) and the kernel $\frac{15}{32}(1 - u^2)(3 - 7u^2)$ of the order $4$ (solid), which is negative near the ends of its interval. (b) The mean $E \hat f_h$ of both estimates for the bandwidth $h = 1.5$, and the normal density (dotted). The mean for the order $4$ (solid) follows the density more closely than the mean for the order $2$ (dashed).
 :::
 
 An estimate with such a kernel can be negative at some points. Since $f \ge 0$, its positive part is then nearer to $f(x)$.

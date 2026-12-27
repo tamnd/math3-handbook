@@ -2943,6 +2943,9 @@ symbols:
     concept: big-theta-notation
     volume: D1
     local:
+      - scope: P7/08-minimax-bounds
+        meaning: 'the Sobolev ellipsoid with the exponent \beta and the size Q, as \Theta(\beta, Q)'
+        concept: sobolev-ellipsoid
       - scope: C3/06-eigenvalue-perturbation
         meaning: the diagonal matrix of the canonical angles between two subspaces, as Theta(X, Y)
       - scope: N20/11-minimizing-hypersurfaces
@@ -9209,6 +9212,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: P7/08-minimax-bounds
+        meaning: 'the noise level of the sequence model, and in the section on privacy the level of local differential privacy'
       - scope: P8/01-sub-gaussian
         meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
@@ -10118,6 +10123,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: P7/08-minimax-bounds
+        meaning: 'a kernel for estimates of a density or of a regression function, or a bump in a lower bound'
       - scope: P7/05-m-estimators
         meaning: 'the number of the blocks of the median of means'
       - scope: P7/01-models-sufficiency
@@ -18618,4 +18625,24 @@ symbols:
   - latex: 'Q_n^S'
     meaning: 'the score statistic of a hypothesis with r conditions'
     concept: score-test
+    volume: P7
+  # P7 Mathematical Statistics, Chapter 8
+  - latex: '\Sigma(\beta, L)'
+    meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L'
+    concept: holder-class
+    volume: P7
+  - latex: '\mathcal{P}(\beta, L)'
+    meaning: 'the set of all probability densities on the line that lie in the Hölder class \Sigma(\beta, L)'
+    concept: holder-class
+    volume: P7
+  - latex: 'P_\beta'
+    meaning: 'the constant of Pinsker for the Sobolev ellipsoid with the exponent \beta'
+    concept: pinsker-constant
+    volume: P7
+  - latex: 's_\lambda'
+    meaning: 'the soft threshold, which moves a number by \lambda in the direction of 0 and stops there'
+    volume: P7
+  - latex: '\mathrm{CV}(h)'
+    meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
+    concept: cross-validation
     volume: P7

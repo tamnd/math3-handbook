@@ -46,7 +46,7 @@ For $m = 64$ there are $256$ words with $64$ bits and distances of at least $8$.
 ## The integrated error
 
 ::: figure fig:mnlb-packing {fig=p7-mnlb-packing width=0.9 panels=4}
-Regression functions for four words of $8$ bits. Each of the $8$ cells has one bump if its bit is $1$, and none if its bit is $0$. Any two of the four words differ in four places. The words are (a) $11110000$, (b) $11001100$, (c) $10101010$ and (d) $10010110$.
+Regression functions for four words of $8$ bits. In each of the $8$ cells the function has a bump and an equal hollow if the bit is $1$, and it is $0$ if the bit is $0$. Any two of the four words differ in four places. The words are (a) $11110000$, (b) $11001100$, (c) $10101010$ and (d) $10010110$.
 :::
 
 ::: theorem thm:mnlb-l2-lower (Lower bound for the integrated error) {lean="none: planned, after the lemmas of this section"}
