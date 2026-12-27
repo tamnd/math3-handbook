@@ -29,9 +29,9 @@ F0 = np.array([ig_density(t, 1, 0) for t in SIX])
 assert abs(float(((F0[:-1] + F0[1:]) / 2).sum() * (SIX[1] - SIX[0])) - 2 * phibar(1 / 6 ** 0.5)) < 1e-4
 
 ALT = ("Three curves over the time interval from 0 to 6, each starting at 0 at the time 0. A solid curve rises "
-       "steeply to a peak of about 1.1 near the time one third and falls to almost 0 by the time 3. A dashed curve "
-       "peaks lower, at about 0.6 near the time one half, and falls more slowly. A dotted curve peaks at about 0.48 "
-       "near the time one third and has the heaviest tail, still clearly above 0 at the time 6.")
+       "steeply to a peak of about 1.07 near the time 0.3 and falls to almost 0 by the time 3. A dashed curve "
+       "peaks lower, at about 0.73 near the time 0.33, and falls more slowly. A dotted curve peaks at about 0.46 "
+       "near the time one third and has the heaviest tail; near the time 6 all three are close to 0.")
 
 
 @figure("p6-girs-inverse-gaussian", size=(FULL * 0.75, 2.1), aspect="auto", alt=ALT)

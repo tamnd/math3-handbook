@@ -37,11 +37,11 @@ ALT = ("Two panels. The first one shows two bell-shaped curves centred at 0 over
 
 @figure("p6-girs-ou-weight", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def ou_weight(a, b):
-    a.axes(-3.5, 3.5, 0, 0.66, xlabel="y", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[0.2, 0.4, 0.6],
-           over=0.05, zero="0")
+    a.axes(-3.5, 3.5, 0, 0.66, xlabel="y", ylabel="", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0.2, 0.4, 0.6],
+           over=0.05, origin=(-3.5, 0), zero="")
     a.curve(curve(lambda y: normal(y, 1), -3.5, 3.5, 300), color="ink", width=0.8, dash="dashed")
     a.curve(curve(lambda y: normal(y, V), -3.5, 3.5, 300), color="series1", width=1.0)
-    b.axes(-2.5, 2.5, 0, 14.5, xlabel="y", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1, 5, 10], over=0.5,
-           zero="0")
+    b.axes(-2.5, 2.5, 0, 14.5, xlabel="y", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[1, 5, 10], over=0.5,
+           origin=(-2.5, 0), zero="")
     b.path([(-2.5, 1), (2.5, 1)], color="ink", width=0.5, dash="dashed")
     b.curve(curve(factor, -2.5, 2.5, 300), color="series1", width=1.0)

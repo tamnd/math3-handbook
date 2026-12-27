@@ -37,7 +37,7 @@ ALT = ("Two panels. The first one shows, on the time interval from 0 to 1, a gre
 
 @figure("p6-girs-cameron-martin", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def cameron_martin(a, b):
-    a.axes(0, 1, -1.2, 1.1, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.05, zero="")
+    a.axes(0, 1, -1.2, 1.1, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.09, zero="")
     a.path(thin(TIMES, B, 300), color="muted", width=0.45)
     a.path([(round(float(t), 4), round(float(y), 4)) for t, y in zip(TIMES[::10], H[::10])], color="ink",
            width=0.7, dash="dashed")

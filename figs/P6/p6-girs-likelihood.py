@@ -25,18 +25,19 @@ def loglik(theta):
 assert abs(HAT - 0.5) < 2 / math.sqrt(T) and abs(HAT - 0.4521) < 5e-5 and -0.4 < X.min() and X.max() < 5.9
 
 ALT = ("Two panels. The first one shows one random path from 0 on the time interval from 0 to 10 that dips slightly "
-       "below 0 at first and then climbs with wiggles to about 4.5 at the time 10. The second one shows a downward "
-       "parabola in theta from -0.5 to 1.5, with its highest point, marked by a dot, at about 0.45, just left of a "
-       "dashed vertical line at 0.5.")
+       "below 0 at first and then climbs with wiggles to about 5.7 near the time 9.7, ending at about 4.5. The second "
+       "one shows a downward parabola in theta from -0.5 to 1.5, with its highest point, marked by a dot, at about "
+       "0.45 and the height 1, just left of a dashed vertical line at 0.5.")
 
 
 @figure("p6-girs-likelihood", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def likelihood(a, b):
-    a.axes(0, 10, -0.5, 6, xlabel="t", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[2, 4], over=0.3, zero="")
+    a.axes(0, 10, -0.5, 6, xlabel="t", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[0, 2, 4], over=0.5,
+           origin=(0, -0.5), zero="")
     a.path(thin(TIMES, X, 300), color="series1", width=0.6)
     top = loglik(HAT)
-    b.axes(-0.5, 1.5, -5.5, 1.6, xlabel=r"\theta", ylabel="", xticks=[0.5, 1], yticks=[-4, -2], over=0.1,
-           origin=(0, 0), zero="0")
+    b.axes(-0.5, 1.5, -5.5, 1.6, xlabel=r"\theta", ylabel="", xticks=[0, 0.5, 1, 1.5], yticks=[-4, -2, 0],
+           over=0.1, origin=(-0.5, -5.5), zero="")
     b.path([(0.5, -5.5), (0.5, 1.6)], color="ink", width=0.5, dash="dashed")
     b.curve(curve(loglik, -0.5, 1.5, 200), color="series1", width=1.0)
     b.point((round(HAT, 4), round(top, 4)), color="series2", r=1.8)

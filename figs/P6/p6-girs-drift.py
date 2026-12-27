@@ -25,14 +25,14 @@ assert abs(2 * phibar(1) - 0.3173) < 5e-5 and abs(max_drift(1, -0.5, 400) - math
 
 ALT = ("Two panels. The first one shows twenty random paths that start at 0 at the time 0 and run to the time 20, with "
        "a horizontal line at the height 1. Seven coloured paths touch or cross the line, mostly early, and all paths "
-       "drift down, ending between about -15 and 0. The second one shows a solid curve that rises from 0 and levels "
+       "drift down, ending between about -15 and -3. The second one shows a solid curve that rises from 0 and levels "
        "off just below a dashed line at about 0.37, and a dotted curve that rises faster and keeps climbing towards 1.")
 
 
 @figure("p6-girs-drift", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def drift(a, b):
     a.axes(0, 20, -17, 3, xlabel="t", ylabel="", xticks=[5, 10, 15, 20], yticks=[-15, -10, -5, 1], over=0.6,
-           zero="")
+           origin=(0, -17), zero="")
     a.path([(0, 1), (20, 1)], color="ink", width=0.5, dash="dashed")
     for row, hit in zip(X, HIT):
         if not hit:

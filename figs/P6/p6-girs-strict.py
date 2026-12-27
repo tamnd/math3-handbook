@@ -49,7 +49,7 @@ assert abs(mean(1) - 0.6827) < 5e-5 and abs(mean(4) - 0.3829) < 5e-5
 assert np.all(np.abs(SAMPLE - 1) < 3 * SE) and 6.2 < N.max() < 6.6
 
 ALT = ("Two panels. The first one shows ten random paths that start at the height 1 on the time interval from 0 to 4. "
-       "Most of them sink towards 0 and end below about 0.7, and a few show sharp narrow peaks, the highest at about "
+       "Most of them sink towards 0 and end between about 0.1 and 1, and a few show sharp narrow peaks, the highest at about "
        "6.4. The second one shows a solid curve that starts at 1, stays near it for a short time and falls to about "
        "0.38 at the time 4, a dashed horizontal line at the height 1, and four dots at the times 1, 2, 3 and 4 that lie "
        "close to the dashed line.")
