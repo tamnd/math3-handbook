@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F8-model-theory/00-front/01-f8-how-to-use.md
-source_hash: "3d306a2d"
+source_hash: "d682c33d"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong F2
 Bạn cần những phần sau của các cuốn sách trước.
 
 - Từ F2: ngôn ngữ, cấu trúc và chân lý ở Chương 5, và tính compact, siêu tích và cấu trúc con sơ cấp ở Chương 8. Chương 9 của F2 có các lý thuyết đầy đủ, tiêu chuẩn Vaught và phép khử lượng từ đầu tiên. Chương 7 và 8 của cuốn sách này còn dùng các đại số Boole ở Mục 2.3 đến 2.5 của F2, và cách dựng một mô hình từ các nhân chứng ở Chương 7 của F2. Mục 8.9 cần số học Peano ở Chương 10 của F2.
-- Từ F3: tổng, tích và lũy thừa của các bản số ở Chương 6, bổ đề Zorn ở Mục 7.3, độ đồng cuối ở Mục 8.1 đến 8.3, và siêu lọc ở Mục 9.1 đến 9.3. Đệ quy trên các số thứ tự nằm ở Mục 4.3.
+- Từ F3: tổng, tích và lũy thừa của các bản số ở Chương 6, và bổ đề Zorn ở Mục 7.3. Độ đồng cuối nằm ở Mục 8.1 đến 8.3, siêu lọc ở Mục 9.1 đến 9.3, và đệ quy trên các số thứ tự ở Mục 4.3.
 - Từ A5: các mở rộng và bậc của chúng ở Chương 1, đa thức đối xứng ở Mục 2.7, trường hữu hạn ở Chương 5, và bao đóng đại số cùng bậc siêu việt ở Chương 11. Chương 6 và 10 còn dùng lý thuyết Galois ở Chương 4 và 6 của A5.
 
 Bạn không cần tôpô, xác suất hay hình học đại số. Cuốn sách không chứng minh lại định lý đầy đủ, định lý compact hay định lý Łoś. Nó nhắc lại các định lý ấy nói gì và nêu tên mục của F2 chứng minh chúng. Hãy làm bài kiểm tra @sec:f8-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
@@ -117,6 +117,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình ngắn nhất tới cột mốc: Mục 1.1 đến 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3 và 5.1 đến 5.3. Tiếp theo là Mục 7.1 đến 7.3, 7.5, 7.6, 8.1 đến 8.4, 10.1 đến 10.6 và 11.1 đến 11.8.
 - Trường và đại số: Mục 1.1 đến 1.4, 1.6 đến 1.9, 3.1, 3.2, 3.7 và 4.1 đến 4.3. Tiếp theo là Chương 5 và 6.
 - Đồ thị và tổ hợp: Mục 1.1 đến 1.7, 3.1, 3.2, 3.7, 4.1 đến 4.3, 5.1 đến 5.3, 7.1 đến 7.6, 7.9 và 8.1 đến 8.6. Tiếp theo là Chương 9 và Mục 12.1 đến 12.3 và 12.9.
-- Lộ trình tới F18 Tính o-cực tiểu và hình học Diophantus: Mục 1.1 đến 1.4, 1.6 đến 1.9, 4.1 đến 4.3, 4.5, 5.1 đến 5.3, 5.8 và 5.9. Tiếp theo là Mục 6.1 đến 6.6 và 6.9, và Chương 13.
-- Lộ trình tới F19 Tính ổn định và tân ổn định: Chương 1, và Mục 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3, 5.1 đến 5.3 và 5.5. Tiếp theo là Mục 7.1 đến 7.7, 7.9, 8.1 đến 8.6, 8.8 và 9.1 đến 9.6. Cuối cùng là Mục 10.1 đến 10.7 và 11.1 đến 11.8, và Chương 12.
+- Lộ trình tới F18 Tính o-cực tiểu và hình học Diophantus: Mục 1.1 đến 1.4, 1.6 đến 1.9, 4.1 đến 4.3 và 4.5. Tiếp theo là Mục 5.1 đến 5.3, 5.8, 5.9, 6.1 đến 6.6 và 6.9, và Chương 13.
+- Lộ trình tới F19 Tính ổn định và tân ổn định: Chương 1, và Mục 2.1, 2.2, 2.8, 2.9, 4.1 đến 4.3. Tiếp theo là Mục 5.1 đến 5.3, 5.5, 7.1 đến 7.7, 7.9, 8.1 đến 8.6, 8.8 và 9.1 đến 9.6. Cuối cùng là Mục 10.1 đến 10.7 và 11.1 đến 11.8, và Chương 12.
 - Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 3.1, 3.2, 3.7, 4.6, 5.8 và 5.9.

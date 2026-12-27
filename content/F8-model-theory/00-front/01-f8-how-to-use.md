@@ -39,7 +39,7 @@ The book is for students in the first year of a graduate program who have finish
 You need these parts of earlier books.
 
 - From F2: languages, structures and truth in Chapter 5, and compactness, ultraproducts and elementary substructures in Chapter 8. Chapter 9 of F2 has complete theories, the test of Vaught and the first quantifier elimination. Chapters 7 and 8 of this book also use Boolean algebras from Sections 2.3 to 2.5 of F2, and the construction of a model from witnesses in its Chapter 7. Section 8.9 needs Peano arithmetic from Chapter 10 of F2.
-- From F3: sums, products and powers of cardinals in Chapter 6, the lemma of Zorn in Section 7.3, cofinalities in Sections 8.1 to 8.3, and ultrafilters in Sections 9.1 to 9.3. Recursion on ordinals is in Section 4.3.
+- From F3: sums, products and powers of cardinals in Chapter 6, and the lemma of Zorn in Section 7.3. Cofinalities are in Sections 8.1 to 8.3, ultrafilters in Sections 9.1 to 9.3, and recursion on ordinals in Section 4.3.
 - From A5: extensions and degrees in Chapter 1, symmetric polynomials in Section 2.7, finite fields in Chapter 5, and algebraic closures and transcendence degree in Chapter 11. Chapters 6 and 10 also use Galois theory from Chapters 4 and 6 of A5.
 
 You do not need topology, probability or algebraic geometry. The book does not prove the completeness theorem, compactness, or the theorem of Łoś again. It recalls what they say and names the section of F2 that proves them. Take the test @sec:f8-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
@@ -113,6 +113,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The shortest path to the milestone: Sections 1.1 to 1.8, 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3 and 5.1 to 5.3. Then come Sections 7.1 to 7.3, 7.5, 7.6, 8.1 to 8.4, 10.1 to 10.6 and 11.1 to 11.8.
 - Fields and algebra: Sections 1.1 to 1.4, 1.6 to 1.9, 3.1, 3.2, 3.7 and 4.1 to 4.3. Then come Chapters 5 and 6.
 - Graphs and combinatorics: Sections 1.1 to 1.7, 3.1, 3.2, 3.7, 4.1 to 4.3, 5.1 to 5.3, 7.1 to 7.6, 7.9 and 8.1 to 8.6. Then come Chapter 9 and Sections 12.1 to 12.3 and 12.9.
-- The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3, 4.5, 5.1 to 5.3, 5.8 and 5.9. Then come Sections 6.1 to 6.6 and 6.9, and Chapter 13.
-- The path to F19 Stability and Neostability: Chapter 1, and Sections 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3, 5.1 to 5.3 and 5.5. Then come Sections 7.1 to 7.7, 7.9, 8.1 to 8.6, 8.8 and 9.1 to 9.6. Last come Sections 10.1 to 10.7 and 11.1 to 11.8, and Chapter 12.
+- The path to F18 O-Minimality and Diophantine Geometry: Sections 1.1 to 1.4, 1.6 to 1.9, 4.1 to 4.3 and 4.5. Then come Sections 5.1 to 5.3, 5.8, 5.9, 6.1 to 6.6 and 6.9, and Chapter 13.
+- The path to F19 Stability and Neostability: Chapter 1, and Sections 2.1, 2.2, 2.8, 2.9, 4.1 to 4.3. Then come Sections 5.1 to 5.3, 5.5, 7.1 to 7.7, 7.9, 8.1 to 8.6, 8.8 and 9.1 to 9.6. Last come Sections 10.1 to 10.7 and 11.1 to 11.8, and Chapter 12.
 - A course of one semester: the shortest path to the milestone. Add Sections 3.1, 3.2, 3.7, 4.6, 5.8 and 5.9.

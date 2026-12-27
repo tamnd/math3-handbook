@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F8-model-theory/99-back/02-f8-where-next.md
-source_hash: "68faddcf"
+source_hash: "2e734edd"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,6 @@ Bốn cuốn sách bao quát phần lớn nội dung của cuốn này, mỗi cu
 - D. Marker, *Model Theory: An Introduction*, gần với cuốn sách này nhất. Sách có con đường từ tính compact tới định lý Morley, với nhiều ví dụ từ các trường.
 - K. Tent và M. Ziegler, *A Course in Model Theory*, ngắn và chính xác. Sách đi xa hơn Chương 12 về tính ổn định và sự rẽ nhánh, và các chứng minh của nó để lại nhiều việc hơn cho người đọc.
 - W. Hodges, *Model Theory*, là bộ tra cứu lớn. Sách có lịch sử của phần lớn các khái niệm, và mạnh về cách dựng các mô hình và về các nhóm.
-- L. van den Dries, *Tame Topology and O-minimal Structures*, là cuốn sách cho Chương 13. Sách cần rất ít logic, và đi tiếp tới phép tam giác phân các tập định nghĩa được.
+- L. van den Dries, *Tame Topology and O-minimal Structures*, là cuốn sách cho Chương 13. Sách cần ít logic, và đi tiếp tới phép tam giác phân các tập định nghĩa được.
 
 Hãy đọc lại ghi chép của bạn với một lý thuyết trong đầu. Hãy lấy lý thuyết các trường đóng đại số có đặc trưng 0, và viết một dòng về nó cho mỗi chương. Hãy nói các tập định nghĩa được của nó là gì, các kiểu của nó là gì, những mô hình nào là nguyên tố và những mô hình nào bão hòa. Sau đó hãy thêm hạng của nó, cơ sở của nó, và tính độc lập có nghĩa gì trong nó. Hãy làm như vậy với các thứ tự tuyến tính trù mật, và tìm chương đầu tiên mà hai dòng khác nhau.

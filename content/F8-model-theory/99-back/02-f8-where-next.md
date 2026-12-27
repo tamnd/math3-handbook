@@ -35,6 +35,6 @@ Four books cover much of the ground of this one, each with its own order and tas
 - D. Marker, *Model Theory: An Introduction*, is the closest to this book. It has the path from compactness to Morley's theorem, with many examples from fields.
 - K. Tent and M. Ziegler, *A Course in Model Theory*, is short and exact. It goes further on stability and forking than Chapter 12, and its proofs leave more to the reader.
 - W. Hodges, *Model Theory*, is the large reference. It has the history of most notions, and it is strong on constructions of models and on groups.
-- L. van den Dries, *Tame Topology and O-minimal Structures*, is the book for Chapter 13. It needs very little logic, and it goes on to triangulations of definable sets.
+- L. van den Dries, *Tame Topology and O-minimal Structures*, is the book for Chapter 13. It needs little logic, and it goes on to triangulations of definable sets.
 
 Reread your own notes with one theory in mind. Take the theory of algebraically closed fields of characteristic 0, and write one line on it for each chapter. Say what its definable sets are, what its types are, which models are prime and which are saturated. Then add its rank, its basis, and what independence means in it. Do the same for dense linear orders, and look for the first chapter in which the two lines disagree.
