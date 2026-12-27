@@ -52,7 +52,7 @@ So $X$ is not admissible. At $\theta = 0$ the risk of $\delta_{JS}$ is $2$, for 
 *A finite mean.* The density of $X$ is at most $1$. In polar coordinates the integral of $\lvert x \rvert^{-2}$ over the unit ball is a constant times $\int_0^1 r^{d - 3} \, dr$, which is finite for $d \ge 3$. Outside of the ball $\lvert x \rvert^{-2} \le 1$. So $E_\theta \lvert X \rvert^{-2} < \infty$, and it is positive.
 
 *The hypotheses of the lemma.* Let $g(x) = -(d - 2) x/\lvert x \rvert^2$ and $g(0) = 0$. A line parallel to an axis that does not contain $0$ lies in the set where $g$ is smooth, so condition 1 holds. For $x \ne 0$
-$$ \partial_i g_i(x) = -(d - 2) \Big( \frac{1}{\lvert x \rvert^2} - \frac{2 x_i^2}{\lvert x \rvert^4} \Big) , \qquad \operatorname{div} g(x) = -\frac{(d - 2)^2}{\lvert x \rvert^2} , \qquad \lvert g(x) \rvert^2 = \frac{(d - 2)^2}{\lvert x \rvert^2} . $$
+$$ \begin{aligned} \partial_i g_i(x) &= -(d - 2) \Big( \frac{1}{\lvert x \rvert^2} - \frac{2 x_i^2}{\lvert x \rvert^4} \Big) , \\ \operatorname{div} g(x) &= -\frac{(d - 2)^2}{\lvert x \rvert^2} , \\ \lvert g(x) \rvert^2 &= \frac{(d - 2)^2}{\lvert x \rvert^2} . \end{aligned} $$
 All these functions are at most $(d - 2)^2/\lvert x \rvert^2$ in absolute value. So $\partial_i g_i(X)$ is integrable, and $E_\theta \lvert g(X) \rvert^2 < \infty$. Now @eq:dcsn-stein-risk is @eq:dcsn-james-stein-risk.
 
 *The value at $0$.* Let $\theta = 0$ and use @eq:dcsn-stein-identity for $x/\lvert x \rvert^2$. The left side is $E_0 \, 1 = 1$, and the right side is $(d - 2) E_0 \lvert X \rvert^{-2}$. So $E_0 \lvert X \rvert^{-2} = \frac{1}{d - 2}$, and the risk is $d - (d - 2) = 2$.
@@ -82,7 +82,7 @@ Let $d \ge 3$, and let $\delta_+(X) = \max\big( 0, \, 1 - \frac{d - 2}{\lvert X 
 
 ::: proof
 Let $u(x) = \frac{d - 2}{\lvert x \rvert^2} - 1$ and $B = \{x : 0 < \lvert x \rvert^2 < d - 2\}$. On $B$ we have $u > 0$, $\delta_{JS}(x) = -u(x) x$ and $\delta_+(x) = 0$. Outside of $B$ the two rules agree almost everywhere. So
-$$ R(\theta, \delta_{JS}) - R(\theta, \delta_+) = E_\theta \, \mathbf{1}_B(X) \big( \lvert u(X) X + \theta \rvert^2 - \lvert \theta \rvert^2 \big) = E_\theta \, \mathbf{1}_B(X) \big( u(X)^2 \lvert X \rvert^2 + 2 u(X) \langle X, \theta \rangle \big) . $$
+$$ \begin{aligned} R(\theta, \delta_{JS}) - R(\theta, \delta_+) &= E_\theta \, \mathbf{1}_B(X) \big( \lvert u(X) X + \theta \rvert^2 - \lvert \theta \rvert^2 \big) \\ &= E_\theta \, \mathbf{1}_B(X) \big( u(X)^2 \lvert X \rvert^2 + 2 u(X) \langle X, \theta \rangle \big) . \end{aligned} $$
 All terms are integrable, since $u(x) \lvert x \rvert \le (d - 2)/\lvert x \rvert$ on $B$. The first term has a positive mean. For the second term, $B$ and $u$ do not change under $x \mapsto -x$. The density $p_\theta$ of $X$ satisfies $p_\theta(x) = q(x) \, e^{\langle x, \theta \rangle}$ with an even function $q > 0$. Take the mean of the integral over $x$ and over $-x$:
 $$ E_\theta \, \mathbf{1}_B(X) \, u(X) \langle X, \theta \rangle = \frac12 \int_B u(x) \, q(x) \, \langle x, \theta \rangle \big( e^{\langle x, \theta \rangle} - e^{-\langle x, \theta \rangle} \big) \, dx \ge 0 , $$
 because $s (e^s - e^{-s}) \ge 0$ for each real $s$. So the difference of the risks is positive, also for $\theta = 0$.

@@ -6,6 +6,8 @@ and 2 and that x^2 + 1 >= 1 on the whole drawn range.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -143,7 +145,13 @@ S = 0.6
 SHIFT = 8.0
 
 
-def tikz() -> str:
+ALT = ("The parabola y equals x squared, twice. Left, (a), x squared equals 4: the horizontal line y equals 4 "
+       "meets the parabola at two points, at x equal to minus 2 and 2. Right, (b), x squared equals minus 1: the "
+       "horizontal line y equals minus 1 lies below the parabola and does not meet it.")
+
+
+@figure("s23-cx-square-graph", alt=ALT)
+def tikz(_canvas) -> str:
     xs = [-2.6 + k * 0.01 for k in range(521)]
     assert all(x * x + 1 >= 1 for x in xs)
     assert (-2) ** 2 == 4 == 2 ** 2

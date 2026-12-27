@@ -4,10 +4,17 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 V, U = 60, 0.045
 
 
-def tikz() -> str:
+ALT = ("A number line of the distance d in kilometres. Dots at 0, 60, 120, 180 and 240 carry the labels t equal to "
+       "0, 1, 2, 3 and 4. A curved arrow marked plus 60 goes from each dot to the next.")
+
+
+@figure("s11-for-distance", alt=ALT)
+def tikz(_canvas) -> str:
     out = numberline(0, 240, 0, unit_cm=U, step=20, label_every=60)
     ds = [V * t for t in range(5)]
     assert all(b - a == V for a, b in zip(ds, ds[1:]))

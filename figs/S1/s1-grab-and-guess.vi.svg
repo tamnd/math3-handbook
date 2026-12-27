@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.79pt" height="104.32pt" viewBox="0 0 306.79 104.32">
-<!-- figure s1-grab-and-guess from figs/S1/s1-grab-and-guess.py; fig:grab-and-guess -->
-<metadata id="m3-figure">{"name": "s1-grab-and-guess", "source": "figs/S1/s1-grab-and-guess.py", "function": "", "labels": ["fig:grab-and-guess"], "sha256": "a4152948e2cdf70f45ef035f94a7e64b74422cff2cbdd5c55db76ba086b81c4c"}</metadata>
+<!-- figure s1-grab-and-guess from figs/S1/s1-grab-and-guess.py, function tikz; fig:grab-and-guess -->
+<metadata id="m3-figure">{"name": "s1-grab-and-guess", "source": "figs/S1/s1-grab-and-guess.py", "function": "tikz", "labels": ["fig:grab-and-guess"], "sha256": "ba34056f9aa4a263032ba3c84a8bde85bfe69b30d5eb2cfded18a85812656f6c", "alt": "Chín chiếc cúc áo nằm rải rác, bên cạnh là bảng điểm: 3 vạch đếm cho Lan và 4 vạch đếm cho Ben."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

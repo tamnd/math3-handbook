@@ -5,11 +5,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11_bal import *
 
+from mhb.figlib import figure  # noqa: E402
+
 STEPS = [((3, 4, 1, 10), (1, 0)), ((2, 4, 0, 10), (0, 4)), ((2, 0, 0, 6), (0, 0)), ((1, 0, 0, 3), (0, 0))]
 X, ROW = 3, 4.3
 
 
-def tikz() -> str:
+ALT = ("Four level balances. (a): 3 boxes and 4 squares against 1 box and 10 squares, with one box crossed out on "
+       "each pan. (b): 2 boxes and 4 squares against 10 squares, with 4 squares crossed out on each pan. (c): 2 "
+       "boxes against 6 squares. (d): 1 box against 3 squares.")
+
+
+@figure("s11-bal-steps", alt=ALT)
+def tikz(_canvas) -> str:
     items = []
     for k, ((a, b, c, d), cross) in enumerate(STEPS):
         assert a * X + b == c * X + d

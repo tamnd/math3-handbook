@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.21pt" height="154.13pt" viewBox="0 0 255.21 154.13">
 <!-- figure s17-pdiv-synthetic from figs/S17/s17-pdiv-synthetic.py, function table; fig:pdiv-synthetic -->
-<metadata id="m3-figure">{"name": "s17-pdiv-synthetic", "source": "figs/S17/s17-pdiv-synthetic.py", "function": "table", "labels": ["fig:pdiv-synthetic"], "sha256": "07a99ccbfc6cfdca6b6f8b6afb0e0825d887f6933176adeb3cd5591ca0286509", "alt": "A table of three rows. On the left stands 3. The top row reads 2, minus 5, 1, minus 4. The middle row reads 6, 3, 12, each under a coefficient. Below a line, the bottom row reads 2, 1, 4 and, in a box, 8. Slanted arrows go from each bottom number to the middle number of the next column, and down arrows go through each column."}</metadata>
+<metadata id="m3-figure">{"name": "s17-pdiv-synthetic", "source": "figs/S17/s17-pdiv-synthetic.py", "function": "table", "labels": ["fig:pdiv-synthetic"], "sha256": "53231338d7064c1c587ea121060129b3f3dc749fbf14239488af675a00d60376", "alt": "A table of three rows. On the left stands 3. The top row reads 2, minus 5, 1, minus 4. The middle row reads 6, 3, 12, each under a coefficient. Below a line, the bottom row reads 2, 1, 4 and, in a box, 8. Slanted arrows go from each bottom number to the middle number of the next column, and one down arrow goes through the first column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

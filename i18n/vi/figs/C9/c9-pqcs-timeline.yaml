@@ -1,0 +1,13 @@
+# The labels of figs/C9/c9-pqcs-timeline.py in Vietnamese.
+'call': 'kêu gọi'
+'round 1: 69': 'vòng 1: 69'
+'round 2: 26': 'vòng 2: 26'
+'round 3: 7 + 8': 'vòng 3: 7 + 8'
+'4 chosen': 'chọn 4'
+'3 drafts': '3 dự thảo'
+'FIPS 203, 204, 205': 'FIPS 203, 204, 205'
+'HQC chosen': 'chọn HQC'
+'9 signatures in round 3': '9 lược đồ chữ ký ở vòng 3'
+'old schemes removed': 'bỏ lược đồ cũ'
+alt:
+  c9-pqcs-timeline: "Một trục thời gian từ 2016 đến 2036 với các vạch chia cách nhau hai năm. Các đoạn thẳng đứng phía trên và phía dưới trục đánh dấu lời kêu gọi tháng 12 năm 2016, vòng 1 với 69 bản dự tuyển vào tháng 12 năm 2017, vòng 2 với 26 bản vào tháng 1 năm 2019, vòng 3 với 7 lược đồ vào vòng cuối và 8 lược đồ dự bị vào tháng 7 năm 2020, 4 lược đồ được chọn vào tháng 7 năm 2022, 3 bản dự thảo tháng 8 năm 2023, các tiêu chuẩn FIPS 203, 204 và 205 tháng 8 năm 2024, HQC được chọn vào tháng 3 năm 2025 và 9 lược đồ chữ ký ở vòng 3 vào tháng 5 năm 2026. Một đoạn thẳng nét đứt ở năm 2035 đánh dấu việc dự kiến loại bỏ các lược đồ cũ."

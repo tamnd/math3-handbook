@@ -19,7 +19,7 @@ R = rnd(N, 1000)
 assert R == 25000 and R - N == 127
 
 
-@figure("s4-rnd4-opening", size=(FULL, 2.6), alt="Lan, Ben and Kim stand under the board of a stadium that shows 24 873 people. Beside it a newspaper page says: About 25 000 people at the match.")
+@figure("s4-rnd4-opening", size=(FULL, 2.6), alt="Lan, Ben and Kim stand next to the board of a stadium that shows 24 873 people. Beside it a newspaper page says: About 25 000 people at the match.")
 def opening(c):
     kid(c)
     for i, name in enumerate(("Lan", "Ben", "Kim")):

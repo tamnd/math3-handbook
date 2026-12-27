@@ -1,7 +1,7 @@
 ---
 title: "Tập tham số hữu hạn"
 source: content/P7-mathematical-statistics/02-decision-theory/07-dcsn-finite.md
-source_hash: "f41f7259"
+source_hash: "f0303b7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Với mỗi tiên nghiệm $\pi$ trên $\Theta$, ta có $r(\pi) = \inf_{s \in S}
 
 ::: proof
 Vế trái là cận dưới đúng trên nhiều quy tắc hơn, nên nó không vượt quá vế phải. Cho $\delta$ là một quy tắc với $r(\pi, \delta) < \infty$. Với $N \ge 1$, gọi $T_N$ là tập mọi $a \in A$ với $\max_i L(\theta_i, a) \le N$. Cho $\delta_N$ rút $a$ từ $\delta(x, \cdot)$, dùng nó nếu $a \in T_N$, còn nếu không thì rút một hành động mới từ $\delta_0(x, \cdot)$. Khi đó
-$$ R(\theta_i, \delta_N) = \int \int_{T_N} L(\theta_i, a) \, \delta(x, da) \, P_{\theta_i}(dx) + \int \delta(x, A \setminus T_N) \int L(\theta_i, a) \, \delta_0(x, da) \, P_{\theta_i}(dx) . $$
+$$ \begin{aligned} R(\theta_i, \delta_N) &= \int \int_{T_N} L(\theta_i, a) \, \delta(x, da) \, P_{\theta_i}(dx) \\ &\quad + \int \delta(x, A \setminus T_N) \int L(\theta_i, a) \, \delta_0(x, da) \, P_{\theta_i}(dx) . \end{aligned} $$
 Biểu thức này không vượt quá $N + R(\theta_i, \delta_0) < \infty$, nên $\delta_N$ có vectơ rủi ro trong $S$. Cho $N \to \infty$. Mọi tổn thất đều hữu hạn, nên các tập $A \setminus T_N$ giảm về tập rỗng. Số hạng thứ nhất không vượt quá $R(\theta_i, \delta)$, và số hạng thứ hai tiến đến $0$ theo hội tụ bị trội. Cộng theo các $i$ có $\pi_i > 0$: giới hạn trên của $r(\pi, \delta_N)$ không vượt quá $r(\pi, \delta)$.
 :::
 

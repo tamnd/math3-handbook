@@ -8,12 +8,19 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from _s1 import *  # noqa: E402,F403
 
+from mhb.figlib import figure  # noqa: E402
+
 SCALE = 1.0  # drawn at print size: the width in the text is the drawn width
 
 IN, OUT = 6, 4
 
 
-def tikz() -> str:
+ALT = ("A box with ten places for crayons. Six places hold a crayon and 4 are empty. Four more crayons lie beside "
+       "the box.")
+
+
+@figure("s1-crayons-opening", alt=ALT)
+def tikz(_canvas) -> str:
     o = f"\\fill[accent!15,draw=ink,{LINE},rounded corners=3pt] (0,0) rectangle (6.2,2.0);\n"
     slots = [0.45 + k * 0.59 for k in range(10)]
     for x in slots:

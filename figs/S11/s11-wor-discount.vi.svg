@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.58pt" height="59.02pt" viewBox="0 0 208.58 59.02">
-<!-- figure s11-wor-discount from figs/S11/s11-wor-discount.py; fig:wor-discount -->
-<metadata id="m3-figure">{"name": "s11-wor-discount", "source": "figs/S11/s11-wor-discount.py", "function": "", "labels": ["fig:wor-discount"], "sha256": "1cb526bfb101552b2196cadcf756f81c29ff6d0670a843ee542f82e3f78933dc"}</metadata>
+<!-- figure s11-wor-discount from figs/S11/s11-wor-discount.py, function tikz; fig:wor-discount -->
+<metadata id="m3-figure">{"name": "s11-wor-discount", "source": "figs/S11/s11-wor-discount.py", "function": "tikz", "labels": ["fig:wor-discount"], "sha256": "98e40976ec6d60c8bdfed9367b7e4bdfa05ec2c09572af64cc2ae9604ec827ed", "alt": "Một thanh p bằng 100 phần trăm, gồm 5 phần bằng nhau. 4 phần đầu có màu xám, mỗi phần ghi 12, và gộp lại ghi 48 bằng 80 phần trăm. Phần cuối vẽ nét đứt và ghi giảm 20 phần trăm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

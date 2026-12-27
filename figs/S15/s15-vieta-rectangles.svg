@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.62pt" height="59.49pt" viewBox="0 0 301.62 59.49">
 <!-- figure s15-vieta-rectangles from figs/S15/s15-vieta-rectangles.py, function rectangles; fig:vieta-rectangles -->
-<metadata id="m3-figure">{"name": "s15-vieta-rectangles", "source": "figs/S15/s15-vieta-rectangles.py", "function": "rectangles", "labels": ["fig:vieta-rectangles"], "sha256": "02f30ba64cbf0ebace3d16a232f459a0760a9bbfcdbd10a8f53829ccf5e8b7a1", "alt": "Five rectangles in a row, from a long thin one 9 by 1 to the square 5 by 5. Each has its area written inside: 9, 16, 21, 24, 25. The rectangle 7 by 3 is highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "s15-vieta-rectangles", "source": "figs/S15/s15-vieta-rectangles.py", "function": "rectangles", "labels": ["fig:vieta-rectangles"], "sha256": "e253c30ee0f11ae9d9c688e3208ef34d48952288df34da8d2ebb86dcbb7fc85e", "alt": "Five rectangles in a row, from a long thin one 9 by 1 to the square 5 by 5. Each has its area written above it: 9, 16, 21, 24, 25. The rectangle 7 by 3 is highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

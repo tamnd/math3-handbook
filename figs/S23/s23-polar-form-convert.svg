@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.47pt" height="75.25pt" viewBox="0 0 164.47 75.25">
-<!-- figure s23-polar-form-convert from figs/S23/s23-polar-form-convert.py; fig:polar-form-convert -->
-<metadata id="m3-figure">{"name": "s23-polar-form-convert", "source": "figs/S23/s23-polar-form-convert.py", "function": "", "labels": ["fig:polar-form-convert"], "sha256": "05f06a48644e6c1b9b774ed10b5e6fc6d2e76aa707ca880f34ce63abaf358103"}</metadata>
+<!-- figure s23-polar-form-convert from figs/S23/s23-polar-form-convert.py, function tikz; fig:polar-form-convert -->
+<metadata id="m3-figure">{"name": "s23-polar-form-convert", "source": "figs/S23/s23-polar-form-convert.py", "function": "tikz", "labels": ["fig:polar-form-convert"], "sha256": "1f5102072a82dd954a47903e6475eaa8d339c750ae9380394e6d070111a44bc2", "alt": "An arrow of length r equals 2 from 0 to z equals minus the square root of 3 plus i, on a dashed half circle of radius 2. The angle from the positive real axis to the arrow is 5 pi over 6. Between the arrow and the negative real axis lies a tinted right triangle with the sides square root of 3 and 1 and the angle pi over 6 at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

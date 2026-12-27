@@ -9,6 +9,8 @@ checks the counts 0, 2, 3.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -142,7 +144,13 @@ def curve(pts, opt="curve, accent", dx=0.0, k=1.0):
 S = 1.2
 
 
-def tikz() -> str:
+ALT = ("Three circles about 0 in the complex plane with the radii r equals 0.5, 1 and 2, and three dots. No dot "
+       "lies inside the smallest circle. Two dots, one above the other, lie between the smallest and the middle "
+       "circle. The third dot lies on the negative real axis between the middle and the largest circle.")
+
+
+@figure("s23-fta-circles", alt=ALT)
+def tikz(_canvas) -> str:
     cs = [1, 0, -1, 1]
     rs = proots(cs)
     assert [sum(1 for z in rs if abs(z) < r) for r in (0.5, 1, 2)] == [0, 2, 3]

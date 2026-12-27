@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.17pt" height="72.53pt" viewBox="0 0 340.17 72.53">
-<!-- figure s1-decade-bundles from figs/S1/s1-decade-bundles.py; fig:decade-bundles -->
-<metadata id="m3-figure">{"name": "s1-decade-bundles", "source": "figs/S1/s1-decade-bundles.py", "function": "", "labels": ["fig:decade-bundles"], "sha256": "66552aae23a2866cde1cd72b0e5d1435c5ac1a6f538ca1ccd486c8ba42a1066f"}</metadata>
+<!-- figure s1-decade-bundles from figs/S1/s1-decade-bundles.py, function tikz; fig:decade-bundles -->
+<metadata id="m3-figure">{"name": "s1-decade-bundles", "source": "figs/S1/s1-decade-bundles.py", "function": "tikz", "labels": ["fig:decade-bundles"], "sha256": "3d427330f47d60a10a028970345cbc7cbf3df853bb267694db26e1b688e91d6b", "alt": "Four groups of bundles of ten sticks: 1 bundle with the number 10, 2 bundles with 20, 3 bundles with 30 and 4 bundles with 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

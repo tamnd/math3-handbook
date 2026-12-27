@@ -11,7 +11,7 @@ M, B = Fraction(1, 2), 1
 BOX = (-2, 5, -1, 4)
 
 
-@figure("s14-slp-graph-line", size=(FULL * 0.65, 2.6), alt="A coordinate plane from -3 to 6 across and -1 to 5 up, with the line y = 1/2 x + 1. From A = (0, 1) a small tinted triangle reaches B = (1, 3/2) with the run 1 and the rise 1/2, and a larger tinted triangle below it reaches C = (4, 3) with the run 4 and the rise 2.")
+@figure("s14-slp-graph-line", size=(FULL * 0.65, 2.6), alt="A coordinate plane from -2 to 5 across and -1 to 4 up, with the line y = 1/2 x + 1. From A = (0, 1) a small tinted triangle reaches B = (1, 3/2) with the run 1 and the rise 1/2, and a larger tinted triangle with the same corner A reaches C = (4, 3) with the run 4 and the rise 2.")
 def graph_line(c):
     P = plane(halo(c), *BOX, ux=0.48)
     line(c, P, M, B, BOX, label=r"y = \tfrac{1}{2}x + 1", at=2.4, pos="above left")

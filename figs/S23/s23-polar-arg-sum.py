@@ -7,6 +7,8 @@ difference 3 pi/2 - (-pi/2) = 2 pi.
 import cmath
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -96,7 +98,13 @@ def polar(r, t):
 S = 0.95
 
 
-def tikz() -> str:
+ALT = ("A complex plane with the arrow z equals w equals minus 1 plus i at the angle 3 pi over 4 and the arrow zw "
+       "equals minus 2i straight down. Two turns from the positive real axis end at the arrow zw: a dashed one "
+       "counterclockwise through 3 pi over 2, and a coloured one clockwise, minus pi over 2.")
+
+
+@figure("s23-polar-arg-sum", alt=ALT)
+def tikz(_canvas) -> str:
     z = -1 + 1j
     zw = z * z
     assert zw == -2j

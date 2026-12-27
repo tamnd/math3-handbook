@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.22pt" height="88.25pt" viewBox="0 0 302.22 88.25">
-<!-- figure s1-crayons-opening from figs/S1/s1-crayons-opening.py; fig:crayons-opening -->
-<metadata id="m3-figure">{"name": "s1-crayons-opening", "source": "figs/S1/s1-crayons-opening.py", "function": "", "labels": ["fig:crayons-opening"], "sha256": "8d66937f257a9d9f761b27677906114c7d9543c6429a4ed244cdbfced912843b"}</metadata>
+<!-- figure s1-crayons-opening from figs/S1/s1-crayons-opening.py, function tikz; fig:crayons-opening -->
+<metadata id="m3-figure">{"name": "s1-crayons-opening", "source": "figs/S1/s1-crayons-opening.py", "function": "tikz", "labels": ["fig:crayons-opening"], "sha256": "c47bc9a855a61ff7cada706979ab124efbe3a68ff9294e985639a379bfe12648", "alt": "A box with ten places for crayons. Six places hold a crayon and 4 are empty. Four more crayons lie beside the box."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.89 17 L 198 17 L 198 87.51 L 0.89 87.51 Z M 0.89 17 "/>

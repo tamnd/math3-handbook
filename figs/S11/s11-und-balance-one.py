@@ -5,12 +5,20 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, R = 3, 5, 20
 HALF, PAN = 1.7, 2.3
 WID = 2 * HALF + PAN
 
 
-def tikz() -> str:
+ALT = ("Left, (a), 3x plus 5 equals 20: a level balance with 3 boxes x and 5 squares on the left pan and 20 "
+       "squares on the right pan; 5 squares are crossed out on each pan. Right, (b), 3x equals 15: a level balance "
+       "with 3 boxes x against 15 squares.")
+
+
+@figure("s11-und-balance-one", alt=ALT)
+def tikz(_canvas) -> str:
     assert R - B == 15 and (R - B) % A == 0
     a = balance_eq(A, B, 0, R, show=False, cross_left=(0, B), cross_right=(0, B), ox=WID / 2, half=HALF, pan=PAN)
     b = balance_eq(A, 0, 0, R - B, show=False, ox=WID / 2, half=HALF, pan=PAN)

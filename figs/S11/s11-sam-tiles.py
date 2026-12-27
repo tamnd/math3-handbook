@@ -4,8 +4,15 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
 
-def tikz() -> str:
+
+ALT = ("Left, (a), 2 times the bracket x plus 3: two looped rows, each with one long tile x and 3 unit tiles. "
+       "Right, (b), 2x plus 6: the 2 long tiles x under each other, and beside them the 6 unit tiles in two rows.")
+
+
+@figure("s11-sam-tiles", alt=ALT)
+def tikz(_canvas) -> str:
     a = ""
     y = 0.0
     xs_a = units_a = 0

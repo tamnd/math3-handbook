@@ -81,7 +81,7 @@ $$ P_\theta(B) = \int \kappa(t, B) \, g_\theta(t) \, P^{*T}(dt) = \int_B g_\thet
 for every measurable $B$. This is @eq:smod-star.
 
 Conversely, let @eq:smod-star hold. By @lem:smod-regular-vector $X$ has a regular conditional law $\kappa$ given $T$ under $P^*$. This is the one place where the proof needs a Borel subset of $\mathbb{R}^m$. For measurable $C \subseteq \mathcal{T}$, @eq:smod-star gives $P_\theta(T \in C) = \int_C g_\theta \, dP^{*T}$, so $g_\theta$ is a density of $P_\theta^T$ with respect to $P^{*T}$. By @thm:cexp-disintegration again
-$$ P_\theta(X \in B, \, T \in C) = \int \mathbf{1}_B(X) \mathbf{1}_C(T) \, g_\theta(T) \, dP^* = \int_C \kappa(t, B) \, g_\theta(t) \, P^{*T}(dt) = \int_C \kappa(t, B) \, P_\theta^T(dt) . $$
+$$ \begin{aligned} P_\theta(X \in B, \, T \in C) &= \int \mathbf{1}_B(X) \mathbf{1}_C(T) \, g_\theta(T) \, dP^* \\ &= \int_C \kappa(t, B) \, g_\theta(t) \, P^{*T}(dt) = \int_C \kappa(t, B) \, P_\theta^T(dt) . \end{aligned} $$
 The kernel $\kappa$ was chosen under $P^*$ before any $\theta$, so it serves every $\theta$.
 :::
 

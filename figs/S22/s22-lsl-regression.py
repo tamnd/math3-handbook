@@ -21,7 +21,7 @@ assert HI[2] == 8 and abs(HI[0] - 73.75) < 1e-9 and abs(HI[1] - 70.25) < 1e-9
 assert LO[2] == 6 and abs(LO[0] - 45.5) < 1e-9 and abs(LO[1] - 50.17) < 5e-3
 
 
-@figure("s22-lsl-regression", size=(FULL * 0.6, 2.4), aspect="auto", alt="A scatter plot of 40 pupils, first test across and second test up, both from about 40 to 80. A dashed line rises at 45 degrees through the middle of the cloud and a solid line rises less steeply. Two open dots, one at the right and one at the left, lie on the solid line, closer to the middle than the dashed line.")
+@figure("s22-lsl-regression", size=(FULL * 0.6, 2.4), aspect="auto", alt="A scatter plot of 40 pupils, first test across and second test up, both from about 40 to 80. A dashed line rises at 45 degrees through the middle of the cloud and a solid line rises less steeply. Two open dots, one at the right and one at the left, lie close to the solid line, nearer to the middle height than the dashed line.")
 def regression(c):
     c.axes(35, 85, 35, 85, xlabel="", ylabel="", xticks=[40, 50, 60, 70, 80], yticks=[40, 50, 60, 70, 80],
            origin=(35, 35), zero="")

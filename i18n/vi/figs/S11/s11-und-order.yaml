@@ -1,3 +1,5 @@
 # The labels of figs/S11/s11-und-order.py in Vietnamese.
 '(a) subtract first': '(a) trừ trước'
 '(b) divide first': '(b) chia trước'
+alt:
+  s11-und-order: 'Hai tấm thẻ. Bên trái, (a), trừ trước: 20 trừ 5 bằng 15, 15 chia cho 3 bằng 5, và 3 nhân 5 cộng 5 bằng 20. Bên phải, (b), chia trước: 20 chia cho 3 bằng 20 phần 3, 20 phần 3 trừ 5 bằng 5 phần 3, và 3 nhân 5 phần 3 cộng 5 bằng 10, khác 20.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.79pt" height="123.38pt" viewBox="0 0 202.79 123.38">
 <!-- figure t1-rcp-eisenstein from figs/T1/t1-rcp-eisenstein.py, function cols; fig:rcp-eisenstein -->
-<metadata id="m3-figure">{"name": "t1-rcp-eisenstein", "source": "figs/T1/t1-rcp-eisenstein.py", "function": "cols", "labels": ["fig:rcp-eisenstein"], "sha256": "ed9850c97a6a373e7e80b2b12cc7029457900e1c44ebac22700b95ab090affff", "alt": "Grid points with x from 1 to 5 and y from 1 to 3, and the line y = 7x/11 from the origin. The points under the line are filled blue: none above x = 1, one above x = 2 and x = 3, two above x = 4, three above x = 5. Below each column its count is written: 0, 1, 1, 2, 3, total 7."}</metadata>
+<metadata id="m3-figure">{"name": "t1-rcp-eisenstein", "source": "figs/T1/t1-rcp-eisenstein.py", "function": "cols", "labels": ["fig:rcp-eisenstein"], "sha256": "c0bd4a83855813f4cea91af27d0474e3eb3e842deb08360577547db7689c4758", "alt": "Grid points with x from 1 to 5 and y from 1 to 3, and the line y = 7x/11 from the origin. The points under the line are filled blue: none above x = 1, one above x = 2 and x = 3, two above x = 4, three above x = 5. Below each column its count is written: 0, 1, 1, 2, 3, which add up to 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,12 +4,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 K, B = 3, 2
 U = 0.5          # cm for a unit
 XL = 2.3         # the length drawn for x
 
 
-def tikz() -> str:
+ALT = ("A rectangle of height 3 cut by an upright line into two parts. The left part has width x and area 3x, and "
+       "the right part has width 2 and area 6. The whole width is marked x plus 2.")
+
+
+@figure("s11-lik-area-bracket", alt=ALT)
+def tikz(_canvas) -> str:
     assert abs(XL / U - round(XL / U)) > 0.1
     out = area(0, 0, [(XL, "x"), (B * U, f"{B}")], [(K * U, f"{K}")], [[f"{K}x", f"{K * B}"]],
                [["accent!20", "muted!25"]])

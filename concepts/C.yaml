@@ -7167,3 +7167,55 @@
     vi: trao đổi khóa lai
   home: C9/11-post-quantum/08-pqcs-next
   prerequisites: [diffie-hellman, post-quantum-cryptography]
+# C7 Chapter 5 Matchings and Edmonds' algorithm
+- id: minimum-cost-perfect-matching
+  term:
+    en: minimum cost perfect matching
+    vi: cặp ghép hoàn hảo có chi phí nhỏ nhất
+  forms:
+    en: [minimum cost perfect matchings]
+    vi: [các cặp ghép hoàn hảo có chi phí nhỏ nhất]
+  home: C7/05-weighted-matchings/01-wmat-opening
+  prerequisites: [perfect-matching]
+  mathlib: none
+- id: hungarian-method
+  term:
+    en: Hungarian method
+    vi: phương pháp Hungary
+  home: C7/05-weighted-matchings/02-wmat-hungarian
+  prerequisites: [bipartite-graph, augmenting-path, linear-program]
+  mathlib: none
+- id: odd-cut
+  term:
+    en: odd cut
+    vi: lát cắt lẻ
+  forms:
+    en: [odd cuts]
+    vi: [các lát cắt lẻ]
+  home: C7/05-weighted-matchings/04-wmat-dual
+  prerequisites: [perfect-matching]
+  mathlib: none
+- id: weighted-blossom-algorithm
+  term:
+    en: weighted blossom algorithm
+    vi: thuật toán bông hoa có trọng số
+  home: C7/05-weighted-matchings/05-wmat-blossom
+  prerequisites: [blossom, hungarian-method, odd-cut, minimum-cost-perfect-matching]
+  mathlib: none
+- id: t-join
+  term:
+    en: T-join
+    vi: T-nối
+  forms:
+    en: [T-joins]
+    vi: [các T-nối]
+  home: C7/05-weighted-matchings/08-wmat-t-join
+  prerequisites: [minimum-cost-perfect-matching]
+  mathlib: none
+- id: chinese-postman-problem
+  term:
+    en: Chinese postman problem
+    vi: bài toán người đưa thư Trung Hoa
+  home: C7/05-weighted-matchings/08-wmat-t-join
+  prerequisites: [t-join, eulerian-trail]
+  mathlib: none

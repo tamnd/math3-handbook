@@ -28,7 +28,7 @@ def tree(c, at, a, b):
         node(c, q, f, True)
 
 
-@figure("s10-prm-world", size=(FULL, 1.9), alt="Top: the numbers 1, 4, 7, 10, 13, 16, 19, 22, 25, 28 and so on. Bottom: two trees of 100 in that world. The left tree splits 100 into 4 and 25. The right tree splits 100 into 10 and 10. The numbers 4, 25 and 10 are circled, because in that world they cannot be split.")
+@figure("s10-prm-world", size=(FULL, 1.9), alt="Top: the numbers 1, 4, 7, 10, 13, 16, 19, 22, 25, 28 and so on, with 4, 7, 10, 13, 19, 22 and 25 circled. Bottom: two trees of 100 in that world. The left tree splits 100 into 4 and 25. The right tree splits 100 into 10 and 10. The numbers 4, 25 and 10 are circled, because in that world they cannot be split.")
 def world(c):
     shown = WORLD[:10]
     for k, n in enumerate(shown):

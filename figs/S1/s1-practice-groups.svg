@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.17pt" height="263.53pt" viewBox="0 0 362.17 263.53">
-<!-- figure s1-practice-groups from figs/S1/s1-practice-groups.py; fig:practice-groups -->
-<metadata id="m3-figure">{"name": "s1-practice-groups", "source": "figs/S1/s1-practice-groups.py", "function": "", "labels": ["fig:practice-groups"], "sha256": "a60b1f39258e0908b23621aa8947fd3827fdcc2ab18bf4b67e982810af755348"}</metadata>
+<!-- figure s1-practice-groups from figs/S1/s1-practice-groups.py, function tikz; fig:practice-groups -->
+<metadata id="m3-figure">{"name": "s1-practice-groups", "source": "figs/S1/s1-practice-groups.py", "function": "tikz", "labels": ["fig:practice-groups"], "sha256": "e8920b22593806a0e6db76e81ddc5240dbfa07423402ef7f396f803cd4ccae16", "alt": "Four boxes with things to count. (a) Flowers in two rows, 3 above and 2 below. (b) Balloons in two rows, 5 above and 3 below. (c) Stars in three rows, 3, 4 and 3. (d) Cookies: 3 in a row at the top, 2 below on the left and 1 on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

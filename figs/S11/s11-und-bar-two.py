@@ -5,10 +5,19 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 A, B, R, SC = 3, 5, 20, 0.4
 
 
-def tikz() -> str:
+ALT = ("Three bars. (a), 3x plus 5 equals 20: a bar of length 20 made of three parts x and a grey part 5. (b), 3x "
+       "equals 20 minus 5 equals 15: the part 5 is dashed and crossed out, and the three parts x have the length "
+       "15. (c), x equals 15 divided by 3 equals 5: the first of three equal parts is marked 5, and the other two "
+       "are dashed and empty.")
+
+
+@figure("s11-und-bar-two", alt=ALT)
+def tikz(_canvas) -> str:
     x = (R - B) // A
     assert (R - B) % A == 0 and A * x + B == R
     out, end = bar(0, 0, [(x, "x", "x")] * A + [(B, f"{B}", "n")], scale=SC)

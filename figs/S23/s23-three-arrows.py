@@ -6,6 +6,8 @@ groupings end at Q.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -33,7 +35,13 @@ def side_label(p, q, text, dx, d=0.3, side=1, col="ink"):
     return rf"\node[{col}] at ({mx - side * d * uy / n + dx:.3f},{my + side * d * ux / n:.3f}) {{{text}}};"
 
 
-def tikz() -> str:
+ALT = ("The same path of three arrows u, v and w from P to Q twice, with a coloured arrow straight from P to Q. "
+       "Left, (a), the bracket u plus v, plus w: a dashed arrow u plus v goes from P to the end of v. Right, (b), "
+       "u plus the bracket v plus w: a dashed arrow v plus w goes from the end of u to Q.")
+
+
+@figure("s23-three-arrows", alt=ALT)
+def tikz(_canvas) -> str:
     P0 = (0.0, 0.0)
     P1 = add(P0, U)
     P2 = add(P1, V)

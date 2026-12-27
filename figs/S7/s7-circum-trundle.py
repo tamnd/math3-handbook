@@ -25,7 +25,7 @@ HANDLE = (X0 - 3.0, R + 6.5)
 assert math.dist((X0, R), HANDLE) > 6
 
 
-@figure("s7-circum-trundle", size=(FULL, 1.8), alt="A measuring wheel with a handle, 31.8 cm across, on the ground. Ticks on the ground at 0, 1 m, 2 m and 3 m show where it clicked.")
+@figure("s7-circum-trundle", size=(FULL, 1.8), alt="A measuring wheel with a handle, 31.8 cm across, on the ground. The ground has ticks at 0, 1 m, 2 m and 3 m, and the word click stands at 1 m and at 2 m. The wheel is halfway between 2 m and 3 m.")
 def circum_trundle(c):
     kid(c)
     c.segment((-0.8, 0), (3 * STEP + 0.8, 0), color="ink", width=1.0)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.51pt" height="111.82pt" viewBox="0 0 354.51 111.82">
-<!-- figure s1-mile-count from figs/S1/s1-mile-count.py; fig:s1-mile-count -->
-<metadata id="m3-figure">{"name": "s1-mile-count", "source": "figs/S1/s1-mile-count.py", "function": "", "labels": ["fig:s1-mile-count"], "sha256": "4df309654f9b86b6f91831aaa34ffea66e24d1e71d5e11091e746296ed59c16e"}</metadata>
+<!-- figure s1-mile-count from figs/S1/s1-mile-count.py, function tikz; fig:s1-mile-count -->
+<metadata id="m3-figure">{"name": "s1-mile-count", "source": "figs/S1/s1-mile-count.py", "function": "tikz", "labels": ["fig:s1-mile-count"], "sha256": "869cb0df37dcaa84206a0fa54e32858b63a162d562a17d2606e8ee493eca1fe8", "alt": "Left, (a): stars in three uneven rows, with 5 in the first row, 5 in the second and 3 in the third. Right, (b): 4 bundles of ten sticks and 7 loose sticks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,7 +17,7 @@ assert M == 5 and D == [-4, -3, -1, 2, 6] and A == [16, 9, 1, 4, 36] and sum(A) 
 GAP = 0.9
 
 
-@figure("s22-sdv-squares", size=(FULL, 1.75), alt="Five squares in a row with sides 4, 3, 1, 2 and 6, the sizes of the deviations of the list 1, 2, 4, 7, 11 from its mean 5. Their areas are 16, 9, 1, 4 and 36. A sixth, dashed square has the mean area 13.2 and the side 3.63.")
+@figure("s22-sdv-squares", size=(FULL, 1.75), alt="Five squares in a row with sides 4, 3, 1, 2 and 6, the sizes of the deviations of the list 1, 2, 4, 7, 11 from its mean 5. Their areas are 16, 9, 1, 4 and 36. A sixth square, white, has the mean area 13.2 and the side 3.63.")
 def squares(c):
     x = 0.0
     for d, a in zip(D, A):

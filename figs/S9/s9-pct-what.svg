@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.27pt" height="63.59pt" viewBox="0 0 371.27 63.59">
 <!-- figure s9-pct-what from figs/S9/s9-pct-what.py, function what; fig:pct-what -->
-<metadata id="m3-figure">{"name": "s9-pct-what", "source": "figs/S9/s9-pct-what.py", "function": "what", "labels": ["fig:pct-what"], "sha256": "78c8170923c7cbc5904e38c7b8f471dac31282795bd082d9f647ff2c0617720f", "alt": "A bar for 24 with ticks at 25, 50 and 75 percent over 6, 12 and 18; the part up to 18 is shaded and its percent is unknown."}</metadata>
+<metadata id="m3-figure">{"name": "s9-pct-what", "source": "figs/S9/s9-pct-what.py", "function": "what", "labels": ["fig:pct-what"], "sha256": "7e26008bc5276d12b0b0cde51c0d461bfc1b472a4b22f7b46488c21b19ea1715", "alt": "A bar for 24 with ticks at 25 and 50 percent over 6 and 12; the part up to 18 is shaded and its percent is unknown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

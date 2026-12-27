@@ -3,7 +3,7 @@
 Each layer j holds 2^((d - 1 - j) h') trees, and each leaf of a tree at layer j + 1 signs the root of one tree at
 layer j. The leaves of layer 0, 2^(d h') = 64 of them, sign the public keys of 64 FORS keys. The program asserts these
 counts and that the marked path, leaf 1 of the top tree, leaf 2 of tree 1 at layer 1 and leaf 1 of tree 6 at layer 0,
-has the tree index 6 = 1 * 4 + 2 at layer 0. The standards use d = 7 to 22 and heights 3 to 9.
+has the tree index 6 = 1 * 4 + 2 at layer 0. The standard uses d = 7 to 22 and heights 3 to 9.
 """
 
 from mhb.figlib import figure, style, tint

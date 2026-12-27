@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.79pt" height="81.49pt" viewBox="0 0 273.79 81.49">
-<!-- figure s11-und-groups from figs/S11/s11-und-groups.py; fig:und-groups -->
-<metadata id="m3-figure">{"name": "s11-und-groups", "source": "figs/S11/s11-und-groups.py", "function": "", "labels": ["fig:und-groups"], "sha256": "e831917325b460b4ed4c0136279b49a61a061db3ed7f32da021f18faeb2c569a"}</metadata>
+<!-- figure s11-und-groups from figs/S11/s11-und-groups.py, function tikz; fig:und-groups -->
+<metadata id="m3-figure">{"name": "s11-und-groups", "source": "figs/S11/s11-und-groups.py", "function": "tikz", "labels": ["fig:und-groups"], "sha256": "9eb714ba54006253dff969ce18d94b86bc4fe80039eff2683fc0f707d9d4d9c9", "alt": "Three loops, an equals sign and three more loops. Each loop on the left holds one long tile x and 2 unit tiles, and each loop on the right holds 4 unit tiles. Below stands 3x plus 6 equals 12, each group: x plus 2 equals 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

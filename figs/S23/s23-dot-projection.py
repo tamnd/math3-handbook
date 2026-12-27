@@ -6,6 +6,8 @@ u . v = v . v = 10; the script checks (u - p) . v = 0.
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -113,7 +115,14 @@ U = (2, 4)
 V = (3, 1)
 
 
-def tikz() -> str:
+ALT = ("Three panels with the arrows u and v from O and the line of v. (a), u and v. (b), drop the perpendicular: "
+       "a dashed line goes from the end of u to the line of v at a right angle. (c), p equals proj v u: the arrow "
+       "p goes from O along the line to the foot of the perpendicular, and the arrow u minus p goes from there to "
+       "the end of u.")
+
+
+@figure("s23-dot-projection", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     p = mul(inner(U, V) / inner(V, V), V)
     assert inner(U, V) == inner(V, V) == 10 and close(p, (3, 1))

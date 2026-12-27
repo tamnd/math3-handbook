@@ -7,6 +7,8 @@ and the equality in (b).
 """
 import math
 
+from mhb.figlib import figure  # noqa: E402
+
 # The look of the S23 figures until mhb.figlib lands: vectors 0.8 pt, construction 0.4 pt, curves 1.2 pt,
 # one accent colour with a light tint for regions, grey (muted) for construction, ink for the rest.
 STYLE = (r"\tikzset{vec/.style={-{Stealth[length=6pt,width=4.6pt]}, line width=0.8pt},"
@@ -140,7 +142,14 @@ def arc(v, a, b, r=0.6, dx=0.0, col="ink!70", text=None, d=0.32, opt="constr"):
         out += "\n" + rf"\node[{col.split('!')[0]}] at {P(add(v, ((r + d) * math.cos(tm), (r + d) * math.sin(tm))), dx)} {{{text}}};"
     return out
 
-def tikz() -> str:
+ALT = ("Two panels on grids with arrows head to tail. Left, (a), the modulus of z plus w is less than the modulus "
+       "of z plus the modulus of w: the arrows z and w form a bend, and the coloured arrow z plus w closes the "
+       "triangle. Right, (b), the two are equal: z and w point the same way in one line, and the arrow z plus w "
+       "lies along them, drawn a little beside.")
+
+
+@figure("s23-plane-triangle", alt=ALT)
+def tikz(_canvas) -> str:
     O = (0, 0)
     out = [STYLE]
     z, w = 3 + 1j, 1 + 2j

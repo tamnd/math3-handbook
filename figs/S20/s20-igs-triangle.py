@@ -34,7 +34,7 @@ total = sum(area(lv[0]) for lv in LEVELS)
 assert abs(total / area(((0, 0), (1, 0), (0.5, H))) - float((1 - Q(1, 4 ** 5)) / 3)) < 1e-12
 
 
-@figure("s20-igs-triangle", size=(2.4, 2.1), alt="A large triangle split into smaller and smaller triangles towards its top corner. At each level the bottom left triangle is dark, the middle one is grey and the bottom right one is white, so the three shades cover equal areas.")
+@figure("s20-igs-triangle", size=(2.4, 2.1), alt="A large triangle split into smaller and smaller triangles towards its top corner. At each level the bottom left triangle is dark, the middle one is light and the bottom right one is white, so the three shades cover equal areas.")
 def triangle(c):
     for dark, grey, white in LEVELS:
         c.region(list(dark), color="accent", k=0.35, edge="ink", width=0.5)

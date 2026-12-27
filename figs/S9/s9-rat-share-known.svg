@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.81pt" height="93.11pt" viewBox="0 0 347.81 93.11">
 <!-- figure s9-rat-share-known from figs/S9/s9-rat-share-known.py, function known; fig:rat-share-known -->
-<metadata id="m3-figure">{"name": "s9-rat-share-known", "source": "figs/S9/s9-rat-share-known.py", "function": "known", "labels": ["fig:rat-share-known"], "sha256": "71285f64aed00aaf9531e33084bf3b10826eb6057b3624544d1bff6a7b85835f", "alt": "Left: bars of 5 and 3 boxes with a brace of 12 over the 2 extra boxes. Right: bars of 2 and 5 boxes with a brace of 14 under the 2 boxes."}</metadata>
+<metadata id="m3-figure">{"name": "s9-rat-share-known", "source": "figs/S9/s9-rat-share-known.py", "function": "known", "labels": ["fig:rat-share-known"], "sha256": "af3287d9981e1cb89569946480686e138b040d06c1e92fd76abcb5d4e6fd88f2", "alt": "Left: bars of 5 and 3 boxes with a brace of 12 over the 2 extra boxes. Right: bars of 2 and 5 boxes with a brace of 14 over the 2 boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

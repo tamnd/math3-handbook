@@ -27,6 +27,6 @@ WIDTH = (0, 10 * SX, 0)
 def pool(c):
     prism(c, END, WIDTH)
     dim(c, END[0], END[1], "25 m", pos="below")
-    c.text(proj((END[1][0], WIDTH[1] * 0.5, 0)) + (0.45, -0.05), "10 m", pos="right")
+    c.text(proj((END[1][0], WIDTH[1] * 0.5, 0)) + (-0.25, 0.05), "10 m", pos="left")
     dim(c, END[0], END[3], "1 m", pos="left")
     dim(c, END[1], END[2], "3 m", pos="left")

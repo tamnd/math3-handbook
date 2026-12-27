@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.28pt" height="97.51pt" viewBox="0 0 305.28 97.51">
-<!-- figure s23-moivre-spiral from figs/S23/s23-moivre-spiral.py; fig:moivre-spiral -->
-<metadata id="m3-figure">{"name": "s23-moivre-spiral", "source": "figs/S23/s23-moivre-spiral.py", "function": "", "labels": ["fig:moivre-spiral"], "sha256": "689c836f36c9ce0e61c3a68ce591af8c1de01693573361a9f7ae3293bf03f354"}</metadata>
+<!-- figure s23-moivre-spiral from figs/S23/s23-moivre-spiral.py, function tikz; fig:moivre-spiral -->
+<metadata id="m3-figure">{"name": "s23-moivre-spiral", "source": "figs/S23/s23-moivre-spiral.py", "function": "tikz", "labels": ["fig:moivre-spiral"], "sha256": "d5dcd5ee052a34d9ee24c521eff3a9669e1895dc9d1269412603b0f69f500386", "alt": "Three complex planes with a dashed unit circle and a chain of 13 dots that starts at 1, goes on to z and turns once around the origin. (a), the modulus of z is 1.1: the chain moves outwards. (b), the modulus of z is 1: the dots stay on the circle, and the last one is again 1. (c), the modulus of z is 0.9: the chain moves inwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

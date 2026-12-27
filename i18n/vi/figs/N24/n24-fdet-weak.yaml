@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-fdet-weak.py in Vietnamese.
+alt:
+  n24-fdet-weak: "Hai đường cong theo y từ 0 đến 1, cả hai đều không bị chặn tại y = 0.4, nơi có một đường thẳng đứng mảnh. Đường nét đứt ở gần 1.6 tại y = 0 và gần 1.3 tại y = 1, và chỉ tăng mạnh ở sát 0.4. Đường nét liền ở gần 5.2 tại y = 0 và gần 4.6 tại y = 1, nằm phía trên đường nét đứt trên phần lớn của đoạn, và tăng chậm hơn ở gần 0.4."

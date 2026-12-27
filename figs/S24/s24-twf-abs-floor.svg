@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.82pt" viewBox="0 0 378.1 169.82">
 <!-- figure s24-twf-abs-floor from figs/S24/s24-twf-abs-floor.py, function absfloor; fig:twf-abs-floor -->
-<metadata id="m3-figure">{"name": "s24-twf-abs-floor", "source": "figs/S24/s24-twf-abs-floor.py", "function": "absfloor", "labels": ["fig:twf-abs-floor"], "sha256": "5638f1f6d16c0d4c517ee100fd1f120ccf2f44aad370b0763c10125dba735b14", "alt": "Two panels. Left: the graph of y = |x|, two straight half-lines meeting at a corner at the origin, one with slope -1 on the left and one with slope 1 on the right. Right: the graph of the floor function, a staircase of horizontal unit steps at heights -3 to 2. Each step has a filled dot at its left end and an open dot at its right end; the point (-2.3, -3) is marked on the lowest step but one."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-abs-floor", "source": "figs/S24/s24-twf-abs-floor.py", "function": "absfloor", "labels": ["fig:twf-abs-floor"], "sha256": "aacc6009da3b18e7f9d8627188aaf0ece57b3126097233f59a581a090e028ce1", "alt": "Two panels. Left: the graph of y = |x|, two straight half-lines meeting at a corner at the origin, one with slope -1 on the left and one with slope 1 on the right. Right: the graph of the floor function, a staircase of horizontal unit steps at heights -3 to 2. Each step has a filled dot at its left end and an open dot at its right end; the point (-2.3, -3) is marked on the lowest step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

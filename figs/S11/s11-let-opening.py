@@ -5,6 +5,8 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _s11 import *
 
+from mhb.figlib import figure  # noqa: E402
+
 STEPS = [("think of $n$", 1, 0, 0), ("double", 2, 0, 0), ("add $6$", 2, 6, 0), ("halve", 1, 3, 0),
          ("take away $n$", 1, 3, 1)]
 
@@ -35,7 +37,13 @@ def panel(a, b, crossed):
 PW = 1.6
 
 
-def tikz() -> str:
+ALT = ("Five panels joined by arrows. (a), think of n: one box n. (b), double: two boxes, 2n. (c), add 6: two "
+       "boxes and 6 small squares, 2n plus 6. (d), halve: one box and 3 squares, n plus 3. (e), take away n: the "
+       "box is crossed out and 3 squares are left, 3.")
+
+
+@figure("s11-let-opening", alt=ALT)
+def tikz(_canvas) -> str:
     check()
     items = [(panel(a, b, cr), PW, words) for words, a, b, cr in STEPS]
     out = panels(items, gap=0.55, ycap=-0.2)

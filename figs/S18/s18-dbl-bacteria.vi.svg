@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.05pt" height="165.17pt" viewBox="0 0 223.05 165.17">
 <!-- figure s18-dbl-bacteria from figs/S18/s18-dbl-bacteria.py, function bacteria; fig:dbl-bacteria -->
-<metadata id="m3-figure">{"name": "s18-dbl-bacteria", "source": "figs/S18/s18-dbl-bacteria.py", "function": "bacteria", "labels": ["fig:dbl-bacteria"], "sha256": "9482af08853d7f5591d8cd92d9f96e7e44c422292336b23c6b256956dbe73a38", "alt": "Seven bars for the hours 0 to 6 after noon, with heights 100, 200, 400, 800, 1600, 3200 and 6400 bacteria. An arrow marked times 2 goes from the top of each bar to the top of the next."}</metadata>
+<metadata id="m3-figure">{"name": "s18-dbl-bacteria", "source": "figs/S18/s18-dbl-bacteria.py", "function": "bacteria", "labels": ["fig:dbl-bacteria"], "sha256": "816168bd2d7fd830dbbb4811b21f685e27cbcfa66ca0a90b8c10e3ad77dab5d5", "alt": "Seven bars for the hours 0 to 6 after noon, with heights 100, 200, 400, 800, 1600, 3200 and 6400 bacteria. Three arrows marked times 2 join the tops of the last four bars, each to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

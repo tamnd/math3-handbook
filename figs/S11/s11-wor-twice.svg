@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.91pt" height="68.69pt" viewBox="0 0 386.91 68.69">
-<!-- figure s11-wor-twice from figs/S11/s11-wor-twice.py; fig:wor-twice -->
-<metadata id="m3-figure">{"name": "s11-wor-twice", "source": "figs/S11/s11-wor-twice.py", "function": "", "labels": ["fig:wor-twice"], "sha256": "a45ddcedbb1fd2dca015f9a3a23c0aca0d47f8c67dccb69efcf52f9b40acd0e0"}</metadata>
+<!-- figure s11-wor-twice from figs/S11/s11-wor-twice.py, function tikz; fig:wor-twice -->
+<metadata id="m3-figure">{"name": "s11-wor-twice", "source": "figs/S11/s11-wor-twice.py", "function": "tikz", "labels": ["fig:wor-twice"], "sha256": "44d150de85b70ef05f76a0f31a8f2d30ba5f422093fabae6e67941b06c491179", "alt": "Left, (a), before: the bar of Sam is two parts t, and the bar of Tia is one part t. Right, (b), Sam gives 10: the bar of Sam is t and 10 with a dashed empty piece at the end, and an arrow goes from this piece to a new part 10 at the end of the bar of Tia; both bars are now t and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
