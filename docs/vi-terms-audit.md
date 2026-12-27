@@ -5733,6 +5733,10 @@ Words that need a choice:
 | unit disk with a cut; Riemann surface of the logarithm | đĩa đơn vị có vết cắt; mặt Riemann của lôgarit |
 | parabolic cylinder function; tangent function | hàm trụ parabol; hàm tang |
 | contraction; fixed point | phép co; điểm bất động, as in N2 |
+| difference quotient | tỉ sai phân |
+| summation by parts | phép lấy tổng từng phần |
+| complementary modulus | môđun bù |
+| q-form (of an identity) | dạng q |
 
 Terms that the plan homes, by chapter:
 
