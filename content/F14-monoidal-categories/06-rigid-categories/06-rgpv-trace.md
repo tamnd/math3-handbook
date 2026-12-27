@@ -64,12 +64,12 @@ After $a_{X \otimes Y}$ it is $\operatorname{ev}_Y \circ (1 \otimes \operatornam
 ::: example ex:rgpv-super-trace (Spaces and super spaces)
 For a finite-dimensional space with the swap, @eq:rgpv-symmetric-trace is $\sum_i e^i(f(e_i))$, the usual trace $\operatorname{Tr}(f)$ of @prop:tp-trace-contraction.
 
-Let $V = V_0 \oplus V_1$ be a super vector space with $\dim V_0 = p$ and $\dim V_1 = q$. A morphism $f \colon V \to V$ keeps degrees, so it has two blocks $f_0$ and $f_1$. The functional $e^i$ has the degree of $e_i$, and $\sigma(e_i \otimes e^i) = (-1)^{\lvert e_i \rvert} \, e^i \otimes e_i$. So
+Let $V = V_0 \oplus V_1$ be a super vector space with $\dim V_0 = p$ and $\dim V_1 = q$. A morphism $f \colon V \to V$ keeps degrees, so it has an even part $f_0$ and an odd part $f_1$. The functional $e^i$ has the degree of $e_i$, and $\sigma(e_i \otimes e^i) = (-1)^{\lvert e_i \rvert} \, e^i \otimes e_i$. So
 $$ \operatorname{tr} f = \operatorname{Tr}(f_0) - \operatorname{Tr}(f_1) , \qquad \dim V = p - q . $$ {#eq:rgpv-super}
 For $p = q = 1$, $f_0 = 5$ and $f_1 = 3$ we get $\operatorname{tr} f = 2$ and $\dim V = 0$, although $V \neq 0$.
 :::
 
-The dimension is a scalar. It does not count vectors. In characteristic $p$ the space $K^p$ has the dimension $0$ too.
+The dimension is a scalar. It does not count vectors. In characteristic $3$ the space $K^3$ has the dimension $0$ too.
 
 ## Rules for traces
 

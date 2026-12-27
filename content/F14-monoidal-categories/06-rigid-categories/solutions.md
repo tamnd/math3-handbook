@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:rgpv-dualizable
 1. The free ones, $\mathbb{Z}^r$, since a finitely generated projective module over $\mathbb{Z}$ is free.
 2. The relation $S^*$ sends $y$ to all $x$ with $S(x) = y$. This is a map exactly if $S$ is a bijection.
-3. In @eq:rgpv-functor-dual: $\operatorname{ev}^G$ needs $\gamma_0^{-1}$ and $\operatorname{coev}^F$ needs $\varphi_{X, X^*}^{-1}$.
+3. In @eq:rgpv-functor-dual: $\operatorname{ev}^F$ needs $\varphi_0^{-1}$ and $\operatorname{coev}^F$ needs $\varphi_{X, X^*}^{-1}$. The same holds for $G$.
 :::
 
 ::: answer chk:rgpv-closed

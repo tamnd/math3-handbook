@@ -86,7 +86,7 @@ In $\theta_X \circ \kappa$ the box $\theta_X$ moves up on the left strand and st
 So each monoidal endomorphism of a strong monoidal functor on a rigid category is an automorphism, and these form a group. Chapter 10 finds a finite group again in this way.
 
 ::: example ex:rgpv-no-inverse (Without duals)
-Replace the group $G$ in @def:mnct-graded by the monoid $(\mathbb{N}, +)$. Let $F$ be the functor to $\mathsf{Vect}_K$ that forgets the grading, and let $\theta_V \colon V \to V$ be the projection to $V_0$. A tensor $v \otimes w$ has degree 0 exactly if $v$ and $w$ have degree 0, so $\theta_{V \otimes W} = \theta_V \otimes \theta_W$. So $\theta$ is a monoidal natural transformation $F \Rightarrow F$, and $\theta_V = 0$ for a line $V$ in degree 1. This line has no dual, since no line of degree $-1$ is there.
+Replace the group $G$ in @def:mnct-graded by the monoid $(\mathbb{N}, +)$. Let $F$ be the functor to $\mathsf{Vect}_K$ that forgets the grading, and let $\theta_V \colon V \to V$ be the projection to $V_0$. A tensor $v \otimes w$ has degree 0 exactly if $v$ and $w$ have degree 0, so $\theta_{V \otimes W} = \theta_V \otimes \theta_W$. So $\theta$ is a monoidal natural transformation $F \Rightarrow F$, and $\theta_V = 0$ for a line $V$ in degree 1. This line has no dual: for each $W$ the space $V \otimes W$ has no part of degree 0, so each morphism $K \to V \otimes W$ is $0$, and the first equation of @eq:rgpv-zigzag fails.
 :::
 
 ::: check chk:rgpv-dualizable
