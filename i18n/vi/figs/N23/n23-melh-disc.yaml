@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-melh-disc.py in Vietnamese.
+alt:
+  n23-melh-disc: "Một đường cong với r từ 0 đến 4. Đường này nằm ngang ở độ cao một nửa số pi từ 0 đến 1. Tại 1, đường cong quặt xuống với một tiếp tuyến thẳng đứng, rồi giảm đến khoảng 0.25 tại 4. Một đường chấm chấm, đồ thị của 1/r, đi từ trên xuống, qua độ cao 1 tại r = 1 ở phía dưới đường liền, và càng về sau càng sát đường liền."

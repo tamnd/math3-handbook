@@ -15531,6 +15531,87 @@
   home: N24/10-toeplitz-szego/09-tplz-singular
   prerequisites: [strong-szego-limit-theorem]
   mathlib: none
+# N24 Integral Equations, Chapter 11
+- id: atkinson-theorem
+  term:
+    en: "Atkinson's theorem"
+    vi: định lý Atkinson
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/02-gkrn-atkinson
+  prerequisites: [fredholm-operator, compact-operator, regularizer]
+  mathlib: none
+- id: calkin-algebra
+  term:
+    en: Calkin algebra
+    vi: đại số Calkin
+  forms:
+    en: [Calkin algebras]
+    vi: []
+  home: N24/11-index-theorems/02-gkrn-atkinson
+  prerequisites: [compact-operator, banach-algebra]
+  mathlib: none
+- id: toeplitz-algebra
+  term:
+    en: Toeplitz algebra
+    vi: đại số Toeplitz
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/03-gkrn-commute
+  prerequisites: [toeplitz-operator, compact-operator, calkin-algebra]
+  mathlib: none
+- id: gohberg-krein-index-theorem
+  term:
+    en: Gohberg-Krein index theorem
+    vi: định lý chỉ số Gohberg-Krein
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/04-gkrn-gohberg-krein
+  prerequisites: [toeplitz-operator, fredholm-index, atkinson-theorem, index-of-coefficient]
+  mathlib: none
+- id: coburn-lemma
+  term:
+    en: "Coburn's lemma"
+    vi: bổ đề Coburn
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/05-gkrn-spectrum
+  prerequisites: [toeplitz-operator, hardy-space-circle]
+  mathlib: none
+- id: index-trace-formula
+  term:
+    en: trace formula for the index
+    vi: công thức vết cho chỉ số
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/06-gkrn-trace
+  prerequisites: [fredholm-index, trace-class-operator, hilbert-schmidt-operator]
+  mathlib: none
+- id: noether-index-theorem
+  term:
+    en: "Noether's index theorem"
+    vi: định lý chỉ số Noether
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/07-gkrn-noether
+  prerequisites: [singular-cauchy-operator, singular-integral-equation, gohberg-krein-index-theorem]
+  mathlib: none
+- id: matrix-symbol
+  term:
+    en: matrix symbol
+    vi: ký hiệu ma trận
+  forms:
+    en: [matrix symbols]
+    vi: []
+  home: N24/11-index-theorems/09-gkrn-systems
+  prerequisites: [toeplitz-operator, toeplitz-symbol]
+  mathlib: none
 # N24 Integral Equations, Chapter 7
 - id: singular-integral-equation
   term:
@@ -16791,7 +16872,7 @@
     vi: miền Hartogs của một hàm
   forms:
     en: [Hartogs domain of the function]
-    vi: []
+    vi: [miền Hartogs của hàm]
   home: N15/04-pseudoconvexity/08-plsh-tubes
   prerequisites: [pseudoconvex-domain, reinhardt-domain]
   mathlib: none
@@ -16903,4 +16984,133 @@
     vi: []
   home: N15/09-coherent-sheaves/06-ochr-spaces
   prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
+  mathlib: none
+- id: complex-manifold
+  term:
+    en: complex manifold
+    vi: đa tạp phức
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/02-stei-manifolds
+  prerequisites: [smooth-manifold, biholomorphic-domains]
+  mathlib: none
+- id: stein-manifold
+  term:
+    en: Stein manifold
+    vi: đa tạp Stein
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/03-stei-stein
+  prerequisites: [complex-manifold, holomorphically-convex-domain]
+  mathlib: none
+- id: dolbeault-cohomology
+  term:
+    en: Dolbeault cohomology
+    vi: đối đồng điều Dolbeault
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/04-stei-dolbeault
+  prerequisites: [complex-manifold, form-of-type-pq]
+  mathlib: none
+- id: cartan-lemma-matrices
+  term:
+    en: Cartan's lemma on holomorphic matrices
+    vi: bổ đề Cartan về ma trận chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/05-stei-matrices
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: cartan-theorem-a
+  term:
+    en: Cartan's theorem A
+    vi: định lý A của Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/07-stei-theorem-b
+  prerequisites: [stein-manifold, coherent-analytic-sheaf]
+  mathlib: none
+- id: cartan-theorem-b
+  term:
+    en: Cartan's theorem B
+    vi: định lý B của Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/07-stei-theorem-b
+  prerequisites: [stein-manifold, coherent-analytic-sheaf]
+  mathlib: none
+- id: oka-principle
+  term:
+    en: Oka principle
+    vi: nguyên lý Oka
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/09-stei-further
+  prerequisites: [stein-manifold]
+- id: levi-problem
+  term:
+    en: Levi problem
+    vi: bài toán Levi
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/01-lvpb-opening
+  prerequisites: [pseudoconvex-domain, domain-of-holomorphy, levi-form]
+  mathlib: none
+- id: behnke-stein-theorem-union
+  term:
+    en: Behnke-Stein theorem on unions
+    vi: định lý Behnke-Stein về hợp tăng
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/04-lvpb-consequences
+  prerequisites: [levi-problem, domain-of-holomorphy]
+  mathlib: none
+- id: oka-weil-theorem
+  term:
+    en: Oka-Weil theorem
+    vi: định lý Oka-Weil
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/05-lvpb-runge
+  prerequisites: [polynomially-convex-set, hormander-l2-theorem]
+  mathlib: none
+- id: runge-pair
+  term:
+    en: Runge pair of domains
+    vi: cặp miền Runge
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/05-lvpb-runge
+  prerequisites: [holomorphically-convex-hull, oka-weil-theorem]
+  mathlib: none
+- id: cousin-problem-first
+  term:
+    en: first Cousin problem
+    vi: bài toán Cousin thứ nhất
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/06-lvpb-cousin
+  prerequisites: [meromorphic-function, smooth-partition-of-unity, dbar-equation]
+  mathlib: none
+- id: cousin-problem-second
+  term:
+    en: second Cousin problem
+    vi: bài toán Cousin thứ hai
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/07-lvpb-cousin-two
+  prerequisites: [cousin-problem-first]
   mathlib: none

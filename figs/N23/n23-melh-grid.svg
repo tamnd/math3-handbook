@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="168.47pt" viewBox="0 0 374.15 168.47">
 <!-- figure n23-melh-grid from figs/N23/n23-melh-grid.py, function grid; fig:melh-grid -->
-<metadata id="m3-figure">{"name": "n23-melh-grid", "source": "figs/N23/n23-melh-grid.py", "function": "grid", "labels": ["fig:melh-grid"], "sha256": "a97466c5cea80014bc2df25a915325e6a84366ce195db0fc37f75cac11e625e4", "alt": "Left: a curve over u from minus 8 to 3 that rises slowly from 0, has its top of about 0.43 near u = minus 0.7 and falls fast to 0 before u = 2. Dots lie on it at a distance of one half. Right: the logarithm of the error against the number of nodes up to 137. The dots go down from about 0 to about minus 8. The squares stay between 0 and minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "n23-melh-grid", "source": "figs/N23/n23-melh-grid.py", "function": "grid", "labels": ["fig:melh-grid"], "sha256": "8d753d88a6c28ba27e66eedf9c2b50fd8c9434291447eb6976651aa2162615c8", "alt": "Left: a curve over u from minus 8 to 3 that rises slowly from 0, has its top of about 0.43 near u = minus 0.7 and falls fast to 0 before u = 2. Dots lie on it at a distance of one half. Right: the logarithm of the error against the number of nodes up to 137. The dots go down from about 0 to about minus 8. The squares go down slowly from slightly above 0 to about minus 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

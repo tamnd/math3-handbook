@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-plsh-discs.py in Vietnamese.
+'(a)~a Hartogs figure': '(a)~một hình Hartogs'
+'(b)~a part of the shell': '(b)~một phần của vỏ cầu'
+alt:
+  n15-plsh-discs: "Hai hình với các trục |z| và |w|. Bên trái: một miền hình chữ L được tô màu, gồm phần ở bên trái 0.4 và phần ở phía trên 0.6. Bốn đoạn thẳng đứng đi từ trục hoành lên đến độ cao 0.8 và kết thúc ở đó bằng các chấm. Hai đoạn cuối đi qua hình chữ nhật trống. Bên phải: miền ở ngoài một phần tư đường tròn bán kính 0.5 được tô màu. Ba đoạn thẳng có chiều cao 0.5 đứng tại 0.6, 0.55 và 0.5. Đoạn cuối bắt đầu tại đầu mút của phần tư đường tròn."

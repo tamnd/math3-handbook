@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-aset-components.py in Vietnamese.
+'(a)~the curve and two spheres': '(a)~đường cong và hai mặt cầu'
+'(b)~the $t$-plane': '(b)~mặt phẳng $t$'
+alt:
+  n15-aset-components: "Bên trái: một đường cong có một vòng kín tự cắt tại 0. Một đường tròn nhỏ quanh 0 để phần xa nhất của vòng kín ở bên ngoài, còn một đường tròn lớn hơn chứa toàn bộ vòng kín. Bên phải: hai miền nhỏ tách rời quanh 1 và -1 là tập con của một miền lớn hơn, và miền lớn này thắt hẹp lại tại 0."

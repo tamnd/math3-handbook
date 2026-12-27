@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-ochr-three.py in Vietnamese.
+alt:
+  n15-ochr-three: "Ba hàng, mỗi hàng có ba ô cho các bó F, G và H và các mũi tên từ trái sang phải. Trong hàng thứ nhất, ô của F không được tô màu, trong hàng thứ hai là ô của H, trong hàng thứ ba là ô của G. Các ô được tô màu là các bó đã biết. Trong mỗi ô có các phần tử sinh hoặc các quan hệ mà chứng minh dùng."

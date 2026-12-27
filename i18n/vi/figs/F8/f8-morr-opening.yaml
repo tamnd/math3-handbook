@@ -1,0 +1,6 @@
+# The labels of figs/F8/f8-morr-opening.py in Vietnamese.
+'(a)~a point': '(a)~một điểm'
+'(b)~a curve, many points': '(b)~nhiều điểm'
+'(c)~a plane, many curves': '(c)~nhiều đường cong'
+alt:
+  f8-morr-opening: "Ba hình nhỏ. Trái: một chấm. Giữa: một parabol với bảy chấm trên đó. Phải: một hình vuông tô màu là mặt phẳng, với năm parabol cùng hình dạng, cái này nằm trên cái kia và không cắt nhau."

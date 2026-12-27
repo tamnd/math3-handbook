@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-aset-injective.py in Vietnamese.
+'(a)~vertical lines': '(a)~các đường thẳng đứng'
+'(b)~their images': '(b)~ảnh của chúng'
+alt:
+  n15-aset-injective: "Bên trái: một hình vuông với năm đường thẳng đứng và năm đường nằm ngang mảnh, và một điểm trên đường thẳng đứng thứ tư. Bên phải: năm đường thẳng đứng đó có độ dài khác và độ cao khác, và các đường mảnh nằm nghiêng. Ảnh của điểm này vẫn ở trên đường thẳng đứng thứ tư, nhưng cao hơn."

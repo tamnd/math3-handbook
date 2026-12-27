@@ -40,7 +40,7 @@ LEFT = [n for n in RESULT if RESULT[n] == "left"]
 assert LEFT == [60, 120, 168, 180, 264, 336, 360, 420, 480, 504, 528, 560, 612, 660, 672, 720, 756, 760, 792, 840, 960]
 ALT = ("A table of small cells with 20 rows and 50 columns for the numbers 1 to 1000. The rows end with 50, 100 and so on up to 1000. "
        "Most cells are light, for the Sylow test. Nearly 200 cells are empty, more of them in the upper rows. Small circles, dots and crosses mark "
-       "71 cells, and 21 cells are filled with a strong color. Many of these marks stand in the columns with the numbers 10, 12, 20, 24, 30 and 40.")
+       "71 cells, and 21 cells are filled with a strong color. Many of these marks stand in the columns with the numbers 10, 20, 30, 40 and 50.")
 W = 0.22
 
 

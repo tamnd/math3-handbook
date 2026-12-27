@@ -9,7 +9,7 @@ $$ A_1(x) = \frac{\gamma - \ln x}{x} , \qquad A_2(x) = A_1(x) + \frac14 , \qquad
 
 | $x$ | $D(x)$ | $A_1(x)$ | $A_2(x)$ | $A_3(x)$ |
 | --- | --- | --- | --- | --- |
-| $1$ | $0.8202594$ | $0.5772157$ | $0.8272157$ | $0.8202712$ |
+| $1$ | $0.8202595$ | $0.5772157$ | $0.8272157$ | $0.8202712$ |
 | $0.1$ | $29.0473131229$ | $28.7980075790$ | $29.0480075790$ | $29.0473131345$ |
 | $0.01$ | $518.488515645$ | $518.238585089$ | $518.488585089$ | $518.488515645$ |
 
@@ -29,7 +29,7 @@ and the residue is $\frac1x (2\gamma - \gamma - \ln x) = \frac{\gamma - \ln x}{x
 
 *At* $s = 0$ and $s = -1$. Here $\Gamma$ has the residues $1$ and $-1$ (@prop:gz-gamma-residues), and $\zeta(0) = -\frac12$, $\zeta(-1) = -\frac{1}{12}$ (@prop:gz-zeta-bernoulli). The residues are $\frac14$ and $-\frac{x}{144}$.
 
-These are the three terms of @eq:melh-three-terms. At $s = -2$ the function has no pole, because $\zeta(-2) = 0$. At $s = -3$ the residue is $-\frac16 \cdot \frac{1}{120^2} \, x^3 = -\frac{x^3}{86400}$. For $x = 0.1$ this is $-1.1574 \cdot 10^{-8}$, and the table gives $D - A_3 = -1.1575 \cdot 10^{-8}$. So the residue explains the error too.
+These are the three terms of @eq:melh-three-terms. At $s = -2$ the function has no pole, because $\zeta(-2) = 0$. At $s = -3$ the residue is $-\frac16 \cdot \frac{1}{120^2} \, x^3 = -\frac{x^3}{86400}$. For $x = 0.1$ this is $-1.1574 \cdot 10^{-8}$, and with more digits than in the table $D - A_3 = -1.1575 \cdot 10^{-8}$. So the residue explains the error too.
 
 Why does the sum of residues give $D(x)$? We need a formula that goes back from the right side of @eq:melh-divisor-transform to $D$, as the Bromwich integral does for the Laplace transform. Then we can move the line of integration over the poles. And we want to know in advance that a term $\frac{\ln x}{x}$ belongs to a double pole at $1$. The next three sections do this for a general function.
 

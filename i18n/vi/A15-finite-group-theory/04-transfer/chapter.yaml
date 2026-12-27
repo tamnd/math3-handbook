@@ -1,0 +1,9 @@
+title: "Phép chuyển và định lý Burnside về p-phần bù chuẩn tắc"
+budget: 37
+concepts: [transfer-homomorphism, normal-p-complement, metacyclic-group, perfect-group, central-extension-of-group, universal-central-extension, schur-multiplier]
+figures: [a15-tnsf-opening, a15-tnsf-definition, a15-tnsf-cycles, a15-tnsf-gauss, a15-tnsf-complement, a15-tnsf-metacyclic, a15-tnsf-abelian, a15-tnsf-sieve, a15-tnsf-cover]
+sources: [isaacs2008, kurzweil2004, huppert1967, rotman1995, aschbacher2000, schur1902, schur1904, burnside1895, burnside1900, burnside1911, holder1892, cole1892, cole1893, holder1895, artin1929, feitthompson1963, mathlib2026]
+source: content/A15-finite-group-theory/04-transfer/chapter.yaml
+source_hash: "be79b65f"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-indp-first-difference.py in Vietnamese.
+'base': 'cơ số'
+'code': 'mã'
+'exponent': 'số mũ'
+'$0 < 1$, so the': 'vì $0 < 1$ nên'
+'colour is $<$': 'màu là $<$'
+alt:
+  f13-indp-first-difference: "Một bảng có ba hàng cho các cơ số 10, 11 và 23. Mỗi hàng có mã và các hệ số của mã tại các số mũ 2, 1 và 0. Cơ số 10 có các hệ số 2, 1, 1, cơ số 11 có 2, 1, 0, và cơ số 23 có 2, 0, 0. Trong cột của số mũ 0, hai hàng đầu được đóng khung chung. Trong cột của số mũ 1, hai hàng cuối được đóng khung chung. Bên phải là các chỗ sai khác 0 và 1, và cạnh chúng là phép so sánh 0 với 1, cho ta dấu nhỏ hơn."

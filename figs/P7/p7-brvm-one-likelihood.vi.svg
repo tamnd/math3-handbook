@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="133.53pt" viewBox="0 0 377.37 133.53">
-<!-- figure p7-brvm-one-likelihood from figs/P7/p7-brvm-one-likelihood.py, function one_likelihood; no label -->
-<metadata id="m3-figure">{"name": "p7-brvm-one-likelihood", "source": "figs/P7/p7-brvm-one-likelihood.py", "function": "one_likelihood", "labels": [], "sha256": "2e48f62eb35334269acb5a4b72270dc657db8fbb723baa15445434a3b838eae2", "alt": "(a) Một đường cong nét liền và một parabol nét đứt có cùng đỉnh 0 tại 0.3. Chúng trùng nhau ở gần đỉnh. Ở bên trái đường nét liền giảm nhanh hơn, ở bên phải nó nằm hơi cao hơn parabol. (b) Một đường cong hình chuông nét liền có đỉnh tại 0.3 và một đường nét chấm có đỉnh tại 0.83, cả hai cao 1."}</metadata>
+<!-- figure p7-brvm-one-likelihood from figs/P7/p7-brvm-one-likelihood.py, function one_likelihood; fig:brvm-one-likelihood -->
+<metadata id="m3-figure">{"name": "p7-brvm-one-likelihood", "source": "figs/P7/p7-brvm-one-likelihood.py", "function": "one_likelihood", "labels": ["fig:brvm-one-likelihood"], "sha256": "2e48f62eb35334269acb5a4b72270dc657db8fbb723baa15445434a3b838eae2", "alt": "(a) Một đường cong nét liền và một parabol nét đứt có cùng đỉnh 0 tại 0.3. Chúng trùng nhau ở gần đỉnh. Ở bên trái đường nét liền giảm nhanh hơn, ở bên phải nó nằm hơi cao hơn parabol. (b) Một đường cong hình chuông nét liền có đỉnh tại 0.3 và một đường nét chấm có đỉnh tại 0.83, cả hai cao 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
