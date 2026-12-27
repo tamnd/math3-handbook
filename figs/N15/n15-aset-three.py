@@ -10,7 +10,7 @@ from mhb.figlib import FULL, Camera, figure, tint
 T = np.linspace(-1, 1, 81)
 CUSP = np.column_stack([T**2, T**3])
 assert np.allclose(CUSP[:, 1] ** 2, CUSP[:, 0] ** 3)
-CAM = Camera(-62, 20)
+CAM = Camera(-80, 18)
 S, Y = np.linspace(-1, 1, 17), np.linspace(-1, 1, 9)
 
 

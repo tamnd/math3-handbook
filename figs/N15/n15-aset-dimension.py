@@ -8,9 +8,9 @@ import numpy as np
 
 from mhb.figlib import FULL, Camera, figure, tint
 
-CAM = Camera(-55, 16)
+CAM = Camera(-40, 18)
 CONE = Camera(-90, 14)
-G = np.linspace(0, 1, 7)
+G = np.linspace(0, 1, 7) ** 2
 
 
 def sheet(x, y, sign):
@@ -61,13 +61,14 @@ def draw(a, b, c, d):
                  for x0, x1 in zip(G, G[1:]) for y0, y1 in zip(G, G[1:])]
         for q in sorted(cells, key=lambda q: CAM.depth(q.mean(axis=0))):
             b.path(CAM.project(q), closed=True, color="muted", width=0.3, fill=tint("accent", 0.8), opacity=0.85)
-    x, y = 0.8, 0.5
+    x, y = 0.75, 0.6
     b.segment(CAM.project(sheet(x, y, -1)), CAM.project(sheet(x, y, 1)), color="ink", width=0.8, dash="dashed")
     b.point(CAM.project((x, y, 0)), color="ink", r=1.6, hollow=True)
     for sign in (1, -1):
         b.point(CAM.project(sheet(x, y, sign)), color="ink", r=1.8)
-    draw_cone(c)
-    draw_cone(d)
+    for cone_panel in (c, d):
+        draw_cone(cone_panel)
+        cone_panel.view(-1.25, 1.25, -1.35, 1.6)
     w = np.radians(-60)
     p, r = cone(0.62, w), cone(1, w)
     t = np.array([-np.sin(w), np.cos(w), 0])
@@ -79,7 +80,7 @@ def draw(a, b, c, d):
     for angle, name in ((np.pi, "x = 0"), (0, "y = 0")):
         ends = [CONE.project(cone(s, angle)) for s in (-1, 1)]
         d.segment(*ends, color="accent", width=1.6)
-        d.label(ends[1], name, pos="above", size="footnotesize", gap=5)
+        d.label(ends[1], name, pos="above", size="footnotesize", gap=6)
     d.point((0, 0), color="ink", r=2.4)
     a.caption = "prime ideals"
     b.caption = "two sheets"

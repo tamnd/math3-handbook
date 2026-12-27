@@ -4,7 +4,7 @@ import numpy as np
 
 from mhb.figlib import FULL, figure
 
-R = 0.12
+R = 0.1
 CENTERS = [(0, 0), (1, 1), (0.25, 0.125)]
 
 
