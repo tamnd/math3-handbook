@@ -1,0 +1,4 @@
+# The labels of figs/P5/p5-lziv-binomial.py in Vietnamese.
+'(b)~bits': '(b)~số bit'
+alt:
+  p5-lziv-binomial: "Hai hình. Hình bên trái: hai ngọn đồi gồm các dấu ở quanh 0. Các vòng tròn cho n = 25 đạt độ cao 0.17 và gần bằng 0 ở bên ngoài các số từ -7 đến 7. Các điểm cho n = 100 đạt 0.087 và trải từ -14 đến 15. Hình bên phải: hai đường cong tăng từ 0 và thoải dần. Tại n = 200, đường phía trên có độ cao 7.65 và đường phía dưới có độ cao 4.87."

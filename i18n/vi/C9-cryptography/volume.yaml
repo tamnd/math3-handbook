@@ -11,7 +11,7 @@ chapters:
   - 02-pseudorandomness
   - 03-symmetric-encryption
   - 04-hash-functions
-  - 05-rsa
+  - 05-rsa-encryption
   - 06-discrete-logarithms
   - 07-elliptic-curves
   - 08-digital-signatures
@@ -19,6 +19,6 @@ chapters:
   - 10-learning-with-errors
   - 11-post-quantum
 source: content/C9-cryptography/volume.yaml
-source_hash: "5fc202b1"
+source_hash: "956fb9a1"
 translator: agent
 reviewed_by: ""

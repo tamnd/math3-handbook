@@ -1,7 +1,7 @@
 ---
 title: "Bốn cách nói cùng một điều"
 source: content/P8-high-dimensional-probability/01-sub-gaussian/02-sgv-psi2.md
-source_hash: "bb1960df"
+source_hash: "6e066c6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Chứng minh đi theo vòng (3), (1), (2), (3), rồi nối (4) với (3). Trong
 (1) kéo theo (2). Hãy lấy tích phân của đuôi, như @exr:sgv-tails-moments yêu cầu. Kết quả là $\mathbb{E}|X|^p \le 2\,\Gamma(\frac{p}{2} + 1)\,K^p$, và số này không vượt quá $(K\sqrt{p})^p$ khi $p \ge 2$. Với $1 \le p < 2$ ta có $\lVert X \rVert_{L^p} \le \lVert X \rVert_{L^2} \le K\sqrt{2} \le K\sqrt{2p}$.
 
 (2) kéo theo (3). Đặt $s = 2\sqrt{e}\,K$. Các số hạng của chuỗi mũ không âm, nên có thể đổi thứ tự lấy tổng và lấy kỳ vọng (@thm:mct-monotone). Dùng (2) cho các số mũ $2k$ và dùng $k! \ge (k/e)^k$, ta được
-$$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . $$
+$$ \begin{aligned} \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) &= 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \\ &\le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . \end{aligned} $$
 
 (1) kéo theo (3). Cho $s > K$. Vì $e^{x^2/s^2} = 1 + \int_0^{|x|} \frac{2u}{s^2}\,e^{u^2/s^2}\,du$, định lý Tonelli (@thm:fub-tonelli) cho
 $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \int_0^\infty \frac{2u}{s^2}\,e^{u^2/s^2}\,\mathbb{P}(|X| \ge u)\,du \le 1 + \int_0^\infty \frac{4u}{s^2}\,e^{-u^2(1/K^2 - 1/s^2)}\,du = 1 + \frac{2K^2}{s^2 - K^2} . $$

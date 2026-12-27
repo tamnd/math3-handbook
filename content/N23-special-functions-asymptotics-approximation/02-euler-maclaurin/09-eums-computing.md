@@ -24,7 +24,7 @@ For real $s$ the factor is 1. On the critical line and for $m$ at least about $|
 
 Which $N$ and $m$ are good? The quotient of two consecutive terms satisfies
 $$ \Big| \frac{T_{j+1}(s)}{T_j(s)} \Big| = \frac{\zeta(2j + 2)}{\zeta(2j)} \cdot \frac{|s + 2j - 1| \, |s + 2j|}{(2\pi N)^2} \le \Big( \frac{|s| + 2j}{2\pi N} \Big)^2 , $$ {#eq:eums-zeta-quotient}
-by @eq:eums-bernoulli-size and because $\zeta(x)$ decreases for $x > 1$. So the terms decrease as long as $|s| + 2j \le 2\pi N$. If $|s| + 2j \le \pi N$, each term is at most a quarter of the one before it.
+by @eq:eums-bernoulli-size and because $\zeta(x)$ decreases for $x > 1$. So the absolute values of the terms decrease as long as $|s| + 2j \le 2\pi N$. If $|s| + 2j \le \pi N$, each term is in absolute value at most a quarter of the one before it.
 
 ::: algorithm alg:eums-zeta (Zeta with a stopping rule)
 Input: a number $s = \sigma + it$ with $\sigma > 0$ and $s \ne 1$, a tolerance $\varepsilon > 0$, and a largest number $J$ of corrections. Output: an approximation of $\zeta(s)$ and a bound for its error, apart from rounding.

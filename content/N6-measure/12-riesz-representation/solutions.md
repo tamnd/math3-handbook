@@ -108,7 +108,7 @@ Step 2. Let $f = 0$ outside $A$ with $\mu(A) < \infty$. The sets $A \cap \{|f| >
 
 ::: solution exr:rmk-weak-cdf
 Fix $x$ and $h > 0$. Let $g$ be $1$ on $(-\infty, x]$, $0$ on $[x + h, \infty)$ and linear between, and let $G(y) = g(y + h)$. Both are bounded and continuous, and $G \le \mathbf{1}_{(-\infty, x]} \le g$. So
-$$ F(x - h) \le \int G \, d\mu = \lim_n \int G \, d\mu_n \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le \lim_n \int g \, d\mu_n = \int g \, d\mu \le F(x + h) . $$
+$$ \begin{aligned} F(x - h) &\le \int G \, d\mu = \lim_n \int G \, d\mu_n \le \liminf_n F_n(x) \\ &\le \limsup_n F_n(x) \le \lim_n \int g \, d\mu_n = \int g \, d\mu \le F(x + h) . \end{aligned} $$
 Let $h \to 0$. If $F$ is continuous at $x$, both ends tend to $F(x)$.
 :::
 

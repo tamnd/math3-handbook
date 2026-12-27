@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="154.83pt" viewBox="0 0 373.23 154.83">
 <!-- figure p5-lziv-binomial from figs/P5/p5-lziv-binomial.py, function count; fig:lziv-binomial -->
-<metadata id="m3-figure">{"name": "p5-lziv-binomial", "source": "figs/P5/p5-lziv-binomial.py", "function": "count", "labels": ["fig:lziv-binomial"], "sha256": "f93a83c21400126a11d9ad45d6605efbed4ef002fefd86f83e421c4e28b0d658", "alt": "Two panels. Left: two hills of marks around 0. The circles for n = 25 reach the height 0.17 and are close to 0 outside of the numbers from -7 to 7. The points for n = 100 reach 0.087 and spread from -14 to 14. Right: two curves that rise from 0 and get flatter. At n = 200 the upper one has the height 7.65 and the lower one 4.87."}</metadata>
+<metadata id="m3-figure">{"name": "p5-lziv-binomial", "source": "figs/P5/p5-lziv-binomial.py", "function": "count", "labels": ["fig:lziv-binomial"], "sha256": "dcd8a4fb52e199e9afd08ff7907b6c16a189e4f771c1626abcbc5b4ff566cb9b", "alt": "Two panels. Left: two hills of marks around 0. The circles for n = 25 reach the height 0.17 and are close to 0 outside of the numbers from -7 to 7. The points for n = 100 reach 0.087 and spread from -14 to 15. Right: two curves that rise from 0 and get flatter. At n = 200 the upper one has the height 7.65 and the lower one 4.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-lziv-states.py in Vietnamese.
+alt:
+  p5-lziv-states: "Bảy ô xếp thành một hàng với các cụm 1, 0, 11, 01, 010, 00 và 10. Bên dưới các ô có hai hàng số. Hàng các độ dài có 1, 1, 2, 2, 3, 2, 2. Hàng các trạng thái để trống ở ô đầu tiên, rồi có 1, 0, 1, 1, 0, 0. Các ô 11, 00 và 10 được tô màu."
