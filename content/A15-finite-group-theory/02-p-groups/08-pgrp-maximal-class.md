@@ -25,7 +25,7 @@ Let $P$ be a nonabelian 2-group with $|P : P'| = 4$. Then $P$ is dihedral, semid
 :::
 
 ::: proof
-The plan is an induction on $|P|$: a quotient by a central subgroup of order 2 is in the list, so it has a large cyclic subgroup, and we lift this subgroup to $P$. If $|P| = 8$, then $P$ is $D_4$ or $Q_8$ by @thm:pgrp-cyclic-maximal, since a nonabelian group of order 8 has an element of order 4.
+The plan is an induction on $|P|$. A quotient by a central subgroup of order 2 is in the list, so it has a large cyclic subgroup. We lift this subgroup to $P$. If $|P| = 8$, then $P$ is $D_4$ or $Q_8$ by @thm:pgrp-cyclic-maximal, since a nonabelian group of order 8 has an element of order 4.
 
 Let $|P| = 2^n$ with $n \ge 4$. The last nontrivial term of the lower central series is central. Let $Z_0$ be a subgroup of order 2 in it. Then $Z_0 \le P'$, so the derived subgroup of $P/Z_0$ is $P'/Z_0$, and it has index 4. As $|P/Z_0| \ge 8$, the group $P/Z_0$ is not abelian. By the induction it is dihedral, semidihedral or generalized quaternion. So it has a cyclic subgroup of index 2, and we let $A$ be the preimage in $P$. So $|P : A| = 2$. Since $A/Z_0$ is cyclic and $Z_0$ is central, $A$ is abelian.
 
@@ -65,7 +65,7 @@ In $D_4 \circ \mathbb{Z}/4$ the subgroup of order 2 in $\mathbb{Z}/4$ is glued t
 
 ## Coclass
 
-The groups of maximal class have coclass 1. What about a fixed coclass $r$? For $p = 2$ and $r = 1$ each group has a cyclic subgroup of index 2, whatever its order is. Leedham-Green and Newman conjectured in 1980 that every fixed coclass has such a behavior [@leedhamgreennewman1980]. The conjecture is now a theorem, proved by Leedham-Green and by Shalev in 1994 [@leedhamgreen1994; @shalev1994].
+The groups of maximal class have coclass 1. What about a fixed coclass $r$? For $p = 2$ and $r = 1$ each group has a cyclic subgroup of index 2, whatever its order is. Leedham-Green and Newman conjectured in 1980 that for every fixed coclass the groups are abelian up to a bounded part, in a sense that we now make precise [@leedhamgreennewman1980]. The conjecture is now a theorem, proved by Leedham-Green and by Shalev in 1994 [@leedhamgreen1994; @shalev1994].
 
 There is a function $f(p, r)$ such that every $p$-group $P$ of coclass $r$ has a normal subgroup $N$ of class at most 2 with $|P : N| \le f(p, r)$. For $p = 2$ the subgroup $N$ can be chosen abelian.
 
@@ -73,6 +73,6 @@ We do not prove this here. It says that a $p$-group of large order and small coc
 
 ::: check chk:pgrp-maximal-class
 1. What is the coclass of $\mathbb{Z}/p^n$, and of an extraspecial group of order $p^{1+2n}$?
-2. A 2-group $P$ has $P/P' \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ and exactly five elements of order 2. Which group is it?
+2. A 2-group $P$ has $P/P' \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ and exactly five elements of order 2. Which groups are possible?
 3. How many normal subgroups has a 2-group of maximal class of order $2^n$?
 :::

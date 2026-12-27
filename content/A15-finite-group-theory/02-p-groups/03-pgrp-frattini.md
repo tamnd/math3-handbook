@@ -105,7 +105,7 @@ $$
 By hypothesis $\alpha$ sends each coset $x_i\Phi(P)$ to itself. So the group $\langle \alpha \rangle$ acts on $X$ in each coordinate. Every tuple in $X$ generates $P$ by @thm:pgrp-burnside-basis. So a power of $\alpha$ that fixes a tuple is the identity. Hence every orbit of $\langle \alpha \rangle$ on $X$ has exactly $m$ elements, and $m$ divides $|X| = |\Phi(P)|^d$. This is a power of $p$, and $m$ is prime to $p$. So $m = 1$.
 :::
 
-The theorem says that a $p$-group has few symmetries of other orders. If $\alpha$ has order $q \ne p$ with a prime $q$, then $q$ divides $|\mathrm{GL}_d(p)|$. For instance, a 2-group with two generators has $|\mathrm{GL}_2(2)| = 6$. So each automorphism of odd order has order 1 or 3. For $Q_8$ order 3 occurs: $i \mapsto j \mapsto k \mapsto i$. For $D_4$ it does not occur, because only one of the three maximal subgroups is cyclic, and an automorphism of order 3 would permute the three in a cycle.
+The theorem restricts the automorphisms of other orders. If $\alpha$ has order $q \ne p$ with a prime $q$, then $q$ divides $|\mathrm{GL}_d(p)|$. For instance, a 2-group with two generators has $|\mathrm{GL}_2(2)| = 6$. So each automorphism of odd order has order 1 or 3. For $Q_8$ order 3 occurs: $i \mapsto j \mapsto k \mapsto i$. For $D_4$ it does not occur, because only one of the three maximal subgroups is cyclic, and an automorphism of order 3 would permute the three in a cycle.
 
 Chapter 3 studies actions of coprime order in general.
 

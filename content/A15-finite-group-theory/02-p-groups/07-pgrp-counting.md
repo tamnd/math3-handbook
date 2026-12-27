@@ -13,13 +13,13 @@ There are at most $p^{(n^3 - n)/6}$ groups of order $p^n$ up to isomorphism.
 :::
 
 ::: proof
-Let $|P| = p^n$. By @lem:pgrp-basic there are normal subgroups $P = P_1 > P_2 > \dots > P_{n+1} = 1$ of $P$ with $|P_i : P_{i+1}| = p$ and $[P, P_i] \le P_{i+1}$. Choose $g_i \in P_i$ outside $P_{i+1}$. Then every element of $P_i$ is a product $g_i^{e_i} g_{i+1}^{e_{i+1}} \cdots g_n^{e_n}$ with $0 \le e_k < p$, in exactly one way. In particular
+Let $|P| = p^n$. By @lem:pgrp-basic there are normal subgroups $P = P_1 > P_2 > \dots > P_{n+1} = 1$ of $P$ with $|P_i : P_{i+1}| = p$ and $[P, P_i] \le P_{i+1}$. Choose $g_i \in P_i$ outside $P_{i+1}$. Then every element of $P_i$ is a product $g_i^{e_i} g_{i+1}^{e_{i+1}} \cdots g_n^{e_n}$ with $0 \le e_k < p$, in exactly one way. We have
 $$
-g_i^p \in P_{i+1}, \qquad [g_j, g_i] \in P_{j+1} \quad (i < j)
+g_i^p \in P_{i+1}, \qquad g_jg_i = g_ig_jt_{ji} \ \text{ with } t_{ji} = [g_j^{-1}, g_i^{-1}] \in P_{j+1} \quad (i < j) .
 $$
-are such products. These equations determine $P$: by them every word in the $g_i$ can be brought into the form of a product with increasing indices, as @sec:pgrp-symmetric shows in detail. So the group with these relations has at most $p^n$ elements, and it is $P$ by @thm:pres-dyck.
+So $g_i^p$ and the tail $t_{ji}$ are such products too. These equations determine $P$: by them every word in the $g_i$ can be brought into the form of a product with increasing indices, as @sec:pgrp-symmetric shows in detail. So the group with these relations has at most $p^n$ elements, and it is $P$ by @thm:pres-dyck.
 
-The power $g_i^p$ is given by $n - i$ exponents, and the commutator $[g_j, g_i]$ by $n - j$ exponents. For each $j$ there are $j - 1$ values of $i < j$. So the number of exponents is
+The power $g_i^p$ is given by $n - i$ exponents, and the tail $t_{ji}$ by $n - j$ exponents. For each $j$ there are $j - 1$ values of $i < j$. So the number of exponents is
 $$
 \sum_{i=1}^n (n - i) + \sum_{j=1}^n (j - 1)(n - j) = \binom n2 + \binom n3 = \frac{n^3 - n}{6} .
 $$
@@ -41,7 +41,7 @@ It remains to show that the $m$ elements are a basis of $W$. Suppose that
 $$
 w = \prod_i x_i^{pa_i} \prod_{i < j} [x_j, x_i]^{b_{ij}} = 1 \quad \text{in } G_r .
 $$
-Let $f : F \to Q$ be a homomorphism to a group $Q$ such that $f(K)$ is central in $Q$ and of exponent $p$. Then $f$ is trivial on $[F, K]K^p$, so it is defined on $G_r$, and $f(w) = 1$. Fix $i$. Let $f$ send $x_i$ to 1 in $\mathbb{Z}/p^2$ and the other generators to 0. This is allowed, as $f(K) = p\mathbb{Z}/p^2$. We get $pa_i = 0$, so $p$ divides $a_i$. Now fix $i < j$. Let $Q$ be a nonabelian group of order $p^3$, let $f$ send $x_i$ and $x_j$ to two elements $u, v$ of $Q$ that do not commute, and let it send the other generators to 1. Here $f(K) \le \Phi(Q) = Z(Q)$. As all $a_i$ are multiples of $p$, we get $[v, u]^{b_{ij}} = 1$. So $p$ divides $b_{ij}$.
+Let $f : F \to Q$ be a homomorphism to a group $Q$ such that $f(K)$ is central in $Q$ and of exponent $p$. Then $f$ is trivial on $[F, K]K^p$, so it is defined on $G_r$, and $f(w) = 1$. Fix $i$. Let $f$ send $x_i$ to 1 in $\mathbb{Z}/p^2$ and the other generators to 0. This is allowed, as $f(K) = p\mathbb{Z}/p^2$. We get $pa_i = 0$, so $p$ divides $a_i$. Now fix $i < j$. Let $Q$ be a nonabelian group of order $p^3$, let $f$ send $x_i$ and $x_j$ to two elements $u, v$ of $Q$ that do not commute. Let it send the other generators to 1. Here $f(K) \le \Phi(Q) = Z(Q)$. As all $a_i$ are multiples of $p$, we get $[v, u]^{b_{ij}} = 1$. So $p$ divides $b_{ij}$.
 :::
 
 ## The lower bound of Higman
@@ -76,14 +76,14 @@ So $E \ge \frac{2}{27}n^3 - \frac12(n + 1) - n^2 \ge \frac{2}{27}n^3 - 2n^2$.
 @fig:pgrp-counting shows for $n = 30$ how the exponent depends on $r$.
 
 ::: figure fig:pgrp-counting {fig=a15-pgrp-counting width=0.85}
-The exponent $s(m - s)$ with $m = r(r+1)/2$ and $s = n - r$ for $n = 30$, as a function of the number $r$ of generators. The points begin at $r = 7$, since for $r \le 6$ the space $W$ has no subspace of codimension $s$. For $r$ near 30 there is no room for a subspace. The maximum 2000 is at $r = 20 = \frac23 \cdot 30$. It is equal to $\frac{2}{27} \cdot 30^3$.
+The exponent $s(m - s)$ with $m = r(r+1)/2$ and $s = n - r$ for $n = 30$, as a function of the number $r$ of generators. The points begin at $r = 7$, since for $r \le 6$ the space $W$ has no subspace of codimension $s$. For $r$ near 30 the codimension $s$ is small, so there are few subspaces. The maximum 2000 is at $r = 20 = \frac23 \cdot 30$. It is equal to $\frac{2}{27} \cdot 30^3$.
 :::
 
 The number $2/27$ is the correct one. Higman proved a lower bound of this form in 1960, together with an upper bound that has the factor $2/15$ in the exponent [@higman1960]. Sims proved in 1965 that there are at most $p^{\frac{2}{27}n^3 + O(n^{8/3})}$ groups of order $p^n$ [@sims1965]. We state the two upper bounds without proof. Together with the theorem the bound of Sims shows that $\frac{2}{27}n^3$ is the true leading term of the exponent.
 
 For small $n$ the bound in the theorem is useless, since $\frac{2}{27}n^3 - 2n^2 \le 0$ for $n \le 27$. The proof gives more if one counts the subspaces exactly. Take $p = 2$, $r = 6$ and $s = 4$. The space $W$ has dimension $m = 21$, and it has 959458073589354016755 subspaces of codimension 4. The group $\mathrm{GL}_6(2)$ has 20158709760 elements. The quotient is $47595212442.3$. So at least 47595212443 groups of order 1024 are of the form $G_6/U$. This is more than 96 percent of all groups of order 1024. In @exr:pgrp-higman-numbers you compute such numbers for all $n \le 12$.
 
-So most groups of order 1024 are quotients of one group of order $2^{27}$ by central subgroups. An old question asks if almost all finite groups are 2-groups. A preprint of October 2026 announces a proof of this [@liqiao2026]. As of 27 December 2026 it is not published in a journal.
+So most groups of order 1024 are quotients of one group of order $2^{27}$ by central subgroups. An old question asks if almost all finite groups are 2-groups. Two preprints of October 2026 announce a proof of this, one by Su and Xia and one by Li and Qiao [@suxia2026; @liqiao2026]. The first one says more: almost all finite groups are 2-groups of class two. As of 27 December 2026 both are preprints on the arXiv, and we have not checked the proofs.
 
 ::: check chk:pgrp-counting
 1. How many groups of order $p^3$ does @prop:pgrp-upper-bound allow, and how many are there?

@@ -36,10 +36,10 @@ Let $P$ be an extraspecial $p$-group.
 2. and 3. Since $V$ is elementary abelian, $x^p$ lies in $Z(P)$. For $c \in Z(P)$ we have $(xc)^p = x^p$. By @prop:pgrp-class-two $(xy)^p = x^py^p[y, x]^{p(p-1)/2}$. For odd $p$ the last factor is 1. For $p = 2$ it is $[y, x] = [x, y]$.
 :::
 
-The group is now a dictionary of a space with a form. Two elements commute if and only if their classes are orthogonal for $\beta$. A subgroup that contains $Z(P)$ is abelian if and only if its image is a subspace on which $\beta$ is zero. @fig:pgrp-commutator-form shows the two groups of order 32 in this way.
+We now have a dictionary between the group and a space with a form. Two elements commute if and only if their classes are orthogonal for $\beta$. A subgroup that contains $Z(P)$ is abelian if and only if its image is a subspace on which $\beta$ is zero. @fig:pgrp-commutator-form shows the two groups of order 32 in this way.
 
 ::: figure fig:pgrp-commutator-form {fig=a15-pgrp-commutator-form width=1}
-The two extraspecial groups of order 32. The 15 points are the nonzero vectors of $V = \mathbb{F}_2^4$. Two classes commute if and only if their points lie on one of the 15 lines, and some lines are drawn as arcs. A point is filled if $q = 0$, so if the two elements in its class have order 2. Left: $D_4 \circ D_4$ with nine filled points, on six filled lines. Right: $D_4 \circ Q_8$ with five filled points, and no two of them commute.
+The two extraspecial groups of order 32. The 15 points are the nonzero vectors of $V = \mathbb{F}_2^4$. Two classes commute if and only if their points lie on one of the 15 lines, and some lines are drawn as arcs. A point is filled if $q = 0$, so if the two elements in its class have order 2. Left: $D_4 \circ D_4$ with nine filled points, on six thick lines. Right: $D_4 \circ Q_8$ with five filled points, and no two of them commute.
 :::
 
 ## Two groups for each order
@@ -80,10 +80,10 @@ The isomorphism is easy to find from the planes. Let $i, j$ generate the first f
 :::
 
 ::: example ex:pgrp-pauli (The Pauli matrices)
-Let $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $Y = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. Then $X^2 = Y^2 = 1$ and $XY = -YX$, so $X$ and $Y$ generate a group isomorphic to $D_4$ with the center $\{1, -1\}$. Take $n$ tensor factors, and let $X_i$ and $Y_i$ act in the $i$-th factor. These $2n$ matrices of size $2^n$ generate the group $2_+^{1+2n}$. In quantum computing a product of such matrices describes an error on $n$ quantum bits. The form $\beta$ decides if two errors commute.
+Let $X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $Y = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. Then $X^2 = Y^2 = 1$ and $XY = -YX$, so $X$ and $Y$ generate a group isomorphic to $D_4$ with the center $\{1, -1\}$. In physics the second matrix is called $Z$, and the name $Y$ is used for $iXZ$. Take $n$ tensor factors, and let $X_i$ and $Y_i$ act in the $i$-th factor. These $2n$ matrices of size $2^n$ generate the group $2_+^{1+2n}$. In quantum computing a product of such matrices describes an error on $n$ quantum bits. The form $\beta$ decides if two errors commute.
 :::
 
-The example gives a representation of degree $2^n$. By @exr:pgrp-extraspecial-characters every irreducible character of an extraspecial group of order $p^{1+2n}$ has degree 1 or $p^n$. Extraspecial groups also occur as centralizers. In the simple group $\mathrm{GL}_3(2)$ of order 168 there are 21 involutions, all conjugate, so the centralizer of each one has order 8. It is a group $D_4$.
+The example gives a representation of degree $2^n$. By @exr:pgrp-extraspecial-characters every irreducible character of an extraspecial group of order $p^{1+2n}$ has degree 1 or $p^n$. Extraspecial groups also occur as centralizers. In the simple group $\mathrm{GL}_3(2)$ of order 168 there are 21 involutions, all conjugate, so the centralizer of each one has order 8. It is a Sylow 2-subgroup, so it is conjugate to the group $U_3(\mathbb{F}_2)$ of unitriangular matrices, which is isomorphic to $D_4$.
 
 ::: check chk:pgrp-extraspecial
 1. Show that an abelian subgroup of an extraspecial group of order $p^{1+2n}$ has order at most $p^{1+n}$.

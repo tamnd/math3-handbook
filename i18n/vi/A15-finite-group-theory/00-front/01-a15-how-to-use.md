@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A15-finite-group-theory/00-front/01-a15-how-to-use.md
-source_hash: "cf066f86"
+source_hash: "22bea9ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -121,6 +121,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Các phương pháp địa phương: Mục 1.1 đến 1.3, 1.6, 1.7 và 2.1 đến 2.5. Tiếp theo là Mục 3.1 đến 3.4, 3.8, 4.1 đến 4.5 và 4.8. Cuối cùng là Mục 5.1 đến 5.8, 6.1 đến 6.6, 6.8 và 7.1 đến 7.6.
 - Nhóm giải được: Mục 1.1 đến 1.3, 1.6, 1.7 và 2.1 đến 2.5, và Chương 3. Tiếp theo là Mục 4.1, 4.2, 4.4, 4.5, 6.1, 6.2, 6.5, 7.1 đến 7.3 và 7.6.
 - Các nhóm tuyến tính và nhóm cổ điển: Mục 1.1 đến 1.3, 1.6, 1.7, 2.1 đến 2.3, 3.1 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 7.1 đến 7.5 và 7.7. Cuối cùng là Chương 8 và 9, và Mục 11.1 và 11.2.
-- Lộ trình tới A24 Lý thuyết nhóm tiệm cận: Chương 1, và Mục 2.1 đến 2.3, 2.7, 3.1 đến 3.4 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 7.1 đến 7.5, 7.7 và 8.1 đến 8.7. Cuối cùng là Mục 9.1 đến 9.4, 9.8, 10.1 đến 10.9, 11.1, 11.2, 11.7 và 11.8.
+- Lộ trình tới A24 Lý thuyết nhóm tiệm cận: Chương 1, và Mục 2.1 đến 2.3, 2.7, 2.9, 3.1 đến 3.4 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 7.1 đến 7.5, 7.7 và 8.1 đến 8.7. Cuối cùng là Mục 9.1 đến 9.4, 9.8, 10.1 đến 10.9, 11.1, 11.2, 11.7 và 11.8.
 - Lộ trình tới A26 Biểu diễn của nhóm hữu hạn kiểu Lie: Mục 1.1 đến 1.3, 1.6, 1.7, 2.1, 2.2 và 2.4. Tiếp theo là Mục 4.1 đến 4.4 và 4.6 đến 4.8. Tiếp theo là Mục 5.1 đến 5.6, 5.8, 6.1 đến 6.3, 6.8 và 8.1 đến 8.7. Cuối cùng là Mục 9.1 đến 9.8, 11.1, 11.2 và 11.8.
 - Một khóa học một học kỳ: Mục 1.1 đến 1.7, 2.1 đến 2.5, 3.1 đến 3.3, 3.5 và 3.8. Tiếp theo là Mục 4.1 đến 4.4, 4.7, 4.8, 5.1 đến 5.4, 7.1 đến 7.5 và 8.1 đến 8.4.

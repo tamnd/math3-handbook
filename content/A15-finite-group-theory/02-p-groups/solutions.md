@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:pgrp-frattini
 1. For an abelian 2-group $\Phi(P)$ is the group of the squares, here $\{0, 2\} \times \{0\}$. So $|P/\Phi(P)| = 4$, $d(P) = 2$, and there are $2^2 - 1 = 3$ maximal subgroups.
 2. We have $P' \le \Phi(P)$, so $P/\Phi(P)$ is cyclic and $d(P) \le 1$. By @thm:pgrp-burnside-basis one element generates $P$.
-3. The maximal subgroups are $A_3$ and the three subgroups of order 2, so $\Phi(S_3) = 1$. A generating set needs at least two elements. A set of three elements that generates always has a superfluous one: if it has a 3-cycle, take this and an element of order 2, and otherwise take two different transpositions. So all these sets have size 2, although $S_3$ is not a $p$-group.
+3. The maximal subgroups are $A_3$ and the three subgroups of order 2, so $\Phi(S_3) = 1$. A generating set needs at least two elements. A set of three elements that generates always has a superfluous one. If it has a 3-cycle, take this and an element of order 2. Otherwise take two different transpositions. So all these sets have size 2, although $S_3$ is not a $p$-group.
 :::
 
 ::: answer chk:pgrp-abelian

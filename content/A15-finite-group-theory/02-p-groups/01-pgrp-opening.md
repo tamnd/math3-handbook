@@ -39,7 +39,7 @@ So $r^is$ has order 2 for $i = 0, 4$, order 4 for $i = 2, 6$, and order 8 for od
 The two groups even have the same number of subgroups of each order: three of order 2, three of order 4 and three of order 8. A program that reads only such numbers sees no difference. But $A$ is abelian and $M$ is not.
 :::
 
-So we need invariants that see the multiplication. This chapter has several: the class, the quotient $P/\Phi(P)$ in Section 2.3, and the squares of the elements together with the commutators in Section 2.6. No short list of invariants separates all $p$-groups, and nobody expects one.
+So we need invariants that see the multiplication. This chapter has several: the class, the quotient $P/\Phi(P)$ in Section 2.3, and the squares of the elements together with the commutators in Section 2.6. No short list of invariants is known that separates all $p$-groups.
 
 ## What every p-group has
 

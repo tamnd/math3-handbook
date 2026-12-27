@@ -95,7 +95,7 @@ For order 16 the theorem gives four groups that are not abelian. The table count
 | $SD_{16}$ | 5 | 6 | 4 | $\langle r^4 \rangle$ | $\langle r^2 \rangle$ |
 | $Q_{16}$ | 1 | 10 | 4 | $\langle r^4 \rangle$ | $\langle r^2 \rangle$ |
 
-The maximal subgroups explain the name of $SD_{16}$. Besides $\langle r \rangle$ there are two others, $\langle r^2, s \rangle$ and $\langle r^2, rs \rangle$. In $D_8$ both are isomorphic to $D_4$, and in $Q_{16}$ both are isomorphic to $Q_8$. In $SD_{16}$ the first one is $D_4$ and the second one is $Q_8$.
+The maximal subgroups show that $SD_{16}$ lies between the other two. Besides $\langle r \rangle$ there are two others, $\langle r^2, s \rangle$ and $\langle r^2, rs \rangle$. In $D_8$ both are isomorphic to $D_4$, and in $Q_{16}$ both are isomorphic to $Q_8$. In $SD_{16}$ the first one is $D_4$ and the second one is $Q_8$.
 :::
 
 ## Few small subgroups

@@ -16,7 +16,7 @@ Let $P$ be a $p$-group, and let $A$ be maximal among the abelian normal subgroup
 Put $C = C_P(A)$. This is a normal subgroup of $P$, since $A$ is normal, and $A \le C$. Suppose that $C \ne A$. Then $C/A$ is a normal subgroup of $P/A$ with more than one element. By @lem:pgrp-basic it contains a subgroup $B/A$ of order $p$ that is normal in $P/A$. Let $b \in B$ be an element outside $A$. Then $B = A\langle b \rangle$. The element $b$ commutes with all elements of $A$, because $b \in C$. So $B$ is abelian. But $B$ is normal in $P$ and larger than $A$, which contradicts the choice of $A$.
 :::
 
-So $P/A$ acts on $A$ by conjugation without a kernel, and $P/A$ is isomorphic to a group of automorphisms of $A$. An abelian group of order $p^a$ has few automorphisms of $p$-power order. This gives a bound.
+So $P/A$ acts on $A$ by conjugation without a kernel, and $P/A$ is isomorphic to a group of automorphisms of $A$. A $p$-group of automorphisms of an abelian group of order $p^a$ cannot be large. This gives a bound.
 
 ::: corollary cor:pgrp-abelian-bound (The order of a maximal abelian normal subgroup) {lean="none: not in Mathlib"}
 Let $P$ be a group of order $p^n$, and let $A$ be maximal among its abelian normal subgroups, with $|A| = p^a$. Then
@@ -26,7 +26,7 @@ $$
 :::
 
 ::: proof
-By @lem:pgrp-basic there are normal subgroups $1 = A_0 < A_1 < \dots < A_a = A$ of $P$ with $|A_i| = p^i$, and the conjugation $c_g$ by an element $g$ of $P$ acts as the identity on each $A_i/A_{i-1}$. Choose $a_i \in A_i$ outside $A_{i-1}$. Then $a_1, \dots, a_a$ generate $A$, so the restriction of $c_g$ to $A$ is determined by the images of the $a_i$. The image of $a_i$ lies in the coset $a_iA_{i-1}$, which has $p^{i-1}$ elements. So there are at most
+By @lem:pgrp-basic there are normal subgroups $1 = A_0 < A_1 < \dots < A_a = A$ of $P$ with $|A_i| = p^i$, and the conjugation $c_g$ by an element $g$ of $P$ acts as the identity on each $A_i/A_{i-1}$. Choose $b_i \in A_i$ outside $A_{i-1}$. Then $b_1, \dots, b_a$ generate $A$, so the restriction of $c_g$ to $A$ is determined by the images of the $b_i$. The image of $b_i$ lies in the coset $b_iA_{i-1}$, which has $p^{i-1}$ elements. So there are at most
 $$
 p^{0 + 1 + \dots + (a - 1)} = p^{a(a-1)/2}
 $$
@@ -36,7 +36,7 @@ different restrictions. By @thm:pgrp-self-centralizing two elements of $P$ have 
 For example, a group of order $p^4$ has an abelian normal subgroup of order $p^3$, since $a = 2$ gives only $n \le 3$. A group of order $p^{11}$ has one of order $p^5$, since $a = 4$ gives $n \le 10$. The bound is of the right kind. By a theorem of Ol'shanskii there is a number $c$ such that, for every $n$, some group of order $p^n$ has no abelian subgroup of order above $p^{c\sqrt n}$. We state this without proof [@olshanskii1978].
 
 ::: example ex:pgrp-extension-of-abelian (A group seen through A)
-In $U = U_3(\mathbb{F}_p)$ the matrices $(a, 0, c)$ form an abelian normal subgroup $A$ of order $p^2$. We have $n = 3 = a(a + 1)/2$ with $a = 2$, so the bound is an equality. The quotient $U/A$ of order $p$ acts on $A = \mathbb{F}_p^2$ by the matrices $\begin{pmatrix} 1 & 0 \\ -b & 1 \end{pmatrix}$, and these are all the matrices that act as the identity on the line $\{(0, 0, c)\}$ and on the quotient.
+In $U = U_3(\mathbb{F}_p)$ the matrices $(a, 0, c)$ form an abelian normal subgroup $A$ of order $p^2$. We have $n = 3 = a(a + 1)/2$ with $a = 2$, so the bound is an equality. The quotient $U/A$ of order $p$ acts on $A = \mathbb{F}_p^2$ by the matrices $\begin{pmatrix} 1 & 0 \\ -b & 1 \end{pmatrix}$. These are all the matrices that act as the identity on the line $\{(0, 0, c)\}$ and on the quotient.
 :::
 
 ## The Thompson subgroup

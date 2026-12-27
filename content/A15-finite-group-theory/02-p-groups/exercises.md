@@ -83,4 +83,4 @@ Let $G$ be a finite group and $H \ne G$ a subgroup. Prove in Lean that $H$ and t
 - *Teach it.* Draw the seven points and seven lines of @fig:pgrp-basis for $P = (\mathbb{Z}/2)^3$. Let somebody choose three points, and explain how you see at once if they generate the group.
 - The groups of order 1024 are counted but not listed. What does it mean to know how many objects there are if nobody can write the objects down? Would you call the groups classified?
 - For $p = 2$ the form $q$ has more information than $\beta$. What does it see that the commutators do not see? What takes its place for odd $p$?
-- Project: Write a program that builds $D_8$, $SD_{16}$ and $Q_{16}$ from the rules @eq:pgrp-rules, and that decides which one it has, given only a function that multiplies two hidden elements. How many multiplications does it need?
+- Project: Write a program that builds $D_8$, $SD_{16}$ and $Q_{16}$ from the rules @eq:pgrp-rules. It must decide which one it has, given only a function that multiplies two hidden elements. How many multiplications does it need?
