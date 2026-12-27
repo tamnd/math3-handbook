@@ -52,7 +52,7 @@ title: Solutions
 :::
 
 ::: answer chk:melh-computing
-1. On the line $\operatorname{Re} s = \frac12$ we have $f^* \big( \frac12 + i\tau \big) = \frac{\pi}{\cosh \pi\tau}$. So the error is $2 \sum_{m \ge 1} \frac{\pi}{\cosh(2\pi^2 m/h)}$, and its first term is about $4\pi \, e^{-2\pi^2/h}$. This agrees with @eq:melh-trapezoid-error, because $f$ is holomorphic in the sector with $\alpha = \pi$.
+1. On the line $\operatorname{Re} s = \frac12$ we have $f^* \big( \frac12 + i\tau \big) = \frac{\pi}{\cosh \pi\tau}$. So the error is $2 \sum_{m \ge 1} \frac{\pi}{\cosh(2\pi^2 m/h)}$, and its first term is about $4\pi \, e^{-2\pi^2/h}$. This agrees with @eq:melh-trapezoid-error, because $f$ is holomorphic for $|{\operatorname{Arg} z}| < \pi$, and the bound holds for each $\alpha < \pi$.
 2. The kernel depends on $u + w$, and only the sum $u_0 + w_0$ occurs in $b_m$. With another $w_0$ we get the transform at other points $y$. The numbers $b_m$ change, and the work stays the same.
 3. No. The indicator has a jump at $x = 1$, so it is not the restriction of a function that is holomorphic in a sector. The error is of the order $h$ and not exponentially small.
 :::
