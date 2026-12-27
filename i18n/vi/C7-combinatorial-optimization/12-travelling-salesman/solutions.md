@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:trsp-computing
-1. Nó là $10^{16} \cdot 10^{-36} = 10^{-20}$ m. Số này nhỏ hơn một nguyên tử rất nhiều.
+1. Hiệu này là $10^{16} \cdot 10^{-36} = 10^{-20}$ m. Số này nhỏ hơn một nguyên tử rất nhiều.
 2. Mọi chi phí là số nguyên. Một lộ trình của nút có chi phí ít nhất 5126.5, nên nó có chi phí ít nhất 5127, và nó không ngắn hơn lộ trình mà ta đang có.
 3. Mọi chi phí đều không âm, nên $r = c \ge 0$ và cận là 0.
 4. Có. Chứng minh nói rằng không lộ trình nào có chi phí dưới 5127. Lộ trình đã được tìm ra như thế nào thì không quan trọng.
