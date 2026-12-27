@@ -1,0 +1,7 @@
+# The labels of figs/N15/n15-lvpb-implications.py in Vietnamese.
+'domain of holomorphy': 'miền chỉnh hình'
+'holomorphically convex': 'lồi chỉnh hình'
+'pseudoconvex': 'giả lồi'
+'Levi condition': 'điều kiện Levi'
+alt:
+  n15-lvpb-implications: "Bốn ô chữ. Ở trên cùng là ô miền chỉnh hình và ô lồi chỉnh hình, nối với nhau bằng một mũi tên theo cả hai chiều có ghi 3.5. Ở giữa, phía dưới hai ô đó, là ô giả lồi. Một mũi tên có ghi 4.5 đi từ ô miền chỉnh hình xuống ô giả lồi. Một mũi tên đậm có ghi 6.2, 6.3 đi từ ô giả lồi lên ô lồi chỉnh hình. Ở dưới cùng là ô điều kiện Levi, nối với ô giả lồi bằng một mũi tên nét đứt theo cả hai chiều có ghi 4.7."

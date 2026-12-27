@@ -110,7 +110,7 @@ Let $\Omega = \mathbb{C}^3 \setminus \{ (0, 0, 0) \}$ and $U_j = \{ z \in \mathb
 :::
 
 ::: exercise exr:lvpb-lean {level=2 lean=true}
-Prove in Lean that a pole in a hole cannot be approximated. The set $U$ is a hole of $K$: it is open and bounded, and its boundary lies in $K$. The theorem `Complex.norm_le_of_forall_mem_frontier_norm_le` is the maximum principle. Apply it to $1 - (z - a) P(z)$.
+Prove in Lean that a function with a pole in a hole cannot be approximated by polynomials. The set $U$ is a hole of $K$: it is open and bounded, and its boundary lies in $K$. The theorem `Complex.norm_le_of_forall_mem_frontier_norm_le` is the maximum principle. Apply it to $1 - (z - a) P(z)$.
 
 ```lean
 import Mathlib.Analysis.Complex.AbsMax

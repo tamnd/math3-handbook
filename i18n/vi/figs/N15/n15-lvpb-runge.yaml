@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-runge.py in Vietnamese.
+'(a)~an arc': '(a)~một cung'
+'(b)~a circle': '(b)~một đường tròn'
+alt:
+  n15-lvpb-runge: "Hai hình vẽ mặt phẳng. Bên trái: một cung đậm của đường tròn đơn vị, hở ở phía bên trái. Một dãy ba đĩa đi từ bên trái qua chỗ hở. Mỗi đĩa có tâm thuộc đĩa trước đó, và điểm 0 thuộc đĩa cuối cùng. Bên phải: cả đường tròn. Các đĩa của một dãy đi từ bên trái nhỏ dần và vẫn ở bên ngoài. Điểm 0 ở bên trong đường tròn."
