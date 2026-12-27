@@ -1,0 +1,11 @@
+key: huber1967
+type: inproceedings
+authors: [Peter J. Huber]
+title: "The behavior of maximum likelihood estimates under nonstandard conditions"
+venue: "Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability, Volume 1"
+publisher: University of California Press
+year: 1967
+pages: 221-233
+url: https://zbmath.org/3336465
+open: true
+note: The consistency and the asymptotic normality of maximum likelihood estimates when the true law need not lie in the model.

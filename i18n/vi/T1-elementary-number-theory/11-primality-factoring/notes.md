@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-elementary-number-theory/11-primality-factoring/notes.md
-source_hash: "2e93a04c"
+source_hash: "2bca48bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Pollard đưa ra phương pháp $p - 1$ năm 1974 và phương pháp rho năm 19
 
 ## Đi tiếp từ đây
 
-Cấp của các phần tử khả nghịch và định lý phần dư Trung Hoa là nền của mọi phép thử trong chương này. T4 đưa vào các đường cong elliptic, cho một phương pháp phân tích thừa số tìm một ước nguyên tố $p$ trong thời gian chỉ phụ thuộc vào $p$, và các chứng minh tính nguyên tố cho những số mà $n \pm 1$ không có ước hữu ích nào. C9 bàn về mật mã học: cách độn cho RSA, chữ ký số, lôgarit rời rạc, và các dàn đằng sau FIPS 203. Vành $X$ của phép thử Lucas-Lehmer là một ví dụ đầu tiên về một trường hữu hạn có $q^2$ phần tử, mà A3 xây dựng trong trường hợp tổng quát.
+Cấp của các phần tử khả nghịch và định lý phần dư Trung Hoa là nền của mọi phép thử trong chương này. T4 đưa vào các đường cong elliptic, cho một phương pháp phân tích thừa số tìm một ước nguyên tố $p$ trong thời gian chỉ phụ thuộc vào $p$, và các chứng minh tính nguyên tố cho những số mà $n \pm 1$ không có ước hữu ích nào. C9 bàn về mật mã học: cách độn cho RSA, chữ ký số, lôgarit rời rạc, và các dàn đằng sau FIPS 203. Vành $X$ của phép thử Lucas-Lehmer là một ví dụ đầu tiên về một trường hữu hạn có $q^2$ phần tử, mà A5 xây dựng trong trường hợp tổng quát.
 
 ## Sách khác
 

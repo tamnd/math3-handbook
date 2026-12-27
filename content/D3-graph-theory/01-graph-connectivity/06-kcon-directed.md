@@ -113,7 +113,7 @@ For internally disjoint paths, split each vertex $v$ of $G$ into an entrance $v^
 
 `Kappa` runs in time proportional to $n^3(n + m)$ and `EdgeKappa` in time proportional to $n\,m(n + m)$. The tests compare them with a search over all sets on 600 random graphs.
 
-If each arc $a$ may carry up to $c(a)$ units, the same augmenting paths find a largest flow, and the arcs out of $X$ give a cut of the same capacity. This is the max-flow min-cut theorem of Ford and Fulkerson, which C7 Combinatorial Optimization treats.
+If each arc $a$ may carry up to $c(a)$ units, the same augmenting paths find a largest flow, and the arcs out of $X$ give a cut of the same capacity. This is the max-flow min-cut theorem of Ford and Fulkerson, which D12 Algorithms proves (@thm:flw-max-flow-min-cut).
 
 ::: check chk:kcon-directed
 1. Orient the edges of $C_4$ so that every vertex has $\deg^{+}(v) = \deg^{-}(v) = 1$, and check @eq:kcon-directed-handshake.

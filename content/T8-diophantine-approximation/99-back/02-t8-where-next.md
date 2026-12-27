@@ -22,7 +22,7 @@ Section 11.3 finds how well almost every number is approximated by fractions. Ch
 
 ## T4 Elliptic Curves
 
-Section 10.9 proves that some curves $y^2 = f(x)$ have finitely many integral points. If $f$ has degree 3 and no double root, the rational points and one point at infinity form a group. T4 proves that this group has finitely many generators, and its proof uses a height as this book does. It needs T1, A5 and N5, and not this book.
+Section 10.9 proves that some curves $y^2 = f(x)$ have finitely many integral points. If $f$ has degree 3 and no double root, the rational points and one point at infinity form a group. This group has finitely many generators. T4 proves this in full if the curve has a rational point of order 2, and it cites one step for the other curves. The proof uses a height as this book does. It needs T1, A5 and N5, and not this book.
 
 ## T13 Rational Points
 
