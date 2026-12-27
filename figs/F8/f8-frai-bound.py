@@ -36,9 +36,9 @@ for m, pts in LOGS.items():
     assert (top > 0) == (m > 1)          # the curve for m = 1 starts at its top: f(1, 1) = f(2, 1) = 2
     assert max(ys) < YMAX
 
-ALT = ("A graph with n from 0 to 500 across and a scale of logarithms from 10^-4 to 10^6 up. Four curves for m = 1, "
-       "2, 3, 4. The curves for m = 2, 3, 4 rise first, and all four fall. A dotted line marks the value 1. The "
-       "curves cross it near n = 5, 28, 111 and 363, and the curve for m = 4 is still above 10^-4 at n = 500.")
+ALT = ("A graph with n from 0 to 500 across and a scale of logarithms from 10^-4 to 10^6 up. Four curves, each "
+       "marked with its value 1, 2, 3 or 4 of m. The curves for m = 2, 3, 4 rise first, and all four fall. A "
+       "dotted line marks the value 1. The curves cross it near n = 5, 28, 111 and 363, and the curve for m = 4 is still above 10^-4 at n = 500.")
 
 
 @figure("f8-frai-bound", size=(FULL * 0.85, 2.6), aspect="auto", alt=ALT)
@@ -48,8 +48,8 @@ def bound(c):
            xticklabels=["0", "100", "200", "300", "400", "500"], yticks=list(range(YMIN, YMAX + 1, 2)),
            yticklabels=[rf"10^{{{k}}}" for k in range(YMIN, YMAX + 1, 2)], origin=(0, YMIN), zero="")
     c.path([(0, 0), (NMAX * sx, 0)], color="muted", width=0.6, dash="dotted")
-    ends = {1: (0.22, -2.2), 2: (0.42, 0.9), 3: (0.6, 3.3), 4: (1.25, 5.6)}
+    ends = {1: (0.19, -3.0), 2: (0.45, -1.0), 3: (0.88, 1.0), 4: (1.0, 5.65)}
     for m, pts in LOGS.items():
         kept = [(n * sx, y) for n, y in pts if y >= YMIN]
         c.curve(kept, color=f"series{m}", width=1.1)
-        c.label(ends[m], f"m = {m}", pos="right", size="footnotesize", color=f"series{m}", gap=2)
+        c.label(ends[m], str(m), pos="right", size="footnotesize", color=f"series{m}", gap=2)

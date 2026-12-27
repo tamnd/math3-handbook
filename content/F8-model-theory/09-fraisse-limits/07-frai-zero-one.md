@@ -25,7 +25,7 @@ For the limit, let $c = 1 - 2^{-m}$, so $0 < c < 1$. As $\binom{n}{m} 2^m \leq (
 The bound is useful for small $m$ only. It is below $1$ from $n = 5, 28, 111, 363$ for $m = 1, 2, 3, 4$, and below $0.01$ from $n = 13, 48, 153, 448$. @fig:frai-bound shows it. A program in Section 9.9 tests the axioms in actual graphs.
 
 ::: figure fig:frai-bound {fig=f8-frai-bound width=0.85}
-The bound $f(n, m)$ of @lem:frai-count for $m = 1, 2, 3, 4$ and $n$ up to $500$, on a scale of logarithms. For $m \geq 2$ the curve rises first, because of the factor $\binom{n}{m}$. Each curve falls to $0$ in the end, because of the factor $(1 - 2^{-m})^{n - m}$. The dotted line is the value $1$.
+The bound $f(n, m)$ of @lem:frai-count for $m = 1, 2, 3, 4$ and $n$ up to $500$, on a scale of logarithms; each curve carries its value of $m$. For $m \geq 2$ the curve rises first, because of the factor $\binom{n}{m}$. Each curve falls to $0$ in the end, because of the factor $(1 - 2^{-m})^{n - m}$. The dotted line is the value $1$.
 :::
 
 ## The law
