@@ -15,7 +15,7 @@ If $f_1$ and $f_2$ have integer values, then an integer vector $x$ attains the m
 ::: proof
 For $x \in P(f_1) \cap P(f_2)$ and each $S$ we have $x(E) = x(S) + x(E \setminus S) \le f_1(S) + f_2(E \setminus S)$. So the maximum is at most the minimum.
 
-*The dual program.* Let $w$ have integer entries $w_e \ge 0$. Consider the program $\max wx$ over $P(f_1) \cap P(f_2)$, where the entries of $x$ are free. It has solutions, since vectors with very small entries satisfy all inequalities. It is bounded by $\sum_e w_e f_1(\{e\})$. The dual program has numbers $y^1_S \ge 0$ and $y^2_S \ge 0$ for the nonempty sets $S$. It minimizes $\sum_S y^1_S f_1(S) + \sum_S y^2_S f_2(S)$ such that for each $e$ the sum of all $y^1_S$ and $y^2_S$ with $e \in S$ is $w_e$.
+*The dual program.* Let $w$ have integer entries $w_e \ge 0$. Consider the program $\max wx$ over $P(f_1) \cap P(f_2)$, where the entries of $x$ are free. It has solutions, since a vector with small enough entries satisfies all inequalities. It is bounded by $\sum_e w_e f_1(\{e\})$. The dual program has numbers $y^1_S \ge 0$ and $y^2_S \ge 0$ for the nonempty sets $S$. It minimizes $\sum_S y^1_S f_1(S) + \sum_S y^2_S f_2(S)$ such that for each $e$ the sum of all $y^1_S$ and $y^2_S$ with $e \in S$ is $w_e$.
 
 *Two chains.* Let $(y^1, y^2)$ be an optimal dual solution, and put $w^1_e = \sum_{S \ni e} y^1_S \ge 0$. The numbers $y^1_S$ are a dual solution of $\max w^1 x$ over $P(f_1)$. By Section 9.3 this program has an optimal dual solution that uses only the sets of a chain. It gives each $e$ the same sum $w^1_e$, and its value is not larger. So we may replace $y^1$ by it. Do the same with $y^2$. Now $y^1$ uses only the sets of a chain $\mathcal{C}_1$, and $y^2$ only the sets of a chain $\mathcal{C}_2$.
 

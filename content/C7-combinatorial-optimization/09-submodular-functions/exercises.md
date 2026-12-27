@@ -48,7 +48,7 @@ A function is *symmetric* if $f(S) = f(E \setminus S)$ for all $S$. Show that $f
 :::
 
 ::: exercise exr:subm-pair-order {level=2}
-A graph on the vertices 1, 2, 3, 4 has the edges 12, 23, 34, 14 and 13 with the capacities 3, 2, 4, 1 and 2, and $f(S)$ is the capacity of the cut of $S$. Order the vertices as follows. Start with $v_1 = 1$ and $W_1 = \{v_1\}$. For $i \ge 2$ let $v_i$ be a vertex $v \notin W_{i-1}$ with the smallest $f(W_{i-1} + v) - f(\{v\})$, and let $W_i = W_{i-1} + v_i$. Find the order. Check that $\{v_4\}$ is a smallest cut between $v_3$ and $v_4$. What is this order in Section 4.7?
+A graph on the vertices 1, 2, 3, 4 has the edges 12, 23, 34, 14 and 13 with the capacities 3, 2, 4, 1 and 2. Let $f(S)$ be the capacity of the cut of $S$. Order the vertices as follows. Start with $v_1 = 1$ and $W_1 = \{v_1\}$. For $i \ge 2$ let $v_i$ be a vertex $v \notin W_{i-1}$ with the smallest $f(W_{i-1} + v) - f(\{v\})$, and let $W_i = W_{i-1} + v_i$. Find the order. Check that $\{v_4\}$ is a smallest cut between $v_3$ and $v_4$. What is this order in Section 4.7?
 :::
 
 ::: exercise exr:subm-costs {level=2}
