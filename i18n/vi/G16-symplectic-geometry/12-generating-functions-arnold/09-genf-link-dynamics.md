@@ -19,7 +19,7 @@ Cho $\varphi$ là một phép đồng phôi của $R$ giữ nguyên diện tích
 Ta phát biểu định lý này mà không chứng minh. Poincaré chứng minh các trường hợp riêng. Năm 1913 Birkhoff chứng minh rằng có một điểm bất động, nhưng lập luận của ông cho một điểm thứ hai có một lỗ hổng [@birkhoff1913a]. Ông lấp lỗ hổng này vào năm 1926 trong một định lý tổng quát hơn [@birkhoff1926]. Brown và Neumann viết một chứng minh đầy đủ bằng ngôn ngữ hiện đại [@brownneumann1977]. @fig:genf-ring cho thấy một ví dụ có đúng hai điểm bất động.
 
 ::: figure fig:genf-ring {fig=g16-genf-ring width=0.95}
-Một ánh xạ của một hình vành khăn quay hai đường tròn biên theo hai chiều ngược nhau. (a) Hình vành khăn. Các đường cong là ảnh của các đoạn thẳng theo hướng bán kính, và các chấm là hai điểm bất động. (b) Phép nâng lên dải. Các đường nét đứt là các đoạn thẳng đứng, và các đường cong liền nét là ảnh của chúng.
+Một ánh xạ của một hình vành khăn làm hai đường tròn biên quay theo hai chiều ngược nhau. (a) Hình vành khăn. Các đường cong là ảnh của các đoạn thẳng theo hướng bán kính, và các chấm là hai điểm bất động. (b) Phép nâng lên dải. Các đường nét đứt là các đoạn thẳng đứng, và các đường cong liền nét là ảnh của chúng.
 :::
 
 | Không gian | Điều kiện ngoài diện tích | Số điểm bất động ít nhất | Lý do |
@@ -32,7 +32,7 @@ Một ánh xạ của một hình vành khăn quay hai đường tròn biên the
 
 Cho $n = 1$ và cho @eq:genf-step xác định $\Phi$ trên hình trụ, với $V$ tuần hoàn theo $x'$. Giả sử $y \mapsto \partial_yV(x', y)$ là một song ánh tăng của $\mathbb{R}$ có đạo hàm dương. Khi đó $x$ và $x'$ xác định $y$, và $\Phi$ là một *ánh xạ xoắn*. Cho $h(x, x') = y(x' - x) - V(x', y)$ với $y$ này. Đạo hàm của vế phải theo $y$ bằng không, nên
 $$ y = -\partial_1h(x, x') , \qquad y' = \partial_2h(x, x') . $$ {#eq:genf-twist}
-Với ánh xạ chuẩn @eq:genf-standard ta được $h = \frac1{2\tau}(x' - x)^2 + \frac{\kappa}{2\pi}\cos 2\pi x'$. Nếu ta khử mỗi $y_j$ khỏi tác dụng rời rạc theo cách này, thì còn lại hàm $\mathcal{H}(x_0, \dots, x_{N - 1}) = \sum_jh(x_j, x_{j + 1})$ với $x_N = x_0 + p$ cho một số nguyên $p$. Đây không phải là hàm của @sec:genf-generating. Nó có số biến bằng một nửa, nó cần điều kiện xoắn, và $V$ không tuần hoàn theo $y$. Đổi lại, số nguyên $p$ là tự do. Một điểm tới hạn là một quỹ đạo trở về sau $N$ bước và đã đi $p$ lần quanh hình trụ.
+Với ánh xạ chuẩn @eq:genf-standard ta được $h = \frac1{2\tau}(x' - x)^2 + \frac{\kappa}{2\pi}\cos 2\pi x'$. Nếu ta khử mỗi $y_j$ khỏi tác dụng rời rạc theo cách này, thì còn lại hàm $\mathcal{H}(x_0, \dots, x_{N - 1}) = \sum_jh(x_j, x_{j + 1})$ với $x_N = x_0 + p$, trong đó $p$ là một số nguyên. Đây không phải là hàm của @sec:genf-generating. Nó có số biến bằng một nửa, nó cần điều kiện xoắn, và $V$ không tuần hoàn theo $y$. Đổi lại, số nguyên $p$ là tự do. Một điểm tới hạn là một quỹ đạo trở về sau $N$ bước và đã đi $p$ lần quanh hình trụ.
 
 Với ánh xạ chuẩn, $\mathcal{H}$ tiến tới $\infty$ cùng với mỗi hiệu $x_{j + 1} - x_j$, và nó không thay đổi nếu ta cộng $1$ vào mọi $x_j$. Vậy nó có một điểm cực tiểu. Do đó với mọi $N \ge 1$ và $p$ có một quỹ đạo với $x_N = x_0 + p$ và $y_N = y_0$. Trên xuyến, dạng toàn phương có cả hai dấu, và ta đã cần các lớp của @sec:genf-conley-zehnder.
 

@@ -31,7 +31,7 @@ Cho $\Phi$ là một ma trận symplectic cỡ $2n$ với các khối $x' = Ax +
 :::
 
 ::: exercise exr:genf-short-orbit {level=2}
-Cho $H$ là một hàm Hamilton trên $T^2$, và cho mọi quỹ đạo của dòng của nó với $0 \le t \le 1$ có độ dài nhỏ hơn $1$. Chứng tỏ rằng mọi điểm bất động của $\varphi_H$ đều co rút được. Nêu một ánh xạ trong $\operatorname{Ham}(T^2)$ có một điểm bất động mà quỹ đạo của nó là một đường cong đóng có độ dài đúng bằng $1$ và không co rút được.
+Cho $H$ là một hàm Hamilton trên $T^2$, và giả sử mọi quỹ đạo của dòng của nó với $0 \le t \le 1$ có độ dài nhỏ hơn $1$. Chứng tỏ rằng mọi điểm bất động của $\varphi_H$ đều co rút được. Nêu một ánh xạ trong $\operatorname{Ham}(T^2)$ có một điểm bất động mà quỹ đạo của nó là một đường cong đóng có độ dài đúng bằng $1$ và không co rút được.
 :::
 
 ::: exercise exr:genf-one-step {level=2}
@@ -47,7 +47,7 @@ Chứng tỏ rằng số điểm tới hạn ít nhất của một hàm trơn t
 :::
 
 ::: exercise exr:genf-inverse {level=2}
-Cho $\varphi \in \operatorname{Ham}(T^{2n})$. So sánh các điểm bất động co rút được của $\varphi$ và của $\varphi^{-1}$. So sánh các tác dụng với một hàm Hamilton $H_t$ của $\varphi$ và với $-H_{1 - t}$.
+Cho $\varphi \in \operatorname{Ham}(T^{2n})$. So sánh các điểm bất động co rút được của $\varphi$ và của $\varphi^{-1}$. So sánh tác dụng ứng với một hàm Hamilton $H_t$ của $\varphi$ và tác dụng ứng với $-H_{1 - t}$.
 :::
 
 ::: exercise exr:genf-no-fixed-point {level=2}
@@ -71,11 +71,11 @@ Fayad và Katok xây dựng một vi phôi $f$ của $S^2$ có đúng ba độ �
 :::
 
 ::: exercise exr:genf-compute {level=3 compute=true}
-Cho $n = 1$, $N = 4$ và $V_j(x', y) = -\frac1{10\pi}\bigl( \cos 2\pi(y + \frac j4) + \cos 2\pi(x' + \frac j8) \bigr)$ với $j = 0, \dots, 3$. Bắt đầu phương pháp Newton cho tác dụng rời rạc tại các đường của các điểm của một lưới gồm $24^2$ điểm, và chấp nhận một gradient có độ lớn nhỏ hơn $10^{-11}$. Tìm các điểm tới hạn trên $X_4$ cùng với giá trị và chỉ số của chúng. So sánh với @prop:genf-morse-inequality.
+Cho $n = 1$, $N = 4$ và $V_j(x', y) = -\frac1{10\pi}\bigl( \cos 2\pi(y + \frac j4) + \cos 2\pi(x' + \frac j8) \bigr)$ với $j = 0, \dots, 3$. Bắt đầu phương pháp Newton cho tác dụng rời rạc tại các đường ứng với các điểm của một lưới gồm $24^2$ điểm, và chấp nhận một gradient có độ lớn nhỏ hơn $10^{-11}$. Tìm các điểm tới hạn trên $X_4$ cùng với giá trị và chỉ số của chúng. So sánh với @prop:genf-morse-inequality.
 :::
 
 ::: exercise exr:genf-lean {level=2 lean=true}
-Chứng minh trong Lean với $n = 1$ và $N = 2$ rằng các đạo hàm của tác dụng rời rạc bằng không đúng tại các đường Hamilton rời rạc. Ở đây `a j` và `b j` thay cho $\partial_xV_j$ và $\partial_yV_j$ tại $(x_{j + 1}, y_j)$.
+Chứng minh trong Lean với $n = 1$ và $N = 2$ rằng các đạo hàm của tác dụng rời rạc bằng không khi và chỉ khi đường là một đường Hamilton rời rạc. Ở đây `a j` và `b j` thay cho $\partial_xV_j$ và $\partial_yV_j$ tại $(x_{j + 1}, y_j)$.
 
 ```lean
 example (V₀ V₁ : ℝ → ℝ → ℝ) (x₀ y₀ x₁ y₁ a₀ b₀ a₁ b₁ : ℝ)

@@ -25,7 +25,7 @@ Cho $z$ là một điểm tới hạn của một hàm nhỏ $H$ không phụ th
 
 ## Hai dạng mạnh
 
-Cho $\operatorname{crit}(M)$ là số điểm tới hạn nhỏ nhất của một hàm trơn trên $M$. Một *hàm Morse* là một hàm chỉ có các điểm tới hạn không suy biến, tức là có các ma trận đạo hàm cấp hai khả nghịch. Cho $\operatorname{crit}^*(M)$ là số điểm tới hạn nhỏ nhất của một hàm Morse trên $M$. **Giả thuyết Arnold** có hai dạng mạnh:
+Cho $\operatorname{crit}(M)$ là số điểm tới hạn ít nhất mà một hàm trơn trên $M$ có thể có. Một *hàm Morse* là một hàm chỉ có các điểm tới hạn không suy biến, tức là có các ma trận đạo hàm cấp hai khả nghịch. Cho $\operatorname{crit}^*(M)$ là số điểm tới hạn ít nhất mà một hàm Morse trên $M$ có thể có. **Giả thuyết Arnold** có hai dạng mạnh:
 
 - (A) mỗi $\varphi \in \operatorname{Ham}(M)$ có ít nhất $\operatorname{crit}(M)$ điểm bất động;
 - (B) mỗi $\varphi \in \operatorname{Ham}(M)$ không suy biến có ít nhất $\operatorname{crit}^*(M)$ điểm bất động.
@@ -61,7 +61,7 @@ Ta phát biểu định lý này mà không chứng minh. Fukaya và Ono [@fukay
 
 Với các dạng nói về mọi ánh xạ, người ta biết ít hơn. Dạng (a) với $F = \mathbb{F}_2$ là một định lý của Floer nếu $\pi_2(M) = 0$ [@floer1989b]. Cũng trong trường hợp này Rudyak và Oprea hoàn tất chứng minh của dạng mạnh (A) [@rudyakoprea1999]. Xuyến thuộc trường hợp này.
 
-Các dạng mạnh trong trường hợp tổng quát là chuyện khác. Tính đến tháng 12 năm 2026, một số bản thảo tuyên bố các phản ví dụ, và chưa bản thảo nào trong số đó được bình duyệt.
+Các dạng mạnh trong trường hợp tổng quát là chuyện khác. Tính đến tháng 12 năm 2026, một số bản thảo tuyên bố có phản ví dụ, và chưa bản thảo nào trong số đó được bình duyệt.
 
 | Bản thảo | Điều được tuyên bố |
 | --- | --- |

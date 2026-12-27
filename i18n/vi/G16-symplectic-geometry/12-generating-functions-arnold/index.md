@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một dòng Hamilton có thể trộn một xuyến mạnh đến mức dường như không điểm nào còn ở chỗ cũ. Chương này chứng minh rằng luôn có một số điểm trở về chỗ của mình tại thời điểm $1$. Trên $T^{2n}$ có ít nhất $2n + 1$ điểm như vậy, dù chuyển động dài đến đâu. Đây là định lý của Conley và Zehnder, trường hợp đầu tiên của một giả thuyết của Arnold trong mọi số chiều chẵn.
+Một dòng Hamilton có thể trộn một xuyến mạnh đến mức dường như không điểm nào còn ở chỗ cũ. Chương này chứng minh rằng luôn có một số điểm trở về chỗ của mình tại thời điểm $1$. Trên $T^{2n}$ có ít nhất $2n + 1$ điểm như vậy, dù chuyển động dài đến đâu. Đây là định lý của Conley và Zehnder, trường hợp đầu tiên, trong mọi số chiều chẵn, của một giả thuyết của Arnold.
 
 @fig:genf-mixing cho thấy một chuyển động như vậy của $T^2$. Nó là tích của bốn phép trượt, và mỗi phép trượt là một dòng Hamilton. Một lưới trở thành một hình gồm các nếp gấp dài.
 
@@ -34,7 +34,7 @@ Sau chương này bạn có thể:
 - tính hàm sinh của một ánh xạ symplectic nhỏ;
 - viết các điểm bất động của một ánh xạ Hamilton của $T^{2n}$ thành các điểm tới hạn của một tác dụng rời rạc;
 - chứng minh rằng một hàm sinh toàn phương ở vô cực trên $T^m \times \mathbb{R}^k$ có ít nhất $m + 1$ điểm tới hạn, và ít nhất $2^m$ nếu mọi điểm tới hạn đều không suy biến;
-- cho các ánh xạ của $T^2$ có đúng ba và có đúng bốn điểm bất động;
+- nêu các ánh xạ của $T^2$ có đúng ba điểm bất động và các ánh xạ có đúng bốn điểm bất động;
 - chứng minh rằng lát cắt không của $T^*T^n$ gặp mỗi ảnh Hamilton của nó.
 
 ## Kiến thức cần có

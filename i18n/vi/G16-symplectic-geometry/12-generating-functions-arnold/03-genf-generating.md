@@ -50,7 +50,7 @@ Cho $u = d\Phi(\delta z) - \delta z = (\delta x' - \delta x, \delta y' - \delta 
 Hàm $S(x', y) = \langle x', y \rangle - V(x', y)$ có vi phân $\langle y', dx' \rangle + \langle x, dy \rangle$. Theo nghĩa của @def:hjac-generating-function, $S$ sinh ra ánh xạ ngược $(x', y') \mapsto (x, y)$. Kết quả trong C8 có tính địa phương. Ở đây một hàm mô tả toàn bộ ánh xạ.
 
 ::: example ex:genf-translation (Một phép tịnh tiến)
-Phép tịnh tiến $\Phi(x, y) = (x + \frac13, y)$ của $\mathbb{R}^2$ là một ánh xạ nhỏ với $V = \frac13y$. Các đạo hàm của nó là tuần hoàn, và $c = (0, \frac13)$. Vậy $V$ không tuần hoàn, và nó không có điểm tới hạn.
+Phép tịnh tiến $\Phi(x, y) = (x + \frac13, y)$ của $\mathbb{R}^2$ là một ánh xạ nhỏ với $V = \frac13y$. Các đạo hàm của hàm này là tuần hoàn, và $c = (0, \frac13)$. Vậy $V$ không tuần hoàn, và nó không có điểm tới hạn.
 :::
 
 ::: example ex:genf-standard (Ánh xạ chuẩn với một tham số nhỏ)
@@ -99,7 +99,7 @@ Vậy $V_t$ gần với $(t - s)H_s$ nếu $t - s$ nhỏ.
 ## Trên xuyến ta đếm những điểm bất động nào
 
 ::: proposition prop:genf-lift (Phép nâng của một ánh xạ Hamilton) {lean="none: Mathlib has no flows of time-dependent fields on manifolds"}
-Cho $\varphi = \varphi_H \in \operatorname{Ham}(T^{2n})$, và cho $\tilde\varphi = \tilde\varphi_1$ là ánh xạ cuối của dòng đã nâng.
+Cho $\varphi = \varphi_H \in \operatorname{Ham}(T^{2n})$, và cho $\tilde\varphi = \tilde\varphi_1$ là ánh xạ cuối của dòng nâng.
 
 1. Tích phân của $\tilde\varphi(z) - z$ trên khối lập phương đơn vị bằng $0$.
 2. Nếu $\varphi = \varphi_K$ với một hàm Hamilton $K$ khác, thì dòng nâng của $K$ kết thúc ở cùng ánh xạ $\tilde\varphi$.
@@ -114,21 +114,21 @@ Cho $\varphi = \varphi_H \in \operatorname{Ham}(T^{2n})$, và cho $\tilde\varphi
 *Phần 3.* Cho $\tilde z$ là một điểm nằm phía trên $z$. Đường $\tilde\varphi_t(\tilde z)$ nâng vòng $\varphi_H^t(z)$. Vòng này co rút được trong $T^{2n}$ khi và chỉ khi phép nâng này đóng, vì $\mathbb{R}^{2n}$ là phủ phổ dụng.
 :::
 
-Vậy trên xuyến ta có thể nói về các điểm bất động co rút được mà không nêu tên $H$. Chúng là các điểm của $T^{2n}$ nằm phía dưới các điểm bất động của $\tilde\varphi$.
+Vậy trên xuyến ta có thể nói về các điểm bất động co rút được mà không cần nói đến $H$. Chúng là các điểm của $T^{2n}$ nằm phía dưới các điểm bất động của $\tilde\varphi$.
 
 ## Tác dụng rời rạc
 
 Cho $\Phi_0, \dots, \Phi_{N - 1}$ là các vi phôi symplectic của $\mathbb{R}^{2n}$, và cho $V_0, \dots, V_{N - 1}$ là các hàm tuần hoàn sao cho @eq:genf-step với $V_j$ có đúng một nghiệm $(x', y') = \Phi_j(x, y)$ với mỗi $(x, y)$. Với các ánh xạ nhỏ có hàm tuần hoàn, điều này đúng theo @prop:genf-generating, và với các phép trượt thì theo @ex:genf-standard.
 
 ::: definition def:genf-discrete-action (Đường rời rạc và tác dụng rời rạc) {lean="none: planned for the Lean file of this chapter"}
-Một đường đóng có $N$ góc là một danh sách $(z_0, \dots, z_{N - 1})$ các điểm $z_j = (x_j, y_j)$ của $\mathbb{R}^{2n}$. Ta đặt $z_N = z_0$. Nó là một **đường Hamilton rời rạc** đối với các ánh xạ $\Phi_j$ nếu $z_{j + 1} = \Phi_j(z_j)$ với $j = 0, \dots, N - 1$. *Tác dụng rời rạc* của một đường đóng có $N$ góc là
+Một đường đóng có $N$ góc là một danh sách $(z_0, \dots, z_{N - 1})$ các điểm $z_j = (x_j, y_j)$ của $\mathbb{R}^{2n}$. Ta đặt $z_N = z_0$. Đường này là một **đường Hamilton rời rạc** đối với các ánh xạ $\Phi_j$ nếu $z_{j + 1} = \Phi_j(z_j)$ với $j = 0, \dots, N - 1$. *Tác dụng rời rạc* của một đường đóng có $N$ góc là
 $$ \mathcal{A}(z_0, \dots, z_{N - 1}) = \sum_{j = 0}^{N - 1}\Bigl( \langle y_j, x_{j + 1} - x_j \rangle - V_j(x_{j + 1}, y_j) \Bigr) . $$ {#eq:genf-action}
 :::
 
 @fig:genf-steps cho thấy cả hai loại đường. Trong một đường tổng quát, điểm $\Phi_j(z_j)$ không phải là $z_{j + 1}$.
 
 ::: figure fig:genf-steps {fig=g16-genf-steps width=0.95}
-Các đường đóng có sáu góc trong mặt phẳng, cho sáu tích của hai phép trượt với biên độ $.2$. (a) Một đường tổng quát. Các mũi tên liền nét đi từ $z_j$ đến $\Phi_j(z_j)$, và các đường nét đứt là các bước nhảy đến $z_{j + 1}$. (b) Một đường Hamilton rời rạc. Không có bước nhảy nào. Các bậc thang chấm chấm đi từ $(x_j, y_j)$ đến $(x_{j + 1}, y_j)$ rồi đến $(x_{j + 1}, y_{j + 1})$, và tổng của $y\,dx$ dọc theo chúng là phần thứ nhất của tác dụng.
+Các đường đóng có sáu góc trong mặt phẳng, ứng với sáu ánh xạ, mỗi ánh xạ là tích của hai phép trượt với biên độ $.2$. (a) Một đường tổng quát. Các mũi tên liền nét đi từ $z_j$ đến $\Phi_j(z_j)$, và các đường nét đứt là các bước nhảy đến $z_{j + 1}$. (b) Một đường Hamilton rời rạc. Không có bước nhảy nào. Các bậc thang chấm chấm đi từ $(x_j, y_j)$ đến $(x_{j + 1}, y_j)$ rồi đến $(x_{j + 1}, y_{j + 1})$, và tổng của $y\,dx$ dọc theo chúng là phần thứ nhất của tác dụng.
 :::
 
 Nếu ta cộng cùng một vectơ $k \in \mathbb{Z}^{2n}$ vào mọi góc thì $\mathcal{A}$ không thay đổi. Các hàm $V_j$ tuần hoàn, và tổng của $x_{j + 1} - x_j$ trên đường đóng bằng $0$. Vậy $\mathcal{A}$ là một hàm trên không gian thương $X_N = (\mathbb{R}^{2n})^N/\mathbb{Z}^{2n}$.
@@ -167,7 +167,7 @@ $$ \mathcal{A} = \eta\zeta - \frac{\varepsilon}{2}\bigl( \cos 2\pi x_0 + \cos 2\
 
 *Các chỉ số.* Cho $\mu = \pi^2\varepsilon$ và cho $s, r = \pm1$ là các giá trị của $\cos 2\pi x_0$ và $\cos 2\pi y_0$. Viết $x$ và $y$ cho các số gia của $x_0$ và $y_0$, phần cấp hai là
 $$ \eta\zeta + \mu s\bigl( x^2 + (x - \zeta)^2 \bigr) + \mu r\bigl( y^2 + (y + \eta)^2 \bigr) = \eta\zeta + \tfrac{\mu}{2}(s\zeta^2 + r\eta^2) + 2\mu s\bigl( x - \tfrac{\zeta}{2} \bigr)^2 + 2\mu r\bigl( y + \tfrac{\eta}{2} \bigr)^2 . $$
-Dạng theo $(\eta, \zeta)$ có định thức $\frac14(\mu^2sr - 1) < 0$, nên nó có một bình phương âm. *Chỉ số*, tức là số các bình phương âm, bằng $1$ tại $(0, 0)$, bằng $2$ tại $(\frac12, 0)$ và $(0, \frac12)$, và bằng $3$ tại $(\frac12, \frac12)$. Các giá trị là $-2\varepsilon$, $0$, $0$ và $2\varepsilon$. So với hàm $-H$ trên $T^2$, mọi chỉ số đều lớn hơn $1 = n(N - 1)$ đơn vị.
+Dạng theo $(\eta, \zeta)$ có định thức $\frac14(\mu^2sr - 1) < 0$, nên nó có một bình phương âm. *Chỉ số*, tức là số các bình phương âm, bằng $1$ tại $(0, 0)$, bằng $2$ tại $(\frac12, 0)$ và $(0, \frac12)$, và bằng $3$ tại $(\frac12, \frac12)$. Các giá trị là $-2\varepsilon$, $0$, $0$ và $2\varepsilon$. So với hàm $-H$ trên $T^2$, mọi chỉ số đều tăng thêm $1 = n(N - 1)$.
 :::
 
 ::: check chk:genf-generating

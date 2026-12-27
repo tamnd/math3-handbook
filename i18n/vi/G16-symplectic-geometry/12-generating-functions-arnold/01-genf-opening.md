@@ -27,10 +27,10 @@ Với các chuyển động nhỏ ta biết một chứng minh. Nếu một dòn
 ::: example ex:genf-two-shears (Hai phép trượt lớn tùy ý)
 Cho $a, b > 0$. Trước hết dịch $x$ một đoạn $a\sin 2\pi y$, rồi dịch $y$ một đoạn $-b\sin 2\pi x$:
 $$ x_1 = x + a\sin 2\pi y , \qquad y_1 = y - b\sin 2\pi x_1 . $$ {#eq:genf-two-shears}
-Mỗi bước là dòng của một hàm tại thời điểm $1$, lần lượt là của $-\frac{a}{2\pi}\cos 2\pi y$ và của $-\frac{b}{2\pi}\cos 2\pi x$. Một điểm của mặt phẳng trở về khi và chỉ khi $\sin 2\pi y = 0$ và khi đó $\sin 2\pi x = 0$. Vậy với mọi $a$ và $b$, dù lớn đến đâu, bốn điểm của mặt xuyến trở về trên một đường đóng trong mặt phẳng: $(0, 0)$, $(\frac12, 0)$, $(0, \frac12)$ và $(\frac12, \frac12)$.
+Mỗi bước là dòng của một hàm tại thời điểm $1$, lần lượt là của $-\frac{a}{2\pi}\cos 2\pi y$ và của $-\frac{b}{2\pi}\cos 2\pi x$. Một điểm của mặt phẳng trở về khi và chỉ khi $\sin 2\pi y = 0$ và, tiếp theo, $\sin 2\pi x = 0$. Vậy với mọi $a$ và $b$, dù lớn đến đâu, bốn điểm của mặt xuyến trở về trên một đường đóng trong mặt phẳng: $(0, 0)$, $(\frac12, 0)$, $(0, \frac12)$ và $(\frac12, \frac12)$.
 :::
 
-Ở đây ta giải được lần lượt từng tọa độ. Trong @fig:genf-mixing có thêm hai phép trượt nữa, với $\cos$ ở chỗ của $\sin$. Bây giờ các phương trình trộn lẫn vào nhau, và ta không thấy lý do nào để chúng phải có nghiệm. Chương trình tìm được $14$ nghiệm với biên độ $.4$ và chỉ bốn nghiệm với biên độ $.1$. Những nghiệm cuối cùng này có thể biến mất nốt không?
+Ở đây ta giải được lần lượt từng tọa độ. Trong @fig:genf-mixing có thêm hai phép trượt nữa, với $\cos$ thay cho $\sin$. Bây giờ các phương trình trộn lẫn vào nhau, và ta không thấy lý do nào để chúng phải có nghiệm. Chương trình tìm được $14$ nghiệm với biên độ $.4$ và chỉ bốn nghiệm với biên độ $.1$. Những nghiệm cuối cùng này có thể biến mất nốt không?
 
 ## Ý tưởng
 
@@ -38,7 +38,7 @@ Với hai phép trượt, ta có thể đọc bốn điểm đó theo một các
 $$ V(x', y) = -\frac1{2\pi}\bigl( a\cos 2\pi y + b\cos 2\pi x' \bigr) $$ {#eq:genf-two-shears-v}
 của $x$ *mới* và $y$ *cũ*. Khi đó @eq:genf-two-shears nói rằng $x_1 - x = \partial_yV$ và $y_1 - y = -\partial_xV$ tại điểm $(x_1, y)$. Vậy các điểm bất động là các điểm tới hạn của một hàm trên mặt xuyến, dù chuyển động là lớn. Ta làm được điều này vì ta đã trộn các tọa độ cũ và mới.
 
-Một hàm loại này không mô tả được mọi chuyển động. Nhưng mỗi chuyển động là tích của các bước nhỏ, và mỗi bước nhỏ có một hàm như vậy. Chứng minh cộng các hàm này dọc theo các đường có $N$ góc. Cái giá phải trả là một không gian lớn hơn, tích của xuyến với một không gian vectơ.
+Không phải chuyển động nào cũng mô tả được bằng một hàm loại này. Nhưng mỗi chuyển động là tích của các bước nhỏ, và mỗi bước nhỏ có một hàm như vậy. Chứng minh cộng các hàm này dọc theo các đường có $N$ góc. Cái giá phải trả là một không gian lớn hơn, tích của xuyến với một không gian vectơ.
 
 ::: check chk:genf-opening
 1. Tính độ dịch chuyển trung bình của phép trượt thứ nhất trong @eq:genf-two-shears và của phép tịnh tiến theo $(\frac13, 0)$.

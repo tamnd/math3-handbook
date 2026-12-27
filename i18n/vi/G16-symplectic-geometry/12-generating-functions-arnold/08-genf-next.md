@@ -15,7 +15,7 @@ Mỗi bước của chứng minh của ta có một bước tương ứng trong 
 | Trên xuyến | Trên một đa tạp đóng $M$ |
 | --- | --- |
 | không gian $X_N$ các đường gãy | không gian các vòng co rút được trong $M$, có vô hạn chiều |
-| tác dụng rời rạc $\mathcal{A}$ | tác dụng, trừ tích phân của $\omega$ trên một đĩa nhận vòng này làm biên, trừ tích phân của $H_t$ |
+| tác dụng rời rạc $\mathcal{A}$ | tác dụng, tức là số đối của tổng của tích phân của $\omega$ trên một đĩa nhận vòng này làm biên và tích phân của $H_t$ |
 | chỉ số $n(N - 1) + q$ | một hiệu của các chỉ số, vì cả hai phần của dạng toàn phương đều có vô hạn chiều |
 | một đường của dòng gradient | một ánh xạ từ một hình trụ tới $M$, là nghiệm của một phương trình giống phương trình của các đường cong chỉnh hình trong Chương 9 |
 | đối đồng điều của $(X^b, X^a)$ | một đồng điều dựng từ các quỹ đạo đóng và các hình trụ giữa chúng |

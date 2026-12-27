@@ -16,9 +16,9 @@ Nếu $x$ hoặc $y$ thay đổi $1$ đơn vị thì hai trong các thừa số 
 $$ \partial_xf = \pi\sin \pi y \, \sin \pi(2x + y) , \qquad \partial_yf = \pi\sin \pi x \, \sin \pi(x + 2y) . $$ {#eq:genf-three-gradient}
 
 ::: example ex:genf-three (Ba điểm tới hạn)
-*Có đúng ba điểm.* Cho cả hai đạo hàm bằng $0$. Nếu $\sin \pi y = 0$ thì $\sin \pi(x + 2y) = \sin \pi x$, nên $\sin^2 \pi x = 0$ và điểm này là $(0, 0)$. Điều tương tự đúng nếu $\sin \pi x = 0$. Trong trường hợp còn lại $2x + y$ và $x + 2y$ là các số nguyên. Vậy $x - y$ và $3x$ là các số nguyên, và các điểm là $(\frac13, \frac13)$ và $(\frac23, \frac23)$. Tại đó $f$ có các giá trị $\pm\frac38\sqrt3 = \pm.6495$. Đây là điểm cực đại và điểm cực tiểu.
+*Có đúng ba điểm.* Cho cả hai đạo hàm bằng $0$. Nếu $\sin \pi y = 0$ thì $\sin \pi(x + 2y) = \sin \pi x$, nên $\sin^2 \pi x = 0$ và điểm này là $(0, 0)$. Điều tương tự đúng nếu $\sin \pi x = 0$. Trong trường hợp còn lại $2x + y$ và $x + 2y$ là các số nguyên. Vậy $x - y$ và $3x$ là các số nguyên, và các điểm là $(\frac13, \frac13)$ và $(\frac23, \frac23)$. Tại đó $f$ có các giá trị $\pm\frac38\sqrt3 = \pm.6495$. Đây là giá trị lớn nhất và giá trị nhỏ nhất của hàm.
 
-*Điểm $(0, 0)$.* Ở gần $0$ ta có $f \approx \pi^3xy(x + y)$. Ba đường thẳng $x = 0$, $y = 0$ và $x + y = 0$ cắt lân cận thành sáu hình quạt, và $f$ lần lượt dương và âm. Vậy $0$ là một điểm yên ngựa với ba thung lũng và ba sống núi, như trong @fig:genf-three. Một phép đổi biến tuyến tính đưa ba đường thẳng này đến ba đường thẳng tạo với nhau các góc bằng nhau. Ở đó dạng bậc ba là một bội của phần ảo của $(x + iy)^3$. Tại góc $\theta$, gradient của nó có hướng $\frac\pi2 - 2\theta$ hoặc hướng ngược lại, nên nó quay một góc $-4\pi$ dọc theo một đường tròn quanh $0$. *Chỉ số của trường*, tức là số vòng quay, bằng $-2$. Nó bằng $1$ tại điểm cực đại và tại điểm cực tiểu. Tổng $-2 + 1 + 1 = 0$ là đặc trưng Euler của mặt xuyến. Tại một điểm yên ngựa không suy biến, chỉ số của trường bằng $-1$, nên điểm yên ngựa này làm phần việc của hai điểm.
+*Điểm $(0, 0)$.* Ở gần $0$ ta có $f \approx \pi^3xy(x + y)$. Ba đường thẳng $x = 0$, $y = 0$ và $x + y = 0$ cắt lân cận thành sáu hình quạt, và $f$ dương và âm xen kẽ trên các hình quạt đó. Vậy $0$ là một điểm yên ngựa với ba thung lũng và ba sống núi, như trong @fig:genf-three. Một phép đổi biến tuyến tính đưa ba đường thẳng này đến ba đường thẳng tạo với nhau các góc bằng nhau. Ở đó dạng bậc ba là một bội của phần ảo của $(x + iy)^3$. Tại góc $\theta$, gradient của nó có hướng $\frac\pi2 - 2\theta$ hoặc hướng ngược lại, nên nó quay một góc $-4\pi$ dọc theo một đường tròn quanh $0$. *Chỉ số của trường*, tức là số vòng quay, bằng $-2$. Nó bằng $1$ tại điểm cực đại và tại điểm cực tiểu. Tổng $-2 + 1 + 1 = 0$ là đặc trưng Euler của mặt xuyến. Tại một điểm yên ngựa không suy biến, chỉ số của trường bằng $-1$, nên điểm yên ngựa này làm phần việc của hai điểm.
 :::
 
 ::: figure fig:genf-three {fig=g16-genf-three width=0.95}
@@ -37,7 +37,7 @@ Các đạo hàm cấp hai của $f$ là $2\pi^2\sin \pi y\cos \pi(2x + y)$, $2\
 Tại $(0, 0)$ mọi đạo hàm cấp hai của $f$ đều bằng $0$. Vậy phần tuyến tính của dòng tại đó là ánh xạ đồng nhất.
 :::
 
-Vậy cận $2n + 1$ của @thm:genf-arnold-torus là tốt nhất với $n = 1$. Điều này không mâu thuẫn với @thm:genf-nondegenerate-torus, vì một điểm là suy biến. Với dòng của $\varepsilon(\cos 2\pi x + \cos 2\pi y)$ với $0 < \varepsilon < 1/\pi^2$, @sec:hflw-opening đã tìm thấy đúng bốn điểm bất động. Chúng không suy biến, vì dòng tuyến tính tại mỗi điểm có tần số hoặc tốc độ $4\pi^2\varepsilon < 4 < 2\pi$. Tích của $n$ ánh xạ như vậy có $4^n$ điểm bất động trên $T^{2n}$, nên $4^n$ là tốt nhất với mọi $n$. Với $2n + 1$ ta mới chỉ ra điều này trên $T^2$.
+Vậy cận $2n + 1$ của @thm:genf-arnold-torus là tốt nhất với $n = 1$. Điều này không mâu thuẫn với @thm:genf-nondegenerate-torus, vì một điểm là suy biến. Với dòng của $\varepsilon(\cos 2\pi x + \cos 2\pi y)$ với $0 < \varepsilon < 1/\pi^2$, @sec:hflw-opening đã tìm thấy đúng bốn điểm bất động. Chúng không suy biến, vì dòng tuyến tính tại mỗi điểm có tần số hoặc tốc độ $4\pi^2\varepsilon < 4 < 2\pi$. Tích của $n$ ánh xạ như vậy có $4^n$ điểm bất động trên $T^{2n}$, nên $4^n$ là tốt nhất với mọi $n$. Với $2n + 1$, ta chỉ chứng tỏ được điều này trên $T^2$.
 
 ## Các điểm bất động thuộc những lớp khác
 
@@ -62,7 +62,7 @@ func Action(steps []Step, x, y []float64) float64 {
 }
 ```
 
-Chương trình bắt đầu phương pháp Newton tại các đường của các điểm của một lưới.
+Chương trình bắt đầu phương pháp Newton tại các đường ứng với các điểm của một lưới.
 
 Với chuyển động của @fig:genf-mixing có biên độ $a$ và lưới gồm $24^2$ điểm, chương trình tìm được:
 
@@ -75,5 +75,5 @@ Với chuyển động của @fig:genf-mixing có biên độ $a$ và lưới g�
 ::: check chk:genf-examples
 1. Chứng tỏ rằng $f(-x, -y) = -f(x, y)$ với hàm @eq:genf-three. Điều này nói gì về hai điểm cực trị?
 2. Với những $c > 0$ nào thì dòng của $\frac{c}{2\pi}\sin 2\pi y$ tại thời điểm $1$ có các điểm bất động không co rút được?
-3. Cho tổng đan dấu của số các điểm bất động theo chỉ số của chúng bằng $0$. Vì sao khi đó số các điểm bất động là chẵn? Vì sao @prop:genf-three không mâu thuẫn với điều này?
+3. Giả sử tổng đan dấu của các số điểm bất động, xếp theo chỉ số, bằng $0$. Vì sao khi đó số các điểm bất động là chẵn? Vì sao @prop:genf-three không mâu thuẫn với điều này?
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cũng phương pháp này dùng được cho một câu hỏi về các đa tạp con Lagrange. Cho $O$ là lát cắt không của $T^*T^n = T^n \times \mathbb{R}^n$, và dời nó bằng một dòng Hamilton. $\varphi(O)$ và $O$ phải có bao nhiêu điểm chung? Bây giờ chỉ $x$ là tuần hoàn trong không gian phủ $\mathbb{R}^{2n}$.
+Chính phương pháp này cũng dùng được cho một câu hỏi về các đa tạp con Lagrange. Cho $O$ là lát cắt không của $T^*T^n = T^n \times \mathbb{R}^n$, và dời nó bằng một dòng Hamilton. $\varphi(O)$ và $O$ phải có bao nhiêu điểm chung? Bây giờ chỉ $x$ là tuần hoàn trong không gian phủ $\mathbb{R}^{2n}$.
 
 ## Các đầu mút tự do
 

@@ -15,14 +15,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:genf-arnold
-1. Theo @thm:cup-kunneth các số Betti là các số Betti của tích $(1 + t^2)(1 + t)^2$, và tổng của chúng là $2 \cdot 4 = 8$. Lớp của mặt cầu nhân với hai lớp của các đường tròn khác không, nên độ dài cup ít nhất là $3$. Bốn lớp có bậc dương với tích có bậc nhiều nhất là $4$ đều phải có bậc $1$. Nhưng các lớp bậc $1$ đến từ $T^2$, ở đó một tích của ba lớp như vậy bằng không. Vậy độ dài cup là $3$. Dạng (a) đòi hỏi $4$ điểm bất động và (b) đòi hỏi $8$.
+1. Theo @thm:cup-kunneth các số Betti là các hệ số của tích $(1 + t^2)(1 + t)^2$, và tổng của chúng là $2 \cdot 4 = 8$. Tích của lớp của mặt cầu và hai lớp của các đường tròn là một lớp khác không, nên độ dài cup ít nhất là $3$. Bốn lớp có bậc dương với tích có bậc nhiều nhất là $4$ đều phải có bậc $1$. Nhưng các lớp bậc $1$ đến từ $T^2$, ở đó mọi tích của ba lớp như vậy đều bằng không. Vậy độ dài cup là $3$. Dạng (a) đòi hỏi $4$ điểm bất động và (b) đòi hỏi $8$.
 2. Với ánh xạ đồng nhất, $d\varphi_z - 1 = 0$, nên mỗi điểm bất động đều suy biến nếu $\dim M > 0$. Định lý cần các điểm bất động không suy biến.
 3. Lấy dòng của $\frac1{2\pi}\sin 2\pi y$ tại thời điểm $1$, tức là $(x, y) \mapsto (x + \cos 2\pi y, y)$. Điểm $(0, 0)$ đi một lần quanh mặt xuyến và là bất động. Quỹ đạo của nó không co rút được, vì phép nâng của nó lên mặt phẳng kết thúc tại $(1, 0)$.
 :::
 
 ::: answer chk:genf-generating
 1. Cho $W = -V$. Theo @eq:genf-step ta có $x - x' = \partial_yW(x', y)$ và $y - y' = -\partial_xW(x', y)$. Ánh xạ $\Phi^{-1}$ đưa $(x', y')$ đến $(x, y)$. Vậy đối với $\Phi^{-1}$ biến $x'$ là vị trí cũ, và $y$ là động lượng mới.
-2. Trong phần 1, số hạng $-\langle y_{j + 1}, x_{j + 1} \rangle$ với $j = N - 1$ là $-\langle y_0, x_0 \rangle$, và điều này cần $z_N = z_0$. Trong phần 4, tổng của mọi hiệu $x_{j + 1} - x_j$ bằng $0$. Điều này cho $Q$, và nó cũng làm cho $\mathcal{A}$ là một hàm trên $X_N$.
+2. Trong phần 1, số hạng $-\langle y_{j + 1}, x_{j + 1} \rangle$ với $j = N - 1$ là $-\langle y_0, x_0 \rangle$, và điều này cần $z_N = z_0$. Trong phần 4, tổng của mọi hiệu $x_{j + 1} - x_j$ bằng $0$. Điều này cho $Q$, và nó cũng làm cho $\mathcal{A}$ trở thành một hàm trên $X_N$.
 3. Ta được $\mathcal{A} = \langle y_0, x_1 - x_0 \rangle + \langle y_1, x_0 - x_1 \rangle = \langle y_0 - y_1, x_1 - x_0 \rangle$. Các điểm tới hạn là các đường với $z_1 = z_0$. Chúng thuộc về ánh xạ đồng nhất, mà với nó mọi điểm đều bất động.
 :::
 
@@ -33,14 +33,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:genf-morse
-1. Các đạo hàm cấp hai là $-4\pi^2\cos 2\pi x$ và $-4\pi^2\cos 2\pi y$. Chỉ số là $2$ tại $(0, 0)$, là $1$ tại $(\frac12, 0)$ và $(0, \frac12)$, và là $0$ tại $(\frac12, \frac12)$. Các cận với $m = 2$ là $\binom20 = 1$, $\binom21 = 2$ và $\binom22 = 1$. Các số bằng đúng các cận này.
+1. Các đạo hàm cấp hai là $-4\pi^2\cos 2\pi x$ và $-4\pi^2\cos 2\pi y$. Chỉ số là $2$ tại $(0, 0)$, là $1$ tại $(\frac12, 0)$ và $(0, \frac12)$, và là $0$ tại $(\frac12, \frac12)$. Các cận với $m = 2$ là $\binom20 = 1$, $\binom21 = 2$ và $\binom22 = 1$. Số điểm tới hạn của mỗi chỉ số bằng đúng cận tương ứng.
 2. Nó là khoảng $|v^-| < \rho$ cùng với hai phần của khoảng này tại nơi $|v^-| > \sqrt\varepsilon$. Trong dãy của cặp, $H^0$ của khoảng đi đơn ánh vào $H^0$ của hai phần, nhóm này có số chiều $2$. Đối hạt nhân có số chiều $1$, và nó là $H^1$ của cặp. Mọi nhóm khác của cặp đều bằng $0$.
 3. Mọi điểm bất động của nó đều suy biến.
 :::
 
 ::: answer chk:genf-examples
 1. Mỗi thừa số trong ba thừa số đổi dấu dưới $(x, y) \mapsto (-x, -y)$. Vậy ánh xạ này đổi chỗ điểm cực đại và điểm cực tiểu, và các giá trị của chúng có dấu ngược nhau.
-2. Ánh xạ là $(x, y) \mapsto (x + c\cos 2\pi y, y)$. Một điểm như vậy cần một số nguyên $c\cos 2\pi y \ne 0$. Nó tồn tại khi và chỉ khi $c \ge 1$.
+2. Ánh xạ là $(x, y) \mapsto (x + c\cos 2\pi y, y)$. Với một điểm như vậy, $c\cos 2\pi y \ne 0$ phải là một số nguyên. Nó tồn tại khi và chỉ khi $c \ge 1$.
 3. Tổng và tổng đan dấu của các số nguyên khác nhau một số chẵn. Chỉ số và tổng đan dấu được định nghĩa cho các điểm không suy biến, còn $(0, 0)$ là suy biến.
 :::
 
@@ -51,9 +51,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:genf-next
-1. Hàng thứ nhất, với không gian các vòng ở chỗ của các đường gãy. Một vòng không có góc. Tác dụng của nó được định nghĩa bằng chính $H_t$, nên không cần các hàm sinh của các bước nhỏ.
+1. Hàng thứ nhất, trong đó không gian các vòng thay cho các đường gãy. Một vòng không có góc. Tác dụng của nó được định nghĩa bằng chính $H_t$, nên không cần các hàm sinh của các bước nhỏ.
 2. Phân thớ tiếp xúc của $T^{2n}$ là tầm thường, nên lớp Chern thứ nhất của nó bằng $0$. Nhưng $[\omega] \ne 0$, vì tích phân của $\omega^n$ khác $0$. Vậy $[\omega]$ không phải là một bội của lớp Chern.
-3. Cho $P = T^{2n} \times T^{2n}$ và cho $L$ là đường chéo. Nó là Lagrange. Ta có $\pi_2(P) = 0$, và $\pi_1(L) \to \pi_1(P)$ là đơn ánh, nên $\pi_2(P, L) = 0$ theo dãy khớp của cặp. Ánh xạ $\mathrm{id} \times \varphi$ là dòng của $-H_t$ trên thừa số thứ hai. Ảnh của $L$ là đồ thị của $\varphi$, và nó hoành với $L$ khi và chỉ khi $d\varphi_z - 1$ khả nghịch tại mỗi điểm bất động. Vậy ta được $4^n$ điểm bất động, như trong @thm:genf-nondegenerate-torus. Định lý của chương này nói nhiều hơn, vì nó chỉ đếm các điểm co rút được và chỉ cần giả thiết của nó cho các điểm này.
+3. Cho $P = T^{2n} \times T^{2n}$ và cho $L$ là đường chéo. Nó là một đa tạp con Lagrange. Ta có $\pi_2(P) = 0$, và $\pi_1(L) \to \pi_1(P)$ là đơn ánh, nên $\pi_2(P, L) = 0$ theo dãy khớp của cặp. Ánh xạ $\mathrm{id} \times \varphi$ là dòng của $-H_t$ trên thừa số thứ hai. Ảnh của $L$ là đồ thị của $\varphi$, và nó hoành với $L$ khi và chỉ khi $d\varphi_z - 1$ khả nghịch tại mỗi điểm bất động. Vậy ta được $4^n$ điểm bất động, như trong @thm:genf-nondegenerate-torus. Định lý của chương này nói nhiều hơn, vì nó chỉ đếm các điểm co rút được và chỉ cần giả thiết của nó cho các điểm này.
 :::
 
 ::: answer chk:genf-link-dynamics
@@ -119,7 +119,7 @@ Theo @rem:genf-compact một hàm trên $T^2$ có ít nhất $2 + 1 = 3$ điểm
 ::: solution exr:genf-inverse
 Cho $\varphi = \varphi_H$ và $K_t = -H_{1 - t}$. Đường cong $w(t) = \varphi_H^{1 - t}(\varphi^{-1}(z))$ bắt đầu tại $z$ và có vận tốc $-X_{H_{1 - t}}(w) = X_{K_t}(w)$. Vậy $\varphi_K = \varphi^{-1}$, và các quỹ đạo của $K$ là các quỹ đạo của $H$ theo chiều ngược lại. Dòng nâng của $K$ kết thúc ở $\tilde\varphi^{-1}$. Ánh xạ này có cùng các điểm bất động với $\tilde\varphi$. Vậy $\varphi$ và $\varphi^{-1}$ có cùng các điểm bất động co rút được.
 
-Nếu chiều của một quỹ đạo thay đổi, thì tích phân của $\langle y, dx \rangle$ đổi dấu. Tích phân của $K_t$ dọc theo $w$ là trừ tích phân của $H_t$ dọc theo quỹ đạo. Vậy tác dụng với $K$ là trừ tác dụng với $H$.
+Nếu chiều của một quỹ đạo thay đổi, thì tích phân của $\langle y, dx \rangle$ đổi dấu. Tích phân của $K_t$ dọc theo $w$ bằng số đối của tích phân của $H_t$ dọc theo quỹ đạo. Vậy tác dụng với $K$ bằng số đối của tác dụng với $H$.
 :::
 
 ::: solution exr:genf-no-fixed-point
@@ -153,7 +153,7 @@ Ngược lại cho $\Gamma_\alpha = \varphi(O)$ với $\varphi \in \operatorname
 
 Các ánh xạ $g_k$ hội tụ đến $f$ cùng với mọi đạo hàm. Vậy $f$ giữ nguyên $\omega$, và $\psi_k = g_k^{-1} \circ f$ hội tụ đến ánh xạ đồng nhất theo nghĩa $C^1$. Với $k$ lớn, @thm:lagr-near-identity cho một $1$-dạng đóng nhỏ $\alpha$ trên $S^2$ tương ứng với $\psi_k$. Với $0 \le s \le 1$ dạng $s\alpha$ tương ứng với một vi phôi symplectic $\psi^s$, với $\psi^0 = \mathrm{id}$ và $\psi^1 = \psi_k$, vì ta có thể lấy một hình cầu theo chuẩn $C^1$ làm tập các dạng được phép. Theo chứng minh của định lý đó, $\psi^s$ được dựng từ $s\alpha$ bằng phép hợp thành với các ánh xạ cố định và các nghịch đảo, nên nó trơn theo $s$. Cho $X_s$ là trường của nó. Dạng $i_{X_s}\omega$ là đóng. Mỗi đường cong đóng trong $S^2$ co rút được, nên dạng này có tích phân $0$ trên đường cong đó. Theo @lem:hflw-primitive có các hàm $H_s$, trơn theo $s$, với $dH_s = i_{X_s}\omega$. Vậy $\psi_k \in \operatorname{Ham}(S^2)$, và $f = g_k \circ \psi_k$ cũng thuộc $\operatorname{Ham}(S^2)$.
 
-Vậy cận gồm hai điểm bất động trong các dạng (a) và (b) với $S^2$ đạt được bởi một ánh xạ có động lực học khác xa một phép quay.
+Vậy cận dưới là hai điểm bất động trong các dạng (a) và (b) với $S^2$ đạt được ở một ánh xạ có động lực học khác xa động lực học của một phép quay.
 :::
 
 ::: solution exr:genf-compute
