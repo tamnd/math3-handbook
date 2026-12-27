@@ -2,7 +2,7 @@
 title: The degree and the rank of a type
 ---
 
-A set of rank $\alpha$ does not contain infinitely many disjoint definable sets of rank $\alpha$. It can contain some of them. This section shows that their number is bounded, and it uses the bound to describe a complete type by one formula.
+A set of rank $\alpha$ does not contain infinitely many disjoint definable sets of rank $\alpha$. This section shows that their number is bounded, and it uses the bound to describe a complete type by one formula.
 
 ## The degree
 
@@ -30,24 +30,21 @@ The strings $s$ for which $X_s$ is defined form a tree $S$. Suppose that $S$ is 
 
 The degree does not depend on the saturated model. The proof of @prop:morr-rank-invariant shows this as well: the statement "$\varphi(x, a)$ contains $m$ disjoint definable sets of rank at least $\alpha$" passes from $a$ to a tuple $b$ of the same type.
 
-A set of rank $0$ is finite, and its degree is the number of its points. Here are the rules that we use most. Let $X$ and $Y$ be disjoint with ordinal ranks.
+The degree of a finite set is the number of its points. @fig:morr-degree shows the general case. Here are the rules that we use most. Let $X$ and $Y$ be disjoint with ordinal ranks.
 
 - If $\operatorname{MR}(X) = \operatorname{MR}(Y)$, then $\operatorname{MD}(X \cup Y) = \operatorname{MD}(X) + \operatorname{MD}(Y)$: put the two decompositions together.
 - If $\operatorname{MR}(Y) < \operatorname{MR}(X)$, then $\operatorname{MD}(X \cup Y) = \operatorname{MD}(X)$: add $Y$ to one part of $X$.
 - A definable bijection keeps the degree, since it keeps the ranks of all definable subsets.
 
 ::: figure fig:morr-degree {fig=f8-morr-degree width=0.72}
-A set $X$ of rank $\alpha$ and degree $3$. The three parts $X_1, X_2, X_3$ have rank $\alpha$. In each way to cut a part in two, one of the two pieces has smaller rank, such as the shaded piece $Y$ of $X_2$. The curves and the point stand for sets of smaller rank. The areas in the picture have no meaning.
+A set $X$ of rank $\alpha$ and degree $3$. When a part is cut in two, one of the two pieces has smaller rank, like the curve $Y$ in $X_2$. The areas in the picture have no meaning.
 :::
 
-@fig:morr-degree shows the picture to keep in mind: finitely many large parts, and sets of smaller rank that can be moved from one part to another.
+::: example ex:morr-degrees (Three degrees)
 
-::: example ex:morr-degrees (Four degrees)
-
-1. *The plane and the curves.* Any two definable subsets of rank $2$ in $\mathbb{C}^2$ meet (@ex:morr-plane), so $\operatorname{MD}(\mathbb{C}^2) = 1$. In the same way $\operatorname{MD}(\mathbb{C}) = 1$. The curve $x(x - 1) = 0$ is the union of two disjoint lines, so its degree is $2$.
-2. *Infinitely many infinite classes.* In @ex:morr-classes, the argument at the end shows that two disjoint definable sets do not both have rank $2$. So $\operatorname{MR}(M) = 2$ and $\operatorname{MD}(M) = 1$.
+1. *The plane and the curves.* Any two definable subsets of rank $2$ in $\mathbb{C}^2$ meet (@ex:morr-plane), so $\operatorname{MD}(\mathbb{C}^2) = 1$. The curve $x(x - 1) = 0$ is the union of two disjoint lines, so its degree is $2$.
+2. *Infinitely many infinite classes.* In @ex:morr-classes two disjoint definable sets do not both have rank $2$. So $\operatorname{MR}(M) = 2$ and $\operatorname{MD}(M) = 1$.
 3. *Two infinite classes.* Let $E$ have exactly two classes on $M$, both infinite. As in @ex:morr-classes, each class has rank $1$ and cannot be split into two infinite definable sets. So $\operatorname{MR}(M) = 1$ and $\operatorname{MD}(M) = 2$.
-4. *A finite number of classes of each kind.* If $M$ has $r$ infinite classes and finitely many finite ones, then $M$ has rank $1$ and degree $r$. The finite classes do not change the degree, by the second rule above.
 :::
 
 ## The rank of a type
@@ -74,12 +71,12 @@ Let $\mathfrak{M}$ be a structure and $A \subseteq M$.
 *Part 3.* Let $\varphi_1, \dots, \varphi_d$ define a decomposition as in @thm:morr-degree, with parameters in $M$. By part 2 there is a type $p_i \in S_n(M)$ of rank $\alpha$ with $\varphi_i \in p_i$. The degree of $\varphi_i$ is $1$, so by part 1 it is the only one. The types $p_1, \dots, p_d$ are different, since the sets are disjoint. A type that contains $\varphi$ contains one of the $\varphi_i$. So there are exactly $d$ types. For the second statement let $\varphi$ be in $p$ with $\operatorname{MR}(\varphi) = \operatorname{MR}(p)$. Then $p$ contains one of the $\varphi_i$, and this formula has degree $1$.
 :::
 
-So in a structure where each formula has a rank, a complete type is no longer an infinite list of independent facts. One formula with its rank and degree decides all others. Section 10.4 counts types in this way.
+So one formula with its rank and degree decides all others. Section 10.4 counts types in this way.
 
 ::: example ex:morr-type-degree (Degree 2 over a small set)
 Let $E$ have exactly two classes on $M$, both infinite. Over $\emptyset$ there is only one $1$-type $p$, since for any two elements of $M$ some automorphism moves one to the other. The formula $x = x$ is in $p$, and each formula in $p$ defines all of $M$. So $\operatorname{MR}(p) = 1$ and $\operatorname{MD}(p) = 2$. Over a set $A$ with one element $a$ there are two types of rank $1$, given by $E(x, a)$ with $x \neq a$ and by $\neg E(x, a)$. Both have degree $1$. The number of the types of rank $1$ over $M$ is $2$, as part 3 says.
 
-The case of infinitely many infinite classes gives a second way to see rank $2$. For the countable model $M$ of @ex:morr-classes, the types in $S_1(M)$ are these: one type $x = m$ of rank $0$ for each $m \in M$; one type "$x$ is a new element of the class $C$" of rank $1$ for each class $C$; and one type "$x$ is in a new class" of rank $2$. An automorphism argument in an elementary extension shows that there are no others.
+The case of infinitely many infinite classes gives a second way to see rank $2$. For the countable model $M$ of @ex:morr-classes, there are three kinds of types in $S_1(M)$. Each $m \in M$ has one type, of rank $0$. Each class $C$ has one type "$x$ is a new element of $C$", of rank $1$. There is one type "$x$ is in a new class", of rank $2$. An automorphism argument in an elementary extension shows that there are no others.
 :::
 
 ::: check chk:morr-degree
