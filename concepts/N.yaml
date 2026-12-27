@@ -15531,6 +15531,87 @@
   home: N24/10-toeplitz-szego/09-tplz-singular
   prerequisites: [strong-szego-limit-theorem]
   mathlib: none
+# N24 Integral Equations, Chapter 11
+- id: atkinson-theorem
+  term:
+    en: "Atkinson's theorem"
+    vi: định lý Atkinson
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/02-gkrn-atkinson
+  prerequisites: [fredholm-operator, compact-operator, regularizer]
+  mathlib: none
+- id: calkin-algebra
+  term:
+    en: Calkin algebra
+    vi: đại số Calkin
+  forms:
+    en: [Calkin algebras]
+    vi: []
+  home: N24/11-index-theorems/02-gkrn-atkinson
+  prerequisites: [compact-operator, banach-algebra]
+  mathlib: none
+- id: toeplitz-algebra
+  term:
+    en: Toeplitz algebra
+    vi: đại số Toeplitz
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/03-gkrn-commute
+  prerequisites: [toeplitz-operator, compact-operator, calkin-algebra]
+  mathlib: none
+- id: gohberg-krein-index-theorem
+  term:
+    en: Gohberg-Krein index theorem
+    vi: định lý chỉ số Gohberg-Krein
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/04-gkrn-gohberg-krein
+  prerequisites: [toeplitz-operator, fredholm-index, atkinson-theorem, index-of-coefficient]
+  mathlib: none
+- id: coburn-lemma
+  term:
+    en: "Coburn's lemma"
+    vi: bổ đề Coburn
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/05-gkrn-spectrum
+  prerequisites: [toeplitz-operator, hardy-space-circle]
+  mathlib: none
+- id: index-trace-formula
+  term:
+    en: trace formula for the index
+    vi: công thức vết cho chỉ số
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/06-gkrn-trace
+  prerequisites: [fredholm-index, trace-class-operator, hilbert-schmidt-operator]
+  mathlib: none
+- id: noether-index-theorem
+  term:
+    en: "Noether's index theorem"
+    vi: định lý chỉ số Noether
+  forms:
+    en: []
+    vi: []
+  home: N24/11-index-theorems/07-gkrn-noether
+  prerequisites: [singular-cauchy-operator, singular-integral-equation, gohberg-krein-index-theorem]
+  mathlib: none
+- id: matrix-symbol
+  term:
+    en: matrix symbol
+    vi: ký hiệu ma trận
+  forms:
+    en: [matrix symbols]
+    vi: []
+  home: N24/11-index-theorems/09-gkrn-systems
+  prerequisites: [toeplitz-operator, toeplitz-symbol]
+  mathlib: none
 # N24 Integral Equations, Chapter 7
 - id: singular-integral-equation
   term:

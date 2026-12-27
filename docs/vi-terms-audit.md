@@ -5456,6 +5456,8 @@ Words that need a choice:
 | e-value; online testing; knockoff method | giá trị e; kiểm định trực tuyến; phương pháp knockoff |
 | pooled variance; signed square root; compact support | phương sai gộp; căn bậc hai có dấu; giá compact |
 | shift (of a law); simulated sample; most powerful test | độ dịch chuyển; mẫu mô phỏng; kiểm định mạnh nhất |
+| wrong model; good center (of a posterior); inner point | mô hình sai; tâm tốt; điểm trong |
+| Bayes factor; random walk; proportion of accepted steps | hệ số Bayes; bước ngẫu nhiên; tỉ lệ bước được chấp nhận |
 
 Terms that the plan homes, by chapter:
 
@@ -5766,6 +5768,8 @@ Words that need a choice:
 | QR iteration, QL iteration; Mehler kernel; gap (of a support); resolution of the degree n | phép lặp QR, phép lặp QL; nhân Mehler; khe hở; độ phân giải của bậc $n$ |
 | overtone; mode (of a drum); nodal diameter | họa âm; dạng dao động; đường kính nút |
 | forward, backward recurrence; second of arc; eccentricity | truy hồi tiến, truy hồi lùi; giây cung; tâm sai |
+| Talbot contour; to sweep across a singular point; slide | đường Talbot; vượt qua một điểm kỳ dị; đường trượt |
+| impulse response; unit element; sampling | đáp ứng xung; phần tử đơn vị; lấy mẫu |
 
 Terms that the plan homes, by chapter:
 

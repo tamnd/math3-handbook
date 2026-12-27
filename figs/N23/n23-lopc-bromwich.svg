@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.71pt" height="205.55pt" viewBox="0 0 319.71 205.55">
 <!-- figure n23-lopc-bromwich from figs/N23/n23-lopc-bromwich.py, function bromwich; fig:lopc-bromwich -->
-<metadata id="m3-figure">{"name": "n23-lopc-bromwich", "source": "figs/N23/n23-lopc-bromwich.py", "function": "bromwich", "labels": ["fig:lopc-bromwich"], "sha256": "617233c7ee85f43d144653a434b5df42724359984ceef38e60f4876c56fe031b", "alt": "Left: a vertical line to the right of the imaginary axis with an arrow up. Two half circles around its point on the real axis open to the left. The small one encloses the cross at minus 1, the large one also the crosses at 2i and minus 2i. Right: a thick segment from minus i to i on the imaginary axis, a closed loop around it against the clock, and the vertical line on the right of the loop."}</metadata>
+<metadata id="m3-figure">{"name": "n23-lopc-bromwich", "source": "figs/N23/n23-lopc-bromwich.py", "function": "bromwich", "labels": ["fig:lopc-bromwich"], "sha256": "4f3df7af1b9541ddcef1eae50d4740852740099d57d80c628c61046f9ceda118", "alt": "Left: a vertical line to the right of the imaginary axis with an arrow up. Two half circles around its point on the real axis lie to the left of it. The small one encloses the cross at minus 1, the large one also the crosses at 2i and minus 2i. Right: a thick segment from minus i to i on the imaginary axis, a closed loop around it against the clock, and the vertical line on the right of the loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

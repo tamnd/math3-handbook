@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.99pt" height="140.73pt" viewBox="0 0 376.99 140.73">
-<!-- figure p7-brvm-shells from figs/P7/p7-brvm-shells.py, function shells; no label -->
-<metadata id="m3-figure">{"name": "p7-brvm-shells", "source": "figs/P7/p7-brvm-shells.py", "function": "shells", "labels": [], "sha256": "86711d666936cdcfade3d7ed73e6225d51883855bedb30d32590f07554c6beed", "alt": "(a) Một miền bo tròn với một đĩa tô màu quanh điểm theta 0 và một đường tròn nét đứt bán kính delta quanh đĩa. Vành khăn ở giữa có chữ hàm điểm, và phần bên ngoài có chữ các khối. (b) Một đường cong nét liền bắt đầu từ 0 và giảm ngày càng nhanh tới âm 30 ở gần 0.99. Một parabol nét đứt giảm tới âm 12.5 tại 1 rồi nằm ngang. Hai đường cắt nhau tại 0.286, và sau đó đường nét liền thấp hơn."}</metadata>
+<!-- figure p7-brvm-shells from figs/P7/p7-brvm-shells.py, function shells; fig:brvm-shells -->
+<metadata id="m3-figure">{"name": "p7-brvm-shells", "source": "figs/P7/p7-brvm-shells.py", "function": "shells", "labels": ["fig:brvm-shells"], "sha256": "86711d666936cdcfade3d7ed73e6225d51883855bedb30d32590f07554c6beed", "alt": "(a) Một miền bo tròn với một đĩa tô màu quanh điểm theta 0 và một đường tròn nét đứt bán kính delta quanh đĩa. Vành khăn ở giữa có chữ hàm điểm, và phần bên ngoài có chữ các khối. (b) Một đường cong nét liền bắt đầu từ 0 và giảm ngày càng nhanh tới âm 30 ở gần 0.99. Một parabol nét đứt giảm tới âm 12.5 tại 1 rồi nằm ngang. Hai đường cắt nhau tại 0.286, và sau đó đường nét liền thấp hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
