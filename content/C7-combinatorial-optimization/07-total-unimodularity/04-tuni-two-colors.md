@@ -29,7 +29,7 @@ What is the idea? For the first direction, half of each row of $R$ is a "fractio
 $$ Q = \Bigl\{ y : 0 \le y \le \chi, \ \Bigl\lfloor \frac{v_j}{2} \Bigr\rfloor \le yA_j \le \Bigl\lceil \frac{v_j}{2} \Bigr\rceil \text{ for all } j \Bigr\} . $$
 The point $\frac12 \chi$ is in $Q$, so $Q$ is not empty. The rows of the system are unit vectors, columns of $A$ and their negatives, so its matrix is totally unimodular by @lem:tuni-operations. The right sides are integers. So $Q$ is integral by @lem:tuni-integral, and it contains an integer point $p$, since it has a minimal face. The entries of $p$ are 0 or 1, and $p_i = 0$ for $i \notin R$. Put $y = \chi - 2p$. Then $y_i = \pm 1$ for $i \in R$ and $y_i = 0$ otherwise. Moreover $yA_j = v_j - 2pA_j$. If $v_j$ is even, then $pA_j = v_j / 2$, and $yA_j = 0$. If $v_j$ is odd, then $pA_j = (v_j \pm 1) / 2$, and $yA_j = \mp 1$. So $y$ is a good coloring of $R$.
 
-*A matrix with good colorings is totally unimodular.* We show by induction on $k$ that each $k \times k$ submatrix has the determinant $0$, $1$ or $-1$. For $k = 1$ this is the condition on the entries. Let $k \ge 2$, and let $B$ be a $k \times k$ submatrix with the determinant $\pm d$, where $d \ge 1$ is an integer. We must show that $d = 1$.
+*A matrix with good colorings is totally unimodular.* We show by induction on $k$ that each $k \times k$ submatrix has the determinant $0$, $1$ or $-1$. For $k = 1$ this is the condition on the entries. Let $k \ge 2$, and let $B$ be a $k \times k$ submatrix with $\det B \ne 0$. Let $d = \lvert \det B \rvert$, so $d \ge 1$ is an integer. We must show that $d = 1$.
 
 By @prop:adjugate the entries of $dB^{-1}$ are, up to sign, determinants of $(k-1) \times (k-1)$ submatrices of $B$. By induction they are $0$, $1$ or $-1$. Let $q$ be the first row of $dB^{-1}$. It is not 0, since $B^{-1}$ is invertible, and
 $$ qB = d\, e_1 = (d, 0, \dots, 0) . $$
@@ -52,7 +52,7 @@ Let $A$ be a matrix with entries 0 and 1 in which the ones of each column stand 
 Let $R$ be a set of rows, in the order of the matrix. Give the first row of $R$ the sign 1, the second one $-1$, the third one 1, and so on. The ones of a column in the rows of $R$ are in consecutive rows of $R$. The sum of consecutive alternating signs is $0$, $1$ or $-1$. So the coloring is good, and we use @thm:tuni-ghouila-houri.
 :::
 
-This explains the shop of Section 7.1. With whole needs and any pay the program @eq:tuni-staff has a whole optimal plan and whole prices (@cor:tuni-both-integer).
+This explains the shop of Section 7.1. With whole needs and any pay $c \ge 0$ the program @eq:tuni-staff has a whole optimal plan. If the pay is whole too, it has whole prices (@cor:tuni-both-integer).
 
 For the matrix of a digraph, with $-1$ at the tail and $1$ at the head of each arc, *one* color is enough. Each column has at most one entry $1$ and one entry $-1$ in $R$. Section 7.5 finds a common source of these families.
 

@@ -15,7 +15,7 @@ The dashed line $2x + 3y = 15.75$ goes through the corner that is not whole. No 
 ::: definition def:tuni-chvatal-gomory (Chvátal-Gomory cut) {lean="none: Mathlib has no cutting planes"}
 Let $P = \{x \in \mathbb{R}^n : Ax \le b, \ x \ge 0\}$ with integer $A$ and $b$. For each row $y \ge 0$ the inequality
 $$ \lfloor yA \rfloor x \le \lfloor yb \rfloor $$ {#eq:tuni-cut}
-is a **Chvátal-Gomory cut** of $P$. Here $\lfloor yA \rfloor$ is rounded down in each entry. The set $P'$ of the points of $P$ that satisfy all these cuts is the *first closure* of $P$. We put $P^{(0)} = P$ and $P^{(i + 1)} = (P^{(i)})'$, and we say that $P^{(i)}$ needs $i$ *rounds*.
+is a **Chvátal-Gomory cut** of $P$. Here $\lfloor yA \rfloor$ is rounded down in each entry. The set $P'$ of the points of $P$ that satisfy all these cuts is the *first closure* of $P$. We put $P^{(0)} = P$ and $P^{(i + 1)} = (P^{(i)})'$, and we call each step a *round*. The polyhedron $P$ needs $t$ rounds if $t$ is the smallest number with $P^{(t)} = P_I$.
 :::
 
 ::: proposition prop:tuni-closure (The first closure) {lean="none: a short consequence of the definition"}

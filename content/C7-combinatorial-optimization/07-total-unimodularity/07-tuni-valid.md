@@ -56,7 +56,7 @@ Coefficients larger than 1 occur too. For the weights $4, 6, 3, 5, 8$, the limit
 
 Let $G = (V, E)$ be a graph without loops. The independent sets of $G$ are the solutions of $x_u + x_v \le 1$ for all edges $uv$ with $x \in \{0, 1\}^V$. The point with all entries $\frac12$ satisfies the relaxation, so its value is at least $\frac12 \lvert V \rvert$, even for a complete graph, where the best set has one vertex. The structure gives better inequalities:
 
-- If the vertices of $Q$ are pairwise adjacent, then $x(Q) \le 1$. This is a *clique inequality*.
+- If the vertices of $Q$ are pairwise adjacent, then $x(Q) \le 1$, since an independent set has at most one vertex in $Q$. This is a *clique inequality*.
 - If $C$ is a cycle with $2k + 1$ vertices, then $x(V(C)) \le k$. This is an *odd cycle inequality*. We get it by one rounding from the edges of $C$ with the weights $\frac12$.
 
 In @exr:tuni-clique-rounds you get the clique inequalities by several rounds. In @exr:tuni-odd-cycles you separate the odd cycle inequalities with shortest paths. For the clique inequalities the separation is NP-hard. If all entries of $x$ are $\frac1k$, the question is if $G$ has more than $k$ pairwise adjacent vertices, that is, if the complement of $G$ has an independent set of this size (@prop:ckl-independent-set).

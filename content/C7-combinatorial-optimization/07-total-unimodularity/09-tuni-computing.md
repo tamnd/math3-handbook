@@ -10,6 +10,7 @@ C4 solves integer programs by branch and bound (@alg:ncvx-branch-bound). If we a
 
 ::: algorithm alg:tuni-branch-and-cut (Branch and cut) {lean="none: checked by the Go tests"}
 Input: the program and the routine for $\mathcal{A}$. The *best solution* is empty at the start, with the value $-\infty$. The list contains one node: the relaxation with $0 \le x \le 1$.
+
 1. If the list is empty, return the best solution. Otherwise take a node off the list.
 2. Solve its linear program. If it has no solution, go to 1. Otherwise let $x$ be an optimal solution and $v$ its value.
 3. Ask the routine for an inequality in $\mathcal{A}$ that $x$ violates. If it finds one, add it to the node, and go to 2.
@@ -31,7 +32,7 @@ If the algorithm returns a solution, it is whole and satisfies $Ax \le b$. Let $
 @fig:tuni-tree shows two runs. Each step is a linear program and a search, and the dual simplex method goes on from the last tableau. The number of nodes can be exponential in $n$. If P is not NP, no polynomial rule for the cuts and the unknowns keeps the numbers of nodes and cuts polynomial for all programs (@prop:tuni-binary-np-complete).
 
 ::: figure fig:tuni-tree {fig=c7-tuni-tree width=0.98}
-Two runs for the knapsack. Left: without cuts there are seven nodes. Right: with three cover inequalities at the first node there are five. The number in a node is the value of its last linear program. The nodes with a thick border have the optimal value 78.
+Two runs for the knapsack. Left: without cuts there are seven nodes. Right: with three cover inequalities at the first node there are five. The number in a node is the value of its last linear program. Shaded nodes have a whole solution, and dashed nodes cannot beat the best solution so far. The nodes with a thick border have the optimal value 78.
 :::
 
 With lifted covers the first cut is $x_1 + x_2 + x_3 + x_5 \le 2$. Then the first linear program has the whole solution $\{2, 4, 5\}$, and there is only one node.

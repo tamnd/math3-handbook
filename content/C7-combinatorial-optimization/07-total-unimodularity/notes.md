@@ -14,6 +14,6 @@ C33 studies cutting planes as proofs: how long must a proof with rounded inequal
 
 ## Other books
 
-[@schrijver1986] treats total unimodularity in Chapters 19 to 21 and cutting planes in Chapters 23 and 24. [@kortevygen2018] has both in Chapter 5. The book of Wolsey covers branch and bound, cutting planes, strong inequalities and Lagrangian duality in Chapters 7 to 10, with many models from practice [@wolsey2020].
+[@schrijver1986] treats total unimodularity in Chapters 19 to 21, cutting planes in Chapter 23, and branch and bound and Lagrangian relaxation in Chapter 24. [@kortevygen2018] has both in Chapter 5. The book of Wolsey covers branch and bound, cutting planes, strong inequalities and Lagrangian duality in Chapters 7 to 10, with many models from practice [@wolsey2020].
 
 Mathlib has the definition `Matrix.IsTotallyUnimodular` and the operations of @lem:tuni-operations, for example `Matrix.IsTotallyUnimodular.transpose` and `Matrix.fromRows_one_isTotallyUnimodular_iff` [@mathlib2026]. It does not have the theorems of Hoffman and Kruskal or of Ghouila-Houri, as far as we found.
