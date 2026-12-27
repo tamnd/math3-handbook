@@ -5894,6 +5894,7 @@ Words that need a choice:
 | crack (in a solid), crack opening; thin screen | vết nứt, độ mở của vết nứt; màn chắn mỏng |
 | almost bounded; class (of an end of an arc); matrix function | gần như bị chặn; lớp (tại đầu mút); hàm ma trận |
 | oblique derivative problem; operator of Schwarz; Hardy projection | bài toán đạo hàm theo phương xiên; toán tử Schwarz; phép chiếu Hardy |
+| flux; gray atmosphere; half-line; winding number | thông lượng; khí quyển xám; nửa đường thẳng; số vòng quấn |
 
 Terms that the plan homes, by chapter:
 

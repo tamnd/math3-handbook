@@ -1,0 +1,9 @@
+title: "Phương trình Wiener-Hopf"
+budget: 49
+concepts: [wiener-hopf-operator, wiener-hopf-symbol, wiener-hopf-factorization, krein-theorem-half-line, wiener-hopf-technique, milne-problem, hopf-constant, finite-section-method]
+figures: [n24-whop-edge, n24-whop-symbols, n24-whop-planes, n24-whop-split, n24-whop-krein, n24-whop-mixed, n24-whop-flux, n24-whop-milne, n24-whop-cut]
+sources: [krein1962, wienerhopf1931, hopf1934, milne1921, gohbergfeldman1974, bottchersilbermann2006, muskhelishvili1977, paleywiener1934, noble1958, sommerfeld1896, merzon2021, spitzer1956, spitzer1957, feller1971, deon2019, chevallier2007, rutten2003, kisil2021, eomwienerhopf2026, eomwienerhopfequation2026, mathlib2026]
+source: content/N24-integral-equations/09-wiener-hopf/chapter.yaml
+source_hash: "f1c1e776"
+translator: agent
+reviewed_by: ""
