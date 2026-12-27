@@ -1,0 +1,4 @@
+# The labels of figs/N15/n15-wprp-discriminant.py in Vietnamese.
+'two zeros meet': 'hai không điểm gặp nhau'
+alt:
+  n15-wprp-discriminant: "Một đường cong giống chữ S soi gương nằm trên một trục z nằm ngang, với một trục w thẳng đứng. Trên các z nằm giữa -1 và 1, đường cong có ba điểm trên mỗi đường thẳng đứng. Hai đường thẳng đứng nét đứt tại z = 1 và z = -1 tiếp xúc với đường cong tại một chấm lớn, có w = 1 và w = -1 tương ứng, và ở đó hai không điểm gặp nhau. Một chấm nhỏ trên mỗi đường này đánh dấu không điểm thứ ba, có w = -2 và w = 2 tương ứng. Ở xa hơn, mỗi đường thẳng đứng gặp đường cong một lần."

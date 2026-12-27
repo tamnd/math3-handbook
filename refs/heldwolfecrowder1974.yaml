@@ -1,0 +1,12 @@
+key: heldwolfecrowder1974
+type: article
+authors: [Michael Held, Philip Wolfe, Harlan P. Crowder]
+title: "Validation of subgradient optimization"
+journal: "Mathematical Programming"
+volume: 6
+number: 1
+year: 1974
+pages: 62-88
+doi: 10.1007/BF01580223
+open: false
+note: "Rules for the steps of the subgradient method, with tests on several problems."

@@ -1,0 +1,12 @@
+key: karlinkleinoveisgharan2021
+type: inproceedings
+authors: [Anna R. Karlin, Nathan Klein, Shayan Oveis Gharan]
+title: "A (slightly) improved approximation algorithm for metric TSP"
+venue: "Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2021)"
+publisher: ACM
+year: 2021
+pages: "32-45"
+doi: 10.1145/3406325.3451009
+arxiv: "2007.01409"
+open: true
+note: "The first ratio below 3/2: a randomized algorithm with the ratio 3/2 - ε for some ε > 10^(-36). The version of the journal is Operations Research 72(6), 2024, 2543-2594."

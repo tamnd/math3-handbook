@@ -1,0 +1,5 @@
+title: The travelling salesman problem
+budget: 40
+concepts: [metric-travelling-salesman-problem, christofides-serdyukov-algorithm, subtour-relaxation, one-tree, held-karp-bound, asymmetric-travelling-salesman-problem]
+figures: [c7-trsp-opening, c7-trsp-double-tree, c7-trsp-christofides, c7-trsp-matching-half, c7-trsp-subtours, c7-trsp-milestone, c7-trsp-one-tree, c7-trsp-gap, c7-trsp-history]
+sources: [applegate2006, applegate2009, arora1998, boydsitters2014, christofides1976, cookhougardypetrich2026, dantzigfulkersonjohnson1954, friezegalbiatimaffioli1982, gurvitskleinleake2024, hajiaghayiyun2026, held1962, heldkarp1970, heldkarp1971, heldwolfecrowder1974, hoogeveen1991, karlinkleinoveisgharan2021, karlinkleinoveisgharan2022, karlinkleinoveisgharan2023, karpinskilampisschmied2015, mathlib2026, momkesvensson2016, rosenkrantzstearnslewis1977, schrijver2003, schrijver2005, serdyukov1978, shmoyswilliamson1990, song2026, svenssontarnawskivegh2020, traubvygen2022, traubvygen2024, traubvygenzenklusen2020, vanbevernslugina2020, villa2026, vygen2026, williamsonshmoys2011, wolsey1980, zenklusen2019]

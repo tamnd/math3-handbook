@@ -1,0 +1,12 @@
+key: applegate2009
+type: article
+authors: [David L. Applegate, Robert E. Bixby, Vašek Chvátal, William Cook, Daniel G. Espinoza, Marcos Goycoolea, Keld Helsgaun]
+title: "Certification of an optimal TSP tour through 85,900 cities"
+journal: "Operations Research Letters"
+volume: 37
+number: 1
+year: 2009
+pages: 11-15
+doi: 10.1016/j.orl.2008.09.006
+open: false
+note: "A certificate for the shortest tour of the instance pla85900, and a program that checks it."

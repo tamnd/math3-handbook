@@ -1,0 +1,12 @@
+key: hoogeveen1991
+type: article
+authors: [J. A. Hoogeveen]
+title: "Analysis of Christofides' heuristic: Some paths are more difficult than cycles"
+journal: "Operations Research Letters"
+volume: 10
+number: 5
+year: 1991
+pages: 291-295
+doi: 10.1016/0167-6377(91)90016-I
+open: false
+note: "The algorithm of Christofides for paths: the ratio 5/3 with two given ends, and 3/2 with one or none."

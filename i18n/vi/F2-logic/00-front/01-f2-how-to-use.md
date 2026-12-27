@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F2-logic/00-front/01-f2-how-to-use.md
-source_hash: "b8831176"
+source_hash: "8d669974"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,5 +75,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình cốt lõi, cho một học kỳ: Chương 1, 3, 5 và 7, cùng Mục 4.1 đến 4.5, 6.1 đến 6.6, 8.1, 8.2 và 8.4 đến 8.6.
 - Lộ trình tới F5 Tính toán được: Chương 1, 3, 5 và 11, cùng Mục 6.1 đến 6.5, 7.1, 7.7 và 10.1 đến 10.3.
 - Lộ trình tới F7 Lý thuyết kiểu: Chương 1 và 3, Mục 4.1, và Mục 6.1 đến 6.5 và 6.8.
-- Lộ trình lý thuyết mô hình, tới F8 Lý thuyết mô hình: Chương 1, Mục 2.3 đến 2.6, Chương 5, 7, 8 và 9, và Mục 10.4 và 10.5.
+- Lộ trình lý thuyết mô hình, tới F8 Lý thuyết mô hình: Chương 1, và Mục 2.1, 2.3 đến 2.6, 3.1 đến 3.6 và 4.1 đến 4.6. Tiếp theo là Chương 5, Mục 6.1 đến 6.6, Chương 7, 8 và 9, và Mục 10.2 đến 10.6.
 - Lộ trình tính toán: Chương 1, Mục 2.1, 2.2, 2.7 và 2.8, Mục 3.8, 5.6 và 6.7, Mục 9.4 và Mục 11.1, cùng các chương trình Go.
