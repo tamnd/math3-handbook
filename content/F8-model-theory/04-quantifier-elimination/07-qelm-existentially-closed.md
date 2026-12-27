@@ -22,7 +22,7 @@ Above: the order $[0, 1] \cup [2, 3]$ with the order of the real numbers. It has
 
 @fig:qelm-existential shows the first half. One step is not enough: the new point $c$ makes new gaps. We need a chain.
 
-The other running examples behave in the same way. The existentially closed sets are the infinite sets. For the theory of all vector spaces over $K$ they are the infinite spaces. For fields they are the algebraically closed fields (@exr:qelm-fields).
+The other running examples behave in the same way. The existentially closed sets are the infinite sets. For the theory of all vector spaces over $K$ they are the infinite spaces. An existentially closed field is algebraically closed (@exr:qelm-fields), and Chapter 5 proves the converse.
 
 ## The construction
 
@@ -46,7 +46,7 @@ Let $\mathfrak{M}' = \mathfrak{M}_\lambda$. Suppose that $\varphi_\alpha(a_\alph
 *Step 2.* Let $\mathfrak{N}_0 = \mathfrak{M}$, and let $\mathfrak{N}_{i + 1}$ be the structure $(\mathfrak{N}_i)'$ of Step 1 for $i \in \mathbb{N}$. Let $\mathfrak{N}$ be the union of this chain. It is a model of $T$, again since $T$ is inductive, and its size is at most $\aleph_0 \cdot \kappa = \kappa$. Let $\varphi(a)$ be a primitive formula with $a$ in $N$ that is true in a model $\mathfrak{K} \supseteq \mathfrak{N}$ of $T$. The tuple $a$ is finite, so it lies in some $N_i$. We have $\mathfrak{K} \supseteq \mathfrak{N}_{i + 1}$, and so $\mathfrak{N}_{i + 1} \models \varphi(a)$ by Step 1. Hence $\mathfrak{N} \models \varphi(a)$.
 :::
 
-The proof uses the axiom of choice, for the lists and for the models $\mathfrak{K}$. The result need not be unique. For example, the field $\mathbb{Q}$ lies in its algebraic closure and in $\mathbb{C}$, and both are existentially closed.
+The proof uses the axiom of choice, for the lists and for the models $\mathfrak{K}$. The result need not be unique. For example, $\mathbb{Z}$ with its order lies in $\mathbb{Q}$ and in $\mathbb{R}$, and both orders are existentially closed.
 
 ::: example ex:qelm-no-closed-model (A theory that is not inductive)
 Let $T$ be the theory of the discrete linear orders without endpoints: each point has a next one and a previous one. Let $\mathfrak{M}$ be a model, and let $b$ be the next point after $a$. In $M \times \{0, 1\}$ with the lexicographic order each point again has two neighbors. We identify $m \in M$ with $(m, 0)$. The larger model has the point $(a, 1)$ between $a$ and $b$, and so $\exists y \, (a < y \wedge y < b)$ becomes true. So no model of $T$ is existentially closed. The theorem does not apply, since $T$ is not inductive (@ex:cpct-discrete).
