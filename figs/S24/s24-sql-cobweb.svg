@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.69pt" height="169.51pt" viewBox="0 0 298.69 169.51">
 <!-- figure s24-sql-cobweb from figs/S24/s24-sql-cobweb.py, function cobweb; fig:sql-cobweb -->
-<metadata id="m3-figure">{"name": "s24-sql-cobweb", "source": "figs/S24/s24-sql-cobweb.py", "function": "cobweb", "labels": ["fig:sql-cobweb"], "sha256": "eb8e4c3198d5451a60be28b6fffe7c00bb40428508c6b2b801976cd6b191cea1", "alt": "Two panels, each with the line y = x and the graph of a function. Panel a: the graph of cos x for x from 0 to 1.1, with a path that starts at x = 1, goes down to the graph, across to the line, up to the graph, and so on, winding inwards in a square spiral to the crossing near 0.74. Panel b: the graph of (x + 2/x)/2 for x from 0.8 to 3.2, with a path from x = 3 that steps down like a staircase between the graph and the line to the crossing at about 1.41."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sql-cobweb", "source": "figs/S24/s24-sql-cobweb.py", "function": "cobweb", "labels": ["fig:sql-cobweb"], "sha256": "693b3fb13a55837bbac3911ed1df522eb08f3f55ff362ef53e6d4928280a72f4", "alt": "Two panels, each with the line y = x and the graph of a function. Panel a: the graph of cos x for x from 0 to 1.1, with a path that starts at x = 1 on the x-axis, goes up to the graph, across to the line, up to the graph, and so on, winding inwards in a square spiral to the crossing near 0.74. Panel b: the graph of (x + 2/x)/2 for x from 0.8 to 3.2, with a path from x = 3 that steps down like a staircase between the graph and the line to the crossing at about 1.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="164.52pt" viewBox="0 0 377.47 164.52">
 <!-- figure s17-dom-range from figs/S17/s17-dom-range.py, function rng; fig:dom-range -->
-<metadata id="m3-figure">{"name": "s17-dom-range", "source": "figs/S17/s17-dom-range.py", "function": "rng", "labels": ["fig:dom-range"], "sha256": "5c9c3652b105e8507858dc4cdc799d5ba5560c80e04202616db04737e9ee1f31", "alt": "Left: a piece of an upward parabola from (0, 5) down to (2, 1) and up to (5, 10); a thick segment on the y-axis from 1 to 10. Right: a wave that rises from near 0 on the left to a top at (1, 0.5) after a bottom at (-1, -0.5), between two dashed horizontal lines."}</metadata>
+<metadata id="m3-figure">{"name": "s17-dom-range", "source": "figs/S17/s17-dom-range.py", "function": "rng", "labels": ["fig:dom-range"], "sha256": "221b218a930d4d1bd0ef36174f098e3b04061d6719e9c1920a7ee72c1cc05f3e", "alt": "Left: a piece of an upward parabola from (0, 5) down to (2, 1) and up to (5, 10); a thick segment on the y-axis from 1 to 10. Right: a wave that falls from near 0 on the left to a bottom at (-1, -0.5), rises through the origin to a top at (1, 0.5) and then falls slowly, between two dashed horizontal lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

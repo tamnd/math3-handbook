@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.82pt" height="109.59pt" viewBox="0 0 175.82 109.59">
 <!-- figure s9-urt-taxi from figs/S9/s9-urt-taxi.py, function taxi; fig:urt-taxi -->
-<metadata id="m3-figure">{"name": "s9-urt-taxi", "source": "figs/S9/s9-urt-taxi.py", "function": "taxi", "labels": ["fig:urt-taxi"], "sha256": "fd1c3a02b1d84e3874c6069ee42b952761ff77851e479175c0dd05d050d9b022", "alt": "A table of a taxi ride: 3 km for 9 and 6 km for 15. An arrow times 2 goes over the distances, and a crossed arrow times 2 goes under the prices, because 15 is not 2 times 9."}</metadata>
+<metadata id="m3-figure">{"name": "s9-urt-taxi", "source": "figs/S9/s9-urt-taxi.py", "function": "taxi", "labels": ["fig:urt-taxi"], "sha256": "136e3f340c37b98d70382d217d319808e15b37cbd476a6485508c9937c2d6c13", "alt": "A table of a taxi ride: 3 km for 9 and 6 km for 15. An arrow times 2 goes over the distances, and an arrow with the words not times 2 goes under the prices, because 15 is not 2 times 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

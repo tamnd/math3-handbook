@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.55pt" height="161.79pt" viewBox="0 0 320.55 161.79">
 <!-- figure s18-xeq-domains from figs/S18/s18-xeq-domains.py, function domains; fig:xeq-domains -->
-<metadata id="m3-figure">{"name": "s18-xeq-domains", "source": "figs/S18/s18-xeq-domains.py", "function": "domains", "labels": ["fig:xeq-domains"], "sha256": "ab4494ad3cc14208dc85840faf13c176a18f473a05ebd38a83427ba59e894512", "alt": "Two curves that fall steeply towards the dashed lines x = 0 and x = 2. The left branch, drawn dashed, lives on x less than 0 and rises to the left. The right branch, drawn solid, lives on x greater than 2 and rises to the right. The line y = 3 meets the right branch at x = 4, a solution, and the left branch at x = -2, a hollow point marked false root."}</metadata>
+<metadata id="m3-figure">{"name": "s18-xeq-domains", "source": "figs/S18/s18-xeq-domains.py", "function": "domains", "labels": ["fig:xeq-domains"], "sha256": "b6b936b91f58a8c4ab6a810202b9c54017b35a6a5c85d800bbe3c34a008c6771", "alt": "Two curves that fall steeply towards the y-axis and the dotted line x = 2. The left branch, drawn dashed, lives on x less than 0 and rises to the left. The right branch, drawn solid, lives on x greater than 2 and rises to the right. The line y = 3 meets the right branch at x = 4, a solution, and the left branch at x = -2, a hollow point marked false root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -78,7 +78,7 @@ def opening(a, b):
     a.polygon(L, fill=tint("series1", 0.8))
     a.segment(P(1, 0), P(1, 1), dash="dashed")
     a.segment(P(0, 1), P(1, 1), dash="dashed")
-    a.label(P(1, 0), "1", pos="below")
+    a.label(P(0.5, 0), "1", pos="below")
     a.caption = "area $3$"
     s = np.sqrt(3)
     S = [P(0, 0), P(s, 0), P(s, s), P(0, s)]

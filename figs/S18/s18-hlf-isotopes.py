@@ -20,7 +20,7 @@ xs = sorted(X(s) for _, s, _ in ATOMS)
 assert xs == [X(s) for _, s, _ in ATOMS]
 
 
-@figure("s18-hlf-isotopes", size=(FULL, 1.9), aspect="auto", alt="A horizontal scale of time in seconds from 10 to the minus 4 to 10 to the 18, with a mark for each power of 10. Dots with names: polonium-214 near 10 to the minus 4, radon-222 and iodine-131 near 10 to the 5.5, cobalt-60 and caesium-137 near 10 to the 8 and 9, carbon-14 and plutonium-239 near 10 to the 11 and 12, uranium-235 and uranium-238 near 10 to the 16 and 17. Under the scale: 1 second, 1 day, 1 year, 1000 years and a million years.")
+@figure("s18-hlf-isotopes", size=(FULL, 1.9), aspect="auto", alt="A horizontal scale of time in seconds from 10 to the minus 4 to 10 to the 18, with a mark for each power of 10. Dots with names: polonium-214 near 10 to the minus 4, radon-222 and iodine-131 near 10 to the 5.5, cobalt-60 and caesium-137 near 10 to the 8 and 9, carbon-14 and plutonium-239 near 10 to the 11 and 12, uranium-235 and uranium-238 near 10 to the 16 and 17. Small labels above the scale mark 1 second, 1 day, 1 year, 1000 years and a million years.")
 def fig(c):
     c.number_line(-4, 18, step=1, labels=False, size="scriptsize")
     for k in range(-4, 19, 2):

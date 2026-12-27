@@ -14,7 +14,7 @@ assert f(0) == 1 and g(1) == 2 and g(f(4)) == 0 and f(g(2)) == 1
 assert f(g(0)) == 2 and f(g(4)) == 3 and g(f(2)) == 1 and f(f(0)) == 2 and g(g(1)) == 0
 
 
-@figure("s17-fcomp-read", size=(FULL, 2.4), panels=2, share=True, aspect="auto", alt="Left: the broken-line graph of f through (0, 1), (2, 3) and (4, 2), with a dashed path from x = 0 up to the point (0, 1). Right: the broken-line graph of g through (0, 4), (2, 0) and (4, 2), with a dashed path from x = 1 up to the point (1, 2) and across to the value 2 on the y-axis.")
+@figure("s17-fcomp-read", size=(FULL, 2.4), panels=2, share=True, aspect="auto", alt="Left: the broken-line graph of f through (0, 1), (2, 3) and (4, 2), with the point (0, 1) marked f(0) = 1. Right: the broken-line graph of g through (0, 4), (2, 0) and (4, 2), with a dashed path from x = 1 up to the point (1, 2) and across to the value 2 on the y-axis.")
 def read(a, b):
     for c, pts, name in ((a, FP, "f"), (b, GP, "g")):
         c.axes(-0.5, 4.6, -0.5, 4.6, xticks=[1, 2, 3, 4], yticks=[1, 2, 3, 4], grid=True)

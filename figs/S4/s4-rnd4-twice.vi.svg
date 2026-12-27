@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.79pt" height="110.49pt" viewBox="0 0 374.79 110.49">
 <!-- figure s4-rnd4-twice from figs/S4/s4-rnd4-twice.py, function twice; fig:s4-rnd4-twice -->
-<metadata id="m3-figure">{"name": "s4-rnd4-twice", "source": "figs/S4/s4-rnd4-twice.py", "function": "twice", "labels": ["fig:s4-rnd4-twice"], "sha256": "978736dc373d003515f80a2c4314310343c812ded9264038768a5cf9ac615574", "alt": "A number line from 4300 to 4400. The point 4349 is one left of the dashed middle 4350. It is 49 from 4300 and 51 from 4400. Above the line a dashed path goes from 4349 to 4350 and on to 4400, marked as the wrong way."}</metadata>
+<metadata id="m3-figure">{"name": "s4-rnd4-twice", "source": "figs/S4/s4-rnd4-twice.py", "function": "twice", "labels": ["fig:s4-rnd4-twice"], "sha256": "4b8285b95904c97ee39dfcd7a1c89db63f2e15eeda010a4b80764077ebc3b50c", "alt": "A number line from 4300 to 4400. The point 4349 is one left of the dashed middle 4350. It is 49 from 4300 and 51 from 4400. Above the line a dashed arrow goes from 4350 to 4400, with the words round twice: wrong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

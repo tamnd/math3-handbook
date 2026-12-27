@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-cnvs-fano.py in Vietnamese.
+alt:
+  p5-cnvs-fano: "Hình vẽ có sai số từ 0 đến 0.75 trên trục hoành và entropy từ 0 đến 2 bit trên trục tung. Đường cong phía trên tăng dốc từ 0 và trở nên bằng phẳng tại điểm 0.75 và 2. Đường cong phía dưới tăng chậm từ 0 đến cùng điểm đó. Tất cả 600 chấm nằm giữa hai đường cong."

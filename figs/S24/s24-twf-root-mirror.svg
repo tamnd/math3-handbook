@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.76pt" height="179.94pt" viewBox="0 0 178.76 179.94">
 <!-- figure s24-twf-root-mirror from figs/S24/s24-twf-root-mirror.py, function mirror; fig:twf-root-mirror -->
-<metadata id="m3-figure">{"name": "s24-twf-root-mirror", "source": "figs/S24/s24-twf-root-mirror.py", "function": "mirror", "labels": ["fig:twf-root-mirror"], "sha256": "4da511e5548902256224132a3a49d73ffce5132c96beccabe85ad1a347571caf", "alt": "The right half of the parabola y = x squared, drawn in grey, and the curve y = square root of x, drawn in colour, both starting at the origin and meeting again at (1, 1). The dashed line y = x lies between them. A short segment joins the point (1.5, 2.25) on the parabola to the point (2.25, 1.5) on the root curve; the dashed line cuts it in the middle at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-root-mirror", "source": "figs/S24/s24-twf-root-mirror.py", "function": "mirror", "labels": ["fig:twf-root-mirror"], "sha256": "90abfeae4abcf325e7f0efd2fa9ce2681ef9a32c208bcbfe94d9224fcae25d3e", "alt": "The right half of the parabola y = x squared, drawn in black, and the curve y = square root of x, drawn in colour, both starting at the origin and meeting again at (1, 1). The dashed line y = x lies between them. A short segment joins the point (1.5, 2.25) on the parabola to the point (2.25, 1.5) on the root curve; the dashed line cuts it in the middle at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

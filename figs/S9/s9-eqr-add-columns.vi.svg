@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.79pt" height="97.1pt" viewBox="0 0 295.79 97.1">
 <!-- figure s9-eqr-add-columns from figs/S9/s9-eqr-add-columns.py, function add_columns; fig:eqr-add-columns -->
-<metadata id="m3-figure">{"name": "s9-eqr-add-columns", "source": "figs/S9/s9-eqr-add-columns.py", "function": "add_columns", "labels": ["fig:eqr-add-columns"], "sha256": "a1f5063bc9d4b9b45b588e67254b501ea82524c359b4b5bf27a1a47b59a23a15", "alt": "A ratio table with the columns 4 and 6, 6 and 9, and their sum 10 and 15; a plus sign joins the first two columns to the third."}</metadata>
+<metadata id="m3-figure">{"name": "s9-eqr-add-columns", "source": "figs/S9/s9-eqr-add-columns.py", "function": "add_columns", "labels": ["fig:eqr-add-columns"], "sha256": "aace5c84bed02339e5aa05bb3ede564f5a666f5cd72c9bc45a3d84d8b7c36d77", "alt": "A ratio table with the columns 4 and 6, 6 and 9, and their sum 10 and 15; below the table it says that 4 plus 6 is 10 and 6 plus 9 is 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
