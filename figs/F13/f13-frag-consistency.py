@@ -4,11 +4,11 @@
 from mhb.figlib import FULL, figure, tint
 
 HI = 2.75
-ALT = ("Two frames side by side. Left frame, with the title derivations of the lower theory: a wide triangle with its point down has the "
-       "words any formulas, and its point is the sequent 0 is 1. An arrow with the words no free cuts leads to a taller and narrower triangle with the "
-       "words only sigma n and pi n, and the same end. Right frame, with the title the higher theory checks: four lines, "
-       "one below the other, joined by arrows that go down. They are: axioms, true. Rules, true. Induction rule, true. The end 0 is 1, true. A sign with "
-       "the words but it is false stands at the last line.")
+ALT = ("Two frames side by side. Left frame, with the title derivations in I sigma n: a wide triangle with its point down has the "
+       "words all kinds of formulas, and its point is the sequent 0 is 1. An arrow with the words remove free cuts leads to a taller and narrower triangle with the "
+       "words only sigma n and pi n, and the same end. Right frame, with the title I sigma n plus 1 reads them: four lines, "
+       "one below the other, joined by arrows that go down. They are: axioms, true. Rules and cuts, true. Induction rule, true. The end 0 is 1, true. Below stand "
+       "the words: but it is false, a contradiction.")
 
 
 @figure("f13-frag-consistency", size=(FULL, HI), alt=ALT)

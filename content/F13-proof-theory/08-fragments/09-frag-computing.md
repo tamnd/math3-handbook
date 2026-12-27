@@ -17,48 +17,24 @@ Input: a formula $A$ of arithmetic. Output: numbers $s$, $p$ and $c$ such that $
 4. A quantifier with a bound does not change $s$ and $p$. For $\exists x < t$ with $0 < p \le s$ take $c' = \max(c, p)$. For $\forall x < t$ with $0 < s \le p$ take $c' = \max(c, s)$. In all other cases $c$ stays.
 :::
 
-Each step is one of the facts of @sec:frag-principles, and step 4 is @lem:frag-bounded. The program follows the form of the formula.
+Each step is one of the facts of @sec:frag-principles, and step 4 is @lem:frag-bounded. The program follows the form of the formula, with one case for each sign. Here is step 4. A `Class` has the fields `S`, `P` and `C` for the three numbers.
 
 ```go file=examples/F13/fragments/classify.go region=classify
-// Classify finds a class by the form of the formula.
-func Classify(f *Formula) Class {
-    if f.Op == Atom {
-        return Class{}
+// bounded is step 4: a quantifier with a bound before a formula of class a.
+func bounded(op Op, a Class) Class {
+    if op == ExTo && 0 < a.P && a.P <= a.S { // a bounded E moves behind the A of a Pi formula
+        a.C = max(a.C, a.P)
     }
-    a := Classify(f.P[0])
-    switch f.Op {
-    case Not:
-        return Class{a.P, a.S, a.C}
-    case Imp: // not A, or B
-        return join(Class{a.P, a.S, a.C}, Classify(f.P[1]))
-    case And, Or:
-        return join(a, Classify(f.P[1]))
-    case Ex:
-        s := max(1, a.S)
-        return Class{s, s + 1, a.C}
-    case All:
-        p := max(1, a.P)
-        return Class{p + 1, p, a.C}
-    case ExTo: // free for Sigma, collection for Pi
-        if 0 < a.P && a.P <= a.S {
-            a.C = max(a.C, a.P)
-        }
-    case AllTo:
-        if 0 < a.S && a.S <= a.P {
-            a.C = max(a.C, a.S)
-        }
+    if op == AllTo && 0 < a.S && a.S <= a.P { // a bounded A moves behind the E of a Sigma formula
+        a.C = max(a.C, a.S)
     }
     return a
-}
-
-func join(a, b Class) Class {
-    return Class{max(a.S, b.S), max(a.P, b.P), max(a.C, b.C)}
 }
 ```
 
 For @eq:frag-ackermann-exists the program answers $\Pi_2$. For $\exists y \, P \wedge \forall z \, Q$ it answers $s = p = 2$: the formula is $\Sigma_2$ and also $\Pi_2$. The test compares the program with a table of 20 formulas that we classified by hand.
 
-The answer is an upper bound. The formula $\exists y \, \forall z \; y = y$ gets the class $\Sigma_2$, although it is true and so equivalent to $0 = 0$. No program finds the best class. $\mathsf{PA}$ decides each bounded sentence. So a sentence is equivalent in $\mathsf{PA}$ to a bounded one if and only if $\mathsf{PA}$ proves or refutes it. Suppose that a program could test this for the $\Pi_1$ sentences "program $e$ does not halt on $e$". If the answer is no, then $e$ does not halt, since $\mathsf{PA}$ would see a run that ends. If it is yes, search for the proof. This would decide the halting problem.
+The answer is an upper bound. The formula $\exists y \, \forall z \; y = y$ gets the class $\Sigma_2$, although it is true and so equivalent to $0 = 0$. The number $c$ is not always the least one either: $\forall x \, \forall u < t \, \exists y \, B$ is $\Pi_2$ without collection, and the program gives $c = 1$. No program finds the best class. $\mathsf{PA}$ decides each bounded sentence. So a sentence is equivalent in $\mathsf{PA}$ to a bounded one if and only if $\mathsf{PA}$ proves or refutes it. Suppose that a program could test this for the $\Pi_1$ sentences "program $e$ does not halt on $e$". If the answer is no, then $e$ does not halt, since $\mathsf{PA}$ would see a run that ends. If it is yes, search for the proof. This would decide the halting problem.
 
 ## Witnesses from a proof
 
@@ -120,7 +96,7 @@ func (p *Proof) find(e Env, in Values, steps *int) Values {
 
 In the case `Cut`, the program first looks at the side formulas of the first premise. Only if none of them has a witness does it give the number for the cut formula to the second premise. In the case `Ind` the loop computes $h(0, v), h(1, v), \dots$ and stops early if a side formula gets a witness. The values for $2^x$ are right for all $x \le 60$. For $x = 5$ the loop goes through the numbers of @ex:frag-witness-power.
 
-What does the program check, and what does it believe? The functions that build a derivation check the form of each rule: the instance in the premise, the two sides of a cut, the class of an induction formula. They check that the variable of $\forall$ and of an induction is not free in the other formulas, and that a term is not caught by a quantifier. For each of these conditions a test has a wrong derivation, and the program refuses it. But a leaf is only tested, for all values of its variables up to 7. That $\mathsf{PRA}$ proves it is for the user to show. A run stops with an error after a given number of steps, or if a number is above $2^{60}$.
+What does the program check, and what does it believe? The functions that build a derivation check the form of each rule: the instance in the premise, the two sides of a cut, the class of an induction formula. They check that the variable of $\forall$ and of an induction is not free in the other formulas, and that a term is not caught by a quantifier. Formulas are compared by their text, so a variable must have a name that cannot be read as a numeral or a term. For each of these conditions a test has a wrong derivation, and the program refuses it. But a leaf is only tested, for all values of its variables up to 7. That $\mathsf{PRA}$ proves it is for the user to show. A run stops with an error after a given number of steps, or if a sum, a product or a successor is above $2^{60}$.
 
 The running time tells how the proof was made. A loop runs $x$ times, and a loop in a loop comes from an induction above another one. By @prop:ptot-primitive-recursive each such program is below some $F_k$. No derivation in this format gives the function of Ackermann, and we know this without looking at the derivation.
 

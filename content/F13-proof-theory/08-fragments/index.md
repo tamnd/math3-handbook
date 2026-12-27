@@ -9,7 +9,7 @@ Sometimes the statement is a small calculation, such as $0 + 7 = 7$. You can che
 @fig:frag-opening shows four theorems with the statement that a proof by induction puts on the domino with the number $x$ or $y$. The quantifiers are marked, because they are what we count.
 
 ::: figure fig:frag-opening {fig=f13-frag-opening width=1.0}
-Four theorems and their induction formulas. The marked signs are the quantifiers. From the top to the bottom there are none, two with bounds, one without a bound, and "for all" before "there is".
+Four theorems and their induction formulas. The marked signs are the quantifiers. From the top to the bottom there are none, two with bounds, one without a bound, and "for all" before "there is". In the second row $y$ is not 0.
 :::
 
 The answer is a ladder of theories. On the step with the number $n$, induction is allowed for formulas with $n$ alternating quantifiers. The ladder has a precise shape. @sec:frag-principles sets up the steps and compares three principles: induction, the least number principle and collection. @sec:frag-isigma-one shows that the first step already contains all of primitive recursive arithmetic. @sec:frag-free-cut finds a normal form for proofs in which induction is a rule, and @sec:frag-parsons reads programs from it. So the first step proves exactly the primitive recursive functions total.

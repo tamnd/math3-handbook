@@ -51,8 +51,6 @@ func F(op Op, text string, p ...*Formula) *Formula {
 // collection for Sigma_C formulas.
 type Class struct{ S, P, C int }
 
-// region classify
-
 // Classify finds a class by the form of the formula.
 func Classify(f *Formula) Class {
 	if f.Op == Atom {
@@ -72,23 +70,28 @@ func Classify(f *Formula) Class {
 	case All:
 		p := max(1, a.P)
 		return Class{p + 1, p, a.C}
-	case ExTo: // free for Sigma, collection for Pi
-		if 0 < a.P && a.P <= a.S {
-			a.C = max(a.C, a.P)
-		}
-	case AllTo:
-		if 0 < a.S && a.S <= a.P {
-			a.C = max(a.C, a.S)
-		}
+	}
+	return bounded(f.Op, a)
+}
+
+// region classify
+
+// bounded is step 4: a quantifier with a bound before a formula of class a.
+func bounded(op Op, a Class) Class {
+	if op == ExTo && 0 < a.P && a.P <= a.S { // a bounded E moves behind the A of a Pi formula
+		a.C = max(a.C, a.P)
+	}
+	if op == AllTo && 0 < a.S && a.S <= a.P { // a bounded A moves behind the E of a Sigma formula
+		a.C = max(a.C, a.S)
 	}
 	return a
 }
 
+// endregion
+
 func join(a, b Class) Class {
 	return Class{max(a.S, b.S), max(a.P, b.P), max(a.C, b.C)}
 }
-
-// endregion
 
 // String names the best class that the program found.
 func (c Class) String() string {

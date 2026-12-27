@@ -45,7 +45,7 @@ For the calculus of $\mathsf{I}\Sigma_n$ let $\Phi_n$ be the set of all $\Sigma_
 
 ::: theorem thm:frag-free-cut (Free cuts can be removed) {lean="none: Mathlib has no sequent calculus for arithmetic"}
 
-1. Let $\Phi$ be as in @def:frag-free-cut, and let it contain the main formulas of all arithmetic axioms and of all induction rules. Suppose that $\Gamma$ has a derivation of height at most $d$ in which each cut formula has rank at most $\rho$ over $\Phi$. Then $\Gamma$ has a derivation of height at most $2_\rho(d)$ without free cuts. It is a primitive recursive function of the first one, and $\mathsf{PRA}$ proves that it is as claimed.
+1. Let $\Phi$ be as in @def:frag-free-cut, and let it contain the main formulas of all arithmetic axioms and of all induction rules. Suppose that $\Gamma$ has a derivation of height at most $d$ in which each cut formula has rank at most $\rho$ over $\Phi$. Then $\Gamma$ has a derivation of height at most $2_\rho(d)$ without free cuts. If membership in $\Phi$ is primitive recursive, as for $\Phi_n$, then the new derivation is a primitive recursive function of the first one, and $\mathsf{PRA}$ proves that it is as claimed.
 2. Let $n \ge 1$. If $\mathsf{I}\Sigma_n$ proves the sentence $\forall \vec{x} \, B(\vec{x})$ with $B$ in $\Sigma_n$, then it has a derivation in which each formula is in $\Sigma_n$ or $\Pi_n$, or is a part of this $\Pi_{n + 1}$ sentence. All cut formulas are in $\Sigma_n$ or $\Pi_n$.
 3. In this case the sequent $B(\vec{x})$, with free variables, has a derivation in which all formulas are in $\Sigma_n$ or $\Pi_n$.
 :::

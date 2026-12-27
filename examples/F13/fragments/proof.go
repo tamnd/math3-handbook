@@ -14,10 +14,22 @@ type Term struct {
 }
 
 // V is a variable, N a numeral, and Fn a term with a function sign.
-func V(x string) *Term { return &Term{Name: x} }
+func V(x string) *Term {
+	named(x)
+	return &Term{Name: x}
+}
+
+// named refuses names that print like a numeral, a term or nothing. The
+// program compares formulas by their text, so this must not happen.
+func named(x string) {
+	must(x != "" && 'a' <= x[0] && x[0] <= 'z' && !strings.ContainsAny(x, " (),+*"), "%q is not the name of a variable", x)
+}
 
 // N makes a numeral.
-func N(n int) *Term { return &Term{Num: n} }
+func N(n int) *Term {
+	must(n >= 0, "%d is not a numeral", n)
+	return &Term{Num: n}
+}
 
 // Fn makes a term with one of the signs S, +, *.
 func Fn(name string, args ...*Term) *Term {
@@ -213,12 +225,14 @@ func Fact(g ...Line) *Proof {
 // Exists goes from an instance of f, for the term t, to f itself.
 func Exists(p *Proof, f Line, t *Term) *Proof {
 	must(f.Q == 'E', "%s has no E in front", f)
+	named(f.X)
 	return &Proof{ExR, with(without(p.End, f.At(t)), f), []*Proof{p}, f, t, ""}
 }
 
 // Forall goes from f for the variable y to f itself.
 func Forall(p *Proof, f Line, y string) *Proof {
 	must(f.Q == 'A', "%s has no A in front", f)
+	named(f.X)
 	rest := without(p.End, f.At(V(y)))
 	fresh(y, with(rest, f)...)
 	return &Proof{AllR, with(rest, f), []*Proof{p}, f, nil, y}

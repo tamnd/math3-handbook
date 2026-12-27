@@ -62,7 +62,7 @@ For $n = 0$ the words $\Sigma$ and $\Pi$ mean the same, and steps 1 and 2 suffic
 1. *Induction gives the least number: $\mathsf{I}\Pi_n$ proves $\mathsf{L}\Sigma_n$.* Let $A$ be in $\Sigma_n$, let $A(a)$ hold, and suppose that no least $x$ with $A(x)$ exists. Let $D(x)$ be $\forall y \, (y < x \rightarrow \neg A(y))$. This is $\Pi_n$ for $n \ge 1$, and bounded for $n = 0$. $D(0)$ holds. If $D(x)$ holds, then $A(x)$ fails, since otherwise $x$ would be the least one. So $D(S(x))$ holds. By induction $D(S(a))$ holds, against $A(a)$.
 2. *The least number gives induction: $\mathsf{L}\Sigma_n$ proves $\mathsf{I}\Pi_n$, and $\mathsf{L}\Pi_n$ proves $\mathsf{I}\Sigma_n$.* Suppose $B(0)$ and $B(x) \rightarrow B(S(x))$ for all $x$, but not $B(a)$. Take the least $b$ with $\neg B(b)$. It is not 0, so $b = S(c)$. Since $c < b$ we have $B(c)$, and so $B(b)$. This is a contradiction. If $B$ is in $\Pi_n$, then $\neg B$ is $\Sigma_n$, and vice versa.
 3. *$\mathsf{I}\Sigma_n$ and $\mathsf{I}\Pi_n$ prove each other.* This is @ex:frag-turn in general. Suppose $B(0)$ and $B(x) \rightarrow B(S(x))$ for all $x$, but not $B(a)$. If $B$ is in $\Pi_n$, use $\Sigma_n$ induction for $\exists z \, ( z + x = a \wedge \neg B(z) )$. If $B$ is in $\Sigma_n$, use $\Pi_n$ induction for $\forall z \, ( z + x = a \rightarrow \neg B(z) )$. In both cases the formula says that $B$ fails at $a - x$. It holds for $x = 0$. If $B$ fails at $S(z)$, then it fails at $z$, so the step holds. For $x = a$ we get $\neg B(0)$, a contradiction.
-4. *$\mathsf{I}\Sigma_n$ proves $\mathsf{L}\Pi_n$, for $n \ge 1$.* Let $A$ be in $\Pi_n$. We would like to repeat step 1. The formula $D(x) = \forall y < x \; \neg A(y)$ is now a bounded quantifier in front of a $\Sigma_n$ formula. If it is $\Sigma_n$ in $\mathsf{I}\Sigma_n$, then step 1 works with $\Sigma_n$ induction. This is what @lem:frag-bounded says, for a theory that $\mathsf{I}\Sigma_n$ contains by part 1 of @thm:frag-collection. The proofs of both do not use step 4.
+4. *$\mathsf{I}\Sigma_n$ proves $\mathsf{L}\Pi_n$, for $n \ge 1$.* Let $A$ be in $\Pi_n$. We would like to repeat step 1. The formula $D(x) = \forall y < x \; \neg A(y)$ is now a bounded quantifier in front of a $\Sigma_n$ formula. If it is $\Sigma_n$ in $\mathsf{I}\Sigma_n$, then step 1 works with $\Sigma_n$ induction. This is what @lem:frag-bounded says (write $y < x$ as $y \le x$ with $y \ne x$ in the matrix), for a theory that $\mathsf{I}\Sigma_n$ contains by part 1 of @thm:frag-collection. The proofs of both do not use step 4.
 :::
 
 ## One bound for finitely many numbers
@@ -133,11 +133,11 @@ For $n = 0$ we could also ask for collection for bounded formulas only. This is 
 The ladder of fragments. Each arrow leads from a theory to a weaker one. The four theories in one box are the same, and so are the two in each box between them. No arrow can be turned.
 :::
 
-::: theorem thm:frag-strict (The ladder is strict; Paris and Kirby, Lessan) {lean="none: stated without proof"}
+::: theorem thm:frag-strict (The ladder is strict; Parsons, Lessan, Paris and Kirby) {lean="none: stated without proof"}
 For each $n \ge 0$, $\mathsf{I}\Sigma_n$ does not prove all axioms of $\mathsf{B}\Sigma_{n + 1}$, and $\mathsf{B}\Sigma_{n + 1}$ does not prove all axioms of $\mathsf{I}\Sigma_{n + 1}$.
 :::
 
-We do not prove this theorem [@pariskirby1978]. The proofs build models of arithmetic. The second half also follows from results of this chapter, and we show this in @sec:frag-outlook. The steps from $\mathsf{I}\Sigma_n$ to $\mathsf{I}\Sigma_{n + 1}$ are strict too, and for $n \ge 1$ we give a full proof in @sec:frag-consistency.
+We do not prove this theorem. The first half is due to H. Lessan and, independently, to J. Paris and L. Kirby, with models of arithmetic [@pariskirby1978]. The second half is already in the paper of C. Parsons [@parsons1970]. It also follows from results of this chapter, and we show this in @sec:frag-outlook. The steps from $\mathsf{I}\Sigma_n$ to $\mathsf{I}\Sigma_{n + 1}$ are strict too, and for $n \ge 1$ we give a full proof in @sec:frag-consistency.
 
 ::: check chk:frag-principles
 

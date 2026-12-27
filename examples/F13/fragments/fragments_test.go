@@ -260,6 +260,19 @@ func TestRefusals(t *testing.T) {
 		}},
 		"induction for a formula with A": {"not Sigma_1", func() { Induct(step(), some(y).Not(), "y", x) }},
 		"unknown sign":                   {"no sign", func() { Fn("exp", x) }},
+		"forall for the empty name": {"not the name", func() { // for all u: u < 1
+			Forall(Fact(less(N(0), N(1))), exists("u", less(V("u"), N(1)).Not()).Not(), "")
+		}},
+		"forall for a term as a name": {"not the name", func() { // for all u: y < u
+			Forall(Fact(less(y, Fn("S", y))), exists("u", less(y, V("u")).Not()).Not(), "S(y)")
+		}},
+		"variable that prints as a numeral": {"not the name", func() {
+			Exists(Fact(atom("P", N(0), N(1))), exists("w", atom("P", V("0"), w)), N(1))
+		}},
+		"quantifier without a name": {"not the name", func() {
+			Exists(Fact(atom("P", N(0), N(1))), Line{Q: 'E', Pred: "P", Args: []*Term{N(0), N(1)}}, N(1))
+		}},
+		"numeral below 0": {"not a numeral", func() { N(-1) }},
 	} {
 		func() {
 			defer func() {

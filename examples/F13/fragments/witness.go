@@ -12,7 +12,7 @@ type Env map[string]int
 // Values has a number for each formula with a quantifier, by its text.
 type Values map[string]int
 
-// top is the largest number that a run may reach.
+// top is the largest value of a sum, a product or a successor in a run.
 const top = 1 << 60
 
 func (t *Term) val(e Env) int {
@@ -70,7 +70,7 @@ func (f Line) TrueAt(e Env, n int) bool { return f.At(N(n)).True(e) }
 
 // Witness finds numbers for the formulas with E in the end of p. The input
 // has a number for each formula with A. It stops with an error after the
-// given number of steps, or at a number above 2^60.
+// given number of steps, or at a sum, a product or a successor above 2^60.
 func (p *Proof) Witness(e Env, in Values, steps int) (out Values, err error) {
 	defer func() {
 		if r := recover(); r != nil {

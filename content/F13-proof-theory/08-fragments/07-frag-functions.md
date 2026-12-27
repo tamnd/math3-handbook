@@ -122,12 +122,12 @@ $$ \forall \zeta \; \bigl( \zeta \prec \eta + \omega^k \cdot j \rightarrow A(\ze
 :::
 
 ::: example ex:frag-omega-two ($F_{\omega^2}$ in $\mathsf{I}\Sigma_2$)
-Take $W$ from the proof above. For $n = 2$ there is no jump. The formula $W$ itself is $\Pi_2$, and $\mathsf{I}\Sigma_2$ has induction for $\Pi_2$ formulas. Let $W$ hold for all codes below $\eta$. Then $W(\eta)$, $W(\eta + 1)$ and so on. By one induction $W$ holds below $\eta + \omega$. By a second induction it holds below $\eta + \omega \cdot j$ for all $j$, so below $\eta + \omega^2$. By a third one it holds below $\eta + \omega^3$. For $\eta = 0$ this contains $W(\omega^2)$. So $F_{\omega^2}$ is total, and three nested inductions of the same class are enough.
+Take $W$ from the proof above. For $n = 2$ there is no jump. The formula $W$ itself is $\Pi_2$, and $\mathsf{I}\Sigma_2$ has induction for $\Pi_2$ formulas. Let $W$ hold for all codes below $\eta$. Then $W(\eta)$, $W(\eta + 1)$ and so on. By one induction $W$ holds below $\eta + \omega$. By a second induction it holds below $\eta + \omega \cdot j$ for all $j$, so below $\eta + \omega^2$. For $\eta = 0$ it holds below $\omega^2$, and so $W(\omega^2)$ holds, since $W$ is progressive. So $F_{\omega^2}$ is total, and two nested inductions of the same class are enough.
 
 For $\omega^\omega$ we would need the statement "for all $k$, $W$ can jump over $\omega^k$" and an induction on $k$. This statement is $W'(k)$ for all $k$, and $W'$ is $\Pi_3$. This is where $\mathsf{I}\Sigma_2$ stops and $\mathsf{I}\Sigma_3$ goes on. By the theorem this is not a weakness of the proof.
 :::
 
-So a quantifier in the induction and a power of $\omega$ in the growth are the same thing. The upper bound pays one exponential for each quantifier in a cut formula. The lower bound wins one for each quantifier that the class has and the formula $W$ does not need. The two sides meet at $e_{n - 1}$.
+The upper bound pays one exponential for each quantifier in a cut formula. The lower bound wins one for each quantifier that the class has and the formula $W$ does not need. The two sides meet at $e_{n - 1}$.
 
 ::: check chk:frag-functions
 
