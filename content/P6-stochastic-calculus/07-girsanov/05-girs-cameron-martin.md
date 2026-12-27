@@ -18,15 +18,15 @@ $$ \frac{d\mathbb{W}_h}{d\mathbb{W}}(x) = \exp\Big( I_h(x) - \frac12 \int_0^1 h'
 :::
 
 ::: proof
-Let $L = \int h' \, dB$ on $[0, 1]$. Its bracket $\langle L \rangle_1 = \lVert h \rVert_H^2$ is a constant, so Novikov's condition holds, and $\mathbb{Q} = \mathcal{E}(L)_1 \cdot \mathbb{P}$ is a probability with $\mathcal{E}(L)_1 = \exp(I_h(B) - \frac12 \lVert h \rVert_H^2)$. By @cor:girs-brownian with $\theta = h'$, the process $W_t = B_t - \int_0^t h'(s) \, ds = B_t - h(t)$ is a Brownian motion on $[0, 1]$ under $\mathbb{Q}$, by absolute continuity. So $B = W + h$ has the law $\mathbb{W}_h$ under $\mathbb{Q}$, and for each Borel set $A \subseteq C[0, 1]$,
+Let $L = \int h' \, dB$ on $[0, 1]$. Its bracket $\langle L \rangle_1 = \lVert h \rVert_H^2$ is a constant, so Novikov's condition (@thm:girs-novikov) holds, and $\mathbb{Q} = \mathcal{E}(L)_1 \cdot \mathbb{P}$ is a probability with $\mathcal{E}(L)_1 = \exp(I_h(B) - \frac12 \lVert h \rVert_H^2)$. By @cor:girs-brownian with $\theta = h'$, the process $W_t = B_t - \int_0^t h'(s) \, ds = B_t - h(t)$ is a Brownian motion on $[0, 1]$ under $\mathbb{Q}$, by absolute continuity. So $B = W + h$ has the law $\mathbb{W}_h$ under $\mathbb{Q}$, and for each Borel set $A \subseteq C[0, 1]$,
 $$ \mathbb{W}_h(A) = \mathbb{Q}(B \in A) = \mathbb{E}\big[ \mathbf{1}_A(B) \, \mathcal{E}(L)_1 \big] = \int_A \exp\Big( I_h(x) - \frac12 \lVert h \rVert_H^2 \Big) \, \mathbb{W}(dx) . $$
 The density is positive, so the two laws are equivalent.
 :::
 
-This is the **Cameron-Martin theorem**. For $h(t) = \theta t$ the density is $e^{\theta x(1) - \theta^2/2}$, the weight of Section 7.1. For $h \notin H$ the laws $\mathbb{W}_h$ and $\mathbb{W}$ are singular; this part of the theorem of Cameron and Martin is stated here without proof. @fig:girs-cameron-martin shows a path, a shift $h \in H$ and the shifted path.
+This is the **Cameron-Martin theorem**. For $h(t) = \theta t$ the density is $e^{\theta x(1) - \theta^2/2}$, the weight of Section 7.1. For $h \notin H$ the laws $\mathbb{W}_h$ and $\mathbb{W}$ are singular; this part of the theorem of Cameron and Martin is stated here without proof [@morters2010, Theorem 1.38]. @fig:girs-cameron-martin shows a path, a shift $h \in H$ and the shifted path.
 
 ::: figure fig:girs-cameron-martin {fig=p6-girs-cameron-martin width=0.95}
-(a) A Brownian path $B$ on $[0, 1]$ (grey), the function $h(t) = \sin(\pi t)$ of $H$ (dashed) and the shifted path $B + h$ (solid). (b) The density @eq:girs-cameron-martin of the shift, $\exp(\pi \int_0^1 \cos(\pi s) \, dB_s - \pi^2/4)$, as a function of the normal variable $\int_0^1 \cos(\pi s) \, dB_s$, with $\lVert h \rVert_H^2 = \pi^2/2$.
+(a) A Brownian path $B$ on $[0, 1]$ (grey), the function $h(t) = \sin(\pi t)$ of $H$ (dashed) and the shifted path $B + h$ (solid). (b) The density @eq:girs-cameron-martin of the shift, $\exp(\pi \int_0^1 \cos(\pi s) \, dB_s - \pi^2/4)$, as a function of the normal variable $g = \int_0^1 \cos(\pi s) \, dB_s$, with $\lVert h \rVert_H^2 = \pi^2/2$.
 :::
 
 The theorem turns some Gaussian functionals into a computation with a linear equation. A drift that depends on the path, $\theta = -B$, gives the Ornstein-Uhlenbeck process.
@@ -45,7 +45,7 @@ Taking means, with $\mathbb{E} \, e^{Y^2/2} = (1 - v)^{-1/2}$ for $Y \sim N(0, v
 $$ \mathbb{E} \exp\Big( -\frac12 \int_0^1 B_s^2 \, ds \Big) = \mathbb{E}_{\mathbb{Q}} \, e^{(B_1^2 - 1)/2} = e^{-1/2} \Big( \frac{1 + e^{-2}}{2} \Big)^{-1/2} = \Big( \frac{e + e^{-1}}{2} \Big)^{-1/2} = (\cosh 1)^{-1/2} . $$
 :::
 
-@fig:girs-ou-weight compares the law of $B_1$ under the two measures. The same proof with $\theta = -\sqrt{2 \lambda} \, B$ gives $\mathbb{E} \exp(-\lambda \int_0^1 B_s^2 \, ds) = (\cosh \sqrt{2 \lambda})^{-1/2}$ for $\lambda > 0$ (@exr:girs-quadratic-lambda). At $\lambda = -\frac12$ the formula continues to $(\cos 1)^{-1/2} = 1.3604$, the exact value of the mean that Novikov's condition needs; the proof above only bounded it by $2$.
+@fig:girs-ou-weight compares the law of $B_1$ under the two measures. The same computation with $\theta = -\sqrt{2 \lambda} \, B$ gives $\mathbb{E} \exp(-\lambda \int_0^1 B_s^2 \, ds) = (\cosh \sqrt{2 \lambda})^{-1/2}$ for $\lambda > 0$ (@exr:girs-quadratic-lambda). The Jensen bound of the proof gives Novikov's condition only for $\lambda \le \frac12$; for $\lambda > \frac12$ Beneš's criterion (@exr:girs-benes) shows that $\mathcal{E}(-\sqrt{2 \lambda} \int B \, dB)$ is a martingale on $[0, 1]$. At $\lambda = -\frac12$ the formula continues to $(\cos 1)^{-1/2} = 1.3604$, which is the exact value of the mean that Novikov's condition needs (stated here without proof; it is computed in [@cameronmartin1945]). The proof above only bounded it by $2$.
 
 ::: figure fig:girs-ou-weight {fig=p6-girs-ou-weight width=0.95}
 (a) The density of $B_1$ under $\mathbb{P}$, the standard normal (dashed), and under $\mathbb{Q}$, the normal law with variance $0.4323$ of the Ornstein-Uhlenbeck process (solid). (b) The factor $e^{(y^2 - 1)/2}$ of the proof as a function of $y = B_1$, which is below $1$ for $\lvert y \rvert < 1$ and grows fast outside.

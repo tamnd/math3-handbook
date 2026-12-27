@@ -18451,3 +18451,6 @@ symbols:
   - latex: '\mathbb{W}_h'
     meaning: 'the law of B + h on C[0, 1] for a function h of the Cameron-Martin space'
     volume: P6
+  - latex: 'I_h'
+    meaning: 'the Wiener integral \int_0^1 h'' \, dB of h in the Cameron-Martin space, as a function of the path'
+    volume: P6

@@ -10,7 +10,7 @@ $$ \mathbb{P}(T_a \le s) = \mathbb{E}\big[ \mathbf{1}\{S_a \le s\} \, e^{\mu a -
 :::
 
 ::: proof
-Fix $t \ge s$ and let $\mathbb{Q} = \mathcal{E}(\mu B)_t \cdot \mathbb{P}$, with $\mathcal{E}(\mu B)_t = e^{\mu B_t - \mu^2 t/2}$. By @cor:girs-brownian, $B_r - \mu r$ is a Brownian motion on $[0, t]$ under $\mathbb{Q}$, so the law of $(B_r)_{r \le t}$ under $\mathbb{Q}$ is the law of $(B_r + \mu r)_{r \le t}$ under $\mathbb{P}$. The event $\{T_a \le s\}$ depends only on the path on $[0, s]$, so
+Fix $t \ge s$ and let $\mathbb{Q} = \mathcal{E}(\mu B)_t \cdot \mathbb{P}$, with $\mathcal{E}(\mu B)_t = e^{\mu B_t - \mu^2 t/2}$, a probability by @prop:itof-exp-bm. By @cor:girs-brownian, $B_r - \mu r$ is a Brownian motion on $[0, t]$ under $\mathbb{Q}$, so the law of $(B_r)_{r \le t}$ under $\mathbb{Q}$ is the law of $(B_r + \mu r)_{r \le t}$ under $\mathbb{P}$. The event $\{T_a \le s\}$ depends only on the path on $[0, s]$, so
 $$ \mathbb{P}(T_a \le s) = \mathbb{Q}(S_a \le s) = \mathbb{E}\big[ \mathbf{1}\{S_a \le s\} \, \mathcal{E}(\mu B)_t \big] . $$
 The event $\{S_a \le s\}$ lies in $\mathcal{F}_{S_a \wedge t}$, and optional stopping (@thm:ctm-optional-stopping) at the bounded time $S_a \wedge t$ gives $\mathbb{E}[\mathcal{E}(\mu B)_t \mid \mathcal{F}_{S_a \wedge t}] = \mathcal{E}(\mu B)_{S_a \wedge t}$. On $\{S_a \le s\}$ this is $e^{\mu a - \mu^2 S_a/2}$, since $B_{S_a} = a$. This is the first equality. For the second, integrate against the density of $S_a$ and combine the exponents:
 $$ \mu a - \frac{\mu^2 t}{2} - \frac{a^2}{2t} = -\frac{a^2 - 2 \mu a t + \mu^2 t^2}{2t} = -\frac{(a - \mu t)^2}{2t} . $$

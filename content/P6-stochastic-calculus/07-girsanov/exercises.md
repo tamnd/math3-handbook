@@ -31,7 +31,7 @@ Let $\mu > 0$ and $a > 0$. Show with the first form of @eq:girs-inverse-gaussian
 :::
 
 ::: exercise exr:girs-quadratic-lambda {level=2}
-Let $\lambda > 0$. Repeat the proof of @prop:girs-quadratic-functional with $\theta = -\sqrt{2 \lambda} \, B$ to show that $\mathbb{E} \exp(-\lambda \int_0^1 B_s^2 \, ds) = (\cosh \sqrt{2 \lambda})^{-1/2}$. Evaluate it for $\lambda = 1$.
+Let $\lambda > 0$. Repeat the proof of @prop:girs-quadratic-functional with $\theta = -\sqrt{2 \lambda} \, B$, using @exr:girs-benes to see that $\mathcal{E}(-\sqrt{2 \lambda} \int B \, dB)$ is a martingale on $[0, 1]$ when $\lambda > \frac12$, to show that $\mathbb{E} \exp(-\lambda \int_0^1 B_s^2 \, ds) = (\cosh \sqrt{2 \lambda})^{-1/2}$. Evaluate it for $\lambda = 1$.
 :::
 
 ::: exercise exr:girs-kazamaki {level=2}

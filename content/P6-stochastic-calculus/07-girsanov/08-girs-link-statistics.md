@@ -18,13 +18,15 @@ the maximum likelihood estimator of @def:mle-mle. Under $\mathbb{P}_\theta$ it e
 (a) One path of $X_t = 0.5 t + B_t$ on $[0, 10]$. (b) Its log-likelihood $\theta X_{10} - 5 \theta^2$ as a function of $\theta$, with the maximum at $\hat\theta = X_{10}/10$ (dot) and the true drift $0.5$ (dashed line).
 :::
 
-The function `DriftEstimates` of `examples/P6/girsanov` draws $10000$ values of $\hat\theta$ for $\theta = 0.5$ and three lengths of observation.
+The function `DriftEstimates` of `examples/P6/girsanov` draws $10000$ values of $\hat\theta$ for $\theta = 0.5$ and three lengths of observation, with the seed $76$.
 
 | $T$ | mean of $\hat\theta$ | variance of $\hat\theta$ | $1/T$ |
 |---|---|---|---|
 | $1$ | $0.5086$ | $1.0109$ | $1$ |
 | $10$ | $0.5027$ | $0.1011$ | $0.1$ |
 | $100$ | $0.5009$ | $0.0101$ | $0.01$ |
+
+The three rows rescale the same $10000$ standard normal draws by $1/\sqrt T$, so they show how the error scales with $T$, and they are not three independent checks.
 
 Only the length $T$ helps. Watching the same interval more finely adds nothing, since $X_T$ is all the likelihood uses. The variance of the noise behaves in the opposite way. If $X = \theta t + \sigma B$, the laws for two values of $\sigma$ are singular, as for $B$ and $2B$ in Section 7.3. The sums of squared increments along a fine grid give $\sigma^2 T$ without error. So on a finite interval the diffusion coefficient is known exactly from one path, while the drift is known only up to an error of order $T^{-1/2}$.
 
