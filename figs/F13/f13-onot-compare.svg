@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f13-onot-compare from figs/F13/f13-onot-compare.py, function compare; fig:onot-compare -->
-<metadata id="m3-figure">{"name": "f13-onot-compare", "source": "figs/F13/f13-onot-compare.py", "function": "compare", "labels": ["fig:onot-compare"], "sha256": "658e7133b14c171531c8a6ac9a8af818fdb2950f6efd569137e99986504954e0", "alt": "Two trees with the root at the bottom. Left: the tree of omega to the omega squared + 1, plus omega cubed. Its second branch is a vertex with three leaves, and the third leaf has a ring and the words: no partner. Right: the tree of omega to the omega squared + 1, plus five times omega squared. Its first branch is the same as on the left, and each of the five other branches is a vertex with two leaves. A sign between the codes says that the left one is larger."}</metadata>
+<metadata id="m3-figure">{"name": "f13-onot-compare", "source": "figs/F13/f13-onot-compare.py", "function": "compare", "labels": ["fig:onot-compare"], "sha256": "13d30f96fa860d79b39b5a9049c0bd839ba88bd7dfd02cdbf2a1d0486975b0dc", "alt": "Two trees with the root at the bottom. Left: the tree of omega to the power (omega squared + 1), plus omega cubed. Its second branch is a vertex with three leaves, and the third leaf has a ring and the words: no partner. Right: the tree of omega to the power (omega squared + 1), plus (omega squared) times 5. Its first branch is the same as on the left, and each of the five other branches is a vertex with two leaves. A sign between the codes says that the left one is larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

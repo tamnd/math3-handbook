@@ -60,4 +60,4 @@ def self_reduction(c):
                       width=0.4)
         else:
             c.point((i, 0), r=1.8)
-        c.text((i, -1.3), e, pos="center", size="tiny", color="accent" if z == 19 else "ink")
+        c.label((i, -1.3), r"\mathrm{" + e + "}", pos="center", size="tiny", color="accent" if z == 19 else "ink")

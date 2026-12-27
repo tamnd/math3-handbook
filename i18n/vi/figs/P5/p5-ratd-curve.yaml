@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-ratd-curve.py in Vietnamese.
+alt:
+  p5-ratd-curve: "Ba đường cong đi xuống theo D từ 0 đến 0.5. Đường cong của đồng xu có xác suất 0.5 bắt đầu ở độ cao 1 và kết thúc tại D = 0.5. Đường cong cho 0.2 bắt đầu ở 0.722 và kết thúc tại D = 0.2. Đường cong cho 0.1 bắt đầu ở 0.469 và kết thúc tại D = 0.1. Cả ba đường đều dốc lúc đầu rồi thoải dần."

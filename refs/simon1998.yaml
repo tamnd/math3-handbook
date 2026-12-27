@@ -1,0 +1,13 @@
+key: simon1998
+type: article
+authors: [Barry Simon]
+title: The classical moment problem as a self-adjoint finite difference operator
+journal: Advances in Mathematics
+volume: 137
+number: 1
+year: 1998
+pages: 82-203
+doi: 10.1006/aima.1998.1728
+arxiv: math-ph/9906008
+open: true
+note: Treats the moment problems of Hamburger and Stieltjes with the self-adjoint extensions of the Jacobi matrix. Example 1.2 has the weights of Stieltjes with equal moments, and Corollary 4.5 is the criterion of Carleman.

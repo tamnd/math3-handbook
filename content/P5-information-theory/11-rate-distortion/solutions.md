@@ -92,7 +92,7 @@ So the excess tends to $\log e = 1.443$ bits for a whole block. For $r = 3$ it i
 
 ::: solution exr:ratd-erasure-sign
 1. If $\hat X = x$, the letter is known. So $H(X \mid \hat X) = \mathbb{P}(\hat X = {?}) \, H(X \mid \hat X = {?}) \le D \log m$, and $I(X; \hat X) \ge (1 - D) \log m$. For equality hide each letter with the chance $D$, whatever it is. Given "?", the letter is still uniform.
-2. Given "?", the entropy is at most 1. So $I \ge h(0.2) - 0.4 = 0.3219$. For equality the letter must be fair given "?". Hide each one, and hide each zero with the chance $\frac14$. Then "?" has the chance $0.2 + 0.2 = 0.4$, and both letters have equal parts in it. The other price is $0.6 \cdot 0.7219 = 0.4332$. It is cheaper to choose which tosses to hide.
+2. Given "?", the entropy is at most 1. So $I \ge h(0.2) - 0.4 = 0.3219$. For equality the letter must be fair given "?". Always hide a one, and hide a zero with the chance $\frac14$. Then "?" has the chance $0.2 + 0.2 = 0.4$, and both letters have equal parts in it. The other price is $0.6 \cdot 0.7219 = 0.4332$. It is cheaper to choose which tosses to hide.
 :::
 
 ::: solution exr:ratd-shift

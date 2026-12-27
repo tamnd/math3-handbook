@@ -388,7 +388,7 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 469
+    budget: 474
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing
@@ -634,7 +634,7 @@ volumes:
     budget: 400
     prerequisites: [A8]
     msc: ["20D", "20E", "20B"]
-    status: planned
+    status: writing
   - code: A16
     title: Cohen-Macaulay Rings
     slug: cohen-macaulay-rings
@@ -938,10 +938,10 @@ volumes:
     slug: several-complex-variables
     shelf: N
     level: graduate
-    budget: 400
-    prerequisites: [N5, N7, G4]
-    msc: ["32A", "32D", "32E", "32T", "32W"]
-    status: planned
+    budget: 522
+    prerequisites: [N5, N7, G4, A7, A10]
+    msc: ["32A", "32B", "32C", "32D", "32E", "32T", "32U", "32W"]
+    status: writing
   - code: N16
     title: Ergodic Theory
     slug: ergodic-theory
@@ -1010,7 +1010,7 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 629
+    budget: 655
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
     status: writing
@@ -1019,7 +1019,7 @@ volumes:
     slug: integral-equations
     shelf: N
     level: graduate
-    budget: 498
+    budget: 509
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
     status: writing
@@ -2009,7 +2009,7 @@ volumes:
     slug: computational-complexity
     shelf: D
     level: graduate
-    budget: 452
+    budget: 482
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
     status: writing

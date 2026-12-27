@@ -1,0 +1,11 @@
+key: openai2026ay
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "A Direct Proof of Optimal Max-Cut Hardness"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-Direct-Proof-of-Optimal-Max-Cut-Hardness-September-23-2026/paper.pdf
+open: true
+note: "Claims NP-hardness of approximating MAX-CUT within each fixed ratio above the Goemans-Williamson constant. Not refereed."

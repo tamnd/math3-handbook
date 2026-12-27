@@ -1,0 +1,12 @@
+key: widom1976
+type: article
+authors: [Harold Widom]
+title: Asymptotic behavior of block Toeplitz matrices and determinants. II
+journal: Advances in Mathematics
+volume: 21
+number: 1
+year: 1976
+pages: 1-29
+doi: 10.1016/0001-8708(76)90113-4
+open: true
+note: Proves the strong limit theorem with operators, also for symbols whose values are matrices.

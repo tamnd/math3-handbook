@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure f13-onot-fundamental from figs/F13/f13-onot-fundamental.py, function fundamental; fig:onot-fundamental -->
-<metadata id="m3-figure">{"name": "f13-onot-fundamental", "source": "figs/F13/f13-onot-fundamental.py", "function": "fundamental", "labels": ["fig:onot-fundamental"], "sha256": "d6aebacc7b55b03988483abf6b8511318833bcae36ec0886c0b1aeaf86f8782f", "alt": "Four lines, one for each limit. On each line are the members with the numbers 0, 1, 2 and 3 as points that come closer to a hollow point at the right end, the limit. For omega squared they are omega times 1, 2, 3 and 4. For omega squared + omega they are omega squared + 1, 2, 3 and 4. For omega to the omega they are omega to the powers 1, 2, 3 and 4. For omega to the omega + 1 they are omega to the omega times 1, 2, 3 and 4."}</metadata>
+<metadata id="m3-figure">{"name": "f13-onot-fundamental", "source": "figs/F13/f13-onot-fundamental.py", "function": "fundamental", "labels": ["fig:onot-fundamental"], "sha256": "7a248c726b85a1bacbb77074683fc1a848240fc98d4342b0d17ec6fc926b4c2f", "alt": "Four lines, one for each limit. On each line are the members with the numbers 0, 1, 2 and 3 as points that come closer to a hollow point at the right end, the limit. For omega squared they are omega times 1, 2, 3 and 4. For omega squared + omega they are omega squared + 1, 2, 3 and 4. For omega to the omega they are omega to the powers 1, 2, 3 and 4. For omega to the power (omega + 1) they are (omega to the omega) times 1, 2, 3 and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

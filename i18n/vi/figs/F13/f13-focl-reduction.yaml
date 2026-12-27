@@ -1,0 +1,9 @@
+# The labels of figs/F13/f13-focl-reduction.py in Vietnamese.
+'before': 'trước'
+'after': 'sau'
+'$\mathrm{ax}$': '$\mathrm{ax}$'
+'$\mathrm{cut}\ \forall x \, P(x)$': '$\mathrm{cut}\ \forall x \, P(x)$'
+'$\mathrm{cut}\ P(c)$': '$\mathrm{cut}\ P(c)$'
+'$\mathrm{cut}\ P(d)$': '$\mathrm{cut}\ P(d)$'
+alt:
+  f13-focl-reduction: "Hai phép suy dẫn, một ở trên và một ở dưới. Trước: ở bên trái, các dấu chấm thay cho một phép suy dẫn của “H, P(y)”; quy tắc cho “với mọi” dẫn tới “H, với mọi x P(x)”. Ở bên phải, từ các tiên đề “P(c), không P(c)” và “P(d), không P(d)”, hai bước cho “tồn tại” và một bước cho “và” dẫn tới “G, tồn tại x không P(x)”. Một phép cắt trên “với mọi x P(x)” dẫn tới “H, G”. Sau: các dấu chấm thay cho các phép suy dẫn của “H, P(c)” và của “H, P(d)”. Một phép cắt trên P(c) với tiên đề “P(c), không P(c)” dẫn tới “H, P(c)”, một phép cắt trên P(d) dẫn tới “H, P(d)” theo cùng một cách, và quy tắc cho “và” dẫn tới “H, G” ở cuối."
