@@ -24,7 +24,7 @@ The table gives the values at four points.
 | $1$ | $-1$ | $0$ | $1$ | $9/4$ | $1$ |
 | $2$ | $3$ | $9$ | $3$ | $9/4$ | $0$ |
 
-At $a = 1$ the value $0$ is removed, and the signs $-, +, +$ have one change. Sturm's theorem in Section 6.4 says: if $a < b$, then $V(a) - V(b)$ is the number of different roots of $p$ in the interval $(a, b]$. So $p$ has exactly one root in each of the intervals $(-2, 0]$, $(0, 1]$ and $(1, 2]$, and no root in the other places of $(-2, 2]$.
+At $a = 1$ the value $0$ is removed, and the signs $-, +, +$ have one change. Sturm's theorem in Section 6.4 says: if $a < b$ and $p(a)$, $p(b)$ are not $0$, then $V(a) - V(b)$ is the number of different roots of $p$ in the interval $(a, b)$. The four points are not roots. So $p$ has exactly one root in each of the intervals $(-2, 0)$, $(0, 1)$ and $(1, 2)$, and no other root in $(-2, 2)$.
 :::
 
 For large $\lvert x \rvert$ the sign of each $p_i(x)$ is the sign of its leading term. For large positive $x$ the signs are $+, +, +, +$, so $V = 0$. For large negative $x$ they are $-, +, -, +$, so $V = 3$. Thus $p$ has three real roots in all, and we found an interval for each of them. We can check the first one: $p(-2) = -1 < 0 < 1 = p(0)$.
@@ -56,7 +56,7 @@ The formula $\forall x \, (x^4 + ax + b \geq 0)$ has a quantifier. The condition
 
 ::: check chk:rcfm-opening
 
-1. Compute the Sturm chain of $x^2 - 2$, and count with it the roots in $(0, 2]$.
+1. Compute the Sturm chain of $x^2 - 2$, and count with it the roots in $(0, 2)$.
 2. Is $x^4 - 3x + 1 \geq 0$ for all real $x$? Use @ex:rcfm-quartic, and then find a point where the polynomial is negative.
-3. Compute $V(1/2)$ for the chain of @ex:rcfm-chain. Which of the intervals $(0, 1/2]$ and $(1/2, 1]$ contains the middle root?
+3. Compute $V(1/2)$ for the chain of @ex:rcfm-chain. Which of the intervals $(0, 1/2)$ and $(1/2, 1)$ contains the middle root?
 :::
