@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.74pt" height="176.43pt" viewBox="0 0 353.74 176.43">
 <!-- figure n23-bsfn-disc from figs/N23/n23-bsfn-disc.py, function disc; fig:bsfn-disc -->
-<metadata id="m3-figure">{"name": "n23-bsfn-disc", "source": "figs/N23/n23-bsfn-disc.py", "function": "disc", "labels": ["fig:bsfn-disc"], "sha256": "dd62d3d6a3f851acb194c7981bd42131c9f16b2d570feb3285cef89b2a567b58", "alt": "Left: a thick parabola from the height 1 at r = 0 to 0 at r = 1. The dashed curve starts higher, at 1.11, and lies below the parabola for r above 0.4. The dotted curve is close to the parabola. Right: three waves that get lower from one term to three terms. They start at 0.108, minus 0.032 and 0.014, and all of them end at 0."}</metadata>
+<metadata id="m3-figure">{"name": "n23-bsfn-disc", "source": "figs/N23/n23-bsfn-disc.py", "function": "disc", "labels": ["fig:bsfn-disc"], "sha256": "2c3e979029432db1dc3467d48f2e7364a405bcb6ecf4a35076bcb5216fe8987f", "alt": "Left: a thick parabola from the height 1 at r = 0 to 0 at r = 1. The dashed curve starts higher, at 1.11, and lies below the parabola for r above 0.48. The dotted curve is close to the parabola. Right: three waves that get lower from one term to three terms. They start at 0.108, minus 0.032 and 0.014, and all of them end at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.69pt" height="178.67pt" viewBox="0 0 281.69 178.67">
 <!-- figure n23-bsfn-modified from figs/N23/n23-bsfn-modified.py, function modified; fig:bsfn-modified -->
-<metadata id="m3-figure">{"name": "n23-bsfn-modified", "source": "figs/N23/n23-bsfn-modified.py", "function": "modified", "labels": ["fig:bsfn-modified"], "sha256": "fd4f6b59ef42fca9560ee760c7239272e0cb9c7b89d12ad4a138c488a5f7926e", "alt": "Two solid curves rise to the right: I_0 starts at 1 and I_1 at 0, and both leave the picture at the top near 2.7 and 2.9. Two dashed curves come from the top near the left edge and fall towards the axis: K_1 is above K_0."}</metadata>
+<metadata id="m3-figure">{"name": "n23-bsfn-modified", "source": "figs/N23/n23-bsfn-modified.py", "function": "modified", "labels": ["fig:bsfn-modified"], "sha256": "837c8f181f3c6ca217f5bc83ee57522dc71dd76840062ca5506ca026ea0a76fa", "alt": "Two solid curves rise to the right: I_0 starts at 1 and I_1 at 0, and both leave the picture at the top near 2.75 and 3.0. Two dashed curves come from the top near the left edge and fall towards the axis: K_1 is above K_0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
