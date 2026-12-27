@@ -34,7 +34,7 @@ The estimator $T_i$ is independent of the others and so of $R_i$. Given the othe
 
 The theorem is from [@benjaminiyekutieli2005]. A fixed cut, like $\lvert T_i \rvert > 1.96$, is a simple rule: if $i$ is chosen, $R$ is $1$ plus the number of the others above the cut. @alg:mltp-bh with p-values $p_i$ that depend on $T_i$ only is simple too, by @eq:mltp-leave-one. The rule "choose all estimates above the mean of all estimates" is not simple, because $T_i$ moves the mean.
 
-Let $p_i$ be the p-value of $\theta_i = 0$, and let $C_i(T_i; a)$ be the set of the values that the test with the level $a$ does not reject (@thm:hyt-duality). If @alg:mltp-bh chooses $i$, then $p_i \le \frac{q R}{m}$, and the interval of @thm:mltp-fcr does not contain $0$. So the intervals agree with the tests.
+Let $p_i$ be the p-value of $\theta_i = 0$, and let $C_i(T_i; a)$ be the set of the values that the test with the level $a$ does not reject (@thm:hyt-duality). If @alg:mltp-bh chooses $i$, then $p_i \le \frac{q R}{m}$, and the interval of @thm:mltp-fcr does not contain $0$. So the intervals agree with the tests (@fig:mltp-chosen-intervals).
 
 ::: figure fig:mltp-chosen-intervals {fig=p7-mltp-chosen-intervals width=0.9}
 Twenty estimates with the standard error $1$. @alg:mltp-bh with $q = 0.05$ chooses seven, with black intervals of the level $0.9825$; the others are gray. Dots are the true values, filled for the chosen parameters. All seven black intervals contain them. With the level $0.95$ those at $4$ and $9$ would not.

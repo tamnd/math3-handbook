@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.41pt" height="155.13pt" viewBox="0 0 374.41 155.13">
 <!-- figure p7-mltp-process from figs/P7/p7-mltp-process.py, function process; no label -->
-<metadata id="m3-figure">{"name": "p7-mltp-process", "source": "figs/P7/p7-mltp-process.py", "function": "process", "labels": [], "sha256": "84746d08a2f26addfad1e64433592f38f2e7db5dbbff129b983f3bc1da78f012", "alt": "todo"}</metadata>
+<metadata id="m3-figure">{"name": "p7-mltp-process", "source": "figs/P7/p7-mltp-process.py", "function": "process", "labels": [], "sha256": "4f56e8220e082b52496a3709501362f63095553ca1b6865fecbb270f1f320a22", "alt": "(a) Two rising step curves on the interval from 0 to 0.05. The upper one, R, reaches 22 at the dashed line t = 0.022 and ends at 25. The lower one, V, has the height 2 there and ends at 5. (b) A saw-toothed rising curve, the estimated rate, which crosses the dashed height 0.1 at t = 0.022, and a step curve, the true share, which has the height 0.09 there. Both end at 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

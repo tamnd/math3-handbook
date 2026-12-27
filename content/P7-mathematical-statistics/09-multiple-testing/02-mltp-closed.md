@@ -48,12 +48,12 @@ Hence $\phi_I = 1$ for each $I$ that contains $j$.
 
 With @thm:mltp-closed this is a second proof of @prop:hyt-holm.
 
-::: figure fig:mltp-closure {fig=p7-mltp-closure width=1.0}
-The closure of Bonferroni's tests for $p_1 = 0.01$, $p_2 = 0.03$, $p_3 = 0.04$ and $\alpha = 0.05$. Each box compares the smallest p-value of a set $I$ with $\frac{0.05}{\lvert I \rvert}$. All tests reject (tinted) but the one of the dashed box $\{2, 3\}$.
-:::
-
 ::: example ex:mltp-closure (Three hypotheses)
 In @fig:mltp-closure the closure rejects $H_1$, because the tests of all four sets that contain $1$ reject. It does not reject $H_2$ or $H_3$, because the test of $\{2, 3\}$ does not. Holm's procedure compares $0.01$ with $0.0167$, then $0.03$ with $0.025$, and it stops.
+:::
+
+::: figure fig:mltp-closure {fig=p7-mltp-closure width=1.0}
+The closure of Bonferroni's tests for $p_1 = 0.01$, $p_2 = 0.03$, $p_3 = 0.04$ and $\alpha = 0.05$. Each box compares the smallest p-value of a set $I$ with $\frac{0.05}{\lvert I \rvert}$. All tests reject (tinted) but the one of the dashed box $\{2, 3\}$.
 :::
 
 A better test $\phi_I$ gives a better rule. In $\{2, 3\}$ the smallest p-value is a little too large, but *both* are below $0.05$. The test of the next section uses this.

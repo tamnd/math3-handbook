@@ -6,7 +6,7 @@ If all p-values of a family are fairly small, this is evidence against the famil
 
 ## The test of Simes
 
-Sort the p-values: $p_{(1)} \le \cdots \le p_{(m)}$. The test of Simes rejects the hypothesis that all $H_i$ are true if $p_{(k)} \le \frac{k \alpha}{m}$ for at least one $k$. The case $k = 1$ is the test of Bonferroni, so Simes rejects more often. By the **Simes inequality** its level is still $\alpha$ for independent p-values.
+Sort the p-values: $p_{(1)} \le \cdots \le p_{(m)}$. The test of Simes rejects the hypothesis that all $H_i$ are true if $p_{(k)} \le \frac{k \alpha}{m}$ for at least one $k$. The case $k = 1$ is the test of Bonferroni, so Simes rejects more often (@fig:mltp-simes). By the **Simes inequality** its level is still $\alpha$ for independent p-values.
 
 ::: theorem thm:mltp-simes (Simes) {lean="none: not in Mathlib"}
 Let $0 \le \alpha \le 1$, and let $p_1, \ldots, p_m$ be independent. If they are uniform on $[0, 1]$, then
@@ -79,7 +79,7 @@ If $p_{(k)} \le \frac{k \alpha}{m}$, then at least $k$ of the p-values have $g(p
 
 *Part 2.* For $m = 1$ take one uniform variable. Let $m \ge 2$, so that $\alpha < 1$. Choose a random number $K$ with $P(K = k) = \frac{\alpha}{k}$ for $1 \le k \le m$ and $P(K = 0) = 1 - \alpha s_m$. Given $K = k$, choose $k$ of the $m$ indices, each set with the same chance. Give them independent uniform values in $\big( \frac{(k - 1) \alpha}{m}, \frac{k \alpha}{m} \big]$, and give the other indices independent uniform values in $(\alpha, 1)$. For $K = k \ge 1$ exactly $k$ values are at most $\frac{k \alpha}{m}$, so the event happens. For $K = 0$ it does not. So the event has the chance $\alpha s_m$.
 
-Each $p_i$ is uniform: it lies in the $k$-th cell with the chance $\frac{\alpha}{k} \cdot \frac{k}{m} = \frac{\alpha}{m}$, the length of the cell, so in $(\alpha, 1)$ with the chance $1 - \alpha$, and in each of these intervals its law is uniform.
+Each $p_i$ is uniform: it lies in the $k$-th cell with the chance $\frac{\alpha}{k} \cdot \frac{k}{m} = \frac{\alpha}{m}$, the length of the cell. So it lies in $(\alpha, 1)$ with the chance $1 - \alpha$. In each of these intervals its law is uniform.
 :::
 
 For $m = 15$ we have $s_{15} = 3.3182$. With $\alpha = 0.05$ the chance can be as large as $0.166$. The sum grows only like $\ln m$.

@@ -4,6 +4,10 @@ title: "Multiple testing and the Benjamini-Hochberg procedure"
 
 A trial reports fifteen p-values. If each is compared with $0.05$, nine differences are "significant", but fifteen tests also give fifteen chances of an error. @fig:mltp-fifteen shows three stricter rules, and they do not agree. This chapter proves what each of them promises, and under which dependence of the tests.
 
+::: figure fig:mltp-fifteen {fig=p7-mltp-fifteen width=0.8}
+The nine smallest p-values of @eq:mltp-fifteen against their rank $k$, with the bounds of three rules: $\frac{0.05 k}{15}$ of Benjamini and Hochberg (solid), $\frac{0.05}{16 - k}$ of Holm and Hochberg (dashed) and $\frac{0.05}{15}$ of Bonferroni (gray). The fourth point is below the solid line only.
+:::
+
 ## Goals
 
 After this chapter you can:

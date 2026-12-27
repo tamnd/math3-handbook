@@ -15,7 +15,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $I_0$, $m_0$ | set and number of the true hypotheses | @sec:mltp-closed |
-| $R$, $V$ | numbers of rejected and of falsely rejected hypotheses | @sec:mltp-closed |
+| $R$ | number of the rejected hypotheses | @sec:mltp-closed |
+| $V$ | number of the true hypotheses that a rule rejects | @sec:mltp-closed |
 | $p_{(k)}$ | the $k$-th smallest p-value | @sec:mltp-simes |
 | $s_m$ | $1 + \frac12 + \cdots + \frac1m$ | @sec:mltp-simes |
 | $q$ | level of a rate | @sec:mltp-bh |

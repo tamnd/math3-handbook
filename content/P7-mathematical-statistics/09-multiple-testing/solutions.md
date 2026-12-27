@@ -133,7 +133,7 @@ The rule chooses one parameter always, so it is simple and $R = 1$. The interval
 ::: solution exr:mltp-window
 The mean number of true hypotheses in the window is at most $10{,}000 \cdot P(2.9 \le Z \le 3.1) = 8.98$. So the estimate is $\frac{8.98}{48} = 0.187$. It is cautious, because it counts all $10{,}000$ hypotheses as true, so it uses $\pi_0 \le 1$.
 
-In the model $\ell(3) = 0.174$. The factor $0.95$ alone turns $0.187$ into $0.178$. The rest of the difference comes from the number $48$, where the model has the mean $48.4$, and from the width of the window.
+In the model $\ell(3) = 0.174$. The factor $0.95$ turns $0.187$ into $0.178$. The rest of the difference comes from the number $48$, where the model has the mean $48.4$, and from the width of the window.
 :::
 
 ::: solution exr:mltp-normal-simes
@@ -231,15 +231,7 @@ because $A > 0$ and $B > 0$. Otherwise $\mathrm{HC}^* \ge \frac{D}{2 \sqrt{m t}}
 :::
 
 ::: solution exr:mltp-factor
-In the limit $m \to \infty$ the share of the p-values up to a cut is a function of $Z$ only. For each value $Z = z$ the program finds the largest cut $t$ at which $t$ is $q$ times this share, takes the share of true hypotheses among the results, and integrates over $z$. The groups are
-
-```go
-groups := []Group{
-    {0.96, 0, 0.3, true},
-    {0.01, 2.4, -0.3, false},
-    {0.03, 4.4, -0.72, false},
-}
-```
+In the limit $m \to \infty$ the share of the p-values up to a cut is a function of $Z$ only. For each value $Z = z$ the program finds the largest cut $t$ at which $t$ is $q$ times this share, takes the share of true hypotheses among the results, and integrates over $z$. The variable `groups` holds the three groups of the exercise, each with its share, $\mu_i$, $b_i$ and the truth of its hypotheses.
 
 Then `LimitRate(groups, 0.01, 20)` gives $0.0116$, and the result with half as many steps in the integral agrees in all these digits. So for large $m$ the rate is above $0.01$, as in Section 9.5.
 

@@ -24,11 +24,7 @@ Input: p-values $p_1, \ldots, p_m$ and a level $0 < q \le 1$. Output: the set of
 
 The **Benjamini-Hochberg procedure** is the step-up procedure with $c_k = \frac{q k}{m}$, the numbers in the test of Simes. By @eq:mltp-cut it rejects the hypotheses with $p_i \le \frac{q R}{m}$.
 
-::: figure fig:mltp-fifteen {fig=p7-mltp-fifteen width=0.8}
-The nine smallest p-values of @eq:mltp-fifteen against their rank $k$, with the critical numbers of three rules: $\frac{0.05 k}{15}$ of Benjamini and Hochberg (solid), $\frac{0.05}{16 - k}$ of Holm and Hochberg (dashed) and $\frac{0.05}{15}$ of Bonferroni (gray). The fourth point is below the solid line only.
-:::
-
-For the fifteen p-values and $q = 0.05$ the fourth critical number is $0.0133$, and $0.0095$ is below it. All later p-values are above their critical numbers, for example $0.0201 > 0.0167$. So the rule keeps four results.
+For the fifteen p-values and $q = 0.05$ the fourth critical number is $0.0133$, and $0.0095$ is below it (@fig:mltp-fifteen). All later p-values are above their critical numbers, for example $0.0201 > 0.0167$. So the rule keeps four results.
 
 ::: theorem thm:mltp-bh (Benjamini and Hochberg) {lean="none: not in Mathlib"}
 Let the $m_0$ true p-values be independent of each other, and let the vector of the true ones be independent of the vector of the others. Let $0 < q \le 1$.

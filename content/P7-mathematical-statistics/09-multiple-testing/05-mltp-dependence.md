@@ -48,11 +48,11 @@ All coordinates are nondecreasing in $x$, because $\Sigma_{ij} \ge 0$. So this c
 
 An example is a trial that compares several treatments with one control group. A bad result of this group makes all treatments look good at once, so the correlations are positive.
 
+The theorem bounds only a mean. In @fig:mltp-dependence the means are $0.040$ and $0.035$. But the proportion exceeds $0.2$ with the chance $0.005$ for independent statistics and $0.053$ for dependent ones.
+
 ::: figure fig:mltp-dependence {fig=p7-mltp-dependence width=0.8}
 The chance that the false discovery proportion exceeds $x$, for $q = 0.05$ and $100$ tests on one side with $80$ true hypotheses, in $20{,}000$ simulated studies. Black: independent statistics. Colored: all correlations $0.5$.
 :::
-
-The theorem bounds only a mean. In @fig:mltp-dependence the means are $0.040$ and $0.035$. But the proportion exceeds $0.2$ with the chance $0.005$ for independent statistics and $0.053$ for dependent ones.
 
 ## Any dependence
 

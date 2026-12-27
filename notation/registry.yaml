@@ -18906,6 +18906,9 @@ symbols:
   - latex: 'm_0'
     meaning: 'the number of the true hypotheses among m'
     volume: P7
+    local:
+      - scope: C6/07-wavelets
+        meaning: 'the transforms of h and g, divided by the root of 2'
   - latex: 'p_{(.)}'
     meaning: 'the k-th smallest of m p-values, as p_{(k)}'
     volume: P7

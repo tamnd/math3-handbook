@@ -6,7 +6,7 @@ Adjusted p-values contain the results of a rule for all levels.
 
 ## Adjusted p-values
 
-The *adjusted p-value* of a hypothesis under a rule is the smallest level at which the rule rejects it, or $1$ if there is none below $1$. The step-up rules of this chapter compare $w_k \, p_{(k)}$ with the level, where the factor $w_k$ does not increase in $k$: $w_k = m$ for Bonferroni, $m - k + 1$ for Hochberg, $\frac mk$ for Benjamini and Hochberg, $\frac{m s_m}{k}$ for Benjamini and Yekutieli, and $\frac{\hat\pi m}{k}$ for Storey.
+The *adjusted p-value* of a hypothesis under a rule is the smallest level at which the rule rejects it, or $1$ if there is none below $1$. The step-up rules of this chapter compare $w_k \, p_{(k)}$ with the level, where the factor $w_k$ does not increase in $k$. It is $m$ for Bonferroni, $m - k + 1$ for Hochberg and $\frac mk$ for Benjamini and Hochberg. For Benjamini and Yekutieli it is $\frac{m s_m}{k}$, and for Storey $\frac{\hat\pi m}{k}$.
 
 ::: algorithm alg:mltp-adjusted (Adjusted p-values of a step-up rule)
 Input: p-values $p_1, \ldots, p_m$ and factors $w_1 \ge \cdots \ge w_m$. Output: the adjusted p-values.
