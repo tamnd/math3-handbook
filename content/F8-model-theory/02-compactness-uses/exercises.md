@@ -33,7 +33,7 @@ Give universal axioms for partial orders, for graphs without triangles, and for 
 ::: exercise exr:cpct-marriage {level=2}
 Each boy in an infinite set $B$ knows finitely many girls. For each $k$, any $k$ boys together know at least $k$ girls.
 
-1. Use @thm:hall and compactness to marry all boys to different girls that they know.
+1. Prove the finite case by induction (this is @thm:hall). Then marry all boys to different girls that they know, by compactness.
 2. Let $b_0$ know all the girls $g_1, g_2, \dots$, and let $b_i$ know only $g_i$ for $i \geq 1$. What goes wrong?
 :::
 

@@ -93,7 +93,13 @@ Only in the last case is a finite list not enough. Suppose that a finite list ha
 :::
 
 ::: solution exr:cpct-marriage
-1. Let $G$ be the set of girls.
+1. *The finite case.* Let $B_0 \subseteq B$ be finite. We show by induction on its size that there is an injective map $f$ on $B_0$ such that $b$ knows $f(b)$. For $B_0 = \emptyset$ there is nothing to do. We use only that any $k$ boys know at least $k$ girls.
+
+   First suppose that any $k$ boys in $B_0$ know at least $k + 1$ girls, for $1 \leq k < \lvert B_0 \rvert$. Marry one boy $b$ to any girl $g$ that he knows. Any $k$ of the other boys know at least $k$ girls different from $g$. So the hypothesis applies to them, without the girl $g$.
+
+   Otherwise there is a set $S$ of $s$ boys with $1 \leq s < \lvert B_0 \rvert$ that know exactly $s$ girls together. By the hypothesis we can marry the boys in $S$, and this uses all these $s$ girls. Take $k$ of the boys in $B_0 \setminus S$. Together with $S$ they know at least $s + k$ girls, so they know at least $k$ girls outside the $s$ girls. The hypothesis applies to $B_0 \setminus S$ and the other girls.
+
+   *The infinite case.* Let $G$ be the set of girls.
 
    *Step 1.* Take constants $c_b$ for $b \in B$ and $d_g$ for $g \in G$, and a binary predicate $R$. Read $R(c_b, d_g)$ as "$b$ marries $g$".
 
@@ -101,7 +107,7 @@ Only in the last case is a finite list not enough. Suppose that a finite list ha
 
    *Step 3.* A finite part mentions finitely many boys. Let $B_0$ be the set of these boys.
 
-   *Step 4.* Any $k$ boys in $B_0$ know together at least $k$ girls. By @thm:hall, used for $B_0$ and the finite set of the girls whom they know, there is an injective map $f$ on $B_0$ such that $b$ knows $f(b)$. Take the universe $B \cup G$ (made disjoint), let each constant name its element, and let $R$ be the set of the pairs $(b, f(b))$ with $b \in B_0$. The finite part is true.
+   *Step 4.* Let $f$ be the map on $B_0$ from the finite case. Take the universe $B \cup G$ (made disjoint), let each constant name its element, and let $R$ be the set of the pairs $(b, f(b))$ with $b \in B_0$. The finite part is true.
 
    By compactness $\Sigma$ has a model $\mathfrak{M}$. For $b \in B$ choose the first girl $g$ in the list of $b$ with $\mathfrak{M} \models R(c_b, d_g)$. By the second kind of sentences two boys never choose the same girl.
 2. Any $k$ boys know at least $k$ girls: without $b_0$ they know exactly $k$, and with $b_0$ infinitely many. But the boys $b_i$ with $i \geq 1$ must marry $g_i$, so no girl is left for $b_0$. The condition "$b_0$ marries one of $g_1, g_2, \dots$" is not a first-order sentence, so Step 2 fails.

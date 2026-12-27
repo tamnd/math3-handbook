@@ -54,6 +54,8 @@ def opening(c):
     frames = [(-0.27, -0.27, 1.27, 1.3), (0.73, 0.7, 2.3, 2.27), (2.7, -0.27, 4.3, 1.3)]
     for f in frames:
         c.rounded_rect(*f, 0.15, color="accent", width=0.8, fill=tint("accent", 0.9))
+    for f in frames:
+        c.rounded_rect(*f, 0.15, color="accent", width=0.8)
     for (i, j) in product(range(5), range(4)):
         x, y = POS[(i, j)]
         for on, d in ((i == 0, (-0.35, 0)), (i == 4, (0.35, 0)), (j == 0, (0, -0.35)), (j == 3, (0, 0.35)),
@@ -67,7 +69,7 @@ def opening(c):
         c.point(p, r=1.7)
     c.point(POS[V], r=2.4, color="accent")
     c.label(POS[V], "v", pos="above left", size="footnotesize", gap=3, color="accent")
-    shifts = [(6.0, -0.1), (5.0, 0.95), (4.9, -0.1)]
+    shifts = [(5.4, -0.1), (5.3, 0.95), (4.0, -0.1)]
     for piece, inner, (dx, dy) in zip(PIECES, INNER, shifts):
         at = {x: (POS[x][0] * 1.25 + dx, POS[x][1] * 1.25 + dy - (0.0 if dy < 0 else 0.35)) for x in piece}
         for e in inner:
@@ -79,4 +81,5 @@ def opening(c):
                      width=0.7)
             c.label(p, str(piece[x]), pos="center", size="scriptsize")
         if V in piece:
-            c.label((at[V][0] + 0.12, at[V][1] + 0.02), "v", pos="right", size="footnotesize", gap=3, color="accent")
+            d, where = (0.12, "right") if piece[V] == 1 else (-0.12, "left")
+            c.label((at[V][0] + d, at[V][1]), "v", pos=where, size="footnotesize", gap=3, color="accent")

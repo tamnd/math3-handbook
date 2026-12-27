@@ -7332,3 +7332,69 @@
     vi: [các phạm trù đầy đủ Cauchy]
   home: F14/07-enriched-categories/08-enrc-cauchy
   prerequisites: [lawvere-metric-space, completion]
+- id: orderable-group
+  term:
+    en: orderable group
+    vi: nhóm sắp thứ tự được
+  forms:
+    en: [orderable groups]
+    vi: [các nhóm sắp thứ tự được]
+  home: F8/02-compactness-uses/03-cpct-ordered-groups
+  prerequisites: [group, total-order]
+- id: universal-theory
+  term:
+    en: universal theory
+    vi: lý thuyết phổ dụng
+  forms:
+    en: [universal theories]
+    vi: [các lý thuyết phổ dụng]
+  home: F8/02-compactness-uses/04-cpct-universal
+  prerequisites: [model-of-theory, first-order-substructure]
+- id: inductive-theory
+  term:
+    en: inductive theory
+    vi: lý thuyết quy nạp
+  forms:
+    en: [inductive theories]
+    vi: [các lý thuyết quy nạp]
+  home: F8/02-compactness-uses/05-cpct-inductive
+  prerequisites: [universal-theory]
+- id: explicit-definition
+  term:
+    en: explicit definition
+    vi: định nghĩa tường minh
+  forms:
+    en: [explicit definitions]
+    vi: [các định nghĩa tường minh]
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [model-of-theory, definable-set]
+- id: implicit-definition
+  term:
+    en: implicit definition
+    vi: định nghĩa ẩn
+  forms:
+    en: [implicit definitions]
+    vi: [các định nghĩa ẩn]
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [model-of-theory]
+- id: beth-definability
+  term:
+    en: Beth definability theorem
+    vi: định lý Beth về tính định nghĩa được
+  home: F8/02-compactness-uses/07-cpct-beth
+  prerequisites: [explicit-definition, implicit-definition, compactness-theorem]
+- id: infinite-ramsey-theorem
+  term:
+    en: infinite Ramsey theorem
+    vi: định lý Ramsey vô hạn
+  home: F8/02-compactness-uses/08-cpct-ramsey
+  prerequisites: [infinite-set]
+- id: indiscernible-sequence
+  term:
+    en: indiscernible sequence
+    vi: dãy không phân biệt được
+  forms:
+    en: [indiscernible sequences]
+    vi: [các dãy không phân biệt được]
+  home: F8/02-compactness-uses/09-cpct-indiscernibles
+  prerequisites: [first-order-structure, elementary-embedding, infinite-ramsey-theorem]

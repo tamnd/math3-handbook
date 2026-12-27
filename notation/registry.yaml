@@ -3545,6 +3545,9 @@ symbols:
         meaning: 'a localizing sequence of stopping times, as T_n, or the first time at the level a, as T_a'
       - scope: N23/02-euler-maclaurin
         meaning: 'the correction term with index j in the Euler-Maclaurin formula'
+      - scope: F8
+        meaning: 'the set of the sentences of one form that follow from a theory T: the universal sentences, as T_\forall, or the \forall\exists-sentences, as T_{\forall\exists}'
+        concept: universal-theory
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -17810,3 +17813,8 @@ symbols:
   - latex: 'X^h_t'
     meaning: 'the scheme of Euler and Maruyama with the step h at the time t'
     volume: P6
+  # F8 Model Theory, Chapter 2
+  - latex: '[X]^k'
+    meaning: 'the set of the subsets of a set X with exactly k elements'
+    concept: infinite-ramsey-theorem
+    volume: F8
