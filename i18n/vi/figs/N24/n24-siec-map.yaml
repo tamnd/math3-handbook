@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-siec-map.py in Vietnamese.
+'densities': 'mật độ'
+'values': 'giá trị'
+alt:
+  n24-siec-map: "Ba hàng, mỗi hàng có một ô chứa một mật độ ở bên trái, một mũi tên, và một ô chứa một giá trị ở bên phải. Hàng thứ nhất: L biến T n chia cho căn thành T n chia cho n. Hàng thứ hai: T biến cùng mật độ ấy thành U với chỉ số n trừ 1. Hàng thứ ba: N biến căn nhân với U n thành trừ (n + 1) nhân với U n. Ở bên phải, các mũi tên mang nhãn d/dx đi xuống từ ô thứ nhất đến ô thứ hai và từ ô thứ hai đến ô thứ ba. Ở bên trái, một mũi tên mang nhãn d/dt đi lên từ ô thứ ba đến ô thứ hai."

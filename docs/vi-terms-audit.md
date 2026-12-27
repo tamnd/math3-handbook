@@ -5881,6 +5881,9 @@ Words that need a choice:
 | upper left corner (of a matrix); the two neighboring diagonals; pivot | góc trên bên trái; hai đường chéo bên cạnh; phần tử trụ |
 | essential range (of a symbol); geometric mean; inner function; second difference | miền giá trị cốt yếu; trung bình nhân; hàm trong; sai phân cấp hai |
 | spontaneous magnetization (of the Ising model) | độ từ hóa tự phát |
+| wing flap; circulation; streamline; density (of a fluid) | cánh tà; lưu số; đường dòng; khối lượng riêng |
+| commutator; quasi-inverse; truncated integral | hoán tử; tựa nghịch đảo; tích phân cắt cụt |
+| crack (in a solid), crack opening; thin screen | vết nứt, độ mở của vết nứt; màn chắn mỏng |
 
 Terms that the plan homes, by chapter:
 
