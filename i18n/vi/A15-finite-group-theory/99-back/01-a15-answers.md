@@ -1,7 +1,7 @@
 ---
 title: "Đáp án bài kiểm tra"
 source: content/A15-finite-group-theory/99-back/01-a15-answers.md
-source_hash: "70633c81"
+source_hash: "116b8151"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 3. Giả sử $G$ là nhóm đơn cấp 30. Số các 5-nhóm con Sylow chia hết 6 và đồng dư với 1 modulo 5, và nó khác 1, nên nó bằng 6. Số các 3-nhóm con Sylow chia hết 10 và đồng dư với 1 modulo 3, nên nó bằng 10. Khi đó $G$ có $6 \cdot 4 = 24$ phần tử cấp 5 và $10 \cdot 2 = 20$ phần tử cấp 3. Tổng này lớn hơn 30. (A3, Mục 5.5.)
 4. Cho $g \in G$. Khi đó $gPg^{-1}$ nằm trong $gNg^{-1} = N$, và nó là một $p$-nhóm con Sylow của $N$. Vậy $gPg^{-1} = nPn^{-1}$ với một $n \in N$ nào đó, và $n^{-1}g$ nằm trong $N_G(P)$. Điều này cho $g = n(n^{-1}g) \in N\,N_G(P)$. Trong ví dụ, $P$ sinh bởi một 3-chu trình, $N_G(P)$ có cấp $24/4 = 6$ và $N \cap N_G(P) = P$ có cấp 3. Vậy tích có $12 \cdot 6/3 = 24$ phần tử. (A3, Mục 5.6.)
 5. Tập $\{1, 2, 4\}$ đóng với phép nhân modulo 7, nên hợp của hai ánh xạ như vậy lại là một ánh xạ như vậy, và nghịch đảo cũng thế. Có $3 \cdot 7 = 21$ ánh xạ. Với $s(x) = 2x$ và $t(x) = x + 1$ ta được $st(x) = 2x + 2$ và $ts(x) = 2x + 1$, nên nhóm không abel. Các phép tịnh tiến tạo thành một nhóm con chuẩn tắc $\mathbb{Z}/7$, và các ánh xạ $x \mapsto ax$ tạo thành một phần bù, nên nhóm là $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$. Một ánh xạ với $a \ne 1$ có một điểm bất động, và lũy thừa bậc ba của nó là phép đồng nhất. Vậy có $2 \cdot 7 = 14$ phần tử cấp 3. (A3, Mục 7.3.)
-6. Với $S_4$ lấy $S_4 > A_4 > V_4 > \langle (1\,2)(3\,4) \rangle > 1$, có các nhân tử $\mathbb{Z}/2$, $\mathbb{Z}/3$, $\mathbb{Z}/2$ và $\mathbb{Z}/2$. Với $S_5$ lấy $S_5 > A_5 > 1$, có các nhân tử $\mathbb{Z}/2$ và $A_5$. Một nhóm hữu hạn giải được khi và chỉ khi mọi nhân tử hợp thành của nó có cấp nguyên tố. Vậy $S_4$ giải được, còn $S_5$ thì không. (A3, Mục 9.2 và 10.1.)
+6. Với $S_4$ lấy $S_4 > A_4 > V_4 > \langle (1\,2)(3\,4) \rangle > 1$, có các nhân tử $\mathbb{Z}/2$, $\mathbb{Z}/3$, $\mathbb{Z}/2$ và $\mathbb{Z}/2$. Với $S_5$ lấy $S_5 > A_5 > 1$, có các nhân tử $\mathbb{Z}/2$ và $A_5$. Một nhóm hữu hạn giải được khi và chỉ khi mọi nhân tử hợp thành của nó có cấp nguyên tố. Vậy $S_4$ giải được, còn $S_5$ thì không. (A3, Mục 9.4 và 10.1.)
 7. $D_4$ có cấp 8 và lũy linh, như mọi $p$-nhóm. $S_3$ có tâm là 1, nên nó không lũy linh. Trong $D_4$ với phép quay $r$ cấp 4 và một phép phản xạ $s$, chuẩn hóa tử của $\{1, s\}$ là $\{1, s, r^2, r^2 s\}$, có cấp 4. Trong $S_3$, nhóm con $\{1, (1\,2)\}$ là chuẩn hóa tử của chính nó. Trong một nhóm lũy linh, mỗi nhóm con thực sự nhỏ hơn chuẩn hóa tử của nó. (A3, Mục 10.4 và 10.5.)
 8. Giá trị tại một phần tử là số điểm bất động của nó. Các lớp gồm phép đồng nhất, các tích của hai chuyển vị, các 3-chu trình, và hai lớp 5-chu trình, nên các giá trị là 5, 1, 2, 0 và 0. Giá trị trung bình là $(5 + 15 \cdot 1 + 20 \cdot 2)/60 = 1$, nên có một quỹ đạo. Trung bình của các bình phương là $(25 + 15 \cdot 1 + 20 \cdot 4)/60 = 2$, nên tác động là bắc cầu kép. (A8, Mục 5.4.)
 9. Đặt $\omega = \lambda((1\,2\,3))$, một căn bậc ba của đơn vị với $\omega \ne 1$. Đặc trưng cảm sinh có giá trị 2 tại phần tử đơn vị và 0 tại các chuyển vị, vì $A_3$ chuẩn tắc và không chứa chuyển vị nào. Tại các 3-chu trình giá trị của nó là $\omega + \bar\omega = -1$. Hạn chế của nó lên $A_3$ là $\lambda + \bar\lambda$. Theo luật thuận nghịch, tích trong của nó với chính nó là $\langle \lambda, \lambda + \bar\lambda \rangle = 1$, nên nó bất khả quy. (A8, Mục 5.2 và 5.3.)

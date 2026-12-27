@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/A15-finite-group-theory/99-back/02-a15-where-next.md
-source_hash: "bfbca937"
+source_hash: "dda54afa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,15 +18,15 @@ Chương 8 và 9 đã dựng các nhóm cổ điển và mô tả các cờ cùn
 
 ## A11 Nhóm đại số và G25 Hình học liên thuộc và building
 
-Các ma trận tam giác trên, các cờ và các ma trận hoán vị của Mục 8.5 tồn tại trên mọi trường. A11 nghiên cứu các nhóm cho bởi các phương trình đa thức, và ở đó các nhóm con này có tên riêng. G25 biến các cờ thành một hình học, gọi là building của nhóm. Theo cách này, ta có thể xét mọi nhóm kiểu Lie của Mục 9.8 cùng một lúc, với một chứng minh duy nhất rằng chúng là đơn.
+Các ma trận tam giác trên, các cờ và các ma trận hoán vị của Mục 8.5 tồn tại trên mọi trường. A11 nghiên cứu các nhóm cho bởi các phương trình đa thức, và ở đó các nhóm con này có tên riêng. G25 biến các cờ thành một hình học, gọi là building của nhóm. Theo cách này, ta có thể xét mọi nhóm kiểu Lie của Mục 9.8 cùng một lúc, với một chứng minh duy nhất rằng chúng là đơn, trừ một vài nhóm nhỏ.
 
 ## A10 Đại số đồng điều
 
-Mục 3.2 đã tách một mở rộng bằng cách lấy trung bình, và Mục 4.8 đã định nghĩa nhân tử Schur của một nhóm hoàn hảo. Cả hai thuộc về đối đồng điều của nhóm, mà A10 xây dựng ở Chương 6 của nó. Ở đó $H^2$ đếm các mở rộng có hạt nhân abel cho trước, và $H^1$ đếm các phần bù.
+Mục 3.2 đã tách một mở rộng bằng cách lấy trung bình, và Mục 4.8 đã định nghĩa nhân tử Schur của một nhóm hoàn hảo. Cả hai thuộc về đối đồng điều của nhóm, mà A10 xây dựng ở Chương 6 của nó. Ở đó $H^2$ đếm các mở rộng có hạt nhân abel và tác động lên hạt nhân cho trước, và $H^1$ đếm các lớp liên hợp của các phần bù.
 
 ## D5 Lý thuyết mã và X15 Đại số đỉnh và Moonshine
 
-D5 dựng các mã và các thiết kế mà trên đó các nhóm Mathieu của Mục 11.3 tác động. Năm điểm trong 24 điểm nằm trong đúng một trong 759 khối, và $M_{24}$ là nhóm gồm mọi hoán vị giữ nguyên tập các khối này. X15 đi tới nhóm đơn sporadic lớn nhất, nhóm Quái vật. Biểu diễn không tầm thường nhỏ nhất của nó có bậc 196883, và hàm modula $j$ có hệ số 196884. X15 giải thích vì sao đây không phải là sự tình cờ.
+D5 dựng các mã và các thiết kế mà trên đó các nhóm Mathieu của Mục 11.3 tác động. Năm điểm bất kỳ trong 24 điểm cùng nằm trong đúng một trong 759 khối, và $M_{24}$ là nhóm gồm mọi hoán vị giữ nguyên tập các khối này. X15 đi tới nhóm đơn sporadic lớn nhất, nhóm Quái vật. Biểu diễn không tầm thường nhỏ nhất của nó có bậc 196883, và hàm modula $j$ có hệ số 196884. X15 giải thích vì sao đây không phải là sự tình cờ.
 
 ## Các sách khác
 
@@ -38,4 +38,4 @@ Năm cuốn sách bàn về phần lớn nội dung của cuốn này, mỗi cu�
 - J. D. Dixon và B. Mortimer, *Permutation Groups*, đi tiếp từ Chương 1 và 10. Nó cũng bàn về các nhóm hoán vị vô hạn, và có các bảng nhóm nguyên thủy có bậc nhỏ.
 - R. A. Wilson, *The Finite Simple Groups*, mô tả mỗi họ nhóm đơn và cả 26 nhóm sporadic. Hãy đọc nó sau Chương 11.
 
-Trước khi đi tiếp, hãy lấy một nhóm mà bạn thích, chẳng hạn $S_6$ hoặc $\mathrm{GL}_3(2)$. Hãy viết trên một trang những gì mỗi chương nói về nó: các khối của nó, các nhóm con Sylow và chuẩn hóa tử của chúng, nhóm con Fitting của nó, các đẳng cấu của nó với các nhóm khác và vị trí của nó trong sự phân loại. Nếu một dòng còn trống, bạn biết cần đọc lại chương nào.
+Trước khi đi tiếp, hãy lấy một nhóm mà bạn thích, chẳng hạn $S_6$ hoặc $\mathrm{GL}_3(2)$. Hãy viết trên một trang những gì mỗi chương nói về nó: các khối của nó, các nhóm con Sylow và chuẩn hóa tử của chúng, và nhóm con Fitting của nó. Hãy thêm các đẳng cấu của nó với các nhóm khác và vị trí của nó trong sự phân loại. Nếu một dòng còn trống, bạn biết cần đọc lại chương nào.

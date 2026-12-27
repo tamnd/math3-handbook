@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/A15-finite-group-theory/00-front/02-a15-are-you-ready.md
-source_hash: "74f83fa2"
+source_hash: "cfd67255"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ A3 Nhóm, A8 Biểu diễn của nhóm hữu hạn, A4 Vành, A6 Môđun và A2 Đại số tuyến tính nâng cao. Bài có 15 câu hỏi. Hãy làm với bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối cuốn sách, trong @sec:a15-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1 và 8 cần cho Chương 1, và Câu 7 và 13 cho Chương 2. Câu 4 cần cho Chương 3, Câu 3 cho Chương 4, và Câu 2 cho Chương 5. Câu 5, 9, 10 và 11 cần cho Chương 6, và Câu 6 cho Chương 7. Câu 12 cần cho Chương 8, và Câu 14 và 15 cho Chương 9.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1, 5 và 8 cần từ Chương 1 trở đi, và Câu 2, 7, 13, 14 và 15 cần từ Chương 2 trở đi. Câu 4 và 6 cần từ Chương 3 trở đi, và Câu 3 cần từ Chương 4 trở đi. Câu 9, 10 và 11 cần cho Chương 6, và Câu 12 cho Chương 8.
 
 ## Nhóm và tác động
 

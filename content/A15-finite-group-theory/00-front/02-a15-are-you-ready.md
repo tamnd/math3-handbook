@@ -2,9 +2,9 @@
 title: Are you ready?
 ---
 
-This test checks the skills that this book uses from A3 Group Theory, A8 Representations of Finite Groups, A4 Rings and Fields, A6 Modules and A2 Linear Algebra. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:a15-answers, and each answer names the section that teaches the skill.
+This test checks the skills that this book uses from A3 Groups, A8 Representations of Finite Groups, A4 Rings, A6 Modules and A2 Advanced Linear Algebra. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:a15-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 and 8 are needed for Chapter 1, and Questions 7 and 13 for Chapter 2. Question 4 is needed for Chapter 3, Question 3 for Chapter 4, and Question 2 for Chapter 5. Questions 5, 9, 10 and 11 are needed for Chapter 6, and Question 6 for Chapter 7. Question 12 is needed for Chapter 8, and Questions 14 and 15 for Chapter 9.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 5 and 8 are needed from Chapter 1 on, and Questions 2, 7, 13, 14 and 15 from Chapter 2 on. Questions 4 and 6 are needed from Chapter 3 on, and Question 3 from Chapter 4 on. Questions 9, 10 and 11 are needed for Chapter 6, and Question 12 for Chapter 8.
 
 ## Groups and actions
 
