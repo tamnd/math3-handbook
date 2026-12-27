@@ -362,8 +362,8 @@ func TestForestOnTheMap(t *testing.T) {
 	want(t, "AG", describe(g, r), "")
 	want(t, "moats", moats(r), "")
 	r, _ = ShortestPath(g, 0, 6)
-	want(t, "path", describe(g, r), "")
-	want(t, "moats", moats(r), "")
+	want(t, "path", describe(g, r), "5:AB 5:AH 6:AC 9:BE 11:CD 11:CF 15:DG kept AC CD DG cost 15 dual 15")
+	want(t, "moats", moats(r), "A:5 ABH:1 ABCH:3 ABCEH:2 ABCDEFH:4 ")
 }
 
 func TestForests(t *testing.T) {
@@ -440,7 +440,7 @@ func TestForests(t *testing.T) {
 	for k := 3; k <= 8; k++ { // the wheel is tight
 		g, pairs := Wheel(k, 100)
 		r, _ := SteinerForest(g, pairs)
-		want(t, "wheel", fmt.Sprint(CostOf(g, r.Kept), r.Dual.RatString()), fmt.Sprint(200*(k-1), 100*k))
+		want(t, "wheel", fmt.Sprintln(CostOf(g, r.Kept), r.Dual.RatString()), fmt.Sprintln(200*(k-1), 100*k))
 		if k <= 5 {
 			_, cost := bestForest(g, pairs)
 			want(t, "best", cost, min(101*k, 200*(k-1)))
@@ -451,12 +451,12 @@ func TestForests(t *testing.T) {
 		star.Edges = append(star.Edges, Edge{U: 0, V: v, Cost: 1})
 	}
 	r, _ := SteinerForest(star, [][2]int{{0, 1}})
-	want(t, "the last step", fmt.Sprint(CostOf(star, r.Bought), CostOf(star, r.Kept), r.Dual.RatString()), "8 3 3")
+	want(t, "the last step", fmt.Sprint(CostOf(star, r.Bought), " ", CostOf(star, r.Kept), " ", r.Dual.RatString()), "8 3 3")
 }
 
 func TestStores(t *testing.T) {
 	s := SixShops()
-	want(t, "distances", s.Dist, "")
+	want(t, "distances", s.Dist, "[[3 1 5 4 9 6] [5 7 5 2 11 4] [1 3 5 6 5 6]]")
 	p := s.Locate()
 	want(t, "alpha", text(p.Alpha), "4 4 5 4 5 4")
 	want(t, "paid", text(p.Paid), "4 4 4")
