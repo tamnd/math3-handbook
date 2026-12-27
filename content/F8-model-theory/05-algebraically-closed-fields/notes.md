@@ -18,8 +18,8 @@ Chapter 6 does the same work for real closed fields. Chapter 10 uses the finite 
 
 ## Other books
 
-- [@marker2002, Chapter 3]: algebraically closed fields among the algebraic examples of a graduate text.
-- [@tentziegler2012, Section 8.4]: elimination of imaginaries and $T^{\mathrm{eq}}$.
-- [@marker2000]: a survey of 22 pages that uses algebraically closed fields as its main example.
-- [@poizat2000]: a graduate text on model theory.
-- [@mathlib2026]: the theory `FirstOrder.Language.Theory.ACF`, its completeness `FirstOrder.Field.ACF_isComplete`, the principle `FirstOrder.Field.ACF_zero_realize_iff_infinite_ACF_prime_realize`, the theorem `ax_grothendieck_zeroLocus` and the theorem of zeros `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical`.
+- Algebraically closed fields among the algebraic examples of a graduate text [@marker2002, Chapter 3].
+- Elimination of imaginaries and $T^{\mathrm{eq}}$ [@tentziegler2012, Section 8.4].
+- A survey of 22 pages that uses algebraically closed fields as its main example [@marker2000].
+- A graduate text on model theory [@poizat2000].
+- The theory `FirstOrder.Language.Theory.ACF`, its completeness `FirstOrder.Field.ACF_isComplete`, the principle `FirstOrder.Field.ACF_zero_realize_iff_infinite_ACF_prime_realize`, the theorem `ax_grothendieck_zeroLocus` and the theorem of zeros `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical` [@mathlib2026].
