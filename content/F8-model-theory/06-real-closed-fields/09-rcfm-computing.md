@@ -94,10 +94,10 @@ So a branch is a conjunction $\beta(y)$ of sign conditions, and on it the table 
 The tree of cases grows fast. A better method, the cylindrical algebraic decomposition of Collins [@collins1975], is the subject of Chapter 13. Even so, no method can be fast in the worst case.
 
 ::: theorem thm:rcfm-doubly-exponential (Davenport and Heintz, stated)
-Real quantifier elimination is doubly exponential. There are formulas of $\mathcal{L}_{\mathrm{or}}$ for which each equivalent quantifier-free formula has a length that grows doubly exponentially in the number of variables.
+Real quantifier elimination is doubly exponential.
 :::
 
-We give only the rough form that the title of the paper states [@davenportheintz1988]. The exact family of formulas and the constants are in the paper.
+This is the title of the paper [@davenportheintz1988], and we give no more than the title says. The exact family of formulas, the measure of size and the constants are in the paper.
 
 ::: check chk:rcfm-computing
 
