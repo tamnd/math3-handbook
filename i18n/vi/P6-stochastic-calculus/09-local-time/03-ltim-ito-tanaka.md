@@ -14,7 +14,7 @@ và độ đo này hữu hạn trên các tập compact. Với $f \in C^2$, $\mu
 (a) Hàm lồi $f(x) = \lvert x \rvert + x^2/2$ và hai tiếp tuyến một phía $y = x$ và $y = -x$ của nó tại $0$ (nét đứt). (b) Đạo hàm trái $f'_-(x) = \operatorname{sgn}(x) + x$ của nó, có giá trị $-1$ tại $0$ (chấm đặc). Bước nhảy có độ cao $2$ tại $0$ là khối lượng $\mu(\{0\})$, và hệ số góc $1$ ở các chỗ khác là mật độ của $\mu$.
 :::
 
-Công thức của mục này lấy tích phân các thời gian địa phương $L^a_t$ theo $\mu(da)$. Muốn vậy, $a \mapsto L^a_t$ phải đo được, trong khi @thm:ltim-tanaka chỉ xác định mỗi $L^a$ nếu không kể một tập có độ đo không phụ thuộc vào $a$. Bổ đề sau đây chọn các phiên bản cùng một lúc. Như trong chứng minh của @thm:ltim-tanaka, đặt
+Công thức của mục này lấy tích phân các thời gian địa phương $L^a_t$ theo $\mu(da)$. Muốn vậy, $a \mapsto L^a_t$ phải đo được, trong khi @thm:ltim-tanaka chỉ xác định mỗi $L^a$ sai khác một tập có độ đo không, và tập này phụ thuộc vào $a$. Bổ đề sau đây chọn các phiên bản cùng một lúc. Như trong chứng minh của @thm:ltim-tanaka, đặt
 $$ L^{a,n}_t = \int_0^t \rho_n(X_s - a) \, d\langle X \rangle_s . $$
 Với $K > 0$, đặt $\Omega_K = \{\lvert X_0 \rvert < K\}$, một biến cố của $\mathcal{F}_0$, và gọi $T_K$ là thời điểm đầu tiên mà $\lvert X \rvert$, $\langle M \rangle$ hoặc $\lvert A \rvert$ đạt tới $K$. Vậy $T_K = 0$ ở ngoài $\Omega_K$, và trên $\Omega_K$ cả ba quá trình không quá $K$ trên $[0, T_K]$.
 
@@ -30,14 +30,14 @@ Mỗi dấu ngoặc vuông có giá trị tuyệt đối không quá $1/n$. Ta c
 
 Với số hạng martingale, trước hết ta tìm một cận cho mọi mức $b$ và mọi $m$. Vì $f_m$ là $1$-Lipschitz, trên $\Omega_K$ tại $s = t \wedge T_K$, @eq:ltim-smooth cho
 $$ L^{b,m}_s \le \lvert X_s - X_0 \rvert + \Big\lvert \int_0^s f_m'(X - b) \, dM \Big\rvert + \lvert A \rvert_s \le 3K + \Big\lvert \int_0^s f_m'(X - b) \, dM \Big\rvert . $$
-Vì $\Omega_K \in \mathcal{F}_0$, có thể đưa $\mathbf{1}_{\Omega_K}$ vào trong hàm dưới dấu tích phân, và phép đẳng cự (@cor:itoi-isometry) chặn trung bình của số hạng cuối trên $\Omega_K$ bởi $(\mathbb{E}[\mathbf{1}_{\Omega_K} \langle M \rangle_{T_K}])^{1/2} \le \sqrt K$. Vậy $\mathbb{E}[\mathbf{1}_{\Omega_K} L^{b,m}_{t \wedge T_K}] \le C_K$. Tiếp theo, $\rho_{2n} \ge 2nc$ trên $[\frac{1}{8n}, \frac{3}{8n}]$, một khoảng có độ dài $\frac{1}{4n}$. Bốn tịnh tiến của nó, theo $b_j = \frac{2j - 1}{8n}$ với $j = 0, 1, 2, 3$, phủ $(0, 1/n)$, nên
+Vì $\Omega_K \in \mathcal{F}_0$, có thể đưa $\mathbf{1}_{\Omega_K}$ vào trong hàm dưới dấu tích phân, và phép đẳng cự (@cor:itoi-isometry) chặn trung bình của số hạng cuối trên $\Omega_K$ bởi $(\mathbb{E}[\mathbf{1}_{\Omega_K} \langle M \rangle_{T_K}])^{1/2} \le \sqrt K$. Vậy $\mathbb{E}[\mathbf{1}_{\Omega_K} L^{b,m}_{t \wedge T_K}] \le C_K$. Tiếp theo, $\rho_{2n} \ge 2nc$ trên $[\frac{1}{8n}, \frac{3}{8n}]$, một khoảng có độ dài $\frac{1}{4n}$. Bốn bản tịnh tiến của nó, dịch đi $b_j = \frac{2j - 1}{8n}$ với $j = 0, 1, 2, 3$, phủ $(0, 1/n)$, nên
 $$ \mathbf{1}\{0 < y < 1/n\} \le \frac{1}{2nc} \sum_{j=0}^{3} \rho_{2n}(y - b_j) , \qquad \mathbb{E}\Big[ \mathbf{1}_{\Omega_K} \int_0^{t \wedge T_K} \mathbf{1}\{0 < X_r - a < 1/n\} \, d\langle M \rangle_r \Big] \le \frac{4 C_K}{2nc} . $$
 Vì $H^2 \le 4 \cdot \mathbf{1}\{0 < X - a < 1/n\}$, phép đẳng cự cho $\mathbb{E}[\mathbf{1}_{\Omega_K} (\int_0^{t \wedge T_K} H \, dM)^2] \le 8 C_K/(cn)$. Bất đẳng thức Cauchy-Schwarz cho @eq:ltim-error.
 
 Bây giờ cho $n = k^2$. Theo bất đẳng thức Chebyshev, số hạng martingale vượt quá $\delta$ trên $\Omega_K$ với xác suất không quá $8 C_K/(c \delta^2 k^2)$, và các số này có tổng hữu hạn, nên theo bổ đề Borel-Cantelli số hạng đó dần tới $0$ hầu chắc chắn trên $\Omega_K$. Các dấu ngoặc vuông dần tới $0$, và tích phân theo $d\lvert A \rvert$ cũng vậy, trên từng quỹ đạo, theo hội tụ bị trội: $\mathbf{1}\{0 < x < 1/n\} \to 0$ với mọi $x$. Vậy $L^{a,k^2}_t \to L^a_t$ hầu chắc chắn trên $\Omega_K \cap \{T_K > t\}$, và các biến cố này tăng tới $\Omega$ khi $K \to \infty$. Cuối cùng, $a \mapsto L^{a,n}_t$ liên tục, theo hội tụ bị trội, vì $\rho_n$ bị chặn và liên tục. Một hàm liên tục theo $a$ và đo được theo $\omega$ thì đo được theo $(a, \omega)$, và $\liminf$ của các hàm đo được là đo được. Mỗi $L^{a,n}_t$ tăng theo $t$, và $\mathcal{L}^a_t$ cũng vậy.
 :::
 
-Từ đây trở đi, $L^a_t$ chỉ phiên bản $\mathcal{L}^a_t$ của @lem:ltim-measurable, cho đến khi Mục 9.5 thay nó bằng một phiên bản liên tục cho chuyển động Brown.
+Từ đây trở đi, ký hiệu $L^a_t$ dùng để chỉ phiên bản $\mathcal{L}^a_t$ của @lem:ltim-measurable, cho đến khi Mục 9.5 thay nó bằng một phiên bản liên tục trong trường hợp chuyển động Brown.
 
 ::: theorem thm:ltim-ito-tanaka (Công thức Itô-Tanaka)
 Cho $f$ là hiệu của hai hàm lồi, có đạo hàm trái $f'_-$ và đạo hàm bậc hai $\mu$, và cho $X$ là một semimartingale liên tục. Hầu chắc chắn, với mọi $t \ge 0$,
@@ -47,9 +47,9 @@ $$ f(X_t) = f(X_0) + \int_0^t f'_-(X_s) \, dX_s + \frac12 \int_{\mathbb{R}} L^a_
 Ta gọi @eq:ltim-ito-tanaka là **công thức Itô-Tanaka**. Với $f(x) = \lvert x - b \rvert$, đó là công thức Tanaka @eq:ltim-tanaka, vì $\mu = 2\delta_b$. Với $f \in C^2$, nó phải khớp với công thức Itô, và Mục 9.4 rút ra hệ quả của điều này.
 
 ::: proof
-Cả hai vế tuyến tính theo $f$, nên có thể cho $f$ lồi và $\mu \ge 0$. Đặt $f_n(x) = \int f(x - y) \rho_n(y) \, dy$, một hàm thuộc $C^\infty$, vì các đạo hàm của nó rơi vào $\rho_n$. Viết $f(x - y) = f(x_0 - y) + \int_{x_0}^x f'_-(u - y) \, du$ và dùng định lý Fubini, ta được $f_n'(x) = \int f'_-(x - y) \rho_n(y) \, dy$. Khi $n \to \infty$, $f_n(x) \to f(x)$, và $f_n'(x) \to f'_-(x)$, vì $\rho_n$ tập trung trên $(0, 1/n)$ và $f'_-$ liên tục trái. Với $x < x'$, định lý Fubini cho
+Cả hai vế tuyến tính theo $f$, nên có thể cho $f$ lồi và $\mu \ge 0$. Đặt $f_n(x) = \int f(x - y) \rho_n(y) \, dy$, một hàm thuộc $C^\infty$, vì các đạo hàm của nó tác động lên $\rho_n$. Viết $f(x - y) = f(x_0 - y) + \int_{x_0}^x f'_-(u - y) \, du$ và dùng định lý Fubini, ta được $f_n'(x) = \int f'_-(x - y) \rho_n(y) \, dy$. Khi $n \to \infty$, $f_n(x) \to f(x)$, và $f_n'(x) \to f'_-(x)$, vì $\rho_n$ tập trung trên $(0, 1/n)$ và $f'_-$ liên tục trái. Với $x < x'$, định lý Fubini cho
 $$ f_n'(x') - f_n'(x) = \int \rho_n(y) \, \mu([x - y, x' - y)) \, dy = \int \mu(da) \int_x^{x'} \rho_n(z - a) \, dz = \int_x^{x'} \Big( \int \rho_n(z - a) \, \mu(da) \Big) dz , $$
-nên $f_n''(x) = \int \rho_n(x - a) \, \mu(da)$. Công thức Itô cho $f_n$ và thêm một lần định lý Fubini cho
+nên $f_n''(x) = \int \rho_n(x - a) \, \mu(da)$. Từ công thức Itô cho $f_n$ và định lý Fubini, dùng thêm một lần nữa, ta được
 $$ f_n(X_t) = f_n(X_0) + \int_0^t f_n'(X_s) \, dX_s + \frac12 \int_{\mathbb{R}} L^{a,n}_t \, \mu(da) . $$
 
 Cho $n \to \infty$ và giữ $t$ cố định. Vế trái dần tới $f(X_t)$, và $f_n(X_0) \to f(X_0)$. Các hàm dưới dấu tích phân $f_n'(X_s)$ dần tới $f'_-(X_s)$ và bị chặn bởi $h(X^*_s)$, trong đó $X^*_s = \sup_{r \le s} \lvert X_r \rvert$ và $h(r) = \sup \{ \lvert f'_-(u) \rvert : \lvert u \rvert \le r + 1 \}$. Cận này là một hàm Borel của một quá trình liên tục và thích nghi, nên nó đo được lũy tiến và bị chặn địa phương, và @thm:itoi-dominated cho $\int_0^t f_n'(X) \, dX \to \int_0^t f'_-(X) \, dX$ theo xác suất.

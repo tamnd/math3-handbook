@@ -24,11 +24,11 @@ Thời gian địa phương là duy nhất theo nghĩa hai quá trình như vậ
 ::: proof
 Thay $X$ bằng $X - a$ không làm thay đổi các tích phân và móc, nên có thể cho $a = 0$. Cố định một hàm $\rho \in C^\infty(\mathbb{R})$ thỏa mãn $\rho \ge 0$, $\int \rho = 1$, có giá trong $[\frac18, \frac78]$, và $\rho \ge c > 0$ trên $[\frac14, \frac34]$. Đặt $\rho_n(y) = n \rho(ny)$, một mật độ có giá trong $(0, 1/n)$, và
 $$ f_n(x) = \int \lvert x - y \rvert \, \rho_n(y) \, dy = \int_{-\infty}^{x} (x - y) \, \rho_n(y) \, dy + \int_{x}^{\infty} (y - x) \, \rho_n(y) \, dy . $$
-Khi đó $f_n \in C^\infty$, vì $f_n(x) = \int \lvert u \rvert \rho_n(x - u) \, du$ và các đạo hàm rơi vào $\rho_n$. Lấy đạo hàm dạng thứ hai, ta được
+Khi đó $f_n \in C^\infty$, vì $f_n(x) = \int \lvert u \rvert \rho_n(x - u) \, du$ và các đạo hàm tác động lên $\rho_n$. Lấy đạo hàm dạng thứ hai, ta được
 $$ f_n'(x) = \int_{-\infty}^x \rho_n(y) \, dy - \int_x^\infty \rho_n(y) \, dy , \qquad f_n''(x) = 2 \rho_n(x) . $$
 Vậy $\lvert f_n' \rvert \le 1$, $f_n'(x) = -1$ khi $x \le 0$ và $f_n'(x) = 1$ khi $x \ge 1/n$. Do đó $f_n'(x) \to \operatorname{sgn}(x)$ với mọi $x$, kể cả $x = 0$, nơi cả hai vế bằng $-1$. Ngoài ra, $\lvert f_n(x) - \lvert x \rvert \rvert \le \int \lvert y \rvert \rho_n(y) \, dy \le 1/n$.
 
-Công thức Itô cho $f_n$ cho biết, hầu chắc chắn với mọi $t$,
+Áp dụng công thức Itô cho $f_n$, ta được, hầu chắc chắn với mọi $t$,
 $$ f_n(X_t) = f_n(X_0) + \int_0^t f_n'(X_s) \, dX_s + L^n_t , \qquad L^n_t = \int_0^t \rho_n(X_s) \, d\langle X \rangle_s . $$ {#eq:ltim-smooth}
 Cho $n \to \infty$. Khi đó $f_n(X) \to \lvert X \rvert$ đều. Các hàm dưới dấu tích phân $f_n'(X_s)$ dần tới $\operatorname{sgn}(X_s)$ tại mọi điểm và bị chặn bởi $1$, nên theo @thm:itoi-dominated, $\int_0^s f_n'(X) \, dX \to \int_0^s \operatorname{sgn}(X) \, dX$ đều trên $[0, t]$, theo xác suất. Do đó $L^n$ hội tụ đều trên $[0, t]$, theo xác suất, tới quá trình liên tục và thích nghi
 $$ L_t = \lvert X_t \rvert - \lvert X_0 \rvert - \int_0^t \operatorname{sgn}(X_s) \, dX_s . $$
@@ -39,7 +39,7 @@ Tiếp theo là phần về giá. Cố định $\varepsilon > 0$ và hàm liên 
 Cuối cùng, $x^+ = (\lvert x \rvert + x)/2$ và $x^- = (\lvert x \rvert - x)/2$. Cộng hoặc trừ $X_t = X_0 + \int_0^t 1 \, dX_s$ trong @eq:ltim-tanaka rồi chia cho $2$. Vì $(\operatorname{sgn}(x) + 1)/2 = \mathbf{1}\{x > 0\}$ và $(\operatorname{sgn}(x) - 1)/2 = -\mathbf{1}\{x \le 0\}$, ta được @eq:ltim-plus.
 :::
 
-Chứng minh cho thấy nhiều hơn: $L^a_t$ là giới hạn theo xác suất của $\int_0^t \rho_n(X_s - a) \, d\langle X \rangle_s$, tức là thời gian ở trong một dải mỏng ngay phía trên $a$, có trọng số $\rho_n$ và đo bằng đồng hồ $\langle X \rangle$. Với chuyển động Brown, Mục 9.5 chứng minh rằng ước lượng bằng dải @eq:ltim-band hội tụ hầu chắc chắn tới $L^0_t$, tại mọi mức và mọi thời điểm cùng một lúc. @fig:ltim-tanaka cho thấy ba số hạng của @eq:ltim-tanaka trên quỹ đạo của @ex:ltim-one-path.
+Chứng minh cho thấy nhiều hơn thế: $L^a_t$ là giới hạn theo xác suất của $\int_0^t \rho_n(X_s - a) \, d\langle X \rangle_s$, tức là thời gian ở trong một dải mỏng ngay phía trên $a$, có trọng số $\rho_n$ và đo bằng đồng hồ $\langle X \rangle$. Với chuyển động Brown, Mục 9.5 chứng minh rằng ước lượng bằng dải @eq:ltim-band hội tụ hầu chắc chắn tới $L^0_t$, tại mọi mức và mọi thời điểm cùng một lúc. @fig:ltim-tanaka cho thấy ba số hạng của @eq:ltim-tanaka trên quỹ đạo của @ex:ltim-one-path.
 
 ::: figure fig:ltim-tanaka {fig=p6-ltim-tanaka width=0.75}
 Ba số hạng của @eq:ltim-tanaka tại $a = 0$ trên quỹ đạo của @ex:ltim-one-path: $\lvert B_t \rvert$ (nét liền), các tổng $W_t$ của $\operatorname{sgn}(B) \, dB$ (nét đứt) và $L^0_t = \lvert B_t \rvert - W_t$ (nét chấm). Thời gian địa phương chỉ tăng khi $B$ ở tại $0$. Tại $t = 1$, $W_1 = -0.6841$ và $L^0_1 = 0.7582$.

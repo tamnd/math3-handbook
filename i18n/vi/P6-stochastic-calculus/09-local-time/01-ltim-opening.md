@@ -15,7 +15,7 @@ $$ \mathbb{E} L^{\varepsilon}_1 \to \int_0^1 \frac{ds}{\sqrt{2 \pi s}} = \frac{2
 Với $\varepsilon = 0.1$, $0.03$ và $0.01$, các trung bình là $0.7492$, $0.7830$ và $0.7929$; gói `examples/P6/localtime` tính chúng bằng công thức Simpson. Ước lượng này chệch về phía thấp, khoảng $\varepsilon/2$ khi $\varepsilon$ nhỏ, vì dải cũng tính cả thời gian ở gần các mức $a \ne 0$, nơi quỹ đạo ở ít thời gian hơn.
 
 ::: example ex:ltim-one-path (Ba dải trên một quỹ đạo)
-Gói này sinh một quỹ đạo trên $[0, 1]$ với $2^{16}$ bước. Quỹ đạo kết thúc tại $B_1 = -0.0741$ và có các giá trị trong $[-1.1316, 0.5862]$. Ước lượng @eq:ltim-band tại $t = 1$ là $1.0691$ với $\varepsilon = 0.1$, $0.7680$ với $\varepsilon = 0.03$ và $0.7591$ với $\varepsilon = 0.01$. Công thức Tanaka của Mục 9.2 cho giá trị $0.7582$ của giới hạn trên cùng quỹ đạo đó. @fig:ltim-occupation cho thấy dải này và ba ước lượng như các hàm của $t$. Chúng chỉ tăng khi quỹ đạo ở trong dải, và các ước lượng của những dải hẹp bám sát giới hạn.
+Gói này sinh một quỹ đạo trên $[0, 1]$ với $2^{16}$ bước. Quỹ đạo kết thúc tại $B_1 = -0.0741$ và trải trên đoạn $[-1.1316, 0.5862]$. Ước lượng @eq:ltim-band tại $t = 1$ là $1.0691$ với $\varepsilon = 0.1$, $0.7680$ với $\varepsilon = 0.03$ và $0.7591$ với $\varepsilon = 0.01$. Công thức Tanaka của Mục 9.2 cho giá trị $0.7582$ của giới hạn trên cùng quỹ đạo đó. @fig:ltim-occupation cho thấy dải này và ba ước lượng như các hàm của $t$. Chúng chỉ tăng khi quỹ đạo ở trong dải, và các ước lượng của những dải hẹp bám sát giới hạn.
 :::
 
 ::: figure fig:ltim-occupation {fig=p6-ltim-occupation width=0.95 panels=2}
@@ -23,7 +23,7 @@ Gói này sinh một quỹ đạo trên $[0, 1]$ với $2^{16}$ bước. Quỹ �
 :::
 
 ::: algorithm alg:ltim-occupation (Ước lượng bằng thời gian lưu trú)
-Hàm `Occupation` đếm các điểm lưới của một quỹ đạo $x_0, \ldots, x_n$ có bước $h$ mà nằm trong dải quanh $a$, và trả về $h/(2\varepsilon)$ nhân với số điểm đếm được.
+Hàm `Occupation` đếm các điểm lưới của một quỹ đạo $x_0, \ldots, x_n$ với bước $h$ nằm trong dải quanh $a$, và trả về $h/(2\varepsilon)$ nhân với số điểm đếm được.
 
 ```go file=examples/P6/localtime/localtime.go region=occupation
 for k := 0; k+1 < len(x); k++ {
