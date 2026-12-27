@@ -89,7 +89,7 @@ The first inequality is part 2 for $\alpha[n]$. The second one is part 3 for $\a
 *Part 4.* By part 3 of @lem:ptot-walks the walk from $\alpha$ with the number $n$ meets $\beta + 1$ and then $\beta$. So $F_{\beta + 1}(n) \le F_\alpha(n)$. We saw above that $F_\beta(n) < F_{\beta + 1}(n)$ for $n \ge 1$.
 :::
 
-The three parts need each other. Part 2 for a limit uses part 3 for smaller codes, and part 3 uses that the functions increase. The bound in part 4 cannot be made smaller in general. For $\beta = 3$ and $\alpha = \omega$ we have $N(\beta) = 3$. At $n = 1$ the function $F_3$ is larger, at $n = 2$ the two are equal, and from $n = 3$ on $F_\omega$ is larger.
+We prove the parts together, because part 2 for a limit uses part 3 for smaller codes. Part 3 itself needs only part 1. The bound in part 4 cannot be made smaller in general. For $\beta = 3$ and $\alpha = \omega$ we have $N(\beta) = 3$. At $n = 1$ the function $F_3$ is larger, at $n = 2$ the two are equal, and from $n = 3$ on $F_\omega$ is larger.
 
 ::: pitfall pit:ptot-other-sequences (The sequences matter)
 The proof used one special property of our fundamental sequences, $\lambda[n + 1] \to_{n + 1} \lambda[n]$. A sequence that goes up to $\lambda$ need not have it. Take for $\omega \cdot 2$ the sequence $0, 4, \omega, \omega + 1, \omega + 2, \dots$ with the places $0, 1, 2, \dots$ It goes up strictly to $\omega \cdot 2$. But for the function $G$ with $G(n) = F_{\lambda[n]}(n)$ we get
@@ -117,7 +117,7 @@ $$ A(m + 1, n) = A_m^{(n + 1)}(1) \le F_m^{(n + 1)}(1) \le F_m^{(n + 1)}(n) = F_
 3. A computable function gives $F_{n + 1}(n)$, because the recursion of @eq:ptot-fast is a program. If $F_\omega$ were primitive recursive, part 1 would give an $m$ with $F_\omega(n) < F_m(n)$ for all $n \ge 1$. But $F_\omega(n) = F_{n + 1}(n) > F_m(n)$ for $n = m + 1$.
 :::
 
-The proposition says "only if" and not "if". A function below $F_2$ need not be primitive recursive, and it need not even be computable. The function with the value 1 at the codes of programs that stop on themselves and 0 elsewhere is an example. The growth of the values says nothing about the time that a program needs to find them. In @sec:ptot-classification we will bound the running time, and then "if" is true too.
+The proposition goes in one direction only. A function with the values 0 and 1 need not be primitive recursive, and it need not even be computable. The function with the value 1 at the codes of programs that stop on themselves and 0 elsewhere is an example. The growth of the values says nothing about the time that a program needs to find them. In @sec:ptot-classification we will bound the running time, and then "if" is true too.
 
 So the first $\omega$ functions of the hierarchy belong to the primitive recursive functions, and $F_\omega$ plays the part of the Ackermann function. The hierarchy goes on for a long time after it. The functions $F_{\omega + 1}$, $F_{\omega \cdot 2}$, $F_{\omega^2}$, $F_{\omega^\omega}$ and $F_{\omega^{\omega^\omega}}$ are all computable by the same short program @alg:ptot-hierarchy. Their values are out of reach, but their definitions are not, and a theory can prove facts about them.
 

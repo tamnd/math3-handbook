@@ -22,7 +22,7 @@ $\mathsf{PRA}$ proves for all codes $a, b$ and all numbers $n, y, z$:
 1. if $H_a(n) = y$ and $H_a(n) = z$, then $y = z$;
 2. $H_0(n) = n$, and $H_{a + 1}(n) = y \leftrightarrow H_a(n + 1) = y$, and $H_a(n) = y \leftrightarrow H_{a[n]}(n) = y$ if $a$ is a limit;
 3. if $b + a$ is normal, then $H_{b + a}(n) = y \leftrightarrow \exists z \, \bigl( H_a(n) = z \wedge H_b(z) = y \bigr)$;
-4. $F_0(n) = n + 1$, and $F_a(n) = y \leftrightarrow F_{a[n]}(n) = y$ if $a$ is a limit; and $F_{a + 1}(n) = y$ holds if and only if there is a sequence $z_0, z_1, \dots, z_{n + 1}$ with $z_0 = n$, $z_{n + 1} = y$ and $F_a(z_j) = z_{j + 1}$ for all $j \le n$.
+4. $F_0(n) = n + 1$, and $F_a(n) = y \leftrightarrow F_{a[n]}(n) = y$ if $a$ is a limit; and $F_{a + 1}(n) = y$ holds if and only if there are sequences $z_0, \dots, z_{n + 1}$ and $i_0, \dots, i_n$ with $z_0 = n$ and $z_{n + 1} = y$ such that for each $j \le n$ the walk from $(\hat{\omega}^a, z_j)$ comes to the code 0 after exactly $i_j$ steps, with the number $z_{j + 1}$.
 :::
 
 ::: proof
@@ -33,10 +33,10 @@ $\mathsf{PRA}$ proves for all codes $a, b$ and all numbers $n, y, z$:
 $$ \operatorname{cd}(b + a, n, i) = b + \operatorname{cd}(a, n, i) , \qquad \operatorname{nb}(b + a, n, i) = \operatorname{nb}(a, n, i) . $$
 This is an induction on $i$. When the first walk arrives at $(0, z)$, the second one is at $(b, z)$ and goes on from there.
 
-4. The first two claims are part 2 for $\hat{\omega}^0 = 1$ and for the limit $\hat{\omega}^a$. For the third, the walk from $\hat{\omega}^{a + 1}$ goes to $n + 1$ copies of $\hat{\omega}^a$. Apply part 3 to one copy after another. The sequence of the $z_j$ and the numbers of steps between them are found by a bounded search in the one direction, and by an induction on $j$ in the other.
+4. The first two claims are part 2 for $\hat{\omega}^0 = 1$ and for the limit $\hat{\omega}^a$. For the third, the walk from $\hat{\omega}^{a + 1}$ goes to $n + 1$ copies of $\hat{\omega}^a$. Apply part 3 to one copy after another. In the one direction a bounded search finds the numbers $z_j$ and $i_j$ in the walk from $(\hat{\omega}^{a + 1}, n)$. In the other direction show by induction on $j$ that after $1 + i_0 + \dots + i_{j - 1}$ steps this walk is at $n + 1 - j$ copies of $\hat{\omega}^a$ with the number $z_j$. This is a formula without quantifiers. The numbers $i_j$ belong to the statement, because in general $\mathsf{PRA}$ cannot collect them from $n + 1$ separate claims that they exist.
 :::
 
-All inductions here are on the number of steps of a computation, for formulas without quantifiers. So $\mathsf{PRA}$ knows how the values of the functions depend on each other. What it does not know is that the values exist.
+All inductions here are for formulas without quantifiers. So $\mathsf{PRA}$ knows how the values of the functions depend on each other. What it does not know is that the values exist.
 
 ## Existence by transfinite induction
 
@@ -71,7 +71,7 @@ For small $\alpha$ one can write these proofs by hand. They show what the jump d
 ::: example ex:ptot-omega-by-hand ($F_\omega$ is total)
 Let $B(k)$ be the formula "$F_k$ is total", that is, $\forall n \, \exists y \; F_k(n) = y$ with the variable $k$ for a finite code. We argue in $\mathsf{PA}$ and use @lem:ptot-graph.
 
-$B(0)$ holds, since $F_0(n) = n + 1$. Suppose $B(k)$, and let $n$ be given. We show by induction on $j$ that the sequence $z_0 = n$, $z_{j + 1} = F_k(z_j)$ exists up to the place $j$. For $j = 0$ it does. If $z_j$ exists, then $B(k)$ for the input $z_j$ gives $z_{j + 1}$. For $j = n + 1$ we get $F_{k + 1}(n)$. So $B(k + 1)$ holds.
+$B(0)$ holds, since $F_0(n) = n + 1$. Suppose $B(k)$, and let $n$ be given. We show by induction on $j$ that the sequence $z_0 = n$, $z_{j + 1} = F_k(z_j)$ exists up to the place $j$, together with the numbers of steps between its members. For $j = 0$ it does. If $z_j$ exists, then $B(k)$ for the input $z_j$ gives $z_{j + 1}$ and the number of steps. For $j = n + 1$ we get $F_{k + 1}(n)$ by part 4 of the lemma. So $B(k + 1)$ holds.
 
 By induction $B(k)$ holds for all $k$. Since $\omega[n] = n + 1$, $F_\omega(n) = F_{n + 1}(n)$ exists by $B(n + 1)$. So $\mathsf{PA}$ proves that $F_\omega$ is total.
 :::

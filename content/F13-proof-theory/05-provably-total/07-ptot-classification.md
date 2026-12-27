@@ -26,7 +26,9 @@ What made this work? At each sequent all formulas were false, apart from the one
 
 ## The false path
 
-Now we make this precise for names. Fix a bounded formula $\theta(x, y)$ of $\mathcal{L}_A$ with no other free variables, in negation normal form. A bounded quantifier $\forall z < t$ stands for $\forall z \, (\neg \, z < t \vee \dots)$, and $\exists z < t$ for $\exists z \, (z < t \wedge \dots)$. By a *small formula* we mean a closed formula that comes from a subformula of $\theta$ when we put numbers for its free variables, in value form. There are finitely many subformulas, and each of them, read as a relation between numbers, is primitive recursive. So a primitive recursive function decides from the code of a small formula if it is true.
+Now we make this precise for names. Recall from @def:gent-names that a name $h$ is a finite code for an infinite derivation. From $h$ one computes its last rule $\operatorname{rule}(h)$, its last sequent $\operatorname{End}(h)$, an ordinal $o(h)$, a number $c(h)$ that is 0 only if there are no cuts, and names $h[j]$ for the premises.
+
+Fix a bounded formula $\theta(x, y)$ of $\mathcal{L}_A$ with no other free variables, in negation normal form. A bounded quantifier $\forall z < t$ stands for $\forall z \, (\neg \, z < t \vee \dots)$, and $\exists z < t$ for $\exists z \, (z < t \wedge \dots)$. By a *small formula* we mean a closed formula that comes from a subformula of $\theta$ when we put numbers for its free variables, in value form. There are finitely many subformulas, and each of them, read as a relation between numbers, is primitive recursive. So a primitive recursive function decides from the code of a small formula if it is true.
 
 Let $n$ be a number. A name $h$ is *good for* $n$ if $c(h) = 0$ and if each formula of $\operatorname{End}(h)$ is $\exists y \, \theta(n, y)$ or a false small formula. The *false path* of a good name $h$ is the sequence $h_0 = h, h_1, h_2, \dots$ with this rule. If $\operatorname{rule}(h_i)$ is a step for $\exists$ with the main formula $\exists y \, \theta(n, y)$ and a number $k$ such that $\theta(n, k)$ is true, then the path ends, and $k$ is its *witness*. Otherwise $h_{i + 1} = \operatorname{next}(h_i)$, where $\operatorname{next}$ chooses a premise by the last rule:
 
@@ -100,6 +102,14 @@ For a function $f \colon \mathbb{N} \to \mathbb{N}$ the following are equivalent
 Moreover, if $\mathsf{PA} \vdash \mathrm{Tot}(\bar{e})$, then the program $e$ itself has such an $\alpha$.
 :::
 
+The way from a proof to a bound has five steps:
+
+1. a proof of $\mathrm{Tot}(\bar{e})$ in $\mathsf{PA}$;
+2. a name without cuts for it;
+3. the inversion of this name for the input $n$;
+4. the false path of the new name, with its controlled ordinals;
+5. the bound for the length of this path, and from it one for the running time.
+
 ::: proof
 *From a proof to a bound.* Let $\mathsf{PA} \vdash \mathrm{Tot}(\bar{e})$. The translation of $\mathrm{Run}(\bar{e}, x, s)$ into $\mathcal{L}_A$ is a $\Sigma_1$ formula, up to equivalence in $\mathsf{PA}$, and it is true for the same numbers. Let it be $\exists \vec{w} \, \rho(x, s, \vec{w})$ with a bounded formula $\rho$. We put one bound on all these variables:
 $$ \theta(x, y) \; = \; \exists s < S(y) \; \exists \vec{w} < S(y) \; \rho(x, s, \vec{w}) . $$
@@ -122,7 +132,7 @@ The configuration after $b$ steps is primitive recursive in $n$ and $b$, so $u$ 
 
 Look at the second part once more. $\mathsf{PA}$ does not have to know that the clock runs long enough. It proves only that the clock stops. That the output is $f(n)$ is a fact about the program, and @def:ptot-provably-total does not ask for a proof of it.
 
-The theorem speaks about time and not about size. A function with small values can need a long time, and then $\mathsf{PA}$ fails for it although nothing grows. On the other hand the theorem does not depend much on the kind of machine. Suppose that another machine can do the work of a register program in a time that is primitive recursive in the old time, and also the other way round. Then the same class comes out, by @lem:ptot-bounds.
+The theorem speaks about time and not about size. A function with small values can need a long time, and then $\mathsf{PA}$ fails for it although nothing grows. On the other hand the theorem does not depend much on the kind of machine. Suppose that another machine can do the work of a register program in a time that is primitive recursive in the input and the old time, and also the other way round. Then the same class comes out, by @lem:ptot-bounds.
 
 With natural numbers $k$ in the place of $\alpha$ the theorem describes a class that we know. A function is primitive recursive if and only if some program computes it within time $F_k(n + 1)$ for some $k$. From left to right, the program $P_f$ in the proof of @lem:ptot-search has a primitive recursive running time, and @prop:ptot-primitive-recursive bounds it as in part 3 of @lem:ptot-bounds. From right to left, the program with a clock is primitive recursive, because $F_k$ is. This is the "if" that was missing in @sec:ptot-fast. @fig:ptot-classes shows the classes.
 

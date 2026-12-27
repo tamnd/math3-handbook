@@ -133,7 +133,7 @@ $$ G_{k + 1}(n + 1) = G_k^{(n + 1)}(n + 1) = F_k^{(n + 1)}(n) + 1 = F_{k + 1}(n)
 
 1. By part 2 of @thm:ptot-domination, $F_{h(n)}(n) < F_{h(n)}(n + 1)$. By @eq:ptot-succ-step $F_k(m) \le F_{k + 1}(m)$ for all $k$, and so $F_{h(n)}(n + 1) \le F_{h(n + 1)}(n + 1)$.
 2. For $n \ge 1$ the numbers $F_0(n) < F_1(n) < F_2(n) < \dots$ increase strictly, so they pass $f(n)$. Let $h(0) = 0$, and let $h(n)$ be the least number above $h(n - 1)$ with $F_{h(n)}(n) > f(n)$. At $n = 0$ the value of $F^h$ is 1, whatever $h$ is.
-3. $F_{\varepsilon_0}$ is computable, so the search for $h(n)$ is a program, and it stops. But $h$ is not provably total in $\mathsf{PA}$, since otherwise $n \mapsto F_{h(n)}(n)$ would be. So with a computable fundamental sequence $F_\omega$ can be larger than $F_{\varepsilon_0}$ with ours. Such a sentence has a meaning only if one names the fundamental sequences.
+3. $F_{\varepsilon_0}$ is computable, so the search for $h(n)$ is a program, and it stops. But $h$ is not provably total in $\mathsf{PA}$, since otherwise $n \mapsto F_{h(n)}(n)$ would be provably total too. But for $n \ge 1$ it is larger than $F_{\varepsilon_0}(n)$, and by parts 1 and 2 of @cor:ptot-epsilon no provably total function is. So with a computable fundamental sequence $F_\omega$ can be larger than $F_{\varepsilon_0}$ with ours. Such a sentence has a meaning only if one names the fundamental sequences.
 :::
 
 ::: solution exr:ptot-hardy-increasing
@@ -156,7 +156,7 @@ We always take the largest code that the budget allows.
 
 ::: solution exr:ptot-slow-function
 
-1. $F_{\varepsilon_0}(0) = 1$, so $f(0) = 0$ and $f(1) = 1$. We have $f(x) = 1$ for $1 \le x < F_{\varepsilon_0}(1)$, so for $F_{\omega^\omega}(1) - 1$ numbers. For $x = F_{\varepsilon_0}(y)$ the value $f(x)$ is larger than $y$, so $f$ is not bounded.
+1. $F_{\varepsilon_0}(0) = 1$, so $f(0) = 0$ and $f(1) = 1$. We have $f(x) = 1$ for $1 \le x < F_{\varepsilon_0}(1)$, so for $F_{\omega^\omega}(1) - 1$ numbers. Let $x$ be the largest of $F_{\varepsilon_0}(0), \dots, F_{\varepsilon_0}(y)$. Then $f(x)$ is larger than $y$, so $f$ is not bounded.
 2. Suppose that $\mathsf{PA}$ proves the program total. We argue in $\mathsf{PA}$ and show by induction on $m$ that the values $F_{\varepsilon_0}(j)$ exist for all $j < m$. This is a $\Sigma_1$ formula, and for $m = 0$ there is nothing to show. For the step let $x$ be the largest of these values, or 0 if $m = 0$. The program stops on $x$. It has computed values completely until one of them was larger than $x$. The first $m$ values are at most $x$, so the run contains the value $F_{\varepsilon_0}(m)$. So $\mathsf{PA}$ proves that $F_{\varepsilon_0}(m)$ exists for all $m$, and this contradicts @cor:ptot-epsilon.
 :::
 
@@ -245,6 +245,12 @@ $$ \mathsf{PA} \vdash \forall x \, \exists s \, \bigl( \mathrm{Run}(\bar{e}, x, 
 2. No. The sentence $\mathrm{Con}_{\mathsf{PA}}$ is true and has the form of $B$. By part 1 and @cor:ptot-epsilon the function $F_{\varepsilon_0}$ is not provably total there.
 3. Program C of @ex:ptot-three-programs.
 4. At the end of part 1. If $C(z)$ is false for some $z$, the new program can print 0 where $f$ has another value. @ex:ptot-unsound shows what a false axiom does.
+:::
+
+::: solution exr:ptot-one-program
+
+1. If $e$ stops on $x$, then the code of the run is a number $s$, and $\mathsf{PRA}$ proves by a computation that it is one. So $\mathsf{PA}$ proves $A$, and with it each implication that ends in $A$. For the other direction suppose that $\mathsf{PA}$ proves $\Box_{\mathsf{PA}} A \rightarrow A$. By the theorem of Löb $\mathsf{PA}$ proves $A$. The theorems of $\mathsf{PA}$ are true, so $e$ stops on $x$.
+2. Take a program that runs for ever and the input 0. By part 1 $\mathsf{PA}$ does not prove the implication for this program. But the implication follows from $\mathrm{Rfn}_{\mathsf{PA}}$. So $\mathsf{PA}$ does not prove $\mathrm{Rfn}_{\mathsf{PA}}$. The theorem of Löb takes the place of the second incompleteness theorem here.
 :::
 
 ::: solution exr:ptot-totality-consistency

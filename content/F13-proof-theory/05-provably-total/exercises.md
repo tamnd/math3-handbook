@@ -106,6 +106,13 @@ Let $B = \forall z \, C(z)$ be a true sentence, where $C(z)$ is a formula of $\m
 4. Where does the argument use that $B$ is true?
 :::
 
+::: exercise exr:ptot-one-program {level=3}
+Fix a program $e$ and an input $x$. Let $A$ be the sentence of $\mathsf{PA}$ that says "$e$ stops on $x$". For these two numbers the reflection principle says $\Box_{\mathsf{PA}} A \rightarrow A$. The theorem of Löb (@thm:ginc-lob) says: if $\mathsf{PA} \vdash \Box_{\mathsf{PA}} A \rightarrow A$, then $\mathsf{PA} \vdash A$.
+
+1. Show that $\mathsf{PA}$ proves $\Box_{\mathsf{PA}} A \rightarrow A$ if and only if $e$ stops on $x$.
+2. Conclude part 3 of @prop:ptot-beyond-consistency from part 1.
+:::
+
 ::: exercise exr:ptot-totality-consistency {level=4 source=freund2021}
 Let $T$ be $\mathsf{PA}$ with the axiom $\forall n \, \exists i \; \operatorname{cd}(\hat{\omega}^{e_n}, n, i) = 0$, which says that $F_{\varepsilon_0}$ is total. The goal is $T \vdash \mathrm{Rfn}_{\mathsf{PA}}$, and so $T \vdash \mathrm{Con}_{\mathsf{PA}}$. In this exercise each induction must be one of $\mathsf{PA}$. There is no induction on ordinals.
 

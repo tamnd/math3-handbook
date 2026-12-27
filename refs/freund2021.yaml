@@ -10,4 +10,4 @@ doi: 10.1142/9789811236488_0005
 arxiv: "1512.05122"
 url: https://arxiv.org/abs/1512.05122
 open: true
-note: Proves with induction for Σ₁ formulas only that reflection for the theories with induction for Σₙ formulas is equivalent to the totality of a function of the fast-growing hierarchy, for all n at once. The preprint is of 2015.
+note: Proves with induction for Σ₁ formulas only that the totality of a function of the fast-growing hierarchy implies reflection for the theory with induction for Σₙ formulas, for all n ≥ 2 at once, and gives references for the converse. The preprint is of 2015.

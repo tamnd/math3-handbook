@@ -108,7 +108,7 @@ $$ H_{\hat{\alpha}}(q(n)) \ge H_{\hat{\alpha}_l}(M_l) \ge M_l > l . $$ {#eq:ptot
 *The code $\beta$.* The code $\hat{\alpha}$ depends only on $\alpha$ and $k$, and $q$ depends only on $g$ and $k$. By @lem:ptot-bounds the function $n \mapsto H_{\hat{\alpha}}(q(n))$ has a bound $F_\beta(n + 1)$ with $\beta < \varepsilon_0$.
 :::
 
-There is no induction on ordinals in this proof, apart from the one in @lem:ptot-hardy-monotone. The induction in @eq:ptot-pay is on $i$. The value $H_{\hat{\alpha}}(q(n))$ is an account, and each member of the sequence takes something from it. So $\mathsf{PA}$ can follow the proof as soon as it knows that the account exists. We use this in @exr:ptot-totality-consistency.
+There is no induction on ordinals in this proof, apart from those in the results on $F_\alpha$ and $H_\alpha$ that it uses. The induction in @eq:ptot-pay is on $i$. The value $H_{\hat{\alpha}}(q(n))$ is an account, and each member of the sequence takes something from it. So $\mathsf{PA}$ can follow the proof as soon as it knows that the account exists. We use this in @exr:ptot-totality-consistency.
 
 Small numbers $n$ need no extra care here. The counter begins with $q(n)$, which is at least $k + 1$, and the condition on the norm is true from the first step on.
 

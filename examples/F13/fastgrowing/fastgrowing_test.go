@@ -121,6 +121,8 @@ func TestAckermann(t *testing.T) {
 		}
 	}
 	want(t, fast(t, omega, 1).Int64() >= 3, "true") // A(1,1) = 3
+	// The tower t(5) = 2^65536 has 19729 decimal digits.
+	want(t, len(new(big.Int).Lsh(one, 65536).String()), "19729")
 }
 
 // thm:ptot-domination: F_b(n) < F_a(n) for b < a and n >= max(1, N(b)), for all codes with N <= 5 and all values that fit.
