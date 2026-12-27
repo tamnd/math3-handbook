@@ -101,7 +101,7 @@ since $\int \operatorname{sgn}(X - a) \, dB$ has mean $0$. Each term is continuo
 :::
 
 ::: solution exr:ltim-joint-law
-At $t = 1$, @eq:ctm-joint-density is $h(m, x) = 2 (2m - x) \varphi(2m - x)$ for $m \ge 0$ and $x \le m$. The map $(m, x) \mapsto (m, m - x)$ has the Jacobian $1$, so $(S_1, S_1 - B_1)$ has the density $2(m + y) \varphi(m + y)$ for $m, y \ge 0$. By @thm:ltim-levy, $(L^0_1, \lvert B_1 \rvert)$ has the same law as $(S_1, S_1 - B_1)$, so the same density. For $R = L^0_1 + \lvert B_1 \rvert$, the density at $r$ is $\int_0^r 2r \varphi(r) \, dm = 2r^2 \varphi(r) = \sqrt{2/\pi} \, r^2 e^{-r^2/2}$, the density of the length of a standard normal vector in $\mathbb{R}^3$. As a check, integrating out $m$ gives $\int_0^\infty 2(m + y) \varphi(m + y) \, dm = 2 \varphi(y)$, the density of $\lvert B_1 \rvert$.
+At $t = 1$, @eq:ctm-joint-density is $h(m, x) = 2 (2m - x) \varphi(2m - x)$ for $m \ge 0$ and $x \le m$. The map $(m, x) \mapsto (m, m - x)$ has a Jacobian determinant of absolute value $1$, so $(S_1, S_1 - B_1)$ has the density $2(m + y) \varphi(m + y)$ for $m, y \ge 0$. By @thm:ltim-levy, $(L^0_1, \lvert B_1 \rvert)$ has the same law as $(S_1, S_1 - B_1)$, so the same density. For $R = L^0_1 + \lvert B_1 \rvert$, the density at $r$ is $\int_0^r 2r \varphi(r) \, dm = 2r^2 \varphi(r) = \sqrt{2/\pi} \, r^2 e^{-r^2/2}$, the density of the length of a standard normal vector in $\mathbb{R}^3$. As a check, integrating out $m$ gives $\int_0^\infty 2(m + y) \varphi(m + y) \, dm = 2 \varphi(y)$, the density of $\lvert B_1 \rvert$.
 :::
 
 ::: solution exr:ltim-moment-bound

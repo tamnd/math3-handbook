@@ -1,7 +1,7 @@
 ---
 title: "Thời gian ở tại một điểm"
 source: content/P6-stochastic-calculus/09-local-time/01-ltim-opening.md
-source_hash: "710f02ac"
+source_hash: "40f847b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Gói này sinh một quỹ đạo trên $[0, 1]$ với $2^{16}$ bước. Quỹ �
 :::
 
 ::: algorithm alg:ltim-occupation (Ước lượng bằng thời gian lưu trú)
-Hàm `Occupation` đếm các điểm lưới của một quỹ đạo $x_0, \ldots, x_n$ với bước $h$ nằm trong dải quanh $a$, và trả về $h/(2\varepsilon)$ nhân với số điểm đếm được.
+Hàm `Occupation` nhận một quỹ đạo $x_0, \ldots, x_n$ với bước $h$, đếm các điểm trong số $x_0, \ldots, x_{n-1}$ nằm trong dải quanh $a$, và trả về $h/(2\varepsilon)$ nhân với số điểm đếm được.
 
 ```go file=examples/P6/localtime/localtime.go region=occupation
 for k := 0; k+1 < len(x); k++ {

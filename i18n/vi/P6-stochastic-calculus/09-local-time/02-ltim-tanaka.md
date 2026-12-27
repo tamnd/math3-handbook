@@ -1,7 +1,7 @@
 ---
 title: "Công thức Tanaka"
 source: content/P6-stochastic-calculus/09-local-time/02-ltim-tanaka.md
-source_hash: "ffa5cfff"
+source_hash: "969d054c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cho $n \to \infty$. Khi đó $f_n(X) \to \lvert X \rvert$ đều. Các hàm dư�
 $$ L_t = \lvert X_t \rvert - \lvert X_0 \rvert - \int_0^t \operatorname{sgn}(X_s) \, dX_s . $$
 Sự hội tụ theo xác suất cho một dãy con hội tụ hầu chắc chắn, và một lập luận đường chéo trên $t = 1, 2, \ldots$ cho một dãy con $n_k$ chung sao cho $L^{n_k} \to L$ đều trên các tập compact, hầu chắc chắn. Mỗi $L^n$ tăng và $L^n_0 = 0$, nên $L$ tăng và $L_0 = 0$ hầu chắc chắn; trên tập ngoại lệ có độ đo không, đặt $L = 0$. Điều này chứng minh @eq:ltim-tanaka, trong đó $L^0 = L$.
 
-Tiếp theo là phần về giá. Cố định $\varepsilon > 0$ và hàm liên tục $\phi_\varepsilon(x) = \min(1, (\lvert x \rvert - \varepsilon)^+/\varepsilon)$, hàm này bằng không trên $[-\varepsilon, \varepsilon]$. Khi $n > 1/\varepsilon$, $\phi_\varepsilon \rho_n = 0$, nên $\int_0^t \phi_\varepsilon(X_s) \, dL^n_s = 0$. Dọc theo $n_k$, các hàm tăng $L^{n_k}$ hội tụ đều trên $[0, t]$ tới $L$, và khi đó $\int_0^t g \, dL^{n_k} \to \int_0^t g \, dL$ với mọi hàm liên tục $g$. Điều này đúng với các hàm bậc thang. Một hàm liên tục $g$ là giới hạn đều của các hàm bậc thang $g'$ trên $[0, t]$, và sai số không quá $\sup \lvert g - g' \rvert \, (L^{n_k}_t + L_t)$. Lấy $g(s) = \phi_\varepsilon(X_s)$, ta được $\int_0^t \phi_\varepsilon(X_s) \, dL_s = 0$. Khi $\varepsilon \downarrow 0$, $\phi_\varepsilon$ tăng tới $\mathbf{1}\{x \ne 0\}$, và hội tụ đơn điệu (@thm:mct-monotone) cho $\int_0^t \mathbf{1}\{X_s \ne 0\} \, dL_s = 0$ với mọi $t$.
+Tiếp theo là phần về giá. Cố định $\varepsilon > 0$ và hàm liên tục $\phi_\varepsilon(x) = \min(1, (\lvert x \rvert - \varepsilon)^+/\varepsilon)$, hàm này bằng không trên $[-\varepsilon, \varepsilon]$. Khi $n > 1/\varepsilon$, $\phi_\varepsilon \rho_n = 0$, nên $\int_0^t \phi_\varepsilon(X_s) \, dL^n_s = 0$. Dọc theo $n_k$, các hàm tăng $L^{n_k}$ hội tụ đều trên $[0, t]$ tới $L$, và khi đó $\int_0^t g \, dL^{n_k} \to \int_0^t g \, dL$ với mọi hàm liên tục $g$. Điều này đúng với các hàm bậc thang. Một hàm liên tục $g$ là giới hạn đều của các hàm bậc thang $h$ trên $[0, t]$, và sai số không quá $\sup \lvert g - h \rvert \, (L^{n_k}_t + L_t)$. Lấy $g(s) = \phi_\varepsilon(X_s)$, ta được $\int_0^t \phi_\varepsilon(X_s) \, dL_s = 0$. Khi $\varepsilon \downarrow 0$, $\phi_\varepsilon$ tăng tới $\mathbf{1}\{x \ne 0\}$, và hội tụ đơn điệu (@thm:mct-monotone) cho $\int_0^t \mathbf{1}\{X_s \ne 0\} \, dL_s = 0$ với mọi $t$.
 
 Cuối cùng, $x^+ = (\lvert x \rvert + x)/2$ và $x^- = (\lvert x \rvert - x)/2$. Cộng hoặc trừ $X_t = X_0 + \int_0^t 1 \, dX_s$ trong @eq:ltim-tanaka rồi chia cho $2$. Vì $(\operatorname{sgn}(x) + 1)/2 = \mathbf{1}\{x > 0\}$ và $(\operatorname{sgn}(x) - 1)/2 = -\mathbf{1}\{x \le 0\}$, ta được @eq:ltim-plus.
 :::

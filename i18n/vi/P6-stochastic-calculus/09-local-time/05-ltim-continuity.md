@@ -1,7 +1,7 @@
 ---
 title: "Tính liên tục theo mức"
 source: content/P6-stochastic-calculus/09-local-time/05-ltim-continuity.md
-source_hash: "587c85a2"
+source_hash: "ca87adc2"
 translator: agent
 reviewed_by: ""
 ---

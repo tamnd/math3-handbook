@@ -4,7 +4,7 @@ title: "Time spent at a point"
 
 Let $B$ be a Brownian motion from $0$. For $\varepsilon > 0$ let
 $$ L^{\varepsilon}_t = \frac{1}{2 \varepsilon} \int_0^t \mathbf{1}\{\lvert B_s \rvert < \varepsilon\} \, ds , $$ {#eq:ltim-band}
-the time spent in the band $(-\varepsilon, \varepsilon)$ up to $t$, divided by its width. By Fubini's theorem (@thm:fub-fubini), $\mathbb{E} \int_0^1 \mathbf{1}\{B_s = 0\} \, ds = \int_0^1 \mathbb{P}(B_s = 0) \, ds = 0$, so the path spends no time at $0$ itself. The band divided by its width can still have a limit. Its mean is
+the time spent in the band $(-\varepsilon, \varepsilon)$ up to $t$, divided by its width. By Fubini's theorem (@thm:fub-fubini), $\mathbb{E} \int_0^1 \mathbf{1}\{B_s = 0\} \, ds = \int_0^1 \mathbb{P}(B_s = 0) \, ds = 0$, so the path spends no time at $0$ itself. The time in the band, divided by the width of the band, can still have a limit. Its mean is
 $$ \mathbb{E} L^{\varepsilon}_1 = \int_0^1 \frac{\mathbb{P}(\lvert B_s \rvert < \varepsilon)}{2 \varepsilon} \, ds . $$
 The density $p_s$ of $B_s$ is largest at $0$, so the integrand is at most $p_s(0) = (2 \pi s)^{-1/2}$, and it tends to $p_s(0)$ as $\varepsilon \to 0$. By dominated convergence (@thm:mct-dominated),
 $$ \mathbb{E} L^{\varepsilon}_1 \to \int_0^1 \frac{ds}{\sqrt{2 \pi s}} = \frac{2}{\sqrt{2 \pi}} = \sqrt{2/\pi} = 0.7979 . $$
@@ -19,7 +19,7 @@ The package draws one path on $[0, 1]$ with $2^{16}$ steps. It ends at $B_1 = -0
 :::
 
 ::: algorithm alg:ltim-occupation (The occupation estimate)
-The function `Occupation` counts the grid points of a path $x_0, \ldots, x_n$ with step $h$ that lie in the band around $a$, and returns $h/(2\varepsilon)$ times the count.
+The function `Occupation` takes a path $x_0, \ldots, x_n$ with step $h$, counts the points among $x_0, \ldots, x_{n-1}$ that lie in the band around $a$, and returns $h/(2\varepsilon)$ times the count.
 
 ```go file=examples/P6/localtime/localtime.go region=occupation
 for k := 0; k+1 < len(x); k++ {
