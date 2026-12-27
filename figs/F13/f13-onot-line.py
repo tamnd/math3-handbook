@@ -32,10 +32,10 @@ assert all(map(T.is_code, ROW)) and all(a < b for a, b in zip(ROW, ROW[1:])) and
 assert T.tex(E[2]) == r"\omega^{\omega^{\omega}}"
 
 HI = 1.0
-ALT = ("A line that begins at 0 and ends at a hollow point, epsilon 0. Long marks stand at the towers e0 = omega, e1 = "
-       "omega to the omega and e2 = omega to the omega to the omega. Before each tower smaller marks come closer and "
-       "closer to it. Some of them have names: 1 and 2, then omega times 2, omega squared and omega cubed, then two "
-       "times omega to the omega, and omega to the omega squared. After e2 there are dots up to epsilon 0.")
+ALT = ("A line that begins at 0 and ends at a hollow point, epsilon 0. Long marks stand at the towers e0 = omega, e1 ="
+       " omega to the omega and e2 = omega to the omega to the omega. Before each tower smaller marks come closer and "
+       "closer to it. Some of them have names: 1 and 2, then omega times 2, omega squared and omega cubed, then (omega"
+       " to the omega) times 2, and omega to the power (omega squared). After e2 there are dots up to epsilon 0.")
 
 
 @figure("f13-onot-line", size=(FULL, HI), alt=ALT)

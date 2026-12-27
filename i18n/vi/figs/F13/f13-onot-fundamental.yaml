@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-onot-fundamental.py in Vietnamese.
+'limit $\lambda$': 'giới hạn $\lambda$'
+alt:
+  f13-onot-fundamental: "Bốn đường thẳng, mỗi đường ứng với một mã giới hạn. Trên mỗi đường có các phần tử với các số 0, 1, 2 và 3, là các điểm tiến gần tới một điểm rỗng ở đầu bên phải, đó là giới hạn. Với omega bình phương, các phần tử là omega nhân 1, 2, 3 và 4. Với omega bình phương + omega, các phần tử là omega bình phương + 1, 2, 3 và 4. Với omega lũy thừa omega, các phần tử là omega với các số mũ 1, 2, 3 và 4. Với omega lũy thừa omega + 1, trong đó cả omega + 1 ở số mũ, các phần tử là omega lũy thừa omega, tất cả nhân 1, 2, 3 và 4."

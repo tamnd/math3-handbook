@@ -6467,6 +6467,11 @@ Words that need a choice:
 | Herbrand disjunction; interpolant | tuyển Herbrand; công thức nội suy |
 | prenex; prefix | dạng tiền tố; tiền tố |
 | tower of twos; tower of exponentials | tháp gồm các số 2; tháp lũy thừa |
+| limit code; walk (along fundamental sequences) | mã giới hạn; đường đi |
+| move, play (of a game on codes) | nước đi, ván chơi |
+| partner (in the comparison of two trees) | đỉnh tương ứng |
+| descent principle; progressive (of a predicate) | nguyên lý giảm; lũy tiến |
+| computable in the limit; computable well-order | tính được theo giới hạn; thứ tự tốt tính được |
 
 Terms that the plan homes, by chapter:
 
