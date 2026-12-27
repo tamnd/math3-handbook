@@ -21,7 +21,7 @@ All statements about germs, analytic sets and coherent sheaves in Chapters 7 to 
 4. *Polydisc and ball.* Each open set in $\mathbb{C}^n$ is a complex manifold with one chart. By @thm:hsev-poincare the unit ball and the unit polydisc in $\mathbb{C}^2$ are not biholomorphic.
 :::
 
-::: proposition prop:stei-constant (Functions on compact manifolds) {lean="MDifferentiable.exists_eq_const_of_compactSpace"}
+::: proposition prop:stei-constant (Functions on compact manifolds) {lean="none: Mathlib has it as MDifferentiable.exists_eq_const_of_compactSpace"}
 Let $X$ be a compact connected complex manifold. Then each holomorphic function on $X$ is constant.
 :::
 

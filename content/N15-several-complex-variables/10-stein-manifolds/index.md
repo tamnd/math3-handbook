@@ -26,6 +26,16 @@ After this chapter you can:
 
 ## Prerequisites
 
-PREREQ
+Chapter 1: @def:hsev-submanifold, @prop:hsev-dbar, @prop:hsev-equations, @thm:hsev-identity, @thm:hsev-inverse, @thm:hsev-maximum, @thm:hsev-poincare. Chapter 2: @cor:hart-isolated, @cor:hart-polydisc, @thm:hart-laurent.
+
+Chapter 3: @def:dhol-hull, @prop:dhol-hull, @thm:dhol-cartan-thullen. Chapter 4: @thm:plsh-holomorphy. Chapter 5: @cor:dbar-local, @lem:dbar-weyl.
+
+Chapter 7: @thm:wprp-closure. Chapter 8: @def:aset-analytic. Chapter 9: @lem:ochr-near, @cor:ochr-calculus, @thm:ochr-cartan, @lem:ochr-quotient, @def:ochr-space.
+
+A10, for the cohomology of sheaves: @thm:drvf-flasque, @thm:drvf-acyclic, @thm:drvf-mayer-vietoris, @thm:drvf-milnor, @thm:drvf-lim, @prop:drvf-mittag-leffler, @prop:drvf-closed, @prop:drvf-locally-zero, @prop:lexh-filtered, @thm:chcx-five, @cor:grss-leray-cover, @prop:grss-cech-h1. A6: @cor:jrad-lift-generators.
+
+G4: @thm:pou-partition-exists, @lem:pou-compact-exhaustion, @thm:stk-stokes, @lem:drc-homotopy-formula.
+
+A function is holomorphic *near* a set $K$ if it is holomorphic on some open set that contains $K$. All sheaves are sheaves of abelian groups. $H^q(X, \mathcal{F})$ is the cohomology of the sheaf $\mathcal{F}$ on $X$, and $\mathcal{O}$ is the sheaf of the holomorphic functions on $X$.
 
 The programs are in `examples/N15/cartan-lemma/`.

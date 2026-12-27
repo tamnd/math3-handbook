@@ -16794,3 +16794,73 @@
   home: N15/09-coherent-sheaves/06-ochr-spaces
   prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
   mathlib: none
+- id: complex-manifold
+  term:
+    en: complex manifold
+    vi: đa tạp phức
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/02-stei-manifolds
+  prerequisites: [smooth-manifold, biholomorphic-domains]
+  mathlib: none
+- id: stein-manifold
+  term:
+    en: Stein manifold
+    vi: đa tạp Stein
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/03-stei-stein
+  prerequisites: [complex-manifold, holomorphically-convex-domain]
+  mathlib: none
+- id: dolbeault-cohomology
+  term:
+    en: Dolbeault cohomology
+    vi: đối đồng điều Dolbeault
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/04-stei-dolbeault
+  prerequisites: [complex-manifold, form-of-type-pq]
+  mathlib: none
+- id: cartan-lemma-matrices
+  term:
+    en: Cartan's lemma on holomorphic matrices
+    vi: bổ đề Cartan về ma trận chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/05-stei-matrices
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: cartan-theorem-a
+  term:
+    en: Cartan's theorem A
+    vi: định lý A của Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/07-stei-theorem-b
+  prerequisites: [stein-manifold, coherent-analytic-sheaf]
+  mathlib: none
+- id: cartan-theorem-b
+  term:
+    en: Cartan's theorem B
+    vi: định lý B của Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/07-stei-theorem-b
+  prerequisites: [stein-manifold, coherent-analytic-sheaf]
+  mathlib: none
+- id: oka-principle
+  term:
+    en: Oka principle
+    vi: nguyên lý Oka
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/09-stei-further
+  prerequisites: [stein-manifold]
+  mathlib: none
