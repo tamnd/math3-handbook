@@ -1,0 +1,12 @@
+key: leivant1983
+type: article
+authors: [Daniel Leivant]
+title: The optimality of induction as an axiomatization of arithmetic
+journal: The Journal of Symbolic Logic
+volume: 48
+issue: 1
+year: 1983
+pages: 182-184
+doi: 10.2307/2273332
+open: false
+note: For each n there is an induction axiom for a formula of one class that does not follow from the true sentences of the next class.

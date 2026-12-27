@@ -3601,6 +3601,8 @@ symbols:
         concept: degraded-broadcast-channel
       - scope: N15/09-coherent-sheaves
         meaning: 'the zero set of the sheaf of ideals \mathcal{I}, as V(\mathcal{I})'
+      - scope: F13/08-fragments
+        meaning: 'the statement that the end sequent of a derivation d is true under each assignment, as V(d)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -6471,6 +6473,8 @@ symbols:
         concept: multiple-access-channel
       - scope: N23/09-bessel-functions
         meaning: 'the Wronskian f g'' - f'' g of two functions, as W(f, g)'
+      - scope: F13/08-fragments
+        meaning: 'the statement that the walk of Hardy from \hat{\omega}^a ends for each number, as W(a)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -10994,6 +10998,9 @@ symbols:
   - latex: '\mathrm{Tr}_{\Sigma_n}'
     meaning: the codes of the true Sigma_n sentences
     volume: F5
+    local:
+      - scope: F13/08-fragments
+        meaning: 'the formula that says that a \Sigma_n formula with the code a is true under the assignment s, as \mathrm{Tr}_{\Sigma_n}(a, s)'
   # F5 Computability, Chapter 11
   - latex: '\deg_m(.)'
     meaning: the m-degree of a set A, the class of the sets B with B equiv_m A
@@ -17994,6 +18001,9 @@ symbols:
   - latex: '\mathrm{Tr}'
     meaning: the set of the Gödel numbers of the true sentences of arithmetic
     volume: F9
+    local:
+      - scope: F13/08-fragments
+        meaning: 'the truth formula for the \Sigma_n and \Pi_n formulas of one level n, as \mathrm{Tr}(a, s)'
   - latex: '\mathbf{L}[.]'
     meaning: the smallest inner model N with A \cap N \in N, built with a set A as a predicate, as \mathbf{L}[A]
     concept: relative-constructibility
@@ -18335,6 +18345,9 @@ symbols:
     meaning: the short formula for all inputs of length n
     concept: cook-levin-theorem
     volume: D14
+    local:
+      - scope: F13/08-fragments
+        meaning: 'the set of all \Sigma_n and \Pi_n formulas, in negation normal form'
   - latex: '\varphi_x'
     meaning: the short formula for the input x
     concept: cook-levin-theorem
@@ -19864,6 +19877,63 @@ symbols:
   - latex: '\mathsf{T}'
     meaning: 'the equations of System T with induction, a theory without quantifiers'
     concept: system-t
+    volume: F13
+  # F13 Proof Theory, Chapter 8
+  - latex: '\mathsf{I}\Sigma_n'
+    meaning: 'the theory with induction for the formulas of the class \Sigma_n'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\mathsf{I}\Pi_n'
+    meaning: 'the theory with induction for the formulas of the class \Pi_n'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\mathsf{L}\Sigma_n'
+    meaning: 'the theory with the least number principle for the formulas of the class \Sigma_n'
+    concept: least-number-principle-schema
+    volume: F13
+  - latex: '\mathsf{L}\Pi_n'
+    meaning: 'the theory with the least number principle for the formulas of the class \Pi_n'
+    concept: least-number-principle-schema
+    volume: F13
+  - latex: '\mathsf{B}\Sigma_n'
+    meaning: 'the theory with collection for the formulas of the class \Sigma_n'
+    concept: collection-schema
+    volume: F13
+  - latex: '\mathsf{B}\Pi_n'
+    meaning: 'the theory with collection for the formulas of the class \Pi_n'
+    concept: collection-schema
+    volume: F13
+  - latex: 'A_w'
+    meaning: 'the formula A with the bound w for its first block of quantifiers'
+    concept: collection-schema
+    volume: F13
+  - latex: '\Sigma_n^+'
+    meaning: 'the class \Sigma_n in the language with a sign for each primitive recursive function'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\mathsf{I}\Sigma_n^+'
+    meaning: 'the theory \mathsf{I}\Sigma_n with a sign for each primitive recursive function'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\operatorname{rk}_\Phi(.)'
+    meaning: 'the rank of a formula over a class \Phi of formulas, 0 for the members of \Phi, as \operatorname{rk}_\Phi(A)'
+    concept: free-cut
+    volume: F13
+  - latex: '\operatorname{val}(., .)'
+    meaning: 'the value of a term t under an assignment s of numbers to variables, as \operatorname{val}(t, s)'
+    volume: F13
+  - latex: '\operatorname{Sat}_0'
+    meaning: 'the relation of a bounded formula and an assignment that makes it true'
+    volume: F13
+  - latex: '\mathrm{Tr}_{\Pi_n}'
+    meaning: 'the formula that says that x is the code of a \Pi_n formula that is true under an assignment'
+    volume: F13
+  - latex: '\mathsf{J}(.)'
+    meaning: 'the name of a derivation that proves an induction step by step up to a number j, as \mathsf{J}(j)'
+    concept: infinitary-derivation
+    volume: F13
+  - latex: 'e_n'
+    meaning: 'the towers of ordinals with e_0 = \omega and e_{n + 1} = \omega^{e_n}'
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
