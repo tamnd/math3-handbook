@@ -1,7 +1,7 @@
 ---
 title: "Tập đa diện T-nối"
 source: content/C7-combinatorial-optimization/06-matching-polytope/06-mpol-t-join.md
-source_hash: "5a93aa36"
+source_hash: "a44bb420"
 translator: agent
 reviewed_by: ""
 ---
