@@ -1,7 +1,7 @@
 ---
 title: Thiếu hạng và chọn trụ theo cột
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/07-qrl-pivoting.md
-source_hash: "4e82c70c"
+source_hash: "0b7d673c"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Một bước nhảy lớn trên đường chéo của $R$ cho thấy một bư�
 ::: definition def:qrl-kahan-matrix (Ma trận Kahan)
 Cho $0 < \theta < \pi/2$, $s = \sin \theta$ và $c = \cos \theta$. **Ma trận Kahan** cấp $n$ là
 $$ K_n(\theta) = \operatorname{diag}(1, s, \dots, s^{n - 1}) \begin{bmatrix} 1 & -c & -c & \cdots & -c \\ & 1 & -c & \cdots & -c \\ & & \ddots & \ddots & \vdots \\ & & & 1 & -c \\ & & & & 1 \end{bmatrix} . $$ {#eq:qrl-kahan}
+:::
+
+::: lean def:qrl-kahan-matrix
 :::
 
 ::: proposition prop:qrl-kahan (Chọn trụ theo cột trên ma trận Kahan) {lean="none: phần thứ hai nói về quá trình chạy của QR với chọn trụ theo cột, và Mathlib không có QR Householder"}

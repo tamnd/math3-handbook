@@ -1,7 +1,7 @@
 ---
 title: Chuẩn vectơ
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/02-cond-vector-norms.md
-source_hash: "c4f0ce94"
+source_hash: "495649a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một [[norm|chuẩn]] trên $F^n$, với $F = \mathbb{R}$ hoặc $\mathbb{C}$, 
 Cho $1 \le p < \infty$. **Chuẩn $p$** của $x \in F^n$ là
 $$ \lVert x \rVert_p = \Big( \sum_{i=1}^n |x_i|^p \Big)^{1/p} , $$ {#eq:cond-p-norm}
 và $\lVert x \rVert_\infty = \max_i |x_i|$.
+:::
+
+::: lean def:cond-p-norm
 :::
 
 Ví dụ: với $x = (3, -4, 12)$, $\lVert x \rVert_1 = 19$, $\lVert x \rVert_2 = \sqrt{169} = 13$ và $\lVert x \rVert_\infty = 12$. Phép thử `TestPNorms` của gói `norms` kiểm tra các giá trị này bằng hàm `PNorm`.
@@ -48,6 +51,9 @@ Nhân với $\lVert x \rVert_p \, \lVert y \rVert_q$.
 Với đẳng thức, cho $x \ne 0$ và $1 < p < \infty$, và đặt $y_i = x_i |x_i|^{p-2}$, với $y_i = 0$ khi $x_i = 0$. Khi đó $\bar y_i x_i = |x_i|^p$, nên $y^* x = \lVert x \rVert_p^p$. Vì $(p - 1) q = p$, $\lVert y \rVert_q = (\sum_i |x_i|^p)^{1/q} = \lVert x \rVert_p^{p/q}$, và $\lVert x \rVert_p \, \lVert y \rVert_q = \lVert x \rVert_p^{1 + p/q} = \lVert x \rVert_p^p$. Với $p = 1$, lấy $y_i = x_i / |x_i|$, hoặc $y_i = 0$ khi $x_i = 0$. Với $p = \infty$, lấy $y = e_k$, trong đó $|x_k|$ là môđun lớn nhất.
 :::
 
+::: lean thm:cond-holder
+:::
+
 Với $p = 2$, đây là bất đẳng thức Cauchy-Schwarz. Trường hợp đẳng thức cho một công thức của chuẩn $p$ dưới dạng một giá trị lớn nhất:
 $$ \lVert x \rVert_p = \max_{\lVert y \rVert_q = 1} |y^* x| . $$ {#eq:cond-p-norm-max}
 Với mỗi $y$, hàm $x \mapsto |y^* x|$ thỏa bất đẳng thức tam giác, và giá trị lớn nhất của các hàm như vậy cũng thỏa. Vậy $\lVert x + z \rVert_p \le \lVert x \rVert_p + \lVert z \rVert_p$, đó là bất đẳng thức Minkowski, và chuẩn $p$ là một chuẩn với mọi $p \ge 1$.
@@ -62,6 +68,9 @@ $$ \lVert y \rVert_D = \max_{x \ne 0} \frac{|y^* x|}{\lVert x \rVert} = \max_{\l
 Một **vectơ đối ngẫu** của $x \ne 0$ là một vectơ $y$ với $\lVert y \rVert_D = 1$ và $y^* x = \lVert x \rVert$.
 :::
 
+::: lean def:cond-dual-norm
+:::
+
 Giá trị lớn nhất tồn tại vì mặt cầu đơn vị của chuẩn là đóng và bị chặn, như với chuẩn toán tử (@def:man-operator-norm). Chuẩn đối ngẫu là một chuẩn: nó dương, vì $|y^* y| > 0$ với $y \ne 0$, và nó thỏa bất đẳng thức tam giác như một giá trị lớn nhất của các hàm $y \mapsto |y^* x|$. Định nghĩa cho dạng tổng quát của bất đẳng thức Hölder:
 $$ |y^* x| \le \lVert y \rVert_D \, \lVert x \rVert . $$ {#eq:cond-dual-holder}
 Theo @thm:cond-holder, đối ngẫu của chuẩn $p$ là chuẩn $q$. Vậy chuẩn 1 và chuẩn $\infty$ đối ngẫu với nhau, và chuẩn 2 là đối ngẫu của chính nó. Phép thử `TestDualVector` kiểm tra các vectơ đối ngẫu của `DualVector` với $p = 1, 2, 3$ và $\infty$.
@@ -74,6 +83,9 @@ Theo @thm:cond-holder, đối ngẫu của chuẩn $p$ là chuẩn $q$. Vậy ch
 Theo @eq:cond-dual-holder, $|y^* x| \le \lVert y \rVert_D \, \lVert x \rVert$, nên $\lVert x \rVert_{DD} \le \lVert x \rVert$. Với bất đẳng thức kia, cho $x \ne 0$ và $x_0 = x / \lVert x \rVert$. Quả cầu đơn vị $B$ của chuẩn là đóng, lồi và có $0$ là một điểm trong, và $x_0$ nằm trên biên của nó. Một tập lồi đóng có điểm trong có một siêu phẳng tựa tại mỗi điểm trên biên của nó [@hornjohnson2013, Section 5.5]. Vậy có một hàm tuyến tính thực khác không $\ell$ trên $F^n$ với $\ell(z) \le \ell(x_0)$ với mọi $z \in B$. Mọi hàm tuyến tính thực trên $F^n$ có dạng $\ell(z) = \operatorname{Re}(y^* z)$, và vì $\ell(0) = 0 < \ell(x_0)$, ta có thể chia tỉ lệ $y$ sao cho $\ell(x_0) = 1$. Với $z \in B$, chọn $\theta$ với $e^{i\theta} y^* z = |y^* z|$. Khi đó $e^{i\theta} z \in B$, và $|y^* z| = \ell(e^{i\theta} z) \le 1$. Vậy $\lVert y \rVert_D \le 1$. Ngoài ra $|y^* x_0| \le 1$ và $\operatorname{Re}(y^* x_0) = 1$, nên $y^* x_0 = 1$, $\lVert y \rVert_D = 1$ và $y^* x = \lVert x \rVert$. Vectơ $y$ này là một vectơ đối ngẫu của $x$, và nó cho thấy $\lVert x \rVert_{DD} \ge \lVert x \rVert$.
 :::
 
+::: lean prop:cond-dual-dual
+:::
+
 Ví dụ: các vectơ đối ngẫu của $x = (3, -4, 12)$ là $y = (1, -1, 1)$ với chuẩn 1, $y = x/13$ với chuẩn 2, và $y = (0, 0, 1)$ với chuẩn $\infty$. Một vectơ đối ngẫu không nhất thiết duy nhất. Với chuẩn $\infty$ và $x = (1, 1)$, mọi $y = (t, 1 - t)$ với $0 \le t \le 1$ đều là một vectơ đối ngẫu.
 
 ## Chuẩn tuyệt đối và chuẩn đơn điệu
@@ -82,6 +94,9 @@ Các chuẩn $p$ chỉ nhìn thấy môđun của các phần tử. Không phả
 
 ::: definition def:cond-absolute-norm (Chuẩn tuyệt đối và chuẩn đơn điệu)
 Một chuẩn trên $F^n$ là **tuyệt đối** nếu $\lVert\, |x| \,\rVert = \lVert x \rVert$ với mọi $x$. Nó là **đơn điệu** nếu $|x| \le |y|$ kéo theo $\lVert x \rVert \le \lVert y \rVert$.
+:::
+
+::: lean def:cond-absolute-norm
 :::
 
 Các chuẩn $p$ có cả hai tính chất, và Bauer, Stoer và Witzgall đã chứng minh rằng hai tính chất này là một [@bauerstoerwitzgall1961]. Một dạng thứ ba của tính chất này, về ma trận đường chéo, là dạng mà các chương sau dùng.

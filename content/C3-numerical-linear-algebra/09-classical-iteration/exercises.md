@@ -94,6 +94,9 @@ Use the package `examples/C3/classical` or your own program. For the model probl
 In Lean with Mathlib, prove that $1 \le 2/(1 + \sqrt{1 - \rho^{2}}) < 2$ for every real $\rho$ with $0 \le \rho < 1$. So $\omega_{\mathrm{opt}}$ lies in the range where SOR can converge.
 :::
 
+::: lean exr:cit-lean-omega
+:::
+
 ## Talk about it
 
 - SOR with $\omega_{\mathrm{opt}}$ needs 94 steps on the $31 \times 31$ grid, and conjugate gradients need fewer with no parameter. Is there a reason left to teach the classical methods?

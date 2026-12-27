@@ -16,6 +16,9 @@ Let $a \in F^m$ and $b \in F^n$, with norms on $F^n$ and $F^m$ and the dual norm
 For each $x$, $ab^* x = (b^* x) a$, so $\lVert ab^* x \rVert = |b^* x| \, \lVert a \rVert$. The largest value of $|b^* x|$ over $\lVert x \rVert = 1$ is $\lVert b \rVert_D$ by @def:cond-dual-norm.
 :::
 
+::: lean lem:cond-rank-one
+:::
+
 For the $\infty$-norm, $\lVert ab^* \rVert_\infty = \lVert a \rVert_\infty \lVert b \rVert_1$, which is also the largest row sum of $|ab^*|$, as it must be.
 
 ## Consistent norms
@@ -24,6 +27,9 @@ Some useful norms on matrices are not operator norms. What we need of a norm on 
 
 ::: definition def:cond-consistent-norm (Consistent norm)
 A family of norms, one on the $m \times n$ matrices for each $m$ and $n$, is **consistent** if $\lVert AB \rVert \le \lVert A \rVert \, \lVert B \rVert$ whenever the product $AB$ is defined.
+:::
+
+::: lean def:cond-consistent-norm
 :::
 
 The operator norms of the $p$-norms are consistent, since $\lVert ABx \rVert_p \le \lVert A \rVert_p \, \lVert B \rVert_p \, \lVert x \rVert_p$. A vector is an $n \times 1$ matrix, so a consistent norm also satisfies $\lVert Ax \rVert \le \lVert A \rVert \, \lVert x \rVert$, where the vector norm is the same family on $n \times 1$ matrices. The Frobenius norm $\lVert A \rVert_F = (\sum_{i,j} |a_{ij}|^2)^{1/2}$ is consistent. Each entry of $AB$ is a row of $A$ times a column of $B$, so by the Cauchy-Schwarz inequality
@@ -104,12 +110,18 @@ The 2-norm and the Frobenius norm do not change when $A$ is multiplied by a unit
 A norm on the $m \times n$ matrices is **unitarily invariant** if $\lVert UAV \rVert = \lVert A \rVert$ for all $A$ and all unitary $U$ of order $m$ and $V$ of order $n$.
 :::
 
+::: lean def:cond-unitarily-invariant
+:::
+
 If $A = U \Sigma V^*$ is the singular value decomposition (@thm:svd), then $\lVert A \rVert = \lVert \Sigma \rVert$ for a unitarily invariant norm. So such a norm is a function of the singular values and of nothing else. Non-example: the $\infty$-norm is not unitarily invariant. The rotation $Q$ by the angle $\pi/4$ has $\lVert Q \rVert_\infty = \sqrt 2$, while $\lVert I \rVert_\infty = 1$.
 
 ::: definition def:cond-schatten (Schatten and Ky Fan norms)
 Let $A$ have the singular values $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_\nu \ge 0$, with $\nu = \min(m, n)$. For $1 \le p \le \infty$ the **Schatten $p$-norm** of $A$ is the $p$-norm of the vector of its singular values,
 $$ \lVert A \rVert_{S_p} = \Big( \sum_{i=1}^\nu \sigma_i^p \Big)^{1/p} , \qquad \lVert A \rVert_{S_\infty} = \sigma_1 . $$ {#eq:cond-schatten}
 For $1 \le k \le \nu$ the **Ky Fan $k$-norm** is the sum of the $k$ largest singular values, $\lVert A \rVert_{(k)} = \sigma_1 + \dots + \sigma_k$.
+:::
+
+::: lean def:cond-schatten
 :::
 
 The Schatten $\infty$-norm and the Ky Fan 1-norm are the 2-norm. The Schatten 2-norm is the Frobenius norm, by @thm:norm-sigma. The Schatten 1-norm and the Ky Fan $\nu$-norm are the same: the sum of all the singular values, called the nuclear norm or the trace norm. Example: for $A = \operatorname{diag}(3, 2, 1)$ the Schatten norms are $6$, $\sqrt{14} \approx 3.742$ and $3$ for $p = 1, 2, \infty$, and the Ky Fan norms are $3$, $5$ and $6$. @fig:cond-schatten shows the Schatten norm of this matrix for all $p$.
