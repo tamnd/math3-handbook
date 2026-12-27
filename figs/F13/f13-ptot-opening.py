@@ -31,8 +31,9 @@ HI = 3.1
 ALT = ("Two axes. The horizontal one has the arguments 0 to 7. The vertical one has the marks 1, 2, 4, 16, 65536, and above "
        "them three marks for the next towers, all at the same distance, and 0 below them. The points of the tower function "
        "lie on a straight line from the mark 1 to the upper right corner. The points of the double and of the power of 2 "
-       "lie on two flat curves below it, and the power is the higher one. The points of the Ackermann function lie above the "
-       "line. They rise faster and go from the height of 61 at the argument 3 to the upper edge at the argument 4.")
+       "lie on two flat curves, below the line from the argument 3 on, and the power is the higher one. The points of the "
+       "Ackermann function lie above the line from the argument 1 on. They rise faster and go from the height of 61 at the "
+       "argument 3 to the upper edge at the argument 4.")
 
 
 @figure("f13-ptot-opening", size=(FULL, HI), alt=ALT)

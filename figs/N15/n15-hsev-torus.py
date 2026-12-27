@@ -24,7 +24,7 @@ assert np.allclose(ERR[-1] * 2.0 ** 32, 1, atol=0.01)
 S = 3.6
 ALT = ("Left: a square whose sides are the angles theta1 and theta2 from 0 to 2 pi. An 8 by 8 grid of dots starts at the "
        "lower left corner. Arrows on opposite sides show that they are glued. Right: a chart with N from 4 to 32 across "
-       "and the error from 1 to 10 to the minus 10 upward on a logarithmic scale. Fifteen dots go down close to a "
+       "and the error from 10 to the minus 10 to 1 upward on a logarithmic scale. Fifteen dots go down close to a "
        "straight line, which is 2 to the minus N.")
 
 

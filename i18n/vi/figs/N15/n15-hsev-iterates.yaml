@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-hsev-iterates.py in Vietnamese.
+alt:
+  n15-hsev-iterates: "Một đồ thị có x từ 0 đến 0.6 theo chiều ngang và các giá trị từ 0 đến 1 theo chiều đứng. Một đường chéo nét đứt bắt đầu từ 0. Bốn đường cong có nhãn m = 1, 2, 4 và 8 bắt đầu từ 0 theo hướng của đường chéo và cong lên trên, trong đó đường cong ứng với m = 8 cong nhiều nhất. Mỗi đường cong kết thúc ở độ cao 1, và đường cong ứng với m = 8 đạt tới độ cao này trước tiên."
