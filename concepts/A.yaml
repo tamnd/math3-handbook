@@ -1090,6 +1090,7 @@
 - id: pagerank
   term:
     en: PageRank
+    vi: PageRank
   home: A1/09-markov-graphs-odes/02-pagerank
   prerequisites: [steady-state, adjacency-matrix]
 - id: incidence-matrix
