@@ -78,7 +78,7 @@ Nhưng mọi đỉnh của $R$ có lượng dư không âm, và $v$ có lượng
 *Số bước.* Với mỗi đỉnh $v$, giữ một danh sách các cung thuận và cung ngược có đuôi $v$, với một dấu đặt ở một trong các cung đó. Để xử lý $v$, hãy xem cung có dấu. Nếu cung này cho phép đẩy, thì đẩy. Nếu không, chuyển dấu sang cung tiếp theo. Khi hết danh sách, gán nhãn lại $v$ và đưa dấu về cung đầu tiên. Một cung mà dấu đã đi qua không dùng được nữa cho đến lần gán nhãn lại tiếp theo của $v$. Một cung như thế đã không còn chỗ trống, hoặc đã không đi xuống. Chỗ trống chỉ trở lại nhờ một phép đẩy từ $w$ đến $v$, và khi đó $w$ ở cao hơn $v$. Còn chừng nào $v$ đứng yên, một cung không đi xuống không thể bắt đầu đi xuống, vì các độ cao chỉ tăng. Vậy dấu tìm ra mọi phép đẩy có thể làm. Dấu chạy qua mỗi danh sách nhiều nhất $2n$ lần, và mỗi phép gán nhãn lại đọc danh sách thêm một lần. Tất cả các danh sách cộng lại có $2m$ mục. Như vậy là $O(nm)$, và mỗi phép đẩy tốn $O(1)$. Các phép đẩy không làm đầy chiếm phần lớn nhất: $O(n^2 m)$.
 :::
 
-Đây là vòng lặp cho một đỉnh hoạt động $v$ trong Go. Số `next[v]` là dấu nói trên.
+Đây là vòng lặp trong Go cho một đỉnh hoạt động $v$. Số `next[v]` là dấu nói trên.
 
 ```go file=examples/C7/flows/pushrelabel.go region=discharge
 for excess[v] > 0 {

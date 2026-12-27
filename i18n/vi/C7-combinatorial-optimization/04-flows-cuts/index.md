@@ -30,4 +30,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ D12, bạn cần [[flow-network|mạng luồng]], [[residual-network|mạng thặng dư]] (@def:flw-residual), định lý về luồng lớn nhất và lát cắt nhỏ nhất (@thm:flw-max-flow-min-cut) và các luồng nguyên (@thm:flw-integrality). Từ Chương 2, bạn cần tính đối ngẫu cho mọi dạng (@prop:pldy-duality). Từ Chương 3, bạn cần các thế chấp nhận được và chi phí rút gọn (@def:spst-potential), cùng trung bình nhỏ nhất của một chu trình (@def:spst-mean-cycle). Từ D1, bạn cần thuật toán Dijkstra (@alg:dijkstra).
+Từ D12, bạn cần [[flow-network|mạng luồng]], [[residual-network|mạng thặng dư]] (@def:flw-residual), định lý về luồng lớn nhất và lát cắt nhỏ nhất (@thm:flw-max-flow-min-cut) và các luồng nguyên (@thm:flw-integrality). Từ Chương 2, bạn cần tính đối ngẫu cho mọi dạng (@prop:pldy-duality). Từ Chương 3, bạn cần các thế chấp nhận được và chi phí rút gọn (@def:spst-potential), và trung bình nhỏ nhất của một chu trình (@def:spst-mean-cycle). Từ D1, bạn cần thuật toán Dijkstra (@alg:dijkstra).

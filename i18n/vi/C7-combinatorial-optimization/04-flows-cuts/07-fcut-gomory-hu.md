@@ -1,7 +1,7 @@
 ---
 title: "Mọi lát cắt nhỏ nhất trong một cây"
 source: content/C7-combinatorial-optimization/04-flows-cuts/07-fcut-gomory-hu.md
-source_hash: "6398a63a"
+source_hash: "27561c43"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Trong cả hai trường hợp, $\lambda(p, y) \ge \lambda(x, y)$. Vậy $B$ là
 :::
 
 ::: example ex:fcut-seven-steps (Cây của bản đồ)
-Chương trình luôn lấy túi đầu tiên có hai thị trấn theo thứ tự bảng chữ cái.
+Chương trình lấy $q$ là thị trấn đầu tiên theo thứ tự bảng chữ cái mà không phải là thị trấn đầu tiên trong túi của nó, và lấy $p$ là thị trấn đầu tiên của túi này.
 
 | bước | $p$, $q$ | túi | các phần | nhãn |
 | --- | --- | --- | --- | --- |
