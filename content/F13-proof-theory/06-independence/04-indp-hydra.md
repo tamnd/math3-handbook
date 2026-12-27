@@ -47,7 +47,7 @@ A node without children gets the ordinal 0. If the children of a node have the o
 $$ \omega^{\alpha_1} \oplus \omega^{\alpha_2} \oplus \dots \oplus \omega^{\alpha_k} , $$ {#eq:indp-hydra-ordinal}
 with the natural sum of @def:onot-natural-sum. The *ordinal of the hydra* is the ordinal of its root. The natural sum does not depend on the order, so the order of the branches has no influence on the ordinal. By @prop:onot-trees the ordinal tells us the hydra except for this order: codes are rooted trees, and each code below $\varepsilon_0$ is the ordinal of a hydra.
 
-Four examples. The root alone has the ordinal 0. With $k$ heads on the root it is $k$. The neck of @ex:indp-small-battles has the ordinal $\omega^1 = \omega$, and with one more head it is $\omega + 1$. A path with three edges has $\omega^\omega$. A path with $k + 2$ edges has the ordinal $e_k$, since one more edge below puts $\omega$ below.
+Four examples. The hydra that is only a root has the ordinal 0. With $k$ heads on the root it is $k$. The neck of @ex:indp-small-battles has the ordinal $\omega^1 = \omega$, and with one more head it is $\omega + 1$. A path with three edges has $\omega^\omega$. A path with $k + 2$ edges has the ordinal $e_k$, since one more edge below puts $\omega$ below.
 
 The ordinals of the eight hydras in @fig:indp-hydra-battle are
 $$ \omega^\omega , \; \omega^2 , \; \omega \cdot 3 , \; \omega \cdot 2 + 4 , \; \omega \cdot 2 + 3 , \; \omega \cdot 2 + 2 , \; \omega \cdot 2 + 1 , \; \omega \cdot 2 . $$

@@ -67,7 +67,7 @@ Let $H = \{x_1 < \dots < x_h\}$. If $h < 2d$ there is nothing to prove, since $x
 
 In the following we lose one entry in each row. Put $h_0 = h$ and $h_r = h - d - r + 1$ for $1 \le r \le d$, and look only at the first $h_r$ entries of row $r$. Then $h_{r + 1} + 1 \le h_r$, and $h_d = h - 2d + 1 \ge 1$.
 
-*Step 2: the claim about the rows.* We claim for each $r \le d$: *if no row from 1 to $r$ is constant, then the first $h_r$ entries of row $r$ are below $e_{d - r}$, and one of two cases holds.*
+*Step 2: the claim about the rows.* Let $r \le d$, and suppose that no row from 1 to $r$ is constant. We claim: *the first $h_r$ entries of row $r$ are below $e_{d - r}$, and one of two cases holds.*
 
 - (a) *They go strictly down, and $K(c^r_1) \le K_0$.*
 - (b) *They go strictly up, and $K(c^r_j) \le K_0$ for all $j \le h_r$.*

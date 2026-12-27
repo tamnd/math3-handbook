@@ -92,7 +92,7 @@ func Battle(h Hydra, stage, limit int) (end int, err error) {
 
 The copies share the memory of the first one, because a cut never changes a branch and builds a new one. So a hydra with a million nodes can take little memory.
 
-The tests check @eq:indp-right-cut for the codes with a norm of at most 5, the first stages 1 to 4 and the first 12 steps of each battle. They compare the last stage with the Hardy function for the 55 battles among them that end within 200 steps. They check for all codes with a norm of at most 6 that each cut with 0 to 4 copies makes the ordinal smaller, and that a hydra with another order of its branches has the same ordinal. For the table of shortest and longest battles a program looks at all choices of Hercules.
+The tests check @eq:indp-right-cut for the codes with a norm of at most 5, the first stages 1 to 4 and the first 12 steps of each battle. They compare the last stage with the Hardy function for the 55 battles among them that end within 200 steps. They also look at all codes with a norm of at most 6. There each cut with 0 to 4 copies makes the ordinal smaller, and a hydra with another order of its branches has the same ordinal. For the table of shortest and longest battles a program looks at all choices of Hercules.
 
 ## Relatively large sets
 
@@ -151,7 +151,7 @@ For the colouring of @sec:indp-paris-harrington there are functions `Difference`
 
 ::: check chk:indp-computing
 
-1. The function `Next` never sees a number of the sequence. What does it need to know in addition to the code?
+1. The function `Next` never sees a number of the sequence. What does it need to know besides the code?
 2. In step 5 of @alg:indp-hydra, what happens if the copies are put at the left end of the branches of $q$? Is the ordinal affected? Is @eq:indp-right-cut?
 3. The search for the interval from 3 to 9 finds 7230 colourings. How many colourings of the pairs of 7 numbers are there in all?
 :::

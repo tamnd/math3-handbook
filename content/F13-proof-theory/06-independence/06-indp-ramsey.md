@@ -8,7 +8,7 @@ The first unprovable statement of this kind was found before the Goodstein seque
 
 Six people meet. Any two of them know each other, or they do not. Then there are three who all know each other, or three of whom no two know each other. This is the smallest case of a theorem of Ramsey [@ramsey1930]. We need words for the general case. For a set $X$ let $[X]^k$ be the set of all subsets of $X$ with exactly $k$ members. A *colouring* of $[X]^k$ with $c$ colours is a function $f \colon [X]^k \to \{1, \dots, c\}$. A set $H \subseteq X$ is *homogeneous* for $f$ if all $k$-subsets of $H$ have the same colour. In the example $X$ is the set of six people, $k = 2$ and $c = 2$.
 
-F3 proved a case with an infinite set. If the pairs of natural numbers are coloured with two colours, there is an infinite homogeneous set (@thm:club-ramsey). The proof used an ultrafilter. Now we need all $k$ and all finite numbers of colours. The general theorem has its home in Section 2.8 of F8 as the concept [[infinite-ramsey-theorem|infinite theorem of Ramsey]]. Here we give a proof that needs nothing but the pigeonhole principle, because we have to look at its means later.
+F3 proved a case with an infinite set. If the pairs of natural numbers are coloured with two colours, there is an infinite homogeneous set (@thm:club-ramsey). The proof used an ultrafilter. Now we need all $k$ and all finite numbers of colours. The general theorem, the [[infinite-ramsey-theorem|infinite theorem of Ramsey]], has its home in @sec:cpct-ramsey. Here we give a proof that needs nothing but the pigeonhole principle, because we have to look at its means later.
 
 ::: theorem thm:indp-ramsey (Infinite theorem of Ramsey) {lean="none: Mathlib has the infinite pigeonhole principle, but not the theorem of Ramsey"}
 Let $k \ge 1$ and $c \ge 1$, let $X$ be an infinite set of natural numbers, and let $f \colon [X]^k \to \{1, \dots, c\}$. Then $X$ has an infinite subset that is homogeneous for $f$.
@@ -26,7 +26,7 @@ By the induction hypothesis there is an infinite set $X_{i + 1} \subseteq X_i \s
 *Step 2.* For $j > i$ we have $x_j \in X_j \subseteq X_{i + 1}$. So if $s$ is a set of $k + 1$ numbers of the sequence and $x_i$ is its smallest member, then $f(s) = c_i$. There are infinitely many places $i$ and only $c$ colours. So there is an infinite set $I$ of places with one colour $c_i = d$ for all $i \in I$. The set $\{x_i : i \in I\}$ is infinite, and all its subsets with $k + 1$ members have the colour $d$.
 :::
 
-There is a finite form of the theorem: for all $k$, $c$ and $m$ there is a number $N$ such that each colouring of the $k$-subsets of $\{1, \dots, N\}$ with $c$ colours has a homogeneous set with $m$ members. For $k = c = 2$ and $m = 3$ the number $N = 6$ is enough. The finite form is a sentence of arithmetic, and $\mathsf{PA}$ proves it. There are explicit bounds for $N$, which are towers of powers whose height depends on $k$, and inductions show that they are right [@graham1990].
+There is a finite form of the theorem. For all $k$, $c$ and $m$ there is a number $N$ such that each colouring of the $k$-subsets of $\{1, \dots, N\}$ with $c$ colours has a homogeneous set with $m$ members. For $k = c = 2$ and $m = 3$ the number $N = 6$ is enough. The finite form is a sentence of arithmetic, and $\mathsf{PA}$ proves it. There are explicit bounds for $N$, which are towers of powers whose height depends on $k$, and inductions show that they are right [@graham1990].
 
 ## Relatively large
 

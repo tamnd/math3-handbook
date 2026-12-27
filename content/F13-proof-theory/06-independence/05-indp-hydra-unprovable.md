@@ -20,7 +20,7 @@ So the battle is a walk on codes, and the number of the stage grows in each step
 $$ (\beta + 1, \; n) \; \longrightarrow \; (\beta, \; n + 1) , \qquad (\lambda, \; n) \; \longrightarrow \; (\lambda[n], \; n + 1) \; \text{ for a limit } \lambda . $$ {#eq:indp-battle-step}
 Compare this with the steps of Hardy in @eq:ptot-hardy-step. There is one difference: the number grows also at a limit step. That makes the battle longer.
 
-Let $B_\alpha(n)$ be the stage at which only the root is left, if the battle begins at stage $n$ with the hydra in order of the code $\alpha$, and Hercules always cuts the head on the right. The number of steps is $B_\alpha(n) - n$. By @eq:indp-battle-step,
+Begin a battle at stage $n$ with the hydra in order of the code $\alpha$, and let Hercules always cut the head on the right. Let $B_\alpha(n)$ be the stage at which only the root is left. The number of steps is $B_\alpha(n) - n$. By @eq:indp-battle-step,
 $$ B_0(n) = n , \qquad B_{\beta + 1}(n) = B_\beta(n + 1) , \qquad B_\lambda(n) = B_{\lambda[n]}(n + 1) . $$ {#eq:indp-battle}
 
 ::: example ex:indp-battle-lengths (Lengths)
@@ -50,7 +50,7 @@ The first inequality is the hypothesis for $\lambda[n] < \lambda$ and the number
 
 A hydra is a finite object with a code number, and so is a battle with finitely many steps. A cut is a primitive recursive operation on code numbers. So "the battle from $h$ at stage 1 with the head on the right is over after $k$ steps" is a formula $r(h, k) = 0$ of $\mathsf{PRA}$ without quantifiers. The sentence
 $$ \forall h \, \exists k \; r(h, k) = 0 $$ {#eq:indp-hydra-right}
-says that Hercules wins all battles from stage 1 with this strategy. For all strategies together we use the finite bound of the last section: *for each hydra $h$ there is a number $k$ such that each battle from $h$ at stage 1 is over after at most $k$ steps.* This is also a sentence of arithmetic, since the battles with $k$ steps are finitely many finite objects.
+says that Hercules wins all battles from stage 1 with this strategy. For all strategies together we use the finite bound of the last section. *For each hydra $h$ there is a number $k$ such that each battle from $h$ at stage 1 is over after at most $k$ steps.* This is also a sentence of arithmetic, since the battles with $k$ steps are finitely many finite objects.
 
 ::: theorem thm:indp-hydra-unprovable (The hydra and $\mathsf{PA}$) {lean="none: Mathlib has no Peano arithmetic with its proofs"}
 Let $h_n$ be the hydra in order with the code $e_{n + 1} + n$: a path with $n + 3$ edges, and to the right of it $n$ heads on the root. The battle from $h_n$ at stage 1 with the head on the right ends at a stage larger than $F_{\varepsilon_0}(n)$.

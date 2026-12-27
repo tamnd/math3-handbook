@@ -40,7 +40,7 @@ The plan has three steps: the walk reaches a successor $\beta + 1$, limit steps 
 
 So $v_{b + 1}(\beta + 1) = v_{b + 1}(\alpha) = B_b(m)$, and $v_{b + 1}(\beta) = B_b(m) - 1 = m'$.
 
-*Step 3.* We claim: *if $\gamma + \omega^\delta$ is a normal sum with $K(\gamma) \le b$ and $K(\delta) \le b$, then the limit steps with the number $b$ lead from it to a successor $\beta + 1$ with $K(\beta) \le b$.* We use induction on the ordinal $\delta$, for all $\gamma$ together.
+*Step 3.* Let $\gamma + \omega^\delta$ be a normal sum with $K(\gamma) \le b$ and $K(\delta) \le b$. We claim: *the limit steps with the number $b$ lead from it to a successor $\beta + 1$ with $K(\beta) \le b$.* We use induction on the ordinal $\delta$, for all $\gamma$ together.
 
 If $\delta = 0$, then $\beta = \gamma$. Let $\delta > 0$. We write $\delta$ as a normal sum $\delta = \gamma_1 + \omega^{\delta_1}$. Then $\delta_1 < \delta$, so by the hypothesis the limit steps lead from $\delta$ to a successor $\eta + 1$ with $K(\eta) \le b$. As long as the exponent is a limit, a step from $\gamma + \omega^\delta$ is a step in the exponent. So $\gamma + \omega^\delta$ goes to $\gamma + \omega^{\eta + 1}$, and the next step leads to
 $$ \gamma + \omega^\eta \cdot (b + 1) = \gamma' + \omega^\eta \quad \text{with} \quad \gamma' = \gamma + \omega^\eta \cdot b . $$

@@ -65,7 +65,7 @@ We use the embeddings of @sec:indp-outlook and the ordinals @eq:indp-hydra-ordin
 
 ::: exercise exr:indp-finite-ramsey {level=2}
 
-1. Prove the finite theorem of Ramsey from @thm:indp-ramsey: for all $k, c \ge 1$ and all $m$ there is an $N$ such that each colouring of the $k$-subsets of $\{1, \dots, N\}$ with $c$ colours has a homogeneous set with $m$ members.
+1. Prove the finite theorem of Ramsey from @thm:indp-ramsey. It says: for all $k, c \ge 1$ and all $m$ there is an $N$ such that each colouring of the $k$-subsets of $\{1, \dots, N\}$ with $c$ colours has a homogeneous set with $m$ members.
 2. Prove it from the principle of Paris and Harrington in one line.
 :::
 

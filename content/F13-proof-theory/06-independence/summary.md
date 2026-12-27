@@ -24,7 +24,7 @@ title: Summary
 | $t(n)$ | the start $2_{n + 2} + 2_{n + 1}$ | @sec:indp-goodstein |
 | $B_\alpha(n)$ | the stage at which the battle from $\alpha$ and stage $n$ ends | @sec:indp-hydra-unprovable |
 | $[X]^k$ | the set of subsets of $X$ with $k$ members | @sec:indp-ramsey |
-| $[n, N] \to_* (m)^k_c$ | the numbers from $n$ to $N$ have the property of Paris and Harrington | @sec:indp-ramsey |
+| $[n, N] \to_* (m)^k_c$ | each colouring of the $k$-subsets of $\{n, \dots, N\}$ with $c$ colours has a relatively large homogeneous set with at least $m$ members | @sec:indp-ramsey |
 | $\delta(\alpha, \beta)$ | the largest exponent with different coefficients | @sec:indp-paris-harrington |
 | $c^r_j$ | entry $j$ in row $r$ of the differences | @sec:indp-paris-harrington |
 | $\lvert i \rvert_h$, $\operatorname{inv}(i)$ | binary length taken $h$ times, and the first $h$ at which it is at most 2 | @sec:indp-outlook |

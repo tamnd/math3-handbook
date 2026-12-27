@@ -6329,6 +6329,8 @@ symbols:
     local:
       - scope: N12/12-scattering
         meaning: the transmission coefficient t(k) of a potential on the line
+      - scope: F13/06-independence
+        meaning: 'the start 2_{n+2} + 2_{n+1} of a long Goodstein sequence, as t(n)'
       - scope: D12
         meaning: the tower function, t(0) = 1 and t(j) = 2^t(j-1)
       - scope: P2
@@ -7742,6 +7744,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: F13/06-independence
+        meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
         meaning: 'the distribution function of the largest absolute value of a Brownian bridge, as K(x)'
       - scope: G13
@@ -7796,6 +7800,8 @@ symbols:
     concept: bernoulli-polynomial
     volume: C1
     local:
+      - scope: F13/06-independence
+        meaning: 'the bump of m, the number with b + 1 in the place of b in the hereditary form of m in base b, as B_b(m); the stage at which the hydra battle from the code \alpha and the stage n ends, if the head on the right is always cut, as B_\alpha(n)'
       - scope: G1/12-function-spaces
         meaning: the set of the maps g with sup over K of d(f, g) less than ε, a basic set of the topology of compact convergence, as B_K(f, ε)
       - scope: T2/05-geometry-of-numbers
@@ -19429,19 +19435,11 @@ symbols:
     meaning: 'the ordinal that comes out if the hereditary form of m in base b has \omega in the place of b'
     concept: goodstein-sequence
     volume: F13
-  - latex: 'B_b(m)'
-    meaning: 'the number that comes out if the hereditary form of m in base b has b + 1 in the place of b'
-    concept: goodstein-sequence
-    volume: F13
   - latex: 'v_c(\alpha)'
     meaning: 'the number that comes out if c stands in the place of \omega in the Cantor normal form of \alpha'
     volume: F13
-  - latex: 'K(\alpha)'
-    meaning: 'the largest coefficient in the Cantor normal form of \alpha, also inside the exponents'
-    volume: F13
-  - latex: 'B_\alpha(n)'
-    meaning: 'the stage at which the hydra battle ends that starts at stage n with the ordered hydra of \alpha, if the head on the right is always cut'
-    concept: hydra-game
+  - latex: 'c^r_j'
+    meaning: 'entry j in row r of the differences of the exponents for a finite set of bases of a Goodstein walk'
     volume: F13
   - latex: '[n, N] \to_* (m)^k_c'
     meaning: 'each colouring of the subsets of size k of the numbers from n to N with c colours has a relatively large homogeneous set with at least m members'
