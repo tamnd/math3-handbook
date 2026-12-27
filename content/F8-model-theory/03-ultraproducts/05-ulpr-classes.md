@@ -12,6 +12,8 @@ A class $\mathcal{C}$ of $\mathcal{L}$-structures is *closed under ultraproducts
 A class $\mathcal{C}$ of $\mathcal{L}$-structures is axiomatizable if and only if it is closed under ultraproducts and under elementary equivalence.
 :::
 
+The proof uses one operation after the other, as in @fig:ulpr-classes.
+
 ::: figure fig:ulpr-classes {fig=f8-ulpr-classes width=0.9}
 A structure $\mathfrak{M}$ that satisfies all sentences that are true in the whole class $\mathcal{C}$. For each finite set $\Delta$ of sentences that are true in $\mathfrak{M}$ there is a member $\mathfrak{N}_\Delta$ of $\mathcal{C}$ with the same sentences. The first operation leads to an ultraproduct $\mathfrak{N}$ of these members, and the second one to $\mathfrak{M}$. The picture shows only three of the members.
 :::
@@ -19,7 +21,7 @@ A structure $\mathfrak{M}$ that satisfies all sentences that are true in the who
 ::: proof
 Let $\mathcal{C}$ be the class of the models of $T$. By the theorem of Łoś, an ultraproduct of models of $T$ is a model of $T$. A structure that is elementarily equivalent to a model of $T$ is a model of $T$.
 
-Conversely, let $\mathcal{C}$ be closed under both operations. Let $T$ be the set of all sentences that are true in each member of $\mathcal{C}$. Then all members of $\mathcal{C}$ are models of $T$. We show that each model $\mathfrak{M}$ of $T$ is in $\mathcal{C}$, as in @fig:ulpr-classes.
+Conversely, let $\mathcal{C}$ be closed under both operations. Let $T$ be the set of all sentences that are true in each member of $\mathcal{C}$. Then all members of $\mathcal{C}$ are models of $T$. We show that each model $\mathfrak{M}$ of $T$ is in $\mathcal{C}$.
 
 Let $I$ be the set of the finite subsets of $\operatorname{Th}(\mathfrak{M})$. For each $\Delta \in I$ there is a member of $\mathcal{C}$ in which all sentences of $\Delta$ are true. Otherwise the negation of the conjunction of $\Delta$ is true in each member of $\mathcal{C}$. Then it belongs to $T$, and it is true in $\mathfrak{M}$, against $\Delta \subseteq \operatorname{Th}(\mathfrak{M})$. Choose such a member $\mathfrak{N}_\Delta$ for each $\Delta$.
 

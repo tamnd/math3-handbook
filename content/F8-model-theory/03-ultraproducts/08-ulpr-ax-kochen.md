@@ -21,7 +21,7 @@ Let $U$ be a nonprincipal ultrafilter on the set of the prime numbers. Then, as 
 $$ \prod_p \mathbb{Q}_p / U \equiv \prod_p \mathbb{F}_p((t)) / U . $$
 :::
 
-The theorem is from [@axkochen1965], and [@kruckman2013, Section 5.2] has a full proof. Here is a form without ultrafilters. *Each $\mathcal{L}$-sentence has the same truth value in $\mathbb{Q}_p$ and in $\mathbb{F}_p((t))$ for all but finitely many $p$.* Indeed, if a sentence $\sigma$ has different truth values for infinitely many $p$, then $\sigma$ or $\neg \sigma$ is true in $\mathbb{Q}_p$ and false in $\mathbb{F}_p((t))$ for all $p$ in an infinite set $S$. As in @prop:ulpr-minus-one, there is a nonprincipal $U$ with $S \in U$, and the two ultraproducts are not equivalent. The other direction is the theorem of Łoś.
+The theorem is from [@axkochen1965], and [@kruckman2013, Section 5.2] has a full proof. Here is a form without ultrafilters: each $\mathcal{L}$-sentence has the same truth value in $\mathbb{Q}_p$ and in $\mathbb{F}_p((t))$ for all but finitely many $p$. Indeed, if a sentence $\sigma$ has different truth values for infinitely many $p$, then $\sigma$ or $\neg \sigma$ is true in $\mathbb{Q}_p$ and false in $\mathbb{F}_p((t))$ for all $p$ in an infinite set $S$. As in @prop:ulpr-minus-one, there is a nonprincipal $U$ with $S \in U$, and the two ultraproducts are not equivalent. The other direction is the theorem of Łoś.
 
 The number of exceptions depends on the sentence. For a prime $q$, the sentence $\chi_q$ of @ex:ulpr-characteristic is true in $\mathbb{F}_q((t))$ and false in $\mathbb{Q}_q$, so $q$ is an exception for it.
 

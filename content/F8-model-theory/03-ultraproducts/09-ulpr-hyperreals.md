@@ -22,6 +22,8 @@ An element $x \in {}^*\mathbb{R}$ is *finite* if $\lvert x \rvert < r$ for some 
 2. Let $x = r + \delta$ and $y = s + \delta'$ with real $r$, $s$ and infinitely small $\delta$, $\delta'$. Then $(x + y) - (r + s) = \delta + \delta'$, and this is infinitely small. Next, $xy - rs = r \delta' + s \delta + \delta \delta'$. For each real $t$ with $0 < t < 1$ we have $\lvert \delta \rvert < t$ and $\lvert \delta' \rvert < t$, so the absolute value is less than $(\lvert r \rvert + \lvert s \rvert + 1) t$. Since $t$ is arbitrary, $xy \approx rs$. A number that is infinitely near a real number is finite. Finally, suppose $r > s$ and let $t = (r - s)/2$. Then $x > r - t = s + t > y$. So $x \leq y$ implies $r \leq s$.
 :::
 
+The number $1/\varepsilon$ can serve as a magnification, as in @fig:ulpr-hyperreal.
+
 ::: figure fig:ulpr-hyperreal {fig=f8-ulpr-hyperreal width=0.95}
 The line ${}^*\mathbb{R}$ with a microscope at the real point $r$. The numbers infinitely near $r$ all have the standard part $r$. The magnification is $1/\varepsilon$, and the points $r - \varepsilon$, $r$, $r + \varepsilon$ and $r + 2\varepsilon$ stand apart in the lens. The picture leaves out the numbers that are not finite, and the point $r + \varepsilon^2$, which even this lens does not separate from $r$.
 :::

@@ -24,6 +24,8 @@ If we replace $X_n$ by $X_0 \cap \dots \cap X_n$, the sets are still in $U$, and
 Let $\mathcal{L}$ be countable, let $U$ be a countably incomplete ultrafilter on $I$, and let $\mathfrak{M} = \prod_{i \in I} \mathfrak{M}_i / U$. Let $A \subseteq M$ be countable, and let $\Sigma(x)$ be a set of $\mathcal{L}(A)$-formulas in the variables $x = (x_1, \dots, x_k)$. If for each finite $\Sigma_0 \subseteq \Sigma$ there is a tuple in $M^k$ that satisfies all formulas of $\Sigma_0$, then there is a tuple in $M^k$ that satisfies all formulas of $\Sigma$.
 :::
 
+The proof chooses one solution in each factor, as in @fig:ulpr-saturation.
+
 ::: figure fig:ulpr-saturation {fig=f8-ulpr-saturation width=0.9}
 The choice of the solution. The bar over an index $i$ shows the numbers $n$ with $i \in Y_n$, so the first $n(i) + 1$ conditions have a common solution in $\mathfrak{M}_i$, and $b(i)$ is such a solution. The indices whose bar reaches a given height form a set in $U$. The picture shows ten indices, and one of them has no bar.
 :::
@@ -33,7 +35,7 @@ Since $\mathcal{L}(A)$ is countable, $\Sigma$ is countable. We may suppose that 
 $$ Y_n = X_n \cap \lVert \exists x \, (\varphi_0(x, a_0) \wedge \dots \wedge \varphi_n(x, a_n)) \rVert . $$
 By the hypothesis the sentence $\exists x \, (\varphi_0(x, [a_0]) \wedge \dots \wedge \varphi_n(x, [a_n]))$ is true in $\mathfrak{M}$, so $Y_n \in U$ by the theorem of Łoś. Also $Y_0 \supseteq Y_1 \supseteq \cdots$, and the intersection of all $Y_n$ is empty.
 
-So for each $i \in Y_0$ there is a largest $n$ with $i \in Y_n$. Call it $n(i)$, as in @fig:ulpr-saturation. Choose $b(i) \in M_i^k$ with
+So for each $i \in Y_0$ there is a largest $n$ with $i \in Y_n$. Call it $n(i)$. Choose $b(i) \in M_i^k$ with
 $$ \mathfrak{M}_i \models \varphi_0(b(i), a_0(i)) \wedge \dots \wedge \varphi_{n(i)}(b(i), a_{n(i)}(i)) . $$
 For $i \notin Y_0$ let $b(i)$ be any tuple in $M_i^k$. Now fix $j$. If $i \in Y_j$, then $n(i) \geq j$, so $\mathfrak{M}_i \models \varphi_j(b(i), a_j(i))$. The set of these $i$ contains $Y_j$, so it lies in $U$, and $\mathfrak{M} \models \varphi_j([b], [a_j])$. This holds for each $j$, so the tuple $[b]$ satisfies $\Sigma$.
 :::

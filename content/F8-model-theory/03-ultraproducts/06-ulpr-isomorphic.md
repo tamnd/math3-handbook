@@ -12,7 +12,7 @@ The [[continuum-hypothesis|continuum hypothesis]] says $2^{\aleph_0} = \aleph_1$
 Assume $2^{\aleph_0} = \aleph_1$. Let $\mathcal{L}$ be a countable language, let $\mathfrak{M} \equiv \mathfrak{N}$ be $\mathcal{L}$-structures with at most $2^{\aleph_0}$ elements, and let $U$ be a nonprincipal ultrafilter on $\mathbb{N}$. Then $\mathfrak{M}^{\mathbb{N}} / U \cong \mathfrak{N}^{\mathbb{N}} / U$.
 :::
 
-Both ultrapowers have $\aleph_1$ elements. So we can list the elements of both in sequences of length $\omega_1$, and treat them one after the other. At each step only countably many elements are treated, and then @thm:ulpr-countable-saturation finds a partner for the next one.
+Both ultrapowers have $\aleph_1$ elements. So we can list the elements of both in sequences of length $\omega_1$, and treat them one after the other. At each step only countably many elements are treated, and then @thm:ulpr-countable-saturation finds a partner for the next one (@fig:ulpr-back-forth).
 
 ::: figure fig:ulpr-back-forth {fig=f8-ulpr-back-forth width=0.9}
 One step of the construction. The map $f_\alpha$ joins a countable set in the left ultrapower to a countable set in the right one. First the element $m_\alpha$ gets a partner on the right, then the element $n_\alpha$ gets a partner on the left. The picture shows one of $\omega_1$ steps, and four pairs of a map that has countably many.
@@ -35,7 +35,7 @@ We define partial elementary maps $f_\alpha$ from $\mathfrak{M}^*$ to $\mathfrak
 $$ \Sigma(x) = \{ \varphi(x, f_\alpha(a)) : \varphi(x, y) \text{ an } \mathcal{L}\text{-formula},\ a \text{ a tuple in } A,\ \mathfrak{M}^* \models \varphi(m_\alpha, a) \} . $$
 It has countably many parameters. Let $\varphi_1, \dots, \varphi_r$ be finitely many of its formulas, with tuples $a_1, \dots, a_r$. Then $\exists x \, (\varphi_1(x, a_1) \wedge \dots \wedge \varphi_r(x, a_r))$ is true in $\mathfrak{M}^*$. Since $f_\alpha$ is partial elementary, the same formula with the tuples $f_\alpha(a_j)$ is true in $\mathfrak{N}^*$. So each finite part of $\Sigma$ has a solution, and by @thm:ulpr-countable-saturation there is $n \in N^*$ that satisfies $\Sigma$. Let $g = f_\alpha \cup \{(m_\alpha, n)\}$. If $m_\alpha = a \in A$, then the formula $x = f_\alpha(a)$ is in $\Sigma$, so $n = f_\alpha(a)$ and $g$ is a map. For each $\varphi$ either $\varphi(x, f_\alpha(a))$ or $\neg \varphi(x, f_\alpha(a))$ is in $\Sigma$, so $g$ is partial elementary.
 
-A partial elementary map is injective, and its inverse is partial elementary too. So the same argument for $g^{-1}$ gives a partner $m \in M^*$ for $n_\alpha$, and we let $f_{\alpha + 1} = g \cup \{(m, n_\alpha)\}$. @fig:ulpr-back-forth shows both halves of the step.
+A partial elementary map is injective, and its inverse is partial elementary too. So the same argument for $g^{-1}$ gives a partner $m \in M^*$ for $n_\alpha$, and we let $f_{\alpha + 1} = g \cup \{(m, n_\alpha)\}$.
 
 *End.* The union $f$ of all $f_\alpha$ is partial elementary. Each $m_\alpha$ is in its domain and each $n_\alpha$ in its image, so $f$ is a bijection from $M^*$ to $N^*$ that respects all formulas. This is an isomorphism.
 :::
