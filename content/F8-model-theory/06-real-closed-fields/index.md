@@ -12,7 +12,7 @@ The method is due to Sturm. It uses only the operations of a field and the order
 
 Tarski proved that the theory of real closed fields eliminates quantifiers in the language of ordered fields. Each statement about real numbers that uses $+$, $\cdot$, $<$ and quantifiers over the real numbers is then equivalent to a statement without quantifiers, and so it can be decided. Elementary geometry is part of this, since points are pairs of numbers.
 
-Section 6.1 counts roots and finds a condition for a quartic to be positive. Sections 6.2 and 6.3 treat orders and real closed fields, and Section 6.4 proves Sturm's theorem. Section 6.5 builds the real closure of an ordered field. Section 6.6 proves Tarski's theorem with the test of Chapter 4. Section 6.7 describes the definable sets, and Section 6.8 solves Hilbert's seventeenth problem. Section 6.9 gives a second proof, which is an algorithm.
+Section 6.1 counts roots and finds a condition for a quartic to be never negative. Sections 6.2 and 6.3 treat orders and real closed fields, and Section 6.4 proves Sturm's theorem. Section 6.5 builds the real closure of an ordered field. Section 6.6 proves Tarski's theorem with the test of Chapter 4. Section 6.7 describes the definable sets, and Section 6.8 solves Hilbert's seventeenth problem. Section 6.9 gives a second proof, which is an algorithm.
 
 ## Goals
 

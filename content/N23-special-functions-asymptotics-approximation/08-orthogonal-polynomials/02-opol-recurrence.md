@@ -80,7 +80,7 @@ This is the **Christoffel-Darboux formula**. The sum has a name and a meaning. F
 $$ K_n(x, y) = \sum_{j=0}^{n-1} p_j(x) \, p_j(y) . $$ {#eq:opol-kernel}
 If $p$ is a polynomial of a degree less than $n$, then $p = \sum_{j<n} \langle p_j, p \rangle \, p_j$. So
 $$ \int K_n(x, y) \, p(y) \, d\mu(y) = p(x) . $$ {#eq:opol-reproducing}
-The kernel $K_n$ is the matrix of the orthogonal projection of $L^2(\mu)$ onto the polynomials of a degree less than $n$. The formula says that $p_{n-1}$, $p_n$ and $a_n$ determine the whole kernel.
+The function $K_n$ is the kernel of the orthogonal projection of $L^2(\mu)$ onto the polynomials of a degree less than $n$. The formula says that $p_{n-1}$, $p_n$ and $a_n$ determine the whole kernel.
 
 ## The Christoffel function
 

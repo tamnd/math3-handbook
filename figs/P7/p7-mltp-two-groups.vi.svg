@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.04pt" height="153.15pt" viewBox="0 0 373.04 153.15">
-<!-- figure p7-mltp-two-groups from figs/P7/p7-mltp-two-groups.py, function groups; no label -->
-<metadata id="m3-figure">{"name": "p7-mltp-two-groups", "source": "figs/P7/p7-mltp-two-groups.py", "function": "groups", "labels": [], "sha256": "6607c9f7c9dbf2b8745a89534bec45032b24a54285d7d6609673185b2530149f", "alt": "(a) Một đường cong giảm dốc và một ngọn đồi thấp có đỉnh 0.020 tại z = 3. Chúng cắt nhau gần z = 2.5. Ở bên phải 2.6826, diện tích dưới ngọn đồi được tô nhạt và diện tích nhỏ hơn nhiều dưới đường cong giảm được tô đậm. (b) Hai đường cong giảm. Tại z = 2.6826, đường dưới có độ cao 0.1 và đường trên có độ cao 0.354."}</metadata>
+<!-- figure p7-mltp-two-groups from figs/P7/p7-mltp-two-groups.py, function groups; fig:mltp-two-groups -->
+<metadata id="m3-figure">{"name": "p7-mltp-two-groups", "source": "figs/P7/p7-mltp-two-groups.py", "function": "groups", "labels": ["fig:mltp-two-groups"], "sha256": "6607c9f7c9dbf2b8745a89534bec45032b24a54285d7d6609673185b2530149f", "alt": "(a) Một đường cong giảm dốc và một ngọn đồi thấp có đỉnh 0.020 tại z = 3. Chúng cắt nhau gần z = 2.5. Ở bên phải 2.6826, diện tích dưới ngọn đồi được tô nhạt và diện tích nhỏ hơn nhiều dưới đường cong giảm được tô đậm. (b) Hai đường cong giảm. Tại z = 2.6826, đường dưới có độ cao 0.1 và đường trên có độ cao 0.354."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

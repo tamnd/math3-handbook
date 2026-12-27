@@ -132,7 +132,7 @@ A $p$-group $P \ne 1$ has exactly one subgroup of order $p$ if and only if it is
 The cyclic groups and the groups $Q_{2^n}$ have only one subgroup of order $p$, by @prop:pgrp-two-groups. Conversely, let $P$ have only one. The group $\mathbb{Z}/p \times \mathbb{Z}/p$ has $p + 1$ subgroups of order $p$, so $P$ does not contain it. By @lem:pgrp-no-rank-two $P$ is cyclic or one of the 2-groups in the list. The groups $D_{2^{n-1}}$ and $SD_{2^n}$ have more than one element of order 2, so only $Q_{2^n}$ is left.
 :::
 
-This theorem returns in Chapter 6. There a group acts on another one such that no element except 1 has a fixed point. Such a group cannot contain $\mathbb{Z}/p \times \mathbb{Z}/p$. So its Sylow subgroups are cyclic or generalized quaternion.
+This theorem returns in Chapter 6. There a group acts on another one such that no element except 1 fixes an element other than 1. Such a group cannot contain $\mathbb{Z}/p \times \mathbb{Z}/p$. So its Sylow subgroups are cyclic or generalized quaternion.
 
 ::: check chk:pgrp-cyclic
 1. Which group in @thm:pgrp-cyclic-maximal is $\langle r, t \mid r^8 = 1, \ t^2 = r^2, \ trt^{-1} = r^5 \rangle$?
