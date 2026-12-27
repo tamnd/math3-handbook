@@ -5944,8 +5944,8 @@ Words from the pages of Chapter 3, for the later chapters:
 | to telescope | tổng thu gọn lại |
 | guess; guided search; allowed (guess) | ước đoán; tìm kiếm có ước đoán; được phép |
 | to finish (a vertex); open vertex; rule for ties | hoàn tất; đỉnh đang mở; quy tắc khi bằng nhau |
-| reachable from; layers (by distance) | đến được từ; các tầng |
-| tail, head (of an arc); loop; parallel arcs | đỉnh đầu, đỉnh cuối; khuyên; cung song song |
+| reachable from; layers (by distance) | tới được từ; các tầng |
+| tail, head (of an arc); loop; parallel arcs | đuôi, đầu, as in D3 and D12; khuyên; cung song song |
 | $s$-$t$ cut; packing of cuts; to fit into | lát cắt $s$-$t$; phép xếp các lát cắt; xếp vừa vào |
 | mean (of a cycle) | trung bình |
 | partition; class; component | phân hoạch; lớp; thành phần |

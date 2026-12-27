@@ -75,11 +75,11 @@ Trung bình của mỗi chu trình tăng 1, nên $\mu^*$ tăng 1, và các chu t
 ::: solution exr:spst-two-guesses
 Cả hai đều được phép. Cả hai bằng 0 tại $t$. Một bước làm ước đoán thứ nhất thay đổi đúng 1, lên hoặc xuống. Nó làm khoảng cách theo đường thẳng thay đổi nhiều nhất 1, theo bất đẳng thức tam giác. Khoảng cách từ $s$ đến $t$ là 20, và $(-1, 0)$ có khoảng cách 1 từ $s$. Ở đó ước đoán thứ nhất là $11 + 10 = 21$, và $1 + 21 > 20$, nên theo @thm:spst-astar điểm này không bao giờ được hoàn tất. Ước đoán thứ hai là $\sqrt{11^2 + 10^2} = \sqrt{221} < 15$, và $1 + 15 < 20$, nên điểm này được hoàn tất.
 
-Lưới có vô hạn điểm, nhưng chỉ những điểm có $\delta(s, v) \le 20$ đóng vai trò.
+Lưới có vô hạn điểm, nhưng chỉ những điểm có $\delta(s, v) \le 20$ mới có ảnh hưởng.
 :::
 
 ::: solution exr:spst-k4
-Các góc là các cây khung, và có $4^2 = 16$ cây (@thm:cayley-formula). Bốn cây trong số đó là hình sao. Ba tam giác đi qua tâm chứa hai cạnh của hình sao, nên ba bất đẳng thức chặt. Mười hai cây còn lại là các đường đi có ba cạnh. Một đường đi $a, b, c, d$ có hai cạnh trong mỗi tam giác $abc$ và $bcd$ và một cạnh trong các tam giác khác. Vậy hai bất đẳng thức chặt.
+Các góc là các cây khung, và có $4^2 = 16$ cây (@thm:cayley-formula). Bốn cây trong số đó là hình sao. Mỗi tam giác trong ba tam giác đi qua tâm chứa hai cạnh của hình sao, nên ba bất đẳng thức chặt. Mười hai cây còn lại là các đường đi có ba cạnh. Một đường đi $a, b, c, d$ có hai cạnh trong mỗi tam giác $abc$ và $bcd$ và một cạnh trong các tam giác khác. Vậy hai bất đẳng thức chặt.
 :::
 
 ::: solution exr:spst-max-potential
@@ -116,11 +116,11 @@ Cho $S = \sum_a \lvert c(a) \rvert$ và $M = 2S + 1$. Thêm một đỉnh $q$ v�
 :::
 
 ::: solution exr:spst-acyclic
-Với mỗi $v \ne r$, chọn một cung đi vào. Các cung này không chứa chu trình, vì $D$ không có chu trình. Vậy mỗi cách chọn là một cây có hướng từ gốc, theo nhận xét trước @alg:spst-edmonds-arborescence. (Không có khuyên, và một cung đi vào $r$ sẽ khép kín một chu trình, vì mỗi đỉnh đến được từ $r$.) Ngược lại, mỗi cây có hướng từ gốc là một cách chọn như vậy. Chi phí là một tổng theo các đỉnh, và nó nhỏ nhất khi mỗi đỉnh có một cung rẻ nhất. Số các cây có hướng từ gốc rẻ nhất là tích, trên mọi $v \ne r$, của số các cung rẻ nhất đi vào $v$.
+Với mỗi $v \ne r$, chọn một cung đi vào. Các cung này không chứa chu trình, vì $D$ không có chu trình. Vậy mỗi cách chọn là một cây có hướng từ gốc, theo nhận xét trước @alg:spst-edmonds-arborescence. (Không có khuyên, và một cung đi vào $r$ sẽ khép kín một chu trình, vì mỗi đỉnh tới được từ $r$.) Ngược lại, mỗi cây có hướng từ gốc là một cách chọn như vậy. Chi phí là một tổng theo các đỉnh, và nó nhỏ nhất khi mỗi đỉnh có một cung rẻ nhất. Số các cây có hướng từ gốc rẻ nhất là tích, trên mọi $v \ne r$, của số các cung rẻ nhất đi vào $v$.
 :::
 
 ::: solution exr:spst-menger
-Nếu các đường đi tồn tại, thì mỗi đường có một cung đi vào $U$, và các cung này khác nhau. Ngược lại, cho điều kiện đúng. Thêm $k$ cung từ $t$ đến mỗi đỉnh khác $r$ và $t$. Cho $U$ là một tập khác rỗng không chứa $r$. Nếu $t \in U$, thì theo giả thiết có ít nhất $k$ cung đi vào $U$. Nếu $t \notin U$, thì $k$ cung mới từ $t$ đến một đỉnh của $U$ đi vào $U$. Theo @thm:spst-disjoint-arborescences, đồ thị có hướng mới có $k$ cây có hướng từ gốc $r$ không có cung chung. Mỗi cây chứa một đường đi từ $r$ đến $t$. Đường đi này không dùng cung nào xuất phát từ $t$, vì nó kết thúc ở đó. Vậy mọi cung của nó đều là cung cũ, và $k$ đường đi này không có cung chung.
+Nếu các đường đi tồn tại, thì mỗi đường có một cung đi vào $U$, và các cung này khác nhau. Ngược lại, giả sử điều kiện đúng. Thêm $k$ cung từ $t$ đến mỗi đỉnh khác $r$ và $t$. Cho $U$ là một tập khác rỗng không chứa $r$. Nếu $t \in U$, thì theo giả thiết có ít nhất $k$ cung đi vào $U$. Nếu $t \notin U$, thì $k$ cung mới từ $t$ đến một đỉnh của $U$ đi vào $U$. Theo @thm:spst-disjoint-arborescences, đồ thị có hướng mới có $k$ cây có hướng từ gốc $r$ không có cung chung. Mỗi cây chứa một đường đi từ $r$ đến $t$. Đường đi này không dùng cung nào xuất phát từ $t$, vì nó kết thúc ở đó. Vậy mọi cung của nó đều là cung cũ, và $k$ đường đi này không có cung chung.
 :::
 
 ::: solution exr:spst-path-polyhedron
@@ -132,7 +132,7 @@ Một góc của $D$ có $q = 0$ và là một góc của bao lồi, nên nó l�
 ::: solution exr:spst-few-cuts
 Các tập được cho một số là $n - 1$ tập $\{v\}$ với $v \ne r$ và các tập được co thành một đỉnh. Mỗi phép co bỏ đi ít nhất một đỉnh. Lúc đầu có $n$ đỉnh, và lúc cuối còn lại ít nhất hai đỉnh, là $r$ và một đỉnh nữa. Vậy có nhiều nhất $n - 2$ phép co, và nhiều nhất $(n - 1) + (n - 2) = 2n - 3$ tập.
 
-Để có ví dụ, cho các đỉnh là $r, 1, \dots, m$ với $m = n - 1$. Lấy các cung $i \to i + 1$ với chi phí 1 và $i + 1 \to 1$ với chi phí $i$ cho $1 \le i < m$, và cung $r \to 1$ với chi phí $n$. Với $m = 1$ có một tập. Cho $m \ge 2$. Ở vòng 1, mỗi đỉnh có một cung rẻ nhất đi vào với chi phí 1, nên mỗi $\{v\}$ nhận số 1. Các cung $1 \to 2$ và $2 \to 1$ tạo thành chu trình duy nhất. Sau phép trừ, các cung $i \to i + 1$ tốn 0, các cung $i + 1 \to 1$ tốn $i - 1$, và $r \to 1$ tốn $n - 1$. Ở vòng 2, tập $\{1, 2\}$ là một đỉnh. Cung rẻ nhất đi vào nó xuất phát từ 3 và tốn 1, và cung này tạo thành một chu trình với cung $2 \to 3$. Cứ như vậy, vòng $i < m$ cho $\{1, \dots, i\}$ số 1, giảm chi phí của mỗi cung còn lại đi vào 1 đi 1, và co $\{1, \dots, i + 1\}$. Ở vòng $m$, chỉ còn $r \to 1$ đi vào $\{1, \dots, m\}$, và nó tốn $n - (m - 1) = 2$. Vậy $m$ đỉnh đơn lẻ và $m - 1$ tập lớn hơn có số dương, và $2m - 1 = 2n - 3$.
+Để có ví dụ, cho các đỉnh là $r, 1, \dots, m$ với $m = n - 1$. Lấy các cung $i \to i + 1$ với chi phí 1 và $i + 1 \to 1$ với chi phí $i$ cho $1 \le i < m$, và cung $r \to 1$ với chi phí $n$. Với $m = 1$ có một tập. Cho $m \ge 2$. Ở vòng 1, mỗi đỉnh có một cung rẻ nhất đi vào với chi phí 1, nên mỗi $\{v\}$ nhận số 1. Các cung $1 \to 2$ và $2 \to 1$ tạo thành chu trình duy nhất. Sau phép trừ, các cung $i \to i + 1$ tốn 0, các cung $i + 1 \to 1$ tốn $i - 1$, và $r \to 1$ tốn $n - 1$. Ở vòng 2, tập $\{1, 2\}$ là một đỉnh. Cung rẻ nhất đi vào nó xuất phát từ 3 và tốn 1, và cung này tạo thành một chu trình với cung $2 \to 3$. Cứ như vậy, vòng $i < m$ cho $\{1, \dots, i\}$ số 1, giảm đi 1 chi phí của mỗi cung còn lại đi vào đỉnh 1, và co $\{1, \dots, i + 1\}$. Ở vòng $m$, chỉ còn $r \to 1$ đi vào $\{1, \dots, m\}$, và nó tốn $n - (m - 1) = 2$. Vậy $m$ đỉnh đơn lẻ và $m - 1$ tập lớn hơn có số dương, và $2m - 1 = 2n - 3$.
 :::
 
 ::: solution exr:spst-forest-system
@@ -154,7 +154,7 @@ Với $K$, trước hết hãy xét một đỉnh $v \ne u$. Đồ thị $G - v$
 ::: solution exr:spst-frank
 *Các điều kiện là cần.* Một rừng có hướng từ gốc có nhiều nhất một cung đi vào mỗi đỉnh. Nó có nhiều nhất $\lvert U \rvert - 1$ cung có cả hai đầu trong $U$, vì các cung này không chứa chu trình: có một đỉnh của $U$ mà không cung nào trong số đó đi vào. Hãy cộng lại cho $k$ rừng.
 
-*Các điều kiện là đủ.* Điều kiện thứ hai cho $U = \{v\}$ nói rằng không có khuyên. Thêm một đỉnh $r$, và với mỗi $v \in V$ thêm $k - \lvert \delta^-(v) \rvert \ge 0$ cung từ $r$ đến $v$. Bây giờ có đúng $k$ cung đi vào mỗi $v \in V$. Cho $U \subseteq V$ khác rỗng. Có $k \lvert U \rvert$ cung có đỉnh cuối trong $U$. Nhiều nhất $k(\lvert U \rvert - 1)$ cung có cả hai đầu trong $U$, nên có ít nhất $k$ cung đi vào $U$. Theo @thm:spst-disjoint-arborescences, có $k$ cây có hướng từ gốc $r$ không có cung chung. Mỗi cây có $\lvert V \rvert$ cung, nên tất cả có $k \lvert V \rvert$ cung, và đó là số của mọi cung. Vậy chúng phủ mọi cung. Xóa $r$ và các cung của nó. Phần còn lại của mỗi cây là một rừng có hướng từ gốc, và $k$ rừng này phủ $A$.
+*Các điều kiện là đủ.* Điều kiện thứ hai cho $U = \{v\}$ nói rằng không có khuyên. Thêm một đỉnh $r$, và với mỗi $v \in V$ thêm $k - \lvert \delta^-(v) \rvert \ge 0$ cung từ $r$ đến $v$. Bây giờ có đúng $k$ cung đi vào mỗi $v \in V$. Cho $U \subseteq V$ khác rỗng. Có $k \lvert U \rvert$ cung đi vào các đỉnh của $U$. Nhiều nhất $k(\lvert U \rvert - 1)$ cung có cả hai đầu trong $U$, nên có ít nhất $k$ cung đi vào $U$. Theo @thm:spst-disjoint-arborescences, có $k$ cây có hướng từ gốc $r$ không có cung chung. Mỗi cây có $\lvert V \rvert$ cung, nên tất cả có $k \lvert V \rvert$ cung, và đó là số của mọi cung. Vậy chúng phủ mọi cung. Xóa $r$ và các cung của nó. Phần còn lại của mỗi cây là một rừng có hướng từ gốc, và $k$ rừng này phủ $A$.
 :::
 
 ::: solution exr:spst-random-potentials

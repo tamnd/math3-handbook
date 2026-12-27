@@ -10,7 +10,7 @@ Một đồ thị có hướng nhỏ với một chi phí âm có các cung $s \
 
 ## Thế chấp nhận được
 
-Trong chương này, một đồ thị có hướng $D = (V, A)$ là hữu hạn. Khuyên và cung song song được phép có. Các kết quả của D12 mà ta dùng vẫn đúng. Trong các cung song song, chỉ cung rẻ nhất là đáng kể. Một khuyên có chi phí ít nhất bằng 0 không đóng vai trò gì, còn một khuyên có chi phí âm là một chu trình âm. Mỗi cung $a$ có một chi phí thực $c(a)$. Một cung từ $v$ đến $w$ được viết là $a = (v, w)$, kể cả khi có những cung song song với nó. Một *hành trình* có thể lặp lại đỉnh và cung, và chi phí của nó tính mỗi cung đúng số lần hành trình dùng cung đó. Một *đường đi* không lặp lại đỉnh nào. D12 gọi một hành trình có chi phí nhỏ nhất là một đường đi ngắn nhất (@def:gra-shortest-weight). Ta cũng làm như vậy, và viết $\delta(s, v)$ cho chi phí của nó, *khoảng cách* từ $s$ đến $v$. Nếu không có chu trình âm, ta có thể cắt bỏ các chu trình của một hành trình mà chi phí không tăng. Vậy khi đó có một đường đi ngắn nhất là đường đi theo nghĩa chặt chẽ.
+Trong chương này, một đồ thị có hướng $D = (V, A)$ là hữu hạn. Đồ thị có thể có khuyên và cung song song. Các kết quả của D12 mà ta dùng vẫn đúng. Trong các cung song song, chỉ cung rẻ nhất là đáng kể. Một khuyên có chi phí ít nhất bằng 0 không đóng vai trò gì, còn một khuyên có chi phí âm là một chu trình âm. Mỗi cung $a$ có một chi phí thực $c(a)$. Một cung từ $v$ đến $w$ được viết là $a = (v, w)$, kể cả khi có những cung song song với nó. Một *hành trình* có thể lặp lại đỉnh và cung, và chi phí của nó tính mỗi cung đúng số lần hành trình dùng cung đó. Một *đường đi* không lặp lại đỉnh nào. D12 gọi một hành trình có chi phí nhỏ nhất là một đường đi ngắn nhất (@def:gra-shortest-weight). Ta cũng làm như vậy, và viết $\delta(s, v)$ cho chi phí của nó, *khoảng cách* từ $s$ đến $v$. Nếu không có chu trình âm, ta có thể cắt bỏ các chu trình của một hành trình mà chi phí không tăng. Vậy khi đó có một đường đi ngắn nhất là đường đi theo nghĩa chặt chẽ.
 
 ::: definition def:spst-potential (Thế chấp nhận được)
 Cho $D = (V, A)$ là một đồ thị có hướng với các chi phí thực $c$. Một **thế chấp nhận được** cho $c$ là một hàm $\pi : V \to \mathbb{R}$ thỏa
@@ -22,7 +22,7 @@ Vậy $\pi$ chấp nhận được đúng khi mọi chi phí rút gọn đều k
 
 Khi cộng các chi phí rút gọn dọc theo một hành trình $P$ từ $s$ đến $t$, tổng thu gọn lại: mỗi đỉnh ở giữa xuất hiện một lần với dấu $+$ và một lần với dấu $-$. Do đó
 $$ c_\pi(P) = c(P) + \pi(s) - \pi(t) . $$ {#eq:spst-telescope}
-Lượng hiệu chỉnh chỉ phụ thuộc vào hai đầu. Vậy $c$ và $c_\pi$ có cùng các đường đi ngắn nhất, và mỗi chu trình có cùng một chi phí theo cả hai. Đây là @prop:gra-johnson, trong đó hàm này được gọi là $h$. Trong C4, chi phí rút gọn của một cột trừ đi các hệ số nhân của các hàng (@def:lpsx-reduced-cost). Đó là cùng một con số, nếu cột của cung $(v, w)$ có phần tử $1$ ở hàng $w$ và $-1$ ở hàng $v$.
+Lượng hiệu chỉnh chỉ phụ thuộc vào hai đầu. Vậy $c$ và $c_\pi$ có cùng các đường đi ngắn nhất, và mỗi chu trình có cùng một chi phí theo cả hai. Đây là @prop:gra-johnson, trong đó hàm này được gọi là $h$. Trong C4, chi phí rút gọn của một cột có được bằng cách trừ đi các hệ số nhân của các hàng (@def:lpsx-reduced-cost). Đó là cùng một con số, nếu cột của cung $(v, w)$ có phần tử $1$ ở hàng $w$ và $-1$ ở hàng $v$.
 
 ::: pitfall pit:spst-sign (Người ta dùng cả hai dấu)
 Một số sách định nghĩa thế với dấu ngược lại, $\pi(v) - \pi(w) \le c(a)$. Khi đó các số giảm dọc theo một đường đi, và $\pi(s) - \pi(t)$ là cận. Trong tập sách này, thế *tăng* dọc theo một đường đi, nhiều nhất bằng chi phí. Hãy thử dấu với một cung trước khi bạn dùng một công thức của sách khác.
@@ -33,7 +33,7 @@ Những chi phí nào có một thế chấp nhận được? Nếu $\pi$ chấp
 ## Hiệu lớn nhất
 
 ::: theorem thm:spst-duality (Đường đi ngắn nhất và thế) {lean="none: bài tập exr:spst-lean-potential chứng minh bất đẳng thức cho các hành trình trong một đồ thị"}
-Cho $D$ là một đồ thị có hướng với các chi phí thực $c$ và không có chu trình âm, và cho $t$ đến được từ $s$. Khi đó
+Cho $D$ là một đồ thị có hướng với các chi phí thực $c$ và không có chu trình âm, và cho $t$ tới được từ $s$. Khi đó
 $$ \delta(s, t) = \max \{ \pi(t) - \pi(s) : \pi \text{ là một thế chấp nhận được} \} . $$
 Nếu các chi phí là số nguyên, thì giá trị lớn nhất đạt được tại một thế có các giá trị nguyên.
 :::
@@ -48,7 +48,7 @@ $$ \pi(w) - \pi(v) = \rho(w) - \rho(v) + d'(w) - d'(v) \le \rho(w) - \rho(v) + c
 Vì $d(s) = 0$, ta có $\pi(t) - \pi(s) = \rho(t) - \rho(s) + d(t)$. Theo @eq:spst-telescope áp dụng cho một đường đi ngắn nhất, số này bằng $\delta(s, t)$.
 :::
 
-Chứng minh cắt các khoảng cách vì có thể có những đỉnh không đến được từ $s$. Khi mọi khoảng cách $\delta(s, v)$ đều hữu hạn, chính hàm $\pi(v) = \delta(s, v)$ là một nghiệm.
+Chứng minh cắt các khoảng cách vì có thể có những đỉnh không tới được từ $s$. Khi mọi khoảng cách $\delta(s, v)$ đều hữu hạn, chính hàm $\pi(v) = \delta(s, v)$ là một nghiệm.
 
 Điều kiện bù ở đây có một dạng đơn giản. Cho $\pi$ là một thế có hiệu lớn nhất. Theo @eq:spst-telescope, một hành trình $P$ từ $s$ đến $t$ tốn $\delta(s, t) + c_\pi(P)$. *Vậy $P$ ngắn nhất đúng khi mỗi cung của nó đều chặt.* Còn $c_\pi(a)$ cho biết một hành trình thiệt ít nhất bao nhiêu nếu nó dùng cung $a$.
 
@@ -74,13 +74,13 @@ Cho $\delta^-(v)$ là tập các cung đi vào $v$, và $\delta^+(v)$ là tập 
 $$ \min cx \quad \text{với ràng buộc} \quad x \ge 0, \quad x(\delta^-(v)) - x(\delta^+(v)) = \begin{cases} 1 & \text{nếu } v = t, \\ -1 & \text{nếu } v = s, \\ 0 & \text{với các đỉnh khác}. \end{cases} $$ {#eq:spst-flow}
 Vectơ liên thuộc của một đường đi từ $s$ đến $t$ chấp nhận được, và giá trị của nó là chi phí của đường đi. Các quy tắc của @prop:pldy-duality cho bài toán đối ngẫu. Nó có một ẩn tự do $\pi(v)$ cho mỗi đỉnh, ràng buộc $\pi(w) - \pi(v) \le c(a)$ cho mỗi cung, và hàm mục tiêu $\pi(t) - \pi(s)$ cần làm lớn nhất. Vậy @thm:spst-duality nói rằng bài toán @eq:spst-flow có một nghiệm tối ưu là một đường đi. Ta cũng thấy điều gì xảy ra khi thiếu các giả thiết.
 
-- *$t$ không đến được, và không có chu trình âm.* Cho $U$ là tập các đỉnh không đến được từ $s$. Không cung nào đi vào $U$. Vậy ta có thể cộng một số $M \ge 0$ bất kỳ vào $\pi$ trên $U$, và $\pi$ vẫn chấp nhận được. Hiệu $\pi(t) - \pi(s)$ không có cận trên, và @eq:spst-flow không có nghiệm chấp nhận được.
-- *$t$ đến được, và có một chu trình âm.* Khi đó không thế nào chấp nhận được. Bài toán @eq:spst-flow không bị chặn, vì ta có thể cộng thêm vectơ liên thuộc của chu trình hết lần này đến lần khác.
+- *$t$ không tới được, và không có chu trình âm.* Cho $U$ là tập các đỉnh không tới được từ $s$. Không cung nào đi vào $U$. Vậy ta có thể cộng một số $M \ge 0$ bất kỳ vào $\pi$ trên $U$, và $\pi$ vẫn chấp nhận được. Hiệu $\pi(t) - \pi(s)$ không có cận trên, và @eq:spst-flow không có nghiệm chấp nhận được.
+- *$t$ tới được, và có một chu trình âm.* Khi đó không tồn tại thế chấp nhận được. Bài toán @eq:spst-flow không bị chặn, vì ta có thể cộng thêm vectơ liên thuộc của chu trình hết lần này đến lần khác.
 
-Nếu $t$ không đến được và có một chu trình âm, thì cả hai bài toán đều không có nghiệm chấp nhận được.
+Nếu $t$ không tới được và có một chu trình âm, thì cả hai bài toán đều không có nghiệm chấp nhận được.
 
 ::: pitfall pit:spst-negative-cycle (Một chu trình âm ở xa)
-Cho một đồ thị có hướng có cung $s \to t$ với chi phí 5 và một chu trình âm không đến được từ $s$. Khoảng cách $\delta(s, t) = 5$ hữu hạn, nhưng không có thế chấp nhận được, và bài toán @eq:spst-flow không bị chặn. Cách khắc phục là xóa mỗi đỉnh không nằm trên một hành trình nào từ $s$ đến $t$. Việc này không làm thay đổi $\delta(s, t)$. Nếu vẫn còn một chu trình âm, thì $\delta(s, t) = -\infty$, còn nếu không, định lý áp dụng được.
+Cho một đồ thị có hướng có cung $s \to t$ với chi phí 5 và một chu trình âm không tới được từ $s$. Khoảng cách $\delta(s, t) = 5$ hữu hạn, nhưng không có thế chấp nhận được, và bài toán @eq:spst-flow không bị chặn. Cách khắc phục là xóa mỗi đỉnh không nằm trên một hành trình nào từ $s$ đến $t$. Việc này không làm thay đổi $\delta(s, t)$. Nếu vẫn còn một chu trình âm, thì $\delta(s, t) = -\infty$, còn nếu không, định lý áp dụng được.
 :::
 
 ## Tìm kiếm có ước đoán
@@ -95,7 +95,7 @@ $$ c_{-h}(a) = c(a) - h(v) + h(w) \ge 0 . $$
 ::: algorithm alg:spst-astar (Tìm kiếm A*) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một đồ thị có hướng với các chi phí thực $c$, hai đỉnh $s$ và $t$, và một ước đoán $h$ thỏa @eq:spst-guess.
 1. Đặt $d[s] = 0$ và $d[v] = \infty$ với mỗi đỉnh khác. Chưa đỉnh nào hoàn tất.
-2. Trong các đỉnh chưa hoàn tất và có $d[v] < \infty$, chọn một đỉnh $u$ có $d[u] + h(u)$ nhỏ nhất. Nếu không có đỉnh nào, dừng lại và báo rằng $t$ không đến được.
+2. Trong các đỉnh chưa hoàn tất và có $d[v] < \infty$, chọn một đỉnh $u$ có $d[u] + h(u)$ nhỏ nhất. Nếu không có đỉnh nào, dừng lại và báo rằng $t$ không tới được.
 3. Hoàn tất $u$. Nếu $u = t$, dừng lại, trả về $d[t]$, và đi ngược theo các cung cuối để tìm một đường đi.
 4. Với mỗi cung $a = (u, w)$ có $d[u] + c(a) < d[w]$, trong đó $w$ chưa hoàn tất, đặt $d[w] = d[u] + c(a)$ và ghi $a$ là cung cuối của $w$. Quay lại bước 2.
 :::
@@ -105,20 +105,20 @@ Phương pháp này được gọi là **tìm kiếm A\***. Với $h = 0$ và c�
 ::: theorem thm:spst-astar (Ước đoán làm cho việc tìm kiếm nhỏ lại) {lean="none: Mathlib không có thuật toán tìm kiếm trên đồ thị; được các phép thử Go kiểm tra"}
 Cho $D$ có $n$ đỉnh và $m$ cung, và cho $h$ thỏa @eq:spst-guess.
 
-1. @alg:spst-astar dừng sau nhiều nhất $n$ vòng và $O(n^2 + m)$ bước. Nó trả về $\delta(s, t)$ và một đường đi ngắn nhất, hoặc nó báo đúng rằng $t$ không đến được từ $s$.
-2. Cho $t$ đến được và $K = \delta(s, t)$. Mỗi đỉnh $v$ đã hoàn tất có $d[v] = \delta(s, v)$ và $\delta(s, v) + h(v) \le K$. Mỗi đỉnh $v$ có $\delta(s, v) + h(v) < K$ đều được hoàn tất.
-3. Cho $h'$ là một ước đoán khác thỏa @eq:spst-guess, $h' \le h$, và cho $t$ đến được. Nếu phép tìm kiếm với $h$ hoàn tất $v$ mà phép tìm kiếm với $h'$ thì không, thì $\delta(s, v) + h(v) = \delta(s, v) + h'(v) = K$.
+1. @alg:spst-astar dừng sau nhiều nhất $n$ vòng và $O(n^2 + m)$ bước. Nó trả về $\delta(s, t)$ và một đường đi ngắn nhất, hoặc nó báo đúng rằng $t$ không tới được từ $s$.
+2. Cho $t$ tới được và $K = \delta(s, t)$. Mỗi đỉnh $v$ đã hoàn tất có $d[v] = \delta(s, v)$ và $\delta(s, v) + h(v) \le K$. Mỗi đỉnh $v$ có $\delta(s, v) + h(v) < K$ đều được hoàn tất.
+3. Cho $h'$ là một ước đoán khác thỏa @eq:spst-guess, $h' \le h$, và cho $t$ tới được. Nếu phép tìm kiếm với $h$ hoàn tất $v$ mà phép tìm kiếm với $h'$ thì không, thì $\delta(s, v) + h(v) = \delta(s, v) + h'(v) = K$.
 :::
 
 ::: proof
 Vì $-h$ là một thế chấp nhận được, không có chu trình âm.
 
-1. Đặt $d'[v] = d[v] - h(s) + h(v)$. Khi đó mỗi vòng chọn đỉnh chưa hoàn tất có $d'[u]$ nhỏ nhất. Phép so sánh ở bước 4 cũng chính là $d'[u] + c_{-h}(a) < d'[w]$. Vậy lần chạy này là một lần chạy của thuật toán Dijkstra với các chi phí $c_{-h} \ge 0$. Theo @thm:dijkstra-correct, vốn cũng đúng cho đồ thị có hướng (@sec:gra-bellman-ford), $d'[u]$ là khoảng cách từ $s$ đến $u$ theo $c_{-h}$ khi $u$ được hoàn tất. Theo @eq:spst-telescope, khoảng cách theo $c$ là $d'[u] + h(s) - h(u) = d[u]$, với cùng các đường đi ngắn nhất. Nếu không chọn được đỉnh nào, thì mọi đỉnh đến được đều đã hoàn tất, và $t$ không nằm trong số đó. Mỗi vòng hoàn tất một đỉnh, và nó so sánh nhiều nhất $n$ số. Tất cả các lần thực hiện bước 4 gộp lại xét mỗi cung nhiều nhất một lần.
-2. Các giá trị $d'[u]$ của những đỉnh được chọn không bao giờ giảm. Thật vậy, $u$ đã có giá trị nhỏ nhất, và mỗi giá trị mới là $d'[u] + c_{-h}(a) \ge d'[u]$. Đỉnh được chọn cuối cùng là $t$, với $d'[t] = K - h(s)$. Vậy mỗi $v$ đã hoàn tất có $\delta(s, v) - h(s) + h(v) \le K - h(s)$. Bây giờ cho $\delta(s, v) + h(v) < K$, và giả sử $v$ chưa hoàn tất khi thuật toán kết thúc. Lấy một đường đi ngắn nhất từ $s$ đến $v$, và cho $w$ là đỉnh đầu tiên chưa hoàn tất của nó. Đỉnh này không phải là $s$, vốn được chọn đầu tiên. Đỉnh $u$ đứng trước nó đã hoàn tất với khoảng cách đúng. Đỉnh đứng trước này không phải là $t$, vì các khoảng cách theo $c_{-h}$ không giảm dọc theo đường đi, và tại $v$ khoảng cách nhỏ hơn $d'[t]$. Vậy phép tìm kiếm đã xét cung từ $u$ đến $w$, và $d'[w]$ là khoảng cách từ $s$ đến $w$ theo $c_{-h}$. Do đó $d'[w] \le \delta(s, v) - h(s) + h(v) < d'[t]$, vì các chi phí $c_{-h}$ không âm. Vậy vòng cuối cùng lẽ ra đã chọn $w$ chứ không phải $t$, mâu thuẫn.
+1. Đặt $d'[v] = d[v] - h(s) + h(v)$. Khi đó mỗi vòng chọn đỉnh chưa hoàn tất có $d'[u]$ nhỏ nhất. Phép so sánh ở bước 4 cũng chính là $d'[u] + c_{-h}(a) < d'[w]$. Vậy lần chạy này là một lần chạy của thuật toán Dijkstra với các chi phí $c_{-h} \ge 0$. Theo @thm:dijkstra-correct, vốn cũng đúng cho đồ thị có hướng (@sec:gra-bellman-ford), $d'[u]$ là khoảng cách từ $s$ đến $u$ theo $c_{-h}$ khi $u$ được hoàn tất. Theo @eq:spst-telescope, khoảng cách theo $c$ là $d'[u] + h(s) - h(u) = d[u]$, với cùng các đường đi ngắn nhất. Nếu không chọn được đỉnh nào, thì mọi đỉnh tới được đều đã hoàn tất, và $t$ không nằm trong số đó. Mỗi vòng hoàn tất một đỉnh, và nó so sánh nhiều nhất $n$ số. Tất cả các lần thực hiện bước 4 gộp lại xét mỗi cung nhiều nhất một lần.
+2. Các giá trị $d'[u]$ của những đỉnh được chọn không bao giờ giảm. Thật vậy, $u$ đã có giá trị nhỏ nhất, và mỗi giá trị mới là $d'[u] + c_{-h}(a) \ge d'[u]$. Đỉnh được chọn cuối cùng là $t$, với $d'[t] = K - h(s)$. Vậy mỗi $v$ đã hoàn tất có $\delta(s, v) - h(s) + h(v) \le K - h(s)$. Bây giờ cho $\delta(s, v) + h(v) < K$, và giả sử $v$ chưa hoàn tất khi thuật toán kết thúc. Lấy một đường đi ngắn nhất từ $s$ đến $v$, và cho $w$ là đỉnh đầu tiên chưa hoàn tất của nó. Đỉnh này không phải là $s$, vốn được chọn đầu tiên. Đỉnh $u$ đứng trước nó đã hoàn tất với khoảng cách đúng. Đỉnh $u$ này không phải là $t$, vì các khoảng cách theo $c_{-h}$ không giảm dọc theo đường đi, và tại $v$ khoảng cách nhỏ hơn $d'[t]$. Vậy phép tìm kiếm đã xét cung từ $u$ đến $w$, và $d'[w]$ là khoảng cách từ $s$ đến $w$ theo $c_{-h}$. Do đó $d'[w] \le \delta(s, v) - h(s) + h(v) < d'[t]$, vì các chi phí $c_{-h}$ không âm. Vậy vòng cuối cùng lẽ ra đã chọn $w$ chứ không phải $t$, mâu thuẫn.
 3. Theo phần 2 cho $h$ và cho $h'$, ta có $K \ge \delta(s, v) + h(v) \ge \delta(s, v) + h'(v) \ge K$.
 :::
 
-Vậy một ước đoán lớn hơn hoàn tất cũng những đỉnh ấy hoặc ít hơn, trừ những đỉnh có tổng đúng bằng $K$. Với những đỉnh này, quy tắc xử lý khi bằng nhau quyết định. Cho các chi phí không âm và $h \ge 0$, và so sánh với Dijkstra, tức là $h' = 0$. Các ngoại lệ có $\delta(s, v) = K$ và $h(v) = 0$. Vậy không có ngoại lệ nào nếu $h(v) > 0$ với mỗi $v \ne t$. Nếu $t$ đến được từ mỗi đỉnh, thì ước đoán tốt nhất là chính khoảng cách còn lại $h(v) = \delta(v, t)$, và khi đó mọi đỉnh đã hoàn tất đều nằm trên các đường đi ngắn nhất từ $s$ đến $t$.
+Vậy một ước đoán lớn hơn hoàn tất cũng những đỉnh ấy hoặc ít hơn, trừ những đỉnh có tổng đúng bằng $K$. Với những đỉnh này, quy tắc khi bằng nhau quyết định. Cho các chi phí không âm và $h \ge 0$, và so sánh với Dijkstra, tức là $h' = 0$. Các ngoại lệ có $\delta(s, v) = K$ và $h(v) = 0$. Vậy không có ngoại lệ nào nếu $h(v) > 0$ với mỗi $v \ne t$. Nếu $t$ tới được từ mỗi đỉnh, thì ước đoán tốt nhất là chính khoảng cách còn lại $h(v) = \delta(v, t)$, và khi đó mọi đỉnh đã hoàn tất đều nằm trên các đường đi ngắn nhất từ $s$ đến $t$.
 
 ::: example ex:spst-guess-map (Một ước đoán cho bản đồ)
 Trong hình của @fig:gopt-opening, độ dài của mỗi con đường là khoảng cách theo chiều ngang cộng với khoảng cách theo chiều dọc giữa hai đầu của nó. Cho $h(v)$ là khoảng cách cùng loại từ $v$ đến G, đo dọc theo hai trục. Theo bất đẳng thức tam giác cho khoảng cách này, @eq:spst-guess đúng.

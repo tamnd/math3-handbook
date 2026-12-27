@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C7-combinatorial-optimization/03-paths-trees/exercises.md
-source_hash: "b523a435"
+source_hash: "b82122ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Trên lưới gồm mọi điểm nguyên, mỗi điểm có các cung với chi
 
 ::: exercise exr:spst-max-potential {level=2}
 1. Chứng minh rằng giá trị lớn nhất và giá trị nhỏ nhất của hai thế chấp nhận được, lấy tại từng đỉnh, là các thế chấp nhận được.
-2. Cho mỗi đỉnh đến được từ $s$ và cho $t$ đến được từ mỗi đỉnh, không có chu trình âm. Trong mọi thế chấp nhận được có $\pi(s) = 0$ và $\pi(t) = \delta(s, t)$, hãy tìm thế lớn nhất và thế nhỏ nhất.
+2. Cho mỗi đỉnh tới được từ $s$ và cho $t$ tới được từ mỗi đỉnh, không có chu trình âm. Trong mọi thế chấp nhận được có $\pi(s) = 0$ và $\pi(t) = \delta(s, t)$, hãy tìm thế lớn nhất và thế nhỏ nhất.
 :::
 
 ::: exercise exr:spst-ratio {level=2}
@@ -36,7 +36,7 @@ Cho $n \ge 2$. Chứng minh rằng vectơ có $x_e = 2/n$ với mỗi cạnh n�
 :::
 
 ::: exercise exr:spst-ring-corners {level=2}
-Cho $G$ là một chu trình có $n \ge 3$ cạnh. Chứng minh rằng các ràng buộc của bài toán nới lỏng theo lát cắt @eq:spst-cut-relaxation có nghĩa là $x \ge 0$ và $x_e + x_f \ge 1$ với mỗi hai cạnh $e \ne f$. Tìm mọi góc của tập đa diện này.
+Cho $G$ là một chu trình có $n \ge 3$ cạnh. Chứng minh rằng các ràng buộc của bài toán nới lỏng theo lát cắt @eq:spst-cut-relaxation có nghĩa là $x \ge 0$ và $x_e + x_f \ge 1$ với hai cạnh bất kỳ $e \ne f$. Tìm mọi góc của tập đa diện này.
 :::
 
 ::: exercise exr:spst-dimension {level=2}
@@ -56,7 +56,7 @@ Cho $r \ne t$ là hai đỉnh của một đồ thị có hướng. Hãy suy ra 
 :::
 
 ::: exercise exr:spst-path-polyhedron {level=2}
-Cho $t \ne s$ đến được từ $s$, và cho $P$ là bao lồi của các vectơ liên thuộc của những đường đi từ $s$ đến $t$ không lặp lại đỉnh. Chứng minh rằng các ràng buộc trong @eq:spst-cut-program mô tả tập tất cả các vectơ $p + q$ với $p \in P$ và $q \ge 0$. Các góc của tập này là gì?
+Cho $t \ne s$ tới được từ $s$, và cho $H$ là bao lồi của các vectơ liên thuộc của những đường đi từ $s$ đến $t$ không lặp lại đỉnh. Chứng minh rằng các ràng buộc trong @eq:spst-cut-program mô tả tập tất cả các vectơ $p + q$ với $p \in H$ và $q \ge 0$. Các góc của tập này là gì?
 :::
 
 ::: exercise exr:spst-few-cuts {level=3}
@@ -68,7 +68,7 @@ Cho $G = (V, E)$ là một đồ thị, liên thông hay không. Chứng minh r�
 :::
 
 ::: exercise exr:spst-tree-facets {level=3}
-Cho $G = (V, E)$ là một đồ thị liên thông có $n \ge 3$ đỉnh, không có khuyên, cạnh song song và đỉnh cắt. Cho $2 \le \lvert U \rvert < n$. Chứng minh rằng bất đẳng thức $x(E[U]) \le \lvert U \rvert - 1$ xác định một mặt tối đa của đa diện cây khung khi và chỉ khi đồ thị $(U, E[U])$ liên thông, không có đỉnh cắt, và $G - U$ liên thông. Hãy dùng @exr:spst-dimension.
+Cho $G = (V, E)$ là một đồ thị liên thông có $n \ge 3$ đỉnh, không có khuyên, không có cạnh song song và không có đỉnh cắt. Cho $2 \le \lvert U \rvert < n$. Chứng minh rằng bất đẳng thức $x(E[U]) \le \lvert U \rvert - 1$ xác định một mặt tối đa của đa diện cây khung khi và chỉ khi đồ thị $(U, E[U])$ liên thông, không có đỉnh cắt, và $G - U$ liên thông. Hãy dùng @exr:spst-dimension.
 :::
 
 ::: exercise exr:spst-frank {level=4 source=frank1979}

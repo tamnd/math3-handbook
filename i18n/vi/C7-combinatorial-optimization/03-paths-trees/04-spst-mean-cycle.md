@@ -9,7 +9,7 @@ reviewed_by: ""
 Một chiếc máy chạy theo từng bước. Các trạng thái của nó là các đỉnh của một đồ thị có hướng, mỗi bước là một cung, và chi phí của cung được trả ở bước đó. Máy chạy trong nhiều năm. Về lâu dài, một bước tốn bao nhiêu, nếu ta chọn các bước cho khéo? Một hành trình dài buộc phải đi vòng theo các chu trình. Vậy câu hỏi là chu trình nào rẻ nhất *tính cho mỗi bước*. @fig:spst-karp cho một ví dụ mà ta tính bằng tay.
 
 ::: figure fig:spst-karp {fig=c7-spst-karp width=0.95}
-Công thức Karp trên một đồ thị có hướng nhỏ. Bên trái: các cung với chi phí của chúng. Hai cung của chu trình tốt nhất được vẽ đậm. Bên phải: hàng $k$ có chi phí nhỏ nhất $d_k(v)$ của một hành trình có đúng $k$ cung từ $s$ đến $v$, và $\infty$ nghĩa là không có hành trình nào như vậy. Hàng cuối có thương lớn nhất cho mỗi đỉnh trừ $s$, đỉnh mà không hành trình nào có 5 cung đến được. Số nhỏ nhất trong các số này là $3/2$.
+Công thức Karp trên một đồ thị có hướng nhỏ. Bên trái: các cung với chi phí của chúng. Hai cung của chu trình tốt nhất được vẽ đậm. Bên phải: hàng $k$ có chi phí nhỏ nhất $d_k(v)$ của một hành trình có đúng $k$ cung từ $s$ đến $v$, và $\infty$ nghĩa là không có hành trình nào như vậy. Hàng cuối có thương lớn nhất cho mỗi đỉnh trừ $s$, đỉnh mà không hành trình nào có 5 cung tới được. Số nhỏ nhất trong các số này là $3/2$.
 :::
 
 ## Một bảng các hành trình
@@ -28,7 +28,7 @@ Tìm kiếm nhị phân theo $\mu$ cũng được, với một lần chạy Bell
 $$ d_0(s) = 0, \quad d_0(v) = \infty \ (v \ne s), \quad d_k(w) = \min_{a = (v, w)} \bigl( d_{k-1}(v) + c(a) \bigr) . $$ {#eq:spst-karp-rows}
 
 ::: theorem thm:spst-karp (Karp) {lean="none: Mathlib không có chu trình có trung bình nhỏ nhất; được các phép thử Go kiểm tra"}
-Cho $D$ có $n$ đỉnh và $m$ cung, cho mọi đỉnh đều đến được từ $s$, và cho $D$ có chu trình. Khi đó
+Cho $D$ có $n$ đỉnh và $m$ cung, cho mọi đỉnh đều tới được từ $s$, và cho $D$ có chu trình. Khi đó
 $$ \mu^* = \min_{v : \, d_n(v) < \infty} \ \max_{0 \le k < n, \ d_k(v) < \infty} \ \frac{d_n(v) - d_k(v)}{n - k} . $$ {#eq:spst-karp}
 Cho giá trị nhỏ nhất đạt được tại $v$, và cho $W$ là một hành trình có $n$ cung và chi phí $d_n(v)$ từ $s$ đến $v$. Khi đó $W$ chứa một chu trình, và *mỗi* chu trình trên $W$, tức là mỗi đoạn của $W$ khép kín mà không có đỉnh nào khác lặp lại, đều có trung bình $\mu^*$. Bảng và giá trị nhỏ nhất cần $O(nm)$ bước.
 :::
@@ -42,7 +42,7 @@ Thay $c$ bằng $c - \mu^*$. Khi đó $d_k(v)$ giảm $k \mu^*$, nên mỗi thư
 
 *Chu trình.* Cho $M(v) = 0$, và cho $W$ là một hành trình có $n$ cung và chi phí $d_n(v)$. Vì $M(v) \le 0$, ta có $d_n(v) \le d_k(v)$ với mỗi $k \le n - 1$, và một trong các số này là $\delta(s, v)$. Vậy $W$ tốn $\delta(s, v)$. Nó ghé $n + 1$ đỉnh, tính cả lặp lại, nên nó chứa một chu trình. Bỏ một chu trình $C'$ khỏi $W$. Phần còn lại là một hành trình từ $s$ đến $v$ và tốn ít nhất $\delta(s, v)$. Vậy $c(C') \le 0$, và do đó $c(C') = 0$.
 
-*Thời gian.* Mỗi hàng của bảng xét mỗi cung một lần. Có $n$ hàng sau hàng đầu tiên. Các thương cần $O(n^2)$ bước, và $n - 1 \le m$ vì mọi đỉnh đều đến được.
+*Thời gian.* Mỗi hàng của bảng xét mỗi cung một lần. Có $n$ hàng sau hàng đầu tiên. Các thương cần $O(n^2)$ bước, và $n - 1 \le m$ vì mọi đỉnh đều tới được.
 :::
 
 Trong ví dụ, $n = 5$, và hàng 5 có các phần tử hữu hạn tại $a$, $b$, $c$ và $d$. Với $c$, ta có $d_5(c) = 7$, và các phần tử hữu hạn trước đó là $d_1 = 4$, $d_3 = 4$, $d_4 = 9$. Các thương là
@@ -53,7 +53,7 @@ Thương lớn nhất là $3/2$. Các đỉnh khác có 5, $5/3$ và 5. Giá tr�
 Giá trị lớn nhất chỉ lấy trên các phần tử hữu hạn $d_k(v)$, và giá trị nhỏ nhất chỉ lấy trên các đỉnh có $d_n(v)$ hữu hạn. Nếu một chương trình lưu một số lớn thay cho $\infty$, thì một thương có thể trở thành một số âm hoặc dương rất lớn, và câu trả lời sai. Nếu $d_n(v) = \infty$ với mọi $v$, thì không hành trình nào có $n$ cung, và đồ thị có hướng không có chu trình.
 :::
 
-Nếu không có đỉnh nào mà từ đó đến được mọi đỉnh thì sao? Khi đó hãy thêm một đỉnh mới $q$ và một cung có chi phí 0 từ $q$ đến mỗi đỉnh. Việc này không tạo ra chu trình nào. Trong đồ thị có hướng mới, với $n + 1$ đỉnh, các hành trình từ $q$ có $k + 1$ cung là các hành trình của $D$ có $k$ cung xuất phát từ bất cứ đâu. Với $v \ne q$, ta có $d_0(v) = \infty$ trong bảng mới. Vậy @eq:spst-karp lại đúng cho $D$, với $d_0(v) = 0$ cho *mỗi* đỉnh $v$. Chương trình làm theo cách này, và nó so sánh các thương mà không dùng phân số.
+Nếu không có đỉnh nào mà từ đó tới được mọi đỉnh thì sao? Khi đó hãy thêm một đỉnh mới $q$ và một cung có chi phí 0 từ $q$ đến mỗi đỉnh. Việc này không tạo ra chu trình nào. Trong đồ thị có hướng mới, với $n + 1$ đỉnh, các hành trình từ $q$ có $k + 1$ cung là các hành trình của $D$ có $k$ cung xuất phát từ bất cứ đâu. Với $v \ne q$, ta có $d_0(v) = \infty$ trong bảng mới. Vậy @eq:spst-karp lại đúng cho $D$, với $d_0(v) = 0$ cho *mỗi* đỉnh $v$. Chương trình làm theo cách này, và nó so sánh các thương mà không dùng phân số.
 
 ```go file=examples/C7/paths/karp.go region=karp
 end, num, den := -1, 0, 1 // the best quotient so far is num/den, at the vertex end

@@ -12,7 +12,7 @@ Chứng minh này có một con số dành cho một tập: mỗi con đường 
 
 ## Các bất đẳng thức
 
-Trong mục này, $G = (V, E)$ là một đồ thị liên thông có $n \ge 1$ đỉnh. Cạnh song song và khuyên được phép có. Với $U \subseteq V$, cho $E[U]$ là tập các cạnh có cả hai đầu trong $U$. Một rừng có nhiều nhất $\lvert U \rvert - 1$ cạnh trong $E[U]$, nếu $U$ khác rỗng. Đó là @prop:tree-forest-edges áp dụng cho rừng trên $U$. Vậy vectơ liên thuộc $x = \chi^T$ của một cây khung $T$ thỏa
+Trong mục này, $G = (V, E)$ là một đồ thị liên thông có $n \ge 1$ đỉnh. Đồ thị có thể có cạnh song song và khuyên. Với $U \subseteq V$, cho $E[U]$ là tập các cạnh có cả hai đầu trong $U$. Một rừng có nhiều nhất $\lvert U \rvert - 1$ cạnh trong $E[U]$, nếu $U$ khác rỗng. Đó là @prop:tree-forest-edges áp dụng cho rừng trên $U$. Vậy vectơ liên thuộc $x = \chi^T$ của một cây khung $T$ thỏa
 $$ x \ge 0, \qquad x(E[U]) \le \lvert U \rvert - 1 \ \ (\emptyset \ne U \subsetneq V), \qquad x(E) = n - 1 . $$ {#eq:spst-tree-system}
 
 ::: theorem thm:spst-tree-polytope (Edmonds: đa diện cây khung) {lean="none: Mathlib không có đa diện của các cây khung; được các phép thử Go kiểm tra"}
@@ -41,7 +41,7 @@ Theo tính đối ngẫu yếu (@prop:pldy-duality), $\chi^T$ tối ưu trong $Q
 *$Q \subseteq P$.* Đa diện lồi $P$ là tập nghiệm của hữu hạn bất đẳng thức $ax \le \beta$ (@prop:cvxs-minkowski-weyl-bounded). Với mỗi bất đẳng thức trong số đó, giá trị lớn nhất của $ax$ trên $Q$ đạt được tại một cây khung, theo phần đầu của chứng minh với $c = -a$. Các cây khung nằm trong $P$, nên giá trị lớn nhất này nhiều nhất bằng $\beta$. Do đó mỗi $x \in Q$ thỏa mọi bất đẳng thức của $P$.
 :::
 
-Chứng minh này cho hai kết quả với giá của một. Thứ nhất, nó chứng minh lại rằng thuật toán Kruskal đúng, lần này kèm một chứng chỉ. Chứng minh của @thm:kruskal-correct dành cho các đồ thị không có cạnh song song, và khi có chúng thì chứng minh vẫn như vậy. Thứ hai, chứng minh của ta cho một danh sách đầy đủ các bất đẳng thức. Các góc của đa diện lồi này đúng là các vectơ $\chi^T$, theo @prop:pldy-linear-over-hull. Nếu các chi phí là số nguyên, thì các số @eq:spst-kruskal-dual cũng là số nguyên. Vậy hệ @eq:spst-tree-system là nguyên đối ngẫu hoàn toàn (@def:pldy-tdi). Đây là con đường thứ hai đến định lý, nhờ @thm:pldy-edmonds-giles.
+Chứng minh này cho hai kết quả cùng một lúc. Thứ nhất, nó chứng minh lại rằng thuật toán Kruskal đúng, lần này kèm một chứng chỉ. Chứng minh của @thm:kruskal-correct dành cho các đồ thị không có cạnh song song, và khi có chúng thì chứng minh vẫn như vậy. Thứ hai, chứng minh của ta cho một danh sách đầy đủ các bất đẳng thức. Các góc của đa diện lồi này đúng là các vectơ $\chi^T$, theo @prop:pldy-linear-over-hull. Nếu các chi phí là số nguyên, thì các số @eq:spst-kruskal-dual cũng là số nguyên. Vậy hệ @eq:spst-tree-system là nguyên đối ngẫu hoàn toàn (@def:pldy-tdi). Đây là con đường thứ hai đến định lý, nhờ @thm:pldy-edmonds-giles.
 
 ::: example ex:spst-tree-dual (Bản đồ)
 Cho thuật toán lấy các con đường theo thứ tự BE, BH, DG, DE, AB, BC, CF. Nó tạo ra các tập trong bảng.

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Một thế chấp nhận được tăng dọc theo mỗi cung nhiều nhất bằng chi phí của cung (@def:spst-potential). Nó tồn tại khi và chỉ khi không có chu trình âm.
-- Khoảng cách từ $s$ đến $t$ là hiệu $\pi(t) - \pi(s)$ lớn nhất (@thm:spst-duality). Một đường đi ngắn nhất đúng khi mọi cung của nó đều chặt với một thế tối ưu.
+- Khoảng cách từ $s$ đến $t$ là hiệu $\pi(t) - \pi(s)$ lớn nhất (@thm:spst-duality). Một đường đi là ngắn nhất khi và chỉ khi mọi cung của nó đều chặt với một thế tối ưu.
 - Một ước đoán $h$ về khoảng cách còn lại được phép dùng nếu $-h$ là một thế chấp nhận được. Một ước đoán lớn hơn không hoàn tất nhiều đỉnh hơn, trừ những trường hợp bằng nhau (@thm:spst-astar).
 - Với các chi phí nguyên không âm, khoảng cách là số lớn nhất các lát cắt xếp vừa vào các chi phí (@thm:spst-cut-packing).
 - Công thức Karp tìm trung bình nhỏ nhất của một chu trình từ các chi phí của những hành trình có đúng $k$ cung, trong $O(nm)$ bước (@thm:spst-karp).

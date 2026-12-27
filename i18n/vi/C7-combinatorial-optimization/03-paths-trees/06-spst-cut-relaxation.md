@@ -57,7 +57,7 @@ Cho $c \ge 0$ và cho $T$ là một cây khung rẻ nhất. Khi đó $\chi^T \in
 
 Cho $P$ là đa diện cây khung và $D$ là tập các vectơ $p + q$. Mỗi $\chi^T$ thuộc $R$, và tăng các tọa độ thì không hại gì, nên $D \subseteq R$. Theo @thm:lpsx-minkowski-weyl, $D$ là tập nghiệm của hữu hạn bất đẳng thức $ax \ge \beta$. Nếu $x \in D$, ta có thể tăng mỗi tọa độ bao nhiêu tùy ý mà vẫn ở trong $D$, nên $a \ge 0$. Theo phần đầu, giá trị nhỏ nhất của $ax$ trên $R$ đạt được tại một cây khung. Vectơ của cây này thuộc $D$, nên giá trị nhỏ nhất ít nhất bằng $\beta$. Do đó $R \subseteq D$.
 
-Nếu $x = p + q$ với $q \ne 0$, thì $x$ là điểm giữa của $p$ và $p + 2q$, nên nó không phải là góc. Vì thế một góc của $D$ nằm trong $P$, và nó là một góc của $P$, tức là một vectơ $\chi^T$. Ngược lại, mọi $x \in D$ thỏa $x(E) \ge n - 1$, với đẳng thức đúng tại các điểm của $P$. Vậy $P$ là một mặt của $D$, và các góc của $P$ là góc của $D$.
+Nếu $x = p + q$ với $q \ne 0$, thì $x$ là điểm giữa của $p$ và $p + 2q$, nên nó không phải là góc. Vì thế một góc của $D$ nằm trong $P$, và nó là một góc của $P$, tức là một vectơ $\chi^T$. Ngược lại, mọi $x \in D$ thỏa $x(E) \ge n - 1$, và đẳng thức xảy ra tại đúng các điểm của $P$. Vậy $P$ là một mặt của $D$, và các góc của $P$ là góc của $D$.
 :::
 
 ::: pitfall pit:spst-negative-edge (Chi phí âm)
