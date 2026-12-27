@@ -1,3 +1,5 @@
 # The labels of figs/G17/g17-hypg-product.py in Vietnamese.
 '(a)~a triangle in the disc': '(a)~một tam giác trong đĩa'
 '(b)~its tripod': '(b)~kiềng ba chân của nó'
+alt:
+  g17-hypg-product: 'Bên trái: một tam giác với các góc o, y và z trong một đĩa. Một điểm được đánh dấu trên mỗi cạnh chia cạnh thành hai phần. Hai phần gặp nhau tại một góc có cùng màu và cùng độ dài. Bên phải: một kiềng ba chân với các đầu o, y và z. Các chân của nó có ba màu và ghi các tích Gromov là độ dài của chúng.'

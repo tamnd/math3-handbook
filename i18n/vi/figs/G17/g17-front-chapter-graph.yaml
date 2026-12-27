@@ -14,3 +14,5 @@
 "9 CAT(0)": "9 CAT(0)"
 "10 Surfaces": "10 Mặt"
 "11 Cubes": "11 Lập phương"
+alt:
+  g17-front-chapter-graph: 'Mười một hộp nhỏ, mỗi hộp ứng với một chương của cuốn sách, ghi số và tên ngắn của chương, nằm trong bốn khung có nhãn cho bốn phần. Các hộp của các Chương 1 đến 3, chứa chứng minh của cột mốc, được tô nền. Phần I là cột bên trái, với Chương 1 ở dưới cùng, Chương 2 ở phía trên nó và Chương 3 ở trên cùng, và các mũi tên đi lên từ 1 đến 2 và từ 2 đến 3. Phần III ở trên bên phải, với Chương 7 ở bên trái và Chương 8 ở bên phải. Một mũi tên đi sang phải từ 3 đến 7 và một mũi tên từ 7 đến 8. Phần II ở giữa, với Chương 5 ở bên trái, Chương 6 ở bên phải và Chương 4 ở dưới Chương 5. Một mũi tên đi sang phải từ 2 đến 5, một mũi tên từ 5 đến 6, và một mũi tên đi lên từ 6 đến 8. Phần IV ở dưới, với các Chương 9, 11 và 10 từ trái sang phải, và một mũi tên từ 9 đến 11. Hai mũi tên đi xuống từ Chương 2 bên cạnh Phần I: đến 4 và đến 9. Hai mũi tên rời Chương 4 sang phải rồi đi xuống: đến 11 và đến 10. Một mũi tên đi xuống từ 6 đến 10.'

@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-lsi-clt.py in Vietnamese.
 '(a)~$f$ and the values of $S_{16}$': '(a)~$f$ và các giá trị của $S_{16}$'
 '(b)~the two sides': '(b)~hai vế'
+alt:
+  p8-lsi-clt: 'Hai phần. (a) Đường cong 1 + sin x từ -4.4 đến 4.4 với 17 chấm cách đều nhau một nửa đơn vị. (b) Hai đường gấp khúc theo m từ 1 đến 40. Cận nét đứt nằm trên entropy nét liền, và cả hai tiến gần đến hai đường ngang mảnh ở 1.135 và 0.718.'

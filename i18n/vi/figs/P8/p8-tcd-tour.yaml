@@ -1,3 +1,5 @@
 # The labels of figs/P8/p8-tcd-tour.py in Vietnamese.
 '(a)~a tour, $N = 200$': '(a)~một lộ trình, $N = 200$'
 '(b)~the lengths': '(b)~các độ dài'
+alt:
+  p8-tcd-tour: 'Hai phần. (a) Một đường gấp khúc khép kín qua 200 chấm trong một hình vuông, không tự cắt. (b) Các cột chấm với N = 25, 50, 100 và 200. Các cột có chiều cao nhỏ và gần như bằng nhau, và chúng lên cao dần từ khoảng 4 đến khoảng 11. Chúng nằm giữa hai đường cong căn bậc hai nét đứt.'

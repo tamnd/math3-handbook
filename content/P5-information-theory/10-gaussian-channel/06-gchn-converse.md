@@ -62,7 +62,7 @@ For the telephone line one second has $n = 6200$ uses, and $V = 1.041$.
 
 ## A bound with any product law
 
-The next bound is weaker for large $n$, but it is more flexible. The law $Q$ may be any product of densities, the words need no power constraint, and the noise may change from place to place. We use it in the next section, and Chapter 12 uses it for two receivers.
+The next bound is weaker for large $n$, but it is more flexible. The law $Q$ may be any product of densities, the words need no power constraint, and the noise may change from place to place. We use it in the next section, and Chapter 12 uses it for two senders.
 
 ::: lemma lem:gchn-product-bound (Comparison with a product law) {lean="none: not in Mathlib"}
 Let $M \ge 2$, and let the message $m$ be uniform on $\{1, \ldots, M\}$. Let $Y_i = x_i(m) + Z_i$ for $i = 1, \ldots, n$, where $Z_1, \ldots, Z_n$ are independent of each other and of $m$, and $Z_i$ has the law $\mathcal{N}(0, N_i)$ with $N_i > 0$. Let a decoder have the average error $e$. Let $Q_1, \ldots, Q_n$ be positive piecewise continuous densities such that $\mathbb{E} \, |\log Q_i(Y_i)|$ is finite for each $i$ and each message. Then

@@ -1,3 +1,5 @@
 # The labels of figs/D7/d7-sset-colex.py in Vietnamese.
 '(a)~triples': '(a)~các bộ ba'
 '(b)~pairs': '(b)~các cặp'
+alt:
+  d7-sset-colex: 'Bên trái: 20 bộ ba gồm các số từ 1 đến 6 theo thứ tự colex, vẽ thành các hàng điểm trong hai cột, mỗi cột mười hàng. 15 hàng đầu tiên, từ 123 đến 246, được đánh dấu bằng màu. Bên phải: 15 cặp theo thứ tự colex trong hai cột. 14 hàng đầu tiên được đánh dấu, còn hàng cuối 56 thì không.'

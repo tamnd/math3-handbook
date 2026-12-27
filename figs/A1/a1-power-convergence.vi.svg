@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.98pt" height="178.02pt" viewBox="0 0 291.98 178.02">
 <!-- figure a1-power-convergence from figs/A1/a1-power-convergence.py, function power_convergence; fig:power-convergence -->
-<metadata id="m3-figure">{"name": "a1-power-convergence", "source": "figs/A1/a1-power-convergence.py", "function": "power_convergence", "labels": ["fig:power-convergence"], "sha256": "98c0d211a4d19aaa7f664bea1e6ca56577b4dea2b8bcc489e0c064993f52bb9c", "alt": "Three falling lines on a scale of powers of ten against the step number. The steepest reaches about 10 to the -12 after 30 steps, the middle one 10 to the -9, and the flattest only about 10 to the -1.5."}</metadata>
+<metadata id="m3-figure">{"name": "a1-power-convergence", "source": "figs/A1/a1-power-convergence.py", "function": "power_convergence", "labels": ["fig:power-convergence"], "sha256": "98c0d211a4d19aaa7f664bea1e6ca56577b4dea2b8bcc489e0c064993f52bb9c", "alt": "Ba đường đi xuống trên thang lũy thừa của 10 theo số bước. Đường dốc nhất đạt khoảng 10 mũ -12 sau 30 bước, đường ở giữa đạt 10 mũ -9, và đường thoải nhất chỉ đạt khoảng 10 mũ -1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

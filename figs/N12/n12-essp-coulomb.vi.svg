@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.79pt" height="142.96pt" viewBox="0 0 369.79 142.96">
 <!-- figure n12-essp-coulomb from figs/N12/n12-essp-coulomb.py, function coulomb; fig:essp-coulomb -->
-<metadata id="m3-figure">{"name": "n12-essp-coulomb", "source": "figs/N12/n12-essp-coulomb.py", "function": "coulomb", "labels": ["fig:essp-coulomb"], "sha256": "8db05f0843689fa9e611f821e2881b8c40ee5f7a0137f9ac5a4ada695ddc1e79", "alt": "Two panels. Left: the curve -1/r rising towards 0 for r from 3 to 40, and eight horizontal levels under 0; the level -1/4 ends at r = 4, the level -1/16 at r = 16, the level -1/36 at r = 36, and the others run across the panel and crowd under 0. Right: an energy axis from -0.28 to 0.12, with eight dots at the levels, crowding towards 0 from the left, labelled with the multiplicities 1, 4 and 9, and a thick bar from 0 to the right."}</metadata>
+<metadata id="m3-figure">{"name": "n12-essp-coulomb", "source": "figs/N12/n12-essp-coulomb.py", "function": "coulomb", "labels": ["fig:essp-coulomb"], "sha256": "8db05f0843689fa9e611f821e2881b8c40ee5f7a0137f9ac5a4ada695ddc1e79", "alt": "Hai phần. Bên trái: đường cong -1/r tăng về phía 0 với r từ 3 đến 40, và tám mức nằm ngang dưới 0; mức -1/4 kết thúc tại r = 4, mức -1/16 tại r = 16, mức -1/36 tại r = 36, còn các mức khác chạy hết chiều ngang và dồn lại dưới 0. Bên phải: một trục năng lượng từ -0.28 đến 0.12, với tám chấm tại các mức, dồn về 0 từ bên trái, có ghi các bội 1, 4 và 9, và một thanh đậm từ 0 sang phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

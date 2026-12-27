@@ -1,0 +1,3 @@
+# The words of figs/A1/a1-gram-schmidt-steps.py in Vietnamese.
+alt:
+  a1-gram-schmidt-steps: 'Ba phần trong không gian. Ở phần thứ nhất, a1 được co lại thành vectơ đơn vị q1. Ở phần thứ hai, a2 hạ bóng của nó xuống đường thẳng của q1, và phần còn lại v2 vuông góc với q1. Ở phần thứ ba, a3 hạ bóng của nó xuống mặt phẳng của q1 và q2, và phần còn lại v3 vuông góc với mặt phẳng đó.'

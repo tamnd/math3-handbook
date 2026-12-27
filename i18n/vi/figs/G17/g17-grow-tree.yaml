@@ -1,0 +1,3 @@
+# The words of figs/G17/g17-grow-tree.py in Vietnamese.
+alt:
+  g17-grow-tree: 'Bên trái là một cây nhị phân với các đỉnh 0 và 1 ở tầng thứ nhất, và một mũi tên hai đầu giữa hai nửa. Bên phải là ba bản của nhánh bên phải của một cây, ứng với b, c và d. Tại mỗi đỉnh có một tam giác nhỏ treo ở bên trái. Các tam giác ghi a, a, 1, a với b, ghi a, 1, a, a với c, và ghi 1, a, a, 1 với d.'

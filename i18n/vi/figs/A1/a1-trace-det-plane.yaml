@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-trace-det-plane.py in Vietnamese.
 complex: phức
 real: thực
+alt:
+  a1-trace-det-plane: 'Một parabol có bề lõm hướng lên, đi qua gốc tọa độ, trong mặt phẳng của vết và định thức. Phần bên trong parabol được tô màu và ghi phức; phần dưới nó ghi thực. Năm ma trận được đánh dấu bằng các điểm.'

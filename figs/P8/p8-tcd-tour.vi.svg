@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.36pt" height="155.18pt" viewBox="0 0 380.36 155.18">
 <!-- figure p8-tcd-tour from figs/P8/p8-tcd-tour.py, function tour; fig:tcd-tour -->
-<metadata id="m3-figure">{"name": "p8-tcd-tour", "source": "figs/P8/p8-tcd-tour.py", "function": "tour", "labels": ["fig:tcd-tour"], "sha256": "097213ba67ba90bff399b95b38b8f3228c215a7b63fd25377cda05c57908eecf", "alt": "Two panels. (a) A closed polygon through 200 dots in a square, with no crossing. (b) Columns of dots for N = 25, 50, 100 and 200. The columns have about the same small height, and they rise from about 4 to about 11. They are between two dashed root curves."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-tour", "source": "figs/P8/p8-tcd-tour.py", "function": "tour", "labels": ["fig:tcd-tour"], "sha256": "097213ba67ba90bff399b95b38b8f3228c215a7b63fd25377cda05c57908eecf", "alt": "Hai phần. (a) Một đường gấp khúc khép kín qua 200 chấm trong một hình vuông, không tự cắt. (b) Các cột chấm với N = 25, 50, 100 và 200. Các cột có chiều cao nhỏ và gần như bằng nhau, và chúng lên cao dần từ khoảng 4 đến khoảng 11. Chúng nằm giữa hai đường cong căn bậc hai nét đứt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

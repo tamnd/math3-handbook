@@ -1,7 +1,7 @@
 ---
 title: Bài toán martingale
 source: content/P6-stochastic-calculus/06-martingale-problem/04-wsol-martingale-problem.md
-source_hash: "c6e86c56"
+source_hash: "1031d7a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ \langle B^k, B^l \rangle_t = \int_0^t \bigl( \sigma^{-1} a \, (\sigma^{-1})^{
 vì $\sigma^{-1} \sigma \sigma^{\mathsf T} (\sigma^{\mathsf T})^{-1} = I$. Theo @thm:bdg-levy, $B$ là một chuyển động Brown đối với bộ lọc. Theo @eq:itoi-associativity, $\int \sigma(X) \, dB = \int \sigma \sigma^{-1}(X) \, dM = M$, nên $X_t = x + \int_0^t b(X_s) \, ds + \int_0^t \sigma(X_s) \, dB_s$. Do đó $(X, B)$ trên $(C^d, \mathcal{C}, \mathbb{P})$ là một nghiệm yếu xuất phát từ $x$, và phân phối của $X$ là $\mathbb{P}$.
 :::
 
-Phần 3 vẫn đúng khi bỏ giả thiết $\sigma$ khả nghịch và với mọi $m$, nhưng khi đó phải dựng $B$ trên một không gian lớn hơn, có một chuyển động Brown độc lập với $X$ để lấp các hướng mà $\sigma$ suy biến [@karatzasshreve1991, Section 5.4], [@ikedawatanabe1989, Chapter IV]. Ta chỉ dùng dạng tổng quát này như một kết quả được phát biểu mà không chứng minh. Với dạng này, tính duy nhất theo phân phối với các nghiệm xuất phát từ $x$ có nghĩa là bài toán martingale có nhiều nhất một nghiệm xuất phát từ $x$.
+Phần 3 vẫn đúng khi bỏ giả thiết $\sigma$ khả nghịch và với mọi $m$, nhưng khi đó phải dựng $B$ trên một không gian lớn hơn. Không gian đó mang một chuyển động Brown độc lập với $X$ để lấp các hướng mà $\sigma$ suy biến [@karatzasshreve1991, Section 5.4], [@ikedawatanabe1989, Chapter IV]. Ta chỉ dùng dạng tổng quát này như một kết quả được phát biểu mà không chứng minh. Với dạng này, tính duy nhất theo phân phối với các nghiệm xuất phát từ $x$ có nghĩa là bài toán martingale có nhiều nhất một nghiệm xuất phát từ $x$.
 
 ::: example ex:wsol-drift-mp (Chuyển động Brown có độ trôi)
 Cho $d = m = 1$, $b = \mu$ và $\sigma = 1$, nên $\mathcal{L} f = \mu f' + \frac12 f''$. Giả sử $\mathbb{P}$ giải bài toán martingale xuất phát từ $x$. Trong phần 2, các hàm thử $y$ và $y^2$, được cắt ở ngoài $[-n, n]$, cho thấy $M_t = X_t - x - \mu t$ là một martingale địa phương liên tục với $\langle M \rangle_t = t$. Theo @thm:bdg-levy, $M$ là một chuyển động Brown, nên $\mathbb{P}$ là phân phối của $x + \mu t + W_t$ với $W$ là một chuyển động Brown. Theo phần 1, phân phối này giải bài toán, nên bài toán là đặt chỉnh. Ở đây $f(y) = y$ cho độ trôi và $f(y) = y^2$ cho móc.

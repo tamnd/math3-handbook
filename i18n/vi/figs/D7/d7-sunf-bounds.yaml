@@ -1,0 +1,3 @@
+# The words of figs/D7/d7-sunf-bounds.py in Vietnamese.
+alt:
+  d7-sunf-bounds: 'Hai phần. Bên trái, với r = 3 và w từ 1 đến 3000: một đường cong tăng và cắt một đường bậc thang một lần, giữa 1430 và 1431. Bên phải, với r = 10 và w từ 940 đến 1080: một đường cong tăng cắt một bậc tại 963, bậc thang nhảy lên trên đường cong tại 1024, và đường cong lại cắt nó tại 1059.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.69pt" height="155.1pt" viewBox="0 0 371.69 155.1">
 <!-- figure p8-sgv-opening from figs/P8/p8-sgv-opening.py, function opening; fig:sgv-opening -->
-<metadata id="m3-figure">{"name": "p8-sgv-opening", "source": "figs/P8/p8-sgv-opening.py", "function": "opening", "labels": ["fig:sgv-opening"], "sha256": "6daefd13a84bbb0ffb9f45849077c852f5fc167bf07c69880a8ce4900445ef89", "alt": "Two panels. (a) A narrow bell around 500 heads, with a mark at 600 far to the right of the bell. (b) Three falling graphs on a logarithmic scale: dots for the exact tail, a solid curve for Hoeffding's bound close above them, and a dashed curve for Chebyshev's bound that stays near the top."}</metadata>
+<metadata id="m3-figure">{"name": "p8-sgv-opening", "source": "figs/P8/p8-sgv-opening.py", "function": "opening", "labels": ["fig:sgv-opening"], "sha256": "6daefd13a84bbb0ffb9f45849077c852f5fc167bf07c69880a8ce4900445ef89", "alt": "Hai phần. (a) Một đường cong hình chuông hẹp quanh 500 mặt ngửa, với một dấu tại 600 nằm rất xa bên phải hình chuông. (b) Ba đồ thị giảm trên thang lôgarit: các chấm là đuôi chính xác, một đường cong nét liền là cận Hoeffding nằm sát phía trên chúng, và một đường cong nét đứt là cận Chebyshev luôn ở gần mép trên."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

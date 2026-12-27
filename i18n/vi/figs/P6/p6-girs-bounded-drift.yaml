@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-girs-bounded-drift.py in Vietnamese.
+alt:
+  p6-girs-bounded-drift: "Hai khung. Khung thứ nhất vẽ năm đường đi ngẫu nhiên bắt đầu ở độ cao 2 tại thời điểm 0. Hai đường trong số đó lúc đầu vượt lên trên 3. Tất cả đều đi xuống 0 vào khoảng thời điểm 4 rồi đi lang thang quanh một đường nét chấm ở 0, giữa khoảng -1.2 và 2, cho đến thời điểm 8. Khung thứ hai vẽ một biểu đồ tần suất gồm các cột trên đoạn từ -3 đến 3, cao nhất gần 0 với độ cao khoảng 0.75 và giảm dần về cả hai phía, cùng một đường cong nét đứt hình mái lều có đỉnh nhọn ở độ cao 1 tại 0, đi theo các đỉnh cột."

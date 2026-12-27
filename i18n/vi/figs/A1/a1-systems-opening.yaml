@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-systems-opening.py in Vietnamese.
 (a) row picture: (a) hình ảnh theo hàng
 (b) column picture: (b) hình ảnh theo cột
+alt:
+  a1-systems-opening: '(a) Ba mặt phẳng trong một hình hộp, có nhãn x + y + z = 6, 2x + y - z = 1 và x - y + 2z = 5, cắt nhau từng đôi một theo ba đường thẳng gặp nhau tại chấm (1, 2, 3). (b) Các mũi tên a1, 2 a2 và 3 a3 đặt nối tiếp nhau từ gốc của ba trục đến ngọn của mũi tên b = (6, 1, 5).'

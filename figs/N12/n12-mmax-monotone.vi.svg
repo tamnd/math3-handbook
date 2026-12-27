@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.73pt" height="140.71pt" viewBox="0 0 377.73 140.71">
 <!-- figure n12-mmax-monotone from figs/N12/n12-mmax-monotone.py, function monotone; fig:mmax-monotone -->
-<metadata id="m3-figure">{"name": "n12-mmax-monotone", "source": "figs/N12/n12-mmax-monotone.py", "function": "monotone", "labels": ["fig:mmax-monotone"], "sha256": "796d9ec7175820a0544542ca60e463de43653930d3de1db9a538af701ea49ce7", "alt": "Two panels. Left: four rectangles of height 1 with a common corner at the origin and widths 1, 1.5, 2 and 3, each inside the next. Right: three decreasing curves against a from 1 to 3: mu_1/pi^2 from 2 to 1.11, mu_2/pi^2 from 5 to 1.44, and mu_3/pi^2 from 5 to 2, which starts at the same point as mu_2 and has a corner at a = 1.63."}</metadata>
+<metadata id="m3-figure">{"name": "n12-mmax-monotone", "source": "figs/N12/n12-mmax-monotone.py", "function": "monotone", "labels": ["fig:mmax-monotone"], "sha256": "796d9ec7175820a0544542ca60e463de43653930d3de1db9a538af701ea49ce7", "alt": "Hai phần. Bên trái: bốn hình chữ nhật có chiều cao 1, chung một góc ở gốc tọa độ, với chiều rộng 1, 1.5, 2 và 3, hình trước nằm trong hình sau. Bên phải: ba đường cong giảm theo a từ 1 đến 3: mu_1/pi^2 từ 2 xuống 1.11, mu_2/pi^2 từ 5 xuống 1.44, và mu_3/pi^2 từ 5 xuống 2, bắt đầu từ cùng một điểm với mu_2 và có một điểm gãy tại a = 1.63."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

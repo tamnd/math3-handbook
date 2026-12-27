@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-spbd-multiplication.py in Vietnamese.
 '(a)~$g(\theta)$ and the level $\lambda = 1$': '(a)~$g(\theta)$ và mức $\lambda = 1$'
 '(b)~the even and the odd density': '(b)~mật độ chẵn và mật độ lẻ'
+alt:
+  n12-spbd-multiplication: 'Hai phần. Bên trái: đường cong hình thung lũng 2 - 2 cos theta trên [-pi, pi], với một đường ngang nét đứt ở độ cao 1 cắt đường cong tại -pi/3 và pi/3. Bên phải: hai mật độ trên [0, 4]: mật độ arcsin hình chữ U, nét liền, và một nửa elip nét đứt bằng 0 ở cả hai đầu và có đỉnh 2/pi tại lambda = 2.'
