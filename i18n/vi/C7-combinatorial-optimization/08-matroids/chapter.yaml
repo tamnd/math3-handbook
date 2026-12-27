@@ -1,0 +1,9 @@
+title: "Tối ưu hóa trên matroid và giao của hai matroid"
+budget: 39
+concepts: [matroid-rank-function, matroid-circuit, dual-matroid, matroid-minor, partition-matroid, matroid-polytope, matroid-intersection, matroid-union, arboricity, weight-splitting]
+figures: [c7-mati-opening, c7-mati-rank, c7-mati-dual, c7-mati-polytope, c7-mati-certificate, c7-mati-exchange, c7-mati-shortcut, c7-mati-packing, c7-mati-chain]
+sources: [blikstad2021, chakrabarty2019, cunningham1986, edmonds1970, edmonds1971, edmonds1979, frank1981, iwatakobayashi2021, jensenkorte1982, kortevygen2018, lawler1975, lehman1964, lovasz1980, mathlib2026, nashwilliams1961, nashwilliams1964, oxley2011, rado1942, schrijver2003, tutte1961a, whitney1935]
+source: content/C7-combinatorial-optimization/08-matroids/chapter.yaml
+source_hash: "0709390d"
+translator: agent
+reviewed_by: ""
