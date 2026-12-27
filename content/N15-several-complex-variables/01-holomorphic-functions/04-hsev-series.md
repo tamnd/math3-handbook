@@ -78,16 +78,10 @@ $$ \lambda(E) \lvert f(a) \rvert \le \int_E \lvert f \rvert \cdot 1 \, d\lambda 
 Square and divide by $\lambda(E)$. *Part 3* is part 2 for the polydisc with center $z$, which has the volume $(\pi\delta^2)^n$.
 :::
 
-In the proposition $f$ need not extend to the closure of $E$. This is important in Chapter 3, where @eq:hsev-l2-bound makes the square integrable holomorphic functions a Hilbert space.
-
-::: example ex:hsev-mean (The estimate for zw)
-Let $f(z, w) = 1 + zw$ on $\Delta^2$. Then $f(0) = 1$ and $\lambda(\Delta^2) = \pi^2$. The functions $1$ and $zw$ are orthogonal, since $zw$ has the mean 0. By @eq:hsev-volume
-$$ \int_{\Delta^2} \lvert zw \rvert^2 \, d\lambda = \Bigl( 2\pi \int_0^1 \rho^3 \, d\rho \Bigr)^2 = \frac{\pi^2}{4} . $$
-So the right side of @eq:hsev-l2-mean is $\pi^2 + \frac{\pi^2}{4}$, and the left side is $\pi^2$. The other coefficients of the series add to the integral, and they do not change the value at the center.
-:::
+Here $f$ need not extend to the closure of $E$. For $f = 1 + zw$ on $\Delta^2$ the two sides of @eq:hsev-l2-mean are $\pi^2$ and $\pi^2 + \frac{\pi^2}{4}$: the other terms of the series add to the integral, but not to the value at the center.
 
 ::: check chk:hsev-series
 1. What is the coefficient of $z^2 w$ in the series of $\frac{1}{3 - z - w}$? Compare it with Cauchy's estimate on the polydisc $P(0, (1, 1))$, where $\lvert f \rvert \le 1$.
 2. Let $\Omega = B_2$ and $a = 0$. For which radii $(r_1, r_2)$ does @thm:hsev-taylor promise that the series converges in $P(0, r)$?
-3. In the proof of part 1 of @prop:hsev-mean, which property of $E$ is used? Name another open set with this property.
+3. Which two properties of $E$ does the proof of part 1 of @prop:hsev-mean use for $a = 0$? Name another open set with them.
 :::

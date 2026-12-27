@@ -50,12 +50,12 @@ It contains $a$, since $\Phi(a, b) = (a, 0)$. Let $z \in W_0$. Then $(z, 0) = \P
 :::
 
 ::: definition def:hsev-biholomorphic (Biholomorphic maps) {lean="none: not in Mathlib"}
-Let $\Omega \subseteq \mathbb{C}^n$ and $D \subseteq \mathbb{C}^m$ be domains. A map $F \colon \Omega \to D$ is *biholomorphic* if it is holomorphic and bijective and $F^{-1}$ is holomorphic. If such a map exists, $\Omega$ and $D$ are **biholomorphic domains**. A biholomorphic map $\Omega \to \Omega$ is an *automorphism* of $\Omega$. The automorphisms form the group $\operatorname{Aut}(\Omega)$.
+Let $\Omega \subseteq \mathbb{C}^n$ and $D \subseteq \mathbb{C}^m$ be open and not empty. A map $F \colon \Omega \to D$ is *biholomorphic* if it is holomorphic and bijective and $F^{-1}$ is holomorphic. If such a map exists and $\Omega$ is a domain, then $D$ is a domain too, and the two are **biholomorphic domains**. A biholomorphic map $\Omega \to \Omega$ is an *automorphism* of $\Omega$. The automorphisms form the group $\operatorname{Aut}(\Omega)$.
 :::
 
 By @eq:hsev-chain, $(F^{-1})'(F(z)) \, F'(z) = I$ and $F'(z) (F^{-1})'(F(z)) = I$. So $F'(z)$ is invertible and $m = n$. For example, the affine map $z \mapsto (a_1 + r_1 z_1, \ldots, a_n + r_n z_n)$ sends $\Delta^n$ to $P(a, r)$. So all polydiscs in $\mathbb{C}^n$ are biholomorphic to each other. All balls are biholomorphic to $B_n$ too.
 
-For $n = 1$ an injective holomorphic function has a derivative without zeros, by @prop:argp-univalent-derivative, and so its inverse is holomorphic. The same is true for injective holomorphic maps between open sets of $\mathbb{C}^n$. The proof needs the structure of zero sets, and it comes in Section 8.3. In this chapter we always check the inverse.
+For $n = 1$ an injective holomorphic function has a derivative without zeros, by @prop:argp-univalent-derivative, and so its inverse is holomorphic. The same is true for injective holomorphic maps between open sets of $\mathbb{C}^n$, and Section 8.3 proves it. Until then we check the inverse.
 
 ## Complex submanifolds
 
@@ -67,7 +67,7 @@ $$ F(U \cap M) = \{ \zeta \in V : \zeta_{k+1} = \cdots = \zeta_n = 0 \} . $$ {#e
 If we forget the complex structure, $F$ is a slice chart in the sense of G4, @def:sie-slice-chart. So $M$ is an embedded real submanifold of dimension $2k$.
 
 ::: proposition prop:hsev-equations (Submanifolds by equations) {lean="none: not in Mathlib"}
-A set $M \subseteq \Omega$ is a complex submanifold of dimension $k$ exactly if each $p \in M$ has an open neighborhood $U \subseteq \Omega$ and functions $h_1, \ldots, h_{n-k} \in \mathcal{O}(U)$ such that $M \cap U$ is the set of their common zeros in $U$, and the matrix $\bigl( \partial_j h_i(p) \bigr)$ has rank $n - k$.
+Let $\Omega \subseteq \mathbb{C}^n$ be open, $M \subseteq \Omega$ and $0 \le k \le n$. Then $M$ is a complex submanifold of dimension $k$ exactly if each $p \in M$ has an open neighborhood $U \subseteq \Omega$ and functions $h_1, \ldots, h_{n-k} \in \mathcal{O}(U)$ with two properties. The set of their common zeros in $U$ is $M \cap U$, and the matrix $\bigl( \partial_j h_i(p) \bigr)$ has rank $n - k$.
 :::
 
 ::: proof

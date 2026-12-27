@@ -7,7 +7,7 @@ $$ \tau \mapsto f(a + \tau v) $$ {#eq:hsev-slice}
 is a holomorphic function of one variable on the open set of all $\tau$ with $a + \tau v \in \Omega$. This follows from @eq:hsev-derivative, and its derivative is $\sum_j v_j \partial_j f$. We call it a *slice* of $f$. @fig:hsev-lines shows the slices of a ball.
 
 ::: figure fig:hsev-lines {fig=n15-hsev-lines width=0.62}
-The ball $B(a, \varepsilon)$ in $\Omega$ is cut by complex lines through $a$. Each line is drawn as a real line, but it is a plane over the real numbers, and it meets the ball in a disc with center $a$. These discs fill the ball, and any two of them meet only in $a$.
+The ball $B(a, \varepsilon)$ in $\Omega$ is cut by complex lines through $a$. Each line meets the ball in a disc with center $a$. These discs fill the ball, and any two of them meet only in $a$.
 :::
 
 ## Identity, maximum, open maps
@@ -57,11 +57,11 @@ $$ K_m = \{ z \in \Omega : \lvert z \rvert \le m , \ \lvert z - w \rvert \ge \tf
 where $\lVert f \rVert_m = 0$ if $K_m$ is empty. The sets $K_m$ are compact, their union is $\Omega$, and $K_m$ lies in the interior of $K_{m+1}$. So each compact subset of $\Omega$ lies in some $K_m$, and $f_k \to f$ locally uniformly means that $\lVert f_k - f \rVert_m \to 0$ for each $m$.
 
 ::: proposition prop:hsev-frechet (The space of holomorphic functions) {lean="none: not in Mathlib for several complex variables"}
-Let $\Omega \subseteq \mathbb{C}^n$ be open. With the seminorms $\lVert \cdot \rVert_m$ of @eq:hsev-exhaustion, $\mathcal{O}(\Omega)$ is a Fréchet space, @def:lcvx-frechet. Each $\partial^\nu$ is a continuous linear map from $\mathcal{O}(\Omega)$ to itself.
+Let $\Omega \subseteq \mathbb{C}^n$ be open. With the seminorms $\lVert \cdot \rVert_m$ of @eq:hsev-exhaustion, $\mathcal{O}(\Omega)$ is a Fréchet space, @def:lcvx-frechet.
 :::
 
 ::: proof
-If all $\lVert f \rVert_m$ are 0, then $f = 0$. Let $(f_k)$ be a Cauchy sequence for each seminorm. Then it converges uniformly on each $K_m$ to a function $f$, and $f \in \mathcal{O}(\Omega)$ by @thm:hsev-weierstrass. So the space is complete. By @eq:hsev-compact-estimate for each $m$ there are $C$ and $l$ with $\lVert \partial^\nu f \rVert_m \le C \lVert f \rVert_l$ for all $f$, and this is continuity.
+If all $\lVert f \rVert_m$ are 0, then $f = 0$. Let $(f_k)$ be a Cauchy sequence for each seminorm. Then it converges uniformly on each $K_m$ to a function $f$, and $f \in \mathcal{O}(\Omega)$ by @thm:hsev-weierstrass. So the space is complete.
 :::
 
 A family $\mathcal{F} \subseteq \mathcal{O}(\Omega)$ is *locally bounded* if for each compact $K \subset \Omega$ there is a number $M_K$ with $\lvert f \rvert \le M_K$ on $K$ for all $f \in \mathcal{F}$. In the space above this says that each seminorm is bounded on $\mathcal{F}$.
@@ -80,22 +80,14 @@ So the real parts and the imaginary parts of the functions in $\mathcal{F}$ are 
 Given a sequence, choose a subsequence that converges uniformly on $K_1$, from it one that converges uniformly on $K_2$, and so on. The sequence with the $m$-th member of the $m$-th subsequence converges uniformly on each $K_m$. The limit is holomorphic by @thm:hsev-weierstrass.
 :::
 
-Hurwitz's theorem on limits of functions without zeros holds in $\mathbb{C}^n$ too. You prove it in @exr:hsev-hurwitz.
+Hurwitz's theorem on limits of functions without zeros holds in $\mathbb{C}^n$ too, see @exr:hsev-hurwitz.
 
-## Zeros are never isolated
+## Zeros
 
-Here is the first difference. For $n = 1$ the zeros of a function $f \ne 0$ on a domain have no limit point in the domain. For $n \ge 2$ no zero is isolated.
-
-::: proposition prop:hsev-zeros (No isolated zeros) {lean="none: not in Mathlib"}
-Let $n \ge 2$, let $\Omega \subseteq \mathbb{C}^n$ be open, $f \in \mathcal{O}(\Omega)$ and $f(a) = 0$. Then each neighborhood of $a$ contains a zero $b \ne a$ of $f$.
-:::
-
-::: proof
-We may take $a = 0$ and set all variables except the first two to 0. So let $n = 2$, and let $f(z, w)$ be holomorphic near $\overline{P}(0, (\varepsilon, \varepsilon))$. If $f(z, 0) = 0$ for all $\lvert z \rvert < \varepsilon$, we are done. If not, put $h_k(z) = f(z, \varepsilon / k)$ on the disc $\lvert z \rvert < \varepsilon$. The functions $h_k$ converge uniformly to $f(z, 0)$, which is not identically 0 and has a zero at $z = 0$. By part 2 of @thm:argp-hurwitz some $h_k$ has a zero $z$. So $f(z, \varepsilon / k) = 0$ at a point with $w \ne 0$.
-:::
+Here is the first difference. For $n = 1$ the zeros of a function $f \ne 0$ on a domain have no limit point in the domain. For $n \ge 2$ no zero is isolated, as you show in @exr:hsev-hurwitz.
 
 ::: example ex:hsev-zero (The zeros of zw)
-The zero set of $f(z, w) = zw$ is the union of the two complex lines $z = 0$ and $w = 0$. @fig:hsev-zero shows its real points. Each of the lines is a plane over the real numbers, and in the 4 real dimensions of $\mathbb{C}^2$ they meet only at the origin.
+The zero set of $f(z, w) = zw$ is the union of the two complex lines $z = 0$ and $w = 0$. @fig:hsev-zero shows its real points.
 
 So $f$ vanishes on a set with many limit points and is not 0. The identity theorem of N5, @thm:cif-identity, asks for one limit point. In $\mathbb{C}^n$ this is not enough: $f(z, w) = z$ is 0 on a whole complex line. @thm:hsev-identity needs an open set, or all derivatives at one point.
 :::

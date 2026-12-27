@@ -12,9 +12,9 @@ The level lines of $\frac{xy}{x^2 + y^2}$ are half lines that end at the origin.
 
 Now take a function $f(z, w)$ of two complex variables. Suppose that it is holomorphic in $z$ for each fixed $w$, and holomorphic in $w$ for each fixed $z$. Can it do the same? This chapter proves that it cannot, if $f$ is bounded near each point. The general case waits for Section 4.3.
 
-The tool is Cauchy's formula. For a function of one variable it gives the values in a disc from the values on the circle. For two variables we use it twice. Then the values on a product of two circles give the values on the product of two discs. This product of circles is a small part of the boundary: it has the dimension 2, and the whole boundary has the dimension 3. From the formula we get power series, estimates and limits, almost as for one variable.
+The tool is Cauchy's formula. For two variables we use it twice. Then the values on a product of two circles give the values on the product of two discs. This product of circles is a small part of the boundary: it has the dimension 2, and the whole boundary has the dimension 3. From the formula we get power series, estimates and limits, almost as for one variable.
 
-Not everything stays the same. The zeros of $zw$ fill two complex lines. The equation $\bar\partial u = f$ becomes a system with more equations than unknown functions. And the ball and the product of two discs, which look like two versions of the disc, are different domains: no holomorphic change of variables turns one into the other. The last section proves this.
+Not everything stays the same. The zeros of $zw$ fill two complex lines. The equation $\bar\partial u = f$ has more equations than unknown functions. And the last section proves that the ball and the product of two discs are different: no holomorphic change of variables turns one into the other.
 
 ## Goals
 
@@ -23,8 +23,8 @@ After this chapter you can:
 - say what a holomorphic function of $n$ variables is in four ways, and pass from each one to the others;
 - write a holomorphic function on a polydisc as an integral over a torus, and compute this integral on a grid;
 - find the power series of a function and the polydiscs in which it converges;
-- decide which theorems of one variable hold in $\mathbb{C}^n$, and give an example where one fails;
-- use the inverse function theorem and the implicit function theorem for holomorphic maps;
+- decide which theorems of one variable hold in $\mathbb{C}^n$;
+- use the inverse and the implicit function theorem for holomorphic maps;
 - split a differential form into its types, and test the condition for $\bar\partial u = f$;
 - write down automorphisms of the ball, and prove that the ball and the polydisc are not biholomorphic.
 
