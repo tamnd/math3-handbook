@@ -20,7 +20,7 @@ for p in ((0.3, 1.1), (-1.0, -0.7), (2.0, 0.0)):
     assert np.allclose((act(math.exp(e), 0, p) - act(math.exp(-e), 0, p)) / (2 * e), (0, -p[1]))
     assert np.allclose(act(2, 3, act(0.5, -1, p)), act(1.0, 2 * -1 + 3, p))      # the product (2, 3)(1/2, -1)
 
-BOXES = ((-2.1, 1.0, 1.0, 2.0), (-0.45, 1.0, 0.5, 1.0), (1.2, 0.5, 0.5, 2.0))      # a, width, b from, b to
+BOXES = ((-2.1, 1.0, 1.0, 2.0), (-0.45, 1.0, 0.5, 1.0), (1.5, 0.5, 0.5, 2.0))      # a, width, b from, b to
 for a, w, lo, hi in BOXES:
     assert math.isclose(w * math.log(hi / lo), math.log(2))
 assert np.allclose(act(2, 0, (-2.1, 2.0)), (-2.1, 1.0)) and np.allclose(act(2, 0, (-2.1, 1.0)), (-2.1, 0.5))

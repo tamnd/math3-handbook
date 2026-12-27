@@ -24,6 +24,11 @@ def level(r, lat, th):
     return r * np.array([math.cos(lat) * np.cos(th), math.cos(lat) * np.sin(th), math.sin(lat) + 0 * th])
 
 
+def hidden(q, s):
+    """True if the bowl of the radius s covers the point q of the picture."""
+    return s > 0 and math.hypot(q[0], q[1] if q[1] > 0 else q[1] / math.cos(EL)) < s
+
+
 rng = np.random.default_rng(2)
 for r, _ in RADII:
     e = rng.normal(size=3)
@@ -47,12 +52,20 @@ def draw(c):
         dome = np.stack([r * np.cos(up), r * np.sin(up)], axis=-1)
         c.region(np.concatenate([dome, cut(r, up + math.pi)]), color=col, k=0.68)
         c.region(cut(r, full), color=col, k=0.88)
-        for lat in (-50, -25, 0, 25, 50):
+        inner = max([s for s, _ in RADII if s < r], default=0)
+        for lat in (-50, -25, 0, 25):
             la = math.radians(lat)
-            arc = flat(level(r, la, np.linspace(math.pi / 2, 1.5 * math.pi, 60)))
-            c.path(arc, color=col, width=style.VECTOR)
-            c.path(flat(level(r, la, np.linspace(1.15 * math.pi, 1.24 * math.pi, 6))), color=col, width=style.VECTOR,
-                   arrow="->")
+            run = []
+            for q in list(flat(level(r, la, np.linspace(math.pi / 2, 1.5 * math.pi, 361)))) + [None]:
+                if q is not None and not hidden(q, inner):
+                    run.append(q)
+                    continue
+                if len(run) > 1:
+                    c.path(run[::4] + run[-1:], color=col, width=style.VECTOR)
+                run = []
+            tip = flat(level(r, la, np.linspace(1.29 * math.pi, 1.36 * math.pi, 6)))
+            assert not any(hidden(q, inner) for q in tip)
+            c.path(tip, color=col, width=style.VECTOR, arrow="->")
         c.path(dome, color=col, width=1.1)
         c.path(cut(r, full), color=col, width=1.1, closed=True)
     c.path([(0, 0), (0, 1.28)], color="ink", width=1.1, arrow="->")

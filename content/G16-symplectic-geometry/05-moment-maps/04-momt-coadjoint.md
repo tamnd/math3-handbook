@@ -54,7 +54,7 @@ For $\eta = ru$ the area form of the sphere has the value $u \cdot \bigl( (a \ti
 @fig:momt-so3-orbits shows three of these spheres. On each of them the flow of a linear function $\eta \mapsto a \cdot \eta$ is the rotation around $a$.
 
 ::: figure fig:momt-so3-orbits {fig=g16-momt-so3-orbits width=0.55}
-Coadjoint orbits of $SO(3)$: three spheres around the origin of $\mathfrak{so}(3)^* = \mathbb{R}^3$, cut open. The circles with arrows are orbits of one rotation. It keeps each sphere, and its field is Hamiltonian on each of them.
+Coadjoint orbits of $SO(3)$: three spheres around the origin of $\mathfrak{so}(3)^* = \mathbb{R}^3$, cut open. The arcs with arrows are parts of the orbits of the rotations around $a$. These rotations keep each sphere, and their field is Hamiltonian on each of them.
 :::
 
 ::: example ex:momt-ax-b (A group of dimension 2)

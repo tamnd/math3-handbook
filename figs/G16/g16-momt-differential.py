@@ -68,7 +68,7 @@ def draw(a, b):
     a.path(flat(np.stack([X0, X0 + 1.3 * V], axis=-1)), color="series2", width=1.4, arrow="->")
     a.point(flat(X0), color="ink", r=2.2)
     a.label(flat(X0), "x", pos="above left")
-    a.label(flat(X0 + 1.3 * V), "v", pos="below right", color="series2")
+    a.label(flat(X0 + 1.3 * V), "v", pos="right", color="series2")
     a.view(-1.2, 1.4, -1.15, 1.1)
     k = 0.8 / math.pi
     b.path([(0, -0.95), (0, 1.1)], color="ink", width=style.VECTOR, arrow="->")
