@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure n15-hsev-iterates from figs/N15/n15-hsev-iterates.py, function iterates; fig:hsev-iterates -->
-<metadata id="m3-figure">{"name": "n15-hsev-iterates", "source": "figs/N15/n15-hsev-iterates.py", "function": "iterates", "labels": ["fig:hsev-iterates"], "sha256": "e215d40b948bc4add424bf5353f761fb69ebf8aa134749b498a7c957381f75e4", "alt": "A square with x from 0 to 0.6 across and values from 0 to 1 upward. A dashed diagonal line starts at 0. Four curves with the labels m = 1, 2, 4 and 8 start at 0 with the direction of the diagonal and bend upward, the curve for m = 8 most. The curves for m = 2, 4 and 8 leave the picture at the height 1."}</metadata>
+<metadata id="m3-figure">{"name": "n15-hsev-iterates", "source": "figs/N15/n15-hsev-iterates.py", "function": "iterates", "labels": ["fig:hsev-iterates"], "sha256": "161eee32e72a542d8286932c39b71f4532af270206e274d5aae025afb560e34f", "alt": "A chart with x from 0 to 0.6 across and values from 0 to 1 upward. A dashed diagonal line starts at 0. Four curves with the labels m = 1, 2, 4 and 8 start at 0 with the direction of the diagonal and bend upward, the curve for m = 8 most. Each curve ends at the height 1, the curve for m = 8 first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
