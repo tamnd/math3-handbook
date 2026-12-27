@@ -6504,6 +6504,9 @@ Words that need a choice:
 | proper elementary end extension; standard part; level (of a tree) | mở rộng cuối sơ cấp thực sự; phần chuẩn; mức |
 | tournament; oriented graph; directed graph; cyclic triangle | giải đấu; đồ thị định hướng; đồ thị có hướng; tam giác vòng |
 | digit graph; flow (of a topological group); extremely amenable | đồ thị chữ số; dòng; cực kỳ amenable |
+| exchange property; finite character; linear span; transcendence degree | tính chất trao đổi; tính hữu hạn; bao tuyến tính; bậc siêu việt |
+| stabilizer; centralizer; coset; descending chain | nhóm con ổn định; nhóm con tâm hóa; lớp kề; dãy giảm |
+| separably closed; superstable; definable in families | đóng tách được; siêu ổn định; định nghĩa được theo họ |
 
 Terms that the plan homes, by chapter:
 
