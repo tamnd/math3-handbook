@@ -26,9 +26,9 @@ TURNS = [(w - START) % 360 for w in ANGLES] + [360.0]
 assert TURNS == sorted(TURNS) and len(set(TURNS)) == 5
 
 ALT = ("Three panels. On the left a shaded trapezoid whose upper side falls to the right, with four colored arrows "
-       "from the middles of its sides into it. In the middle four rays from a black dot, up, to the left, to the lower left "
-       "and to the right, in the same colors, with the labels nu 1 to nu 4 and four shaded sectors between them. On "
-       "the right a longer trapezoid with the same four arrows.")
+       "from the middles of its sides into it. In the middle four rays from a black dot, up, to the left, to the "
+       "lower left and to the right, in the same colors, with the labels nu 1 to nu 4 and four shaded sectors "
+       "between them. On the right a longer trapezoid with the same four arrows.")
 
 
 @figure("g16-delz-fan", size=(5.2, 2.6), panels=3, alt=ALT)

@@ -56,8 +56,8 @@ assert np.all(YS[XS <= T[0] + ETA] == 1) and np.all(YS[XS >= T[1] - ETA] == 0) a
 
 ALT = ("Two panels. On the left a hexagon with three dashed vertical lines at t l, t l+1 and t l+2. The part left of "
        "the first line is blue with the label V l, the part between the first two lines is darker, and the part "
-       "between the last two is orange with the label U l+1. On the right the graph of a function that is 1 on the left, falls "
-       "between t l and t l+1, and is 0 on the right, with the labels Psi l and Phi l+1.")
+       "between the last two is orange with the label U l+1. On the right the graph of a function that is 1 on the "
+       "left, falls between t l and t l+1, and is 0 on the right, with the labels Psi l and Phi l+1.")
 
 
 @figure("g16-delz-corrections", size=(5.2, 2.3), panels=2, alt=ALT)
