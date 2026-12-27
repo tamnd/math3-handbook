@@ -6006,6 +6006,8 @@ symbols:
         meaning: 'the plane of the lines through a point a, as \Pi_a, or of the lines in a plane h, as \Pi_h'
       - scope: T8/09-subspace-theorem
         meaning: 'the parametric convex body of the x with |L_i(x)| \leq Q^{c_i} for all i, as \Pi_c(Q)'
+      - scope: N24/10-toeplitz-szego
+        meaning: 'the orthogonal projection of H^2 onto the polynomials of degree less than n, as \Pi_n'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -18859,20 +18861,17 @@ symbols:
     meaning: 'the function f(rz) on the circle, for f in H^2 and 0 \le r < 1'
     volume: N24
   - latex: '\tilde a'
-    meaning: 'the reflected symbol, \tilde a(z) = a(z^{-1})'
+    meaning: 'the function \tilde a(z) = a(z^{-1})'
     volume: N24
   - latex: '\lambda_j^{(n)}'
     meaning: 'the eigenvalues of the Toeplitz matrix T_n(a) of a real symbol a, in rising order'
     concept: toeplitz-determinant
     volume: N24
-  - latex: '\Pi_n'
-    meaning: 'the orthogonal projection of H^2 onto the polynomials of degree less than n'
-    volume: N24
   - latex: '\mathcal{W}'
     meaning: 'the functions b on the circle for which the sums of |b_k| and of |k| |b_k|^2 are finite'
     volume: N24
   - latex: 'b_\pm'
-    meaning: 'the parts of b = \log a with the positive and with the negative powers of z'
+    meaning: 'the two halves of b = \log a, the sums over the positive and over the negative powers of z'
     volume: N24
   - latex: 'a_\pm'
     meaning: 'the exponentials e^{b_\pm} of the two halves of b = \log a'
