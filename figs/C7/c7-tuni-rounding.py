@@ -25,7 +25,7 @@ ALT = ("The upper part of the polygon with the corners (0, 5), (9/4, 15/4) and (
 
 @figure("c7-tuni-rounding", size=(3.9, 2.7), alt=ALT)
 def rounding(c):
-    c.view(-0.5, 5.6, 1.7, 6.0)
+    c.view(-0.8, 5.6, 1.7, 6.0)
     c.polygon([(0, 1.9), (4.1, 1.9), (2.25, 3.75), (0, 5)], fill=tint("accent", 0.92), color=None)
     c.polygon([(0, 5), (2.25, 3.75), (3, 3)], fill=tint("accent", 0.55), color=None)
     c.segment((0, 5), (2.25, 3.75), color="ink", width=0.8)
@@ -41,7 +41,7 @@ def rounding(c):
     h = 0.06
     c.polygon([(2.25 - h, 3.75 - h), (2.25 + h, 3.75 - h), (2.25 + h, 3.75 + h), (2.25 - h, 3.75 + h)], fill="accent", color="accent", width=0.4)
     c.label((2.3, 3.82), r"(\frac94, \frac{15}{4})", pos="above right", size="footnotesize")
-    c.label((0.05, 4.95), "(0, 5)", pos="below right", size="footnotesize")
+    c.label((-0.03, 4.93), "(0, 5)", pos="below left", size="footnotesize")
     c.label((2.95, 2.95), "(3, 3)", pos="below left", size="footnotesize")
     c.label((4.65, line(2, 3, 15.75, 4.6) + 0.05), "15.75", pos="right", size="footnotesize")
     c.label((4.65, line(2, 3, 15, 4.6) - 0.08), "15", pos="right", size="footnotesize", color="accent")

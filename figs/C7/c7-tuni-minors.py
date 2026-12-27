@@ -23,7 +23,7 @@ assert all(abs(det(part(r, c))) <= 1 for k in (1, 2) for r in combinations(range
 
 ALT = ("The matrix with the rows 1 1 0 0, 1 0 1 1, 0 1 1 1 and 0 0 1 0, four times. Shaded squares mark a part of it. The rows 1, 2 and the "
        "columns 2, 3 have the determinant 1. The rows 2, 3 and the columns 3, 4 have the determinant 0. The rows 1, 2 and the columns 1, 2 "
-       "have the determinant -1. The rows 1, 2, 3 and the columns 1, 2, 3 have the determinant -2, and this one is crossed out.")
+       "have the determinant -1. The rows 1, 2, 3 and the columns 1, 2, 3 have the determinant -2, and a dashed box surrounds this number.")
 
 
 @figure("c7-tuni-minors", size=(FULL, 1.6), panels=4, alt=ALT)
@@ -40,4 +40,4 @@ def minors(*panels):
             c.polyline([(x + 0.2 * s, 4.1), (x, 4.1), (x, -0.1), (x + 0.2 * s, -0.1)], color="ink", width=0.7)
         c.label((2, -0.8), rf"\det = {d}", pos="center", color="accent" if abs(d) > 1 else "ink")
         if abs(d) > 1:
-            c.segment((0.35, -1.2), (3.65, -0.4), color="accent", width=0.9)
+            c.polygon([(0.5, -1.25), (3.5, -1.25), (3.5, -0.35), (0.5, -0.35)], color="accent", width=0.9, dash="dashed")

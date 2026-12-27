@@ -31,7 +31,7 @@ assert [z for z in Z if 5 * z[0] + 8 * z[1] == max(5 * x + 8 * y for x, y in Z)]
 
 ALT = ("A light polygon with a dashed border and the corners (0, 0), (6, 0), (9/4, 15/4) and (0, 5). Inside it a darker polygon with a "
        "solid border and the corners (0, 0), (6, 0), (3, 3) and (0, 5). Filled dots mark the 25 whole points. A square marks the corner "
-       "(9/4, 15/4) and a ring marks the best whole point (0, 5).")
+       "(9/4, 15/4) and a larger dot marks the best whole point (0, 5).")
 
 
 @figure("c7-tuni-hull", size=(3.9, 3.3), alt=ALT)
@@ -44,7 +44,7 @@ def hull(c):
         c.segment((float(p[0]), float(p[1])), (float(q[0]), float(q[1])), color="ink", width=0.9, dash="dashed")
     for z in Z:
         c.point(z, r=1.7)
-    c.circle((0, 5), 0.17, color="accent", width=1.2)
+    c.point((0, 5), color="accent", r=3.0)
     x, y, h = 2.25, 3.75, 0.08
     c.polygon([(x - h, y - h), (x + h, y - h), (x + h, y + h), (x - h, y + h)], fill="accent", color="accent", width=0.4)
     c.label((2.3, 3.85), r"(\frac{9}{4}, \frac{15}{4})", pos="above right", color="accent", size="footnotesize")

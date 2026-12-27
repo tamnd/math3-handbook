@@ -60,7 +60,8 @@ def cover(a, b):
         c.label(flat((0, 1, 0)), "x_2", pos="below right", size="footnotesize")
         c.label(flat((0, 0, 1)), "x_5", pos="above", size="footnotesize")
     h = 0.04
-    for p, name, side in ((A, r"(1, 1, \frac12)", "below right"), (C, r"(\frac37, 1, 1)", "above right")):
+    for p, name, at in ((A, r"(1, 1, \frac12)", (0.8, -0.72)), (C, r"(\frac37, 1, 1)", (0.95, 1.08))):
         x, y = flat(p)
         a.polygon([(x - h, y - h), (x + h, y - h), (x + h, y + h), (x - h, y + h)], fill="accent", color="accent", width=0.4)
-        a.label((x + 0.02, y), name, pos=side, color="accent", size="footnotesize")
+        a.segment(at, (x + 0.12 * (at[0] - x), y + 0.12 * (at[1] - y)), color="accent", width=0.5)
+        a.label(at, name, pos="right", color="accent", size="footnotesize")
