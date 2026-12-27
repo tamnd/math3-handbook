@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure f13-barm-parikh from figs/F13/f13-barm-parikh.py, function parikh; fig:barm-parikh -->
-<metadata id="m3-figure">{"name": "f13-barm-parikh", "source": "figs/F13/f13-barm-parikh.py", "function": "parikh", "labels": ["fig:barm-parikh"], "sha256": "911696d803ad298beffc08e78b4f7d8ceb7892da28c8cb83aad2429607b0272c", "alt": "A horizontal line with an arrow at its right end. Its left part lies in a pale band, which is marked I by a brace below it. In the band are five points, from the left: zero, c, c plus c, c times c, and c times c times c, and then three dots. The right edge of the band is dashed. To the right of it are three dark points under the words here are the y with theta of c and y. A longer brace above the whole line is marked M."}</metadata>
+<metadata id="m3-figure">{"name": "f13-barm-parikh", "source": "figs/F13/f13-barm-parikh.py", "function": "parikh", "labels": ["fig:barm-parikh"], "sha256": "d66f3be451c91cc56534443e2adb82dff454b57ca4c9aba22624dc649aec7a9d", "alt": "A horizontal line with an arrow at its right end. Its left part lies in a pale band, which is marked I by a brace below it. In the band are five points, from the left: zero, c, c plus c, c times c, and c times c times c, and then three dots. The right edge of the band is dashed. To the right of it are three dark points, and below them stand the words y with theta of c and y. A longer brace above the whole line is marked M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

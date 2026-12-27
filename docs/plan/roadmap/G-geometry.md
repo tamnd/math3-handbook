@@ -19,7 +19,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G11 | Characteristic Classes | graduate | | G8 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 502 |
-| G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
+| G14 | Cohomology of Schemes | graduate | | G13, A10 | 510 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
 | G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,789 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,030 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,409 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,849 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,030 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,469 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -417,7 +417,7 @@ title: Cohomology of Schemes
 slug: cohomology-of-schemes
 level: graduate
 prereqs: [G13, A10]
-pages: 450
+pages: 510
 msc: [14F, 14C]
 status: planned
 ```
@@ -426,7 +426,7 @@ status: planned
 
 **Milestone.** Serre duality on a projective Cohen-Macaulay scheme, with the Riemann-Roch theorems for curves and surfaces as its first uses.
 
-**Chapters.** 1 Derived functor cohomology of sheaves; 2 Čech cohomology; 3 The cohomology of projective space; 4 Serre's finiteness and vanishing theorems; 5 Serre duality; 6 Riemann-Roch for curves; 7 Riemann-Roch for surfaces; 8 Cohomology and base change, semicontinuity; 9 Hilbert polynomials; 10 Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence; 11 Chow groups and intersection theory.
+**Chapters.** 1 Derived functor cohomology of sheaves; 2 Čech cohomology; 3 The cohomology of projective space; 4 Serre's finiteness and vanishing theorems; 5 Serre duality; 6 Riemann-Roch for curves; 7 Riemann-Roch for surfaces; 8 Cohomology and base change, semicontinuity; 9 Hilbert polynomials; 10 Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence; 11 Characteristic p and the degeneration of the spectral sequence; 12 Chow groups and first Chern classes; 13 Chern classes and intersection theory.
 
 **Recent research.** Prismatic cohomology (Bhatt and Scholze, 2022), which joins de Rham, crystalline and étale cohomology in mixed characteristic; its home is T14. Counterexamples to the Hochschild-Kostant-Rosenberg theorem in characteristic p (Antieau, Bhatt and Mathew, 2021). Sheaf cohomology on a site in Mathlib.
 

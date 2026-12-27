@@ -1404,7 +1404,7 @@ volumes:
     slug: cohomology-of-schemes
     shelf: G
     level: graduate
-    budget: 450
+    budget: 510
     prerequisites: [G13, A10]
     msc: ["14F", "14C"]
     status: planned
