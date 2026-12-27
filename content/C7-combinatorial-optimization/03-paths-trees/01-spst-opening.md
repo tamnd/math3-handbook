@@ -22,7 +22,7 @@ The second argument also finds a shortest way to each knot: follow the tight str
 
 ## Pulling two knots apart
 
-Now we want only the way from A to G. Forget the other pins and gravity, and give each knot $v$ a number $\pi(v)$, its depth. What must be true for these numbers? The string between $u$ and $v$ with the length $\ell_{uv}$ allows at most this difference:
+Now we want only the way from A to G. Forget gravity, and give each knot $v$ a number $\pi(v)$, its depth. What must be true for these numbers? The string between $u$ and $v$ with the length $\ell_{uv}$ allows at most this difference:
 $$ \lvert \pi(u) - \pi(v) \rvert \le \ell_{uv} \quad \text{for each road } uv . $$ {#eq:spst-strings}
 
 Whatever numbers with this property we take, each way from A to G has at least the length $\pi(G) - \pi(A)$. To see this for the way A, B, E, D, G, add the four differences:
@@ -46,7 +46,7 @@ The first list has the distances from A. In the second list the depth of a knot 
 In the first list the string CF is tight, and in the second one it is slack. A tight string is on a shortest way only if we can go on from it with tight strings to both ends. The way must be tight from A to G. In the left picture of @fig:spst-opening the way A, B, E is tight, and then it stops, because the string DE is slack.
 
 ::: pitfall pit:spst-loose-way (Tight at one place is not enough)
-A tight string does not have to be on a shortest way from A to G, and a slack string is on none. So the slack strings are the useful information. If a list of depths proves the best number and a string is slack in it, then no shortest way uses this string.
+A tight string does not have to be on a shortest way from A to G. The slack strings give the sure information. If a list of depths proves the best number and a string is slack in it, then no shortest way uses this string.
 :::
 
 The map has roads that you can use in both directions. For a one-way road from $u$ to $v$ only one inequality is left, $\pi(v) - \pi(u) \le \ell_{uv}$. The road says nothing about ways from $v$ to $u$. There is no string for this. But the argument with the sum of the differences still works, and it works even for negative lengths. The next section goes there.

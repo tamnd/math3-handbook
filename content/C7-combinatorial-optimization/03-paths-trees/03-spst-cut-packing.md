@@ -19,10 +19,10 @@ The road AC leaves $U_1, \dots, U_6$ and no other set. That is six times, and AC
 The cuts of the table on the map. Each closed curve has A inside and G outside, and the number on it says how often it is used. The thick way A, C, D, G crosses each curve exactly once: AC crosses the curves with 5 and 1, CD those with 3 and 2, and DG the one with 4.
 :::
 
-For a set $U$ of vertices of a digraph let $\delta^+(U)$ be the set of the arcs that leave $U$, so $\delta^+(U) = \{(v, w) \in A : v \in U, \ w \notin U\}$. Let $\delta^-(U) = \delta^+(V \setminus U)$ be the set of the arcs that enter $U$. For $s \in U$ and $t \notin U$ the set $\delta^+(U)$ is an *$s$–$t$ cut*. We say that $k$ cuts, with repetitions allowed, *fit into* the costs $c$ if each arc $a$ is in at most $c(a)$ of them.
+For a set $U$ of vertices of a digraph let $\delta^+(U)$ be the set of the arcs that leave $U$, so $\delta^+(U) = \{(v, w) \in A : v \in U, \ w \notin U\}$. Let $\delta^-(U) = \delta^+(V \setminus U)$ be the set of the arcs that enter $U$. For $s \in U$ and $t \notin U$ the set $\delta^+(U)$ is an *$s$-$t$ cut*. We say that $k$ cuts, with repetitions allowed, *fit into* the costs $c$ if each arc $a$ is in at most $c(a)$ of them.
 
 ::: theorem thm:spst-cut-packing (Paths and packed cuts) {lean="none: Mathlib has no cuts of digraphs with costs; checked by the Go tests"}
-Let the costs of $D$ be nonnegative integers, and let $t \ne s$ be reachable from $s$. Then the smallest cost of a path from $s$ to $t$ is equal to the largest number of $s$–$t$ cuts that fit into $c$. The cuts $\delta^+(U_i)$ with
+Let the costs of $D$ be nonnegative integers, and let $t \ne s$ be reachable from $s$. Then the smallest cost of a path from $s$ to $t$ is equal to the largest number of $s$-$t$ cuts that fit into $c$. The cuts $\delta^+(U_i)$ with
 $$ U_i = \{ v \in V : \delta(s, v) < i \}, \quad i = 1, \dots, \delta(s, t) , $$ {#eq:spst-layers}
 attain the maximum.
 :::
