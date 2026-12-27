@@ -118,7 +118,7 @@ $$ J_{3/2}(x) = \sqrt{\frac{2}{\pi x}} \, \Big( \cos (x - \pi) - \frac1x \sin(x 
 @fig:bsfn-hankel compares $J_0$ with the first one and with the first two terms.
 
 ::: figure fig:bsfn-hankel {fig=n23-bsfn-hankel width=0.85}
-The function $J_0$ (solid) on $0 < x \le 10$, its leading term $\sqrt{2/(\pi x)} \cos(x - \frac\pi4)$ (dashed), and the form with one more term, $\sqrt{2/(\pi x)} \big( \cos(x - \frac\pi4) + \frac{1}{8x} \sin(x - \frac\pi4) \big)$ (dotted). Near 0 both forms fail. For $x \ge 3$ the dotted curve lies on the solid one.
+The function $J_0$ (solid) on $0 \le x \le 7$, its leading term $\sqrt{2/(\pi x)} \cos(x - \frac\pi4)$ (dashed), and the form with one more term, $\sqrt{2/(\pi x)} \big( \cos(x - \frac\pi4) + \frac{1}{8x} \sin(x - \frac\pi4) \big)$ (dotted). Near 0 both forms fail. For $x \ge 3$ the dotted curve lies on the solid one.
 :::
 
 ::: example ex:bsfn-hankel ($J_0$ at 1, 5 and 10)
