@@ -936,6 +936,8 @@ symbols:
         meaning: 'the turn R(n, theta) of R^3 about the unit vector n by the angle theta'
       - scope: G12/08-maximal-tori
         meaning: 'the rotation with the angles \theta_j in the coordinate planes, as R(\theta_1, ..., \theta_n)'
+      - scope: F14/09-representation-categories
+        meaning: 'the representation ring of a finite group G, as R(G)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1075,6 +1077,8 @@ symbols:
         meaning: 'the time until a letter or a word comes back'
       - scope: N24/01-volterra-equations
         meaning: 'the operator with the resolvent kernel r'
+      - scope: F14/09-representation-categories
+        meaning: 'a universal R-matrix of a bialgebra A, an element of A \otimes A'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -2753,6 +2757,8 @@ symbols:
         meaning: the frequency vector as a function of the actions, nu(I) = dE/dI
       - scope: T3/10-large-sieve
         meaning: 'the number of classes modulo p that a set misses, as \nu(p)'
+      - scope: F14/09-representation-categories
+        meaning: 'the Frobenius-Schur indicator \nu(\chi) of a character'
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -3613,6 +3619,8 @@ symbols:
         meaning: 'the remainder of the Stirling series with m - 1 terms, as R_m(z)'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the error S(x) - s_N(x) after N terms of the series of Euler, as R_N'
+      - scope: F14/09-representation-categories
+        meaning: 'the copies R_{12}, R_{13} and R_{23} of an R-matrix in the third tensor power of A, its flip R_{21}, and the family R_b for the algebra of Sweedler'
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -6884,6 +6892,8 @@ symbols:
         meaning: 'the number 1/\varphi = \varphi - 1, for the golden ratio \varphi'
       - scope: P6/01-quadratic-variation
         meaning: 'the rate of a Poisson process'
+      - scope: F14/09-representation-categories
+        meaning: 'a left integral of the dual Hopf algebra, a linear form on H'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -8897,6 +8907,8 @@ symbols:
     local:
       - scope: F14/04-hopf-algebras
         meaning: 'the category Mod_M(\mathcal{C}) of the modules over a monoid object M of a monoidal category \mathcal{C}'
+      - scope: F14/09-representation-categories
+        meaning: 'the category of all left modules over a K-algebra A'
   - latex: '\mathsf{Top}'
     meaning: the category of topological spaces and continuous maps
     concept: category
@@ -9342,6 +9354,8 @@ symbols:
         meaning: 'the autocovariance of a wide-sense stationary sequence x, as c_x[k]'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the circumcentre of a bounded set Y of a complete CAT(0) space, as c_Y'
+      - scope: F14/09-representation-categories
+        meaning: 'the matrix coefficients c_{ij} of a comodule, and the braiding c_{V, W} that an R-matrix gives'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -11177,6 +11191,8 @@ symbols:
         meaning: the inclusion matrix N_i of the i-subsets of [n] and the members of a family
       - scope: P6
         meaning: 'a second continuous local martingale at the time t, as N_t; in Section 1.8 the Poisson process'
+      - scope: F14/09-representation-categories
+        meaning: 'the multiplicities N_{ij}^l of irreducible representations in a tensor product, and their matrices N_i'
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -11480,6 +11496,8 @@ symbols:
         meaning: 'the edge density, of a graph or of a limit'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the exponent of x in a solution e^{\kappa x} x^\rho \sum a_k x^{-k} of a linear differential equation at infinity'
+      - scope: F14/09-representation-categories
+        meaning: 'the coaction of a right comodule V over a coalgebra C, a linear map from V to V \otimes C'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -11899,6 +11917,9 @@ symbols:
     meaning: the standard n-simplex in R^{n+1}, as Delta^n
     concept: standard-simplex
     volume: G5
+    local:
+      - scope: F14/09-representation-categories
+        meaning: 'the opposite coproduct of a bialgebra, the coproduct followed by the flip'
   - latex: '\partial_{.}'
     meaning: the boundary homomorphism of degree n of a chain complex, as partial_n
     concept: boundary-homomorphism
@@ -12374,6 +12395,9 @@ symbols:
     meaning: the Young permutation module of S_n on the tabloids of shape lambda, as M^lambda
     concept: young-permutation-module
     volume: A8
+    local:
+      - scope: F14/09-representation-categories
+        meaning: 'the coinvariants of a Hopf module M, with the letters co above'
   - latex: '\xi^{.}'
     meaning: the character of the Young permutation module M^lambda, the number of fixed tabloids, as xi^lambda
     concept: young-permutation-module
@@ -13552,6 +13576,8 @@ symbols:
         meaning: 'the number of agreements that a list decoder needs, n minus its radius'
       - scope: C9/07-elliptic-curves
         meaning: 'the parameter x/y of a point of the kernel of reduction'
+      - scope: F14/09-representation-categories
+        meaning: 'a left integral of a Hopf algebra H'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding

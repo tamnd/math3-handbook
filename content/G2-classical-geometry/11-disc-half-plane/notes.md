@@ -12,7 +12,7 @@ Harold Coxeter drew the tilings of the disc, and Maurits Escher made his four Ci
 
 ## Where it goes
 
-Chapter 12 builds the Klein model, in which the lines are chords, and places the three geometries of the plane in the program of Klein. N5 studies the Möbius maps as the holomorphic bijections of the Riemann sphere, proves the Schwarz-Pick lemma for the distance of @prop:pdh-distance-disc, and uses the modular group of Section 11.6. G3 finds the half-plane as the surface with the metric $(dx^2 + dy^2)/y^2$ of constant curvature $-1$, and G25 studies the groups of isometries that act discontinuously and the surfaces they give.
+Chapter 12 builds the Klein model, in which the lines are chords, and places the three geometries of the plane in the program of Klein. N5 studies the Möbius maps as the holomorphic bijections of the Riemann sphere, proves the Schwarz-Pick lemma for the distance of @prop:pdh-distance-disc, and uses the modular group of Section 11.6. G3 finds the half-plane as the surface with the metric $(dx^2 + dy^2)/y^2$ of constant curvature $-1$, and G6 studies the groups of isometries that act discontinuously and the surfaces they give.
 
 ## Other books
 

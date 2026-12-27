@@ -12,7 +12,7 @@ over the field with two elements [@gardam2021]. It was the first counterexample 
 
 ## Where it goes
 
-Chapter 11 treats complexes of cubes, for which the link condition is combinatorial. G8 has the manifolds with $K \leq 0$, G30 the symmetric spaces and G25 the buildings.
+Chapter 11 treats complexes of cubes, for which the link condition is combinatorial. G8 has the manifolds with $K \leq 0$ and the symmetric spaces, G30 has their lattices and G25 has the buildings.
 
 ## Other books
 
