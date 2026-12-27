@@ -6515,6 +6515,9 @@ Words that need a choice:
 | exchange property; finite character; linear span; transcendence degree | tính chất trao đổi; tính hữu hạn; bao tuyến tính; bậc siêu việt |
 | stabilizer; centralizer; coset; descending chain | nhóm con ổn định; nhóm con tâm hóa; lớp kề; dãy giảm |
 | separably closed; superstable; definable in families | đóng tách được; siêu ổn định; định nghĩa được theo họ |
+| to stretch (a sequence of indiscernibles); careful extension; constructed set | kéo dãn; mở rộng cẩn thận; tập được dựng |
+| division ring; incidence relation; full model; threshold | vành chia; quan hệ liên thuộc; mô hình đầy; ngưỡng |
+| abstract elementary class; copy (of a tuple, a pair or a chain) | lớp sơ cấp trừu tượng; bản sao |
 
 Terms that the plan homes, by chapter:
 
@@ -6754,6 +6757,11 @@ Words that need a choice:
 | false path | đường đi qua các công thức sai, in short "đường đi sai" |
 | code number; first difference (of two codes); stage of a battle; to cut a head | mã số; chỗ sai khác đầu tiên (của hai mã), in the plural các chỗ sai khác; giai đoạn của trận đấu; chặt một đầu |
 | hereditary base; hereditary representation; copy of a branch | cơ số di truyền; biểu diễn di truyền; bản sao của một nhánh |
+| realizer; modified realizer; recursor (for a type) | vật hiện thực hóa; vật hiện thực hóa cải biên; hàm đệ quy nguyên thủy $R_\sigma$, always with its letter |
+| witness; challenge; to attack, to survive, to fail at | nhân chứng; thách thức; tấn công, đứng vững trước, thất bại tại |
+| level of a type; bar recursion; metastability; proof mining | bậc của một kiểu; đệ quy thanh; tính giả ổn định; khai thác chứng minh |
+| disjunction property; existence property; thesis of Church; open assumption | tính chất tuyển; tính chất tồn tại; luận đề Church; giả thiết mở |
+| intensional; weakly extensional (theory) | có tính nội hàm; có tính ngoại diên yếu. The scheme of comprehension stays tiên đề nội hàm |
 
 Terms that the plan homes, by chapter:
 
@@ -6834,6 +6842,7 @@ Terms that the plan homes, by chapter:
 | 4 | transfer homomorphism; normal p-complement; metacyclic group | đồng cấu chuyển; p-phần bù chuẩn tắc; nhóm metacyclic |
 | 4 | perfect group; central extension; universal central extension; Schur multiplier | nhóm hoàn hảo; mở rộng tâm; mở rộng tâm phổ dụng; nhân tử Schur |
 | 5 | fusion; control of fusion; weakly closed subgroup; focal subgroup | fusion; sự kiểm soát fusion; nhóm con đóng yếu; nhóm con tiêu điểm |
+| 5 | two elements are fused in G; the group P controls fusion | hai phần tử fusion với nhau trong G; nhóm P kiểm soát fusion |
 | 5 | Alperin's fusion theorem; strongly p-embedded subgroup; essential subgroup | định lý fusion Alperin; nhóm con p-nhúng mạnh; nhóm con cốt yếu |
 | 5 | p-local subgroup; p-nilpotent group; fusion system | nhóm con p-địa phương; nhóm p-lũy linh; hệ fusion |
 | 6 | theorem of Frobenius and Wielandt; fixed-point-free automorphism; near-field | định lý Frobenius-Wielandt; tự đẳng cấu không có điểm bất động; gần trường |

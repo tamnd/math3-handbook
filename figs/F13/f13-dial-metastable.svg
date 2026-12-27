@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f13-dial-metastable from figs/F13/f13-dial-metastable.py, function metastable; fig:dial-metastable -->
-<metadata id="m3-figure">{"name": "f13-dial-metastable", "source": "figs/F13/f13-dial-metastable.py", "function": "metastable", "labels": ["fig:dial-metastable"], "sha256": "83f81cf436be7e05044c70897ac3235adfaad980f22bdc5d539377b42ede8cc4", "alt": "The points of a sequence over the places 0 to 32. They fall in a straight line from 1 at the place 0 to 0 at the place 10, and then they stay at 0. Below the axis are five horizontal bars one after the other, for the windows from 0 to 1, 1 to 3, 3 to 7, 7 to 15 and 15 to 31. The first four bars are gray. The last bar is colored and has the word: calm."}</metadata>
+<metadata id="m3-figure">{"name": "f13-dial-metastable", "source": "figs/F13/f13-dial-metastable.py", "function": "metastable", "labels": ["fig:dial-metastable"], "sha256": "10acf5bf0745443624c8944d108af9f6883afdfed8888e4c61099c985699fade", "alt": "The points of a sequence over the places 0 to 32. They fall in a straight line from 1 at the place 0 to 0 at the place 10, and then they stay at 0. Below the axis are five horizontal bars one after the other, for the windows from 0 to 1, 1 to 3, 3 to 7, 7 to 15 and 15 to 31. The first four bars are gray, with the words: falls by 0.1 or more. The last bar is colored and has the word: calm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

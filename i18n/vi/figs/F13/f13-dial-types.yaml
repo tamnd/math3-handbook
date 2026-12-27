@@ -1,0 +1,12 @@
+# The labels of figs/F13/f13-dial-types.py in Vietnamese.
+'level 0': 'bậc 0'
+'a number': 'một số'
+'level 1': 'bậc 1'
+'a function $f$': 'một hàm $f$'
+'the function ack': 'hàm ack'
+'level 2': 'bậc 2'
+'a bound $B$': 'một cận $B$'
+'level 3': 'bậc 3'
+'a realizer': 'một vật hiện thực hóa'
+alt:
+  f13-dial-types: "Năm cây. Các lá là kiểu của các số, và mỗi nút trong là một mũi tên có kiểu của đối số ở bên trái và kiểu của giá trị ở bên phải. Các nhánh trái được tô màu. Dưới mỗi cây là kiểu, bậc và một đối tượng. Cây 1 là một lá, bậc 0, ở dưới là: một số. Cây 2 là một nút có hai lá, bậc 1, ở dưới là: một hàm f. Cây 3 có một nút thứ hai ở bên phải, bậc 1, ở dưới là: hàm ack. Cây 4 có một nút thứ hai ở bên trái, bậc 2, ở dưới là: một cận B. Cây 5 có thêm hai nút, nút này dưới nút kia ở bên trái, bậc 3, ở dưới là: một vật hiện thực hóa."

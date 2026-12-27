@@ -22,7 +22,7 @@ An uncountably categorical theory has either exactly one countable model or exac
 
 We do not prove this. The difficulty is in the parameters. A countable model can contain many copies $a'$ of $a$, and the numbers $\dim(\mathfrak{M}, a')$ for different copies could be different. So different dimensions do not at once give different models. If the strongly minimal formula has no parameters, this difficulty disappears, and @exr:mcat-infinitely-many proves this case.
 
-Compare this with the uncountable models. In @exr:mcat-chain-classes there is an ω-stable theory with $2^{\aleph_0}$ countable models. It has a Vaughtian pair.
+Without categoricity in an uncountable cardinal there can be more countable models. In @exr:mcat-chain-classes there is an ω-stable theory with $2^{\aleph_0}$ countable models. It has a Vaughtian pair.
 
 ## Larger languages
 

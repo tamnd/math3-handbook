@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-dial-metastable.py in Vietnamese.
+'falls by 0.1 or more': 'giảm 0.1 hoặc nhiều hơn'
+'calm': 'lặng'
+alt:
+  f13-dial-metastable: "Các điểm của một dãy ở các chỗ từ 0 đến 32. Chúng đi xuống theo một đường thẳng, từ 1 tại chỗ 0 đến 0 tại chỗ 10, rồi giữ nguyên ở 0. Dưới trục có năm thanh ngang nối tiếp nhau, ứng với các cửa sổ từ 0 đến 1, từ 1 đến 3, từ 3 đến 7, từ 7 đến 15 và từ 15 đến 31. Bốn thanh đầu có màu xám, với dòng chữ: giảm 0.1 hoặc nhiều hơn. Thanh cuối được tô màu, với chữ: lặng."

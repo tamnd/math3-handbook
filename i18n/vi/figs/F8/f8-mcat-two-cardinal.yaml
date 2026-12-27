@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-mcat-two-cardinal.py in Vietnamese.
+'$\mathfrak{M}_\alpha \cong \mathfrak{M}_0$ for each $\alpha < \omega_1$': '$\mathfrak{M}_\alpha \cong \mathfrak{M}_0$ với mỗi $\alpha < \omega_1$'
+'$\text{size } \aleph_1$': '$\text{cỡ } \aleph_1$'
+alt:
+  f8-mcat-two-cardinal: "Một dải nằm ngang tô màu, mang nhãn phi(M_0) = phi(M_alpha) = phi(K), chạy suốt cả hình. Trên dải là các khung có chiều cao tăng dần từ trái sang phải: M_0, M_1, M_2, dấu ba chấm, M_omega, M_(omega+1), dấu ba chấm, và hợp K ở đầu bên phải. Giữa M_0 và M_1, giữa M_1 và M_2, và giữa M_omega và M_(omega+1) có ký hiệu của cấu trúc con sơ cấp. Bên dưới các khung: tất cả đều đẳng cấu với M_0, với mỗi alpha nhỏ hơn omega_1. Bên dưới khung cuối cùng: cỡ aleph_1."

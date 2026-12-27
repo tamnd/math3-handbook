@@ -1,0 +1,16 @@
+# The labels of figs/F8/f8-mcat-plan.py in Vietnamese.
+'one model of size $\kappa$, for one $\kappa > \aleph_0$': 'đúng một mô hình cỡ $\kappa$, với một $\kappa > \aleph_0$'
+'1. few types': '1. ít kiểu'
+'$T$ is $\omega$-stable': '$T$ là $\omega$-ổn định'
+'indiscernible sequences': 'dãy không phân biệt được'
+'2. prime models': '2. các mô hình nguyên tố'
+'a prime model over each set': 'mô hình nguyên tố trên mỗi tập'
+'rank and degree of a formula': 'hạng và bậc của một công thức'
+'3. no two sizes': '3. không có hai cỡ'
+'no Vaughtian pair': 'không có cặp Vaught nào'
+'homogeneous models': 'mô hình thuần nhất'
+'4. a dimension': '4. số chiều'
+'one model in each size $\lambda > \aleph_0$': 'đúng một mô hình ở mỗi cỡ $\lambda > \aleph_0$'
+'strongly minimal sets': 'tập cực tiểu mạnh'
+alt:
+  f8-mcat-plan: "Năm khung xếp thành một cột. Khung trên cùng: đúng một mô hình cỡ kappa, với một kappa không đếm được. Bên dưới là bốn bước: ít kiểu, nên T là omega-ổn định; các mô hình nguyên tố trên mỗi tập; không có hai cỡ, nên không có cặp Vaught nào; số chiều, nên có đúng một mô hình ở mỗi cỡ không đếm được lambda. Một mũi tên đi từ mỗi khung đến khung tiếp theo, và một mũi tên đi từ khung trên cùng đến bước 3. Bên phải mỗi bước là công cụ lấy từ một chương trước: dãy không phân biệt được, hạng và bậc của một công thức, mô hình thuần nhất, tập cực tiểu mạnh."
